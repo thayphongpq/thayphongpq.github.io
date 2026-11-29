@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Bài 18. Các lệnh vào ra đơn giản – Tin học 10 – Góc Lý - Tin</title>
-<link rel="stylesheet" href="tin-hoc.css">
+<link rel="stylesheet" href="tin-hoc.css?v=2">
 </head>
 <body>
 <header class="dau">
@@ -22,7 +22,11 @@
   <li>Thực hiện được một số chuyển đổi dữ liệu giữa các kiểu dữ liệu cơ bản.</li>
 </ul></div>
 
+<div class="khoi-dong"><b>Khởi động.</b> Để tương tác với người dùng trong khi chạy, chương trình cần đưa dữ liệu ra màn hình và nhận dữ liệu gõ từ bàn phím, giống như hộp thoại dưới đây. Em đã biết lệnh <code>print()</code> đưa dữ liệu ra màn hình. Em dự đoán lệnh nhập dữ liệu <code>input()</code> có cú pháp và chức năng như thế nào?</div>
+<figure class="hinh"><img src="hinh/tin10-h18-1.svg" width="520" height="300" alt="Hộp thoại yêu cầu nhập tên đầy đủ và tên viết tắt, có hai ô nhập và nút OK."><figcaption>Chương trình yêu cầu người dùng nhập dữ liệu</figcaption></figure>
+
 <h2>1. Các lệnh vào ra đơn giản</h2>
+<div class="hoat-dong"><b>Hoạt động 1.</b> Quan sát lệnh dưới đây: lệnh <code>input()</code> cho phép nhập dữ liệu từ đâu? Giá trị được nhập là số hay xâu?</div>
 <p>Lệnh <code>input()</code> nhập dữ liệu từ thiết bị vào chuẩn, thường là <b>bàn phím</b>. Em có thể gõ số, biểu thức hay xâu, nhưng kết quả <code>input()</code> trả về <b>luôn là một xâu kí tự</b>.</p>
 <pre><code>&lt;biến&gt; = input(&lt;Dòng thông báo&gt;)</code></pre>
 <pre><code>&gt;&gt;&gt; input("Nhập một số: ")
@@ -36,6 +40,7 @@ print("Xin chào", name)</code></pre>
 
 <h2>2. Kiểu dữ liệu và chuyển đổi kiểu dữ liệu</h2>
 <h3>a) Nhận biết kiểu dữ liệu bằng lệnh type()</h3>
+<div class="hoat-dong"><b>Hoạt động 2.</b> Ta đã biết số nguyên, số thực, xâu kí tự. Trong Python có cách nào nhận biết kiểu dữ liệu của một biến không?</div>
 <div class="bang"><table>
   <tr><th>Kiểu</th><th>Ý nghĩa</th><th>Ví dụ giá trị</th></tr>
   <tr><td><code>int</code></td><td>số nguyên</td><td><code>10</code>, <code>-7</code></td></tr>
@@ -58,7 +63,11 @@ print("Xin chào", name)</code></pre>
   <li>Lệnh <code>type()</code> dùng để nhận biết kiểu dữ liệu của biến.</li>
 </ul></div>
 
+<p><b>Câu hỏi.</b> Xác định kiểu và giá trị: a) <code>"15 + 20 - 7"</code>; b) <code>32 &gt; 45</code>; c) <code>13 != 8 + 5</code>; d) <code>1 == 2</code>.</p>
+<details class="goi-y"><summary>Đáp án</summary><p>a) Xâu kí tự <code>'15 + 20 - 7'</code> (nằm trong dấu nháy nên không tính); b) <code>False</code>; c) <code>False</code> (8 + 5 = 13); d) <code>False</code>. Câu b, c, d có kiểu <code>bool</code>.</p></details>
+
 <h3>b) Chuyển đổi kiểu: int(), float(), str()</h3>
+<div class="hoat-dong"><b>Hoạt động 3.</b> Có chuyển dữ liệu từ kiểu này sang kiểu khác được không? Nếu biến s có giá trị là xâu <code>"123"</code>, muốn có số nguyên 123 thì làm thế nào?</div>
 <div class="bang"><table>
   <tr><th>Lệnh</th><th>Chức năng</th><th>Ví dụ</th><th>Kết quả</th></tr>
   <tr><td rowspan="3"><code>int()</code></td><td rowspan="3">Đổi số thực hoặc xâu chứa số nguyên thành số nguyên</td><td><code>int(12.6)</code></td><td><code>12</code> (bỏ phần thập phân, không làm tròn)</td></tr>
@@ -79,6 +88,7 @@ ValueError: invalid literal for int() with base 10: '12+45'</code></pre>
 </ul></div>
 
 <h3>c) Nhập số từ bàn phím</h3>
+<div class="hoat-dong"><b>Hoạt động 4.</b> Dữ liệu nhập bằng <code>input()</code> luôn là xâu kí tự. Vậy muốn nhập số nguyên hay số thực thì phải làm thế nào?</div>
 <p>Vì <code>input()</code> luôn trả về xâu, muốn có <b>số</b> thì phải chuyển đổi ngay sau khi nhập:</p>
 <pre><code>n = int(input("Nhập số tự nhiên: "))     # nhập số nguyên
 x = float(input("Nhập số thực x: "))     # nhập số thực</code></pre>
@@ -86,6 +96,9 @@ x = float(input("Nhập số thực x: "))     # nhập số thực</code></pre>
   <p>Viết <code>x = input("Nhập số x: ")</code> rồi tính <code>x + 1</code> sẽ báo lỗi, vì x là xâu. Còn <code>a = input()</code>, <code>b = input()</code> với a = "3", b = "4" thì <code>a + b</code> cho <code>"34"</code> (ghép xâu) chứ không phải 7.</p>
   <p>Nhập số thực có phần thập phân mà dùng <code>int(input())</code> sẽ báo lỗi. Trong máy tính, số thập phân viết bằng dấu chấm <code>2.5</code>, không viết <code>2,5</code>.</p>
 </div>
+
+<p><b>Câu hỏi.</b> Dùng lệnh <code>x = input("Nhập số x: ")</code> để nhập <b>số</b> cho biến x là đúng hay sai?</p>
+<details class="goi-y"><summary>Đáp án</summary><p>Sai: sau lệnh này x là <b>xâu kí tự</b>, chưa phải số, nên không tính toán được như số. Phải viết <code>x = float(input("Nhập số x: "))</code> (hoặc <code>int(...)</code> nếu là số nguyên).</p></details>
 
 <h2>3. Thực hành – chạy thử ngay trên trang</h2>
 <p>Bấm <b>▶ Chạy</b>. Chương trình có <code>input()</code> sẽ lấy dữ liệu trong ô "Dữ liệu vào" (mỗi dòng một giá trị). Em sửa dữ liệu hoặc sửa mã rồi chạy lại.</p>
@@ -144,7 +157,8 @@ print("Chu vi:", cv, "- Diện tích:", s)</textarea>
   <details class="goi-y"><summary>Giải thích</summary><p><code>** 0.5</code> là lũy thừa 0,5 – chính là căn bậc hai. Với a, b, c = 3, 4, 5: chu vi 12.0, diện tích 6.0.</p></details>
 </div>
 
-<h2>4. Tự kiểm tra nhanh</h2>
+<h2>4. Luyện tập và tự kiểm tra</h2>
+<p>Luyện tập 2 (SGK): Vì sao khi nhập một số thực cần viết <code>float(input())</code>? → Vì <code>input()</code> trả về xâu; <code>float()</code> đổi xâu đó thành số thực để tính toán được.</p>
 <ol>
   <li><code>str(150)</code>, <code>int("1110")</code>, <code>float("15.0")</code> cho giá trị gì?</li>
   <li>Lệnh nào báo lỗi: <code>int("12.0")</code>, <code>float(13+1)</code>, <code>str(17.001)</code>?</li>

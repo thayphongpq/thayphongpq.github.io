@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Bài 16. Ngôn ngữ lập trình bậc cao và Python – Tin học 10 – Góc Lý - Tin</title>
-<link rel="stylesheet" href="tin-hoc.css">
+<link rel="stylesheet" href="tin-hoc.css?v=2">
 </head>
 <body>
 <header class="dau">
@@ -23,7 +23,12 @@
   <li>Biết cách tạo và thực hiện một chương trình Python.</li>
 </ul></div>
 
+<div class="khoi-dong"><b>Khởi động.</b> Quan sát ba đoạn chương trình viết bằng ba ngôn ngữ khác nhau dưới đây (cùng làm một việc: nhập n số và tính tổng). Câu lệnh của ngôn ngữ nào dễ hiểu nhất?</div>
+<figure class="hinh"><img src="hinh/tin10-h16-1.svg" width="520" height="560" alt="Ba khung chương trình: ngôn ngữ máy là dãy số 0 và 1, hợp ngữ là các từ viết tắt như LDA, STA, JMP, và chương trình Python nhập n số rồi tính tổng."><figcaption>Hình 16.1. Chương trình viết bằng ngôn ngữ máy, hợp ngữ và Python</figcaption></figure>
+
 <h2>1. Ngôn ngữ lập trình bậc cao</h2>
+<div class="hoat-dong"><b>Hoạt động 1.</b> Ngôn ngữ lập trình là gì? Có những loại ngôn ngữ lập trình nào? Hãy kể tên một số ngôn ngữ lập trình bậc cao mà em biết.</div>
+<p><b>Ngôn ngữ lập trình</b> là ngôn ngữ dùng để viết chương trình cho máy tính thực hiện. Có ba loại:</p>
 <div class="bang"><table>
   <tr><th>Loại ngôn ngữ</th><th>Câu lệnh viết bằng</th><th>Đặc điểm</th></tr>
   <tr><td>Ngôn ngữ máy</td><td>dãy số nhị phân (0 và 1)</td><td>máy hiểu trực tiếp nhưng con người rất khó viết, khó hiểu</td></tr>
@@ -36,22 +41,34 @@
   <li>Ngôn ngữ lập trình bậc cao có câu lệnh viết gần với ngôn ngữ tự nhiên, giúp việc viết và hiểu chương trình dễ dàng hơn.</li>
   <li>Python là một ngôn ngữ lập trình bậc cao phổ biến trong nghiên cứu và giáo dục.</li>
 </ul></div>
+<p><b>Câu hỏi.</b> Theo em, viết chương trình bằng loại ngôn ngữ lập trình nào dễ nhất? A. Ngôn ngữ máy. B. Hợp ngữ. C. Ngôn ngữ lập trình bậc cao.</p>
+<details class="goi-y"><summary>Đáp án</summary><p>C. Ngôn ngữ lập trình bậc cao, vì câu lệnh gần với ngôn ngữ tự nhiên.</p></details>
 
 <h2>2. Môi trường lập trình Python</h2>
+<div class="hoat-dong"><b>Hoạt động 2.</b> Tìm hiểu cách viết và thực hiện các lệnh trong môi trường lập trình Python. Phân biệt chế độ gõ lệnh trực tiếp và chế độ soạn thảo chương trình.</div>
 <p>Phần mềm Python (cửa sổ IDLE) cho phép soạn thảo, phát hiện lỗi cú pháp, gỡ lỗi và thực hiện chương trình. Có <b>hai chế độ</b>:</p>
 <div class="bang"><table>
   <tr><th></th><th>Chế độ gõ lệnh trực tiếp</th><th>Chế độ soạn thảo</th></tr>
   <tr><td>Cách làm</td><td>Gõ một lệnh sau <b>dấu nhắc</b> <code>&gt;&gt;&gt;</code> rồi nhấn Enter, lệnh được thực hiện ngay</td><td>Chọn <b>File/New File</b>, viết nhiều dòng lệnh (mỗi lệnh một dòng), lưu tệp <code>.py</code>, chọn <b>Run/Run Module</b> (phím F5)</td></tr>
   <tr><td>Dùng để</td><td>tính toán, kiểm tra nhanh từng lệnh</td><td>viết chương trình gồm nhiều lệnh, lưu lại dùng nhiều lần</td></tr>
 </table></div>
+<h3>a) Chế độ gõ lệnh trực tiếp</h3>
+<figure class="hinh"><img src="hinh/tin10-h16-2.svg" width="520" height="380" alt="Cửa sổ IDLE Shell 3.9.1 với dòng giới thiệu phiên bản Python và dấu nhắc ba dấu lớn hơn, nơi gõ lệnh."><figcaption>Hình 16.2. Màn hình làm việc của Python</figcaption></figure>
+<pre><code>&gt;&gt;&gt; &lt;lệnh Python&gt;</code></pre>
+<h3>b) Chế độ soạn thảo</h3>
+<p>Chọn <b>File/New File</b> để mở cửa sổ soạn thảo, viết chương trình, lưu lại rồi chọn <b>Run/Run Module</b>.</p>
+<figure class="hinh"><img src="hinh/tin10-h16-3.svg" width="520" height="360" alt="Cửa sổ soạn thảo Bai1.py có hai lệnh print; chú thích: mỗi lệnh viết trên một dòng, lưu tệp rồi chọn Run Module để thực hiện."><figcaption>Hình 16.3. Cửa sổ soạn thảo chương trình Python</figcaption></figure>
 <p>Các bước tạo chương trình đầu tiên <code>Bai1.py</code>: khởi động Python → File/New File → gõ chương trình → File/Save (Ctrl + S) → Run/Run Module (F5). Kết thúc: đóng cửa sổ hoặc gõ <code>quit()</code> / <code>exit()</code>.</p>
 <pre><code># Chương trình đầu tiên
 print("Xin chào!")</code></pre>
 <p>Kí hiệu <code>#</code> bắt đầu một dòng <b>chú thích</b>: Python bỏ qua phần chú thích, không thực hiện.</p>
 <p>Ngoài IDLE còn có thể viết chương trình Python bằng Thonny, PyCharm, Wingware, Visual Studio,… hoặc ngay trên trang này.</p>
 <div class="ghi-nho">Môi trường lập trình Python có hai chế độ làm việc: chế độ gõ lệnh trực tiếp và chế độ soạn thảo.</div>
+<p><b>Câu hỏi.</b> 1) "Dấu nhắc chính là con trỏ soạn thảo chương trình Python." Đúng hay sai? 2) Việc thực hiện câu lệnh ở chế độ gõ lệnh trực tiếp và chế độ soạn thảo giống và khác nhau thế nào?</p>
+<details class="goi-y"><summary>Đáp án</summary><p>1) Sai: dấu nhắc <code>&gt;&gt;&gt;</code> chỉ có ở chế độ gõ lệnh trực tiếp, báo Python đang chờ lệnh. 2) Giống: đều do Python thực hiện các câu lệnh. Khác: gõ trực tiếp thì mỗi lệnh thực hiện ngay sau khi nhấn Enter; chế độ soạn thảo thì viết cả chương trình, lưu tệp rồi mới chạy toàn bộ.</p></details>
 
 <h2>3. Một số lệnh Python đầu tiên</h2>
+<div class="hoat-dong"><b>Hoạt động 3.</b> Quan sát một số lệnh trong chế độ gõ lệnh trực tiếp để biết chức năng của chúng.</div>
 <pre><code>&gt;&gt;&gt; 5
 5
 &gt;&gt;&gt; 2.6

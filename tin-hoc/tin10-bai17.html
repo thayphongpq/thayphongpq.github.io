@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Bài 17. Biến và lệnh gán – Tin học 10 – Góc Lý - Tin</title>
-<link rel="stylesheet" href="tin-hoc.css">
+<link rel="stylesheet" href="tin-hoc.css?v=2">
 </head>
 <body>
 <header class="dau">
@@ -22,9 +22,18 @@
   <li>Biết sử dụng lệnh gán và thực hiện một số phép toán trên kiểu số nguyên, số thực và xâu kí tự.</li>
 </ul></div>
 
+<div class="khoi-dong"><b>Khởi động.</b> Trong Đại số, ta dùng chữ thay cho số cụ thể, ví dụ hằng đẳng thức (a + b)² = a² + 2ab + b² đúng với mọi a, b. Ngôn ngữ lập trình cũng dùng kí tự hoặc nhóm kí tự gọi là <i>biến</i> (variable) để thay cho giá trị dữ liệu cụ thể. Theo em, sử dụng biến có những lợi ích gì?</div>
+
 <h2>1. Biến và lệnh gán</h2>
+<div class="hoat-dong"><b>Hoạt động 1.</b> Quan sát các lệnh sau, <code>n</code> ở đây được hiểu là gì?
+<pre><code>&gt;&gt;&gt; n = 5
+&gt;&gt;&gt; n
+5
+&gt;&gt;&gt; n + 3
+8</code></pre>Sau lệnh gán <code>n = 5</code>, <code>n</code> được hiểu là một số nguyên có giá trị 5, nên <code>n + 3</code> cho 8.</div>
 <p>Trong Toán, ta dùng chữ (a, b, x…) thay cho số cụ thể. Trong lập trình cũng vậy: <b>biến</b> (variable) là <b>tên của một vùng nhớ</b> dùng để lưu giá trị; giá trị đó có thể thay đổi khi thực hiện chương trình. Trong Python, biến được tạo ra khi thực hiện <b>lệnh gán</b>:</p>
 <pre><code>&lt;biến&gt; = &lt;biểu thức&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin10-h17-1.svg" width="520" height="400" alt="Minh hoạ: ô nhớ tên x chứa 5 rồi đổi thành 8 sau lệnh x = x + 3; ô nhớ tên ten chứa xâu Hoài Nam."><figcaption>Minh hoạ: biến là tên của một vùng nhớ</figcaption></figure>
 <p>Python <b>tính giá trị biểu thức bên phải</b> rồi gán cho biến bên trái. Kiểu của biến được xác định ngay lúc gán, không cần khai báo kiểu trước. Mọi biến có trong biểu thức phải đã có giá trị.</p>
 <pre><code>&gt;&gt;&gt; x = 5            # x là số nguyên 5
 &gt;&gt;&gt; y = 2
@@ -56,7 +65,11 @@ Xin chào Hoài Nam</code></pre>
   <li>Tên biến chỉ gồm chữ cái tiếng Anh, chữ số, dấu <code>_</code>; không bắt đầu bằng chữ số; phân biệt chữ hoa, chữ thường.</li>
 </ul></div>
 
+<p><b>Câu hỏi.</b> 1) Sau các lệnh <code>x = 10</code>, <code>y = x**2 - 1</code>, <code>x = x/2 + y</code>, các biến x, y bằng bao nhiêu? 2) Sau <code>a, b = 2, 3</code> rồi <code>a, b = a+b, a-b</code>, a và b bằng bao nhiêu?</p>
+<details class="goi-y"><summary>Đáp án</summary><p>1) y = 99, x = 104.0. 2) a = 5, b = −1 (vế phải được tính xong với a = 2, b = 3 rồi mới gán). Em có thể chạy thử ở ô thực hành mục 4.</p></details>
+
 <h2>2. Các phép toán trên số và xâu kí tự</h2>
+<div class="hoat-dong"><b>Hoạt động 2.</b> Tìm hiểu các phép toán trên dữ liệu kiểu số và kiểu xâu kí tự.</div>
 <div class="bang"><table>
   <tr><th>Phép toán</th><th>Ý nghĩa</th><th>Ví dụ (a = 10, b = 3)</th><th>Kết quả</th></tr>
   <tr><td><code>+ - *</code></td><td>cộng, trừ, nhân</td><td><code>(a+b)**2 + (a-b)*10</code></td><td><code>239</code></td></tr>
@@ -85,7 +98,15 @@ Xin chào Hoài Nam</code></pre>
   <li>Phép toán trên xâu: <code>+</code> (nối xâu) và <code>*</code> (lặp xâu).</li>
 </ul></div>
 
+<p><b>Câu hỏi.</b> Lệnh <code>"10" + "0"*5</code> cho xâu kí tự nào? Biểu thức <code>3/2 + 4*2**4 - 5//2**2</code> được tính theo thứ tự nào?</p>
+<details class="goi-y"><summary>Đáp án</summary><p><code>'1000000'</code> (phép <code>*</code> lặp trước, phép <code>+</code> nối sau). Biểu thức tương đương <code>3/2 + 4*(2**4) - 5//(2**2)</code> = 1.5 + 64 − 1 = 64.5.</p></details>
+
 <h2>3. Từ khoá</h2>
+<div class="hoat-dong"><b>Hoạt động 3.</b> Vì sao hai lệnh sau báo lỗi?
+<pre><code>&gt;&gt;&gt; if = 12
+SyntaxError: invalid syntax
+&gt;&gt;&gt; with = "Độ rộng"
+SyntaxError: invalid syntax</code></pre></div>
 <p><b>Từ khoá</b> (keyword) là các từ tiếng Anh đặc biệt mà Python dùng cho mục đích riêng. <b>Không được</b> đặt tên biến trùng từ khoá: <code>if = 12</code> hay <code>with = "Độ rộng"</code> đều báo lỗi cú pháp (SyntaxError).</p>
 <p>Một số từ khoá của Python 3: <code>False</code> <code>None</code> <code>True</code> <code>and</code> <code>as</code> <code>assert</code> <code>break</code> <code>class</code> <code>continue</code> <code>def</code> <code>del</code> <code>elif</code> <code>else</code> <code>except</code> <code>finally</code> <code>for</code> <code>from</code> <code>global</code> <code>if</code> <code>import</code> <code>in</code> <code>is</code> <code>lambda</code> <code>nonlocal</code> <code>not</code> <code>or</code> <code>pass</code> <code>raise</code> <code>return</code> <code>try</code> <code>while</code> <code>with</code> <code>yield</code>.</p>
 <p>Chú ý phân biệt hoa thường: <code>True</code> là từ khoá nhưng <code>true</code> là tên biến hợp lệ; <code>_if</code> cũng hợp lệ.</p>

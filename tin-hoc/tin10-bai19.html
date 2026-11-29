@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Bài 19. Câu lệnh rẽ nhánh if – Tin học 10 – Góc Lý - Tin</title>
-<link rel="stylesheet" href="tin-hoc.css">
+<link rel="stylesheet" href="tin-hoc.css?v=2">
 </head>
 <body>
 <header class="dau">
@@ -22,9 +22,11 @@
   <li>Sử dụng được lệnh rẽ nhánh <code>if</code> trong lập trình.</li>
 </ul></div>
 
-<p>Trong cuộc sống, có việc được làm hay không phụ thuộc vào một điều kiện: <i>nếu</i> ngày mai trời không mưa <i>thì</i> em đi chơi với bạn, <i>ngược lại</i> em ở nhà làm bài tập. Trong lập trình, tình huống như vậy gọi là <b>rẽ nhánh</b>.</p>
+<div class="khoi-dong"><b>Khởi động.</b> Trong cuộc sống, có việc được làm hay không phụ thuộc vào một điều kiện: <i>nếu</i> ngày mai trời không mưa <i>thì</i> em đi chơi với bạn, <i>ngược lại</i> em ở nhà làm bài tập. Trong lập trình, tình huống như vậy gọi là <b>rẽ nhánh</b>. Em hãy đặt thông tin tình huống trên vào vị trí &lt;Điều kiện&gt;, Lệnh 1, Lệnh 2 của sơ đồ.</div>
+<figure class="hinh"><img src="hinh/tin10-h19-1.svg" width="520" height="380" alt="Sơ đồ khối rẽ nhánh: hình thoi Điều kiện; nhánh Đúng đi xuống Lệnh 1, nhánh Sai sang phải xuống Lệnh 2; hai nhánh nhập lại rồi đi tiếp."><figcaption>Hình 19.1. Sơ đồ cấu trúc rẽ nhánh</figcaption></figure>
 
 <h2>1. Biểu thức lôgic</h2>
+<div class="hoat-dong"><b>Hoạt động 1.</b> Biểu thức nào có thể đặt vào vị trí &lt;điều kiện&gt; trong câu "Nếu &lt;điều kiện&gt; thì &lt;lệnh&gt;"? A. <code>m, n = 1, 2</code> B. <code>a + b &gt; 1</code> C. <code>a * b &lt; a + b</code> D. <code>12 + 15 &gt; 2 * 13</code>. → B, C, D là biểu thức lôgic.</div>
 <p><b>Biểu thức lôgic</b> là biểu thức chỉ nhận giá trị <code>True</code> (đúng) hoặc <code>False</code> (sai). Đơn giản nhất là các biểu thức <b>so sánh</b> số hoặc xâu kí tự. Ví dụ <code>a + b &gt; 1</code>, <code>12 + 15 &gt; 2 * 13</code> là biểu thức lôgic; còn <code>m, n = 1, 2</code> là lệnh gán, không phải biểu thức lôgic.</p>
 <div class="bang"><table>
   <tr><th>Phép so sánh</th><th>Ý nghĩa</th><th>Phép so sánh</th><th>Ý nghĩa</th></tr>
@@ -54,16 +56,23 @@
   <li>Các phép toán trên kiểu dữ liệu lôgic là <code>and</code> (và), <code>or</code> (hoặc) và <code>not</code> (phủ định).</li>
 </ul></div>
 
+<p><b>Câu hỏi.</b> Mỗi biểu thức sau có giá trị True hay False: a) <code>100%4 == 0</code>; b) <code>111//5 != 20 or 20%3 != 0</code>? (Đáp án ở mục 4.)</p>
+
 <h2>2. Lệnh if</h2>
+<div class="hoat-dong"><b>Hoạt động 2.</b> Đoạn chương trình sau kiểm tra nếu n &gt; 0 thì thông báo. Em có nhận xét gì về cấu trúc lệnh <code>if</code>? Sau &lt;điều kiện&gt; có kí tự gì? Lệnh <code>print()</code> được viết như thế nào?
+<pre><code>if n &gt; 0:
+    print("n là số lớn hơn 0")</code></pre></div>
 <h3>Dạng thiếu</h3>
 <pre><code>if &lt;điều kiện&gt;:
     &lt;khối lệnh&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin10-h19-2.svg" width="520" height="360" alt="Sơ đồ khối rẽ nhánh dạng thiếu: điều kiện đúng thì thực hiện khối lệnh, sai thì đi vòng bỏ qua khối lệnh, rồi chuyển sang lệnh tiếp theo."><figcaption>Hình 19.2. Sơ đồ khối của câu lệnh rẽ nhánh dạng thiếu</figcaption></figure>
 <p>Python kiểm tra <code>&lt;điều kiện&gt;</code>: nếu <b>đúng</b> thì thực hiện <code>&lt;khối lệnh&gt;</code>; nếu <b>sai</b> thì bỏ qua, chuyển sang lệnh tiếp theo sau <code>if</code>.</p>
 <h3>Dạng đủ</h3>
 <pre><code>if &lt;điều kiện&gt;:
     &lt;khối lệnh 1&gt;
 else:
     &lt;khối lệnh 2&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin10-h19-3.svg" width="520" height="360" alt="Sơ đồ khối rẽ nhánh dạng đủ: điều kiện đúng thì thực hiện khối lệnh 1, sai thì thực hiện khối lệnh 2, hai nhánh nhập lại rồi đi tiếp."><figcaption>Hình 19.3. Sơ đồ khối của câu lệnh rẽ nhánh dạng đủ</figcaption></figure>
 <p>Nếu <code>&lt;điều kiện&gt;</code> đúng thì thực hiện <code>&lt;khối lệnh 1&gt;</code>, ngược lại thực hiện <code>&lt;khối lệnh 2&gt;</code>. Ví dụ in giá trị tuyệt đối của hiệu hai số a, b:</p>
 <pre><code>if a &gt; b:
     print(a - b)
@@ -130,6 +139,7 @@ else:
 <ol>
   <li>Mỗi biểu thức có giá trị True hay False: <code>100%4 == 0</code>; <code>111//5 != 20 or 20%3 != 0</code>?</li>
   <li>Viết biểu thức lôgic: a) x nằm trong khoảng (0; 10); b) y nằm ngoài đoạn [1; 2]; c) z nằm trong đoạn [0; 1] hoặc [5; 10].</li>
+  <li>Luyện tập 2 (SGK): tìm vài giá trị m, n thoả mãn: a) <code>100%m == 0 and n%5 != 0</code>; b) <code>m%100 == 0 and m%400 != 0</code>; c) <code>n%3 == 0 or (n%3 != 0 and n%4 == 0)</code>.</li>
   <li>Đoạn chương trình sau làm gì?<pre><code>k = int(input("Nhập một số nguyên dương: "))
 if k &lt;= 0:
     print("Bạn nhập sai rồi!")</code></pre></li>
@@ -137,6 +147,7 @@ if k &lt;= 0:
 <details class="goi-y"><summary>Xem đáp án</summary><ol>
   <li>Cả hai đều True (111//5 = 22 khác 20).</li>
   <li>a) <code>0 &lt; x and x &lt; 10</code>; b) <code>y &lt; 1 or y &gt; 2</code>; c) <code>(0 &lt;= z and z &lt;= 1) or (5 &lt;= z and z &lt;= 10)</code>.</li>
+  <li>Ví dụ: a) m = 20, n = 7; b) m = 100 (hoặc 200, 300, 500); c) n = 9 hoặc n = 8 (n chia hết cho 3 hoặc cho 4).</li>
   <li>Nhập số nguyên k; nếu k không dương (k ≤ 0) thì báo "Bạn nhập sai rồi!", nếu k dương thì không in gì.</li>
 </ol></details>
 

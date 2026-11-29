@@ -36,6 +36,12 @@ table { border-collapse: collapse; width: 100%; margin: 10px 0; background: var(
 .bang { overflow-x: auto; }
 th, td { border: 1px solid var(--vien); padding: 6px 10px; text-align: left; vertical-align: top; }
 th { background: var(--tin-nhat); }
+figure.hinh { margin: 14px 0; text-align: center; }
+figure.hinh img { max-width: 100%; height: auto; border: 1px solid var(--vien); border-radius: 10px; background: #fbf8f1; }
+figure.hinh figcaption { font-size: 14px; color: var(--mo); margin-top: 4px; }
+.hoat-dong { background: var(--tin-nhat); border-radius: 10px; padding: 10px 16px; margin: 12px 0; }
+.hoat-dong b:first-child { color: var(--tin); }
+.khoi-dong { background: #eef0fb; border-radius: 10px; padding: 10px 16px; margin: 12px 0; }
 .trang-sgk { color: var(--mo); font-size: 14px; }
 /* Ô chạy Python */
 .py { background: var(--trang); border: 1px solid var(--vien); border-radius: 10px; padding: 12px; margin: 14px 0; }
