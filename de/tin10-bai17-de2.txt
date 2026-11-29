@@ -1,0 +1,207 @@
+Thời gian: 35
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Python, một biến được tạo ra khi nào?
+*A. Khi thực hiện lệnh gán giá trị cho biến đó lần đầu tiên.
+B. Khi khai báo kiểu dữ liệu cho biến bằng một từ khoá trước khi dùng.
+C. Khi in biến đó ra màn hình bằng lệnh print.
+D. Khi khởi động môi trường lập trình Python.
+Lời giải: Biến trong Python được tạo ra khi thực hiện lệnh gán; kiểu dữ liệu của biến được xác định lúc gán, không cần khai báo trước.
+
+Câu 2. Phát biểu nào dưới đây về quy tắc đặt tên biến trong Python là đúng?
+A. Tên biến có thể bắt đầu bằng chữ số.
+B. Tên biến có thể chứa dấu cách.
+*C. Tên biến phân biệt chữ hoa và chữ thường.
+D. Tên biến có thể chứa các kí tự đặc biệt như @, #, &.
+Lời giải: Tên biến chỉ gồm chữ cái tiếng Anh, chữ số và dấu gạch dưới, không bắt đầu bằng chữ số và có phân biệt chữ hoa, chữ thường.
+
+Câu 3. Tên biến nào dưới đây KHÔNG hợp lệ trong Python?
+A. `hoTen`
+B. `ten_lop`
+C. `_x1`
+*D. `lop 10`
+Lời giải: Tên biến không được chứa dấu cách nên `lop 10` không hợp lệ. Các tên còn lại chỉ gồm chữ cái, chữ số, dấu gạch dưới và không bắt đầu bằng chữ số.
+
+Câu 4. Từ nào dưới đây là từ khoá của Python?
+A. `bien`
+*B. `while`
+C. `dem`
+D. `tong`
+Lời giải: while là từ khoá của Python, không được dùng làm tên biến. Các từ còn lại không phải từ khoá nên có thể làm tên biến.
+
+Câu 5. Trong Python, phép toán `//` dùng để
+*A. lấy thương nguyên của phép chia.
+B. lấy số dư của phép chia nguyên.
+C. tính luỹ thừa.
+D. chia và luôn cho kết quả là số thực.
+Lời giải: Phép // lấy thương nguyên, phép % lấy số dư, phép ** là luỹ thừa, phép / là phép chia cho kết quả số thực.
+
+Câu 6. Trong các phép toán sau, phép toán nào có thứ tự ưu tiên cao nhất?
+A. `*`
+B. `+`
+*C. `**`
+D. `%`
+Lời giải: Phép luỹ thừa ** được ưu tiên cao nhất; tiếp theo là *, /, //, %; cuối cùng là +, -.
+
+Câu 7. Lệnh `print(23 // 4, 23 % 4)` in ra kết quả nào?
+A. `5.75 3`
+*B. `5 3`
+C. `3 5`
+D. `5 4`
+Lời giải: 23 = 4 × 5 + 3 nên 23 // 4 = 5 và 23 % 4 = 3.
+
+Câu 8. Lệnh `print(2 ** 2 ** 3)` in ra kết quả nào?
+A. `64`
+B. `12`
+C. `128`
+*D. `256`
+Lời giải: Phép luỹ thừa thực hiện từ phải sang trái: 2 ** 2 ** 3 = 2 ** (2 ** 3) = 2 ** 8 = 256.
+
+Câu 9. Chương trình sau in ra kết quả nào?
+```python
+x, y = 9, 2
+print(x / y + 1)
+```
+A. `5`
+*B. `5.5`
+C. `4.5`
+D. `6`
+Lời giải: Phép / cho kết quả số thực: 9 / 2 = 4.5; 4.5 + 1 = 5.5.
+
+Câu 10. Chương trình sau in ra kết quả nào?
+```python
+x = 5
+y = x + 2
+x = y * 2
+z = x - y
+print(z)
+```
+*A. `7`
+B. `3`
+C. `9`
+D. `14`
+Lời giải: y = 5 + 2 = 7; x = 7 * 2 = 14; z = 14 - 7 = 7.
+
+Câu 11. Lệnh `print("ha" * 3)` in ra kết quả nào?
+A. `ha3`
+B. `ha ha ha`
+*C. `hahaha`
+D. `ha`
+Lời giải: Phép * với số nguyên 3 lặp xâu "ha" 3 lần, không thêm dấu cách: hahaha.
+
+Câu 12. Lệnh nào dưới đây hoán đổi giá trị của hai biến m và n?
+A. `m = n`
+B. `m, n = m, n`
+C. `n = m`
+*D. `m, n = n, m`
+Lời giải: Lệnh gán đồng thời m, n = n, m gán giá trị cũ của n cho m và giá trị cũ của m cho n, nên hai biến đổi giá trị cho nhau.
+
+Câu 13. Lệnh `print(20 - 3 * 2 ** 3 // 4 + 1)` in ra kết quả nào?
+A. `13`
+*B. `15`
+C. `15.0`
+D. `8`
+Lời giải: 2 ** 3 = 8; 3 * 8 = 24; 24 // 4 = 6; 20 - 6 + 1 = 15. Phép // trên hai số nguyên cho số nguyên nên kết quả là 15, không phải 15.0.
+
+Câu 14. Lệnh `print(-9 // 4, -9 % 4)` in ra kết quả nào?
+A. `-2 -1`
+B. `-2 1`
+C. `-3 -3`
+*D. `-3 3`
+Lời giải: -9 / 4 = -2.25, phép // làm tròn xuống nên -9 // 4 = -3. Số dư: -9 - 4 × (-3) = 3.
+
+Câu 15. Lệnh `print("10" + "0" * 3 + "1")` in ra kết quả nào?
+*A. `100001`
+B. `1000001`
+C. `13`
+D. Báo lỗi TypeError.
+Lời giải: Phép * thực hiện trước: "0" * 3 = "000". Nối các xâu: "10" + "000" + "1" = "100001".
+
+Câu 16. Chương trình sau tính chu vi và diện tích hình chữ nhật. Chương trình in ra kết quả nào?
+```python
+a, b = 6, 2.5
+cv = (a + b) * 2
+dt = a * b
+print(cv, dt)
+```
+A. `17 15`
+B. `17.0 15`
+C. `17 15.0`
+*D. `17.0 15.0`
+Lời giải: Biểu thức có cả số thực và số nguyên thì kết quả là số thực: cv = 8.5 * 2 = 17.0; dt = 6 * 2.5 = 15.0.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho chương trình sau:
+```python
+x, y, z = 2, 5, 3
+x = x + y * z
+y = x // 4
+z = x % 4
+print(x, y, z)
+```
+a) Lệnh đầu tiên gán x = 2, y = 5, z = 3. (Đ)
+b) Sau lệnh thứ hai, x có giá trị 21. (S)
+c) Sau lệnh thứ ba và thứ tư, y nhận giá trị 4 và z nhận giá trị 1. (Đ)
+d) Chương trình in ra `17 4.25 1`. (S)
+Lời giải: Lệnh thứ hai: phép nhân thực hiện trước, x = 2 + 5 * 3 = 17 (không phải 21). y = 17 // 4 = 4; z = 17 % 4 = 1. Chương trình in ra 17 4 1.
+
+Câu 2. Xét các lệnh Python sau, mỗi lệnh được chạy riêng.
+a) Lệnh `if = 5` bị báo lỗi SyntaxError vì `if` là từ khoá. (Đ)
+b) Lệnh `2x = 7` chạy được vì tên biến được phép bắt đầu bằng chữ số. (S)
+c) Sau lệnh `x, y = 1, 2, 3` thì x nhận giá trị 1 và y nhận giá trị 2. (S)
+d) Lệnh `_if = 5` chạy được, không báo lỗi. (Đ)
+Lời giải: if là từ khoá nên không đặt tên biến được. Tên biến không được bắt đầu bằng chữ số. Trong lệnh gán đồng thời, số biến bên trái phải bằng số giá trị bên phải, ở đây 2 biến nhưng 3 giá trị nên Python báo lỗi (ValueError), x và y không được gán. _if khác từ khoá if nên là tên biến hợp lệ.
+
+Câu 3. Cho chương trình sau:
+```python
+ten = "An"
+tuoi = 16
+print("Bạn", ten, "năm nay", tuoi, "tuổi")
+```
+a) Biến ten có kiểu xâu kí tự, biến tuoi có kiểu số nguyên. (Đ)
+b) Chương trình in ra `Bạn An năm nay 16 tuổi`. (Đ)
+c) Nếu thay lệnh print bằng `print("Bạn " + ten + " năm nay " + tuoi + " tuổi")` thì Python báo lỗi TypeError. (Đ)
+d) Lệnh `print(ten * 2)` in ra `An An`. (S)
+Lời giải: print in các giá trị cách nhau một dấu cách nên in ra Bạn An năm nay 16 tuổi. Không thể cộng xâu với số (tuoi là số nguyên) nên báo lỗi TypeError. ten * 2 = "AnAn", không có dấu cách.
+
+Câu 4. Xét giá trị của các biểu thức Python sau.
+a) Biểu thức `17 % 5 * 2` có giá trị 4. (Đ)
+b) Biểu thức `10 - 4 - 3` có giá trị 9. (S)
+c) Biểu thức `12 / 4 * 3` có giá trị 1.0. (S)
+d) Biểu thức `5 + 3 * 2 ** 2` có giá trị 17. (Đ)
+Lời giải: Các phép cùng mức ưu tiên thực hiện từ trái sang phải: 17 % 5 = 2, 2 * 2 = 4; 10 - 4 = 6, 6 - 3 = 3; 12 / 4 = 3.0, 3.0 * 3 = 9.0. Với 5 + 3 * 2 ** 2: 2 ** 2 = 4, 3 * 4 = 12, 5 + 12 = 17.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Lệnh `print((20 - 14 // 3) ** 2 // 8)` in ra số nào?
+Đáp án: 32
+Lời giải: 14 // 3 = 4; 20 - 4 = 16; 16 ** 2 = 256; 256 // 8 = 32.
+
+Câu 2. Chương trình sau in ra số nào?
+```python
+x, y = 4, 9
+x, y = y - x, x + y
+print(x * y)
+```
+Đáp án: 65
+Lời giải: Vế phải được tính trước với x = 4, y = 9: y - x = 5, x + y = 13. Sau đó x = 5, y = 13 nên x * y = 65.
+
+Câu 3. Chương trình sau in ra số nào?
+```python
+a = 3
+b = a ** 2 + 1
+a = b % 3 + a * b
+print(a)
+```
+Đáp án: 31
+Lời giải: b = 9 + 1 = 10; a = 10 % 3 + 3 * 10 = 1 + 30 = 31.
+
+Câu 4. Chương trình sau đổi số giây ss ra giờ, phút, giây. Chương trình in ra số nào?
+```python
+ss = 5000
+gio = ss // 3600
+phut = ss % 3600 // 60
+giay = ss % 60
+print(phut)
+```
+Đáp án: 23
+Lời giải: 5000 % 3600 = 1400; 1400 // 60 = 23 (vì 60 × 23 = 1380). Vậy phut = 23.

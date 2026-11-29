@@ -1,0 +1,218 @@
+Thời gian: 35
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Python, biến là gì?
+A. Một từ khoá đặc biệt của ngôn ngữ lập trình.
+*B. Tên của một vùng nhớ dùng để lưu giá trị, giá trị này có thể thay đổi khi chạy chương trình.
+C. Một giá trị cố định, không thay đổi trong suốt chương trình.
+D. Một lệnh dùng để in dữ liệu ra màn hình.
+Lời giải: Biến là tên (định danh) của một vùng nhớ lưu giá trị; giá trị của biến có thể thay đổi khi thực hiện chương trình.
+
+Câu 2. Cú pháp tổng quát của lệnh gán trong Python là
+*A. `biến = biểu thức`
+B. `biểu thức = biến`
+C. `biến == biểu thức`
+D. `biến => biểu thức`
+Lời giải: Lệnh gán có dạng biến = biểu thức: Python tính giá trị biểu thức bên phải rồi gán cho biến bên trái. Dấu == không phải là dấu của lệnh gán.
+
+Câu 3. Tên biến nào dưới đây hợp lệ trong Python?
+A. `2so`
+B. `so hoc`
+*C. `_tong2`
+D. `diem#1`
+Lời giải: Tên biến chỉ gồm chữ cái tiếng Anh, chữ số và dấu gạch dưới, không bắt đầu bằng chữ số. `2so` bắt đầu bằng chữ số, `so hoc` có dấu cách, `diem#1` có kí tự #.
+
+Câu 4. Tên nào dưới đây KHÔNG được dùng làm tên biến trong Python?
+A. `Tong`
+B. `imports`
+C. `_import`
+*D. `import`
+Lời giải: `import` là từ khoá của Python nên không được đặt tên biến trùng với nó. Các tên còn lại khác từ khoá nên hợp lệ.
+
+Câu 5. Trong Python, phép toán nào dùng để lấy số dư của phép chia nguyên?
+A. `//`
+*B. `%`
+C. `/`
+D. `**`
+Lời giải: Phép % lấy số dư, phép // lấy thương nguyên, phép / là phép chia, phép ** là luỹ thừa.
+
+Câu 6. Theo SGK, các phép toán dùng được với dữ liệu kiểu xâu kí tự là
+A. `+` và `-`
+B. `*` và `/`
+*C. `+` và `*`
+D. `-` và `%`
+Lời giải: Với xâu kí tự, phép + dùng để nối xâu, phép * với một số nguyên n dùng để lặp xâu n lần.
+
+Câu 7. Lệnh `print(17 // 5, 17 % 5)` in ra kết quả nào?
+A. `3.4 2`
+B. `2 3`
+C. `3 3`
+*D. `3 2`
+Lời giải: 17 = 5 × 3 + 2 nên 17 // 5 = 3 (thương nguyên) và 17 % 5 = 2 (số dư). Hai giá trị được in cách nhau một dấu cách.
+
+Câu 8. Lệnh `print(2 ** 3 ** 2)` in ra kết quả nào?
+A. `64`
+*B. `512`
+C. `36`
+D. `12`
+Lời giải: Phép luỹ thừa thực hiện từ phải sang trái: 2 ** 3 ** 2 = 2 ** (3 ** 2) = 2 ** 9 = 512.
+
+Câu 9. Chương trình sau in ra kết quả nào?
+```python
+x = 9
+y = 4
+z = x / y
+print(z)
+```
+A. `2`
+*B. `2.25`
+C. `2.0`
+D. `1`
+Lời giải: Phép / cho kết quả là số thực: 9 / 4 = 2.25.
+
+Câu 10. Chương trình sau in ra kết quả nào?
+```python
+x = 3
+x = x * 2 + 1
+x = x - 4
+print(x)
+```
+A. `7`
+B. `10`
+*C. `3`
+D. `6`
+Lời giải: Sau lệnh thứ hai x = 3 * 2 + 1 = 7; sau lệnh thứ ba x = 7 - 4 = 3.
+
+Câu 11. Chương trình sau in ra kết quả nào?
+```python
+a, b = 5, 8
+a, b = b, a
+print(a, b)
+```
+*A. `8 5`
+B. `5 8`
+C. `8 8`
+D. `5 5`
+Lời giải: Lệnh gán đồng thời a, b = b, a hoán đổi giá trị hai biến: a nhận 8, b nhận 5.
+
+Câu 12. Lệnh nào dưới đây khi chạy sẽ bị Python báo lỗi?
+A. `x = "12" + "3"`
+B. `x = "12" * 3`
+C. `x = 12 + 3`
+*D. `x = "12" + 3`
+Lời giải: Không thể cộng một xâu kí tự với một số nên lệnh x = "12" + 3 bị báo lỗi TypeError. Các lệnh còn lại đúng: nối hai xâu, lặp xâu 3 lần, cộng hai số.
+
+Câu 13. Lệnh `print(3 + 4 * 2 ** 2 - 10 // 3)` in ra kết quả nào?
+*A. `16`
+B. `25`
+C. `13`
+D. `17`
+Lời giải: Tính luỹ thừa trước: 2 ** 2 = 4; rồi 4 * 4 = 16 và 10 // 3 = 3; cuối cùng 3 + 16 - 3 = 16.
+
+Câu 14. Lệnh `print(-7 // 2, -7 % 2)` in ra kết quả nào?
+A. `-3 -1`
+B. `-3 1`
+*C. `-4 1`
+D. `-4 -1`
+Lời giải: Phép // lấy phần nguyên làm tròn xuống: -7 / 2 = -3.5 nên -7 // 2 = -4. Số dư: -7 - 2 × (-4) = 1.
+
+Câu 15. Chương trình sau in ra kết quả nào?
+```python
+s = "ab"
+t = s * 2 + "c" * 3
+print(t)
+```
+A. `abcabc`
+*B. `ababccc`
+C. `abccc`
+D. `abababccc`
+Lời giải: s * 2 = "abab", "c" * 3 = "ccc"; nối lại được "ababccc".
+
+Câu 16. Chương trình sau đổi số giây ss ra giờ, phút, giây. Chương trình in ra kết quả nào?
+```python
+ss = 3725
+h = ss // 3600
+m = ss % 3600 // 60
+s = ss % 60
+print(h, m, s)
+```
+A. `1 5 2`
+B. `1 62 5`
+*C. `1 2 5`
+D. `1 2 125`
+Lời giải: h = 3725 // 3600 = 1; ss % 3600 = 125, 125 // 60 = 2 nên m = 2; s = 3725 % 60 = 5.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho chương trình sau:
+```python
+x = y = 4
+x = x + y
+y = x // 3
+print(x, y)
+```
+a) Lệnh đầu tiên gán cùng giá trị 4 cho cả hai biến x và y. (Đ)
+b) Sau lệnh thứ hai, giá trị của y cũng thay đổi thành 8. (S)
+c) Sau lệnh thứ ba, y nhận giá trị là một số thực. (S)
+d) Chương trình in ra `8 2`. (Đ)
+Lời giải: x = y = 4 gán 4 cho cả x và y. Lệnh thứ hai chỉ thay đổi x thành 8, y vẫn là 4. Lệnh thứ ba: y = 8 // 3 = 2 là số nguyên. Chương trình in ra 8 2.
+
+Câu 2. Xét các phát biểu sau về cách đặt tên biến trong Python.
+a) `diem_TB` là tên biến hợp lệ. (Đ)
+b) `10A1` là tên biến hợp lệ. (S)
+c) `Tong` và `tong` là hai tên biến khác nhau. (Đ)
+d) Có thể đặt tên biến là `for` vì đây là một từ tiếng Anh thông thường. (S)
+Lời giải: diem_TB chỉ gồm chữ cái và dấu gạch dưới nên hợp lệ. 10A1 bắt đầu bằng chữ số nên không hợp lệ. Python phân biệt chữ hoa và chữ thường. for là từ khoá nên không được dùng làm tên biến.
+
+Câu 3. Trong Python, sau lệnh gán `a, b = 10, 4`, xét giá trị của các biểu thức sau.
+a) Biểu thức `a / b` có giá trị 2.5. (Đ)
+b) Biểu thức `a // b` có giá trị 2.5. (S)
+c) Biểu thức `a % b` có giá trị 2. (Đ)
+d) Biểu thức `(a - b) ** 2 // 4` có giá trị là số thực 9.0. (S)
+Lời giải: 10 / 4 = 2.5; 10 // 4 = 2 (thương nguyên); 10 % 4 = 2. (10 - 4) ** 2 // 4 = 36 // 4 = 9, là số nguyên, không phải 9.0.
+
+Câu 4. Cho chương trình sau:
+```python
+s1 = "Tin"
+s2 = "học"
+s3 = s1 + " " + s2
+print(s3 * 2)
+```
+a) Phép + trên hai xâu kí tự dùng để nối hai xâu. (Đ)
+b) Biến s3 có giá trị là xâu "Tin học". (Đ)
+c) Chương trình in ra `Tin học Tin học`. (S)
+d) Nếu thêm lệnh `print(s1 * 3)` thì kết quả in ra là `TinTinTin`. (Đ)
+Lời giải: s3 = "Tin" + " " + "học" = "Tin học". s3 * 2 lặp xâu 2 lần, không thêm dấu cách ở giữa nên in ra Tin họcTin học. s1 * 3 = "TinTinTin".
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Lệnh `print((15 - 9 // 2) ** 2 - 3)` in ra số nào?
+Đáp án: 118
+Lời giải: 9 // 2 = 4; 15 - 4 = 11; 11 ** 2 = 121; 121 - 3 = 118.
+
+Câu 2. Chương trình sau in ra số nào?
+```python
+a, b = 2, 3
+a, b = a + b, a * b
+print(a + b)
+```
+Đáp án: 11
+Lời giải: Ở lệnh gán đồng thời, vế phải được tính trước với a = 2, b = 3: a + b = 5, a * b = 6. Sau đó a = 5, b = 6 nên a + b = 11.
+
+Câu 3. Chương trình sau in ra số nào?
+```python
+x = 7
+y = x ** 2 - 9
+x = x // 2 + y
+print(x)
+```
+Đáp án: 43
+Lời giải: y = 49 - 9 = 40; x = 7 // 2 + 40 = 3 + 40 = 43.
+
+Câu 4. Chương trình sau đổi số giây ss ra số ngày và số giờ. Chương trình in ra số nào?
+```python
+ss = 200000
+ngay = ss // 86400
+gio = ss % 86400 // 3600
+print(gio)
+```
+Đáp án: 7
+Lời giải: 200000 = 86400 × 2 + 27200 nên ss % 86400 = 27200; 27200 // 3600 = 7 (vì 3600 × 7 = 25200).

@@ -1,0 +1,184 @@
+Thời gian: 35
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Loại ngôn ngữ lập trình nào có câu lệnh gần với ngôn ngữ tự nhiên nhất, nên chương trình dễ viết, dễ hiểu nhất?
+A. Ngôn ngữ máy.
+B. Hợp ngữ.
+*C. Ngôn ngữ lập trình bậc cao.
+D. Ngôn ngữ chỉ gồm các dãy số nhị phân.
+Lời giải: Ngôn ngữ lập trình bậc cao có câu lệnh gần ngôn ngữ tự nhiên. Ngôn ngữ máy (dãy số nhị phân) và hợp ngữ (từ viết tắt) đều khó viết, khó hiểu.
+
+Câu 2. Muốn máy tính thực hiện được một chương trình viết bằng ngôn ngữ lập trình bậc cao thì chương trình đó cần
+*A. được dịch sang ngôn ngữ máy nhờ chương trình dịch.
+B. được dịch sang hợp ngữ rồi máy thực hiện hợp ngữ trực tiếp.
+C. không cần dịch vì máy tính hiểu trực tiếp ngôn ngữ bậc cao.
+D. được viết lại hoàn toàn bằng tay thành dãy số nhị phân.
+Lời giải: Máy tính chỉ hiểu ngôn ngữ máy, nên chương trình viết bằng ngôn ngữ bậc cao phải được chương trình dịch chuyển sang ngôn ngữ máy.
+
+Câu 3. Ngôn ngữ lập trình Python do ai tạo ra?
+A. Alan Turing.
+*B. Guido van Rossum.
+C. Bill Gates.
+D. Charles Babbage.
+Lời giải: Python do Guido van Rossum (người Hà Lan) tạo ra, ra mắt lần đầu năm 1991.
+
+Câu 4. Trong chế độ gõ lệnh trực tiếp của Python, dấu nhắc (nơi bắt đầu nhập lệnh) là kí hiệu nào?
+*A. `>>>`
+B. `#`
+C. `<<<`
+D. `//`
+Lời giải: Dấu nhắc của Python là `>>>`; gõ lệnh sau dấu nhắc rồi nhấn Enter để thực hiện.
+
+Câu 5. Trong chương trình Python, kí hiệu nào dùng để bắt đầu một dòng chú thích?
+A. `//`
+B. `>>>`
+*C. `#`
+D. `/*`
+Lời giải: Kí hiệu `#` là vị trí bắt đầu dòng chú thích; Python không thực hiện phần chú thích.
+
+Câu 6. Tệp chương trình Python (ví dụ chương trình đầu tiên tên Bai1) được lưu với phần mở rộng nào?
+A. .doc
+B. .exe
+C. .pas
+*D. .py
+Lời giải: Tệp chương trình Python có phần mở rộng .py, ví dụ Bai1.py.
+
+Câu 7. Khẳng định nào sau đây về hai chế độ làm việc của Python là đúng?
+*A. Chế độ gõ lệnh trực tiếp thích hợp để tính toán, kiểm tra nhanh các lệnh; chế độ soạn thảo dùng để viết chương trình nhiều dòng lệnh.
+B. Chế độ soạn thảo chỉ cho phép viết một dòng lệnh duy nhất.
+C. Ở chế độ gõ lệnh trực tiếp phải lưu tệp trước rồi lệnh mới được thực hiện.
+D. Chế độ gõ lệnh trực tiếp không thực hiện được lệnh print().
+Lời giải: Chế độ gõ lệnh trực tiếp: gõ lệnh sau dấu nhắc, nhấn Enter là thực hiện ngay, dùng để tính toán, kiểm tra nhanh. Chế độ soạn thảo: viết chương trình nhiều dòng, lưu tệp rồi chạy.
+
+Câu 8. Ở chế độ gõ lệnh trực tiếp, gõ `5/2` rồi nhấn Enter thì Python cho kết quả nào?
+A. 2
+*B. 2.5
+C. 3
+D. 2.0
+Lời giải: Phép chia / cho kết quả là số thực: 5/2 = 2.5.
+
+Câu 9. Ở chế độ gõ lệnh trực tiếp, gõ `"học sinh lớp 10"` rồi nhấn Enter thì Python hiện kết quả nào?
+A. `học sinh lớp 10`
+*B. `'học sinh lớp 10'`
+C. `10`
+D. Báo lỗi vì không có lệnh print().
+Lời giải: Python nhận biết dữ liệu giữa cặp nháy là xâu kí tự và hiện lại xâu đó trong cặp nháy đơn: 'học sinh lớp 10'.
+
+Câu 10. Ở chế độ gõ lệnh trực tiếp, gõ `12 + 1.5` rồi nhấn Enter. Kết quả nhận được có kiểu dữ liệu nào?
+*A. Số thực.
+B. Số nguyên.
+C. Xâu kí tự.
+D. Không có kết quả vì Python báo lỗi.
+Lời giải: 12 + 1.5 = 13.5, có phần thập phân nên là số thực.
+
+Câu 11. Lệnh `print(7, 2.5 + 1.5, "Việt Nam")` in ra màn hình dòng nào?
+A. `7 4 Việt Nam`
+B. `7,4.0,Việt Nam`
+*C. `7 4.0 Việt Nam`
+D. `74.0Việt Nam`
+Lời giải: print() in các giá trị trên một dòng, cách nhau một dấu cách; 2.5 + 1.5 = 4.0 (số thực).
+
+Câu 12. Ở chế độ gõ lệnh trực tiếp, lệnh nào sau đây bị Python báo lỗi cú pháp (SyntaxError)?
+A. `3 + 5`
+*B. `3 + * 5`
+C. `3 * 5`
+D. `3 - 5`
+Lời giải: Trong `3 + * 5` có hai phép toán liền nhau, thiếu số ở giữa, nên Python báo lỗi cú pháp.
+
+Câu 13. Lệnh `print("2 + 3*4 =", 2 + 3*4)` in ra màn hình dòng nào?
+A. `2 + 3*4 = 20`
+B. `14`
+C. `2 + 3*4 =14`
+*D. `2 + 3*4 = 14`
+Lời giải: Phần trong cặp nháy được in nguyên văn; biểu thức 2 + 3*4 được tính (nhân trước, cộng sau) bằng 14; hai giá trị cách nhau một dấu cách.
+
+Câu 14. Lệnh `print(10 + 6/2)` in ra số nào?
+A. 8.0
+B. 13
+*C. 13.0
+D. 8
+Lời giải: Chia trước: 6/2 = 3.0 (phép / luôn cho số thực), rồi 10 + 3.0 = 13.0.
+
+Câu 15. Lệnh nào sau đây in ra màn hình đúng dòng chữ: Bạn Lan năm nay 15 tuổi
+*A. `print("Bạn Lan năm nay", 15, "tuổi")`
+B. `print(Bạn Lan năm nay 15 tuổi)`
+C. `print("Bạn Lan năm nay" 15 "tuổi")`
+D. `print("Bạn Lan năm nay", "15", tuổi)`
+Lời giải: Các giá trị trong print() phải cách nhau bằng dấu phẩy, chữ phải đặt trong cặp nháy; khi in, các giá trị cách nhau một dấu cách.
+
+Câu 16. Lệnh nào sau đây chạy KHÔNG bị báo lỗi?
+A. `print("Bạn tên là "Việt Anh"")`
+B. `print("Bạn tên là Việt Anh')`
+*C. `print('Bạn tên là "Việt Anh"')`
+D. `print(Bạn tên là Việt Anh)`
+Lời giải: Xâu đặt giữa cặp nháy đơn thì bên trong được chứa nháy kép. Phương án dùng nháy kép bên trong nháy kép làm xâu bị ngắt sớm; phương án mở nháy kép đóng nháy đơn không khớp; phương án không có nháy thì Python không hiểu là xâu.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Các nhận định sau về ngôn ngữ lập trình là đúng hay sai?
+a) Câu lệnh viết bằng ngôn ngữ máy là các dãy số nhị phân nên khó viết, khó hiểu. (Đ)
+b) Hợp ngữ có câu lệnh gần với ngôn ngữ tự nhiên hơn ngôn ngữ lập trình bậc cao. (S)
+c) Java, C/C++, Python là các ngôn ngữ lập trình bậc cao thông dụng. (Đ)
+d) Máy tính hiểu và thực hiện trực tiếp chương trình viết bằng ngôn ngữ bậc cao mà không cần chương trình dịch. (S)
+Lời giải: a) đúng. b) sai: hợp ngữ dùng từ viết tắt, khó hiểu hơn ngôn ngữ bậc cao. c) đúng. d) sai: chương trình viết bằng ngôn ngữ bậc cao phải được dịch sang ngôn ngữ máy.
+
+Câu 2. Các nhận định sau về ngôn ngữ lập trình Python là đúng hay sai?
+a) Python do Guido van Rossum tạo ra và ra mắt lần đầu năm 1991. (Đ)
+b) Python chỉ chạy được trên máy tính dùng một hệ điều hành nhất định. (S)
+c) Python là mã nguồn mở và có nhiều thư viện hỗ trợ như trí tuệ nhân tạo, phân tích dữ liệu, kĩ thuật robot. (Đ)
+d) Python có cú pháp phức tạp nên ít được dùng trong giáo dục. (S)
+Lời giải: a) đúng. b) sai: môi trường Python không phụ thuộc hệ điều hành, chạy trên máy tính, điện thoại thông minh, robot giáo dục... c) đúng. d) sai: Python có cú pháp đơn giản, được dùng phổ biến trong nghiên cứu và giáo dục.
+
+Câu 3. Bạn An mở chế độ soạn thảo của Python, gõ chương trình sau, lưu tệp rồi chạy.
+```python
+# Chương trình của An
+print("Xin chào!")
+print(4 + 3*2)
+```
+a) Dòng đầu tiên là dòng chú thích, Python không thực hiện dòng này. (Đ)
+b) Để mở cửa sổ soạn thảo chương trình mới, An chọn File/New File. (Đ)
+c) Chương trình in ra hai dòng: dòng thứ nhất là Xin chào!, dòng thứ hai là 14. (S)
+d) Sau khi lưu tệp, An nhấn tổ hợp phím Ctrl + S để chạy chương trình. (S)
+Lời giải: a) đúng, dòng bắt đầu bằng # là chú thích. b) đúng. c) sai: 4 + 3*2 = 4 + 6 = 10 nên dòng thứ hai là 10. d) sai: Ctrl + S dùng để lưu tệp; chạy chương trình bằng Run/Run Module hoặc phím F5.
+
+Câu 4. Bạn Bình lần lượt gõ các lệnh sau ở chế độ gõ lệnh trực tiếp (mỗi lệnh gõ sau dấu nhắc rồi nhấn Enter).
+```python
+3 + 7
+12*5
+7/2
+"lớp 10A"
+```
+a) Lệnh `3 + 7` cho kết quả 10, là số nguyên. (Đ)
+b) Lệnh `7/2` cho kết quả 3. (S)
+c) Lệnh `"lớp 10A"` cho kết quả là một xâu kí tự. (Đ)
+d) Lệnh `12*5` cho kết quả 60.0 vì có phép nhân. (S)
+Lời giải: a) đúng. b) sai: phép / cho số thực, 7/2 = 3.5. c) đúng, dữ liệu trong cặp nháy là xâu kí tự. d) sai: nhân hai số nguyên cho số nguyên 60.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+
+Câu 1. Lệnh `print(2 + 3*4 - 6/3)` in ra số nào?
+Đáp án: 12
+Lời giải: 3*4 = 12; 6/3 = 2.0; 2 + 12 - 2.0 = 12.0. Máy in ra 12.0, tức là số 12.
+
+Câu 2. Lệnh `print(20 - 9/2)` in ra số nào?
+Đáp án: 15.5
+Lời giải: Chia trước: 9/2 = 4.5; 20 - 4.5 = 15.5.
+
+Câu 3. Khi chạy chương trình sau, dòng thứ hai in ra màn hình là số nào?
+```python
+# In ra hai kết quả
+print("Tổng:", 15 + 27)
+print(100 - 4*12)
+```
+Đáp án: 52
+Lời giải: Dòng chú thích không được in. Dòng thứ nhất in Tổng: 42. Dòng thứ hai: 4*12 = 48; 100 - 48 = 52.
+
+Câu 4. Khi chạy chương trình sau, màn hình in ra số nào?
+```python
+# Tính tích các số lẻ
+print(1*3*5*7)
+# print(1000)
+```
+Đáp án: 105
+Lời giải: Dòng thứ ba bắt đầu bằng # nên là chú thích, không được thực hiện. Chương trình chỉ in 1*3*5*7 = 105.

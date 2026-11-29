@@ -1,0 +1,217 @@
+Thời gian: 35
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Các lệnh vào ra đơn giản của Python gồm những lệnh nào?
+*A. `input()` và `print()`
+B. `int()` và `float()`
+C. `type()` và `str()`
+D. `input()` và `type()`
+Lời giải: Lệnh `input()` đưa dữ liệu vào, lệnh `print()` đưa dữ liệu ra; `int()`, `float()`, `str()` là lệnh chuyển đổi kiểu, `type()` là lệnh nhận biết kiểu.
+
+Câu 2. Lệnh `input()` nhập dữ liệu từ thiết bị vào chuẩn, thường là thiết bị nào?
+*A. Bàn phím
+B. Màn hình
+C. Loa
+D. Máy in
+Lời giải: Thiết bị vào chuẩn thường là bàn phím; màn hình, loa, máy in là thiết bị ra.
+
+Câu 3. Kiểu dữ liệu `str` trong Python là kiểu nào?
+A. Số nguyên
+B. Số thực
+*C. Xâu kí tự
+D. Lôgic
+Lời giải: `int` là số nguyên, `float` là số thực, `str` là xâu kí tự, `bool` là lôgic.
+
+Câu 4. Lệnh nào dùng để chuyển đổi dữ liệu kiểu khác thành xâu kí tự?
+A. `int()`
+B. `float()`
+*C. `str()`
+D. `type()`
+Lời giải: Lệnh `str()` chuyển đổi các kiểu dữ liệu khác thành xâu kí tự, ví dụ `str(12.567)` cho '12.567'.
+
+Câu 5. Theo SGK, lệnh `int()` có chức năng nào sau đây?
+*A. Chuyển đổi số thực hoặc xâu chứa số nguyên thành số nguyên
+B. Chuyển đổi mọi xâu kí tự thành số nguyên
+C. Làm tròn số thực đến số nguyên gần nhất
+D. Nhập một số nguyên từ bàn phím
+Lời giải: `int()` chỉ chuyển được số thực hoặc xâu chứa số nguyên; nó bỏ phần thập phân chứ không làm tròn, và tự nó không nhập dữ liệu.
+
+Câu 6. Kết quả của một biểu thức so sánh, ví dụ `3 > 2`, thuộc kiểu dữ liệu nào?
+A. `int`
+B. `str`
+*C. `bool`
+D. `float`
+Lời giải: Biểu thức so sánh chỉ nhận giá trị True hoặc False, thuộc kiểu lôgic `bool`.
+
+Câu 7. Lệnh `type("3.5")` cho kết quả nào?
+A. `<class 'float'>`
+*B. `<class 'str'>`
+C. `<class 'int'>`
+D. `<class 'bool'>`
+Lời giải: "3.5" nằm trong cặp dấu nháy nên là xâu kí tự, kiểu `str`.
+
+Câu 8. Lệnh `float(7)` cho kết quả là
+*A. 7.0
+B. 7
+C. `'7.0'`
+D. báo lỗi TypeError
+Lời giải: Lệnh `float()` chuyển số nguyên 7 thành số thực 7.0.
+
+Câu 9. Lệnh nào sau đây KHÔNG báo lỗi khi thực hiện?
+A. `int("12+45")`
+B. `float("3,5")`
+*C. `float(13+1)`
+D. `int("8.0")`
+Lời giải: `float(13+1)` = 14.0. Các lệnh còn lại báo lỗi ValueError: xâu chứa biểu thức, xâu dùng dấu phẩy, xâu chứa số thực đưa vào `int()`.
+
+Câu 10. Lệnh `str(5 == 5)` cho kết quả là
+*A. `'True'`
+B. `True`
+C. `'5 == 5'`
+D. `'False'`
+Lời giải: 5 == 5 có giá trị True; `str()` chuyển giá trị này thành xâu 'True'.
+
+Câu 11. Lệnh nào sau đây nhập dữ liệu từ bàn phím và gán cho biến x một giá trị kiểu số thực (`float`) khi người dùng gõ 2.5?
+*A. `x = float(input("Nhập x: "))`
+B. `x = input("Nhập x: ")`
+C. `x = int(input("Nhập x: "))`
+D. `float(x) = input("Nhập x: ")`
+Lời giải: Dữ liệu nhập vào là xâu nên phải dùng `float()` chuyển sang số thực. `x = input(...)` chỉ cho xâu "2.5"; `int("2.5")` báo lỗi ValueError; `float(x) = ...` báo lỗi SyntaxError vì không gán được cho lệnh.
+
+Câu 12. Sau lệnh `n, x, s = 4, 4.0, "4"`, phát biểu nào sau đây đúng?
+*A. n có kiểu int, x có kiểu float, s có kiểu str
+B. n, x, s đều có kiểu int
+C. n và x có kiểu int, s có kiểu str
+D. n có kiểu int, x có kiểu float, s có kiểu int
+Lời giải: 4 là số nguyên, 4.0 có dấu chấm thập phân nên là số thực, "4" trong dấu nháy là xâu kí tự.
+
+Câu 13. Cho chương trình sau:
+```python
+a = input()
+print(a * 3)
+```
+Khi chạy, người dùng nhập 2. Chương trình in ra
+*A. 222
+B. 6
+C. 2 2 2
+D. báo lỗi TypeError
+Lời giải: a là xâu "2"; phép * 3 lặp xâu 3 lần được "222".
+
+Câu 14. Cho chương trình sau:
+```python
+x = int(input())
+y = x / 4
+print(y, type(y))
+```
+Khi chạy, người dùng nhập 10. Chương trình in ra
+*A. `2.5 <class 'float'>`
+B. `2 <class 'int'>`
+C. `2.5 <class 'int'>`
+D. `2 <class 'float'>`
+Lời giải: Phép chia / cho kết quả số thực: 10 / 4 = 2.5, kiểu `float`.
+
+Câu 15. Cho chương trình sau:
+```python
+ten = input("Nhập tên: ")
+tuoi = int(input("Nhập tuổi: "))
+print("Bạn", ten, tuoi + 1, "tuổi")
+```
+Khi chạy, người dùng nhập An rồi nhập 15. Dòng kết quả cuối cùng in ra là
+*A. Bạn An 16 tuổi
+B. Bạn An 151 tuổi
+C. BạnAn16tuổi
+D. báo lỗi TypeError
+Lời giải: tuoi là số nguyên 15 nên tuoi + 1 = 16; `print()` in các dữ liệu cách nhau một dấu cách.
+
+Câu 16. Cho chương trình sau:
+```python
+a = int(input("a = "))
+b = int(input("b = "))
+print(a + b)
+```
+Khi chạy, người dùng nhập 2.5 cho a. Điều gì xảy ra?
+*A. Báo lỗi ValueError ngay ở lệnh nhập a
+B. Báo lỗi TypeError ở lệnh `print()`
+C. a nhận giá trị 2 và chương trình chạy tiếp
+D. a nhận giá trị 3 và chương trình chạy tiếp
+Lời giải: `int("2.5")` không chuyển đổi được xâu chứa số thực nên báo lỗi ValueError ngay khi nhập a.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Trong chế độ gõ lệnh trực tiếp, thực hiện lệnh `b = 10 > 3`. Mỗi phát biểu sau đúng hay sai?
+a) Biến b nhận giá trị True. (Đ)
+b) Lệnh `type(b)` cho kết quả `<class 'str'>`. (S)
+c) Biểu thức `1 == 2` có giá trị False. (Đ)
+d) Biểu thức `8 != 8` có giá trị True. (S)
+Lời giải: 10 > 3 đúng nên b = True, kiểu `bool`; 1 không bằng 2 nên `1 == 2` là False; 8 bằng 8 nên `8 != 8` là False.
+
+Câu 2. Mỗi phát biểu sau về các lệnh chuyển đổi kiểu dữ liệu đúng hay sai?
+a) Lệnh `int("1110")` cho số nguyên 1110. (Đ)
+b) Lệnh `str(150)` cho kết quả là số nguyên 150. (S)
+c) Lệnh `int("12.0")` báo lỗi ValueError. (Đ)
+d) Lệnh `float("15.0") + 1` cho kết quả 16.0. (Đ)
+Lời giải: Xâu "1110" chứa số nguyên nên `int()` chuyển được; `str(150)` cho xâu '150' chứ không phải số; `int()` không chuyển được xâu chứa số thực "12.0"; `float("15.0")` = 15.0, cộng 1 được 16.0.
+
+Câu 3. Chương trình sau tính chu vi hình chữ nhật có hai cạnh a, b nhập từ bàn phím:
+```python
+a = float(input("Nhập a: "))
+b = float(input("Nhập b: "))
+cv = 2 * (a + b)
+print("Chu vi:", cv)
+```
+Khi chạy, người dùng nhập a là 3, b là 4.5. Mỗi phát biểu sau đúng hay sai?
+a) Biến a có kiểu dữ liệu `float`. (Đ)
+b) Dòng kết quả in ra là: Chu vi: 15.0 (Đ)
+c) Vì người dùng gõ 3 (không có phần thập phân) nên lệnh nhập a báo lỗi. (S)
+d) Nếu thay `float` bằng `int` ở cả hai lệnh nhập và vẫn nhập 3, 4.5 thì chương trình in ra: Chu vi: 14 (S)
+Lời giải: `float("3")` = 3.0 không lỗi, a có kiểu float; cv = 2 * (3.0 + 4.5) = 15.0. Nếu dùng `int()` thì `int("4.5")` báo lỗi ValueError, chương trình không in được chu vi.
+
+Câu 4. Mỗi phát biểu sau về lệnh `input()` và lệnh `print()` đúng hay sai?
+a) Một lệnh `print()` có thể đưa ra nhiều dữ liệu với kiểu khác nhau. (Đ)
+b) Lệnh `print("Tổng:", 12 + 34)` in ra màn hình: Tổng: 12 + 34 (S)
+c) Sau lệnh `x = input("Nhập số x: ")`, nếu người dùng gõ 5 thì lệnh `print(x + 1)` báo lỗi TypeError. (Đ)
+d) Lệnh `print("Xin chào", "An")` in ra màn hình: Xin chàoAn (S)
+Lời giải: `print()` cho phép nhiều dữ liệu khác kiểu và cả biểu thức, Python tính 12 + 34 = 46 rồi in "Tổng: 46"; `input()` luôn cho xâu nên x là xâu "5", cộng xâu với số nguyên 1 báo lỗi TypeError (muốn tính toán phải chuyển kiểu); các dữ liệu trong `print()` được in cách nhau một dấu cách: "Xin chào An".
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+
+Câu 1. Cho chương trình sau:
+```python
+m = int(input())
+n = int(input())
+p = int(input())
+print(m + n * p)
+```
+Khi chạy, người dùng nhập lần lượt 2, 3, 4. Chương trình in ra số nào?
+Đáp án: 14
+Lời giải: Phép nhân thực hiện trước phép cộng: 3 * 4 = 12; 2 + 12 = 14.
+
+Câu 2. Cho chương trình sau:
+```python
+s = input()
+n = int(s + "0") + int(s)
+print(n)
+```
+Khi chạy, người dùng nhập 7. Chương trình in ra số nào?
+Đáp án: 77
+Lời giải: s là xâu "7"; s + "0" nối thành "70"; `int("70")` = 70; 70 + 7 = 77.
+
+Câu 3. Chương trình sau nhập số giây ss rồi in ra số giờ lẻ (sau khi đã tách ra số ngày, biết 1 ngày = 86400 giây, 1 giờ = 3600 giây):
+```python
+ss = int(input())
+print(ss % 86400 // 3600)
+```
+Khi chạy, người dùng nhập 100000. Chương trình in ra số nào?
+Đáp án: 3
+Lời giải: 100000 % 86400 = 13600; 13600 // 3600 = 3.
+
+Câu 4. Cho chương trình sau:
+```python
+x = float(input())
+y = int(x * 10) % 10
+print(y)
+```
+Khi chạy, người dùng nhập 3.75. Chương trình in ra số nào?
+Đáp án: 7
+Lời giải: x * 10 = 37.5; `int(37.5)` = 37; 37 % 10 = 7.

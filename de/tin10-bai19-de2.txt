@@ -1,0 +1,254 @@
+Thời gian: 35
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, biểu thức lôgic đơn giản nhất trong Python là
+*A. các biểu thức so sánh số hoặc xâu kí tự
+B. các lệnh gán giá trị cho biến
+C. các lệnh in dữ liệu ra màn hình bằng print()
+D. các lệnh nhập dữ liệu từ bàn phím bằng input()
+Lời giải: Biểu thức lôgic đơn giản nhất là các biểu thức so sánh số hoặc xâu kí tự, ví dụ a > 10, s == "number".
+
+Câu 2. Trong Python, phép toán lôgic "hoặc" được viết là
+A. `and`
+*B. `or`
+C. `not`
+D. `==`
+Lời giải: Các phép toán trên kiểu dữ liệu lôgic là and (và), or (hoặc) và not (phủ định).
+
+Câu 3. Trong Python, phép so sánh "lớn hơn hoặc bằng" được viết là
+A. `=>`
+*B. `>=`
+C. `>>`
+D. `=>=`
+Lời giải: Phép so sánh lớn hơn hoặc bằng viết là >=, nhỏ hơn hoặc bằng viết là <=.
+
+Câu 4. Trong câu lệnh rẽ nhánh dạng đủ của Python, khối lệnh được thực hiện khi điều kiện sai viết sau từ khoá nào?
+A. `then`
+*B. `else`
+C. `end`
+D. `otherwise`
+Lời giải: Câu lệnh rẽ nhánh dạng đủ có dạng if điều kiện: khối lệnh 1, else: khối lệnh 2; khối lệnh 2 thực hiện khi điều kiện sai.
+
+Câu 5. Theo bảng phép toán and, biểu thức `X and Y` nhận giá trị True khi nào?
+*A. Khi cả X và Y đều có giá trị True
+B. Khi ít nhất một trong hai giá trị X, Y là True
+C. Khi X là True và Y là False
+D. Khi cả X và Y đều có giá trị False
+Lời giải: Phép and chỉ cho True khi cả hai vế đều True; chỉ cần một vế False thì kết quả là False.
+
+Câu 6. Trong câu lệnh rẽ nhánh dạng đủ, hai từ khoá if và else cần viết như thế nào?
+*A. Thẳng lề với nhau
+B. Từ khoá else lùi vào 4 dấu cách so với if
+C. Từ khoá if lùi vào 4 dấu cách so với else
+D. Viết tuỳ ý, không cần thẳng hàng
+Lời giải: Theo SGK, từ khoá if và else cần viết thẳng lề trái; các khối lệnh 1 và 2 mới viết lùi vào.
+
+Câu 7. Phương án nào sau đây KHÔNG phải là biểu thức lôgic?
+*A. `m, n = 1, 2`
+B. `a + b > 1`
+C. `a * b < a + b`
+D. `12 + 15 > 2 * 13`
+Lời giải: `m, n = 1, 2` là lệnh gán giá trị cho hai biến, không nhận giá trị True hay False; các phương án còn lại là biểu thức so sánh.
+
+Câu 8. Cho s = "Number". Biểu thức `s == "number"` có giá trị là
+A. `True`
+*B. `False`
+C. Chương trình báo lỗi
+D. "Number"
+Lời giải: "Number" và "number" là hai xâu có giá trị khác nhau (chữ N hoa và n thường) nên phép so sánh bằng cho False.
+
+Câu 9. Biểu thức lôgic nào ứng với câu "Số y nằm ngoài đoạn [1; 2]"?
+A. `y >= 1 and y <= 2`
+*B. `y < 1 or y > 2`
+C. `y < 1 and y > 2`
+D. `y <= 1 or y >= 2`
+Lời giải: y nằm ngoài đoạn [1; 2] khi y nhỏ hơn 1 hoặc lớn hơn 2. Biểu thức `y <= 1 or y >= 2` sai vì nhận cả y = 1 và y = 2 là hai số thuộc đoạn.
+
+Câu 10. Biểu thức `not (15 % 4 == 3)` có giá trị là
+A. `True`
+*B. `False`
+C. 3
+D. Chương trình báo lỗi
+Lời giải: 15 % 4 = 3 nên 15 % 4 == 3 là True; phép not đổi True thành False.
+
+Câu 11. Cho đoạn chương trình sau:
+```python
+x = 5
+if x > 3:
+    x = x + 2
+    print(x)
+print(x * 10)
+```
+Chương trình in ra màn hình những gì?
+*A. In 7, rồi in 70 ở dòng tiếp theo
+B. Chỉ in 70
+C. In 5, rồi in 50 ở dòng tiếp theo
+D. Chỉ in 7
+Lời giải: 5 > 3 đúng nên thực hiện khối lệnh: x = 7 và in 7. Lệnh print(x * 10) nằm ngoài if nên luôn được thực hiện, in 70.
+
+Câu 12. Khi thực hiện câu lệnh rẽ nhánh if dạng thiếu, nếu điều kiện sai thì Python sẽ
+*A. bỏ qua khối lệnh và chuyển sang lệnh tiếp theo sau lệnh if
+B. vẫn thực hiện khối lệnh của if
+C. dừng chương trình và báo lỗi
+D. kiểm tra lại điều kiện cho đến khi điều kiện đúng
+Lời giải: Python kiểm tra điều kiện, nếu đúng thì thực hiện khối lệnh, ngược lại thì bỏ qua và chuyển sang lệnh tiếp theo sau lệnh if.
+
+Câu 13. Cho đoạn chương trình sau:
+```python
+a = 12
+b = -3
+if a > b:
+    print(a - b)
+else:
+    print(b - a)
+```
+Chương trình in ra số nào?
+A. 9
+*B. 15
+C. -15
+D. 12
+Lời giải: 12 > -3 đúng nên in a - b = 12 - (-3) = 15.
+
+Câu 14. Cho đoạn chương trình sau:
+```python
+t = 25
+if t < 20:
+    print("Lạnh")
+else:
+    if t <= 30:
+        print("Mát")
+    else:
+        print("Nóng")
+```
+Chương trình in ra gì?
+A. Lạnh
+*B. Mát
+C. Nóng
+D. In Mát, rồi in Nóng ở dòng tiếp theo
+Lời giải: 25 < 20 sai nên chuyển sang khối lệnh sau else; ở đó 25 <= 30 đúng nên in Mát, nhánh else bên trong bị bỏ qua.
+
+Câu 15. Cho đoạn chương trình sau:
+```python
+x = int(input())
+if x % 2 = 0:
+    print("Số chẵn")
+```
+Khi chạy chương trình, Python báo lỗi gì?
+*A. SyntaxError (lỗi cú pháp)
+B. ValueError
+C. TypeError
+D. NameError
+Lời giải: Trong điều kiện phải dùng phép so sánh == chứ không dùng dấu = (dấu của lệnh gán); viết sai như vậy là lỗi cú pháp nên Python báo SyntaxError.
+
+Câu 16. Biểu thức lôgic nào ứng với câu "Số z nằm trong đoạn [0; 1] hoặc đoạn [5; 10]"?
+*A. `(z >= 0 and z <= 1) or (z >= 5 and z <= 10)`
+B. `(z >= 0 or z <= 1) and (z >= 5 or z <= 10)`
+C. `z >= 0 and z <= 10`
+D. `(z > 0 and z < 1) or (z > 5 and z < 10)`
+Lời giải: Mỗi đoạn là một biểu thức and dùng >= và <= (lấy cả hai đầu mút); hai đoạn nối bằng or. Thử z = 3: phương án dùng and nối hai biểu thức or và phương án z từ 0 đến 10 đều cho True là sai; phương án dùng > và < bỏ mất z = 0, 1, 5, 10.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho các lệnh sau:
+```python
+x, y, z = 6, 15, 4
+b = x < 10 and z > 5
+c = x > 10 or y > 10
+a = not c
+```
+a) Giá trị của biến b là False. (Đ)
+b) Giá trị của biến c là False. (S)
+c) Giá trị của biến a là True. (S)
+d) Ba biến a, b, c đều có kiểu dữ liệu bool. (Đ)
+Lời giải: 6 < 10 đúng nhưng 4 > 5 sai nên b = False. 6 > 10 sai nhưng 15 > 10 đúng nên c = True. a = not c = False. Giá trị của biểu thức lôgic thuộc kiểu bool nên a, b, c đều kiểu bool.
+
+Câu 2. Cho chương trình sau:
+```python
+n = int(input())
+if n % 5 == 0:
+    n = n // 5
+print(n)
+```
+a) Nhập 35, chương trình in ra 7. (Đ)
+b) Nhập 12, chương trình in ra 2. (S)
+c) Nếu viết lệnh `n = n // 5` sát lề trái (không lùi vào) thì chương trình báo lỗi IndentationError. (Đ)
+d) Nhập 0, chương trình báo lỗi vì phép chia cho 0. (S)
+Lời giải: 35 % 5 = 0 nên n = 35 // 5 = 7. 12 % 5 = 2 nên bỏ qua khối lệnh, in 12. Khối lệnh sau dấu ":" phải viết lùi vào, nếu không Python báo IndentationError. Nhập 0: 0 % 5 = 0 nên n = 0 // 5 = 0, in 0, không có phép chia cho 0.
+
+Câu 3. Năm n là năm nhuận nếu n chia hết cho 400 hoặc n chia hết cho 4 đồng thời không chia hết cho 100. Cho chương trình sau:
+```python
+n = int(input())
+if n % 400 == 0 or (n % 4 == 0 and n % 100 != 0):
+    print("Nhuận")
+else:
+    print("Không nhuận")
+```
+a) Nhập 2024, chương trình in ra Nhuận. (Đ)
+b) Nhập 1900, chương trình in ra Nhuận. (S)
+c) Nhập 2000, chương trình in ra Nhuận. (Đ)
+d) Nhập 2026, chương trình in ra Nhuận. (S)
+Lời giải: 2024 chia hết cho 4, không chia hết cho 100 nên nhuận. 1900 chia hết cho 100 nhưng không chia hết cho 400 nên không nhuận. 2000 chia hết cho 400 nên nhuận. 2026 không chia hết cho 4 nên không nhuận.
+
+Câu 4. Giá cam: mua dưới 5 kg thì 12000 đồng/kg, mua từ 5 kg trở lên thì 10000 đồng/kg. Cho chương trình sau:
+```python
+m = float(input("Số kg cam: "))
+if m < 5:
+    t = m * 12000
+else:
+    t = m * 10000
+print(t)
+```
+a) Nhập 2, chương trình in ra 24000.0. (Đ)
+b) Nhập 5, chương trình in ra 60000.0. (S)
+c) Nhập 4.5, chương trình in ra 54000.0. (Đ)
+d) Chương trình dùng câu lệnh rẽ nhánh if dạng thiếu. (S)
+Lời giải: m nhập bằng float nên kết quả là số thực. 2.0 < 5 nên t = 2.0 * 12000 = 24000.0. 5.0 < 5 sai nên t = 5.0 * 10000 = 50000.0. 4.5 < 5 nên t = 4.5 * 12000 = 54000.0. Lệnh if có nhánh else nên là dạng đủ.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Chương trình sau in ra số nào?
+```python
+a = 20
+b = 6
+if a % b == 0:
+    print(a // b)
+else:
+    print(a % b)
+```
+Đáp án: 2
+Lời giải: 20 % 6 = 2 khác 0 nên điều kiện sai, thực hiện lệnh sau else: in 20 % 6 = 2.
+
+Câu 2. Chương trình sau in ra số nào?
+```python
+k = 130
+if k <= 50:
+    t = k * 1
+else:
+    if k <= 100:
+        t = 50 * 1 + (k - 50) * 2
+    else:
+        t = 50 * 1 + 50 * 2 + (k - 100) * 3
+print(t)
+```
+Đáp án: 240
+Lời giải: 130 <= 50 sai, 130 <= 100 cũng sai nên t = 50 + 100 + 30 * 3 = 240.
+
+Câu 3. Chương trình sau in ra số nào?
+```python
+n = 17
+if n % 5 == 2 and not (n // 5 > 3):
+    print(n // 5)
+else:
+    print(n % 5)
+```
+Đáp án: 3
+Lời giải: 17 % 5 = 2 nên vế trái đúng; 17 // 5 = 3 nên 3 > 3 sai, not của False là True; True and True cho True, nên in 17 // 5 = 3.
+
+Câu 4. Chương trình sau in ra số nào?
+```python
+x = 7
+y = 3
+if x > y:
+    x, y = y, x
+print(x * 10 + y)
+```
+Đáp án: 37
+Lời giải: 7 > 3 đúng nên lệnh gán x, y = y, x đổi chỗ giá trị: x = 3, y = 7. In 3 * 10 + 7 = 37.

@@ -1,0 +1,180 @@
+Thời gian: 35
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Ngôn ngữ nào có câu lệnh là các dãy số nhị phân mà máy tính hiểu và thực hiện trực tiếp?
+*A. Ngôn ngữ máy.
+B. Hợp ngữ.
+C. Python.
+D. Java.
+Lời giải: Ngôn ngữ máy gồm các dãy số nhị phân, máy tính thực hiện trực tiếp. Hợp ngữ dùng từ viết tắt; Python, Java là ngôn ngữ bậc cao, đều cần được dịch.
+
+Câu 2. Ngôn ngữ nào sau đây là ngôn ngữ lập trình bậc cao?
+A. Hợp ngữ (Assembly).
+B. Ngôn ngữ máy.
+*C. C/C++.
+D. Dãy mã nhị phân 8 bit.
+Lời giải: Các ngôn ngữ lập trình bậc cao thông dụng là Java, C/C++, Python...
+
+Câu 3. Ngôn ngữ lập trình Python được ra mắt lần đầu vào năm nào?
+A. 1981
+*B. 1991
+C. 2001
+D. 2011
+Lời giải: Python do Guido van Rossum tạo ra, ra mắt lần đầu năm 1991.
+
+Câu 4. Trong môi trường lập trình Python, muốn mở cửa sổ soạn thảo một chương trình mới ta chọn
+A. File/Save.
+B. Run/Run Module.
+*C. File/New File.
+D. Edit/Copy.
+Lời giải: Chọn File/New File để mở cửa sổ soạn thảo; File/Save để lưu; Run/Run Module để chạy.
+
+Câu 5. Khi đang ở cửa sổ soạn thảo chương trình Python, nhấn phím nào để thực hiện (chạy) chương trình?
+A. Ctrl + S
+B. Ctrl + C
+C. F1
+*D. F5
+Lời giải: Chọn Run/Run Module hoặc nhấn phím F5 để thực hiện chương trình; Ctrl + S dùng để lưu tệp.
+
+Câu 6. Lệnh nào của Python dùng để đưa dữ liệu ra màn hình?
+A. `write()`
+*B. `print()`
+C. `show()`
+D. `display()`
+Lời giải: Lệnh print() đưa dữ liệu ra màn hình, có thể in một hoặc nhiều giá trị.
+
+Câu 7. Ở chế độ gõ lệnh trực tiếp, gõ lệnh nào sau dấu nhắc rồi nhấn Enter để kết thúc phiên làm việc với Python?
+A. `stop()`
+B. `end()`
+C. `close()`
+*D. `quit()`
+Lời giải: Kết thúc phiên làm việc bằng cách gõ quit() hoặc exit() rồi nhấn Enter, hoặc nháy nút đóng ở góc trên bên phải.
+
+Câu 8. Ở chế độ gõ lệnh trực tiếp, gõ `9/3` rồi nhấn Enter thì Python cho kết quả nào?
+*A. 3.0
+B. 3
+C. 3.3
+D. Báo lỗi vì 9 chia hết cho 3.
+Lời giải: Phép chia / luôn cho kết quả là số thực, kể cả khi chia hết: 9/3 = 3.0.
+
+Câu 9. Ở chế độ gõ lệnh trực tiếp, gõ `4 * 6` rồi nhấn Enter. Kết quả nhận được là gì?
+A. 24.0, là số thực.
+*B. 24, là số nguyên.
+C. Xâu kí tự "24".
+D. Không có kết quả vì phải dùng lệnh print().
+Lời giải: Nhân hai số nguyên được số nguyên 24; ở chế độ gõ lệnh trực tiếp Python hiện kết quả ngay mà không cần print().
+
+Câu 10. Lệnh `print("Dãy ba số lẻ:", 1, 3, 5)` in ra màn hình dòng nào?
+A. `Dãy ba số lẻ:1,3,5`
+*B. `Dãy ba số lẻ: 1 3 5`
+C. `Dãy ba số lẻ: 1, 3, 5`
+D. `"Dãy ba số lẻ:" 1 3 5`
+Lời giải: print() in các giá trị trên một dòng, cách nhau một dấu cách; xâu được in không kèm cặp nháy.
+
+Câu 11. Khẳng định nào sau đây về chế độ soạn thảo của Python là đúng?
+A. Mỗi lệnh được thực hiện ngay khi nhấn Enter xuống dòng.
+B. Tệp chương trình được lưu với phần mở rộng .txt.
+*C. Mỗi lệnh viết trên một dòng; viết xong lưu tệp rồi chọn Run để thực hiện chương trình.
+D. Chỉ soạn được chương trình Python trong IDLE, không dùng được Thonny hay PyCharm.
+Lời giải: Ở chế độ soạn thảo, chương trình gồm nhiều dòng lệnh, lưu tệp .py rồi chọn Run để chạy. Có thể soạn bằng nhiều phần mềm như Wingware, PyCharm, Thonny, Visual Studio...
+
+Câu 12. Vì sao lệnh `"Bạn là học sinh, bạn tên là "Trần Minh Khang""` bị Python báo lỗi cú pháp (SyntaxError)?
+A. Vì xâu có chứa dấu phẩy.
+B. Vì xâu có chữ tiếng Việt có dấu.
+C. Vì xâu quá dài.
+*D. Vì cặp nháy kép bên trong làm xâu bị kết thúc sớm, phần chữ còn lại nằm ngoài cặp nháy.
+Lời giải: Python hiểu xâu kết thúc ở dấu nháy kép thứ hai, nên Trần Minh Khang nằm ngoài xâu, gây lỗi cú pháp.
+
+Câu 13. Lệnh `print("(5 + 3)*2 =", (5 + 3)*2)` in ra màn hình dòng nào?
+*A. `(5 + 3)*2 = 16`
+B. `(5 + 3)*2 = 11`
+C. `"(5 + 3)*2 =" 16`
+D. `(5 + 3)*2 =16`
+Lời giải: Phần trong cặp nháy được in nguyên văn; biểu thức (5 + 3)*2 = 8*2 = 16; hai giá trị cách nhau một dấu cách.
+
+Câu 14. Lệnh `print(8 - 6/4)` in ra số nào?
+A. 0.5
+B. 6
+*C. 6.5
+D. 6.0
+Lời giải: Chia trước: 6/4 = 1.5; 8 - 1.5 = 6.5.
+
+Câu 15. Lệnh nào sau đây in ra màn hình đúng dòng: 1*3*5*7 = 105
+A. `print(1*3*5*7 = 105)`
+*B. `print("1*3*5*7 =", 1*3*5*7)`
+C. `print("1*3*5*7 =", "1*3*5*7")`
+D. `print(1*3*5*7, "= 105")`
+Lời giải: Xâu "1*3*5*7 =" được in nguyên văn, biểu thức 1*3*5*7 được tính bằng 105. Nếu biểu thức đặt trong cặp nháy thì chỉ in nguyên chữ; nếu tính tích trước thì dòng in ra bắt đầu bằng 105.
+
+Câu 16. Lệnh nào sau đây bị Python báo lỗi cú pháp (SyntaxError)?
+A. `print("3 + * 5")`
+B. `print("3 +", 5)`
+*C. `print(3 + * 5)`
+D. `print(3 + 5)`
+Lời giải: Trong `print(3 + * 5)` biểu thức có hai phép toán liền nhau nên sai cú pháp. Khi 3 + * 5 nằm trong cặp nháy thì đó chỉ là xâu kí tự, không bị tính nên không lỗi.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Các nhận định sau về các loại ngôn ngữ lập trình là đúng hay sai?
+a) Câu lệnh hợp ngữ dùng các từ viết tắt, thường là từ tiếng Anh, ví dụ `JMP SIGNON`. (Đ)
+b) Chương trình viết bằng ngôn ngữ máy là các dãy số nhị phân. (Đ)
+c) Ngôn ngữ lập trình bậc cao khó viết, khó hiểu hơn hợp ngữ. (S)
+d) Chương trình dịch dùng để dịch chương trình viết bằng ngôn ngữ máy sang ngôn ngữ bậc cao. (S)
+Lời giải: a) đúng. b) đúng. c) sai: ngôn ngữ bậc cao có câu lệnh gần ngôn ngữ tự nhiên nên dễ viết, dễ hiểu hơn. d) sai: chương trình dịch dịch chương trình viết bằng ngôn ngữ bậc cao sang ngôn ngữ máy.
+
+Câu 2. Các nhận định sau về môi trường lập trình Python là đúng hay sai?
+a) Môi trường lập trình Python hỗ trợ soạn thảo, gỡ lỗi, phân tích cú pháp và thực hiện chương trình. (Đ)
+b) Dấu nhắc `>>>` chính là con trỏ soạn thảo chương trình Python. (S)
+c) Ở chế độ gõ lệnh trực tiếp, gõ lệnh sau dấu nhắc rồi nhấn Enter thì lệnh được thực hiện ngay. (Đ)
+d) Chỉ có thể soạn chương trình Python trong IDLE, không dùng được phần mềm nào khác. (S)
+Lời giải: a) đúng. b) sai: dấu nhắc chỉ báo nơi nhập lệnh ở chế độ gõ lệnh trực tiếp, không phải con trỏ soạn thảo. c) đúng. d) sai: có thể dùng phần mềm soạn thảo văn bản hoặc Wingware, PyCharm, Thonny, Visual Studio...
+
+Câu 3. Bạn Hà soạn chương trình sau ở chế độ soạn thảo rồi chạy.
+```python
+# Bài tập về nhà
+print("Lớp 10A")
+print(7 + 8, 9/3)
+```
+a) Hà có thể lưu tệp với tên Baitap.py bằng File/Save hoặc tổ hợp phím Ctrl + S. (Đ)
+b) Dòng thứ hai in ra màn hình là `15 3` (S)
+c) Kết quả in ra màn hình gồm 2 dòng. (Đ)
+d) Dòng đầu tiên in ra màn hình là `# Bài tập về nhà` (S)
+Lời giải: a) đúng. b) sai: 9/3 = 3.0 nên dòng thứ hai là `15 3.0`. c) đúng: chỉ hai lệnh print() được thực hiện. d) sai: dòng bắt đầu bằng # là chú thích, không được in; dòng đầu in ra là Lớp 10A.
+
+Câu 4. Bạn Minh lần lượt gõ các lệnh sau ở chế độ gõ lệnh trực tiếp (mỗi lệnh gõ sau dấu nhắc rồi nhấn Enter).
+```python
+8
+4.5
+8/4
+"Tin học"
+```
+a) Python nhận biết `8` là số nguyên. (Đ)
+b) Lệnh `8/4` cho kết quả 2, là số nguyên. (S)
+c) Python nhận biết `4.5` là số thực. (Đ)
+d) Nếu gõ Tin học mà không có cặp nháy thì Python vẫn hiểu đó là xâu kí tự. (S)
+Lời giải: a) đúng. b) sai: phép / luôn cho số thực, 8/4 = 2.0. c) đúng. d) sai: xâu kí tự phải đặt trong cặp nháy; không có cặp nháy Python sẽ báo lỗi.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+
+Câu 1. Lệnh `print(15 - 4*3 + 9/3)` in ra số nào?
+Đáp án: 6
+Lời giải: 4*3 = 12; 9/3 = 3.0; 15 - 12 + 3.0 = 6.0. Máy in ra 6.0, tức là số 6.
+
+Câu 2. Lệnh `print(3*7 - 5/2)` in ra số nào?
+Đáp án: 18.5
+Lời giải: 3*7 = 21; 5/2 = 2.5; 21 - 2.5 = 18.5.
+
+Câu 3. Khi chạy chương trình sau, màn hình hiện ra tất cả bao nhiêu dòng chữ?
+```python
+# Hai câu tục ngữ
+print("""Không có việc gì khó
+Chỉ sợ lòng không bền""")
+print("Hết")
+```
+Đáp án: 3
+Lời giải: Dòng chú thích không được in. Xâu trong cặp ba dấu nháy kép có xuống dòng nên in ra 2 dòng; lệnh print("Hết") in thêm 1 dòng. Tổng cộng 3 dòng.
+
+Câu 4. Lệnh `print("Đáp số:", 100 - 25*3 + 5)` in ra số nào sau chữ "Đáp số:"?
+Đáp án: 30
+Lời giải: 25*3 = 75; 100 - 75 + 5 = 30. Máy in ra Đáp số: 30.
