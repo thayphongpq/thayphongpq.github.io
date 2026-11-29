@@ -8,6 +8,7 @@
   "use strict";
   var PYODIDE = "https://cdn.jsdelivr.net/pyodide/v0.26.4/full/";
   var hua = null;
+  var hangDoi = Promise.resolve(); // các ô chạy lần lượt (Python dùng chung một bộ vào/ra)
   function napPython() {
     if (!hua) {
       hua = new Promise(function (ok, loi) {
@@ -74,7 +75,7 @@
       kq.className = "py__kq";
       kq.textContent = hua ? "Đang chạy…" : "Đang tải Python về máy (chỉ lần đầu, khoảng 10–30 giây)…";
       nutChay.disabled = true;
-      napPython().then(function (py) {
+      var lan = hangDoi.then(function () { return napPython(); }).then(function (py) {
         var ra = "";
         py.setStdout({ batched: function (s) { ra += s + "\n"; } });
         py.setStderr({ batched: function (s) { ra += s + "\n"; } });
@@ -92,6 +93,7 @@
         kq.className = "py__kq loi";
         kq.textContent = "Chưa tải được Python. Em kiểm tra kết nối mạng rồi bấm Chạy lại.";
       }).then(function () { nutChay.disabled = false; });
+      hangDoi = lan;
     });
   }
   document.querySelectorAll(".py").forEach(ganKhung);
