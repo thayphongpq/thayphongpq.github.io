@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 16. Ngôn ngữ lập trình bậc cao và Python – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 16</small>Ngôn ngữ lập trình bậc cao và Python</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 86–90.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết khái niệm ngôn ngữ lập trình bậc cao và ngôn ngữ lập trình bậc cao Python.</li>
+  <li>Phân biệt chế độ gõ lệnh trực tiếp và chế độ soạn thảo chương trình trong môi trường lập trình Python.</li>
+  <li>Biết cách tạo và thực hiện một chương trình Python.</li>
+</ul></div>
+
+<h2>1. Ngôn ngữ lập trình bậc cao</h2>
+<div class="bang"><table>
+  <tr><th>Loại ngôn ngữ</th><th>Câu lệnh viết bằng</th><th>Đặc điểm</th></tr>
+  <tr><td>Ngôn ngữ máy</td><td>dãy số nhị phân (0 và 1)</td><td>máy hiểu trực tiếp nhưng con người rất khó viết, khó hiểu</td></tr>
+  <tr><td>Hợp ngữ (Assembly)</td><td>các từ viết tắt (thường tiếng Anh), ví dụ <code>LDA</code>, <code>JMP</code></td><td>vẫn khó viết, khó hiểu</td></tr>
+  <tr><td><b>Ngôn ngữ bậc cao</b></td><td>câu lệnh gần với ngôn ngữ tự nhiên</td><td>dễ viết, dễ hiểu; phải nhờ <b>chương trình dịch</b> dịch sang ngôn ngữ máy thì máy mới thực hiện được</td></tr>
+</table></div>
+<p>Một số ngôn ngữ lập trình bậc cao thông dụng: Java, C/C++, Python,…</p>
+<p><b>Python</b> do Guido van Rossum (người Hà Lan) tạo ra, ra mắt lần đầu năm <b>1991</b>. Câu lệnh có cú pháp đơn giản; môi trường lập trình dễ dùng, không phụ thuộc hệ điều hành, chạy được trên máy tính, điện thoại thông minh, robot giáo dục,…; Python có <b>mã nguồn mở</b> và nhiều thư viện (trí tuệ nhân tạo, phân tích dữ liệu, kĩ thuật robot,…) nên được dùng phổ biến trong nghiên cứu và giáo dục.</p>
+<div class="ghi-nho"><ul>
+  <li>Ngôn ngữ lập trình bậc cao có câu lệnh viết gần với ngôn ngữ tự nhiên, giúp việc viết và hiểu chương trình dễ dàng hơn.</li>
+  <li>Python là một ngôn ngữ lập trình bậc cao phổ biến trong nghiên cứu và giáo dục.</li>
+</ul></div>
+
+<h2>2. Môi trường lập trình Python</h2>
+<p>Phần mềm Python (cửa sổ IDLE) cho phép soạn thảo, phát hiện lỗi cú pháp, gỡ lỗi và thực hiện chương trình. Có <b>hai chế độ</b>:</p>
+<div class="bang"><table>
+  <tr><th></th><th>Chế độ gõ lệnh trực tiếp</th><th>Chế độ soạn thảo</th></tr>
+  <tr><td>Cách làm</td><td>Gõ một lệnh sau <b>dấu nhắc</b> <code>&gt;&gt;&gt;</code> rồi nhấn Enter, lệnh được thực hiện ngay</td><td>Chọn <b>File/New File</b>, viết nhiều dòng lệnh (mỗi lệnh một dòng), lưu tệp <code>.py</code>, chọn <b>Run/Run Module</b> (phím F5)</td></tr>
+  <tr><td>Dùng để</td><td>tính toán, kiểm tra nhanh từng lệnh</td><td>viết chương trình gồm nhiều lệnh, lưu lại dùng nhiều lần</td></tr>
+</table></div>
+<p>Các bước tạo chương trình đầu tiên <code>Bai1.py</code>: khởi động Python → File/New File → gõ chương trình → File/Save (Ctrl + S) → Run/Run Module (F5). Kết thúc: đóng cửa sổ hoặc gõ <code>quit()</code> / <code>exit()</code>.</p>
+<pre><code># Chương trình đầu tiên
+print("Xin chào!")</code></pre>
+<p>Kí hiệu <code>#</code> bắt đầu một dòng <b>chú thích</b>: Python bỏ qua phần chú thích, không thực hiện.</p>
+<p>Ngoài IDLE còn có thể viết chương trình Python bằng Thonny, PyCharm, Wingware, Visual Studio,… hoặc ngay trên trang này.</p>
+<div class="ghi-nho">Môi trường lập trình Python có hai chế độ làm việc: chế độ gõ lệnh trực tiếp và chế độ soạn thảo.</div>
+
+<h2>3. Một số lệnh Python đầu tiên</h2>
+<pre><code>&gt;&gt;&gt; 5
+5
+&gt;&gt;&gt; 2.6
+2.6
+&gt;&gt;&gt; "học sinh lớp 10"
+'học sinh lớp 10'
+&gt;&gt;&gt; 3 + 7
+10
+&gt;&gt;&gt; 12*5
+60</code></pre>
+<p>Python tự nhận biết <b>số nguyên</b> (5), <b>số thực</b> (2.6, dùng dấu chấm thập phân) và <b>xâu kí tự</b> (viết trong cặp dấu nháy). Các phép toán thông thường: cộng <code>+</code>, trừ <code>-</code>, nhân <code>*</code>, chia <code>/</code>. Phép chia <code>/</code> luôn cho số thực: <code>5/2</code> được <code>2.5</code>, <code>6/2</code> được <code>3.0</code>. Biểu thức có số thực thì kết quả là số thực: <code>12 + 1.5</code> được <code>13.5</code>.</p>
+<h3>Lệnh print()</h3>
+<pre><code>print(v1, v2, ..., vn)</code></pre>
+<p>In một hoặc nhiều giá trị ra màn hình, trên cùng một dòng, các giá trị cách nhau <b>một dấu cách</b>. <code>print()</code> tính giá trị biểu thức rồi mới in.</p>
+<pre><code>&gt;&gt;&gt; print(10, 3.4 + 4.1, "hoà bình")
+10 7.5 hoà bình
+&gt;&gt;&gt; print("3 + 7 =", 3+7)
+3 + 7 = 10</code></pre>
+<p>Chú ý <code>"3 + 7 ="</code> nằm trong dấu nháy nên được in nguyên văn, còn <code>3+7</code> không có dấu nháy nên được tính ra 10.</p>
+<div class="ghi-nho"><ul>
+  <li>Python tự nhận biết kiểu dữ liệu số hay xâu; thực hiện được các phép toán thông thường và phân biệt số nguyên, số thực.</li>
+  <li>Lệnh <code>print()</code> đưa dữ liệu ra màn hình, có thể in một hoặc nhiều giá trị cùng lúc.</li>
+</ul></div>
+<div class="chu-y"><ul>
+  <li>Thiếu dấu nháy đóng, hoặc viết <code>3 + * 5</code> → lỗi cú pháp.</li>
+  <li>Xâu viết bằng nháy kép thì bên trong không được có nháy kép: <code>"tên là "An""</code> là sai; có thể viết <code>"tên là 'An'"</code>.</li>
+  <li>Dấu trừ trong Python là <code>-</code>, dấu nhân là <code>*</code>, số thập phân dùng dấu chấm <code>2.5</code>.</li>
+</ul></div>
+
+<h2>4. Thực hành – chạy thử ngay trên trang</h2>
+<p>Mỗi ô dưới đây giống <b>chế độ soạn thảo</b>: viết nhiều lệnh rồi bấm <b>▶ Chạy</b> (giống Run Module). Khác với chế độ gõ lệnh trực tiếp, ở đây muốn thấy kết quả thì phải dùng <code>print()</code>.</p>
+
+<div class="py">
+  <p class="py__de"><b>Chương trình đầu tiên (SGK).</b> Chạy, rồi sửa để in lời chào của em.</p>
+  <textarea class="py__ma" rows="3"># Chương trình đầu tiên
+print("Xin chào!")
+print(5 + 2*7)</textarea>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Luyện tập 1 (SGK).</b> Tính 10 + 13; 20 − 7; 3 × 10 − 16; 12/5 + 13/6. Dự đoán kết quả trước khi chạy.</p>
+  <textarea class="py__ma" rows="4">print(10 + 13)
+print(20 - 7)
+print(3*10 - 16)
+print(12/5 + 13/6)</textarea>
+  <details class="goi-y"><summary>Giải thích</summary><p>23, 13, 14 là số nguyên; dòng cuối là số thực khoảng 4.5667 vì có phép chia <code>/</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Luyện tập 3 (SGK).</b> Viết lệnh in ra: <i>1 × 3 × 5 × 7 = 105.</i> và <i>Bạn Hoa năm nay 16 tuổi.</i> Hãy để Python tự tính 105.</p>
+  <textarea class="py__ma" rows="3">print("1 x 3 x 5 x 7 =", 1*3*5*7)
+# Em viết tiếp lệnh in câu thứ hai
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>print("1 x 3 x 5 x 7 =", 1*3*5*7)
+print("Bạn Hoa năm nay", 16, "tuổi.")</code></pre></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Xâu viết trong cặp ba dấu nháy kép có thể xuống dòng.</p>
+  <textarea class="py__ma" rows="4">print("""Không có việc gì khó
+Chỉ sợ lòng không bền
+Đào núi và lấp biển
+Quyết chí ắt làm nên""")</textarea>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Vận dụng 2 (SGK) – bảng nhân.</b> Chưa học vòng lặp, em có thể in bảng nhân bằng nhiều lệnh <code>print()</code>. Hãy viết tiếp cho đủ bảng nhân 7.</p>
+  <textarea class="py__ma" rows="5">print("7 x 1 =", 7*1)
+print("7 x 2 =", 7*2)
+print("7 x 3 =", 7*3)
+# Em viết tiếp đến 7 x 10
+</textarea>
+  <details class="goi-y"><summary>Mẹo</summary><p>Viết nhiều dòng giống nhau rất mất công. Ở Bài 20 em sẽ học lệnh lặp <code>for</code> để in cả bảng nhân chỉ với vài dòng lệnh.</p></details>
+</div>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kết quả và kiểu dữ liệu của: <code>5/2</code>; <code>12 + 1.5</code>; <code>"Bạn là học sinh lớp 10"</code>; <code>10 + 7/2</code>?</li>
+  <li>"Dấu nhắc <code>&gt;&gt;&gt;</code> chính là con trỏ soạn thảo chương trình Python." Đúng hay sai?</li>
+  <li>Lệnh <code>print("13 + 10*3/2 - 3*2 =", 13 + 10*3/2 - 3*2)</code> in ra gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>2.5 (số thực); 13.5 (số thực); xâu kí tự; 13.5 (số thực).</li>
+  <li>Sai. Dấu nhắc <code>&gt;&gt;&gt;</code> chỉ xuất hiện ở chế độ gõ lệnh trực tiếp, báo cho em biết Python đang chờ nhập lệnh.</li>
+  <li><code>13 + 10*3/2 - 3*2 = 22.0</code> (vì 10*3/2 = 15.0 là số thực).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <span></span>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 16 ›</a>
+  <a href="tin10-bai17.html">Bài 17. Biến và lệnh gán →</a>
+</nav>
+</main>
+<script src="chay-python.js"></script>
+</body>
+</html>

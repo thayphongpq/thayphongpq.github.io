@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 19. Câu lệnh rẽ nhánh if – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 19</small>Câu lệnh rẽ nhánh if</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 101–104.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết và trình bày được các phép toán với kiểu dữ liệu lôgic.</li>
+  <li>Sử dụng được lệnh rẽ nhánh <code>if</code> trong lập trình.</li>
+</ul></div>
+
+<p>Trong cuộc sống, có việc được làm hay không phụ thuộc vào một điều kiện: <i>nếu</i> ngày mai trời không mưa <i>thì</i> em đi chơi với bạn, <i>ngược lại</i> em ở nhà làm bài tập. Trong lập trình, tình huống như vậy gọi là <b>rẽ nhánh</b>.</p>
+
+<h2>1. Biểu thức lôgic</h2>
+<p><b>Biểu thức lôgic</b> là biểu thức chỉ nhận giá trị <code>True</code> (đúng) hoặc <code>False</code> (sai). Đơn giản nhất là các biểu thức <b>so sánh</b> số hoặc xâu kí tự. Ví dụ <code>a + b &gt; 1</code>, <code>12 + 15 &gt; 2 * 13</code> là biểu thức lôgic; còn <code>m, n = 1, 2</code> là lệnh gán, không phải biểu thức lôgic.</p>
+<div class="bang"><table>
+  <tr><th>Phép so sánh</th><th>Ý nghĩa</th><th>Phép so sánh</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>&lt;</code></td><td>nhỏ hơn</td><td><code>&lt;=</code></td><td>nhỏ hơn hoặc bằng</td></tr>
+  <tr><td><code>&gt;</code></td><td>lớn hơn</td><td><code>&gt;=</code></td><td>lớn hơn hoặc bằng</td></tr>
+  <tr><td><code>==</code></td><td>bằng nhau</td><td><code>!=</code></td><td>khác nhau</td></tr>
+</table></div>
+<div class="chu-y"><p>So sánh bằng phải viết <b>hai dấu bằng</b> <code>==</code>. Một dấu <code>=</code> là lệnh gán. Xâu phân biệt chữ hoa, chữ thường: <code>"Number" == "number"</code> cho <code>False</code>.</p></div>
+
+<h3>Phép toán lôgic: and, or, not</h3>
+<div class="bang"><table>
+  <tr><th>X</th><th>Y</th><th>X <code>and</code> Y</th><th>X <code>or</code> Y</th><th><code>not</code> X</th></tr>
+  <tr><td>True</td><td>True</td><td>True</td><td>True</td><td>False</td></tr>
+  <tr><td>True</td><td>False</td><td>False</td><td>True</td><td>False</td></tr>
+  <tr><td>False</td><td>True</td><td>False</td><td>True</td><td>True</td></tr>
+  <tr><td>False</td><td>False</td><td>False</td><td>False</td><td>True</td></tr>
+</table></div>
+<p>Dễ nhớ: <b>and</b> chỉ đúng khi <b>cả hai</b> cùng đúng; <b>or</b> chỉ sai khi <b>cả hai</b> cùng sai; <b>not</b> đổi đúng thành sai và ngược lại.</p>
+<p><b>Ví dụ (SGK).</b> Với <code>x, y, z = 10, 5, 9</code>:</p>
+<ul>
+  <li><code>b = x &lt; 11 and z &gt; 5</code> → cả hai đều đúng → <code>b</code> là <code>True</code>.</li>
+  <li><code>c = x &gt; 15 or y &lt; 9</code> → x &gt; 15 sai nhưng y &lt; 9 đúng → <code>c</code> là <code>True</code>.</li>
+  <li><code>a = not b</code> → <code>a</code> là <code>False</code>.</li>
+</ul>
+<div class="ghi-nho"><ul>
+  <li>Biểu thức lôgic là biểu thức chỉ nhận giá trị <code>True</code> hoặc <code>False</code>. Giá trị các biểu thức lôgic thuộc kiểu <code>bool</code>.</li>
+  <li>Các phép toán trên kiểu dữ liệu lôgic là <code>and</code> (và), <code>or</code> (hoặc) và <code>not</code> (phủ định).</li>
+</ul></div>
+
+<h2>2. Lệnh if</h2>
+<h3>Dạng thiếu</h3>
+<pre><code>if &lt;điều kiện&gt;:
+    &lt;khối lệnh&gt;</code></pre>
+<p>Python kiểm tra <code>&lt;điều kiện&gt;</code>: nếu <b>đúng</b> thì thực hiện <code>&lt;khối lệnh&gt;</code>; nếu <b>sai</b> thì bỏ qua, chuyển sang lệnh tiếp theo sau <code>if</code>.</p>
+<h3>Dạng đủ</h3>
+<pre><code>if &lt;điều kiện&gt;:
+    &lt;khối lệnh 1&gt;
+else:
+    &lt;khối lệnh 2&gt;</code></pre>
+<p>Nếu <code>&lt;điều kiện&gt;</code> đúng thì thực hiện <code>&lt;khối lệnh 1&gt;</code>, ngược lại thực hiện <code>&lt;khối lệnh 2&gt;</code>. Ví dụ in giá trị tuyệt đối của hiệu hai số a, b:</p>
+<pre><code>if a &gt; b:
+    print(a - b)
+else:
+    print(b - a)</code></pre>
+<div class="ghi-nho">Câu lệnh rẽ nhánh <code>if</code> thể hiện cấu trúc rẽ nhánh trong Python. Khối lệnh của <code>if</code> được viết sau dấu <code>:</code>, cần viết <b>lùi vào và thẳng hàng</b> (mặc định 1 tab hay 4 dấu cách). Từ khoá <code>if</code> và <code>else</code> viết thẳng hàng nhau.</div>
+<div class="chu-y"><ul>
+  <li>Quên dấu hai chấm sau điều kiện hoặc sau <code>else</code> → lỗi cú pháp (SyntaxError).</li>
+  <li>Khối lệnh không lùi vào, hoặc lùi không thẳng hàng → lỗi IndentationError.</li>
+  <li>Lệnh viết <b>sát lề trái</b> sau khối <code>if</code> không thuộc <code>if</code>: nó luôn được thực hiện.</li>
+</ul></div>
+
+<h2>3. Thực hành – chạy thử ngay trên trang</h2>
+<p>Bấm <b>▶ Chạy</b>. Đổi số trong ô "Dữ liệu vào" rồi chạy lại để thử cả hai nhánh.</p>
+
+<div class="py" data-vao="17">
+  <p class="py__de"><b>Nhiệm vụ 1 (SGK).</b> Nhập số tự nhiên n, thông báo n là số chẵn hay số lẻ (dùng số dư <code>n % 2</code>).</p>
+  <textarea class="py__ma" rows="5">n = int(input("Nhập số tự nhiên n: "))
+if n % 2 == 0:
+    print("Số đã nhập là số chẵn.")
+else:
+    print("Số đã nhập là số lẻ.")</textarea>
+</div>
+
+<div class="py" data-vao="120">
+  <p class="py__de"><b>Nhiệm vụ 2 (SGK) – tiền điện tính lũy kế.</b> 0–50 kWh: 1,678 nghìn đồng/kWh; trên 50 đến 100 kWh: 1,734; trên 100 kWh: 2,014. Nhập số kWh, in số tiền (nghìn đồng, làm tròn bằng <code>round()</code>).</p>
+  <textarea class="py__ma" rows="9">k = float(input("Nhập số kWh tiêu thụ điện nhà em: "))
+if k <= 50:
+    t = k * 1.678
+else:
+    if k <= 100:
+        t = 50 * 1.678 + (k - 50) * 1.734
+    else:
+        t = 50 * 1.678 + 50 * 1.734 + (k - 100) * 2.014
+print("Số tiền điện phải trả là:", round(t), "nghìn đồng")</textarea>
+  <details class="goi-y"><summary>Kiểm tra bằng tay</summary><p>Với k = 120: 50 × 1,678 + 50 × 1,734 + 20 × 2,014 = 83,9 + 86,7 + 40,28 = 210,88 → làm tròn 211 nghìn đồng. Chú ý trong máy tính số thập phân viết bằng dấu chấm: <code>1.678</code>.</p></details>
+</div>
+
+<div class="py" data-vao="7.5">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Mua cam dưới 5 kg: 12 000 đồng/kg; từ 5 kg trở lên: 10 000 đồng/kg. Nhập số kg, tính tiền. Em hãy viết tiếp lệnh <code>if</code>.</p>
+  <textarea class="py__ma" rows="5">kg = float(input("Số kg cam mua: "))
+# Em viết lệnh if ... else ở đây để tính tien
+tien = 0
+print("Số tiền phải trả:", tien, "đồng")</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>kg = float(input("Số kg cam mua: "))
+if kg &lt; 5:
+    tien = kg * 12000
+else:
+    tien = kg * 10000
+print("Số tiền phải trả:", tien, "đồng")</code></pre><p>Với 7,5 kg: 75000.0 đồng; với 4 kg: 48000.0 đồng.</p></details>
+</div>
+
+<div class="py" data-vao="2100">
+  <p class="py__de"><b>Vận dụng 2 (SGK) – năm nhuận.</b> Năm n là năm nhuận nếu n chia hết cho 400, hoặc n chia hết cho 4 đồng thời không chia hết cho 100. Thử với 2024, 2100, 2000.</p>
+  <textarea class="py__ma" rows="5">n = int(input("Nhập năm n: "))
+if n % 400 == 0 or (n % 4 == 0 and n % 100 != 0):
+    print(n, "là năm nhuận")
+else:
+    print(n, "không là năm nhuận")</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>2024: năm nhuận; 2100: không nhuận (chia hết cho 100 nhưng không chia hết cho 400); 2000: năm nhuận.</p></details>
+</div>
+
+<h2>4. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Mỗi biểu thức có giá trị True hay False: <code>100%4 == 0</code>; <code>111//5 != 20 or 20%3 != 0</code>?</li>
+  <li>Viết biểu thức lôgic: a) x nằm trong khoảng (0; 10); b) y nằm ngoài đoạn [1; 2]; c) z nằm trong đoạn [0; 1] hoặc [5; 10].</li>
+  <li>Đoạn chương trình sau làm gì?<pre><code>k = int(input("Nhập một số nguyên dương: "))
+if k &lt;= 0:
+    print("Bạn nhập sai rồi!")</code></pre></li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Cả hai đều True (111//5 = 22 khác 20).</li>
+  <li>a) <code>0 &lt; x and x &lt; 10</code>; b) <code>y &lt; 1 or y &gt; 2</code>; c) <code>(0 &lt;= z and z &lt;= 1) or (5 &lt;= z and z &lt;= 10)</code>.</li>
+  <li>Nhập số nguyên k; nếu k không dương (k ≤ 0) thì báo "Bạn nhập sai rồi!", nếu k dương thì không in gì.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai18.html">← Bài 18. Các lệnh vào ra đơn giản</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 19 ›</a>
+</nav>
+</main>
+<script src="chay-python.js"></script>
+</body>
+</html>

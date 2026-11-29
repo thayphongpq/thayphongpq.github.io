@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 18. Các lệnh vào ra đơn giản – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 18</small>Các lệnh vào ra đơn giản</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 97–100.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết và thực hiện được một số lệnh vào, ra đơn giản.</li>
+  <li>Thực hiện được một số chuyển đổi dữ liệu giữa các kiểu dữ liệu cơ bản.</li>
+</ul></div>
+
+<h2>1. Các lệnh vào ra đơn giản</h2>
+<p>Lệnh <code>input()</code> nhập dữ liệu từ thiết bị vào chuẩn, thường là <b>bàn phím</b>. Em có thể gõ số, biểu thức hay xâu, nhưng kết quả <code>input()</code> trả về <b>luôn là một xâu kí tự</b>.</p>
+<pre><code>&lt;biến&gt; = input(&lt;Dòng thông báo&gt;)</code></pre>
+<pre><code>&gt;&gt;&gt; input("Nhập một số: ")
+Nhập một số: 12
+'12'</code></pre>
+<p>Kết quả là <code>'12'</code> (có dấu nháy) – tức là xâu "12", chưa phải số 12.</p>
+<p>Lệnh <code>print()</code> đưa dữ liệu ra thiết bị ra chuẩn, thường là <b>màn hình</b>. Có thể in một hay nhiều dữ liệu (cách nhau bởi dấu phẩy), khác kiểu nhau, kể cả biểu thức tính toán. Các giá trị in ra được ngăn cách bởi một dấu cách.</p>
+<pre><code>name = input("Nhập họ tên em: ")
+print("Xin chào", name)</code></pre>
+<div class="ghi-nho">Các lệnh vào ra đơn giản của Python bao gồm lệnh <code>input()</code> và lệnh <code>print()</code>.</div>
+
+<h2>2. Kiểu dữ liệu và chuyển đổi kiểu dữ liệu</h2>
+<h3>a) Nhận biết kiểu dữ liệu bằng lệnh type()</h3>
+<div class="bang"><table>
+  <tr><th>Kiểu</th><th>Ý nghĩa</th><th>Ví dụ giá trị</th></tr>
+  <tr><td><code>int</code></td><td>số nguyên</td><td><code>10</code>, <code>-7</code></td></tr>
+  <tr><td><code>float</code></td><td>số thực</td><td><code>1.8</code>, <code>8.0</code></td></tr>
+  <tr><td><code>str</code></td><td>xâu kí tự</td><td><code>"One"</code>, <code>"123"</code></td></tr>
+  <tr><td><code>bool</code></td><td>lôgic</td><td><code>True</code>, <code>False</code></td></tr>
+</table></div>
+<pre><code>&gt;&gt;&gt; n, x, s = 10, 1.8, "One"
+&gt;&gt;&gt; type(n)
+&lt;class 'int'&gt;
+&gt;&gt;&gt; type(x)
+&lt;class 'float'&gt;
+&gt;&gt;&gt; type(s)
+&lt;class 'str'&gt;
+&gt;&gt;&gt; type(10 &gt; 3)
+&lt;class 'bool'&gt;</code></pre>
+<p>Kết quả của phép so sánh (như <code>3 &gt; 2</code>) chỉ là <code>True</code> hoặc <code>False</code>, thuộc kiểu lôgic <code>bool</code>.</p>
+<div class="ghi-nho"><ul>
+  <li>Một số kiểu dữ liệu cơ bản của Python: <code>int</code> (số nguyên), <code>float</code> (số thực), <code>str</code> (xâu kí tự), <code>bool</code> (lôgic).</li>
+  <li>Lệnh <code>type()</code> dùng để nhận biết kiểu dữ liệu của biến.</li>
+</ul></div>
+
+<h3>b) Chuyển đổi kiểu: int(), float(), str()</h3>
+<div class="bang"><table>
+  <tr><th>Lệnh</th><th>Chức năng</th><th>Ví dụ</th><th>Kết quả</th></tr>
+  <tr><td rowspan="3"><code>int()</code></td><td rowspan="3">Đổi số thực hoặc xâu chứa số nguyên thành số nguyên</td><td><code>int(12.6)</code></td><td><code>12</code> (bỏ phần thập phân, không làm tròn)</td></tr>
+  <tr><td><code>int("123")</code></td><td><code>123</code></td></tr>
+  <tr><td><code>int("10.35")</code></td><td>Lỗi <code>ValueError</code></td></tr>
+  <tr><td rowspan="2"><code>float()</code></td><td rowspan="2">Đổi số nguyên hoặc xâu thành số thực</td><td><code>float(8)</code></td><td><code>8.0</code></td></tr>
+  <tr><td><code>float("10.23")</code></td><td><code>10.23</code></td></tr>
+  <tr><td rowspan="3"><code>str()</code></td><td rowspan="3">Đổi dữ liệu kiểu khác thành xâu</td><td><code>str(12+34)</code></td><td><code>'46'</code></td></tr>
+  <tr><td><code>str(12.567)</code></td><td><code>'12.567'</code></td></tr>
+  <tr><td><code>str(2&gt;3)</code></td><td><code>'False'</code></td></tr>
+</table></div>
+<p><b>Chú ý:</b> <code>int()</code>, <code>float()</code> chỉ đổi được xâu ghi <b>trực tiếp một giá trị số</b>; xâu chứa công thức như <code>"12+45"</code> sẽ báo lỗi:</p>
+<pre><code>&gt;&gt;&gt; int("12+45")
+ValueError: invalid literal for int() with base 10: '12+45'</code></pre>
+<div class="ghi-nho"><ul>
+  <li>Các lệnh <code>int()</code>, <code>float()</code>, <code>str()</code> chuyển dữ liệu từ kiểu khác về kiểu số nguyên, số thực và xâu kí tự.</li>
+  <li><code>int()</code>, <code>float()</code> không chuyển đổi được xâu là biểu thức toán.</li>
+</ul></div>
+
+<h3>c) Nhập số từ bàn phím</h3>
+<p>Vì <code>input()</code> luôn trả về xâu, muốn có <b>số</b> thì phải chuyển đổi ngay sau khi nhập:</p>
+<pre><code>n = int(input("Nhập số tự nhiên: "))     # nhập số nguyên
+x = float(input("Nhập số thực x: "))     # nhập số thực</code></pre>
+<div class="chu-y">
+  <p>Viết <code>x = input("Nhập số x: ")</code> rồi tính <code>x + 1</code> sẽ báo lỗi, vì x là xâu. Còn <code>a = input()</code>, <code>b = input()</code> với a = "3", b = "4" thì <code>a + b</code> cho <code>"34"</code> (ghép xâu) chứ không phải 7.</p>
+  <p>Nhập số thực có phần thập phân mà dùng <code>int(input())</code> sẽ báo lỗi. Trong máy tính, số thập phân viết bằng dấu chấm <code>2.5</code>, không viết <code>2,5</code>.</p>
+</div>
+
+<h2>3. Thực hành – chạy thử ngay trên trang</h2>
+<p>Bấm <b>▶ Chạy</b>. Chương trình có <code>input()</code> sẽ lấy dữ liệu trong ô "Dữ liệu vào" (mỗi dòng một giá trị). Em sửa dữ liệu hoặc sửa mã rồi chạy lại.</p>
+
+<div class="py" data-vao="12\n7\n30">
+  <p class="py__de"><b>Nhiệm vụ 1 (SGK).</b> Nhập lần lượt ba số tự nhiên m, n, p rồi in ra tổng của ba số.</p>
+  <textarea class="py__ma" rows="5">m = int(input("Nhập số nguyên m: "))
+n = int(input("Nhập số nguyên n: "))
+p = int(input("Nhập số nguyên p: "))
+print("Tổng ba số đã nhập là", m + n + p)</textarea>
+</div>
+
+<div class="py" data-vao="Nguyễn Hoà Bình\n15">
+  <p class="py__de"><b>Nhiệm vụ 2 (SGK).</b> Nhập họ tên, sau đó nhập tuổi; in thông báo, ví dụ: Bạn Nguyễn Hoà Bình 15 tuổi.</p>
+  <textarea class="py__ma" rows="4">ten = input("Nhập họ tên học sinh: ")
+tuoi = int(input("Nhập tuổi: "))
+print("Bạn", ten, tuoi, "tuổi")</textarea>
+</div>
+
+<div class="py" data-vao="3\n4">
+  <p class="py__de"><b>Thử nghiệm.</b> Chạy chương trình dưới đây: vì sao kết quả là 34? Hãy sửa để chương trình in ra 7.</p>
+  <textarea class="py__ma" rows="3">a = input("Nhập a: ")
+b = input("Nhập b: ")
+print("a + b =", a + b)</textarea>
+  <details class="goi-y"><summary>Gợi ý</summary><p><code>input()</code> trả về xâu nên <code>a + b</code> là ghép hai xâu "3" và "4". Sửa thành <code>a = int(input("Nhập a: "))</code> và <code>b = int(input("Nhập b: "))</code>.</p></details>
+</div>
+
+<div class="py" data-vao="100000">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Nhập số giây ss, đổi ra ngày, giờ, phút, giây. Em hãy viết tiếp các dòng còn thiếu.</p>
+  <textarea class="py__ma" rows="8">ss = int(input("Nhập số giây: "))
+ngay = ss // 86400          # 1 ngày = 86400 giây
+con_lai = ss % 86400
+gio = con_lai // 3600       # 1 giờ = 3600 giây
+# Em viết tiếp: tính số phút, số giây còn lại
+print(ss, "giây =", ngay, "ngày", gio, "giờ ...")</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>ss = int(input("Nhập số giây: "))
+ngay = ss // 86400
+con_lai = ss % 86400
+gio = con_lai // 3600
+con_lai = con_lai % 3600
+phut = con_lai // 60
+giay = con_lai % 60
+print(ss, "giây =", ngay, "ngày", gio, "giờ", phut, "phút", giay, "giây")</code></pre>
+  <p>Với ss = 100000: 1 ngày 3 giờ 46 phút 40 giây.</p></details>
+</div>
+
+<div class="py" data-vao="3\n4\n5">
+  <p class="py__de"><b>Vận dụng 2 (SGK).</b> Nhập ba số thực dương a, b, c là độ dài ba cạnh của một tam giác; tính chu vi và diện tích theo công thức Heron: S = √(p(p − a)(p − b)(p − c)), p là nửa chu vi.</p>
+  <textarea class="py__ma" rows="7">a = float(input("Nhập a: "))
+b = float(input("Nhập b: "))
+c = float(input("Nhập c: "))
+cv = a + b + c
+p = cv / 2
+s = (p * (p - a) * (p - b) * (p - c)) ** 0.5
+print("Chu vi:", cv, "- Diện tích:", s)</textarea>
+  <details class="goi-y"><summary>Giải thích</summary><p><code>** 0.5</code> là lũy thừa 0,5 – chính là căn bậc hai. Với a, b, c = 3, 4, 5: chu vi 12.0, diện tích 6.0.</p></details>
+</div>
+
+<h2>4. Tự kiểm tra nhanh</h2>
+<ol>
+  <li><code>str(150)</code>, <code>int("1110")</code>, <code>float("15.0")</code> cho giá trị gì?</li>
+  <li>Lệnh nào báo lỗi: <code>int("12.0")</code>, <code>float(13+1)</code>, <code>str(17.001)</code>?</li>
+  <li>Lệnh nào báo lỗi: <code>int("12+45")</code>, <code>float(123.56)</code>, <code>float("123,5.5")</code>?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li><code>'150'</code> (xâu), <code>1110</code> (số nguyên), <code>15.0</code> (số thực).</li>
+  <li><code>int("12.0")</code> báo lỗi vì xâu chứa số thực; <code>float(13+1)</code> = 14.0; <code>str(17.001)</code> = '17.001'.</li>
+  <li><code>int("12+45")</code> (xâu là biểu thức) và <code>float("123,5.5")</code> (có dấu phẩy) báo lỗi; <code>float(123.56)</code> = 123.56.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai17.html">← Bài 17. Biến và lệnh gán</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 18 ›</a>
+  <a href="tin10-bai19.html">Bài 19. Câu lệnh rẽ nhánh if →</a>
+</nav>
+</main>
+<script src="chay-python.js"></script>
+</body>
+</html>

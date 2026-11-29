@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 17. Biến và lệnh gán – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 17</small>Biến và lệnh gán</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 91–96.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết cách thiết lập biến. Phân biệt được biến và từ khoá.</li>
+  <li>Biết sử dụng lệnh gán và thực hiện một số phép toán trên kiểu số nguyên, số thực và xâu kí tự.</li>
+</ul></div>
+
+<h2>1. Biến và lệnh gán</h2>
+<p>Trong Toán, ta dùng chữ (a, b, x…) thay cho số cụ thể. Trong lập trình cũng vậy: <b>biến</b> (variable) là <b>tên của một vùng nhớ</b> dùng để lưu giá trị; giá trị đó có thể thay đổi khi thực hiện chương trình. Trong Python, biến được tạo ra khi thực hiện <b>lệnh gán</b>:</p>
+<pre><code>&lt;biến&gt; = &lt;biểu thức&gt;</code></pre>
+<p>Python <b>tính giá trị biểu thức bên phải</b> rồi gán cho biến bên trái. Kiểu của biến được xác định ngay lúc gán, không cần khai báo kiểu trước. Mọi biến có trong biểu thức phải đã có giá trị.</p>
+<pre><code>&gt;&gt;&gt; x = 5            # x là số nguyên 5
+&gt;&gt;&gt; y = 2
+&gt;&gt;&gt; z = x/y          # z là số thực 2.5
+&gt;&gt;&gt; ten = "Hoài Nam" # ten là xâu kí tự
+&gt;&gt;&gt; print("Xin chào", ten)
+Xin chào Hoài Nam</code></pre>
+<p><b>Gán đồng thời</b> nhiều biến (số biến bên trái bằng số giá trị bên phải) và gán một giá trị cho nhiều biến:</p>
+<pre><code>&gt;&gt;&gt; x, y, z = 10, 5, 1     # x = 10, y = 5, z = 1
+&gt;&gt;&gt; x = y = 1              # x và y cùng bằng 1
+&gt;&gt;&gt; a, b = 10, 7
+&gt;&gt;&gt; a, b = b, a            # hoán đổi: a = 7, b = 10</code></pre>
+<div class="chu-y"><ul>
+  <li><code>x = 5</code> rồi <code>y = "Tin học 10"</code>, sau đó <code>z = x + y</code> → <b>báo lỗi</b>, vì không cộng số với xâu.</li>
+  <li>Dấu <code>=</code> là <b>gán</b>, không phải "bằng nhau" như trong Toán: <code>x = x + 1</code> nghĩa là tăng x thêm 1.</li>
+</ul></div>
+
+<h3>Quy tắc đặt tên biến</h3>
+<ul>
+  <li>Chỉ gồm chữ cái tiếng Anh, chữ số 0–9 và dấu gạch dưới <code>_</code>.</li>
+  <li><b>Không bắt đầu bằng chữ số</b>.</li>
+  <li>Phân biệt chữ hoa và chữ thường (<code>ten</code> và <code>Ten</code> là hai biến khác nhau).</li>
+  <li>Không trùng với <b>từ khoá</b> (xem mục 3). Nên đặt tên dễ nhớ, có ý nghĩa.</li>
+</ul>
+<p>Ví dụ: <code>_name</code>, <code>xyzABC</code>, <code>diem_tb</code> hợp lệ; <code>12abc</code> (bắt đầu bằng số), <code>My country</code> (có dấu cách), <code>m123&amp;b</code> (có kí tự &amp;) không hợp lệ.</p>
+<div class="ghi-nho"><ul>
+  <li>Biến là tên một vùng nhớ dùng để lưu giá trị, giá trị có thể thay đổi khi thực hiện chương trình.</li>
+  <li>Cú pháp lệnh gán: <code>&lt;biến&gt; = &lt;biểu thức&gt;</code>.</li>
+  <li>Tên biến chỉ gồm chữ cái tiếng Anh, chữ số, dấu <code>_</code>; không bắt đầu bằng chữ số; phân biệt chữ hoa, chữ thường.</li>
+</ul></div>
+
+<h2>2. Các phép toán trên số và xâu kí tự</h2>
+<div class="bang"><table>
+  <tr><th>Phép toán</th><th>Ý nghĩa</th><th>Ví dụ (a = 10, b = 3)</th><th>Kết quả</th></tr>
+  <tr><td><code>+ - *</code></td><td>cộng, trừ, nhân</td><td><code>(a+b)**2 + (a-b)*10</code></td><td><code>239</code></td></tr>
+  <tr><td><code>/</code></td><td>chia (kết quả là số thực)</td><td><code>b/2</code></td><td><code>1.5</code></td></tr>
+  <tr><td><code>//</code></td><td>lấy thương nguyên</td><td><code>a//b</code></td><td><code>3</code></td></tr>
+  <tr><td><code>%</code></td><td>lấy số dư</td><td><code>a%b</code></td><td><code>1</code></td></tr>
+  <tr><td><code>**</code></td><td>lũy thừa</td><td><code>b**2</code></td><td><code>9</code></td></tr>
+</table></div>
+<p><b>Thứ tự thực hiện:</b> trong ngoặc trước; rồi <code>**</code>; rồi <code>*</code>, <code>/</code>, <code>//</code>, <code>%</code>; cuối cùng <code>+</code>, <code>-</code>. Cùng mức thì tính từ <b>trái sang phải</b>, riêng lũy thừa tính từ <b>phải sang trái</b>:</p>
+<pre><code>&gt;&gt;&gt; 4**2**3        # = 4**(2**3) = 4**8
+65536
+&gt;&gt;&gt; (4**2)**3
+4096</code></pre>
+<p>Biểu thức có cả số nguyên và số thực thì kết quả là số thực.</p>
+<h3>Phép toán với xâu kí tự</h3>
+<pre><code>&gt;&gt;&gt; s1 = "Hà Nội"
+&gt;&gt;&gt; s2 = "Việt Nam"
+&gt;&gt;&gt; s1 + s2          # nối xâu
+'Hà NộiViệt Nam'
+&gt;&gt;&gt; "123"*5          # lặp xâu 5 lần
+'123123123123123'
+&gt;&gt;&gt; s1*0             # nhân với số n ≤ 0 được xâu rỗng
+''</code></pre>
+<div class="ghi-nho"><ul>
+  <li>Phép toán trên số: <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>//</code>, <code>%</code>, <code>**</code>.</li>
+  <li>Phép toán trên xâu: <code>+</code> (nối xâu) và <code>*</code> (lặp xâu).</li>
+</ul></div>
+
+<h2>3. Từ khoá</h2>
+<p><b>Từ khoá</b> (keyword) là các từ tiếng Anh đặc biệt mà Python dùng cho mục đích riêng. <b>Không được</b> đặt tên biến trùng từ khoá: <code>if = 12</code> hay <code>with = "Độ rộng"</code> đều báo lỗi cú pháp (SyntaxError).</p>
+<p>Một số từ khoá của Python 3: <code>False</code> <code>None</code> <code>True</code> <code>and</code> <code>as</code> <code>assert</code> <code>break</code> <code>class</code> <code>continue</code> <code>def</code> <code>del</code> <code>elif</code> <code>else</code> <code>except</code> <code>finally</code> <code>for</code> <code>from</code> <code>global</code> <code>if</code> <code>import</code> <code>in</code> <code>is</code> <code>lambda</code> <code>nonlocal</code> <code>not</code> <code>or</code> <code>pass</code> <code>raise</code> <code>return</code> <code>try</code> <code>while</code> <code>with</code> <code>yield</code>.</p>
+<p>Chú ý phân biệt hoa thường: <code>True</code> là từ khoá nhưng <code>true</code> là tên biến hợp lệ; <code>_if</code> cũng hợp lệ.</p>
+<div class="ghi-nho">Từ khoá là các từ đặc biệt tham gia vào cấu trúc của ngôn ngữ lập trình. Không được đặt tên biến hay định danh trùng với từ khoá.</div>
+
+<h2>4. Thực hành – chạy thử ngay trên trang</h2>
+<p>Ô chạy giống chế độ soạn thảo: muốn xem giá trị thì dùng <code>print()</code>.</p>
+
+<div class="py">
+  <p class="py__de"><b>Nhiệm vụ 1 (SGK).</b> Tính các biểu thức rồi so sánh với cách tính trong Toán.</p>
+  <textarea class="py__ma" rows="7">print((1+2+3+4+5+6+7+8+9+10)**3)
+print(1/2 + 1/3 + 1/4 + 1/5)
+x, y = 2, 5
+print((x+y)*(x**2 + y**2 - 1))
+a, b, c = 2, 3, 4
+print((a+b+c)*(a+b-c))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>166375; 1.2833333333333332; 196; 9. Trong Python phải viết dấu nhân <code>*</code> giữa hai ngoặc: <code>(x+y)*(...)</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Nhiệm vụ 2 (SGK).</b> Gán bán kính R rồi tính chu vi, diện tích hình tròn. Thử đổi R.</p>
+  <textarea class="py__ma" rows="4">R = 4.5
+pi = 3.14
+print("Chu vi hình tròn là:", 2*R*pi)
+print("Diện tích hình tròn là:", pi*R*R)</textarea>
+  <details class="goi-y"><summary>Vì sao chu vi in ra 28.259999999999998?</summary><p>Máy tính lưu số thực ở hệ nhị phân nên có sai số rất nhỏ. Kết quả đúng là 28,26.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Dự đoán rồi chạy.</b> Sau các lệnh, x và y bằng bao nhiêu? a và b bằng bao nhiêu?</p>
+  <textarea class="py__ma" rows="7">x = 10
+y = x**2 - 1
+x = x/2 + y
+print(x, y)
+a, b = 2, 3
+a, b = a + b, a - b
+print(a, b)</textarea>
+  <details class="goi-y"><summary>Giải thích</summary><p>y = 99, x = 5.0 + 99 = 104.0. Ở lệnh gán đồng thời, vế phải được tính trước với a = 2, b = 3: a = 5, b = −1.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Đổi ss = 684500 giây ra ngày, giờ, phút, giây (1 ngày = 86400 giây, 1 giờ = 3600 giây). Viết tiếp các dòng còn thiếu.</p>
+  <textarea class="py__ma" rows="7">ss = 684500
+ngay = ss // 86400
+du = ss % 86400
+gio = du // 3600
+# Em tính tiếp phut, giay
+print(ss, "giây =", ngay, "ngày", gio, "giờ ...")</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>ss = 684500
+ngay = ss // 86400
+du = ss % 86400
+gio = du // 3600
+du = du % 3600
+phut = du // 60
+giay = du % 60
+print(ss, "giây =", ngay, "ngày", gio, "giờ", phut, "phút", giay, "giây")</code></pre><p>Kết quả: 684500 giây = 7 ngày 22 giờ 8 phút 20 giây.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Luyện tập 2 (SGK).</b> Lệnh sau in ra gì? Để ý dấu cách trong xâu.</p>
+  <textarea class="py__ma" rows="1">print("đồ rê mi "*3 + "pha son la si đô "*2)</textarea>
+</div>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Tên biến nào hợp lệ: <code>_name</code>, <code>12abc</code>, <code>My country</code>, <code>m123&amp;b</code>, <code>xyzABC</code>?</li>
+  <li>Tên nào dùng được làm tên biến: <code>_if</code>, <code>global</code>, <code>nolocal</code>, <code>return</code>, <code>true</code>?</li>
+  <li>Lệnh nào đúng, kết quả bao nhiêu: <code>(12 - 10//2)**2 - 1</code>; <code>(13 + 45**2)(30//12 - 5/2)</code>?</li>
+  <li>Lệnh <code>123a = x + 1</code> có lỗi gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li><code>_name</code> và <code>xyzABC</code>.</li>
+  <li><code>_if</code>, <code>nolocal</code>, <code>true</code> dùng được; <code>global</code> và <code>return</code> là từ khoá nên không dùng được.</li>
+  <li>Lệnh thứ nhất đúng: (12 − 5)² − 1 = 48. Lệnh thứ hai sai vì thiếu dấu nhân <code>*</code> giữa hai ngoặc.</li>
+  <li>Tên biến bắt đầu bằng chữ số → lỗi cú pháp (SyntaxError).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai16.html">← Bài 16. Ngôn ngữ lập trình bậc cao và Python</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 17 ›</a>
+  <a href="tin10-bai18.html">Bài 18. Các lệnh vào ra đơn giản →</a>
+</nav>
+</main>
+<script src="chay-python.js"></script>
+</body>
+</html>
