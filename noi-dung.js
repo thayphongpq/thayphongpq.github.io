@@ -290,14 +290,14 @@ const DE_THI = [
   { ten: "Đề chính thức TN THPT 2026 - Tin học (mã đề 0504) - Định hướng Khoa học máy tính", mon: "Tin học", lop: "12", loai: "Thi thử TN THPT", tep: ["de/tin2026-0504-p1.txt", "de/2026-tin-hoc-0504-cs.txt"], thoiGian: 50, ngay: "2026-06-12" },
   { ten: "Đề chính thức TN THPT 2026 - Tin học (mã đề 0504) - Định hướng Tin học ứng dụng", mon: "Tin học", lop: "12", loai: "Thi thử TN THPT", tep: ["de/tin2026-0504-p1.txt", "de/2026-tin-hoc-0504-ict.txt"], thoiGian: 50, ngay: "2026-06-12" },
   // ----- Tin học 10: đề luyện tập theo bài SGK Kết nối tri thức -----
-  { ten: "Bài 16 – Đề 1. Ngôn ngữ lập trình bậc cao và Python", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai16-de1.txt", thoiGian: 35, ngay: "2026-11-29" },
-  { ten: "Bài 16 – Đề 2. Ngôn ngữ lập trình bậc cao và Python", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai16-de2.txt", thoiGian: 35, ngay: "2026-11-29" },
-  { ten: "Bài 17 – Đề 1. Biến và lệnh gán", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai17-de1.txt", thoiGian: 35, ngay: "2026-11-29" },
-  { ten: "Bài 17 – Đề 2. Biến và lệnh gán", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai17-de2.txt", thoiGian: 35, ngay: "2026-11-29" },
-  { ten: "Bài 18 – Đề 1. Các lệnh vào ra đơn giản", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai18-de1.txt", thoiGian: 35, ngay: "2026-11-29" },
-  { ten: "Bài 18 – Đề 2. Các lệnh vào ra đơn giản", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai18-de2.txt", thoiGian: 35, ngay: "2026-11-29" },
-  { ten: "Bài 19 – Đề 1. Câu lệnh rẽ nhánh if", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai19-de1.txt", thoiGian: 35, ngay: "2026-11-29" },
-  { ten: "Bài 19 – Đề 2. Câu lệnh rẽ nhánh if", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai19-de2.txt", thoiGian: 35, ngay: "2026-11-29" },
+  { ten: "Bài 16 – Đề 1. Ngôn ngữ lập trình bậc cao và Python", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai16-de1.txt", thoiGian: 45, ngay: "2026-11-29" },
+  { ten: "Bài 16 – Đề 2. Ngôn ngữ lập trình bậc cao và Python", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai16-de2.txt", thoiGian: 45, ngay: "2026-11-29" },
+  { ten: "Bài 17 – Đề 1. Biến và lệnh gán", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai17-de1.txt", thoiGian: 45, ngay: "2026-11-29" },
+  { ten: "Bài 17 – Đề 2. Biến và lệnh gán", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai17-de2.txt", thoiGian: 45, ngay: "2026-11-29" },
+  { ten: "Bài 18 – Đề 1. Các lệnh vào ra đơn giản", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai18-de1.txt", thoiGian: 45, ngay: "2026-11-29" },
+  { ten: "Bài 18 – Đề 2. Các lệnh vào ra đơn giản", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai18-de2.txt", thoiGian: 45, ngay: "2026-11-29" },
+  { ten: "Bài 19 – Đề 1. Câu lệnh rẽ nhánh if", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai19-de1.txt", thoiGian: 45, ngay: "2026-11-29" },
+  { ten: "Bài 19 – Đề 2. Câu lệnh rẽ nhánh if", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai19-de2.txt", thoiGian: 45, ngay: "2026-11-29" },
 
   // Hai đề mẫu dưới đây đang tạm ẩn (có // ở đầu dòng). Tệp đề mẫu vẫn còn trong thư mục de/ để soạn theo.
   // { ten: "Mẫu: Thi thử TN THPT Vật lí (đề rút gọn)", mon: "Vật lý", lop: "12", loai: "Thi thử TN THPT", tep: "de/mau-vat-ly-12-thi-thu.txt", thoiGian: 15, ngay: "2026-11-10" },
