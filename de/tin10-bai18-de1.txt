@@ -1,4 +1,4 @@
-Thời gian: 35
+Thời gian: 45
 
 PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
 
@@ -51,42 +51,63 @@ C. `<class 'str'>`
 D. `<class 'bool'>`
 Lời giải: 3.0 có dấu chấm thập phân nên là số thực, kiểu `float`.
 
-Câu 8. Lệnh `int(9.8)` cho kết quả là
+Câu 8. Các lệnh `int()`, `float()`, `str()` trong Python có chức năng chung nào?
+*A. Chuyển đổi dữ liệu từ kiểu này sang kiểu khác
+B. Nhập dữ liệu từ bàn phím
+C. Đưa dữ liệu ra màn hình
+D. Nhận biết kiểu dữ liệu của biến
+Lời giải: Theo SGK, `int()`, `float()`, `str()` chuyển đổi dữ liệu từ các kiểu khác về kiểu số nguyên, số thực và xâu kí tự; nhập là `input()`, đưa ra là `print()`, nhận biết kiểu là `type()`.
+
+Câu 9. Lệnh `float("10.23")` cho kết quả là
+*A. Số thực 10.23
+B. Xâu `'10.23'`
+C. Số nguyên 10
+D. báo lỗi ValueError
+Lời giải: Lệnh `float()` chuyển xâu ghi số thực "10.23" thành số thực 10.23.
+
+Câu 10. Lệnh `int(9.8)` cho kết quả là
 *A. 9
 B. 10
 C. 9.8
 D. báo lỗi ValueError
 Lời giải: Lệnh `int()` chuyển số thực thành số nguyên bằng cách bỏ phần thập phân (không làm tròn), nên được 9.
 
-Câu 9. Lệnh nào sau đây báo lỗi khi thực hiện?
+Câu 11. Lệnh nào sau đây báo lỗi khi thực hiện?
 A. `int("25")`
 B. `float("2.5")`
 *C. `int("2.5")`
 D. `str(2.5)`
 Lời giải: Lệnh `int()` không chuyển đổi được xâu chứa số thực, `int("2.5")` báo lỗi ValueError.
 
-Câu 10. Lệnh `str(10+5)` cho kết quả là
+Câu 12. Lệnh `str(10+5)` cho kết quả là
 *A. `'15'`
 B. `'10+5'`
 C. `15`
 D. `'105'`
 Lời giải: Python tính biểu thức 10+5 được 15 trước, rồi `str()` chuyển số 15 thành xâu '15'.
 
-Câu 11. Lệnh nào sau đây nhập dữ liệu từ bàn phím và gán cho biến n một giá trị kiểu số nguyên (`int`) khi người dùng gõ 15?
+Câu 13. Lệnh nào sau đây nhập dữ liệu từ bàn phím và gán cho biến n một giá trị kiểu số nguyên (`int`) khi người dùng gõ 15?
 *A. `n = int(input("Nhập n: "))`
 B. `n = input("Nhập n: ")`
 C. `n = input(int("Nhập n: "))`
 D. `int(n) = input("Nhập n: ")`
 Lời giải: Dữ liệu nhập vào là xâu nên phải dùng `int()` bọc ngoài `input()` để chuyển sang số nguyên. `n = input(...)` chỉ cho xâu "15"; `int("Nhập n: ")` báo lỗi ValueError; `int(n) = ...` báo lỗi SyntaxError vì không gán được cho lệnh.
 
-Câu 12. Biểu thức `7 > 10` có giá trị nào và thuộc kiểu dữ liệu nào?
+Câu 14. Biểu thức `7 > 10` có giá trị nào và thuộc kiểu dữ liệu nào?
 A. True, kiểu bool
 *B. False, kiểu bool
 C. False, kiểu str
 D. 7 > 10, kiểu str
 Lời giải: 7 không lớn hơn 10 nên biểu thức có giá trị False; biểu thức so sánh có kiểu lôgic (bool).
 
-Câu 13. Cho chương trình sau:
+Câu 15. Lệnh `type(8 / 2)` cho kết quả nào?
+A. `<class 'int'>`
+*B. `<class 'float'>`
+C. `<class 'str'>`
+D. `<class 'bool'>`
+Lời giải: Phép chia / luôn cho kết quả số thực: 8 / 2 = 4.0, kiểu `float`.
+
+Câu 16. Cho chương trình sau:
 ```python
 a = input("a = ")
 b = input("b = ")
@@ -99,7 +120,7 @@ C. 3 4
 D. báo lỗi TypeError
 Lời giải: a và b đều là xâu "3" và "4"; phép + nối hai xâu được "34".
 
-Câu 14. Cho chương trình sau:
+Câu 17. Cho chương trình sau:
 ```python
 x = float(input())
 print(x * 2)
@@ -111,7 +132,7 @@ C. 55
 D. báo lỗi ValueError
 Lời giải: `float("5")` cho 5.0, nhân 2 được số thực 10.0.
 
-Câu 15. Cho chương trình sau:
+Câu 18. Cho chương trình sau:
 ```python
 s = "12"
 n = int(s) * 3
@@ -124,7 +145,7 @@ C. 121212 1212
 D. 36 36
 Lời giải: `int(s)` là số 12 nên n = 36; còn s là xâu nên `s * 2` lặp xâu được "1212".
 
-Câu 16. Cho chương trình sau:
+Câu 19. Cho chương trình sau:
 ```python
 tuoi = input("Nhập tuổi: ")
 print("Năm sau em", tuoi + 1, "tuổi")
@@ -135,6 +156,72 @@ B. In ra: Năm sau em 151 tuổi
 *C. Báo lỗi TypeError vì không cộng được xâu với số
 D. Báo lỗi ValueError vì nhập sai kiểu
 Lời giải: tuoi là xâu "15", phép `tuoi + 1` cộng xâu với số nguyên nên báo lỗi TypeError; cần viết `tuoi = int(input("Nhập tuổi: "))`.
+
+Câu 20. Cho chương trình sau:
+```python
+a = int(input())
+b = int(input())
+print(a * b - a % b)
+```
+Khi chạy, người dùng nhập 9 rồi nhập 4. Chương trình in ra
+*A. 35
+B. 34
+C. 3
+D. 27
+Lời giải: Phép * và % thực hiện trước phép -: a * b = 36; a % b = 9 % 4 = 1; 36 - 1 = 35. (34 là nhầm % với //.)
+
+Câu 21. Cho chương trình sau:
+```python
+x = float(input())
+y = int(x) + int("20")
+print(y)
+```
+Khi chạy, người dùng nhập 7.9. Chương trình in ra
+*A. 27
+B. 28
+C. 27.9
+D. báo lỗi ValueError
+Lời giải: x = 7.9; `int(7.9)` bỏ phần thập phân được 7 (không làm tròn); `int("20")` = 20; y = 7 + 20 = 27.
+
+Câu 22. Chương trình sau nhập số giây ss rồi in ra số phút lẻ (sau khi đã tách ra số giờ):
+```python
+ss = int(input())
+print(ss % 3600 // 60)
+```
+Khi chạy, người dùng nhập 4000. Chương trình in ra
+*A. 6
+B. 66
+C. 40
+D. 1
+Lời giải: Các phép % và // cùng mức ưu tiên, thực hiện từ trái sang phải: 4000 % 3600 = 400; 400 // 60 = 6.
+
+Câu 23. Cho chương trình sau:
+```python
+n = 5
+s = str(n) * 3
+print(int(s) + 1)
+```
+Chương trình in ra
+*A. 556
+B. 16
+C. 5551
+D. báo lỗi TypeError
+Lời giải: `str(5)` = "5"; lặp 3 lần được xâu "555"; `int("555")` = 555 là số nên 555 + 1 = 556.
+
+Câu 24. Chương trình sau nhập độ dài ba cạnh a, b, c của một tam giác rồi tính nửa chu vi p:
+```python
+a = float(input())
+b = float(input())
+c = float(input())
+p = (a + b + c) / 2
+print(p)
+```
+Khi chạy, người dùng nhập lần lượt 3, 4, 5. Chương trình in ra
+*A. 6.0
+B. 6
+C. 12.0
+D. 9.5
+Lời giải: a, b, c là số thực 3.0, 4.0, 5.0; p = 12.0 / 2 = 6.0 (kiểu `float`). 9.5 là nhầm khi bỏ cặp ngoặc (chỉ chia c cho 2).
 
 PHẦN II. Câu trắc nghiệm đúng sai
 
@@ -162,9 +249,9 @@ print("Thương nguyên là", m // n)
 Khi chạy, người dùng nhập m là 17, n là 5. Mỗi phát biểu sau đúng hay sai?
 a) Dòng kết quả thứ nhất in ra là: Tổng là 22 (Đ)
 b) Dòng kết quả thứ hai in ra là: Thương nguyên là 3.4 (S)
-c) Nếu bỏ lệnh `int()` ở hai dòng đầu (chỉ dùng `input()`) và vẫn nhập 17, 5 thì biểu thức `m + n` cho kết quả là xâu "175". (Đ)
-d) Nếu nhập m là 17.5 thì m nhận giá trị 17 và chương trình chạy tiếp bình thường. (S)
-Lời giải: 17 + 5 = 22; 17 // 5 = 3 (lấy thương nguyên). Nếu không dùng `int()` thì m, n là xâu, "17" + "5" nối thành "175" (khi đó lệnh `m // n` ở dòng cuối sẽ báo lỗi TypeError vì không chia được hai xâu). `int("17.5")` báo lỗi ValueError vì xâu chứa số thực.
+c) Nếu chạy lại và nhập m là 5, n là 17 thì dòng kết quả thứ hai in ra là: Thương nguyên là 0 (Đ)
+d) Biến m có kiểu dữ liệu `str` vì được nhập bằng lệnh `input()`. (S)
+Lời giải: 17 + 5 = 22; 17 // 5 = 3 (lấy thương nguyên). Với m = 5, n = 17 thì 5 // 17 = 0. Dữ liệu nhập là xâu "17" nhưng đã được `int()` chuyển thành số nguyên nên m có kiểu `int`.
 
 Câu 4. Mỗi phát biểu sau về lệnh `input()` và lệnh `print()` đúng hay sai?
 a) Trong lệnh `input()` có thể ghi một dòng thông báo trong cặp ngoặc để hướng dẫn người dùng nhập dữ liệu. (Đ)
@@ -172,44 +259,3 @@ b) Mỗi lệnh `print()` chỉ đưa ra được đúng một dữ liệu. (S)
 c) Sau lệnh `x = input("Nhập số x: ")`, nếu người dùng gõ 12 thì x là số nguyên 12. (S)
 d) Lệnh `print("Kết quả:", 3 * 4)` in ra màn hình: Kết quả: 12 (Đ)
 Lời giải: Cú pháp `<biến> = input(<Dòng thông báo>)`; `print()` đưa ra được nhiều dữ liệu khác kiểu, cho phép cả biểu thức; `input()` luôn cho xâu nên x là xâu "12"; Python tính 3 * 4 = 12 rồi in cách dấu cách.
-
-PHẦN III. Câu trắc nghiệm trả lời ngắn
-
-Câu 1. Cho chương trình sau:
-```python
-a = int(input())
-b = int(input())
-print(a * b - a % b)
-```
-Khi chạy, người dùng nhập 9 rồi nhập 4. Chương trình in ra số nào?
-Đáp án: 35
-Lời giải: a * b = 36; a % b = 9 % 4 = 1; 36 - 1 = 35.
-
-Câu 2. Cho chương trình sau:
-```python
-x = float(input())
-y = int(x) + int("20")
-print(y)
-```
-Khi chạy, người dùng nhập 7.9. Chương trình in ra số nào?
-Đáp án: 27
-Lời giải: x = 7.9; `int(7.9)` bỏ phần thập phân được 7; `int("20")` = 20; y = 7 + 20 = 27.
-
-Câu 3. Chương trình sau nhập số giây ss rồi in ra số phút lẻ (sau khi đã tách ra số giờ):
-```python
-ss = int(input())
-print(ss % 3600 // 60)
-```
-Khi chạy, người dùng nhập 4000. Chương trình in ra số nào?
-Đáp án: 6
-Lời giải: Các phép % và // cùng mức ưu tiên, thực hiện từ trái sang phải: 4000 % 3600 = 400; 400 // 60 = 6.
-
-Câu 4. Cho chương trình sau:
-```python
-n = 5
-s = str(n) * 3
-print(int(s) + 1)
-```
-Chương trình in ra số nào?
-Đáp án: 556
-Lời giải: `str(5)` = "5"; lặp 3 lần được xâu "555"; `int("555")` = 555; 555 + 1 = 556.

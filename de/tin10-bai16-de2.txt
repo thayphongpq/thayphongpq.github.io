@@ -1,4 +1,4 @@
-Thời gian: 35
+Thời gian: 45
 
 PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
 
@@ -76,8 +76,8 @@ Câu 11. Khẳng định nào sau đây về chế độ soạn thảo của Pyt
 A. Mỗi lệnh được thực hiện ngay khi nhấn Enter xuống dòng.
 B. Tệp chương trình được lưu với phần mở rộng .txt.
 *C. Mỗi lệnh viết trên một dòng; viết xong lưu tệp rồi chọn Run để thực hiện chương trình.
-D. Chỉ soạn được chương trình Python trong IDLE, không dùng được Thonny hay PyCharm.
-Lời giải: Ở chế độ soạn thảo, chương trình gồm nhiều dòng lệnh, lưu tệp .py rồi chọn Run để chạy. Có thể soạn bằng nhiều phần mềm như Wingware, PyCharm, Thonny, Visual Studio...
+D. Mỗi chương trình chỉ được viết đúng một dòng lệnh.
+Lời giải: Ở chế độ soạn thảo, chương trình gồm nhiều dòng lệnh, mỗi lệnh viết trên một dòng; nhấn Enter chỉ để xuống dòng; viết xong lưu tệp .py rồi chọn Run để chạy.
 
 Câu 12. Vì sao lệnh `"Bạn là học sinh, bạn tên là "Trần Minh Khang""` bị Python báo lỗi cú pháp (SyntaxError)?
 A. Vì xâu có chứa dấu phẩy.
@@ -114,11 +114,73 @@ B. `print("3 +", 5)`
 D. `print(3 + 5)`
 Lời giải: Trong `print(3 + * 5)` biểu thức có hai phép toán liền nhau nên sai cú pháp. Khi 3 + * 5 nằm trong cặp nháy thì đó chỉ là xâu kí tự, không bị tính nên không lỗi.
 
+Câu 17. Phát biểu nào sau đây về ngôn ngữ lập trình Python là đúng?
+A. Python là phần mềm phải trả phí bản quyền mới được sử dụng.
+*B. Python là mã nguồn mở và có nhiều thư viện hỗ trợ như trí tuệ nhân tạo, phân tích dữ liệu, kĩ thuật robot.
+C. Python chỉ tính toán được với số nguyên, không tính được với số thực.
+D. Python có cú pháp phức tạp nên ít được dùng trong giáo dục.
+Lời giải: Python là mã nguồn mở, có nhiều thư viện; cú pháp đơn giản, được dùng phổ biến trong nghiên cứu và giáo dục; Python tính toán được cả với số nguyên và số thực.
+
+Câu 18. Môi trường lập trình Python có thể chạy trên những thiết bị nào?
+A. Chỉ chạy trên máy tính dùng hệ điều hành Windows.
+B. Chỉ chạy trên điện thoại thông minh.
+*C. Nhiều loại thiết bị như máy tính, điện thoại thông minh, robot giáo dục.
+D. Chỉ chạy trên máy tính đã cài sẵn hợp ngữ.
+Lời giải: Môi trường lập trình Python không phụ thuộc hệ điều hành, chạy được trên máy tính, điện thoại thông minh, robot giáo dục...
+
+Câu 19. Ở chế độ gõ lệnh trực tiếp, gõ `print(5 + 2*7)` rồi nhấn Enter thì màn hình hiện ra gì?
+A. 49
+*B. 19
+C. 19.0
+D. `5 + 2*7`
+Lời giải: Nhân trước, cộng sau: 2*7 = 14; 5 + 14 = 19. Không có phép chia / nên kết quả là số nguyên 19.
+
+Câu 20. Lệnh `print(3*10 - 16, 10 + 13)` in ra màn hình dòng nào?
+A. `14, 23`
+B. `-18 23`
+*C. `14 23`
+D. `1423`
+Lời giải: 3*10 - 16 = 30 - 16 = 14; 10 + 13 = 23. print() in hai giá trị trên một dòng, cách nhau một dấu cách.
+
+Câu 21. Lệnh `print(15 - 4*3 + 9/3)` in ra số nào?
+A. 6
+B. 36.0
+C. 4.0
+*D. 6.0
+Lời giải: 4*3 = 12; 9/3 = 3.0; 15 - 12 + 3.0 = 6.0. Kết quả là số thực vì có phép chia /.
+
+Câu 22. Lệnh `print(3*7 - 5/2)` in ra số nào?
+*A. 18.5
+B. 8.0
+C. 18
+D. 19
+Lời giải: Nhân, chia trước: 3*7 = 21; 5/2 = 2.5; rồi 21 - 2.5 = 18.5.
+
+Câu 23. Khi chạy chương trình sau, màn hình hiện ra tất cả bao nhiêu dòng chữ?
+```python
+# Hai câu tục ngữ
+print("""Không có việc gì khó
+Chỉ sợ lòng không bền""")
+print("Hết")
+```
+A. 1
+B. 2
+*C. 3
+D. 4
+Lời giải: Dòng chú thích không được in. Xâu trong cặp ba dấu nháy kép có xuống dòng nên in ra 2 dòng; lệnh print("Hết") in thêm 1 dòng. Tổng cộng 3 dòng.
+
+Câu 24. Lệnh `print("Đáp số:", 100 - 25*3 + 5)` in ra màn hình dòng nào?
+A. `Đáp số: 20`
+B. `Đáp số: 230`
+*C. `Đáp số: 30`
+D. `Đáp số: 100 - 25*3 + 5`
+Lời giải: 25*3 = 75; 100 - 75 + 5 = 30 (cộng, trừ thực hiện lần lượt từ trái sang phải). Phần trong cặp nháy được in nguyên văn, biểu thức ngoài cặp nháy được tính.
+
 PHẦN II. Câu trắc nghiệm đúng sai
 
-Câu 1. Các nhận định sau về các loại ngôn ngữ lập trình là đúng hay sai?
+Câu 1. Các nhận định sau về ngôn ngữ lập trình là đúng hay sai?
 a) Câu lệnh hợp ngữ dùng các từ viết tắt, thường là từ tiếng Anh, ví dụ `JMP SIGNON`. (Đ)
-b) Chương trình viết bằng ngôn ngữ máy là các dãy số nhị phân. (Đ)
+b) Python do Guido van Rossum, người Hà Lan, tạo ra. (Đ)
 c) Ngôn ngữ lập trình bậc cao khó viết, khó hiểu hơn hợp ngữ. (S)
 d) Chương trình dịch dùng để dịch chương trình viết bằng ngôn ngữ máy sang ngôn ngữ bậc cao. (S)
 Lời giải: a) đúng. b) đúng. c) sai: ngôn ngữ bậc cao có câu lệnh gần ngôn ngữ tự nhiên nên dễ viết, dễ hiểu hơn. d) sai: chương trình dịch dịch chương trình viết bằng ngôn ngữ bậc cao sang ngôn ngữ máy.
@@ -134,47 +196,23 @@ Câu 3. Bạn Hà soạn chương trình sau ở chế độ soạn thảo rồi
 ```python
 # Bài tập về nhà
 print("Lớp 10A")
-print(7 + 8, 9/3)
+print(7 + 8, 10/4)
 ```
-a) Hà có thể lưu tệp với tên Baitap.py bằng File/Save hoặc tổ hợp phím Ctrl + S. (Đ)
-b) Dòng thứ hai in ra màn hình là `15 3` (S)
-c) Kết quả in ra màn hình gồm 2 dòng. (Đ)
+a) Hà có thể lưu tệp với tên Baitap.py bằng File/Save. (Đ)
+b) Dòng thứ hai in ra màn hình là `15 2.5` (Đ)
+c) Kết quả in ra màn hình gồm 3 dòng. (S)
 d) Dòng đầu tiên in ra màn hình là `# Bài tập về nhà` (S)
-Lời giải: a) đúng. b) sai: 9/3 = 3.0 nên dòng thứ hai là `15 3.0`. c) đúng: chỉ hai lệnh print() được thực hiện. d) sai: dòng bắt đầu bằng # là chú thích, không được in; dòng đầu in ra là Lớp 10A.
+Lời giải: a) đúng. b) đúng: 7 + 8 = 15; 10/4 = 2.5; hai giá trị cách nhau một dấu cách. c) sai: dòng chú thích không được in, chỉ hai lệnh print() được thực hiện nên có 2 dòng. d) sai: dòng bắt đầu bằng # là chú thích, không được in; dòng đầu in ra là Lớp 10A.
 
 Câu 4. Bạn Minh lần lượt gõ các lệnh sau ở chế độ gõ lệnh trực tiếp (mỗi lệnh gõ sau dấu nhắc rồi nhấn Enter).
 ```python
 8
 4.5
-8/4
+8 - 4.5
 "Tin học"
 ```
-a) Python nhận biết `8` là số nguyên. (Đ)
-b) Lệnh `8/4` cho kết quả 2, là số nguyên. (S)
+a) Python nhận biết `8` là số thực. (S)
+b) Lệnh `8 - 4.5` cho kết quả 3.5. (Đ)
 c) Python nhận biết `4.5` là số thực. (Đ)
 d) Nếu gõ Tin học mà không có cặp nháy thì Python vẫn hiểu đó là xâu kí tự. (S)
-Lời giải: a) đúng. b) sai: phép / luôn cho số thực, 8/4 = 2.0. c) đúng. d) sai: xâu kí tự phải đặt trong cặp nháy; không có cặp nháy Python sẽ báo lỗi.
-
-PHẦN III. Câu trắc nghiệm trả lời ngắn
-
-Câu 1. Lệnh `print(15 - 4*3 + 9/3)` in ra số nào?
-Đáp án: 6
-Lời giải: 4*3 = 12; 9/3 = 3.0; 15 - 12 + 3.0 = 6.0. Máy in ra 6.0, tức là số 6.
-
-Câu 2. Lệnh `print(3*7 - 5/2)` in ra số nào?
-Đáp án: 18.5
-Lời giải: 3*7 = 21; 5/2 = 2.5; 21 - 2.5 = 18.5.
-
-Câu 3. Khi chạy chương trình sau, màn hình hiện ra tất cả bao nhiêu dòng chữ?
-```python
-# Hai câu tục ngữ
-print("""Không có việc gì khó
-Chỉ sợ lòng không bền""")
-print("Hết")
-```
-Đáp án: 3
-Lời giải: Dòng chú thích không được in. Xâu trong cặp ba dấu nháy kép có xuống dòng nên in ra 2 dòng; lệnh print("Hết") in thêm 1 dòng. Tổng cộng 3 dòng.
-
-Câu 4. Lệnh `print("Đáp số:", 100 - 25*3 + 5)` in ra số nào sau chữ "Đáp số:"?
-Đáp án: 30
-Lời giải: 25*3 = 75; 100 - 75 + 5 = 30. Máy in ra Đáp số: 30.
+Lời giải: a) sai: 8 không có phần thập phân nên là số nguyên. b) đúng: 8 - 4.5 = 3.5. c) đúng. d) sai: xâu kí tự phải đặt trong cặp nháy; không có cặp nháy Python sẽ báo lỗi.

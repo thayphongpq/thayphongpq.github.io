@@ -1,4 +1,4 @@
-Thời gian: 35
+Thời gian: 45
 
 PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
 Câu 1. Trong Python, một biến được tạo ra khi nào?
@@ -130,6 +130,87 @@ C. `17 15.0`
 *D. `17.0 15.0`
 Lời giải: Biểu thức có cả số thực và số nguyên thì kết quả là số thực: cv = 8.5 * 2 = 17.0; dt = 6 * 2.5 = 15.0.
 
+Câu 17. Lệnh `print((20 - 14 // 3) ** 2 // 8)` in ra kết quả nào?
+*A. `32`
+B. `32.0`
+C. `0`
+D. `1`
+Lời giải: Trong ngoặc: 14 // 3 = 4, 20 - 4 = 16. Luỹ thừa trước phép //: 16 ** 2 = 256; 256 // 8 = 32. Phép // trên hai số nguyên cho số nguyên nên không phải 32.0.
+
+Câu 18. Chương trình sau in ra kết quả nào?
+```python
+x, y = 4, 9
+x, y = y - x, x + y
+print(x * y)
+```
+A. `70`
+B. `36`
+*C. `65`
+D. `18`
+Lời giải: Vế phải được tính trước với x = 4, y = 9: y - x = 5, x + y = 13. Sau đó x = 5, y = 13 nên x * y = 65.
+
+Câu 19. Chương trình sau in ra kết quả nào?
+```python
+a = 3
+b = a ** 2 + 1
+a = b % 3 + a * b
+print(a)
+```
+A. `40`
+B. `81`
+C. `33`
+*D. `31`
+Lời giải: b = 3 ** 2 + 1 = 10; phép % và * thực hiện trước phép +: a = 10 % 3 + 3 * 10 = 1 + 30 = 31.
+
+Câu 20. Chương trình sau đổi số giây ss ra giờ, phút, giây. Chương trình in ra kết quả nào?
+```python
+ss = 5000
+gio = ss // 3600
+phut = ss % 3600 // 60
+giay = ss % 60
+print(phut)
+```
+A. `83`
+*B. `23`
+C. `20`
+D. `1400`
+Lời giải: 5000 % 3600 = 1400; 1400 // 60 = 23 (vì 60 × 23 = 1380). Vậy phut = 23.
+
+Câu 21. Trong ngôn ngữ lập trình, từ khoá (keyword) là
+A. tên do người lập trình tự đặt cho một vùng nhớ.
+*B. từ đặc biệt tham gia vào cấu trúc của ngôn ngữ lập trình, không được đặt tên biến trùng với nó.
+C. một giá trị kiểu xâu kí tự được đặt trong cặp dấu nháy.
+D. tên biến được viết toàn bằng chữ in hoa.
+Lời giải: Từ khoá là các từ đặc biệt tham gia vào cấu trúc của ngôn ngữ lập trình; không được đặt tên biến hay định danh trùng với từ khoá.
+
+Câu 22. Sau các lệnh `a = 7` và `b = a / 7`, biến b có kiểu dữ liệu và giá trị nào?
+A. Kiểu số nguyên, giá trị 1.
+*B. Kiểu số thực, giá trị 1.0.
+C. Kiểu xâu kí tự, giá trị "1".
+D. Kiểu số nguyên, giá trị 0.
+Lời giải: Phép chia / luôn cho kết quả số thực: 7 / 7 = 1.0, nên b là biến kiểu số thực có giá trị 1.0.
+
+Câu 23. Cho a, b, c đã được gán giá trị. Biểu thức Python nào tính đúng giá trị của (a + b + c) nhân với (a + b - c)?
+A. `(a+b+c)(a+b-c)`
+B. `a+b+c*a+b-c`
+*C. `(a+b+c)*(a+b-c)`
+D. `(a+b+c)*a+b-c`
+Lời giải: Phải viết rõ dấu * và đặt mỗi thừa số trong ngoặc. Thiếu dấu * thì Python báo lỗi TypeError; bỏ ngoặc thì phép * thực hiện trước phép +, - nên giá trị sai (ví dụ a, b, c = 2, 3, 4 cho 12 và 17 thay vì 9).
+
+Câu 24. Chương trình sau đổi số tiền 87000 đồng ra số tờ 20000 đồng, 5000 đồng và 1000 đồng. Chương trình in ra kết quả nào?
+```python
+tien = 87000
+a = tien // 20000
+b = tien % 20000 // 5000
+c = tien % 5000 // 1000
+print(a, b, c)
+```
+*A. `4 1 2`
+B. `4 7000 2`
+C. `4 0 2`
+D. `4.35 1 2`
+Lời giải: a = 87000 // 20000 = 4; tien % 20000 = 7000, 7000 // 5000 = 1 nên b = 1; tien % 5000 = 2000, 2000 // 1000 = 2 nên c = 2.
+
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Cho chương trình sau:
 ```python
@@ -170,38 +251,3 @@ b) Biểu thức `10 - 4 - 3` có giá trị 9. (S)
 c) Biểu thức `12 / 4 * 3` có giá trị 1.0. (S)
 d) Biểu thức `5 + 3 * 2 ** 2` có giá trị 17. (Đ)
 Lời giải: Các phép cùng mức ưu tiên thực hiện từ trái sang phải: 17 % 5 = 2, 2 * 2 = 4; 10 - 4 = 6, 6 - 3 = 3; 12 / 4 = 3.0, 3.0 * 3 = 9.0. Với 5 + 3 * 2 ** 2: 2 ** 2 = 4, 3 * 4 = 12, 5 + 12 = 17.
-
-PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Lệnh `print((20 - 14 // 3) ** 2 // 8)` in ra số nào?
-Đáp án: 32
-Lời giải: 14 // 3 = 4; 20 - 4 = 16; 16 ** 2 = 256; 256 // 8 = 32.
-
-Câu 2. Chương trình sau in ra số nào?
-```python
-x, y = 4, 9
-x, y = y - x, x + y
-print(x * y)
-```
-Đáp án: 65
-Lời giải: Vế phải được tính trước với x = 4, y = 9: y - x = 5, x + y = 13. Sau đó x = 5, y = 13 nên x * y = 65.
-
-Câu 3. Chương trình sau in ra số nào?
-```python
-a = 3
-b = a ** 2 + 1
-a = b % 3 + a * b
-print(a)
-```
-Đáp án: 31
-Lời giải: b = 9 + 1 = 10; a = 10 % 3 + 3 * 10 = 1 + 30 = 31.
-
-Câu 4. Chương trình sau đổi số giây ss ra giờ, phút, giây. Chương trình in ra số nào?
-```python
-ss = 5000
-gio = ss // 3600
-phut = ss % 3600 // 60
-giay = ss % 60
-print(phut)
-```
-Đáp án: 23
-Lời giải: 5000 % 3600 = 1400; 1400 // 60 = 23 (vì 60 × 23 = 1380). Vậy phut = 23.

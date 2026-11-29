@@ -1,4 +1,4 @@
-Thời gian: 35
+Thời gian: 45
 
 PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
 Câu 1. Trong Python, biến là gì?
@@ -142,6 +142,85 @@ B. `1 62 5`
 D. `1 2 125`
 Lời giải: h = 3725 // 3600 = 1; ss % 3600 = 125, 125 // 60 = 2 nên m = 2; s = 3725 % 60 = 5.
 
+Câu 17. Lệnh `print((15 - 9 // 2) ** 2 - 3)` in ra kết quả nào?
+A. `107.25`
+B. `6`
+*C. `118`
+D. `19`
+Lời giải: Trong ngoặc tính trước, phép // trước phép trừ: 9 // 2 = 4; 15 - 4 = 11; 11 ** 2 = 121; 121 - 3 = 118.
+
+Câu 18. Chương trình sau in ra kết quả nào?
+```python
+a, b = 2, 3
+a, b = a + b, a * b
+print(a + b)
+```
+A. `20`
+*B. `11`
+C. `5`
+D. `30`
+Lời giải: Ở lệnh gán đồng thời, vế phải được tính trước với a = 2, b = 3: a + b = 5, a * b = 6. Sau đó a = 5, b = 6 nên a + b = 11.
+
+Câu 19. Chương trình sau in ra kết quả nào?
+```python
+x = 7
+y = x ** 2 - 9
+x = x // 2 + y
+print(x)
+```
+A. `43.5`
+B. `0`
+C. `40`
+*D. `43`
+Lời giải: y = 49 - 9 = 40; x = 7 // 2 + 40 = 3 + 40 = 43. Phép // cho thương nguyên nên không phải 43.5.
+
+Câu 20. Chương trình sau đổi số giây ss ra số ngày và số giờ. Chương trình in ra kết quả nào?
+```python
+ss = 200000
+ngay = ss // 86400
+gio = ss % 86400 // 3600
+print(gio)
+```
+*A. `7`
+B. `55`
+C. `2`
+D. `27200`
+Lời giải: 200000 = 86400 × 2 + 27200 nên ss % 86400 = 27200; 27200 // 3600 = 7 (vì 3600 × 7 = 25200).
+
+Câu 21. Khi dùng lệnh gán đồng thời nhiều giá trị cho nhiều biến trong Python, cần chú ý điều gì?
+A. Các biến bên trái phải có cùng kiểu dữ liệu.
+*B. Số biến bên trái bằng số giá trị bên phải dấu "=".
+C. Chỉ được gán đồng thời tối đa hai biến.
+D. Các giá trị bên phải phải là số nguyên.
+Lời giải: Cú pháp lệnh gán đồng thời là var1, var2, ..., varn = gt1, gt2, ..., gtn; số biến bên trái phải bằng số giá trị bên phải dấu "=". Các giá trị có thể khác kiểu nhau.
+
+Câu 22. Lệnh nào dưới đây chạy được, KHÔNG bị Python báo lỗi?
+A. `True = 1`
+B. `with = 2`
+C. `global = 3`
+*D. `true = 4`
+Lời giải: True, with, global là từ khoá của Python nên không đặt tên biến được (báo lỗi SyntaxError). Python phân biệt chữ hoa và chữ thường nên true khác từ khoá True, là tên biến hợp lệ.
+
+Câu 23. Lệnh `print("do re " * 2 + "mi")` in ra kết quả nào?
+*A. `do re do re mi`
+B. `do re mido re mi`
+C. `do re 2mi`
+D. Báo lỗi TypeError.
+Lời giải: Phép * thực hiện trước phép +: "do re " * 2 = "do re do re " (xâu gốc có dấu cách ở cuối); nối với "mi" được do re do re mi.
+
+Câu 24. Chương trình sau in ra kết quả nào?
+```python
+x = 10
+y = x ** 2 - 1
+x = x / 2 + y
+print(x, y)
+```
+A. `104 99`
+B. `54.5 99`
+*C. `104.0 99`
+D. `15.0 10`
+Lời giải: y = 10 ** 2 - 1 = 99; x = 10 / 2 + 99 = 5.0 + 99 = 104.0. Phép / cho số thực nên x là 104.0, còn y là số nguyên 99.
+
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Cho chương trình sau:
 ```python
@@ -182,37 +261,3 @@ b) Biến s3 có giá trị là xâu "Tin học". (Đ)
 c) Chương trình in ra `Tin học Tin học`. (S)
 d) Nếu thêm lệnh `print(s1 * 3)` thì kết quả in ra là `TinTinTin`. (Đ)
 Lời giải: s3 = "Tin" + " " + "học" = "Tin học". s3 * 2 lặp xâu 2 lần, không thêm dấu cách ở giữa nên in ra Tin họcTin học. s1 * 3 = "TinTinTin".
-
-PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Lệnh `print((15 - 9 // 2) ** 2 - 3)` in ra số nào?
-Đáp án: 118
-Lời giải: 9 // 2 = 4; 15 - 4 = 11; 11 ** 2 = 121; 121 - 3 = 118.
-
-Câu 2. Chương trình sau in ra số nào?
-```python
-a, b = 2, 3
-a, b = a + b, a * b
-print(a + b)
-```
-Đáp án: 11
-Lời giải: Ở lệnh gán đồng thời, vế phải được tính trước với a = 2, b = 3: a + b = 5, a * b = 6. Sau đó a = 5, b = 6 nên a + b = 11.
-
-Câu 3. Chương trình sau in ra số nào?
-```python
-x = 7
-y = x ** 2 - 9
-x = x // 2 + y
-print(x)
-```
-Đáp án: 43
-Lời giải: y = 49 - 9 = 40; x = 7 // 2 + 40 = 3 + 40 = 43.
-
-Câu 4. Chương trình sau đổi số giây ss ra số ngày và số giờ. Chương trình in ra số nào?
-```python
-ss = 200000
-ngay = ss // 86400
-gio = ss % 86400 // 3600
-print(gio)
-```
-Đáp án: 7
-Lời giải: 200000 = 86400 × 2 + 27200 nên ss % 86400 = 27200; 27200 // 3600 = 7 (vì 3600 × 7 = 25200).

@@ -1,4 +1,4 @@
-Thời gian: 35
+Thời gian: 45
 
 PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
 
@@ -51,54 +51,75 @@ C. `<class 'int'>`
 D. `<class 'bool'>`
 Lời giải: "3.5" nằm trong cặp dấu nháy nên là xâu kí tự, kiểu `str`.
 
-Câu 8. Lệnh `float(7)` cho kết quả là
+Câu 8. Theo SGK, cú pháp của lệnh `input()` là
+*A. `<biến> = input(<Dòng thông báo>)`
+B. `input(<biến>) = <Dòng thông báo>`
+C. `<biến> = print(<Dòng thông báo>)`
+D. `<Dòng thông báo> = input(<biến>)`
+Lời giải: Lệnh `input()` hiện dòng thông báo trong ngoặc, nhận dữ liệu người dùng gõ vào rồi gán (dưới dạng xâu) cho biến đứng bên trái dấu =.
+
+Câu 9. Theo SGK, lệnh `float()` dùng để làm gì?
+*A. Chuyển đổi số nguyên và xâu kí tự (ghi giá trị số) thành số thực
+B. Chuyển đổi số thực thành số nguyên
+C. Chuyển đổi số thực thành xâu kí tự
+D. Nhận biết một biến có phải số thực hay không
+Lời giải: `float()` chuyển số nguyên và xâu ghi giá trị số thành số thực, ví dụ `float("10.23")` = 10.23; nhận biết kiểu là việc của `type()`.
+
+Câu 10. Lệnh `float(7)` cho kết quả là
 *A. 7.0
 B. 7
 C. `'7.0'`
 D. báo lỗi TypeError
 Lời giải: Lệnh `float()` chuyển số nguyên 7 thành số thực 7.0.
 
-Câu 9. Lệnh nào sau đây KHÔNG báo lỗi khi thực hiện?
+Câu 11. Lệnh nào sau đây KHÔNG báo lỗi khi thực hiện?
 A. `int("12+45")`
 B. `float("3,5")`
 *C. `float(13+1)`
-D. `int("8.0")`
-Lời giải: `float(13+1)` = 14.0. Các lệnh còn lại báo lỗi ValueError: xâu chứa biểu thức, xâu dùng dấu phẩy, xâu chứa số thực đưa vào `int()`.
+D. `int("Mười")`
+Lời giải: `float(13+1)` = 14.0. Các lệnh còn lại báo lỗi ValueError: xâu chứa biểu thức, xâu dùng dấu phẩy, xâu không ghi giá trị số.
 
-Câu 10. Lệnh `str(5 == 5)` cho kết quả là
+Câu 12. Lệnh `str(5 == 5)` cho kết quả là
 *A. `'True'`
 B. `True`
 C. `'5 == 5'`
 D. `'False'`
 Lời giải: 5 == 5 có giá trị True; `str()` chuyển giá trị này thành xâu 'True'.
 
-Câu 11. Lệnh nào sau đây nhập dữ liệu từ bàn phím và gán cho biến x một giá trị kiểu số thực (`float`) khi người dùng gõ 2.5?
+Câu 13. Lệnh nào sau đây nhập dữ liệu từ bàn phím và gán cho biến x một giá trị kiểu số thực (`float`) khi người dùng gõ 2.5?
 *A. `x = float(input("Nhập x: "))`
 B. `x = input("Nhập x: ")`
 C. `x = int(input("Nhập x: "))`
 D. `float(x) = input("Nhập x: ")`
 Lời giải: Dữ liệu nhập vào là xâu nên phải dùng `float()` chuyển sang số thực. `x = input(...)` chỉ cho xâu "2.5"; `int("2.5")` báo lỗi ValueError; `float(x) = ...` báo lỗi SyntaxError vì không gán được cho lệnh.
 
-Câu 12. Sau lệnh `n, x, s = 4, 4.0, "4"`, phát biểu nào sau đây đúng?
+Câu 14. Sau lệnh `n, x, s = 4, 4.0, "4"`, phát biểu nào sau đây đúng?
 *A. n có kiểu int, x có kiểu float, s có kiểu str
 B. n, x, s đều có kiểu int
 C. n và x có kiểu int, s có kiểu str
 D. n có kiểu int, x có kiểu float, s có kiểu int
 Lời giải: 4 là số nguyên, 4.0 có dấu chấm thập phân nên là số thực, "4" trong dấu nháy là xâu kí tự.
 
-Câu 13. Cho chương trình sau:
+Câu 15. Lệnh `print(float("2.5") * 2, "2.5" * 2)` in ra màn hình
+*A. 5.0 2.52.5
+B. 5.0 5.0
+C. 5 2.52.5
+D. 2.52.5 2.52.5
+Lời giải: `float("2.5")` là số thực 2.5, nhân 2 được 5.0; còn "2.5" là xâu nên `* 2` lặp xâu được "2.52.5"; `print()` in hai dữ liệu cách nhau một dấu cách.
+
+Câu 16. Cho chương trình sau:
 ```python
 a = input()
-print(a * 3)
+print(type(a))
 ```
 Khi chạy, người dùng nhập 2. Chương trình in ra
-*A. 222
-B. 6
-C. 2 2 2
-D. báo lỗi TypeError
-Lời giải: a là xâu "2"; phép * 3 lặp xâu 3 lần được "222".
+*A. `<class 'str'>`
+B. `<class 'int'>`
+C. `<class 'float'>`
+D. 2
+Lời giải: Lệnh `input()` luôn cho kết quả là một xâu kí tự, dù người dùng gõ số, nên a là xâu "2", kiểu `str`.
 
-Câu 14. Cho chương trình sau:
+Câu 17. Cho chương trình sau:
 ```python
 x = int(input())
 y = x / 4
@@ -111,7 +132,7 @@ C. `2.5 <class 'int'>`
 D. `2 <class 'float'>`
 Lời giải: Phép chia / cho kết quả số thực: 10 / 4 = 2.5, kiểu `float`.
 
-Câu 15. Cho chương trình sau:
+Câu 18. Cho chương trình sau:
 ```python
 ten = input("Nhập tên: ")
 tuoi = int(input("Nhập tuổi: "))
@@ -124,7 +145,7 @@ C. BạnAn16tuổi
 D. báo lỗi TypeError
 Lời giải: tuoi là số nguyên 15 nên tuoi + 1 = 16; `print()` in các dữ liệu cách nhau một dấu cách.
 
-Câu 16. Cho chương trình sau:
+Câu 19. Cho chương trình sau:
 ```python
 a = int(input("a = "))
 b = int(input("b = "))
@@ -136,6 +157,71 @@ B. Báo lỗi TypeError ở lệnh `print()`
 C. a nhận giá trị 2 và chương trình chạy tiếp
 D. a nhận giá trị 3 và chương trình chạy tiếp
 Lời giải: `int("2.5")` không chuyển đổi được xâu chứa số thực nên báo lỗi ValueError ngay khi nhập a.
+
+Câu 20. Cho chương trình sau:
+```python
+m = int(input())
+n = int(input())
+p = int(input())
+print(m + n * p)
+```
+Khi chạy, người dùng nhập lần lượt 2, 3, 4. Chương trình in ra
+*A. 14
+B. 20
+C. 24
+D. 9
+Lời giải: Phép nhân thực hiện trước phép cộng: 3 * 4 = 12; 2 + 12 = 14. (20 là nhầm khi cộng trước rồi mới nhân.)
+
+Câu 21. Cho chương trình sau:
+```python
+s = input()
+n = int(s + "0") + int(s)
+print(n)
+```
+Khi chạy, người dùng nhập 7. Chương trình in ra
+*A. 77
+B. 14
+C. 707
+D. báo lỗi TypeError
+Lời giải: s là xâu "7"; s + "0" nối hai xâu thành "70"; `int("70")` = 70, `int(s)` = 7, đều là số nên 70 + 7 = 77.
+
+Câu 22. Chương trình sau nhập số giây ss rồi in ra số giờ lẻ (sau khi đã tách ra số ngày, biết 1 ngày = 86400 giây, 1 giờ = 3600 giây):
+```python
+ss = int(input())
+print(ss % 86400 // 3600)
+```
+Khi chạy, người dùng nhập 100000. Chương trình in ra
+*A. 3
+B. 27
+C. 1
+D. 13600
+Lời giải: Các phép % và // cùng mức ưu tiên, thực hiện từ trái sang phải: 100000 % 86400 = 13600; 13600 // 3600 = 3.
+
+Câu 23. Cho chương trình sau:
+```python
+x = float(input())
+y = int(x * 10) % 10
+print(y)
+```
+Khi chạy, người dùng nhập 3.75. Chương trình in ra
+*A. 7
+B. 8
+C. 7.5
+D. 3
+Lời giải: x * 10 = 37.5; `int(37.5)` bỏ phần thập phân được 37 (không làm tròn thành 38); 37 % 10 = 7.
+
+Câu 24. Chương trình sau nhập hai số nguyên a, b rồi in ra trung bình cộng và phần nguyên của trung bình cộng:
+```python
+a = int(input())
+b = int(input())
+print((a + b) / 2, (a + b) // 2)
+```
+Khi chạy, người dùng nhập 7 rồi nhập 8. Chương trình in ra
+*A. 7.5 7
+B. 7 7
+C. 11.0 11
+D. 7.5 7.5
+Lời giải: a + b = 15; 15 / 2 = 7.5 (chia cho số thực); 15 // 2 = 7 (chia lấy phần nguyên). 11.0 11 là nhầm khi bỏ cặp ngoặc (chỉ chia b cho 2).
 
 PHẦN II. Câu trắc nghiệm đúng sai
 
@@ -164,54 +250,12 @@ Khi chạy, người dùng nhập a là 3, b là 4.5. Mỗi phát biểu sau đ�
 a) Biến a có kiểu dữ liệu `float`. (Đ)
 b) Dòng kết quả in ra là: Chu vi: 15.0 (Đ)
 c) Vì người dùng gõ 3 (không có phần thập phân) nên lệnh nhập a báo lỗi. (S)
-d) Nếu thay `float` bằng `int` ở cả hai lệnh nhập và vẫn nhập 3, 4.5 thì chương trình in ra: Chu vi: 14 (S)
-Lời giải: `float("3")` = 3.0 không lỗi, a có kiểu float; cv = 2 * (3.0 + 4.5) = 15.0. Nếu dùng `int()` thì `int("4.5")` báo lỗi ValueError, chương trình không in được chu vi.
+d) Nếu viết thiếu cặp ngoặc thành `cv = 2 * a + b` và vẫn nhập 3, 4.5 thì chương trình vẫn in ra: Chu vi: 15.0 (S)
+Lời giải: `float("3")` = 3.0 không lỗi, a có kiểu float; cv = 2 * (3.0 + 4.5) = 15.0. Nếu thiếu ngoặc thì phép nhân thực hiện trước: 2 * 3.0 + 4.5 = 10.5, chương trình in ra "Chu vi: 10.5".
 
 Câu 4. Mỗi phát biểu sau về lệnh `input()` và lệnh `print()` đúng hay sai?
 a) Một lệnh `print()` có thể đưa ra nhiều dữ liệu với kiểu khác nhau. (Đ)
 b) Lệnh `print("Tổng:", 12 + 34)` in ra màn hình: Tổng: 12 + 34 (S)
 c) Sau lệnh `x = input("Nhập số x: ")`, nếu người dùng gõ 5 thì lệnh `print(x + 1)` báo lỗi TypeError. (Đ)
 d) Lệnh `print("Xin chào", "An")` in ra màn hình: Xin chàoAn (S)
-Lời giải: `print()` cho phép nhiều dữ liệu khác kiểu và cả biểu thức, Python tính 12 + 34 = 46 rồi in "Tổng: 46"; `input()` luôn cho xâu nên x là xâu "5", cộng xâu với số nguyên 1 báo lỗi TypeError (muốn tính toán phải chuyển kiểu); các dữ liệu trong `print()` được in cách nhau một dấu cách: "Xin chào An".
-
-PHẦN III. Câu trắc nghiệm trả lời ngắn
-
-Câu 1. Cho chương trình sau:
-```python
-m = int(input())
-n = int(input())
-p = int(input())
-print(m + n * p)
-```
-Khi chạy, người dùng nhập lần lượt 2, 3, 4. Chương trình in ra số nào?
-Đáp án: 14
-Lời giải: Phép nhân thực hiện trước phép cộng: 3 * 4 = 12; 2 + 12 = 14.
-
-Câu 2. Cho chương trình sau:
-```python
-s = input()
-n = int(s + "0") + int(s)
-print(n)
-```
-Khi chạy, người dùng nhập 7. Chương trình in ra số nào?
-Đáp án: 77
-Lời giải: s là xâu "7"; s + "0" nối thành "70"; `int("70")` = 70; 70 + 7 = 77.
-
-Câu 3. Chương trình sau nhập số giây ss rồi in ra số giờ lẻ (sau khi đã tách ra số ngày, biết 1 ngày = 86400 giây, 1 giờ = 3600 giây):
-```python
-ss = int(input())
-print(ss % 86400 // 3600)
-```
-Khi chạy, người dùng nhập 100000. Chương trình in ra số nào?
-Đáp án: 3
-Lời giải: 100000 % 86400 = 13600; 13600 // 3600 = 3.
-
-Câu 4. Cho chương trình sau:
-```python
-x = float(input())
-y = int(x * 10) % 10
-print(y)
-```
-Khi chạy, người dùng nhập 3.75. Chương trình in ra số nào?
-Đáp án: 7
-Lời giải: x * 10 = 37.5; `int(37.5)` = 37; 37 % 10 = 7.
+Lời giải: `print()` cho phép nhiều dữ liệu khác kiểu và cả biểu thức, Python tính 12 + 34 = 46 rồi in "Tổng: 46"; `input()` luôn cho xâu nên x là xâu "5", cộng xâu với số nguyên 1 báo lỗi TypeError (muốn tính toán phải chuyển kiểu); các dữ liệu trong `print()` được in cách nhau một dấu cách: "Xin chào", "An" thành "Xin chào An".

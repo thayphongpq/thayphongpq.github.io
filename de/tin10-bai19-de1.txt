@@ -1,4 +1,4 @@
-Thời gian: 35
+Thời gian: 45
 
 PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
 Câu 1. Trong Python, biểu thức lôgic là biểu thức chỉ nhận giá trị nào?
@@ -43,35 +43,56 @@ C. Viết thẳng lề trái với từ khoá if
 D. Viết tuỳ ý, kết thúc khối lệnh bằng từ khoá end
 Lời giải: Khối lệnh của if được viết sau dấu ":", cần viết lùi vào và thẳng hàng, mặc định là 1 tab hay 4 dấu cách.
 
-Câu 7. Cho x = 10 và y = 5. Biểu thức nào sau đây có giá trị `True`?
+Câu 7. Trong Python, phép so sánh "bằng nhau" được viết là
+A. `=`
+*B. `==`
+C. `===`
+D. `<>`
+Lời giải: Phép so sánh bằng nhau viết là == (hai dấu bằng); một dấu = là lệnh gán giá trị cho biến.
+
+Câu 8. Theo bảng phép toán or, biểu thức `X or Y` nhận giá trị False khi nào?
+*A. Khi cả X và Y đều có giá trị False
+B. Khi ít nhất một trong hai giá trị X, Y là False
+C. Khi X là True và Y là False
+D. Khi cả X và Y đều có giá trị True
+Lời giải: Phép or chỉ cho False khi cả hai vế đều False; chỉ cần một vế True thì kết quả là True.
+
+Câu 9. Câu lệnh rẽ nhánh if dạng thiếu khác câu lệnh rẽ nhánh if dạng đủ ở điểm nào?
+*A. Dạng thiếu không có từ khoá else và khối lệnh viết sau else
+B. Dạng thiếu không cần dấu hai chấm sau điều kiện
+C. Dạng thiếu không có điều kiện sau từ khoá if
+D. Khối lệnh của dạng thiếu không cần viết lùi vào
+Lời giải: Dạng thiếu chỉ gồm if <điều kiện>: và một khối lệnh; dạng đủ có thêm else: và khối lệnh 2. Cả hai dạng đều cần dấu ":" và khối lệnh viết lùi vào.
+
+Câu 10. Cho x = 10 và y = 5. Biểu thức nào sau đây có giá trị `True`?
 A. `x < y`
 B. `x == y`
 *C. `x >= 2 * y`
 D. `x - y > 5`
 Lời giải: 2 * y = 10 nên x >= 10 là đúng; còn x - y = 5 nên 5 > 5 là sai.
 
-Câu 8. Với a = 7, biểu thức `a > 5 and a % 2 == 0` có giá trị là
+Câu 11. Với a = 7, biểu thức `a > 5 and a % 2 == 0` có giá trị là
 A. `True`
 *B. `False`
 C. Chương trình báo lỗi
 D. 7
 Lời giải: a > 5 đúng nhưng a % 2 = 1 nên a % 2 == 0 sai; theo bảng phép and, kết quả là False.
 
-Câu 9. Biểu thức `100 // 7 == 14 or 100 % 7 == 3` có giá trị là
+Câu 12. Biểu thức `100 // 7 == 14 or 100 % 7 == 3` có giá trị là
 *A. `True`
 B. `False`
 C. 14
 D. 2
 Lời giải: 100 // 7 = 14 nên vế trái đúng (100 % 7 = 2 nên vế phải sai); theo bảng phép or, chỉ cần một vế đúng thì kết quả là True.
 
-Câu 10. Biểu thức lôgic nào ứng với câu "Số x nằm trong khoảng (0; 10)"?
+Câu 13. Biểu thức lôgic nào ứng với câu "Số x nằm trong khoảng (0; 10)"?
 *A. `x > 0 and x < 10`
 B. `x > 0 or x < 10`
 C. `x >= 0 and x <= 10`
 D. `x < 0 or x > 10`
 Lời giải: x nằm trong khoảng (0; 10) khi x lớn hơn 0 và đồng thời nhỏ hơn 10 (không lấy hai đầu mút), nên dùng phép and với < và >.
 
-Câu 11. Cho đoạn chương trình sau:
+Câu 14. Cho đoạn chương trình sau:
 ```python
 n = 14
 if n % 3 == 0:
@@ -85,14 +106,53 @@ C. In ra dòng Chia hết, rồi in ra dòng Xong
 D. Không in ra gì
 Lời giải: 14 % 3 = 2 nên điều kiện sai, lệnh in "Chia hết" bị bỏ qua; lệnh print("Xong") viết thẳng lề với if, nằm ngoài lệnh if nên vẫn được thực hiện.
 
-Câu 12. Khi thực hiện câu lệnh rẽ nhánh if dạng đủ (có else), nếu điều kiện sai thì Python sẽ
+Câu 15. Khi thực hiện câu lệnh rẽ nhánh if dạng đủ (có else), nếu điều kiện sai thì Python sẽ
 *A. thực hiện khối lệnh viết sau else
 B. thực hiện khối lệnh viết ngay sau if
 C. thực hiện cả hai khối lệnh
 D. dừng chương trình và báo lỗi
 Lời giải: Với lệnh if dạng đủ, Python kiểm tra điều kiện: nếu đúng thì thực hiện khối lệnh 1, ngược lại thì thực hiện khối lệnh 2 (sau else).
 
-Câu 13. Cho đoạn chương trình sau:
+Câu 16. Biểu thức `111 // 5 != 20 or 20 % 3 != 0` có giá trị là
+*A. `True`
+B. `False`
+C. 22
+D. 2
+Lời giải: 111 // 5 = 22 nên 22 != 20 là đúng; 20 % 3 = 2 nên 2 != 0 cũng đúng. Phép or của hai giá trị đúng cho True.
+
+Câu 17. Cho đoạn chương trình sau:
+```python
+a = 17
+b = 5
+if a % b > 1:
+    a = a - b
+print(a)
+```
+Chương trình in ra số nào?
+*A. 12
+B. 17
+C. 2
+D. 3
+Lời giải: 17 % 5 = 2 > 1 nên điều kiện đúng, a = 17 - 5 = 12.
+
+Câu 18. Cho đoạn chương trình sau:
+```python
+x = 9
+y = 4
+if x // y == 2 and x % y == 1:
+    s = x + y
+else:
+    s = x * y
+print(s)
+```
+Chương trình in ra số nào?
+*A. 13
+B. 36
+C. 3
+D. 5
+Lời giải: 9 // 4 = 2 và 9 % 4 = 1 nên cả hai vế đều đúng, phép and cho True, s = 9 + 4 = 13.
+
+Câu 19. Cho đoạn chương trình sau:
 ```python
 a = 3
 b = 8
@@ -108,7 +168,7 @@ C. 11
 D. 3
 Lời giải: 3 > 8 sai nên thực hiện lệnh sau else: in ra b - a = 8 - 3 = 5 (giá trị tuyệt đối của hiệu hai số).
 
-Câu 14. Giá cam: mua dưới 5 kg thì 12000 đồng/kg, mua từ 5 kg trở lên thì 10000 đồng/kg. Cho đoạn chương trình sau:
+Câu 20. Giá cam: mua dưới 5 kg thì 12000 đồng/kg, mua từ 5 kg trở lên thì 10000 đồng/kg. Cho đoạn chương trình sau:
 ```python
 m = 6
 if m < 5:
@@ -124,7 +184,7 @@ C. 10000
 D. 6
 Lời giải: 6 < 5 sai nên thực hiện t = 6 * 10000 = 60000.
 
-Câu 15. Cho đoạn chương trình sau:
+Câu 21. Cho đoạn chương trình sau:
 ```python
 x = int(input())
 if x > 0
@@ -137,12 +197,47 @@ C. TypeError
 D. NameError
 Lời giải: Sau điều kiện x > 0 thiếu dấu hai chấm ":", đây là lỗi viết sai cú pháp nên Python báo SyntaxError.
 
-Câu 16. Năm n là năm nhuận nếu n chia hết cho 400 hoặc n chia hết cho 4 đồng thời không chia hết cho 100. Biểu thức lôgic nào kiểm tra đúng năm n là năm nhuận?
+Câu 22. Năm n là năm nhuận nếu n chia hết cho 400 hoặc n chia hết cho 4 đồng thời không chia hết cho 100. Biểu thức lôgic nào kiểm tra đúng năm n là năm nhuận?
 *A. `n % 400 == 0 or (n % 4 == 0 and n % 100 != 0)`
 B. `n % 400 == 0 and (n % 4 == 0 or n % 100 != 0)`
 C. `n % 4 == 0 or n % 100 != 0`
 D. `(n % 400 == 0 or n % 4 == 0) and n % 100 == 0`
 Lời giải: "Chia hết cho 4 đồng thời không chia hết cho 100" là `n % 4 == 0 and n % 100 != 0`, nối với `n % 400 == 0` bằng or. Thử n = 2024 (năm nhuận): biểu thức `n % 400 == 0 and (n % 4 == 0 or n % 100 != 0)` và biểu thức `(n % 400 == 0 or n % 4 == 0) and n % 100 == 0` đều cho False là sai; thử n = 2023 (không nhuận): biểu thức `n % 4 == 0 or n % 100 != 0` cho True là sai.
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+a = 100
+b = 25
+if a % 8 == 4 and b // 4 == 6:
+    print(a % 8 + b // 4)
+else:
+    print(a + b)
+```
+Chương trình in ra số nào?
+*A. 10
+B. 125
+C. 4
+D. 6
+Lời giải: 100 % 8 = 4 nên vế trái đúng; 25 // 4 = 6 nên vế phải đúng; phép and của hai giá trị đúng là True, nên in 4 + 6 = 10.
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+a = 6
+b = 11
+c = 8
+m = a
+if b > m:
+    m = b
+if c > m:
+    m = c
+print(m)
+```
+Chương trình in ra số nào?
+A. 6
+*B. 11
+C. 8
+D. 25
+Lời giải: Ban đầu m = 6. 11 > 6 đúng nên m = 11. 8 > 11 sai nên m giữ nguyên 11 (chương trình tìm số lớn nhất).
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Cho x = 12, y = 4, z = 7. Xét giá trị các biểu thức lôgic sau.
@@ -162,9 +257,9 @@ else:
 ```
 a) Chương trình dùng câu lệnh rẽ nhánh if dạng đủ. (Đ)
 b) Nhập 17, chương trình in ra Số chẵn. (S)
-c) Nếu bỏ dấu hai chấm sau từ khoá else thì chương trình báo lỗi SyntaxError. (Đ)
+c) Với mỗi số tự nhiên n nhập vào, chương trình thực hiện đúng một trong hai lệnh `print("Số chẵn")` và `print("Số lẻ")`. (Đ)
 d) Nhập 0, chương trình in ra Số lẻ. (S)
-Lời giải: Lệnh if có cả nhánh else nên là dạng đủ. 17 % 2 = 1 nên in Số lẻ. Thiếu dấu ":" sau else là lỗi cú pháp (SyntaxError). 0 % 2 = 0 nên in Số chẵn.
+Lời giải: Lệnh if có cả nhánh else nên là dạng đủ. 17 % 2 = 1 nên in Số lẻ. Với lệnh if dạng đủ, điều kiện đúng thì thực hiện khối lệnh 1, ngược lại thực hiện khối lệnh 2, nên mỗi lần chỉ một trong hai lệnh in được thực hiện. 0 % 2 = 0 nên in Số chẵn.
 
 Câu 3. Cho chương trình tính tiền theo bậc sau (k là số kWh điện):
 ```python
@@ -195,55 +290,3 @@ b) Nhập 5, lệnh `print("Bạn nhập sai rồi!")` không được thực hi
 c) Nhập 0, lệnh `print("Bạn nhập sai rồi!")` không được thực hiện vì 0 không nhỏ hơn 0. (S)
 d) Nhập 2.5, chương trình báo lỗi ValueError. (Đ)
 Lời giải: Lệnh if không có else nên là dạng thiếu. 5 <= 0 sai nên bỏ qua lệnh in. 0 <= 0 đúng (phép <= là nhỏ hơn hoặc bằng) nên in Bạn nhập sai rồi!. Hàm int() không chuyển được xâu "2.5" thành số nguyên nên báo lỗi ValueError.
-
-PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Chương trình sau in ra số nào?
-```python
-a = 17
-b = 5
-if a % b > 1:
-    a = a - b
-print(a)
-```
-Đáp án: 12
-Lời giải: 17 % 5 = 2 > 1 nên điều kiện đúng, a = 17 - 5 = 12.
-
-Câu 2. Chương trình sau in ra số nào?
-```python
-x = 9
-y = 4
-if x // y == 2 and x % y == 1:
-    s = x + y
-else:
-    s = x * y
-print(s)
-```
-Đáp án: 13
-Lời giải: 9 // 4 = 2 và 9 % 4 = 1 nên cả hai vế đều đúng, phép and cho True, s = 9 + 4 = 13.
-
-Câu 3. Chương trình sau in ra số nào?
-```python
-a = 100
-b = 25
-if a % 8 == 4 and b // 4 == 6:
-    print(a % 8 + b // 4)
-else:
-    print(a + b)
-```
-Đáp án: 10
-Lời giải: 100 % 8 = 4 nên vế trái đúng; 25 // 4 = 6 nên vế phải đúng; phép and của hai giá trị đúng là True, nên in 4 + 6 = 10.
-
-Câu 4. Chương trình sau in ra số nào?
-```python
-a = 6
-b = 11
-c = 8
-m = a
-if b > m:
-    m = b
-if c > m:
-    m = c
-print(m)
-```
-Đáp án: 11
-Lời giải: Ban đầu m = 6. 11 > 6 đúng nên m = 11. 8 > 11 sai nên m giữ nguyên 11 (chương trình tìm số lớn nhất).
