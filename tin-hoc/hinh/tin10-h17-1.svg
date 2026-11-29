@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 400" width="520" height="400" font-family="Segoe UI, Arial, sans-serif">
+  <title>Minh hoạ: biến là tên của một vùng nhớ, lệnh gán đặt giá trị vào vùng nhớ</title>
+  <rect width="520" height="400" fill="#fbf8f1"/>
+  <text x="20" y="34" font-size="16" font-weight="700" fill="#17283b">Biến = tên của một vùng nhớ (minh hoạ)</text>
+  <!-- lệnh -->
+  <rect x="20" y="52" width="480" height="96" rx="8" fill="#10263a"/>
+  <g font-family="Consolas, monospace" font-size="16" fill="#e8f1f8">
+    <text x="36" y="80">x = 5</text>
+    <text x="36" y="106">ten = "Hoài Nam"</text>
+    <text x="36" y="132">x = x + 3          <tspan fill="#8fb3c9"># x đổi thành 8</tspan></text>
+  </g>
+  <!-- bộ nhớ -->
+  <text x="20" y="180" font-size="14" fill="#5b6877">Bộ nhớ máy tính</text>
+  <rect x="20" y="190" width="480" height="140" rx="10" fill="#fff" stroke="#c9c2b3"/>
+  <!-- ô x -->
+  <rect x="50" y="225" width="150" height="70" rx="6" fill="#dcf1ef" stroke="#0b7a75" stroke-width="2"/>
+  <text x="125" y="218" font-size="15" font-weight="700" fill="#0b7a75" text-anchor="middle">x</text>
+  <text x="105" y="270" font-size="22" fill="#9aa7b1" text-anchor="middle" text-decoration="line-through">5</text>
+  <text x="150" y="270" font-size="26" font-weight="700" fill="#17283b" text-anchor="middle">8</text>
+  <!-- ô ten -->
+  <rect x="250" y="225" width="220" height="70" rx="6" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <text x="360" y="218" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle">ten</text>
+  <text x="360" y="268" font-size="19" fill="#17283b" text-anchor="middle">"Hoài Nam"</text>
+  <text x="125" y="318" font-size="13" fill="#5b6877" text-anchor="middle">kiểu int (số nguyên)</text>
+  <text x="360" y="318" font-size="13" fill="#5b6877" text-anchor="middle">kiểu str (xâu kí tự)</text>
+  <text x="20" y="362" font-size="14" fill="#17283b">Lệnh gán tính vế phải trước, rồi đặt kết quả vào vùng nhớ</text>
+  <text x="20" y="384" font-size="14" fill="#17283b">mang tên biến ở vế trái; giá trị cũ bị thay bằng giá trị mới.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 380" width="520" height="380" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 19.1. Sơ đồ cấu trúc rẽ nhánh</title>
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17283b"/></marker></defs>
+  <rect width="520" height="380" fill="#fbf8f1"/>
+  <line x1="180" y1="20" x2="180" y2="58" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <polygon points="180,60 290,120 180,180 70,120" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <text x="180" y="126" font-size="16" text-anchor="middle" fill="#17283b">&lt;Điều kiện&gt;</text>
+  <!-- Đúng -->
+  <line x1="180" y1="180" x2="180" y2="228" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <text x="190" y="208" font-size="15" fill="#0b7a2a" font-weight="700">Đúng</text>
+  <rect x="110" y="230" width="140" height="50" rx="6" fill="#dcf1ef" stroke="#0b7a75" stroke-width="2"/>
+  <text x="180" y="261" font-size="16" text-anchor="middle" fill="#17283b">Lệnh 1</text>
+  <!-- Sai -->
+  <line x1="290" y1="120" x2="398" y2="120" stroke="#17283b" stroke-width="2"/>
+  <line x1="400" y1="120" x2="400" y2="228" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <text x="318" y="110" font-size="15" fill="#b42318" font-weight="700">Sai</text>
+  <rect x="330" y="230" width="140" height="50" rx="6" fill="#dcf1ef" stroke="#0b7a75" stroke-width="2"/>
+  <text x="400" y="261" font-size="16" text-anchor="middle" fill="#17283b">Lệnh 2</text>
+  <!-- nhập lại -->
+  <line x1="180" y1="280" x2="180" y2="320" stroke="#17283b" stroke-width="2"/>
+  <line x1="400" y1="280" x2="400" y2="320" stroke="#17283b" stroke-width="2"/>
+  <line x1="180" y1="320" x2="400" y2="320" stroke="#17283b" stroke-width="2"/>
+  <line x1="290" y1="320" x2="290" y2="362" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <text x="20" y="338" font-size="13" fill="#5b6877">Ví dụ: Điều kiện “trời không mưa”;</text>
+  <text x="20" y="356" font-size="13" fill="#5b6877">Lệnh 1: đi chơi với bạn;</text>
+  <text x="20" y="374" font-size="13" fill="#5b6877">Lệnh 2: ở nhà làm bài tập.</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp thoại yêu cầu nhập dữ liệu từ bàn phím (phần Khởi động Bài 18)</title>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <rect x="30" y="20" width="460" height="250" rx="8" fill="#fff" stroke="#9aa7b1"/>
+  <rect x="30" y="20" width="460" height="32" rx="8" fill="#dfe7ec"/>
+  <text x="46" y="41" font-size="14" fill="#17283b">Nhập thông tin</text>
+  <text x="470" y="41" font-size="14" fill="#5b6877">×</text>
+  <text x="50" y="84" font-size="15" fill="#17283b">Hãy nhập tên đầy đủ và tên viết tắt của bạn</text>
+  <text x="50" y="106" font-size="15" fill="#17283b">vào các ô sau:</text>
+  <text x="50" y="148" font-size="15" fill="#17283b">Tên đầy đủ:</text>
+  <rect x="160" y="128" width="300" height="30" rx="4" fill="#f7fafb" stroke="#9aa7b1"/>
+  <text x="50" y="196" font-size="15" fill="#17283b">Tên viết tắt:</text>
+  <rect x="160" y="176" width="300" height="30" rx="4" fill="#f7fafb" stroke="#9aa7b1"/>
+  <rect x="380" y="222" width="80" height="32" rx="6" fill="#0b7a75"/>
+  <text x="420" y="243" font-size="15" fill="#fff" text-anchor="middle">OK</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 360" width="520" height="360" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 19.2. Sơ đồ khối câu lệnh rẽ nhánh dạng thiếu</title>
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17283b"/></marker></defs>
+  <rect width="520" height="360" fill="#fbf8f1"/>
+  <line x1="200" y1="15" x2="200" y2="53" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <polygon points="200,55 310,115 200,175 90,115" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <text x="200" y="121" font-size="16" text-anchor="middle" fill="#17283b">&lt;Điều kiện&gt;</text>
+  <line x1="200" y1="175" x2="200" y2="213" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <text x="210" y="198" font-size="15" fill="#0b7a2a" font-weight="700">Đúng</text>
+  <rect x="120" y="215" width="160" height="50" rx="6" fill="#dcf1ef" stroke="#0b7a75" stroke-width="2"/>
+  <text x="200" y="246" font-size="16" text-anchor="middle" fill="#17283b">Khối lệnh</text>
+  <line x1="200" y1="265" x2="200" y2="300" stroke="#17283b" stroke-width="2"/>
+  <!-- Sai: đi vòng -->
+  <line x1="310" y1="115" x2="390" y2="115" stroke="#17283b" stroke-width="2"/>
+  <line x1="390" y1="115" x2="390" y2="300" stroke="#17283b" stroke-width="2"/>
+  <line x1="390" y1="300" x2="202" y2="300" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <text x="332" y="105" font-size="15" fill="#b42318" font-weight="700">Sai</text>
+  <line x1="200" y1="300" x2="200" y2="343" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <text x="410" y="200" font-size="13" fill="#5b6877">bỏ qua</text>
+  <text x="410" y="218" font-size="13" fill="#5b6877">khối lệnh</text>
+  <text x="216" y="338" font-size="13" fill="#5b6877">lệnh tiếp theo sau if</text>
+</svg>

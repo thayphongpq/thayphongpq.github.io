@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 380" width="520" height="380" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 16.2. Màn hình làm việc của Python (chế độ gõ lệnh trực tiếp)</title>
+  <rect width="520" height="380" fill="#fbf8f1"/>
+  <!-- cửa sổ -->
+  <rect x="20" y="20" width="480" height="250" rx="6" fill="#fff" stroke="#9aa7b1"/>
+  <rect x="20" y="20" width="480" height="30" rx="6" fill="#dfe7ec"/>
+  <text x="34" y="40" font-size="14" fill="#17283b">IDLE Shell 3.9.1</text>
+  <g fill="#5b6877" font-size="14"><text x="440" y="40">–</text><text x="460" y="40">□</text><text x="480" y="40">×</text></g>
+  <text x="34" y="70" font-size="13" fill="#5b6877">File  Edit  Shell  Debug  Options  Window  Help</text>
+  <line x1="20" y1="80" x2="500" y2="80" stroke="#dfe7ec"/>
+  <g font-family="Consolas, monospace" font-size="13" fill="#17283b">
+    <text x="34" y="104">Python 3.9.1 (tags/v3.9.1:1e5d33e, Dec  7 2020, ...)</text>
+    <text x="34" y="124">[MSC v.1927 64 bit (AMD64)] on win32</text>
+    <text x="34" y="144">Type "help", "copyright", "credits" or "license()"</text>
+    <text x="34" y="164">for more information.</text>
+    <text x="34" y="196" font-weight="700" fill="#b45309">&gt;&gt;&gt;</text>
+    <rect x="70" y="183" width="2" height="17" fill="#17283b"/>
+  </g>
+  <!-- chú thích -->
+  <path d="M60 205 L120 300" stroke="#b45309" stroke-width="2" fill="none"/>
+  <circle cx="60" cy="205" r="4" fill="#b45309"/>
+  <rect x="40" y="295" width="460" height="70" rx="8" fill="#fff4e5" stroke="#f0a35b"/>
+  <text x="54" y="320" font-size="15" fill="#17283b"><tspan font-weight="700">&gt;&gt;&gt;</tspan> là dấu nhắc của Python. Sau dấu nhắc là nơi</text>
+  <text x="54" y="345" font-size="15" fill="#17283b">nhập lệnh; gõ xong nhấn Enter để thực hiện lệnh.</text>
+</svg>
