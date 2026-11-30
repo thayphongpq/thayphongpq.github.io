@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 24. Xâu kí tự – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 24</small>Xâu kí tự</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 119–122.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Hiểu được xâu kí tự là kiểu dữ liệu cơ bản của Python.</li>
+  <li>Biết và thực hiện được lệnh <code>for</code> để xử lí xâu kí tự.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Em đã biết dữ liệu xâu kí tự (gọi tắt là <b>xâu</b>) từ Bài 16. Có nhiều cách tạo biến kiểu xâu kí tự: đặt dãy kí tự giữa cặp nháy kép, cặp nháy đơn, hoặc cặp ba dấu nháy kép (cách này cho phép xâu viết trên nhiều dòng):
+<pre><code>&gt;&gt;&gt; s = "Thời khoá biểu"
+&gt;&gt;&gt; xau = 'Hoa học trò'
+&gt;&gt;&gt; Cau_tho = """ Mình về mình có nhớ ta
+Mười lăm năm ấy thiết tha mặn nồng"""</code></pre>
+<p>Liệu có lệnh nào trích ra từng kí tự của một xâu kí tự? Đếm số kí tự của một xâu như thế nào?</p>
+<details class="goi-y"><summary>Gợi ý</summary><p>Lấy từng kí tự bằng <b>chỉ số</b>: <code>s[0]</code>, <code>s[1]</code>, … (giống danh sách); đếm số kí tự bằng lệnh <code>len(s)</code>. Em sẽ học ở mục 1.</p></details></div>
+
+<h2>1. Xâu là một dãy các kí tự</h2>
+<div class="hoat-dong"><b>Hoạt động 1.</b> Tìm hiểu cấu trúc của xâu kí tự: quan sát các ví dụ sau để biết cấu trúc xâu kí tự, so sánh với danh sách để biết sự khác nhau giữa xâu (tiếng Anh: <i>string</i>, trong Python là kiểu <code>str</code>) và danh sách (<code>list</code>).</div>
+<p><b>Ví dụ 1.</b> Xâu kí tự và cách truy cập đến từng kí tự của xâu.</p>
+<pre><code>&gt;&gt;&gt; s = "Thời khoá biểu"
+&gt;&gt;&gt; len(s)
+14
+&gt;&gt;&gt; s[0]
+'T'
+&gt;&gt;&gt; s[10]
+'b'</code></pre>
+<p>Lệnh <code>len()</code> tính <b>độ dài</b> của xâu, tức là số lượng các kí tự có trong xâu (dấu cách cũng là một kí tự, nên xâu trên có 14 kí tự). Có thể truy cập từng kí tự của xâu thông qua <b>chỉ số</b>; chỉ số bắt đầu từ 0.</p>
+<p>Như vậy, một xâu kí tự được hiểu là <b>một dãy các kí tự</b>. Tương tự danh sách, ta có thể truy cập từng kí tự của xâu thông qua chỉ số, chỉ số bắt đầu từ 0.</p>
+<figure class="hinh"><img src="hinh/tin10-h24-1.svg" width="520" height="330" alt="Xâu s bằng Thời khoá biểu vẽ thành 14 ô liền nhau, mỗi ô một kí tự, phía trên ghi chỉ số từ 0 đến 13. Các ô chỉ số 4 và 9 là dấu cách (tô xám). s[0] là 'T', s[10] là 'b'. len(s) bằng 14, chỉ số từ 0 đến len(s) − 1 = 13, s[13] là 'u'. Lệnh s[0] = &quot;t&quot; báo lỗi TypeError vì không thay đổi được từng kí tự của xâu."><figcaption>Minh hoạ: xâu "Thời khoá biểu" là một dãy 14 kí tự, mỗi kí tự có một chỉ số</figcaption></figure>
+
+<p><b>Ví dụ 2.</b> Quan sát các lệnh sau để thấy sự khác nhau giữa xâu và danh sách.</p>
+<pre><code>&gt;&gt;&gt; d = ["a","b","c"]
+&gt;&gt;&gt; d[0] = "A"
+&gt;&gt;&gt; s = "abc"
+&gt;&gt;&gt; s[0] = "A"
+Traceback (most recent call last):
+  File "&lt;pyshell#15&gt;", line 1, in &lt;module&gt;
+    s[0] = "A"
+TypeError: 'str' object does not support item assignment</code></pre>
+<p>Lệnh <code>d[0] = "A"</code> thay đổi được phần tử đầu của danh sách d (d trở thành <code>['A', 'b', 'c']</code>), còn lệnh <code>s[0] = "A"</code> bị báo lỗi <code>TypeError</code>: <b>Python không cho phép thay đổi từng kí tự của một xâu</b>. Điều này khác với danh sách.</p>
+<p>Python không có kiểu dữ liệu kí tự riêng. <b>Kí tự chính là xâu có độ dài 1</b>, ví dụ <code>"a"</code>. Xâu không có kí tự nào gọi là <b>xâu rỗng</b> (độ dài 0), được định nghĩa như sau:</p>
+<pre><code>empty = ""</code></pre>
+<div class="ghi-nho"><p>Xâu kí tự trong Python là dãy các kí tự Unicode. Xâu có thể được coi là danh sách các kí tự nhưng không thay đổi được từng kí tự của xâu. Truy cập từng kí tự của xâu qua chỉ số, chỉ số từ 0 đến độ dài <code>len(s) - 1</code>.</p></div>
+<div class="chu-y"><ul>
+  <li>Dùng chỉ số bằng <code>len(s)</code>: với <code>s = "abc"</code>, lệnh <code>s[3]</code> báo lỗi <code>IndexError</code> vì chỉ số lớn nhất là <code>len(s) - 1 = 2</code>.</li>
+  <li>Gán cho từng kí tự như danh sách: <code>s[0] = "A"</code> báo lỗi <code>TypeError</code>. Muốn có xâu mới thì tạo xâu mới bằng phép nối, ví dụ <code>s = "A" + s[1] + s[2]</code> cho <code>'Abc'</code>.</li>
+  <li>Quên dấu nháy: <code>11111111</code> là một số, không phải xâu; <code>"11111111"</code> mới là xâu.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Các xâu kí tự sau có hợp lệ không? a) <code>"123&amp;*()+-ABC"</code>; b) <code>"1010110&amp;0101001"</code>; c) <code>"Tây Nguyên"</code>; d) <code>11111111 = 256</code>.</li>
+  <li>Mỗi xâu hợp lệ ở Câu 1 có độ dài bằng bao nhiêu?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>a), b), c) là các xâu hợp lệ: chúng được đặt giữa cặp dấu nháy kép, bên trong là chữ, chữ số, dấu cách hay kí hiệu đều được. d) <b>không phải</b> xâu kí tự vì không có dấu nháy; nếu gõ vào Python, dòng này còn bị báo lỗi <code>SyntaxError</code> (không thể gán giá trị cho một số).</li>
+  <li>a) 12 kí tự; b) 15 kí tự; c) 10 kí tự (kể cả dấu cách giữa "Tây" và "Nguyên").</li>
+</ol></details>
+
+<h2>2. Lệnh duyệt kí tự của xâu</h2>
+<div class="hoat-dong"><b>Hoạt động 2.</b> Tìm hiểu lệnh duyệt từng kí tự của xâu: quan sát các lệnh sau để biết cách duyệt từng kí tự của xâu kí tự bằng lệnh <code>for</code>. Có hai cách duyệt: theo chỉ số và theo phần tử (kí tự) của xâu.</div>
+<pre><code>&gt;&gt;&gt; s = "Thời khoá biểu"
+&gt;&gt;&gt; for i in range(len(s)):
+        print(s[i],end = " ")
+
+T h ờ i   k h o á   b i ể u
+&gt;&gt;&gt; for ch in s:
+        print(ch, end = " ")
+
+T h ờ i   k h o á   b i ể u</code></pre>
+<ul>
+  <li><b>Cách thứ nhất – duyệt theo chỉ số</b> với lệnh <code>range()</code>: biến <code>i</code> lần lượt chạy theo chỉ số của xâu kí tự s, từ 0 đến <code>len(s) - 1</code>. Kí tự tại chỉ số i là <code>s[i]</code>.</li>
+  <li><b>Cách thứ hai – duyệt theo kí tự</b> của xâu s: biến <code>ch</code> được gán lần lượt các kí tự của xâu s từ đầu đến cuối.</li>
+</ul>
+<p>Hai cách cho cùng kết quả. Mỗi kí tự được in kèm một dấu cách (do <code>end = " "</code>), nên ở chỗ dấu cách của xâu ta thấy khoảng trống rộng hơn.</p>
+<p><b>Chú ý.</b> Từ khoá <code>in</code>, tuỳ trường hợp cụ thể, có hai cách dùng:</p>
+<ul>
+  <li>là <b>toán tử</b> kiểm tra một giá trị có mặt hay không trong một vùng giá trị/danh sách/xâu (kết quả là <code>True</code> hoặc <code>False</code>);</li>
+  <li>hoặc dùng trong lệnh <code>for</code> để <b>chọn lần lượt</b> từng phần tử trong một vùng giá trị/danh sách/xâu.</li>
+</ul>
+<pre><code>&gt;&gt;&gt; "a" in "abcd"
+True
+&gt;&gt;&gt; "abc" in "abcd"
+True</code></pre>
+<p>Với xâu, <code>s1 in s2</code> kiểm tra s1 có phải là <b>xâu con</b> của s2 hay không, tức là các kí tự của s1 có xuất hiện <b>liền nhau, đúng thứ tự</b> ở đâu đó trong s2 không. Ví dụ <code>"ac" in "abcd"</code> cho <code>False</code> vì trong "abcd" chữ a và chữ c không đứng liền nhau.</p>
+<div class="ghi-nho"><ul>
+  <li>Có thể duyệt các kí tự của xâu bằng lệnh <code>for</code> tương tự như với danh sách.</li>
+  <li><code>s1 in s2</code> trả lại giá trị <code>True</code> nếu s1 là xâu con của s2.</li>
+</ul></div>
+<figure class="hinh"><img src="hinh/tin10-h24-2.svg" width="520" height="340" alt="Xâu s bằng banana vẽ thành 6 ô có chỉ số 0 đến 5. Xâu con an được đánh dấu ở chỉ số 1 đến 2 và chỉ số 3 đến 4. &quot;an&quot; in s cho True; &quot;nan&quot; in s cho True (chỉ số 2 đến 4); &quot;nab&quot; in s cho False; &quot;A&quot; in s cho False vì chữ hoa khác chữ thường; lệnh for ch in s: print(ch, end=&quot; &quot;) in ra b a n a n a."><figcaption>Minh hoạ: xâu con và toán tử in; duyệt xâu bằng lệnh for</figcaption></figure>
+<div class="chu-y"><ul>
+  <li>Toán tử <code>in</code> phân biệt chữ hoa, chữ thường: <code>"Tin" in "Môn tin học"</code> cho <code>False</code>.</li>
+  <li>Kí tự lấy từ xâu vẫn là xâu: trong <code>for ch in "123":</code>, biến ch là <code>"1"</code>, <code>"2"</code>, <code>"3"</code> (xâu), muốn tính toán phải đổi bằng <code>int(ch)</code>.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Sau khi thực hiện các lệnh sau, biến skq sẽ có giá trị bao nhiêu?
+<pre><code>&gt;&gt;&gt; s = "81723"
+&gt;&gt;&gt; skq = ""
+&gt;&gt;&gt; for ch in s:
+        if int(ch) % 2 != 0:
+            skq = skq + ch</code></pre></li>
+  <li>Cho <code>s1 = "abc"</code>, <code>s2 = "ababcabca"</code>. Các biểu thức lôgic sau cho kết quả là đúng hay sai? a) <code>s1 in s2</code>; b) <code>s1 + s1 in s2</code>; c) <code>"abcabca" in s2</code>; d) <code>"abc123" in s2</code>.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li><code>skq = "173"</code>. Vòng lặp xét lần lượt các kí tự "8", "1", "7", "2", "3"; kí tự nào đổi ra số lẻ (chia 2 dư khác 0) thì được nối vào cuối skq. Chữ số 8 và 2 chẵn nên bị bỏ qua.</li>
+  <li>a) Đúng (<code>True</code>): "abc" xuất hiện trong s2 bắt đầu từ chỉ số 2. b) Đúng: phép <code>+</code> được thực hiện trước toán tử <code>in</code>, nên biểu thức là <code>"abcabc" in s2</code>; xâu "abcabc" có trong s2 (chỉ số 2 đến 7). c) Đúng: "abcabca" chính là s2 bỏ hai kí tự đầu (chỉ số 2 đến 8). d) Sai (<code>False</code>): s2 không có các kí tự "123".</li>
+</ol></details>
+
+<h2>3. Thực hành – chạy thử ngay trên trang</h2>
+<p>Bấm <b>▶ Chạy</b>. Chương trình có <code>input()</code> sẽ lấy dữ liệu trong ô "Dữ liệu vào" (mỗi dòng một giá trị). Em sửa dữ liệu hoặc sửa mã rồi chạy lại.</p>
+
+<div class="py">
+  <p class="py__de"><b>Khởi động – thử ngay.</b> Chạy đoạn mã để xem độ dài, từng kí tự và kết quả hai cách duyệt xâu. Em thử đổi xâu s thành tên của em.</p>
+  <textarea class="py__ma" rows="9">s = "Thời khoá biểu"
+print(len(s))
+print(s[0], s[10])
+for i in range(len(s)):
+    print(s[i], end = " ")
+print()
+for ch in s:
+    print(ch, end = " ")
+print()</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">14
+T b
+T h ờ i   k h o á   b i ể u
+T h ờ i   k h o á   b i ể u </pre><p>Hai cách duyệt in ra giống hệt nhau; sau mỗi kí tự (kể cả kí tự cuối) có một dấu cách. Lệnh <code>print()</code> không có tham số dùng để xuống dòng sau khi in trên một hàng ngang.</p></details>
+</div>
+
+<div class="py" data-vao="3\nNguyễn Văn An\nTrần Thị Bình\nLê Minh Chi">
+  <p class="py__de"><b>Nhiệm vụ 1 (SGK).</b> Nhập số tự nhiên n là số học sinh, sau đó nhập họ và tên học sinh. Lưu họ và tên học sinh vào một danh sách. In danh sách ra màn hình, mỗi họ tên trên một dòng.</p>
+  <textarea class="py__ma" rows="8">n = int(input("Nhập số học sinh trong lớp: "))
+ds_lop = []
+for i in range(n):
+    hoten = input("Nhập họ tên học sinh thứ " + str(i+1)+": ")
+    ds_lop.append(hoten)
+print("Danh sách lớp học:")
+for i in range(n):
+    print(ds_lop[i])</textarea>
+  <details class="goi-y"><summary>Giải thích</summary><p>Mỗi họ tên nhập vào là một xâu kí tự; lệnh <code>ds_lop.append(hoten)</code> thêm xâu đó vào cuối danh sách. Với dữ liệu mẫu, chương trình in "Danh sách lớp học:" rồi ba dòng Nguyễn Văn An, Trần Thị Bình, Lê Minh Chi. Lệnh <code>str(i+1)</code> đổi số thứ tự thành xâu để nối vào lời nhắc (bắt đầu từ 1 chứ không phải 0).</p></details>
+</div>
+
+<div class="py" data-vao="abc10xyz">
+  <p class="py__de"><b>Nhiệm vụ 2 (SGK), cách 1 – duyệt kí tự của xâu theo chỉ số.</b> Nhập một xâu kí tự S từ bàn phím rồi kiểm tra xem xâu S có chứa xâu con "10" không. Nếu S chứa xâu con "10" thì sẽ có chỉ số k mà <code>S[k] == "1"</code> và <code>S[k+1] == "0"</code>.</p>
+  <textarea class="py__ma" rows="10">S = input("Nhập xâu kí tự bất kì: ")
+kq = False
+for i in range(len(S)-1):
+    if S[i] == "1" and S[i+1] == "0":
+        kq = True
+        break
+if kq:
+    print("Xâu gốc có chứa xâu '10'")
+else:
+    print("Xâu gốc không chứa xâu '10'")</textarea>
+  <details class="goi-y"><summary>Giải thích</summary><p>Biến <code>kq</code> ban đầu là <code>False</code> (chưa tìm thấy). Vì phải xét cả <code>S[i+1]</code> nên i chỉ chạy đến <code>len(S) - 2</code>, tức là <code>range(len(S)-1)</code>; nếu cho i chạy đến <code>len(S) - 1</code> thì <code>S[i+1]</code> sẽ vượt quá chỉ số cuối và báo lỗi. Khi tìm thấy, gán <code>kq = True</code> và dùng <code>break</code> (Bài 21) để thoát ngay khỏi vòng lặp. Với "abc10xyz" chương trình in <code>Xâu gốc có chứa xâu '10'</code>; em thử nhập "0101" (có chứa) và "1" (không chứa).</p></details>
+</div>
+
+<div class="py" data-vao="0101">
+  <p class="py__de"><b>Nhiệm vụ 2 (SGK), cách 2 – sử dụng toán tử in.</b> Dùng toán tử <code>in</code> để kiểm tra xâu "10" có là xâu con của S.</p>
+  <textarea class="py__ma" rows="6">S = input("Nhập xâu kí tự bất kì: ")
+s10 = "10"
+if s10 in S:
+    print("Xâu gốc có chứa xâu '10'")
+else:
+    print("Xâu gốc không chứa xâu '10'")</textarea>
+  <details class="goi-y"><summary>Giải thích</summary><p>Biểu thức <code>s10 in S</code> cho <code>True</code> khi "10" là xâu con của S. Với "0101", chữ số 1 ở chỉ số 1 và chữ số 0 ở chỉ số 2 đứng liền nhau nên chương trình in <code>Xâu gốc có chứa xâu '10'</code>. Cách 2 ngắn gọn hơn nhiều so với cách 1, nhưng cách 1 cho em thấy rõ máy tính kiểm tra từng cặp kí tự như thế nào.</p></details>
+</div>
+
+<h2>4. Luyện tập</h2>
+<div class="py" data-vao="Python">
+  <p class="py__de"><b>Luyện tập 1 (SGK).</b> Cho xâu S, viết đoạn lệnh trích ra xâu con của S bao gồm ba kí tự đầu tiên của S (giả sử S có ít nhất 3 kí tự).</p>
+  <textarea class="py__ma" rows="4">S = input("Nhập xâu S: ")
+s3 = ""
+# Em viết lệnh để s3 gồm ba kí tự đầu tiên của S
+print(s3)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><p>Ba kí tự đầu tiên có chỉ số 0, 1, 2. Nối chúng lại bằng phép <code>+</code>:</p><pre><code>S = input("Nhập xâu S: ")
+s3 = S[0] + S[1] + S[2]
+print(s3)</code></pre>
+  <p>Hoặc dùng lệnh <code>for</code> cộng dần từng kí tự:</p><pre><code>S = input("Nhập xâu S: ")
+s3 = ""
+for i in range(3):
+    s3 = s3 + S[i]
+print(s3)</code></pre><p>Với S = "Python", cả hai cách đều in <code>Pyt</code>. (Bài 25 sẽ giới thiệu thêm các lệnh làm việc với xâu kí tự.)</p></details>
+</div>
+
+<div class="py" data-vao="Lớp 10A1">
+  <p class="py__de"><b>Luyện tập 2 (SGK).</b> Viết chương trình kiểm tra xâu S có chứa chữ số không. Thông báo "S có chứa chữ số" hoặc "S không chứa chữ số nào".</p>
+  <textarea class="py__ma" rows="4">S = input("Nhập xâu S: ")
+kq = False
+# Em duyệt từng kí tự ch của S, nếu ch là chữ số thì gán kq = True
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>S = input("Nhập xâu S: ")
+kq = False
+for ch in S:
+    if ch in "0123456789":
+        kq = True
+        break
+if kq:
+    print("S có chứa chữ số")
+else:
+    print("S không chứa chữ số nào")</code></pre>
+  <p>Mỗi kí tự ch là một xâu độ dài 1; ch là chữ số khi nó là xâu con của <code>"0123456789"</code>. Với "Lớp 10A1" chương trình in <code>S có chứa chữ số</code>; với "Tin học" in <code>S không chứa chữ số nào</code>.</p></details>
+</div>
+
+<h2>5. Vận dụng</h2>
+<div class="py" data-vao="XYZ\nabcdef">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Cho hai xâu s1, s2. Viết đoạn chương trình chèn xâu s1 vào giữa s2, tại vị trí <code>len(s2)//2</code>. In kết quả ra màn hình.</p>
+  <textarea class="py__ma" rows="5">s1 = input("Nhập xâu s1: ")
+s2 = input("Nhập xâu s2: ")
+k = len(s2)//2
+# Em viết tiếp: tạo xâu kết quả rồi in ra
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><p>Vì không thay đổi được từng kí tự của s2, ta tạo xâu mới: phần <code>trai</code> gồm các kí tự có chỉ số nhỏ hơn k, phần <code>phai</code> gồm các kí tự còn lại, rồi nối <code>trai + s1 + phai</code>.</p><pre><code>s1 = input("Nhập xâu s1: ")
+s2 = input("Nhập xâu s2: ")
+k = len(s2)//2
+trai = ""
+phai = ""
+for i in range(len(s2)):
+    if i &lt; k:
+        trai = trai + s2[i]
+    else:
+        phai = phai + s2[i]
+print(trai + s1 + phai)</code></pre>
+  <p>Với s1 = "XYZ", s2 = "abcdef": k = 6 // 2 = 3, kết quả <code>abcXYZdef</code>. Với s2 = "abcde": k = 2, kết quả <code>abXYZcde</code>.</p></details>
+</div>
+
+<div class="py" data-vao="4\nNguyễn Thị Hương\nLê Văn Nam\nTrần Thu Hương\nPhạm Thị Hường">
+  <p class="py__de"><b>Vận dụng 2 (SGK).</b> Viết chương trình nhập số học sinh và họ tên học sinh. Sau đó đếm xem trong danh sách có bao nhiêu bạn tên là "Hương". <i>Gợi ý:</i> sử dụng toán tử <code>in</code> để kiểm tra một xâu có là xâu con của một xâu khác.</p>
+  <textarea class="py__ma" rows="6">n = int(input("Nhập số học sinh: "))
+ds_lop = []
+for i in range(n):
+    hoten = input("Nhập họ tên học sinh thứ " + str(i+1) + ": ")
+    ds_lop.append(hoten)
+# Em viết tiếp: đếm số họ tên có chứa "Hương"
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>n = int(input("Nhập số học sinh: "))
+ds_lop = []
+for i in range(n):
+    hoten = input("Nhập họ tên học sinh thứ " + str(i+1) + ": ")
+    ds_lop.append(hoten)
+dem = 0
+for hoten in ds_lop:
+    if "Hương" in hoten:
+        dem = dem + 1
+print("Số bạn tên là Hương:", dem)</code></pre>
+  <p>Với dữ liệu mẫu, chương trình in <code>Số bạn tên là Hương: 2</code> (Nguyễn Thị Hương và Trần Thu Hương; "Hường" khác "Hương" nên không được đếm). Lưu ý: cách này đếm mọi họ tên có chứa xâu con "Hương", kể cả khi "Hương" là tên đệm, ví dụ "Trần Hương Giang".</p></details>
+</div>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Cho <code>s = "Tin học 10"</code>. Giá trị của <code>len(s)</code> và <code>s[4]</code> là gì?</li>
+  <li>Cho <code>s = "abc"</code>. Lệnh <code>s[1] = "x"</code> có thực hiện được không?</li>
+  <li>Biểu thức <code>"ab" in "cab"</code> và <code>"ba" in "abc"</code> có giá trị gì?</li>
+  <li>Đoạn chương trình sau in ra số nào?<pre><code>s = "banana"
+dem = 0
+for ch in s:
+    if ch == "a":
+        dem = dem + 1
+print(dem)</code></pre></li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li><code>len(s)</code> là 10 (kể cả hai dấu cách); <code>s[4]</code> là <code>'h'</code> (T, i, n, dấu cách có chỉ số 0, 1, 2, 3).</li>
+  <li>Không. Python báo lỗi <code>TypeError</code> vì không cho phép thay đổi từng kí tự của xâu.</li>
+  <li><code>"ab" in "cab"</code> là <code>True</code>; <code>"ba" in "abc"</code> là <code>False</code> (trong "abc" không có b đứng ngay trước a).</li>
+  <li>3 (xâu "banana" có ba chữ a).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai23.html">← Bài 23. Một số lệnh làm việc với dữ liệu danh sách</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 24 ›</a>
+  <a href="tin10-bai25.html">Bài 25. Một số lệnh làm việc với xâu kí tự →</a>
+</nav>
+</main>
+<script src="chay-python.js?v=2"></script>
+</body>
+</html>
