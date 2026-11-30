@@ -1,0 +1,300 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Python, ta truy cập từng kí tự của một xâu thông qua
+A. độ dài của xâu.
+*B. chỉ số của kí tự trong xâu.
+C. tên kiểu dữ liệu của xâu.
+D. dấu nháy bao quanh xâu.
+Lời giải: Tương tự danh sách, có thể truy cập từng kí tự của xâu thông qua chỉ số, ví dụ s[0], s[1], ...
+
+Câu 2. Xâu s có ít nhất một kí tự. Chỉ số của các kí tự trong s chạy trong khoảng nào?
+A. Từ 1 đến len(s)
+B. Từ 0 đến len(s)
+C. Từ 1 đến len(s) - 1
+*D. Từ 0 đến len(s) - 1
+Lời giải: Chỉ số của xâu bắt đầu từ 0 nên kí tự cuối cùng có chỉ số len(s) - 1.
+
+Câu 3. Điểm khác nhau giữa xâu kí tự và danh sách trong Python là gì?
+*A. Không thay đổi được từng kí tự của xâu, còn từng phần tử của danh sách thì thay đổi được.
+B. Xâu có chỉ số bắt đầu từ 1, còn danh sách có chỉ số bắt đầu từ 0.
+C. Không dùng được lệnh len() với xâu, chỉ dùng được với danh sách.
+D. Không duyệt được xâu bằng lệnh for, chỉ duyệt được danh sách.
+Lời giải: Theo SGK, xâu có thể được coi là danh sách các kí tự nhưng không thay đổi được từng kí tự của xâu. Cả xâu và danh sách đều có chỉ số từ 0, đều dùng được len() và lệnh for.
+
+Câu 4. Trong Python, xâu kí tự thuộc kiểu dữ liệu nào?
+A. `list`
+B. `int`
+*C. `str`
+D. `float`
+Lời giải: Xâu kí tự có kiểu str; list là danh sách, int là số nguyên, float là số thực.
+
+Câu 5. Lệnh `len("")` trả về giá trị nào?
+*A. 0
+B. 1
+C. 2
+D. Báo lỗi vì xâu không có kí tự nào
+Lời giải: "" là xâu rỗng, không có kí tự nào nên độ dài bằng 0.
+
+Câu 6. Lệnh nào sau đây viết đúng để duyệt xâu s theo chỉ số?
+A. `for i in len(s):`
+B. `for i in range(s):`
+*C. `for i in range(len(s)):`
+D. `for i in s.range():`
+Lời giải: Duyệt theo chỉ số dùng lệnh range(len(s)): biến i lần lượt chạy từ 0 đến len(s) - 1, kí tự tại chỉ số i là s[i]. Các cách viết còn lại đều báo lỗi.
+
+Câu 7. Với s là một xâu, trong lệnh `for ch in s:` biến ch lần lượt nhận các giá trị nào?
+A. Các chỉ số 0, 1, 2, ... của xâu s
+*B. Từng kí tự của xâu s, từ đầu đến cuối
+C. Từng kí tự của xâu s, từ cuối về đầu
+D. Độ dài của xâu s
+Lời giải: Lệnh for ch in s: duyệt theo kí tự: biến ch được gán lần lượt các kí tự của xâu s từ đầu đến cuối.
+
+Câu 8. Trong biểu thức `"a" in "abcd"`, từ khoá in dùng để làm gì?
+A. Nối xâu "a" vào trước xâu "abcd"
+B. Lần lượt chọn từng kí tự của xâu "abcd"
+C. Tính số lần xâu "a" xuất hiện trong xâu "abcd"
+*D. Kiểm tra xâu "a" có nằm trong xâu "abcd" hay không, cho kết quả True hoặc False
+Lời giải: Ở đây in là toán tử kiểm tra một xâu có là xâu con của xâu khác hay không, kết quả là giá trị lôgic (ở đây là True). Chỉ khi đi cùng lệnh for thì in mới dùng để chọn lần lượt từng phần tử.
+
+Câu 9. Cách viết nào sau đây KHÔNG phải là một xâu kí tự trong Python?
+A. `"12 + 3"`
+B. `'Tây Nguyên'`
+*C. `12 + 3`
+D. `"@#&"`
+Lời giải: Xâu kí tự phải đặt trong cặp dấu nháy. `12 + 3` không có dấu nháy nên là một biểu thức số, có giá trị 15. Trong cặp dấu nháy thì chữ số, dấu cách, kí hiệu gì cũng là kí tự của xâu.
+
+Câu 10. Cho `s = "Kien Giang"` (giữa hai từ có đúng một dấu cách). Giá trị của `s[5]` là
+A. 'n'
+B. dấu cách
+*C. 'G'
+D. 'i'
+Lời giải: Chỉ số bắt đầu từ 0: K (0), i (1), e (2), n (3), dấu cách (4), G (5). Vậy s[5] là 'G'.
+
+Câu 11. Cho `s = "2026"`. Biểu thức `s[0] + s[3]` có giá trị là
+*A. xâu "26"
+B. số 8
+C. xâu "8"
+D. số 26
+Lời giải: s[0] là xâu "2", s[3] là xâu "6". Phép + giữa hai xâu là phép nối nên kết quả là xâu "26", không phải phép cộng số.
+
+Câu 12. Lệnh `len("Lớp" + "10A1")` trả về giá trị nào?
+A. 8
+*B. 7
+C. 2
+D. Báo lỗi vì không cộng được chữ với số
+Lời giải: "Lớp" + "10A1" là phép nối hai xâu, được xâu "Lớp10A1" gồm 3 + 4 = 7 kí tự (phép nối không tự thêm dấu cách).
+
+Câu 13. Cho đoạn chương trình sau:
+```python
+s = "Hue"
+for ch in s:
+    print(ch)
+```
+Chương trình in ra màn hình như thế nào?
+A. Một dòng: Hue
+B. Một dòng: H u e
+C. Ba dòng, mỗi dòng đều là: Hue
+*D. Ba dòng, mỗi dòng một kí tự, lần lượt là H, u, e
+Lời giải: Vòng lặp thực hiện 3 lần, mỗi lần ch nhận một kí tự. Lệnh print(ch) không có tham số end nên sau mỗi kí tự sẽ xuống dòng.
+
+Câu 14. Cho `s1 = "ab"` và `s2 = "abcab"`. Biểu thức `s1 + s1 in s2` cho kết quả nào?
+A. True
+*B. False
+C. "abab"
+D. Báo lỗi
+Lời giải: Phép + được thực hiện trước toán tử in: s1 + s1 là "abab". Trong "abcab" không có đoạn "abab" liền mạch nên kết quả là False.
+
+Câu 15. Biểu thức nào sau đây có giá trị False?
+A. `"bc" in "abcd"`
+B. `"abcd" in "abcd"`
+*C. `"ac" in "abcd"`
+D. `"d" in "abcd"`
+Lời giải: Xâu con phải là một đoạn liền mạch. Trong "abcd", hai kí tự a và c không đứng liền nhau nên "ac" không phải xâu con. Ba biểu thức còn lại đều cho True (một xâu cũng là xâu con của chính nó).
+
+Câu 16. Cho đoạn chương trình sau:
+```python
+s = "abc"
+print(s[3])
+```
+Khi chạy, chương trình cho kết quả nào?
+A. In ra c
+B. In ra a
+C. In ra một dòng trống
+*D. Báo lỗi IndexError
+Lời giải: Xâu "abc" có 3 kí tự với chỉ số 0, 1, 2. Không có kí tự s[3] nên Python báo lỗi IndexError (string index out of range).
+
+Câu 17. Cho đoạn chương trình sau:
+```python
+s = "Python"
+if "th" in s:
+    print("Co")
+else:
+    print("Khong")
+```
+Chương trình in ra kết quả nào?
+*A. Co
+B. Khong
+C. True
+D. th
+Lời giải: "th" là xâu con của "Python" (ở chỉ số 2 và 3) nên điều kiện đúng, chương trình thực hiện lệnh print("Co").
+
+Câu 18. Cho `s = "abc"`. Sau khi thực hiện lệnh `s = s + "d"`, kết quả là gì?
+A. Python báo lỗi TypeError vì xâu không thay đổi được.
+*B. Biến s có giá trị "abcd".
+C. Biến s vẫn có giá trị "abc".
+D. Biến s có giá trị "dabc".
+Lời giải: Python chỉ không cho thay đổi từng kí tự bằng lệnh gán kiểu s[0] = ... Còn lệnh s = s + "d" tạo ra một xâu mới "abcd" rồi gán lại cho biến s, hoàn toàn hợp lệ.
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+s = "3075"
+t = 0
+for ch in s:
+    t = t + int(ch)
+print(t)
+```
+Chương trình in ra số nào?
+A. 3075
+B. 4
+C. 105
+*D. 15
+Lời giải: Mỗi kí tự chữ số được đổi thành số nguyên bằng int(ch) rồi cộng dồn: 3 + 0 + 7 + 5 = 15 (tổng các chữ số).
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+s = "Con hoc gioi Tin hoc"
+dem = 1
+for ch in s:
+    if ch == " ":
+        dem = dem + 1
+print(dem)
+```
+Chương trình in ra số nào?
+A. 4
+*B. 5
+C. 20
+D. 16
+Lời giải: Xâu có 4 dấu cách; dem bắt đầu từ 1 và tăng thêm 1 với mỗi dấu cách nên dem = 5 (đúng bằng số từ). (20 là độ dài của xâu, 16 là số kí tự khác dấu cách.)
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+s = "a-b-c"
+kq = ""
+for ch in s:
+    if ch == "-":
+        kq = kq + "+"
+    else:
+        kq = kq + ch
+print(kq)
+```
+Chương trình in ra kết quả nào?
+*A. a+b+c
+B. abc
+C. a-b-c
+D. a+b-c
+Lời giải: Chương trình tạo xâu mới kq: gặp kí tự "-" thì nối "+" vào kq, gặp kí tự khác thì nối chính kí tự đó. Cả hai dấu "-" đều được thay nên kq là "a+b+c".
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+s = "chuong trinh"
+vt = -1
+for i in range(len(s)):
+    if s[i] == "n":
+        vt = i
+        break
+print(vt)
+```
+Chương trình in ra số nào?
+A. -1
+B. 5
+*C. 4
+D. 10
+Lời giải: Chỉ số: c (0), h (1), u (2), o (3), n (4). Khi i = 4 gặp kí tự "n" đầu tiên, vt = 4 rồi lệnh break kết thúc vòng lặp, nên không xét đến chữ "n" thứ hai ở chỉ số 10.
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+s = "abc"
+kq = ""
+for ch in s:
+    kq = kq + ch + ch
+print(kq)
+```
+Chương trình in ra kết quả nào?
+A. abcabc
+B. abc
+C. abccba
+*D. aabbcc
+Lời giải: Mỗi lần lặp, kí tự ch được nối hai lần vào cuối kq: "aa", "aabb", "aabbcc".
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+ds = ["An", "Binh", "Chi", "Dung"]
+dem = 0
+for i in range(len(ds)):
+    if len(ds[i]) > 3:
+        dem = dem + 1
+print(dem)
+```
+Chương trình in ra số nào?
+*A. 2
+B. 3
+C. 4
+D. 13
+Lời giải: Chương trình đếm các xâu trong danh sách có độ dài lớn hơn 3: "Binh" và "Dung" (đều dài 4) nên dem = 2. "An" dài 2, "Chi" dài 3 không thoả mãn. (13 là tổng độ dài các xâu.)
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho xâu `s = "Tin hoc 10"` (giữa các từ có đúng một dấu cách).
+a) Lệnh `len(s)` cho giá trị 8. (S)
+b) Kí tự `s[9]` là '0'. (Đ)
+c) Biểu thức `"10" in s` có giá trị True. (Đ)
+d) Biểu thức `"tin" in s` có giá trị True. (S)
+Lời giải: a) Xâu gồm 8 chữ cái, chữ số và 2 dấu cách nên có độ dài 10. b) Kí tự cuối cùng có chỉ số len(s) - 1 = 9, đó là '0'. c) "10" là hai kí tự cuối liền nhau của s nên là xâu con. d) Python phân biệt chữ hoa và chữ thường: s chỉ chứa "Tin", không chứa "tin".
+
+Câu 2. Cho chương trình sau:
+```python
+S = input()
+kq = False
+for i in range(len(S) - 1):
+    if S[i] == "1" and S[i+1] == "0":
+        kq = True
+        break
+print(kq)
+```
+a) Nếu nhập 2010 thì chương trình in ra True. (Đ)
+b) Nếu nhập 01 thì chương trình in ra True. (S)
+c) Nếu nhập 1001 thì vòng lặp kết thúc ngay ở lần lặp đầu tiên (i = 0) nhờ lệnh break. (Đ)
+d) Nếu thay `range(len(S) - 1)` bằng `range(len(S))` thì khi nhập 21 chương trình báo lỗi IndexError. (Đ)
+Lời giải: Chương trình kiểm tra xâu S có chứa xâu con "10" hay không. a) Với "2010": S[2] = "1", S[3] = "0" nên kq = True. b) Với "01": chỉ xét i = 0, S[0] = "0" khác "1" nên kq vẫn là False ("01" không chứa "10"). c) Với "1001": ngay i = 0 đã có S[0] = "1", S[1] = "0" nên kq = True và break thoát khỏi vòng lặp. d) Khi đó i chạy đến 1: S[1] = "1" nên Python xét tiếp S[2], nhưng xâu "21" không có chỉ số 2 nên báo lỗi IndexError.
+
+Câu 3. Cho chương trình sau:
+```python
+s = input()
+dem = 0
+for ch in s:
+    if ch in "aeiou":
+        dem = dem + 1
+print(dem)
+```
+a) Nếu nhập hoa hong thì chương trình in ra 3. (Đ)
+b) Nếu nhập AN (hai chữ in hoa) thì chương trình in ra 1. (S)
+c) Điều kiện `ch in "aeiou"` đúng khi ch là một trong các kí tự a, e, i, o, u. (Đ)
+d) Nếu người dùng không gõ gì mà nhấn Enter ngay (xâu rỗng) thì chương trình báo lỗi. (S)
+Lời giải: a) Trong "hoa hong" có các kí tự o, a, o thuộc xâu "aeiou" nên dem = 3. b) "A" là chữ hoa, khác chữ thường "a" nên không thuộc "aeiou"; chương trình in ra 0. c) ch là xâu một kí tự; ch in "aeiou" kiểm tra kí tự đó có mặt trong xâu "aeiou" hay không. d) Với xâu rỗng, vòng lặp for không thực hiện lần nào, chương trình in ra 0 và không có lỗi.
+
+Câu 4. Cho chương trình sau:
+```python
+n = int(input())
+ds = []
+for i in range(n):
+    hoten = input()
+    ds.append(hoten)
+for i in range(n):
+    print(str(i + 1) + ". " + ds[i])
+```
+Khi chạy, người dùng nhập lần lượt: 2, Lan, Minh (mỗi giá trị trên một dòng).
+a) Sau vòng lặp for thứ nhất, ds là ['Lan', 'Minh']. (Đ)
+b) Dòng đầu tiên chương trình in ra là: 1. Lan (Đ)
+c) Nếu bỏ lệnh str(), viết `print(i + 1 + ". " + ds[i])` thì chương trình vẫn in ra như cũ. (S)
+d) Biến ds là một xâu kí tự có độ dài 2. (S)
+Lời giải: a) Mỗi lần lặp, họ tên vừa nhập được thêm vào cuối danh sách ds. b) Với i = 0: str(1) + ". " + "Lan" là xâu "1. Lan". c) Không có str() thì i + 1 là số nguyên, không cộng được với xâu ". " nên Python báo lỗi TypeError. d) ds là danh sách (kiểu list) gồm 2 phần tử, mỗi phần tử là một xâu.

@@ -1,0 +1,295 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Python, xâu kí tự là gì?
+*A. Một dãy các kí tự Unicode
+B. Một dãy chỉ gồm các số nguyên
+C. Một số thực có phần thập phân
+D. Một giá trị lôgic True hoặc False
+Lời giải: Theo SGK, xâu kí tự trong Python là dãy các kí tự Unicode (chữ cái, chữ số, dấu cách, kí hiệu...).
+
+Câu 2. Lệnh nào sau đây tính độ dài (số kí tự) của xâu s?
+A. `length(s)`
+B. `s.size()`
+*C. `len(s)`
+D. `count(s)`
+Lời giải: Lệnh len() tính độ dài của xâu, tức là số lượng kí tự có trong xâu. Python không có các lệnh length(s), s.size() hay count(s) như vậy.
+
+Câu 3. Trong Python, kí tự đầu tiên của một xâu có chỉ số là
+A. 1
+*B. 0
+C. 2
+D. bằng độ dài của xâu
+Lời giải: Tương tự danh sách, chỉ số của xâu bắt đầu từ 0, nên kí tự đầu tiên có chỉ số 0.
+
+Câu 4. Lệnh nào sau đây tạo ra một xâu rỗng (xâu không có kí tự nào)?
+A. `s = " "`
+B. `s = []`
+C. `s = 0`
+*D. `s = ""`
+Lời giải: Xâu rỗng được viết bằng hai dấu nháy liền nhau, giữa không có gì: "". Xâu " " có một kí tự là dấu cách nên không rỗng; [] là danh sách rỗng; 0 là số nguyên.
+
+Câu 5. Cách viết nào sau đây dùng để truy cập kí tự có chỉ số i của xâu s?
+*A. `s[i]`
+B. `s(i)`
+C. `s{i}`
+D. `s.i`
+Lời giải: Truy cập từng kí tự của xâu thông qua chỉ số viết trong cặp ngoặc vuông ngay sau tên xâu: s[i].
+
+Câu 6. Phát biểu nào sau đây đúng về kí tự trong Python?
+A. Python có một kiểu dữ liệu riêng tên là char dành cho kí tự.
+B. Mỗi kí tự là một số nguyên.
+C. Mỗi kí tự là một danh sách có một phần tử.
+*D. Python không có kiểu dữ liệu kí tự; kí tự chính là xâu có độ dài 1.
+Lời giải: Theo SGK, Python không có kiểu dữ liệu kí tự. Kí tự chính là xâu có độ dài 1.
+
+Câu 7. Với s là một xâu, lệnh nào sau đây viết đúng để biến ch lần lượt nhận từng kí tự của s?
+A. `for ch = s:`
+*B. `for ch in s:`
+C. `for s in ch:`
+D. `for ch in len(s):`
+Lời giải: Lệnh for ch in s: duyệt theo từng kí tự của xâu s, biến ch lần lượt được gán các kí tự của s từ đầu đến cuối. Các cách viết còn lại đều sai cú pháp hoặc báo lỗi.
+
+Câu 8. Với s1 và s2 là hai xâu, biểu thức `s1 in s2` trả lại giá trị True khi nào?
+A. Khi s1 dài hơn s2
+B. Khi s1 và s2 có cùng độ dài
+*C. Khi s1 là xâu con của s2
+D. Khi s2 là xâu rỗng còn s1 khác rỗng
+Lời giải: Theo SGK, s1 in s2 trả lại giá trị True nếu s1 là xâu con của s2 (s1 xuất hiện liền mạch bên trong s2).
+
+Câu 9. Lệnh nào sau đây tạo đúng một biến kiểu xâu kí tự?
+A. `xau = Hoa học trò`
+B. `xau = 'Hoa học trò"`
+C. `xau = [Hoa học trò]`
+*D. `xau = 'Hoa học trò'`
+Lời giải: Xâu phải đặt trong một cặp dấu nháy cùng loại (cặp nháy đơn hoặc cặp nháy kép). Thiếu dấu nháy, mở bằng nháy đơn nhưng đóng bằng nháy kép, hay chỉ đặt trong ngoặc vuông đều bị báo lỗi cú pháp.
+
+Câu 10. Sau lệnh `x = "2026"`, phát biểu nào sau đây đúng?
+A. x là số nguyên 2026.
+B. Biểu thức `x + 1` cho kết quả 2027.
+*C. x là một xâu gồm 4 kí tự.
+D. Lệnh `len(x)` báo lỗi.
+Lời giải: Vì 2026 đặt trong cặp dấu nháy nên x là xâu gồm 4 kí tự "2", "0", "2", "6"; len(x) bằng 4. Xâu không cộng được với số nên x + 1 báo lỗi.
+
+Câu 11. Cho `s = "Python"`. Giá trị của `s[2]` là
+A. 'y'
+*B. 't'
+C. 'h'
+D. 'P'
+Lời giải: Chỉ số bắt đầu từ 0: s[0] là 'P', s[1] là 'y', s[2] là 't'.
+
+Câu 12. Cho `s = "abc"`. Điều gì xảy ra khi thực hiện lệnh `s[0] = "A"`?
+*A. Python báo lỗi TypeError.
+B. Xâu s trở thành "Abc".
+C. Xâu s trở thành "Aabc".
+D. Xâu s trở thành "A".
+Lời giải: Python không cho phép thay đổi từng kí tự của một xâu (khác với danh sách), nên lệnh gán s[0] = "A" bị báo lỗi TypeError.
+
+Câu 13. Xâu s có ít nhất 3 kí tự. Kí tự cuối cùng của s được viết là
+A. `s[len(s)]`
+B. `s[0]`
+C. `s(len(s) - 1)`
+*D. `s[len(s) - 1]`
+Lời giải: Chỉ số của xâu chạy từ 0 đến len(s) - 1 nên kí tự cuối cùng là s[len(s) - 1]. Viết s[len(s)] sẽ báo lỗi vì vượt quá chỉ số; s[0] là kí tự đầu tiên; chỉ số phải đặt trong ngoặc vuông.
+
+Câu 14. Biểu thức nào sau đây có giá trị True?
+A. `"na" in "Lan"`
+*B. `"an" in "Lan"`
+C. `"Ln" in "Lan"`
+D. `"Lan" in "an"`
+Lời giải: "an" xuất hiện liền mạch trong "Lan" nên là xâu con. "na" sai thứ tự; "Ln" không liền nhau trong "Lan"; "Lan" dài hơn "an" nên không thể là xâu con của "an".
+
+Câu 15. Cho đoạn chương trình sau:
+```python
+s = "Hoa"
+for ch in s:
+    print(ch, end = " ")
+```
+Chương trình in ra kết quả nào?
+*A. H o a
+B. Hoa
+C. a o H
+D. H, o, a
+Lời giải: Biến ch lần lượt nhận các kí tự H, o, a từ đầu đến cuối xâu; mỗi kí tự được in kèm một dấu cách (end = " ") trên cùng một dòng.
+
+Câu 16. Cho đoạn chương trình sau:
+```python
+s = "Tin"
+for i in range(len(s)):
+    print(i, end = " ")
+```
+Chương trình in ra kết quả nào?
+A. T i n
+B. 1 2 3
+*C. 0 1 2
+D. 0 1 2 3
+Lời giải: len(s) = 3 nên i lần lượt bằng 0, 1, 2. Lệnh print(i, ...) in chỉ số i chứ không in kí tự s[i].
+
+Câu 17. Biểu thức `"Tin" + "10"` cho kết quả là
+A. xâu "Tin 10" (có một dấu cách ở giữa)
+B. xâu "Tin+10"
+C. báo lỗi vì không cộng được hai xâu
+*D. xâu "Tin10"
+Lời giải: Phép + giữa hai xâu là phép nối: xâu thứ hai được ghép ngay sau xâu thứ nhất, không tự thêm dấu cách.
+
+Câu 18. Lệnh `len("a b c")` trả về giá trị nào?
+A. 3
+*B. 5
+C. 6
+D. 2
+Lời giải: Xâu gồm 3 chữ cái và 2 dấu cách; dấu cách cũng là một kí tự nên độ dài là 5.
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+s = "4096352"
+kq = ""
+for ch in s:
+    if int(ch) % 2 == 0:
+        kq = kq + ch
+print(kq)
+```
+Chương trình in ra kết quả nào?
+*A. 4062
+B. 935
+C. 12
+D. 4
+Lời giải: Chương trình duyệt từng kí tự, chữ số nào chẵn thì nối vào cuối xâu kq: 4, 0, 6, 2 nên kq là "4062". (935 là các chữ số lẻ, 12 là tổng các chữ số chẵn, 4 là số lượng chữ số chẵn.)
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+s = "ca phe sua da"
+dem = 0
+for ch in s:
+    if ch == "a":
+        dem = dem + 1
+print(dem)
+```
+Chương trình in ra số nào?
+A. 2
+*B. 3
+C. 4
+D. 13
+Lời giải: Chương trình đếm số kí tự "a" trong xâu: có trong "ca", "sua", "da" nên dem = 3. (13 là độ dài của xâu, 4 là số từ.)
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+s = "abcd"
+kq = ""
+for ch in s:
+    kq = ch + kq
+print(kq)
+```
+Chương trình in ra kết quả nào?
+A. abcd
+B. d
+*C. dcba
+D. aabbccdd
+Lời giải: Mỗi lần lặp, kí tự mới được ghép vào TRƯỚC xâu kq: "a", "ba", "cba", "dcba". Kết quả là xâu s viết theo thứ tự ngược lại.
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+S = "1010010"
+dem = 0
+for i in range(len(S) - 1):
+    if S[i] == "1" and S[i+1] == "0":
+        dem = dem + 1
+print(dem)
+```
+Chương trình in ra số nào?
+A. 2
+B. 4
+C. 6
+*D. 3
+Lời giải: Chương trình đếm số vị trí i mà S[i] là "1" và S[i+1] là "0", tức số lần xâu con "10" xuất hiện: tại i = 0, i = 2 và i = 5 nên dem = 3. (4 là số chữ số 0, 6 là số lần lặp.)
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+s1 = "XY"
+s2 = "abcde"
+k = len(s2) // 2
+kq = ""
+for i in range(len(s2)):
+    if i == k:
+        kq = kq + s1
+    kq = kq + s2[i]
+print(kq)
+```
+Chương trình in ra kết quả nào?
+*A. abXYcde
+B. abcXYde
+C. XYabcde
+D. abXYde
+Lời giải: len(s2) = 5 nên k = 5 // 2 = 2. Khi duyệt đến i = 2, xâu s1 được nối vào trước kí tự s2[2] = "c". Kết quả: "ab" + "XY" + "cde" = "abXYcde".
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+S = "PYTHON"
+kq = ""
+for i in range(len(S)):
+    if i % 2 == 0:
+        kq = kq + S[i]
+print(kq)
+```
+Chương trình in ra kết quả nào?
+A. YHN
+B. PYT
+*C. PTO
+D. PT
+Lời giải: Chương trình nối các kí tự có chỉ số chẵn 0, 2, 4: S[0] = "P", S[2] = "T", S[4] = "O" nên kq là "PTO". (YHN là các kí tự có chỉ số lẻ.)
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho xâu `s = "Phú Quốc"` (giữa hai từ có đúng một dấu cách).
+a) Lệnh `len(s)` cho giá trị 8. (Đ)
+b) Kí tự `s[3]` là dấu cách. (Đ)
+c) Kí tự `s[8]` là 'c'. (S)
+d) Biểu thức `"phú" in s` có giá trị True. (S)
+Lời giải: a) Xâu gồm P, h, ú, dấu cách, Q, u, ố, c: 8 kí tự. b) s[0] = 'P', s[1] = 'h', s[2] = 'ú', s[3] là dấu cách. c) Chỉ số chỉ từ 0 đến 7; 'c' là s[7], còn s[8] báo lỗi IndexError. d) Python phân biệt chữ hoa và chữ thường: trong s chỉ có "Phú", không có "phú", nên kết quả là False.
+
+Câu 2. Cho đoạn chương trình sau:
+```python
+s = "a1b2c3"
+so = ""
+chu = ""
+for ch in s:
+    if ch in "0123456789":
+        so = so + ch
+    else:
+        chu = chu + ch
+print(chu + so, len(so))
+```
+a) Sau vòng lặp, biến so có giá trị là xâu "123". (Đ)
+b) Sau vòng lặp, biến so có kiểu số nguyên nên có thể tính `so + 1`. (S)
+c) Chương trình in ra abc123 3. (Đ)
+d) Nếu thay dòng đầu bằng `s = "2026"` thì sau vòng lặp biến chu là xâu rỗng. (Đ)
+Lời giải: a) Kí tự nào là chữ số thì được nối vào so: "1", "2", "3" thành "123". b) so được tạo bằng phép nối xâu nên vẫn là xâu "123" (kiểu str), không cộng được với số 1. c) chu = "abc", so = "123"; chu + so = "abc123", len(so) = 3. d) Mọi kí tự của "2026" đều là chữ số nên không kí tự nào được nối vào chu; chu vẫn là "".
+
+Câu 3. Cho đoạn chương trình sau:
+```python
+ds = ["Lê Thu Hương", "Trần Hương Giang", "Vũ Minh Hường", "Đỗ Lan Anh"]
+dem = 0
+for i in range(len(ds)):
+    if "Hương" in ds[i]:
+        dem = dem + 1
+print(dem)
+```
+a) Chương trình in ra 2. (Đ)
+b) Họ tên "Trần Hương Giang" không được đếm vì chữ "Hương" không đứng ở cuối xâu. (S)
+c) Họ tên "Vũ Minh Hường" được đếm. (S)
+d) Nếu thay xâu "Hương" trong lệnh if bằng xâu "n" thì chương trình in ra 4. (Đ)
+Lời giải: a) Có hai họ tên chứa xâu con "Hương": "Lê Thu Hương" và "Trần Hương Giang". b) Toán tử in chỉ kiểm tra có chứa xâu con hay không, ở vị trí nào cũng được, nên "Trần Hương Giang" vẫn được đếm. c) "Hường" có chữ "ờ" khác với chữ "ơ" trong "Hương" nên xâu này không chứa "Hương". d) Cả bốn họ tên đều có chữ "n" (Hương, Trần, Minh, Lan) nên dem = 4.
+
+Câu 4. Chương trình sau kiểm tra một xâu có đối xứng hay không (đọc từ trái sang phải giống đọc từ phải sang trái):
+```python
+s = input()
+kq = True
+n = len(s)
+for i in range(n // 2):
+    if s[i] != s[n - 1 - i]:
+        kq = False
+print(kq)
+```
+a) Nếu nhập radar thì chương trình in ra True. (Đ)
+b) Nếu nhập Radar (chữ R viết hoa) thì chương trình in ra True. (S)
+c) Nếu nhập level thì vòng lặp for được thực hiện 5 lần. (S)
+d) Nếu nhập xâu chỉ có một kí tự a thì vòng lặp không được thực hiện lần nào và chương trình in ra True. (Đ)
+Lời giải: a) So sánh s[0] với s[4] (r và r), s[1] với s[3] (a và a) đều giống nhau nên kq vẫn là True. b) s[0] = "R" khác s[4] = "r" (chữ hoa khác chữ thường) nên kq = False. c) n = 5, n // 2 = 2 nên vòng lặp chỉ thực hiện 2 lần (i = 0, 1). d) n = 1, n // 2 = 0 nên range(0) không cho giá trị nào; kq giữ nguyên True.
