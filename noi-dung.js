@@ -304,6 +304,12 @@ const DE_THI = [
   { ten: "Bài 21 – Đề 2. Câu lệnh lặp while", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai21-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 22 – Đề 1. Kiểu dữ liệu danh sách", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai22-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 22 – Đề 2. Kiểu dữ liệu danh sách", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai22-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 23 – Đề 1. Một số lệnh làm việc với dữ liệu danh sách", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai23-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 23 – Đề 2. Một số lệnh làm việc với dữ liệu danh sách", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai23-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 24 – Đề 1. Xâu kí tự", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai24-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 24 – Đề 2. Xâu kí tự", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai24-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 25 – Đề 1. Một số lệnh làm việc với xâu kí tự", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai25-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 25 – Đề 2. Một số lệnh làm việc với xâu kí tự", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai25-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
 
   // Hai đề mẫu dưới đây đang tạm ẩn (có // ở đầu dòng). Tệp đề mẫu vẫn còn trong thư mục de/ để soạn theo.
   // { ten: "Mẫu: Thi thử TN THPT Vật lí (đề rút gọn)", mon: "Vật lý", lop: "12", loai: "Thi thử TN THPT", tep: "de/mau-vat-ly-12-thi-thu.txt", thoiGian: 15, ngay: "2026-11-10" },
@@ -683,5 +689,8 @@ const TAI_LIEU = [
   { ten: "Bài 20. Câu lệnh lặp for – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai20.html", ngay: "2026-11-30" },
   { ten: "Bài 21. Câu lệnh lặp while – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai21.html", ngay: "2026-11-30" },
   { ten: "Bài 22. Kiểu dữ liệu danh sách – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai22.html", ngay: "2026-11-30" },
+  { ten: "Bài 23. Một số lệnh làm việc với dữ liệu danh sách – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai23.html", ngay: "2026-11-30" },
+  { ten: "Bài 24. Xâu kí tự – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai24.html", ngay: "2026-11-30" },
+  { ten: "Bài 25. Một số lệnh làm việc với xâu kí tự – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai25.html", ngay: "2026-11-30" },
 
 ];
