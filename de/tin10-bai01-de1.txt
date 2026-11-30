@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK Tin học 10, thông tin là
+*A. tất cả những gì mang lại cho chúng ta hiểu biết
+B. các dãy bit gồm kí hiệu 0 và 1 lưu trong bộ nhớ
+C. các tệp văn bản được lưu trên máy tính
+D. các con số đo được bằng thiết bị
+Lời giải: Thông tin là tất cả những gì mang lại cho chúng ta hiểu biết, nên thông tin gắn với quá trình nhận thức. Các dãy bit, tệp, con số chỉ là dữ liệu.
+
+Câu 2. Trong tin học, dữ liệu là
+A. ý nghĩa mà con người rút ra từ thông tin
+*B. thông tin đã được đưa vào máy tính để máy tính có thể nhận biết và xử lí được
+C. chỉ những con số được nhập từ bàn phím
+D. kết quả mà máy tính hiển thị trên màn hình
+Lời giải: Trong tin học, dữ liệu là thông tin (âm thanh, hình ảnh, văn bản, số,...) đã được đưa vào máy tính để máy tính có thể nhận biết và xử lí được.
+
+Câu 3. Một byte gồm bao nhiêu bit?
+A. 4 bit
+*B. 8 bit
+C. 10 bit
+D. 16 bit
+Lời giải: Theo SGK, một byte gồm 8 bit.
+
+Câu 4. Trong bảng đơn vị lưu trữ dữ liệu, từ Byte trở lên, hai đơn vị liền kề nhau (như B và KB, KB và MB, MB và GB) hơn kém nhau bao nhiêu lần?
+A. 8 lần
+B. 100 lần
+C. 1000 lần
+*D. 1024 lần
+Lời giải: Từ Byte trở lên, các đơn vị đo dữ liệu hơn kém nhau 2 mũ 10 = 1024 lần (riêng 1 Byte = 8 bit).
+
+Câu 5. Quá trình xử lí thông tin của máy tính gồm các bước theo thứ tự nào?
+*A. Tiếp nhận dữ liệu → Xử lí dữ liệu → Đưa ra kết quả
+B. Xử lí dữ liệu → Tiếp nhận dữ liệu → Đưa ra kết quả
+C. Tiếp nhận dữ liệu → Đưa ra kết quả → Xử lí dữ liệu
+D. Đưa ra kết quả → Tiếp nhận dữ liệu → Xử lí dữ liệu
+Lời giải: Máy tính phải tiếp nhận dữ liệu trước (bước 1), sau đó biến đổi dữ liệu trong bộ nhớ (bước 2), cuối cùng đưa ra kết quả (bước 3).
+
+Câu 6. Đơn vị dữ liệu nhỏ nhất mà máy tính truy cập được là
+A. bit
+*B. byte
+C. kilobyte
+D. megabyte
+Lời giải: Máy tính tổ chức lưu trữ và truy cập dữ liệu không theo từng bit mà theo nhóm bit; byte là đơn vị dữ liệu nhỏ nhất mà máy tính truy cập được.
+
+Câu 7. Đơn vị Gigabyte có kí hiệu là
+A. KB
+B. MB
+*C. GB
+D. TB
+Lời giải: KB là Kilobyte, MB là Megabyte, GB là Gigabyte, TB là Terabyte.
+
+Câu 8. Thiết bị nào sau đây KHÔNG phải là thiết bị số?
+*A. Đồng hồ cơ
+B. Thẻ nhớ
+C. Bộ thu phát wifi
+D. Máy tính xách tay
+Lời giải: Thẻ nhớ, bộ thu phát wifi, máy tính xách tay làm việc với thông tin số nên là thiết bị số; đồng hồ cơ không dùng dữ liệu số.
+
+Câu 9. Theo SGK, trong máy tính, xử lí thông tin chính là
+*A. xử lí dữ liệu
+B. nhận thức thay con người
+C. in văn bản ra giấy
+D. truyền tin qua Internet
+Lời giải: Máy tính chỉ làm việc với dữ liệu đã được đưa vào nó, vì vậy trong máy tính xử lí thông tin chính là xử lí dữ liệu.
+
+Câu 10. Khi em soạn một văn bản bằng cách gõ bàn phím, thông tin của em được chuyển thành dữ liệu trong máy tính. Việc này thuộc bước nào của quá trình xử lí thông tin?
+*A. Tiếp nhận dữ liệu
+B. Xử lí dữ liệu
+C. Đưa ra kết quả
+D. Lưu dữ liệu lên vật mang tin
+Lời giải: Một trong hai cách máy tính tiếp nhận dữ liệu là từ bàn phím do con người nhập; khi soạn văn bản, thông tin của người nhập chuyển thành dữ liệu.
+
+Câu 11. Một phần mềm chuyên dụng tính toán trên dữ liệu nhiệt độ trung bình của nhiều năm gần đây (đã có sẵn trong bộ nhớ máy tính) để tạo ra dữ liệu mới về khuynh hướng nóng dần lên của Trái Đất. Việc tính toán này thuộc bước nào của quá trình xử lí thông tin?
+A. Tiếp nhận dữ liệu
+*B. Xử lí dữ liệu
+C. Đưa ra kết quả
+D. Nhập dữ liệu từ máy quét
+Lời giải: Xử lí dữ liệu là biến đổi dữ liệu trong bộ nhớ máy tính để tạo ra dữ liệu mới; ở đây từ dữ liệu nhiệt độ, phần mềm tính ra khuynh hướng nóng lên.
+
+Câu 12. Trong bộ dữ liệu của một bệnh án, dữ liệu "39°C" mang thông tin gì?
+*A. Người bệnh bị sốt cao
+B. Trời rất nóng
+C. Nhiệt độ phòng bình thường
+D. Không mang thông tin nào
+Lời giải: Dữ liệu "39°C" trong bệnh án mang thông tin "sốt cao", còn trong bộ dữ liệu thời tiết lại mang thông tin "trời rất nóng".
+
+Câu 13. Theo SGK, quan hệ giữa thông tin và dữ liệu được phát biểu là
+A. dữ liệu là ý nghĩa của thông tin
+*B. thông tin là ý nghĩa của dữ liệu
+C. thông tin và dữ liệu là một
+D. thông tin là đơn vị đo của dữ liệu
+Lời giải: Thông tin là ý nghĩa của dữ liệu; dữ liệu là các yếu tố thể hiện, xác định thông tin.
+
+Câu 14. Xử lí dữ liệu về băng tan ở Bắc Cực hay xử lí dữ liệu về cường độ bão ở vùng nhiệt đới đều có thể dẫn đến kết luận Trái Đất đang nóng lên. Điều này cho thấy
+*A. xử lí các bộ dữ liệu khác nhau cũng có thể đưa đến cùng một thông tin
+B. dữ liệu và thông tin là một
+C. thông tin không cần dữ liệu để xác định
+D. máy tính tự nhận thức được thông tin
+Lời giải: Hai bộ dữ liệu khác nhau (băng tan, cường độ bão) qua xử lí đều cho cùng một thông tin là sự nóng lên của Trái Đất.
+
+Câu 15. Dữ liệu thời tiết của một ngày có thể được tổng hợp theo vùng để biết phân bố lượng mưa trong ngày, cũng có thể được xử lí để dự báo thời tiết ngày hôm sau. Điều này cho thấy
+A. mỗi bộ dữ liệu chỉ mang đúng một thông tin
+*B. với cùng một bộ dữ liệu, cách xử lí khác nhau có thể đem lại những thông tin khác nhau
+C. dữ liệu thời tiết không đủ để rút ra thông tin
+D. dự báo thời tiết không cần xử lí dữ liệu
+Lời giải: Cùng một bộ dữ liệu thời tiết nhưng hai cách xử lí cho hai thông tin khác nhau (phân bố lượng mưa, dự báo ngày hôm sau).
+
+Câu 16. 3 MB bằng bao nhiêu KB?
+*A. 3072 KB
+B. 3000 KB
+C. 3 000 000 KB
+D. 24 KB
+Lời giải: 1 MB = 1024 KB nên 3 MB = 3 × 1024 = 3072 KB.
+
+Câu 17. Ngày nay ta có thể xem phim qua Internet và tương tác với nhau trên mạng xã hội "một cách tức thời". Đó là nhờ ưu điểm nào của thiết bị số?
+*A. Có khả năng truyền tin với tốc độ rất lớn
+B. Có thể tự nhận thức thay con người
+C. Không cần dùng điện để hoạt động
+D. Chỉ lưu trữ được dữ liệu văn bản
+Lời giải: Nhờ tin học và thiết bị số, tốc độ và độ tin cậy truyền tin được cải thiện nhanh chóng; thiết bị số có khả năng truyền tin với tốc độ rất lớn.
+
+Câu 18. Theo SGK, một đơn vị nhớ 4 byte có thể biểu diễn
+A. vừa đúng 1 kí tự La tinh
+*B. vừa đúng 4 kí tự La tinh
+C. vừa đúng 8 kí tự La tinh
+D. vừa đúng 32 kí tự La tinh
+Lời giải: Một đơn vị nhớ 4 byte có thể biểu diễn một số thực, hoặc hai số nguyên 16 bit, hoặc vừa đúng 4 kí tự La tinh.
+
+Câu 19. 2 TB bằng bao nhiêu GB?
+*A. 2048 GB
+B. 2000 GB
+C. 2 097 152 GB
+D. 256 GB
+Lời giải: 1 TB = 1024 GB nên 2 TB = 2 × 1024 = 2048 GB.
+
+Câu 20. 2048 B bằng bao nhiêu KB?
+*A. 2 KB
+B. 2,048 KB
+C. 16 384 KB
+D. 256 KB
+Lời giải: 1 KB = 1024 B nên 2048 B = 2048 : 1024 = 2 KB.
+
+Câu 21. Để số hoá một cuốn sách (cả văn bản và hình ảnh) cần khoảng 50 MB. Thư viện của một trường có khoảng 2000 cuốn sách. Nếu số hoá cả thư viện thì cần khoảng bao nhiêu GB?
+*A. Khoảng 97,7 GB
+B. Khoảng 9,8 GB
+C. Khoảng 976,6 GB
+D. Khoảng 100 000 GB
+Lời giải: 2000 × 50 = 100 000 MB; 100 000 : 1024 ≈ 97,7 GB.
+
+Câu 22. Mỗi ảnh chụp có dung lượng 4 MB. Một thẻ nhớ 16 GB chứa được tối đa bao nhiêu ảnh như vậy?
+*A. 4096 ảnh
+B. 4000 ảnh
+C. 4 ảnh
+D. 65 536 ảnh
+Lời giải: 16 GB = 16 × 1024 = 16 384 MB; 16 384 : 4 = 4096 ảnh.
+
+Câu 23. Lượng dữ liệu nào sau đây là lớn nhất?
+A. 1 GB
+B. 1000 MB
+C. 1 000 000 KB
+*D. 1 050 000 KB
+Lời giải: Đổi ra KB: 1 GB = 1024 × 1024 = 1 048 576 KB; 1000 MB = 1000 × 1024 = 1 024 000 KB. So sánh: 1 050 000 KB là lớn nhất.
+
+Câu 24. Bốn tệp ảnh trong thẻ nhớ của một máy ảnh số có dung lượng lần lượt là 10 144 KB, 9 888 KB, 10 016 KB và 9 440 KB. Dung lượng trung bình của một ảnh là
+*A. 9 872 KB
+B. 39 488 KB
+C. 9 440 KB
+D. 10 144 KB
+Lời giải: Tổng dung lượng: 10 144 + 9 888 + 10 016 + 9 440 = 39 488 KB; trung bình: 39 488 : 4 = 9 872 KB.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Lan dùng máy quét để chụp một trang sách thành tệp ảnh, sau đó dùng phần mềm nhận dạng chữ biến tệp ảnh thành tệp văn bản, rồi lưu tệp văn bản vào thẻ nhớ.
+a) Việc phần mềm biến tệp ảnh thành tệp văn bản là bước xử lí dữ liệu. (Đ)
+b) Việc lưu tệp văn bản vào thẻ nhớ là một cách đưa ra kết quả của máy tính. (Đ)
+c) Tệp văn bản đã lưu trong thẻ nhớ không thể dùng làm dữ liệu đầu vào cho một hoạt động xử lí khác. (S)
+d) Trong quá trình trên, máy tính tự nhận thức được nội dung trang sách thay cho Lan. (S)
+Lời giải: a) Biến đổi dữ liệu trong bộ nhớ để tạo ra dữ liệu mới là xử lí dữ liệu. b) Lưu dữ liệu lên vật mang tin như thẻ nhớ là một trong hai cách đưa ra kết quả. c) Sai: dữ liệu đưa ra có thể được chuyển thành dữ liệu đầu vào cho một hoạt động xử lí khác. d) Sai: máy tính không tự nhận thức được, chỉ là công cụ hỗ trợ con người trong quá trình nhận thức.
+
+Câu 2. Thông tin "Ngày mai có mưa to" được truyền đạt bằng ba cách: bản tin chữ trên báo, lời đọc của phát thanh viên trên đài, bản đồ dự báo có biểu tượng mây mưa.
+a) Ba cách trên là ba loại dữ liệu khác nhau cùng thể hiện một thông tin. (Đ)
+b) Vì dữ liệu khác nhau nên bản tin chữ, lời đọc và bản đồ mang ba thông tin khác nhau. (S)
+c) Khi được đưa vào máy tính, lời đọc của phát thanh viên (âm thanh) cũng là dữ liệu. (Đ)
+d) Chỉ bản tin chữ mới là dữ liệu, vì dữ liệu bắt buộc phải ở dạng văn bản. (S)
+Lời giải: Cùng một thông tin có thể được thể hiện bởi nhiều loại dữ liệu khác nhau (văn bản, âm thanh, hình ảnh), nên a đúng, b sai. Dữ liệu có thể là âm thanh, hình ảnh, văn bản, số,... đã được đưa vào máy tính, nên c đúng, d sai.
+
+Câu 3. Một thẻ nhớ USB có dung lượng 32 GB.
+a) 32 GB bằng 32 768 MB. (Đ)
+b) 32 GB bằng 32 000 000 KB. (S)
+c) Thẻ nhớ này chứa được 64 tệp video, mỗi tệp 500 MB. (Đ)
+d) Thẻ nhớ này chứa được 10 bộ phim, mỗi bộ phim 3,5 GB. (S)
+Lời giải: a) 32 × 1024 = 32 768 MB. b) 32 GB = 32 × 1024 × 1024 = 33 554 432 KB, không phải 32 000 000 KB. c) 64 × 500 = 32 000 MB, nhỏ hơn 32 768 MB nên chứa được. d) 10 × 3,5 = 35 GB, lớn hơn 32 GB nên không chứa được.
+
+Câu 4. Xét các nhận định về ưu điểm của máy tính và thiết bị số.
+a) Một đĩa cứng khoảng 2 TB có thể chứa khối lượng thông tin ngang với một thư viện sách của một trường đại học. (Đ)
+b) Các máy chủ có thể làm việc nhiều tháng, nhiều năm để cung cấp dịch vụ liên tục cho người dùng. (Đ)
+c) Một máy tính cỡ trung bình ngày nay chỉ thực hiện được khoảng 60 phép tính mỗi giây. (S)
+d) Thiết bị số lưu trữ được nhiều dữ liệu nhưng tìm kiếm thông tin trên đó chậm hơn tìm trong sách giấy. (S)
+Lời giải: a), b) đúng theo SGK. c) Sai: một máy tính cỡ trung bình ngày nay có thể thực hiện vài chục tỉ phép tính một giây. d) Sai: lưu trữ thông tin trên thiết bị số giúp việc tìm kiếm thông tin dễ dàng và nhanh chóng.

@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thiết bị thông minh có thể hoạt động một cách tự chủ trong một mức độ nhất định là nhờ
+A. người dùng điều khiển liên tục từng thao tác
+*B. các phần mềm điều khiển được cài đặt sẵn
+C. pin có dung lượng lớn
+D. vỏ máy được làm bằng kim loại
+Lời giải: Thiết bị thông minh là các thiết bị điện tử có thể hoạt động một cách tự chủ trong một mức độ nhất định nhờ các phần mềm điều khiển được cài đặt sẵn.
+
+Câu 2. Các thiết bị thông minh ngày nay tương tác với các thiết bị khác một cách tự động qua
+A. dây phơi và ròng rọc
+B. thư tay gửi qua bưu điện
+*C. mạng không dây như bluetooth, wifi,…
+D. bàn phím và chuột máy tính
+Lời giải: Các thiết bị thông minh ngày nay đều có khả năng tương tác với các thiết bị khác một cách tự động qua mạng không dây như bluetooth, wifi,… để tiếp nhận, xử lí và truyền dữ liệu.
+
+Câu 3. AI là viết tắt của cụm từ tiếng Anh nào?
+*A. Artificial Intelligence
+B. Automatic Internet
+C. Advanced Information
+D. Application Interface
+Lời giải: Trí tuệ nhân tạo là AI - Artificial Intelligence.
+
+Câu 4. "Cách mạng công nghiệp 4.0" là cách gọi tắt của
+A. cuộc cách mạng công nghiệp lần thứ nhất
+B. cuộc cách mạng công nghiệp lần thứ hai
+C. cuộc cách mạng công nghiệp lần thứ ba
+*D. cuộc cách mạng công nghiệp lần thứ tư
+Lời giải: Thế giới đang bước vào cuộc cách mạng công nghiệp lần thứ tư, gọi tắt là cách mạng công nghiệp 4.0.
+
+Câu 5. Cuộc cách mạng công nghiệp lần thứ hai có đặc điểm nào sau đây?
+A. Chuyển từ lao động thủ công sang cơ giới với dấu ấn là động cơ hơi nước
+*B. Công nghiệp phát triển; điện năng được dùng phổ biến; sản xuất dây chuyền tập trung
+C. Máy tính hỗ trợ con người trong hoạt động trí tuệ
+D. Hệ thống IoT và các hệ thống kết hợp thực – ảo trở nên phổ biến
+Lời giải: Cách mạng công nghiệp lần thứ hai (cuối thế kỉ XIX đầu thế kỉ XX): công nghiệp phát triển, điện năng được dùng phổ biến, sản xuất dây chuyền tập trung. Các phương án còn lại lần lượt là đặc điểm của các cuộc cách mạng lần thứ nhất, thứ ba, thứ tư.
+
+Câu 6. Theo SGK, các thành tựu của tin học cần được nhìn nhận trên hai phương diện nào?
+*A. Các thành tựu về ứng dụng và các thành tựu liên quan đến sự phát triển của chính ngành Tin học
+B. Các thành tựu về thể thao và các thành tựu về âm nhạc
+C. Các thành tựu trong nước và các thành tựu ở nước ngoài
+D. Các thành tựu về phần cứng và các thành tựu về nông nghiệp
+Lời giải: Các thành tựu của tin học cần được nhìn nhận trên hai phương diện: các thành tựu về ứng dụng và các thành tựu liên quan đến sự phát triển của chính ngành Tin học.
+
+Câu 7. Internet cho phép kết nối toàn cầu nhờ thiết lập được các quy tắc trao đổi dữ liệu vào năm 1983. Các quy tắc đó được biết đến với tên gọi là
+A. FORTRAN
+*B. giao thức TCP/IP
+C. OS/360
+D. World Wide Web
+Lời giải: Internet cho phép kết nối toàn cầu nhờ thiết lập được các quy tắc trao đổi dữ liệu, được biết đến với tên gọi là giao thức TCP/IP, vào năm 1983.
+
+Câu 8. Hệ điều hành dành cho dòng máy Mac là
+A. Android
+B. DOS
+*C. macOS
+D. iOS
+Lời giải: DOS và Windows là các hệ điều hành cho dòng máy PC; macOS là hệ điều hành cho dòng máy Mac; Android và iOS dùng trên thiết bị di động.
+
+Câu 9. Phần mềm nào sau đây là một hệ quản trị cơ sở dữ liệu sử dụng dữ liệu dưới dạng bảng?
+A. Python
+B. Windows
+*C. MySQL
+D. FORTRAN
+Lời giải: SGK nêu ví dụ các hệ quản trị cơ sở dữ liệu dạng bảng: DB2, Microsoft SQL Server, Oracle, MySQL,… Python, FORTRAN là ngôn ngữ lập trình; Windows là hệ điều hành.
+
+Câu 10. Vì sao máy ảnh số không phải là thiết bị thông minh?
+A. Vì nó chụp được ảnh màu
+*B. Vì nó không hoạt động tự chủ
+C. Vì nó dùng pin
+D. Vì nó có ống kính
+Lời giải: Máy ảnh số không hoạt động tự chủ nên không phải thiết bị thông minh.
+
+Câu 11. Thiết bị nào sau đây KHÔNG phải là thiết bị thông minh?
+A. Điện thoại thông minh
+B. Máy tính bảng
+*C. Máy tính cầm tay
+D. Camera kết nối Internet chỉ ghi hình khi phát hiện chuyển động
+Lời giải: Máy tính cầm tay chỉ tính khi người dùng bấm phím, không có khả năng kết nối để trao đổi dữ liệu với thiết bị khác. Điện thoại thông minh, máy tính bảng và camera kết nối Internet có khả năng chọn lọc chỉ ghi hình khi phát hiện chuyển động đều là thiết bị thông minh.
+
+Câu 12. Theo SGK, IoT là
+A. một ngôn ngữ lập trình bậc cao
+B. một hệ điều hành cho máy tính lớn
+*C. việc kết nối các thiết bị thông minh với nhau nhằm thu thập và xử lí thông tin một cách tự động, tức thời trên diện rộng
+D. một phần mềm soạn thảo văn bản
+Lời giải: IoT là việc kết nối các thiết bị thông minh với nhau nhằm thu thập và xử lí thông tin một cách tự động, tức thời trên diện rộng.
+
+Câu 13. Theo SGK, nền kinh tế tri thức là nền kinh tế
+A. chủ yếu dựa vào khai thác tài nguyên thiên nhiên
+B. chủ yếu dựa vào lao động thủ công
+*C. chủ yếu dựa vào tri thức, trên cơ sở phát triển khoa học và công nghệ cao, lấy tri thức làm động lực chủ yếu tăng trưởng kinh tế
+D. không cần đến khoa học và công nghệ
+Lời giải: Nền kinh tế tri thức là nền kinh tế chủ yếu dựa vào tri thức, trên cơ sở phát triển khoa học và công nghệ cao, lấy tri thức làm động lực chủ yếu tăng trưởng kinh tế.
+
+Câu 14. Việc áp dụng các thành tựu công nghệ thông tin trong cách mạng công nghiệp 4.0 đã làm mờ ranh giới giữa
+*A. các hệ thống thực (thế giới vật lí) và các hệ thống ảo (thế giới số)
+B. phần cứng và phần mềm của máy tính
+C. thành thị và nông thôn
+D. ngôn ngữ máy và hợp ngữ
+Lời giải: Các thành tựu như trí tuệ nhân tạo, IoT, điện toán đám mây, dữ liệu lớn cùng các công nghệ khác đã làm mờ ranh giới giữa các hệ thống thực (thế giới vật lí, thế giới các thực thể) và các hệ thống ảo (thế giới số, không gian số).
+
+Câu 15. Hệ điều hành KHÔNG có chức năng nào sau đây?
+A. Quản lí thông tin
+B. Quản lí phần cứng
+C. Cung cấp giao diện làm việc với người dùng
+*D. Tự sản xuất ra linh kiện máy tính
+Lời giải: Hệ điều hành giúp quản lí thông tin, quản lí phần cứng, quản lí các tiến trình xử lí của máy tính và cung cấp giao diện làm việc với người dùng; nó không sản xuất linh kiện.
+
+Câu 16. Thời kì đầu, chương trình được viết trên ngôn ngữ máy hoặc hợp ngữ. Nhược điểm của cách viết này là gì?
+A. Không cần biết loại máy tính nào
+*B. Phụ thuộc vào loại máy tính cụ thể, phải viết rất tỉ mỉ nên khó kiểm soát, hiệu quả phát triển phần mềm thấp
+C. Chương trình luôn ngắn gọn, dễ đọc
+D. Chạy được trên mọi loại máy tính mà không cần sửa
+Lời giải: Ngôn ngữ máy, hợp ngữ về cơ bản phụ thuộc vào loại máy tính cụ thể, đòi hỏi viết rất tỉ mỉ nên rất khó kiểm soát dẫn đến hiệu quả phát triển phần mềm thấp.
+
+Câu 17. Việc phát minh ra World Wide Web (WWW) có ý nghĩa gì?
+A. Tạo ra hệ điều hành đầu tiên cho máy tính
+*B. Tạo ra phương tiện truy cập Internet dễ dàng và nhất quán, giúp phổ cập Internet
+C. Tạo ra ngôn ngữ lập trình bậc cao đầu tiên
+D. Thay thế hoàn toàn mạng máy tính
+Lời giải: Việc phát minh ra World Wide Web đã tạo ra phương tiện truy cập Internet dễ dàng và nhất quán, giúp phổ cập Internet.
+
+Câu 18. Theo SGK, Internet cho phép chia sẻ những gì?
+A. Chỉ chia sẻ được thông tin
+B. Chỉ chia sẻ được phần mềm
+*C. Chia sẻ thông tin và cả phần cứng, phần mềm
+D. Không chia sẻ được gì
+Lời giải: Internet không chỉ giúp chia sẻ thông tin, mà còn cho phép chia sẻ cả phần cứng và phần mềm.
+
+Câu 19. Một ngân hàng dùng phần mềm trên máy tính để theo dõi tài khoản và các giao dịch của khách hàng. Đây là ứng dụng của tin học trong lĩnh vực nào?
+*A. Quản lí
+B. Tự động hoá
+C. Giao tiếp cộng đồng
+D. Giải quyết các bài toán khoa học kĩ thuật
+Lời giải: Ngân hàng cần quản lí tài khoản và giao dịch của khách hàng; dùng máy tính quản lí các quy trình nghiệp vụ giúp xử lí công việc nhanh chóng, chính xác, hiệu quả.
+
+Câu 20. Học sinh một lớp lập nhóm trên Zalo để trao đổi bài tập và thông báo của lớp. Đây là ứng dụng của tin học trong lĩnh vực nào?
+A. Quản lí
+B. Tự động hoá
+*C. Giao tiếp cộng đồng
+D. Giải quyết các bài toán khoa học kĩ thuật
+Lời giải: Tin học giúp trao đổi thông tin nhanh chóng và hiệu quả qua thư điện tử, diễn đàn và các mạng xã hội như Youtube, Facebook, Twitter, Zalo,… – lĩnh vực giao tiếp cộng đồng.
+
+Câu 21. Nhiều trường tổ chức dạy học trực tuyến, nhiều cửa hàng bán hàng trực tuyến. Đây là ví dụ cho đóng góp nào của tin học?
+A. Giải quyết các bài toán khoa học kĩ thuật
+B. Tự động hoá
+*C. Thay đổi cách thức làm việc của nhiều ngành nghề
+D. Quản lí
+Lời giải: Nhiều công việc có thể được thực hiện trực tuyến như dạy học, mua hàng – đó là sự thay đổi cách thức làm việc của nhiều ngành nghề.
+
+Câu 22. Robot hút bụi tự dò đường để làm sạch nhà, tự quay về chỗ sạc khi gần hết pin và nhận lệnh từ ứng dụng trên điện thoại qua wifi. Vì sao robot này là thiết bị thông minh?
+A. Vì nó chạy bằng điện
+B. Vì nó có bánh xe
+*C. Vì nó hoạt động tự chủ, tự thích ứng với hoàn cảnh và có khả năng kết nối với thiết bị khác để trao đổi dữ liệu
+D. Vì nó có kích thước nhỏ
+Lời giải: Robot tự dò đường, tự về sạc (hoạt động tự chủ, tự thích ứng với hoàn cảnh) và nhận lệnh từ điện thoại qua wifi (kết nối, trao đổi dữ liệu) nên đáp ứng các đặc điểm của thiết bị thông minh.
+
+Câu 23. Các kĩ sư dùng máy tính để tính toán, mô phỏng và kiểm nghiệm độ bền của một cây cầu trước khi xây dựng. Đây là ứng dụng của tin học trong lĩnh vực nào?
+A. Giao tiếp cộng đồng
+B. Quản lí
+*C. Giải quyết các bài toán khoa học kĩ thuật
+D. Thay đổi cách thức làm việc của nhiều ngành nghề
+Lời giải: Với khả năng tính toán nhanh, chính xác, máy tính hỗ trợ tính toán, mô phỏng, kiểm nghiệm trong nghiên cứu, thiết kế các công trình – đó là lĩnh vực giải quyết các bài toán khoa học kĩ thuật.
+
+Câu 24. Khi sản xuất một chiếc điện thoại thông minh, nhà sản xuất phải trả chi phí thiết kế, làm phần mềm và mua các bản quyền công nghệ. Phần chi phí này thể hiện điều gì?
+A. Giá trị của nguyên vật liệu
+B. Giá trị của nhân công lắp ráp
+*C. Giá trị của tri thức
+D. Chi phí vận chuyển hàng hoá
+Lời giải: Trong giá thành một chiếc điện thoại thông minh, nguyên vật liệu và nhân công chỉ chiếm chưa đến một nửa; phần còn lại là chi phí thiết kế, làm phần mềm và mua các bản quyền công nghệ – đó chính là giá trị của tri thức.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Xét bốn thiết bị: cân điện tử chỉ hiện khối lượng trên màn hình, đồng hồ kết nối với điện thoại qua bluetooth, đồng hồ lịch vạn niên, điện thoại thông minh.
+a) Cân điện tử là thiết bị thông minh. (S)
+b) Đồng hồ kết nối với điện thoại qua bluetooth là thiết bị thông minh. (Đ)
+c) Đồng hồ lịch vạn niên không phải thiết bị thông minh vì không có khả năng kết nối. (Đ)
+d) Điện thoại thông minh là một trong những thiết bị thông minh thường gặp nhất. (Đ)
+Lời giải: Cân điện tử chỉ cân khi người dùng đặt vật lên, không có khả năng kết nối để trao đổi dữ liệu nên không phải thiết bị thông minh. Đồng hồ kết nối với điện thoại qua bluetooth hoạt động theo phần mềm cài sẵn và trao đổi dữ liệu với điện thoại nên là thiết bị thông minh. Đồng hồ lịch vạn niên không có khả năng kết nối. Những thiết bị thông minh thường gặp nhất là điện thoại thông minh, máy tính bảng.
+
+Câu 2. Xe tự hành sử dụng các cảm biến thông minh thu thập dữ liệu về biển báo, phương tiện tham gia giao thông, đường đi và chướng ngại vật.
+a) Việc tính toán tốc độ và hướng đi tối ưu của xe được thực hiện trong thế giới ảo (không gian số). (Đ)
+b) Quyết định sau khi tính toán được gửi cho xe thực hiện trong thế giới thực. (Đ)
+c) Khả năng dự đoán va chạm để giảm tốc độ và tránh của xe là một biểu hiện của trí tuệ nhân tạo. (Đ)
+d) Xe tự hành không cần thu thập dữ liệu vì mọi tình huống trên đường đã được biết trước. (S)
+Lời giải: Theo SGK, xe tự hành dùng cảm biến thu thập dữ liệu để tính toán tốc độ, hướng đi tối ưu (trong thế giới ảo) rồi gửi quyết định cho xe thực hiện (trong thế giới thực). Dự đoán khả năng va chạm để giảm tốc độ, tránh là khả năng "bắt chước" tư duy của con người – trí tuệ nhân tạo. Tình huống giao thông luôn thay đổi nên xe phải liên tục thu thập dữ liệu.
+
+Câu 3. Xét các nhận định về đóng góp của tin học với xã hội.
+a) Robot có thể làm việc ở những nơi có môi trường nguy hiểm như trong nhà máy điện hạt nhân hay dưới nước. (Đ)
+b) Dùng máy tính quản lí các quy trình nghiệp vụ làm công việc được xử lí chậm hơn và tốn kém hơn. (S)
+c) Chụp ảnh dùng phim đã được thay bằng chụp ảnh số với chất lượng và chi phí được cải thiện rõ rệt. (Đ)
+d) Mạng xã hội không phải là môi trường giao tiếp vì mọi hoạt động trên đó đều khó khăn, chậm chạp. (S)
+Lời giải: a), c) đúng theo SGK. b) Dùng máy tính quản lí quy trình nghiệp vụ giúp xử lí công việc nhanh chóng, chính xác, hiệu quả, tiện lợi, tiết kiệm chi phí. d) Mạng xã hội đã trở thành môi trường giao tiếp tiện lợi mà trên đó mọi hoạt động đều dễ dàng, trực quan, tương tác nhanh.
+
+Câu 4. Xét các nhận định về một số thành tựu phát triển của Tin học.
+a) FORTRAN là ngôn ngữ lập trình bậc cao đầu tiên, được công bố chính thức vào năm 1957 và vẫn được dùng tới ngày nay cho những người lập trình khoa học kĩ thuật. (Đ)
+b) Ngôn ngữ lập trình bậc cao đã giúp làm tăng hiệu quả của việc lập trình. (Đ)
+c) Hệ điều hành OS/360 ra đời năm 1964 trên dòng máy IBM/360. (Đ)
+d) Các hệ quản trị cơ sở dữ liệu dạng bảng như DB2, Oracle đã xuất hiện trước hệ điều hành OS/360. (S)
+Lời giải: a), b), c) đúng theo SGK. d) Hệ điều hành OS/360 ra đời năm 1964, còn các hệ quản trị cơ sở dữ liệu dạng bảng chỉ có sau năm 1970.

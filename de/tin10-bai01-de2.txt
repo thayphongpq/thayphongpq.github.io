@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, tin học là khoa học nghiên cứu
+*A. các phương pháp và quá trình xử lí thông tin tự động bằng các phương tiện kĩ thuật, chủ yếu bằng máy tính
+B. cách lắp ráp và sửa chữa các bộ phận của máy tính
+C. cách sử dụng điện thoại thông minh để giải trí
+D. cách soạn thảo văn bản và trình chiếu
+Lời giải: Tin học được định nghĩa là khoa học nghiên cứu các phương pháp và quá trình xử lí thông tin tự động bằng các phương tiện kĩ thuật, chủ yếu bằng máy tính.
+
+Câu 2. Trong máy tính, thông tin được biểu diễn bằng
+*A. các dãy bit gồm các kí hiệu 0 và 1
+B. các chữ số từ 0 đến 9
+C. các chữ cái La tinh
+D. các hình vẽ thu nhỏ
+Lời giải: Thông tin được biểu diễn trong máy tính bằng các dãy bit (gồm các kí hiệu 0, 1); máy tính xử lí dữ liệu là các dãy bit trong bộ nhớ.
+
+Câu 3. 1 KB (Kilobyte) bằng
+A. 1000 B
+*B. 1024 B
+C. 8 bit
+D. 1024 bit
+Lời giải: Theo bảng đơn vị lưu trữ, 1 KB = 2 mũ 10 B = 1024 B (byte, không phải bit).
+
+Câu 4. Trong các đơn vị lưu trữ sau, đơn vị nào lớn nhất?
+A. Gigabyte
+B. Terabyte
+*C. Yottabyte
+D. Petabyte
+Lời giải: Thứ tự tăng dần: ... Gigabyte, Terabyte, Petabyte, Exabyte, Zettabyte, Yottabyte; Yottabyte (YB) là đơn vị lớn nhất trong bảng.
+
+Câu 5. Trong bảng đơn vị lưu trữ, đơn vị lớn hơn Terabyte (TB) 1024 lần là
+*A. Petabyte (PB)
+B. Gigabyte (GB)
+C. Exabyte (EB)
+D. Zettabyte (ZB)
+Lời giải: 1 PB = 1024 TB; còn 1 TB = 1024 GB, 1 EB = 1024 PB, 1 ZB = 1024 EB.
+
+Câu 6. Thiết bị số là
+*A. thiết bị làm việc với thông tin số như lưu trữ, truyền dữ liệu hay xử lí thông tin số
+B. thiết bị có mặt hiển thị các chữ số
+C. mọi thiết bị dùng điện
+D. thiết bị có bàn phím số
+Lời giải: Các thiết bị làm việc với thông tin số như lưu trữ, truyền dữ liệu hay xử lí thông tin số đều được gọi là thiết bị số.
+
+Câu 7. Theo SGK, máy tính tiếp nhận dữ liệu theo hai cách thường gặp là
+*A. từ các thiết bị (như máy quét) và từ bàn phím do con người nhập
+B. từ màn hình và từ loa
+C. từ máy in và từ màn hình
+D. từ loa và từ máy in
+Lời giải: Ở bước tiếp nhận dữ liệu, máy tính nhận dữ liệu từ các thiết bị (ví dụ tệp hình ảnh từ máy quét) hoặc từ bàn phím do con người nhập.
+
+Câu 8. Thiết bị nào sau đây là thiết bị số?
+A. Đồng hồ cơ
+B. Đĩa hát
+*C. Thẻ nhớ
+D. Thước kẻ
+Lời giải: Thẻ nhớ lưu trữ dữ liệu số nên là thiết bị số; đồng hồ cơ, đĩa hát, thước kẻ không dùng dữ liệu số.
+
+Câu 9. Ưu điểm của thiết bị số về lưu trữ dữ liệu là
+*A. lưu trữ dung lượng lớn, giá thành rẻ, tìm kiếm nhanh và dễ dàng
+B. chỉ lưu được văn bản, không lưu được hình ảnh
+C. dung lượng nhỏ, giá thành cao
+D. lưu được nhiều nhưng không tìm kiếm được
+Lời giải: Thiết bị số có khả năng lưu trữ dữ liệu với dung lượng lớn, giá thành rẻ, tìm kiếm nhanh và dễ dàng.
+
+Câu 10. Phát biểu nào đúng về đầu vào và đầu ra của quá trình xử lí thông tin/dữ liệu?
+*A. Đầu vào có thể là dữ liệu hoặc thông tin, đầu ra cũng có thể là dữ liệu hoặc thông tin
+B. Đầu vào luôn là thông tin, đầu ra luôn là dữ liệu
+C. Đầu vào luôn là dữ liệu, đầu ra luôn là thông tin
+D. Đầu vào và đầu ra luôn giống hệt nhau
+Lời giải: Theo SGK, trong quá trình xử lí thông tin/dữ liệu, đầu vào có thể là dữ liệu hoặc thông tin và đầu ra cũng có thể là dữ liệu hoặc thông tin.
+
+Câu 11. Một bức ảnh chụp bằng điện thoại được lưu trong thẻ nhớ. Phát biểu nào sau đây đúng?
+*A. Bức ảnh là dữ liệu dạng hình ảnh mà máy tính có thể nhận biết và xử lí được
+B. Bức ảnh không phải là dữ liệu vì không phải là các con số
+C. Bức ảnh là một đơn vị lưu trữ dữ liệu
+D. Bức ảnh không thể đưa vào máy tính để xử lí
+Lời giải: Dữ liệu là thông tin (âm thanh, hình ảnh, văn bản, số,...) đã được đưa vào máy tính để máy tính có thể nhận biết và xử lí được; ảnh số trong thẻ nhớ là dữ liệu dạng hình ảnh.
+
+Câu 12. Vì sao SGK nói máy tính chỉ là công cụ hỗ trợ cho con người trong quá trình nhận thức?
+*A. Vì máy tính không tự nhận thức được
+B. Vì máy tính xử lí chậm hơn con người
+C. Vì máy tính không lưu trữ được dữ liệu
+D. Vì máy tính không nhận được dữ liệu từ bàn phím
+Lời giải: Thông tin gắn với quá trình nhận thức; máy tính không tự nhận thức được mà chỉ là công cụ hỗ trợ cho con người trong quá trình nhận thức.
+
+Câu 13. Trong bảng đơn vị lưu trữ dữ liệu, kí hiệu b (chữ thường) và kí hiệu B (chữ hoa) lần lượt là kí hiệu của đơn vị nào?
+*A. bit và Byte
+B. Byte và bit
+C. bit và Kilobyte
+D. Byte và Kilobyte
+Lời giải: Theo bảng đơn vị lưu trữ, b (chữ thường) là bit, B (chữ hoa) là Byte; Kilobyte có kí hiệu KB.
+
+Câu 14. Thư viện trường ghi lại số lượt học sinh đến đọc sách mỗi ngày trong năm học. Từ cùng bộ dữ liệu này, có thể tìm ra ngày đông bạn đọc nhất, cũng có thể tính số lượt bạn đọc trung bình mỗi tháng. Ví dụ này minh hoạ cho nhận định nào?
+*A. Với cùng một bộ dữ liệu, cách xử lí khác nhau có thể đem lại những thông tin khác nhau
+B. Mỗi bộ dữ liệu chỉ mang đúng một thông tin
+C. Xử lí các bộ dữ liệu khác nhau luôn cho những thông tin khác nhau
+D. Thông tin có thể được xác định mà không cần dữ liệu
+Lời giải: Cùng một bộ dữ liệu về số lượt bạn đọc nhưng hai cách xử lí cho hai thông tin khác nhau: ngày đông bạn đọc nhất và số lượt trung bình mỗi tháng.
+
+Câu 15. Vì sao byte được lấy làm đơn vị đo lượng lưu trữ dữ liệu?
+*A. Vì máy tính truy cập dữ liệu theo nhóm bit, byte là đơn vị dữ liệu nhỏ nhất mà máy tính truy cập được và bộ nhớ được tổ chức theo bội của byte
+B. Vì 1 byte gồm đúng 10 bit nên dễ tính toán
+C. Vì byte là đơn vị đo tốc độ của máy tính
+D. Vì máy tính luôn truy cập từng bit riêng lẻ
+Lời giải: Máy tính tổ chức lưu trữ và truy cập dữ liệu theo nhóm bit; byte là đơn vị nhỏ nhất máy tính truy cập được, bộ nhớ được tổ chức thành các đơn vị dài 2, 4 hay 8 byte, nên byte được dùng làm đơn vị đo lượng lưu trữ.
+
+Câu 16. 5 KB bằng bao nhiêu bit?
+*A. 40 960 bit
+B. 5120 bit
+C. 40 000 bit
+D. 640 bit
+Lời giải: 5 KB = 5 × 1024 = 5120 B; 1 B = 8 bit nên 5120 × 8 = 40 960 bit.
+
+Câu 17. Để dự báo thời tiết một tuần, máy tính phải xử lí dữ liệu từ nhiều năm trước và dữ liệu từ hàng trăm trạm khí tượng với hàng trăm tỉ phép tính. Công cụ hỗ trợ hiệu quả cho bài toán có khối lượng tính toán lớn như vậy là
+*A. siêu máy tính
+B. máy tính bỏ túi
+C. tính toán thủ công bằng giấy bút
+D. thẻ nhớ dung lượng lớn
+Lời giải: Siêu máy tính có tốc độ tính toán rất lớn, là công cụ hỗ trợ hiệu quả để giải quyết các bài toán có khối lượng tính toán lớn như dự báo thời tiết.
+
+Câu 18. So sánh gửi thư điện tử với gửi thư qua đường bưu điện, phát biểu nào sau đây đúng?
+*A. Thư điện tử đến gần như tức thời và có thể được lưu trữ, tìm lại dễ dàng
+B. Thư qua bưu điện luôn đến nhanh hơn thư điện tử
+C. Thư điện tử không thể lưu trữ lại sau khi đọc
+D. Mỗi thư điện tử phải dán tem như thư bưu điện
+Lời giải: Thư điện tử được truyền bằng thiết bị số nên đến gần như tức thời, chi phí thấp, được lưu trong hộp thư và tìm lại nhanh; thư bưu điện mất nhiều ngày và tốn tem.
+
+Câu 19. 4096 MB bằng bao nhiêu GB?
+*A. 4 GB
+B. 4,096 GB
+C. 4 194 304 GB
+D. 512 GB
+Lời giải: 1 GB = 1024 MB nên 4096 MB = 4096 : 1024 = 4 GB.
+
+Câu 20. 1,5 MB bằng bao nhiêu KB?
+*A. 1536 KB
+B. 1500 KB
+C. 15 360 KB
+D. 12 288 KB
+Lời giải: 1,5 MB = 1,5 × 1024 = 1536 KB.
+
+Câu 21. Mỗi cuốn sách sau khi số hoá cần 20 MB. Một thẻ nhớ 64 GB chứa được tối đa bao nhiêu cuốn sách như vậy?
+*A. 3276 cuốn
+B. 3277 cuốn
+C. 3200 cuốn
+D. 1280 cuốn
+Lời giải: 64 GB = 64 × 1024 = 65 536 MB; 65 536 : 20 = 3276,8. Không thể lưu một phần cuốn sách nên tối đa là 3276 cuốn.
+
+Câu 22. Mỗi tệp video có dung lượng 700 MB. Một thẻ nhớ 4 GB chứa được tối đa bao nhiêu tệp video như vậy?
+*A. 5 tệp
+B. 6 tệp
+C. 4 tệp
+D. 58 tệp
+Lời giải: 4 GB = 4 × 1024 = 4096 MB; 4096 : 700 ≈ 5,85 nên chứa được tối đa 5 tệp (6 tệp cần 4200 MB, vượt quá 4096 MB).
+
+Câu 23. Sắp xếp các lượng dữ liệu 2 MB; 2000 KB; 2 100 000 B theo thứ tự tăng dần.
+*A. 2000 KB; 2 MB; 2 100 000 B
+B. 2 MB; 2000 KB; 2 100 000 B
+C. 2 100 000 B; 2000 KB; 2 MB
+D. 2000 KB; 2 100 000 B; 2 MB
+Lời giải: Đổi ra byte: 2000 KB = 2000 × 1024 = 2 048 000 B; 2 MB = 2 × 1024 × 1024 = 2 097 152 B; so với 2 100 000 B ta được 2000 KB < 2 MB < 2 100 000 B.
+
+Câu 24. Một tệp văn bản gồm 3000 kí tự La tinh, mỗi kí tự chiếm 1 byte. Dung lượng của tệp khoảng
+*A. 2,93 KB
+B. 3 MB
+C. 0,37 KB
+D. 24 000 KB
+Lời giải: 3000 kí tự × 1 byte = 3000 B; 3000 : 1024 ≈ 2,93 KB.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một trạm khí tượng tự động đo nhiệt độ mỗi giờ và gửi số đo về máy tính. Máy tính tính nhiệt độ trung bình của ngày rồi hiện bảng số liệu và biểu đồ trên màn hình cho cán bộ khí tượng xem.
+a) Việc máy tính nhận các số đo từ trạm khí tượng thuộc bước đưa ra kết quả. (S)
+b) Việc tính nhiệt độ trung bình của ngày là bước xử lí dữ liệu, tạo ra dữ liệu mới. (Đ)
+c) Bảng số liệu và biểu đồ hiện trên màn hình là cách đưa ra kết quả để con người hiểu được. (Đ)
+d) Nhiệt độ trung bình của ngày tính xong không thể dùng làm dữ liệu đầu vào để tính nhiệt độ trung bình của tháng. (S)
+Lời giải: a) Sai: nhận số đo từ thiết bị là bước tiếp nhận dữ liệu. b) Biến đổi dữ liệu trong bộ nhớ để tạo ra dữ liệu mới là xử lí dữ liệu. c) Dữ liệu được thể hiện dưới dạng văn bản, hình ảnh mà con người hiểu được là một cách đưa ra kết quả. d) Sai: kết quả có thể được chuyển thành dữ liệu đầu vào cho một hoạt động xử lí khác.
+
+Câu 2. Trong sổ liên lạc điện tử của lớp, ở hàng của bạn Mai, cột "Tin học – Học kì I" có ghi số 8,5.
+a) Số 8,5 là dữ liệu; "Mai được 8,5 điểm môn Tin học học kì I" là thông tin. (Đ)
+b) Nếu bị mất tên cột và tên học sinh, chỉ còn số 8,5 thì vẫn xác định chính xác được thông tin trên. (S)
+c) Từ dữ liệu điểm của cả lớp có thể xử lí để rút ra thông tin như điểm trung bình của lớp hay bạn có điểm cao nhất. (Đ)
+d) Bảng điểm in trên giấy và bảng điểm lưu trong tệp trên máy tính (cùng nội dung) là hai loại dữ liệu khác nhau thể hiện cùng một thông tin. (Đ)
+Lời giải: a) Thông tin là ý nghĩa của dữ liệu. b) Sai: thông tin có tính toàn vẹn, dữ liệu không đầy đủ có thể làm thông tin sai lệch, thậm chí không xác định được. c) Xử lí dữ liệu tạo ra thông tin mới. d) Cùng một thông tin có thể được thể hiện bởi nhiều loại dữ liệu khác nhau.
+
+Câu 3. Một điện thoại có bộ nhớ trong 128 GB, hệ điều hành và các ứng dụng đã dùng hết 40 GB.
+a) Bộ nhớ còn trống 88 GB. (Đ)
+b) 88 GB bằng 90 112 MB. (Đ)
+c) Phần bộ nhớ còn trống chứa được 31 000 bài hát, mỗi bài 3 MB. (S)
+d) 128 GB bằng 128 000 MB. (S)
+Lời giải: a) 128 - 40 = 88 GB. b) 88 × 1024 = 90 112 MB. c) Sai: 31 000 × 3 = 93 000 MB, lớn hơn 90 112 MB. d) Sai: 128 GB = 128 × 1024 = 131 072 MB.
+
+Câu 4. Xét các nhận định về việc truyền thông tin nhờ tin học và thiết bị số.
+a) Trước đây, tốc độ truyền tin bằng telex chỉ đạt khoảng 60 từ một phút. (Đ)
+b) Đường cáp quang của gia đình có tốc độ vài chục Mb/s, tương đương với vài triệu kí tự một giây. (Đ)
+c) Ngày nay vẫn chưa thể xem phim qua Internet vì tốc độ truyền tin còn quá chậm. (S)
+d) Thiết bị số chỉ giúp truyền tin nhanh hơn, còn độ tin cậy của việc truyền tin thì không được cải thiện. (S)
+Lời giải: a), b) đúng theo SGK. c) Sai: ngày nay đã có thể xem phim qua Internet, tương tác trên mạng xã hội một cách tức thời. d) Sai: nhờ tin học và thiết bị số, cả tốc độ và độ tin cậy truyền tin đều được cải thiện nhanh chóng.

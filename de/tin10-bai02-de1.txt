@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, thiết bị thông minh là thiết bị điện tử có thể hoạt động tự chủ không cần sự can thiệp của con người, tự thích ứng với hoàn cảnh và có khả năng nào sau đây?
+A. Hoạt động không cần nguồn điện
+*B. Kết nối với các thiết bị khác để trao đổi dữ liệu
+C. Tự sản xuất ra các thiết bị khác
+D. Hiển thị giờ bằng đèn LED
+Lời giải: Thiết bị thông minh là thiết bị điện tử có thể hoạt động tự chủ không cần sự can thiệp của con người, tự thích ứng với hoàn cảnh và có khả năng kết nối với các thiết bị khác để trao đổi dữ liệu.
+
+Câu 2. Theo SGK, những thiết bị thông minh thường gặp nhất là
+*A. điện thoại thông minh, máy tính bảng
+B. máy ảnh dùng phim, máy chữ
+C. quạt điện, máy sấy tóc
+D. đèn pin, nồi cơm điện
+Lời giải: SGK nêu: những thiết bị thông minh thường gặp nhất là điện thoại thông minh, máy tính bảng.
+
+Câu 3. Các khả năng "bắt chước" một vài hành vi hay cách tư duy của con người của thiết bị thông minh nói riêng và của máy móc nói chung được gọi chung là gì?
+A. Dữ liệu lớn
+B. Điện toán đám mây
+*C. Trí tuệ nhân tạo
+D. Tự động hoá
+Lời giải: Các khả năng "bắt chước" đó, tuy còn hạn chế, được gọi chung là trí tuệ nhân tạo (AI - Artificial Intelligence).
+
+Câu 4. IoT (Internet of Things) còn được gọi là
+A. mạng xã hội
+*B. Internet vạn vật (kết nối vạn vật)
+C. thư điện tử
+D. công cụ tìm kiếm
+Lời giải: Kết nối vạn vật còn gọi là Internet vạn vật – Internet of Things, viết tắt là IoT.
+
+Câu 5. Cuộc cách mạng công nghiệp nào gắn với đặc điểm "Máy tính hỗ trợ con người trong hoạt động trí tuệ. Tin học làm thay đổi cuộc sống"?
+A. Lần thứ nhất
+B. Lần thứ hai
+*C. Lần thứ ba
+D. Lần thứ tư
+Lời giải: Theo các thời kì của cách mạng công nghiệp trong SGK, cuộc cách mạng công nghiệp lần thứ ba gắn với máy tính hỗ trợ con người trong hoạt động trí tuệ, tin học làm thay đổi cuộc sống.
+
+Câu 6. Cuộc cách mạng công nghiệp 4.0 dựa trên nền tảng nào?
+A. Năng lượng mặt trời và năng lượng gió
+B. Điện năng và sản xuất dây chuyền tập trung
+*C. Công nghệ số, tích hợp với các công nghệ thông minh
+D. Lao động thủ công truyền thống
+Lời giải: Cách mạng công nghiệp 4.0 là cuộc cách mạng công nghiệp dựa trên nền tảng công nghệ số và tích hợp với các công nghệ thông minh để tạo ra quy trình và phương thức sản xuất mới.
+
+Câu 7. Cuộc cách mạng công nghiệp lần thứ nhất chuyển từ lao động thủ công sang cơ giới với dấu ấn là
+*A. động cơ hơi nước
+B. máy tính điện tử
+C. điện năng
+D. Internet
+Lời giải: Cách mạng công nghiệp lần thứ nhất (cuối thế kỉ XVIII đầu thế kỉ XIX) chuyển từ lao động thủ công sang cơ giới với dấu ấn là động cơ hơi nước.
+
+Câu 8. Hệ điều hành nào là hệ điều hành đầu tiên đã đưa ra hầu hết các nguyên lí của các hệ điều hành hiện đại?
+A. Windows
+B. Android
+*C. OS/360
+D. macOS
+Lời giải: Hệ điều hành OS/360 (1964) trên dòng máy IBM/360 là hệ điều hành đầu tiên đã đưa ra hầu hết các nguyên lí của các hệ điều hành hiện đại.
+
+Câu 9. Ngôn ngữ lập trình bậc cao đầu tiên, được công bố chính thức vào năm 1957 là
+A. Python
+B. Pascal
+C. C
+*D. FORTRAN
+Lời giải: FORTRAN là ngôn ngữ lập trình bậc cao đầu tiên được công bố chính thức vào năm 1957; sau này mới xuất hiện Cobol, C, Pascal, Python,…
+
+Câu 10. Vì sao đồng hồ lịch vạn niên không phải là thiết bị thông minh?
+A. Vì nó không hiển thị được giờ
+*B. Vì nó không có khả năng kết nối với thiết bị khác
+C. Vì nó chạy bằng điện
+D. Vì nó có màn hình đèn LED
+Lời giải: Đồng hồ lịch vạn niên không có khả năng kết nối nên không phải thiết bị thông minh.
+
+Câu 11. Ví dụ nào sau đây thể hiện khả năng "bắt chước" cách tư duy của con người của thiết bị thông minh?
+A. Máy tính cầm tay hiện kết quả phép cộng khi người dùng bấm phím
+B. Bóng đèn sáng khi người dùng bật công tắc
+*C. Xe tự hành dự đoán khả năng va chạm, từ đó giảm tốc độ và tránh để giữ an toàn
+D. Cân điện tử hiện khối lượng của vật đặt lên cân
+Lời giải: SGK nêu ví dụ: người máy hiểu và giao tiếp bằng ngôn ngữ tự nhiên, xe tự hành dự đoán khả năng va chạm để giảm tốc độ và tránh. Các phương án còn lại chỉ thực hiện đúng một thao tác khi người dùng tác động.
+
+Câu 12. Trong các hệ thống IoT, thiết bị thông minh đóng vai trò gì?
+A. Không cần thiết
+B. Chỉ dùng để hiển thị kết quả
+*C. Thành phần chủ chốt
+D. Chỉ dùng để lưu trữ điện năng
+Lời giải: IoT là một yếu tố cơ bản trong cách mạng công nghiệp 4.0, trong đó thiết bị thông minh là thành phần chủ chốt.
+
+Câu 13. Xe tự hành dùng cảm biến thông minh thu thập dữ liệu về biển báo, phương tiện tham gia giao thông, đường đi và chướng ngại vật. Việc tính toán tốc độ và hướng đi tối ưu của xe được thực hiện ở đâu?
+*A. Trong thế giới ảo (không gian số)
+B. Trong đầu của người ngồi trên xe
+C. Trên bảng tính do người lái xe tự ghi
+D. Không cần tính toán
+Lời giải: Xe tự hành tính toán tốc độ và hướng đi tối ưu trong thế giới ảo, rồi gửi quyết định cho xe thực hiện trong thế giới thực.
+
+Câu 14. Theo SGK, dữ liệu lớn (Big Data) cung cấp khả năng gì?
+A. Lưu một tệp văn bản nhỏ trên máy tính
+*B. Xử lí trong khoảng thời gian chấp nhận được những khối lượng dữ liệu cực lớn, không ngừng gia tăng, không ngừng biến đổi
+C. Kết nối hai máy tính bằng dây cáp
+D. Hiển thị dữ liệu bằng đèn LED
+Lời giải: Dữ liệu lớn (Big Data) cung cấp khả năng xử lí trong khoảng thời gian chấp nhận được những khối lượng dữ liệu cực lớn, không ngừng gia tăng, không ngừng biến đổi.
+
+Câu 15. Tên tiếng Anh của "điện toán đám mây" là
+A. Big Data
+*B. Cloud Computing
+C. Internet of Things
+D. Artificial Intelligence
+Lời giải: Điện toán đám mây là Cloud Computing; Big Data là dữ liệu lớn; Internet of Things là Internet vạn vật; Artificial Intelligence là trí tuệ nhân tạo.
+
+Câu 16. Các hệ điều hành thông dụng trên thiết bị di động là
+A. DOS và Windows
+*B. Android và iOS
+C. UNIX và OS/360
+D. macOS và DOS
+Lời giải: DOS và Windows dùng cho máy PC, macOS cho máy Mac, UNIX chủ đạo trên máy tính lớn; Android và iOS là các hệ điều hành thông dụng trên thiết bị di động.
+
+Câu 17. Ngôn ngữ lập trình bậc cao giúp người lập trình điều gì?
+A. Phải viết trực tiếp bằng mã máy cho từng loại máy
+*B. Chỉ cần thể hiện cách giải quyết vấn đề (thuật toán) mà không cần biết đến các lệnh máy
+C. Không cần thuật toán vẫn viết được chương trình
+D. Chương trình chỉ chạy được trên một loại máy tính cụ thể
+Lời giải: Ngôn ngữ bậc cao giúp người lập trình chỉ cần thể hiện cách giải quyết vấn đề (thuật toán) mà không cần biết đến các lệnh máy (mã máy).
+
+Câu 18. Nhờ các hệ quản trị cơ sở dữ liệu, người phát triển phần mềm quản lí
+A. phải tự viết các phần mềm khởi tạo, cập nhật, tìm kiếm, trích xuất dữ liệu
+*B. chỉ cần tập trung viết chương trình cho các hoạt động nghiệp vụ
+C. không cần dùng đến máy tính
+D. không thể tổ chức, cập nhật dữ liệu
+Lời giải: Hệ quản trị cơ sở dữ liệu cung cấp công cụ để tổ chức, cập nhật, truy cập dữ liệu; người phát triển phần mềm chỉ cần tập trung vào việc viết chương trình cho các hoạt động nghiệp vụ mà không phải tự viết các phần mềm khởi tạo, cập nhật, tìm kiếm, trích xuất dữ liệu.
+
+Câu 19. Thiết bị nào sau đây là thiết bị thông minh?
+A. Cân điện tử chỉ hiện khối lượng trên màn hình
+B. Máy tính cầm tay
+C. Bàn là điện
+*D. Đồng hồ kết nối với điện thoại qua bluetooth
+Lời giải: Đồng hồ kết nối với điện thoại qua bluetooth hoạt động theo phần mềm cài sẵn và tự động kết nối, trao đổi dữ liệu với điện thoại. Cân điện tử chỉ hiện khối lượng, máy tính cầm tay, bàn là điện không có khả năng kết nối để trao đổi dữ liệu với thiết bị khác.
+
+Câu 20. Một nhà máy điện hạt nhân dùng robot làm việc ở khu vực có môi trường nguy hiểm thay cho con người. Đây là ứng dụng của tin học trong lĩnh vực nào?
+A. Giao tiếp cộng đồng
+*B. Tự động hoá
+C. Quản lí
+D. Thay đổi cách thức làm việc của nhiều ngành nghề
+Lời giải: Robot là ví dụ điển hình về thành công của tự động hoá; robot có thể làm việc ở những nơi có môi trường nguy hiểm như nhà máy điện hạt nhân hay dưới nước.
+
+Câu 21. Các nhà khoa học dùng máy tính để tính toán, mô phỏng nhằm dự báo thời tiết và giải mã gen. Đây là ứng dụng của tin học trong lĩnh vực nào?
+A. Quản lí
+B. Giao tiếp cộng đồng
+*C. Giải quyết các bài toán khoa học kĩ thuật
+D. Tự động hoá
+Lời giải: Với khả năng tính toán nhanh, chính xác, máy tính hỗ trợ tính toán, mô phỏng, kiểm nghiệm trong nghiên cứu, thiết kế công trình, dự báo thời tiết, giải mã gen,… – đó là lĩnh vực giải quyết các bài toán khoa học kĩ thuật.
+
+Câu 22. Công nghệ in theo kiểu sắp chữ được thay bằng chế bản trên máy tính. Đây là ví dụ cho đóng góp nào của tin học?
+*A. Thay đổi cách thức làm việc của nhiều ngành nghề
+B. Giao tiếp cộng đồng
+C. Quản lí
+D. Giải quyết các bài toán khoa học kĩ thuật
+Lời giải: SGK nêu: nhiều ngành nghề thay đổi hoàn toàn như công nghệ in theo kiểu sắp chữ được thay bằng chế bản trên máy tính, hay chụp ảnh dùng phim được thay bằng chụp ảnh số.
+
+Câu 23. Một hệ thống cảnh báo thiên tai gồm nhiều cảm biến thông minh đặt dọc bờ sông; các cảm biến tự động đo mực nước, gửi dữ liệu qua mạng về trung tâm và tự phát cảnh báo khi nước lên nhanh. Hệ thống này là ứng dụng của
+A. hệ điều hành OS/360
+*B. IoT
+C. ngôn ngữ lập trình FORTRAN
+D. máy ảnh số
+Lời giải: IoT là việc kết nối các thiết bị thông minh với nhau nhằm thu thập và xử lí thông tin một cách tự động, tức thời trên diện rộng, như trong các ứng dụng cảnh báo thiên tai, giám sát giao thông,…
+
+Câu 24. Một trường học dùng phần mềm trên máy tính để theo dõi điểm số, chuyên cần, kết quả học tập của học sinh. Đây là ứng dụng của tin học trong lĩnh vực nào?
+*A. Quản lí
+B. Tự động hoá
+C. Giải quyết các bài toán khoa học kĩ thuật
+D. Giao tiếp cộng đồng
+Lời giải: Trường học cần quản lí học tập của học sinh; dùng máy tính quản lí các quy trình nghiệp vụ giúp xử lí công việc nhanh chóng, chính xác, hiệu quả, tiện lợi, tiết kiệm chi phí.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhà bạn An lắp một camera kết nối wifi. Camera chỉ ghi hình khi phát hiện có chuyển động và tự động gửi thông báo kèm hình ảnh tới điện thoại của An.
+a) Camera này là một thiết bị thông minh. (Đ)
+b) Camera này ghi hình liên tục, không phụ thuộc vào việc có chuyển động hay không. (S)
+c) Camera này hoạt động tự chủ được là nhờ các phần mềm điều khiển được cài đặt sẵn. (Đ)
+d) Camera chỉ ghi hình được khi có người bấm nút trên camera. (S)
+Lời giải: Camera kết nối Internet để truyền dữ liệu tự động và có khả năng chọn lọc chỉ ghi hình khi phát hiện chuyển động là thiết bị thông minh. Thiết bị thông minh hoạt động một cách tự chủ nhờ các phần mềm điều khiển được cài đặt sẵn, nên camera không cần người bấm nút và chỉ ghi hình khi phát hiện chuyển động.
+
+Câu 2. Xét các nhận định về các cuộc cách mạng công nghiệp.
+a) Cách mạng công nghiệp lần thứ hai gắn với việc điện năng được dùng phổ biến và sản xuất dây chuyền tập trung. (Đ)
+b) Thế giới đã trải qua bốn cuộc cách mạng công nghiệp và đang bước vào cuộc cách mạng công nghiệp lần thứ năm. (S)
+c) Cách mạng công nghiệp 4.0 làm mờ ranh giới giữa các hệ thống thực (thế giới vật lí) và các hệ thống ảo (thế giới số). (Đ)
+d) Trong nền sản xuất thông minh, sản phẩm được sản xuất hoàn toàn trên không gian số, không cần thế giới vật lí. (S)
+Lời giải: a) Đúng theo các thời kì của cách mạng công nghiệp. b) Thế giới đã trải qua ba cuộc cách mạng công nghiệp và đang bước vào cuộc cách mạng công nghiệp lần thứ tư. c) Đúng. d) Sản phẩm được sản xuất trong thế giới vật lí, còn quá trình tính toán, thiết kế, tạo mẫu,… được thực hiện trên không gian số.
+
+Câu 3. Xét các nhận định về nền kinh tế tri thức.
+a) Trong giá thành sản xuất một chiếc điện thoại thông minh, giá trị nguyên vật liệu và nhân công chiếm hơn một nửa. (S)
+b) Chi phí thiết kế, làm phần mềm và mua các bản quyền công nghệ thể hiện giá trị của tri thức. (Đ)
+c) Cuộc cách mạng công nghiệp 4.0 đã thúc đẩy mạnh mẽ nền kinh tế tri thức. (Đ)
+d) Tri thức ngày càng chiếm tỉ trọng nhỏ đi trong cơ cấu giá trị của sản phẩm và dịch vụ. (S)
+Lời giải: Giá trị nguyên vật liệu, nhân công chỉ chiếm chưa đến một nửa giá thành chiếc điện thoại thông minh; phần còn lại là chi phí thiết kế, làm phần mềm, mua bản quyền công nghệ – đó là giá trị của tri thức. Tri thức ngày càng chiếm tỉ trọng lớn hơn trong cơ cấu giá trị của sản phẩm và dịch vụ, và cách mạng công nghiệp 4.0 đã thúc đẩy mạnh mẽ nền kinh tế tri thức.
+
+Câu 4. Xét các nhận định về một số thành tựu phát triển của Tin học.
+a) Internet kết nối được toàn cầu nhờ thiết lập các quy tắc trao đổi dữ liệu là giao thức TCP/IP vào năm 1983. (Đ)
+b) Trên các máy tính lớn, UNIX vẫn là hệ điều hành chủ đạo. (Đ)
+c) Các hệ quản trị cơ sở dữ liệu dạng bảng như DB2, Oracle, MySQL đã có từ trước năm 1960. (S)
+d) Chương trình viết bằng ngôn ngữ lập trình bậc cao được máy tính thực hiện trực tiếp, không cần chương trình dịch. (S)
+Lời giải: a), b) đúng theo SGK. c) Hệ quản trị cơ sở dữ liệu đầu tiên ra đời vào cuối những năm 60 của thế kỉ XX, sau năm 1970 mới có các hệ quản trị cơ sở dữ liệu dạng bảng. d) Các chương trình dịch sẽ chuyển chương trình viết bằng ngôn ngữ bậc cao sang dạng mã máy.
