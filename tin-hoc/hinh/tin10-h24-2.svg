@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 340" width="520" height="340" font-family="Segoe UI, Arial, sans-serif">
+  <title>Minh hoạ: duyệt xâu bằng for và toán tử in với xâu con</title>
+  <rect width="520" height="340" fill="#fbf8f1"/>
+  <text x="260" y="32" font-family="Consolas, monospace" font-size="17" font-weight="700" text-anchor="middle" fill="#17283b">s = "banana"</text>
+  <!-- chỉ số -->
+  <g font-size="14" font-weight="700" fill="#0b7a75" text-anchor="middle">
+    <text x="110" y="66">0</text><text x="170" y="66">1</text><text x="230" y="66">2</text><text x="290" y="66">3</text><text x="350" y="66">4</text><text x="410" y="66">5</text>
+  </g>
+  <g fill="#fff" stroke="#0b7a75" stroke-width="2">
+    <rect x="80" y="74" width="60" height="46"/><rect x="140" y="74" width="60" height="46"/><rect x="200" y="74" width="60" height="46"/><rect x="260" y="74" width="60" height="46"/><rect x="320" y="74" width="60" height="46"/><rect x="380" y="74" width="60" height="46"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="19" fill="#17283b" text-anchor="middle">
+    <text x="110" y="104">b</text><text x="170" y="104">a</text><text x="230" y="104">n</text><text x="290" y="104">a</text><text x="350" y="104">n</text><text x="410" y="104">a</text>
+  </g>
+  <!-- xâu con "an" -->
+  <g fill="none" stroke="#b45309" stroke-width="2.5">
+    <path d="M144 126 V134 H256 V126"/>
+    <path d="M264 126 V134 H376 V126"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="15" fill="#b45309" font-weight="700" text-anchor="middle">
+    <text x="200" y="154">"an"</text><text x="320" y="154">"an"</text>
+  </g>
+  <text x="260" y="178" font-size="13" fill="#5b6877" text-anchor="middle">xâu con "an" xuất hiện ở chỉ số 1 và chỉ số 3</text>
+  <!-- kết quả -->
+  <rect x="30" y="192" width="460" height="134" rx="8" fill="#dcf1ef" stroke="#0b7a75"/>
+  <g font-size="14" fill="#17283b">
+    <text x="44" y="218"><tspan font-family="Consolas, monospace">"an" in s</tspan>  → True</text>
+    <text x="44" y="242"><tspan font-family="Consolas, monospace">"nan" in s</tspan>  → True  (chỉ số 2 đến 4)</text>
+    <text x="44" y="266"><tspan font-family="Consolas, monospace">"nab" in s</tspan>  → False</text>
+    <text x="44" y="290"><tspan font-family="Consolas, monospace">"A" in s</tspan>  → False  (chữ hoa khác chữ thường)</text>
+    <text x="44" y="314"><tspan font-family="Consolas, monospace">for ch in s: print(ch, end=" ")</tspan>  → b a n a n a</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 348" width="520" height="348" font-family="Segoe UI, Arial, sans-serif">
+  <title>Minh hoạ: tách họ tên thành tên và họ đệm bằng split() và join()</title>
+  <defs>
+    <marker id="mx" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5b6877"/></marker>
+  </defs>
+  <rect width="520" height="348" fill="#fbf8f1"/>
+  <!-- xâu ban đầu -->
+  <rect x="130" y="16" width="260" height="36" rx="6" fill="#fff" stroke="#9aa7b1"/>
+  <text x="260" y="40" font-size="15" font-family="Consolas, monospace" fill="#17283b" text-anchor="middle">s = "Trần Thị Bích Ngọc"</text>
+  <line x1="260" y1="54" x2="260" y2="92" stroke="#5b6877" stroke-width="2" marker-end="url(#mx)"/>
+  <text x="272" y="78" font-size="15" font-family="Consolas, monospace" fill="#17283b">sline = s.split()</text>
+  <!-- danh sách -->
+  <g font-size="13" font-weight="700" fill="#5b6877" text-anchor="middle">
+    <text x="103" y="112">0</text><text x="207" y="112">1</text><text x="311" y="112">2</text><text x="415" y="112">3</text>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="56" y="118" width="94" height="38" rx="5" fill="#dcf1ef" stroke="#0b7a75"/><rect x="160" y="118" width="94" height="38" rx="5" fill="#dcf1ef" stroke="#0b7a75"/><rect x="264" y="118" width="94" height="38" rx="5" fill="#dcf1ef" stroke="#0b7a75"/><rect x="368" y="118" width="94" height="38" rx="5" fill="#fff4e5" stroke="#b45309"/>
+  </g>
+  <g font-size="15" font-family="Consolas, monospace" fill="#17283b" text-anchor="middle">
+    <text x="103" y="143">'Trần'</text><text x="207" y="143">'Thị'</text><text x="311" y="143">'Bích'</text><text x="415" y="143">'Ngọc'</text>
+  </g>
+  <text x="406" y="206" font-size="13" fill="#b45309" text-anchor="end">m = len(sline) - 1 = 3</text>
+  <!-- ngoặc gom họ đệm -->
+  <path d="M56 164 v8 h302 v-8" fill="none" stroke="#0b7a75" stroke-width="2"/>
+  <line x1="207" y1="172" x2="207" y2="226" stroke="#0b7a75" stroke-width="2"/>
+  <line x1="415" y1="158" x2="415" y2="226" stroke="#b45309" stroke-width="2"/>
+  <!-- kết quả -->
+  <rect x="20" y="228" width="318" height="62" rx="8" fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="179" y="250" font-size="13" fill="#17283b" text-anchor="middle">Họ đệm: xoá phần tử cuối rồi nối phần còn lại</text>
+  <text x="179" y="276" font-size="14" font-family="Consolas, monospace" fill="#17283b" text-anchor="middle">" ".join(sline) → 'Trần Thị Bích'</text>
+  <rect x="350" y="228" width="150" height="62" rx="8" fill="#fff4e5" stroke="#b45309" stroke-width="1.5"/>
+  <text x="425" y="250" font-size="13" fill="#17283b" text-anchor="middle">Tên: phần tử cuối</text>
+  <text x="425" y="276" font-size="14" font-family="Consolas, monospace" fill="#17283b" text-anchor="middle">sline[m] → 'Ngọc'</text>
+  <text x="260" y="318" font-size="13" fill="#5b6877" text-anchor="middle">Tên là từ cuối cùng của họ tên; các từ đứng trước là họ đệm.</text>
+  <text x="260" y="338" font-size="13" fill="#5b6877" text-anchor="middle">Lệnh del sline[m] xoá tên khỏi danh sách trước khi nối.</text>
+</svg>
