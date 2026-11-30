@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 320" width="520" height="320" font-family="Segoe UI, Arial, sans-serif">
+  <title>Giấy phép lái xe (mẫu minh hoạ cho Luyện tập 1)</title>
+  <rect width="520" height="320" fill="#fbf8f1"/>
+  <rect x="20" y="16" width="480" height="270" rx="14" fill="#fff3d6" stroke="#b45309" stroke-width="2"/>
+  <text x="70" y="42" font-size="13" font-weight="700" text-anchor="middle" fill="#17283b">BỘ GTVT</text>
+  <text x="315" y="42" font-size="13" font-weight="700" text-anchor="middle" fill="#17283b">CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM</text>
+  <text x="315" y="60" font-size="13" text-anchor="middle" fill="#17283b">Độc lập - Tự do - Hạnh phúc</text>
+  <text x="315" y="84" font-size="15" font-weight="700" text-anchor="middle" fill="#b42318">GIẤY PHÉP LÁI XE / DRIVER'S LICENSE</text>
+  <text x="315" y="104" font-size="14" text-anchor="middle" fill="#b42318">Số/No: 1357924680</text>
+  <!-- ảnh -->
+  <rect x="40" y="114" width="100" height="126" rx="4" fill="#fff" stroke="#9aa7b1"/>
+  <circle cx="90" cy="158" r="23" fill="#cfd8de"/>
+  <path d="M50 240 Q52 196 90 192 Q128 196 130 240 Z" fill="#7d93a3"/>
+  <text x="90" y="262" font-size="13" text-anchor="middle" fill="#5b6877">Ảnh</text>
+  <g font-size="14" fill="#17283b">
+    <text x="160" y="134">Họ tên: <tspan font-weight="700">NGUYỄN THÀNH CÔNG</tspan></text>
+    <text x="160" y="156">Ngày sinh: 01/01/2000</text>
+    <text x="160" y="178">Quốc tịch: VIỆT NAM</text>
+    <text x="160" y="200">Nơi cư trú: Chung cư CT1, Mỗ Lao,</text>
+    <text x="236" y="220">Hà Đông, Hà Nội</text>
+    <text x="160" y="244">Hạng: <tspan font-weight="700">B2</tspan></text>
+    <text x="160" y="266">Có giá trị đến: 26/02/2030</text>
+  </g>
+  <text x="260" y="308" font-size="13" text-anchor="middle" fill="#5b6877">Giấy phép mẫu minh hoạ theo SGK, thông tin giả định.</text>
+</svg>

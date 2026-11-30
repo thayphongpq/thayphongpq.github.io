@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 226" width="520" height="226" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 2.3. Cân điện tử, đồng hồ kết nối với điện thoại qua bluetooth, máy tính cầm tay</title>
+  <rect width="520" height="226" fill="#fbf8f1"/>
+  <g fill="#fff" stroke="#e3dccd">
+    <rect x="16" y="14" width="136" height="198" rx="10"/>
+    <rect x="160" y="14" width="184" height="198" rx="10"/>
+    <rect x="352" y="14" width="152" height="198" rx="10"/>
+  </g>
+  <!-- a) Cân điện tử -->
+  <rect x="24" y="62" width="120" height="12" rx="4" fill="#dfe3e6" stroke="#9aa7b1"/>
+  <polygon points="30,74 138,74 146,140 22,140" fill="#eef1f3" stroke="#9aa7b1"/>
+  <rect x="44" y="94" width="62" height="28" rx="3" fill="#0f3d2e"/>
+  <text x="75" y="115" font-size="18" font-weight="700" fill="#5ef08a" text-anchor="middle" font-family="Consolas, monospace">311</text>
+  <circle cx="122" cy="102" r="5" fill="#b42318"/>
+  <circle cx="122" cy="118" r="5" fill="#0b7a75"/>
+  <text x="84" y="184" font-size="15" fill="#17283b" text-anchor="middle">a) Cân điện tử</text>
+  <!-- b) Đồng hồ kết nối điện thoại -->
+  <rect x="212" y="42" width="32" height="116" rx="8" fill="#2b2f33"/>
+  <rect x="196" y="64" width="64" height="72" rx="12" fill="#3a3f47" stroke="#9aa7b1"/>
+  <rect x="202" y="70" width="52" height="60" rx="8" fill="#1f6fb2"/>
+  <g>
+    <rect x="210" y="78" width="14" height="14" rx="3" fill="#f59e0b"/><rect x="232" y="78" width="14" height="14" rx="3" fill="#16a34a"/>
+    <rect x="210" y="102" width="14" height="14" rx="3" fill="#ef4444"/><rect x="232" y="102" width="14" height="14" rx="3" fill="#dcf1ef"/>
+  </g>
+  <g fill="none" stroke="#0b7a75" stroke-width="2.5" stroke-linecap="round">
+    <path d="M270 92 q6 8 0 16"/>
+    <path d="M277 86 q10 14 0 28"/>
+  </g>
+  <rect x="294" y="72" width="34" height="58" rx="5" fill="#3a3f47"/>
+  <rect x="298" y="78" width="26" height="44" fill="#cfe8ff"/>
+  <text x="252" y="178" font-size="15" fill="#17283b" text-anchor="middle">b) Đồng hồ kết nối với</text>
+  <text x="252" y="198" font-size="15" fill="#17283b" text-anchor="middle">điện thoại qua bluetooth</text>
+  <!-- c) Máy tính cầm tay -->
+  <rect x="386" y="32" width="84" height="122" rx="8" fill="#c9ced3" stroke="#8a949c"/>
+  <rect x="392" y="40" width="72" height="22" rx="2" fill="#dfe8d0" stroke="#8a949c"/>
+  <text x="428" y="56" font-size="13" fill="#17283b" text-anchor="middle" font-family="Consolas, monospace">123456789</text>
+  <g fill="#5b6877">
+    <rect x="396" y="74" width="14" height="10" rx="2" fill="#b42318"/><rect x="414" y="74" width="14" height="10" rx="2"/><rect x="432" y="74" width="14" height="10" rx="2"/><rect x="450" y="74" width="14" height="10" rx="2"/>
+    <rect x="396" y="92" width="14" height="10" rx="2"/><rect x="414" y="92" width="14" height="10" rx="2"/><rect x="432" y="92" width="14" height="10" rx="2"/><rect x="450" y="92" width="14" height="10" rx="2"/>
+    <rect x="396" y="110" width="14" height="10" rx="2"/><rect x="414" y="110" width="14" height="10" rx="2"/><rect x="432" y="110" width="14" height="10" rx="2"/><rect x="450" y="110" width="14" height="10" rx="2"/>
+    <rect x="396" y="128" width="14" height="10" rx="2"/><rect x="414" y="128" width="14" height="10" rx="2"/><rect x="432" y="128" width="14" height="10" rx="2"/><rect x="450" y="128" width="14" height="10" rx="2"/>
+  </g>
+  <text x="428" y="184" font-size="15" fill="#17283b" text-anchor="middle">c) Máy tính cầm tay</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 220" width="520" height="220" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 1.3. Danh sách một số tệp ảnh</title>
+  <rect width="520" height="220" fill="#fbf8f1"/>
+  <rect x="15" y="15" width="490" height="190" rx="4" fill="#fff" stroke="#9aa7b1"/>
+  <!-- tiêu đề cột -->
+  <g font-size="14" fill="#5b6877">
+    <text x="52" y="46">Name</text>
+    <text x="172" y="46">Date</text>
+    <text x="332" y="46">Type</text>
+    <text x="490" y="46" text-anchor="end">Size</text>
+  </g>
+  <g stroke="#c9d1d8" stroke-width="1">
+    <line x1="162" y1="28" x2="162" y2="54"/><line x1="322" y1="28" x2="322" y2="54"/><line x1="412" y1="28" x2="412" y2="54"/>
+    <line x1="25" y1="60" x2="495" y2="60"/>
+  </g>
+  <!-- biểu tượng tệp ảnh -->
+  <defs>
+    <g id="ic"><rect x="0" y="0" width="14" height="17" rx="1.5" fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.2"/><path d="M2 14 L6 8 L9 11 L11 9 L13 14 Z" fill="#0b7a75"/></g>
+  </defs>
+  <use href="#ic" x="30" y="73"/>
+  <use href="#ic" x="30" y="103"/>
+  <use href="#ic" x="30" y="133"/>
+  <use href="#ic" x="30" y="163"/>
+  <g font-size="14" fill="#17283b">
+    <text x="52" y="87">DSC0005</text><text x="172" y="87">4/6/2022 6:51 AM</text><text x="332" y="87">JPG File</text><text x="490" y="87" text-anchor="end">10 144 KB</text>
+    <text x="52" y="117">DSC00113</text><text x="172" y="117">4/6/2022 7:04 AM</text><text x="332" y="117">JPG File</text><text x="490" y="117" text-anchor="end">9 888 KB</text>
+    <text x="52" y="147">DSC00112</text><text x="172" y="147">4/6/2022 7:11 AM</text><text x="332" y="147">JPG File</text><text x="490" y="147" text-anchor="end">10 016 KB</text>
+    <text x="52" y="177">DSC00124</text><text x="172" y="177">4/6/2022 7:15 AM</text><text x="332" y="177">JPG File</text><text x="490" y="177" text-anchor="end">9 440 KB</text>
+  </g>
+</svg>

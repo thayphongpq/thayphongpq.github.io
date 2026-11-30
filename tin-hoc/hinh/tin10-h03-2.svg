@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 200" width="520" height="200" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 3.2. Sơ đồ phân loại các kiểu dữ liệu</title>
+  <rect width="520" height="200" fill="#fbf8f1"/>
+  <!-- gốc -->
+  <rect x="200" y="20" width="120" height="40" rx="6" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <text x="260" y="46" font-size="17" font-weight="700" text-anchor="middle" fill="#17283b">Dữ liệu</text>
+  <!-- đường nối -->
+  <g stroke="#0b7a75" stroke-width="2" fill="none">
+    <line x1="260" y1="60" x2="260" y2="90"/>
+    <line x1="60" y1="90" x2="420" y2="90"/>
+    <line x1="60" y1="90" x2="60" y2="120"/>
+    <line x1="165" y1="90" x2="165" y2="120"/>
+    <line x1="270" y1="90" x2="270" y2="120"/>
+    <line x1="420" y1="90" x2="420" y2="120"/>
+  </g>
+  <!-- các kiểu -->
+  <g fill="#dcf1ef" stroke="#0b7a75" stroke-width="2">
+    <rect x="10" y="120" width="100" height="56" rx="6"/>
+    <rect x="120" y="120" width="90" height="56" rx="6"/>
+    <rect x="220" y="120" width="100" height="56" rx="6"/>
+    <rect x="330" y="120" width="180" height="56" rx="6"/>
+  </g>
+  <g font-size="16" text-anchor="middle" fill="#17283b">
+    <text x="60" y="154">Văn bản</text>
+    <text x="165" y="154">Số</text>
+    <text x="270" y="154">Lôgic</text>
+    <text x="420" y="144">Đa phương tiện</text>
+    <text x="420" y="166" font-size="14">(âm thanh, hình ảnh)</text>
+  </g>
+</svg>

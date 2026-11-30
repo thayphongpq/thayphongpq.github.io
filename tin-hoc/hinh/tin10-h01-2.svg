@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 310" width="520" height="310" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 1.2. Một số thiết bị: đồng hồ cơ, đĩa hát, bộ thu phát wifi, thẻ nhớ, máy tính xách tay</title>
+  <rect width="520" height="310" fill="#fbf8f1"/>
+  <!-- a) Đồng hồ cơ -->
+  <rect x="77" y="18" width="20" height="104" rx="5" fill="#8a5a2b"/>
+  <rect x="119" y="65" width="7" height="10" rx="2" fill="#b45309"/>
+  <circle cx="87" cy="70" r="33" fill="#fff" stroke="#b45309" stroke-width="5"/>
+  <g stroke="#17283b" stroke-width="2">
+    <line x1="87" y1="42" x2="87" y2="48"/><line x1="115" y1="70" x2="109" y2="70"/>
+    <line x1="87" y1="98" x2="87" y2="92"/><line x1="59" y1="70" x2="65" y2="70"/>
+  </g>
+  <line x1="87" y1="70" x2="87" y2="50" stroke="#17283b" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="87" y1="70" x2="102" y2="76" stroke="#17283b" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="87" cy="70" r="2.5" fill="#17283b"/>
+  <!-- b) Đĩa hát -->
+  <circle cx="260" cy="70" r="50" fill="#22262b"/>
+  <g fill="none" stroke="#4a5058" stroke-width="1">
+    <circle cx="260" cy="70" r="43"/><circle cx="260" cy="70" r="36"/><circle cx="260" cy="70" r="29"/><circle cx="260" cy="70" r="22"/>
+  </g>
+  <circle cx="260" cy="70" r="15" fill="#b45309"/>
+  <circle cx="260" cy="70" r="3" fill="#fbf8f1"/>
+  <!-- c) Bộ thu phát wifi -->
+  <line x1="410" y1="88" x2="400" y2="30" stroke="#2a3440" stroke-width="5" stroke-linecap="round"/>
+  <line x1="456" y1="88" x2="466" y2="30" stroke="#2a3440" stroke-width="5" stroke-linecap="round"/>
+  <path d="M423 66 Q433 56 443 66" fill="none" stroke="#0b7a75" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M416 58 Q433 42 450 58" fill="none" stroke="#0b7a75" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="433" cy="73" r="3" fill="#0b7a75"/>
+  <rect x="396" y="86" width="74" height="28" rx="6" fill="#2a3440"/>
+  <g fill="#5fd3c8"><circle cx="410" cy="100" r="2.5"/><circle cx="420" cy="100" r="2.5"/><circle cx="430" cy="100" r="2.5"/><circle cx="440" cy="100" r="2.5"/></g>
+  <!-- d) Thẻ nhớ -->
+  <path d="M150 176 L188 176 L198 186 L198 262 L150 262 Z" fill="#b42318"/>
+  <g fill="#e0b84a">
+    <rect x="156" y="182" width="4" height="14"/><rect x="163" y="182" width="4" height="14"/><rect x="170" y="182" width="4" height="14"/><rect x="177" y="182" width="4" height="14"/><rect x="184" y="182" width="4" height="14"/>
+  </g>
+  <text x="174" y="236" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">1TB</text>
+  <!-- e) Máy tính xách tay -->
+  <rect x="297" y="176" width="100" height="66" rx="4" fill="#2a3440"/>
+  <rect x="303" y="182" width="88" height="54" fill="#3a7bd5"/>
+  <path d="M285 244 L409 244 L417 258 L277 258 Z" fill="#5b6877"/>
+  <!-- nhãn -->
+  <g font-size="14" font-style="italic" fill="#17283b" text-anchor="middle">
+    <text x="87" y="146">a) Đồng hồ cơ</text>
+    <text x="260" y="146">b) Đĩa hát</text>
+    <text x="433" y="146">c) Bộ thu phát wifi</text>
+    <text x="174" y="288">d) Thẻ nhớ</text>
+    <text x="347" y="288">e) Máy tính xách tay</text>
+  </g>
+</svg>
