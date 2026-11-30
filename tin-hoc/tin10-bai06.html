@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 6. Dữ liệu âm thanh và hình ảnh – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 1. Máy tính và xã hội tri thức</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 6</small>Dữ liệu âm thanh và hình ảnh</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 28–32.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Giải thích được việc số hoá âm thanh.</li>
+  <li>Giải thích được việc số hoá hình ảnh.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Trong tin học, âm thanh và hình ảnh là hai trong các dạng thông tin quan trọng của <b>đa phương tiện</b> (multimedia) mà con người có thể tiếp nhận qua các giác quan. Những thông tin này được lưu trong máy tính như thế nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Máy tính chỉ lưu được các dãy bit, nên âm thanh và hình ảnh phải được <b>số hoá</b>. Với âm thanh: lấy mẫu biên độ của sóng âm theo thời gian, mỗi mẫu được ghi bằng một số nhị phân. Với hình ảnh: chia ảnh thành các điểm ảnh, mỗi điểm ảnh được ghi mã màu bằng một dãy bit.</p></details></div>
+
+<h2>1. Biểu diễn âm thanh</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Bản chất của âm thanh.</b> Âm thanh được truyền đi bằng <b>sóng âm</b>. Trên thực tế, sóng âm có dạng hình sin như Hình 6.1, trục hoành là trục <b>thời gian</b>, trục tung thể hiện <b>biên độ</b> của tín hiệu. Tín hiệu âm thanh có đồ thị liên tục như vậy được gọi là <b>tín hiệu âm thanh tương tự</b> (analog). Để có thể xử lí một cách hiệu quả, âm thanh trong máy tính cần được lưu trữ dưới dạng số hoá (âm thanh số). Vậy âm thanh số được tạo ra như thế nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Người ta đo (lấy mẫu) biên độ của sóng âm tại các thời điểm cách đều nhau, đổi mỗi giá trị đo được thành một số nguyên trên một thang có sẵn rồi ghi lại dãy số đó dưới dạng nhị phân. Chi tiết ở mục a) dưới đây.</p></details></div>
+<figure class="hinh"><img src="hinh/tin10-h06-1.svg" width="520" height="256" alt="Đồ thị của sóng âm: trục tung là biên độ, trục hoành là thời gian; đường cong hình sin liên tục khoảng hai chu kì rưỡi, biên độ giảm dần nhẹ; bốn vạch dọc cách đều đánh dấu các thời điểm."><figcaption>Hình 6.1. Đồ thị của sóng âm</figcaption></figure>
+
+<h3>a) Số hoá âm thanh</h3>
+<p>Phương pháp cơ bản số hoá âm thanh là <b>điều chế mã xung</b> (Pulse Code Modulation, viết tắt là <b>PCM</b>), được thực hiện theo các bước như sau:</p>
+<ul>
+  <li><b>Bước 1: Lấy mẫu.</b> Lấy giá trị biên độ tín hiệu ở những thời điểm rời rạc, cách đều nhau. Khoảng thời gian giữa hai lần lấy mẫu gọi là <b>chu kì lấy mẫu</b>.</li>
+  <li><b>Bước 2: Biểu diễn giá trị mẫu.</b> Chọn một thang biểu diễn giá trị mẫu, gồm một số mức đều nhau, ví dụ 256 mức. Biên độ tín hiệu được quy đổi theo tỉ lệ trên thang lấy mẫu và làm tròn. Ví dụ với thang 256 (2<sup>8</sup>) mức thì giá trị mẫu sẽ nhận trong khoảng từ 0 tới 255, hay từ <code>00000000</code> đến <code>11111111</code> trong hệ nhị phân, có thể ghi trong <b>một byte</b>.</li>
+  <li><b>Bước 3: Biểu diễn âm thanh.</b> Dãy giá trị biên độ đã quy đổi tại các điểm lấy mẫu được ghi lại làm biểu diễn âm thanh, ví dụ 128, 192, 242, 255, 235, 210,…</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin10-h06-2.svg" width="520" height="334" alt="Đồ thị sóng âm trên lưới: trục tung là biên độ chia thang từ 0 đến 255 (các vạch 0, 31, 63, 95, 127, 159, 191, 223, 255), trục thời gian nằm ở mức 127; các nét đứt dọc cách đều là các thời điểm lấy mẫu. Một mẫu có giá trị 175 được tô đỏ, kèm nhãn Giá trị mẫu trên thang 256 mức; đoạn đỏ dài một ô ở dưới kèm nhãn Một chu kì lấy mẫu."><figcaption>Hình 6.2. Chu kì lấy mẫu và thang giá trị mẫu</figcaption></figure>
+<p>Trong Hình 6.2, trục thời gian được vẽ ở mức 127 (giữa thang), nên phần sóng nằm dưới trục thời gian ứng với các giá trị mẫu nhỏ hơn 127.</p>
+<p>Như vậy, đồ thị liên tục dạng hình sin của sóng âm (Hình 6.2) được <b>xấp xỉ bằng đồ thị hình bậc thang</b> (đường màu đỏ trên Hình 6.3). Trong đó, giá trị biên độ tín hiệu được coi là <b>không thay đổi trong một chu kì lấy mẫu</b>.</p>
+<figure class="hinh"><img src="hinh/tin10-h06-3.svg" width="520" height="330" alt="Trục tung ghi các mã nhị phân từ 00000000 đến 11111111, trục hoành là thời gian. Các giá trị mẫu vẽ thành những que dọc cách đều có chấm tròn ở đầu, cao thấp theo dạng sóng. Ở nửa chu kì đầu, đường bậc thang màu đỏ nối đầu các que: giá trị được giữ nguyên trong mỗi chu kì lấy mẫu. Đường nét đứt màu xám là tín hiệu tương tự ban đầu."><figcaption>Hình 6.3. Xấp xỉ tín hiệu tương tự bằng tín hiệu số</figcaption></figure>
+<p>Để đồ thị đường bậc thang bám sát hơn với đồ thị của tín hiệu gốc, <b>chu kì lấy mẫu cần phải nhỏ</b> và <b>dùng thang lấy mẫu chi tiết hơn</b>. Khi đó, khối lượng dữ liệu âm thanh cho một đơn vị thời gian tăng thêm nhưng âm thanh số sẽ trung thực hơn.</p>
+<p>Để số hoá âm thanh, người ta dùng các thiết bị ghi âm cài đặt sẵn phần mềm số hoá, trong đó có các mạch điện tử chuyển tín hiệu tương tự sang tín hiệu số (Analog to Digital Converter – <b>ADC</b>).</p>
+<p>Số bit cần thiết để biểu diễn được một giây âm thanh gọi là <b>tốc độ bit</b> (bit-rate).</p>
+<p>Các thiết bị âm thanh số cần có mạch điện tử gọi là <b>DAC</b> (Digital to Analog Converter) có chức năng tạo lại tín hiệu tương tự từ tín hiệu số để phát ra loa hoặc tai nghe.</p>
+<div class="bang"><table>
+  <tr><th>Thuật ngữ</th><th>Ý nghĩa</th></tr>
+  <tr><td>Tín hiệu tương tự (analog)</td><td>Tín hiệu âm thanh có đồ thị liên tục</td></tr>
+  <tr><td>PCM (Pulse Code Modulation)</td><td>Điều chế mã xung – phương pháp cơ bản số hoá âm thanh</td></tr>
+  <tr><td>Chu kì lấy mẫu</td><td>Khoảng thời gian giữa hai lần lấy mẫu</td></tr>
+  <tr><td>Tốc độ bit (bit-rate)</td><td>Số bit cần thiết để biểu diễn một giây âm thanh</td></tr>
+  <tr><td>ADC</td><td>Mạch chuyển tín hiệu tương tự sang tín hiệu số (khi ghi âm)</td></tr>
+  <tr><td>DAC</td><td>Mạch tạo lại tín hiệu tương tự từ tín hiệu số (khi phát ra loa, tai nghe)</td></tr>
+</table></div>
+<div class="chu-y"><ul>
+  <li>Chu kì lấy mẫu <b>nhỏ</b> nghĩa là mỗi giây lấy được <b>nhiều</b> mẫu. Ví dụ chu kì lấy mẫu 0,001 giây ứng với 1000 mẫu mỗi giây.</li>
+  <li>Lượng dữ liệu của âm thanh số (chưa nén) = số mẫu trong một giây × số bit của mỗi mẫu × số giây (nếu ghi nhiều kênh thì nhân thêm với số kênh). Ví dụ: 8000 mẫu mỗi giây, mỗi mẫu 8 bit, một kênh, dài 10 giây thì cần 8000 × 8 × 10 = 640 000 bit = 80 000 byte.</li>
+</ul></div>
+
+<h3>b) Các định dạng lưu trữ âm thanh</h3>
+<p>Cách số hoá âm thanh theo phương pháp PCM cho chất lượng âm thanh khá trung thực nhưng <b>kích thước tệp lớn</b>. Do đó, người ta đã tìm các phương pháp nhằm giảm kích thước tệp. Có hai phương pháp chính:</p>
+<ul>
+  <li>Phương pháp thứ nhất là nén dữ liệu nhưng không làm giảm chất lượng âm thanh, tạo nên định dạng âm thanh <b>không mất mát</b> (lossless).</li>
+  <li>Phương pháp thứ hai là <b>bỏ bớt một phần thông tin</b> âm thanh, nhưng vẫn đảm bảo chất lượng chấp nhận được. Một trong các định dạng thông dụng nhất là <b>Mp3</b>, có thể làm giảm kích thước tệp khoảng <b>10 lần</b> so với định dạng <b>wav</b> của PCM (là định dạng thường được dùng trong các ứng dụng trên Windows) mà chất lượng âm thanh giảm không đáng kể.</li>
+</ul>
+<div class="ghi-nho"><ul>
+  <li>Âm thanh được số hoá bằng cách lấy mẫu biên độ tín hiệu của sóng âm theo chu kì lấy mẫu. Chu kì lấy mẫu càng nhỏ, thang lấy mẫu càng chi tiết, âm thanh càng trung thực nhưng cần nhiều không gian lưu trữ.</li>
+  <li>Có nhiều định dạng âm thanh khác nhau giúp giảm bớt không gian lưu trữ trên cơ sở nén không mất mát (lossless) hoặc giảm chất lượng âm thanh ở mức chấp nhận được.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> 1. Khi số hoá âm thanh, chu kì lấy mẫu tăng thì lượng thông tin lưu trữ tăng hay giảm?<br>2. Tốc độ bit 128 Kb/s (còn được viết là Kbps) nghĩa là gì?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. <b>Giảm.</b> Chu kì lấy mẫu tăng thì trong mỗi giây lấy được ít mẫu hơn, tức là có ít giá trị phải lưu hơn; đổi lại âm thanh số kém trung thực hơn.</p>
+<p>2. Nghĩa là mỗi giây âm thanh được biểu diễn bằng 128 kilobit dữ liệu (khoảng 128 nghìn bit, tức khoảng 16 nghìn byte mỗi giây; một phút nhạc cần gần 1 MB).</p></details>
+
+<h2>2. Biểu diễn hình ảnh</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Tạo màu như thế nào?</b> Hãy đọc để biết màu trên màn hình máy tính hay ti vi được tạo như thế nào.
+<p>Hệ ba màu cơ bản <b>đỏ</b>, <b>xanh lá cây</b> (lục) và <b>xanh dương</b> (lam) (Hình 6.4.a) phối hợp theo các “liều lượng” khác nhau để tạo ra tất cả các màu (Hình 6.4.b) được gọi là <b>hệ màu RGB</b> (viết tắt từ Red – Green – Blue).</p></div>
+<figure class="hinh"><img src="hinh/tin10-h06-4.svg" width="520" height="336" alt="Hình a: ba hình tròn đỏ (Red), xanh lá cây (Green), xanh dương (Blue) chồng lên nhau; đỏ chồng xanh lá cây cho màu vàng, đỏ chồng xanh dương cho màu hồng tím, xanh lá cây chồng xanh dương cho màu xanh lơ, cả ba chồng nhau cho màu trắng. Hình b: vòng tròn màu gồm các màu chuyển tiếp nhau, nhạt dần về trắng ở tâm."><figcaption>Hình 6.4. Hệ màu RGB</figcaption></figure>
+<p>Màn hình LCD hay OLED của máy tính hay ti vi ngày nay dùng <b>ba diode cạnh nhau phát ba màu theo hệ RGB</b> để tạo thành một điểm ảnh (Hình 6.5).</p>
+<figure class="hinh"><img src="hinh/tin10-h06-5.svg" width="520" height="262" alt="Màn hình LCD phóng to: các thanh dọc nhỏ màu đỏ, xanh lá cây, xanh dương xếp lặp lại theo hàng ngang; một nhóm ba thanh đỏ, xanh lá cây, xanh dương được đóng khung trắng, đó là 1 pixel."><figcaption>Hình 6.5. Một số điểm ảnh trên màn hình LCD</figcaption></figure>
+<p>Biểu diễn tự nhiên nhất của hình ảnh số chính là tập hợp thông tin màu của các điểm ảnh. Điểm ảnh trong tiếng Anh gọi là <b>pixel</b> (picture element – phần tử ảnh). Ảnh lưu thông tin theo từng điểm ảnh gọi là <b>ảnh bitmap</b>.</p>
+<p>Số bit cần thiết để mã hoá thông tin màu của một điểm ảnh trong tiếng Anh là “bit depth”, được hiểu là <b>độ sâu màu</b>. Độ sâu màu càng lớn thì màu sắc của ảnh càng tinh tế.</p>
+
+<h3>Ảnh màu</h3>
+<p>Ảnh màu thông dụng có độ sâu màu <b>24 bit</b>, mỗi màu cơ bản được mã hoá bởi <b>8 bit</b>, tương ứng với <b>256 sắc độ</b> khác nhau. Mã màu 255<sub>10</sub> = 11111111<sub>2</sub> có sắc độ đậm nhất. Mã màu càng nhỏ thì độ màu giảm đi, đến 0<sub>10</sub> = 00000000<sub>2</sub> là mất màu, trở thành đen hoàn toàn.</p>
+<p>Màu trắng có mã (255, 255, 255), màu đỏ có mã (255, 0, 0), màu xanh lá cây có mã (0, 255, 0), màu xanh dương có mã (0, 0, 255) còn màu đen có mã (0, 0, 0). Tổng cộng có 256<sup>3</sup> tổ hợp, tạo ra khoảng <b>16,7 triệu</b> sắc độ màu khác nhau (256 × 256 × 256 = 16 777 216).</p>
+<figure class="hinh"><img src="hinh/tin10-h06-6.svg" width="520" height="268" alt="Bên trái: ba cột màu đỏ, xanh lá cây, xanh dương, mỗi cột chuyển dần từ đậm nhất ở mức 255 phía trên xuống đen ở mức 0 phía dưới. Bên phải: bảng mã màu RGB: trắng (255, 255, 255), đỏ (255, 0, 0), xanh lá cây (0, 255, 0), xanh dương (0, 0, 255), đen (0, 0, 0)."><figcaption>Hình 6.6. Mẫu màu ảnh màu (phần hộp chọn màu của phần mềm trong SGK được thay bằng bảng mã màu)</figcaption></figure>
+
+<h3>Ảnh xám và ảnh đen trắng</h3>
+<p>Ngoài ảnh màu, người ta cũng dùng <b>ảnh xám</b>, trong tiếng Anh gọi là <b>grayscale</b>, với nhiều mức đậm nhạt khác nhau, phổ biến là 256 mức.</p>
+<figure class="hinh"><img src="hinh/tin10-h06-7.svg" width="520" height="246" alt="Bảng: độ sâu màu 1 có 2 mức xám (trắng, đen); độ sâu màu 2 có 4 mức xám; độ sâu màu 4 có 16 mức xám; độ sâu màu 8 có 256 mức xám chuyển liên tục từ trắng sang đen."><figcaption>Hình 6.7. Số mức xám phụ thuộc vào độ sâu màu</figcaption></figure>
+<p>Nhận xét từ Hình 6.7: với độ sâu màu k bit thì có 2<sup>k</sup> mức xám (2<sup>1</sup> = 2, 2<sup>2</sup> = 4, 2<sup>4</sup> = 16, 2<sup>8</sup> = 256).</p>
+<p><b>Ảnh đen trắng</b> chỉ có hai sắc độ màu là đen và trắng, tương đương với độ sâu màu là <b>1</b>.</p>
+<figure class="hinh"><img src="hinh/tin10-h06-8.svg" width="520" height="252" alt="Hai ảnh 9 × 9 điểm ảnh vẽ cùng một bông hoa: bên trái là ảnh màu (hoa đỏ nhuỵ vàng, cành lá xanh, chậu nâu, nền xanh da trời), bên phải là ảnh xám tương ứng, mỗi điểm ảnh chỉ còn một mức xám đậm hay nhạt."><figcaption>Hình 6.8. Ảnh màu và ảnh xám tương ứng (hình minh hoạ vẽ bằng các điểm ảnh, thay cho ảnh chụp trong SGK)</figcaption></figure>
+
+<h3>Biểu diễn ảnh bitmap</h3>
+<p>Ảnh bitmap nguyên gốc được lưu vào các tệp có phần mở rộng là <b>.bmp</b>.</p>
+<p>Lưu ảnh theo thông tin của từng điểm ảnh rất tốn bộ nhớ. Có hai cách giải quyết vấn đề này: hoặc <b>nén tệp</b>, lúc xem thì giải nén mà không gây mất mát chất lượng; hoặc <b>giảm bớt một phần thông tin</b>, chịu mất mát một phần chất lượng. Sau đây là một số định dạng ảnh phổ biến thường được dùng trong các ứng dụng trên web:</p>
+<ul>
+  <li><b>“.jpeg”</b>: là ảnh đã được nén có mất mát chất lượng nhưng có tệp dung lượng khá nhỏ, tốn ít thời gian truyền và không gian lưu trữ.</li>
+  <li><b>“.png”</b>: có độ nén tốt, không mất mát chất lượng, có thể có nền trong suốt để chồng ảnh mà không che ảnh dưới nền.</li>
+</ul>
+<p>Việc số hoá hình ảnh có thể thực hiện bằng các thiết bị số như máy ảnh số, máy quét, điện thoại thông minh,...</p>
+<div class="bang"><table>
+  <tr><th>Loại ảnh</th><th>Độ sâu màu</th><th>Số màu (sắc độ)</th></tr>
+  <tr><td>Ảnh đen trắng</td><td>1 bit</td><td>2 (đen, trắng)</td></tr>
+  <tr><td>Ảnh xám thông dụng</td><td>8 bit</td><td>256 mức xám</td></tr>
+  <tr><td>Ảnh màu RGB thông dụng</td><td>24 bit (8 bit cho mỗi màu cơ bản)</td><td>256<sup>3</sup> ≈ 16,7 triệu</td></tr>
+</table></div>
+<div class="chu-y"><ul>
+  <li>Lượng dữ liệu của ảnh bitmap chưa nén = số điểm ảnh × độ sâu màu. Ví dụ ảnh màu 24 bit kích thước 640 × 480 điểm ảnh cần 640 × 480 × 24 bit = 7 372 800 bit = 921 600 byte = 900 KB (1 KB = 1024 byte).</li>
+  <li>Mã màu 0 là <b>không có màu đó</b> (tối), 255 là đậm nhất. Vì vậy (0, 0, 0) là đen, còn (255, 255, 255) là trắng – đừng nhầm ngược lại.</li>
+</ul></div>
+<div class="ghi-nho"><ul>
+  <li>Ảnh màu thông dụng trong máy tính là ảnh theo hệ RGB. Mỗi điểm ảnh được mã hoá bởi 24 bit, mỗi màu cơ bản sử dụng 8 bit để mô tả sắc độ từ 0 (đen) đến 255 (màu đậm nhất).</li>
+  <li>Ảnh xám thông dụng có độ sâu màu 8 bit, cho 256 sắc độ xám khác nhau.</li>
+  <li>Có nhiều định dạng tệp hình ảnh khác nhau. Mỗi định dạng có mức lưu trữ và hiệu ứng thể hiện khác nhau.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> 1. Hình ảnh hiển thị trên màn hình máy tính sử dụng hệ màu nào?<br>A. Đỏ – Lam – Vàng (RBY). &nbsp; B. Đỏ – Lục – Lam (RGB). &nbsp; C. Xanh lơ – Hồng sẫm – Vàng (CMY). &nbsp; D. Xanh lơ – Hồng sẫm – Vàng – Đen (CMYK).<br>2. Điều nào sai khi nói về ảnh định dạng “.jpeg”?<br>A. Kích thước tệp nhỏ, giảm được chi phí lưu trữ.<br>B. Kích thước tệp nhỏ nên khi dùng với web tải về nhanh hơn.<br>C. Tuy kích thước giảm đáng kể so với ảnh bitmap nhưng chất lượng ảnh đủ tốt.<br>D. Công nghệ web không dùng được với các định dạng ảnh khác với “.jpeg”.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. <b>B.</b> Màn hình máy tính tạo màu từ ba màu cơ bản Đỏ – Lục – Lam (RGB).</p>
+<p>2. <b>D.</b> Web dùng được nhiều định dạng ảnh khác, ví dụ “.png”. Các ý A, B, C đều đúng với ảnh “.jpeg”.</p></details>
+
+<h2>3. Luyện tập</h2>
+<ol>
+  <li>Có một bảng quảng cáo LED như trong Hình 6.9. Nếu coi mỗi vị trí đặt bóng LED tương ứng với một điểm ảnh thì độ sâu màu của ảnh này là bao nhiêu?</li>
+  <li>Nhạc CD có tốc độ bit là 1411 Kb/s. Hãy ước tính một đĩa nhạc CD có dung lượng 650 MB có thể nghe được bao lâu.</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin10-h06-9.svg" width="520" height="280" alt="Bảng đèn LED nền đen gồm nhiều bóng tròn nhỏ xếp thành lưới; các bóng đang sáng xếp thành chữ LED, các bóng còn lại đang tắt."><figcaption>Hình 6.9. Bảng quảng cáo đèn LED</figcaption></figure>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Mỗi bóng LED chỉ có 2 trạng thái: sáng hoặc tắt, tức là 2 mức = 2<sup>1</sup>. Vậy độ sâu màu của ảnh là <b>1 bit</b> (giống ảnh đen trắng).</p>
+<p>2. 650 MB = 650 × 1024 × 1024 × 8 = 5 452 595 200 bit. Mỗi giây nhạc cần khoảng 1411 nghìn bit, nên thời gian nghe ≈ 5 452 595 200 : 1 411 000 ≈ 3860 giây ≈ 64 phút. (Nếu lấy 1 Kb = 1024 bit thì được khoảng 63 phút.) Vậy đĩa CD nghe được <b>khoảng hơn 1 giờ</b>.</p></details>
+
+<h2>4. Vận dụng</h2>
+<ol>
+  <li>Có nhiều website cung cấp dịch vụ nhạc số. Một số trang cho phép tải nhạc về máy. Khi tải nhạc thường có gợi ý lựa chọn 128 Kbps, 320 Kbps hay Lossless (Hình 6.10). Em hãy giải thích ý nghĩa của những lựa chọn đó.</li>
+  <li>Sử dụng phần mềm Paint có sẵn trong Windows mở một hình, sau đó chọn lệnh Save As. Phần mềm sẽ hỏi lưu ảnh dưới định dạng nào trong các định dạng “.png”, “.jpeg”, “.bmp” và “.gif”. Hãy lưu tệp với bốn định dạng trong cùng một thư mục và so sánh độ lớn của các tệp.</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin10-h06-10.svg" width="520" height="290" alt="Hộp thoại tải nhạc: Bạn đang muốn tải bài hát Trở về dòng sông tuổi thơ, vui lòng chọn chất lượng mong muốn; ba nút: Tiêu chuẩn – 128 Kbps (FREE), Chất lượng cao – 320 Kbps (VIP), Chất lượng cao – Lossless (VIP)."><figcaption>Hình 6.10. Lựa chọn tải nhạc</figcaption></figure>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. 128 Kbps và 320 Kbps là tốc độ bit: mỗi giây nhạc được lưu bằng khoảng 128 nghìn bit hoặc 320 nghìn bit. Cả hai đều là dạng nén có bỏ bớt thông tin (như Mp3).</p>
+<ul>
+  <li><b>128 Kbps</b>: bỏ bớt nhiều thông tin hơn, tệp nhỏ nhất, chất lượng “tiêu chuẩn”.</li>
+  <li><b>320 Kbps</b>: bỏ bớt ít thông tin hơn, tệp lớn gấp 2,5 lần tệp 128 Kbps, chất lượng cao hơn.</li>
+  <li><b>Lossless</b>: nén không mất mát, giữ nguyên chất lượng của bản gốc nhưng tệp lớn nhất.</li>
+</ul>
+<p>2. Kết quả thường gặp: tệp “.bmp” lớn nhất (lưu nguyên thông tin từng điểm ảnh, không nén); tệp “.png” nhỏ hơn “.bmp” mà không mất chất lượng; tệp “.jpeg” thường nhỏ nhất với ảnh chụp (nén có mất mát); tệp “.gif” chỉ lưu được 256 màu nên cũng nhỏ nhưng ảnh chụp có thể bị loang màu. Kết quả cụ thể phụ thuộc vào hình em chọn.</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Ba bước của phương pháp PCM là gì?</li>
+  <li>Chu kì lấy mẫu là gì? Muốn âm thanh số trung thực hơn thì cần thay đổi chu kì lấy mẫu và thang lấy mẫu như thế nào?</li>
+  <li>Mạch ADC và mạch DAC khác nhau ở điểm nào?</li>
+  <li>Một đoạn âm thanh được số hoá với 8000 mẫu mỗi giây, mỗi mẫu 8 bit, một kênh. Tốc độ bit là bao nhiêu?</li>
+  <li>Độ sâu màu là gì? Ảnh màu thông dụng, ảnh xám thông dụng, ảnh đen trắng có độ sâu màu bao nhiêu?</li>
+  <li>Các mã màu (255, 0, 0), (0, 0, 0), (255, 255, 255) ứng với màu gì?</li>
+  <li>Ảnh “.jpeg” và ảnh “.png” khác nhau ở điểm nào?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Lấy mẫu; biểu diễn giá trị mẫu (quy đổi biên độ theo thang và làm tròn); biểu diễn âm thanh (ghi lại dãy giá trị mẫu).</li>
+  <li>Là khoảng thời gian giữa hai lần lấy mẫu. Cần chu kì lấy mẫu nhỏ hơn và thang lấy mẫu chi tiết hơn (nhiều mức hơn); khi đó dữ liệu cũng nhiều hơn.</li>
+  <li>ADC chuyển tín hiệu tương tự sang tín hiệu số (khi ghi âm); DAC tạo lại tín hiệu tương tự từ tín hiệu số (khi phát ra loa, tai nghe).</li>
+  <li>8000 × 8 = 64 000 bit mỗi giây.</li>
+  <li>Là số bit cần thiết để mã hoá thông tin màu của một điểm ảnh. Ảnh màu thông dụng: 24 bit; ảnh xám thông dụng: 8 bit; ảnh đen trắng: 1 bit.</li>
+  <li>Đỏ; đen; trắng.</li>
+  <li>“.jpeg” nén có mất mát chất lượng, tệp khá nhỏ; “.png” nén không mất mát chất lượng và có thể có nền trong suốt.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai05.html">← Bài 5. Dữ liệu lôgic</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 6 ›</a>
+  <span></span>
+</nav>
+</main>
+</body>
+</html>
