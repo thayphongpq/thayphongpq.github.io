@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong lôgic, mệnh đề là gì?
+A. Một câu hỏi cần được trả lời
+*B. Một khẳng định có tính chất hoặc đúng hoặc sai
+C. Một dãy bit bất kì trong bộ nhớ máy tính
+D. Một câu ra lệnh cho máy tính thực hiện
+Lời giải: Mệnh đề là một khẳng định có tính chất hoặc đúng hoặc sai. Câu hỏi, câu ra lệnh không khẳng định điều gì đúng hay sai nên không phải là mệnh đề.
+
+Câu 2. Trong đại số lôgic, để ngắn gọn, các giá trị lôgic "Đúng" và "Sai" thường được biểu diễn tương ứng bởi
+*A. 1 và 0
+B. 0 và 1
+C. 1 và 2
+D. 1 và −1
+Lời giải: Người ta thường biểu diễn giá trị lôgic "Đúng" là 1 và "Sai" là 0.
+
+Câu 3. Phép toán lôgic AND còn được gọi là
+A. phép cộng lôgic
+B. phép phủ định
+*C. phép nhân lôgic
+D. phép cộng loại trừ lôgic
+Lời giải: AND là phép nhân lôgic; OR là phép cộng lôgic; XOR là cộng loại trừ lôgic; NOT là phép phủ định.
+
+Câu 4. Tên phép toán lôgic XOR là viết tắt của cụm từ tiếng Anh nào?
+A. eXtra OR
+B. eXact OR
+C. eXtended OR
+*D. eXclusive OR
+Lời giải: XOR là viết tắt của eXclusive OR, nghĩa là cộng loại trừ lôgic.
+
+Câu 5. Trong bốn phép toán lôgic AND, OR, XOR, NOT, phép toán nào chỉ thực hiện trên một đại lượng lôgic?
+*A. NOT
+B. AND
+C. OR
+D. XOR
+Lời giải: NOT p là phép phủ định, chỉ cần một đại lượng p. Các phép AND, OR, XOR đều ghép hai đại lượng p và q.
+
+Câu 6. Mệnh đề NOT p có giá trị đúng khi nào?
+A. Khi p đúng
+B. Luôn luôn đúng, dù p đúng hay sai
+*C. Khi p sai
+D. Luôn luôn sai, dù p đúng hay sai
+Lời giải: NOT p là phủ định của p: cho giá trị đúng nếu p sai và cho giá trị sai nếu p đúng.
+
+Câu 7. Nhà toán học người Anh nào đã xây dựng nên đại số lôgic, trong đó có các phép toán liên quan đến các yếu tố "đúng", "sai"?
+A. Blaise Pascal
+*B. George Boole
+C. Alan Turing
+D. John von Neumann
+Lời giải: George Boole (1815 – 1864), nhà toán học người Anh, đã xây dựng nên đại số lôgic.
+
+Câu 8. Để biểu diễn một dữ liệu lôgic trong máy tính, cần ít nhất bao nhiêu?
+A. 1 byte
+B. 2 bit
+C. 2 byte
+*D. 1 bit
+Lời giải: Dữ liệu lôgic chỉ có hai giá trị đối lập nên chỉ cần 1 bit: bit 1 cho giá trị đúng, bit 0 cho giá trị sai.
+
+Câu 9. Đại lượng lôgic là
+A. đại lượng chỉ nhận giá trị là các số nguyên dương
+*B. đại lượng chỉ nhận giá trị là giá trị lôgic
+C. đại lượng nhận giá trị là một kí tự bất kì
+D. đại lượng nhận giá trị là một số thực bất kì
+Lời giải: Đại lượng lôgic là đại lượng chỉ nhận giá trị là giá trị lôgic ("Đúng" hoặc "Sai").
+
+Câu 10. Câu nào sau đây là một mệnh đề?
+A. Bạn tên là gì?
+B. Hãy mở sách ra!
+*C. Số 15 chia hết cho 3.
+D. Ôi, hôm nay trời đẹp quá!
+Lời giải: "Số 15 chia hết cho 3" là một khẳng định có tính đúng sai (ở đây là đúng) nên là mệnh đề. Câu hỏi, câu cầu khiến, câu cảm thán không phải là mệnh đề.
+
+Câu 11. Mệnh đề nào sau đây là mệnh đề sai?
+A. Hà Nội là Thủ đô của Việt Nam.
+B. 2 × 3 = 6
+C. 5 > 3
+*D. 9 là số nguyên tố.
+Lời giải: 9 = 3 × 3 nên 9 không phải là số nguyên tố; "9 là số nguyên tố" là mệnh đề sai. Ba mệnh đề còn lại đều đúng.
+
+Câu 12. Kết quả của phép toán 1 XOR 1 là
+*A. 0
+B. 1
+C. 10
+D. 2
+Lời giải: p XOR q chỉ đúng khi p và q có giá trị khác nhau. Hai giá trị ở đây giống nhau (đều bằng 1) nên 1 XOR 1 = 0. Kết quả 10 là của phép cộng số học 1 + 1 trong hệ nhị phân, không phải phép toán lôgic.
+
+Câu 13. Với p = 1 và q = 0, biểu thức nào sau đây có giá trị bằng 0?
+A. p OR q
+*B. p AND q
+C. p XOR q
+D. NOT q
+Lời giải: 1 AND 0 = 0. Còn 1 OR 0 = 1; 1 XOR 0 = 1; NOT 0 = 1.
+
+Câu 14. Cho p là một mệnh đề đúng, còn q là một mệnh đề chưa biết đúng hay sai. Mệnh đề nào sau đây chắc chắn đúng?
+A. p AND q
+B. p XOR q
+*C. p OR q
+D. NOT p
+Lời giải: p OR q đúng khi ít nhất một trong p hoặc q đúng; p đã đúng nên p OR q chắc chắn đúng. p AND q và p XOR q còn phụ thuộc vào q; NOT p thì sai.
+
+Câu 15. Theo sách giáo khoa, trong một biểu thức lôgic không có dấu ngoặc, phép toán nào được thực hiện trước?
+A. Phép AND
+B. Phép OR
+C. Phép toán nào đứng bên phải nhất
+*D. Phép NOT
+Lời giải: Nếu không có dấu ngoặc thì phép phủ định (NOT) được thực hiện trước; các phép AND và OR có độ ưu tiên ngang nhau, thực hiện tuần tự từ trái sang phải.
+
+Câu 16. Cho mệnh đề p là "Hùng khéo tay", q là "Hùng chăm chỉ". Mệnh đề "p AND NOT q" được diễn giải bằng lời là
+*A. Hùng khéo tay nhưng không chăm chỉ.
+B. Hùng không khéo tay nhưng chăm chỉ.
+C. Hùng khéo tay hoặc không chăm chỉ.
+D. Hùng không khéo tay và không chăm chỉ.
+Lời giải: NOT q là "Hùng không chăm chỉ"; ghép với p bằng AND (và) được "Hùng khéo tay và không chăm chỉ", tức là "Hùng khéo tay nhưng không chăm chỉ".
+
+Câu 17. Thông tin nào sau đây KHÔNG thể quy về kiểu lôgic?
+A. Công tắc đèn đang bật hay tắt
+*B. Chiều cao của một học sinh tính bằng xăng-ti-mét
+C. Học sinh có mặt hay vắng mặt
+D. Cửa lớp đang đóng hay mở
+Lời giải: Dữ liệu lôgic chỉ có hai trạng thái đối lập (bật/tắt, có mặt/vắng mặt, đóng/mở). Chiều cao nhận rất nhiều giá trị số khác nhau nên là dữ liệu số, không quy về kiểu lôgic được.
+
+Câu 18. Sách giáo khoa cho biết ngôn ngữ lập trình Python có quy ước riêng khi dùng một số để thể hiện giá trị lôgic. Theo quy ước đó, số nào thể hiện giá trị "Sai"?
+A. Số 1
+B. Số −1
+*C. Số 0
+D. Mọi số âm
+Lời giải: Python coi số 0 thể hiện giá trị "Sai", còn một số bất kì khác 0 (kể cả số âm) thể hiện giá trị "Đúng".
+
+Câu 19. Bộ giá trị nào sau đây của p, q, r làm cho biểu thức p AND (q OR r) có giá trị bằng 1?
+A. p = 0, q = 1, r = 1
+B. p = 1, q = 0, r = 0
+C. p = 0, q = 0, r = 1
+*D. p = 1, q = 0, r = 1
+Lời giải: Tính trong ngoặc trước. Với p = 1, q = 0, r = 1: 1 AND (0 OR 1) = 1 AND 1 = 1. Hai bộ có p = 0 cho kết quả 0 vì 0 AND bất kì giá trị nào cũng bằng 0; bộ p = 1, q = 0, r = 0 cho 1 AND (0 OR 0) = 1 AND 0 = 0.
+
+Câu 20. Thực hiện phép toán OR trên từng cặp bit tương ứng của hai dãy bit 1100 và 1010, ta được dãy bit nào?
+*A. 1110
+B. 1000
+C. 0110
+D. 10110
+Lời giải: Tính từng cột: 1 OR 1 = 1; 1 OR 0 = 1; 0 OR 1 = 1; 0 OR 0 = 0, được 1110. Dãy 1000 là kết quả của AND, 0110 là kết quả của XOR, còn 10110 là tổng số học 1100 + 1010 trong hệ nhị phân.
+
+Câu 21. Thực hiện phép toán AND trên từng cặp bit tương ứng của hai byte 10110101 và 11001100, ta được byte nào?
+A. 11111101
+*B. 10000100
+C. 01111001
+D. 10110101
+Lời giải: Mỗi cột chỉ cho 1 khi cả hai bit cùng bằng 1. Hai byte cùng có bit 1 ở cột thứ nhất và cột thứ sáu (tính từ trái sang) nên kết quả là 10000100. Byte 11111101 là kết quả của OR, 01111001 là kết quả của XOR.
+
+Câu 22. Thực hiện phép toán NOT trên từng bit của byte 01101001, ta được byte nào?
+A. 01101001
+B. 10010111
+*C. 10010110
+D. 11101001
+Lời giải: NOT đổi mỗi bit 0 thành 1 và mỗi bit 1 thành 0: 01101001 thành 10010110.
+
+Câu 23. Trong một mạch điện, hai công tắc K1 và K2 được mắc nối tiếp với nhau và nối tiếp với một bóng đèn. Quy ước: công tắc đóng là 1, công tắc mở là 0; đèn sáng là 1, đèn tắt là 0. Giá trị lôgic của đèn được tính bằng biểu thức nào?
+A. K1 OR K2
+B. K1 XOR K2
+C. NOT K1
+*D. K1 AND K2
+Lời giải: Mạch nối tiếp chỉ có dòng điện khi cả hai công tắc cùng đóng, tức là đèn bằng 1 chỉ khi K1 = 1 và K2 = 1. Đó là phép AND: Đèn = K1 AND K2.
+
+Câu 24. Trong mặt phẳng toạ độ Oxy, gọi p là mệnh đề (|x| ≤ 1) và q là mệnh đề (|y| ≤ 1). Điểm có toạ độ (x; y) nào sau đây làm cho mệnh đề p AND q đúng?
+*A. (0,5; −1)
+B. (1,5; 0)
+C. (0; −2)
+D. (2; 2)
+Lời giải: p AND q đúng khi cả |x| ≤ 1 và |y| ≤ 1 (điểm thuộc hình vuông tâm O, cạnh 2). Điểm (0,5; −1) có |x| = 0,5 ≤ 1 và |y| = 1 ≤ 1 nên thoả mãn. Điểm (1,5; 0) có |x| > 1; điểm (0; −2) có |y| > 1; điểm (2; 2) vi phạm cả hai.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bản tin dự báo thời tiết cho biết: "Ngày mai trời lạnh và có mưa". Gọi p là mệnh đề "Ngày mai trời lạnh", q là mệnh đề "Ngày mai trời có mưa".
+a) Nội dung dự báo có thể viết thành biểu thức lôgic p AND q. (Đ)
+b) Nếu ngày mai trời lạnh nhưng không mưa thì dự báo là đúng. (S)
+c) Trong bốn trường hợp có thể xảy ra về giá trị đúng, sai của p và q, dự báo chỉ đúng ở một trường hợp. (Đ)
+d) Nếu ngày mai trời không lạnh và không mưa thì mệnh đề NOT p có giá trị sai. (S)
+Lời giải: a) Hai mệnh đề được ghép bằng liên từ "và" nên dự báo là p AND q. b) Khi đó p đúng, q sai nên p AND q sai. c) p AND q chỉ đúng khi cả p và q đều đúng, tức là chỉ một trong bốn trường hợp. d) Trời không lạnh nghĩa là p sai, nên NOT p đúng.
+
+Câu 2. Trong một mạch điện, hai công tắc K1 và K2 được mắc song song với nhau, rồi cả cụm đó mắc nối tiếp với một bóng đèn và nguồn điện. Quy ước: công tắc đóng là 1, công tắc mở là 0; đèn sáng là 1, đèn tắt là 0.
+a) Giá trị lôgic của đèn bằng K1 OR K2. (Đ)
+b) Khi K1 đóng còn K2 mở thì đèn tắt. (S)
+c) Đèn chỉ tắt khi cả hai công tắc cùng mở. (Đ)
+d) Khi cả hai công tắc cùng đóng thì giá trị lôgic của đèn bằng 0. (S)
+Lời giải: Mắc song song thì chỉ cần ít nhất một công tắc đóng là có dòng điện qua đèn, nên Đèn = K1 OR K2. b) 1 OR 0 = 1, đèn sáng. c) 0 OR 0 = 0 là trường hợp duy nhất đèn tắt. d) 1 OR 1 = 1, đèn sáng.
+
+Câu 3. Cho hai byte A = 11110000 và B = 10101010. Các phép toán lôgic được thực hiện trên từng cặp bit tương ứng của hai byte.
+a) A AND B = 10100000. (Đ)
+b) A OR B = 11111111. (S)
+c) A XOR B = 01010101. (S)
+d) NOT A = 00001111. (Đ)
+Lời giải: Tính từng cột. a) AND: 1111 với 1010 được 1010; 0000 với 1010 được 0000, kết quả 10100000. b) OR: 1111 với 1010 được 1111; 0000 với 1010 được 1010, kết quả đúng là 11111010. c) XOR: 1111 với 1010 được 0101; 0000 với 1010 được 1010, kết quả đúng là 01011010. d) NOT đảo từng bit của 11110000 được 00001111.
+
+Câu 4. Cho p là một đại lượng lôgic bất kì (p có thể bằng 1 hoặc bằng 0).
+a) Biểu thức p AND NOT p luôn có giá trị bằng 0. (Đ)
+b) Biểu thức p OR NOT p luôn có giá trị bằng 1. (Đ)
+c) Biểu thức p XOR 0 luôn có giá trị bằng p. (Đ)
+d) Biểu thức NOT (NOT p) luôn có giá trị ngược với giá trị của p. (S)
+Lời giải: p và NOT p luôn có giá trị ngược nhau (một giá trị 1, một giá trị 0). a) AND chỉ bằng 1 khi cả hai cùng bằng 1 nên luôn được 0. b) OR bằng 1 khi có ít nhất một giá trị 1 nên luôn được 1. c) XOR chỉ bằng 1 khi hai giá trị khác nhau: 1 XOR 0 = 1, 0 XOR 0 = 0, nên p XOR 0 luôn bằng p. d) Phủ định hai lần thì trở lại giá trị ban đầu: NOT (NOT p) = p.
