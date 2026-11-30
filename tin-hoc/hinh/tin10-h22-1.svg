@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 272" width="520" height="272" font-family="Segoe UI, Arial, sans-serif">
+  <title>Minh hoạ: danh sách B và chỉ số của các phần tử</title>
+  <rect width="520" height="272" fill="#fbf8f1"/>
+  <text x="260" y="34" font-family="Consolas, monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#17283b">B = [1.5, 2, "Python", "List", 0]</text>
+  <text x="35" y="64" font-size="13" fill="#0b7a75">Chỉ số: bắt đầu từ 0, đến len(B) − 1 = 4</text>
+  <!-- chỉ số -->
+  <g font-size="15" font-weight="700" fill="#0b7a75" text-anchor="middle">
+    <text x="80" y="86">0</text><text x="170" y="86">1</text><text x="260" y="86">2</text><text x="350" y="86">3</text><text x="440" y="86">4</text>
+  </g>
+  <!-- các ô -->
+  <g fill="#fff" stroke="#0b7a75" stroke-width="2">
+    <rect x="35" y="94" width="90" height="48"/><rect x="125" y="94" width="90" height="48"/><rect x="215" y="94" width="90" height="48"/><rect x="305" y="94" width="90" height="48"/><rect x="395" y="94" width="90" height="48"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="15" fill="#17283b" text-anchor="middle">
+    <text x="80" y="123">1.5</text><text x="170" y="123">2</text><text x="260" y="123">"Python"</text><text x="350" y="123">"List"</text><text x="440" y="123">0</text>
+  </g>
+  <!-- ví dụ -->
+  <rect x="35" y="158" width="450" height="100" rx="8" fill="#dcf1ef" stroke="#0b7a75"/>
+  <g font-family="Consolas, monospace" font-size="14" fill="#17283b">
+    <text x="50" y="184">B[0]  → 1.5</text><text x="270" y="184">B[2]   → 'Python'</text>
+    <text x="50" y="210">B[4]  → 0</text><text x="270" y="210">len(B) → 5</text>
+  </g>
+  <text x="50" y="238" font-size="14" fill="#b42318"><tspan font-family="Consolas, monospace">B[5]</tspan> → lỗi IndexError (không có chỉ số 5)</text>
+</svg>

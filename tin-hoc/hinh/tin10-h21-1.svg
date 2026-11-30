@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 21.1. Sơ đồ khối của lệnh lặp while</title>
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17283b"/></marker></defs>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <!-- Đi vào -->
+  <line x1="170" y1="12" x2="170" y2="68" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <!-- Hình thoi điều kiện -->
+  <polygon points="170,70 275,130 170,190 65,130" fill="#0b7a75" stroke="#075955" stroke-width="2"/>
+  <text x="170" y="136" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="600">&lt;Điều kiện&gt;</text>
+  <!-- Nhánh Đúng -->
+  <line x1="275" y1="130" x2="333" y2="130" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <text x="282" y="121" font-size="15" fill="#0b7a75" font-weight="700">Đúng</text>
+  <rect x="335" y="105" width="140" height="50" rx="6" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <text x="405" y="136" font-size="16" text-anchor="middle" fill="#17283b">Khối lệnh</text>
+  <!-- Quay lại kiểm tra điều kiện -->
+  <polyline points="475,130 500,130 500,42 174,42" fill="none" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <text x="340" y="32" font-size="13" text-anchor="middle" fill="#5b6877">quay lại kiểm tra điều kiện</text>
+  <!-- Nhánh Sai -->
+  <line x1="170" y1="190" x2="170" y2="250" stroke="#17283b" stroke-width="2" marker-end="url(#m)"/>
+  <text x="182" y="225" font-size="15" fill="#b42318" font-weight="700">Sai</text>
+  <text x="170" y="276" font-size="13" text-anchor="middle" fill="#5b6877">kết thúc lệnh while, thực hiện lệnh tiếp theo</text>
+</svg>
