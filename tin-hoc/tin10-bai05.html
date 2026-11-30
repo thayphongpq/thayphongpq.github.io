@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 5. Dữ liệu lôgic – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 1. Máy tính và xã hội tri thức</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 5</small>Dữ liệu lôgic</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 24–27.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết được giá trị chân lí và các phép toán lôgic AND, OR, XOR, NOT.</li>
+  <li>Biết được biểu diễn dữ liệu lôgic.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Việc thiết kế các mạch điện tử của máy tính có liên quan đến lôgic toán mà người có đóng góp nhiều nhất cho ngành Toán học này là nhà toán học người Anh <b>George Boole</b> (1815 – 1864). Ông đã xây dựng nên <b>đại số lôgic</b>, trong đó có các phép toán liên quan đến các yếu tố “đúng”, “sai”. Vậy phép toán trên các yếu tố “đúng”, “sai” là các phép toán nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Đó là các <b>phép toán lôgic</b>. Bốn phép toán quan trọng nhất là AND (và – phép nhân lôgic), OR (hoặc – phép cộng lôgic), XOR (hoặc loại trừ – cộng loại trừ lôgic) và NOT (phủ định).</p></details></div>
+<p class="trang-sgk">Hình 5.1 trong SGK là ảnh chân dung George Boole.</p>
+
+<h2>1. Các giá trị chân lí và các phép toán lôgic</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Đúng hay sai?</b> Dự báo thời tiết cho biết “Ngày mai trời lạnh và có mưa”. Thực tế thì không phải khi nào dự báo thời tiết cũng đúng. Có bốn trường hợp có thể xảy ra như Bảng 5.1, trường hợp nào dự báo là đúng? Trường hợp nào dự báo là sai?
+<div class="bang"><table>
+  <tr><th>Ngày mai trời lạnh</th><th>Ngày mai trời có mưa</th><th>Dự báo</th></tr>
+  <tr><td>Đúng</td><td>Đúng</td><td>?</td></tr>
+  <tr><td>Đúng</td><td>Sai</td><td>?</td></tr>
+  <tr><td>Sai</td><td>Đúng</td><td>?</td></tr>
+  <tr><td>Sai</td><td>Sai</td><td>?</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng 5.1. Các trường hợp dự báo</p>
+<details class="goi-y"><summary>Đáp án</summary><p>Cột Dự báo lần lượt là: <b>Đúng, Sai, Sai, Sai</b>. Nếu “ngày mai trời lạnh” là đúng <b>và</b> “ngày mai trời có mưa” là đúng thì dự báo thời tiết là đúng. Như vậy chỉ trường hợp thứ nhất là đúng, còn tất cả các trường hợp khác đều sai.</p></details></div>
+
+<h3>a) Lôgic mệnh đề</h3>
+<p><b>Mệnh đề</b> là một khẳng định có tính chất hoặc đúng hoặc sai. Ví dụ “Hà Nội là Thủ đô của Việt Nam” là một mệnh đề đúng, còn “9 là số nguyên tố” là một mệnh đề sai.</p>
+<p>Các giá trị “Đúng” hay “Sai” chính là <b>giá trị chân lí</b> (giá trị lôgic) của mệnh đề mà nó thể hiện. <b>Đại lượng lôgic</b> là đại lượng chỉ nhận giá trị là giá trị lôgic. Để ngắn gọn, người ta thường biểu diễn các giá trị lôgic “Đúng” và “Sai” tương ứng là <b>1</b> và <b>0</b>.</p>
+<p>Trong toán học, các biểu thức so sánh đều là các mệnh đề. Ví dụ “3 &gt; 5” là mệnh đề sai; “2 × 3 = 6” là mệnh đề đúng.</p>
+<p>Trong các ngôn ngữ lập trình, các biến hay các hàm cũng có thể mang giá trị lôgic.</p>
+<div class="chu-y"><ul>
+  <li>Câu hỏi (“Mấy giờ rồi?”), câu cầu khiến (“Hãy mở cửa ra!”) không khẳng định điều gì đúng hay sai nên <b>không phải</b> là mệnh đề.</li>
+  <li>Mệnh đề sai vẫn là mệnh đề: “9 là số nguyên tố” là mệnh đề, có giá trị chân lí là Sai (0).</li>
+</ul></div>
+
+<h3>b) Các phép toán lôgic cơ bản</h3>
+<p>Từ ví dụ về dự báo thời tiết ta thấy, nếu ghép hai mệnh đề bằng liên từ “VÀ” thì được một mệnh đề mới và có thể “tính” được giá trị Đúng/Sai của mệnh đề mới từ giá trị lôgic của hai mệnh đề thành phần. “VÀ” có thể coi là một phép toán lôgic.</p>
+<p>Bốn phép toán lôgic quan trọng nhất là:</p>
+<ul>
+  <li><b>AND</b> – phép nhân lôgic;</li>
+  <li><b>OR</b> – phép cộng lôgic;</li>
+  <li><b>XOR</b> (viết tắt của e<b>X</b>clusive <b>OR</b>) – cộng loại trừ lôgic;</li>
+  <li><b>NOT</b> – phép phủ định.</li>
+</ul>
+<p>Giá trị lôgic của mệnh đề là kết quả của các phép toán được cho trong Bảng 5.2 (bảng chân lí):</p>
+<div class="bang"><table>
+  <tr><th>p</th><th>q</th><th>p AND q</th><th>p OR q</th><th>p XOR q</th><th>NOT p</th></tr>
+  <tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+  <tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+  <tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+  <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng 5.2. Các phép toán lôgic</p>
+<p>Như vậy:</p>
+<ul>
+  <li><b>p AND q</b> (đọc là <i>p và q</i>) là mệnh đề có giá trị đúng nếu cả p và q đều đúng;</li>
+  <li><b>p OR q</b> (đọc là <i>p hoặc q</i>) là mệnh đề có giá trị sai khi cả p và q đều sai;</li>
+  <li><b>p XOR q</b> là mệnh đề có giá trị sai khi p và q có giá trị như nhau;</li>
+  <li><b>NOT p</b> (đọc là <i>phủ định của p</i>) là mệnh đề có giá trị sai khi p đúng.</li>
+</ul>
+<p><b>Biểu thức lôgic</b> là một dãy các đại lượng lôgic được nối với nhau bằng các phép toán lôgic, có thể có dấu ngoặc để chỉ định thứ tự ưu tiên thực hiện các phép toán. Ví dụ về các biểu thức lôgic:</p>
+<ul>
+  <li>p AND (q OR r).</li>
+  <li>Giả sử p là mệnh đề (|x| ≤ 1), q là mệnh đề (|y| ≤ 1). Khi đó p AND q chính là tập tất cả các điểm có toạ độ (x, y) thuộc hình vuông được biểu diễn trong Hình 5.2.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin10-h05-2.svg" width="520" height="330" alt="Hệ trục toạ độ Oxy; hình vuông tô màu có tâm O, cạnh bằng 2, cắt trục x tại −1 và 1, cắt trục y tại −1 và 1. Phần tô màu là các điểm thoả mãn p AND q với p là |x| ≤ 1, q là |y| ≤ 1."><figcaption>Hình 5.2. Hình vuông trong mặt phẳng toạ độ</figcaption></figure>
+<p><b>Thứ tự thực hiện các phép toán</b> trong một biểu thức lôgic:</p>
+<ol>
+  <li>Phép toán đặt trong <b>dấu ngoặc</b> có độ ưu tiên cao nhất.</li>
+  <li>Nếu không có dấu ngoặc thì <b>phép phủ định</b> (NOT) được thực hiện trước.</li>
+  <li>Các phép toán lôgic <b>AND</b> và <b>OR</b> có độ ưu tiên ngang nhau, được thực hiện tuần tự <b>từ trái sang phải</b>.</li>
+</ol>
+<p>Ví dụ với p = 1, q = 0, r = 1: p AND (q OR r) = 1 AND (0 OR 1) = 1 AND 1 = 1; còn p AND NOT q = 1 AND (NOT 0) = 1 AND 1 = 1.</p>
+<div class="chu-y"><ul>
+  <li>Quy ước “AND và OR ngang nhau, tính từ trái sang phải” là quy ước của SGK cho bài này. Ở một số ngôn ngữ lập trình (trong đó có Python mà em sẽ học ở Chủ đề 5), phép “và” lại được tính trước phép “hoặc”. Vì vậy khi viết biểu thức có cả AND và OR, em nên <b>dùng dấu ngoặc</b> để không ai hiểu nhầm.</li>
+  <li>Đừng nhầm OR với XOR: 1 OR 1 = 1 nhưng 1 XOR 1 = 0.</li>
+</ul></div>
+<p>Kết quả của các phép toán trong Bảng 5.2 chỉ phụ thuộc vào giá trị lôgic (tương ứng với giá trị 1 hoặc 0) của các mệnh đề mà không phụ thuộc vào nội dung câu chữ cụ thể của chúng. Do vậy, các phép toán lôgic nêu trên có thể coi là các phép toán lôgic trên các bit (gọi tắt là <b>các phép toán trên bit</b>). Ví dụ: 1 AND 0 = 0; 1 OR 0 = 1, …</p>
+<p>Các phép toán lôgic cũng được <b>mở rộng cho các dãy bit</b>. Ví dụ, phép cộng lôgic 2 byte sẽ cộng từng cặp bit tương ứng của 2 byte đó như trong ví dụ Hình 5.3.</p>
+<figure class="hinh"><img src="hinh/tin10-h05-3.svg" width="520" height="230" alt="Phép OR hai dãy 8 bit theo từng cột: 10010011 OR 00100010 cho kết quả 10110011."><figcaption>Hình 5.3. Cộng lôgic hai dãy bit</figcaption></figure>
+<p>Làm tương tự với các phép toán khác trên hai dãy bit của Hình 5.3 (tính riêng từng cột, <b>không có nhớ</b> sang cột bên cạnh):</p>
+<div class="bang"><table>
+  <tr><th>Phép toán</th><th>Dãy bit thứ nhất</th><th>Dãy bit thứ hai</th><th>Kết quả</th></tr>
+  <tr><td>OR</td><td><code>10010011</code></td><td><code>00100010</code></td><td><code>10110011</code></td></tr>
+  <tr><td>AND</td><td><code>10010011</code></td><td><code>00100010</code></td><td><code>00000010</code></td></tr>
+  <tr><td>XOR</td><td><code>10010011</code></td><td><code>00100010</code></td><td><code>10110001</code></td></tr>
+  <tr><td>NOT</td><td><code>10010011</code></td><td>(không cần)</td><td><code>01101100</code></td></tr>
+</table></div>
+<div class="chu-y"><ul>
+  <li>Phép cộng lôgic (OR) <b>khác</b> phép cộng số học trong hệ nhị phân ở Bài 4: 1 OR 1 = 1 (không nhớ), còn 1 + 1 = 10<sub>2</sub> (ghi 0, nhớ 1).</li>
+  <li>Phép nhân lôgic (AND) trên hai bit cho kết quả giống phép nhân hai chữ số nhị phân: 1 AND 1 = 1, các trường hợp còn lại bằng 0.</li>
+</ul></div>
+<div class="ghi-nho"><ul>
+  <li>Các giá trị lôgic gồm “Đúng” và “Sai”, được thể hiện tương ứng bởi 1 và 0 trong đại số lôgic.</li>
+  <li>p AND q chỉ đúng khi cả p và q đều đúng.</li>
+  <li>p OR q là đúng khi ít nhất một trong p hoặc q đúng.</li>
+  <li>p XOR q chỉ đúng khi p và q có giá trị khác nhau.</li>
+  <li>NOT p cho giá trị đúng nếu p sai và cho giá trị sai nếu p đúng.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> 1. Cho mệnh đề p là “Hùng khéo tay”, q là “Hùng chăm chỉ”. Em hãy diễn giải bằng lời các mệnh đề “p AND NOT q”; “p OR q” và đề xuất một hoàn cảnh thích hợp để phát biểu các mệnh đề đó. Ví dụ, mệnh đề “NOT p” nghĩa là “Hùng không khéo tay”.</p>
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p><b>p AND NOT q</b>: “Hùng khéo tay nhưng không chăm chỉ”. Hoàn cảnh: cô giáo nhận xét Hùng làm đồ thủ công rất đẹp nhưng hay bỏ dở, không làm bài tập về nhà.</p>
+<p><b>p OR q</b>: “Hùng khéo tay hoặc Hùng chăm chỉ”. Hoàn cảnh: lớp chọn bạn vào đội trang trí lớp, chỉ cần khéo tay hoặc chăm chỉ là được chọn. Mệnh đề này chỉ sai khi Hùng vừa không khéo tay vừa không chăm chỉ.</p></details>
+<p>2. Cho Bảng 5.3 như sau. Phương án nào có kết quả sai?</p>
+<div class="bang"><table>
+  <tr><th>Phương án</th><th>p</th><th>q</th><th>p AND NOT q</th></tr>
+  <tr><td>A.</td><td>0</td><td>1</td><td>0</td></tr>
+  <tr><td>B.</td><td>1</td><td>0</td><td>1</td></tr>
+  <tr><td>C.</td><td>0</td><td>0</td><td>1</td></tr>
+  <tr><td>D.</td><td>1</td><td>1</td><td>0</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng 5.3. Giá trị của biểu thức lôgic p AND NOT q</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Tính NOT q trước rồi mới tính AND: A. 0 AND (NOT 1) = 0 AND 0 = 0 (đúng); B. 1 AND (NOT 0) = 1 AND 1 = 1 (đúng); C. 0 AND (NOT 0) = 0 AND 1 = <b>0</b>, bảng ghi 1 nên <b>phương án C có kết quả sai</b>; D. 1 AND (NOT 1) = 1 AND 0 = 0 (đúng).</p></details>
+
+<h2>2. Biểu diễn dữ liệu lôgic</h2>
+<p>Trong cuộc sống, những sự vật/hiện tượng có hai trạng thái đối lập như “sáng/tối”, “bật/tắt”, “có/không”, … đều có thể coi là thể hiện của hai đại lượng lôgic “Đúng/Sai”.</p>
+<p>Trong Tin học, chỉ cần <b>1 bit</b> với các giá trị 1 hoặc 0 là đủ để biểu diễn dữ liệu lôgic, với quy ước <b>1 là “Đúng”, 0 là “Sai”</b>.</p>
+<p>Tuy nhiên, một số ngôn ngữ lập trình có quy ước riêng, không mã hoá các đại lượng lôgic bởi một bit. Chẳng hạn, ngôn ngữ lập trình Python coi số 0 thể hiện giá trị “Sai” còn một số bất kì khác 0 thể hiện giá trị “Đúng”. Trong tiếng Anh, đúng là <i>True</i>, sai là <i>False</i> nên có ngôn ngữ lập trình dùng ngay hai kí tự “T” và “F” để biểu diễn dữ liệu lôgic.</p>
+<div class="ghi-nho"><ul>
+  <li>Chỉ cần 1 bit để biểu diễn dữ liệu lôgic, bit có giá trị bằng 1 cho giá trị đúng và bit có giá trị bằng 0 cho giá trị sai.</li>
+  <li>Trên thực tế, có thể biểu diễn dữ liệu lôgic theo các cách khác miễn là tạo ra hai trạng thái đối lập.</li>
+</ul></div>
+<p><b>Câu hỏi.</b> Em hãy tìm một vài ví dụ về thông tin có hai giá trị đối lập, có thể quy về kiểu lôgic.</p>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Cửa đóng/mở; học sinh có mặt/vắng mặt; bài kiểm tra đạt/không đạt; điện thoại bật/tắt chế độ im lặng; câu trả lời có/không; công tắc đóng/mở; đã nộp bài hay chưa nộp bài.</p></details>
+
+<h2>3. Luyện tập</h2>
+<p>1. Một hình tạo bởi nửa hình tròn đơn vị và một hình chữ nhật trong mặt phẳng toạ độ như minh hoạ trong Hình 5.4. Hãy viết biểu thức lôgic mô tả hình vẽ.</p>
+<figure class="hinh"><img src="hinh/tin10-h05-4.svg" width="520" height="330" alt="Hệ trục toạ độ Oxy; hình tô màu gồm nửa hình tròn tâm O bán kính 1 nằm phía trên trục x (đỉnh tại điểm 0; 1) và hình chữ nhật nằm phía dưới trục x với x từ −1 đến 1, y từ −1 đến 0."><figcaption>Hình 5.4. Nửa hình tròn đơn vị và hình chữ nhật</figcaption></figure>
+<details class="goi-y"><summary>Gợi ý lời giải</summary>
+<p>Nửa hình tròn phía trên: (x<sup>2</sup> + y<sup>2</sup> ≤ 1) AND (y ≥ 0). Hình chữ nhật phía dưới: (|x| ≤ 1) AND (−1 ≤ y) AND (y ≤ 0). Một điểm thuộc hình vẽ khi nó thuộc phần này <b>hoặc</b> phần kia, nên biểu thức là:</p>
+<p><b>((x<sup>2</sup> + y<sup>2</sup> ≤ 1) AND (y ≥ 0)) OR ((|x| ≤ 1) AND (−1 ≤ y) AND (y ≤ 0))</b></p>
+<p>Có thể viết gọn hơn: (x<sup>2</sup> + y<sup>2</sup> ≤ 1) OR ((|x| ≤ 1) AND (−1 ≤ y) AND (y ≤ 0)), vì nửa dưới của hình tròn đơn vị đã nằm trọn trong hình chữ nhật.</p></details>
+<p>2. Tại sao p AND NOT p luôn luôn bằng 0, còn p OR NOT p luôn luôn bằng 1?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>p và NOT p luôn có giá trị ngược nhau: trong hai giá trị đó luôn có một giá trị 1 và một giá trị 0. Phép AND chỉ bằng 1 khi cả hai cùng bằng 1 nên p AND NOT p luôn bằng 0. Phép OR bằng 1 khi có ít nhất một giá trị bằng 1 nên p OR NOT p luôn bằng 1.</p>
+<div class="bang"><table>
+  <tr><th>p</th><th>NOT p</th><th>p AND NOT p</th><th>p OR NOT p</th></tr>
+  <tr><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+  <tr><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+</table></div></details>
+
+<h2>4. Vận dụng</h2>
+<p>Trong mạch điện có các công tắc và bóng đèn, ta quy ước: công tắc <b>đóng</b> thể hiện giá trị lôgic 1 và công tắc <b>mở</b> thể hiện giá trị lôgic 0; đèn <b>sáng</b> thể hiện giá trị lôgic 1 còn đèn <b>tắt</b> thể hiện giá trị lôgic 0.</p>
+<p>a) Cho một mạch điện có hai công tắc K1 và K2 nối với một bóng đèn như Hình 5.5. Giá trị lôgic của đèn được tính qua giá trị lôgic của các công tắc K1 và K2 như thế nào?</p>
+<figure class="hinh"><img src="hinh/tin10-h05-5.svg" width="520" height="240" alt="Mạch điện nối tiếp: từ nguồn điện, dây dẫn đi qua công tắc K1, rồi công tắc K2, tới bóng đèn và trở về nguồn. Hai công tắc đang mở."><figcaption>Hình 5.5. Hai công tắc mắc nối tiếp với bóng đèn</figcaption></figure>
+<details class="goi-y"><summary>Gợi ý lời giải</summary>
+<p>Hai công tắc mắc <b>nối tiếp</b>: dòng điện chỉ đi qua được khi cả K1 và K2 cùng đóng. Vậy <b>Đèn = K1 AND K2</b>.</p>
+<div class="bang"><table>
+  <tr><th>K1</th><th>K2</th><th>Đèn</th></tr>
+  <tr><td>1</td><td>1</td><td>1 (sáng)</td></tr>
+  <tr><td>1</td><td>0</td><td>0 (tắt)</td></tr>
+  <tr><td>0</td><td>1</td><td>0 (tắt)</td></tr>
+  <tr><td>0</td><td>0</td><td>0 (tắt)</td></tr>
+</table></div></details>
+<p>b) Cho mạch điện mắc như Hình 5.6. Giá trị lôgic của đèn được tính qua giá trị lôgic của các công tắc K1 và K2 như thế nào?</p>
+<figure class="hinh"><img src="hinh/tin10-h05-6.svg" width="520" height="270" alt="Mạch điện song song: từ nguồn điện, dây dẫn tách thành hai nhánh, nhánh trên có công tắc K1, nhánh dưới có công tắc K2; hai nhánh nhập lại rồi nối tới bóng đèn và trở về nguồn. Hai công tắc đang mở."><figcaption>Hình 5.6. Hai công tắc mắc song song rồi nối với bóng đèn</figcaption></figure>
+<details class="goi-y"><summary>Gợi ý lời giải</summary>
+<p>Hai công tắc mắc <b>song song</b>: chỉ cần ít nhất một công tắc đóng là dòng điện đi qua được. Vậy <b>Đèn = K1 OR K2</b>.</p>
+<div class="bang"><table>
+  <tr><th>K1</th><th>K2</th><th>Đèn</th></tr>
+  <tr><td>1</td><td>1</td><td>1 (sáng)</td></tr>
+  <tr><td>1</td><td>0</td><td>1 (sáng)</td></tr>
+  <tr><td>0</td><td>1</td><td>1 (sáng)</td></tr>
+  <tr><td>0</td><td>0</td><td>0 (tắt)</td></tr>
+</table></div></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Mệnh đề là gì? Giá trị chân lí “Đúng”, “Sai” thường được biểu diễn bằng những số nào?</li>
+  <li>Kể tên bốn phép toán lôgic quan trọng nhất. Phép nào còn gọi là phép nhân lôgic, phép nào còn gọi là phép cộng lôgic?</li>
+  <li>Với p = 1, q = 0, hãy tính: p AND q; p OR q; p XOR q; NOT p.</li>
+  <li>Trong một biểu thức lôgic không có dấu ngoặc, phép toán nào được thực hiện trước?</li>
+  <li>Tính 1100 OR 1010 và 1100 AND 1010 (thực hiện trên từng cặp bit tương ứng).</li>
+  <li>Cần ít nhất bao nhiêu bit để biểu diễn một dữ liệu lôgic? Vì sao?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Mệnh đề là một khẳng định có tính chất hoặc đúng hoặc sai. “Đúng” biểu diễn bằng 1, “Sai” biểu diễn bằng 0.</li>
+  <li>AND, OR, XOR, NOT. AND là phép nhân lôgic, OR là phép cộng lôgic (XOR là cộng loại trừ lôgic, NOT là phép phủ định).</li>
+  <li>1 AND 0 = 0; 1 OR 0 = 1; 1 XOR 0 = 1; NOT 1 = 0.</li>
+  <li>Phép phủ định NOT được thực hiện trước; AND và OR ngang nhau, thực hiện tuần tự từ trái sang phải.</li>
+  <li>1100 OR 1010 = 1110; 1100 AND 1010 = 1000.</li>
+  <li>Chỉ cần 1 bit, vì dữ liệu lôgic chỉ có hai giá trị đối lập: bit 1 cho “Đúng”, bit 0 cho “Sai”.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai04.html">← Bài 4. Hệ nhị phân và dữ liệu số nguyên</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 5 ›</a>
+  <a href="tin10-bai06.html">Bài 6. Dữ liệu âm thanh và hình ảnh →</a>
+</nav>
+</main>
+</body>
+</html>
