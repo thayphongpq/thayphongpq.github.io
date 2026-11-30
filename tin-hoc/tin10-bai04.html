@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 4. Hệ nhị phân và dữ liệu số nguyên – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 1. Máy tính và xã hội tri thức</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 4</small>Hệ nhị phân và dữ liệu số nguyên</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 20–23.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết được hệ nhị phân và biểu diễn số nguyên trong máy tính.</li>
+  <li>Giải thích được ứng dụng của hệ nhị phân trong tin học.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Trong hệ thập phân, mỗi số có thể phân tích thành tổng các luỹ thừa của 10, hệ số của mỗi số hạng là các chữ số của số đó. Ví dụ: 513 = <b>5</b> × 10<sup>2</sup> + <b>1</b> × 10<sup>1</sup> + <b>3</b> × 10<sup>0</sup>. Ta cũng có thể phân tích một số thành tổng các luỹ thừa của 2, chẳng hạn 13 = <b>1</b> × 2<sup>3</sup> + <b>1</b> × 2<sup>2</sup> + <b>0</b> × 2<sup>1</sup> + <b>1</b> × 2<sup>0</sup>, với các hệ số chỉ là 0 hay 1. Khi đó, có thể thể hiện 13 bởi <b>1101</b> được không? Việc thể hiện giá trị của một số bằng dãy bit có lợi gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Được: 13<sub>10</sub> = 1101<sub>2</sub>. Máy tính lưu trữ và xử lí mọi dữ liệu bằng các bit 0 và 1, nên khi một số được viết thành dãy bit thì máy tính lưu được số đó vào bộ nhớ và tính toán trực tiếp được với nó.</p></details></div>
+
+<h2>1. Hệ nhị phân và biểu diễn số nguyên</h2>
+<div class="hoat-dong"><b>Hoạt động 1.</b> Biểu diễn một số dưới dạng tổng các luỹ thừa của 2: em hãy viết số 19 thành tổng các luỹ thừa của 2. <i>Gợi ý:</i> lập danh sách các luỹ thừa của 2 như 16, 8, 4, 2, 1 rồi tách dần khỏi 19 cho đến hết.
+<details class="goi-y"><summary>Đáp án</summary><p>19 − 16 = 3; 3 − 2 = 1; 1 − 1 = 0. Vậy 19 = 16 + 2 + 1 = 2<sup>4</sup> + 2<sup>1</sup> + 2<sup>0</sup>.</p></details></div>
+
+<h3>a) Hệ nhị phân</h3>
+<p>Số 19 có thể viết dưới dạng đầy đủ các luỹ thừa của 2: 19 = 1 × 2<sup>4</sup> + 0 × 2<sup>3</sup> + 0 × 2<sup>2</sup> + 1 × 2<sup>1</sup> + 1 × 2<sup>0</sup>.</p>
+<p>Tương tự hệ thập phân, 2 có thể được dùng làm cơ số cho một hệ đếm gọi là <b>hệ đếm cơ số 2</b> hay <b>hệ nhị phân</b>, với các đặc điểm:</p>
+<ul>
+  <li>Chỉ dùng hai chữ số là <b>0</b> và <b>1</b>, gọi là các <b>chữ số nhị phân</b>.</li>
+  <li>Mỗi số có thể biểu diễn bởi một dãy các chữ số nhị phân.</li>
+  <li>Một chữ số ở một hàng có giá trị <b>gấp 2 lần</b> chính chữ số đó ở hàng liền kề bên phải. Vì vậy chữ số 1 ở vị trí thứ k (đếm từ phải sang trái, bắt đầu từ 1) mang giá trị 2<sup>k−1</sup>.</li>
+</ul>
+<div class="bang"><table>
+  <tr><th>Vị trí (từ phải sang)</th><td>8</td><td>7</td><td>6</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td></tr>
+  <tr><th>Giá trị của chữ số 1</th><td>2<sup>7</sup> = 128</td><td>2<sup>6</sup> = 64</td><td>2<sup>5</sup> = 32</td><td>2<sup>4</sup> = 16</td><td>2<sup>3</sup> = 8</td><td>2<sup>2</sup> = 4</td><td>2<sup>1</sup> = 2</td><td>2<sup>0</sup> = 1</td></tr>
+</table></div>
+<p>Trong hệ nhị phân, số 19 có biểu diễn là <b>10011</b>. Khi cần phân biệt số được biểu diễn trong hệ đếm nào, người ta viết cơ số làm chỉ số dưới: 19<sub>10</sub> hay 10011<sub>2</sub>.</p>
+
+<h3>b) Đổi số nguyên dương từ hệ thập phân sang hệ nhị phân</h3>
+<p>Đổi số tự nhiên N sang số nhị phân d<sub>k</sub>d<sub>k−1</sub>…d<sub>1</sub>d<sub>0</sub> nghĩa là tìm các chữ số d<sub>k</sub>, d<sub>k−1</sub>, …, d<sub>1</sub>, d<sub>0</sub> (mỗi số bằng 0 hoặc 1) sao cho</p>
+<p>N = d<sub>k</sub> × 2<sup>k</sup> + d<sub>k−1</sub> × 2<sup>k−1</sup> + … + d<sub>1</sub> × 2 + d<sub>0</sub>.</p>
+<p>Cách làm: <b>chia liên tiếp N cho 2</b> để tìm số dư, đến khi thương bằng 0. Số dư đầu tiên là d<sub>0</sub>, số dư cuối cùng là d<sub>k</sub>. <b>Viết các số dư theo chiều từ dưới lên</b> ta được số nhị phân cần tìm.</p>
+<figure class="hinh"><img src="hinh/tin10-h04-1.svg" width="520" height="330" alt="Chia liên tiếp 19 cho 2: 19 chia 2 được 9 dư 1 (d0); 9 chia 2 được 4 dư 1 (d1); 4 chia 2 được 2 dư 0; 2 chia 2 được 1 dư 0; 1 chia 2 được 0 dư 1 (d4). Mũi tên chỉ đọc các số dư từ dưới lên: 19 hệ mười bằng 10011 hệ hai."><figcaption>Hình 4.1. Đổi một số từ hệ thập phân sang hệ nhị phân</figcaption></figure>
+<p>Kết quả: 19<sub>10</sub> = 10011<sub>2</sub>.</p>
+<p><b>Đổi ngược từ hệ nhị phân sang hệ thập phân</b> thực chất chỉ là tính tổng d<sub>k</sub> × 2<sup>k</sup> + d<sub>k−1</sub> × 2<sup>k−1</sup> + … + d<sub>1</sub> × 2 + d<sub>0</sub>. Ví dụ:</p>
+<p>1101<sub>2</sub> = 1 × 2<sup>3</sup> + 1 × 2<sup>2</sup> + 0 × 2<sup>1</sup> + 1 × 2<sup>0</sup> = 8 + 4 + 0 + 1 = 13.</p>
+<div class="chu-y"><ul>
+  <li>Đọc số dư <b>từ trên xuống</b> sẽ được số viết ngược: 19 thành 11001 (= 25) là sai. Phải đọc <b>từ dưới lên</b>.</li>
+  <li>Quên chữ số 0 ở giữa: chữ số 0 vẫn giữ chỗ cho một hàng. 10011 và 111 là hai số khác nhau.</li>
+  <li>Chữ số bên phải nhất có giá trị 2<sup>0</sup> = 1 (không phải 2<sup>1</sup>).</li>
+</ul></div>
+
+<h3>c) Biểu diễn số nguyên trong máy tính</h3>
+<p>Có hai phương pháp biểu diễn số trong máy tính: <b>dấu phẩy tĩnh</b> và <b>dấu phẩy động</b>. Dấu phẩy động thường dùng khi tính toán với các số quá lớn, quá nhỏ hoặc không nguyên (có phần thập phân). Ở đây ta chỉ tìm hiểu cách biểu diễn dấu phẩy tĩnh cho số nguyên.</p>
+<p><b>Số nguyên không dấu</b> được biểu diễn chính là số đó trong hệ đếm cơ số 2. Khi đưa vào bộ nhớ, tuỳ số nhỏ hay lớn mà dùng một hay nhiều byte (1 byte = 8 bit):</p>
+<ul>
+  <li>19<sub>10</sub> = 10011<sub>2</sub> chỉ cần <b>1 byte</b>: thêm ba bit 0 bên trái cho đủ 8 bit → <code>00010011</code>.</li>
+  <li>620<sub>10</sub> = 1001101100<sub>2</sub> (10 bit) phải dùng <b>2 byte</b>: thêm sáu bit 0 bên trái cho đủ 16 bit → <code>0000001001101100</code>.</li>
+</ul>
+<p><b>Số nguyên có dấu</b> có một số cách mã hoá: <b>mã thuận</b> (còn gọi là mã dấu – lượng), <b>mã bù 1</b> (còn gọi là mã đảo) và <b>mã bù 2</b>. Cả ba cách đều dành <b>bit tận cùng bên trái</b> để mã hoá dấu: dấu + là bit <b>0</b>, dấu − là bit <b>1</b>. Số dương có mã giống nhau ở cả ba cách (bit dấu 0, sau đó là biểu diễn nhị phân của số); số âm thì ba cách cho mã khác nhau. Ví dụ với 8 bit:</p>
+<div class="bang"><table>
+  <tr><th>Số</th><th>Mã thuận</th><th>Mã bù 1</th><th>Mã bù 2</th></tr>
+  <tr><td>19<sub>10</sub></td><td><code>00010011</code></td><td><code>00010011</code></td><td><code>00010011</code></td></tr>
+  <tr><td>−19<sub>10</sub></td><td><code>10010011</code></td><td><code>11101100</code></td><td><code>11101101</code></td></tr>
+</table></div>
+<p>Nhận xét: mã thuận của −19 chỉ đổi bit dấu thành 1; mã bù 1 đảo tất cả các bit của <code>00010011</code>; mã bù 2 bằng mã bù 1 cộng thêm 1.</p>
+<div class="ghi-nho"><ul>
+  <li>Hệ nhị phân chỉ dùng hai chữ số 0 và 1. Mọi số đều có thể biểu diễn được trong hệ nhị phân. Nhờ vậy, có thể biểu diễn số trong máy tính.</li>
+  <li>Biểu diễn số nguyên dương trong máy tính được thực hiện một cách tự nhiên bằng cách đổi biểu diễn số sang hệ nhị phân rồi đưa vào bộ nhớ máy tính. Đối với các số nguyên có dấu, có nhiều kiểu biểu diễn khác nhau.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> 1. Đổi các số sau từ hệ thập phân sang hệ nhị phân: a) 13; b) 155; c) 76.<br>2. Đổi các số sau từ hệ nhị phân sang hệ thập phân: a) 110011; b) 10011011; c) 1001110.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. a) 13 = 8 + 4 + 1 → <b>1101</b>; b) 155 = 128 + 16 + 8 + 2 + 1 → <b>10011011</b>; c) 76 = 64 + 8 + 4 → <b>1001100</b>.</p>
+<p>2. a) 110011 = 32 + 16 + 2 + 1 = <b>51</b>; b) 10011011 = 128 + 16 + 8 + 2 + 1 = <b>155</b>; c) 1001110 = 64 + 8 + 4 + 2 = <b>78</b>.</p></details>
+
+<h2>2. Các phép tính số học trong hệ nhị phân</h2>
+<p>Các phép tính trong hệ nhị phân được thực hiện thế nào? Phần này làm quen với phép <b>cộng</b> và phép <b>nhân</b>.</p>
+<div class="hoat-dong"><b>Hoạt động 2.</b> Hãy chuyển các toán hạng của hai phép tính sau ra hệ nhị phân để chuẩn bị kiểm tra kết quả thực hiện các phép toán trong hệ nhị phân (ví dụ 3 + 4 = 7 được chuyển thành 11 + 100 = 111): a) 27 + 26 = 53; b) 13 × 5 = 65.
+<details class="goi-y"><summary>Đáp án</summary><p>a) 11011 + 11010 = 110101; b) 1101 × 101 = 1000001.</p></details></div>
+
+<h3>a) Bảng cộng và nhân trong hệ nhị phân</h3>
+<p>Bảng 4.1 là bảng cộng và nhân trong hệ nhị phân, tương tự như trong hệ thập phân. Lưu ý: <b>1 + 1 = 10</b> (đây là 10<sub>2</sub>, tức là 2, đọc là “một không”).</p>
+<div class="bang"><table>
+  <tr><th>x</th><th>y</th><th>x + y</th><th>x × y</th></tr>
+  <tr><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+  <tr><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+  <tr><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+  <tr><td>1</td><td>1</td><td>10</td><td>1</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng 4.1. Bảng cộng và nhân trong hệ nhị phân</p>
+
+<h3>b) Cộng hai số nhị phân</h3>
+<p>Phép cộng thực hiện tương tự như trong hệ thập phân, <b>từ phải sang trái</b>:</p>
+<ul>
+  <li>Cộng hai bit được 10 thì ghi <b>0</b> ở hàng tương ứng dưới tổng và <b>nhớ 1</b> sang hàng bên trái.</li>
+  <li>Cộng hai bit 1 mà còn nhớ 1 từ hàng trước thì được 11: ghi <b>1</b> và nhớ 1 sang hàng tiếp theo bên trái.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin10-h04-2.svg" width="520" height="370" alt="Đặt tính cộng 11011 cộng 11010 bằng 110101 (27 cộng 26 bằng 53); số nhớ 1 ghi phía trên các hàng 3, 5 và 6; giải thích từng hàng từ phải sang trái."><figcaption>Hình 4.2. Thực hiện phép cộng 11011 + 11010</figcaption></figure>
+
+<h3>c) Nhân hai số nhị phân</h3>
+<p>Phép nhân cũng thực hiện tương tự như trong hệ thập phân: nhân thừa số thứ nhất lần lượt với từng chữ số của thừa số thứ hai, <b>theo thứ tự từ phải sang trái</b>, đặt kết quả <b>căn phải</b> theo đúng vị trí chữ số của thừa số thứ hai, rồi cộng tất cả lại. Vì mỗi chữ số chỉ là 0 hoặc 1 nên mỗi tích riêng hoặc bằng thừa số thứ nhất, hoặc toàn chữ số 0.</p>
+<figure class="hinh"><img src="hinh/tin10-h04-3.svg" width="520" height="300" alt="Đặt tính nhân 1101 nhân 101: các tích riêng 1101, 0000 lùi một hàng, 1101 lùi hai hàng; cộng lại được 1000001 (13 nhân 5 bằng 65)."><figcaption>Hình 4.3. Thực hiện phép nhân 1101 × 101</figcaption></figure>
+<div class="ghi-nho"><ul>
+  <li>Các phép tính số học trên hệ nhị phân cũng tương tự như thực hiện trên hệ thập phân.</li>
+  <li>Do máy tính biểu diễn số trên hệ nhị phân nên máy tính cần thực hiện các phép tính số học trực tiếp trên hệ nhị phân. Vì vậy, có thể coi tính toán số học trong máy tính là ứng dụng của hệ nhị phân.</li>
+</ul></div>
+<div class="chu-y"><ul>
+  <li>Viết 1 + 1 = 2: trong hệ nhị phân không có chữ số 2; phải ghi 0 và nhớ 1.</li>
+  <li>Quên cộng số nhớ ở hàng tiếp theo, nhất là khi 1 + 1 + 1 (nhớ) = 11.</li>
+  <li>Khi nhân, quên lùi tích riêng sang trái một hàng hoặc bỏ mất dòng toàn số 0 làm lệch các hàng.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Hãy thực hiện các phép tính sau trong hệ nhị phân: a) 101101 + 11001; b) 100111 × 1011.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<pre><code>   101101          100111
+ +  11001        ×   1011
+ --------        --------
+  1000110          100111
+                  100111
+                 000000
+                100111
+               ----------
+                110101101</code></pre>
+<p>a) <b>1000110</b> (kiểm tra: 45 + 25 = 70); b) <b>110101101</b> (kiểm tra: 39 × 11 = 429).</p></details>
+
+<h2>3. Luyện tập</h2>
+<p>Thực hiện tính toán trên máy tính luôn theo quy trình sau:</p>
+<figure class="hinh"><img src="hinh/tin10-h04-4.svg" width="520" height="370" alt="Quy trình ba bước: 01 Mã hoá dữ liệu, đổi từ hệ thập phân sang hệ nhị phân; 02 Thực hiện phép tính trong hệ nhị phân; 03 Giải mã kết quả, đổi kết quả từ hệ nhị phân sang hệ thập phân."><figcaption>Hình 4.4. Quy trình thực hiện phép tính trên máy tính</figcaption></figure>
+<ol>
+  <li>Hãy thực hiện các phép tính sau theo quy trình Hình 4.4: a) 125 + 17; b) 250 + 175; c) 75 + 112.</li>
+  <li>Hãy thực hiện các phép tính sau theo quy trình Hình 4.4: a) 15 × 6; b) 11 × 9; c) 125 × 4.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<div class="bang"><table>
+  <tr><th>Phép tính</th><th>01. Mã hoá</th><th>02. Tính trong hệ nhị phân</th><th>03. Giải mã</th></tr>
+  <tr><td>125 + 17</td><td>1111101; 10001</td><td>1111101 + 10001 = 10001110</td><td>142</td></tr>
+  <tr><td>250 + 175</td><td>11111010; 10101111</td><td>11111010 + 10101111 = 110101001</td><td>425</td></tr>
+  <tr><td>75 + 112</td><td>1001011; 1110000</td><td>1001011 + 1110000 = 10111011</td><td>187</td></tr>
+  <tr><td>15 × 6</td><td>1111; 110</td><td>1111 × 110 = 1011010</td><td>90</td></tr>
+  <tr><td>11 × 9</td><td>1011; 1001</td><td>1011 × 1001 = 1100011</td><td>99</td></tr>
+  <tr><td>125 × 4</td><td>1111101; 100</td><td>1111101 × 100 = 111110100</td><td>500</td></tr>
+</table></div>
+<p>Nhận xét: nhân với 100<sub>2</sub> (= 4) chỉ là viết thêm hai chữ số 0 vào bên phải, giống như nhân với 100 trong hệ thập phân.</p></details>
+
+<h2>4. Vận dụng</h2>
+<ol>
+  <li>Em hãy tìm hiểu trên Internet hoặc các tài liệu khác cách đổi <b>phần thập phân</b> của một số trong hệ thập phân sang hệ đếm nhị phân.</li>
+  <li>Em hãy tìm hiểu <b>mã bù 2</b> với hai nội dung: a) Mã bù 2 được lập như thế nào? b) Mã bù 2 được dùng để làm gì?</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Nhân phần thập phân liên tiếp với 2; mỗi lần lấy phần nguyên (0 hoặc 1) làm chữ số tiếp theo sau dấu phẩy, rồi bỏ phần nguyên đi và nhân tiếp. Ví dụ 0,625: 0,625 × 2 = 1,25 (lấy 1); 0,25 × 2 = 0,5 (lấy 0); 0,5 × 2 = 1,0 (lấy 1), hết. Vậy 0,625<sub>10</sub> = 0,101<sub>2</sub>. Có số như 0,1<sub>10</sub> = 0,0001100110011…<sub>2</sub> lặp mãi không hết, máy tính chỉ lưu được gần đúng.</p>
+<p>2. a) Với số âm −x: viết mã nhị phân của x (đủ số bit), đảo tất cả các bit (được mã bù 1) rồi cộng thêm 1. Ví dụ −19: <code>00010011</code> → đảo bit <code>11101100</code> → cộng 1 → <code>11101101</code>. b) Mã bù 2 dùng để biểu diễn số nguyên có dấu trong máy tính; nhờ nó, phép trừ được làm bằng phép cộng. Ví dụ với 8 bit: 5 − 3 = 5 + (−3) = <code>00000101</code> + <code>11111101</code> = 1<code>00000010</code>, bỏ bit thứ 9 tràn ra ta được <code>00000010</code> = 2.</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Hệ nhị phân dùng những chữ số nào? Chữ số 1 ở vị trí thứ 6 (kể từ phải sang) có giá trị bao nhiêu?</li>
+  <li>Đổi 19 sang hệ nhị phân bằng cách chia liên tiếp cho 2. Vì sao phải đọc số dư từ dưới lên?</li>
+  <li>Số 620 cần ít nhất mấy byte để biểu diễn dạng số nguyên không dấu?</li>
+  <li>Trong cả ba cách mã hoá số nguyên có dấu, bit nào dùng để mã hoá dấu? Dấu − được mã hoá bởi bit gì?</li>
+  <li>Tính trong hệ nhị phân: 1 + 1 = ? và 1 + 1 + 1 = ?</li>
+  <li>Vì sao có thể coi tính toán số học trong máy tính là ứng dụng của hệ nhị phân?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Chỉ hai chữ số 0 và 1. Chữ số 1 ở vị trí thứ 6 có giá trị 2<sup>5</sup> = 32.</li>
+  <li>19 → dư 1, 1, 0, 0, 1; đọc từ dưới lên được 10011. Số dư đầu tiên là chữ số hàng đơn vị d<sub>0</sub> (bên phải nhất), số dư cuối cùng là chữ số cao nhất d<sub>k</sub> (bên trái nhất).</li>
+  <li>620 = 1001101100<sub>2</sub> có 10 bit, vượt quá 8 bit của 1 byte nên cần 2 byte (16 bit).</li>
+  <li>Bit tận cùng bên trái; dấu + là bit 0, dấu − là bit 1.</li>
+  <li>1 + 1 = 10; 1 + 1 + 1 = 11.</li>
+  <li>Vì máy tính biểu diễn số trong hệ nhị phân nên phải thực hiện các phép tính số học trực tiếp trên hệ nhị phân.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai03.html">← Bài 3. Một số kiểu dữ liệu và dữ liệu văn bản</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 4 ›</a>
+  <a href="tin10-bai05.html">Bài 5. Dữ liệu lôgic →</a>
+</nav>
+</main>
+</body>
+</html>
