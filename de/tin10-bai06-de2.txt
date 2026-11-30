@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trên đồ thị của sóng âm, trục hoành và trục tung lần lượt biểu diễn
+A. biên độ của tín hiệu và thời gian.
+B. thời gian và tốc độ bit.
+*C. thời gian và biên độ của tín hiệu.
+D. chu kì lấy mẫu và độ sâu màu.
+Lời giải: Đồ thị sóng âm có trục hoành là trục thời gian, trục tung thể hiện biên độ của tín hiệu.
+
+Câu 2. Bước đầu tiên khi số hoá âm thanh theo phương pháp điều chế mã xung (PCM) là
+*A. lấy mẫu.
+B. biểu diễn giá trị mẫu.
+C. biểu diễn âm thanh.
+D. nén dữ liệu.
+Lời giải: PCM gồm ba bước: Bước 1 – lấy mẫu; Bước 2 – biểu diễn giá trị mẫu; Bước 3 – biểu diễn âm thanh. Nén dữ liệu không phải là một bước của PCM.
+
+Câu 3. Thiết bị nào sau đây KHÔNG dùng để số hoá hình ảnh?
+A. Máy ảnh số.
+B. Máy quét.
+C. Điện thoại thông minh.
+*D. Loa máy tính.
+Lời giải: Việc số hoá hình ảnh có thể thực hiện bằng máy ảnh số, máy quét, điện thoại thông minh. Loa là thiết bị phát âm thanh.
+
+Câu 4. Trong các thiết bị âm thanh số, mạch điện tử DAC có chức năng gì?
+A. Lấy mẫu biên độ của sóng âm thu từ micro.
+*B. Tạo lại tín hiệu tương tự từ tín hiệu số để phát ra loa hoặc tai nghe.
+C. Nén tệp âm thanh để giảm kích thước.
+D. Chuyển ảnh màu thành ảnh xám.
+Lời giải: DAC là viết tắt của Digital to Analog Converter: mạch tạo lại tín hiệu tương tự từ tín hiệu số để phát ra loa hoặc tai nghe.
+
+Câu 5. Định dạng tệp nào sau đây là định dạng âm thanh của phương pháp PCM, thường được dùng trong các ứng dụng trên Windows?
+*A. wav
+B. png
+C. jpeg
+D. bmp
+Lời giải: Định dạng wav là định dạng âm thanh của PCM, thường được dùng trong các ứng dụng trên Windows. Các định dạng png, jpeg, bmp là định dạng ảnh.
+
+Câu 6. Trong tin học, âm thanh và hình ảnh là hai trong các dạng thông tin quan trọng của
+A. dữ liệu lôgic.
+B. dữ liệu văn bản.
+C. hệ nhị phân.
+*D. đa phương tiện (multimedia).
+Lời giải: Âm thanh và hình ảnh là hai trong các dạng thông tin quan trọng của đa phương tiện (multimedia) mà con người có thể tiếp nhận qua các giác quan.
+
+Câu 7. Ảnh xám với nhiều mức đậm nhạt khác nhau có tên tiếng Anh là
+A. bitmap.
+*B. grayscale.
+C. lossless.
+D. bit-rate.
+Lời giải: Ảnh xám trong tiếng Anh gọi là grayscale. Bitmap là ảnh lưu theo từng điểm ảnh; lossless là không mất mát; bit-rate là tốc độ bit.
+
+Câu 8. Ảnh lưu thông tin màu theo từng điểm ảnh được gọi là
+A. ảnh tương tự.
+B. ảnh lôgic.
+*C. ảnh bitmap.
+D. ảnh điều chế.
+Lời giải: Ảnh lưu thông tin theo từng điểm ảnh gọi là ảnh bitmap.
+
+Câu 9. Khi số hoá âm thanh với thang giá trị mẫu gồm 256 mức, mỗi giá trị mẫu là một số nguyên trong khoảng
+A. từ 1 đến 256.
+B. từ 0 đến 256.
+C. từ 1 đến 255.
+*D. từ 0 đến 255.
+Lời giải: Với thang 256 mức, giá trị mẫu nhận trong khoảng từ 0 tới 255 (từ 00000000 đến 11111111 trong hệ nhị phân), có đúng 256 giá trị.
+
+Câu 10. Trong phương pháp PCM, ở bước biểu diễn giá trị mẫu, người ta làm gì?
+A. Ghép các mẫu của nhiều đoạn âm thanh thành một tệp.
+*B. Quy đổi biên độ tín hiệu theo tỉ lệ trên một thang gồm một số mức đều nhau rồi làm tròn.
+C. Bỏ bớt các mẫu có biên độ nhỏ để giảm kích thước tệp.
+D. Phát lại âm thanh ra loa để kiểm tra chất lượng.
+Lời giải: Ở bước biểu diễn giá trị mẫu, người ta chọn một thang gồm một số mức đều nhau (ví dụ 256 mức); biên độ tín hiệu được quy đổi theo tỉ lệ trên thang đó và làm tròn.
+
+Câu 11. Để đồ thị bậc thang của âm thanh số bám sát hơn với đồ thị của tín hiệu âm thanh gốc, cần
+*A. giảm chu kì lấy mẫu và dùng thang giá trị mẫu chi tiết hơn.
+B. tăng chu kì lấy mẫu và dùng thang giá trị mẫu chi tiết hơn.
+C. giảm chu kì lấy mẫu và dùng thang giá trị mẫu ít mức hơn.
+D. tăng chu kì lấy mẫu và dùng thang giá trị mẫu ít mức hơn.
+Lời giải: Chu kì lấy mẫu cần nhỏ (lấy mẫu dày hơn) và thang lấy mẫu chi tiết hơn (nhiều mức hơn) thì đường bậc thang mới bám sát tín hiệu gốc; khi đó dữ liệu tăng nhưng âm thanh trung thực hơn.
+
+Câu 12. Số hoá âm thanh theo phương pháp PCM cho chất lượng âm thanh khá trung thực nhưng có nhược điểm là
+A. âm thanh thu được không phát lại được trên máy tính.
+B. chỉ số hoá được tiếng nói, không số hoá được tiếng nhạc.
+*C. kích thước tệp lớn.
+D. phải bỏ bớt phần lớn thông tin âm thanh.
+Lời giải: Cách số hoá theo PCM cho chất lượng khá trung thực nhưng kích thước tệp lớn, vì vậy người ta tìm các phương pháp nén để giảm kích thước tệp.
+
+Câu 13. Định dạng âm thanh không mất mát (lossless) được tạo ra bằng cách
+A. bỏ bớt một phần thông tin âm thanh mà tai người khó nhận ra.
+B. tăng chu kì lấy mẫu để giảm số mẫu phải lưu.
+C. giảm số mức của thang giá trị mẫu.
+*D. nén dữ liệu nhưng không làm giảm chất lượng âm thanh.
+Lời giải: Có hai phương pháp chính để giảm kích thước tệp âm thanh. Phương pháp thứ nhất là nén dữ liệu nhưng không làm giảm chất lượng âm thanh, tạo nên định dạng không mất mát (lossless). Phương pháp thứ hai là bỏ bớt một phần thông tin (như Mp3).
+
+Câu 14. Trong ảnh màu RGB có độ sâu màu 24 bit, khi mã màu của một màu cơ bản giảm dần từ 255 về 0 thì
+*A. độ màu giảm dần, đến 0 là mất màu đó.
+B. độ màu đậm dần, đến 0 là đậm nhất.
+C. độ màu không đổi, chỉ có kích thước điểm ảnh giảm.
+D. màu đó chuyển dần thành màu trắng.
+Lời giải: Mã màu 255 có sắc độ đậm nhất. Mã màu càng nhỏ thì độ màu giảm đi, đến 0 là mất màu, trở thành đen hoàn toàn (không phải trắng).
+
+Câu 15. Trong ảnh màu RGB có độ sâu màu 24 bit, điểm ảnh có mã màu (0, 0, 255) hiển thị màu gì?
+A. Đỏ.
+B. Xanh lá cây.
+*C. Xanh dương.
+D. Trắng.
+Lời giải: Mã màu viết theo thứ tự (R, G, B) = (đỏ, xanh lá cây, xanh dương). Mã (0, 0, 255) chỉ có xanh dương ở mức đậm nhất nên là màu xanh dương.
+
+Câu 16. Ảnh định dạng .jpeg được dùng rất phổ biến trên các trang web chủ yếu vì
+A. ảnh không bị mất mát chút chất lượng nào so với ảnh gốc.
+*B. tệp có dung lượng khá nhỏ nên tốn ít thời gian truyền và không gian lưu trữ.
+C. đây là định dạng ảnh duy nhất mà trình duyệt web hiển thị được.
+D. ảnh luôn có nền trong suốt.
+Lời giải: Ảnh .jpeg là ảnh đã được nén có mất mát chất lượng nhưng tệp có dung lượng khá nhỏ, tốn ít thời gian truyền và không gian lưu trữ.
+
+Câu 17. Bạn Hoa muốn đặt logo của lớp chồng lên một ảnh nền trên trang web sao cho phần xung quanh logo không che mất ảnh nền. Bạn nên lưu logo ở định dạng nào?
+A. .jpeg
+B. .wav
+C. .mp3
+*D. .png
+Lời giải: Ảnh .png có thể có nền trong suốt để chồng ảnh mà không che ảnh dưới nền. Ảnh .jpeg không có đặc điểm này; .wav và .mp3 là tệp âm thanh.
+
+Câu 18. Nếu tăng độ sâu màu của một ảnh xám thêm 1 bit thì số mức xám thể hiện được
+*A. tăng gấp đôi.
+B. tăng thêm 1 mức.
+C. tăng thêm 2 mức.
+D. không thay đổi.
+Lời giải: Độ sâu màu k bit cho 2ᵏ mức xám (1 bit: 2 mức; 2 bit: 4 mức; 4 bit: 16 mức; 8 bit: 256 mức). Thêm 1 bit thì số mức xám nhân đôi.
+
+Câu 19. Âm thanh nổi gồm 2 kênh, mỗi kênh được số hoá riêng theo phương pháp PCM: mỗi giây lấy 32 000 mẫu cho mỗi kênh, mỗi mẫu ghi bằng 16 bit, không nén. Số bit cần để lưu một giây âm thanh này là
+A. 512 000 bit.
+*B. 1 024 000 bit.
+C. 64 000 bit.
+D. 2 048 000 bit.
+Lời giải: Mỗi kênh trong một giây cần 32 000 × 16 = 512 000 bit. Hai kênh cần 512 000 × 2 = 1 024 000 bit.
+
+Câu 20. Một máy ghi âm lưu âm thanh không nén, mỗi giây ghi âm cần 16 000 byte. Thẻ nhớ của máy còn trống 9 600 000 byte. Máy ghi được thêm tối đa bao nhiêu phút?
+*A. 10 phút.
+B. 60 phút.
+C. 100 phút.
+D. 600 phút.
+Lời giải: Thời gian ghi được: 9 600 000 : 16 000 = 600 giây = 10 phút.
+
+Câu 21. Một ảnh màu có độ sâu màu 24 bit, kích thước 1024 × 768 điểm ảnh, được lưu không nén. Biết 1 MB = 1024 KB và 1 KB = 1024 byte, phần dữ liệu màu của ảnh chiếm
+A. 0,75 MB.
+*B. 2,25 MB.
+C. 6 MB.
+D. 18 MB.
+Lời giải: Mỗi điểm ảnh 24 bit = 3 byte. Dung lượng: 1024 × 768 × 3 byte = 768 × 3 KB = 2304 KB = 2304 : 1024 = 2,25 MB.
+
+Câu 22. Một ảnh xám có độ sâu màu 8 bit, kích thước 256 × 256 điểm ảnh, được lưu không nén. Biết 1 KB = 1024 byte, phần dữ liệu màu của ảnh chiếm
+A. 8 KB.
+B. 192 KB.
+*C. 64 KB.
+D. 512 KB.
+Lời giải: Mỗi điểm ảnh 8 bit = 1 byte. Số điểm ảnh: 256 × 256 = 65 536 nên cần 65 536 byte = 65 536 : 1024 = 64 KB.
+
+Câu 23. Một đoạn âm thanh được số hoá hai lần theo phương pháp PCM, cùng một kênh, không nén. Lần thứ hai dùng chu kì lấy mẫu bằng một nửa lần thứ nhất và số bit của mỗi mẫu tăng từ 8 lên 16. So với lần thứ nhất, lượng dữ liệu của lần thứ hai
+A. gấp 2 lần.
+B. gấp 8 lần.
+*C. gấp 4 lần.
+D. gấp 16 lần.
+Lời giải: Chu kì lấy mẫu giảm một nửa thì số mẫu tăng gấp 2. Mỗi mẫu dùng 16 bit thay cho 8 bit thì số bit của mỗi mẫu tăng gấp 2. Lượng dữ liệu tăng 2 × 2 = 4 lần.
+
+Câu 24. Một bản nhạc lưu ở tệp định dạng wav có kích thước 40 MB. Nếu chuyển sang định dạng Mp3 với chất lượng giảm không đáng kể thì kích thước tệp ước chừng còn khoảng
+A. 36 MB.
+B. 20 MB.
+C. 0,04 MB.
+*D. 4 MB.
+Lời giải: Mp3 có thể làm giảm kích thước tệp khoảng 10 lần so với định dạng wav mà chất lượng âm thanh giảm không đáng kể: 40 : 10 = 4 MB.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Minh dùng điện thoại ghi âm giọng nói của mình. Điện thoại số hoá âm thanh theo phương pháp PCM.
+a) Sóng âm của giọng nói trước khi số hoá là tín hiệu tương tự, có đồ thị liên tục. (Đ)
+b) Sau khi số hoá, đoạn ghi âm được biểu diễn bằng dãy các giá trị biên độ đã quy đổi tại các điểm lấy mẫu. (Đ)
+c) Giữa hai lần lấy mẫu liên tiếp, điện thoại vẫn ghi lại mọi thay đổi của biên độ tín hiệu. (S)
+d) Âm thanh số thu được luôn trùng khít hoàn toàn với tín hiệu âm thanh gốc, dù chọn chu kì lấy mẫu lớn hay nhỏ. (S)
+Lời giải: a) Tín hiệu âm thanh có đồ thị liên tục là tín hiệu tương tự (analog). b) Dãy giá trị biên độ đã quy đổi tại các điểm lấy mẫu được ghi lại làm biểu diễn âm thanh. c) Biên độ chỉ được lấy ở các thời điểm rời rạc; trong một chu kì lấy mẫu, giá trị biên độ được coi là không thay đổi. d) Âm thanh số chỉ là xấp xỉ (đồ thị bậc thang) của tín hiệu gốc; chu kì lấy mẫu càng lớn thì càng kém trung thực.
+
+Câu 2. Một bản nhạc dài 200 giây được lưu với tốc độ bit 320 000 bit/s.
+a) Mỗi giây của bản nhạc được biểu diễn bằng 320 000 bit. (Đ)
+b) Dữ liệu âm thanh của bản nhạc chiếm 8 000 000 byte. (Đ)
+c) Nếu lưu bản nhạc này với tốc độ bit 128 000 bit/s thì dữ liệu âm thanh chiếm 4 000 000 byte. (S)
+d) Lưu với tốc độ bit thấp hơn thì tệp nhỏ hơn, đồng thời chất lượng âm thanh cũng cao hơn. (S)
+Lời giải: a) Tốc độ bit là số bit cần thiết để biểu diễn một giây âm thanh. b) 320 000 × 200 = 64 000 000 bit = 8 000 000 byte. c) 128 000 × 200 = 25 600 000 bit = 3 200 000 byte. d) Tốc độ bit thấp hơn thì tệp nhỏ hơn nhưng mỗi giây âm thanh được biểu diễn bằng ít bit hơn nên chất lượng thấp hơn.
+
+Câu 3. Một màn hình máy tính loại LCD đang hiển thị một ảnh màu theo hệ RGB có độ sâu màu 24 bit.
+a) Mỗi điểm ảnh của màn hình được tạo thành từ ba diode đặt cạnh nhau, phát ba màu cơ bản. (Đ)
+b) Điểm ảnh có mã màu (0, 255, 0) hiển thị màu đỏ. (S)
+c) Ảnh này có thể thể hiện được khoảng 16,7 triệu sắc độ màu khác nhau. (Đ)
+d) Ba màu cơ bản của hệ màu RGB là đỏ, vàng và xanh dương. (S)
+Lời giải: a) Màn hình LCD dùng ba diode cạnh nhau phát ba màu theo hệ RGB để tạo thành một điểm ảnh. b) (0, 255, 0) là màu xanh lá cây; màu đỏ có mã (255, 0, 0). c) Mỗi màu cơ bản có 256 sắc độ, tổng cộng 256 × 256 × 256 = 16 777 216, khoảng 16,7 triệu. d) Ba màu cơ bản là đỏ (Red), xanh lá cây (Green), xanh dương (Blue).
+
+Câu 4. Một bảng quảng cáo gồm 20 hàng, mỗi hàng 50 bóng đèn LED một màu; mỗi bóng chỉ có hai trạng thái là sáng hoặc tắt. Coi mỗi bóng LED là một điểm ảnh của ảnh hiện trên bảng.
+a) Ảnh hiện trên bảng có 1000 điểm ảnh. (Đ)
+b) Độ sâu màu của ảnh này là 1 bit. (Đ)
+c) Để lưu không nén một ảnh hiện trên bảng cần 1000 byte. (S)
+d) Nếu thay bằng loại bóng LED có 256 mức sáng khác nhau thì độ sâu màu của ảnh là 256 bit. (S)
+Lời giải: a) 20 × 50 = 1000 điểm ảnh. b) Mỗi điểm ảnh chỉ có 2 trạng thái = 2¹ nên cần 1 bit. c) Cần 1000 × 1 bit = 1000 bit = 125 byte. d) 256 = 2⁸ mức nên độ sâu màu là 8 bit.

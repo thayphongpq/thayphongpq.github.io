@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Tín hiệu âm thanh có đồ thị là một đường liên tục theo thời gian được gọi là
+A. tín hiệu âm thanh số.
+*B. tín hiệu âm thanh tương tự (analog).
+C. tín hiệu âm thanh nén.
+D. tín hiệu âm thanh nhị phân.
+Lời giải: Sóng âm có đồ thị liên tục (dạng hình sin); tín hiệu âm thanh có đồ thị liên tục như vậy gọi là tín hiệu âm thanh tương tự (analog). Âm thanh số chỉ có được sau khi số hoá.
+
+Câu 2. Phương pháp cơ bản để số hoá âm thanh là
+*A. điều chế mã xung (PCM).
+B. phối hợp ba màu cơ bản (RGB).
+C. dùng bảng mã ASCII.
+D. dùng bảng mã Unicode.
+Lời giải: Phương pháp cơ bản số hoá âm thanh là điều chế mã xung (Pulse Code Modulation – PCM). RGB là hệ màu của hình ảnh; ASCII và Unicode là các bảng mã kí tự của dữ liệu văn bản.
+
+Câu 3. Khi số hoá âm thanh, khoảng thời gian giữa hai lần lấy mẫu liên tiếp được gọi là
+A. tốc độ bit.
+B. độ sâu màu.
+*C. chu kì lấy mẫu.
+D. thang giá trị mẫu.
+Lời giải: Khoảng thời gian giữa hai lần lấy mẫu gọi là chu kì lấy mẫu. Tốc độ bit là số bit biểu diễn một giây âm thanh; độ sâu màu là khái niệm của hình ảnh; thang giá trị mẫu là thang các mức dùng để quy đổi biên độ.
+
+Câu 4. Trong thiết bị ghi âm, mạch điện tử ADC có chức năng gì?
+A. Nén tệp âm thanh thành định dạng Mp3.
+B. Khuếch đại âm thanh để phát ra loa.
+C. Chuyển tín hiệu số sang tín hiệu tương tự.
+*D. Chuyển tín hiệu tương tự sang tín hiệu số.
+Lời giải: ADC là viết tắt của Analog to Digital Converter: mạch chuyển tín hiệu tương tự sang tín hiệu số, dùng khi số hoá âm thanh.
+
+Câu 5. Tiếng trống trường truyền qua không khí đến tai người nghe bằng
+*A. sóng âm.
+B. dãy bit.
+C. các điểm ảnh.
+D. tia sáng.
+Lời giải: Âm thanh được truyền đi bằng sóng âm; đồ thị của sóng âm có dạng hình sin, liên tục theo thời gian.
+
+Câu 6. Ảnh bitmap nguyên gốc được lưu vào các tệp có phần mở rộng là
+A. .wav
+B. .mp3
+*C. .bmp
+D. .txt
+Lời giải: Ảnh bitmap nguyên gốc được lưu vào các tệp có phần mở rộng là .bmp. Các tệp .wav, .mp3 là tệp âm thanh; .txt là tệp văn bản.
+
+Câu 7. Độ sâu màu (bit depth) của một ảnh là
+A. tổng số điểm ảnh của ảnh.
+*B. số bit cần thiết để mã hoá thông tin màu của một điểm ảnh.
+C. số byte của tệp ảnh sau khi nén.
+D. số màu cơ bản dùng để tạo ra các màu của ảnh.
+Lời giải: Số bit cần thiết để mã hoá thông tin màu của một điểm ảnh gọi là độ sâu màu (bit depth).
+
+Câu 8. Từ pixel (điểm ảnh) là cách gọi rút gọn của cụm từ tiếng Anh nào?
+A. picture example
+B. pixel electronic
+C. photo element
+*D. picture element
+Lời giải: Điểm ảnh trong tiếng Anh gọi là pixel, từ cụm picture element – phần tử ảnh.
+
+Câu 9. Định dạng ảnh nào sau đây có độ nén tốt, không mất mát chất lượng và có thể có nền trong suốt?
+A. .jpeg
+B. .bmp
+*C. .png
+D. .wav
+Lời giải: Ảnh .png có độ nén tốt, không mất mát chất lượng, có thể có nền trong suốt. Ảnh .jpeg nén có mất mát; .bmp là ảnh nguyên gốc không nén; .wav là định dạng âm thanh.
+
+Câu 10. Số hoá cùng một đoạn âm thanh với cùng một thang giá trị mẫu. Nếu tăng chu kì lấy mẫu thì
+*A. lượng dữ liệu phải lưu giảm đi và âm thanh số kém trung thực hơn.
+B. lượng dữ liệu phải lưu tăng lên và âm thanh số trung thực hơn.
+C. lượng dữ liệu phải lưu giảm đi và âm thanh số trung thực hơn.
+D. lượng dữ liệu phải lưu không đổi vì thời lượng đoạn âm thanh không đổi.
+Lời giải: Chu kì lấy mẫu tăng thì trong mỗi giây lấy được ít mẫu hơn nên lượng dữ liệu giảm; đường bậc thang bám tín hiệu gốc kém hơn nên âm thanh số kém trung thực hơn.
+
+Câu 11. Vì sao âm thanh số chỉ là một xấp xỉ của tín hiệu âm thanh ban đầu?
+A. Vì máy tính không lưu được số lớn hơn 255.
+B. Vì âm thanh số luôn bị nén có mất mát trước khi lưu.
+C. Vì loa và tai nghe không phát được tín hiệu tương tự.
+*D. Vì biên độ chỉ được lấy ở những thời điểm rời rạc và được làm tròn theo một thang gồm hữu hạn mức.
+Lời giải: Khi số hoá, biên độ chỉ được lấy tại các thời điểm cách đều nhau và quy đổi, làm tròn theo thang giá trị mẫu, nên đồ thị liên tục được xấp xỉ bằng đồ thị hình bậc thang.
+
+Câu 12. Khi số hoá âm thanh với thang giá trị mẫu gồm 256 mức, mỗi giá trị mẫu ghi được trong một byte vì
+A. mỗi giây chỉ lấy đúng 256 mẫu.
+*B. 256 = 2⁸ nên 8 bit vừa đủ để phân biệt 256 giá trị từ 0 đến 255.
+C. một byte gồm 256 bit.
+D. giá trị mẫu lớn nhất là 256 và 256 viết trong hệ nhị phân chỉ cần 8 chữ số.
+Lời giải: Thang 256 = 2⁸ mức cho giá trị mẫu từ 0 đến 255, tức từ 00000000 đến 11111111 trong hệ nhị phân, vừa đúng 8 bit = 1 byte. Số 256 không thuộc thang này và cần 9 chữ số nhị phân (100000000).
+
+Câu 13. So với tệp wav của cùng một bản nhạc, tệp Mp3 có đặc điểm nào sau đây?
+A. Kích thước lớn hơn khoảng 10 lần vì chứa nhiều thông tin hơn.
+B. Kích thước bằng nhau nhưng chất lượng âm thanh tốt hơn.
+*C. Kích thước nhỏ hơn khoảng 10 lần do đã bỏ bớt một phần thông tin âm thanh, chất lượng giảm không đáng kể.
+D. Kích thước nhỏ hơn khoảng 10 lần mà không bỏ bớt chút thông tin âm thanh nào.
+Lời giải: Mp3 là định dạng bỏ bớt một phần thông tin âm thanh, có thể làm giảm kích thước tệp khoảng 10 lần so với định dạng wav mà chất lượng âm thanh giảm không đáng kể.
+
+Câu 14. Trong ảnh màu RGB có độ sâu màu 24 bit, điểm ảnh có mã màu (255, 255, 255) hiển thị màu gì?
+*A. Trắng.
+B. Đen.
+C. Đỏ.
+D. Xanh dương.
+Lời giải: Cả ba màu cơ bản đều ở sắc độ đậm nhất 255, phối hợp lại cho màu trắng. Màu đen có mã (0, 0, 0), màu đỏ (255, 0, 0), màu xanh dương (0, 0, 255).
+
+Câu 15. Vì sao lưu ảnh bitmap nguyên gốc, chưa nén, lại rất tốn bộ nhớ?
+A. Vì ảnh bitmap chỉ lưu được ảnh màu, không lưu được ảnh xám.
+B. Vì ảnh bitmap lưu thêm cả âm thanh đi kèm ảnh.
+C. Vì mỗi điểm ảnh của ảnh bitmap luôn cần 1 KB.
+*D. Vì phải lưu thông tin màu của từng điểm ảnh mà không nén.
+Lời giải: Ảnh bitmap nguyên gốc lưu thông tin màu của từng điểm ảnh; ảnh có rất nhiều điểm ảnh nên rất tốn bộ nhớ. Vì vậy người ta nén tệp hoặc giảm bớt một phần thông tin (như .png, .jpeg).
+
+Câu 16. Phát biểu nào sau đây SAI khi nói về ảnh định dạng .jpeg?
+A. Tệp ảnh có dung lượng khá nhỏ nên giảm được chi phí lưu trữ.
+B. Tệp ảnh nhỏ nên khi dùng trên web sẽ tải về nhanh hơn.
+C. Tuy kích thước tệp giảm đáng kể so với ảnh bitmap nhưng chất lượng ảnh đủ tốt.
+*D. Các trang web chỉ dùng được ảnh định dạng .jpeg, không dùng được định dạng ảnh nào khác.
+Lời giải: Ảnh .jpeg nén có mất mát chất lượng nhưng tệp khá nhỏ, tốn ít thời gian truyền và không gian lưu trữ, chất lượng ảnh vẫn đủ tốt. Web còn dùng được các định dạng khác, ví dụ .png, nên phát biểu "các trang web chỉ dùng được ảnh .jpeg" là sai.
+
+Câu 17. Trên màn hình LCD hay OLED, mỗi điểm ảnh được tạo thành từ
+A. một diode duy nhất có thể phát ra mọi màu.
+*B. ba diode đặt cạnh nhau phát ba màu đỏ, xanh lá cây, xanh dương.
+C. hai diode phát hai màu đen và trắng.
+D. bốn diode phát bốn màu xanh lơ, hồng sẫm, vàng, đen.
+Lời giải: Màn hình LCD hay OLED dùng ba diode cạnh nhau phát ba màu theo hệ RGB để tạo thành một điểm ảnh.
+
+Câu 18. Với cùng một bức ảnh, nếu độ sâu màu càng lớn thì
+*A. màu sắc của ảnh càng tinh tế.
+B. số điểm ảnh của ảnh càng nhiều.
+C. tệp ảnh không nén càng nhỏ.
+D. ảnh thể hiện được càng ít màu.
+Lời giải: Độ sâu màu càng lớn thì số màu thể hiện được càng nhiều, màu sắc của ảnh càng tinh tế. Số điểm ảnh không phụ thuộc độ sâu màu; tệp không nén sẽ lớn hơn chứ không nhỏ đi.
+
+Câu 19. Một đoạn ghi âm dài 60 giây được số hoá theo phương pháp PCM: mỗi giây lấy 8000 mẫu, mỗi mẫu ghi bằng 8 bit, chỉ ghi một kênh và không nén. Lượng dữ liệu của đoạn ghi âm là
+A. 60 000 byte.
+*B. 480 000 byte.
+C. 960 000 byte.
+D. 64 000 byte.
+Lời giải: Mỗi mẫu 8 bit = 1 byte nên mỗi giây cần 8000 byte. Trong 60 giây cần 8000 × 60 = 480 000 byte.
+
+Câu 20. Một bài hát dài 4 phút được lưu với tốc độ bit 128 000 bit/s. Dung lượng dữ liệu âm thanh của bài hát là
+A. 512 000 byte.
+B. 7 680 000 byte.
+*C. 3 840 000 byte.
+D. 30 720 000 byte.
+Lời giải: 4 phút = 240 giây. Số bit: 128 000 × 240 = 30 720 000 bit. Đổi ra byte: 30 720 000 : 8 = 3 840 000 byte.
+
+Câu 21. Một ảnh màu có độ sâu màu 24 bit, kích thước 640 × 480 điểm ảnh, được lưu không nén. Biết 1 KB = 1024 byte, phần dữ liệu màu của ảnh chiếm
+A. 300 KB.
+*B. 900 KB.
+C. 7200 KB.
+D. 2700 KB.
+Lời giải: Số điểm ảnh: 640 × 480 = 307 200. Mỗi điểm ảnh 24 bit = 3 byte nên cần 307 200 × 3 = 921 600 byte = 921 600 : 1024 = 900 KB.
+
+Câu 22. Một ảnh xám cần thể hiện được 16 mức xám khác nhau. Độ sâu màu nhỏ nhất phải dùng là
+A. 2 bit.
+B. 3 bit.
+*C. 4 bit.
+D. 16 bit.
+Lời giải: Với độ sâu màu k bit có 2ᵏ mức xám. 2³ = 8 chưa đủ, 2⁴ = 16 vừa đủ, nên cần ít nhất 4 bit.
+
+Câu 23. Máy quét tạo ra một ảnh đen trắng kích thước 800 × 1000 điểm ảnh, mỗi điểm ảnh chỉ là đen hoặc trắng. Nếu lưu không nén thì phần dữ liệu màu của ảnh chiếm
+A. 800 000 byte.
+B. 2 400 000 byte.
+C. 6 400 000 byte.
+*D. 100 000 byte.
+Lời giải: Ảnh đen trắng chỉ có hai sắc độ nên mỗi điểm ảnh cần 1 bit. Số điểm ảnh: 800 × 1000 = 800 000, cần 800 000 bit = 800 000 : 8 = 100 000 byte.
+
+Câu 24. Trong ảnh màu RGB có độ sâu màu 24 bit, một điểm ảnh có mã màu (255, 255, 0), tức là màu đỏ và màu xanh lá cây đều đậm nhất, không có màu xanh dương. Điểm ảnh đó hiển thị màu gì?
+*A. Vàng.
+B. Trắng.
+C. Xanh lơ.
+D. Hồng tím.
+Lời giải: Trong hệ màu RGB, đỏ phối hợp với xanh lá cây cho màu vàng. Trắng cần cả ba màu (255, 255, 255); xanh lơ là xanh lá cây với xanh dương (0, 255, 255); hồng tím là đỏ với xanh dương (255, 0, 255).
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một đoạn âm thanh dài 10 giây được số hoá theo phương pháp PCM: mỗi giây lấy 1000 mẫu, các mẫu cách đều nhau, mỗi mẫu được ghi bằng 8 bit, chỉ ghi một kênh.
+a) Chu kì lấy mẫu là 0,001 giây. (Đ)
+b) Cả đoạn âm thanh có 10 000 mẫu. (Đ)
+c) Mỗi giá trị mẫu là một số nguyên trong khoảng từ 0 đến 1000. (S)
+d) Tốc độ bit của đoạn âm thanh này là 1000 bit/s. (S)
+Lời giải: a) Mỗi giây 1000 mẫu cách đều nên hai lần lấy mẫu cách nhau 1 : 1000 = 0,001 giây. b) 1000 × 10 = 10 000 mẫu. c) Mỗi mẫu 8 bit nên giá trị mẫu nằm trong khoảng từ 0 đến 255. d) Mỗi giây cần 1000 × 8 = 8000 bit nên tốc độ bit là 8000 bit/s.
+
+Câu 2. Một trang nhạc số cho phép tải cùng một bài hát với ba lựa chọn: tốc độ bit 128 000 bit/s, tốc độ bit 320 000 bit/s (hai lựa chọn này đã bỏ bớt một phần thông tin âm thanh) và Lossless.
+a) Tệp tải ở mức 320 000 bit/s có kích thước lớn hơn tệp tải ở mức 128 000 bit/s. (Đ)
+b) Lựa chọn Lossless là dạng nén dữ liệu nhưng không làm giảm chất lượng âm thanh. (Đ)
+c) Trong ba lựa chọn, tệp ở mức 128 000 bit/s cho chất lượng âm thanh tốt nhất vì tệp nhỏ nhất. (S)
+d) Tốc độ bit 320 000 bit/s nghĩa là toàn bộ bài hát được lưu bằng đúng 320 000 bit. (S)
+Lời giải: a) Cùng thời lượng, tốc độ bit lớn hơn thì cần nhiều bit hơn (gấp 2,5 lần). b) Lossless là định dạng âm thanh không mất mát. c) Tệp nhỏ nhất là tệp đã bỏ bớt nhiều thông tin nhất nên chất lượng thấp nhất trong ba lựa chọn. d) Tốc độ bit là số bit dùng để biểu diễn MỘT GIÂY âm thanh, không phải cả bài hát.
+
+Câu 3. Xét một ảnh màu theo hệ RGB có độ sâu màu 24 bit.
+a) Mỗi màu cơ bản được mã hoá bởi 8 bit, tương ứng với 256 sắc độ khác nhau. (Đ)
+b) Điểm ảnh có mã màu (255, 0, 0) là điểm ảnh màu đỏ. (Đ)
+c) Mã màu của một màu cơ bản càng nhỏ thì sắc độ của màu đó càng đậm. (S)
+d) Ảnh này chỉ thể hiện được tối đa 256 màu khác nhau. (S)
+Lời giải: a) 24 bit chia đều cho ba màu cơ bản, mỗi màu 8 bit, 2⁸ = 256 sắc độ. b) (255, 0, 0): đỏ đậm nhất, không có xanh lá cây và xanh dương. c) Mã 255 có sắc độ đậm nhất; mã càng nhỏ thì độ màu càng giảm, đến 0 là mất màu. d) Có 256 × 256 × 256 tổ hợp, khoảng 16,7 triệu màu.
+
+Câu 4. Bạn An dùng điện thoại thông minh chụp một bức ảnh màu có độ sâu màu 24 bit, sau đó chuyển thành ảnh xám có độ sâu màu 8 bit với cùng số điểm ảnh.
+a) Điện thoại thông minh, máy ảnh số và máy quét đều là những thiết bị có thể số hoá hình ảnh. (Đ)
+b) Ảnh xám có độ sâu màu 8 bit thể hiện được 256 sắc độ xám khác nhau. (Đ)
+c) Nếu giảm độ sâu màu của ảnh xám xuống còn 2 bit thì ảnh còn 8 mức xám. (S)
+d) Khi lưu không nén, phần dữ liệu màu của ảnh xám 8 bit bằng một phần ba của ảnh màu 24 bit. (Đ)
+Lời giải: a) Việc số hoá hình ảnh có thể thực hiện bằng máy ảnh số, máy quét, điện thoại thông minh. b) 2⁸ = 256 mức xám. c) 2 bit chỉ cho 2² = 4 mức xám. d) Cùng số điểm ảnh, mỗi điểm ảnh dùng 8 bit thay cho 24 bit nên dữ liệu bằng 8 : 24 = một phần ba.
