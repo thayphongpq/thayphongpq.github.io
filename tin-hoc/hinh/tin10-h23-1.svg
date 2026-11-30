@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 404" width="520" height="404" font-family="Segoe UI, Arial, sans-serif">
+  <title>Minh hoạ: tác dụng của các lệnh append, insert, remove, clear trên danh sách A</title>
+  <rect width="520" height="404" fill="#fbf8f1"/>
+  <!-- tiêu đề cột -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="#17283b">Lệnh (thực hiện lần lượt)</text>
+  <text x="250" y="28" font-size="14" font-weight="700" fill="#17283b">A sau lệnh (số nhỏ = chỉ số)</text>
+  <g stroke="#e3dccd" stroke-width="1">
+    <line x1="16" y1="40" x2="504" y2="40"/>
+    <line x1="16" y1="112" x2="504" y2="112"/>
+    <line x1="16" y1="184" x2="504" y2="184"/>
+    <line x1="16" y1="256" x2="504" y2="256"/>
+    <line x1="16" y1="328" x2="504" y2="328"/>
+  </g>
+
+  <!-- Hàng 0: ban đầu -->
+  <text x="20" y="74" font-size="15" font-family="Consolas, monospace" fill="#17283b">A = [1, 2, 6, 10]</text>
+  <text x="20" y="94" font-size="13" fill="#5b6877">danh sách ban đầu</text>
+  <g font-size="13" fill="#5b6877" text-anchor="middle">
+    <text x="270" y="60">0</text><text x="312" y="60">1</text><text x="354" y="60">2</text><text x="396" y="60">3</text>
+  </g>
+  <g fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5">
+    <rect x="250" y="66" width="40" height="34" rx="4"/><rect x="292" y="66" width="40" height="34" rx="4"/><rect x="334" y="66" width="40" height="34" rx="4"/><rect x="376" y="66" width="40" height="34" rx="4"/>
+  </g>
+  <g font-size="16" fill="#17283b" text-anchor="middle">
+    <text x="270" y="89">1</text><text x="312" y="89">2</text><text x="354" y="89">6</text><text x="396" y="89">10</text>
+  </g>
+
+  <!-- Hàng 1: append(7) -->
+  <text x="20" y="146" font-size="15" font-family="Consolas, monospace" fill="#17283b">A.append(7)</text>
+  <text x="20" y="166" font-size="13" fill="#5b6877">thêm 7 vào cuối</text>
+  <g font-size="13" fill="#5b6877" text-anchor="middle">
+    <text x="270" y="132">0</text><text x="312" y="132">1</text><text x="354" y="132">2</text><text x="396" y="132">3</text><text x="438" y="132">4</text>
+  </g>
+  <g fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5">
+    <rect x="250" y="138" width="40" height="34" rx="4"/><rect x="292" y="138" width="40" height="34" rx="4"/><rect x="334" y="138" width="40" height="34" rx="4"/><rect x="376" y="138" width="40" height="34" rx="4"/>
+  </g>
+  <rect x="418" y="138" width="40" height="34" rx="4" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <g font-size="16" fill="#17283b" text-anchor="middle">
+    <text x="270" y="161">1</text><text x="312" y="161">2</text><text x="354" y="161">6</text><text x="396" y="161">10</text><text x="438" y="161" font-weight="700" fill="#b45309">7</text>
+  </g>
+
+  <!-- Hàng 2: insert(2, 5) -->
+  <text x="20" y="218" font-size="15" font-family="Consolas, monospace" fill="#17283b">A.insert(2, 5)</text>
+  <text x="20" y="236" font-size="13" fill="#5b6877">chèn 5 vào chỉ số 2;</text>
+  <text x="20" y="251" font-size="13" fill="#5b6877">6, 10, 7 dịch sang phải</text>
+  <g font-size="13" fill="#5b6877" text-anchor="middle">
+    <text x="270" y="204">0</text><text x="312" y="204">1</text><text x="354" y="204">2</text><text x="396" y="204">3</text><text x="438" y="204">4</text><text x="480" y="204">5</text>
+  </g>
+  <g fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5">
+    <rect x="250" y="210" width="40" height="34" rx="4"/><rect x="292" y="210" width="40" height="34" rx="4"/><rect x="376" y="210" width="40" height="34" rx="4"/><rect x="418" y="210" width="40" height="34" rx="4"/><rect x="460" y="210" width="40" height="34" rx="4"/>
+  </g>
+  <rect x="334" y="210" width="40" height="34" rx="4" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <g font-size="16" fill="#17283b" text-anchor="middle">
+    <text x="270" y="233">1</text><text x="312" y="233">2</text><text x="354" y="233" font-weight="700" fill="#b45309">5</text><text x="396" y="233">6</text><text x="438" y="233">10</text><text x="480" y="233">7</text>
+  </g>
+
+  <!-- Hàng 3: remove(6) -->
+  <text x="20" y="290" font-size="15" font-family="Consolas, monospace" fill="#17283b">A.remove(6)</text>
+  <text x="20" y="310" font-size="13" fill="#5b6877">xoá số 6; 10 và 7 dồn lên</text>
+  <g font-size="13" fill="#5b6877" text-anchor="middle">
+    <text x="270" y="276">0</text><text x="312" y="276">1</text><text x="354" y="276">2</text><text x="396" y="276">3</text><text x="438" y="276">4</text>
+  </g>
+  <g fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5">
+    <rect x="250" y="282" width="40" height="34" rx="4"/><rect x="292" y="282" width="40" height="34" rx="4"/><rect x="334" y="282" width="40" height="34" rx="4"/><rect x="376" y="282" width="40" height="34" rx="4"/><rect x="418" y="282" width="40" height="34" rx="4"/>
+  </g>
+  <g font-size="16" fill="#17283b" text-anchor="middle">
+    <text x="270" y="305">1</text><text x="312" y="305">2</text><text x="354" y="305">5</text><text x="396" y="305">10</text><text x="438" y="305">7</text>
+  </g>
+
+  <!-- Hàng 4: clear() -->
+  <text x="20" y="362" font-size="15" font-family="Consolas, monospace" fill="#17283b">A.clear()</text>
+  <text x="20" y="382" font-size="13" fill="#5b6877">xoá toàn bộ, len(A) = 0</text>
+  <rect x="250" y="354" width="150" height="34" rx="4" fill="#fff" stroke="#5b6877" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="325" y="377" font-size="16" fill="#17283b" text-anchor="middle"><tspan font-family="Consolas, monospace">[]</tspan>  danh sách rỗng</text>
+</svg>

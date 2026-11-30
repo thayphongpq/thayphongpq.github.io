@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 384" width="520" height="384" font-family="Segoe UI, Arial, sans-serif">
+  <title>Minh hoạ: lệnh insert khi chỉ số âm hoặc vượt quá độ dài danh sách</title>
+  <rect width="520" height="384" fill="#fbf8f1"/>
+  <text x="20" y="28" font-size="14" font-weight="700" fill="#17283b">Lệnh</text>
+  <text x="300" y="28" font-size="14" font-weight="700" fill="#17283b">A sau lệnh</text>
+  <g stroke="#e3dccd" stroke-width="1">
+    <line x1="16" y1="40" x2="504" y2="40"/>
+    <line x1="16" y1="112" x2="504" y2="112"/>
+    <line x1="16" y1="184" x2="504" y2="184"/>
+    <line x1="16" y1="256" x2="504" y2="256"/>
+    <line x1="16" y1="328" x2="504" y2="328"/>
+  </g>
+
+  <!-- Hàng 0: ban đầu -->
+  <text x="20" y="74" font-size="15" font-family="Consolas, monospace" fill="#17283b">A = [1, 2, 3]</text>
+  <text x="20" y="94" font-size="13" fill="#5b6877">ban đầu, len(A) = 3</text>
+  <g font-size="13" fill="#5b6877" text-anchor="middle">
+    <text x="320" y="60">0</text><text x="362" y="60">1</text><text x="404" y="60">2</text>
+  </g>
+  <g fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5">
+    <rect x="300" y="66" width="40" height="34" rx="4"/><rect x="342" y="66" width="40" height="34" rx="4"/><rect x="384" y="66" width="40" height="34" rx="4"/>
+  </g>
+  <g font-size="16" fill="#17283b" text-anchor="middle">
+    <text x="320" y="89">1</text><text x="362" y="89">2</text><text x="404" y="89">3</text>
+  </g>
+
+  <!-- Hàng 1: insert(-1, 9) -->
+  <text x="20" y="146" font-size="15" font-family="Consolas, monospace" fill="#17283b">A.insert(-1, 9)</text>
+  <text x="20" y="166" font-size="13" fill="#5b6877">vị trí: 3 + (−1) = 2 → trước số cuối</text>
+  <g font-size="13" fill="#5b6877" text-anchor="middle">
+    <text x="320" y="132">0</text><text x="362" y="132">1</text><text x="404" y="132">2</text><text x="446" y="132">3</text>
+  </g>
+  <g fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5">
+    <rect x="300" y="138" width="40" height="34" rx="4"/><rect x="342" y="138" width="40" height="34" rx="4"/><rect x="426" y="138" width="40" height="34" rx="4"/>
+  </g>
+  <rect x="384" y="138" width="40" height="34" rx="4" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <g font-size="16" fill="#17283b" text-anchor="middle">
+    <text x="320" y="161">1</text><text x="362" y="161">2</text><text x="404" y="161" font-weight="700" fill="#b45309">9</text><text x="446" y="161">3</text>
+  </g>
+
+  <!-- Hàng 2: insert(-10, 9) -->
+  <text x="20" y="218" font-size="15" font-family="Consolas, monospace" fill="#17283b">A.insert(-10, 9)</text>
+  <text x="20" y="238" font-size="13" fill="#5b6877">3 + (−10) &lt; 0 → chèn vào đầu</text>
+  <g font-size="13" fill="#5b6877" text-anchor="middle">
+    <text x="320" y="204">0</text><text x="362" y="204">1</text><text x="404" y="204">2</text><text x="446" y="204">3</text>
+  </g>
+  <g fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5">
+    <rect x="342" y="210" width="40" height="34" rx="4"/><rect x="384" y="210" width="40" height="34" rx="4"/><rect x="426" y="210" width="40" height="34" rx="4"/>
+  </g>
+  <rect x="300" y="210" width="40" height="34" rx="4" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <g font-size="16" fill="#17283b" text-anchor="middle">
+    <text x="320" y="233" font-weight="700" fill="#b45309">9</text><text x="362" y="233">1</text><text x="404" y="233">2</text><text x="446" y="233">3</text>
+  </g>
+
+  <!-- Hàng 3: insert(100, 9) -->
+  <text x="20" y="290" font-size="15" font-family="Consolas, monospace" fill="#17283b">A.insert(100, 9)</text>
+  <text x="20" y="310" font-size="13" fill="#5b6877">100 ≥ 3 → chèn vào cuối</text>
+  <g font-size="13" fill="#5b6877" text-anchor="middle">
+    <text x="320" y="276">0</text><text x="362" y="276">1</text><text x="404" y="276">2</text><text x="446" y="276">3</text>
+  </g>
+  <g fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5">
+    <rect x="300" y="282" width="40" height="34" rx="4"/><rect x="342" y="282" width="40" height="34" rx="4"/><rect x="384" y="282" width="40" height="34" rx="4"/>
+  </g>
+  <rect x="426" y="282" width="40" height="34" rx="4" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <g font-size="16" fill="#17283b" text-anchor="middle">
+    <text x="320" y="305">1</text><text x="362" y="305">2</text><text x="404" y="305">3</text><text x="446" y="305" font-weight="700" fill="#b45309">9</text>
+  </g>
+
+  <text x="20" y="350" font-size="13" fill="#5b6877">Mỗi lệnh thực hiện riêng trên A = [1, 2, 3] ban đầu. Số nhỏ là chỉ số.</text>
+  <text x="20" y="370" font-size="13" fill="#b42318">Chỉ số âm k: vị trí chèn là len(A) + k; nếu kết quả ≤ 0 thì chèn vào đầu.</text>
+</svg>
