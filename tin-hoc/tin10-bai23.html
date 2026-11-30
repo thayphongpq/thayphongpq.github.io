@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 23. Một số lệnh làm việc với dữ liệu danh sách – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 23</small>Một số lệnh làm việc với dữ liệu danh sách</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 115–118.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết cách duyệt danh sách bằng toán tử <code>in</code>.</li>
+  <li>Biết và thực hiện được một số phương thức thường dùng với danh sách.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Ở bài trước, em đã biết dùng lệnh <code>append()</code> để thêm phần tử vào <b>cuối</b> một danh sách. Vậy Python có lệnh nào để:
+<ul>
+  <li>xoá nhanh một danh sách?</li>
+  <li>chèn thêm phần tử vào đầu hay vào giữa danh sách?</li>
+  <li>kiểm tra một phần tử có nằm trong một danh sách không?</li>
+</ul>
+<details class="goi-y"><summary>Gợi ý</summary><p>Lần lượt là <code>A.clear()</code> (mục 2), <code>A.insert(k, x)</code> (mục 2) và toán tử <code>in</code>: <code>x in A</code> (mục 1).</p></details></div>
+
+<h2>1. Duyệt danh sách với toán tử in</h2>
+<div class="hoat-dong"><b>Hoạt động 1.</b> Sử dụng toán tử <code>in</code> với danh sách: quan sát các ví dụ sau để biết cách dùng toán tử <code>in</code> để duyệt một danh sách.</div>
+<p><b>Ví dụ 1.</b> Dùng toán tử <code>in</code> để kiểm tra một giá trị có nằm trong danh sách hay không.</p>
+<pre><code>&gt;&gt;&gt; A = [1,2,3,4,5]
+&gt;&gt;&gt; 2 in A
+True
+&gt;&gt;&gt; 10 in A
+False</code></pre>
+<p>Số nguyên 2 nằm trong dãy A nên kết quả trả lại <code>True</code>; số 10 không nằm trong dãy A nên kết quả trả lại <code>False</code>. Cú pháp:</p>
+<pre><code>&lt;giá trị&gt; in &lt;danh sách&gt;</code></pre>
+<p>Nếu <code>&lt;giá trị&gt;</code> có trong <code>&lt;danh sách&gt;</code> thì biểu thức trả lại <code>True</code>, nếu không thì trả lại <code>False</code>. Đây là một biểu thức lôgic nên có thể dùng làm điều kiện của lệnh <code>if</code>, <code>while</code>.</p>
+<p><b>Ví dụ 2.</b> Dùng toán tử <code>in</code> để duyệt từng phần tử của danh sách. Khi thực hiện lệnh <code>for</code>, biến <code>k</code> lần lượt nhận các giá trị từ dãy A:</p>
+<pre><code>&gt;&gt;&gt; A = [10,11,12,13,14,15]
+&gt;&gt;&gt; for k in A:
+        print(k, end = " ")
+10 11 12 13 14 15</code></pre>
+<p>So với cách ở Bài 22 (<code>for i in range(len(A)):</code> rồi dùng <code>A[i]</code>), cách này ngắn hơn: biến chạy nhận thẳng <b>giá trị</b> của từng phần tử, không cần dùng chỉ số.</p>
+<div class="ghi-nho"><ul>
+  <li>Toán tử <code>in</code> dùng để kiểm tra một phần tử có nằm trong danh sách đã cho không. Kết quả trả lại <code>True</code> (Đúng) hoặc <code>False</code> (Sai): <code>&lt;giá trị&gt; in &lt;danh sách&gt;</code></li>
+  <li>Có thể duyệt nhanh từng phần tử của danh sách bằng toán tử <code>in</code> và lệnh <code>for</code> mà không cần sử dụng lệnh <code>range()</code>.</li>
+</ul></div>
+<div class="chu-y"><p>Toán tử <code>in</code> phân biệt <b>số</b> với <b>xâu kí tự</b>: số <code>1</code> và xâu <code>"1"</code> là hai giá trị khác nhau. Với <code>A = ["1", "2"]</code> thì <code>1 in A</code> cho <code>False</code>, còn <code>"1" in A</code> cho <code>True</code>.</p></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Giả sử <code>A = ["0","1","01","10"]</code>. Các biểu thức sau trả về giá trị đúng hay sai? a) <code>1 in A</code>; b) <code>"01" in A</code>.</li>
+  <li>Hãy giải thích ý nghĩa từ khoá <code>in</code> trong câu lệnh sau:
+<pre><code>for i in range(10):
+    &lt;các lệnh&gt;</code></pre></li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>a) <code>False</code>: 1 là số nguyên, còn A chỉ chứa các xâu kí tự. b) <code>True</code>: xâu <code>"01"</code> là một phần tử của A.</li>
+  <li><code>in</code> cho biết biến <code>i</code> lần lượt nhận từng giá trị trong vùng giá trị <code>range(10)</code>, tức là 0, 1, 2, …, 9; với mỗi giá trị, các lệnh trong khối lệnh được thực hiện một lần (10 lần tất cả).</li>
+</ol></details>
+
+<h2>2. Một số lệnh làm việc với danh sách</h2>
+<div class="hoat-dong"><b>Hoạt động 2.</b> Tìm hiểu một số lệnh làm việc với danh sách: quan sát các ví dụ sau để tìm hiểu một số lệnh (phương thức) làm việc với dữ liệu kiểu danh sách.</div>
+
+<h3>a) Lệnh clear() – xoá toàn bộ danh sách</h3>
+<pre><code>&gt;&gt;&gt; A = [1,2,3,4,5]
+&gt;&gt;&gt; A.clear()
+&gt;&gt;&gt; A
+[]</code></pre>
+<p>Sau khi thực hiện lệnh <code>clear()</code>, danh sách gốc trở thành <b>rỗng</b> (độ dài 0). Biến A vẫn còn, chỉ là không còn phần tử nào.</p>
+
+<h3>b) Lệnh remove(value) – xoá phần tử theo giá trị</h3>
+<p>Lệnh <code>remove(value)</code> xoá <b>phần tử đầu tiên</b> của danh sách có giá trị <code>value</code>. Nếu không có phần tử nào như vậy thì lệnh báo lỗi.</p>
+<pre><code>&gt;&gt;&gt; A = [1,2,3,4,5]
+&gt;&gt;&gt; A.remove(1)
+&gt;&gt;&gt; A
+[2, 3, 4, 5]
+&gt;&gt;&gt; A.remove(10)
+Traceback (most recent call last):
+  File "&lt;pyshell#25&gt;", line 1, in &lt;module&gt;
+    A.remove(10)
+ValueError: list.remove(x): x not in list</code></pre>
+<p>Số 10 không có trong danh sách nên Python báo lỗi <code>ValueError</code> (con số trong <code>&lt;pyshell#25&gt;</code> là số thứ tự lệnh trong cửa sổ Python, mỗi máy một khác).</p>
+<p>Nếu có nhiều phần tử cùng giá trị thì chỉ phần tử <b>đứng đầu tiên</b> bị xoá: với <code>A = [4, 7, 4]</code>, sau <code>A.remove(4)</code> ta có <code>[7, 4]</code>.</p>
+
+<h3>c) Lệnh insert(index, value) – chèn phần tử vào danh sách</h3>
+<pre><code>&gt;&gt;&gt; A = [1,2,6,10]
+&gt;&gt;&gt; A.insert(2,5)
+&gt;&gt;&gt; A
+[1, 2, 5, 6, 10]</code></pre>
+<p>Lệnh <code>insert()</code> có hai tham số cần nhập: <b>vị trí cần chèn</b> và <b>giá trị được chèn</b>. Lệnh <code>insert(index,value)</code> chèn giá trị <code>value</code> vào danh sách tại vị trí <code>index</code> và đẩy các phần tử từ vị trí này sang phải. Ở ví dụ trên, <code>insert(2,5)</code> chèn số 5 tại chỉ số 2; các số 6, 10 dịch sang phải một vị trí.</p>
+<p><b>Chú ý.</b> Nếu <code>index</code> nằm ngoài phạm vi chỉ số của danh sách thì lệnh vẫn có tác dụng, không báo lỗi:</p>
+<ul>
+  <li>Nếu <code>index</code> lớn hơn hoặc bằng <code>len(A)</code> thì giá trị được chèn vào <b>cuối</b> danh sách.</li>
+  <li>Nếu <code>index</code> là số âm thì Python tính vị trí chèn là <code>len(A) + index</code> (đếm ngược từ cuối danh sách). Chỉ khi kết quả này nhỏ hơn hoặc bằng 0 thì giá trị mới được chèn vào <b>đầu</b> danh sách.</li>
+</ul>
+<pre><code>&gt;&gt;&gt; A = []
+&gt;&gt;&gt; A.insert(-10,1)
+&gt;&gt;&gt; A.insert(100,2)
+&gt;&gt;&gt; A
+[1, 2]</code></pre>
+<p>Lệnh <code>A.insert(-10,1)</code> chèn số 1 vào đầu danh sách A (lúc này A rỗng, len(A) = 0 và 0 + (−10) &lt; 0); lệnh <code>A.insert(100,2)</code> chèn số 2 vào cuối danh sách A (lúc này A = [1], len(A) = 1 và 100 ≥ 1).</p>
+<div class="chu-y"><p>Không phải cứ chỉ số âm là chèn vào đầu. Với <code>A = [1,2,3]</code>, lệnh <code>A.insert(-1,9)</code> cho <code>[1, 2, 9, 3]</code>: vị trí chèn là 3 + (−1) = 2, tức là chèn <b>trước phần tử cuối cùng</b>. Muốn chèn vào đầu danh sách, em nên viết rõ <code>A.insert(0, x)</code>.</p></div>
+<figure class="hinh"><img src="hinh/tin10-h23-2.svg" width="520" height="384" alt="Minh hoạ lệnh insert với chỉ số nằm ngoài phạm vi, mỗi lệnh thực hiện riêng trên A = [1, 2, 3]: A.insert(-1, 9) cho [1, 2, 9, 3] vì vị trí là 3 + (−1) = 2; A.insert(-10, 9) cho [9, 1, 2, 3] vì 3 + (−10) nhỏ hơn 0 nên chèn vào đầu; A.insert(100, 9) cho [1, 2, 3, 9] vì 100 lớn hơn 3 nên chèn vào cuối."><figcaption>Minh hoạ: lệnh insert khi chỉ số âm hoặc vượt quá độ dài danh sách</figcaption></figure>
+
+<div class="ghi-nho"><p>Một số lệnh làm việc với dữ liệu danh sách:</p>
+<div class="bang"><table>
+  <tr><th>Lệnh</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>A.append(x)</code></td><td>Bổ sung phần tử <b>x</b> vào cuối danh sách A.</td></tr>
+  <tr><td><code>A.insert(k,x)</code></td><td>Chèn phần tử <b>x</b> vào vị trí <b>k</b> của danh sách A (các phần tử từ vị trí k dịch sang phải).</td></tr>
+  <tr><td><code>A.clear()</code></td><td>Xoá toàn bộ dữ liệu của danh sách A.</td></tr>
+  <tr><td><code>A.remove(x)</code></td><td>Xoá phần tử <b>x</b> (phần tử đầu tiên có giá trị x) khỏi danh sách A; báo lỗi nếu A không có x.</td></tr>
+</table></div></div>
+<figure class="hinh"><img src="hinh/tin10-h23-1.svg" width="520" height="404" alt="Minh hoạ các lệnh thực hiện lần lượt trên danh sách A. Ban đầu A = [1, 2, 6, 10]. Sau A.append(7): [1, 2, 6, 10, 7]. Sau A.insert(2, 5): [1, 2, 5, 6, 10, 7]. Sau A.remove(6): [1, 2, 5, 10, 7]. Sau A.clear(): danh sách rỗng. Phía trên mỗi ô là chỉ số của phần tử."><figcaption>Minh hoạ: tác dụng của các lệnh append, insert, remove, clear (thực hiện lần lượt trên cùng danh sách A)</figcaption></figure>
+<div class="chu-y"><ul>
+  <li>Nhầm <code>del A[i]</code> với <code>A.remove(x)</code>: <code>del A[2]</code> xoá phần tử có <b>chỉ số</b> 2, còn <code>A.remove(2)</code> xoá phần tử có <b>giá trị</b> 2. Với <code>A = [2, 4, 2, 6]</code>: <code>del A[2]</code> cho <code>[2, 4, 6]</code>, còn <code>A.remove(2)</code> cho <code>[4, 2, 6]</code>.</li>
+  <li>Viết ngược thứ tự tham số của <code>insert</code>: <code>A.insert(5, 2)</code> là chèn số 2 vào vị trí 5, không phải chèn số 5 vào vị trí 2.</li>
+  <li>Gọi <code>A.remove(x)</code> khi x không có trong A sẽ báo lỗi. Có thể kiểm tra trước: <code>if x in A: A.remove(x)</code>.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Khi nào thì lệnh <code>A.append(1)</code> và <code>A.insert(0,1)</code> có tác dụng giống nhau?</li>
+  <li>Danh sách A trước và sau lệnh <code>insert()</code> là <code>[1,4,10,0]</code> và <code>[1,4,10,5,0]</code>. Lệnh đã dùng là gì?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>Khi A là danh sách rỗng: lúc đó cả hai lệnh đều cho <code>[1]</code>. Nếu A có phần tử thì <code>append</code> thêm 1 vào cuối, còn <code>insert(0,1)</code> chèn 1 vào đầu, nên thường cho hai kết quả khác nhau (chỉ trùng nhau trong trường hợp đặc biệt mọi phần tử của A đều bằng 1).</li>
+  <li><code>A.insert(3,5)</code>: số 5 nằm ở chỉ số 3 của danh sách mới (sau 1, 4, 10), số 0 bị đẩy sang phải.</li>
+</ol></details>
+
+<h2>3. Thực hành – chạy thử ngay trên trang</h2>
+<p>Bấm <b>▶ Chạy</b>. Chương trình có <code>input()</code> sẽ lấy dữ liệu trong ô "Dữ liệu vào" (mỗi dòng một giá trị). Em sửa dữ liệu hoặc sửa mã rồi chạy lại.</p>
+
+<div class="py" data-vao="3\nAn\nBình\nChi">
+  <p class="py__de"><b>Nhiệm vụ 1 (SGK).</b> Nhập số n từ bàn phím, sau đó nhập danh sách n tên học sinh trong lớp và in ra danh sách này, mỗi tên trên một dòng, theo thứ tự <b>ngược lại</b> với thứ tự đã nhập. Vì cần in ngược nên mỗi tên vừa nhập được chèn vào <b>đầu</b> danh sách bằng lệnh <code>insert(0, name)</code>.</p>
+  <textarea class="py__ma" rows="8">dsLop = []
+n = int(input("Nhập số học sinh trong lớp: "))
+for i in range(n):
+    name = input("Nhập họ tên học sinh thứ " + str(i+1) + ": ")
+    dsLop.insert(0,name)
+print("Danh sách học sinh đã nhập:")
+for name in dsLop:
+    print(name)</textarea>
+  <details class="goi-y"><summary>Kết quả với dữ liệu mẫu</summary><p>Nhập 3 tên An, Bình, Chi thì danh sách lần lượt là <code>['An']</code> → <code>['Bình', 'An']</code> → <code>['Chi', 'Bình', 'An']</code>, nên in ra Chi, Bình, An (mỗi tên một dòng). Vòng <code>for name in dsLop:</code> duyệt danh sách bằng toán tử <code>in</code>, không cần <code>range()</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Nhiệm vụ 2 (SGK).</b> Cho trước dãy số A. Xoá đi các phần tử có giá trị nhỏ hơn 0. Cách làm: duyệt từng phần tử của A, nếu phần tử nhỏ hơn 0 thì xoá đi.</p>
+  <textarea class="py__ma" rows="8">A = [0,1,-3,-10,5,9,-20,55]
+i = 0
+while i &lt; len(A):
+    if A[i] &lt; 0:
+        A.remove(A[i])
+    else:
+        i = i + 1
+print(A)</textarea>
+  <details class="goi-y"><summary>Giải thích</summary><p>Kết quả: <code>[0, 1, 5, 9, 55]</code>. Khi xoá một phần tử, các phần tử phía sau dồn lên một vị trí, phần tử mới ở vị trí i chưa được kiểm tra, vì vậy <b>không tăng i</b>; chỉ khi phần tử không bị xoá mới tăng i. Ở đây dùng <code>while</code> chứ không dùng <code>for i in range(len(A))</code> vì độ dài A thay đổi trong lúc lặp.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Nhiệm vụ 3 (SGK, đã sửa điều kiện lặp).</b> Cho trước dãy số A. Tìm và chỉ ra vị trí đầu tiên của A mà ba số hạng liên tiếp có giá trị là 1, 2, 3. Nếu tìm thấy thì thông báo vị trí, nếu không thì thông báo "Không tìm thấy mẫu". Em chạy chương trình, rồi đổi dòng đầu thành <code>A = [0,1,2,3]</code> và chạy lại để kiểm tra tính đúng đắn.</p>
+  <textarea class="py__ma" rows="13">A = [0,4,0,1,2,3,8,9,0,1,2,3,17,-16,0,1,2]
+p = [1,2,3]
+pkq = -1
+i = 0
+while i &lt;= len(A) - 3 and pkq == -1:
+    if A[i] == p[0] and A[i+1] == p[1] and A[i+2] == p[2]:
+        pkq = i
+    else:
+        i = i + 1
+if pkq &gt;= 0:
+    print("Tìm thấy mẫu ",p," tại vị trí", pkq)
+else:
+    print("Không tìm thấy mẫu",p)</textarea>
+  <details class="goi-y"><summary>Giải thích và chỗ đã sửa so với SGK</summary>
+  <p>Với dãy A cho sẵn, chương trình in <code>Tìm thấy mẫu  [1, 2, 3]  tại vị trí 3</code> (có hai dấu cách liền nhau vì <code>print()</code> tự chèn một dấu cách giữa các giá trị). Biến <code>pkq</code> lưu vị trí tìm thấy, bằng −1 khi chưa tìm thấy; khi tìm thấy, <code>pkq == -1</code> thành sai nên vòng lặp dừng ngay.</p>
+  <p>SGK viết điều kiện <code>while i &lt; len(A) - 3 and pkq == -1:</code>. Điều kiện này bỏ sót vị trí cuối cùng có thể bắt đầu mẫu là <code>i = len(A) - 3</code> (ba số A[i], A[i+1], A[i+2] vẫn nằm trong dãy). Ví dụ với <code>A = [0,1,2,3]</code>, mẫu bắt đầu ở vị trí 1 = len(A) − 3, chương trình theo SGK lại báo "Không tìm thấy mẫu". Vì vậy ở đây dùng <code>i &lt;= len(A) - 3</code> (hoặc viết <code>i &lt; len(A) - 2</code>); với <code>A = [0,1,2,3]</code> chương trình in đúng vị trí 1.</p></details>
+</div>
+
+<h2>4. Luyện tập</h2>
+<div class="py">
+  <p class="py__de"><b>Luyện tập 1 (SGK).</b> Cho dãy số <code>[1,2,2,3,4,5,5]</code>. Viết lệnh thực hiện: a) chèn số 1 vào ngay sau giá trị 1 của dãy; b) chèn số 3 và số 4 vào danh sách để dãy có số 3 và số 4 liền nhau hai lần.</p>
+  <textarea class="py__ma" rows="4">A = [1,2,2,3,4,5,5]
+# a) Em viết lệnh chèn số 1 ngay sau giá trị 1
+
+print(A)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><p>a) Giá trị 1 ở chỉ số 0, nên chèn vào chỉ số 1:</p><pre><code>A = [1,2,2,3,4,5,5]
+A.insert(1,1)
+print(A)       # [1, 1, 2, 2, 3, 4, 5, 5]</code></pre>
+  <p>b) Có nhiều cách. Ví dụ với dãy ban đầu, chèn 3 và 4 ngay sau cặp 3, 4 đang có (chỉ số 5 và 6):</p><pre><code>A = [1,2,2,3,4,5,5]
+A.insert(5,3)
+A.insert(6,4)
+print(A)       # [1, 2, 2, 3, 4, 3, 4, 5, 5]</code></pre></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Luyện tập 2 (SGK).</b> Cho trước dãy số A (có ít nhất một phần tử). Xoá đi một phần tử ở chính giữa dãy nếu số phần tử của dãy là số lẻ; xoá đi hai phần tử ở chính giữa dãy nếu số phần tử là số chẵn. Em hãy viết tiếp chương trình.</p>
+  <textarea class="py__ma" rows="4">A = [1,2,3,4,5,6]
+n = len(A)
+# Em viết tiếp lệnh if ... else ở đây
+print(A)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>A = [1,2,3,4,5,6]
+n = len(A)
+if n % 2 == 1:
+    del A[n//2]
+else:
+    del A[n//2]
+    del A[n//2 - 1]
+print(A)</code></pre>
+  <p>Dãy lẻ n phần tử có phần tử giữa ở chỉ số <code>n//2</code>; dãy chẵn có hai phần tử giữa ở chỉ số <code>n//2 - 1</code> và <code>n//2</code>. Xoá phần tử có chỉ số lớn hơn trước để chỉ số của phần tử kia không bị thay đổi. Với <code>[1,2,3,4,5,6]</code> kết quả là <code>[1, 2, 5, 6]</code>; với <code>[1,2,3,4,5]</code> kết quả là <code>[1, 2, 4, 5]</code>.</p></details>
+</div>
+
+<h2>5. Vận dụng</h2>
+<div class="py" data-vao="5">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Nhập n từ bàn phím, tạo và in ra màn hình dãy số A gồm n số tự nhiên chẵn đầu tiên.</p>
+  <textarea class="py__ma" rows="4">n = int(input("Nhập n: "))
+A = []
+# Em viết vòng lặp for thêm các số chẵn vào A
+print(A)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>n = int(input("Nhập n: "))
+A = []
+for i in range(n):
+    A.append(2*i)
+print(A)</code></pre><p>Với n = 5: <code>[0, 2, 4, 6, 8]</code> (số 0 cũng là số tự nhiên chẵn). Nếu thầy cô yêu cầu không tính số 0 thì dùng <code>A.append(2*(i+1))</code>, được <code>[2, 4, 6, 8, 10]</code>.</p></details>
+</div>
+
+<div class="py" data-vao="10">
+  <p class="py__de"><b>Vận dụng 2 (SGK).</b> Dãy số Fibonacci được xác định như sau: F<sub>0</sub> = 0, F<sub>1</sub> = 1, F<sub>n</sub> = F<sub>n−1</sub> + F<sub>n−2</sub> (với n ≥ 2). Nhập n từ bàn phím, tạo và in ra màn hình dãy số A gồm n số hạng đầu của dãy Fibonacci.</p>
+  <textarea class="py__ma" rows="4">n = int(input("Nhập n: "))
+A = []
+# Em viết tiếp: thêm lần lượt n số hạng vào A
+print(A)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>n = int(input("Nhập n: "))
+A = []
+for i in range(n):
+    if i &lt; 2:
+        A.append(i)
+    else:
+        A.append(A[i-1] + A[i-2])
+print(A)</code></pre><p>Hai số hạng đầu là 0 và 1 (đúng bằng i); từ số hạng thứ ba, mỗi số bằng tổng hai số đứng ngay trước nó. Với n = 10: <code>[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]</code>; với n = 1: <code>[0]</code>.</p></details>
+</div>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Cho <code>A = [5, 3, 5, 8]</code>. Sau lệnh <code>A.remove(5)</code>, danh sách A là gì?</li>
+  <li>Cho <code>A = [1, 2, 3]</code>. Sau lệnh <code>A.insert(1, 7)</code>, danh sách A là gì?</li>
+  <li>Cho <code>A = [2, 4, 2, 6]</code>. Kết quả của <code>del A[2]</code> và của <code>A.remove(2)</code> (mỗi lệnh thực hiện riêng trên A ban đầu) khác nhau thế nào?</li>
+  <li>Đoạn chương trình sau in ra số nào?<pre><code>A = [1, 2, 3, 4]
+S = 0
+for x in A:
+    if x % 2 == 0:
+        S = S + x
+print(S)</code></pre></li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li><code>[3, 5, 8]</code> – chỉ số 5 đứng đầu tiên bị xoá.</li>
+  <li><code>[1, 7, 2, 3]</code> – số 7 chèn vào chỉ số 1, các số 2, 3 dịch sang phải.</li>
+  <li><code>del A[2]</code> xoá phần tử có chỉ số 2, được <code>[2, 4, 6]</code>; <code>A.remove(2)</code> xoá phần tử đầu tiên có giá trị 2, được <code>[4, 2, 6]</code>.</li>
+  <li>6 (tổng các số chẵn 2 + 4).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai22.html">← Bài 22. Kiểu dữ liệu danh sách</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 23 ›</a>
+  <a href="tin10-bai24.html">Bài 24. Xâu kí tự →</a>
+</nav>
+</main>
+<script src="chay-python.js?v=2"></script>
+</body>
+</html>
