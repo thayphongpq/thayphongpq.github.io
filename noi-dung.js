@@ -290,6 +290,18 @@ const DE_THI = [
   { ten: "Đề chính thức TN THPT 2026 - Tin học (mã đề 0504) - Định hướng Khoa học máy tính", mon: "Tin học", lop: "12", loai: "Thi thử TN THPT", tep: ["de/tin2026-0504-p1.txt", "de/2026-tin-hoc-0504-cs.txt"], thoiGian: 50, ngay: "2026-06-12" },
   { ten: "Đề chính thức TN THPT 2026 - Tin học (mã đề 0504) - Định hướng Tin học ứng dụng", mon: "Tin học", lop: "12", loai: "Thi thử TN THPT", tep: ["de/tin2026-0504-p1.txt", "de/2026-tin-hoc-0504-ict.txt"], thoiGian: 50, ngay: "2026-06-12" },
   // ----- Tin học 10: đề luyện tập theo bài SGK Kết nối tri thức -----
+  { ten: "Bài 1 – Đề 1. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 1 – Đề 2. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 2 – Đề 1. Vai trò của thiết bị thông minh và tin học đối với xã hội", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai02-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 2 – Đề 2. Vai trò của thiết bị thông minh và tin học đối với xã hội", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai02-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 3 – Đề 1. Một số kiểu dữ liệu và dữ liệu văn bản", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai03-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 3 – Đề 2. Một số kiểu dữ liệu và dữ liệu văn bản", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai03-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 4 – Đề 1. Hệ nhị phân và dữ liệu số nguyên", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai04-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 4 – Đề 2. Hệ nhị phân và dữ liệu số nguyên", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai04-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 5 – Đề 1. Dữ liệu lôgic", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai05-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 5 – Đề 2. Dữ liệu lôgic", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai05-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 6 – Đề 1. Dữ liệu âm thanh và hình ảnh", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai06-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 6 – Đề 2. Dữ liệu âm thanh và hình ảnh", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai06-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 16 – Đề 1. Ngôn ngữ lập trình bậc cao và Python", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai16-de1.txt", thoiGian: 45, ngay: "2026-11-29" },
   { ten: "Bài 16 – Đề 2. Ngôn ngữ lập trình bậc cao và Python", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai16-de2.txt", thoiGian: 45, ngay: "2026-11-29" },
   { ten: "Bài 17 – Đề 1. Biến và lệnh gán", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai17-de1.txt", thoiGian: 45, ngay: "2026-11-29" },
@@ -682,6 +694,12 @@ const TU_VUNG = [
 const TAI_LIEU = [
   // ▼▼▼ DÁN TÀI LIỆU MỚI NGAY DƯỚI DÒNG NÀY ▼▼▼
   // Tin học 10: trang tóm tắt kiến thức + thực hành Python (tệp tin-hoc/tin10-baiNN.html)
+  { ten: "Bài 1. Thông tin và xử lí thông tin – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai01.html", ngay: "2026-11-30" },
+  { ten: "Bài 2. Vai trò của thiết bị thông minh và tin học đối với xã hội – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai02.html", ngay: "2026-11-30" },
+  { ten: "Bài 3. Một số kiểu dữ liệu và dữ liệu văn bản – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai03.html", ngay: "2026-11-30" },
+  { ten: "Bài 4. Hệ nhị phân và dữ liệu số nguyên – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai04.html", ngay: "2026-11-30" },
+  { ten: "Bài 5. Dữ liệu lôgic – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai05.html", ngay: "2026-11-30" },
+  { ten: "Bài 6. Dữ liệu âm thanh và hình ảnh – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai06.html", ngay: "2026-11-30" },
   { ten: "Bài 16. Ngôn ngữ lập trình bậc cao và Python – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai16.html", ngay: "2026-11-29" },
   { ten: "Bài 17. Biến và lệnh gán – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai17.html", ngay: "2026-11-29" },
   { ten: "Bài 18. Các lệnh vào ra đơn giản – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai18.html", ngay: "2026-11-29" },
