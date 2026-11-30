@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Việc mã hoá thông tin thành dữ liệu nhị phân được gọi là gì?
+*A. Biểu diễn thông tin
+B. Xử lí thông tin
+C. Truyền thông tin
+D. Lưu trữ thông tin
+Lời giải: Theo SGK, việc mã hoá thông tin thành dữ liệu nhị phân được gọi là biểu diễn thông tin; đây là bước đầu để có thể đưa thông tin vào máy tính.
+
+Câu 2. Các kiểu dữ liệu thường gặp trong chương trình tin học phổ thông là
+A. chỉ có số và văn bản
+*B. văn bản, số, hình ảnh, âm thanh và lôgic
+C. văn bản, số, bảng tính và trang trình chiếu
+D. số nguyên, số thực, mạng máy tính và Internet
+Lời giải: Các kiểu dữ liệu thường gặp là văn bản, số, lôgic và đa phương tiện (hình ảnh, âm thanh).
+
+Câu 3. ASCII là viết tắt của cụm từ nào?
+A. American System Code for Internet Information
+B. Advanced Standard Computer for Information Interchange
+*C. American Standard Code for Information Interchange
+D. Asian Standard Code for International Information
+Lời giải: ASCII (American Standard Code for Information Interchange) là "bảng mã chuẩn của Mỹ để trao đổi thông tin".
+
+Câu 4. Ban đầu, bảng mã ASCII dùng các mã có độ dài bao nhiêu bit?
+A. 4 bit
+*B. 7 bit
+C. 16 bit
+D. 32 bit
+Lời giải: Ban đầu bảng mã ASCII dùng các mã 7 bit, chỉ đủ dùng cho tiếng Anh.
+
+Câu 5. Bảng mã ASCII mở rộng cho phép mã hoá bao nhiêu kí tự?
+A. 128
+*B. 256
+C. 512
+D. 65 536
+Lời giải: Bảng mã ASCII mở rộng là bảng mã 8 bit, mã hoá được 2⁸ = 256 kí tự, trong đó giữ nguyên các kí tự của bảng mã cũ.
+
+Câu 6. Theo SGK, nhập văn bản bằng nhận dạng tiếng nói nghĩa là gì?
+A. Máy tính đọc to văn bản đã có sẵn trong tệp
+*B. Người dùng đọc lời, máy tính nhận dạng âm thanh và tạo ra văn bản
+C. Người dùng gõ phím, máy tính phát ra âm thanh tương ứng
+D. Máy tính chụp ảnh trang giấy rồi lưu thành tệp ảnh
+Lời giải: Chỉ cần đọc lời, máy tính có thể nhận dạng âm thanh và tạo ra văn bản; đây là một cách số hoá văn bản.
+
+Câu 7. Năm 2001, Việt Nam ban hành Tiêu chuẩn TCVN 6909:2001 về nội dung gì?
+*A. Bộ mã kí tự tiếng Việt 16-bit, phù hợp với tiêu chuẩn quốc tế Unicode
+B. Bảng mã 7 bit chỉ dùng cho tiếng Anh
+C. Quy định bắt buộc dùng phần mềm Word để soạn thảo văn bản
+D. Bảng mã 8 bit chỉ chứa các chữ cái tiếng Việt không dấu
+Lời giải: TCVN 6909:2001 là tiêu chuẩn về Bộ mã kí tự tiếng Việt 16-bit, hoàn toàn phù hợp với tiêu chuẩn quốc tế về Unicode.
+
+Câu 8. Phần mềm nào sau đây thường được dùng để số hoá văn bản?
+A. Phần mềm nghe nhạc
+B. Phần mềm xem phim
+*C. Phần mềm soạn thảo văn bản Word
+D. Phần mềm vẽ hình Paint
+Lời giải: Việc số hoá văn bản được thực hiện bằng các phần mềm soạn thảo văn bản như Word (của Microsoft) hay Writer (của Open Office).
+
+Câu 9. Đối với dữ liệu dạng văn bản, máy tính thường thực hiện những phép xử lí nào?
+A. Cộng, trừ, nhân, chia
+*B. Tách, ghép, so sánh
+C. Phóng to, thu nhỏ, xoay
+D. Phát ra loa, điều chỉnh âm lượng
+Lời giải: Dữ liệu dạng văn bản có thể tách, ghép, so sánh; còn dữ liệu số mới tính toán được.
+
+Câu 10. Số căn cước công dân "001000456789" nên được xem là dữ liệu kiểu nào?
+A. Kiểu số, vì chỉ gồm các chữ số
+*B. Kiểu văn bản, vì là dãy kí tự dùng để nhận diện, tra cứu, không dùng để tính toán
+C. Kiểu lôgic, vì chỉ có hai giá trị đúng hoặc sai
+D. Kiểu hình ảnh, vì được in trên thẻ
+Lời giải: Số căn cước dùng để so sánh, tìm kiếm chứ không cộng trừ nhân chia; nếu lưu như một số thì các chữ số 0 ở đầu sẽ bị mất. Vì vậy nên coi là văn bản.
+
+Câu 11. Vì sao các kí tự Hy Lạp α, β, γ hay các kí tự Nga б, г, д không có trong bảng mã ASCII gốc?
+A. Vì các kí tự này không thể biểu diễn bằng dãy bit
+*B. Vì bảng mã ASCII gốc chỉ đủ chỗ cho các kí tự dùng trong tiếng Anh
+C. Vì máy tính không hiển thị được chữ nước ngoài
+D. Vì các kí tự này là chữ tượng hình
+Lời giải: Bảng mã ASCII gốc chỉ có 128 mã, chỉ đủ dùng cho tiếng Anh; các nước có kí tự riêng phải dùng thêm chỗ ở bảng mã mở rộng.
+
+Câu 12. Các quốc gia sử dụng phần mở rộng của bảng mã ASCII để làm gì?
+A. Để lưu các lệnh điều khiển máy in
+*B. Để mã hoá các kí tự riêng của quốc gia mình
+C. Để thay thế các chữ cái tiếng Anh
+D. Để lưu trữ hình ảnh và âm thanh
+Lời giải: Các vị trí được thêm vào khi mở rộng bảng mã gọi là phần mở rộng; các quốc gia có thể dùng phần này cho các kí tự riêng của mình, còn các kí tự gốc được giữ nguyên.
+
+Câu 13. Dữ liệu nào sau đây là ví dụ của dữ liệu kiểu số thực?
+A. Họ và tên của học sinh
+B. Ảnh chân dung của học sinh
+*C. Điểm trung bình môn 8,5 của học sinh
+D. Số học sinh của một lớp là 40
+Lời giải: Kiểu số thực dùng để biểu diễn các số có phần thập phân (phần lẻ) như 8,5. Số học sinh 40 là số nguyên, họ tên là văn bản, ảnh là hình ảnh.
+
+Câu 14. Vì sao không thể đưa đủ các kí tự riêng của tiếng Việt vào phần mở rộng của bảng mã ASCII?
+*A. Vì số kí tự riêng của tiếng Việt nhiều hơn số vị trí của phần mở rộng
+B. Vì phần mở rộng chỉ được dùng cho chữ tượng hình
+C. Vì tiếng Việt không có chữ in hoa
+D. Vì các nguyên âm có dấu không phải là kí tự
+Lời giải: Tiếng Việt có 134 kí tự riêng (các nguyên âm có dấu và chữ đ, kể cả chữ in hoa), trong khi phần mở rộng của bảng mã ASCII chỉ có 128 vị trí.
+
+Câu 15. Unicode tránh được tình trạng các quốc gia dùng cùng một mặt chữ nhưng mã khác nhau bằng cách nào?
+A. Mỗi quốc gia tự định nghĩa một mã mới cho mọi kí tự
+*B. Mặt chữ nào đã được xác định trước thì quốc gia khác dùng lại, không định nghĩa mã mới
+C. Bỏ hết các kí tự của bảng mã ASCII gốc
+D. Chỉ cho phép mỗi quốc gia dùng 128 kí tự
+Lời giải: Theo quy định của Unicode, nếu quốc gia nào đã có một mặt chữ được xác định trước (kể cả các kí tự gốc của ASCII) thì quốc gia khác có thể dùng lại mà không phải định nghĩa một mã mới.
+
+Câu 16. Trên thẻ căn cước công dân, thông tin nào có thể dùng để thực hiện phép tính số học?
+A. Họ và tên
+B. Quê quán
+*C. Năm sinh (dùng để tính tuổi)
+D. Ảnh chân dung
+Lời giải: Lấy năm hiện tại trừ năm sinh ta được tuổi, nên năm sinh dùng được trong phép tính số học; họ tên, quê quán là văn bản, ảnh là hình ảnh.
+
+Câu 17. Phát biểu nào đúng về kí tự chữ số "7" trong bảng mã ASCII?
+*A. Là một kí tự có mã riêng trong bảng (số thứ tự 55), khác với số 7
+B. Không có trong bảng mã ASCII vì bảng mã chỉ chứa chữ cái
+C. Có số thứ tự đúng bằng 7
+D. Có mã nhị phân là 0111 gồm 4 bit
+Lời giải: Các chữ số "0" đến "9" cũng là kí tự văn bản, có số thứ tự từ 48 đến 57; kí tự "7" có số thứ tự 55, mã 8 bit là 00110111.
+
+Câu 18. Ví dụ nào sau đây thể hiện một ứng dụng đa ngôn ngữ nhờ dùng Unicode?
+A. Máy tính bỏ túi chỉ hiển thị các chữ số
+*B. Trình duyệt web hiển thị cùng lúc các trang tiếng Việt, tiếng Nhật và tiếng Nga
+C. Đồng hồ điện tử chỉ hiển thị giờ và phút
+D. Phần mềm nghe nhạc phát một bài hát
+Lời giải: Unicode cho phép tạo ra các ứng dụng đa ngôn ngữ, sử dụng đồng thời nhiều ngôn ngữ khác nhau như trình duyệt web, ngôn ngữ lập trình, các phần mềm ứng dụng.
+
+Câu 19. Trong bảng mã ASCII (mỗi hàng có chỉ số là 4 bit, mỗi cột có chỉ số là 4 bit), kí tự "C" nằm ở hàng 0100, cột 0011. Mã nhị phân của kí tự "C" là
+*A. 01000011
+B. 00110100
+C. 0100011
+D. 01001100
+Lời giải: Ghép 4 bit chỉ số hàng (0100) với 4 bit chỉ số cột (0011) được 01000011 (số thứ tự 67).
+
+Câu 20. Trong bảng mã ASCII, chữ "A" có số thứ tự 65 và các chữ in hoa A, B, C, ..., Z được xếp liên tiếp theo thứ tự bảng chữ cái. Chữ "H" có số thứ tự là
+A. 71
+*B. 72
+C. 73
+D. 8
+Lời giải: H đứng sau A 7 vị trí (A, B, C, D, E, F, G, H) nên có số thứ tự 65 + 7 = 72.
+
+Câu 21. Một bảng mã dùng 6 bit để mã hoá mỗi kí tự thì có thể mã hoá tối đa bao nhiêu kí tự khác nhau?
+A. 6
+B. 12
+C. 36
+*D. 64
+Lời giải: Với n bit có 2 mũ n mã khác nhau: 2 mũ 6 = 64 (giống như 7 bit cho 128 mã).
+
+Câu 22. Trong bảng mã ASCII, mã nhị phân của chữ "K" là 01001011. Kí tự "K" nằm ở vị trí nào trong bảng (mỗi hàng có chỉ số 4 bit, mỗi cột có chỉ số 4 bit)?
+*A. Hàng 0100, cột 1011
+B. Hàng 1011, cột 0100
+C. Hàng 0100, cột 1101
+D. Hàng 0010, cột 1101
+Lời giải: Mã nhị phân là 4 bit chỉ số hàng ghép với 4 bit chỉ số cột, nên 4 bit đầu 0100 là hàng, 4 bit sau 1011 là cột.
+
+Câu 23. Một văn bản gồm 1000 kí tự được lưu bằng bảng mã ASCII mở rộng, mỗi kí tự dùng 1 byte. Văn bản đó cần bao nhiêu bit?
+A. 1000 bit
+B. 2000 bit
+*C. 8000 bit
+D. 125 bit
+Lời giải: Văn bản cần 1000 byte; 1 byte = 8 bit nên cần 1000 × 8 = 8000 bit.
+
+Câu 24. Trong bảng mã ASCII, chữ "A" nằm ở hàng 0100, cột 0001 và các chữ in hoa từ A đến O được xếp liên tiếp trong cùng hàng đó theo thứ tự bảng chữ cái, mỗi chữ một cột; các cột có chỉ số lần lượt là 0000, 0001, 0010, 0011, 0100, 0101, 0110, 0111, ... Mã nhị phân 01000101 là của kí tự nào?
+A. Chữ D
+*B. Chữ E
+C. Chữ F
+D. Chữ U
+Lời giải: 01000101 ứng với hàng 0100, cột 0101. Từ cột 0001 (A) đến cột 0101 tăng 4 cột: A, B, C, D, E nên đó là chữ E (số thứ tự 69).
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một phần mềm quản lí thư viện lưu các thông tin về mỗi cuốn sách: tên sách, số trang, giá tiền, ảnh bìa sách, đoạn ghi âm giới thiệu sách và trạng thái "đã được mượn hay chưa".
+a) Tên sách là dữ liệu kiểu văn bản, có thể tách, ghép, so sánh để tìm kiếm. (Đ)
+b) Số trang và giá tiền là dữ liệu kiểu số, có thể dùng để tính toán như tính tổng tiền. (Đ)
+c) Ảnh bìa sách và đoạn ghi âm giới thiệu sách là dữ liệu kiểu số. (S)
+d) Trạng thái "đã được mượn hay chưa" chỉ có hai giá trị nên phù hợp với kiểu dữ liệu lôgic. (Đ)
+Lời giải: a) Tên sách là văn bản. b) Số trang, giá tiền là số, tính toán và so sánh được. c) Ảnh và âm thanh thuộc kiểu đa phương tiện (hình ảnh, âm thanh), không phải kiểu số. d) Dữ liệu chỉ nhận một trong hai giá trị đúng/sai phù hợp với kiểu lôgic.
+
+Câu 2. Trong bảng mã ASCII (mỗi hàng có chỉ số là 4 bit, mỗi cột có chỉ số là 4 bit), chữ "M" nằm ở hàng 0100, cột 1101 và có số thứ tự 77; chữ "m" nằm ở hàng 0110, cột 1101 và có số thứ tự 109.
+a) Mã nhị phân của chữ "M" là 01001101. (Đ)
+b) Mã nhị phân của chữ "m" là 11010110. (S)
+c) Chữ "M" và chữ "m" là hai kí tự khác nhau, có mã khác nhau. (Đ)
+d) Chữ "N" đứng ngay sau chữ "M" trong bảng nên có số thứ tự 76. (S)
+Lời giải: a) Ghép hàng 0100 với cột 1101 được 01001101. b) Phải ghép 4 bit hàng trước, 4 bit cột sau: 0110 và 1101 cho 01101101; 11010110 là ghép ngược. c) Chữ hoa và chữ thường là hai kí tự khác nhau (77 và 109). d) N đứng ngay sau M nên có số thứ tự 77 + 1 = 78.
+
+Câu 3. Xét các phát biểu về bảng mã Unicode và cách mã hoá UTF-8.
+a) Unicode cho phép sử dụng nhiều hơn 8 bit để biểu diễn một kí tự. (Đ)
+b) Theo UTF-8, chữ cái La tinh không dấu "a" được mã hoá bằng 3 byte. (S)
+c) Unicode hiện nay cho phép mã hoá hàng trăm nghìn kí tự khác nhau. (Đ)
+d) Theo UTF-8, mọi kí tự đều được mã hoá bằng cùng một số byte. (S)
+Lời giải: a) Đúng, Unicode dùng nhiều hơn 8 bit để biểu diễn kí tự của nhiều ngôn ngữ. b) Kí tự La tinh không dấu chỉ dùng 1 byte. c) Đúng theo SGK. d) UTF-8 mã hoá kí tự với độ dài khác nhau, từ 1 tới 4 byte.
+
+Câu 4. Cho xâu kí tự "Đi học" (gồm chữ Đ, chữ i, một dấu cách, chữ h, chữ ọ và chữ c).
+a) Xâu có 6 kí tự, kể cả dấu cách. (Đ)
+b) Các chữ "Đ" và "ọ" không có trong bảng mã ASCII gốc. (Đ)
+c) Theo TCVN 6909:2001, mỗi kí tự được biểu diễn bằng 2 byte nên xâu chiếm 6 byte. (S)
+d) Theo UTF-8, xâu chiếm đúng 6 byte. (S)
+Lời giải: a) Đ, i, dấu cách, h, ọ, c: 6 kí tự. b) Bảng mã ASCII gốc chỉ có các kí tự tiếng Anh, không có chữ có dấu và chữ Đ. c) 6 kí tự × 2 byte = 12 byte. d) Theo UTF-8, chữ không dấu và dấu cách dùng 1 byte, còn chữ có dấu và chữ Đ dùng nhiều hơn 1 byte (Đ dùng 2 byte, ọ dùng 3 byte), nên xâu chiếm 4 + 2 + 3 = 9 byte, không phải 6 byte.
