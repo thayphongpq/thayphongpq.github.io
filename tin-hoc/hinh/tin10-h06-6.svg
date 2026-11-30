@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 268" width="520" height="268" font-family="Segoe UI, Arial, sans-serif">
+  <title>Mẫu màu ảnh màu: sắc độ từ 255 (đậm nhất) đến 0 (đen) của ba màu cơ bản và mã màu RGB của một số màu</title>
+  <defs>
+    <linearGradient id="gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff0000"/><stop offset="1" stop-color="#000000"/></linearGradient>
+    <linearGradient id="gG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00ff00"/><stop offset="1" stop-color="#000000"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0000ff"/><stop offset="1" stop-color="#000000"/></linearGradient>
+  </defs>
+  <rect width="520" height="268" fill="#fbf8f1"/>
+  <g font-size="14" font-weight="700" text-anchor="middle" fill="#17283b">
+    <text x="90" y="32">R</text><text x="130" y="32">G</text><text x="170" y="32">B</text>
+  </g>
+  <rect x="70" y="42" width="40" height="180" fill="url(#gR)"/>
+  <rect x="110" y="42" width="40" height="180" fill="url(#gG)"/>
+  <rect x="150" y="42" width="40" height="180" fill="url(#gB)"/>
+  <g stroke="#17283b" stroke-width="1.4"><line x1="60" y1="42" x2="70" y2="42"/><line x1="60" y1="222" x2="70" y2="222"/></g>
+  <circle cx="60" cy="42" r="3.5" fill="#f08c00"/>
+  <g font-size="14" fill="#17283b" text-anchor="end"><text x="52" y="47">255</text><text x="52" y="227">0</text></g>
+  <text x="130" y="246" font-size="13" fill="#17283b" text-anchor="middle">255: đậm nhất · 0: đen</text>
+  <!-- bảng mã màu -->
+  <text x="240" y="32" font-size="14" font-weight="700" fill="#17283b">Mã màu (R, G, B)</text>
+  <g stroke="#17283b" stroke-width="1">
+    <rect x="240" y="46" width="40" height="26" fill="#ffffff"/>
+    <rect x="240" y="84" width="40" height="26" fill="#ff0000"/>
+    <rect x="240" y="122" width="40" height="26" fill="#00ff00"/>
+    <rect x="240" y="160" width="40" height="26" fill="#0000ff"/>
+    <rect x="240" y="198" width="40" height="26" fill="#000000"/>
+  </g>
+  <g font-size="14" fill="#17283b">
+    <text x="292" y="64">Trắng</text><text x="292" y="102">Đỏ</text><text x="292" y="140">Xanh lá cây</text><text x="292" y="178">Xanh dương</text><text x="292" y="216">Đen</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="14" fill="#17283b">
+    <text x="384" y="64">(255, 255, 255)</text><text x="384" y="102">(255, 0, 0)</text><text x="384" y="140">(0, 255, 0)</text><text x="384" y="178">(0, 0, 255)</text><text x="384" y="216">(0, 0, 0)</text>
+  </g>
+  <text x="372" y="250" font-size="13" fill="#0b7a75" text-anchor="middle">256 × 256 × 256 ≈ 16,7 triệu màu</text>
+</svg>

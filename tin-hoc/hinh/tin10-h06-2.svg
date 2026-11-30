@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 334" width="520" height="334" font-family="Segoe UI, Arial, sans-serif">
+  <title>Chu kì lấy mẫu và thang giá trị mẫu 256 mức</title>
+  <rect width="520" height="334" fill="#fbf8f1"/>
+  <!-- lưới ngang (các mức) -->
+  <g stroke="#8ec5e8" stroke-width="1" stroke-dasharray="2 4">
+    <line x1="80" y1="40" x2="480" y2="40"/><line x1="80" y1="68.75" x2="480" y2="68.75"/><line x1="80" y1="97.5" x2="480" y2="97.5"/><line x1="80" y1="126.25" x2="480" y2="126.25"/><line x1="80" y1="183.75" x2="480" y2="183.75"/><line x1="80" y1="212.5" x2="480" y2="212.5"/><line x1="80" y1="241.25" x2="480" y2="241.25"/><line x1="80" y1="270" x2="480" y2="270"/>
+  </g>
+  <!-- lưới dọc (các thời điểm lấy mẫu) -->
+  <g stroke="#5aa0d0" stroke-width="1" stroke-dasharray="5 4">
+    <line x1="105" y1="40" x2="105" y2="270"/><line x1="130" y1="40" x2="130" y2="270"/><line x1="155" y1="40" x2="155" y2="270"/><line x1="180" y1="40" x2="180" y2="270"/><line x1="205" y1="40" x2="205" y2="270"/><line x1="230" y1="40" x2="230" y2="270"/><line x1="255" y1="40" x2="255" y2="270"/><line x1="280" y1="40" x2="280" y2="270"/><line x1="305" y1="40" x2="305" y2="270"/><line x1="330" y1="40" x2="330" y2="270"/><line x1="355" y1="40" x2="355" y2="270"/><line x1="380" y1="40" x2="380" y2="270"/><line x1="405" y1="40" x2="405" y2="270"/><line x1="430" y1="40" x2="430" y2="270"/><line x1="455" y1="40" x2="455" y2="270"/><line x1="480" y1="40" x2="480" y2="270"/>
+  </g>
+  <!-- trục -->
+  <g stroke="#17283b" stroke-width="1.6" fill="none">
+    <line x1="80" y1="270" x2="80" y2="26"/><path d="M75,36 L80,24 L85,36"/>
+    <line x1="80" y1="155" x2="504" y2="155"/><path d="M494,150 L506,155 L494,160"/>
+  </g>
+  <text x="90" y="24" font-size="14" fill="#17283b">Biên độ</text>
+  <text x="506" y="146" font-size="14" fill="#17283b" text-anchor="end">Thời gian</text>
+  <g font-size="13" fill="#17283b" text-anchor="end">
+    <text x="72" y="45">255</text><text x="72" y="73">223</text><text x="72" y="102">191</text><text x="72" y="131">159</text><text x="72" y="160">127</text><text x="72" y="188">95</text><text x="72" y="217">63</text><text x="72" y="246">31</text><text x="72" y="275">0</text>
+  </g>
+  <!-- sóng âm -->
+  <path d="M80,155 C112.6,97.3 143.8,42.2 180,42.2 S247.4,97.3 280,155 S343.8,233.5 380,233.5 S447.4,195.2 480,155" fill="none" stroke="#17283b" stroke-width="2.4"/>
+  <!-- giá trị mẫu 175 -->
+  <line x1="80" y1="112" x2="105" y2="112" stroke="#d92d20" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <line x1="105" y1="112" x2="130" y2="112" stroke="#d92d20" stroke-width="4"/>
+  <circle cx="105" cy="112" r="3.5" fill="#d92d20"/>
+  <text x="72" y="117" font-size="13" font-weight="700" fill="#d92d20" text-anchor="end">175</text>
+  <!-- một chu kì lấy mẫu -->
+  <line x1="105" y1="270" x2="130" y2="270" stroke="#d92d20" stroke-width="4"/>
+  <!-- nhãn -->
+  <g stroke="#d92d20" stroke-width="1.2" fill="none">
+    <line x1="150" y1="188" x2="120" y2="115"/><line x1="150" y1="250" x2="132" y2="267"/>
+  </g>
+  <g fill="#fff" stroke="#d92d20" stroke-width="1.2">
+    <rect x="150" y="174" width="122" height="44" rx="4"/><rect x="150" y="234" width="136" height="26" rx="4"/>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="158" y="192">Giá trị mẫu trên</text><text x="158" y="210">thang 256 mức</text><text x="158" y="252">Một chu kì lấy mẫu</text>
+  </g>
+  <text x="280" y="300" font-size="13" fill="#0b7a75" text-anchor="middle">Nét đứt dọc: các thời điểm lấy mẫu, cách đều nhau.</text>
+  <text x="280" y="320" font-size="13" fill="#0b7a75" text-anchor="middle">Trục thời gian vẽ ở mức 127 (giữa thang 0 – 255).</text>
+</svg>

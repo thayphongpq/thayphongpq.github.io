@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 290" width="520" height="290" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp thoại lựa chọn tải nhạc: Tiêu chuẩn 128 Kbps, Chất lượng cao 320 Kbps, Chất lượng cao Lossless</title>
+  <rect width="520" height="290" fill="#fbf8f1"/>
+  <rect x="30" y="14" width="460" height="262" rx="14" fill="#4a2378"/>
+  <g stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"><line x1="458" y1="30" x2="470" y2="42"/><line x1="470" y1="30" x2="458" y2="42"/></g>
+  <text x="260" y="52" font-size="14" fill="#ffffff" text-anchor="middle">Bạn đang muốn tải bài hát</text>
+  <text x="260" y="75" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Trở về dòng sông tuổi thơ</text>
+  <text x="260" y="100" font-size="13" fill="#e3d5f5" text-anchor="middle">Vui lòng chọn chất lượng mong muốn</text>
+  <g fill="#d6336c">
+    <rect x="90" y="114" width="340" height="40" rx="20"/><rect x="90" y="166" width="340" height="40" rx="20"/><rect x="90" y="218" width="340" height="40" rx="20"/>
+  </g>
+  <g font-size="15" fill="#ffffff" text-anchor="middle">
+    <text x="230" y="139">Tiêu chuẩn – 128 Kbps</text><text x="230" y="191">Chất lượng cao – 320 Kbps</text><text x="230" y="243">Chất lượng cao – Lossless</text>
+  </g>
+  <rect x="356" y="123" width="56" height="22" rx="5" fill="#2b8a3e"/>
+  <rect x="356" y="175" width="56" height="22" rx="5" fill="#fcc419"/>
+  <rect x="356" y="227" width="56" height="22" rx="5" fill="#fcc419"/>
+  <g font-size="13" font-weight="700" text-anchor="middle">
+    <text x="384" y="139" fill="#ffffff">FREE</text><text x="384" y="191" fill="#17283b">VIP</text><text x="384" y="243" fill="#17283b">VIP</text>
+  </g>
+</svg>

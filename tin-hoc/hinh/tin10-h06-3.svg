@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif">
+  <title>Xấp xỉ tín hiệu tương tự bằng tín hiệu số: các mẫu và đường bậc thang</title>
+  <rect width="520" height="330" fill="#fbf8f1"/>
+  <!-- tín hiệu gốc -->
+  <path d="M110,157 C142.6,105.8 173.8,57 210,57 S277.4,105.8 310,157 S373.8,257 410,257 S477.4,208.2 510,157" fill="none" stroke="#9aa5b1" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <!-- trục -->
+  <g stroke="#17283b" stroke-width="1.6" fill="none">
+    <line x1="110" y1="278" x2="110" y2="26"/><path d="M105,36 L110,24 L115,36"/>
+    <line x1="110" y1="157" x2="510" y2="157"/><path d="M500,152 L512,157 L500,162"/>
+  </g>
+  <text x="120" y="24" font-size="14" fill="#17283b">Biên độ</text>
+  <text x="512" y="148" font-size="14" fill="#17283b" text-anchor="end">Thời gian</text>
+  <g font-family="Consolas, monospace" font-size="14" fill="#17283b" text-anchor="end">
+    <text x="100" y="52">11111111</text><text x="100" y="72">11111110</text><text x="100" y="254">00000001</text><text x="100" y="274">00000000</text>
+  </g>
+  <g fill="#17283b"><circle cx="68" cy="110" r="2"/><circle cx="68" cy="160" r="2"/><circle cx="68" cy="210" r="2"/></g>
+  <g stroke="#17283b" stroke-width="1.2">
+    <line x1="105" y1="47" x2="110" y2="47"/><line x1="105" y1="67" x2="110" y2="67"/><line x1="105" y1="249" x2="110" y2="249"/><line x1="105" y1="269" x2="110" y2="269"/>
+  </g>
+  <!-- các mẫu -->
+  <g stroke="#0b7a75" stroke-width="2">
+    <line x1="135" y1="157" x2="135" y2="118.7"/><line x1="160" y1="157" x2="160" y2="86.3"/><line x1="185" y1="157" x2="185" y2="64.6"/><line x1="210" y1="157" x2="210" y2="57"/><line x1="235" y1="157" x2="235" y2="64.6"/><line x1="260" y1="157" x2="260" y2="86.3"/><line x1="285" y1="157" x2="285" y2="118.7"/>
+    <line x1="335" y1="157" x2="335" y2="195.3"/><line x1="360" y1="157" x2="360" y2="227.7"/><line x1="385" y1="157" x2="385" y2="249.4"/><line x1="410" y1="157" x2="410" y2="257"/><line x1="435" y1="157" x2="435" y2="249.4"/><line x1="460" y1="157" x2="460" y2="227.7"/><line x1="485" y1="157" x2="485" y2="195.3"/>
+  </g>
+  <!-- bậc thang -->
+  <path d="M110,157 H135 V118.7 H160 V86.3 H185 V64.6 H210 V57 H235 V64.6 H260 V86.3 H285 V118.7 H310 V157" fill="none" stroke="#d92d20" stroke-width="2.6"/>
+  <g fill="#0b7a75">
+    <circle cx="110" cy="157" r="4"/><circle cx="135" cy="118.7" r="4"/><circle cx="160" cy="86.3" r="4"/><circle cx="185" cy="64.6" r="4"/><circle cx="210" cy="57" r="4"/><circle cx="235" cy="64.6" r="4"/><circle cx="260" cy="86.3" r="4"/><circle cx="285" cy="118.7" r="4"/><circle cx="310" cy="157" r="4"/>
+    <circle cx="335" cy="195.3" r="4"/><circle cx="360" cy="227.7" r="4"/><circle cx="385" cy="249.4" r="4"/><circle cx="410" cy="257" r="4"/><circle cx="435" cy="249.4" r="4"/><circle cx="460" cy="227.7" r="4"/><circle cx="485" cy="195.3" r="4"/>
+  </g>
+  <!-- chú giải -->
+  <line x1="30" y1="304" x2="62" y2="304" stroke="#d92d20" stroke-width="2.6"/>
+  <text x="70" y="309" font-size="13" fill="#17283b">tín hiệu số (bậc thang)</text>
+  <line x1="232" y1="304" x2="264" y2="304" stroke="#9aa5b1" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="272" y="309" font-size="13" fill="#17283b">tín hiệu tương tự</text>
+  <line x1="398" y1="312" x2="398" y2="298" stroke="#0b7a75" stroke-width="2"/><circle cx="398" cy="298" r="4" fill="#0b7a75"/>
+  <text x="410" y="309" font-size="13" fill="#17283b">giá trị mẫu</text>
+</svg>

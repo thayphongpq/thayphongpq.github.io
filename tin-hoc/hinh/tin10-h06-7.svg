@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 246" width="520" height="246" font-family="Segoe UI, Arial, sans-serif">
+  <title>Số mức xám phụ thuộc vào độ sâu màu: 1 bit có 2 mức, 2 bit có 4 mức, 4 bit có 16 mức, 8 bit có 256 mức</title>
+  <defs>
+    <linearGradient id="xam"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#000000"/></linearGradient>
+  </defs>
+  <rect width="520" height="246" fill="#fbf8f1"/>
+  <rect x="16" y="16" width="488" height="38" fill="#dcf1ef"/>
+  <g font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">
+    <text x="71" y="40">Độ sâu màu</text><text x="268" y="40">Các mức xám</text><text x="456" y="40">Số mức xám</text>
+  </g>
+  <g font-size="15" fill="#17283b" text-anchor="middle">
+    <text x="71" y="81">1</text><text x="71" y="125">2</text><text x="71" y="169">4</text><text x="71" y="213">8</text>
+    <text x="456" y="81">2</text><text x="456" y="125">4</text><text x="456" y="169">16</text><text x="456" y="213">256</text>
+  </g>
+  <!-- 1 bit -->
+  <rect x="140" y="62" width="128" height="28" fill="#ffffff"/><rect x="268" y="62" width="128" height="28" fill="#000000"/>
+  <!-- 2 bit -->
+  <rect x="140" y="106" width="64" height="28" fill="#ffffff"/><rect x="204" y="106" width="64" height="28" fill="#aaaaaa"/><rect x="268" y="106" width="64" height="28" fill="#555555"/><rect x="332" y="106" width="64" height="28" fill="#000000"/>
+  <!-- 4 bit -->
+  <rect x="140" y="150" width="16" height="28" fill="#ffffff"/><rect x="156" y="150" width="16" height="28" fill="#eeeeee"/><rect x="172" y="150" width="16" height="28" fill="#dddddd"/><rect x="188" y="150" width="16" height="28" fill="#cccccc"/><rect x="204" y="150" width="16" height="28" fill="#bbbbbb"/><rect x="220" y="150" width="16" height="28" fill="#aaaaaa"/><rect x="236" y="150" width="16" height="28" fill="#999999"/><rect x="252" y="150" width="16" height="28" fill="#888888"/><rect x="268" y="150" width="16" height="28" fill="#777777"/><rect x="284" y="150" width="16" height="28" fill="#666666"/><rect x="300" y="150" width="16" height="28" fill="#555555"/><rect x="316" y="150" width="16" height="28" fill="#444444"/><rect x="332" y="150" width="16" height="28" fill="#333333"/><rect x="348" y="150" width="16" height="28" fill="#222222"/><rect x="364" y="150" width="16" height="28" fill="#111111"/><rect x="380" y="150" width="16" height="28" fill="#000000"/>
+  <!-- 8 bit -->
+  <rect x="140" y="194" width="256" height="28" fill="url(#xam)"/>
+  <g fill="none" stroke="#17283b" stroke-width="1">
+    <rect x="140" y="62" width="256" height="28"/><rect x="140" y="106" width="256" height="28"/><rect x="140" y="150" width="256" height="28"/><rect x="140" y="194" width="256" height="28"/>
+    <rect x="16" y="16" width="488" height="214"/>
+    <line x1="16" y1="54" x2="504" y2="54"/><line x1="16" y1="98" x2="504" y2="98"/><line x1="16" y1="142" x2="504" y2="142"/><line x1="16" y1="186" x2="504" y2="186"/>
+    <line x1="126" y1="16" x2="126" y2="230"/><line x1="410" y1="16" x2="410" y2="230"/>
+  </g>
+</svg>
