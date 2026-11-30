@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 5.2. Hình vuông trong mặt phẳng toạ độ: p AND q với p là (|x| ≤ 1), q là (|y| ≤ 1)</title>
+  <rect width="520" height="330" fill="#fbf8f1"/>
+  <!-- hình vuông -->
+  <rect x="160" y="65" width="200" height="200" fill="#9fd8f0" stroke="#0b7a75" stroke-width="2"/>
+  <!-- trục -->
+  <g stroke="#b45309" stroke-width="2" fill="none">
+    <line x1="100" y1="165" x2="425" y2="165"/>
+    <line x1="260" y1="305" x2="260" y2="28"/>
+  </g>
+  <g fill="#b45309">
+    <path d="M435 165 L421 159 L421 171 Z"/>
+    <path d="M260 18 L254 32 L266 32 Z"/>
+  </g>
+  <g font-size="16" fill="#17283b">
+    <text x="425" y="190">x</text>
+    <text x="270" y="30">y</text>
+    <text x="242" y="186" text-anchor="middle">O</text>
+    <text x="146" y="186" text-anchor="end">−1</text>
+    <text x="368" y="186">1</text>
+    <text x="270" y="58">1</text>
+    <text x="270" y="290">−1</text>
+  </g>
+  <g font-size="14" fill="#5b6877">
+    <text x="20" y="40">p: |x| ≤ 1</text>
+    <text x="20" y="62">q: |y| ≤ 1</text>
+    <text x="378" y="40">Phần tô màu:</text>
+    <text x="378" y="62">p AND q</text>
+  </g>
+</svg>

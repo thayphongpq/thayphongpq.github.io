@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 230" width="520" height="230" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 5.3. Cộng lôgic hai dãy bit: 10010011 OR 00100010 = 10110011</title>
+  <rect width="520" height="230" fill="#fbf8f1"/>
+  <!-- dòng 1: x từ 116, mỗi ô rộng 36 -->
+  <g fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5">
+    <rect x="116" y="24" width="36" height="36"/><rect x="152" y="24" width="36" height="36"/><rect x="188" y="24" width="36" height="36"/><rect x="224" y="24" width="36" height="36"/><rect x="260" y="24" width="36" height="36"/><rect x="296" y="24" width="36" height="36"/><rect x="332" y="24" width="36" height="36"/><rect x="368" y="24" width="36" height="36"/>
+    <rect x="116" y="72" width="36" height="36"/><rect x="152" y="72" width="36" height="36"/><rect x="188" y="72" width="36" height="36"/><rect x="224" y="72" width="36" height="36"/><rect x="260" y="72" width="36" height="36"/><rect x="296" y="72" width="36" height="36"/><rect x="332" y="72" width="36" height="36"/><rect x="368" y="72" width="36" height="36"/>
+  </g>
+  <g fill="#fff4e5" stroke="#b45309" stroke-width="1.5">
+    <rect x="116" y="136" width="36" height="36"/><rect x="152" y="136" width="36" height="36"/><rect x="188" y="136" width="36" height="36"/><rect x="224" y="136" width="36" height="36"/><rect x="260" y="136" width="36" height="36"/><rect x="296" y="136" width="36" height="36"/><rect x="332" y="136" width="36" height="36"/><rect x="368" y="136" width="36" height="36"/>
+  </g>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="20" fill="#17283b" text-anchor="middle">
+    <text x="134" y="49">1</text><text x="170" y="49">0</text><text x="206" y="49">0</text><text x="242" y="49">1</text><text x="278" y="49">0</text><text x="314" y="49">0</text><text x="350" y="49">1</text><text x="386" y="49">1</text>
+    <text x="134" y="97">0</text><text x="170" y="97">0</text><text x="206" y="97">1</text><text x="242" y="97">0</text><text x="278" y="97">0</text><text x="314" y="97">0</text><text x="350" y="97">1</text><text x="386" y="97">0</text>
+  </g>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="20" fill="#b45309" font-weight="700" text-anchor="middle">
+    <text x="134" y="161">1</text><text x="170" y="161">0</text><text x="206" y="161">1</text><text x="242" y="161">1</text><text x="278" y="161">0</text><text x="314" y="161">0</text><text x="350" y="161">1</text><text x="386" y="161">1</text>
+  </g>
+  <text x="60" y="73" font-size="18" font-weight="700" fill="#b45309">OR</text>
+  <line x1="106" y1="120" x2="414" y2="120" stroke="#17283b" stroke-width="2"/>
+  <line x1="106" y1="125" x2="414" y2="125" stroke="#17283b" stroke-width="2"/>
+  <text x="260" y="205" font-size="14" fill="#5b6877" text-anchor="middle">Mỗi cột: bit kết quả = bit dòng trên OR bit dòng dưới</text>
+</svg>

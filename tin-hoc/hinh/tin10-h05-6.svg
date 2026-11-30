@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 270" width="520" height="270" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 5.6. Mạch điện có hai công tắc K1, K2 mắc song song rồi nối với một bóng đèn</title>
+  <rect width="520" height="270" fill="#fbf8f1"/>
+  <!-- dây dẫn -->
+  <g stroke="#17283b" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <polyline points="70,152 70,130 130,130"/>
+    <line x1="130" y1="90" x2="130" y2="170"/>
+    <line x1="130" y1="90" x2="205" y2="90"/>
+    <line x1="255" y1="90" x2="330" y2="90"/>
+    <line x1="130" y1="170" x2="205" y2="170"/>
+    <line x1="255" y1="170" x2="330" y2="170"/>
+    <line x1="330" y1="90" x2="330" y2="170"/>
+    <polyline points="330,130 440,130 440,153"/>
+    <polyline points="440,197 440,240 70,240 70,188"/>
+    <!-- công tắc K1 (nhánh trên), K2 (nhánh dưới), đang mở -->
+    <line x1="205" y1="90" x2="249" y2="64"/>
+    <line x1="205" y1="170" x2="249" y2="144"/>
+  </g>
+  <g fill="#17283b">
+    <circle cx="205" cy="90" r="4"/><circle cx="255" cy="90" r="4"/>
+    <circle cx="205" cy="170" r="4"/><circle cx="255" cy="170" r="4"/>
+    <circle cx="130" cy="130" r="4"/><circle cx="330" cy="130" r="4"/>
+  </g>
+  <!-- nguồn điện -->
+  <circle cx="70" cy="170" r="18" fill="#fff" stroke="#b42318" stroke-width="2"/>
+  <path d="M60 171 Q65 162 70 170 Q75 178 80 169" fill="none" stroke="#b42318" stroke-width="2"/>
+  <!-- bóng đèn -->
+  <circle cx="440" cy="175" r="22" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <polyline points="432,197 432,186 436,168 440,182 444,168 448,186 448,197" fill="none" stroke="#b42318" stroke-width="2"/>
+  <g stroke="#b45309" stroke-width="2" stroke-linecap="round">
+    <line x1="468" y1="175" x2="478" y2="175"/>
+    <line x1="461" y1="157" x2="469" y2="150"/>
+    <line x1="461" y1="193" x2="469" y2="200"/>
+    <line x1="412" y1="175" x2="402" y2="175"/>
+    <line x1="419" y1="157" x2="411" y2="150"/>
+    <line x1="419" y1="193" x2="411" y2="200"/>
+  </g>
+  <g font-size="16" font-weight="700" fill="#0b7a75" text-anchor="middle">
+    <text x="230" y="116">K1</text>
+    <text x="230" y="196">K2</text>
+  </g>
+  <g font-size="14" fill="#5b6877" text-anchor="middle">
+    <text x="78" y="262">Nguồn điện</text>
+    <text x="440" y="262">Bóng đèn</text>
+  </g>
+</svg>

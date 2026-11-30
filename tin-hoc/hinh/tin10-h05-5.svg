@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 240" width="520" height="240" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 5.5. Mạch điện có hai công tắc K1, K2 mắc nối tiếp với một bóng đèn</title>
+  <rect width="520" height="240" fill="#fbf8f1"/>
+  <!-- dây dẫn -->
+  <g stroke="#17283b" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <polyline points="70,132 70,90 150,90"/>
+    <line x1="200" y1="90" x2="260" y2="90"/>
+    <polyline points="310,90 440,90 440,133"/>
+    <polyline points="440,177 440,200 70,200 70,168"/>
+    <!-- công tắc K1, K2 (đang mở) -->
+    <line x1="150" y1="90" x2="194" y2="64"/>
+    <line x1="260" y1="90" x2="304" y2="64"/>
+  </g>
+  <g fill="#17283b">
+    <circle cx="150" cy="90" r="4"/><circle cx="200" cy="90" r="4"/>
+    <circle cx="260" cy="90" r="4"/><circle cx="310" cy="90" r="4"/>
+  </g>
+  <!-- nguồn điện -->
+  <circle cx="70" cy="150" r="18" fill="#fff" stroke="#b42318" stroke-width="2"/>
+  <path d="M60 151 Q65 142 70 150 Q75 158 80 149" fill="none" stroke="#b42318" stroke-width="2"/>
+  <!-- bóng đèn -->
+  <circle cx="440" cy="155" r="22" fill="#fff4e5" stroke="#b45309" stroke-width="2"/>
+  <polyline points="432,177 432,166 436,148 440,162 444,148 448,166 448,177" fill="none" stroke="#b42318" stroke-width="2"/>
+  <g stroke="#b45309" stroke-width="2" stroke-linecap="round">
+    <line x1="468" y1="155" x2="478" y2="155"/>
+    <line x1="461" y1="137" x2="469" y2="130"/>
+    <line x1="461" y1="173" x2="469" y2="180"/>
+    <line x1="412" y1="155" x2="402" y2="155"/>
+    <line x1="419" y1="137" x2="411" y2="130"/>
+    <line x1="419" y1="173" x2="411" y2="180"/>
+  </g>
+  <g font-size="16" font-weight="700" fill="#0b7a75" text-anchor="middle">
+    <text x="175" y="116">K1</text>
+    <text x="285" y="116">K2</text>
+  </g>
+  <g font-size="14" fill="#5b6877" text-anchor="middle">
+    <text x="78" y="226">Nguồn điện</text>
+    <text x="440" y="226">Bóng đèn</text>
+  </g>
+</svg>
