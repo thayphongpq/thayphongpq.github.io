@@ -1159,6 +1159,14 @@
       }).join("") + "</div>" +
       (LO.length ? khoi("Lộ trình ôn luyện", '<ol class="lo-trinh">' + LO.map(function (b) { return "<li><h3>" + esc(b.buoc) + "</h3><p>" + esc(b.moTa) + "</p></li>"; }).join("") + "</ol>") : "");
   }
+  // Video có trường "nhom" (ví dụ chữa đề luyện thi) hiện thành khối riêng dưới các chuyên đề.
+  function nhomVideo(ds) {
+    return duyNhat(ds.filter(function (v) { return v.nhom; }), "nhom").map(function (n) {
+      const cac = ds.filter(function (v) { return v.nhom === n; });
+      const lk = linkAnToan((cac.find(function (v) { return v.nhomLink; }) || {}).nhomLink);
+      return khoi(n, luoiVideo(cac), lk, "Xem trên YouTube ↗");
+    }).join("");
+  }
   function thuMucHSG(cap) {
     const tm = THU_MUC[cap];
     document.title = tm.ten + " - " + THONG_TIN.tenTrang;
@@ -1172,7 +1180,8 @@
     const coHaiMon = duyNhat(dsVideo.concat(dsTaiLieu).filter(laHSG(cap)), "mon").length > 1;
     return '<a class="quay-lai" href="#/hsg">‹ Ôn thi HSG</a>' + dauMuc(tm.ten, tm.moTa) +
       (coHaiMon ? '<div class="loc">' + hangLoc("Môn", "mon", ["Vật lý", "Tin học"]) + "</div>" : "") +
-      khoi("Video bài giảng", luoiVideo(video), playlist, "Xem trên YouTube ↗") +
+      khoi("Video bài giảng", luoiVideo(video.filter(function (v) { return !v.nhom; })), playlist, "Xem trên YouTube ↗") +
+      nhomVideo(video) +
       khoi("Chuyên đề và đề thi", (tatCa.length ? '<div class="loc">' + hangLoc("Loại", "loai", duyNhat(tatCa, "loai")) + "</div>" : "") + dsTL(tl)) +
       (dsThiNghiem.some(laHSG(cap)) ? khoi("Thí nghiệm ảo", luoiThiNghiem(dsThiNghiem.filter(laHSG(cap)))) : "") +
       '<a class="nut" href="#/hsg/' + khac.toLowerCase() + '">Sang thư mục ' + esc(THU_MUC[khac].ten) + " ›</a>";
@@ -1203,7 +1212,7 @@
     document.title = v.ten + " - " + THONG_TIN.tenTrang;
     const taiLieu = linkAnToan(v.taiLieu);
     const cungNhom = v.lop === "HSG"
-      ? function (x) { return laHSG(capCua(v))(x); }
+      ? function (x) { return laHSG(capCua(v))(x) && (x.nhom || "") === (v.nhom || ""); }
       : function (x) { return x.mon === v.mon && x.lop === v.lop; };
     // Bài trước / bài tiếp theo theo thứ tự học trong cùng thư mục (hoặc cùng khối lớp).
     const nhom = dsVideo.filter(function (x) { return x.id && (x === v || cungNhom(x)); }).sort(theoThuTuHoc);
