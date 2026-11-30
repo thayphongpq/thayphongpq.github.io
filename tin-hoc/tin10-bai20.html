@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 20. Câu lệnh lặp for – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 20</small>Câu lệnh lặp for</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 105–107.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết được ý nghĩa của vùng giá trị tạo bởi lệnh <code>range()</code>.</li>
+  <li>Biết được chức năng của lệnh lặp <code>for</code> và cách dùng trong Python.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Có những công việc phải làm lặp đi lặp lại nhiều lần. Ví dụ: để kể tên tất cả các bạn trong lớp có 30 học sinh, em lần lượt đọc tên từng bạn; để đếm các số chia hết cho 3 trong khoảng từ 1 đến 50, em kiểm tra lần lượt các số từ 1 đến 50, ghi ra các số chia hết cho 3 (3, 6, 9,…) rồi đếm các số đó. Ngôn ngữ lập trình bậc cao có các câu lệnh cho phép viết ngắn gọn các bước cần thực hiện lặp đi lặp lại, tạo thành <b>cấu trúc lặp</b>. Trong mỗi ví dụ trên, công việc nào cần lặp và lặp lại bao nhiêu lần?
+<details class="goi-y"><summary>Đáp án</summary><p>Kể tên các bạn: việc lặp là "đọc tên một bạn", lặp 30 lần. Đếm số chia hết cho 3: việc lặp là "kiểm tra một số có chia hết cho 3 không, nếu có thì đếm thêm", lặp 50 lần (với các số 1, 2,…, 50).</p></details></div>
+
+<h2>1. Lệnh lặp for</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Làm quen với lệnh lặp for.</b> Thực hiện đoạn chương trình sau trong chế độ gõ lệnh trực tiếp của Python để tính tổng 0 + 1 + … + 9. Tổng này có giá trị bao nhiêu? Giải thích kết quả.
+<pre><code>&gt;&gt;&gt; S = 0
+&gt;&gt;&gt; for k in range(10):
+...     S = S + k
+...
+&gt;&gt;&gt; print(S)
+45</code></pre>
+<p>Khi gõ trực tiếp, sau dòng <code>for</code> Python hiện dấu nhắc <code>...</code>: em gõ 4 dấu cách rồi <code>S = S + k</code>, sau đó nhấn Enter thêm một lần (dòng trống) để kết thúc khối lệnh, rồi mới gõ <code>print(S)</code>.</p></div>
+<p>Lệnh <code>range(10)</code> trả lại một <b>vùng giá trị</b> gồm 10 số 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Lệnh <code>for</code> thực hiện <b>10 lần lặp</b>, mỗi lần lặp ứng với một giá trị của k trong vùng giá trị trên. Sau lệnh lặp, biến S có giá trị là tổng 0 + 1 + … + 9 = 45.</p>
+<p>Lệnh <code>range(n)</code> trả lại vùng giá trị gồm n số từ 0 đến n − 1. Cú pháp của lệnh lặp với số lần biết trước <code>for</code> trong Python:</p>
+<pre><code>for &lt;biến&gt; in range(n):
+    &lt;khối lệnh&gt;</code></pre>
+<p>Khi thực hiện, ở mỗi vòng lặp, biến (ví dụ <code>i</code>) được gán lần lượt các giá trị trong vùng giá trị của lệnh <code>range()</code> rồi thực hiện <code>&lt;khối lệnh&gt;</code>. Giống lệnh <code>if</code>, sau <code>range(n)</code> phải có dấu hai chấm <code>:</code> và khối lệnh viết lùi vào, thẳng hàng (4 dấu cách).</p>
+<figure class="hinh"><img src="hinh/tin10-h20-1.svg" width="520" height="430" alt="Sơ đồ khối của lệnh for: gán i = 0; thực hiện Khối lệnh; kiểm tra điều kiện i < n − 1 trong hình thoi; nếu Đúng thì i = i + 1 rồi quay lại thực hiện Khối lệnh; nếu Sai thì kết thúc lệnh for, chuyển sang lệnh tiếp theo."><figcaption>Hình 20.1. Sơ đồ khối của lệnh <code>for i in range(n)</code></figcaption></figure>
+<p>Đọc sơ đồ: i bắt đầu bằng 0; mỗi lần thực hiện xong khối lệnh, nếu i còn nhỏ hơn n − 1 thì tăng i thêm 1 rồi lặp lại; khi i = n − 1 thì dừng. Như vậy khối lệnh được thực hiện với i = 0, 1,…, n − 1, tức là đúng n lần. (Sơ đồ vẽ cho trường hợp n ≥ 1; nếu n = 0 thì <code>range(0)</code> là vùng rỗng, khối lệnh không được thực hiện lần nào.)</p>
+
+<p><b>Ví dụ 1.</b> Tính tổng các số tự nhiên chẵn nhỏ hơn n, với n = 10. Điều kiện "k là số chẵn" viết là <code>k%2 == 0</code>.</p>
+<pre><code>n = 10
+S = 0
+for k in range(n):
+    if k%2 == 0:
+        S = S + k
+print(S)</code></pre>
+<pre class="ket-qua">20</pre>
+<p>Các số chẵn nhỏ hơn 10 là 0, 2, 4, 6, 8 nên S = 20.</p>
+
+<p><b>Ví dụ 2.</b> Đếm các số tự nhiên nhỏ hơn n (n = 20) là bội của 3. Điều kiện "k là bội của 3" viết là <code>k%3 == 0</code>; biến C dùng để đếm, mỗi khi gặp một bội của 3 thì tăng C thêm 1.</p>
+<pre><code>n = 20
+C = 0
+for k in range(n):
+    if k%3 == 0:
+        C = C + 1
+print(C)</code></pre>
+<pre class="ket-qua">7</pre>
+<p>Vòng lặp xét k = 0, 1,…, 19; các bội của 3 là 0, 3, 6, 9, 12, 15, 18 (số 0 cũng là bội của 3) nên C = 7.</p>
+
+<div class="ghi-nho"><code>for</code> là lệnh lặp với số lần biết trước. Số lần lặp thường được xác định bởi vùng giá trị của lệnh <code>range()</code>.</div>
+
+<div class="chu-y"><ul>
+  <li>Quên dấu hai chấm cuối dòng <code>for … in range(…)</code> → lỗi cú pháp (SyntaxError).</li>
+  <li>Khối lệnh của <code>for</code> không lùi vào → lỗi IndentationError.</li>
+  <li>Lệnh viết sát lề trái sau khối lệnh không thuộc vòng lặp: nó chỉ chạy <b>một lần</b> sau khi lặp xong. Vì vậy <code>print(S)</code> viết sát lề thì in tổng cuối cùng, viết lùi vào thì in S sau mỗi lần lặp.</li>
+  <li>Điều kiện so sánh bằng phải viết <code>==</code> (ví dụ <code>k%2 == 0</code>), không viết một dấu <code>=</code>.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Với giá trị n cho trước, so sánh giá trị S trong đoạn chương trình sau với tổng 1 + 2 + … + n.</p>
+<pre><code>S = 0
+for k in range(1,n+1):
+    S = S + k</code></pre>
+<details class="goi-y"><summary>Đáp án</summary><p>S bằng đúng tổng 1 + 2 + … + n, vì <code>range(1,n+1)</code> cho k chạy lần lượt 1, 2,…, n và mỗi giá trị được cộng dồn vào S. Ví dụ n = 4: S = 1 + 2 + 3 + 4 = 10.</p></details>
+
+<h2>2. Lệnh range()</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Tìm hiểu vùng giá trị xác định bởi lệnh range().</b> Quan sát các lệnh <code>for</code> sau và so sánh kết quả in ra để biết vùng giá trị được xác định bởi lệnh <code>range()</code>. Lệnh <code>print()</code> có thêm tham số <code>end = " "</code> để in các giá trị theo hàng ngang (cách nhau một dấu cách) thay vì mỗi giá trị một dòng.
+<pre><code>for k in range(3,10):
+    print(k, end = " ")</code></pre>
+<pre class="ket-qua">3 4 5 6 7 8 9</pre>
+<pre><code>for k in range(0,15):
+    print(k, end = " ")</code></pre>
+<pre class="ket-qua">0 1 2 3 4 5 6 7 8 9 10 11 12 13 14</pre>
+<p>Dòng thứ nhất là vùng <code>range(3,10)</code>: từ 3 đến 9. Dòng thứ hai là vùng <code>range(0,15)</code>: từ 0 đến 14 (giống <code>range(15)</code>).</p></div>
+<p>Lệnh tạo vùng giá trị <code>range()</code> có các dạng sau:</p>
+<div class="bang"><table>
+  <tr><th>Lệnh</th><th>Vùng giá trị trả lại</th></tr>
+  <tr><td><code>range(stop)</code></td><td>các số từ <code>0</code> đến <code>stop - 1</code></td></tr>
+  <tr><td><code>range(start,stop)</code></td><td>các số từ <code>start</code> đến <code>stop - 1</code></td></tr>
+</table></div>
+<p>Ví dụ:</p>
+<div class="bang"><table>
+  <tr><th>Lệnh</th><th>Vùng giá trị</th></tr>
+  <tr><td><code>range(n)</code></td><td>0, 1,…, n − 1</td></tr>
+  <tr><td><code>range(1,n+1)</code></td><td>1, 2,…, n</td></tr>
+  <tr><td><code>range(0,99)</code></td><td>0, 1, 2,…, 98</td></tr>
+  <tr><td><code>range(100,1)</code></td><td>vùng rỗng (không có số nào, vì start = 100 không nhỏ hơn stop = 1)</td></tr>
+</table></div>
+<p>Số giá trị của <code>range(start,stop)</code> bằng <code>stop - start</code> (khi start &lt; stop). Vì vậy <code>for k in range(start,stop):</code> lặp đúng <code>stop - start</code> lần; nếu vùng rỗng thì khối lệnh không được thực hiện lần nào.</p>
+<div class="ghi-nho">Lệnh tạo vùng giá trị có cú pháp <code>range(start,stop)</code> trả lại vùng giá trị gồm các số nguyên liên tiếp từ <code>start</code> đến <code>stop - 1</code>.</div>
+
+<p><b>Câu hỏi.</b> Hãy biểu diễn các dãy sau đây bằng lệnh <code>range()</code>: a) 1, 2, 3,…, 50; b) 5, 6, 7, 8, 9, 10; c) 0, 1; d) 10.</p>
+<details class="goi-y"><summary>Đáp án</summary><p>a) <code>range(1,51)</code>; b) <code>range(5,11)</code>; c) <code>range(2)</code> hoặc <code>range(0,2)</code>; d) <code>range(10,11)</code> (dãy chỉ gồm một số 10). Chú ý số cuối của dãy là <code>stop - 1</code>, nên stop phải lớn hơn số cuối 1 đơn vị.</p></details>
+
+<h2>3. Thực hành – chạy thử ngay trên trang</h2>
+<p>Bấm <b>▶ Chạy</b>. Chương trình có <code>input()</code> lấy dữ liệu trong ô "Dữ liệu vào". Em đổi số hoặc sửa mã rồi chạy lại để quan sát.</p>
+
+<div class="py" data-vao="">
+  <p class="py__de"><b>Thử nghiệm.</b> Chương trình của Hoạt động 1. Hãy thử chuyển <code>print(S)</code> vào trong khối lệnh (lùi vào 4 dấu cách) rồi chạy lại: kết quả khác thế nào?</p>
+  <textarea class="py__ma" rows="4">S = 0
+for k in range(10):
+    S = S + k
+print(S)</textarea>
+  <details class="goi-y"><summary>Giải thích</summary><p>Viết sát lề, <code>print(S)</code> chạy một lần sau vòng lặp và in 45. Lùi vào, nó thuộc khối lệnh nên chạy 10 lần, in lần lượt 0, 1, 3, 6, 10, 15, 21, 28, 36, 45 (mỗi số một dòng).</p></details>
+</div>
+
+<div class="py" data-vao="10">
+  <p class="py__de"><b>Nhiệm vụ 1 (SGK).</b> Nhập số tự nhiên n từ bàn phím và in ra màn hình dãy các ước số của n theo chiều ngang. Ví dụ n = 10 thì in ra 1 2 5 10.<br><i>Hướng dẫn.</i> Các ước số của n là các số tự nhiên k thoả mãn <code>n%k == 0</code>. Muốn in các số trên một hàng ngang cần thêm tham số <code>end = " "</code> trong lệnh <code>print()</code>.</p>
+  <textarea class="py__ma" rows="4">n = int(input("Nhập số tự nhiên n: "))
+for k in range(1, n+1):
+    if n%k == 0:
+        print(k, end = " ")</textarea>
+  <details class="goi-y"><summary>Kết quả</summary><p>n = 10: <code>1 2 5 10</code>; n = 12: <code>1 2 3 4 6 12</code>. Vòng lặp chạy k từ 1 (không chạy từ 0 vì không chia được cho 0) đến n.</p></details>
+</div>
+
+<div class="py" data-vao="10">
+  <p class="py__de"><b>Nhiệm vụ 2 (SGK).</b> Nhập số tự nhiên n từ bàn phím và đếm số các <b>ước số thực sự</b> của n. Ước số thực sự của n là số tự nhiên k &lt; n và là ước của n.<br><i>Hướng dẫn.</i> Tương tự Nhiệm vụ 1, nhưng cần đếm các ước và không tính n. Tạo biến <code>count</code> để đếm.</p>
+  <textarea class="py__ma" rows="6">n = int(input("Nhập số tự nhiên n: "))
+count = 0
+for k in range(1, n):
+    if n%k == 0:
+        count = count + 1
+print(count)</textarea>
+  <details class="goi-y"><summary>Kết quả</summary><p>n = 10: in 3 (các ước thực sự 1, 2, 5); n = 12: in 5 (1, 2, 3, 4, 6). Dùng <code>range(1, n)</code> để k chạy đến n − 1, không tính n.</p></details>
+</div>
+
+<h2>4. Luyện tập</h2>
+<div class="py" data-vao="3">
+  <p class="py__de"><b>Luyện tập 1 (SGK).</b> Đoạn chương trình sau in ra kết quả gì? Em hãy đoán trước rồi bấm Chạy để kiểm tra.</p>
+  <textarea class="py__ma" rows="5">n = int(input("Nhập số tự nhiên n:"))
+S = 0
+for k in range(n+1):
+    S = S + k
+print(S*S)</textarea>
+  <details class="goi-y"><summary>Đáp án</summary><p>Vòng lặp tính S = 0 + 1 + … + n, rồi in ra <b>bình phương</b> của tổng đó: (1 + 2 + … + n)². Ví dụ n = 3: S = 6, in 36; n = 10: S = 55, in 3025.</p></details>
+</div>
+
+<div class="py" data-vao="5">
+  <p class="py__de"><b>Luyện tập 2 (SGK).</b> Viết đoạn chương trình tính tích 1 × 2 × 3 × … × n với n được nhập vào từ bàn phím. Em hãy viết tiếp vòng lặp.</p>
+  <textarea class="py__ma" rows="5">n = int(input("Nhập số tự nhiên n: "))
+P = 1
+# Em viết lệnh for ở đây để nhân dồn vào P
+print(P)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>n = int(input("Nhập số tự nhiên n: "))
+P = 1
+for k in range(1, n+1):
+    P = P*k
+print(P)</code></pre><p>Biến tích phải bắt đầu bằng 1 (nếu bắt đầu bằng 0 thì tích luôn bằng 0). Với n = 5: in 120.</p></details>
+</div>
+
+<h2>5. Vận dụng</h2>
+<div class="py" data-vao="4">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Viết chương trình nhập từ bàn phím số tự nhiên n và in ra kết quả S = 1 + 1/2 + … + 1/n.</p>
+  <textarea class="py__ma" rows="5">n = int(input("Nhập số tự nhiên n: "))
+S = 0
+# Em viết lệnh for ở đây
+print(S)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>n = int(input("Nhập số tự nhiên n: "))
+S = 0
+for k in range(1, n+1):
+    S = S + 1/k
+print(S)</code></pre><p>k chạy từ 1 (không có 1/0). Với n = 2: in 1.5; với n = 4: in 2.083333333333333.</p></details>
+</div>
+
+<div class="py" data-vao="3">
+  <p class="py__de"><b>Vận dụng 2 (SGK).</b> Viết chương trình nhập từ bàn phím số tự nhiên n và in ra tổng S = 1³ + 2³ + … + n³.</p>
+  <textarea class="py__ma" rows="5">n = int(input("Nhập số tự nhiên n: "))
+S = 0
+# Em viết lệnh for ở đây
+print(S)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>n = int(input("Nhập số tự nhiên n: "))
+S = 0
+for k in range(1, n+1):
+    S = S + k**3
+print(S)</code></pre><p>k³ viết là <code>k**3</code>. Với n = 3: 1 + 8 + 27 = 36; với n = 10: in 3025. Em có nhận xét gì khi so với kết quả Luyện tập 1?</p></details>
+</div>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Vùng giá trị của <code>range(4)</code>, <code>range(2,6)</code>, <code>range(7,7)</code> gồm những số nào?</li>
+  <li>Lệnh <code>for k in range(5, 12):</code> thực hiện khối lệnh bao nhiêu lần?</li>
+  <li>Đoạn chương trình sau in ra gì?<pre><code>for k in range(1, 6):
+    print(k*2, end = " ")</code></pre></li>
+  <li>Muốn tính tổng các số lẻ từ 1 đến 99 thì dùng vùng giá trị nào và điều kiện gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li><code>range(4)</code>: 0, 1, 2, 3; <code>range(2,6)</code>: 2, 3, 4, 5; <code>range(7,7)</code>: vùng rỗng.</li>
+  <li>12 − 5 = 7 lần (k = 5, 6,…, 11).</li>
+  <li><code>2 4 6 8 10</code> (trên một hàng ngang).</li>
+  <li>Dùng <code>for k in range(1, 100):</code> với điều kiện <code>k%2 == 1</code> (hoặc <code>k%2 != 0</code>) rồi cộng k vào S; kết quả là 2500.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai19.html">← Bài 19. Câu lệnh rẽ nhánh if</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 20 ›</a>
+  <a href="tin10-bai21.html">Bài 21. Câu lệnh lặp while →</a>
+</nav>
+</main>
+<script src="chay-python.js?v=2"></script>
+</body>
+</html>

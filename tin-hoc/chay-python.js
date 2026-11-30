@@ -77,12 +77,23 @@
       nutChay.disabled = true;
       var lan = hangDoi.then(function () { return napPython(); }).then(function (py) {
         var ra = "";
-        py.setStdout({ batched: function (s) { ra += s + "\n"; } });
-        py.setStderr({ batched: function (s) { ra += s + "\n"; } });
-        py.setStdin({ stdin: function () { return i < dong.length ? dong[i++] : undefined; } });
+        // Nhận chữ ngay khi Python in (kể cả dòng chưa xuống dòng như print(..., end=" ") hay dòng nhắc của input()).
+        var giai1 = new TextDecoder(), giai2 = new TextDecoder();
+        py.setStdout({ write: function (b) { ra += giai1.decode(b, { stream: true }); return b.length; } });
+        py.setStderr({ write: function (b) { ra += giai2.decode(b, { stream: true }); return b.length; } });
+        // In lại giá trị "gõ vào" ngay sau dòng nhắc, giống màn hình Python thật.
+        py.setStdin({ stdin: function () {
+          if (i >= dong.length) return undefined;
+          ra += dong[i] + "\n";
+          return dong[i++];
+        } });
+        function dayHet() { try { py.runPython("import sys\nsys.stdout.flush()\nsys.stderr.flush()"); } catch (e) { /* bỏ qua */ } }
         return py.runPythonAsync(ma.value, { globals: py.toPy({}) }).then(function () {
+          dayHet();
           kq.textContent = ra || "(Chương trình chạy xong, không in ra gì.)";
         }, function (e) {
+          dayHet();
+          if (ra && !/\n$/.test(ra)) ra += "\n";
           var d = String(e && e.message || e).trim().split("\n");
           var tu = d.findIndex(function (x) { return /File "<exec>"/.test(x); });
           var tb = tu >= 0 ? d.slice(tu).join("\n") : d.join("\n");

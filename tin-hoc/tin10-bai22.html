@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 22. Kiểu dữ liệu danh sách – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 22</small>Kiểu dữ liệu danh sách</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 111–114.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết được kiểu dữ liệu danh sách (<code>list</code>), cách khởi tạo và truy cập từng phần tử của danh sách.</li>
+  <li>Biết và thực hiện được cách duyệt các phần tử của danh sách bằng lệnh <code>for</code>.</li>
+  <li>Thực hành được một số phương thức đơn giản trên dữ liệu danh sách.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Em đã học những kiểu dữ liệu cơ bản của Python: số nguyên, số thực, xâu kí tự, kiểu lôgic. Nhưng khi cần lưu <b>một dãy các số</b> hay <b>một danh sách học sinh</b> thì cần kiểu dữ liệu dạng <b>danh sách</b> (còn gọi là <i>dãy</i> hay <i>mảng</i>). Kiểu dữ liệu danh sách được dùng nhiều nhất trong Python là kiểu <code>list</code>. Em hãy tìm một số dữ liệu kiểu danh sách thường gặp trong thực tế.
+<details class="goi-y"><summary>Gợi ý</summary><p>Danh sách học sinh của lớp; điểm kiểm tra môn Tin học của cả lớp; nhiệt độ cao nhất của các ngày trong tuần; danh sách các món hàng cần mua; danh bạ điện thoại; bảng xếp hạng các đội bóng.</p></details></div>
+
+<h2>1. Kiểu dữ liệu danh sách</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Khởi tạo và tìm hiểu dữ liệu kiểu danh sách.</b> Khởi tạo dữ liệu danh sách như thế nào? Cách truy cập, thay đổi giá trị và xoá một phần tử trong danh sách như thế nào?</div>
+
+<h3>a) Khởi tạo và truy cập phần tử</h3>
+<p><b>Ví dụ 1.</b> Quan sát các lệnh sau:</p>
+<pre><code>&gt;&gt;&gt; A = [1,2,3,4,5]
+&gt;&gt;&gt; B = [1.5, 2, "Python", "List", 0]
+&gt;&gt;&gt; A[0]
+1
+&gt;&gt;&gt; B[2]
+'Python'</code></pre>
+<p>Có thể truy cập từng phần tử của danh sách thông qua <b>chỉ số</b>. Chỉ số của <code>list</code> đánh số <b>từ 0</b>: <code>A[0]</code> là phần tử đầu tiên của A; <code>B[2]</code> là phần tử thứ ba của B.</p>
+<p>Kiểu dữ liệu danh sách trong Python được khởi tạo như sau:</p>
+<pre><code>&lt;tên list&gt; = [&lt;v1&gt;, &lt;v2&gt;, ..., &lt;vn&gt;]</code></pre>
+<p>Trong đó các giá trị <code>&lt;v1&gt;</code>, <code>&lt;v2&gt;</code>, …, <code>&lt;vn&gt;</code> có thể có <b>kiểu dữ liệu khác nhau</b> (số nguyên, số thực, xâu kí tự,…), viết cách nhau bởi dấu phẩy, đặt trong cặp ngoặc vuông <code>[ ]</code>.</p>
+<p>Vì từng phần tử được đánh chỉ số, có thể dùng danh sách để biểu diễn dữ liệu tương tự như <b>kiểu mảng</b> trong nhiều ngôn ngữ lập trình bậc cao khác. Tuy nhiên, danh sách của Python có một khác biệt quan trọng: <b>nó có thể gồm các phần tử có kiểu dữ liệu khác nhau</b> (như danh sách B ở trên có cả số thực, số nguyên và xâu kí tự).</p>
+<figure class="hinh"><img src="hinh/tin10-h22-1.svg" width="520" height="272" alt="Danh sách B = [1.5, 2, &quot;Python&quot;, &quot;List&quot;, 0] vẽ thành 5 ô liền nhau. Phía trên các ô là chỉ số 0, 1, 2, 3, 4 (từ 0 đến len(B) − 1 = 4). Ví dụ: B[0] là 1.5, B[2] là 'Python', B[4] là 0, len(B) là 5, B[5] báo lỗi IndexError vì không có chỉ số 5."><figcaption>Minh hoạ: danh sách B và chỉ số của các phần tử</figcaption></figure>
+<p><b>Mở rộng (không có trong SGK, không dùng trong đề luyện tập).</b> Python còn cho phép dùng <b>chỉ số âm</b> để đếm từ cuối danh sách: <code>B[-1]</code> là phần tử cuối cùng, <code>B[-2]</code> là phần tử liền trước nó,… Trong bài này, em dùng chỉ số từ 0 đến <code>len(B) - 1</code> như SGK.</p>
+
+<h3>b) Độ dài, thay đổi và xoá phần tử</h3>
+<p><b>Ví dụ 2.</b> Quan sát các lệnh sau để biết cách thay đổi hoặc xoá phần tử của danh sách:</p>
+<pre><code>&gt;&gt;&gt; A = [1,2,3,4,5]
+&gt;&gt;&gt; len(A)
+5
+&gt;&gt;&gt; A[1] = "One"
+&gt;&gt;&gt; A
+[1, 'One', 3, 4, 5]
+&gt;&gt;&gt; del A[4]
+&gt;&gt;&gt; A
+[1, 'One', 3, 4]</code></pre>
+<div class="bang"><table>
+  <tr><th>Lệnh</th><th>Công việc</th></tr>
+  <tr><td><code>len(A)</code></td><td>Tính độ dài (số phần tử) của danh sách A.</td></tr>
+  <tr><td><code>A[1] = "One"</code></td><td>Thay đổi giá trị phần tử có chỉ số 1 bằng <b>lệnh gán</b>.</td></tr>
+  <tr><td><code>del A[4]</code></td><td>Lệnh <code>del</code> xoá phần tử có chỉ số 4 khỏi danh sách; độ dài giảm đi 1.</td></tr>
+</table></div>
+<p>Như vậy, sau khi đã khởi tạo danh sách, ta có thể thay đổi giá trị của từng phần tử bằng lệnh gán hoặc xoá phần tử bằng lệnh <code>del</code>.</p>
+
+<h3>c) Danh sách rỗng và phép ghép danh sách</h3>
+<p><b>Ví dụ 3.</b> Quan sát các lệnh sau để biết cách tạo danh sách rỗng (có độ dài 0) và phép ghép danh sách (phép <code>+</code>):</p>
+<pre><code>&gt;&gt;&gt; a = []
+&gt;&gt;&gt; len(a)
+0
+&gt;&gt;&gt; [1,2] + [3,4,5,6]
+[1, 2, 3, 4, 5, 6]</code></pre>
+<p>Lệnh <code>a = []</code> tạo một danh sách rỗng, có độ dài bằng 0. Phép <code>+</code> ghép hai danh sách thành một danh sách mới: các phần tử của danh sách thứ hai được nối tiếp vào sau các phần tử của danh sách thứ nhất.</p>
+
+<div class="ghi-nho"><ul>
+  <li><code>list</code> là kiểu dữ liệu danh sách (dãy, mảng) trong Python. Tạo <code>list</code> bằng lệnh gán với các phần tử trong cặp dấu ngoặc <code>[]</code>. Các phần tử của danh sách có thể có các kiểu dữ liệu khác nhau. Truy cập hoặc thay đổi giá trị của từng phần tử thông qua chỉ số: <code>&lt;danh sách&gt;[&lt;chỉ số&gt;]</code></li>
+  <li>Chỉ số của danh sách bắt đầu từ 0 đến <code>len(&lt;danh sách&gt;) - 1</code>, trong đó <code>len()</code> là lệnh tính độ dài danh sách.</li>
+</ul></div>
+<div class="chu-y"><ul>
+  <li>Quên rằng chỉ số bắt đầu từ 0: phần tử <b>thứ nhất</b> là <code>A[0]</code>, phần tử <b>thứ k</b> là <code>A[k-1]</code>.</li>
+  <li>Truy cập chỉ số không có trong danh sách, ví dụ <code>A[len(A)]</code>, sẽ báo lỗi <code>IndexError: list index out of range</code>. Phần tử cuối cùng là <code>A[len(A) - 1]</code>.</li>
+  <li>Danh sách viết trong ngoặc <b>vuông</b> <code>[ ]</code>, không phải ngoặc tròn hay ngoặc nhọn.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Cho danh sách <code>A = [1, 0, "One", 9, 15, "Two", True, False]</code>. Hãy cho biết giá trị các phần tử: a) <code>A[0]</code>; b) <code>A[2]</code>; c) <code>A[7]</code>; d) <code>A[len(A)]</code>.</li>
+  <li>Giả sử A là một danh sách các số, mỗi lệnh sau thực hiện công việc gì? a) <code>A = A + [10]</code>; b) <code>del A[0]</code>; c) <code>A = [100] + A</code>; d) <code>A = A[1]*25</code>.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>A có 8 phần tử, chỉ số từ 0 đến 7. a) <code>A[0]</code> là <code>1</code>; b) <code>A[2]</code> là <code>'One'</code>; c) <code>A[7]</code> là <code>False</code>; d) <code>len(A)</code> = 8 nhưng không có phần tử chỉ số 8, nên <code>A[len(A)]</code> báo lỗi <code>IndexError</code> (không có giá trị).</li>
+  <li>a) Thêm số 10 vào <b>cuối</b> danh sách A. b) Xoá phần tử <b>đầu tiên</b> của A. c) Thêm số 100 vào <b>đầu</b> danh sách A. d) Lấy phần tử <code>A[1]</code> nhân với 25 rồi gán cho A: sau lệnh này A <b>là một số</b>, không còn là danh sách nữa (ví dụ A = [4, 3, 7] thì A trở thành 75).</li>
+</ol></details>
+
+<h2>2. Duyệt các phần tử của danh sách</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Dùng lệnh for để duyệt danh sách.</b> Quan sát các lệnh sau để biết cách dùng lệnh <code>for</code> duyệt lần lượt các phần tử của một danh sách.</div>
+<p><b>Ví dụ 1.</b> Duyệt và in ra từng phần tử của danh sách:</p>
+<pre><code>&gt;&gt;&gt; A = [1,2,3,4,5]
+&gt;&gt;&gt; for i in range(len(A)):
+        print(A[i],end = " ")
+
+1 2 3 4 5</code></pre>
+<p>Biến <code>i</code> chạy trên vùng chỉ số từ 0 đến <code>len(A) - 1</code>; mỗi lần lặp in phần tử <code>A[i]</code>, các phần tử in trên cùng một hàng, cách nhau một dấu cách (nhờ <code>end = " "</code>).</p>
+<p><b>Ví dụ 2.</b> Duyệt và in một phần của danh sách:</p>
+<pre><code>&gt;&gt;&gt; A = [3, 2, 1, 5, 6, 10, 7, 12, 18]
+&gt;&gt;&gt; for i in range(2,5):
+        print(A[i],end = " ")
+
+1 5 6</code></pre>
+<p><code>range(2,5)</code> cho i lần lượt bằng 2, 3, 4 (không lấy 5), nên in ra <code>A[2]</code>, <code>A[3]</code>, <code>A[4]</code> là 1, 5, 6.</p>
+<figure class="hinh"><img src="hinh/tin10-h22-2.svg" width="520" height="340" alt="Danh sách A = [3, 2, 1, 5, 6, 10, 7, 12, 18] vẽ thành 9 ô có chỉ số 0 đến 8. Với for i in range(len(A)), i nhận 0 đến 8, cả 9 ô được tô, in ra 3 2 1 5 6 10 7 12 18. Với for i in range(2, 5), i nhận 2, 3, 4, chỉ ba ô chỉ số 2, 3, 4 được tô, in ra 1 5 6."><figcaption>Minh hoạ: duyệt các phần tử của danh sách bằng lệnh for</figcaption></figure>
+<p>Hai ví dụ trên cho thấy: dùng lệnh <code>for</code> kết hợp với lệnh <code>range()</code> để duyệt từng phần tử của danh sách.</p>
+<div class="ghi-nho">Có thể duyệt lần lượt các phần tử của danh sách bằng lệnh <code>for</code> kết hợp với vùng giá trị của lệnh <code>range()</code>.</div>
+<div class="chu-y"><ul>
+  <li>Khi gõ lệnh <code>for</code> trực tiếp sau dấu nhắc <code>&gt;&gt;&gt;</code>, phải nhấn <b>Enter thêm một lần ở dòng trống</b> để kết thúc khối lệnh lặp rồi Python mới thực hiện và mới gõ được lệnh tiếp theo.</li>
+  <li>Viết <code>range(len(A) + 1)</code> hay <code>range(1, len(A) + 1)</code> để duyệt sẽ làm i nhận giá trị <code>len(A)</code> → lỗi <code>IndexError</code>.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Giải thích các lệnh ở mỗi câu sau thực hiện công việc gì (A là một danh sách các số đã có)?
+<pre><code># a)
+S = 0
+for i in range(len(A)):
+    if A[i] &gt; 0:
+        S = S + A[i]
+print(S)</code></pre>
+<pre><code># b)
+C = 0
+for i in range(len(A)):
+    if A[i] &gt; 0:
+        C = C + 1
+print(C)</code></pre></li>
+  <li>Cho dãy các số nguyên A, viết chương trình in ra các số chẵn của A.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>a) Tính và in ra <b>tổng các phần tử dương</b> của A (mỗi phần tử lớn hơn 0 được cộng vào S). b) <b>Đếm</b> và in ra <b>số phần tử dương</b> của A (mỗi phần tử lớn hơn 0 làm C tăng thêm 1). Ví dụ A = [3, -2, 5, 0, -7, 4] thì a) in 12, b) in 3. Em chạy thử ở mục 4 (ô ở mục 4 có thêm số 8 trong A).</li>
+  <li>Duyệt A, phần tử nào chia 2 dư 0 thì in ra:
+<pre><code>for i in range(len(A)):
+    if A[i] % 2 == 0:
+        print(A[i], end = " ")</code></pre>
+  Em chạy thử ở mục 4.</li>
+</ol></details>
+
+<h2>3. Thêm phần tử vào danh sách</h2>
+<p>Python có những lệnh đặc biệt để thêm phần tử vào một danh sách. Các lệnh này được thiết kế riêng cho kiểu dữ liệu danh sách và còn được gọi là <b>phương thức</b> (method) của danh sách.</p>
+<div class="hoat-dong"><b>Hoạt động 3. Tìm hiểu lệnh thêm phần tử cho danh sách.</b> Quan sát các lệnh sau đây để biết cách thêm phần tử vào một danh sách bằng phương thức <code>append()</code>.</div>
+<p><b>Ví dụ.</b> Thêm phần tử vào cuối danh sách:</p>
+<pre><code>&gt;&gt;&gt; A = [1,2]
+&gt;&gt;&gt; A.append(10)
+&gt;&gt;&gt; A
+[1, 2, 10]</code></pre>
+<p>Chú ý cách dùng phương thức <code>append()</code>: gõ tên biến danh sách, dấu chấm <code>.</code>, sau đó gõ <code>append</code> và giá trị cần thêm đặt trong cặp ngoặc tròn. Phần tử mới luôn được thêm vào <b>cuối</b> danh sách.</p>
+<div class="ghi-nho"><ul>
+  <li>Python có một số lệnh dành riêng (phương thức) cho dữ liệu kiểu danh sách. Cú pháp các lệnh đó như sau: <code>&lt;danh sách&gt;.&lt;phương thức&gt;()</code></li>
+  <li>Lệnh thêm phần tử vào cuối danh sách là <code>&lt;danh sách&gt;.append(&lt;giá trị&gt;)</code>.</li>
+</ul></div>
+<div class="chu-y"><ul>
+  <li>Viết <code>A.append(10)</code> là đủ; không viết <code>A = A.append(10)</code> (lệnh này làm A không còn là danh sách).</li>
+  <li>Quên dấu chấm (<code>A append(10)</code>) hoặc quên cặp ngoặc tròn sẽ làm chương trình báo lỗi hoặc không thêm được phần tử.</li>
+</ul></div>
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Sau khi thêm một phần tử vào danh sách A bằng lệnh <code>append()</code> thì độ dài danh sách A thay đổi như thế nào?</li>
+  <li>Danh sách A sẽ như thế nào sau các lệnh sau?
+<pre><code>&gt;&gt;&gt; A = [2,4,10,1,0]
+&gt;&gt;&gt; A.append(100)
+&gt;&gt;&gt; del A[1]</code></pre></li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>Độ dài danh sách A <b>tăng thêm 1</b>.</li>
+  <li>Sau <code>A.append(100)</code>: <code>[2, 4, 10, 1, 0, 100]</code>. Sau <code>del A[1]</code> (xoá phần tử chỉ số 1 là số 4): <code>[2, 10, 1, 0, 100]</code>.</li>
+</ol></details>
+
+<h2>4. Thực hành – chạy thử ngay trên trang</h2>
+<p>Bấm <b>▶ Chạy</b>. Chương trình có <code>input()</code> sẽ lấy dữ liệu trong ô "Dữ liệu vào" (mỗi dòng một giá trị). Em sửa dữ liệu hoặc sửa mã rồi chạy lại.</p>
+
+<div class="py">
+  <p class="py__de"><b>Thử nghiệm các ví dụ ở mục 1.</b> Trong chương trình (không phải dấu nhắc <code>&gt;&gt;&gt;</code>) phải dùng <code>print()</code> mới thấy kết quả. Em đổi chỉ số, thêm lệnh rồi chạy lại.</p>
+  <textarea class="py__ma" rows="11">A = [1, 2, 3, 4, 5]
+B = [1.5, 2, "Python", "List", 0]
+print(A[0], B[2])
+print("Độ dài của A:", len(A))
+A[1] = "One"
+print(A)
+del A[4]
+print(A)
+a = []
+print(len(a))
+print([1, 2] + [3, 4, 5, 6])</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">1 Python
+Độ dài của A: 5
+[1, 'One', 3, 4, 5]
+[1, 'One', 3, 4]
+0
+[1, 2, 3, 4, 5, 6]</pre></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Kiểm tra câu hỏi 1 (mục 1).</b> Chạy để xem giá trị <code>A[0]</code>, <code>A[2]</code>, <code>A[7]</code>; dòng cuối cố ý báo lỗi vì không có phần tử <code>A[len(A)]</code>.</p>
+  <textarea class="py__ma" rows="4">A = [1, 0, "One", 9, 15, "Two", True, False]
+print(A[0], A[2], A[7])
+print("Độ dài:", len(A))
+print(A[len(A)])</textarea>
+  <details class="goi-y"><summary>Giải thích</summary><p>In ra <code>1 One False</code> và <code>Độ dài: 8</code>, sau đó báo lỗi <code>IndexError: list index out of range</code> vì chỉ số lớn nhất là 7. Sửa dòng cuối thành <code>print(A[len(A) - 1])</code> thì in ra <code>False</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Kiểm tra câu hỏi 1 và 2 (mục 2).</b> Tính tổng các số dương, đếm số dương và in các số chẵn của dãy A. Em đổi các số trong A rồi chạy lại.</p>
+  <textarea class="py__ma" rows="14">A = [3, -2, 5, 0, -7, 4, 8]
+S = 0
+C = 0
+for i in range(len(A)):
+    if A[i] &gt; 0:
+        S = S + A[i]
+        C = C + 1
+print("Tổng các số dương:", S)
+print("Số các số dương:", C)
+print("Các số chẵn:", end = " ")
+for i in range(len(A)):
+    if A[i] % 2 == 0:
+        print(A[i], end = " ")
+print()</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">Tổng các số dương: 20
+Số các số dương: 4
+Các số chẵn: -2 0 4 8 </pre><p>Số 0 và số −2 cũng là số chẵn (chia 2 dư 0), nhưng không phải số dương.</p></details>
+</div>
+
+<div class="py" data-vao="3\nNguyễn Hoà Bình\nTrần Minh An\nLê Thu Hà">
+  <p class="py__de"><b>Nhiệm vụ 1 (SGK) – khởi tạo, nhập dữ liệu, thêm phần tử.</b> Nhập số n từ bàn phím, sau đó nhập danh sách n tên các bạn lớp em và in ra danh sách các tên đó, mỗi tên trên một dòng.</p>
+  <p class="py__de"><i>Hướng dẫn:</i> nhập số tự nhiên n, sau đó nhập từng tên, dùng phương thức <code>append()</code> để đưa dần vào danh sách. Vì vùng giá trị của <code>range(n)</code> bắt đầu từ 0 nên trong thông báo nhập cần viết <code>str(i+1)</code> để số thứ tự bắt đầu từ 1.</p>
+  <textarea class="py__ma" rows="8">dsLop = []
+n = int(input("Nhập số học sinh trong lớp: "))
+for i in range(n):
+    name = input("Nhập họ tên học sinh thứ " + str(i+1) + ": ")
+    dsLop.append(name)
+print("Danh sách học sinh đã nhập:")
+for i in range(len(dsLop)):
+    print(dsLop[i])</textarea>
+  <details class="goi-y"><summary>Giải thích</summary><p>Ban đầu <code>dsLop</code> là danh sách rỗng. Mỗi lần lặp, tên vừa nhập được <code>append()</code> vào cuối danh sách, nên sau n lần lặp <code>dsLop</code> có n phần tử. Vòng <code>for</code> thứ hai duyệt danh sách và in mỗi tên trên một dòng.</p></details>
+</div>
+
+<div class="py" data-vao="5\n7\n3\n10\n4\n6">
+  <p class="py__de"><b>Nhiệm vụ 2 (SGK).</b> Nhập một dãy số nguyên từ bàn phím. Tính tổng, trung bình của dãy và in dãy số trên một hàng ngang.</p>
+  <p class="py__de"><i>Hướng dẫn:</i> tương tự nhiệm vụ 1, chỉ khác là nhập số nguyên nên dùng lệnh <code>int()</code> để chuyển đổi dữ liệu.</p>
+  <textarea class="py__ma" rows="13">A = []
+T = 0
+n = int(input("Nhập số tự nhiên n: "))
+for i in range(n):
+    num = int(input("Nhập số thứ " + str(i+1) + ": "))
+    A.append(num)
+    T = T + num
+print("Dãy số đã nhập:")
+for i in range(n):
+    print(A[i], end = " ")
+print()
+print("Tổng:", T)
+print("Trung bình:", T/n)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Với n = 5 và các số 7, 3, 10, 4, 6: dãy số in trên một hàng <code>7 3 10 4 6</code>, <code>Tổng: 30</code>, <code>Trung bình: 6.0</code>. Lệnh <code>print()</code> không có gì bên trong dùng để xuống dòng sau khi in dãy số. Chú ý: n phải lớn hơn 0, nếu nhập n = 0 thì <code>T/n</code> báo lỗi chia cho 0 (<code>ZeroDivisionError</code>).</p></details>
+</div>
+
+<h2>5. Luyện tập</h2>
+<div class="py">
+  <p class="py__de"><b>Luyện tập 1 (SGK).</b> Viết lệnh xoá phần tử cuối cùng của danh sách A bằng lệnh <code>del</code>. Em viết lệnh vào chỗ trống rồi chạy.</p>
+  <textarea class="py__ma" rows="4">A = [2, 4, 10, 1, 0]
+# Em viết lệnh del xoá phần tử cuối cùng của A ở đây
+
+print(A)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>A = [2, 4, 10, 1, 0]
+del A[len(A) - 1]
+print(A)</code></pre><p>Phần tử cuối cùng có chỉ số <code>len(A) - 1</code>. Kết quả: <code>[2, 4, 10, 1]</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Luyện tập 2 (SGK).</b> Có thể thêm một phần tử vào <b>đầu</b> danh sách được không? Nếu có thì nêu cách thực hiện. Em thử thêm số 100 vào đầu danh sách A.</p>
+  <textarea class="py__ma" rows="4">A = [2, 4, 10, 1, 0]
+# Em viết lệnh thêm số 100 vào đầu danh sách A ở đây
+
+print(A)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><p>Được. Dùng phép ghép danh sách: đặt phần tử mới thành danh sách một phần tử rồi ghép vào trước A.</p><pre><code>A = [2, 4, 10, 1, 0]
+A = [100] + A
+print(A)</code></pre><p>Kết quả: <code>[100, 2, 4, 10, 1, 0]</code>. (Bài 23 sẽ học thêm lệnh chèn phần tử vào vị trí bất kì.)</p></details>
+</div>
+
+<h2>6. Vận dụng</h2>
+<div class="py">
+  <p class="py__de"><b>Vận dụng (SGK).</b> Cho dãy số A. Viết chương trình tìm giá trị và chỉ số của phần tử lớn nhất của A. Tương tự với bài toán tìm phần tử nhỏ nhất.</p>
+  <p class="py__de"><i>Gợi ý:</i> dùng biến <code>m</code> giữ <b>chỉ số</b> của phần tử lớn nhất tìm được đến lúc đó, ban đầu <code>m = 0</code>; duyệt các phần tử còn lại, gặp phần tử lớn hơn <code>A[m]</code> thì gán <code>m</code> bằng chỉ số của phần tử đó. Chương trình dưới đây đã tìm phần tử lớn nhất, em viết tiếp phần tìm phần tử nhỏ nhất.</p>
+  <textarea class="py__ma" rows="8">A = [5, 12, -3, 8, 15, 0, 7]
+m = 0
+for i in range(1, len(A)):
+    if A[i] &gt; A[m]:
+        m = i
+print("Phần tử lớn nhất:", A[m], "- chỉ số:", m)
+# Em viết tiếp: tìm giá trị và chỉ số của phần tử nhỏ nhất
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>A = [5, 12, -3, 8, 15, 0, 7]
+m = 0
+for i in range(1, len(A)):
+    if A[i] &gt; A[m]:
+        m = i
+print("Phần tử lớn nhất:", A[m], "- chỉ số:", m)
+k = 0
+for i in range(1, len(A)):
+    if A[i] &lt; A[k]:
+        k = i
+print("Phần tử nhỏ nhất:", A[k], "- chỉ số:", k)</code></pre><p>Kết quả: <code>Phần tử lớn nhất: 15 - chỉ số: 4</code> và <code>Phần tử nhỏ nhất: -3 - chỉ số: 2</code>. Tìm nhỏ nhất chỉ cần đổi phép so sánh <code>&gt;</code> thành <code>&lt;</code>. Nếu có nhiều phần tử cùng lớn nhất, chương trình cho chỉ số của phần tử xuất hiện <b>đầu tiên</b>.</p></details>
+</div>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Cho <code>A = [7, 3, 9, 4]</code>. Giá trị của <code>len(A)</code>, <code>A[1]</code>, <code>A[len(A) - 1]</code> là gì?</li>
+  <li>Sau các lệnh sau, chương trình in ra gì?<pre><code>A = [1, 2]
+A.append(5)
+A = A + [6, 7]
+print(A, len(A))</code></pre></li>
+  <li>Đoạn chương trình sau in ra gì?<pre><code>A = [4, 9, 2, 7]
+for i in range(1, 3):
+    print(A[i] * 2, end = " ")</code></pre></li>
+  <li>Danh sách <code>[2021, "Hà Nội", 9.5, True]</code> có hợp lệ trong Python không? Vì sao?</li>
+  <li>Cho <code>A = [5, 6, 7]</code>. Sau lệnh <code>A[0] = A[2]</code> rồi <code>del A[1]</code>, danh sách A là gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li><code>len(A)</code> = 4; <code>A[1]</code> = 3; <code>A[len(A) - 1]</code> = <code>A[3]</code> = 4.</li>
+  <li><code>[1, 2, 5, 6, 7] 5</code>.</li>
+  <li><code>18 4</code> (i nhận 1 và 2: A[1] × 2 = 18, A[2] × 2 = 4).</li>
+  <li>Hợp lệ: danh sách của Python có thể gồm các phần tử có kiểu dữ liệu khác nhau (số nguyên, xâu kí tự, số thực, lôgic).</li>
+  <li><code>A[0] = A[2]</code> cho <code>[7, 6, 7]</code>; <code>del A[1]</code> cho <code>[7, 7]</code>.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai21.html">← Bài 21. Câu lệnh lặp while</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 22 ›</a>
+  <a href="tin10-bai23.html">Bài 23. Một số lệnh làm việc với dữ liệu danh sách →</a>
+</nav>
+</main>
+<script src="chay-python.js?v=2"></script>
+</body>
+</html>

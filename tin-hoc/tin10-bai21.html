@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 21. Câu lệnh lặp while – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 21</small>Câu lệnh lặp while</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 108–110.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết và thực hành giải các bài toán sử dụng lệnh lặp <code>while</code> với số lần không biết trước.</li>
+  <li>Biết ba cấu trúc lập trình cơ bản: tuần tự, rẽ nhánh, lặp.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Cho các việc được ghi trong cột A và cột B của bảng sau. Với mỗi hàng, em hãy cho biết: công việc được lặp đi lặp lại là gì? Điều kiện để dừng công việc là gì? Số lần thực hiện việc lặp giữa hai cột có gì khác nhau?</div>
+<div class="bang"><table>
+  <tr><th>A</th><th>B</th></tr>
+  <tr><td>Vận động viên chạy 20 vòng xung quanh sân vận động.</td><td>Vận động viên chạy nhiều vòng xung quanh sân vận động trong thời gian 2 tiếng.</td></tr>
+  <tr><td>Em làm 5 bài tập thầy cô giao về nhà.</td><td>Em làm các bài tập về nhà đến giờ ăn cơm thì dừng lại.</td></tr>
+  <tr><td>Em đi lấy 15 xô nước giúp mẹ.</td><td>Em xách các xô nước giúp mẹ cho đến khi đầy thùng nước.</td></tr>
+</table></div>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><ul>
+  <li>Hàng 1: việc lặp là chạy một vòng sân. Cột A dừng khi chạy đủ 20 vòng; cột B dừng khi hết 2 tiếng.</li>
+  <li>Hàng 2: việc lặp là làm một bài tập. Cột A dừng khi làm xong 5 bài; cột B dừng khi đến giờ ăn cơm.</li>
+  <li>Hàng 3: việc lặp là xách một xô nước. Cột A dừng khi lấy đủ 15 xô; cột B dừng khi thùng đầy nước.</li>
+  <li>Cột A <b>biết trước</b> số lần lặp (dùng được lệnh <code>for</code> đã học ở Bài 20). Cột B <b>không biết trước</b> số lần lặp, việc lặp chỉ dừng khi một điều kiện xảy ra – đó là việc của lệnh <code>while</code>.</li>
+</ul></details>
+
+<h2>1. Lệnh lặp while</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Làm quen với lệnh lặp while.</b> Quan sát đoạn chương trình sau, giải thích kết quả in ra.
+<pre><code>S = 0
+k = 1
+while k &lt; 100:      # điều kiện lặp: nếu k &lt; 100 là False thì dừng lặp
+    S = S + k
+    k = k + 7       # sau mỗi vòng lặp, k tăng lên 7
+print(S)</code></pre>
+<pre class="ket-qua">750</pre>
+<p>Hai lệnh <code>S = S + k</code> và <code>k = k + 7</code> là <b>khối lệnh lặp</b>, được viết lùi vào và thẳng hàng.</p></div>
+<p>Lệnh lặp <b>while</b> thực hiện khối lệnh với số lần lặp <b>không biết trước</b>. Khối lệnh lặp được thực hiện cho đến khi <code>&lt;điều kiện&gt;</code> có giá trị <code>False</code>. Cú pháp của lệnh <code>while</code>:</p>
+<pre><code>while &lt;điều kiện&gt;:
+    &lt;khối lệnh&gt;</code></pre>
+<p>Sau dấu hai chấm <code>:</code>, khối lệnh lặp cần được viết <b>lùi vào và thẳng hàng</b>. Mặc định các lệnh lùi vào 1 tab hoặc 4 dấu cách.</p>
+<figure class="hinh"><img src="hinh/tin10-h21-1.svg" width="520" height="300" alt="Sơ đồ khối lệnh while: mũi tên đi vào hình thoi Điều kiện; nhánh Đúng sang phải tới ô Khối lệnh, từ Khối lệnh có đường vòng lên trên quay lại kiểm tra điều kiện; nhánh Sai đi xuống, kết thúc lệnh while."><figcaption>Hình 21.1. Sơ đồ khối của lệnh lặp while</figcaption></figure>
+<p>Trong đó <code>&lt;điều kiện&gt;</code> là <b>biểu thức lôgic</b>. Khi thực hiện lệnh, Python kiểm tra <code>&lt;điều kiện&gt;</code>: nếu <b>đúng</b> thì thực hiện <code>&lt;khối lệnh&gt;</code> rồi quay lại kiểm tra điều kiện; nếu <b>sai</b> thì kết thúc lệnh <code>while</code>.</p>
+<p>Trong đoạn chương trình ở Hoạt động 1, k lần lượt nhận các giá trị 1, 8, 15, …, 99 (15 giá trị). Khi k = 106 thì <code>k &lt; 100</code> sai nên lệnh lặp dừng (dừng khi k ≥ 100). Giá trị S nhận được là tổng 1 + 8 + 15 + … + 99 = 750.</p>
+
+<p><b>Ví dụ 1.</b> Quan sát đoạn chương trình sau và cho biết S là giá trị của biểu thức toán học nào?</p>
+<pre><code>S = 0
+k = 1
+while k*k &lt; 100:
+    S = S + k*k
+    k = k + 1</code></pre>
+<p><b>Giải thích:</b> Đoạn chương trình tính tổng 1² + 2² + … + k² với điều kiện k² &lt; 100. Vậy S chính là tổng bình phương các số tự nhiên nhỏ hơn 10: S = 1² + 2² + … + 9² = 285. (Khi k = 10 thì 10 × 10 = 100 không nhỏ hơn 100 nên vòng lặp dừng.)</p>
+
+<p><b>Ví dụ 2.</b> Thực hiện các lệnh sau. Kết quả sẽ in ra những số nào?</p>
+<pre><code>k = 2
+while k &lt; 50:
+    print(k, end = " ")
+    k = k + 3</code></pre>
+<pre class="ket-qua">2 5 8 11 14 17 20 23 26 29 32 35 38 41 44 47</pre>
+<p><b>Giải thích:</b> Bắt đầu vòng lặp, k = 2. Sau mỗi bước lặp k tăng lên 3 đơn vị. Vòng lặp <code>while</code> dừng khi k ≥ 50: khi k = 50 thì <code>50 &lt; 50</code> sai nên số 50 không được in.</p>
+
+<div class="ghi-nho"><code>while</code> là lệnh lặp với số lần không biết trước. Số lần lặp của lệnh <code>while</code> phụ thuộc vào điều kiện của lệnh.</div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Lệnh <code>while</code> kiểm tra điều kiện trước hay sau khi thực hiện khối lệnh lặp?</li>
+  <li>Viết đoạn chương trình tính tổng 2 + 4 + … + 100 sử dụng lệnh <code>while</code>. (Em chạy thử ở mục 3.)</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>Lệnh <code>while</code> kiểm tra điều kiện <b>trước</b> mỗi lần thực hiện khối lệnh lặp. Vì vậy nếu điều kiện sai ngay từ đầu thì khối lệnh không được thực hiện lần nào.</li>
+  <li><pre><code>S = 0
+k = 2
+while k &lt;= 100:
+    S = S + k
+    k = k + 2
+print(S)</code></pre>Chương trình in ra 2550.</li>
+</ol></details>
+
+<p><b>Lưu ý.</b></p>
+<ol>
+  <li>Lệnh <code>while</code> không biết trước số lần lặp mà số lần lặp phụ thuộc vào điều kiện. Do đó, cần chú ý đến điều kiện của lệnh <code>while</code> để tránh bị <b>lặp vô hạn</b> (điều kiện luôn đúng, vòng lặp không bao giờ dừng).</li>
+  <li>Nếu muốn dừng và thoát ngay khỏi vòng lặp <code>while</code> hoặc <code>for</code>, có thể dùng lệnh <code>break</code>. Ví dụ:</li>
+</ol>
+<pre><code>for k in range(10):
+    print(k, end = " ")
+    if k == 5:
+        break</code></pre>
+<pre class="ket-qua">0 1 2 3 4 5</pre>
+<p>Vùng giá trị <code>range(10)</code> gồm 0, 1, …, 9, nhưng khi k = 5 thì lệnh <code>break</code> được thực hiện, vòng lặp dừng ngay nên chỉ in ra các số từ 0 đến 5.</p>
+<div class="chu-y"><ul>
+  <li>Quên lệnh thay đổi biến trong điều kiện (ví dụ quên <code>k = k + 1</code>) thì điều kiện luôn đúng → <b>lặp vô hạn</b>.</li>
+  <li>Thay đổi biến sai chiều, ví dụ <code>while k &lt; 100:</code> mà lại viết <code>k = k - 1</code> → cũng lặp vô hạn.</li>
+  <li>Lệnh viết sát lề trái sau khối lệnh lặp không thuộc vòng lặp: nó chỉ được thực hiện một lần, sau khi vòng lặp kết thúc.</li>
+  <li>Quên dấu hai chấm sau điều kiện → lỗi SyntaxError; khối lệnh không lùi vào → lỗi IndentationError.</li>
+</ul></div>
+
+<h2>2. Cấu trúc lập trình</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Các cấu trúc lập trình cơ bản.</b> Đọc, thảo luận để hiểu các cấu trúc lập trình cơ bản trong ngôn ngữ lập trình bậc cao.</div>
+<p>Với câu lệnh rẽ nhánh <code>if</code> và các câu lệnh lặp <code>for</code>, <code>while</code>, ta thấy một chương trình Python nói chung có thể được chia thành các khối lệnh sau:</p>
+<div class="bang"><table>
+  <tr><th>Khối lệnh</th><th>Cấu trúc</th><th>Thể hiện bằng</th></tr>
+  <tr><td>Các lệnh được thực hiện theo trình tự từ trên xuống dưới.</td><td><b>Tuần tự</b></td><td>Các câu lệnh như gán giá trị, nhập/xuất dữ liệu, …</td></tr>
+  <tr><td>Các câu lệnh chỉ được thực hiện tuỳ thuộc vào điều kiện nào đó là đúng hay sai.</td><td><b>Rẽ nhánh</b></td><td>Câu lệnh rẽ nhánh <code>if</code></td></tr>
+  <tr><td>Các câu lệnh được thực hiện lặp đi lặp lại tuỳ theo điều kiện nào đó vẫn còn đúng hay sai.</td><td><b>Lặp</b></td><td>Các câu lệnh lặp <code>for</code>, <code>while</code></td></tr>
+</table></div>
+<p>Ba cấu trúc trên được gọi là các <b>cấu trúc lập trình cơ bản</b> của các ngôn ngữ lập trình bậc cao. Ví dụ, chương trình ở Nhiệm vụ 2 (mục 3) có đủ cả ba: lệnh gán <code>i = 0</code>, <code>k = 65</code> (tuần tự), lệnh <code>if … else</code> (rẽ nhánh) nằm trong lệnh <code>while</code> (lặp).</p>
+<div class="ghi-nho">Ba cấu trúc lập trình cơ bản của các ngôn ngữ lập trình bậc cao gồm: cấu trúc tuần tự, cấu trúc rẽ nhánh, cấu trúc lặp.</div>
+
+<h2>3. Thực hành – chạy thử ngay trên trang</h2>
+<p>Bấm <b>▶ Chạy</b> để chạy chương trình; em có thể sửa mã rồi chạy lại, bấm <b>↺ Mã ban đầu</b> để lấy lại mã cũ.</p>
+<div class="chu-y"><p>Nếu em sửa mã làm vòng lặp <b>chạy mãi không dừng</b> (lặp vô hạn) thì trang sẽ bị treo. Khi đó em tải lại trang (phím F5 hoặc nút tải lại) rồi kiểm tra lại điều kiện và lệnh thay đổi biến trong khối lệnh lặp.</p></div>
+
+<div class="py">
+  <p class="py__de"><b>Hoạt động 1.</b> Chạy lại chương trình tính tổng 1 + 8 + 15 + … + 99. Thêm lệnh <code>print(k)</code> ở cuối để xem k bằng bao nhiêu khi vòng lặp dừng.</p>
+  <textarea class="py__ma" rows="6">S = 0
+k = 1
+while k &lt; 100:
+    S = S + k
+    k = k + 7
+print(S)</textarea>
+  <details class="goi-y"><summary>Kết quả</summary><p>In ra 750. Khi vòng lặp dừng, k = 106 (số đầu tiên của dãy không nhỏ hơn 100).</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Câu hỏi 2 (mục 1).</b> Viết tiếp điều kiện lặp và lệnh tăng k để tính tổng 2 + 4 + … + 100. (Mã ban đầu đang tính tổng 2 + 4 + 6 + 8 + 10.)</p>
+  <textarea class="py__ma" rows="6">S = 0
+k = 2
+while k &lt;= 10:     # em sửa điều kiện
+    S = S + k
+    k = k + 2
+print(S)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><p>Sửa điều kiện thành <code>while k &lt;= 100:</code>, giữ lệnh <code>k = k + 2</code>. Chương trình in ra 2550. (Mã ban đầu in ra 30.)</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Nhiệm vụ 1 (SGK).</b> Viết chương trình in toàn bộ dãy các số tự nhiên từ 1 đến 100 trên một hàng ngang.</p>
+  <textarea class="py__ma" rows="4">k = 0
+while k &lt; 100:
+    k = k + 1
+    print(k, end = " ")</textarea>
+  <details class="goi-y"><summary>Giải thích</summary><p>Ban đầu k = 0. Mỗi vòng lặp tăng k thêm 1 <b>rồi mới</b> in k, nên số đầu tiên in ra là 1. Khi k = 100 thì <code>100 &lt; 100</code> sai, vòng lặp dừng; số cuối cùng in ra là 100. Tham số <code>end = " "</code> giúp các số in trên cùng một hàng, cách nhau một dấu cách.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Nhiệm vụ 2 (SGK).</b> In ra màn hình dãy các chữ cái tiếng Anh từ "A" đến "Z" theo ba hàng ngang: hai hàng đầu có 10 chữ cái, hàng thứ ba có 6 chữ cái. Các chữ cái A đến Z chiếm các vị trí từ 65 đến 90 trong bảng mã ASCII; lệnh <code>chr(k)</code> trả lại kí tự có số thứ tự k trong bảng mã này.</p>
+  <textarea class="py__ma" rows="9">i = 0
+k = 65 # bắt đầu từ số thứ tự của chữ cái A.
+while k &lt;= 90:
+    i = i + 1
+    if i%10 == 0:
+        print(chr(k))
+    else:
+        print(chr(k), end = " ")
+    k = k + 1</textarea>
+  <details class="goi-y"><summary>Giải thích và kết quả</summary><p>Biến i đếm số chữ cái đã in. Với các chữ cái ở cuối hàng (i chia hết cho 10) thì in ra và xuống dòng; với các chữ cái khác thì in ra trên một hàng ngang.</p>
+<pre class="ket-qua">A B C D E F G H I J
+K L M N O P Q R S T
+U V W X Y Z</pre></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Lệnh break.</b> Chạy thử ví dụ ở phần Lưu ý, rồi đổi <code>k == 5</code> thành <code>k == 7</code> và chạy lại.</p>
+  <textarea class="py__ma" rows="4">for k in range(10):
+    print(k, end = " ")
+    if k == 5:
+        break</textarea>
+  <details class="goi-y"><summary>Kết quả</summary><p>In ra <code>0 1 2 3 4 5</code>. Với <code>k == 7</code>: in ra <code>0 1 2 3 4 5 6 7</code>.</p></details>
+</div>
+
+<h2>4. Luyện tập</h2>
+<div class="py">
+  <p class="py__de"><b>Luyện tập 1 (SGK).</b> Cho dãy số 1, 4, 7, 10, … Viết chương trình in ra phần tử lớn nhất của dãy nhưng nhỏ hơn 100.</p>
+  <textarea class="py__ma" rows="5">k = 1
+# Em viết lệnh while ở đây: còn cộng thêm 3 mà vẫn nhỏ hơn 100 thì cộng
+print(k)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>k = 1
+while k + 3 &lt; 100:
+    k = k + 3
+print(k)</code></pre><p>Chương trình in ra 97 (97 + 3 = 100 không nhỏ hơn 100 nên dừng).</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Luyện tập 2 (SGK).</b> Viết chương trình đếm trong dãy 100 số tự nhiên đầu tiên (từ 0 đến 99) có bao nhiêu số thoả mãn điều kiện: hoặc chia hết cho 5 hoặc chia cho 3 dư 1.</p>
+  <textarea class="py__ma" rows="8">count = 0
+k = 0
+while k &lt; 100:
+    # Em viết lệnh if ở đây để đếm
+    k = k + 1
+print(count)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>count = 0
+k = 0
+while k &lt; 100:
+    if k%5 == 0 or k%3 == 1:
+        count = count + 1
+    k = k + 1
+print(count)</code></pre><p>Chương trình in ra 47. (Nếu hiểu dãy là các số từ 1 đến 100 thì kết quả vẫn là 47.)</p></details>
+</div>
+
+<h2>5. Vận dụng</h2>
+<div class="py">
+  <p class="py__de"><b>Vận dụng (SGK).</b> Viết chương trình in các số tự nhiên từ 1 đến 100 ra màn hình thành 10 hàng, mỗi hàng 10 số, có dạng: hàng đầu <code>1 2 3 … 10</code>, hàng thứ hai <code>11 12 … 20</code>, …, hàng cuối <code>91 92 … 100</code>. Gợi ý: làm giống Nhiệm vụ 2 – số nào chia hết cho 10 thì in xong xuống dòng.</p>
+  <textarea class="py__ma" rows="6">k = 1
+while k &lt;= 100:
+    # Em viết lệnh if ... else ở đây
+    k = k + 1
+print("Xong")</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>k = 1
+while k &lt;= 100:
+    if k%10 == 0:
+        print(k)
+    else:
+        print(k, end = " ")
+    k = k + 1</code></pre><p>Mười hàng in ra từ <code>1 2 3 4 5 6 7 8 9 10</code> đến <code>91 92 93 94 95 96 97 98 99 100</code>.</p></details>
+</div>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Đoạn chương trình sau in ra gì? Khối lệnh lặp được thực hiện bao nhiêu lần?<pre><code>n = 5
+while n &lt; 5:
+    n = n + 1
+print(n)</code></pre></li>
+  <li>Đoạn chương trình sau in ra số nào? Khối lệnh lặp được thực hiện bao nhiêu lần?<pre><code>k = 10
+while k &gt; 0:
+    k = k - 3
+print(k)</code></pre></li>
+  <li>Vì sao đoạn chương trình sau bị lặp vô hạn? Sửa lại thế nào để in các số 1, 2, …, 9?<pre><code>k = 1
+while k &lt; 10:
+    print(k)</code></pre></li>
+  <li>Khi nào nên dùng lệnh <code>for</code>, khi nào nên dùng lệnh <code>while</code>?</li>
+  <li>Kể tên ba cấu trúc lập trình cơ bản và câu lệnh Python thể hiện mỗi cấu trúc.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>In ra 5. Điều kiện <code>5 &lt; 5</code> sai ngay từ đầu nên khối lệnh lặp không được thực hiện lần nào.</li>
+  <li>k lần lượt là 10 → 7 → 4 → 1 → −2; khối lệnh lặp thực hiện 4 lần, in ra −2.</li>
+  <li>Trong khối lệnh lặp không có lệnh thay đổi k nên k luôn bằng 1, điều kiện <code>k &lt; 10</code> luôn đúng. Thêm lệnh <code>k = k + 1</code> (lùi vào thẳng hàng với <code>print(k)</code>) vào khối lệnh lặp.</li>
+  <li>Dùng <code>for</code> khi biết trước số lần lặp (vùng giá trị <code>range()</code>); dùng <code>while</code> khi số lần lặp không biết trước, phụ thuộc vào một điều kiện.</li>
+  <li>Tuần tự (lệnh gán, nhập/xuất dữ liệu: <code>input()</code>, <code>print()</code>); rẽ nhánh (lệnh <code>if</code>); lặp (lệnh <code>for</code>, <code>while</code>).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai20.html">← Bài 20. Câu lệnh lặp for</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 21 ›</a>
+  <a href="tin10-bai22.html">Bài 22. Kiểu dữ liệu danh sách →</a>
+</nav>
+</main>
+<script src="chay-python.js?v=2"></script>
+</body>
+</html>
