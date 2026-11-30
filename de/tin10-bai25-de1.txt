@@ -1,0 +1,275 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Python, toán tử nào dùng để kiểm tra một xâu có là xâu con của một xâu khác hay không?
+*A. `in`
+B. `and`
+C. `or`
+D. `==`
+Lời giải: Biểu thức <xâu 1> in <xâu 2> trả lại True nếu xâu 1 nằm trong xâu 2, ngược lại trả lại False. Các toán tử and, or dùng để ghép các biểu thức lôgic; == chỉ so sánh hai xâu có bằng nhau không.
+
+Câu 2. Khi không tìm thấy xâu con trong xâu mẹ, lệnh find() trả về giá trị nào?
+A. 0
+B. False
+*C. -1
+D. Xâu rỗng
+Lời giải: Lệnh find() trả về vị trí đầu tiên của xâu con trong xâu mẹ; nếu không tìm thấy thì trả về -1 (số 0 là một vị trí hợp lệ: đầu xâu).
+
+Câu 3. Kết quả của lệnh split() áp dụng cho một xâu là gì?
+A. Một xâu kí tự mới đã xoá hết dấu cách
+*B. Một danh sách gồm các xâu (các từ) được tách ra
+C. Một số nguyên cho biết số từ của xâu
+D. Giá trị True hoặc False
+Lời giải: Lệnh split() tách một xâu thành các từ và đưa các từ đó vào một danh sách.
+
+Câu 4. A là một danh sách gồm các xâu. Lệnh nào sau đây nối các phần tử của A thành một xâu, giữa các phần tử là một dấu cách?
+A. `A.join(" ")`
+B. `join(A, " ")`
+C. `" " + A`
+*D. `" ".join(A)`
+Lời giải: Cú pháp của lệnh join() là "kí tự nối".join(<danh sách>): xâu dùng để nối viết trước dấu chấm, danh sách viết trong ngoặc tròn.
+
+Câu 5. Khi viết `s.split()` (trong ngoặc không ghi gì), kí tự tách mặc định dùng để phân tách các từ của xâu s là
+*A. dấu cách.
+B. dấu phẩy.
+C. dấu chấm.
+D. dấu gạch ngang.
+Lời giải: Theo SGK, kí tự tách mặc định của lệnh split() là dấu cách; muốn tách theo kí tự khác thì ghi kí tự đó trong ngoặc, ví dụ split(",").
+
+Câu 6. Nếu xâu con xuất hiện nhiều lần trong xâu mẹ thì lệnh <xâu mẹ>.find(<xâu con>) trả về
+A. vị trí xuất hiện cuối cùng của xâu con.
+*B. vị trí xuất hiện đầu tiên của xâu con.
+C. số lần xuất hiện của xâu con.
+D. danh sách tất cả các vị trí xuất hiện của xâu con.
+Lời giải: Lệnh find() tìm vị trí đầu tiên của xâu con trong xâu mẹ và trả về vị trí (chỉ số) đó.
+
+Câu 7. Biểu thức `"abc" in "123abc"` cho kết quả là
+A. 3
+B. False
+*C. True
+D. -1
+Lời giải: Xâu "abc" nằm trong xâu "123abc" (là xâu con) nên biểu thức với toán tử in cho giá trị True. Toán tử in không cho biết vị trí.
+
+Câu 8. Trong lệnh `s.find(sub, 5)`, số 5 có ý nghĩa gì?
+A. Chỉ tìm trong 5 kí tự đầu tiên của xâu s.
+B. Tìm lần xuất hiện thứ 5 của xâu sub.
+C. Vị trí (chỉ số) kết thúc việc tìm kiếm trong xâu s.
+*D. Vị trí (chỉ số) bắt đầu tìm kiếm trong xâu s.
+Lời giải: Cú pháp đầy đủ <xâu mẹ>.find(<xâu con>,start): lệnh tìm vị trí xâu con bắt đầu từ vị trí start, ở đây là từ chỉ số 5.
+
+Câu 9. Cho xâu s. Cách viết nào sau đây gọi đúng lệnh (phương thức) find() để tìm xâu "a" trong xâu s?
+A. `find(s, "a")`
+*B. `s.find("a")`
+C. `find.s("a")`
+D. `s find "a"`
+Lời giải: Các lệnh dành riêng cho xâu kí tự (phương thức) được viết theo cú pháp <xâu>.<phương thức>, nên viết s.find("a").
+
+Câu 10. Cho `s = "lop 10A truong An Thoi"`. Lệnh `s.find("10")` trả về giá trị nào?
+A. 5
+B. 1
+*C. 4
+D. -1
+Lời giải: Chỉ số bắt đầu từ 0: "l" 0, "o" 1, "p" 2, dấu cách 3, "1" 4. Xâu "10" bắt đầu tại chỉ số 4.
+
+Câu 11. Lệnh `"ababababab".find("ba", 4)` trả về giá trị nào?
+A. 1
+B. 4
+C. -1
+*D. 5
+Lời giải: Xâu "ba" xuất hiện tại các chỉ số 1, 3, 5, 7. Tìm bắt đầu từ chỉ số 4 thì vị trí đầu tiên gặp là 5 (tại chỉ số 4 là "ab").
+
+Câu 12. Lệnh `"1,2,3".split(",")` cho kết quả nào?
+*A. ['1', '2', '3']
+B. [1, 2, 3]
+C. ['1,2,3']
+D. ['1', ',', '2', ',', '3']
+Lời giải: Xâu được tách tại các dấu phẩy thành ba phần; các phần tử thu được vẫn là xâu ('1', '2', '3') chứ không phải số, và dấu phẩy không nằm trong danh sách.
+
+Câu 13. Lệnh `"-".join(["2026", "11", "30"])` cho xâu nào?
+A. 20261130
+*B. 2026-11-30
+C. 30-11-2026
+D. 2026-11-30-
+Lời giải: Lệnh join() nối các phần tử theo đúng thứ tự trong danh sách, giữa hai phần tử liền nhau chèn xâu "-"; không thêm "-" ở cuối.
+
+Câu 14. Lệnh `len("con cò bay lả bay la".split())` cho giá trị nào?
+A. 5
+B. 20
+*C. 6
+D. 1
+Lời giải: split() tách xâu thành danh sách các từ: ['con', 'cò', 'bay', 'lả', 'bay', 'la'] gồm 6 phần tử. (5 là số dấu cách, 20 là độ dài của xâu.)
+
+Câu 15. Biểu thức nào sau đây cho giá trị True?
+A. `"ca" in "abc"`
+B. `"AB" in "abc"`
+*C. `"bc" in "abc"`
+D. `"abd" in "abc"`
+Lời giải: "bc" là hai kí tự liền nhau của "abc" nên là xâu con. "ca" không xuất hiện liền nhau theo thứ tự đó; "AB" khác "ab" vì phân biệt chữ hoa, chữ thường; "abd" có kí tự d không có trong "abc".
+
+Câu 16. Cho đoạn chương trình sau:
+```python
+x = "Hà Nội".split()
+print(x[1])
+```
+Chương trình in ra kết quả nào?
+*A. Nội
+B. Hà
+C. à
+D. Báo lỗi IndexError
+Lời giải: split() cho danh sách x = ['Hà', 'Nội']; x[1] là phần tử thứ hai của danh sách, tức là xâu "Nội" (không phải kí tự thứ hai của xâu ban đầu).
+
+Câu 17. Lệnh `"".join(["a", "b", "c"])` cho xâu nào?
+A. a b c
+B. a,b,c
+C. ['a', 'b', 'c']
+*D. abc
+Lời giải: Xâu dùng để nối là xâu rỗng "" nên các phần tử được viết liền nhau: abc.
+
+Câu 18. Lệnh `"banana".find("an")` trả về giá trị nào?
+*A. 1
+B. 3
+C. 2
+D. -1
+Lời giải: Xâu "an" xuất hiện tại chỉ số 1 và chỉ số 3; find() trả về vị trí xuất hiện đầu tiên là 1.
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+s = "3 5 8"
+A = s.split()
+t = 0
+for x in A:
+    t = t + int(x)
+print(t)
+```
+Chương trình in ra kết quả nào?
+A. 358
+*B. 16
+C. 3
+D. 0
+Lời giải: split() cho A = ['3', '5', '8']; mỗi phần tử được đổi thành số nguyên bằng int() rồi cộng dồn: 3 + 5 + 8 = 16.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+s = "táo;cam;ổi"
+A = s.split(";")
+print(" + ".join(A))
+```
+Chương trình in ra kết quả nào?
+A. táo;cam;ổi
+B. táo cam ổi
+C. + táo + cam + ổi
+*D. táo + cam + ổi
+Lời giải: split(";") cho A = ['táo', 'cam', 'ổi']; join() nối ba phần tử, chèn xâu " + " vào giữa hai phần tử liền nhau (không chèn ở đầu hay cuối).
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+s = "30/11/2026"
+A = s.split("/")
+print(int(A[0]) + int(A[1]))
+```
+Chương trình in ra kết quả nào?
+A. 3011
+B. 2037
+*C. 41
+D. 2056
+Lời giải: A = ['30', '11', '2026']; int(A[0]) + int(A[1]) = 30 + 11 = 41. (3011 là kết quả nếu ghép hai xâu mà không đổi sang số.)
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+s = "ab12ab34ab"
+dem = 0
+k = s.find("ab")
+while k != -1:
+    dem = dem + 1
+    k = s.find("ab", k + 1)
+print(dem)
+```
+Chương trình in ra kết quả nào?
+*A. 3
+B. 2
+C. 4
+D. Không in ra gì vì vòng lặp không kết thúc
+Lời giải: k lần lượt nhận 0, 4, 8 (mỗi lần tìm tiếp từ vị trí k + 1), mỗi lần tăng dem thêm 1. Sau vị trí 8 không còn "ab" nên find() trả về -1, vòng lặp dừng, dem = 3.
+
+Câu 23. Cho đoạn chương trình sau (xâu s có 2 dấu cách ở đầu, 1 dấu cách ở cuối, giữa một số từ có 2 hoặc 3 dấu cách liền nhau; cả xâu s dài 27 kí tự):
+```python
+s = "  Học   đi  đôi với   hành "
+A = s.split()
+t = " ".join(A)
+print(len(t))
+```
+Chương trình in ra kết quả nào?
+A. 27
+B. 15
+C. 5
+*D. 19
+Lời giải: split() bỏ hết các dấu cách thừa, cho A gồm 5 từ: Học, đi, đôi, với, hành (tổng 15 kí tự). Nối lại bằng một dấu cách giữa các từ được "Học đi đôi với hành" gồm 15 + 4 = 19 kí tự. (27 là độ dài xâu s ban đầu.)
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+s = "10,7,25,4"
+A = s.split(",")
+m = int(A[0])
+for x in A:
+    if int(x) > m:
+        m = int(x)
+print(m)
+```
+Chương trình in ra kết quả nào?
+A. 7
+*B. 25
+C. 10
+D. 4
+Lời giải: A = ['10', '7', '25', '4']. Chương trình đổi từng phần tử sang số nguyên và giữ lại số lớn nhất: ban đầu m = 10, gặp 25 > 10 nên m = 25, các số khác không lớn hơn. In ra 25.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho xâu `s = "hoc Python that vui, hoc Python moi ngay"`.
+a) Biểu thức `"Python" in s` cho giá trị True. (Đ)
+b) Lệnh `s.find("hoc")` trả về 0. (Đ)
+c) Lệnh `s.find("python")` trả về 4. (S)
+d) Lệnh `s.find("hoc", 1)` trả về -1. (S)
+Lời giải: a) "Python" là xâu con của s. b) "hoc" xuất hiện lần đầu ngay đầu xâu, tại chỉ số 0. c) Python phân biệt chữ hoa, chữ thường: trong s chỉ có "Python", không có "python" nên find() trả về -1. d) Tìm từ chỉ số 1 thì bỏ qua "hoc" ở đầu xâu nhưng vẫn gặp "hoc" thứ hai tại chỉ số 21 nên kết quả là 21.
+
+Câu 2. Cho chương trình sau:
+```python
+s = input()
+A = s.split()
+B = []
+for x in A:
+    B.append(int(x))
+print(len(B), B[0] + B[1])
+```
+Khi chạy, người dùng nhập: 12 7 30 (các số cách nhau một dấu cách).
+a) Sau lệnh `A = s.split()`, A là ['12', '7', '30']. (Đ)
+b) Chương trình in ra hai số: 3 và 19 (Đ)
+c) Biểu thức `A[0] + A[1]` cũng có giá trị là số 19. (S)
+d) Nếu người dùng nhập 12,7,30 (các số cách nhau bởi dấu phẩy) thì chương trình vẫn chạy bình thường và in ra kết quả như cũ. (S)
+Lời giải: a) split() tách xâu theo dấu cách thành ba xâu '12', '7', '30'. b) B = [12, 7, 30] nên len(B) = 3 và B[0] + B[1] = 12 + 7 = 19. c) A[0] và A[1] là xâu nên phép + ghép hai xâu thành '127'. d) Xâu "12,7,30" không có dấu cách nên split() cho danh sách chỉ có một phần tử '12,7,30'; lệnh int('12,7,30') báo lỗi ValueError.
+
+Câu 3. Cho các lệnh sau:
+```python
+s = "một,hai,ba,bốn"
+A = s.split(",")
+t = "-".join(A)
+```
+a) Phần tử `A[1]` có giá trị là 'hai'. (Đ)
+b) Xâu t có giá trị là "một-hai-ba-bốn". (Đ)
+c) Lệnh `s.split()` (trong ngoặc không ghi gì) cũng cho một danh sách có 4 phần tử. (S)
+d) Lệnh `",".join(A)` cho một xâu bằng đúng xâu s. (Đ)
+Lời giải: a) A = ['một', 'hai', 'ba', 'bốn'], A[1] là 'hai'. b) join() nối bốn phần tử, chèn "-" vào giữa. c) split() không ghi gì thì tách theo dấu cách; xâu s không có dấu cách nên kết quả là danh sách chỉ có 1 phần tử là cả xâu s. d) Nối lại các phần tử của A bằng dấu phẩy thì được "một,hai,ba,bốn", đúng bằng s (join có tác dụng ngược với split).
+
+Câu 4. Cho đoạn chương trình sau:
+```python
+s = "Lê Thị Thu Hà"
+A = s.split()
+m = len(A) - 1
+ten = A[m]
+del A[m]
+hodem = " ".join(A)
+print(ten, hodem)
+```
+a) Biến m có giá trị 3. (Đ)
+b) Sau lệnh `del A[m]`, danh sách A còn 2 phần tử. (S)
+c) Chương trình in ra: Hà Lê Thị Thu (Đ)
+d) Nếu thay dòng đầu bằng `s = "Hà"` thì chương trình báo lỗi vì không có họ đệm. (S)
+Lời giải: a) A = ['Lê', 'Thị', 'Thu', 'Hà'] có 4 phần tử nên m = 3. b) Xoá phần tử cuối thì A còn 3 phần tử: ['Lê', 'Thị', 'Thu']. c) ten = "Hà", hodem = "Lê Thị Thu"; lệnh print in tên trước rồi đến họ đệm. d) Khi đó A = ['Hà'], m = 0, ten = "Hà"; sau khi xoá A là danh sách rỗng, lệnh join() cho xâu rỗng nên hodem = "" và chương trình vẫn chạy, in ra Hà.
