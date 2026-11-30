@@ -298,6 +298,12 @@ const DE_THI = [
   { ten: "Bài 18 – Đề 2. Các lệnh vào ra đơn giản", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai18-de2.txt", thoiGian: 45, ngay: "2026-11-29" },
   { ten: "Bài 19 – Đề 1. Câu lệnh rẽ nhánh if", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai19-de1.txt", thoiGian: 45, ngay: "2026-11-29" },
   { ten: "Bài 19 – Đề 2. Câu lệnh rẽ nhánh if", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai19-de2.txt", thoiGian: 45, ngay: "2026-11-29" },
+  { ten: "Bài 20 – Đề 1. Câu lệnh lặp for", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai20-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 20 – Đề 2. Câu lệnh lặp for", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai20-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 21 – Đề 1. Câu lệnh lặp while", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai21-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 21 – Đề 2. Câu lệnh lặp while", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai21-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 22 – Đề 1. Kiểu dữ liệu danh sách", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai22-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 22 – Đề 2. Kiểu dữ liệu danh sách", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai22-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
 
   // Hai đề mẫu dưới đây đang tạm ẩn (có // ở đầu dòng). Tệp đề mẫu vẫn còn trong thư mục de/ để soạn theo.
   // { ten: "Mẫu: Thi thử TN THPT Vật lí (đề rút gọn)", mon: "Vật lý", lop: "12", loai: "Thi thử TN THPT", tep: "de/mau-vat-ly-12-thi-thu.txt", thoiGian: 15, ngay: "2026-11-10" },
@@ -674,5 +680,8 @@ const TAI_LIEU = [
   { ten: "Bài 17. Biến và lệnh gán – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai17.html", ngay: "2026-11-29" },
   { ten: "Bài 18. Các lệnh vào ra đơn giản – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai18.html", ngay: "2026-11-29" },
   { ten: "Bài 19. Câu lệnh rẽ nhánh if – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai19.html", ngay: "2026-11-29" },
+  { ten: "Bài 20. Câu lệnh lặp for – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai20.html", ngay: "2026-11-30" },
+  { ten: "Bài 21. Câu lệnh lặp while – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai21.html", ngay: "2026-11-30" },
+  { ten: "Bài 22. Kiểu dữ liệu danh sách – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai22.html", ngay: "2026-11-30" },
 
 ];
