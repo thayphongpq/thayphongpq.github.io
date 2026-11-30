@@ -1,0 +1,353 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Số lần lặp của lệnh while trong Python phụ thuộc vào yếu tố nào?
+*A. Điều kiện của lệnh while
+B. Vùng giá trị của lệnh range()
+C. Số dòng lệnh trong chương trình
+D. Số lệnh print() trong khối lệnh lặp
+Lời giải: while là lệnh lặp với số lần không biết trước; số lần lặp của lệnh while phụ thuộc vào điều kiện của lệnh. Vùng giá trị range() là của lệnh for.
+
+Câu 2. Dòng lệnh nào sau đây viết đúng cú pháp của lệnh while trong Python?
+*A. `while k < 10:`
+B. `while k < 10`
+C. `while k < 10;`
+D. `while (k < 10) do`
+Lời giải: Cú pháp là `while <điều kiện>:`, sau điều kiện phải có dấu hai chấm, rồi đến khối lệnh viết lùi vào.
+
+Câu 3. Khi thực hiện lệnh while, nếu điều kiện có giá trị False thì Python sẽ
+*A. kết thúc lệnh while
+B. thực hiện khối lệnh lặp thêm một lần nữa
+C. dừng chương trình và báo lỗi
+D. quay lại thực hiện lệnh đầu tiên của chương trình
+Lời giải: Python kiểm tra điều kiện: nếu đúng thì thực hiện khối lệnh, nếu sai thì kết thúc lệnh while và chuyển sang lệnh tiếp theo.
+
+Câu 4. Trong cú pháp `while <điều kiện>:`, thành phần `<điều kiện>` là
+*A. một biểu thức lôgic
+B. một lệnh gán
+C. một lệnh input()
+D. một vùng giá trị range()
+Lời giải: Theo SGK, điều kiện của lệnh while là biểu thức lôgic, chỉ nhận giá trị True hoặc False.
+
+Câu 5. Ba cấu trúc lập trình cơ bản của các ngôn ngữ lập trình bậc cao gồm những cấu trúc nào?
+*A. Tuần tự, rẽ nhánh, lặp
+B. Tuần tự, rẽ nhánh, hàm
+C. Nhập dữ liệu, xử lí, xuất dữ liệu
+D. Biến, lệnh gán, biểu thức
+Lời giải: Ba cấu trúc lập trình cơ bản là cấu trúc tuần tự, cấu trúc rẽ nhánh và cấu trúc lặp.
+
+Câu 6. Khối các câu lệnh chỉ được thực hiện tuỳ thuộc vào điều kiện nào đó là đúng hay sai tương ứng với cấu trúc lập trình nào?
+A. Cấu trúc tuần tự
+*B. Cấu trúc rẽ nhánh
+C. Cấu trúc lặp
+D. Cấu trúc dữ liệu
+Lời giải: Khối lệnh chỉ thực hiện khi điều kiện đúng (hoặc sai) tương ứng với cấu trúc rẽ nhánh, thể hiện bằng câu lệnh if.
+
+Câu 7. Trong Python, cấu trúc lặp được thể hiện bằng các câu lệnh nào?
+*A. `for` và `while`
+B. `if` và `else`
+C. `input()` và `print()`
+D. `int()` và `float()`
+Lời giải: Khối các câu lệnh được thực hiện lặp đi lặp lại tương ứng với cấu trúc lặp, thể hiện bằng các câu lệnh lặp for, while.
+
+Câu 8. Khối lệnh lặp của lệnh while được viết như thế nào?
+*A. Sau dấu hai chấm, viết lùi vào và thẳng hàng (mặc định 1 tab hoặc 4 dấu cách)
+B. Đặt trong cặp dấu ngoặc nhọn { }
+C. Viết thẳng lề trái với từ khoá while
+D. Viết tuỳ ý, kết thúc bằng từ khoá end
+Lời giải: Sau dấu ":", khối lệnh lặp cần được viết lùi vào và thẳng hàng; mặc định lùi vào 1 tab hoặc 4 dấu cách.
+
+Câu 9. Vì sao khi dùng lệnh while cần đặc biệt chú ý đến điều kiện của lệnh?
+*A. Vì nếu điều kiện luôn đúng thì vòng lặp không bao giờ dừng (lặp vô hạn)
+B. Vì lệnh while chỉ được lặp tối đa 100 lần
+C. Vì điều kiện của lệnh while phải là một số nguyên
+D. Vì điều kiện càng dài thì chương trình chạy càng nhanh
+Lời giải: Lệnh while không biết trước số lần lặp mà phụ thuộc vào điều kiện, nên cần chú ý điều kiện để tránh bị lặp vô hạn.
+
+Câu 10. Cho đoạn chương trình sau:
+```python
+k = 10
+while k < 5:
+    k = k + 1
+print(k)
+```
+Chương trình in ra số nào?
+*A. 10
+B. 11
+C. 5
+D. 4
+Lời giải: Lệnh while kiểm tra điều kiện trước khi thực hiện khối lệnh. 10 < 5 sai ngay từ đầu nên khối lệnh không được thực hiện lần nào, k vẫn bằng 10.
+
+Câu 11. Cho đoạn chương trình sau:
+```python
+S = 0
+k = 1
+while k <= 5:
+    S = S + k
+    k = k + 1
+print(S)
+```
+Chương trình in ra số nào?
+*A. 15
+B. 10
+C. 21
+D. 6
+Lời giải: Vòng lặp cộng k = 1, 2, 3, 4, 5 vào S nên S = 1 + 2 + 3 + 4 + 5 = 15. Khi k = 6 thì 6 <= 5 sai, vòng lặp dừng.
+
+Câu 12. Cho đoạn chương trình sau:
+```python
+k = 1
+while k < 10:
+    k = k + 4
+print(k)
+```
+Chương trình in ra số nào?
+*A. 13
+B. 9
+C. 10
+D. 5
+Lời giải: k lần lượt là 1, 5, 9, 13. Khi k = 13 thì 13 < 10 sai nên dừng lặp, in ra 13.
+
+Câu 13. Cho đoạn chương trình sau:
+```python
+k = 2
+while k < 20:
+    print(k, end=" ")
+    k = k * 2
+```
+Chương trình in ra dãy số nào?
+*A. 2 4 8 16
+B. 2 4 8 16 32
+C. 4 8 16
+D. 2 4 6 8 10 12 14 16 18
+Lời giải: k bắt đầu bằng 2, sau mỗi vòng lặp k được nhân đôi: in 2, 4, 8, 16. Khi k = 32 thì 32 < 20 sai nên không in 32.
+
+Câu 14. Cho đoạn chương trình sau:
+```python
+dem = 0
+k = 0
+while k < 50:
+    k = k + 6
+    dem = dem + 1
+print(dem)
+```
+Chương trình in ra số nào?
+*A. 9
+B. 8
+C. 50
+D. 54
+Lời giải: Sau mỗi vòng lặp k tăng 6: k = 6, 12, ..., 48 (8 vòng), 48 < 50 còn đúng nên lặp thêm một vòng, k = 54. Vậy khối lệnh lặp được thực hiện 9 lần, dem = 9.
+
+Câu 15. Cho đoạn chương trình sau:
+```python
+k = 1
+while k * k <= 50:
+    k = k + 1
+print(k)
+```
+Chương trình in ra số nào?
+*A. 8
+B. 7
+C. 49
+D. 50
+Lời giải: Vòng lặp tăng k khi k * k <= 50. Với k = 7: 49 <= 50 đúng nên k = 8; với k = 8: 64 <= 50 sai nên dừng, in ra 8.
+
+Câu 16. Cho đoạn chương trình sau:
+```python
+k = 1
+while k < 5:
+print(k)
+k = k + 1
+```
+Khi chạy chương trình, Python báo lỗi gì?
+*A. IndentationError
+B. ValueError
+C. TypeError
+D. NameError
+Lời giải: Sau dấu ":" của lệnh while, khối lệnh lặp phải được viết lùi vào. Ở đây lệnh print(k) không lùi vào nên Python báo lỗi IndentationError.
+
+Câu 17. Công việc nào sau đây là công việc lặp với số lần không biết trước?
+*A. Xách các xô nước giúp mẹ cho đến khi đầy thùng nước
+B. Vận động viên chạy 20 vòng xung quanh sân vận động
+C. Làm 5 bài tập thầy cô giao về nhà
+D. Đi lấy 15 xô nước giúp mẹ
+Lời giải: Xách nước "cho đến khi đầy thùng" thì không biết trước phải xách bao nhiêu xô, việc lặp dừng khi thùng đầy. Các việc còn lại đã biết trước số lần lặp (20 vòng, 5 bài, 15 xô).
+
+Câu 18. Cho dãy số 2, 5, 8, 11, ... (mỗi số hơn số trước 3 đơn vị). Đoạn chương trình sau in ra phần tử lớn nhất của dãy mà nhỏ hơn 50:
+```python
+k = 2
+while k + 3 < 50:
+    k = k + 3
+print(k)
+```
+Chương trình in ra số nào?
+*A. 47
+B. 50
+C. 44
+D. 49
+Lời giải: Khi k = 47 thì 47 + 3 = 50 không nhỏ hơn 50 nên dừng lặp, in ra 47.
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+dem = 0
+k = 1
+while k <= 30:
+    if k % 3 == 0 or k % 5 == 0:
+        dem = dem + 1
+    k = k + 1
+print(dem)
+```
+Chương trình in ra số nào?
+*A. 14
+B. 16
+C. 10
+D. 2
+Lời giải: Từ 1 đến 30 có 10 số chia hết cho 3, 6 số chia hết cho 5, trong đó 15 và 30 chia hết cho cả hai (chỉ đếm một lần). Vậy dem = 10 + 6 - 2 = 14.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+n = 345
+s = 0
+while n > 0:
+    s = s + n % 10
+    n = n // 10
+print(s)
+```
+Chương trình in ra số nào?
+*A. 12
+B. 543
+C. 5
+D. 345
+Lời giải: Mỗi vòng lặp lấy chữ số hàng đơn vị (n % 10) cộng vào s rồi bỏ chữ số đó (n // 10): s = 5 + 4 + 3 = 12. Khi n = 0 thì dừng.
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+a = 48
+b = 18
+while b > 0:
+    r = a % b
+    a = b
+    b = r
+print(a)
+```
+Chương trình in ra số nào?
+*A. 6
+B. 18
+C. 12
+D. 0
+Lời giải: Lần 1: r = 48 % 18 = 12, a = 18, b = 12. Lần 2: r = 18 % 12 = 6, a = 12, b = 6. Lần 3: r = 12 % 6 = 0, a = 6, b = 0. b > 0 sai nên dừng, in ra 6 (ước chung lớn nhất của 48 và 18).
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+k = 1
+s = ""
+while k <= 4:
+    s = s + str(k)
+    k = k + 1
+print(s)
+```
+Chương trình in ra gì?
+*A. 1234
+B. 10
+C. 4321
+D. 123
+Lời giải: str(k) đổi k thành xâu kí tự; phép + với xâu là ghép xâu. s lần lượt là "1", "12", "123", "1234". Khi k = 5 thì dừng, in ra 1234.
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+p = 1
+k = 1
+while p < 100:
+    k = k + 1
+    p = p * k
+print(k)
+```
+Chương trình in ra số nào?
+*A. 5
+B. 4
+C. 120
+D. 6
+Lời giải: k = 2, p = 2; k = 3, p = 6; k = 4, p = 24; k = 5, p = 120. Khi p = 120 thì 120 < 100 sai nên dừng, in ra k = 5.
+
+Câu 24. Đoạn chương trình sau cần tính tổng S = 2 + 4 + ... + 100:
+```python
+S = 0
+k = 2
+while ...:
+    S = S + k
+    k = k + 2
+print(S)
+```
+Cần điền gì vào chỗ ba chấm (...)?
+*A. `k <= 100`
+B. `k < 100`
+C. `k > 100`
+D. `k == 100`
+Lời giải: Cần cộng cả số 100 nên điều kiện là k <= 100 (in ra 2550). Với k < 100 thì thiếu số 100; với k > 100 hoặc k == 100 thì điều kiện sai ngay từ đầu (k = 2), không cộng được số nào.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho đoạn chương trình sau:
+```python
+S = 0
+k = 1
+while k < 100:
+    S = S + k
+    k = k + 7
+print(S)
+```
+a) Sau mỗi vòng lặp, giá trị của k tăng thêm 7. (Đ)
+b) Khối lệnh lặp được thực hiện 14 lần. (S)
+c) Khi vòng lặp dừng, k có giá trị 106. (Đ)
+d) Chương trình in ra 750. (Đ)
+Lời giải: k lần lượt nhận 1, 8, 15, ..., 99, tức 15 giá trị, nên khối lệnh lặp được thực hiện 15 lần (không phải 14). Sau giá trị 99, k = 106 thì 106 < 100 sai, vòng lặp dừng. S = 1 + 8 + ... + 99 = 15 × (1 + 99) : 2 = 750.
+
+Câu 2. Biết các chữ cái tiếng Anh từ A đến Z có số thứ tự từ 65 đến 90 trong bảng mã ASCII. Cho chương trình sau:
+```python
+i = 0
+k = 65
+while k <= 90:
+    i = i + 1
+    if i % 10 == 0:
+        print(chr(k))
+    else:
+        print(chr(k), end=" ")
+    k = k + 1
+```
+a) Lệnh chr(k) trả lại kí tự có số thứ tự k trong bảng mã ASCII. (Đ)
+b) Khối lệnh lặp được thực hiện 25 lần. (S)
+c) Hàng đầu tiên in ra là A B C D E F G H I J. (Đ)
+d) Chữ cái Z được in ở hàng thứ hai. (S)
+Lời giải: k chạy từ 65 đến 90 nên khối lệnh lặp được thực hiện 26 lần (26 chữ cái). Cứ đến chữ cái thứ 10, 20 thì in xong xuống dòng: hàng 1 là A đến J, hàng 2 là K đến T, hàng 3 là U đến Z. Vậy Z ở hàng thứ ba.
+
+Câu 3. Cho chương trình sau:
+```python
+n = int(input())
+dem = 0
+while n > 0:
+    if n % 2 == 1:
+        dem = dem + 1
+    n = n // 2
+print(dem)
+```
+a) Nhập 7, chương trình in ra 3. (Đ)
+b) Nhập 12, chương trình in ra 2. (Đ)
+c) Nhập 0, khối lệnh lặp được thực hiện đúng 1 lần. (S)
+d) Nhập 8, chương trình in ra 4. (S)
+Lời giải: a) n = 7, 3, 1 đều lẻ, dem = 3. b) n = 12, 6, 3, 1: chỉ 3 và 1 lẻ, dem = 2. c) 0 > 0 sai ngay từ đầu nên khối lệnh lặp không được thực hiện lần nào, in ra 0. d) n = 8, 4, 2, 1: chỉ có 1 là số lẻ, dem = 1.
+
+Câu 4. Cho chương trình sau:
+```python
+s = 0
+k = 1
+while k <= 100:
+    s = s + k
+    if s > 20:
+        break
+    k = k + 1
+print(k, s)
+```
+a) Lệnh break làm vòng lặp dừng trước khi k vượt quá 100. (Đ)
+b) Chương trình in ra 7 28. (S)
+c) Nếu xoá hai dòng `if s > 20:` và `break`, chương trình in ra 101 5050. (Đ)
+d) Nếu xoá dòng `k = k + 1`, chương trình in ra 1 21. (Đ)
+Lời giải: s lần lượt là 1, 3, 6, 10, 15, 21. Khi k = 6, s = 21 > 20 nên lệnh break thoát ngay khỏi vòng lặp, in ra 6 21 (không phải 7 28). Không có break thì vòng lặp cộng đủ 1 + 2 + ... + 100 = 5050 và dừng khi k = 101. Nếu xoá k = k + 1 thì k luôn bằng 1, s tăng 1 sau mỗi vòng; khi s = 21 thì break, in ra 1 21.

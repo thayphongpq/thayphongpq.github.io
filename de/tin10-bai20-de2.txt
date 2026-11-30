@@ -1,0 +1,303 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Python, lệnh nào sau đây là lệnh lặp với số lần biết trước?
+*A. `for`
+B. `if`
+C. `print`
+D. `input`
+Lời giải: for là lệnh lặp với số lần biết trước; if là lệnh rẽ nhánh; print() và input() là các lệnh vào ra.
+
+Câu 2. Trong lệnh `print(k, end = " ")`, tham số `end = " "` có tác dụng gì?
+*A. In các giá trị trên cùng một hàng ngang, cách nhau một dấu cách
+B. In mỗi giá trị trên một dòng riêng
+C. Kết thúc vòng lặp for ngay sau lần in đầu tiên
+D. Chỉ in giá trị cuối cùng của k
+Lời giải: Theo SGK, thêm tham số end = " " vào lệnh print() để in các giá trị theo hàng ngang; nếu không có tham số này, mỗi lệnh print() in xong sẽ xuống dòng.
+
+Câu 3. Số lần lặp của lệnh for trong Python thường được xác định bởi
+*A. vùng giá trị của lệnh range()
+B. số dòng lệnh trong khối lệnh
+C. số lệnh print() trong chương trình
+D. giá trị nhập vào bằng lệnh input() đầu tiên
+Lời giải: Theo SGK, số lần lặp của lệnh for thường được xác định bởi vùng giá trị của lệnh range(): mỗi giá trị ứng với một lần lặp.
+
+Câu 4. Lệnh `range(1, n + 1)` cho vùng giá trị gồm các số nào?
+*A. 1, 2, ..., n
+B. 0, 1, ..., n
+C. 1, 2, ..., n + 1
+D. 0, 1, ..., n - 1
+Lời giải: Vùng giá trị từ start = 1 đến stop - 1 = n.
+
+Câu 5. Trong lệnh `for i in range(n):`, kí tự ở cuối dòng là
+*A. dấu hai chấm
+B. dấu chấm phẩy
+C. dấu phẩy
+D. dấu chấm
+Lời giải: Cuối dòng lệnh for phải có dấu hai chấm ":", sau đó là khối lệnh viết lùi vào.
+
+Câu 6. Lệnh `range(0, 15)` cho cùng vùng giá trị với lệnh nào sau đây?
+*A. `range(15)`
+B. `range(1, 15)`
+C. `range(0, 16)`
+D. `range(14)`
+Lời giải: range(0, 15) gồm 0, 1, ..., 14; range(15) cũng gồm 15 số từ 0 đến 14.
+
+Câu 7. Trong lệnh `for k in range(10):`, từ khoá đứng giữa tên biến k và range(10) là
+*A. `in`
+B. `of`
+C. `to`
+D. `at`
+Lời giải: Cú pháp lệnh lặp là for <biến> in range(n):, từ khoá in đứng giữa biến và range().
+
+Câu 8. Công việc nào sau đây cần dùng cấu trúc lặp?
+*A. Đếm các số chia hết cho 3 trong khoảng từ 1 đến 50
+B. Kiểm tra một số nhập vào là số chẵn hay số lẻ
+C. Nhập họ tên rồi in ra lời chào
+D. Tính diện tích một hình chữ nhật khi biết hai cạnh
+Lời giải: Đếm các số chia hết cho 3 từ 1 đến 50 phải lặp lại việc kiểm tra từng số 50 lần nên cần cấu trúc lặp; các việc còn lại chỉ thực hiện một lần.
+
+Câu 9. Biến count có giá trị ban đầu bằng 0 được dùng để đếm số ước của n. Trong vòng lặp, mỗi khi gặp một số k là ước của n, cần thực hiện lệnh nào?
+*A. `count = count + 1`
+B. `count = count + k`
+C. `count = k`
+D. `count = 0`
+Lời giải: Đếm là tăng biến đếm thêm 1 mỗi khi gặp một ước; count = count + k là cộng dồn (tính tổng các ước).
+
+Câu 10. Dãy số 0, 1 được biểu diễn bằng lệnh nào?
+*A. `range(2)`
+B. `range(1)`
+C. `range(0, 1)`
+D. `range(1, 2)`
+Lời giải: range(2) gồm 0, 1. range(1) và range(0, 1) chỉ gồm số 0; range(1, 2) chỉ gồm số 1.
+
+Câu 11. Dãy chỉ gồm một số 10 được biểu diễn bằng lệnh nào?
+*A. `range(10, 11)`
+B. `range(10)`
+C. `range(1, 10)`
+D. `range(9, 10)`
+Lời giải: range(10, 11) gồm các số từ 10 đến 10, tức chỉ có số 10. range(10) gồm 0, ..., 9; range(1, 10) gồm 1, ..., 9; range(9, 10) chỉ gồm số 9.
+
+Câu 12. Cho đoạn chương trình sau:
+```python
+for k in range(3, 10):
+    print(k, end = " ")
+```
+Chương trình in ra màn hình
+*A. 3 4 5 6 7 8 9
+B. 3 4 5 6 7 8 9 10
+C. 4 5 6 7 8 9
+D. 4 5 6 7 8 9 10
+Lời giải: range(3, 10) gồm các số từ 3 đến 9, mỗi số in trên cùng một hàng.
+
+Câu 13. Với số tự nhiên n ≥ 1, lệnh `for k in range(1, n):` thực hiện khối lệnh bao nhiêu lần?
+*A. n - 1 lần
+B. n lần
+C. n + 1 lần
+D. n - 2 lần
+Lời giải: k nhận các giá trị 1, 2, ..., n - 1, gồm n - 1 giá trị nên khối lệnh được thực hiện n - 1 lần.
+
+Câu 14. Cho đoạn chương trình sau:
+```python
+S = 0
+for k in range(1, 5):
+    S = S + k
+print(S)
+```
+Chương trình in ra số nào?
+*A. 10
+B. 15
+C. 6
+D. 4
+Lời giải: k lần lượt nhận 1, 2, 3, 4 nên S = 10. Đáp án 15 là nhầm k chạy đến 5.
+
+Câu 15. Cho đoạn chương trình sau:
+```python
+S = 0
+for k in range(4):
+S = S + k
+print(S)
+```
+Khi chạy chương trình, Python báo lỗi gì?
+*A. IndentationError
+B. ValueError
+C. NameError
+D. TypeError
+Lời giải: Lệnh S = S + k là khối lệnh của for nhưng không được viết lùi vào, nên Python báo lỗi IndentationError.
+
+Câu 16. Cho đoạn chương trình sau:
+```python
+S = 0
+for k in range(1, 4):
+    S = S + k
+    print(S, end = " ")
+```
+Chương trình in ra màn hình
+*A. 1 3 6
+B. 6
+C. 1 2 3
+D. 0 1 3
+Lời giải: Lệnh print nằm trong khối lệnh nên in S sau mỗi lần cộng: k = 1 thì S = 1; k = 2 thì S = 3; k = 3 thì S = 6.
+
+Câu 17. Biểu thức lôgic nào kiểm tra đúng "k là bội của 3"?
+*A. `k % 3 == 0`
+B. `k // 3 == 0`
+C. `k % 3 = 0`
+D. `3 % k == 0`
+Lời giải: k là bội của 3 khi k chia cho 3 dư 0, tức k % 3 == 0. Viết một dấu "=" là lệnh gán, không phải phép so sánh.
+
+Câu 18. Để tính S = 1 + 1/2 + 1/3 + ... + 1/n, ban đầu gán S = 0 rồi dùng lệnh `for k in range(1, n + 1):`. Lệnh nào cần viết trong khối lệnh của vòng lặp này?
+*A. `S = S + 1/k`
+B. `S = S + k`
+C. `S = 1/k`
+D. `S = S + 1/n`
+Lời giải: Mỗi lần lặp cộng thêm số hạng 1/k vào S. S = 1/k làm mất các số hạng trước; S = S + 1/n cộng n lần cùng một số 1/n.
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+n = 20
+C = 0
+for k in range(n):
+    if k % 3 == 0:
+        C = C + 1
+print(C)
+```
+Chương trình in ra số nào?
+*A. 7
+B. 6
+C. 63
+D. 20
+Lời giải: k chạy từ 0 đến 19; các bội của 3 là 0, 3, 6, 9, 12, 15, 18 (số 0 cũng là bội của 3) nên C = 7. Đáp án 6 là quên số 0; 63 là tổng các bội của 3 chứ không phải số lượng.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+n = 18
+for k in range(1, n + 1):
+    if n % k == 0:
+        print(k, end = " ")
+```
+Chương trình in ra màn hình
+*A. 1 2 3 6 9 18
+B. 1 2 3 6 9
+C. 2 3 6 9
+D. 18 9 6 3 2 1
+Lời giải: k chạy từ 1 đến 18; các giá trị k mà 18 % k == 0 là 1, 2, 3, 6, 9, 18, được in theo thứ tự tăng dần.
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+n = 30
+S = 0
+for k in range(1, n + 1):
+    if k % 5 == 0:
+        S = S + k
+print(S)
+```
+Chương trình in ra số nào?
+*A. 105
+B. 6
+C. 75
+D. 465
+Lời giải: Các số chia hết cho 5 từ 1 đến 30 là 5, 10, 15, 20, 25, 30, tổng bằng 105. Đáp án 6 là số lượng các số đó; 75 là quên số 30; 465 là tổng tất cả các số từ 1 đến 30.
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+n = int(input("Nhập số tự nhiên n:"))
+S = 0
+for k in range(n + 1):
+    S = S + k
+print(S * S)
+```
+Khi nhập n = 3, chương trình in ra số nào?
+*A. 36
+B. 6
+C. 9
+D. 12
+Lời giải: range(4) gồm 0, 1, 2, 3 nên S = 6; chương trình in S * S = 36. Đáp án 6 là quên phép nhân; 9 là nhầm k chỉ chạy đến 2 (S = 3).
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+n = 4
+S = 0
+for k in range(1, n + 1):
+    S = S + k * k
+print(S)
+```
+Chương trình in ra số nào?
+*A. 30
+B. 100
+C. 14
+D. 10
+Lời giải: S = 1 + 4 + 9 + 16 = 30. Đáp án 14 là nhầm k chỉ chạy đến 3; 10 là tổng 1 + 2 + 3 + 4; 100 là bình phương của tổng đó.
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+for k in range(1, 11):
+    if k % 4 == 0:
+        print(k, end = " ")
+```
+Chương trình in ra màn hình
+*A. 4 8
+B. 0 4 8
+C. 4 8 12
+D. 1 2 3
+Lời giải: k chạy từ 1 đến 10; chỉ có 4 và 8 chia hết cho 4. Số 0 không thuộc range(1, 11), số 12 vượt quá 10.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho chương trình sau:
+```python
+n = int(input())
+S = 0
+for k in range(n):
+    if k % 2 == 0:
+        S = S + k
+print(S)
+```
+a) Nhập 10, chương trình in ra 20. (Đ)
+b) Nhập 7, chương trình in ra 12. (Đ)
+c) Nhập 1, chương trình in ra 1. (S)
+d) Với n ≥ 1, lệnh `S = S + k` được thực hiện đúng n lần. (S)
+Lời giải: a) 0 + 2 + 4 + 6 + 8 = 20. b) k chạy từ 0 đến 6: 0 + 2 + 4 + 6 = 12. c) range(1) chỉ gồm số 0 nên S = 0. d) Vòng lặp chạy n lần nhưng lệnh S = S + k chỉ được thực hiện khi k chẵn.
+
+Câu 2. Cho chương trình sau:
+```python
+n = int(input())
+C = 0
+for k in range(1, n + 1):
+    if k % 2 == 0 and k % 3 != 0:
+        C = C + 1
+print(C)
+```
+a) Nhập 10, chương trình in ra 4. (Đ)
+b) Nhập 6, chương trình in ra 3. (S)
+c) Nhập 1, chương trình in ra 1. (S)
+d) Biến C dùng để đếm các số chẵn không chia hết cho 3 trong khoảng từ 1 đến n. (Đ)
+Lời giải: a) Các số 2, 4, 8, 10 (số 6 chia hết cho 3 nên không đếm) nên C = 4. b) Các số 2, 4 nên C = 2. c) Số 1 là số lẻ nên C = 0. d) Điều kiện k % 2 == 0 and k % 3 != 0 nghĩa là k chẵn và không chia hết cho 3; mỗi lần đúng thì C tăng 1.
+
+Câu 3. Ước số thực sự của n là số tự nhiên k nhỏ hơn n và là ước của n. Cho chương trình sau:
+```python
+n = int(input("Nhập số tự nhiên n: "))
+count = 0
+for k in range(1, n):
+    if n % k == 0:
+        count = count + 1
+print(count)
+```
+a) Nhập 10, chương trình in ra 3. (Đ)
+b) Nhập 12, chương trình in ra 6. (S)
+c) Nhập 7, chương trình in ra 1. (Đ)
+d) Nếu thay `range(1, n)` bằng `range(1, n + 1)` thì khi nhập 10, chương trình in ra 4. (Đ)
+Lời giải: a) Ước thực sự của 10 là 1, 2, 5. b) Ước thực sự của 12 là 1, 2, 3, 4, 6 nên in 5. c) 7 chỉ có ước thực sự là 1. d) Khi đó k chạy đến 10 nên đếm thêm chính số 10: 1, 2, 5, 10, in 4.
+
+Câu 4. Cho chương trình sau:
+```python
+n = int(input())
+P = 1
+for k in range(1, n + 1):
+    P = P * k
+print(P)
+```
+a) Nhập 5, chương trình in ra 120. (Đ)
+b) Nhập 3, chương trình in ra 9. (S)
+c) Nếu gán ban đầu P = 0 thay cho P = 1 thì với mọi n nhập vào, chương trình luôn in ra 0. (Đ)
+d) Nhập 4, chương trình in ra 10. (S)
+Lời giải: Chương trình tính tích 1 × 2 × ... × n. a) 1 × 2 × 3 × 4 × 5 = 120. b) 1 × 2 × 3 = 6. c) Bắt đầu từ 0 thì nhân với số nào cũng bằng 0 (với n = 0 vòng lặp không chạy, P vẫn là 0). d) 1 × 2 × 3 × 4 = 24; 10 là tổng chứ không phải tích.

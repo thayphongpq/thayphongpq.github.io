@@ -1,0 +1,299 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Kiểu dữ liệu danh sách được dùng nhiều nhất trong Python là kiểu nào?
+A. `str`
+B. `int`
+*C. `list`
+D. `bool`
+Lời giải: Theo SGK, kiểu dữ liệu danh sách được dùng nhiều nhất trong Python là kiểu list; str là xâu kí tự, int là số nguyên, bool là kiểu lôgic.
+
+Câu 2. Lệnh nào sau đây khởi tạo đúng một danh sách (kiểu list) gồm ba số 1, 2, 3?
+A. `A = (1, 2, 3)`
+*B. `A = [1, 2, 3]`
+C. `A = {1, 2, 3}`
+D. `A = <1, 2, 3>`
+Lời giải: Danh sách được tạo bằng lệnh gán với các phần tử đặt trong cặp dấu ngoặc vuông [ ], cách nhau bởi dấu phẩy.
+
+Câu 3. Trong Python, phần tử đầu tiên của một danh sách có chỉ số là
+*A. 0
+B. 1
+C. 2
+D. bằng độ dài của danh sách
+Lời giải: Chỉ số của danh sách bắt đầu từ 0, nên phần tử đầu tiên có chỉ số 0.
+
+Câu 4. Lệnh nào sau đây cho biết độ dài (số phần tử) của danh sách A?
+*A. `len(A)`
+B. `length(A)`
+C. `size(A)`
+D. `A.len`
+Lời giải: Lệnh len() tính độ dài của danh sách; Python không có lệnh length() hay size() như vậy.
+
+Câu 5. Lệnh nào sau đây xoá phần tử có chỉ số 2 của danh sách A?
+A. `A[2] = 0`
+*B. `del A[2]`
+C. `delete A[2]`
+D. `A = A - [2]`
+Lời giải: Lệnh del dùng để xoá một phần tử của danh sách: del A[2]. Lệnh A[2] = 0 chỉ thay đổi giá trị phần tử chứ không xoá.
+
+Câu 6. Lệnh nào sau đây thêm giá trị x vào cuối danh sách A?
+*A. `A.append(x)`
+B. `append.A(x)`
+C. `A.add(x)`
+D. `A = append(x)`
+Lời giải: Phương thức append() thêm phần tử vào cuối danh sách, viết theo cú pháp: tên biến danh sách, dấu chấm, rồi append(x).
+
+Câu 7. Những lệnh được thiết kế riêng cho kiểu dữ liệu danh sách, ví dụ lệnh append(), còn được gọi là gì?
+A. Biến của danh sách
+*B. Phương thức (method) của danh sách
+C. Chỉ số của danh sách
+D. Kiểu dữ liệu của danh sách
+Lời giải: Theo SGK, các lệnh dành riêng cho kiểu dữ liệu danh sách được gọi là phương thức (method) của danh sách, viết theo cú pháp <danh sách>.<phương thức>().
+
+Câu 8. Sau lệnh `a = []`, danh sách a có độ dài bằng bao nhiêu?
+*A. 0
+B. 1
+C. 2
+D. Báo lỗi vì danh sách không có phần tử nào
+Lời giải: Lệnh a = [] tạo một danh sách rỗng, có độ dài bằng 0.
+
+Câu 9. Cách viết nào sau đây dùng để truy cập một phần tử của danh sách trong Python?
+*A. <danh sách>[<chỉ số>]
+B. <danh sách>(<chỉ số>)
+C. <chỉ số>[<danh sách>]
+D. <danh sách>{<chỉ số>}
+Lời giải: Truy cập hoặc thay đổi giá trị từng phần tử thông qua chỉ số viết trong cặp ngoặc vuông ngay sau tên danh sách, ví dụ A[0].
+
+Câu 10. Cho danh sách `A = [10, 20, 30, 40]`. Phần tử `A[2]` có giá trị là
+A. 20
+*B. 30
+C. 40
+D. 3
+Lời giải: Chỉ số bắt đầu từ 0: A[0] = 10, A[1] = 20, A[2] = 30.
+
+Câu 11. Danh sách A có n phần tử. Phần tử thứ k của A (đếm từ 1, với 1 ≤ k ≤ n) được viết là
+*A. `A[k - 1]`
+B. `A[k]`
+C. `A[k + 1]`
+D. `A[n - k]`
+Lời giải: Phần tử thứ nhất là A[0], phần tử thứ hai là A[1], ..., nên phần tử thứ k có chỉ số k - 1.
+
+Câu 12. Cho đoạn chương trình sau:
+```python
+A = [1, 2, 3]
+A[1] = 9
+print(A)
+```
+Chương trình in ra kết quả nào?
+*A. [1, 9, 3]
+B. [9, 2, 3]
+C. [1, 2, 9]
+D. [1, 9, 2, 3]
+Lời giải: Lệnh gán A[1] = 9 thay giá trị của phần tử có chỉ số 1 (là số 2) bằng 9, các phần tử khác giữ nguyên.
+
+Câu 13. Biểu thức `[1, 2] + [3, 4]` cho kết quả là
+*A. [1, 2, 3, 4]
+B. [4, 6]
+C. [10]
+D. Báo lỗi vì không cộng được hai danh sách
+Lời giải: Phép + giữa hai danh sách là phép ghép: các phần tử của danh sách thứ hai được nối vào sau danh sách thứ nhất.
+
+Câu 14. Cho đoạn chương trình sau:
+```python
+A = [5, 8, 1, 4]
+del A[1]
+print(A)
+```
+Chương trình in ra kết quả nào?
+*A. [5, 1, 4]
+B. [8, 1, 4]
+C. [5, 8, 4]
+D. [5, 8, 1]
+Lời giải: A[1] là phần tử thứ hai (số 8); lệnh del A[1] xoá phần tử này nên A còn [5, 1, 4].
+
+Câu 15. Cho đoạn chương trình sau:
+```python
+A = [3, 6]
+A.append(9)
+print(len(A))
+```
+Chương trình in ra số nào?
+A. 2
+*B. 3
+C. 9
+D. 18
+Lời giải: Sau lệnh A.append(9), A là [3, 6, 9], độ dài tăng thêm 1 thành 3.
+
+Câu 16. Danh sách A có 5 phần tử. Trong lệnh `for i in range(len(A)):`, biến i lần lượt nhận các giá trị nào?
+*A. 0, 1, 2, 3, 4
+B. 1, 2, 3, 4, 5
+C. 0, 1, 2, 3, 4, 5
+D. 1, 2, 3, 4
+Lời giải: len(A) = 5 nên range(5) cho i chạy từ 0 đến 4, đúng bằng vùng chỉ số của A.
+
+Câu 17. Cho đoạn chương trình sau:
+```python
+A = ["An", "Bình", "Chi"]
+print(A[0], A[2])
+```
+Chương trình in ra kết quả nào?
+*A. An Chi
+B. An Bình
+C. Bình Chi
+D. Báo lỗi IndexError
+Lời giải: A[0] là "An", A[2] là "Chi" (chỉ số bắt đầu từ 0). Lệnh print in hai xâu cách nhau một dấu cách.
+
+Câu 18. Cho đoạn chương trình sau:
+```python
+A = [4, 7, 1]
+print(A[3])
+```
+Khi chạy, chương trình cho kết quả nào?
+A. In ra 1
+B. In ra 4
+C. In ra 7
+*D. Báo lỗi IndexError
+Lời giải: A có 3 phần tử nên chỉ số chỉ từ 0 đến 2; không có phần tử A[3] nên Python báo lỗi IndexError (list index out of range).
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+A = [2, 5, 8, 11, 14]
+for i in range(1, 4):
+    print(A[i], end = " ")
+```
+Chương trình in ra kết quả nào?
+*A. 5 8 11
+B. 2 5 8
+C. 5 8 11 14
+D. 2 5 8 11
+Lời giải: range(1, 4) cho i lần lượt bằng 1, 2, 3 (không lấy 4), nên in A[1], A[2], A[3] là 5, 8, 11.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+A = [3, -1, 4, -5, 2]
+S = 0
+for i in range(len(A)):
+    if A[i] > 0:
+        S = S + A[i]
+print(S)
+```
+Chương trình in ra số nào?
+*A. 9
+B. 3
+C. -6
+D. 5
+Lời giải: Chương trình cộng các phần tử dương: 3 + 4 + 2 = 9. (3 là tổng mọi phần tử, -6 là tổng các phần tử âm, 5 là số phần tử.)
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+A = []
+for i in range(4):
+    A.append(i * 2)
+print(A)
+```
+Chương trình in ra kết quả nào?
+*A. [0, 2, 4, 6]
+B. [2, 4, 6, 8]
+C. [0, 1, 2, 3]
+D. [0, 2, 4, 6, 8]
+Lời giải: i lần lượt bằng 0, 1, 2, 3; mỗi lần thêm i * 2 vào cuối A, được 0, 2, 4, 6.
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+A = [5, 3, 8]
+i = 0
+while i < len(A):
+    A[i] = A[i] * 10
+    i = i + 1
+print(A)
+```
+Chương trình in ra kết quả nào?
+*A. [50, 30, 80]
+B. [5, 3, 8]
+C. [50, 3, 8]
+D. Báo lỗi IndexError
+Lời giải: Vòng lặp while chạy với i = 0, 1, 2 (dừng khi i = 3 = len(A)), mỗi lần nhân phần tử A[i] với 10.
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+A = [1, 2, 3]
+A = A + [4]
+A = [0] + A
+print(A, len(A))
+```
+Chương trình in ra kết quả nào?
+*A. [0, 1, 2, 3, 4] 5
+B. [1, 2, 3, 4, 0] 5
+C. [0, 1, 2, 3, 4] 4
+D. [4, 1, 2, 3, 0] 5
+Lời giải: A + [4] thêm 4 vào cuối được [1, 2, 3, 4]; [0] + A thêm 0 vào đầu được [0, 1, 2, 3, 4], có 5 phần tử.
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+A = [6, 3, 8, 5, 10, 7]
+C = 0
+for i in range(len(A)):
+    if A[i] % 2 == 0:
+        C = C + 1
+print(C)
+```
+Chương trình in ra số nào?
+*A. 3
+B. 24
+C. 2
+D. 6
+Lời giải: Chương trình đếm các phần tử chẵn: 6, 8, 10, nên C = 3. (24 là tổng các số chẵn, 6 là số phần tử.)
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho danh sách `A = [1.5, 2, "Python", "List", 0]`.
+a) Lệnh `len(A)` cho giá trị 5. (Đ)
+b) Phần tử `A[1]` có giá trị 1.5. (S)
+c) Danh sách A không hợp lệ vì có các phần tử thuộc những kiểu dữ liệu khác nhau. (S)
+d) Phần tử `A[len(A) - 1]` có giá trị 0. (Đ)
+Lời giải: a) A có 5 phần tử. b) A[1] là phần tử thứ hai, có giá trị 2; 1.5 là A[0]. c) Danh sách của Python có thể gồm các phần tử có kiểu dữ liệu khác nhau. d) len(A) - 1 = 4, A[4] là 0 (phần tử cuối cùng).
+
+Câu 2. Cho đoạn chương trình sau:
+```python
+A = [2, 4, 10, 1, 0]
+A.append(100)
+del A[1]
+print(A)
+```
+a) Lệnh `A.append(100)` thêm số 100 vào đầu danh sách A. (S)
+b) Lệnh `del A[1]` xoá phần tử có giá trị 1 khỏi danh sách A. (S)
+c) Chương trình in ra [2, 10, 1, 0, 100]. (Đ)
+d) Nếu thay lệnh `A.append(100)` bằng lệnh `A = [100] + A` thì chương trình in ra [100, 4, 10, 1, 0]. (Đ)
+Lời giải: a) append() thêm vào cuối danh sách: A thành [2, 4, 10, 1, 0, 100]. b) del A[1] xoá phần tử có chỉ số 1, tức là số 4. c) Sau khi xoá số 4, A là [2, 10, 1, 0, 100]. d) [100] + A cho [100, 2, 4, 10, 1, 0]; xoá phần tử chỉ số 1 (số 2) được [100, 4, 10, 1, 0].
+
+Câu 3. Cho chương trình sau:
+```python
+ds = []
+n = int(input())
+for i in range(n):
+    ten = input()
+    ds.append(ten)
+print(len(ds))
+for i in range(len(ds)):
+    print(ds[i])
+```
+Khi chạy, người dùng nhập lần lượt: 3, An, Bình, Chi (mỗi giá trị trên một dòng).
+a) Sau vòng lặp for thứ nhất, ds là ['An', 'Bình', 'Chi']. (Đ)
+b) Lệnh `print(len(ds))` in ra 4. (S)
+c) Dòng cuối cùng chương trình in ra là Chi. (Đ)
+d) Nếu bỏ lệnh `ds.append(ten)` thì chương trình vẫn in ra 3 rồi in ba tên. (S)
+Lời giải: a) Ban đầu ds rỗng, mỗi lần lặp thêm một tên vào cuối nên được ['An', 'Bình', 'Chi']. b) ds có 3 phần tử nên in 3. c) Vòng for thứ hai in ds[0], ds[1], ds[2], mỗi tên một dòng, dòng cuối là Chi. d) Không có append thì ds vẫn rỗng: chương trình in 0 và không in tên nào.
+
+Câu 4. Cho đoạn chương trình sau:
+```python
+A = [4, 11, 6, 11, 3]
+m = 0
+for i in range(1, len(A)):
+    if A[i] > A[m]:
+        m = i
+print(A[m], m)
+```
+a) Chương trình in ra 11 1. (Đ)
+b) Vòng lặp for được thực hiện 5 lần. (S)
+c) Nếu thay phép so sánh `A[i] > A[m]` bằng `A[i] < A[m]` thì chương trình in ra 3 4. (Đ)
+d) Nếu thay phép so sánh `A[i] > A[m]` bằng `A[i] >= A[m]` thì chương trình vẫn in ra 11 1. (S)
+Lời giải: a) m giữ chỉ số phần tử lớn nhất tìm được: i = 1 thì 11 > 4 nên m = 1; các phần tử sau không lớn hơn 11 nên in 11 1. b) range(1, 5) cho i = 1, 2, 3, 4: lặp 4 lần. c) Với phép <, m giữ chỉ số phần tử nhỏ nhất là 3 ở chỉ số 4. d) Với >=, khi i = 3 thì 11 >= 11 đúng nên m = 3, chương trình in 11 3.
