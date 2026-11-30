@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 370" width="520" height="370" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 4.2. Thực hiện phép cộng hai số nhị phân 11011 và 11010</title>
+  <rect width="520" height="370" fill="#fbf8f1"/>
+  <!-- số nhớ -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#b45309" font-weight="700" text-anchor="middle">
+    <text x="230" y="40">1</text><text x="174" y="40">1</text><text x="146" y="40">1</text>
+  </g>
+  <text x="330" y="40" font-size="13" fill="#b45309">← số nhớ</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="22" fill="#17283b" text-anchor="middle">
+    <text x="286" y="72">1</text><text x="258" y="72">1</text><text x="230" y="72">0</text><text x="202" y="72">1</text><text x="174" y="72">1</text>
+    <text x="118" y="104">+</text>
+    <text x="286" y="104">0</text><text x="258" y="104">1</text><text x="230" y="104">0</text><text x="202" y="104">1</text><text x="174" y="104">1</text>
+  </g>
+  <line x1="104" y1="116" x2="300" y2="116" stroke="#17283b" stroke-width="2"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="22" fill="#0b7a75" font-weight="700" text-anchor="middle">
+    <text x="286" y="146">1</text><text x="258" y="146">0</text><text x="230" y="146">1</text><text x="202" y="146">0</text><text x="174" y="146">1</text><text x="146" y="146">1</text>
+  </g>
+  <g font-size="14" fill="#5b6877">
+    <text x="330" y="72">(27)</text><text x="330" y="104">(26)</text><text x="330" y="146">(53)</text>
+  </g>
+  <!-- giải thích từng hàng -->
+  <rect x="20" y="166" width="480" height="190" rx="8" fill="#fff" stroke="#e3dccd"/>
+  <g font-size="14" fill="#17283b">
+    <text x="34" y="190">Cộng từ phải sang trái (hàng 1 là hàng bên phải nhất):</text>
+    <text x="34" y="214">Hàng 1: 1 + 0 = 1, ghi 1.</text>
+    <text x="34" y="238">Hàng 2: 1 + 1 = 10, ghi 0, nhớ 1 sang hàng 3.</text>
+    <text x="34" y="262">Hàng 3: 0 + 0 + 1 (nhớ) = 1, ghi 1.</text>
+    <text x="34" y="286">Hàng 4: 1 + 1 = 10, ghi 0, nhớ 1 sang hàng 5.</text>
+    <text x="34" y="310">Hàng 5: 1 + 1 + 1 (nhớ) = 11, ghi 1, nhớ 1 sang hàng 6.</text>
+    <text x="34" y="334">Hàng 6: chỉ có 1 (nhớ), ghi 1. Kết quả 110101.</text>
+  </g>
+</svg>
