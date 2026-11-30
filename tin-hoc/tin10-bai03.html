@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 3. Một số kiểu dữ liệu và dữ liệu văn bản – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 1. Máy tính và xã hội tri thức</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 3</small>Một số kiểu dữ liệu và dữ liệu văn bản</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 16–19.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Nêu được các loại thông tin và các kiểu dữ liệu sẽ gặp trong chương trình tin học phổ thông.</li>
+  <li>Biết được các bảng mã thông dụng ASCII và Unicode.</li>
+  <li>Giải thích được sơ lược về việc số hoá văn bản.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Thông tin đưa vào bộ nhớ máy tính dưới dạng các <b>dãy bit</b>, vì vậy phải <b>mã hoá</b> thông tin thành dữ liệu nhị phân. Tuỳ theo bản chất của thông tin mà dữ liệu tương ứng có cách biểu diễn riêng, từ đó hình thành các <b>kiểu dữ liệu</b> khác nhau. Vậy trong máy tính có những kiểu dữ liệu nào?</div>
+
+<h2>1. Phân loại và biểu diễn thông tin trong máy tính</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Phân loại thông tin.</b> Thẻ căn cước công dân dưới đây có những thông tin gì? Hãy chia các thông tin đó thành nhóm, ví dụ: nhóm thông tin có thể <b>tách, ghép</b> hay <b>so sánh</b> để tìm kiếm; nhóm thông tin có thể thực hiện các <b>phép tính số học</b>.</div>
+<figure class="hinh"><img src="hinh/tin10-h03-1.svg" width="520" height="335" alt="Thẻ căn cước công dân mẫu: quốc hiệu, tiêu đề Căn cước công dân, ảnh chân dung, số 001000456789, họ và tên Nguyễn Thành Công, ngày sinh 01/01/2000, giới tính Nam, quốc tịch Việt Nam, quê quán Hà Nội, nơi thường trú Mỗ Lao, Hà Đông, Hà Nội, có giá trị đến 01/01/2025."><figcaption>Hình 3.1. Căn cước công dân (thẻ mẫu, thông tin giả định)</figcaption></figure>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Thẻ có: ảnh chân dung, số thẻ, họ và tên, ngày sinh, giới tính, quốc tịch, quê quán, nơi thường trú, ngày hết hạn. Nhóm <b>văn bản</b> (tách, ghép, so sánh để tìm kiếm): số thẻ, họ tên, giới tính, quốc tịch, quê quán, nơi thường trú. Nhóm <b>số</b> (tính toán được): ngày, tháng, năm sinh – ví dụ lấy năm hiện tại trừ năm sinh để tính tuổi. Nhóm <b>hình ảnh</b>: ảnh chân dung.</p></details>
+
+<p>Khi đưa vào máy tính, thông tin được chuyển thành <b>dữ liệu</b>. Dữ liệu cũng cần được <b>phân loại</b> cho phù hợp với các phép xử lí trong máy tính:</p>
+<ul>
+  <li>Dữ liệu là <b>số</b>: có thể <b>tính toán</b> và <b>so sánh</b>.</li>
+  <li>Dữ liệu dạng <b>văn bản</b>: có thể <b>tách, ghép, so sánh</b>.</li>
+</ul>
+<p>Việc mã hoá thông tin thành dữ liệu nhị phân được gọi là <b>biểu diễn thông tin</b>. Biểu diễn thông tin là bước đầu để có thể đưa thông tin vào máy tính. Sơ đồ dưới đây phân loại các kiểu dữ liệu được đề cập trong chương trình tin học phổ thông.</p>
+<figure class="hinh"><img src="hinh/tin10-h03-2.svg" width="520" height="200" alt="Sơ đồ: ô Dữ liệu ở trên, nối xuống bốn ô Văn bản, Số, Lôgic, Đa phương tiện (âm thanh, hình ảnh)."><figcaption>Hình 3.2. Sơ đồ phân loại các kiểu dữ liệu</figcaption></figure>
+<div class="ghi-nho"><ul>
+  <li>Biểu diễn thông tin trong máy tính là cách mã hoá thông tin.</li>
+  <li>Các kiểu dữ liệu thường gặp là văn bản, số, hình ảnh, âm thanh và lôgic.</li>
+  <li>Việc phân loại dữ liệu để có cách biểu diễn phù hợp nhằm tạo thuận lợi cho việc xử lí thông tin trong máy tính.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> 1) Theo em, số căn cước công dân có kiểu số hay kiểu văn bản? 2) Kiểu <b>số thực</b> thường dùng để biểu diễn các số có phần thập phân (phần lẻ). Em hãy cho ví dụ một loại hồ sơ có dữ liệu kiểu số thực.</p>
+<details class="goi-y"><summary>Đáp án</summary><p>1) Kiểu <b>văn bản</b>: số căn cước là dãy chữ số dùng để nhận diện, tra cứu (so sánh, tìm kiếm), không ai cộng, trừ, nhân, chia các số căn cước; hơn nữa số bắt đầu bằng các chữ số 0 (001…), nếu lưu như một số thì các chữ số 0 ở đầu sẽ bị mất.<br>2) Ví dụ: học bạ, sổ điểm (điểm trung bình 8,5); hồ sơ sức khoẻ (chiều cao 1,65 m, cân nặng 52,5 kg).</p></details>
+
+<h2>2. Biểu diễn dữ liệu văn bản</h2>
+<p>Việc đưa văn bản vào máy tính không chỉ phụ thuộc vào kiểu dữ liệu là kí tự, xâu kí tự hay tệp văn bản mà còn phụ thuộc vào các kí tự ấy được <b>mã hoá</b> như thế nào. Cách mã hoá được quy định trong <b>bảng mã kí tự</b>.</p>
+<div class="hoat-dong"><b>Hoạt động 2. Bảng chữ cái tiếng Anh và bảng chữ cái tiếng Việt.</b> 1) Bảng chữ cái tiếng Anh có những kí tự nào? 2) Trong tin học, mỗi nguyên âm có dấu của tiếng Việt là một kí tự. Hãy kể tên các kí tự tiếng Việt không có trong bảng chữ cái tiếng Anh. Có bao nhiêu kí tự như vậy?</div>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>1) 26 chữ cái <b>a, b, c, …, z</b> và 26 chữ in hoa <b>A, B, C, …, Z</b>.<br>2) Chữ thường: 7 chữ <b>ă, â, đ, ê, ô, ơ, ư</b> và 12 nguyên âm (a, ă, â, e, ê, i, o, ô, ơ, u, ư, y), mỗi nguyên âm có 5 dấu thanh (huyền, sắc, hỏi, ngã, nặng): 12 × 5 = 60 chữ, ví dụ à, á, ả, ã, ạ. Cộng lại 7 + 60 = <b>67</b> chữ thường; kể cả chữ in hoa: 67 × 2 = <b>134</b> kí tự.</p></details>
+
+<h3>a) Bảng mã ASCII</h3>
+<p>Bảng mã được dùng phổ biến nhất trong tin học là "bảng mã chuẩn của Mỹ để trao đổi thông tin" – <b>ASCII</b> (American Standard Code for Information Interchange).</p>
+<ul>
+  <li>Ban đầu ASCII dùng mã <b>7 bit</b>: có 2<sup>7</sup> = <b>128</b> mã khác nhau, nên chỉ thể hiện được đúng 128 kí tự – chỉ đủ cho tiếng Anh.</li>
+  <li>Nhiều quốc gia có kí tự riêng (tiếng Hy Lạp có α, β, γ; tiếng Nga có б, г, д). Vì vậy người ta mở rộng thành bảng mã <b>8 bit</b> gọi là <b>bảng mã ASCII mở rộng</b>: mã hoá được 2<sup>8</sup> = <b>256</b> kí tự, trong đó giữ nguyên 128 kí tự cũ.</li>
+  <li>128 vị trí được thêm vào (số thứ tự 128 đến 255) gọi là <b>phần mở rộng</b> của bảng mã ASCII; các quốc gia có thể dùng phần này cho kí tự riêng của mình.</li>
+</ul>
+<p><b>Cách đọc bảng mã</b> (phụ lục SGK trang 165): mỗi hàng có chỉ số là 4 bit đầu, mỗi cột có chỉ số là 4 bit sau. Muốn lấy mã nhị phân của một kí tự, ghép <b>4 bit chỉ số hàng</b> với <b>4 bit chỉ số cột</b> của ô chứa kí tự. Ví dụ: "A" (số thứ tự 65) ở hàng 0100, cột 0001 nên có mã nhị phân <b>01000001</b>.</p>
+<figure class="hinh"><img src="hinh/tin10-h03-3.svg" width="520" height="640" alt="Trích bảng mã ASCII các kí tự có số thứ tự 32 đến 127, chia hai khối cột 0000 đến 0111 và 1000 đến 1111; hàng 0010 đến 0111. Ô chữ A ở hàng 0100, cột 0001, số 65, được tô màu; mã nhị phân 01000001."><figcaption>Minh hoạ: trích bảng mã ASCII (các kí tự có số thứ tự từ 32 đến 127)</figcaption></figure>
+<div class="chu-y"><ul>
+  <li>Chữ hoa và chữ thường là hai kí tự khác nhau, có mã khác nhau: "A" là 65 (01000001), "a" là 97 (01100001).</li>
+  <li>Chữ số cũng là kí tự: kí tự "0" có số thứ tự 48 (00110000), không phải 0. Dấu cách cũng là một kí tự (số 32).</li>
+  <li>Ghép đúng thứ tự: 4 bit <b>hàng</b> đứng trước, 4 bit <b>cột</b> đứng sau.</li>
+</ul></div>
+
+<h3>b) Bảng mã Unicode và tiếng Việt trong Unicode</h3>
+<p>Ngoài các chữ cái tiếng Anh, tiếng Việt còn có <b>134</b> kí tự riêng (các nguyên âm có dấu và chữ "đ", kể cả chữ in hoa), đều không có sẵn trong bảng mã ASCII gốc, trong khi phần mở rộng của bảng mã ASCII chỉ có 128 vị trí. Tình trạng thiếu vị trí còn trầm trọng hơn với các nước dùng <b>chữ tượng hình</b> như Trung Quốc, Nhật Bản (vài chục nghìn kí tự).</p>
+<p>Vì thế, đầu những năm 1980, người ta đề xuất một chương trình quốc tế xây dựng một <b>bảng mã hợp nhất</b>, dùng chung cho mọi quốc gia, gọi là <b>Unicode</b>:</p>
+<ul>
+  <li>Unicode là một bộ tiêu chuẩn biểu diễn kí tự văn bản trong máy tính, cho phép dùng <b>nhiều hơn 8 bit</b> để biểu diễn một kí tự. Nếu ASCII mở rộng chỉ mã hoá được 256 kí tự thì Unicode hiện nay mã hoá được <b>hàng trăm nghìn</b> kí tự khác nhau.</li>
+  <li>Nếu một quốc gia đã có một mặt chữ được xác định (kể cả các kí tự gốc của ASCII) thì quốc gia khác dùng lại, không định nghĩa mã mới. Nhờ vậy Unicode tránh được tình trạng cùng một mặt chữ mà mỗi nước một mã.</li>
+  <li>Unicode giúp tạo ra các <b>ứng dụng đa ngôn ngữ</b> – dùng đồng thời nhiều ngôn ngữ, như trình duyệt web, ngôn ngữ lập trình, các phần mềm ứng dụng.</li>
+</ul>
+<p><b>Tiếng Việt trong Unicode.</b></p>
+<ul>
+  <li>Năm 2001, Việt Nam ban hành tiêu chuẩn <b>TCVN 6909:2001</b> về Bộ mã kí tự tiếng Việt <b>16-bit</b>, hoàn toàn phù hợp với Unicode. Mỗi kí tự được biểu diễn bằng <b>2 byte</b>; kí tự đã có trong ASCII được thêm 8 bit 0 vào phía trước (ví dụ "A": 00000000 01000001).</li>
+  <li>Năm 2017, Việt Nam quy định bắt buộc dùng <b>UTF-8</b> để biểu diễn bộ kí tự Unicode trong máy tính. UTF-8 (8-bit Unicode Transformation Format) mã hoá mỗi kí tự bằng <b>từ 1 đến 4 byte</b>. Với tiếng Việt: chữ La tinh không dấu dùng <b>1 byte</b>; các chữ có dấu và chữ đ, Đ dùng <b>2 hoặc 3 byte</b>. Như vậy mỗi kí tự tiếng Việt theo UTF-8 dùng <b>từ 1 đến 3 byte</b>.</li>
+</ul>
+<div class="bang"><table>
+  <tr><th>Kí tự</th><th>Số byte theo UTF-8</th></tr>
+  <tr><td>A, b, 5, dấu cách (kí tự có trong ASCII 7 bit)</td><td>1 byte</td></tr>
+  <tr><td>ă, â, đ, Đ, ê, ô, ơ, ư, á, à, é…</td><td>2 byte</td></tr>
+  <tr><td>ả, ạ, ấ, ế, ộ, ự…</td><td>3 byte</td></tr>
+</table></div>
+<p>Hiểu một cách ngắn gọn: các bảng mã ASCII và Unicode quy định cách <b>biểu diễn kí tự</b>.</p>
+<p><b>Ví dụ tính dung lượng.</b> Xâu "Tin hoc" có 7 kí tự (kể cả dấu cách). Với ASCII mở rộng (1 byte = 8 bit mỗi kí tự): 7 byte = 56 bit. Với bộ mã 16-bit TCVN 6909 (2 byte mỗi kí tự): 14 byte.</p>
+<div class="chu-y"><ul>
+  <li>Đừng nhầm: mã <b>7 bit</b> → 128 kí tự; mã <b>8 bit</b> → 256 kí tự; mã <b>16 bit</b> → 2<sup>16</sup> = 65 536 mã. Mỗi khi thêm 1 bit, số mã tăng gấp đôi.</li>
+  <li>SGK có câu "dùng 2 byte để mã hoá các nguyên âm có dấu"; thực tế theo UTF-8 nhiều chữ có dấu như ả, ạ, ế cần 3 byte. Điều cần nhớ: mỗi kí tự tiếng Việt theo UTF-8 dùng từ 1 đến 3 byte.</li>
+</ul></div>
+
+<h3>c) Số hoá văn bản</h3>
+<p><b>Tệp văn bản</b> là định dạng lưu trữ ở bộ nhớ ngoài. Việc <b>số hoá văn bản</b> được thực hiện bằng các phần mềm soạn thảo văn bản như <b>Word</b> (của Microsoft) hay <b>Writer</b> (của Open Office). Gần đây người ta còn nhập văn bản bằng <b>nhận dạng tiếng nói</b>: chỉ cần đọc lời, máy tính nhận dạng âm thanh và tạo ra văn bản.</p>
+<div class="ghi-nho"><ul>
+  <li>Bảng mã ASCII mở rộng sử dụng 8 bit để biểu diễn một kí tự.</li>
+  <li>Unicode là bảng mã hợp nhất quốc tế, cho phép tạo ra các ứng dụng đa ngôn ngữ. Mỗi kí tự Unicode có thể được mã hoá bởi nhiều byte.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> 1) Dùng bảng mã ASCII (phụ lục SGK trang 165 hoặc hình minh hoạ ở trên), hãy xác định mã nhị phân và mã thập phân (số thứ tự của kí tự trong bảng) của các kí tự S, G, K. 2) Trong bảng mã Unicode, mỗi kí tự tiếng Việt theo UTF-8 được biểu diễn bởi bao nhiêu byte? A. 1 byte. B. 2 byte. C. 4 byte. D. Từ 1 đến 3 byte.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<div class="bang"><table>
+  <tr><th>Kí tự</th><th>Hàng</th><th>Cột</th><th>Mã nhị phân</th><th>Mã thập phân</th></tr>
+  <tr><td>S</td><td>0101</td><td>0011</td><td>01010011</td><td>83</td></tr>
+  <tr><td>G</td><td>0100</td><td>0111</td><td>01000111</td><td>71</td></tr>
+  <tr><td>K</td><td>0100</td><td>1011</td><td>01001011</td><td>75</td></tr>
+</table></div>
+<p>2) Đáp án <b>D</b>: từ 1 đến 3 byte (chữ không dấu 1 byte, chữ có dấu 2 hoặc 3 byte).</p></details>
+
+<h2>3. Luyện tập</h2>
+<p><b>Luyện tập 1.</b> Giấy phép lái xe có các thông tin ở cột bên trái. Hãy ghép mỗi thông tin với kiểu dữ liệu thích hợp ở cột bên phải.</p>
+<div class="bang"><table>
+  <tr><th>Thông tin (cột trái)</th><th>Kiểu dữ liệu (cột phải)</th></tr>
+  <tr><td>Ảnh; Số; Họ tên; Ngày sinh; Quốc tịch; Nơi cư trú</td><td>Số; Văn bản; Hình ảnh; Âm thanh</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin10-h03-4.svg" width="520" height="320" alt="Giấy phép lái xe mẫu: Bộ GTVT, quốc hiệu, tiêu đề Giấy phép lái xe / Driver's License, số 1357924680, ảnh chân dung, họ tên Nguyễn Thành Công, ngày sinh 01/01/2000, quốc tịch Việt Nam, nơi cư trú Chung cư CT1, Mỗ Lao, Hà Đông, Hà Nội, hạng B2, có giá trị đến 26/02/2030."><figcaption>Giấy phép lái xe (mẫu, thông tin giả định)</figcaption></figure>
+<details class="goi-y"><summary>Đáp án</summary><ul>
+  <li>Ảnh → <b>Hình ảnh</b>.</li>
+  <li>Số (số giấy phép) → <b>Văn bản</b>: dãy chữ số để tra cứu, không dùng để tính toán (giống số căn cước).</li>
+  <li>Họ tên, Quốc tịch, Nơi cư trú → <b>Văn bản</b>.</li>
+  <li>Ngày sinh → <b>Số</b>: ngày, tháng, năm là các số, có thể so sánh, tính tuổi (cũng có thể lưu như văn bản khi chỉ cần hiển thị).</li>
+  <li>Kiểu <b>Âm thanh</b> không ứng với thông tin nào trên giấy phép.</li>
+</ul></details>
+
+<p><b>Luyện tập 2.</b> Câu trả lời nào đúng cho câu hỏi "Tại sao cần xây dựng bảng mã Unicode?"</p>
+<ol type="A">
+  <li>Để đảm bảo bình đẳng cho mọi quốc gia trong ứng dụng tin học.</li>
+  <li>Bảng mã ASCII mã hoá mỗi kí tự bởi 1 byte. Giá thành thiết bị lưu trữ ngày càng rẻ nên không cần phải sử dụng các bộ kí tự mã hoá bởi 1 byte.</li>
+  <li>Dùng một bảng mã chung cho mọi quốc gia, giải quyết vấn đề thiếu vị trí cho bộ kí tự của một số quốc gia, đáp ứng nhu cầu dùng nhiều ngôn ngữ đồng thời trong cùng một ứng dụng.</li>
+  <li>Dùng cho các quốc gia sử dụng chữ tượng hình.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><p><b>C</b>. Phương án A, D chỉ nêu một phần; phương án B sai vì Unicode ra đời do bảng mã 1 byte không đủ chỗ cho kí tự của nhiều ngôn ngữ, không phải vì thiết bị lưu trữ rẻ.</p></details>
+
+<h2>4. Vận dụng</h2>
+<p><b>Vận dụng 1.</b> Dựa trên bảng mã ASCII, Việt Nam xây dựng bảng mã <b>VSCII</b> (Vietnamese Standard Code for Information Interchange), còn gọi là <b>TCVN 5712:1993</b>. Em hãy tìm hiểu bảng mã này trên Internet theo gợi ý: Bảng mã có đủ cho tất cả các kí tự tiếng Việt không? Bảng mã có bảo toàn bảng mã ASCII 7 bit không?</p>
+<details class="goi-y"><summary>Gợi ý</summary><p>VSCII là bảng mã 8 bit: giữ 128 kí tự ASCII thì chỉ còn 128 vị trí, không đủ cho 134 kí tự riêng của tiếng Việt. Vì vậy không thể vừa có đủ mọi chữ tiếng Việt vừa giữ nguyên toàn bộ ASCII 7 bit: TCVN 5712 có nhiều bảng (VN1, VN2, VN3); bảng VN3 giữ nguyên phần ASCII 7 bit nhưng thiếu chữ in hoa có dấu (phải dùng phông chữ hoa riêng), bảng VN1 đủ chữ nhưng phải lấy thêm một số vị trí của các kí tự điều khiển trong ASCII 7 bit. Đây là lí do ngày nay dùng Unicode.</p></details>
+<p><b>Vận dụng 2.</b> Phông chữ là hình ảnh của kí tự ứng với mã của kí tự. Không phải phông chữ nào cũng được thiết kế đầy đủ cho tiếng Việt. Em hãy dùng phần mềm soạn thảo gõ một câu tiếng Việt và định dạng với các phông chữ khác nhau để tìm xem ngoài phông Times New Roman còn những phông chữ nào đã thiết kế cho tiếng Việt Unicode.</p>
+<details class="goi-y"><summary>Gợi ý</summary><p>Các phông như Arial, Tahoma, Verdana, Calibri, Cambria, Segoe UI, Roboto… hiển thị đủ tiếng Việt. Với phông chưa thiết kế cho tiếng Việt, các chữ có dấu sẽ hiện thành ô vuông, dấu bị lệch hoặc bị thay bằng phông khác.</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kể tên các kiểu dữ liệu thường gặp trong chương trình tin học phổ thông.</li>
+  <li>Dữ liệu kiểu số và dữ liệu kiểu văn bản thường được xử lí bằng những phép nào?</li>
+  <li>Bảng mã ASCII 7 bit và ASCII mở rộng mã hoá được bao nhiêu kí tự?</li>
+  <li>Kí tự "a" có số thứ tự 97. Mã nhị phân 8 bit của "a" là gì?</li>
+  <li>Vì sao cần bảng mã Unicode? UTF-8 dùng bao nhiêu byte cho một kí tự tiếng Việt?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Văn bản, số, lôgic, đa phương tiện (hình ảnh, âm thanh).</li>
+  <li>Số: tính toán và so sánh. Văn bản: tách, ghép, so sánh.</li>
+  <li>ASCII 7 bit: 2<sup>7</sup> = 128 kí tự; ASCII mở rộng (8 bit): 2<sup>8</sup> = 256 kí tự.</li>
+  <li>97 = 64 + 32 + 1 → <b>01100001</b> (hàng 0110, cột 0001).</li>
+  <li>Bảng mã 1 byte không đủ chỗ cho kí tự của mọi ngôn ngữ; Unicode là bảng mã hợp nhất dùng chung cho mọi quốc gia, cho phép ứng dụng đa ngôn ngữ. UTF-8 dùng từ 1 đến 3 byte cho một kí tự tiếng Việt.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai02.html">← Bài 2. Vai trò của thiết bị thông minh và tin học đối với xã hội</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 3 ›</a>
+  <a href="tin10-bai04.html">Bài 4. Hệ nhị phân và dữ liệu số nguyên →</a>
+</nav>
+</main>
+</body>
+</html>
