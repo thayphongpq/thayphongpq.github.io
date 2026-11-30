@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Hệ nhị phân (hệ đếm cơ số 2) chỉ dùng những chữ số nào?
+*A. 0 và 1
+B. Các chữ số từ 0 đến 9
+C. 1 và 2
+D. 0, 1 và 2
+Lời giải: Hệ nhị phân chỉ dùng hai chữ số là 0 và 1, gọi là các chữ số nhị phân.
+
+Câu 2. Trong biểu diễn số nhị phân, một chữ số ở một hàng có giá trị gấp bao nhiêu lần chính chữ số đó ở hàng liền kề bên phải?
+A. 10 lần
+*B. 2 lần
+C. 8 lần
+D. 16 lần
+Lời giải: Trong hệ nhị phân, một chữ số ở một hàng có giá trị gấp 2 lần chính chữ số đó ở hàng liền kề bên phải (trong hệ thập phân là gấp 10 lần).
+
+Câu 3. Trong một số nhị phân, chữ số 1 ở vị trí thứ k (đếm từ phải sang trái, vị trí bên phải nhất là vị trí thứ 1) mang giá trị nào?
+A. 2 mũ k
+B. 2 nhân k
+*C. 2 mũ (k − 1)
+D. 10 mũ (k − 1)
+Lời giải: Chữ số bên phải nhất (vị trí 1) có giá trị 2 mũ 0 = 1, mỗi hàng sang trái gấp 2 lần, nên chữ số 1 ở vị trí thứ k mang giá trị 2 mũ (k − 1).
+
+Câu 4. Để đổi một số tự nhiên N từ hệ thập phân sang hệ nhị phân, người ta làm như thế nào?
+A. Chia liên tiếp N cho 2, viết các số dư theo thứ tự từ trên xuống
+*B. Chia liên tiếp N cho 2, viết các số dư theo chiều từ dưới lên
+C. Nhân liên tiếp N với 2, viết các phần nguyên từ trên xuống
+D. Chia liên tiếp N cho 10, viết các số dư theo chiều từ dưới lên
+Lời giải: Chia liên tiếp N cho 2 đến khi thương bằng 0; số dư đầu tiên là chữ số bên phải nhất, số dư cuối cùng là chữ số bên trái nhất, nên phải viết các số dư từ dưới lên.
+
+Câu 5. Viết số 21 thành tổng các luỹ thừa của 2, ta được
+*A. 2 mũ 4 + 2 mũ 2 + 2 mũ 0
+B. 2 mũ 4 + 2 mũ 3 + 2 mũ 0
+C. 2 mũ 4 + 2 mũ 1 + 2 mũ 0
+D. 2 mũ 3 + 2 mũ 2 + 2 mũ 1 + 2 mũ 0
+Lời giải: Tách dần các luỹ thừa của 2: 21 − 16 = 5; 5 − 4 = 1; 1 − 1 = 0. Vậy 21 = 16 + 4 + 1 = 2 mũ 4 + 2 mũ 2 + 2 mũ 0. Các phương án khác lần lượt bằng 25, 19 và 15.
+
+Câu 6. Phương pháp dấu phẩy động thường được dùng khi nào?
+A. Chỉ khi biểu diễn các số nguyên dương nhỏ hơn 256
+B. Khi mã hoá các kí tự trong văn bản
+*C. Khi tính toán với các số quá lớn, quá nhỏ hoặc không nguyên (có phần thập phân)
+D. Chỉ khi biểu diễn các số nguyên âm
+Lời giải: Theo SGK, phương pháp dấu phẩy động thường được dùng khi tính toán với các số quá lớn, quá nhỏ hoặc không nguyên.
+
+Câu 7. Trong các cách mã hoá số nguyên có dấu (mã thuận, mã bù 1, mã bù 2), dấu âm được mã hoá như thế nào?
+A. Bằng bit 0 ở vị trí tận cùng bên trái
+*B. Bằng bit 1 ở vị trí tận cùng bên trái
+C. Bằng bit 1 ở vị trí tận cùng bên phải
+D. Bằng bit 0 ở vị trí tận cùng bên phải
+Lời giải: Cả ba cách mã hoá đều dành bit tận cùng bên trái để mã hoá dấu: dấu + là bit 0, dấu − là bit 1.
+
+Câu 8. Mã thuận còn được gọi là
+A. mã đảo
+B. mã bù 2
+*C. mã dấu – lượng
+D. mã nhị phân không dấu
+Lời giải: Theo SGK, mã thuận còn gọi là mã dấu – lượng; mã bù 1 còn gọi là mã đảo.
+
+Câu 9. Theo bảng cộng trong hệ nhị phân, kết quả của phép cộng 1 + 1 là
+A. 2
+B. 0
+C. 11
+*D. 10
+Lời giải: Trong hệ nhị phân không có chữ số 2; 1 + 1 = 10 (tức là ghi 0 và nhớ 1 sang hàng bên trái).
+
+Câu 10. Số 26 trong hệ thập phân được biểu diễn trong hệ nhị phân là
+*A. 11010
+B. 1011
+C. 11100
+D. 11000
+Lời giải: 26 = 16 + 8 + 2 nên 26 = 11010 (hệ nhị phân). Chia liên tiếp cho 2: các số dư 0, 1, 0, 1, 1, viết từ dưới lên được 11010.
+
+Câu 11. Số nhị phân 110011 có giá trị trong hệ thập phân là
+A. 49
+*B. 51
+C. 25
+D. 102
+Lời giải: 110011 = 1 × 32 + 1 × 16 + 0 × 8 + 0 × 4 + 1 × 2 + 1 × 1 = 51.
+
+Câu 12. Số 92 trong hệ thập phân được biểu diễn trong hệ nhị phân là
+A. 11101
+B. 1011010
+*C. 1011100
+D. 1101100
+Lời giải: 92 = 64 + 16 + 8 + 4 nên 92 = 1011100. Phương án 11101 là do viết các số dư từ trên xuống (sai chiều); 1011010 = 90; 1101100 = 108.
+
+Câu 13. Khi cộng hai số nhị phân, ở một hàng có hai bit 1 và còn nhớ 1 từ hàng trước chuyển sang thì ta làm thế nào?
+A. Ghi 0 ở hàng đó và nhớ 1 sang hàng bên trái
+*B. Ghi 1 ở hàng đó và nhớ 1 sang hàng bên trái
+C. Ghi 1 ở hàng đó và không nhớ
+D. Ghi 3 ở hàng đó và không nhớ
+Lời giải: 1 + 1 + 1 = 11 (hệ nhị phân), nên ghi 1 ở hàng tương ứng dưới tổng và nhớ 1 sang hàng tiếp theo bên trái.
+
+Câu 14. Số nguyên không dấu 19 được lưu trong 1 byte (8 bit) của bộ nhớ dưới dạng nào?
+A. 10011000
+*B. 00010011
+C. 11001000
+D. 10010011
+Lời giải: 19 = 10011 (5 bit), bổ sung ba bit 0 vào bên trái cho đủ 8 bit được 00010011.
+
+Câu 15. Để biểu diễn số nguyên không dấu 620 trong máy tính, cần dùng ít nhất bao nhiêu byte?
+A. 1 byte
+*B. 2 byte
+C. 3 byte
+D. 10 byte
+Lời giải: 620 = 1001101100 (hệ nhị phân) có 10 bit, nhiều hơn 8 bit của 1 byte, nên phải dùng 2 byte (16 bit), bổ sung 6 bit 0 vào bên trái.
+
+Câu 16. Thực hiện tính toán trên máy tính luôn theo quy trình nào sau đây?
+*A. Mã hoá dữ liệu (đổi từ hệ thập phân sang hệ nhị phân) → Thực hiện phép tính trong hệ nhị phân → Giải mã kết quả (đổi từ hệ nhị phân sang hệ thập phân)
+B. Thực hiện phép tính trong hệ thập phân → Đổi kết quả sang hệ nhị phân → Lưu vào bộ nhớ
+C. Giải mã dữ liệu → Thực hiện phép tính trong hệ thập phân → Mã hoá kết quả
+D. Mã hoá dữ liệu → Đổi kết quả sang hệ thập phân → Thực hiện phép tính trong hệ thập phân
+Lời giải: Quy trình gồm ba bước: mã hoá dữ liệu (đổi sang hệ nhị phân), thực hiện phép tính trong hệ nhị phân, giải mã kết quả (đổi kết quả về hệ thập phân).
+
+Câu 17. Phát biểu nào sau đây đúng về mã của một số nguyên dương trong ba cách mã hoá mã thuận, mã bù 1 và mã bù 2?
+*A. Mã của số dương giống nhau ở cả ba cách: bit dấu 0, sau đó là biểu diễn nhị phân của số
+B. Mã của số dương ở ba cách đều khác nhau
+C. Mã của số dương có bit tận cùng bên trái là 1
+D. Chỉ mã bù 2 mới biểu diễn được số dương
+Lời giải: Theo SGK, số dương trong cả ba cách mã hoá đều giống nhau: sau bit dấu (bit 0) là biểu diễn nhị phân của số. Chỉ số âm mới có mã khác nhau.
+
+Câu 18. Vì sao có thể coi tính toán số học trong máy tính là ứng dụng của hệ nhị phân?
+A. Vì hệ nhị phân dùng nhiều chữ số hơn hệ thập phân
+B. Vì máy tính đổi mọi số sang hệ thập phân rồi mới tính
+*C. Vì máy tính biểu diễn số trên hệ nhị phân nên cần thực hiện các phép tính số học trực tiếp trên hệ nhị phân
+D. Vì phép tính trong hệ nhị phân khác hoàn toàn phép tính trong hệ thập phân
+Lời giải: Do máy tính biểu diễn số trên hệ nhị phân nên phải tính trực tiếp trên hệ nhị phân; vì vậy tính toán số học trong máy tính là ứng dụng của hệ nhị phân. Các phép tính trong hệ nhị phân tương tự như trong hệ thập phân.
+
+Câu 19. Kết quả của phép cộng hai số nhị phân 10111 + 1101 là
+*A. 100100
+B. 110100
+C. 100000
+D. 11010
+Lời giải: 10111 = 23, 1101 = 13; 23 + 13 = 36 = 100100. Cộng từ phải sang trái: 1 + 1 = 10 ghi 0 nhớ 1; 1 + 0 + 1 = 10 ghi 0 nhớ 1; 1 + 1 + 1 = 11 ghi 1 nhớ 1; 0 + 1 + 1 = 10 ghi 0 nhớ 1; 1 + 1 = 10 ghi 0 nhớ 1; cuối cùng ghi 1.
+
+Câu 20. Kết quả của phép nhân hai số nhị phân 1011 × 101 là
+A. 1011101
+*B. 110111
+C. 111011
+D. 110011
+Lời giải: Tích riêng: 1011 (nhân với 1), 0000 lùi 1 hàng, 1011 lùi 2 hàng; cộng lại: 1011 + 101100 = 110111. Kiểm tra: 11 × 5 = 55 = 110111.
+
+Câu 21. Số 155 trong hệ thập phân được biểu diễn trong hệ nhị phân là
+*A. 10011011
+B. 11011001
+C. 10011101
+D. 10111011
+Lời giải: 155 = 128 + 16 + 8 + 2 + 1 nên 155 = 10011011. Phương án 11011001 là viết số dư sai chiều (= 217); 10011101 = 157; 10111011 = 187.
+
+Câu 22. Với 8 bit, mã thuận của một số âm chỉ khác mã của số dương tương ứng ở bit dấu. Mã thuận của số −12 là
+A. 00001100
+*B. 10001100
+C. 11110011
+D. 11110100
+Lời giải: 12 = 1100, viết đủ 8 bit là 00001100; số âm có bit dấu (bit tận cùng bên trái) là 1, nên mã thuận của −12 là 10001100. (11110011 và 11110100 lần lượt là mã bù 1 và mã bù 2 của −12.)
+
+Câu 23. Đổi 45 và 30 sang hệ nhị phân được 101101 và 11110. Kết quả phép cộng 101101 + 11110 trong hệ nhị phân là
+*A. 1001011
+B. 1001101
+C. 1101011
+D. 1000111
+Lời giải: 101101 + 11110 = 1001011; giải mã: 1001011 = 64 + 8 + 2 + 1 = 75 = 45 + 30.
+
+Câu 24. Số nguyên không dấu lớn nhất có thể lưu trong 1 byte (8 bit) có giá trị trong hệ thập phân là
+A. 256
+*B. 255
+C. 128
+D. 127
+Lời giải: Số lớn nhất là 11111111 = 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một bạn đổi số 37 từ hệ thập phân sang hệ nhị phân bằng cách chia liên tiếp cho 2 đến khi thương bằng 0.
+a) Số dư của lần chia đầu tiên (37 chia cho 2) là 1. (Đ)
+b) Có tất cả 6 lần chia, thu được 6 số dư. (Đ)
+c) Số 37 trong hệ nhị phân là 101001. (S)
+d) Để lưu số nguyên không dấu 37 trong máy tính cần ít nhất 2 byte. (S)
+Lời giải: 37 : 2 = 18 dư 1; 18 : 2 = 9 dư 0; 9 : 2 = 4 dư 1; 4 : 2 = 2 dư 0; 2 : 2 = 1 dư 0; 1 : 2 = 0 dư 1. Có 6 số dư 1, 0, 1, 0, 0, 1; viết từ dưới lên được 100101. Số 101001 là do viết sai chiều (101001 = 41). 100101 chỉ có 6 bit nên chỉ cần 1 byte.
+
+Câu 2. Cho hai số nhị phân A = 10110 và B = 1011.
+a) Giá trị của A trong hệ thập phân là 22. (Đ)
+b) A + B = 100001 (hệ nhị phân). (Đ)
+c) A × B = 11110100 (hệ nhị phân). (S)
+d) Khi cộng A + B, ở hàng bên phải nhất ta được 1 và không có nhớ. (Đ)
+Lời giải: A = 16 + 4 + 2 = 22, B = 11. A + B = 33 = 100001. A × B = 22 × 11 = 242 = 11110010, còn 11110100 = 244. Hàng bên phải nhất: 0 + 1 = 1, không nhớ.
+
+Câu 3. Xét cách mã hoá số nguyên có dấu bằng 8 bit. Biết rằng: mã thuận của số âm chỉ khác mã của số dương tương ứng ở bit dấu; mã bù 1 của số âm có được bằng cách đảo tất cả các bit (0 thành 1, 1 thành 0) của mã số dương tương ứng.
+a) Biểu diễn nhị phân 8 bit của số 25 là 00011001. (Đ)
+b) Mã thuận của −25 là 10011001. (Đ)
+c) Mã bù 1 của −25 là 11100111. (S)
+d) Mã của −25 giống nhau ở cả ba cách mã hoá mã thuận, mã bù 1 và mã bù 2. (S)
+Lời giải: 25 = 11001, viết đủ 8 bit là 00011001. Mã thuận của −25: đổi bit dấu (bit tận cùng bên trái) thành 1 → 10011001. Mã bù 1: đảo các bit của 00011001 → 11100110 (11100111 là mã bù 2). Đối với số âm, ba cách mã hoá cho mã khác nhau.
+
+Câu 4. Xét phép nhân 13 × 6 thực hiện trong hệ nhị phân.
+a) Đổi sang hệ nhị phân, 13 là 1101 và 6 là 110. (Đ)
+b) Kết quả phép nhân 1101 × 110 trong hệ nhị phân là 1001110. (Đ)
+c) Đổi 1001110 sang hệ thập phân được 76. (S)
+d) Khi đặt tính 1101 × 110, tích riêng ứng với chữ số 0 bên phải nhất của 110 là 0000. (Đ)
+Lời giải: 13 = 1101, 6 = 110. Tích riêng: 0000; 1101 lùi 1 hàng; 1101 lùi 2 hàng; cộng lại được 1001110. Giải mã: 1001110 = 64 + 8 + 4 + 2 = 78 = 13 × 6, không phải 76.
