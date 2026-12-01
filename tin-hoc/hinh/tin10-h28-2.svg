@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 470" width="520" height="470" font-family="Segoe UI, Arial, sans-serif">
+  <title>Minh hoạ: đọc biến ngoài hàm, gán trong hàm không có global và gán trong hàm có global</title>
+  <rect width="520" height="470" fill="#fbf8f1"/>
+  <!-- Panel 1: đọc -->
+  <rect x="12" y="12" width="496" height="124" rx="10" fill="#fff" stroke="#e3dccd" stroke-width="1.5"/>
+  <text x="26" y="34" font-size="14" font-weight="700" fill="#0b7a75">1. Trong hàm chỉ đọc biến N (Ví dụ 2)</text>
+  <rect x="24" y="44" width="236" height="82" rx="6" fill="#10263a"/>
+  <g font-size="14" font-family="Consolas, monospace" fill="#e8f1f8">
+    <text x="34" y="64">def f(a, b):</text>
+    <text x="65" y="82">return a + b + N</text>
+    <text x="34" y="100">N = 10</text>
+    <text x="34" y="118">f(1, 2)  → 13</text>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="274" y="68">Hàm chỉ đọc giá trị của N,</text>
+    <text x="274" y="88">không gán cho N.</text>
+    <text x="274" y="112" fill="#0b7a75" font-weight="700">→ Dùng được N = 10 của</text>
+    <text x="289" y="128" fill="#0b7a75" font-weight="700">chương trình chính.</text>
+  </g>
+  <!-- Panel 2: gán, không global -->
+  <rect x="12" y="146" width="496" height="142" rx="10" fill="#fff" stroke="#e3dccd" stroke-width="1.5"/>
+  <text x="26" y="168" font-size="14" font-weight="700" fill="#b45309">2. Gán t trong hàm, không có global (Ví dụ 1)</text>
+  <rect x="24" y="178" width="236" height="100" rx="6" fill="#10263a"/>
+  <g font-size="14" font-family="Consolas, monospace" fill="#e8f1f8">
+    <text x="34" y="198">def f(n):</text>
+    <text x="65" y="216">t = n + 1</text>
+    <text x="65" y="234">return t</text>
+    <text x="34" y="252">t = 10</text>
+    <text x="34" y="270">f(5)  → 6</text>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="274" y="202">Lệnh t = n + 1 trong hàm tạo</text>
+    <text x="274" y="222">biến t cục bộ mới (bằng 6).</text>
+    <text x="274" y="252" fill="#b45309" font-weight="700">→ Biến t của chương trình chính</text>
+    <text x="289" y="270" fill="#b45309" font-weight="700">không đổi, vẫn là 10.</text>
+  </g>
+  <!-- Panel 3: global -->
+  <rect x="12" y="298" width="496" height="160" rx="10" fill="#fff" stroke="#e3dccd" stroke-width="1.5"/>
+  <text x="26" y="320" font-size="14" font-weight="700" fill="#b42318">3. Gán t trong hàm, có global t (Lưu ý)</text>
+  <rect x="24" y="330" width="236" height="118" rx="6" fill="#10263a"/>
+  <g font-size="14" font-family="Consolas, monospace" fill="#e8f1f8">
+    <text x="34" y="350">def f(n):</text>
+    <text x="65" y="368" fill="#ffd27a">global t</text>
+    <text x="65" y="386">t = 2*n + 1</text>
+    <text x="65" y="404">return t</text>
+    <text x="34" y="422">t = 10</text>
+    <text x="34" y="440">f(1)  → 3</text>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="274" y="356">global t: t trong hàm chính là</text>
+    <text x="274" y="376">biến t của chương trình chính.</text>
+    <text x="274" y="410" fill="#b42318" font-weight="700">→ Lệnh gán làm t của chương</text>
+    <text x="289" y="428" fill="#b42318" font-weight="700">trình chính đổi từ 10 thành 3.</text>
+  </g>
+</svg>

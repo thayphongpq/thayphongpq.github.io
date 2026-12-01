@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 200" width="520" height="200" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 29.1. Chương trình nhận dữ liệu vào (Input), xử lí và đưa ra kết quả (Output)</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f2d6b"/></marker>
+  </defs>
+  <rect width="520" height="200" fill="#fbf8f1"/>
+  <rect x="20" y="22" width="480" height="156" rx="12" fill="#e3f2f8"/>
+  <!-- khối chương trình -->
+  <rect x="175" y="55" width="170" height="85" fill="#27b6dc"/>
+  <text x="260" y="104" font-size="20" font-weight="700" fill="#c4161c" text-anchor="middle">Chương trình</text>
+  <!-- mũi tên vào -->
+  <line x1="40" y1="112" x2="168" y2="112" stroke="#1f2d6b" stroke-width="7" marker-end="url(#mt)"/>
+  <text x="95" y="98" font-size="16" fill="#17283b" text-anchor="middle">Input</text>
+  <!-- mũi tên ra -->
+  <line x1="345" y1="112" x2="473" y2="112" stroke="#1f2d6b" stroke-width="7" marker-end="url(#mt)"/>
+  <text x="400" y="98" font-size="16" fill="#17283b" text-anchor="middle">Output</text>
+</svg>

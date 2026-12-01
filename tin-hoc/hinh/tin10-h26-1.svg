@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 380" width="520" height="380" font-family="Segoe UI, Arial, sans-serif">
+  <title>Minh hoạ: các thành phần của khai báo hàm và lệnh gọi hàm</title>
+  <defs>
+    <marker id="mx" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5b6877"/></marker>
+    <marker id="mc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b45309"/></marker>
+  </defs>
+  <rect width="520" height="380" fill="#fbf8f1"/>
+  <text x="20" y="26" font-size="15" font-weight="700" fill="#0b7a75">Khai báo hàm</text>
+
+  <!-- nhãn phía trên -->
+  <text x="112" y="62" font-size="13" fill="#b42318" text-anchor="middle">Từ khoá</text>
+  <line x1="122" y1="67" x2="152" y2="112" stroke="#b42318" stroke-width="1.5"/>
+  <text x="206" y="86" font-size="13" fill="#0b7a75" text-anchor="middle">Tên hàm</text>
+  <line x1="206" y1="91" x2="206" y2="112" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="300" y="62" font-size="13" fill="#b45309" text-anchor="middle">Tham số</text>
+  <line x1="292" y1="67" x2="246" y2="112" stroke="#b45309" stroke-width="1.5"/>
+
+  <!-- khối mã khai báo -->
+  <rect x="120" y="108" width="270" height="92" rx="8" fill="#10263a"/>
+  <g font-size="20" font-family="Consolas, 'Courier New', monospace">
+    <text x="140" y="140" fill="#ff9e8a" font-weight="700">def</text>
+    <text x="190" y="140" fill="#7fe0d6">inc</text>
+    <text x="226" y="140" fill="#e8f1f8">(</text>
+    <text x="238" y="140" fill="#ffc46b">n</text>
+    <text x="250" y="140" fill="#e8f1f8">)</text>
+    <text x="262" y="140" fill="#ffffff" font-weight="700">:</text>
+    <text x="190" y="178" fill="#ff9e8a" font-weight="700">return</text>
+    <text x="274" y="178" fill="#e8f1f8">n+1</text>
+  </g>
+  <!-- mũi tên lùi vào -->
+  <line x1="142" y1="171" x2="186" y2="171" stroke="#9aa7b1" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#mx)"/>
+
+  <!-- nhãn bên phải: dấu hai chấm -->
+  <line x1="398" y1="133" x2="276" y2="133" stroke="#5b6877" stroke-width="1.5" marker-end="url(#mx)"/>
+  <text x="404" y="130" font-size="13" fill="#17283b">Dấu hai chấm</text>
+  <text x="404" y="147" font-size="13" fill="#17283b">cuối dòng def</text>
+
+  <!-- nhãn bên trái: khối lệnh -->
+  <text x="112" y="168" font-size="13" fill="#17283b" text-anchor="end">Khối lệnh:</text>
+  <text x="112" y="185" font-size="13" fill="#17283b" text-anchor="end">viết lùi vào</text>
+
+  <!-- nhãn dưới: return -->
+  <line x1="226" y1="200" x2="226" y2="218" stroke="#b42318" stroke-width="1.5"/>
+  <text x="226" y="234" font-size="13" fill="#17283b" text-anchor="middle">return: kết thúc hàm và trả lại giá trị n+1</text>
+
+  <!-- lệnh gọi hàm -->
+  <line x1="20" y1="252" x2="500" y2="252" stroke="#e3dccd" stroke-width="1.5"/>
+  <text x="20" y="276" font-size="15" font-weight="700" fill="#0b7a75">Lệnh gọi hàm</text>
+  <rect x="120" y="288" width="120" height="44" rx="8" fill="#10263a"/>
+  <g font-size="20" font-family="Consolas, 'Courier New', monospace">
+    <text x="140" y="317" fill="#7fe0d6">inc</text>
+    <text x="176" y="317" fill="#e8f1f8">(</text>
+    <text x="188" y="317" fill="#ffc46b">3</text>
+    <text x="200" y="317" fill="#e8f1f8">)</text>
+  </g>
+  <line x1="246" y1="310" x2="300" y2="310" stroke="#b45309" stroke-width="2" marker-end="url(#mc)"/>
+  <rect x="304" y="292" width="40" height="36" rx="6" fill="#fff4e5" stroke="#b45309" stroke-width="1.5"/>
+  <text x="324" y="317" font-size="20" font-family="Consolas, 'Courier New', monospace" fill="#17283b" text-anchor="middle">4</text>
+  <text x="354" y="306" font-size="13" fill="#b45309">giá trị</text>
+  <text x="354" y="323" font-size="13" fill="#b45309">trả lại</text>
+  <text x="157" y="352" font-size="13" fill="#0b7a75" text-anchor="middle">tên hàm</text>
+  <line x1="157" y1="339" x2="157" y2="334" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="194" y="366" font-size="13" fill="#b45309" text-anchor="start">tham số: n nhận giá trị 3</text>
+  <line x1="194" y1="355" x2="194" y2="334" stroke="#b45309" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 430" width="520" height="430" font-family="Segoe UI, Arial, sans-serif">
+  <title>Minh hoạ: ba loại lỗi chương trình Python (cú pháp, ngoại lệ, lôgic)</title>
+  <rect width="520" height="430" fill="#fbf8f1"/>
+  <text x="260" y="28" font-size="16" font-weight="700" fill="#17283b" text-anchor="middle">Ba loại lỗi chương trình Python</text>
+
+  <!-- 1. Lỗi cú pháp -->
+  <rect x="16" y="44" width="488" height="118" rx="10" fill="#fff1f0" stroke="#b42318" stroke-width="1.5"/>
+  <text x="32" y="68" font-size="15" font-weight="700" fill="#b42318">1. Lỗi cú pháp</text>
+  <text x="490" y="68" font-size="13" font-weight="700" fill="#b42318" text-anchor="end">Chương trình không chạy</text>
+  <g font-size="13" fill="#17283b">
+    <text x="32" y="90">Lệnh viết sai cú pháp hoặc sai cấu trúc ngôn ngữ Python.</text>
+    <text x="32" y="110">Phát hiện ngay khi bắt đầu chạy, chưa lệnh nào được thực hiện.</text>
+    <text x="32" y="130">Mã lỗi: <tspan font-family="Consolas, monospace">SyntaxError, IndentationError</tspan></text>
+    <text x="32" y="150">Ví dụ: <tspan font-family="Consolas, monospace">while True print("Hello")</tspan></text>
+  </g>
+
+  <!-- 2. Lỗi ngoại lệ -->
+  <rect x="16" y="172" width="488" height="118" rx="10" fill="#fff4e5" stroke="#b45309" stroke-width="1.5"/>
+  <text x="32" y="196" font-size="15" font-weight="700" fill="#b45309">2. Lỗi ngoại lệ (Runtime)</text>
+  <text x="490" y="196" font-size="13" font-weight="700" fill="#b45309" text-anchor="end">Dừng giữa chừng</text>
+  <g font-size="13" fill="#17283b">
+    <text x="32" y="218">Một lệnh không thực hiện được khi chương trình đang chạy.</text>
+    <text x="32" y="238">Các lệnh phía trước vẫn chạy; chương trình dừng tại lệnh lỗi.</text>
+    <text x="32" y="258">Mã lỗi: <tspan font-family="Consolas, monospace">ValueError, IndexError, ZeroDivisionError…</tspan></text>
+    <text x="32" y="278">Ví dụ: <tspan font-family="Consolas, monospace">int("1.5")</tspan> → <tspan font-family="Consolas, monospace">ValueError</tspan></text>
+  </g>
+
+  <!-- 3. Lỗi lôgic -->
+  <rect x="16" y="300" width="488" height="118" rx="10" fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="32" y="324" font-size="15" font-weight="700" fill="#0b7a75">3. Lỗi lôgic</text>
+  <text x="490" y="324" font-size="13" font-weight="700" fill="#0b7a75" text-anchor="end">Chạy hết nhưng kết quả sai</text>
+  <g font-size="13" fill="#17283b">
+    <text x="32" y="346">Chương trình chạy hết, không báo lỗi gì.</text>
+    <text x="32" y="366">Kết quả đưa ra sai so với yêu cầu bài toán.</text>
+    <text x="32" y="386">Không có mã lỗi: phải tự so sánh với kết quả đúng.</text>
+    <text x="32" y="406">Ví dụ: tính 1 + 2 + 3 bằng <tspan font-family="Consolas, monospace">range(3)</tspan>, máy in ra 3 (đúng là 6).</text>
+  </g>
+</svg>

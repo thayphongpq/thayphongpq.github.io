@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 376" width="520" height="376" font-family="Segoe UI, Arial, sans-serif">
+  <title>Thêm biến k và lệnh print() để in các giá trị trung gian k, m, n</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1d6fb8"/></marker>
+  </defs>
+  <rect width="520" height="376" fill="#fbf8f1"/>
+  <rect x="10" y="12" width="500" height="324" rx="6" fill="#fff" stroke="#9cc3e0"/>
+  <!-- tô sáng các dòng thêm vào -->
+  <g fill="#fff4e5">
+    <rect x="11" y="91" width="498" height="24"/>
+    <rect x="11" y="139" width="498" height="24"/>
+    <rect x="11" y="163" width="498" height="24"/>
+    <rect x="11" y="283" width="498" height="24"/>
+  </g>
+  <g font-size="14" fill="#17283b" font-family="Consolas, Courier New, monospace">
+    <text x="20" y="36" fill="#6b7280"># Tính ƯCLN của m, n</text>
+    <text x="20" y="60">m = <tspan fill="#a21caf">int</tspan>(<tspan fill="#a21caf">input</tspan>(<tspan fill="#15803d">"Nhập số tự nhiên m: "</tspan>))</text>
+    <text x="20" y="84">n = <tspan fill="#a21caf">int</tspan>(<tspan fill="#a21caf">input</tspan>(<tspan fill="#15803d">"Nhập số tự nhiên n: "</tspan>))</text>
+    <text x="20" y="108">k = 0</text>
+    <text x="20" y="132"><tspan font-weight="700" fill="#1f3a5f">while</tspan> m!= n:</text>
+    <text x="51" y="156">k = k + 1</text>
+    <text x="51" y="180"><tspan fill="#a21caf">print</tspan>(<tspan fill="#15803d">"Vòng lặp"</tspan>,k,<tspan fill="#15803d">":"</tspan>, m, n)</text>
+    <text x="51" y="204"><tspan font-weight="700" fill="#1f3a5f">if</tspan> m &lt; n:</text>
+    <text x="82" y="228">n = n - m</text>
+    <text x="51" y="252"><tspan font-weight="700" fill="#1f3a5f">else</tspan>:</text>
+    <text x="82" y="276">m = m - n</text>
+    <text x="20" y="300"><tspan fill="#a21caf">print</tspan>(<tspan fill="#15803d">"Kết thúc vòng lặp:"</tspan>, m, n)</text>
+    <text x="20" y="324"><tspan fill="#a21caf">print</tspan>(<tspan fill="#15803d">"Đáp số:"</tspan>,m)</text>
+  </g>
+  <!-- mũi tên chú thích -->
+  <g stroke="#1d6fb8" stroke-width="2" fill="none" marker-end="url(#mt)">
+    <line x1="322" y1="106" x2="72" y2="103"/>
+    <line x1="322" y1="118" x2="132" y2="151"/>
+    <line x1="322" y1="132" x2="292" y2="172"/>
+  </g>
+  <g font-size="13" fill="#1d6fb8">
+    <text x="332" y="102">Bổ sung thêm biến k và</text>
+    <text x="332" y="120">hai lệnh print() để in các</text>
+    <text x="332" y="138">giá trị trung gian k, m, n.</text>
+  </g>
+  <rect x="14" y="348" width="16" height="14" fill="#fff4e5" stroke="#e8c48f"/>
+  <text x="38" y="360" font-size="13" fill="#17283b">Các dòng tô màu là lệnh mới thêm vào chương trình ban đầu.</text>
+</svg>

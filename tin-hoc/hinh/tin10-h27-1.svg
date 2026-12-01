@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 262" width="520" height="262" font-family="Segoe UI, Arial, sans-serif">
+  <title>Tham số và đối số của hàm f_sum</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker>
+    <marker id="mc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b45309"/></marker>
+  </defs>
+  <rect width="520" height="262" fill="#fbf8f1"/>
+  <!-- nhãn -->
+  <text x="190" y="28" font-size="15" font-weight="700" fill="#0b7a75" text-anchor="middle">Tham số</text>
+  <text x="440" y="28" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle">Đối số</text>
+  <!-- ô trái: định nghĩa hàm -->
+  <rect x="12" y="52" width="240" height="100" rx="6" fill="#fff" stroke="#9aa7b1"/>
+  <rect x="121" y="64" width="60" height="22" rx="4" fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5"/>
+  <path d="M160 34 H155 V62" fill="none" stroke="#0b7a75" stroke-width="2" marker-end="url(#mt)"/>
+  <g font-size="14" font-family="Consolas, monospace" fill="#17283b">
+    <text x="22" y="80">&gt;&gt;&gt; def f_sum</text>
+    <text x="125" y="80">(a,b,c)</text>
+    <text x="182" y="80">:</text>
+    <text x="84" y="106">return a+b+c</text>
+  </g>
+  <!-- vạch ngăn -->
+  <line x1="260" y1="52" x2="260" y2="152" stroke="#17283b" stroke-width="2"/>
+  <!-- ô phải: gọi hàm -->
+  <rect x="268" y="52" width="240" height="100" rx="6" fill="#fff" stroke="#9aa7b1"/>
+  <rect x="347" y="90" width="70" height="22" rx="4" fill="#fff4e5" stroke="#b45309" stroke-width="1.5"/>
+  <path d="M410 34 H392 V88" fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#mc)"/>
+  <g font-size="14" font-family="Consolas, monospace" fill="#17283b">
+    <text x="278" y="80">&gt;&gt;&gt; x,y = 5,3</text>
+    <text x="278" y="106">&gt;&gt;&gt; f_sum</text>
+    <text x="351" y="106">(10,x,y)</text>
+    <text x="278" y="132">18</text>
+  </g>
+  <!-- giải thích -->
+  <g font-size="13" fill="#17283b" text-anchor="middle">
+    <text x="132" y="176">Tham số: tên biến ghi trong ngoặc</text>
+    <text x="132" y="194">khi định nghĩa hàm (sau def)</text>
+    <text x="388" y="176">Đối số: giá trị, biến truyền vào</text>
+    <text x="388" y="194">khi gọi hàm</text>
+  </g>
+  <rect x="40" y="210" width="440" height="40" rx="8" fill="#eef0fb" stroke="#9aa7b1"/>
+  <text x="260" y="235" font-size="14" fill="#17283b" text-anchor="middle">a = 10, b = x = 5, c = y = 3  →  a + b + c = 18</text>
+</svg>

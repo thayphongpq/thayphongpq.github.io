@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 232" width="520" height="232" font-family="Segoe UI, Arial, sans-serif">
+  <title>Kết quả chạy chương trình có in giá trị trung gian với m = 20, n = 16</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1d6fb8"/></marker>
+  </defs>
+  <rect width="520" height="232" fill="#fbf8f1"/>
+  <rect x="10" y="12" width="500" height="208" rx="6" fill="#fff" stroke="#9cc3e0"/>
+  <g font-size="14" fill="#17283b" font-family="Consolas, Courier New, monospace">
+    <text x="20" y="36">Nhập số tự nhiên m: 20</text>
+    <text x="20" y="60">Nhập số tự nhiên n: 16</text>
+    <text x="20" y="84">Vòng lặp 1 : 20 16</text>
+    <text x="20" y="108">Vòng lặp 2 : 4 16</text>
+    <text x="20" y="132">Vòng lặp 3 : 4 12</text>
+    <text x="20" y="156">Vòng lặp 4 : 4 8</text>
+    <text x="20" y="180">Kết thúc vòng lặp: 4 4</text>
+    <text x="20" y="204">Đáp số: 4</text>
+  </g>
+  <!-- ngoặc gom các dòng Vòng lặp -->
+  <path d="M182 70 h8 v92 h-8" fill="none" stroke="#1d6fb8" stroke-width="2"/>
+  <line x1="246" y1="116" x2="196" y2="116" stroke="#1d6fb8" stroke-width="2" marker-end="url(#mt)"/>
+  <g font-size="13" fill="#1d6fb8">
+    <text x="252" y="76">Quan sát sự thay đổi của giá trị</text>
+    <text x="252" y="94">các biến k, m, n trong quá trình</text>
+    <text x="252" y="112">thực hiện chương trình để phát</text>
+    <text x="252" y="130">hiện lỗi (nếu có), đồng thời hiểu</text>
+    <text x="252" y="148">được lỗi này và tìm cách sửa lỗi.</text>
+  </g>
+</svg>
