@@ -1,0 +1,380 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong chương trình kiểm tra số nguyên tố và phân tích số tự nhiên n ra thừa số nguyên tố, danh sách NT dùng để lưu gì?
+A. Các số nguyên tố nhỏ hơn n
+*B. Các thừa số nguyên tố của n (một thừa số có thể xuất hiện nhiều lần)
+C. Tất cả các ước số của n
+D. Các số đã nhập từ bàn phím
+Lời giải: Mỗi khi tìm được ước nguyên tố k của m, lệnh NT.append(k) đưa k vào danh sách NT, rồi chia m cho k. Một thừa số có thể được đưa vào nhiều lần, ví dụ 100 = 2 x 2 x 5 x 5.
+
+Câu 2. Khi chạy chương trình bằng trình gỡ lỗi (debug), "điểm dừng" (breakpoint) là
+A. lệnh cuối cùng của chương trình.
+B. dòng lệnh bị lỗi mà Python tự đánh dấu.
+*C. vị trí do người lập trình đặt, chương trình chạy đến đó thì tạm dừng lại.
+D. lệnh kết thúc vòng lặp while.
+Lời giải: Người lập trình đặt điểm dừng tại một dòng lệnh; khi chạy ở chế độ gỡ lỗi, chương trình dừng lại trước dòng đó để người dùng quan sát các biến rồi cho chạy tiếp.
+
+Câu 3. Trong cấu trúc if ... elif ... else, nhóm lệnh sau else được thực hiện khi nào?
+A. Khi điều kiện sau if đúng
+B. Khi điều kiện sau elif đúng
+C. Luôn được thực hiện sau cùng
+*D. Khi tất cả các điều kiện sau if và elif đều sai
+Lời giải: Python xét các điều kiện từ trên xuống, gặp điều kiện đúng đầu tiên thì làm nhóm lệnh tương ứng và bỏ qua phần còn lại; nhóm lệnh sau else chỉ được làm khi mọi điều kiện đều sai.
+
+Câu 4. Trong Python, phép toán nào cho phần nguyên của phép chia hai số nguyên?
+A. `/`
+B. `**`
+C. `%`
+*D. `//`
+Lời giải: Phép // là chia lấy phần nguyên; / là chia cho kết quả số thực; % là chia lấy phần dư; ** là luỹ thừa.
+
+Câu 5. Trong chương trình giải phương trình bậc hai, để tính căn bậc hai của số x (x ≥ 0) mà không dùng thư viện, có thể viết
+A. `x**2`
+B. `x*0.5`
+*C. `x**0.5`
+D. `x//2`
+Lời giải: Căn bậc hai của x bằng x mũ 0,5, viết trong Python là x**0.5. x**2 là bình phương, x*0.5 là một nửa của x.
+
+Câu 6. Số nào sau đây là hợp số?
+A. 2
+B. 13
+*C. 51
+D. 29
+Lời giải: 51 = 3 x 17 nên ngoài 1 và 51 còn có ước 3, 17: 51 là hợp số. 2, 13, 29 chỉ có hai ước là 1 và chính nó nên là số nguyên tố.
+
+Câu 7. Biểu thức `17 % 5` có giá trị bằng bao nhiêu?
+A. 3
+B. 3.4
+C. 5
+*D. 2
+Lời giải: 17 = 5 x 3 + 2 nên phần dư của 17 chia 5 là 2.
+
+Câu 8. Cho NT là một danh sách. Lệnh `NT.append(k)` có tác dụng gì?
+*A. Thêm phần tử k vào cuối danh sách NT
+B. Xoá phần tử k khỏi danh sách NT
+C. Thêm phần tử k vào đầu danh sách NT
+D. Cho biết k có trong danh sách NT hay không
+Lời giải: Lệnh append() thêm một phần tử vào cuối danh sách.
+
+Câu 9. Không dùng trình gỡ lỗi, cách đơn giản để theo dõi giá trị các biến sau mỗi vòng lặp là
+A. xoá bớt các lệnh trong vòng lặp.
+B. đổi tên các biến cho ngắn hơn.
+C. chạy lại chương trình nhiều lần với cùng một dữ liệu.
+*D. thêm lệnh print() in giá trị các biến vào trong thân vòng lặp.
+Lời giải: Bổ sung lệnh print() in các giá trị trung gian vào giữa các lệnh là cách gỡ lỗi đơn giản, thay cho việc đặt điểm dừng.
+
+Câu 10. Cho đoạn chương trình sau, người dùng nhập n = 100:
+```python
+n = int(input())
+m = n
+k = 2
+NT = []
+while m > 1:
+    while m % k != 0:
+        k = k + 1
+    NT.append(k)
+    m = m // k
+```
+Đặt điểm dừng tại lệnh `m = m // k` (chương trình dừng trước khi thực hiện lệnh này). Ở lần dừng thứ ba, giá trị của k và m là
+A. k = 2, m = 50
+*B. k = 5, m = 25
+C. k = 5, m = 5
+D. k = 2, m = 25
+Lời giải: Các lần dừng: (k = 2, m = 100), (k = 2, m = 50), (k = 5, m = 25), (k = 5, m = 5). Lần dừng thứ ba có k = 5, m = 25 (m chưa bị chia vì lệnh m = m // k chưa thực hiện).
+
+Câu 11. Cho đoạn chương trình sau:
+```python
+n = 1
+m = n
+k = 2
+NT = []
+while m > 1:
+    while m % k != 0:
+        k = k + 1
+    NT.append(k)
+    m = m // k
+print(NT)
+```
+Chương trình in ra kết quả nào?
+*A. []
+B. [1]
+C. [2]
+D. [1, 1]
+Lời giải: m = 1 nên điều kiện m > 1 sai ngay từ đầu, thân vòng lặp không thực hiện lần nào; NT vẫn là danh sách rỗng.
+
+Câu 12. Sau khi phân tích số tự nhiên n > 1 thành thừa số nguyên tố và lưu các thừa số vào danh sách NT (mỗi thừa số xuất hiện bao nhiêu lần thì lưu bấy nhiêu lần), điều kiện `len(NT) == 1` đúng khi và chỉ khi
+A. n là hợp số.
+B. n là số chẵn.
+*C. n là số nguyên tố.
+D. n là số chính phương.
+Lời giải: Nếu n là số nguyên tố thì ước nguyên tố nhỏ nhất của n là chính n, NT = [n] có đúng 1 phần tử. Nếu n là hợp số thì n là tích của ít nhất hai thừa số nguyên tố nên NT có từ 2 phần tử trở lên.
+
+Câu 13. Cho đoạn chương trình sau:
+```python
+if n > 0:
+    print("dương")
+else:
+    if n == 0:
+        print("không")
+    else:
+        print("âm")
+```
+Khi viết gọn đoạn chương trình trên bằng cấu trúc if ... elif ... else (giữ nguyên tác dụng), dòng thứ ba của đoạn viết gọn là
+A. `else if n == 0:`
+*B. `elif n == 0:`
+C. `else n == 0:`
+D. `if n == 0:`
+Lời giải: Phần else chứa lệnh if lồng bên trong được gộp thành một dòng elif n == 0: (Python không có cách viết else if). Đoạn viết gọn: if n > 0: / print("dương") / elif n == 0: / print("không") / else: / print("âm").
+
+Câu 14. Cho đoạn chương trình sau:
+```python
+x = 15
+if x % 3 == 0:
+    print("ba")
+elif x % 5 == 0:
+    print("năm")
+else:
+    print("khác")
+```
+Chương trình in ra kết quả nào?
+*A. ba
+B. năm
+C. ba và năm (trên hai dòng)
+D. khác
+Lời giải: 15 % 3 == 0 đúng nên in ba. Điều kiện đầu đã đúng nên phần elif và else bị bỏ qua, dù 15 cũng chia hết cho 5.
+
+Câu 15. Cho chương trình giải phương trình ax² + bx + c = 0 sau:
+```python
+def GiaiPT1(b, c):
+    if b != 0:
+        print("Một nghiệm:", -c / b)
+    elif c == 0:
+        print("Vô số nghiệm")
+    else:
+        print("Vô nghiệm")
+
+def GiaiPT2(a, b, c):
+    if a == 0:
+        GiaiPT1(b, c)
+    else:
+        print("Giải phương trình bậc hai")
+```
+Hàm GiaiPT1 được gọi khi nào?
+A. Khi delta bằng 0
+B. Khi b bằng 0
+*C. Khi a bằng 0
+D. Khi c bằng 0
+Lời giải: Trong hàm GiaiPT2, nếu a == 0 thì phương trình trở thành bx + c = 0 và hàm GiaiPT1(b, c) được gọi để giải phương trình bậc nhất.
+
+Câu 16. Cho đoạn chương trình sau:
+```python
+a = float(input())
+while a <= 0:
+    print("Nhập sai, số a phải lớn hơn 0. Hãy nhập lại")
+    a = float(input())
+print("Số đã nhập:", a)
+```
+Người dùng lần lượt nhập -2, 0, 3 (mỗi số trên một dòng). Thông báo "Nhập sai, số a phải lớn hơn 0. Hãy nhập lại" được in ra mấy lần?
+A. 1 lần
+*B. 2 lần
+C. 3 lần
+D. 0 lần
+Lời giải: a = -2 ≤ 0: in thông báo, nhập lại; a = 0 ≤ 0: in thông báo, nhập lại; a = 3 > 0: thoát vòng lặp. Thông báo được in 2 lần (số 0 cũng bị coi là nhập sai vì điều kiện là a <= 0).
+
+Câu 17. Hai lệnh `print(n, "=", end=" ")` và `print(n, "=")` khác nhau ở điểm nào?
+A. Lệnh có end=" " không in ra n.
+B. Lệnh có end=" " in thêm dấu cách vào giữa n và "=".
+C. Hai lệnh hoàn toàn giống nhau.
+*D. Lệnh có end=" " in xong thì không xuống dòng mà in thêm một dấu cách, lệnh in tiếp theo sẽ in trên cùng dòng đó.
+Lời giải: Mặc định print() in xong thì xuống dòng. Tham số end=" " thay việc xuống dòng bằng một dấu cách, nhờ đó các lệnh print sau in tiếp trên cùng một dòng (cách in khai triển 100 = 2 x 2 x 5 x 5).
+
+Câu 18. Theo lịch hiện hành, năm nhuận là năm chia hết cho 400, hoặc chia hết cho 4 nhưng không chia hết cho 100. Năm nào sau đây KHÔNG là năm nhuận?
+A. 2000
+B. 2024
+*C. 2100
+D. 1996
+Lời giải: 2100 chia hết cho 4 và cho 100 nhưng không chia hết cho 400 nên không nhuận. 2000 chia hết cho 400; 2024 và 1996 chia hết cho 4, không chia hết cho 100 nên đều là năm nhuận.
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+m = 60
+k = 2
+NT = []
+while m > 1:
+    while m % k != 0:
+        k = k + 1
+    NT.append(k)
+    m = m // k
+print(NT)
+```
+Chương trình in ra kết quả nào?
+*A. [2, 2, 3, 5]
+B. [2, 3, 5]
+C. [2, 3, 10]
+D. [2, 2, 15]
+Lời giải: 60 chia 2 được 30, 30 chia 2 được 15, 15 không chia hết cho 2 nên k tăng lên 3, 15 chia 3 được 5, k tăng đến 5, 5 chia 5 được 1. NT = [2, 2, 3, 5].
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+NT = [2, 3, 7]
+for i in range(len(NT)):
+    if i < len(NT) - 1:
+        print(NT[i], "x", end=" ")
+    else:
+        print(NT[i])
+```
+Chương trình in ra kết quả nào?
+A. 2 x 3 x 7 x
+*B. 2 x 3 x 7
+C. 2 3 7
+D. 42
+Lời giải: Với i = 0 và i = 1 (chưa phải phần tử cuối), chương trình in phần tử kèm chữ x và không xuống dòng; với i = 2 (phần tử cuối) chỉ in 7. Kết quả trên một dòng: 2 x 3 x 7.
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+def nhuan(y):
+    return y % 400 == 0 or (y % 4 == 0 and y % 100 != 0)
+
+dem = 0
+for y in range(2001, 2026):
+    if nhuan(y):
+        dem = dem + 1
+print(dem)
+```
+Chương trình in ra kết quả nào?
+A. 5
+B. 25
+C. 7
+*D. 6
+Lời giải: range(2001, 2026) gồm các năm 2001 đến 2025. Các năm nhuận là 2004, 2008, 2012, 2016, 2020, 2024: có 6 năm. (25 là số năm được duyệt.)
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+for i in range(1, 4):
+    for j in range(2, 4):
+        print(j * i, end=" ")
+    print()
+```
+Dòng thứ hai mà chương trình in ra gồm những số nào?
+A. 2 3
+B. 3 6 9
+*C. 4 6
+D. 6 9
+Lời giải: Mỗi giá trị i in một dòng gồm j * i với j = 2, 3. i = 1: 2 3; i = 2: 4 6; i = 3: 6 9. Dòng thứ hai là 4 6.
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+s = 0
+for k in range(1, 5):
+    s = s + k
+    print(k, s)
+```
+Dòng cuối cùng chương trình in ra là
+A. 5 15
+*B. 4 10
+C. 4 6
+D. 5 10
+Lời giải: k chạy từ 1 đến 4; s lần lượt là 1, 3, 6, 10. Các dòng in ra: 1 1, 2 3, 3 6, 4 10. Dòng cuối là 4 10.
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+a, b, c = 1.0, -4.0, 4.0
+delta = b * b - 4 * a * c
+if delta > 0:
+    print("Hai nghiệm")
+elif delta == 0:
+    x = -b / (2 * a)
+    print("x =", round(x, 1))
+else:
+    print("Vô nghiệm")
+```
+Chương trình in ra kết quả nào?
+A. Hai nghiệm
+B. x = -2.0
+*C. x = 2.0
+D. Vô nghiệm
+Lời giải: delta = 16 - 16 = 0 nên phương trình có nghiệm kép x = -b / (2a) = 4.0 / 2.0 = 2.0. Chương trình in x = 2.0.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho chương trình sau:
+```python
+n = 90
+m = n
+k = 2
+NT = []
+while m > 1:
+    while m % k != 0:
+        k = k + 1
+    NT.append(k)
+    m = m // k
+print(NT, k)
+```
+a) Chương trình in ra danh sách NT là [2, 3, 3, 5]. (Đ)
+b) Thân vòng lặp ngoài (while m > 1) được thực hiện 3 lần. (S)
+c) Giá trị cuối cùng của biến k là 5. (Đ)
+d) Nếu thay dòng đầu bằng n = 64 thì danh sách NT gồm 6 phần tử, phần tử nào cũng bằng 2. (Đ)
+Lời giải: a) 90 → 45 (chia 2) → 15 (chia 3) → 5 (chia 3) → 1 (chia 5), NT = [2, 3, 3, 5]. b) Mỗi lần lặp đưa đúng một thừa số vào NT; NT có 4 phần tử nên vòng lặp ngoài thực hiện 4 lần. c) Thừa số cuối cùng tìm được là 5 nên k = 5; chương trình in [2, 3, 3, 5] 5. d) 64 = 2 x 2 x 2 x 2 x 2 x 2 nên NT = [2, 2, 2, 2, 2, 2].
+
+Câu 2. Cho hàm sau:
+```python
+def xepLoai(d):
+    if d >= 8:
+        print("Giỏi")
+    elif d >= 6.5:
+        print("Khá")
+    elif d >= 5:
+        print("Trung bình")
+    else:
+        print("Yếu")
+```
+a) Lệnh `xepLoai(8)` in ra Giỏi. (Đ)
+b) Lệnh `xepLoai(6.5)` in ra Khá. (Đ)
+c) Lệnh `xepLoai(4.9)` in ra Trung bình. (S)
+d) Nếu đưa điều kiện d >= 5 lên đầu (if d >= 5 rồi mới đến elif d >= 8, elif d >= 6.5) thì lệnh `xepLoai(9)` vẫn in ra Giỏi. (S)
+Lời giải: a) 8 >= 8 đúng nên in Giỏi. b) 6.5 >= 8 sai, 6.5 >= 6.5 đúng nên in Khá. c) 4.9 không thoả điều kiện nào (4.9 < 5) nên làm nhóm lệnh sau else, in Yếu. d) Khi đó với d = 9, điều kiện đầu tiên d >= 5 đã đúng nên in Trung bình và bỏ qua các elif phía sau; thứ tự các điều kiện là quan trọng.
+
+Câu 3. Cho chương trình sau, người dùng nhập ba số a, b, c trên một dòng, cách nhau bởi dấu cách:
+```python
+def GiaiPT1(b, c):
+    if b != 0:
+        print("Phương trình có một nghiệm duy nhất:", round(-c / b, 1))
+    elif c == 0:
+        print("Phương trình có vô số nghiệm")
+    else:
+        print("Phương trình vô nghiệm")
+
+def GiaiPT2(a, b, c):
+    if a == 0:
+        GiaiPT1(b, c)
+    else:
+        delta = b * b - 4 * a * c
+        if delta > 0:
+            print("Phương trình có hai nghiệm phân biệt")
+        elif delta == 0:
+            print("Phương trình có nghiệm kép")
+        else:
+            print("Phương trình vô nghiệm")
+
+s = input().split()
+a, b, c = float(s[0]), float(s[1]), float(s[2])
+GiaiPT2(a, b, c)
+```
+a) Nếu nhập 1 -5 6 thì chương trình in ra: Phương trình có hai nghiệm phân biệt (Đ)
+b) Nếu nhập 0 4 -8 thì chương trình in ra: Phương trình có một nghiệm duy nhất: 2.0 (Đ)
+c) Nếu nhập 1 2 5 thì chương trình in ra: Phương trình có nghiệm kép (S)
+d) Nếu nhập 0 0 0 thì chương trình in ra: Phương trình vô nghiệm (S)
+Lời giải: a) a ≠ 0, delta = 25 - 24 = 1 > 0 nên in Phương trình có hai nghiệm phân biệt. b) a = 0 nên gọi GiaiPT1(4.0, -8.0): b ≠ 0, nghiệm -(-8)/4 = 2.0. c) delta = 4 - 20 = -16 < 0 nên in Phương trình vô nghiệm. d) a = 0 nên gọi GiaiPT1; b = 0 và c = 0 nên in Phương trình có vô số nghiệm.
+
+Câu 4. Cho hàm tính ước chung lớn nhất sau, a và b là các số tự nhiên:
+```python
+def UCLN(a, b):
+    while b > 0:
+        a, b = b, a % b
+    return a
+```
+a) `UCLN(48, 18)` trả về 6. (Đ)
+b) `UCLN(7, 0)` trả về 7. (Đ)
+c) Khi gọi `UCLN(18, 48)`, thân vòng lặp while được thực hiện đúng 3 lần. (S)
+d) Lệnh `UCLN(0, 5)` báo lỗi chia cho 0. (S)
+Lời giải: a) (48, 18) → (18, 12) → (12, 6) → (6, 0), trả về 6. b) b = 0 nên vòng lặp không chạy, trả về a = 7. c) (18, 48) → (48, 18) → (18, 12) → (12, 6) → (6, 0): thân vòng lặp thực hiện 4 lần (lần đầu chỉ đổi chỗ hai số). d) Phép chia lấy dư là 0 % 5 (số chia là 5, khác 0): (0, 5) → (5, 0), trả về 5, không có lỗi.
