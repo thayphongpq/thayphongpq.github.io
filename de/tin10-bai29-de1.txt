@@ -1,0 +1,278 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK Tin học 10, có thể phân biệt lỗi chương trình Python làm mấy loại?
+A. Hai loại
+*B. Ba loại
+C. Bốn loại
+D. Năm loại
+Lời giải: Tổng thể có thể phân biệt lỗi chương trình Python làm ba loại: lỗi cú pháp, lỗi ngoại lệ (lỗi khi đang thực hiện) và lỗi lôgic.
+
+Câu 2. Khi chương trình có lệnh viết sai cú pháp, Python lập tức dừng và thông báo lỗi có mã nào?
+*A. SyntaxError
+B. ValueError
+C. IndexError
+D. ZeroDivisionError
+Lời giải: Lệnh viết sai cú pháp hoặc sai cấu trúc ngôn ngữ Python quy định thì chương trình lập tức dừng và thông báo lỗi SyntaxError (lỗi cú pháp).
+
+Câu 3. Khi chạy một chương trình, Python in ra dòng thông báo lỗi `ZeroDivisionError: division by zero`. Mã lỗi ngoại lệ trong dòng thông báo này là
+A. division by zero
+B. division
+*C. ZeroDivisionError
+D. zero
+Lời giải: Ở dòng cuối của thông báo lỗi, phần đứng trước dấu hai chấm là mã lỗi (ZeroDivisionError), phần đứng sau là mô tả lỗi bằng tiếng Anh (phép chia cho 0).
+
+Câu 4. Lỗi Runtime (lỗi ngoại lệ) là lỗi
+A. chỉ xảy ra khi chương trình không có lệnh input().
+B. do máy tính bị hỏng phần cứng.
+C. do người lập trình đặt tên biến bằng chữ tiếng Việt.
+*D. xảy ra trong khi chương trình đang thực hiện, khi có một lệnh không thực hiện được.
+Lời giải: Runtime nghĩa là "trong khi đang thực hiện". Lỗi ngoại lệ xảy ra khi chương trình đang chạy mà gặp một lệnh không thể thực hiện được; chương trình dừng lại và thông báo một mã lỗi.
+
+Câu 5. Theo SGK, lỗi có mã IndentationError xảy ra khi
+A. chương trình có hơn 100 dòng lệnh.
+*B. các dòng lệnh thụt vào không thẳng hàng hoặc không đúng vị trí.
+C. một biến được gán giá trị hai lần.
+D. chương trình in ra quá nhiều dòng.
+Lời giải: Theo bảng các lỗi ngoại lệ thường gặp trong SGK, IndentationError là lỗi khi các dòng lệnh thụt vào không thẳng hàng hoặc không đúng vị trí. Các trường hợp còn lại không gây lỗi.
+
+Câu 6. Lỗi lôgic là lỗi mà
+*A. chương trình chạy hết, không có mã lỗi nào được trả lại nhưng kết quả đưa ra sai.
+B. chương trình không chạy được vì máy tính chưa cài Python.
+C. chương trình dừng giữa chừng vì người dùng nhập sai dữ liệu.
+D. chương trình chạy chậm hơn bình thường.
+Lời giải: Với lỗi lôgic, chương trình chạy không lỗi ngoại lệ, không có mã lỗi nào được trả lại, nhưng kết quả đưa ra sai, không chính xác so với yêu cầu bài toán.
+
+Câu 7. Theo SGK, phát biểu nào sau đây là đúng?
+A. Python tự động sửa mọi lỗi cú pháp trước khi chạy chương trình.
+B. Mọi loại lỗi chương trình đều được xử lí và kiểm soát theo cùng một cách.
+C. Chỉ lỗi cú pháp mới cần được xử lí.
+*D. Với mỗi loại lỗi chương trình, cách xử lí và kiểm soát lỗi sẽ khác nhau.
+Lời giải: SGK ghi nhớ: với mỗi loại lỗi (cú pháp, ngoại lệ, lôgic), cách xử lí và kiểm soát lỗi sẽ khác nhau. Python không tự sửa lỗi; lỗi nào cũng cần được phát hiện và sửa.
+
+Câu 8. Theo SGK, một trong những vấn đề được đặt ra khi kiểm soát lỗi ngoại lệ là làm thế nào để
+A. chương trình chạy nhanh hơn.
+B. chương trình không cần nhập dữ liệu.
+*C. vẫn phát hiện lỗi, xử lí lỗi nhưng chương trình không bị dừng lại trong khi thực hiện.
+D. chương trình không cần dùng biến.
+Lời giải: Khi gặp lỗi ngoại lệ chương trình Python sẽ dừng lại và báo lỗi; vấn đề đặt ra là làm thế nào để vẫn phát hiện lỗi, xử lí lỗi nhưng chương trình không bị dừng lại.
+
+Câu 9. Khi chạy tệp chương trình baitap.py, thông báo lỗi có dòng `File "baitap.py", line 3, in <module>`. Số 3 trong dòng này cho biết
+*A. lỗi xảy ra ở dòng thứ 3 của chương trình.
+B. chương trình có 3 lỗi.
+C. đây là lần chạy thứ 3 của chương trình.
+D. chương trình có tất cả 3 dòng lệnh.
+Lời giải: Dòng File "…", line 3 cho biết tên tệp chương trình và số thứ tự dòng lệnh gây lỗi (dòng 3).
+
+Câu 10. Lệnh nào sau đây sinh lỗi ValueError?
+A. `int(3.7)`
+B. `float("3.5")`
+*C. `int("3.0")`
+D. `int("-8")`
+Lời giải: Xâu "3.0" không phải cách viết của một số nguyên nên int("3.0") không chuyển đổi được, sinh lỗi ValueError. int(3.7) cho 3 (đổi số thực thành số nguyên), float("3.5") cho 3.5, int("-8") cho -8.
+
+Câu 11. Cho `A = [4, 8, 15]`. Lệnh `print(A[3])` sinh lỗi có mã nào?
+A. ValueError
+B. TypeError
+C. NameError
+*D. IndexError
+Lời giải: A có 3 phần tử, chỉ số từ 0 đến 2. Không có phần tử chỉ số 3 nên lệnh báo lỗi IndexError (chỉ số vượt quá giới hạn).
+
+Câu 12. Lệnh `"10"*3.5` sinh lỗi có mã nào?
+A. ValueError
+*B. TypeError
+C. ZeroDivisionError
+D. SyntaxError
+Lời giải: Xâu chỉ nhân được với số nguyên (ví dụ "10"*3 cho '101010'). Nhân xâu với số thực 3.5 là sai kiểu dữ liệu nên báo TypeError.
+
+Câu 13. Bạn Hà gõ lệnh `Print("Xin chào")` (chữ P viết hoa). Khi chạy, Python báo lỗi có mã nào?
+*A. NameError
+B. SyntaxError
+C. ValueError
+D. IndentationError
+Lời giải: Python phân biệt chữ hoa, chữ thường; hàm in là print, không có hàm nào tên Print. Chương trình tìm tên Print nhưng không thấy nên báo NameError.
+
+Câu 14. Lệnh nào sau đây có lỗi cú pháp?
+A. `print(10 / 0)`
+*B. `if x > 0 print(x)`
+C. `print(int("a"))`
+D. `print([1, 2][5])`
+Lời giải: Lệnh if thiếu dấu hai chấm sau điều kiện nên sai cú pháp (SyntaxError); viết đúng: if x > 0: rồi xuống dòng, thụt vào và viết print(x). Ba lệnh còn lại viết đúng cú pháp, chỉ gây lỗi ngoại lệ khi chạy (chia cho 0, chuyển "a" thành số, chỉ số vượt giới hạn).
+
+Câu 15. Cho đoạn chương trình sau:
+```python
+print("Bắt đầu")
+x = 10 / 0
+print("Kết thúc")
+```
+Khi chạy, màn hình hiện gì?
+A. Chỉ có thông báo lỗi, không in ra chữ nào.
+B. In ra "Bắt đầu" và "Kết thúc", không báo lỗi.
+C. In ra "Bắt đầu", "Kết thúc" rồi mới báo lỗi.
+*D. In ra "Bắt đầu" rồi báo lỗi và dừng, không in "Kết thúc".
+Lời giải: Lỗi chia cho 0 là lỗi ngoại lệ, chỉ xảy ra khi chạy tới dòng 2. Dòng 1 đã chạy nên "Bắt đầu" được in; tới dòng 2 chương trình dừng và báo lỗi ZeroDivisionError, dòng 3 không được thực hiện.
+
+Câu 16. Cho `A = [2, 4, 6]`. Lệnh nào sau đây KHÔNG sinh lỗi?
+A. `print(A[len(A)])`
+B. `print(A[1.0])`
+*C. `print(A[len(A) - 1])`
+D. `print(A["1"])`
+Lời giải: len(A) = 3. A[len(A) - 1] là A[2] = 6, hợp lệ. A[len(A)] là A[3] vượt quá giới hạn (IndexError); A[1.0] và A["1"] có chỉ số không phải số nguyên (TypeError).
+
+Câu 17. Khi chạy một chương trình, Python thông báo mã lỗi ValueError. Lỗi này thuộc loại nào?
+*A. Lỗi ngoại lệ
+B. Lỗi cú pháp
+C. Lỗi lôgic
+D. Không phải lỗi chương trình
+Lời giải: ValueError là một mã lỗi ngoại lệ: lệnh không thực hiện được (ví dụ chuyển đổi kiểu dữ liệu với giá trị không hợp lệ) nên chương trình dừng và trả lại mã lỗi. Lỗi lôgic không có mã lỗi; lỗi cú pháp có mã SyntaxError.
+
+Câu 18. Cho `s1 = "12"` và `s2 = 3`. Lệnh nào sau đây KHÔNG sinh lỗi?
+A. `print(s1 + s2)`
+B. `print(s1 - s2)`
+C. `print(s1 / s2)`
+*D. `print(s1 * s2)`
+Lời giải: Xâu nhân với số nguyên được: s1 * s2 cho '121212'. Cộng, trừ, chia một xâu với một số đều sai kiểu dữ liệu và báo TypeError.
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+A = [3, 6, 9]
+s = 0
+for i in range(1, len(A)):
+    s = s + A[i]
+print(s / len(A))
+```
+Chương trình in ra kết quả nào?
+A. 6.0
+*B. 5.0
+C. 15
+D. Báo lỗi IndexError
+Lời giải: range(1, 3) cho i = 1, 2 nên s = 6 + 9 = 15 (bỏ sót A[0]); in ra 15 / 3 = 5.0. Chương trình không báo lỗi nhưng sai (trung bình đúng là 6.0): đây là lỗi lôgic.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+a = 10
+b = a - 10
+c = a + b
+print(c / b)
+```
+Khi chạy, thông báo lỗi cho biết lỗi xảy ra ở dòng thứ mấy?
+A. Dòng 1
+B. Dòng 2
+C. Dòng 3
+*D. Dòng 4
+Lời giải: Dòng 2 cho b = 0 và dòng 3 cho c = 10, cả hai dòng đều thực hiện được. Tới dòng 4 mới tính c / b là chia cho 0 nên lỗi ZeroDivisionError được báo ở dòng 4.
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+A = [2, 4, 6]
+i = 0
+s = 0
+while i <= len(A):
+    s = s + A[i]
+    i = i + 1
+print(s)
+```
+Khi chạy, kết quả là gì?
+*A. Báo lỗi IndexError, không in ra tổng.
+B. In ra 12.
+C. In ra 6.
+D. Vòng lặp chạy mãi không dừng.
+Lời giải: Điều kiện i <= len(A) cho i chạy tới 3, nhưng A chỉ có chỉ số 0, 1, 2. Khi i = 3, lệnh s = s + A[3] báo IndexError, chương trình dừng trước lệnh print. Sửa: while i < len(A).
+
+Câu 22. Đoạn chương trình sau cần in ra đủ ba phần tử của danh sách A nhưng bị lỗi:
+```python
+A = [5, 6, 7]
+for i in range(1, len(A) + 1):
+    print(A[i])
+```
+Cần sửa dòng 2 thành lệnh nào?
+A. `for i in range(1, len(A)):`
+B. `for i in range(len(A) + 1):`
+C. `for i in range(0, len(A) + 1):`
+*D. `for i in range(len(A)):`
+Lời giải: Chỉ số của A là 0, 1, 2 nên i phải chạy từ 0 đến len(A) - 1, tức range(len(A)). Viết range(1, len(A)) thì bỏ sót A[0]; viết range(len(A) + 1) hay range(0, len(A) + 1) thì i vẫn chạy tới 3 nên vẫn báo IndexError.
+
+Câu 23. Người lập trình muốn chương trình sau in "Chẵn" khi n là số chẵn, in "Lẻ" khi n là số lẻ:
+```python
+n = int(input())
+if n % 2 == 1:
+    print("Chẵn")
+else:
+    print("Lẻ")
+```
+Khi người dùng nhập 4, chương trình in ra gì?
+A. Chẵn
+B. Báo lỗi ValueError
+*C. Lẻ
+D. Không in ra gì
+Lời giải: 4 % 2 = 0, khác 1, nên chạy nhánh else và in "Lẻ". Chương trình không báo lỗi nhưng kết quả sai: đây là lỗi lôgic (phải viết n % 2 == 0).
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+A = [1, 2, 3]
+print(A[5])
+print("Hết"
+```
+Khi chạy, Python báo lỗi có mã nào?
+A. IndexError
+*B. SyntaxError
+C. NameError
+D. ValueError
+Lời giải: Python kiểm tra cú pháp của cả chương trình trước khi chạy. Dòng 3 thiếu dấu ngoặc đóng nên bị báo SyntaxError ngay, chưa lệnh nào được thực hiện; vì vậy lỗi chỉ số ở dòng 2 chưa kịp xảy ra.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho đoạn chương trình sau:
+```python
+A = [3, 7, 0, 5]
+for i in range(5):
+    print(12 // A[i])
+```
+a) Số đầu tiên được in ra là 4. (Đ)
+b) Chương trình in ra đủ 4 số rồi mới báo lỗi IndexError. (S)
+c) Chương trình dừng và báo lỗi ZeroDivisionError khi i = 2. (Đ)
+d) Nếu đổi phần tử có giá trị 0 trong A thành 6 thì chương trình chạy hết mà không báo lỗi. (S)
+Lời giải: a) 12 // 3 = 4. b) Chương trình in 4 và 1, tới i = 2 thì A[2] = 0, phép 12 // 0 báo ZeroDivisionError nên dừng, chưa tới i = 4. c) Đúng như giải thích ở b. d) Khi đó A = [3, 7, 6, 5], chương trình in 4, 1, 2, 2 nhưng range(5) cho i = 4 mà A không có chỉ số 4 nên vẫn báo IndexError.
+
+Câu 2. Cho chương trình sau, người dùng nhập dữ liệu trên một dòng:
+```python
+s = input()
+A = s.split()
+a = int(A[0])
+b = int(A[1])
+print(a + b, a // b)
+```
+a) Nếu nhập 9 2 thì chương trình in ra 11 4. (Đ)
+b) Nếu nhập 9,2 thì chương trình báo lỗi IndexError. (S)
+c) Nếu chỉ nhập 9 thì chương trình báo lỗi IndexError ở dòng 4. (Đ)
+d) Nếu nhập 9 0 thì chương trình in ra 9 rồi mới báo lỗi ZeroDivisionError. (S)
+Lời giải: a) a = 9, b = 2: 9 + 2 = 11, 9 // 2 = 4. b) Xâu "9,2" không có dấu cách nên A = ['9,2']; dòng 3 thực hiện int('9,2') không được nên báo ValueError. c) A = ['9'] chỉ có 1 phần tử, dòng 4 truy cập A[1] nên báo IndexError ở dòng 4. d) Lệnh print phải tính xong mọi giá trị rồi mới in; phép 9 // 0 báo lỗi trước khi in nên không có số nào được in ra.
+
+Câu 3. Cho chương trình sau:
+```python
+def tinh(x):
+    y = x * 2
+    return y
+k = tinh(5)
+print(k)
+print(y)
+```
+a) Lệnh `print(k)` in ra 10. (Đ)
+b) Lệnh `print(y)` in ra 10. (S)
+c) Chương trình báo lỗi NameError ở dòng 6. (Đ)
+d) Vì dòng 6 có lỗi nên số 10 không được in ra màn hình. (S)
+Lời giải: a) tinh(5) trả về 5 * 2 = 10. b), c) y là biến cục bộ của hàm tinh, chỉ dùng được bên trong hàm; ở chương trình chính không có tên y nên dòng 6 báo NameError. d) Lỗi ngoại lệ chỉ xảy ra khi chạy tới dòng 6; dòng 5 đã chạy trước đó nên số 10 vẫn được in.
+
+Câu 4. Chương trình sau cần in ra giá trị nhỏ nhất của danh sách A:
+```python
+A = [8, 3, 5, 1]
+m = 0
+for x in A:
+    if x < m:
+        m = x
+print(m)
+```
+a) Chương trình chạy hết, không báo lỗi. (Đ)
+b) Chương trình in ra 1. (S)
+c) Chương trình có lỗi lôgic. (Đ)
+d) Sửa dòng 2 thành `m = A[0]` thì chương trình in ra 1. (Đ)
+Lời giải: a), b) Ban đầu m = 0 nhỏ hơn mọi phần tử nên điều kiện x < m luôn sai, m giữ nguyên và chương trình in 0, không báo lỗi. c) Kết quả sai mà không có mã lỗi nên là lỗi lôgic. d) Khi m = A[0] = 8, lần lượt gặp 3 < 8 và 1 < 3 nên m = 1.

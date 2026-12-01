@@ -1,0 +1,334 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong một chương trình có một khối lệnh cần thực hiện ở nhiều vị trí khác nhau. Gom khối lệnh đó thành một hàm mang lại lợi ích chính nào?
+A. Chương trình không cần dữ liệu vào nữa.
+B. Máy tính không bao giờ báo lỗi khi chạy chương trình.
+*C. Đỡ công viết đi viết lại khối lệnh, chỉ cần dùng một lệnh gọi hàm ở mỗi vị trí.
+D. Chương trình không cần dùng biến nữa.
+Lời giải: Người ta gom các khối lệnh lặp đi lặp lại thành chương trình con (hàm); khi đó chỉ cần thay cả khối lệnh bằng một lệnh gọi hàm tương ứng.
+
+Câu 2. Dòng nào sau đây là dòng khai báo hàm viết đúng cú pháp Python?
+A. `function tong(n):`
+B. `def tong(n)`
+*C. `def tong(n):`
+D. `tong(n) = def:`
+Lời giải: Khai báo hàm bắt đầu bằng từ khoá def, sau đó là tên hàm, cặp ngoặc chứa tham số và kết thúc bằng dấu hai chấm. Phương án B thiếu dấu hai chấm.
+
+Câu 3. Khi được gọi, một hàm tự định nghĩa sẽ kết thúc khi nào?
+A. Khi gặp lệnh print() đầu tiên trong hàm.
+B. Khi gặp lệnh if đầu tiên trong hàm.
+C. Khi gặp lệnh input() đầu tiên trong hàm.
+*D. Khi gặp lệnh return, hoặc khi đã thực hiện hết khối lệnh của hàm.
+Lời giải: Hàm kết thúc khi gặp lệnh return (có hoặc không có giá trị đi kèm); nếu không gặp return thì hàm kết thúc sau khi thực hiện hết khối lệnh.
+
+Câu 4. Trong lệnh `x = int("52")`, xâu "52" viết trong cặp ngoặc được SGK gọi là gì?
+*A. Tham số của hàm.
+B. Tên hàm.
+C. Từ khoá.
+D. Chương trình con.
+Lời giải: Theo SGK, giá trị viết trong ngoặc của lệnh gọi hàm (ở đây là xâu "52" của hàm int()) là tham số của hàm; int là tên hàm.
+
+Câu 5. Phát biểu nào sau đây về lệnh `x = input()` là đúng?
+A. Lệnh sai cú pháp vì trong ngoặc không có tham số.
+*B. Lệnh hợp lệ: hàm có thể được gọi với cặp ngoặc bỏ trống; lệnh yêu cầu nhập một xâu kí tự và gán cho x.
+C. Lệnh luôn gán cho x một số nguyên.
+D. Có thể bỏ cả cặp ngoặc, viết `x = input` mà kết quả không đổi.
+Lời giải: Trong một số trường hợp bên trong dấu ngoặc có thể bỏ trống; x = input() yêu cầu nhập vào một xâu kí tự bất kì và gán cho biến x. Khi gọi hàm luôn phải có cặp ngoặc.
+
+Câu 6. Trong các hàm sau, hàm nào KHÔNG phải là hàm thiết kế sẵn của Python?
+A. `divmod()`
+B. `ord()`
+C. `chr()`
+*D. `numbers()`
+Lời giải: divmod(), ord(), chr() có trong Bảng 26.1, là các hàm thiết kế sẵn của Python. Hàm numbers() đếm chữ số trong xâu là hàm người dùng phải tự định nghĩa.
+
+Câu 7. Hàm tự định nghĩa là
+A. hàm có sẵn trong Python, người dùng chỉ việc gọi.
+*B. hàm do người dùng tự thiết lập để dùng trong chương trình của riêng mình.
+C. hàm không có tham số và không có giá trị trả lại.
+D. hàm chỉ dùng được một lần trong chương trình.
+Lời giải: Ngoài các hàm thiết kế sẵn, Python cho phép người dùng tự thiết lập các hàm của riêng mình, gọi là các hàm tự định nghĩa; hàm này có thể gọi nhiều lần, có thể có hoặc không có tham số, giá trị trả lại.
+
+Câu 8. Trong khai báo hàm, Python nhận biết các lệnh thuộc khối lệnh của hàm nhờ đâu?
+A. Các lệnh được đặt trong cặp ngoặc nhọn.
+B. Mỗi lệnh kết thúc bằng dấu chấm phẩy.
+*C. Các lệnh được viết lùi vào so với dòng khai báo hàm và thẳng hàng với nhau.
+D. Mỗi lệnh bắt đầu bằng từ khoá return.
+Lời giải: Khối lệnh mô tả hàm được viết sau dấu ":" và viết lùi vào, thẳng hàng; lệnh viết sát lề trở lại thì không còn thuộc hàm.
+
+Câu 9. Trong khối lệnh của một hàm tự định nghĩa có thể có bao nhiêu lệnh return?
+A. Không được có lệnh return nào.
+B. Đúng một lệnh return.
+C. Tối đa hai lệnh return.
+*D. Có thể có nhiều lệnh return.
+Lời giải: Khi viết hàm có thể có nhiều lệnh return (ví dụ hàm kiểm tra số nguyên tố có return False ở nhiều chỗ); hàm kết thúc ở lệnh return đầu tiên được thực hiện.
+
+Câu 10. Cho đoạn chương trình sau:
+```python
+def nhan3(n):
+    return n * 3
+print(nhan3(4) + 1)
+```
+Chương trình in ra kết quả nào?
+*A. 13
+B. 15
+C. 12
+D. 7
+Lời giải: nhan3(4) trả lại 4 * 3 = 12, cộng thêm 1 được 13. (15 là kết quả nếu tính (4 + 1) * 3.)
+
+Câu 11. Cho đoạn chương trình sau:
+```python
+def chao():
+    print("Chào em")
+print("Bắt đầu")
+```
+Chương trình in ra kết quả nào?
+A. Hai dòng: Chào em rồi Bắt đầu
+B. Hai dòng: Bắt đầu rồi Chào em
+*C. Một dòng: Bắt đầu
+D. Không in gì.
+Lời giải: Khối def chỉ định nghĩa hàm chao; chương trình không có lệnh gọi chao() nên lệnh print("Chào em") không được thực hiện. Chỉ có lệnh print("Bắt đầu") ở ngoài hàm được chạy.
+
+Câu 12. Biểu thức `str(12) + str(3)` có giá trị nào?
+A. Số nguyên 15
+B. Xâu "15"
+C. Số nguyên 123
+*D. Xâu "123"
+Lời giải: str() trả lại xâu biểu diễn giá trị: str(12) là "12", str(3) là "3"; phép + giữa hai xâu là phép ghép xâu nên được "123".
+
+Câu 13. Lệnh `print(float("2.5") * 2)` in ra kết quả nào?
+A. 2.52.5
+*B. 5.0
+C. 5
+D. Báo lỗi vì không nhân được xâu với số
+Lời giải: float("2.5") trả lại số thực 2.5; 2.5 * 2 = 5.0 (kết quả là số thực nên in 5.0).
+
+Câu 14. Cho hàm sau:
+```python
+def Nhap_xau():
+    msg = input("Nhập một xâu: ")
+    return msg
+```
+Phát biểu nào sau đây đúng?
+*A. Hàm không có tham số và trả lại xâu mà người dùng nhập vào.
+B. Hàm có một tham số là msg.
+C. Hàm không trả lại giá trị, chỉ in xâu ra màn hình.
+D. Hàm trả lại một số nguyên.
+Lời giải: Cặp ngoặc sau tên hàm bỏ trống nên hàm không có tham số; msg là biến bên trong hàm. Lệnh return msg trả lại xâu nhập vào (input() cho xâu kí tự).
+
+Câu 15. Cho đoạn chương trình sau:
+```python
+def tru1(n):
+    return n - 1
+a = tru1(10)
+b = tru1(a)
+print(a, b)
+```
+Chương trình in ra kết quả nào?
+A. 9 9
+B. 10 9
+*C. 9 8
+D. 9 10
+Lời giải: tru1(10) trả lại 9 nên a = 9; tru1(a) là tru1(9) trả lại 8 nên b = 8.
+
+Câu 16. Lệnh `len(str(2026))` trả lại giá trị nào?
+A. 2026
+*B. 4
+C. 1
+D. Báo lỗi vì len() không dùng được với số
+Lời giải: str(2026) trả lại xâu "2026" gồm 4 kí tự, nên len() trả lại 4. Hàm len() nhận xâu do str() trả lại chứ không nhận trực tiếp số.
+
+Câu 17. Cho đoạn chương trình sau:
+```python
+def chan(n):
+    if n % 2 == 0:
+        return True
+    else:
+        return False
+print(chan(7), chan(10))
+```
+Chương trình in ra kết quả nào?
+A. True False
+B. True True
+C. False False
+*D. False True
+Lời giải: 7 chia 2 dư 1 nên chan(7) trả lại False; 10 chia hết cho 2 nên chan(10) trả lại True.
+
+Câu 18. Cho đoạn chương trình sau:
+```python
+def ghep(s):
+    return s + "!"
+print(ghep("Hi") + ghep("Ok"))
+```
+Chương trình in ra kết quả nào?
+A. Hi! Ok!
+*B. Hi!Ok!
+C. HiOk!
+D. Hi!Ok
+Lời giải: ghep("Hi") trả lại "Hi!", ghep("Ok") trả lại "Ok!"; phép + ghép hai xâu liền nhau, không chèn dấu cách: Hi!Ok!.
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+def dem_nguyen_am(s):
+    k = 0
+    for ch in s:
+        if ch in "aeiou":
+            k = k + 1
+    return k
+print(dem_nguyen_am("python") + dem_nguyen_am("hoc"))
+```
+Chương trình in ra kết quả nào?
+A. 3
+*B. 2
+C. 1
+D. 9
+Lời giải: Trong "python" chỉ có "o" thuộc xâu "aeiou" (chữ y không thuộc), được 1; trong "hoc" có "o", được 1. Tổng là 2.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+def prime(n):
+    if n < 2:
+        return False
+    k = 2
+    while k < n:
+        if n % k == 0:
+            return False
+        k = k + 1
+    return True
+t = 0
+for x in range(1, 11):
+    if prime(x):
+        t = t + x
+print(t)
+```
+Chương trình in ra kết quả nào?
+*A. 17
+B. 18
+C. 4
+D. 10
+Lời giải: Hàm prime() trả lại True khi x là số nguyên tố. Các số nguyên tố từ 1 đến 10 là 2, 3, 5, 7 nên t = 17. (18 là kết quả nếu coi 1 là số nguyên tố, 4 là số lượng số nguyên tố.)
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+def lon_nhat(A):
+    m = A[0]
+    for x in A:
+        if x > m:
+            m = x
+    return m
+B = [4, 9, 2, 7]
+print(lon_nhat(B) - B[0])
+```
+Chương trình in ra kết quả nào?
+A. 9
+B. 7
+*C. 5
+D. 2
+Lời giải: Hàm lon_nhat() trả lại phần tử lớn nhất của danh sách: lon_nhat(B) = 9. B[0] = 4 nên kết quả là 9 - 4 = 5.
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+def dao(s):
+    t = ""
+    for ch in s:
+        t = ch + t
+    return t
+print(dao("abc"))
+```
+Chương trình in ra kết quả nào?
+A. abc
+B. bca
+C. a
+*D. cba
+Lời giải: Mỗi kí tự được ghép vào ĐẦU xâu t: t lần lượt là "a", "ba", "cba". Hàm trả lại xâu đảo ngược "cba".
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+def inc(n):
+    return n + 1
+x = inc(inc(2)) * inc(0)
+print(x)
+```
+Chương trình in ra kết quả nào?
+*A. 4
+B. 3
+C. 8
+D. 0
+Lời giải: inc(2) = 3 nên inc(inc(2)) = inc(3) = 4; inc(0) = 1. Vậy x = 4 * 1 = 4.
+
+Câu 24. Cho chương trình sau:
+```python
+def tong(s):
+    t = 0
+    for x in s.split():
+        t = t + int(x)
+    return t
+s = input()
+print(tong(s))
+```
+Khi chạy, người dùng nhập: 4 10 6 (các số cách nhau một dấu cách). Chương trình in ra kết quả nào?
+A. 4106
+B. 3
+*C. 20
+D. 10
+Lời giải: s.split() cho danh sách ['4', '10', '6']; mỗi phần tử được đổi sang số nguyên rồi cộng dồn: 4 + 10 + 6 = 20.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho hàm sau:
+```python
+def dem_chu_cai(s):
+    dem = 0
+    chu = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    for ch in s:
+        if ch in chu:
+            dem = dem + 1
+    return dem
+```
+a) Hàm có tham số s và trả lại giá trị là một số nguyên. (Đ)
+b) Lời gọi `dem_chu_cai("Tin 10A")` trả lại 4. (Đ)
+c) Lời gọi `dem_chu_cai("Hà Nội")` trả lại 6. (S)
+d) Lời gọi `dem_chu_cai("")` báo lỗi vì xâu rỗng không có kí tự nào. (S)
+Lời giải: a) Tham số là s; lệnh return dem trả lại số đếm được (số nguyên). b) Các chữ cái tiếng Anh trong "Tin 10A" là T, i, n, A nên được 4. c) Trong "Hà Nội" chỉ có H, N, i thuộc xâu chu; các chữ có dấu à, ộ và dấu cách không được đếm, kết quả là 3. d) Với xâu rỗng vòng lặp for không chạy lần nào, hàm trả lại 0, không báo lỗi.
+
+Câu 2. Xét một số hàm thiết kế sẵn của Python.
+a) Lệnh `abs(-5)` trả lại 5. (Đ)
+b) Lệnh `round(3.7)` trả lại 4. (Đ)
+c) Biểu thức `int("7") + 3` có giá trị là xâu "73". (S)
+d) Lệnh `list(range(3))` trả lại danh sách [1, 2, 3]. (S)
+Lời giải: a) abs() trả lại giá trị tuyệt đối. b) round() làm tròn 3.7 thành số nguyên gần nhất là 4. c) int("7") trả lại số nguyên 7, cộng với 3 được số 10. d) range(3) gồm các số 0, 1, 2 nên list(range(3)) là [0, 1, 2].
+
+Câu 3. Cho chương trình sau:
+```python
+def thong_bao(msg):
+    print("Xin chào bạn", msg)
+    return
+
+ten = "Minh"
+thong_bao(ten)
+thong_bao("Lan")
+```
+a) Hàm thong_bao có một tham số là msg. (Đ)
+b) Chương trình in ra hai dòng. (Đ)
+c) Dòng thứ nhất chương trình in ra là: Xin chào bạn ten (S)
+d) Nếu viết thêm lệnh `x = thong_bao("An")` thì biến x nhận giá trị là xâu "Xin chào bạn An". (S)
+Lời giải: a) Trong ngoặc sau tên hàm có tham số msg. b) Hàm được gọi hai lần, mỗi lần in một dòng: "Xin chào bạn Minh" và "Xin chào bạn Lan". c) Khi gọi thong_bao(ten), tham số msg nhận giá trị của biến ten là "Minh", nên in "Xin chào bạn Minh". d) Hàm thong_bao không trả lại giá trị (lệnh return không kèm giá trị), nó chỉ in dòng chào ra màn hình; x không nhận được xâu "Xin chào bạn An".
+
+Câu 4. Cho chương trình sau:
+```python
+def tong_den(n):
+    t = 0
+    k = 1
+    while k <= n:
+        t = t + k
+        k = k + 1
+    return t
+x = int(input())
+print(tong_den(x))
+```
+Khi chạy, người dùng nhập: 4
+a) Chương trình in ra 10. (Đ)
+b) Khi gọi `tong_den(x)`, tham số n nhận giá trị 4. (Đ)
+c) Vòng lặp while trong hàm được thực hiện 4 lần. (Đ)
+d) Nếu thay lệnh `return t` bằng `return k` thì chương trình in ra 4. (S)
+Lời giải: a) t = 1 + 2 + 3 + 4 = 10. b) Lệnh gọi tong_den(x) truyền giá trị của x là 4 cho tham số n. c) k lần lượt bằng 1, 2, 3, 4 thì điều kiện k <= 4 đúng, nên vòng lặp chạy 4 lần. d) Vòng lặp dừng khi k = 5 (điều kiện k <= 4 sai) nên return k trả lại 5, chương trình in ra 5.

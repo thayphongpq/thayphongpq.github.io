@@ -1,0 +1,385 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Tham số của hàm là gì?
+*A. Các tên ghi trong cặp ngoặc ở dòng def khi định nghĩa hàm.
+B. Các biến được gán giá trị ở chương trình chính, bên ngoài hàm.
+C. Giá trị mà hàm trả lại sau từ khoá return.
+D. Tên của hàm viết sau từ khoá def.
+Lời giải: Tham số của hàm được định nghĩa khi khai báo hàm, là các tên ghi trong cặp ngoặc ở dòng def, ví dụ a, b, c trong def f(a,b,c):.
+
+Câu 2. Từ khoá dùng để định nghĩa (khai báo) một hàm trong Python là
+A. return
+B. while
+*C. def
+D. print
+Lời giải: Hàm được định nghĩa bằng từ khoá def, theo sau là tên hàm, cặp ngoặc chứa các tham số và dấu hai chấm. return dùng để trả lại giá trị, while là lệnh lặp, print là hàm in ra màn hình.
+
+Câu 3. Thuật ngữ tiếng Anh tương ứng với "đối số" của hàm là
+A. parameter
+*B. argument
+C. function
+D. return
+Lời giải: Tham số là parameter, đối số là argument; function là hàm, return là từ khoá trả lại giá trị.
+
+Câu 4. Trong phần thân của hàm, các tham số được sử dụng như
+A. các hằng số không bao giờ thay đổi.
+B. các từ khoá của Python.
+C. các dòng chú thích.
+*D. các biến.
+Lời giải: Theo SGK, trong định nghĩa hàm các tham số được coi như biến; khi gọi hàm, mỗi tham số nhận giá trị của đối số tương ứng.
+
+Câu 5. Trong một chương trình Python, hàm tự định nghĩa và lời gọi hàm đó cần được sắp xếp như thế nào?
+A. Gọi hàm trước, định nghĩa hàm (def) ở cuối chương trình.
+B. Lời gọi hàm phải viết bên trong khối lệnh của chính hàm đó.
+*C. Định nghĩa hàm (def) trước, sau đó mới gọi hàm.
+D. Không cần định nghĩa hàm, chỉ cần gọi tên hàm.
+Lời giải: Python thực hiện lệnh từ trên xuống; hàm phải được định nghĩa bằng def trước thì chương trình chính phía dưới mới gọi được.
+
+Câu 6. Điều nào sau đây KHÔNG phải là lợi ích của việc sử dụng chương trình con?
+*A. Chương trình chắc chắn không bao giờ có lỗi.
+B. Chia việc giải một bài toán lớn thành giải các bài toán nhỏ.
+C. Chương trình chính có cấu trúc rõ ràng, dễ hiểu hơn.
+D. Thuận tiện hơn khi cần hiệu chỉnh, phát triển và nâng cấp.
+Lời giải: B, C, D là các lợi ích được nêu trong SGK. Dùng chương trình con không bảo đảm chương trình không có lỗi.
+
+Câu 7. Trong lời gọi hàm `tinh(5, x)`, số 5 và biến x được gọi là gì?
+A. Các tham số của hàm.
+B. Tên của hàm.
+C. Giá trị trả lại của hàm.
+*D. Các đối số của hàm.
+Lời giải: Các giá trị, biến ghi trong cặp ngoặc khi GỌI hàm là đối số; tham số là các tên ghi trong ngoặc khi định nghĩa hàm.
+
+Câu 8. Hàm được định nghĩa bởi dòng `def tong(a, b):`. Lời gọi hàm nào sau đây viết đúng?
+A. `tong(3, 4):`
+*B. `tong(3, 4)`
+C. `def tong(3, 4)`
+D. `tong 3, 4`
+Lời giải: Lời gọi hàm gồm tên hàm và các đối số trong cặp ngoặc tròn, không có dấu hai chấm ở cuối và không có từ khoá def.
+
+Câu 9. Gọi hàm với đối số là một biến chưa được gán giá trị thì Python báo lỗi nào?
+*A. NameError
+B. IndexError
+C. SyntaxError
+D. ZeroDivisionError
+Lời giải: Biến chưa được gán giá trị thì Python không xác định được tên đó nên báo lỗi NameError (ví dụ name 'a' is not defined).
+
+Câu 10. Cho đoạn chương trình sau:
+```python
+def f(a, b, c):
+    return a + b + c
+print(f(4, 5, 6))
+```
+Chương trình in ra kết quả nào?
+A. 456
+B. 6
+*C. 15
+D. Báo lỗi
+Lời giải: Khi gọi f(4, 5, 6), các tham số a, b, c lần lượt nhận 4, 5, 6; hàm trả lại 4 + 5 + 6 = 15.
+
+Câu 11. Cho đoạn chương trình sau:
+```python
+def hieu(a, b):
+    return a - b
+x, y = 3, 10
+print(hieu(y, x))
+```
+Chương trình in ra kết quả nào?
+A. -7
+*B. 7
+C. 13
+D. -13
+Lời giải: Đối số thứ nhất là y = 10 truyền cho tham số a, đối số thứ hai là x = 3 truyền cho tham số b; hàm trả lại 10 - 3 = 7.
+
+Câu 12. Cho đoạn chương trình sau:
+```python
+def f(x, y):
+    return x + 2*y
+print(f(2, 5))
+```
+Chương trình in ra kết quả nào?
+A. 9
+B. 14
+C. 7
+*D. 12
+Lời giải: x = 2, y = 5 nên hàm trả lại 2 + 2·5 = 12. (9 là kết quả nếu đổi chỗ hai đối số.)
+
+Câu 13. Cho đoạn chương trình sau:
+```python
+def g(a):
+    return a*a
+print(g(3) + g(4))
+```
+Chương trình in ra kết quả nào?
+*A. 25
+B. 49
+C. 14
+D. 7
+Lời giải: g(3) = 9, g(4) = 16; tổng là 25. Mỗi lời gọi hàm dùng một đối số khác nhau.
+
+Câu 14. Cho đoạn chương trình sau:
+```python
+def tongduong(A):
+    S = 0
+    for k in A:
+        if k > 0:
+            S = S + k
+    return S
+print(tongduong([3, -2, 0, 4, -1]))
+```
+Chương trình in ra kết quả nào?
+A. 4
+B. 10
+*C. 7
+D. -3
+Lời giải: Hàm chỉ cộng các số lớn hơn 0 của danh sách: 3 + 4 = 7. (4 là tổng tất cả các số.)
+
+Câu 15. Cho đoạn chương trình sau:
+```python
+def f_sum(A, b):
+    S = 0
+    for x in A:
+        if b == 0:
+            S = S + x
+        else:
+            if x > 0:
+                S = S + x
+    return S
+print(f_sum([5, -3, 2], 0))
+```
+Chương trình in ra kết quả nào?
+A. 7
+B. 10
+C. 0
+*D. 4
+Lời giải: Đối số thứ hai là 0 nên b = 0, hàm cộng tất cả các số của danh sách: 5 - 3 + 2 = 4.
+
+Câu 16. Cho đoạn chương trình sau:
+```python
+def f_dem(msg, sep):
+    xlist = msg.split(sep)
+    return len(xlist)
+print(f_dem("an-binh-thoi", "-"))
+```
+Chương trình in ra kết quả nào?
+A. 1
+*B. 3
+C. 12
+D. 2
+Lời giải: Tham số sep nhận "-", lệnh split("-") tách xâu thành ['an', 'binh', 'thoi'] có 3 phần tử. (12 là độ dài xâu, 2 là số dấu "-".)
+
+Câu 17. Cho đoạn chương trình sau:
+```python
+def change(s, c):
+    if c == 0:
+        return s.upper()
+    else:
+        return s.lower()
+print(change("Tin Hoc", 5))
+```
+Chương trình in ra kết quả nào?
+*A. tin hoc
+B. TIN HOC
+C. Tin Hoc
+D. Báo lỗi vì c chỉ được bằng 0 hoặc 1
+Lời giải: c = 5 khác 0 nên hàm trả lại xâu chuyển sang chữ in thường: tin hoc.
+
+Câu 18. Cho đoạn chương trình sau:
+```python
+def power(a, b, c):
+    return (a + b)**c
+print(power(1, 1, 5))
+```
+Chương trình in ra kết quả nào?
+A. 10
+B. 2
+*C. 32
+D. 25
+Lời giải: (1 + 1) mũ 5 = 2⁵ = 32. (10 là kết quả nếu nhân (a + b) với c; 2 là kết quả của 1 + 1**5 khi thiếu ngoặc.)
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+def merge_str(s1, s2):
+    S = ""
+    l1 = len(s1)
+    l2 = len(s2)
+    l = min(l1, l2)
+    for i in range(l):
+        S = S + s1[i] + s2[i]
+    if l1 < l2:
+        for i in range(l, l2):
+            S = S + s2[i]
+    if l2 < l1:
+        for i in range(l, l1):
+            S = S + s1[i]
+    return S
+print(merge_str("abc", "12"))
+```
+Chương trình in ra kết quả nào?
+A. abc12
+B. a1b2
+C. 1a2bc
+*D. a1b2c
+Lời giải: l = 2; vòng lặp đầu ghép a1, b2 được "a1b2"; s1 dài hơn nên thêm phần còn lại "c" của s1: a1b2c.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+def dem(s, c):
+    k = 0
+    for ch in s:
+        if ch == c:
+            k = k + 1
+    return k
+print(dem("banana", "a") + dem("banana", "n"))
+```
+Chương trình in ra kết quả nào?
+A. 3
+*B. 5
+C. 2
+D. 6
+Lời giải: dem("banana", "a") đếm được 3 chữ a, dem("banana", "n") đếm được 2 chữ n; tổng là 5.
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+def f(a, b):
+    return a - 2*b
+a = 1
+b = 5
+print(f(b, a))
+```
+Chương trình in ra kết quả nào?
+*A. 3
+B. -9
+C. 9
+D. -3
+Lời giải: Đối số truyền theo thứ tự, không theo tên: tham số a nhận giá trị của đối số thứ nhất b = 5, tham số b nhận giá trị của đối số thứ hai a = 1. Hàm trả lại 5 - 2·1 = 3. (-9 là kết quả nếu hiểu nhầm a nhận 1, b nhận 5.)
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+def ucln(a, b):
+    while b != 0:
+        r = a % b
+        a = b
+        b = r
+    return a
+print(ucln(18, 48))
+```
+Chương trình in ra kết quả nào?
+A. 3
+B. 144
+*C. 6
+D. 2
+Lời giải: (a, b) lần lượt là (18, 48) → (48, 18) → (18, 12) → (12, 6) → (6, 0); khi b = 0 hàm trả lại a = 6, là ƯCLN của 18 và 48.
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+def tb(A):
+    S = 0
+    for x in A:
+        S = S + x
+    return S / len(A)
+s = "4 8 9"
+A = s.split()
+B = []
+for x in A:
+    B.append(int(x))
+print(tb(B))
+```
+Chương trình in ra kết quả nào?
+A. 21
+B. 3
+C. 7
+*D. 7.0
+Lời giải: B = [4, 8, 9]; khi gọi tb(B), tham số A nhận danh sách B. Tổng 21 chia cho len(A) = 3; phép chia / luôn cho số thực nên in ra 7.0 (không phải 7).
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+def xep_loai(d):
+    if d >= 8:
+        return "Giỏi"
+    else:
+        if d >= 6.5:
+            return "Khá"
+        else:
+            return "TB"
+dem = 0
+for d in [9, 7, 8, 6, 6.5]:
+    if xep_loai(d) == "Khá":
+        dem = dem + 1
+print(dem)
+```
+Chương trình in ra kết quả nào?
+A. 1
+*B. 2
+C. 3
+D. 4
+Lời giải: xep_loai trả lại "Giỏi" với 9 và 8, "Khá" với 7 và 6.5, "TB" với 6. Có 2 điểm xếp loại Khá.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho hàm sau:
+```python
+def tong3(a, b, c):
+    return a + b + c
+```
+a) Khi gọi `tong3(2, 3, 4)`, tham số b nhận giá trị 3. (Đ)
+b) Với x = 4 đã được gán trước, lời gọi `tong3(1, x, 2*x)` trả lại 13. (Đ)
+c) Lời gọi `tong3(1, 2)` trả lại 3. (S)
+d) Muốn hàm nhận được giá trị thì đối số phải có tên trùng tên tham số, tức là phải gọi `tong3(a, b, c)`. (S)
+Lời giải: a) Đối số truyền cho tham số theo thứ tự: a = 2, b = 3, c = 4. b) Đối số có thể là số, biến hoặc biểu thức: 1 + 4 + 8 = 13. c) Số đối số (2) phải bằng số tham số (3); thiếu đối số Python báo lỗi TypeError. d) Tên đối số không cần trùng tên tham số; nếu a, b, c chưa có giá trị ở ngoài hàm thì lời gọi tong3(a, b, c) còn báo lỗi NameError.
+
+Câu 2. Cho chương trình sau:
+```python
+def prime(n):
+    C = 0
+    k = 1
+    while k < n:
+        if n%k == 0:
+            C = C + 1
+        k = k + 1
+    if C == 1:
+        return True
+    else:
+        return False
+m = int(input())
+n = int(input())
+for k in range(m, n+1):
+    if prime(k):
+        print(k, end = " ")
+```
+a) Lời gọi `prime(1)` trả lại False. (Đ)
+b) Khi nhập m = 20 và n = 30, chương trình in ra đúng hai số là 23 và 29. (Đ)
+c) Khi nhập m = 1 và n = 10, chương trình in ra: 1 2 3 5 7 (S)
+d) Nếu đổi tên tham số n của hàm prime thành t (đổi cả ở dòng def và mọi chỗ dùng n bên trong hàm) thì kết quả chương trình không thay đổi. (Đ)
+Lời giải: a) Với n = 1 vòng while không chạy nên C = 0, khác 1, hàm trả lại False. b) Từ 20 đến 30 chỉ có 23 và 29 là số nguyên tố. c) prime(1) trả lại False nên số 1 không được in; kết quả là 2 3 5 7. d) Tên tham số chỉ dùng bên trong hàm; khi gọi prime(k), tham số (dù tên là n hay t) đều nhận giá trị của đối số k nên kết quả như cũ.
+
+Câu 3. Cho hàm sau:
+```python
+def dem_lon(A, k):
+    d = 0
+    for x in A:
+        if x > k:
+            d = d + 1
+    return d
+A = [5, 12, 7, 20, 9]
+```
+a) Lời gọi `dem_lon(A, 8)` trả lại 3. (Đ)
+b) Lời gọi `dem_lon(A, 20)` trả lại 1. (S)
+c) Lời gọi `dem_lon([1, 2, 3], 0)` trả lại 3. (Đ)
+d) Trong hàm, tham số A được dùng như một danh sách để duyệt bằng vòng lặp for. (Đ)
+Lời giải: a) Các số lớn hơn 8 là 12, 20, 9 nên kết quả là 3. b) Không có số nào lớn hơn 20 (20 > 20 là sai) nên kết quả là 0. c) Cả ba số 1, 2, 3 đều lớn hơn 0 nên kết quả là 3; đối số có thể là một danh sách viết trực tiếp. d) Lệnh for x in A duyệt từng phần tử của danh sách mà tham số A nhận được.
+
+Câu 4. Cho chương trình sau:
+```python
+def lap(s, n):
+    kq = ""
+    for i in range(n):
+        kq = kq + s
+    return kq
+x = input()
+print(lap(x, 3))
+```
+a) Khi người dùng nhập ab, chương trình in ra ababab. (Đ)
+b) Biểu thức `len(lap("ab", 4))` có giá trị là 6. (S)
+c) Khi người dùng nhập 12, chương trình in ra 36. (S)
+d) Trong lời gọi `lap(x, 3)`, biến x là đối số thứ nhất, giá trị của x được truyền cho tham số s. (Đ)
+Lời giải: a) Hàm ghép xâu s với chính nó n = 3 lần. b) lap("ab", 4) là "abababab" gồm 8 kí tự. c) input() trả lại xâu "12", hàm ghép xâu nên in ra 121212 chứ không nhân số. d) Đối số thứ nhất x truyền cho tham số thứ nhất s, đối số thứ hai 3 truyền cho tham số n.

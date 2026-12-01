@@ -1,0 +1,377 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Cho hàm được định nghĩa bởi dòng `def dien_tich(a, b):`. Các tham số của hàm này là
+A. dien_tich
+*B. a và b
+C. def
+D. dien_tich, a và b
+Lời giải: Tham số là các tên ghi trong cặp ngoặc ở dòng def khi định nghĩa hàm: a và b. dien_tich là tên hàm, def là từ khoá.
+
+Câu 2. Trong lời gọi hàm `dien_tich(3, 5)`, hai số 3 và 5 được gọi là
+*A. các đối số.
+B. các tham số.
+C. các tên hàm.
+D. các từ khoá.
+Lời giải: Các giá trị được truyền vào khi gọi hàm là đối số (argument).
+
+Câu 3. Thuật ngữ tiếng Anh "parameter" trong lập trình được dịch là
+A. đối số
+B. hàm
+C. giá trị trả lại
+*D. tham số
+Lời giải: parameter là tham số, argument là đối số.
+
+Câu 4. Theo SGK, khi gọi hàm thì số lượng giá trị được truyền vào hàm
+A. luôn nhiều hơn số tham số một đơn vị.
+B. có thể tuỳ ý, không phụ thuộc số tham số.
+*C. bằng số tham số trong khai báo của hàm.
+D. luôn bằng 1.
+Lời giải: Số lượng giá trị (đối số) được truyền vào hàm bằng với số tham số trong khai báo của hàm.
+
+Câu 5. Hàm f có ba tham số a, b, c. Ở chương trình chính, các biến a, b, c chưa được gán giá trị mà vẫn gọi `f(a,b,c)`. Python báo lỗi nào?
+*A. NameError
+B. SyntaxError
+C. IndexError
+D. ZeroDivisionError
+Lời giải: Các biến dùng làm đối số chưa có giá trị nên Python không xác định được tên a và báo lỗi NameError: name 'a' is not defined. Tên tham số chỉ dùng bên trong định nghĩa hàm.
+
+Câu 6. Sử dụng chương trình con mang lại lợi ích nào sau đây?
+A. Không cần định nghĩa hàm trước khi gọi.
+B. Chương trình không bao giờ có lỗi.
+C. Không cần dùng biến trong chương trình.
+*D. Chương trình chính có cấu trúc rõ ràng, dễ hiểu hơn.
+Lời giải: Theo SGK, chương trình con giúp chia bài toán lớn thành các bài toán nhỏ, chương trình chính rõ ràng, dễ hiểu, thuận tiện hiệu chỉnh và nâng cấp.
+
+Câu 7. Trong bài toán in các số nguyên tố không vượt quá n, vì sao SGK dùng hàm prime(n) để kiểm tra số nguyên tố?
+A. Vì Python không có lệnh while.
+*B. Vì việc kiểm tra số nguyên tố được lặp lại nhiều lần với các số khác nhau.
+C. Vì hàm làm cho chương trình chính dài hơn.
+D. Vì không thể dùng lệnh if trong chương trình chính.
+Lời giải: Việc kiểm tra một số có là số nguyên tố được lặp đi lặp lại với k từ 1 đến n; viết thành hàm prime giúp chương trình có cấu trúc rõ ràng, dễ hiểu hơn.
+
+Câu 8. Dòng nào sau đây khai báo đúng một hàm tên f có hai tham số x, y?
+A. `def f(x, y)`
+B. `f(x, y):`
+*C. `def f(x, y):`
+D. `def f x, y:`
+Lời giải: Dòng khai báo hàm gồm từ khoá def, tên hàm, cặp ngoặc chứa các tham số và kết thúc bằng dấu hai chấm.
+
+Câu 9. Trong định nghĩa hàm, lệnh nào kết thúc hàm và trả lại giá trị cho nơi gọi hàm?
+A. print
+B. input
+C. def
+*D. return
+Lời giải: Hàm kết thúc khi gặp lệnh return và trả lại giá trị viết sau return.
+
+Câu 10. Cho đoạn chương trình sau:
+```python
+def f(a, b, c):
+    return a*b + c
+print(f(2, 3, 4))
+```
+Chương trình in ra kết quả nào?
+*A. 10
+B. 14
+C. 24
+D. 9
+Lời giải: a = 2, b = 3, c = 4 nên hàm trả lại 2·3 + 4 = 10. (14 là 2·(3 + 4), 24 là 2·3·4, 9 là 2 + 3 + 4.)
+
+Câu 11. Cho đoạn chương trình sau:
+```python
+def f(x, y):
+    return x - y
+a = 8
+b = 3
+print(f(b, a))
+```
+Chương trình in ra kết quả nào?
+A. 5
+B. 11
+*C. -5
+D. Báo lỗi vì tên đối số khác tên tham số
+Lời giải: Tham số x nhận giá trị của đối số thứ nhất b = 3, tham số y nhận giá trị của đối số thứ hai a = 8; hàm trả lại 3 - 8 = -5. Tên đối số không cần trùng tên tham số.
+
+Câu 12. Cho đoạn chương trình sau:
+```python
+def tb(a, b):
+    return (a + b) / 2
+print(tb(7, 8))
+```
+Chương trình in ra kết quả nào?
+A. 7
+*B. 7.5
+C. 15
+D. 11.0
+Lời giải: (7 + 8) / 2 = 7.5. (11.0 là kết quả nếu thiếu ngoặc: 7 + 8 / 2.)
+
+Câu 13. Cho đoạn chương trình sau:
+```python
+def kt(n):
+    if n % 2 == 0:
+        return "chẵn"
+    else:
+        return "lẻ"
+print(kt(7), kt(10))
+```
+Chương trình in ra kết quả nào?
+A. chẵn lẻ
+B. lẻ lẻ
+C. chẵn chẵn
+*D. lẻ chẵn
+Lời giải: 7 chia 2 dư 1 nên kt(7) trả lại "lẻ"; 10 chia hết cho 2 nên kt(10) trả lại "chẵn". print in hai giá trị theo thứ tự, cách nhau một dấu cách.
+
+Câu 14. Cho đoạn chương trình sau:
+```python
+def tongduong(A):
+    S = 0
+    for k in A:
+        if k > 0:
+            S = S + k
+    return S
+print(tongduong([-5, -2, 0]))
+```
+Chương trình in ra kết quả nào?
+*A. 0
+B. -7
+C. 7
+D. Báo lỗi vì danh sách không có số dương
+Lời giải: Danh sách không có số nào lớn hơn 0 nên S giữ nguyên giá trị ban đầu là 0, hàm trả lại 0.
+
+Câu 15. Cho đoạn chương trình sau:
+```python
+def f_sum(A, b):
+    S = 0
+    for x in A:
+        if b == 0:
+            S = S + x
+        else:
+            if x > 0:
+                S = S + x
+    return S
+print(f_sum([2, -7, 5, 0], 3))
+```
+Chương trình in ra kết quả nào?
+A. 0
+B. 14
+*C. 7
+D. 3
+Lời giải: b = 3 khác 0 nên hàm chỉ cộng các số dương: 2 + 5 = 7. (0 là tổng tất cả các số, ứng với b = 0.)
+
+Câu 16. Cho đoạn chương trình sau:
+```python
+def f_dem(msg, sep):
+    xlist = msg.split(sep)
+    return len(xlist)
+print(f_dem("1;2;3;4", ";"))
+```
+Chương trình in ra kết quả nào?
+A. 3
+*B. 4
+C. 7
+D. 1
+Lời giải: split(";") tách xâu thành ['1', '2', '3', '4'] gồm 4 phần tử. (3 là số dấu ";", 7 là độ dài xâu.)
+
+Câu 17. Cho đoạn chương trình sau:
+```python
+def power(a, b, c):
+    return (a + b)**c
+print(power(2, 1, 2))
+```
+Chương trình in ra kết quả nào?
+A. 6
+B. 3
+C. 5
+*D. 9
+Lời giải: (2 + 1) mũ 2 = 3² = 9. (6 là (2 + 1)·2; 3 là 2 + 1**2 khi thiếu ngoặc; 5 là 2 + 1 + 2.)
+
+Câu 18. Cho đoạn chương trình sau:
+```python
+def change(ho_ten, c):
+    if c == 0:
+        return ho_ten.upper()
+    else:
+        return ho_ten.lower()
+print(change("An Thới", 0))
+```
+Chương trình in ra kết quả nào?
+*A. AN THỚI
+B. an thới
+C. An Thới
+D. AN Thới
+Lời giải: c = 0 nên hàm trả lại xâu chuyển hết sang chữ in hoa: AN THỚI (chữ có dấu cũng được chuyển).
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+def merge_str(s1, s2):
+    S = ""
+    l1 = len(s1)
+    l2 = len(s2)
+    l = min(l1, l2)
+    for i in range(l):
+        S = S + s1[i] + s2[i]
+    if l1 < l2:
+        for i in range(l, l2):
+            S = S + s2[i]
+    if l2 < l1:
+        for i in range(l, l1):
+            S = S + s1[i]
+    return S
+print(merge_str("12345", "ab"))
+```
+Chương trình in ra kết quả nào?
+A. a1b2345
+B. 12345ab
+*C. 1a2b345
+D. 1a2b
+Lời giải: l = 2; ghép từng cặp 1a, 2b được "1a2b"; s1 dài hơn nên thêm phần còn lại "345": 1a2b345. Kí tự của s1 đứng trước kí tự của s2 trong mỗi cặp.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+def prime(n):
+    C = 0
+    k = 1
+    while k < n:
+        if n%k == 0:
+            C = C + 1
+        k = k + 1
+    if C == 1:
+        return True
+    else:
+        return False
+dem = 0
+for k in range(10, 20):
+    if prime(k):
+        dem = dem + 1
+print(dem)
+```
+Chương trình in ra kết quả nào?
+A. 5
+*B. 4
+C. 10
+D. 3
+Lời giải: k chạy từ 10 đến 19; các số nguyên tố là 11, 13, 17, 19 nên dem = 4.
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+def binh_phuong(x):
+    return x*x
+def tong_bp(a, b):
+    return binh_phuong(a) + binh_phuong(b)
+print(tong_bp(3, 4))
+```
+Chương trình in ra kết quả nào?
+A. 49
+B. 7
+C. 14
+*D. 25
+Lời giải: Hàm tong_bp gọi hàm binh_phuong hai lần: 3·3 + 4·4 = 9 + 16 = 25. (49 là (3 + 4)².)
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+def ucln(a, b):
+    while b != 0:
+        r = a % b
+        a = b
+        b = r
+    return a
+s = "15,40"
+A = s.split(",")
+print(ucln(int(A[0]), int(A[1])))
+```
+Chương trình in ra kết quả nào?
+*A. 5
+B. 15
+C. 120
+D. Báo lỗi vì A[0], A[1] là xâu
+Lời giải: A = ['15', '40'], đổi bằng int() được 15 và 40. (a, b): (15, 40) → (40, 15) → (15, 10) → (10, 5) → (5, 0); hàm trả lại 5.
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+def dem_so(s):
+    d = 0
+    for ch in s:
+        if "0" <= ch <= "9":
+            d = d + 1
+    return d
+print(dem_so("Lop 10A1") * 2)
+```
+Chương trình in ra kết quả nào?
+A. 3
+*B. 6
+C. 8
+D. 16
+Lời giải: Xâu "Lop 10A1" có 3 chữ số (1, 0, 1) nên dem_so trả lại 3; nhân 2 được 6.
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+def f(n):
+    return n*2 + 1
+x = 1
+for i in range(3):
+    x = f(x)
+print(x)
+```
+Chương trình in ra kết quả nào?
+A. 7
+B. 31
+*C. 15
+D. 9
+Lời giải: Mỗi vòng lặp gọi hàm với đối số là giá trị hiện tại của x: x lần lượt là 1 → 3 → 7 → 15.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho hàm sau:
+```python
+def thuong(a, b):
+    return a // b
+```
+a) Lời gọi `thuong(17, 5)` trả lại 3. (Đ)
+b) Lời gọi `thuong(5, 17)` cũng trả lại 3. (S)
+c) Với x = 10 đã được gán trước, lời gọi `thuong(x, 4)` trả lại 2. (Đ)
+d) Lời gọi `thuong(2*5, 3)` báo lỗi vì đối số không được là biểu thức. (S)
+Lời giải: a) 17 // 5 = 3. b) Khi đó a = 5, b = 17, 5 // 17 = 0. c) a nhận giá trị 10 của x, 10 // 4 = 2. d) Đối số có thể là biểu thức; 2*5 được tính bằng 10 rồi truyền cho a, kết quả 10 // 3 = 3.
+
+Câu 2. Cho chương trình sau:
+```python
+def lon_nhat(A):
+    m = A[0]
+    for x in A:
+        if x > m:
+            m = x
+    return m
+B = [3, 9, -2, 9, 4]
+C = [-8, -3, -5]
+```
+a) Lời gọi `lon_nhat(B)` trả lại 9. (Đ)
+b) Lời gọi `lon_nhat(C)` trả lại 0. (S)
+c) Hai lời gọi `lon_nhat(B)` và `lon_nhat(C)` dùng cùng một hàm; tham số A lần lượt nhận danh sách B rồi danh sách C. (Đ)
+d) Lời gọi `lon_nhat([])` (danh sách rỗng) trả lại 0. (S)
+Lời giải: a) Số lớn nhất của B là 9. b) m bắt đầu bằng A[0] = -8, số lớn nhất của C là -3 (không có số 0 trong C). c) Hàm viết một lần, dùng cho nhiều danh sách nhờ đối số khác nhau. d) Danh sách rỗng không có phần tử A[0] nên lệnh m = A[0] báo lỗi IndexError.
+
+Câu 3. Cho chương trình sau:
+```python
+def tach(s, sep):
+    A = s.split(sep)
+    return A[len(A)-1]
+x = input()
+print(tach(x, "/"))
+```
+a) Khi người dùng nhập 30/11/2026, chương trình in ra 2026. (Đ)
+b) Lời gọi `tach("a b c", " ")` trả lại xâu "c". (Đ)
+c) Lời gọi `tach("abc", "/")` trả lại xâu rỗng. (S)
+d) Nếu đổi dòng cuối thành `print(tach("/", x))` thì khi nhập 30/11/2026 chương trình vẫn in ra 2026. (S)
+Lời giải: a) split("/") cho ['30', '11', '2026'], hàm trả lại phần tử cuối là '2026'. b) Tách theo dấu cách được ['a', 'b', 'c'], phần tử cuối là 'c'. c) "abc" không có "/" nên A = ['abc'], hàm trả lại 'abc'. d) Đổi thứ tự đối số thì s = "/" và sep = "30/11/2026"; "/" không chứa xâu đó nên A = ['/'] và chương trình in ra /.
+
+Câu 4. Cho chương trình sau:
+```python
+def diem_tb(a, b, c):
+    return (a + b*2 + c*3) / 6
+s = input()
+A = s.split()
+print(diem_tb(float(A[0]), float(A[1]), float(A[2])))
+```
+a) Khi người dùng nhập 5 8 9, chương trình in ra 8.0. (Đ)
+b) Với dữ liệu vào 5 8 9, đối số thứ hai float(A[1]) có giá trị 8.0 và được truyền cho tham số b. (Đ)
+c) Khi người dùng nhập 9 8 5, chương trình vẫn in ra 8.0. (S)
+d) Nếu bỏ float() và gọi `diem_tb(A[0], A[1], A[2])` thì chương trình vẫn in ra 8.0. (S)
+Lời giải: a) (5 + 16 + 27) / 6 = 48 / 6 = 8.0. b) Đối số thứ hai truyền cho tham số thứ hai b. c) Khi đó (9 + 16 + 15) / 6 = 40 / 6 ≈ 6.67, khác 8.0 vì các tham số có hệ số khác nhau. d) A[0], A[1], A[2] là xâu; b*2 là phép lặp xâu, a + b*2 + c*3 là phép ghép xâu, đến phép chia / thì báo lỗi TypeError.

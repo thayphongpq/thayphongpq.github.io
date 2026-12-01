@@ -1,0 +1,420 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Python, biến được khai báo (gán giá trị lần đầu) bên trong một hàm có phạm vi hoạt động ở đâu?
+*A. Chỉ bên trong hàm đó.
+B. Trong toàn bộ chương trình.
+C. Chỉ trong chương trình chính.
+D. Trong mọi hàm được định nghĩa sau hàm đó.
+Lời giải: Theo SGK, tất cả các biến khai báo bên trong hàm đều có tính địa phương (cục bộ), không có hiệu lực ở bên ngoài hàm.
+
+Câu 2. Theo SGK, muốn lệnh gán bên trong hàm f làm thay đổi được biến t đã khai báo ở chương trình chính thì cần làm gì?
+*A. Khai báo `global t` bên trong hàm f, trước lệnh gán cho t.
+B. Khai báo `global t` ở chương trình chính, trước khi gọi hàm f.
+C. Khai báo `global t` ngay sau lệnh return của hàm f.
+D. Chỉ cần đặt tên biến trong hàm trùng với tên t.
+Lời giải: Biến bên ngoài muốn có tác dụng bên trong hàm thì phải khai báo lại trong hàm với từ khoá global, trước khi dùng. Lệnh sau return không được thực hiện; trùng tên mà không có global thì lệnh gán chỉ tạo biến cục bộ mới.
+
+Câu 3. Khi thực hiện lệnh return bên trong một hàm thì điều gì xảy ra?
+A. Hàm chạy tiếp các lệnh viết sau return rồi mới kết thúc.
+*B. Hàm kết thúc và trả lại giá trị cho nơi gọi hàm.
+C. Toàn bộ chương trình dừng lại.
+D. Giá trị sau return được in ra màn hình.
+Lời giải: Lệnh return kết thúc hàm và trả giá trị về chỗ gọi hàm; muốn in ra màn hình phải dùng print.
+
+Câu 4. Hai hàm f và g, mỗi hàm đều có một lệnh gán cho biến x trong thân hàm (không dùng global). Phát biểu nào sau đây đúng?
+A. Python báo lỗi vì hai hàm dùng trùng tên biến.
+B. Hai tên x chỉ cùng một biến, g thay đổi x thì x trong f cũng thay đổi.
+*C. Mỗi x là biến cục bộ của hàm chứa nó, hai biến độc lập với nhau.
+D. Chỉ hàm được định nghĩa trước mới được dùng tên x.
+Lời giải: Biến khai báo trong hàm chỉ có hiệu lực trong hàm đó, nên x của f và x của g là hai biến cục bộ khác nhau.
+
+Câu 5. Hàm được định nghĩa bằng dòng `def f(n):` và được gọi bằng lệnh `f(5)`. Phát biểu nào sau đây đúng?
+*A. n là tham số, 5 là đối số.
+B. n là đối số, 5 là tham số.
+C. Cả n và 5 đều là tham số.
+D. n là biến của chương trình chính.
+Lời giải: Biến ghi trong ngoặc khi định nghĩa hàm là tham số; giá trị truyền vào khi gọi hàm là đối số. Tham số n là biến cục bộ của hàm f.
+
+Câu 6. Biểu thức `k % 2 == 0` có giá trị True khi nào?
+A. Khi k là số lẻ.
+*B. Khi k là số chẵn.
+C. Khi k bằng 2.
+D. Khi k chia hết cho 4.
+Lời giải: k % 2 là số dư khi chia k cho 2; số dư bằng 0 khi và chỉ khi k chẵn.
+
+Câu 7. Trong Python, dòng chú thích (Python bỏ qua khi chạy chương trình) bắt đầu bằng kí tự nào?
+A. //
+*B. #
+C. --
+D. %
+Lời giải: Trong Python, phần đứng sau dấu # trên một dòng là chú thích, ví dụ dòng "# Chương trình chính".
+
+Câu 8. Cho A là một danh sách có 5 phần tử. Trong vòng lặp `for k in range(len(A)):`, biến k lần lượt nhận các giá trị nào?
+A. 1, 2, 3, 4, 5
+*B. 0, 1, 2, 3, 4
+C. Các phần tử của A
+D. 0, 1, 2, 3, 4, 5
+Lời giải: len(A) = 5, range(5) cho các số 0, 1, 2, 3, 4, đúng là các chỉ số của danh sách A.
+
+Câu 9. Cho đoạn chương trình sau:
+```python
+def f(n):
+    t = n + 1
+    return t
+t = 10
+k = f(5)
+print(k, t)
+```
+Chương trình in ra kết quả nào?
+*A. 6 10
+B. 6 6
+C. 10 6
+D. 11 10
+Lời giải: f(5) trả lại 6 nên k = 6. Lệnh gán t = n + 1 trong hàm tạo biến t cục bộ; biến t của chương trình chính vẫn là 10.
+
+Câu 10. Cho đoạn chương trình sau:
+```python
+def g(x):
+    return x * k
+k = 2
+a = g(5)
+k = 3
+b = g(5)
+print(a, b)
+```
+Chương trình in ra kết quả nào?
+A. 10 10
+*B. 10 15
+C. 15 15
+D. 15 10
+Lời giải: Hàm đọc giá trị của k ở chương trình chính lúc được gọi: lần đầu k = 2 nên a = 10, lần sau k = 3 nên b = 15.
+
+Câu 11. Cho đoạn chương trình sau:
+```python
+def f(a, b):
+    a = a + b
+    b = b * a
+    return a + b
+a, b = 1, 2
+print(f(10, 20), a, b)
+```
+Chương trình in ra kết quả nào?
+A. 630 30 600
+B. 9 1 2
+*C. 630 1 2
+D. 630 10 20
+Lời giải: Trong hàm a = 10 + 20 = 30, b = 20 * 30 = 600, trả lại 630. a, b trong hàm là tham số (biến cục bộ) nên a, b của chương trình chính vẫn là 1 và 2.
+
+Câu 12. Cho đoạn chương trình sau:
+```python
+def f(n):
+    global t
+    t = 2*n + 1
+    return t
+t = 10
+x = f(3)
+print(x + t)
+```
+Chương trình in ra kết quả nào?
+*A. 14
+B. 17
+C. 7
+D. 20
+Lời giải: f(3) gán t = 2*3 + 1 = 7; nhờ global t, đây là biến t của chương trình chính. x = 7, t = 7 nên in ra 14 (17 là kết quả nếu t vẫn là 10).
+
+Câu 13. Cho đoạn chương trình sau:
+```python
+def f(x, y):
+    a = 2*(x + y)
+    print(a + n)
+n = 5
+f(2, 3)
+```
+Chương trình in ra kết quả nào?
+*A. 15
+B. 10
+C. 5
+D. 20
+Lời giải: Trong hàm a = 2*(2 + 3) = 10; hàm chỉ đọc biến n của chương trình chính (n = 5) nên in ra 10 + 5 = 15.
+
+Câu 14. Cho đoạn chương trình sau:
+```python
+def dem():
+    c = 0
+    c = c + 1
+    return c
+s = 0
+for i in range(3):
+    s = s + dem()
+print(s)
+```
+Chương trình in ra kết quả nào?
+A. 6
+B. 1
+C. 0
+*D. 3
+Lời giải: Mỗi lần gọi, hàm gán lại c = 0 rồi tăng lên 1 nên luôn trả lại 1. Gọi 3 lần, s = 1 + 1 + 1 = 3.
+
+Câu 15. Cho đoạn chương trình sau:
+```python
+def tinh(x):
+    y = x * x
+    return y
+z = tinh(4)
+print(z + y)
+```
+Khi chạy chương trình, điều gì xảy ra?
+A. In ra 32
+B. In ra 16
+*C. Báo lỗi NameError ở dòng print
+D. In ra 20
+Lời giải: y là biến cục bộ của hàm tinh, chương trình chính không dùng được nên lệnh print(z + y) báo lỗi NameError (tên y chưa được định nghĩa).
+
+Câu 16. Cho đoạn chương trình sau:
+```python
+def tong(n):
+    s = 0
+    for i in range(1, n + 1):
+        s = s + i
+    return s
+s = 100
+print(tong(4) + s)
+```
+Chương trình in ra kết quả nào?
+A. 10
+*B. 110
+C. 200
+D. 104
+Lời giải: tong(4) = 1 + 2 + 3 + 4 = 10, tính bằng biến s cục bộ; biến s của chương trình chính vẫn là 100. In ra 10 + 100 = 110.
+
+Câu 17. Cho đoạn chương trình sau:
+```python
+def Select(A, x):
+    B = []
+    for k in range(len(A)):
+        if A[k] >= x:
+            B.append(A[k])
+    return B
+print(Select([4, 9, 2, 7, 5], 5))
+```
+Chương trình in ra kết quả nào?
+A. [9, 7]
+*B. [9, 7, 5]
+C. [4, 2]
+D. [5, 7, 9]
+Lời giải: Hàm giữ lại các phần tử lớn hơn hoặc bằng 5, theo đúng thứ tự trong danh sách: 9, 7, 5 (phần tử bằng 5 cũng được giữ).
+
+Câu 18. Cho đoạn chương trình sau:
+```python
+def Tach_day(A):
+    B = []
+    C = []
+    for k in range(len(A)):
+        if k % 2 == 0:
+            B.append(A[k])
+        else:
+            C.append(A[k])
+    return B, C
+B, C = Tach_day([3, 8, 1, 6, 4])
+print(C)
+```
+Chương trình in ra kết quả nào?
+*A. [8, 6]
+B. [3, 1, 4]
+C. [8, 6, 4]
+D. [6, 8]
+Lời giải: C gồm các phần tử có chỉ số lẻ (1 và 3) của danh sách: A[1] = 8, A[3] = 6. Hàm trả lại hai danh sách ([3, 1, 4], [8, 6]).
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+dem = 0
+def tang(k):
+    global dem
+    dem = dem + k
+tang(2)
+tang(5)
+print(dem)
+```
+Chương trình in ra kết quả nào?
+A. 5
+B. 0
+*C. 7
+D. 2
+Lời giải: Nhờ global dem, mỗi lần gọi hàm làm tăng biến dem của chương trình chính: 0 + 2 = 2, rồi 2 + 5 = 7.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+def getB(A):
+    B = []
+    for x in A:
+        if x > 0:
+            B.append(x)
+    return B
+A = [3, -1, 0, 7, -5]
+B = getB(A)
+print(len(B) + len(A))
+```
+Chương trình in ra kết quả nào?
+A. 8
+*B. 7
+C. 5
+D. 3
+Lời giải: getB(A) = [3, 7] (số 0 không lớn hơn 0 nên không được lấy) có 2 phần tử; A có 5 phần tử. In ra 2 + 5 = 7.
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+def UB(m, n):
+    a, b = m, n
+    while b != 0:
+        r = a % b
+        a = b
+        b = r
+    return a, m*n//a
+u, b = UB(8, 12)
+print(u, b)
+```
+Chương trình in ra kết quả nào?
+A. 4 96
+B. 24 4
+*C. 4 24
+D. 8 12
+Lời giải: Vòng lặp tìm ƯCLN: (a, b) = (8, 12) → (12, 8) → (8, 4) → (4, 0), a = 4. Hàm trả lại 4 và 8*12//4 = 24 (BCNN). u = 4, b = 24 (b của chương trình chính khác b cục bộ trong hàm).
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+def hop_le(d, m, y):
+    songay = [31,28,31,30,31,30,31,31,30,31,30,31]
+    if y % 400 == 0 or (y % 4 == 0 and y % 100 != 0):
+        songay[1] = 29
+    return 1 <= m <= 12 and 1 <= d <= songay[m-1]
+dem = 0
+for y in [2024, 2100, 2000, 2023]:
+    if hop_le(29, 2, y):
+        dem = dem + 1
+print(dem)
+```
+Chương trình in ra kết quả nào?
+A. 3
+B. 1
+*C. 2
+D. 4
+Lời giải: Ngày 29/2 hợp lệ khi năm nhuận. 2024 chia hết cho 4, không chia hết cho 100: nhuận. 2100 chia hết cho 100 nhưng không chia hết cho 400: không nhuận. 2000 chia hết cho 400: nhuận. 2023 không chia hết cho 4: không nhuận. Có 2 năm, in ra 2.
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+t = 1
+def f(n):
+    global t
+    t = t * n
+    return t
+s = 0
+for i in range(1, 4):
+    s = s + f(i)
+print(s, t)
+```
+Chương trình in ra kết quả nào?
+*A. 9 6
+B. 6 6
+C. 9 1
+D. 3 1
+Lời giải: Nhờ global t, t của chương trình chính thay đổi sau mỗi lần gọi: f(1) → t = 1, f(2) → t = 2, f(3) → t = 6. s = 1 + 2 + 6 = 9, t = 6.
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+def Dau(sList):
+    cList = []
+    for s in sList:
+        cList.append(s[0])
+    return cList
+s = "Lớp"
+kq = Dau(["Tin", "học", "Mười"])
+print("".join(kq), s)
+```
+Chương trình in ra kết quả nào?
+A. ThM M
+B. Tin Lớp
+*C. ThM Lớp
+D. T h M Lớp
+Lời giải: Hàm lấy kí tự đầu của từng xâu: ['T', 'h', 'M'], nối liền nhau được "ThM". Biến s trong vòng lặp của hàm là biến cục bộ nên s của chương trình chính vẫn là "Lớp".
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho chương trình sau:
+```python
+def func(a, b):
+    n = 10
+    a = a*2
+    b = a + b
+    return a + b + n
+a = 1
+b = 2
+k = func(a, b)
+```
+a) Sau khi chạy chương trình, biến k có giá trị 16. (Đ)
+b) Trong lần gọi func(a, b), ngay sau lệnh a = a*2 thì biến a của hàm có giá trị 2. (Đ)
+c) Các tham số a, b trong định nghĩa hàm func là biến cục bộ của hàm. (Đ)
+d) Lệnh func(3, 1) trả lại giá trị 20. (S)
+Lời giải: a) Trong hàm a = 2, b = 2 + 2 = 4, trả lại 2 + 4 + 10 = 16. b) a nhận giá trị 1 rồi gán a = 1*2 = 2. c) Tham số chỉ có hiệu lực trong hàm, như biến cục bộ. d) func(3, 1): a = 6, b = 6 + 1 = 7, trả lại 6 + 7 + 10 = 23, không phải 20.
+
+Câu 2. Cho chương trình sau:
+```python
+t = 0
+def g1(n):
+    t = n
+def g2(n):
+    global t
+    t = n
+g1(5)
+print(t)
+g2(7)
+print(t)
+```
+a) Dòng thứ nhất chương trình in ra là 0. (Đ)
+b) Dòng thứ hai chương trình in ra là 7. (Đ)
+c) Lệnh t = n trong hàm g1 làm thay đổi biến t của chương trình chính. (S)
+d) Nếu đổi lệnh g2(7) thành g1(7) thì dòng thứ hai in ra là 7. (S)
+Lời giải: a), c) Trong g1 không có global nên t = n tạo biến t cục bộ; t của chương trình chính vẫn là 0. b) g2 có global t nên gán t = 7 cho biến t của chương trình chính. d) g1(7) không làm thay đổi t của chương trình chính, dòng thứ hai in ra 0.
+
+Câu 3. Cho hàm sau:
+```python
+def Tach_tu(Str, c):
+    A = Str.split()
+    for k in range(len(A)):
+        if c == 0:
+            A[k] = A[k].upper()
+        if c == 1:
+            A[k] = A[k].lower()
+        if c == 2:
+            A[k] = A[k].title()
+    return A
+```
+a) `Tach_tu("học TIN vui", 1)` cho kết quả ['học', 'tin', 'vui']. (Đ)
+b) `Tach_tu("học TIN vui", 2)` cho kết quả ['Học', 'TIN', 'Vui']. (S)
+c) `Tach_tu("học TIN vui", 3)` báo lỗi vì c không bằng 0, 1 hoặc 2. (S)
+d) Danh sách A là biến cục bộ của hàm; sau lệnh `B = Tach_tu("học TIN vui", 0)` ở chương trình chính thì B là ['HỌC', 'TIN', 'VUI']. (Đ)
+Lời giải: a) lower() chuyển mọi chữ thành chữ thường. b) title() viết hoa kí tự đầu mỗi từ, các kí tự khác chuyển về chữ thường nên được ['Học', 'Tin', 'Vui']. c) Không lệnh if nào được thực hiện, hàm vẫn trả lại ['học', 'TIN', 'vui'], không báo lỗi. d) A chỉ có hiệu lực trong hàm; kết quả được đưa ra ngoài bằng return và gán cho B; upper() chuyển mọi chữ thành chữ in hoa.
+
+Câu 4. Cho chương trình sau:
+```python
+def Nhap():
+    s = input()
+    A = s.split()
+    for k in range(len(A)):
+        A[k] = int(A[k])
+    return A
+def getC(A):
+    C = []
+    for x in A:
+        if x < 0:
+            C.append(x)
+    return C
+A = Nhap()
+C = getC(A)
+print(len(A), C)
+```
+Khi chạy, người dùng nhập: 4 -2 0 -7 9 (các số cách nhau một dấu cách).
+a) Chương trình in ra: 5 [-2, -7] (Đ)
+b) Sau khi chạy, A[0] + A[1] ở chương trình chính có giá trị 2. (Đ)
+c) Danh sách C có chứa số 0. (S)
+d) Nếu người dùng nhập 4,-2,0 (các số cách nhau bởi dấu phẩy) thì chương trình vẫn chạy bình thường. (S)
+Lời giải: a) A = [4, -2, 0, -7, 9] có 5 phần tử; C gồm các số nhỏ hơn 0 theo thứ tự: [-2, -7]. b) A gồm các số nguyên nên A[0] + A[1] = 4 + (-2) = 2. c) 0 không nhỏ hơn 0 nên không vào C. d) Xâu "4,-2,0" không có dấu cách, split() cho một phần tử '4,-2,0'; int('4,-2,0') báo lỗi ValueError.

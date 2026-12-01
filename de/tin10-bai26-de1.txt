@@ -1,0 +1,328 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Python, từ khoá nào dùng để bắt đầu định nghĩa một hàm?
+A. `return`
+*B. `def`
+C. `function`
+D. `define`
+Lời giải: Hàm trong Python được định nghĩa bằng từ khoá def, theo sau là tên hàm, cặp ngoặc chứa tham số và dấu hai chấm.
+
+Câu 2. Theo SGK, trong Python, các chương trình con chính là
+*A. các hàm.
+B. các biến.
+C. các danh sách.
+D. các xâu kí tự.
+Lời giải: Người ta gom các khối lệnh lặp đi lặp lại thành chương trình con; trong Python, các hàm chính là các chương trình con.
+
+Câu 3. Để thiết lập hàm CÓ trả lại giá trị, trong khai báo hàm cần có lệnh nào?
+A. `print(<giá trị>)`
+B. `input(<giá trị>)`
+*C. `return <giá trị>`
+D. `def <giá trị>`
+Lời giải: Để thiết lập hàm trả lại giá trị, câu lệnh return trong khai báo hàm cần có <giá trị> đi kèm. Lệnh print() chỉ in ra màn hình, không trả lại giá trị.
+
+Câu 4. Câu lệnh gọi hàm trong Python có dạng chung nào sau đây?
+A. `def <tên hàm>`
+B. `<tên hàm>[<danh sách tham số hàm>]`
+C. `return <tên hàm>`
+*D. `<tên hàm>(<danh sách tham số hàm>)`
+Lời giải: Lệnh gọi hàm gồm tên hàm, theo sau là cặp ngoặc tròn chứa danh sách tham số (có thể bỏ trống), ví dụ print("Thời khoá biểu").
+
+Câu 5. Khối lệnh mô tả hàm được viết như thế nào?
+*A. Sau dấu hai chấm, viết lùi vào và thẳng hàng.
+B. Giữa cặp ngoặc vuông, mỗi lệnh cách nhau dấu phẩy.
+C. Trước dòng chứa từ khoá khai báo hàm.
+D. Sát lề trái, thẳng hàng với dòng khai báo hàm.
+Lời giải: Khối lệnh mô tả hàm được viết sau dấu ":" ở cuối dòng khai báo, các lệnh viết lùi vào và thẳng hàng với nhau.
+
+Câu 6. Phát biểu nào sau đây về tham số của hàm tự định nghĩa là đúng?
+A. Hàm bắt buộc phải có ít nhất một tham số.
+*B. Hàm có thể có hoặc không có tham số.
+C. Tham số của hàm chỉ được là số nguyên.
+D. Tham số được viết sau từ khoá return.
+Lời giải: Hàm có thể có hoặc không có tham số; tham số được viết trong cặp ngoặc sau tên hàm và có thể là số, xâu, danh sách...
+
+Câu 7. Hàm nào sau đây là hàm thiết kế sẵn của Python (người dùng không cần tự định nghĩa)?
+A. `numbers()`
+B. `meeting()`
+*C. `divmod()`
+D. `inc()`
+Lời giải: divmod() có trong Bảng 26.1 (Một số lệnh trong Python), là hàm thiết kế sẵn của Python. Các hàm numbers(), meeting(), inc() trong SGK là hàm do người dùng tự định nghĩa bằng def.
+
+Câu 8. Tên hàm nào sau đây đặt đúng quy tắc đặt tên định danh của Python?
+A. `2tong`
+B. `tinh tong`
+C. `def`
+*D. `tinh_tong`
+Lời giải: Tên hàm theo quy tắc đặt tên định danh: chỉ gồm chữ cái, chữ số, dấu gạch dưới, không bắt đầu bằng chữ số, không chứa dấu cách và không trùng từ khoá (def là từ khoá).
+
+Câu 9. Muốn thiết lập một hàm KHÔNG trả lại giá trị thì
+A. bắt buộc phải viết `return 0` ở cuối hàm.
+B. bắt buộc phải có lệnh `print()` trong hàm.
+*C. có thể dùng lệnh `return` không kèm giá trị hoặc không cần lệnh `return`.
+D. bắt buộc phải viết `return` ngay sau dòng khai báo hàm.
+Lời giải: Để thiết lập hàm không trả lại giá trị có thể dùng lệnh return không có <giá trị> hoặc không cần có return.
+
+Câu 10. Cho đoạn chương trình sau:
+```python
+def tang2(n):
+    return n + 2
+print(tang2(5) * 2)
+```
+Chương trình in ra kết quả nào?
+A. 9
+*B. 14
+C. 7
+D. 12
+Lời giải: tang2(5) trả lại 5 + 2 = 7, sau đó nhân với 2 được 14. (9 là kết quả nếu tính 5 + 2 * 2.)
+
+Câu 11. Cho đoạn chương trình sau:
+```python
+def chao(ten):
+    print("Xin chào", ten)
+chao("An")
+```
+Chương trình in ra kết quả nào?
+A. Xin chào ten
+B. Xin chàoAn
+*C. Xin chào An
+D. Chương trình không in gì.
+Lời giải: Lệnh chao("An") gọi hàm, tham số ten nhận xâu "An"; lệnh print in "Xin chào" và giá trị của ten, chèn một dấu cách ở giữa.
+
+Câu 12. Cho đoạn chương trình sau:
+```python
+def f(x):
+    return x * x
+    print("Xong")
+print(f(3))
+```
+Chương trình in ra kết quả nào?
+*A. Chỉ một dòng: 9
+B. Hai dòng: 9 rồi Xong
+C. Hai dòng: Xong rồi 9
+D. Chỉ một dòng: 6
+Lời giải: Hàm kết thúc ngay khi gặp lệnh return và trả lại 3 * 3 = 9; lệnh print("Xong") viết sau return nên không bao giờ được thực hiện.
+
+Câu 13. Cho hàm sau:
+```python
+def tb(s):
+    print(len(s))
+```
+Phát biểu nào sau đây đúng?
+A. Hàm tb không có tham số và có trả lại giá trị.
+*B. Hàm tb có một tham số và không trả lại giá trị.
+C. Hàm tb có một tham số và trả lại độ dài của xâu s.
+D. Hàm tb có hai tham số là s và len.
+Lời giải: Trong ngoặc sau tên hàm có một tham số s. Hàm chỉ in độ dài của s ra màn hình, không có lệnh return kèm giá trị nên không trả lại giá trị.
+
+Câu 14. Mô tả nào sau đây đúng với tham số và giá trị trả lại của hàm `len()`?
+A. Tham số là một số; trả lại giá trị tuyệt đối của số đó.
+B. Tham số là một số nguyên n; trả lại dãy các số nguyên từ 0 đến n - 1.
+*C. Tham số là một xâu hoặc một danh sách; trả lại số nguyên là độ dài (số kí tự hoặc số phần tử).
+D. Không có tham số; trả lại xâu do người dùng nhập vào.
+Lời giải: len() nhận một xâu hoặc một danh sách và trả lại số kí tự của xâu hoặc số phần tử của danh sách. Phương án A mô tả hàm abs(), B mô tả hàm range(), D mô tả lệnh input() với ngoặc bỏ trống.
+
+Câu 15. Lệnh `list("abc")` trả lại giá trị nào?
+A. ['abc']
+*B. ['a', 'b', 'c']
+C. "abc"
+D. 3
+Lời giải: Hàm list() tạo danh sách từ các phần tử của tham số; xâu "abc" có ba kí tự nên được danh sách ba phần tử 'a', 'b', 'c'.
+
+Câu 16. Cho hàm `binh_phuong(x)` trả lại giá trị x * x. Lệnh nào sau đây gán đúng giá trị của hàm khi x = 5 cho biến y?
+A. `y = binh_phuong`
+B. `def y = binh_phuong(5)`
+C. `y = return binh_phuong(5)`
+*D. `y = binh_phuong(5)`
+Lời giải: Gọi hàm bằng tên hàm và tham số trong ngoặc: binh_phuong(5) trả lại 25 và lệnh gán đưa giá trị đó vào biến y.
+
+Câu 17. Đoạn mã sau báo lỗi khi chạy:
+```python
+def chao()
+    print("Chào em")
+chao()
+```
+Nguyên nhân gây lỗi là gì?
+A. Hàm không có tham số nên không được gọi.
+*B. Thiếu dấu hai chấm ở cuối dòng khai báo hàm.
+C. Hàm thiếu lệnh return.
+D. Tên hàm phải viết hoa chữ cái đầu.
+Lời giải: Dòng khai báo hàm phải kết thúc bằng dấu ":" (def chao():). Hàm có thể không có tham số và không cần return.
+
+Câu 18. Cho đoạn chương trình sau:
+```python
+def gap_doi(s):
+    return s + s
+print(gap_doi("ab"), gap_doi(3))
+```
+Chương trình in ra kết quả nào?
+A. abab 33
+B. ab ab 6
+*C. abab 6
+D. Báo lỗi vì tham số phải cùng kiểu dữ liệu.
+Lời giải: Với xâu "ab", phép + ghép hai xâu thành "abab"; với số 3, phép + cộng hai số được 6. Lệnh print in hai giá trị cách nhau một dấu cách.
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+def dem(s):
+    k = 0
+    for ch in s:
+        if ch == "a":
+            k = k + 1
+    return k
+print(dem("banana") + dem("ca"))
+```
+Chương trình in ra kết quả nào?
+A. 3
+B. 5
+C. 1
+*D. 4
+Lời giải: dem("banana") đếm được 3 chữ a, dem("ca") đếm được 1 chữ a; tổng là 3 + 1 = 4.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+def so_uoc(n):
+    C = 0
+    for k in range(1, n + 1):
+        if n % k == 0:
+            C = C + 1
+    return C
+print(so_uoc(12))
+```
+Chương trình in ra kết quả nào?
+*A. 6
+B. 5
+C. 4
+D. 12
+Lời giải: k chạy từ 1 đến 12; các ước của 12 là 1, 2, 3, 4, 6, 12 nên C = 6.
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+def xep_loai(d):
+    if d >= 8:
+        return "Giỏi"
+    if d >= 5:
+        return "Đạt"
+    return "Chưa đạt"
+print(xep_loai(8), xep_loai(4.5))
+```
+Chương trình in ra kết quả nào?
+A. Giỏi Đạt Chưa đạt
+*B. Giỏi Chưa đạt
+C. Đạt Chưa đạt
+D. Giỏi Đạt
+Lời giải: Với d = 8, điều kiện d >= 8 đúng nên hàm trả lại "Giỏi" và kết thúc ngay. Với d = 4.5, cả hai điều kiện đều sai nên hàm chạy tới lệnh return cuối, trả lại "Chưa đạt".
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+def Inday(n):
+    for k in range(1, n):
+        print(k, end=" ")
+Inday(4)
+```
+Chương trình in ra kết quả nào?
+A. 0 1 2 3
+B. 1 2 3 4
+C. 0 1 2
+*D. 1 2 3
+Lời giải: range(1, 4) gồm các số 1, 2, 3 (không có 4), mỗi số được in trên cùng một dòng, cách nhau dấu cách.
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+def tim(s):
+    k = 0
+    while k < len(s):
+        if s[k] == " ":
+            return k
+        k = k + 1
+    return -1
+print(tim("Tin hoc"), tim("Python"))
+```
+Chương trình in ra kết quả nào?
+*A. 3 -1
+B. 4 -1
+C. 3 6
+D. 3 0
+Lời giải: Trong "Tin hoc", dấu cách ở chỉ số 3 nên hàm trả lại 3 ngay khi gặp. Xâu "Python" không có dấu cách, vòng lặp chạy hết rồi hàm trả lại -1.
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+def le(n):
+    if n % 2 == 1:
+        return True
+    return False
+t = 0
+for x in [3, 8, 5, 10, 7]:
+    if le(x):
+        t = t + x
+print(t)
+```
+Chương trình in ra kết quả nào?
+A. 3
+B. 18
+*C. 15
+D. 33
+Lời giải: Hàm le() trả lại True với số lẻ. Các số lẻ trong danh sách là 3, 5, 7 nên t = 3 + 5 + 7 = 15. (18 là tổng các số chẵn, 3 là số lượng số lẻ.)
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho hàm sau:
+```python
+def tong_chu_so(n):
+    t = 0
+    while n > 0:
+        t = t + n % 10
+        n = n // 10
+    return t
+```
+a) Hàm tong_chu_so có một tham số là n. (Đ)
+b) Lời gọi `tong_chu_so(2026)` trả lại giá trị 10. (Đ)
+c) Hàm tong_chu_so không trả lại giá trị vì trong hàm không có lệnh print(). (S)
+d) Lệnh `print(tong_chu_so(305) + 1)` in ra 306. (S)
+Lời giải: a) Trong ngoặc sau tên hàm có một tham số n. b) Mỗi lần lặp lấy chữ số hàng đơn vị n % 10 cộng vào t rồi bỏ chữ số đó (n // 10): 6 + 2 + 0 + 2 = 10. c) Hàm có lệnh return t nên trả lại giá trị t; print() chỉ dùng để in ra màn hình, không liên quan đến việc trả lại giá trị. d) tong_chu_so(305) = 5 + 0 + 3 = 8, cộng 1 được 9.
+
+Câu 2. Xét một số hàm thiết kế sẵn của Python.
+a) Lệnh `int("52")` trả lại số nguyên 52. (Đ)
+b) Lệnh `type(y)` trả lại kiểu dữ liệu của biến y. (Đ)
+c) Lệnh `float("3.5")` trả lại xâu kí tự "3.5". (S)
+d) Lệnh `str(12)` trả lại xâu kí tự "12". (Đ)
+Lời giải: a) int() chuyển xâu "52" thành số nguyên 52. b) Đúng như SGK: type(y) trả lại kiểu dữ liệu của y. c) float() chuyển xâu "3.5" thành số thực 3.5, không phải xâu. d) str() chuyển một giá trị thành xâu kí tự biểu diễn giá trị đó.
+
+Câu 3. Cho hàm sau:
+```python
+def prime(n):
+    C = 0
+    k = 1
+    while k < n:
+        if n % k == 0:
+            C = C + 1
+        k = k + 1
+    if C == 1:
+        return True
+    else:
+        return False
+```
+a) Lời gọi `prime(13)` trả lại True. (Đ)
+b) Khi gọi `prime(9)`, sau vòng lặp biến C có giá trị 3. (S)
+c) Lời gọi `prime(1)` trả lại False. (Đ)
+d) Lệnh `print(prime(2), prime(4))` in ra True False (Đ)
+Lời giải: Hàm đếm số ước k của n với 1 ≤ k < n; n là số nguyên tố khi và chỉ khi C = 1. a) 13 chỉ có ước 1 trong khoảng đó nên C = 1, trả lại True. b) Các ước của 9 nhỏ hơn 9 là 1 và 3 nên C = 2 (không tính chính 9). c) Với n = 1 vòng lặp không chạy lần nào, C = 0 nên trả lại False. d) prime(2): C = 1 nên True; prime(4): các ước 1, 2 nên C = 2, trả lại False.
+
+Câu 4. Cho chương trình sau:
+```python
+def dem_chu_so(s):
+    dem = 0
+    for ch in s:
+        if ch in "0123456789":
+            dem = dem + 1
+    return dem
+
+s = input()
+print(dem_chu_so(s))
+```
+Khi chạy, người dùng nhập: Lop 10A2 nam 2026
+a) Chương trình in ra 7. (Đ)
+b) Vì khối def được viết ở đầu chương trình nên các lệnh trong hàm dem_chu_so được thực hiện trước lệnh input(). (S)
+c) Nếu viết lệnh `return dem` lùi vào cùng mức với lệnh if (tức là nằm trong vòng lặp for) thì chương trình vẫn in ra 7. (S)
+d) Trong hàm, biến ch lần lượt nhận từng kí tự của xâu s. (Đ)
+Lời giải: a) Các chữ số trong xâu là 1, 0, 2, 2, 0, 2, 6 nên hàm trả lại 7. b) Khối def chỉ định nghĩa hàm; các lệnh trong hàm chỉ chạy khi có lệnh gọi dem_chu_so(s), lệnh này nằm sau input(). c) Khi đó hàm kết thúc ngay ở lần lặp đầu tiên (kí tự "L" không phải chữ số) và trả lại 0, chương trình in ra 0. d) Vòng lặp for ch in s duyệt lần lượt từng kí tự của xâu s.

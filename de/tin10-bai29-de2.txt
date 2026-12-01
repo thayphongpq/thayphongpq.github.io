@@ -1,0 +1,287 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, lỗi chương trình Python được phân biệt thành ba loại là
+*A. lỗi cú pháp, lỗi ngoại lệ, lỗi lôgic.
+B. lỗi nhập, lỗi xuất, lỗi xử lí.
+C. lỗi phần cứng, lỗi phần mềm, lỗi mạng.
+D. lỗi chính tả, lỗi tính toán, lỗi hiển thị.
+Lời giải: SGK phân biệt lỗi chương trình Python làm ba loại: lỗi cú pháp (sai cú pháp, sai cấu trúc), lỗi ngoại lệ (có lệnh không thực hiện được khi chạy) và lỗi lôgic (chạy được nhưng kết quả sai).
+
+Câu 2. Theo SGK, mã lỗi được trả lại khi chương trình gặp lỗi ngoại lệ được gọi là
+A. mã cú pháp.
+B. mã lôgic.
+*C. mã lỗi ngoại lệ.
+D. mã chương trình.
+Lời giải: Lỗi khi không thể thực hiện một lệnh gọi là lỗi ngoại lệ (Exception); mã lỗi trả lại gọi là mã lỗi ngoại lệ, ví dụ ValueError, IndexError.
+
+Câu 3. Theo SGK, khi người dùng nhập dữ liệu sai khuôn dạng làm hàm int() không thực hiện được, chương trình dừng lại và báo lỗi. Đây là lỗi
+A. cú pháp.
+*B. ngoại lệ (lỗi Runtime).
+C. lôgic.
+D. phần cứng.
+Lời giải: Lệnh int() không thể thực hiện được trong khi chương trình đang chạy nên chương trình dừng và báo mã lỗi ValueError. Đây là lỗi Runtime, còn gọi là lỗi ngoại lệ.
+
+Câu 4. Khi chương trình có lỗi lôgic thì
+A. Python thông báo mã lỗi ValueError.
+B. chương trình không thực hiện được lệnh nào.
+C. chương trình dừng lại giữa chừng.
+*D. chương trình chạy hết, không có mã lỗi nào được trả lại nhưng kết quả sai.
+Lời giải: Lỗi lôgic (lỗi ngữ nghĩa) không làm chương trình dừng và không có mã lỗi nào được trả lại; chỉ có kết quả đưa ra là sai so với yêu cầu bài toán.
+
+Câu 5. Khi có lệnh viết sai cú pháp hoặc sai cấu trúc ngôn ngữ Python quy định, chương trình
+*A. lập tức dừng và thông báo lỗi SyntaxError.
+B. chạy chậm hơn bình thường.
+C. bỏ qua lệnh sai và thực hiện các lệnh còn lại.
+D. tự sửa lệnh sai rồi chạy tiếp.
+Lời giải: Theo SGK, khi có lệnh viết sai cú pháp hoặc sai cấu trúc, chương trình lập tức dừng và thông báo lỗi SyntaxError. Python không tự sửa và không bỏ qua lệnh sai.
+
+Câu 6. Theo SGK, lỗi ZeroDivisionError xảy ra khi
+A. một số nguyên được viết có chữ số 0 ở đầu.
+*B. lệnh thực hiện phép chia cho giá trị 0.
+C. một biến được gán giá trị 0.
+D. danh sách có phần tử bằng 0.
+Lời giải: ZeroDivisionError là lỗi khi lệnh thực hiện phép chia (/, //) hoặc lấy phần dư (%) cho giá trị 0. Gán 0 cho biến hay danh sách có phần tử 0 không gây lỗi.
+
+Câu 7. Theo SGK, mã lỗi IndexError xảy ra khi
+A. lệnh in ra một danh sách rỗng.
+B. danh sách có nhiều hơn 10 phần tử.
+*C. lệnh truy cập phần tử của danh sách nhưng chỉ số vượt quá giới hạn.
+D. chương trình có quá nhiều dòng lệnh.
+Lời giải: IndexError là lỗi xảy ra khi lệnh cố gắng truy cập phần tử của danh sách nhưng chỉ số vượt quá giới hạn (ví dụ danh sách có 3 phần tử mà truy cập chỉ số 3).
+
+Câu 8. Khi chạy tệp tong.py, thông báo lỗi có dòng `File "tong.py", line 5, in <module>`. Thông tin này cho biết
+A. chương trình có 5 lỗi.
+B. tệp tong.py có 5 dòng lệnh.
+C. chương trình đã chạy 5 lần.
+*D. lỗi xảy ra ở dòng thứ 5 của chương trình tong.py.
+Lời giải: Dòng File "…", line 5 cho biết tên tệp và số thứ tự dòng lệnh gây lỗi. Dòng cuối của thông báo cho biết mã lỗi và mô tả lỗi.
+
+Câu 9. Theo SGK, một chương trình hoàn chỉnh
+*A. tiếp nhận dữ liệu đầu vào, xử lí theo yêu cầu bài toán và đưa ra kết quả đúng theo yêu cầu.
+B. chỉ gồm các lệnh in ra màn hình.
+C. không cần dữ liệu đầu vào.
+D. phải có ít nhất một lệnh lặp.
+Lời giải: Một chương trình hoàn chỉnh được mô tả như sơ đồ Input – Chương trình – Output: tiếp nhận dữ liệu đầu vào, xử lí theo yêu cầu bài toán và đưa ra kết quả đúng theo yêu cầu.
+
+Câu 10. Cho đoạn chương trình sau:
+```python
+x = 7
+if x > 5:
+    print("Lớn")
+      print("hơn 5")
+```
+Khi chạy, Python báo lỗi có mã nào?
+A. IndexError
+*B. IndentationError
+C. NameError
+D. ValueError
+Lời giải: Dòng 4 thụt vào sâu hơn dòng 3 trong cùng một khối lệnh, các dòng lệnh thụt vào không thẳng hàng nên Python báo IndentationError (unexpected indent).
+
+Câu 11. Bài toán yêu cầu in tổng của a = 3 và b = 4. Bạn Nam viết lệnh `print(a * b)`, chương trình chạy không báo lỗi và in ra 12. Chương trình của Nam có lỗi loại nào?
+A. Lỗi cú pháp
+B. Lỗi ngoại lệ
+*C. Lỗi lôgic
+D. Không có lỗi
+Lời giải: Chương trình chạy hết, không có mã lỗi nhưng kết quả sai (tổng đúng là 7): đó là lỗi lôgic. Phải viết print(a + b).
+
+Câu 12. Lệnh nào sau đây sinh lỗi ValueError?
+A. `float("2.5")`
+B. `int("25")`
+C. `int(2.5)`
+*D. `float("2,5")`
+Lời giải: Trong Python, số thực viết bằng dấu chấm. Xâu "2,5" dùng dấu phẩy nên float() không chuyển đổi được, báo ValueError. Các lệnh còn lại cho 2.5, 25 và 2.
+
+Câu 13. Cho đoạn chương trình sau:
+```python
+A = [2, 4, 6]
+A.append(8)
+print(A[3])
+```
+Chương trình in ra kết quả nào?
+*A. 8
+B. Báo lỗi IndexError
+C. 6
+D. Báo lỗi TypeError
+Lời giải: Sau lệnh append, A = [2, 4, 6, 8] có 4 phần tử, chỉ số từ 0 đến 3. A[3] = 8 nên không có lỗi.
+
+Câu 14. Một chương trình chỉ có một lệnh gán `x = 5`. Nếu viết thêm vào cuối chương trình lệnh in biểu thức nào sau đây thì chương trình sinh lỗi NameError?
+A. `x + 1`
+B. `x * x`
+C. `str(x) + "!"`
+*D. `x + y`
+Lời giải: Chương trình chưa có biến nào tên y nên khi tính x + y, Python tìm tên y nhưng không thấy, báo NameError. Các biểu thức còn lại cho 6, 25 và '5!'.
+
+Câu 15. Lệnh nào sau đây KHÔNG sinh lỗi?
+A. `print(10 // 0)`
+B. `print(int("năm"))`
+*C. `print("5" * 2)`
+D. `print([1, 2][2])`
+Lời giải: "5" * 2 lặp xâu hai lần, in ra 55. Các lệnh còn lại lần lượt báo ZeroDivisionError (chia nguyên cho 0), ValueError ("năm" không đổi được thành số) và IndexError (danh sách 2 phần tử không có chỉ số 2).
+
+Câu 16. Cho đoạn chương trình sau:
+```python
+A = [10, 20, 30]
+for i in range(4):
+    print(A[i], end=" ")
+```
+Khi chạy, màn hình hiện gì?
+A. Chỉ có thông báo lỗi, không in ra số nào.
+*B. In ra 10 20 30 rồi báo lỗi.
+C. In ra 10 20 30, không báo lỗi.
+D. In ra 10 20 30 0.
+Lời giải: Với i = 0, 1, 2 chương trình in được 10 20 30 trên cùng một dòng. Khi i = 3 thì A[3] không có, chương trình báo lỗi (IndexError) và dừng. Lỗi ngoại lệ chỉ xảy ra khi chạy tới lệnh đó nên các số trước vẫn được in.
+
+Câu 17. Lệnh `print("Xin chào)` (thiếu dấu nháy kép đóng xâu) gây lỗi loại nào?
+*A. Lỗi cú pháp
+B. Lỗi ngoại lệ có mã NameError
+C. Lỗi lôgic
+D. Không có lỗi, in ra Xin chào
+Lời giải: Xâu kí tự phải được đóng bằng dấu nháy. Thiếu dấu nháy đóng là viết sai cú pháp, Python báo SyntaxError (unterminated string literal), không phải NameError; lỗi lôgic thì chương trình phải chạy được.
+
+Câu 18. Cho `A = [1, 2, 3]`. Lệnh `print(A["1"])` sinh lỗi có mã nào?
+A. ValueError
+B. IndexError
+*C. TypeError
+D. NameError
+Lời giải: Chỉ số của danh sách phải là số nguyên; "1" là xâu nên Python báo lỗi kiểu dữ liệu TypeError (list indices must be integers or slices, not str).
+
+Câu 19. Cho chương trình sau:
+```python
+s = input()
+A = s.split()
+tb = (int(A[0]) + int(A[1]) + int(A[2])) / 3
+print(tb)
+```
+Khi người dùng nhập 4 5 (chỉ có hai số), chương trình báo lỗi có mã nào?
+A. ValueError
+B. ZeroDivisionError
+C. TypeError
+*D. IndexError
+Lời giải: split() cho A = ['4', '5'] chỉ có 2 phần tử (chỉ số 0 và 1). Biểu thức ở dòng 3 cần A[2] nên báo IndexError.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+A = [4, 2, 0, 1]
+t = 0
+for x in A:
+    t = t + 8 // x
+    print(t)
+```
+Số cuối cùng được in ra trước khi chương trình báo lỗi là
+A. 2
+*B. 6
+C. 14
+D. Không in ra số nào
+Lời giải: x = 4: t = 0 + 2 = 2, in 2. x = 2: t = 2 + 4 = 6, in 6. x = 0: phép 8 // 0 báo ZeroDivisionError, chương trình dừng. Số cuối cùng được in là 6.
+
+Câu 21. Cho chương trình sau:
+```python
+def tang(a):
+    b = a + 1
+    return b
+x = tang(3)
+print(x + b)
+```
+Khi chạy, kết quả là gì?
+*A. Báo lỗi NameError.
+B. In ra 8.
+C. In ra 4.
+D. Báo lỗi TypeError.
+Lời giải: b là biến cục bộ của hàm tang, chỉ dùng được bên trong hàm. Ở chương trình chính không có tên b nên lệnh print(x + b) báo NameError.
+
+Câu 22. Chương trình sau dùng để tính diện tích hình tròn bán kính r (lấy pi = 3,14):
+```python
+r = 2
+S = 3.14 * r * 2
+print(S)
+```
+Chương trình in ra 12.56, đúng bằng diện tích hình tròn bán kính 2. Nhận xét nào sau đây đúng?
+A. Chương trình đúng vì kết quả in ra đúng.
+B. Chương trình có lỗi cú pháp.
+*C. Chương trình có lỗi lôgic; với r = 2 kết quả tình cờ đúng, với r = 3 kết quả sẽ sai.
+D. Chương trình có lỗi ngoại lệ.
+Lời giải: Diện tích là 3.14 * r * r, nhưng chương trình viết r * 2. Với r = 2 thì r * 2 = r * r = 4 nên kết quả tình cờ đúng; với r = 3 chương trình in 18.84 trong khi đúng là 28.26. Không có mã lỗi mà kết quả sai: lỗi lôgic.
+
+Câu 23. Người lập trình muốn chương trình sau in ra giá trị lớn nhất của danh sách A:
+```python
+A = [3, 8, 2, 7]
+m = A[0]
+for i in range(1, len(A)):
+    if A[i] > m:
+        m = i
+print(m)
+```
+Chương trình in ra kết quả nào?
+A. 8
+B. 7
+C. Báo lỗi IndexError
+*D. 3
+Lời giải: Lệnh gán viết nhầm m = i (chỉ số) thay vì m = A[i]. i = 1: 8 > 3 nên m = 1; i = 2: 2 > 1 nên m = 2; i = 3: 7 > 2 nên m = 3. Chương trình in 3, không báo lỗi nhưng sai (lỗi lôgic).
+
+Câu 24. Cho đoạn chương trình sau:
+```python
+print("Bắt đầu")
+x = int("abc")
+print("x =", x
+```
+Khi chạy, màn hình hiện gì?
+A. In ra "Bắt đầu" rồi báo lỗi ValueError.
+*B. Chỉ có thông báo lỗi SyntaxError, không in ra chữ nào.
+C. In ra "Bắt đầu" rồi báo lỗi SyntaxError.
+D. In ra "Bắt đầu" và "x = abc".
+Lời giải: Python kiểm tra cú pháp cả chương trình trước khi chạy. Dòng 3 thiếu dấu ngoặc đóng nên Python báo SyntaxError ngay, chưa lệnh nào được thực hiện: không in "Bắt đầu" và lỗi ở dòng 2 cũng chưa xảy ra.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho chương trình sau (mỗi lần nhập một số trên một dòng):
+```python
+n = int(input())
+A = []
+for k in range(n):
+    A.append(int(input()))
+print(sum(A) / n)
+```
+a) Nếu nhập n = 3 rồi lần lượt nhập 4, 5, 6 thì chương trình in ra 5.0. (Đ)
+b) Nếu nhập n = 0 thì chương trình báo lỗi ZeroDivisionError. (Đ)
+c) Nếu nhập n = 2 rồi lần lượt nhập 7 và tám thì chương trình in ra 7.0. (S)
+d) Nếu ngay dòng đầu nhập 2.0 thì chương trình báo lỗi ở dòng 1. (Đ)
+Lời giải: a) A = [4, 5, 6], tổng 15, 15 / 3 = 5.0. b) Với n = 0 vòng lặp không chạy, A rỗng, sum(A) / 0 là chia cho 0. c) Lệnh int("tám") không chuyển đổi được nên báo ValueError ở dòng 4, chương trình không in ra kết quả. d) int("2.0") không chuyển đổi được nên báo ValueError ngay ở dòng 1.
+
+Câu 2. Chương trình sau cần in ra điểm trung bình của ba bài kiểm tra:
+```python
+diem = [8, 9, 7]
+tong = 0
+for i in range(1, 4):
+    tong = tong + diem[i]
+print(tong / 3)
+```
+a) Chương trình báo lỗi có mã IndexError. (Đ)
+b) Thông báo lỗi cho biết lỗi xảy ra ở dòng 4. (Đ)
+c) Chương trình in ra 8.0 rồi mới báo lỗi. (S)
+d) Sửa `range(1, 4)` thành `range(3)` thì chương trình in ra 8.0. (Đ)
+Lời giải: a), b) i chạy 1, 2, 3; khi i = 3 lệnh ở dòng 4 truy cập diem[3] không có nên báo IndexError ở dòng 4. c) Lỗi xảy ra trong vòng lặp, trước lệnh print ở dòng 5, nên không có kết quả nào được in. d) i chạy 0, 1, 2: tổng 8 + 9 + 7 = 24, 24 / 3 = 8.0.
+
+Câu 3. Cho chương trình sau:
+```python
+ten = "An"
+tuoi = 16
+print(ten + " " + str(tuoi))
+print(ten + tuoi)
+```
+a) Dòng 3 in ra An 16. (Đ)
+b) Dòng 4 sinh lỗi TypeError. (Đ)
+c) Vì dòng 4 có lỗi nên dòng 3 cũng không được thực hiện. (S)
+d) Nếu thay dòng 4 bằng `print(ten, tuoi)` thì chương trình chạy hết, không báo lỗi. (Đ)
+Lời giải: a) str(16) là xâu "16", nối ba xâu được "An 16". b) Không cộng (nối) xâu với số nguyên được nên báo TypeError. c) Đây là lỗi ngoại lệ, chỉ xảy ra khi chạy tới dòng 4; dòng 3 đã chạy và in "An 16" trước đó. d) Lệnh print với nhiều giá trị cách nhau bởi dấu phẩy in được cả xâu và số: An 16.
+
+Câu 4. Chương trình sau cần tính trung bình cộng của hai số:
+```python
+def trung_binh(a, b):
+    return a + b / 2
+print(trung_binh(4, 8))
+```
+a) Chương trình chạy hết, không báo lỗi. (Đ)
+b) Chương trình in ra 6.0. (S)
+c) Chương trình có lỗi ngoại lệ vì có phép chia. (S)
+d) Sửa dòng 2 thành `return (a + b) / 2` thì chương trình in ra 6.0. (Đ)
+Lời giải: a), b) Phép chia làm trước phép cộng nên hàm trả về 4 + 8 / 2 = 4 + 4.0 = 8.0; chương trình in 8.0, không báo lỗi. c) Phép chia cho 2 thực hiện được nên không có lỗi ngoại lệ; kết quả sai mà không có mã lỗi là lỗi lôgic. d) (4 + 8) / 2 = 6.0.
