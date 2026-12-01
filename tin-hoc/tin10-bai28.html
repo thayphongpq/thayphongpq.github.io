@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 28. Phạm vi của biến – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 28</small>Phạm vi của biến</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 136–140.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết và trình bày được ý nghĩa của phạm vi hoạt động của biến trong chương trình và hàm.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b>
+<ol>
+  <li>Một biến được định nghĩa trong chương trình chính (bên ngoài các hàm) thì sẽ được sử dụng như thế nào bên trong các hàm?</li>
+  <li>Một biến được khai báo bên trong một hàm thì có sử dụng được ở bên ngoài hàm đó hay không?</li>
+</ol>
+<p>Bài này sẽ giúp em tìm câu trả lời cho các câu hỏi trên.</p>
+<details class="goi-y"><summary>Gợi ý</summary><ol>
+  <li>Bên trong hàm <b>đọc (sử dụng) được giá trị</b> của biến ở chương trình chính (Ví dụ 2, mục 2). Nhưng nếu trong hàm có lệnh <b>gán</b> cho tên biến đó thì Python coi đó là một biến mới của riêng hàm; biến ở chương trình chính không bị thay đổi (Ví dụ 1, mục 2). Muốn hàm thay đổi được biến của chương trình chính thì phải khai báo lại biến đó trong hàm với từ khoá <code>global</code>.</li>
+  <li><b>Không.</b> Biến khai báo bên trong hàm là biến <b>địa phương (cục bộ)</b>, chỉ dùng được trong hàm đó. Ra ngoài hàm mà gọi đến biến này thì Python báo lỗi <code>NameError</code> (Hoạt động 1, mục 1).</li>
+</ol></details></div>
+
+<h2>1. Phạm vi của biến khai báo trong hàm</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Phạm vi của biến khi khai báo trong hàm.</b> Quan sát các lệnh sau để tìm hiểu phạm vi có hiệu lực của biến khi khai báo bên trong một hàm.</div>
+<p>Các biến được khai báo bên trong một hàm chỉ được sử dụng bên trong hàm đó. Chương trình chính không sử dụng được.</p>
+<pre><code>&gt;&gt;&gt; def func(a,b):
+        n = 10
+        a = a*2
+        b = a+b
+        return a+b+n
+&gt;&gt;&gt; a = 1
+&gt;&gt;&gt; b = 2
+&gt;&gt;&gt; func(a,b)
+16
+&gt;&gt;&gt; a,b
+(1, 2)
+&gt;&gt;&gt; n
+Traceback (most recent call last):
+  File "&lt;pyshell#11&gt;", line 1, in &lt;module&gt;
+    n
+NameError: name 'n' is not defined</code></pre>
+<div class="bang"><table>
+  <tr><th>Lệnh</th><th>Giải thích (theo chú thích của SGK)</th></tr>
+  <tr><td>Thân hàm <code>func</code></td><td>Bên trong hàm này có các biến <code>n</code>, <code>a</code>, <code>b</code> đang hoạt động. <code>n = 10</code>, <code>a</code> và <code>b</code> được thay đổi (đây là <code>a</code>, <code>b</code> <b>của hàm</b>: <code>a = 1*2 = 2</code>, <code>b = 2+2 = 4</code>, hàm trả lại <code>2 + 4 + 10 = 16</code>).</td></tr>
+  <tr><td><code>a = 1</code>, <code>b = 2</code></td><td>Đây là các biến bên ngoài hàm: <code>a</code>, <code>b</code>. Các biến này được gán <code>a = 1</code>, <code>b = 2</code>.</td></tr>
+  <tr><td><code>a,b</code> → <code>(1, 2)</code></td><td>Sau khi chạy hàm, các biến <code>a</code>, <code>b</code> (của chương trình chính) vẫn không thay đổi.</td></tr>
+  <tr><td><code>n</code> → lỗi</td><td>Biến <code>n</code> chỉ có tác dụng bên trong hàm <code>func</code>, gọi bên ngoài hàm này sẽ bị báo lỗi <code>NameError</code> (tên <code>n</code> chưa được định nghĩa).</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin10-h28-1.svg" width="520" height="330" alt="Hai vùng biến. Chương trình chính có a = 1, b = 2. Khi gọi func(a, b), giá trị 1 và 2 được truyền vào hàm. Bên trong hàm func có các biến riêng: a nhận 1 rồi thành a*2 = 2, b nhận 2 rồi thành a+b = 4, n = 10, hàm trả lại 2 + 4 + 10 = 16 cho chương trình chính. Sau khi hàm chạy xong, các biến n, a, b của hàm không còn; ở chương trình chính a, b vẫn là 1, 2, còn gọi n thì báo lỗi NameError."><figcaption>Minh hoạ: biến của hàm func và biến của chương trình chính là hai vùng riêng (Hoạt động 1)</figcaption></figure>
+<p>Trong sách, các dòng thân hàm thụt vào nhưng không có dấu nhắc. Khi gõ vào IDLE, dòng tiếp theo của hàm có thể hiện dấu nhắc <code>...</code> (tuỳ phiên bản); sau dòng <code>return</code> em nhấn <b>Enter</b> thêm một lần (dòng trống) để kết thúc định nghĩa hàm. Thông báo lỗi trên máy em có thể khác số <code>pyshell#11</code>, nhưng dòng cuối luôn là <code>NameError: name 'n' is not defined</code>.</p>
+
+<div class="ghi-nho">Trong Python tất cả các biến khai báo bên trong hàm đều có tính địa phương (cục bộ), không có hiệu lực ở bên ngoài hàm.</div>
+<div class="chu-y"><ul>
+  <li>Tham số của hàm (<code>a</code>, <code>b</code> trong <code>def func(a,b):</code>) cũng là biến cục bộ của hàm. Khi gọi <code>func(a,b)</code>, hàm chỉ <b>nhận giá trị</b> 1 và 2; gán lại <code>a</code>, <code>b</code> trong hàm không làm thay đổi <code>a</code>, <code>b</code> ở chương trình chính, dù chúng trùng tên.</li>
+  <li>Biến tạo ra trong hàm (như <code>n</code>) mất đi khi hàm chạy xong. Muốn mang kết quả của hàm ra chương trình chính thì dùng <code>return</code> rồi gán cho một biến, ví dụ <code>k = func(a,b)</code>.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Giả sử có các lệnh sau:
+<pre><code>&gt;&gt;&gt; a,b = 1,2
+&gt;&gt;&gt; def f(a,b):
+        a = a + b
+        b = b*a
+        return a + b</code></pre>
+  Giá trị của a, b bằng bao nhiêu sau khi thực hiện lệnh sau? a) <code>f(1, 2)</code>; b) <code>f(10, 20)</code>.</li>
+  <li>Ta có thể khai báo một biến bên trong hàm trùng tên với biến đã khai báo trước đó bên ngoài hàm không?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>Câu hỏi của SGK có thể hiểu theo hai cách, em cần phân biệt rõ:
+    <ul>
+      <li><b>a, b của chương trình chính:</b> trong cả hai trường hợp vẫn là <code>a = 1</code>, <code>b = 2</code>, vì <code>a</code>, <code>b</code> trong hàm là tham số (biến cục bộ), khác với <code>a</code>, <code>b</code> bên ngoài.</li>
+      <li><b>a, b bên trong hàm</b> (chỉ tồn tại trong lúc hàm chạy): a) <code>f(1, 2)</code>: <code>a = 1 + 2 = 3</code>, <code>b = 2*3 = 6</code>, hàm trả lại <code>9</code>; b) <code>f(10, 20)</code>: <code>a = 30</code>, <code>b = 20*30 = 600</code>, hàm trả lại <code>630</code>.</li>
+    </ul></li>
+  <li><b>Có.</b> Biến khai báo trong hàm trùng tên với biến bên ngoài là một biến cục bộ mới, độc lập với biến bên ngoài; thay đổi nó không ảnh hưởng đến biến bên ngoài (như <code>a</code>, <code>b</code> ở Hoạt động 1, hay <code>t</code> ở Ví dụ 1 mục 2).</li>
+</ol>
+<p>Em chạy thử ở mục 3.</p></details>
+
+<h2>2. Phạm vi của biến khai báo ngoài hàm</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Phạm vi của biến khi khai báo bên ngoài hàm.</b> Quan sát các lệnh sau, tìm hiểu phạm vi có hiệu lực của biến khi khai báo bên ngoài một hàm.</div>
+
+<p><b>Ví dụ 1.</b> Biến khai báo bên ngoài hàm không có tác dụng bên trong hàm.</p>
+<pre><code>&gt;&gt;&gt; def f(n):
+        t = n + 1
+        return t
+
+&gt;&gt;&gt; t = 10
+&gt;&gt;&gt; f(5)
+6
+&gt;&gt;&gt; t
+10</code></pre>
+<p>Trong chương trình chính biến <code>t</code> được khai báo bên ngoài hàm <code>f()</code> và gán giá trị 10. Khi gọi <code>f(5)</code>, <code>t</code> sẽ được gán 6 (đây là biến <code>t</code> <b>cục bộ</b> của hàm, khác biến <code>t</code> bên ngoài). Hàm trả lại giá trị 6. Nhưng khi thoát khỏi <code>f()</code>, <code>t</code> vẫn có giá trị 10. Do vậy biến <code>t</code> không có tác dụng bên trong hàm <code>f()</code>: lệnh gán trong hàm không làm thay đổi biến <code>t</code> của chương trình chính.</p>
+
+<p><b>Ví dụ 2.</b> Bên trong hàm có thể truy cập để sử dụng giá trị của biến đã khai báo trước đó ở bên ngoài hàm.</p>
+<pre><code>&gt;&gt;&gt; def f(a,b):
+        return a + b + N
+
+&gt;&gt;&gt; N = 10
+&gt;&gt;&gt; f(1,2)
+13</code></pre>
+<p>Trong chương trình chính, biến <code>N</code> được khai báo và gán giá trị 10. Khi gọi hàm <code>f(1,2)</code>, giá trị trả lại là biểu thức có <code>N</code> tham gia: <code>1 + 2 + 10 = 13</code>. Vậy trong hàm <code>f()</code> được phép truy cập giá trị của biến <code>N</code>. Chú ý: <code>N</code> chỉ cần có giá trị <b>trước lúc gọi hàm</b>, không cần có trước lúc định nghĩa hàm.</p>
+
+<p><b>Lưu ý.</b> Nếu muốn biến bên ngoài vẫn có tác dụng bên trong hàm thì cần khai báo lại biến này bên trong hàm với từ khoá <code>global</code>.</p>
+<pre><code>&gt;&gt;&gt; def f(n):
+        global t
+        t = 2*n + 1
+        return t
+&gt;&gt;&gt; t = 10
+&gt;&gt;&gt; f(1)
+3
+&gt;&gt;&gt; t
+3</code></pre>
+<div class="bang"><table>
+  <tr><th>Lệnh</th><th>Giải thích</th></tr>
+  <tr><td><code>global t</code></td><td>Biến <code>t</code> được khai báo với từ khoá <code>global</code>: từ đây, <code>t</code> trong hàm chính là biến <code>t</code> của chương trình chính.</td></tr>
+  <tr><td><code>t = 10</code>, <code>f(1)</code>, <code>t</code></td><td>Biến <code>t</code> khai báo trong chương trình chính và được gán giá trị 10. Sau khi thực hiện <code>f(1)</code> (gán <code>t = 2*1 + 1 = 3</code>), giá trị <code>t</code> đã thay đổi thành 3.</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin10-h28-2.svg" width="520" height="470" alt="Ba trường hợp với biến của chương trình chính. Thứ nhất (Ví dụ 2): hàm f(a, b) chỉ đọc N trong return a + b + N; với N = 10, f(1, 2) trả lại 13 – trong hàm dùng được giá trị của N. Thứ hai (Ví dụ 1): hàm f(n) có lệnh t = n + 1; t = 10 ở chương trình chính; f(5) trả lại 6 nhưng t vẫn là 10 – lệnh gán trong hàm tạo biến t cục bộ mới. Thứ ba (có global): hàm f(n) có global t rồi t = 2*n + 1; t = 10; f(1) trả lại 3 và t của chương trình chính đổi thành 3."><figcaption>Minh hoạ: đọc biến ngoài hàm, gán trong hàm không có global, và gán trong hàm có global</figcaption></figure>
+
+<div class="ghi-nho">Biến đã khai báo bên ngoài sẽ không có tác dụng bên trong hàm như một biến. Nếu muốn có tác dụng thì cần khai báo lại biến này trong hàm với từ khoá <b>global</b>.</div>
+<p><b>Hiểu đúng khung ghi nhớ.</b> Ví dụ 1 ("không có tác dụng") và Ví dụ 2 ("truy cập được") không mâu thuẫn nhau:</p>
+<div class="bang"><table>
+  <tr><th>Trong hàm, với biến <code>t</code> của chương trình chính</th><th>Không có <code>global t</code></th><th>Có <code>global t</code></th></tr>
+  <tr><td>Chỉ <b>đọc</b> giá trị (dùng trong biểu thức, <code>print</code>)</td><td>Được – đọc giá trị hiện có của <code>t</code> (Ví dụ 2)</td><td>Được</td></tr>
+  <tr><td><b>Gán</b> giá trị mới (<code>t = …</code>)</td><td>Tạo ra biến <code>t</code> cục bộ mới; <code>t</code> bên ngoài không đổi (Ví dụ 1)</td><td>Thay đổi chính biến <code>t</code> của chương trình chính</td></tr>
+</table></div>
+<div class="chu-y"><ul>
+  <li>Lệnh <code>global t</code> viết <b>bên trong hàm</b>, trước các lệnh dùng <code>t</code> trong hàm; viết ở chương trình chính thì không có tác dụng cho hàm.</li>
+  <li>Đừng nghĩ "chỉ cần trùng tên là hàm thay đổi được biến bên ngoài": không có <code>global</code> thì lệnh gán trong hàm luôn tạo biến cục bộ.</li>
+  <li>Hàm đọc giá trị của biến ngoài <b>lúc hàm được gọi</b>. Nếu chương trình chính đổi <code>N</code> rồi gọi lại hàm thì hàm dùng giá trị mới của <code>N</code>.</li>
+</ul></div>
+<p><b>Mở rộng (không có trong SGK, không dùng trong đề luyện tập).</b> Nếu trong hàm vừa đọc vừa gán cùng một biến của chương trình chính mà không có <code>global</code>, ví dụ <code>t = t + 1</code>, thì Python báo lỗi <code>UnboundLocalError</code>: vì có lệnh gán nên <code>t</code> là biến cục bộ, mà biến cục bộ này chưa có giá trị khi tính <code>t + 1</code>. Em chạy thử ở mục 3.</p>
+
+<p><b>Câu hỏi.</b> Giả sử hàm <code>f(x,y)</code> được định nghĩa như sau:</p>
+<pre><code>&gt;&gt;&gt; def f(x,y):
+        a = 2*(x + y)
+        print(a + n)</code></pre>
+<p>Kết quả nào được in ra khi thực hiện các lệnh sau?</p>
+<pre><code>n = 10
+f(1,2)</code></pre>
+<details class="goi-y"><summary>Đáp án</summary><p>In ra <code>16</code>. Trong hàm, <code>a = 2*(1 + 2) = 6</code> là biến cục bộ; hàm chỉ <b>đọc</b> giá trị của <code>n</code> (không gán cho <code>n</code>) nên dùng được <code>n = 10</code> của chương trình chính: <code>6 + 10 = 16</code>. Hàm này không có <code>return</code>, nó tự in kết quả bằng <code>print</code>. Em chạy thử ở mục 3.</p></details>
+
+<h2>3. Thực hành – chạy thử ngay trên trang</h2>
+<p>Bấm <b>▶ Chạy</b>. Chương trình có <code>input()</code> sẽ lấy dữ liệu trong ô "Dữ liệu vào" (mỗi dòng một giá trị). Trong chương trình (không phải dấu nhắc <code>&gt;&gt;&gt;</code>) phải dùng <code>print()</code> mới thấy kết quả. Em sửa dữ liệu hoặc sửa mã rồi chạy lại.</p>
+
+<div class="py">
+  <p class="py__de"><b>Hoạt động 1.</b> Biến khai báo trong hàm chỉ dùng được trong hàm. Dòng cuối cố ý gọi biến <code>n</code> ở chương trình chính để thấy lỗi.</p>
+  <textarea class="py__ma" rows="10">def func(a,b):
+    n = 10
+    a = a*2
+    b = a+b
+    return a+b+n
+a = 1
+b = 2
+print(func(a,b))
+print(a,b)
+print(n)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">16
+1 2</pre><p>Sau hai dòng trên, chương trình báo lỗi (khung đỏ) ở dòng 10, dòng cuối của thông báo là <code>NameError: name 'n' is not defined</code>. Em xoá dòng <code>print(n)</code> rồi chạy lại thì không còn lỗi.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Kiểm tra câu hỏi 1 ở mục 1.</b> In giá trị hàm trả lại và giá trị a, b của chương trình chính sau mỗi lần gọi.</p>
+  <textarea class="py__ma" rows="9">a,b = 1,2
+def f(a,b):
+    a = a + b
+    b = b*a
+    return a + b
+print(f(1, 2))
+print(a, b)
+print(f(10, 20))
+print(a, b)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">9
+1 2
+630
+1 2</pre><p>Hàm trả lại 9 và 630, còn <code>a</code>, <code>b</code> của chương trình chính vẫn là 1, 2.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Ví dụ 1 (mục 2).</b> Gán <code>t</code> trong hàm không làm thay đổi <code>t</code> của chương trình chính.</p>
+  <textarea class="py__ma" rows="6">def f(n):
+    t = n + 1
+    return t
+t = 10
+print(f(5))
+print(t)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">6
+10</pre></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Ví dụ 2 (mục 2).</b> Trong hàm đọc được giá trị của biến <code>N</code> ở chương trình chính. Dòng cuối đổi <code>N</code> rồi gọi lại hàm.</p>
+  <textarea class="py__ma" rows="6">def f(a,b):
+    return a + b + N
+N = 10
+print(f(1,2))
+N = 20
+print(f(1,2))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">13
+23</pre><p>Lần gọi thứ hai hàm dùng giá trị mới <code>N = 20</code>: <code>1 + 2 + 20 = 23</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Lưu ý – từ khoá global (mục 2).</b> Em thử xoá dòng <code>global t</code> rồi chạy lại để so sánh.</p>
+  <textarea class="py__ma" rows="7">def f(n):
+    global t
+    t = 2*n + 1
+    return t
+t = 10
+print(f(1))
+print(t)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">3
+3</pre><p>Nếu xoá dòng <code>global t</code> thì chương trình in <code>3</code> rồi <code>10</code>: <code>t</code> trong hàm lại là biến cục bộ, <code>t</code> bên ngoài không đổi.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Kiểm tra câu hỏi ở mục 2.</b> Em dự đoán kết quả trước khi bấm Chạy.</p>
+  <textarea class="py__ma" rows="5">def f(x,y):
+    a = 2*(x + y)
+    print(a + n)
+n = 10
+f(1,2)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">16</pre></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Mở rộng: đọc và gán cùng một biến ngoài hàm mà không có global.</b></p>
+  <textarea class="py__ma" rows="5">t = 10
+def tang():
+    t = t + 1
+    return t
+print(tang())</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Chương trình báo lỗi, dòng cuối là:</p><pre class="ket-qua">UnboundLocalError: cannot access local variable 't' where it is not associated with a value</pre><p>Sửa: thêm dòng <code>global t</code> làm dòng đầu của thân hàm thì chương trình in <code>11</code>.</p></details>
+</div>
+
+<h3>Thực hành: Phạm vi của biến</h3>
+
+<div class="py">
+  <p class="py__de"><b>Nhiệm vụ 1 (SGK).</b> Viết hàm với đầu vào là danh sách A chứa các số và số thực x. Hàm trả lại một danh sách kết quả B từ danh sách A bằng cách chỉ giữ lại các phần tử lớn hơn hoặc bằng x.</p>
+  <p class="py__de"><i>Hướng dẫn:</i> biến B kiểu danh sách cần được định nghĩa trong hàm và được bổ sung thêm các phần tử từ A nếu thoả mãn điều kiện lớn hơn hoặc bằng x.</p>
+  <textarea class="py__ma" rows="8">def Select(A,x):
+    B = []
+    for k in range(len(A)):
+        if A[k] >= x:
+            B.append(A[k])
+    return B
+print(Select([1, 5, 2.5, 8, 3], 3))
+print(Select([1, 5, 2.5, 8, 3], 2.5))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">[5, 8, 3]
+[5, 2.5, 8, 3]</pre><p>Danh sách <code>B</code> là biến cục bộ của hàm <code>Select</code>; chương trình chính nhận được nó nhờ lệnh <code>return B</code>. Các phần tử giữ đúng thứ tự như trong A, phần tử <b>bằng</b> x cũng được giữ lại.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Nhiệm vụ 2 (SGK).</b> Viết hàm với đầu vào là xâu kí tự Str và số c, đầu ra là danh sách các từ được tách ra từ xâu Str nhưng đã được chuyển thành chữ in hoa hoặc chữ in thường, hoặc chỉ chuyển kí tự đầu các từ thành chữ in hoa tuỳ thuộc vào tham số đầu vào c như sau:</p>
+  <ul>
+    <li>Nếu c = 0, danh sách kết quả là các từ được chuyển thành chữ in hoa.</li>
+    <li>Nếu c = 1, danh sách kết quả là các từ được chuyển thành chữ in thường.</li>
+    <li>Nếu c = 2, danh sách kết quả là các từ được viết chữ hoa kí tự đầu của mỗi từ.</li>
+  </ul>
+  <p class="py__de"><i>Hướng dẫn:</i> <code>Str.upper()</code> – chuyển kí tự của xâu thành chữ in hoa; <code>Str.lower()</code> – chuyển kí tự của xâu thành chữ in thường; <code>Str.title()</code> – chuyển kí tự đầu mỗi từ của xâu thành chữ in hoa, các kí tự khác chuyển về chữ thường. Hàm có dạng <code>Tach_tu(Str, c)</code>. Đầu tiên tách từ xâu <code>Str</code> bằng lệnh <code>split()</code>, sau đó chuyển đổi chữ in hoa, in thường bằng một trong các lệnh trên tuỳ theo giá trị của c.</p>
+  <textarea class="py__ma" rows="13">def Tach_tu(Str, c):
+    A = Str.split()
+    for k in range(len(A)):
+        if c == 0:
+            A[k] = A[k].upper()
+        if c == 1:
+            A[k] = A[k].lower()
+        if c == 2:
+            A[k] = A[k].title()
+    return A
+print(Tach_tu("hà nội Việt Nam", 0))
+print(Tach_tu("hà nội Việt Nam", 1))
+print(Tach_tu("hà nội Việt Nam", 2))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">['HÀ', 'NỘI', 'VIỆT', 'NAM']
+['hà', 'nội', 'việt', 'nam']
+['Hà', 'Nội', 'Việt', 'Nam']</pre><p>Đề bài SGK gọi danh sách kết quả là "danh sách B", còn mã của SGK dùng luôn danh sách <code>A</code> (thu được từ <code>split()</code>), sửa từng phần tử rồi trả lại <code>A</code>; hai cách hiểu như nhau. Tên tham số <code>Str</code> viết hoa chữ S, khác với tên <code>str</code> có sẵn của Python. Nếu c khác 0, 1, 2 thì không lệnh <code>if</code> nào được thực hiện, hàm trả lại danh sách các từ giữ nguyên.</p></details>
+</div>
+
+<div class="py" data-vao="3 -1 0 7 -5">
+  <p class="py__de"><b>Nhiệm vụ 3 (SGK).</b> Viết chương trình thực hiện lần lượt các việc sau, mỗi việc do một hàm thực hiện: (1) nhập từ bàn phím một dãy các số nguyên, mỗi số cách nhau bởi dấu cách, chuyển các số này vào danh sách A và in danh sách A ra màn hình; (2) trích từ danh sách A ra danh sách B gồm các phần tử lớn hơn 0, in danh sách B; (3) trích từ danh sách A ra danh sách C gồm các phần tử nhỏ hơn 0, in danh sách C.</p>
+  <textarea class="py__ma" rows="25">def Nhap_Dulieu():
+    s = input("Nhập các số nguyên cách nhau bởi dấu cách: ")
+    A = s.split()
+    for k in range(len(A)):
+        A[k] = int(A[k])
+    return A
+def getB(A):
+    B = []
+    for x in A:
+        if x > 0:
+            B.append(x)
+    return B
+def getC(A):
+    C = []
+    for x in A:
+        if x < 0:
+            C.append(x)
+    return C
+# Chương trình chính
+A = Nhap_Dulieu()
+print("Danh sách A:",A)
+B = getB(A)
+C = getC(A)
+print("Danh sách B:",B)
+print("Danh sách C:",C)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Với dữ liệu vào <code>3 -1 0 7 -5</code>, sau dòng nhập chương trình in:</p><pre class="ket-qua">Danh sách A: [3, -1, 0, 7, -5]
+Danh sách B: [3, 7]
+Danh sách C: [-1, -5]</pre><p>Số 0 không lớn hơn 0 cũng không nhỏ hơn 0 nên không vào B, không vào C. Các biến <code>s</code>, <code>x</code> và các danh sách tạo trong hàm đều là biến cục bộ; chương trình chính nhận kết quả qua <code>return</code> và gán cho các biến <code>A</code>, <code>B</code>, <code>C</code> của mình (trùng tên nhưng là biến khác). Nếu nhập chữ hoặc số thực, lệnh <code>int()</code> báo lỗi <code>ValueError</code> (xem Bài 29).</p></details>
+</div>
+
+<h2>4. Luyện tập</h2>
+<div class="py">
+  <p class="py__de"><b>Luyện tập 1 (SGK).</b> Viết hàm với đầu vào là danh sách <code>sList</code>, các phần tử là xâu kí tự; đầu ra là danh sách <code>cList</code>, các phần tử là kí tự đầu tiên của các xâu kí tự tương ứng trong danh sách <code>sList</code>.</p>
+  <textarea class="py__ma" rows="5">def Dau(sList):
+    cList = []
+    # Em viết tiếp: thêm kí tự đầu của từng xâu vào cList, rồi trả lại cList
+
+print(Dau(["Hà", "Nam", "an"]))</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>def Dau(sList):
+    cList = []
+    for s in sList:
+        cList.append(s[0])
+    return cList
+print(Dau(["Hà", "Nam", "an"]))</code></pre><p>Chương trình in <code>['H', 'N', 'a']</code>. Kí tự đầu của xâu <code>s</code> là <code>s[0]</code>. Nếu danh sách có xâu rỗng <code>""</code> thì <code>s[0]</code> báo lỗi, khi đó nên kiểm tra <code>if len(s) &gt; 0:</code> trước khi lấy.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Luyện tập 2 (SGK).</b> Viết hàm <code>Tach_day()</code> với đầu vào là danh sách A, đầu ra là hai danh sách B, C: B gồm các phần tử có <b>chỉ số</b> chẵn của A, C gồm các phần tử có <b>chỉ số</b> lẻ của A.</p>
+  <textarea class="py__ma" rows="6">def Tach_day(A):
+    B = []
+    C = []
+    # Em viết tiếp: duyệt các chỉ số k của A, k chẵn thì đưa A[k] vào B, k lẻ thì đưa vào C
+
+print(Tach_day([5, 6, 7, 8, 9]))</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>def Tach_day(A):
+    B = []
+    C = []
+    for k in range(len(A)):
+        if k % 2 == 0:
+            B.append(A[k])
+        else:
+            C.append(A[k])
+    return B, C
+print(Tach_day([5, 6, 7, 8, 9]))
+B, C = Tach_day([5, 6, 7, 8, 9])
+print(B)
+print(C)</code></pre><p>Chương trình in <code>([5, 7, 9], [6, 8])</code>, rồi <code>[5, 7, 9]</code> và <code>[6, 8]</code>. "Chỉ số chẵn, lẻ" là theo <b>vị trí</b> 0, 2, 4, … và 1, 3, 5, …, không phải giá trị của phần tử chẵn hay lẻ. Lệnh <code>return B, C</code> trả lại cùng lúc hai danh sách; lệnh <code>B, C = Tach_day(...)</code> nhận hai danh sách đó vào hai biến.</p></details>
+</div>
+
+<h2>5. Vận dụng</h2>
+<div class="py">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Viết hàm có hai tham số đầu vào là m, n. Đầu ra trả lại hai giá trị là ƯCLN của m, n và bội chung nhỏ nhất (BCNN) của m, n.</p>
+  <p class="py__de"><i>Gợi ý:</i> sử dụng công thức ƯCLN(m, n) × BCNN(m, n) = m × n. Tìm ƯCLN bằng cách lặp như Vận dụng 1 Bài 25.</p>
+  <textarea class="py__ma" rows="5">def UB(m, n):
+    a, b = m, n
+    # Em viết tiếp: tìm ƯCLN bằng vòng lặp while, tính BCNN, trả lại cả hai giá trị
+
+print(UB(12, 18))</textarea>
+  <details class="goi-y"><summary>Xem lời giải gợi ý</summary><pre><code>def UB(m, n):
+    a, b = m, n
+    while b != 0:
+        r = a % b
+        a = b
+        b = r
+    return a, m*n//a
+print(UB(12, 18))
+u, v = UB(12, 18)
+print("ƯCLN:", u, "BCNN:", v)</code></pre><p>Chương trình in <code>(6, 36)</code> rồi <code>ƯCLN: 6 BCNN: 36</code>. Hàm dùng các biến cục bộ <code>a</code>, <code>b</code> để tính, nên <code>m</code>, <code>n</code> vẫn giữ giá trị ban đầu để tính BCNN <code>m*n//a</code>. Dùng phép chia nguyên <code>//</code> để BCNN là số nguyên. Hàm dùng với m, n nguyên dương.</p></details>
+</div>
+
+<div class="py" data-vao="29 2 2024">
+  <p class="py__de"><b>Vận dụng 2 (SGK).</b> Viết chương trình nhập ba số tự nhiên từ bàn phím day, month, year, các số cách nhau bởi dấu cách, biểu diễn ngày, tháng, năm nào đó. Chương trình kiểm tra và in ra thông báo số liệu đã nhập có hợp lệ hay không.</p>
+  <p class="py__de"><i>Gợi ý:</i> SGK không nói rõ thế nào là "hợp lệ"; ta hiểu theo lịch dương: năm lớn hơn 0, tháng từ 1 đến 12, ngày từ 1 đến số ngày của tháng đó. Tháng 2 có 29 ngày nếu là năm nhuận (năm chia hết cho 400, hoặc chia hết cho 4 nhưng không chia hết cho 100), ngược lại có 28 ngày.</p>
+  <textarea class="py__ma" rows="5">s = input("Nhập ngày, tháng, năm cách nhau bởi dấu cách: ")
+A = s.split()
+day, month, year = int(A[0]), int(A[1]), int(A[2])
+# Em viết tiếp: kiểm tra và in "Hợp lệ" hoặc "Không hợp lệ"
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải gợi ý</summary><pre><code>def hop_le(day, month, year):
+    songay = [31,28,31,30,31,30,31,31,30,31,30,31]
+    if year % 400 == 0 or (year % 4 == 0 and year % 100 != 0):
+        songay[1] = 29
+    if year &gt; 0 and 1 &lt;= month &lt;= 12 and 1 &lt;= day &lt;= songay[month-1]:
+        return True
+    return False
+s = input("Nhập ngày, tháng, năm cách nhau bởi dấu cách: ")
+A = s.split()
+day, month, year = int(A[0]), int(A[1]), int(A[2])
+if hop_le(day, month, year):
+    print("Hợp lệ")
+else:
+    print("Không hợp lệ")</code></pre><p>Thử: <code>29 2 2024</code> → <code>Hợp lệ</code>; <code>29 2 2023</code> → <code>Không hợp lệ</code>; <code>31 4 2022</code> → <code>Không hợp lệ</code> (tháng 4 có 30 ngày); <code>29 2 1900</code> → <code>Không hợp lệ</code> (1900 chia hết cho 100 nhưng không chia hết cho 400); <code>15 13 2025</code> → <code>Không hợp lệ</code>. Điều kiện <code>1 &lt;= month &lt;= 12</code> đứng trước nên khi tháng sai, Python không tính tiếp <code>songay[month-1]</code> và không báo lỗi. Danh sách <code>songay</code> là biến cục bộ của hàm <code>hop_le</code>.</p></details>
+</div>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Biến khai báo bên trong hàm có dùng được ở chương trình chính không? Nếu cố dùng thì Python báo lỗi gì?</li>
+  <li>Đoạn chương trình sau in ra gì?<pre><code>def f(n):
+    t = n * 2
+    return t
+t = 1
+print(f(4), t)</code></pre></li>
+  <li>Đoạn chương trình sau in ra gì?<pre><code>def g(x):
+    return x + k
+k = 5
+print(g(1))
+k = 7
+print(g(1))</code></pre></li>
+  <li>Đoạn chương trình sau in ra gì?<pre><code>dem = 0
+def tang():
+    global dem
+    dem = dem + 1
+tang()
+tang()
+tang()
+print(dem)</code></pre></li>
+  <li>Muốn lệnh gán bên trong hàm làm thay đổi biến <code>s</code> đã khai báo ở chương trình chính thì phải làm gì?</li>
+  <li>Hai hàm <code>f</code> và <code>g</code> đều có lệnh gán cho biến <code>x</code> trong thân hàm (không dùng <code>global</code>). Hai biến <code>x</code> đó có phải là một không?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Không dùng được (biến cục bộ chỉ có hiệu lực trong hàm). Python báo lỗi <code>NameError</code> (tên biến chưa được định nghĩa).</li>
+  <li><code>8 1</code>: hàm trả lại <code>4 * 2 = 8</code>; lệnh gán <code>t</code> trong hàm tạo biến cục bộ nên <code>t</code> của chương trình chính vẫn là 1.</li>
+  <li><code>6</code> rồi <code>8</code>. Hàm đọc giá trị của <code>k</code> ở chương trình chính <b>lúc được gọi</b>: lần đầu <code>1 + 5 = 6</code>, lần sau <code>k</code> đã là 7 nên <code>1 + 7 = 8</code>.</li>
+  <li><code>3</code>: nhờ <code>global dem</code>, mỗi lần gọi <code>tang()</code> làm tăng biến <code>dem</code> của chương trình chính thêm 1.</li>
+  <li>Khai báo lại biến đó bên trong hàm với từ khoá <code>global</code>: viết <code>global s</code> trong thân hàm, trước lệnh gán.</li>
+  <li>Không. Mỗi biến <code>x</code> là biến cục bộ của hàm chứa nó, hai biến độc lập với nhau.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai27.html">← Bài 27. Tham số của hàm</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 28 ›</a>
+  <a href="tin10-bai29.html">Bài 29. Nhận biết lỗi chương trình →</a>
+</nav>
+</main>
+<script src="chay-python.js?v=2"></script>
+</body>
+</html>

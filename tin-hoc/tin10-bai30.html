@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 30. Kiểm thử và gỡ lỗi chương trình – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 30</small>Kiểm thử và gỡ lỗi chương trình</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 145–148.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết được một vài phương pháp đơn giản kiểm thử chương trình.</li>
+  <li>Biết được một vài cách gỡ lỗi đơn giản một chương trình.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Bài học trước em đã biết khái niệm lỗi ngoại lệ khi chạy chương trình Python. Tuy nhiên, một chương trình chạy không có lỗi ngoại lệ (chương trình không bị dừng) thì không có nghĩa là chương trình không có lỗi. Thậm chí các "lỗi" không tường minh này (các lỗi này được gọi là <b>bug</b>) càng khó phát hiện và khó sửa.
+<p>Theo em, làm thế nào để kiểm tra (<b>test</b>) và gỡ lỗi (<b>debug</b>) một chương trình? Môi trường lập trình có công cụ nào hỗ trợ việc đó không?</p>
+<details class="goi-y"><summary>Gợi ý</summary><ul>
+  <li><b>Kiểm tra (test):</b> chạy chương trình với nhiều bộ dữ liệu đã biết trước kết quả đúng (dữ liệu thường gặp, dữ liệu ngẫu nhiên, dữ liệu ở vùng biên) rồi so sánh kết quả chương trình đưa ra với kết quả đúng.</li>
+  <li><b>Gỡ lỗi (debug):</b> đọc mã lỗi (nếu chương trình bị dừng) để biết dòng lệnh gây lỗi; thêm lệnh <code>print()</code> in giá trị các biến trung gian; cho chương trình tạm dừng ở các điểm dừng để xem giá trị các biến.</li>
+  <li><b>Công cụ hỗ trợ:</b> các phần mềm soạn thảo lập trình thường có trình gỡ lỗi (debugger) với công cụ <b>điểm dừng</b> (break point) và bảng xem giá trị biến. Em sẽ tìm hiểu trong bài này.</li>
+</ul></details></div>
+
+<h2>1. Một vài phương pháp kiểm thử chương trình</h2>
+<div class="hoat-dong"><b>Hoạt động. Tìm hiểu một số phương pháp kiểm thử chương trình.</b> Đọc và thảo luận nhóm các phương pháp, công cụ sau để biết chức năng, tác dụng của từng công cụ trong công việc kiểm thử chương trình.</div>
+<p>Có rất nhiều phương pháp và công cụ khác nhau để kiểm thử chương trình. Các công cụ này không những có mục đích <b>tìm ra lỗi</b> (hay bug) của chương trình mà còn có tác dụng <b>phòng ngừa</b> và <b>ngăn chặn</b> các lỗi phát sinh tiếp trong tương lai.</p>
+
+<h3>a) Quan sát mã lỗi Runtime và bắt lỗi ngoại lệ</h3>
+<p>Nếu chương trình có lỗi Runtime (tức là đang chạy bị dừng lại), cần quan sát các mã lỗi (mã lỗi ngoại lệ) để kiểm tra vị trí dòng lệnh sinh ra lỗi này. Từ đó phân tích, tìm và sửa lỗi.</p>
+<p>Ví dụ, thông báo <code>ZeroDivisionError: division by zero</code> cho biết có phép chia cho 0; dòng <code>line 3</code> trong thông báo cho biết lỗi xảy ra ở dòng lệnh thứ 3. Em xem lại bảng các mã lỗi ngoại lệ thường gặp ở <a href="tin10-bai29.html">Bài 29</a> và thử ở phần Luyện tập 1.</p>
+
+<h3>b) Kiểm thử chương trình với các bộ dữ liệu test</h3>
+<p>Chương trình cần được thử với một số <b>bộ dữ liệu test</b> gồm đầu vào tiêu biểu phụ thuộc đặc thù của bài toán và kết quả đầu ra đã biết trước. Các bộ test có thể có đầu vào theo các tiêu chí khác nhau như độ lớn và tính đa dạng của dữ liệu. Cần chú ý một số điểm sau:</p>
+<ul>
+  <li><b>Cần có nhiều bộ test</b> (theo các tiêu chí khác nhau như độ lớn, tính đa dạng của dữ liệu,...).</li>
+  <li><b>Cần có bộ test ngẫu nhiên.</b> Việc sinh ngẫu nhiên dữ liệu đầu vào trong miền xác định của chương trình làm tăng khả năng tìm lỗi nếu có.</li>
+  <li><b>Cần có bộ test dữ liệu ở vùng biên.</b> Ví dụ dữ liệu đầu vào là cặp (x, y) xác định trên miền 0 ≤ x, y ≤ 1. Khi đó cần kiểm tra chương trình với bộ dữ liệu biên là (0; 0), (0; 1), (1; 0) và (1; 1). Thực tế cho thấy thường phát sinh lỗi tại các vùng biên hoặc lân cận của biên. Một ví dụ khác của dữ liệu biên là cần tìm các bộ test với n và các giá trị (x<sub>1</sub>, x<sub>2</sub>,..., x<sub>n</sub>) rất lớn (vùng cận biên lớn).</li>
+</ul>
+
+<h3>c) In các thông số trung gian</h3>
+<p>Bổ sung vào giữa các dòng lệnh các lệnh <code>print()</code> để in ra các biến trung gian, qua đó kiểm tra các quy trình hay thuật toán được viết có đúng không.</p>
+<p>Giả sử chương trình có đầu vào là (x<sub>1</sub>, x<sub>2</sub>, ..., x<sub>n</sub>), đầu ra là (a<sub>1</sub>, a<sub>2</sub>, ..., a<sub>m</sub>) nhưng có sử dụng các biến trung gian (y<sub>1</sub>, y<sub>2</sub>, ..., y<sub>k</sub>). Khi đó với mỗi bộ test đầu vào, chúng ta sẽ bổ sung vào các dòng lệnh của chương trình để in ra các giá trị trung gian:</p>
+<p>(x<sub>1</sub>, x<sub>2</sub>, ..., x<sub>n</sub>), (y<sub>1</sub>, y<sub>2</sub>, ..., y<sub>k</sub>), (a<sub>1</sub>, a<sub>2</sub>, ..., a<sub>m</sub>).</p>
+<p>Thông qua các giá trị trung gian trong quá trình thực hiện chương trình, nếu kết quả cuối cùng có lỗi thì sẽ dễ tìm ra lỗi đó.</p>
+
+<h3>d) Sử dụng công cụ break point (điểm dừng)</h3>
+<p>Công cụ break point cho phép tạo ra các "điểm dừng" bên trong chương trình. Khi chạy, chương trình sẽ tạm dừng lại tại các "điểm dừng" cho phép người kiểm thử có thể quan sát các thông tin khác bên trong chương trình, qua đó kiểm tra tính đúng đắn của chương trình.</p>
+<p>Trên thực tế sử dụng phương pháp điểm dừng thường kết hợp với phương pháp in các giá trị trung gian sẽ là hiệu quả hơn để kiểm thử chương trình.</p>
+
+<div class="ghi-nho"><b>Một số ghi nhớ:</b>
+<ul>
+  <li>Sử dụng công cụ in các biến trung gian.</li>
+  <li>Sử dụng công cụ sinh các bộ dữ liệu test.</li>
+  <li>Sử dụng công cụ điểm dừng trong phần mềm soạn thảo lập trình.</li>
+  <li>Quan sát các mã lỗi của chương trình nếu phát sinh.</li>
+</ul></div>
+<div class="chu-y"><ul>
+  <li>Chạy đúng với <b>một</b> bộ test chưa chứng tỏ chương trình đúng. Phải thử nhiều bộ: bộ thường gặp, bộ ngẫu nhiên, bộ ở vùng biên.</li>
+  <li>Bộ test phải có <b>kết quả đúng biết trước</b> (tự tính tay hoặc biết chắc), nếu không thì không so sánh được.</li>
+  <li>Lệnh <code>print()</code> thêm vào để theo dõi chỉ giúp <b>tìm</b> lỗi, không tự sửa lỗi. Sửa xong thì xoá (hoặc biến thành chú thích <code>#</code>) các lệnh in thêm đó để kết quả chương trình gọn gàng.</li>
+</ul></div>
+
+<h2>2. Ví dụ minh hoạ</h2>
+<p>Xét ví dụ sau: Nhập từ bàn phím hai số tự nhiên m, n, tính ƯCLN của hai số này.</p>
+<p>Gọi <code>gcd(m, n)</code> là ƯCLN của hai số tự nhiên m, n. Thuật toán của bài toán này dựa trên thuật toán sau:</p>
+<ol>
+  <li>gcd(m, m) = m.</li>
+  <li>Nếu n &gt; m thì gcd(m, n) = gcd(m, n – m).</li>
+  <li>Nếu n &lt; m thì gcd(m, n) = gcd(m – n, n).</li>
+</ol>
+<p>Phần cơ bản nhất của chương trình sẽ là một vòng lặp <code>while</code>, vòng lặp sẽ kết thúc khi m = n. Chương trình như sau (số thứ tự dòng 1–9 không thuộc chương trình):</p>
+<pre><code>1  # Tính ƯCLN của m, n
+2  m = int(input("Nhập số tự nhiên m: "))
+3  n = int(input("Nhập số tự nhiên n: "))
+4  while m != n:
+5      if m &lt; n:
+6          n = n - m
+7      else:
+8          m = m - n
+9  print("Đáp số:",m)</code></pre>
+
+<div class="py" data-vao="20\n16">
+  <p class="py__de"><b>Chạy thử chương trình ƯCLN.</b> Với m = 20, n = 16 chương trình in đáp số. Em đổi dữ liệu vào (ví dụ 12 và 18) rồi chạy lại. <b>Chú ý:</b> chỉ nhập số nguyên dương – nếu nhập số 0 hoặc số âm, chương trình chạy mãi không dừng và làm treo trang (xem mục "Kiểm thử chương trình ƯCLN với nhiều bộ test" ở dưới).</p>
+  <textarea class="py__ma" rows="8"># Tính ƯCLN của m, n
+m = int(input("Nhập số tự nhiên m: "))
+n = int(input("Nhập số tự nhiên n: "))
+while m != n:
+    if m &lt; n:
+        n = n - m
+    else:
+        m = m - n
+print("Đáp số:",m)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">Nhập số tự nhiên m: 20
+Nhập số tự nhiên n: 16
+Đáp số: 4</pre><p>Chỉ nhìn đáp số thì không biết bên trong vòng lặp đã diễn ra thế nào. Chúng ta sẽ tiến hành kiểm thử chương trình này. Cần tập trung kiểm tra kĩ khối lệnh của lệnh lặp <code>while</code>.</p></details>
+</div>
+
+<h3>Cách 1. In ra các giá trị trung gian để kiểm soát chương trình</h3>
+<p>Bổ sung biến <code>k</code> (đếm số vòng lặp) và hai lệnh <code>print()</code> vào chương trình như mô tả sau:</p>
+<figure class="hinh"><img src="hinh/tin10-h30-2.svg" width="520" height="376" alt="Chương trình ƯCLN đã sửa: thêm dòng k = 0 trước vòng lặp; trong thân vòng lặp while m!= n thêm hai dòng k = k + 1 và print(&quot;Vòng lặp&quot;,k,&quot;:&quot;, m, n); sau vòng lặp thêm print(&quot;Kết thúc vòng lặp:&quot;, m, n) rồi mới đến print(&quot;Đáp số:&quot;,m). Các dòng thêm vào được tô màu. Ba mũi tên chỉ vào k = 0, k = k + 1 và lệnh print trong vòng lặp, kèm chú thích: Bổ sung thêm biến k và hai lệnh print() để in các giá trị trung gian k, m, n."><figcaption>Minh hoạ: thêm biến k và lệnh print() để in các giá trị trung gian k, m, n</figcaption></figure>
+
+<div class="py" data-vao="20\n16">
+  <p class="py__de"><b>Cách 1 – chạy thử.</b> Quan sát các dòng "Vòng lặp …" để thấy m, n thay đổi qua từng vòng. Chỉ nhập số nguyên dương (số 0 hoặc số âm làm chương trình chạy mãi, treo trang).</p>
+  <textarea class="py__ma" rows="13"># Tính ƯCLN của m, n
+m = int(input("Nhập số tự nhiên m: "))
+n = int(input("Nhập số tự nhiên n: "))
+k = 0
+while m!= n:
+    k = k + 1
+    print("Vòng lặp",k,":", m, n)
+    if m &lt; n:
+        n = n - m
+    else:
+        m = m - n
+print("Kết thúc vòng lặp:", m, n)
+print("Đáp số:",m)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">Nhập số tự nhiên m: 20
+Nhập số tự nhiên n: 16
+Vòng lặp 1 : 20 16
+Vòng lặp 2 : 4 16
+Vòng lặp 3 : 4 12
+Vòng lặp 4 : 4 8
+Kết thúc vòng lặp: 4 4
+Đáp số: 4</pre><p>Lệnh <code>print</code> tự chèn một dấu cách giữa các giá trị, vì vậy có dấu cách trước dấu hai chấm trong "Vòng lặp 1 : 20 16".</p></details>
+</div>
+<figure class="hinh"><img src="hinh/tin10-h30-3.svg" width="520" height="232" alt="Kết quả chạy: Nhập số tự nhiên m: 20; Nhập số tự nhiên n: 16; Vòng lặp 1 : 20 16; Vòng lặp 2 : 4 16; Vòng lặp 3 : 4 12; Vòng lặp 4 : 4 8; Kết thúc vòng lặp: 4 4; Đáp số: 4. Chú thích chỉ vào bốn dòng Vòng lặp: Quan sát sự thay đổi của giá trị các biến k, m, n trong quá trình thực hiện chương trình để phát hiện lỗi (nếu có), đồng thời hiểu được lỗi này và tìm cách sửa lỗi."><figcaption>Minh hoạ: kết quả chạy chương trình có in giá trị trung gian (m = 20, n = 16)</figcaption></figure>
+
+<h3>Cách 2. Sử dụng công cụ tạo điểm dừng của phần mềm soạn thảo lập trình</h3>
+<p>Thiết lập điểm dừng tại <b>dòng 4</b> của chương trình như hình sau. Đây là vị trí bắt đầu chuẩn bị vào vòng lặp.</p>
+<figure class="hinh"><img src="hinh/tin10-h30-1.svg" width="520" height="318" alt="Chương trình ƯCLN 9 dòng có cột số thứ tự dòng bên trái. Cạnh số 4 có chấm tròn đỏ là điểm dừng, dòng 4 while m != n: được tô hồng. Chú thích: Thiết lập điểm dừng tại dòng 4 của chương trình, đây là vị trí bắt đầu một vòng lặp mới của lệnh while. Bên dưới: điểm dừng làm chương trình tạm dừng mỗi lần tới dòng 4, trước khi kiểm tra điều kiện m != n, để xem giá trị hiện thời của m và n."><figcaption>Minh hoạ: đặt điểm dừng tại dòng 4 của chương trình</figcaption></figure>
+<p>Khi chạy chương trình sẽ dừng lại trước mỗi vòng lặp, chúng ta sẽ ghi lại các giá trị m, n vào một bảng như bảng sau. Khi kết thúc hết vòng lặp thì kết quả chương trình chính là giá trị m.</p>
+<div class="bang"><table>
+  <tr><th>Vòng lặp</th><th>m</th><th>n</th><th>Kết quả</th></tr>
+  <tr><td>1</td><td>20</td><td>16</td><td></td></tr>
+  <tr><td>2</td><td>4</td><td>16</td><td></td></tr>
+  <tr><td>3</td><td>4</td><td>12</td><td></td></tr>
+  <tr><td>4</td><td>4</td><td>8</td><td></td></tr>
+  <tr><td>Kết thúc lặp</td><td>4</td><td>4</td><td>4</td></tr>
+</table></div>
+<p>Cả hai cách để kiểm soát lỗi là in các giá trị trung gian và thiết lập điểm dừng đều hiệu quả.</p>
+
+<h3>Làm việc với điểm dừng như thế nào?</h3>
+<p>Ô chạy Python trên trang web này <b>không có</b> công cụ điểm dừng. Trên máy tính, trong phần mềm soạn thảo lập trình có trình gỡ lỗi (debugger), em thường làm như sau:</p>
+<ol>
+  <li><b>Đặt điểm dừng:</b> bấm chuột vào lề trái cạnh số thứ tự dòng 4 (hoặc bấm chuột phải vào dòng đó, chọn lệnh đặt điểm dừng). Một chấm đỏ xuất hiện. Ví dụ trong IDLE: bấm chuột phải vào dòng, chọn <i>Set Breakpoint</i>, rồi bật <i>Debug → Debugger</i> trước khi chạy.</li>
+  <li><b>Chạy ở chế độ gỡ lỗi (Debug):</b> chương trình chạy bình thường, nhập m, n, rồi <b>tạm dừng</b> ngay trước khi thực hiện dòng 4.</li>
+  <li><b>Quan sát:</b> phần mềm hiện giá trị các biến lúc đó (m = 20, n = 16). Em ghi vào bảng theo dõi.</li>
+  <li><b>Chạy tiếp (Continue/Go):</b> chương trình chạy đến khi lại tới dòng 4 thì dừng lần nữa. Lặp lại bước 3–4 cho tới khi chương trình kết thúc.</li>
+</ol>
+<p>Chương trình dừng ở dòng 4 <b>mỗi lần</b> chuẩn bị kiểm tra điều kiện <code>m != n</code>, kể cả lần cuối cùng khi m = n = 4 (lần đó điều kiện sai nên vòng lặp kết thúc). Vì vậy với m = 20, n = 16 có <b>5 lần dừng</b>, ứng với 5 hàng của bảng trên (4 vòng lặp + hàng "Kết thúc lặp").</p>
+<p><b>Cách thay thế khi không có công cụ điểm dừng:</b> đặt một lệnh <code>print()</code> ở đúng những chỗ chương trình "đi qua" dòng 4 – một lần ngay trước vòng lặp và một lần ở cuối thân vòng lặp. Mỗi dòng in ra là một "lần dừng".</p>
+
+<div class="py" data-vao="20\n16">
+  <p class="py__de"><b>Giả lập điểm dừng bằng print().</b> Chạy với m = 20, n = 16 rồi so sánh với bảng ở trên. Sau đó đổi dữ liệu vào thành 12 và 18, tự lập bảng theo dõi trước khi bấm Chạy. Chỉ nhập số nguyên dương (số 0 hoặc số âm làm chương trình chạy mãi, treo trang).</p>
+  <textarea class="py__ma" rows="13"># In m, n mỗi lần chương trình tới dòng while (thay cho điểm dừng)
+m = int(input("Nhập số tự nhiên m: "))
+n = int(input("Nhập số tự nhiên n: "))
+lan = 1
+print("Dừng lần", lan, ": m =", m, "n =", n)
+while m != n:
+    if m &lt; n:
+        n = n - m
+    else:
+        m = m - n
+    lan = lan + 1
+    print("Dừng lần", lan, ": m =", m, "n =", n)
+print("Đáp số:", m)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">Nhập số tự nhiên m: 20
+Nhập số tự nhiên n: 16
+Dừng lần 1 : m = 20 n = 16
+Dừng lần 2 : m = 4 n = 16
+Dừng lần 3 : m = 4 n = 12
+Dừng lần 4 : m = 4 n = 8
+Dừng lần 5 : m = 4 n = 4
+Đáp số: 4</pre><p>Với m = 12, n = 18 có 3 lần dừng: (12, 18), (12, 6), (6, 6); đáp số 6.</p></details>
+</div>
+
+<h3>Kiểm thử chương trình ƯCLN với nhiều bộ test</h3>
+<p>Áp dụng mục 1b: chuẩn bị nhiều bộ test đã biết trước kết quả, gồm cả bộ ở vùng biên.</p>
+<div class="bang"><table>
+  <tr><th>Bộ test (m, n)</th><th>Kết quả đúng</th><th>Vì sao chọn</th></tr>
+  <tr><td>(20, 16)</td><td>4</td><td>Bộ thường gặp (ví dụ của SGK).</td></tr>
+  <tr><td>(36, 24)</td><td>12</td><td>Bộ thường gặp, m &gt; n.</td></tr>
+  <tr><td>(17, 5)</td><td>1</td><td>Hai số nguyên tố cùng nhau.</td></tr>
+  <tr><td>(7, 7)</td><td>7</td><td>Biên: m = n, vòng lặp không chạy lần nào.</td></tr>
+  <tr><td>(1, 100)</td><td>1</td><td>Biên: số nhỏ nhất là 1, vòng lặp chạy nhiều lần (99 vòng).</td></tr>
+  <tr><td>(0, 5)</td><td>5</td><td>Biên: số tự nhiên 0. Chương trình <b>chạy mãi không dừng</b> – đã phát hiện lỗi!</td></tr>
+</table></div>
+
+<div class="py">
+  <p class="py__de"><b>Chạy nhiều bộ test cùng lúc.</b> Mỗi bộ test là danh sách [m, n, kết quả đúng]. Chương trình tính ƯCLN cho từng bộ và tự so sánh với kết quả đúng. Em thêm bộ test của mình vào danh sách <code>tests</code> (chỉ dùng số nguyên dương; đừng thêm bộ có số 0 hoặc số âm – xem ô sau).</p>
+  <textarea class="py__ma" rows="15"># Mỗi bộ test: [m, n, kết quả đúng]
+tests = [[20, 16, 4], [7, 7, 7], [1, 100, 1], [17, 5, 1], [36, 24, 12]]
+for t in tests:
+    m = t[0]
+    n = t[1]
+    while m != n:
+        if m &lt; n:
+            n = n - m
+        else:
+            m = m - n
+    if m == t[2]:
+        print("Test", t[0], t[1], "→", m, ": đúng")
+    else:
+        print("Test", t[0], t[1], "→", m, ": SAI, phải là", t[2])</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">Test 20 16 → 4 : đúng
+Test 7 7 → 7 : đúng
+Test 1 100 → 1 : đúng
+Test 17 5 → 1 : đúng
+Test 36 24 → 12 : đúng</pre></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Dùng print() tìm lỗi ở vùng biên (m = 0, n = 5).</b> Để không bị lặp mãi, chương trình chỉ cho lặp tối đa 5 vòng (<code>k &lt; 5</code>). Quan sát m, n qua các vòng để hiểu vì sao chương trình không dừng.</p>
+  <textarea class="py__ma" rows="10">m = 0
+n = 5
+k = 0
+while m != n and k &lt; 5:   # chỉ cho lặp tối đa 5 vòng để quan sát
+    k = k + 1
+    print("Vòng lặp", k, ":", m, n)
+    if m &lt; n:
+        n = n - m
+    else:
+        m = m - n</textarea>
+  <details class="goi-y"><summary>Kết quả đúng và giải thích</summary><pre class="ket-qua">Vòng lặp 1 : 0 5
+Vòng lặp 2 : 0 5
+Vòng lặp 3 : 0 5
+Vòng lặp 4 : 0 5
+Vòng lặp 5 : 0 5</pre><p>m = 0 &lt; n nên lệnh <code>n = n - m</code> cho n = 5 – 0 = 5: m, n không bao giờ thay đổi, điều kiện <code>m != n</code> luôn đúng nên vòng lặp chạy mãi. Đây là lỗi ở vùng biên mà bộ test thường gặp không phát hiện được. Cách sửa đơn giản: kiểm tra dữ liệu vào, chỉ tính khi m &gt; 0 và n &gt; 0 (nếu một số bằng 0 thì ƯCLN là số còn lại).</p></details>
+</div>
+
+<h2>3. Luyện tập</h2>
+<div class="py" data-vao="7\n0">
+  <p class="py__de"><b>Luyện tập 1 (SGK).</b> Chương trình của em khi chạy phát sinh lỗi ngoại lệ <code>ZeroDivisionError</code>. Đó là lỗi gì và em sẽ xử lí lỗi này như thế nào?</p>
+  <p class="py__de">Chương trình dưới đây sinh lỗi đó khi nhập b = 0. Bấm Chạy, đọc thông báo lỗi (mã lỗi, số dòng), rồi sửa chương trình.</p>
+  <textarea class="py__ma" rows="3">a = int(input("Nhập số bị chia a: "))
+b = int(input("Nhập số chia b: "))
+print("Thương a / b =", a / b)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><p><code>ZeroDivisionError</code> là lỗi <b>chia cho 0</b>: lệnh thực hiện phép chia (<code>/</code>, <code>//</code> hoặc <code>%</code>) với số chia bằng 0. Thông báo lỗi chỉ ra dòng 3. Cách xử lí:</p>
+<ol>
+  <li>Đọc thông báo lỗi để biết dòng lệnh gây lỗi và biến nào là số chia.</li>
+  <li>Tìm xem vì sao số chia bằng 0 (in giá trị trung gian hoặc đặt điểm dừng trước dòng đó).</li>
+  <li>Sửa chương trình: <b>kiểm tra số chia khác 0 trước khi chia</b>, nếu bằng 0 thì thông báo (hoặc yêu cầu nhập lại).</li>
+</ol>
+<pre><code>a = int(input("Nhập số bị chia a: "))
+b = int(input("Nhập số chia b: "))
+if b != 0:
+    print("Thương a / b =", a / b)
+else:
+    print("Số chia bằng 0, không thực hiện được phép chia.")</code></pre>
+<p>Với dữ liệu vào 7 và 0 chương trình in <code>Số chia bằng 0, không thực hiện được phép chia.</code>; với 7 và 2 in <code>Thương a / b = 3.5</code>. Cách khác: yêu cầu nhập lại cho tới khi b khác 0:</p>
+<pre><code>a = int(input("Nhập số bị chia a: "))
+b = int(input("Nhập số chia b: "))
+while b == 0:
+    b = int(input("Số chia phải khác 0, nhập lại b: "))
+print("Thương a / b =", a / b)</code></pre></details>
+</div>
+
+<div class="py" data-vao="12\n5">
+  <p class="py__de"><b>Luyện tập 2 (SGK).</b> Chương trình sau có lỗi không? Nếu có thì tìm và sửa lỗi.</p>
+  <textarea class="py__ma" rows="3">m = input("Nhập số tự nhiên m: ")
+n = input("Nhập số tự nhiên n: ")
+print("Tổng hai số đã nhập là:",m+n)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><p><b>Có lỗi.</b> Chương trình chạy không báo lỗi ngoại lệ nhưng kết quả sai – đây là <b>lỗi lôgic</b>. Với bộ test 12 và 5 (kết quả đúng 17), chương trình in <code>Tổng hai số đã nhập là: 125</code>. Lí do: lệnh <code>input()</code> trả về <b>xâu</b>, nên <code>m+n</code> là phép ghép hai xâu "12" và "5". Sửa: đổi dữ liệu nhập sang số nguyên bằng <code>int()</code>.</p>
+<pre><code>m = int(input("Nhập số tự nhiên m: "))
+n = int(input("Nhập số tự nhiên n: "))
+print("Tổng hai số đã nhập là:",m+n)</code></pre>
+<p>Kết quả: <code>Tổng hai số đã nhập là: 17</code>. Muốn tự phát hiện lỗi này, em có thể thêm lệnh <code>print(m, n)</code> rồi thử bộ test 0 và 0: kết quả <code>00</code> thay vì <code>0</code> cho thấy hai giá trị đang bị ghép như xâu.</p></details>
+</div>
+
+<h2>4. Vận dụng</h2>
+<div class="py">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Chương trình sau có chức năng sắp xếp một dãy số cho trước (theo thứ tự tăng dần). Hãy kiểm tra xem chương trình có lỗi không. Nếu có thì tìm và sửa lỗi.</p>
+  <p class="py__de"><i>Gợi ý:</i> chạy thử và so sánh với kết quả đúng <code>[0, 1, 2, 4, 5, 8, 10]</code>. Thêm lệnh <code>print("i =", i, ":", A)</code> ở cuối thân vòng lặp <code>for</code> (thụt lề 4 dấu cách, ngang với <code>j = i</code>) để xem danh sách sau mỗi vòng.</p>
+  <textarea class="py__ma" rows="7">A = [10,1,5,2,8,0,4]
+for i in range(len(A)-1):
+    j = i
+    while j > 1 and A[j] &lt; A[j-1]:
+        A[j],A[j-1] = A[j-1],A[j]
+        j = j - 1
+print(A)</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><p><b>Có lỗi.</b> Chương trình không báo lỗi ngoại lệ nhưng in <code>[10, 0, 1, 2, 5, 8, 4]</code> – chưa được sắp xếp (lỗi lôgic). Thêm lệnh in trung gian, kết quả như sau:</p>
+<pre class="ket-qua">i = 0 : [10, 1, 5, 2, 8, 0, 4]
+i = 1 : [10, 1, 5, 2, 8, 0, 4]
+i = 2 : [10, 1, 5, 2, 8, 0, 4]
+i = 3 : [10, 1, 2, 5, 8, 0, 4]
+i = 4 : [10, 1, 2, 5, 8, 0, 4]
+i = 5 : [10, 0, 1, 2, 5, 8, 4]
+[10, 0, 1, 2, 5, 8, 4]</pre>
+<p>Quan sát các dòng in thấy hai điều bất thường:</p>
+<ul>
+  <li>Số <b>10</b> ở đầu dãy không bao giờ di chuyển, kể cả khi i = 1 (lúc đó 1 &lt; 10 mà không đổi chỗ). Lí do: điều kiện <code>j &gt; 1</code> làm vòng <code>while</code> dừng khi j = 1, nên không bao giờ so sánh A[1] với A[0]. Phải là <code>j &gt; 0</code>.</li>
+  <li>Không có dòng <code>i = 6</code>: số <b>4</b> ở cuối (chỉ số 6) không bao giờ được xét. Lí do: <code>range(len(A)-1)</code> chỉ cho i = 0, 1, ..., 5. Phải là <code>range(1,len(A))</code> (i = 0 không cần xét vì phần tử đầu chưa có gì để so sánh).</li>
+</ul>
+<p>Chương trình đã sửa (sắp xếp tăng dần):</p>
+<pre><code>A = [10,1,5,2,8,0,4]
+for i in range(1,len(A)):
+    j = i
+    while j &gt; 0 and A[j] &lt; A[j-1]:
+        A[j],A[j-1] = A[j-1],A[j]
+        j = j - 1
+print(A)</code></pre>
+<p>Kết quả: <code>[0, 1, 2, 4, 5, 8, 10]</code>. Nếu chỉ sửa một lỗi thì vẫn sai: chỉ sửa <code>j &gt; 0</code> được <code>[0, 1, 2, 5, 8, 10, 4]</code>; chỉ sửa <code>range(1,len(A))</code> được <code>[10, 0, 1, 2, 4, 5, 8]</code>. Em thử ở ô bên dưới.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Kiểm tra chương trình đã sửa.</b> Lệnh in trung gian cho thấy mỗi vòng, phần tử A[i] được "chèn" vào đúng chỗ trong phần đầu dãy đã sắp xếp. Em thử thêm các bộ test khác: dãy đã tăng sẵn, dãy giảm dần, dãy có số bằng nhau, dãy chỉ có 1 phần tử.</p>
+  <textarea class="py__ma" rows="8">A = [10,1,5,2,8,0,4]
+for i in range(1,len(A)):
+    j = i
+    while j > 0 and A[j] &lt; A[j-1]:
+        A[j],A[j-1] = A[j-1],A[j]
+        j = j - 1
+    print("i =", i, ":", A)
+print(A)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">i = 1 : [1, 10, 5, 2, 8, 0, 4]
+i = 2 : [1, 5, 10, 2, 8, 0, 4]
+i = 3 : [1, 2, 5, 10, 8, 0, 4]
+i = 4 : [1, 2, 5, 8, 10, 0, 4]
+i = 5 : [0, 1, 2, 5, 8, 10, 4]
+i = 6 : [0, 1, 2, 4, 5, 8, 10]
+[0, 1, 2, 4, 5, 8, 10]</pre></details>
+</div>
+
+<p><b>Vận dụng 2 (SGK).</b> Để kiểm thử một chương trình, nếu chỉ bằng việc kiểm tra thông qua các bộ dữ liệu test thì có bảo đảm tìm ra hết lỗi của chương trình hay không? Vì sao?</p>
+<details class="goi-y"><summary>Xem lời giải</summary><p><b>Không bảo đảm.</b> Số bộ test luôn hữu hạn, còn dữ liệu đầu vào thường rất nhiều (có khi vô hạn). Chương trình chạy đúng với các bộ test chỉ cho biết nó đúng với <b>các bộ đó</b>; lỗi có thể nằm ở những trường hợp chưa thử, nhất là dữ liệu ở vùng biên hoặc dữ liệu đặc biệt. Ví dụ ở mục 2: chương trình ƯCLN đúng với cả 5 bộ test thường gặp nhưng chạy mãi với (0, 5). Kiểm thử giúp <b>phát hiện</b> lỗi chứ không chứng minh được chương trình hết lỗi; vì vậy cần kết hợp nhiều bộ test đa dạng (ngẫu nhiên, biên, lớn), in giá trị trung gian, điểm dừng và phân tích kĩ thuật toán.</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Một chương trình chạy xong, không bị dừng và không báo lỗi. Có chắc chương trình đó đúng không? Vì sao?</li>
+  <li>Chương trình nhận số nguyên n với 1 ≤ n ≤ 50. Em hãy nêu các bộ test ở vùng biên của n.</li>
+  <li>Với chương trình ƯCLN ở mục 2, nhập m = 9, n = 6. Lập bảng theo dõi giá trị m, n mỗi lần chương trình dừng ở điểm dừng dòng 4. Chương trình dừng ở đó mấy lần?</li>
+  <li>Hàm sau dùng để tìm số nhỏ nhất của danh sách số A. Bộ test nào trong hai bộ <code>[3, 9, 4]</code> và <code>[-5, -2, -8]</code> giúp phát hiện hàm có lỗi?<pre><code>def nho_nhat(A):
+    m = 0
+    for x in A:
+        if x &lt; m:
+            m = x
+    return m</code></pre></li>
+  <li>Đoạn chương trình sau in ra những dòng nào?<pre><code>t = 0
+for x in [3, 5, 2]:
+    t = t + x
+    print(x, t)</code></pre></li>
+  <li>Chương trình dừng lại và báo <code>ValueError: invalid literal for int() with base 10: '2.5'</code>. Em đoán người dùng đã nhập gì và lệnh nào gây lỗi?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Không chắc. Chương trình có thể có lỗi lôgic (bug): chạy bình thường nhưng kết quả sai. Phải kiểm thử với nhiều bộ test đã biết trước kết quả.</li>
+  <li>n = 1 và n = 50 (có thể thêm lân cận biên n = 2 và n = 49).</li>
+  <li>Bảng: (9, 6) → (3, 6) → (3, 3). Dừng 3 lần (2 vòng lặp + lần kiểm tra cuối khi m = n = 3); kết quả 3.</li>
+  <li>Bộ <code>[3, 9, 4]</code>: kết quả đúng là 3 nhưng hàm trả về 0, vì m ban đầu bằng 0 nhỏ hơn mọi phần tử dương. Sửa: gán <code>m = A[0]</code>. Bộ <code>[-5, -2, -8]</code> cho đúng -8 nên không phát hiện được lỗi.</li>
+  <li><code>3 3</code>, <code>5 8</code>, <code>2 10</code> (mỗi cặp trên một dòng).</li>
+  <li>Người dùng nhập <code>2.5</code> (số thực) vào lệnh có dạng <code>int(input(...))</code>; <code>int()</code> không đổi được xâu "2.5" thành số nguyên. Sửa: nhập đúng số nguyên hoặc dùng <code>float()</code> nếu bài toán cho phép số thực.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai29.html">← Bài 29. Nhận biết lỗi chương trình</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 30 ›</a>
+  <a href="tin10-bai31.html">Bài 31. Thực hành viết chương trình đơn giản →</a>
+</nav>
+</main>
+<script src="chay-python.js?v=2"></script>
+</body>
+</html>

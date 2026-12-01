@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 27. Tham số của hàm – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 27</small>Tham số của hàm</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 131–135.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết cách thiết lập các tham số của hàm. Hiểu được cách truyền giá trị thông qua đối số hàm.</li>
+  <li>Biết viết chương trình có sử dụng chương trình con.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Quan sát các lệnh sau và cho biết sự khác nhau giữa <b>tham số</b> (parameter) và <b>đối số</b> (argument).
+<figure class="hinh"><img src="hinh/tin10-h27-1.svg" width="520" height="262" alt="Hai ô mã đặt cạnh nhau. Ô trái: >>> def f_sum(a,b,c): return a+b+c, nhãn Tham số chỉ vào phần (a,b,c). Ô phải: >>> x,y = 5,3 rồi >>> f_sum(10,x,y) cho kết quả 18, nhãn Đối số chỉ vào phần (10,x,y). Tham số là tên biến ghi trong ngoặc khi định nghĩa hàm; đối số là giá trị, biến truyền vào khi gọi hàm. Khi gọi: a = 10, b = x = 5, c = y = 3, a + b + c = 18."><figcaption>Hình 27.1. Tham số (khi định nghĩa hàm) và đối số (khi gọi hàm)</figcaption></figure>
+<p><i>Lưu ý:</i> trong SGK dòng gọi hàm in là <code>f_sum(10,x,y):</code> – có dấu hai chấm thừa ở cuối. Gõ như vậy Python sẽ báo lỗi cú pháp (<code>SyntaxError</code>); lời gọi hàm đúng là <code>f_sum(10,x,y)</code>, không có dấu hai chấm (dấu hai chấm chỉ có ở dòng <code>def</code>).</p>
+<details class="goi-y"><summary>Gợi ý</summary><p><b>Tham số</b> là các tên <code>a, b, c</code> ghi trong ngoặc ở dòng <code>def f_sum(a,b,c):</code> – chúng được khai báo khi <b>định nghĩa</b> hàm và dùng như biến bên trong hàm. <b>Đối số</b> là <code>10, x, y</code> ghi trong ngoặc khi <b>gọi</b> hàm – đó là các giá trị cụ thể (số 10, giá trị 5 của x, giá trị 3 của y) được đưa vào hàm. Khi gọi, a nhận 10, b nhận 5, c nhận 3, hàm trả lại 10 + 5 + 3 = <b>18</b>. Chạy thử ở mục 3.</p></details></div>
+
+<h2>1. Tham số và đối số của hàm</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Phân biệt tham số và đối số.</b> Quan sát ví dụ sau, tìm hiểu cách dữ liệu được truyền qua tham số vào hàm. Thảo luận để giải thích kết quả.</div>
+
+<p><b>Ví dụ.</b> Cách truyền dữ liệu qua tham số.</p>
+<pre><code>&gt;&gt;&gt; def f(a,b,c):
+        return a+b+c
+&gt;&gt;&gt; f(1,2,3)
+6
+&gt;&gt;&gt; x,y,z = 10,20,5
+&gt;&gt;&gt; f(x,y,z)
+35
+&gt;&gt;&gt; f(a,b,c)
+Traceback (most recent call last):
+  File "&lt;pyshell#6&gt;", line 1, in &lt;module&gt;
+    f(a,b,c)
+NameError: name 'a' is not defined</code></pre>
+<div class="bang"><table>
+  <tr><th>Lệnh</th><th>Giải thích</th></tr>
+  <tr><td><code>def f(a,b,c):</code></td><td>Hàm <code>f()</code> được định nghĩa với ba <b>tham số</b> a, b, c và trả lại giá trị a + b + c. Trong định nghĩa hàm, các tham số được coi như biến.</td></tr>
+  <tr><td><code>f(1,2,3)</code></td><td>Hàm <code>f()</code> được gọi với ba giá trị cụ thể là 1, 2, 3. Các giá trị truyền vào hàm được gọi là <b>đối số</b>; ở đây đối số là các số cụ thể. Kết quả 1 + 2 + 3 = 6.</td></tr>
+  <tr><td><code>f(x,y,z)</code></td><td>Hàm <code>f()</code> được gọi với ba biến x, y, z đã được gán giá trị ở dòng trước. Các biến này là đối số; kết quả trả lại là x + y + z = 10 + 20 + 5 = 35.</td></tr>
+  <tr><td><code>f(a,b,c)</code></td><td>Hàm <code>f()</code> được gọi với ba biến a, b, c <b>chưa được gán giá trị</b> (ở ngoài hàm), nên lời gọi hàm báo lỗi <code>NameError</code>: không xác định được giá trị của a.</td></tr>
+</table></div>
+<p>Chú ý: a, b, c chỉ là tên tham số dùng <b>bên trong</b> định nghĩa hàm; ở ngoài hàm chúng chưa phải là biến có giá trị. (SGK ghi lời giải thích lời gọi lỗi này ở "dòng 10"; thực ra lời gọi <code>f(a,b,c)</code> là dòng 8 của ví dụ, các dòng sau là thông báo lỗi.)</p>
+
+<div class="ghi-nho"><b>Tham số</b> của hàm được định nghĩa khi khai báo hàm và được dùng như biến trong định nghĩa hàm. <b>Đối số</b> là giá trị được truyền vào khi gọi hàm. Khi gọi hàm, các <b>tham số (parameter)</b> sẽ được truyền bằng giá trị thông qua <b>đối số (argument)</b> của hàm, số lượng giá trị được truyền vào hàm bằng với số tham số trong khai báo của hàm.</div>
+
+<figure class="hinh"><img src="hinh/tin10-h27-2.svg" width="520" height="352" alt="Hàm def hieu(a, b): return a - b. Lời gọi hieu(10, 3): đối số 10 truyền cho tham số a, đối số 3 truyền cho tham số b, kết quả 10 - 3 = 7. Lời gọi hieu(3, 10): a = 3, b = 10, kết quả 3 - 10 = -7. Đối số thứ nhất truyền cho tham số thứ nhất, đối số thứ hai truyền cho tham số thứ hai; đổi thứ tự đối số thì kết quả khác."><figcaption>Hình 27.2. Đối số được truyền cho tham số theo đúng thứ tự (minh hoạ thêm)</figcaption></figure>
+
+<div class="chu-y"><ul>
+  <li>Gọi hàm với <b>số đối số khác số tham số</b> (thừa hoặc thiếu) thì Python báo lỗi <code>TypeError</code>. Ví dụ hàm <code>f(a,b,c)</code> ở trên: gọi <code>f(1,2)</code> hay <code>f(1,2,3,4)</code> đều lỗi.</li>
+  <li>Đối số được truyền cho tham số <b>theo thứ tự</b>: đối số thứ nhất cho tham số thứ nhất, đối số thứ hai cho tham số thứ hai… Đổi chỗ các đối số có thể cho kết quả khác (Hình 27.2).</li>
+  <li>Tên đối số <b>không cần trùng</b> tên tham số: gọi <code>f(x,y,z)</code> thì a nhận giá trị của x, b nhận giá trị của y, c nhận giá trị của z.</li>
+  <li>Đối số có thể là số, biến đã có giá trị hoặc biểu thức, ví dụ <code>f(1+1, x, 2*y)</code>. Biến dùng làm đối số phải được gán giá trị trước khi gọi hàm, nếu không sẽ lỗi <code>NameError</code>.</li>
+  <li>Khi gọi hàm, cuối lời gọi <b>không</b> có dấu hai chấm: viết <code>f_sum(10,x,y)</code>, không viết <code>f_sum(10,x,y):</code>.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Một hàm khi khai báo có một tham số, nhưng khi gọi hàm có thể có hai đối số được không?</li>
+  <li>Giả sử hàm f có hai tham số x, y khi khai báo, hàm sẽ trả lại giá trị x + 2y. Lời gọi hàm <code>f(10,a)</code> có lỗi hay không?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li><b>Không được.</b> Số đối số khi gọi hàm phải bằng số tham số trong khai báo. Gọi hàm một tham số với hai đối số, Python báo lỗi <code>TypeError</code> (… takes 1 positional argument but 2 were given).</li>
+  <li><b>Tuỳ biến a.</b> Nếu trước đó biến a <b>đã được gán</b> một giá trị số thì lời gọi <code>f(10,a)</code> không lỗi: x nhận 10, y nhận giá trị của a, hàm trả lại 10 + 2a (ví dụ a = 7 thì kết quả là 24). Nếu a <b>chưa có giá trị</b> thì lời gọi báo lỗi <code>NameError</code> giống lời gọi <code>f(a,b,c)</code> ở Ví dụ trên.</li>
+</ol>
+<p>Em chạy thử ở mục 3.</p></details>
+
+<h2>2. Cách sử dụng chương trình con</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Khi nào nên sử dụng chương trình con?</b> Bài toán đưa ra là viết chương trình chính yêu cầu nhập số tự nhiên n từ bàn phím và in các số nguyên tố nhỏ hơn hoặc bằng n ra màn hình. Trong phần thực hành của Bài 26 em đã biết hàm <code>prime(n)</code> kiểm tra số n có là số nguyên tố. Em sẽ viết chương trình giải bài toán này như thế nào?</div>
+
+<p><b>Ví dụ 1.</b> Việc kiểm tra một số có là số nguyên tố được lặp đi lặp lại từ 1 đến n và do đó nên sử dụng hàm <code>prime(n)</code> để kiểm tra sẽ giúp chương trình cấu trúc rõ ràng và dễ hiểu hơn. Chương trình hoàn chỉnh giải bài toán trên có thể được viết như sau:</p>
+<pre><code>def prime(n):
+    C = 0
+    k = 1
+    while k &lt; n:
+        if n%k == 0:
+            C = C + 1
+        k = k + 1
+    if C == 1:
+        return True
+    else:
+        return False
+# Chương trình chính
+n = int(input("Nhập số tự nhiên n: "))
+for k in range(1,n+1):
+    if prime(k):
+        print(k, end = " ")</code></pre>
+<p>Trong chương trình chính, lệnh <code>if prime(k):</code> sử dụng hàm <code>prime</code> đã định nghĩa ở trên để kiểm tra số k: hàm <code>prime(k)</code> sẽ trả lại <code>True</code> nếu k là số nguyên tố. Ví dụ nhập n = 20 thì chương trình in <code>2 3 5 7 11 13 17 19</code>. Hàm <code>prime</code> đếm số ước C của n trong khoảng từ 1 đến n – 1; n là số nguyên tố khi và chỉ khi C = 1 (với k = 1 thì C = 0 nên 1 không được in).</p>
+
+<p><b>Ví dụ 2.</b> Chương trình sử dụng chương trình con. Cho trước hai dãy số, chương trình chính cần tính tổng các số hạng dương của mỗi dãy này. Chúng ta sẽ thiết lập hàm <code>tongduong(A)</code> để tính tổng các số hạng lớn hơn 0 của một dãy A. Chương trình chính sẽ gọi hàm <code>tongduong(A)</code>. Chương trình có thể như sau:</p>
+<pre><code>&gt;&gt;&gt; def tongduong(A):
+        S = 0
+        for k in A:
+            if k &gt; 0:
+                S = S + k
+        return S
+# Chương trình chính
+&gt;&gt;&gt; A = [0,2,-1,5,10,-3]
+&gt;&gt;&gt; B = [1,-10,-11,8,2,0,-5]
+&gt;&gt;&gt; tongduong(A)
+17
+&gt;&gt;&gt; tongduong(B)
+11</code></pre>
+<p>Lời gọi <code>tongduong(A)</code> tính tổng các số dương của dãy A: 2 + 5 + 10 = 17. Lời gọi <code>tongduong(B)</code> dùng <b>cùng một hàm</b> cho dãy B: 1 + 8 + 2 = 11. Hàm chỉ viết một lần nhưng dùng được cho nhiều dãy khác nhau, nhờ đối số khác nhau.</p>
+<p><i>Lưu ý:</i> ví dụ này trong SGK in sai ở hai dòng cuối: sau <code>tongduong(B)</code> không có kết quả, rồi có thêm dòng <code>print(B)</code> với kết quả 11. Thực tế <code>tongduong(B)</code> cho 11, còn <code>print(B)</code> in cả danh sách <code>[1, -10, -11, 8, 2, 0, -5]</code>. Ngoài ra lời đề SGK gọi hai dãy là "B, C" nhưng trong mã là A và B. Ở trên đã sửa lại cho đúng.</p>
+
+<div class="ghi-nho">Sử dụng chương trình con có thể giúp phân chia việc giải một bài toán lớn thành giải quyết các bài toán nhỏ và phát huy được tinh thần làm việc nhóm; chương trình chính có cấu trúc rõ ràng, dễ hiểu hơn; nếu cần hiệu chỉnh, phát triển và nâng cấp cũng thuận tiện hơn.</div>
+<div class="chu-y"><ul>
+  <li>Hàm phải được <b>định nghĩa trước</b> (dòng <code>def</code> ở phía trên) rồi chương trình chính mới gọi được.</li>
+  <li>Tham số <code>A</code> của hàm <code>tongduong(A)</code> chỉ là tên dùng bên trong hàm; gọi <code>tongduong(B)</code> thì trong hàm, A mang giá trị của danh sách B.</li>
+  <li>Hàm có <code>return</code> trả lại giá trị: trong chương trình (không phải dấu nhắc <code>&gt;&gt;&gt;</code>) muốn thấy kết quả phải viết <code>print(tongduong(A))</code>.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Sử dụng hàm <code>prime</code>, em hãy viết chương trình in ra các số nguyên tố trong khoảng từ m đến n, với m, n là hai số tự nhiên và 1 &lt; m &lt; n.</li>
+  <li>Em hãy nêu một công việc/bài toán nào đó mà có thể sử dụng hàm để giải.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>Giữ nguyên hàm <code>prime(n)</code> ở Ví dụ 1, chỉ sửa chương trình chính: nhập m, n rồi cho k chạy từ m đến n.
+<pre><code>m = int(input("Nhập m: "))
+n = int(input("Nhập n: "))
+for k in range(m, n+1):
+    if prime(k):
+        print(k, end = " ")</code></pre>
+Với m = 10, n = 30 chương trình in <code>11 13 17 19 23 29</code>. Chạy thử ở mục 3.</li>
+  <li>Ví dụ: hàm tính ƯCLN của hai số; hàm tính diện tích hình tròn theo bán kính; hàm tính điểm trung bình của một danh sách điểm; hàm kiểm tra một năm có là năm nhuận; hàm đếm số chữ số trong một xâu… Những việc được làm lại nhiều lần với dữ liệu khác nhau nên viết thành hàm.</li>
+</ol></details>
+
+<h2>3. Thực hành – chạy thử ngay trên trang</h2>
+<p>Bấm <b>▶ Chạy</b>. Chương trình có <code>input()</code> sẽ lấy dữ liệu trong ô "Dữ liệu vào" (mỗi dòng một giá trị). Em sửa dữ liệu hoặc sửa mã rồi chạy lại. Trong chương trình (không phải dấu nhắc <code>&gt;&gt;&gt;</code>) phải dùng <code>print()</code> mới thấy kết quả.</p>
+
+<div class="py">
+  <p class="py__de"><b>Khởi động.</b> Tham số a, b, c; đối số 10, x, y. Em thử thêm dấu <code>:</code> vào cuối dòng cuối rồi chạy để thấy lỗi của SGK.</p>
+  <textarea class="py__ma" rows="4">def f_sum(a,b,c):
+    return a+b+c
+x,y = 5,3
+print(f_sum(10,x,y))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">18</pre><p>Thêm dấu hai chấm (<code>print(f_sum(10,x,y)):</code>) thì Python báo lỗi <code>SyntaxError</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Thử nghiệm Ví dụ ở mục 1.</b> Lời gọi cuối <code>f(a,b,c)</code> sẽ báo lỗi vì a, b, c chưa có giá trị ở ngoài hàm. Em thử thêm dòng <code>a,b,c = 1,1,1</code> ngay trước dòng cuối rồi chạy lại.</p>
+  <textarea class="py__ma" rows="6">def f(a,b,c):
+    return a+b+c
+print(f(1,2,3))
+x,y,z = 10,20,5
+print(f(x,y,z))
+print(f(a,b,c))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">6
+35
+NameError: name 'a' is not defined</pre><p>Hai dòng đầu in 6 và 35; lời gọi cuối báo lỗi <code>NameError</code>. Khi đã thêm <code>a,b,c = 1,1,1</code> thì dòng cuối in <code>3</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Câu hỏi 1 ở mục 1.</b> Hàm <code>binh_phuong(x)</code> có một tham số. Gọi với hai đối số sẽ thế nào?</p>
+  <textarea class="py__ma" rows="4">def binh_phuong(x):
+    return x*x
+print(binh_phuong(3))
+print(binh_phuong(3, 4))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">9
+TypeError: binh_phuong() takes 1 positional argument but 2 were given</pre><p>Lời gọi đúng in 9; lời gọi có hai đối số báo lỗi <code>TypeError</code> (hàm nhận 1 đối số nhưng được đưa 2).</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Câu hỏi 2 ở mục 1.</b> Hàm f(x, y) trả lại x + 2y. Em chạy, rồi xoá dòng <code>a = 7</code> và chạy lại.</p>
+  <textarea class="py__ma" rows="4">def f(x,y):
+    return x + 2*y
+a = 7
+print(f(10,a))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">24</pre><p>Có <code>a = 7</code>: kết quả 10 + 2·7 = 24. Xoá dòng đó thì a chưa có giá trị, lời gọi <code>f(10,a)</code> báo lỗi <code>NameError: name 'a' is not defined</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Thứ tự đối số (Hình 27.2).</b> Đổi chỗ hai đối số thì kết quả thay đổi.</p>
+  <textarea class="py__ma" rows="4">def hieu(a, b):
+    return a - b
+print(hieu(10, 3))
+print(hieu(3, 10))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">7
+-7</pre></details>
+</div>
+
+<div class="py" data-vao="20">
+  <p class="py__de"><b>Ví dụ 1 ở mục 2.</b> In các số nguyên tố nhỏ hơn hoặc bằng n. Em đổi n trong ô "Dữ liệu vào" rồi chạy lại.</p>
+  <textarea class="py__ma" rows="16">def prime(n):
+    C = 0
+    k = 1
+    while k &lt; n:
+        if n%k == 0:
+            C = C + 1
+        k = k + 1
+    if C == 1:
+        return True
+    else:
+        return False
+# Chương trình chính
+n = int(input("Nhập số tự nhiên n: "))
+for k in range(1,n+1):
+    if prime(k):
+        print(k, end = " ")</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Với n = 20, sau dòng nhập chương trình in:</p><pre class="ket-qua">2 3 5 7 11 13 17 19 </pre></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Ví dụ 2 ở mục 2 (đã sửa lỗi in của SGK).</b> Cùng một hàm <code>tongduong</code> dùng cho hai danh sách. Dòng cuối cho thấy <code>print(B)</code> in cả danh sách chứ không phải 11.</p>
+  <textarea class="py__ma" rows="11">def tongduong(A):
+    S = 0
+    for k in A:
+        if k &gt; 0:
+            S = S + k
+    return S
+A = [0,2,-1,5,10,-3]
+B = [1,-10,-11,8,2,0,-5]
+print(tongduong(A))
+print(tongduong(B))
+print(B)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">17
+11
+[1, -10, -11, 8, 2, 0, -5]</pre></details>
+</div>
+
+<div class="py" data-vao="10\n30">
+  <p class="py__de"><b>Câu hỏi 1 ở mục 2.</b> In các số nguyên tố từ m đến n (1 &lt; m &lt; n) bằng hàm <code>prime</code>.</p>
+  <textarea class="py__ma" rows="16">def prime(n):
+    C = 0
+    k = 1
+    while k &lt; n:
+        if n%k == 0:
+            C = C + 1
+        k = k + 1
+    if C == 1:
+        return True
+    else:
+        return False
+m = int(input("Nhập m: "))
+n = int(input("Nhập n: "))
+for k in range(m, n+1):
+    if prime(k):
+        print(k, end = " ")</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Với m = 10, n = 30:</p><pre class="ket-qua">11 13 17 19 23 29 </pre></details>
+</div>
+
+<h3>Thực hành (SGK): Truyền giá trị cho đối số của hàm</h3>
+
+<div class="py">
+  <p class="py__de"><b>Nhiệm vụ 1.</b> Thiết lập hàm <code>f_sum(A,b)</code> có chức năng tính tổng các số của danh sách A theo quy định sau: nếu b = 0 thì tính tổng các số của danh sách A; nếu b khác 0 thì chỉ tính tổng các số dương của A.</p>
+  <p class="py__de"><i>Hướng dẫn:</i> chương trình luôn kiểm tra giá trị của đối số b khi tính tổng các số của danh sách A. Hai dòng cuối gọi thử hàm với cùng danh sách nhưng b khác nhau.</p>
+  <textarea class="py__ma" rows="11">def f_sum(A,b):
+    S = 0
+    for x in A:
+        if b == 0:
+            S = S + x
+        else:
+            if x &gt; 0:
+                S = S + x
+    return S
+print(f_sum([1,-2,3,-4],0))
+print(f_sum([1,-2,3,-4],1))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">-2
+4</pre><p>b = 0: 1 – 2 + 3 – 4 = –2. b = 1 (khác 0): chỉ cộng các số dương 1 + 3 = 4. "Số dương" là số lớn hơn 0, số 0 không được tính.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Nhiệm vụ 2.</b> Thiết lập hàm <code>f_dem(msg,sep)</code> có chức năng đếm số các từ của một xâu msg với kí tự tách từ là sep. Ví dụ <code>f_dem("Mùa thu lịch sử"," ")</code> trả lại giá trị 4; <code>f_dem("Mùa thu lịch sử","-")</code> trả lại giá trị 1.</p>
+  <p class="py__de"><i>Hướng dẫn:</i> để tách xâu msg thành các từ, dùng lệnh <code>split()</code>. Tham số sep chính là tham số của lệnh <code>split()</code>.</p>
+  <textarea class="py__ma" rows="6">def f_dem(msg,sep):
+    xlist = msg.split(sep)
+    return len(xlist)
+print(f_dem("Mùa thu lịch sử"," "))
+print(f_dem("Mùa thu lịch sử","-"))
+print(f_dem("30/11/2026","/"))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">4
+1
+3</pre><p>Xâu "Mùa thu lịch sử" không có dấu "-" nên <code>split("-")</code> cho danh sách chỉ có 1 phần tử là cả xâu. Chú ý: <code>split(" ")</code> tách ở từng dấu cách, nên nếu có hai dấu cách liền nhau thì sẽ đếm thừa một "từ" rỗng.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Nhiệm vụ 3.</b> Thiết lập hàm <code>merge_str(s1,s2)</code> với s1, s2 là hai xâu cần gộp. Hàm này sẽ gộp hai xâu s1, s2 theo cách lấy lần lượt từng kí tự của s1, s2 đưa vào xâu kết quả. Nếu có một xâu hết kí tự thì đưa phần còn lại của xâu dài hơn vào xâu kết quả. Ví dụ nếu <code>s1 = "1111"</code>, <code>s2 = "0000"</code> thì xâu kết quả là <code>"10101010"</code>.</p>
+  <p class="py__de"><i>Hướng dẫn:</i> gọi S là xâu kết quả sau khi gộp hai xâu s1 và s2. Biến <code>l</code>, <code>l1</code>, <code>l2</code> viết bằng <b>chữ l thường</b> (không phải số 1).</p>
+  <textarea class="py__ma" rows="17">def merge_str(s1, s2):
+    S = ""
+    l1 = len(s1)
+    l2 = len(s2)
+    l = min(l1, l2)
+    for i in range(l):
+        S = S + s1[i] + s2[i]
+    if l1 &lt; l2:
+        for i in range(l,l2):
+            S = S + s2[i]
+    if l2 &lt; l1:
+        for i in range(l,l1):
+            S = S + s1[i]
+    return S
+print(merge_str("1111","0000"))
+print(merge_str("abc","12345"))
+print(merge_str("abcde","12"))</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">10101010
+a1b2c345
+a1b2cde</pre><p>l là độ dài xâu ngắn hơn. Vòng for đầu ghép từng cặp kí tự; sau đó phần còn lại của xâu dài hơn (từ chỉ số l) được đưa nốt vào S.</p></details>
+</div>
+
+<h2>4. Luyện tập</h2>
+<div class="py">
+  <p class="py__de"><b>Luyện tập 1 (SGK).</b> Thiết lập hàm <code>power(a,b,c)</code> với a, b, c là số nguyên. Hàm trả lại giá trị (a + b)<sup>c</sup>.</p>
+  <textarea class="py__ma" rows="5">def power(a,b,c):
+    return 0    # Em sửa dòng này: trả lại (a+b) mũ c
+print(power(1,2,3))
+print(power(2,-5,2))</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>def power(a,b,c):
+    return (a+b)**c
+print(power(1,2,3))
+print(power(2,-5,2))</code></pre><p>Phép luỹ thừa trong Python là <code>**</code>; phải có ngoặc <code>(a+b)</code>. Kết quả: <code>27</code> (vì 3<sup>3</sup>) và <code>9</code> (vì (–3)<sup>2</sup>). Nếu viết thiếu ngoặc <code>a+b**c</code> thì máy tính b<sup>c</sup> trước rồi mới cộng a.</p></details>
+</div>
+
+<div class="py" data-vao="12 30">
+  <p class="py__de"><b>Luyện tập 2 (SGK).</b> Viết chương trình thực hiện: nhập hai số tự nhiên từ bàn phím, hai số cách nhau bởi dấu cách. Tính và in ra tổng của các số này. Yêu cầu sử dụng hàm khi viết chương trình.</p>
+  <textarea class="py__ma" rows="6"># Em viết hàm tong(a, b) ở đây
+
+s = input("Nhập hai số tự nhiên cách nhau bởi dấu cách: ")
+A = s.split()
+# Em viết tiếp: gọi hàm và in kết quả
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>def tong(a, b):
+    return a + b
+
+s = input("Nhập hai số tự nhiên cách nhau bởi dấu cách: ")
+A = s.split()
+print(tong(int(A[0]), int(A[1])))</code></pre><p>Dữ liệu vào là một xâu; <code>split()</code> tách thành danh sách hai xâu, đổi sang số bằng <code>int()</code> rồi truyền làm hai đối số của hàm <code>tong</code>. Với dữ liệu vào <code>12 30</code> chương trình in <code>42</code>.</p></details>
+</div>
+
+<h2>5. Vận dụng</h2>
+<div class="py" data-vao="24,36">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Viết chương trình thực hiện: nhập hai số tự nhiên từ bàn phím, hai số cách nhau bởi dấu phẩy, in ra ước chung lớn nhất (ƯCLN) của hai số. Yêu cầu sử dụng hàm khi viết chương trình.</p>
+  <p class="py__de"><i>Gợi ý:</i> viết hàm <code>ucln(a,b)</code>: chừng nào b còn khác 0 thì lấy r là số dư của a chia b, thay a bằng b, thay b bằng r; khi b bằng 0 thì a là ƯCLN. Tách xâu nhập vào bằng <code>split(",")</code>.</p>
+  <textarea class="py__ma" rows="7">def ucln(a,b):
+    # Em viết vòng lặp tìm ƯCLN ở đây
+    return a
+s = input("Nhập hai số tự nhiên cách nhau bởi dấu phẩy: ")
+A = s.split(",")
+# Em viết tiếp: gọi hàm và in kết quả
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải gợi ý</summary><pre><code>def ucln(a,b):
+    while b != 0:
+        r = a % b
+        a = b
+        b = r
+    return a
+
+s = input("Nhập hai số tự nhiên cách nhau bởi dấu phẩy: ")
+A = s.split(",")
+print(ucln(int(A[0]), int(A[1])))</code></pre><p>Với dữ liệu vào <code>24,36</code>: (a, b) lần lượt là (24, 36) → (36, 24) → (24, 12) → (12, 0), chương trình in <code>12</code>. So với Vận dụng 1 Bài 25, cách làm giống nhau nhưng phần tìm ƯCLN được gom thành hàm, chương trình chính chỉ còn nhập, tách và gọi hàm.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Vận dụng 2 (SGK).</b> Thiết lập hàm <code>change()</code> có hai tham số là xâu <code>ho_ten</code> và số c. Hàm sẽ trả lại xâu kí tự ho_ten là chữ in hoa nếu c = 0. Nếu tham số c khác 0 thì hàm trả lại xâu ho_ten là chữ in thường.</p>
+  <p class="py__de"><i>Gợi ý:</i> sử dụng các phương thức <code>s.upper()</code> và <code>s.lower()</code> để chuyển đổi các kí tự của xâu s sang chữ in hoa và in thường.</p>
+  <textarea class="py__ma" rows="5">def change(ho_ten, c):
+    return ho_ten    # Em sửa: dùng if để xét c
+
+print(change("Nguyễn Văn An", 0))
+print(change("Nguyễn Văn An", 1))</textarea>
+  <details class="goi-y"><summary>Xem lời giải gợi ý</summary><pre><code>def change(ho_ten, c):
+    if c == 0:
+        return ho_ten.upper()
+    else:
+        return ho_ten.lower()
+
+print(change("Nguyễn Văn An", 0))
+print(change("Nguyễn Văn An", 1))</code></pre><p>Kết quả: <code>NGUYỄN VĂN AN</code> và <code>nguyễn văn an</code>. Các chữ có dấu tiếng Việt cũng được đổi đúng.</p></details>
+</div>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Cho hàm <code>def tich(x, y): return x*y</code> và lời gọi <code>tich(4, 5)</code>. Đâu là tham số, đâu là đối số? Lời gọi trả lại giá trị nào?</li>
+  <li>Cho hàm sau. Lời gọi <code>g(2, 7)</code> và <code>g(7, 2)</code> trả lại giá trị nào?<pre><code>def g(a, b):
+    return a*10 + b</code></pre></li>
+  <li>Hàm <code>f(a,b,c)</code> có ba tham số. Lời gọi <code>f(1, 2)</code> có chạy được không? Vì sao?</li>
+  <li>Đoạn chương trình sau in ra gì?<pre><code>def dem_chan(A):
+    dem = 0
+    for x in A:
+        if x % 2 == 0:
+            dem = dem + 1
+    return dem
+print(dem_chan([3, 4, 6, 7, 10]))</code></pre></li>
+  <li>Với hàm <code>f_dem(msg,sep)</code> ở Nhiệm vụ 2, lời gọi <code>f_dem("Hà Nội - Huế - Đà Nẵng", " - ")</code> trả lại giá trị nào?</li>
+  <li>Với hàm <code>merge_str(s1, s2)</code> ở Nhiệm vụ 3, lời gọi <code>merge_str("ab", "xyz")</code> trả lại xâu nào?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Tham số: x, y (khi định nghĩa hàm). Đối số: 4, 5 (khi gọi hàm). Giá trị trả lại: <code>20</code>.</li>
+  <li><code>g(2, 7)</code> trả lại <code>27</code> (a = 2, b = 7); <code>g(7, 2)</code> trả lại <code>72</code> (a = 7, b = 2). Đối số truyền theo thứ tự nên đổi chỗ thì kết quả khác.</li>
+  <li>Không. Số đối số (2) khác số tham số (3) nên Python báo lỗi <code>TypeError</code> (thiếu đối số cho c).</li>
+  <li><code>3</code> (các số chẵn là 4, 6, 10).</li>
+  <li><code>3</code>. Sep là cả xâu " - " (dấu cách, gạch ngang, dấu cách), tách được ba từ 'Hà Nội', 'Huế', 'Đà Nẵng'.</li>
+  <li><code>'axbyz'</code>: ghép từng cặp a–x, b–y, rồi thêm phần còn lại "z" của xâu dài hơn.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai26.html">← Bài 26. Hàm trong Python</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 27 ›</a>
+  <a href="tin10-bai28.html">Bài 28. Phạm vi của biến →</a>
+</nav>
+</main>
+<script src="chay-python.js?v=2"></script>
+</body>
+</html>

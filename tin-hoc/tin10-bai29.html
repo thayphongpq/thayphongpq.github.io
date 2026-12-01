@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 29. Nhận biết lỗi chương trình – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 29</small>Nhận biết lỗi chương trình</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 141–144.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết và phân loại được một số loại lỗi chương trình.</li>
+  <li>Biết được một vài lỗi ngoại lệ thường gặp.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Một chương trình hoàn chỉnh được mô tả như Hình 29.1: tiếp nhận các dữ liệu đầu vào, xử lí theo yêu cầu bài toán và đưa ra kết quả đúng theo yêu cầu. Theo em nếu chương trình có lỗi, thì các lỗi này sẽ như thế nào và có thể ở đâu?
+<figure class="hinh"><img src="hinh/tin10-h29-1.svg" width="520" height="200" alt="Sơ đồ nằm ngang: mũi tên Input đi vào hình chữ nhật màu xanh ghi chữ Chương trình, rồi mũi tên Output đi ra ở bên phải."><figcaption>Hình 29.1. Chương trình nhận dữ liệu vào (Input), xử lí và đưa ra kết quả (Output)</figcaption></figure>
+<details class="goi-y"><summary>Gợi ý</summary><p>Lỗi có thể nằm ở cả ba chỗ trên sơ đồ:</p>
+<ul>
+  <li><b>Ở đầu vào (Input):</b> người dùng nhập dữ liệu sai kiểu, sai khuôn dạng (ví dụ cần số nguyên mà lại gõ <code>1.5</code> hoặc gõ chữ).</li>
+  <li><b>Ở bên trong chương trình:</b> có lệnh viết sai cú pháp nên chương trình không chạy được, hoặc có lệnh không thực hiện được khi chạy (chia cho 0, truy cập phần tử không có trong danh sách…).</li>
+  <li><b>Ở đầu ra (Output):</b> chương trình chạy hết, không báo lỗi gì, nhưng kết quả đưa ra lại sai so với yêu cầu bài toán.</li>
+</ul>
+<p>Mục 1 sẽ gọi tên ba loại lỗi này.</p></details></div>
+
+<h2>1. Nhận biết lỗi chương trình</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Nhận biết và phân biệt một số loại lỗi chương trình.</b> Quan sát các trường hợp chương trình gặp lỗi như sau, từ đó nhận biết và phân biệt một số loại lỗi của chương trình.</div>
+
+<p><b>Trường hợp 1.</b> Người lập trình viết sai cú pháp lệnh, chương trình lập tức dừng lại và thông báo lỗi cú pháp.</p>
+<pre><code>&gt;&gt;&gt; while True print("Hello")
+SyntaxError: invalid syntax</code></pre>
+<p>Lệnh <code>while</code> thiếu dấu hai chấm sau điều kiện. Viết đúng (theo cách đã học): <code>while True:</code> rồi xuống dòng, thụt vào và viết <code>print("Hello")</code>.</p>
+
+<p><b>Trường hợp 2.</b> Người dùng nhập dữ liệu sai, chương trình thông báo lỗi nhập dữ liệu không đúng khuôn dạng.</p>
+<pre><code>&gt;&gt;&gt; n = int(input("Nhập số nguyên n: "))
+Nhập số nguyên n: 1.5
+Traceback (most recent call last):
+  File "&lt;pyshell#0&gt;", line 1, in &lt;module&gt;
+    n = int(input("Nhập số nguyên n: "))
+ValueError: invalid literal for int() with base 10: '1.5'</code></pre>
+
+<p><b>Trường hợp 3.</b> Chương trình thông báo lỗi chỉ số vượt quá giới hạn cho phép. Chương trình <code>Array_b1.py</code>:</p>
+<pre><code>A = [1,3,10,0]
+for i in range(5):
+    print(A[i],end = " ")</code></pre>
+<p>Khi chạy chương trình sẽ báo lỗi:</p>
+<pre><code>1 3 10 0 Traceback (most recent call last):
+  File "C:\Python\Array_b1.py", line 3, in &lt;module&gt;
+    print(A[i],end = " ")
+IndexError: list index out of range</code></pre>
+<p>Vì lệnh <code>print</code> có <code>end = " "</code> nên không xuống dòng: các số <code>1 3 10 0</code> được in ra trước, đến lượt <code>i = 4</code> thì chương trình báo lỗi ngay sau đó.</p>
+
+<p><b>Trường hợp 4.</b> Chương trình thực hiện bình thường nhưng kết quả không đúng với yêu cầu của bài toán. Đây là lỗi lôgic bên trong chương trình.</p>
+<pre><code>#Tính tổng của ba số nguyên dương đầu tiên
+s = 0
+for i in range(3):
+    s = s + i
+print(s)</code></pre>
+<pre class="ket-qua">3</pre>
+<p>Chương trình cho kết quả là 3 mà kết quả đúng là 1 + 2 + 3 = 6. Lí do là hàm <code>range(3)</code> trả lại vùng giá trị là 0, 1, 2 chứ không phải là 1, 2, 3.</p>
+
+<p><b>Giải thích:</b></p>
+<ul>
+  <li>Với trường hợp 1, chương trình dừng và thông báo lỗi <code>SyntaxError</code> (lỗi cú pháp).</li>
+  <li>Với trường hợp 2, khi người dùng nhập dữ liệu sai, hàm <code>int()</code> không thể thực hiện được, chương trình dừng lại và báo lỗi. Mã lỗi là <code>ValueError</code>. Đây là lỗi <b>Runtime</b> (lỗi trong khi đang thực hiện) hay còn gọi là <b>lỗi ngoại lệ</b> (Exception).</li>
+  <li>Với trường hợp 3, chương trình phát hiện lỗi chỉ số vượt quá giới hạn tại dòng 3. Chương trình dừng và báo lỗi. Mã lỗi là <code>IndexError</code>. Đây là lỗi Runtime.</li>
+  <li>Với trường hợp 4, chương trình không còn lỗi Runtime, nhưng kết quả đưa ra sai. Không có mã lỗi nào được trả lại. Đây là lỗi ngữ nghĩa hoặc <b>lỗi lôgic</b> bên trong chương trình.</li>
+</ul>
+
+<figure class="hinh"><img src="hinh/tin10-h29-2.svg" width="520" height="430" alt="Sơ đồ ba loại lỗi chương trình Python. Loại 1, lỗi cú pháp: lệnh viết sai cú pháp hoặc cấu trúc, phát hiện ngay khi bắt đầu chạy, chưa lệnh nào được thực hiện, thông báo SyntaxError hoặc IndentationError, ví dụ while True print(&quot;Hello&quot;). Loại 2, lỗi ngoại lệ (Runtime): có một lệnh không thực hiện được khi đang chạy, chương trình dừng tại lệnh đó và báo mã lỗi như ValueError, IndexError, ZeroDivisionError, ví dụ int(&quot;1.5&quot;). Loại 3, lỗi lôgic: chương trình chạy hết, không báo lỗi, không có mã lỗi nhưng kết quả sai, ví dụ tổng 1 + 2 + 3 mà in ra 3."><figcaption>Minh hoạ: ba loại lỗi chương trình Python</figcaption></figure>
+
+<div class="ghi-nho"><ul>
+  <li>Tổng thể có thể phân biệt lỗi chương trình Python làm ba loại:
+    <ol>
+      <li>Lỗi khi có lệnh viết sai cú pháp hoặc sai cấu trúc ngôn ngữ Python quy định. Chương trình sẽ lập tức dừng và thông báo lỗi <code>SyntaxError</code>.</li>
+      <li>Lỗi khi không thể thực hiện một lệnh trong chương trình. Chương trình dừng lại và thông báo một mã lỗi. Lỗi này gọi là lỗi ngoại lệ (Exception), mã lỗi trả lại gọi là mã lỗi ngoại lệ.</li>
+      <li>Chương trình chạy không lỗi ngoại lệ, nhưng kết quả đưa ra sai, không chính xác. Đây là lỗi lôgic bên trong chương trình.</li>
+    </ol></li>
+  <li>Với mỗi loại lỗi trên, cách xử lí và kiểm soát lỗi sẽ khác nhau.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li><b>Lỗi cú pháp được phát hiện trước khi chạy:</b> nếu chương trình có một dòng sai cú pháp thì <b>không lệnh nào</b> được thực hiện, kể cả các lệnh đúng ở phía trên (em thử ở mục 3).</li>
+  <li><b>Lỗi ngoại lệ chỉ xảy ra khi chạy đến lệnh đó:</b> các lệnh phía trước vẫn chạy bình thường (như Trường hợp 3 đã in được <code>1 3 10 0</code>). Có khi cùng một chương trình, nhập dữ liệu này thì chạy đúng, nhập dữ liệu khác thì báo lỗi.</li>
+  <li><b>Lỗi lôgic là khó phát hiện nhất</b> vì máy không báo gì. Em phải tự tính trước kết quả đúng rồi so sánh với kết quả máy in ra.</li>
+  <li>Tên lỗi viết liền, đúng chữ hoa chữ thường: <code>SyntaxError</code>, <code>ValueError</code>, <code>IndexError</code>… (SGK có chỗ viết tách "Syntax Error", "Exceptions Error"; tên chuẩn trong Python là <code>SyntaxError</code>, lỗi ngoại lệ là <i>Exception</i>).</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Khi gõ sai cú pháp một lệnh, chương trình sẽ dừng lại và báo lỗi, đó là lỗi loại gì?</li>
+  <li>Bài toán yêu cầu sắp xếp dãy số ban đầu thành dãy tăng dần. Giả sử dãy số ban đầu là <code>[3, 1, 8, 10, 0]</code>. Kết quả thu được dãy <code>[1, 3, 8, 10, 0]</code>. Chương trình có lỗi không? Nếu có thì lỗi đó thuộc loại gì?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>Đó là <b>lỗi cú pháp</b> (loại 1), Python thông báo <code>SyntaxError</code>.</li>
+  <li><b>Có lỗi.</b> Chương trình chạy xong, không báo lỗi gì, nhưng kết quả sai: số 0 nhỏ nhất vẫn đứng cuối, dãy thu được chưa tăng dần (đúng phải là <code>[0, 1, 3, 8, 10]</code>). Đây là <b>lỗi lôgic</b> (loại 3).</li>
+</ol></details>
+
+<h2>2. Một số lỗi ngoại lệ thường gặp</h2>
+<p>Chúng ta đã biết, nếu gặp lỗi ngoại lệ, chương trình Python sẽ dừng lại và báo lỗi. Một trong những vấn đề được đưa ra khi kiểm soát lỗi là làm thế nào để vẫn phát hiện lỗi, xử lí lỗi nhưng chương trình không bị dừng lại trong khi thực hiện.</p>
+<div class="hoat-dong"><b>Hoạt động 2. Nhận biết một số lỗi ngoại lệ thường gặp.</b> Đọc, thảo luận để nhận biết một số lỗi ngoại lệ thường gặp trong chương trình Python.</div>
+
+<div class="bang"><table>
+  <tr><th>Mã lỗi ngoại lệ</th><th>Mô tả lỗi</th><th>Ví dụ (đã chạy thử)</th></tr>
+  <tr><td><code>ZeroDivisionError</code></td><td>Lỗi này xảy ra khi lệnh thực hiện phép chia cho giá trị 0.</td><td><code>10 / 0</code></td></tr>
+  <tr><td><code>IndexError</code></td><td>Lỗi xảy ra khi lệnh cố gắng truy cập phần tử của danh sách nhưng chỉ số vượt quá giới hạn.</td><td><code>A = [1, 3, 5]</code> rồi <code>A[3]</code></td></tr>
+  <tr><td><code>NameError</code></td><td>Lỗi xảy ra khi chương trình muốn tìm một tên nhưng không thấy. Ví dụ khi lệnh gọi một hàm nhưng không có hàm đó.</td><td><code>prin("Hello")</code> (gõ sai tên hàm <code>print</code>)</td></tr>
+  <tr><td><code>TypeError</code></td><td>Lỗi kiểu dữ liệu. Một số ví dụ lỗi loại này:<br>– Lệnh truy cập một phần tử của danh sách nhưng chỉ số không là số nguyên.<br>– Lệnh tính biểu thức số nhưng lại có một toán hạng không phải là số.</td><td><code>A[1.5]</code><br><code>5 + "2"</code></td></tr>
+  <tr><td><code>ValueError</code></td><td>Lỗi liên quan đến giá trị của đối tượng.<br>Lỗi khi thực hiện lệnh chuyển đổi kiểu dữ liệu, đối số của hàm có giá trị mà hàm không hỗ trợ. Ví dụ khi thực hiện lệnh <code>int("1.55")</code> sẽ sinh lỗi loại này.</td><td><code>int("1.55")</code><br><code>int("abc")</code></td></tr>
+  <tr><td><code>IndentationError</code></td><td>Lỗi khi các dòng lệnh thụt vào không thẳng hàng hoặc không đúng vị trí.</td><td>Sau <code>for i in range(3):</code> viết <code>print(i)</code> sát lề</td></tr>
+  <tr><td><code>SyntaxError</code></td><td>Lỗi cú pháp.</td><td><code>for i in range(3)</code> (thiếu dấu hai chấm)</td></tr>
+</table></div>
+<p>(Cột "Ví dụ" do trang này thêm vào; hai cột đầu theo SGK.) Hai dòng cuối của bảng, <code>IndentationError</code> và <code>SyntaxError</code>, thực chất là <b>lỗi cú pháp</b> (loại 1): chúng được phát hiện ngay khi bắt đầu chạy, trước khi thực hiện lệnh nào. Các mã lỗi còn lại xảy ra trong khi chương trình đang chạy (lỗi ngoại lệ, loại 2).</p>
+
+<figure class="hinh"><img src="hinh/tin10-h29-3.svg" width="520" height="330" alt="Cách đọc một thông báo lỗi trên ô chạy Python của trang. Chương trình Trường hợp 3 in ra 1 3 10 0, sau đó là dòng File &quot;&lt;exec&gt;&quot;, line 3, in &lt;module&gt; cho biết lỗi ở dòng 3 của chương trình, và dòng cuối IndexError: list index out of range, trong đó IndexError là mã lỗi, phần sau dấu hai chấm là mô tả lỗi: chỉ số danh sách vượt quá giới hạn."><figcaption>Minh hoạ: đọc thông báo lỗi – lỗi ở dòng nào, mã lỗi là gì</figcaption></figure>
+<p><b>Cách đọc thông báo lỗi:</b> nhìn <b>dòng cuối cùng</b> trước. Phần đứng trước dấu hai chấm là <b>mã lỗi</b> (ví dụ <code>IndexError</code>), phần sau là mô tả lỗi bằng tiếng Anh. Dòng có chữ <code>line</code> cho biết lỗi ở <b>dòng thứ mấy</b> của chương trình.</p>
+
+<p><b>Câu hỏi.</b> Hãy nêu mã lỗi ngoại lệ của mỗi lệnh sau nếu xảy ra lỗi.</p>
+<ol type="a">
+  <li><code>A[1.5]</code></li>
+  <li><code>int("abc")</code></li>
+  <li><code>"10"*3.5</code></li>
+  <li><code>12 + x(10)</code></li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Giả sử A là một danh sách đã có, còn chương trình <b>chưa có</b> hàm hay biến nào tên là x.</p>
+<ol type="a">
+  <li><code>TypeError</code>: chỉ số của danh sách phải là số nguyên, 1.5 là số thực (thông báo: <code>list indices must be integers or slices, not float</code>).</li>
+  <li><code>ValueError</code>: xâu <code>"abc"</code> không chuyển được thành số nguyên.</li>
+  <li><code>TypeError</code>: xâu chỉ nhân được với số nguyên (<code>"10"*3</code> cho <code>'101010'</code>), không nhân được với số thực 3.5.</li>
+  <li><code>NameError</code>: chương trình gọi hàm <code>x</code> nhưng không tìm thấy tên x (<code>name 'x' is not defined</code>).</li>
+</ol>
+<p>Lưu ý: nếu danh sách A chưa được tạo thì câu a) báo <code>NameError</code> (không tìm thấy tên A); nếu x đã là một biến số, ví dụ <code>x = 5</code>, thì câu d) báo <code>TypeError</code> vì một số không gọi được như hàm. Em chạy thử ở mục 3.</p></details>
+
+<h2>3. Thực hành – chạy thử ngay trên trang</h2>
+<p>Bấm <b>▶ Chạy</b>. Chương trình có <code>input()</code> sẽ lấy dữ liệu trong ô "Dữ liệu vào" (mỗi dòng một giá trị). Nhiều ô dưới đây <b>cố ý có lỗi</b> để em xem thông báo lỗi; kết quả hiện trên nền hồng.</p>
+<div class="chu-y"><ul>
+  <li>Trên trang này, thông báo lỗi bắt đầu bằng dòng <code>File "&lt;exec&gt;", line …</code> (<code>&lt;exec&gt;</code> là tên chương trình trong ô chạy). Trên máy tính (IDLE) em sẽ thấy thêm dòng đầu <code>Traceback (most recent call last):</code>, dòng lệnh bị lỗi và có thể có các dấu <code>^</code> chỉ chỗ lỗi. Dòng cuối cùng (mã lỗi + mô tả) thì giống nhau.</li>
+  <li>Python mới (từ 3.10) mô tả lỗi cú pháp rõ hơn SGK. Ví dụ dòng <code>for i in range(3)</code> thiếu dấu hai chấm được báo <code>SyntaxError: expected ':'</code> (nghĩa là "cần dấu hai chấm"); gõ sai tên hàm <code>prin</code> được báo thêm <code>Did you mean: 'print'?</code> ("có phải em định viết print?"). Mã lỗi vẫn như SGK.</li>
+</ul></div>
+
+<div class="py">
+  <p class="py__de"><b>Trường hợp 1 – lỗi cú pháp.</b> Dòng 1 đúng, dòng 2 sai cú pháp. Em để ý: dòng 1 có được thực hiện không?</p>
+  <textarea class="py__ma" rows="2">print("Bắt đầu")
+while True print("Hello")</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">  File "&lt;exec&gt;", line 2
+    while True print("Hello")
+               ^^^^^
+SyntaxError: invalid syntax</pre><p>Chữ <code>Bắt đầu</code> <b>không</b> được in ra: Python kiểm tra cú pháp cả chương trình trước khi chạy, thấy dòng 2 sai nên dừng ngay, chưa thực hiện lệnh nào. Các dấu <code>^</code> chỉ chỗ Python phát hiện lỗi. (Không sửa lỗi bằng cách viết <code>while True:</code> ở đây vì vòng lặp sẽ chạy mãi không dừng.)</p></details>
+</div>
+
+<div class="py" data-vao="1.5">
+  <p class="py__de"><b>Trường hợp 2 – nhập dữ liệu sai.</b> Dữ liệu vào là <code>1.5</code>. Sau đó em đổi dữ liệu vào thành <code>7</code> rồi chạy lại.</p>
+  <textarea class="py__ma" rows="2">n = int(input("Nhập số nguyên n: "))
+print("Em đã nhập", n)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">Nhập số nguyên n: 1.5
+  File "&lt;exec&gt;", line 1, in &lt;module&gt;
+ValueError: invalid literal for int() with base 10: '1.5'</pre><p>Lỗi ngoại lệ <code>ValueError</code> ở dòng 1: xâu <code>'1.5'</code> không phải là số nguyên hệ 10 nên <code>int()</code> không đổi được. Với dữ liệu vào <code>7</code> chương trình chạy đúng và in <code>Em đã nhập 7</code>: cùng một chương trình, lỗi ngoại lệ có xảy ra hay không còn tuỳ dữ liệu.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Trường hợp 3 – chỉ số vượt quá giới hạn</b> (chương trình <code>Array_b1.py</code>).</p>
+  <textarea class="py__ma" rows="3">A = [1,3,10,0]
+for i in range(5):
+    print(A[i],end = " ")</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">1 3 10 0
+  File "&lt;exec&gt;", line 3, in &lt;module&gt;
+IndexError: list index out of range</pre><p>A có 4 phần tử, chỉ số từ 0 đến 3. <code>range(5)</code> cho i từ 0 đến 4; bốn lần đầu in được 4 số, đến <code>i = 4</code> thì <code>A[4]</code> không có nên báo <code>IndexError</code> ở dòng 3. Sửa: <code>for i in range(4):</code> hoặc <code>for i in range(len(A)):</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Trường hợp 4 – lỗi lôgic.</b> Chương trình muốn tính 1 + 2 + 3 = 6. Chạy thử rồi em sửa lại cho đúng.</p>
+  <textarea class="py__ma" rows="5">#Tính tổng của ba số nguyên dương đầu tiên
+s = 0
+for i in range(3):
+    s = s + i
+print(s)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng và cách sửa</summary><pre class="ket-qua">3</pre><p>Máy không báo lỗi nhưng kết quả sai: i nhận 0, 1, 2 nên s = 0 + 0 + 1 + 2 = 3. Sửa dòng 3 thành <code>for i in range(1, 4):</code> (i nhận 1, 2, 3) thì chương trình in <code>6</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Trường hợp 4 gõ đúng như in trong sách.</b> Trong SGK, dòng <code>for i in range(3)</code> bị in thiếu dấu hai chấm. Gõ y như vậy thì chương trình không phải lỗi lôgic nữa mà là lỗi gì?</p>
+  <textarea class="py__ma" rows="4">s = 0
+for i in range(3)
+    s = s + i
+print(s)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">  File "&lt;exec&gt;", line 2
+    for i in range(3)
+                     ^
+SyntaxError: expected ':'</pre><p>Thiếu dấu hai chấm là <b>lỗi cú pháp</b>, chương trình không chạy được. Đây là chỗ SGK in sót; muốn thấy lỗi lôgic như sách nói thì phải có dấu hai chấm (ô phía trên).</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Các mã lỗi trong bảng ở mục 2.</b> Chạy để thấy <code>ZeroDivisionError</code>. Sau đó thêm dấu <code>#</code> vào đầu dòng 2 và xoá dấu <code>#</code> ở đầu <b>một</b> dòng khác (xoá cả dấu cách sau <code>#</code> để lệnh sát lề), chạy lại và đọc mã lỗi. Phần sau dấu <code>#</code> ở cuối dòng là lời chú thích, không ảnh hưởng chương trình.</p>
+  <textarea class="py__ma" rows="7">A = [1, 3, 5]
+print(10 / 0)         # ZeroDivisionError
+# print(A[3])         # IndexError
+# prin("Hello")       # NameError
+# print(A[1.5])       # TypeError
+# print(5 + "2")      # TypeError
+# print(int("1.55"))  # ValueError</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Dòng cuối của thông báo lỗi khi chạy từng lệnh:</p><pre class="ket-qua">ZeroDivisionError: division by zero
+IndexError: list index out of range
+NameError: name 'prin' is not defined. Did you mean: 'print'?
+TypeError: list indices must be integers or slices, not float
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+ValueError: invalid literal for int() with base 10: '1.55'</pre><p>Nếu bỏ <code>#</code> ở nhiều dòng cùng lúc thì chương trình dừng ở lỗi <b>đầu tiên</b> gặp phải, các dòng sau không được chạy.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>IndentationError – thụt lề sai.</b> Lệnh trong thân vòng lặp phải thụt vào. Chạy để xem lỗi, sau đó thêm 4 dấu cách vào đầu dòng 2 rồi chạy lại.</p>
+  <textarea class="py__ma" rows="2">for i in range(3):
+print(i)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">  File "&lt;exec&gt;", line 2
+    print(i)
+    ^^^^^
+IndentationError: expected an indented block after 'for' statement on line 1</pre><p>Thông báo nghĩa là: "cần một khối lệnh thụt vào sau lệnh <code>for</code> ở dòng 1". Sau khi sửa, chương trình in 0, 1, 2 (mỗi số một dòng).</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Kiểm tra câu hỏi ở mục 2.</b> Dòng 2 đang chạy câu a). Làm như ô trên: thêm <code>#</code> vào đầu dòng đang chạy, xoá <code>#</code> ở dòng câu khác rồi chạy lại.</p>
+  <textarea class="py__ma" rows="5">A = [1, 3, 5]
+print(A[1.5])         # câu a
+# print(int("abc"))   # câu b
+# print("10"*3.5)     # câu c
+# print(12 + x(10))   # câu d</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">a) TypeError: list indices must be integers or slices, not float
+b) ValueError: invalid literal for int() with base 10: 'abc'
+c) TypeError: can't multiply sequence by non-int of type 'float'
+d) NameError: name 'x' is not defined</pre><p>Thử thêm: viết dòng <code>x = 5</code> ở đầu chương trình rồi chạy câu d) – lỗi đổi thành <code>TypeError: 'int' object is not callable</code> (số 5 không gọi được như một hàm).</p></details>
+</div>
+
+<h3>Lập trình và kiểm tra khả năng sinh lỗi khi chạy chương trình</h3>
+
+<div class="py" data-vao="3 4">
+  <p class="py__de"><b>Nhiệm vụ 1 (SGK).</b> Viết chương trình nhập các số nguyên m, n từ bàn phím, cách nhau bởi dấu cách. Chương trình đưa ra tổng, hiệu, thương của hai số đã nhập.</p>
+  <p class="py__de"><i>Hướng dẫn:</i> chương trình chính là khối các lệnh nhập từ bàn phím hai số nguyên m, n. Các số này được nhập bằng lệnh <code>input()</code>, kết quả là một xâu kí tự. Xâu này sẽ được tách thành danh sách các xâu con bằng lệnh <code>split()</code>. Kết quả thu được sẽ chuyển đổi thành hai số m, n bằng lệnh <code>int()</code>. Nhập chương trình sau và kiểm tra khả năng sinh lỗi khi chạy chương trình.</p>
+  <p class="py__de"><i>Gợi ý – các khả năng sinh lỗi:</i> các số m, n khi nhập vào không là số nguyên; giữa hai số m, n không có dấu cách; số n nhập vào là số 0. Em lần lượt đổi dữ liệu vào thành <code>3 4.5</code>, <code>34</code>, <code>5 0</code>, <code>a b</code> và chạy lại.</p>
+  <textarea class="py__ma" rows="4">s = input("Nhập hai số m, n cách nhau bởi dấu cách: ")
+sline = s.split()
+m, n = int(sline[0]),int(sline[1])
+print("Tổng, hiệu, thương 2 số đã nhập là:",m+n, m-n,m/n)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Với dữ liệu vào <code>3 4</code>, dòng cuối chương trình in:</p><pre class="ket-qua">Tổng, hiệu, thương 2 số đã nhập là: 7 -1 0.75</pre>
+  <div class="bang"><table>
+    <tr><th>Dữ liệu vào</th><th>Lỗi (dòng cuối thông báo)</th><th>Vì sao</th></tr>
+    <tr><td><code>3 4.5</code></td><td><code>ValueError</code> ở dòng 3</td><td><code>int('4.5')</code> không đổi được: n không là số nguyên.</td></tr>
+    <tr><td><code>a b</code></td><td><code>ValueError</code> ở dòng 3</td><td><code>int('a')</code> không đổi được.</td></tr>
+    <tr><td><code>34</code></td><td><code>IndexError</code> ở dòng 3</td><td>Không có dấu cách nên <code>sline = ['34']</code> chỉ có 1 phần tử, không có <code>sline[1]</code>.</td></tr>
+    <tr><td><code>5 0</code></td><td><code>ZeroDivisionError</code> ở dòng 4</td><td>Tính <code>m/n</code> với n = 0.</td></tr>
+  </table></div></details>
+</div>
+
+<div class="py" data-vao="3\n5\n-2\n7">
+  <p class="py__de"><b>Nhiệm vụ 2 (SGK).</b> Viết chương trình nhập số tự nhiên n và nhập lần lượt n số nguyên đưa vào danh sách số A. Sau khi nhập xong in danh sách A ra màn hình.</p>
+  <p class="py__de"><i>Hướng dẫn:</i> nhập chương trình sau và kiểm tra khả năng sinh lỗi khi chạy. <i>Gợi ý – các khả năng sinh lỗi:</i> số n được nhập không là số nguyên; mỗi số hạng của danh sách nhập vào không là số nguyên. Em thử dữ liệu vào <code>2.5</code>, rồi thử 3 dòng <code>2</code>, <code>4</code>, <code>bảy</code>.</p>
+  <textarea class="py__ma" rows="6">n = int(input("Nhập số tự nhiên n: "))
+A = []
+for k in range(n):
+    num = int(input("Nhập số thứ "+str(k+1)+" : "))
+    A.append(num)
+print("Dãy đã nhập:",A)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">Nhập số tự nhiên n: 3
+Nhập số thứ 1 : 5
+Nhập số thứ 2 : -2
+Nhập số thứ 3 : 7
+Dãy đã nhập: [5, -2, 7]</pre>
+  <ul>
+    <li>Dữ liệu vào <code>2.5</code>: <code>ValueError</code> ở dòng 1 (n không là số nguyên).</li>
+    <li>Dữ liệu vào <code>2</code>, <code>4</code>, <code>bảy</code>: số thứ nhất nhập được, đến số thứ hai báo <code>ValueError</code> ở dòng 4 (<code>int('bảy')</code> không đổi được).</li>
+    <li>Nếu nhập n là số âm, ví dụ <code>-1</code>: không báo lỗi, vòng lặp không chạy lần nào và in <code>Dãy đã nhập: []</code>.</li>
+  </ul></details>
+</div>
+
+<h2>4. Luyện tập</h2>
+<p><b>Luyện tập 1 (SGK).</b> Các lệnh sau có sinh lỗi chương trình không? Nếu có thì mã lỗi là gì? (Em dự đoán trước, rồi chạy hai ô dưới đây để kiểm tra.)</p>
+<div class="py">
+  <p class="py__de"><b>Đoạn lệnh thứ nhất.</b> (Trong sách, lệnh <code>for</code> bị ngắt làm hai dòng do cột in hẹp; thực chất là một dòng.)</p>
+  <textarea class="py__ma" rows="3">A = [1,3,5,10,0]
+for k in range(1,len(A)+1):
+    print(A[k])</textarea>
+  <details class="goi-y"><summary>Đáp án</summary><pre class="ket-qua">3
+5
+10
+0
+  File "&lt;exec&gt;", line 3, in &lt;module&gt;
+IndexError: list index out of range</pre><p><b>Có lỗi</b>, mã lỗi <code>IndexError</code>. A có 5 phần tử, chỉ số từ 0 đến 4, nhưng k chạy từ 1 đến 5; đến <code>k = 5</code> thì <code>A[5]</code> không có. Ngoài ra đoạn lệnh còn bỏ sót phần tử đầu <code>A[0]</code> (lỗi lôgic). Sửa: <code>for k in range(len(A)):</code>.</p></details>
+</div>
+<div class="py">
+  <p class="py__de"><b>Đoạn lệnh thứ hai.</b></p>
+  <textarea class="py__ma" rows="2">s1, s2 = "101010",1010101
+s = s1 + s2</textarea>
+  <details class="goi-y"><summary>Đáp án</summary><pre class="ket-qua">  File "&lt;exec&gt;", line 2, in &lt;module&gt;
+TypeError: can only concatenate str (not "int") to str</pre><p><b>Có lỗi</b>, mã lỗi <code>TypeError</code>: s1 là xâu (có dấu nháy) còn s2 là số nguyên, không cộng (nối) xâu với số được. Muốn nối hai dãy kí tự thì viết <code>s = s1 + str(s2)</code>.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Luyện tập 2 (SGK).</b> Để tính giá trị trung bình của một danh sách số A, người lập trình đã dùng lệnh <code>gttb = sum(A)/len(A)</code>. Lệnh này có thể sinh lỗi ngoại lệ không? Nếu có thì là những lỗi gì? Em chạy với A rỗng, rồi đổi dòng 1 thành <code>A = [4, "5"]</code>, rồi <code>A = [4, 5, 9]</code>.</p>
+  <textarea class="py__ma" rows="3">A = []
+gttb = sum(A)/len(A)
+print(gttb)</textarea>
+  <details class="goi-y"><summary>Đáp án</summary><p><b>Có thể sinh lỗi ngoại lệ:</b></p>
+  <ul>
+    <li>A là danh sách rỗng: <code>len(A) = 0</code>, phép chia cho 0 báo <code>ZeroDivisionError: division by zero</code>.</li>
+    <li>A có phần tử không phải là số, ví dụ <code>[4, "5"]</code>: hàm <code>sum()</code> không cộng được số với xâu, báo <code>TypeError</code>.</li>
+    <li>A chưa được tạo (chưa có lệnh gán nào cho A): báo <code>NameError</code>.</li>
+  </ul>
+  <p>Với <code>A = [4, 5, 9]</code> chương trình chạy đúng, in <code>6.0</code>.</p></details>
+</div>
+
+<h2>5. Vận dụng</h2>
+<div class="py" data-vao="12">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Giả sử em được yêu cầu viết một chương trình nhập số tự nhiên n từ bàn phím, kết quả đưa ra là danh sách các ước số thực sự của n, tính cả 1 và không tính n. Hãy viết chương trình và kiểm tra các khả năng sinh lỗi khi thực hiện chương trình.</p>
+  <textarea class="py__ma" rows="4">n = int(input("Nhập số tự nhiên n: "))
+A = []
+# Em viết tiếp: đưa các ước của n (từ 1 đến n - 1) vào danh sách A rồi in A
+
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải gợi ý</summary><pre><code>n = int(input("Nhập số tự nhiên n: "))
+A = []
+for k in range(1,n):
+    if n % k == 0:
+        A.append(k)
+print("Các ước số thực sự của", n, "là:", A)</code></pre>
+  <p>Với n = 12 chương trình in <code>Các ước số thực sự của 12 là: [1, 2, 3, 4, 6]</code>.</p>
+  <p><b>Các khả năng sinh lỗi:</b></p>
+  <ul>
+    <li>Nhập không phải số nguyên (ví dụ <code>abc</code> hoặc <code>2.5</code>): <code>ValueError</code> ở dòng 1.</li>
+    <li>Nếu viết nhầm <code>range(n)</code> thì k bắt đầu từ 0, phép <code>n % 0</code> báo <code>ZeroDivisionError</code>.</li>
+    <li>Nhập n = 1, n = 0 hoặc số âm: không báo lỗi nhưng danh sách rỗng <code>[]</code>; cần xem lại yêu cầu bài toán (nguy cơ lỗi lôgic).</li>
+  </ul></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Vận dụng 2 (SGK).</b> Em hãy viết một chương trình nhỏ để khi chạy sẽ sinh mã lỗi <code>NameError</code>.</p>
+  <textarea class="py__ma" rows="3"># Em viết chương trình của em ở đây
+
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải gợi ý</summary><pre><code>a = 5
+print(a + b)</code></pre><p>Biến b chưa được gán giá trị nên Python không tìm thấy tên b: <code>NameError: name 'b' is not defined</code>. Cách khác: gọi một hàm chưa có, ví dụ <code>tinh(3)</code>, hoặc gõ sai tên hàm, ví dụ <code>prin("Hello")</code>.</p></details>
+</div>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kể tên ba loại lỗi chương trình Python. Loại nào máy <b>không</b> báo mã lỗi?</li>
+  <li>Lệnh <code>print("Lớp 10A"</code> (thiếu dấu ngoặc đóng) gây lỗi loại gì?</li>
+  <li>Cho <code>A = [2, 4, 6]</code>. Lệnh <code>print(A[3])</code> báo mã lỗi gì? Vì sao?</li>
+  <li>Lệnh <code>tuoi = int("mười lăm")</code> báo mã lỗi gì?</li>
+  <li>Muốn tính trung bình cộng của a = 4 và b = 6, bạn An viết <code>tb = a + b / 2</code> và chương trình in ra <code>7.0</code>. Chương trình có lỗi không? Lỗi loại gì? Sửa thế nào?</li>
+  <li>Lệnh <code>print("Điểm: " + 9)</code> báo mã lỗi gì? Sửa thế nào để in ra <code>Điểm: 9</code>?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Lỗi cú pháp, lỗi ngoại lệ (lỗi khi đang chạy), lỗi lôgic. Lỗi lôgic không có mã lỗi: chương trình vẫn chạy hết nhưng kết quả sai.</li>
+  <li>Lỗi cú pháp (<code>SyntaxError</code>; Python 3.12 báo <code>'(' was never closed</code> – dấu "(" chưa được đóng).</li>
+  <li><code>IndexError</code>: A có 3 phần tử, chỉ số từ 0 đến 2, không có phần tử chỉ số 3.</li>
+  <li><code>ValueError</code>: xâu <code>"mười lăm"</code> không chuyển được thành số nguyên.</li>
+  <li>Có, đó là <b>lỗi lôgic</b>: phép chia làm trước phép cộng nên máy tính 4 + 6 / 2 = 4 + 3.0 = 7.0. Sửa: <code>tb = (a + b) / 2</code>, kết quả <code>5.0</code>.</li>
+  <li><code>TypeError</code> (không nối xâu với số được). Sửa: <code>print("Điểm: " + str(9))</code> hoặc <code>print("Điểm:", 9)</code>.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai28.html">← Bài 28. Phạm vi của biến</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 29 ›</a>
+  <a href="tin10-bai30.html">Bài 30. Kiểm thử và gỡ lỗi chương trình →</a>
+</nav>
+</main>
+<script src="chay-python.js?v=2"></script>
+</body>
+</html>
