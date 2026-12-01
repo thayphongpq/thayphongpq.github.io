@@ -345,6 +345,18 @@ const DE_THI = [
   { ten: "Bài 24 – Đề 2. Xâu kí tự", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai24-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 25 – Đề 1. Một số lệnh làm việc với xâu kí tự", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai25-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 25 – Đề 2. Một số lệnh làm việc với xâu kí tự", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai25-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
+  { ten: "Bài 26 – Đề 1. Hàm trong Python", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai26-de1.txt", thoiGian: 45, ngay: "2026-12-01" },
+  { ten: "Bài 26 – Đề 2. Hàm trong Python", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai26-de2.txt", thoiGian: 45, ngay: "2026-12-01" },
+  { ten: "Bài 27 – Đề 1. Tham số của hàm", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai27-de1.txt", thoiGian: 45, ngay: "2026-12-01" },
+  { ten: "Bài 27 – Đề 2. Tham số của hàm", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai27-de2.txt", thoiGian: 45, ngay: "2026-12-01" },
+  { ten: "Bài 28 – Đề 1. Phạm vi của biến", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai28-de1.txt", thoiGian: 45, ngay: "2026-12-01" },
+  { ten: "Bài 28 – Đề 2. Phạm vi của biến", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai28-de2.txt", thoiGian: 45, ngay: "2026-12-01" },
+  { ten: "Bài 29 – Đề 1. Nhận biết lỗi chương trình", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai29-de1.txt", thoiGian: 45, ngay: "2026-12-01" },
+  { ten: "Bài 29 – Đề 2. Nhận biết lỗi chương trình", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai29-de2.txt", thoiGian: 45, ngay: "2026-12-01" },
+  { ten: "Bài 30 – Đề 1. Kiểm thử và gỡ lỗi chương trình", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai30-de1.txt", thoiGian: 45, ngay: "2026-12-01" },
+  { ten: "Bài 30 – Đề 2. Kiểm thử và gỡ lỗi chương trình", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai30-de2.txt", thoiGian: 45, ngay: "2026-12-01" },
+  { ten: "Bài 31 – Đề 1. Thực hành viết chương trình đơn giản", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai31-de1.txt", thoiGian: 45, ngay: "2026-12-01" },
+  { ten: "Bài 31 – Đề 2. Thực hành viết chương trình đơn giản", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai31-de2.txt", thoiGian: 45, ngay: "2026-12-01" },
 
   // Hai đề mẫu dưới đây đang tạm ẩn (có // ở đầu dòng). Tệp đề mẫu vẫn còn trong thư mục de/ để soạn theo.
   // { ten: "Mẫu: Thi thử TN THPT Vật lí (đề rút gọn)", mon: "Vật lý", lop: "12", loai: "Thi thử TN THPT", tep: "de/mau-vat-ly-12-thi-thu.txt", thoiGian: 15, ngay: "2026-11-10" },
@@ -733,5 +745,11 @@ const TAI_LIEU = [
   { ten: "Bài 23. Một số lệnh làm việc với dữ liệu danh sách – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai23.html", ngay: "2026-11-30" },
   { ten: "Bài 24. Xâu kí tự – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai24.html", ngay: "2026-11-30" },
   { ten: "Bài 25. Một số lệnh làm việc với xâu kí tự – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai25.html", ngay: "2026-11-30" },
+  { ten: "Bài 26. Hàm trong Python – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai26.html", ngay: "2026-12-01" },
+  { ten: "Bài 27. Tham số của hàm – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai27.html", ngay: "2026-12-01" },
+  { ten: "Bài 28. Phạm vi của biến – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai28.html", ngay: "2026-12-01" },
+  { ten: "Bài 29. Nhận biết lỗi chương trình – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai29.html", ngay: "2026-12-01" },
+  { ten: "Bài 30. Kiểm thử và gỡ lỗi chương trình – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai30.html", ngay: "2026-12-01" },
+  { ten: "Bài 31. Thực hành viết chương trình đơn giản – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai31.html", ngay: "2026-12-01" },
 
 ];
