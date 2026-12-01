@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 31. Thực hành viết chương trình đơn giản – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 31</small>Thực hành viết chương trình đơn giản</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 149–152.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Thực hành viết chương trình đơn giản bằng ngôn ngữ Python.</li>
+  <li>Thực hành được các bước gỡ rối chương trình bằng công cụ debug – thiết lập điểm dừng và chạy theo từng lệnh.</li>
+</ul></div>
+
+<p>Đây là bài <b>thực hành</b>: em vận dụng những gì đã học từ Bài 16 đến Bài 30 (biến, vào ra, <code>if</code>, <code>for</code>, <code>while</code>, danh sách, xâu, hàm, kiểm thử và gỡ lỗi) để viết hai chương trình hoàn chỉnh. Bài gồm Nhiệm vụ 1, Nhiệm vụ 2, Luyện tập và Vận dụng. Mỗi chương trình đều có ô <b>▶ Chạy</b> để em chạy thử ngay trên trang.</p>
+
+<h2>1. Nhiệm vụ 1. Kiểm tra số nguyên tố, phân tích ra thừa số nguyên tố</h2>
+<p><b>Nhiệm vụ 1.</b> Viết chương trình nhập từ bàn phím số tự nhiên n, kiểm tra n có phải là số nguyên tố hay không. Nếu n là hợp số thì in ra kết quả phân tích n thành tích các thừa số nguyên tố. Chú ý số 1 không là nguyên tố và cũng không là hợp số.</p>
+<p><i>Hướng dẫn.</i> Sử dụng biến danh sách <code>NT</code> để lưu các thừa số nguyên tố của n. Chương trình sẽ thiết lập danh sách NT chỉ khi n &gt; 1. Kết quả của chương trình sẽ như sau:</p>
+<ul>
+  <li>Nếu n = 1 thì danh sách NT sẽ rỗng.</li>
+  <li>Nếu n &gt; 1 thì danh sách NT không rỗng. Độ dài danh sách <code>len(NT)</code> sẽ bằng 1 khi và chỉ khi n là số nguyên tố.</li>
+</ul>
+<p>Nếu <code>len(NT) &gt; 1</code> thì chương trình sẽ in ra khai triển n thành tích các thừa số nguyên tố, khai triển này sẽ có dạng: n = p<sub>1</sub> × p<sub>2</sub> × … × p<sub>k</sub> (SGK in nhầm thành p<sub>1</sub> × p<sub>1</sub> × … × p<sub>k</sub>). Các thừa số có thể lặp lại, ví dụ 100 = 2 × 2 × 5 × 5.</p>
+
+<p><b>Chương trình phantichnt.py</b> (SGK trang 149):</p>
+<pre><code># Nhập số tự nhiên từ bàn phím và kiểm tra n có phải là số nguyên tố hay không.
+# Nếu n = 1 thì thông báo n không phải là số nguyên tố.
+# Nếu n là hợp số thì in ra phân tích n thành tích các thừa số nguyên tố.
+n = int(input("Nhập số tự nhiên n: "))
+m = n
+k = 2
+NT = []
+while m &gt; 1:
+    while m%k != 0:
+        k = k + 1
+    NT.append(k)
+    m = m//k
+count = len(NT)
+if count == 0:
+    print(n,"không là số nguyên tố")
+elif count == 1:
+    print(n,"là số nguyên tố")
+else:
+    print(n,"là hợp số")
+    print(n,"=",end = " ")
+    for i in range(count):
+        if i &lt; count - 1:
+            print(NT[i],"x",end = " ")
+        else:
+            print(NT[i])</code></pre>
+
+<p><b>Chương trình làm việc thế nào?</b></p>
+<div class="bang"><table>
+  <tr><th>Phần chương trình</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>m = n</code>, <code>k = 2</code>, <code>NT = []</code></td><td>Giữ nguyên n để in kết quả, còn m là số "đang được chia dần". Bắt đầu thử chia từ ước nhỏ nhất là 2. NT ban đầu rỗng.</td></tr>
+  <tr><td><code>while m%k != 0: k = k + 1</code></td><td>Tăng k cho đến khi gặp ước nhỏ nhất của m. Ước nhỏ nhất (lớn hơn 1) của một số luôn là số nguyên tố.</td></tr>
+  <tr><td><code>NT.append(k)</code>, <code>m = m//k</code></td><td>Đưa thừa số nguyên tố k vào cuối danh sách NT rồi chia m cho k. Lặp lại chừng nào m còn lớn hơn 1.</td></tr>
+  <tr><td><code>count = len(NT)</code> và lệnh <code>if … elif … else</code></td><td>count = 0: n không là số nguyên tố (n = 1, hoặc n = 0). count = 1: n là số nguyên tố. count &gt; 1: n là hợp số, in khai triển.</td></tr>
+  <tr><td>Vòng <code>for i in range(count)</code></td><td>In lần lượt các thừa số; sau mỗi thừa số (trừ thừa số cuối) in thêm chữ <code>x</code>. Tham số <code>end = " "</code> giúp in tiếp trên cùng một dòng.</td></tr>
+</table></div>
+
+<div class="py" data-vao="100">
+  <p class="py__de"><b>Chạy thử Nhiệm vụ 1.</b> Dữ liệu vào là n = 100. Sau đó em thử lần lượt n = 1, n = 7, n = 12.</p>
+  <textarea class="py__ma" rows="25"># Nhập số tự nhiên từ bàn phím và kiểm tra n có phải là số nguyên tố hay không.
+# Nếu n = 1 thì thông báo n không phải là số nguyên tố.
+# Nếu n là hợp số thì in ra phân tích n thành tích các thừa số nguyên tố.
+n = int(input("Nhập số tự nhiên n: "))
+m = n
+k = 2
+NT = []
+while m > 1:
+    while m%k != 0:
+        k = k + 1
+    NT.append(k)
+    m = m//k
+count = len(NT)
+if count == 0:
+    print(n,"không là số nguyên tố")
+elif count == 1:
+    print(n,"là số nguyên tố")
+else:
+    print(n,"là hợp số")
+    print(n,"=",end = " ")
+    for i in range(count):
+        if i < count - 1:
+            print(NT[i],"x",end = " ")
+        else:
+            print(NT[i])</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Với n = 100, sau dòng nhập chương trình in:</p><pre class="ket-qua">100 là hợp số
+100 = 2 x 2 x 5 x 5</pre>
+<div class="bang"><table>
+  <tr><th>n nhập vào</th><th>Danh sách NT</th><th>Chương trình in</th></tr>
+  <tr><td>1</td><td><code>[]</code></td><td><code>1 không là số nguyên tố</code></td></tr>
+  <tr><td>7</td><td><code>[7]</code></td><td><code>7 là số nguyên tố</code></td></tr>
+  <tr><td>12</td><td><code>[2, 2, 3]</code></td><td><code>12 là hợp số</code><br><code>12 = 2 x 2 x 3</code></td></tr>
+</table></div>
+<p>Chương trình in dấu nhân bằng chữ <code>x</code> (vì trên bàn phím không có dấu ×).</p></details>
+</div>
+
+<h3>Gỡ lỗi bằng điểm dừng</h3>
+<p>Chạy chương trình với <b>công cụ gỡ lỗi</b> (debug) của phần mềm lập trình. Đặt một <b>điểm dừng</b> (breakpoint) tại lệnh <code>m = m//k</code>: thường là nháy chuột vào lề trái, cạnh số dòng của lệnh đó, sẽ hiện một chấm đỏ. Trong chương trình ở trên, lệnh này là <b>dòng 12</b>; SGK ghi "dòng 20" vì tệp trong ảnh chụp của sách có thêm một số dòng phía trên. Em cứ tìm đúng <b>lệnh</b> <code>m = m//k</code> để đặt điểm dừng.</p>
+<p>Điểm dừng được đặt trước lệnh <code>m = m//k</code>, sau khi k là ước số nguyên tố tiếp theo được phát hiện và đưa vào danh sách NT. Quá trình gỡ lỗi được tiến hành để kiểm tra sự thay đổi các biến n, m, k có đúng theo thuật toán hay không.</p>
+<ul>
+  <li>Khi chạy ở chế độ gỡ lỗi, chương trình sẽ chạy và <b>dừng lại trước điểm dừng</b> (trên màn hình, dòng dừng lại được đánh dấu). Nháy nút <b>▶</b> (chạy tiếp) để chương trình chạy tiếp đến lần dừng sau.</li>
+  <li>Mỗi lần chương trình dừng lại có thể quan sát các biến n, m, k để kiểm tra tính đúng đắn của chương trình.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin10-h31-1.svg" width="520" height="470" alt="Cửa sổ trình gỡ lỗi vẽ đơn giản. Phần mã hiện các dòng 5 đến 13 của chương trình phân tích thừa số nguyên tố; cạnh dòng 12, lệnh m = m//k, có chấm đỏ là điểm dừng và cả dòng được tô màu vì chương trình đang dừng trước lệnh này. Bảng giá trị các biến ở lần dừng thứ 3 khi nhập n = 100: k = 5, m = 25, n = 100, NT = [2, 2, 5]. Nút Chạy tiếp để chạy đến lần dừng sau."><figcaption>Minh hoạ: chương trình dừng ở điểm dừng đặt tại lệnh m = m//k (n = 100, lần dừng thứ 3)</figcaption></figure>
+<p>Thiết lập <b>bảng theo dõi</b> các giá trị trung gian k, m, n, NT tại mỗi lần dừng, giả sử giá trị nhập ban đầu của n = 100:</p>
+<div class="bang"><table>
+  <tr><th>Lần dừng</th><th>k</th><th>m</th><th>n</th><th>NT</th><th>Kết thúc</th></tr>
+  <tr><td>1</td><td>2</td><td>100</td><td>100</td><td><code>[2]</code></td><td></td></tr>
+  <tr><td>2</td><td>2</td><td>50</td><td>100</td><td><code>[2, 2]</code></td><td></td></tr>
+  <tr><td>3</td><td>5</td><td>25</td><td>100</td><td><code>[2, 2, 5]</code></td><td></td></tr>
+  <tr><td>4</td><td>5</td><td>5</td><td>100</td><td><code>[2, 2, 5, 5]</code></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td><td>Thông báo: 100 = 2 × 2 × 5 × 5</td></tr>
+</table></div>
+<p>Giải thích: ở mỗi lần dừng, lệnh <code>m = m//k</code> <b>chưa</b> chạy nên m vẫn là giá trị cũ. Sau lần dừng thứ 4, m = 5//5 = 1, điều kiện <code>m &gt; 1</code> sai nên vòng lặp kết thúc và chương trình in kết quả. Biến n không đổi trong suốt quá trình (nhờ dùng biến m để chia). Hình minh hoạ ở trên ứng với lần dừng thứ 3 (k = 5, m = 25, n = 100).</p>
+<div class="chu-y"><ul>
+  <li>Ô chạy Python trên trang này <b>không có</b> công cụ đặt điểm dừng. Cách thay thế (đã học ở Bài 30) là thêm lệnh <code>print()</code> ngay tại chỗ muốn "dừng" để in các giá trị trung gian, như ô chạy dưới đây. Khi có phần mềm lập trình trên máy tính (có trình gỡ lỗi), em hãy thử đặt điểm dừng thật.</li>
+  <li>Nếu đặt lệnh <code>print()</code> <b>sau</b> lệnh <code>m = m//k</code> thì m in ra là giá trị đã chia, khác với bảng theo dõi ở trên. Vị trí điểm dừng (hay vị trí lệnh in) quyết định em nhìn thấy giá trị trước hay sau khi lệnh chạy.</li>
+</ul></div>
+
+<div class="py" data-vao="100">
+  <p class="py__de"><b>Thay điểm dừng bằng lệnh print().</b> Lệnh <code>print</code> được chèn ngay trước <code>m = m//k</code>, nên mỗi dòng in ra ứng với một lần dừng trong bảng theo dõi. Em thử nhập n khác (ví dụ 150, 97) và lập bảng theo dõi.</p>
+  <textarea class="py__ma" rows="11">n = int(input("Nhập số tự nhiên n: "))
+m = n
+k = 2
+NT = []
+while m > 1:
+    while m%k != 0:
+        k = k + 1
+    NT.append(k)
+    print("k =", k, "m =", m, "n =", n, "NT =", NT)
+    m = m//k
+print("Kết thúc: m =", m, "NT =", NT)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">k = 2 m = 100 n = 100 NT = [2]
+k = 2 m = 50 n = 100 NT = [2, 2]
+k = 5 m = 25 n = 100 NT = [2, 2, 5]
+k = 5 m = 5 n = 100 NT = [2, 2, 5, 5]
+Kết thúc: m = 1 NT = [2, 2, 5, 5]</pre><p>Bốn dòng đầu khớp với bốn hàng của bảng theo dõi.</p></details>
+</div>
+
+<h2>2. Nhiệm vụ 2. Giải phương trình bậc hai</h2>
+<p><b>Nhiệm vụ 2.</b> Viết chương trình nhập từ bàn phím ba số thực a, b, c và tìm nghiệm của phương trình bậc hai: ax<sup>2</sup> + bx + c = 0. Chương trình cần xét đầy đủ các trường hợp xảy ra.</p>
+<p><i>Hướng dẫn.</i> Với bộ dữ liệu a, b, c đã nhập (là các số thực), chúng ta cần xét đầy đủ các trường hợp sau:</p>
+<ul>
+  <li>Nếu a = b = c = 0 phương trình có vô số nghiệm.</li>
+  <li>Nếu a = b = 0; c ≠ 0, phương trình vô nghiệm.</li>
+  <li>Nếu a = 0; b ≠ 0 phương trình là bậc nhất và có nghiệm duy nhất.</li>
+  <li>Nếu a ≠ 0, giải phương trình bậc hai. Nghiệm sẽ phụ thuộc vào giá trị delta = b<sup>2</sup> – 4ac. Phương trình vô nghiệm, có một nghiệm kép hoặc hai nghiệm phân biệt phụ thuộc vào giá trị delta là nhỏ hơn 0, bằng 0 hay lớn hơn 0.</li>
+</ul>
+<p>Chương trình được thiết kế thông qua các hàm sau:</p>
+<ul>
+  <li><code>NhapDL()</code>: hàm nhập ba số a, b, c từ bàn phím.</li>
+  <li><code>GiaiPT1(b, c)</code>: hàm giải phương trình bậc nhất: bx + c = 0.</li>
+  <li><code>GiaiPT2(a, b, c)</code>: hàm giải phương trình bậc hai: ax<sup>2</sup> + bx + c = 0.</li>
+</ul>
+
+<h3>Cấu trúc if … elif … else</h3>
+<p>Trong bài thực hành chúng ta sử dụng cấu trúc mở rộng của lệnh rẽ nhánh <code>if … else</code> trong Python khi các lệnh này lồng nhau. Khi đó các lệnh rẽ nhánh lồng nhau trong mô hình bên trái sẽ được viết gọn hơn như mô hình bên phải.</p>
+<figure class="hinh"><img src="hinh/tin10-h31-2.svg" width="520" height="324" alt="Hai mô hình đặt cạnh nhau. Bên trái: if điều kiện 1, nhóm lệnh 1; else, bên trong có if điều kiện 2, nhóm lệnh 2; else, nhóm lệnh 3. Bên phải: if điều kiện 1, nhóm lệnh 1; elif điều kiện 2, nhóm lệnh 2; else, nhóm lệnh 3. Phần else cùng if lồng bên trong được gộp thành một dòng elif. Điều kiện 1 đúng thì làm nhóm lệnh 1; điều kiện 1 sai, điều kiện 2 đúng thì làm nhóm lệnh 2; cả hai sai thì làm nhóm lệnh 3."><figcaption>Minh hoạ: if lồng trong else được viết gọn bằng if – elif – else</figcaption></figure>
+<p><i>Chú ý:</i> Cấu trúc <code>if … elif … else</code> có thể lồng nhau nhiều lần, tức là có thể viết nhiều dòng <code>elif</code> liên tiếp. Python xét các điều kiện <b>từ trên xuống</b>; gặp điều kiện đúng đầu tiên thì làm nhóm lệnh tương ứng rồi <b>bỏ qua</b> toàn bộ phần còn lại. Nhóm lệnh sau <code>else</code> chỉ được làm khi tất cả các điều kiện đều sai.</p>
+
+<p><b>Chương trình giaipt.py</b> (SGK trang 151–152):</p>
+<pre><code># Nhập từ bàn phím ba số thực a, b, c và tìm nghiệm của phương trình
+# ax2 + bx + c = 0.
+def sqrt(x):
+    return x**0.5
+
+def NhapDL():
+    s = input("Nhập ba số a, b, c cách nhau bởi dấu cách: ")
+    snum = s.split()
+    return float(snum[0]), float(snum[1]), float(snum[2])
+
+def GiaiPT1(b,c):
+    if b != 0:
+        print("Phương trình có một nghiệm duy nhất:",round(-c/b,1))
+    elif c == 0:
+        print("Phương trình có vô số nghiệm")
+    else:
+        print("Phương trình vô nghiệm")
+
+def GiaiPT2(a,b,c):
+    if a == 0:
+        GiaiPT1(b,c)
+    else:
+        delta = b*b - 4*a*c
+        if delta &gt; 0:
+            x1 = (-b + sqrt(delta))/(2*a)
+            x2 = (-b - sqrt(delta))/(2*a)
+            print("Phương trình có hai nghiệm khác biệt")
+            print("x1 =",round(x1,1),"x2 =",round(x2,1))
+        elif delta == 0:
+            x = (-b / (2*a))
+            print("Phương trình có nghiệm kép")
+            print("x1,2 = ",round(x,1))
+        else:
+            print("Phương trình vô nghiệm")
+# Chương trình chính
+a,b,c = NhapDL()
+GiaiPT2(a,b,c)</code></pre>
+<div class="bang"><table>
+  <tr><th>Phần chương trình</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>sqrt(x)</code></td><td>Hàm tự viết tính căn bậc hai: <code>x**0.5</code> là x mũ 0,5.</td></tr>
+  <tr><td><code>NhapDL()</code></td><td>Nhập một dòng, tách bằng <code>split()</code> thành 3 xâu, đổi từng xâu thành số thực bằng <code>float()</code> và trả về 3 giá trị. Lệnh <code>a,b,c = NhapDL()</code> gán lần lượt 3 giá trị đó cho a, b, c.</td></tr>
+  <tr><td><code>GiaiPT1(b,c)</code></td><td>Giải bx + c = 0: b ≠ 0 có một nghiệm x = –c/b; b = 0 và c = 0 có vô số nghiệm; b = 0 và c ≠ 0 vô nghiệm.</td></tr>
+  <tr><td><code>GiaiPT2(a,b,c)</code></td><td>Nếu a = 0 thì gọi <code>GiaiPT1(b,c)</code>; ngược lại tính delta và xét ba trường hợp delta &gt; 0, delta = 0, delta &lt; 0. Vì GiaiPT2 đã xử lí cả trường hợp a = 0 nên chương trình chính chỉ cần gọi GiaiPT2.</td></tr>
+  <tr><td><code>round(…,1)</code></td><td>Làm tròn nghiệm đến 1 chữ số thập phân khi in.</td></tr>
+</table></div>
+<p>SGK hướng dẫn nói "hai nghiệm <b>phân biệt</b>", còn chương trình in "hai nghiệm <b>khác biệt</b>" – hai cách nói cùng một nghĩa. Xâu <code>"x1,2 = "</code> có sẵn một dấu cách ở cuối, cộng với dấu cách mà <code>print</code> chèn giữa hai giá trị, nên kết quả in có <b>hai</b> dấu cách sau dấu bằng.</p>
+
+<div class="py" data-vao="1 -3 2">
+  <p class="py__de"><b>Chạy thử Nhiệm vụ 2.</b> Ba số a, b, c nhập trên <b>một dòng</b>, cách nhau bởi dấu cách. Em lần lượt thử các bộ dữ liệu trong bảng ở phần "Kết quả đúng" để kiểm tra chương trình xét đủ các trường hợp.</p>
+  <textarea class="py__ma" rows="36"># Nhập từ bàn phím ba số thực a, b, c và tìm nghiệm của phương trình
+# ax2 + bx + c = 0.
+def sqrt(x):
+    return x**0.5
+
+def NhapDL():
+    s = input("Nhập ba số a, b, c cách nhau bởi dấu cách: ")
+    snum = s.split()
+    return float(snum[0]), float(snum[1]), float(snum[2])
+
+def GiaiPT1(b,c):
+    if b != 0:
+        print("Phương trình có một nghiệm duy nhất:",round(-c/b,1))
+    elif c == 0:
+        print("Phương trình có vô số nghiệm")
+    else:
+        print("Phương trình vô nghiệm")
+
+def GiaiPT2(a,b,c):
+    if a == 0:
+        GiaiPT1(b,c)
+    else:
+        delta = b*b - 4*a*c
+        if delta > 0:
+            x1 = (-b + sqrt(delta))/(2*a)
+            x2 = (-b - sqrt(delta))/(2*a)
+            print("Phương trình có hai nghiệm khác biệt")
+            print("x1 =",round(x1,1),"x2 =",round(x2,1))
+        elif delta == 0:
+            x = (-b / (2*a))
+            print("Phương trình có nghiệm kép")
+            print("x1,2 = ",round(x,1))
+        else:
+            print("Phương trình vô nghiệm")
+# Chương trình chính
+a,b,c = NhapDL()
+GiaiPT2(a,b,c)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Với dữ liệu vào <code>1 -3 2</code> (delta = 1 &gt; 0), sau dòng nhập chương trình in:</p><pre class="ket-qua">Phương trình có hai nghiệm khác biệt
+x1 = 2.0 x2 = 1.0</pre>
+<p>Bộ dữ liệu kiểm thử đủ các trường hợp (mỗi trường hợp một bộ):</p>
+<div class="bang"><table>
+  <tr><th>Dữ liệu vào</th><th>Trường hợp</th><th>Chương trình in</th></tr>
+  <tr><td><code>0 0 0</code></td><td>a = b = c = 0</td><td><code>Phương trình có vô số nghiệm</code></td></tr>
+  <tr><td><code>0 0 5</code></td><td>a = b = 0, c ≠ 0</td><td><code>Phương trình vô nghiệm</code></td></tr>
+  <tr><td><code>0 2 -4</code></td><td>a = 0, b ≠ 0</td><td><code>Phương trình có một nghiệm duy nhất: 2.0</code></td></tr>
+  <tr><td><code>1 -3 2</code></td><td>a ≠ 0, delta = 1 &gt; 0</td><td><code>Phương trình có hai nghiệm khác biệt</code><br><code>x1 = 2.0 x2 = 1.0</code></td></tr>
+  <tr><td><code>1 2 1</code></td><td>a ≠ 0, delta = 0</td><td><code>Phương trình có nghiệm kép</code><br><code>x1,2 =  -1.0</code></td></tr>
+  <tr><td><code>1 0 1</code></td><td>a ≠ 0, delta = –4 &lt; 0</td><td><code>Phương trình vô nghiệm</code></td></tr>
+</table></div></details>
+</div>
+
+<h3>Chỗ cần chú ý: kết quả -0.0</h3>
+<p>Khi chạy thật, với dữ liệu <code>0 2 0</code> (phương trình 2x = 0) chương trình in <code>Phương trình có một nghiệm duy nhất: -0.0</code>; với <code>1 0 0</code> (phương trình x<sup>2</sup> = 0) chương trình in <code>x1,2 =  -0.0</code>. Lí do: a, b, c là <b>số thực</b> nên <code>-c</code> với c = 0.0 cho <code>-0.0</code> (<b>số 0 mang dấu âm</b>), chia tiếp vẫn được <code>-0.0</code>. Trong Python, <code>-0.0 == 0</code> cho <code>True</code>: đáp số vẫn đúng (nghiệm bằng 0), chỉ là cách hiển thị khó coi. Muốn in <code>0.0</code>, em thêm lệnh kiểm tra như ô dưới đây.</p>
+<div class="py" data-vao="0 2 0">
+  <p class="py__de"><b>Sửa cách in -0.0.</b> Hàm GiaiPT1 được sửa: làm tròn nghiệm trước, nếu bằng 0 thì gán lại <code>0.0</code>. Em chạy với <code>0 2 0</code>, rồi thử <code>0 50 2</code> (nghiệm -0.04 làm tròn cũng thành 0).</p>
+  <textarea class="py__ma" rows="17">def NhapDL():
+    s = input("Nhập ba số a, b, c cách nhau bởi dấu cách: ")
+    snum = s.split()
+    return float(snum[0]), float(snum[1]), float(snum[2])
+
+def GiaiPT1(b,c):
+    if b != 0:
+        x = round(-c/b,1)
+        if x == 0:
+            x = 0.0
+        print("Phương trình có một nghiệm duy nhất:",x)
+    elif c == 0:
+        print("Phương trình có vô số nghiệm")
+    else:
+        print("Phương trình vô nghiệm")
+
+a,b,c = NhapDL()
+GiaiPT1(b,c)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">Phương trình có một nghiệm duy nhất: 0.0</pre><p>Vì <code>-0.0 == 0</code> đúng nên lệnh <code>x = 0.0</code> được thực hiện. Ô này chỉ gọi GiaiPT1 (giả sử a = 0) để chương trình ngắn; em có thể sửa tương tự ở phần nghiệm kép của GiaiPT2.</p></details>
+</div>
+<div class="chu-y"><ul>
+  <li>Nhập ba số trên <b>một dòng</b>, cách nhau bởi dấu cách. Nếu nhập mỗi số một dòng hoặc nhập thiếu số thì <code>snum[1]</code>, <code>snum[2]</code> không tồn tại và chương trình báo lỗi <code>IndexError</code>.</li>
+  <li>Phải thử <b>đủ</b> các trường hợp (a = 0, delta &gt; 0, delta = 0, delta &lt; 0, …) mới biết chương trình đúng – đó là kiểm thử đã học ở Bài 30.</li>
+  <li><b>Mở rộng (không có trong SGK, không dùng trong đề luyện tập).</b> Số thực trong máy tính có thể bị sai số rất nhỏ, nên phép so sánh <code>delta == 0</code> đôi khi không như mong đợi. Ví dụ với <code>1 0.2 0.01</code> (đúng ra delta = 0, nghiệm kép –0,1), chương trình lại in "hai nghiệm khác biệt" và <code>x1 = -0.1 x2 = -0.1</code>, vì delta tính ra là một số dương rất nhỏ chứ không đúng bằng 0.</li>
+</ul></div>
+
+<h2>3. Luyện tập</h2>
+<div class="py" data-vao="-2\n0\n3.5">
+  <p class="py__de"><b>Luyện tập 1 (SGK).</b> Viết chương trình yêu cầu nhập số thực dương a. Chương trình cần kiểm tra dữ liệu nhập như sau: Nếu số đã nhập nhỏ hơn hoặc bằng 0 thì thông báo: "Nhập sai, số a phải lớn hơn 0. Hãy nhập lại". Chương trình chỉ dừng sau khi người dùng nhập đúng.</p>
+  <p class="py__de"><i>Gợi ý:</i> dùng vòng lặp <code>while</code>: chừng nào a còn nhỏ hơn hoặc bằng 0 thì thông báo và nhập lại. Dữ liệu vào có sẵn: -2, 0, 3.5 (mỗi dòng một số).</p>
+  <textarea class="py__ma" rows="4">a = float(input("Nhập số thực dương a: "))
+# Em viết tiếp: chừng nào a <= 0 thì thông báo và nhập lại
+
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>a = float(input("Nhập số thực dương a: "))
+while a &lt;= 0:
+    print("Nhập sai, số a phải lớn hơn 0. Hãy nhập lại")
+    a = float(input("Nhập số thực dương a: "))
+print("Số đã nhập:", a)</code></pre><p>Với dữ liệu vào -2, 0, 3.5 chương trình in thông báo "Nhập sai…" <b>hai</b> lần (sau -2 và sau 0), rồi in <code>Số đã nhập: 3.5</code>. Điều kiện phải là <code>a &lt;= 0</code> (có dấu bằng) vì số 0 cũng không phải số dương. Nếu người dùng nhập đúng ngay lần đầu thì thân vòng lặp không chạy lần nào.</p></details>
+</div>
+
+<div class="py">
+  <p class="py__de"><b>Luyện tập 2 (SGK).</b> Viết chương trình in bảng cửu chương ra màn hình như sau: hàng thứ nhất in ra bảng nhân 1, 2, 3, 4, 5; hàng thứ hai in ra bảng nhân 6, 7, 8, 9, 10.</p>
+  <p class="py__de"><i>Gợi ý:</i> hiểu là 5 bảng nhân đặt <b>cạnh nhau</b> theo hàng ngang. Mỗi dòng in ra ứng với một số i từ 1 đến 10, trên dòng đó in lần lượt <code>j x i = j*i</code> với j từ 1 đến 5 (hàng thứ nhất) hoặc 6 đến 10 (hàng thứ hai). Dùng hai vòng <code>for</code> lồng nhau, <code>end = "\t"</code> (kí tự tab) để các cột thẳng hàng.</p>
+  <textarea class="py__ma" rows="6">for i in range(1, 11):
+    for j in range(1, 6):
+        print(j, "x", i, "=", j*i, end = "\t")
+    print()
+# Em viết tiếp: hàng thứ hai gồm các bảng nhân 6, 7, 8, 9, 10
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>for i in range(1, 11):
+    for j in range(1, 6):
+        print(j, "x", i, "=", j*i, end = "\t")
+    print()
+print()
+for i in range(1, 11):
+    for j in range(6, 11):
+        print(j, "x", i, "=", j*i, end = "\t")
+    print()</code></pre><p>Lệnh <code>print()</code> không có gì trong ngoặc dùng để xuống dòng; lệnh <code>print()</code> đứng riêng ở giữa tạo một dòng trống ngăn cách hai hàng. Dòng đầu tiên in ra: <code>1 x 1 = 1</code>, <code>2 x 1 = 2</code>, …, <code>5 x 1 = 5</code> (cách nhau bởi tab); dòng cuối cùng: <code>6 x 10 = 60</code>, …, <code>10 x 10 = 100</code>.</p></details>
+</div>
+
+<h2>4. Vận dụng</h2>
+<div class="py" data-vao="2001\n2100">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Viết chương trình nhập hai số tự nhiên Y1, Y2 là số năm, Y2 &gt; Y1. Tính xem trong khoảng thời gian từ năm Y1 đến năm Y2 có bao nhiêu năm nhuận. Áp dụng tính xem trong thế kỉ XXI có bao nhiêu năm nhuận.</p>
+  <p class="py__de"><i>Gợi ý:</i> theo lịch hiện hành, năm y là <b>năm nhuận</b> nếu y chia hết cho 400, hoặc y chia hết cho 4 nhưng không chia hết cho 100 (năm 2000 nhuận, năm 1900 và 2100 không nhuận). Viết hàm <code>nhuan(y)</code> trả về <code>True</code>/<code>False</code>, rồi đếm các năm nhuận từ Y1 đến Y2 (tính cả hai năm Y1 và Y2).</p>
+  <textarea class="py__ma" rows="8">def nhuan(y):
+    return y % 400 == 0 or (y % 4 == 0 and y % 100 != 0)
+
+Y1 = int(input("Nhập năm Y1: "))
+Y2 = int(input("Nhập năm Y2 (Y2 > Y1): "))
+dem = 0
+# Em viết tiếp: đếm số năm nhuận từ năm Y1 đến năm Y2 rồi in ra
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải gợi ý</summary><pre><code>def nhuan(y):
+    return y % 400 == 0 or (y % 4 == 0 and y % 100 != 0)
+
+Y1 = int(input("Nhập năm Y1: "))
+Y2 = int(input("Nhập năm Y2 (Y2 &gt; Y1): "))
+dem = 0
+for y in range(Y1, Y2 + 1):
+    if nhuan(y):
+        dem = dem + 1
+print("Số năm nhuận từ năm", Y1, "đến năm", Y2, "là:", dem)</code></pre><p>Dùng <code>range(Y1, Y2 + 1)</code> để tính cả năm Y2. <b>Thế kỉ XXI</b> gồm các năm từ <b>2001 đến 2100</b>: nhập Y1 = 2001, Y2 = 2100, chương trình in <code>Số năm nhuận từ năm 2001 đến năm 2100 là: 24</code>. Các năm chia hết cho 4 là 2004, 2008, …, 2100 (25 năm) nhưng năm 2100 chia hết cho 100 mà không chia hết cho 400 nên không nhuận, còn 24 năm. (Nếu hiểu thế kỉ XXI là từ 2000 đến 2099 thì được 25 năm vì năm 2000 nhuận; cách hiểu đúng là từ 2001 đến 2100.)</p></details>
+</div>
+
+<div class="py" data-vao="24\n36">
+  <p class="py__de"><b>Vận dụng 2 (SGK).</b> Gọi ƯCLN(a, b) là hàm ƯCLN của hai số tự nhiên a, b. Dễ thấy ta có ƯCLN(a, b) = ƯCLN(b, a%b) nếu b &gt; 0 và ƯCLN(a, 0) = a. Từ đó hãy viết chương trình nhập hai số a, b và tính ƯCLN của a và b.</p>
+  <p class="py__de"><i>Gợi ý:</i> chừng nào b còn lớn hơn 0 thì thay cặp (a, b) bằng cặp (b, a%b); khi b = 0 thì a là ƯCLN. Viết thành hàm <code>UCLN(a, b)</code>.</p>
+  <textarea class="py__ma" rows="8">def UCLN(a, b):
+    # Em viết tiếp: lặp khi b > 0, thay (a, b) bằng (b, a % b)
+    return a
+
+a = int(input("Nhập số tự nhiên a: "))
+b = int(input("Nhập số tự nhiên b: "))
+print("ƯCLN của", a, "và", b, "là", UCLN(a, b))</textarea>
+  <details class="goi-y"><summary>Xem lời giải gợi ý</summary><pre><code>def UCLN(a, b):
+    while b &gt; 0:
+        a, b = b, a % b
+    return a
+
+a = int(input("Nhập số tự nhiên a: "))
+b = int(input("Nhập số tự nhiên b: "))
+print("ƯCLN của", a, "và", b, "là", UCLN(a, b))</code></pre><p>Lệnh <code>a, b = b, a % b</code> gán đồng thời: a nhận giá trị cũ của b, b nhận số dư của a cũ chia b cũ. Với a = 24, b = 36: (24, 36) → (36, 24) → (24, 12) → (12, 0), chương trình in <code>ƯCLN của 24 và 36 là 12</code>. Nếu b = 0 ngay từ đầu thì vòng lặp không chạy và kết quả là a, đúng với ƯCLN(a, 0) = a.</p></details>
+</div>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Chạy chương trình phantichnt.py với n = 150 thì chương trình in ra những gì?</li>
+  <li>Vẫn với n = 150, đặt điểm dừng tại lệnh <code>m = m//k</code>. Chương trình dừng bao nhiêu lần? Ghi giá trị k, m ở mỗi lần dừng.</li>
+  <li>Viết gọn đoạn lệnh sau bằng <code>elif</code>:<pre><code>if x &gt; 0:
+    print("dương")
+else:
+    if x == 0:
+        print("bằng 0")
+    else:
+        print("âm")</code></pre></li>
+  <li>Chạy chương trình giaipt.py với dữ liệu vào <code>1 -2 1</code> thì in ra gì? Với <code>0 0 7</code> thì sao?</li>
+  <li>Trong các năm 1900, 2000, 2024, 2100, năm nào là năm nhuận?</li>
+  <li>Theo cách tính ƯCLN(a, b) = ƯCLN(b, a%b), hãy ghi các cặp (a, b) khi tính ƯCLN(30, 45).</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>NT = [2, 3, 5, 5], chương trình in hai dòng: <code>150 là hợp số</code> và <code>150 = 2 x 3 x 5 x 5</code>.</li>
+  <li>Dừng 4 lần (bằng số phần tử của NT): (k = 2, m = 150), (k = 3, m = 75), (k = 5, m = 25), (k = 5, m = 5). n luôn bằng 150.</li>
+  <li><pre><code>if x &gt; 0:
+    print("dương")
+elif x == 0:
+    print("bằng 0")
+else:
+    print("âm")</code></pre></li>
+  <li><code>1 -2 1</code>: delta = 0, in <code>Phương trình có nghiệm kép</code> và <code>x1,2 =  1.0</code>. <code>0 0 7</code>: a = b = 0, c ≠ 0, in <code>Phương trình vô nghiệm</code>.</li>
+  <li>2000 và 2024. Năm 1900 và 2100 chia hết cho 100 nhưng không chia hết cho 400 nên không nhuận.</li>
+  <li>(30, 45) → (45, 30) → (30, 15) → (15, 0). ƯCLN(30, 45) = 15.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai30.html">← Bài 30. Kiểm thử và gỡ lỗi chương trình</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 31 ›</a>
+  <span></span>
+</nav>
+</main>
+<script src="chay-python.js?v=2"></script>
+</body>
+</html>
