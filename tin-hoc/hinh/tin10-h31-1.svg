@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 470" width="520" height="470" font-family="Segoe UI, Arial, sans-serif">
+  <title>Minh hoạ: chạy chương trình phân tích thừa số nguyên tố bằng trình gỡ lỗi, dừng ở điểm dừng đặt tại lệnh m = m//k (n = 100, lần dừng thứ 3)</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker>
+  </defs>
+  <rect width="520" height="470" fill="#fbf8f1"/>
+  <!-- khung cửa sổ -->
+  <rect x="10" y="10" width="500" height="238" rx="6" fill="#fff" stroke="#9aa7b1"/>
+  <path d="M10 40 V16 a6 6 0 0 1 6 -6 H504 a6 6 0 0 1 6 6 V40 z" fill="#dcf1ef"/>
+  <line x1="10" y1="40" x2="510" y2="40" stroke="#9aa7b1"/>
+  <text x="22" y="30" font-size="13" fill="#17283b">Trình gỡ lỗi · phantichnt.py · đang dừng ở dòng 12</text>
+  <!-- nút chạy tiếp -->
+  <rect x="412" y="15" width="90" height="21" rx="4" fill="#e3f4e1" stroke="#3f8f3a"/>
+  <path d="M421 19.5 L432 25.5 L421 31.5 z" fill="#2e8b2a"/>
+  <text x="438" y="30" font-size="13" fill="#17283b">Chạy tiếp</text>
+  <!-- cột số dòng -->
+  <rect x="11" y="41" width="40" height="206" fill="#eceae4"/>
+  <!-- dòng đang dừng -->
+  <rect x="51" y="199" width="458" height="22" fill="#fde2e1"/>
+  <line x1="51" y1="199" x2="51" y2="221" stroke="#b42318" stroke-width="2"/>
+  <circle cx="62" cy="210" r="6" fill="#d92d20"/>
+  <g font-size="13" fill="#5b6877" text-anchor="end" font-family="Consolas, monospace">
+    <text x="45" y="64">5</text><text x="45" y="86">6</text><text x="45" y="108">7</text><text x="45" y="130">8</text><text x="45" y="152">9</text><text x="45" y="174">10</text><text x="45" y="196">11</text><text x="45" y="218">12</text><text x="45" y="240">13</text>
+  </g>
+  <g font-size="14" fill="#17283b" font-family="Consolas, monospace">
+    <text x="76" y="64">m = n</text>
+    <text x="76" y="86">k = 2</text>
+    <text x="76" y="108">NT = []</text>
+    <text x="76" y="130"><tspan font-weight="700" fill="#0b4f8a">while</tspan> m &gt; 1:</text>
+    <text x="107" y="152"><tspan font-weight="700" fill="#0b4f8a">while</tspan> m%k != 0:</text>
+    <text x="138" y="174">k = k + 1</text>
+    <text x="107" y="196">NT.append(k)</text>
+    <text x="107" y="218">m = m//k</text>
+    <text x="76" y="240">count = <tspan fill="#a0287c">len</tspan>(NT)</text>
+  </g>
+  <!-- chú thích điểm dừng -->
+  <text x="236" y="218" font-size="13" fill="#b42318">← điểm dừng: dừng TRƯỚC lệnh này</text>
+  <text x="14" y="272" font-size="13" fill="#0b7a75">Chấm đỏ là điểm dừng, đặt ở lệnh m = m//k (ngay sau khi k được đưa vào NT).</text>
+  <text x="14" y="291" font-size="13" fill="#0b7a75">Chương trình chạy đến đó thì dừng lại, dòng đang dừng được tô màu.</text>
+  <!-- bảng giá trị biến -->
+  <rect x="10" y="306" width="250" height="152" rx="6" fill="#fff" stroke="#9aa7b1"/>
+  <path d="M10 332 V312 a6 6 0 0 1 6 -6 H254 a6 6 0 0 1 6 6 V332 z" fill="#dcf1ef"/>
+  <line x1="10" y1="332" x2="260" y2="332" stroke="#9aa7b1"/>
+  <text x="22" y="324" font-size="13" font-weight="700" fill="#17283b">Giá trị các biến (lần dừng thứ 3)</text>
+  <text x="26" y="351" font-size="13" font-weight="700" fill="#5b6877">Biến</text>
+  <text x="110" y="351" font-size="13" font-weight="700" fill="#5b6877">Giá trị</text>
+  <line x1="10" y1="358" x2="260" y2="358" stroke="#e3dccd"/>
+  <line x1="98" y1="332" x2="98" y2="458" stroke="#e3dccd"/>
+  <g font-size="14" fill="#17283b" font-family="Consolas, monospace">
+    <text x="26" y="378">k</text><text x="110" y="378" font-weight="700" fill="#b45309">5</text>
+    <text x="26" y="402">m</text><text x="110" y="402">25</text>
+    <text x="26" y="426">n</text><text x="110" y="426">100</text>
+    <text x="26" y="450">NT</text><text x="110" y="450">[2, 2, 5]</text>
+  </g>
+  <line x1="272" y1="373" x2="132" y2="373" stroke="#0b7a75" stroke-width="1.5" marker-end="url(#mt)"/>
+  <g font-size="13" fill="#0b7a75">
+    <text x="276" y="356">Mỗi lần dừng, quan sát các</text>
+    <text x="276" y="378">biến n, m, k, NT</text>
+    <text x="276" y="400">để kiểm tra chương trình có chạy</text>
+    <text x="276" y="420">đúng thuật toán không. Nháy nút</text>
+    <text x="276" y="440">Chạy tiếp để chạy đến lần dừng sau.</text>
+  </g>
+</svg>
