@@ -1,0 +1,332 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thuật ngữ test trong lập trình có nghĩa là gì?
+A. Gỡ lỗi chương trình
+B. Soạn thảo chương trình
+*C. Kiểm thử (kiểm tra) chương trình
+D. Xoá chương trình
+Lời giải: test là kiểm thử (kiểm tra) chương trình; debug mới là gỡ lỗi.
+
+Câu 2. Vì sao các lỗi không tường minh (bug) của chương trình thường khó phát hiện?
+*A. Vì chương trình vẫn chạy, không bị dừng và không thông báo mã lỗi nhưng kết quả có thể sai.
+B. Vì chương trình không chạy được dòng lệnh nào.
+C. Vì máy tính tự động xoá các dòng lệnh có lỗi.
+D. Vì chương trình luôn báo lỗi SyntaxError.
+Lời giải: Một chương trình chạy không có lỗi ngoại lệ (không bị dừng) chưa chắc đã không có lỗi; các lỗi không tường minh này không có thông báo nên càng khó phát hiện và khó sửa.
+
+Câu 3. Ý nào sau đây KHÔNG thuộc khung "Một số ghi nhớ" về kiểm thử và gỡ lỗi chương trình trong SGK?
+A. Sử dụng công cụ in các biến trung gian.
+B. Sử dụng công cụ sinh các bộ dữ liệu test.
+C. Quan sát các mã lỗi của chương trình nếu phát sinh.
+*D. Xoá toàn bộ chương trình rồi viết lại khi gặp lỗi.
+Lời giải: Bốn ghi nhớ của SGK là: in các biến trung gian; sinh các bộ dữ liệu test; dùng công cụ điểm dừng trong phần mềm soạn thảo lập trình; quan sát các mã lỗi nếu phát sinh. Xoá toàn bộ chương trình không phải là một cách kiểm thử.
+
+Câu 4. Trong kiểm thử chương trình, thuật ngữ break point có nghĩa là gì?
+A. Bộ dữ liệu test
+*B. Điểm dừng
+C. Mã lỗi ngoại lệ
+D. Lỗi cú pháp
+Lời giải: break point là điểm dừng: chương trình khi chạy sẽ tạm dừng tại đó để người kiểm thử quan sát các thông tin bên trong chương trình.
+
+Câu 5. Khi tạo bộ test ngẫu nhiên, dữ liệu đầu vào được sinh ngẫu nhiên ở đâu?
+A. Ngoài miền xác định của chương trình.
+*B. Trong miền xác định của chương trình.
+C. Chỉ tại các giá trị bằng 0.
+D. Chỉ tại các giá trị âm.
+Lời giải: SGK viết: việc sinh ngẫu nhiên dữ liệu đầu vào trong miền xác định của chương trình làm tăng khả năng tìm lỗi nếu có.
+
+Câu 6. Trong ví dụ tính ƯCLN của SGK, điểm dừng được thiết lập tại dòng `while m != n:` vì đó là vị trí nào của chương trình?
+*A. Vị trí bắt đầu một vòng lặp mới của lệnh while.
+B. Vị trí nhập dữ liệu từ bàn phím.
+C. Vị trí in kết quả cuối cùng.
+D. Vị trí dòng chú thích của chương trình.
+Lời giải: SGK đặt điểm dừng tại dòng 4 (dòng while), là vị trí bắt đầu một vòng lặp mới; mỗi lần dừng ta ghi lại giá trị m, n vào bảng theo dõi.
+
+Câu 7. Lỗi Runtime là loại lỗi như thế nào?
+A. Lỗi viết sai cú pháp, chương trình không bắt đầu chạy được.
+B. Lỗi chương trình chạy hết nhưng kết quả sai mà không có thông báo.
+*C. Lỗi xảy ra khi chương trình đang chạy làm chương trình bị dừng lại và thông báo mã lỗi ngoại lệ.
+D. Lỗi do máy tính hết pin.
+Lời giải: Lỗi Runtime (lỗi ngoại lệ) xảy ra trong khi chương trình đang thực hiện: chương trình dừng lại và thông báo mã lỗi ngoại lệ để biết vị trí dòng lệnh sinh ra lỗi.
+
+Câu 8. Theo SGK, vì sao cần có bộ test dữ liệu ở vùng biên?
+A. Vì dữ liệu ở vùng biên luôn làm chương trình chạy nhanh nhất.
+B. Vì chương trình chỉ được dùng với dữ liệu ở vùng biên.
+C. Vì dữ liệu ở vùng biên không bao giờ gây lỗi.
+*D. Vì thực tế cho thấy lỗi thường phát sinh tại các vùng biên hoặc lân cận của biên.
+Lời giải: SGK nêu: thực tế cho thấy thường phát sinh lỗi tại các vùng biên hoặc lân cận của biên.
+
+Câu 9. Theo SGK, với mỗi bộ test đầu vào, phương pháp in các thông số trung gian sẽ in ra những gì?
+A. Chỉ in dữ liệu đầu vào.
+B. Chỉ in kết quả cuối cùng.
+C. Chỉ in các thông báo lỗi.
+*D. Giá trị đầu vào, giá trị các biến trung gian và giá trị đầu ra.
+Lời giải: Với đầu vào (x1, ..., xn), biến trung gian (y1, ..., yk), đầu ra (a1, ..., am), ta bổ sung lệnh để in cả ba nhóm giá trị; nhờ các giá trị trung gian, nếu kết quả cuối có lỗi thì dễ tìm ra lỗi.
+
+Câu 10. Một chương trình nhận đầu vào là số nguyên n với 1 ≤ n ≤ 100. Cặp bộ dữ liệu nào sau đây là dữ liệu ở vùng biên?
+*A. n = 1 và n = 100
+B. n = 40 và n = 60
+C. n = 50 và n = 51
+D. n = 25 và n = 75
+Lời giải: Vùng biên của miền 1 ≤ n ≤ 100 là hai đầu mút n = 1 và n = 100. Các giá trị còn lại nằm bên trong miền.
+
+Câu 11. Cho chương trình sau:
+```python
+x = int(input())
+print(x * 2)
+```
+Khi chạy, người dùng nhập 2.5. Điều gì xảy ra?
+A. Chương trình in ra 5.0
+B. Chương trình in ra 4
+*C. Chương trình dừng lại và báo lỗi ValueError ở lệnh int(input())
+D. Chương trình dừng lại và báo lỗi ZeroDivisionError
+Lời giải: Xâu "2.5" không phải số nguyên nên int() không chuyển được, chương trình dừng lại ở dòng đầu và báo lỗi ValueError.
+
+Câu 12. Chương trình sau được viết để tính chu vi hình chữ nhật có hai cạnh a, b:
+```python
+a = int(input())
+b = int(input())
+p = a + b * 2
+print(p)
+```
+Với bộ test a = 3, b = 4 (kết quả đúng là 14), chương trình in ra 11. Nguyên nhân là gì?
+A. Biến p phải được gán giá trị 0 trước khi tính.
+*B. Phép nhân được thực hiện trước phép cộng nên phải viết p = (a + b) * 2.
+C. Phải dùng float() thay cho int().
+D. Lệnh print(p) phải đặt trước lệnh gán p.
+Lời giải: a + b * 2 = 3 + 8 = 11 vì phép nhân thực hiện trước. Viết (a + b) * 2 = 14. Dùng float() hay gán p = 0 trước không làm thay đổi thứ tự thực hiện phép tính.
+
+Câu 13. Cho chương trình tính ƯCLN đã thêm lệnh in giá trị trung gian:
+```python
+m = int(input())
+n = int(input())
+k = 0
+while m != n:
+    k = k + 1
+    print("Vòng lặp", k, ":", m, n)
+    if m < n:
+        n = n - m
+    else:
+        m = m - n
+print("Đáp số:", m)
+```
+Khi nhập m = 8, n = 20, có bao nhiêu dòng bắt đầu bằng "Vòng lặp" được in ra?
+A. 2
+B. 4
+C. 5
+*D. 3
+Lời giải: Các dòng in: "Vòng lặp 1 : 8 20" (rồi n = 12), "Vòng lặp 2 : 8 12" (rồi n = 4), "Vòng lặp 3 : 8 4" (rồi m = 4). Khi m = n = 4 vòng lặp kết thúc, in Đáp số: 4. Có 3 dòng.
+
+Câu 14. Cho đoạn chương trình sau:
+```python
+x = 1
+for i in range(4):
+    x = x * 2
+    print(i, x)
+```
+Dòng cuối cùng được in ra là dòng nào?
+*A. 3 16
+B. 4 16
+C. 3 8
+D. 4 32
+Lời giải: i nhận 0, 1, 2, 3; x lần lượt là 2, 4, 8, 16. Các dòng in: "0 2", "1 4", "2 8", "3 16".
+
+Câu 15. Hàm sau được viết để tìm số lớn nhất trong danh sách số nguyên A (A có ít nhất một phần tử):
+```python
+def lon_nhat(A):
+    m = 0
+    for x in A:
+        if x > m:
+            m = x
+    return m
+```
+Bộ dữ liệu test nào sau đây giúp phát hiện hàm có lỗi?
+A. A = [3, 8, 1] (kết quả đúng: 8)
+B. A = [0, 4, 2] (kết quả đúng: 4)
+*C. A = [-3, -7, -1] (kết quả đúng: -1)
+D. A = [7, 7, 7] (kết quả đúng: 7)
+Lời giải: m được gán ban đầu bằng 0 nên khi mọi phần tử đều âm, không phần tử nào lớn hơn m, hàm trả về 0 thay vì -1. Các bộ còn lại hàm trả về đúng 8, 4, 7. Sửa: gán m = A[0].
+
+Câu 16. Khi chạy lệnh `print("5" + 3)`, chương trình dừng lại và thông báo mã lỗi ngoại lệ nào?
+A. ValueError
+*B. TypeError
+C. IndexError
+D. NameError
+Lời giải: "5" là xâu, 3 là số nguyên; phép + không thực hiện được giữa xâu và số nên báo lỗi kiểu dữ liệu TypeError.
+
+Câu 17. Một chương trình đã cho kết quả đúng với 10 bộ dữ liệu test. Kết luận nào sau đây đúng?
+*A. Chương trình đúng với 10 bộ test đó, nhưng chưa chắc đúng với mọi dữ liệu đầu vào.
+B. Chương trình chắc chắn đúng với mọi dữ liệu đầu vào.
+C. Chương trình chắc chắn sai với dữ liệu ở vùng biên.
+D. Không cần dùng thêm phương pháp kiểm thử nào khác.
+Lời giải: Số bộ test là hữu hạn nên chỉ biết chương trình đúng với các bộ đã thử; lỗi có thể nằm ở các trường hợp chưa thử. Kiểm thử giúp phát hiện lỗi chứ không bảo đảm tìm ra hết lỗi.
+
+Câu 18. Chương trình nhập hai số nguyên a, b rồi in ra a / b. Khi người dùng nhập b = 0, chương trình dừng lại và báo lỗi ZeroDivisionError. Cách sửa nào sau đây hợp lí?
+A. Đổi phép chia / thành phép chia lấy phần nguyên //.
+B. Đổi int(input()) thành float(input()).
+C. Xoá lệnh print() trong chương trình.
+*D. Kiểm tra b != 0 trước khi chia; nếu b bằng 0 thì thông báo cho người dùng thay vì chia.
+Lời giải: ZeroDivisionError là lỗi chia cho 0. Phép // và việc đổi sang số thực vẫn chia cho 0 nên vẫn lỗi; xoá print không giải quyết được. Cần kiểm tra số chia khác 0 bằng lệnh if trước khi chia.
+
+Câu 19. Cho chương trình sau:
+```python
+t = 0
+for x in [5, 2, 8]:
+    t = t + x
+print(t)
+```
+Đặt điểm dừng tại lệnh `t = t + x` (chương trình dừng trước khi thực hiện lệnh này). Ở lần dừng thứ ba, giá trị của x và t là bao nhiêu?
+A. x = 8, t = 15
+*B. x = 8, t = 7
+C. x = 2, t = 7
+D. x = 8, t = 5
+Lời giải: Lần dừng 1: x = 5, t = 0 (sau đó t = 5). Lần dừng 2: x = 2, t = 5 (sau đó t = 7). Lần dừng 3: x = 8, t = 7 (sau đó t = 15). Chương trình in 15.
+
+Câu 20. Đoạn chương trình sau được viết để sắp xếp danh sách A theo thứ tự tăng dần nhưng có lỗi:
+```python
+A = [4, 3, 2, 1]
+for i in range(len(A) - 1):
+    j = i
+    while j > 0 and A[j] < A[j-1]:
+        A[j], A[j-1] = A[j-1], A[j]
+        j = j - 1
+print(A)
+```
+Chương trình in ra kết quả nào?
+A. [1, 2, 3, 4]
+B. [3, 4, 2, 1]
+*C. [2, 3, 4, 1]
+D. [4, 3, 2, 1]
+Lời giải: range(len(A) - 1) cho i = 0, 1, 2 nên phần tử cuối (chỉ số 3) không được xét. i = 0: không đổi. i = 1: được [3, 4, 2, 1]. i = 2: số 2 lùi về đầu, được [2, 3, 4, 1]. Số 1 ở cuối đứng yên. Sửa thành range(1, len(A)) sẽ được [1, 2, 3, 4].
+
+Câu 21. Theo quy định, điểm d từ 8 trở lên xếp loại Giỏi, từ 6.5 đến dưới 8 xếp loại Khá, còn lại là Chưa đạt khá. Chương trình sau có lỗi:
+```python
+d = float(input())
+if d > 8:
+    print("Giỏi")
+elif d >= 6.5:
+    print("Khá")
+else:
+    print("Chưa đạt khá")
+```
+Bộ dữ liệu test nào sau đây giúp phát hiện lỗi?
+*A. d = 8 (kết quả đúng: Giỏi)
+B. d = 9.5 (kết quả đúng: Giỏi)
+C. d = 7 (kết quả đúng: Khá)
+D. d = 3 (kết quả đúng: Chưa đạt khá)
+Lời giải: Với d = 8, điều kiện d > 8 sai, d >= 6.5 đúng nên chương trình in Khá thay vì Giỏi. Đây là lỗi ở vùng biên; sửa thành d >= 8. Các bộ còn lại chương trình in đúng.
+
+Câu 22. Chương trình sau được viết để in xâu s theo thứ tự ngược lại:
+```python
+s = "python"
+t = ""
+i = len(s) - 1
+while i > 0:
+    t = t + s[i]
+    i = i - 1
+print(t)
+```
+Chương trình in ra kết quả nào?
+A. nohtyp
+B. ohtyp
+C. python
+*D. nohty
+Lời giải: i chạy từ 5 xuống 1 (điều kiện i > 0 làm vòng lặp dừng khi i = 0), nên kí tự s[0] = "p" không được ghép. Kết quả "nohty" thiếu chữ p; sửa điều kiện thành i >= 0.
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+n = 5
+p = 1
+k = 1
+while k < n:
+    k = k + 1
+    p = p * k
+    print(k, p)
+```
+Dòng thứ ba được in ra là dòng nào?
+A. 3 6
+*B. 4 24
+C. 4 12
+D. 5 120
+Lời giải: Các dòng in lần lượt: "2 2", "3 6", "4 24", "5 120". Dòng thứ ba là "4 24".
+
+Câu 24. Cho chương trình sau:
+```python
+def tang(x):
+    x = x + 1
+    print("Trong hàm:", x)
+x = 5
+tang(x)
+print("Ngoài hàm:", x)
+```
+Chương trình in ra hai dòng nào?
+A. Trong hàm: 6 và Ngoài hàm: 6
+B. Trong hàm: 5 và Ngoài hàm: 5
+*C. Trong hàm: 6 và Ngoài hàm: 5
+D. Trong hàm: 6, sau đó báo lỗi NameError
+Lời giải: Biến x trong hàm là biến cục bộ (tham số), tăng lên 6 và được in trong hàm. Biến x bên ngoài hàm không bị thay đổi nên vẫn là 5. Các lệnh print in giá trị trung gian giúp thấy rõ điều này.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho chương trình sau, khi chạy người dùng nhập m = 6, n = 15:
+```python
+m = int(input())
+n = int(input())
+k = 0
+while m != n:
+    k = k + 1
+    print("Vòng lặp", k, ":", m, n)
+    if m < n:
+        n = n - m
+    else:
+        m = m - n
+print("Kết thúc vòng lặp:", m, n)
+```
+a) Dòng đầu tiên được in ra (sau phần nhập) là Vòng lặp 1 : 15 6 (S)
+b) Dòng thứ hai được in ra (sau phần nhập) là Vòng lặp 2 : 6 9 (Đ)
+c) Dòng cuối cùng được in ra là Kết thúc vòng lặp: 3 3 (Đ)
+d) Nếu xoá dòng `k = 0` thì chương trình dừng lại và báo lỗi NameError khi thực hiện lệnh `k = k + 1`. (Đ)
+Lời giải: a) Lệnh print in m trước rồi n: "Vòng lặp 1 : 6 15". b) Vòng 1: 6 < 15 nên n = 9; vòng 2 in "Vòng lặp 2 : 6 9". c) Tiếp theo n = 3, vòng 3 in "Vòng lặp 3 : 6 3", m = 3; khi m = n = 3 vòng lặp dừng, in "Kết thúc vòng lặp: 3 3". d) Khi chưa có k = 0, biểu thức k + 1 dùng tên k chưa được định nghĩa nên báo lỗi NameError.
+
+Câu 2. Cho chương trình sau:
+```python
+m = input()
+n = input()
+print(m + n)
+```
+a) Khi nhập 12 rồi nhập 5, chương trình in ra 125. (Đ)
+b) Với bộ test nhập 0 rồi nhập 0, chương trình in ra 0. (S)
+c) Chương trình có lỗi lôgic: chạy không bị dừng nhưng kết quả không phải tổng của hai số. (Đ)
+d) Sửa hai dòng đầu thành `m = int(input())` và `n = int(input())` thì khi nhập 12 rồi nhập 5 chương trình in ra 17. (Đ)
+Lời giải: a) input() trả về xâu nên m + n ghép hai xâu "12" và "5" thành "125". b) Ghép "0" với "0" được "00", không phải 0. c) Chương trình không báo lỗi ngoại lệ nhưng cho kết quả sai: đây là lỗi lôgic. d) Sau khi đổi sang số nguyên, 12 + 5 = 17.
+
+Câu 3. Cho chương trình sau:
+```python
+A = [2, 7, 4, 9]
+d = 0
+for x in A:
+    if x % 2 == 0:
+        d = d + 1
+print(d)
+```
+Đặt điểm dừng tại lệnh `if x % 2 == 0:` (chương trình dừng trước khi thực hiện lệnh này).
+a) Trong khi chạy, chương trình tạm dừng tại điểm dừng tất cả 4 lần. (Đ)
+b) Ở lần dừng thứ ba, x = 4 và d = 1. (Đ)
+c) Ở lần dừng thứ hai, d = 0. (S)
+d) Chương trình in ra 3. (S)
+Lời giải: Vòng lặp chạy 4 lần (mỗi phần tử một lần) nên dừng 4 lần. Lần 1: x = 2, d = 0 (sau đó d = 1). Lần 2: x = 7, d = 1. Lần 3: x = 4, d = 1 (sau đó d = 2). Lần 4: x = 9, d = 2. Chương trình in 2 (hai số chẵn là 2 và 4).
+
+Câu 4. Hàm dem_uoc(n) được viết để đếm số ước dương của số tự nhiên n (n ≥ 1), kể cả 1 và chính n:
+```python
+def dem_uoc(n):
+    d = 0
+    for k in range(1, n):
+        if n % k == 0:
+            d = d + 1
+    return d
+```
+a) Lời gọi dem_uoc(6) trả về 3. (Đ)
+b) Bộ dữ liệu test n = 1 cho kết quả đúng, không phát hiện được lỗi. (S)
+c) Với mọi bộ test n ≥ 2, hàm đều trả về kết quả ít hơn kết quả đúng 1 đơn vị. (Đ)
+d) Sửa thành `for k in range(1, n + 1):` thì dem_uoc(1) trả về 1. (Đ)
+Lời giải: a) range(1, 6) cho k = 1..5; các ước tìm được là 1, 2, 3 nên trả về 3 (đúng phải là 4 vì thiếu chính số 6). b) range(1, 1) rỗng nên dem_uoc(1) trả về 0, trong khi số 1 có 1 ước; bộ test biên này phát hiện được lỗi. c) Vòng lặp không bao giờ xét k = n, mà n luôn là ước của chính nó, nên kết quả luôn thiếu đúng 1. d) range(1, 2) cho k = 1, 1 % 1 == 0 nên trả về 1.
