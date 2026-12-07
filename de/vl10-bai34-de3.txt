@@ -1,0 +1,160 @@
+VẬT LÍ 10 - CHƯƠNG VII. BIẾN DẠNG CỦA VẬT RẮN. ÁP SUẤT CHẤT LỎNG - BÀI 34. KHỐI LƯỢNG RIÊNG. ÁP SUẤT CHẤT LỎNG - ĐỀ 3
+Đề kiểm tra theo cấu trúc thi tốt nghiệp THPT (biên soạn: thầy Lâm Thế Phong, THPT An Thới)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Kí hiệu của khối lượng riêng là ρ, đọc là
+A. "pi".
+*B. "rô".
+C. "nuy".
+D. "xích ma".
+
+Câu 2. Khối lượng riêng 2,7 g/cm³ bằng
+A. 27 kg/m³.
+B. 270 kg/m³.
+*C. 2 700 kg/m³.
+D. 27 000 kg/m³.
+
+Câu 3. Hai vật đặc có cùng thể tích, làm bằng hai chất khác nhau. Vật có khối lượng lớn hơn là vật
+*A. làm bằng chất có khối lượng riêng lớn hơn.
+B. làm bằng chất có khối lượng riêng nhỏ hơn.
+C. có hình dạng lớn hơn.
+D. đặt ở nơi có gia tốc trọng trường lớn hơn.
+
+Câu 4. Áp lực của một cuốn sách nằm yên trên mặt bàn nằm ngang có phương
+A. song song với mặt bàn.
+*B. vuông góc với mặt bàn.
+C. hợp với mặt bàn góc 45°.
+D. bất kì.
+
+Câu 5. Tác dụng của áp lực càng mạnh khi
+*A. áp lực càng lớn và diện tích bị ép càng nhỏ.
+B. áp lực càng nhỏ và diện tích bị ép càng lớn.
+C. áp lực càng lớn và diện tích bị ép càng lớn.
+D. áp lực càng nhỏ và diện tích bị ép càng nhỏ.
+
+Câu 6. 1 Pa bằng
+A. 1 N.m².
+*B. 1 N/m².
+C. 1 kg/m².
+D. 1 N/m.
+
+Câu 7. Nhấn chìm một bình cầu có nhiều lỗ nhỏ ở thành bình vào nước rồi đẩy pit-tông, thấy nước phun ra theo mọi phía. Thí nghiệm cho thấy
+A. chất lỏng chỉ gây áp suất lên đáy bình.
+*B. chất lỏng gây ra áp suất theo mọi hướng.
+C. chất lỏng không gây ra áp suất.
+D. chất lỏng chỉ gây áp suất theo phương thẳng đứng.
+
+Câu 8. Trong cùng một chất lỏng đứng yên, áp suất tại các điểm ở cùng một độ sâu
+A. càng gần thành bình càng lớn.
+B. càng xa thành bình càng lớn.
+*C. bằng nhau.
+D. phụ thuộc vào hình dạng bình.
+
+Câu 9. Trong công thức $p = p_a + \rho g h$, đại lượng $p_a$ là
+A. áp suất của chất lỏng tại đáy bình.
+*B. áp suất khí quyển trên mặt thoáng của chất lỏng.
+C. áp lực của chất lỏng lên đáy bình.
+D. khối lượng riêng của không khí.
+
+Câu 10. Ô tô bị lún bánh khi chạy trên đường lầy vì
+A. ô tô quá nhẹ.
+*B. diện tích tiếp xúc của bánh xe với mặt đường nhỏ nên áp suất lên mặt đường lớn.
+C. diện tích tiếp xúc của bánh xe với mặt đường lớn nên áp suất nhỏ.
+D. đường lầy không chịu áp lực.
+
+Câu 11. Một khối nước đá có khối lượng 0,9 kg và thể tích 1 000 cm³. Khối lượng riêng của nước đá là
+A. 0,9 kg/m³.
+B. 9 kg/m³.
+*C. 900 kg/m³.
+D. 9 000 kg/m³.
+
+Câu 12. Khối lượng riêng của đồng là 8 900 kg/m³. Khối lượng của một khối đồng đặc có thể tích 0,002 m³ là
+A. 4,45 kg.
+*B. 17,8 kg.
+C. 178 kg.
+D. 1,78 kg.
+
+Câu 13. Một thùng hàng khối lượng 120 kg đặt trên sàn nằm ngang, diện tích mặt tiếp xúc là 0,5 m²; lấy g = 10 m/s². Áp suất của thùng hàng lên sàn là
+A. 240 Pa.
+B. 600 Pa.
+*C. 2 400 Pa.
+D. 6 000 Pa.
+
+Câu 14. Một áp suất 4 000 Pa tác dụng đều lên một mặt có diện tích 0,05 m². Áp lực lên mặt đó là
+A. 80 000 N.
+*B. 200 N.
+C. 20 N.
+D. 2 000 N.
+
+Câu 15. Khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s². Áp suất do nước gây ra ở độ sâu 0,8 m là
+*A. 8 000 Pa.
+B. 800 Pa.
+C. 80 Pa.
+D. 80 000 Pa.
+
+Câu 16. Một điểm ở độ sâu 10 m trong hồ nước; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s²; áp suất khí quyển 1,0.10⁵ Pa. Áp suất toàn phần tại điểm đó là
+A. 1,0.10⁵ Pa.
+*B. 2,0.10⁵ Pa.
+C. 1,1.10⁵ Pa.
+D. 1,0.10⁶ Pa.
+
+Câu 17. Hai điểm trong nước đứng yên thuộc hai mặt phẳng nằm ngang cách nhau 40 cm. Lấy g = 9,8 m/s², khối lượng riêng của nước 1 000 kg/m³. Độ chênh lệch áp suất của nước giữa hai điểm là
+A. 392 Pa.
+*B. 3 920 Pa.
+C. 4 000 Pa.
+D. 39 200 Pa.
+
+Câu 18. Khối lượng riêng của thuỷ ngân là 13 500 kg/m³, của nước là 1 000 kg/m³. Ở cùng một độ sâu, áp suất do thuỷ ngân gây ra so với áp suất do nước gây ra
+A. nhỏ hơn 13,5 lần.
+B. bằng nhau.
+*C. lớn hơn 13,5 lần.
+D. lớn hơn 135 lần.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một khối hợp kim được làm từ 270 g nhôm (khối lượng riêng 2,7 g/cm³) và 89 g đồng (khối lượng riêng 8,9 g/cm³); coi thể tích hợp kim bằng tổng thể tích của nhôm và đồng.
+a) Thể tích của nhôm trong hợp kim là 100 cm³. (Đ)
+b) Thể tích của đồng trong hợp kim là 10 cm³. (Đ)
+c) Khối lượng riêng của hợp kim xấp xỉ 3,26 g/cm³. (Đ)
+d) Khối lượng riêng của hợp kim bằng trung bình cộng khối lượng riêng của nhôm và đồng, tức là 5,8 g/cm³. (S)
+Lời giải: ρ = (270 + 89) : (100 + 10) ≈ 3,26 g/cm³.
+
+Câu 2. Một thợ lặn ở độ sâu 15 m dưới mặt nước hồ; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s²; áp suất khí quyển 1,0.10⁵ Pa.
+a) Áp suất do nước gây ra ở độ sâu đó là 1,5.10⁵ Pa. (Đ)
+b) Áp suất toàn phần tác dụng lên thợ lặn là 2,5.10⁵ Pa. (Đ)
+c) Mặt kính của mặt nạ lặn có diện tích 0,02 m²; áp lực do áp suất toàn phần tác dụng lên mặt kính là 5 000 N. (Đ)
+d) Khi thợ lặn lên đến độ sâu 5 m thì áp suất toàn phần tác dụng lên thợ lặn giảm một nửa. (S)
+Lời giải: Ở độ sâu 5 m: p = 1,0.10⁵ + 0,5.10⁵ = 1,5.10⁵ Pa, không bằng một nửa của 2,5.10⁵ Pa.
+
+Câu 3. Một viên gạch đặc hình hộp chữ nhật có kích thước 20 cm × 10 cm × 5 cm, khối lượng 1,6 kg, đặt trên sàn nằm ngang; lấy g = 10 m/s².
+a) Khối lượng riêng của gạch là 1 600 kg/m³. (Đ)
+b) Khi đặt mặt 20 cm × 10 cm xuống sàn, áp suất của viên gạch lên sàn là 800 Pa. (Đ)
+c) Khi đặt mặt 10 cm × 5 cm xuống sàn, áp suất của viên gạch lên sàn là 3 200 Pa. (Đ)
+d) Áp lực của viên gạch lên sàn trong các cách đặt khác nhau là khác nhau. (S)
+
+Câu 4. Một bình hình trụ có diện tích đáy 20 cm², chứa nước cao 30 cm; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s² (không tính áp suất khí quyển).
+a) Áp suất do nước gây ra ở đáy bình là 3 000 Pa. (Đ)
+b) Áp lực của nước lên đáy bình có độ lớn 6 N. (Đ)
+c) Khối lượng nước trong bình là 0,6 kg. (Đ)
+d) Đổ thêm nước cho mực nước cao 45 cm thì áp suất do nước gây ra ở đáy bình tăng thêm 4 500 Pa. (S)
+Lời giải: Δp = 1 000 . 10 . 0,15 = 1 500 Pa.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một khối đá đặc có thể tích 0,5 m³, khối lượng riêng 2 600 kg/m³. Khối lượng của khối đá là bao nhiêu tấn?
+Đáp án: 1,3|1.3
+
+Câu 2. Một vật khối lượng 2 kg nằm trên mặt bàn nằm ngang, diện tích mặt tiếp xúc là 40 cm²; lấy g = 10 m/s². Áp suất của vật lên mặt bàn là bao nhiêu Pa?
+Đáp án: 5000
+
+Câu 3. Một giếng có mực nước sâu 4 m; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s². Áp suất do nước gây ra ở đáy giếng là bao nhiêu kPa?
+Đáp án: 40
+
+Câu 4. Khối lượng riêng của dầu là 800 kg/m³; lấy g = 10 m/s². Áp suất do dầu gây ra ở độ sâu 1,5 m là bao nhiêu kPa?
+Đáp án: 12
+
+Câu 5. Áp suất toàn phần ở đáy một bể nước là 1,3.10⁵ Pa; áp suất khí quyển 1,0.10⁵ Pa; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s². Độ sâu của nước trong bể là bao nhiêu mét?
+Đáp án: 3
+
+Câu 6. Dùng búa đóng một cây đinh, lực của mũi đinh ép vuông góc lên mặt gỗ là 20 N; diện tích mũi đinh là 0,1 mm². Áp suất của mũi đinh lên mặt gỗ là bao nhiêu MPa?
+Đáp án: 200
+Lời giải: p = 20 : (0,1.10⁻⁶) = 2.10⁸ Pa = 200 MPa.

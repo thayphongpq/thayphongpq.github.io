@@ -1,0 +1,161 @@
+VẬT LÍ 10 - CHƯƠNG VII. BIẾN DẠNG CỦA VẬT RẮN. ÁP SUẤT CHẤT LỎNG - BÀI 34. KHỐI LƯỢNG RIÊNG. ÁP SUẤT CHẤT LỎNG - ĐỀ 1
+Đề kiểm tra theo cấu trúc thi tốt nghiệp THPT (biên soạn: thầy Lâm Thế Phong, THPT An Thới)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khối lượng riêng của một chất là
+*A. khối lượng của một đơn vị thể tích chất đó.
+B. trọng lượng của một đơn vị thể tích chất đó.
+C. thể tích của một đơn vị khối lượng chất đó.
+D. khối lượng của vật làm bằng chất đó.
+
+Câu 2. Công thức tính khối lượng riêng là
+A. $\rho = m.V$.
+*B. $\rho = \dfrac{m}{V}$.
+C. $\rho = \dfrac{V}{m}$.
+D. $\rho = \dfrac{m}{g.V}$.
+
+Câu 3. Trong hệ SI, đơn vị của khối lượng riêng là
+A. N/m³.
+B. kg/m².
+*C. kg/m³.
+D. g/cm².
+
+Câu 4. 1 g/cm³ bằng
+A. 1 kg/m³.
+B. 10 kg/m³.
+C. 100 kg/m³.
+*D. 1 000 kg/m³.
+
+Câu 5. Áp lực là
+*A. lực ép có phương vuông góc với mặt bị ép.
+B. lực có phương song song với mặt bị ép.
+C. lực kéo vật chuyển động trên mặt bị ép.
+D. lực ma sát giữa vật và mặt bị ép.
+
+Câu 6. Công thức tính áp suất là
+A. $p = F_N.S$.
+*B. $p = \dfrac{F_N}{S}$.
+C. $p = \dfrac{S}{F_N}$.
+D. $p = \dfrac{F_N}{S^2}$.
+
+Câu 7. Đơn vị của áp suất là
+A. N.
+B. N.m.
+*C. Pa (1 Pa = 1 N/m²).
+D. kg/m³.
+
+Câu 8. Một điểm nằm ở độ sâu h trong chất lỏng đứng yên có khối lượng riêng ρ; áp suất khí quyển trên mặt thoáng là $p_a$. Áp suất tại điểm đó là
+A. $p = \rho g h$.
+*B. $p = p_a + \rho g h$.
+C. $p = p_a - \rho g h$.
+D. $p = \dfrac{p_a}{\rho g h}$.
+
+Câu 9. Chất lỏng gây ra áp suất
+A. chỉ lên đáy bình.
+B. chỉ lên thành bình.
+C. chỉ theo phương thẳng đứng từ trên xuống.
+*D. theo mọi hướng, lên đáy bình, thành bình và các vật ở trong lòng nó.
+
+Câu 10. Áp suất do chất lỏng đứng yên gây ra tại một điểm phụ thuộc vào
+A. thể tích chất lỏng trong bình.
+B. diện tích đáy bình.
+C. hình dạng của bình.
+*D. khối lượng riêng của chất lỏng và độ sâu của điểm đó.
+
+Câu 11. Xe tăng nặng hơn ô tô nhiều lần nhưng vẫn chạy được trên đất bùn, còn ô tô lại bị lún bánh, vì
+A. xe tăng có động cơ mạnh hơn.
+*B. xích của xe tăng có diện tích tiếp xúc với mặt đất lớn, nên áp suất lên mặt đất nhỏ.
+C. áp lực của xe tăng lên mặt đất nhỏ hơn của ô tô.
+D. ô tô chạy nhanh hơn xe tăng.
+
+Câu 12. Một vật đặc có khối lượng 5,4 kg và thể tích 2 dm³. Khối lượng riêng của chất làm vật là
+A. 2,7 kg/m³.
+B. 10,8 kg/m³.
+*C. 2 700 kg/m³.
+D. 270 kg/m³.
+
+Câu 13. Khối lượng của 0,5 m³ dầu có khối lượng riêng 800 kg/m³ là
+A. 1 600 kg.
+*B. 400 kg.
+C. 800 kg.
+D. 40 kg.
+
+Câu 14. Một cái hộp khối lượng 40 kg đặt trên sàn nằm ngang, diện tích mặt tiếp xúc là 0,2 m²; lấy g = 10 m/s². Áp suất của hộp lên sàn là
+A. 200 Pa.
+B. 80 Pa.
+*C. 2 000 Pa.
+D. 8 000 Pa.
+
+Câu 15. Lấy g = 10 m/s², khối lượng riêng của nước 1 000 kg/m³. Áp suất do nước gây ra ở độ sâu 5 m là
+A. 5.10² Pa.
+B. 5.10³ Pa.
+*C. 5.10⁴ Pa.
+D. 5.10⁵ Pa.
+
+Câu 16. Hai điểm trong nước đứng yên nằm trên cùng một đường thẳng đứng, cách nhau 30 cm. Lấy g = 9,8 m/s², khối lượng riêng của nước 1 000 kg/m³. Độ chênh lệch áp suất giữa hai điểm là
+A. 294 Pa.
+*B. 2 940 Pa.
+C. 29 400 Pa.
+D. 3 000 Pa.
+
+Câu 17. Người thợ lặn muốn lặn sâu dưới biển phải mặc bộ áo lặn chuyên dụng vì
+A. càng xuống sâu nước càng lạnh.
+*B. càng xuống sâu, áp suất của nước tác dụng lên cơ thể càng lớn.
+C. càng xuống sâu, khối lượng riêng của nước càng nhỏ.
+D. ở dưới sâu không có áp suất.
+
+Câu 18. Lưỡi dao, lưỡi kéo thường được mài sắc để
+A. tăng áp lực lên vật cần cắt.
+*B. giảm diện tích bị ép, làm tăng áp suất lên vật cần cắt.
+C. tăng diện tích bị ép, làm giảm áp suất.
+D. giảm khối lượng của dao, kéo.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một người khối lượng 60 kg đứng trên sàn nhà nằm ngang; diện tích tiếp xúc của mỗi bàn chân với sàn là 0,02 m²; lấy g = 10 m/s².
+a) Áp lực của người lên sàn có độ lớn 600 N. (Đ)
+b) Khi người đứng cả hai chân, áp suất của người lên sàn là 15 000 Pa. (Đ)
+c) Khi người đứng một chân, áp suất của người lên sàn là 30 000 Pa. (Đ)
+d) Khi người đứng một chân, áp lực của người lên sàn tăng gấp đôi. (S)
+Lời giải: Áp lực vẫn bằng trọng lượng 600 N; chỉ diện tích bị ép giảm nên áp suất tăng.
+
+Câu 2. Một khối gỗ đặc hình hộp chữ nhật có kích thước 0,2 m × 0,1 m × 0,05 m, khối lượng 0,6 kg, đặt trên mặt bàn nằm ngang; lấy g = 10 m/s².
+a) Thể tích của khối gỗ là 1 dm³. (Đ)
+b) Khối lượng riêng của gỗ là 600 kg/m³. (Đ)
+c) Khi đặt mặt có kích thước 0,2 m × 0,1 m xuống bàn, áp suất của khối gỗ lên bàn là 300 Pa. (Đ)
+d) Khi đặt mặt có kích thước 0,1 m × 0,05 m xuống bàn, áp suất của khối gỗ lên bàn là 1 500 Pa. (S)
+Lời giải: p = 6 : 0,005 = 1 200 Pa.
+
+Câu 3. Một bể nước sâu 2 m; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s²; áp suất khí quyển trên mặt nước là 1,0.10⁵ Pa.
+a) Áp suất do cột nước gây ra ở đáy bể là 2.10⁴ Pa. (Đ)
+b) Áp suất toàn phần ở đáy bể là 1,2.10⁵ Pa. (Đ)
+c) Áp suất do nước gây ra tại điểm cách đáy bể 0,5 m là 5 000 Pa. (S)
+d) Áp suất do nước gây ra lên thành bể tại điểm có độ sâu 1 m là 10⁴ Pa. (Đ)
+Lời giải: Điểm cách đáy 0,5 m ở độ sâu 1,5 m: p = 1 000 . 10 . 1,5 = 15 000 Pa.
+
+Câu 4. Một khối lập phương cạnh 0,2 m chìm hoàn toàn trong nước, mặt trên nằm ngang và cách mặt nước 0,1 m; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s².
+a) Mặt dưới của khối lập phương ở độ sâu 0,3 m. (Đ)
+b) Độ chênh lệch áp suất của nước giữa mặt dưới và mặt trên của khối là 2 000 Pa. (Đ)
+c) Hợp lực do chênh lệch áp suất này tác dụng lên khối có độ lớn 80 N. (Đ)
+d) Hợp lực đó có hướng thẳng đứng xuống dưới. (S)
+Lời giải: F = Δp.S = 2 000 . 0,04 = 80 N, hướng thẳng đứng lên trên (lực đẩy Archimedes).
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một vật đặc có khối lượng 1,56 kg và thể tích 200 cm³. Khối lượng riêng của chất làm vật là bao nhiêu g/cm³?
+Đáp án: 7,8|7.8
+
+Câu 2. Một thùng hàng khối lượng 30 kg đặt trên sàn nằm ngang, diện tích mặt tiếp xúc là 0,25 m²; lấy g = 10 m/s². Áp suất của thùng hàng lên sàn là bao nhiêu Pa?
+Đáp án: 1200
+
+Câu 3. Khối lượng riêng của nước biển là 1 030 kg/m³; lấy g = 10 m/s². Áp suất do nước biển gây ra ở độ sâu 10 m là bao nhiêu kPa?
+Đáp án: 103
+
+Câu 4. Một cái tủ khối lượng 80 kg có 4 chân, diện tích tiếp xúc của mỗi chân với sàn nằm ngang là 5 cm²; lấy g = 10 m/s². Áp suất của tủ lên sàn là bao nhiêu kPa?
+Đáp án: 400
+Lời giải: p = 800 : (4 . 5.10⁻⁴) = 4.10⁵ Pa = 400 kPa.
+
+Câu 5. Trong một bể nước đứng yên, điểm A ở độ sâu 1,2 m, điểm B ở độ sâu 0,4 m; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s². Độ chênh lệch áp suất giữa A và B là bao nhiêu Pa?
+Đáp án: 8000
+
+Câu 6. Một thùng đựng dầu có khối lượng riêng 800 kg/m³; áp suất do dầu gây ra ở đáy thùng là 4 000 Pa; lấy g = 10 m/s². Chiều cao cột dầu trong thùng là bao nhiêu xentimét?
+Đáp án: 50
