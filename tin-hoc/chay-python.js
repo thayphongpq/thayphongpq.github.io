@@ -107,5 +107,14 @@
       hangDoi = lan;
     });
   }
-  document.querySelectorAll(".py").forEach(ganKhung);
+  function ganHet() {
+    document.querySelectorAll(".py").forEach(function (k) {
+      if (k.getAttribute("data-da-gan")) return;
+      k.setAttribute("data-da-gan", "1");
+      ganKhung(k);
+    });
+  }
+  ganHet();
+  // Trang dựng ô Python muộn (bài giảng trình chiếu) gọi lại hàm này.
+  window.chayPythonGanLai = ganHet;
 })();
