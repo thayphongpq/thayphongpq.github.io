@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, so với một bài tập lập trình thông thường, phần mềm ứng dụng có đặc điểm gì?
+A. Chỉ dài vài chục câu lệnh và do một người làm ra
+*B. Có thể lên tới hàng vạn, hàng triệu dòng lệnh và nói chung do nhiều người thực hiện
+C. Không cần viết câu lệnh nào
+D. Luôn do một lập trình viên làm trong một ngày
+Lời giải: Kết quả của một bài tập lập trình thông thường chỉ dài vài chục câu lệnh và thường do một người làm ra, còn phần mềm ứng dụng có thể lên tới hàng vạn, hàng triệu dòng lệnh và nói chung do nhiều người thực hiện.
+
+Câu 2. Theo SGK, ở công đoạn phân tích hệ thống, chuyên viên phân tích dựa trên các tài liệu điều tra khảo sát để tạo ra
+A. các đoạn mã thực hiện chức năng
+B. bản cài đặt phần mềm trên máy khách hàng
+*C. tài liệu mô tả đầy đủ yêu cầu của phần mềm
+D. tài liệu hướng dẫn sử dụng cho người dùng
+Lời giải: Phân tích hệ thống: dựa trên các tài liệu điều tra khảo sát, chuyên viên phân tích sẽ tạo ra tài liệu mô tả đầy đủ yêu cầu của phần mềm.
+
+Câu 3. Theo SGK, ở công đoạn thiết kế hệ thống, chuyên viên thiết kế đưa ra
+*A. thiết kế tổng thể, thiết kế dữ liệu, thiết kế chức năng và có thể cả giao diện chi tiết
+B. hồ sơ yêu cầu sau khi tiếp xúc với khách hàng
+C. danh sách lỗi phát hiện được khi chạy thử chương trình
+D. bản kế hoạch tài chính của dự án
+Lời giải: Thiết kế hệ thống: chuyên viên thiết kế đưa ra thiết kế tổng thể, thiết kế dữ liệu và thiết kế chức năng và có thể cả giao diện chi tiết.
+
+Câu 4. Theo SGK, thông thường những người thiết kế hệ thống đồng thời là những người
+A. kiểm thử phần mềm
+B. cài đặt phần mềm cho khách hàng
+C. viết tài liệu quảng cáo phần mềm
+*D. phân tích hệ thống
+Lời giải: SGK viết: thông thường, những người thiết kế đồng thời là những người phân tích hệ thống.
+
+Câu 5. Công việc nào sau đây KHÔNG thuộc các công việc cơ bản để sản xuất một phần mềm theo SGK?
+A. Kiểm thử
+B. Phân tích hệ thống
+C. Điều tra khảo sát
+*D. Sản xuất linh kiện điện tử cho máy tính
+Lời giải: Các công việc cơ bản sản xuất phần mềm gồm điều tra khảo sát, phân tích hệ thống, thiết kế hệ thống, lập trình, kiểm thử, chuyển giao, bảo trì. Sản xuất linh kiện điện tử là việc sản xuất phần cứng.
+
+Câu 6. Nhận định nào sau đây đúng về lập trình trong phát triển phần mềm theo SGK?
+A. Lập trình là toàn bộ công việc phát triển phần mềm
+B. Lập trình không có vai trò gì trong phát triển phần mềm
+*C. Lập trình chỉ là một hoạt động trong phát triển phần mềm
+D. Lập trình được thực hiện trước công đoạn điều tra khảo sát
+Lời giải: Tất cả các công việc và hoạt động (khảo sát, phân tích, thiết kế, lập trình, kiểm thử, chuyển giao, bảo trì, quản trị dự án) được gọi chung là phát triển phần mềm mà lập trình chỉ là một hoạt động trong đó.
+
+Câu 7. Theo SGK, những người tham gia vào các công việc và hoạt động phát triển phần mềm đều được gọi là người phát triển phần mềm, tiếng Anh là
+A. Software Tester
+B. Web Designer
+C. Graphic Designer
+*D. Software Developer
+Lời giải: Những người tham gia vào các công việc và hoạt động phát triển phần mềm đều được gọi là người phát triển phần mềm (Software Developer).
+
+Câu 8. Trang nào sau đây được SGK nêu là trang chuyên về tuyển dụng, nơi có thể tìm cơ hội việc làm phát triển phần mềm?
+A. Photoshop
+*B. TopDev
+C. Scribus
+D. Python
+Lời giải: SGK nêu các trang chuyên về tuyển dụng như TopDev, Vietnamworks, LinkedIn.
+
+Câu 9. Theo SGK, ba hoạt động chính trong phát triển phần mềm là: lập trình; các hoạt động khác đảm bảo cho lập trình như phân tích, thiết kế, kiểm thử, bảo trì,…; và
+A. bán phần mềm
+B. sản xuất máy tính
+C. thiết kế đồ hoạ
+*D. quản trị dự án phát triển phần mềm
+Lời giải: Ba hoạt động chính trong phát triển phần mềm là: lập trình; các hoạt động khác đảm bảo cho lập trình (phân tích, thiết kế, kiểm thử, bảo trì,…); quản trị dự án phát triển phần mềm.
+
+Câu 10. Theo SGK, khởi đầu, lập trình viên chỉ cần có
+*A. các hiểu biết cơ bản về một ngôn ngữ lập trình phù hợp để phụ trách những đoạn mã ngắn, đơn giản theo thiết kế
+B. bằng tiến sĩ về khoa học máy tính
+C. kinh nghiệm quản trị nhiều dự án lớn
+D. nhiều năm kinh nghiệm thiết kế đồ hoạ
+Lời giải: Khởi đầu, lập trình viên chỉ cần có các hiểu biết cơ bản về một ngôn ngữ lập trình phù hợp để có thể bắt đầu phụ trách những đoạn mã ngắn, đơn giản theo thiết kế sau một khoá đào tạo cơ bản.
+
+Câu 11. Theo SGK, ở cấp độ cao hơn, lập trình viên được trang bị thêm các kiến thức về
+A. kế toán, tài chính, ngân hàng
+*B. thuật toán, cấu trúc dữ liệu, trí tuệ nhân tạo, mật mã
+C. hội hoạ, âm nhạc, điêu khắc
+D. luật lao động, quản lí nhân sự
+Lời giải: Ở cấp độ cao hơn, lập trình viên được trang bị thêm các kiến thức về thuật toán, cấu trúc dữ liệu, trí tuệ nhân tạo, mật mã,… để viết các chương trình phức tạp.
+
+Câu 12. Theo SGK, tố chất nào sau đây cần thiết đối với lập trình viên?
+A. Có giọng hát hay
+B. Có năng khiếu thể thao
+*C. Có đức tính cẩn thận, tỉ mỉ và làm chủ được môi trường lập trình
+D. Có khả năng vẽ tranh sơn dầu
+Lời giải: Hiểu biết thuật toán, cấu trúc dữ liệu, có kiến thức về khoa học máy tính, có đức tính cẩn thận, tỉ mỉ, làm chủ được môi trường lập trình là các tố chất cần thiết đối với lập trình viên.
+
+Câu 13. Theo SGK, người quản trị dự án phần mềm cần có những yêu cầu nào?
+*A. Có tầm nhìn, hiểu biết về quy trình làm phần mềm, hiểu biết xu hướng công nghệ, có khả năng tổ chức, lập kế hoạch, điều phối nguồn lực, tổ chức giám sát
+B. Chỉ cần gõ phím nhanh
+C. Chỉ cần biết sử dụng phần mềm soạn thảo văn bản
+D. Chỉ cần làm chủ một ngôn ngữ lập trình
+Lời giải: Người quản trị dự án cần có tầm nhìn, hiểu biết về quy trình làm phần mềm, hiểu biết xu hướng công nghệ, có khả năng tổ chức, lập kế hoạch, điều phối các nguồn lực, tổ chức giám sát.
+
+Câu 14. Theo SGK, điều gì sẽ là một lợi thế cho người quản trị dự án phần mềm?
+A. Chưa từng làm việc trong ngành phần mềm
+*B. Đã từng trải qua công việc lập trình hay phân tích và thiết kế hệ thống
+C. Chỉ làm việc một mình
+D. Không quan tâm đến xu hướng công nghệ
+Lời giải: SGK viết: nếu đã từng trải qua công việc lập trình hay phân tích và thiết kế hệ thống thì đây sẽ là một lợi thế cho người quản trị dự án.
+
+Câu 15. Theo SGK, đối với các dự án phần mềm lớn, hoạt động quản trị dự án đóng vai trò
+A. không đáng kể
+B. chỉ mang tính hình thức
+*C. cốt yếu cho sự thành công của dự án
+D. có thể bỏ qua nếu lập trình viên giỏi
+Lời giải: Đối với các dự án phần mềm lớn, hoạt động quản trị dự án đóng vai trò cốt yếu cho sự thành công của dự án phần mềm.
+
+Câu 16. Theo SGK, việc xây dựng các phần mềm trò chơi trên máy tính thuộc lĩnh vực công việc nào?
+A. Phát triển giao diện người dùng
+B. Lập trình trí tuệ nhân tạo
+C. Phát triển ứng dụng di động
+*D. Phát triển games
+Lời giải: Phát triển games: xây dựng các phần mềm trò chơi trên máy tính.
+
+Câu 17. Theo SGK, lĩnh vực viết các chương trình có thể bắt chước các hành động của con người, có khả năng học và cải thiện kết quả hành động là
+*A. lập trình trí tuệ nhân tạo/máy học
+B. phát triển games
+C. phát triển giao diện người dùng
+D. lập trình ứng dụng văn phòng
+Lời giải: Lập trình trí tuệ nhân tạo/máy học: các chương trình có thể bắt chước các hành động của con người, có khả năng học và cải thiện kết quả hành động.
+
+Câu 18. Một nhóm lập trình viên viết ứng dụng đặt lịch khám bệnh chạy trên điện thoại di động và máy tính bảng. Theo SGK, công việc này thuộc lĩnh vực nào?
+A. Phát triển games
+*B. Phát triển ứng dụng di động
+C. Lập trình trí tuệ nhân tạo/máy học
+D. Phát triển giao diện người dùng cho máy tính để bàn
+Lời giải: Phát triển ứng dụng di động: viết các ứng dụng cho điện thoại di động, máy tính bảng và các thiết bị di động khác.
+
+Câu 19. Theo SGK, trong bối cảnh cách mạng công nghiệp lần thứ tư, sự phát triển mạnh mẽ các ứng dụng của những công nghệ nào đang mở ra những cơ hội nghề nghiệp lớn lao cho người phát triển phần mềm?
+A. Máy hơi nước, điện năng
+B. Máy đánh chữ, máy in sắp chữ
+*C. AI, IoT, điện toán đám mây, chuỗi khối
+D. Đĩa mềm, băng từ
+Lời giải: Trong bối cảnh cách mạng công nghiệp lần thứ tư, với sự phát triển mạnh mẽ các ứng dụng của AI, IoT, điện toán đám mây, chuỗi khối (BlockChain),… những cơ hội nghề nghiệp lớn lao đang không ngừng mở ra cho người phát triển phần mềm.
+
+Câu 20. Theo SGK, người muốn tham gia phát triển phần mềm có thể tìm kiếm cơ hội tại các hội chợ việc làm do các tập đoàn công nghệ nào tổ chức?
+*A. FPT, Viettel, VNPT
+B. Adobe, Corel
+C. LinkedIn, Vietnamworks
+D. GIMP, Scribus
+Lời giải: SGK nêu các hội chợ việc làm do các tỉnh, thành phố, các công ty, tập đoàn công nghệ như FPT, Viettel, VNPT,… hay các trường đại học tổ chức.
+
+Câu 21. Theo SGK, ở Việt Nam, phát triển phần mềm luôn là công việc được đánh giá cao trong lĩnh vực kĩ thuật, công nghệ cũng như các lĩnh vực liên quan tới
+A. nông nghiệp truyền thống
+*B. STEM
+C. du lịch lữ hành
+D. thời trang
+Lời giải: Ở Việt Nam, phát triển phần mềm luôn là công việc được đánh giá cao trong lĩnh vực kĩ thuật, công nghệ cũng như các lĩnh vực liên quan tới STEM.
+
+Câu 22. Một nhóm chạy thử phần mềm quản lí điểm: khi nhập điểm 11 vào ô điểm thang 10, phần mềm vẫn chấp nhận. Nhóm ghi lại để sửa trước khi giao cho nhà trường. Việc nhóm đang làm thuộc công đoạn nào?
+A. Điều tra khảo sát
+B. Thiết kế hệ thống
+*C. Kiểm thử
+D. Bảo trì
+Lời giải: Kiểm thử là phát hiện để loại bỏ các lỗi cũng như các bất hợp lí trong sử dụng chương trình, kiểm tra kết quả thực hiện theo chức năng đã thiết kế. Việc này làm trước khi giao phần mềm nên chưa phải bảo trì.
+
+Câu 23. Trong một nhóm làm phần mềm, chị Mai lập kế hoạch, phân công nhân sự, quản lí kinh phí, phương tiện và kiểm soát chất lượng để dự án thành công. Chị Mai đảm nhận hoạt động nào?
+A. Lập trình
+B. Kiểm thử
+C. Điều tra khảo sát
+*D. Quản trị dự án phần mềm
+Lời giải: Quản trị dự án phần mềm bao gồm lập kế hoạch, điều phối nhân sự, tài chính, phương tiện, kiểm soát chất lượng để đảm bảo thành công của dự án.
+
+Câu 24. Bạn Huy là một lập trình viên mới vào nghề. Theo SGK, ngoài việc lập trình, Huy có thể tham gia thêm công đoạn nào?
+*A. Kiểm thử phần mềm
+B. Chủ trì quản trị một dự án phần mềm lớn
+C. Thiết lập kiến trúc tổng thể của phần mềm
+D. Điều phối tài chính của dự án
+Lời giải: Với kiến thức và kĩ năng có được, ngoài việc lập trình, lập trình viên có thể tham gia một số công đoạn khác như kiểm thử, chuyển giao hay bảo trì phần mềm.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm làm phần mềm quản lí thư viện cho một trường học.
+a) Đầu tiên nhóm tiếp xúc với nhà trường, tìm hiểu yêu cầu nghiệp vụ và xây dựng hồ sơ yêu cầu; đây là công đoạn điều tra khảo sát. (Đ)
+b) Các lập trình viên dựa vào tài liệu thiết kế để tạo cơ sở dữ liệu nếu cần và viết các đoạn mã thực hiện các chức năng. (Đ)
+c) Công đoạn thiết kế hệ thống được thực hiện trước công đoạn phân tích hệ thống. (S)
+d) Việc cài đặt phần mềm, khởi tạo dữ liệu và hướng dẫn thủ thư sử dụng thuộc công đoạn kiểm thử. (S)
+Lời giải: Thứ tự: điều tra khảo sát → phân tích hệ thống → thiết kế hệ thống (dựa vào tài liệu phân tích) → lập trình (dựa vào tài liệu thiết kế) → kiểm thử → chuyển giao → bảo trì. Cài đặt, khởi tạo dữ liệu, hướng dẫn sử dụng là công đoạn chuyển giao.
+
+Câu 2. Xét các nhận định về bảo trì và quản trị dự án phần mềm theo SGK.
+a) Phần mềm khi mới đưa vào vận hành có thể còn sai sót hoặc chưa đáp ứng đầy đủ yêu cầu của người dùng. (Đ)
+b) Bảo trì chỉ nhằm sửa lỗi, không bao gồm việc nâng cấp tính năng và giao diện. (S)
+c) Công việc bảo trì có thể là một vòng phát triển mới, liên quan tới tất cả các công việc sản xuất phần mềm. (Đ)
+d) Quản trị dự án chỉ được thực hiện ở cuối cùng, sau khi đã chuyển giao phần mềm. (S)
+Lời giải: Bảo trì nhằm khắc phục triệt để các lỗi, nâng cấp cả về tính năng và giao diện; có thể là một vòng phát triển mới. Quản trị dự án có tính bao trùm lên toàn bộ các công việc, xuyên suốt quá trình hình thành, triển khai và kết thúc dự án.
+
+Câu 3. Xét các nhận định về kĩ sư phần mềm và lập trình viên theo SGK.
+a) Khái niệm kĩ sư phần mềm thường để chỉ những người tổ chức làm phần mềm. (Đ)
+b) Sự khác biệt giữa kĩ sư phần mềm và lập trình viên tương tự như giữa kiến trúc sư và thợ xây trong xây dựng công trình. (Đ)
+c) Kĩ sư phần mềm bắt buộc phải tự tay lập trình tất cả các chức năng của phần mềm. (S)
+d) Để viết một phần mềm kế toán, chuyên viên phân tích không cần hiểu nghiệp vụ kế toán. (S)
+Lời giải: Kĩ sư phần mềm là người tổ chức làm phần mềm, phụ trách phân tích, thiết kế hay quản trị dự án; họ không nhất thiết phải lập trình nhưng hiểu biết về lập trình rất quan trọng. Người phân tích, thiết kế phải có khả năng nắm bắt công việc trong lĩnh vực ứng dụng: để viết phần mềm kế toán thì phải hiểu nghề như một kế toán giỏi.
+
+Câu 4. Xét các nhận định về học tập và nhu cầu nhân lực phát triển phần mềm theo SGK.
+a) Nhu cầu nhân lực phát triển phần mềm chiếm tỉ lệ cao nhất trong nhu cầu tuyển dụng ngành Công nghệ thông tin. (Đ)
+b) Muốn tham gia phát triển phần mềm ở vị trí kĩ sư phần mềm, em cần theo học bậc đại học về tin học hay công nghệ thông tin. (Đ)
+c) Chỉ có thể học phát triển phần mềm tại các trường đại học. (S)
+d) Nhu cầu nhân lực phát triển phần mềm cố định, không thay đổi theo sự phát triển của khoa học và công nghệ. (S)
+Lời giải: Có thể theo học phát triển phần mềm tại các trung tâm, trường nghề, công ty, tập đoàn, nhà trường; vị trí kĩ sư phần mềm cần học đại học về tin học hay công nghệ thông tin. Nhu cầu nhân lực phát triển phần mềm chiếm tỉ lệ cao nhất trong tuyển dụng ngành Công nghệ thông tin, thường xuyên thay đổi và không ngừng tăng cao cùng với sự phát triển ứng dụng khoa học và công nghệ.

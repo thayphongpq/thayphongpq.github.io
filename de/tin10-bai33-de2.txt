@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo khung ghi nhớ của SGK, thiết kế đồ hoạ là sáng tạo các thông điệp truyền thông kết hợp giữa
+A. âm thanh, nhạc nền, lời thoại
+*B. hình ảnh, kiểu chữ, màu sắc
+C. dữ liệu, thuật toán, chương trình
+D. phần cứng, phần mềm, mạng máy tính
+Lời giải: Khung ghi nhớ: thiết kế đồ hoạ là sáng tạo các thông điệp truyền thông kết hợp giữa hình ảnh, kiểu chữ, màu sắc để truyền tải thông tin đến người xem.
+
+Câu 2. Sản phẩm nào sau đây là một ấn phẩm của thiết kế đồ hoạ theo SGK?
+A. Một bài hát được thu âm
+B. Một chương trình Python tính tổng hai số
+*C. Bìa của một cuốn tạp chí
+D. Một tệp số liệu điểm của lớp
+Lời giải: Các ấn phẩm của thiết kế đồ hoạ gồm tấm thiếp, tờ rơi, logo, biển hiệu, áp phích, tài liệu quảng cáo hay giới thiệu sản phẩm, bìa sách, bìa tạp chí,…
+
+Câu 3. Theo SGK, nghề thiết kế đồ hoạ đã có từ thời xa xưa, ban đầu nhằm mục đích
+*A. truyền tin hoặc ghi nhớ
+B. bán hàng trực tuyến
+C. điều khiển máy móc
+D. lập trình máy tính
+Lời giải: Nghề thiết kế đồ hoạ đã có từ thời xa xưa, ban đầu nhằm mục đích truyền tin hoặc ghi nhớ.
+
+Câu 4. Theo SGK, nhờ đâu mà ngày nay thiết kế đồ hoạ đã trở thành một nghề phổ biến, dễ tiếp cận hơn với nhiều người?
+A. Nhờ giá giấy in rẻ hơn
+B. Nhờ có nhiều cuộc thi vẽ tranh
+C. Nhờ có nhiều bảo tàng mĩ thuật
+*D. Nhờ máy tính và các phần mềm đồ hoạ
+Lời giải: Ngày nay, nhờ máy tính và các phần mềm đồ hoạ, thiết kế đồ hoạ đã trở thành một nghề phổ biến, dễ tiếp cận hơn với nhiều người.
+
+Câu 5. Theo SGK, cùng với sự phát triển của xã hội loài người, thiết kế đồ hoạ đã trở thành
+*A. một lĩnh vực nghệ thuật ứng dụng nhằm mục đích trang trí, làm đẹp
+B. một môn thể thao
+C. một loại thiết bị phần cứng
+D. một ngôn ngữ lập trình
+Lời giải: Thiết kế đồ hoạ đã trở thành một lĩnh vực nghệ thuật ứng dụng nhằm mục đích trang trí, làm đẹp không thể thiếu trong đời sống tinh thần của con người.
+
+Câu 6. Phần mềm nào sau đây được SGK nêu là phần mềm đồ hoạ máy tính?
+A. Microsoft Word
+*B. Adobe Photoshop
+C. Thonny
+D. Google Chrome
+Lời giải: SGK nêu các phần mềm đồ hoạ máy tính: Adobe Photoshop, CorelDraw, GIMP, InDesign, Scribus, AutoCad, Corel Designer, Solid Works,… Word là phần mềm soạn thảo, Thonny là môi trường lập trình Python, Chrome là trình duyệt web.
+
+Câu 7. Cặp phần mềm nào sau đây đều được SGK nêu trong danh sách các phần mềm đồ hoạ máy tính?
+A. Excel và PowerPoint
+B. Zalo và Messenger
+*C. InDesign và Scribus
+D. Python và IDLE
+Lời giải: InDesign và Scribus đều nằm trong danh sách phần mềm đồ hoạ máy tính của SGK (cùng với Photoshop, CorelDraw, GIMP, AutoCad, Corel Designer, Solid Works).
+
+Câu 8. Theo SGK, người làm đồ hoạ máy tính cần có kiến thức rộng về các lĩnh vực như
+A. y học, dược học, sinh học
+*B. toán học, vật lí, nghệ thuật, xã hội
+C. luật, kế toán, ngân hàng
+D. địa chất, khí tượng, hải dương học
+Lời giải: Người làm đồ hoạ máy tính cần có kiến thức rộng về các lĩnh vực như toán học, vật lí, nghệ thuật, xã hội,… để có thể ứng dụng trong công việc.
+
+Câu 9. Theo SGK, người làm thiết kế đồ hoạ không thể thiếu được
+A. bằng lái xe ô tô
+B. khả năng chơi thể thao
+C. kinh nghiệm quản lí ngân hàng
+*D. khả năng sáng tạo, sự yêu thích cái đẹp
+Lời giải: SGK viết: người làm thiết kế đồ hoạ không thể thiếu được khả năng sáng tạo, sự yêu thích cái đẹp, kĩ năng đánh giá, phản biện, phân tích,…
+
+Câu 10. Theo SGK, khả năng nào sau đây cũng là yêu cầu đối với người làm thiết kế đồ hoạ?
+*A. khả năng ngoại ngữ
+B. khả năng chạy nhanh
+C. khả năng hát hay
+D. khả năng bơi lội
+Lời giải: SGK nêu người làm thiết kế đồ hoạ cần khả năng sáng tạo, yêu thích cái đẹp, kĩ năng đánh giá, phản biện, phân tích, tư duy với những con số và khả năng ngoại ngữ.
+
+Câu 11. Theo SGK, để bắt đầu với lĩnh vực thiết kế đồ hoạ, em có thể theo học ở đâu?
+A. Chỉ có thể tự học, không có nơi nào đào tạo
+B. Chỉ ở các trường đại học nước ngoài
+*C. Tại các trung tâm, trường dạy nghề hoặc các trường đại học, cao đẳng
+D. Chỉ ở các công ty quảng cáo
+Lời giải: Có thể theo học tại các trung tâm, trường dạy nghề; hoặc bậc đại học, cao đẳng tại các trường về mĩ thuật, kiến trúc, thiết kế, hay các trường đào tạo Công nghệ thông tin.
+
+Câu 12. Theo SGK, ngoài các trường về mĩ thuật, kiến trúc, thiết kế, nhiều trường đào tạo ngành nào cũng đào tạo chuyên ngành Thiết kế đồ hoạ trên máy tính?
+A. Y khoa
+B. Luật
+C. Nông nghiệp
+*D. Công nghệ thông tin
+Lời giải: SGK viết: nhiều trường đào tạo ngành Công nghệ thông tin cũng đào tạo chuyên ngành Thiết kế đồ hoạ trên máy tính.
+
+Câu 13. Dịch vụ nào sau đây được SGK nêu là dịch vụ tìm kiếm việc làm, nơi có thể tìm kiếm và trao đổi thông tin nghề nghiệp?
+*A. Vietnamworks
+B. Photoshop
+C. CorelDraw
+D. Scribus
+Lời giải: SGK nêu các diễn đàn, dịch vụ tìm kiếm việc làm như LinkedIn, Vietnamworks,… Photoshop, CorelDraw, Scribus là phần mềm đồ hoạ.
+
+Câu 14. Công cụ nào sau đây được SGK nêu là công cụ tìm kiếm phổ biến để tìm thông tin hướng nghiệp trên Internet?
+A. GIMP
+*B. Google Search
+C. AutoCad
+D. Solid Works
+Lời giải: SGK nêu các công cụ tìm kiếm phổ biến như Google Search, Bing,… Các phương án còn lại là phần mềm đồ hoạ.
+
+Câu 15. Khi tìm hiểu về nghề bằng công cụ tìm kiếm, từ khoá nào sau đây nằm trong các từ khoá về nghề thiết kế đồ hoạ được SGK gợi ý?
+A. Quản trị cơ sở dữ liệu
+B. An ninh mạng
+*C. Thiết kế quảng cáo
+D. Lập trình nhúng
+Lời giải: SGK gợi ý các từ khoá: thiết kế đồ hoạ, thiết kế mĩ thuật, thiết kế 3D, thiết kế giao diện, nhận diện thương hiệu, thiết kế quảng cáo,…
+
+Câu 16. Đơn vị nào sau đây được SGK nêu là nơi sinh viên tốt nghiệp ngành Thiết kế đồ hoạ có thể làm chuyên viên thiết kế, tư vấn thiết kế?
+A. Trạm khí tượng thuỷ văn
+B. Nhà máy chế biến thuỷ sản
+C. Phòng khám nha khoa
+*D. Cơ quan truyền hình
+Lời giải: SGK nêu: công ty quảng cáo, công ty thiết kế, công ty truyền thông và tổ chức sự kiện, studio nghệ thuật, xưởng phim hoạt hình và truyện tranh, toà soạn, nhà xuất bản, cơ quan truyền hình, báo chí,…
+
+Câu 17. Theo SGK, khi đã có những kinh nghiệm cần thiết, người làm thiết kế đồ hoạ có thể
+A. không cần học thêm điều gì mới nữa
+*B. tự mở công ty riêng, nhận dự án của các công ty, tổ chức
+C. chỉ làm việc cho một công ty duy nhất
+D. chuyển sang sản xuất phần cứng máy tính
+Lời giải: SGK viết: khi đã có những kinh nghiệm cần thiết, em hoàn toàn có thể tự mở công ty riêng cho mình, nhận dự án của các công ty, tổ chức,…
+
+Câu 18. Người thiết kế muốn lưu một biểu tượng có nền trong suốt để đặt chồng lên ảnh nền của trang web mà không che ảnh nền. Nên chọn định dạng ảnh nào?
+A. .jpeg
+B. .bmp
+*C. .png
+D. .wav
+Lời giải: Định dạng ".png" nén không mất mát chất lượng và có thể có nền trong suốt để chồng ảnh mà không che ảnh dưới nền.
+
+Câu 19. Người thiết kế muốn đăng nhiều ảnh chụp sản phẩm lên trang web sao cho tệp có dung lượng khá nhỏ, tải nhanh, chấp nhận mất mát một phần chất lượng. Định dạng nào phù hợp?
+*A. .jpeg
+B. .bmp
+C. .mp3
+D. .txt
+Lời giải: Ảnh ".jpeg" là ảnh đã được nén có mất mát chất lượng nhưng có dung lượng khá nhỏ, tốn ít thời gian truyền và không gian lưu trữ.
+
+Câu 20. Một bạn lấy logo của một thương hiệu nổi tiếng, sửa một chút rồi bán cho cửa hàng khác dùng làm logo riêng. Nhận xét nào đúng?
+A. Được phép vì đã sửa lại một chút
+B. Được phép vì logo đã đăng công khai
+*C. Vi phạm bản quyền, không được làm
+D. Được phép nếu bán với giá rẻ
+Lời giải: Logo là sản phẩm có bản quyền của chủ thương hiệu; sao chép, chỉnh sửa rồi dùng hoặc bán cho người khác mà không được phép là vi phạm bản quyền.
+
+Câu 21. Theo SGK, các hình ảnh trên mạng xã hội của một tổ chức hay cá nhân là sản phẩm của thiết kế đồ hoạ giúp
+A. tăng dung lượng bộ nhớ của điện thoại
+B. thay thế hoàn toàn sản phẩm thật
+C. giảm số lượng người theo dõi
+*D. tạo dựng hình ảnh chuyên nghiệp của tổ chức hoặc cá nhân đối với mọi người
+Lời giải: Thiết kế đồ hoạ giúp tạo dựng hình ảnh chuyên nghiệp của tổ chức hoặc cá nhân đối với mọi người thông qua các sản phẩm như logo, áp phích, hình ảnh trên mạng xã hội,…
+
+Câu 22. Theo SGK, tuỳ theo phương thức thể hiện, ngoài các ấn phẩm, thông điệp truyền thông còn có thể là
+A. các tệp âm thanh mp3
+*B. các trang web
+C. các hệ điều hành
+D. các linh kiện máy tính
+Lời giải: Thông điệp truyền thông có thể là các ấn phẩm (thiếp, tờ rơi, logo, biển hiệu, áp phích, bìa sách,…) hoặc các trang web,…
+
+Câu 23. Khi xem lại bản thiết kế áp phích, người thiết kế nhận xét phần nào chưa hợp lí, giải thích vì sao và đề xuất cách sửa. Theo SGK, người thiết kế đang sử dụng kĩ năng nào?
+A. Kĩ năng nấu ăn
+B. Kĩ năng lái xe
+C. Kĩ năng chụp ảnh
+*D. Kĩ năng đánh giá, phản biện, phân tích
+Lời giải: Nhận xét, giải thích, đề xuất cách sửa bản thiết kế là sử dụng kĩ năng đánh giá, phản biện, phân tích – một kĩ năng người làm thiết kế đồ hoạ không thể thiếu.
+
+Câu 24. Một người thiết kế thường xuyên theo dõi các kiểu màu sắc, kiểu chữ đang được ưa chuộng để sản phẩm phù hợp với thị hiếu người xem. Theo SGK, đây là kĩ năng nào?
+*A. Nhận biết những xu hướng, nắm bắt nhu cầu của xã hội
+B. Sử dụng thiết bị thông minh
+C. Tư duy với những con số
+D. Lập trình máy tính
+Lời giải: SGK nêu: người làm đồ hoạ cần có kĩ năng nhận biết được những xu hướng, nắm bắt được nhu cầu của xã hội để theo kịp với xu thế của đời sống, xã hội.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Xét các thao tác của người thiết kế đồ hoạ khi làm một tờ rơi giới thiệu câu lạc bộ.
+a) Tạo ra (vẽ) các thành phần đồ hoạ như đường, hình cơ bản là thao tác của thiết kế đồ hoạ. (Đ)
+b) Lựa chọn và sắp xếp các thành phần đồ hoạ là thao tác của thiết kế đồ hoạ. (Đ)
+c) Thiết kế đồ hoạ chỉ đơn thuần là vẽ tranh bằng tay, không bao gồm việc chỉnh sửa hình ảnh và chọn màu sắc. (S)
+d) Văn bản (chữ) không thể là một thành phần của hình ảnh đồ hoạ. (S)
+Lời giải: Nhiệm vụ của người thiết kế đồ hoạ là lựa chọn, vẽ, cắt, ghép, sắp xếp các thành phần để tạo thành sản phẩm hoàn chỉnh. Thiết kế đồ hoạ gồm dàn dựng bố cục, sắp xếp, chỉnh sửa hình ảnh, lựa chọn màu sắc. Các thành phần của hình ảnh đồ hoạ gồm văn bản, các đường, các hình cơ bản, ảnh chụp, màu sắc,…
+
+Câu 2. Bạn Nam muốn làm nghề thiết kế đồ hoạ. Xét các nhận định sau theo SGK.
+a) Nam cần rèn kĩ năng học hỏi những điều mới, công nghệ mới và kĩ năng tìm kiếm thông tin. (Đ)
+b) Nam chỉ cần có năng khiếu vẽ, không cần kiến thức về công nghệ. (S)
+c) Nếu Nam có kiến thức về công nghệ in ấn thì đó là một điểm cộng. (Đ)
+d) Người thiết kế đồ hoạ không cần tư duy với những con số. (S)
+Lời giải: Theo khung ghi nhớ, người làm thiết kế đồ hoạ cần: kiến thức về công nghệ nói chung, công nghệ in ấn, công nghệ thông tin và truyền thông; kĩ năng học hỏi điều mới, công nghệ mới, tìm kiếm thông tin; kĩ năng đánh giá, phản biện, phân tích cũng như tư duy với những con số. SGK viết kiến thức về công nghệ in ấn là điểm cộng.
+
+Câu 3. Xét các nhận định về việc làm trong ngành Thiết kế đồ hoạ theo SGK.
+a) Hiện nay nhu cầu lao động trong ngành Thiết kế đồ hoạ rất thấp. (S)
+b) Ngành Thiết kế đồ hoạ mang lại cơ hội làm thêm tại nhà như thiết kế website, thiết kế logo. (Đ)
+c) Sau khi tốt nghiệp, sinh viên có thể giảng dạy tại các trường học, trung tâm, câu lạc bộ. (Đ)
+d) Sinh viên tốt nghiệp có thể làm chuyên viên thiết kế tại các studio nghệ thuật, xưởng phim hoạt hình và truyện tranh. (Đ)
+Lời giải: Nhu cầu lao động ngành Thiết kế đồ hoạ rất cao, công việc và cách thức làm việc đa dạng: làm ở công ty quảng cáo, công ty thiết kế, truyền thông, studio, xưởng phim hoạt hình, toà soạn, nhà xuất bản, truyền hình, báo chí; tự lập doanh nghiệp; giảng dạy; làm thêm tại nhà như thiết kế website, logo.
+
+Câu 4. Một doanh nghiệp đầu tư thiết kế tờ rơi, quảng cáo, danh thiếp và thẻ nhân viên.
+a) Tờ rơi, quảng cáo với hình ảnh sản phẩm bắt mắt giúp tăng hiệu quả tiếp thị và tăng doanh thu. (Đ)
+b) Hình ảnh truyền thông thu hút, hấp dẫn mang lại trải nghiệm đặc biệt cho người xem. (Đ)
+c) Thiết kế đồ hoạ chỉ đem lại lợi ích cho ngành mĩ thuật. (S)
+d) Danh thiếp và thẻ nhân viên không liên quan gì đến thiết kế đồ hoạ. (S)
+Lời giải: Thiết kế đồ hoạ đem lại nhiều lợi ích cho mọi ngành nghề, lĩnh vực: tạo dựng hình ảnh chuyên nghiệp qua logo, áp phích, danh thiếp, thẻ nhân viên, hình ảnh trên mạng xã hội; mang lại trải nghiệm đặc biệt cho người xem; tăng hiệu quả tiếp thị và tăng doanh thu.

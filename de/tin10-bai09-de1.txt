@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phần mềm độc hại (malware) là
+A. phần mềm có bản quyền nhưng được tải miễn phí trên mạng.
+*B. phần mềm được viết ra với ý đồ xấu, gây hại cho người dùng.
+C. phần mềm chạy chậm do được viết bằng ngôn ngữ lập trình cũ.
+D. phần mềm dùng để phát hiện và diệt virus máy tính.
+Lời giải: Phần mềm độc hại (malicious software, viết tắt là malware) là những phần mềm được viết ra với ý đồ xấu, gây hại cho người dùng.
+
+Câu 2. Phần mềm độc hại nào chiếm quyền cao nhất của máy, có thể thực hiện được mọi hoạt động kể cả xoá các dấu vết?
+A. Spyware.
+B. Keylogger.
+C. Backdoor.
+*D. Rootkit.
+Lời giải: Rootkit chiếm quyền cao nhất của máy, có thể thực hiện mọi hoạt động kể cả xoá các dấu vết. Spyware ăn trộm thông tin chuyển ra ngoài; keylogger ngầm ghi hoạt động bàn phím và chuột; backdoor tạo tài khoản bí mật để truy cập ngầm.
+
+Câu 3. Theo SGK, phát biểu nào sau đây đúng về virus máy tính?
+*A. Virus chỉ là đoạn mã độc, phải gắn với một phần mềm mới phát tác và lây lan được.
+B. Virus là một thiết bị phần cứng gắn thêm vào máy tính.
+C. Virus là phần mềm hoàn chỉnh, tự chạy được mà không cần phần mềm nào khác.
+D. Virus chỉ lây qua mạng Internet, không lây qua thẻ nhớ hay ổ cứng rời.
+Lời giải: Virus không phải là phần mềm hoàn chỉnh mà chỉ là các đoạn mã độc, phải gắn với một phần mềm mới phát tác và lây lan được.
+
+Câu 4. Phần mềm phòng chống virus nào sau đây là phần mềm của Việt Nam?
+A. Kaspersky.
+B. Norton Antivirus.
+*C. BKAV.
+D. McAfee.
+Lời giải: Trong các phần mềm phòng chống virus được nhắc tới (Kaspersky, AVG, Avast, McAfee, Norton Antivirus, Panda, BKAV), BKAV là phần mềm của Việt Nam.
+
+Câu 5. Việc làm nào sau đây giúp bảo vệ thông tin cá nhân?
+A. Ghi số tài khoản và mật khẩu lên tờ giấy dán ở bàn học trên lớp.
+B. Đăng số điện thoại và địa chỉ nhà lên trang cá nhân để chế độ ai cũng xem được.
+*C. Không ghi chép thông tin cá nhân ở những nơi mà người khác có thể đọc.
+D. Gửi ảnh thẻ học sinh cho người lạ khi được yêu cầu qua tin nhắn.
+Lời giải: Một biện pháp bảo vệ thông tin cá nhân là không ghi chép thông tin cá nhân ở những nơi mà người khác có thể đọc. Các việc còn lại đều làm lộ thông tin cá nhân.
+
+Câu 6. Trong cửa sổ Windows Security của Windows 10, muốn dùng chức năng bảo vệ chống virus thì chọn mục nào?
+A. Account protection.
+*B. Virus & threat protection.
+C. Firewall & network protection.
+D. App & browser control.
+Lời giải: Chức năng bảo vệ chống virus và các nguy cơ nằm ở mục Virus & threat protection (vào Settings, chọn Windows Security, rồi chọn Virus & threat protection).
+
+Câu 7. Trong Scan options của Windows Defender, kiểu quét nào sẽ khởi động lại máy tính và mất khoảng 15 phút?
+A. Quick scan.
+B. Full scan.
+C. Custom scan.
+*D. Windows Defender Offline scan.
+Lời giải: Windows Defender Offline scan (quét ngoại tuyến) dùng cho phần mềm độc hại đặc biệt khó gỡ; khi quét, máy sẽ khởi động lại và mất khoảng 15 phút.
+
+Câu 8. Tấn công từ chối dịch vụ (DoS) là hình thức tấn công
+A. đoán mật khẩu của một tài khoản bằng cách thử lần lượt mọi khả năng.
+B. gửi tin giả lên mạng xã hội để lừa người đọc chia sẻ thật nhanh.
+*C. làm máy chủ quá tải, tê liệt do rất nhiều máy bị nhiễm cùng truy cập đồng thời.
+D. lập trang mạng xã hội giả mạo để vay tiền bạn bè của nạn nhân.
+Lời giải: Một số virus hay worm phát tán rộng rãi, trở thành các đội quân ngầm, khi nhận lệnh thì truy cập đồng thời vào một máy chủ định trước, gây quá tải, làm tê liệt máy chủ. Đó là tấn công từ chối dịch vụ (Denial of Service).
+
+Câu 9. Tên gọi “trojan” của một loại phần mềm độc hại bắt nguồn từ
+A. tên của người đầu tiên viết ra phần mềm độc hại.
+*B. truyền thuyết “Con ngựa thành Troa” trong thần thoại Hy Lạp.
+C. tên một hãng sản xuất phần mềm phòng chống virus.
+D. tên một loài sâu phá hoại mùa màng.
+Lời giải: Phần mềm nội gián gọi là trojan, theo truyền thuyết “Con ngựa thành Troa” (Trojan Horse) trong truyện thần thoại Hy Lạp.
+
+Câu 10. Vì sao cần cẩn trọng khi truy cập mạng qua wifi công cộng?
+*A. Vì hầu hết các trạm wifi công cộng không mã hoá thông tin khi truyền.
+B. Vì wifi công cộng luôn có tốc độ chậm hơn mạng di động.
+C. Vì wifi công cộng chỉ cho phép truy cập một số trang web.
+D. Vì dùng wifi công cộng luôn phải trả một khoản phí rất cao.
+Lời giải: Hầu hết những trạm wifi công cộng không mã hoá thông tin khi truyền nên thông tin cá nhân (tài khoản, mật khẩu) có thể bị lộ.
+
+Câu 11. Vì sao hành vi bắt nạt trên mạng ảnh hưởng nghiêm trọng tới tâm lí của nạn nhân?
+*A. Vì bắt nạt có thể xảy ra dai dẳng, bất cứ lúc nào, kẻ bắt nạt có thể ẩn danh.
+B. Vì kẻ bắt nạt luôn dùng tên thật và chỉ nhắn tin vào giờ hành chính.
+C. Vì chỉ có một mình nạn nhân đọc được các bình luận xấu về mình.
+D. Vì bắt nạt trên mạng chỉ gồm những lời trêu đùa vô hại, dễ quên.
+Lời giải: Bắt nạt trên mạng có thể xảy ra dai dẳng, bất cứ lúc nào; người bắt nạt có thể ẩn danh; số người theo dõi, bình luận có thể rất đông gây áp lực nặng nề; nhiều người không dám nói ra dẫn đến trầm cảm.
+
+Câu 12. Virus hay worm “dữ” có thể gây ra tác hại nào sau đây cho máy tính?
+A. Làm máy tính chạy nhanh hơn và tiết kiệm điện hơn trước.
+B. Tự động nâng cấp bộ nhớ và ổ cứng của máy tính.
+C. Chỉ đổi màu biểu tượng, không gây ảnh hưởng gì khác.
+*D. Làm hỏng các phần mềm khác, xoá dữ liệu hay làm tê liệt hệ thống.
+Lời giải: Tác động không mong muốn có khi chỉ gây khó chịu, nhưng virus hay worm “dữ” có thể làm hỏng các phần mềm khác trong máy, xoá dữ liệu hay làm tê liệt hệ thống máy tính.
+
+Câu 13. Worm (sâu máy tính) thường lây vào máy của nạn nhân bằng cách nào?
+A. Chỉ lây khi người dùng cắm một bàn phím hoặc chuột mới vào máy.
+*B. Lợi dụng lỗ hổng bảo mật của hệ điều hành hoặc lừa người dùng chạy.
+C. Lây qua dây điện và bộ sạc khi máy tính đang được cắm sạc.
+D. Chỉ lây khi người dùng tắt máy không đúng cách nhiều lần.
+Lời giải: Để lây, worm lợi dụng những lỗ hổng bảo mật của hệ điều hành hoặc dẫn dụ, lừa người dùng chạy để cài đặt vào máy của nạn nhân.
+
+Câu 14. Windows Defender tự động cập nhật các mẫu virus mới khi nào?
+A. Mỗi khi người dùng tắt máy tính.
+B. Chỉ khi người dùng mua thêm bản quyền.
+*C. Mỗi khi hệ điều hành được cập nhật (theo tiện ích Windows Update).
+D. Mỗi khi người dùng mở một trang web mới.
+Lời giải: Defender tự động cập nhật các mẫu virus mới mỗi khi hệ điều hành được cập nhật (theo tiện ích Windows Update).
+
+Câu 15. Ngoài việc phát hiện và diệt virus, các phần mềm phòng chống virus hiện nay còn có thể
+*A. kiểm tra các tệp tải về, cảnh báo truy cập website có mã độc.
+B. tự động soạn thảo văn bản và trình chiếu thay người dùng.
+C. tăng dung lượng ổ cứng và tốc độ xử lí của máy tính.
+D. tự động gửi mật khẩu của người dùng cho bạn bè cất giữ.
+Lời giải: Các phần mềm phòng chống virus không chỉ phát hiện và diệt virus mà còn phòng chống nhiều nguy cơ khác như kiểm tra các tệp tải về, cảnh báo truy cập các website có mã độc.
+
+Câu 16. Vì sao trên mạng có nhiều tin giả, tin bài phản cảm?
+A. Vì máy tính tự động sinh ra tin giả khi kết nối Internet.
+*B. Vì ai cũng có thể đưa tin bài lên mạng, kể cả các tin bài xấu.
+C. Vì chỉ các cơ quan báo chí mới được đăng tin lên mạng.
+D. Vì tin trên mạng không thể sửa hay xoá được.
+Lời giải: Ai cũng có thể đưa tin bài lên mạng kể cả các tin bài xấu, nên có nhiều tin giả, tin bài phản cảm, có tình tiết bạo lực hoặc dẫn đến nhận thức lệch lạc.
+
+Câu 17. Kẻ xấu lấy ảnh, tin tức trên trang facebook của một người để lập một trang giống hệt, rồi kết bạn với những người bạn của người đó. Cuối cùng, kẻ xấu thường làm gì?
+A. Giúp nạn nhân lấy lại tài khoản bị mất.
+B. Đăng tin cảnh báo lừa đảo cho bạn bè của nạn nhân.
+C. Xoá trang giả đi ngay sau khi kết bạn xong.
+*D. Mạo danh nạn nhân để vay mượn, chiếm đoạt tài sản.
+Lời giải: Đây là ví dụ lừa đảo trên mạng: kẻ xấu lập trang giả giống hệt, kết bạn với bạn bè của nạn nhân, cuối cùng mạo danh vay mượn để chiếm đoạt tài sản.
+
+Câu 18. Trong cửa sổ Virus & threat protection, khi nháy nút Quick scan thì Windows Defender sẽ
+A. xoá toàn bộ các tệp đã tải về từ Internet trong máy.
+B. chỉ quét một thư mục do người dùng chỉ ra khi được hỏi.
+C. cập nhật hệ điều hành Windows lên phiên bản mới nhất.
+*D. quét các tệp chương trình ở những thư mục virus thường lây nhiễm.
+Lời giải: Quick scan (quét nhanh): phần mềm sẽ quét tất cả các tệp chương trình ở các thư mục mà virus thường lây nhiễm (các thư mục có nguy cơ cao).
+
+Câu 19. Bạn Lan liên tục nhận được tin nhắn xỉ vả, đe doạ tung ảnh cá nhân từ một tài khoản lạ. Lan nên làm gì?
+*A. Lưu giữ các tin nhắn làm bằng chứng, chia sẻ với bố mẹ hoặc thầy cô.
+B. Nhắn tin tranh luận lại thật gay gắt để kẻ đó phải sợ mà dừng lại.
+C. Xoá hết các tin nhắn cho nhẹ lòng và không kể với ai.
+D. Tự đăng ảnh cá nhân lên mạng trước để kẻ đó hết cái đe doạ.
+Lời giải: Biện pháp phòng chống bắt nạt: không trả lời, không tranh luận với kẻ bắt nạt; lưu giữ tất cả các bằng chứng; chia sẻ với bố mẹ hoặc thầy cô; khi sự việc nghiêm trọng thì báo cơ quan công an kèm theo bằng chứng.
+
+Câu 20. Bạn Minh tìm thấy trên mạng một bản “bẻ khoá” miễn phí của một trò chơi có bản quyền. Theo SGK, nguy cơ đáng lo ngại nhất khi cài bản này là gì?
+A. Trò chơi sẽ chạy với hình ảnh kém đẹp hơn so với bản gốc.
+*B. Nhiều phần mềm bẻ khoá trên mạng bị gắn mã độc một cách cố ý.
+C. Máy tính sẽ tự động bị cập nhật lên hệ điều hành mới.
+D. Trò chơi sẽ không thể chơi được khi máy không có Internet.
+Lời giải: Rất nhiều phần mềm bẻ khoá cho lấy tự do trên mạng là các phần mềm bị gắn mã độc một cách cố ý, nên cài chúng rất dễ làm máy nhiễm phần mềm độc hại.
+
+Câu 21. Một phần mềm lén chạy trên máy tính, chụp màn hình và ghi lại các trang web người dùng truy cập rồi gửi ra ngoài, nhưng không tự lây sang máy khác. Theo cách phân loại trong SGK, phần mềm này thuộc loại nào?
+A. Virus.
+B. Worm.
+*C. Trojan.
+D. Phần mềm phòng chống virus.
+Lời giải: Phần mềm này ăn trộm thông tin để chuyển ra ngoài (hành vi của spyware) và không chú trọng lây nhiễm, nên là trojan (phần mềm nội gián). Virus và worm là các phần mềm độc hại có khả năng lây nhiễm.
+
+Câu 22. Bạn Huy đăng nhập tài khoản trên một máy tính ở quán net. Vài ngày sau tài khoản bị chiếm dù không ai nhìn thấy Huy gõ mật khẩu. Nguyên nhân nào sau đây có thể dẫn đến việc này?
+*A. Máy tính đó bị cài keylogger ngầm ghi lại các phím đã gõ.
+B. Máy tính đó có phần mềm phòng chống virus đang chạy ngầm.
+C. Màn hình máy tính đó có độ phân giải thấp.
+D. Máy tính đó vừa được cập nhật hệ điều hành.
+Lời giải: Keylogger là một loại spyware ngầm ghi hoạt động của bàn phím và chuột, nên có thể ghi lại mật khẩu Huy gõ mà không cần ai nhìn thấy. Các phương án khác không làm lộ mật khẩu.
+
+Câu 23. Bạn Tâm đang làm việc trong thư mục “Bai tap” và muốn quét virus thư mục này mà không cần mở cửa sổ Windows Defender. Tâm làm thế nào?
+A. Xoá thư mục đó rồi tạo lại một thư mục mới cùng tên.
+B. Đổi tên thư mục thành “Da quet” rồi mở lại thư mục.
+*C. Nháy nút phải chuột vào tên thư mục, chọn Scan with Windows Defender.
+D. Sao chép thư mục sang thẻ nhớ rồi mở lại trên máy khác.
+Lời giải: Nếu đang làm việc ở thư mục mà muốn quét thư mục đó thì không cần truy cập vào Defender: nháy nút phải chuột vào tên thư mục, chọn lệnh Scan with Windows Defender trong bảng chọn tắt.
+
+Câu 24. Hành động nào sau đây có nguy cơ làm máy tính nhiễm phần mềm độc hại?
+A. Tắt máy tính đúng cách sau mỗi lần dùng xong.
+B. Cập nhật hệ điều hành thường xuyên qua Windows Update.
+C. Quét máy định kì bằng phần mềm Windows Defender.
+*D. Chạy ngay tệp chương trình lạ chép từ thẻ nhớ của người khác.
+Lời giải: Cần thận trọng khi chép các tệp chương trình hay dữ liệu vào máy từ ổ cứng rời, thẻ nhớ hoặc tải về từ mạng; chạy tệp chương trình lạ chưa kiểm tra có thể làm máy nhiễm phần mềm độc hại. Ba việc còn lại đều giúp bảo vệ máy.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Hoa mới lập tài khoản mạng xã hội và thường xuyên lên mạng.
+a) Thông tin cá nhân của Hoa bao gồm cả tên tuổi, số điện thoại, tài khoản email, tài khoản ngân hàng và các tài khoản ứng dụng trên mạng. (Đ)
+b) Nếu bị lộ tài khoản ngân hàng, Hoa có thể bị mất tiền. (Đ)
+c) Hoa nên chấp nhận mọi lời mời kết bạn của người lạ để mở rộng giao lưu vì mạng xã hội là môi trường an toàn. (S)
+d) Chơi trò chơi điện tử trên mạng liên tục nhiều ngày không thể ảnh hưởng đến sức khoẻ vì người chơi chỉ ngồi một chỗ. (S)
+Lời giải: a) Đúng theo SGK. b) Khi lộ tài khoản ngân hàng, ta có thể mất tiền. c) Mạng ẩn chứa nhiều nguy cơ; chỉ nên kết bạn với những người quen biết, không kết bạn dễ dãi. d) Nghiện mạng ảnh hưởng nghiêm trọng tới sức khoẻ; đã có người chơi liên tục nhiều ngày và đột quỵ ngay trên bàn máy tính.
+
+Câu 2. Bạn Khoa dùng Windows Defender trên máy tính cài Windows 10.
+a) Windows Defender được tích hợp sẵn trong Windows 10 và tự động chạy ngầm để bảo vệ máy. (Đ)
+b) Mục Current threats thống kê những nguy cơ tìm thấy trong thời gian gần nhất khi các tệp được quét kiểm tra. (Đ)
+c) Kiểu quét Full scan chỉ quét các thư mục có nguy cơ cao nên luôn xong trong vài giây. (S)
+d) Sau khi chọn kiểu quét trong Scan options, Khoa cần nháy nút Scan now để bắt đầu quét. (Đ)
+Lời giải: a) Đúng theo SGK. b) Đúng: Current threats là thông báo các nguy cơ. c) Full scan (quét hết) quét tất cả các ổ đĩa, có thể mất hơn một giờ; quét các thư mục có nguy cơ cao là Quick scan. d) Sau khi chọn một lựa chọn, nháy nút Scan now và đợi kết quả.
+
+Câu 3. Nhiều sâu máy tính (worm) đã gây ra những thảm hoạ.
+a) Sâu Melissa (1999) có cơ chế lừa để lây rất hiệu quả, đã từng gây thiệt hại hơn 1 tỉ đô la. (Đ)
+b) Sâu Code Red (2001) gây thiệt hại khoảng 2 tỉ đô la trong 10 năm. (S)
+c) Sâu WannaCry (2017) tống tiền bằng cách mã hoá toàn bộ thông tin trên đĩa cứng và đòi tiền chuộc. (Đ)
+d) Sâu máy tính thường dễ phát hiện hơn virus vì nạn nhân tự tay cài đặt nó. (S)
+Lời giải: a) Đúng theo SGK. b) Code Red gây thiệt hại khoảng 2 tỉ đô la chỉ trong 10 ngày. c) Đúng theo SGK. d) Ngược lại: virus có thể bị phát hiện theo hành vi, còn worm thường do chính nạn nhân bị lừa cài đặt nên rất khó phát hiện.
+
+Câu 4. Bạn Nam nhận được một email từ hộp thư của một người bạn, trong thư có dòng “bấm vào đây để nhận tin”.
+a) Vì thư được gửi từ hộp thư của bạn bè nên chắc chắn an toàn, Nam có thể bấm ngay. (S)
+b) Nam nên liên lạc với bạn qua một phương tiện khác, ví dụ gọi điện, để xác minh trước khi tải xuống. (Đ)
+c) Nếu đó là liên kết ngầm chứa phần mềm độc hại thì khi bấm vào, ngoài bản tin, phần mềm độc hại cũng có thể được tải vào máy. (Đ)
+d) Để an toàn hơn, Nam nên gửi mật khẩu email của mình cho bạn để bạn kiểm tra giúp. (S)
+Lời giải: a) Ngay cả thư từ hộp thư của bạn bè, nếu có yêu cầu nháy vào liên kết thì vẫn cần xác minh. b) Đúng theo SGK. c) Cách lừa thông thường là để liên kết ngầm với vỏ bọc lành mạnh; khi bấm vào, phần mềm độc hại cũng được tải vào máy. d) Không được để lộ mật khẩu để tránh bị kẻ xấu chiếm quyền, mạo danh.

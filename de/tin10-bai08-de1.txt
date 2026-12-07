@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Mạng LAN là cách gọi tắt của cụm từ tiếng Anh nào?
+*A. Local Area Network
+B. Large Area Network
+C. Long Access Network
+D. Line Area Network
+Lời giải: LAN là viết tắt của Local Area Network – mạng cục bộ.
+
+Câu 2. Internet là
+A. một mạng cục bộ có quy mô lớn trong một cơ quan.
+*B. mạng diện rộng có quy mô toàn cầu.
+C. mạng chỉ gồm các máy tính trong cùng một quốc gia.
+D. một phần mềm dùng để duyệt web.
+Lời giải: Internet là mạng diện rộng có quy mô toàn cầu, được hình thành bằng cách liên kết các LAN hay các máy tính đơn lẻ.
+
+Câu 3. Thiết bị nào sau đây là thiết bị kết nối trong mạng máy tính?
+A. Máy in.
+B. Máy chủ.
+*C. Bộ chuyển mạch (Switch).
+D. Máy tính để bàn.
+Lời giải: Bộ chia (Hub), bộ chuyển mạch (Switch), bộ định tuyến (Router) là các thiết bị kết nối. Máy in, máy chủ, máy tính để bàn là các thiết bị đầu cuối.
+
+Câu 4. Trong mạng máy tính, thiết bị dùng để kết nối các LAN với nhau là
+A. bộ chia (Hub).
+B. bộ chuyển mạch (Switch).
+*C. bộ định tuyến (Router).
+D. máy in.
+Lời giải: Bộ chia hay bộ chuyển mạch chỉ chuyển tiếp dữ liệu trong nội bộ LAN; bộ định tuyến (Router) dùng để kết nối các LAN với nhau.
+
+Câu 5. Theo SGK, Internet có ảnh hưởng đến
+A. chỉ lĩnh vực giải trí.
+B. chỉ các công ty công nghệ thông tin.
+*C. hầu hết các lĩnh vực hoạt động của con người.
+D. chỉ hoạt động mua bán hàng hoá.
+Lời giải: Internet ngày càng được sử dụng rộng rãi trên toàn thế giới và có ảnh hưởng đến hầu hết các lĩnh vực hoạt động của con người.
+
+Câu 6. Công tơ điện tử khác công tơ điện truyền thống ở điểm nào sau đây?
+A. Công tơ điện tử không cần dùng điện để hoạt động và không cần bảo trì.
+*B. Công tơ điện tử được gắn vi xử lí để đọc các chỉ số điện và đều đặn gửi về một đầu mối.
+C. Công tơ điện tử phải được nhân viên điện lực đến đọc và ghi chỉ số vào sổ mỗi ngày.
+D. Công tơ điện tử chỉ hiển thị chỉ số trên màn hình, không truyền được dữ liệu đi đâu.
+Lời giải: Công tơ điện tử được gắn vi xử lí để đọc các chỉ số điện và đều đặn gửi về một đầu mối, từ đó chuyển về trung tâm dữ liệu qua Internet; nó là một thiết bị thông minh.
+
+Câu 7. Việc cho thuê phần mềm ứng dụng qua Internet được viết tắt là
+*A. SaaS.
+B. PaaS.
+C. IaaS.
+D. WAN.
+Lời giải: Cho thuê phần mềm ứng dụng là SaaS (Software as a service – phần mềm như là dịch vụ). PaaS là cho thuê nền tảng, IaaS là cho thuê hạ tầng; WAN là mạng diện rộng.
+
+Câu 8. Theo SGK, kết nối vạn vật (IoT) được xem là một nội dung chủ chốt của
+A. cuộc cách mạng công nghiệp lần thứ nhất.
+B. cuộc cách mạng công nghiệp lần thứ hai.
+C. cuộc cách mạng công nghiệp lần thứ ba.
+*D. cuộc cách mạng công nghiệp lần thứ tư.
+Lời giải: Với khả năng thu thập dữ liệu tự động trên diện rộng, phát hiện và xử lí kịp thời các vụ việc phát sinh, IoT được xem là một nội dung chủ chốt của cuộc cách mạng công nghiệp lần thứ tư.
+
+Câu 9. Để sử dụng một dịch vụ đám mây, người dùng cần làm gì?
+A. Mua một máy chủ, đặt tại nhà riêng và tự cài đặt phần mềm cho dịch vụ.
+*B. Đăng kí thuê bao, thoả thuận hạn mức sử dụng nếu phải trả phí và được cấp tài khoản truy cập.
+C. Tự lắp đặt một mạng cục bộ nối thẳng bằng cáp tới máy chủ của nhà cung cấp.
+D. Mua bản quyền phần mềm và tự cài đặt lên từng máy tính của mình.
+Lời giải: Để sử dụng dịch vụ đám mây, người dùng phải đăng kí thuê bao, thoả thuận hạn mức sử dụng nếu phải trả phí và được cấp tài khoản truy cập.
+
+Câu 10. Vì sao các dịch vụ công nghệ thông tin cung cấp qua Internet lại được gọi theo cách ẩn dụ là ở trên "đám mây"?
+A. Vì dữ liệu được truyền qua các vệ tinh bay ở độ cao phía trên các đám mây.
+B. Vì máy chủ của các dịch vụ này luôn được đặt trên tầng cao nhất của các toà nhà.
+C. Vì dữ liệu chỉ được truyền bằng sóng wifi lan toả trong không khí giống như mây.
+*D. Vì người dùng không biết cụ thể dịch vụ được triển khai ở đâu, chỉ hình dung là "đâu đó trên mạng".
+Lời giải: Người dùng không biết cụ thể những dịch vụ ấy được triển khai ở đâu ngoài việc hình dung "đâu đó trên mạng", vốn thường được nói theo cách ẩn dụ là trên "đám mây".
+
+Câu 11. Phát biểu nào sau đây đúng về quyền sở hữu mạng cục bộ (LAN) và Internet?
+A. LAN và Internet đều không có chủ sở hữu vì ai cũng có thể kết nối thêm máy tính vào hai loại mạng này.
+B. Internet thuộc sở hữu của nhà cung cấp dịch vụ Internet lớn nhất thế giới, các nhà cung cấp khác phải thuê lại.
+C. LAN không có chủ sở hữu, còn Internet thuộc sở hữu của Liên hợp quốc và do Liên hợp quốc quản lí tập trung.
+*D. LAN có chủ sở hữu xác định; Internet không có chủ sở hữu theo nghĩa nó hoạt động mà không có cơ quan quản lí tập trung nào.
+Lời giải: LAN là sở hữu của một cá nhân, gia đình hay một cơ quan, tổ chức xác định. Internet không của riêng ai theo nghĩa nó hoạt động mà không có một cơ quan quản lí tập trung nào.
+
+Câu 12. Phòng máy của một trường học có 30 máy tính được nối với nhau qua một bộ chuyển mạch đặt trong phòng. Theo phạm vi địa lí, mạng của phòng máy này thuộc loại
+*A. mạng cục bộ.
+B. mạng diện rộng.
+C. mạng kết nối vạn vật.
+D. dịch vụ điện toán đám mây.
+Lời giải: Mạng có phạm vi địa lí nhỏ như gia đình, trường học, công ty là mạng cục bộ (LAN). Một phòng máy có phạm vi rất nhỏ nên là mạng cục bộ.
+
+Câu 13. Nhận định nào sau đây thể hiện đúng vai trò của Internet trong giáo dục?
+A. Internet thay thế hoàn toàn giáo viên nên học sinh không cần đến trường và không cần tự học nữa.
+*B. Các nền tảng học tập trực tuyến giúp người học có thể học từ xa mọi lúc, mọi nơi, giúp việc học tập suốt đời trở thành hiện thực.
+C. Bài giảng trên Internet chỉ xem được tại thư viện của nhà trường, trong giờ hành chính.
+D. Internet chỉ chứa thông tin giải trí, không có thư viện bài giảng hay các bách khoa toàn thư.
+Lời giải: Internet là nguồn thông tin khổng lồ về mọi lĩnh vực; các nền tảng học tập trực tuyến giúp người học học từ xa mọi lúc, mọi nơi, biến mong muốn học tập suốt đời trở thành hiện thực.
+
+Câu 14. Hoạt động nào sau đây thể hiện rõ vai trò của Internet trong giao tiếp cộng đồng?
+A. Gửi thư tay qua bưu điện cho người thân ở xa rồi chờ vài ngày để nhận thư hồi âm.
+B. Hẹn gặp bạn bè trực tiếp tại câu lạc bộ của trường để trao đổi kinh nghiệm học tập.
+C. Nghe bản tin trên đài phát thanh bằng một chiếc máy thu thanh không nối mạng.
+*D. Chia sẻ kinh nghiệm học tập lên một nhóm trực tuyến và nhận phản hồi của các bạn ngay lập tức mà không cần gặp mặt.
+Lời giải: Internet giúp mọi người liên lạc, chia sẻ kiến thức, kinh nghiệm, đưa ra ý tưởng và nhận phản hồi ngay lập tức vào bất cứ lúc nào, ở bất cứ đâu mà không cần tiếp xúc trực tiếp. Các hoạt động còn lại không dùng Internet.
+
+Câu 15. Bạn An có nhiều ảnh nhưng ổ đĩa cứng sắp đầy. Thay vì mua thêm ổ đĩa, An đăng kí dịch vụ lưu trữ Google Drive và lưu ảnh lên đó qua Internet. Theo SGK, An đã thuê loại tài nguyên nào?
+*A. Phần cứng (không gian lưu trữ).
+B. Phần mềm ứng dụng để soạn thảo văn bản.
+C. Phần mềm nền tảng để làm ra phần mềm khác.
+D. Dữ liệu ảnh do Google cung cấp.
+Lời giải: Lưu trữ thông tin trên Internet thông qua Dropbox hay Google Drive là một trong các ví dụ thuê phần cứng đơn giản nhất.
+
+Câu 16. Theo SGK, phát biểu nào sau đây đúng về thư điện tử Gmail?
+A. Gmail không phải dịch vụ đám mây vì người dùng cá nhân không phải trả tiền.
+*B. Gmail là dịch vụ đám mây, miễn phí đối với người dùng cá nhân.
+C. Gmail là một mạng cục bộ do công ty Google sở hữu.
+D. Gmail là một thiết bị thông minh trong mạng kết nối vạn vật.
+Lời giải: Rất nhiều dịch vụ đám mây miễn phí đối với người dùng cá nhân (chỉ thu phí với người dùng là tổ chức) như Gmail để gửi thư. Dịch vụ đám mây có thể miễn phí hoặc trả phí theo hạn mức sử dụng.
+
+Câu 17. Theo SGK, vì sao dùng dịch vụ đám mây thường kinh tế hơn so với tự mua sắm?
+A. Vì người dùng không bao giờ phải trả tiền cho bất kì dịch vụ đám mây nào, dù dùng nhiều hay ít.
+B. Vì nhà cung cấp tặng máy tính cho mọi người dùng ngay khi họ đăng kí tài khoản.
+C. Vì người dùng tự bảo trì máy chủ của nhà cung cấp nên không phải trả phí thuê bao.
+*D. Vì dịch vụ được chia sẻ cho nhiều người, phân tải để không lãng phí và người dùng chỉ trả tiền theo mức sử dụng.
+Lời giải: Do chia sẻ cho nhiều người, dịch vụ đám mây có thể phân tải các dịch vụ và người dùng để không bị lãng phí; người dùng cũng chỉ trả tiền theo mức sử dụng.
+
+Câu 18. Trong các tên sau, đâu là một nhà cung cấp dịch vụ Internet ở Việt Nam?
+A. Zoom.
+B. Dropbox.
+*C. Viettel.
+D. Google Docs.
+Lời giải: Viettel, FPT, VNPT,… là các nhà cung cấp dịch vụ Internet. Zoom, Google Docs là phần mềm ứng dụng; Dropbox là dịch vụ lưu trữ trên Internet.
+
+Câu 19. Trong mạng wifi của một gia đình, chiếc điện thoại gửi lệnh in tới máy in cũng nằm trong mạng cục bộ đó. Theo nguyên lí hoạt động của bộ định tuyến, dữ liệu này
+A. luôn được gửi ra Internet rồi mới quay về máy in trong nhà.
+B. được gửi theo cổng Internet vì điện thoại kết nối bằng wifi.
+C. bị huỷ vì điện thoại không được phép gửi dữ liệu tới máy in.
+*D. không được gửi theo cổng Internet vì địa chỉ nơi nhận có trong LAN.
+Lời giải: Bộ định tuyến chỉ gửi dữ liệu theo cổng Internet khi địa chỉ nơi nhận không có trong LAN. Máy in nằm trong cùng mạng cục bộ nên dữ liệu không cần đi ra Internet.
+
+Câu 20. Bộ giám sát hành trình trên một xe khách cứ 30 giây lại gửi một lần dữ liệu tốc độ, toạ độ và thời điểm về máy chủ giám sát. Nếu xe chạy liên tục trong 2 giờ thì bộ giám sát gửi bao nhiêu lần?
+A. 60 lần.
+B. 120 lần.
+*C. 240 lần.
+D. 3600 lần.
+Lời giải: 2 giờ = 7200 giây. Số lần gửi: 7200 : 30 = 240 lần.
+
+Câu 21. Bộ giám sát hành trình của một xe tải chỉ gửi về máy chủ dữ liệu tốc độ, toạ độ của xe và thời điểm lấy toạ độ. Từ các dữ liệu này, có thể phát hiện vi phạm nào sau đây của lái xe?
+*A. Chạy quá tốc độ cho phép.
+B. Không thắt dây an toàn.
+C. Sử dụng rượu bia khi lái xe.
+D. Không bật đèn xi nhan khi chuyển làn.
+Lời giải: Dữ liệu tốc độ cho biết xe có chạy quá tốc độ hay không. Các dữ liệu tốc độ, toạ độ, thời điểm không cho biết việc thắt dây an toàn, nồng độ cồn hay việc bật đèn xi nhan.
+
+Câu 22. Một công ty làm phần mềm giao hàng cần bản đồ để định vị và dẫn đường. Vì tự đầu tư rất tốn kém, công ty trả tiền thuê nền tảng bản đồ số của Google để phát triển phần mềm của mình. Theo SGK, đây là loại dịch vụ đám mây nào?
+A. SaaS.
+*B. PaaS.
+C. IaaS.
+D. LAN.
+Lời giải: Các tổ chức làm phần mềm đặt xe taxi, giao hàng, hướng dẫn du lịch trả tiền để thuê nền tảng bản đồ số của Google; việc cho thuê nền tảng là PaaS (Platform as a service).
+
+Câu 23. Một ngôi nhà thông minh có cảm biến tự bật tắt điều hoà và đèn, khoá cửa nhận dạng khuôn mặt, máy giặt và robot quét nhà nối mạng. Phát biểu nào sau đây đúng về hệ thống này?
+A. Hệ thống chỉ hoạt động khi chủ nhà có mặt trong nhà để tự tay bấm nút.
+B. Hệ thống không cần đến bất kì cảm biến nào để bật tắt các thiết bị.
+*C. Toàn bộ hệ thống có thể được giám sát và điều phối qua Internet bằng điện thoại thông minh.
+D. Hệ thống chỉ điều khiển được bằng một máy tính để bàn đặt cố định trong nhà.
+Lời giải: Trong nhà thông minh, các cảm biến tự động bật tắt thiết bị; đồ gia dụng thông minh cho phép bật máy giặt, robot quét nhà qua Internet; toàn bộ hệ thống có thể được giám sát và điều phối qua Internet bằng điện thoại thông minh.
+
+Câu 24. Một công ty chuyển từ phần mềm soạn thảo cài trên máy ở văn phòng sang dịch vụ soạn thảo trực tuyến. Tình huống nào sau đây thể hiện lợi ích "tính mềm dẻo và độ sẵn sàng cao" của dịch vụ đám mây?
+*A. Nhân viên đi công tác vẫn soạn thảo được trên bất kì máy tính nào có kết nối Internet.
+B. Phần mềm được kiểm định nhờ có số lượng người dùng lớn.
+C. Công ty chỉ trả tiền theo mức sử dụng.
+D. Nhà cung cấp có hạ tầng với công suất dự phòng lớn.
+Lời giải: Tính mềm dẻo và độ sẵn sàng cao: người dùng không bị lệ thuộc vào phương tiện cá nhân, thời gian và địa điểm làm việc miễn là có kết nối Internet. Phần mềm được kiểm định nhờ nhiều người dùng và hạ tầng có công suất dự phòng lớn thuộc lợi ích "chất lượng cao"; trả tiền theo mức sử dụng thuộc lợi ích "kinh tế hơn".
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhà bạn Minh có một bộ định tuyến phát wifi; điện thoại, máy tính xách tay và ti vi thông minh trong nhà đều kết nối vào wifi này. Gia đình Minh đã đăng kí dịch vụ Internet với một nhà cung cấp. Khi ra ngoài, Minh dùng điện thoại với gói dữ liệu di động 4G.
+a) Khi ở ngoài đường, không có wifi, điện thoại của Minh vẫn có thể truy cập Internet qua dịch vụ 4G. (Đ)
+b) Ti vi thông minh trong nhà Minh kết nối Internet gián tiếp qua wifi của bộ định tuyến. (Đ)
+c) Mạng wifi trong nhà Minh có phạm vi sử dụng toàn cầu. (S)
+d) Các thiết bị trong nhà Minh vẫn truy cập được Internet dù gia đình không đăng kí với bất kì nhà cung cấp dịch vụ Internet nào. (S)
+Lời giải: a) Điện thoại thông minh kết nối Internet qua dịch vụ 3G, 4G, 5G hoặc gián tiếp qua wifi. b) Ti vi nối vào wifi của bộ định tuyến, bộ định tuyến nối ra Internet. c) Mạng wifi trong nhà là mạng cục bộ, phạm vi nhỏ; Internet mới có phạm vi toàn cầu. d) Muốn truy cập Internet, gia đình phải đăng kí với một nhà cung cấp dịch vụ Internet.
+
+Câu 2. Cô Bình phải soạn nhiều tài liệu và thường xuyên di chuyển. Thay vì mua phần mềm soạn thảo cài trên máy tính ở nhà, cô đăng kí dùng Google Docs – phần mềm soạn thảo chạy trên máy chủ của Google.
+a) Cô Bình đã thuê bao dịch vụ cung cấp tài nguyên phần mềm qua Internet. (Đ)
+b) Văn bản cô Bình soạn được lưu trên máy chủ của Google. (Đ)
+c) Cô Bình chỉ soạn thảo được trên chiếc máy tính ở nhà mà cô đã cài Google Docs. (S)
+d) Google Docs là phần mềm nền tảng, dùng làm công cụ để tạo ra các phần mềm ứng dụng khác. (S)
+Lời giải: a) Cô Bình thuê phần mềm soạn thảo chạy trên máy chủ của Google. b) Văn bản cũng được lưu trên máy chủ của Google. c) Cô có thể soạn thảo bất cứ lúc nào, ở bất cứ đâu, dùng bất cứ máy tính nào miễn là kết nối được tới máy chủ Google Docs qua Internet. d) Theo SGK, Google Docs là phần mềm ứng dụng, không phải phần mềm nền tảng.
+
+Câu 3. Trên đường cao tốc có trạm thu phí không dừng. Mỗi ô tô dán một thẻ RFID ở kính lái và có tài khoản thu phí.
+a) Thẻ RFID giao tiếp với thiết bị đọc thẻ qua sóng radio. (Đ)
+b) Khi xe vào hay ra khỏi cao tốc, nhân viên trạm phải ghi biển số xe rồi nhập vào máy tính để trừ phí. (S)
+c) Nếu tài khoản không còn đủ tiền, hệ thống vẫn trừ phí và truyền lệnh mở thanh chắn. (S)
+d) Hệ thống thu phí không dừng là một ví dụ về kết nối vạn vật (IoT). (Đ)
+Lời giải: a) RFID là Radio Frequency Identification – thẻ định danh giao tiếp qua sóng radio. b) Thiết bị đọc thẻ tự thu thông tin trên thẻ rồi truyền về hệ thống kiểm soát, không cần nhân viên ghi chép. c) Chỉ khi tài khoản còn đủ tiền thì hệ thống mới trừ phí và truyền lệnh mở thanh chắn. d) Đây là ví dụ SGK nêu về IoT: các thiết bị tự động thu thập, trao đổi và xử lí dữ liệu.
+
+Câu 4. Một nhà máy điện hạt nhân lắp đặt hệ thống các thiết bị thông minh có cảm biến để ghi dữ liệu giám sát bên trong lò phản ứng và tự động gửi dữ liệu về phòng điều khiển.
+a) Các thiết bị này có thể ghi dữ liệu ở nơi có điều kiện bất lợi mà con người không làm việc được. (Đ)
+b) Hệ thống phải dừng lại mỗi ngày để nhân viên vào lò ghi số liệu bằng tay thì mới có dữ liệu. (S)
+c) Hệ thống giúp tiết kiệm chi phí do giảm bớt lao động thu thập và xử lí thông tin thủ công. (Đ)
+d) Với việc điều khiển lò phản ứng, dữ liệu đến chậm vài giờ cũng không gây ảnh hưởng gì. (S)
+Lời giải: a) IoT có thể làm việc ở những nơi có điều kiện bất lợi mà con người không làm được, như ghi dữ liệu giám sát trong lò phản ứng hạt nhân. b) IoT hoạt động liên tục, tự động. c) Đây là một lợi ích của IoT được nêu trong SGK. d) Điều khiển lò phản ứng là hệ thống thời gian thực: một quyết định chậm trễ có thể gây thảm hoạ, vì vậy cần dữ liệu tức thời.

@@ -1,0 +1,204 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Các thiết bị PDA trong tiếng Việt được gọi là
+*A. trợ thủ số cá nhân.
+B. máy tính cá nhân để bàn.
+C. thiết bị lưu trữ di động.
+D. trợ lí ảo trên mạng xã hội.
+Lời giải: PDA (Personal Digital Assistant) là trợ thủ số cá nhân, các thiết bị số hỗ trợ cá nhân.
+
+Câu 2. Chức năng nào sau đây là chức năng PDA ngày nay mới được tích hợp thêm, KHÔNG thuộc các chức năng cơ bản ban đầu của PDA?
+A. Sổ lịch ghi lịch công tác.
+B. Sổ danh bạ ghi địa chỉ, số điện thoại.
+*C. Tìm đường.
+D. Máy tính bỏ túi.
+Lời giải: Ban đầu PDA có sổ lịch, đồng hồ báo thức, sổ danh bạ, danh sách việc cần làm, sổ ghi nhớ, máy tính bỏ túi. Ngày nay PDA tích hợp thêm nghe nhạc, ghi âm, xem phim, gọi điện, chụp ảnh, quay phim, tìm đường, điều khiển thiết bị điện tử từ xa.
+
+Câu 3. Hệ điều hành iOS là của hãng nào?
+A. Samsung.
+B. Google.
+C. Microsoft.
+*D. Apple.
+Lời giải: Hai hệ điều hành phổ biến trên điện thoại di động và máy tính bảng là iOS của hãng Apple và Android của hãng Google.
+
+Câu 4. Theo SGK, các nút bấm vật lí như nút khoá, nút tăng/giảm âm lượng của điện thoại thông minh thường được bố trí ở đâu?
+A. Ở mặt sau của máy.
+*B. Ở phía hai bên thân máy.
+C. Ở mặt trước, phía trên màn hình.
+D. Ở cạnh dưới, bên cạnh cổng sạc.
+Lời giải: Theo SGK, phía hai bên thân máy thường có một số nút bấm: nút khoá, nút tăng/giảm âm lượng, một số máy có nút bật/tắt âm thanh.
+
+Câu 5. Nút Tổng quan (Overview) trên điện thoại dùng hệ điều hành Android dùng để
+A. bật máy hoặc tắt màn hình.
+*B. hiển thị danh sách tất cả các ứng dụng đang chạy.
+C. tăng độ sáng màn hình.
+D. xoá tệp đang chọn.
+Lời giải: Theo SGK, nút hiển thị danh sách tất cả các ứng dụng đang chạy là nút Tổng quan (Overview).
+
+Câu 6. Chức năng nào sau đây thuộc nhóm chức năng thiết yếu của điện thoại theo SGK?
+*A. Nhắn tin.
+B. Chơi trò chơi.
+C. Xem phim.
+D. Chỉnh sửa ảnh.
+Lời giải: Một số chức năng thiết yếu của điện thoại là gọi điện, nhắn tin, quản lí danh bạ.
+
+Câu 7. Ứng dụng nào sau đây là dịch vụ lưu trữ đám mây?
+A. Zoom.
+B. Máy tính.
+*C. OneDrive.
+D. Báo thức.
+Lời giải: OneDrive, Google Drive là các dịch vụ lưu trữ đám mây. Zoom là ứng dụng học trực tuyến; Máy tính, Báo thức là ứng dụng có sẵn trên điện thoại.
+
+Câu 8. Trong ví dụ của SGK về ứng dụng quản lí tệp, thư mục Camera chứa các ảnh chụp bằng máy ảnh của điện thoại nằm trong thư mục nào của bộ nhớ trong?
+A. Documents.
+*B. DCIM.
+C. Download.
+D. com.facebook.orca.
+Lời giải: Ảnh chụp nằm theo đường dẫn Bộ nhớ trong › DCIM › Camera.
+
+Câu 9. Kết nối không dây nào sau đây là kết nối phổ biến trên các PDA hiện nay?
+A. Hồng ngoại.
+*B. Bluetooth.
+C. Cáp quang.
+D. Cáp mạng LAN.
+Lời giải: Theo SGK, PDA hiện nay có các cổng giao tiếp như USB, các loại thẻ nhớ, kết nối bluetooth, kết nối wifi. Hồng ngoại không phải kết nối phổ biến; cáp quang, cáp mạng LAN là kết nối có dây.
+
+Câu 10. Theo SGK, đặc điểm quan trọng của các thiết bị PDA là
+A. chỉ dùng được khi cắm điện trực tiếp.
+B. kích thước lớn, phải đặt cố định một chỗ.
+C. chỉ có đúng một chức năng.
+*D. nhỏ gọn, có khả năng kết nối mạng.
+Lời giải: PDA là thiết bị số tích hợp nhiều chức năng và phần mềm ứng dụng hữu ích cho người dùng với đặc điểm quan trọng là nhỏ gọn, có khả năng kết nối mạng.
+
+Câu 11. Điện thoại thông minh khác với điện thoại di động thường chủ yếu ở điểm nào?
+A. Gọi điện được và lưu được danh bạ.
+B. Gửi và nhận được tin nhắn.
+C. Có các nút tăng/giảm âm lượng.
+*D. Có hệ điều hành và chạy được các ứng dụng.
+Lời giải: Điện thoại di động thường cũng gọi điện, nhắn tin, có danh bạ và nút âm lượng. Điểm khác là điện thoại thông minh có hệ điều hành và có thể chạy được các ứng dụng.
+
+Câu 12. Trên hầu hết các điện thoại dùng hệ điều hành Android không có nút Home vật lí, nút Quay lại (Back) thường là
+*A. nút ảo trên thanh điều hướng ở dưới màn hình cảm ứng.
+B. nút vật lí ở mặt sau của máy.
+C. một biểu tượng trên thanh trạng thái ở trên cùng màn hình.
+D. một nút trong ứng dụng quản lí tệp.
+Lời giải: Các thiết bị Android này có thanh điều hướng với các nút ảo ở dưới màn hình cảm ứng, trong đó có nút Quay lại (Back) và nút Tổng quan (Overview).
+
+Câu 13. Bạn Mai muốn biểu tượng ứng dụng Điện thoại luôn hiện ở cuối tất cả các trang của màn hình chính để mở cho nhanh. Mai nên đặt biểu tượng đó vào
+A. thư mục Download.
+B. thanh trạng thái.
+C. thanh điều hướng.
+*D. thanh truy cập nhanh.
+Lời giải: Thanh truy cập nhanh chứa các ứng dụng hay dùng và được lặp lại ở cuối tất cả các trang của màn hình chính.
+
+Câu 14. Theo SGK, ứng dụng nào sau đây thường có sẵn trên điện thoại thông minh, không cần cài thêm?
+*A. Trình duyệt.
+B. Zoom.
+C. Google Meet.
+D. Google Drive.
+Lời giải: Ứng dụng thường dùng có sẵn: chụp ảnh và quản lí kho ảnh, trình duyệt, email, máy tính, lịch, hẹn giờ, báo thức, chợ phần mềm. Zoom, Google Meet, Google Drive là các ứng dụng người dùng cài thêm từ chợ phần mềm.
+
+Câu 15. Phát biểu nào sau đây đúng về cách tổ chức tệp trên điện thoại thông minh?
+A. Điện thoại chỉ lưu được tệp ảnh, không lưu được loại tệp khác.
+B. Tất cả các tệp được đặt chung một chỗ, điện thoại không có thư mục.
+C. Mỗi thư mục chỉ chứa được đúng một tệp.
+*D. Cấu trúc thư mục bắt đầu từ thư mục gốc, mỗi thư mục có thể chứa các thư mục khác, các tệp được đặt trong các thư mục.
+Lời giải: Hệ thống tệp trên điện thoại tổ chức theo cấu trúc phân cấp: bắt đầu từ thư mục gốc, trong mỗi thư mục lại có thể mở nhiều thư mục, các tệp được đặt trong các thư mục.
+
+Câu 16. Điện thoại thông minh đang tắt nguồn. Muốn khởi động máy, em bấm nút nào?
+A. Nút bật/tắt âm thanh.
+B. Nút tăng âm lượng.
+C. Nút giảm âm lượng.
+*D. Nút khoá.
+Lời giải: Nút khoá dùng để bật máy hoặc tắt màn hình; SGK hướng dẫn bấm nút khoá để khởi động điện thoại.
+
+Câu 17. Bạn Hùng đang dùng Zoom trên điện thoại Android, muốn trở về ngay màn hình chính. Hùng nên bấm nút nào?
+*A. Nút Home.
+B. Nút Tổng quan (Overview).
+C. Nút giảm âm lượng.
+D. Nút bật/tắt âm thanh.
+Lời giải: Bấm nút Home để trở về màn hình chính. Nút Tổng quan hiển thị danh sách ứng dụng đang chạy; các nút âm lượng dùng để chỉnh âm thanh.
+
+Câu 18. Bạn Tú đã quen dùng điện thoại thông minh, nay mượn một máy tính bảng để học. Theo SGK, nhận xét nào sau đây đúng?
+A. Tú phải học lại cách dùng từ đầu vì hai loại máy hoàn toàn khác nhau.
+B. Máy tính bảng không cài được ứng dụng học trực tuyến.
+*C. Về cơ bản, máy tính bảng có giao diện và cách thức sử dụng tương tự điện thoại thông minh nên Tú dễ làm quen.
+D. Máy tính bảng không có màn hình chính.
+Lời giải: Theo SGK, về cơ bản điện thoại thông minh và máy tính bảng có giao diện và cách thức sử dụng tương tự như nhau.
+
+Câu 19. Để chụp một tấm ảnh, mở xem rồi xoá ảnh đó, bạn Lan cần làm các việc sau:
+(1) Chạm và giữ tệp ảnh để chọn tệp.
+(2) Mở ứng dụng Máy ảnh và chụp ảnh.
+(3) Bấm nút Xoá.
+(4) Mở ứng dụng quản lí tệp, tìm đến thư mục chứa ảnh vừa chụp, chạm vào tệp để mở xem, rồi quay lại danh sách tệp.
+Thứ tự hợp lí là
+*A. (2) → (4) → (1) → (3).
+B. (4) → (2) → (1) → (3).
+C. (2) → (1) → (4) → (3).
+D. (2) → (4) → (3) → (1).
+Lời giải: Phải chụp ảnh trước (2), sau đó tìm và mở xem ảnh (4), rồi chạm và giữ để chọn tệp (1) thì mới hiện nút Xoá để bấm (3).
+
+Câu 20. Thẻ nhớ của một điện thoại còn trống 3 GB. Mỗi ảnh chụp có dung lượng khoảng 4 MB. Biết 1 GB = 1024 MB, thẻ nhớ đó lưu thêm được tối đa khoảng bao nhiêu ảnh?
+A. 750 ảnh.
+B. 1024 ảnh.
+*C. 768 ảnh.
+D. 12 ảnh.
+Lời giải: 3 GB = 3 × 1024 = 3072 MB. Số ảnh: 3072 : 4 = 768 ảnh.
+
+Câu 21. Trong ứng dụng quản lí tệp, bạn Nam đã chọn được một tệp ảnh và thấy hiện các nút Di chuyển, Sao chép, Chia sẻ, Xoá. Nam muốn gửi ảnh đó cho bạn qua một ứng dụng nhắn tin. Nam nên bấm nút nào?
+A. Di chuyển.
+B. Sao chép.
+*C. Chia sẻ.
+D. Xoá.
+Lời giải: Nút Chia sẻ dùng để gửi tệp sang ứng dụng khác (nhắn tin, thư điện tử...). Di chuyển, Sao chép chỉ chuyển hoặc chép tệp sang thư mục khác trong máy; Xoá làm mất tệp.
+
+Câu 22. Bạn Bình muốn biết điện thoại còn bao nhiêu phần trăm pin và có đang kết nối mạng hay không. Bình nhìn vào phần nào trên màn hình chính?
+A. Thanh điều hướng.
+B. Thanh truy cập nhanh.
+*C. Thanh trạng thái.
+D. Nút Tổng quan.
+Lời giải: Thanh trạng thái hiển thị tình trạng kết nối, thời gian hiện tại, tỉ lệ % pin còn lại,...
+
+Câu 23. Bộ nhớ trong của một điện thoại có dung lượng 64 GB, đã dùng hết 40 GB. Mỗi đoạn video quay bằng máy có dung lượng khoảng 1,5 GB. Có thể lưu thêm tối đa bao nhiêu đoạn video như vậy?
+A. 24 đoạn.
+*B. 16 đoạn.
+C. 26 đoạn.
+D. 42 đoạn.
+Lời giải: Dung lượng còn trống: 64 − 40 = 24 GB. Số đoạn video: 24 : 1,5 = 16 đoạn.
+
+Câu 24. Bạn An có hai tệp ảnh cùng nội dung chụp từ điện thoại: anh.jpg (cùng định dạng .jpeg) và anh.png. Phát biểu nào sau đây đúng?
+A. Cả hai đều là ảnh bitmap nguyên gốc, không nén.
+*B. Tệp .png nén không mất mát chất lượng, còn tệp .jpg nén có mất mát chất lượng.
+C. Tệp .jpg nén không mất mát chất lượng, còn tệp .png nén có mất mát chất lượng.
+D. Tệp .jpg là tệp âm thanh, tệp .png là tệp ảnh.
+Lời giải: Theo Bài 6: ảnh .jpeg nén có mất mát chất lượng nhưng tệp khá nhỏ; ảnh .png có độ nén tốt, không mất mát chất lượng, có thể có nền trong suốt.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Hà liệt kê các thiết bị trong nhà: điện thoại thông minh, máy tính bảng, đồng hồ thông minh, máy đọc sách điện tử.
+a) Cả bốn thiết bị đều là những PDA phổ biến theo SGK. (Đ)
+b) PDA hiện nay thường có các cổng giao tiếp như USB, thẻ nhớ. (Đ)
+c) Máy đọc sách điện tử không phải là thiết bị số vì chỉ hiển thị chữ. (S)
+d) Máy tính bảng không thể dùng để đọc sách điện tử. (S)
+Lời giải: a) SGK kể điện thoại thông minh, máy tính bảng, đồng hồ thông minh, máy đọc sách là các PDA phổ biến. b) Đúng theo SGK. c) Máy đọc sách điện tử là thiết bị số (một loại PDA); chữ trên màn hình cũng là dữ liệu số. d) Máy tính bảng là PDA tích hợp nhiều ứng dụng, trong đó có thể cài ứng dụng đọc sách điện tử; đọc sách là một trong những ứng dụng tiêu biểu của máy tính bảng.
+
+Câu 2. Bạn Tú tìm hiểu ứng dụng quản lí tệp trên điện thoại của mình.
+a) Các ứng dụng có tên như File Manager, My Files, Files, File Explorer nhiều khả năng là ứng dụng quản lí tệp. (Đ)
+b) Không gian nhớ của máy, của thẻ nhớ hay dịch vụ lưu trữ đám mây tương tự như các ổ đĩa trong máy tính. (Đ)
+c) Ứng dụng quản lí tệp chỉ cho xem tên tệp, không mở được tệp ảnh để xem. (S)
+d) Mọi dòng điện thoại đều dùng chung một ứng dụng quản lí tệp có giao diện giống hệt nhau. (S)
+Lời giải: a), b) Đúng theo SGK. c) Trong ứng dụng quản lí tệp có thể mở, chọn, xem, sao chép, di chuyển các tệp, ví dụ mở để xem các tệp ảnh chụp. d) SGK nêu: mỗi dòng điện thoại có thể dùng ứng dụng quản lí tệp có giao diện riêng.
+
+Câu 3. Bạn Mai muốn lưu giữ 120 ảnh chụp bằng điện thoại thông minh, mỗi ảnh khoảng 2,5 MB.
+a) Mai có thể nối điện thoại với máy tính bằng cáp USB để sao chép ảnh vào một thư mục trên máy tính. (Đ)
+b) Nếu tải ảnh lên Google Drive thì khi có kết nối Internet, Mai có thể xem lại ảnh từ thiết bị khác. (Đ)
+c) Tổng dung lượng của 120 ảnh là khoảng 300 MB. (Đ)
+d) Sau khi sao chép ảnh sang máy tính, các ảnh trên điện thoại tự động bị xoá. (S)
+Lời giải: a) Cách làm ở phần Vận dụng của bài. b) Google Drive là dịch vụ lưu trữ đám mây, ảnh lưu trên mạng nên xem được từ thiết bị khác có Internet. c) 120 × 2,5 = 300 MB. d) Sao chép tạo thêm một bản ở nơi mới, tệp gốc trên điện thoại vẫn còn.
+
+Câu 4. Bạn Linh muốn cài thêm ứng dụng MS Teams vào điện thoại thông minh để học trực tuyến.
+a) Linh có thể lấy ứng dụng MS Teams từ chợ phần mềm trên mạng để cài đặt. (Đ)
+b) Từ "app" là cách gọi tắt của từ application (ứng dụng). (Đ)
+c) MS Teams chỉ chạy được trên máy tính để bàn, không cài được trên điện thoại. (S)
+d) Ứng dụng tải từ chợ phần mềm là ứng dụng do người dùng cài thêm, khác với ứng dụng nhà sản xuất cài đặt sẵn. (Đ)
+Lời giải: a) Người dùng có thể cài thêm ứng dụng lấy từ chợ phần mềm trên mạng, ví dụ Zoom, MS Teams, Google Meet. b) Đúng theo SGK. c) SGK nêu MS Teams là ứng dụng có thể cài thêm trên điện thoại để học trực tuyến. d) Đúng: ứng dụng có hai nguồn, do nhà sản xuất cài sẵn hoặc do người dùng cài thêm.

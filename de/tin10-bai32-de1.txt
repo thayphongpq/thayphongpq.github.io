@@ -1,0 +1,326 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Lệnh `print("Nguyễn Thị Mai Hương".split())` in ra kết quả nào?
+*A. ['Nguyễn', 'Thị', 'Mai', 'Hương']
+B. ['Nguyễn Thị Mai Hương']
+C. NguyễnThịMaiHương
+D. ['Nguyễn', ' ', 'Thị', ' ', 'Mai', ' ', 'Hương']
+Lời giải: Lệnh split() không có tham số tách xâu theo các dấu cách và trả về danh sách các từ (không chứa dấu cách): ['Nguyễn', 'Thị', 'Mai', 'Hương'].
+
+Câu 2. Lệnh `print(" ".join(["Thị", "Mai"]))` in ra kết quả nào?
+A. ThịMai
+*B. Thị Mai
+C. ['Thị Mai']
+D. Thị, Mai
+Lời giải: Lệnh " ".join(danh sách) nối các xâu trong danh sách thành một xâu, xen giữa hai xâu liền nhau là dấu cách: Thị Mai.
+
+Câu 3. Biểu thức `"Mai" in ["Thị", "Mai"]` có giá trị nào?
+A. False
+B. 1
+C. "Mai"
+*D. True
+Lời giải: Toán tử in kiểm tra một giá trị có là phần tử của danh sách hay không và cho giá trị True hoặc False. "Mai" có trong danh sách nên kết quả là True.
+
+Câu 4. Một người đi từ Trái Đất sang một hành tinh khác. Đại lượng nào sau đây của người đó KHÔNG thay đổi?
+*A. Khối lượng
+B. Trọng lượng
+C. Gia tốc trọng trường tại nơi người đó đứng
+D. Lực hút của hành tinh lên người đó
+Lời giải: Khối lượng của vật (tính bằng kg) không thay đổi. Gia tốc trọng trường g mỗi hành tinh một khác, nên trọng lượng P = m × g (lực hút của hành tinh lên người đó) cũng thay đổi.
+
+Câu 5. Lệnh nào sau đây nhập từ bàn phím một số thực và gán cho biến P_earth?
+A. `P_earth = int(input())`
+*B. `P_earth = float(input())`
+C. `P_earth = input()`
+D. `P_earth = str(input())`
+Lời giải: input() trả về xâu kí tự; float() đổi xâu thành số thực. int() chỉ đổi được xâu biểu diễn số nguyên; input() và str(input()) vẫn là xâu.
+
+Câu 6. Lệnh `print(round(3.14159, 3))` in ra kết quả nào?
+A. 3.141
+B. 3.14
+*C. 3.142
+D. 3.1416
+Lời giải: round(x, 3) làm tròn x đến 3 chữ số thập phân. Chữ số thứ tư sau dấu chấm là 5 (của 3.14159, phần sau còn 9) nên làm tròn lên: 3.142.
+
+Câu 7. Lệnh nào sau đây đổi xâu "08" thành số nguyên 8?
+A. `str("08")`
+B. `len("08")`
+C. `float("08")`
+*D. `int("08")`
+Lời giải: int("08") cho số nguyên 8 (bỏ số 0 ở đầu). float("08") cho số thực 8.0; len("08") là độ dài xâu (bằng 2); str("08") vẫn là xâu.
+
+Câu 8. Cho ds là một danh sách các họ tên. Lệnh nào sau đây thêm xâu hoten vào cuối danh sách ds?
+A. `ds.insert(hoten)`
+B. `ds.remove(hoten)`
+*C. `ds.append(hoten)`
+D. `ds.clear(hoten)`
+Lời giải: append(x) bổ sung phần tử x vào cuối danh sách. insert cần hai tham số (vị trí, giá trị); remove(x) xoá phần tử x; clear() xoá toàn bộ danh sách.
+
+Câu 9. Danh sách `thang = [31,28,31,30,31,30,31,31,30,31,30,31]` lưu số ngày của 12 tháng, từ tháng 1 đến tháng 12. Số ngày của tháng 12 là phần tử nào?
+A. thang[12]
+*B. thang[11]
+C. thang[10]
+D. thang[1]
+Lời giải: Danh sách có 12 phần tử, chỉ số từ 0 đến 11; tháng m ứng với phần tử thang[m-1]. Tháng 12 là thang[11]; thang[12] không tồn tại.
+
+Câu 10. Lệnh `print("08-02-2021".split("-"))` in ra kết quả nào?
+*A. ['08', '02', '2021']
+B. [8, 2, 2021]
+C. ['08-02-2021']
+D. ['08', '-', '02', '-', '2021']
+Lời giải: split("-") tách xâu tại các dấu "-" và bỏ các dấu này; kết quả là danh sách 3 xâu ['08', '02', '2021'] (vẫn là xâu, chưa đổi thành số).
+
+Câu 11. Cho đoạn chương trình sau:
+```python
+hoten = "Phan Bội Châu"
+slist = hoten.split()
+n = len(slist)
+print(slist[1:n-1])
+```
+Chương trình in ra kết quả nào?
+A. Bội
+*B. ['Bội']
+C. ['Bội', 'Châu']
+D. ['Phan', 'Bội']
+Lời giải: slist = ['Phan', 'Bội', 'Châu'], n = 3. slist[1:2] là danh sách gồm phần tử chỉ số 1: ['Bội'] (lát cắt của danh sách vẫn là danh sách).
+
+Câu 12. Theo lịch hiện hành, năm nhuận là năm chia hết cho 400, hoặc chia hết cho 4 nhưng không chia hết cho 100. Năm nào sau đây KHÔNG là năm nhuận?
+A. 2028
+B. 1600
+*C. 1800
+D. 2004
+Lời giải: 1800 chia hết cho 4 và cho 100 nhưng không chia hết cho 400 nên không nhuận. 1600 chia hết cho 400; 2028 và 2004 chia hết cho 4, không chia hết cho 100.
+
+Câu 13. Cho đoạn chương trình sau:
+```python
+ds = ["Toán", "Vật lí", "Hoá học", "Tin học", "Sinh học"]
+k = 4
+print(ds[k-1])
+```
+Chương trình in ra kết quả nào?
+A. Sinh học
+B. Hoá học
+*C. Tin học
+D. Chương trình báo lỗi
+Lời giải: k - 1 = 3; phần tử chỉ số 3 (phần tử thứ tư) là "Tin học".
+
+Câu 14. Cho đoạn chương trình sau:
+```python
+def string(w):
+    s = ""
+    for i in range(len(w)):
+        s = s + str(i+1) + ". " + w[i] + " "
+    return s
+print(string(["Hoả", "Kim"]) + ":")
+```
+Chương trình in ra kết quả nào?
+A. 1. Hoả 2. Kim:
+*B. 1. Hoả 2. Kim :
+C. 0. Hoả 1. Kim :
+D. 1.Hoả 2.Kim:
+Lời giải: Với i = 0 thêm "1. Hoả ", với i = 1 thêm "2. Kim " (mỗi lần có dấu cách ở cuối). Nối thêm ":" được "1. Hoả 2. Kim :" (có dấu cách trước dấu hai chấm).
+
+Câu 15. Cho đoạn chương trình sau:
+```python
+thang = [31,28,31,30,31,30,31,31,30,31,30,31]
+dem = 0
+for x in thang:
+    if x == 31:
+        dem = dem + 1
+print(dem)
+```
+Chương trình in ra kết quả nào?
+A. 5
+*B. 7
+C. 6
+D. 12
+Lời giải: Vòng for duyệt từng phần tử của danh sách thang và đếm các phần tử bằng 31: tháng 1, 3, 5, 7, 8, 10, 12, có 7 phần tử. Chương trình in 7.
+
+Câu 16. Lệnh `print(8, "-", 2, "-", 2021)` in ra kết quả nào?
+A. 8-2-2021
+B. 08 - 02 - 2021
+*C. 8 - 2 - 2021
+D. 8 -2 -2021
+Lời giải: Lệnh print in các giá trị, xen giữa hai giá trị liền nhau là một dấu cách: 8 - 2 - 2021.
+
+Câu 17. Một bạn có trọng lượng 588 N trên Trái Đất (g = 9,8 m/s²). Gia tốc trọng trường trên Hoả tinh là g = 3,711 m/s². Trọng lượng của bạn đó trên Hoả tinh là bao nhiêu?
+*A. 222,66 N
+B. 60 N
+C. 1552,8 N
+D. 2182,1 N
+Lời giải: P = P0 × g / 9,8 = 588 × 3,711 / 9,8 = 60 × 3,711 = 222,66 (N). 60 là khối lượng (kg), không phải trọng lượng.
+
+Câu 18. Cho đoạn chương trình sau:
+```python
+hoten = "Trần Quốc Toản"
+kq = ""
+for t in hoten.split():
+    kq = kq + t[0]
+print(kq)
+```
+Chương trình in ra kết quả nào?
+*A. TQT
+B. T Q T
+C. Trần
+D. ['T', 'Q', 'T']
+Lời giải: hoten.split() cho ['Trần', 'Quốc', 'Toản']; t[0] là chữ cái đầu của mỗi từ. Các chữ được nối liền nhau vào xâu kq (không thêm dấu cách): TQT.
+
+Câu 19. Cho đoạn chương trình sau:
+```python
+BANG = "AĂÂBCDĐE"
+def khoa(xau):
+    kq = []
+    for c in xau:
+        kq.append(BANG.find(c))
+    return kq
+print(khoa("ĐĂ"))
+```
+Chương trình in ra kết quả nào?
+A. [7, 2]
+*B. [6, 1]
+C. [5, 1]
+D. [6, 2]
+Lời giải: Trong BANG, các chữ có chỉ số A:0, Ă:1, Â:2, B:3, C:4, D:5, Đ:6, E:7. Đ có chỉ số 6, Ă có chỉ số 1 nên kết quả [6, 1].
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+s = "Nguyen Van An"
+dem = 0
+for c in s:
+    if c == " ":
+        dem = dem + 1
+print(dem + 1)
+```
+Chương trình in ra kết quả nào?
+A. 2
+*B. 3
+C. 13
+D. 11
+Lời giải: Xâu có 2 dấu cách nên dem = 2; chương trình in dem + 1 = 3 (bằng số từ của họ tên).
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+def nhuan(y):
+    return y%400 == 0 or (y%4 == 0 and y%100 != 0)
+
+dem = 0
+for y in range(2010, 2030):
+    if nhuan(y):
+        dem = dem + 1
+print(dem)
+```
+Chương trình in ra kết quả nào?
+A. 4
+B. 6
+C. 20
+*D. 5
+Lời giải: range(2010, 2030) gồm các năm 2010 đến 2029. Các năm nhuận: 2012, 2016, 2020, 2024, 2028, có 5 năm. (20 là số năm được duyệt.)
+
+Câu 22. Cho đoạn chương trình sau:
+```python
+def tach(hoten):
+    s = hoten.split()
+    return s[0], s[len(s)-1]
+
+ho, ten = tach("Võ Thị Sáu")
+print(ten, ho)
+```
+Chương trình in ra kết quả nào?
+*A. Sáu Võ
+B. Võ Sáu
+C. Thị Sáu Võ
+D. Chương trình báo lỗi
+Lời giải: Hàm trả về hai giá trị s[0] = "Võ" và s[2] = "Sáu", gán lần lượt cho ho và ten. Lệnh print(ten, ho) in Sáu Võ.
+
+Câu 23. Cho đoạn chương trình sau:
+```python
+a = [3, 5, 7]
+print(a[3])
+```
+Khi chạy, chương trình gặp tình huống nào?
+A. In ra 7
+B. Báo lỗi ValueError
+C. Báo lỗi NameError
+*D. Báo lỗi IndexError
+Lời giải: Danh sách a có 3 phần tử, chỉ số 0, 1, 2. a[3] không tồn tại nên chương trình báo lỗi IndexError (list index out of range).
+
+Câu 24. Theo lịch hiện hành, năm nhuận là năm chia hết cho 400, hoặc chia hết cho 4 nhưng không chia hết cho 100. Chương trình kiểm tra ngày tháng năm (nhập theo dạng ngày-tháng-năm) báo "hợp lệ" với bộ dữ liệu nào sau đây?
+A. 31-04-2027
+B. 29-02-2027
+*C. 30-04-2027
+D. 31-06-2027
+Lời giải: Tháng 4 và tháng 6 chỉ có 30 ngày nên 31-04 và 31-06 không hợp lệ. 2027 không chia hết cho 4 nên không nhuận, tháng 2 có 28 ngày: 29-02-2027 không hợp lệ. Chỉ 30-04-2027 hợp lệ.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho chương trình sau:
+```python
+hoten = "Tôn Nữ Thị Ngọc Lan"
+slist = hoten.split()
+n = len(slist)
+ho = slist[0]
+ten = slist[n-1]
+dem = " ".join(slist[1:n-1])
+print(ten, ho)
+if n > 2:
+    print(dem)
+```
+a) Biến n có giá trị 5. (Đ)
+b) Dòng đầu tiên chương trình in ra là: Lan Tôn (Đ)
+c) Biến dem có giá trị "Nữ Thị Ngọc Lan". (S)
+d) Nếu thay dòng đầu bằng hoten = "Lê Na" thì chương trình in ra hai dòng. (S)
+Lời giải: a) slist = ['Tôn', 'Nữ', 'Thị', 'Ngọc', 'Lan'] nên n = 5. b) ten = slist[4] = "Lan", ho = slist[0] = "Tôn", print(ten, ho) in Lan Tôn. c) slist[1:4] gồm các phần tử chỉ số 1, 2, 3 (không lấy chỉ số 4) nên dem = "Nữ Thị Ngọc". d) Khi đó n = 2, điều kiện n > 2 sai nên chỉ in một dòng: Na Lê.
+
+Câu 2. Cho chương trình sau (g tính bằng m/s², trọng lượng tính bằng N):
+```python
+planet = ["Mặt Trăng", "Hoả tinh", "Kim tinh", "Mộc tinh", "Thổ tinh", "Mặt Trời"]
+gravities = [1.62, 3.711, 8.83, 24.79, 10.44, 274.0]
+P_earth = 392
+k = 5
+P = round(P_earth * gravities[k-1] / 9.8, 3)
+print(planet[k-1], P)
+```
+a) Người có trọng lượng 392 N trên Trái Đất (g = 9,8 m/s²) thì có khối lượng 40 kg. (Đ)
+b) Chương trình in ra: Thổ tinh 417.6 (Đ)
+c) Nếu thay k = 5 bằng k = 4 thì giá trị P in ra lớn hơn 1000. (S)
+d) Nếu thay k = 5 bằng k = 0 thì chương trình báo lỗi IndexError. (S)
+Lời giải: a) m = 392 / 9,8 = 40 (kg). b) k - 1 = 4: planet[4] = "Thổ tinh", g = 10.44; P = 40 × 10,44 = 417,6, in Thổ tinh 417.6. c) k = 4 là Mộc tinh, g = 24.79: P = 40 × 24,79 = 991,6 < 1000. d) k - 1 = -1, chỉ số -1 là phần tử cuối của danh sách nên không lỗi; chương trình in Mặt Trời 10960.0.
+
+Câu 3. Cho chương trình sau:
+```python
+def nhuan(year):
+    return year%400 == 0 or (year%4 == 0 and year%100 != 0)
+
+def hople(day, month, year):
+    thang = [31,28,31,30,31,30,31,31,30,31,30,31]
+    if nhuan(year):
+        thang[1] = 29
+    return year > 0 and 1 <= month <= 12 and 1 <= day <= thang[month-1]
+```
+a) `hople(29, 2, 2024)` trả về True. (Đ)
+b) `hople(29, 2, 2023)` trả về True. (S)
+c) `hople(31, 9, 2023)` trả về False. (Đ)
+d) `hople(0, 1, 2024)` trả về True. (S)
+Lời giải: a) 2024 chia hết cho 4, không chia hết cho 100 nên nhuận, tháng 2 có 29 ngày: hợp lệ, trả về True. b) 2023 không nhuận, tháng 2 chỉ có 28 ngày nên trả về False. c) Tháng 9 có 30 ngày, ngày 31 không hợp lệ nên trả về False. d) Điều kiện 1 <= day sai (day = 0) nên trả về False.
+
+Câu 4. Cho hàm phân tích số tự nhiên n ra thừa số nguyên tố sau, chỉ thử các ước k khi k*k <= m:
+```python
+def phantich(n):
+    m = n
+    k = 2
+    NT = []
+    while k*k <= m:
+        if m % k == 0:
+            NT.append(k)
+            m = m // k
+        else:
+            k = k + 1
+    if m > 1:
+        NT.append(m)
+    return NT
+```
+a) `phantich(60)` trả về [2, 2, 3, 5]. (Đ)
+b) `phantich(1)` trả về [1]. (S)
+c) `phantich(97)` trả về một danh sách có đúng 1 phần tử. (Đ)
+d) Khi gọi `phantich(49)`, thân vòng lặp while được thực hiện 7 lần. (S)
+Lời giải: a) m = 60 → 30 → 15 (chia 2 hai lần); k tăng lên 3, 15 → 5; k = 3, 3*3 = 9 > 5 nên thoát; m = 5 > 1 được thêm vào: [2, 2, 3, 5]. b) m = 1, 2*2 > 1 nên không lặp; m = 1 không lớn hơn 1 nên NT = []. c) 97 là số nguyên tố: thử k = 2 đến 9 đều không chia hết, 10*10 > 97 thì thoát, m = 97 được thêm vào: NT = [97]. d) k = 2, 3, 4, 5, 6 không chia hết (5 lần, mỗi lần tăng k); k = 7 chia hết, m = 7 (1 lần); sau đó 7*7 = 49 > 7 nên thoát. Thân vòng lặp thực hiện 6 lần.

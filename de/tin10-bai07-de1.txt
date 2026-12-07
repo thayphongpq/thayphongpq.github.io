@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. PDA là viết tắt của cụm từ tiếng Anh nào?
+A. Portable Data Application
+B. Personal Data Archive
+C. Public Digital Access
+*D. Personal Digital Assistant
+Lời giải: PDA là viết tắt của Personal Digital Assistant, nghĩa là trợ thủ số cá nhân.
+
+Câu 2. Ban đầu, các thiết bị PDA thường có những chức năng cơ bản nào sau đây?
+A. Chỉnh sửa video, thiết kế đồ hoạ, lập trình.
+B. In tài liệu, quét ảnh, phô tô.
+C. Đo huyết áp, đo đường huyết, đo nhiệt độ cơ thể.
+*D. Sổ lịch, đồng hồ có báo thức, sổ danh bạ, sổ ghi nhớ, máy tính bỏ túi.
+Lời giải: Ban đầu PDA thường có sổ lịch ghi lịch công tác, đồng hồ có thể đặt giờ báo thức, sổ danh bạ, danh sách việc cần làm, sổ ghi nhớ (notes), máy tính bỏ túi,...
+
+Câu 3. Trên điện thoại thông minh, nút khoá dùng để
+*A. bật máy hoặc tắt màn hình.
+B. tăng âm lượng.
+C. mở danh sách các ứng dụng đang chạy.
+D. mở ứng dụng quản lí tệp.
+Lời giải: Theo SGK, nút khoá dùng để bật máy hoặc tắt màn hình; bấm nút khoá để khởi động điện thoại.
+
+Câu 4. Ngoài nút khoá và các nút tăng/giảm âm lượng, một số điện thoại thông minh còn có thêm nút vật lí nào sau đây?
+A. Nút đổi hệ điều hành.
+B. Nút tăng dung lượng bộ nhớ.
+*C. Nút bật/tắt âm thanh.
+D. Nút sạc pin.
+Lời giải: Phía hai bên thân máy thường có nút khoá, nút tăng/giảm âm lượng; một số máy có nút bật/tắt âm thanh.
+
+Câu 5. Hầu hết các thiết bị dùng hệ điều hành Android không trang bị nút Home vật lí. Thay vào đó, các thiết bị này có
+A. một nút Home vật lí đặt ở mặt sau của máy.
+B. một nút Home chỉ xuất hiện khi tắt màn hình.
+C. một thanh trượt ở cạnh phải màn hình để chỉnh độ sáng.
+*D. thanh điều hướng với các nút ảo ở dưới màn hình cảm ứng.
+Lời giải: Thay cho nút Home vật lí là thanh điều hướng (navigation bar) với các nút ảo ở dưới màn hình cảm ứng.
+
+Câu 6. Hệ điều hành Android là của hãng nào?
+A. Apple.
+B. Microsoft.
+C. Samsung.
+*D. Google.
+Lời giải: Hai hệ điều hành phổ biến là iOS của hãng Apple và Android của hãng Google.
+
+Câu 7. Theo SGK, nhóm nào sau đây gồm các chức năng thiết yếu của điện thoại?
+*A. Gọi điện, nhắn tin, quản lí danh bạ.
+B. Chơi trò chơi, xem phim, nghe nhạc.
+C. Học trực tuyến, lưu trữ đám mây, xem bản đồ.
+D. Chỉnh sửa ảnh, quay phim, ghi âm.
+Lời giải: Một số chức năng thiết yếu của điện thoại là gọi điện, nhắn tin, quản lí danh bạ.
+
+Câu 8. Trên điện thoại, ứng dụng có tên nào sau đây nhiều khả năng là ứng dụng quản lí tệp?
+A. Máy ảnh.
+B. Maps.
+*C. My Files.
+D. YouTube.
+Lời giải: Ứng dụng quản lí tệp thường có tên như File Manager, My File(s), Files, File Explorer, File Browser... Máy ảnh dùng để chụp ảnh; Maps là bản đồ; YouTube để xem video.
+
+Câu 9. Trên màn hình chính của điện thoại thông minh, thanh trạng thái hiển thị những thông tin nào?
+*A. Tình trạng kết nối, thời gian hiện tại, tỉ lệ phần trăm pin còn lại.
+B. Các tệp ảnh vừa chụp.
+C. Danh bạ điện thoại.
+D. Lịch công tác trong tuần.
+Lời giải: Thanh trạng thái hiển thị tình trạng kết nối, thời gian hiện tại, tỉ lệ % pin còn lại,...
+
+Câu 10. Vì sao đồng hồ thông minh được xếp vào nhóm thiết bị PDA?
+A. Vì có màn hình lớn hơn máy tính để bàn.
+B. Vì chỉ có một chức năng duy nhất là xem giờ.
+*C. Vì là thiết bị số nhỏ gọn, tích hợp nhiều chức năng hữu ích và có khả năng kết nối mạng.
+D. Vì không cần dùng pin hay nguồn điện.
+Lời giải: PDA là thiết bị số tích hợp nhiều chức năng và phần mềm ứng dụng hữu ích cho người dùng với đặc điểm quan trọng là nhỏ gọn, có khả năng kết nối mạng. Đồng hồ thông minh có đủ các đặc điểm này.
+
+Câu 11. Trong ứng dụng quản lí tệp trên điện thoại, muốn làm xuất hiện các nút điều khiển (di chuyển, sao chép, chia sẻ, xoá) cho một tệp, em thực hiện thao tác nào?
+A. Vuốt màn hình lên trên.
+*B. Chạm và giữ lâu một chút vào tệp đó.
+C. Bấm nút khoá.
+D. Bấm nút tăng âm lượng.
+Lời giải: Nếu chọn thư mục hay tệp bằng cách chạm và giữ lâu một chút, sẽ xuất hiện các nút điều khiển để di chuyển, sao chép, chia sẻ hoặc xoá.
+
+Câu 12. Đặc điểm nào sau đây là của thanh truy cập nhanh trên màn hình chính?
+A. Chỉ xuất hiện ở trang đầu tiên của màn hình chính.
+B. Chứa tất cả các ứng dụng đã cài trên máy.
+C. Chỉ chứa các ứng dụng do người dùng tự cài.
+*D. Chứa các ứng dụng hay dùng và được lặp lại ở cuối tất cả các trang của màn hình chính.
+Lời giải: Thanh truy cập nhanh chứa các ứng dụng hay dùng, sẽ được lặp lại ở cuối tất cả các trang của màn hình chính.
+
+Câu 13. Bạn An đang đọc một bài viết trong trình duyệt trên điện thoại Android, muốn trở lại màn hình vừa xem trước đó. An nên bấm nút nào?
+*A. Nút Quay lại (Back).
+B. Nút Tổng quan (Overview).
+C. Nút khoá.
+D. Nút giảm âm lượng.
+Lời giải: Nút Quay lại (Back) trên thanh điều hướng đưa về màn hình vừa xem trước đó. Nút Tổng quan hiển thị danh sách ứng dụng đang chạy; nút khoá bật máy hoặc tắt màn hình.
+
+Câu 14. Màn hình chính của điện thoại đã kín chỗ. Khi cài thêm ứng dụng mới thì
+A. máy không cài được ứng dụng mới nữa.
+B. biểu tượng của một ứng dụng cũ bị xoá để lấy chỗ.
+*C. có thêm các trang của màn hình chính để chứa biểu tượng của các ứng dụng mới.
+D. ứng dụng mới được cài nhưng không có biểu tượng.
+Lời giải: Với kích thước hữu hạn của màn hình chính, khi màn hình hết chỗ sẽ có thêm các trang để chứa các biểu tượng của các ứng dụng mới.
+
+Câu 15. Trong ứng dụng quản lí tệp, các không gian nhớ của máy, của thẻ nhớ hay dịch vụ lưu trữ đám mây có vai trò tương tự như
+*A. các ổ đĩa trong máy tính.
+B. các tệp văn bản trong máy tính.
+C. các biểu tượng trên màn hình nền của máy tính.
+D. bàn phím và chuột của máy tính.
+Lời giải: Theo SGK, các không gian nhớ của máy, của thẻ nhớ hay dịch vụ lưu trữ đám mây tương tự như các ổ đĩa trong máy tính.
+
+Câu 16. Phát biểu nào sau đây đúng khi so sánh điện thoại thông minh và máy tính bảng?
+A. Máy tính bảng không có màn hình cảm ứng.
+B. Điện thoại thông minh không cài thêm được ứng dụng.
+*C. Về cơ bản, hai loại thiết bị có giao diện và cách thức sử dụng tương tự nhau.
+D. Máy tính bảng không có bộ nhớ trong để lưu tệp.
+Lời giải: Theo SGK, về cơ bản điện thoại thông minh và máy tính bảng có giao diện và cách thức sử dụng tương tự như nhau.
+
+Câu 17. Theo SGK, người sử dụng có thể cài đặt thêm các ứng dụng khác lấy từ đâu xuống điện thoại?
+A. Từ thanh trạng thái.
+B. Từ thư mục ảnh chụp.
+C. Từ nút Tổng quan.
+*D. Từ chợ phần mềm trên mạng.
+Lời giải: Người sử dụng có thể cài đặt thêm các ứng dụng khác lấy từ chợ phần mềm trên mạng xuống, ví dụ các ứng dụng học trực tuyến, lưu trữ đám mây.
+
+Câu 18. Trong ví dụ của SGK, để xem các tệp ảnh chụp bằng máy ảnh của điện thoại, em lần lượt mở các mục theo đường dẫn nào?
+A. Bộ nhớ trong › Camera › DCIM
+*B. Bộ nhớ trong › DCIM › Camera
+C. DCIM › Bộ nhớ trong › Camera
+D. Camera › DCIM › Bộ nhớ trong
+Lời giải: Thư mục Camera nằm trong thư mục DCIM, DCIM nằm trong bộ nhớ trong. Đường dẫn: Bộ nhớ trong › DCIM › Camera.
+
+Câu 19. Bộ nhớ trong của một điện thoại còn trống 2 GB. Mỗi ảnh chụp có dung lượng khoảng 4 MB. Biết 1 GB = 1024 MB, với dung lượng còn trống đó có thể lưu thêm tối đa khoảng bao nhiêu ảnh?
+A. 500 ảnh.
+*B. 512 ảnh.
+C. 256 ảnh.
+D. 8 ảnh.
+Lời giải: 2 GB = 2 × 1024 = 2048 MB. Số ảnh: 2048 : 4 = 512 ảnh.
+
+Câu 20. Bạn Hà muốn chép 250 ảnh, mỗi ảnh khoảng 3 MB, sang một USB còn trống 1 GB (1 GB = 1024 MB). Nhận xét nào sau đây đúng?
+A. Tổng dung lượng khoảng 750 KB, USB thừa rất nhiều chỗ.
+*B. Tổng dung lượng khoảng 750 MB, USB đủ chỗ.
+C. Tổng dung lượng khoảng 750 MB, USB không đủ chỗ.
+D. Tổng dung lượng khoảng 7,5 GB, USB không đủ chỗ.
+Lời giải: 250 × 3 = 750 MB. USB còn trống 1024 MB > 750 MB nên đủ chỗ.
+
+Câu 21. Mở ứng dụng quản lí tệp, bạn Minh thấy danh sách nơi lưu trữ: "Bộ nhớ trong", "Thẻ nhớ SD – Chưa gắn", "OneDrive", "Google Drive". Nhận xét nào sau đây đúng?
+*A. Máy của Minh hiện chưa lắp thẻ nhớ SD nên chưa xem được tệp trong thẻ nhớ.
+B. Bộ nhớ trong của máy đã bị hỏng nên không mở được.
+C. Bộ nhớ trong là tên của một tệp ảnh.
+D. Google Drive là nút bấm vật lí ở cạnh thân máy.
+Lời giải: Dòng "Thẻ nhớ SD – Chưa gắn" cho biết máy chưa lắp thẻ nhớ. Không có dấu hiệu nào cho thấy bộ nhớ trong bị hỏng; Bộ nhớ trong là không gian nhớ của máy, không phải tệp; Google Drive là dịch vụ lưu trữ đám mây, không phải nút bấm.
+
+Câu 22. Bạn Lan đang dùng Zoom trên điện thoại Android. Lan muốn xem danh sách tất cả các ứng dụng đang chạy để chuyển sang ứng dụng Ghi chú vừa mở lúc trước. Lan nên bấm nút nào?
+A. Nút Home.
+B. Nút Quay lại (Back).
+*C. Nút Tổng quan (Overview).
+D. Nút khoá.
+Lời giải: Nút Tổng quan (Overview) hiển thị danh sách tất cả các ứng dụng đang chạy, từ đó chạm để chuyển sang ứng dụng cần dùng.
+
+Câu 23. Trong ứng dụng quản lí tệp, bạn Bình đã chọn được một tệp ảnh trong thư mục Camera và thấy hiện các nút Di chuyển, Sao chép, Chia sẻ, Xoá. Bình muốn ảnh vẫn còn trong thư mục Camera và có thêm một bản trong thư mục Documents. Bình nên dùng nút nào?
+A. Di chuyển.
+*B. Sao chép.
+C. Xoá.
+D. Chia sẻ.
+Lời giải: Sao chép tạo thêm một bản ở nơi mới và giữ nguyên tệp cũ. Di chuyển thì tệp ở chỗ cũ không còn nữa; Xoá làm mất tệp.
+
+Câu 24. Ảnh chụp bằng điện thoại thường được lưu thành tệp có phần mở rộng .jpg (cùng định dạng với .jpeg), ví dụ 20191003_093329.jpg. Phát biểu nào sau đây đúng về định dạng này?
+A. Là ảnh bitmap nguyên gốc, không nén.
+*B. Là ảnh đã được nén có mất mát chất lượng nhưng dung lượng tệp khá nhỏ.
+C. Là định dạng âm thanh.
+D. Là ảnh nén không mất mát chất lượng và luôn có nền trong suốt.
+Lời giải: Theo Bài 6, ảnh .jpeg là ảnh đã được nén có mất mát chất lượng nhưng tệp có dung lượng khá nhỏ, tốn ít thời gian truyền và không gian lưu trữ. Ảnh nén không mất mát, có thể có nền trong suốt là .png; ảnh bitmap nguyên gốc là .bmp.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Hoa tìm hiểu về các thiết bị PDA hiện nay.
+a) Điện thoại thông minh, máy tính bảng, đồng hồ thông minh, máy đọc sách là những PDA phổ biến. (Đ)
+b) Hồng ngoại là một trong các kết nối phổ biến trên PDA hiện nay. (S)
+c) PDA ngày nay có thể tích hợp chức năng điều khiển các thiết bị điện tử từ xa. (Đ)
+d) USB và thẻ nhớ là những cổng giao tiếp thường có trên PDA hiện nay. (Đ)
+Lời giải: a) Đây là các PDA phổ biến được SGK kể ra. b) Các kết nối, cổng giao tiếp phổ biến là USB, thẻ nhớ, bluetooth, wifi; hồng ngoại không nằm trong số đó. c) PDA ngày nay tích hợp thêm nghe nhạc, ghi âm, xem phim, gọi điện, chụp ảnh, quay phim, tìm đường, điều khiển thiết bị điện tử từ xa. d) Đúng theo SGK.
+
+Câu 2. Bạn Nam mới có điện thoại thông minh, muốn học trực tuyến và lưu bài làm lên mạng.
+a) Zoom, Google Meet, MS Teams là các chương trình hỗ trợ học tập trực tuyến. (Đ)
+b) OneDrive và Google Drive là các dịch vụ lưu trữ đám mây. (Đ)
+c) Các ứng dụng do nhà sản xuất cài đặt sẵn không có biểu tượng trên màn hình. (S)
+d) Lịch, Báo thức, Hẹn giờ là những ứng dụng chỉ có khi người dùng tự tải từ Internet về. (S)
+Lời giải: a), b) Đúng theo SGK. c) Các ứng dụng được nhà sản xuất cài đặt sẵn hoặc do người dùng cài đều được thể hiện bởi các biểu tượng trên màn hình. d) Lịch, Báo thức, Hẹn giờ là những ứng dụng thường dùng có sẵn trên điện thoại.
+
+Câu 3. Bạn Mai chụp nhiều ảnh bằng điện thoại thông minh và muốn chép ảnh sang máy tính để lưu giữ.
+a) Mai có thể nối điện thoại với máy tính bằng cáp USB để sao chép ảnh sang thư mục trên máy tính. (Đ)
+b) Hệ thống tệp trên điện thoại được tổ chức theo cấu trúc phân cấp, bắt đầu từ thư mục gốc. (Đ)
+c) Mỗi thư mục trên điện thoại chỉ chứa được tệp, không chứa được thư mục khác. (S)
+d) Nếu mỗi ảnh có dung lượng 3 MB thì 400 ảnh chiếm hơn 1 GB (1 GB = 1024 MB). (Đ)
+Lời giải: a) Điện thoại có cổng USB, nối với máy tính để sao chép ảnh (phần Vận dụng). b) Đúng theo SGK. c) Trong mỗi thư mục lại có thể mở nhiều thư mục, các tệp được đặt trong các thư mục (ví dụ thư mục DCIM chứa thư mục Camera). d) 400 × 3 = 1200 MB > 1024 MB = 1 GB.
+
+Câu 4. Bạn Lan làm bài luyện tập: chụp một tấm ảnh bằng điện thoại thông minh, tìm ảnh đó, mở xem rồi xoá đi.
+a) Lan có thể dùng ứng dụng quản lí tệp để tìm đến thư mục chứa ảnh vừa chụp. (Đ)
+b) Để xoá ảnh, Lan chạm nhanh vào tệp ảnh rồi bấm nút khoá. (S)
+c) Từ "app" là cách gọi tắt của từ application (ứng dụng). (Đ)
+d) Tệp ảnh chụp bằng điện thoại là dữ liệu hình ảnh đã được số hoá, lưu trong máy dưới dạng các dãy bit. (Đ)
+Lời giải: a) Ảnh chụp được lưu thành tệp trong thư mục của bộ nhớ, xem được bằng ứng dụng quản lí tệp. b) Chạm nhanh chỉ mở tệp; nút khoá dùng để bật máy hoặc tắt màn hình, không dùng để xoá tệp. Muốn xoá phải chọn tệp rồi bấm nút Xoá. c) Biểu tượng ứng dụng (application – gọi tắt là app). d) Máy tính, điện thoại chỉ lưu dữ liệu dưới dạng dãy bit; ảnh chụp là hình ảnh đã được số hoá (Bài 6).
