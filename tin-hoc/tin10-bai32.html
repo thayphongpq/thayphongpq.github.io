@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 32. Ôn tập lập trình Python – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 32</small>Ôn tập lập trình Python</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 153–155.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Thực hành ôn tập lập trình Python.</li>
+  <li>Thực hành lập trình giải bài toán có tính liên môn.</li>
+</ul></div>
+
+<p>Đây là bài <b>ôn tập</b> cuối Chủ đề 5: em dùng lại mọi thứ đã học từ Bài 16 đến Bài 31 (biến, vào ra, <code>if</code>, <code>for</code>, <code>while</code>, danh sách, xâu, <code>split()</code> và <code>join()</code>, hàm, tham số, kiểm thử) để viết ba chương trình hoàn chỉnh: tách họ – đệm – tên, tính trọng lượng trên các hành tinh (liên môn với Vật lí) và kiểm tra ngày tháng hợp lệ. Bài gồm Nhiệm vụ 1, 2, 3, Luyện tập và Vận dụng. Mỗi chương trình đều có ô <b>▶ Chạy</b> để em chạy thử ngay trên trang.</p>
+
+<h2>1. Nhiệm vụ 1. Tách họ, đệm, tên</h2>
+<p><b>Nhiệm vụ 1.</b> Viết chương trình nhập họ tên đầy đủ từ bàn phím, ví dụ "Nguyễn Thị Mai Hương", sau đó tách riêng phần tên, họ, đệm và in ra màn hình.</p>
+<p><i>Hướng dẫn.</i> Trong Bài 25 chúng ta đã biết cách tách phần họ đệm và tên từ một xâu họ và tên. Bài này yêu cầu thêm tách phần <b>đệm</b>, tức là phần nằm giữa họ và tên, bằng cách sử dụng lệnh <code>join()</code>. Xâu kí tự ban đầu được tách thành một danh sách bằng lệnh <code>split()</code>. Sau khi lấy phần họ và tên, phần đệm sẽ lấy ra theo lệnh sau:</p>
+<pre><code>dem = " ".join(slist[1:n-1])</code></pre>
+<p>Trong đó <code>slist</code> là danh sách được tách ra từ xâu ban đầu, <code>n</code> là độ dài (số phần tử) của danh sách <code>slist</code>. (SGK in "độ dài của xâu slist" – thực ra slist là một <b>danh sách</b>.)</p>
+
+<figure class="hinh"><img src="hinh/tin10-h32-1.svg" width="520" height="270" alt="Xâu hoten bằng Nguyễn Thị Mai Hương được lệnh split() tách thành danh sách slist gồm 4 phần tử: slist[0] là Nguyễn, slist[1] là Thị, slist[2] là Mai, slist[3] là Hương; n bằng 4. ho bằng slist[0] cho Nguyễn; dem bằng dấu cách join slist[1:3] cho Thị Mai; ten bằng slist[3] cho Hương. Họ tên chỉ có 2 từ thì slist[1:1] rỗng, dem là xâu rỗng và không in dòng đệm."><figcaption>Hình minh hoạ: tách họ, đệm, tên bằng split() và chỉ số danh sách</figcaption></figure>
+
+<div class="py" data-vao="Nguyễn Thị Mai Hương">
+  <p class="py__de"><b>Chương trình Nhiệm vụ 1 (SGK trang 153).</b> Nhập, chạy thử và kiểm tra chương trình. Dữ liệu vào có sẵn là "Nguyễn Thị Mai Hương"; em thử thêm họ tên của mình, họ tên 2 từ (ví dụ "Lê Na") và họ tên 5 từ.</p>
+  <textarea class="py__ma" rows="10">hoten = input("Nhập họ tên đầy đủ của em: ")
+slist = hoten.split()
+n = len(slist)
+ho = slist[0]
+ten = slist[n-1]
+dem = " ".join(slist[1:n-1])
+print("Tên của em là",ten)
+print("Họ của em là",ho)
+if n > 2:
+    print("Đệm của em là",dem)</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Với "Nguyễn Thị Mai Hương", sau dòng nhập chương trình in:</p><pre class="ket-qua">Tên của em là Hương
+Họ của em là Nguyễn
+Đệm của em là Thị Mai</pre>
+<div class="bang"><table>
+  <tr><th>Họ tên nhập vào</th><th>slist</th><th>n</th><th>Chương trình in</th></tr>
+  <tr><td>Lê Na</td><td><code>['Lê', 'Na']</code></td><td>2</td><td><code>Tên của em là Na</code><br><code>Họ của em là Lê</code><br>(n = 2 nên không in dòng đệm)</td></tr>
+  <tr><td>An</td><td><code>['An']</code></td><td>1</td><td><code>Tên của em là An</code><br><code>Họ của em là An</code><br>(ho và ten cùng là slist[0]; chương trình không báo lỗi)</td></tr>
+  <tr><td><code>&nbsp;&nbsp;Trần&nbsp;&nbsp;&nbsp;Văn&nbsp;&nbsp;Bình&nbsp;</code> (thừa dấu cách)</td><td><code>['Trần', 'Văn', 'Bình']</code></td><td>3</td><td><code>Tên của em là Bình</code><br><code>Họ của em là Trần</code><br><code>Đệm của em là Văn</code></td></tr>
+</table></div>
+<p>Lệnh <code>split()</code> không có tham số tách theo các khoảng trắng và tự bỏ các dấu cách thừa, nên gõ thừa dấu cách vẫn tách đúng.</p></details>
+</div>
+
+<div class="bang"><table>
+  <tr><th>Lệnh</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>slist = hoten.split()</code></td><td>Tách xâu họ tên thành danh sách các từ.</td></tr>
+  <tr><td><code>n = len(slist)</code></td><td>Số từ trong họ tên.</td></tr>
+  <tr><td><code>ho = slist[0]</code>, <code>ten = slist[n-1]</code></td><td>Họ là từ đầu tiên (chỉ số 0), tên là từ cuối cùng (chỉ số n-1).</td></tr>
+  <tr><td><code>" ".join(slist[1:n-1])</code></td><td>Lấy các từ có chỉ số từ 1 đến n-2 (lát cắt <code>[1:n-1]</code> không lấy phần tử n-1) rồi nối lại, xen giữa là dấu cách.</td></tr>
+  <tr><td><code>if n &gt; 2:</code></td><td>Chỉ in dòng đệm khi họ tên có từ 3 từ trở lên (khi đó mới có đệm).</td></tr>
+</table></div>
+
+<h2>2. Nhiệm vụ 2. Trọng lượng của em trên các hành tinh khác</h2>
+<p><b>Nhiệm vụ 2.</b> Chương trình yêu cầu nhập trọng lượng của em (tính theo đơn vị N – Newton) trên Trái Đất và tính trọng lượng của em trên một hành tinh khác (ví dụ Mặt Trăng, Hoả tinh, Kim tinh, Thổ tinh, Mộc tinh, Mặt Trời).</p>
+<p><i>Hướng dẫn.</i> Trọng lượng đo lực hút của Trái Đất (hay hành tinh) lên vật thể. Trọng lượng có đơn vị đo là N (Newton). Khối lượng vật thể tính bằng kg và giá trị này không thay đổi. Chúng ta có công thức:</p>
+<p><b>P = m × g</b>     (1)</p>
+<p>Trong đó P là trọng lượng tính bằng N, m là khối lượng tính bằng kg, g là gia tốc trọng trường của Trái Đất (hay hành tinh), tính theo m/s<sup>2</sup>. Trên Trái Đất, g = 9,8 m/s<sup>2</sup>. Trên mỗi hành tinh các giá trị g sẽ khác nhau. Danh sách các hành tinh được lưu trong biến <code>planet</code>, các giá trị g tương ứng lưu trong danh sách <code>gravities</code> (SGK gọi là "các trọng lực tương ứng"; đúng ra đây là gia tốc trọng trường, đơn vị m/s<sup>2</sup>).</p>
+<p>Biết trọng lượng của một người trên Trái Đất (ví dụ P<sub>0</sub>) thì sẽ dễ dàng tính được trọng lượng của người này trên một hành tinh khác nếu biết giá trị g của hành tinh đó. Gọi P là trọng lượng cần tìm; vì khối lượng m không đổi nên từ công thức (1) suy ra:</p>
+<p><b>m =P<sub>0</sub> / 9,8 = P / g</b>, vậy <b>P = P<sub>0</sub> × g / 9,8</b>     (2)</p>
+
+<div class="bang"><table>
+  <tr><th>Số thứ tự k</th><th>planet[k-1]</th><th>gravities[k-1] (g, m/s<sup>2</sup>)</th></tr>
+  <tr><td>1</td><td>Mặt Trăng</td><td>1.62</td></tr>
+  <tr><td>2</td><td>Hoả tinh</td><td>3.711</td></tr>
+  <tr><td>3</td><td>Kim tinh</td><td>8.83</td></tr>
+  <tr><td>4</td><td>Mộc tinh</td><td>24.79</td></tr>
+  <tr><td>5</td><td>Thổ tinh</td><td>10.44</td></tr>
+  <tr><td>6</td><td>Mặt Trời</td><td>274.0</td></tr>
+</table></div>
+<div class="chu-y"><ul>
+  <li>Đề bài kể "… Thổ tinh, Mộc tinh …" nhưng trong danh sách <code>planet</code> của chương trình, <b>Mộc tinh đứng trước Thổ tinh</b>. Khi chạy, em chọn theo số thứ tự chương trình in ra: 4 là Mộc tinh, 5 là Thổ tinh.</li>
+  <li>Các giá trị g lấy đúng theo SGK (có số chỉ gần đúng, ví dụ g của Kim tinh thực tế khoảng 8,87 m/s<sup>2</sup>).</li>
+  <li>Trong Python, số thực viết bằng dấu chấm: 9.8 chứ không phải 9,8.</li>
+</ul></div>
+
+<p>Em hãy nhập chương trình sau và kiểm tra tính đúng đắn của chương trình.</p>
+<div class="py" data-vao="490\n1">
+  <p class="py__de"><b>Chương trình weight.py (SGK trang 154).</b> Dữ liệu vào có sẵn: trọng lượng 490 N (khối lượng 50 kg), chọn hành tinh số 1. Em thử các số thứ tự khác.</p>
+  <textarea class="py__ma" rows="12">def string(w):
+    s = ""
+    for i in range(len(w)):
+        s = s+str(i+1)+". "+w[i] + " "
+    return s
+planet = ["Mặt Trăng","Hoả tinh","Kim tinh","Mộc tinh","Thổ tinh", "Mặt Trời"]
+gravities = [1.62, 3.711, 8.83, 24.79, 10.44, 274.0]
+P_earth = float(input("Nhập trọng lượng của em, tính theo N: "))
+k = int(input("Nhập số thứ tự hành tinh\n"+string(planet)+": "))
+Grp = gravities[k-1]
+P = round(P_earth*Grp/9.8,3)
+print("Trọng lượng của em trên",planet[k-1],"là:",P,"N")</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Toàn bộ màn hình khi nhập 490 rồi 1:</p><pre class="ket-qua">Nhập trọng lượng của em, tính theo N: 490
+Nhập số thứ tự hành tinh
+1. Mặt Trăng 2. Hoả tinh 3. Kim tinh 4. Mộc tinh 5. Thổ tinh 6. Mặt Trời : 1
+Trọng lượng của em trên Mặt Trăng là: 81.0 N</pre>
+<p>Kiểm tra bằng công thức (2): P = 490 × 1,62 / 9,8 = 81 (N). Với 490 N và các số thứ tự khác:</p>
+<div class="bang"><table>
+  <tr><th>k</th><th>Chương trình in</th></tr>
+  <tr><td>2</td><td><code>Trọng lượng của em trên Hoả tinh là: 185.55 N</code></td></tr>
+  <tr><td>3</td><td><code>Trọng lượng của em trên Kim tinh là: 441.5 N</code></td></tr>
+  <tr><td>4</td><td><code>Trọng lượng của em trên Mộc tinh là: 1239.5 N</code></td></tr>
+  <tr><td>5</td><td><code>Trọng lượng của em trên Thổ tinh là: 522.0 N</code></td></tr>
+  <tr><td>6</td><td><code>Trọng lượng của em trên Mặt Trời là: 13700.0 N</code></td></tr>
+</table></div></details>
+</div>
+
+<div class="bang"><table>
+  <tr><th>Phần chương trình</th><th>Ý nghĩa</th></tr>
+  <tr><td>Hàm <code>string(w)</code></td><td>Ghép các phần tử của danh sách w thành một xâu dạng <code>1. Mặt Trăng 2. Hoả tinh …</code> để làm lời nhắc chọn hành tinh. Sau mỗi tên có thêm một dấu cách, vì vậy trước dấu hai chấm cuối lời nhắc có một dấu cách.</td></tr>
+  <tr><td><code>"…hành tinh\n"</code></td><td>Kí tự <code>\n</code> trong xâu là xuống dòng, nên danh sách hành tinh hiện ở dòng thứ hai của lời nhắc.</td></tr>
+  <tr><td><code>Grp = gravities[k-1]</code></td><td>Người dùng đánh số từ 1, còn chỉ số danh sách bắt đầu từ 0 nên phải lấy phần tử <code>k-1</code>.</td></tr>
+  <tr><td><code>round(P_earth*Grp/9.8,3)</code></td><td>Tính theo công thức (2) rồi làm tròn đến 3 chữ số thập phân.</td></tr>
+</table></div>
+<div class="chu-y"><ul>
+  <li><b>Kiểm thử ở vùng biên</b> (Bài 30): nhập k = 7 thì <code>gravities[6]</code> không tồn tại, chương trình báo lỗi <code>IndexError: list index out of range</code>. Nhập k = 0 thì <b>không</b> báo lỗi: <code>gravities[-1]</code> là phần tử cuối (274.0), chương trình in kết quả trên Mặt Trời – sai ý người dùng mà khó phát hiện.</li>
+  <li>Muốn chương trình chắc chắn hơn, em có thể dùng vòng <code>while</code> bắt nhập lại chừng nào k &lt; 1 hoặc k &gt; 6.</li>
+</ul></div>
+
+<div class="py" data-vao="490">
+  <p class="py__de"><b>Thử thêm (không có trong SGK): in trọng lượng trên cả 6 nơi.</b> Dùng vòng <code>for</code> duyệt hai danh sách cùng chỉ số i. Chương trình in cả khối lượng m = P<sub>0</sub> / 9,8 để thấy khối lượng không đổi.</p>
+  <textarea class="py__ma" rows="8">planet = ["Mặt Trăng","Hoả tinh","Kim tinh","Mộc tinh","Thổ tinh", "Mặt Trời"]
+gravities = [1.62, 3.711, 8.83, 24.79, 10.44, 274.0]
+P_earth = float(input("Nhập trọng lượng của em, tính theo N: "))
+m = round(P_earth/9.8,3)
+print("Khối lượng của em:",m,"kg")
+for i in range(len(planet)):
+    P = round(P_earth*gravities[i]/9.8,3)
+    print(i+1,planet[i],"g =",gravities[i],"P =",P,"N")</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">Khối lượng của em: 50.0 kg
+1 Mặt Trăng g = 1.62 P = 81.0 N
+2 Hoả tinh g = 3.711 P = 185.55 N
+3 Kim tinh g = 8.83 P = 441.5 N
+4 Mộc tinh g = 24.79 P = 1239.5 N
+5 Thổ tinh g = 10.44 P = 522.0 N
+6 Mặt Trời g = 274.0 P = 13700.0 N</pre></details>
+</div>
+
+<h2>3. Nhiệm vụ 3. Kiểm tra tính hợp lệ của ngày, tháng, năm</h2>
+<p><b>Nhiệm vụ 3.</b> Chương trình sẽ yêu cầu nhập ba số tự nhiên: ngày, tháng, năm từ bàn phím theo khuôn dạng, ví dụ nhập 08-02-2021. Chương trình sẽ thông báo bộ dữ liệu đã nhập là hợp lệ hay không hợp lệ.</p>
+<p><i>Hướng dẫn.</i> Bộ dữ liệu chính cần nhập sẽ đặt tên là <b>day</b>, <b>month</b>, <b>year</b>. Nhiệm vụ của bài toán là nhập bộ dữ liệu này và kiểm tra tính hợp lệ theo các yêu cầu về lịch của ngày, tháng, năm.</p>
+<p>Điểm đặc biệt nhất cần chú ý là kiểm tra năm <b>year</b> có phải là năm nhuận không: nếu là năm nhuận thì tháng 2 có 29 ngày, còn các năm không nhuận tháng 2 có 28 ngày. Chúng ta sử dụng biến danh sách <b>thang</b> để lưu số ngày của các tháng trong năm. Sau mỗi lần nhập ba số <b>day</b>, <b>month</b>, <b>year</b> cần kiểm tra năm nhuận để cập nhật tháng 2. Khi đó, chương trình kiểm tra có thể viết đơn giản như sau.</p>
+<p>Theo lịch hiện hành, năm <b>nhuận</b> là năm chia hết cho 400, hoặc chia hết cho 4 nhưng không chia hết cho 100.</p>
+
+<figure class="hinh"><img src="hinh/tin10-h32-2.svg" width="520" height="300" alt="Sơ đồ kiểm tra năm nhuận. Hỏi year%400 == 0: đúng thì năm nhuận, thang[1] = 29. Sai thì hỏi year%4 == 0 and year%100 != 0: đúng thì năm nhuận, thang[1] = 29; sai thì không nhuận, thang[1] = 28. Ví dụ: 2000, 2024 là năm nhuận; 1900, 2023, 2100 không nhuận. thang[1] là số ngày của tháng 2."><figcaption>Hình minh hoạ: kiểm tra năm nhuận để cập nhật số ngày của tháng 2</figcaption></figure>
+
+<div class="py" data-vao="08-02-2021">
+  <p class="py__de"><b>Chương trình date.py (SGK trang 155).</b> Nhập ngày, tháng, năm trên <b>một dòng</b>, cách nhau bởi dấu gạch ngang "-". Em thử thêm các bộ dữ liệu trong bảng ở phần "Kết quả đúng".</p>
+  <textarea class="py__ma" rows="14">thang = [31,28,31,30,31,30,31,31,30,31,30,31]
+def nhuan(year):
+    return year%400 == 0 or (year%4 == 0 and year%100 != 0)
+date = input("Nhập thời gian theo dạng ngày - tháng - năm: ")
+tg = date.split("-")
+day,month,year = int(tg[0]),int(tg[1]),int(tg[2])
+if nhuan(year):
+    thang[1] = 29
+else:
+    thang[1] = 28
+if year > 0 and 1 <= month <= 12 and 1<= day <= thang[month-1]:
+    print(day,"-",month,"-",year, "là hợp lệ")
+else:
+    print("Bộ dữ liệu đã nhập không hợp lệ")</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><p>Với dữ liệu vào <code>08-02-2021</code>, sau dòng nhập chương trình in:</p><pre class="ket-qua">8 - 2 - 2021 là hợp lệ</pre>
+<p><code>int("08")</code> cho số 8 (bỏ số 0 ở đầu); lệnh <code>print</code> chèn dấu cách giữa các giá trị nên in ra <code>8 - 2 - 2021</code>.</p>
+<div class="bang"><table>
+  <tr><th>Dữ liệu vào</th><th>Lí do</th><th>Chương trình in</th></tr>
+  <tr><td><code>29-02-2020</code></td><td>2020 chia hết cho 4, không chia hết cho 100: nhuận</td><td><code>29 - 2 - 2020 là hợp lệ</code></td></tr>
+  <tr><td><code>29-02-2021</code></td><td>2021 không nhuận, tháng 2 chỉ có 28 ngày</td><td><code>Bộ dữ liệu đã nhập không hợp lệ</code></td></tr>
+  <tr><td><code>29-02-1900</code></td><td>1900 chia hết cho 100 nhưng không chia hết cho 400: không nhuận</td><td><code>Bộ dữ liệu đã nhập không hợp lệ</code></td></tr>
+  <tr><td><code>29-02-2000</code></td><td>2000 chia hết cho 400: nhuận</td><td><code>29 - 2 - 2000 là hợp lệ</code></td></tr>
+  <tr><td><code>31-04-2023</code></td><td>Tháng 4 chỉ có 30 ngày</td><td><code>Bộ dữ liệu đã nhập không hợp lệ</code></td></tr>
+  <tr><td><code>15-13-2022</code></td><td>Không có tháng 13</td><td><code>Bộ dữ liệu đã nhập không hợp lệ</code></td></tr>
+  <tr><td><code>0-5-2022</code></td><td>Ngày phải từ 1 trở lên</td><td><code>Bộ dữ liệu đã nhập không hợp lệ</code></td></tr>
+</table></div></details>
+</div>
+
+<div class="bang"><table>
+  <tr><th>Phần chương trình</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>thang = [31,28,…,31]</code></td><td>Số ngày của 12 tháng; tháng m ứng với phần tử <code>thang[m-1]</code>, tháng 2 là <code>thang[1]</code>.</td></tr>
+  <tr><td>Hàm <code>nhuan(year)</code></td><td>Trả về <code>True</code> nếu year là năm nhuận, <code>False</code> nếu không.</td></tr>
+  <tr><td><code>tg = date.split("-")</code></td><td>Tách xâu theo dấu "-": <code>"08-02-2021"</code> → <code>['08', '02', '2021']</code>; sau đó đổi từng phần thành số nguyên.</td></tr>
+  <tr><td><code>if nhuan(year): … else: …</code></td><td>Cập nhật số ngày tháng 2 là 29 hoặc 28.</td></tr>
+  <tr><td><code>1 &lt;= month &lt;= 12 and 1&lt;= day &lt;= thang[month-1]</code></td><td>Tháng từ 1 đến 12 và ngày từ 1 đến số ngày của tháng đó. Phép <code>and</code> xét từ trái sang phải: nếu tháng sai (ví dụ 13) thì dừng ngay, không tính <code>thang[12]</code> nên không bị lỗi chỉ số.</td></tr>
+</table></div>
+<div class="chu-y"><ul>
+  <li>Chương trình SGK chỉ kiểm tra <b>lịch</b>, không kiểm tra <b>khuôn dạng</b>. Nếu nhập sai khuôn dạng, ví dụ <code>8/2/2021</code> (dùng dấu "/"), thì <code>split("-")</code> chỉ cho một phần tử và <code>int("8/2/2021")</code> báo lỗi <code>ValueError</code>; nhập thiếu phần năm (ví dụ <code>8-2</code>) thì <code>tg[2]</code> không tồn tại, báo lỗi <code>IndexError</code>.</li>
+  <li>Biến <code>thang</code> được tạo ngoài hàm; các lệnh <code>thang[1] = 29</code> cũng ở ngoài hàm nên thay đổi trực tiếp danh sách này.</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<div class="py" data-vao="8\nNguyễn Thị Mai Hương\nTrần Văn An\nLê Đức Anh\nĐỗ Minh Ánh\nPhạm Văn Hà\nBùi Thị Hà\nVũ Quốc Đạt\nHoàng Văn Dũng">
+  <p class="py__de"><b>Luyện tập (SGK).</b> Viết chương trình nhập số n, sau đó nhập danh sách tên học sinh với họ, đệm, tên. Sắp xếp tên học sinh trong lớp theo bảng chữ cái. Đưa kết quả ra màn hình.</p>
+  <p class="py__de"><i>Gợi ý:</i> đọc n dòng họ tên, đưa vào danh sách bằng <code>append()</code>, sắp xếp tăng dần bằng lệnh <code>ds.sort()</code> (lệnh có sẵn của danh sách, SGK chưa giới thiệu) rồi in từng phần tử. Dữ liệu vào có sẵn: n = 8 và 8 họ tên, mỗi họ tên một dòng.</p>
+  <textarea class="py__ma" rows="6">n = int(input("Nhập số học sinh n: "))
+ds = []
+# Em viết tiếp: nhập n họ tên vào danh sách ds
+# sắp xếp ds rồi in từng họ tên
+
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải</summary><pre><code>n = int(input("Nhập số học sinh n: "))
+ds = []
+for i in range(n):
+    hoten = input("Nhập họ tên học sinh thứ " + str(i+1) + ": ")
+    ds.append(hoten)
+ds.sort()
+print("Danh sách sau khi sắp xếp:")
+for hoten in ds:
+    print(hoten)</code></pre><p>Với dữ liệu có sẵn, sau các dòng nhập chương trình in:</p><pre class="ket-qua">Danh sách sau khi sắp xếp:
+Bùi Thị Hà
+Hoàng Văn Dũng
+Lê Đức Anh
+Nguyễn Thị Mai Hương
+Phạm Văn Hà
+Trần Văn An
+Vũ Quốc Đạt
+Đỗ Minh Ánh</pre>
+<p><b>Nhận xét:</b> lệnh <code>sort()</code> so sánh <b>cả xâu từ chữ đầu</b>, tức là xếp theo <b>họ</b>, và theo <b>mã của kí tự</b> trong máy tính chứ không theo bảng chữ cái tiếng Việt: chữ <code>Đ</code> có mã lớn hơn mọi chữ cái tiếng Anh nên "Đỗ Minh Ánh" bị xếp cuối cùng. Vận dụng 2 dưới đây sẽ sửa hai điểm này.</p></details>
+</div>
+
+<h2>5. Vận dụng</h2>
+<div class="py" data-vao="11604\n8-10-2021">
+  <p class="py__de"><b>Vận dụng 1 (SGK).</b> Trong các phần mềm bảng tính điện tử, dữ liệu ngày tháng được coi là số ngày tính từ ngày 1-1-1990. Viết chương trình:</p>
+  <p class="py__de">– Nhập số tự nhiên n từ bàn phím và tính xem số đó ứng với ngày, tháng, năm nào.<br>– Nhập thời gian theo khuôn dạng ngày - tháng - năm (ví dụ 8-10-2021), tính số ngày ứng với ngày này theo phần mềm bảng tính điện tử.</p>
+  <p class="py__de"><i>Quy ước trong lời giải:</i> theo SGK, mốc là ngày <b>1-1-1990</b> và ngày 1-1-1990 được đánh <b>số 1</b>, ngày 2-1-1990 là số 2, …; chỉ xét các ngày từ 1-1-1990 trở đi (n ≥ 1). (Phần mềm bảng tính thật như Excel lấy mốc là ngày 1-1-1900; cách làm hoàn toàn tương tự, chỉ đổi năm mốc.)</p>
+  <p class="py__de"><i>Gợi ý:</i> dùng lại danh sách <code>thang</code> và hàm <code>nhuan</code> của date.py. Đổi ngày → số: cộng số ngày của các năm từ 1990 đến year-1, cộng số ngày của các tháng trước month, rồi cộng day. Đổi số → ngày: chừng nào n còn lớn hơn số ngày của năm đang xét thì trừ đi và sang năm sau; làm tương tự với các tháng.</p>
+  <textarea class="py__ma" rows="10">thang = [31,28,31,30,31,30,31,31,30,31,30,31]
+def nhuan(year):
+    return year%400 == 0 or (year%4 == 0 and year%100 != 0)
+def songay_nam(year):
+    if nhuan(year):
+        return 366
+    return 365
+# Em viết tiếp: hàm đổi số n thành ngày - tháng - năm,
+# hàm đổi ngày - tháng - năm thành số, và chương trình chính
+
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải gợi ý</summary><pre><code>thang = [31,28,31,30,31,30,31,31,30,31,30,31]
+def nhuan(year):
+    return year%400 == 0 or (year%4 == 0 and year%100 != 0)
+def songay_nam(year):
+    if nhuan(year):
+        return 366
+    return 365
+def capnhat_thang2(year):
+    if nhuan(year):
+        thang[1] = 29
+    else:
+        thang[1] = 28
+def ngay_thang_nam(n):
+    # Số n (n &gt;= 1) ứng với ngày nào; ngày 1-1-1990 là số 1
+    year = 1990
+    while n &gt; songay_nam(year):
+        n = n - songay_nam(year)
+        year = year + 1
+    capnhat_thang2(year)
+    month = 1
+    while n &gt; thang[month-1]:
+        n = n - thang[month-1]
+        month = month + 1
+    return n, month, year
+def so_ngay(day, month, year):
+    # Số ứng với ngày day-month-year (year &gt;= 1990)
+    s = 0
+    for y in range(1990, year):
+        s = s + songay_nam(y)
+    capnhat_thang2(year)
+    for i in range(month-1):
+        s = s + thang[i]
+    return s + day
+n = int(input("Nhập số tự nhiên n: "))
+d, m, y = ngay_thang_nam(n)
+print("Số", n, "ứng với ngày", d, "-", m, "-", y)
+date = input("Nhập thời gian theo dạng ngày - tháng - năm: ")
+tg = date.split("-")
+day,month,year = int(tg[0]),int(tg[1]),int(tg[2])
+print(day, "-", month, "-", year, "ứng với số", so_ngay(day, month, year))</code></pre><p>Em có thể chép lời giải vào ô mã ở trên để chạy. Với dữ liệu vào 11604 và 8-10-2021, màn hình hiện:</p><pre class="ket-qua">Nhập số tự nhiên n: 11604
+Số 11604 ứng với ngày 8 - 10 - 2021
+Nhập thời gian theo dạng ngày - tháng - năm: 8-10-2021
+8 - 10 - 2021 ứng với số 11604</pre>
+<p>Hai phần của chương trình là hai phép đổi <b>ngược nhau</b>, nên nhập số rồi đổi ra ngày, đem ngày đó đổi lại phải được đúng số ban đầu – đây là một cách kiểm thử chương trình. Thêm vài bộ kiểm thử (theo quy ước 1-1-1990 là số 1):</p>
+<div class="bang"><table>
+  <tr><th>Số</th><th>Ngày</th><th>Giải thích</th></tr>
+  <tr><td>1</td><td>1 - 1 - 1990</td><td>Ngày mốc</td></tr>
+  <tr><td>366</td><td>1 - 1 - 1991</td><td>Năm 1990 không nhuận, có 365 ngày</td></tr>
+  <tr><td>1096</td><td>31 - 12 - 1992</td><td>365 + 365 + 366 (1992 nhuận)</td></tr>
+  <tr><td>12478</td><td>29 - 2 - 2024</td><td>Ngày cuối tháng 2 của năm nhuận 2024</td></tr>
+</table></div></details>
+</div>
+
+<div class="py" data-vao="8\nNguyễn Thị Mai Hương\nTrần Văn An\nLê Đức Anh\nĐỗ Minh Ánh\nPhạm Văn Hà\nBùi Thị Hà\nVũ Quốc Đạt\nHoàng Văn Dũng">
+  <p class="py__de"><b>Vận dụng 2 (SGK).</b> Mở rộng bài tập trong phần Luyện tập như sau:</p>
+  <p class="py__de">– Việc sắp xếp thứ tự phải ưu tiên tính theo tên trước, rồi đến họ, rồi đến đệm.<br>– Sắp xếp theo thứ tự của bảng chữ cái tiếng Việt.</p>
+  <p class="py__de"><i>Chú ý:</i> Bảng chữ cái tiếng Việt (bao gồm cả dấu thanh) được sắp xếp theo thứ tự sau: AÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬBCDĐEÈÉẺẼẸÊỀẾỂỄỆGHIÌÍỈĨỊKLMNOÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢPQRSTUÙÚỦŨỤƯỪỨỬỮỰVXYỲÝỶỸỴ</p>
+  <p class="py__de"><i>Gợi ý:</i> lưu bảng chữ cái trên vào xâu <code>BANG</code>. Viết hàm <code>khoa(xau)</code> đổi mỗi chữ (viết hoa) thành <b>số thứ tự</b> của nó trong BANG, được một danh sách số; hai danh sách số so sánh với nhau theo từng phần tử từ trái sang phải, giống như so sánh từ trong từ điển. Với mỗi học sinh, tạo "khoá" <code>[khoa(ten), khoa(ho), khoa(dem)]</code> và đưa cặp <code>[khoá, họ tên]</code> vào danh sách rồi <code>sort()</code>: danh sách các cặp được xếp theo khoá trước.</p>
+  <textarea class="py__ma" rows="10">BANG = "AÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬBCDĐEÈÉẺẼẸÊỀẾỂỄỆGHIÌÍỈĨỊKLMNOÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢPQRSTUÙÚỦŨỤƯỪỨỬỮỰVXYỲÝỶỸỴ"
+def khoa(xau):
+    # Đổi xâu thành danh sách số thứ tự của từng chữ trong bảng chữ cái tiếng Việt
+    kq = []
+    # Em viết tiếp
+    return kq
+# Em viết tiếp: hàm khoa_hs(hoten) trả về [khoa(ten), khoa(ho), khoa(dem)],
+# nhập n họ tên, sắp xếp và in ra
+
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải gợi ý</summary><pre><code>BANG = "AÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬBCDĐEÈÉẺẼẸÊỀẾỂỄỆGHIÌÍỈĨỊKLMNOÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢPQRSTUÙÚỦŨỤƯỪỨỬỮỰVXYỲÝỶỸỴ"
+def khoa(xau):
+    # Đổi xâu thành danh sách số thứ tự của từng chữ trong bảng chữ cái tiếng Việt
+    kq = []
+    for c in xau.upper():
+        if c == " ":
+            kq.append(-1)
+        elif c in BANG:
+            kq.append(BANG.find(c))
+        else:
+            kq.append(len(BANG))
+    return kq
+def khoa_hs(hoten):
+    # Ưu tiên tên, rồi đến họ, rồi đến đệm
+    slist = hoten.split()
+    n = len(slist)
+    ten = slist[n-1]
+    ho = slist[0]
+    dem = " ".join(slist[1:n-1])
+    return [khoa(ten), khoa(ho), khoa(dem)]
+n = int(input("Nhập số học sinh n: "))
+ds = []
+for i in range(n):
+    hoten = input("Nhập họ tên học sinh thứ " + str(i+1) + ": ")
+    ds.append([khoa_hs(hoten), hoten])
+ds.sort()
+print("Danh sách sau khi sắp xếp:")
+for hs in ds:
+    print(hs[1])</code></pre><p>Em có thể chép lời giải vào ô mã ở trên để chạy. Với dữ liệu có sẵn, sau các dòng nhập chương trình in:</p><pre class="ket-qua">Danh sách sau khi sắp xếp:
+Trần Văn An
+Lê Đức Anh
+Đỗ Minh Ánh
+Hoàng Văn Dũng
+Vũ Quốc Đạt
+Bùi Thị Hà
+Phạm Văn Hà
+Nguyễn Thị Mai Hương</pre>
+<ul>
+  <li>Xếp theo tên trước: An, Anh, Ánh, Dũng, Đạt, Hà, Hà, Hương. "An" đứng trước "Anh" vì danh sách số ngắn hơn và trùng phần đầu; "Anh" đứng trước "Ánh" vì A đứng trước Á trong bảng chữ cái; "Dũng" đứng trước "Đạt" vì D đứng trước Đ.</li>
+  <li>Hai bạn cùng tên Hà thì so sánh đến họ: Bùi đứng trước Phạm.</li>
+  <li><code>xau.upper()</code> đổi về chữ hoa để chữ thường và chữ hoa được coi như nhau. Dấu cách (trong phần đệm nhiều từ) cho số -1 để đứng trước mọi chữ cái; kí tự không có trong BANG (ví dụ F, J, W, Z) được xếp sau cùng.</li>
+  <li>Lời giải coi các chữ có dấu thanh là các chữ cái khác nhau, đúng như thứ tự bảng chữ cái SGK cho. Nếu bàn phím gõ dấu theo kiểu "tổ hợp" (chữ và dấu là hai kí tự riêng) thì chữ có dấu không tìm thấy trong BANG; khi đó cần chuyển bảng mã gõ sang Unicode dựng sẵn.</li>
+</ul></details>
+</div>
+
+<div class="py" data-vao="100">
+  <p class="py__de"><b>Vận dụng 3 (SGK).</b> Nếu n là hợp số thì dễ thấy n phải có ước số nguyên tố nhỏ hơn hoặc bằng √n. Viết chương trình tối ưu hoá hơn Nhiệm vụ 1, Bài 31, theo cách sau: để tìm ước số nguyên tố nhỏ nhất chỉ cần tìm trong các số 2, 3, …, √n. Nếu trong dãy trên không tìm thấy ước của n thì kết luận ngay n là nguyên tố.</p>
+  <p class="py__de"><i>Gợi ý:</i> điều kiện k ≤ √m viết bằng số nguyên là <code>k*k &lt;= m</code> (không cần tính căn). Chừng nào <code>k*k &lt;= m</code>: nếu m chia hết cho k thì đưa k vào NT và chia m cho k, ngược lại tăng k. Khi thoát vòng lặp mà m &gt; 1 thì m chính là một thừa số nguyên tố (thừa số cuối cùng), đưa nốt vào NT. Phần in kết quả giữ như chương trình phantichnt.py ở Bài 31.</p>
+  <textarea class="py__ma" rows="8">n = int(input("Nhập số tự nhiên n: "))
+m = n
+k = 2
+NT = []
+# Em viết tiếp: vòng lặp while k*k <= m ...
+# sau vòng lặp, nếu m > 1 thì thêm m vào NT
+# rồi in kết quả như Bài 31
+
+</textarea>
+  <details class="goi-y"><summary>Xem lời giải gợi ý</summary><pre><code>n = int(input("Nhập số tự nhiên n: "))
+m = n
+k = 2
+NT = []
+while k*k &lt;= m:
+    if m%k == 0:
+        NT.append(k)
+        m = m//k
+    else:
+        k = k + 1
+if m &gt; 1:
+    NT.append(m)
+count = len(NT)
+if count == 0:
+    print(n,"không là số nguyên tố")
+elif count == 1:
+    print(n,"là số nguyên tố")
+else:
+    print(n,"là hợp số")
+    print(n,"=",end = " ")
+    for i in range(count):
+        if i &lt; count - 1:
+            print(NT[i],"x",end = " ")
+        else:
+            print(NT[i])</code></pre><p>Em có thể chép lời giải vào ô mã ở trên để chạy. Với n = 100, sau dòng nhập chương trình in:</p><pre class="ket-qua">100 là hợp số
+100 = 2 x 2 x 5 x 5</pre>
+<div class="bang"><table>
+  <tr><th>n</th><th>Chương trình in</th></tr>
+  <tr><td>1</td><td><code>1 không là số nguyên tố</code> (2*2 &gt; 1 nên không lặp, m = 1 không thêm vào NT)</td></tr>
+  <tr><td>2</td><td><code>2 là số nguyên tố</code></td></tr>
+  <tr><td>49</td><td><code>49 là hợp số</code><br><code>49 = 7 x 7</code></td></tr>
+  <tr><td>97</td><td><code>97 là số nguyên tố</code> (chỉ thử k = 2, 3, …, 9 vì 10*10 &gt; 97)</td></tr>
+  <tr><td>999983</td><td><code>999983 là số nguyên tố</code></td></tr>
+</table></div></details>
+</div>
+
+<div class="py" data-vao="999983">
+  <p class="py__de"><b>Thử thêm (không có trong SGK): cách mới nhanh hơn bao nhiêu?</b> Chương trình đếm số lần thử chia (số lần tính <code>m%k</code>) của cách làm Bài 31 và của cách làm Vận dụng 3. Dữ liệu vào có sẵn là số nguyên tố 999983; em thử thêm 100, 97, 1000000.</p>
+  <textarea class="py__ma" rows="27">def cach_cu(n):
+    # Bài 31: tăng k cho đến khi gặp ước, đếm số lần thử chia
+    m = n
+    k = 2
+    dem = 0
+    while m > 1:
+        dem = dem + 1
+        while m%k != 0:
+            k = k + 1
+            dem = dem + 1
+        m = m//k
+    return dem
+def cach_moi(n):
+    # Chỉ thử k khi k*k <= m
+    m = n
+    k = 2
+    dem = 0
+    while k*k <= m:
+        dem = dem + 1
+        if m%k == 0:
+            m = m//k
+        else:
+            k = k + 1
+    return dem
+n = int(input("Nhập số tự nhiên n: "))
+print("Cách cũ (Bài 31):", cach_cu(n), "lần thử chia")
+print("Cách mới (đến căn bậc hai):", cach_moi(n), "lần thử chia")</textarea>
+  <details class="goi-y"><summary>Kết quả đúng</summary><pre class="ket-qua">Cách cũ (Bài 31): 999982 lần thử chia
+Cách mới (đến căn bậc hai): 998 lần thử chia</pre><p>Với số nguyên tố 999983, cách cũ phải thử mọi k từ 2 đến 999983; cách mới chỉ thử k từ 2 đến 999 (vì 1000 × 1000 &gt; 999983), nhanh hơn khoảng 1000 lần. Ô này chạy cách cũ nên có thể mất vài giây.</p></details>
+</div>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Chạy chương trình Nhiệm vụ 1 với họ tên "Trương Công Minh Nhật Quang" thì các biến n, ho, ten, dem có giá trị gì?</li>
+  <li>Trong chương trình weight.py, nhập trọng lượng 490 N và chọn số thứ tự 5 thì được trọng lượng trên hành tinh nào, bằng bao nhiêu?</li>
+  <li>Vì sao trong chương trình weight.py nhập k = 0 không báo lỗi, còn nhập k = 7 thì báo lỗi?</li>
+  <li>Trong các năm 1800, 2000, 2026, 2028, năm nào là năm nhuận?</li>
+  <li>Chạy date.py với dữ liệu vào <code>31-06-2025</code> thì in ra gì? Với <code>29-02-2028</code> thì sao?</li>
+  <li>Trong Vận dụng 3, với n = 91 thì vòng lặp <code>while k*k &lt;= m</code> tìm được ước nào? Kết quả in ra là gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>slist có 5 từ nên n = 5; ho = "Trương"; ten = "Quang"; dem = " ".join(slist[1:4]) = "Công Minh Nhật".</li>
+  <li>Số 5 trong danh sách planet là <b>Thổ tinh</b> (g = 10.44): P = 490 × 10,44 / 9,8 = 522, chương trình in <code>Trọng lượng của em trên Thổ tinh là: 522.0 N</code>.</li>
+  <li>k = 0 thì lấy <code>gravities[-1]</code>, chỉ số âm -1 là phần tử cuối (Mặt Trời) nên không lỗi (nhưng kết quả sai ý). k = 7 thì lấy <code>gravities[6]</code>, danh sách chỉ có chỉ số 0 đến 5 nên báo lỗi IndexError.</li>
+  <li>2000 và 2028. Năm 1800 chia hết cho 100 nhưng không chia hết cho 400; năm 2026 không chia hết cho 4.</li>
+  <li><code>31-06-2025</code>: tháng 6 chỉ có 30 ngày, in <code>Bộ dữ liệu đã nhập không hợp lệ</code>. <code>29-02-2028</code>: 2028 là năm nhuận, in <code>29 - 2 - 2028 là hợp lệ</code>.</li>
+  <li>91 = 7 × 13. Thử k = 2, 3, …, 7 thì gặp ước 7, NT = [7], m = 13; lúc này k*k = 49 &gt; 13 nên thoát vòng lặp, m = 13 &gt; 1 được thêm vào NT. In <code>91 là hợp số</code> và <code>91 = 7 x 13</code>.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai31.html">← Bài 31. Thực hành viết chương trình đơn giản</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 32 ›</a>
+  <a href="tin10-bai33.html">Bài 33. Nghề thiết kế đồ hoạ máy tính →</a>
+</nav>
+</main>
+<script src="chay-python.js?v=2"></script>
+</body>
+</html>
