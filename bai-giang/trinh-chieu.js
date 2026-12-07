@@ -1,0 +1,634 @@
+/* Bài giảng trình chiếu song ngữ (Việt – Anh) cho giáo viên dạy bằng tiếng Anh.
+   Dữ liệu bài nằm trong window.BAI_GIANG (tệp bai-giang/<ma>.js), xem tin10-bai16.js làm mẫu.
+   Phím tắt: ← → (chuyển slide), V / E / B (Việt / English / Song ngữ), N (lời giảng),
+   S (đọc slide bằng tiếng Anh), T (đồng hồ), R (gọi số ngẫu nhiên), F (toàn màn hình). */
+(function () {
+  "use strict";
+  var BG = window.BAI_GIANG;
+  if (!BG) return;
+  // Bài dựng từ PowerPoint gốc: nạp tệp slide trước rồi mới khởi động.
+  if (BG.pptx && window.PPTX) {
+    var choTai = document.createElement("div");
+    choTai.className = "ppt-dang-tai";
+    choTai.textContent = "Đang tải bài giảng…";
+    document.querySelector(".san").appendChild(choTai);
+    window.PPTX.nap(BG.pptx).then(function () { choTai.remove(); khoiDong(); }, function (e) {
+      choTai.textContent = "Không tải được bài giảng: " + e.message;
+    });
+  } else khoiDong();
+
+  function khoiDong() {
+  var body = document.body;
+  var PP = BG.pptx ? window.PPTX : null;
+  var tuDien = {};
+  if (BG.dich) Object.keys(BG.dich).forEach(function (k) { tuDien[window.PPTX.chuanChu(k)] = BG.dich[k]; });
+  var mayChieu = location.hash === "#may-chieu";
+  var KHOA = "bai-giang:" + BG.ma;
+
+  /* ---------- Tiện ích ---------- */
+  function tao(the, lop, chu) {
+    var e = document.createElement(the);
+    if (lop) e.className = lop;
+    if (chu != null) e.textContent = chu;
+    return e;
+  }
+  function nut(chu, tieuDe, lop) {
+    var b = tao("button", lop || "", chu);
+    b.type = "button";
+    if (tieuDe) { b.title = tieuDe; b.setAttribute("aria-label", tieuDe); }
+    return b;
+  }
+  function luu(k, v) { try { localStorage.setItem(KHOA + ":" + k, v); } catch (e) { /* bỏ qua */ } }
+  function lay(k) { try { return localStorage.getItem(KHOA + ":" + k); } catch (e) { return null; } }
+
+  // Chữ có `mã` và **đậm** -> các nút DOM (không dùng innerHTML).
+  function chuGiau(chu, cha) {
+    String(chu).split(/(`[^`]+`|\*\*[^*]+\*\*)/).forEach(function (m) {
+      if (!m) return;
+      if (m[0] === "`") cha.appendChild(tao("code", "", m.slice(1, -1)));
+      else if (m.slice(0, 2) === "**") cha.appendChild(tao("b", "", m.slice(2, -2)));
+      else cha.appendChild(document.createTextNode(m));
+    });
+    return cha;
+  }
+  // Cặp song ngữ {vi, en} (hoặc chuỗi dùng chung) -> phần tử có .vi và .en
+  function cap(t, the) {
+    var e = tao(the || "div", "cap");
+    if (typeof t === "string") { chuGiau(t, e); return e; }
+    e.appendChild(chuGiau(t.en, tao("span", "en")));
+    e.appendChild(chuGiau(t.vi, tao("span", "vi")));
+    return e;
+  }
+  function chuEn(t) { return typeof t === "string" ? t : t.en; }
+  function boDau(s) { return String(s).replace(/`|\*\*/g, ""); }
+
+  /* ---------- Giọng đọc (speechSynthesis) ---------- */
+  var tts = window.speechSynthesis;
+  var giong = null, tocDo = parseFloat(lay("toc-do") || "0.9");
+  function chonGiong() {
+    if (!tts) return;
+    var ds = tts.getVoices().filter(function (v) { return /^en[-_]/i.test(v.lang); });
+    var ten = lay("giong");
+    giong = ds.filter(function (v) { return v.name === ten; })[0] ||
+      ds.filter(function (v) { return /natural|online/i.test(v.name) && /en-US/i.test(v.lang); })[0] ||
+      ds.filter(function (v) { return /en-US/i.test(v.lang); })[0] || ds[0] || null;
+    if (oGiong) {
+      oGiong.textContent = "";
+      ds.forEach(function (v) {
+        var o = tao("option", "", v.name.replace(/^Microsoft /, "").replace(/ - English.*$/, "") + " (" + v.lang + ")");
+        o.value = v.name;
+        if (giong && v.name === giong.name) o.selected = true;
+        oGiong.appendChild(o);
+      });
+      if (!ds.length) oGiong.appendChild(tao("option", "", "Máy chưa có giọng tiếng Anh"));
+    }
+  }
+  function noi(chu, xong, toc) {
+    if (!tts) { alert("Trình duyệt này không đọc được. Thầy/cô dùng Microsoft Edge hoặc Chrome."); return; }
+    var u = new SpeechSynthesisUtterance(boDau(chu));
+    u.lang = giong ? giong.lang : "en-US";
+    if (giong) u.voice = giong;
+    u.rate = toc || tocDo;
+    if (xong) { u.onend = xong; u.onerror = xong; }
+    tts.speak(u);
+  }
+  function dungDoc() { if (tts) tts.cancel(); boSang(); }
+  function docLanLuot(ds, moiCau) {
+    // ds: mảng chuỗi tiếng Anh; moiCau(i) được gọi khi bắt đầu câu i
+    dungDoc();
+    var i = 0;
+    (function tiep() {
+      if (i >= ds.length) { boSang(); return; }
+      if (moiCau) moiCau(i);
+      noi(ds[i++], tiep);
+    })();
+  }
+  function boSang() { document.querySelectorAll(".dang-doc").forEach(function (e) { e.classList.remove("dang-doc"); }); }
+
+  /* ---------- Nghe giáo viên nói (SpeechRecognition) ---------- */
+  var NhanDang = window.SpeechRecognition || window.webkitSpeechRecognition;
+  function chuanHoa(s) { return boDau(s).toLowerCase().replace(/[^a-z0-9' ]+/g, " ").split(/\s+/).filter(Boolean); }
+  function soSanh(mau, nghe) {
+    var a = chuanHoa(mau), b = chuanHoa(nghe), dung = 0, con = b.slice();
+    a.forEach(function (w) { var k = con.indexOf(w); if (k >= 0) { dung++; con.splice(k, 1); } });
+    return a.length ? Math.round(100 * dung / a.length) : 0;
+  }
+  // hs: "en" | "vi" = học sinh trả lời câu hỏi (không chấm theo câu mẫu, chỉ so với đáp án gợi ý)
+  function luyenNoi(mau, oKq, hs) {
+    if (!NhanDang) { oKq.className = "nghe-duoc chua"; oKq.textContent = "Trình duyệt này chưa nghe được giọng nói. Thầy/cô mở trang bằng Chrome hoặc Edge."; return; }
+    dungDoc();
+    var r = new NhanDang();
+    r.lang = hs === "vi" ? "vi-VN" : "en-US"; r.interimResults = false; r.maxAlternatives = 1;
+    oKq.className = "nghe-duoc";
+    oKq.textContent = hs ? (hs === "vi" ? "🎤 Đang nghe… em trả lời bằng tiếng Việt." : "🎤 Listening… Please answer in English.") : "🎤 Đang nghe… thầy/cô đọc câu tiếng Anh ở trên.";
+    r.onresult = function (e) {
+      var nghe = e.results[0][0].transcript;
+      if (hs) {
+        var khop = hs === "en" && mau ? soSanh(mau, nghe) : -1;
+        oKq.className = "nghe-duoc " + (khop >= 50 ? "tot" : "");
+        oKq.textContent = (hs === "en" ? "Máy nghe được (EN): “" : "Máy nghe được (VI): “") + nghe + "”" +
+          (khop >= 0 ? " · giống đáp án gợi ý " + khop + "%" + (khop >= 50 ? " – Great answer!" : "") : "");
+        if (khop >= 50) noi("Great answer!");
+        return;
+      }
+      var d = soSanh(mau, nghe);
+      oKq.className = "nghe-duoc " + (d >= 80 ? "tot" : "chua");
+      oKq.textContent = (d >= 80 ? "Rất tốt! " : "Thử lại nhé. ") + d + "% · Máy nghe được: “" + nghe + "”";
+    };
+    r.onerror = function (e) {
+      oKq.className = "nghe-duoc chua";
+      oKq.textContent = e.error === "not-allowed" ? "Thầy/cô cần cho phép trang dùng micro (biểu tượng ổ khóa cạnh địa chỉ trang)." : "Chưa nghe rõ, bấm 🎤 để thử lại.";
+    };
+    r.start();
+  }
+
+  /* ---------- Dựng slide ---------- */
+  function dungKhoi(k, cha) {
+    if (k.p) cha.appendChild(cap(k.p, "p"));
+    if (k.ds) {
+      var ul = tao(k.so ? "ol" : "ul");
+      k.ds.forEach(function (t) { ul.appendChild(cap(t, "li")); });
+      cha.appendChild(ul);
+    }
+    if (k.bang) {
+      var tb = tao("table"), tr = tao("tr");
+      k.bang.dau.forEach(function (t) { var th = tao("th"); th.appendChild(cap(t, "div")); tr.appendChild(th); });
+      tb.appendChild(tr);
+      k.bang.hang.forEach(function (h) {
+        var r = tao("tr");
+        h.forEach(function (t) { var td = tao("td"); td.appendChild(cap(t, "div")); r.appendChild(td); });
+        tb.appendChild(r);
+      });
+      cha.appendChild(tb);
+    }
+    if (k.ma != null) { var pre = tao("pre"); pre.appendChild(tao("code", "", k.ma)); cha.appendChild(pre); }
+    if (k.kq != null) cha.appendChild(tao("pre", "kq", k.kq));
+    if (k.hinh) {
+      var f = tao("figure"), im = tao("img");
+      im.src = k.hinh; im.alt = k.alt || ""; im.loading = "lazy";
+      if (k.w) { im.width = k.w; im.height = k.h; }
+      f.appendChild(im);
+      if (k.chu) f.appendChild(cap(k.chu, "figcaption"));
+      cha.appendChild(f);
+    }
+    if (k.py != null) {
+      var py = tao("div", "py");
+      if (k.vao) py.setAttribute("data-vao", k.vao);
+      if (k.de) py.appendChild(cap(k.de, "div")).classList.add("py__de");
+      var ta = tao("textarea", "py__ma");
+      ta.value = k.py; ta.rows = Math.min(10, k.py.split("\n").length + 1);
+      py.appendChild(ta);
+      cha.appendChild(py);
+    }
+    if (k.ghiNho) {
+      var g = tao("div", "ghi-nho");
+      g.appendChild(cap({ vi: "Ghi nhớ", en: "Remember" }, "div")).classList.add("nhan");
+      var u2 = tao("ul");
+      k.ghiNho.forEach(function (t) { u2.appendChild(cap(t, "li")); });
+      g.appendChild(u2);
+      cha.appendChild(g);
+    }
+    if (k.hoi) dungHoi(k.hoi, cha);
+    if (k.troChoi && window.TRO_CHOI) {
+      var id = troChoi.length, g = null;
+      troChoi.push(null);
+      g = window.TRO_CHOI.dung(k.troChoi, cha, {
+        cap: cap,
+        noi: function (chu, toc) { dungDoc(); noi(chu, null, toc); },
+        lam: function (hd) { g.lam(hd, false); if (kenh) kenh.postMessage({ tc: [id, hd] }); },
+        chung: apiChung().chung
+      });
+      troChoi[id] = g;
+    }
+    if (k.cot) {
+      var c = tao("div", "cot");
+      k.cot.forEach(function (ds) { var o = tao("div"); ds.forEach(function (x) { dungKhoi(x, o); }); c.appendChild(o); });
+      cha.appendChild(c);
+    }
+  }
+  function dungHoi(h, cha) {
+    var o = tao("div", "hoi");
+    o.appendChild(cap(h.cau, "div")).classList.add("cau");
+    var chon = tao("div", "chon"), ph = tao("div", "phan-hoi");
+    var giai = h.giai ? cap(h.giai, "div") : null;
+    if (giai) { giai.classList.add("giai"); giai.hidden = true; }
+    h.chon.forEach(function (t, i) {
+      var b = nut("");
+      b.appendChild(cap(t, "span"));
+      b.addEventListener("click", function () {
+        chon.querySelectorAll("button").forEach(function (x) { x.classList.remove("dung", "sai"); });
+        var dung = i === h.dung;
+        b.classList.add(dung ? "dung" : "sai");
+        ph.className = "phan-hoi " + (dung ? "dung" : "sai");
+        ph.textContent = "";
+        ph.appendChild(cap(dung ? { en: "Correct! Well done.", vi: "Đúng rồi! Giỏi lắm." } : { en: "Not quite. Try again!", vi: "Chưa đúng. Thử lại nhé!" }, "span"));
+        if (giai && dung) giai.hidden = false;
+      });
+      chon.appendChild(b);
+    });
+    o.appendChild(chon); o.appendChild(ph);
+    if (giai) o.appendChild(giai);
+    cha.appendChild(o);
+  }
+
+  // Trò chơi (tro-choi.js): mỗi trò là một mục trong troChoi; thao tác được gửi sang cửa sổ máy chiếu.
+  var troChoi = [];
+  function apiChung() {
+    return {
+      cap: cap,
+      noi: function (chu, toc) { dungDoc(); noi(chu, null, toc); },
+      chung: function (hd) { window.TRO_CHOI.lamChung(hd); if (kenh) kenh.postMessage({ tcChung: hd }); }
+    };
+  }
+
+  var san = document.querySelector(".san");
+  var slides = BG.slides.map(function (s, i) {
+    if (s.ppt) {
+      var p = tao("section", "slide ppt");
+      p.setAttribute("aria-label", "Slide " + (i + 1));
+      p.appendChild(tao("div", "ppt-khung"));
+      san.appendChild(p);
+      return p;
+    }
+    var e = tao("section", "slide" + (s.bia ? " bia" : ""));
+    e.setAttribute("aria-label", "Slide " + (i + 1));
+    if (s.them) e.appendChild(tao("span", "nhan-them", "➕ Phần thêm · Extra"));
+    if (s.phut) e.appendChild(tao("span", "phut", "⏱ " + s.phut + "'"));
+    if (s.hd) e.appendChild(cap(s.hd, "div")).classList.add("hd");
+    if (s.tieu) e.appendChild(cap(s.tieu, "h2"));
+    (s.khoi || []).forEach(function (k) { dungKhoi(k, e); });
+    san.appendChild(e);
+    return e;
+  });
+
+  /* ---------- Thanh công cụ ---------- */
+  var thanh = document.querySelector(".thanh");
+  var ten = tao("span", "ten", BG.tieuDe.en + " · " + BG.tieuDe.vi);
+  thanh.appendChild(ten);
+  var oDs = tao("select");
+  oDs.setAttribute("aria-label", "Chọn slide");
+  BG.slides.forEach(function (s, i) {
+    var o = tao("option", "", (i + 1) + ". " + (s.them ? "➕ " : "") + boDau(s.tieu ? (s.tieu.vi && s.ppt ? s.tieu.vi + " · " + s.tieu.en : s.tieu.en || s.tieu) : "Slide"));
+    o.value = i; oDs.appendChild(o);
+  });
+  thanh.appendChild(oDs);
+  var nhomNg = tao("span", "nhom-nut");
+  var nutNg = { vi: nut("VI", "Tiếng Việt (phím V)"), en: nut("EN", "English (phím E)"), song: nut("EN+VI", "Song ngữ: tiếng Anh ở trên, tiếng Việt giải nghĩa ở dưới (phím B)") };
+  Object.keys(nutNg).forEach(function (k) { nhomNg.appendChild(nutNg[k]); nutNg[k].addEventListener("click", function () { datNgu(k); }); });
+  thanh.appendChild(nhomNg);
+  var nutDoc = nut("🔊 Đọc slide", "Máy đọc slide bằng tiếng Anh (phím S)");
+  var nutDung = nut("⏹", "Dừng đọc");
+  var oToc = tao("select");
+  oToc.setAttribute("aria-label", "Tốc độ đọc");
+  [["0.7", "Chậm"], ["0.9", "Vừa"], ["1", "Bình thường"]].forEach(function (x) {
+    var o = tao("option", "", x[1]); o.value = x[0]; if (parseFloat(x[0]) === tocDo) o.selected = true; oToc.appendChild(o);
+  });
+  var oGiong = tao("select");
+  oGiong.setAttribute("aria-label", "Giọng đọc tiếng Anh");
+  var nutGiang = nut("🧑‍🏫 Lời giảng", "Bật/tắt lời giảng mẫu cho giáo viên (phím N)");
+  var nutGio = nut("⏱", "Đồng hồ đếm ngược (phím T)");
+  var nutGoi = nut("🎲", "Gọi số thứ tự ngẫu nhiên (phím R)");
+  var nutChieu = nut("🖥 Máy chiếu", "Mở cửa sổ riêng để kéo sang máy chiếu; laptop vẫn xem lời giảng");
+  var nutToan = nut("⛶", "Toàn màn hình (phím F)");
+  [nutDoc, nutDung, oToc, oGiong, nutGiang, nutGio, nutGoi, nutChieu, nutToan].forEach(function (x) { thanh.appendChild(x); });
+
+  oToc.addEventListener("change", function () { tocDo = parseFloat(oToc.value); luu("toc-do", oToc.value); });
+  oGiong.addEventListener("change", function () { luu("giong", oGiong.value); chonGiong(); noi("Hello class. Good morning, everyone!"); });
+  if (tts) { chonGiong(); tts.onvoiceschanged = chonGiong; }
+  nutDoc.addEventListener("click", docSlide);
+  nutDung.addEventListener("click", dungDoc);
+  nutGiang.addEventListener("click", function () { batGiang(!body.classList.contains("mo-giang")); });
+  nutToan.addEventListener("click", toanManHinh);
+  nutChieu.addEventListener("click", function () {
+    window.open(location.pathname + location.search + "#may-chieu", "may-chieu-" + BG.ma, "width=1280,height=760");
+    batGiang(true);
+  });
+  oDs.addEventListener("change", function () { den(parseInt(oDs.value, 10)); });
+
+  /* ---------- Bảng lời giảng ---------- */
+  var giang = document.querySelector(".giang");
+  function dungGiang(s) {
+    giang.textContent = "";
+    if (s.giang && s.giang.length) {
+      giang.appendChild(tao("h3", "", "Lời giảng mẫu · Teacher talk"));
+      var cacCau = [];
+      var docHet = nut("▶ Đọc hết lời giảng", "Máy đọc lần lượt từng câu");
+      giang.appendChild(docHet);
+      s.giang.forEach(function (c) {
+        var o = tao("div", "cau-giang");
+        o.appendChild(chuGiau(c[0], tao("div", "en")));
+        o.appendChild(chuGiau(c[1], tao("span", "vi")));
+        var hang = tao("div", "nut"), kq = tao("div", "nghe-duoc");
+        var b1 = nut("🔊 Nghe", "Nghe câu này"), b2 = nut("🐢 Chậm", "Nghe chậm"), b3 = nut("🎤 Nói thử", "Đọc to, máy chấm độ khớp");
+        b1.addEventListener("click", function () { dungDoc(); o.classList.add("dang-doc"); noi(c[0], boSang); });
+        b2.addEventListener("click", function () { dungDoc(); o.classList.add("dang-doc"); noi(c[0], boSang, 0.6); });
+        b3.addEventListener("click", function () { luyenNoi(c[0], kq); });
+        hang.appendChild(b1); hang.appendChild(b2); hang.appendChild(b3);
+        o.appendChild(hang); o.appendChild(kq);
+        giang.appendChild(o);
+        cacCau.push(o);
+      });
+      docHet.addEventListener("click", function () {
+        docLanLuot(s.giang.map(function (c) { return c[0]; }), function (i) {
+          boSang(); cacCau[i].classList.add("dang-doc"); cacCau[i].scrollIntoView({ block: "nearest" });
+        });
+      });
+    }
+    if (s.hoiGV && s.hoiGV.length) {
+      giang.appendChild(tao("h3", "", "Câu hỏi cho học sinh · Questions"));
+      s.hoiGV.forEach(function (c, k) {
+        var o = tao("div", "hoi-gv");
+        o.appendChild(chuGiau(c[0], tao("div", "en")));
+        o.appendChild(chuGiau(c[1], tao("span", "vi")));
+        if (c[2]) o.appendChild(chuGiau("Gợi ý trả lời: " + c[2], tao("span", "goi-y")));
+        var hang = tao("div", "nut"), kq = tao("div", "nghe-duoc");
+        var b1 = nut("🔊 Nghe", "Nghe câu hỏi"), b2 = nut("🎤 Nói thử", "Đọc to, máy chấm độ khớp"), b3 = nut("📣 Chiếu lên", "Hiện câu hỏi to trên màn hình chiếu");
+        b1.addEventListener("click", function () { dungDoc(); noi(c[0]); });
+        b2.addEventListener("click", function () { luyenNoi(c[0], kq); });
+        b3.addEventListener("click", function () { chieuCau(hienTai, k); });
+        hang.appendChild(b1); hang.appendChild(b2); hang.appendChild(b3);
+        o.appendChild(hang); o.appendChild(kq);
+        giang.appendChild(o);
+      });
+    }
+    if (s.lenh && s.lenh.length) {
+      giang.appendChild(tao("h3", "", "Câu lệnh lớp học · Classroom language"));
+      s.lenh.forEach(function (c) {
+        var o = tao("div", "lenh"), b = nut("🔊", "Nghe");
+        b.addEventListener("click", function () { dungDoc(); noi(c[0]); });
+        o.appendChild(b);
+        var t = tao("div");
+        t.appendChild(chuGiau(c[0], tao("span", "en")));
+        t.appendChild(document.createTextNode(" — "));
+        t.appendChild(chuGiau(c[1], tao("span", "vi")));
+        o.appendChild(t);
+        giang.appendChild(o);
+      });
+    }
+    if (s.tu && s.tu.length) {
+      giang.appendChild(tao("h3", "", "Thuật ngữ · Key words"));
+      s.tu.forEach(function (c) {
+        var o = tao("div", "tu"), b = nut("🔊", "Nghe phát âm");
+        b.addEventListener("click", function () { dungDoc(); noi(c[0], null, 0.8); });
+        o.appendChild(b);
+        var d = tao("div");
+        d.appendChild(tao("span", "en", c[0]));
+        if (c[1]) d.appendChild(tao("span", "ipa", c[1]));
+        o.appendChild(d);
+        o.appendChild(tao("span", "vi", c[2]));
+        giang.appendChild(o);
+      });
+    }
+    if (s.meo) {
+      giang.appendChild(tao("h3", "", "Gợi ý dạy học"));
+      giang.appendChild(chuGiau(s.meo, tao("div", "meo")));
+    }
+    if (!giang.childNodes.length) giang.appendChild(tao("div", "meo", "Slide này không có lời giảng mẫu."));
+    giang.scrollTop = 0;
+  }
+  function batGiang(bat) {
+    body.classList.toggle("mo-giang", bat);
+    nutGiang.classList.toggle("bat", bat);
+    luu("giang", bat ? "1" : "0");
+  }
+
+  /* ---------- Chuyển slide, ngôn ngữ, đồng bộ hai cửa sổ ---------- */
+  var hienTai = 0, ngu = lay("ngu") || "song", dk = null, cauDangChieu = null;
+  var kenh = "BroadcastChannel" in window ? new BroadcastChannel(KHOA) : null;
+  function gui() { if (kenh) kenh.postMessage({ s: hienTai, b: dk ? dk.buoc : 0, ngu: ngu, cau: cauDangChieu }); }
+  if (kenh) kenh.onmessage = function (e) {
+    var d = e.data || {};
+    if (d.hoi) {
+      gui();
+      if (window.TRO_CHOI && troChoi.length) kenh.postMessage({ tcDiem: window.TRO_CHOI.diem(), tcDat: troChoi.map(function (g) { return g ? g.trangThai() : null; }) });
+      return;
+    }
+    if (typeof d.ngu === "string" && d.ngu !== ngu) datNgu(d.ngu, true);
+    if (typeof d.s === "number" && d.s !== hienTai) den(d.s, true, d.b);
+    else if (dk && typeof d.b === "number" && d.b !== dk.buoc) {
+      if (d.b === dk.buoc + 1) dk.tien(); else dk.denBuoc(d.b);
+    }
+    if ("cau" in d) chieuCau(d.cau ? d.cau[0] : null, d.cau ? d.cau[1] : null, true, d.cau ? d.cau[2] : false);
+    if (d.tc && troChoi[d.tc[0]]) troChoi[d.tc[0]].lam(d.tc[1], true);
+    if (d.tcChung && window.TRO_CHOI) window.TRO_CHOI.lamChung(d.tcChung);
+    if (d.tcDat && window.TRO_CHOI) {
+      window.TRO_CHOI.lamChung(["dat", d.tcDiem]);
+      d.tcDat.forEach(function (x, i) { if (x && troChoi[i]) troChoi[i].lam(["dat", x], true); });
+    }
+  };
+  function capNhatSo() {
+    var phu = dk && dk.soBuoc ? " · bước " + dk.buoc + "/" + dk.soBuoc : "";
+    document.querySelector(".duoi .so").textContent = (hienTai + 1) + " / " + slides.length + phu;
+  }
+  // buoc: số bước hiệu ứng cần hiện sẵn (true = hiện hết, dùng khi lùi về slide trước)
+  function den(i, khongGui, buoc) {
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    slides[hienTai].classList.remove("hien");
+    if (dk) { dk.huy(); dk = null; }
+    if (cauDangChieu) chieuCau(null, null, true);
+    hienTai = i;
+    slides[i].classList.add("hien");
+    var s = BG.slides[i];
+    if (s.ppt && PP) {
+      var khung = slides[i].querySelector(".ppt-khung");
+      dk = PP.trinhChieu(s.ppt - 1, khung, { tuDien: tuDien, chuyen: chuyenTuLienKet, hetBuoc: buoc === true });
+      if (typeof buoc === "number" && buoc > 0) dk.denBuoc(buoc);
+    }
+    oDs.value = i;
+    capNhatSo();
+    document.querySelector(".duoi .tien-do i").style.width = (100 * (i + 1) / slides.length) + "%";
+    dungDoc();
+    dungGiang(s);
+    san.scrollTop = 0;
+    if (!mayChieu) luu("slide", String(i));
+    if (!khongGui) gui();
+  }
+  function tien() {
+    if (dk && dk.tien()) { capNhatSo(); gui(); return; }
+    if (hienTai < slides.length - 1) den(hienTai + 1);
+  }
+  function lui() {
+    if (dk && dk.lui()) { capNhatSo(); gui(); return; }
+    if (hienTai > 0) den(hienTai - 1, false, true);
+  }
+  function chuyenTuLienKet(d) {
+    if (d.slide) {
+      var so = PP.slideCuaDuong(d.slide) + 1;
+      for (var i = 0; i < BG.slides.length; i++) if (BG.slides[i].ppt === so) { den(i); return; }
+    } else if (d.nhay === "nextslide") den(hienTai + 1);
+    else if (d.nhay === "previousslide") den(hienTai - 1);
+    else if (d.nhay === "firstslide") den(0);
+    else if (d.nhay === "lastslide") den(slides.length - 1);
+  }
+  // Câu hỏi của giáo viên hiện to trên màn hình chiếu
+  var oCau = tao("div", "cau-chieu");
+  oCau.setAttribute("role", "status");
+  san.appendChild(oCau);
+  san.style.position = "relative";
+  // Tách gợi ý trả lời thành phần tiếng Anh và phần tiếng Việt (trong ngoặc ở cuối, hoặc c[3]).
+  function tachDap(c) {
+    var g = c[2] || "", en = g, vi = c[3] || "";
+    var m = !vi && g.match(/^(.*?)\s*\(([^()]*[à-ỹđ][^()]*)\)\s*\.?\s*$/i);
+    if (m) { en = m[1].replace(/[\s–-]+$/, ""); vi = m[2]; }
+    return { en: en, vi: vi };
+  }
+  function chieuCau(si, k, khongGui, moDap) {
+    var c = si != null && BG.slides[si] && BG.slides[si].hoiGV ? BG.slides[si].hoiGV[k] : null;
+    // bấm "Chiếu lên" lần nữa để ẩn (chỉ ở cửa sổ đang bấm, tin nhắn đồng bộ thì không đảo)
+    if (!khongGui && moDap == null && c && cauDangChieu && cauDangChieu[0] === si && cauDangChieu[1] === k) c = null;
+    oCau.textContent = "";
+    if (!c) { cauDangChieu = null; oCau.classList.remove("hien"); if (!khongGui) gui(); return; }
+    cauDangChieu = [si, k, !!moDap];
+    var d = tachDap(c);
+    oCau.appendChild(tao("div", "nhan", "Question · Câu hỏi"));
+    oCau.appendChild(chuGiau(c[0], tao("span", "en")));
+    oCau.appendChild(chuGiau(c[1], tao("span", "vi")));
+    if (moDap && d.en) {
+      var o = tao("div", "dap-chieu");
+      o.appendChild(tao("span", "nhan", "💡 Answer · Đáp án"));
+      o.appendChild(chuGiau(d.en, tao("span", "en")));
+      if (d.vi) o.appendChild(chuGiau(d.vi, tao("span", "vi")));
+      oCau.appendChild(o);
+    }
+    var hang = tao("div", "dk-cau"), kq = tao("div", "nghe-duoc");
+    var b1 = nut("🔊 Đọc", "Máy đọc câu hỏi bằng tiếng Anh");
+    b1.addEventListener("click", function () { dungDoc(); noi(c[0]); });
+    hang.appendChild(b1);
+    if (d.en) {
+      var b2 = nut(moDap ? "🙈 Ẩn đáp án" : "💡 Đáp án", "Hiện/ẩn đáp án gợi ý trên màn hình chiếu");
+      b2.addEventListener("click", function () { chieuCau(si, k, false, !moDap); if (!moDap) { dungDoc(); noi(d.en); } });
+      hang.appendChild(b2);
+    }
+    var b3 = nut("🎤 HS trả lời (EN)", "Học sinh trả lời bằng tiếng Anh, máy nghe và so với đáp án gợi ý");
+    b3.addEventListener("click", function () { luyenNoi(d.en, kq, "en"); });
+    var b4 = nut("🎤 (VI)", "Học sinh trả lời bằng tiếng Việt, máy ghi lại câu trả lời");
+    b4.addEventListener("click", function () { luyenNoi("", kq, "vi"); });
+    hang.appendChild(b3); hang.appendChild(b4);
+    if (window.TRO_CHOI) window.TRO_CHOI.nhoDiem(hang, apiChung());
+    oCau.appendChild(hang);
+    oCau.appendChild(kq);
+    var x = nut("✕", "Ẩn câu hỏi", "dong");
+    x.addEventListener("click", function (e) { e.stopPropagation(); chieuCau(null, null); });
+    oCau.appendChild(x);
+    oCau.classList.add("hien");
+    if (!khongGui) gui();
+  }
+  function datNgu(k, khongGui) {
+    ngu = k;
+    body.classList.remove("ng-vi", "ng-en", "ng-song");
+    body.classList.add("ng-" + k);
+    Object.keys(nutNg).forEach(function (x) { nutNg[x].classList.toggle("bat", x === k); });
+    document.documentElement.lang = k === "vi" ? "vi" : "en";
+    luu("ngu", k);
+    if (dk) requestAnimationFrame(function () { if (dk) dk.vuaChu(); });
+    if (!khongGui) gui();
+  }
+  window.addEventListener("resize", function () { if (dk) dk.coGian(); });
+  function docSlide() {
+    var s = BG.slides[hienTai], ds = [];
+    if (dk) {
+      ds = dk.chuEn();
+      if (!ds.length) { alert("Slide này chưa có bản tiếng Anh."); return; }
+      docLanLuot(ds);
+      return;
+    }
+    if (s.tieu) ds.push(chuEn(s.tieu));
+    (function gom(kh) {
+      (kh || []).forEach(function (k) {
+        if (k.p) ds.push(chuEn(k.p));
+        if (k.ds) k.ds.forEach(function (t) { ds.push(chuEn(t)); });
+        if (k.ghiNho) k.ghiNho.forEach(function (t) { ds.push(chuEn(t)); });
+        if (k.hoi) { ds.push(chuEn(k.hoi.cau)); k.hoi.chon.forEach(function (t, i) { ds.push(String.fromCharCode(65 + i) + ". " + chuEn(t)); }); }
+        if (k.cot) k.cot.forEach(gom);
+      });
+    })(s.khoi);
+    docLanLuot(ds);
+  }
+  function toanManHinh() {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen();
+  }
+  document.querySelector(".duoi .truoc").addEventListener("click", lui);
+  document.querySelector(".duoi .sau").addEventListener("click", tien);
+  // Bấm vào slide PowerPoint (hoặc mọi slide ở cửa sổ máy chiếu) thì chạy bước tiếp theo.
+  san.addEventListener("click", function (e) {
+    if (e.target.closest("button,textarea,input,a,select,video,audio,.ppt-lien-ket,.ppt-kich-hoat,.cau-chieu,.tro-choi")) return;
+    if (mayChieu || e.target.closest(".ppt-khung")) tien();
+  });
+
+  /* ---------- Đồng hồ đếm ngược ---------- */
+  var phuGio = document.getElementById("phu-gio"), soGio = phuGio.querySelector(".lon"), henGio = null;
+  function hienGio(giay) {
+    soGio.textContent = Math.floor(giay / 60) + ":" + ("0" + (giay % 60)).slice(-2);
+  }
+  function chayGio(phut) {
+    clearInterval(henGio);
+    var het = Date.now() + phut * 60000;
+    soGio.classList.remove("het");
+    noi(phut === 1 ? "You have one minute. Start now!" : "You have " + phut + " minutes. Start now!");
+    function nhip() {
+      var con = Math.max(0, Math.round((het - Date.now()) / 1000));
+      hienGio(con);
+      if (!con) { clearInterval(henGio); soGio.classList.add("het"); noi("Time's up! Pens down, please."); }
+    }
+    nhip(); henGio = setInterval(nhip, 250);
+  }
+  phuGio.querySelectorAll("[data-phut]").forEach(function (b) { b.addEventListener("click", function () { chayGio(parseFloat(b.getAttribute("data-phut"))); }); });
+  phuGio.querySelector(".dong").addEventListener("click", function () { clearInterval(henGio); phuGio.classList.remove("hien"); });
+  nutGio.addEventListener("click", function () { hienGio(0); phuGio.classList.add("hien"); });
+
+  /* ---------- Gọi số thứ tự ngẫu nhiên ---------- */
+  var phuGoi = document.getElementById("phu-goi"), soGoi = phuGoi.querySelector(".lon"), oSi = phuGoi.querySelector("input");
+  oSi.value = lay("si-so") || "40";
+  var daGoi = [];
+  function goi() {
+    var n = Math.max(2, parseInt(oSi.value, 10) || 40);
+    luu("si-so", String(n));
+    if (daGoi.length >= n) daGoi = [];
+    var x;
+    do { x = 1 + Math.floor(Math.random() * n); } while (daGoi.indexOf(x) >= 0);
+    daGoi.push(x);
+    var lan = 0, quay = setInterval(function () {
+      soGoi.textContent = 1 + Math.floor(Math.random() * n);
+      if (++lan > 12) { clearInterval(quay); soGoi.textContent = x; noi("Number " + x + ", please."); }
+    }, 60);
+  }
+  phuGoi.querySelector(".goi").addEventListener("click", goi);
+  phuGoi.querySelector(".dong").addEventListener("click", function () { phuGoi.classList.remove("hien"); });
+  nutGoi.addEventListener("click", function () { soGoi.textContent = "?"; phuGoi.classList.add("hien"); });
+
+  /* ---------- Phím tắt ---------- */
+  document.addEventListener("keydown", function (e) {
+    if (e.ctrlKey || e.altKey || e.metaKey) return;
+    var t = e.target;
+    if (t && (t.tagName === "TEXTAREA" || t.tagName === "INPUT" || t.tagName === "SELECT")) return;
+    var k = e.key;
+    if (k === "Escape") { phuGio.classList.remove("hien"); phuGoi.classList.remove("hien"); dungDoc(); if (cauDangChieu) chieuCau(null, null); return; }
+    if (t && t.tagName === "BUTTON" && (k === " " || k === "Enter")) return;
+    if (k === "ArrowRight" || k === "PageDown" || k === "ArrowDown" || k === " " || k === "Enter") { e.preventDefault(); tien(); }
+    else if (k === "ArrowLeft" || k === "PageUp" || k === "ArrowUp" || k === "Backspace") { e.preventDefault(); lui(); }
+    else if (k === "Home") den(0);
+    else if (k === "End") den(slides.length - 1);
+    else if (/^[vV]$/.test(k)) datNgu("vi");
+    else if (/^[eE]$/.test(k)) datNgu("en");
+    else if (/^[bB]$/.test(k)) datNgu("song");
+    else if (/^[nN]$/.test(k)) batGiang(!body.classList.contains("mo-giang"));
+    else if (/^[sS]$/.test(k)) docSlide();
+    else if (/^[tT]$/.test(k)) nutGio.click();
+    else if (/^[rR]$/.test(k)) nutGoi.click();
+    else if (/^[fF]$/.test(k)) toanManHinh();
+  });
+
+  /* ---------- Khởi động ---------- */
+  if (mayChieu) body.classList.add("may-chieu");
+  datNgu(ngu, true);
+  batGiang(!mayChieu && lay("giang") !== "0");
+  var batDau = parseInt(lay("slide") || "0", 10);
+  den(mayChieu ? 0 : (batDau >= 0 && batDau < slides.length ? batDau : 0), mayChieu);
+  if (mayChieu && kenh) kenh.postMessage({ hoi: 1 }); // xin cửa sổ giáo viên gửi slide đang mở
+  document.title = BG.tieuDe.vi + " – Bài giảng song ngữ – Góc Lý - Tin";
+  // Ô Python được dựng sau khi tải xong bài: báo cho chay-python.js gắn nút Chạy
+  if (window.chayPythonGanLai) window.chayPythonGanLai();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (dk) dk.vuaChu(); });
+  }
+})();
