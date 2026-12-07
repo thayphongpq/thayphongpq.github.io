@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Các nút trên điện thoại thông minh: cạnh trái có nút bật/tắt âm thanh, nút tăng và giảm âm lượng; cạnh phải có nút khoá</title>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <!-- Nút cạnh trái -->
+  <rect x="193" y="62" width="9" height="20" rx="3" fill="#b42318"/>
+  <rect x="193" y="96" width="9" height="34" rx="3" fill="#b45309"/>
+  <rect x="193" y="138" width="9" height="34" rx="3" fill="#b45309"/>
+  <!-- Nút cạnh phải -->
+  <rect x="318" y="96" width="9" height="42" rx="3" fill="#0b7a75"/>
+  <!-- Thân máy -->
+  <rect x="198" y="18" width="124" height="262" rx="18" fill="#1f2a36"/>
+  <rect x="206" y="38" width="108" height="220" rx="4" fill="#24527d"/>
+  <rect x="246" y="26" width="28" height="5" rx="2.5" fill="#4a5866"/>
+  <text x="260" y="104" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">16:10</text>
+  <text x="260" y="126" font-size="13" fill="#d6e6f5" text-anchor="middle">Màn hình khoá</text>
+  <g fill="none" stroke="#ffffff" stroke-width="2">
+    <circle cx="226" cy="236" r="9"/><circle cx="260" cy="236" r="9"/><circle cx="294" cy="236" r="9"/>
+  </g>
+  <!-- Nhãn trái -->
+  <g stroke="#5b6877" stroke-width="1.2">
+    <line x1="176" y1="72" x2="191" y2="72"/><line x1="176" y1="113" x2="191" y2="113"/><line x1="176" y1="155" x2="191" y2="155"/>
+  </g>
+  <g font-size="14" fill="#17283b" text-anchor="end">
+    <text x="172" y="77">Nút bật/tắt âm thanh</text>
+    <text x="172" y="118">Tăng</text>
+    <text x="172" y="160">Giảm</text>
+  </g>
+  <path d="M 134 100 h -8 v 66 h 8 M 126 133 h -8" fill="none" stroke="#b45309" stroke-width="1.5"/>
+  <g font-size="13" fill="#b45309" text-anchor="end">
+    <text x="112" y="120">Các nút</text><text x="112" y="137">điều chỉnh</text><text x="112" y="154">âm lượng</text>
+  </g>
+  <!-- Nhãn phải -->
+  <line x1="329" y1="117" x2="346" y2="117" stroke="#5b6877" stroke-width="1.2"/>
+  <text x="350" y="114" font-size="14" font-weight="700" fill="#0b7a75">Nút khoá</text>
+  <text x="350" y="132" font-size="13" fill="#17283b">bật máy hoặc</text>
+  <text x="350" y="150" font-size="13" fill="#17283b">tắt màn hình</text>
+</svg>

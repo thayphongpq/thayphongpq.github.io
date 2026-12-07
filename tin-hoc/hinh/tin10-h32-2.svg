@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+<title>Kiểm tra năm nhuận để cập nhật số ngày tháng 2</title>
+<rect x="0" y="0" width="520" height="300" fill="#fbf8f1"/>
+<defs><marker id="mui" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect x="20" y="30" width="290" height="44" rx="8" fill="#e3effa" stroke="#1f5f99"/>
+<text x="165" y="57" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#222">year%400 == 0 ?</text>
+<rect x="20" y="116" width="290" height="44" rx="8" fill="#e3effa" stroke="#1f5f99"/>
+<text x="165" y="143" text-anchor="middle" font-family="Consolas, monospace" font-size="13" fill="#222">year%4 == 0 and year%100 != 0 ?</text>
+<rect x="20" y="202" width="290" height="44" rx="8" fill="#eeeeee" stroke="#777"/>
+<text x="165" y="222" text-anchor="middle" font-size="14" fill="#222">Không nhuận</text>
+<text x="165" y="239" text-anchor="middle" font-family="Consolas, monospace" font-size="13" fill="#222">thang[1] = 28</text>
+<rect x="355" y="30" width="145" height="44" rx="8" fill="#e4f3e4" stroke="#2e7d32"/>
+<text x="427" y="50" text-anchor="middle" font-size="14" fill="#222">Năm nhuận</text>
+<text x="427" y="67" text-anchor="middle" font-family="Consolas, monospace" font-size="13" fill="#222">thang[1] = 29</text>
+<rect x="355" y="116" width="145" height="44" rx="8" fill="#e4f3e4" stroke="#2e7d32"/>
+<text x="427" y="136" text-anchor="middle" font-size="14" fill="#222">Năm nhuận</text>
+<text x="427" y="153" text-anchor="middle" font-family="Consolas, monospace" font-size="13" fill="#222">thang[1] = 29</text>
+<line x1="310" y1="52" x2="353" y2="52" stroke="#555" stroke-width="1.6" marker-end="url(#mui)"/>
+<text x="318" y="45" font-size="13" fill="#2e7d32">Đúng</text>
+<line x1="310" y1="138" x2="353" y2="138" stroke="#555" stroke-width="1.6" marker-end="url(#mui)"/>
+<text x="318" y="131" font-size="13" fill="#2e7d32">Đúng</text>
+<line x1="165" y1="74" x2="165" y2="114" stroke="#555" stroke-width="1.6" marker-end="url(#mui)"/>
+<text x="173" y="99" font-size="13" fill="#b03030">Sai</text>
+<line x1="165" y1="160" x2="165" y2="200" stroke="#555" stroke-width="1.6" marker-end="url(#mui)"/>
+<text x="173" y="185" font-size="13" fill="#b03030">Sai</text>
+<text x="20" y="274" font-size="13" fill="#555">Ví dụ: 2000, 2024 là năm nhuận; 1900, 2023, 2100 không nhuận.</text>
+<text x="20" y="292" font-size="13" fill="#555">thang[1] là số ngày của tháng 2 (chỉ số 1 vì danh sách bắt đầu từ 0).</text>
+</svg>

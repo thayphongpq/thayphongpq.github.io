@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 336" width="520" height="336" font-family="Segoe UI, Arial, sans-serif">
+  <title>Thu phí không dừng: thẻ RFID dán trên kính lái ô tô, đầu đọc thu thông tin thẻ qua sóng radio, hệ thống kiểm soát trừ phí, rồi truyền lệnh mở thanh chắn</title>
+  <rect width="520" height="336" fill="#fbf8f1"/>
+  <!-- mặt đường -->
+  <rect x="0" y="236" width="520" height="8" fill="#868e96"/>
+  <!-- ô tô -->
+  <polygon points="72,178 98,146 160,146 188,178" fill="#e9ecef" stroke="#495057" stroke-width="2"/>
+  <polygon points="104,150 128,150 128,176 82,176" fill="#a5d8ff"/>
+  <polygon points="134,150 158,150 180,176 134,176" fill="#a5d8ff"/>
+  <rect x="36" y="176" width="172" height="44" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+  <rect x="196" y="190" width="10" height="8" rx="2" fill="#ffd43b"/>
+  <circle cx="76" cy="222" r="15" fill="#343a40"/><circle cx="76" cy="222" r="6" fill="#adb5bd"/>
+  <circle cx="168" cy="222" r="15" fill="#343a40"/><circle cx="168" cy="222" r="6" fill="#adb5bd"/>
+  <!-- thẻ RFID trên kính lái -->
+  <rect x="164" y="156" width="9" height="7" fill="#e03131"/>
+  <line x1="150" y1="128" x2="165" y2="155" stroke="#e03131" stroke-width="1.5"/>
+  <text x="96" y="124" font-size="13" font-weight="600" fill="#e03131">Thẻ RFID</text>
+  <!-- cột và đầu đọc -->
+  <rect x="249" y="70" width="7" height="166" fill="#495057"/>
+  <rect x="190" y="64" width="62" height="26" rx="4" fill="#364fc7"/>
+  <text x="221" y="82" font-size="13" fill="#ffffff" text-anchor="middle">Đầu đọc</text>
+  <!-- sóng radio -->
+  <line x1="214" y1="92" x2="171" y2="154" stroke="#e03131" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="186" y="98" font-size="13" fill="#e03131" text-anchor="end">sóng radio</text>
+  <circle cx="204" cy="128" r="10" fill="#e03131"/>
+  <text x="204" y="133" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <!-- hệ thống kiểm soát -->
+  <rect x="300" y="14" width="206" height="52" rx="8" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.5"/>
+  <text x="403" y="36" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">Hệ thống kiểm soát</text>
+  <text x="403" y="56" font-size="13" fill="#17283b" text-anchor="middle">trừ phí vào tài khoản</text>
+  <line x1="252" y1="66" x2="291" y2="46" stroke="#17283b" stroke-width="2"/>
+  <polygon points="298,42 285,42 291,52" fill="#17283b"/>
+  <text x="196" y="40" font-size="13" fill="#17283b">thông tin thẻ</text>
+  <circle cx="182" cy="36" r="10" fill="#2b8a3e"/>
+  <text x="182" y="41" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <!-- lệnh mở thanh chắn -->
+  <line x1="340" y1="66" x2="340" y2="186" stroke="#17283b" stroke-width="2"/>
+  <polygon points="340,194 334,182 346,182" fill="#17283b"/>
+  <text x="350" y="96" font-size="13" fill="#17283b">lệnh mở</text>
+  <text x="350" y="113" font-size="13" fill="#17283b">thanh chắn</text>
+  <circle cx="326" cy="90" r="10" fill="#364fc7"/>
+  <text x="326" y="95" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <!-- hộp điều khiển và thanh chắn đang nâng -->
+  <line x1="340" y1="200" x2="490" y2="200" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="342" y1="200" x2="474" y2="134" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+  <line x1="342" y1="200" x2="474" y2="134" stroke="#e03131" stroke-width="9" stroke-dasharray="12 12"/>
+  <line x1="342" y1="200" x2="474" y2="134" stroke="#868e96" stroke-width="1"/>
+  <path d="M 492 192 A 64 64 0 0 0 478 152" fill="none" stroke="#e8590c" stroke-width="2"/>
+  <polygon points="474,144 472,158 484,154" fill="#e8590c"/>
+  <rect x="320" y="196" width="40" height="40" rx="3" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+  <circle cx="340" cy="204" r="4" fill="#495057"/>
+  <!-- nhãn dưới mặt đường -->
+  <g font-size="13" fill="#17283b" text-anchor="middle">
+    <text x="122" y="262">Xe có thẻ RFID</text>
+    <text x="234" y="262">Cột đầu đọc</text>
+    <text x="340" y="262">Hộp điều khiển</text>
+    <text x="456" y="262">Thanh chắn</text>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="16" y="288">1. Đầu đọc thu thông tin trên thẻ RFID qua sóng radio.</text>
+    <text x="16" y="307">2. Hệ thống kiểm soát trừ phí nếu tài khoản còn đủ tiền.</text>
+    <text x="16" y="326">3. Hệ thống truyền lệnh về trạm thu phí để mở thanh chắn.</text>
+  </g>
+</svg>

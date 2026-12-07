@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 320" width="520" height="320" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 33.2. Áp phích quảng bá du lịch (vẽ lại đơn giản)</title>
+  <rect width="520" height="320" fill="#fbf8f1"/>
+  <!-- khung áp phích -->
+  <rect x="120" y="10" width="280" height="300" rx="6" fill="#2f7fc1" stroke="#1d4f7a" stroke-width="2"/>
+  <!-- mặt trời -->
+  <circle cx="352" cy="92" r="22" fill="#ffd23f"/>
+  <!-- tiêu đề -->
+  <text x="260" y="62" font-size="42" font-weight="700" fill="#fff" text-anchor="middle">Vietnam</text>
+  <!-- cờ -->
+  <rect x="160" y="96" width="3" height="80" fill="#5b4a3a"/>
+  <rect x="163" y="96" width="40" height="26" fill="#da251d"/>
+  <polygon points="183,102 185,107 190,107 186,110 188,115 183,112 178,115 180,110 176,107 181,107" fill="#ffd23f"/>
+  <!-- tháp -->
+  <g fill="#c0392b">
+    <rect x="316" y="160" width="22" height="40"/>
+    <polygon points="310,162 344,162 327,148"/>
+    <rect x="320" y="132" width="14" height="18"/>
+    <polygon points="314,134 340,134 327,120"/>
+    <rect x="324" y="110" width="6" height="12"/>
+  </g>
+  <!-- nhà mái lá -->
+  <polygon points="214,170 290,170 268,138 236,138" fill="#c8a46a" stroke="#8a6a3a"/>
+  <rect x="224" y="170" width="56" height="30" fill="#e8d2a6" stroke="#8a6a3a"/>
+  <rect x="246" y="178" width="12" height="22" fill="#8a6a3a"/>
+  <!-- đầm sen -->
+  <rect x="122" y="200" width="276" height="108" fill="#1f5f99"/>
+  <g fill="#3a9a4a">
+    <ellipse cx="150" cy="232" rx="18" ry="6"/><ellipse cx="370" cy="236" rx="18" ry="6"/>
+    <ellipse cx="160" cy="282" rx="20" ry="7"/><ellipse cx="362" cy="286" rx="20" ry="7"/>
+    <ellipse cx="200" cy="296" rx="16" ry="5"/><ellipse cx="318" cy="298" rx="16" ry="5"/>
+  </g>
+  <g fill="#f29bb8" stroke="#c2577a">
+    <path d="M150 226 q-8 -12 0 -20 q8 8 0 20 z"/><path d="M370 230 q-8 -12 0 -20 q8 8 0 20 z"/>
+    <path d="M160 276 q-8 -12 0 -20 q8 8 0 20 z"/><path d="M362 280 q-8 -12 0 -20 q8 8 0 20 z"/>
+  </g>
+  <!-- thuyền và cô gái -->
+  <path d="M212 262 q48 20 96 0 l-8 12 q-40 12 -80 0 z" fill="#6b3f1f"/>
+  <path d="M252 260 l4 -30 q6 -4 12 0 l4 30 z" fill="#fff"/>
+  <circle cx="262" cy="222" r="7" fill="#f1c9a5"/>
+  <polygon points="244,220 280,220 262,204" fill="#e9d08a" stroke="#9a7a2a"/>
+  <path d="M290 230 l-10 44" stroke="#5b4a3a" stroke-width="3"/>
+</svg>

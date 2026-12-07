@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 375" width="520" height="375" font-family="Segoe UI, Arial, sans-serif">
+  <title>Bốn lựa chọn trong Scan options: Quick scan, Full scan, Custom scan, Windows Defender Offline scan và nút Scan now</title>
+  <rect width="520" height="375" fill="#fbf8f1"/>
+  <rect x="10" y="10" width="500" height="355" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="26" y="40" font-size="18" font-weight="700" fill="#17283b">Scan options</text>
+  <g fill="none" stroke="#3d4b5a" stroke-width="1.6">
+    <circle cx="36" cy="69" r="8"/><circle cx="36" cy="119" r="8"/><circle cx="36" cy="186" r="8"/><circle cx="36" cy="236" r="8"/>
+  </g>
+  <circle cx="36" cy="186" r="4" fill="#0b6aa2"/>
+  <g font-size="14" font-weight="700" fill="#17283b">
+    <text x="54" y="74">Quick scan</text>
+    <text x="54" y="124">Full scan</text>
+    <text x="54" y="191">Custom scan</text>
+    <text x="54" y="241">Windows Defender Offline scan</text>
+  </g>
+  <g font-size="13" font-weight="700" fill="#c0392b" text-anchor="end">
+    <text x="498" y="74">quét nhanh</text>
+    <text x="498" y="124">quét hết</text>
+    <text x="498" y="191">quét theo yêu cầu</text>
+    <text x="498" y="241">quét ngoại tuyến</text>
+  </g>
+  <g font-size="13" fill="#3d4b5a">
+    <text x="54" y="92">Checks folders in your system where threats are commonly found.</text>
+    <text x="54" y="142">Checks all files and running programs on your hard disk.</text>
+    <text x="54" y="159">This scan could take longer than one hour.</text>
+    <text x="54" y="209">Choose which files and locations you want to check.</text>
+    <text x="54" y="259">Some malicious software can be particularly difficult to remove</text>
+    <text x="54" y="276">from your device. Windows Defender Offline can help find and</text>
+    <text x="54" y="293">remove them using up-to-date threat definitions. This will</text>
+    <text x="54" y="310">restart your device and will take about 15 minutes.</text>
+  </g>
+  <rect x="26" y="324" width="100" height="30" fill="#0b6aa2" rx="2"/>
+  <text x="76" y="344" font-size="14" fill="#ffffff" text-anchor="middle">Scan now</text>
+</svg>

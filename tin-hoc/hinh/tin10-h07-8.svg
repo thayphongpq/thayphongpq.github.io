@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 262" width="520" height="262" font-family="Segoe UI, Arial, sans-serif">
+  <title>Chạm và giữ một tệp để chọn; thanh nút phía dưới có Di chuyển, Sao chép, Chia sẻ, Xoá, Nhiều hơn</title>
+  <rect width="520" height="262" fill="#fbf8f1"/>
+  <rect x="50" y="10" width="420" height="242" rx="10" fill="#ffffff" stroke="#c9c1b0"/>
+  <path d="M50 20 a10 10 0 0 1 10 -10 h400 a10 10 0 0 1 10 10 v20 h-420 z" fill="#0b7a75"/>
+  <text x="64" y="32" font-size="14" font-weight="700" fill="#ffffff">Đã chọn 1</text>
+  <text x="64" y="60" font-size="13" fill="#5b6877">Bộ nhớ trong › DCIM › Camera</text>
+  <!-- Danh sách tệp -->
+  <rect x="56" y="98" width="408" height="26" rx="3" fill="#fdecea" stroke="#b42318" stroke-width="1.5"/>
+  <g fill="none" stroke="#8a95a1" stroke-width="1.5">
+    <rect x="64" y="76" width="14" height="14" rx="3"/><rect x="64" y="132" width="14" height="14" rx="3"/>
+  </g>
+  <rect x="64" y="104" width="14" height="14" rx="3" fill="#b42318"/>
+  <polyline points="67,111 70,114 75,107" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <g font-size="13" fill="#17283b">
+    <text x="88" y="88">2020-07-28 00-42-30.png</text><text x="456" y="88" text-anchor="end" fill="#5b6877">696 KB</text>
+    <text x="88" y="116" font-weight="700">20191003_093329.jpg</text><text x="456" y="116" text-anchor="end" fill="#5b6877">2,97 MB</text>
+    <text x="88" y="144">20191003_093336.jpg</text><text x="456" y="144" text-anchor="end" fill="#5b6877">2,70 MB</text>
+  </g>
+  <text x="260" y="176" font-size="13" fill="#b42318" text-anchor="middle">Chạm và giữ lâu một chút để chọn tệp → thanh nút hiện ra</text>
+  <!-- Thanh nút -->
+  <rect x="50" y="190" width="420" height="62" fill="#eef3f2"/>
+  <line x1="50" y1="190" x2="470" y2="190" stroke="#c9c1b0"/>
+  <g fill="none" stroke="#17283b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Di chuyển -->
+    <path d="M80 206 h8 l3 3 h11 v14 h-22 z"/><polyline points="86,216 96,216"/><polyline points="93,213 96,216 93,219"/>
+    <!-- Sao chép -->
+    <rect x="166" y="204" width="13" height="15" rx="2"/><rect x="171" y="209" width="13" height="15" rx="2" fill="#eef3f2"/>
+    <!-- Chia sẻ -->
+    <circle cx="248" cy="214" r="3"/><circle cx="260" cy="207" r="3"/><circle cx="260" cy="221" r="3"/>
+    <line x1="251" y1="212" x2="257" y2="209"/><line x1="251" y1="216" x2="257" y2="219"/>
+    <!-- Xoá -->
+    <path d="M335 208 h14"/><path d="M339 208 v-3 h6 v3"/><path d="M337 208 l1.5 16 h9 l1.5 -16"/>
+    <!-- Nhiều hơn -->
+    <circle cx="418" cy="214" r="1.5" fill="#17283b"/><circle cx="424" cy="214" r="1.5" fill="#17283b"/><circle cx="430" cy="214" r="1.5" fill="#17283b"/>
+  </g>
+  <g font-size="13" fill="#17283b" text-anchor="middle">
+    <text x="92" y="243">Di chuyển</text>
+    <text x="176" y="243">Sao chép</text>
+    <text x="260" y="243">Chia sẻ</text>
+    <text x="342" y="243">Xoá</text>
+    <text x="424" y="243">Nhiều hơn</text>
+  </g>
+</svg>

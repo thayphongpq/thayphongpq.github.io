@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình minh hoạ thêm: so sánh virus, worm và trojan theo tính hoàn chỉnh, cơ chế lây nhiễm và tác hại</title>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <rect x="102" y="12" width="134" height="40" rx="6" fill="#c0392b"/>
+  <rect x="240" y="12" width="132" height="40" rx="6" fill="#d9822b"/>
+  <rect x="376" y="12" width="132" height="40" rx="6" fill="#6c4fa3"/>
+  <g font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="170" y="38">Virus</text>
+    <text x="306" y="38">Worm (sâu)</text>
+    <text x="442" y="38">Trojan</text>
+  </g>
+  <g fill="#ffffff" stroke="#d4cbb8">
+    <rect x="12" y="58" width="496" height="58"/>
+    <rect x="12" y="122" width="496" height="74"/>
+    <rect x="12" y="202" width="496" height="58"/>
+  </g>
+  <g stroke="#d4cbb8">
+    <line x1="100" y1="58" x2="100" y2="260"/>
+    <line x1="238" y1="58" x2="238" y2="260"/>
+    <line x1="374" y1="58" x2="374" y2="260"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#17283b">
+    <text x="20" y="83">Tính hoàn</text><text x="20" y="100">chỉnh</text>
+    <text x="20" y="155">Cơ chế</text><text x="20" y="172">lây nhiễm</text>
+    <text x="20" y="235">Tác hại</text>
+  </g>
+  <g font-size="13" fill="#17283b" text-anchor="middle">
+    <text x="169" y="83">Đoạn mã độc,</text><text x="169" y="100">không hoàn chỉnh</text>
+    <text x="306" y="83">Phần mềm</text><text x="306" y="100">hoàn chỉnh</text>
+    <text x="441" y="83">Phần mềm</text><text x="441" y="100">(nội gián)</text>
+    <text x="169" y="146">Gắn vào phần mềm</text><text x="169" y="163">khác, lây khi chạy</text><text x="169" y="180">phần mềm đã nhiễm</text>
+    <text x="306" y="146">Lỗ hổng bảo mật</text><text x="306" y="163">hệ điều hành, hoặc</text><text x="306" y="180">lừa người dùng chạy</text>
+    <text x="441" y="155">Ít chú trọng</text><text x="441" y="172">lây nhiễm</text>
+    <text x="169" y="226">Làm hỏng phần mềm,</text><text x="169" y="243">xoá dữ liệu</text>
+    <text x="306" y="226">Tê liệt hệ thống,</text><text x="306" y="243">tống tiền, DoS</text>
+    <text x="441" y="226">Ăn trộm thông tin,</text><text x="441" y="243">chiếm quyền máy</text>
+  </g>
+  <text x="260" y="286" font-size="13" fill="#6b7785" text-anchor="middle">Hình minh hoạ thêm, tóm tắt nội dung SGK trang 46</text>
+</svg>

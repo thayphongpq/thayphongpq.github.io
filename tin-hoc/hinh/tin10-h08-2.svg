@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 400" width="520" height="400" font-family="Segoe UI, Arial, sans-serif">
+  <title>Mô hình của Internet: bốn mạng LAN, mỗi mạng có ba máy tính nối tới một Switch hoặc Hub, Switch nối tới Router; bốn Router đều nối vào đám mây Internet ở giữa</title>
+  <rect width="520" height="400" fill="#fbf8f1"/>
+  <!-- khung 4 LAN -->
+  <g fill="#fff6d6" stroke="#e0a800" stroke-width="2" stroke-dasharray="5 4">
+    <rect x="10" y="10" width="170" height="150" rx="18"/>
+    <rect x="340" y="10" width="170" height="150" rx="18"/>
+    <rect x="10" y="240" width="170" height="150" rx="18"/>
+    <rect x="340" y="240" width="170" height="150" rx="18"/>
+  </g>
+  <g font-size="15" font-weight="700" fill="#b07d00">
+    <text x="22" y="32">LAN</text><text x="352" y="32">LAN</text><text x="22" y="380">LAN</text><text x="352" y="380">LAN</text>
+  </g>
+  <!-- dây trong LAN và dây tới Internet -->
+  <g stroke="#17283b" stroke-width="2">
+    <line x1="45" y1="75" x2="75" y2="95"/><line x1="95" y1="75" x2="95" y2="95"/><line x1="145" y1="75" x2="115" y2="95"/><line x1="95" y1="119" x2="95" y2="128"/>
+    <line x1="375" y1="75" x2="405" y2="95"/><line x1="425" y1="75" x2="425" y2="95"/><line x1="475" y1="75" x2="445" y2="95"/><line x1="425" y1="119" x2="425" y2="128"/>
+    <line x1="45" y1="332" x2="75" y2="312"/><line x1="95" y1="332" x2="95" y2="312"/><line x1="145" y1="332" x2="115" y2="312"/><line x1="95" y1="272" x2="95" y2="288"/>
+    <line x1="375" y1="332" x2="405" y2="312"/><line x1="425" y1="332" x2="425" y2="312"/><line x1="475" y1="332" x2="445" y2="312"/><line x1="425" y1="272" x2="425" y2="288"/>
+  </g>
+  <g stroke="#2f5d8a" stroke-width="3">
+    <line x1="135" y1="140" x2="215" y2="196"/>
+    <line x1="385" y1="140" x2="305" y2="196"/>
+    <line x1="135" y1="260" x2="215" y2="214"/>
+    <line x1="385" y1="260" x2="305" y2="214"/>
+  </g>
+  <!-- máy tính (vòng cam) -->
+  <g fill="#ffd8a8" stroke="#f08c00" stroke-width="1.5">
+    <circle cx="45" cy="62" r="17"/><circle cx="95" cy="62" r="17"/><circle cx="145" cy="62" r="17"/>
+    <circle cx="375" cy="62" r="17"/><circle cx="425" cy="62" r="17"/><circle cx="475" cy="62" r="17"/>
+    <circle cx="45" cy="345" r="17"/><circle cx="95" cy="345" r="17"/><circle cx="145" cy="345" r="17"/>
+    <circle cx="375" cy="345" r="17"/><circle cx="425" cy="345" r="17"/><circle cx="475" cy="345" r="17"/>
+  </g>
+  <g fill="#2f5d8a">
+    <rect x="34" y="53" width="22" height="14" rx="1"/><rect x="42" y="67" width="6" height="4"/><rect x="38" y="71" width="14" height="2"/>
+    <rect x="84" y="53" width="22" height="14" rx="1"/><rect x="92" y="67" width="6" height="4"/><rect x="88" y="71" width="14" height="2"/>
+    <rect x="134" y="53" width="22" height="14" rx="1"/><rect x="142" y="67" width="6" height="4"/><rect x="138" y="71" width="14" height="2"/>
+    <rect x="364" y="53" width="22" height="14" rx="1"/><rect x="372" y="67" width="6" height="4"/><rect x="368" y="71" width="14" height="2"/>
+    <rect x="414" y="53" width="22" height="14" rx="1"/><rect x="422" y="67" width="6" height="4"/><rect x="418" y="71" width="14" height="2"/>
+    <rect x="464" y="53" width="22" height="14" rx="1"/><rect x="472" y="67" width="6" height="4"/><rect x="468" y="71" width="14" height="2"/>
+    <rect x="34" y="336" width="22" height="14" rx="1"/><rect x="42" y="350" width="6" height="4"/><rect x="38" y="354" width="14" height="2"/>
+    <rect x="84" y="336" width="22" height="14" rx="1"/><rect x="92" y="350" width="6" height="4"/><rect x="88" y="354" width="14" height="2"/>
+    <rect x="134" y="336" width="22" height="14" rx="1"/><rect x="142" y="350" width="6" height="4"/><rect x="138" y="354" width="14" height="2"/>
+    <rect x="364" y="336" width="22" height="14" rx="1"/><rect x="372" y="350" width="6" height="4"/><rect x="368" y="354" width="14" height="2"/>
+    <rect x="414" y="336" width="22" height="14" rx="1"/><rect x="422" y="350" width="6" height="4"/><rect x="418" y="354" width="14" height="2"/>
+    <rect x="464" y="336" width="22" height="14" rx="1"/><rect x="472" y="350" width="6" height="4"/><rect x="468" y="354" width="14" height="2"/>
+  </g>
+  <!-- Switch/Hub và Router -->
+  <g fill="#f7c6d3" stroke="#c2255c" stroke-width="1.5">
+    <rect x="52" y="95" width="86" height="24" rx="5"/><rect x="52" y="128" width="86" height="24" rx="5"/>
+    <rect x="382" y="95" width="86" height="24" rx="5"/><rect x="382" y="128" width="86" height="24" rx="5"/>
+    <rect x="52" y="288" width="86" height="24" rx="5"/><rect x="52" y="248" width="86" height="24" rx="5"/>
+    <rect x="382" y="288" width="86" height="24" rx="5"/><rect x="382" y="248" width="86" height="24" rx="5"/>
+  </g>
+  <g font-size="13" fill="#17283b" text-anchor="middle">
+    <text x="95" y="112">Switch/Hub</text><text x="95" y="145">Router</text>
+    <text x="425" y="112">Switch/Hub</text><text x="425" y="145">Router</text>
+    <text x="95" y="305">Switch/Hub</text><text x="95" y="265">Router</text>
+    <text x="425" y="305">Switch/Hub</text><text x="425" y="265">Router</text>
+  </g>
+  <!-- đám mây INTERNET -->
+  <g fill="#3b82c4">
+    <ellipse cx="260" cy="210" rx="72" ry="26"/>
+    <circle cx="224" cy="194" r="24"/><circle cx="264" cy="182" r="28"/><circle cx="300" cy="198" r="22"/>
+  </g>
+  <text x="260" y="214" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">INTERNET</text>
+</svg>

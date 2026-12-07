@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 312" width="520" height="312" font-family="Segoe UI, Arial, sans-serif">
+  <title>Mở để xem các tệp ảnh chụp: Bộ nhớ trong, rồi thư mục DCIM, rồi thư mục Camera, trong đó có các tệp ảnh</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b42318"/></marker>
+  </defs>
+  <rect width="520" height="312" fill="#fbf8f1"/>
+  <!-- Ô 1 -->
+  <rect x="6" y="10" width="245" height="128" rx="8" fill="#ffffff" stroke="#c9c1b0"/>
+  <path d="M6 18 a8 8 0 0 1 8 -8 h229 a8 8 0 0 1 8 8 v18 h-245 z" fill="#0b7a75"/>
+  <text x="16" y="29" font-size="13" font-weight="700" fill="#ffffff">① Nơi lưu trữ</text>
+  <rect x="10" y="39" width="237" height="20" rx="3" fill="#fdecea" stroke="#b42318" stroke-width="1.5"/>
+  <g font-size="13" fill="#17283b">
+    <text x="16" y="54" font-weight="700">Bộ nhớ trong</text><text x="241" y="54" text-anchor="end" fill="#5b6877">105 GB / 512 GB</text>
+    <text x="16" y="76">Thẻ nhớ SD</text><text x="241" y="76" text-anchor="end" fill="#5b6877">Chưa gắn</text>
+    <text x="16" y="98">OneDrive</text><text x="241" y="98" text-anchor="end" fill="#5b6877">4,97 GB trống</text>
+    <text x="16" y="120">Google Drive</text>
+  </g>
+  <!-- Ô 2 -->
+  <rect x="269" y="10" width="245" height="128" rx="8" fill="#ffffff" stroke="#c9c1b0"/>
+  <path d="M269 18 a8 8 0 0 1 8 -8 h229 a8 8 0 0 1 8 8 v18 h-245 z" fill="#0b7a75"/>
+  <text x="279" y="29" font-size="13" font-weight="700" fill="#ffffff">② Bộ nhớ trong</text>
+  <rect x="273" y="61" width="237" height="20" rx="3" fill="#fdecea" stroke="#b42318" stroke-width="1.5"/>
+  <g fill="#e0a92e">
+    <rect x="277" y="44" width="14" height="10" rx="1.5"/><rect x="277" y="66" width="14" height="10" rx="1.5"/><rect x="277" y="88" width="14" height="10" rx="1.5"/><rect x="277" y="110" width="14" height="10" rx="1.5"/>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="297" y="54">com.facebook.orca</text><text x="504" y="54" text-anchor="end" fill="#5b6877">1 mục</text>
+    <text x="297" y="76" font-weight="700">DCIM</text><text x="504" y="76" text-anchor="end" fill="#5b6877">4 mục</text>
+    <text x="297" y="98">Documents</text><text x="504" y="98" text-anchor="end" fill="#5b6877">2 mục</text>
+    <text x="297" y="120">Download</text><text x="504" y="120" text-anchor="end" fill="#5b6877">25 mục</text>
+  </g>
+  <!-- Ô 3 -->
+  <rect x="6" y="174" width="245" height="128" rx="8" fill="#ffffff" stroke="#c9c1b0"/>
+  <path d="M6 182 a8 8 0 0 1 8 -8 h229 a8 8 0 0 1 8 8 v18 h-245 z" fill="#0b7a75"/>
+  <text x="16" y="193" font-size="13" font-weight="700" fill="#ffffff">③ Bộ nhớ trong › DCIM</text>
+  <rect x="10" y="203" width="237" height="20" rx="3" fill="#fdecea" stroke="#b42318" stroke-width="1.5"/>
+  <g fill="#e0a92e">
+    <rect x="14" y="208" width="14" height="10" rx="1.5"/><rect x="14" y="230" width="14" height="10" rx="1.5"/><rect x="14" y="252" width="14" height="10" rx="1.5"/><rect x="14" y="274" width="14" height="10" rx="1.5"/>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="34" y="218" font-weight="700">Camera</text><text x="241" y="218" text-anchor="end" fill="#5b6877">2091 mục</text>
+    <text x="34" y="240">Facebook</text><text x="241" y="240" text-anchor="end" fill="#5b6877">19 mục</text>
+    <text x="34" y="262">Imaging Edge Mobile</text><text x="241" y="262" text-anchor="end" fill="#5b6877">43 mục</text>
+    <text x="34" y="284">Screenshots</text><text x="241" y="284" text-anchor="end" fill="#5b6877">106 mục</text>
+  </g>
+  <!-- Ô 4 -->
+  <rect x="269" y="174" width="245" height="128" rx="8" fill="#ffffff" stroke="#c9c1b0"/>
+  <path d="M269 182 a8 8 0 0 1 8 -8 h229 a8 8 0 0 1 8 8 v18 h-245 z" fill="#0b7a75"/>
+  <text x="279" y="193" font-size="13" font-weight="700" fill="#ffffff">④ Bộ nhớ trong › DCIM › Camera</text>
+  <g font-size="13" fill="#17283b">
+    <text x="277" y="218">2020-07-28 00-42-30.png</text><text x="506" y="218" text-anchor="end" fill="#5b6877">696 KB</text>
+    <text x="277" y="240">20191003_093329.jpg</text><text x="506" y="240" text-anchor="end" fill="#5b6877">2,97 MB</text>
+    <text x="277" y="262">20191003_093336.jpg</text><text x="506" y="262" text-anchor="end" fill="#5b6877">2,70 MB</text>
+    <text x="277" y="284">20191003_093340.jpg</text><text x="506" y="284" text-anchor="end" fill="#5b6877">2,92 MB</text>
+  </g>
+  <!-- Mũi tên -->
+  <g fill="none" stroke="#b42318" stroke-width="2.2">
+    <line x1="248" y1="49" x2="268" y2="49" marker-end="url(#mt)"/>
+    <polyline points="391,139 391,156 128,156 128,172" marker-end="url(#mt)"/>
+    <line x1="248" y1="213" x2="268" y2="213" marker-end="url(#mt)"/>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif">
+  <title>Ba vị trí quan trọng trong phát triển phần mềm: lập trình viên, kĩ sư phần mềm, người quản trị dự án</title>
+  <rect width="520" height="330" fill="#fbf8f1"/>
+  <!-- khung -->
+  <g fill="#fff" stroke="#e3dccd">
+    <rect x="8" y="12" width="160" height="262" rx="10"/>
+    <rect x="180" y="12" width="160" height="262" rx="10"/>
+    <rect x="352" y="12" width="160" height="262" rx="10"/>
+  </g>
+  <rect x="8" y="12" width="160" height="40" rx="10" fill="#7b4fa6"/>
+  <rect x="180" y="12" width="160" height="40" rx="10" fill="#0b7a75"/>
+  <rect x="352" y="12" width="160" height="40" rx="10" fill="#b45309"/>
+  <g font-size="15" font-weight="700" fill="#fff" text-anchor="middle">
+    <text x="88" y="38">Lập trình viên</text>
+    <text x="260" y="38">Kĩ sư phần mềm</text>
+    <text x="432" y="38">Quản trị dự án</text>
+  </g>
+
+  <!-- Lập trình viên -->
+  <g font-size="13" fill="#17283b">
+    <text x="20" y="76" font-weight="700">Làm gì?</text>
+    <text x="20" y="94">Viết mã theo thiết kế;</text>
+    <text x="20" y="111">kiểm thử, chuyển giao,</text>
+    <text x="20" y="128">bảo trì</text>
+    <text x="20" y="156" font-weight="700">Cần có:</text>
+    <text x="20" y="174">• thuật toán, cấu trúc</text>
+    <text x="32" y="191">dữ liệu</text>
+    <text x="20" y="208">• cẩn thận, tỉ mỉ</text>
+    <text x="20" y="225">• làm chủ môi trường</text>
+    <text x="32" y="242">lập trình</text>
+  </g>
+
+  <!-- Kĩ sư phần mềm -->
+  <g font-size="13" fill="#17283b">
+    <text x="192" y="76" font-weight="700">Làm gì?</text>
+    <text x="192" y="94">Tổ chức làm phần mềm:</text>
+    <text x="192" y="111">phân tích, thiết kế,</text>
+    <text x="192" y="128">quản trị dự án</text>
+    <text x="192" y="156" font-weight="700">Cần có:</text>
+    <text x="192" y="174">• toán học, logic</text>
+    <text x="192" y="191">• học hỏi nghiệp vụ</text>
+    <text x="204" y="208">lĩnh vực ứng dụng</text>
+    <text x="192" y="225">• hiểu biết về</text>
+    <text x="204" y="242">lập trình</text>
+  </g>
+
+  <!-- Quản trị dự án -->
+  <g font-size="13" fill="#17283b">
+    <text x="364" y="76" font-weight="700">Làm gì?</text>
+    <text x="364" y="94">Lập kế hoạch, điều</text>
+    <text x="364" y="111">phối nguồn lực, giám</text>
+    <text x="364" y="128">sát (xuyên suốt dự án)</text>
+    <text x="364" y="156" font-weight="700">Cần có:</text>
+    <text x="364" y="174">• tầm nhìn</text>
+    <text x="364" y="191">• hiểu quy trình</text>
+    <text x="376" y="208">làm phần mềm</text>
+    <text x="364" y="225">• xu hướng công nghệ</text>
+    <text x="364" y="242">• khả năng tổ chức</text>
+  </g>
+
+  <!-- so sánh -->
+  <rect x="8" y="286" width="504" height="34" rx="8" fill="#dcf1ef"/>
+  <text x="260" y="308" font-size="14" fill="#17283b" text-anchor="middle">Kĩ sư phần mềm giống <tspan font-weight="700">kiến trúc sư</tspan>, lập trình viên giống <tspan font-weight="700">thợ xây</tspan></text>
+</svg>

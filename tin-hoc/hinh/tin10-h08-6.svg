@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 262" width="520" height="262" font-family="Segoe UI, Arial, sans-serif">
+  <title>Ba loại dịch vụ đám mây cơ bản: SaaS cho thuê phần mềm ứng dụng, PaaS cho thuê nền tảng, IaaS cho thuê hạ tầng phần cứng</title>
+  <rect width="520" height="262" fill="#fbf8f1"/>
+  <text x="260" y="24" font-size="15" font-weight="700" fill="#17283b" text-anchor="middle">Các loại dịch vụ đám mây cơ bản</text>
+  <!-- ba cột -->
+  <g stroke-width="1.5">
+    <rect x="8" y="38" width="162" height="216" rx="10" fill="#ffffff" stroke="#1c7ed6"/>
+    <rect x="179" y="38" width="162" height="216" rx="10" fill="#ffffff" stroke="#2b8a3e"/>
+    <rect x="350" y="38" width="162" height="216" rx="10" fill="#ffffff" stroke="#e8590c"/>
+  </g>
+  <path d="M 8 98 V 48 A 10 10 0 0 1 18 38 H 160 A 10 10 0 0 1 170 48 V 98 Z" fill="#1c7ed6"/>
+  <path d="M 179 98 V 48 A 10 10 0 0 1 189 38 H 331 A 10 10 0 0 1 341 48 V 98 Z" fill="#2b8a3e"/>
+  <path d="M 350 98 V 48 A 10 10 0 0 1 360 38 H 502 A 10 10 0 0 1 512 48 V 98 Z" fill="#e8590c"/>
+  <g fill="#ffffff" text-anchor="middle">
+    <text x="89" y="66" font-size="20" font-weight="700">SaaS</text>
+    <text x="89" y="88" font-size="13">Software as a service</text>
+    <text x="260" y="66" font-size="20" font-weight="700">PaaS</text>
+    <text x="260" y="88" font-size="13">Platform as a service</text>
+    <text x="431" y="66" font-size="20" font-weight="700">IaaS</text>
+    <text x="431" y="88" font-size="13">Infrastructure as a service</text>
+  </g>
+  <g font-size="13" fill="#17283b" text-anchor="middle">
+    <text x="89" y="120" font-style="italic" font-weight="600">Phần mềm</text>
+    <text x="89" y="137" font-style="italic" font-weight="600">như là dịch vụ</text>
+    <text x="89" y="164">Thuê phần mềm</text>
+    <text x="89" y="181">ứng dụng</text>
+    <text x="89" y="212" fill="#1c7ed6" font-weight="600">Ví dụ: Google Docs,</text>
+    <text x="89" y="229" fill="#1c7ed6" font-weight="600">Zoom</text>
+
+    <text x="260" y="120" font-style="italic" font-weight="600">Nền tảng</text>
+    <text x="260" y="137" font-style="italic" font-weight="600">như là dịch vụ</text>
+    <text x="260" y="164">Thuê phần mềm nền tảng</text>
+    <text x="260" y="181">để làm phần mềm khác</text>
+    <text x="260" y="212" fill="#2b8a3e" font-weight="600">Ví dụ: thuê nền tảng</text>
+    <text x="260" y="229" fill="#2b8a3e" font-weight="600">bản đồ số của Google</text>
+
+    <text x="431" y="120" font-style="italic" font-weight="600">Hạ tầng</text>
+    <text x="431" y="137" font-style="italic" font-weight="600">như là dịch vụ</text>
+    <text x="431" y="164">Thuê phần cứng: máy chủ,</text>
+    <text x="431" y="181">thiết bị lưu trữ</text>
+    <text x="431" y="212" fill="#e8590c" font-weight="600">Ví dụ: lưu trữ trên</text>
+    <text x="431" y="229" fill="#e8590c" font-weight="600">Google Drive, Dropbox</text>
+  </g>
+</svg>

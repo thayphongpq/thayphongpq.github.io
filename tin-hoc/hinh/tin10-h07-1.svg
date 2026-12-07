@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 240" width="520" height="240" font-family="Segoe UI, Arial, sans-serif">
+  <title>Bốn thiết bị số hỗ trợ cá nhân: máy tính bảng, máy đọc sách điện tử, điện thoại thông minh, đồng hồ thông minh</title>
+  <rect width="520" height="240" fill="#fbf8f1"/>
+  <!-- Máy tính bảng -->
+  <rect x="12" y="22" width="108" height="150" rx="10" fill="#2f3e4e"/>
+  <rect x="19" y="30" width="94" height="134" rx="3" fill="#d9e8f6"/>
+  <g fill="#0b7a75">
+    <rect x="26" y="40" width="16" height="16" rx="4"/><rect x="48" y="40" width="16" height="16" rx="4" fill="#e67e22"/><rect x="70" y="40" width="16" height="16" rx="4" fill="#3b6fd8"/><rect x="92" y="40" width="16" height="16" rx="4" fill="#c0392b"/>
+    <rect x="26" y="64" width="16" height="16" rx="4" fill="#8e44ad"/><rect x="48" y="64" width="16" height="16" rx="4"/><rect x="70" y="64" width="16" height="16" rx="4" fill="#f1c40f"/><rect x="92" y="64" width="16" height="16" rx="4" fill="#2c8f4e"/>
+    <rect x="26" y="88" width="16" height="16" rx="4" fill="#3b6fd8"/><rect x="48" y="88" width="16" height="16" rx="4" fill="#c0392b"/><rect x="70" y="88" width="16" height="16" rx="4"/><rect x="92" y="88" width="16" height="16" rx="4" fill="#e67e22"/>
+  </g>
+  <!-- Máy đọc sách điện tử -->
+  <rect x="146" y="22" width="102" height="156" rx="8" fill="#e6e2d8" stroke="#8a8476" stroke-width="1.5"/>
+  <rect x="155" y="32" width="84" height="122" fill="#f7f6f2" stroke="#bdb7aa"/>
+  <g stroke="#3d3d3d" stroke-width="2">
+    <line x1="162" y1="44" x2="232" y2="44"/><line x1="162" y1="54" x2="226" y2="54"/><line x1="162" y1="64" x2="232" y2="64"/><line x1="162" y1="74" x2="220" y2="74"/>
+    <line x1="162" y1="88" x2="232" y2="88"/><line x1="162" y1="98" x2="230" y2="98"/><line x1="162" y1="108" x2="224" y2="108"/><line x1="162" y1="118" x2="232" y2="118"/>
+    <line x1="162" y1="132" x2="228" y2="132"/><line x1="162" y1="142" x2="210" y2="142"/>
+  </g>
+  <rect x="182" y="160" width="30" height="10" rx="5" fill="#bdb7aa"/>
+  <!-- Điện thoại thông minh -->
+  <rect x="290" y="22" width="72" height="150" rx="12" fill="#1f2a36"/>
+  <rect x="296" y="34" width="60" height="124" rx="3" fill="#24527d"/>
+  <text x="326" y="86" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">20:00</text>
+  <rect x="316" y="26" width="20" height="4" rx="2" fill="#4a5866"/>
+  <circle cx="326" cy="165" r="4" fill="#4a5866"/>
+  <!-- Đồng hồ thông minh -->
+  <rect x="438" y="18" width="34" height="164" rx="10" fill="#f2a7bf"/>
+  <rect x="418" y="58" width="74" height="84" rx="16" fill="#2b2f36"/>
+  <rect x="426" y="66" width="58" height="68" rx="10" fill="#1d3a57"/>
+  <g>
+    <circle cx="441" cy="82" r="6" fill="#e74c3c"/><circle cx="455" cy="82" r="6" fill="#2ecc71"/><circle cx="469" cy="82" r="6" fill="#3498db"/>
+    <circle cx="441" cy="100" r="6" fill="#f1c40f"/><circle cx="455" cy="100" r="6" fill="#9b59b6"/><circle cx="469" cy="100" r="6" fill="#e67e22"/>
+    <circle cx="441" cy="118" r="6" fill="#1abc9c"/><circle cx="455" cy="118" r="6" fill="#ecf0f1"/><circle cx="469" cy="118" r="6" fill="#e84393"/>
+  </g>
+  <rect x="492" y="86" width="5" height="16" rx="2" fill="#2b2f36"/>
+  <!-- Nhãn -->
+  <g font-size="14" fill="#17283b" text-anchor="middle">
+    <text x="66" y="202">Máy tính bảng</text>
+    <text x="197" y="202">Máy đọc sách</text><text x="197" y="220">điện tử</text>
+    <text x="326" y="202">Điện thoại</text><text x="326" y="220">thông minh</text>
+    <text x="455" y="202">Đồng hồ</text><text x="455" y="220">thông minh</text>
+  </g>
+</svg>
