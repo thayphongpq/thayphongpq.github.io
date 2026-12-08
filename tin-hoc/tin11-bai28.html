@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 28. Tạo ảnh động – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 28</small>Tạo ảnh động</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 133–136.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Thực hiện được các thao tác tạo ảnh động từ mô hình lớp ảnh.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Em đã từng nhìn thấy hình ảnh chuyển động nhưng không phải một đoạn phim chưa? Nếu đã từng thấy, em gặp ở đâu?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Có. Ví dụ: ảnh <b>gif</b> động trên trang web, mạng xã hội, trong tin nhắn (nhãn dán, ảnh vui); biểu tượng chờ khi tải hay cài đặt phần mềm (vòng tròn quay, đồng hồ cát, thanh chạy tăng dần); bảng quảng cáo điện tử... Đó là <b>ảnh động</b>: nhiều khung hình (nhiều ảnh) được hiện lần lượt nối tiếp nhau nên ta thấy hình như đang chuyển động.</p></details></div>
+
+<h2>1. Các thao tác xử lí trên lớp ảnh</h2>
+<p>GIMP hỗ trợ tạo ảnh <b>gif</b> từ các <b>lớp ảnh</b> mà ta đưa vào. Các lớp ảnh được hiển thị lần lượt <b>từ lớp dưới cùng</b>, mỗi lớp ảnh tương ứng với <b>một khung hình</b>. Do vậy để làm một tệp tin ảnh động ta cần nhiều lớp ảnh và cần thực hiện nhiều thao tác xử lí trên các lớp khác nhau. Những thao tác thường được thực hiện là:</p>
+<div class="bang"><table>
+  <tr><th>Thao tác</th><th>Cách làm (theo SGK)</th></tr>
+  <tr><td><b>Mở một hay nhiều tệp làm lớp ảnh mới</b></td><td>Chọn lệnh <b>File → Open as Layers</b>. Chọn đường dẫn đến thư mục chứa ảnh, chọn các ảnh muốn mở rồi nháy nút <b>Open</b>. Ta cũng có thể mở thư mục chứa ảnh, chọn và kéo vào màn hình làm việc của GIMP.</td></tr>
+  <tr><td><b>Khoá lớp</b></td><td>Khi một lớp đã sửa xong và muốn đảm bảo không bị sửa nhầm khi sửa các lớp khác: nháy chuột vào lớp muốn khoá trong hộp thoại <b>Layer</b> rồi nháy chuột vào thuộc tính mà em muốn khoá (Hình 28.1).</td></tr>
+  <tr><td><b>Gom cụm</b></td><td>Khi muốn thực hiện một thao tác nào đó cùng lúc trên nhiều lớp, nháy chuột vào ô vuông thứ hai (hình <b>sợi dây xích</b>) bên tay trái của các lớp muốn cùng thực hiện.</td></tr>
+  <tr><td><b>Gộp lớp</b></td><td>Trong khi chỉnh sửa ta có thể tạo ra nhiều lớp để xử lí từng phần nhỏ, sau đó gộp lại để tránh phải quản lí quá nhiều lớp: nháy nút phải chuột vào tên lớp và chọn <b>Merge Down</b>. Lớp được chọn sẽ được gộp với <b>lớp ngay bên dưới</b>.</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin11-h28-1.svg" width="520" height="170" alt="Dòng Lock trong hộp Layers có ba biểu tượng khoá: cây cọ – khoá điểm ảnh; mũi tên bốn chiều – khoá vị trí và kích thước lớp; ô caro – khoá kênh Alpha."><figcaption>Hình 28.1. Các thuộc tính khoá</figcaption></figure>
+<p>Ba thuộc tính khoá trong Hình 28.1: khoá <b>điểm ảnh</b> (không vẽ, tô lên lớp được), khoá <b>vị trí và kích thước lớp</b> (không di chuyển, đổi cỡ lớp được), khoá <b>kênh Alpha</b> (kênh lưu độ trong suốt).</p>
+
+<p><b>Câu hỏi.</b> Giả sử em đang làm việc với bốn lớp ảnh như Hình 28.2. Lớp nào có thể thực hiện được lệnh Merge Down? Vì sao các lớp còn lại không thực hiện được?</p>
+<figure class="hinh"><img src="hinh/tin11-h28-2.svg" width="520" height="250" alt="Bốn lớp ảnh, từ trên xuống: lớp 1 FIG_11_5.jpg có biểu tượng con mắt (đang hiển thị); lớp 2 FIG_11_7.jpg #1 không có con mắt (đang ẩn); lớp 3 FIG_11_7.jpg có con mắt; lớp 4 layer 1 là lớp trống, không có con mắt."><figcaption>Hình 28.2. Bốn lớp ảnh (lớp có biểu tượng con mắt là lớp đang hiển thị)</figcaption></figure>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Merge Down gộp lớp được chọn với <b>lớp ngay bên dưới</b>, nên <b>lớp 4</b> (lớp dưới cùng) không thực hiện được vì bên dưới nó không còn lớp nào.</p>
+<p>Trong Hình 28.2 có lớp đang hiển thị (có con mắt) và lớp đang ẩn. Em hãy tạo bốn lớp giống như vậy trên máy rồi lần lượt nháy nút phải chuột vào từng lớp, chọn <b>Merge Down</b> để tự xem lớp nào gộp được, lớp nào không.</p></details>
+
+<h2>2. Thiết lập ảnh động từ lớp ảnh</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Ảnh và video.</b> Mỗi khi phải cài đặt một phần mềm mới trên điện thoại hay máy tính, trong thời gian chờ đợi em sẽ thấy có hình vòng tròn quay, đồng hồ cát hoặc một thanh chạy tăng dần. Hãy phân tích một trong các biểu tượng để xem trong mỗi ảnh ta cần những ảnh thành phần nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p><b>Vòng tròn quay</b> (như Hình 28.5): gồm 8 nét gạch xếp quanh vòng tròn. Cần 8 ảnh thành phần giống nhau, chỉ khác ở chỗ <b>một nét có màu khác</b>, nét này dịch đi một vị trí theo chiều kim đồng hồ ở mỗi ảnh. Khi các ảnh hiện nối tiếp, ta thấy vòng tròn như đang quay. Tương tự: <b>thanh chạy</b> gồm nhiều ảnh, ảnh sau có phần tô màu dài hơn ảnh trước; <b>đồng hồ cát</b> gồm nhiều ảnh, cát ở ngăn trên ít dần, ngăn dưới nhiều dần.</p></details></div>
+
+<p>Để bắt đầu tạo ảnh động, em mở ảnh bằng lệnh <b>File → Open as Layers</b>. Ta có thể tạo ảnh động đơn giản như trong phần 1 đã đề cập bằng cách chọn lệnh <b>Filters → Animation → Playback</b>. Ảnh động được tạo gồm các ảnh đã mở, <b>mỗi khung hình là một lớp ảnh</b>, hiện lần lượt theo thứ tự <b>từ dưới lên trên</b>.</p>
+<p>Em có thể thiết lập <b>thời gian xuất hiện</b> cho mỗi khung hình bằng cách thêm vào phía sau tên lớp tương ứng cụm <b>"(Xms)"</b>, trong đó X là số <i>mili-giây</i> mà ta muốn hiển thị khung hình trước khi chuyển sang lớp tiếp theo. Lưu ý rằng, thời gian của các khung hình khác nhau có thể được đặt khác nhau. Ví dụ: lớp có tên là <b>Frame 1 (1000ms)</b> sẽ được hiển thị 1 giây (1000 mili-giây) trước khi chuyển sang hình tiếp theo.</p>
+<p>Để <b>xuất ra tệp ảnh động</b>, em chọn <b>File → Export As</b> và gõ tên tệp với phần mở rộng là <b>gif</b> (loại tệp trong <b>Select File Type</b> là <b>By Extension</b>) rồi nháy nút <b>Export</b>. Hộp thoại xuất tệp hiện ra (Hình 28.3), trong đó có ba nội dung cần chú ý:</p>
+<ul>
+  <li>Nháy vào ô <b>As animation</b> để tạo ảnh động.</li>
+  <li>Nháy vào ô <b>Loop forever</b> nếu muốn ảnh lặp lại sau khi hiển thị một lượt từ đầu đến cuối. Nếu không nháy vào ô này, ảnh chỉ chạy một lần rồi dừng.</li>
+  <li>Nhập giá trị vào ô màu xanh (<b>Delay between frames where unspecified</b>) để xác định số mili-giây dừng giữa các khung hình <b>chưa được đặt thời gian</b>.</li>
+</ul>
+<p>Sau khi kiểm tra thông tin, em nháy vào nút <b>Export</b> để lưu tệp tin.</p>
+<figure class="hinh"><img src="hinh/tin11-h28-3.svg" width="520" height="380" alt="Hộp thoại Export Image as GIF. Mục GIF Options: ô Interlace, ô GIF comment với nội dung Created with GIMP, ô As animation được khoanh đỏ kèm lời ghi Nháy chọn để tạo ảnh động. Mục Animated GIF Options: ô Loop forever kèm lời ghi Nháy chọn nếu muốn ảnh lặp lại; ô Delay between frames where unspecified ghi 500 milliseconds, được khoanh xanh; Frame disposal where unspecified: I don't care; ô Use delay entered above for all frames; ô Use disposal entered above for all frames; các nút Help, Export, Cancel."><figcaption>Hình 28.3. Hộp thoại xuất tệp ảnh động</figcaption></figure>
+<p><b>Lưu ý:</b> Nếu trong các ảnh đã tải có ảnh mà kích thước lớn hơn khung của hình động, khi thực hiện lệnh xuất sẽ có thông báo: <i>"The image you are trying to export as a GIF contains layers which extend beyond the actual borders of the image."</i> (ảnh em định xuất có các lớp vượt ra ngoài đường viền thật của ảnh), nháy nút <b>Crop</b> để cắt các lớp này cho vừa với khung hình.</p>
+
+<p>Ngoài ra, GIMP còn cung cấp một số <b>hiệu ứng</b> để làm ảnh sinh động hơn. Để thêm hiệu ứng cho ảnh, em chọn <b>Filters → Animation</b> và chọn trong các hiệu ứng có sẵn, ví dụ hiệu ứng <b>Blend</b>:</p>
+<div class="ghi-nho"><p><b>Blend</b> (hiệu ứng chuyển động mờ dần giữa các layer): hiệu ứng này cần <b>ít nhất 3 lớp</b>, <b>lớp dưới cùng là lớp nền</b>, hình ảnh sẽ được chuyển dần dần từ lớp 2 lên lớp trên cùng. Giữa 2 khung hình tương ứng với 2 lớp ảnh gốc có một số khung hình trung gian (số lượng trong ô <b>Intermediate frames</b>) được tạo ra bằng cách hoà trộn lớp nguồn, lớp đích và lớp nền.</p></div>
+<figure class="hinh"><img src="hinh/tin11-h28-4.svg" width="520" height="300" alt="Sáu lớp ảnh hoa hướng dương đều đang hiển thị, từ trên xuống: Frame 6; Frame 5 (10000ms); Frame 4; Frame 3 (500ms); Frame 2 (1000ms); Frame 1. Mũi tên chỉ thứ tự hiện từ dưới lên trên."><figcaption>Hình 28.4. Danh sách lớp ảnh</figcaption></figure>
+<p><b>Câu hỏi.</b> Nếu em tạo ảnh động với các lớp như Hình 28.4 và giá trị <b>Delay between frames where unspecified</b> là 2000 thì thời gian xuất hiện của mỗi khung hình bao lâu?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Khung hình nào có cụm "(Xms)" trong tên lớp thì hiện đúng X mili-giây; khung hình chưa đặt thời gian thì dùng giá trị 2000 ms. Thứ tự hiện từ lớp dưới cùng lên:</p>
+<div class="bang"><table>
+  <tr><th>Khung hình</th><th>Thời gian xuất hiện</th></tr>
+  <tr><td>Frame 1</td><td>2000 ms = 2 giây (chưa đặt)</td></tr>
+  <tr><td>Frame 2 (1000ms)</td><td>1000 ms = 1 giây</td></tr>
+  <tr><td>Frame 3 (500ms)</td><td>500 ms = 0,5 giây</td></tr>
+  <tr><td>Frame 4</td><td>2000 ms = 2 giây (chưa đặt)</td></tr>
+  <tr><td>Frame 5 (10000ms)</td><td>10 000 ms = 10 giây</td></tr>
+  <tr><td>Frame 6</td><td>2000 ms = 2 giây (chưa đặt)</td></tr>
+</table></div>
+<p>Một lượt ảnh động kéo dài 2 + 1 + 0,5 + 2 + 10 + 2 = 17,5 giây.</p></details>
+<div class="chu-y"><ul>
+  <li>Nghĩ rằng lớp trên cùng hiện đầu tiên: ảnh động hiện lần lượt <b>từ lớp dưới cùng lên trên</b>.</li>
+  <li>Dùng File → Export As nhưng quên nháy ô <b>As animation</b>: tệp gif xuất ra không phải ảnh động.</li>
+  <li>Nghĩ rằng giá trị ô Delay between frames where unspecified áp dụng cho mọi khung hình: nó chỉ dùng cho các khung hình <b>chưa được đặt thời gian</b> bằng cụm "(Xms)".</li>
+</ul></div>
+
+<h2>3. Thực hành</h2>
+<p><i>Hình ảnh và hướng dẫn thực hành trong SGK dùng GIMP phiên bản 2.10.24 (giao diện Icon Theme là Legacy). Phiên bản khác có thể có biểu tượng hơi khác nhưng tên lệnh, tên công cụ như dưới đây.</i></p>
+
+<h3>Nhiệm vụ 1. Tạo hình tròn bằng các nét như Hình 28.5</h3>
+<figure class="hinh"><img src="hinh/tin11-h28-5.svg" width="520" height="250" alt="Khung ảnh vuông viền đứt nét, bên trong có 8 nét gạch ngắn màu xám đậm xếp đều quanh tâm như hình tròn: trên, dưới, trái, phải và 4 nét chéo, mỗi nét cách nhau 45 độ."><figcaption>Hình 28.5. Hình tròn tạo bởi các nét</figcaption></figure>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Chọn <b>File → New</b> rồi nhập <b>500</b> vào hai ô <b>Width</b> và <b>Height</b> rồi nháy <b>OK</b>.</p>
+<p><b>Bước 2:</b> Chọn màu trắng cho màu nổi, chọn công cụ tô màu (hình thùng sơn) hoặc nhấn tổ hợp phím <b>Shift+B</b> rồi tô màu cho lớp vừa tạo.</p>
+<p><b>Bước 3:</b> Nháy nút phải chuột vào lớp vừa tạo rồi chọn <b>New Layer</b>, đặt tên lớp là <b>Layer 1</b>.</p>
+<p><b>Bước 4:</b> Chọn màu xám nhạt cho màu nổi (ví dụ <b>dcdcdc</b>) và màu xám đậm cho màu nền (ví dụ <b>7f7f7f</b>).</p>
+<p><b>Bước 5:</b> Nháy chuột vào công cụ <b>Rectangle Select Tool</b> và vẽ một vùng chọn. Trong phần tuỳ chọn công cụ: nháy chọn vào ô <b>Rounded corners</b>, đặt <b>Radius</b> bằng 30 và xác định vị trí vùng chọn: <b>Position</b> 235, 0; <b>Size</b> 30, 90.</p>
+<p><b>Bước 6:</b> Nhấn tổ hợp phím <b>Shift + B</b> rồi tô màu cho vùng chọn vừa tạo (Hình 28.6a).</p>
+<p><b>Bước 7:</b> Chọn <b>Duplicate layer</b> (nhân đôi lớp) trên Layer 1.</p>
+<p><b>Bước 8:</b> Nháy chuột vào lớp ảnh mới (<b>Layer 1 copy</b>) rồi chọn công cụ <b>Flip</b>, chọn <b>Vertical</b> trong tuỳ chọn công cụ rồi nháy chuột vào lớp ảnh Layer 1 copy (Hình 28.6b).</p>
+<p><b>Bước 9:</b> Nháy nút phải chuột vào lớp Layer 1 copy và chọn <b>Merge Down</b>.</p>
+<p><b>Bước 10:</b> Chọn <b>Duplicate layer</b> trên Layer 1.</p>
+<p><b>Bước 11:</b> Chọn lệnh <b>Unified Transform Tool</b> trong hộp công cụ (nhấn tổ hợp <b>Shift + T</b>); giữ chuột bên ngoài khung hình và quay sao cho hình quay 3 bước (tương ứng với góc quay <b>45°</b>) rồi nháy vào nút <b>Transform</b> (Hình 28.6c).</p>
+<p><b>Bước 12:</b> Nháy nút phải chuột vào lớp Layer 1 copy và chọn <b>Merge Down</b>.</p>
+<p><b>Bước 13:</b> Thực hiện lại các bước 10, 11, 12 với góc quay <b>90°</b> để thu được phần còn thiếu (Hình 28.6d).</p>
+<figure class="hinh"><img src="hinh/tin11-h28-6.svg" width="520" height="230" alt="Bốn bước vẽ hình tròn. a) Một nét gạch dọc ở giữa cạnh trên khung. b) Sau khi lật dọc bản sao và gộp xuống: hai nét trên và dưới. c) Nhân đôi lớp rồi xoay bản sao 45 độ bằng Unified Transform Tool: khung lớp thành hình thoi có các nút điều khiển, thấy 4 nét. d) Làm lại với góc 90 độ: đủ 8 nét."><figcaption>Hình 28.6. Các bước vẽ hình tròn</figcaption></figure>
+<div class="ghi-nho"><p>Ý tưởng của Nhiệm vụ 1: vẽ <b>1 nét</b> → lật dọc bản sao rồi gộp được <b>2 nét</b> → nhân đôi, xoay 45° rồi gộp được <b>4 nét</b> → nhân đôi, xoay 90° rồi gộp được <b>8 nét</b>. Mỗi lần nhân đôi, biến đổi rồi <b>Merge Down</b> thì số nét gấp đôi mà vẫn chỉ còn một lớp Layer 1.</p></div>
+
+<h3>Nhiệm vụ 2. Tạo ảnh động biểu tượng chờ dùng hình trong Nhiệm vụ 1</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Chọn <b>Duplicate layer</b> trên Layer 1.</p>
+<p><b>Bước 2:</b> Chọn công cụ tạo vùng chọn có màu tương tự <b>Fuzzy Select Tool</b> (hoặc nhấn phím <b>U</b>) trên hộp công cụ rồi nháy vào nét gạch ở vị trí 12 giờ. Toàn bộ nét gạch này sẽ được chọn.</p>
+<p><b>Bước 3:</b> Nhấn tổ hợp phím <b>Shift + B</b> để tô màu, nháy chuột vào ô <b>BG color fill</b> để tô bằng màu nền. Rồi đưa con trỏ chuột lên vùng đã chọn và nháy chuột để tô.</p>
+<p><b>Bước 4:</b> Chọn <b>Duplicate layer</b> trên Layer 1.</p>
+<p><b>Bước 5:</b> Nháy chuột vào lớp vừa tạo và kéo lên trên cùng.</p>
+<p><b>Bước 6:</b> Nhấn phím <b>U</b> và nháy chuột vào nét gạch ở vị trí tiếp theo trên vòng tròn (SGK ghi "vị trí 1 giờ", tức nét chéo ngay bên phải nét 12 giờ).</p>
+<p><b>Bước 7:</b> Nhấn tổ hợp phím <b>Shift+B</b> rồi di chuột lên vùng vừa chọn và nháy chuột.</p>
+<p><b>Bước 8:</b> Lặp lại các bước 4, 5, 6, 7 thêm 6 lần, mỗi lần tô một gạch lần lượt theo thứ tự trên vòng tròn. Ta thu được 8 ảnh lần lượt theo thứ tự từ dưới lên trên như Hình 28.7.</p>
+<figure class="hinh"><img src="hinh/tin11-h28-7.svg" width="520" height="140" alt="Tám hình tròn 8 nét đánh số 1 đến 8 (1 là lớp dưới cùng, 8 là lớp trên cùng). Ở mỗi hình có một nét màu nhạt; vị trí nét nhạt dịch dần theo chiều kim đồng hồ: hình 1 ở vị trí 12 giờ, hình 2 ở nét chéo trên bên phải, cứ thế đến hình 8 ở nét chéo trên bên trái."><figcaption>Hình 28.7. Các lớp ảnh dùng làm ảnh động nhiệm vụ 2</figcaption></figure>
+<p><b>Bước 9:</b> Xoá lớp <b>Layer 1</b>.</p>
+<p><b>Bước 10:</b> Chọn lệnh <b>File → Export As</b>, nhập tên cho tệp ảnh là <b>Waiting.gif</b>, kiểm tra các thông số (nháy chọn <b>As animation</b>, <b>Loop forever</b>) và nháy chọn <b>Export</b> để xuất ra tệp ảnh động Waiting.gif.</p>
+<p><b>Lưu ý:</b> Ta có thể vào xem ảnh tại vị trí đã lưu hoặc xem trước bằng GIMP bằng lệnh <b>Filters → Animation → Playback</b> và nháy chọn nút hình tam giác để xem.</p>
+<div class="ghi-nho"><ul>
+  <li>Ở Nhiệm vụ 2, mỗi lớp mới là một bản sao của Layer 1 có <b>đúng một nét được tô màu khác</b> (tô bằng màu nền – BG color fill). Nét khác màu dịch dần quanh vòng tròn nên khi các lớp hiện nối tiếp, vòng tròn như đang quay.</li>
+  <li>Phải <b>xoá Layer 1</b> trước khi xuất, nếu không ảnh động sẽ có thêm một khung hình không có nét nào khác màu.</li>
+  <li>SGK đặt màu nổi xám nhạt, màu nền xám đậm ở Nhiệm vụ 1 nhưng hình vẽ lại cho các nét xám đậm và nét được chọn màu nhạt. Điều quan trọng là nét được chọn có <b>màu khác</b> các nét còn lại; em có thể đổi màu nổi, màu nền cho dễ nhìn.</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Để thay đổi thời gian xuất hiện của khung hình trong một tệp ảnh động em làm thế nào?</li>
+  <li>Một tệp ảnh mở trong GIMP có 5 lớp ảnh. Nếu dùng hiệu ứng Blend với số khung hình trung gian là 5 thì số lượng khung hình do GIMP tạo ra để làm trung gian là bao nhiêu?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Thêm vào sau tên lớp tương ứng cụm <b>"(Xms)"</b>, X là số mili-giây muốn hiển thị khung hình đó. Ví dụ đổi tên lớp thành <b>Frame 2 (1500ms)</b> thì khung hình này hiện 1,5 giây. Các khung hình chưa đặt thời gian sẽ dùng giá trị trong ô <b>Delay between frames where unspecified</b> của hộp thoại xuất ảnh gif.</p>
+<p>2. Cách tính theo đúng mô tả của SGK (giả thiết: trong 5 lớp có lớp dưới cùng là lớp nền; khung hình trung gian chỉ tạo giữa hai lớp ảnh gốc liền nhau, hình ảnh chuyển một lượt từ lớp 2 lên lớp trên cùng):</p>
+<ul>
+  <li>Lớp 1 (dưới cùng) là lớp nền, còn lại <b>4 lớp ảnh gốc</b>: lớp 2, 3, 4, 5.</li>
+  <li>Có <b>3 chỗ chuyển</b> giữa hai lớp ảnh gốc liền nhau: 2→3, 3→4, 4→5.</li>
+  <li>Mỗi chỗ chuyển có 5 khung hình trung gian nên GIMP tạo <b>3 × 5 = 15</b> khung hình trung gian.</li>
+</ul>
+<p><i>Lưu ý:</i> hộp thoại Blend của GIMP còn có những tuỳ chọn khác mà SGK không nói tới; các tuỳ chọn này có thể làm số khung hình tạo ra khác với cách tính trên. Em hãy thử trên máy và đếm số lớp trong ảnh kết quả.</p></details>
+
+<h2>5. Vận dụng</h2>
+<p>Vẽ và tạo ảnh động hình quả bóng đang nảy trên mặt đất.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. <b>File → New</b> tạo ảnh nền trắng, vẽ một đường mặt đất ở phía dưới.</p>
+<p>2. Tạo lớp mới, vẽ quả bóng ở trên cao (dùng công cụ chọn hình elip rồi tô màu bằng <b>Shift+B</b>).</p>
+<p>3. <b>Duplicate layer</b> nhiều lần; ở mỗi lớp mới, dịch quả bóng xuống thấp dần cho tới khi chạm đất (có thể làm bóng hơi dẹt khi chạm đất), rồi các lớp tiếp theo cho bóng nảy lên cao dần. Mỗi lớp là một khung hình, sắp xếp đúng thứ tự từ dưới lên trên.</p>
+<p>4. Đặt thời gian cho từng khung hình bằng cụm "(Xms)" trong tên lớp, ví dụ "(100ms)". Xem thử bằng <b>Filters → Animation → Playback</b>.</p>
+<p>5. <b>File → Export As</b>, đặt tên <b>bong.gif</b>, nháy chọn <b>As animation</b> và <b>Loop forever</b>, nháy <b>Export</b>.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Trong GIMP, ảnh động được tạo từ đâu? Các khung hình hiện theo thứ tự nào?</li>
+  <li>Muốn mở nhiều tệp ảnh, mỗi tệp thành một lớp, em dùng lệnh nào?</li>
+  <li>Nêu cách khoá lớp và ba thuộc tính khoá trong Hình 28.1.</li>
+  <li>Gom cụm các lớp để làm gì? Thực hiện thế nào?</li>
+  <li>Lệnh Merge Down làm gì?</li>
+  <li>Muốn khung hình "Frame 3" hiện trong 0,5 giây em đặt tên lớp thế nào?</li>
+  <li>Nêu lệnh xuất ảnh động và ba nội dung cần chú ý trong hộp thoại xuất tệp gif.</li>
+  <li>Hiệu ứng Blend cần ít nhất bao nhiêu lớp? Lớp dưới cùng có vai trò gì?</li>
+  <li>Nêu phím tắt của công cụ tô màu, Unified Transform Tool và Fuzzy Select Tool theo SGK.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Từ các lớp ảnh: mỗi lớp là một khung hình, hiện lần lượt từ lớp dưới cùng lên trên.</li>
+  <li>File → Open as Layers (hoặc chọn các tệp ảnh và kéo vào màn hình làm việc của GIMP).</li>
+  <li>Nháy chuột vào lớp muốn khoá trong hộp Layer rồi nháy vào thuộc tính muốn khoá: điểm ảnh; vị trí và kích thước lớp; kênh Alpha.</li>
+  <li>Để thực hiện một thao tác cùng lúc trên nhiều lớp; nháy chuột vào ô vuông thứ hai (hình sợi dây xích) bên trái các lớp đó.</li>
+  <li>Gộp lớp được chọn với lớp ngay bên dưới (nháy nút phải chuột vào tên lớp, chọn Merge Down).</li>
+  <li>Frame 3 (500ms).</li>
+  <li>File → Export As, gõ tên tệp đuôi gif. Chú ý: nháy ô As animation; nháy ô Loop forever nếu muốn lặp lại; nhập số mili-giây vào ô Delay between frames where unspecified cho các khung hình chưa đặt thời gian.</li>
+  <li>Ít nhất 3 lớp; lớp dưới cùng là lớp nền (hình ảnh chuyển dần từ lớp 2 lên lớp trên cùng).</li>
+  <li>Tô màu: Shift+B; Unified Transform Tool: Shift+T; Fuzzy Select Tool: phím U.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai27.html">← Bài 27. Công cụ vẽ và một số ứng dụng</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 28 ›</a>
+  <a href="tin11-bai29.html">Bài 29. Khám phá phần mềm làm phim →</a>
+</nav>
+</main>
+</body>
+</html>

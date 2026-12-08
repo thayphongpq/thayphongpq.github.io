@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 29. Khám phá phần mềm làm phim – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 29</small>Khám phá phần mềm làm phim</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 137–142.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Tạo được các đoạn phim, nhập tư liệu từ ảnh và video có sẵn, biên tập được đoạn phim phục vụ học tập và giải trí.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Bạn Nam làm một đoạn phim để kể lại những điều thú vị diễn ra trong kì nghỉ hè của mình. Tư liệu được sử dụng trong phim là các ảnh, video mà Nam đã chụp và quay trong kì nghỉ ấy. Em có mong muốn làm được một đoạn phim như vậy không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Đoạn phim của Nam gồm <b>đoạn phim mở đầu</b> (có chữ "Kì nghỉ hè đáng nhớ"), <b>các hình ảnh</b> và <b>video</b> chụp, quay trong kì nghỉ, cuối cùng là <b>đoạn phim kết thúc</b> ("Xin cảm ơn đã theo dõi Video!"). Em hoàn toàn làm được đoạn phim như vậy bằng một <b>phần mềm làm phim</b>: phần mềm giúp sắp xếp ảnh, video theo thứ tự, đặt thời lượng cho từng cảnh, thêm hiệu ứng chuyển cảnh, nhạc nền và chữ.</p></details></div>
+<figure class="hinh"><img src="hinh/tin11-h29-1.svg" width="520" height="150" alt="Năm khung hình trong đoạn phim của Nam: đoạn phim mở đầu nền xanh có ảnh nhỏ và chữ Kì nghỉ hè đáng nhớ; hai hình ảnh trong phim (cắm trại cạnh ô tô, hai người trên bãi biển); một video trong phim (xe buýt vàng trên đường); đoạn phim kết thúc nền đen có chữ Xin cảm ơn đã theo dõi Video!"><figcaption>Hình 29.1. Hình ảnh một vài cảnh trong đoạn phim của Nam</figcaption></figure>
+
+<h2>1. Khám phá phần mềm làm phim</h2>
+<p>Ngày nay, việc tạo các đoạn phim cho các mục đích khác nhau không chỉ là nhu cầu của các tổ chức, doanh nghiệp, mà đang dần trở thành nhu cầu khá phổ biến của <b>mỗi cá nhân</b>. Nếu như trước đây, ta chỉ biết đến các sản phẩm do các nhà làm phim chuyên nghiệp làm ra, thì ngày nay có thể dễ dàng tìm thấy rất nhiều đoạn phim được tạo ra bởi các cá nhân, đăng tải trên mạng Internet với nhiều thể loại nội dung, mục đích phong phú, hình thức cũng rất hấp dẫn và chuyên nghiệp.</p>
+<p>Để đáp ứng nhu cầu của người dùng, nhiều hãng phần mềm đã cho ra đời các <b>ứng dụng làm phim</b> với những tính năng hiện đại, hữu ích. Chỉ cần vào Internet, gõ từ khoá tìm kiếm, chẳng hạn "phần mềm làm phim", ta có thể nhận về hàng ngàn gợi ý. Mỗi phần mềm làm phim đều có những ưu điểm riêng, tuy nhiên hầu hết chúng đều cung cấp một số <b>tính năng cơ bản</b> như:</p>
+<ul>
+  <li>tạo ra các <b>phân cảnh</b> phim từ các tư liệu đầu vào như ảnh hay video clip;</li>
+  <li>thiết đặt <b>thời lượng</b> xuất hiện trên phim cho mỗi phân cảnh;</li>
+  <li>thiết lập <b>hiệu ứng chuyển cảnh</b>;</li>
+  <li>ghép âm thanh làm <b>nhạc nền</b>, <b>lồng tiếng</b> hay <b>phụ đề</b>,...</li>
+</ul>
+<p>để tạo thành một đoạn phim hoàn chỉnh.</p>
+
+<h3>Giao diện chung của phần mềm làm phim</h3>
+<p>Giao diện chung của một phần mềm làm phim thường có bố cục với các thành phần chính như Hình 29.2 (phần mềm <b>VideoPad</b>):</p>
+<ol>
+  <li><b>Thanh công cụ:</b> chứa các nút lệnh để thiết lập các tính năng hay các thao tác chỉnh sửa phim.</li>
+  <li><b>Ngăn tư liệu:</b> chứa các tệp ảnh, tệp video clip, tệp âm thanh,... là tư liệu đầu vào cho phim.</li>
+  <li><b>Ngăn xem trước:</b> xem trước đoạn phim và các lệnh chỉnh sửa, điều khiển đối tượng đang xem trước.</li>
+  <li><b>Con trỏ thời điểm.</b></li>
+  <li><b>Ngăn tiến trình:</b> khu vực giúp theo dõi, quản lí toàn bộ trình tự cũng như các thành phần của phim.</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin11-h29-2.svg" width="520" height="460" alt="Sơ đồ giao diện VideoPad có 5 vùng đánh số. 1: thanh công cụ trên cùng, hàng thẻ Menu, Home, Clips, Sequence, Effects, Audio, Export, Help, Suite và các nút Open, Video Maker, Save Project, Export Video, Add File(s), Add Text, Add Title, Record, Narrate, Video Effects, Transition, Trim, Delete. 2: ngăn tư liệu Media Bin bên trái với các thẻ Sequences, Video Files, Audio Files, Images và các ảnh Ảnh 1.png đến Ảnh 5.png. 3: ngăn xem trước Sequence Preview bên phải, có Cursor, các nút điều khiển, Split, Full Screen. 4: con trỏ thời điểm màu đỏ. 5: ngăn tiến trình phía dưới ở chế độ Storyboard: dòng Video Track 1 gồm các phân cảnh, giữa các phân cảnh có nút X, dưới mỗi phân cảnh ghi thời lượng."><figcaption>Hình 29.2. Giao diện chính của phần mềm làm phim VideoPad (sơ đồ giản lược)</figcaption></figure>
+<p>Có <b>hai chế độ hiển thị</b> trong ngăn tiến trình:</p>
+<ul>
+  <li><b>Hiển thị theo Phân cảnh (Story board)</b> (Hình 29.2): là chế độ hiển thị đơn giản, giúp quan sát trực quan chuỗi các phân cảnh trong phim. Mỗi phân cảnh có thể là một ảnh hoặc một video clip. Con số chỉ thời lượng dưới mỗi phân cảnh thể hiện <b>thời gian xuất hiện trên phim</b> của phân cảnh đó. Nút lệnh <b>X</b> (biểu tượng chuyển cảnh) giữa các phân cảnh dùng để thiết lập <b>hiệu ứng chuyển cảnh</b> và thời gian diễn ra hiệu ứng.</li>
+  <li><b>Hiển thị theo Dòng thời gian (Timeline)</b> (Hình 29.3): là chế độ hiển thị toàn bộ các thành phần của đoạn phim dưới dạng các <b>lớp (track)</b> theo đúng trình tự thời gian của phim.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin11-h29-3.svg" width="520" height="250" alt="Ngăn tiến trình ở chế độ Timeline: thước thời gian 0 đến 20 giây, con trỏ thời điểm đỏ ở khoảng giây 15. Các lớp: Video Track 2 trống; Video Track 1 gồm chuỗi ảnh và video từ đoạn mở đầu Mùa hè đáng nhớ đến đoạn kết thúc; Audio Track 1 là sóng âm nhạc nền kéo dài suốt phim; Audio Track 2 trống."><figcaption>Hình 29.3. Ngăn tiến trình hiển thị ở chế độ Dòng thời gian</figcaption></figure>
+<p>Mỗi đoạn phim có thể có <b>nhiều lớp</b> khác nhau. Ví dụ đoạn phim trên Hình 29.3 có hai lớp:</p>
+<ul>
+  <li><b>Video track 1:</b> lớp Băng hình số 1, bao gồm các ảnh và các video clip.</li>
+  <li><b>Audio track 1:</b> lớp Âm thanh số 1, bao gồm đoạn âm thanh được sử dụng làm nhạc nền cho phim.</li>
+</ul>
+<p>Tại mỗi thời điểm, đoạn phim sẽ thể hiện <b>đồng thời</b> các lớp đối tượng này. Chẳng hạn, tại thời điểm con trỏ đang đứng ở Hình 29.3, phim sẽ hiển thị phân cảnh tại Video track 1 và âm thanh nhạc nền ở Audio track 1.</p>
+<div class="bang"><table>
+  <tr><th>Chế độ của ngăn tiến trình</th><th>Hiển thị</th><th>Dùng để</th></tr>
+  <tr><td><b>Phân cảnh</b> (Story board)</td><td>Chuỗi các phân cảnh (ảnh, video clip), dưới mỗi phân cảnh có thời lượng, giữa các phân cảnh có nút đặt hiệu ứng chuyển cảnh</td><td>Quan sát trực quan, đơn giản thứ tự các phân cảnh</td></tr>
+  <tr><td><b>Dòng thời gian</b> (Timeline)</td><td>Toàn bộ thành phần của phim dưới dạng các lớp (track): Video track, Audio track...</td><td>Thấy các lớp được thể hiện đồng thời theo đúng trình tự thời gian</td></tr>
+</table></div>
+<div class="ghi-nho"><ul>
+  <li>Có thể tạo ra các đoạn phim bằng cách sử dụng <b>phần mềm làm phim</b>.</li>
+  <li>Phần mềm làm phim có các tính năng giúp <b>sắp xếp các tư liệu</b> (ảnh, video clip, âm thanh) theo một <b>trình tự, thời lượng</b> nhất định tạo thành chuỗi các <b>phân cảnh</b> để làm thành một đoạn phim hoàn chỉnh.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Hình 29.2 là giao diện phần mềm làm phim mà Nam sử dụng để thực hiện đoạn phim "Kì nghỉ hè đáng nhớ". Quan sát và chỉ ra:</p>
+<ol type="a">
+  <li>Các phân cảnh phim ứng với các ảnh trong ngăn Tư liệu.</li>
+  <li>Thời lượng của mỗi phân cảnh.</li>
+  <li>Thời lượng của cả đoạn phim.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>a) Các ảnh <b>Ảnh 1.png … Ảnh 5.png</b> trong ngăn tư liệu (thẻ <b>Images</b>) chính là các phân cảnh ảnh trên dòng <b>Video Track 1</b> ở ngăn tiến trình, nằm giữa phân cảnh mở đầu (có chữ "Mùa hè đáng nhớ") và phân cảnh kết thúc.</p>
+<p>b) Ở chế độ <b>Phân cảnh</b>, thời lượng của mỗi phân cảnh là <b>con số ghi dưới phân cảnh đó</b>, ví dụ 0:00:03.000 nghĩa là phân cảnh xuất hiện 3 giây trên phim.</p>
+<p>c) Thời lượng cả đoạn phim xấp xỉ <b>tổng thời lượng các phân cảnh</b>; có thể đọc ở mốc cuối của thanh thời gian trong ngăn xem trước hoặc trên thước của ngăn tiến trình. Với đoạn phim trong SGK, thước kéo đến khoảng 0:00:26 và khi xem trước ở trình tạo phim (Hình 29.8) ghi <b>0:00:27.0</b>, tức khoảng <b>27 giây</b>.</p></details>
+
+<h2>2. Thực hành tạo và biên tập một đoạn phim từ tư liệu ảnh và video có sẵn</h2>
+<p>Hướng dẫn thực hành sau đây sử dụng phần mềm <b>VideoPad</b> của nhà sản xuất <b>NCH Software</b>, phiên bản không thương mại để minh hoạ. Các em có thể tải phần mềm này từ địa chỉ <b>https://www.nchsoftware.com/videopad/index.html</b> và thực hành cá nhân hoặc theo nhóm.</p>
+<p><i>Giao diện VideoPad có thể hơi khác tuỳ phiên bản (hình trong SGK là VideoPad v 11.34); hình trên trang này là sơ đồ giản lược, tên nút và hộp thoại giữ đúng như SGK.</i></p>
+
+<h3>Nhiệm vụ 1. Chuẩn bị tư liệu và kịch bản phim</h3>
+<p><b>Hướng dẫn.</b></p>
+<ul>
+  <li>Chuẩn bị tư liệu đầu vào cho đoạn phim: khoảng <b>5 ảnh và 1 video clip</b>. Nếu tải từ mạng Internet, cần lưu ý về <b>bản quyền</b> của chúng.</li>
+  <li>Xây dựng ý tưởng, <b>kịch bản phim</b>, xác định thứ tự các phân đoạn. Nên đặt tên cho các tư liệu theo thứ tự phân đoạn dự kiến, chẳng hạn Ảnh 1, Ảnh 2,..., Video 1, Video 2,...</li>
+</ul>
+
+<h3>Nhiệm vụ 2. Tạo đoạn phim từ tư liệu đã chuẩn bị</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Khởi động phần mềm VideoPad.</p>
+<p><b>Bước 2:</b> Chọn lệnh <b>Video Wizard</b> tại màn hình khởi động của VideoPad. Đây là tính năng hỗ trợ tạo phim <b>đơn giản và nhanh nhất</b> theo các <b>mẫu có sẵn</b> của phần mềm. Khi hộp thoại <b>Video Wizard</b> hiện ra, chọn một mẫu bất kì trong nhóm <b>Full Video</b> (mẫu phim có ba đoạn), chẳng hạn <b>Vacation</b>, rồi nháy chọn <b>Select</b> để bắt đầu (Hình 29.4).</p>
+<p><i>Ghi chú (mở rộng): trên thanh công cụ ở Hình 29.2, nút mở trình tạo phim này có chữ <b>Video Maker</b>; tiêu đề hộp thoại là "VideoPad Video Editor - Wizard".</i></p>
+<figure class="hinh"><img src="hinh/tin11-h29-4.svg" width="520" height="400" alt="Hộp thoại chọn mẫu: Select a Template, nhóm Full Video (được khoanh) có 10 mẫu Baby Birthday, Birthday Confetti, Christmas, Snowy Christmas, Graduation, Memorial, Romantic, Wedding Flowers, Silent Film, Vacation. Số 1 ở mẫu Vacation đang được khoanh: chọn một mẫu bất kì. Số 2 ở nút Select: nháy chọn Select để bắt đầu."><figcaption>Hình 29.4. Giao diện chọn mẫu video có sẵn</figcaption></figure>
+
+<p><b>Bước 3:</b> Tạo video theo mẫu đã chọn.</p>
+<p><b>Bước 3.1. Chọn tư liệu đầu vào tại hộp thoại Add Content</b> (Hình 29.5).</p>
+<ol>
+  <li>Nháy chọn <b>Add Files</b>.</li>
+  <li>Hộp thoại <b>Add Files To Your Project</b> hiện ra, mở thư mục chứa các tư liệu, chọn các ảnh và video tư liệu rồi chọn <b>Open</b>. Các ảnh và video được chọn sẽ được đưa vào hộp thoại <b>Add Content</b>. Ở bước này, có thể bổ sung hoặc xoá các tư liệu nếu cần.</li>
+  <li>Tiếp tục chọn <b>Next</b> để sang bước tiếp theo.</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin11-h29-5.svg" width="520" height="334" alt="Bên trái hộp Add Content có nút + Add Files... (số 1) và nút Next (số 3). Mũi tên sang bên phải là hộp thoại Add Files To Your Project đang mở thư mục Ảnh kì nghỉ hè, các tệp Ảnh 1 đến Ảnh 5 và Video 1 được chọn, nút Open (số 2)."><figcaption>Hình 29.5. Hộp thoại Add Content và Add Files To Your Project</figcaption></figure>
+
+<p><b>Bước 3.2. Chọn âm thanh, nhạc nền cho phim.</b> Sau bước chọn ảnh và video clip đầu vào là bước chọn âm thanh hoặc nhạc nền cho phim với các lựa chọn như Hình 29.6.</p>
+<figure class="hinh"><img src="hinh/tin11-h29-6.svg" width="520" height="340" alt="Hộp Add Music. Use Theme Music: sử dụng nhạc nền đi kèm mẫu. No Music: không sử dụng nhạc nền. Load My Own Music: tải nhạc nền của em. + Add Music...: chọn tệp âm thanh từ máy tính. Load From Stock Library: tải nhạc từ thư viện của phần mềm. Preview Theme Music: nghe thử nhạc nền của mẫu. Nút Next, Cancel."><figcaption>Hình 29.6. Chọn âm thanh, nhạc nền cho phim</figcaption></figure>
+<div class="bang"><table>
+  <tr><th>Lựa chọn</th><th>Ý nghĩa</th></tr>
+  <tr><td><b>Use Theme Music</b></td><td>Sử dụng nhạc nền đi kèm mẫu</td></tr>
+  <tr><td><b>No Music</b></td><td>Không sử dụng nhạc nền</td></tr>
+  <tr><td><b>Load My Own Music</b></td><td>Tải nhạc nền của em (nút <b>+ Add Music...</b>: chọn tệp âm thanh từ máy tính)</td></tr>
+  <tr><td><b>Load From Stock Library</b></td><td>Tải nhạc từ Thư viện của phần mềm</td></tr>
+  <tr><td><b>Preview Theme Music</b></td><td>Nghe thử nhạc nền của mẫu</td></tr>
+</table></div>
+<p>Ở bài thực hành này, hãy thử lựa chọn "Sử dụng nhạc nền đi kèm mẫu" (<b>Use Theme Music</b>) rồi chọn lệnh <b>Next</b> để chuyển sang bước tiếp theo.</p>
+
+<p><b>Bước 3.3. Biên tập đoạn phim mở đầu (Intro).</b> Mẫu đoạn mở đầu gồm <b>1 ảnh và 2 dòng chữ</b>:</p>
+<ol>
+  <li>Nháy chuột chọn ảnh muốn đưa vào đoạn mở đầu.</li>
+  <li>Gõ nội dung chữ xuất hiện trên đoạn mở đầu.</li>
+  <li>Chọn màu chữ.</li>
+  <li>Chọn phông chữ.</li>
+  <li>Nháy chọn <b>Next</b> để chuyển sang bước tiếp theo.</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin11-h29-7.svg" width="520" height="420" alt="Hộp Intro: khung mẫu đoạn mở đầu nền xanh gồm 1 ảnh và 2 dòng chữ Our Incredible Vacation. Số 1: chọn ảnh ở mục Select Media for Intro (Ảnh 3.png). Số 2: gõ chữ vào hai ô ở mục Enter Intro Text (Mùa hè, đáng nhớ). Số 3: ô chọn màu chữ (trắng, vàng). Số 4: ô chọn phông chữ Bahnschrift Light Condensed. Số 5: nút Next."><figcaption>Hình 29.7. Biên tập đoạn mở đầu phim (Intro)</figcaption></figure>
+
+<p><b>Bước 3.4. Biên tập đoạn phim kết thúc (Outro).</b> Thực hiện tương tự Bước 3.3.</p>
+<p><b>Bước 3.5. Xem trước đoạn phim vừa tạo.</b> Sau khi thực hiện xong các bước trên, phần mềm cho phép ta xem lại đoạn phim vừa tạo (Hình 29.8): dùng <b>các nút điều khiển</b> để xem trước đoạn phim; nháy mũi tên <b>←</b> ở góc trên để <b>quay lại các bước trước</b> sửa lại nếu cần.</p>
+<figure class="hinh"><img src="hinh/tin11-h29-8.svg" width="520" height="352" alt="Hộp Preview: khung xem có ảnh chiếc xe và chữ Mùa hè đáng nhớ, thanh thời gian từ 0:00:00.0 đến 0:00:27.0. Số 1: mũi tên quay lại ở góc trên. Số 2: các nút điều khiển xem trước. Bên phải có Record Narration. Số 3: nút Create kết thúc quá trình tạo đoạn phim."><figcaption>Hình 29.8. Xem lại đoạn phim vừa tạo (ảnh trong SGK không hiện chữ nút Create; ở đây vẽ thêm nút Create theo Bước 4)</figcaption></figure>
+
+<p><b>Bước 4:</b> Nháy chọn <b>Create</b> để kết thúc quá trình tạo đoạn phim.</p>
+<p><b>Bước 5:</b> Lưu lại và xuất bản phim.</p>
+<ul>
+  <li>Sau bốn bước trên, phần mềm sẽ hiện ra giao diện như Hình 29.2. Em có thể xem lại đoạn phim của mình ở <b>ngăn xem trước</b>.</li>
+  <li>Lưu lại <b>dự án làm phim</b> của mình, đặt tên dự án theo cấu trúc <b>&lt;Tên phim&gt;.&lt;Ngày tạo&gt;.vpj</b>. Ta sẽ quay lại dự án này để làm cho đoạn phim thêm hấp dẫn ở các tiết học sau.</li>
+  <li>Nháy chọn lệnh <b>Export Video</b> trên thanh công cụ (Hình 29.2) để <b>xuất bản phim</b> vừa tạo với các lựa chọn gợi ý như Hình 29.9: đặt tên cho đoạn phim (<b>Export File Name</b>); chọn đường dẫn tới thư mục lưu đoạn phim (<b>Save to Folder</b>); chọn định dạng đoạn phim (<b>File Format</b>), chẳng hạn <b>.mp4</b>; cuối cùng nháy chọn <b>Create</b> để tạo đoạn phim. Dòng <b>Estimated File Size</b> cho biết dung lượng đoạn phim ước tính; dung lượng này phụ thuộc <b>độ dài phim</b> và <b>định dạng tệp phim</b>.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin11-h29-9.svg" width="520" height="470" alt="Hộp thoại Export Video, mục Export File Settings: số 1 ô Export File Name ghi Mùa hè đáng nhớ; số 2 Save to Folder là đường dẫn thư mục Videos; Preset Custom; số 3 File Format chọn .mp4; Resolution, Widescreen Fit, Frame Rate, Subtitle; chữ i ở Estimated File Size 21.36MB là dung lượng ước tính; số 4 nút Create, bên cạnh là Cancel."><figcaption>Hình 29.9. Các lựa chọn xuất bản video</figcaption></figure>
+<p>Chúc mừng em đã hoàn thành đoạn phim đầu tiên của mình!</p>
+<div class="ghi-nho"><ul>
+  <li><b>Lưu dự án</b> (tệp <b>.vpj</b>) để sau này mở ra sửa tiếp; <b>Export Video</b> mới tạo ra <b>tệp phim</b> (ví dụ .mp4) để xem, gửi, đăng lên mạng. (Mở rộng) Điều này giống GIMP: tệp làm việc xcf khác với tệp ảnh xuất ra bằng File → Export (Bài 25).</li>
+</ul></div>
+<div class="chu-y"><ul>
+  <li>Chỉ lưu dự án .vpj rồi gửi cho bạn: bạn không xem được như một đoạn phim thông thường; muốn có tệp phim phải dùng <b>Export Video</b> và nháy <b>Create</b>.</li>
+  <li>Dùng ảnh, video, nhạc tải trên mạng mà không để ý <b>bản quyền</b>: SGK nhắc phải lưu ý bản quyền của tư liệu (xem thêm Tin học 10, Bài 11).</li>
+  <li>Đặt tên tư liệu lộn xộn: nên đặt tên theo thứ tự phân đoạn dự kiến (Ảnh 1, Ảnh 2,..., Video 1,...) để dễ sắp xếp.</li>
+</ul></div>
+
+<h2>3. Luyện tập</h2>
+<p>Mở tệp dự án phim em vừa tạo được bằng phần mềm <b>VideoPad</b>. Tại ngăn <b>Tư liệu</b>, lần lượt mở các trang <b>Sequences, Video Files, Audio Files, Images</b>, quan sát danh sách tư liệu tại mỗi trang đó, lập bảng nhận xét theo mẫu dưới đây:</p>
+<div class="bang"><table>
+  <tr><th>TT</th><th>Trang</th><th>Lưu trữ tư liệu gồm</th></tr>
+  <tr><td>1</td><td>Sequences</td><td>3 chuỗi phân cảnh chính: (1) Đoạn phim mở đầu; (2) Đoạn phim chính; (3) Đoạn phim kết thúc.</td></tr>
+  <tr><td>2</td><td>Video Files</td><td>...</td></tr>
+  <tr><td>3</td><td>Audio Files</td><td>...</td></tr>
+  <tr><td>4</td><td>Images</td><td>...</td></tr>
+</table></div>
+<details class="goi-y"><summary>Đáp án gợi ý</summary>
+<div class="bang"><table>
+  <tr><th>TT</th><th>Trang</th><th>Lưu trữ tư liệu gồm</th></tr>
+  <tr><td>1</td><td>Sequences</td><td>3 chuỗi phân cảnh chính: (1) Đoạn phim mở đầu (Intro); (2) Đoạn phim chính; (3) Đoạn phim kết thúc (Outro) – vì mẫu nhóm Full Video có ba đoạn.</td></tr>
+  <tr><td>2</td><td>Video Files</td><td>Các tệp video clip đã đưa vào phim (ví dụ Video 1).</td></tr>
+  <tr><td>3</td><td>Audio Files</td><td>Các tệp âm thanh, nhạc nền của phim (ở bài thực hành là nhạc nền đi kèm mẫu).</td></tr>
+  <tr><td>4</td><td>Images</td><td>Các tệp ảnh đã đưa vào phim (ví dụ Ảnh 1, Ảnh 2,..., Ảnh 5).</td></tr>
+</table></div>
+<p>Nội dung thực tế tuỳ tư liệu em đã chọn và mẫu phim em dùng.</p></details>
+
+<h2>4. Vận dụng</h2>
+<p>Tạo mới một đoạn phim với tư liệu đầu vào là các ảnh và video khác, hoặc với tệp nhạc nền khác theo ý thích của em.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Làm lại Nhiệm vụ 1 và Nhiệm vụ 2 với tư liệu mới (ví dụ ảnh, video về một buổi ngoại khoá của lớp). Ở Bước 3.2, thay vì <b>Use Theme Music</b>, chọn <b>Load My Own Music</b> → <b>+ Add Music...</b> để lấy tệp nhạc trong máy tính, hoặc <b>Load From Stock Library</b> để lấy nhạc từ thư viện của phần mềm; có thể bấm <b>Preview Theme Music</b> để nghe thử nhạc của mẫu trước khi quyết định. Nhớ lưu dự án (.vpj) và xuất phim bằng <b>Export Video</b>.</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kể các tính năng cơ bản mà hầu hết phần mềm làm phim cung cấp.</li>
+  <li>Kể tên 5 thành phần chính trong giao diện của phần mềm làm phim.</li>
+  <li>Ngăn tiến trình có những chế độ hiển thị nào? Mỗi chế độ giúp ta thấy gì?</li>
+  <li>Trong đoạn phim có Video track 1 và Audio track 1, mỗi lớp chứa gì? Tại một thời điểm, phim thể hiện các lớp như thế nào?</li>
+  <li>Phần mềm làm phim dùng trong SGK là phần mềm nào, của nhà sản xuất nào? Lệnh nào giúp tạo phim nhanh nhất theo mẫu có sẵn?</li>
+  <li>Nêu các bước nhỏ của Bước 3 (tạo video theo mẫu) trong Nhiệm vụ 2.</li>
+  <li>Tệp dự án phim của VideoPad có phần mở rộng gì? Muốn có tệp phim .mp4 thì dùng lệnh nào?</li>
+  <li>Dung lượng đoạn phim ước tính khi xuất bản phụ thuộc vào những yếu tố nào?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Tạo các phân cảnh phim từ tư liệu đầu vào (ảnh, video clip); thiết đặt thời lượng xuất hiện của mỗi phân cảnh; thiết lập hiệu ứng chuyển cảnh; ghép âm thanh làm nhạc nền, lồng tiếng hay phụ đề,...</li>
+  <li>Thanh công cụ, ngăn tư liệu, ngăn xem trước, con trỏ thời điểm, ngăn tiến trình.</li>
+  <li>Phân cảnh (Story board): chuỗi các phân cảnh, thời lượng dưới mỗi phân cảnh, nút đặt hiệu ứng chuyển cảnh giữa các phân cảnh. Dòng thời gian (Timeline): toàn bộ thành phần của phim dưới dạng các lớp (track) theo đúng trình tự thời gian.</li>
+  <li>Video track 1 (lớp Băng hình số 1) chứa các ảnh và video clip; Audio track 1 (lớp Âm thanh số 1) chứa đoạn âm thanh làm nhạc nền. Tại mỗi thời điểm, phim thể hiện đồng thời các lớp này.</li>
+  <li>VideoPad của NCH Software. Lệnh Video Wizard (tạo phim theo mẫu có sẵn).</li>
+  <li>3.1 Chọn tư liệu đầu vào (Add Content, Add Files, Open, Next); 3.2 Chọn âm thanh, nhạc nền; 3.3 Biên tập đoạn mở đầu (Intro); 3.4 Biên tập đoạn kết thúc (Outro); 3.5 Xem trước đoạn phim vừa tạo. Sau đó nháy Create.</li>
+  <li>.vpj (đặt tên theo cấu trúc &lt;Tên phim&gt;.&lt;Ngày tạo&gt;.vpj). Dùng Export Video, chọn File Format .mp4 rồi nháy Create.</li>
+  <li>Độ dài phim và định dạng tệp phim.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai28.html">← Bài 28. Tạo ảnh động</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 29 ›</a>
+  <a href="tin11-bai30.html">Bài 30. Biên tập phim →</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 26. Công cụ tinh chỉnh màu sắc và công cụ chọn – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 26</small>Công cụ tinh chỉnh màu sắc và công cụ chọn</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 122–127.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết các tham số biểu diễn màu của ảnh số.</li>
+  <li>Biết một số công cụ chọn đơn giản.</li>
+  <li>Thực hiện được một số lệnh chỉnh màu đơn giản.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Khi em đi in ảnh, nhiều khi ảnh nhận được trông rất xỉn màu, khác xa tấm hình mà em đã chọn. Có bao giờ em thắc mắc và hỏi cửa hàng tại sao?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Ảnh gốc có thể bị <b>thiếu sáng</b>, <b>độ tương phản thấp</b> hoặc <b>màu chưa cân bằng</b> (ngả xám, ngả xanh...). (Mở rộng, SGK không nêu: trên màn hình điện thoại ảnh có thể trông vẫn ổn nhưng khi in ra thì các khuyết điểm đó lộ rõ.) Trước khi in, em nên dùng phần mềm chỉnh sửa ảnh như GIMP để tinh chỉnh độ sáng, độ tương phản và màu sắc – đó là nội dung của bài này.</p></details></div>
+
+<h2>1. Công cụ tinh chỉnh màu sắc</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Màu sắc của ảnh.</b> Nhóm của Hằng đi chụp vườn hoa Tết nhưng đến nơi đã muộn, ảnh chụp được như Hình 26.1. Theo em bức ảnh này gặp vấn đề gì? Cần làm gì để ảnh đẹp hơn?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Ảnh bị <b>thiếu sáng, mờ, độ tương phản thấp, màu xỉn</b>. Cần tăng độ sáng và độ tương phản cho cả ảnh (<b>Brightness-Contrast</b>), sau đó chỉnh màu riêng cho từng vùng hoa (<b>Color Balance</b>, <b>Hue-Saturation</b>); muốn chỉnh riêng từng vùng thì phải tạo <b>vùng chọn</b> (mục 2).</p></details></div>
+<figure class="hinh"><img src="hinh/tin11-h26-1.svg" width="520" height="250" alt="Ảnh vườn hoa Tết chụp lúc trời đã muộn: phía xa là hàng cây mờ trong sương, giữa là dải hoa vi-ô-lét màu tím, phía trước là nhiều bông hoa thược dược đỏ giữa lá xanh. Cả ảnh tối, mờ, độ tương phản thấp, màu sắc xỉn."><figcaption>Hình 26.1. Vườn hoa Tết (hình vẽ mô phỏng ảnh chụp trong SGK)</figcaption></figure>
+
+<p>GIMP cung cấp một số công cụ để <b>tinh chỉnh màu sắc</b> cho ảnh số. Em có thể chỉnh màu và ánh sáng cho <b>toàn bộ ảnh</b> hay <b>từng phần</b>. Để sử dụng các công cụ này, nháy chuột chọn bảng chọn <b>Colors</b> rồi chọn tên lệnh tương ứng, một bảng điều khiển tương ứng hiện ra.</p>
+<p class="trang-sgk">Ghi chú: ở đoạn này SGK in “chọn Color”, nhưng chú thích Hình 26.2 và các bước thực hành đều ghi bảng chọn <b>Colors</b> (Colors → Brightness-Contrast...). Tên đúng trên GIMP là <b>Colors</b>.</p>
+<ul>
+  <li>Nháy chuột chọn <b>Preview</b> để xem trước kết quả và bỏ chọn để xem hình gốc.</li>
+  <li>Chọn <b>Reset</b> nếu muốn bỏ qua các thay đổi đang thực hiện.</li>
+</ul>
+<p>Một số công cụ thường dùng là <b>Brightness-Contrast</b> (chỉnh độ sáng và độ tương phản), <b>Color Balance</b> (chỉnh cân bằng màu), <b>Hue</b> (Hue-Saturation), <b>Levels</b>, <b>Curves</b>,...</p>
+
+<h3>a) Công cụ chỉnh độ sáng và độ tương phản (Brightness-Contrast)</h3>
+<p>Công cụ này được sử dụng để điều chỉnh độ sáng và độ tương phản của lớp hoặc của vùng ảnh đang được chọn (Hình 26.2a). Em tăng, giảm <b>độ sáng</b> bằng cách tăng, giảm giá trị trên ô <b>Brightness</b>, giá trị càng lớn thì ảnh càng sáng. Tương tự với <b>độ tương phản</b>, em tăng giảm độ tương phản bằng cách thay đổi giá trị trong ô <b>Contrast</b>.</p>
+<p>Tuy dễ sử dụng, công cụ không thích hợp để sửa ảnh phức tạp. Công cụ <b>Levels</b> có thể giúp điều chỉnh một cách chi tiết hơn, do vậy nếu muốn điều chỉnh ảnh bằng công cụ Levels, em có thể nháy chuột vào nút <b>Edit these Settings as Levels</b> phía dưới ô Contrast.</p>
+
+<h3>b) Công cụ cân bằng màu (Color Balance)</h3>
+<p>Công cụ cân bằng màu dùng để cân bằng màu của <b>layer</b> (lớp) hoặc một phần ảnh đang chọn (Hình 26.2b). Công cụ này thường dùng để hiệu chỉnh các <b>màu nổi trội</b>.</p>
+<p>Trước hết cần chọn <b>dải màu theo độ sáng</b> mà em muốn thay đổi. Sau đó điều chỉnh giá trị của từng <b>kênh màu</b>. Có ba dải độ sáng:</p>
+<div class="bang"><table>
+  <tr><th>Dải độ sáng</th><th>Chỉnh các điểm ảnh</th></tr>
+  <tr><td><b>Shadows</b></td><td>tối</td></tr>
+  <tr><td><b>Midtones</b></td><td>trung bình</td></tr>
+  <tr><td><b>Highlights</b></td><td>sáng</td></tr>
+</table></div>
+<p>Trong hộp thoại (quan sát trên Hình 26.2b), mục <b>Adjust Color Levels</b> có ba thanh trượt: <b>Cyan – Red</b>, <b>Magenta – Green</b>, <b>Yellow – Blue</b>.</p>
+
+<h3>c) Công cụ chỉnh màu sắc (Hue-Saturation)</h3>
+<p>Công cụ chỉnh màu sắc được sử dụng để điều chỉnh <b>tông màu</b>, <b>độ bão hoà</b> và <b>độ sáng</b> cho từng mảng màu trên một layer hay một vùng ảnh đang được chọn (Hình 26.2c).</p>
+<p>Để chỉnh màu sắc, chọn một màu trong số <b>sáu màu</b> để chỉnh. Sáu tuỳ chọn màu chỉnh gồm ba màu cơ bản <b>red</b> – đỏ, <b>green</b> – xanh lục, <b>blue</b> – xanh lam và ba màu in cơ bản là <b>cyan</b> – xanh lơ, <b>magenta</b> – hồng và <b>yellow</b> – vàng. Nếu chọn <b>Master</b> thì tất cả các màu đều được thay đổi.</p>
+<p>Sau khi chọn màu tinh chỉnh, em thực hiện thay đổi giá trị:</p>
+<div class="bang"><table>
+  <tr><th>Ô</th><th>Tác dụng (với màu đang chọn)</th></tr>
+  <tr><td><b>Hue</b></td><td>đổi tông màu trên vòng tròn màu</td></tr>
+  <tr><td><b>Lightness</b></td><td>đổi độ sáng</td></tr>
+  <tr><td><b>Saturation</b></td><td>đổi độ bão hoà</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin11-h26-2.svg" width="520" height="660" alt="Ba hộp thoại của GIMP. a) Brightness-Contrast: tiêu đề Adjust Brightness and Contrast, ô Presets có nút dấu cộng, thanh Brightness và thanh Contrast cùng giá trị 0, nút Edit these Settings as Levels, Blending Options, ô Preview đã đánh dấu, ô Split view, các nút Help, Reset, OK, Cancel. b) Color Balance: ô Presets; Select Range to Adjust gồm Shadows, Midtones (đang chọn), Highlights; Adjust Color Levels gồm ba thanh Cyan – Red, Magenta – Green, Yellow – Blue đều 0.0; nút Reset Range; Preserve luminosity; Preview, Split view. c) Hue-Saturation: Select Primary Color to Adjust gồm sáu ô màu R đỏ ở trên, Y vàng và M hồng ở hai bên trên, G xanh lục và B xanh lam ở hai bên dưới, C xanh lơ ở dưới cùng, nút Master ở giữa; bên phải là Overlap, Adjust Selected Color gồm Hue, Lightness, Saturation đều 0.0, nút Reset Color, Mode Replace, Opacity 100.0, Preview, Split view và các nút Help, Reset, OK, Cancel."><figcaption>Hình 26.2. Một số công cụ phổ biến trong bảng Colors (sơ đồ giản lược)</figcaption></figure>
+
+<p><b>Câu hỏi.</b> Nếu em muốn làm màu của các bông hoa thược dược đỏ hơn thì dùng công cụ gì?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Dùng công cụ cân bằng màu <b>Color Balance</b> (Colors → Color Balance), kéo thanh <b>Cyan – Red</b> về phía <b>Red</b>; hoặc dùng <b>Hue-Saturation</b>, chọn màu <b>R</b> (đỏ) rồi tăng <b>Saturation</b>. Muốn chỉ hoa thược dược đỏ hơn mà không làm đổi màu phần khác của ảnh thì trước đó phải tạo <b>vùng chọn</b> chứa hoa thược dược (mục 2).</p></details>
+
+<h2>2. Vai trò, ý nghĩa và cách thiết lập vùng chọn</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Tìm hiểu vùng chọn.</b> Với bức ảnh quả táo màu đỏ (Hình 26.3a), em có nghĩ ra cách chỉnh màu trên toàn bộ ảnh để thu được trái táo gồm hai nửa với màu sắc khác nhau (ví dụ như Hình 26.3b) hay không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p><b>Không</b>: nếu chỉnh màu trên toàn bộ ảnh thì cả quả táo cùng đổi màu như nhau. Muốn hai nửa có màu khác nhau, phải tạo <b>vùng chọn</b> chứa một nửa quả táo (ví dụ dùng Rectangle Select Tool chọn nửa bên phải) rồi mới chỉnh màu; lệnh chỉnh màu khi đó chỉ tác động lên vùng chọn.</p></details></div>
+<figure class="hinh"><img src="hinh/tin11-h26-3.svg" width="520" height="230" alt="Hai quả táo. a) Ảnh gốc: quả táo màu đỏ có sọc vàng, cuống và một lá xanh. b) Cùng quả táo nhưng nửa bên phải bị chỉnh tối sẫm, nửa bên trái vẫn đỏ, ranh giới là đường thẳng đứng ở giữa."><figcaption>Hình 26.3. Trái táo</figcaption></figure>
+
+<p><b>Vùng chọn</b> có vai trò quan trọng trong việc chỉnh sửa ảnh. Vùng chọn cho phép em chia nhỏ hình ảnh để thực hiện các thao tác (lệnh xử lí) khác nhau trên từng phần riêng. <b>Nếu không có vùng chọn thì các lệnh chỉnh sửa ảnh được thực hiện cho toàn bộ ảnh.</b></p>
+<p>Ba công cụ thường được dùng để tạo vùng chọn như sau:</p>
+<div class="bang"><table>
+  <tr><th>Công cụ</th><th>Chức năng</th><th>Cách thực hiện</th></tr>
+  <tr><td><b>Rectangle Select Tool</b> (biểu tượng khung chữ nhật nét đứt)</td><td>Tạo một vùng chọn hình vuông hoặc hình chữ nhật. Phím tắt <b>R</b>.</td><td rowspan="2">Bước 1. Kéo thả chuột để tạo vùng chọn.<br>Bước 2. Điều chỉnh kích thước của vùng chọn.</td></tr>
+  <tr><td><b>Ellipse Select Tool</b> (biểu tượng hình elip nét đứt)</td><td>Tạo một vùng chọn hình tròn hoặc hình elip. Phím tắt <b>E</b>.</td></tr>
+  <tr><td><b>Free Select Tool</b> (biểu tượng sợi dây thòng lọng)</td><td>Tạo một vùng chọn có hình dạng tuỳ ý.</td><td>Kéo thả chuột bao quanh vùng cần chọn hoặc nháy chuột lên ảnh để tạo ra các điểm xác định đường bao kín cho vùng chọn.</td></tr>
+</table></div>
+<p>Một số thao tác với vùng chọn:</p>
+<div class="bang"><table>
+  <tr><th>Nhấn giữ</th><th>Kết quả</th></tr>
+  <tr><td><b>Alt+Ctrl</b> và kéo thả vùng chọn</td><td>cắt và di chuyển vùng chọn tới vị trí mới</td></tr>
+  <tr><td><b>Alt+Shift</b> và kéo thả vùng chọn</td><td>sao chép và di chuyển vùng chọn tới vị trí mới</td></tr>
+  <tr><td><b>Shift</b> khi tạo vùng chọn mới (đang có một vùng chọn, dùng công cụ chọn hình chữ nhật hoặc hình elip)</td><td>vùng chọn <b>mở rộng thêm</b> vùng chọn mới</td></tr>
+  <tr><td><b>Ctrl</b> khi tạo vùng chọn mới (đang có một vùng chọn, dùng công cụ chọn hình chữ nhật hoặc hình elip)</td><td>vùng chọn được <b>trừ bớt đi</b> vùng chọn mới</td></tr>
+</table></div>
+<div class="ghi-nho"><ul>
+  <li><b>Vùng chọn</b> giúp em chỉnh sửa trong từng phần của ảnh.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Nếu ảnh có hình một chiếc đĩa hình tròn, em dùng công cụ nào để chọn chiếc đĩa đó? Phím tắt chọn công cụ đó là gì?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Dùng <b>Ellipse Select Tool</b> (công cụ chọn hình tròn, hình elip), phím tắt <b>E</b>.</p></details>
+
+<div class="chu-y"><ul>
+  <li>Chưa tạo vùng chọn mà đã chỉnh màu, rồi thắc mắc vì sao cả ảnh bị đổi màu: không có vùng chọn thì lệnh chỉnh sửa tác động lên <b>toàn bộ ảnh</b>.</li>
+  <li>Nhầm phím: <b>Shift</b> là <b>thêm</b> vào vùng chọn, <b>Ctrl</b> là <b>trừ bớt</b> khỏi vùng chọn; Alt+Ctrl kéo thả là <b>cắt</b> và di chuyển, Alt+Shift kéo thả là <b>sao chép</b> và di chuyển.</li>
+</ul></div>
+
+<h2>3. Thực hành</h2>
+
+<h3>Nhiệm vụ 1. Chỉnh độ sáng, độ tương phản và màu sắc cho ảnh trong Hình 26.4</h3>
+<p><b>Hướng dẫn.</b> Ảnh gốc hơi mờ và tông màu hơi lạnh so với cảnh bình minh. Trước tiên ta sẽ <b>tăng sáng và độ tương phản</b> giúp ảnh rõ ràng hơn. Sau đó, ta sẽ <b>chỉnh màu</b> để ảnh ấm hơn phù hợp với khung cảnh bình minh. Với ảnh này, dải màu nên chỉnh là dải trung bình và cao (Midtones và Highlights).</p>
+<p>Chi tiết các bước thực hiện như sau:</p>
+<p><b>Bước 1:</b> Chọn <b>Colors → Brightness-Contrast</b>.</p>
+<p><b>Bước 2:</b> Thay đổi giá trị trong hai ô <b>Brightness</b> và <b>Contrast</b> (Hình 26.6) cho đến khi thu được kết quả hợp lí. Với hình này các giá trị là 42 và 59.</p>
+<figure class="hinh"><img src="hinh/tin11-h26-4.svg" width="520" height="240" alt="Ba ảnh cảnh bình minh trên biển, mặt trời sát chân núi, có dải phản chiếu trên mặt nước. a) Ảnh gốc: mờ, nhạt, tông màu lạnh ngả xám. b) Sau khi chỉnh Brightness-Contrast với Brightness 42, Contrast 59: rõ hơn, núi và mặt nước đậm hơn. c) Sau khi chỉnh Color Balance ở dải Midtones với Red 3, Green trừ 11, Blue 10: màu cam vàng ấm áp."><figcaption>Gộp ba hình của SGK: a) Hình 26.4. Ảnh gốc trong Nhiệm vụ 1; b) Hình 26.5. Sau khi chỉnh độ sáng và độ tương phản; c) Hình 26.7. Ảnh sau khi chỉnh Color Balance (hình vẽ mô phỏng)</figcaption></figure>
+<p><b>Lưu ý:</b> Sau khi thiết đặt giá trị độ sáng và độ tương phản, em có thể <b>lưu các thiết đặt</b> này để sử dụng lần sau bằng cách nháy chuột vào nút <b>+</b> bên phải ô <b>Presets</b>. Hộp thoại xuất hiện để đặt tên cho cách thiết đặt này và nháy nút <b>OK</b> để lưu lại (Hình 26.6). Lần sau muốn sử dụng các tham số như thiết đặt này chỉ cần chọn tên đã nhập ở ô <b>Presets</b>.</p>
+<figure class="hinh"><img src="hinh/tin11-h26-6.svg" width="520" height="310" alt="Hộp Brightness-Contrast có Brightness 42, Contrast 59; nút dấu cộng bên phải ô Presets được khoanh đỏ. Mũi tên chỉ tới hộp thoại Save Settings as Named Preset có dòng Enter a name for the preset, ô nhập tên B&amp;C được khoanh đỏ, nút OK và Cancel. Chú thích: 1. Nháy nút dấu cộng bên phải ô Presets. 2. Gõ tên cho thiết đặt rồi nháy OK để lưu lại."><figcaption>Hình 26.6. Lưu các thiết lập</figcaption></figure>
+<p><b>Bước 3:</b> Chọn <b>Colors → Color Balance</b>.</p>
+<p><b>Bước 4:</b> Trên hộp thoại <b>Color Balance</b>, lần lượt chọn từng dải màu và thay đổi giá trị trong các ô phía dưới cho đến khi ảnh có màu sắc ưng ý. Trong Hình 26.7 ảnh được sửa màu trong dải màu trung bình, giá trị các ô <b>Red</b>, <b>Green</b>, <b>Blue</b> lần lượt là 3, −11 và 10. Các thiết lập này cũng có thể lưu lại để sử dụng sau này như với công cụ Brightness-Contrast.</p>
+<p>Các con số 42, 59 hay 3, −11, 10 chỉ là giá trị hợp với ảnh trong SGK; với ảnh của em, hãy bật <b>Preview</b> và thử đến khi thấy ảnh đẹp.</p>
+
+<h3>Nhiệm vụ 2. Thực hành tạo vùng chọn và thực hiện các lệnh chỉnh độ sắc nét và cân bằng màu cho vùng đã chọn trong ảnh ở Hoạt động 1</h3>
+<p><b>Hướng dẫn.</b> Ảnh gốc được chụp khá tối, cần được chỉnh sáng cho toàn bộ ảnh. Ảnh có các vùng với màu sắc chủ đạo khác nhau rõ ràng, do vậy nên <b>tạo các vùng chọn</b> và chỉnh sửa màu sắc <b>trên từng vùng</b> thay vì chỉnh màu chung cho cả ảnh.</p>
+<p class="trang-sgk">Ghi chú: tên nhiệm vụ (theo SGK) có cụm “chỉnh độ sắc nét”, nhưng các bước bên dưới thực chất là chỉnh <b>độ sáng, độ tương phản</b> (Brightness-Contrast) và <b>màu sắc</b> (Hue-Saturation, Color Balance), không có lệnh làm nét ảnh. Ở Bước 3, vùng chọn chứa hoa thược dược nhưng ví dụ SGK lại chỉnh màu <b>Green</b> – có thể hiểu là làm phần lá xanh trong vùng chọn tươi hơn; em có thể chọn màu khác (ví dụ R để hoa đỏ hơn) tuỳ ảnh.</p>
+<p><b>Bước 1:</b> Chọn công cụ <b>Brightness-Contrast</b> để tăng độ sáng và độ tương phản (Hình 26.8).</p>
+<p><b>Bước 2:</b> Chọn công cụ <b>Rectangle Select Tool</b> (trên hộp công cụ hoặc nhấn phím <b>R</b>) rồi tạo vùng chọn chứa hoa thược dược.</p>
+<p><b>Bước 3:</b> Chọn <b>Colors → Hue-Saturation</b>, chỉnh các thành phần màu cho đến khi phù hợp. Trong Hình 26.9, giá trị <b>Lightness</b> và <b>Saturation</b> của màu <b>Green</b> là 16.</p>
+<p><b>Bước 4:</b> Chọn công cụ <b>Free Select Tool</b> trên hộp công cụ, sau đó nháy chuột để tạo vùng chọn chứa vùng hoa vi-ô-lét (Hình 26.10). (SGK in “Free Select Tools”; ở bảng mục 2 SGK ghi “Free Select Tool” – đây là cùng một công cụ.)</p>
+<p><b>Bước 5:</b> Chọn <b>Colors → Color Balance</b>, điều chỉnh dải <b>Midtones</b> của màu <b>Blue</b> để phần hoa đậm hơn rồi nháy chuột vào nút <b>OK</b> để thay đổi màu sắc trên ảnh (Hình 26.11).</p>
+<figure class="hinh"><img src="hinh/tin11-h26-8.svg" width="520" height="400" alt="Bốn ảnh vườn hoa. a) Sau khi tăng độ sáng, độ tương phản cho cả ảnh. b) Vùng chọn hình chữ nhật nét đứt bao quanh khu hoa thược dược phía trước, sau khi chỉnh Hue-Saturation hoa đỏ tươi, lá xanh hơn. c) Đường bao nét đứt hình dạng tuỳ ý quanh dải hoa vi-ô-lét, tạo bằng Free Select Tool. d) Sau khi chỉnh Color Balance kênh Blue ở dải Midtones, dải hoa vi-ô-lét tím đậm hơn."><figcaption>Gộp bốn hình của SGK: a) Hình 26.8. Sau khi tăng độ sáng, độ tương phản; b) Hình 26.9. Ảnh sau khi chỉnh màu hoa thược dược; c) Hình 26.10. Chọn vùng hoa vi-ô-lét bằng công cụ chọn tự do; d) Hình 26.11. Ảnh sau khi chỉnh màu hoa vi-ô-lét (hình vẽ mô phỏng)</figcaption></figure>
+<p>Ngoài cách sử dụng Color Balance, em có thể sử dụng công cụ <b>Hue-Saturation</b>, <b>Levels</b>,... để thay đổi màu sắc. Trong trường hợp này, ta muốn thành phần màu xanh lam của các điểm ảnh tăng lên nên khi sửa đều sửa trên kênh <b>Blue</b>.</p>
+<div class="chu-y"><ul>
+  <li>Tạo vùng chọn mới cho hoa vi-ô-lét nhưng quên rằng vùng chọn cũ (hoa thược dược) đã được thay thế: mỗi lần chỉnh màu chỉ tác động lên vùng chọn <b>hiện tại</b>.</li>
+  <li>Tắt <b>Preview</b> rồi tưởng lệnh không có tác dụng: Preview bật thì xem trước kết quả, bỏ chọn thì thấy hình gốc. Phải nháy <b>OK</b> thì thay đổi mới được áp dụng.</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Em hãy thực hiện thay đổi các giá trị điều khiển của mỗi công cụ trong bài và ghi lại tác động của các tham số đó.</li>
+  <li>Thực hiện chỉnh ảnh chụp quả táo để có kết quả là trái táo như Hình 26.3b trong Hoạt động 2.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Có thể ghi thành bảng như sau (theo SGK; phần trong ngoặc là quan sát khi thử):</p>
+<div class="bang"><table>
+  <tr><th>Công cụ</th><th>Tham số</th><th>Tác động</th></tr>
+  <tr><td rowspan="2">Brightness-Contrast</td><td>Brightness</td><td>giá trị càng lớn ảnh càng sáng, giảm thì ảnh tối đi</td></tr>
+  <tr><td>Contrast</td><td>tăng/giảm độ tương phản (tăng thì vùng sáng và vùng tối tách bạch hơn, giảm thì ảnh nhạt, xám đi)</td></tr>
+  <tr><td rowspan="2">Color Balance</td><td>Shadows / Midtones / Highlights</td><td>chọn dải điểm ảnh tối / trung bình / sáng sẽ được chỉnh</td></tr>
+  <tr><td>Cyan – Red, Magenta – Green, Yellow – Blue</td><td>(kéo về phía màu nào thì màu đó tăng lên trong dải đã chọn)</td></tr>
+  <tr><td rowspan="3">Hue-Saturation</td><td>Hue</td><td>đổi tông màu trên vòng tròn màu</td></tr>
+  <tr><td>Lightness</td><td>đổi độ sáng của màu đang chọn</td></tr>
+  <tr><td>Saturation</td><td>đổi độ bão hoà (tăng thì màu rực hơn, giảm thì màu nhạt dần)</td></tr>
+</table></div>
+<p>2. Mở ảnh quả táo → chọn <b>Rectangle Select Tool</b> (phím <b>R</b>), kéo thả tạo vùng chọn chứa nửa bên phải quả táo → <b>Colors → Brightness-Contrast</b>, giảm Brightness (hoặc dùng Color Balance / Hue-Saturation đổi màu) → <b>OK</b>. Chỉ nửa trong vùng chọn đổi màu, nửa bên trái giữ nguyên.</p></details>
+
+<h2>5. Vận dụng</h2>
+<p>Chọn một bức ảnh phong cảnh em đã chụp trong điều kiện ánh sáng kém. Thực hiện các chỉnh sửa cần thiết để bức ảnh đẹp và sống động hơn.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Làm giống Nhiệm vụ 2: <b>Colors → Brightness-Contrast</b> cho cả ảnh → dùng <b>Rectangle Select Tool</b>, <b>Ellipse Select Tool</b> hoặc <b>Free Select Tool</b> chọn từng mảng màu (bầu trời, cây cối, mặt nước...) → chỉnh bằng <b>Color Balance</b> hoặc <b>Hue-Saturation</b> → <b>File → Export</b> để xuất ra tệp jpg (Bài 25). Có thể lưu thiết đặt hay dùng bằng nút <b>+</b> cạnh ô Presets.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Các công cụ tinh chỉnh màu sắc của GIMP nằm trong bảng chọn nào? Nút Preview và Reset trong bảng điều khiển dùng để làm gì?</li>
+  <li>Công cụ Brightness-Contrast chỉnh những gì? Muốn chỉnh chi tiết hơn thì dùng công cụ nào, bấm nút nào?</li>
+  <li>Color Balance có mấy dải độ sáng? Kể tên và cho biết mỗi dải chỉnh những điểm ảnh nào.</li>
+  <li>Hue-Saturation cho chọn mấy màu? Kể tên. Chọn Master thì sao? Ba ô Hue, Lightness, Saturation dùng để làm gì?</li>
+  <li>Vùng chọn có vai trò gì? Nếu không có vùng chọn thì lệnh chỉnh sửa tác động lên đâu?</li>
+  <li>Kể tên ba công cụ tạo vùng chọn, hình dạng vùng chọn và phím tắt (nếu có) của mỗi công cụ.</li>
+  <li>Khi đang có một vùng chọn, nhấn giữ Shift hoặc Ctrl để tạo vùng chọn mới thì kết quả thế nào? Alt+Ctrl và Alt+Shift kéo thả vùng chọn khác nhau thế nào?</li>
+  <li>Làm thế nào để lưu các thiết đặt Brightness-Contrast để dùng lại lần sau?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Bảng chọn Colors. Preview: chọn để xem trước kết quả, bỏ chọn để xem hình gốc. Reset: bỏ qua các thay đổi đang thực hiện.</li>
+  <li>Chỉnh độ sáng (Brightness) và độ tương phản (Contrast) của lớp hoặc vùng ảnh đang chọn. Muốn chi tiết hơn dùng Levels, nháy nút Edit these Settings as Levels.</li>
+  <li>Ba dải: Shadows (điểm ảnh tối), Midtones (điểm ảnh trung bình), Highlights (điểm ảnh sáng).</li>
+  <li>Sáu màu: red, green, blue (ba màu cơ bản) và cyan, magenta, yellow (ba màu in cơ bản). Chọn Master thì tất cả các màu đều được thay đổi. Hue đổi tông màu trên vòng tròn màu, Lightness đổi độ sáng, Saturation đổi độ bão hoà.</li>
+  <li>Vùng chọn cho phép chia nhỏ hình ảnh để thực hiện các lệnh xử lí khác nhau trên từng phần riêng. Không có vùng chọn thì lệnh thực hiện cho toàn bộ ảnh.</li>
+  <li>Rectangle Select Tool: hình vuông, hình chữ nhật, phím R. Ellipse Select Tool: hình tròn, hình elip, phím E. Free Select Tool: hình dạng tuỳ ý (SGK không nêu phím tắt).</li>
+  <li>Shift: vùng chọn mở rộng thêm vùng chọn mới; Ctrl: vùng chọn bị trừ bớt đi vùng chọn mới. Alt+Ctrl kéo thả: cắt và di chuyển vùng chọn; Alt+Shift kéo thả: sao chép và di chuyển vùng chọn.</li>
+  <li>Nháy nút + bên phải ô Presets, đặt tên trong hộp thoại rồi nháy OK; lần sau chọn tên đó ở ô Presets.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai25.html">← Bài 25. Phần mềm chỉnh sửa ảnh</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 26 ›</a>
+  <a href="tin11-bai27.html">Bài 27. Công cụ vẽ và một số ứng dụng →</a>
+</nav>
+</main>
+</body>
+</html>

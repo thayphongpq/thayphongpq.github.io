@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 31. Thực hành tạo phim hoạt hình – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 31</small>Thực hành tạo phim hoạt hình</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 148–150.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Tạo được đoạn phim hoạt hình từ ảnh, có hội thoại giữa các nhân vật và có phụ đề.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Để tăng thêm tính hấp dẫn của đoạn phim <i>Mùa hè đáng nhớ</i>, Nam đã bổ sung một đoạn phim hoạt hình vào đầu đoạn phim đó như Hình 31.1. Làm thế nào để thực hiện được đoạn phim hoạt hình có hội thoại giữa các nhân vật và phụ đề như Hình 31.1?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Làm theo ba nhiệm vụ của bài: (1) <b>xây dựng kịch bản</b> (mỗi phân cảnh có hình ảnh gì, lời thoại gì, phụ đề gì) và chuẩn bị ảnh nhân vật, bối cảnh; (2) dùng phần mềm làm phim <b>VideoPad</b> tạo đoạn phim từ các ảnh theo kịch bản (nên dùng <b>Video Wizard</b>); (3) <b>ghi âm lời hội thoại</b> bằng lệnh <b>Record Narration</b>, căn chỉnh thời lượng các phân cảnh cho khớp lời thoại, <b>bổ sung phụ đề</b>, rồi lưu dự án và xuất bản phim.</p></details></div>
+<figure class="hinh"><img src="hinh/tin11-h31-1.svg" width="520" height="360" alt="Bốn phân cảnh cùng bối cảnh hành lang trường. Phân cảnh 1: Lan và Tú, Tú vẫy tay, bóng thoại: Chào Nam! Sao giờ này cậu mới tới?; dưới khung có phụ đề: Trưa thứ 7, tại hành lang câu lạc bộ ngoại khoá. Phân cảnh 2: Nam, bóng thoại: Ừ! Vì tớ mải làm một món quà bất ngờ… Phân cảnh 3: một bạn áo vàng có bóng thoại. Phân cảnh 4: Nam có hai bóng thoại."><figcaption>Hình 31.1. Các phân cảnh trong đoạn phim hoạt hình của Nam (hình vẽ mô phỏng)</figcaption></figure>
+
+<h2>Nhắc lại: làm phim với VideoPad (Bài 29, 30)</h2>
+<p>Bài 31 là bài thực hành tổng hợp, dùng phần mềm làm phim <b>VideoPad</b> (của nhà sản xuất NCH Software, phiên bản không thương mại) đã học ở Bài 29 và Bài 30. Các thao tác cần dùng lại:</p>
+<div class="bang"><table>
+  <tr><th>Việc cần làm</th><th>Thao tác (theo SGK Bài 29, 30)</th></tr>
+  <tr><td>Tạo phim nhanh theo mẫu</td><td>Màn hình khởi động → <b>Video Wizard</b> → chọn mẫu (nhóm <b>Full Video</b> là mẫu phim có ba đoạn) → <b>Select</b> → hộp <b>Add Content</b>: <b>Add Files</b>, chọn ảnh, video → <b>Open</b> → <b>Next</b> → chọn nhạc nền (<b>Use Theme Music</b>, <b>No Music</b> hoặc <b>Load My Own Music</b>) → <b>Next</b> → biên tập đoạn mở đầu (<b>Intro</b>), đoạn kết thúc (<b>Outro</b>) → xem trước → <b>Create</b>.</td></tr>
+  <tr><td>Đổi thời lượng một phân cảnh</td><td>Chế độ <b>Storyboard</b>: chọn phân cảnh, gõ thời lượng vào ô <b>Duration</b> ở ngăn xem trước, nhấn <b>Enter</b>. Hoặc ở chế độ <b>Timeline</b>: kéo mép cuối phân cảnh (con trỏ thành mũi tên hai chiều) sang trái để giảm, sang phải để tăng.</td></tr>
+  <tr><td>Hiệu ứng chuyển cảnh</td><td>Chế độ <b>Storyboard</b>: nháy nút ✕ giữa hai phân cảnh → chọn một hiệu ứng trong danh sách.</td></tr>
+  <tr><td>Âm thanh nhỏ dần cuối phim</td><td>Chế độ <b>Timeline</b>: nháy nút phải chuột vào đoạn âm thanh trong lớp <b>Audio track</b> → <b>Fade Out</b> → chọn <b>From the end of the clip</b>, nhập thời lượng → <b>OK</b>.</td></tr>
+  <tr><td>Tạo phụ đề</td><td>Dải lệnh <b>Sequence</b> → <b>Subtitles</b> → đặt con trỏ vào thời điểm bắt đầu, gõ nội dung, căn chỉnh thời gian (<b>Set Start</b>, <b>Set End</b>), chọn <b>Add</b>; lệnh <b>Format</b> để định dạng chữ; xong chọn <b>Apply</b>.</td></tr>
+  <tr><td>Lưu và xuất bản phim</td><td>Lưu dự án tên <b>&lt;Tên phim&gt;.&lt;Ngày tạo&gt;.vpj</b>. Nháy <b>Export Video</b> → đặt tên, chọn thư mục lưu, định dạng (chẳng hạn <b>.mp4</b>) → <b>Create</b>.</td></tr>
+</table></div>
+<p>Nhớ lại giao diện: <b>ngăn tư liệu</b> (trang Sequences, Video Files, Audio Files, Images) chứa ảnh, video clip, âm thanh là đầu vào cho phim; <b>ngăn xem trước</b> (Preview) để xem phim; <b>ngăn tiến trình</b> có hai chế độ <b>Phân cảnh</b> (Storyboard) và <b>Dòng thời gian</b> (Timeline). Ở chế độ Dòng thời gian, phim gồm nhiều lớp (Video track, Audio track) và tại mỗi thời điểm, phim thể hiện đồng thời các lớp.</p>
+
+<h2>Nhiệm vụ 1. Xây dựng kịch bản, chuẩn bị tư liệu</h2>
+<p><b>Hướng dẫn.</b></p>
+<p>Để tạo được một đoạn phim hoạt hình, em cần xây dựng <b>kịch bản</b> cho đoạn phim đó.</p>
+<p>Kịch bản phải được xây dựng sao cho <b>khả thi</b>, phù hợp với các tính năng sẵn có của phần mềm làm phim mà em đang sử dụng.</p>
+<p>Bảng 31.1 là kịch bản chi tiết cho đoạn phim hoạt hình trong hoạt động Khởi động, cũng sẽ là ví dụ sử dụng để hướng dẫn trong bài thực hành này:</p>
+<div class="bang"><table>
+  <tr><th>Phân cảnh</th><th>Hình ảnh</th><th>Lời thoại/Âm thanh</th><th>Phụ đề</th></tr>
+  <tr><td>1</td><td>Tú và Lan</td><td>Tú: Chào Nam! Sao giờ này cậu mới tới?</td><td>Trưa thứ 7, tại hành lang câu lạc bộ ngoại khoá</td></tr>
+  <tr><td>2</td><td>Nam</td><td>Nam: Ừ! Vì tớ mải làm một món quà bất ngờ để đem tới cho các bạn</td><td>Không có</td></tr>
+  <tr><td>3</td><td>…</td><td>…</td><td>…</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng 31.1. Kịch bản chi tiết của đoạn phim hoạt hình</p>
+<p><b>Em hãy:</b></p>
+<ol>
+  <li>Suy nghĩ về ý tưởng cho đoạn phim của mình.</li>
+  <li>Xây dựng kịch bản theo bảng như mẫu trên.</li>
+  <li>Chuẩn bị các tư liệu cần thiết theo kịch bản.</li>
+</ol>
+<div class="ghi-nho"><ul>
+  <li><b>Chủ đề gợi ý:</b> bảo vệ môi trường; nếp sống văn minh; văn hoá ứng xử nơi công cộng; tấm gương đạo đức; ca ngợi tình bạn;…</li>
+  <li>Kịch bản mỗi phân cảnh ghi đủ 4 cột: <b>Phân cảnh</b>, <b>Hình ảnh</b>, <b>Lời thoại/Âm thanh</b>, <b>Phụ đề</b>. Phân cảnh nào không cần phụ đề thì ghi "Không có".</li>
+</ul></div>
+<details class="goi-y"><summary>Ví dụ một kịch bản ngắn (mở rộng, không có trong SGK)</summary>
+<p>Chủ đề "nếp sống văn minh" – 3 phân cảnh, tư liệu là ảnh nhân vật hoạt hình em tự vẽ (có thể vẽ bằng Inkscape đã học ở Tin học 10 hoặc chỉnh bằng GIMP) đặt trên ảnh nền sân trường:</p>
+<div class="bang"><table>
+  <tr><th>Phân cảnh</th><th>Hình ảnh</th><th>Lời thoại/Âm thanh</th><th>Phụ đề</th></tr>
+  <tr><td>1</td><td>Minh cầm vỏ hộp sữa, đứng cạnh bồn hoa</td><td>Minh: Ném tạm vào bồn hoa cho nhanh!</td><td>Giờ ra chơi, sân trường</td></tr>
+  <tr><td>2</td><td>Hoa chỉ tay về thùng rác</td><td>Hoa: Thùng rác ở ngay kia kìa, cậu ơi!</td><td>Không có</td></tr>
+  <tr><td>3</td><td>Minh bỏ vỏ hộp vào thùng rác, hai bạn cười</td><td>Minh: Cảm ơn cậu nhé! (nhạc nền vui)</td><td>Giữ gìn trường lớp xanh – sạch – đẹp</td></tr>
+</table></div>
+<p>Tư liệu cần chuẩn bị: ảnh nền sân trường, ảnh nhân vật Minh, Hoa cho từng phân cảnh; đặt tên tệp theo thứ tự phân cảnh (Ảnh 1, Ảnh 2, Ảnh 3) như hướng dẫn ở Bài 29. Nếu lấy ảnh trên Internet, cần lưu ý về <b>bản quyền</b>.</p></details>
+
+<h2>Nhiệm vụ 2. Tạo đoạn phim hoạt hình từ các tư liệu theo kịch bản</h2>
+<p><b>Hướng dẫn.</b></p>
+<ul>
+  <li>Khởi động phần mềm làm phim <b>VideoPad</b>.</li>
+  <li>Bằng các kiến thức đã học, em hãy tạo đoạn phim hoạt hình theo đúng kịch bản mà em đã viết ở Nhiệm vụ 1. Trong quá trình thực hiện, có thể chỉnh sửa lại kịch bản cho phù hợp.</li>
+</ul>
+<p><b>Lưu ý:</b> Nên sử dụng tính năng <b>Video Wizard</b> và chọn một mẫu phim phù hợp trong danh sách các mẫu có sẵn. Căn chỉnh thời lượng và lựa chọn hiệu ứng giữa các phân cảnh cho phù hợp.</p>
+<details class="goi-y"><summary>Các bước chi tiết (theo Bài 29, 30)</summary><ol>
+  <li>Màn hình khởi động của VideoPad → chọn <b>Video Wizard</b> → chọn một mẫu → <b>Select</b>.</li>
+  <li>Hộp thoại <b>Add Content</b>: nháy <b>Add Files</b>, trong hộp <b>Add Files To Your Project</b> chọn các ảnh phân cảnh theo đúng thứ tự kịch bản → <b>Open</b> → <b>Next</b>.</li>
+  <li>Chọn nhạc nền (ví dụ <b>Use Theme Music</b> – nhạc nền đi kèm mẫu) → <b>Next</b>.</li>
+  <li>Biên tập đoạn mở đầu (<b>Intro</b>): chọn ảnh, gõ chữ (ví dụ tên phim), chọn màu chữ, phông chữ → <b>Next</b>; làm tương tự với đoạn kết thúc (<b>Outro</b>).</li>
+  <li>Xem trước đoạn phim, nháy <b>Create</b> để kết thúc quá trình tạo phim.</li>
+  <li>Ở ngăn tiến trình, chế độ <b>Storyboard</b>: chỉnh thời lượng từng phân cảnh (ô <b>Duration</b>), nháy nút ✕ giữa các phân cảnh để chọn hiệu ứng chuyển cảnh phù hợp.</li>
+  <li>Lưu dự án tên dạng <b>&lt;Tên phim&gt;.&lt;Ngày tạo&gt;.vpj</b>.</li>
+</ol></details>
+
+<h2>Nhiệm vụ 3. Bổ sung phụ đề và hội thoại</h2>
+<p><b>Hướng dẫn.</b></p>
+<h3>Bước 1. Ghi âm lời hội thoại</h3>
+<p>Chọn dải lệnh <b>Home</b> → chọn lệnh <b>Record</b> → chọn lệnh <b>Record Narration</b> (Hình 31.2).</p>
+<figure class="hinh"><img src="hinh/tin11-h31-2.svg" width="520" height="250" alt="Dải lệnh Home của VideoPad: nút Record hình chấm tròn đỏ có mũi tên thả xuống, bên cạnh là Narrate và Video Effects. Bảng chọn của Record gồm Record Video… (Ctrl+I), Capture Screenshot, Record Screen…, Record Audio… (Ctrl+Shift+I) và Record Narration đang được chọn. Chú thích: 1. Dải lệnh Home, nháy nút Record; 2. Chọn Record Narration để ghi âm lời thoại."><figcaption>Hình 31.2. Lệnh Record trên dải lệnh Home</figcaption></figure>
+<p>Hộp thoại <b>Record Narration</b> sẽ hiện ra với các tính năng như sau (Hình 31.3):</p>
+<figure class="hinh"><img src="hinh/tin11-h31-3.svg" width="520" height="370" alt="Hộp thoại Record Narration. Bên trái: khung xem đoạn phim; dưới là thanh thời gian và ba nút: nút tròn đỏ để bắt đầu ghi âm lời thoại, nút hai vạch để tạm dừng, nút vuông để kết thúc ghi âm. Bên phải: Devices (Default Sound In); Recording options là các lựa chọn ghi âm: Stop recording – At the end of sequence (đang chọn), After duration, Manually; File: ô Audio filename ghi Lời thoại để đặt tên tệp âm thanh thoại, ô Save to; nút Close để đóng hộp thoại và nút Help."><figcaption>Hình 31.3. Hộp thoại Record Narration (sơ đồ giản lược)</figcaption></figure>
+<ol>
+  <li>Trước tiên, chọn lựa chọn dừng ghi âm khi kết thúc đoạn phim (<b>At the end of sequence</b>).</li>
+  <li>Tiếp theo, gõ tên cho tệp âm thanh này vào ô <b>Audio filename</b>, chẳng hạn "Lời thoại".</li>
+  <li>Nháy chọn nút <b>tròn màu đỏ</b> để bắt đầu ghi âm lời thoại. Khi đó, vừa quan sát các phân cảnh trong phim trên ngăn xem, vừa đọc lời thoại tương ứng để ghi âm.</li>
+  <li>Trong quá trình ghi âm, có thể nháy chọn lệnh <b>tạm dừng</b> (nút hai vạch), sau đó lại nháy chọn nút tròn đỏ để tiếp tục.</li>
+  <li>Sau khi ghi âm xong, nháy chọn lệnh <b>kết thúc</b> (nút hình vuông). Khi chọn lệnh kết thúc, đoạn ghi âm vừa thực hiện sẽ được lưu lại trong <b>ngăn Tư liệu</b>, với tên ta đã đặt trong hộp thoại Record Narration (Hình 31.4).</li>
+  <li>Chọn lệnh <b>Close</b> để đóng hộp thoại Record Narration sau khi kết thúc ghi âm.</li>
+</ol>
+<p><b>Lưu ý:</b> Lời hội thoại cần <b>khớp với các phân cảnh</b> trên phim. Do đó, có thể em sẽ cần căn chỉnh lại thời lượng các phân cảnh tại ngăn <b>Timeline</b>.</p>
+<figure class="hinh"><img src="hinh/tin11-h31-4.svg" width="520" height="180" alt="Ngăn Tư liệu, trang Audio Files đang mở (các trang khác: Sequences, Video Files, Images). Có một tệp biểu tượng sóng âm, có dấu tích xanh, tên Lời thoại - 001.wav: đoạn ghi âm vừa thực hiện, mang tên đã đặt trong Record Narration."><figcaption>Hình 31.4. Tệp Lời thoại-001.wav trong ngăn Tư liệu</figcaption></figure>
+<p>Em sẽ thấy trên ngăn <b>Timeline</b> xuất hiện đoạn ghi âm em vừa thực hiện (Hình 31.5). Cũng tại ngăn Timeline này, em có thể <b>thay đổi độ rộng các băng hình phân cảnh</b> để căn chỉnh thời lượng của các phân cảnh cho khớp với lời thoại đã ghi âm.</p>
+<figure class="hinh"><img src="hinh/tin11-h31-5.svg" width="520" height="270" alt="Ngăn Timeline: các thẻ Sequence 1, Intro, Outro; thước thời gian 0:00:00.000 đến 0:00:20.000. Video Track 2 trống. Video Track 1 là dãy ảnh phân cảnh, giữa các ảnh có ô dấu ✕ (hiệu ứng chuyển cảnh). Audio Track 1 là dạng sóng âm của đoạn lời thoại vừa ghi. Chú thích: kéo mép phân cảnh để đổi độ rộng (thời lượng) cho khớp với lời thoại; đoạn lời thoại vừa ghi âm xuất hiện trên lớp âm thanh."><figcaption>Hình 31.5. Đoạn âm thanh ghi âm lời thoại trên ngăn Timeline</figcaption></figure>
+<p>Xem lại đoạn phim tại ngăn <b>Preview</b>, kiểm tra, chỉnh sửa cho tới khi các lời thoại đã khớp với các phân cảnh.</p>
+
+<h3>Bước 2. Bổ sung phụ đề</h3>
+<p>Thực hiện bổ sung phụ đề cho đoạn phim theo kịch bản bằng cách đã học (Bài 30):</p>
+<ol>
+  <li>Trên dải lệnh, chọn <b>Sequence</b>, tiếp theo chọn lệnh <b>Subtitles</b>.</li>
+  <li>Trong hộp thoại Subtitles: đặt con trỏ vào vị trí chỉ thời điểm bắt đầu có phụ đề → gõ nội dung phụ đề (ví dụ "Trưa thứ 7, tại hành lang câu lạc bộ ngoại khoá") → căn chỉnh lại thời gian cho phụ đề khớp với phân cảnh → chọn <b>Add</b> để bổ sung phụ đề.</li>
+  <li>Làm tương tự với các phụ đề khác trong kịch bản. Xong, chọn <b>Apply</b> để đóng hộp thoại và lưu lại các phụ đề vừa tạo.</li>
+</ol>
+
+<h3>Bước 3. Lưu lại dự án và xuất bản phim hoạt hình</h3>
+<p>Lưu lại dự án và xuất bản phim hoạt hình của em: lưu dự án (tệp <b>.vpj</b>) để còn sửa tiếp; nháy <b>Export Video</b>, đặt tên, chọn thư mục lưu và định dạng (chẳng hạn <b>.mp4</b>) rồi nháy <b>Create</b> để có tệp phim xem được trên máy tính, điện thoại.</p>
+
+<div class="chu-y"><ul>
+  <li>Đọc lời thoại mà không nhìn ngăn xem: lời thoại lệch khỏi phân cảnh. Hãy vừa xem phân cảnh vừa đọc, sau đó căn chỉnh độ rộng các phân cảnh trên Timeline cho khớp.</li>
+  <li>Tạo xong phụ đề nhưng quên chọn <b>Apply</b>: phụ đề chưa được lưu vào phim.</li>
+  <li>Chỉ lưu dự án <b>.vpj</b> rồi gửi cho bạn: tệp dự án không phải tệp phim; muốn có phim để chia sẻ phải dùng <b>Export Video</b>.</li>
+</ul></div>
+
+<h2>Luyện tập</h2>
+<p>Chia sẻ đoạn phim của em với bạn bè, cùng lắng nghe các ý kiến góp ý và chỉnh sửa nếu cần để đoạn phim hoàn thiện hơn.</p>
+<details class="goi-y"><summary>Gợi ý phiếu góp ý</summary><ul>
+  <li>Phim có đúng kịch bản không? Các phân cảnh có đủ hình ảnh, lời thoại, phụ đề như đã viết?</li>
+  <li>Lời thoại có khớp với phân cảnh không? Nghe có rõ không?</li>
+  <li>Phụ đề có xuất hiện đúng lúc, đủ thời gian để đọc kịp không?</li>
+  <li>Hiệu ứng chuyển cảnh, nhạc nền có phù hợp với nội dung không?</li>
+</ul></details>
+
+<h2>Vận dụng</h2>
+<p>Tạo mới một bộ phim hoàn chỉnh phục vụ học tập hoặc giải trí với thời lượng <b>dưới 3 phút</b> và đáp ứng những yêu cầu sau:</p>
+<ul>
+  <li><b>Về tư liệu:</b> ảnh, video clip, có nhạc nền góp phần làm bộ phim sinh động, hấp dẫn.</li>
+  <li><b>Về kĩ thuật:</b> có hiệu ứng chuyển cảnh phù hợp, có phụ đề, có thuyết minh hoặc hội thoại giữa các nhân vật.</li>
+</ul>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Viết kịch bản trước (4 cột như Bảng 31.1), cộng thời lượng các phân cảnh để chắc chắn tổng dưới 3 phút (180 giây). Tạo phim bằng Video Wizard, chọn nhạc nền, đặt hiệu ứng chuyển cảnh (nút ✕), ghi âm thuyết minh/hội thoại bằng Record Narration, thêm phụ đề (Sequence → Subtitles), có thể cho nhạc nền nhỏ dần ở cuối (Fade Out), cuối cùng Export Video.</p></details>
+
+<h2>Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kịch bản chi tiết của đoạn phim hoạt hình gồm những cột nào? Kịch bản cần được xây dựng thế nào?</li>
+  <li>Nêu ba việc em cần làm trong Nhiệm vụ 1.</li>
+  <li>Khi tạo phim ở Nhiệm vụ 2, SGK khuyên nên dùng tính năng nào?</li>
+  <li>Mở hộp thoại ghi âm lời thoại bằng lệnh nào?</li>
+  <li>Trong hộp thoại Record Narration, chọn gì để ghi âm tự dừng khi hết đoạn phim? Đặt tên tệp âm thanh ở đâu?</li>
+  <li>Sau khi nháy nút kết thúc ghi âm, đoạn ghi âm được lưu ở đâu, xuất hiện trên ngăn nào?</li>
+  <li>Lời thoại không khớp phân cảnh thì làm thế nào?</li>
+  <li>Nêu ba bước của Nhiệm vụ 3 theo đúng thứ tự.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Phân cảnh, Hình ảnh, Lời thoại/Âm thanh, Phụ đề. Kịch bản phải khả thi, phù hợp với các tính năng sẵn có của phần mềm làm phim đang sử dụng.</li>
+  <li>Suy nghĩ ý tưởng cho đoạn phim; xây dựng kịch bản theo bảng mẫu; chuẩn bị các tư liệu cần thiết theo kịch bản.</li>
+  <li>Video Wizard, chọn một mẫu phim phù hợp; căn chỉnh thời lượng và chọn hiệu ứng giữa các phân cảnh.</li>
+  <li>Dải lệnh Home → Record → Record Narration.</li>
+  <li>Chọn At the end of sequence; gõ tên vào ô Audio filename.</li>
+  <li>Được lưu trong ngăn Tư liệu (trang Audio Files) với tên đã đặt; xuất hiện trên ngăn Timeline ở lớp âm thanh.</li>
+  <li>Tại ngăn Timeline, thay đổi độ rộng các băng hình phân cảnh để căn chỉnh thời lượng cho khớp, rồi xem lại ở ngăn Preview.</li>
+  <li>Ghi âm lời hội thoại → bổ sung phụ đề → lưu dự án và xuất bản phim hoạt hình.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai30.html">← Bài 30. Biên tập phim</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 31 ›</a>
+  <span></span>
+</nav>
+</main>
+</body>
+</html>

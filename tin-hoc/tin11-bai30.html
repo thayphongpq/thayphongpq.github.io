@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 30. Biên tập phim – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 30</small>Biên tập phim</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 143–147.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Sử dụng được một số công cụ cơ bản biên tập phim: chỉnh sửa hình ảnh, âm thanh, tạo phụ đề, tạo các hiệu ứng chuyển cảnh, căn chỉnh thời gian.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Hãy cho biết cảm nghĩ của em sau tiết thực hành ở Bài 29? Em có hài lòng về đoạn phim mình tạo được không? Em có mong muốn tìm hiểu thêm các công cụ để chỉnh sửa cho đoạn phim đó trở nên hấp dẫn hơn không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Đoạn phim tạo nhanh bằng <b>Video Wizard</b> theo mẫu ở Bài 29 đã có đoạn mở đầu, các phân cảnh, nhạc nền và đoạn kết thúc, nhưng còn đơn giản: thời lượng mỗi phân cảnh do phần mềm đặt sẵn, nhạc nền là nhạc đi kèm mẫu, chưa có chữ chú thích... Để phim hấp dẫn hơn, em cần các công cụ <b>biên tập phim</b>: thay ảnh, chỉnh âm thanh, thêm hiệu ứng chuyển cảnh, căn chỉnh thời gian và tạo phụ đề – nội dung của bài này.</p></details></div>
+
+<p><b>Nhắc lại Bài 29.</b> SGK dùng phần mềm làm phim <b>VideoPad</b> (của NCH Software, bản không thương mại). Giao diện gồm: <b>thanh công cụ</b>, <b>ngăn tư liệu</b> (chứa ảnh, video clip, âm thanh đầu vào; có các trang Sequences, Video Files, Audio Files, Images), <b>ngăn xem trước</b>, <b>con trỏ thời điểm</b> và <b>ngăn tiến trình</b>. Ngăn tiến trình có hai chế độ hiển thị: theo <b>Phân cảnh (Storyboard)</b> – chuỗi phân cảnh, con số dưới mỗi phân cảnh là thời lượng; theo <b>Dòng thời gian (Timeline)</b> – các lớp (track) như Video track 1 (lớp băng hình), Audio track 1 (lớp âm thanh). Dự án phim được lưu với phần mở rộng <b>.vpj</b>.</p>
+
+<h2>1. Biên tập phim</h2>
+<p>Để có được những đoạn phim chuyên nghiệp, người dùng có thể sử dụng các công cụ, tính năng biên tập của phần mềm làm phim như sau:</p>
+
+<h3>a) Chỉnh sửa hình ảnh</h3>
+<p>Chỉnh sửa các hình ảnh hay video clip tại các phân đoạn của phim với các thao tác thường dùng bao gồm: <b>bổ sung, thay thế hoặc xoá</b>; căn chỉnh <b>hướng, góc quay</b>; tạo <b>hiệu ứng</b> cho ảnh hoặc video clip. Các thao tác chỉnh sửa này có thể thực hiện bởi các lệnh trong <b>ngăn Tư liệu</b>. Các lệnh này sẽ hiện ra khi ta <b>nháy nút phải chuột</b> vào một tư liệu bất kì như ảnh hoặc video (Hình 30.1).</p>
+
+<h3>b) Chỉnh sửa âm thanh</h3>
+<p>Bên cạnh các tư liệu ảnh hay video clip, âm thanh cũng là một trong những yếu tố góp phần làm nên thành công của đoạn phim. Phần mềm làm phim cho phép đưa các tệp âm thanh vào đoạn phim, <b>ghép nối, thay đổi độ dài, âm lượng</b> và các chỉnh sửa khác (Hình 30.2).</p>
+
+<h3>c) Tạo các hiệu ứng chuyển cảnh</h3>
+<p>Với đoạn phim được tạo ra từ chuỗi các phân cảnh là các tư liệu ảnh hay video đầu vào, việc sử dụng <b>hiệu ứng chuyển cảnh</b> giúp cho đoạn phim <b>mượt mà, hấp dẫn hơn</b>. Vì vậy, tính năng này cũng được các phần mềm làm phim không ngừng sáng tạo và cải tiến (Hình 30.4).</p>
+
+<h3>d) Căn chỉnh thời gian</h3>
+<p>Một trong những yếu tố quan trọng của một đoạn phim là <b>thời lượng của từng phân cảnh</b>. Như ta đã biết, một đoạn phim có thể chứa nhiều lớp băng hình, lớp âm thanh, lớp chữ hay phụ đề khác nhau, việc căn chỉnh thời gian xuất hiện giữa phân cảnh trên các lớp này cần được thực hiện sao cho <b>khớp với kịch bản</b> mà ta mong muốn. Những thao tác này được hỗ trợ thực hiện tại <b>ngăn tiến trình</b> của phần mềm làm phim.</p>
+
+<h3>e) Tạo phụ đề</h3>
+<p>Tạo phụ đề cho phim cũng là một trong những yếu tố giúp cho đoạn phim trở nên chuyên nghiệp, góp phần <b>truyền tải thông tin tốt hơn</b>. Do đó, tính năng tạo, chỉnh sửa, định dạng phụ đề cho phim cũng được một số phần mềm cung cấp và tương đối dễ sử dụng.</p>
+
+<div class="bang"><table>
+  <tr><th>Công cụ biên tập</th><th>Dùng để</th><th>Làm ở đâu trong VideoPad (theo phần Thực hành)</th></tr>
+  <tr><td>Chỉnh sửa hình ảnh</td><td>Bổ sung, thay thế, xoá ảnh/video clip; căn chỉnh hướng, góc quay; tạo hiệu ứng</td><td>Nháy nút phải chuột vào tư liệu trong <b>ngăn Tư liệu</b> (ví dụ <b>Replace File...</b>)</td></tr>
+  <tr><td>Chỉnh sửa âm thanh</td><td>Ghép nối, thay đổi độ dài, âm lượng (ví dụ nhạc nhỏ dần cuối phim)</td><td><b>Ngăn tiến trình</b>, chế độ <b>Timeline</b>, nháy nút phải chuột vào đoạn âm thanh → <b>Fade Out</b></td></tr>
+  <tr><td>Hiệu ứng chuyển cảnh</td><td>Làm phim mượt mà, hấp dẫn khi chuyển giữa các phân cảnh</td><td><b>Ngăn tiến trình</b>, chế độ <b>Storyboard</b>, nút lệnh chuyển cảnh giữa các phân cảnh</td></tr>
+  <tr><td>Căn chỉnh thời gian</td><td>Đặt thời lượng, thời điểm xuất hiện của phân cảnh khớp kịch bản</td><td><b>Ngăn tiến trình</b> (chế độ Storyboard: ô <b>Duration</b>; chế độ Timeline: kéo độ rộng phân cảnh)</td></tr>
+  <tr><td>Tạo phụ đề</td><td>Thêm dòng chữ chú thích, truyền tải thông tin tốt hơn</td><td>Thẻ <b>Sequence</b> → <b>Subtitles</b></td></tr>
+</table></div>
+
+<div class="ghi-nho"><ul>
+  <li>Để đoạn phim trở nên chuyên nghiệp và hấp dẫn, phần mềm làm phim cung cấp các công cụ biên tập cơ bản như <b>chỉnh sửa hình ảnh, âm thanh, tạo các hiệu ứng chuyển cảnh, căn chỉnh thời gian và tạo phụ đề</b>.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Chỉ ra các công cụ cần thiết để thực hiện được một phân cảnh phim với yêu cầu như sau: Tại giây thứ 10 của phim, video clip số 1 sẽ hiện ra, từ giây thứ 12 đến 18, dòng chữ "Video clip này được thực hiện tại Nha Trang, ngày 20/6/2021" hiện ra.</p>
+<p>(1) Công cụ chỉnh sửa âm thanh. &nbsp; (2) Công cụ tạo phụ đề. &nbsp; (3) Công cụ căn chỉnh thời gian.</p>
+<p>A. Cả ba công cụ trên. &nbsp; B. (1) và (2). &nbsp; C. (2) và (3). &nbsp; D. (1) và (3).</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p><b>C. (2) và (3).</b> Cần <b>căn chỉnh thời gian</b> để video clip số 1 hiện ra đúng giây thứ 10 và dòng chữ xuất hiện từ giây 12 đến giây 18; cần <b>tạo phụ đề</b> để có dòng chữ "Video clip này được thực hiện tại Nha Trang, ngày 20/6/2021". Yêu cầu không nhắc gì đến âm thanh nên không cần công cụ chỉnh sửa âm thanh.</p></details>
+
+<h2>2. Thực hành</h2>
+<p><i>Hướng dẫn dùng phần mềm VideoPad như Bài 29. Nếu máy em cài phiên bản khác, vị trí, hình dạng và tên một số nút có thể hơi khác so với hướng dẫn dưới đây.</i></p>
+
+<h3>Nhiệm vụ chung. Biên tập đoạn phim đã thực hiện ở phần thực hành Bài 29</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Khởi động phần mềm <b>VideoPad</b>.</p>
+<p><b>Bước 2:</b> Mở dự án phim đã thực hiện ở phần thực hành Bài 29.</p>
+<p><b>Bước 3:</b> Lưu dự án với tên mới <b>&lt;Tên phim&gt;.&lt;Ngày tạo&gt;.vpj</b>.</p>
+<p><i>(Tiêu đề nhiệm vụ này trong SGK in là "…thực hành Bài 30"; đúng ra là đoạn phim làm ở Bài 29, như Bước 2 ghi.)</i></p>
+
+<h3>Nhiệm vụ 1. Chỉnh sửa ảnh</h3>
+<p>Thay thế một ảnh trong phim bằng ảnh mới, chẳng hạn ảnh cần thay thế là ảnh số 5.</p>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Nháy nút phải chuột vào ảnh 5 tại trang <b>Images</b> của <b>ngăn Tư liệu</b>. Khi bảng lệnh hiện ra (Hình 30.1), chọn lệnh <b>Replace File...</b>.</p>
+<p><b>Bước 2:</b> Chọn đường dẫn tới tệp ảnh mới sẽ dùng để thay thế cho ảnh 5.</p>
+<p>Sau bước này, ảnh mới sẽ được đưa vào ngăn tư liệu, thay thế cho ảnh 5 cũ. Khi đó, <b>phân cảnh sử dụng ảnh 5 cũ trong đoạn phim cũng sẽ thay đổi theo</b>.</p>
+<p><b>Bước 3:</b> Chọn nút <b>Play</b> ▶ trong <b>ngăn xem trước</b> để kiểm tra kết quả thay thế ảnh vừa thực hiện.</p>
+<figure class="hinh"><img src="hinh/tin11-h30-1.svg" width="520" height="470" alt="Cửa sổ Media Bin (ngăn Tư liệu) của VideoPad, các thẻ Sequences, Video Files, Audio Files, Images (đang chọn). Bên trái là các ảnh Ảnh 1.png đến Ảnh 5.png, ảnh 5 được chọn. Bảng lệnh khi nháy nút phải chuột gồm: Place Clip on Sequence, Place on Sequence, Overlay on Sequence at Cursor, Replace File... (được tô sáng, khoanh đỏ), Open File Location, Open File With, Cut, Copy, Delete, Rename, Jump to Clip in Sequence, Effects..., Change Clip Speed..., Reverse Clip, Flip, Rotate Clip, Change Clip Aspect Ratio, Animate with Express Animate, Properties..."><figcaption>Hình 30.1. Bảng các lệnh chỉnh sửa ảnh đang chọn (sơ đồ giản lược)</figcaption></figure>
+<p><b>Lưu ý:</b> Trong <b>ngăn tiến trình</b>, em có thể thay đổi vị trí các phân cảnh bằng cách <b>kéo thả</b>. Hãy thử thực hành để khám phá tính năng này cũng như các tính năng chỉnh sửa ảnh khác trong bảng lệnh ở Hình 30.1 (mở rộng, nghĩa tên lệnh: Delete – xoá, Rename – đổi tên, Rotate Clip – xoay, Flip – lật, Effects... – hiệu ứng).</p>
+
+<h3>Nhiệm vụ 2. Chỉnh sửa âm thanh</h3>
+<p>Tạo hiệu ứng nhỏ dần cho nhạc nền của đoạn phim. Hãy nghe lại nhạc nền trong đoạn phim của em, so sánh với đoạn phim của bạn Nam có nhạc nền nhỏ dần lại ở phía cuối phim trước khi kết thúc. Theo em, việc điều chỉnh âm lượng này có cần thiết không? Vì sao?</p>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Cần thiết. Nếu nhạc nền đang to mà phim hết thì nhạc bị cắt đột ngột, gây cảm giác hụt hẫng. Cho nhạc <b>nhỏ dần</b> ở cuối giúp phim kết thúc nhẹ nhàng, tự nhiên và chuyên nghiệp hơn.</p></details>
+<p><b>Hướng dẫn.</b> Việc điều chỉnh âm lượng của âm thanh cần thực hiện tại <b>ngăn tiến trình</b>, ở chế độ hiển thị theo <b>Dòng thời gian (Timeline)</b>.</p>
+<p><b>Bước 1:</b> Tại ngăn tiến trình, nháy chuột vào hộp chọn <b>Storyboard</b>, trong bảng chọn hiện ra, nháy chọn <b>Timeline</b> để mở chế độ Dòng thời gian trong ngăn tiến trình.</p>
+<p><b>Bước 2:</b> Nháy nút phải chuột vào vị trí bất kì của đoạn âm thanh trong lớp Âm thanh (<b>Audio track</b>), chọn <b>Fade Out</b> trong bảng lệnh hiện ra (Hình 30.2).</p>
+<figure class="hinh"><img src="hinh/tin11-h30-2.svg" width="520" height="380" alt="Phía trên (Bước 1): hộp chọn Storyboard của ngăn tiến trình mở ra hai mục Timeline (được chọn) và Storyboard. Phía dưới (Bước 2): ngăn tiến trình chế độ Timeline với các thẻ Sequence 1, Intro, Outro, các lớp Video Track 2, Video Track 1, Audio Track 1. Nháy nút phải chuột vào đoạn âm thanh trên Audio Track 1, bảng lệnh hiện ra gồm Fade Out (khoanh đỏ), Cross Fade, Fade Entire Clip, Remove All Fades, Speech to Text, Effects..., Apply Last Used Audio Effect, Reverse Clip, Change Clip Speed..., Properties..."><figcaption>Hình 30.2. Bảng lệnh chỉnh sửa âm thanh (kèm hộp chọn chế độ Timeline ở Bước 1)</figcaption></figure>
+<p><b>Bước 3:</b> Hộp thoại <b>Fade Out</b> hiện ra, cho phép thiết lập các thông số để điều chỉnh âm lượng nhỏ dần về cuối phim: nháy chuột chọn <b>From the end of the clip</b>, thiết lập thời lượng của đoạn âm thanh nhỏ dần trong ô <b>Duration (seconds)</b> (ví dụ 2 giây), rồi nháy chọn <b>OK</b> (Hình 30.3).</p>
+<figure class="hinh"><img src="hinh/tin11-h30-3.svg" width="520" height="410" alt="Hộp thoại Fade Out: Audio clip Ukulele-Song.mp3, Cursor position 0:00:07.740. Khung Fade Out Options có bốn lựa chọn: From the end of the clip to the cursor position; From the end of the clip (đang chọn, chú thích 1); From the cursor position; To the cursor position. Ô Duration (seconds) ghi 2.000 (chú thích 2: thiết lập thời lượng âm thanh nhỏ dần). Nút OK (chú thích 3), Cancel, Help. Bên dưới là hình minh hoạ thêm: đoạn âm thanh trên Audio Track 1, đường kẻ biểu thị âm lượng nằm ngang rồi đi xuống trong 2 giây cuối."><figcaption>Hình 30.3. Hộp thoại Fade Out (phần dưới là hình minh hoạ thêm kết quả trên lớp Audio track 1)</figcaption></figure>
+<p>Quan sát hình ảnh minh hoạ đoạn âm thanh trên lớp <b>Audio track 1</b>, ta sẽ thấy, ở vị trí 2 giây cuối cùng, đường kẻ giữa màu xanh (biểu thị âm lượng) có chiều đi xuống. Điều đó có nghĩa là, trong vòng 2 giây cuối, âm lượng nhạc nền sẽ <b>nhỏ dần cho đến hết</b> đoạn phim.</p>
+<div class="chu-y"><ul>
+  <li>Tìm lệnh Fade Out khi ngăn tiến trình đang ở chế độ <b>Storyboard</b>: theo SGK, việc điều chỉnh âm lượng cần thực hiện ở chế độ <b>Timeline</b> (lớp <b>Audio track</b>), nên phải chuyển sang Timeline trước (Bước 1).</li>
+</ul></div>
+
+<h3>Nhiệm vụ 3. Tạo hiệu ứng chuyển cảnh</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Mở chế độ hiển thị <b>Storyboard</b> trên ngăn tiến trình.</p>
+<p><b>Bước 2:</b> Nháy chọn <b>nút lệnh chuyển cảnh</b> (biểu tượng chữ X nhỏ nằm giữa hai phân cảnh) tại phân cảnh muốn thực hiện hiệu ứng chuyển cảnh.</p>
+<p><b>Bước 3:</b> Trong danh sách các hiệu ứng mở ra (Hình 30.4), chọn một hiệu ứng bất kì.</p>
+<p><b>Bước 4:</b> Xem đoạn phim ở <b>ngăn xem trước</b> để theo dõi hiệu ứng chuyển cảnh vừa thiết lập. Có thể thực hiện lại Bước 3 để đổi sang hiệu ứng khác nếu muốn.</p>
+<figure class="hinh"><img src="hinh/tin11-h30-4.svg" width="520" height="400" alt="Danh sách hiệu ứng chuyển cảnh trên nền tối, mỗi hiệu ứng có ảnh nhỏ và tên: No Transition, Random; nhóm Fades: Blur, Cross Fade (đang trỏ chuột, khung vàng), Dissolve, Dissolve Rough, Fade In Right, Fade Out, Fade Out Left, Fade through Black, Fade through Color, Fade through White. Chú thích nổi của Cross Fade: Fade from the current clip, into the following clip."><figcaption>Hình 30.4. Danh sách các hiệu ứng chuyển cảnh (sơ đồ giản lược)</figcaption></figure>
+<p>Ví dụ, chú thích của hiệu ứng <b>Cross Fade</b> là "Fade from the current clip, into the following clip" – phân cảnh hiện tại mờ dần để chuyển sang phân cảnh tiếp theo.</p>
+
+<h3>Nhiệm vụ 4. Căn chỉnh thời gian các phân cảnh trong phim</h3>
+<p><b>Hướng dẫn.</b> Trong đoạn phim của em, phần mềm đã mặc định sẵn thời lượng của mỗi phân cảnh, con số này thể hiện trong ngăn tiến trình ở chế độ <b>Storyboard</b>. Để thay đổi thời lượng, em thực hiện như sau:</p>
+<p><b>Bước 1:</b> Bật chế độ hiển thị dạng <b>Storyboard</b> cho ngăn tiến trình.</p>
+<p><b>Bước 2:</b> Nháy chọn phân cảnh cần căn chỉnh thời gian, giả sử phân cảnh 2. Phân cảnh này sẽ được hiện ra ở <b>ngăn xem trước</b>.</p>
+<p><b>Bước 3:</b> Gõ vào thời lượng mong muốn tại ô <b>Duration</b> trong dãy lệnh ở ngăn xem trước rồi nhấn phím <b>Enter</b>.</p>
+<p><b>Bước 4:</b> Xem lại đoạn phim để theo dõi sự thay đổi thời lượng phân cảnh vừa điều chỉnh. Có thể quay lại Bước 3 để chỉnh lại thời lượng nếu cần.</p>
+<p>Thực hiện tương tự với các phân cảnh khác để đoạn phim có thời lượng như em mong muốn.</p>
+
+<h3>Nhiệm vụ 5. Tạo phụ đề để chú thích cho các ảnh trong đoạn phim</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Mở hộp thoại tạo phụ đề bằng cách: trên dải lệnh, chọn lệnh <b>Sequence</b>, tiếp theo chọn lệnh <b>Subtitles</b> (Hình 30.5).</p>
+<figure class="hinh"><img src="hinh/tin11-h30-5.svg" width="520" height="250" alt="Dải lệnh của VideoPad gồm các thẻ Menu, Home, Clips, Sequence (khoanh đỏ), Effects, Audio, Export, Help, Suite. Thẻ Sequence có các nút New, Delete, Duplicate, Video Effects, Image Effects, Audio Effects, Text Effects, Fade, Transition, Split All Tracks, Delete, Subtitles (khoanh đỏ), Export Video, NCH Suite."><figcaption>Hình 30.5. Thanh công cụ Sequence (sơ đồ giản lược, các nút xếp thành hai hàng)</figcaption></figure>
+<p><b>Bước 2:</b> Khi hộp thoại <b>Subtitles</b> hiện ra, lần lượt thực hiện theo các chỉ dẫn trong Hình 30.6:</p>
+<ol>
+  <li>Đặt con trỏ vào vị trí chỉ thời điểm bắt đầu có phụ đề.</li>
+  <li>Gõ nội dung phụ đề.</li>
+  <li>Căn chỉnh lại thời gian cho từng phụ đề để khớp với phân cảnh (nút <b>Set Start</b>, <b>Set End</b>).</li>
+  <li>Chọn <b>Add</b> để bổ sung phụ đề.</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin11-h30-6.svg" width="520" height="560" alt="Hộp thoại Subtitles - Sequence 1. Hàng nút: Add (số 4), Auto Generate, Load, Save, Delete, Move Up, Move Down, Undo, Redo, Options, Show. Thẻ Text và Format (lệnh định dạng chữ cho phụ đề). Bảng phụ đề có cột Start Time, End Time, Text với hai dòng: 0:00:01.215 đến 0:00:04.215 Ngày thứ 2, đi câu cá; 0:00:17.122 đến 0:00:19.861 Ngày thứ 3, lướt ván. Ô gõ nội dung phụ đề (số 2) ghi Ngày thứ 3, lướt ván. Khung xem trước có dòng phụ đề Ngày thứ 3, lướt ván; dải thời gian từ 0:00:00 đến 0:00:20 có con trỏ màu đỏ (số 1); Cursor 0:00:17.669. Ô thời điểm 0:00:17.122 và 0:00:19.861 với nút Set Start, Set End (số 3). Nút Apply, Cancel."><figcaption>Hình 30.6. Hộp thoại tạo phụ đề cho các phân đoạn chính trong phim (sơ đồ giản lược)</figcaption></figure>
+<p>Trong hộp thoại: thẻ <b>Format</b> là lệnh định dạng chữ cho phụ đề; bảng <b>Start Time – End Time – Text</b> là danh sách các phụ đề và thời điểm xuất hiện, kết thúc của chúng để điều chỉnh cho phù hợp.</p>
+<p>Sau khi đã tạo xong các phụ đề khớp với các phân cảnh, chọn <b>Apply</b> để đóng hộp thoại và lưu lại các phụ đề vừa tạo.</p>
+<p><b>Bước 3:</b> Xem lại toàn bộ đoạn phim để kiểm tra. Thực hiện lại các bước trên để điều chỉnh nếu cần.</p>
+<div class="chu-y"><ul>
+  <li>Gõ phụ đề xong nhưng không chọn <b>Add</b>: phụ đề chưa được bổ sung vào danh sách.</li>
+  <li>Tạo xong phụ đề nhưng không chọn <b>Apply</b>: Apply là lệnh đóng hộp thoại và <b>lưu lại</b> các phụ đề vừa tạo.</li>
+</ul></div>
+<div class="ghi-nho"><ul>
+  <li>Thay ảnh: nháy nút phải chuột vào ảnh ở <b>ngăn Tư liệu</b> → <b>Replace File...</b>; phân cảnh dùng ảnh cũ tự thay đổi theo.</li>
+  <li>Nhạc nhỏ dần cuối phim: ngăn tiến trình chế độ <b>Timeline</b> → nháy nút phải chuột vào đoạn âm thanh → <b>Fade Out</b> → <b>From the end of the clip</b>, đặt <b>Duration</b> → <b>OK</b>.</li>
+  <li>Hiệu ứng chuyển cảnh và thời lượng phân cảnh: ngăn tiến trình chế độ <b>Storyboard</b>.</li>
+  <li>Phụ đề: <b>Sequence</b> → <b>Subtitles</b> → đặt con trỏ, gõ nội dung, căn thời gian, <b>Add</b> → <b>Apply</b>.</li>
+</ul></div>
+
+<h2>3. Luyện tập</h2>
+<p>Hoàn thiện đoạn phim em đã thực hiện ở tiết thực hành với các yêu cầu sau:</p>
+<ol type="a">
+  <li>Số lượng tư liệu đầu vào phù hợp với kịch bản của em.</li>
+  <li>Phim có hiệu ứng chuyển cảnh và thời lượng phù hợp với phụ đề để người xem dễ dàng theo dõi đủ cả kênh hình lẫn kênh chữ.</li>
+  <li>Âm thanh, nhạc nền hay, hấp dẫn, phù hợp với nội dung đoạn phim.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>a) Đối chiếu kịch bản: thiếu tư liệu thì bổ sung, tư liệu không hợp thì thay (<b>Replace File...</b>) hoặc xoá (<b>Delete</b>) trong ngăn Tư liệu.</p>
+<p>b) Đặt hiệu ứng chuyển cảnh ở chế độ Storyboard (Nhiệm vụ 3). Phân cảnh có phụ đề cần đủ dài để người xem kịp đọc hết dòng chữ: chỉnh thời lượng ở ô <b>Duration</b> (Nhiệm vụ 4) và chỉnh Start Time, End Time của phụ đề (Nhiệm vụ 5) cho khớp nhau.</p>
+<p>c) Chọn nhạc hợp nội dung (vui tươi cho phim kì nghỉ...), cho nhạc nhỏ dần ở cuối bằng <b>Fade Out</b> (Nhiệm vụ 2).</p></details>
+
+<h2>4. Vận dụng</h2>
+<p>Khám phá và thực hiện các thao tác sau để đoạn phim của em hấp dẫn hơn:</p>
+<ol type="a">
+  <li>Bổ sung thêm ảnh hoặc video clip.</li>
+  <li>Thay thế nhạc nền bằng bài hát em yêu thích, lưu ý chỉnh sửa để có âm lượng phù hợp và thời lượng bài hát khớp với thời lượng phim.</li>
+  <li>Căn chỉnh thời lượng của mỗi phân cảnh trong chế độ <b>Dòng thời gian</b>, thay vì ở chế độ Storyboard như đã thực hiện ở Nhiệm vụ 4, bằng cách thay đổi độ rộng của các phân cảnh như sau:
+    <p>Đưa con trỏ chuột vào vị trí cuối của một phân cảnh, cho tới khi con trỏ chuột có hình <b>mũi tên hai chiều</b> thì kéo thả chuột <b>sang trái để giảm</b> thời lượng hoặc <b>sang phải để tăng</b> thời lượng, cho tới khi đạt được thời lượng mong muốn thì thả tay.</p>
+    <p>Trong quá trình kéo, có thể quan sát sự thay đổi thời lượng của phân cảnh tại ô <b>Duration</b> xuất hiện ngay bên phải con trỏ chuột (Hình 30.7).</p></li>
+</ol>
+<figure class="hinh"><img src="hinh/tin11-h30-7.svg" width="520" height="230" alt="Một phân cảnh ảnh bãi biển (ô tô và người cầm ván lướt) trên ngăn tiến trình; phần kéo dài thêm bên phải hiện nền caro, khung viền vàng đứt nét; ở cuối phân cảnh là con trỏ mũi tên hai chiều, bên phải có ô nổi Duration: 0:00:02.632. Mũi tên chỉ: kéo sang trái để giảm, sang phải để tăng thời lượng."><figcaption>Hình 30.7. Thời lượng của phân cảnh đang thực hiện thay đổi</figcaption></figure>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>a) Đưa thêm tệp ảnh, video vào ngăn Tư liệu rồi đặt vào đoạn phim trong ngăn tiến trình (mở rộng: có thể kéo thả, hoặc dùng lệnh <b>Place Clip on Sequence</b> trong bảng lệnh ở Hình 30.1).</p>
+<p>b) Đưa tệp bài hát vào lớp âm thanh thay cho nhạc cũ; dùng <b>Fade Out</b> để bài hát nhỏ dần ở cuối, kéo độ dài đoạn âm thanh ở chế độ Timeline cho khớp thời lượng phim.</p>
+<p>c) Làm như hướng dẫn, theo dõi ô <b>Duration</b> để dừng đúng thời lượng muốn đặt.</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kể tên năm công cụ biên tập cơ bản của phần mềm làm phim.</li>
+  <li>Các lệnh chỉnh sửa ảnh (như Replace File...) hiện ra khi nào, ở ngăn nào?</li>
+  <li>Sau khi dùng Replace File... thay ảnh 5 bằng ảnh mới, phân cảnh dùng ảnh 5 trong phim thay đổi thế nào?</li>
+  <li>Muốn nhạc nền nhỏ dần trong 2 giây cuối phim, em làm thế nào?</li>
+  <li>Hiệu ứng chuyển cảnh có tác dụng gì? Được thiết lập ở chế độ hiển thị nào của ngăn tiến trình?</li>
+  <li>Nêu hai cách thay đổi thời lượng của một phân cảnh.</li>
+  <li>Mở hộp thoại tạo phụ đề bằng lệnh nào? Nút Add, Apply và thẻ Format trong hộp thoại đó dùng để làm gì?</li>
+  <li>Tệp dự án phim của VideoPad có phần mở rộng gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Chỉnh sửa hình ảnh, chỉnh sửa âm thanh, tạo hiệu ứng chuyển cảnh, căn chỉnh thời gian, tạo phụ đề.</li>
+  <li>Khi nháy nút phải chuột vào một tư liệu (ảnh, video) trong ngăn Tư liệu.</li>
+  <li>Phân cảnh đó cũng thay đổi theo, dùng ảnh mới.</li>
+  <li>Ở ngăn tiến trình chế độ Timeline, nháy nút phải chuột vào đoạn âm thanh trong lớp Audio track → Fade Out → chọn From the end of the clip, đặt Duration 2 giây → OK.</li>
+  <li>Giúp đoạn phim mượt mà, hấp dẫn hơn. Thiết lập ở chế độ Storyboard (nháy nút lệnh chuyển cảnh giữa các phân cảnh rồi chọn hiệu ứng).</li>
+  <li>Cách 1: chế độ Storyboard, chọn phân cảnh, gõ thời lượng vào ô Duration ở ngăn xem trước rồi nhấn Enter. Cách 2: chế độ Timeline, kéo cuối phân cảnh (con trỏ mũi tên hai chiều) sang trái để giảm, sang phải để tăng.</li>
+  <li>Chọn Sequence → Subtitles. Add: bổ sung phụ đề; Apply: đóng hộp thoại và lưu các phụ đề vừa tạo; Format: định dạng chữ cho phụ đề.</li>
+  <li>.vpj (đặt tên theo cấu trúc &lt;Tên phim&gt;.&lt;Ngày tạo&gt;.vpj).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai29.html">← Bài 29. Khám phá phần mềm làm phim</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 30 ›</a>
+  <a href="tin11-bai31.html">Bài 31. Thực hành tạo phim hoạt hình →</a>
+</nav>
+</main>
+</body>
+</html>

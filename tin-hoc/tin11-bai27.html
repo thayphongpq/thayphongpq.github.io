@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 27. Công cụ vẽ và một số ứng dụng – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 27</small>Công cụ vẽ và một số ứng dụng</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 128–132.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết được khái niệm lớp ảnh.</li>
+  <li>Biết một số công cụ vẽ đơn giản.</li>
+  <li>Thực hiện được một số ứng dụng để tẩy, làm sạch và xoá các vết xước trên ảnh.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Khi chỉnh sửa ảnh em muốn thực hiện những việc gì? Em đã dùng những phần mềm chỉnh sửa ảnh nào?
+<details class="goi-y"><summary>Gợi ý trả lời (tham khảo, SGK không có đáp án)</summary><p>Những việc thường làm: xoay, cắt, phóng to, thu nhỏ, đổi kích thước và độ phân giải (Bài 25); chỉnh màu sắc, độ sáng, chọn một vùng ảnh để xử lí riêng (Bài 26); xoá chi tiết thừa (dây điện, vết xước, mụn...), thay nền trời, vẽ thêm chi tiết (bài này). Phần mềm: <b>GIMP</b> (miễn phí, nguồn mở), Adobe Photoshop, các ứng dụng sửa ảnh trên điện thoại...</p></details></div>
+
+<h2>1. Giới thiệu về lớp ảnh</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Nền xanh để làm gì?</b> Khi làm phim, các cảnh quay thường diễn ra như Hình 27.1. Em có biết nền màu xanh để làm gì không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Nền một màu xanh, khác hẳn màu của nhân vật, giúp phần mềm dễ dàng <b>chọn và xoá phần nền</b>, chỉ giữ lại nhân vật trên một <b>lớp</b> riêng. Sau đó đặt lớp nhân vật lên trên một lớp nền khác (cảnh thật, cảnh kĩ xảo) để ghép thành cảnh phim. (Kĩ thuật này thường gọi là "phông xanh" – phần mở rộng, SGK không nêu tên.)</p></details></div>
+<figure class="hinh"><img src="hinh/tin11-h27-1.svg" width="520" height="260" alt="Hai con thú bông, một chú gấu vàng mặc áo đỏ và một chú mèo vằn xám, đặt trước tấm phông nền một màu xanh lá, khác hẳn màu của nhân vật."><figcaption>Hình 27.1. Ảnh với nền xanh (hình vẽ mô phỏng)</figcaption></figure>
+
+<p><b>Lớp ảnh</b> (<b>Layer</b>) đóng vai trò quan trọng trong chỉnh sửa ảnh, giúp xử lí các phần riêng biệt của bức ảnh mà không làm ảnh hưởng đến các phần khác và dễ dàng sử dụng lại từng phần nhỏ trong ảnh.</p>
+<p>Khái niệm về lớp ảnh tương tự như trong <b>Inkscape</b> (đã học ở Tin học 10), nghĩa là mỗi lớp ảnh sẽ chứa một số đối tượng hình ảnh, <b>thứ tự sắp xếp</b> của các lớp và <b>độ trong suốt</b> của mỗi lớp sẽ ảnh hưởng đến hình ảnh tổng thể của tệp ảnh. Các thao tác quản lí các lớp ảnh được tìm thấy trong hộp thoại <b>Layer</b> ở góc dưới bên phải màn hình của GIMP.</p>
+<figure class="hinh"><img src="hinh/tin11-h27-2.svg" width="520" height="280" alt="Hộp Layer của GIMP: các thẻ Layers, Channels, Paths; Mode Normal; Opacity 100.0 là độ trong suốt của lớp; dòng Lock; danh sách lớp từ trên xuống: LSC có hình con mắt, SK có hình con mắt và đang được chọn (lớp đang chỉnh sửa), Org không có hình con mắt. Mũi tên đỏ đi từ dưới lên chỉ thứ tự hiển thị các lớp."><figcaption>Hình 27.2. Hộp Layer</figcaption></figure>
+<p>Có thể <b>thêm mới, xoá</b> hay <b>thay đổi thứ tự</b> các lớp ảnh. Các lớp ảnh được sắp theo thứ tự hiển thị <b>từ dưới lên trên</b>. Có hay không <b>hình con mắt</b> bên cạnh biểu tượng và tên lớp cho biết lớp được <b>hiển thị hay ẩn</b>. Chọn một lớp để xử lí riêng (chỉnh sửa hay vẽ thêm). Có thể thay đổi thứ tự lớp bằng cách <b>kéo thả</b> lên trên hoặc xuống dưới.</p>
+<div class="ghi-nho"><ul>
+  <li>Mỗi lớp ảnh chứa một số đối tượng của ảnh để có thể xử lí riêng. Thứ tự sắp xếp của các lớp quyết định ảnh sản phẩm.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Trong Hình 27.2, lớp nào được hiển thị, lớp nào không?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Lớp <b>LSC</b> và lớp <b>SK</b> có hình con mắt nên <b>được hiển thị</b>. Lớp <b>Org</b> không có hình con mắt nên <b>bị ẩn</b> (không hiển thị). Lớp SK đang được chọn để chỉnh sửa.</p></details>
+
+<h2>2. Giới thiệu một số công cụ vẽ</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Chỉnh sửa ảnh thời xưa.</b> Hình 27.3 trong SGK là một bức ảnh nổi tiếng của nhiếp ảnh gia Kusakabe Kimbei được chụp từ những năm 1870 (ảnh "Người đàn bà cầm ô dưới mưa": một phụ nữ mặc kimono, cầm ô giấy, mưa gió; ảnh nghệ thuật nên trang này không vẽ lại, em xem trong SGK. Có thể xem thêm các ảnh của Kusakabe Kimbei tại <a href="https://commons.wikimedia.org/wiki/Category:Kusakabe_Kimbei" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>; trang của bảo tàng Met về ảnh này hiện không còn mở được). Em có thể xác định được tác giả đã phải vẽ thêm những gì để thu được tấm hình này không?
+<details class="goi-y"><summary>Gợi ý trả lời (tham khảo, SGK không có đáp án)</summary><p>Những năm 1870, máy ảnh chỉ chụp được ảnh <b>đen trắng</b> và thường chụp trong phòng. Vì vậy tác giả phải <b>tô màu bằng tay</b> cho áo, ô, da người... và <b>vẽ thêm các vệt mưa</b> (có thể cả gió làm bay vạt áo) để bức ảnh giống cảnh đi dưới mưa thật. Ngày nay, các việc "vẽ thêm" như thế được làm bằng các <b>công cụ vẽ</b> của phần mềm chỉnh sửa ảnh.</p></details></div>
+
+<p>Vẽ thêm vào ảnh gốc là một phần của việc chỉnh sửa ảnh. Các công cụ vẽ trong GIMP được cung cấp trong bảng chọn <b>Tools → Paint Tools</b>. Công cụ vẽ gồm <b>ba nhóm chính</b>:</p>
+<ul>
+  <li><b>vẽ thêm</b> (ví dụ như <b>Paint Brush</b>, <b>Bucket Fill</b>, <b>Gradient</b>),</li>
+  <li><b>tẩy</b> (<b>Eraser</b>),</li>
+  <li><b>vẽ bằng vùng chọn</b> (ví dụ như <b>Clone</b> và <b>Healing</b>) (Bảng 27.1).</li>
+</ul>
+<p>Để dùng một công cụ nào đó em nháy chuột vào biểu tượng tương ứng trong hộp công cụ hoặc nhấn tổ hợp phím tắt tương ứng.</p>
+<p>Các công cụ <b>Clone</b> và <b>Healing</b> thường dùng để <b>sửa nhược điểm</b> trên ảnh hay <b>lấp đầy</b> một vùng ảnh đã cắt.</p>
+
+<p><b>Bảng 27.1. Một số công cụ vẽ thường dùng</b></p>
+<div class="bang"><table>
+  <tr><th>Công cụ</th><th>Chức năng</th><th>Lưu ý</th></tr>
+  <tr><td><b>Paint Brush</b> (cọ vẽ)</td><td>Vẽ thêm cho lớp đang chọn.</td><td>Chọn kiểu cọ vẽ trong hộp thoại <b>Brushes</b> bên phải màn hình.</td></tr>
+  <tr><td><b>Bucket Fill</b> (thùng sơn)</td><td>Tô màu vùng chọn.</td><td>Mặc định là dùng <b>màu nổi</b> và tô màu cả vùng chọn. Có thể thay đổi trong mục <b>Fill Type</b> và <b>Affected Area</b> (SGK in thiếu chữ, chỉ ghi "Affected").</td></tr>
+  <tr><td><b>Gradient</b> (màu chuyển)</td><td>Tô màu chuyển sắc vùng chọn.</td><td>Mặc định chuyển từ <b>màu nổi sang màu nền</b> tuy nhiên có thể thay đổi trong hộp tuỳ chọn.</td></tr>
+  <tr><td><b>Eraser</b> (cục tẩy)</td><td>Xoá điểm ảnh trên lớp đang chọn hoặc một vùng chọn.</td><td>Nếu lớp đang chọn <b>không có kênh alpha</b> thì điểm ảnh được xoá sẽ có <b>màu nền</b>. Ngược lại, nếu lớp <b>có kênh alpha</b> thì điểm ảnh <b>trong suốt</b>, hiển thị bởi lưới ô vuông xám – đen.</td></tr>
+  <tr><td><b>Clone</b> (con dấu)</td><td>Vẽ bằng cách sao chép <b>chính xác</b> một vùng chọn.</td><td>Chọn độ nhoè và kích thước nét vẽ trong hộp tuỳ chọn.</td></tr>
+  <tr><td><b>Healing</b> (miếng băng dán)</td><td>Vẽ bằng cách sao chép một vùng chọn.</td><td>Tương tự như Clone nhưng công cụ này <b>kết hợp</b> giữa điểm ảnh ở vùng chọn và điểm ảnh cần vẽ (chỉnh sửa).</td></tr>
+</table></div>
+<div class="ghi-nho"><ul>
+  <li>Các công cụ vẽ là phương tiện để chúng ta vẽ thêm chi tiết hoặc loại bỏ các nhược điểm trên ảnh.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Nêu sự khác nhau giữa hai công cụ Clone và Healing.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Cả hai đều vẽ bằng cách sao chép điểm ảnh từ một vùng nguồn sang chỗ cần sửa.</p>
+<ul>
+  <li><b>Clone</b> sao chép <b>chính xác</b> điểm ảnh của vùng nguồn sang chỗ vẽ.</li>
+  <li><b>Healing</b> <b>kết hợp</b> điểm ảnh của vùng nguồn với điểm ảnh tại chỗ cần sửa, nên chỗ sửa hoà vào xung quanh. Nhưng nếu chỗ sửa sát một vùng khác màu (ví dụ lá cây sát nền trời) thì Healing sẽ làm <b>lem màu, nhoè viền</b>; khi đó nên dùng Clone.</li>
+</ul></details>
+
+<h2>3. Thiết lập màu sắc</h2>
+<div class="hoat-dong"><b>Hoạt động 3. Màu sắc.</b> Khi viết trên bảng, các thầy cô sử dụng phấn màu trắng, còn khi viết trong vở học sinh thường dùng mực màu gì? Tại sao không dùng bút mực trắng?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Viết vở thường dùng mực <b>xanh, đen</b> (hoặc tím). Không dùng mực trắng vì giấy vở màu trắng: nét chữ trùng màu với nền thì không nhìn thấy. Bảng màu tối nên dùng phấn trắng. Trong phần mềm vẽ cũng vậy: màu dùng để vẽ (<b>màu nổi</b>) phải khác với màu của "tờ giấy" (<b>màu nền</b>).</p></details></div>
+
+<p>Ngoài ba kênh màu cơ bản <b>R, G</b> và <b>B</b>, giá trị màu sắc của các điểm ảnh còn có một kênh nữa là <b>kênh alpha</b>.</p>
+<ul>
+  <li>Khi lớp ảnh <b>có kênh alpha</b>, trên lớp có thể có những điểm ảnh <b>trong suốt</b>, giống như khi ta nhìn qua tấm kính.</li>
+  <li>Khi <b>không có kênh alpha</b>, lớp ảnh giống như <b>tờ giấy</b>, không thể nhìn thấy các hình ảnh ở dưới.</li>
+  <li>Mặc định là chỉ có <b>lớp dưới cùng</b> không có kênh alpha.</li>
+  <li>Thêm kênh alpha vào một lớp: nháy nút phải chuột vào lớp và chọn <b>Add Alpha Channel</b>; chọn <b>Remove Alpha Channel</b> để xoá kênh alpha. (SGK trang 130 in "Chanel" là lỗi chính tả, đúng là "Channel".)</li>
+</ul>
+<p>GIMP phân biệt <b>màu nổi</b> (<b>Foreground</b>) và <b>màu nền</b> (<b>Background</b>): màu nổi là màu của các đối tượng được vẽ khi sử dụng các công cụ như cọ vẽ, bút chì,... màu nền được coi là <b>màu của giấy vẽ</b>. Khi dùng công cụ tẩy <b>Eraser</b> (SGK trang 130 in "Erase", tên công cụ đúng là Eraser như Bảng 27.1) để xoá tại một điểm ảnh, nếu lớp không có kênh alpha thì điểm ảnh đó sẽ có <b>màu nền</b>, còn nếu có kênh alpha thì điểm ảnh đó sẽ <b>không có màu</b> và ta có thể nhìn thấy hình ảnh ở lớp dưới tại vị trí được xoá (Hình 27.4).</p>
+<figure class="hinh"><img src="hinh/tin11-h27-4.svg" width="520" height="250" alt="Bên trái là hai ô màu của GIMP: ô trên là màu vẽ (màu nổi) màu hồng, ô dưới là màu nền xanh nhạt. Giữa: một lớp màu hồng có kênh alpha, chỗ bị xoá hiện lưới ô vuông xám – đen, tức là trong suốt. Phải: một lớp màu hồng không có kênh alpha, chỗ bị xoá có màu nền xanh nhạt."><figcaption>Hình 27.4. Kết quả khi xoá trên lớp có/không có kênh alpha</figcaption></figure>
+<p>Để chọn màu cho màu nổi/màu nền, ta nháy chuột vào <b>ô tương ứng</b>. Trong hộp thoại chọn màu, chọn dải màu trước rồi nháy chuột vào màu muốn chọn. Có thể sử dụng công cụ <b>Color Picker</b> (hình ống hút) để <b>lấy màu từ một điểm ảnh</b>.</p>
+<div class="ghi-nho"><ul>
+  <li>Màu nổi là màu dùng cho các công cụ vẽ, màu nền được coi là màu giấy vẽ.</li>
+</ul></div>
+<div class="bang"><table>
+  <tr><th>Thao tác xoá (Eraser, Edit → Clear)</th><th>Lớp có kênh alpha</th><th>Lớp không có kênh alpha</th></tr>
+  <tr><td>Chỗ bị xoá trở thành</td><td>trong suốt (lưới ô vuông xám – đen), nhìn thấy lớp bên dưới</td><td>màu nền, như tờ giấy, không nhìn thấy lớp bên dưới</td></tr>
+</table></div>
+
+<p><b>Câu hỏi.</b> Có ba lớp ảnh theo thứ tự từ dưới lên là 1, 2 và 3. Lớp 1 có một bông hoa, lớp 2 có một quả táo và lớp 3 có một chiếc bàn. Biết chỉ có lớp 2 có kênh alpha và độ mờ (Opacity) của cả 3 lớp là 100. Hỏi khi hiển thị cả ba lớp em thấy hình gì?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Các lớp hiển thị từ dưới lên nên lớp 3 nằm <b>trên cùng</b>. Lớp 3 <b>không có kênh alpha</b> (giống tờ giấy, không có chỗ trong suốt) và Opacity 100 (không trong suốt) nên nó <b>che kín</b> các lớp bên dưới. Em chỉ thấy <b>chiếc bàn</b> (của lớp 3), không thấy quả táo và bông hoa.</p></details>
+
+<h2>4. Thực hành</h2>
+<p><i>Hướng dẫn trong SGK dùng GIMP 2.10.24 (như Bài 25). Nếu máy em cài phiên bản khác, hình biểu tượng có thể hơi khác nhưng tên công cụ, tên lệnh vẫn như dưới đây.</i></p>
+
+<h3>Nhiệm vụ 1. Xoá đoạn chi tiết thừa bằng công cụ Clone và Healing</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>a) Xoá hình dây điện trên ảnh</b> (Hình 27.5):</p>
+<p><b>Bước 1:</b> Chọn công cụ <b>Healing</b> (hình miếng băng dán) rồi chọn loại cọ và độ lớn của cọ vẽ (sử dụng <b>cọ đầu tròn, độ lớn 300</b>).</p>
+<p><b>Bước 2:</b> Đưa con trỏ chuột lên vùng trời màu xanh, <b>nhấn giữ phím Ctrl và nháy chuột</b> để chọn chỗ sao chép (<b>vùng nguồn</b>) (Hình 27.6).</p>
+<p><b>Bước 3:</b> Nhấn giữ và di chuyển chuột vào vùng dây điện để sao chép điểm ảnh ở vùng nguồn vào <b>vùng chỉnh sửa</b> để xoá hình dây điện.</p>
+<figure class="hinh"><img src="hinh/tin11-h27-5.svg" width="520" height="300" alt="Ảnh dọc có trời xanh, cây thông cao bên phải, dãy nhà phố phía dưới. Vòng đỏ ở mép trên đánh dấu đoạn dây điện vắt ngang trời, cần xoá bằng Healing; vòng đỏ nhỏ cạnh ngọn cây thông đánh dấu vạch đen sát lá cây, cần xoá bằng Clone với cọ nhỏ."><figcaption>Hình 27.5. Ảnh cần sửa ban đầu (hình vẽ mô phỏng)</figcaption></figure>
+<figure class="hinh"><img src="hinh/tin11-h27-6.svg" width="520" height="230" alt="Nền trời xanh có hai đường dây điện chéo. Vòng tròn nét chấm bên trái là vùng nguồn, chọn bằng cách giữ Ctrl và nháy chuột. Vòng tròn nét chấm bên phải đè lên dây điện là vùng chỉnh sửa; kéo chuột qua đây để điểm ảnh của vùng nguồn được sao sang, xoá dây điện."><figcaption>Hình 27.6. Xoá dây điện bằng công cụ Healing</figcaption></figure>
+<p><b>b) Xoá gạch đen:</b> Sử dụng công cụ <b>Clone</b> (hình con dấu) và làm tương tự công cụ Healing.</p>
+<p><b>Lưu ý:</b> Với phần ảnh sát với lá cây, cần <b>giảm độ lớn của cọ (10)</b> để không làm ảnh hưởng đến phần lá cây.</p>
+<p>Trong phần ảnh này, ta muốn nền trời phía sau xanh hoàn toàn. Khác biệt hoàn toàn so với phần ảnh bên cạnh nên <b>không thể dùng công cụ Healing</b> vì công cụ này kết hợp với mẫu tại điểm vẽ nên sẽ tạo ra hiện tượng <b>lem màu</b> do ảnh hưởng của phần lá cây tại điểm giao (xem Hình 27.7b; SGK ghi "Hình 27.7a").</p>
+<figure class="hinh"><img src="hinh/tin11-h27-7.svg" width="520" height="220" alt="a) Ảnh ban đầu: trời xanh, lá cây ở góc trái, vạch đen nằm ngang chạm vào lá. b) Dùng Healing: vạch đen mất nhưng chỗ sát lá có vệt tối lem, viền bị nhoè. c) Dùng Clone: trời xanh sạch, lá cây giữ nguyên."><figcaption>Hình 27.7. So sánh kết quả tẩy vạch đen bằng Healing và Clone</figcaption></figure>
+<div class="chu-y"><ul>
+  <li>Chưa nhấn giữ <b>Ctrl</b> và nháy chuột để chọn vùng nguồn đã tô: Clone và Healing chưa biết sao chép điểm ảnh từ đâu.</li>
+  <li>Dùng Healing ở chỗ sát vùng khác màu (lá cây, mép tóc...): bị lem màu. Ở đó dùng <b>Clone</b> với cọ nhỏ.</li>
+</ul></div>
+
+<h3>Nhiệm vụ 2. Thay nền trời trong ảnh cánh đồng hoa</h3>
+<p>Thay phần nền trời trong hình cánh đồng hoa (Hình 27.8) bằng một lớp màu chuyển đơn giản mô phỏng trời trong xanh.</p>
+<p><b>Hướng dẫn.</b></p>
+<p><b>a) Tách phần phong cảnh</b></p>
+<p><b>Bước 1:</b> Sau khi mở tệp ảnh chỉ có một lớp duy nhất chứa ảnh cánh đồng hoa. Nháy nút phải chuột vào tên lớp trong hộp thoại <b>Layer</b> và chọn <b>Duplicate layer</b>. Sửa tên lớp mới thành <b>phong_canh</b>. Sửa trên bản sao phong_canh để không ảnh hưởng đến ảnh gốc.</p>
+<p><b>Bước 2:</b> Nháy nút phải chuột vào lớp phong_canh và chọn <b>Add Alpha Channel</b>.</p>
+<p><b>Bước 3:</b> Sử dụng <b>công cụ chọn tự do</b> (đã học ở Bài 26) để chọn phần bầu trời.</p>
+<p><b>Lưu ý:</b> Nên phóng to ảnh để dễ thực hiện; để đơn giản, nên cắt cả phần cây phía trên.</p>
+<p><b>Bước 4:</b> Nháy nút phải chuột vào vùng vừa chọn, chọn <b>Edit → Clear</b> (Hình 27.9). Phần lưới ô vuông xám – đen là phần trong suốt, có thể nhìn thấy lớp bên dưới.</p>
+<p><b>Bước 5:</b> Chỉnh lại cây: Sử dụng công cụ <b>Eraser</b> để tẩy các phần còn sót lại hoặc dùng cọ vẽ để thêm viền cây cho đẹp. Có thể chỉnh màu sắc của cây bằng các công cụ đã học trong Bài 26.</p>
+<figure class="hinh"><img src="hinh/tin11-h27-8.svg" width="520" height="230" alt="Bên trái: ảnh gốc cánh đồng hoa, hoa đỏ hồng phía trước, dải hoa tím phía sau, hàng cây xa và bầu trời trắng xám. Bên phải: lớp phong_canh sau khi chọn bầu trời và dùng Edit, Clear: phần trời thay bằng lưới ô vuông xám – đen, tức là trong suốt."><figcaption>Hình 27.8. Cánh đồng hoa nền trời xám (trái) và Hình 27.9. Ảnh sau khi cắt phần nền trời (phải)</figcaption></figure>
+
+<p><b>b) Vẽ nền trời</b> (giữ đúng cách đánh số của SGK: phần này bắt đầu lại từ "Bước 5", nên có hai Bước 5; câu Luyện tập 1 nói "các bước từ 5 đến 9" là các bước của phần vẽ nền trời này)</p>
+<p><b>Bước 5:</b> Nháy nút phải chuột vào lớp dưới cùng (ảnh gốc) và chọn <b>New Layer</b>, nhập tên lớp mới là <b>bau_troi</b> trong ô <b>Layer Name</b>. Lớp bau_troi mới tạo sẽ nằm <b>dưới</b> lớp phong_canh.</p>
+<p>Để tiện thao tác với lớp này, ta <b>tắt hiển thị</b> của tất cả các lớp còn lại (nháy chuột vào hình con mắt bên cạnh mỗi lớp).</p>
+<p><b>Bước 6:</b> Chọn màu nổi và màu nền là hai tông màu của màu xanh lam (các màu có giá trị <b>4b9dde</b> và <b>c1e6fb</b>, nhập vào ô <b>HTML notation</b> trong hộp thoại chọn màu).</p>
+<p><b>Bước 7:</b> Chọn công cụ màu chuyển <b>Gradient</b> trong hộp công cụ.</p>
+<p><b>Bước 8:</b> Chọn kiểu chuyển <b>FG to BG (RGB)</b> (từ màu nổi sang màu nền) trong hộp thoại <b>Gradient</b>. (SGK in "FB to GB (RGB)"; trong GIMP tên kiểu chuyển này là "FG to BG (RGB)".)</p>
+<p><b>Bước 9:</b> Nháy chuột vào điểm sát phía trên cùng của ảnh, kéo thả chuột theo phương <b>thẳng đứng</b> xuống phía dưới để đổ màu cho lớp (Hình 27.10).</p>
+<p>Để xem ảnh tổng thể, em <b>hiển thị lại lớp phong_canh</b> (Hình 27.11).</p>
+<figure class="hinh"><img src="hinh/tin11-h27-10.svg" width="520" height="230" alt="Bên trái: lớp bau_troi được đổ màu chuyển sắc bằng công cụ Gradient, kéo chuột thẳng đứng từ trên xuống, màu xanh lam đậm 4b9dde ở trên chuyển dần sang xanh nhạt c1e6fb ở dưới. Bên phải: khi hiện lại lớp phong_canh, cánh đồng hoa có bầu trời xanh chuyển sắc."><figcaption>Hình 27.10. Đổ màu chuyển sắc cho lớp nền trời (trái) và Hình 27.11. Ảnh sau khi sửa nền trời (phải)</figcaption></figure>
+<p>Các lớp sau khi làm xong (thứ tự hiển thị từ dưới lên):</p>
+<div class="bang"><table>
+  <tr><th>Vị trí</th><th>Lớp</th><th>Nội dung</th></tr>
+  <tr><td>Trên cùng</td><td>phong_canh</td><td>cánh đồng hoa, phần trời đã xoá thành trong suốt (có kênh alpha)</td></tr>
+  <tr><td>Giữa</td><td>bau_troi</td><td>màu chuyển xanh lam, lộ ra qua phần trong suốt của phong_canh</td></tr>
+  <tr><td>Dưới cùng</td><td>ảnh gốc</td><td>giữ nguyên, không bị sửa</td></tr>
+</table></div>
+<div class="chu-y"><ul>
+  <li>Quên <b>Add Alpha Channel</b> cho lớp phong_canh: Edit → Clear sẽ tô vùng trời bằng <b>màu nền</b> chứ không làm trong suốt.</li>
+  <li>Đặt lớp bau_troi <b>trên</b> lớp phong_canh: lớp trời che mất cánh đồng hoa. Kéo thả để lớp bau_troi nằm dưới.</li>
+</ul></div>
+
+<h2>5. Luyện tập</h2>
+<ol>
+  <li>Trong Nhiệm vụ 2, nếu thực hiện các bước từ 5 đến 9 (phần vẽ nền trời) trước thì khi hiển thị cả ba lớp ta thu được ảnh như thế nào?</li>
+  <li>Giả sử màu nổi và màu nền đang có giá trị theo hệ RGB là (100, 125, 125) và (225, 225, 0). Nếu ta thực hiện bước 3 và 4 trên lớp ảnh ban đầu (ảnh gốc sau khi mở) thì hình ảnh mới của lớp như thế nào?</li>
+  <li>Nếu ta cần sử dụng công cụ Clone trên một vùng ảnh hình chữ nhật thì theo em ta nên dùng đầu cọ nào?</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý đáp án (SGK không in đáp án; câu 1 và 3 là gợi ý tham khảo)</summary>
+<p>1. <i>Gợi ý:</i> Điều quan trọng là <b>thứ tự các lớp</b>. Trong GIMP, lớp mới (New Layer) hay lớp bản sao (Duplicate layer) được đặt <b>ngay trên</b> lớp đang chọn. Nếu làm Bước 5–9 (vẽ nền trời) trước, lúc đó mới chỉ có ảnh gốc nên lớp bau_troi nằm trên ảnh gốc; sau đó nhân bản ảnh gốc thì lớp phong_canh lại nằm <b>giữa</b> ảnh gốc và bau_troi. Lớp bau_troi (đã đổ màu, không có chỗ trong suốt) ở <b>trên cùng</b> sẽ che kín các lớp dưới: hiển thị cả ba lớp ta chỉ thấy <b>một mảng màu chuyển xanh lam</b>, không thấy cánh đồng hoa. Muốn có ảnh đúng phải kéo thả lớp bau_troi xuống dưới lớp phong_canh.</p>
+<p>2. Lớp ảnh ban đầu là lớp dưới cùng nên mặc định <b>không có kênh alpha</b>. Khi chọn bầu trời và dùng Edit → Clear, vùng trời không trở thành trong suốt mà được tô bằng <b>màu nền</b> (225, 225, 0) – <b>màu vàng</b>. Ảnh mới: cánh đồng hoa giữ nguyên, bầu trời màu vàng.</p>
+<p>3. <i>Gợi ý:</i> Nên dùng <b>đầu cọ hình vuông</b> (chọn trong hộp Brushes), mép rõ, không nhoè, để nét sao chép bám đúng các cạnh thẳng của vùng hình chữ nhật. Cọ tròn sẽ để lại góc bo tròn, mép không thẳng.</p></details>
+
+<h2>6. Vận dụng</h2>
+<p>Lấy một ảnh chụp chân dung có nhược điểm như nám, mụn,... Thực hiện việc xoá các vết này bằng công cụ Clone và Healing. So sánh kết quả khi chỉ dùng một trong hai loại.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Trước khi sửa, dùng <b>Duplicate layer</b> để giữ ảnh gốc. Chọn cọ nhỏ vừa bằng vết mụn. Giữ <b>Ctrl</b> và nháy vào vùng da sạch gần đó (vùng nguồn) rồi tô lên vết. Thường thấy: trên vùng da rộng, đồng màu thì <b>Healing</b> cho kết quả tự nhiên hơn vì điểm ảnh được kết hợp, hoà màu với xung quanh; ở sát mép mắt, tóc, môi (vùng khác màu) thì <b>Clone</b> với cọ nhỏ tốt hơn vì Healing dễ làm lem màu. Ẩn/hiện lớp (hình con mắt) để so sánh với ảnh gốc.</p></details>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Lớp ảnh (Layer) giúp gì trong chỉnh sửa ảnh? Các lớp được hiển thị theo thứ tự nào?</li>
+  <li>Làm sao biết một lớp đang được hiển thị hay bị ẩn? Đổi thứ tự lớp bằng cách nào?</li>
+  <li>Các công cụ vẽ trong GIMP nằm ở bảng chọn nào? Kể ba nhóm công cụ vẽ và ví dụ.</li>
+  <li>Bucket Fill và Gradient mặc định dùng màu nào để tô?</li>
+  <li>Kênh alpha là gì? Lớp nào mặc định không có kênh alpha? Thêm kênh alpha bằng cách nào?</li>
+  <li>Xoá bằng Eraser trên lớp có và không có kênh alpha cho kết quả khác nhau thế nào?</li>
+  <li>Màu nổi và màu nền khác nhau thế nào? Công cụ nào lấy màu từ một điểm ảnh?</li>
+  <li>Khi dùng Clone hoặc Healing, chọn vùng nguồn bằng cách nào? Khi nào không nên dùng Healing?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Giúp xử lí riêng từng phần của ảnh mà không ảnh hưởng phần khác, dễ dùng lại từng phần. Các lớp hiển thị theo thứ tự từ dưới lên trên.</li>
+  <li>Có hình con mắt bên cạnh tên lớp là lớp được hiển thị, không có là bị ẩn. Đổi thứ tự bằng cách kéo thả lớp lên trên hoặc xuống dưới trong hộp Layer.</li>
+  <li>Tools → Paint Tools. Vẽ thêm (Paint Brush, Bucket Fill, Gradient); tẩy (Eraser); vẽ bằng vùng chọn (Clone, Healing).</li>
+  <li>Bucket Fill mặc định dùng màu nổi, tô cả vùng chọn. Gradient mặc định chuyển từ màu nổi sang màu nền.</li>
+  <li>Kênh alpha là kênh thứ tư (ngoài R, G, B) cho phép điểm ảnh trong suốt. Mặc định chỉ lớp dưới cùng không có kênh alpha. Nháy nút phải chuột vào lớp, chọn Add Alpha Channel.</li>
+  <li>Có kênh alpha: chỗ xoá trong suốt (lưới ô vuông xám – đen), thấy lớp dưới. Không có kênh alpha: chỗ xoá có màu nền.</li>
+  <li>Màu nổi (Foreground) là màu dùng cho các công cụ vẽ; màu nền (Background) được coi là màu giấy vẽ. Công cụ Color Picker.</li>
+  <li>Nhấn giữ Ctrl và nháy chuột vào vùng nguồn. Không nên dùng Healing ở chỗ sát vùng khác màu hẳn (ví dụ lá cây sát nền trời) vì bị lem màu, nhoè viền.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai26.html">← Bài 26. Công cụ tinh chỉnh màu sắc và công cụ chọn</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 27 ›</a>
+  <a href="tin11-bai28.html">Bài 28. Tạo ảnh động →</a>
+</nav>
+</main>
+</body>
+</html>
