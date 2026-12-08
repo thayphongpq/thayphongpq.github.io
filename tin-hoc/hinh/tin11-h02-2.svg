@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 306" width="520" height="306" font-family="Segoe UI, Arial, sans-serif">
+  <title>Màn hình nền của Ubuntu: thanh trạng thái (Status bar) ở trên cùng, cửa sổ ứng dụng LibreOffice Writer, danh mục ứng dụng ở cuối thanh biểu tượng bên trái</title>
+  <defs><linearGradient id="nen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e95420"/><stop offset="1" stop-color="#5e2750"/></linearGradient></defs>
+  <rect width="520" height="306" fill="#fbf8f1"/>
+  <rect x="110" y="10" width="300" height="230" fill="url(#nen)" stroke="#5b6877"/>
+  <!-- thanh trên -->
+  <rect x="110" y="10" width="300" height="18" fill="#1d1d1d"/>
+  <text x="116" y="23" font-size="13" fill="#ffffff">Activities</text>
+  <text x="250" y="23" font-size="13" fill="#ffffff" text-anchor="middle">Sep 26 15:04</text>
+  <g fill="#ffffff"><rect x="364" y="18" width="3" height="4"/><rect x="369" y="15" width="3" height="7"/><path d="M378 16 h3 l4 -3 v10 l-4 -3 h-3 z"/><rect x="390" y="14" width="12" height="8" rx="1"/></g>
+  <rect x="358" y="11" width="50" height="16" fill="none" stroke="#29b6f6" stroke-width="2"/>
+  <!-- dock -->
+  <rect x="110" y="28" width="26" height="212" fill="#2c2c2c" opacity=".9"/>
+  <g>
+    <circle cx="123" cy="44" r="8" fill="#f2994a"/><circle cx="123" cy="68" r="8" fill="#4aa3df"/><rect x="115" y="84" width="16" height="16" rx="3" fill="#dddddd"/>
+    <circle cx="123" cy="116" r="8" fill="#f2c94c"/><rect x="115" y="132" width="16" height="16" rx="3" fill="#4aa3df"/><rect x="115" y="156" width="16" height="16" rx="3" fill="#eb5757"/>
+    <circle cx="123" cy="188" r="8" fill="#4aa3df"/>
+  </g>
+  <g fill="#ffffff"><rect x="117" y="218" width="3" height="3"/><rect x="122" y="218" width="3" height="3"/><rect x="127" y="218" width="3" height="3"/><rect x="117" y="223" width="3" height="3"/><rect x="122" y="223" width="3" height="3"/><rect x="127" y="223" width="3" height="3"/><rect x="117" y="228" width="3" height="3"/><rect x="122" y="228" width="3" height="3"/><rect x="127" y="228" width="3" height="3"/></g>
+  <rect x="112" y="212" width="22" height="24" fill="none" stroke="#29b6f6" stroke-width="2"/>
+  <!-- cửa sổ -->
+  <rect x="170" y="44" width="220" height="180" fill="#ffffff" stroke="#9aa5b1"/>
+  <rect x="170" y="44" width="220" height="18" fill="#3c3c3c"/>
+  <text x="280" y="57" font-size="13" fill="#ffffff" text-anchor="middle">Untitled 1 - LibreOffice Writer</text>
+  <text x="176" y="76" font-size="13" fill="#17283b">File  Edit  View  Insert  Format</text>
+  <rect x="172" y="82" width="216" height="12" fill="#eeeeee"/>
+  <rect x="196" y="100" width="168" height="118" fill="#fafafa" stroke="#dddddd"/>
+  <rect x="164" y="38" width="232" height="192" fill="none" stroke="#29b6f6" stroke-width="2"/>
+  <!-- nhãn -->
+  <g stroke="#0b6aa2" stroke-width="1.5"><line x1="408" y1="19" x2="430" y2="40"/><line x1="396" y1="150" x2="420" y2="150"/><line x1="112" y1="224" x2="90" y2="250"/></g>
+  <rect x="414" y="40" width="102" height="44" fill="#ffffff" stroke="#0b6aa2"/>
+  <text x="465" y="58" font-size="13" fill="#17283b" text-anchor="middle">Thanh trạng thái</text>
+  <text x="465" y="76" font-size="13" fill="#17283b" text-anchor="middle">(Status bar)</text>
+  <rect x="420" y="128" width="94" height="44" fill="#ffffff" stroke="#0b6aa2"/>
+  <text x="467" y="146" font-size="13" fill="#17283b" text-anchor="middle">Cửa sổ</text>
+  <text x="467" y="164" font-size="13" fill="#17283b" text-anchor="middle">ứng dụng</text>
+  <rect x="10" y="250" width="96" height="44" fill="#ffffff" stroke="#0b6aa2"/>
+  <text x="58" y="268" font-size="13" fill="#17283b" text-anchor="middle">Danh mục</text>
+  <text x="58" y="286" font-size="13" fill="#17283b" text-anchor="middle">ứng dụng</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Bảng chọn xuất hiện khi nháy nút phải chuột vào một thư mục trong File Explorer: Open, Scan with Microsoft Defender, Cut, Copy, Create shortcut, Delete, Rename, Properties</title>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <rect x="10" y="10" width="500" height="280" fill="#ffffff" stroke="#9aa5b1"/>
+  <g font-size="13" fill="#17283b">
+    <text x="22" y="30">Name</text><text x="290" y="30">Date modified</text><text x="440" y="30">Type</text>
+  </g>
+  <line x1="12" y1="38" x2="508" y2="38" stroke="#e3e3e3"/>
+  <g fill="#f2c94c"><rect x="22" y="48" width="16" height="12"/><rect x="22" y="72" width="16" height="12"/><rect x="22" y="96" width="16" height="12"/><rect x="22" y="120" width="16" height="12"/><rect x="22" y="144" width="16" height="12"/><rect x="22" y="168" width="16" height="12"/></g>
+  <rect x="14" y="116" width="490" height="20" fill="#cce8ff" opacity=".7"/>
+  <g font-size="13" fill="#17283b">
+    <text x="46" y="59">CNPM</text><text x="290" y="59">10/15/2021 5:14 PM</text><text x="440" y="59">File folder</text>
+    <text x="46" y="83">IR 4.0</text><text x="290" y="83">12/5/2017 12:32 AM</text><text x="440" y="83">File folder</text>
+    <text x="46" y="107">Phan tich va t...</text><text x="440" y="107">File folder</text>
+    <text x="46" y="131">Sach giao kho...</text><text x="440" y="131">File folder</text>
+    <text x="46" y="155">Scratch</text><text x="440" y="155">File folder</text>
+    <text x="46" y="179">THCS</text><text x="440" y="179">File folder</text>
+  </g>
+  <rect x="150" y="96" width="270" height="186" fill="#f9f9f9" stroke="#9aa5b1"/>
+  <g font-size="13" fill="#17283b">
+    <text x="174" y="116" font-weight="700">Open</text>
+    <text x="174" y="138">Scan with Microsoft Defender...</text>
+    <text x="174" y="164">Cut</text>
+    <text x="174" y="184">Copy</text>
+    <text x="174" y="210">Create shortcut</text>
+    <text x="174" y="230">Delete</text>
+    <text x="174" y="250">Rename</text>
+    <text x="174" y="274">Properties</text>
+  </g>
+  <path d="M160 128 l5 2 v4 c0 3 -2 5 -5 6 c-3 -1 -5 -3 -5 -6 v-4 z" fill="#0b6aa2"/>
+  <g stroke="#e3e3e3"><line x1="154" y1="148" x2="416" y2="148"/><line x1="154" y1="194" x2="416" y2="194"/><line x1="154" y1="258" x2="416" y2="258"/></g>
+</svg>

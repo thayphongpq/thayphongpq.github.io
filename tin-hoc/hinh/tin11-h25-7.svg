@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 250" width="520" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp Rotate điều chỉnh thông số quay: Angle 5.00 (góc quay, có thanh trượt); Center X 1494.00 và Center Y 1494.00 (toạ độ tâm quay, đơn vị px); các nút Reset, Readjust, Rotate</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d63a2f"/></marker>
+  </defs>
+  <rect width="520" height="250" fill="#fbf8f1"/>
+  <rect x="10" y="12" width="290" height="226" fill="#fff" stroke="#5c6b7a" stroke-width="1.5"/>
+  <rect x="10" y="12" width="290" height="26" fill="#e8edf2"/>
+  <text x="155" y="30" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">Rotate</text>
+  <g font-size="14" fill="#17283b">
+    <text x="22" y="66">Angle:</text>
+    <rect x="80" y="50" width="96" height="24" fill="#fff" stroke="#9aa5b1"/>
+    <text x="88" y="67">5.00</text>
+    <rect x="22" y="86" width="266" height="8" rx="4" fill="#e3e8ee"/>
+    <rect x="22" y="86" width="150" height="8" rx="4" fill="#5d8fb8"/>
+    <rect x="168" y="80" width="8" height="20" fill="#2f5f8f"/>
+    <text x="22" y="130">Center X:</text>
+    <rect x="96" y="114" width="100" height="24" fill="#fff" stroke="#9aa5b1"/>
+    <text x="104" y="131">1494.00</text>
+    <text x="22" y="166">Center Y:</text>
+    <rect x="96" y="150" width="100" height="24" fill="#fff" stroke="#9aa5b1"/>
+    <text x="104" y="167">1494.00</text>
+    <rect x="204" y="150" width="36" height="24" fill="#fff" stroke="#9aa5b1"/>
+    <text x="212" y="167">px</text>
+  </g>
+  <g fill="#5c6b7a">
+    <circle cx="254" cy="122" r="3"/><circle cx="268" cy="122" r="3"/><circle cx="282" cy="122" r="3"/>
+    <circle cx="254" cy="136" r="3"/><circle cx="268" cy="136" r="3" fill="#2a9fd6"/><circle cx="282" cy="136" r="3"/>
+    <circle cx="254" cy="150" r="3"/><circle cx="268" cy="150" r="3"/><circle cx="282" cy="150" r="3"/>
+  </g>
+  <g font-size="14" fill="#17283b" text-anchor="middle">
+    <rect x="60" y="196" width="66" height="28" fill="#eef1f4" stroke="#9aa5b1"/><text x="93" y="215">Reset</text>
+    <rect x="132" y="196" width="78" height="28" fill="#eef1f4" stroke="#9aa5b1"/><text x="171" y="215">Readjust</text>
+    <rect x="216" y="196" width="72" height="28" fill="#eef1f4" stroke="#1f4e8c" stroke-width="2"/><text x="252" y="215" font-weight="700">Rotate</text>
+  </g>
+  <!-- chú thích -->
+  <g font-size="13" fill="#17283b">
+    <line x1="324" y1="62" x2="182" y2="62" stroke="#d63a2f" stroke-width="1.5" marker-end="url(#mt)"/>
+    <text x="330" y="58">Angle: góc quay (độ),</text>
+    <text x="330" y="76">nhập số hoặc kéo thanh trượt</text>
+    <line x1="324" y1="144" x2="296" y2="144" stroke="#d63a2f" stroke-width="1.5" marker-end="url(#mt)"/>
+    <text x="330" y="132">Center X, Center Y:</text>
+    <text x="330" y="150">toạ độ tâm quay</text>
+    <text x="330" y="168">(đơn vị px)</text>
+    <text x="330" y="206">Rotate: thực hiện xoay</text>
+    <text x="330" y="224">Reset: về ảnh ban đầu</text>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 380" width="520" height="380" font-family="Segoe UI, Arial, sans-serif">
+  <title>Acrobat có bản tự do Acrobat Reader và bản thương mại Acrobat Pro DC</title>
+  <rect width="520" height="380" fill="#fbf8f1"/>
+  <!-- Thẻ trái: Acrobat Reader -->
+  <rect x="10" y="14" width="245" height="356" rx="6" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="132" y="44" font-size="16" font-weight="700" fill="#17283b" text-anchor="middle">Acrobat Reader</text>
+  <rect x="117" y="50" width="30" height="30" rx="4" fill="#c4161c"/>
+  <text x="132" y="71" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">PDF</text>
+  <g font-size="13" fill="#3d4b5a">
+    <text x="22" y="100">The free global standard for</text>
+    <text x="22" y="116">reliably viewing, printing,</text>
+    <text x="22" y="132">signing and commenting on PDF</text>
+    <text x="22" y="148">documents.</text>
+  </g>
+  <g font-size="13" fill="#17283b" font-weight="600">
+    <text x="44" y="176">View, comment and print</text>
+    <text x="44" y="202">Edit PDF text and images</text>
+    <text x="44" y="228">Scan</text>
+    <text x="44" y="254">Sign, Track, and Send</text>
+    <text x="44" y="296">Convert PDFs (into file</text>
+    <text x="44" y="312">types like Word, PowerPoint,</text>
+    <text x="44" y="328">and Excel)</text>
+  </g>
+  <text x="44" y="272" font-size="13" font-weight="700" fill="#c4161c">LIMITED USAGE (hạn chế)</text>
+  <path d="M22 171 l5 5 l9 -11" fill="none" stroke="#2e9d4a" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#d0262b" stroke-width="3" stroke-linecap="round">
+    <path d="M23 191 l10 10 M33 191 l-10 10"/>
+    <path d="M23 217 l10 10 M33 217 l-10 10"/>
+    <path d="M23 285 l10 10 M33 285 l-10 10"/>
+  </g>
+  <circle cx="28" cy="249" r="7" fill="none" stroke="#c4161c" stroke-width="2"/>
+  <text x="28" y="254" font-size="13" font-weight="700" fill="#c4161c" text-anchor="middle">!</text>
+  <rect x="72" y="338" width="122" height="26" rx="13" fill="#ffffff" stroke="#6b7785"/>
+  <text x="133" y="356" font-size="13" fill="#17283b" text-anchor="middle">Download Reader</text>
+  <!-- Thẻ phải: Acrobat Pro DC -->
+  <rect x="265" y="14" width="245" height="356" rx="6" fill="#ffffff" stroke="#9aa5b1"/>
+  <rect x="275" y="6" width="98" height="20" fill="#f3c623"/>
+  <text x="324" y="21" font-size="13" fill="#5a4500" text-anchor="middle">Recommended</text>
+  <text x="387" y="44" font-size="16" font-weight="700" fill="#17283b" text-anchor="middle">Acrobat Pro DC</text>
+  <rect x="372" y="50" width="30" height="30" rx="4" fill="#c4161c"/>
+  <text x="387" y="71" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">PDF</text>
+  <g font-size="13" fill="#3d4b5a">
+    <text x="277" y="100">The complete PDF productivity</text>
+    <text x="277" y="116">solution with all the</text>
+    <text x="277" y="132">functionality of Acrobat Reader</text>
+    <text x="277" y="148">plus more.</text>
+  </g>
+  <g font-size="13" fill="#17283b" font-weight="600">
+    <text x="299" y="176">View, comment and print</text>
+    <text x="299" y="202">Edit PDF text and images</text>
+    <text x="299" y="228">Scan</text>
+    <text x="299" y="254">Sign, Track, and Send</text>
+    <text x="299" y="296">Convert PDFs (into file</text>
+    <text x="299" y="312">types like Word, PowerPoint,</text>
+    <text x="299" y="328">and Excel)</text>
+  </g>
+  <g fill="none" stroke="#2e9d4a" stroke-width="3" stroke-linecap="round">
+    <path d="M277 171 l5 5 l9 -11"/>
+    <path d="M277 197 l5 5 l9 -11"/>
+    <path d="M277 223 l5 5 l9 -11"/>
+    <path d="M277 249 l5 5 l9 -11"/>
+    <path d="M277 291 l5 5 l9 -11"/>
+  </g>
+  <rect x="317" y="338" width="140" height="26" rx="13" fill="#2f6fd6"/>
+  <text x="387" y="356" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Try Acrobat Pro DC</text>
+</svg>

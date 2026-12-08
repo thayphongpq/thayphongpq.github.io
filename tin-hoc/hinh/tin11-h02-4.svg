@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif">
+  <title>Giao diện chương trình quản lí thư mục và tệp trên Ubuntu, có bảng chọn hiện ra khi nháy nút phải chuột vào một tệp</title>
+  <rect width="520" height="330" fill="#fbf8f1"/>
+  <rect x="10" y="10" width="500" height="310" fill="#ffffff" stroke="#9aa5b1"/>
+  <rect x="10" y="10" width="500" height="28" fill="#2f2f2f"/>
+  <text x="22" y="29" font-size="13" fill="#ffffff">‹  ›</text>
+  <rect x="56" y="15" width="200" height="18" rx="4" fill="#454545"/>
+  <text x="64" y="29" font-size="13" fill="#ffffff">16 GB Volume   SACH LOP 11 ▾</text>
+  <circle cx="494" cy="24" r="8" fill="#e95420"/>
+  <text x="494" y="29" font-size="13" fill="#ffffff" text-anchor="middle">×</text>
+  <rect x="11" y="38" width="120" height="281" fill="#f4f4f4"/>
+  <g font-size="13" fill="#17283b">
+    <text x="22" y="60">Recent</text><text x="22" y="82">Starred</text><text x="22" y="104">Home</text><text x="22" y="126">Desktop</text>
+    <text x="22" y="148">Documents</text><text x="22" y="170">Downloads</text><text x="22" y="192">Music</text><text x="22" y="214">Pictures</text>
+    <text x="22" y="236">Videos</text><text x="22" y="258">Trash</text><text x="22" y="296">16 GB Volume</text>
+  </g>
+  <line x1="16" y1="272" x2="126" y2="272" stroke="#d0d0d0"/>
+  <g font-size="13" fill="#17283b" text-anchor="middle">
+    <path d="M154 54 h14 l4 4 h18 v22 h-36 z" fill="#7a7a7a"/><text x="172" y="98">CHUYÊN</text><text x="172" y="114">ĐỀ ICT</text>
+    <path d="M220 54 h14 l4 4 h18 v22 h-36 z" fill="#7a7a7a"/><text x="238" y="98">CSDL</text>
+    <path d="M286 54 h14 l4 4 h18 v22 h-36 z" fill="#7a7a7a"/><text x="304" y="98">PHẦN</text><text x="304" y="114">CHUNG</text>
+    <circle cx="176" cy="152" r="16" fill="#f2994a"/><text x="176" y="186">Bai hoc.PNG</text>
+    <rect x="234" y="136" width="28" height="32" fill="#1a5fb4"/><text x="248" y="186">Tệp .docx</text>
+    <rect x="296" y="136" width="28" height="32" fill="#e95420"/><text x="310" y="186">Tệp</text><text x="310" y="202">đang chọn</text>
+  </g>
+  <line x1="324" y1="152" x2="346" y2="140" stroke="#5b6877" stroke-width="1.2"/>
+  <rect x="346" y="70" width="160" height="238" fill="#ffffff" stroke="#9aa5b1" rx="4"/>
+  <g font-size="13" fill="#17283b">
+    <text x="354" y="88">Open With LibreOffice…</text>
+    <text x="354" y="106">Open With Other App…</text>
+    <text x="354" y="128">Cut</text><text x="500" y="128" text-anchor="end" fill="#6b7785">Ctrl+X</text>
+    <text x="354" y="146">Copy</text><text x="500" y="146" text-anchor="end" fill="#6b7785">Ctrl+C</text>
+    <text x="354" y="168">Move to...</text>
+    <text x="354" y="186">Copy to...</text>
+    <text x="354" y="204">Move to Trash</text><text x="500" y="204" text-anchor="end" fill="#6b7785">Delete</text>
+    <text x="354" y="222">Rename</text><text x="500" y="222" text-anchor="end" fill="#6b7785">F2</text>
+    <text x="354" y="244">Compress...</text>
+    <text x="354" y="262">Send to...</text>
+    <text x="354" y="284">Properties</text><text x="500" y="284" text-anchor="end" fill="#6b7785">Ctrl+I</text>
+  </g>
+  <g stroke="#e3e3e3"><line x1="350" y1="114" x2="502" y2="114"/><line x1="350" y1="154" x2="502" y2="154"/><line x1="350" y1="230" x2="502" y2="230"/><line x1="350" y1="270" x2="502" y2="270"/></g>
+</svg>

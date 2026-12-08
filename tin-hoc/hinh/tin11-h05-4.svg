@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 250" width="520" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <title>Sáu cổng kết nối của máy tính: VGA, HDMI, ba cổng thuộc họ USB và cổng mạng</title>
+  <rect width="520" height="250" fill="#fbf8f1"/>
+  <g font-size="15" font-weight="700" fill="#17283b" text-anchor="middle">
+    <text x="45" y="28">A</text><text x="130" y="28">B</text><text x="215" y="28">C</text>
+    <text x="300" y="28">D</text><text x="385" y="28">E</text><text x="470" y="28">F</text>
+  </g>
+  <!-- A VGA -->
+  <circle cx="14" cy="75" r="5" fill="#9aa5b1" stroke="#6b7785"/>
+  <circle cx="76" cy="75" r="5" fill="#9aa5b1" stroke="#6b7785"/>
+  <path d="M22 58 h46 l-6 34 h-34 z" fill="#2f6fa3" stroke="#17283b"/>
+  <g fill="#e8f1f8"><circle cx="31" cy="66" r="2"/><circle cx="39" cy="66" r="2"/><circle cx="47" cy="66" r="2"/><circle cx="55" cy="66" r="2"/><circle cx="62" cy="66" r="2"/>
+  <circle cx="33" cy="75" r="2"/><circle cx="41" cy="75" r="2"/><circle cx="49" cy="75" r="2"/><circle cx="57" cy="75" r="2"/>
+  <circle cx="35" cy="84" r="2"/><circle cx="43" cy="84" r="2"/><circle cx="51" cy="84" r="2"/><circle cx="57" cy="84" r="2"/></g>
+  <!-- B HDMI -->
+  <path d="M100 64 h60 v14 l-8 8 h-44 l-8 -8 z" fill="#3d4b5a" stroke="#17283b"/>
+  <rect x="108" y="69" width="44" height="6" fill="#c3c9cf"/>
+  <!-- C USB A -->
+  <rect x="190" y="62" width="50" height="22" fill="#d9dde2" stroke="#17283b"/>
+  <rect x="195" y="67" width="40" height="8" fill="#2f6fa3"/>
+  <!-- D USB B -->
+  <path d="M285 58 h22 l8 8 v28 h-38 v-28 z" fill="#d9dde2" stroke="#17283b"/>
+  <rect x="289" y="70" width="22" height="16" fill="#2f6fa3"/>
+  <!-- E USB C -->
+  <rect x="364" y="67" width="42" height="14" rx="7" fill="#3d4b5a" stroke="#17283b"/>
+  <rect x="372" y="72" width="26" height="4" rx="2" fill="#c3c9cf"/>
+  <!-- F mang -->
+  <path d="M452 58 h36 v26 h-10 v8 h-16 v-8 h-10 z" fill="#3d4b5a" stroke="#17283b"/>
+  <g fill="#fdcb6e"><rect x="457" y="62" width="2" height="8"/><rect x="461" y="62" width="2" height="8"/><rect x="465" y="62" width="2" height="8"/><rect x="469" y="62" width="2" height="8"/><rect x="473" y="62" width="2" height="8"/><rect x="477" y="62" width="2" height="8"/><rect x="481" y="62" width="2" height="8"/></g>
+  <!-- labels -->
+  <g font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">
+    <text x="45" y="122">VGA</text><text x="130" y="122">HDMI</text>
+    <text x="300" y="122">Họ cổng USB</text>
+    <text x="470" y="122">Cổng mạng</text>
+  </g>
+  <path d="M205 104 v-6 h190 v6" fill="none" stroke="#0b6aa2" stroke-width="2"/>
+  <g font-size="13" fill="#6b7785" text-anchor="middle">
+    <text x="215" y="142">(loại A)</text><text x="300" y="142">(loại B)</text><text x="385" y="142">(USB-C)</text>
+    <text x="470" y="142">(RJ45)</text>
+  </g>
+  <rect x="10" y="156" width="500" height="86" rx="8" fill="#ffffff" stroke="#9aa5b1"/>
+  <g font-size="13" fill="#17283b">
+    <text x="20" y="176"><tspan font-weight="700">VGA</tspan>: tín hiệu tương tự, chỉ truyền hình ảnh, không truyền âm thanh.</text>
+    <text x="20" y="195"><tspan font-weight="700">HDMI</tspan>: tín hiệu số, truyền đồng thời âm thanh và hình ảnh.</text>
+    <text x="20" y="214"><tspan font-weight="700">USB</tspan>: truyền tuần tự, đa năng; thay thế cổng COM, Parallel, PS/2.</text>
+    <text x="20" y="233" fill="#6b7785">Tên loại A, loại B, USB-C, RJ45: thông tin mở rộng, SGK không nêu.</text>
+  </g>
+</svg>

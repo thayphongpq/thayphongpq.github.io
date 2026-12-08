@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 200" width="520" height="200" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 4.9. Cộng hai số có nhiều chữ số: 110 + 111 = 1101 (6 + 7 = 13), có hai lần nhớ sang hàng bên trái</title>
+  <rect width="520" height="200" fill="#fbf8f1"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17283b" text-anchor="middle">
+    <text x="100" y="66">1</text><text x="130" y="66">1</text><text x="160" y="66">0</text>
+    <text x="100" y="104">1</text><text x="130" y="104">1</text><text x="160" y="104">1</text>
+    <text x="70" y="150">1</text><text x="100" y="150">1</text><text x="130" y="150">0</text><text x="160" y="150">1</text>
+    <text x="36" y="96" font-size="34">+</text>
+  </g>
+  <line x1="52" y1="116" x2="178" y2="116" stroke="#17283b" stroke-width="2"/>
+  <g font-size="16" font-weight="700" fill="#c0392b" text-anchor="middle">
+    <text x="70" y="32">1</text><text x="100" y="32">1</text>
+  </g>
+  <g fill="none" stroke="#c0392b" stroke-width="2">
+    <path d="M134,158 V172 H104 V160"/>
+    <path d="M96,158 V172 H70 V160"/>
+    <path d="M99,166 L104,158 L109,166 M65,166 L70,158 L75,166"/>
+  </g>
+  <text x="40" y="32" font-size="13" fill="#c0392b" text-anchor="end">nhớ</text>
+  <g font-size="14" fill="#17283b">
+    <text x="210" y="46">Hàng 1 (phải nhất): 0 + 1 = 1, viết 1</text>
+    <text x="210" y="72">Hàng 2: 1 + 1 = 10, viết 0, nhớ 1</text>
+    <text x="210" y="98">Hàng 3: 1 + 1 + 1 (nhớ) = 11, viết 1, nhớ 1</text>
+    <text x="210" y="124">Hàng 4: chỉ còn số nhớ 1, viết 1</text>
+    <text x="210" y="160" font-weight="700">110 + 111 = 1101, tức 6 + 7 = 13</text>
+  </g>
+</svg>

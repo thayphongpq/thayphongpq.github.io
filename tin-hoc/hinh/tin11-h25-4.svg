@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp thoại Scale Image (chọn Image, Scale Image). Mục Image Size: Width 43.333, Height 43.333, đơn vị in, dòng 3120 × 3120 pixels; X resolution 72.000, Y resolution 72.000, đơn vị pixels/in; mục Quality: Interpolation Cubic; các nút Help, Reset, Scale, Cancel. Bảng bên phải so sánh ba trường hợp: a) 43.333 in, 3120 × 3120 điểm ảnh, 72 pixels/in; b) 10.400 in, 3120 × 3120, 300; c) 5.200 in, 1560 × 1560, 300</title>
+  <rect width="520" height="330" fill="#fbf8f1"/>
+  <!-- hộp thoại a -->
+  <rect x="8" y="10" width="254" height="290" fill="#fff" stroke="#5c6b7a" stroke-width="1.5"/>
+  <rect x="8" y="10" width="254" height="24" fill="#e8edf2"/>
+  <text x="16" y="27" font-size="13" fill="#17283b">Scale Image</text>
+  <text x="248" y="27" font-size="13" fill="#17283b" text-anchor="end">✕</text>
+  <text x="16" y="54" font-size="15" font-weight="700" fill="#17283b">Scale Image</text>
+  <text x="16" y="78" font-size="13" font-weight="700" fill="#17283b">Image Size</text>
+  <text x="26" y="101" font-size="13" fill="#17283b">Width:</text>
+  <rect x="96" y="87" width="70" height="20" fill="#fff" stroke="#2e9e4a" stroke-width="2"/>
+  <text x="102" y="102" font-size="13" fill="#17283b">43.333</text>
+  <text x="26" y="127" font-size="13" fill="#17283b">Height:</text>
+  <rect x="96" y="113" width="70" height="20" fill="#fff" stroke="#2e9e4a" stroke-width="2"/>
+  <text x="102" y="128" font-size="13" fill="#17283b">43.333</text>
+  <rect x="176" y="113" width="40" height="20" rx="8" fill="#fff" stroke="#e08a2c" stroke-width="2"/>
+  <text x="186" y="128" font-size="13" fill="#17283b">in</text>
+  <text x="96" y="151" font-size="13" fill="#5c6b7a">3120 × 3120 pixels</text>
+  <text x="26" y="177" font-size="13" fill="#17283b">X resolution:</text>
+  <rect x="112" y="163" width="66" height="20" fill="#fff" stroke="#d63a2f" stroke-width="2"/>
+  <text x="118" y="178" font-size="13" fill="#17283b">72.000</text>
+  <text x="26" y="203" font-size="13" fill="#17283b">Y resolution:</text>
+  <rect x="112" y="189" width="66" height="20" fill="#fff" stroke="#d63a2f" stroke-width="2"/>
+  <text x="118" y="204" font-size="13" fill="#17283b">72.000</text>
+  <rect x="184" y="189" width="70" height="20" rx="8" fill="#fff" stroke="#7d4cc2" stroke-width="2"/>
+  <text x="190" y="204" font-size="13" fill="#17283b">pixels/in</text>
+  <text x="16" y="230" font-size="13" font-weight="700" fill="#17283b">Quality</text>
+  <text x="26" y="252" font-size="13" fill="#17283b">Interpolation: Cubic</text>
+  <g font-size="13" fill="#17283b">
+    <rect x="16" y="266" width="48" height="24" fill="#eef1f4" stroke="#9aa5b1"/><text x="40" y="283" text-anchor="middle">Help</text>
+    <rect x="70" y="266" width="52" height="24" fill="#eef1f4" stroke="#9aa5b1"/><text x="96" y="283" text-anchor="middle">Reset</text>
+    <rect x="128" y="266" width="52" height="24" fill="#eef1f4" stroke="#1f4e8c" stroke-width="2"/><text x="154" y="283" text-anchor="middle" font-weight="700">Scale</text>
+    <rect x="186" y="266" width="62" height="24" fill="#eef1f4" stroke="#9aa5b1"/><text x="217" y="283" text-anchor="middle">Cancel</text>
+  </g>
+  <text x="135" y="320" font-size="14" fill="#17283b" text-anchor="middle">Hộp thoại ở trường hợp a)</text>
+  <!-- bảng so sánh -->
+  <text x="392" y="40" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">Cùng một ảnh, ba thiết lập</text>
+  <g font-size="13" fill="#17283b">
+    <rect x="272" y="54" width="242" height="48" fill="#e8edf2" stroke="#9aa5b1"/>
+    <text x="337" y="74" text-anchor="middle">Width =</text>
+    <text x="337" y="92" text-anchor="middle">Height (in)</text>
+    <text x="413" y="74" text-anchor="middle">Số điểm</text>
+    <text x="413" y="92" text-anchor="middle">ảnh</text>
+    <text x="484" y="74" text-anchor="middle">Độ phân</text>
+    <text x="484" y="92" text-anchor="middle">giải</text>
+    <rect x="272" y="102" width="242" height="34" fill="#fff" stroke="#9aa5b1"/>
+    <text x="287" y="124" text-anchor="middle">a)</text><text x="337" y="124" text-anchor="middle">43.333</text><text x="413" y="124" text-anchor="middle">3120 × 3120</text><text x="484" y="124" text-anchor="middle">72.000</text>
+    <rect x="272" y="136" width="242" height="34" fill="#fff" stroke="#9aa5b1"/>
+    <text x="287" y="158" text-anchor="middle">b)</text><text x="337" y="158" text-anchor="middle">10.400</text><text x="413" y="158" text-anchor="middle">3120 × 3120</text><text x="484" y="158" text-anchor="middle" fill="#d63a2f" font-weight="700">300.000</text>
+    <rect x="272" y="170" width="242" height="34" fill="#fff" stroke="#9aa5b1"/>
+    <text x="287" y="192" text-anchor="middle">c)</text><text x="337" y="192" text-anchor="middle" fill="#2e7d32" font-weight="700">5.200</text><text x="413" y="192" text-anchor="middle" fill="#d63a2f" font-weight="700">1560 × 1560</text><text x="484" y="192" text-anchor="middle">300.000</text>
+  </g>
+  <line x1="302" y1="54" x2="302" y2="204" stroke="#9aa5b1"/>
+  <line x1="372" y1="54" x2="372" y2="204" stroke="#9aa5b1"/>
+  <line x1="454" y1="54" x2="454" y2="204" stroke="#9aa5b1"/>
+  <g font-size="13" fill="#17283b">
+    <text x="274" y="230">a → b: đổi độ phân giải 72 → 300,</text>
+    <text x="274" y="248">số điểm ảnh giữ nguyên, kích thước</text>
+    <text x="274" y="266">in giảm còn 10,4 inch.</text>
+    <text x="274" y="290">b → c: giảm kích thước một nửa,</text>
+    <text x="274" y="308">số điểm ảnh mỗi chiều giảm một nửa.</text>
+  </g>
+</svg>

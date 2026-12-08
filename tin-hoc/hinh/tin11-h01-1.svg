@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Giao diện lệnh của DOS: người dùng gõ lệnh mkdir dulieu, cd dulieu, dir và máy hiện danh sách thư mục C:\dulieu</title>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <rect x="20" y="14" width="480" height="270" rx="6" fill="#0c0c0c" stroke="#5b6670"/>
+  <rect x="20" y="14" width="480" height="24" rx="6" fill="#e9edf1" stroke="#5b6670"/>
+  <rect x="21" y="30" width="478" height="8" fill="#e9edf1"/>
+  <text x="32" y="31" font-size="13" fill="#17283b">Giao diện dòng lệnh (DOS)</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#e8e8e8">
+    <text x="32" y="60">C:\mkdir dulieu</text>
+    <text x="32" y="80">C:\cd dulieu</text>
+    <text x="32" y="100">C:\dulieu&gt;dir</text>
+    <text x="40" y="120" fill="#c8c8c8">Volume in drive C has no label.</text>
+    <text x="40" y="140" fill="#c8c8c8">Volume Serial Number is 8951-8910</text>
+    <text x="40" y="164" fill="#c8c8c8">Directory of C:\dulieu</text>
+    <text x="32" y="188" fill="#c8c8c8">04/16/2022  05:04 PM</text>
+    <text x="232" y="188" fill="#c8c8c8">&lt;DIR&gt;</text>
+    <text x="400" y="188" fill="#c8c8c8">.</text>
+    <text x="32" y="206" fill="#c8c8c8">04/16/2022  05:04 PM</text>
+    <text x="232" y="206" fill="#c8c8c8">&lt;DIR&gt;</text>
+    <text x="400" y="206" fill="#c8c8c8">..</text>
+    <text x="150" y="226" fill="#c8c8c8">0 File(s)</text>
+    <text x="400" y="226" fill="#c8c8c8">0 bytes</text>
+    <text x="150" y="244" fill="#c8c8c8">2 Dir(s)  13,962,616,832 bytes free</text>
+    <text x="32" y="270">C:\dulieu&gt;_</text>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Màn hình CRT và màn hình phẳng; các thông số chung của màn hình: kích thước đường chéo, độ phân giải, khả năng thể hiện màu, tần số quét, thời gian phản hồi</title>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <!-- CRT -->
+  <path d="M30 40 h120 l20 20 v80 l-20 20 h-120 z" fill="#d9dde2" stroke="#6b7785"/>
+  <rect x="40" y="50" width="104" height="100" rx="8" fill="#5b6b7a"/>
+  <rect x="70" y="160" width="60" height="12" fill="#c3c9cf" stroke="#6b7785"/>
+  <rect x="55" y="172" width="90" height="8" rx="3" fill="#c3c9cf" stroke="#6b7785"/>
+  <text x="100" y="202" font-size="13" fill="#17283b" text-anchor="middle">Màn hình CRT</text>
+  <text x="100" y="219" font-size="13" fill="#6b7785" text-anchor="middle">(đèn chân không)</text>
+  <!-- Flat -->
+  <rect x="200" y="40" width="200" height="124" rx="4" fill="#17283b"/>
+  <rect x="207" y="47" width="186" height="110" fill="#2f6fa3"/>
+  <line x1="207" y1="157" x2="393" y2="47" stroke="#ffd166" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="262" y="78" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">đường chéo</text>
+  <text x="262" y="96" font-size="13" fill="#ffffff" text-anchor="middle">(inch)</text>
+  <rect x="290" y="164" width="20" height="18" fill="#17283b"/>
+  <rect x="255" y="182" width="90" height="7" rx="3" fill="#17283b"/>
+  <text x="300" y="207" font-size="13" fill="#17283b" text-anchor="middle">Màn hình phẳng (LCD, LED...)</text>
+  <text x="200" y="34" font-size="13" fill="#6b7785">← ngang (số điểm ảnh) →</text>
+  <text x="410" y="70" font-size="13" fill="#6b7785">↑</text>
+  <text x="410" y="105" font-size="13" fill="#6b7785">dọc</text>
+  <text x="410" y="150" font-size="13" fill="#6b7785">↓</text>
+  <!-- params -->
+  <rect x="10" y="230" width="500" height="62" rx="8" fill="#ffffff" stroke="#9aa5b1"/>
+  <g font-size="13" fill="#17283b">
+    <text x="20" y="250"><tspan font-weight="700">Độ phân giải</tspan>: VGA 640 × 480; Full HD 1920 × 1080 pixel</text>
+    <text x="20" y="267"><tspan font-weight="700">Màu</tspan>: đơn sắc 2 màu; 24 bit ≈ 16,7 triệu màu</text>
+    <text x="20" y="284"><tspan font-weight="700">Tần số quét</tspan>: 50, 60, 75, 100 Hz · <tspan font-weight="700">Phản hồi</tspan>: tốt ~1 ms</text>
+  </g>
+</svg>

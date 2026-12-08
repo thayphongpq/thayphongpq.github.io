@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif">
+  <title>Giao diện bluetooth trên máy tính (Bluetooth &amp; other devices, nút Add Bluetooth or other device) và trên điện thoại (Bluetooth, nút Dò, danh sách thiết bị đã ghép đôi)</title>
+  <rect width="520" height="330" fill="#fbf8f1"/>
+  <!-- PC -->
+  <rect x="10" y="10" width="260" height="310" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="22" y="38" font-size="16" fill="#17283b">Bluetooth &amp; other devices</text>
+  <rect x="22" y="52" width="24" height="24" fill="#e9edf1"/>
+  <text x="34" y="70" font-size="16" fill="#17283b" text-anchor="middle">+</text>
+  <text x="54" y="69" font-size="13" fill="#17283b">Add Bluetooth or other device</text>
+  <rect x="18" y="48" width="246" height="32" fill="none" stroke="#d63031" stroke-width="2" rx="3"/>
+  <text x="22" y="102" font-size="13" fill="#17283b">Bluetooth</text>
+  <rect x="22" y="110" width="34" height="16" rx="8" fill="#0b6aa2"/>
+  <circle cx="48" cy="118" r="5" fill="#ffffff"/>
+  <text x="64" y="123" font-size="13" fill="#17283b">On</text>
+  <text x="22" y="146" font-size="13" fill="#6b7785">Now discoverable as "DESKTOP-..."</text>
+  <text x="22" y="172" font-size="14" font-weight="700" fill="#17283b">Mouse, keyboard, &amp; pen</text>
+  <g font-size="13">
+    <text x="30" y="194" fill="#17283b">🖱 Bluetooth Mouse M336/M337/M535</text>
+    <text x="48" y="210" fill="#6b7785">Paired</text>
+    <text x="30" y="232" fill="#17283b">⌨ Remote Control</text>
+  </g>
+  <text x="22" y="258" font-size="14" font-weight="700" fill="#17283b">Audio</text>
+  <g font-size="13">
+    <text x="30" y="278" fill="#17283b">🎧 ACNOS</text>
+    <text x="48" y="293" fill="#6b7785">Paired</text>
+    <text x="150" y="278" fill="#17283b">🔊 BT SPEAKER</text>
+    <text x="168" y="293" fill="#6b7785">Paired</text>
+  </g>
+  <text x="140" y="314" font-size="13" fill="#0b6aa2" text-anchor="middle">Máy tính cá nhân (Settings)</text>
+  <!-- phone -->
+  <rect x="290" y="10" width="220" height="310" rx="18" fill="#ffffff" stroke="#6b7785" stroke-width="2"/>
+  <text x="304" y="44" font-size="15" fill="#17283b">‹  Bluetooth</text>
+  <rect x="448" y="28" width="40" height="24" rx="4" fill="#17283b"/>
+  <text x="468" y="45" font-size="13" fill="#ffffff" text-anchor="middle">Dò</text>
+  <rect x="443" y="23" width="50" height="34" fill="none" stroke="#d63031" stroke-width="2" rx="4"/>
+  <rect x="300" y="64" width="200" height="30" rx="8" fill="#e8f1f8"/>
+  <text x="310" y="84" font-size="14" font-weight="700" fill="#0b6aa2">Bật</text>
+  <rect x="456" y="71" width="34" height="16" rx="8" fill="#0b6aa2"/>
+  <circle cx="482" cy="79" r="5" fill="#ffffff"/>
+  <g font-size="13" fill="#6b7785">
+    <text x="304" y="116">Đảm bảo thiết bị bạn muốn kết</text>
+    <text x="304" y="133">nối đang ở chế độ ghép đôi.</text>
+    <text x="304" y="160">Các thiết bị đã ghép đôi</text>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="306" y="188">▪ BT-B9</text>
+    <text x="306" y="218">▪ My Car</text>
+    <text x="306" y="248">▪ BKsound DSP-9000</text>
+    <text x="306" y="278">▪ Yunteng</text>
+  </g>
+  <g font-size="13" fill="#6b7785" text-anchor="middle">
+    <text x="486" y="188">⚙</text><text x="486" y="218">⚙</text><text x="486" y="248">⚙</text><text x="486" y="278">⚙</text>
+  </g>
+  <text x="400" y="308" font-size="13" fill="#0b6aa2" text-anchor="middle">Điện thoại thông minh</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Tuỳ chọn công cụ Zoom: trong bảng công cụ, nút Zoom hình kính lúp được khoanh đỏ; bên dưới là hộp tuỳ chọn công cụ được khoanh đỏ gồm: Zoom, ô Auto-resize window, Direction (Ctrl), nút chọn Zoom in (đang chọn) và Zoom out</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d63a2f"/></marker>
+  </defs>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <rect x="30" y="14" width="220" height="272" fill="#fff" stroke="#9aa5b1"/>
+  <!-- hàng công cụ -->
+  <g fill="#8aa0b4">
+    <rect x="44" y="24" width="22" height="22" rx="3"/><rect x="74" y="24" width="22" height="22" rx="3"/><rect x="104" y="24" width="22" height="22" rx="3"/>
+  </g>
+  <text x="140" y="43" font-size="20" font-weight="700" fill="#17283b">A</text>
+  <rect x="166" y="24" width="22" height="22" rx="3" fill="#8aa0b4"/>
+  <!-- nút Zoom -->
+  <circle cx="54" cy="64" r="7" fill="#dbeaf7" stroke="#2f5f8f" stroke-width="2.5"/>
+  <line x1="59" y1="69" x2="66" y2="76" stroke="#2f5f8f" stroke-width="3" stroke-linecap="round"/>
+  <rect x="40" y="52" width="32" height="30" fill="none" stroke="#d63a2f" stroke-width="2"/>
+  <!-- ô màu -->
+  <rect x="44" y="92" width="22" height="22" fill="#000"/><rect x="56" y="104" width="22" height="22" fill="#fff" stroke="#555"/>
+  <rect x="96" y="94" width="28" height="28" fill="#c9a227"/><rect x="132" y="94" width="40" height="28" fill="#5d8fb8"/>
+  <!-- hộp tuỳ chọn -->
+  <rect x="38" y="140" width="204" height="138" fill="#fff" stroke="#d63a2f" stroke-width="2"/>
+  <text x="48" y="162" font-size="14" font-weight="700" fill="#17283b">Zoom</text>
+  <text x="48" y="186" font-size="14" fill="#17283b">☐ Auto-resize window</text>
+  <text x="48" y="210" font-size="14" fill="#17283b">Direction  (Ctrl)</text>
+  <text x="60" y="236" font-size="14" fill="#17283b">◉ Zoom in</text>
+  <text x="60" y="262" font-size="14" fill="#17283b">○ Zoom out</text>
+  <!-- chú thích -->
+  <line x1="290" y1="66" x2="78" y2="66" stroke="#d63a2f" stroke-width="1.6" marker-end="url(#mt)"/>
+  <text x="296" y="62" font-size="14" fill="#17283b">Nút lệnh Zoom (kính lúp)</text>
+  <text x="296" y="80" font-size="13" fill="#5c6b7a">trong bảng công cụ</text>
+  <line x1="290" y1="232" x2="146" y2="232" stroke="#d63a2f" stroke-width="1.6" marker-end="url(#mt)"/>
+  <text x="296" y="228" font-size="14" fill="#17283b">Zoom in: phóng to</text>
+  <line x1="290" y1="258" x2="150" y2="258" stroke="#d63a2f" stroke-width="1.6" marker-end="url(#mt)"/>
+  <text x="296" y="262" font-size="14" fill="#17283b">Zoom out: thu nhỏ</text>
+  <text x="296" y="160" font-size="14" fill="#17283b">Hộp tuỳ chọn công cụ</text>
+  <text x="296" y="178" font-size="13" fill="#5c6b7a">(dưới bảng công cụ)</text>
+</svg>
