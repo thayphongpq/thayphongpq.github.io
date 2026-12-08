@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Minh hoạ dịch vụ lưu trữ và chia sẻ tệp tin trên Internet: tải lên từ điện thoại lên đám mây, tải xuống về máy tính xách tay</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d63031"/></marker>
+  </defs>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <!-- điện thoại -->
+  <rect x="40" y="30" width="90" height="150" rx="10" fill="#ffffff" stroke="#17283b" stroke-width="2"/>
+  <rect x="52" y="48" width="66" height="70" fill="#a8d08d"/>
+  <rect x="47" y="128" width="76" height="22" rx="11" fill="#e8f1fa" stroke="#0b6aa2"/>
+  <text x="85" y="144" font-size="13" fill="#0b6aa2" text-anchor="middle">UPLOAD ↑</text>
+  <text x="85" y="200" font-size="14" fill="#17283b" text-anchor="middle">Điện thoại</text>
+  <!-- đám mây -->
+  <path d="M250,140 a35,35 0 0,1 15,-62 a45,45 0 0,1 85,-15 a38,38 0 0,1 70,25 a32,32 0 0,1 -5,52 z" fill="#cfe8fb" stroke="#0b6aa2" stroke-width="2"/>
+  <path d="M310,92 h22 l6,7 h32 v36 h-60 z" fill="#f4b942" stroke="#b7791f"/>
+  <text x="318" y="172" font-size="14" fill="#17283b" text-anchor="middle">Kho lưu trữ trên Internet (“đám mây”)</text>
+  <!-- máy tính xách tay -->
+  <rect x="250" y="200" width="150" height="80" rx="4" fill="#ffffff" stroke="#17283b" stroke-width="2"/>
+  <rect x="260" y="208" width="130" height="16" fill="#9ccfe8"/>
+  <rect x="266" y="238" width="118" height="22" rx="11" fill="#e8f1fa" stroke="#0b6aa2"/>
+  <text x="325" y="254" font-size="13" fill="#0b6aa2" text-anchor="middle">DOWNLOAD ↓</text>
+  <rect x="235" y="280" width="180" height="8" rx="3" fill="#17283b"/>
+  <text x="140" y="262" font-size="14" fill="#17283b" text-anchor="middle">Máy tính xách tay</text>
+  <!-- mũi tên -->
+  <path d="M132,70 C180,50 220,60 262,88" fill="none" stroke="#d63031" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#mt)"/>
+  <text x="190" y="48" font-size="13" fill="#d63031" text-anchor="middle">tải lên</text>
+  <path d="M430,120 C470,160 460,215 408,236" fill="none" stroke="#d63031" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#mt)"/>
+  <text x="478" y="190" font-size="13" fill="#d63031" text-anchor="middle">tải</text>
+  <text x="478" y="206" font-size="13" fill="#d63031" text-anchor="middle">xuống</text>
+</svg>

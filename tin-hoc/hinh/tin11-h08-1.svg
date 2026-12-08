@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Năm dòng thư trong hộp thư Gmail: thư có dấu quan trọng màu vàng và thư có dấu quan trọng rỗng</title>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <text x="20" y="28" font-size="15" font-weight="700" fill="#17283b">Hộp thư đến (Inbox) – vẽ lại giản lược</text>
+  <g font-size="14" fill="#17283b">
+    <rect x="20" y="40" width="300" height="200" fill="#ffffff" stroke="#9aa5b1"/>
+    <!-- dòng 1 -->
+    <rect x="20" y="40" width="300" height="40" fill="#f3f5f7" stroke="#e1e5ea"/>
+    <rect x="32" y="52" width="16" height="16" fill="#ffffff" stroke="#6b7785"/>
+    <text x="58" y="66" font-size="18" fill="#9aa5b1">☆</text>
+    <path d="M84 53 h14 l7 7 l-7 7 h-14 l7 -7 z" fill="#f4b400"/>
+    <text x="118" y="65">Trần, me 2</text>
+    <!-- dòng 2 -->
+    <rect x="20" y="80" width="300" height="40" fill="#f3f5f7" stroke="#e1e5ea"/>
+    <rect x="32" y="92" width="16" height="16" fill="#ffffff" stroke="#6b7785"/>
+    <text x="58" y="106" font-size="18" fill="#9aa5b1">☆</text>
+    <path d="M84 93 h14 l7 7 l-7 7 h-14 l7 -7 z" fill="#f4b400"/>
+    <text x="118" y="105">Tuấn, Pham, me 5</text>
+    <!-- dòng 3 -->
+    <rect x="20" y="120" width="300" height="40" fill="#f3f5f7" stroke="#e1e5ea"/>
+    <rect x="32" y="132" width="16" height="16" fill="#ffffff" stroke="#6b7785"/>
+    <text x="58" y="146" font-size="18" fill="#9aa5b1">☆</text>
+    <path d="M84 133 h14 l7 7 l-7 7 h-14 l7 -7 z" fill="none" stroke="#9aa5b1" stroke-width="1.5"/>
+    <text x="118" y="145">Pham, me 3</text>
+    <!-- dòng 4 -->
+    <rect x="20" y="160" width="300" height="40" fill="#f3f5f7" stroke="#e1e5ea"/>
+    <rect x="32" y="172" width="16" height="16" fill="#ffffff" stroke="#6b7785"/>
+    <text x="58" y="186" font-size="18" fill="#9aa5b1">☆</text>
+    <path d="M84 173 h14 l7 7 l-7 7 h-14 l7 -7 z" fill="#f4b400"/>
+    <text x="118" y="185">me, Tran 3</text>
+    <!-- dòng 5 -->
+    <rect x="20" y="200" width="300" height="40" fill="#f3f5f7" stroke="#e1e5ea"/>
+    <rect x="32" y="212" width="16" height="16" fill="#ffffff" stroke="#6b7785"/>
+    <text x="58" y="226" font-size="18" fill="#9aa5b1">☆</text>
+    <path d="M84 213 h14 l7 7 l-7 7 h-14 l7 -7 z" fill="none" stroke="#9aa5b1" stroke-width="1.5"/>
+    <text x="118" y="225">me, Thuy, me 4</text>
+  </g>
+  <!-- chú thích -->
+  <g font-size="13" fill="#17283b">
+    <path d="M346 70 h18 l9 9 l-9 9 h-18 l9 -9 z" fill="#f4b400"/>
+    <text x="384" y="76">Dấu quan trọng</text>
+    <text x="384" y="94">màu vàng: thư</text>
+    <text x="384" y="112">quan trọng</text>
+    <path d="M346 150 h18 l9 9 l-9 9 h-18 l9 -9 z" fill="none" stroke="#9aa5b1" stroke-width="1.5"/>
+    <text x="384" y="156">Dấu rỗng (xám):</text>
+    <text x="384" y="174">thư không quan</text>
+    <text x="384" y="192">trọng</text>
+  </g>
+  <g font-size="13" fill="#5b6877">
+    <text x="20" y="262">Ô vuông: chọn thư · Ngôi sao: gắn dấu sao cho thư</text>
+    <text x="20" y="284">Nháy vào dấu quan trọng để đổi quan trọng / không quan trọng.</text>
+  </g>
+</svg>

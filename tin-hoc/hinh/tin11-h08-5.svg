@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 560" width="520" height="560" font-family="Segoe UI, Arial, sans-serif">
+  <title>Thiết lập Trang cá nhân và gắn thẻ: các câu hỏi ai có thể đăng, ai có thể xem, gắn thẻ, xét duyệt bài viết, nút Chế độ xem</title>
+  <rect width="520" height="560" fill="#fbf8f1"/>
+  <rect x="10" y="10" width="500" height="540" fill="#eef0f3" stroke="#9aa5b1"/>
+  <text x="22" y="36" font-size="16" font-weight="700" fill="#17283b">Trang cá nhân và gắn thẻ</text>
+  <!-- khối 1 -->
+  <rect x="20" y="48" width="480" height="158" rx="8" fill="#ffffff"/>
+  <g font-size="13" fill="#17283b">
+    <text x="32" y="70" font-size="14" font-weight="700">Trang cá nhân</text>
+    <text x="32" y="98">Ai có thể đăng lên trang cá nhân của bạn?</text>
+    <text x="32" y="132">Ai có thể xem những gì người khác đăng lên</text>
+    <text x="32" y="149">trang cá nhân của bạn?</text>
+    <text x="32" y="178">Ẩn bình luận chứa một số từ nhất định khỏi</text>
+    <text x="32" y="195">trang cá nhân của bạn</text>
+    <text x="476" y="186" font-size="14" fill="#5b6877">⌄</text>
+  </g>
+  <line x1="32" y1="112" x2="488" y2="112" stroke="#e1e5ea"/>
+  <line x1="32" y1="160" x2="488" y2="160" stroke="#e1e5ea"/>
+  <!-- khối 2 -->
+  <rect x="20" y="216" width="480" height="140" rx="8" fill="#ffffff"/>
+  <g font-size="13" fill="#17283b">
+    <text x="32" y="238" font-size="14" font-weight="700">Gắn thẻ</text>
+    <text x="32" y="262">Ai có thể xem bài viết có gắn thẻ bạn trên</text>
+    <text x="32" y="279">trang cá nhân của bạn?</text>
+    <text x="32" y="306">Khi bạn được gắn thẻ trong một bài viết, bạn muốn</text>
+    <text x="32" y="323">thêm ai vào đối tượng của bài viết nếu họ chưa</text>
+    <text x="32" y="340">thể nhìn thấy bài viết?</text>
+  </g>
+  <line x1="32" y1="290" x2="488" y2="290" stroke="#e1e5ea"/>
+  <!-- khối 3 -->
+  <rect x="20" y="366" width="480" height="114" rx="8" fill="#ffffff"/>
+  <g font-size="13" fill="#17283b">
+    <text x="32" y="388" font-size="14" font-weight="700">Xem lại</text>
+    <text x="32" y="412">Xét duyệt bài viết có gắn thẻ bạn trước khi bài viết</text>
+    <text x="32" y="429">đó xuất hiện trên trang cá nhân của bạn</text>
+    <text x="32" y="454">Xem lại thẻ mọi người thêm vào bài viết của bạn</text>
+    <text x="32" y="471">trước khi thẻ xuất hiện trên Facebook?</text>
+  </g>
+  <line x1="32" y1="438" x2="488" y2="438" stroke="#e1e5ea"/>
+  <!-- công tắc bật -->
+  <rect x="446" y="406" width="40" height="22" rx="11" fill="#1b74e4"/>
+  <circle cx="475" cy="417" r="8" fill="#ffffff"/>
+  <rect x="446" y="448" width="40" height="22" rx="11" fill="#1b74e4"/>
+  <circle cx="475" cy="459" r="8" fill="#ffffff"/>
+  <!-- khối 4 -->
+  <rect x="20" y="490" width="480" height="52" rx="8" fill="#ffffff"/>
+  <ellipse cx="40" cy="516" rx="10" ry="6" fill="none" stroke="#17283b" stroke-width="2"/>
+  <circle cx="40" cy="516" r="3" fill="#17283b"/>
+  <g font-size="13" fill="#17283b">
+    <text x="58" y="511">Kiểm tra trang cá nhân của bạn hiển thị thế nào</text>
+    <text x="58" y="528">với người khác. Dùng Chế độ xem.</text>
+  </g>
+  <!-- các nút -->
+  <g font-size="13" fill="#17283b">
+    <rect x="384" y="82" width="104" height="24" rx="5" fill="#e4e6eb"/>
+    <rect x="384" y="124" width="104" height="24" rx="5" fill="#e4e6eb"/>
+    <rect x="384" y="300" width="104" height="24" rx="5" fill="#e4e6eb"/>
+    <rect x="404" y="254" width="84" height="24" rx="5" fill="#e4e6eb"/>
+    <rect x="392" y="503" width="96" height="26" rx="5" fill="#e4e6eb"/>
+    <text x="408" y="99">Chỉ mình tôi</text>
+    <text x="408" y="141">Chỉ mình tôi</text>
+    <text x="408" y="317">Chỉ mình tôi</text>
+    <text x="428" y="271">Bạn bè</text>
+    <text x="440" y="521" text-anchor="middle" font-weight="700">Chế độ xem</text>
+  </g>
+  <!-- ổ khoá trên các nút Chỉ mình tôi -->
+  <g fill="#5b6877">
+    <rect x="391" y="91" width="10" height="8" rx="1"/>
+    <rect x="391" y="133" width="10" height="8" rx="1"/>
+    <rect x="391" y="309" width="10" height="8" rx="1"/>
+  </g>
+  <g stroke="#5b6877" stroke-width="1.6" fill="none">
+    <path d="M393 91 v-3 a3 3 0 0 1 6 0 v3"/>
+    <path d="M393 133 v-3 a3 3 0 0 1 6 0 v3"/>
+    <path d="M393 309 v-3 a3 3 0 0 1 6 0 v3"/>
+  </g>
+  <!-- biểu tượng bạn bè -->
+  <circle cx="416" cy="262" r="3" fill="#5b6877"/>
+  <path d="M411 271 a5 4 0 0 1 10 0 z" fill="#5b6877"/>
+</svg>

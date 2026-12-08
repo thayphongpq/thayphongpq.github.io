@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 430" width="520" height="430" font-family="Segoe UI, Arial, sans-serif">
+  <title>Giao diện làm việc của ổ đĩa trực tuyến Google Drive: nút Mới, ô Tìm trong Drive, khu vực thư mục và tệp, khu vực thông tin chi tiết</title>
+  <rect width="520" height="430" fill="#fbf8f1"/>
+  <rect x="6" y="6" width="508" height="290" fill="#ffffff" stroke="#9aa5b1"/>
+  <!-- thanh trên -->
+  <text x="18" y="34" font-size="17" font-weight="700" fill="#17283b">Drive</text>
+  <rect x="140" y="16" width="230" height="28" rx="14" fill="#eef2f6" stroke="#9aa5b1"/>
+  <text x="156" y="35" font-size="13" fill="#4a5866">🔍 Tìm trong Drive</text>
+  <rect x="136" y="12" width="238" height="36" rx="6" fill="none" stroke="#d63031" stroke-width="2"/>
+  <!-- cột trái -->
+  <rect x="14" y="58" width="80" height="30" rx="15" fill="#ffffff" stroke="#6b7785"/>
+  <text x="26" y="78" font-size="14" fill="#17283b"><tspan fill="#d63031" font-weight="700">+</tspan> Mới</text>
+  <rect x="10" y="54" width="88" height="38" rx="6" fill="none" stroke="#d63031" stroke-width="2"/>
+  <g font-size="13" fill="#17283b">
+    <text x="16" y="114">Drive của tôi</text>
+    <text x="16" y="136">Máy tính</text>
+    <text x="16" y="158">Được chia sẻ</text>
+    <text x="16" y="174">với tôi</text>
+    <text x="16" y="196">Gần đây</text>
+    <text x="16" y="218">Có gắn dấu sao</text>
+    <text x="16" y="240">Thùng rác</text>
+    <text x="16" y="262">Bộ nhớ</text>
+    <text x="16" y="282" font-size="13" fill="#4a5866">28,94 GB / 100 GB</text>
+  </g>
+  <!-- khu vực giữa -->
+  <text x="132" y="78" font-size="14" fill="#17283b">Drive của tôi › Nhóm A</text>
+  <text x="132" y="104" font-size="13" fill="#4a5866">Tên ↑</text>
+  <g font-size="13" fill="#17283b">
+    <text x="132" y="130">📁 Ảnh tư liệu</text>
+    <text x="132" y="156">🖼 Ảnh bìa.png 👥</text>
+    <text x="132" y="182">W Đề cương tiểu luận.docx</text>
+    <rect x="126" y="192" width="182" height="24" fill="#e3effb"/>
+    <text x="132" y="209">W Kế hoạch Nhóm.docx 👥</text>
+    <text x="132" y="234">PDF Tài liệu tham khảo.pdf</text>
+  </g>
+  <rect x="122" y="112" width="190" height="134" rx="4" fill="none" stroke="#d63031" stroke-width="2"/>
+  <!-- khu vực phải -->
+  <rect x="322" y="60" width="186" height="228" fill="#ffffff" stroke="#c6ced6"/>
+  <text x="332" y="82" font-size="14" font-weight="700" fill="#17283b">Kế hoạch Nhóm.docx</text>
+  <text x="332" y="106" font-size="13" fill="#0b6aa2">Chi tiết</text>
+  <text x="420" y="106" font-size="13" fill="#4a5866">Hoạt động</text>
+  <line x1="330" y1="112" x2="384" y2="112" stroke="#0b6aa2" stroke-width="2"/>
+  <text x="332" y="134" font-size="13" fill="#17283b">Người có quyền truy cập</text>
+  <circle cx="340" cy="152" r="8" fill="#4a5866"/><circle cx="360" cy="152" r="8" fill="#b7791f"/><circle cx="380" cy="152" r="8" fill="#0b6aa2"/><circle cx="400" cy="152" r="8" fill="#6c3483"/>
+  <text x="332" y="182" font-size="13" fill="#0b6aa2">Quản lý quyền truy cập</text>
+  <text x="332" y="210" font-size="13" fill="#17283b">Thuộc tính hệ thống</text>
+  <text x="332" y="234" font-size="13" fill="#4a5866">Loại: Word</text>
+  <text x="332" y="256" font-size="13" fill="#4a5866">Kích thước: 12 KB</text>
+  <rect x="318" y="56" width="194" height="236" rx="4" fill="none" stroke="#d63031" stroke-width="2"/>
+  <!-- số chú thích -->
+  <g font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <circle cx="106" cy="73" r="9" fill="#d63031"/><text x="106" y="78">1</text>
+    <circle cx="386" cy="30" r="9" fill="#d63031"/><text x="386" y="35">2</text>
+    <circle cx="300" cy="104" r="9" fill="#d63031"/><text x="300" y="109">3</text>
+    <circle cx="496" cy="74" r="9" fill="#d63031"/><text x="496" y="79">4</text>
+  </g>
+  <!-- chú thích -->
+  <g font-size="13" fill="#17283b">
+    <circle cx="20" cy="318" r="9" fill="#d63031"/><text x="20" y="323" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="36" y="323">Lệnh tạo mới thư mục, tệp hoặc tải thư mục, tệp lên từ máy tính</text>
+    <circle cx="20" cy="346" r="9" fill="#d63031"/><text x="20" y="351" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="36" y="351">Ô tìm kiếm trong ổ đĩa trực tuyến</text>
+    <circle cx="20" cy="374" r="9" fill="#d63031"/><text x="20" y="379" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="36" y="379">Khu vực hiển thị các thư mục và tệp trong ổ đĩa trực tuyến</text>
+    <circle cx="20" cy="402" r="9" fill="#d63031"/><text x="20" y="407" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="36" y="407">Khu vực hiển thị các thông tin chi tiết của tệp, thư mục đang chọn</text>
+  </g>
+</svg>

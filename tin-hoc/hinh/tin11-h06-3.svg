@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Bảng lệnh hiện ra khi nháy chuột vào lệnh Mới trong Google Drive: Thư mục, Tải tệp lên, Tải thư mục lên, Google Tài liệu, Google Trang tính, Google Trang trình bày, Google Biểu mẫu, Ứng dụng khác</title>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <rect x="20" y="20" width="80" height="30" rx="15" fill="#ffffff" stroke="#6b7785"/>
+  <text x="34" y="40" font-size="14" fill="#17283b"><tspan fill="#d63031" font-weight="700">+</tspan> Mới</text>
+  <path d="M60,52 v14" stroke="#6b7785" stroke-width="2"/>
+  <rect x="40" y="66" width="290" height="226" rx="4" fill="#ffffff" stroke="#9aa5b1"/>
+  <g font-size="14" fill="#17283b">
+    <rect x="52" y="78" width="14" height="12" fill="none" stroke="#4a5866"/>
+    <text x="78" y="90">Thư mục</text>
+    <line x1="40" y1="102" x2="330" y2="102" stroke="#dde3e9"/>
+    <rect x="46" y="106" width="278" height="28" fill="#e3effb" stroke="#0b6aa2" stroke-width="2"/>
+    <text x="54" y="125" fill="#0b6aa2">↑</text>
+    <text x="78" y="125" font-weight="700">Tải tệp lên</text>
+    <text x="54" y="155" fill="#4a5866">↑</text>
+    <text x="78" y="155">Tải thư mục lên</text>
+    <line x1="40" y1="168" x2="330" y2="168" stroke="#dde3e9"/>
+    <rect x="52" y="177" width="12" height="14" fill="#4285f4"/><text x="78" y="189">Google Tài liệu</text><text x="312" y="189">›</text>
+    <rect x="52" y="201" width="12" height="14" fill="#0f9d58"/><text x="78" y="213">Google Trang tính</text><text x="312" y="213">›</text>
+    <rect x="52" y="225" width="12" height="14" fill="#f4b400"/><text x="78" y="237">Google Trang trình bày</text><text x="312" y="237">›</text>
+    <rect x="52" y="249" width="12" height="14" fill="#7e57c2"/><text x="78" y="261">Google Biểu mẫu</text><text x="312" y="261">›</text>
+    <text x="78" y="283">Ứng dụng khác</text><text x="312" y="283">›</text>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <path d="M332,120 h30" stroke="#d63031" stroke-width="2"/>
+    <text x="368" y="116">Chọn “Tải tệp lên”</text>
+    <text x="368" y="134">để tải tệp từ máy tính</text>
+    <text x="368" y="152">lên ổ đĩa trực tuyến</text>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 470" width="520" height="470" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp thoại Chia sẻ với mọi người và nhóm: nhập địa chỉ thư điện tử, tích Thông báo cho những người này, chọn chế độ Người xem, Người nhận xét, Người chỉnh sửa, soạn lời nhắn, nháy Gửi</title>
+  <rect width="520" height="470" fill="#fbf8f1"/>
+  <rect x="10" y="10" width="500" height="300" rx="8" fill="#ffffff" stroke="#6b7785"/>
+  <text x="24" y="40" font-size="16" fill="#17283b">← Chia sẻ với mọi người và nhóm</text>
+  <!-- người nhận -->
+  <rect x="24" y="54" width="300" height="56" rx="4" fill="#ffffff" stroke="#0b6aa2"/>
+  <g font-size="13" fill="#17283b">
+    <rect x="30" y="60" width="132" height="22" rx="11" fill="#eef2f6"/><text x="38" y="76">Minh Quang Lê ✕</text>
+    <rect x="168" y="60" width="140" height="22" rx="11" fill="#eef2f6"/><text x="176" y="76">Bình Minh Dang ✕</text>
+    <rect x="30" y="84" width="90" height="22" rx="11" fill="#eef2f6"/><text x="38" y="100">Le Nhat ✕</text>
+  </g>
+  <!-- chế độ -->
+  <rect x="334" y="60" width="164" height="26" rx="4" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="344" y="78" font-size="13" fill="#17283b">Người chỉnh sửa ▾</text>
+  <rect x="334" y="90" width="164" height="92" rx="4" fill="#ffffff" stroke="#9aa5b1"/>
+  <g font-size="13" fill="#17283b">
+    <text x="360" y="112">Người xem</text>
+    <text x="360" y="140">Người nhận xét</text>
+    <rect x="336" y="152" width="160" height="26" fill="#e3effb"/>
+    <text x="342" y="170" fill="#0b6aa2">✓</text>
+    <text x="360" y="170" font-weight="700">Người chỉnh sửa</text>
+  </g>
+  <!-- tích -->
+  <rect x="24" y="122" width="14" height="14" fill="#0b6aa2"/>
+  <text x="26" y="134" font-size="12" fill="#ffffff">✓</text>
+  <text x="46" y="134" font-size="13" fill="#17283b">Thông báo cho những người này</text>
+  <!-- lời nhắn -->
+  <rect x="24" y="146" width="300" height="118" rx="4" fill="#f6f8fa" stroke="#c6ced6"/>
+  <g font-size="13" fill="#17283b">
+    <text x="32" y="164" fill="#4a5866">Lời nhắn</text>
+    <text x="32" y="182">Chào các bạn!</text>
+    <text x="32" y="200">Mình gửi các bạn bản Kế hoạch chung</text>
+    <text x="32" y="218">của nhóm. Các bạn đọc và cho ý kiến nhé!</text>
+    <text x="32" y="236">Thân ái,</text>
+  </g>
+  <rect x="32" y="242" width="160" height="18" rx="3" fill="#ffffff" stroke="#c6ced6"/>
+  <text x="38" y="256" font-size="13" fill="#2b579a">W Kế hoạch Nhóm.docx</text>
+  <!-- nút -->
+  <text x="370" y="292" font-size="14" fill="#17283b">Hủy</text>
+  <rect x="420" y="274" width="70" height="28" rx="4" fill="#3b6fd8"/>
+  <text x="455" y="293" font-size="14" fill="#ffffff" text-anchor="middle">Gửi</text>
+  <!-- số -->
+  <g font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <circle cx="318" cy="100" r="9" fill="#d63031"/><text x="318" y="105">1</text>
+    <circle cx="300" cy="129" r="9" fill="#d63031"/><text x="300" y="134">2</text>
+    <circle cx="486" cy="140" r="9" fill="#d63031"/><text x="486" y="145">3</text>
+    <circle cx="310" cy="182" r="9" fill="#d63031"/><text x="310" y="187">4</text>
+    <circle cx="410" cy="288" r="9" fill="#d63031"/><text x="410" y="293">5</text>
+  </g>
+  <!-- chú thích -->
+  <g font-size="13" fill="#17283b">
+    <circle cx="20" cy="334" r="9" fill="#d63031"/><text x="20" y="339" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="36" y="339">Nhập địa chỉ thư điện tử của các thành viên trong nhóm</text>
+    <circle cx="20" cy="360" r="9" fill="#d63031"/><text x="20" y="365" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="36" y="365">Tích chọn để các thành viên đều nhận được thư điện tử thông báo</text>
+    <circle cx="20" cy="386" r="9" fill="#d63031"/><text x="20" y="391" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="36" y="391">Chọn chế độ chia sẻ (phân quyền) cho các thành viên</text>
+    <circle cx="20" cy="412" r="9" fill="#d63031"/><text x="20" y="417" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="36" y="417">Soạn thảo lời nhắn đến các thành viên được chia sẻ</text>
+    <circle cx="20" cy="438" r="9" fill="#d63031"/><text x="20" y="443" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+    <text x="36" y="443">Nháy chọn để gửi thông báo chia sẻ</text>
+  </g>
+</svg>

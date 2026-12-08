@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 310" width="520" height="310" font-family="Segoe UI, Arial, sans-serif">
+  <title>Sơ đồ năm điều nên làm khi tham gia mạng xã hội</title>
+  <rect width="520" height="310" fill="#fbf8f1"/>
+  <g fill="none" stroke="#3aa0c8" stroke-width="4" stroke-linecap="round">
+    <path d="M104 155 C122 155 118 39 140 39"/>
+    <path d="M104 155 C122 155 118 101 140 101"/>
+    <path d="M104 155 H140"/>
+    <path d="M104 155 C122 155 118 201 140 201"/>
+    <path d="M104 155 C122 155 118 263 140 263"/>
+  </g>
+  <rect x="12" y="128" width="92" height="54" rx="12" fill="#1f7fb5"/>
+  <text x="58" y="162" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">NÊN</text>
+  <g stroke="none">
+    <rect x="140" y="14" width="368" height="50" rx="25" fill="#3aa0c8"/>
+    <rect x="140" y="76" width="368" height="50" rx="25" fill="#2e9e6e"/>
+    <rect x="140" y="138" width="368" height="34" rx="17" fill="#5f9425"/>
+    <rect x="140" y="184" width="368" height="34" rx="17" fill="#23927d"/>
+    <rect x="140" y="230" width="368" height="66" rx="22" fill="#1f6fae"/>
+  </g>
+  <g fill="#ffffff" stroke="#17283b" stroke-width="1">
+    <circle cx="150" cy="39" r="12"/><circle cx="150" cy="101" r="12"/><circle cx="150" cy="155" r="12"/><circle cx="150" cy="201" r="12"/><circle cx="150" cy="263" r="12"/>
+  </g>
+  <g font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">
+    <text x="150" y="44">1</text><text x="150" y="106">2</text><text x="150" y="160">3</text><text x="150" y="206">4</text><text x="150" y="268">5</text>
+  </g>
+  <g font-size="13" fill="#ffffff">
+    <text x="170" y="35">Tìm hiểu và tuân thủ các điều khoản quy định</text>
+    <text x="170" y="53">khi tham gia mạng xã hội</text>
+    <text x="170" y="97">Tuyên truyền và tham gia hướng dẫn sử dụng</text>
+    <text x="170" y="115">mạng xã hội an toàn, có văn hoá</text>
+    <text x="170" y="160">Chia sẻ thông tin chính thống, thông tin tích cực</text>
+    <text x="170" y="206">Quảng bá hình ảnh tốt đẹp của con người Việt Nam</text>
+    <text x="170" y="250">Quản lí, bảo mật thông tin cá nhân, thông báo kịp</text>
+    <text x="170" y="268">thời cho cơ quan chức năng và người thân</text>
+    <text x="170" y="286">khi bị mất quyền kiểm soát</text>
+  </g>
+</svg>

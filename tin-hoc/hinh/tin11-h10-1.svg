@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 513" width="520" height="513" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 10.1. Ví dụ truy xuất dữ liệu: ghép điểm cuối kì I các môn theo danh sách lớp 11A</title>
+<rect width="520" height="513" fill="#fbf8f1"/>
+<!-- Tiêu đề các bảng -->
+<g fill="#fbe3a0">
+  <rect x="160" y="8" width="200" height="23"/>
+  <rect x="6" y="152" width="244" height="40"/>
+  <rect x="270" y="152" width="244" height="40"/>
+  <rect x="4" y="354" width="512" height="23"/>
+</g>
+<g font-size="13" font-weight="700" fill="#5a3a00" text-anchor="middle">
+  <text x="260" y="25">DANH SÁCH LỚP 11A</text>
+  <text x="128" y="169">ĐĐG CUỐI KÌ I</text>
+  <text x="128" y="186">MÔN TOÁN LỚP 11A</text>
+  <text x="392" y="169">ĐĐG CUỐI KÌ I</text>
+  <text x="392" y="186">MÔN ĐỊA LÍ LỚP 11A</text>
+  <text x="260" y="371">BẢNG ĐĐG CÁC MÔN CUỐI HỌC KÌ I LỚP 11A</text>
+</g>
+<!-- Hàng tiêu đề cột -->
+<g fill="#f6c453" stroke="#fff" stroke-width="1.5">
+  <rect x="160" y="31" width="36" height="22"/><rect x="196" y="31" width="164" height="22"/>
+  <rect x="6" y="192" width="30" height="22"/><rect x="36" y="192" width="128" height="22"/><rect x="164" y="192" width="86" height="22"/>
+  <rect x="270" y="192" width="30" height="22"/><rect x="300" y="192" width="128" height="22"/><rect x="428" y="192" width="86" height="22"/>
+  <rect x="4" y="377" width="28" height="38"/><rect x="32" y="377" width="124" height="38"/>
+  <rect x="156" y="377" width="45" height="38"/><rect x="201" y="377" width="45" height="38"/><rect x="246" y="377" width="45" height="38"/><rect x="291" y="377" width="45" height="38"/>
+  <rect x="336" y="377" width="45" height="38"/><rect x="381" y="377" width="45" height="38"/><rect x="426" y="377" width="45" height="38"/><rect x="471" y="377" width="45" height="38"/>
+</g>
+<g font-size="13" font-weight="700" fill="#3b2a00" text-anchor="middle">
+  <text x="178" y="47">STT</text><text x="278" y="47">Họ và tên</text>
+  <text x="21" y="208">STT</text><text x="100" y="208">Họ và tên</text><text x="207" y="208">ĐĐG cuối kì</text>
+  <text x="285" y="208">STT</text><text x="364" y="208">Họ và tên</text><text x="471" y="208">ĐĐG cuối kì</text>
+  <text x="18" y="401">STT</text><text x="94" y="401">Họ và tên</text><text x="178.5" y="401">Toán</text>
+  <text x="223.5" y="392">Tin</text><text x="223.5" y="408">học</text>
+  <text x="268.5" y="392">Vật</text><text x="268.5" y="408">lí</text>
+  <text x="313.5" y="392">Hoá</text><text x="313.5" y="408">học</text>
+  <text x="358.5" y="392">Sinh</text><text x="358.5" y="408">học</text>
+  <text x="403.5" y="392">Ngữ</text><text x="403.5" y="408">văn</text>
+  <text x="448.5" y="392">Lịch</text><text x="448.5" y="408">sử</text>
+  <text x="493.5" y="392">Địa</text><text x="493.5" y="408">lí</text>
+</g>
+<!-- Ô dữ liệu -->
+<g fill="#d6eef5" stroke="#fff" stroke-width="1.5">
+  <rect x="160" y="53" width="36" height="88"/><rect x="196" y="53" width="164" height="88"/>
+  <rect x="6" y="214" width="30" height="88"/><rect x="36" y="214" width="128" height="88"/><rect x="164" y="214" width="86" height="88"/>
+  <rect x="270" y="214" width="30" height="88"/><rect x="300" y="214" width="128" height="88"/><rect x="428" y="214" width="86" height="88"/>
+  <rect x="4" y="415" width="28" height="88"/><rect x="32" y="415" width="124" height="88"/>
+  <rect x="156" y="415" width="45" height="88"/><rect x="201" y="415" width="45" height="88"/><rect x="246" y="415" width="45" height="88"/><rect x="291" y="415" width="45" height="88"/>
+  <rect x="336" y="415" width="45" height="88"/><rect x="381" y="415" width="45" height="88"/><rect x="426" y="415" width="45" height="88"/><rect x="471" y="415" width="45" height="88"/>
+</g>
+<!-- Kẻ ngang giữa các dòng -->
+<g stroke="#fff" stroke-width="1.5">
+  <line x1="160" y1="75" x2="360" y2="75"/><line x1="160" y1="97" x2="360" y2="97"/><line x1="160" y1="119" x2="360" y2="119"/>
+  <line x1="6" y1="236" x2="250" y2="236"/><line x1="6" y1="258" x2="250" y2="258"/><line x1="6" y1="280" x2="250" y2="280"/>
+  <line x1="270" y1="236" x2="514" y2="236"/><line x1="270" y1="258" x2="514" y2="258"/><line x1="270" y1="280" x2="514" y2="280"/>
+  <line x1="4" y1="437" x2="516" y2="437"/><line x1="4" y1="459" x2="516" y2="459"/><line x1="4" y1="481" x2="516" y2="481"/>
+</g>
+<g font-size="14" fill="#1d3340">
+  <text x="202" y="69">Dương Hoàng Anh</text><text x="202" y="91">Lương Việt Anh</text><text x="202" y="113">Nguyễn Kì Duyên</text><text x="202" y="135">...</text>
+  <text x="42" y="230">Dương Hoàng Anh</text><text x="42" y="252">Lương Việt Anh</text><text x="42" y="274">Nguyễn Kì Duyên</text><text x="42" y="296">...</text>
+  <text x="306" y="230">Dương Hoàng Anh</text><text x="306" y="252">Lương Việt Anh</text><text x="306" y="274">Nguyễn Kì Duyên</text><text x="306" y="296">...</text>
+  <text x="38" y="431">Dương Hoàng Anh</text><text x="38" y="453">Lương Việt Anh</text><text x="38" y="475">Nguyễn Kì Duyên</text><text x="38" y="497">...</text>
+</g>
+<g font-size="14" fill="#1d3340" text-anchor="middle">
+  <text x="178" y="69">1</text><text x="178" y="91">2</text><text x="178" y="113">3</text>
+  <text x="21" y="230">1</text><text x="21" y="252">2</text><text x="21" y="274">3</text>
+  <text x="207" y="230">8</text><text x="207" y="252">5</text><text x="207" y="274">9</text>
+  <text x="285" y="230">1</text><text x="285" y="252">2</text><text x="285" y="274">3</text>
+  <text x="471" y="230">6</text><text x="471" y="252">8</text><text x="471" y="274">7</text>
+  <text x="18" y="431">1</text><text x="18" y="453">2</text><text x="18" y="475">3</text>
+  <text x="178.5" y="431">8</text><text x="223.5" y="431">10</text><text x="268.5" y="431">10</text><text x="313.5" y="431">9</text><text x="358.5" y="431">10</text><text x="403.5" y="431">6</text><text x="448.5" y="431">8</text><text x="493.5" y="431">6</text>
+  <text x="178.5" y="453">5</text><text x="223.5" y="453">6</text><text x="268.5" y="453">6</text><text x="313.5" y="453">7</text><text x="358.5" y="453">6</text><text x="403.5" y="453">7</text><text x="448.5" y="453">8</text><text x="493.5" y="453">8</text>
+  <text x="178.5" y="475">9</text><text x="223.5" y="475">10</text><text x="268.5" y="475">10</text><text x="313.5" y="475">10</text><text x="358.5" y="475">8</text><text x="403.5" y="475">6</text><text x="448.5" y="475">7</text><text x="493.5" y="475">7</text>
+  <text x="260" y="248" font-size="16">...</text>
+</g>
+<!-- Mũi tên ghép dữ liệu xuống bảng chung -->
+<g stroke="#1f7fc4" stroke-width="4">
+  <line x1="150" y1="308" x2="200" y2="338"/><line x1="260" y1="308" x2="260" y2="338"/><line x1="370" y1="308" x2="320" y2="338"/>
+</g>
+<g fill="#1f7fc4">
+  <polygon points="207,343 191,341 202,330"/><polygon points="260,348 252,336 268,336"/><polygon points="313,343 318,330 329,341"/>
+</g>
+</svg>

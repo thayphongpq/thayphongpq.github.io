@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 262" width="520" height="262" font-family="Segoe UI, Arial, sans-serif">
+  <title>Sơ đồ năm điều không nên làm khi tham gia mạng xã hội</title>
+  <rect width="520" height="262" fill="#fbf8f1"/>
+  <g fill="none" stroke="#e98a4a" stroke-width="4" stroke-linecap="round">
+    <path d="M104 131 C122 131 118 31 140 31"/>
+    <path d="M104 131 C122 131 118 77 140 77"/>
+    <path d="M104 131 C122 131 118 123 140 123"/>
+    <path d="M104 131 C122 131 118 177 140 177"/>
+    <path d="M104 131 C122 131 118 231 140 231"/>
+  </g>
+  <rect x="8" y="100" width="96" height="62" rx="12" fill="#e2632b"/>
+  <g font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="56" y="126">KHÔNG</text>
+    <text x="56" y="148">NÊN</text>
+  </g>
+  <g stroke="none">
+    <rect x="140" y="14" width="368" height="34" rx="17" fill="#a8458f"/>
+    <rect x="140" y="60" width="368" height="34" rx="17" fill="#c2416b"/>
+    <rect x="140" y="106" width="368" height="34" rx="17" fill="#c8552d"/>
+    <rect x="140" y="152" width="368" height="50" rx="22" fill="#b8324a"/>
+    <rect x="140" y="214" width="368" height="34" rx="17" fill="#b9700f"/>
+  </g>
+  <g fill="#ffffff" stroke="#17283b" stroke-width="1">
+    <circle cx="150" cy="31" r="12"/><circle cx="150" cy="77" r="12"/><circle cx="150" cy="123" r="12"/><circle cx="150" cy="177" r="12"/><circle cx="150" cy="231" r="12"/>
+  </g>
+  <g font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">
+    <text x="150" y="36">1</text><text x="150" y="82">2</text><text x="150" y="128">3</text><text x="150" y="182">4</text><text x="150" y="236">5</text>
+  </g>
+  <g font-size="13" fill="#ffffff">
+    <text x="170" y="36">Đăng tải nội dung vi phạm pháp luật</text>
+    <text x="170" y="82">Sử dụng từ ngữ gây thù hận, kích động bạo lực</text>
+    <text x="170" y="128">Sử dụng ngôn ngữ phản cảm, vô văn hoá</text>
+    <text x="170" y="173">Tung tin giả, sai sự thật hoặc xúc phạm</text>
+    <text x="170" y="191">cá nhân, tổ chức</text>
+    <text x="170" y="236">Quảng cáo, kinh doanh dịch vụ trái phép</text>
+  </g>
+</svg>

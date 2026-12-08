@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 380" width="520" height="380" font-family="Segoe UI, Arial, sans-serif">
+  <title>Bảng chọn Ai sẽ nhìn thấy nội dung này: Công khai, Bạn bè, Bạn bè ngoại trừ, Bạn bè cụ thể, Chỉ mình tôi, Xem tất cả</title>
+  <rect width="520" height="380" fill="#fbf8f1"/>
+  <!-- nút đang chọn -->
+  <rect x="250" y="14" width="160" height="30" rx="4" fill="#4267b2"/>
+  <circle cx="266" cy="25" r="4" fill="#ffffff"/>
+  <path d="M259 36 a7 6 0 0 1 14 0 z" fill="#ffffff"/>
+  <text x="280" y="34" font-size="13" fill="#ffffff">Bạn bè ngoại trừ... ▾</text>
+  <!-- bảng chọn -->
+  <rect x="110" y="44" width="300" height="322" fill="#ffffff" stroke="#9aa5b1"/>
+  <g font-size="13" fill="#17283b">
+    <text x="124" y="68" fill="#5b6877">Ai sẽ nhìn thấy nội dung này?</text>
+    <line x1="110" y1="80" x2="410" y2="80" stroke="#e1e5ea"/>
+    <!-- Công khai -->
+    <circle cx="140" cy="102" r="9" fill="none" stroke="#5b6877" stroke-width="2"/>
+    <path d="M131 102 h18 M140 93 c-6 6 -6 12 0 18 M140 93 c6 6 6 12 0 18" stroke="#5b6877" stroke-width="1.2" fill="none"/>
+    <text x="160" y="104" font-size="14" font-weight="700">Công khai</text>
+    <text x="160" y="122" fill="#5b6877">Mọi người trên hoặc ngoài Facebook</text>
+    <!-- Bạn bè -->
+    <circle cx="136" cy="149" r="4" fill="#5b6877"/>
+    <circle cx="146" cy="149" r="4" fill="#5b6877"/>
+    <path d="M129 161 a7 6 0 0 1 14 0 z M139 161 a7 6 0 0 1 14 0 z" fill="#5b6877"/>
+    <text x="160" y="158" font-size="14" font-weight="700">Bạn bè</text>
+    <text x="160" y="176" fill="#5b6877">Bạn bè của bạn trên Facebook</text>
+    <!-- Bạn bè ngoại trừ -->
+    <rect x="111" y="190" width="298" height="34" fill="#eef3fb"/>
+    <text x="116" y="212" font-size="14" fill="#1b74e4">✓</text>
+    <circle cx="140" cy="202" r="4" fill="#5b6877"/>
+    <path d="M133 214 a7 6 0 0 1 14 0 z" fill="#5b6877"/>
+    <text x="160" y="212" font-size="14" font-weight="700">Bạn bè ngoại trừ...</text>
+    <!-- Bạn bè cụ thể -->
+    <circle cx="140" cy="244" r="4" fill="#5b6877"/>
+    <path d="M133 256 a7 6 0 0 1 14 0 z" fill="#5b6877"/>
+    <text x="160" y="254" font-size="14" font-weight="700">Bạn bè cụ thể</text>
+    <!-- Chỉ mình tôi -->
+    <rect x="133" y="287" width="14" height="11" rx="2" fill="#5b6877"/>
+    <path d="M136 287 v-4 a4 4 0 0 1 8 0 v4" stroke="#5b6877" stroke-width="2" fill="none"/>
+    <text x="160" y="296" font-size="14" font-weight="700">Chỉ mình tôi</text>
+    <text x="160" y="314" fill="#5b6877">Chỉ mình tôi</text>
+    <line x1="110" y1="328" x2="410" y2="328" stroke="#e1e5ea"/>
+    <text x="128" y="352" fill="#5b6877">▾ Xem tất cả</text>
+  </g>
+</svg>
