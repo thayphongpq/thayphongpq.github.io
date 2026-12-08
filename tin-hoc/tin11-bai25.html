@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 25. Phần mềm chỉnh sửa ảnh – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 25</small>Phần mềm chỉnh sửa ảnh</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 116–121.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Làm quen với phần mềm chỉnh sửa ảnh.</li>
+  <li>Thực hiện được một số thao tác cơ bản với ảnh: phóng to, thu nhỏ, xoay, cắt ảnh.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Nếu chỉ muốn lấy phần hình ảnh dãy nhà từ bức ảnh như Hình 25.1, em cần sử dụng phần mềm nào? Phần mềm đó có những chức năng gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Dùng <b>phần mềm chỉnh sửa ảnh</b>, ví dụ <b>GIMP</b>. Phần mềm này có thể <b>xoay</b> ảnh cho thẳng lại, <b>cắt</b> bỏ phần không cần (chỉ giữ dãy nhà), <b>phóng to, thu nhỏ</b> để quan sát, thay đổi kích thước, độ phân giải và xuất ra tệp ảnh (jpg, png...).</p></details></div>
+<figure class="hinh"><img src="hinh/tin11-h25-1.svg" width="520" height="280" alt="Ảnh chụp đường phố bị nghiêng: dãy nhà nhiều tầng và cây thông cao đều nghiêng lệch so với khung ảnh, góc trên bên trái có cành cây tối che bớt. Bên cạnh có một đường thẳng đứng để so sánh."><figcaption>Hình 25.1. Một ảnh bị nghiêng (hình vẽ mô phỏng ảnh chụp trong SGK)</figcaption></figure>
+
+<h2>1. Giới thiệu ảnh số</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Megapixel là gì?</b> Trong các quảng cáo về ưu điểm của điện thoại, em thường nghe nói đến camera nhiều megapixel. Em có biết megapixel là gì và có ý nghĩa thế nào với máy ảnh không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p><b>Mega</b> nghĩa là triệu, <b>pixel</b> là điểm ảnh, nên <b>megapixel</b> là một triệu điểm ảnh. Số megapixel cho biết bức ảnh camera chụp được có khoảng bao nhiêu triệu điểm ảnh. Ví dụ ảnh 2560 × 1920 pixel có 4 915 200 điểm ảnh, xấp xỉ 5 triệu → camera 5 megapixel. Ảnh càng nhiều điểm ảnh thì chứa càng nhiều thông tin, có thể in ở kích thước lớn hơn mà vẫn rõ nét.</p></details></div>
+
+<p><b>Ảnh số</b> (digital image) là biểu diễn số của hình ảnh. <b>Ảnh bitmap</b> là một trong các loại ảnh số phổ biến với nhiều định dạng khác nhau như <b>bmp, jpeg, png, gif, psd</b>,...</p>
+<p>Ảnh bitmap thường được chụp từ camera hay máy quét,... là tập hợp các <b>điểm ảnh</b> (pixel). Mỗi điểm ảnh thường có dạng hình vuông nhỏ xác định bởi cặp <b>(x, y)</b> tương ứng với vị trí của điểm trên ảnh và được gán một bộ giá trị hữu hạn, rời rạc để biểu thị màu sắc, mật độ và cường độ tại điểm ảnh đó.</p>
+<p>Độ rõ nét của hình ảnh phụ thuộc vào <b>độ phân giải</b>, thường được xác định bởi số điểm ảnh trên một inch (<b>dpi</b> – dots per inch hay <b>ppi</b> – pixels per inch), chẳng hạn ảnh dùng để in thường có độ phân giải <b>ít nhất là 300 dpi</b>. Hai bức ảnh có cùng kích thước, ảnh sắc nét hơn là ảnh có độ phân giải cao hơn, chứa nhiều thông tin và có dung lượng lớn hơn.</p>
+<p>Ví dụ, ảnh cỡ 10 × 15 cm (xấp xỉ 4 × 6 inch) có độ phân giải 300 dpi có chiều rộng là 1200 pixel (bằng 4 × 300) và chiều dài là 1800 pixel (bằng 6 × 300). Nếu tệp ảnh 1200 × 1800 pixel này được in với độ phân giải 400 dpi thì ảnh nhận được có kích thước cỡ 3 × 4,5 inch.</p>
+<p><b>Số lượng điểm ảnh</b> là một cách khác để thể hiện độ phân giải của ảnh, là số điểm ảnh của bức ảnh. Ví dụ, camera chụp ảnh có kích thước 2560 × 1920 pixel có 4 915 200 điểm ảnh, xấp xỉ 5 triệu điểm ảnh được gọi là camera 5 <b>megapixel</b>.</p>
+<div class="bang"><table>
+  <tr><th>Muốn tính</th><th>Công thức (theo các ví dụ của SGK)</th><th>Ví dụ</th></tr>
+  <tr><td>Số điểm ảnh mỗi chiều</td><td>kích thước (inch) × độ phân giải (dpi)</td><td>4 inch × 300 dpi = 1200 pixel</td></tr>
+  <tr><td>Kích thước khi in</td><td>số điểm ảnh ÷ độ phân giải</td><td>1800 pixel ÷ 400 dpi = 4,5 inch</td></tr>
+  <tr><td>Tổng số điểm ảnh</td><td>số điểm ảnh chiều ngang × số điểm ảnh chiều dọc</td><td>2560 × 1920 = 4 915 200 ≈ 5 megapixel</td></tr>
+</table></div>
+<div class="ghi-nho"><ul>
+  <li><b>Ảnh số</b> được xác định bởi tập hợp các <b>điểm ảnh</b>, mỗi điểm ảnh có một bộ giá trị thể hiện màu sắc và cường độ.</li>
+  <li><b>Độ phân giải</b> của ảnh thường được xác định bằng số điểm ảnh trên một inch, độ phân giải càng cao thì ảnh càng rõ nét.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Một ảnh có kích thước 600 × 600 pixel nếu in với độ phân giải 100 dpi có kích thước gấp mấy lần ảnh đó in với độ phân giải 200 dpi?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>In với 100 dpi: 600 ÷ 100 = 6, ảnh cỡ <b>6 × 6 inch</b>. In với 200 dpi: 600 ÷ 200 = 3, ảnh cỡ <b>3 × 3 inch</b>. Vậy mỗi chiều gấp <b>2 lần</b> (diện tích tờ ảnh gấp 4 lần).</p></details>
+
+<h2>2. Phần mềm chỉnh sửa ảnh</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Phần mềm chỉnh sửa ảnh.</b> Sau khi chụp ảnh kỉ yếu lớp, Minh tập hợp và chỉnh lại các ảnh trước khi in. Em có biết Minh có thể dùng phần mềm nào để thực hiện việc đó không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Minh có thể dùng một <b>phần mềm chỉnh sửa ảnh</b>, ví dụ <b>GIMP</b> (miễn phí, nguồn mở) hoặc Adobe Photoshop, để xoay, cắt, đổi kích thước, độ phân giải của ảnh trước khi in.</p></details></div>
+
+<p>Phần mềm chỉnh sửa ảnh cung cấp công cụ cho phép người sử dụng chỉnh sửa, thay đổi giúp cho ảnh đẹp, rõ nét hơn và có thể <b>cắt bỏ</b> những phần không cần thiết hay <b>thêm vào</b> các chi tiết khác. Các phần mềm chỉnh sửa ảnh đều có các chức năng cơ bản giống nhau và trong khuôn khổ sách này chúng ta sử dụng phần mềm nguồn mở <b>GIMP</b> (<b>G</b>NU <b>I</b>mage <b>M</b>anipulation <b>P</b>rogram).</p>
+<p>Tệp tin chính của GIMP là <b>xcf</b>, loại tệp này có thể lưu trữ nhiều lớp, chứa thông tin về ảnh, độ trong suốt,... và nhiều thông tin khác cùng một dự án. Tuy nhiên, phần mềm làm việc được với nhiều loại tệp tin khác như bmp, jpeg, png,...</p>
+<p><b>Hướng dẫn cài đặt:</b> Truy cập trang web <b>http://www.gimp.org/downloads/</b>, chọn bản phù hợp tải về và cài đặt theo hướng dẫn.</p>
+
+<h3>a) Giao diện của GIMP</h3>
+<p>Màn hình làm việc của GIMP có thể có dạng như Hình 25.2 (<b>chế độ một cửa sổ</b>). Chế độ mặc định là <b>nhiều cửa sổ</b>, mỗi cửa sổ hiển thị một chức năng của GIMP. Để chuyển sang chế độ một cửa sổ, chọn <b>Windows → Single-window Mode</b>.</p>
+<p>Giao diện GIMP bao gồm:</p>
+<ol>
+  <li><b>Thanh bảng chọn:</b> chứa các lệnh thường dùng liên quan đến tệp ảnh, các lệnh mở, lưu tệp ảnh.</li>
+  <li><b>Bảng công cụ:</b> chứa các công cụ cơ bản của phần mềm như di chuyển, sao chép, cắt phần ảnh đang chọn, thêm chữ, tạo các hiệu ứng đặc biệt,...</li>
+  <li><b>Hộp tuỳ chọn công cụ:</b> nằm dưới hộp công cụ, hiển thị các thuộc tính liên quan đến công cụ đang sử dụng.</li>
+  <li><b>Vùng hiển thị ảnh:</b> hiển thị ảnh đang chỉnh sửa. Có thể quan sát và so sánh ảnh trước và sau mỗi bước chỉnh sửa bằng cách chọn chế độ xem trước (<b>Split view</b>) ở khung bên phải.</li>
+  <li><b>Các hộp chức năng:</b> gồm phần trên chứa các hộp tuỳ chọn của cọ vẽ (<b>Brushes</b>), mẫu màu (<b>Patterns</b>), chuyển màu (<b>Gradients</b>), phía dưới là hộp quản lí lớp ảnh (<b>Layer</b>), hộp quản lí kênh màu (<b>Channels</b>),...</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin11-h25-2.svg" width="520" height="410" alt="Sơ đồ giao diện GIMP chế độ một cửa sổ có 5 vùng đánh số. 1: thanh bảng chọn ở trên cùng gồm File, Edit, Select, View, Image, Layer, Colors, Tools, Filters, Windows, Help. 2: bảng công cụ ở góc trái trên, gồm các biểu tượng công cụ và ô màu. 3: hộp tuỳ chọn công cụ ngay dưới bảng công cụ, đang hiện tuỳ chọn của Zoom (Auto-resize window, Direction, Zoom in, Zoom out). 4: vùng hiển thị ảnh ở giữa, có thước đo ở trên và bên trái. 5: các hộp chức năng ở bên phải, phần trên là Brushes, Patterns, Gradients, phần dưới là Layers, Channels, Paths với danh sách các lớp ảnh."><figcaption>Hình 25.2. Chế độ hiển thị một cửa sổ của GIMP (sơ đồ giản lược)</figcaption></figure>
+<div class="ghi-nho"><ul>
+  <li>Thông tin ảnh bitmap được biểu diễn bằng các điểm ảnh, mỗi điểm ảnh tương ứng với một vị trí trên ảnh với màu sắc xác định.</li>
+  <li><b>GIMP</b> là phần mềm chỉnh sửa ảnh bitmap miễn phí.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Để xử lí một bức ảnh thiếu sáng em sử dụng những phần mềm nào sau đây?<br>A. GIMP. &nbsp; B. Inkscape. &nbsp; C. PowerPoint.</li>
+  <li>Để thay đổi giao diện hiển thị một cửa sổ của phần mềm GIMP, em thực hiện như thế nào?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. <b>A. GIMP</b> – phần mềm chỉnh sửa ảnh bitmap. Inkscape là phần mềm thiết kế đồ hoạ vectơ (đã học ở Tin học 10), PowerPoint là phần mềm trình chiếu.</p>
+<p>2. Chọn <b>Windows → Single-window Mode</b>.</p></details>
+
+<h3>b) Một số thao tác cơ bản</h3>
+<p>Mở tệp ảnh trong GIMP bằng lệnh <b>File → Open</b> hoặc <b>kéo thả</b> tệp ảnh vào màn hình GIMP. Các chức năng cơ bản nhất trong chỉnh sửa ảnh gồm:</p>
+<div class="bang"><table>
+  <tr><th>Chức năng</th><th>Công cụ</th><th>Cách làm (theo SGK)</th></tr>
+  <tr><td>Phóng to hay thu nhỏ ảnh</td><td><b>Zoom</b> (kính lúp)</td><td>Chọn nút lệnh Zoom trong bảng công cụ rồi nháy chuột vào vị trí muốn phóng to hay thu nhỏ. Cũng có thể nhấn giữ phím <b>Ctrl</b> và lăn nút cuộn của chuột để phóng to hay thu nhỏ tại vị trí của con trỏ.</td></tr>
+  <tr><td>Cắt ảnh</td><td><b>Crop</b> (dao rọc giấy)</td><td>Kéo thả chuột để chọn phần ảnh được giữ lại; phần ảnh bị cắt sẽ được hiển thị mờ đi. Kéo thả chuột tại các điểm trên viền khung để thay đổi phần ảnh được chọn. Kéo thả các điểm bên trong khung để di chuyển ảnh gốc. Nhấn phím <b>Enter</b> để thực hiện cắt ảnh. Nhấn phím <b>Esc</b> để bỏ chọn ảnh.</td></tr>
+  <tr><td>Xoay ảnh</td><td><b>Rotate</b> (hoặc <b>Shift+R</b>)</td><td>Có thể nhập góc xoay và tâm xoay hoặc kéo thả chuột trực tiếp trên ảnh.</td></tr>
+</table></div>
+
+<h2>3. Thực hành</h2>
+<p><i>Hình ảnh và hướng dẫn thực hành trong Bài 25, Bài 26, Bài 27, Bài 28 của SGK sử dụng phần mềm GIMP phiên bản 2.10.24 và giao diện Icon Theme là Legacy để minh hoạ. Các tuỳ chỉnh giao diện như Theme, Icon Theme có thể thay đổi trong mục <b>Edit → Preferences</b>.</i> Nếu máy em cài phiên bản GIMP khác, hình dạng biểu tượng có thể hơi khác nhưng tên lệnh vẫn như trên.</p>
+
+<h3>Nhiệm vụ 1. Mở tệp, quan sát, phóng to, thu nhỏ ảnh trên màn hình</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Khởi động GIMP và mở tệp ảnh (<b>File → Open</b> hoặc kéo thả tệp ảnh vào cửa sổ GIMP).</p>
+<p><b>Bước 2:</b> Chọn nút lệnh <b>Zoom</b> (hình kính lúp) trong bảng công cụ. Trong phần tuỳ chọn công cụ, chọn <b>Zoom in</b> nếu muốn phóng to, chọn <b>Zoom out</b> nếu muốn thu nhỏ (Hình 25.3).</p>
+<p><b>Bước 3:</b> Nháy chuột vào vị trí muốn phóng to, thu nhỏ. Có thể nhấn giữ phím <b>Ctrl</b> trong khi lăn nút cuộn của chuột.</p>
+<figure class="hinh"><img src="hinh/tin11-h25-3.svg" width="520" height="300" alt="Phần bảng công cụ của GIMP: nút Zoom hình kính lúp được khoanh đỏ. Bên dưới là hộp tuỳ chọn công cụ được khoanh đỏ, gồm dòng Zoom, ô đánh dấu Auto-resize window, dòng Direction (Ctrl), nút chọn Zoom in (đang chọn, để phóng to) và Zoom out (để thu nhỏ)."><figcaption>Hình 25.3. Tuỳ chọn công cụ Zoom</figcaption></figure>
+
+<h3>Nhiệm vụ 2. Thay đổi kích thước và độ phân giải của ảnh</h3>
+<p>Vì chất lượng và kích thước của ảnh in ra phụ thuộc vào số điểm ảnh và độ phân giải của ảnh nên cần thay đổi kích thước ảnh hoặc độ phân giải.</p>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Mở tệp ảnh cần thay đổi các thông số kích thước và độ phân giải.</p>
+<p><b>Bước 2:</b> Chọn <b>Image → Scale Image</b>.</p>
+<p><b>Bước 3:</b> Thay đổi các kích thước chiều ngang hoặc chiều cao trong các ô tương ứng <b>Width</b> hay <b>Height</b>. Thay đổi độ phân giải trong các ô <b>X resolution</b> hay <b>Y resolution</b> tuỳ theo mục đích. Rồi nháy nút <b>Scale</b>.</p>
+<p>Đơn vị chiều dài có thể là inches (<b>in</b>), milimeters (<b>mm</b>), points (<b>pt</b>),... Đơn vị của độ phân giải là số điểm ảnh trên một inch (<b>pixels/in</b>).</p>
+<p><b>Lưu ý:</b> Khi thay đổi <b>độ phân giải</b>, số điểm ảnh vẫn <b>giữ nguyên</b>. Khi thay đổi <b>kích thước ảnh</b>, số điểm ảnh <b>thay đổi</b>. Ví dụ, ban đầu ảnh có 3120 × 3120 điểm ảnh với độ phân giải 72 dpi, ảnh in ra có kích thước là 43,3 × 43,3 inch (Hình 25.4a). Khi tăng độ phân giải lên 300 dpi thì ảnh sẽ có kích thước là 10,4 × 10,4 inch nhưng số điểm ảnh vẫn là 3120 × 3120 (Hình 25.4b). Nếu kích thước mỗi chiều giảm một nửa xuống còn 5,2 × 5,2 inch thì số điểm ảnh cũng giảm một nửa mỗi chiều là 1560 × 1560 (Hình 25.4c).</p>
+<figure class="hinh"><img src="hinh/tin11-h25-4.svg" width="520" height="330" alt="Bên trái là hộp thoại Scale Image: mục Image Size có ô Width 43.333 và Height 43.333 (khoanh xanh lá), đơn vị in (khoanh cam), dòng 3120 × 3120 pixels; ô X resolution 72.000 và Y resolution 72.000 (khoanh đỏ), đơn vị pixels/in (khoanh tím); mục Quality: Interpolation Cubic; các nút Help, Reset, Scale, Cancel. Bên phải là bảng ba trường hợp: a) 43.333 inch, 3120 × 3120 điểm ảnh, 72; b) 10.400 inch, 3120 × 3120, 300; c) 5.200 inch, 1560 × 1560, 300. Ghi chú: từ a sang b đổi độ phân giải, số điểm ảnh giữ nguyên; từ b sang c giảm kích thước một nửa, số điểm ảnh mỗi chiều giảm một nửa."><figcaption>Hình 25.4. Thiết lập kích thước hoặc độ phân giải cho ảnh (SGK in ba hộp thoại a, b, c; ở đây vẽ hộp thoại a và bảng so sánh cả ba)</figcaption></figure>
+<p>Hình 25.5 thể hiện kết quả khi in cùng một ảnh (3120 × 3120 điểm ảnh) với các độ phân giải khác nhau trên cùng một cỡ giấy ảnh.</p>
+<figure class="hinh"><img src="hinh/tin11-h25-5.svg" width="520" height="290" alt="Ba tờ giấy ảnh bằng nhau in cùng một ảnh hoa hướng dương. 72 dpi: ảnh khoảng 43,3 inch mỗi chiều, tràn ra ngoài giấy, chỉ in được phần giữa bông hoa. 300 dpi: ảnh 10,4 inch, gần kín tờ giấy. 600 dpi: ảnh 5,2 inch, nằm nhỏ ở giữa tờ giấy."><figcaption>Hình 25.5. In một ảnh với các độ phân giải khác nhau trên cùng cỡ giấy ảnh</figcaption></figure>
+<div class="chu-y"><ul>
+  <li>Nghĩ rằng tăng độ phân giải (X resolution, Y resolution) thì ảnh có thêm điểm ảnh: theo SGK, đổi độ phân giải thì <b>số điểm ảnh giữ nguyên</b>, chỉ kích thước khi in thay đổi (độ phân giải càng cao, ảnh in càng nhỏ).</li>
+  <li>Nhầm chiều tính: kích thước in = số điểm ảnh <b>chia</b> độ phân giải, không phải nhân.</li>
+</ul></div>
+
+<h3>Nhiệm vụ 3. Thực hiện xoay ảnh, cắt ảnh, xuất ra tệp tin ảnh JPG</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Mở tệp ảnh có hình bị nghiêng và có nhiều đối tượng không phù hợp (Hình 25.6 trong SGK chính là ảnh đường phố bị nghiêng như Hình 25.1). Cần xoay để cho hình thẳng lại và cắt bớt để bố cục ảnh đẹp hơn.</p>
+<p><b>Bước 2:</b> Chọn nút lệnh <b>Rotate</b> hoặc nhấn tổ hợp phím <b>Shift+R</b>.</p>
+<p><b>Bước 3:</b> Kéo thả chuột để xoay ảnh đến khi ưng ý. Cách khác, thay đổi giá trị góc quay (<b>Angle</b>), tâm quay trên hộp <b>Rotate</b> (Hình 25.7) rồi nháy chuột vào nút <b>Rotate</b> để xoay hoặc nháy chuột vào nút <b>Reset</b> nếu muốn quay lại hình ảnh ban đầu.</p>
+<figure class="hinh"><img src="hinh/tin11-h25-7.svg" width="520" height="250" alt="Hộp Rotate: ô Angle ghi 5.00 kèm thanh trượt; ô Center X 1494.00 và Center Y 1494.00, đơn vị px; ba nút Reset, Readjust, Rotate. Chú thích: Angle là góc quay, nhập số hoặc kéo thanh trượt; Center X, Center Y là toạ độ tâm quay; Rotate để thực hiện xoay; Reset để về ảnh ban đầu."><figcaption>Hình 25.7. Hộp Rotate điều chỉnh thông số quay</figcaption></figure>
+<figure class="hinh"><img src="hinh/tin11-h25-8.svg" width="520" height="270" alt="Ảnh sau khi xoay: dãy nhà và cây thông đã thẳng đứng, nhưng khung ảnh bị nghiêng (viền đứt nét), ở các góc lộ ra phần trống (ô kẻ caro) không có ảnh."><figcaption>Hình 25.8. Ảnh sau khi xoay</figcaption></figure>
+<p><b>Bước 4:</b> Để cắt ảnh, em chọn nút lệnh <b>Crop</b> hoặc nhấn tổ hợp phím <b>Shift+C</b>.</p>
+<p><b>Bước 5:</b> Kéo thả chuột chọn phần ảnh cần giữ lại.</p>
+<p><b>Bước 6:</b> Thay đổi kích thước và vị trí của khung hình bằng cách kéo thả các nút trên khung. Kéo thả ảnh để di chuyển phần ảnh được giữ lại (Hình 25.9a).</p>
+<p><b>Bước 7:</b> Nhấn phím <b>Enter</b> để hoàn thành việc cắt ảnh (Hình 25.9b).</p>
+<figure class="hinh"><img src="hinh/tin11-h25-9.svg" width="520" height="270" alt="a) Khung cắt màu vàng có các nút ở góc và giữa cạnh bao quanh dãy nhà và cây thông; phần ảnh bên ngoài khung bị làm tối, mờ đi. Mũi tên ghi Enter chỉ sang b) ảnh sau khi cắt: chỉ còn dãy nhà và cây thông, thẳng, hình chữ nhật."><figcaption>Hình 25.9. Thao tác cắt ảnh</figcaption></figure>
+<p><b>Bước 8:</b> Để xuất ảnh dạng jpg, em chọn <b>File → Export</b>. Hộp thoại <b>Export Image</b> như Hình 25.10 xuất hiện.</p>
+<p><b>Bước 9:</b> Nhập tên và đường dẫn cho tệp ảnh.</p>
+<p><b>Bước 10:</b> Nếu muốn thay đổi định dạng ảnh, nháy chuột vào ô <b>Select File Type</b> và chọn loại định dạng.</p>
+<p><b>Bước 11:</b> Chọn <b>Export</b>, một cửa sổ mới xuất hiện ra cho phép điều chỉnh các thông số của ảnh xuất. Nháy chuột chọn nút <b>Export</b> để thực hiện.</p>
+<figure class="hinh"><img src="hinh/tin11-h25-10.svg" width="520" height="350" alt="Hộp thoại Export Image: ô Name ghi anh1.jpg (nhãn Tên tệp tin); Save in folder ghi GIMP (nhãn Đường dẫn); nút Create Folder; cột Places gồm Search, Recently Used, Desktop, Local Disk (D:), Local Disk (C:), Pictures, Documents; vùng danh sách có cột Name, Size, Modified; khung Preview ghi No selection; dưới cùng là ô Show All Files, mục Select File Type (By Extension) (nhãn Định dạng tệp tin xuất) và các nút Help, Export, Cancel."><figcaption>Hình 25.10. Hộp thoại Export Image</figcaption></figure>
+<div class="ghi-nho"><ul>
+  <li><b>Lưu ý:</b> Lệnh <b>Save</b> trong GIMP chỉ sử dụng để lưu tệp tin đang làm việc ở định dạng <b>xcf</b>. Muốn có tệp ảnh jpg (png...) để gửi, in, đăng lên mạng thì dùng <b>File → Export</b>.</li>
+</ul></div>
+<div class="chu-y"><ul>
+  <li>Dùng <b>Save</b> rồi tìm tệp jpg: Save chỉ tạo tệp <b>xcf</b>; tệp jpg phải tạo bằng <b>File → Export</b>.</li>
+  <li>Kéo khung Crop xong nhưng không nhấn <b>Enter</b>: ảnh chưa được cắt. Nhấn <b>Esc</b> là bỏ chọn, không cắt.</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Cho ảnh số có số điểm ảnh là 3000 × 2000 điểm ảnh. Tính kích thước ảnh với mỗi độ phân giải:<br>a) 72 dpi. &nbsp; b) 150 dpi. &nbsp; c) 300 dpi. &nbsp; d) 600 dpi.</li>
+  <li>Nếu in một ảnh ở độ phân giải 300 dpi thì thu được ảnh in có kích thước 10 × 10 inch. Để ảnh in có kích thước 5 × 5 inch thì cần in ảnh ở độ phân giải cao hơn hay thấp hơn 300 dpi?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Kích thước = số điểm ảnh ÷ độ phân giải (làm tròn đến hàng phần trăm):</p>
+<div class="bang"><table>
+  <tr><th>Độ phân giải</th><th>Chiều ngang (3000 điểm ảnh)</th><th>Chiều dọc (2000 điểm ảnh)</th></tr>
+  <tr><td>a) 72 dpi</td><td>3000 ÷ 72 ≈ 41,67 inch</td><td>2000 ÷ 72 ≈ 27,78 inch</td></tr>
+  <tr><td>b) 150 dpi</td><td>20 inch</td><td>2000 ÷ 150 ≈ 13,33 inch</td></tr>
+  <tr><td>c) 300 dpi</td><td>10 inch</td><td>2000 ÷ 300 ≈ 6,67 inch</td></tr>
+  <tr><td>d) 600 dpi</td><td>5 inch</td><td>2000 ÷ 600 ≈ 3,33 inch</td></tr>
+</table></div>
+<p>2. Ảnh có 10 × 300 = 3000 điểm ảnh mỗi chiều. Muốn in 5 × 5 inch thì độ phân giải phải là 3000 ÷ 5 = <b>600 dpi</b>, tức là <b>cao hơn</b> 300 dpi.</p></details>
+
+<h2>5. Vận dụng</h2>
+<ol>
+  <li>Chọn một bức ảnh em đã chụp, thực hiện các thao tác xoay và cắt ảnh để thu được một bức ảnh đẹp.</li>
+  <li>Với ảnh thu được, em hãy tính xem cần đặt giá trị độ phân giải là bao nhiêu để khi in ảnh trên cỡ giấy 8,5 × 11 inch là đẹp nhất.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Làm theo Nhiệm vụ 3: <b>Rotate</b> (Shift+R) cho ảnh thẳng → <b>Crop</b> (Shift+C), kéo khung giữ phần đẹp → <b>Enter</b> → <b>File → Export</b>, đặt tên, chọn định dạng jpg → <b>Export</b>.</p>
+<p>2. Mở <b>Image → Scale Image</b> để xem số điểm ảnh của ảnh. Độ phân giải cần đặt = số điểm ảnh mỗi chiều ÷ số inch của chiều tương ứng trên giấy (8,5 inch và 11 inch); nếu hai kết quả khác nhau thì lấy giá trị <b>nhỏ hơn</b> để cả ảnh nằm vừa trong tờ giấy. Ví dụ ảnh 2550 × 3300 điểm ảnh: 2550 ÷ 8,5 = 300 và 3300 ÷ 11 = 300 → đặt <b>300 dpi</b>. Nếu kết quả thấp hơn 300 dpi (mức thường dùng để in) thì ảnh in sẽ kém nét hơn.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Ảnh bitmap là tập hợp của gì? Kể năm định dạng ảnh số mà SGK nêu.</li>
+  <li>dpi và ppi là viết tắt của cụm từ nào? Ảnh dùng để in thường có độ phân giải ít nhất bao nhiêu?</li>
+  <li>Camera chụp ảnh 2560 × 1920 pixel được gọi là camera bao nhiêu megapixel? Vì sao?</li>
+  <li>GIMP là viết tắt của cụm từ nào? Tệp tin chính của GIMP có định dạng gì, lưu được những gì?</li>
+  <li>Kể tên 5 thành phần giao diện GIMP. Làm thế nào để chuyển sang chế độ một cửa sổ?</li>
+  <li>Nêu công cụ và phím dùng để: phóng to/thu nhỏ, xoay ảnh, cắt ảnh, hoàn thành cắt ảnh, bỏ chọn khi cắt.</li>
+  <li>Thay đổi kích thước và độ phân giải của ảnh bằng lệnh nào? Khi đổi độ phân giải thì số điểm ảnh thay đổi thế nào?</li>
+  <li>Lệnh Save và lệnh File → Export trong GIMP khác nhau thế nào?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Tập hợp các điểm ảnh (pixel). Các định dạng: bmp, jpeg, png, gif, psd.</li>
+  <li>dpi – dots per inch; ppi – pixels per inch (số điểm ảnh trên một inch). Ảnh để in thường có độ phân giải ít nhất 300 dpi.</li>
+  <li>Khoảng 5 megapixel, vì 2560 × 1920 = 4 915 200 điểm ảnh, xấp xỉ 5 triệu điểm ảnh.</li>
+  <li>GNU Image Manipulation Program. Tệp chính là xcf, lưu được nhiều lớp, thông tin về ảnh, độ trong suốt,... của cùng một dự án.</li>
+  <li>Thanh bảng chọn, bảng công cụ, hộp tuỳ chọn công cụ, vùng hiển thị ảnh, các hộp chức năng. Chọn Windows → Single-window Mode.</li>
+  <li>Phóng to/thu nhỏ: Zoom (Zoom in/Zoom out) hoặc giữ Ctrl + lăn nút cuộn chuột. Xoay: Rotate hoặc Shift+R. Cắt: Crop hoặc Shift+C. Hoàn thành cắt: Enter. Bỏ chọn: Esc.</li>
+  <li>Image → Scale Image (ô Width, Height, X resolution, Y resolution, rồi nháy Scale). Đổi độ phân giải thì số điểm ảnh giữ nguyên (kích thước in thay đổi); đổi kích thước ảnh thì số điểm ảnh thay đổi.</li>
+  <li>Save chỉ lưu tệp đang làm việc ở định dạng xcf; File → Export xuất ảnh ra định dạng khác như jpg, png (chọn ở Select File Type).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <span></span>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 25 ›</a>
+  <span></span>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 2. Thực hành sử dụng hệ điều hành – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 1. Máy tính và xã hội tri thức</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 2</small>Thực hành sử dụng hệ điều hành</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 10–14.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Sử dụng được một số chức năng cơ bản của hệ điều hành cho máy tính cá nhân.</li>
+  <li>Sử dụng được một vài tiện ích của hệ điều hành nâng cao hiệu quả của máy tính cá nhân.</li>
+  <li>Sử dụng được một vài tiện ích cơ bản của hệ điều hành trên thiết bị di động.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Các thiết bị di động thực tế cũng là máy tính cá nhân. Hệ điều hành của các loại máy tính cá nhân có nhiều tiện ích khác nhau nhưng giao diện người dùng có nhiều điểm tương đồng. Em hãy chỉ ra một vài điểm tương đồng đó.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<ul>
+  <li>Đều là <b>giao diện đồ hoạ</b>: ứng dụng, tệp, thư mục được thể hiện bằng các <b>biểu tượng</b> có tên.</li>
+  <li>Mỗi ứng dụng khi chạy chiếm một <b>cửa sổ</b> (trên điện thoại là cả màn hình).</li>
+  <li>Đều có <b>thanh trạng thái</b> cho biết giờ, kết nối mạng, mức pin, âm lượng.</li>
+  <li>Đều có chỗ để <b>truy cập nhanh</b> các ứng dụng hay dùng (thanh công việc, nút Start trên Windows; thanh biểu tượng bên trái trên Ubuntu; thanh dưới màn hình chính trên điện thoại).</li>
+  <li>Đều có ứng dụng <b>quản lí tệp</b> theo thư mục và mục <b>Cài đặt</b> (Settings).</li>
+</ul></details></div>
+
+<h2>Nhiệm vụ 1. Sử dụng một số chức năng cơ bản của hệ điều hành cho máy tính cá nhân</h2>
+<p>Ở Bài 1, em đã biết hệ điều hành cho máy tính cá nhân như Windows và LINUX. Em hãy thực hành sử dụng các chức năng sau (với hệ điều hành <b>Windows</b> hoặc hệ điều hành mã nguồn mở <b>Ubuntu</b>):</p>
+<ul>
+  <li>Cung cấp môi trường giao tiếp với người sử dụng.</li>
+  <li>Quản lí tệp và thư mục.</li>
+</ul>
+
+<h3>a) Cung cấp môi trường giao tiếp với người sử dụng</h3>
+<p><b>Hướng dẫn.</b></p>
+<ul>
+  <li>Quan sát giao diện đồ hoạ với các <b>cửa sổ</b>, các <b>biểu tượng</b> và <b>con trỏ</b>. Mỗi cửa sổ hay biểu tượng đều có tên. Con trỏ dùng để chọn đối tượng làm việc.</li>
+  <li>Nhận biết các biểu tượng trên màn hình như: tệp, thư mục, nút lệnh,...</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin11-h02-1.svg" width="520" height="360" alt="Màn hình nền Windows vẽ giản lược. Bên trái là cột biểu tượng, nhãn Biểu tượng của các đối tượng. Giữa là một cửa sổ trình duyệt web, nhãn Cửa sổ ứng dụng. Dưới cùng là thanh dài: phần giữa có các biểu tượng, nhãn Thanh công việc (Taskbar); góc phải có biểu tượng mạng, loa, pin và giờ, nhãn Thanh trạng thái (Status bar)."><figcaption>Hình 2.1. Màn hình nền của Windows</figcaption></figure>
+<figure class="hinh"><img src="hinh/tin11-h02-2.svg" width="520" height="306" alt="Màn hình nền Ubuntu vẽ giản lược. Thanh trên cùng có chữ Activities, giờ Sep 26 15:04 và ở góc phải các biểu tượng mạng, loa, pin, nhãn Thanh trạng thái (Status bar). Bên trái là cột biểu tượng ứng dụng, dưới cùng là nút lưới chín chấm, nhãn Danh mục ứng dụng. Giữa là cửa sổ Untitled 1 - LibreOffice Writer, nhãn Cửa sổ ứng dụng."><figcaption>Hình 2.2. Màn hình nền của Ubuntu</figcaption></figure>
+<ul>
+  <li>Truy cập nhanh các phần mềm ứng dụng nhờ <b>thanh công việc</b> hay <b>nút Start</b>.</li>
+  <li>Quan sát <b>thanh trạng thái</b> hiển thị các biểu tượng và cho biết trạng thái làm việc của máy tính như kết nối mạng, dung lượng pin, mức loa, chế độ bàn phím,...</li>
+  <li>Thực hành các thao tác làm việc với biểu tượng như <b>nháy chuột</b>, <b>nháy đúp chuột</b>, <b>nháy nút phải chuột</b>, <b>kéo thả chuột</b>.</li>
+</ul>
+<p><b>So sánh (mở rộng, tổng hợp từ Hình 2.1 và 2.2):</b></p>
+<div class="bang"><table>
+  <tr><th>Thành phần</th><th>Windows (Hình 2.1)</th><th>Ubuntu (Hình 2.2)</th></tr>
+  <tr><td>Thanh trạng thái (Status bar)</td><td>Góc phải, dưới cùng màn hình</td><td>Góc phải, trên cùng màn hình</td></tr>
+  <tr><td>Truy cập nhanh ứng dụng</td><td>Thanh công việc (Taskbar), nút Start</td><td>Cột biểu tượng bên trái, nút Danh mục ứng dụng</td></tr>
+  <tr><td>Cửa sổ ứng dụng</td><td colspan="2">Mỗi ứng dụng chạy trong một cửa sổ có tên</td></tr>
+</table></div>
+
+<h3>b) Quản lí tệp và thư mục</h3>
+<p><b>Hướng dẫn.</b></p>
+<p>Sử dụng tiện ích <b>File Explorer</b> của Windows để quản lí tệp và thư mục.</p>
+<figure class="hinh"><img src="hinh/tin11-h02-3.svg" width="520" height="446" alt="Cửa sổ File Explorer tên SACH LOP 11, có các thẻ File, Home, Share, View. Bên dưới là dải lệnh, nhãn Vùng lệnh, gồm các nhóm Clipboard (Copy, Paste, Cut), Organize (Move to, Copy to, Delete, Rename), New (New folder, New item), Open (Properties, Open, Edit), Select (Select all, Select none). Khung trái, nhãn Các thư mục thường dùng: PHẦN CHUNG, SACH LOP 11, OneDrive - Personal, This PC với Desktop, Documents, Downloads, Local Disk (C:), DATA (D:). Khung phải, nhãn Các tệp và thư mục con trong thư mục đang làm việc: thư mục CSDL, PHẦN CHUNG và các tệp PDF, Word, Excel, ảnh."><figcaption>Hình 2.3. Quản lí thư mục và tệp bằng tiện ích File Explorer của Windows</figcaption></figure>
+<ul>
+  <li>Trong cửa sổ File Explorer, <b>nháy chuột (nháy đúp chuột)</b> vào biểu tượng thư mục để xem nội dung bên trong (các tệp và thư mục con).</li>
+  <li>Thực hành quản lí thư mục gồm: <b>tạo mới, đổi tên, xoá, di chuyển</b> thư mục.</li>
+  <li>Thực hành quản lí tệp trên Ubuntu gồm: <b>đổi tên, xoá, di chuyển tệp</b> và <b>chạy ứng dụng với tệp chương trình</b>.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin11-h02-4.svg" width="520" height="330" alt="Cửa sổ quản lí tệp của Ubuntu, thanh trên ghi 16 GB Volume, SACH LOP 11. Cột trái: Recent, Starred, Home, Desktop, Documents, Downloads, Music, Pictures, Videos, Trash, 16 GB Volume. Giữa là các thư mục CHUYÊN ĐỀ ICT, CSDL, PHẦN CHUNG và các tệp. Một tệp đang được chọn và bảng chọn nút phải chuột hiện ra: Open With LibreOffice Writer, Open With Other Application, Cut (Ctrl+X), Copy (Ctrl+C), Move to..., Copy to..., Move to Trash (Delete), Rename (F2), Compress..., Send to..., Properties (Ctrl+I)."><figcaption>Hình 2.4. Giao diện chương trình quản lí thư mục và tệp trên Ubuntu</figcaption></figure>
+<ul>
+  <li><b>Nháy đúp chuột</b> vào biểu tượng của tệp ứng dụng hoặc tệp dữ liệu để kích hoạt ứng dụng tương ứng.</li>
+  <li><b>Nháy nút phải chuột</b> vào một đối tượng để làm xuất hiện bảng chọn gồm các lệnh có thể thực hiện được với đối tượng đó như minh hoạ trong Hình 2.5.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin11-h02-5.svg" width="520" height="300" alt="Danh sách thư mục trong File Explorer với các cột Name, Date modified, Type: CNPM, IR 4.0, Phan tich va t..., Sach giao kho... (đang chọn), Scratch, THCS. Bảng chọn nút phải chuột gồm: Open, Scan with Microsoft Defender..., Cut, Copy, Create shortcut, Delete, Rename, Properties."><figcaption>Hình 2.5. Bảng chọn xuất hiện khi nháy nút phải chuột</figcaption></figure>
+<p><b>Bảng tra lệnh (mở rộng, tổng hợp từ Hình 2.3, 2.4, 2.5):</b></p>
+<div class="bang"><table>
+  <tr><th>Việc cần làm</th><th>Windows (File Explorer)</th><th>Ubuntu (bảng chọn nút phải chuột)</th></tr>
+  <tr><td>Mở thư mục, mở tệp</td><td>Nháy đúp chuột; hoặc Open</td><td>Nháy đúp chuột; hoặc Open With...</td></tr>
+  <tr><td>Tạo thư mục mới</td><td>New folder (nhóm New)</td><td>–</td></tr>
+  <tr><td>Đổi tên</td><td>Rename</td><td>Rename</td></tr>
+  <tr><td>Xoá</td><td>Delete</td><td>Move to Trash</td></tr>
+  <tr><td>Di chuyển</td><td>Move to; hoặc Cut rồi Paste</td><td>Move to...; hoặc Cut</td></tr>
+  <tr><td>Sao chép</td><td>Copy to; hoặc Copy rồi Paste</td><td>Copy to...; hoặc Copy</td></tr>
+  <tr><td>Xem thông tin</td><td>Properties</td><td>Properties</td></tr>
+</table></div>
+<p>(Các tên lệnh trong bảng lấy đúng như trên các hình 2.3, 2.4, 2.5 của SGK; cách làm thứ hai “Cut/Copy rồi Paste” là mở rộng; giao diện có thể hơi khác tuỳ phiên bản hệ điều hành.)</p>
+<div class="chu-y"><ul>
+  <li>Nhầm <b>Cut</b> với <b>Copy</b>: Copy tạo thêm một bản ở nơi mới, bản cũ vẫn còn; Cut rồi dán (Paste) là di chuyển, ở chỗ cũ không còn nữa.</li>
+  <li>Muốn mở thư mục ở khung bên phải (hoặc trên màn hình nền) nhưng chỉ nháy chuột một lần: nháy một lần chỉ <b>chọn</b> biểu tượng; muốn <b>mở</b> phải nháy đúp chuột. (Ở khung thư mục bên trái, nháy chuột một lần là mở.)</li>
+</ul></div>
+
+<h2>Nhiệm vụ 2. Sử dụng một số tiện ích trên hệ điều hành máy tính cá nhân nhằm nâng cao hiệu quả sử dụng máy</h2>
+<p><b>Tiện ích</b> là những phần mềm công cụ hỗ trợ nhiều công việc khác nhau như ứng dụng tính toán, chụp ảnh màn hình, gõ tiếng Việt hoặc các phần mềm nâng cao hiệu quả làm việc với máy tính như nén tệp, quét virus. Có một số tiện ích được <b>cài đặt cùng với hệ điều hành</b> như tiện ích kiểm tra đĩa cứng hay kiểm tra kết nối mạng nhưng cũng có những tiện ích <b>không có sẵn, được cài đặt sau</b>. Sau khi được cài đặt, chúng được tích hợp như một dịch vụ trên hệ điều hành, ví dụ các tiện ích nén dữ liệu zip hay bộ gõ bàn phím Unikey.</p>
+<p>Em hãy thực hành sử dụng <b>tiện ích kiểm tra đĩa</b> và <b>hợp mảnh</b> trên đĩa cứng.</p>
+<figure class="hinh"><img src="hinh/tin11-h02-6.svg" width="520" height="320" alt="Mặt đĩa cứng hình tròn có nhiều đường tròn đồng tâm và các tia chia đĩa thành nhiều ô. Một vòng tô vàng là Đường ghi (track), đường tròn đồng tâm. Một ô nhỏ tô xanh ở vòng ngoài là Cung (sector), mỗi cung ghi 512 byte. Một dãy ô liền nhau tô cam trên cùng một đường ghi là Liên cung (cluster), nhiều cung liền nhau, thường gồm 8 cung."><figcaption>Hình 2.6. Tổ chức ghi dữ liệu trên đĩa cứng (vẽ lại cho dễ hiểu, khác hình SGK: ở đây mỗi cung là một ô nhỏ trên một đường ghi, liên cung là vài cung liền nhau trên cùng một đường ghi; số ô không vẽ đúng tỉ lệ)</figcaption></figure>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Đĩa cứng</b> (Hard Disk Drive – <b>HDD</b>; SGK in “Hard Disk Driver”) là loại đĩa kim loại phủ vật liệu từ tính. Dữ liệu được đọc, ghi bởi các <b>đầu từ</b> theo các đường tròn đồng tâm gọi là <b>đường ghi (track)</b>, mỗi đường gồm nhiều <b>cung (sector)</b>, mỗi cung ghi <b>512 byte</b> dữ liệu. Việc đọc, ghi được thực hiện theo đơn vị <b>liên cung (cluster)</b>, thường gồm <b>8 cung</b>.</p>
+<p>Khi ghi tệp, hệ điều hành sẽ tìm các vùng trống trên đĩa để ghi, những vùng này có thể nằm trên các đường ghi khác nhau làm <b>tệp bị phân mảnh</b>. Khi đó, thời gian đọc, ghi tệp tăng lên nhiều lần vì đầu từ phải dịch chuyển (một cách cơ học) từ đường ghi này sang đường ghi khác. Việc tổ chức lại tệp sao cho các liên cung của một tệp được ghi liên tục, giảm hoạt động di chuyển đầu từ sẽ giúp tăng tốc độ truy cập đĩa cứng. Tiện ích <b>tối ưu hoá (Optimize)</b>, còn có tên là <b>hợp mảnh (Defragment)</b> cho phép thực hiện công việc này.</p>
+<p>Do nhiều nguyên nhân, có thể xảy ra các <b>lỗi tệp</b> như một liên cung mất liên kết với tệp, tạo thành các đoạn dữ liệu “mồ côi”, có trên đĩa nhưng không được khai thác, hoặc tình trạng <b>chồng chéo</b>, khi có vài tệp liên kết đến cùng một liên cung. Ngoài ra, còn có tình trạng một số cung bị <b>hỏng về vật lí (bad sector)</b>, đọc ghi không được, cần phải loại khỏi danh sách sử dụng. Tiện ích <b>kiểm tra đĩa (Check disk)</b> dùng để khử các lỗi trên để việc đọc, ghi đĩa trở lại bình thường.</p>
+<div class="bang"><table>
+  <tr><th>Tiện ích</th><th>Tên khác</th><th>Dùng để</th></tr>
+  <tr><td>Kiểm tra đĩa</td><td>Check disk (nút <b>Check</b>)</td><td>Khử các lỗi: liên cung mất liên kết (dữ liệu “mồ côi”), chồng chéo, cung hỏng (bad sector)</td></tr>
+  <tr><td>Tối ưu hoá</td><td>Optimize, hợp mảnh (Defragment)</td><td>Tổ chức lại để các liên cung của một tệp được ghi liên tục → giảm di chuyển đầu từ, tăng tốc độ truy cập đĩa</td></tr>
+</table></div>
+<p><b>Các bước để sửa lỗi đĩa và hợp mảnh:</b></p>
+<p><b>Bước 1.</b> Sử dụng <b>File Explorer</b> và tìm danh sách các ổ đĩa. Nháy nút phải chuột vào ổ đĩa muốn xử lí rồi chọn <b>Properties</b>.</p>
+<p><b>Bước 2.</b> Trong cửa sổ <b>Properties</b> của đĩa cứng, chọn <b>Tools</b>.</p>
+<p><b>Bước 3.</b> Chọn <b>Check</b> để kiểm tra và khắc phục lỗi đĩa; chọn <b>Optimize</b> để tối ưu hoá, hợp mảnh.</p>
+<figure class="hinh"><img src="hinh/tin11-h02-7.svg" width="520" height="330" alt="Cửa sổ CÔNG VIỆC (F:) Properties. Hàng thẻ trên: Security, Previous Versions, Quota, Customize; hàng dưới: General, Tools (được khoanh), Hardware, Sharing. Mục Error checking ghi This option will check the drive for file system errors, có nút Check (được khoanh). Mục Optimize and defragment drive ghi Optimizing your computer's drives can help it run more efficiently, có nút Optimize (được khoanh)."><figcaption>Hình 2.7. Cửa sổ Properties của đĩa cứng</figcaption></figure>
+<div class="ghi-nho"><ul>
+  <li><b>Lưu ý (SGK):</b> Chức năng hợp mảnh chỉ có tác dụng đối với <b>đĩa từ</b>. Việc hợp mảnh có thể mất nhiều thời gian nếu đĩa có dung lượng lớn.</li>
+  <li>Đường đi: File Explorer → nháy nút phải chuột vào ổ đĩa → <b>Properties</b> → <b>Tools</b> → <b>Check</b> (sửa lỗi) hoặc <b>Optimize</b> (hợp mảnh).</li>
+</ul></div>
+
+<h2>Nhiệm vụ 3. Sử dụng một số tiện ích của hệ điều hành cho thiết bị di động</h2>
+<p><b>1.</b> Em hãy kể tên một số các tiện ích của hệ điều hành Android hoặc iOS cho thiết bị di động mà em biết.</p>
+<p>Thiết bị di động như điện thoại thông minh và máy tính bảng cung cấp cho người dùng nhiều tiện ích cá nhân như <b>quản lí danh bạ, nhắn tin, hẹn giờ, lịch, quản lí ảnh, quản lí tệp</b>,...</p>
+<figure class="hinh"><img src="hinh/tin11-h02-8.svg" width="520" height="450" alt="Màn hình chính điện thoại thông minh: thanh trạng thái giờ 10:17, ô tìm kiếm Google. Các biểu tượng: Lịch, Đồng hồ, Thời tiết, Nhạc; Ảnh, Tệp, Trình quản lý điện thoại, Cửa hàng chủ đề; Video, Google, Công cụ, Cài đặt (được khoanh vàng); Danh bạ. Thanh dưới cùng: Điện thoại, Tin nhắn, Chrome, Máy ảnh."><figcaption>Hình 2.8. Một số biểu tượng ứng dụng trên màn hình chính của điện thoại thông minh</figcaption></figure>
+<p><b>2. Giao diện quản lí danh bạ.</b> Hãy tìm hiểu trên điện thoại em đang sử dụng để thực hiện các chức năng sau:</p>
+<ul>
+  <li>Hiển thị danh bạ.</li>
+  <li>Thêm một người vào danh bạ với các thông tin về số điện thoại, địa chỉ, nhóm; sửa thông tin của một người trong danh bạ; chia sẻ thông tin danh bạ.</li>
+  <li>Xoá một người khỏi danh bạ.</li>
+  <li>Truy cập danh bạ để gọi điện thoại nhanh.</li>
+</ul>
+<details class="goi-y"><summary>Gợi ý thao tác (mở rộng, ngoài SGK – tên nút tuỳ từng máy)</summary>
+<ul>
+  <li>Mở ứng dụng <b>Danh bạ</b> → danh sách liên hệ hiện ra.</li>
+  <li>Thêm: chạm nút <b>+</b> (Tạo liên hệ) → nhập tên, số điện thoại, địa chỉ, chọn nhóm → <b>Lưu</b>. Sửa: mở liên hệ → <b>Sửa</b>. Chia sẻ: mở liên hệ → <b>Chia sẻ</b> (gửi qua tin nhắn, Zalo, email...).</li>
+  <li>Xoá: chạm và giữ liên hệ (hoặc mở liên hệ → menu) → <b>Xoá</b> → xác nhận.</li>
+  <li>Gọi nhanh: mở liên hệ → chạm biểu tượng điện thoại.</li>
+</ul></details>
+<p><b>3. Đặt lịch, hẹn giờ, nhắc việc.</b></p>
+<ul>
+  <li>Mở giao diện <b>đồng hồ</b>, sau đó đặt một công việc được nhắc hẹn vào một giờ định trước, một ngày định trước.</li>
+  <li>Đặt hẹn một công việc hằng ngày để được nhắc hằng ngày.</li>
+</ul>
+<details class="goi-y"><summary>Gợi ý thao tác (mở rộng, ngoài SGK – tên nút tuỳ từng máy)</summary>
+<p>Mở <b>Đồng hồ</b> → thẻ <b>Báo thức</b> → <b>+</b> → chọn giờ; chọn ngày cụ thể (nhắc một lần) hoặc chọn lặp lại <b>Hằng ngày</b>; đặt tên/nhãn cho công việc → <b>Lưu</b>. Có thể dùng ứng dụng <b>Lịch</b> để tạo sự kiện vào một ngày, một giờ định trước kèm lời nhắc.</p></details>
+<p><b>4. Quản lí ứng dụng.</b></p>
+<ul>
+  <li>Xem các ứng dụng được tải và cài trên máy.</li>
+  <li>Xoá ứng dụng không cần thiết.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin11-h02-9.svg" width="520" height="330" alt="Bên trái là màn hình chính điện thoại, biểu tượng Cài đặt được khoanh vàng. Mũi tên đỏ chỉ sang màn hình Cài đặt bên phải gồm: Giới thiệu về điện thoại, Tài khoản và đồng bộ, Google, Quản lý ứng dụng (được khoanh vàng), Tăng tốc game, Cử chỉ và Chuyển động, Chia đôi màn hình."><figcaption>Hình 2.9. Truy cập tiện ích quản lí ứng dụng</figcaption></figure>
+<p>Đường đi theo SGK (máy Android trong hình): <b>Cài đặt → Quản lý ứng dụng</b> → xem danh sách ứng dụng đã cài → chạm vào ứng dụng không cần thiết → <b>Gỡ cài đặt</b> (bước cuối là mở rộng, tên nút tuỳ máy).</p>
+
+<h2>Luyện tập</h2>
+<ol>
+  <li>Tiện ích danh bạ còn có chức năng <b>quản lí nhóm</b>. Mỗi nhóm có thể gồm nhiều số điện thoại, mỗi số điện thoại có thể thuộc nhiều nhóm. Hãy thực hiện việc tạo nhóm, xoá nhóm, đăng kí vào danh bạ.</li>
+  <li><b>Đồng hồ</b> là một tiện ích cơ bản của hệ điều hành di động. Ứng dụng này không chỉ cho phép đặt nhắc hẹn (một lần hay định kì) mà còn có khả năng <b>đếm thời gian chính xác đến 1% giây</b>, rất cần cho các hoạt động cần độ chính xác cao như đo các kỉ lục thể thao. Hãy sử dụng các chức năng đếm thời gian tiến hay lùi của tiện ích này.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý (mở rộng, ngoài SGK – tên nút tuỳ từng máy)</summary>
+<p>1. Mở <b>Danh bạ</b> → mục <b>Nhóm</b> → <b>Tạo nhóm</b>, đặt tên (ví dụ “Lớp 11A”), thêm thành viên. Để đăng kí một số vào nhóm: mở liên hệ → <b>Sửa</b> → mục <b>Nhóm</b> → chọn một hoặc nhiều nhóm → Lưu. Xoá nhóm: chọn nhóm → <b>Xoá</b> (thường các liên hệ vẫn còn trong danh bạ, chỉ mất nhóm – tuỳ máy).</p>
+<p>2. Đếm <b>tiến</b>: thẻ <b>Bấm giờ</b> (Stopwatch) → Bắt đầu → có thể bấm <b>Vòng</b> (Lap) để ghi thời gian từng vòng chạy → Dừng → Đặt lại. Đếm <b>lùi</b>: thẻ <b>Hẹn giờ</b> (Timer) → đặt thời lượng (ví dụ 5 phút) → Bắt đầu → hết giờ máy đổ chuông. (Tên thẻ tuỳ máy.)</p></details>
+
+<h2>Vận dụng</h2>
+<ol>
+  <li>Hình 2.7 là cửa sổ Properties mở theo trang Tools. Nếu mở theo trang <b>General</b> em sẽ thấy có nút lệnh của tiện ích <b>dọn đĩa (Disk Cleanup)</b>. Hãy tìm hiểu chức năng và cách sử dụng tiện ích này.</li>
+  <li>Ngoài cách đăng nhập dùng mật khẩu, các thiết bị di động còn cung cấp nhiều phương pháp đăng nhập khác như <b>nhận dạng vân tay</b>, <b>nhận dạng khuôn mặt</b> hay dùng <b>khẩu hình</b>. Hãy tìm hiểu các phương pháp đó và so sánh các điểm mạnh, điểm yếu của chúng.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý (mở rộng, ngoài SGK)</summary>
+<p>1. <b>Disk Cleanup</b> tìm và xoá các tệp không cần thiết (tệp tạm, tệp trong Thùng rác – Recycle Bin, tệp tạm của trình duyệt...) để giải phóng dung lượng đĩa. Cách dùng: File Explorer → nháy nút phải chuột vào ổ đĩa → Properties → trang General → <b>Disk Cleanup</b> → đánh dấu các loại tệp muốn xoá → OK → xác nhận xoá.</p>
+<div class="bang"><table>
+  <tr><th>Cách đăng nhập</th><th>Điểm mạnh</th><th>Điểm yếu</th></tr>
+  <tr><td>Mật khẩu / mã PIN</td><td>Máy nào cũng dùng được, dễ đổi khi bị lộ</td><td>Dễ quên, dễ bị nhìn trộm; đặt dễ đoán thì không an toàn</td></tr>
+  <tr><td>Vân tay</td><td>Nhanh, tiện, không phải nhớ</td><td>Ngón tay ướt, bẩn, bị thương khó nhận; cần cảm biến</td></tr>
+  <tr><td>Khuôn mặt</td><td>Không cần chạm, rất nhanh</td><td>Kém khi thiếu sáng, đeo khẩu trang; máy dùng camera thường có thể bị lừa bằng ảnh</td></tr>
+  <tr><td>Khẩu hình (hình vẽ mở khoá)</td><td>Dễ nhớ, mở nhanh</td><td>Dễ bị nhìn trộm, để lại vết vuốt trên màn hình</td></tr>
+</table></div>
+<p>Nên dùng sinh trắc học (vân tay, khuôn mặt) kết hợp mật khẩu dự phòng đủ mạnh.</p></details>
+
+<h2>Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Trên màn hình nền Windows, thanh công việc (Taskbar) và thanh trạng thái (Status bar) dùng để làm gì?</li>
+  <li>Muốn xem nội dung một thư mục trong File Explorer em làm thế nào? Muốn thấy các lệnh có thể làm với một đối tượng thì sao?</li>
+  <li>Kể bốn thao tác quản lí thư mục được thực hành trong bài.</li>
+  <li>Tiện ích là gì? Kể hai tiện ích có sẵn cùng hệ điều hành và hai tiện ích cài đặt sau.</li>
+  <li>Đường ghi, cung, liên cung là gì? Mỗi cung ghi bao nhiêu byte? Một liên cung thường gồm bao nhiêu cung?</li>
+  <li>Vì sao tệp bị phân mảnh thì đọc, ghi chậm? Tiện ích nào khắc phục?</li>
+  <li>Tiện ích Check disk khử những lỗi nào?</li>
+  <li>Nêu các bước mở tiện ích kiểm tra đĩa và hợp mảnh trên Windows.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Thanh công việc (cùng nút Start) để truy cập nhanh các phần mềm ứng dụng; thanh trạng thái hiển thị các biểu tượng cho biết trạng thái làm việc của máy: kết nối mạng, dung lượng pin, mức loa, chế độ bàn phím...</li>
+  <li>Nháy đúp chuột vào biểu tượng thư mục. Nháy nút phải chuột vào đối tượng để hiện bảng chọn các lệnh.</li>
+  <li>Tạo mới, đổi tên, xoá, di chuyển thư mục.</li>
+  <li>Phần mềm công cụ hỗ trợ nhiều công việc khác nhau, nâng cao hiệu quả làm việc với máy tính. Có sẵn: kiểm tra đĩa cứng, kiểm tra kết nối mạng. Cài sau: nén dữ liệu zip, bộ gõ Unikey.</li>
+  <li>Đường ghi (track): đường tròn đồng tâm trên mặt đĩa; cung (sector): một phần của đường ghi, ghi 512 byte; liên cung (cluster): đơn vị đọc, ghi, thường gồm 8 cung.</li>
+  <li>Các phần của tệp nằm trên các đường ghi khác nhau, đầu từ phải dịch chuyển cơ học qua lại. Tiện ích tối ưu hoá (Optimize) – hợp mảnh (Defragment).</li>
+  <li>Liên cung mất liên kết với tệp (dữ liệu “mồ côi”), chồng chéo (vài tệp liên kết đến cùng một liên cung), cung hỏng vật lí (bad sector).</li>
+  <li>File Explorer → nháy nút phải chuột vào ổ đĩa → Properties → Tools → Check (kiểm tra, sửa lỗi) hoặc Optimize (tối ưu hoá, hợp mảnh).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai01.html">← Bài 1. Hệ điều hành</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 2 ›</a>
+  <a href="tin11-bai03.html">Bài 3. Phần mềm nguồn mở và phần mềm chạy trên Internet →</a>
+</nav>
+</main>
+</body>
+</html>

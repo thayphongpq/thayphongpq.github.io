@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 4. Bên trong máy tính – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 1. Máy tính và xã hội tri thức</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 4</small>Bên trong máy tính</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 21–26.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Nhận diện được một số thiết bị bên trong máy tính với chức năng và các thông số đo hiệu năng của chúng.</li>
+  <li>Nhận biết được sơ đồ của các mạch lôgic AND, OR, NOT và giải thích được vai trò của các mạch lôgic đó trong thực hiện các tính toán nhị phân.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Trong chương trình tin học ở các lớp dưới, em đã biết cấu trúc chung của máy tính bao gồm: <b>bộ xử lí trung tâm, bộ nhớ trong, bộ nhớ ngoài, các thiết bị vào – ra</b>. Tuy nhiên, hầu hết các em mới chỉ nhìn thấy các thiết bị bên ngoài như màn hình, bàn phím, chuột, máy chiếu, bộ nhớ ngoài (đĩa cứng rời hay thẻ nhớ USB).<br>Em có biết cụ thể trong máy tính có những bộ phận nào không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Mở thân máy ra sẽ thấy một bảng mạch lớn gọi là <b>bảng mạch chính (mainboard)</b>. Trên đó gắn <b>bộ xử lí trung tâm (CPU)</b>, các thanh <b>RAM</b> (bộ nhớ trong), các <b>bảng mạch mở rộng</b>, dãy <b>cổng kết nối</b>; <b>đĩa cứng</b> (bộ nhớ ngoài) được nối vào bảng mạch chính bằng <b>cáp nối</b>. Mục 1 dưới đây giới thiệu từng thiết bị.</p></details></div>
+<figure class="hinh"><img src="hinh/tin11-h04-1.svg" width="520" height="270" alt="Sơ đồ khối: Bộ nhớ ngoài ở trên, trao đổi dữ liệu hai chiều với Bảng mạch chính. Trong Bảng mạch chính có Bộ xử lí trung tâm và Bộ nhớ trong, trao đổi hai chiều với nhau. Thiết bị vào ở bên trái có mũi tên đi vào Bảng mạch chính; Bảng mạch chính có mũi tên đi ra Thiết bị ra ở bên phải."><figcaption>Hình 4.1. Sơ đồ cấu tạo chức năng của máy tính điện tử</figcaption></figure>
+
+<h2>1. Các thiết bị bên trong máy tính</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Các thiết bị bên trong máy tính.</b> Dưới đây là một số thiết bị bên trong máy tính, em có biết chúng là các thiết bị gì không?
+<figure class="hinh"><img src="hinh/tin11-h04-2.svg" width="520" height="210" alt="Bốn thiết bị vẽ giản lược: a) con chip CPU ghi intel Core i9; b) ổ đĩa cứng ghi 1.0TB; c) thanh RAM màu xanh lá có các chip đen; d) bảng mạch mở rộng có bốn cổng USB."><figcaption>Hình 4.2. Một số thiết bị bên trong máy tính (vẽ lại giản lược từ ảnh chụp trong SGK)</figcaption></figure>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><ul>
+  <li>a) <b>Bộ xử lí trung tâm (CPU)</b>.</li>
+  <li>b) <b>Đĩa cứng</b> – một loại bộ nhớ ngoài (ở đây dung lượng 1 TB).</li>
+  <li>c) <b>Thanh RAM</b> – bộ nhớ trong.</li>
+  <li>d) <b>Bảng mạch mở rộng</b> – ở đây là bảng mạch gắn thêm các cổng USB.</li>
+</ul></details></div>
+
+<p>Tất cả thiết bị bên trong máy tính được gắn với một bảng mạch, gọi là <b>bảng mạch chính (mainboard)</b> như trong Hình 4.3.</p>
+<figure class="hinh"><img src="hinh/tin11-h04-3.svg" width="520" height="330" alt="Bảng mạch chính vẽ giản lược. Thanh RAM cắm vào khe RAM; CPU gắn giữa bảng mạch; các cổng kết nối ở mép trái; đĩa cứng ở ngoài bên phải, nối vào bảng mạch bằng cáp nối; bảng mạch mở rộng cắm vào khe mở rộng phía dưới."><figcaption>Hình 4.3. Bên trong máy tính (vẽ lại giản lược)</figcaption></figure>
+
+<h3>a) Bộ xử lí trung tâm</h3>
+<p><b>Bộ xử lí trung tâm</b> (Central Processing Unit – <b>CPU</b>) còn được gọi là <b>bộ xử lí</b> là thành phần quan trọng nhất của máy tính, đảm nhận việc thực hiện các chương trình máy tính. CPU được cấu tạo từ hai bộ phận chính:</p>
+<ul>
+  <li><b>Bộ số học và lôgic</b> (Arithmetic &amp; Logic Unit, viết tắt là <b>ALU</b>): thực hiện tất cả các phép tính số học và lôgic trong máy tính.</li>
+  <li><b>Bộ điều khiển</b> (Control Unit): phối hợp đồng bộ các thiết bị của máy tính, đảm bảo máy tính thực hiện đúng chương trình.</li>
+</ul>
+<p class="trang-sgk">Ghi chú: SGK in “Central Proccessing Unit”; cách viết đúng là “Central Processing Unit”.</p>
+<p>CPU có một <b>đồng hồ xung</b>, tạo ra các xung điện áp gửi đến mọi thành phần của máy để đồng bộ các hoạt động. Mỗi phép tính sẽ được thực hiện trong một số xung đồng hồ. Vì thế người ta thường dùng <b>tần số đồng hồ xung</b>, thường là <b>GHz</b> (1 tỉ xung một giây) để đánh giá tốc độ của CPU.</p>
+<p>Ngoài ra, CPU còn có thêm một số thành phần khác như <b>thanh ghi</b> (register) và <b>bộ nhớ đệm</b> (bộ nhớ truy cập nhanh – <b>cache</b>).</p>
+<ul>
+  <li><b>Thanh ghi</b> là vùng nhớ đặc biệt được dùng để lưu trữ tạm thời các lệnh và dữ liệu đang được xử lí cho phép CPU truy cập tới với tốc độ rất nhanh.</li>
+  <li><b>Bộ nhớ đệm</b> là một bộ nhớ nhỏ chứa dữ liệu được nạp trước từ bộ nhớ trong nhằm giảm thời gian đọc dữ liệu.</li>
+</ul>
+<p>Thời kì đầu, mỗi máy tính chỉ có một đơn vị xử lí, sau này người ta chế tạo các máy tính có nhiều đơn vị xử lí được đóng gói trong cùng một chíp. Mỗi đơn vị xử lí như thế được gọi là một <b>lõi</b> hoặc một <b>nhân</b> (core). <b>CPU đa lõi</b> cho phép máy tính xử lí nhanh hơn vì có thể thực hiện song song nhiều công việc.</p>
+
+<h3>b) Bộ nhớ trong ROM và RAM</h3>
+<p>Tuỳ theo cách sử dụng, bộ nhớ trong (memory) chia thành hai loại <b>RAM</b> (Random Access Memory) và <b>ROM</b> (Read Only Memory).</p>
+<ul>
+  <li><b>RAM</b> là bộ nhớ có thể ghi được, dùng để ghi dữ liệu tạm thời trong khi chạy các chương trình nhưng không giữ được lâu dài (<b>khi tắt máy, dữ liệu trong RAM sẽ bị xoá</b>).</li>
+  <li><b>ROM</b> là bộ nhớ được ghi bằng phương tiện chuyên dùng, các chương trình ứng dụng <b>chỉ có thể đọc</b> mà không thể ghi hay xoá. ROM <b>không cần nguồn nuôi</b> nên có thể lưu dữ liệu và chương trình lâu dài. Nó thường được dùng để lưu các dữ liệu hệ thống cố định và các chương trình kiểm tra hay khởi động máy tính.</li>
+</ul>
+<p>Các tham số của bộ nhớ trong thường là:</p>
+<ul>
+  <li><b>Dung lượng</b> của bộ nhớ (dung lượng nhớ) tính theo MB, GB, ví dụ 8 GB, 16 GB hay 32 GB.</li>
+  <li><b>Thời gian truy cập trung bình</b> của bộ nhớ là thời gian cần thiết để ghi hay đọc thông tin. Việc giảm thời gian truy cập bộ nhớ trong có ý nghĩa quan trọng để nâng cao hiệu suất tổng thể của máy tính.</li>
+</ul>
+<p>So với RAM, ROM thường có <b>dung lượng nhỏ hơn</b> và <b>thời gian truy cập trung bình lớn hơn</b>.</p>
+
+<h3>c) Bộ nhớ ngoài</h3>
+<p>Bộ nhớ ngoài có thể đặt bên trong hay bên ngoài thân máy. Bộ nhớ ngoài thường là <b>đĩa từ</b> (đĩa cứng, đĩa mềm), <b>đĩa thể rắn</b> (Solid State Disk – <b>SSD</b>) hay <b>đĩa quang</b>,... Bộ nhớ ngoài dùng để <b>lưu dữ liệu lâu dài</b>, không cần nguồn nuôi, giá thành rẻ hơn RAM và có dung lượng lớn. Các tham số đo hiệu năng của bộ nhớ ngoài cũng giống như bộ nhớ trong bao gồm:</p>
+<ul>
+  <li><b>Dung lượng</b> của bộ nhớ thường tính theo GB hay TB. Các bộ nhớ ngoài cỡ TB ngày nay đã rất phổ biến.</li>
+  <li><b>Thời gian truy cập trung bình</b> là thời gian cần thiết để ghi hay đọc dữ liệu. Đĩa cứng là thiết bị điện cơ nên tốc độ truy cập chậm hơn nhiều so với đĩa SSD nhưng vẫn nhanh hơn nhiều so với đĩa quang.</li>
+</ul>
+<div class="bang"><table>
+  <tr><th>Thiết bị</th><th>Chức năng</th><th>Thông số đo hiệu năng</th></tr>
+  <tr><td>Bộ xử lí trung tâm (CPU)</td><td>Thực hiện các chương trình: ALU tính toán số học, lôgic; bộ điều khiển phối hợp đồng bộ các thiết bị</td><td>Tần số đồng hồ xung (GHz); số lõi</td></tr>
+  <tr><td>RAM</td><td>Ghi dữ liệu tạm thời khi chạy chương trình; tắt máy thì mất</td><td>Dung lượng (MB, GB); thời gian truy cập trung bình</td></tr>
+  <tr><td>ROM</td><td>Chỉ đọc; lưu dữ liệu hệ thống cố định, chương trình kiểm tra, khởi động máy</td><td>Dung lượng nhỏ hơn RAM; thời gian truy cập lớn hơn RAM</td></tr>
+  <tr><td>Bộ nhớ ngoài (đĩa cứng, SSD, đĩa quang...)</td><td>Lưu dữ liệu lâu dài, không cần nguồn nuôi</td><td>Dung lượng (GB, TB); thời gian truy cập trung bình (SSD nhanh hơn đĩa cứng, đĩa cứng nhanh hơn đĩa quang)</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng tóm tắt trên do trang web tổng hợp từ nội dung SGK.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Các thiết bị bên trong máy tính được gắn trên bảng mạch chính, gồm có bộ xử lí, bộ nhớ trong, bộ nhớ ngoài và có thể gắn thêm các bảng mạch mở rộng.</li>
+  <li>Bộ xử lí là nơi thực hiện các phép toán và điều khiển toàn bộ máy tính hoạt động theo chương trình. Tốc độ của bộ xử lí đo bằng tần số xung nhịp, thường được tính theo đơn vị GHz. Bộ xử lí có thể có nhiều lõi, mỗi lõi là một đơn vị xử lí, cho phép thực hiện đồng thời nhiều nhiệm vụ.</li>
+  <li>Bộ nhớ trong là nơi chứa dữ liệu trong khi máy hoạt động còn bộ nhớ ngoài chứa dữ liệu lưu trữ. Các thông số quan trọng nhất của bộ nhớ là dung lượng nhớ, thường được tính theo KB, MB hoặc GB và thời gian truy cập trung bình.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> 1. Có thể đo tốc độ của CPU bằng số phép tính thực hiện trong một giây không?<br>2. Giá tiền của mỗi thiết bị nhớ có phải là một thông số đo chất lượng không?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Có thể: số phép tính thực hiện trong một giây phản ánh trực tiếp tốc độ xử lí (chỉ số flops ở phần Vận dụng chính là một cách đo như vậy). Tuy nhiên mỗi phép tính được thực hiện trong một số xung đồng hồ, số xung này khác nhau tuỳ loại phép tính, nên số phép tính mỗi giây phụ thuộc vào loại phép tính. Vì thế trong SGK, người ta thường dùng <b>tần số đồng hồ xung</b> (GHz) để đánh giá tốc độ của CPU.</p>
+<p>2. Không. Các thông số đo hiệu năng của thiết bị nhớ là <b>dung lượng</b> và <b>thời gian truy cập trung bình</b>. Giá tiền còn phụ thuộc hãng sản xuất, thị trường,... nên không phải thông số đo chất lượng; ví dụ bộ nhớ ngoài rẻ hơn RAM nhưng lại có dung lượng lớn hơn.</p></details>
+
+<h2>2. Mạch lôgic và vai trò của mạch lôgic</h2>
+<p>CPU là thiết bị quan trọng nhất bên trong thân máy. Về bản chất, nó là một <b>mạch điện tử</b> được dùng để biến đổi (xử lí) các dữ liệu nhị phân. Cách thức xử lí dữ liệu của CPU được dựa trên cơ sở hoạt động của các <b>mạch lôgic</b>.</p>
+
+<h3>a) Một số phép toán lôgic và thể hiện vật lí của chúng</h3>
+<p>Các phép toán lôgic và hệ đếm nhị phân đã được nêu trong chương trình lớp 10 đối với định hướng khoa học máy tính. Ở đây ta chỉ nêu một cách ngắn gọn các kiến thức về lôgic và số học nhị phân mà các em theo định hướng tin học ứng dụng chưa được giới thiệu.</p>
+<p>Các <b>đại lượng lôgic</b> là các đại lượng chỉ nhận một trong hai giá trị lôgic là “Đúng” và “Sai”, được thể hiện tương ứng bởi các bit <b>1</b> và <b>0</b>.</p>
+<p>Trên các đại lượng lôgic người ta xây dựng một số các phép toán lôgic, trong đó có <b>phép cộng</b> (kí hiệu là <b>OR</b> hoặc ∨), <b>phép nhân</b> (kí hiệu là <b>AND</b> hoặc ∧), <b>phép phủ định lôgic</b> (kí hiệu là <b>NOT</b> hoặc một dấu gạch ngang trên đối tượng phủ định), <b>phép hoặc loại trừ</b> (kí hiệu là <b>XOR</b> hoặc ⊕) như trong Bảng 4.1.</p>
+<p><b>Bảng 4.1. Một số phép toán lôgic</b></p>
+<div class="bang"><table>
+  <tr><th>x</th><th>y</th><th>x AND y<br>x ∧ y</th><th>x OR y<br>x ∨ y</th><th>NOT x<br>x̅</th><th>x XOR y<br>x ⊕ y</th></tr>
+  <tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+  <tr><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+  <tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+  <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+</table></div>
+<p>Như vậy,</p>
+<ul>
+  <li><b>Phép nhân</b> hai đại lượng lôgic chỉ nhận giá trị 1 khi và chỉ khi cả hai đại lượng x VÀ y đều bằng 1.</li>
+  <li><b>Phép cộng</b> hai đại lượng lôgic chỉ bằng 1 khi và chỉ khi ít nhất một trong hai đại lượng x HOẶC y bằng 1.</li>
+  <li><b>Phép phủ định</b> một đại lượng lôgic sẽ cho giá trị ngược lại. Phủ định của 0 là 1 và phủ định của 1 là 0.</li>
+  <li><b>Phép hoặc loại trừ XOR</b> (OR EXCLUSIVE) của hai đại lượng lôgic cho kết quả bằng 1 khi và chỉ khi hai đại lượng đó có giá trị khác nhau.</li>
+</ul>
+<p>Có thể xây dựng các mạch điện hoặc điện tử để thực hiện các phép toán lôgic. Để dễ hình dung, ta minh hoạ qua các <b>rơ le (relay) điện từ</b> nhưng thực tế các mạch xử lí trong máy tính là mạch điện tử hoặc vi mạch có cùng tính năng.</p>
+<p>Rơ le điện từ có một cuộn cảm ứng, khi được cấp điện chúng sẽ hút các tiếp điểm để đóng một mạch điện khác. Rơ le như thế gọi là loại <b>thường mở</b>, chỉ đóng mạch khi được cấp điện. Còn loại rơ le <b>thường đóng</b> sẽ luôn đóng mạch, khi được cấp điện rơ le sẽ tách các tiếp điểm để ngắt mạch.</p>
+<p><b>Sơ đồ mạch lôgic AND.</b> Hình 4.4 là mạch điện <b>mắc nối tiếp</b> hai rơ le K1 và K2 với một bóng điện. Quy ước trạng thái có dòng điện có giá trị lôgic 1, còn trạng thái không có dòng điện có giá trị lôgic 0. Dễ thấy, chỉ khi cả hai rơ le có điện (tương ứng với giá trị lôgic 1), thì chúng mới đóng mạch và đèn mới có điện (nhận giá trị lôgic 1). Như vậy trạng thái lôgic của đèn chính là kết quả phép nhân trạng thái lôgic của K1 và K2.</p>
+<figure class="hinh"><img src="hinh/tin11-h04-4.svg" width="520" height="220" alt="Mạch điện: nguồn xoay chiều nối với hai tiếp điểm thường mở của rơ le K1 và K2 mắc nối tiếp, rồi tới bóng đèn. Đèn sáng chỉ khi K1 bằng 1 và K2 bằng 1."><figcaption>Hình 4.4. Mạch điện thực hiện phép nhân lôgic</figcaption></figure>
+<p><b>Sơ đồ mạch lôgic OR.</b> Tương tự, sơ đồ mạch điện như Hình 4.5 (hai rơ le <b>mắc song song</b>) cho phép thực hiện phép cộng lôgic. Chỉ cần ít nhất một trong hai rơ le có điện là mạch đóng, đèn sáng.</p>
+<figure class="hinh"><img src="hinh/tin11-h04-5.svg" width="520" height="250" alt="Mạch điện: nguồn xoay chiều, hai nhánh song song, nhánh trên có tiếp điểm thường mở của rơ le K2, nhánh dưới có tiếp điểm thường mở của rơ le K1; hai nhánh nhập lại rồi tới bóng đèn. Đèn sáng khi K1 bằng 1 hoặc K2 bằng 1."><figcaption>Hình 4.5. Mạch điện thực hiện phép cộng lôgic</figcaption></figure>
+<p><b>Sơ đồ mạch lôgic NOT.</b> Dùng một <b>rơ le thường đóng</b> như Hình 4.6. Khi cấp điện cho rơ le (ứng với giá trị lôgic 1) thì nó sẽ ngắt mạch điện (cho giá trị lôgic 0) và ngược lại, khi không cấp điện cho rơ le (ứng với giá trị lôgic 0) thì mạch điện cho đèn lại đóng (cho giá trị lôgic 1).</p>
+<figure class="hinh"><img src="hinh/tin11-h04-6.svg" width="520" height="210" alt="Mạch điện: nguồn xoay chiều, một tiếp điểm thường đóng của rơ le K, rồi tới bóng đèn. K bằng 0 thì đèn sáng; K bằng 1 thì mạch ngắt, đèn tắt."><figcaption>Hình 4.6. Mạch điện thực hiện phép phủ định lôgic</figcaption></figure>
+<div class="bang"><table>
+  <tr><th>Mạch</th><th>Cách mắc rơ le</th><th>Đèn sáng (1) khi</th></tr>
+  <tr><td>AND (phép nhân)</td><td>Hai rơ le thường mở mắc nối tiếp</td><td>Cả K1 và K2 đều có điện</td></tr>
+  <tr><td>OR (phép cộng)</td><td>Hai rơ le thường mở mắc song song</td><td>Ít nhất một trong hai rơ le có điện</td></tr>
+  <tr><td>NOT (phép phủ định)</td><td>Một rơ le thường đóng</td><td>Rơ le không có điện</td></tr>
+</table></div>
+<p>Các mạch điện có đầu vào và đầu ra được dùng để thể hiện các giá trị lôgic được gọi chung là các <b>mạch lôgic</b> hay <b>mạch số</b>. Nói cách khác, mạch lôgic là một mạch thực hiện được các biến đổi lôgic. Những mạch lôgic thực hiện các phép toán lôgic cơ bản như AND, OR, NOT, XOR,... được gọi là các <b>cổng lôgic</b> (logic gate). Mỗi cổng như thế đều có một kí hiệu riêng như sau:</p>
+<figure class="hinh"><img src="hinh/tin11-h04-7.svg" width="520" height="140" alt="Kí hiệu bốn cổng lôgic, đầu vào p, q, đầu ra R: cổng AND hình chữ D, R bằng p và q; cổng OR hình mũi cong, R bằng p hoặc q; cổng NOT hình tam giác có vòng tròn nhỏ ở đầu ra, một đầu vào p, R bằng phủ định p; cổng XOR giống cổng OR có thêm một vạch cong ở phía đầu vào, R bằng p hoặc loại trừ q."><figcaption>Hình 4.7. Kí hiệu một số cổng lôgic cơ bản</figcaption></figure>
+<p>Tất cả các thiết bị số đều phải dùng mạch lôgic. Không có mạch lôgic sẽ không có thiết bị số trong đó có máy tính điện tử. Vì vậy mạch lôgic rất quan trọng.</p>
+
+<h3>b) Phép cộng trên hệ nhị phân</h3>
+<p>Hệ nhị phân chỉ dùng hai chữ số 0, 1. Mỗi số trong hệ nhị phân được biểu diễn bằng một dãy chữ số nhị phân, ví dụ số 19 ở hệ thập phân được viết trong hệ nhị phân là 10011. Trong hệ thập phân, một chữ số ở hàng thứ k tính từ phải sang trái có giá trị được nhân với 10<sup>k–1</sup>. Trong hệ nhị phân cũng tương tự, giá trị của chữ số 1 ở hàng thứ k tính từ phải sang trái sẽ là <b>2<sup>k–1</sup></b>.</p>
+<p>Ví dụ giá trị của số 10011 sẽ là: 1 × 2<sup>4</sup> + 1 × 2<sup>1</sup> + 1 × 2<sup>0</sup> = 16 + 2 + 1 = 19.</p>
+<p>Trên hệ nhị phân, có thể thực hiện các phép tính số học thông thường. Để cộng các số nhị phân, phải cộng từng chữ số, có thể có <b>nhớ sang hàng bên trái</b>. Bảng cộng trên hệ nhị phân như trong Hình 4.8.</p>
+<figure class="hinh"><img src="hinh/tin11-h04-8.svg" width="520" height="190" alt="Bảng cộng nhị phân ba cột x, y, x cộng y: 0 cộng 0 bằng 0; 0 cộng 1 bằng 1; 1 cộng 0 bằng 1; 1 cộng 1 bằng 10."><figcaption>Hình 4.8. Bảng cộng</figcaption></figure>
+<p>Trong bảng cộng, ta thấy, chỉ trong trường hợp x và y đều bằng 1, phép cộng sẽ phát sinh <b>số nhớ bằng 1</b>. Các trường hợp khác số nhớ bằng 0.</p>
+<p>Ví dụ phép cộng 6 với 7 trong hệ nhị phân được minh hoạ trong Hình 4.9 với hai lần có nhớ sang hàng bên trái.</p>
+<figure class="hinh"><img src="hinh/tin11-h04-9.svg" width="520" height="200" alt="Phép cộng cột dọc 110 cộng 111 bằng 1101. Hàng 1: 0 cộng 1 bằng 1. Hàng 2: 1 cộng 1 bằng 10, viết 0 nhớ 1. Hàng 3: 1 cộng 1 cộng 1 nhớ bằng 11, viết 1 nhớ 1. Hàng 4: viết số nhớ 1. Tức là 6 cộng 7 bằng 13."><figcaption>Hình 4.9. Cộng hai số có nhiều chữ số</figcaption></figure>
+
+<h3>c) Minh hoạ cách dùng mạch lôgic xây dựng mạch điện thực hiện phép cộng 2 bit</h3>
+<div class="hoat-dong"><b>Hoạt động 2. Cộng hai bit.</b> Bảng cộng trong Hình 4.8 cho thấy việc cộng hai số 1 bit có thể cho kết quả là một số 2 bit nếu phép cộng có nhớ. Khi cộng hai số nhiều bit, thì số nhớ được cộng tiếp vào hàng bên trái.
+<div class="bang"><table>
+  <tr><th>x</th><th>y</th><th>x + y = zt</th><th>Số nhớ z</th><th>Kết quả t</th></tr>
+  <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+  <tr><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+  <tr><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+  <tr><td>1</td><td>1</td><td>10</td><td>1</td><td>0</td></tr>
+</table></div>
+Em hãy cho biết z và t là kết quả của phép toán lôgic nào của x và y.
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>So với Bảng 4.1: cột z (0, 0, 0, 1) chỉ bằng 1 khi cả x và y bằng 1, nên <b>z = x AND y</b> (x ∧ y). Cột t (0, 1, 1, 0) bằng 1 khi và chỉ khi x và y khác nhau, nên <b>t = x XOR y</b> (x ⊕ y).</p></details></div>
+<p>Ta hình dung mạch lôgic cộng hai số 1 bit là mạch có hai đầu vào (x, y) và hai đầu ra (z, t). Có thể thấy <b>z chính là x ∧ y</b>, còn <b>t chính là x ⊕ y</b>.</p>
+<p>Như vậy mạch lôgic thực hiện phép cộng sẽ như Hình 4.10.</p>
+<figure class="hinh"><img src="hinh/tin11-h04-10.svg" width="520" height="260" alt="Bên trái: khối cộng có hai đầu vào x, y và hai đầu ra z, t. Mũi tên sang bên phải: hai đường x, y cùng đi vào một cổng AND và một cổng XOR; đầu ra cổng AND là z bằng x và y, đầu ra cổng XOR là t bằng x hoặc loại trừ y."><figcaption>Hình 4.10. Mạch lôgic thực hiện phép cộng</figcaption></figure>
+<p>Ở trên đã có sơ đồ các cổng lôgic AND, OR, NOT. Có thể chứng minh được cổng XOR cũng như mọi cổng lôgic đều có thể tổng hợp được từ các cổng AND, OR, NOT. Nói cách khác, <b>bất cứ mạch lôgic nào cũng có thể xây dựng được từ các cổng AND, OR, NOT</b>.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Mạch lôgic hay mạch số là các mạch điện hay điện tử có đầu vào và đầu ra thể hiện các giá trị lôgic. Mọi mạch lôgic đều có thể xây dựng từ các cổng AND, OR và NOT.</li>
+  <li>Tất cả các thiết bị số, gồm cả máy tính đều được chế tạo từ các mạch lôgic.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> 1. Thế nào là một mạch lôgic?<br>2. Nêu tầm quan trọng của mạch lôgic.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Mạch lôgic (mạch số) là mạch điện hay điện tử có đầu vào và đầu ra thể hiện các giá trị lôgic, tức là mạch thực hiện được các biến đổi lôgic. Các mạch lôgic thực hiện phép toán lôgic cơ bản (AND, OR, NOT, XOR,...) gọi là cổng lôgic.</p>
+<p>2. Tất cả các thiết bị số, kể cả máy tính, đều được chế tạo từ mạch lôgic; không có mạch lôgic thì không có thiết bị số. CPU xử lí dữ liệu nhị phân dựa trên hoạt động của các mạch lôgic, ví dụ phép cộng hai bit được thực hiện bằng một cổng AND (cho số nhớ) và một cổng XOR (cho kết quả).</p></details>
+
+<h2>3. Luyện tập</h2>
+<ol>
+  <li>Trong các thiết bị của máy tính, thiết bị nào có ảnh hưởng đến tốc độ xử lí của máy tính? Tại sao?</li>
+  <li>Thực hiện những phép cộng các số nhị phân nhiều chữ số sau đây rồi chuyển các số sang hệ thập phân. Ví dụ 111 + 110 = 1101, chuyển thành 7 + 6 = 13.<br>a) 1010 + 101. &nbsp; b) 1001 + 1011.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Các thiết bị ảnh hưởng đến tốc độ xử lí:</p>
+<ul>
+  <li><b>CPU</b>: là nơi thực hiện các phép tính; tần số đồng hồ xung (GHz) càng cao, càng nhiều lõi (xử lí song song), có thanh ghi và bộ nhớ đệm (cache) giúp truy cập dữ liệu nhanh thì máy xử lí càng nhanh.</li>
+  <li><b>Bộ nhớ trong (RAM)</b>: chương trình và dữ liệu đang xử lí nằm trong RAM; giảm thời gian truy cập bộ nhớ trong có ý nghĩa quan trọng để nâng cao hiệu suất tổng thể; dung lượng đủ lớn để chứa các chương trình đang chạy.</li>
+  <li><b>Bộ nhớ ngoài</b>: thời gian truy cập ảnh hưởng tới tốc độ nạp chương trình, đọc ghi dữ liệu; đĩa SSD nhanh hơn nhiều so với đĩa cứng.</li>
+</ul>
+<p>2. a) 1010 + 101 = <b>1111</b> (không có lần nhớ nào), chuyển thành 10 + 5 = 15.<br>b) 1001 + 1011 = <b>10100</b>, chuyển thành 9 + 11 = 20. Cách cộng từ phải sang trái: 1 + 1 = 10, viết 0 nhớ 1; 0 + 1 + 1 = 10, viết 0 nhớ 1; 0 + 0 + 1 = 1, viết 1; 1 + 1 = 10, viết 0 nhớ 1; viết số nhớ 1.</p></details>
+
+<h2>4. Vận dụng</h2>
+<p>Có một chỉ số đo hiệu quả của máy tính là <b>flops</b> (SGK ghi “floating operation per second”). Hãy tìm hiểu flops là gì và tại sao lại ít dùng với máy tính cá nhân.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p class="trang-sgk">Phần gợi ý này là thông tin mở rộng, không có trong SGK.</p>
+<p>FLOPS (floating-point operations per second) là <b>số phép tính với số thực dấu phẩy động thực hiện được trong một giây</b>; thường dùng các bội số như GFLOPS (tỉ), TFLOPS (nghìn tỉ), PFLOPS (triệu tỉ). Chỉ số này hay dùng để so sánh các <b>siêu máy tính</b> phục vụ tính toán khoa học (dự báo thời tiết, mô phỏng,...). Với máy tính cá nhân, công việc chủ yếu là soạn thảo, duyệt web, giải trí,... ít khi tính toán số thực khối lượng lớn, tốc độ còn phụ thuộc RAM, ổ đĩa,... nên người dùng thường xem các thông số dễ hiểu hơn như tần số CPU (GHz), số lõi, dung lượng RAM, loại ổ đĩa (SSD hay đĩa cứng).</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>CPU gồm hai bộ phận chính nào? Mỗi bộ phận làm gì?</li>
+  <li>Người ta thường dùng đại lượng nào, đơn vị gì để đánh giá tốc độ của CPU?</li>
+  <li>Thanh ghi và bộ nhớ đệm (cache) khác nhau thế nào?</li>
+  <li>CPU đa lõi có lợi gì?</li>
+  <li>So sánh RAM và ROM.</li>
+  <li>Kể tên một số loại bộ nhớ ngoài và hai tham số đo hiệu năng của bộ nhớ.</li>
+  <li>Mạch rơ le nào thực hiện phép AND, OR, NOT?</li>
+  <li>Cộng hai bit x và y: số nhớ z và kết quả t là phép toán lôgic nào của x, y?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Bộ số học và lôgic (ALU) thực hiện tất cả các phép tính số học và lôgic; bộ điều khiển (Control Unit) phối hợp đồng bộ các thiết bị, đảm bảo máy tính thực hiện đúng chương trình.</li>
+  <li>Tần số đồng hồ xung, thường tính bằng GHz (1 tỉ xung một giây).</li>
+  <li>Thanh ghi là vùng nhớ đặc biệt lưu tạm thời lệnh và dữ liệu đang được xử lí, CPU truy cập rất nhanh; bộ nhớ đệm là bộ nhớ nhỏ chứa dữ liệu nạp trước từ bộ nhớ trong để giảm thời gian đọc dữ liệu.</li>
+  <li>Có nhiều lõi (nhân) – mỗi lõi là một đơn vị xử lí – nên thực hiện song song nhiều công việc, xử lí nhanh hơn.</li>
+  <li>RAM ghi được, lưu dữ liệu tạm thời khi chạy chương trình, tắt máy thì mất. ROM chỉ đọc (ghi bằng phương tiện chuyên dùng), không cần nguồn nuôi, lưu dữ liệu hệ thống cố định và chương trình kiểm tra, khởi động máy; ROM thường dung lượng nhỏ hơn, thời gian truy cập trung bình lớn hơn RAM.</li>
+  <li>Đĩa từ (đĩa cứng, đĩa mềm), đĩa thể rắn SSD, đĩa quang. Hai tham số: dung lượng (GB, TB) và thời gian truy cập trung bình.</li>
+  <li>AND: hai rơ le thường mở mắc nối tiếp; OR: hai rơ le thường mở mắc song song; NOT: một rơ le thường đóng.</li>
+  <li>z = x AND y; t = x XOR y.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai03.html">← Bài 3. Phần mềm nguồn mở và phần mềm chạy trên Internet</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 4 ›</a>
+  <a href="tin11-bai05.html">Bài 5. Kết nối máy tính với các thiết bị số →</a>
+</nav>
+</main>
+</body>
+</html>

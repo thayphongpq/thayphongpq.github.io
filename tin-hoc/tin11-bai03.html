@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 3. Phần mềm nguồn mở và phần mềm chạy trên Internet – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 1. Máy tính và xã hội tri thức</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 3</small>Phần mềm nguồn mở và phần mềm chạy trên Internet</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 15–20.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Trình bày được một số khái niệm và so sánh phần mềm nguồn mở với phần mềm thương mại; nêu được vai trò của phần mềm nguồn mở và phần mềm thương mại đối với sự phát triển của công nghệ thông tin.</li>
+  <li>Làm quen với phần mềm chạy trên Internet.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Với ngôn ngữ lập trình bậc cao, chương trình được viết dưới dạng văn bản gần với ngôn ngữ tự nhiên. Văn bản này gọi là <b>mã nguồn</b>. Để máy tính có thể chạy được trực tiếp, chương trình được dịch thành dãy lệnh máy gọi là <b>mã máy</b>. Mã máy rất khó đọc, hiểu nên việc dịch sang mã máy còn giúp bảo vệ chống đánh cắp ý tưởng hay sửa đổi phần mềm. Phần mềm chuyển giao dưới dạng mã máy thường được gọi là <b>phần mềm nguồn đóng</b>.<br>
+Vào những năm 1970, trong một số trường đại học ở Mỹ đã xuất hiện việc chia sẻ mã nguồn để cùng phát triển phần mềm, dẫn tới sự ra đời của <b>phần mềm nguồn mở</b> – một xu hướng có ảnh hưởng lớn tới sự phát triển của công nghệ phần mềm sau này.<br>
+Theo em, lợi ích đối với cộng đồng trong việc chia sẻ mã nguồn là gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Khi mã nguồn được chia sẻ, nhiều người có thể cùng đọc, học hỏi, tìm và sửa lỗi, cải tiến, phát triển tiếp phần mềm mà không phải làm lại từ đầu. Cộng đồng có được những phần mềm tốt với chi phí thấp, và vì nhìn thấy mã nguồn nên kiểm soát được những gì có bên trong phần mềm.</p></details></div>
+
+<h2>1. Phần mềm nguồn mở</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Tìm hiểu các cách chuyển giao phần mềm.</b> Cách thức chuyển giao phần mềm cho người sử dụng theo chiều hướng “mở dần” như sau:
+<ol>
+  <li>Bán phần mềm dưới dạng mã máy.</li>
+  <li>Cho sử dụng phần mềm miễn phí có điều kiện hoặc không điều kiện, không cung cấp mã nguồn.</li>
+  <li>Cho sử dụng phần mềm tự do, cung cấp cả mã nguồn để có thể sửa, nâng cấp, phát triển và chuyển giao (phân phối) lại phần mềm.</li>
+</ol>
+Hãy thảo luận xem lợi ích của người dùng được tăng dần như thế nào theo hướng mở nói trên.
+<details class="goi-y"><summary>Gợi ý trả lời</summary><ul>
+  <li>Cách 1: người dùng phải <b>trả tiền</b> và chỉ được dùng, không xem hay sửa được phần mềm.</li>
+  <li>Cách 2: người dùng <b>không mất tiền</b> nhưng vẫn chỉ được dùng, không có mã nguồn để sửa.</li>
+  <li>Cách 3: người dùng không mất tiền, được dùng, lại <b>có cả mã nguồn</b> để sửa, nâng cấp, phát triển và phân phối lại.</li>
+</ul><p>Như vậy càng “mở” thì người dùng càng có nhiều quyền hơn và tốn ít chi phí hơn.</p></details></div>
+
+<h3>a) Phân loại phần mềm theo cách chuyển giao sử dụng</h3>
+<p>Các loại phần mềm tương ứng với ba cách thức chuyển giao trong Hoạt động 1 được gọi lần lượt là:</p>
+<ul>
+  <li><b>Phần mềm thương mại</b> (commercial software) là phần mềm để bán. Hầu hết các phần mềm thương mại là loại <b>nguồn đóng</b> để bảo vệ ý tưởng và chống sửa đổi. Phần mềm soạn thảo văn bản Microsoft Word và phần mềm chỉnh sửa ảnh Photoshop,... là các ví dụ về phần mềm thương mại.</li>
+  <li><b>Phần mềm tự do</b> (free software) là phần mềm không chỉ <b>miễn phí</b> mà còn được <b>tự do sử dụng mà không phải xin phép</b>. Phần mềm tự do có thể ở dạng mã máy hoặc mã nguồn.</li>
+</ul>
+<p>Hình 3.1 cho thấy một phần của trang web cho phép tải phần mềm làm việc với các tệp pdf. Bản <b>Acrobat Reader</b> là phần mềm tự do ở dạng mã máy, chỉ có thể đọc, ghi chú và in văn bản. Nếu người dùng muốn có các tính năng cao hơn như soạn thảo, quét một ảnh thành một bản pdf, kí, theo dõi vết chỉnh sửa, chuyển định dạng,... thì phải mua bản thương mại <b>Acrobat Pro DC</b>.</p>
+<figure class="hinh"><img src="hinh/tin11-h03-1.svg" width="520" height="380" alt="Hai ô trên trang web tải phần mềm PDF. Ô trái Acrobat Reader, miễn phí: View, comment and print có dấu tích; Edit PDF text and images, Scan, Convert PDFs có dấu gạch chéo; Sign, Track, and Send ghi LIMITED USAGE; nút Download Reader. Ô phải Acrobat Pro DC, nhãn Recommended: cả năm tính năng đều có dấu tích; nút Try Acrobat Pro DC."><figcaption>Hình 3.1. Acrobat có bản tự do Acrobat Reader và bản thương mại Acrobat Pro DC</figcaption></figure>
+<ul>
+  <li><b>Phần mềm nguồn mở</b> (open-source software) là phần mềm được cung cấp <b>cả mã nguồn</b> để người dùng có thể tự sửa đổi, cải tiến, phát triển, phân phối lại theo một quy định gọi là <b>giấy phép</b> được nêu dưới đây. Thông thường, phần mềm nguồn mở là tự do và <b>không được bảo hành</b>.</li>
+</ul>
+<p>Một số phần mềm mã nguồn mở được giới thiệu trong bộ sách giáo khoa này có thể kể tới đó là <b>Inkscape</b>, <b>GIMP</b>, môi trường lập trình cho ngôn ngữ <b>Python</b>,...</p>
+<div class="bang"><table>
+  <tr><th>Loại phần mềm</th><th>Có phải trả tiền?</th><th>Có mã nguồn?</th><th>Ví dụ trong SGK</th></tr>
+  <tr><td>Phần mềm thương mại</td><td>Phải mua</td><td>Hầu hết không (nguồn đóng, bán ở dạng mã máy)</td><td>Microsoft Word, Photoshop, Acrobat Pro DC</td></tr>
+  <tr><td>Phần mềm tự do (theo SGK)</td><td>Miễn phí, dùng không phải xin phép</td><td>Có thể ở dạng mã máy hoặc mã nguồn</td><td>Acrobat Reader</td></tr>
+  <tr><td>Phần mềm nguồn mở</td><td>Thông thường là tự do</td><td>Có, được sửa đổi, phân phối lại theo giấy phép</td><td>Inkscape, GIMP, Python</td></tr>
+</table></div>
+<div class="muc-tieu"><b>Mở rộng (không có trong SGK): “phần mềm tự do” theo SGK và theo cách hiểu quốc tế</b>
+<ul>
+  <li>SGK dùng “phần mềm tự do” với nghĩa rộng: phần mềm được dùng miễn phí, không phải xin phép, có thể chỉ ở dạng mã máy (như Acrobat Reader).</li>
+  <li>Trong tài liệu quốc tế, phần mềm chỉ được dùng miễn phí mà <b>không có mã nguồn</b> (như Acrobat Reader) gọi là <i>freeware</i> – <b>phần mềm miễn phí</b>.</li>
+  <li>Còn <i>free software</i> (phần mềm tự do) theo Tổ chức Phần mềm Tự do (FSF) là “tự do” chứ không phải “miễn phí”: người dùng có 4 quyền tự do – <b>chạy</b> phần mềm cho mọi mục đích, <b>nghiên cứu</b> và <b>sửa đổi</b> (nên bắt buộc có mã nguồn), <b>phân phối lại</b> bản sao và <b>phân phối bản đã sửa</b>. Phần mềm tự do vẫn có thể được bán (thu phí chuyển giao), như GNU GPL cho phép. Theo nghĩa này, Acrobat Reader <b>không</b> phải phần mềm tự do.</li>
+  <li>Vì vậy, khi gặp từ “phần mềm tự do” em cần xem tài liệu dùng theo nghĩa nào. Điều chắc chắn ở cả hai cách hiểu: Acrobat Reader miễn phí, ở dạng mã máy, không cho sửa đổi; phần mềm nguồn mở có mã nguồn và được sửa đổi, phân phối lại theo giấy phép.</li>
+</ul></div>
+
+<h3>b) Giấy phép đối với phần mềm nguồn mở</h3>
+<p>Khi sử dụng mỗi loại phần mềm nói trên, người dùng cần tuân thủ các điều kiện được phép sử dụng, thường được gọi là <b>“giấy phép”</b> với nghĩa của từ <b>“license”</b> trong tiếng Anh. Ví dụ, khi trả tiền cho mỗi giấy phép, phần mềm thương mại chỉ được phép cài trên một số lượng máy tính nhất định.</p>
+<div class="hoat-dong"><b>Hoạt động 2. Giấy phép đối với phần mềm nguồn mở.</b> Theo quy định về bản quyền, các tác giả của phần mềm có quyền bảo vệ chống phần mềm bị sửa đổi gây phương hại đến uy tín và danh dự của tác giả. Nếu là người đầu tư, các tác giả còn giữ cả quyền tạo bản sao, sửa đổi, nâng cấp phần mềm, quyền chuyển giao sử dụng,...<br>
+Em hãy so sánh quyền sử dụng phần mềm nguồn mở với quy định về bản quyền và cho biết một số điểm mâu thuẫn.
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Theo quy định bản quyền, quyền tạo bản sao, sửa đổi, nâng cấp, chuyển giao phần mềm thuộc về tác giả (người đầu tư). Nhưng với phần mềm nguồn mở, chính <b>người dùng</b> lại được sao chép, sửa đổi, nâng cấp và phân phối lại. Mặt khác, tác giả có quyền chống việc sửa đổi làm hại uy tín của mình, trong khi phần mềm nguồn mở cho ai cũng được sửa. Đó là những điểm mâu thuẫn, vì vậy cần có giấy phép cho phần mềm nguồn mở.</p></details></div>
+<p>Chính vì sự mâu thuẫn giữa quy định về bản quyền và quyền sử dụng phần mềm nguồn mở mà cần có <b>giấy phép cho phần mềm nguồn mở</b>. Giấy phép sẽ cung cấp cho người dùng các quyền vốn bị cấm bởi các quy định bản quyền.</p>
+<p>Giấy phép không chỉ đề cập đến quyền sử dụng mà còn liên quan đến nhiều vấn đề khác như:</p>
+<ul>
+  <li>Các tác giả có được miễn trừ bảo hành hay không, có bị kiện vì những sai sót của phần mềm hay không.</li>
+  <li>Người sửa đổi phần mềm có bắt buộc phải công bố rõ các tác giả trước đó hay không, bản sửa đổi có phải công khai dưới dạng nguồn mở hay không.</li>
+</ul>
+<p>Có nhiều loại giấy phép phần mềm nguồn mở, trong đó <b>giấy phép công cộng GNU GPL</b> (GNU General Public License) được áp dụng rộng rãi nhất. Nó có những quy định không chỉ đảm bảo quyền tiếp cận của mọi người đối với các phần mềm nguồn mở mà còn đảm bảo sự phát triển bền vững của phần mềm nguồn mở. Giấy phép <b>GNU GPL 3.0</b> phát hành năm <b>2007</b> (xem www.gnu.org/licenses/gpl.html) có một số nội dung đáng chú ý sau:</p>
+<ul>
+  <li>Được <b>sao chép và phân phối</b> phần mềm; có quyền <b>yêu cầu trả phí</b> cho việc chuyển giao đó nhưng phải thông báo rõ ràng về bản quyền gốc và thông báo miễn trừ trách nhiệm bảo hành.</li>
+  <li>Được <b>sửa đổi và phân phối bản sửa đổi</b> với điều kiện phải công bố mã nguồn phần sửa đổi, nêu rõ đó là bản đã được thay đổi, chỉ rõ các thành phần được thay đổi; đồng thời phải áp dụng giấy phép GNU GPL cho chính phần thay đổi đó. Nói cách khác, phần mềm có nguồn gốc từ việc sửa đổi một phần mềm nguồn mở theo GPL <b>cũng phải là phần mềm nguồn mở theo GPL</b>.</li>
+</ul>
+<div class="chu-y"><ul>
+  <li>Phần mềm nguồn mở <b>không có nghĩa là</b> “muốn làm gì cũng được”: người dùng vẫn phải tuân theo giấy phép (ví dụ GNU GPL).</li>
+  <li>Theo GNU GPL, người phân phối <b>vẫn được phép thu phí</b> chuyển giao, nhưng phải thông báo rõ bản quyền gốc và việc miễn trừ bảo hành.</li>
+  <li>Sửa một phần mềm theo GPL rồi đem bán dưới dạng nguồn đóng là <b>vi phạm</b> giấy phép: bản sửa đổi cũng phải mở theo GPL.</li>
+</ul></div>
+<div class="ghi-nho"><ul>
+  <li>Phần mềm thương mại dùng để bán, người dùng phải mua mới được quyền sử dụng. Hầu hết phần mềm thương mại được bán ở dạng mã máy, gọi là phần mềm nguồn đóng.</li>
+  <li>Phần mềm nguồn mở là phần mềm được cung cấp cả mã nguồn mà người dùng có quyền sử dụng, thay đổi và phân phối lại theo các “giấy phép” thích hợp.</li>
+  <li>Giấy phép công cộng GNU GPL là giấy phép điển hình đối với phần mềm nguồn mở. Nó đảm bảo quyền tiếp cận của người sử dụng đối với mã nguồn để dùng, thay đổi hoặc phân phối lại; bảo đảm quyền miễn trừ của các tác giả về hậu quả sử dụng phần mềm; bảo đảm quyền đứng tên của các tác giả tham gia phát triển, đảm bảo sự phát triển bền vững của phần mềm nguồn mở bằng cách công bố rõ ràng các thay đổi của các phiên bản và buộc phần phát triển dựa trên phần mềm nguồn mở theo giấy phép GPL cũng phải mở theo GPL.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> 1. Em hãy cho biết ý nghĩa của yêu cầu “người sửa đổi, nâng cấp phần mềm nguồn mở phải công bố rõ ràng phần nào đã sửa, sửa thế nào so với bản gốc”.<br>2. Ý nghĩa của yêu cầu “phần mềm sửa đổi một phần mềm nguồn mở theo GPL cũng phải mở theo giấy phép của GPL” là gì?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Yêu cầu này bảo đảm <b>quyền đứng tên và uy tín</b> của các tác giả trước đó: lỗi hay thay đổi do người sau làm sẽ không bị gán cho tác giả gốc. Người dùng cũng biết rõ mỗi phiên bản khác bản gốc ở đâu, nhờ đó kiểm soát được các phiên bản và phần mềm phát triển bền vững.</p>
+<p>2. Yêu cầu này ngăn việc lấy phần mềm nguồn mở về sửa rồi “đóng” lại thành của riêng. Mọi cải tiến dựa trên phần mềm GPL đều trở lại cộng đồng, nên quyền tiếp cận mã nguồn của mọi người được giữ và phần mềm nguồn mở <b>phát triển bền vững</b>.</p></details>
+
+<h2>2. Vai trò của phần mềm thương mại và phần mềm nguồn mở</h2>
+<p>Phần mềm nguồn mở đã trở thành cơ hội cho những ai muốn có những giải pháp phần mềm tốt với <b>đầu tư thấp</b>. Đến nay, hầu như lĩnh vực nào của tin học cũng có các phần mềm nguồn mở có thể thay thế được các phần mềm nguồn đóng. Bảng 3.1 là một số ví dụ về phần mềm nguồn mở và phần mềm thương mại cùng chức năng.</p>
+<p><b>Bảng 3.1.</b> Phần mềm thương mại và phần mềm nguồn mở có thể thay thế</p>
+<div class="bang"><table>
+  <tr><th>Lĩnh vực</th><th>Phần mềm thương mại</th><th>Phần mềm nguồn mở cùng chức năng</th></tr>
+  <tr><td>Phần mềm văn phòng</td><td>Word, Excel và PowerPoint (của Microsoft)</td><td>Writer, Calc và Impress (trong bộ OpenOffice)</td></tr>
+  <tr><td rowspan="2">Hệ điều hành</td><td>Windows (của Microsoft)</td><td>LINUX và các phiên bản (Ubuntu, Red Hat,...)</td></tr>
+  <tr><td>iOS (cho iPhone, iPad)</td><td>Android (cho hầu hết các dòng điện thoại thông minh khác)</td></tr>
+  <tr><td>Hệ quản trị cơ sở dữ liệu</td><td>Oracle, SQL server (của Microsoft)</td><td>MySQL, PostgreSQL (SGK viết PostGreSQL)</td></tr>
+  <tr><td>Phần mềm xử lí ảnh</td><td>Photoshop (của Adobe System)</td><td>GIMP</td></tr>
+</table></div>
+
+<div class="hoat-dong"><b>Hoạt động 3. Vai trò của phần mềm thương mại và phần mềm nguồn mở.</b> Hãy thảo luận xem phần mềm nguồn mở có thay thế hoàn toàn được phần mềm thương mại hay không. Tại sao?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p><b>Không.</b> Phần mềm nguồn mở chỉ đáp ứng nhu cầu chung của nhiều người; còn những nhu cầu riêng (phong phú hơn rất nhiều) thì cần phần mềm “đặt hàng” – một loại phần mềm thương mại. Hơn nữa, phần mềm thương mại là nguồn tài chính chủ yếu để duy trì các tổ chức làm phần mềm. Xem phân tích dưới đây.</p></details></div>
+<p>Phần mềm thương mại có hai loại:</p>
+<ul>
+  <li><b>Phần mềm “đặt hàng”</b> (phần mềm “may-đo”) được thiết kế theo yêu cầu của từng khách hàng. Ví dụ phần mềm điều khiển một dây chuyền lắp ráp hay phần mềm đặt xe trên thiết bị di động của các hãng taxi là các ví dụ về phần mềm đặt hàng. Điều quan trọng là phần mềm đặt hàng không những được thiết kế chính xác theo yêu cầu, mà còn được <b>bảo hành theo hợp đồng</b>.</li>
+  <li><b>Phần mềm “đóng gói”</b> được thiết kế dựa trên những yêu cầu chung của nhiều người. Chúng được viết rất hoàn chỉnh và kèm theo công cụ cài đặt tự động giúp người dùng dễ sử dụng. Người bán không có trách nhiệm sửa chữa nâng cấp theo yêu cầu của từng người dùng nhưng có thể nâng cấp định kì. Phần mềm xử lí ảnh Photoshop, phần mềm soạn thảo văn bản Microsoft Word là các ví dụ về phần mềm thương mại đóng gói.</li>
+</ul>
+<p>Rõ ràng là phần mềm nguồn mở <b>không thể thay thế được</b> cho phần mềm thương mại trong thực tế. Mỗi phần mềm nguồn mở đáp ứng nhu cầu chung của nhiều người, trong khi đó những nhu cầu riêng, vốn phong phú hơn rất nhiều so với những nhu cầu chung thì phần mềm “đặt hàng” mới có thể đáp ứng được.</p>
+<p>Một điều quan trọng là chính các phần mềm thương mại mới đem lại <b>nguồn tài chính chủ yếu</b> để duy trì các tổ chức làm phần mềm.</p>
+<p>Cần lưu ý, phần mềm thương mại thường liên quan đến những giải pháp riêng của người cung cấp, nên người dùng dễ bị <b>lệ thuộc vào nhà cung cấp</b> cả về giải pháp cũng như hỗ trợ kĩ thuật.</p>
+<p><b>Bảng 3.2.</b> So sánh phần mềm thương mại và phần mềm nguồn mở</p>
+<div class="bang"><table>
+  <tr><th>Yếu tố</th><th>Phần mềm thương mại nguồn đóng</th><th>Phần mềm nguồn mở</th></tr>
+  <tr><td>Chi phí</td><td>Mất chi phí mua phần mềm và phí chuyển giao</td><td>Chỉ mất phí chuyển giao nếu có</td></tr>
+  <tr><td>Hỗ trợ kĩ thuật</td><td>Có</td><td>Không, nhưng có thể được hỗ trợ từ cộng đồng</td></tr>
+  <tr><td>Tính minh bạch</td><td>Khó kiểm soát những gì được cài cắm bên trong</td><td>Có thể kiểm soát được mã nguồn</td></tr>
+  <tr><td>Sự phụ thuộc của người dùng</td><td>Bị phụ thuộc vào nhà cung cấp về giải pháp và hỗ trợ kĩ thuật</td><td>Được cộng đồng phát triển theo chuẩn chung, không phụ thuộc vào riêng ai</td></tr>
+</table></div>
+<div class="ghi-nho"><ol>
+  <li>Ưu điểm của phần mềm thương mại:
+    <ul>
+      <li>Phần mềm dạng “đặt hàng” đáp ứng nhu cầu riêng và người dùng được hỗ trợ kĩ thuật.</li>
+      <li>Phần mềm “đóng gói” có tính hoàn chỉnh cao, đáp ứng nhu cầu rộng rãi.</li>
+    </ul></li>
+  <li>Ưu điểm của phần mềm nguồn mở: chi phí thấp, minh bạch, không bị phụ thuộc nhiều vào nhà cung cấp.</li>
+  <li>Vai trò của hai loại phần mềm:
+    <ul>
+      <li>Phần mềm thương mại là nguồn thu nhập chính của các tổ chức, cá nhân làm phần mềm chuyên nghiệp, góp phần tạo ra thị trường phần mềm phong phú, đáp ứng các nhu cầu riêng của cá nhân, tổ chức và các nhu cầu chung của xã hội.</li>
+      <li>Phần mềm nguồn mở giúp những người có nhu cầu được sử dụng phần mềm dùng chung chất lượng tốt, ổn định với chi phí thấp.</li>
+    </ul></li>
+</ol></div>
+
+<p><b>Câu hỏi.</b> 1. Cho ví dụ về phần mềm đóng gói và phần mềm đặt hàng. Ưu điểm của phần mềm thương mại là gì?<br>2. Cho ví dụ về một phần mềm thương mại và một phần mềm nguồn mở có thể thay thế. Ưu điểm của phần mềm nguồn mở là gì?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Phần mềm đóng gói: Microsoft Word, Photoshop. Phần mềm đặt hàng: phần mềm điều khiển một dây chuyền lắp ráp, phần mềm đặt xe trên thiết bị di động của một hãng taxi (hoặc phần mềm quản lí riêng do một trường học, ngân hàng đặt làm). Ưu điểm của phần mềm thương mại: phần mềm đặt hàng đáp ứng nhu cầu riêng, được bảo hành theo hợp đồng và hỗ trợ kĩ thuật; phần mềm đóng gói có tính hoàn chỉnh cao, dễ cài đặt, đáp ứng nhu cầu rộng rãi.</p>
+<p>2. Ví dụ: Photoshop (thương mại) có thể thay bằng GIMP (nguồn mở); Word thay bằng Writer; Windows thay bằng Linux (Ubuntu). Ưu điểm của phần mềm nguồn mở: chi phí thấp, minh bạch (kiểm soát được mã nguồn), không bị phụ thuộc nhiều vào nhà cung cấp.</p></details>
+
+<h2>3. Phần mềm chạy trên Internet</h2>
+<div class="hoat-dong"><b>Hoạt động 4. Phần mềm chạy trên Internet.</b> Phần mềm chạy trên Internet là gì? Em hãy cho một ví dụ về phần mềm như vậy. Hãy nêu ưu điểm của phần mềm chạy trên Internet.
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Là phần mềm dùng qua Internet (thường qua trình duyệt) mà không phải cài đặt vào máy, ví dụ thư điện tử Gmail, mạng xã hội, Google Docs. Ưu điểm: dùng được ở mọi nơi, mọi lúc, trên bất cứ máy tính nào có Internet; chi phí rẻ hoặc miễn phí. Xem phần dưới.</p></details></div>
+<p><b>Phần mềm chạy trên Internet</b> được hiểu là phần mềm cho phép sử dụng qua Internet <b>mà không cần phải cài đặt vào máy</b>.</p>
+<p>Phần mềm chạy trên Internet (<b>phần mềm trực tuyến</b>) rất phổ biến, chẳng hạn phần mềm mạng xã hội, thư điện tử và các ứng dụng mua sắm trên mạng,... Lợi ích của các phần mềm này là có thể sử dụng <b>ở bất cứ đâu, bất cứ khi nào, bất cứ máy tính nào</b> miễn là có kết nối Internet, <b>chi phí rẻ hoặc không mất phí</b>.</p>
+<p><i>Ví dụ:</i> Google cung cấp nhiều phần mềm trực tuyến, trong đó phần mềm <b>Google Docs</b> giúp soạn thảo văn bản, <b>Google Sheets</b> giúp tạo lập các bảng tính, <b>Google Slides</b> giúp trình chiếu trực tuyến có thể thay thế cho Word, Excel hay PowerPoint của Microsoft.</p>
+<p><i>Lưu ý:</i> Để sử dụng được các phần mềm trực tuyến của Google, cần có <b>tài khoản Google</b> và truy cập trang docs.google.com, sheets.google.com, slides.google.com.</p>
+<p>Ví dụ khi truy cập trang <b>docs.google.com</b> để soạn thảo văn bản, em sẽ nhận được trang màn hình, phía trên là các <b>mẫu văn bản</b>, phía dưới là các <b>văn bản của em đã soạn từ trước</b>, nếu có. Nếu muốn sửa văn bản đã có thì chỉ cần nháy chuột chọn văn bản đó, còn nếu muốn tạo mới thì nháy chuột chọn biểu tượng dấu <b>+</b> nhiều màu (Hình 3.2). Em có thể soạn thảo tương tự như Word. Văn bản được <b>lưu tự động</b> trên không gian lưu trữ của em trên <b>đám mây của Google</b>.</p>
+<figure class="hinh"><img src="hinh/tin11-h03-2.svg" width="520" height="392" alt="Trang Google Docs. Thanh trên: biểu tượng Docs, ô Search, biểu tượng ứng dụng, ảnh đại diện. Dải Start a new document với Template gallery và năm mẫu: Blank có dấu cộng nhiều màu, Resume Serif, Resume Coral, Letter Spearmint, Project proposal Tropic. Phía dưới: Recent documents, Owned by anyone và ba văn bản đã soạn."><figcaption>Hình 3.2. Truy cập Google Docs</figcaption></figure>
+<p><b>Thực hành tại nhà</b> (mở rộng – các bước dựa theo hướng dẫn trong SGK):</p>
+<ol>
+  <li>Mở trình duyệt, đăng nhập tài khoản Google của em.</li>
+  <li>Truy cập trang <b>docs.google.com</b>.</li>
+  <li>Ở phần trên (Start a new document), nháy biểu tượng dấu <b>+</b> nhiều màu (Blank) để tạo văn bản mới; hoặc nháy vào một văn bản trong phần dưới (Recent documents) để sửa văn bản đã có.</li>
+  <li>Soạn thảo tương tự như Word. Không cần bấm lưu: văn bản được lưu tự động trên đám mây của Google.</li>
+  <li>Làm tương tự với sheets.google.com (bảng tính) và slides.google.com (trình chiếu).</li>
+</ol>
+
+<p><b>Câu hỏi.</b> 1. Em hãy nêu những ưu điểm của phần mềm chạy trên Internet.<br>2. Em hãy nêu tên một phần mềm trực tuyến khác với các phần mềm đã nêu trong bài.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Không cần cài đặt vào máy; sử dụng được ở bất cứ đâu, bất cứ khi nào, trên bất cứ máy tính nào miễn là có kết nối Internet; chi phí rẻ hoặc không mất phí; dữ liệu (như văn bản Google Docs) được lưu tự động trên đám mây.</p>
+<p>2. Ví dụ: Google Forms (tạo biểu mẫu khảo sát), Google Maps (bản đồ), Google Dịch, Canva (thiết kế đồ hoạ), Microsoft Word bản dùng trên web, Google Meet (họp trực tuyến),...</p></details>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Có thể nói “Phần mềm nguồn mở ngày càng phát triển thì thị trường phần mềm thương mại càng suy giảm” hay không? Tại sao?</li>
+  <li>Phần mềm ở các trạm ATM (rút tiền tự động) có phải là phần mềm trực tuyến không?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. <b>Không thể nói như vậy.</b> Phần mềm nguồn mở chỉ đáp ứng những nhu cầu chung của nhiều người, còn các nhu cầu riêng – phong phú hơn rất nhiều – thì cần phần mềm “đặt hàng” (thương mại). Phần mềm thương mại còn là nguồn tài chính chủ yếu duy trì các tổ chức làm phần mềm. Hai loại phần mềm cùng tồn tại và bổ sung cho nhau.</p>
+<p>2. <b>Không.</b> Phần mềm ở trạm ATM được <b>cài đặt sẵn</b> trên máy ATM (là phần mềm đặt hàng của ngân hàng); máy ATM chỉ kết nối mạng của ngân hàng để trao đổi dữ liệu tài khoản. Người dùng không thể dùng phần mềm đó qua Internet từ một máy tính bất kì như Google Docs. (Câu hỏi mở: lập luận hợp lí khác vẫn được chấp nhận.)</p></details>
+
+<h2>5. Vận dụng</h2>
+<ol>
+  <li>Em hãy tìm trên Internet và cho biết tên một số phần mềm đồ hoạ nguồn mở và một số phần mềm đồ hoạ thương mại.</li>
+  <li>Nói chung, các môi trường lập trình trên ngôn ngữ Python đều không có chức năng biên dịch để chuyển mã nguồn thành mã máy. Các chương trình Python đều ở dạng mã nguồn. Liệu có thể coi mọi phần mềm viết bằng Python đều là phần mềm nguồn mở hay không?</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p class="trang-sgk">Phần gợi ý này có một số thông tin thêm, không có trong SGK.</p>
+<p>1. Đồ hoạ nguồn mở: Inkscape, GIMP (có trong SGK), Krita, Blender. Đồ hoạ thương mại: Photoshop (có trong SGK), Adobe Illustrator, CorelDRAW.</p>
+<p>2. <b>Không.</b> Nhìn thấy được mã nguồn chưa đủ để là phần mềm nguồn mở. Phần mềm nguồn mở phải cho người dùng <b>quyền</b> sử dụng, sửa đổi và phân phối lại theo một giấy phép nguồn mở (như GNU GPL). Tác giả một chương trình Python vẫn giữ bản quyền: có thể bán chương trình (phần mềm thương mại) và không cho phép người khác sửa đổi, phân phối lại.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Mã nguồn và mã máy khác nhau thế nào? Phần mềm nguồn đóng là gì?</li>
+  <li>Nêu ba loại phần mềm theo cách chuyển giao sử dụng, mỗi loại một ví dụ.</li>
+  <li>“Giấy phép” (license) của phần mềm là gì? Vì sao phần mềm nguồn mở cần giấy phép?</li>
+  <li>Nêu hai nội dung đáng chú ý của giấy phép GNU GPL 3.0.</li>
+  <li>Phần mềm “đặt hàng” và phần mềm “đóng gói” khác nhau thế nào?</li>
+  <li>So sánh phần mềm thương mại nguồn đóng và phần mềm nguồn mở về chi phí, hỗ trợ kĩ thuật, tính minh bạch, sự phụ thuộc.</li>
+  <li>Phần mềm chạy trên Internet là gì? Nêu lợi ích của nó.</li>
+  <li>Muốn dùng Google Docs cần gì? Văn bản soạn trên Google Docs được lưu ở đâu?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Mã nguồn là chương trình viết bằng ngôn ngữ lập trình bậc cao, dạng văn bản gần ngôn ngữ tự nhiên; mã máy là dãy lệnh máy mà máy tính chạy trực tiếp, rất khó đọc hiểu. Phần mềm chuyển giao dưới dạng mã máy gọi là phần mềm nguồn đóng.</li>
+  <li>Phần mềm thương mại (Microsoft Word, Photoshop); phần mềm tự do theo cách gọi của SGK (Acrobat Reader – quốc tế gọi là phần mềm miễn phí, xem phần Mở rộng); phần mềm nguồn mở (Inkscape, GIMP, Python).</li>
+  <li>Là các điều kiện được phép sử dụng phần mềm mà người dùng phải tuân thủ. Phần mềm nguồn mở cần giấy phép vì quyền sử dụng của nó (sao chép, sửa đổi, phân phối lại) mâu thuẫn với quy định bản quyền; giấy phép cấp cho người dùng các quyền vốn bị cấm bởi quy định bản quyền.</li>
+  <li>Được sao chép, phân phối, có thể thu phí chuyển giao nhưng phải thông báo rõ bản quyền gốc và miễn trừ bảo hành; được sửa đổi, phân phối bản sửa đổi nhưng phải công bố mã nguồn phần sửa, nêu rõ thay đổi và áp dụng GNU GPL cho phần thay đổi.</li>
+  <li>Đặt hàng (“may-đo”): làm theo yêu cầu của từng khách hàng, bảo hành theo hợp đồng. Đóng gói: làm theo yêu cầu chung của nhiều người, rất hoàn chỉnh, có công cụ cài đặt tự động, người bán không sửa theo yêu cầu từng người nhưng có thể nâng cấp định kì.</li>
+  <li>Thương mại nguồn đóng: mất phí mua và phí chuyển giao; có hỗ trợ kĩ thuật; khó kiểm soát những gì cài cắm bên trong; bị phụ thuộc vào nhà cung cấp. Nguồn mở: chỉ mất phí chuyển giao nếu có; không có hỗ trợ kĩ thuật nhưng có thể được cộng đồng hỗ trợ; kiểm soát được mã nguồn; được cộng đồng phát triển theo chuẩn chung, không phụ thuộc riêng ai.</li>
+  <li>Là phần mềm cho phép sử dụng qua Internet mà không cần cài đặt vào máy. Lợi ích: dùng ở bất cứ đâu, bất cứ khi nào, trên bất cứ máy tính nào có Internet; chi phí rẻ hoặc không mất phí.</li>
+  <li>Cần tài khoản Google và truy cập docs.google.com. Văn bản được lưu tự động trên không gian lưu trữ của em trên đám mây của Google.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai02.html">← Bài 2. Thực hành sử dụng hệ điều hành</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 3 ›</a>
+  <a href="tin11-bai04.html">Bài 4. Bên trong máy tính →</a>
+</nav>
+</main>
+</body>
+</html>
