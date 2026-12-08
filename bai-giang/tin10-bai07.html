@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 7. Thực hành sử dụng thiết bị số thông dụng – Bài giảng song ngữ – Góc Lý - Tin</title>
+<link rel="stylesheet" href="trinh-chieu.css?v=3">
+</head>
+<body class="ng-song">
+<div class="thanh"><a href="../#/tin-hoc/10" title="Về trang Tin học 10">←</a></div>
+<div class="giua">
+  <main class="san"></main>
+  <aside class="giang" aria-label="Lời giảng cho giáo viên"></aside>
+</div>
+<div class="duoi">
+  <button type="button" class="truoc" aria-label="Slide trước">◀</button>
+  <div class="tien-do"><i></i></div>
+  <span class="so">1 / 1</span>
+  <button type="button" class="sau" aria-label="Slide sau">▶</button>
+</div>
+
+<div class="lop-phu" id="phu-gio" role="dialog" aria-label="Đồng hồ đếm ngược">
+  <div class="hop">
+    <div class="lon">0:00</div>
+    <div class="nho">Countdown · Đồng hồ đếm ngược</div>
+    <div class="hang">
+      <button type="button" data-phut="0.5">30 giây</button>
+      <button type="button" data-phut="1">1 phút</button>
+      <button type="button" data-phut="2">2 phút</button>
+      <button type="button" data-phut="3">3 phút</button>
+      <button type="button" data-phut="5">5 phút</button>
+      <button type="button" class="dong">Đóng</button>
+    </div>
+  </div>
+</div>
+<div class="lop-phu" id="phu-goi" role="dialog" aria-label="Gọi số thứ tự ngẫu nhiên">
+  <div class="hop">
+    <div class="lon">?</div>
+    <div class="nho">Random student · Gọi số thứ tự ngẫu nhiên (không lặp lại)</div>
+    <div class="hang">
+      <label>Sĩ số <input type="number" min="2" max="60" value="40"></label>
+      <button type="button" class="goi bat">🎲 Gọi</button>
+      <button type="button" class="dong">Đóng</button>
+    </div>
+  </div>
+</div>
+
+<script src="tin10-bai07.js?v=1"></script>
+<script src="trinh-chieu-pptx.js?v=3"></script>
+<script src="tro-choi.js?v=1"></script>
+<script src="trinh-chieu.js?v=3"></script>
+<script src="../tin-hoc/chay-python.js?v=3"></script>
+</body>
+</html>
