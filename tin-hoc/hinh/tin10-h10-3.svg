@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 170" width="520" height="170" font-family="Segoe UI, Arial, sans-serif">
+  <title>Nhập văn bản trực tiếp vào khung ngôn ngữ nguồn: câu tiếng Việt bên trái, bản dịch tiếng Anh xuất hiện bên phải</title>
+  <rect width="520" height="170" fill="#fbf8f1"/>
+  <rect x="8" y="8" width="504" height="154" fill="#ffffff" stroke="#9aa5b1"/>
+  <g font-size="13" fill="#3d4b5a">
+    <text x="18" y="30">PHÁT HIỆN NGÔN NGỮ</text>
+    <text x="162" y="30" fill="#1a73e8">VIỆT</text>
+    <text x="204" y="30">ANH</text>
+    <text x="240" y="30">∨</text>
+    <text x="262" y="30">⇄</text>
+    <text x="292" y="30" fill="#1a73e8">ANH</text>
+    <text x="334" y="30">VIỆT</text>
+    <text x="376" y="30">TRUNG (GIẢN THỂ)</text>
+    <text x="496" y="30">∨</text>
+  </g>
+  <line x1="160" y1="36" x2="196" y2="36" stroke="#1a73e8" stroke-width="2"/>
+  <line x1="290" y1="36" x2="322" y2="36" stroke="#1a73e8" stroke-width="2"/>
+  <line x1="8" y1="42" x2="512" y2="42" stroke="#dfe3e8"/>
+  <rect x="260" y="42" width="252" height="120" fill="#f1f3f4"/>
+  <line x1="260" y1="42" x2="260" y2="162" stroke="#dfe3e8"/>
+  <g font-size="13" fill="#17283b">
+    <text x="18" y="66">Máy tính gồm có bộ xử lí, bộ nhớ,</text>
+    <text x="18" y="86">các thiết bị nhập, xuất dữ liệu như</text>
+    <text x="18" y="106">màn hình, bàn phím, máy in, con</text>
+    <text x="18" y="126">chuột.</text>
+    <text x="268" y="66">A computer consists of a processor,</text>
+    <text x="268" y="86">memory, input and output devices</text>
+    <text x="268" y="106">such as a monitor, keyboard, printer,</text>
+    <text x="268" y="126">and mouse.</text>
+  </g>
+  <text x="244" y="66" font-size="15" fill="#6b7785">×</text>
+  <text x="494" y="152" font-size="15" fill="#6b7785">☆</text>
+</svg>

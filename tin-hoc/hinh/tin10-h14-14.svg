@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 320" width="520" height="320" font-family="Segoe UI, Arial, sans-serif">
+  <title>Các bước vẽ đường cong và tạo chữ theo đường cong: a) ba điểm neo tạo đường gấp khúc; b) các điểm neo hình thoi; c) điểm giữa thành neo trơn, đường cong mượt; d) đường cong và dòng chữ riêng; e) chữ uốn theo đường cong; f) chữ màu cam, đường cong không màu</title>
+  <defs>
+    <path id="dE" d="M180,204 Q260,256 340,204"/>
+    <path id="dF" d="M352,204 Q432,256 512,204"/>
+  </defs>
+  <rect width="520" height="320" fill="#fbf8f1"/>
+  <!-- a -->
+  <polyline points="22,70 90,106 158,70" fill="none" stroke="#17283b" stroke-width="2.5"/>
+  <rect x="17" y="65" width="10" height="10" fill="#fff" stroke="#17283b" stroke-width="1.5"/>
+  <path d="M158,70 l8,-14 l5,3 l-8,14 z" fill="#555"/>
+  <g stroke="#e8590c" stroke-width="1.6">
+    <line x1="40" y1="44" x2="26" y2="62"/>
+    <line x1="140" y1="44" x2="156" y2="62"/>
+    <line x1="70" y1="124" x2="86" y2="109"/>
+  </g>
+  <g font-size="13" font-style="italic" fill="#17283b">
+    <text x="8" y="38">Điểm thứ nhất</text>
+    <text x="168" y="38" text-anchor="end">Điểm thứ ba</text>
+    <text x="20" y="138">Điểm thứ hai</text>
+  </g>
+  <!-- b -->
+  <rect x="192" y="70" width="136" height="36" fill="none" stroke="#2f6fd0" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <polyline points="192,70 260,106 328,70" fill="none" stroke="#17283b" stroke-width="2.5"/>
+  <path d="M192,63 l7,7 l-7,7 l-7,-7 z" fill="#555"/>
+  <path d="M260,98 l8,8 l-8,8 l-8,-8 z" fill="#3d5bd8"/>
+  <path d="M328,63 l7,7 l-7,7 l-7,-7 z" fill="#fff" stroke="#555" stroke-width="1.5"/>
+  <!-- c -->
+  <rect x="362" y="70" width="140" height="20" fill="none" stroke="#2f6fd0" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <path d="M362,70 Q432,110 502,70" fill="none" stroke="#17283b" stroke-width="2.5"/>
+  <line x1="398" y1="90" x2="466" y2="90" stroke="#3d5bd8" stroke-width="1.5"/>
+  <g fill="#fff" stroke="#3d5bd8" stroke-width="1.8"><circle cx="398" cy="90" r="4"/><circle cx="466" cy="90" r="4"/></g>
+  <rect x="426" y="84" width="12" height="12" fill="#1f3a8a"/>
+  <path d="M362,63 l7,7 l-7,7 l-7,-7 z" fill="#555"/>
+  <g font-size="15" font-style="italic" fill="#17283b" text-anchor="middle">
+    <text x="90" y="165">a)</text><text x="260" y="165">b)</text><text x="432" y="165">c)</text>
+  </g>
+  <!-- d -->
+  <path d="M20,205 Q90,245 160,205" fill="none" stroke="#17283b" stroke-width="2.5"/>
+  <text x="90" y="262" font-size="13" fill="#17283b" text-anchor="middle">CHÚC MỪNG NĂM MỚI!</text>
+  <!-- e -->
+  <path d="M180,214 Q260,266 340,214" fill="none" stroke="#17283b" stroke-width="2.5"/>
+  <text font-size="13" fill="#17283b" text-anchor="middle"><textPath href="#dE" startOffset="50%">CHÚC MỪNG NĂM MỚI!</textPath></text>
+  <!-- f -->
+  <text font-size="13" font-weight="600" fill="#e8590c" text-anchor="middle"><textPath href="#dF" startOffset="50%">CHÚC MỪNG NĂM MỚI!</textPath></text>
+  <g font-size="15" font-style="italic" fill="#17283b" text-anchor="middle">
+    <text x="90" y="302">d)</text><text x="260" y="302">e)</text><text x="432" y="302">f)</text>
+  </g>
+</svg>

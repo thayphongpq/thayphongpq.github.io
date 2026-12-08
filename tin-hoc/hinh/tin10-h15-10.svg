@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 320" width="520" height="320" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 15.10. Bãi biển</title>
+<rect width="520" height="320" fill="#fbf8f1"/>
+<!-- bầu trời -->
+<rect x="120" y="10" width="280" height="300" fill="#5bb5e8"/>
+<!-- mặt trời -->
+<circle cx="320" cy="55" r="22" fill="#f9d23c"/>
+<!-- mây -->
+<g fill="#fff">
+<ellipse cx="170" cy="68" rx="34" ry="14"/>
+<circle cx="160" cy="58" r="14"/>
+<circle cx="182" cy="54" r="17"/>
+</g>
+<!-- đồi -->
+<path d="M400,115 Q350,112 322,160 L400,176 Z" fill="#3d9e48"/>
+<path d="M400,140 Q370,140 350,170 L400,180 Z" fill="#2f8a3a"/>
+<!-- biển -->
+<rect x="120" y="160" width="280" height="150" fill="#2a9fd6"/>
+<!-- sóng trắng -->
+<path d="M120,262 Q170,230 225,248 Q300,198 400,190" fill="none" stroke="#fff" stroke-width="10"/>
+<path d="M120,240 Q160,222 200,232" fill="none" stroke="#bfe6f7" stroke-width="5"/>
+<!-- cát -->
+<path d="M120,310 L120,268 Q170,238 228,256 Q300,206 400,198 L400,310 Z" fill="#f3a53c"/>
+<!-- ô dù -->
+<line x1="322" y1="262" x2="338" y2="196" stroke="#5b4636" stroke-width="3"/>
+<path d="M298,208 Q330,168 378,192 Z" fill="#e8615a"/>
+<path d="M318,201 Q333,176 350,186 Z" fill="#f9d23c"/>
+<path d="M350,186 Q362,182 378,192 L362,196 Z" fill="#3fae5a"/>
+<!-- khăn và bóng -->
+<polygon points="318,280 388,262 400,284 330,300" fill="#e8507a"/>
+<circle cx="312" cy="268" r="7" fill="#fff" stroke="#e8615a" stroke-width="3"/>
+<!-- lá cây -->
+<path d="M400,310 Q378,285 380,262 Q392,285 400,290 Z" fill="#2f8a3a"/>
+<path d="M400,310 Q372,300 362,282 Q385,292 400,298 Z" fill="#3d9e48"/>
+</svg>

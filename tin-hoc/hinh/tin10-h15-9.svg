@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 15.9. Thiệp mời sinh nhật</title>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<rect x="60" y="10" width="400" height="280" fill="#f1ece0" stroke="#7d7466" stroke-width="2"/>
+<!-- hạt giấy màu -->
+<g>
+<circle cx="80" cy="30" r="2.5" fill="#e0607e"/><circle cx="110" cy="45" r="2" fill="#3cc1c8"/><circle cx="140" cy="25" r="2.5" fill="#f0a23f"/>
+<circle cx="175" cy="50" r="2" fill="#7bc96f"/><circle cx="205" cy="28" r="2.5" fill="#e0607e"/><circle cx="240" cy="44" r="2" fill="#3cc1c8"/>
+<circle cx="270" cy="22" r="2.5" fill="#7bc96f"/><circle cx="300" cy="40" r="2" fill="#f0a23f"/><circle cx="330" cy="26" r="2.5" fill="#3cc1c8"/>
+<circle cx="90" cy="70" r="2" fill="#f0a23f"/><circle cx="440" cy="150" r="2.5" fill="#e0607e"/><circle cx="430" cy="190" r="2" fill="#7bc96f"/>
+<circle cx="445" cy="235" r="2.5" fill="#3cc1c8"/><circle cx="420" cy="270" r="2" fill="#f0a23f"/><circle cx="380" cy="280" r="2.5" fill="#e0607e"/>
+<circle cx="80" cy="120" r="2.5" fill="#7bc96f"/><circle cx="75" cy="170" r="2" fill="#e0607e"/><circle cx="170" cy="280" r="2" fill="#3cc1c8"/>
+</g>
+<!-- bóng bay góc trên phải -->
+<g fill="none" stroke="#6b6b6b" stroke-width="1">
+<path d="M418,62 Q410,95 422,120 Q430,140 416,160"/>
+<path d="M398,100 Q390,130 404,158"/>
+<path d="M436,112 Q444,135 432,162"/>
+<path d="M95,264 Q100,280 92,290"/>
+<path d="M128,282 Q132,288 128,290"/>
+</g>
+<circle cx="418" cy="42" r="20" fill="#4cc3c1"/>
+<circle cx="398" cy="80" r="20" fill="#f28a3a"/>
+<circle cx="436" cy="92" r="20" fill="#d2a74a"/>
+<!-- bóng bay góc dưới trái -->
+<circle cx="110" cy="215" r="20" fill="#d2a74a"/>
+<circle cx="95" cy="244" r="20" fill="#4cc3c1"/>
+<circle cx="128" cy="262" r="20" fill="#f28a3a"/>
+<!-- chữ -->
+<text x="100" y="88" font-size="22" font-weight="700" fill="#d6338a">THIỆP MỜI SINH NHẬT</text>
+<g font-size="14" fill="#c2477f">
+<text x="120" y="120">Nhân dịp ........................</text>
+<text x="120" y="144">Thân mời ........................</text>
+<text x="190" y="172">Đến chung vui cùng tớ,</text>
+<text x="165" y="194">buổi tiệc nhỏ được tổ chức tại</text>
+<text x="165" y="216">..........................................</text>
+<text x="240" y="242">Thời gian:</text>
+<text x="165" y="266">..........................................</text>
+</g>
+</svg>

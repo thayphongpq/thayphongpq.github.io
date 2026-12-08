@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 120" width="520" height="120" font-family="Segoe UI, Arial, sans-serif">
+  <title>Năm hình vuông cùng viền đỏ, khác nhau ở màu tô: không màu, xanh đồng nhất, xanh chuyển dần sang trắng theo chiều ngang, xanh đậm ở tâm nhạt dần ra ngoài, xanh chuyển theo nhiều hướng</title>
+  <defs>
+    <linearGradient id="ngang" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3f8f47"/><stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="tam" cx="0.5" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#3f8f47"/><stop offset="1" stop-color="#ffffff"/>
+    </radialGradient>
+    <linearGradient id="cheo" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#3f8f47"/><stop offset="0.5" stop-color="#7cc184"/><stop offset="1" stop-color="#d4eed6"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="120" fill="#fbf8f1"/>
+  <g stroke="#d9534f" stroke-width="3">
+    <rect x="25" y="25" width="70" height="70" fill="#ffffff"/>
+    <rect x="125" y="25" width="70" height="70" fill="#3f8f47"/>
+    <rect x="225" y="25" width="70" height="70" fill="url(#ngang)"/>
+    <rect x="325" y="25" width="70" height="70" fill="url(#tam)"/>
+    <rect x="425" y="25" width="70" height="70" fill="url(#cheo)"/>
+  </g>
+</svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 530" width="520" height="530" font-family="Segoe UI, Arial, sans-serif">
+  <title>Sơ đồ giản lược màn hình làm việc của Inkscape 1.0.1 với 10 thành phần được đánh số: thanh bảng chọn, thanh điều khiển thuộc tính, hộp công cụ, vùng làm việc, trang in, hộp thoại lệnh, các nút lệnh nhanh, thanh thiết lập chế độ kết dính, bảng màu, thanh trạng thái</title>
+  <rect width="520" height="530" fill="#fbf8f1"/>
+  <!-- Cửa sổ -->
+  <rect x="10" y="10" width="500" height="320" fill="#ffffff" stroke="#6b7785"/>
+  <rect x="10" y="10" width="500" height="20" fill="#e9edf1" stroke="#9aa5b1"/>
+  <text x="18" y="25" font-size="13" fill="#17283b">New document 1 - Inkscape</text>
+  <text x="440" y="25" font-size="13" fill="#3d4b5a">–   □   ×</text>
+  <!-- 1 Thanh bảng chọn -->
+  <rect x="10" y="30" width="500" height="20" fill="#f7f7f5" stroke="#c9ccd1"/>
+  <text x="18" y="45" font-size="13" fill="#17283b">File  Edit  View  Layer  Object  Path  Text  Filters  Extensions  Help</text>
+  <!-- 2 Thanh điều khiển thuộc tính -->
+  <rect x="10" y="50" width="500" height="22" fill="#eef3f7" stroke="#c9ccd1"/>
+  <g font-size="13" fill="#3d4b5a">
+    <text x="18" y="66">X:</text><rect x="34" y="54" width="44" height="14" fill="#fff" stroke="#b9c3cc"/>
+    <text x="88" y="66">Y:</text><rect x="104" y="54" width="44" height="14" fill="#fff" stroke="#b9c3cc"/>
+    <text x="158" y="66">W:</text><rect x="178" y="54" width="44" height="14" fill="#fff" stroke="#b9c3cc"/>
+    <text x="232" y="66">H:</text><rect x="250" y="54" width="44" height="14" fill="#fff" stroke="#b9c3cc"/>
+  </g>
+  <!-- 3 Hộp công cụ -->
+  <rect x="10" y="72" width="28" height="218" fill="#fde7dc" stroke="#c9ccd1"/>
+  <g fill="#3d4b5a">
+    <path d="M18 78 l0 14 l4 -4 l3 6 l2 -1 l-3 -6 l5 0 z"/>
+    <rect x="17" y="102" width="14" height="12" fill="#6ea8d8" stroke="#2f5d8a"/>
+    <circle cx="24" cy="130" r="7" fill="#f08aa6" stroke="#a83a5a"/>
+    <path d="M24 144 l2.5 5 l5.5 .8 l-4 3.9 l1 5.5 l-5 -2.6 l-5 2.6 l1 -5.5 l-4 -3.9 l5.5 -.8 z" fill="#f2c230" stroke="#8a6a10"/>
+    <path d="M17 170 l7 -4 l7 4 v8 l-7 4 l-7 -4 z" fill="#5b4f9a"/>
+    <path d="M24 196 m-1 0 a2 2 0 1 1 3 1 a4 4 0 1 1 -6 -3 a6 6 0 1 1 9 5" fill="none" stroke="#3d4b5a" stroke-width="1.3"/>
+    <path d="M17 222 l12 -8 l2 3 l-12 8 z M17 222 l-1 4 l3 -1" fill="#3d4b5a"/>
+    <text x="17" y="250" font-size="15" font-weight="700" fill="#17283b">A</text>  </g>
+  <!-- 4 Vùng làm việc + 5 Trang in -->
+  <rect x="38" y="72" width="292" height="218" fill="#ffffff"/>
+  <rect x="150" y="88" width="104" height="186" fill="#c9ccd1" stroke="#8d949c"/>
+  <!-- 6 Hộp thoại lệnh -->
+  <rect x="330" y="72" width="120" height="218" fill="#fff6d6" stroke="#c9ccd1"/>
+  <text x="336" y="90" font-size="13" font-weight="700" fill="#17283b">Fill and Stroke</text>
+  <g font-size="13" fill="#3d4b5a">
+    <text x="336" y="112">Fill</text>
+    <text x="336" y="130">Stroke paint</text>
+    <text x="336" y="148">Stroke style</text>
+    <text x="336" y="230">Blur (%)</text>
+    <text x="336" y="250">Opacity (%)</text>
+    <text x="336" y="278">Objects</text>
+  </g>
+  <!-- 7 Các nút lệnh nhanh -->
+  <rect x="450" y="72" width="30" height="218" fill="#f2eef8" stroke="#c9ccd1"/>
+  <g fill="#9a6fb0">
+    <rect x="458" y="80" width="14" height="12"/><rect x="458" y="102" width="14" height="12"/><rect x="458" y="124" width="14" height="12"/><rect x="458" y="146" width="14" height="12"/><rect x="458" y="168" width="14" height="12"/><rect x="458" y="190" width="14" height="12"/><rect x="458" y="212" width="14" height="12"/><rect x="458" y="234" width="14" height="12"/>
+  </g>
+  <!-- 8 Thanh thiết lập chế độ kết dính -->
+  <rect x="480" y="72" width="30" height="218" fill="#e3e8f5" stroke="#c9ccd1"/>
+  <g stroke="#2f5d8a" stroke-width="2">
+    <line x1="489" y1="92" x2="501" y2="80"/><line x1="489" y1="114" x2="501" y2="102"/><line x1="489" y1="136" x2="501" y2="124"/><line x1="489" y1="158" x2="501" y2="146"/><line x1="489" y1="180" x2="501" y2="168"/><line x1="489" y1="202" x2="501" y2="190"/><line x1="489" y1="224" x2="501" y2="212"/><line x1="489" y1="246" x2="501" y2="234"/>
+  </g>
+  <!-- 9 Bảng màu -->
+  <rect x="10" y="290" width="500" height="16" fill="#ffffff" stroke="#c9ccd1"/>
+  <g>
+    <rect x="30" y="290" width="20" height="16" fill="#000000"/><rect x="50" y="290" width="20" height="16" fill="#4d4d4d"/><rect x="70" y="290" width="20" height="16" fill="#999999"/><rect x="90" y="290" width="20" height="16" fill="#ffffff" stroke="#ccc"/><rect x="110" y="290" width="20" height="16" fill="#800000"/><rect x="130" y="290" width="20" height="16" fill="#ff0000"/><rect x="150" y="290" width="20" height="16" fill="#ff6600"/><rect x="170" y="290" width="20" height="16" fill="#ffcc00"/><rect x="190" y="290" width="20" height="16" fill="#ffff00"/><rect x="210" y="290" width="20" height="16" fill="#99cc00"/><rect x="230" y="290" width="20" height="16" fill="#00aa00"/><rect x="250" y="290" width="20" height="16" fill="#00cccc"/><rect x="270" y="290" width="20" height="16" fill="#0066ff"/><rect x="290" y="290" width="20" height="16" fill="#000099"/><rect x="310" y="290" width="20" height="16" fill="#9933cc"/><rect x="330" y="290" width="20" height="16" fill="#ff66cc"/><rect x="350" y="290" width="20" height="16" fill="#cc0066"/><rect x="370" y="290" width="20" height="16" fill="#993300"/><rect x="390" y="290" width="20" height="16" fill="#cc9966"/><rect x="410" y="290" width="20" height="16" fill="#ffcc99"/>
+  </g>
+  <path d="M14 293 l10 10 M24 293 l-10 10" stroke="#3d4b5a" stroke-width="1.5"/>
+  <!-- 10 Thanh trạng thái -->
+  <rect x="10" y="306" width="500" height="24" fill="#eef0f2" stroke="#c9ccd1"/>
+  <text x="18" y="323" font-size="13" fill="#3d4b5a">Fill: N/A   Stroke: N/A   Layer 1   No objects selected.</text>
+
+  <!-- Số đánh dấu -->
+  <g stroke="#ffffff" stroke-width="2" fill="#d63031">
+    <circle cx="490" cy="40" r="10"/>
+    <circle cx="490" cy="61" r="10"/>
+    <circle cx="24" cy="280" r="10"/>
+    <circle cx="90" cy="180" r="10"/>
+    <circle cx="202" cy="180" r="10"/>
+    <circle cx="390" cy="190" r="10"/>
+    <circle cx="465" cy="268" r="10"/>
+    <circle cx="495" cy="268" r="10"/>
+    <circle cx="470" cy="298" r="10"/>
+    <circle cx="490" cy="318" r="10"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="490" y="45">1</text>
+    <text x="490" y="66">2</text>
+    <text x="24" y="285">3</text>
+    <text x="90" y="185">4</text>
+    <text x="202" y="185">5</text>
+    <text x="390" y="195">6</text>
+    <text x="465" y="273">7</text>
+    <text x="495" y="273">8</text>
+    <text x="470" y="303">9</text>
+    <text x="490" y="323">10</text>
+  </g>
+
+  <!-- Chú thích -->
+  <g fill="#d63031">
+    <circle cx="28" cy="356" r="10"/><circle cx="28" cy="392" r="10"/><circle cx="28" cy="428" r="10"/><circle cx="28" cy="464" r="10"/><circle cx="28" cy="500" r="10"/>
+    <circle cx="250" cy="356" r="10"/><circle cx="250" cy="392" r="10"/><circle cx="250" cy="428" r="10"/><circle cx="250" cy="464" r="10"/><circle cx="250" cy="500" r="10"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="28" y="361">1</text><text x="28" y="397">2</text><text x="28" y="433">3</text><text x="28" y="469">4</text><text x="28" y="505">5</text>
+    <text x="250" y="361">6</text><text x="250" y="397">7</text><text x="250" y="433">8</text><text x="250" y="469">9</text><text x="250" y="505">10</text>
+  </g>
+  <g font-size="13" font-weight="700" fill="#17283b">
+    <text x="44" y="356">Thanh bảng chọn</text>
+    <text x="44" y="392">Thanh điều khiển thuộc tính</text>
+    <text x="44" y="428">Hộp công cụ</text>
+    <text x="44" y="464">Vùng làm việc</text>
+    <text x="44" y="500">Trang in</text>
+    <text x="266" y="356">Hộp thoại lệnh</text>
+    <text x="266" y="392">Các nút lệnh nhanh</text>
+    <text x="266" y="428">Thanh thiết lập chế độ kết dính</text>
+    <text x="266" y="464">Bảng màu</text>
+    <text x="266" y="500">Thanh trạng thái</text>
+  </g>
+  <g font-size="13" fill="#5b6877">
+    <text x="44" y="373">Menu bar</text>
+    <text x="44" y="409">Tool control bar</text>
+    <text x="44" y="445">Tool box</text>
+    <text x="44" y="481">Canvas (toàn bộ nền trắng)</text>
+    <text x="44" y="517">ứng với kích thước khi in</text>
+    <text x="266" y="373">đang mở hộp Fill and Stroke</text>
+    <text x="266" y="445">(chỉ có nhãn trên hình SGK)</text>
+    <text x="266" y="481">Color Palette</text>
+    <text x="266" y="517">Status bar</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 210" width="520" height="210" font-family="Segoe UI, Arial, sans-serif">
+  <title>Dây cờ đuôi nheo năm màu treo võng xuống, phía trên là dòng chữ CHÚC MỪNG NĂM MỚI! uốn theo đường võng</title>
+  <defs><path id="duong" d="M40,52 Q260,132 480,52"/></defs>
+  <rect width="520" height="210" fill="#fbf8f1"/>
+  <path d="M40,70 Q260,150 480,70" fill="none" stroke="#9aa5b1" stroke-width="1.5"/>
+  <path d="M49,84 L119,84 L84,164 Z" fill="#f4d03f"/>
+  <path d="M137,104 L207,104 L172,184 Z" fill="#43a047"/>
+  <path d="M225,110 L295,110 L260,190 Z" fill="#f39c12"/>
+  <path d="M313,104 L383,104 L348,184 Z" fill="#43a047"/>
+  <path d="M401,84 L471,84 L436,164 Z" fill="#e74c3c"/>
+  <text font-size="22" font-weight="600" fill="#e8590c" text-anchor="middle"><textPath href="#duong" startOffset="50%">CHÚC MỪNG NĂM MỚI!</textPath></text>
+</svg>

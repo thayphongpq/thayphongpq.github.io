@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 210" width="520" height="210" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hai hình chữ nhật: a) hình khối chữ nhật có nút vuông, nút tròn ở góc; b) đối tượng đường có bốn điểm neo ở bốn góc</title>
+  <rect width="520" height="210" fill="#fbf8f1"/>
+  <g fill="none" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="6 4">
+    <rect x="80" y="30" width="120" height="120"/>
+    <rect x="320" y="30" width="120" height="120"/>
+  </g>
+  <g stroke="#555" stroke-width="2">
+    <line x1="134" y1="84" x2="146" y2="96"/><line x1="146" y1="84" x2="134" y2="96"/>
+    <line x1="374" y1="84" x2="386" y2="96"/><line x1="386" y1="84" x2="374" y2="96"/>
+  </g>
+  <g fill="#fff" stroke="#333" stroke-width="1.5">
+    <rect x="74" y="24" width="12" height="12"/>
+    <circle cx="200" cy="30" r="6"/>
+    <rect x="194" y="144" width="12" height="12"/>
+  </g>
+  <g fill="#555" stroke="#333">
+    <rect x="314" y="24" width="12" height="12"/>
+    <rect x="434" y="24" width="12" height="12"/>
+    <rect x="314" y="144" width="12" height="12"/>
+    <rect x="434" y="144" width="12" height="12"/>
+  </g>
+  <g font-size="15" font-style="italic" fill="#17283b" text-anchor="middle">
+    <text x="140" y="185">a)</text>
+    <text x="380" y="185">b)</text>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 270" width="520" height="270" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hai cách trình bày khẩu hiệu Tiết kiệm điện, nước là góp phần bảo vệ môi trường: a) chữ nằm ngang phía trên logo; b) chữ uốn vòng tròn quanh logo</title>
+  <defs>
+    <g id="logo">
+      <circle r="52" fill="#2e8b3e"/>
+      <circle r="52" fill="none" stroke="#1d6b2c" stroke-width="3"/>
+      <path d="M-4,30 C-30,20 -38,-10 -20,-34 C-2,-14 4,10 -4,30 Z" fill="#7cc576"/>
+      <path d="M-2,30 C10,4 30,-8 40,-30 C10,-30 -8,-10 -2,30 Z" fill="#a5d88f"/>
+      <path d="M-3,40 C-3,20 0,0 10,-12" fill="none" stroke="#d9f0c8" stroke-width="2"/>
+    </g>
+    <path id="vong" d="M390,215 A80,80 0 1 1 390.1,215"/>
+  </defs>
+  <rect width="520" height="270" fill="#fbf8f1"/>
+  <g font-size="13" fill="#17283b" text-anchor="middle">
+    <text x="130" y="40">TIẾT KIỆM ĐIỆN, NƯỚC LÀ</text>
+    <text x="130" y="58">GÓP PHẦN BẢO VỆ MÔI TRƯỜNG</text>
+  </g>
+  <use href="#logo" x="130" y="145"/>
+  <use href="#logo" x="390" y="135"/>
+  <text font-size="14" font-weight="700" fill="#9c6b1c" letter-spacing="1"><textPath href="#vong" startOffset="4%">TIẾT KIỆM ĐIỆN, NƯỚC LÀ GÓP PHẦN BẢO VỆ MÔI TRƯỜNG</textPath></text>
+  <g font-size="15" font-style="italic" fill="#17283b" text-anchor="middle">
+    <text x="130" y="255">a)</text>
+    <text x="390" y="255">b)</text>
+  </g>
+</svg>

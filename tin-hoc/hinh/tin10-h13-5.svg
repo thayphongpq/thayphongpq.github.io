@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 150" width="520" height="150" font-family="Segoe UI, Arial, sans-serif">
+  <title>Ba mẩu giấy màu đỏ: hai hình tròn bằng nhau và một hình vuông có cạnh bằng đường kính hình tròn</title>
+  <rect width="520" height="150" fill="#fbf8f1"/>
+  <circle cx="120" cy="75" r="50" fill="#ef4b3f"/>
+  <circle cx="260" cy="75" r="50" fill="#ef4b3f"/>
+  <rect x="350" y="25" width="100" height="100" fill="#e8322b"/>
+</svg>

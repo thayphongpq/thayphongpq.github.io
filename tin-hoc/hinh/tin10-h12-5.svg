@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 210" width="520" height="210" font-family="Segoe UI, Arial, sans-serif">
+  <title>Các bước vẽ bông hoa: a) một hình tròn và một hình elip; b) nhân bản thêm các elip; c) elip ở chế độ phóng to thu nhỏ có mũi tên thẳng; d) elip ở chế độ quay có mũi tên cong ở góc; e) quay và di chuyển từng cánh; g) bông hoa hoàn chỉnh</title>
+  <defs>
+    <marker id="dau" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#17283b"/></marker>
+  </defs>
+  <rect width="520" height="210" fill="#fbf8f1"/>
+  <g fill="#f5c518">
+    <!-- a -->
+    <circle cx="30" cy="100" r="15"/>
+    <ellipse cx="62" cy="96" rx="6" ry="17"/>
+    <!-- b -->
+    <circle cx="108" cy="86" r="15"/>
+    <ellipse cx="140" cy="76" rx="6" ry="17"/>
+    <ellipse cx="114" cy="128" rx="6" ry="17"/>
+    <ellipse cx="134" cy="118" rx="6" ry="17"/>
+    <ellipse cx="154" cy="112" rx="6" ry="17"/>
+    <!-- c -->
+    <ellipse cx="215" cy="100" rx="6" ry="18"/>
+    <!-- d -->
+    <ellipse cx="301" cy="100" rx="6" ry="18"/>
+    <!-- e -->
+    <circle cx="372" cy="104" r="15"/>
+    <ellipse cx="398" cy="128" rx="6" ry="17"/>
+    <ellipse cx="414" cy="110" rx="6" ry="17"/>
+    <ellipse cx="410" cy="148" rx="6" ry="15"/>
+    <ellipse cx="394" cy="72" rx="6" ry="17" transform="rotate(40 394 72)"/>
+    <!-- g -->
+    <g transform="translate(470 100)">
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(30)"/>
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(150)"/>
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(210)"/>
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(300)"/>
+      <ellipse cx="0" cy="-27" rx="7" ry="16" transform="rotate(330)"/>
+      <circle r="14"/>
+    </g>
+  </g>
+  <!-- c: khung chọn + mũi tên thẳng (phóng to, thu nhỏ) -->
+  <rect x="207" y="80" width="16" height="40" fill="none" stroke="#17283b" stroke-dasharray="3 2"/>
+  <g stroke="#17283b" stroke-width="1.6" marker-start="url(#dau)" marker-end="url(#dau)">
+    <line x1="199" y1="72" x2="205" y2="78"/><line x1="231" y1="72" x2="225" y2="78"/>
+    <line x1="199" y1="128" x2="205" y2="122"/><line x1="231" y1="128" x2="225" y2="122"/>
+    <line x1="215" y1="66" x2="215" y2="76"/><line x1="215" y1="124" x2="215" y2="134"/>
+    <line x1="195" y1="100" x2="203" y2="100"/><line x1="227" y1="100" x2="235" y2="100"/>
+  </g>
+  <!-- d: mũi tên cong ở góc (quay) + mũi tên nghiêng ở cạnh -->
+  <rect x="293" y="80" width="16" height="40" fill="none" stroke="#17283b" stroke-dasharray="3 2"/>
+  <g stroke="#17283b" stroke-width="1.6" fill="none" marker-start="url(#dau)" marker-end="url(#dau)">
+    <path d="M283 78 Q283 70 291 70"/><path d="M311 70 Q319 70 319 78"/>
+    <path d="M283 122 Q283 130 291 130"/><path d="M311 130 Q319 130 319 122"/>
+    <line x1="296" y1="73" x2="306" y2="73"/><line x1="296" y1="127" x2="306" y2="127"/>
+    <line x1="287" y1="95" x2="287" y2="105"/><line x1="315" y1="95" x2="315" y2="105"/>
+  </g>
+  <path d="M297 100 h8 M301 96 v8" stroke="#17283b" stroke-width="1.5"/>
+  <!-- e: khung quay quanh cánh đang xoay -->
+  <g transform="rotate(40 394 72)">
+    <rect x="386" y="53" width="16" height="38" fill="none" stroke="#17283b" stroke-dasharray="3 2"/>
+  </g>
+  <g font-size="14" font-style="italic" fill="#17283b" text-anchor="middle">
+    <text x="45" y="190">a)</text>
+    <text x="130" y="190">b)</text>
+    <text x="215" y="190">c)</text>
+    <text x="301" y="190">d)</text>
+    <text x="390" y="190">e)</text>
+    <text x="470" y="190">g)</text>
+  </g>
+</svg>

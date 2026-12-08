@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 425" width="520" height="425" font-family="Segoe UI, Arial, sans-serif">
+  <title>Kết quả sáu phép ghép trên hình vuông (lớp dưới) và hình tròn (lớp trên): hợp, hiệu, giao, hiệu đối xứng, chia, cắt</title>
+  <rect width="520" height="425" fill="#fbf8f1"/>
+  <!-- Hình gốc -->
+  <g transform="translate(150 18)">
+    <rect x="0" y="0" width="60" height="60" fill="#e5322d"/>
+    <circle cx="55" cy="55" r="30" fill="#f4c6d0" fill-opacity="0.85" stroke="#17283b" stroke-width="1.5"/>
+  </g>
+  <g font-size="14" fill="#17283b">
+    <text x="262" y="50">Hình vuông và hình tròn gốc</text>
+    <text x="262" y="70">(hình vuông ở lớp dưới)</text>
+  </g>
+  <line x1="20" y1="118" x2="500" y2="118" stroke="#e3dccd"/>
+  <!-- Hàng 1 -->
+  <g transform="translate(45 138)">
+    <path d="M0 0 H60 V25.42 A30 30 0 1 1 25.42 60 H0 Z" fill="#e5322d" stroke="#17283b" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(218 138)">
+    <path d="M0 0 H60 V25.42 A30 30 0 0 0 25.42 60 H0 Z" fill="#e5322d" stroke="#17283b" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(370 138)">
+    <path d="M60 25.42 V60 H25.42 A30 30 0 0 1 60 25.42 Z" fill="#e5322d" stroke="#17283b" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(0 15)"><!-- Hàng 2 -->
+  <g transform="translate(45 272)">
+    <path d="M0 0 H60 V60 H0 Z M85 55 A30 30 0 1 0 25 55 A30 30 0 1 0 85 55 Z" fill="#e5322d" fill-rule="evenodd" stroke="#17283b" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(218 272)">
+    <path d="M0 0 H60 V25.42 A30 30 0 0 0 25.42 60 H0 Z" fill="#e5322d" stroke="#ffffff" stroke-width="2"/>
+    <path d="M60 25.42 V60 H25.42 A30 30 0 0 1 60 25.42 Z" fill="#e5322d" stroke="#ffffff" stroke-width="2" transform="translate(5 5)"/>
+  </g>
+  <g transform="translate(370 272)" fill="none" stroke="#17283b" stroke-width="2.2">
+    <path d="M60 25.42 V0 H0 V60 H25.42"/>
+    <path d="M66 33 V66 H33"/>
+  </g>
+  </g>
+  <g font-size="14" fill="#17283b" text-anchor="middle">
+    <text x="87" y="246" font-weight="700">Phép hợp</text><text x="87" y="263">(Union)</text>
+    <text x="260" y="246" font-weight="700">Phép hiệu</text><text x="260" y="263">(Difference)</text>
+    <text x="418" y="246" font-weight="700">Phép giao</text><text x="418" y="263">(Intersection)</text>
+    <text x="87" y="395" font-weight="700">Phép hiệu đối xứng</text><text x="87" y="412">(Exclusion)</text>
+    <text x="260" y="395" font-weight="700">Phép chia</text><text x="260" y="412">(Division)</text>
+    <text x="418" y="395" font-weight="700">Phép cắt</text><text x="418" y="412">(Cut Path, không màu)</text>
+  </g>
+</svg>

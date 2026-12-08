@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 280" width="520" height="280" font-family="Segoe UI, Arial, sans-serif">
+  <title>Miếng dưa hấu hình nửa tròn có vết cắn ở góc trên bên phải; phía trên là dòng chữ Mùa hè đã đến! mỗi chữ một màu, một số kí tự bị dịch lên xuống</title>
+  <rect width="520" height="280" fill="#fbf8f1"/>
+  <path d="M110,110 A150,150 0 0 0 410,110 Z" fill="#43a047"/>
+  <path d="M122,110 A138,138 0 0 0 398,110 Z" fill="#c8e6c9"/>
+  <path d="M132,110 A128,128 0 0 0 388,110 Z" fill="#ef5350"/>
+  <circle cx="362" cy="106" r="30" fill="#fbf8f1"/>
+  <g fill="#222">
+    <ellipse cx="180" cy="135" rx="4" ry="7" transform="rotate(-30 180 135)"/>
+    <ellipse cx="220" cy="128" rx="4" ry="7"/>
+    <ellipse cx="265" cy="132" rx="4" ry="7" transform="rotate(20 265 132)"/>
+    <ellipse cx="310" cy="126" rx="4" ry="7" transform="rotate(-15 310 126)"/>
+    <ellipse cx="200" cy="170" rx="4" ry="7" transform="rotate(-20 200 170)"/>
+    <ellipse cx="245" cy="168" rx="4" ry="7"/>
+    <ellipse cx="290" cy="165" rx="4" ry="7" transform="rotate(25 290 165)"/>
+    <ellipse cx="335" cy="160" rx="4" ry="7" transform="rotate(30 335 160)"/>
+    <ellipse cx="230" cy="205" rx="4" ry="7" transform="rotate(-10 230 205)"/>
+    <ellipse cx="275" cy="205" rx="4" ry="7" transform="rotate(10 275 205)"/>
+  </g>
+  <text x="150" y="70" font-size="36" font-weight="600"><tspan fill="#43a047">Mùa </tspan><tspan fill="#f39c12">hè </tspan><tspan fill="#f39c12">đ</tspan><tspan fill="#f4d03f" dy="12">ã </tspan><tspan fill="#f39c12" dy="12">đế</tspan><tspan fill="#43a047" dy="-24">n!</tspan></text>
+</svg>

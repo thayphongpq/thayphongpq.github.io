@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 400" width="520" height="400" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình minh hoạ thêm: quyền tác giả gồm quyền nhân thân và quyền tài sản</title>
+  <rect width="520" height="400" fill="#fbf8f1"/>
+  <rect x="60" y="12" width="400" height="72" rx="8" fill="#17283b"/>
+  <text x="260" y="36" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">QUYỀN TÁC GIẢ</text>
+  <g font-size="13" fill="#ffffff" text-anchor="middle">
+    <text x="260" y="56">quyền của tổ chức, cá nhân đối với tác phẩm</text>
+    <text x="260" y="74">do mình sáng tạo ra hoặc sở hữu</text>
+  </g>
+  <g stroke="#6b7785" stroke-width="2" fill="none">
+    <path d="M200 84 L132 110"/>
+    <path d="M320 84 L388 110"/>
+  </g>
+  <rect x="12" y="110" width="240" height="34" rx="6" fill="#c0392b"/>
+  <rect x="268" y="110" width="240" height="34" rx="6" fill="#2c5aa0"/>
+  <g font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="132" y="132">Quyền nhân thân</text>
+    <text x="388" y="132">Quyền tài sản</text>
+  </g>
+  <rect x="12" y="148" width="240" height="198" rx="6" fill="#ffffff" stroke="#d4cbb8"/>
+  <rect x="268" y="148" width="240" height="198" rx="6" fill="#ffffff" stroke="#d4cbb8"/>
+  <g font-size="13" fill="#17283b">
+    <text x="22" y="170">• Đặt tên cho tác phẩm</text>
+    <text x="22" y="190">• Đứng tên thật hoặc bút danh</text>
+    <text x="34" y="207">trên tác phẩm</text>
+    <text x="22" y="227">• Được nêu tên thật hoặc bút danh</text>
+    <text x="34" y="244">khi tác phẩm được công bố, sử dụng</text>
+    <text x="22" y="264">• Công bố tác phẩm hoặc cho phép</text>
+    <text x="34" y="281">người khác công bố tác phẩm</text>
+    <text x="22" y="301">• Bảo vệ sự toàn vẹn của tác phẩm</text>
+    <text x="34" y="318">(không cho sửa chữa, cắt xén,</text>
+    <text x="34" y="335">xuyên tạc)</text>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="278" y="170">• Làm tác phẩm phái sinh</text>
+    <text x="278" y="190">• Sao chép tác phẩm</text>
+    <text x="278" y="210">• Truyền đạt tác phẩm đến</text>
+    <text x="290" y="227">công chúng</text>
+    <text x="278" y="247">• Cho thuê bản gốc hoặc bản sao,</text>
+    <text x="290" y="264">chương trình máy tính,...</text>
+  </g>
+  <text x="260" y="368" font-size="13" font-weight="700" fill="#17283b" text-anchor="middle">Vi phạm quyền nhân thân hay quyền tài sản đều là vi phạm bản quyền.</text>
+  <text x="260" y="388" font-size="13" fill="#6b7785" text-anchor="middle">Hình minh hoạ thêm, tóm tắt SGK trang 59–60</text>
+</svg>

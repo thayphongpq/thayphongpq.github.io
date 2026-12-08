@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 440" width="520" height="440" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 15.1. Tờ rơi Hội chợ sách</title>
+<rect width="520" height="440" fill="#fbf8f1"/>
+<!-- 1. Nền -->
+<rect x="110" y="12" width="300" height="290" fill="#f6c23e"/>
+<polygon fill="#17b39a" points="110,282 117.5,292 125,282 132.5,292 140,282 147.5,292 155,282 162.5,292 170,282 177.5,292 185,282 192.5,292 200,282 207.5,292 215,282 222.5,292 230,282 237.5,292 245,282 252.5,292 260,282 267.5,292 275,282 282.5,292 290,282 297.5,292 305,282 312.5,292 320,282 327.5,292 335,282 342.5,292 350,282 357.5,292 365,282 372.5,292 380,282 387.5,292 395,282 402.5,292 410,282 410,428 110,428"/>
+<!-- 2. Dây cờ tam giác -->
+<polygon points="110,12 143.3,12 126.7,52" fill="#24475e"/>
+<polygon points="143.3,12 176.7,12 160,52" fill="#f07b3f"/>
+<polygon points="176.7,12 210,12 193.3,52" fill="#3cc1c8"/>
+<polygon points="210,12 243.3,12 226.7,52" fill="#24475e"/>
+<polygon points="243.3,12 276.7,12 260,52" fill="#f07b3f"/>
+<polygon points="276.7,12 310,12 293.3,52" fill="#3cc1c8"/>
+<polygon points="310,12 343.3,12 326.7,52" fill="#24475e"/>
+<polygon points="343.3,12 376.7,12 360,52" fill="#f07b3f"/>
+<polygon points="376.7,12 410,12 393.3,52" fill="#3cc1c8"/>
+<!-- 4. Tiêu đề -->
+<text x="260" y="96" font-size="30" font-weight="700" fill="#24475e" text-anchor="middle">HỘI SÁCH HÀ NỘI</text>
+<!-- 3. Sách và giá sách -->
+<rect x="165" y="128" width="26" height="130" fill="#4a62a8"/>
+<rect x="165" y="128" width="5" height="130" fill="#34488a"/>
+<rect x="165" y="230" width="26" height="7" fill="#e8615a"/>
+<g transform="rotate(-6 206 258)">
+<rect x="195" y="133" width="22" height="125" fill="#63c3d6"/>
+<rect x="195" y="150" width="22" height="6" fill="#a84a43"/>
+<rect x="195" y="232" width="22" height="6" fill="#a84a43"/>
+</g>
+<rect x="222" y="123" width="24" height="135" fill="#e8615a"/>
+<rect x="248" y="123" width="24" height="135" fill="#e8615a"/>
+<rect x="222" y="138" width="50" height="3" fill="#f6c23e"/>
+<rect x="276" y="143" width="28" height="115" fill="#3fae5a"/>
+<rect x="276" y="168" width="28" height="4" fill="#2e8a45"/>
+<rect x="307" y="133" width="30" height="125" fill="#9b2335"/>
+<rect x="307" y="150" width="30" height="4" fill="#f6c23e"/>
+<rect x="340" y="118" width="16" height="140" fill="#3d5ba6"/>
+<rect x="340" y="132" width="16" height="4" fill="#f6c23e"/>
+<rect x="150" y="258" width="220" height="12" fill="#a84a43"/>
+<!-- 5. Hai bóng hội thoại -->
+<path d="M168,167 L190,186 L160,171 Z" fill="#3cc1c8"/>
+<ellipse cx="150" cy="150" rx="36" ry="24" fill="#3cc1c8"/>
+<text x="150" y="146" font-size="13" font-weight="700" fill="#24475e" text-anchor="middle">Vào cửa</text>
+<text x="150" y="162" font-size="13" font-weight="700" fill="#24475e" text-anchor="middle">tự do</text>
+<path d="M352,212 L334,230 L362,216 Z" fill="#3cc1c8"/>
+<ellipse cx="370" cy="195" rx="38" ry="25" fill="#3cc1c8"/>
+<text x="370" y="191" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Giảm giá</text>
+<text x="370" y="207" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">tới 70%</text>
+<!-- 4. Thời gian, địa điểm + 6. nét đứt -->
+<text x="222" y="322" font-size="15" font-weight="700" fill="#f6c23e" text-anchor="end">THỜI GIAN</text>
+<text x="240" y="322" font-size="15" font-weight="700" fill="#f6c23e">ĐỊA ĐIỂM</text>
+<line x1="231" y1="306" x2="231" y2="412" stroke="#fff" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="222" y="348" font-size="13" fill="#fff" text-anchor="end">8H-21H</text>
+<text x="222" y="366" font-size="13" fill="#fff" text-anchor="end">12-17/10/2030</text>
+<text x="240" y="348" font-size="13" fill="#fff">Hoàng thành Thăng Long,</text>
+<text x="240" y="366" font-size="13" fill="#fff">19C Hoàng Diệu,</text>
+<text x="240" y="384" font-size="13" fill="#fff">Ba Đình, Hà Nội.</text>
+</svg>

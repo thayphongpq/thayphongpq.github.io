@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 120" width="520" height="120" font-family="Segoe UI, Arial, sans-serif">
+  <title>Bốn ô đầu của thanh điều khiển thuộc tính khi dùng công cụ văn bản: phông chữ sans-serif, kiểu chữ Normal, cỡ chữ 32 pt, khoảng cách dòng 2.50 lines</title>
+  <rect width="520" height="120" fill="#fbf8f1"/>
+  <rect x="6" y="22" width="508" height="40" fill="#e3e8ec" stroke="#b9c3cb"/>
+  <g fill="#fff" stroke="#9aa5b1">
+    <rect x="12" y="29" width="120" height="26" rx="3"/>
+    <rect x="140" y="29" width="86" height="26" rx="3"/>
+    <rect x="236" y="29" width="56" height="26" rx="3"/>
+    <rect x="300" y="29" width="46" height="26" rx="3"/>
+    <rect x="374" y="29" width="46" height="26" rx="3"/>
+    <rect x="456" y="29" width="52" height="26" rx="3"/>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="18" y="47">sans-serif</text>
+    <text x="146" y="47">Normal</text>
+    <text x="242" y="47">32</text>
+    <text x="306" y="47">pt</text>
+    <text x="380" y="47">2.50</text>
+    <text x="462" y="47">lines</text>
+    <text x="426" y="47" font-weight="700">− +</text>
+  </g>
+  <g fill="#17283b">
+    <path d="M118,38 l5,6 l5,-6 z"/><path d="M212,38 l5,6 l5,-6 z"/><path d="M278,38 l5,6 l5,-6 z"/><path d="M332,38 l5,6 l5,-6 z"/><path d="M496,38 l5,6 l5,-6 z"/>
+    <path d="M360,32 l5,6 h-10 z M360,52 l5,-6 h-10 z"/>
+  </g>
+  <g font-size="13" fill="#e8590c" text-anchor="middle">
+    <text x="72" y="84">Phông chữ</text>
+    <text x="183" y="84">Kiểu chữ</text>
+    <text x="264" y="84">Cỡ chữ</text>
+    <text x="323" y="104">Đơn vị</text>
+    <text x="430" y="84">Khoảng cách giữa các dòng</text>
+  </g>
+</svg>

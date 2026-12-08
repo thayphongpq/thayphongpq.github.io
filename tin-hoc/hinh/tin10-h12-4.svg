@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 150" width="520" height="150" font-family="Segoe UI, Arial, sans-serif">
+  <title>Năm công cụ có sẵn trong hộp công cụ: hình vuông, hình chữ nhật; hình tròn, hình elip; hình đa giác, hình sao; bút vẽ; văn bản</title>
+  <rect width="520" height="150" fill="#fbf8f1"/>
+  <g fill="#e9edf1" stroke="#9aa5b1">
+    <rect x="30" y="14" width="44" height="44" rx="4"/>
+    <rect x="134" y="14" width="44" height="44" rx="4"/>
+    <rect x="238" y="14" width="44" height="44" rx="4"/>
+    <rect x="342" y="14" width="44" height="44" rx="4"/>
+    <rect x="446" y="14" width="44" height="44" rx="4"/>
+  </g>
+  <!-- Hình chữ nhật -->
+  <rect x="40" y="24" width="24" height="24" fill="#6ea8d8" stroke="#2f5d8a" stroke-width="2"/>
+  <!-- Hình tròn -->
+  <circle cx="156" cy="36" r="13" fill="#f08aa6" stroke="#a83a5a" stroke-width="2"/>
+  <!-- Đa giác, sao -->
+  <path d="M248 44 l4 -14 h16 l4 14 l-12 8 z" fill="#e8b33a" stroke="#8a6a10" stroke-width="1.5"/>
+  <path d="M262 22 l3.5 7 l7.7 1.1 l-5.6 5.5 l1.3 7.7 l-6.9 -3.6 l-6.9 3.6 l1.3 -7.7 l-5.6 -5.5 l7.7 -1.1 z" fill="#f7d84a" stroke="#8a6a10" stroke-width="1.5"/>
+  <!-- Bút vẽ -->
+  <path d="M350 48 C356 30 368 52 376 34" fill="none" stroke="#3d4b5a" stroke-width="2"/>
+  <path d="M370 40 l8 -18 l5 3 l-8 18 z" fill="#2f6fb0" stroke="#17283b"/>
+  <!-- Văn bản -->
+  <text x="458" y="50" font-size="28" font-weight="900" fill="#17283b">A</text>
+  <path d="M482 24 v26 M479 24 h6 M479 50 h6" stroke="#17283b" stroke-width="1.5"/>
+  <!-- Nhãn -->
+  <g fill="#ffffff" stroke="#d63031" stroke-width="1.5">
+    <rect x="4" y="74" width="96" height="44" rx="8"/>
+    <rect x="108" y="74" width="96" height="44" rx="8"/>
+    <rect x="212" y="74" width="96" height="44" rx="8"/>
+    <rect x="316" y="74" width="96" height="44" rx="8"/>
+    <rect x="420" y="74" width="96" height="44" rx="8"/>
+  </g>
+  <g stroke="#d63031" stroke-width="1.5">
+    <line x1="52" y1="58" x2="52" y2="74"/><line x1="156" y1="58" x2="156" y2="74"/><line x1="260" y1="58" x2="260" y2="74"/><line x1="364" y1="58" x2="364" y2="74"/><line x1="468" y1="58" x2="468" y2="74"/>
+  </g>
+  <g font-size="13" fill="#17283b" text-anchor="middle">
+    <text x="52" y="92">Hình vuông,</text><text x="52" y="110">hình chữ nhật</text>
+    <text x="156" y="92">Hình tròn,</text><text x="156" y="110">hình elip</text>
+    <text x="260" y="92">Hình đa giác,</text><text x="260" y="110">hình sao</text>
+    <text x="364" y="101">Bút vẽ</text>
+    <text x="468" y="101">Văn bản</text>
+  </g>
+  <text x="260" y="140" font-size="13" fill="#5b6877" text-anchor="middle">Chọn công cụ → chỉnh thanh điều khiển thuộc tính → kéo thả chuột để vẽ</text>
+</svg>

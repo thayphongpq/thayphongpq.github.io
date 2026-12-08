@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 250" width="520" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình trái tim: điểm neo góc hình thoi ở chỗ lõm phía trên và mũi nhọn phía dưới; điểm neo trơn hình vuông ở hai bên, có hai đường chỉ hướng thẳng hàng</title>
+  <rect width="520" height="250" fill="#fbf8f1"/>
+  <rect x="140" y="44" width="240" height="172" fill="none" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M260,80 C230,30 150,40 150,110 C150,160 220,180 260,210 C300,180 370,160 370,110 C370,40 290,30 260,80 Z" fill="none" stroke="#17283b" stroke-width="3"/>
+  <g stroke="#3d5bd8" stroke-width="1.5">
+    <line x1="150" y1="40" x2="150" y2="180"/>
+    <line x1="370" y1="40" x2="370" y2="180"/>
+    <line x1="230" y1="30" x2="260" y2="80"/><line x1="290" y1="30" x2="260" y2="80"/>
+    <line x1="220" y1="180" x2="260" y2="210"/><line x1="300" y1="180" x2="260" y2="210"/>
+  </g>
+  <g fill="#fff" stroke="#3d5bd8" stroke-width="2">
+    <circle cx="150" cy="40" r="5"/><circle cx="150" cy="180" r="5"/>
+    <circle cx="370" cy="40" r="5"/><circle cx="370" cy="180" r="5"/>
+    <circle cx="230" cy="30" r="5"/><circle cx="290" cy="30" r="5"/>
+    <circle cx="220" cy="180" r="5"/><circle cx="300" cy="180" r="5"/>
+  </g>
+  <g fill="#1f3a8a">
+    <rect x="143" y="103" width="14" height="14"/>
+    <rect x="363" y="103" width="14" height="14"/>
+    <path d="M260,71 l9,9 l-9,9 l-9,-9 z"/>
+    <path d="M260,201 l9,9 l-9,9 l-9,-9 z"/>
+  </g>
+  <g font-size="14" fill="#17283b">
+    <path d="M18,232 l7,-7 l7,7 l-7,7 z" fill="#1f3a8a"/>
+    <text x="40" y="237">Điểm neo góc (hình thoi)</text>
+    <rect x="300" y="225" width="14" height="14" fill="#1f3a8a"/>
+    <text x="322" y="237">Điểm neo trơn (hình vuông)</text>
+  </g>
+</svg>

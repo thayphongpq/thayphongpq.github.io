@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 210" width="520" height="210" font-family="Segoe UI, Arial, sans-serif">
+  <title>Kết quả dịch bảng tính: bảng RESERVE SUPPLIES tiếng Anh được dịch thành bảng DỰ TRỮ CUNG ỨNG tiếng Việt; cột No bị dịch nhầm thành Không</title>
+  <rect width="520" height="210" fill="#fbf8f1"/>
+  <text x="122" y="20" font-size="13" fill="#3d4b5a" text-anchor="middle">Bảng tính Excel (tiếng Anh)</text>
+  <text x="398" y="20" font-size="13" fill="#3d4b5a" text-anchor="middle">Kết quả dịch (tiếng Việt)</text>
+  <!-- bảng trái -->
+  <rect x="10" y="30" width="225" height="22" fill="#4caf50"/>
+  <rect x="10" y="52" width="225" height="22" fill="#e8663d"/>
+  <g fill="#ffffff" font-size="13">
+    <text x="16" y="46">RESERVE SUPPLIES</text>
+    <text x="16" y="68">No</text>
+    <text x="52" y="68">SPARE PART</text>
+    <text x="156" y="68">QUANTITY</text>
+  </g>
+  <rect x="10" y="74" width="36" height="110" fill="#e8663d"/>
+  <rect x="46" y="74" width="189" height="110" fill="#ffffff"/>
+  <g stroke="#9aa5b1" fill="none">
+    <rect x="10" y="30" width="225" height="154"/>
+    <line x1="10" y1="52" x2="235" y2="52"/><line x1="10" y1="74" x2="235" y2="74"/>
+    <line x1="10" y1="96" x2="235" y2="96"/><line x1="10" y1="118" x2="235" y2="118"/>
+    <line x1="10" y1="140" x2="235" y2="140"/><line x1="10" y1="162" x2="235" y2="162"/>
+    <line x1="46" y1="52" x2="46" y2="184"/><line x1="150" y1="52" x2="150" y2="184"/>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="40" y="90" text-anchor="end" fill="#ffffff">1</text><text x="52" y="90">Color Monitor</text><text x="228" y="90" text-anchor="end">2</text>
+    <text x="40" y="112" text-anchor="end" fill="#ffffff">2</text><text x="52" y="112">Printer</text><text x="228" y="112" text-anchor="end">3</text>
+    <text x="40" y="134" text-anchor="end" fill="#ffffff">3</text><text x="52" y="134">Mouse</text><text x="228" y="134" text-anchor="end">4</text>
+    <text x="40" y="156" text-anchor="end" fill="#ffffff">4</text><text x="52" y="156">Keyboard</text><text x="228" y="156" text-anchor="end">5</text>
+    <text x="40" y="178" text-anchor="end" fill="#ffffff">5</text><text x="52" y="178">Hard disk</text><text x="228" y="178" text-anchor="end">6</text>
+  </g>
+  <!-- mũi tên -->
+  <path d="M244 107 h18 v-8 l14 14 l-14 14 v-8 h-18 z" fill="#d63031"/>
+  <!-- bảng phải -->
+  <rect x="285" y="30" width="225" height="22" fill="#4caf50"/>
+  <rect x="285" y="52" width="225" height="22" fill="#e8663d"/>
+  <g fill="#ffffff" font-size="13">
+    <text x="291" y="46">DỰ TRỮ CUNG ỨNG</text>
+    <text x="289" y="68">Không</text>
+    <text x="336" y="68">PHỤ TÙNG</text>
+    <text x="436" y="68">SỐ LƯỢNG</text>
+  </g>
+  <rect x="285" y="74" width="45" height="110" fill="#e8663d"/>
+  <rect x="330" y="74" width="180" height="110" fill="#ffffff"/>
+  <g stroke="#9aa5b1" fill="none">
+    <rect x="285" y="30" width="225" height="154"/>
+    <line x1="285" y1="52" x2="510" y2="52"/><line x1="285" y1="74" x2="510" y2="74"/>
+    <line x1="285" y1="96" x2="510" y2="96"/><line x1="285" y1="118" x2="510" y2="118"/>
+    <line x1="285" y1="140" x2="510" y2="140"/><line x1="285" y1="162" x2="510" y2="162"/>
+    <line x1="330" y1="52" x2="330" y2="184"/><line x1="430" y1="52" x2="430" y2="184"/>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="324" y="90" text-anchor="end" fill="#ffffff">1</text><text x="336" y="90">Màn hình màu</text><text x="503" y="90" text-anchor="end">2</text>
+    <text x="324" y="112" text-anchor="end" fill="#ffffff">2</text><text x="336" y="112">Máy in</text><text x="503" y="112" text-anchor="end">3</text>
+    <text x="324" y="134" text-anchor="end" fill="#ffffff">3</text><text x="336" y="134">Chuột</text><text x="503" y="134" text-anchor="end">4</text>
+    <text x="324" y="156" text-anchor="end" fill="#ffffff">4</text><text x="336" y="156">Bàn phím</text><text x="503" y="156" text-anchor="end">5</text>
+    <text x="324" y="178" text-anchor="end" fill="#ffffff">5</text><text x="336" y="178">Ổ đĩa cứng</text><text x="503" y="178" text-anchor="end">6</text>
+  </g>
+  <text x="260" y="202" font-size="13" fill="#b5541c" text-anchor="middle">Chú ý: “No” (số thứ tự) bị dịch nhầm thành “Không”.</text>
+</svg>

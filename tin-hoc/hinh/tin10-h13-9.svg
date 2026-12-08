@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 145" width="520" height="145" font-family="Segoe UI, Arial, sans-serif">
+  <title>Các bước vẽ logo: a) hình tròn; b) kéo nút tròn để mở hình thành hình quạt; c) chọn dạng cung hở; d) tăng độ dày nét; e) sao chép, quay, ghép ba cung; cuối cùng là logo màu đỏ</title>
+  <defs>
+    <path id="cung" d="M13.8 11.6 A18 18 0 1 1 13.8 -11.6" fill="none" stroke-width="7"/>
+    <g id="logo">
+      <use href="#cung" transform="translate(0 -20) rotate(90)"/>
+      <use href="#cung" transform="translate(-17.3 10) rotate(-30)"/>
+      <use href="#cung" transform="translate(17.3 10) rotate(210)"/>
+    </g>
+  </defs>
+  <rect width="520" height="145" fill="#fbf8f1"/>
+  <circle cx="45" cy="58" r="30" fill="none" stroke="#17283b" stroke-width="1.5"/>
+  <rect x="100" y="28" width="60" height="60" fill="none" stroke="#6b7785" stroke-dasharray="3 3"/>
+  <path d="M130 58 L153 77.3 A30 30 0 1 1 153 38.7 Z" fill="none" stroke="#17283b" stroke-width="1.5"/>
+  <circle cx="153" cy="77.3" r="4" fill="#ffffff" stroke="#17283b"/>
+  <circle cx="153" cy="38.7" r="4" fill="#3d4b8a" stroke="#17283b"/>
+  <path d="M238 77.3 A30 30 0 1 1 238 38.7" fill="none" stroke="#17283b" stroke-width="1.5"/>
+  <path d="M323 77.3 A30 30 0 1 1 323 38.7" fill="none" stroke="#111111" stroke-width="10"/>
+  <use href="#logo" x="385" y="60" stroke="#111111"/>
+  <use href="#logo" x="470" y="60" stroke="#e0251f"/>
+  <g font-size="14" fill="#17283b" text-anchor="middle">
+    <text x="45" y="125">a)</text>
+    <text x="130" y="125">b)</text>
+    <text x="215" y="125">c)</text>
+    <text x="300" y="125">d)</text>
+    <text x="385" y="125">e)</text>
+    <text x="470" y="125">Hình 13.8</text>
+  </g>
+</svg>

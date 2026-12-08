@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 200" width="520" height="200" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình luyện tập: bông hoa đỏ nhiều cánh bo tròn có nhụy vàng; hình con bích màu đỏ; chùm ba quả bóng xanh ngọc, cam, vàng có dây</title>
+  <rect width="520" height="200" fill="#fbf8f1"/>
+  <g fill="#e2261d">
+    <ellipse cx="87" cy="47" rx="10" ry="22"/>
+    <ellipse cx="87" cy="47" rx="10" ry="22" transform="rotate(36 87 85)"/>
+    <ellipse cx="87" cy="47" rx="10" ry="22" transform="rotate(72 87 85)"/>
+    <ellipse cx="87" cy="47" rx="10" ry="22" transform="rotate(108 87 85)"/>
+    <ellipse cx="87" cy="47" rx="10" ry="22" transform="rotate(144 87 85)"/>
+    <ellipse cx="87" cy="47" rx="10" ry="22" transform="rotate(180 87 85)"/>
+    <ellipse cx="87" cy="47" rx="10" ry="22" transform="rotate(216 87 85)"/>
+    <ellipse cx="87" cy="47" rx="10" ry="22" transform="rotate(252 87 85)"/>
+    <ellipse cx="87" cy="47" rx="10" ry="22" transform="rotate(288 87 85)"/>
+    <ellipse cx="87" cy="47" rx="10" ry="22" transform="rotate(324 87 85)"/>
+    <circle cx="87" cy="85" r="27"/>
+  </g>
+  <circle cx="87" cy="85" r="19" fill="#f7c731"/>
+  <path transform="translate(260 85)" fill="#ef5a4c" d="M0 -52 C18 -24 50 -8 42 18 C35 38 12 36 4 22 C6 34 12 44 22 50 H-22 C-12 44 -6 34 -4 22 C-12 36 -35 38 -42 18 C-50 -8 -18 -24 0 -52 Z"/>
+  <g fill="none" stroke="#6b7785" stroke-width="1.3">
+    <path d="M450 74 C440 95 460 110 445 130 C435 145 450 155 440 165"/>
+    <path d="M415 109 C425 125 405 140 420 155 C428 162 420 168 425 172"/>
+    <path d="M455 124 C445 140 465 150 452 168"/>
+  </g>
+  <circle cx="450" cy="50" r="23" fill="#3bb8b4"/>
+  <path d="M446 76 L450 71 L454 76 Z" fill="#3bb8b4"/>
+  <circle cx="415" cy="85" r="23" fill="#f08a4b"/>
+  <path d="M411 111 L415 106 L419 111 Z" fill="#f08a4b"/>
+  <circle cx="455" cy="100" r="23" fill="#d9a93a"/>
+  <path d="M451 126 L455 121 L459 126 Z" fill="#d9a93a"/>
+  <g font-size="14" fill="#17283b" text-anchor="middle">
+    <text x="87" y="190">Hình 13.14. Bông hoa</text>
+    <text x="260" y="190">Hình 13.15</text>
+    <text x="433" y="190">Hình 13.16. Chùm bóng</text>
+  </g>
+</svg>

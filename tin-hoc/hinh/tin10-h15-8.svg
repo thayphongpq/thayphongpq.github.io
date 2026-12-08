@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 440" width="520" height="440" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 15.8. Thiết lập thông số để xuất ra tệp đồ hoạ điểm ảnh (cửa sổ Export PNG Image)</title>
+<rect width="520" height="440" fill="#fbf8f1"/>
+<!-- khung cửa sổ -->
+<rect x="10" y="10" width="330" height="420" rx="4" fill="#fff" stroke="#9aa3ad" stroke-width="1.2"/>
+<rect x="10" y="10" width="330" height="28" rx="4" fill="#eef0f3"/>
+<line x1="10" y1="38" x2="340" y2="38" stroke="#9aa3ad"/>
+<text x="20" y="29" font-size="13" fill="#17283b">Export PNG Image (Shift+Ctrl+E)</text>
+<g font-size="13" fill="#17283b">
+<!-- Export area -->
+<text x="20" y="58" font-weight="700">Export area</text>
+<rect x="20" y="66" width="75" height="24" rx="3" fill="#f4f5f7" stroke="#9aa3ad"/>
+<rect x="97" y="66" width="75" height="24" rx="3" fill="#c9c2bd" stroke="#9aa3ad"/>
+<rect x="174" y="66" width="75" height="24" rx="3" fill="#f4f5f7" stroke="#9aa3ad"/>
+<rect x="251" y="66" width="75" height="24" rx="3" fill="#f4f5f7" stroke="#9aa3ad"/>
+<text x="57.5" y="83" text-anchor="middle">Page</text>
+<text x="134.5" y="83" text-anchor="middle">Drawing</text>
+<text x="211.5" y="83" text-anchor="middle">Selection</text>
+<text x="288.5" y="83" text-anchor="middle">Custom</text>
+<text x="72" y="114" text-anchor="end">x0:</text>
+<rect x="76" y="99" width="84" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="82" y="114">67.012</text>
+<text x="236" y="114" text-anchor="end">y0:</text>
+<rect x="240" y="99" width="86" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="246" y="114">74.325</text>
+<text x="72" y="140" text-anchor="end">x1:</text>
+<rect x="76" y="125" width="84" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="82" y="140">115.173</text>
+<text x="236" y="140" text-anchor="end">y1:</text>
+<rect x="240" y="125" width="86" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="246" y="140">186.468</text>
+<text x="72" y="166" text-anchor="end">Width:</text>
+<rect x="76" y="151" width="84" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="82" y="166">48.161</text>
+<text x="236" y="166" text-anchor="end">Height:</text>
+<rect x="240" y="151" width="86" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="246" y="166">112.143</text>
+<text x="268" y="194" text-anchor="end">Units:</text>
+<rect x="272" y="179" width="54" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="280" y="194">mm ▾</text>
+<!-- Image size -->
+<text x="20" y="224" font-weight="700">Image size</text>
+<text x="72" y="248" text-anchor="end">Width:</text>
+<rect x="76" y="233" width="60" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="82" y="248">379</text>
+<text x="144" y="248">pixels at</text>
+<rect x="206" y="233" width="70" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="212" y="248">200.00</text>
+<text x="284" y="248">dpi</text>
+<text x="72" y="274" text-anchor="end">Height:</text>
+<rect x="76" y="259" width="60" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="82" y="274">883</text>
+<text x="144" y="274">pixels at</text>
+<rect x="206" y="259" width="70" height="22" rx="3" fill="#f4f5f7" stroke="#c4cad1"/>
+<text x="212" y="274" fill="#8a939d">200.00</text>
+<text x="284" y="274">dpi</text>
+<!-- Filename -->
+<text x="20" y="302" font-weight="700">Filename</text>
+<rect x="20" y="310" width="210" height="24" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="26" y="327">C:\Quang_cao\To_roi.png</text>
+<rect x="236" y="310" width="90" height="24" rx="3" fill="#f4f5f7" stroke="#9aa3ad"/>
+<text x="281" y="327" text-anchor="middle">Export As...</text>
+<!-- tuỳ chọn -->
+<rect x="22" y="344" width="11" height="11" fill="#fff" stroke="#5b6877"/>
+<text x="40" y="354">Batch export 2 selected objects</text>
+<rect x="22" y="362" width="11" height="11" fill="#fff" stroke="#5b6877"/>
+<text x="40" y="372">Hide all except selected</text>
+<text x="22" y="390">▸ Advanced</text>
+<line x1="20" y1="398" x2="330" y2="398" stroke="#e3dccd"/>
+<rect x="22" y="407" width="11" height="11" fill="#fff" stroke="#5b6877"/>
+<text x="40" y="417">Close when complete</text>
+<rect x="266" y="403" width="60" height="22" rx="3" fill="#f4f5f7" stroke="#9aa3ad"/>
+<text x="296" y="418" text-anchor="middle">Export</text>
+</g>
+<!-- chú thích tiếng Việt -->
+<g stroke="#b45309" stroke-width="1.2" fill="none">
+<line x1="328" y1="78" x2="358" y2="78"/>
+<line x1="328" y1="258" x2="358" y2="258"/>
+<line x1="328" y1="322" x2="358" y2="322"/>
+<line x1="328" y1="414" x2="358" y2="414"/>
+</g>
+<g font-size="13" fill="#b45309">
+<text x="362" y="74" font-weight="700">Export area</text>
+<text x="362" y="91">Vùng xuất ảnh</text>
+<text x="362" y="254" font-weight="700">Image size</text>
+<text x="362" y="271">Kích thước và</text>
+<text x="362" y="288">độ phân giải</text>
+<text x="362" y="318" font-weight="700">Filename</text>
+<text x="362" y="335">Tên tệp, đường dẫn</text>
+<text x="362" y="410" font-weight="700">Export</text>
+<text x="362" y="427">Xuất ra tệp PNG</text>
+</g>
+</svg>

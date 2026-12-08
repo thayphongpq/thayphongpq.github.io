@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 145" width="520" height="145" font-family="Segoe UI, Arial, sans-serif">
+  <title>Các bước vẽ hình cây: a) ba hình tròn; b) hình chữ nhật và hai hình tròn hai bên; c) thân cây sau hai lần Path/Difference; d) đặt thân dưới tán; e) Path/Union còn một đường viền; f) tô màu xanh</title>
+  <defs>
+    <g id="tan">
+      <circle cx="0" cy="-26" r="16"/>
+      <circle cx="-15" cy="-6" r="16"/>
+      <circle cx="15" cy="-6" r="16"/>
+    </g>
+    <path id="than" d="M-10 -2 H10 V8.2 A14 14 0 0 0 10 27.8 V34 H-10 V27.8 A14 14 0 0 0 -10 8.2 Z"/>
+    <g id="cay"><use href="#tan"/><use href="#than"/></g>
+  </defs>
+  <rect width="520" height="145" fill="#fbf8f1"/>
+  <g fill="none" stroke="#17283b" stroke-width="1.5">
+    <use href="#tan" x="45" y="58"/>
+    <rect x="120" y="56" width="20" height="36"/>
+    <circle cx="110" cy="76" r="14"/>
+    <circle cx="150" cy="76" r="14"/>
+    <use href="#than" x="215" y="58"/>
+    <use href="#cay" x="300" y="58"/>
+  </g>
+  <use href="#cay" x="385" y="58" fill="#ffffff" stroke="#17283b" stroke-width="3"/>
+  <use href="#cay" x="385" y="58" fill="#ffffff"/>
+  <use href="#cay" x="470" y="58" fill="#2fa866"/>
+  <g font-size="14" fill="#17283b" text-anchor="middle">
+    <text x="45" y="125">a)</text>
+    <text x="130" y="125">b)</text>
+    <text x="215" y="125">c)</text>
+    <text x="300" y="125">d)</text>
+    <text x="385" y="125">e)</text>
+    <text x="470" y="125">f)</text>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 190" width="520" height="190" font-family="Segoe UI, Arial, sans-serif">
+  <title>Nhập văn bản bằng giọng nói: micro ở chế độ ghi âm, câu tiếng Việt Cái quý giá nhất của con người là cuộc sống được dịch sang tiếng Nga</title>
+  <rect width="520" height="190" fill="#fbf8f1"/>
+  <rect x="8" y="8" width="504" height="142" fill="#ffffff" stroke="#9aa5b1"/>
+  <g font-size="13" fill="#3d4b5a">
+    <text x="18" y="30">PHÁT HIỆN NGÔN NGỮ</text>
+    <text x="162" y="30" fill="#1a73e8">VIỆT</text>
+    <text x="204" y="30">ANH</text>
+    <text x="240" y="30">∨</text>
+    <text x="262" y="30">⇄</text>
+    <text x="292" y="30" fill="#1a73e8">NGA</text>
+    <text x="334" y="30">ANH</text>
+    <text x="372" y="30">VIỆT</text>
+    <text x="414" y="30">∨</text>
+  </g>
+  <line x1="160" y1="36" x2="196" y2="36" stroke="#1a73e8" stroke-width="2"/>
+  <line x1="290" y1="36" x2="322" y2="36" stroke="#1a73e8" stroke-width="2"/>
+  <line x1="8" y1="42" x2="512" y2="42" stroke="#dfe3e8"/>
+  <rect x="260" y="42" width="252" height="108" fill="#f1f3f4"/>
+  <line x1="260" y1="42" x2="260" y2="150" stroke="#dfe3e8"/>
+  <g font-size="16" fill="#17283b">
+    <text x="18" y="68">Cái quý giá nhất của con người</text>
+    <text x="18" y="90">là cuộc sống</text>
+    <text x="268" y="68">Самое дорогое в жизни</text>
+    <text x="268" y="90">человека - это жизнь</text>
+  </g>
+  <text x="244" y="68" font-size="15" fill="#6b7785">×</text>
+  <g font-size="13" fill="#6b7785">
+    <text x="268" y="110">Samoye dorogoye v zhizni</text>
+    <text x="268" y="126">cheloveka - eto zhizn'</text>
+    <text x="196" y="140">43 / 5000</text>
+  </g>
+  <!-- micro đang ghi âm -->
+  <circle cx="30" cy="134" r="11" fill="#1a73e8"/>
+  <rect x="26" y="130" width="8" height="8" fill="#ffffff"/>
+  <!-- biểu tượng loa -->
+  <g fill="#3d4b5a">
+    <path d="M52 131 h4 l5 -4 v14 l-5 -4 h-4 z"/>
+    <path d="M64 130 a6 6 0 0 1 0 8" fill="none" stroke="#3d4b5a" stroke-width="1.5"/>
+    <path d="M272 135 h4 l5 -4 v14 l-5 -4 h-4 z"/>
+    <path d="M284 134 a6 6 0 0 1 0 8" fill="none" stroke="#3d4b5a" stroke-width="1.5"/>
+  </g>
+  <rect x="462" y="130" width="10" height="12" fill="none" stroke="#3d4b5a" stroke-width="1.5"/>
+  <rect x="466" y="126" width="10" height="12" fill="#f1f3f4" stroke="#3d4b5a" stroke-width="1.5"/>
+  <path d="M488 142 l2 -6 l9 -9 l4 4 l-9 9 z" fill="none" stroke="#3d4b5a" stroke-width="1.5"/>
+  <g stroke="#e67e22" stroke-width="1.5">
+    <line x1="30" y1="146" x2="30" y2="166"/>
+  </g>
+  <text x="12" y="181" font-size="13" fill="#b5541c">Micro ở chế độ ghi âm</text>
+  <text x="176" y="181" font-size="13" fill="#b5541c">Biểu tượng loa: nháy để nghe máy đọc</text>
+  <g stroke="#e67e22" stroke-width="1.5" fill="none"><polyline points="58,144 58,158 200,158 200,168"/></g>
+</svg>

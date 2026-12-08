@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 145" width="520" height="145" font-family="Segoe UI, Arial, sans-serif">
+  <title>Vẽ hình cầu: a) nền vàng, hình tròn đen, hình tròn trắng nhỏ; b) hình tròn đen tô màu chuyển, có đường điều khiển; c) hình tròn trắng tô màu chuyển từ tâm; d) phóng to hình tròn trắng, được quả cầu bóng</title>
+  <defs>
+    <linearGradient id="den" x1="0.1" y1="0.1" x2="0.95" y2="0.95">
+      <stop offset="0" stop-color="#111111"/><stop offset="1" stop-color="#111111" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="trang" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="520" height="145" fill="#fbf8f1"/>
+  <g fill="#f7d21e">
+    <rect x="20" y="15" width="90" height="90"/>
+    <rect x="150" y="15" width="90" height="90"/>
+    <rect x="280" y="15" width="90" height="90"/>
+    <rect x="410" y="15" width="90" height="90"/>
+  </g>
+  <circle cx="65" cy="60" r="32" fill="#111111"/>
+  <circle cx="75" cy="48" r="9" fill="#ffffff"/>
+  <circle cx="195" cy="60" r="32" fill="url(#den)"/>
+  <circle cx="205" cy="48" r="9" fill="#ffffff"/>
+  <line x1="166" y1="58" x2="217" y2="86" stroke="#4a5a8a" stroke-width="1.3"/>
+  <rect x="163" y="55" width="6" height="6" fill="#ffffff" stroke="#17283b"/>
+  <circle cx="217" cy="86" r="3.5" fill="#ffffff" stroke="#17283b"/>
+  <rect x="163" y="28" width="64" height="64" fill="none" stroke="#6b7785" stroke-dasharray="3 3"/>
+  <circle cx="325" cy="60" r="32" fill="url(#den)"/>
+  <circle cx="333" cy="50" r="12" fill="url(#trang)"/>
+  <circle cx="455" cy="60" r="32" fill="url(#den)"/>
+  <circle cx="447" cy="52" r="30" fill="url(#trang)"/>
+  <rect x="417" y="22" width="60" height="60" fill="none" stroke="#6b7785" stroke-dasharray="3 3"/>
+  <g font-size="14" fill="#17283b" text-anchor="middle">
+    <text x="65" y="130">a)</text>
+    <text x="195" y="130">b)</text>
+    <text x="325" y="130">c)</text>
+    <text x="455" y="130">d)</text>
+  </g>
+</svg>

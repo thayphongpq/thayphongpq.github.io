@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 170" width="520" height="170" font-family="Segoe UI, Arial, sans-serif">
+  <title>Vẽ đám mây: bên trái là sáu hình tròn viền đen chồng lên nhau, bên phải là đám mây chỉ còn đường viền ngoài</title>
+  <defs>
+    <g id="may">
+      <circle cx="60" cy="85" r="26"/>
+      <circle cx="90" cy="60" r="28"/>
+      <circle cx="130" cy="58" r="28"/>
+      <circle cx="160" cy="84" r="26"/>
+      <circle cx="95" cy="107" r="26"/>
+      <circle cx="130" cy="107" r="26"/>
+    </g>
+  </defs>
+  <rect width="520" height="170" fill="#fbf8f1"/>
+  <use href="#may" x="20" y="5" fill="none" stroke="#17283b" stroke-width="2"/>
+  <path d="M225 85 H285" stroke="#0b7a75" stroke-width="3"/>
+  <path d="M283 78 L295 85 L283 92 Z" fill="#0b7a75"/>
+  <use href="#may" x="285" y="5" fill="#ffffff" stroke="#17283b" stroke-width="4"/>
+  <use href="#may" x="285" y="5" fill="#ffffff"/>
+  <circle cx="395" cy="87" r="20" fill="#ffffff"/>
+</svg>

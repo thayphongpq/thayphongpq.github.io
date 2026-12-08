@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 260" width="520" height="260" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 15.4. Các bước vẽ sách</title>
+<defs>
+<linearGradient id="ria" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#173a78"/>
+<stop offset="1" stop-color="#2f6db5"/>
+</linearGradient>
+</defs>
+<rect width="520" height="260" fill="#fbf8f1"/>
+<!-- a) gáy sách -->
+<rect x="60" y="15" width="60" height="200" fill="#2f6db5"/>
+<text x="90" y="242" font-size="14" font-style="italic" fill="#17283b" text-anchor="middle">a)</text>
+<!-- b) dải rìa màu chuyển sắc -->
+<rect x="168" y="15" width="16" height="200" fill="url(#ria)"/>
+<text x="176" y="242" font-size="14" font-style="italic" fill="#17283b" text-anchor="middle">b)</text>
+<!-- c) các chi tiết trang trí -->
+<rect x="232" y="48" width="22" height="4" fill="#d1343e"/>
+<rect x="232" y="60" width="22" height="4" fill="#d1343e"/>
+<rect x="232" y="72" width="60" height="5" fill="#e04a55"/>
+<rect x="232" y="84" width="60" height="5" fill="#e04a55"/>
+<rect x="232" y="188" width="16" height="16" fill="#b4202b"/>
+<rect x="232" y="207" width="60" height="4" fill="#e04a55"/>
+<text x="262" y="242" font-size="14" font-style="italic" fill="#17283b" text-anchor="middle">c)</text>
+<!-- d) quyển sách hoàn chỉnh -->
+<rect x="350" y="15" width="70" height="200" fill="#2f6db5"/>
+<rect x="350" y="15" width="12" height="200" fill="url(#ria)"/>
+<rect x="350" y="60" width="70" height="5" fill="#e04a55"/>
+<rect x="350" y="73" width="70" height="5" fill="#e04a55"/>
+<rect x="350" y="185" width="70" height="20" fill="#e04a55"/>
+<rect x="350" y="185" width="12" height="20" fill="#b4202b"/>
+<text x="385" y="242" font-size="14" font-style="italic" fill="#17283b" text-anchor="middle">d)</text>
+</svg>

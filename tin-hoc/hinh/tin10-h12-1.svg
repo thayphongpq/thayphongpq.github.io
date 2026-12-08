@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 250" width="520" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hai hình bông hoa: a) ảnh chụp có nhiều chi tiết, màu chuyển liền mạch, nền mờ; b) hình vẽ bằng phần mềm gồm các hình khối đơn giản, ít màu, trên nền elip vàng nhạt</title>
+  <defs>
+    <filter id="mo" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="mo1"><feGaussianBlur stdDeviation="0.7"/></filter>
+    <radialGradient id="canh" cx="50%" cy="90%" r="90%">
+      <stop offset="0" stop-color="#7a1a4f"/>
+      <stop offset="0.45" stop-color="#b0306f"/>
+      <stop offset="1" stop-color="#e46aa3"/>
+    </radialGradient>
+    <radialGradient id="nhuy" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#f4d35e"/>
+      <stop offset="0.6" stop-color="#c9a227"/>
+      <stop offset="1" stop-color="#6b5a1e"/>
+    </radialGradient>
+    <clipPath id="khung"><rect x="40" y="16" width="190" height="190" rx="4"/></clipPath>
+  </defs>
+  <rect width="520" height="250" fill="#fbf8f1"/>
+
+  <!-- a) Ảnh chụp -->
+  <g clip-path="url(#khung)">
+    <rect x="40" y="16" width="190" height="190" fill="#c9d3bf"/>
+    <g filter="url(#mo)">
+      <circle cx="60" cy="40" r="40" fill="#f2f2ee"/>
+      <circle cx="210" cy="60" r="36" fill="#7c9a6a"/>
+      <circle cx="70" cy="190" r="44" fill="#5f7d4e"/>
+      <circle cx="200" cy="185" r="38" fill="#e9e7df"/>
+      <circle cx="150" cy="30" r="26" fill="#a9b996"/>
+    </g>
+    <g transform="translate(135 112)" filter="url(#mo1)">
+      <g fill="url(#canh)" stroke="#8a2457" stroke-width="0.6">
+        <ellipse cx="0" cy="-36" rx="15" ry="34" transform="rotate(8)"/>
+        <ellipse cx="0" cy="-36" rx="15" ry="33" transform="rotate(52)"/>
+        <ellipse cx="0" cy="-36" rx="16" ry="35" transform="rotate(95)"/>
+        <ellipse cx="0" cy="-36" rx="14" ry="32" transform="rotate(140)"/>
+        <ellipse cx="0" cy="-36" rx="15" ry="34" transform="rotate(183)"/>
+        <ellipse cx="0" cy="-36" rx="15" ry="33" transform="rotate(228)"/>
+        <ellipse cx="0" cy="-36" rx="16" ry="34" transform="rotate(272)"/>
+        <ellipse cx="0" cy="-36" rx="14" ry="32" transform="rotate(316)"/>
+      </g>
+      <circle r="13" fill="url(#nhuy)"/>
+      <g fill="#4a3b12"><circle cx="-4" cy="-3" r="1.4"/><circle cx="4" cy="2" r="1.4"/><circle cx="1" cy="-6" r="1.2"/><circle cx="-2" cy="5" r="1.2"/><circle cx="6" cy="-4" r="1.1"/></g>
+    </g>
+  </g>
+  <rect x="40" y="16" width="190" height="190" rx="4" fill="none" stroke="#9aa5b1"/>
+  <text x="135" y="232" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">a) Ảnh chụp</text>
+
+  <!-- b) Hình vẽ -->
+  <ellipse cx="385" cy="112" rx="100" ry="82" fill="#eef0b8"/>
+  <path d="M385 140 V196" stroke="#3f8f46" stroke-width="4" fill="none"/>
+  <path d="M385 182 C372 176 362 180 356 192 M385 172 C398 166 410 170 414 182" stroke="#3f8f46" stroke-width="3.5" fill="none"/>
+  <g transform="translate(385 100)">
+    <g fill="#c2255c" stroke="#8a1c45" stroke-width="1.2">
+      <ellipse cx="0" cy="-30" rx="12" ry="28" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-30" rx="12" ry="28" transform="rotate(45)"/>
+      <ellipse cx="0" cy="-30" rx="12" ry="28" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-30" rx="12" ry="28" transform="rotate(135)"/>
+      <ellipse cx="0" cy="-30" rx="12" ry="28" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-30" rx="12" ry="28" transform="rotate(225)"/>
+      <ellipse cx="0" cy="-30" rx="12" ry="28" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-30" rx="12" ry="28" transform="rotate(315)"/>
+    </g>
+    <circle r="12" fill="#f2c230" stroke="#b8860b" stroke-width="1.2"/>
+    <g fill="#7a4a12"><circle cx="-4" cy="-3" r="1.8"/><circle cx="4" cy="3" r="1.8"/><circle cx="3" cy="-5" r="1.6"/><circle cx="-3" cy="5" r="1.6"/></g>
+  </g>
+  <text x="385" y="232" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">b) Hình vẽ bằng phần mềm</text>
+</svg>

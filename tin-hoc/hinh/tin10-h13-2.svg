@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 170" width="520" height="170" font-family="Segoe UI, Arial, sans-serif">
+  <title>Bốn hình vẽ bằng công cụ đa giác, hình sao: sao 5 cánh nhọn, ngũ giác, sao 5 cánh bo tròn, hình 6 thùy tròn</title>
+  <rect width="520" height="170" fill="#fbf8f1"/>
+  <g fill="#ef5a4c">
+    <polygon points="75,35 87.9,72.2 127.3,73 95.9,96.8 107.3,134.5 75,112 42.7,134.5 54.1,96.8 22.7,73 62.1,72.2"/>
+    <polygon points="200,40 249.5,75.9 230.6,134.1 169.4,134.1 150.5,75.9" stroke="#ef5a4c" stroke-width="10" stroke-linejoin="round"/>
+    <polygon points="325,32 334.4,77.1 380.2,72.1 340.2,94.9 359.1,136.9 325,106 290.9,136.9 309.8,94.9 269.8,72.1 315.6,77.1" stroke="#ef5a4c" stroke-width="8" stroke-linejoin="round"/>
+    <circle cx="450" cy="90" r="30"/>
+    <circle cx="450" cy="56" r="18"/>
+    <circle cx="479.4" cy="73" r="18"/>
+    <circle cx="479.4" cy="107" r="18"/>
+    <circle cx="450" cy="124" r="18"/>
+    <circle cx="420.6" cy="107" r="18"/>
+    <circle cx="420.6" cy="73" r="18"/>
+  </g>
+</svg>

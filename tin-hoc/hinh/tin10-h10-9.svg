@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 236" width="520" height="236" font-family="Segoe UI, Arial, sans-serif">
+  <title>Giới thiệu học liệu: tên bài Luyện tập dấu của tam thức bậc 2 (tiết 4), nút Học trực tuyến và thông tin bài học (học liệu số, ngày phát sóng, lớp, môn học, lượt xem)</title>
+  <rect width="520" height="236" fill="#fbf8f1"/>
+  <rect x="8" y="8" width="504" height="220" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="20" y="38" font-size="15" font-weight="700" fill="#1f5fa8">Luyện tập: dấu của tam thức bậc 2 (tiết 4)</text>
+  <rect x="392" y="18" width="110" height="32" fill="#8e1b3a"/>
+  <text x="447" y="39" font-size="13" fill="#ffffff" text-anchor="middle">Học trực tuyến</text>
+  <text x="20" y="62" font-size="13" fill="#6b7785">Xem: 315 · Thảo luận: 0</text>
+  <line x1="16" y1="74" x2="504" y2="74" stroke="#dfe3e8"/>
+  <text x="20" y="98" font-size="14" font-weight="700" fill="#1f5fa8">Thông tin bài học</text>
+  <rect x="20" y="110" width="84" height="110" fill="#1f5fa8"/>
+  <text x="62" y="158" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">ĐẠI SỐ</text>
+  <text x="62" y="182" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+  <g font-size="13" fill="#17283b">
+    <text x="120" y="126"><tspan font-weight="700">Học liệu số:</tspan> Đài truyền hình HanoiTV2 - Hà Nội</text>
+    <text x="120" y="148"><tspan font-weight="700">Ngày phát sóng:</tspan> 06/04/2020</text>
+    <text x="120" y="170"><tspan font-weight="700">Lớp:</tspan> Lớp 10</text>
+    <text x="120" y="192"><tspan font-weight="700">Môn học:</tspan> Đại số</text>
+    <text x="120" y="214"><tspan font-weight="700">Xem:</tspan> 315</text>
+  </g>
+</svg>

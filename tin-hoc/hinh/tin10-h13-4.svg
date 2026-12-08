@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 430" width="520" height="430" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp thoại Fill and Stroke giản lược: ba thẻ Fill (màu tô), Stroke paint (màu vẽ), Stroke style (kiểu nét vẽ); hàng nút kiểu tô; chú thích các nút</title>
+  <defs>
+    <linearGradient id="ng" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f4e9a"/><stop offset="1" stop-color="#dbe8f8"/></linearGradient>
+    <radialGradient id="tm" cx="0.5" cy="0.5" r="0.6"><stop offset="0" stop-color="#1f4e9a"/><stop offset="1" stop-color="#dbe8f8"/></radialGradient>
+    <g id="nutX"><rect width="30" height="30" rx="3" fill="#d5dade"/><path d="M9 9 L21 21 M21 9 L9 21" stroke="#17283b" stroke-width="2.6"/></g>
+    <g id="nutDac"><rect width="30" height="30" rx="3" fill="#eef1f3"/><rect x="7" y="7" width="16" height="16" fill="#1f4e9a"/></g>
+    <g id="nutNgang"><rect width="30" height="30" rx="3" fill="#eef1f3"/><rect x="7" y="7" width="16" height="16" fill="url(#ng)" stroke="#1f4e9a"/></g>
+    <g id="nutTam"><rect width="30" height="30" rx="3" fill="#eef1f3"/><rect x="7" y="7" width="16" height="16" fill="url(#tm)" stroke="#1f4e9a"/></g>
+    <g id="nutHoaVan"><rect width="30" height="30" rx="3" fill="#eef1f3"/><rect x="7" y="7" width="16" height="16" fill="#ffffff" stroke="#1f4e9a"/><path d="M12.3 7 V23 M17.6 7 V23 M7 12.3 H23 M7 17.6 H23" stroke="#1f4e9a" stroke-width="1.4"/></g>
+    <g id="nutHuy"><rect width="30" height="30" rx="3" fill="#eef1f3"/><text x="15" y="22" font-size="18" font-weight="700" fill="#17283b" text-anchor="middle">?</text></g>
+  </defs>
+  <rect width="520" height="430" fill="#fbf8f1"/>
+  <g font-size="14" fill="#17283b" text-anchor="middle">
+    <text x="69" y="22">Màu tô</text>
+    <text x="176" y="22">Màu vẽ</text>
+    <text x="308" y="22">Kiểu nét vẽ</text>
+    <text x="429" y="22">Kiểu tô</text>
+  </g>
+  <rect x="20" y="56" width="480" height="122" fill="#ffffff" stroke="#9aa5b1"/>
+  <rect x="34" y="66" width="70" height="24" fill="#dbe8f8" stroke="#5b8fd0"/>
+  <rect x="42" y="72" width="11" height="11" fill="#1f4e9a"/>
+  <text x="60" y="83" font-size="13" font-weight="700" fill="#17283b">Fill</text>
+  <rect x="122" y="72" width="11" height="11" fill="none" stroke="#17283b"/>
+  <text x="140" y="83" font-size="13" fill="#17283b">Stroke paint</text>
+  <path d="M256 74 H270 M256 78 H270 M256 82 H270" stroke="#17283b" stroke-width="1.5"/>
+  <text x="276" y="83" font-size="13" fill="#17283b">Stroke style</text>
+  <line x1="20" y1="94" x2="500" y2="94" stroke="#d5dade"/>
+  <rect x="32" y="100" width="452" height="44" fill="none" stroke="#d63031" stroke-width="2.2" rx="3"/>
+  <use href="#nutX" x="38" y="107"/>
+  <use href="#nutDac" x="82" y="107"/>
+  <use href="#nutNgang" x="126" y="107"/>
+  <use href="#nutTam" x="170" y="107"/>
+  <rect x="214" y="107" width="30" height="30" rx="3" fill="#eef1f3"/>
+  <rect x="221" y="114" width="8" height="8" fill="#1f4e9a"/><rect x="229" y="122" width="8" height="8" fill="#1f4e9a"/>
+  <rect x="221" y="114" width="16" height="16" fill="none" stroke="#1f4e9a"/>
+  <use href="#nutHoaVan" x="258" y="107"/>
+  <rect x="302" y="107" width="30" height="30" rx="3" fill="#eef1f3"/>
+  <rect x="309" y="114" width="16" height="16" fill="none" stroke="#17283b" stroke-width="2"/>
+  <use href="#nutHuy" x="346" y="107"/>
+  <rect x="398" y="107" width="30" height="30" rx="5" fill="#3d4b5a"/>
+  <rect x="436" y="107" width="30" height="30" rx="5" fill="#3d4b5a"/>
+  <path d="M407 116 a6 6 0 1 0 12 0 M413 116 v12" stroke="#ffffff" stroke-width="2.4" fill="none"/>
+  <path d="M451 130 c-9 -6 -10 -14 -4 -15 c2 0 4 2 4 4 c0 -2 2 -4 4 -4 c6 1 5 9 -4 15 z" fill="#ffffff"/>
+  <text x="32" y="166" font-size="13" font-weight="700" fill="#17283b">No paint</text>
+  <g stroke="#e07b1f" stroke-width="2" fill="#e07b1f">
+    <line x1="69" y1="30" x2="69" y2="62"/><path d="M64 60 L69 68 L74 60 Z"/>
+    <line x1="176" y1="30" x2="176" y2="62"/><path d="M171 60 L176 68 L181 60 Z"/>
+    <line x1="308" y1="30" x2="308" y2="62"/><path d="M303 60 L308 68 L313 60 Z"/>
+    <line x1="432" y1="30" x2="432" y2="98"/><path d="M427 96 L432 104 L437 96 Z"/>
+  </g>
+  <text x="20" y="204" font-size="14" font-weight="700" fill="#17283b">Các kiểu tô theo SGK:</text>
+  <use href="#nutX" x="24" y="214"/>
+  <text x="64" y="234" font-size="14" fill="#17283b">Không màu (trong suốt).</text>
+  <use href="#nutDac" x="24" y="248"/>
+  <text x="64" y="268" font-size="14" fill="#17283b">Màu đồng nhất.</text>
+  <use href="#nutNgang" x="24" y="282"/>
+  <text x="64" y="302" font-size="14" fill="#17283b">Màu chuyển giữa hai hoặc nhiều màu.</text>
+  <use href="#nutTam" x="24" y="316"/>
+  <text x="64" y="336" font-size="14" fill="#17283b">Màu chuyển giữa hai hoặc nhiều màu từ tâm của đối tượng.</text>
+  <use href="#nutHoaVan" x="24" y="350"/>
+  <text x="64" y="370" font-size="14" fill="#17283b">Hoa văn (đối tượng được lấp đầy bởi một mẫu hoa văn).</text>
+  <use href="#nutHuy" x="24" y="384"/>
+  <text x="64" y="404" font-size="14" fill="#17283b">Huỷ đặt (loại bỏ mọi thiết lập màu sắc của đối tượng).</text>
+</svg>

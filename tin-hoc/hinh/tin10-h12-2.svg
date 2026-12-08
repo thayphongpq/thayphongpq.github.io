@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Phóng to một phần ảnh gốc: đầu cánh hoa của ảnh chụp khi phóng to thấy các ô điểm ảnh, mép răng cưa; đầu cánh hoa của hình vẽ khi phóng to vẫn có mép trơn, màu đều</title>
+  <defs>
+    <pattern id="diem" width="24" height="24" patternUnits="userSpaceOnUse" x="2" y="2">
+      <rect width="12" height="12" fill="#c2306f"/>
+      <rect x="12" width="12" height="12" fill="#d8508a"/>
+      <rect y="12" width="12" height="12" fill="#a8245d"/>
+      <rect x="12" y="12" width="12" height="12" fill="#cf3f7c"/>
+    </pattern>
+    <pattern id="nen" width="24" height="24" patternUnits="userSpaceOnUse" x="2" y="2">
+      <rect width="12" height="12" fill="#cfd8c4"/>
+      <rect x="12" width="12" height="12" fill="#bcc9ad"/>
+      <rect y="12" width="12" height="12" fill="#dfe5d6"/>
+      <rect x="12" y="12" width="12" height="12" fill="#c6d1b8"/>
+    </pattern>
+    <clipPath id="kinh1"><circle cx="110" cy="86" r="60"/></clipPath>
+    <clipPath id="kinh2"><circle cx="370" cy="86" r="60"/></clipPath>
+    <marker id="mt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5b2a14"/></marker>
+  </defs>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+
+  <!-- Trái: ảnh chụp -->
+  <rect x="72" y="172" width="76" height="76" fill="#c9d3bf" stroke="#9aa5b1"/>
+  <g transform="translate(110 212)">
+    <g fill="#b0306f">
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(10)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(55)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(100)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(145)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(190)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(235)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(280)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(325)"/>
+    </g>
+    <circle r="6" fill="#c9a227"/>
+  </g>
+  <g clip-path="url(#kinh1)">
+    <rect x="40" y="16" width="140" height="140" fill="url(#nen)"/>
+    <path d="M98,26 H122 V38 H134 V50 H146 V74 H158 V110 H170 V146 H50 V110 H62 V74 H74 V50 H86 V38 H98 Z" fill="url(#diem)"/>
+  </g>
+  <circle cx="110" cy="86" r="60" fill="none" stroke="#7a1a4f" stroke-width="7"/>
+  <line x1="153" y1="129" x2="185" y2="161" stroke="#1f4e8c" stroke-width="10" stroke-linecap="round"/>
+  <line x1="108" y1="190" x2="108" y2="156" stroke="#5b2a14" stroke-width="1.8" marker-end="url(#mt)"/>
+  <text x="130" y="276" font-size="14" fill="#17283b" text-anchor="middle">Ảnh chụp khi phóng to một phần</text>
+
+  <!-- Phải: hình vẽ -->
+  <ellipse cx="370" cy="212" rx="48" ry="36" fill="#eef0b8"/>
+  <g transform="translate(370 212)">
+    <g fill="#c2255c" stroke="#8a1c45" stroke-width="0.8">
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(45)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(135)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(225)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-17" rx="7" ry="16" transform="rotate(315)"/>
+    </g>
+    <circle r="6" fill="#f2c230"/>
+  </g>
+  <g clip-path="url(#kinh2)">
+    <rect x="300" y="16" width="140" height="140" fill="#eef0b8"/>
+    <path d="M318,150 C318,80 340,30 370,26 C400,30 422,80 422,150 Z" fill="#c2255c" stroke="#8a1c45" stroke-width="2"/>
+  </g>
+  <circle cx="370" cy="86" r="60" fill="none" stroke="#7a1a4f" stroke-width="7"/>
+  <line x1="413" y1="129" x2="445" y2="161" stroke="#1f4e8c" stroke-width="10" stroke-linecap="round"/>
+  <line x1="370" y1="190" x2="370" y2="156" stroke="#5b2a14" stroke-width="1.8" marker-end="url(#mt)"/>
+  <text x="390" y="276" font-size="14" fill="#17283b" text-anchor="middle">Hình vẽ khi phóng to một phần</text>
+</svg>
