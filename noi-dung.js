@@ -396,6 +396,18 @@ const DE_THI = [
   { ten: "Bài 5 – Đề 2. Kết nối máy tính với các thiết bị số", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai05-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
   { ten: "Bài 25 – Đề 1. Phần mềm chỉnh sửa ảnh", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai25-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
   { ten: "Bài 25 – Đề 2. Phần mềm chỉnh sửa ảnh", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai25-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 26 – Đề 1. Công cụ tinh chỉnh màu sắc và công cụ chọn", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai26-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 26 – Đề 2. Công cụ tinh chỉnh màu sắc và công cụ chọn", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai26-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 27 – Đề 1. Công cụ vẽ và một số ứng dụng", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai27-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 27 – Đề 2. Công cụ vẽ và một số ứng dụng", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai27-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 28 – Đề 1. Tạo ảnh động", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai28-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 28 – Đề 2. Tạo ảnh động", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai28-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 29 – Đề 1. Khám phá phần mềm làm phim", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai29-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 29 – Đề 2. Khám phá phần mềm làm phim", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai29-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 30 – Đề 1. Biên tập phim", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai30-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 30 – Đề 2. Biên tập phim", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai30-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 31 – Đề 1. Thực hành tạo phim hoạt hình", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai31-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 31 – Đề 2. Thực hành tạo phim hoạt hình", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai31-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
 
   // Hai đề mẫu dưới đây đang tạm ẩn (có // ở đầu dòng). Tệp đề mẫu vẫn còn trong thư mục de/ để soạn theo.
   // { ten: "Mẫu: Thi thử TN THPT Vật lí (đề rút gọn)", mon: "Vật lý", lop: "12", loai: "Thi thử TN THPT", tep: "de/mau-vat-ly-12-thi-thu.txt", thoiGian: 15, ngay: "2026-11-10" },
@@ -820,5 +832,11 @@ const TAI_LIEU = [
   { ten: "Bài 4. Bên trong máy tính – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai04.html", ngay: "2026-12-08" },
   { ten: "Bài 5. Kết nối máy tính với các thiết bị số – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai05.html", ngay: "2026-12-08" },
   { ten: "Bài 25. Phần mềm chỉnh sửa ảnh – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai25.html", ngay: "2026-12-08" },
+  { ten: "Bài 26. Công cụ tinh chỉnh màu sắc và công cụ chọn – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai26.html", ngay: "2026-12-08" },
+  { ten: "Bài 27. Công cụ vẽ và một số ứng dụng – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai27.html", ngay: "2026-12-08" },
+  { ten: "Bài 28. Tạo ảnh động – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai28.html", ngay: "2026-12-08" },
+  { ten: "Bài 29. Khám phá phần mềm làm phim – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai29.html", ngay: "2026-12-08" },
+  { ten: "Bài 30. Biên tập phim – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai30.html", ngay: "2026-12-08" },
+  { ten: "Bài 31. Thực hành tạo phim hoạt hình – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai31.html", ngay: "2026-12-08" },
 
 ];
