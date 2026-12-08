@@ -514,3 +514,10 @@ a.gv-viec:hover { border-color: var(--tin); }
   .ds__de { order: 4; flex: 1 1 100%; gap: 8px; }
   .nut-de { min-width: 72px; min-height: 40px; padding: 6px 14px; }
 }
+
+/* Trang lớp: mục Bài giảng (08/12/2026) */
+.bg-gt { margin: -4px 0 14px; color: var(--mo); font-size: 15px; }
+.nut-de.nut-day { background: var(--tin); border-color: var(--tin); color: #fff; }
+.nut-de.nut-day:hover { background: var(--muc); border-color: var(--muc); color: #fff; }
+.nut-de--tat { color: var(--mo); font-weight: 500; cursor: default; }
+.nut-de--tat:hover { background: var(--trang); border-color: var(--vien); }

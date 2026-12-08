@@ -596,23 +596,65 @@
         '<span class="thu-muc__vao">Vào lớp ' + l + " ›</span></a>";
     }).join("") + "</div>";
   }
+  // Trang lớp: mục "Bài giảng" — mỗi bài một dòng: ▶ Vào dạy (bài giảng trình chiếu song ngữ), Tóm tắt, Trò chơi, Đề 1/2.
+  // Lấy từ TAI_LIEU loai "Bài giảng song ngữ" / "Lý thuyết" ("Bài N. Tên ...") và đề "Bài N – Đề K. Tên" cùng số bài.
+  function mucBaiGiang(mon, lop, tlLop, de) {
+    const bai = {};
+    function lay(k) { return bai[k] || (bai[k] = { so: k, ten: "", day: "", tomTat: "", de: [] }); }
+    tlLop.forEach(function (t) {
+      const m = String(t.ten).match(/^Bài\s+(\d+)\.\s*(.*)$/), link = linkAnToan(t.link);
+      if (!m || !link) return;
+      const b = lay(Number(m[1]));
+      if (t.loai === "Bài giảng song ngữ") { b.day = link; b.ten = m[2].replace(/\s*[–-]\s*Bài giảng song ngữ.*$/, ""); }
+      else if (t.loai === "Lý thuyết") { b.tomTat = b.tomTat || link; if (!b.ten) b.ten = m[2].replace(/\s*[–-]\s*Tóm tắt.*$/, ""); }
+    });
+    de.forEach(function (d) {
+      const m = String(d.ten).match(R_DE_BAI);
+      if (!m || !d.tep) return;
+      const b = lay(Number(m[1]));
+      b.de.push({ d: d, soDe: m[2] ? Number(m[2]) : 0 });
+      if (!b.ten) b.ten = m[3];
+    });
+    const so = Object.keys(bai).map(Number).sort(function (x, y) { return x - y; });
+    if (!so.some(function (k) { return bai[k].day; })) return "";
+    return '<p class="bg-gt">Bấm <b>▶ Vào dạy</b> để mở ngay bài giảng trình chiếu song ngữ (có câu hỏi nhanh, trò chơi chia đội trong bài). ' +
+      'Bên cạnh mỗi bài: <b>Tóm tắt</b>, <b>Trò chơi</b> Leo tháp kiến thức và các <b>Đề</b> trắc nghiệm cho học sinh.</p>' +
+      '<ul class="ds ds--bg">' + so.map(function (k) {
+        const b = bai[k];
+        b.de.sort(function (x, y) { return x.soDe - y.soDe; });
+        return '<li class="' + mauMon(mon, lop) + '"><span class="ds__loai">Bài ' + k + '</span><span class="ds__ten"><b>' + esc(b.ten) + "</b></span>" +
+          '<span class="ds__de">' +
+          (b.day ? '<a class="nut-de nut-day" href="' + esc(b.day) + '">▶ Vào dạy</a>' : '<span class="nut-de nut-de--tat">Chưa có bài giảng</span>') +
+          (b.tomTat ? '<a class="nut-de" href="' + esc(b.tomTat) + '">Tóm tắt</a>' : "") +
+          (b.de.length ? '<a class="nut-de" href="#/tro-choi/' + esc(b.de[0].d.slug) + '">Trò chơi</a>' : "") +
+          b.de.map(function (x, i) { return '<a class="nut-de" href="#/lam-bai/' + esc(x.d.slug) + '">Đề ' + (x.soDe || i + 1) + "</a>"; }).join("") +
+          "</span></li>";
+      }).join("") + "</ul>";
+  }
   function trangLop(mon, lop) {
     document.title = mon + " " + lop + " - " + THONG_TIN.tenTrang;
     const hop = function (x) { return x.mon === mon && x.lop === lop; };
     const de = dsDe.filter(hop);
     const muc = [];
+    const baiLop = dsBai.filter(hop);
+    let tlLop = dsTaiLieu.filter(hop);
+    const baiGiang = mucBaiGiang(mon, lop, tlLop, de.filter(function (d) { return !laThiThu(d); }));
+    if (baiGiang) {
+      muc.push(["bai-giang", "Bài giảng", baiGiang]);
+      tlLop = tlLop.filter(function (t) { return t.loai !== "Bài giảng song ngữ"; });
+    }
     if (lop === "12") muc.push(["thi-thu", "Thi thử tốt nghiệp THPT", dsDeHTML(de.filter(laThiThu), "Đề thi thử đang được biên soạn, sắp có.")]);
     muc.push(["trac-nghiem", "Trắc nghiệm luyện tập", dsDeTheoBai(de.filter(function (d) { return !laThiThu(d); }), "Đề luyện tập đang được biên soạn, sắp có.")]);
-    const baiLop = dsBai.filter(hop), tlLop = dsTaiLieu.filter(hop);
     muc.push(["tai-lieu", "Tài liệu bài giảng", baiLop.length || tlLop.length
       ? (baiLop.length ? '<ul class="ds">' + baiLop.map(dongBai).join("") + "</ul>" : "") + (tlLop.length ? (baiLop.length ? '<div style="height:12px"></div>' : "") + dsTL(tlLop) : "")
       : '<div class="trong">Tài liệu bài giảng đang được cập nhật.</div>']);
-    muc.push(["video", "Video bài giảng", luoiVideo(dsVideo.filter(hop), "Video bài giảng sắp có.")]);
+    const vdLop = dsVideo.filter(hop);
+    if (vdLop.length || !baiGiang) muc.push(["video", "Video bài giảng", luoiVideo(vdLop, "Video bài giảng sắp có.")]);
     const tnLop = mon === "Vật lý" ? dsThiNghiem.filter(function (t) { return t.lop === lop; }) : [];
     if (tnLop.length) muc.push(["thi-nghiem", "Thí nghiệm ảo", luoiThiNghiem(tnLop)]);
     if (mon === "Tin học") muc.push(["python", "Chạy Python trực tuyến", '<div class="song-ngu-gt"><p>Viết và chạy thử chương trình Python ngay trên trang, không cần cài đặt; có sẵn chương trình mẫu.</p><a class="nut" href="#/python">Mở trình chạy Python ›</a></div>']);
     return '<a class="quay-lai" href="#/' + duongMon(mon) + '">‹ ' + esc(mon) + "</a>" +
-      dauMuc(mon + " " + lop, lop === "12" ? "Luyện trắc nghiệm, đọc bài giảng, xem video và thi thử tốt nghiệp THPT ngay trên trang." : "Luyện trắc nghiệm, đọc bài giảng và xem video ngay trên trang.") +
+      dauMuc(mon + " " + lop, baiGiang ? "Mở bài giảng để dạy ngay; bên cạnh mỗi bài có tóm tắt, trò chơi và đề trắc nghiệm cho học sinh." : lop === "12" ? "Luyện trắc nghiệm, đọc bài giảng, xem video và thi thử tốt nghiệp THPT ngay trên trang." : "Luyện trắc nghiệm, đọc bài giảng và xem video ngay trên trang.") +
       '<nav class="muc-luc" aria-label="Các phần của lớp">' + muc.map(function (m) {
         return '<button type="button" class="chip" data-cuon="' + m[0] + '">' + esc(m[1]) + "</button>";
       }).join("") +
