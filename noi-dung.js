@@ -384,6 +384,18 @@ const DE_THI = [
   { ten: "Bài 33 – Đề 2. Nghề thiết kế đồ hoạ máy tính", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai33-de2.txt", thoiGian: 45, ngay: "2026-12-07" },
   { ten: "Bài 34 – Đề 1. Nghề phát triển phần mềm", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai34-de1.txt", thoiGian: 45, ngay: "2026-12-07" },
   { ten: "Bài 34 – Đề 2. Nghề phát triển phần mềm", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai34-de2.txt", thoiGian: 45, ngay: "2026-12-07" },
+  { ten: "Bài 1 – Đề 1. Hệ điều hành", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai01-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 1 – Đề 2. Hệ điều hành", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai01-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 2 – Đề 1. Thực hành sử dụng hệ điều hành", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai02-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 2 – Đề 2. Thực hành sử dụng hệ điều hành", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai02-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 3 – Đề 1. Phần mềm nguồn mở và phần mềm chạy trên Internet", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai03-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 3 – Đề 2. Phần mềm nguồn mở và phần mềm chạy trên Internet", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai03-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 4 – Đề 1. Bên trong máy tính", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai04-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 4 – Đề 2. Bên trong máy tính", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai04-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 5 – Đề 1. Kết nối máy tính với các thiết bị số", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai05-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 5 – Đề 2. Kết nối máy tính với các thiết bị số", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai05-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 25 – Đề 1. Phần mềm chỉnh sửa ảnh", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai25-de1.txt", thoiGian: 45, ngay: "2026-12-08" },
+  { ten: "Bài 25 – Đề 2. Phần mềm chỉnh sửa ảnh", mon: "Tin học", lop: "11", loai: "Luyện tập", tep: "de/tin11-bai25-de2.txt", thoiGian: 45, ngay: "2026-12-08" },
 
   // Hai đề mẫu dưới đây đang tạm ẩn (có // ở đầu dòng). Tệp đề mẫu vẫn còn trong thư mục de/ để soạn theo.
   // { ten: "Mẫu: Thi thử TN THPT Vật lí (đề rút gọn)", mon: "Vật lý", lop: "12", loai: "Thi thử TN THPT", tep: "de/mau-vat-ly-12-thi-thu.txt", thoiGian: 15, ngay: "2026-11-10" },
@@ -802,5 +814,11 @@ const TAI_LIEU = [
   { ten: "Bài 32. Ôn tập lập trình Python – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai32.html", ngay: "2026-12-07" },
   { ten: "Bài 33. Nghề thiết kế đồ hoạ máy tính – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai33.html", ngay: "2026-12-07" },
   { ten: "Bài 34. Nghề phát triển phần mềm – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai34.html", ngay: "2026-12-07" },
+  { ten: "Bài 1. Hệ điều hành – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai01.html", ngay: "2026-12-08" },
+  { ten: "Bài 2. Thực hành sử dụng hệ điều hành – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai02.html", ngay: "2026-12-08" },
+  { ten: "Bài 3. Phần mềm nguồn mở và phần mềm chạy trên Internet – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai03.html", ngay: "2026-12-08" },
+  { ten: "Bài 4. Bên trong máy tính – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai04.html", ngay: "2026-12-08" },
+  { ten: "Bài 5. Kết nối máy tính với các thiết bị số – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai05.html", ngay: "2026-12-08" },
+  { ten: "Bài 25. Phần mềm chỉnh sửa ảnh – Tóm tắt và thực hành", mon: "Tin học", lop: "11", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin11-bai25.html", ngay: "2026-12-08" },
 
 ];
