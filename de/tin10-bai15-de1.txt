@@ -22,19 +22,19 @@ B. xuất đối tượng đang chọn ra tệp ảnh.
 D. đặt văn bản chạy theo một đường cho trước.
 Lời giải: Duplicate (Ctrl + D) tạo bản sao của đối tượng đang chọn; ví dụ vẽ một tam giác rồi Duplicate và dịch chuyển sang bên cạnh để tạo dây tam giác.
 
-Câu 4. Để xuất sản phẩm đã hoàn thiện trong Inkscape ra tệp ảnh PNG, ta chọn lệnh nào?
+Câu 4. Trên phiên bản Inkscape hiện nay, để xuất sản phẩm đã hoàn thiện ra tệp ảnh PNG, ta chọn lệnh nào?
 A. Path/Union.
 B. Text/Put on Path.
 C. Path/Object to Path.
-*D. File/Export PNG Image.
-Lời giải: Chọn lệnh File/Export PNG Image, thiết lập các thông số trong cửa sổ hiện ra rồi chọn Export để xuất ra tệp PNG.
+*D. File/Export...
+Lời giải: Chọn lệnh File/Export... (Shift + Ctrl + E), thiết lập các thông số trong hộp thoại Export, chọn định dạng PNG rồi chọn Export để xuất ra tệp. (SGK dùng bản cũ, lệnh có tên File/Export PNG Image.)
 
-Câu 5. Trong cửa sổ Export PNG Image của Inkscape, mục Filename dùng để
+Câu 5. Trong hộp thoại xuất ảnh của Inkscape, ô tên tệp (Filename) dùng để
 *A. khai báo tên tệp và đường dẫn tới tệp ảnh sẽ xuất ra.
 B. chọn vùng của bản vẽ sẽ được xuất ra.
-C. chọn màu nền cho ảnh sẽ xuất ra.
+C. chọn màu nét cho các đối tượng trong ảnh.
 D. đặt độ dày nét cho các đối tượng trong ảnh.
-Lời giải: Filename là tên tệp và đường dẫn tới tệp, ví dụ C:\Quang_cao\To_roi.png.
+Lời giải: Ô tên tệp cho biết tên tệp và đường dẫn tới tệp, ví dụ C:\Quang_cao\To_roi.png.
 
 Câu 6. Trong hộp thoại Fill and Stroke của Inkscape, muốn đường viền của đối tượng là nét đứt thì chọn kiểu nét ở ô nào?
 A. Width.
@@ -92,7 +92,7 @@ C. Quay gáy sách đi một góc 90 độ rồi tô một màu đồng nhất.
 D. Thực hiện Union giữa gáy sách và hình chữ nhật làm giá sách.
 Lời giải: Thêm một hình chữ nhật có chiều cao bằng gáy sách, chiều rộng tương ứng với đoạn rìa và tô màu chuyển sắc sao cho màu ở rìa ngoài đậm hơn, màu phía trong bằng màu gáy sách.
 
-Câu 14. Trong cửa sổ Export PNG Image, khi chọn vùng xuất ảnh (Export area) là Selection thì
+Câu 14. Trong hộp thoại xuất ảnh của Inkscape, khi chọn vùng xuất ảnh là Selection thì
 A. chỉ xuất phần nền của bản vẽ.
 *B. chỉ xuất tệp ảnh cho các đối tượng đang được chọn.
 C. chỉ xuất các đối tượng văn bản.
@@ -127,12 +127,12 @@ C. Bằng chiều cao của hình chữ nhật xanh.
 D. Bằng chiều rộng của một tam giác trong dây.
 Lời giải: Vẽ hình chữ nhật màu vàng có chiều rộng bằng chiều rộng của hình chữ nhật xanh, rồi đưa phần xanh có mép răng cưa vào phía dưới để hai phần nền khớp mép.
 
-Câu 19. Bạn An muốn đặt lại kích thước và độ phân giải cho ảnh tờ rơi sắp xuất ra. Trong cửa sổ Export PNG Image, An điều chỉnh thông số ở mục nào?
-A. Mục Export area.
-B. Mục Filename.
-*C. Mục Image size.
+Câu 19. Bạn An muốn đặt lại kích thước và độ phân giải cho ảnh tờ rơi sắp xuất ra. Trong hộp thoại xuất ảnh, An điều chỉnh thông số ở mục nào?
+A. Hàng nút chọn vùng xuất ảnh (Page, Selection,...).
+B. Ô tên tệp (Filename).
+*C. Mục Image Size.
 D. Thẻ Stroke style của hộp thoại Fill and Stroke.
-Lời giải: Mục Image size là kích thước và độ phân giải của ảnh. Export area là vùng xuất ảnh, Filename là tên tệp và đường dẫn; thẻ Stroke style dùng để chỉnh kiểu nét, độ dày nét của đối tượng.
+Lời giải: Mục Image Size là kích thước (pixel) và độ phân giải (DPI) của ảnh. Hàng nút Page, Selection,... là vùng xuất ảnh, ô tên tệp là tên tệp và đường dẫn; thẻ Stroke style dùng để chỉnh kiểu nét, độ dày nét của đối tượng.
 
 Câu 20. Bạn Bình đã nhóm 9 lá cờ tam giác bằng Group. Khi chọn một lá rồi chọn màu cam thì cả dây đều đổi sang màu cam. Muốn tô mỗi lá một màu, Bình cần làm gì?
 A. Chọn cả dây rồi thực hiện Union.
@@ -187,9 +187,9 @@ Lời giải: a) Đúng theo SGK. b) Một cách trang trí gáy sách là thêm
 Câu 3. Bạn Lan mở cửa sổ thiết lập thông số để xuất tờ rơi ra tệp ảnh.
 a) Ở mục vùng xuất ảnh, lựa chọn Page là trang giấy in được đóng khung. (Đ)
 b) Sau khi thiết lập các thông số, Lan chọn lệnh Export để xuất ra tệp. (Đ)
-c) Mục Export area dùng để chọn màu nét cho các đối tượng trong ảnh. (S)
+c) Mục chọn vùng xuất ảnh dùng để chọn màu nét cho các đối tượng trong ảnh. (S)
 d) Xuất sản phẩm ra tệp ảnh giúp dễ dàng sử dụng sản phẩm cho các mục đích khác. (Đ)
-Lời giải: a) Đúng theo SGK. b) Sau khi thiết lập các thông số, chọn lệnh Export để xuất ra tệp PNG. c) Export area là vùng xuất ảnh, không phải nơi chọn màu nét. d) Đúng: xuất ra tệp đồ hoạ điểm ảnh để dễ dàng sử dụng cho các mục đích khác.
+Lời giải: a) Đúng theo SGK. b) Sau khi thiết lập các thông số, chọn lệnh Export để xuất ra tệp PNG. c) Mục này chọn vùng xuất ảnh (Page, Selection,...), không phải nơi chọn màu nét. d) Đúng: xuất ra tệp đồ hoạ điểm ảnh để dễ dàng sử dụng cho các mục đích khác.
 
 Câu 4. Bạn Minh vẽ đoạn nét đứt nằm giữa thời gian và địa điểm trên tờ rơi.
 a) Minh chọn công cụ Pen trên hộp công cụ để vẽ một đoạn thẳng đứng làm vách ngăn. (Đ)

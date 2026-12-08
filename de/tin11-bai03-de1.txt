@@ -26,8 +26,8 @@ Câu 4. Phần mềm nào sau đây là phần mềm nguồn mở được giớ
 A. Photoshop.
 B. Microsoft Word.
 *C. GIMP.
-D. Acrobat Pro DC.
-Lời giải: Một số phần mềm mã nguồn mở được giới thiệu trong bộ sách là Inkscape, GIMP, môi trường lập trình cho ngôn ngữ Python. Photoshop, Microsoft Word, Acrobat Pro DC là phần mềm thương mại.
+D. Acrobat Pro.
+Lời giải: Một số phần mềm mã nguồn mở được giới thiệu trong bộ sách là Inkscape, GIMP, môi trường lập trình cho ngôn ngữ Python. Photoshop, Microsoft Word, Acrobat Pro là phần mềm thương mại.
 
 Câu 5. Giấy phép phần mềm nguồn mở nào được áp dụng rộng rãi nhất?
 A. Giấy phép cài đặt trên một máy tính.
@@ -159,8 +159,8 @@ Câu 23. Bạn Ngọc đang dùng Acrobat Reader để đọc và in các tệp 
 A. Cài lại Acrobat Reader là có thêm các tính năng đó.
 B. Đổi tên tệp pdf thành tệp có đuôi .docx.
 C. Dùng Acrobat Reader trên một máy tính khác.
-*D. Mua bản thương mại Acrobat Pro DC.
-Lời giải: Acrobat Reader chỉ có thể đọc, ghi chú và in văn bản. Muốn có các tính năng cao hơn như soạn thảo, quét một ảnh thành bản pdf, kí, theo dõi vết chỉnh sửa, chuyển định dạng,... thì phải mua bản thương mại Acrobat Pro DC.
+*D. Mua bản thương mại Acrobat Pro.
+Lời giải: Acrobat Reader chỉ có thể đọc, ghi chú và in văn bản. Muốn có các tính năng cao hơn như soạn thảo, quét một ảnh thành bản pdf, kí, theo dõi vết chỉnh sửa, chuyển định dạng,... thì phải mua bản thương mại Acrobat Pro (SGK ghi Acrobat Pro DC, nay Adobe gọi là Acrobat Pro).
 
 Câu 24. Bạn Khang viết một chương trình Python, gửi tệp mã nguồn cho các bạn chạy thử nhưng ghi rõ: không ai được sửa đổi hay phân phối lại chương trình. Nhận định nào sau đây đúng?
 *A. Chương trình đó không phải phần mềm nguồn mở vì người dùng không được cấp quyền sửa đổi, phân phối lại theo giấy phép nguồn mở.
@@ -170,7 +170,7 @@ D. Chương trình đó là phần mềm thương mại “đóng gói” vì đ
 Lời giải: Phần mềm nguồn mở không chỉ cho xem mã nguồn mà còn cho người dùng quyền tự sửa đổi, cải tiến, phát triển, phân phối lại theo giấy phép. Khang không cho phép sửa đổi, phân phối lại nên chương trình không phải phần mềm nguồn mở, dù ở dạng mã nguồn.
 
 PHẦN II. Câu trắc nghiệm đúng sai
-Câu 1. Trang web tải phần mềm làm việc với tệp pdf có hai bản: Acrobat Reader và Acrobat Pro DC.
+Câu 1. Trang web tải phần mềm làm việc với tệp pdf có hai bản: Acrobat Reader và Acrobat Pro (SGK ghi Acrobat Pro DC – tên lúc in sách).
 a) Acrobat Reader là phần mềm miễn phí, cho phép đọc, ghi chú và in văn bản pdf. (Đ)
 b) Theo SGK, Acrobat Reader được chuyển giao ở dạng mã nguồn để người dùng tự sửa đổi, phát triển. (S)
 c) Thông thường, phần mềm nguồn mở được nhà cung cấp bảo hành đầy đủ như phần mềm thương mại. (S)

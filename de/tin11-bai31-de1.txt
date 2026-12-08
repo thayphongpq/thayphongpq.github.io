@@ -15,12 +15,12 @@ C. Duration.
 *D. Audio filename.
 Lời giải: Trong hộp thoại Record Narration, gõ tên cho tệp âm thanh (chẳng hạn "Lời thoại") vào ô Audio filename.
 
-Câu 3. Trong hộp thoại Record Narration, muốn việc ghi âm tự dừng khi kết thúc đoạn phim, em chọn lựa chọn nào?
-*A. At the end of sequence.
-B. Manually.
-C. After duration.
+Câu 3. Bạn Lan muốn ghi âm lời thoại suốt đoạn phim và để phần mềm tự dừng ghi âm đúng lúc phim kết thúc. Trong mục chọn cách dừng ghi âm của hộp thoại Record Narration, Lan chọn
+*A. lựa chọn dừng khi hết đoạn phim.
+B. Manually – dừng khi em tự nháy nút dừng.
+C. After duration – dừng sau một khoảng thời gian đặt trước.
 D. Use Theme Music.
-Lời giải: Trước khi ghi âm, chọn lựa chọn dừng ghi âm khi kết thúc đoạn phim (At the end of sequence). Manually và After duration là các cách dừng ghi âm khác trong hộp thoại; Use Theme Music là lựa chọn nhạc nền khi tạo phim bằng Video Wizard.
+Lời giải: Chọn lựa chọn dừng ghi âm khi kết thúc đoạn phim (SGK in At the end of sequence; trợ giúp VideoPad bản hiện nay ghi At the end of video). Manually phải tự bấm dừng; After duration dừng sau khoảng thời gian đặt trước, không chắc trùng lúc hết phim; Use Theme Music là lựa chọn nhạc nền khi tạo phim theo mẫu.
 
 Câu 4. Sau khi ghi âm xong và nháy chọn lệnh kết thúc trong hộp thoại Record Narration, đoạn ghi âm vừa thực hiện được lưu ở đâu?
 A. Chỉ hiện ở ngăn xem trước, chưa được lưu thành tệp.
@@ -47,8 +47,8 @@ Câu 7. Trong VideoPad, tính năng nào hỗ trợ tạo phim đơn giản và 
 A. Record Narration.
 B. Subtitles.
 C. Replace File.
-*D. Video Wizard.
-Lời giải: Video Wizard (chọn tại màn hình khởi động) là tính năng hỗ trợ tạo phim đơn giản và nhanh nhất theo các mẫu có sẵn; SGK khuyên dùng tính năng này khi tạo phim hoạt hình.
+*D. Video Maker Wizard (SGK gọi là Video Wizard).
+Lời giải: Video Maker Wizard (mở bằng nút Video Maker hoặc Menu → Tools; SGK gọi là Video Wizard) là tính năng hỗ trợ tạo phim đơn giản và nhanh nhất theo các mẫu có sẵn; SGK khuyên dùng tính năng này khi tạo phim hoạt hình.
 
 Câu 8. Theo SGK, dự án làm phim trong VideoPad được lưu với tên theo cấu trúc <Tên phim>.<Ngày tạo> và phần mở rộng nào?
 A. .mp4
@@ -134,12 +134,12 @@ C. 30 giây.
 *D. 6 giây.
 Lời giải: Thời gian hiện phụ đề = thời điểm kết thúc − thời điểm bắt đầu = 18 − 12 = 6 giây.
 
-Câu 20. Đoạn phim dài 40 giây, đoạn nhạc nền kết thúc cùng lúc với phim. Em dùng lệnh Fade Out, chọn From the end of the clip và nhập thời lượng 3 giây. Âm lượng nhạc nền sẽ nhỏ dần trong khoảng thời gian nào của phim?
+Câu 20. Đoạn phim dài 40 giây, đoạn nhạc nền kết thúc cùng lúc với phim. Em dùng lệnh Fade Out, chọn cho âm thanh nhỏ dần tính đến cuối đoạn âm thanh và nhập thời lượng 3 giây. Âm lượng nhạc nền sẽ nhỏ dần trong khoảng thời gian nào của phim?
 A. Từ giây 0 đến giây 3.
 *B. Từ giây 37 đến giây 40.
 C. Từ giây 40 đến giây 43.
 D. Từ giây 3 đến giây 40.
-Lời giải: Fade Out với lựa chọn From the end of the clip làm âm lượng nhỏ dần trong khoảng thời lượng đã nhập tính đến cuối đoạn âm thanh: 3 giây cuối, tức từ giây 40 − 3 = 37 đến giây 40.
+Lời giải: Fade Out với lựa chọn nhỏ dần tính đến cuối đoạn âm thanh (SGK: From the end of the clip) làm âm lượng nhỏ dần trong khoảng thời lượng đã nhập tính đến cuối đoạn âm thanh: 3 giây cuối, tức từ giây 40 − 3 = 37 đến giây 40.
 
 Câu 21. Theo yêu cầu phần Vận dụng, bộ phim phải có thời lượng dưới 3 phút. Bạn Minh dự định làm phim gồm 8 phân cảnh nối tiếp nhau, mỗi phân cảnh 25 giây (không tính thời gian hiệu ứng). Nhận xét nào đúng?
 A. Đạt yêu cầu, vì phim dài 2 phút.
@@ -148,7 +148,7 @@ C. Đạt yêu cầu, vì phim dài 2 phút 30 giây.
 D. Chưa đạt, vì phim phải có ít nhất 10 phân cảnh.
 Lời giải: Thời lượng = 8 × 25 = 200 giây = 3 phút 20 giây > 180 giây nên chưa đạt; Minh cần giảm số phân cảnh hoặc thời lượng mỗi phân cảnh.
 
-Câu 22. Khi tạo phim bằng Video Wizard, ở bước chọn âm thanh, nhạc nền, bạn Nam muốn dùng một bài nhạc của mình lưu trên máy tính. Nam cần chọn
+Câu 22. Khi tạo phim bằng trình tạo phim theo mẫu (Video Maker Wizard), ở bước chọn âm thanh, nhạc nền, bạn Nam muốn dùng một bài nhạc của mình lưu trên máy tính. Nam cần chọn
 A. Use Theme Music.
 B. No Music.
 C. Preview Theme Music.

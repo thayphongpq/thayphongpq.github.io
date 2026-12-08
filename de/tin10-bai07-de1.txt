@@ -29,7 +29,7 @@ B. Nút tăng dung lượng bộ nhớ.
 D. Nút sạc pin.
 Lời giải: Phía hai bên thân máy thường có nút khoá, nút tăng/giảm âm lượng; một số máy có nút bật/tắt âm thanh.
 
-Câu 5. Hầu hết các thiết bị dùng hệ điều hành Android không trang bị nút Home vật lí. Thay vào đó, các thiết bị này có
+Câu 5. Theo SGK, hầu hết các thiết bị dùng hệ điều hành Android không trang bị nút Home vật lí. Thay vào đó, các thiết bị này có
 A. một nút Home vật lí đặt ở mặt sau của máy.
 B. một nút Home chỉ xuất hiện khi tắt màn hình.
 C. một thanh trượt ở cạnh phải màn hình để chỉnh độ sáng.

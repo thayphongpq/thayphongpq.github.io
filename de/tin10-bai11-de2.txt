@@ -6,7 +6,7 @@ A. mỗi người tự giác quyết định có thực hiện theo hay không.
 B. chỉ bị dư luận xã hội phê phán.
 *C. Nhà nước sẽ cưỡng chế.
 D. chỉ bị nhắc nhở trong gia đình.
-Lời giải: Pháp luật quy định rõ những hành vi nào là vi phạm pháp luật mà Nhà nước sẽ cưỡng chế. Còn đạo đức được con người tự giác thực hiện, được điều chỉnh bằng dư luận xã hội và giáo dục.
+Lời giải: Pháp luật quy định rõ những hành vi nào là vi phạm pháp luật mà Nhà nước sẽ cưỡng chế; người vi phạm không thể tự quyết định có thực hiện hay không, và không chỉ bị phê phán hay nhắc nhở.
 
 Câu 2. Theo SGK, thư hay tin nhắn rác là
 *A. những thư hay tin nhắn nhằm mục đích quảng cáo mà người nhận không muốn nhận hoặc không bắt buộc phải nhận theo quy định của pháp luật.
@@ -15,19 +15,19 @@ C. những thư có dung lượng quá lớn làm đầy hộp thư.
 D. những thư gửi từ người quen nhưng không có tiêu đề.
 Lời giải: Những thư hay tin nhắn nhằm mục đích quảng cáo mà người nhận không muốn nhận hoặc không bắt buộc phải nhận theo quy định của pháp luật được gọi là thư hay tin nhắn rác.
 
-Câu 3. Theo SGK, Luật An ninh mạng được Quốc hội Việt Nam ban hành năm nào?
-A. 2015.
-B. 2016.
-C. 2020.
-*D. 2018.
-Lời giải: Các luật liên quan đến CNTT được nêu trong SGK có Luật An ninh mạng (2018).
+Câu 3. Theo SGK, để nâng cao tính an toàn khi chia sẻ thông tin, việc đầu tiên cần làm trước khi đăng hay chia sẻ một tin bài là gì?
+A. Đếm xem tin bài đã có bao nhiêu lượt thích.
+B. Sửa lại tiêu đề cho hấp dẫn hơn.
+C. Gửi tin bài cho thật nhiều bạn bè cùng lúc.
+*D. Kiểm tra tin bài có vi phạm pháp luật hay không.
+Lời giải: Nguyên tắc đầu tiên khi đăng hay chia sẻ tin bài là kiểm tra tin bài có vi phạm pháp luật hay không. Số lượt thích, tiêu đề hấp dẫn hay việc gửi cho nhiều người không cho biết tin đó có được phép đưa lên mạng hay không.
 
-Câu 4. Theo SGK, Nghị định 72/2013/NĐ-CP ban hành ngày 15/7/2013 có nội dung về
-A. chống thư rác.
-*B. quản lí, cung cấp và sử dụng dịch vụ Internet.
-C. xử lí các hành vi vi phạm quyền tác giả.
-D. Bộ Quy tắc ứng xử trên mạng xã hội.
-Lời giải: Nghị định 72/2013/NĐ-CP ban hành ngày 15/7/2013 về quản lí, cung cấp và sử dụng dịch vụ Internet.
+Câu 4. Một người nhắn tin tự xưng là nhân viên ngân hàng, đề nghị Minh gửi mã OTP để “nhận quà tri ân khách hàng”. Theo SGK, đây là loại hành vi xấu nào trên mạng?
+A. Gửi tin nhắn quảng cáo hợp pháp.
+*B. Lừa đảo qua mạng.
+C. Vi phạm bản quyền phần mềm.
+D. Ứng xử thiếu văn hoá khi tranh luận.
+Lời giải: Giả danh người khác, dụ dỗ để lấy mã OTP hay thông tin tài khoản nhằm chiếm đoạt tài sản là lừa đảo qua mạng. Minh tuyệt đối không cung cấp mã OTP cho bất kì ai.
 
 Câu 5. Theo SGK, quyền tác giả là
 *A. quyền của tổ chức, cá nhân đối với tác phẩm do mình sáng tạo ra hoặc sở hữu.
@@ -43,12 +43,12 @@ C. Bảo vệ sự toàn vẹn của tác phẩm.
 *D. Sao chép tác phẩm.
 Lời giải: Quyền tài sản gồm: làm tác phẩm phái sinh, sao chép tác phẩm, truyền đạt tác phẩm đến công chúng, cho thuê bản gốc hoặc bản sao. Đặt tên, đứng tên, bảo vệ sự toàn vẹn của tác phẩm thuộc quyền nhân thân.
 
-Câu 7. Theo SGK, Bộ Quy tắc ứng xử trên mạng xã hội do Bộ Thông tin và Truyền thông ban hành năm 2021 khuyến khích người dùng
-A. dùng nhiều tài khoản ẩn danh để bảo vệ bản thân.
-B. đăng lại mọi tin tức nóng càng sớm càng tốt.
-*C. dùng tên thật và chia sẻ thông tin tích cực, những tấm gương người tốt, việc tốt.
-D. chỉ dùng mạng xã hội của nước ngoài.
-Lời giải: Ngoài yêu cầu tuân thủ quy định về đưa thông tin lên mạng, bộ quy tắc khuyến khích dùng tên thật, đăng tin quảng bá hình ảnh đất nước, con người và văn hoá Việt Nam; chia sẻ thông tin tích cực, những tấm gương người tốt, việc tốt.
+Câu 7. Theo SGK, nếu đăng trên mạng xã hội nhận xét có tính xúc phạm đến một người khác thì hành vi này là
+A. luôn luôn vi phạm pháp luật.
+B. chỉ vi phạm đạo đức.
+*C. tuỳ theo mức độ, có thể vi phạm đạo đức hay vi phạm pháp luật.
+D. không vi phạm gì.
+Lời giải: Tuỳ theo nội dung thông tin và hậu quả của việc đăng tin mà hành vi đó có thể là vi phạm đạo đức hay vi phạm pháp luật; xúc phạm danh dự, nhân phẩm của cá nhân là hành vi có thể bị xử phạt.
 
 Câu 8. Theo SGK, khi mua hệ điều hành Windows hay các phần mềm Word, Excel, PowerPoint, người dùng thường
 A. mua toàn bộ bản quyền nên được kinh doanh các phần mềm đó.
@@ -57,19 +57,19 @@ C. trở thành đồng tác giả của các phần mềm đó.
 D. không mua gì vì đó là các phần mềm miễn phí.
 Lời giải: Chúng ta mua hệ điều hành Windows, các phần mềm văn phòng như Word, Excel, PowerPoint đều chỉ là mua quyền sử dụng (licence); bản quyền của các phần mềm đó vẫn thuộc công ty Microsoft.
 
-Câu 9. Điều 12 khoản 2 của Luật công nghệ thông tin cấm cung cấp, trao đổi, truyền đưa, lưu trữ, sử dụng thông tin số nhằm mục đích nào sau đây?
-A. Hướng dẫn cách giải bài tập Tin học.
-B. Giới thiệu sản phẩm nông nghiệp hợp pháp của địa phương.
-C. Thông báo lịch họp phụ huynh của lớp.
-*D. Quảng cáo, tuyên truyền hàng hoá, dịch vụ thuộc danh mục cấm đã được pháp luật quy định.
-Lời giải: Một trong các mục đích bị cấm theo Điều 12 khoản 2 Luật công nghệ thông tin là quảng cáo, tuyên truyền hàng hoá, dịch vụ thuộc danh mục cấm đã được pháp luật quy định. Các việc còn lại là sử dụng thông tin số bình thường.
+Câu 9. Bạn Lan muốn dùng một bài hát của ca sĩ nổi tiếng làm nhạc nền cho video sẽ đăng công khai lên mạng. Việc làm nào sau đây đúng với quy định về quyền tác giả?
+A. Cứ dùng, vì bài hát đã có sẵn trên mạng.
+B. Dùng được, miễn là ghi tên ca sĩ ở cuối video.
+C. Dùng được, miễn là video không thu tiền người xem.
+*D. Xin phép chủ sở hữu quyền tác giả trước khi dùng.
+Lời giải: Đăng video có bài hát lên mạng là truyền đạt tác phẩm đến công chúng; làm việc này mà không được phép của chủ sở hữu quyền tác giả là vi phạm bản quyền. Việc tác phẩm có sẵn trên mạng, ghi tên ca sĩ hay không thu tiền đều không thay cho việc xin phép.
 
-Câu 10. Theo SGK, luật nào sau đây liên quan đến Công nghệ Thông tin được Quốc hội ban hành năm 2005?
-*A. Luật Giao dịch điện tử.
-B. Luật Công nghệ Thông tin.
-C. Luật An ninh mạng.
-D. Luật Hình sự.
-Lời giải: Theo SGK: Luật Giao dịch điện tử (2005), Luật Công nghệ Thông tin (2006), Luật An ninh mạng (2018), Luật Hình sự (2017).
+Câu 10. Theo SGK, đạo đức là
+*A. hệ thống các quy tắc, chuẩn mực xã hội mà con người phải tự giác thực hiện cho phù hợp với lợi ích của cộng đồng, của xã hội.
+B. hệ thống các quy định do Nhà nước ban hành và cưỡng chế mọi người thực hiện.
+C. những điều khoản ghi trong hợp đồng mua bán phần mềm.
+D. các quy định riêng của từng mạng xã hội về cách đăng bài.
+Lời giải: Đạo đức là hệ thống các quy tắc, chuẩn mực xã hội mà con người phải tự giác thực hiện cho phù hợp với lợi ích của cộng đồng, của xã hội; dư luận xã hội và giáo dục là các biện pháp điều chỉnh đạo đức. Quy định do Nhà nước ban hành và cưỡng chế thực hiện là pháp luật.
 
 Câu 11. Theo SGK, hành vi vi phạm quyền tài sản hay quyền nhân thân của tác giả đều là
 A. hành vi không bị pháp luật điều chỉnh.
@@ -99,19 +99,19 @@ B. Sao lưu bài thuyết trình do chính mình soạn sang thẻ nhớ.
 D. Ghi chép lại nội dung bài giảng của thầy cô vào vở.
 Lời giải: Việc sao chép lậu dữ liệu hay phần mềm (không được phép của chủ sở hữu quyền tác giả) sẽ bị phạt. Sao chép khi tác giả cho phép hoặc sao lưu tài liệu của chính mình không vi phạm.
 
-Câu 15. Theo SGK, Nghị định số 131/2013/NĐ-CP quy định về
-*A. những hành vi vi phạm quyền tác giả (bản quyền).
-B. chống thư rác.
-C. quản lí, cung cấp và sử dụng dịch vụ Internet.
-D. Bộ Quy tắc ứng xử trên mạng xã hội.
-Lời giải: Nghị định số 131/2013/NĐ-CP quy định những hành vi vi phạm bản quyền như truyền đạt tác phẩm đến công chúng, sao chép tác phẩm mà không được phép, cố ý làm vô hiệu các biện pháp kĩ thuật bảo vệ quyền tác giả.
+Câu 15. Theo SGK, ngay cả trong trường hợp việc đưa tin lên mạng không vi phạm pháp luật thì người đưa tin vẫn phải
+*A. cân nhắc hậu quả của tin đó, nhất là khía cạnh đạo đức.
+B. xin giấy phép của cơ quan nhà nước trước khi đăng.
+C. ghi rõ họ tên và địa chỉ nhà dưới mỗi bài đăng.
+D. đăng vào ban đêm để ít người đọc được.
+Lời giải: Ngay cả khi việc đưa tin không vi phạm pháp luật thì cũng phải cân nhắc hậu quả, nhất là khía cạnh đạo đức: một tin vô hại với người này có thể mang lại tai hoạ cho một người khác.
 
-Câu 16. Theo Điều 101 khoản 1 của Nghị định 15/2020/NĐ-CP, hành vi nào sau đây trên mạng xã hội bị xử phạt?
+Câu 16. Hành vi nào sau đây trên mạng xã hội bị pháp luật xử phạt?
 A. Chia sẻ đường dẫn đến một bài báo khoa học chính thống.
 B. Chia sẻ ảnh chụp chuyến dã ngoại của lớp khi cả lớp đồng ý.
 C. Chia sẻ thông báo tuyển sinh do nhà trường công bố.
 *D. Cung cấp, chia sẻ đường dẫn đến thông tin trên mạng có nội dung bị cấm.
-Lời giải: Điều 101 khoản 1 Nghị định 15/2020/NĐ-CP xử phạt cả hành vi cung cấp, chia sẻ đường dẫn đến thông tin trên mạng có nội dung bị cấm. Các việc còn lại không vi phạm.
+Lời giải: Pháp luật xử phạt cả hành vi cung cấp, chia sẻ đường dẫn đến thông tin trên mạng có nội dung bị cấm (SGK nêu ở Điều 101 khoản 1 Nghị định 15/2020/NĐ-CP; từ 01/7/2026 điều này được thay bằng quy định trong Nghị định 174/2026/NĐ-CP). Các việc còn lại không vi phạm.
 
 Câu 17. Một người sưu tầm các video âm nhạc trên Internet, không có thoả thuận gì với tác giả hay ca sĩ biểu diễn, chép vào thẻ nhớ USB rồi bán với giá rất rẻ. Theo SGK, ai đã vi phạm bản quyền?
 *A. Người bán thẻ nhớ USB chứa các video đó.
@@ -134,12 +134,12 @@ C. Bình đúng, vì phần mềm lậu do người khác bẻ khoá chứ khôn
 *D. Bình sai, vì sử dụng phần mềm lậu vẫn là vi phạm bản quyền dù người dùng chưa biết quy định.
 Lời giải: Sử dụng phần mềm lậu, không mua quyền sử dụng đối với phần mềm phải trả tiền là vi phạm bản quyền. Việc không biết quy định không làm hành vi đó hết là vi phạm; mỗi người có trách nhiệm tìm hiểu và tuân thủ pháp luật.
 
-Câu 20. Trong đợt dịch Covid–19, một người đăng tin sai về hành trình đi lại của một bệnh nhân, khiến cả một khu dân cư hoang mang. Theo SGK, người này đã vi phạm quy định nào?
-A. Nghị định 90/2008/NĐ-CP.
-*B. Điều 8 khoản 1 của Luật An ninh mạng.
-C. Nghị định 131/2013/NĐ-CP.
-D. Quyết định 874/QĐ-BTTTT.
-Lời giải: Điều 8 khoản 1 Luật an ninh mạng cấm sử dụng không gian mạng để đưa thông tin sai sự thật gây hoang mang trong Nhân dân. Nghị định 90/2008/NĐ-CP về chống thư rác, Nghị định 131/2013/NĐ-CP về vi phạm quyền tác giả, Quyết định 874/QĐ-BTTTT ban hành Bộ Quy tắc ứng xử trên mạng xã hội.
+Câu 20. Trong đợt dịch Covid–19, một người đăng tin sai về hành trình đi lại của một bệnh nhân, khiến cả một khu dân cư hoang mang. Theo SGK, hành vi của người này là
+A. chỉ vi phạm đạo đức, vì người đăng không cố ý.
+*B. vi phạm pháp luật: dùng không gian mạng đưa thông tin sai sự thật gây hoang mang trong Nhân dân.
+C. vi phạm bản quyền đối với thông tin của bệnh nhân.
+D. gửi thư rác, tin nhắn rác.
+Lời giải: Pháp luật về an ninh mạng cấm sử dụng không gian mạng để đưa thông tin sai sự thật gây hoang mang trong Nhân dân; trong tình huống SGK, người đăng tin đã bị xử phạt. Đây không phải việc quảng cáo hay sao chép tác phẩm.
 
 Câu 21. Bạn Tú lấy ảnh và số điện thoại của một bạn cùng lớp đăng lên mạng xã hội kèm lời chê bai, khi chưa được bạn đó đồng ý. Theo SGK, hành vi của Tú là
 A. hành vi bình thường vì bức ảnh đó do chính Tú tự chụp.
@@ -179,10 +179,10 @@ Lời giải: a), b), c) Đúng theo SGK. d) Về bản chất, quảng cáo b�
 
 Câu 2. Bạn Ngân tìm hiểu các quy định của pháp luật về đưa tin lên mạng.
 a) Cung cấp, chia sẻ thông tin miêu tả tỉ mỉ hành động chém, giết, tai nạn, kinh dị, rùng rợn là hành vi bị xử phạt. (Đ)
-b) Luật công nghệ thông tin cấm cung cấp, truyền đưa thông tin số nhằm tiết lộ bí mật nhà nước, bí mật quân sự. (Đ)
+b) Tiết lộ bí mật nhà nước, bí mật quân sự trên mạng là hành vi bị pháp luật nghiêm cấm. (Đ)
 c) Một tin là sự thật thì luôn được phép đưa lên mạng xã hội. (S)
 d) Cung cấp, chia sẻ hình ảnh bản đồ Việt Nam thể hiện không đúng chủ quyền quốc gia là hành vi bị xử phạt. (Đ)
-Lời giải: a) Đúng theo Điều 101 khoản 1 Nghị định 15/2020/NĐ-CP. b) Đúng theo Điều 12 khoản 2 Luật công nghệ thông tin. c) Tin thật vẫn có thể bị cấm đưa lên mạng, ví dụ tiết lộ bí mật nhà nước hoặc công bố thông tin cá nhân của người khác khi không được phép; dù không vi phạm pháp luật vẫn phải cân nhắc hậu quả về đạo đức. d) Đúng theo Điều 101 khoản 1 Nghị định 15/2020/NĐ-CP.
+Lời giải: a) Đúng: đây là hành vi bị xử phạt (SGK nêu ở Điều 101 khoản 1 Nghị định 15/2020/NĐ-CP; từ 01/7/2026 quy định trong Nghị định 174/2026/NĐ-CP). b) Đúng: SGK nêu trong các mục đích bị cấm của Luật Công nghệ thông tin; các luật mới hiện hành vẫn nghiêm cấm. c) Tin thật vẫn có thể bị cấm đưa lên mạng, ví dụ tiết lộ bí mật nhà nước hoặc công bố thông tin cá nhân của người khác khi không được phép. d) Đúng: đây là hành vi bị xử phạt (cùng quy định như ý a).
 
 Câu 3. Bạn Vy vẽ một bức tranh và đăng lên trang cá nhân.
 a) Vy có quyền đặt tên cho bức tranh và đứng tên thật hoặc bút danh trên bức tranh. (Đ)

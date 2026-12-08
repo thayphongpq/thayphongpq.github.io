@@ -43,12 +43,12 @@ C. Spyware.
 D. Rootkit.
 Lời giải: Sâu Melissa (1999) có cơ chế lừa để lây rất hiệu quả, đã từng gây thiệt hại hơn 1 tỉ đô la. Code Red xuất hiện năm 2001; spyware và rootkit là các dạng trojan, không phải tên một con sâu.
 
-Câu 7. Trên Windows 10, cách nhanh để mở Windows Defender là
+Câu 7. Trên Windows 11, muốn mở ứng dụng Windows Security để dùng Microsoft Defender thì có thể
 A. nháy đúp vào biểu tượng Thùng rác (Recycle Bin) trên màn hình.
 B. nhấn tổ hợp phím Ctrl + C rồi nhấn phím Enter.
 C. mở phần mềm soạn thảo văn bản rồi chọn lệnh Save.
-*D. gõ “Defender” vào hộp tìm kiếm ở thanh trạng thái, nhấn Enter.
-Lời giải: Có thể từ nút Start chọn Settings, hoặc dùng cách nhanh hơn là gõ chữ “Defender” vào hộp tìm kiếm nằm ở thanh trạng thái và nhấn Enter.
+*D. chọn Start → Settings → Privacy & security → Windows Security.
+Lời giải: Trên Windows 11, từ nút Start chọn Settings → Privacy & security → Windows Security để mở ứng dụng Windows Security (SGK hướng dẫn trên Windows 10: Start → Settings, mục Update & Security). Các thao tác còn lại không mở được Defender.
 
 Câu 8. Theo SGK, trên mạng xã hội em chỉ nên kết bạn với
 A. bất kì ai gửi lời mời kết bạn.
@@ -113,12 +113,12 @@ B. Tốc độ kết nối Internet hiện tại của máy tính.
 D. Dung lượng còn trống của các ổ đĩa trong máy.
 Lời giải: Current threats (thông báo các nguy cơ) thống kê những nguy cơ tìm thấy trong thời gian gần nhất khi các tệp được quét kiểm tra.
 
-Câu 17. Vì sao Windows Defender vẫn bảo vệ máy tính dùng Windows 10 ngay cả khi người dùng không mở nó ra?
-A. Vì Windows Defender chặn mọi kết nối Internet của máy.
+Câu 17. Vì sao Microsoft Defender (SGK gọi là Windows Defender) vẫn bảo vệ máy tính dùng Windows ngay cả khi người dùng không mở nó ra?
+A. Vì Defender chặn mọi kết nối Internet của máy.
 *B. Vì nó được tích hợp sẵn trong hệ điều hành và tự động chạy ngầm.
-C. Vì Windows Defender xoá hết các tệp tải về từ mạng.
-D. Vì Windows Defender chỉ hoạt động khi máy tính đã tắt.
-Lời giải: Windows Defender được tích hợp sẵn trong Windows 10, tự động chạy ngầm để bảo vệ các máy tính dùng hệ điều hành Windows.
+C. Vì Defender xoá hết các tệp tải về từ mạng.
+D. Vì Defender chỉ hoạt động khi máy tính đã tắt.
+Lời giải: Defender được tích hợp sẵn trong Windows (Windows 10, Windows 11), tự động chạy ngầm để bảo vệ các máy tính dùng hệ điều hành Windows.
 
 Câu 18. Một số virus hay worm được phát tán rộng rãi có thể làm tê liệt một máy chủ bằng cách nào?
 A. Đổi mật khẩu quản trị của máy chủ rồi khoá máy lại.
@@ -149,11 +149,11 @@ C. Sao chép bài và đăng lại dưới tên của mình cho nhanh.
 Lời giải: Chỉ truy cập các trang web tin cậy, hãy cảnh giác với các thông tin giả; bài có tình tiết bạo lực, chưa rõ nguồn có thể là tin giả, tin phản văn hoá.
 
 Câu 22. Bạn Quân đang mở thư mục “Hoc tap” và muốn quét virus ngay thư mục này mà không cần mở cửa sổ Windows Defender. Quân làm thế nào?
-*A. Nháy nút phải chuột vào tên thư mục, chọn Scan with Windows Defender.
+*A. Nháy nút phải chuột vào tên thư mục, chọn Scan with Microsoft Defender.
 B. Nháy đúp chuột vào tên thư mục để mở thư mục đó ra.
 C. Kéo thả thư mục vào Thùng rác rồi khôi phục lại.
 D. Đổi tên thư mục rồi khởi động lại máy tính.
-Lời giải: Nếu đang làm việc ở thư mục mà muốn quét thư mục đó thì không cần truy cập vào Defender: nháy nút phải chuột vào tên thư mục, chọn Scan with Windows Defender.
+Lời giải: Nếu đang làm việc ở thư mục mà muốn quét thư mục đó thì không cần truy cập vào Defender: nháy nút phải chuột vào tên thư mục, chọn Scan with Microsoft Defender (trên Windows 11 có thể phải chọn Show more options trước; SGK ghi Scan with Windows Defender).
 
 Câu 23. Bạn Dũng nhận được tin nhắn: “Chúc mừng bạn trúng thưởng một chiếc điện thoại, hãy chuyển 500 nghìn đồng phí vận chuyển để nhận quà”. Cách xử lí đúng là
 A. chuyển tiền ngay để không bị mất phần thưởng giá trị.
@@ -162,7 +162,7 @@ B. gửi mã OTP ngân hàng theo yêu cầu để nhận quà nhanh hơn.
 D. chia sẻ tin nhắn cho bạn bè để mọi người cùng nhận thưởng.
 Lời giải: Nhiều người lợi dụng mạng để lừa đảo, chiếm đoạt tài sản; cần cảnh giác với các thông tin lừa đảo và giữ bí mật thông tin cá nhân.
 
-Câu 24. Máy tính của bạn Hoà dùng Windows 10 nhưng đã lâu không được cập nhật hệ điều hành. Điều này ảnh hưởng thế nào đến Windows Defender trên máy?
+Câu 24. Máy tính của bạn Hoà dùng Windows nhưng đã lâu không được cập nhật hệ điều hành. Điều này ảnh hưởng thế nào đến Windows Defender trên máy?
 A. Windows Defender sẽ quét nhanh hơn vì có ít mẫu virus.
 *B. Defender không được cập nhật mẫu virus mới, khó phát hiện virus mới.
 C. Windows Defender sẽ tự động bị xoá khỏi máy tính.
@@ -184,12 +184,12 @@ c) Giống như virus, worm phải gắn vào một phần mềm khác mới lâ
 d) Keylogger là một loại spyware ngầm ghi hoạt động của bàn phím và chuột để tìm hiểu người sử dụng máy làm gì. (Đ)
 Lời giải: a) và b) Đúng theo SGK. c) Khác với virus, worm là một phần mềm hoàn chỉnh, không cần gắn vào phần mềm khác. d) Đúng theo SGK; keylogger là một dạng trojan.
 
-Câu 3. Bạn Tú mở Scan options của Windows Defender để chọn kiểu quét virus.
+Câu 3. Bạn Tú mở Scan options của Microsoft Defender (SGK gọi là Windows Defender) để chọn kiểu quét virus.
 a) Quick scan quét các thư mục có nguy cơ cao. (Đ)
 b) Full scan quét tất cả các ổ đĩa và có thể mất hơn một giờ. (Đ)
 c) Muốn chỉ quét một thư mục, Tú chọn Custom scan; khi đó Defender sẽ yêu cầu chỉ ra thư mục cần quét. (Đ)
-d) Liên kết Threat history dùng để chọn kiểu quét. (S)
-Lời giải: a), b), c) Đúng theo SGK. d) Threat history là lịch sử quét; muốn chọn kiểu quét thì vào Scan options.
+d) Mục Protection history (lịch sử bảo vệ) dùng để chọn kiểu quét. (S)
+Lời giải: a), b), c) Đúng theo SGK. d) Protection history (SGK ghi Threat history) là lịch sử các nguy cơ đã phát hiện, xử lí; muốn chọn kiểu quét thì vào Scan options.
 
 Câu 4. Bạn Long hay dùng máy tính chung và thường chép tài liệu từ USB của các bạn.
 a) Long cần thận trọng khi chép các tệp chương trình hay dữ liệu từ USB, thẻ nhớ của người khác vào máy, nên kiểm tra bằng phần mềm phòng chống virus trước khi mở. (Đ)

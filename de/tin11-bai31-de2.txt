@@ -11,9 +11,9 @@ Lời giải: Mục tiêu của bài: tạo được đoạn phim hoạt hình t
 Câu 2. Đang ghi âm lời thoại trong hộp thoại Record Narration, bạn Minh đã đọc xong toàn bộ lời thoại và muốn dừng hẳn việc ghi âm. Minh chọn lệnh nào?
 *A. Lệnh kết thúc ghi âm.
 B. Lệnh tạm dừng ghi âm.
-C. Lệnh Apply.
+C. Lệnh Subtitles.
 D. Lệnh Export Video.
-Lời giải: Sau khi ghi âm xong, nháy chọn lệnh kết thúc; khi đó đoạn ghi âm vừa thực hiện được lưu lại. Lệnh tạm dừng chỉ dừng tạm thời để sau đó ghi tiếp; Apply dùng trong hộp thoại Subtitles; Export Video dùng để xuất bản phim.
+Lời giải: Sau khi ghi âm xong, nháy chọn lệnh kết thúc; khi đó đoạn ghi âm vừa thực hiện được lưu lại. Lệnh tạm dừng chỉ dừng tạm thời để sau đó ghi tiếp; Subtitles mở hộp thoại tạo phụ đề; Export Video dùng để xuất bản phim.
 
 Câu 3. Phần mềm làm phim được SGK Tin học 11 dùng để hướng dẫn thực hành tạo phim hoạt hình là
 A. GIMP.
@@ -43,7 +43,7 @@ C. Chọn hiệu ứng chuyển cảnh.
 *D. Chuẩn bị các tư liệu cần thiết theo kịch bản.
 Lời giải: Em hãy: 1) suy nghĩ về ý tưởng cho đoạn phim; 2) xây dựng kịch bản theo bảng như mẫu; 3) chuẩn bị các tư liệu cần thiết theo kịch bản.
 
-Câu 7. Khi tạo phim bằng Video Wizard, ở bước chọn âm thanh, nhạc nền, lựa chọn Use Theme Music có nghĩa là gì?
+Câu 7. Khi tạo phim bằng trình tạo phim theo mẫu (Video Maker Wizard), ở bước chọn âm thanh, nhạc nền, lựa chọn Use Theme Music có nghĩa là gì?
 A. Không sử dụng nhạc nền.
 *B. Sử dụng nhạc nền đi kèm mẫu.
 C. Tải nhạc nền của em từ máy tính.
@@ -64,12 +64,12 @@ B. Thư mục lưu đoạn phim.
 D. Số nhân vật xuất hiện trong phim.
 Lời giải: Theo SGK, dung lượng đoạn phim ước tính phụ thuộc độ dài phim và định dạng tệp phim.
 
-Câu 10. Vì sao trước khi ghi âm, SGK hướng dẫn chọn At the end of sequence trong hộp thoại Record Narration?
+Câu 10. Trước khi ghi âm, SGK hướng dẫn chọn lựa chọn đầu tiên trong mục cách dừng ghi âm (Stop recording) của hộp thoại Record Narration. Lựa chọn đó có tác dụng gì?
 A. Để phần mềm tự động tạo phụ đề.
 *B. Để việc ghi âm dừng khi kết thúc đoạn phim.
 C. Để ghi đè lên nhạc nền của mẫu phim.
 D. Để xuất phim ra định dạng .mp4.
-Lời giải: Trước tiên chọn lựa chọn dừng ghi âm khi kết thúc đoạn phim (At the end of sequence).
+Lời giải: Trước tiên chọn lựa chọn dừng ghi âm khi kết thúc đoạn phim (SGK in At the end of sequence; trợ giúp VideoPad bản hiện nay ghi At the end of video).
 
 Câu 11. Một đoạn phim có nhiều lớp băng hình, lớp âm thanh, lớp chữ hay phụ đề. Theo SGK, việc căn chỉnh thời gian xuất hiện giữa các phân cảnh trên các lớp này được hỗ trợ thực hiện tại đâu?
 *A. Ngăn tiến trình.
@@ -99,12 +99,12 @@ B. Số thứ tự của phân cảnh.
 D. Số điểm ảnh của ảnh trong phân cảnh.
 Lời giải: Ở chế độ Phân cảnh, con số chỉ thời lượng dưới mỗi phân cảnh thể hiện thời gian xuất hiện trên phim của phân cảnh đó.
 
-Câu 15. Trong hộp thoại Subtitles, sau khi đã tạo xong các phụ đề khớp với các phân cảnh, em chọn lệnh nào để đóng hộp thoại và lưu lại các phụ đề vừa tạo?
-A. Close.
-B. Create.
-C. Add.
-*D. Apply.
-Lời giải: Chọn Add để bổ sung từng phụ đề; sau khi tạo xong, chọn Apply để đóng hộp thoại và lưu lại các phụ đề vừa tạo.
+Câu 15. Bạn Hoa đã có sẵn một tệp phụ đề dạng .srt cho đoạn phim. Trong hộp thoại Subtitles của VideoPad, Hoa dùng nút nào để đưa tệp phụ đề đó vào phim?
+A. Delete.
+B. Auto Generate.
+C. Format.
+*D. Load.
+Lời giải: Theo trợ giúp chính thức của VideoPad, nút Load nhập tệp phụ đề có sẵn (SSA, SRT, VTT). Delete xoá phụ đề đang chọn, Auto Generate tự tạo phụ đề bằng nhận dạng giọng nói, thẻ Format dùng để định dạng chữ cho phụ đề.
 
 Câu 16. Trong hộp thoại tạo phụ đề Subtitles của VideoPad, lệnh Format dùng để làm gì?
 *A. Định dạng chữ cho phụ đề.
@@ -184,11 +184,11 @@ c) Lệnh Record Narration nằm trong dải lệnh Sequence. (S)
 d) Sau khi ghi âm, trên ngăn Timeline sẽ xuất hiện đoạn ghi âm vừa thực hiện. (Đ)
 Lời giải: a), b), d) Đúng theo SGK. c) Lệnh Record Narration được chọn từ dải lệnh Home → Record.
 
-Câu 3. Bạn Hà tạo đoạn phim bằng Video Wizard theo hướng dẫn của Bài 29.
+Câu 3. Bạn Hà tạo đoạn phim bằng trình tạo phim theo mẫu (Video Maker Wizard) theo hướng dẫn của Bài 29.
 a) Ở hộp thoại Add Content, Hà nháy Add Files để chọn các ảnh, video đưa vào phim. (Đ)
 b) Đoạn phim mở đầu gọi là Outro, đoạn phim kết thúc gọi là Intro. (S)
 c) Khi biên tập đoạn mở đầu, Hà có thể gõ nội dung chữ, chọn màu chữ và phông chữ. (Đ)
-d) Phim đã tạo bằng Video Wizard thì không thể biên tập, chỉnh sửa thêm. (S)
+d) Phim đã tạo bằng trình tạo phim theo mẫu thì không thể biên tập, chỉnh sửa thêm. (S)
 Lời giải: a) Đúng theo SGK. b) Ngược lại: đoạn mở đầu là Intro, đoạn kết thúc là Outro. c) Đúng theo SGK. d) Có thể lưu dự án (.vpj) rồi mở lại để biên tập như ở Bài 30 (thay ảnh, chỉnh âm thanh, hiệu ứng chuyển cảnh, thời lượng, phụ đề).
 
 Câu 4. Ôn tập kiến thức liên quan đến phần mềm và thiết bị.

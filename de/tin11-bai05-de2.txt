@@ -105,12 +105,12 @@ C. Trong cửa sổ tuỳ chỉnh chuột của Windows.
 D. Trên vỏ cáp kết nối của thiết bị.
 Lời giải: Các thiết bị số được cung cấp kèm theo tài liệu kĩ thuật, nêu rõ các đặc tính của thiết bị, cách sử dụng và cách liên lạc với nhà sản xuất để được hỗ trợ.
 
-Câu 16. Trên điện thoại thông minh, sau khi bật bluetooth, em chọn nút nào để tìm một thiết bị bluetooth mới?
-A. “Xoá”.
-*B. “Dò”.
-C. “Chia sẻ”.
-D. “Tắt”.
-Lời giải: Để làm việc với một thiết bị mới, bật chức năng bluetooth rồi tìm thiết bị bằng cách chọn “+ Add Bluetooth or other device” (trên máy tính) hoặc “Dò” (trên điện thoại).
+Câu 16. Muốn máy tính hay điện thoại tìm thấy một chiếc loa bluetooth mới để ghép đôi, chiếc loa đó cần ở trạng thái nào?
+A. Đang tắt nguồn để tiết kiệm pin.
+*B. Đang bật và ở chế độ ghép đôi (có thể được tìm thấy).
+C. Đang được nối với điện thoại bằng cáp HDMI.
+D. Đang được sạc pin bằng cáp USB.
+Lời giải: Trước khi ghép đôi, cần bật thiết bị bluetooth và đưa nó vào chế độ ghép đôi (có thể được tìm thấy), sau đó máy tính hay điện thoại mới tìm thấy tên thiết bị để chọn. Bluetooth là kết nối không dây, không cần cáp.
 
 Câu 17. Khi kết nối máy in với máy tính qua mạng (có dây hay không dây), ngoài việc cắm nối, có thể còn phải
 *A. tuỳ chỉnh các tham số kết nối mạng.
@@ -161,12 +161,12 @@ C. Tốc độ chuột đang được đặt quá cao.
 D. Máy tính chưa ghép đôi bluetooth với loa.
 Lời giải: Một số loại máy in khi kết nối với máy tính, trước lần sử dụng đầu tiên đòi hỏi phải cài đặt trình điều khiển (driver) do hãng sản xuất máy in cung cấp.
 
-Câu 24. Bạn Hà thuận tay trái, muốn dùng nút phải của chuột làm nút ưu tiên trên máy tính Windows 10. Theo SGK, Hà làm thế nào?
-*A. Mở Settings, chọn Devices, chọn Mouse, rồi chọn Right ở mục Select your primary button.
-B. Mở Settings, chọn Devices, chọn Mouse, rồi kéo thanh Cursor speed sang phải.
+Câu 24. Bạn Hà thuận tay trái, muốn dùng nút phải của chuột làm nút ưu tiên trên máy tính Windows 11. Hà làm thế nào?
+*A. Mở Settings, chọn Bluetooth & devices, chọn Mouse, rồi chọn Right ở mục Primary mouse button.
+B. Mở Settings, chọn Bluetooth & devices, chọn Mouse, rồi kéo con trượt Mouse pointer speed sang phải.
 C. Mở File Explorer, chọn thư mục DCIM, rồi chọn Right.
-D. Mở Settings, chọn Bluetooth & other devices, rồi chọn Add Bluetooth or other device.
-Lời giải: Mở tiện ích Settings, chọn nhóm Devices rồi chọn Mouse; dưới vị trí Select your primary button chọn lại nút ưu tiên là phải (Right) thay vì trái (Left). Cursor speed dùng để chỉnh tốc độ chuột.
+D. Mở Settings, chọn Bluetooth & devices, rồi chọn Add device.
+Lời giải: Trên Windows 11, mở Settings, chọn Bluetooth & devices rồi chọn Mouse; ở mục Primary mouse button chọn lại nút ưu tiên là phải (Right) thay vì trái (Left). Mouse pointer speed dùng để chỉnh tốc độ chuột; Add device dùng để ghép đôi thiết bị mới. (SGK minh hoạ Windows 10: Devices, Select your primary button – giao diện cũ.)
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Bạn Lan nối máy ảnh số với máy tính bằng cáp USB để lấy ảnh.

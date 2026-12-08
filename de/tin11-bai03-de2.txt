@@ -191,9 +191,9 @@ c) Giấy phép cho phần mềm nguồn mở cung cấp cho người dùng các
 d) Theo quy định về bản quyền, quyền tạo bản sao, sửa đổi, nâng cấp phần mềm thuộc về bất kì ai đang dùng phần mềm. (S)
 Lời giải: a) Đúng theo SGK. b) Sai: GNU GPL 3.0 phát hành năm 2007. c) Đúng: vì quyền sử dụng phần mềm nguồn mở mâu thuẫn với quy định bản quyền nên cần giấy phép. d) Sai: theo quy định bản quyền, nếu là người đầu tư thì các tác giả giữ quyền tạo bản sao, sửa đổi, nâng cấp phần mềm, quyền chuyển giao sử dụng.
 
-Câu 4. Một trang web cho phép tải phần mềm làm việc với các tệp pdf có hai bản: Acrobat Reader và Acrobat Pro DC.
-a) Acrobat Pro DC là bản thương mại, muốn dùng thì người dùng phải mua. (Đ)
+Câu 4. Một trang web cho phép tải phần mềm làm việc với các tệp pdf có hai bản: Acrobat Reader và Acrobat Pro (SGK ghi Acrobat Pro DC – tên lúc in sách).
+a) Acrobat Pro là bản thương mại, muốn dùng thì người dùng phải mua. (Đ)
 b) Với Acrobat Reader, người dùng có thể đọc, ghi chú và in văn bản pdf. (Đ)
 c) Muốn quét một ảnh thành một bản pdf, người dùng chỉ cần dùng Acrobat Reader. (S)
-d) Acrobat Reader cho phép chuyển tệp pdf sang định dạng Word, PowerPoint, Excel không giới hạn như bản Acrobat Pro DC. (S)
-Lời giải: a) Đúng theo SGK. b) Đúng: Acrobat Reader là bản dùng miễn phí ở dạng mã máy, chỉ có thể đọc, ghi chú và in văn bản. c) Sai: quét một ảnh thành bản pdf là tính năng cao hơn, phải mua bản thương mại Acrobat Pro DC. d) Sai: chuyển định dạng cũng là tính năng của bản thương mại Acrobat Pro DC.
+d) Acrobat Reader cho phép chuyển tệp pdf sang định dạng Word, PowerPoint, Excel không giới hạn như bản Acrobat Pro. (S)
+Lời giải: a) Đúng theo SGK. b) Đúng: Acrobat Reader là bản dùng miễn phí ở dạng mã máy, chỉ có thể đọc, ghi chú và in văn bản. c) Sai: quét một ảnh thành bản pdf là tính năng cao hơn, phải mua bản thương mại Acrobat Pro. d) Sai: chuyển định dạng cũng là tính năng của bản thương mại Acrobat Pro.

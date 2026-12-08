@@ -39,7 +39,7 @@ Lời giải: Nháy chuột vào công cụ Rectangle Select Tool và vẽ một
 Câu 6. Trong hộp thoại xuất tệp gif của GIMP, em cần nháy chọn ô nào để tệp xuất ra là ảnh động?
 A. Interlace.
 *B. As animation.
-C. GIF comment.
+C. Save comment.
 D. Use disposal entered above for all frames.
 Lời giải: Trong hộp thoại xuất tệp, nháy vào ô As animation để tạo ảnh động.
 
@@ -50,7 +50,7 @@ C. Ảnh chạy ngược từ khung hình cuối về khung hình đầu.
 D. Mỗi lớp được xuất thành một tệp ảnh riêng.
 Lời giải: Nháy vào ô Loop forever nếu muốn ảnh lặp lại sau khi hiển thị một lượt từ đầu đến cuối; nếu không nháy vào ô này, ảnh chỉ chạy một lần rồi dừng.
 
-Câu 8. Trong hộp thoại xuất ảnh động của GIMP, giá trị trong ô Delay between frames where unspecified dùng để
+Câu 8. Trong hộp thoại xuất ảnh động của GIMP, giá trị trong ô Delay between frames when unspecified dùng để
 A. đặt số khung hình trung gian giữa hai lớp.
 B. đặt số lần ảnh động được lặp lại.
 C. đặt kích thước khung hình của ảnh động.
@@ -61,7 +61,7 @@ Câu 9. Để xem trước ảnh động ngay trong GIMP, em chọn lệnh nào?
 *A. Filters → Animation → Playback.
 B. File → Open as Layers.
 C. Image → Scale Image.
-D. Windows → Single-window Mode.
+D. Windows → Single-Window Mode.
 Lời giải: Có thể xem trước ảnh động bằng lệnh Filters → Animation → Playback rồi nháy nút hình tam giác để xem.
 
 Câu 10. Trong bài thực hành, trên ảnh mới kích thước 500 × 500 pixel, bạn Hùng tạo vùng chọn có Position là 235, 0 và Size là 30, 90 rồi tô màu. Nét gạch thu được nằm ở đâu trên ảnh?
@@ -71,12 +71,12 @@ B. Ở chính giữa ảnh.
 D. Ở giữa cạnh dưới, sát mép dưới của ảnh.
 Lời giải: Vùng chọn bắt đầu tại x = 235, y = 0, rộng 30, cao 90, tức nằm từ x = 235 đến 265 (quanh giữa chiều ngang 250) và từ y = 0 đến 90 (sát mép trên). Đó là nét ở vị trí 12 giờ.
 
-Câu 11. Trong hộp Layers của GIMP, để gom cụm nhiều lớp (thực hiện một thao tác cùng lúc trên các lớp đó), em làm thế nào?
-A. Nháy vào dòng Lock rồi chọn biểu tượng kênh Alpha.
+Câu 11. Trong hộp Layers của GIMP bản mới, để chọn cùng lúc nhiều lớp (thực hiện một thao tác cùng lúc trên các lớp đó, SGK gọi là gom cụm), em làm thế nào?
+A. Nháy vào hình con mắt bên cạnh từng lớp.
 B. Nháy nút phải chuột vào tên lớp rồi chọn Merge Down.
-C. Chọn lệnh Duplicate layer trên từng lớp.
-*D. Nháy vào ô hình sợi dây xích bên trái các lớp đó.
-Lời giải: Gom cụm: khi muốn thực hiện một thao tác nào đó cùng lúc trên nhiều lớp, nháy chuột vào ô vuông thứ hai (hình sợi dây xích) bên tay trái của các lớp đó.
+C. Chọn lệnh Duplicate Layers trên từng lớp.
+*D. Nhấn giữ phím Ctrl và nháy chuột vào từng lớp cần chọn.
+Lời giải: Ở GIMP bản mới, nhấn giữ Ctrl và nháy vào từng lớp để thêm (hoặc bớt) lớp đó khỏi nhóm đang chọn; nhấn giữ Shift để chọn một dải lớp liền nhau. SGK (giao diện cũ) hướng dẫn nháy ô hình sợi dây xích bên trái các lớp; ô này đã bỏ từ GIMP 3. Nháy hình con mắt là ẩn/hiện lớp, Merge Down là gộp lớp, Duplicate Layers là nhân đôi lớp.
 
 Câu 12. Theo SGK, phím tắt để chọn công cụ Fuzzy Select Tool là
 A. Shift+B.
@@ -99,7 +99,7 @@ C. Zoom.
 D. Scale.
 Lời giải: Nếu trong các ảnh đã tải có ảnh mà kích thước lớn hơn khung của hình động, khi xuất sẽ có thông báo; nháy nút Crop để cắt các lớp này cho vừa với khung hình.
 
-Câu 15. Một ảnh động có 4 lớp, từ dưới lên là: "Hình 1 (1000ms)", "Hình 2", "Hình 3 (300ms)", "Hình 4". Khi xuất, ô Delay between frames where unspecified là 500. Một lượt hiển thị ảnh động kéo dài bao lâu?
+Câu 15. Một ảnh động có 4 lớp, từ dưới lên là: "Hình 1 (1000ms)", "Hình 2", "Hình 3 (300ms)", "Hình 4". Khi xuất, ô Delay between frames when unspecified là 500. Một lượt hiển thị ảnh động kéo dài bao lâu?
 A. 1300 ms.
 *B. 2300 ms.
 C. 3300 ms.
@@ -110,8 +110,8 @@ Câu 16. Bạn Lan đã sửa xong một lớp ảnh và muốn đảm bảo l�
 A. Gộp lớp đó với lớp ngay bên dưới.
 B. Xoá lớp đó rồi mở lại tệp ảnh.
 *C. Khoá lớp đó.
-D. Gom cụm lớp đó với các lớp còn lại.
-Lời giải: Khi một lớp đã sửa xong và muốn đảm bảo không bị sửa nhầm khi sửa các lớp khác, thực hiện khoá lớp: nháy chuột vào lớp muốn khoá trong hộp thoại Layer rồi nháy chuột vào thuộc tính muốn khoá (điểm ảnh; vị trí và kích thước lớp; kênh Alpha).
+D. Chọn cùng lúc lớp đó với các lớp còn lại.
+Lời giải: Khi một lớp đã sửa xong và muốn đảm bảo không bị sửa nhầm khi sửa các lớp khác, thực hiện khoá lớp. Ở GIMP bản mới: nháy ô khoá cạnh hình con mắt của lớp rồi chọn thuộc tính muốn khoá (điểm ảnh; vị trí và kích thước lớp; ẩn/hiện; kênh Alpha). SGK (giao diện cũ) dùng các biểu tượng trên dòng Lock.
 
 Câu 17. Theo SGK, tệp ảnh động được xuất từ GIMP có phần mở rộng nào?
 A. xcf.
@@ -127,21 +127,21 @@ C. Filters → Animation → Playback.
 *D. File → Export As.
 Lời giải: Để xuất ra tệp ảnh động, chọn File → Export As, gõ tên tệp với phần mở rộng gif rồi nháy nút Export. Lệnh Save chỉ lưu tệp đang làm việc ở định dạng xcf.
 
-Câu 19. Bạn Minh đặt tên các lớp của ảnh động là "Frame 1", "Frame 2 (100ms)", "Frame 3"; khi xuất, ô Delay between frames where unspecified là 400. Khung hình nào hiện trong thời gian ngắn nhất?
+Câu 19. Bạn Minh đặt tên các lớp của ảnh động là "Frame 1", "Frame 2 (100ms)", "Frame 3"; khi xuất, ô Delay between frames when unspecified là 400. Khung hình nào hiện trong thời gian ngắn nhất?
 A. Frame 1.
 B. Frame 3.
 *C. Frame 2.
 D. Cả ba khung hình hiện trong thời gian như nhau.
 Lời giải: Frame 2 đã đặt thời gian 100 ms; Frame 1 và Frame 3 chưa đặt thời gian nên mỗi khung hiện 400 ms. Vậy Frame 2 hiện ngắn nhất.
 
-Câu 20. Một ảnh động có 6 lớp, không lớp nào được đặt thời gian riêng; khi xuất, ô Delay between frames where unspecified là 250. Một lượt hiển thị ảnh động kéo dài bao lâu?
+Câu 20. Một ảnh động có 6 lớp, không lớp nào được đặt thời gian riêng; khi xuất, ô Delay between frames when unspecified là 250. Một lượt hiển thị ảnh động kéo dài bao lâu?
 *A. 1,5 giây.
 B. 0,25 giây.
 C. 2,5 giây.
 D. 15 giây.
 Lời giải: Mỗi khung hình hiện 250 ms; 6 khung hình hiện 6 × 250 = 1500 ms = 1,5 giây.
 
-Câu 21. Bạn Nam đang vẽ hình tròn bằng các nét. Lớp Layer 1 đã có 2 nét (một nét ở giữa cạnh trên, một nét ở giữa cạnh dưới). Nam nhân đôi lớp (Duplicate layer), dùng Unified Transform Tool xoay bản sao một góc 45° rồi gộp bản sao xuống Layer 1. Layer 1 lúc này có bao nhiêu nét?
+Câu 21. Bạn Nam đang vẽ hình tròn bằng các nét. Lớp Layer 1 đã có 2 nét (một nét ở giữa cạnh trên, một nét ở giữa cạnh dưới). Nam nhân đôi lớp (Duplicate Layers), dùng Unified Transform Tool xoay bản sao một góc 45° rồi gộp bản sao xuống Layer 1. Layer 1 lúc này có bao nhiêu nét?
 A. 2.
 B. 3.
 *C. 4.
@@ -170,7 +170,7 @@ C. 25 000.
 Lời giải: Số điểm ảnh = số điểm ảnh chiều ngang × số điểm ảnh chiều dọc = 500 × 500 = 250 000.
 
 PHẦN II. Câu trắc nghiệm đúng sai
-Câu 1. Bạn Hà tạo ảnh động gồm ba lớp, từ trên xuống là: "Frame 3", "Frame 2 (800ms)", "Frame 1 (200ms)". Khi xuất, Hà nhập 1000 vào ô Delay between frames where unspecified.
+Câu 1. Bạn Hà tạo ảnh động gồm ba lớp, từ trên xuống là: "Frame 3", "Frame 2 (800ms)", "Frame 1 (200ms)". Khi xuất, Hà nhập 1000 vào ô Delay between frames when unspecified.
 a) Khung hình Frame 2 hiện trong 800 ms. (Đ)
 b) Khung hình Frame 3 hiện trong 1000 ms. (Đ)
 c) Một lượt hiển thị ảnh động kéo dài 1,5 giây. (S)
@@ -179,7 +179,7 @@ Lời giải: a) Tên lớp có cụm (800ms) nên khung hình hiện 800 ms. b)
 
 Câu 2. Bạn Lan thực hành các thao tác trên lớp ảnh trong GIMP.
 a) Để đưa nhiều ảnh vào làm các lớp, Lan có thể mở thư mục chứa ảnh, chọn các ảnh và kéo vào màn hình làm việc của GIMP. (Đ)
-b) Lệnh Duplicate layer tạo ra một bản sao của lớp, ví dụ từ Layer 1 tạo ra lớp Layer 1 copy. (Đ)
+b) Lệnh Duplicate Layers tạo ra một bản sao của lớp, ví dụ từ Layer 1 tạo ra lớp Layer 1 copy. (Đ)
 c) Lớp ảnh có một nét gạch ở giữa cạnh trên; sau khi dùng công cụ Flip với tuỳ chọn Vertical cho lớp đó, nét gạch vẫn ở giữa cạnh trên. (S)
 d) Khi dùng Unified Transform Tool, sau khi quay hình đến góc mong muốn, Lan nháy nút Transform để thực hiện. (Đ)
 Lời giải: a) Đúng theo SGK. b) Đúng theo bài thực hành (lớp ảnh mới tên Layer 1 copy). c) Flip với tuỳ chọn Vertical lật lớp theo chiều dọc: nét ở giữa cạnh trên thành nét ở giữa cạnh dưới. d) Đúng theo SGK: giữ chuột bên ngoài khung hình để quay rồi nháy vào nút Transform.

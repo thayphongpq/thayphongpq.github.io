@@ -19,7 +19,7 @@ Câu 3. Khi xuất ảnh động trong GIMP, muốn ảnh chạy lặp lại sau
 *A. Loop forever.
 B. As animation.
 C. Interlace.
-D. GIF comment.
+D. Save comment.
 Lời giải: Nháy vào ô Loop forever nếu muốn ảnh lặp lại sau khi hiển thị một lượt từ đầu đến cuối; nếu không, ảnh chỉ chạy một lần rồi dừng.
 
 Câu 4. Theo SGK, khi xuất ảnh động bằng lệnh File → Export As và gõ tên tệp với phần mở rộng gif, loại tệp trong mục Select File Type là
@@ -36,19 +36,19 @@ C. Xem trước ảnh động.
 D. Đặt thời gian xuất hiện cho lớp đó.
 Lời giải: Khi một lớp đã sửa xong và muốn đảm bảo không bị sửa nhầm khi sửa các lớp khác, em thực hiện khoá lớp.
 
-Câu 6. Bạn Nam muốn di chuyển cùng lúc ba lớp ảnh. Theo SGK, thao tác nào trên các lớp giúp Nam thực hiện một thao tác cùng lúc trên nhiều lớp?
-A. Khoá lớp.
-B. Gộp lớp.
-*C. Gom cụm.
-D. Nhân đôi lớp.
-Lời giải: Gom cụm: khi muốn thực hiện một thao tác nào đó cùng lúc trên nhiều lớp, nháy chuột vào ô vuông thứ hai (hình sợi dây xích) bên tay trái của các lớp muốn cùng thực hiện.
+Câu 6. Bạn Nam muốn di chuyển cùng lúc ba lớp ảnh trong GIMP bản mới. Nam làm thế nào?
+A. Nháy chuột vào tên lớp trên cùng rồi chọn Merge Down.
+B. Nháy chuột vào hình con mắt của ba lớp đó.
+*C. Nhấn giữ Ctrl và nháy vào từng lớp để chọn cả ba lớp, rồi di chuyển.
+D. Nháy nút phải chuột vào từng lớp và chọn Add Alpha Channel.
+Lời giải: GIMP bản mới cho chọn nhiều lớp cùng lúc (Ctrl + nháy từng lớp, hoặc Shift + nháy để chọn một dải) rồi di chuyển, biến đổi chúng cùng nhau – SGK gọi thao tác này là gom cụm (giao diện cũ dùng ô hình sợi dây xích, đã bỏ từ GIMP 3). Merge Down gộp một lớp với lớp ngay bên dưới (không phải chọn cả ba lớp); nháy hình con mắt là ẩn/hiện lớp; Add Alpha Channel thêm kênh alpha.
 
-Câu 7. Theo SGK, ba thuộc tính có thể khoá của một lớp ảnh trong GIMP là
+Câu 7. Ba thuộc tính khoá của một lớp ảnh được SGK nêu (GIMP bản mới vẫn có, kèm thêm khoá ẩn/hiện lớp) là
 A. điểm ảnh; kênh Alpha; độ phân giải.
 B. màu nổi; màu nền; kênh Alpha.
 C. vị trí; độ phân giải; điểm ảnh.
 *D. điểm ảnh; vị trí và kích thước lớp; kênh Alpha.
-Lời giải: Dòng Lock có ba thuộc tính khoá: điểm ảnh, vị trí và kích thước lớp, kênh Alpha.
+Lời giải: SGK nêu ba thuộc tính khoá: điểm ảnh, vị trí và kích thước lớp, kênh Alpha. Ở GIMP bản mới, nháy ô khoá cạnh hình con mắt của lớp sẽ thấy Lock pixels, Lock position and size, Lock visibility (khoá ẩn/hiện, SGK không nêu) và Lock alpha channel.
 
 Câu 8. Theo SGK, phím tắt để chọn công cụ Unified Transform Tool là
 A. Shift+R.
@@ -85,14 +85,14 @@ C. Khung hình trung gian đầu tiên.
 *D. Lớp nền.
 Lời giải: Trong hiệu ứng Blend, lớp dưới cùng là lớp nền, hình ảnh được chuyển dần dần từ lớp 2 lên lớp trên cùng.
 
-Câu 13. Một ảnh động có hai lớp, từ dưới lên là "Frame 1 (1000ms)" và "Frame 2". Khi xuất, ô Delay between frames where unspecified là 300. Khung hình Frame 2 hiện trong bao lâu?
+Câu 13. Một ảnh động có hai lớp, từ dưới lên là "Frame 1 (1000ms)" và "Frame 2". Khi xuất, ô Delay between frames when unspecified là 300. Khung hình Frame 2 hiện trong bao lâu?
 *A. 300 ms.
 B. 1000 ms.
 C. 1300 ms.
 D. 0 ms.
-Lời giải: Frame 2 chưa được đặt thời gian nên dùng giá trị trong ô Delay between frames where unspecified là 300 ms.
+Lời giải: Frame 2 chưa được đặt thời gian nên dùng giá trị trong ô Delay between frames when unspecified là 300 ms.
 
-Câu 14. Một ảnh động có 5 lớp, từ dưới lên là: "Cảnh 1 (400ms)", "Cảnh 2 (400ms)", "Cảnh 3", "Cảnh 4", "Cảnh 5 (1200ms)". Khi xuất, ô Delay between frames where unspecified là 600. Một lượt hiển thị ảnh động kéo dài bao lâu?
+Câu 14. Một ảnh động có 5 lớp, từ dưới lên là: "Cảnh 1 (400ms)", "Cảnh 2 (400ms)", "Cảnh 3", "Cảnh 4", "Cảnh 5 (1200ms)". Khi xuất, ô Delay between frames when unspecified là 600. Một lượt hiển thị ảnh động kéo dài bao lâu?
 A. 2000 ms.
 *B. 3200 ms.
 C. 3000 ms.
@@ -108,7 +108,7 @@ Lời giải: Các khung hình hiện lần lượt theo thứ tự từ dưới
 
 Câu 16. Bạn An tạo nhiều lớp ảnh rồi xuất ra tệp gif, nhưng khi mở tệp chỉ thấy một hình đứng yên. Theo SGK, nguyên nhân hợp lí nhất là gì?
 A. An chưa nháy chọn ô Loop forever.
-B. Ô Delay between frames where unspecified để giá trị 500.
+B. Ô Delay between frames when unspecified để giá trị 500.
 *C. An chưa nháy chọn ô As animation khi xuất.
 D. An chưa khoá các lớp ảnh.
 Lời giải: Phải nháy vào ô As animation để tạo ảnh động. Nếu chỉ thiếu ô lặp lại thì ảnh vẫn chạy một lượt rồi dừng, không đứng yên ngay từ đầu.
@@ -170,16 +170,16 @@ D. 400 × 300 inch.
 Lời giải: Kích thước in = số điểm ảnh ÷ độ phân giải: 400 ÷ 100 = 4 inch và 300 ÷ 100 = 3 inch.
 
 PHẦN II. Câu trắc nghiệm đúng sai
-Câu 1. Bạn Tú tạo ảnh động gồm 4 lớp, từ dưới lên là: "Hình 1 (500ms)", "Hình 2", "Hình 3 (1500ms)", "Hình 4". Khi xuất, Tú nhập 1000 vào ô Delay between frames where unspecified.
+Câu 1. Bạn Tú tạo ảnh động gồm 4 lớp, từ dưới lên là: "Hình 1 (500ms)", "Hình 2", "Hình 3 (1500ms)", "Hình 4". Khi xuất, Tú nhập 1000 vào ô Delay between frames when unspecified.
 a) Hình 2 và Hình 4, mỗi hình hiện trong 1000 ms. (Đ)
 b) Một lượt hiển thị ảnh động kéo dài 4 giây. (Đ)
 c) Hình 1 hiện trong 500 ms. (Đ)
-d) Nếu đổi giá trị ô Delay between frames where unspecified thành 2000 thì Hình 3 hiện trong 2000 ms. (S)
+d) Nếu đổi giá trị ô Delay between frames when unspecified thành 2000 thì Hình 3 hiện trong 2000 ms. (S)
 Lời giải: a) Hai hình chưa đặt thời gian nên dùng giá trị 1000 ms. b) 500 + 1000 + 1500 + 1000 = 4000 ms = 4 giây. c) Tên lớp có cụm (500ms). d) Hình 3 đã đặt thời gian riêng 1500 ms nên không đổi; giá trị Delay chỉ dùng cho khung hình chưa được đặt thời gian.
 
 Câu 2. Bạn Lan thực hành vẽ hình tròn bằng 8 nét trong GIMP.
 a) Chọn ô Rounded corners và đặt Radius trong tuỳ chọn của Rectangle Select Tool giúp vùng chọn được bo tròn góc. (Đ)
-b) Sau khi vẽ nét đầu tiên, Lan chọn Duplicate layer để tạo bản sao Layer 1 copy. (Đ)
+b) Sau khi vẽ nét đầu tiên, Lan chọn Duplicate Layers để tạo bản sao Layer 1 copy. (Đ)
 c) Nét gạch đầu tiên được vẽ ngay trên lớp nền màu trắng, không cần tạo lớp mới. (S)
 d) Khi xoay bằng Unified Transform Tool, Lan giữ chuột bên ngoài khung hình để quay rồi nháy vào nút Transform. (Đ)
 Lời giải: a) Đúng theo SGK (Rounded corners, Radius 30). b) Đúng theo SGK. c) Sau khi tô trắng lớp nền, SGK tạo lớp mới (New Layer) tên Layer 1 rồi mới vẽ nét gạch trên Layer 1. d) Đúng theo SGK.

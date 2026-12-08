@@ -55,7 +55,7 @@ A. xoá tệp hoặc thư mục đang chọn.
 B. sao chép tệp hoặc thư mục sang nơi khác.
 *C. đổi tên tệp hoặc thư mục đang chọn.
 D. tạo một thư mục mới.
-Lời giải: Rename là lệnh đổi tên. Xoá là Delete, sao chép là Copy (Copy to), tạo thư mục mới là New folder.
+Lời giải: Rename là lệnh đổi tên. Xoá là Delete, sao chép là Copy (rồi Paste ở nơi mới), tạo thư mục mới trên Windows 11 là New > Folder.
 
 Câu 9. Đường ghi (track) trên đĩa cứng là
 A. các tia chia mặt đĩa thành các hình quạt bằng nhau.
@@ -99,12 +99,12 @@ B. tệp được nén lại bằng tiện ích zip.
 D. người dùng tạo một tệp mới mà chưa đặt tên.
 Lời giải: Một liên cung mất liên kết với tệp tạo thành các đoạn dữ liệu “mồ côi”, có trên đĩa nhưng không được khai thác. Tiện ích kiểm tra đĩa (Check disk) khử lỗi này.
 
-Câu 15. Theo SGK, trên điện thoại Android, để xem các ứng dụng đã cài và xoá ứng dụng không cần thiết, em mở Cài đặt rồi chọn mục nào?
-*A. Quản lý ứng dụng.
+Câu 15. Trên điện thoại Android, để xem các ứng dụng đã cài và gỡ ứng dụng không cần thiết, em mở Cài đặt rồi chọn mục nào?
+*A. Ứng dụng – Apps (một số máy ghi là Quản lý ứng dụng).
 B. Tăng tốc game.
 C. Chia đôi màn hình.
 D. Tài khoản và đồng bộ.
-Lời giải: Truy cập tiện ích quản lí ứng dụng: chạm Cài đặt trên màn hình chính, rồi chọn Quản lý ứng dụng để xem các ứng dụng được tải và cài trên máy, xoá ứng dụng không cần thiết.
+Lời giải: Mở Cài đặt (Settings), chọn mục Ứng dụng (Apps), xem tất cả ứng dụng, chạm vào ứng dụng rồi gỡ cài đặt (Uninstall). Tên mục tuỳ hãng máy; máy Android trong hình của SGK ghi là Quản lý ứng dụng.
 
 Câu 16. Vì sao khi tệp bị phân mảnh thì thời gian đọc, ghi tệp tăng lên nhiều lần?
 A. Vì tệp bị phân mảnh luôn có dung lượng lớn gấp nhiều lần.
@@ -130,7 +130,7 @@ Lời giải: Số cung là 5 × 8 = 40 cung.
 Câu 19. Ổ đĩa cứng HDD của máy tính nhà An đã dùng lâu, việc sao chép, xoá tệp diễn ra thường xuyên nên nhiều tệp bị ghi rải rác trên các đường ghi khác nhau, máy mở tệp ngày càng chậm. An nên dùng tiện ích nào?
 A. Bộ gõ bàn phím Unikey.
 B. Tiện ích nén dữ liệu zip.
-*C. Tiện ích Optimize trong cửa sổ Properties của ổ đĩa.
+*C. Tiện ích tối ưu hoá, hợp mảnh ổ đĩa (Optimize).
 D. Lệnh Move to Trash trên Ubuntu.
 Lời giải: Tệp bị ghi rải rác trên các đường ghi là tệp bị phân mảnh. Tiện ích tối ưu hoá (Optimize) sắp xếp lại để các liên cung của tệp được ghi liên tục, giảm di chuyển đầu từ, tăng tốc độ truy cập đĩa.
 
@@ -141,12 +141,12 @@ C. Sharing.
 D. Customize.
 Lời giải: Nút Check (mục Error checking) để kiểm tra và khắc phục lỗi đĩa: khử các lỗi tệp, loại các cung hỏng (bad sector) khỏi danh sách sử dụng. Optimize dùng để tối ưu hoá, hợp mảnh.
 
-Câu 21. Trong File Explorer, Lan muốn chuyển thư mục “Bai tap” từ ổ C sang ổ D, sau đó ở ổ C không còn thư mục này nữa. Lan dùng lệnh nào?
-*A. Move to.
-B. Copy to.
-C. Rename.
-D. Delete.
-Lời giải: Move to di chuyển thư mục sang nơi mới (chỗ cũ không còn). Copy to tạo thêm một bản ở nơi mới, bản cũ vẫn còn; Rename đổi tên; Delete xoá.
+Câu 21. Trong File Explorer, Lan muốn chuyển thư mục “Bai tap” từ ổ C sang ổ D, sau đó ở ổ C không còn thư mục này nữa. Lan làm thế nào?
+*A. Chọn thư mục, dùng lệnh Cut, mở ổ D rồi dùng lệnh Paste.
+B. Chọn thư mục, dùng lệnh Copy, mở ổ D rồi dùng lệnh Paste.
+C. Chọn thư mục rồi dùng lệnh Rename.
+D. Chọn thư mục rồi dùng lệnh Delete.
+Lời giải: Cut rồi Paste ở nơi mới là di chuyển: thư mục sang ổ D, ở chỗ cũ không còn. Copy rồi Paste tạo thêm một bản ở nơi mới, bản cũ vẫn còn; Rename đổi tên; Delete xoá.
 
 Câu 22. Nháy đúp chuột vào biểu tượng của một tệp dữ liệu (ví dụ tệp văn bản) thì điều gì xảy ra?
 A. Tệp bị xoá vào Thùng rác.
@@ -174,8 +174,8 @@ Câu 1. Bạn Minh thực hành quản lí tệp và thư mục trên Windows b�
 a) Nháy chuột (nháy đúp chuột) vào biểu tượng thư mục trong File Explorer để xem các tệp và thư mục con bên trong. (Đ)
 b) Lệnh Delete dùng để xoá thư mục đang chọn. (Đ)
 c) File Explorer là tiện ích quản lí tệp của hệ điều hành Ubuntu. (S)
-d) Lệnh Copy to chuyển thư mục sang nơi mới và xoá thư mục ở chỗ cũ. (S)
-Lời giải: a) Đúng theo SGK. b) Delete là lệnh xoá trong nhóm Organize. c) File Explorer là tiện ích của Windows. d) Copy to tạo thêm một bản ở nơi mới, thư mục ở chỗ cũ vẫn còn; chuyển đi là Move to.
+d) Dùng lệnh Copy rồi Paste ở nơi mới thì thư mục ở chỗ cũ bị xoá đi. (S)
+Lời giải: a) Đúng theo SGK. b) Delete là lệnh xoá (có trong bảng chọn khi nháy nút phải chuột). c) File Explorer là tiện ích của Windows. d) Copy rồi Paste tạo thêm một bản ở nơi mới, thư mục ở chỗ cũ vẫn còn; muốn chuyển đi thì dùng Cut rồi Paste.
 
 Câu 2. Tìm hiểu cách tổ chức ghi dữ liệu trên đĩa cứng (HDD).
 a) Đĩa cứng là loại đĩa kim loại phủ vật liệu từ tính, dữ liệu được đọc, ghi bởi các đầu từ. (Đ)

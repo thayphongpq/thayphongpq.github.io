@@ -127,7 +127,7 @@ B. Là phần mềm phục vụ một nhu cầu cụ thể của người dùng.
 D. Là giao diện để người dùng ra lệnh cho máy tính.
 Lời giải: Phần cứng là thiết bị xử lí thông tin; hệ điều hành là môi trường trung gian giúp phần mềm ứng dụng khai thác phần cứng.
 
-Câu 19. Bạn An cắm một con chuột mới vào máy tính cài Windows 10. Máy tự nhận ra chuột và An dùng được ngay mà không phải tự cài chương trình điều khiển. Tính năng nào của hệ điều hành đã giúp An?
+Câu 19. Bạn An cắm một con chuột mới vào máy tính cài Windows 11. Máy tự nhận ra chuột và An dùng được ngay mà không phải tự cài chương trình điều khiển. Tính năng nào của hệ điều hành đã giúp An?
 A. Đa nhiệm.
 B. Kéo thả.
 C. Giao diện dòng lệnh.

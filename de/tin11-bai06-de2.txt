@@ -50,7 +50,7 @@ C. Mật khẩu tài khoản.
 D. Ngày sinh.
 Lời giải: Trong hộp thoại chia sẻ, nhập địa chỉ thư điện tử của các thành viên trong nhóm. Không bao giờ hỏi hay nhập mật khẩu tài khoản của người khác.
 
-Câu 8. Trong hộp thoại chia sẻ của Google Drive, tích chọn ô “Thông báo cho những người này” có tác dụng gì?
+Câu 8. Trong hộp thoại chia sẻ của Google Drive, tích chọn ô “Thông báo cho mọi người” (SGK ghi “Thông báo cho những người này”) có tác dụng gì?
 A. Cho phép những người được chia sẻ đổi tên tệp.
 B. Tự động xoá tệp sau khi chia sẻ.
 C. Chuyển quyền chủ sở hữu cho người được chia sẻ.

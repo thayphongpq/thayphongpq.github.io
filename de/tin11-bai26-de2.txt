@@ -102,8 +102,8 @@ Lời giải: Ellipse Select Tool tạo vùng chọn hình tròn hoặc hình el
 Câu 15. Em muốn lưu các giá trị Brightness, Contrast vừa đặt để lần sau dùng lại cho ảnh khác. Em làm thế nào?
 A. Nhấn phím Enter để GIMP tự lưu các giá trị.
 *B. Nháy chuột vào nút + bên phải ô Presets, đặt tên rồi nháy OK.
-C. Chọn File → Export và đặt tên cho các giá trị.
-D. Chọn Windows → Single-window Mode rồi nháy OK.
+C. Chọn File → Export As và đặt tên cho các giá trị.
+D. Chọn Windows → Single-Window Mode rồi nháy OK.
 Lời giải: Nháy chuột vào nút + bên phải ô Presets, hộp thoại xuất hiện để đặt tên cho cách thiết đặt và nháy OK để lưu. Lần sau chỉ cần chọn tên đã nhập ở ô Presets.
 
 Câu 16. Bạn Nam đã tạo vùng chọn chứa bầu trời và muốn bầu trời có màu xanh lam đậm hơn. Trong Color Balance, Nam nên
@@ -143,9 +143,9 @@ Lời giải: G là green – xanh lục. R là red – đỏ, M là magenta –
 
 Câu 21. Bạn Minh chỉnh màu ảnh chưa xong, muốn lưu tệp đang làm việc (giữ đủ các lớp) để hôm sau chỉnh tiếp. Minh dùng lệnh nào và tệp có định dạng gì?
 *A. Lệnh Save, định dạng xcf.
-B. Lệnh File → Export, định dạng jpg.
+B. Lệnh File → Export As, định dạng jpg.
 C. Lệnh Image → Scale Image, định dạng png.
-D. Lệnh Windows → Single-window Mode, định dạng bmp.
+D. Lệnh Windows → Single-Window Mode, định dạng bmp.
 Lời giải: Theo Bài 25, lệnh Save trong GIMP lưu tệp đang làm việc ở định dạng xcf; tệp xcf lưu được nhiều lớp, độ trong suốt và nhiều thông tin khác của cùng một dự án.
 
 Câu 22. Đang chỉnh trong hộp thoại Hue-Saturation, Lan muốn tạm xem lại hình gốc để so sánh nhưng không muốn mất các giá trị đã nhập. Lan làm gì?

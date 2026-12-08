@@ -36,7 +36,7 @@ B. một đoạn âm thanh làm nhạc nền.
 D. một dòng phụ đề.
 Lời giải: Ở chế độ Phân cảnh, mỗi phân cảnh có thể là một ảnh hoặc một video clip; âm thanh nhạc nền nằm ở lớp âm thanh riêng.
 
-Câu 6. Theo SGK, tính năng tạo phim theo các mẫu có sẵn, được chọn tại màn hình khởi động của VideoPad, có đặc điểm nào?
+Câu 6. Theo SGK, trình tạo phim theo các mẫu có sẵn của VideoPad (bản hiện nay tên là Video Maker Wizard) có đặc điểm nào?
 *A. Hỗ trợ tạo phim đơn giản và nhanh nhất.
 B. Chỉ tạo được phim không có nhạc nền.
 C. Chỉ đưa được video clip vào phim, không đưa được ảnh.

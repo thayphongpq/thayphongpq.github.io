@@ -24,9 +24,9 @@ Lời giải: Có thể thay đổi thứ tự lớp bằng cách kéo thả lê
 
 Câu 4. Các công cụ vẽ trong GIMP được cung cấp trong bảng chọn nào?
 A. Image → Scale Image.
-B. File → Export.
+B. File → Export As.
 *C. Tools → Paint Tools.
-D. Windows → Single-window Mode.
+D. Windows → Single-Window Mode.
 Lời giải: Các công cụ vẽ trong GIMP được cung cấp trong bảng chọn Tools → Paint Tools; cũng có thể nháy chuột vào biểu tượng tương ứng trong hộp công cụ.
 
 Câu 5. Theo SGK, công cụ vẽ nào sau đây thuộc nhóm tẩy?
@@ -34,14 +34,14 @@ Câu 5. Theo SGK, công cụ vẽ nào sau đây thuộc nhóm tẩy?
 B. Bucket Fill.
 C. Clone.
 D. Gradient.
-Lời giải: Công cụ vẽ gồm ba nhóm: vẽ thêm (Paint Brush, Bucket Fill, Gradient), tẩy (Eraser) và vẽ bằng vùng chọn (Clone, Healing).
+Lời giải: Công cụ vẽ gồm ba nhóm: vẽ thêm (Paintbrush, Bucket Fill, Gradient), tẩy (Eraser) và vẽ bằng vùng chọn (Clone, Heal). SGK ghi tên cũ là Paint Brush và Healing.
 
 Câu 6. Công cụ vẽ nào của GIMP có chức năng tô màu vùng chọn (tô một màu, không chuyển sắc)?
-A. Paint Brush.
-B. Healing.
+A. Paintbrush.
+B. Heal.
 *C. Bucket Fill.
 D. Color Picker.
-Lời giải: Bucket Fill dùng để tô màu vùng chọn; mặc định dùng màu nổi và tô cả vùng chọn. Paint Brush vẽ thêm theo nét cọ, Healing sao chép vùng chọn, Color Picker lấy màu từ một điểm ảnh.
+Lời giải: Bucket Fill dùng để tô màu vùng chọn bằng một màu (mặc định là màu nổi). Paintbrush vẽ thêm theo nét cọ, Heal sao chép vùng chọn, Color Picker lấy màu từ một điểm ảnh.
 
 Câu 7. Theo SGK, công cụ Clone có chức năng gì?
 A. Tô màu chuyển sắc cho vùng chọn.
@@ -81,8 +81,8 @@ Lời giải: Có thể sử dụng công cụ Color Picker (hình ống hút) �
 Câu 12. Để thêm kênh alpha vào một lớp ảnh trong GIMP, em thực hiện thao tác nào?
 *A. Nháy nút phải chuột vào lớp và chọn Add Alpha Channel.
 B. Chọn lệnh Edit → Clear.
-C. Nháy nút phải chuột vào lớp và chọn Duplicate layer.
-D. Chọn lệnh File → Export.
+C. Nháy nút phải chuột vào lớp và chọn Duplicate Layers.
+D. Chọn lệnh File → Export As.
 Lời giải: Nháy nút phải chuột vào lớp và chọn Add Alpha Channel để thêm kênh alpha; chọn Remove Alpha Channel để xoá kênh alpha.
 
 Câu 13. Trong hộp Layer của GIMP, mục Opacity thể hiện điều gì của lớp ảnh?
@@ -99,14 +99,14 @@ C. Bị tô màu chuyển sắc.
 *D. Trở nên trong suốt, hiển thị bởi lưới ô vuông xám – đen và nhìn thấy được lớp bên dưới.
 Lời giải: Nếu lớp có kênh alpha thì điểm ảnh bị xoá trở nên trong suốt, hiển thị bởi lưới ô vuông xám – đen; ta nhìn thấy hình ảnh ở lớp dưới tại vị trí được xoá.
 
-Câu 15. Điểm khác nhau giữa công cụ Healing và công cụ Clone là gì?
-*A. Healing kết hợp giữa điểm ảnh ở vùng chọn và điểm ảnh cần vẽ, còn Clone sao chép chính xác vùng chọn.
-B. Healing chỉ dùng để tô màu chuyển sắc, còn Clone dùng để xoá điểm ảnh.
-C. Healing sao chép chính xác vùng chọn, còn Clone kết hợp điểm ảnh ở vùng chọn với điểm ảnh cần vẽ.
-D. Healing chỉ dùng được trên lớp dưới cùng, còn Clone dùng được trên mọi lớp.
-Lời giải: Theo Bảng 27.1, Clone vẽ bằng cách sao chép chính xác một vùng chọn; Healing tương tự Clone nhưng kết hợp giữa điểm ảnh ở vùng chọn và điểm ảnh cần vẽ (chỉnh sửa).
+Câu 15. Điểm khác nhau giữa công cụ Heal (SGK gọi là Healing) và công cụ Clone là gì?
+*A. Heal kết hợp giữa điểm ảnh ở vùng chọn và điểm ảnh cần vẽ, còn Clone sao chép chính xác vùng chọn.
+B. Heal chỉ dùng để tô màu chuyển sắc, còn Clone dùng để xoá điểm ảnh.
+C. Heal sao chép chính xác vùng chọn, còn Clone kết hợp điểm ảnh ở vùng chọn với điểm ảnh cần vẽ.
+D. Heal chỉ dùng được trên lớp dưới cùng, còn Clone dùng được trên mọi lớp.
+Lời giải: Theo Bảng 27.1, Clone vẽ bằng cách sao chép chính xác một vùng chọn; Heal tương tự Clone nhưng kết hợp giữa điểm ảnh ở vùng chọn và điểm ảnh cần vẽ (chỉnh sửa).
 
-Câu 16. Khi dùng công cụ Healing để xoá hình dây điện trên nền trời, em chọn vùng nguồn (nơi lấy điểm ảnh để sao chép) bằng cách nào?
+Câu 16. Khi dùng công cụ Heal để xoá hình dây điện trên nền trời, em chọn vùng nguồn (nơi lấy điểm ảnh để sao chép) bằng cách nào?
 A. Nhấn tổ hợp phím Shift+R rồi kéo thả chuột.
 *B. Đưa con trỏ chuột lên vùng trời màu xanh, nhấn giữ phím Ctrl và nháy chuột.
 C. Nhấn phím Esc rồi nháy đúp chuột vào vùng trời.
@@ -120,12 +120,12 @@ C. Từ màu đen sang màu trắng, không phụ thuộc màu đang chọn.
 D. Chỉ tô một màu nổi cho cả vùng chọn.
 Lời giải: Gradient mặc định chuyển từ màu nổi sang màu nền, tuy nhiên có thể thay đổi trong hộp tuỳ chọn.
 
-Câu 18. Cần xoá một vạch đen nằm trên nền trời xanh, sát ngay lá cây. Vì sao SGK khuyên dùng công cụ Clone thay cho Healing ở chỗ này?
-A. Vì Healing không dùng được trên ảnh có bầu trời.
+Câu 18. Cần xoá một vạch đen nằm trên nền trời xanh, sát ngay lá cây. Vì sao SGK khuyên dùng công cụ Clone thay cho Heal ở chỗ này?
+A. Vì Heal không dùng được trên ảnh có bầu trời.
 B. Vì Clone tự động nhận ra lá cây và bỏ qua.
-*C. Vì Healing kết hợp với mẫu tại điểm vẽ nên gây lem màu do ảnh hưởng của phần lá cây.
+*C. Vì Heal kết hợp với mẫu tại điểm vẽ nên gây lem màu do ảnh hưởng của phần lá cây.
 D. Vì Clone xoá điểm ảnh thành trong suốt.
-Lời giải: Healing kết hợp với mẫu tại điểm vẽ nên ở điểm giao với lá cây sẽ tạo ra hiện tượng lem màu, viền bị nhoè. Clone sao chép chính xác nên nền trời xanh hoàn toàn; ở sát lá cây cần giảm độ lớn của cọ.
+Lời giải: Heal kết hợp với mẫu tại điểm vẽ nên ở điểm giao với lá cây sẽ tạo ra hiện tượng lem màu, viền bị nhoè. Clone sao chép chính xác nên nền trời xanh hoàn toàn; ở sát lá cây cần giảm độ lớn của cọ.
 
 Câu 19. Hộp Layer của một tệp ảnh có ba lớp, liệt kê từ trên xuống: Chu (có hình con mắt bên cạnh), Hoa (không có hình con mắt), Goc (có hình con mắt). Những lớp nào đang được hiển thị?
 A. Chỉ có lớp Hoa.
@@ -134,12 +134,12 @@ C. Chỉ có lớp Chu.
 *D. Lớp Chu và lớp Goc.
 Lời giải: Có hình con mắt bên cạnh tên lớp thì lớp được hiển thị, không có thì lớp bị ẩn. Vậy Chu và Goc được hiển thị, Hoa bị ẩn.
 
-Câu 20. Khi thay nền trời trong ảnh cánh đồng hoa, vì sao SGK hướng dẫn nháy nút phải chuột vào lớp ảnh và chọn Duplicate layer, rồi sửa trên bản sao phong_canh?
+Câu 20. Khi thay nền trời trong ảnh cánh đồng hoa, vì sao SGK hướng dẫn nháy nút phải chuột vào lớp ảnh và chọn Duplicate Layers, rồi sửa trên bản sao phong_canh?
 *A. Để sửa trên bản sao mà không ảnh hưởng đến ảnh gốc.
 B. Để tăng độ phân giải của ảnh.
 C. Để xuất ảnh ra định dạng jpg.
 D. Để xoá kênh alpha của ảnh gốc.
-Lời giải: Duplicate layer tạo một bản sao của lớp; sửa trên bản sao phong_canh để không ảnh hưởng đến ảnh gốc.
+Lời giải: Duplicate Layers tạo một bản sao của lớp; sửa trên bản sao phong_canh để không ảnh hưởng đến ảnh gốc.
 
 Câu 21. Một tệp ảnh có ba lớp, theo thứ tự từ dưới lên: lớp 1 là cánh đồng (phủ kín cả khung ảnh), lớp 2 là một con trâu, lớp 3 là một cánh diều. Lớp 2 và lớp 3 có kênh alpha, phần ngoài hình con trâu và cánh diều là trong suốt; Opacity của cả ba lớp đều là 100 và cả ba lớp đều hiển thị. Em nhìn thấy gì?
 A. Chỉ thấy cánh diều.
@@ -178,11 +178,11 @@ d) Tệp tin xcf của GIMP có thể lưu trữ nhiều lớp của cùng một
 Lời giải: a) Đúng theo SGK. b) SGK nêu khái niệm lớp ảnh tương tự như trong Inkscape: mỗi lớp chứa một số đối tượng, thứ tự và độ trong suốt của các lớp ảnh hưởng đến hình ảnh tổng thể. c) Một tệp ảnh có thể có nhiều lớp (ví dụ ảnh gốc, phong_canh, bau_troi). d) Đúng theo Bài 25: tệp xcf lưu được nhiều lớp, độ trong suốt,...
 
 Câu 2. Bạn Hà sửa một ảnh có hình dây điện vắt ngang bầu trời và một vạch đen nằm sát lá cây.
-a) Để xoá dây điện, Hà chọn công cụ Healing, dùng cọ đầu tròn, độ lớn 300 như hướng dẫn của SGK. (Đ)
+a) Để xoá dây điện, Hà chọn công cụ Heal, dùng cọ đầu tròn, độ lớn 300 như hướng dẫn của SGK. (Đ)
 b) Ở phần ảnh sát lá cây, Hà nên tăng độ lớn của cọ để xoá nhanh hơn. (S)
-c) Các công cụ Clone và Healing thường dùng để sửa nhược điểm trên ảnh hay lấp đầy một vùng ảnh đã cắt. (Đ)
-d) Theo SGK, Clone thuộc nhóm công cụ vẽ thêm giống như Paint Brush. (S)
-Lời giải: a) Đúng theo hướng dẫn Nhiệm vụ 1. b) Với phần ảnh sát lá cây cần giảm độ lớn của cọ (10) để không ảnh hưởng đến phần lá cây. c) Đúng theo SGK. d) Clone và Healing thuộc nhóm vẽ bằng vùng chọn; nhóm vẽ thêm gồm Paint Brush, Bucket Fill, Gradient.
+c) Các công cụ Clone và Heal thường dùng để sửa nhược điểm trên ảnh hay lấp đầy một vùng ảnh đã cắt. (Đ)
+d) Theo SGK, Clone thuộc nhóm công cụ vẽ thêm giống như Paintbrush. (S)
+Lời giải: a) Đúng theo hướng dẫn Nhiệm vụ 1. b) Với phần ảnh sát lá cây cần giảm độ lớn của cọ (10) để không ảnh hưởng đến phần lá cây. c) Đúng theo SGK. d) Clone và Heal thuộc nhóm vẽ bằng vùng chọn; nhóm vẽ thêm gồm Paintbrush, Bucket Fill, Gradient.
 
 Câu 3. Bạn Long thay nền trời xám trong ảnh cánh đồng hoa bằng một lớp màu chuyển xanh lam.
 a) Khi chọn phần bầu trời, để đơn giản có thể chọn cả phần cây phía trên. (Đ)
@@ -192,8 +192,8 @@ d) Lớp bau_troi được tạo bằng cách nháy nút phải chuột vào l�
 Lời giải: a) Đúng theo lưu ý của SGK (nên phóng to ảnh, để đơn giản nên cắt cả phần cây phía trên). b) Đúng theo SGK. c) Phải nháy chuột vào điểm sát phía trên cùng của ảnh, kéo thả theo phương thẳng đứng xuống dưới thì màu mới chuyển từ trên xuống. d) Đúng theo SGK.
 
 Câu 4. Bạn Nam dùng các công cụ vẽ của GIMP để vẽ thêm chi tiết cho ảnh.
-a) Paint Brush dùng để vẽ thêm cho lớp đang chọn; kiểu cọ vẽ được chọn trong hộp thoại Brushes. (Đ)
+a) Paintbrush dùng để vẽ thêm cho lớp đang chọn; kiểu cọ vẽ được chọn trong hộp thoại Brushes. (Đ)
 b) Với công cụ Bucket Fill, có thể thay đổi cách tô trong mục Fill Type. (Đ)
 c) Để chọn màu nổi, Nam nháy chuột vào ô màu nổi, trong hộp thoại chọn màu chọn dải màu trước rồi nháy chuột vào màu muốn chọn. (Đ)
 d) Công cụ Bucket Fill mặc định tô vùng chọn bằng màu nền. (S)
-Lời giải: a) Đúng theo Bảng 27.1. b) Đúng theo Bảng 27.1 (có thể thay đổi trong mục Fill Type). c) Đúng theo SGK. d) Bucket Fill mặc định dùng màu nổi và tô màu cả vùng chọn.
+Lời giải: a) Đúng theo Bảng 27.1. b) Đúng theo Bảng 27.1 (có thể thay đổi trong mục Fill Type). c) Đúng theo SGK. d) Theo SGK, Bucket Fill mặc định dùng màu nổi (FG color fill), không phải màu nền.

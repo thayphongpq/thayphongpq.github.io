@@ -106,12 +106,12 @@ C. Để giảm dung lượng của tệp phim khi xuất bản.
 D. Để không phải chọn nhạc nền cho phim.
 Lời giải: Nhiệm vụ 1 yêu cầu xây dựng ý tưởng, kịch bản phim, xác định thứ tự các phân đoạn để chuẩn bị tư liệu phù hợp và sắp xếp chúng đúng trình tự khi đưa vào phim.
 
-Câu 16. Theo SGK, lệnh tạo phim theo các mẫu có sẵn của VideoPad được chọn ở đâu?
-A. Trong hộp thoại xuất bản video.
-B. Trong ngăn xem trước.
-*C. Tại màn hình khởi động của VideoPad.
-D. Trong hộp chọn nhạc nền.
-Lời giải: Bước 2: chọn lệnh tạo phim theo mẫu (SGK gọi là Video Wizard) tại màn hình khởi động của VideoPad.
+Câu 16. Trình tạo phim theo các mẫu có sẵn của VideoPad (SGK gọi là Video Wizard), ở bản VideoPad hiện nay có tên là
+A. Export Wizard.
+B. Record Narration.
+*C. Video Maker Wizard.
+D. Speech to Text.
+Lời giải: Theo trợ giúp chính thức của VideoPad bản hiện nay, trình tạo phim theo mẫu có tên Video Maker Wizard, mở bằng nút Video Maker trên thanh công cụ hoặc Menu → Tools → Video Maker Wizard... Export Wizard là trình xuất phim, Record Narration dùng để ghi âm lời thuyết minh, Speech to Text chuyển lời nói thành chữ.
 
 Câu 17. Sau khi hoàn thành các bước tạo phim theo mẫu, phần mềm hiện ra giao diện chính. Theo SGK, em có thể xem lại đoạn phim của mình ở
 *A. ngăn xem trước.

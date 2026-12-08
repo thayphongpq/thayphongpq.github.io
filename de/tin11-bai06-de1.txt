@@ -187,7 +187,7 @@ Lời giải: a) Quyền chỉ xem cho phép xem. b) Quyền chỉ xem không ch
 Câu 3. Nam chia sẻ tệp “Kế hoạch Nhóm.docx” trên Google Drive cho các bạn trong nhóm.
 a) Đầu tiên, Nam nháy nút phải chuột vào tệp trên ổ đĩa trực tuyến rồi chọn Chia sẻ. (Đ)
 b) Trong hộp thoại chia sẻ, Nam nhập địa chỉ thư điện tử của các thành viên trong nhóm. (Đ)
-c) Muốn các bạn đều nhận được thư điện tử thông báo, Nam phải bỏ tích ô “Thông báo cho những người này”. (S)
+c) Muốn các bạn đều nhận được thư điện tử thông báo, Nam phải bỏ tích ô “Thông báo cho mọi người”. (S)
 d) Sau khi gửi, Nam có thể kiểm tra thông tin chia sẻ của tệp tại khu vực hiển thị thông tin chi tiết của tệp, thư mục đang được chọn. (Đ)
 Lời giải: a) Đúng Bước 1 của Nhiệm vụ 2. b) Đúng theo hướng dẫn. c) Phải tích chọn ô thông báo để các thành viên đều nhận được thư điện tử thông báo. d) Đúng Bước 3 của Nhiệm vụ 2.
 

@@ -78,12 +78,12 @@ C. Xoá trắng.
 D. Đăng ký.
 Lời giải: Nháy chuột vào nút Học trực tuyến để xem bài giảng.
 
-Câu 12. Khi nháy chuột vào biểu tượng loa lần thứ hai (ngay sau lần thứ nhất), Google Translate sẽ
-A. dừng đọc và xoá bản dịch.
-B. đọc nhanh gấp đôi lần thứ nhất.
-C. chuyển sang chế độ ghi âm.
-*D. đọc chậm hơn lần thứ nhất.
-Lời giải: Nháy chuột vào biểu tượng loa lần thứ nhất, máy đọc tốc độ bình thường; nháy lần thứ hai thì máy đọc chậm hơn.
+Câu 12. Trên Google Dịch bản dành cho máy tính hiện nay, muốn chọn tốc độ máy đọc bản dịch (Bình thường, Chậm, Chậm hơn) thì em làm thế nào?
+A. Nháy biểu tượng micro rồi đọc thật chậm.
+B. Nhấn tổ hợp phím Ctrl + V trong khung ngôn ngữ đích.
+C. Nháy nút Tài liệu rồi chọn một tệp âm thanh.
+*D. Nháy biểu tượng Cài đặt ở góc trên bên phải rồi chọn tốc độ.
+Lời giải: Theo trợ giúp của Google Dịch (kiểm tra 08/12/2026), muốn đổi tốc độ đọc thì nháy Cài đặt ở góc trên bên phải và chọn Bình thường, Chậm hoặc Chậm hơn; nháy biểu tượng loa để nghe. (SGK in năm 2022 mô tả cách cũ: nháy loa lần thứ hai thì máy đọc chậm hơn.)
 
 Câu 13. Khi học tiếng Anh, em nháy biểu tượng micro rồi tự đọc một câu tiếng Anh để Google Translate nhận câu đó thành chữ. Cách dùng này giúp em luyện chủ yếu kĩ năng nào?
 A. Kĩ năng viết.

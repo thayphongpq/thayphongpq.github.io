@@ -78,7 +78,7 @@ C. Có các nút tăng/giảm âm lượng.
 *D. Có hệ điều hành và chạy được các ứng dụng.
 Lời giải: Điện thoại di động thường cũng gọi điện, nhắn tin, có danh bạ và nút âm lượng. Điểm khác là điện thoại thông minh có hệ điều hành và có thể chạy được các ứng dụng.
 
-Câu 12. Trên hầu hết các điện thoại dùng hệ điều hành Android không có nút Home vật lí, nút Quay lại (Back) thường là
+Câu 12. Theo SGK, trên hầu hết các điện thoại dùng hệ điều hành Android không có nút Home vật lí, nút Quay lại (Back) thường là
 *A. nút ảo trên thanh điều hướng ở dưới màn hình cảm ứng.
 B. nút vật lí ở mặt sau của máy.
 C. một biểu tượng trên thanh trạng thái ở trên cùng màn hình.

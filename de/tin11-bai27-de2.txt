@@ -15,14 +15,14 @@ B. Thời điểm tạo ra các lớp.
 D. Độ dài tên tệp ảnh.
 Lời giải: Mỗi lớp ảnh chứa một số đối tượng của ảnh để có thể xử lí riêng. Thứ tự sắp xếp của các lớp quyết định ảnh sản phẩm.
 
-Câu 3. Theo SGK, công cụ Paint Brush có chức năng gì?
+Câu 3. Theo SGK, công cụ Paintbrush có chức năng gì?
 A. Xoá điểm ảnh trên lớp đang chọn.
 *B. Vẽ thêm cho lớp đang chọn.
 C. Sao chép chính xác một vùng chọn.
 D. Lấy màu từ một điểm ảnh.
-Lời giải: Paint Brush dùng để vẽ thêm cho lớp đang chọn; kiểu cọ vẽ được chọn trong hộp thoại Brushes bên phải màn hình.
+Lời giải: Paintbrush dùng để vẽ thêm cho lớp đang chọn; kiểu cọ vẽ được chọn trong hộp thoại Brushes bên phải màn hình.
 
-Câu 4. Khi dùng công cụ vẽ Paint Brush, em chọn kiểu cọ vẽ trong hộp thoại nào?
+Câu 4. Khi dùng công cụ vẽ Paintbrush, em chọn kiểu cọ vẽ trong hộp thoại nào?
 A. Layer.
 B. Channels.
 C. Export Image.
@@ -37,11 +37,11 @@ D. Phóng to, thu nhỏ ảnh.
 Lời giải: Gradient dùng để tô màu chuyển sắc vùng chọn; mặc định chuyển từ màu nổi sang màu nền.
 
 Câu 6. Theo SGK, công cụ nào sau đây thuộc nhóm vẽ bằng vùng chọn?
-*A. Healing.
-B. Paint Brush.
+*A. Heal.
+B. Paintbrush.
 C. Eraser.
 D. Gradient.
-Lời giải: Công cụ vẽ gồm ba nhóm: vẽ thêm (Paint Brush, Bucket Fill, Gradient), tẩy (Eraser) và vẽ bằng vùng chọn (Clone, Healing).
+Lời giải: Công cụ vẽ gồm ba nhóm: vẽ thêm (Paintbrush, Bucket Fill, Gradient), tẩy (Eraser) và vẽ bằng vùng chọn (Clone, Heal). SGK ghi tên cũ là Paint Brush và Healing.
 
 Câu 7. Trong GIMP, màu nổi (Foreground) là
 A. màu được coi là màu của giấy vẽ.
@@ -60,16 +60,16 @@ Lời giải: Khi lớp ảnh có kênh alpha, trên lớp có thể có những
 Câu 9. Muốn xoá kênh alpha của một lớp ảnh, em nháy nút phải chuột vào lớp và chọn lệnh nào?
 *A. Remove Alpha Channel.
 B. Add Alpha Channel.
-C. Duplicate layer.
+C. Duplicate Layers.
 D. New Layer.
 Lời giải: Nháy nút phải chuột vào lớp, chọn Add Alpha Channel để thêm kênh alpha, chọn Remove Alpha Channel để xoá kênh alpha.
 
-Câu 10. Theo SGK, các công cụ Clone và Healing thường được dùng để làm gì?
+Câu 10. Theo SGK, các công cụ Clone và Heal thường được dùng để làm gì?
 A. Thay đổi kích thước và độ phân giải của ảnh.
 B. Xoay ảnh cho thẳng.
 *C. Sửa nhược điểm trên ảnh hay lấp đầy một vùng ảnh đã cắt.
 D. Xuất ảnh ra định dạng jpg.
-Lời giải: Các công cụ Clone và Healing thường dùng để sửa nhược điểm trên ảnh hay lấp đầy một vùng ảnh đã cắt.
+Lời giải: Các công cụ Clone và Heal thường dùng để sửa nhược điểm trên ảnh hay lấp đầy một vùng ảnh đã cắt.
 
 Câu 11. Trong GIMP, phần trong suốt của một lớp ảnh được hiển thị như thế nào?
 A. Bằng màu trắng.
@@ -99,19 +99,19 @@ C. Lớp được chuyển lên trên cùng.
 D. Lớp được thêm kênh alpha.
 Lời giải: Có hay không hình con mắt bên cạnh tên lớp cho biết lớp được hiển thị hay ẩn; mất hình con mắt thì lớp bị ẩn, vẫn còn trong tệp và có thể hiển thị lại.
 
-Câu 15. Khi xoá dây điện bằng công cụ Healing, sau khi đã chọn vùng nguồn trên nền trời, em nhấn giữ và di chuyển chuột vào vùng dây điện. Kết quả là gì?
+Câu 15. Khi xoá dây điện bằng công cụ Heal, sau khi đã chọn vùng nguồn trên nền trời, em nhấn giữ và di chuyển chuột vào vùng dây điện. Kết quả là gì?
 A. Vùng dây điện được tô bằng màu nổi.
 B. Vùng dây điện trở nên trong suốt.
 C. Vùng nguồn bị xoá đi.
 *D. Điểm ảnh ở vùng nguồn được sao chép vào vùng chỉnh sửa, làm mất hình dây điện.
 Lời giải: Nhấn giữ và di chuyển chuột vào vùng dây điện để sao chép điểm ảnh ở vùng nguồn vào vùng chỉnh sửa, xoá hình dây điện.
 
-Câu 16. Khi xoá một vết mụn trên vùng da đồng màu, dùng Healing thường cho kết quả tự nhiên hơn. Vì sao?
-A. Vì Healing tự động tăng độ phân giải của ảnh.
-B. Vì Healing xoá điểm ảnh thành trong suốt.
-*C. Vì Healing kết hợp điểm ảnh ở vùng chọn với điểm ảnh cần vẽ nên chỗ sửa hoà vào xung quanh.
-D. Vì Healing sao chép chính xác từng điểm ảnh của vùng nguồn.
-Lời giải: Healing tương tự Clone nhưng kết hợp giữa điểm ảnh ở vùng chọn và điểm ảnh cần vẽ (chỉnh sửa), nên chỗ sửa hoà với vùng da xung quanh. Sao chép chính xác là đặc điểm của Clone.
+Câu 16. Khi xoá một vết mụn trên vùng da đồng màu, dùng Heal thường cho kết quả tự nhiên hơn. Vì sao?
+A. Vì Heal tự động tăng độ phân giải của ảnh.
+B. Vì Heal xoá điểm ảnh thành trong suốt.
+*C. Vì Heal kết hợp điểm ảnh ở vùng chọn với điểm ảnh cần vẽ nên chỗ sửa hoà vào xung quanh.
+D. Vì Heal sao chép chính xác từng điểm ảnh của vùng nguồn.
+Lời giải: Heal tương tự Clone nhưng kết hợp giữa điểm ảnh ở vùng chọn và điểm ảnh cần vẽ (chỉnh sửa), nên chỗ sửa hoà với vùng da xung quanh. Sao chép chính xác là đặc điểm của Clone.
 
 Câu 17. Khi thay nền trời trong ảnh cánh đồng hoa, vì sao phải chọn Add Alpha Channel cho lớp phong_canh trước khi xoá phần bầu trời bằng Edit → Clear?
 *A. Để phần bầu trời bị xoá trở thành trong suốt, nhìn thấy được lớp bên dưới.
@@ -139,7 +139,7 @@ A. Xanh lam.
 B. Chuyển sắc từ đỏ sang xanh lam.
 *C. Đỏ.
 D. Trong suốt.
-Lời giải: Bucket Fill mặc định dùng màu nổi và tô màu cả vùng chọn, nên vùng chọn có màu đỏ (255, 0, 0).
+Lời giải: Bucket Fill mặc định tô bằng màu nổi, nên phần được tô có màu đỏ (255, 0, 0). (Ở GIMP bản mới, mục Affected Area mặc định là Fill similar colors – tô vùng có màu gần giống chỗ nháy chuột; muốn tô kín cả vùng chọn thì chọn Fill whole selection. Màu tô vẫn là màu nổi.)
 
 Câu 21. Bạn Thu mở một ảnh chỉ có một lớp, lớp này không có kênh alpha. Màu nổi là trắng (255, 255, 255), màu nền là đen (0, 0, 0). Thu dùng công cụ Eraser xoá một vùng trên lớp đó. Vùng bị xoá sẽ
 A. trở nên trong suốt.
@@ -178,11 +178,11 @@ d) Chọn một lớp trong hộp Layer để xử lí riêng thì có thể ch�
 Lời giải: a) Đúng theo SGK. b) Đúng (Hình 27.2 chú thích Opacity là độ trong suốt của lớp). c) Có thể thay đổi thứ tự lớp bằng cách kéo thả lên trên hoặc xuống dưới. d) Đúng theo SGK.
 
 Câu 2. Bạn Lan muốn xoá các vết mụn trên một ảnh chân dung.
-a) Lan nên dùng Duplicate layer để tạo bản sao rồi sửa trên bản sao, giữ nguyên ảnh gốc. (Đ)
-b) Ở sát mép tóc (vùng khác màu hẳn với da), dùng Clone với cọ nhỏ sẽ ít bị lem màu hơn Healing. (Đ)
+a) Lan nên dùng Duplicate Layers để tạo bản sao rồi sửa trên bản sao, giữ nguyên ảnh gốc. (Đ)
+b) Ở sát mép tóc (vùng khác màu hẳn với da), dùng Clone với cọ nhỏ sẽ ít bị lem màu hơn Heal. (Đ)
 c) Để chọn vùng nguồn khi dùng Clone, Lan nhấn tổ hợp phím Shift+C. (S)
 d) Công cụ Eraser xoá vết mụn bằng cách sao chép vùng da bên cạnh vào chỗ mụn. (S)
-Lời giải: a) Đúng (như cách làm với lớp phong_canh trong SGK). b) Đúng: Healing kết hợp với mẫu tại điểm vẽ nên dễ lem màu ở chỗ giao với vùng khác màu; Clone sao chép chính xác. c) Chọn vùng nguồn bằng cách nhấn giữ phím Ctrl và nháy chuột; Shift+C là phím chọn công cụ cắt ảnh Crop (Bài 25). d) Eraser chỉ xoá điểm ảnh; sao chép vùng bên cạnh là việc của Clone, Healing.
+Lời giải: a) Đúng (như cách làm với lớp phong_canh trong SGK). b) Đúng: Heal kết hợp với mẫu tại điểm vẽ nên dễ lem màu ở chỗ giao với vùng khác màu; Clone sao chép chính xác. c) Chọn vùng nguồn bằng cách nhấn giữ phím Ctrl và nháy chuột; Shift+C là phím chọn công cụ cắt ảnh Crop (Bài 25). d) Eraser chỉ xoá điểm ảnh; sao chép vùng bên cạnh là việc của Clone, Heal.
 
 Câu 3. Tìm hiểu kênh alpha và thiết lập màu sắc trong GIMP.
 a) Ngoài ba kênh màu R, G, B, giá trị màu sắc của điểm ảnh còn có kênh alpha. (Đ)

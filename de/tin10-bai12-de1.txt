@@ -195,5 +195,5 @@ Câu 4. Bạn Minh muốn thiết kế logo cho câu lạc bộ bóng đá của
 a) Trước tiên Minh cần có phần mềm thiết kế đồ hoạ cài trên máy tính. (Đ)
 b) Adobe Illustrator là phần mềm tạo, chỉnh sửa hình vectơ. (Đ)
 c) Sau khi tải tệp cài đặt Inkscape về máy, Minh dùng được ngay mà không cần cài đặt. (S)
-d) Khi tải Inkscape, Minh cần chọn phiên bản tương ứng với hệ điều hành đang sử dụng (Windows 32/64 bits, MacOS,...). (Đ)
-Lời giải: a) Đúng theo SGK. b) Adobe Illustrator, CorelDRAW, Inkscape là các phần mềm tạo, chỉnh sửa hình vectơ. c) Sau khi tải xong phải cài đặt theo hướng dẫn. d) Đúng theo SGK.
+d) Khi tải Inkscape, Minh cần chọn phiên bản tương ứng với hệ điều hành đang sử dụng (Windows, macOS, Linux,...). (Đ)
+Lời giải: a) Đúng theo SGK. b) Adobe Illustrator, CorelDRAW, Inkscape là các phần mềm tạo, chỉnh sửa hình vectơ. c) Sau khi tải xong phải cài đặt theo hướng dẫn. d) Đúng: trên trang inkscape.org chọn bản tải ứng với hệ điều hành của máy (bản mới cho Windows có 64-bit và ARM64).

@@ -92,19 +92,19 @@ C. Mass Storage.
 D. Full HD.
 Lời giải: Nhờ cơ chế plug & play nên việc kết nối máy tính với các thiết bị số dễ dàng hơn nhiều; trong nhiều trường hợp chỉ cần cắm cáp là dùng được ngay, ví dụ chuột hay bộ nhớ ngoài.
 
-Câu 14. Theo SGK, để mở cửa sổ tuỳ chỉnh chuột trên Windows 10, sau khi mở tiện ích Settings, em chọn nhóm chức năng nào rồi chọn Mouse?
+Câu 14. Trên Windows 11, để mở trang tuỳ chỉnh chuột, sau khi mở tiện ích Settings, em chọn mục nào rồi chọn Mouse?
 A. Accounts.
-*B. Devices.
+*B. Bluetooth & devices.
 C. Personalization.
-D. Update & Security.
-Lời giải: Để tuỳ chỉnh chế độ làm việc của chuột, mở tiện ích Settings, chọn nhóm chức năng Devices, sau đó chọn Mouse.
+D. Windows Update.
+Lời giải: Trên Windows 11, trang tuỳ chỉnh chuột mở theo đường Start > Settings > Bluetooth & devices > Mouse. (SGK minh hoạ Windows 10 với nhóm Devices – giao diện cũ.)
 
-Câu 15. Trong cửa sổ tuỳ chỉnh chuột (Mouse), người thuận tay trái muốn chọn nút ưu tiên là nút phải (Right) thì thay đổi ở mục nào?
-A. Cursor speed.
+Câu 15. Trên trang tuỳ chỉnh chuột (Mouse) của Windows 11, người thuận tay trái muốn chọn nút ưu tiên là nút phải (Right) thì thay đổi ở mục nào?
+A. Mouse pointer speed.
 B. Roll the mouse wheel to scroll.
-*C. Select your primary button.
-D. Choose how many lines to scroll each time.
-Lời giải: Chọn lại nút ưu tiên là phải (Right) thay vì trái (Left) dưới vị trí Select your primary button cho người thuận tay trái. Cursor speed dùng để chỉnh tốc độ chuột.
+*C. Primary mouse button.
+D. Lines to scroll at a time.
+Lời giải: Ở mục Primary mouse button, chọn lại nút ưu tiên là phải (Right) thay vì trái (Left) cho người thuận tay trái. Mouse pointer speed dùng để chỉnh tốc độ chuột; hai mục còn lại thuộc phần cuộn (Scrolling).
 
 Câu 16. Màn hình loại màu 24 bit có thể thể hiện được khoảng bao nhiêu sắc màu khác nhau?
 A. 24 màu.
@@ -144,9 +144,9 @@ Lời giải: Cổng HDMI truyền tín hiệu số, truyền đồng thời c�
 Câu 21. Bạn Mai chỉnh sửa ảnh, cần di chuyển con trỏ rất nhỏ nhưng con trỏ chạy quá nhanh, khó làm việc. Mai nên làm gì?
 A. Chọn lại nút ưu tiên của chuột là nút phải (Right).
 B. Thay chuột có dây đang dùng bằng một chuột không dây.
-*C. Kéo con trượt trên thanh Cursor speed sang trái.
+*C. Kéo con trượt Mouse pointer speed (trang Mouse trong Settings của Windows 11) sang trái.
 D. Tăng tần số quét của màn hình lên 100 Hz.
-Lời giải: Khi chỉnh sửa ảnh cần những di chuyển rất nhỏ nên khó làm việc nếu tốc độ chuột quá cao. Để giảm tốc độ chuột, kéo con trượt trên thanh Cursor speed sang trái.
+Lời giải: Khi chỉnh sửa ảnh cần những di chuyển rất nhỏ nên khó làm việc nếu tốc độ chuột quá cao. Để giảm tốc độ chuột, kéo con trượt Mouse pointer speed sang trái (SGK – Windows 10 gọi là Cursor speed).
 
 Câu 22. Một con chuột có độ phân giải 1600 dpi. Biết 1 inch = 2,54 cm. Khi chuột dịch chuyển được 2,54 cm, chuột xác định được bao nhiêu điểm riêng rẽ?
 *A. 1600 điểm.
@@ -186,10 +186,10 @@ Lời giải: a) Đúng theo SGK. b) USB đã thay thế các cổng COM, Parall
 
 Câu 3. Bạn Chi mua một chiếc loa bluetooth mới và muốn phát nhạc từ máy tính.
 a) Trước khi kết nối, máy tính cần ghép đôi (pairing) với loa để trao đổi tham số kết nối. (Đ)
-b) Trên máy tính, Chi chọn “+ Add Bluetooth or other device” để tìm thiết bị. (Đ)
+b) Trên máy tính Windows 11, Chi vào Settings > Bluetooth & devices rồi chọn Add device để tìm thiết bị. (Đ)
 c) Bluetooth là phương thức kết nối có dây, phải cắm cáp vào cổng USB. (S)
 d) Nếu loa gửi một mã xác thực, Chi không cần gõ lại mã đó, việc ghép đôi luôn tự hoàn tất. (S)
-Lời giải: a) Đúng theo SGK. b) Để ghép đôi thiết bị mới, bật bluetooth rồi tìm thiết bị bằng cách chọn “+ Add Bluetooth or other device” (trên điện thoại chọn “Dò”). c) Bluetooth là phương thức kết nối không dây. d) Một số thiết bị bluetooth gửi mã xác thực, yêu cầu gõ lại mã đó rồi mới thực hiện ghép đôi.
+Lời giải: a) Đúng theo SGK. b) Đúng: trên Windows 11, để ghép đôi thiết bị mới vào Start > Settings > Bluetooth & devices > Add device, rồi chọn Bluetooth (SGK – Windows 10 ghi “+ Add Bluetooth or other device”). c) Bluetooth là phương thức kết nối không dây. d) Một số thiết bị bluetooth gửi mã xác thực, yêu cầu gõ lại mã đó rồi mới thực hiện ghép đôi.
 
 Câu 4. Tài liệu kĩ thuật của một màn hình ghi: 24 inch, Full HD 1920 × 1080, 75 Hz, thời gian phản hồi 1 ms.
 a) Thời gian phản hồi 1 ms là khoảng thời gian cần thiết để có thể đổi màu một điểm ảnh. (Đ)

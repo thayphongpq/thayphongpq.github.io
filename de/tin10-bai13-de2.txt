@@ -103,7 +103,7 @@ Câu 15. Bạn Thảo sao chép một hình đã tô màu chuyển và muốn lo
 A. Nút màu đồng nhất.
 B. Nút hoa văn.
 *C. Nút có dấu “?” (huỷ đặt).
-D. Biểu tượng cây bút.
+D. Nút màu chuyển từ tâm.
 Lời giải: Dấu “?” là huỷ đặt: loại bỏ tất cả các thiết lập liên quan đến màu sắc của đối tượng, cần thiết khi ta sao chép đối tượng và thay đổi thuộc tính cho đối tượng.
 
 Câu 16. Bạn Khánh muốn tô một hình tròn có màu đậm ở giữa và nhạt dần ra phía ngoài. Khánh chọn kiểu tô nào?
@@ -155,12 +155,12 @@ C. Ctrl + ^
 D. Ctrl + *
 Lời giải: Tạo bản sao của hình bằng tổ hợp phím Ctrl + D, sau đó quay hình và di chuyển vào vị trí phù hợp.
 
-Câu 23. Bạn Lan đã tô một hình tròn bằng màu chuyển và muốn kéo thả chuột tại các điểm điều khiển để thay đổi hướng chuyển màu. Lan cần nháy vào biểu tượng nào phía dưới hộp thoại Fill and Stroke?
-*A. Cây bút.
-B. Ống hút màu.
-C. Dấu “?”.
-D. Dấu ✕.
-Lời giải: Nháy vào biểu tượng cây bút phía dưới hộp thoại Fill and Stroke để thay đổi thông số của màu chuyển, bằng bảng điều khiển hoặc kéo thả chuột tại các vị trí điều khiển.
+Câu 23. Bạn Lan đã tô một hình tròn bằng màu chuyển và muốn kéo thả chuột tại các điểm điều khiển để thay đổi hướng chuyển màu. Trên phiên bản Inkscape hiện nay, Lan chọn công cụ nào trên hộp công cụ?
+*A. Công cụ Gradient (màu chuyển).
+B. Công cụ văn bản (biểu tượng chữ A).
+C. Công cụ hình đa giác, hình sao.
+D. Công cụ Pen (bút vẽ).
+Lời giải: Chọn công cụ Gradient (phím G) thì các điểm điều khiển của màu chuyển hiện trên hình, kéo thả chúng để đổi hướng chuyển màu. (SGK dùng Inkscape 1.0.1: nháy biểu tượng cây bút trong hộp thoại Fill and Stroke; bản mới không còn nút này.)
 
 Câu 24. Một hình vuông màu đỏ ở lớp dưới, một hình tròn ở lớp trên đè lên góc hình vuông. Sau một phép ghép, kết quả là đường viền hình vuông bị cắt rời tại các điểm giao với viền hình tròn và các hình mới không có màu. Phép đã dùng là
 A. Union.

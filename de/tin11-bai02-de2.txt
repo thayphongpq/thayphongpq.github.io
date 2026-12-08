@@ -106,12 +106,12 @@ B. Vì hợp mảnh xoá bớt các tệp ít dùng.
 D. Vì hợp mảnh làm đĩa cứng quay chậm lại.
 Lời giải: Việc tổ chức lại tệp sao cho các liên cung của một tệp được ghi liên tục, giảm hoạt động di chuyển đầu từ sẽ giúp tăng tốc độ truy cập đĩa cứng.
 
-Câu 16. Bạn Bình muốn đưa một bản của thư mục “Anh lop 11A” từ ổ D sang USB nhưng vẫn giữ thư mục ở ổ D. Trong File Explorer, Bình dùng lệnh nào?
-A. Move to.
-*B. Copy to.
-C. Delete.
-D. Rename.
-Lời giải: Copy to tạo thêm một bản ở nơi mới, thư mục ở chỗ cũ vẫn còn. Move to thì ở chỗ cũ không còn thư mục.
+Câu 16. Bạn Bình muốn đưa một bản của thư mục “Anh lop 11A” từ ổ D sang USB nhưng vẫn giữ thư mục ở ổ D. Trong File Explorer, Bình làm thế nào?
+A. Chọn thư mục, dùng lệnh Cut, mở USB rồi dùng lệnh Paste.
+*B. Chọn thư mục, dùng lệnh Copy, mở USB rồi dùng lệnh Paste.
+C. Chọn thư mục rồi dùng lệnh Delete.
+D. Chọn thư mục rồi dùng lệnh Rename.
+Lời giải: Copy rồi Paste tạo thêm một bản ở nơi mới, thư mục ở chỗ cũ vẫn còn. Cut rồi Paste là di chuyển, ở chỗ cũ không còn thư mục.
 
 Câu 17. Bạn Tú muốn kiểm tra và sửa lỗi ổ đĩa E trên Windows. Thứ tự thao tác nào sau đây đúng?
 A. Chọn Tools → nháy nút phải chuột vào ổ E → chọn Optimize.
@@ -160,7 +160,7 @@ A. Xoá hết các số điện thoại trong danh bạ.
 B. Tắt hết các lời nhắc hẹn giờ trong đồng hồ.
 *C. Vào Cài đặt, mở mục quản lí ứng dụng và xoá các ứng dụng không cần thiết.
 D. Chuyển điện thoại sang chế độ chia đôi màn hình.
-Lời giải: Tiện ích quản lí ứng dụng (Cài đặt → Quản lý ứng dụng) cho phép xem các ứng dụng được tải và cài trên máy và xoá ứng dụng không cần thiết.
+Lời giải: Tiện ích quản lí ứng dụng (trên Android: Cài đặt → Ứng dụng/Apps, một số máy ghi Quản lý ứng dụng) cho phép xem các ứng dụng được tải và cài trên máy và xoá ứng dụng không cần thiết.
 
 Câu 24. Các thao tác tạo mới, đổi tên, xoá, di chuyển thư mục thuộc nhóm chức năng nào của hệ điều hành?
 *A. Quản lí việc lưu trữ dữ liệu (quản lí tệp và thư mục).

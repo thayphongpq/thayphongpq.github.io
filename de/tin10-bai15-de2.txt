@@ -29,19 +29,19 @@ C. chọn màu tô cho đối tượng.
 *D. điều chỉnh độ dày nét của đối tượng.
 Lời giải: Ô Width dùng để điều chỉnh độ dày nét; ví dụ khi vẽ đoạn nét đứt ta đặt Width là 1.
 
-Câu 5. Trong cửa sổ Export PNG Image, vùng xuất ảnh Page là
+Câu 5. Trong hộp thoại xuất ảnh của Inkscape, vùng xuất ảnh Page là
 *A. trang giấy in được đóng khung.
 B. các đối tượng đang được chọn.
 C. chỉ các đối tượng văn bản.
 D. chỉ các đối tượng có màu chuyển sắc.
-Lời giải: Trong Export area, Page là trang giấy in được đóng khung; đây là một trong hai lựa chọn thường dùng nhất.
+Lời giải: Trong các lựa chọn vùng xuất ảnh, Page là trang giấy in được đóng khung; đây là một trong hai lựa chọn thường dùng nhất.
 
-Câu 6. Trong cửa sổ Export PNG Image, mục Image size cho biết
+Câu 6. Trong hộp thoại xuất ảnh của Inkscape, mục Image Size cho biết
 A. tên tệp và đường dẫn tới tệp.
 *B. kích thước và độ phân giải của ảnh.
 C. vùng của bản vẽ sẽ được xuất ra.
 D. số lượng đối tượng có trong bản vẽ.
-Lời giải: Image size là kích thước và độ phân giải của ảnh sẽ xuất ra.
+Lời giải: Image Size là kích thước (pixel) và độ phân giải (DPI) của ảnh sẽ xuất ra.
 
 Câu 7. Khi vẽ đoạn nét đứt nằm giữa thời gian và địa điểm trên tờ rơi, đoạn thẳng đứng làm vách ngăn được vẽ bằng công cụ nào?
 A. Công cụ vẽ hình elip.
@@ -128,9 +128,9 @@ D. Hai hình tròn vẫn là hai đối tượng riêng như ban đầu.
 Lời giải: Phép hợp là tất cả các phần thuộc một trong các hình đơn nên hai hình tròn gộp thành một hình có đường viền liền bao quanh cả hai (cách này dùng để vẽ đám mây, bóng hội thoại).
 
 Câu 19. Bạn Lan vẽ xong tờ rơi nhưng chỉ muốn xuất riêng bóng hội thoại “Giảm giá tới 70%” thành một tệp ảnh. Lan nên làm gì?
-A. Không chọn đối tượng nào, trong Export area chọn Page.
+A. Không chọn đối tượng nào, ở vùng xuất ảnh chọn Page.
 B. Xoá hết các đối tượng khác rồi lưu đè lên tệp gốc.
-*C. Chọn bóng hội thoại đó, trong Export area chọn Selection rồi xuất ảnh.
+*C. Chọn bóng hội thoại đó, ở vùng xuất ảnh chọn Selection rồi xuất ảnh.
 D. Chọn bóng hội thoại đó rồi chọn lệnh Text/Put on Path.
 Lời giải: Selection chỉ xuất tệp ảnh cho các đối tượng đang được chọn, nên cần chọn bóng hội thoại (cùng cụm chữ trên đó) rồi chọn Selection và xuất ảnh.
 
@@ -193,7 +193,7 @@ Lời giải: a) Đặt cụm chữ vào bóng hội thoại và chỉnh lớp (
 
 Câu 4. Bạn Vy xuất tờ rơi đã hoàn thiện ra tệp ảnh.
 a) Sau khi thiết lập các thông số trong cửa sổ xuất ảnh, Vy chọn lệnh Export để xuất ra tệp PNG. (Đ)
-b) Mục Filename trong cửa sổ xuất ảnh cho biết tên tệp và đường dẫn tới tệp. (Đ)
-c) Lệnh Export PNG Image để mở cửa sổ xuất ảnh nằm trong bảng chọn Path. (S)
+b) Ô tên tệp (Filename) trong cửa sổ xuất ảnh cho biết tên tệp và đường dẫn tới tệp. (Đ)
+c) Lệnh mở cửa sổ xuất ảnh nằm trong bảng chọn Path. (S)
 d) Vy bắt buộc phải Ungroup tất cả các đối tượng thì mới xuất được tệp PNG. (S)
-Lời giải: a) Sau khi thiết lập các thông số, chọn lệnh Export để xuất ra tệp PNG. b) Filename là tên tệp và đường dẫn tới tệp. c) Lệnh là File/Export PNG Image, nằm trong bảng chọn File; bảng chọn Path chứa các phép ghép hình. d) Không cần bỏ nhóm; chỉ cần thiết lập vùng xuất ảnh, kích thước, tên tệp rồi chọn Export.
+Lời giải: a) Sau khi thiết lập các thông số, chọn lệnh Export để xuất ra tệp PNG. b) Ô tên tệp cho biết tên tệp và đường dẫn tới tệp. c) Lệnh là File/Export... (bản cũ trong SGK: File/Export PNG Image), nằm trong bảng chọn File; bảng chọn Path chứa các phép ghép hình. d) Không cần bỏ nhóm; chỉ cần thiết lập vùng xuất ảnh, kích thước, tên tệp rồi chọn Export.

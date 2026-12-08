@@ -62,7 +62,7 @@ A. https://translate.google.com
 B. https://www.youtube.com
 C. https://mail.google.com
 *D. https://igiaoduc.vn
-Lời giải: Bộ Giáo dục và Đào tạo có một kho học liệu mở đặt tại địa chỉ https://igiaoduc.vn.
+Lời giải: Theo SGK, Bộ Giáo dục và Đào tạo có một kho học liệu mở đặt tại địa chỉ https://igiaoduc.vn. (Ghi chú: ngày 08/12/2026 địa chỉ này không truy cập được.)
 
 Câu 10. Kho học liệu mở trên Internet chủ yếu cung cấp cho học sinh những gì?
 A. Phần mềm diệt virus có bản quyền.
@@ -138,8 +138,8 @@ Câu 20. Bạn Khánh nháy biểu tượng loa để nghe một câu tiếng An
 A. Nháy biểu tượng micro.
 B. Tắt loa của máy tính.
 C. Nhấn tổ hợp phím Ctrl + C.
-*D. Nháy biểu tượng loa thêm một lần nữa.
-Lời giải: Nháy biểu tượng loa lần thứ nhất máy đọc tốc độ bình thường; nháy lần thứ hai thì máy đọc chậm hơn.
+*D. Vào Cài đặt ở góc trên bên phải, chọn tốc độ Chậm.
+Lời giải: Trên Google Dịch bản dành cho máy tính hiện nay, nháy Cài đặt ở góc trên bên phải để chọn tốc độ đọc Bình thường, Chậm hoặc Chậm hơn, rồi nháy loa để nghe lại (SGK in năm 2022 mô tả cách cũ: nháy loa lần thứ hai thì máy đọc chậm hơn). Micro dùng để nhập bằng giọng nói; tắt loa thì không nghe được; Ctrl + C là sao chép.
 
 Câu 21. Bạn Linh có một bài trình chiếu PowerPoint viết bằng tiếng Việt và muốn có bản tiếng Anh để tham khảo. Linh nên làm thế nào?
 A. Chụp ảnh màn hình từng trang rồi gửi qua thư điện tử.

@@ -93,7 +93,7 @@ D. 12 × 18 inch.
 Lời giải: Kích thước in = số điểm ảnh ÷ độ phân giải: 1200 ÷ 400 = 3 inch và 1800 ÷ 400 = 4,5 inch.
 
 Câu 14. Theo SGK, các tuỳ chỉnh giao diện của GIMP như Theme, Icon Theme có thể thay đổi trong mục nào?
-A. File → Export.
+A. File → Export As.
 *B. Edit → Preferences.
 C. Image → Scale Image.
 D. File → Open.
@@ -130,9 +130,9 @@ Lời giải: Kích thước in = 3120 ÷ 300 = 10,4 inch mỗi chiều (trướ
 Câu 19. Bạn Hà chỉnh xong một bức ảnh trong GIMP và muốn có tệp ảnh jpg để gửi cho bạn. Hà dùng lệnh nào?
 A. File → Open.
 B. Image → Scale Image.
-*C. File → Export.
-D. Windows → Single-window Mode.
-Lời giải: Để xuất ảnh dạng jpg, chọn File → Export, nhập tên, đường dẫn, chọn định dạng (Select File Type) rồi chọn Export.
+*C. File → Export As.
+D. Windows → Single-Window Mode.
+Lời giải: Để xuất ảnh dạng jpg, chọn File → Export As (SGK ghi File → Export, theo giao diện cũ), nhập tên, đường dẫn, chọn định dạng (Select File Type) rồi chọn Export.
 
 Câu 20. Câu lạc bộ cần thiết kế một logo để in trên áo, danh thiếp và băng rôn với nhiều kích thước khác nhau mà không bị vỡ hình. Phần mềm nào phù hợp nhất?
 A. GIMP.
@@ -181,8 +181,8 @@ Câu 2. Bạn Hùng dùng phần mềm GIMP để chỉnh sửa ảnh.
 a) Tệp xcf của GIMP có thể lưu trữ nhiều lớp, thông tin về ảnh, độ trong suốt,... của cùng một dự án. (Đ)
 b) Lệnh Save trong GIMP lưu ảnh thành tệp jpg để Hùng gửi ngay cho bạn. (S)
 c) GIMP là phần mềm chỉnh sửa ảnh bitmap miễn phí. (Đ)
-d) Để chuyển giao diện sang chế độ một cửa sổ, Hùng chọn Windows → Single-window Mode. (Đ)
-Lời giải: a) Đúng theo SGK. b) Lệnh Save chỉ lưu tệp đang làm việc ở định dạng xcf; muốn có tệp jpg phải xuất ảnh. c) Đúng theo SGK. d) Đúng theo SGK.
+d) Để bật chế độ một cửa sổ cho giao diện, Hùng chọn Windows → Single-Window Mode. (Đ)
+Lời giải: a) Đúng theo SGK. b) Lệnh Save chỉ lưu tệp đang làm việc ở định dạng xcf; muốn có tệp jpg phải xuất ảnh. c) Đúng theo SGK. d) Đúng: chế độ một cửa sổ bật/tắt bằng Windows → Single-Window Mode (GIMP bản mới khi mở lần đầu đã ở chế độ này).
 
 Câu 3. Một ảnh có 3000 × 3000 điểm ảnh, ban đầu có độ phân giải 100 dpi. Bạn Khánh dùng hộp thoại Scale Image để thay đổi.
 a) Ban đầu, ảnh in ra có kích thước 30 × 30 inch. (Đ)

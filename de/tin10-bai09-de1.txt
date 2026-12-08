@@ -36,19 +36,19 @@ B. Đăng số điện thoại và địa chỉ nhà lên trang cá nhân để 
 D. Gửi ảnh thẻ học sinh cho người lạ khi được yêu cầu qua tin nhắn.
 Lời giải: Một biện pháp bảo vệ thông tin cá nhân là không ghi chép thông tin cá nhân ở những nơi mà người khác có thể đọc. Các việc còn lại đều làm lộ thông tin cá nhân.
 
-Câu 6. Trong cửa sổ Windows Security của Windows 10, muốn dùng chức năng bảo vệ chống virus thì chọn mục nào?
+Câu 6. Trong ứng dụng Windows Security (Bảo mật Windows), muốn dùng chức năng bảo vệ chống virus thì chọn mục nào?
 A. Account protection.
 *B. Virus & threat protection.
 C. Firewall & network protection.
 D. App & browser control.
-Lời giải: Chức năng bảo vệ chống virus và các nguy cơ nằm ở mục Virus & threat protection (vào Settings, chọn Windows Security, rồi chọn Virus & threat protection).
+Lời giải: Chức năng bảo vệ chống virus và các nguy cơ nằm ở mục Virus & threat protection. Trên Windows 11: Start → Settings → Privacy & security → Windows Security → Virus & threat protection (trên Windows 10 như SGK: Settings → Update & Security → Windows Security).
 
-Câu 7. Trong Scan options của Windows Defender, kiểu quét nào sẽ khởi động lại máy tính và mất khoảng 15 phút?
+Câu 7. Trong Scan options của Microsoft Defender (SGK gọi là Windows Defender), kiểu quét nào sẽ khởi động lại máy tính và mất khoảng 15 phút?
 A. Quick scan.
 B. Full scan.
 C. Custom scan.
-*D. Windows Defender Offline scan.
-Lời giải: Windows Defender Offline scan (quét ngoại tuyến) dùng cho phần mềm độc hại đặc biệt khó gỡ; khi quét, máy sẽ khởi động lại và mất khoảng 15 phút.
+*D. Microsoft Defender Antivirus (offline scan).
+Lời giải: Quét ngoại tuyến – nay có tên Microsoft Defender Antivirus (offline scan), SGK ghi Windows Defender Offline scan – dùng cho phần mềm độc hại đặc biệt khó gỡ; khi quét, máy sẽ khởi động lại và mất khoảng 15 phút.
 
 Câu 8. Tấn công từ chối dịch vụ (DoS) là hình thức tấn công
 A. đoán mật khẩu của một tài khoản bằng cách thử lần lượt mọi khả năng.
@@ -158,9 +158,9 @@ Lời giải: Keylogger là một loại spyware ngầm ghi hoạt động của
 Câu 23. Bạn Tâm đang làm việc trong thư mục “Bai tap” và muốn quét virus thư mục này mà không cần mở cửa sổ Windows Defender. Tâm làm thế nào?
 A. Xoá thư mục đó rồi tạo lại một thư mục mới cùng tên.
 B. Đổi tên thư mục thành “Da quet” rồi mở lại thư mục.
-*C. Nháy nút phải chuột vào tên thư mục, chọn Scan with Windows Defender.
+*C. Nháy nút phải chuột vào tên thư mục, chọn Scan with Microsoft Defender.
 D. Sao chép thư mục sang thẻ nhớ rồi mở lại trên máy khác.
-Lời giải: Nếu đang làm việc ở thư mục mà muốn quét thư mục đó thì không cần truy cập vào Defender: nháy nút phải chuột vào tên thư mục, chọn lệnh Scan with Windows Defender trong bảng chọn tắt.
+Lời giải: Nếu đang làm việc ở thư mục mà muốn quét thư mục đó thì không cần truy cập vào Defender: nháy nút phải chuột vào tên thư mục, chọn lệnh Scan with Microsoft Defender trong bảng chọn tắt (trên Windows 11 có thể phải chọn Show more options trước; SGK ghi Scan with Windows Defender).
 
 Câu 24. Hành động nào sau đây có nguy cơ làm máy tính nhiễm phần mềm độc hại?
 A. Tắt máy tính đúng cách sau mỗi lần dùng xong.
@@ -177,12 +177,12 @@ c) Hoa nên chấp nhận mọi lời mời kết bạn của người lạ đ�
 d) Chơi trò chơi điện tử trên mạng liên tục nhiều ngày không thể ảnh hưởng đến sức khoẻ vì người chơi chỉ ngồi một chỗ. (S)
 Lời giải: a) Đúng theo SGK. b) Khi lộ tài khoản ngân hàng, ta có thể mất tiền. c) Mạng ẩn chứa nhiều nguy cơ; chỉ nên kết bạn với những người quen biết, không kết bạn dễ dãi. d) Nghiện mạng ảnh hưởng nghiêm trọng tới sức khoẻ; đã có người chơi liên tục nhiều ngày và đột quỵ ngay trên bàn máy tính.
 
-Câu 2. Bạn Khoa dùng Windows Defender trên máy tính cài Windows 10.
-a) Windows Defender được tích hợp sẵn trong Windows 10 và tự động chạy ngầm để bảo vệ máy. (Đ)
+Câu 2. Bạn Khoa dùng Microsoft Defender (SGK gọi là Windows Defender) trên máy tính cài Windows 11.
+a) Microsoft Defender được tích hợp sẵn trong Windows và tự động chạy ngầm để bảo vệ máy. (Đ)
 b) Mục Current threats thống kê những nguy cơ tìm thấy trong thời gian gần nhất khi các tệp được quét kiểm tra. (Đ)
 c) Kiểu quét Full scan chỉ quét các thư mục có nguy cơ cao nên luôn xong trong vài giây. (S)
 d) Sau khi chọn kiểu quét trong Scan options, Khoa cần nháy nút Scan now để bắt đầu quét. (Đ)
-Lời giải: a) Đúng theo SGK. b) Đúng: Current threats là thông báo các nguy cơ. c) Full scan (quét hết) quét tất cả các ổ đĩa, có thể mất hơn một giờ; quét các thư mục có nguy cơ cao là Quick scan. d) Sau khi chọn một lựa chọn, nháy nút Scan now và đợi kết quả.
+Lời giải: a) Đúng: Defender có sẵn trong Windows 10 (như SGK) và Windows 11, tự động chạy ngầm. b) Đúng: Current threats là thông báo các nguy cơ. c) Full scan (quét hết) quét tất cả các ổ đĩa, có thể mất hơn một giờ; quét các thư mục có nguy cơ cao là Quick scan. d) Sau khi chọn một lựa chọn, nháy nút Scan now và đợi kết quả.
 
 Câu 3. Nhiều sâu máy tính (worm) đã gây ra những thảm hoạ.
 a) Sâu Melissa (1999) có cơ chế lừa để lây rất hiệu quả, đã từng gây thiệt hại hơn 1 tỉ đô la. (Đ)

@@ -83,7 +83,7 @@ A. Chỉ tải được khi máy dùng hệ điều hành MacOS.
 B. Phải mua bản quyền trước khi tải.
 C. Tải về là dùng được ngay, không cần cài đặt.
 *D. Chọn phiên bản tương ứng với hệ điều hành đang sử dụng.
-Lời giải: Chọn phiên bản tương ứng với hệ điều hành đang sử dụng (Windows 32/64 bits, MacOS,...) để tải về máy, sau khi tải xong thì cài đặt theo hướng dẫn.
+Lời giải: Chọn phiên bản tương ứng với hệ điều hành đang sử dụng (Windows, macOS, Linux,...) để tải về máy, sau khi tải xong thì cài đặt theo hướng dẫn. Inkscape là phần mềm miễn phí, tải tại trang chính thức inkscape.org.
 
 Câu 13. Khi em khởi động Inkscape, phần mềm sẽ
 *A. mở một tệp trống và sẵn sàng để cho em vẽ hình.

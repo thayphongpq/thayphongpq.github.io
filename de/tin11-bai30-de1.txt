@@ -78,12 +78,12 @@ C. Trên dải lệnh, chọn lệnh Sequence, tiếp theo chọn lệnh Audio E
 D. Trên dải lệnh, chọn lệnh Sequence, tiếp theo chọn lệnh Duplicate.
 Lời giải: Theo SGK, trên dải lệnh chọn lệnh Sequence, tiếp theo chọn lệnh Subtitles (phụ đề) thì hộp thoại tạo phụ đề hiện ra. Transition là hiệu ứng chuyển cảnh, Audio Effects là hiệu ứng âm thanh, Duplicate là nhân bản.
 
-Câu 12. Trong hộp thoại tạo phụ đề, sau khi đặt con trỏ vào thời điểm bắt đầu và gõ nội dung phụ đề, em chọn nút nào để bổ sung phụ đề đó?
-A. Apply.
-B. Delete.
-*C. Add.
-D. Undo.
-Lời giải: Chọn Add để bổ sung phụ đề. Apply dùng để đóng hộp thoại và lưu lại các phụ đề sau khi đã tạo xong.
+Câu 12. Trong hộp thoại tạo phụ đề của VideoPad bản hiện nay có nút Auto Generate. Nút này dùng để
+A. tự động tạo nhạc nền cho phim.
+B. tự động xuất đoạn phim ra tệp .mp4.
+*C. tự động tạo phụ đề nhờ nhận dạng giọng nói trong phim.
+D. tự động thêm hiệu ứng chuyển cảnh giữa các phân cảnh.
+Lời giải: Theo trợ giúp chính thức của VideoPad, Auto Generate trong hộp thoại Subtitles tự tạo phụ đề bằng nhận dạng giọng nói (generate: tạo ra). Nhạc nền chọn khi tạo phim theo mẫu, xuất phim dùng Export Video, hiệu ứng chuyển cảnh đặt ở ngăn tiến trình.
 
 Câu 13. Để thay đổi thời lượng của một phân cảnh theo cách gõ số, em chọn phân cảnh đó rồi gõ thời lượng mong muốn vào ô nào, sau đó nhấn phím Enter?
 A. Cursor.
@@ -127,12 +127,12 @@ C. thư mục chọn để lưu đoạn phim.
 D. số lần đã lưu dự án phim.
 Lời giải: Theo chú thích trong SGK, dung lượng đoạn phim ước tính phụ thuộc độ dài phim và định dạng tệp phim; tên phim và thư mục lưu không làm thay đổi dung lượng.
 
-Câu 19. Trong hộp thoại tạo phụ đề, phụ đề "Ngày thứ 3, lướt ván" có Start Time là 0:00:17.122 và End Time là 0:00:19.861. Phụ đề này hiện trên màn hình trong khoảng
+Câu 19. Trong hộp thoại tạo phụ đề, phụ đề "Ngày thứ 3, lướt ván" có thời điểm bắt đầu hiện là 0:00:17.122 và thời điểm kết thúc là 0:00:19.861. Phụ đề này hiện trên màn hình trong khoảng
 A. 17,1 giây.
 B. 19,9 giây.
 *C. 2,7 giây.
 D. 37,0 giây.
-Lời giải: Start Time là thời điểm xuất hiện, End Time là thời điểm kết thúc. Thời gian hiện = 19,861 − 17,122 = 2,739 giây, khoảng 2,7 giây.
+Lời giải: Thời gian hiện = 19,861 − 17,122 = 2,739 giây, khoảng 2,7 giây.
 
 Câu 20. Một đoạn phim chỉ gồm 5 phân cảnh ảnh (không có đoạn mở đầu, đoạn kết thúc, không tính thời gian hiệu ứng chuyển cảnh). Muốn phim dài đúng 30 giây và các phân cảnh dài bằng nhau thì mỗi phân cảnh cần có thời lượng là
 A. 5 giây.
@@ -173,15 +173,15 @@ PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Bạn Nam muốn nhạc nền của đoạn phim nhỏ dần trong 2 giây cuối trước khi kết thúc.
 a) Nam cần chuyển ngăn tiến trình sang chế độ hiển thị Dòng thời gian (Timeline) để điều chỉnh âm lượng của âm thanh. (Đ)
 b) Nam nháy nút phải chuột vào vị trí bất kì của đoạn âm thanh trong lớp Âm thanh (Audio track) rồi chọn lệnh Fade Out. (Đ)
-c) Trong hộp thoại Fade Out, theo hướng dẫn của SGK, Nam chọn From the cursor position để âm lượng nhỏ dần về cuối phim. (S)
-d) Nếu thiết lập theo hướng dẫn của SGK với Duration (seconds) là 2.000 rồi chọn OK thì trong 2 giây cuối, âm lượng nhạc nền nhỏ dần cho đến hết đoạn phim. (Đ)
-Lời giải: a) Đúng: việc điều chỉnh âm lượng cần thực hiện tại ngăn tiến trình, ở chế độ Dòng thời gian. b) Đúng theo SGK. c) Sai: SGK hướng dẫn chọn From the end of the clip. d) Đúng: đường biểu thị âm lượng đi xuống ở 2 giây cuối, nhạc nền nhỏ dần đến hết phim.
+c) Để nhạc nhỏ dần trong 2 giây cuối, Nam đặt thời lượng nhỏ dần trong hộp thoại Fade Out là 20 giây. (S)
+d) Nếu Nam thiết lập cho âm thanh nhỏ dần tính đến cuối đoạn âm thanh với thời lượng 2 giây thì trong 2 giây cuối, âm lượng nhạc nền nhỏ dần cho đến hết đoạn phim. (Đ)
+Lời giải: a) Đúng: việc điều chỉnh âm lượng cần thực hiện tại ngăn tiến trình, ở chế độ Dòng thời gian. b) Đúng theo SGK. c) Sai: muốn nhỏ dần trong 2 giây cuối thì đặt thời lượng là 2 giây (Duration 2.000 giây), không phải 20 giây. d) Đúng: đường biểu thị âm lượng đi xuống ở 2 giây cuối, nhạc nền nhỏ dần đến hết phim.
 
-Câu 2. Bạn Lan tạo nhanh một đoạn phim bằng tính năng Video Wizard của VideoPad trước khi biên tập.
+Câu 2. Bạn Lan tạo nhanh một đoạn phim bằng trình tạo phim theo mẫu của VideoPad (Video Maker Wizard, SGK gọi là Video Wizard) trước khi biên tập.
 a) Khi chuẩn bị tư liệu, nên đặt tên các tư liệu theo thứ tự phân đoạn dự kiến, chẳng hạn Ảnh 1, Ảnh 2,..., Video 1. (Đ)
-b) Video Wizard là tính năng hỗ trợ tạo phim đơn giản và nhanh nhất theo các mẫu có sẵn của phần mềm. (Đ)
+b) Trình tạo phim theo mẫu là tính năng hỗ trợ tạo phim đơn giản và nhanh nhất theo các mẫu có sẵn của phần mềm. (Đ)
 c) Ở bước chọn âm thanh, lựa chọn No Music nghĩa là sử dụng nhạc nền đi kèm mẫu. (S)
-d) Sau khi xem trước đoạn phim vừa tạo trong Video Wizard, Lan nháy chọn Create để kết thúc quá trình tạo đoạn phim. (Đ)
+d) Sau khi xem trước đoạn phim vừa tạo trong trình tạo phim theo mẫu, Lan nháy chọn Create để kết thúc quá trình tạo đoạn phim. (Đ)
 Lời giải: a) Đúng theo hướng dẫn chuẩn bị tư liệu. b) Đúng theo SGK. c) Sai: No Music là không sử dụng nhạc nền; sử dụng nhạc nền đi kèm mẫu là Use Theme Music. d) Đúng: nháy chọn Create để kết thúc quá trình tạo đoạn phim.
 
 Câu 3. Một đoạn phim gồm 4 phân cảnh ảnh nối tiếp nhau, thời lượng lần lượt là 3 giây, 5 giây, 4 giây và 6 giây. Phim bắt đầu từ giây 0, không tính thời gian của hiệu ứng chuyển cảnh.

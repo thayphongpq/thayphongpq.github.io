@@ -29,12 +29,12 @@ B. bmp.
 D. svg.
 Lời giải: Tệp tin chính của GIMP là xcf, có thể lưu trữ nhiều lớp, chứa thông tin về ảnh, độ trong suốt,... và nhiều thông tin khác cùng một dự án.
 
-Câu 5. Để chuyển giao diện GIMP sang chế độ một cửa sổ, em chọn lệnh nào?
+Câu 5. Để bật hay tắt chế độ một cửa sổ của giao diện GIMP, em chọn lệnh nào?
 A. File → Open.
-*B. Windows → Single-window Mode.
+*B. Windows → Single-Window Mode.
 C. Image → Scale Image.
 D. Edit → Preferences.
-Lời giải: Chế độ mặc định của GIMP là nhiều cửa sổ; để chuyển sang chế độ một cửa sổ, chọn Windows → Single-window Mode.
+Lời giải: Chế độ một cửa sổ được bật/tắt bằng Windows → Single-Window Mode (GIMP bản mới khi mở lần đầu đã ở chế độ một cửa sổ; bỏ dấu chọn thì chuyển sang chế độ nhiều cửa sổ).
 
 Câu 6. Trong GIMP, nút lệnh nào dùng để cắt ảnh, chỉ giữ lại phần ảnh được chọn?
 *A. Crop.
@@ -51,8 +51,8 @@ C. Shift+C.
 Lời giải: Chọn nút lệnh Rotate hoặc nhấn tổ hợp phím Shift+R để xoay ảnh. Shift+C là tổ hợp phím chọn công cụ cắt ảnh Crop.
 
 Câu 8. Để thay đổi kích thước và độ phân giải của ảnh trong GIMP, em chọn lệnh nào?
-A. File → Export.
-B. Windows → Single-window Mode.
+A. File → Export As.
+B. Windows → Single-Window Mode.
 *C. Image → Scale Image.
 D. File → Open.
 Lời giải: Chọn Image → Scale Image, thay đổi các ô Width, Height (kích thước) hoặc X resolution, Y resolution (độ phân giải) rồi nháy nút Scale.
@@ -90,7 +90,7 @@ A. Bị xoá ngay khỏi màn hình.
 B. Được tô màu đỏ.
 C. Được phóng to lên.
 *D. Được hiển thị mờ đi.
-Lời giải: Khi kéo thả chuột chọn phần ảnh được giữ lại, phần ảnh bị cắt sẽ được hiển thị mờ đi; ảnh chỉ thực sự bị cắt khi nhấn phím Enter.
+Lời giải: Khi kéo thả chuột chọn phần ảnh được giữ lại, phần ảnh bị cắt sẽ được hiển thị mờ đi; ảnh chỉ thực sự bị cắt khi nhấn phím Enter (hoặc nháy chuột bên trong khung cắt).
 
 Câu 14. Trong GIMP, ngoài cách dùng nút lệnh Zoom, em có thể phóng to hay thu nhỏ ảnh tại vị trí của con trỏ bằng cách nào?
 *A. Nhấn giữ phím Ctrl và lăn nút cuộn của chuột.
@@ -101,10 +101,10 @@ Lời giải: Có thể nhấn giữ phím Ctrl và lăn nút cuộn của chu�
 
 Câu 15. Bạn Nam đã chỉnh sửa xong ảnh trong GIMP và muốn xuất ra tệp ảnh dạng jpg. Nam cần chọn lệnh nào?
 A. File → Open.
-*B. File → Export.
+*B. File → Export As.
 C. Image → Scale Image.
 D. Edit → Preferences.
-Lời giải: Để xuất ảnh dạng jpg, chọn File → Export; hộp thoại Export Image xuất hiện để nhập tên, đường dẫn và chọn định dạng.
+Lời giải: Để xuất ảnh dạng jpg, chọn File → Export As (SGK ghi File → Export, theo giao diện cũ); hộp thoại Export Image xuất hiện để nhập tên, đường dẫn và chọn định dạng.
 
 Câu 16. Một ảnh có 600 × 900 điểm ảnh được in với độ phân giải 150 dpi. Ảnh in ra có kích thước là
 A. 2 × 3 inch.
@@ -132,7 +132,7 @@ Câu 19. Bạn An chỉnh ảnh trong GIMP rồi dùng lệnh Save để lưu, n
 B. Lệnh Save chỉ lưu được ảnh có độ phân giải dưới 72 dpi.
 C. GIMP không làm việc được với tệp ảnh jpeg.
 D. Tệp jpg chỉ được tạo ra khi chuyển GIMP sang chế độ một cửa sổ.
-Lời giải: Lệnh Save trong GIMP chỉ sử dụng để lưu tệp tin đang làm việc ở định dạng xcf. Muốn có tệp jpg cần dùng lệnh xuất ảnh File → Export. GIMP vẫn làm việc được với bmp, jpeg, png,...
+Lời giải: Lệnh Save trong GIMP chỉ sử dụng để lưu tệp tin đang làm việc ở định dạng xcf. Muốn có tệp jpg cần dùng lệnh xuất ảnh File → Export As. GIMP vẫn làm việc được với bmp, jpeg, png,...
 
 Câu 20. Bạn Minh đang kéo khung chọn phần ảnh cần giữ lại bằng công cụ cắt ảnh nhưng đổi ý, không muốn cắt nữa. Minh nhấn phím nào để bỏ chọn?
 A. Enter.
@@ -174,8 +174,8 @@ Câu 1. Bạn Minh dùng phần mềm GIMP để chỉnh các ảnh kỉ yếu c
 a) GIMP là phần mềm nguồn mở, được sử dụng miễn phí để chỉnh sửa ảnh bitmap. (Đ)
 b) GIMP chỉ làm việc được với tệp ảnh định dạng bmp, không mở được ảnh jpeg hay png. (S)
 c) Minh có thể mở tệp ảnh bằng lệnh File → Open hoặc kéo thả tệp ảnh vào màn hình GIMP. (Đ)
-d) Chế độ hiển thị mặc định của GIMP là chế độ một cửa sổ. (S)
-Lời giải: a) Đúng theo SGK (GNU Image Manipulation Program). b) GIMP làm việc được với nhiều loại tệp như bmp, jpeg, png,... c) Đúng theo SGK. d) Chế độ mặc định là nhiều cửa sổ, mỗi cửa sổ hiển thị một chức năng; muốn dùng một cửa sổ thì chọn Windows → Single-window Mode.
+d) Muốn phóng to ảnh trên màn hình để quan sát chi tiết, Minh bắt buộc phải tăng số điểm ảnh của ảnh bằng Image → Scale Image. (S)
+Lời giải: a) Đúng theo SGK (GNU Image Manipulation Program). b) GIMP làm việc được với nhiều loại tệp như bmp, jpeg, png,... c) Đúng theo SGK. d) Phóng to, thu nhỏ để quan sát dùng công cụ Zoom, không làm thay đổi ảnh; Image → Scale Image dùng để thay đổi kích thước, độ phân giải thật của ảnh.
 
 Câu 2. Một ảnh chụp có 2400 × 3000 điểm ảnh, độ phân giải 300 dpi.
 a) Ảnh có 7 200 000 điểm ảnh, tức là khoảng 7,2 megapixel. (Đ)
@@ -194,6 +194,6 @@ Lời giải: a) Đúng theo SGK. b) Hộp quản lí lớp ảnh và kênh màu
 Câu 4. Bạn Hằng có một ảnh chụp bị nghiêng, muốn xoay cho thẳng, cắt bớt phần thừa rồi xuất ra tệp ảnh.
 a) Trong hộp Rotate, Hằng có thể thay đổi giá trị góc quay (Angle) và tâm quay rồi nháy nút Rotate để xoay ảnh. (Đ)
 b) Khi cắt ảnh, Hằng có thể kéo thả các nút trên khung để thay đổi kích thước và vị trí của khung hình. (Đ)
-c) Ngay khi kéo thả xong khung chọn, ảnh tự động được cắt mà không cần nhấn phím nào. (S)
+c) Ngay khi kéo thả xong khung chọn, ảnh tự động được cắt mà không cần thao tác gì thêm. (S)
 d) Trong hộp thoại Export Image, muốn đổi định dạng ảnh thì nháy chuột vào ô Select File Type và chọn loại định dạng. (Đ)
-Lời giải: a) Đúng theo SGK. b) Đúng theo SGK. c) Phải nhấn phím Enter để hoàn thành việc cắt ảnh. d) Đúng theo SGK.
+Lời giải: a) Đúng theo SGK. b) Đúng theo SGK. c) Phải nhấn phím Enter (hoặc nháy chuột bên trong khung cắt) để hoàn thành việc cắt ảnh. d) Đúng theo SGK.

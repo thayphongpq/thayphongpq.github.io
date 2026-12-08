@@ -22,12 +22,12 @@ B. kích thước thư từ lớn đến nhỏ.
 D. số lượng tệp đính kèm trong thư.
 Lời giải: Thư điện tử trong hộp thư (Inbox) thường được hiển thị theo trình tự thời gian thư được gửi tới, vì vậy thư cũ khó tìm lại nếu không đánh dấu, phân loại.
 
-Câu 4. Theo SGK, để tạo nhãn trong Gmail, sau khi nháy chuột vào Danh sách mở rộng ở bên trái cửa sổ, em nháy chuột vào mục nào?
+Câu 4. Trên Gmail ở máy tính, để tạo một nhãn, em nháy biểu tượng nào nằm cạnh tiêu đề Nhãn ở cột bên trái?
 A. Soạn thư.
 *B. Tạo nhãn mới.
 C. Thùng rác.
 D. Thư rác.
-Lời giải: Tạo nhãn: truy cập Gmail, nháy chuột vào Danh sách mở rộng ở bên trái cửa sổ, nháy chuột vào Tạo nhãn mới, đặt tên nhãn rồi lưu lại.
+Lời giải: Tạo nhãn: ở cột bên trái, cạnh tiêu đề Nhãn, nháy biểu tượng Tạo nhãn mới (dấu +), nhập tên nhãn rồi nháy Tạo. Soạn thư dùng để viết thư mới; Thùng rác, Thư rác là nơi chứa thư đã xoá và thư rác.
 
 Câu 5. Theo SGK, Fanpage là
 A. nhóm trò chuyện riêng giữa hai người trên Facebook.
@@ -36,12 +36,12 @@ B. trang cá nhân bắt buộc của mọi người dùng Facebook.
 D. phần mềm phòng chống virus của Facebook.
 Lời giải: Fanpage là trang web trên Facebook giúp các tổ chức, doanh nghiệp quảng bá hình ảnh, thương hiệu và sản phẩm.
 
-Câu 6. Theo SGK, để tạo Fanpage, sau khi đăng nhập Facebook và nháy chuột vào biểu tượng Menu, trong mục Tạo em chọn
-A. Nhóm.
-*B. Trang.
-C. Sự kiện.
-D. Tin.
-Lời giải: Bước 1 của Nhiệm vụ 3: đăng nhập Facebook, nháy chuột vào biểu tượng Menu để mở danh sách các lệnh, trong mục Tạo chọn Trang.
+Câu 6. Facebook gọi Fanpage là “Trang”. Để tạo Fanpage trên máy tính, sau khi đăng nhập Facebook và nháy mục Trang ở cột bên trái, em nháy
+A. Tạo nhóm.
+*B. Tạo trang.
+C. Tạo sự kiện.
+D. Tạo tin.
+Lời giải: Bước 1 của Nhiệm vụ 3: đăng nhập Facebook, nháy mục Trang ở cột bên trái, nháy Tạo trang, chọn Trang công khai rồi làm tiếp theo hướng dẫn. Nhóm, sự kiện, tin là những thứ khác, không phải Fanpage.
 
 Câu 7. Theo SGK, Gmail tự động xác định và đánh dấu thư quan trọng dựa vào dấu hiệu nào sau đây?
 *A. Người gửi và tần suất gửi cho một người.
@@ -64,12 +64,12 @@ C. type=pdf
 D. pdf:file
 Lời giải: Theo Bài 7, để tìm thông tin dưới dạng tệp .pdf, nhập từ khoá cần tìm và bổ sung cụm từ filetype:pdf.
 
-Câu 10. Theo SGK, để thiết lập những người có thể xem các bài viết của mình trong tương lai trên Facebook, em mở phần cài đặt nào?
+Câu 10. Trong mục Cài đặt và quyền riêng tư của Facebook, công cụ nào hướng dẫn từng bước và giúp em kiểm soát ai có thể xem các bài viết trước đây và trong tương lai của mình?
 A. Thông báo.
-*B. Quyền riêng tư.
+*B. Kiểm tra quyền riêng tư.
 C. Ngôn ngữ và khu vực.
 D. Thanh toán.
-Lời giải: Nhiệm vụ 4 (Tìm hiểu và cài đặt quyền riêng tư trên Facebook): đăng nhập Facebook, chọn Cài đặt rồi Quyền riêng tư để mở trang thông tin, hướng dẫn và thiết lập những người có thể xem các bài viết trong tương lai.
+Lời giải: Nhiệm vụ 4: nháy ảnh đại diện, chọn Cài đặt và quyền riêng tư rồi Kiểm tra quyền riêng tư; công cụ này có phần kiểm soát ai có thể xem bài viết trước đây và trong tương lai. Thông báo, ngôn ngữ, thanh toán không quyết định người xem bài viết.
 
 Câu 11. Theo SGK, một cách thông dụng để thu hẹp phạm vi tìm kiếm, cho kết quả chính xác hơn là
 A. viết hoa toàn bộ từ khoá.
@@ -175,14 +175,14 @@ a) Khi tạo, lớp cần nhập tên cho Fanpage và chọn hạng mục phù h
 b) Sau khi tạo, lớp có thể đăng tải các bài viết, ảnh, video và sự kiện của trường, lớp lên Fanpage. (Đ)
 c) Mỗi tài khoản Facebook đã có sẵn đúng một Fanpage, không thể tạo thêm. (S)
 d) Muốn tạo Fanpage, lớp phải tạo nhãn trong Gmail trước. (S)
-Lời giải: a) Đúng: nhập tên trang, chọn hạng mục, nhập mô tả rồi hoàn thành. b) Đúng: SGK đề nghị tạo Fanpage của lớp để đăng tải các bài viết, ảnh, video và sự kiện của trường, lớp. c) Fanpage do người dùng tự tạo mới qua Menu, mục Tạo. d) Nhãn là chức năng của Gmail, không liên quan đến việc tạo Fanpage.
+Lời giải: a) Đúng: nhập tên trang, chọn hạng mục, có thể nhập tiểu sử rồi chọn Tạo Trang. b) Đúng: SGK đề nghị tạo Fanpage của lớp để đăng tải các bài viết, ảnh, video và sự kiện của trường, lớp. c) Fanpage do người dùng tự tạo mới (mục Trang, rồi Tạo trang). d) Nhãn là chức năng của Gmail, không liên quan đến việc tạo Fanpage.
 
 Câu 2. Bạn Mai dùng nhãn để phân loại thư trong Gmail.
 a) Nhãn chỉ dùng được cho thư đã gửi đi, không dùng được cho thư trong hộp thư đến. (S)
 b) Mai có thể tự đặt tên cho nhãn khi tạo, ví dụ "Học tập", "Giải trí". (Đ)
 c) Nếu Mai xoá một thư có gắn nhãn "Học tập" thì thư đó vẫn còn trong nhãn "Học tập". (S)
 d) Mai có thể chọn nhiều thư cùng lúc rồi gán chung một nhãn. (Đ)
-Lời giải: a) SGK hướng dẫn gán nhãn cho các thư trong hộp thư đến. b) Đúng: sau khi đặt tên nhãn thì lưu lại. c) Nhãn khác với thư mục: khi xoá một thư, thư đó bị xoá khỏi mọi nhãn đính kèm cũng như trong hộp thư đến. d) Đúng: ở bước chọn thư cần gán nhãn có thể chọn nhiều thư.
+Lời giải: a) SGK hướng dẫn gán nhãn cho các thư trong hộp thư đến. b) Đúng: khi tạo nhãn, em nhập tên nhãn rồi nháy Tạo. c) Nhãn khác với thư mục: khi xoá một thư, thư đó bị xoá khỏi mọi nhãn đính kèm cũng như trong hộp thư đến. d) Đúng: ở bước chọn thư cần gán nhãn có thể chọn nhiều thư.
 
 Câu 3. Bạn Tuấn tìm hiểu dấu quan trọng trong Gmail.
 a) Gmail có thể tự động đánh dấu thư quan trọng mà Tuấn không cần làm gì. (Đ)

@@ -71,12 +71,12 @@ B. Python.
 D. Microsoft Excel.
 Lời giải: Tuỳ tính chất công việc: thiết kế sản phẩm cần in với kích thước đa dạng (logo, biển quảng cáo) thì chọn Inkscape, xử lí ảnh thì dùng phần mềm GIMP.
 
-Câu 11. Khi tô màu chuyển cho một đối tượng, muốn thay đổi thông số của màu chuyển thì nháy vào biểu tượng nào phía dưới hộp thoại Fill and Stroke?
-A. Dấu cộng.
-*B. Cây bút.
-C. Ống hút màu.
-D. Dấu trừ.
-Lời giải: Nháy vào biểu tượng cây bút phía dưới hộp thoại Fill and Stroke để thay đổi thông số của màu chuyển. Ống hút màu dùng để sao chép màu.
+Câu 11. Sau khi tô màu chuyển cho một đối tượng, ta có thể thay đổi thông số của màu chuyển bằng cách nào?
+A. Chỉ có cách xoá đối tượng rồi vẽ lại.
+*B. Dùng bảng điều khiển hoặc kéo thả chuột tại các vị trí điều khiển.
+C. Nhấn tổ hợp phím Ctrl + D.
+D. Nháy vào nút có dấu “?” trong hộp thoại Fill and Stroke.
+Lời giải: Thông số của màu chuyển thay đổi được bằng bảng điều khiển (trên bản Inkscape mới, bảng này hiện ngay trong hộp thoại Fill and Stroke) hoặc kéo thả chuột tại các vị trí điều khiển trên hình (công cụ Gradient). Ctrl + D là tạo bản sao; nút “?” là huỷ đặt màu.
 
 Câu 12. Thuộc tính Start, End của hình tròn, hình elip trong Inkscape có đơn vị là
 A. xentimét.
@@ -156,11 +156,11 @@ D. Exclusion.
 Lời giải: Phép chia (Division, Ctrl + /): hình lớp dưới được chia thành các phần bởi đường nét của hình lớp trên. Cut Path cũng cắt hình lớp dưới nhưng kết quả là các hình mới không có màu.
 
 Câu 23. Bạn Hoa muốn tô cho hình tròn đúng màu xanh của một chiếc lá đã vẽ sẵn trên vùng làm việc (kiểu tô màu đồng nhất). Cách nhanh nhất là dùng
-A. biểu tượng cây bút phía dưới hộp thoại Fill and Stroke.
+A. kiểu tô hoa văn trong hộp thoại Fill and Stroke.
 B. nút có dấu “?” trong hộp thoại Fill and Stroke.
 C. thẻ Stroke style trong hộp thoại Fill and Stroke.
-*D. công cụ ống hút màu phía dưới hộp thoại Fill and Stroke.
-Lời giải: Khi sử dụng kiểu tô màu đồng nhất, ta có thể sao chép màu tại một vị trí nào đó trong vùng làm việc bằng công cụ ống hút màu phía dưới hộp thoại Fill and Stroke.
+*D. công cụ ống hút màu trong hộp thoại Fill and Stroke.
+Lời giải: Khi sử dụng kiểu tô màu đồng nhất, ta có thể sao chép màu tại một vị trí nào đó trong vùng làm việc bằng công cụ ống hút màu trong hộp thoại Fill and Stroke.
 
 Câu 24. Hai hình tròn bằng nhau chồng lên nhau một phần. Muốn chỉ giữ lại phần chung của hai hình (giống hình thấu kính), ta chọn hai hình rồi dùng lệnh nào?
 A. Path/Union.
