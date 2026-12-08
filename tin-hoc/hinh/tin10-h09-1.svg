@@ -1,57 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 380" width="520" height="380" font-family="Segoe UI, Arial, sans-serif">
-  <title>Truy cập chức năng bảo vệ chống virus: trong Settings chọn Windows Security, rồi chọn Virus &amp; threat protection</title>
+  <title>Truy cập chức năng bảo vệ chống virus trên Windows 11: trong Settings chọn Privacy &amp; security, Windows Security, rồi chọn Virus &amp; threat protection</title>
   <rect width="520" height="380" fill="#fbf8f1"/>
   <rect x="10" y="10" width="500" height="330" fill="#ffffff" stroke="#9aa5b1"/>
   <rect x="10" y="10" width="500" height="26" fill="#e9edf1" stroke="#9aa5b1"/>
   <text x="20" y="28" font-size="13" fill="#17283b">Settings</text>
   <rect x="11" y="37" width="175" height="302" fill="#f2f2f2"/>
-  <text x="24" y="58" font-size="13" fill="#17283b">⌂ Home</text>
-  <rect x="20" y="68" width="156" height="24" fill="#ffffff" stroke="#9aa5b1"/>
-  <text x="28" y="85" font-size="13" fill="#6b7785">Find a setting</text>
-  <text x="20" y="116" font-size="14" font-weight="700" fill="#17283b">Update &amp; Security</text>
+  <rect x="20" y="46" width="156" height="24" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="28" y="63" font-size="13" fill="#6b7785">Find a setting</text>
   <g font-size="13" fill="#17283b">
-    <text x="28" y="141">Windows Update</text>
-    <text x="28" y="164">Delivery Optimization</text>
-    <text x="28" y="187" font-weight="700">Windows Security</text>
-    <text x="28" y="210">Backup</text>
-    <text x="28" y="233">Troubleshoot</text>
-    <text x="28" y="256">Recovery</text>
+    <text x="28" y="96">System</text>
+    <text x="28" y="120">Bluetooth &amp; devices</text>
+    <text x="28" y="144">Network &amp; internet</text>
+    <text x="28" y="168">Apps</text>
+    <text x="28" y="192">Accounts</text>
+    <text x="28" y="216">Accessibility</text>
+    <text x="28" y="240" font-weight="700">Privacy &amp; security</text>
+    <text x="28" y="264">Windows Update</text>
   </g>
-  <rect x="20" y="172" width="148" height="22" fill="none" stroke="#d63031" stroke-width="2.2" rx="3"/>
-  <circle cx="176" cy="183" r="10" fill="#d63031"/>
-  <text x="176" y="188" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <text x="200" y="62" font-size="18" font-weight="700" fill="#17283b">Windows Security</text>
+  <rect x="20" y="225" width="148" height="22" fill="none" stroke="#d63031" stroke-width="2.2" rx="3"/>
+  <circle cx="176" cy="236" r="10" fill="#d63031"/>
+  <text x="176" y="241" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="200" y="56" font-size="13" fill="#6b7785">Privacy &amp; security ›</text>
+  <text x="200" y="78" font-size="18" font-weight="700" fill="#17283b">Windows Security</text>
   <g font-size="13" fill="#3d4b5a">
-    <text x="200" y="84">Windows Security is your home to view</text>
-    <text x="200" y="101">and manage the security and health of</text>
-    <text x="200" y="118">your device.</text>
+    <text x="200" y="98">Windows Security is your home to view</text>
+    <text x="200" y="115">and manage the security and health of</text>
+    <text x="200" y="132">your device.</text>
   </g>
-  <rect x="200" y="128" width="168" height="26" fill="#e9edf1" stroke="#9aa5b1"/>
-  <text x="284" y="146" font-size="13" fill="#17283b" text-anchor="middle">Open Windows Security</text>
-  <text x="200" y="180" font-size="14" font-weight="700" fill="#17283b">Protection areas</text>
+  <rect x="200" y="140" width="168" height="26" fill="#e9edf1" stroke="#9aa5b1"/>
+  <text x="284" y="158" font-size="13" fill="#17283b" text-anchor="middle">Open Windows Security</text>
+  <text x="200" y="186" font-size="14" font-weight="700" fill="#17283b">Protection areas</text>
   <g fill="#0b6aa2">
-    <path d="M207 192 l8 3 v6 c0 5 -4 8 -8 10 c-4 -2 -8 -5 -8 -10 v-6 z"/>
-    <circle cx="207" cy="242" r="7"/>
-    <rect x="200" y="273" width="14" height="14" rx="2"/>
-    <rect x="200" y="309" width="14" height="10" rx="2"/>
+    <path d="M207 196 l8 3 v6 c0 5 -4 8 -8 10 c-4 -2 -8 -5 -8 -10 v-6 z"/>
+    <circle cx="207" cy="244" r="7"/>
+    <rect x="200" y="275" width="14" height="14" rx="2"/>
+    <rect x="200" y="311" width="14" height="10" rx="2"/>
   </g>
   <g font-size="13">
-    <text x="224" y="201" fill="#17283b" font-weight="700">Virus &amp; threat protection</text>
-    <text x="224" y="217" fill="#6b7785">No actions needed.</text>
-    <text x="224" y="241" fill="#17283b">Account protection</text>
-    <text x="224" y="257" fill="#6b7785">No actions needed.</text>
-    <text x="224" y="283" fill="#17283b">Firewall &amp; network protection</text>
-    <text x="224" y="299" fill="#6b7785">No actions needed.</text>
-    <text x="224" y="317" fill="#17283b">App &amp; browser control</text>
-    <text x="224" y="333" fill="#6b7785">No actions needed.</text>
+    <text x="224" y="205" fill="#17283b" font-weight="700">Virus &amp; threat protection</text>
+    <text x="224" y="221" fill="#6b7785">No actions needed.</text>
+    <text x="224" y="243" fill="#17283b">Account protection</text>
+    <text x="224" y="259" fill="#6b7785">No actions needed.</text>
+    <text x="224" y="285" fill="#17283b">Firewall &amp; network protection</text>
+    <text x="224" y="301" fill="#6b7785">No actions needed.</text>
+    <text x="224" y="319" fill="#17283b">App &amp; browser control</text>
+    <text x="224" y="335" fill="#6b7785">No actions needed.</text>
   </g>
-  <rect x="194" y="186" width="218" height="38" fill="none" stroke="#d63031" stroke-width="2.2" rx="3"/>
-  <circle cx="424" cy="205" r="10" fill="#d63031"/>
-  <text x="424" y="210" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <circle cx="30" cy="361" r="10" fill="#d63031"/>
-  <text x="30" y="366" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <text x="46" y="366" font-size="14" fill="#17283b">Chọn Windows Security</text>
-  <circle cx="240" cy="361" r="10" fill="#d63031"/>
-  <text x="240" y="366" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <text x="256" y="366" font-size="14" fill="#17283b">Chọn Virus &amp; threat protection</text>
+  <rect x="194" y="190" width="218" height="38" fill="none" stroke="#d63031" stroke-width="2.2" rx="3"/>
+  <circle cx="424" cy="209" r="10" fill="#d63031"/>
+  <text x="424" y="214" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <circle cx="22" cy="361" r="10" fill="#d63031"/>
+  <text x="22" y="366" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="37" y="366" font-size="13" fill="#17283b">Privacy &amp; security → Windows Security</text>
+  <circle cx="300" cy="361" r="10" fill="#d63031"/>
+  <text x="300" y="366" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="315" y="366" font-size="13" fill="#17283b">Virus &amp; threat protection</text>
 </svg>

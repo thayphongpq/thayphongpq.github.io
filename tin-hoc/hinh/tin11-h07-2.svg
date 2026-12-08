@@ -2,7 +2,7 @@
   <title>Ví dụ tìm kiếm thông tin dưới dạng tệp .pdf: ô tìm kiếm có từ khoá tuyển sinh Đại học Dược Hà Nội 2022 kèm cụm từ filetype:pdf</title>
   <rect width="520" height="150" fill="#fbf8f1"/>
   <rect x="10" y="20" width="500" height="44" rx="22" fill="#ffffff" stroke="#c4ccd4"/>
-  <text x="28" y="47" font-size="14" fill="#17283b">tuyển sinh Đại học Dược Hà Nội 2022 + <tspan font-weight="700" fill="#c0392b">filetype:pdf</tspan></text>
+  <text x="28" y="47" font-size="14" fill="#17283b">tuyển sinh Đại học Dược Hà Nội 2022 <tspan font-weight="700" fill="#c0392b">filetype:pdf</tspan></text>
   <text x="398" y="48" font-size="16" fill="#6b7785">×</text>
   <rect x="420" y="36" width="18" height="12" rx="2" fill="none" stroke="#6b7785"/>
   <rect x="452" y="31" width="8" height="13" rx="4" fill="#ea4335"/>
@@ -11,9 +11,9 @@
   <line x1="488" y1="45" x2="493" y2="50" stroke="#4285f4" stroke-width="2"/>
   <g font-size="13" fill="#17283b">
     <text x="20" y="94">Từ khoá cần tìm</text>
-    <text x="250" y="94">+ cụm từ <tspan font-weight="700" fill="#c0392b">filetype:pdf</tspan></text>
+    <text x="250" y="94">thêm cụm từ <tspan font-weight="700" fill="#c0392b">filetype:pdf</tspan></text>
     <text x="20" y="114" fill="#6b7785">(nội dung thông tin muốn tìm)</text>
     <text x="250" y="114" fill="#6b7785">(chỉ lấy kết quả là tệp .pdf)</text>
   </g>
-  <text x="20" y="140" font-size="13" fill="#0b6aa2">Chính xác hơn: tuyển sinh 2022 "đại học Dược Hà Nội" + filetype:pdf</text>
+  <text x="20" y="140" font-size="13" fill="#0b6aa2">Chính xác hơn: tuyển sinh 2022 "đại học Dược Hà Nội" filetype:pdf</text>
 </svg>

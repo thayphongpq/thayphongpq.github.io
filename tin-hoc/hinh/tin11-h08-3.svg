@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 400" width="520" height="400" font-family="Segoe UI, Arial, sans-serif">
-  <title>Giao diện tạo Trang (Fanpage): nhập tên trang, chọn hạng mục, nhập mô tả, chọn Tạo Trang; bên phải là cửa sổ xem trước</title>
+  <title>Giao diện tạo Trang (Fanpage): nhập tên trang, chọn hạng mục, nhập tiểu sử (SGK: mô tả), chọn Tạo Trang; bên phải là cửa sổ xem trước</title>
   <rect width="520" height="400" fill="#fbf8f1"/>
   <!-- chú thích trái -->
   <g font-size="13" fill="#17283b">
@@ -10,8 +10,9 @@
     <text x="14" y="166"><tspan font-weight="700">2.</tspan> Chọn hạng mục</text>
     <text x="28" y="183">phù hợp trong</text>
     <text x="28" y="200">danh sách</text>
-    <rect x="6" y="226" width="130" height="26" rx="4" fill="#ffffff" stroke="#3fa9d8"/>
-    <text x="14" y="244"><tspan font-weight="700">3.</tspan> Nhập mô tả</text>
+    <rect x="6" y="220" width="130" height="40" rx="4" fill="#ffffff" stroke="#3fa9d8"/>
+    <text x="14" y="236"><tspan font-weight="700">3.</tspan> Nhập tiểu sử</text>
+    <text x="28" y="253">(không bắt buộc)</text>
     <rect x="6" y="292" width="130" height="40" rx="4" fill="#ffffff" stroke="#3fa9d8"/>
     <text x="14" y="308"><tspan font-weight="700">4.</tspan> Chọn <tspan font-weight="700">Tạo Trang</tspan></text>
     <text x="28" y="325">để hoàn thành</text>
@@ -39,7 +40,7 @@
     <rect x="167" y="174" width="82" height="22" rx="4" fill="#e7f0fd"/>
     <text x="173" y="190" fill="#1a5fb4">Giáo dục ×</text>
     <rect x="160" y="220" width="170" height="60" rx="5" fill="#ffffff" stroke="#9aa5b1"/>
-    <text x="167" y="239" fill="#5b6877">Mô tả</text>
+    <text x="167" y="239" fill="#5b6877">Tiểu sử (không bắt buộc)</text>
     <rect x="160" y="298" width="170" height="28" rx="5" fill="#1b74e4"/>
     <text x="245" y="317" fill="#ffffff" font-weight="700" text-anchor="middle">Tạo Trang</text>
   </g>
@@ -59,7 +60,7 @@
     <text x="464" y="225" text-anchor="middle">Nhắn tin</text>
     <rect x="346" y="240" width="158" height="54" rx="6" fill="#f0f2f5"/>
     <text x="354" y="260" font-weight="700">Giới thiệu</text>
-    <text x="354" y="282" fill="#5b6877">Mô tả</text>
+    <text x="354" y="282" fill="#5b6877">Tiểu sử</text>
   </g>
   <!-- chú thích phải -->
   <line x1="425" y1="294" x2="425" y2="362" stroke="#3fa9d8" stroke-width="2"/>

@@ -1,40 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif">
-  <title>Trang tuỳ chỉnh chuột Mouse trong Settings: Select your primary button, Cursor speed, Roll the mouse wheel to scroll</title>
+  <title>Trang Bluetooth &amp; devices, Mouse trong Settings của Windows 11: Primary mouse button, Mouse pointer speed, Enhance pointer precision, Scrolling</title>
   <rect width="520" height="330" fill="#fbf8f1"/>
-  <rect x="10" y="10" width="500" height="250" fill="#ffffff" stroke="#9aa5b1"/>
-  <text x="26" y="42" font-size="20" fill="#17283b">Mouse</text>
+  <rect x="10" y="10" width="500" height="262" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="26" y="40" font-size="18" fill="#17283b">Bluetooth &amp; devices  ›  Mouse</text>
+  <!-- hàng 1 -->
+  <rect x="20" y="54" width="480" height="32" rx="4" fill="#f3f5f8"/>
+  <text x="32" y="75" font-size="13" fill="#17283b">Primary mouse button</text>
+  <rect x="372" y="59" width="84" height="22" rx="3" fill="#ffffff" stroke="#6b7785"/>
+  <text x="382" y="75" font-size="13" fill="#17283b">Left ⌄</text>
+  <rect x="17" y="51" width="446" height="38" fill="none" stroke="#d63031" stroke-width="2" rx="4"/>
+  <circle cx="482" cy="70" r="9" fill="#d63031"/>
+  <text x="482" y="75" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <!-- hàng 2 -->
+  <rect x="20" y="94" width="480" height="32" rx="4" fill="#f3f5f8"/>
+  <text x="32" y="115" font-size="13" fill="#17283b">Mouse pointer speed</text>
+  <line x1="320" y1="110" x2="456" y2="110" stroke="#9aa5b1" stroke-width="3"/>
+  <line x1="320" y1="110" x2="388" y2="110" stroke="#0b6aa2" stroke-width="3"/>
+  <circle cx="388" cy="110" r="7" fill="#0b6aa2"/>
+  <rect x="17" y="91" width="446" height="38" fill="none" stroke="#d63031" stroke-width="2" rx="4"/>
+  <circle cx="482" cy="110" r="9" fill="#d63031"/>
+  <text x="482" y="115" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <!-- hàng 3 -->
+  <rect x="20" y="134" width="480" height="32" rx="4" fill="#f3f5f8"/>
+  <text x="32" y="155" font-size="13" fill="#17283b">Enhance pointer precision</text>
+  <text x="396" y="155" font-size="13" fill="#17283b">On</text>
+  <rect x="422" y="142" width="34" height="16" rx="8" fill="#0b6aa2"/>
+  <circle cx="448" cy="150" r="5" fill="#ffffff"/>
+  <!-- Scrolling -->
+  <text x="26" y="188" font-size="14" font-weight="700" fill="#17283b">Scrolling</text>
+  <rect x="20" y="196" width="480" height="32" rx="4" fill="#f3f5f8"/>
+  <text x="32" y="217" font-size="13" fill="#17283b">Roll the mouse wheel to scroll</text>
+  <rect x="290" y="201" width="166" height="22" rx="3" fill="#ffffff" stroke="#6b7785"/>
+  <text x="298" y="217" font-size="13" fill="#17283b">Multiple lines at a time ⌄</text>
+  <rect x="20" y="234" width="480" height="32" rx="4" fill="#f3f5f8"/>
+  <text x="32" y="255" font-size="13" fill="#17283b">Lines to scroll at a time</text>
+  <line x1="320" y1="250" x2="456" y2="250" stroke="#9aa5b1" stroke-width="3"/>
+  <line x1="320" y1="250" x2="346" y2="250" stroke="#0b6aa2" stroke-width="3"/>
+  <circle cx="346" cy="250" r="7" fill="#0b6aa2"/>
+  <!-- chú thích -->
   <g font-size="13" fill="#17283b">
-    <text x="26" y="70">Select your primary button</text>
-    <text x="26" y="132">Cursor speed</text>
-    <text x="26" y="176">Roll the mouse wheel to scroll</text>
-    <text x="26" y="232">Choose how many lines to scroll each time</text>
+    <circle cx="26" cy="292" r="9" fill="#d63031"/>
+    <text x="26" y="297" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="42" y="297">Nút ưu tiên: Left (trái) hoặc Right (phải, cho người thuận tay trái)</text>
+    <circle cx="26" cy="317" r="9" fill="#d63031"/>
+    <text x="26" y="322" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="42" y="322">Kéo con trượt sang phải: tăng, sang trái: giảm tốc độ chuột</text>
   </g>
-  <rect x="26" y="78" width="62" height="26" fill="#ffffff" stroke="#6b7785"/>
-  <text x="36" y="96" font-size="13" fill="#17283b">Left ⌄</text>
-  <rect x="21" y="73" width="72" height="36" fill="none" stroke="#d63031" stroke-width="2" rx="3"/>
-  <line x1="26" y1="148" x2="200" y2="148" stroke="#9aa5b1" stroke-width="3"/>
-  <line x1="26" y1="148" x2="84" y2="148" stroke="#0b6aa2" stroke-width="3"/>
-  <rect x="80" y="138" width="8" height="20" rx="3" fill="#0b6aa2"/>
-  <rect x="21" y="117" width="188" height="45" fill="none" stroke="#d63031" stroke-width="2" rx="3"/>
-  <rect x="26" y="184" width="176" height="26" fill="#ffffff" stroke="#6b7785"/>
-  <text x="36" y="202" font-size="13" fill="#17283b">Multiple lines at a time ⌄</text>
-  <line x1="26" y1="246" x2="200" y2="246" stroke="#9aa5b1" stroke-width="3"/>
-  <rect x="26" y="236" width="8" height="20" rx="3" fill="#0b6aa2"/>
-  <text x="330" y="70" font-size="14" fill="#17283b">Related settings</text>
-  <g font-size="13" fill="#0b6aa2">
-    <text x="330" y="94">Adjust mouse &amp; cursor size</text>
-    <text x="330" y="116">Additional mouse options</text>
-  </g>
-  <g font-size="13" fill="#17283b">
-    <circle cx="26" cy="282" r="9" fill="#d63031"/>
-    <text x="26" y="287" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-    <text x="42" y="287">Nút ưu tiên: Left (trái) hoặc Right (phải, cho người thuận tay trái)</text>
-    <circle cx="26" cy="310" r="9" fill="#d63031"/>
-    <text x="26" y="315" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-    <text x="42" y="315">Kéo con trượt Cursor speed sang phải: tăng, sang trái: giảm tốc độ</text>
-  </g>
-  <circle cx="106" cy="91" r="9" fill="#d63031"/>
-  <text x="106" y="96" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <circle cx="222" cy="140" r="9" fill="#d63031"/>
-  <text x="222" y="145" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
 </svg>

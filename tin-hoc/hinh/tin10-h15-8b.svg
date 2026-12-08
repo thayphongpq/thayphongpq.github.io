@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 400" width="520" height="400" font-family="Segoe UI, Arial, sans-serif">
+<title>Hộp thoại Export của Inkscape bản mới (1.2 trở đi), sơ đồ giản lược</title>
+<rect width="520" height="400" fill="#fbf8f1"/>
+<!-- khung hộp thoại -->
+<rect x="10" y="10" width="330" height="380" rx="4" fill="#fff" stroke="#9aa3ad" stroke-width="1.2"/>
+<rect x="10" y="10" width="330" height="28" rx="4" fill="#eef0f3"/>
+<line x1="10" y1="38" x2="340" y2="38" stroke="#9aa3ad"/>
+<text x="20" y="29" font-size="13" fill="#17283b">Export (Shift+Ctrl+E)</text>
+<g font-size="13" fill="#17283b">
+<!-- hai thẻ -->
+<rect x="20" y="46" width="100" height="24" rx="3" fill="#dfe8f3" stroke="#9aa3ad"/>
+<text x="70" y="63" text-anchor="middle" font-weight="700">Single File</text>
+<rect x="124" y="46" width="104" height="24" rx="3" fill="#f4f5f7" stroke="#9aa3ad"/>
+<text x="176" y="63" text-anchor="middle">Batch Export</text>
+<!-- vùng xuất -->
+<rect x="20" y="82" width="75" height="24" rx="3" fill="#f4f5f7" stroke="#9aa3ad"/>
+<rect x="97" y="82" width="75" height="24" rx="3" fill="#c9c2bd" stroke="#9aa3ad"/>
+<rect x="174" y="82" width="75" height="24" rx="3" fill="#f4f5f7" stroke="#9aa3ad"/>
+<rect x="251" y="82" width="75" height="24" rx="3" fill="#f4f5f7" stroke="#9aa3ad"/>
+<text x="57.5" y="99" text-anchor="middle">Document</text>
+<text x="134.5" y="99" text-anchor="middle">Page</text>
+<text x="211.5" y="99" text-anchor="middle">Selection</text>
+<text x="288.5" y="99" text-anchor="middle">Custom</text>
+<!-- xem trước -->
+<rect x="20" y="116" width="306" height="80" rx="3" fill="#f7f7f7" stroke="#c4cad1"/>
+<rect x="142" y="122" width="48" height="68" fill="#f3c45b" stroke="#9aa3ad"/>
+<rect x="142" y="160" width="48" height="30" fill="#3fb6a8"/>
+<text x="200" y="160" fill="#5b6877">(xem trước)</text>
+<!-- Image Size -->
+<text x="20" y="220" font-weight="700">Image Size</text>
+<text x="20" y="246">Width</text>
+<rect x="66" y="231" width="70" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="72" y="246">379</text>
+<text x="142" y="246">px</text>
+<text x="180" y="246">DPI</text>
+<rect x="210" y="231" width="70" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="216" y="246">200.00</text>
+<text x="20" y="274">Height</text>
+<rect x="66" y="259" width="70" height="22" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="72" y="274">883</text>
+<text x="142" y="274">px</text>
+<!-- tuỳ chọn -->
+<rect x="22" y="292" width="11" height="11" fill="#fff" stroke="#5b6877"/>
+<text x="40" y="302">Export Selected Only</text>
+<!-- tên tệp, định dạng, nút Export -->
+<line x1="20" y1="316" x2="330" y2="316" stroke="#e3dccd"/>
+<rect x="20" y="326" width="196" height="24" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="26" y="343">C:\Quang_cao\To_roi.png</text>
+<rect x="222" y="326" width="104" height="24" rx="3" fill="#f4f5f7" stroke="#9aa3ad"/>
+<text x="230" y="343">PNG ▾</text>
+<rect x="246" y="358" width="80" height="24" rx="3" fill="#dfe8f3" stroke="#9aa3ad"/>
+<text x="286" y="375" text-anchor="middle" font-weight="700">Export</text>
+</g>
+<!-- chú thích tiếng Việt -->
+<g stroke="#b45309" stroke-width="1.2" fill="none">
+<line x1="328" y1="94" x2="358" y2="94"/>
+<line x1="286" y1="256" x2="358" y2="256"/>
+<line x1="328" y1="338" x2="358" y2="338"/>
+<line x1="328" y1="370" x2="358" y2="370"/>
+</g>
+<g font-size="13" fill="#b45309">
+<text x="362" y="90" font-weight="700">Vùng xuất ảnh</text>
+<text x="362" y="107">Document, Page,</text>
+<text x="362" y="124">Selection, Custom</text>
+<text x="362" y="252" font-weight="700">Image Size</text>
+<text x="362" y="269">Kích thước (px) và</text>
+<text x="362" y="286">độ phân giải (DPI)</text>
+<text x="362" y="334" font-weight="700">Tên tệp + định dạng</text>
+<text x="362" y="351">(chọn PNG)</text>
+<text x="362" y="374" font-weight="700">Export: xuất tệp</text>
+</g>
+</svg>

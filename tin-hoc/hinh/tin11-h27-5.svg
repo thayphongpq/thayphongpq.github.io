@@ -20,7 +20,7 @@
   <!-- chú thích -->
   <line x1="266" y1="32" x2="224" y2="32" stroke="#d63a2f" stroke-width="1.4"/>
   <text x="270" y="30" font-size="14" fill="#17283b">Dây điện vắt ngang trời</text>
-  <text x="270" y="48" font-size="13" fill="#5c6b7a">→ xoá bằng Healing</text>
+  <text x="270" y="48" font-size="13" fill="#5c6b7a">→ xoá bằng Heal</text>
   <line x1="266" y1="100" x2="234" y2="96" stroke="#d63a2f" stroke-width="1.4"/>
   <text x="270" y="98" font-size="14" fill="#17283b">Vạch đen sát lá cây</text>
   <text x="270" y="116" font-size="13" fill="#5c6b7a">→ xoá bằng Clone, cọ nhỏ</text>

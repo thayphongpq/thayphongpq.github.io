@@ -1,27 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 170" width="520" height="170" font-family="Segoe UI, Arial, sans-serif">
-  <title>Các thuộc tính khoá của lớp trong hộp Layers: sau chữ Lock có ba biểu tượng – cây cọ (khoá điểm ảnh), mũi tên bốn chiều (khoá vị trí và kích thước lớp), ô caro (khoá kênh Alpha)</title>
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 210" width="520" height="210" font-family="Segoe UI, Arial, sans-serif">
+  <title>Các thuộc tính khoá của lớp (GIMP bản mới): nháy ô khoá cạnh hình con mắt của lớp, danh sách khoá hiện ra gồm Lock pixels (khoá điểm ảnh), Lock position and size (khoá vị trí và kích thước lớp), Lock visibility (khoá ẩn/hiện lớp), Lock alpha channel (khoá kênh Alpha)</title>
   <defs>
     <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d63a2f"/></marker>
     <pattern id="caro" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><rect width="4" height="4" fill="#9aa5b1"/><rect x="4" y="4" width="4" height="4" fill="#9aa5b1"/></pattern>
   </defs>
-  <rect width="520" height="170" fill="#fbf8f1"/>
-  <rect x="120" y="50" width="280" height="50" rx="4" fill="#fff" stroke="#9aa5b1"/>
-  <text x="136" y="83" font-size="20" fill="#17283b">Lock</text>
-  <!-- cọ: điểm ảnh -->
-  <line x1="208" y1="88" x2="224" y2="66" stroke="#2f5f8f" stroke-width="4" stroke-linecap="round"/>
-  <path d="M204 92 l6 -6 l3 3 z" fill="#c9a227"/>
-  <!-- mũi tên bốn chiều: vị trí -->
-  <g stroke="#2f5f8f" stroke-width="3" stroke-linecap="round" fill="none">
-    <line x1="262" y1="62" x2="262" y2="92"/><line x1="247" y1="77" x2="277" y2="77"/>
-  </g>
-  <g fill="#2f5f8f"><path d="M262 58 l-5 7 h10 z"/><path d="M262 96 l-5 -7 h10 z"/><path d="M243 77 l7 -5 v10 z"/><path d="M281 77 l-7 -5 v10 z"/></g>
-  <!-- ô caro: alpha -->
-  <rect x="304" y="64" width="26" height="26" fill="url(#caro)" stroke="#555"/>
-  <!-- chú thích -->
-  <line x1="214" y1="130" x2="214" y2="96" stroke="#d63a2f" stroke-width="1.6" marker-end="url(#mt)"/>
-  <text x="214" y="150" font-size="14" fill="#17283b" text-anchor="middle">Điểm ảnh</text>
-  <line x1="262" y1="30" x2="262" y2="56" stroke="#d63a2f" stroke-width="1.6" marker-end="url(#mt)"/>
-  <text x="262" y="22" font-size="14" fill="#17283b" text-anchor="middle">Vị trí và kích thước lớp</text>
-  <line x1="420" y1="77" x2="334" y2="77" stroke="#d63a2f" stroke-width="1.6" marker-end="url(#mt)"/>
-  <text x="426" y="82" font-size="14" fill="#17283b">Kênh Alpha</text>
+  <rect width="520" height="210" fill="#fbf8f1"/>
+  <!-- một lớp trong hộp Layers -->
+  <text x="14" y="40" font-size="14" fill="#5c6b7a">Một lớp trong hộp Layers</text>
+  <rect x="14" y="54" width="190" height="38" fill="#fff" stroke="#9aa5b1"/>
+  <ellipse cx="32" cy="73" rx="10" ry="5.5" fill="none" stroke="#17283b" stroke-width="1.6"/><circle cx="32" cy="73" r="3" fill="#17283b"/>
+  <rect x="50" y="65" width="16" height="16" fill="#fff" stroke="#5c6b7a"/>
+  <circle cx="58" cy="73" r="13" fill="none" stroke="#d63a2f" stroke-width="2"/>
+  <rect x="80" y="60" width="34" height="26" fill="#cfe6fb" stroke="#9aa5b1"/>
+  <text x="122" y="78" font-size="14" fill="#17283b">Layer 1</text>
+  <text x="14" y="120" font-size="14" fill="#17283b">Nháy ô khoá (cạnh</text>
+  <text x="14" y="138" font-size="14" fill="#17283b">hình con mắt) để mở</text>
+  <text x="14" y="156" font-size="14" fill="#17283b">danh sách khoá</text>
+  <line x1="72" y1="80" x2="222" y2="104" stroke="#d63a2f" stroke-width="1.6" marker-end="url(#mt)"/>
+  <!-- danh sách khoá -->
+  <rect x="226" y="12" width="284" height="186" rx="6" fill="#fff" stroke="#9aa5b1"/>
+  <!-- 1 cọ -->
+  <line x1="240" y1="44" x2="254" y2="26" stroke="#2f5f8f" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M236 48 l5 -5 l3 3 z" fill="#c9a227"/>
+  <text x="270" y="34" font-size="14" font-weight="700" fill="#17283b">Lock pixels</text>
+  <text x="270" y="52" font-size="13" fill="#5c6b7a">khoá điểm ảnh</text>
+  <!-- 2 mũi tên bốn chiều -->
+  <g stroke="#2f5f8f" stroke-width="2.5" stroke-linecap="round" fill="none"><line x1="247" y1="66" x2="247" y2="90"/><line x1="235" y1="78" x2="259" y2="78"/></g>
+  <g fill="#2f5f8f"><path d="M247 62 l-4 6 h8 z"/><path d="M247 94 l-4 -6 h8 z"/><path d="M231 78 l6 -4 v8 z"/><path d="M263 78 l-6 -4 v8 z"/></g>
+  <text x="270" y="78" font-size="14" font-weight="700" fill="#17283b">Lock position and size</text>
+  <text x="270" y="96" font-size="13" fill="#5c6b7a">khoá vị trí và kích thước lớp</text>
+  <!-- 3 con mắt -->
+  <ellipse cx="247" cy="122" rx="11" ry="6" fill="none" stroke="#2f5f8f" stroke-width="2"/><circle cx="247" cy="122" r="3.5" fill="#2f5f8f"/>
+  <text x="270" y="122" font-size="14" font-weight="700" fill="#17283b">Lock visibility</text>
+  <text x="270" y="140" font-size="13" fill="#5c6b7a">khoá ẩn/hiện lớp (SGK không có)</text>
+  <!-- 4 caro -->
+  <rect x="236" y="155" width="22" height="22" fill="url(#caro)" stroke="#555"/>
+  <text x="270" y="166" font-size="14" font-weight="700" fill="#17283b">Lock alpha channel</text>
+  <text x="270" y="184" font-size="13" fill="#5c6b7a">khoá kênh Alpha</text>
 </svg>

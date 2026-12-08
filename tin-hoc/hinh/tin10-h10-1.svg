@@ -1,37 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 325" width="520" height="325" font-family="Segoe UI, Arial, sans-serif">
-  <title>Giao diện dịch đa ngữ của Google Translate: nút Văn bản (nhập trực tiếp), nút Tài liệu (nhập từ tệp), ngôn ngữ nguồn, ngôn ngữ đích, micro để đọc trực tiếp, khung nhập văn bản và khung chứa kết quả dịch</title>
+  <title>Giao diện dịch đa ngữ của Google Dịch (Google Translate) hiện nay: các nút Văn bản (nhập trực tiếp), Hình ảnh, Tài liệu (nhập từ tệp), Trang web; ngôn ngữ nguồn, ngôn ngữ đích, micro để đọc trực tiếp, khung nhập văn bản và khung chứa kết quả dịch</title>
   <rect width="520" height="325" fill="#fbf8f1"/>
   <!-- cửa sổ trình duyệt -->
   <rect x="8" y="70" width="504" height="216" fill="#ffffff" stroke="#9aa5b1"/>
   <rect x="8" y="70" width="504" height="24" fill="#dfe3e8" stroke="#9aa5b1"/>
-  <rect x="318" y="74" width="140" height="20" fill="#ffffff"/>
-  <text x="328" y="89" font-size="13" fill="#17283b">Google Dịch</text>
-  <text x="442" y="89" font-size="13" fill="#6b7785">×</text>
+  <rect x="330" y="74" width="134" height="20" fill="#ffffff"/>
+  <text x="340" y="89" font-size="13" fill="#17283b">Google Dịch</text>
+  <text x="450" y="89" font-size="13" fill="#6b7785">×</text>
   <text x="482" y="88" font-size="13" fill="#6b7785">— ×</text>
-  <rect x="318" y="98" width="188" height="18" rx="9" fill="#f1f3f4"/>
-  <text x="326" y="112" font-size="13" fill="#3d4b5a">translate.google.com/?hl=vi</text>
-  <text x="318" y="138" font-size="13" fill="#3d4b5a">≡</text>
-  <text x="334" y="139" font-size="16" fill="#3d4b5a"><tspan fill="#4285f4">G</tspan><tspan fill="#ea4335">o</tspan><tspan fill="#fbbc05">o</tspan><tspan fill="#4285f4">g</tspan><tspan fill="#34a853">l</tspan><tspan fill="#ea4335">e</tspan> Dịch</text>
-  <!-- nút Văn bản / Tài liệu -->
-  <rect x="18" y="150" width="82" height="24" rx="4" fill="#d2e3fc" stroke="#1a73e8"/>
+  <rect x="330" y="98" width="178" height="18" rx="9" fill="#f1f3f4"/>
+  <text x="336" y="112" font-size="13" fill="#3d4b5a">translate.google.com/?hl=vi</text>
+  <text x="330" y="138" font-size="13" fill="#3d4b5a">≡</text>
+  <text x="346" y="139" font-size="16" fill="#3d4b5a"><tspan fill="#4285f4">G</tspan><tspan fill="#ea4335">o</tspan><tspan fill="#fbbc05">o</tspan><tspan fill="#4285f4">g</tspan><tspan fill="#34a853">l</tspan><tspan fill="#ea4335">e</tspan> Dịch</text>
+  <!-- nút Văn bản / Hình ảnh / Tài liệu / Trang web -->
+  <rect x="18" y="150" width="82" height="24" rx="12" fill="#d2e3fc" stroke="#1a73e8"/>
   <text x="59" y="167" font-size="13" fill="#1a73e8" text-anchor="middle">文A Văn bản</text>
-  <rect x="108" y="150" width="72" height="24" rx="4" fill="#ffffff" stroke="#9aa5b1"/>
-  <text x="144" y="167" font-size="13" fill="#3d4b5a" text-anchor="middle">Tài liệu</text>
+  <rect x="104" y="150" width="66" height="24" rx="12" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="137" y="167" font-size="13" fill="#3d4b5a" text-anchor="middle">Hình ảnh</text>
+  <rect x="184" y="150" width="58" height="24" rx="12" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="213" y="167" font-size="13" fill="#3d4b5a" text-anchor="middle">Tài liệu</text>
+  <rect x="248" y="150" width="66" height="24" rx="12" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="281" y="167" font-size="13" fill="#3d4b5a" text-anchor="middle">Trang web</text>
   <!-- hàng ngôn ngữ -->
   <line x1="8" y1="182" x2="512" y2="182" stroke="#dfe3e8"/>
   <g font-size="13" fill="#3d4b5a">
-    <text x="18" y="200">PHÁT HIỆN NGÔN NGỮ</text>
-    <text x="162" y="200" fill="#1a73e8">VIỆT</text>
-    <text x="204" y="200">ANH</text>
+    <text x="18" y="200">Phát hiện ngôn ngữ</text>
+    <text x="162" y="200" fill="#1a73e8">Việt</text>
+    <text x="204" y="200">Anh</text>
     <text x="240" y="200">∨</text>
     <text x="262" y="200">⇄</text>
-    <text x="292" y="200" fill="#1a73e8">ANH</text>
-    <text x="334" y="200">VIỆT</text>
-    <text x="376" y="200">TRUNG (GIẢN THỂ)</text>
+    <text x="300" y="200" fill="#1a73e8">Anh</text>
+    <text x="340" y="200">Việt</text>
+    <text x="378" y="200">Trung (Giản thể)</text>
     <text x="496" y="200">∨</text>
   </g>
-  <line x1="160" y1="206" x2="196" y2="206" stroke="#1a73e8" stroke-width="2"/>
-  <line x1="290" y1="206" x2="322" y2="206" stroke="#1a73e8" stroke-width="2"/>
+  <line x1="160" y1="206" x2="192" y2="206" stroke="#1a73e8" stroke-width="2"/>
+  <line x1="298" y1="206" x2="326" y2="206" stroke="#1a73e8" stroke-width="2"/>
   <!-- hai khung -->
   <rect x="8" y="210" width="252" height="76" fill="#ffffff" stroke="#dfe3e8"/>
   <rect x="260" y="210" width="252" height="76" fill="#f1f3f4" stroke="#dfe3e8"/>
@@ -41,21 +45,20 @@
     <path d="M23 266 a7 7 0 0 0 14 0" fill="none" stroke="#3d4b5a" stroke-width="1.6"/>
     <rect x="29" y="273" width="2" height="5"/>
   </g>
-  <text x="200" y="276" font-size="13" fill="#6b7785">0 / 5000</text>
   <!-- nhãn trên -->
   <g font-size="13" fill="#b5541c" stroke="none">
     <text x="60" y="50" text-anchor="middle">Nhập trực tiếp</text>
-    <text x="144" y="24" text-anchor="middle">Nhập từ tệp</text>
-    <text x="184" y="50">Ngôn ngữ nguồn</text>
-    <text x="304" y="24" text-anchor="middle">Ngôn ngữ đích</text>
+    <text x="220" y="50">Nhập từ tệp</text>
+    <text x="176" y="24" text-anchor="middle">Ngôn ngữ nguồn</text>
+    <text x="318" y="24" text-anchor="middle">Ngôn ngữ đích</text>
   </g>
   <g stroke="#e67e22" stroke-width="1.5" fill="#e67e22">
     <line x1="60" y1="56" x2="60" y2="152"/>
-    <line x1="144" y1="30" x2="144" y2="152"/>
-    <line x1="176" y1="45" x2="176" y2="184"/>
-    <line x1="176" y1="45" x2="181" y2="45"/>
-    <line x1="304" y1="30" x2="304" y2="184"/>
-    <circle cx="60" cy="152" r="3"/><circle cx="144" cy="152" r="3"/><circle cx="176" cy="184" r="3"/><circle cx="304" cy="184" r="3"/>
+    <line x1="213" y1="45" x2="213" y2="152"/>
+    <line x1="213" y1="45" x2="218" y2="45"/>
+    <line x1="176" y1="30" x2="176" y2="184"/>
+    <line x1="318" y1="30" x2="318" y2="184"/>
+    <circle cx="60" cy="152" r="3"/><circle cx="213" cy="152" r="3"/><circle cx="176" cy="184" r="3"/><circle cx="318" cy="184" r="3"/>
     <!-- nhãn dưới -->
     <line x1="30" y1="280" x2="30" y2="298"/>
     <line x1="175" y1="236" x2="175" y2="298"/>

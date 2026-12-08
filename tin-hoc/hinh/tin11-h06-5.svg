@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 470" width="520" height="470" font-family="Segoe UI, Arial, sans-serif">
-  <title>Hộp thoại Chia sẻ với mọi người và nhóm: nhập địa chỉ thư điện tử, tích Thông báo cho những người này, chọn chế độ Người xem, Người nhận xét, Người chỉnh sửa, soạn lời nhắn, nháy Gửi</title>
+  <title>Hộp thoại Chia sẻ với mọi người và nhóm: nhập địa chỉ thư điện tử, tích Thông báo cho mọi người, chọn chế độ Người xem, Người nhận xét, Người chỉnh sửa, soạn lời nhắn, nháy Gửi</title>
   <rect width="520" height="470" fill="#fbf8f1"/>
   <rect x="10" y="10" width="500" height="300" rx="8" fill="#ffffff" stroke="#6b7785"/>
   <text x="24" y="40" font-size="16" fill="#17283b">← Chia sẻ với mọi người và nhóm</text>
@@ -24,7 +24,7 @@
   <!-- tích -->
   <rect x="24" y="122" width="14" height="14" fill="#0b6aa2"/>
   <text x="26" y="134" font-size="12" fill="#ffffff">✓</text>
-  <text x="46" y="134" font-size="13" fill="#17283b">Thông báo cho những người này</text>
+  <text x="46" y="134" font-size="13" fill="#17283b">Thông báo cho mọi người</text>
   <!-- lời nhắn -->
   <rect x="24" y="146" width="300" height="118" rx="4" fill="#f6f8fa" stroke="#c6ced6"/>
   <g font-size="13" fill="#17283b">
