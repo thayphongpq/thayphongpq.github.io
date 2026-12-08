@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, một tờ rơi quảng bá cho Hội chợ sách cần được thiết kế như thế nào?
+*A. Sáng sủa, dễ nắm bắt thông tin.
+B. Càng nhiều chữ nhỏ càng tốt để chứa được nhiều thông tin.
+C. Chỉ có hình ảnh, không cần bất kì dòng chữ nào.
+D. Dùng toàn màu tối để tờ rơi trông trang trọng.
+Lời giải: Tờ rơi cần được thiết kế sáng sủa, dễ nắm bắt thông tin để người xem nhanh chóng biết được sự kiện, thời gian, địa điểm.
+
+Câu 2. Khi thiết kế một hình vẽ gồm nhiều thành phần như tờ rơi Hội chợ sách trong Inkscape, ta nên làm theo cách nào?
+A. Vẽ toàn bộ tờ rơi thành một đối tượng duy nhất bằng một lần vẽ.
+*B. Chia nhỏ thành các nhóm đối tượng để vẽ, sau đó sắp xếp vào vị trí phù hợp và chỉnh sửa màu sắc.
+C. Nhập tất cả chữ vào một đối tượng văn bản rồi vẽ hình đè lên chữ.
+D. Vẽ các đối tượng theo thứ tự bất kì rồi xuất ngay ra tệp ảnh, không cần sắp xếp.
+Lời giải: Hình vẽ gồm một số thành phần, ta chia nhỏ thành các nhóm đối tượng (nền, dây cờ, sách và giá sách, văn bản, bóng hội thoại, nét đứt) để vẽ, sau đó sắp xếp các đối tượng vào vị trí phù hợp và chỉnh sửa màu sắc nếu cần.
+
+Câu 3. Trong Inkscape, lệnh Duplicate (nhấn tổ hợp phím Ctrl + D) dùng để
+A. xoá đối tượng đang được chọn.
+B. xuất đối tượng đang chọn ra tệp ảnh.
+*C. tạo bản sao của đối tượng đang được chọn.
+D. đặt văn bản chạy theo một đường cho trước.
+Lời giải: Duplicate (Ctrl + D) tạo bản sao của đối tượng đang chọn; ví dụ vẽ một tam giác rồi Duplicate và dịch chuyển sang bên cạnh để tạo dây tam giác.
+
+Câu 4. Để xuất sản phẩm đã hoàn thiện trong Inkscape ra tệp ảnh PNG, ta chọn lệnh nào?
+A. Path/Union.
+B. Text/Put on Path.
+C. Path/Object to Path.
+*D. File/Export PNG Image.
+Lời giải: Chọn lệnh File/Export PNG Image, thiết lập các thông số trong cửa sổ hiện ra rồi chọn Export để xuất ra tệp PNG.
+
+Câu 5. Trong cửa sổ Export PNG Image của Inkscape, mục Filename dùng để
+*A. khai báo tên tệp và đường dẫn tới tệp ảnh sẽ xuất ra.
+B. chọn vùng của bản vẽ sẽ được xuất ra.
+C. chọn màu nền cho ảnh sẽ xuất ra.
+D. đặt độ dày nét cho các đối tượng trong ảnh.
+Lời giải: Filename là tên tệp và đường dẫn tới tệp, ví dụ C:\Quang_cao\To_roi.png.
+
+Câu 6. Trong hộp thoại Fill and Stroke của Inkscape, muốn đường viền của đối tượng là nét đứt thì chọn kiểu nét ở ô nào?
+A. Width.
+*B. Dashes.
+C. Opacity.
+D. Units.
+Lời giải: Ô Dashes (thẻ Stroke style) dùng để chọn kiểu nét đứt cho đường viền của đối tượng.
+
+Câu 7. Phép hợp (Union) trong Inkscape cho kết quả là
+A. phần thuộc cả hai hình được chọn.
+B. phần hình thuộc các hình trừ đi phần giao nhau.
+*C. tất cả các phần thuộc một trong các hình đơn.
+D. hình lớp dưới được chia thành các phần bởi đường nét của hình lớp trên.
+Lời giải: Phép hợp (Union, Ctrl + +) là tất cả các phần thuộc một trong các hình đơn, tức là gộp các hình thành một hình.
+
+Câu 8. Phép giao (Intersection) trong Inkscape cho kết quả là
+A. tất cả các phần thuộc một trong các hình đơn.
+B. phần hình thuộc các hình trừ đi phần giao nhau.
+C. các hình mới không có màu, được cắt ra bởi các điểm giao ở viền.
+*D. phần thuộc cả hai hình được chọn.
+Lời giải: Phép giao (Intersection, Ctrl + *) là phần thuộc cả hai hình được chọn.
+
+Câu 9. Theo SGK, ở nhiệm vụ cuối của bài thực hành thiết kế tờ rơi, sản phẩm hoàn thiện được xuất ra tệp thuộc định dạng đồ hoạ nào?
+*A. Đồ hoạ điểm ảnh.
+B. Đồ hoạ vectơ.
+C. Đồ hoạ ba chiều.
+D. Đồ hoạ chuyển động.
+Lời giải: Nhiệm vụ cuối của bài là xuất sản phẩm hoàn thiện ra định dạng đồ hoạ điểm ảnh (tệp PNG) để dễ dàng sử dụng cho các mục đích khác.
+
+Câu 10. Khi vẽ nền tờ rơi, vì sao phải chọn tất cả các tam giác trong dây và thực hiện Union trước khi thực hiện Difference với hình chữ nhật xanh?
+A. Để đổi màu tất cả các tam giác thành màu xanh.
+*B. Để cả dây tam giác trở thành một hình duy nhất rồi mới làm phép hiệu với hình chữ nhật.
+C. Để dây tam giác tự động to bằng hình chữ nhật.
+D. Để xuất được dây tam giác ra tệp ảnh PNG.
+Lời giải: Union gộp các tam giác rời thành một hình duy nhất; khi đó phép hiệu giữa hình chữ nhật và dây tam giác (một hình) mới khoét được cả dây khỏi mép trên hình chữ nhật.
+
+Câu 11. Bóng hội thoại trên tờ rơi Hội chợ sách được tạo ra như thế nào?
+A. Vẽ hình chữ nhật và hình tròn, xếp chồng nhau rồi thực hiện Difference.
+B. Vẽ hai hình elip, xếp chồng nhau rồi thực hiện Exclusion.
+*C. Vẽ hình elip và hình tam giác, xếp chồng nhau rồi thực hiện Union.
+D. Vẽ hình elip và hình tam giác, xếp chồng nhau rồi thực hiện Intersection.
+Lời giải: Vẽ hình elip và hình tam giác, xếp hai hình chồng nhau và chọn Union; sau đó có thể chỉnh lại và tô màu phù hợp.
+
+Câu 12. Khi vẽ dây cờ tam giác, các tam giác được nhóm lại bằng lệnh Group trước khi co dãn. Tác dụng của việc nhóm là gì?
+A. Làm cho tất cả các tam giác có cùng một màu.
+B. Xoá đường viền của tất cả các tam giác.
+C. Tự động tô mỗi tam giác một màu khác nhau.
+*D. Co dãn được cả dây cùng lúc, các tam giác giữ nguyên vị trí so với nhau.
+Lời giải: Nhóm các tam giác lại bằng lệnh Group thì thao tác co dãn tác động lên cả nhóm, ta được dây tam giác lớn hơn, vừa với khung đã vẽ mà các tam giác vẫn giữ vị trí so với nhau.
+
+Câu 13. Để gáy sách có độ cong ở mép, SGK hướng dẫn làm như thế nào?
+*A. Thêm một hình chữ nhật hẹp cao bằng gáy, tô màu chuyển sắc đậm dần ra rìa ngoài.
+B. Tô toàn bộ gáy sách bằng một màu nhạt hơn màu của giá sách.
+C. Quay gáy sách đi một góc 90 độ rồi tô một màu đồng nhất.
+D. Thực hiện Union giữa gáy sách và hình chữ nhật làm giá sách.
+Lời giải: Thêm một hình chữ nhật có chiều cao bằng gáy sách, chiều rộng tương ứng với đoạn rìa và tô màu chuyển sắc sao cho màu ở rìa ngoài đậm hơn, màu phía trong bằng màu gáy sách.
+
+Câu 14. Trong cửa sổ Export PNG Image, khi chọn vùng xuất ảnh (Export area) là Selection thì
+A. chỉ xuất phần nền của bản vẽ.
+*B. chỉ xuất tệp ảnh cho các đối tượng đang được chọn.
+C. chỉ xuất các đối tượng văn bản.
+D. xuất tất cả các tệp trong cùng thư mục.
+Lời giải: Selection chỉ xuất tệp ảnh cho các đối tượng đang được chọn.
+
+Câu 15. Khi nhập các đoạn văn bản cho tờ rơi, vì sao mỗi nội dung nên là một đối tượng văn bản khác nhau?
+A. Vì Inkscape không cho nhập nhiều dòng trong một đối tượng văn bản.
+B. Vì như vậy tệp PNG xuất ra sẽ có dung lượng nhỏ hơn.
+*C. Để định dạng cỡ chữ, màu sắc riêng và sắp xếp từng đoạn vào vị trí tương ứng.
+D. Để các đoạn văn bản không thể bị sửa đổi về sau.
+Lời giải: Mỗi nội dung là một đối tượng khác nhau nên có thể định dạng cỡ chữ, màu sắc phù hợp cho từng đoạn rồi sắp xếp vào vị trí tương ứng trên tờ rơi.
+
+Câu 16. Bạn Lan đặt cụm chữ “Vào cửa tự do” vào bóng hội thoại nhưng không nhìn thấy chữ dù màu chữ khác màu bóng. Nguyên nhân có thể là gì?
+A. Cụm chữ chưa được xuất ra tệp PNG.
+B. Cụm chữ chưa được Union với bóng hội thoại.
+C. Bóng hội thoại chưa được tô màu chuyển sắc.
+*D. Cụm chữ đang nằm ở lớp dưới bóng hội thoại, cần chỉnh lớp (layer).
+Lời giải: Đối tượng ở lớp trên che đối tượng ở lớp dưới. Cần chỉnh lớp để cụm chữ nằm trên bóng hội thoại thì mới hiển thị phù hợp.
+
+Câu 17. Đặt một hình dạng dây tam giác (đỉnh chúc xuống) ở lớp trên, chồng lên mép trên của một hình chữ nhật xanh ở lớp dưới rồi thực hiện Difference. Kết quả là gì?
+*A. Hình chữ nhật xanh bị khoét các tam giác ở mép trên, mép trên thành hình răng cưa.
+B. Chỉ còn lại dây tam giác, hình chữ nhật biến mất.
+C. Chỉ còn lại phần chung của dây tam giác và hình chữ nhật.
+D. Hai hình nhập thành một, mép trên hình chữ nhật có thêm các tam giác nhô lên.
+Lời giải: Phép hiệu cho phần thuộc hình lớp dưới nhưng không thuộc hình lớp trên, nên các phần tam giác bị khoét khỏi hình chữ nhật, mép trên thành răng cưa.
+
+Câu 18. Ở bước cuối khi vẽ nền tờ rơi, hình chữ nhật màu vàng được vẽ với chiều rộng như thế nào?
+A. Gấp đôi chiều rộng của hình chữ nhật xanh.
+*B. Bằng chiều rộng của hình chữ nhật xanh.
+C. Bằng chiều cao của hình chữ nhật xanh.
+D. Bằng chiều rộng của một tam giác trong dây.
+Lời giải: Vẽ hình chữ nhật màu vàng có chiều rộng bằng chiều rộng của hình chữ nhật xanh, rồi đưa phần xanh có mép răng cưa vào phía dưới để hai phần nền khớp mép.
+
+Câu 19. Bạn An muốn đặt lại kích thước và độ phân giải cho ảnh tờ rơi sắp xuất ra. Trong cửa sổ Export PNG Image, An điều chỉnh thông số ở mục nào?
+A. Mục Export area.
+B. Mục Filename.
+*C. Mục Image size.
+D. Thẻ Stroke style của hộp thoại Fill and Stroke.
+Lời giải: Mục Image size là kích thước và độ phân giải của ảnh. Export area là vùng xuất ảnh, Filename là tên tệp và đường dẫn; thẻ Stroke style dùng để chỉnh kiểu nét, độ dày nét của đối tượng.
+
+Câu 20. Bạn Bình đã nhóm 9 lá cờ tam giác bằng Group. Khi chọn một lá rồi chọn màu cam thì cả dây đều đổi sang màu cam. Muốn tô mỗi lá một màu, Bình cần làm gì?
+A. Chọn cả dây rồi thực hiện Union.
+B. Chọn cả dây rồi thực hiện Difference.
+C. Xuất dây cờ ra tệp PNG rồi tô màu lại.
+*D. Bỏ nhóm bằng lệnh Ungroup rồi chọn từng lá để tô màu.
+Lời giải: Khi đang là nhóm, thao tác tô màu tác động lên cả nhóm. Bỏ nhóm dây tam giác bằng lệnh Ungroup thì mỗi tam giác là một đối tượng riêng và tô màu được riêng từng lá.
+
+Câu 21. Bạn Chi đã vẽ đoạn nét đứt ngăn cách thời gian và địa điểm nhưng thấy nét quá mảnh. Chi nên làm gì để nét dày hơn?
+*A. Mở hộp thoại Fill and Stroke, ở thẻ Stroke style tăng giá trị Width.
+B. Vẽ lại đoạn nét đứt bằng công cụ nhập văn bản.
+C. Kéo đoạn thẳng dài hơn theo chiều dọc.
+D. Đổi màu nền của tờ rơi cho đậm hơn.
+Lời giải: Độ dày nét được điều chỉnh ở ô Width trong thẻ Stroke style của hộp thoại Fill and Stroke; tăng Width thì nét dày hơn. Kéo dài đoạn thẳng chỉ làm nó dài ra.
+
+Câu 22. Bạn Dũng vẽ logo hình tròn và muốn dòng chữ “TIẾT KIỆM ĐIỆN, NƯỚC LÀ GÓP PHẦN BẢO VỆ MÔI TRƯỜNG” chạy vòng theo một đường tròn bao quanh logo. Dũng làm thế nào?
+A. Chọn đối tượng văn bản rồi chọn lệnh Text/Remove Manual Kerns.
+*B. Chọn đối tượng văn bản và đường tròn, sau đó chọn lệnh Text/Put on Path.
+C. Chọn đối tượng văn bản và đường tròn, sau đó chọn lệnh Path/Difference.
+D. Chọn đối tượng văn bản và đường tròn, sau đó chọn lệnh Group.
+Lời giải: Muốn đặt văn bản theo đường đã có, ta chọn đối tượng văn bản và đối tượng đường, sau đó chọn lệnh Text/Put on Path.
+
+Câu 23. Bạn Hà muốn vẽ chiếc lá từ một hình chữ nhật: cần đưa hình chữ nhật thành bốn cạnh với các điểm neo rời nhau để chỉnh sửa. Hà chọn lệnh nào?
+A. Path/Division.
+B. Path/Cut Path.
+*C. Path/Object to Path.
+D. Text/Remove Manual Kerns.
+Lời giải: Lệnh Path/Object to Path đưa hình chữ nhật thành bốn cạnh với các điểm neo rời nhau; sau đó có thể nhập điểm neo, chuyển điểm neo trơn để được hình chiếc lá.
+
+Câu 24. Bạn Mai vẽ nhiều quyển sách để xếp lên giá và muốn người xem nhận ra ba quyển thuộc cùng một bộ sách. Theo gợi ý trang trí gáy sách, Mai nên làm gì?
+A. Vẽ ba quyển đó nằm ngang, các quyển khác đứng.
+B. Tô ba quyển đó bằng màu trùng với màu giá sách.
+C. Đặt ba quyển đó ra ngoài giá sách.
+*D. Thêm dấu sao hoặc tròn giống nhau trên gáy của ba quyển đó.
+Lời giải: Để trang trí gáy sách có thể thêm các vạch phía trên và dưới, thêm dấu sao hoặc tròn cho những sách cùng bộ, thêm tên sách quay dọc theo gáy sách.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Tuấn vẽ phần nền cho tờ rơi Hội chợ sách trong Inkscape.
+a) Sau khi tạo được dây tam giác, Tuấn tạo bản sao cả dây để có hai dây, một dây để riêng dùng khi vẽ dây cờ. (Đ)
+b) Các phép ghép hình như Union, Difference được chọn trong bảng chọn Path. (Đ)
+c) Dây cờ tam giác đã tô màu được xếp ở dưới cùng, nằm bên dưới cụm nền tờ rơi. (S)
+d) Tuấn có thể đổi màu tô của hình chữ nhật nền bằng hộp thoại Fill and Stroke. (Đ)
+Lời giải: a) Đúng theo hướng dẫn: Duplicate cả dây để thu được hai dây, để riêng một dây cho phần sau. b) Các phép ghép được thực hiện bằng cách chọn lệnh trong bảng chọn Path. c) Dây tam giác được xếp lên trên cùng của cụm nền tờ rơi. d) Hộp thoại Fill and Stroke dùng để thiết lập màu tô, màu vẽ của đối tượng.
+
+Câu 2. Bạn Hằng vẽ sách và giá sách cho tờ rơi.
+a) Gáy sách được vẽ bằng một hình chữ nhật có chiều dài ứng với độ cao, chiều rộng ứng với độ dày của quyển sách. (Đ)
+b) Tên sách trên gáy có thể được nhập rồi quay dọc theo chiều gáy sách. (Đ)
+c) Giá sách được vẽ bằng một hình elip đặt đứng. (S)
+d) Để tờ rơi đẹp, tất cả các quyển sách phải đứng thẳng, không được quay quyển nào. (S)
+Lời giải: a) Đúng theo SGK. b) Một cách trang trí gáy sách là thêm tên sách và quay dọc theo chiều gáy sách. c) Giá sách được vẽ bằng hình chữ nhật nằm ngang và tô màu phù hợp. d) Khi xếp sách lên giá, nên quay một vài quyển để tạo cảm giác tự nhiên.
+
+Câu 3. Bạn Lan mở cửa sổ thiết lập thông số để xuất tờ rơi ra tệp ảnh.
+a) Ở mục vùng xuất ảnh, lựa chọn Page là trang giấy in được đóng khung. (Đ)
+b) Sau khi thiết lập các thông số, Lan chọn lệnh Export để xuất ra tệp. (Đ)
+c) Mục Export area dùng để chọn màu nét cho các đối tượng trong ảnh. (S)
+d) Xuất sản phẩm ra tệp ảnh giúp dễ dàng sử dụng sản phẩm cho các mục đích khác. (Đ)
+Lời giải: a) Đúng theo SGK. b) Sau khi thiết lập các thông số, chọn lệnh Export để xuất ra tệp PNG. c) Export area là vùng xuất ảnh, không phải nơi chọn màu nét. d) Đúng: xuất ra tệp đồ hoạ điểm ảnh để dễ dàng sử dụng cho các mục đích khác.
+
+Câu 4. Bạn Minh vẽ đoạn nét đứt nằm giữa thời gian và địa điểm trên tờ rơi.
+a) Minh chọn công cụ Pen trên hộp công cụ để vẽ một đoạn thẳng đứng làm vách ngăn. (Đ)
+b) Hộp thoại Fill and Stroke có ba thẻ là Fill, Stroke paint và Stroke style. (Đ)
+c) Đoạn nét đứt phải được tạo bằng cách nhập nhiều dấu gạch ngang bằng công cụ văn bản. (S)
+d) Sau khi vẽ xong đoạn nét đứt, Minh không thể đổi màu hay di chuyển nó nữa. (S)
+Lời giải: a) Đúng theo hướng dẫn: chọn công cụ Pen, vẽ đoạn thẳng đứng để tạo vách ngăn. b) Đúng: ba thẻ Fill, Stroke paint, Stroke style. c) Đoạn nét đứt là một đoạn thẳng vẽ bằng Pen, chọn kiểu nét đứt ở Dashes. d) Sau đó vẫn điều chỉnh lại bố cục, đổi màu vẽ để thu được hình ảnh hoàn thiện như mẫu.

@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Inkscape, thuộc tính Rounded của hình đa giác, hình sao cho biết
+A. số đỉnh của đa giác hoặc số cánh của hình sao.
+*B. độ cong tại các đỉnh của hình.
+C. góc quay của hình so với phương ngang.
+D. độ dày của đường viền hình.
+Lời giải: Theo bảng thuộc tính của hình đa giác, hình sao: Rounded là độ cong tại các đỉnh của hình.
+
+Câu 2. Trong Inkscape, thuộc tính Spoke ratio của hình sao là
+A. số cánh của hình sao.
+B. tham số làm méo hình ngẫu nhiên.
+C. độ trong suốt của màu tô hình sao.
+*D. tỉ lệ bán kính từ tâm đến góc trong và từ tâm tới đỉnh đầu hình sao.
+Lời giải: Spoke ratio là tỉ lệ bán kính từ tâm đến góc trong và từ tâm tới đỉnh đầu hình sao. Số cánh là Corners, làm méo ngẫu nhiên là Randomized.
+
+Câu 3. Với hình vuông, hình chữ nhật trong Inkscape, hai thuộc tính W và H cho biết
+*A. chiều rộng và chiều dài của hình.
+B. bán kính của góc bo.
+C. toạ độ của góc trên bên trái.
+D. màu tô và màu vẽ của hình.
+Lời giải: Theo SGK, W, H là chiều rộng, chiều dài của hình vuông, hình chữ nhật; còn Rx, Ry là bán kính của góc bo.
+
+Câu 4. Phép hiệu đối xứng (Exclusion) trong Inkscape cho kết quả là
+A. phần thuộc hình lớp dưới nhưng không thuộc hình lớp trên.
+B. tất cả các phần thuộc một trong các hình đơn.
+*C. phần hình thuộc các hình trừ phần giao nhau.
+D. các hình mới không có màu.
+Lời giải: Phép hiệu đối xứng (Exclusion, Ctrl + ^) là phần hình thuộc các hình trừ phần giao nhau.
+
+Câu 5. Các lệnh hợp, hiệu, giao, hiệu đối xứng, chia, cắt hình trong Inkscape được chọn trong bảng chọn nào?
+A. File.
+B. View.
+*C. Path.
+D. Help.
+Lời giải: Các phép ghép được thực hiện bằng cách chọn lệnh trong bảng chọn Path.
+
+Câu 6. Trong hộp thoại Fill and Stroke, thẻ Stroke style dùng để
+*A. thay đổi thiết lập kiểu nét vẽ và độ dày mỏng của nét.
+B. chọn kiểu tô cho màu tô bên trong đối tượng.
+C. chọn một mẫu hoa văn để lấp đầy đối tượng.
+D. ghép hai đối tượng thành một đối tượng mới.
+Lời giải: Chọn Stroke style để thay đổi thiết lập kiểu nét vẽ và độ dày mỏng của nét.
+
+Câu 7. Trong hộp thoại Fill and Stroke, nút có dấu “?” dùng để
+A. mở phần hướng dẫn sử dụng Inkscape.
+B. tô màu ngẫu nhiên cho đối tượng.
+C. hỏi người dùng có muốn lưu tệp hay không.
+*D. huỷ đặt mọi thiết lập màu sắc của đối tượng.
+Lời giải: Dấu “?” là huỷ đặt: loại bỏ tất cả các thiết lập liên quan đến màu sắc của đối tượng, cần thiết khi sao chép đối tượng và thay đổi thuộc tính cho đối tượng.
+
+Câu 8. Inkscape là phần mềm thiết kế đồ hoạ thuộc loại nào?
+A. Đồ hoạ điểm ảnh, hình được định nghĩa bằng tập điểm.
+*B. Đồ hoạ vectơ, phù hợp thiết kế logo, biển quảng cáo.
+C. Phần mềm soạn thảo văn bản.
+D. Phần mềm bảng tính.
+Lời giải: Inkscape là phần mềm đồ hoạ vectơ, được chọn để thiết kế các sản phẩm cần in với kích thước đa dạng như logo, biển quảng cáo.
+
+Câu 9. Theo SGK, tổ hợp phím nào thực hiện phép hợp (Union) trong Inkscape?
+*A. Ctrl + +
+B. Ctrl + D
+C. Ctrl + /
+D. Ctrl + Alt + /
+Lời giải: Phép hợp (Union) nhấn tổ hợp phím Ctrl + +. Ctrl + D tạo bản sao, Ctrl + / là phép chia, Ctrl + Alt + / là phép cắt.
+
+Câu 10. Theo SGK, để xử lí ảnh (chỉnh sửa ảnh chụp) nên dùng phần mềm nào?
+A. Inkscape.
+B. Python.
+*C. GIMP.
+D. Microsoft Excel.
+Lời giải: Tuỳ tính chất công việc: thiết kế sản phẩm cần in với kích thước đa dạng (logo, biển quảng cáo) thì chọn Inkscape, xử lí ảnh thì dùng phần mềm GIMP.
+
+Câu 11. Khi tô màu chuyển cho một đối tượng, muốn thay đổi thông số của màu chuyển thì nháy vào biểu tượng nào phía dưới hộp thoại Fill and Stroke?
+A. Dấu cộng.
+*B. Cây bút.
+C. Ống hút màu.
+D. Dấu trừ.
+Lời giải: Nháy vào biểu tượng cây bút phía dưới hộp thoại Fill and Stroke để thay đổi thông số của màu chuyển. Ống hút màu dùng để sao chép màu.
+
+Câu 12. Thuộc tính Start, End của hình tròn, hình elip trong Inkscape có đơn vị là
+A. xentimét.
+B. điểm ảnh.
+C. phần trăm.
+*D. độ.
+Lời giải: Start, End là góc của điểm đầu và điểm cuối khi sử dụng chế độ vẽ hình quạt hoặc cung, đơn vị là độ.
+
+Câu 13. Với hình tròn, hình elip trong Inkscape, hai thuộc tính Rx, Ry cho biết
+A. số đỉnh và độ cong của hình.
+B. chiều rộng và chiều dài của trang in.
+C. độ trong suốt của màu tô và màu vẽ.
+*D. bán kính theo phương ngang và thẳng đứng.
+Lời giải: Với hình tròn, hình elip, Rx, Ry là bán kính theo phương ngang và thẳng đứng.
+
+Câu 14. Bạn Lan vẽ một hình tròn màu đỏ đè lên một ngôi sao. Lan muốn màu đỏ của hình tròn trở nên trong suốt một phần để nhìn thấy ngôi sao phía dưới. Lan cần thay đổi giá trị nào?
+*A. Opacity.
+B. Corners.
+C. Width.
+D. Spoke ratio.
+Lời giải: Giá trị Opacity thể hiện độ trong suốt của màu khi tô lên đối tượng. Corners, Spoke ratio là thuộc tính của hình sao; Width là độ dày nét.
+
+Câu 15. Bạn Minh muốn đổi màu đường viền của một hình chữ nhật sang màu xanh, giữ nguyên màu bên trong. Trong hộp thoại Fill and Stroke, Minh cần chọn thẻ nào?
+A. Fill.
+B. Stroke style.
+*C. Stroke paint.
+D. No paint.
+Lời giải: Màu đường viền là màu vẽ; chọn Stroke paint để chọn kiểu tô cho màu vẽ. Fill là kiểu tô cho màu tô (bên trong).
+
+Câu 16. Trên vùng làm việc có một hình vuông ở lớp dưới và một hình tròn ở lớp trên đè lên một góc của hình vuông. Muốn được hình vuông bị khoét đi phần hình tròn đè lên, ta chọn cả hai hình rồi dùng lệnh nào?
+A. Path/Union.
+*B. Path/Difference.
+C. Path/Intersection.
+D. Path/Exclusion.
+Lời giải: Phép hiệu (Difference) cho phần thuộc hình lớp dưới nhưng không thuộc hình lớp trên, tức là hình vuông bị khoét đi phần hình tròn.
+
+Câu 17. Bạn Hà vẽ sáu hình tròn chồng lên nhau thành dáng đám mây và muốn được một hình đám mây duy nhất chỉ còn đường viền ngoài. Hà chọn tất cả các hình tròn rồi dùng phép ghép nào?
+A. Phép hiệu.
+B. Phép giao.
+*C. Phép hợp.
+D. Phép cắt.
+Lời giải: Phép hợp cho tất cả các phần thuộc một trong các hình đơn, các hình tròn gộp thành một hình, đường nét bên trong biến mất.
+
+Câu 18. Trên hình vẽ có một ngôi sao 5 cánh vẽ bằng công cụ hình đa giác, hình sao. Muốn ngôi sao có 8 cánh, ta thay đổi thuộc tính nào trên thanh điều khiển thuộc tính?
+A. Rounded.
+B. Randomized.
+C. Spoke ratio.
+*D. Corners.
+Lời giải: Corners là số đỉnh của đa giác hoặc số cánh của hình sao; đặt Corners bằng 8.
+
+Câu 19. Bạn Nam có hai mẩu giấy hình tròn bằng nhau và một mẩu giấy hình vuông có cạnh bằng đường kính hình tròn. Để xếp ba mẩu giấy thành hình trái tim, Nam cần làm gì với hình vuông?
+A. Cắt hình vuông thành hai hình chữ nhật bằng nhau.
+*B. Xoay hình vuông 45° cho đứng trên một đỉnh, đặt hai hình tròn lên hai cạnh phía trên.
+C. Đặt hình vuông nằm ngang và đặt hai hình tròn chồng khít lên nhau ở giữa hình vuông.
+D. Đặt hình vuông lên trên che kín cả hai hình tròn.
+Lời giải: Xoay hình vuông 45° (như hình thoi đứng trên một đỉnh), đặt mỗi hình tròn có tâm ở trung điểm một cạnh phía trên của hình vuông; ba mẩu ghép lại thành hình trái tim.
+
+Câu 20. Bạn An muốn tô một hình chữ nhật có màu chuyển dần từ đỏ ở bên trái sang vàng ở bên phải. Trong hộp thoại Fill and Stroke, An chọn kiểu tô nào cho màu tô?
+*A. Màu chuyển giữa hai hoặc nhiều màu.
+B. Màu đồng nhất.
+C. Không màu (trong suốt).
+D. Hoa văn.
+Lời giải: Khi tô màu chuyển thì màu của đối tượng chuyển dần từ màu này sang màu khác; màu chuyển từ trái sang phải nên chọn kiểu tô màu chuyển giữa hai hoặc nhiều màu (kiểu chuyển từ tâm dùng khi màu chuyển dần từ tâm ra ngoài).
+
+Câu 21. Bạn Bình vẽ một hình chữ nhật có bốn góc vuông và muốn bốn góc được bo tròn. Bình cần thay đổi thuộc tính nào của hình chữ nhật?
+*A. Tăng Rx, Ry.
+B. Giảm W, H về 0.
+C. Tăng Corners.
+D. Tăng Opacity.
+Lời giải: Rx, Ry của hình chữ nhật là bán kính của góc bo, bằng 0 khi góc là góc vuông; tăng Rx, Ry thì góc được bo tròn.
+
+Câu 22. Một hình vuông ở lớp dưới, một hình tròn ở lớp trên đè lên góc hình vuông. Muốn hình vuông được tách thành các mảnh theo đường nét của hình tròn, các mảnh vẫn giữ màu tô, phần hình tròn nằm ngoài hình vuông bị bỏ đi, ta dùng lệnh nào?
+A. Cut Path.
+*B. Division.
+C. Union.
+D. Exclusion.
+Lời giải: Phép chia (Division, Ctrl + /): hình lớp dưới được chia thành các phần bởi đường nét của hình lớp trên. Cut Path cũng cắt hình lớp dưới nhưng kết quả là các hình mới không có màu.
+
+Câu 23. Bạn Hoa muốn tô cho hình tròn đúng màu xanh của một chiếc lá đã vẽ sẵn trên vùng làm việc (kiểu tô màu đồng nhất). Cách nhanh nhất là dùng
+A. biểu tượng cây bút phía dưới hộp thoại Fill and Stroke.
+B. nút có dấu “?” trong hộp thoại Fill and Stroke.
+C. thẻ Stroke style trong hộp thoại Fill and Stroke.
+*D. công cụ ống hút màu phía dưới hộp thoại Fill and Stroke.
+Lời giải: Khi sử dụng kiểu tô màu đồng nhất, ta có thể sao chép màu tại một vị trí nào đó trong vùng làm việc bằng công cụ ống hút màu phía dưới hộp thoại Fill and Stroke.
+
+Câu 24. Hai hình tròn bằng nhau chồng lên nhau một phần. Muốn chỉ giữ lại phần chung của hai hình (giống hình thấu kính), ta chọn hai hình rồi dùng lệnh nào?
+A. Path/Union.
+B. Path/Difference.
+*C. Path/Intersection.
+D. Path/Cut Path.
+Lời giải: Phép giao (Intersection) cho phần thuộc cả hai hình được chọn, tức là phần chung của hai hình tròn.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Mai dùng hộp thoại Fill and Stroke để tô màu cho các hình vẽ trong Inkscape.
+a) Mai có thể mở hộp thoại Fill and Stroke bằng cách nháy nút phải chuột vào đối tượng rồi chọn Fill and Stroke. (Đ)
+b) Kiểu tô hoa văn làm cho đối tượng được lấp đầy bởi một mẫu hoa văn. (Đ)
+c) Màu tô và màu vẽ của một đối tượng không thể thiết lập độc lập với nhau. (S)
+d) Chọn kiểu tô không màu cho màu tô thì bên trong đối tượng được tô màu trắng, che khuất hình nằm dưới. (S)
+Lời giải: a) Đúng: chọn lệnh trên bảng chọn hoặc nháy nút phải chuột chọn Fill and Stroke. b) Đúng theo SGK. c) Có thể thiết lập màu tô và màu vẽ độc lập với nhau. d) Không màu là trong suốt, nên vẫn nhìn thấy hình nằm dưới.
+
+Câu 2. Bạn Tùng vẽ logo gồm ba cung tròn nét dày ghép lại.
+a) Đầu tiên Tùng chọn công cụ vẽ hình tròn trên hộp công cụ để vẽ một hình tròn. (Đ)
+b) Tùng dùng công cụ chỉnh sửa nút, kéo thả chuột ở nút tròn trên hình để thay đổi độ mở của hình. (Đ)
+c) Để có ba cung giống nhau, Tùng nhấn Ctrl + D tạo bản sao rồi quay hình và di chuyển vào vị trí phù hợp. (Đ)
+d) Sau khi kéo nút tròn để thay đổi độ mở, hình tròn bị tách thành hai đối tượng riêng biệt. (S)
+Lời giải: a) Bước 1: chọn công cụ hình tròn, vẽ hình tròn. b) Bước 2: chọn công cụ chỉnh sửa nút, kéo thả ở nút tròn để thay đổi độ mở. c) Bước 5: tạo bản sao (Ctrl + D), quay hình và di chuyển vào vị trí phù hợp. d) Hình vẫn là một đối tượng, chỉ bị khuyết một phần (thành hình quạt hoặc cung).
+
+Câu 3. Hình miếng dưa hấu gồm vỏ xanh đậm, một dải xanh nhạt, ruột đỏ và các hạt đen.
+a) Vỏ xanh đậm nằm ở lớp dưới cùng, các hạt đen nằm ở lớp trên cùng. (Đ)
+b) Có thể vẽ phần nửa hình tròn bằng công cụ vẽ hình tròn và thay đổi hai thuộc tính Start, End. (Đ)
+c) Nếu đưa ruột đỏ xuống dưới lớp của vỏ xanh đậm (vỏ lớn hơn ruột) thì vẫn nhìn thấy toàn bộ ruột đỏ. (S)
+d) Các hạt là những hình elip nhỏ tô màu đen, có thể vẽ một hạt rồi tạo bản sao nhiều lần. (Đ)
+Lời giải: a) Hình ở lớp trên che hình ở lớp dưới: vỏ lớn nhất ở dưới cùng, hạt ở trên cùng. b) Start, End là góc của điểm đầu và điểm cuối khi vẽ hình quạt, cung nên vẽ được nửa hình tròn. c) Vỏ lớn hơn ở lớp trên sẽ che kín ruột đỏ. d) Vẽ một hình elip đen rồi tạo bản sao, quay, di chuyển.
+
+Câu 4. Màn hình làm việc của Inkscape gồm nhiều thành phần.
+a) Hộp công cụ (Tool box) chứa các công cụ để khởi tạo, vẽ, điều chỉnh các đối tượng đồ hoạ. (Đ)
+b) Thanh điều khiển thuộc tính (Tool control bar) chứa thuộc tính của đối tượng đang được lựa chọn, các thuộc tính thay đổi tuỳ theo đối tượng đang chọn. (Đ)
+c) Thanh trạng thái (Status bar) chứa các màu có sẵn để thiết lập màu tô và màu vẽ của đối tượng. (S)
+d) Vùng làm việc (Canvas) là toàn bộ phần nền trắng để thực hiện vẽ; phần trang in ứng với kích thước khi in của sản phẩm. (Đ)
+Lời giải: a), b), d) Đúng theo SGK. c) Các màu có sẵn để thiết lập màu tô, màu vẽ nằm ở Bảng màu (Color Palette); thanh trạng thái chứa chỉ báo kiểu, lớp vẽ hiện tại, vị trí con trỏ, mức thu phóng.

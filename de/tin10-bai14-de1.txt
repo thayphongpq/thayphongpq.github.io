@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong phần mềm Inkscape, hình khối là đối tượng
+A. chỉ là ảnh chụp được chèn từ bên ngoài vào bản vẽ.
+*B. được định nghĩa sẵn và xác định bởi các tính chất toán học chặt chẽ.
+C. chỉ chứa các kí tự văn bản, không có đường viền.
+D. không thể thay đổi kích thước sau khi đã vẽ.
+Lời giải: Hình khối là đối tượng được định nghĩa sẵn trong Inkscape và xác định bởi các tính chất toán học chặt chẽ (hình chữ nhật, hình elip, đa giác...).
+
+Câu 2. Trong Inkscape, mỗi đoạn cong được biểu diễn bởi bao nhiêu điểm?
+A. 2 điểm.
+B. 3 điểm.
+C. 5 điểm.
+*D. 4 điểm.
+Lời giải: Mỗi đoạn cong biểu diễn bởi bốn điểm: hai điểm đầu mút và hai điểm điều khiển.
+
+Câu 3. Trong Inkscape, điểm neo góc (corner nodes) được thể hiện bởi hình nào?
+*A. Hình thoi.
+B. Hình vuông.
+C. Hình tròn.
+D. Hình tam giác.
+Lời giải: Điểm neo góc thể hiện bởi một hình thoi; điểm neo trơn thể hiện bởi hình vuông hay hình tròn.
+
+Câu 4. Khi vẽ đối tượng đường bằng công cụ Pen trong Inkscape, muốn kết thúc đường thì làm thế nào?
+A. Nhấn phím Delete trên bàn phím.
+B. Nháy nút phải chuột vào hộp công cụ.
+*C. Nhấn phím Enter hoặc nháy đúp chuột tại vị trí neo cuối cùng.
+D. Chọn lệnh Text/Put on Path.
+Lời giải: Kết thúc đường bằng cách nhấn phím Enter hoặc nháy đúp chuột tại vị trí neo cuối cùng.
+
+Câu 5. Trong Inkscape, lệnh Text/Put on Path dùng để
+A. chuyển văn bản từ nằm ngang sang nằm dọc.
+B. tách văn bản thành từng kí tự rời nhau.
+*C. đặt văn bản uốn theo một đường đã có.
+D. tạo một khung chữ nhật bao quanh văn bản.
+Lời giải: Muốn đặt văn bản theo đường đã có, ta chọn đối tượng văn bản và đối tượng đường, sau đó chọn lệnh Text/Put on Path.
+
+Câu 6. Trong Inkscape, để bổ sung một đối tượng văn bản, ta chọn công cụ nào trên hộp công cụ?
+*A. Biểu tượng chữ A (công cụ văn bản).
+B. Công cụ Pen.
+C. Công cụ tinh chỉnh điểm.
+D. Công cụ vẽ hình chữ nhật.
+Lời giải: Để bổ sung đối tượng văn bản, ta chọn biểu tượng chữ A trên hộp công cụ rồi gõ nội dung.
+
+Câu 7. Trong Inkscape, độ cong tại mỗi điểm neo phụ thuộc vào
+A. màu tô và màu nét của đối tượng.
+B. số lượng điểm neo có trên toàn bộ đường.
+C. phông chữ và cỡ chữ đang chọn.
+*D. điểm chỉ hướng và đường chỉ hướng tại điểm đó.
+Lời giải: Độ cong tại mỗi điểm neo phụ thuộc vào điểm chỉ hướng và đường chỉ hướng tại điểm đó.
+
+Câu 8. Trên thanh điều khiển thuộc tính của công cụ tinh chỉnh điểm, biểu tượng tách điểm có tác dụng gì?
+A. Xoá điểm neo đang được chọn khỏi đường.
+*B. Tách điểm được chọn thành hai điểm rời nhau, không có đường nối ở giữa.
+C. Nhập hai điểm neo được chọn thành một điểm.
+D. Chuyển điểm neo được chọn thành điểm neo trơn.
+Lời giải: Biểu tượng tách điểm tách điểm được chọn thành hai điểm rời nhau; kéo một điểm ra chỗ khác sẽ thấy hai điểm tách rời, không có đường nối liên kết ở giữa.
+
+Câu 9. Trong Inkscape, smooth nodes là tên gọi của
+*A. điểm neo trơn.
+B. điểm neo góc.
+C. điểm chỉ hướng.
+D. điểm điều khiển.
+Lời giải: Các điểm nối giữa các đoạn có thể là điểm neo trơn (smooth nodes) hoặc điểm neo góc (corner nodes).
+
+Câu 10. Khi điều chỉnh một hình khối chữ nhật trong Inkscape (chưa chuyển thành đối tượng đường), kết quả thu được là
+A. một đối tượng đường mà mỗi cạnh có thể uốn cong độc lập.
+B. một đoạn văn bản có hình dạng chữ nhật.
+*C. một hình khối mới với đặc trưng không đổi.
+D. bốn đoạn thẳng rời nhau không còn liên kết.
+Lời giải: Khi điều chỉnh hình khối ta thu được hình khối mới với đặc trưng không đổi (ví dụ chỉ thay đổi kích thước, độ cong các góc); chỉ đối tượng tự do dạng đường mới điều chỉnh được các đoạn độc lập với nhau.
+
+Câu 11. Trong một đoạn cong, mỗi điểm điều khiển kết hợp với một điểm đầu mút tạo ra
+A. một điểm neo góc mới ở giữa đoạn cong.
+*B. tiếp tuyến của đường cong tại điểm mút tương ứng.
+C. một đoạn thẳng nối hai điểm đầu mút với nhau.
+D. đường viền bao quanh toàn bộ đối tượng.
+Lời giải: Mỗi điểm điều khiển kết hợp với một điểm đầu mút tạo ra tiếp tuyến của đường cong tại điểm mút tương ứng.
+
+Câu 12. Phát biểu nào sau đây đúng về điểm neo trơn trong Inkscape?
+A. Điểm neo trơn được thể hiện bởi một hình thoi.
+B. Tại điểm neo trơn, đường luôn bị gãy thành một góc nhọn.
+C. Điểm neo trơn không có đường chỉ hướng nào.
+*D. Điểm neo trơn có hai đường chỉ hướng luôn cùng phương với nhau.
+Lời giải: Điểm neo trơn (thể hiện bởi hình vuông hay hình tròn) có hai đường chỉ hướng luôn cùng phương với nhau nên đường đi qua điểm đó một cách mượt mà.
+
+Câu 13. Dùng công cụ tinh chỉnh điểm trong Inkscape, muốn thêm một điểm neo vào giữa hai điểm neo đã có thì làm thế nào?
+A. Chọn hai điểm neo đó rồi chọn biểu tượng gộp điểm.
+B. Nhấn phím Enter tại vị trí muốn thêm.
+C. Chọn lệnh Path/Object to Path.
+*D. Nháy chuột vào đoạn đó trên đường cong rồi chọn biểu tượng thêm điểm.
+Lời giải: Muốn thêm một điểm neo vào giữa hai điểm neo, ta nháy chuột vào đoạn đó trên đường cong và chọn biểu tượng thêm điểm.
+
+Câu 14. Trong Inkscape, muốn chỉ thay đổi màu của cụm kí tự “ĐIỆN, NƯỚC” trong dòng chữ “TIẾT KIỆM ĐIỆN, NƯỚC LÀ GÓP PHẦN BẢO VỆ MÔI TRƯỜNG”, trước hết cần
+A. xoá dòng chữ rồi gõ lại riêng cụm “ĐIỆN, NƯỚC”.
+*B. chọn đối tượng văn bản và bôi đen cụm kí tự “ĐIỆN, NƯỚC”.
+C. chuyển dòng chữ thành đối tượng hình khối.
+D. chọn công cụ Pen rồi nháy vào cụm kí tự đó.
+Lời giải: Ta có thể tuỳ chỉnh từng phần trong một đối tượng văn bản bằng cách chọn đối tượng văn bản và bôi đen phần văn bản muốn căn chỉnh, sau đó điều chỉnh tham số.
+
+Câu 15. Khi làm việc với văn bản trong Inkscape, bốn ô đầu tiên trên thanh điều khiển thuộc tính cho phép thay đổi
+A. khoảng cách giữa các kí tự, giữa các từ và góc xoay kí tự.
+B. màu nền của trang vẽ và kích thước trang vẽ.
+*C. phông chữ, kiểu chữ, cỡ chữ và khoảng cách giữa các dòng.
+D. số điểm neo và độ cong của đường đặt chữ.
+Lời giải: Bốn ô đầu tiên cho phép thay đổi phông chữ, kiểu chữ (bình thường, in nghiêng, in đậm, in đậm và nghiêng), cỡ chữ và khoảng cách giữa các dòng.
+
+Câu 16. Trong Inkscape, chọn một hình chữ nhật rồi chọn lệnh Path/Object to Path thì
+*A. hình chữ nhật trở thành bốn cạnh với các điểm neo rời nhau, chỉnh sửa được như đối tượng đường.
+B. hình chữ nhật bị xoá khỏi bản vẽ.
+C. hình chữ nhật được bo tròn đều bốn góc.
+D. hình chữ nhật trở thành một đối tượng văn bản.
+Lời giải: Lệnh Path/Object to Path đưa hình chữ nhật (hình khối) thành bốn cạnh với các điểm neo rời nhau, tức là chuyển thành đối tượng đường để có thể tinh chỉnh từng điểm neo.
+
+Câu 17. Bạn Mai muốn vẽ một hình chữ nhật có bốn góc tròn đều nhau trong Inkscape. Cách làm nào hợp lí nhất?
+A. Dùng công cụ Pen đặt thật nhiều điểm neo quanh bốn góc.
+*B. Dùng công cụ vẽ hình chữ nhật rồi điều chỉnh độ cong tại bốn góc.
+C. Dùng công cụ văn bản gõ bốn dấu ngoặc tròn.
+D. Vẽ bốn hình tròn rồi xoá bớt đi.
+Lời giải: Hình khối chữ nhật cho phép thay đổi thuộc tính là độ cong tại bốn góc; vì xác định bởi tính chất toán học nên bốn góc tròn đều nhau, làm nhanh và chính xác hơn dùng công cụ Pen.
+
+Câu 18. Khi dùng công cụ Pen đặt các điểm neo trên bản vẽ, các đoạn nằm giữa các điểm neo
+*A. được tự động tạo ra để nối các điểm neo đã có.
+B. phải vẽ riêng từng đoạn bằng công cụ văn bản.
+C. chỉ xuất hiện sau khi chọn lệnh Path/Object to Path.
+D. không bao giờ được tạo, chỉ có các điểm neo rời nhau.
+Lời giải: Khi xác định điểm neo trên bản vẽ, các đoạn ở giữa sẽ được tự động tạo ra để nối các điểm neo đã có; sau đó có thể chỉnh sửa bằng công cụ tinh chỉnh điểm.
+
+Câu 19. Bạn An chọn công cụ Pen, nháy chuột lần lượt tại 4 vị trí rồi nháy đúp chuột tại vị trí thứ 5 để kết thúc. Đường An vẽ (không khép kín) gồm bao nhiêu đoạn?
+A. 3 đoạn.
+B. 5 đoạn.
+C. 6 đoạn.
+*D. 4 đoạn.
+Lời giải: Nháy đúp tại vị trí thứ 5 vẫn đặt điểm neo cuối cùng nên đường có 5 điểm neo. Các đoạn được tự động tạo để nối hai điểm neo liên tiếp, đường không khép kín nên có 5 − 1 = 4 đoạn.
+
+Câu 20. Bạn Bình đã đặt dòng chữ “Chúc mừng năm mới!” uốn theo một đường cong. Bình muốn chỉ còn thấy dòng chữ uốn cong, không thấy đường cong. Bình nên làm gì?
+A. Xoá đối tượng dòng chữ rồi gõ lại.
+B. Chọn lệnh Text/Remove from Path.
+*C. Chọn nét của đường cong là không màu.
+D. Tô màu dòng chữ trùng với màu nền.
+Lời giải: Sau khi đặt chữ theo đường, tô màu cho chữ và chọn nét đường cong không màu thì đường cong không hiện ra nhưng dòng chữ vẫn uốn theo nó. Bỏ đặt chữ theo đường sẽ làm chữ không còn uốn cong; tô chữ trùng màu nền thì chữ bị ẩn.
+
+Câu 21. Bạn Chi vẽ chiếc lá: đã vẽ một hình chữ nhật và chọn lệnh Path/Object to Path. Để biến hình chữ nhật thành hình tam giác, Chi cần làm gì?
+*A. Chọn hai điểm neo ở cạnh trên rồi chọn biểu tượng gộp điểm.
+B. Chọn hai điểm neo ở cạnh trên rồi chọn biểu tượng bỏ liên kết.
+C. Chọn một điểm neo ở góc rồi chọn biểu tượng tách điểm.
+D. Chọn bốn điểm neo rồi chọn biểu tượng neo trơn.
+Lời giải: Gộp hai điểm neo ở cạnh trên thành một điểm thì hai cạnh bên gặp nhau tại một đỉnh, hình chữ nhật trở thành hình tam giác. Bỏ liên kết hay tách điểm làm hở đường; chuyển neo trơn chỉ làm các góc cong đi.
+
+Câu 22. Bạn Dũng vẽ một đường gấp khúc bằng công cụ Pen; tại một điểm neo, đường bị gãy thành góc nhọn. Dũng muốn tại điểm đó đường cong mượt. Dũng nên làm gì?
+A. Chọn điểm neo đó rồi chọn biểu tượng bỏ liên kết.
+B. Chọn lệnh Text/Put on Path.
+C. Chọn điểm neo đó rồi chọn biểu tượng tách điểm.
+*D. Chọn điểm neo đó rồi chọn biểu tượng chuyển thành điểm neo trơn.
+Lời giải: Để chuyển loại điểm neo, nháy chuột vào điểm neo muốn chuyển và chọn biểu tượng điểm neo tương ứng. Chuyển điểm neo góc thành điểm neo trơn thì hai đường chỉ hướng cùng phương, đường đi qua điểm đó trở nên cong mượt.
+
+Câu 23. Bạn Giang đã giãn khoảng cách kí tự và dịch một số chữ lên xuống trong một dòng chữ. Giang muốn bỏ tất cả các tuỳ chỉnh đó. Giang chọn đối tượng văn bản rồi chọn lệnh nào?
+A. Text/Remove from Path.
+B. Path/Object to Path.
+*C. Text/Remove Manual Kerns.
+D. Text/Put on Path.
+Lời giải: Muốn bỏ các tuỳ chỉnh đã đặt, ta chọn đối tượng văn bản rồi chọn lệnh Text/Remove Manual Kerns.
+
+Câu 24. Bạn Hưng đã đặt một dòng khẩu hiệu uốn theo đường tròn quanh logo. Nay Hưng muốn dòng chữ không còn đặt theo đường tròn nữa. Hưng chọn đối tượng rồi chọn lệnh nào?
+A. Text/Put on Path.
+*B. Text/Remove from Path.
+C. Path/Object to Path.
+D. Text/Remove Manual Kerns.
+Lời giải: Muốn bỏ đặt văn bản theo đường, ta chọn đối tượng và chọn lệnh Text/Remove from Path.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Hồng dùng công cụ Pen trong Inkscape để vẽ một đường tự do.
+a) Khi đặt các điểm neo, Hồng có thể kết hợp nháy chuột và kéo thả chuột. (Đ)
+b) Đối tượng tự do dạng đường là tổ hợp của một hay nhiều đoạn cong hoặc thẳng nối lại với nhau. (Đ)
+c) Sau khi vẽ xong, Hồng không thể thay đổi vị trí các điểm neo của đường nữa. (S)
+d) Để chỉnh sửa điểm neo, Hồng chọn lại công cụ Pen rồi kéo thả điểm neo. (S)
+Lời giải: a) Đúng: nháy chuột để đặt điểm neo, có thể kết hợp nháy chuột và kéo thả. b) Đúng theo SGK. c) Sai: hình vẽ ban đầu chưa đúng ý thì chỉnh sửa được bằng công cụ tinh chỉnh điểm, kéo điểm neo sang vị trí mới. d) Sai: chỉnh sửa điểm neo dùng công cụ tinh chỉnh điểm (chọn công cụ, nháy vào hình, nháy vào điểm neo rồi kéo thả).
+
+Câu 2. Bạn Khoa tìm hiểu các biểu tượng trên thanh điều khiển thuộc tính của công cụ tinh chỉnh điểm.
+a) Biểu tượng bỏ điểm dùng để bỏ một hay nhiều điểm neo đã được chọn. (Đ)
+b) Biểu tượng thêm liên kết nối được hai điểm neo bất kì, kể cả khi mỗi điểm đã liên kết với hai điểm khác. (S)
+c) Với hai điểm neo đã có sẵn liên kết, có thể bỏ đoạn liên kết này bằng biểu tượng bỏ liên kết. (Đ)
+d) Trong nhóm biểu tượng chuyển đổi loại điểm neo, biểu tượng hình chữ V dùng để chuyển thành điểm neo trơn. (S)
+Lời giải: a) Đúng theo SGK. b) Sai: chỉ thêm được đường nối giữa hai điểm neo không liên kết và vẫn còn dư liên kết (mỗi điểm mới liên kết với không quá một điểm khác). c) Đúng theo SGK. d) Sai: biểu tượng hình chữ V là neo góc, các biểu tượng còn lại mới là neo trơn.
+
+Câu 3. Bạn Minh làm việc với dòng chữ “TIẾT KIỆM ĐIỆN, NƯỚC LÀ GÓP PHẦN BẢO VỆ MÔI TRƯỜNG” trong Inkscape.
+a) Văn bản trong Inkscape có thể nằm ngang hoặc nằm dọc. (Đ)
+b) Minh có thể tô chữ “ĐIỆN” một màu và chữ “NƯỚC” một màu khác. (Đ)
+c) Thay đổi ô dịch chuyển cụm kí tự theo phương thẳng đứng sẽ làm cụm kí tự được chọn có cỡ chữ to hơn. (S)
+d) Thay đổi ô xoay các kí tự được chọn sẽ làm xoay cả dòng chữ, kể cả phần không được bôi đen. (S)
+Lời giải: a) Đúng theo SGK. b) Đúng: mỗi kí tự trong văn bản có thể được chọn và tuỳ chỉnh riêng lẻ. c) Sai: ô này dịch cụm kí tự lên hoặc xuống, không đổi cỡ chữ. d) Sai: ô này chỉ xoay các kí tự được chọn (được bôi đen).
+
+Câu 4. Bạn Lan thực hiện nhiệm vụ vẽ chiếc lá và tô màu trong Inkscape.
+a) Lan bắt đầu bằng cách vẽ một hình chữ nhật. (Đ)
+b) Để tô màu được cho chiếc lá, Lan phải chuyển chiếc lá trở lại thành hình khối chữ nhật. (S)
+c) Cuống lá được Lan thêm vào bằng công cụ Pen. (Đ)
+d) Khi tô màu, Lan có thể chọn màu tô bên trong chiếc lá khác với màu vẽ (màu đường viền) của chiếc lá. (Đ)
+Lời giải: a) Đúng: Bước 1 là vẽ hình chữ nhật. b) Sai: chiếc lá được tô màu trực tiếp ở bước cuối (Bước 6), không cần trở lại hình chữ nhật. c) Đúng: thêm cuống lá bằng công cụ Pen. d) Đúng: màu tô (vùng bên trong) và màu vẽ (đường viền) của một đối tượng được thiết lập độc lập với nhau, như đã học ở Bài 12, Bài 13.

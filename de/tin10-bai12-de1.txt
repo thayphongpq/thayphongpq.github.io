@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, thiết kế đồ hoạ (graphic design) là
+*A. quá trình thiết kế các thông điệp truyền thông bằng hình ảnh, kết hợp hình ảnh, kiểu chữ với ý tưởng để truyền tải thông tin đến người xem.
+B. quá trình sửa lỗi chính tả và căn lề cho một văn bản trước khi in.
+C. quá trình lắp ráp các linh kiện để tạo thành một máy tính hoàn chỉnh.
+D. quá trình viết chương trình để máy tính tự động tính toán các phép toán.
+Lời giải: Thiết kế đồ hoạ là quá trình thiết kế các thông điệp truyền thông bằng hình ảnh; giải quyết vấn đề thông qua sự kết hợp giữa hình ảnh, kiểu chữ với ý tưởng để truyền tải thông tin đến người xem.
+
+Câu 2. Trong đồ hoạ điểm ảnh (bitmap), hình ảnh được tạo thành từ
+A. các đường nét, mỗi đường được tính bằng một phương trình toán học.
+*B. các điểm ảnh (pixel), mỗi điểm ảnh có màu riêng.
+C. các kí tự chữ cái được sắp xếp theo hàng và cột.
+D. các đoạn âm thanh được ghép nối liên tiếp nhau.
+Lời giải: Trong đồ hoạ điểm ảnh, hình ảnh được tạo thành từ các điểm ảnh (pixel), mỗi điểm ảnh có màu riêng. Hình ảnh xác định theo đường nét, tính bằng phương trình toán học là đồ hoạ vectơ.
+
+Câu 3. Phần mềm nào sau đây là phần mềm tạo, chỉnh sửa hình vectơ?
+A. Windows Defender.
+B. GIMP.
+*C. CorelDRAW.
+D. BKAV.
+Lời giải: Các phần mềm tạo, chỉnh sửa hình vectơ được SGK nêu là Adobe Illustrator, CorelDRAW, Inkscape. GIMP là phần mềm xử lí ảnh bitmap; Windows Defender và BKAV là phần mềm phòng chống virus.
+
+Câu 4. Trong màn hình làm việc của Inkscape, thành phần chứa các lệnh thường dùng liên quan đến tệp tin, các lệnh tạo và biến đổi đối tượng là
+A. bảng màu.
+B. thanh trạng thái.
+C. vùng làm việc.
+*D. thanh bảng chọn.
+Lời giải: Thanh bảng chọn (Menu bar) chứa các lệnh thường dùng liên quan đến tệp tin, các lệnh tạo và biến đổi đối tượng.
+
+Câu 5. Theo SGK, trong Inkscape, nhấn tổ hợp phím Ctrl + N để
+*A. tạo tệp mới.
+B. lưu tệp đang vẽ.
+C. xoá đối tượng đang chọn.
+D. thoát khỏi phần mềm Inkscape.
+Lời giải: Có thể tạo tệp mới bằng lệnh File/New... hoặc nhấn tổ hợp phím Ctrl + N. Lưu tệp dùng lệnh File/Save hoặc tổ hợp phím Ctrl + S.
+
+Câu 6. Phần mềm Inkscape lưu lại sản phẩm đã tạo dưới dạng tệp hình vectơ có phần mở rộng là
+A. jpg.
+*B. svg.
+C. png.
+D. docx.
+Lời giải: Inkscape lưu sản phẩm đã tạo dưới dạng tệp hình vectơ có phần mở rộng là svg.
+
+Câu 7. Trong Inkscape, “Thanh điều khiển thuộc tính” có tên tiếng Anh là
+A. Menu bar.
+B. Status bar.
+*C. Tool control bar.
+D. Color Palette.
+Lời giải: Thanh điều khiển thuộc tính là Tool control bar. Menu bar là thanh bảng chọn, Status bar là thanh trạng thái, Color Palette là bảng màu.
+
+Câu 8. Theo SGK, đồ hoạ điểm ảnh phù hợp với việc nào sau đây?
+A. Tạo bản vẽ kĩ thuật cần co dãn nhiều lần.
+B. Tạo các hình minh hoạ cần giữ nguyên độ nét khi thu nhỏ.
+C. Tạo các hình chỉ gồm vài hình khối đơn giản, ít màu.
+*D. Chỉnh sửa ảnh, nhiều chi tiết, màu sắc liền mạch và chân thực.
+Lời giải: Đồ hoạ điểm ảnh phù hợp chỉnh sửa ảnh, nhiều chi tiết, màu sắc liền mạch và chân thực. Các việc còn lại là thế mạnh của đồ hoạ vectơ.
+
+Câu 9. Phát biểu nào sau đây đúng về phần mềm Inkscape?
+*A. Là phần mềm miễn phí để tạo, chỉnh sửa sản phẩm đồ hoạ vectơ.
+B. Là phần mềm trả phí chuyên xử lí ảnh bitmap.
+C. Là phần mềm phòng chống virus có sẵn trong Windows.
+D. Là phần mềm chỉ dùng để soạn thảo văn bản.
+Lời giải: Inkscape là phần mềm miễn phí để tạo, chỉnh sửa sản phẩm đồ hoạ vectơ.
+
+Câu 10. Trong Inkscape, thanh trạng thái (Status bar) chứa
+A. các nút để tắt và khởi động lại máy tính.
+*B. chỉ báo kiểu, lớp vẽ hiện tại, vị trí con trỏ, mức thu phóng hiện tại.
+C. danh sách các tệp ảnh chụp có trong máy.
+D. các trang web đã mở gần đây.
+Lời giải: Thanh trạng thái chứa chỉ báo kiểu, lớp vẽ hiện tại, vị trí con trỏ, mức thu phóng hiện tại, thay đổi kích thước cửa sổ,...
+
+Câu 11. Theo bảng so sánh trong SGK, phát biểu nào sau đây đúng về đồ hoạ điểm ảnh?
+A. Định nghĩa bằng phương trình toán học.
+B. Phóng to không ảnh hưởng chất lượng hình.
+*C. Không thể chuyển sang đồ hoạ vectơ mà giữ nguyên chất lượng.
+D. Phù hợp tạo logo và bản vẽ kĩ thuật.
+Lời giải: Đồ hoạ điểm ảnh không thể chuyển sang đồ hoạ vectơ mà giữ nguyên chất lượng. Các phát biểu còn lại là đặc điểm của đồ hoạ vectơ.
+
+Câu 12. Trong Inkscape, màu tô và màu vẽ của một đối tượng lần lượt có tên tiếng Anh là
+A. Stroke Color và Fill Color.
+B. Color Palette và Fill Color.
+C. Fill Color và Color Palette.
+*D. Fill Color và Stroke Color.
+Lời giải: Để chọn màu cho một đối tượng, cần xác định màu tô (Fill Color) và màu vẽ (Stroke Color). Color Palette là bảng màu.
+
+Câu 13. Theo SGK, đặc điểm nào sau đây là của đồ hoạ vectơ?
+*A. Tạo bản in với kích thước tuỳ ý, độ lớn của tệp không thay đổi.
+B. Ảnh càng chi tiết thì tệp càng lớn và chỉ in được một kích thước.
+C. Được định nghĩa bằng tập điểm, mỗi điểm có màu riêng.
+D. Không thể chuyển sang đồ hoạ điểm ảnh.
+Lời giải: Với đồ hoạ vectơ, ta tạo bản in với kích thước tuỳ ý mà độ lớn của tệp không thay đổi; đồ hoạ vectơ được định nghĩa bằng phương trình toán học và dễ dàng chuyển sang đồ hoạ điểm ảnh.
+
+Câu 14. Khi vẽ bông hoa trong Inkscape, sau khi chọn hình elip (cánh hoa) và nháy nút phải chuột, cần chọn lệnh nào để có các bản sao của cánh hoa?
+A. Save.
+*B. Duplicate.
+C. New.
+D. Select.
+Lời giải: Chọn hình elip rồi nháy nút phải chuột, chọn Duplicate để có các bản sao của cánh hoa.
+
+Câu 15. Dùng công cụ Select, nháy chuột lên một cánh hoa lần một rồi nháy thêm lần hai. Inkscape lần lượt hiển thị những chế độ nào?
+A. Lần một hiển thị chế độ quay, lần hai hiển thị chế độ phóng to thu nhỏ.
+B. Lần một xoá cánh hoa, lần hai khôi phục lại cánh hoa.
+*C. Lần một hiển thị chế độ phóng to thu nhỏ, lần hai hiển thị chế độ quay.
+D. Lần một tô màu cánh hoa, lần hai đổi màu viền cánh hoa.
+Lời giải: Với công cụ Select, nháy lần một lên đối tượng để hiển thị chế độ phóng to thu nhỏ, nháy lần hai để hiển thị chế độ quay; sau đó kéo thả các mũi tên để điều chỉnh.
+
+Câu 16. Khi vẽ ngôi sao trên Quốc kì Việt Nam theo hướng dẫn của SGK, trên thanh điều khiển thuộc tính cần đặt giá trị nào?
+A. Corners là 4 và Spoke ratio là 0.4.
+B. Corners là 5 và Spoke ratio là 4.
+C. Corners là 6 và Spoke ratio là 0.5.
+*D. Corners là 5 và Spoke ratio là 0.4.
+Lời giải: Chọn nút lệnh ngôi sao trên thanh điều khiển thuộc tính, đặt giá trị Corners là 5 (năm cánh) và Spoke ratio là 0.4.
+
+Câu 17. Để vẽ nhuỵ hoa hình tròn và cánh hoa hình elip, em chọn công cụ nào?
+*A. Hình tròn, hình elip.
+B. Hình vuông, hình chữ nhật.
+C. Văn bản.
+D. Hình đa giác, hình sao.
+Lời giải: Công cụ hình tròn, hình elip dùng để vẽ hình tròn (nhuỵ hoa) và hình elip (cánh hoa).
+
+Câu 18. Phát biểu nào sau đây đúng về thanh điều khiển thuộc tính trong Inkscape?
+A. Luôn hiển thị cùng một nhóm thuộc tính cho mọi đối tượng.
+*B. Chứa thuộc tính của đối tượng đang được chọn, các thuộc tính thay đổi tuỳ theo đối tượng đang chọn.
+C. Chỉ chứa các lệnh mở và lưu tệp.
+D. Chỉ hiển thị vị trí con trỏ chuột.
+Lời giải: Thanh điều khiển thuộc tính chứa thuộc tính của đối tượng đang được lựa chọn, các thuộc tính thay đổi tuỳ theo đối tượng đang chọn.
+
+Câu 19. Bạn Mai vẽ một hình tròn, chọn công cụ Select, nháy chuột lên hình tròn rồi nháy chuột lần lượt vào màu xanh lá và màu vàng trên bảng màu (không giữ phím nào). Kết quả hình tròn thế nào?
+A. Được tô màu xanh lá.
+B. Được tô nửa màu xanh lá, nửa màu vàng.
+*C. Được tô màu vàng.
+D. Được tô màu xanh lá, đường viền màu vàng.
+Lời giải: Nháy vào màu trên bảng màu khi không giữ phím Shift là chọn màu tô; mỗi lần chọn màu mới sẽ thay màu cũ nên hình tròn được tô màu chọn sau cùng là màu vàng. Muốn chọn màu vẽ (đường viền) phải giữ phím Shift.
+
+Câu 20. Trường cần thiết kế biển quảng cáo cho ngày hội và in ra với nhiều kích thước khác nhau. Theo SGK, nên chọn phần mềm nào?
+A. GIMP.
+B. Adobe Photoshop.
+C. BKAV.
+*D. Inkscape.
+Lời giải: Để thiết kế các sản phẩm cần in với kích thước đa dạng như logo, biển quảng cáo,... thì chọn phần mềm tạo, chỉnh sửa hình vectơ như Inkscape. GIMP và Adobe Photoshop là phần mềm xử lí ảnh bitmap; BKAV là phần mềm phòng chống virus.
+
+Câu 21. Bạn Nam chụp một bức ảnh phong cảnh có kích thước lớn, độ chi tiết rất cao. Theo SGK, nhận xét nào sau đây đúng về tệp ảnh này?
+*A. Ảnh lớn, độ chi tiết cao nên tệp có kích thước lớn.
+B. Tệp ảnh rất nhỏ vì ảnh được tính bằng một phương trình toán học.
+C. Kích thước tệp giảm dần khi độ chi tiết của ảnh tăng lên.
+D. Kích thước tệp không phụ thuộc vào độ chi tiết của ảnh.
+Lời giải: Ảnh chụp là đồ hoạ điểm ảnh; với đồ hoạ điểm ảnh, ảnh lớn, độ chi tiết cao tương ứng tệp có kích thước lớn.
+
+Câu 22. Bạn Tuấn muốn vẽ một đường cong tự do (không phải hình có sẵn) trong Inkscape. Tuấn nên chọn công cụ nào?
+A. Hình vuông, hình chữ nhật.
+*B. Bút vẽ.
+C. Hình tròn, hình elip.
+D. Văn bản.
+Lời giải: Công cụ Bút vẽ dùng để vẽ đối tượng tự do; các công cụ hình vuông, hình tròn dùng để vẽ hình có sẵn, công cụ Văn bản dùng để chèn chữ.
+
+Câu 23. Theo SGK, thành phần nào được sử dụng nhiều nhất trong Inkscape vì chứa các công cụ làm việc chính, cơ bản của phần mềm?
+A. Bảng màu.
+B. Thanh thiết lập chế độ kết dính.
+*C. Hộp công cụ.
+D. Thanh trạng thái.
+Lời giải: Hộp công cụ (Tool box) chứa các công cụ để khởi tạo, vẽ, điều chỉnh các đối tượng đồ hoạ; đây là các công cụ làm việc chính, cơ bản của phần mềm nên được sử dụng nhiều nhất.
+
+Câu 24. Bạn Hà muốn chọn nhanh một màu có sẵn để tô cho ngôi sao vừa vẽ. Hà dùng thành phần nào của Inkscape?
+A. Thanh bảng chọn.
+B. Thanh trạng thái.
+C. Thanh điều khiển thuộc tính.
+*D. Bảng màu.
+Lời giải: Bảng màu (Color Palette) chứa các màu có sẵn để thiết lập màu tô và màu vẽ của đối tượng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Hùng so sánh một bức ảnh chụp bông hoa với một hình bông hoa vẽ bằng phần mềm Inkscape.
+a) Bức ảnh chụp bông hoa là đồ hoạ điểm ảnh (bitmap). (Đ)
+b) Trong hình vẽ vectơ, mỗi đường có điểm đầu và điểm cuối, được tính bằng một phương trình toán học. (Đ)
+c) Khi phóng to hình bông hoa vẽ bằng Inkscape, các đường nét sẽ bị vỡ thành các ô vuông nhỏ. (S)
+d) Khi phóng to một phần bức ảnh chụp, ảnh có thể bị nhoè, vỡ hình. (Đ)
+Lời giải: a) Ảnh chụp là đồ hoạ điểm ảnh. b) Đúng theo SGK. c) Hình vẽ bằng Inkscape là đồ hoạ vectơ, có thể co dãn mà không bị vỡ hình. d) Phóng to đồ hoạ điểm ảnh có ảnh hưởng chất lượng hình, ảnh có thể bị nhoè, vỡ.
+
+Câu 2. Bạn Lan mở phần mềm Inkscape để bắt đầu vẽ.
+a) Phần trang in trong vùng làm việc ứng với kích thước khi in của sản phẩm. (Đ)
+b) Khi khởi động, Inkscape mở một tệp trống và sẵn sàng để Lan vẽ hình. (Đ)
+c) Vùng làm việc chỉ gồm phần trang in, Lan không thể đặt đối tượng ra ngoài phần trang in. (S)
+d) GIMP cũng là một phần mềm đồ hoạ được sử dụng miễn phí. (Đ)
+Lời giải: a) Đúng theo SGK. b) Khi khởi động Inkscape, phần mềm mở một tệp trống và sẵn sàng để vẽ hình. c) Vùng làm việc là toàn bộ phần nền trắng, có thể thêm đối tượng vào bất cứ đâu; phần trang in chỉ là một phần của vùng làm việc. d) SGK nêu Inkscape, GIMP là các phần mềm được sử dụng miễn phí.
+
+Câu 3. Bạn Phúc vẽ một hình vuông màu xanh, sau đó vẽ một hình tròn màu đỏ đè lên một phần hình vuông.
+a) Hình tròn màu đỏ nằm ở lớp trên hình vuông màu xanh. (Đ)
+b) Phần hình vuông bị hình tròn che sẽ bị xoá hẳn khỏi hình vẽ. (S)
+c) Phúc có thể thay đổi thứ tự lớp để hình vuông nằm trên hình tròn. (Đ)
+d) Trong Inkscape, đối tượng vẽ trước luôn nằm trên đối tượng vẽ sau. (S)
+Lời giải: Các đối tượng xuất hiện theo thứ tự lớp: đối tượng vẽ trước ở lớp dưới, đối tượng vẽ sau ở lớp trên và có thể che khuất toàn bộ hay một phần đối tượng ở lớp dưới. a) Đúng. b) Phần bị che chỉ bị khuất, vẫn còn trong hình vẽ. c) Ta có thể thay đổi thứ tự lớp của đối tượng. d) Ngược lại, đối tượng vẽ trước ở lớp dưới.
+
+Câu 4. Bạn Minh muốn thiết kế logo cho câu lạc bộ bóng đá của trường.
+a) Trước tiên Minh cần có phần mềm thiết kế đồ hoạ cài trên máy tính. (Đ)
+b) Adobe Illustrator là phần mềm tạo, chỉnh sửa hình vectơ. (Đ)
+c) Sau khi tải tệp cài đặt Inkscape về máy, Minh dùng được ngay mà không cần cài đặt. (S)
+d) Khi tải Inkscape, Minh cần chọn phiên bản tương ứng với hệ điều hành đang sử dụng (Windows 32/64 bits, MacOS,...). (Đ)
+Lời giải: a) Đúng theo SGK. b) Adobe Illustrator, CorelDRAW, Inkscape là các phần mềm tạo, chỉnh sửa hình vectơ. c) Sau khi tải xong phải cài đặt theo hướng dẫn. d) Đúng theo SGK.

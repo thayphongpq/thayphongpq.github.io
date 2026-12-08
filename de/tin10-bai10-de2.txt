@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Google Translate, ngôn ngữ nguồn là
+A. ngôn ngữ đầu ra thể hiện kết quả của việc dịch.
+B. ngôn ngữ được dùng để viết trang web.
+*C. ngôn ngữ đầu vào cần dịch.
+D. ngôn ngữ lập trình dùng để viết phần mềm.
+Lời giải: Ngôn ngữ nguồn là ngôn ngữ đầu vào cần dịch; ngôn ngữ đích là ngôn ngữ đầu ra thể hiện kết quả của việc dịch.
+
+Câu 2. Trong giao diện dịch của Google Translate, khung bên phải là
+*A. khung chứa kết quả dịch của ngôn ngữ đích.
+B. khung nhập văn bản cần dịch.
+C. khung hiển thị danh sách các ngôn ngữ.
+D. khung ghi lại giọng nói của người dùng.
+Lời giải: Bên trái là khung của ngôn ngữ nguồn, nơi nhập văn bản cần dịch; bên phải là khung chứa kết quả dịch của ngôn ngữ đích.
+
+Câu 3. Trong Google Translate, chế độ nhập văn bản mặc định là
+A. nhập bằng giọng nói qua micro.
+B. nhập từ một tệp trên máy tính.
+C. nhập bằng cách chụp ảnh trang sách.
+*D. nhập trực tiếp văn bản vào khung ngôn ngữ nguồn.
+Lời giải: Nhập trực tiếp văn bản vào khung ngôn ngữ nguồn là chế độ mặc định; ta chỉ cần gõ văn bản vào khung ngôn ngữ nguồn, bản dịch sẽ xuất hiện bên khung của ngôn ngữ đích.
+
+Câu 4. Trong Google Translate, để mở ra danh sách các ngôn ngữ được phần mềm hỗ trợ, ta nháy chuột vào biểu tượng nào?
+A. ⇄
+*B. ∨
+C. Biểu tượng loa.
+D. Biểu tượng micro.
+Lời giải: Để chọn ngôn ngữ, nháy chuột vào biểu tượng ∨ sẽ mở ra danh sách các ngôn ngữ được phần mềm hỗ trợ.
+
+Câu 5. Trong Google Translate, nút nào dùng để bắt đầu nhập văn bản từ một tệp?
+*A. Tài liệu.
+B. Văn bản.
+C. Phát hiện ngôn ngữ.
+D. Học trực tuyến.
+Lời giải: Nháy chuột vào Tài liệu, phần mềm yêu cầu chọn tệp sẽ dịch; sau đó nháy nút Tìm tệp trên máy tính của bạn để chọn tệp.
+
+Câu 6. Tổ hợp phím dùng để sao chép phần văn bản đã chọn ở khung ngôn ngữ đích là
+A. Ctrl + V.
+B. Ctrl + X.
+C. Ctrl + Z.
+*D. Ctrl + C.
+Lời giải: Chọn phần văn bản ở khung ngôn ngữ đích rồi nhấn Ctrl + C để sao; mở tệp văn bản và nhấn Ctrl + V để dán.
+
+Câu 7. Khi nhập văn bản bằng giọng nói trong Google Translate, em bắt đầu đọc đoạn văn bản cần dịch vào lúc nào?
+A. Ngay khi vừa mở trang Google Translate.
+*B. Khi biểu tượng micro đổi thành màu xanh.
+C. Khi loa của máy tính bắt đầu phát tiếng.
+D. Sau khi nhấn tổ hợp phím Ctrl + V.
+Lời giải: Trước khi nói phải chọn biểu tượng micro; khi biểu tượng micro đổi thành màu xanh thì đọc đoạn văn bản cần dịch.
+
+Câu 8. Năm 2002, cơ sở giáo dục nào đã đưa toàn bộ nội dung giảng dạy của mình lên Internet để sử dụng miễn phí, làm cho khái niệm học liệu mở được dùng rộng rãi?
+A. Đại học Quốc gia Hà Nội.
+B. Đại học Oxford (Anh).
+*C. Học viện Công nghệ Massachusetts (Mỹ).
+D. Đại học Tokyo (Nhật Bản).
+Lời giải: Khái niệm học liệu mở được dùng rộng rãi khi Học viện Công nghệ Massachusetts của Mỹ năm 2002 đưa toàn bộ nội dung giảng dạy lên Internet để sử dụng miễn phí.
+
+Câu 9. Kho học liệu mở của Bộ Giáo dục và Đào tạo được giới thiệu trong bài đặt tại địa chỉ nào?
+A. https://translate.google.com
+B. https://www.youtube.com
+C. https://mail.google.com
+*D. https://igiaoduc.vn
+Lời giải: Bộ Giáo dục và Đào tạo có một kho học liệu mở đặt tại địa chỉ https://igiaoduc.vn.
+
+Câu 10. Kho học liệu mở trên Internet chủ yếu cung cấp cho học sinh những gì?
+A. Phần mềm diệt virus có bản quyền.
+*B. Bài giảng, sách giáo khoa và các tài liệu phục vụ học tập.
+C. Trò chơi trực tuyến phải trả phí.
+D. Dịch vụ thư điện tử miễn phí.
+Lời giải: Kho học liệu mở chứa các học liệu như bài giảng, sách giáo khoa, tài liệu để mọi người dùng phục vụ học tập.
+
+Câu 11. Kho học liệu của Bộ Giáo dục và Đào tạo có khoảng bao nhiêu học liệu mở?
+A. Vài chục học liệu.
+B. Vài trăm học liệu.
+*C. Hàng vạn học liệu.
+D. Đúng mười học liệu.
+Lời giải: Bộ Giáo dục và Đào tạo có một kho học liệu với hàng vạn học liệu mở.
+
+Câu 12. Trong kho học liệu số, khi nháy chuột vào ảnh một học liệu, phần mô tả học liệu hiện ra cho biết những thông tin nào?
+*A. Tên bài, chủ đề, tác giả.
+B. Tên đăng nhập và mật khẩu của tác giả.
+C. Số điện thoại của những người đã xem.
+D. Điểm kiểm tra của học sinh đã học.
+Lời giải: Nháy chuột vào ảnh học liệu sẽ xuất hiện mô tả của học liệu đó với tên bài, chủ đề, tác giả.
+
+Câu 13. SGK giới thiệu ví dụ dùng Google Translate dịch từ tiếng Việt sang tiếng Nga một câu trong tiểu thuyết “Thép đã tôi thế đấy” của nhà văn Ostrovski. Kết quả dịch được SGK nhận xét là
+A. sai hoàn toàn so với bản gốc.
+*B. gần chính xác so với bản gốc trong tác phẩm.
+C. không có, vì phần mềm không hỗ trợ tiếng Nga.
+D. chỉ dịch được từng chữ riêng lẻ, không thành câu.
+Lời giải: Hình ví dụ trong SGK dịch câu “Cái quý giá nhất của con người là cuộc sống” sang tiếng Nga; kết quả dịch gần chính xác so với bản gốc trong tác phẩm.
+
+Câu 14. Vì sao bản dịch của Google Translate chỉ nên dùng để hỗ trợ hoàn thiện bản dịch?
+A. Vì bản dịch luôn bị lỗi phông chữ khi dán sang Word.
+B. Vì bản dịch không thể sao chép sang tệp khác.
+*C. Vì bản dịch có thể chưa thực sự trau chuốt và vẫn còn có thể nhầm.
+D. Vì bản dịch chỉ hiện ra trong vài giây rồi tự mất.
+Lời giải: Bản dịch có thể chưa thực sự trau chuốt và vẫn còn có thể nhầm nhưng có thể dùng để hỗ trợ hoàn thiện bản dịch.
+
+Câu 15. Trong Google Translate, biểu tượng ⇄ dùng để
+*A. đảo lại vai trò của ngôn ngữ nguồn và ngôn ngữ đích.
+B. tải lại trang web.
+C. tải bản dịch về máy tính.
+D. chuyển sang chế độ nhập bằng giọng nói.
+Lời giải: Nháy chuột vào biểu tượng ⇄ để đảo lại vai trò của ngôn ngữ nguồn và ngôn ngữ đích.
+
+Câu 16. Ý nghĩa quan trọng của việc các cơ sở giáo dục đưa học liệu mở lên Internet là
+A. chỉ giáo viên của trường đó mới được sử dụng.
+B. người học phải trả phí cao để xem từng bài.
+C. học liệu chỉ xem được khi đến thư viện của trường.
+*D. mở ra cơ hội cho mọi người có thể tiếp cận các tri thức mới với chi phí thấp.
+Lời giải: Nhiều cơ sở giáo dục theo gương đưa học liệu lên Internet, mở ra cơ hội cho mọi người có thể tiếp cận các tri thức mới với chi phí thấp.
+
+Câu 17. Bạn Ngọc cần hiểu nội dung một đoạn hướng dẫn sử dụng máy in viết bằng tiếng Nhật. Trong các dịch vụ được giới thiệu trong bài, Ngọc nên làm thế nào?
+*A. Dùng Google Translate, chọn ngôn ngữ nguồn là tiếng Nhật, ngôn ngữ đích là tiếng Việt.
+B. Dùng Google Translate, chọn ngôn ngữ nguồn là tiếng Việt, ngôn ngữ đích là tiếng Nhật.
+C. Vào kho học liệu số, mở thư mục Sách giáo khoa để tìm bản tiếng Việt.
+D. Vào kho học liệu số, gõ đoạn hướng dẫn vào ô Từ khoá để dịch.
+Lời giải: Cần dịch để hiểu nên dùng phần mềm dịch Google Translate. Văn bản cần dịch (đầu vào) là tiếng Nhật nên ngôn ngữ nguồn là tiếng Nhật; kết quả cần (đầu ra) là tiếng Việt nên ngôn ngữ đích là tiếng Việt. Kho học liệu số chứa bài giảng, sách, không phải phần mềm dịch.
+
+Câu 18. Trên trang mô tả một học liệu, nháy chuột vào nút Học trực tuyến để
+A. đăng ký một tài khoản mới.
+B. đặt mua sách in của bài học.
+*C. xem bài giảng.
+D. xoá học liệu khỏi kho.
+Lời giải: Nháy chuột vào nút Học trực tuyến để xem bài giảng.
+
+Câu 19. Bạn Hà gõ một câu tiếng Việt nhưng kết quả hiện ra bằng tiếng Trung, trong khi Hà cần bản dịch tiếng Anh. Hà cần làm gì?
+A. Nháy biểu tượng ⇄.
+*B. Chọn lại ngôn ngữ đích là tiếng Anh trong danh sách ngôn ngữ.
+C. Nháy biểu tượng micro rồi đọc lại câu đó.
+D. Xoá câu rồi gõ lại bằng chữ in hoa.
+Lời giải: Ngôn ngữ nguồn (tiếng Việt) đã đúng, chỉ có ngôn ngữ đích sai; cần mở danh sách ngôn ngữ ở phía ngôn ngữ đích và chọn tiếng Anh. Nháy ⇄ sẽ làm tiếng Trung thành ngôn ngữ nguồn, không đúng yêu cầu.
+
+Câu 20. Bạn Khánh nháy biểu tượng loa để nghe một câu tiếng Anh nhưng thấy máy đọc quá nhanh, khó nghe rõ. Khánh nên làm gì?
+A. Nháy biểu tượng micro.
+B. Tắt loa của máy tính.
+C. Nhấn tổ hợp phím Ctrl + C.
+*D. Nháy biểu tượng loa thêm một lần nữa.
+Lời giải: Nháy biểu tượng loa lần thứ nhất máy đọc tốc độ bình thường; nháy lần thứ hai thì máy đọc chậm hơn.
+
+Câu 21. Bạn Linh có một bài trình chiếu PowerPoint viết bằng tiếng Việt và muốn có bản tiếng Anh để tham khảo. Linh nên làm thế nào?
+A. Chụp ảnh màn hình từng trang rồi gửi qua thư điện tử.
+B. Đổi tên tệp sang tiếng Anh rồi mở lại.
+C. Chọn ngôn ngữ nguồn là tiếng Anh, ngôn ngữ đích là tiếng Việt rồi chọn tệp.
+*D. Chọn ngôn ngữ nguồn là tiếng Việt, ngôn ngữ đích là tiếng Anh, nháy Tài liệu, chọn tệp rồi nháy Dịch.
+Lời giải: Tệp trình chiếu PowerPoint có thể nhập từ tệp. Văn bản gốc là tiếng Việt nên ngôn ngữ nguồn là tiếng Việt, kết quả cần tiếng Anh nên ngôn ngữ đích là tiếng Anh; nháy Tài liệu, chọn tệp rồi nháy Dịch.
+
+Câu 22. Bạn Nam đã mở mục Lớp 11 trên cây thư mục của kho học liệu số. Để xem tất cả các học liệu môn Ngữ văn lớp 11, Nam làm gì tiếp theo?
+A. Gõ chữ “Ngữ văn” vào thanh địa chỉ của trình duyệt.
+*B. Nháy chọn mục Ngữ văn trong danh sách môn học vừa mở ra.
+C. Quay về trang chủ rồi nháy nút Học trực tuyến.
+D. Mở Google Translate để dịch tên môn học.
+Lời giải: Thư mục cấp ba trải ra theo các môn học; chỉ cần chọn môn để xem tất cả các học liệu của môn đó.
+
+Câu 23. Bạn Phúc cần dịch một đoạn văn ngắn in trong một cuốn sách tiếng Anh. Máy tính của Phúc không có micro và Phúc cũng không có tệp chứa đoạn văn đó. Phúc nên chọn cách nhập nào?
+A. Nhập bằng giọng nói.
+B. Nhập từ một tệp.
+*C. Gõ trực tiếp văn bản vào khung ngôn ngữ nguồn.
+D. Nháy biểu tượng loa để máy tự đọc cuốn sách.
+Lời giải: Không có micro thì không nhập bằng giọng nói được; không có tệp thì không nhập từ tệp được; cách phù hợp là gõ trực tiếp đoạn văn vào khung ngôn ngữ nguồn.
+
+Câu 24. Bạn Quân gặp một trang web lạ hứa tặng “bộ bài giảng Tin học 10 miễn phí” nếu Quân nhập mật khẩu tài khoản thư điện tử của mình. Quân nên làm gì?
+*A. Không nhập mật khẩu vì đây có thể là trò lừa đảo lấy cắp tài khoản.
+B. Nhập mật khẩu ngay để kịp nhận bài giảng trước khi hết hạn.
+C. Gửi mật khẩu cho một người bạn thân để bạn nhập giúp mình.
+D. Nhập mật khẩu, nhận bài giảng rồi một tháng sau mới đổi mật khẩu.
+Lời giải: Lộ mật khẩu có thể bị kẻ xấu chiếm quyền, mạo danh; cần cảnh giác với thông tin lừa đảo, giữ bí mật thông tin cá nhân và chỉ dùng các nguồn tin cậy như kho học liệu của Bộ Giáo dục và Đào tạo.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Tú dùng Google Translate để luyện nói tiếng Anh.
+a) Đang nhập bằng giọng nói, nếu Tú nháy chuột vào biểu tượng micro một lần nữa thì chế độ nhập bằng lời dừng, chuyển sang chế độ gõ trực tiếp văn bản. (Đ)
+b) Danh sách ngôn ngữ của Google Translate có cả tiếng Nhật, tiếng Ý và tiếng Na Uy. (Đ)
+c) Google Translate chỉ hiện bản dịch dưới dạng chữ, không thể đọc bản dịch thành tiếng. (S)
+d) Chức năng nhập bằng giọng nói chỉ dùng được khi dịch từ tiếng Anh sang tiếng Việt. (S)
+Lời giải: a) Đúng theo SGK. b) Đúng: đây đều là các ngôn ngữ trong danh sách được phần mềm hỗ trợ. c) Google Translate không chỉ “nghe” được mà còn “nói” được: nháy biểu tượng loa để nghe máy đọc. d) SGK có ví dụ nhập bằng giọng nói một câu tiếng Việt và dịch sang tiếng Nga, nên không chỉ dùng cho chiều Anh – Việt.
+
+Câu 2. Bạn Vy dịch một tệp bảng tính Excel ghi danh sách phụ tùng bằng tiếng Anh sang tiếng Việt.
+a) Google Translate có thể dịch được tệp bảng tính Excel. (Đ)
+b) Muốn đưa bản dịch vào một tệp mới, Vy chọn phần văn bản ở khung ngôn ngữ đích, sao chép rồi dán vào tệp đó. (Đ)
+c) Vy bắt buộc phải gõ lại toàn bộ nội dung bảng tính vào khung ngôn ngữ nguồn vì Google Translate không nhận tệp. (S)
+d) Google Translate được cài sẵn bên trong Excel nên Vy dịch tệp mà không cần kết nối Internet. (S)
+Lời giải: a) Tệp được chọn có thể là tệp Word, Excel, PowerPoint hay PDF. b) Đúng: chọn văn bản ở khung ngôn ngữ đích, sao chép (Ctrl + C) rồi dán (Ctrl + V) vào tệp văn bản. c) Google Translate có cách nhập từ một tệp. d) Google Translate là phần mềm dịch trên Internet, dùng qua trang web https://translate.google.com.
+
+Câu 3. Bạn Yến khai thác kho học liệu số igiaoduc.vn.
+a) Trên trang chủ, các loại học liệu được xếp theo các chủ đề trên cây thư mục đa cấp phía bên trái. (Đ)
+b) Trong kho có các bài giảng dạng video quay trực tiếp bài giảng. (Đ)
+c) Biểu tượng > ở mỗi mục trên cây thư mục dùng để xoá mục đó khỏi cây thư mục. (S)
+d) Kho học liệu số chỉ có học liệu dành cho học sinh trung học phổ thông. (S)
+Lời giải: a) Đúng theo SGK. b) Có nhiều dạng bài giảng như video quay trực tiếp bài giảng hoặc chuyển thể từ bản trình chiếu của giáo viên. c) Nháy biểu tượng > ở mục tương ứng để mở ra thư mục cấp hai. d) Cây thư mục Học liệu số có các mục từ Nhà trẻ, Lớp 3 Tuổi,… đến Lớp 1 – Lớp 12.
+
+Câu 4. Bạn Xuân thường tải tài liệu học tập từ Internet về máy tính.
+a) Xuân cần thận trọng khi tải các tệp chương trình từ mạng về máy. (Đ)
+b) Rất nhiều phần mềm bẻ khoá cho lấy tự do trên mạng là các phần mềm bị gắn mã độc một cách cố ý. (Đ)
+c) Khi nhận email lạ có liên kết “tải tài liệu miễn phí”, Xuân nên bấm vào ngay để không bỏ lỡ. (S)
+d) Xuân nên dùng phần mềm phòng chống phần mềm độc hại để bảo vệ máy tính khi tải tệp về. (Đ)
+Lời giải: a), b) Đúng theo SGK Bài 9: cần thận trọng khi chép tệp chương trình hay dữ liệu vào máy, nhiều phần mềm bẻ khoá trên mạng bị gắn mã độc. c) Không mở liên kết trong email hay tin nhắn khi không rõ nguồn gốc. d) Đúng: nên dùng phần mềm phòng chống phần mềm độc hại (ví dụ Windows Defender).
