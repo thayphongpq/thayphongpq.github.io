@@ -68,10 +68,10 @@ window.BAI_GIANG = {
     "Lệnh while kiểm tra điều kiện trước khi thực hiện khối lệnh lặp.": "The while statement checks the condition before it runs the loop body.",
     "Chương trình tính tổng: 2+4+…+100:": "A program to find the sum 2+4+…+100:",
     "print(\"Kết quả là: \", S)": "print(\"The result is: \", S)",
-    "x=int(input(“Nhập x:”))": "x=int(input(\"Enter x:\"))",
-    "y=int(input(“Nhập y:”))": "y=int(input(\"Enter y:\"))",
+    "x=int(input(\"Nhập x:\"))": "x=int(input(\"Enter x:\"))",
+    "y=int(input(\"Nhập y:\"))": "y=int(input(\"Enter y:\"))",
     "Cấu trúc tuần tự": "Sequential structure",
-    "n=int(input(“Nhập n:”))": "n=int(input(\"Enter n:\"))",
+    "n=int(input(\"Nhập n:\"))":"n=int(input(\"Enter n:\"))",
     "Cấu trúc rẽ nhánh": "Branching structure",
     "Cấu trúc lặp": "Loop structure",
     "THỰC HÀNH": "HANDS-ON PRACTICE",
@@ -226,7 +226,7 @@ window.BAI_GIANG = {
         ["What does the program print?", "Chương trình in ra gì?", "105"]
       ],
       tu: [["trace", "/treɪs/", "lần theo, dò từng bước"], ["grow", "/ɡrəʊ/", "tăng lên"]],
-      meo: "LỖI NHỎ TRÊN SLIDE: dòng gần cuối ghi “S=90: S=S+k=91+14=105”, nhãn đầu dòng phải là “S=91” (0+1+…+13 = 91), giống phép cộng ngay sau đó. Đề nghị thầy sửa “S=90” thành “S=91”."
+      meo: "Đã sửa trên trang web: dòng gần cuối “S=90: S=S+k=91+14=105” → “S=91: S=S+k=91+14=105” (0+1+…+13 = 91, giống phép cộng ngay sau đó). Thầy nên sửa cả trong tệp PowerPoint gốc."
     },
 
     /* ===== 7. Sơ đồ (điều kiện) ===== */
@@ -480,7 +480,7 @@ window.BAI_GIANG = {
         ["In the first program, which line runs first?", "Trong chương trình đầu, dòng nào chạy trước?", "x=int(input(...)) – from top to bottom."]
       ],
       tu: [["sequence", "/ˈsiːkwəns/", "tuần tự"], ["branching", "/ˈbrɑːntʃɪŋ/", "rẽ nhánh"], ["assignment", "/əˈsaɪnmənt/", "phép gán"], ["from top to bottom", "/frəm tɒp tə ˈbɒtəm/", "từ trên xuống dưới"]],
-      meo: "Trên slide các lệnh mẫu input(“Nhập x:”) dùng dấu nháy cong “ ” (do PowerPoint tự đổi); gõ vào Python phải dùng nháy thẳng: input(\"Nhập x:\"), nếu không sẽ lỗi SyntaxError. Đề nghị thầy tắt AutoFormat “Straight quotes with smart quotes” khi gõ mã."
+      meo: "Đã sửa trên trang web (slide này và slide sơ đồ khối tiếp theo): các lệnh mẫu input(“Nhập x:”) dùng dấu nháy cong (PowerPoint tự đổi, chép vào Python sẽ báo SyntaxError) → input(\"Nhập x:\") với nháy thẳng. Thầy nên sửa cả trong tệp PowerPoint gốc và tắt AutoFormat “Straight quotes with smart quotes” khi gõ mã."
     },
 
     /* ===== 16. Ba cấu trúc (sơ đồ) ===== */
@@ -575,7 +575,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Save it as Bai21_2.py and run it.", "Lưu thành Bai21_2.py rồi chạy."]],
       tu: [["letter", "/ˈletə(r)/", "chữ cái"], ["ASCII table", "/ˈæski ˈteɪbl/", "bảng mã ASCII"], ["character", "/ˈkærəktə(r)/", "kí tự"], ["new line", "/njuː laɪn/", "dòng mới, xuống dòng"]],
-      meo: "Trên slide “if i%10==0” thiếu dấu hai chấm (đây là điều kiện, nhưng khi viết lệnh phải là if i%10==0:). chr(65)=‘A’ là cách ghi, Python hiện 'A' với nháy thẳng. Chương trình SGK: i = 0; k = 65; while k <= 90: i = i + 1; if i%10 == 0: print(chr(k)) else: print(chr(k), end = \" \"); k = k + 1."
+      meo: "Đã sửa trên trang web: gợi ý “if i%10==0” thiếu dấu hai chấm → “if i%10==0:”; chr(65)=‘A’, chr(97)=‘a’ (nháy cong) → chr(65)='A', chr(97)='a' (nháy thẳng như Python hiện). Thầy nên sửa cả trong tệp PowerPoint gốc. Chương trình SGK: i = 0; k = 65; while k <= 90: i = i + 1; if i%10 == 0: print(chr(k)) else: print(chr(k), end = \" \"); k = k + 1."
     },
 
     /* ===== 21. Video Nhiệm vụ 2 ===== */
@@ -700,7 +700,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Save it as Bai21_3.py and run it.", "Lưu thành Bai21_3.py rồi chạy."]],
       tu: [["otherwise", "/ˈʌðəwaɪz/", "ngược lại"], ["line", "/laɪn/", "hàng, dòng"]],
-      meo: "Trên slide lệnh mẫu print(k, end=“ “) dùng dấu nháy cong (PowerPoint tự đổi); gõ vào Python phải dùng nháy thẳng print(k, end=\" \"), chép nguyên sẽ lỗi SyntaxError. Slide đánh số “1.” dù Vận dụng chỉ có một bài. Biến i luôn bằng k nên có thể bỏ i và dùng if k%10==0: (giống đáp án SGK)."
+      meo: "Đã sửa trên trang web: lệnh mẫu print(k, end=“ “) (nháy cong, chép vào Python sẽ báo SyntaxError) → print(k, end=\" \") ở cả gợi ý và chương trình; gợi ý “-if i%10==0” thêm dấu hai chấm → “-if i%10==0:”. Thầy nên sửa cả trong tệp PowerPoint gốc. Slide đánh số “1.” dù Vận dụng chỉ có một bài. Biến i luôn bằng k nên có thể bỏ i và dùng if k%10==0: (giống đáp án SGK)."
     },
 
     /* ===== 27. Video Vận dụng ===== */

@@ -37,9 +37,9 @@ window.BAI_GIANG = {
     "2. Lệnh đã dùng là lệnh:": "2. The command used is:",
     "THỰC HÀNH": "HANDS-ON PRACTICE",
     "1. Nhập số n từ bàn phím:": "1. Enter the number n from the keyboard:",
-    "n=int(input(“Nhập số học sinh trong lớp: “))": "n=int(input(\"Enter the number of students in the class: \"))",
+    "n=int(input(\"Nhập số học sinh trong lớp: \"))":"n=int(input(\"Enter the number of students in the class: \"))",
     "2. Nhập danh sách n tên học sinh:": "2. Enter a list of n student names:",
-    "name=input(“Nhập họ tên học sinh thứ “ + str(i+1) + “: “)": "name=input(\"Enter the full name of student \" + str(i+1) + \": \")",
+    "name=input(\"Nhập họ tên học sinh thứ \" + str(i+1) + \": \")":"name=input(\"Enter the full name of student \" + str(i+1) + \": \")",
     "3. In ra danh sách học sinh (mỗi tên trên 1 dòng):": "3. Print the list of students (one name per line):",
     "4. In ra danh sách theo thứ tự ngược với thứ tự đã nhập": "4. Print the list in the reverse order of input",
     "1. Khởi tạo danh sách A:": "1. Create the list A:",
@@ -48,16 +48,16 @@ window.BAI_GIANG = {
     "lệnh kiểm tra và xóa phần tử nhỏ hơn 0": "check and delete the element if it is less than 0",
     "2. Tìm vị trí của 3 số hạng liên tiếp 1, 2, 3:": "2. Find the position of the 3 consecutive terms 1, 2, 3:",
     "3. Duyệt từng phần tử của danh sách để tìm 3 số hạng liên tiếp:": "3. Visit each element of the list to find the 3 consecutive terms:",
-    "lệnh tìm vị trí 3 số hạng liên tiếp": "find the position of the 3 consecutive terms",
+    "lệnh tìm vị trí 3 số hạng liên tiếp (kèm else: i=i+1)": "find the position of the 3 consecutive terms (with else: i=i+1)",
     "4. Thông báo kết quả:": "4. Show the result:",
-    "print(“Không tìm thấy”)": "print(\"Not found\")",
+    "print(\"Không tìm thấy\")":"print(\"Not found\")",
     "LUYỆN TẬP": "EXERCISES",
     "a) Chèn số 1 vào ngay sau giá trị 1 của dãy:": "a) Insert the number 1 right after the value 1 in the list:",
     "b) Chèn số 3 và số 4 vào danh sách để dãy có số 3 và số 4 liền nhau hai lần:": "b) Insert the numbers 3 and 4 so that 3 and 4 stand next to each other twice:",
     "2. Chương trình:": "2. Program:",
     "1. Chương trình:": "1. Program:",
-    "n=int(input(“Nhập số tự nhiên n: “))": "n=int(input(\"Enter a natural number n: \"))",
-    "print(“Dãy số là: “, A)": "print(\"The list is: \", A)",
+    "n=int(input(\"Nhập số tự nhiên n: \"))": "n=int(input(\"Enter a natural number n: \"))",
+    "print(\"Dãy số là: \", A)":"print(\"The list is: \", A)",
     "VẬN DỤNG": "APPLICATION",
     "n=int(input(\"Nhập số tự nhiên n lớn hơn 2: \"))": "n=int(input(\"Enter a natural number n greater than 2: \"))"
   },
@@ -197,7 +197,7 @@ window.BAI_GIANG = {
         ["Which way is shorter?", "Cách nào ngắn gọn hơn?", "for k in A (không cần range)."]
       ],
       tu: [["index", "/ˈɪndeks/", "chỉ số"], ["one by one", "/wʌn baɪ wʌn/", "lần lượt từng cái"], ["keyword", "/ˈkiːwɜːd/", "từ khóa"]],
-      meo: "Trên slide lệnh mẫu ghi print(k, end=“ “) với dấu nháy cong (PowerPoint tự đổi); khi gõ vào Python phải dùng dấu nháy thẳng end=\" \", nếu không sẽ báo SyntaxError. Nhấn mạnh hai vai trò của in: “Toán tử in” (kiểm tra, cho True/False) và “Từ khóa in” trong for (lấy lần lượt từng phần tử)."
+      meo: "Đã sửa trên trang web: dấu nháy cong trong end=“ “ (slide 5 và 6) thành dấu nháy thẳng end=\" \" (gõ nguyên dấu nháy cong vào Python sẽ báo SyntaxError). Nhấn mạnh hai vai trò của in: “Toán tử in” (kiểm tra, cho True/False) và “Từ khóa in” trong for (lấy lần lượt từng phần tử)."
     },
 
     /* ===== 6. Video duyệt danh sách ===== */
@@ -273,7 +273,7 @@ window.BAI_GIANG = {
         ["How many values does i take?", "i nhận bao nhiêu giá trị?", "Ten values: 0, 1, …, 9 (mười giá trị)."]
       ],
       tu: [["take a value", "/teɪk ə ˈvæljuː/", "nhận giá trị"]],
-      meo: "Đáp án khớp SGK (tr. 116). Trên slide xâu “01” dùng dấu nháy cong – chỉ là cách hiển thị của PowerPoint; trong Python phải viết \"01\"."
+      meo: "Đáp án khớp SGK (tr. 116). Đã sửa trên trang web: xâu “01” (dấu nháy cong) thành \"01\" (dấu nháy thẳng như khi viết trong Python)."
     },
 
     /* ===== 8. Chuyển sang phần 2 ===== */
@@ -351,7 +351,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the table into your notebook.", "Các em chép bảng vào vở."]],
       tu: [["summary", "/ˈsʌməri/", "tổng hợp, tóm tắt"], ["delete by index", "/dɪˈliːt baɪ ˈɪndeks/", "xóa theo chỉ số"]],
-      meo: "Slide ghi “A.remove(x) … = del A[k]” cạnh bảng SGK. Hai lệnh KHÔNG hoàn toàn giống nhau: remove(x) nhận GIÁ TRỊ x và xóa phần tử đầu tiên bằng x; del A[k] nhận CHỈ SỐ k. Chúng chỉ cho cùng kết quả khi A[k] là lần xuất hiện đầu tiên của giá trị đó (ví dụ A = [5, 7, 5]: del A[2] cho [5, 7], còn A.remove(A[2]) = A.remove(5) cho [7, 5]). Đề nghị thầy ghi “≈” hoặc “xóa theo chỉ số: del A[k]”."
+      meo: "Đã sửa trên trang web: “= del A[k]” cạnh dòng A.remove(x) thành “≈ del A[k]”. Hai lệnh KHÔNG hoàn toàn giống nhau: remove(x) nhận GIÁ TRỊ x và xóa phần tử đầu tiên bằng x; del A[k] nhận CHỈ SỐ k. Chúng chỉ cho cùng kết quả khi A[k] là lần xuất hiện đầu tiên của giá trị đó (ví dụ A = [5, 7, 5]: del A[2] cho [5, 7], còn A.remove(A[2]) = A.remove(5) cho [7, 5])."
     },
 
     /* ===== 12. Trả lời câu hỏi phần 2 ===== */
@@ -415,7 +415,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Type the program and save it as Bai23_1.py.", "Gõ chương trình và lưu với tên Bai23_1.py."], ["Raise your hand if you need help.", "Cần giúp thì giơ tay."]],
       tu: [["reverse order", "/rɪˈvɜːs ˈɔːdə(r)/", "thứ tự ngược lại"], ["full name", "/fʊl neɪm/", "họ tên"]],
-      meo: "Các lệnh input/print trên slide dùng dấu nháy cong (“ ”) do PowerPoint tự đổi – khi gõ vào Python phải dùng dấu nháy thẳng \" \", nếu chép nguyên sẽ báo lỗi. Bước 4 chỉ cần thay dsLop.append(name) bằng dsLop.insert(0,name) – đúng như SGK."
+      meo: "Đã sửa trên trang web: dấu nháy cong (“ ”) trong các lệnh input thành dấu nháy thẳng \" \" (PowerPoint tự đổi; chép nguyên vào Python sẽ báo lỗi). Bước 4 chỉ cần thay dsLop.append(name) bằng dsLop.insert(0,name) – đúng như SGK."
     },
 
     /* ===== 15. Mã Nhiệm vụ 1 (SGK) ===== */
@@ -474,7 +474,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Save it as Bai23_2.py.", "Lưu thành Bai23_2.py."]],
       tu: [["negative", "/ˈneɡətɪv/", "âm"], ["less than", "/les ðæn/", "nhỏ hơn"], ["skip", "/skɪp/", "bỏ qua"]],
-      meo: "Sơ đồ các bước bên trái slide thiếu hai chỗ so với mã SGK (ảnh bên phải đúng): dòng “while i < len(A)” thiếu dấu hai chấm “:”, và dòng “i=i+1” phải nằm trong “else:” (chỉ tăng i khi KHÔNG xóa). Nếu học sinh gõ theo sơ đồ bên trái, luôn tăng i sẽ bỏ sót: kết quả là [0, 1, -10, 5, 9, 55] (số -10 dồn lên đúng chỗ vừa xóa nên bị bỏ qua). Nên chỉ vào ảnh mã SGK khi cho học sinh gõ."
+      meo: "Đã sửa trên trang web (sơ đồ các bước bên trái, cho khớp mã SGK ở ảnh bên phải): “while i < len(A)” → “while i < len(A):” (thêm dấu hai chấm) và “i=i+1” → “else: i=i+1” (chỉ tăng i khi KHÔNG xóa). Nếu luôn tăng i sẽ bỏ sót: kết quả là [0, 1, -10, 5, 9, 55] (số -10 dồn lên đúng chỗ vừa xóa nên bị bỏ qua) – có thể hỏi học sinh vì sao cần else."
     },
 
     /* ===== 18. Video Nhiệm vụ 2 ===== */
@@ -503,7 +503,7 @@ window.BAI_GIANG = {
         ["Why does the loop stop when pkq is not −1?", "Vì sao vòng lặp dừng khi pkq khác −1?", "Because we only need the first position (chỉ cần vị trí đầu tiên)."]
       ],
       tu: [["pattern", "/ˈpætn/", "mẫu"], ["consecutive", "/kənˈsekjətɪv/", "liên tiếp"], ["position", "/pəˈzɪʃn/", "vị trí"], ["found", "/faʊnd/", "tìm thấy"]],
-      meo: "Sơ đồ các bước trên slide có mấy chỗ sai cú pháp (mã SGK ở slide sau thì đúng): (1) “i=0,” có dấu phẩy thừa – Python hiểu i là bộ (0,) và sẽ báo lỗi; (2) “while i < len(A)-3 and pkq=-1:” phải là pkq == -1 (hai dấu bằng); (3) thiếu “else: i = i + 1” – không tăng i thì vòng lặp chạy mãi khi chưa khớp; (4) print(“Không tìm thấy”) dùng dấu nháy cong. Ngoài ra (cả SGK) điều kiện i < len(A) - 3 bỏ sót vị trí cuối cùng i = len(A) - 3: với A = [0, 1, 2, 3] chương trình báo không tìm thấy; đúng ra là i <= len(A) - 3. Với dãy A cho sẵn vẫn ra vị trí 3."
+      meo: "Đã sửa trên trang web (sơ đồ các bước): (1) “i=0,” → “i=0” (dấu phẩy thừa làm i thành bộ (0,)); (2) “while i < len(A)-3 and pkq=-1:” → “while i <= len(A)-3 and pkq==-1:” (so sánh phải dùng ==; dùng <= để không bỏ sót vị trí cuối i = len(A) - 3); (3) dòng “lệnh tìm vị trí 3 số hạng liên tiếp” ghi thêm “(kèm else: i=i+1)” – không tăng i thì vòng lặp chạy mãi khi chưa khớp; (4) print(“Không tìm thấy”) dùng dấu nháy thẳng. Lưu ý: SGK (và ảnh mã SGK ở slide 20, là hình nên không sửa được) vẫn ghi i < len(A) - 3: với A = [0, 1, 2, 3] chương trình SGK báo không tìm thấy. Với dãy A cho sẵn vẫn ra vị trí 3."
     },
 
     /* ===== 20. Mã Nhiệm vụ 3 (SGK) ===== */
@@ -520,7 +520,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Save it as Bai23_3.py.", "Lưu thành Bai23_3.py."]],
       tu: [["correctness", "/kəˈrektnəs/", "tính đúng đắn"], ["bug", "/bʌɡ/", "lỗi chương trình"]],
-      meo: "Mã SGK chạy đúng với dãy A cho sẵn nhưng điều kiện i < len(A) - 3 bỏ sót vị trí cuối cùng có thể khớp. Đây là dịp tốt để học sinh “kiểm tra tính đúng đắn” như SGK yêu cầu: thử A = [0, 1, 2, 3]."
+      meo: "Slide này là ảnh chụp mã SGK nên trang web không sửa được: mã SGK chạy đúng với dãy A cho sẵn nhưng điều kiện i < len(A) - 3 (slide 19 đã sửa thành <=) bỏ sót vị trí cuối cùng có thể khớp. Đây là dịp tốt để học sinh “kiểm tra tính đúng đắn” như SGK yêu cầu: thử A = [0, 1, 2, 3]."
     },
 
     /* ===== 21. Video Nhiệm vụ 3 ===== */
@@ -638,7 +638,7 @@ window.BAI_GIANG = {
         ["How do we start from 2 instead of 0?", "Muốn bắt đầu từ 2 thay vì 0 thì sửa thế nào?", "A.append((i+1)*2)."]
       ],
       tu: [["even natural number", "/ˈiːvn ˈnætʃrəl ˈnʌmbə(r)/", "số tự nhiên chẵn"], ["empty list", "/ˈempti lɪst/", "danh sách rỗng"]],
-      meo: "Lệnh input/print trên slide dùng dấu nháy cong – khi gõ phải dùng dấu nháy thẳng. Dòng “A.append(0*2)=A.append(0)” chỉ là cách giải thích (không phải lệnh Python). SGK nói “n số tự nhiên chẵn đầu tiên” – slide tính cả số 0 là hợp lí."
+      meo: "Đã sửa trên trang web: dấu nháy cong trong lệnh input/print thành dấu nháy thẳng. Dòng “A.append(0*2)=A.append(0)” chỉ là cách giải thích (không phải lệnh Python). SGK nói “n số tự nhiên chẵn đầu tiên” – slide tính cả số 0 là hợp lí."
     },
 
     /* ===== 26. Video Vận dụng 1 ===== */
@@ -662,7 +662,7 @@ window.BAI_GIANG = {
         ["Why does i start at 2?", "Vì sao i bắt đầu từ 2?", "A[0] and A[1] are already in the list (đã có sẵn hai số đầu)."]
       ],
       tu: [["sequence", "/ˈsiːkwəns/", "dãy số"], ["term", "/tɜːm/", "số hạng"]],
-      meo: "LỖI NHỎ TRÊN SLIDE: dòng “f = A[i - 1] + A[i – 2]” – dấu trừ thứ hai là dấu gạch ngang “–” (en dash) do PowerPoint tự đổi; gõ nguyên vào Python sẽ báo SyntaxError (invalid character). Phải gõ dấu trừ thường “-”. Ngoài ra chương trình chỉ đúng khi n ≥ 2 (n = 1 vẫn in [0, 1]), nên câu nhập ghi “n lớn hơn 2” là hợp lí."
+      meo: "Đã sửa trên trang web: dòng “f = A[i - 1] + A[i – 2]” – dấu trừ thứ hai là dấu gạch ngang “–” (en dash, PowerPoint tự đổi; gõ nguyên vào Python sẽ báo SyntaxError) nay là dấu trừ thường “-”. Ngoài ra chương trình chỉ đúng khi n ≥ 2 (n = 1 vẫn in [0, 1]), nên câu nhập ghi “n lớn hơn 2” là hợp lí."
     },
 
     /* ===== 28. Video Vận dụng 2 ===== */

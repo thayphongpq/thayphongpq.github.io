@@ -26,8 +26,11 @@ window.BAI_GIANG = {
     "Xâu mẹ": "Parent string",
     "Kiểm tra <xâu 1> là con <xâu 2>:": "Check if <string 1> is a substring of <string 2>:",
     "<xâu 1> in <xâu 2>": "<string 1> in <string 2>",
-    ">>>m = “Bước chân trên dải Trường Sơn”": ">>>m = “Bước chân trên dải Trường Sơn”",
-    ">>>c = “Trường Sơn”": ">>>c = “Trường Sơn”",
+    "\"Bước chân trên dải Trường Sơn\"": "\"Bước chân trên dải Trường Sơn\" (Footsteps along the Truong Son range)",
+    ">>>m = \"Bước chân trên dải Trường Sơn\"": ">>>m = \"Bước chân trên dải Trường Sơn\"",
+    ">>>c = \"Trường Sơn\"": ">>>c = \"Trường Sơn\"",
+    "m = \"Bước chân trên dải Trường Sơn\"": "m = \"Bước chân trên dải Trường Sơn\"",
+    "c = \"Trường Sơn\"": "c = \"Trường Sơn\"",
     "Kiểm tra xâu con": "Checking for a substring",
     "Tìm vị trí đầu tiên của xâu con trong xâu mẹ:": "Find the first position of a substring in the parent string:",
     "<xâu mẹ>.find(<xâu con>) hoặc": "<parent string>.find(<substring>) or",
@@ -37,58 +40,58 @@ window.BAI_GIANG = {
     "Ví dụ": "Example",
     "1. Biểu thức trên sai vì xâu “010” không nằm trong xâu “001100”": "1. The expression is False because “010” is not inside “001100”",
     "2. Lệnh này trả lại giá trị là:": "2. This command returns:",
-    "Lệnh sẽ tìm vị trí xâu ''ab'' từ vị trí 4. Kết quả: 4 (xâu con “ab” nằm ở vị trí 4 trong xâu mẹ).": "The command looks for ''ab'' starting from index 4. Result: 4 (the substring “ab” is at index 4 of the parent string).",
+    "Lệnh sẽ tìm vị trí xâu “ab” từ vị trí 4. Kết quả: 4 (xâu con “ab” nằm ở vị trí 4 trong xâu mẹ).": "The command looks for “ab” starting from index 4. Result: 4 (the substring “ab” is at index 4 of the parent string).",
     "Lệnh tách một xâu thành các từ - split()": "The command that splits a string into words - split()",
-    "“Tiên học lễ hậu học văn”": "“Tiên học lễ hậu học văn” (First learn good manners, then learn knowledge)",
-    "[‘Tiên’, ‘học’, ‘lễ’, ‘hậu’, ‘học’, ‘văn’]": "[‘Tiên’, ‘học’, ‘lễ’, ‘hậu’, ‘học’, ‘văn’]",
+    "\"Tiên học lễ hậu học văn\"": "\"Tiên học lễ hậu học văn\" (First learn good manners, then learn knowledge)",
+    "['Tiên', 'học', 'lễ', 'hậu', 'học', 'văn']": "['Tiên', 'học', 'lễ', 'hậu', 'học', 'văn']",
     "Lệnh split() tách một xâu thành các từ và đưa vào danh sách:": "split() splits a string into words and puts them in a list:",
-    "<xâu mẹ>.split(“<kí tự tách>”)": "<parent string>.split(“<separator>”)",
+    "<xâu mẹ>.split(\"<kí tự tách>\")": "<parent string>.split(\"<separator>\")",
     "(kí tự tách: dấu cách, dấu phẩy, …)": "(separator: a space, a comma, …)",
     "Lệnh nối danh sách gồm các từ thành một xâu – join()": "The command that joins a list of words into one string – join()",
     "Lệnh join() nối các phần tử của một danh sách thành một xâu:": "join() joins the elements of a list into one string:",
-    "“kí tự nối”.join(<danh sách>)": "“joining character”.join(<list>)",
+    "\"kí tự nối\".join(<danh sách>)": "\"joining character\".join(<list>)",
     "(kí tự nối: dấu cách, dấu phẩy, …)": "(joining character: a space, a comma, …)",
     "- Dùng lệnh split() tách xâu thành các từ và đưa vào một danh sách:": "- Use split() to split the string into words and put them in a list:",
     "- Dùng lệnh join() nối các phần tử của danh sách trên bởi dấu cách:": "- Use join() to join the elements of that list with a space:",
     "THỰC HÀNH": "HANDS-ON PRACTICE",
     "Bạn đã nhập 6 số": "You entered 6 numbers",
-    "s=“Chúc mừng năm mới”": "s=“Chúc mừng năm mới” (Happy New Year)",
-    "sline=[‘Chúc’, ‘mừng’, ‘năm’, ‘mới’]": "sline=[‘Chúc’, ‘mừng’, ‘năm’, ‘mới’]",
-    "skq=“Chúc mừng năm mới”": "skq=“Chúc mừng năm mới”",
+    "s=\"Chúc mừng năm mới\"": "s=\"Chúc mừng năm mới\" (Happy New Year)",
+    "sline=['Chúc', 'mừng', 'năm', 'mới']": "sline=['Chúc', 'mừng', 'năm', 'mới']",
+    "skq=\"Chúc mừng năm mới\"": "skq=\"Chúc mừng năm mới\"",
     "Nguyễn Văn": "Nguyễn Văn",
     "Hương": "Hương",
     "Trần Văn": "Trần Văn",
     "Lê Thị": "Lê Thị",
     "Phan Tố": "Phan Tố",
-    "s=“Nguyễn Hữu Minh Khôi”": "s=“Nguyễn Hữu Minh Khôi”",
-    "sline=[‘Nguyễn’,‘Hữu’,‘Minh’,’Khôi’]": "sline=[‘Nguyễn’,‘Hữu’,‘Minh’,’Khôi’]",
-    "m=4-1=3, sline[m]=sline[3]=‘Khôi’": "m=4-1=3, sline[m]=sline[3]=‘Khôi’",
-    "ten=[‘Khôi’]": "ten=[‘Khôi’]",
-    "sline=[‘Nguyễn’,‘Hữu’,‘Minh’]": "sline=[‘Nguyễn’,‘Hữu’,‘Minh’]",
-    "hodem=[‘Nguyễn Hữu Minh’]": "hodem=[‘Nguyễn Hữu Minh’]",
-    "Khôi, Nguyễn Hữu Minh": "Khôi, Nguyễn Hữu Minh",
+    "s=\"Nguyễn Hữu Minh Khôi\"": "s=\"Nguyễn Hữu Minh Khôi\"",
+    "sline=['Nguyễn','Hữu','Minh','Khôi']": "sline=['Nguyễn','Hữu','Minh','Khôi']",
+    "m=4-1=3, sline[m]=sline[3]='Khôi'": "m=4-1=3, sline[m]=sline[3]='Khôi'",
+    "ten=['Khôi']": "ten=['Khôi']",
+    "sline=['Nguyễn','Hữu','Minh']": "sline=['Nguyễn','Hữu','Minh']",
+    "hodem=['Nguyễn Hữu Minh']": "hodem=['Nguyễn Hữu Minh']",
+    "Khôi Nguyễn Hữu Minh": "Khôi Nguyễn Hữu Minh",
     "LUYỆN TẬP": "EXERCISES",
     "1. Chương trình:": "1. Program:",
     "2. Chương trình:": "2. Program:",
     "S=input(\"Nhập các số cách nhau bởi dấu cách: \")": "S=input(\"Enter numbers separated by spaces: \")",
-    "s=input(“Nhập họ tên: “)": "s=input(“Enter your full name: “)",
+    "s=input(\"Nhập họ tên: \")": "s=input(\"Enter your full name: \")",
     "print(\"Tên: \", A[len(A)-1])": "print(\"Given name: \", A[len(A)-1])",
-    "print(“Họ đệm: \", “ “.join(A))": "print(“Family and middle name: \", “ “.join(A))",
-    "s=“Lê Văn Nhật Minh”": "s=“Lê Văn Nhật Minh”",
-    "A=[‘Lê’, ‘Văn’, ‘Nhật’, ‘Minh’]": "A=[‘Lê’, ‘Văn’, ‘Nhật’, ‘Minh’]",
+    "print(\"Họ đệm: \", \" \".join(A))": "print(\"Family and middle name: \", \" \".join(A))",
+    "s=\"Lê Văn Nhật Minh\"": "s=\"Lê Văn Nhật Minh\"",
+    "A=['Lê', 'Văn', 'Nhật', 'Minh']": "A=['Lê', 'Văn', 'Nhật', 'Minh']",
     "Tên: Minh": "Given name: Minh",
-    "A= [‘Lê’, ‘Văn’, ‘Nhật’]": "A= [‘Lê’, ‘Văn’, ‘Nhật’]",
-    "Họ đêm: Lê Văn Nhật": "Family and middle name: Lê Văn Nhật",
+    "A= ['Lê', 'Văn', 'Nhật']": "A= ['Lê', 'Văn', 'Nhật']",
+    "Họ đệm: Lê Văn Nhật": "Family and middle name: Lê Văn Nhật",
     /* hai dòng này trên slide bắt đầu bằng mũi tên Symbol (U+F0E0) không có dấu cách */
     "Tên: Minh": "→ Given name: Minh",
-    "Họ đêm: Lê Văn Nhật": "→ Family and middle name: Lê Văn Nhật",
-    "s=input(\"Nhập hai số tự nhiên\")": "s=input(\"Enter two natural numbers\")",
+    "Họ đệm: Lê Văn Nhật": "→ Family and middle name: Lê Văn Nhật",
+    "s=input(\"Nhập hai số tự nhiên: \")": "s=input(\"Enter two natural numbers: \")",
     "print(\"ƯCLN của a và b là: \", a)": "print(\"The GCD of a and b is: \", a)",
     "VẬN DỤNG": "APPLICATION",
     "n=int(input(\"Nhập số học sinh trong lớp: \"))": "n=int(input(\"Enter the number of students in the class: \"))",
-    "hoten=input(“Nhập họ tên học sinh thứ “ + str(i+1) + “: “)": "hoten=input(“Enter the full name of student “ + str(i+1) + “: “)",
+    "hoten=input(\"Nhập họ tên học sinh thứ \" + str(i+1) + \": \")": "hoten=input(\"Enter the full name of student \" + str(i+1) + \": \")",
     "s=input(\"Nhập một tên bất kì: \")": "s=input(\"Enter any given name: \")",
-    "print(“Số bạn trong lớp có cùng tên đó là: \", c)": "print(“The number of students with that name is: \", c)"
+    "print(\"Số bạn trong lớp có cùng tên đó là: \", c)": "print(\"The number of students with that name is: \", c)"
   },
 
   slides: [
@@ -223,7 +226,7 @@ window.BAI_GIANG = {
         ["What does m in c give?", "m in c cho kết quả gì?", "False – the long string is not inside the short one (xâu dài không nằm trong xâu ngắn)."]
       ],
       tu: [["operator", "/ˈɒpəreɪtə(r)/", "toán tử"], ["Boolean value", "/ˈbuːliən ˈvæljuː/", "giá trị lôgic"], ["inside", "/ɪnˈsaɪd/", "nằm trong"]],
-      meo: "Trên slide các xâu dùng dấu nháy cong “…” (PowerPoint tự đổi); khi gõ vào Python phải dùng nháy thẳng \"…\". Toán tử in phân biệt chữ hoa/thường: \"trường\" in m → False."
+      meo: "Đã sửa trên trang web: dấu nháy cong “…” (PowerPoint tự đổi) của các xâu → nháy thẳng \"…\" như khi gõ Python (cả ở slide 6). Toán tử in phân biệt chữ hoa/thường: \"trường\" in m → False."
     },
 
     /* ===== 6. Lệnh find() ===== */
@@ -349,7 +352,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Watch the video carefully.", "Các em xem kĩ video."], ["Copy the syntax into your notebook.", "Các em chép cú pháp vào vở."]],
       tu: [["split", "/splɪt/", "tách"], ["separator", "/ˈsepəreɪtə(r)/", "kí tự tách, dấu phân cách"], ["list", "/lɪst/", "danh sách"], ["element", "/ˈelɪmənt/", "phần tử"], ["comma", "/ˈkɒmə/", "dấu phẩy"]],
-      meo: "Trên slide cú pháp viết split(“<kí tự tách>”) với nháy cong; khi gõ dùng nháy thẳng. Điểm SGK không nói: split() KHÔNG có đối số bỏ qua mọi dấu cách liên tiếp (cơ sở của Nhiệm vụ 2), còn split(\" \") thì tạo ra các xâu rỗng ''. Bấm vào video để phát."
+      meo: "Đã sửa trên trang web: split(“<kí tự tách>”) và các xâu ví dụ dùng nháy cong → nháy thẳng (cả ở slide 11). Điểm SGK không nói: split() KHÔNG có đối số bỏ qua mọi dấu cách liên tiếp (cơ sở của Nhiệm vụ 2), còn split(\" \") thì tạo ra các xâu rỗng ''. Bấm vào video để phát."
     },
 
     /* ===== 11. join() ===== */
@@ -406,7 +409,7 @@ window.BAI_GIANG = {
         ["How do we join with a dash instead?", "Muốn nối bằng dấu gạch ngang thì viết thế nào?", "\"-\".join(A)"]
       ],
       tu: [["replace", "/rɪˈpleɪs/", "thay thế"], ["step", "/step/", "bước"], ["dash", "/dæʃ/", "dấu gạch ngang"]],
-      meo: "Trên slide: A = s.split(“,”) dùng nháy cong, và dòng s = '' ''.join(A) được gõ bằng HAI cặp dấu nháy đơn ('' '') chứ không phải nháy kép. Nếu học sinh gõ đúng như vậy, Python hiểu '' '' là hai xâu rỗng ghép lại (= '') nên kết quả là \"gàvịtchólợnngựacá\" (không có dấu cách). Đề nghị thầy sửa thành s = \" \".join(A) (ảnh chụp IDLE bên dưới trên slide đã đúng)."
+      meo: "Đã sửa trên trang web: A = s.split(“,”) → A = s.split(\",\") (nháy thẳng) và s = '' ''.join(A) → s = \" \".join(A). Dòng cũ gõ bằng HAI cặp dấu nháy đơn ('' ''): Python hiểu là hai xâu rỗng ghép lại (= '') nên kết quả là \"gàvịtchólợnngựacá\" (không có dấu cách). Ảnh chụp IDLE bên dưới trên slide vốn đã đúng."
     },
 
     /* ---- Thêm: kiểm tra nhanh 2 ---- */
@@ -529,7 +532,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Save it as Bai25_3.py.", "Lưu thành Bai25_3.py."]],
       tu: [["last", "/lɑːst/", "cuối cùng"], ["delete (del)", "/dɪˈliːt/", "xóa"], ["trace", "/treɪs/", "lần theo"]],
-      meo: "Dòng kết quả trên slide ghi “Khôi, Nguyễn Hữu Minh” (có dấu phẩy), nhưng lệnh print(ten[i],hodem[i]) của SGK in “Khôi Nguyễn Hữu Minh” (chỉ cách một dấu cách, không có dấu phẩy, không thẳng cột). Có thể nói với học sinh hoặc sửa slide. Nếu họ tên chỉ có 1 từ thì họ đệm là xâu rỗng."
+      meo: "Đã sửa trên trang web: dòng kết quả “Khôi, Nguyễn Hữu Minh” → “Khôi Nguyễn Hữu Minh” (lệnh print(ten[i],hodem[i]) của SGK chỉ in một dấu cách, không có dấu phẩy); các dấu nháy cong → nháy thẳng. Nếu họ tên chỉ có 1 từ thì họ đệm là xâu rỗng."
     },
 
     /* ===== 20. Video Nhiệm vụ 3 ===== */
@@ -625,7 +628,7 @@ window.BAI_GIANG = {
         ["Which line is the same as in Task 3?", "Dòng nào giống Nhiệm vụ 3?", "del and \" \".join – removing the last word and joining the rest (xóa từ cuối rồi nối phần còn lại)."]
       ],
       tu: [["full name", "/fʊl neɪm/", "họ tên đầy đủ"]],
-      meo: "Trên slide: (1) dòng s=input(“Nhập họ tên: “) và print(“Họ đệm: \", “ “.join(A)) có dấu nháy cong – gõ y nguyên vào Python sẽ lỗi SyntaxError, phải dùng nháy thẳng \"…\"; (2) phần lần theo ghi “Họ đêm” – lỗi chính tả, nên là “Họ đệm”; (3) A=s.split(\" \") sẽ sai nếu người dùng gõ thừa dấu cách (ví dụ cuối tên có dấu cách → phần tử cuối là '' và tên in ra rỗng); nên dùng s.split() như SGK."
+      meo: "Đã sửa trên trang web: (1) dấu nháy cong trong s=input(“Nhập họ tên: “) và print(“Họ đệm: \", “ “.join(A)) (gõ y nguyên vào Python sẽ lỗi SyntaxError) → nháy thẳng \"…\"; (2) lỗi chính tả “Họ đêm” → “Họ đệm” ở phần lần theo. Góp ý còn lại: A=s.split(\" \") sẽ sai nếu người dùng gõ thừa dấu cách (ví dụ cuối tên có dấu cách → phần tử cuối là '' và tên in ra rỗng); nên dùng s.split() như SGK."
     },
 
     /* ===== 24. Video Luyện tập 2 ===== */
@@ -668,7 +671,7 @@ window.BAI_GIANG = {
         ["What does != mean?", "!= nghĩa là gì?", "Not equal to (khác)."]
       ],
       tu: [["greatest common divisor (GCD)", "/ˈɡreɪtɪst ˈkɒmən dɪˈvaɪzə(r)/", "ước chung lớn nhất (ƯCLN)"], ["subtract", "/səbˈtrækt/", "trừ"], ["not equal to", "/nɒt ˈiːkwəl tuː/", "khác"]],
-      meo: "Chương trình đúng với hai số tự nhiên dương. Lưu ý: (1) lời nhắc input(\"Nhập hai số tự nhiên\") thiếu dấu “: ” nên số gõ dính sát chữ; (2) nếu nhập một số bằng 0 (ví dụ \"0 5\") thì vòng while chạy mãi không dừng (5 − 0 = 5); (3) A=s.split(\" \") sẽ lỗi nếu gõ hai dấu cách giữa hai số – nên dùng split(). Có thể giới thiệu thêm cách dùng phép chia lấy dư (thuật toán Euclid): while b != 0: a, b = b, a % b."
+      meo: "Chương trình đúng với hai số tự nhiên dương. Đã sửa trên trang web: lời nhắc input(\"Nhập hai số tự nhiên\") thêm “: ” (trước đây số gõ dính sát chữ). Lưu ý: (1) nếu nhập một số bằng 0 (ví dụ \"0 5\") thì vòng while chạy mãi không dừng (5 − 0 = 5); (2) A=s.split(\" \") sẽ lỗi nếu gõ hai dấu cách giữa hai số – nên dùng split(). Có thể giới thiệu thêm cách dùng phép chia lấy dư (thuật toán Euclid): while b != 0: a, b = b, a % b."
     },
 
     /* ===== 26. Video Vận dụng 1 ===== */
@@ -692,7 +695,7 @@ window.BAI_GIANG = {
         ["Is “Nam” in “Nguyễn Văn Nam”? Is it the same as comparing the given name?", "“Nam” in “Nguyễn Văn Nam” có đúng không? Có giống so sánh tên không?", "True, but “Nam” in “Nam Văn An” is also True – so in is not enough (không đủ, vì “Nam” có thể là họ)."]
       ],
       tu: [["compare", "/kəmˈpeə(r)/", "so sánh"], ["same", "/seɪm/", "giống nhau"]],
-      meo: "Mã đúng; chỉ lưu ý dòng hoten=input(“Nhập họ tên học sinh thứ “ + …) và print(“Số bạn trong lớp …\", c) có dấu nháy cong – gõ vào Python phải dùng nháy thẳng. So sánh phân biệt chữ hoa/thường: nhập “nam” sẽ không khớp “Nam”."
+      meo: "Mã đúng. Đã sửa trên trang web: dấu nháy cong trong hoten=input(“Nhập họ tên học sinh thứ “ + …) và print(“Số bạn trong lớp …\", c) → nháy thẳng. So sánh phân biệt chữ hoa/thường: nhập “nam” sẽ không khớp “Nam”."
     },
 
     /* ===== 28. Video Vận dụng 2 ===== */

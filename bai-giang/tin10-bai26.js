@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     "Viết chương trình nhập số tự nhiên n, rồi nhập họ tên của n học sinh. Sau đó in ra danh sách tên học sinh theo hai cột, cột 1 là tên, cột 2 là họ đệm.": "Write a program to enter a natural number n, then the full names of n students. Then print the list in two columns: column 1 is the given name, column 2 is the family and middle name.",
     "Viết chương trình nhập số học sinh và họ tên học sinh. Sau đó đếm xem trong danh sách có bao nhiêu bạn tên là Hương.": "Write a program to enter the number of students and their full names. Then count how many students in the list are called Hương.",
     "n=int(input(\"Nhập số học sinh trong lớp: \"))": "n=int(input(\"Enter the number of students in the class: \"))",
-    "hoten=input(“Nhập họ tên học sinh thứ “ + str(i+1) + “: “)": "hoten=input(“Enter the full name of student “ + str(i+1) + “: “)",
+    "hoten=input(\"Nhập họ tên học sinh thứ \" + str(i+1) + \": \")": "hoten=input(\"Enter the full name of student \" + str(i+1) + \": \")",
     "Nhập_danh_sách_hoc_sinh()": "Nhập_danh_sách_hoc_sinh() (enter the student list)",
     "Hàm": "Function",
     "- Hàm là một câu lệnh được dùng thay cho một khối lệnh": "- A function is one statement used in place of a block of statements",
@@ -35,15 +35,13 @@ window.BAI_GIANG = {
     "<khối lệnh>": "<block of statements>",
     "tên hàm(<danh sách tham số>)": "function_name(<parameter list>)",
     "Tham số của hàm": "Function parameters",
-    "def Nhập_danh_sách_hoc_sinh()": "def Nhập_danh_sách_hoc_sinh()",
-    "def Nhập_danh_sách_hoc_sinh(n)": "def Nhập_danh_sách_hoc_sinh(n)",
-    "Nhập_danh_sách_học_sinh()": "Nhập_danh_sách_học_sinh()",
-    "Nhập_danh_sách_học_sinh(5)": "Nhập_danh_sách_học_sinh(5)",
+    "def Nhập_danh_sách_hoc_sinh():": "def Nhập_danh_sách_hoc_sinh():",
+    "def Nhập_danh_sách_hoc_sinh(n):": "def Nhập_danh_sách_hoc_sinh(n):",
+    "Nhập_danh_sách_hoc_sinh(5)": "Nhập_danh_sách_hoc_sinh(5)",
     "Hàm không có tham số": "A function with no parameters",
     "Hàm có tham số": "A function with a parameter",
     "Giá trị trả lại": "Return value",
     "def tên hàm(<tham số>):": "def function_name(<parameters>):",
-    "<khối lênh>": "<block of statements>",
     "return <giá trị trả về>": "return <return value>",
     "Hàm trả lại giá trị": "A function that returns a value",
     "def tên hàm(tham số):": "def function_name(parameters):",
@@ -54,17 +52,18 @@ window.BAI_GIANG = {
     "Hàm(Lệnh)": "Function (command)",
     "Tên hàm": "Function name",
     "Tham số": "Parameter",
-    "print(“Thời khóa biểu”)": "print(“Timetable”)",
-    "“Thời hóa biểu”": "“Timetable”",
-    "‘Thời khóa biểu’": "‘Timetable’",
+    "print(\"Thời khóa biểu\")": "print(\"Timetable\")",
+    "\"Thời khóa biểu\"": "\"Timetable\"",
+    "None (chỉ in Thời khóa biểu ra màn hình)": "None (it only prints Timetable on the screen)",
     "Biến y": "Variable y",
     "Kiểu dữ liệu của biến y": "The data type of y",
-    "print(“Xin chào”)": "print(“Hello”)",
+    "print(\"Xin chào\")": "print(\"Hello\")",
     "Xâu kí tự chữ số, số nguyên": "A string of digits, an integer",
     "Kiểu dữ liệu số thực": "A real number (float)",
     "Các kiểu dữ liệu": "Different data types",
     "Kiểu dữ liệu xâu kí tự": "A string",
     "Danh sách, xâu kí tự": "A list, a string",
+    "Xâu, range, danh sách… (hoặc để trống)": "A string, a range, a list… (or nothing)",
     "Độ dài danh sách hoặc xâu kí tự": "The length of the list or string",
     "Kiểu dữ liệu danh sách": "A list",
     "Hàm trong Python được định nghĩa bằng từ khóa def, theo sau là tên hàm": "A function in Python is defined with the keyword def, followed by the function name",
@@ -211,7 +210,7 @@ window.BAI_GIANG = {
         ["How many lines can one function call replace?", "Một lệnh gọi hàm thay được bao nhiêu dòng?", "The whole block – here five lines (cả khối lệnh, ở đây năm dòng)."]
       ],
       tu: [["block of statements", "/blɒk əv ˈsteɪtmənts/", "khối lệnh"], ["the same", "/ðə seɪm/", "giống nhau"], ["replace", "/rɪˈpleɪs/", "thay thế"]],
-      meo: "Bốn bài toán lấy từ Bài 25 và SGK – rất hay để dẫn vào khái niệm hàm. Dòng hoten=input(“…“) dùng dấu nháy cong (PowerPoint tự đổi); khi gõ vào Python phải dùng nháy thẳng."
+      meo: "Bốn bài toán lấy từ Bài 25 và SGK – rất hay để dẫn vào khái niệm hàm. Đã sửa trên trang web: dòng hoten=input(…) dùng dấu nháy cong “ ” (PowerPoint tự đổi) → nháy thẳng \" \" (sửa cả ở slide 5, 8); khi gõ vào Python phải dùng nháy thẳng."
     },
 
     /* ===== 4. Hàm là gì? ===== */
@@ -298,15 +297,15 @@ window.BAI_GIANG = {
       ppt: 8, tieu: { vi: "Tham số của hàm", en: "Function parameters" },
       giang: [
         ["The first function has no parameters. It asks the user for n inside the function.", "Hàm thứ nhất không có tham số: nó hỏi n bên trong hàm."],
-        ["The second function has a parameter n. We give the value when we call it: Nhập_danh_sách_học_sinh(5) enters five names.", "Hàm thứ hai có tham số n. Ta đưa giá trị khi gọi: Nhập_danh_sách_học_sinh(5) nhập năm họ tên."],
+        ["The second function has a parameter n. We give the value when we call it: Nhập_danh_sách_hoc_sinh(5) enters five names.", "Hàm thứ hai có tham số n. Ta đưa giá trị khi gọi: Nhập_danh_sách_hoc_sinh(5) nhập năm họ tên."],
         ["A parameter makes a function more flexible: the same function works with different values.", "Tham số làm hàm linh hoạt hơn: cùng một hàm dùng được với nhiều giá trị khác nhau."]
       ],
       hoiGV: [
         ["In the second function, where does n come from?", "Ở hàm thứ hai, n lấy từ đâu?", "From the call: the value in the brackets, here 5 (từ lệnh gọi, giá trị trong ngoặc)."],
-        ["Can you find the mistakes in this code?", "Em tìm được lỗi trong đoạn mã này không?", "No colon after def …(), “For” with a capital F, the hoten line is not indented, and the names hoc / học are different."]
+        ["Which lines are inside the for loop? How do you know?", "Những dòng nào nằm trong vòng lặp for? Vì sao em biết?", "The hoten line and the dslop.append line – they are indented more than for (dòng hoten và dslop.append, vì thụt lề sâu hơn for)."]
       ],
       tu: [["parameter", "/pəˈræmɪtə(r)/", "tham số"], ["flexible", "/ˈfleksəbl/", "linh hoạt"], ["value", "/ˈvæljuː/", "giá trị"]],
-      meo: "Slide có vài lỗi nếu gõ y nguyên vào Python (đề nghị thầy sửa, hoặc dùng làm bài “tìm lỗi” cho học sinh): (1) hai dòng def Nhập_danh_sách_hoc_sinh() và def Nhập_danh_sách_hoc_sinh(n) THIẾU dấu hai chấm “:” ở cuối → SyntaxError; (2) “For i in range(n):” viết hoa chữ F → SyntaxError (phải là for); (3) dòng hoten=input(…) không thụt vào trong vòng for (thẳng với for) → IndentationError, và có dấu nháy cong; (4) tên khi định nghĩa là …hoc_sinh (không dấu) nhưng khi gọi là …học_sinh (có dấu) → hai tên khác nhau, Python báo NameError. Ngoài ra dslop là biến trong hàm, ra ngoài hàm không dùng được nếu không return (xem ô Thử ngay)."
+      meo: "Đã sửa trên trang web (bản PowerPoint gốc của thầy vẫn còn lỗi): (1) thêm dấu hai chấm “:” cuối hai dòng def Nhập_danh_sách_hoc_sinh(): và def Nhập_danh_sách_hoc_sinh(n):; (2) “For” → “for”; (3) dòng hoten=input(…) và dslop.append(hoten) thụt vào trong vòng for (trước đó thẳng với for), nháy cong → nháy thẳng; (4) lệnh gọi …học_sinh() (có dấu) → …hoc_sinh() cho trùng tên với hàm đã định nghĩa. Lưu ý: dslop là biến trong hàm, ra ngoài hàm không dùng được nếu không return (xem ô Thử ngay)."
     },
 
     /* ===== 9. Video tham số ===== */
@@ -355,7 +354,7 @@ window.BAI_GIANG = {
         ["What happens after return?", "Sau lệnh return thì sao?", "The function stops (hàm kết thúc ngay)."]
       ],
       tu: [["return", "/rɪˈtɜːn/", "trả lại"], ["return value", "/rɪˈtɜːn ˈvæljuː/", "giá trị trả lại"], ["stop", "/stɒp/", "dừng, kết thúc"]],
-      meo: "Lỗi chính tả nhỏ ở ô trên cùng: “<khối lênh>” → “<khối lệnh>”. Có thể nói thêm: hàm “không trả lại giá trị” thật ra trả về None (xem ô Thử ngay)."
+      meo: "Đã sửa trên trang web: lỗi chính tả “<khối lênh>” → “<khối lệnh>” (chữ nằm trong khối SmartArt; thầy nên sửa cả trong PowerPoint gốc). Có thể nói thêm: hàm “không trả lại giá trị” thật ra trả về None (xem ô Thử ngay)."
     },
 
     /* ===== 11. Video trả lại giá trị ===== */
@@ -417,7 +416,7 @@ window.BAI_GIANG = {
         ["Can the brackets be empty?", "Cặp ngoặc có thể để trống không?", "Yes, for example x = input() (có, ví dụ x = input())."]
       ],
       tu: [["built-in", "/ˌbɪlt ˈɪn/", "có sẵn"], ["expression", "/ɪkˈspreʃn/", "biểu thức"], ["data type", "/ˈdeɪtə taɪp/", "kiểu dữ liệu"]],
-      meo: "Trên slide: (1) ô Tham số ghi “Thời hóa biểu” – thiếu chữ k, nên là “Thời khóa biểu”; (2) ô Giá trị trả lại của print ghi ‘Thời khóa biểu’: thật ra print() IN xâu ra màn hình chứ không trả lại xâu đó (giá trị trả lại là None) – SGK chỉ nói print “thực hiện việc in”. Nên nói rõ để học sinh không nhầm “in ra” với “trả lại”; (3) type(y) trong Python hiện <class 'float'>. Kết quả print(5+4*3-6) là 11."
+      meo: "Đã sửa trên trang web: (1) ô Tham số “Thời hóa biểu” → \"Thời khóa biểu\"; (2) ô Giá trị trả lại của print ‘Thời khóa biểu’ → “None (chỉ in Thời khóa biểu ra màn hình)”, vì print() IN xâu ra màn hình chứ không trả lại xâu đó – nên nói rõ để học sinh không nhầm “in ra” với “trả lại”; (3) nháy cong trong mã print(…), int(…) → nháy thẳng. Lưu ý: type(y) trong Python hiện <class 'float'>. Kết quả print(5+4*3-6) là 11."
     },
 
     /* ===== 14. Câu hỏi tr. 128 ===== */
@@ -434,7 +433,7 @@ window.BAI_GIANG = {
         ["What does list(\"abc\") return?", "list(\"abc\") trả lại gì?", "['a', 'b', 'c']"]
       ],
       tu: [["describe", "/dɪˈskraɪb/", "mô tả"], ["length", "/leŋθ/", "độ dài"], ["real number", "/ˈriːəl ˈnʌmbə(r)/", "số thực"]],
-      meo: "Dòng list() ghi tham số là “Các kiểu dữ liệu” – chưa chính xác: list() chỉ nhận một dãy có thể duyệt (xâu, range, danh sách…) hoặc để trống; list(5) sẽ báo lỗi TypeError. Đề nghị ghi “Xâu, range, danh sách… (hoặc để trống)”. Tương tự float() cũng nhận xâu số thực như \"3.5\" và số thực, không chỉ “xâu chữ số, số nguyên”."
+      meo: "Đã sửa trên trang web: tham số của list() “Các kiểu dữ liệu” → “Xâu, range, danh sách… (hoặc để trống)”, vì list() chỉ nhận một dãy có thể duyệt hoặc để trống; list(5) sẽ báo lỗi TypeError. Góp ý thêm (chưa sửa): float() cũng nhận xâu số thực như \"3.5\" và số thực, không chỉ “xâu chữ số, số nguyên”."
     },
 
     /* ---- Thêm: thử ngay 3 ---- */
@@ -627,7 +626,7 @@ window.BAI_GIANG = {
         ["Is 1 printed? Why?", "Số 1 có được in không? Vì sao?", "No – prime(1) is False (không, vì 1 không là số nguyên tố)."]
       ],
       tu: [["prime divisor", "/praɪm dɪˈvaɪzə(r)/", "ước nguyên tố"], ["and", "/ænd/", "và (phép toán lôgic)"]],
-      meo: "Dòng def Uoc_nguyen_to(n) trên slide THIẾU dấu hai chấm “:” ở cuối → SyntaxError; nên sửa thành def Uoc_nguyen_to(n):. Slide cũng chưa có lệnh gọi hàm (ví dụ Uoc_nguyen_to(60)). Có thể viết gọn “and prime(i)” thay cho “and prime(i)==True”."
+      meo: "Đã sửa trên trang web: def Uoc_nguyen_to(n) → def Uoc_nguyen_to(n): (thiếu dấu hai chấm → SyntaxError). Slide chưa có lệnh gọi hàm (ví dụ Uoc_nguyen_to(60)). Có thể viết gọn “and prime(i)” thay cho “and prime(i)==True”."
     },
 
     /* ===== 25. Video Luyện tập 1 ===== */
@@ -651,7 +650,7 @@ window.BAI_GIANG = {
         ["Why do we write '0' with quotes, not 0?", "Vì sao viết '0' có nháy mà không viết 0?", "ch is a character (a string), so we compare it with the character '0' (ch là kí tự nên so với kí tự '0')."]
       ],
       tu: [["digit", "/ˈdɪdʒɪt/", "chữ số"], ["count", "/kaʊnt/", "đếm"], ["between", "/bɪˈtwiːn/", "nằm giữa"]],
-      meo: "Trên slide: (1) điều kiện if '0'<=ch<='9’: có dấu nháy cong ’ sau số 9 → SyntaxError, phải là '9'; (2) dòng c=c+1 thụt lề KHÔNG sâu hơn dòng if (gần như thẳng/lùi so với if) → IndentationError; c=c+1 phải thụt vào trong if. Lần theo với \"a1b2c3\" → 3 là đúng; SGK dùng ví dụ numbers(\"0101abc\") = 4."
+      meo: "Đã sửa trên trang web: (1) if '0'<=ch<='9’: → '9' (nháy cong ’ gây SyntaxError); (2) dòng c=c+1 thụt vào trong if (trước đó không sâu hơn if → IndentationError); (3) numbers(“a1b2c3”) → nháy thẳng. Lần theo với \"a1b2c3\" → 3 là đúng; SGK dùng ví dụ numbers(\"0101abc\") = 4."
     },
 
     /* ===== 27. Video Luyện tập 2 ===== */
@@ -760,7 +759,7 @@ window.BAI_GIANG = {
         ["What should numbers(\"\") return?", "numbers(\"\") nên trả lại gì?", "0 – an empty string has no digits (xâu rỗng không có chữ số)."]
       ],
       tu: [["prompt", "/prɒmpt/", "câu lệnh/câu hỏi gửi AI"], ["syntax error", "/ˈsɪntæks ˈerə(r)/", "lỗi cú pháp"], ["test data", "/test ˈdeɪtə/", "dữ liệu thử"]],
-      meo: "Gắn với yêu cầu tích hợp AI trong PPCT của trường. Ví dụ dùng đúng hai lỗi giống trên slide Luyện tập 2 (thiếu “:”, thụt lề sai) để học sinh tự phát hiện trước. Nếu phòng máy không có Internet, chỉ cần trình chiếu ví dụ."
+      meo: "Gắn với yêu cầu tích hợp AI trong PPCT của trường. Ví dụ dùng hai lỗi hay gặp (thiếu “:”, thụt lề sai – bản PowerPoint gốc của thầy từng có ở slide Luyện tập, trang web đã sửa) để học sinh tự phát hiện trước. Nếu phòng máy không có Internet, chỉ cần trình chiếu ví dụ."
     },
 
     /* ---- Thêm: ôn tập 1 – ghép thẻ ---- */

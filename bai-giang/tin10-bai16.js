@@ -39,7 +39,7 @@ window.BAI_GIANG = {
     "Môi trường lập trình (phần mềm dùng để soạn thảo chương trình, gỡ lỗi, chạy chương trình)": "Programming environment (software used to write, debug and run programs)",
     "Chế độ gõ lệnh trực tiếp": "Interactive mode",
     "Chế độ soạn thảo": "Script (editor) mode",
-    "1. Đúng. Đây là dấu nhắc trong chế độ gõ lệnh trực tiếp (>>> |), còn đây là con trỏ soạn thảo trong chế độ soạn thảo ( | ).": "1. Yes. This is the prompt in interactive mode (>>> |), and this is the text cursor in script mode ( | ).",
+    "1. Sai. Đây là dấu nhắc trong chế độ gõ lệnh trực tiếp (>>> |), còn đây là con trỏ soạn thảo trong chế độ soạn thảo ( | ).": "1. False. This is the prompt in interactive mode (>>> |), and this is the text cursor in script mode ( | ).",
     "2. Điểm giống và khác nhau là:": "2. Similarities and differences:",
     "- Giống: đều cho phép soạn thảo chương trình bằng ngôn ngữ Python, hỗ trợ gỡ lỗi, phân tích cú pháp dòng lệnh và thực hiện các chương trình Python.": "- Same: both let us write Python code, help us debug, check the syntax of commands and run Python programs.",
     "- Khác:": "- Different:",
@@ -52,9 +52,9 @@ window.BAI_GIANG = {
     "complex (số phức)": "complex (complex number)",
     "bool (luận lí)": "bool (Boolean, logical)",
     "str (xâu kí tự)": "str (string)",
-    "“xin chào”": "“hello”",
+    "\"xin chào\"": "\"hello\"",
     "Các lệnh với phép toán": "Commands with arithmetic operators",
-    "Lệnh Print": "The print command",
+    "Lệnh print": "The print command",
     "Lệnh": "Command",
     "Kết quả": "Result",
     "Kiểu dữ liệu": "Data type",
@@ -74,7 +74,10 @@ window.BAI_GIANG = {
     "1. Lệnh để tính giá trị các biểu thức là:": "1. The commands to calculate the expressions are:",
     "2. Các lệnh sau đều có lỗi": "2. Both commands below have errors",
     "3+*5: thiếu toán hạng giữa 2 phép toán": "3+*5: an operand is missing between the two operators",
-    "“Bạn là học sinh, bạn tên là “Nguyễn Việt Anh””: Chương trình không hiểu được 2 cặp dấu nháy kép trong cùng 1 dòng lệnh.": "“Bạn là học sinh, bạn tên là “Nguyễn Việt Anh””: Python cannot understand two pairs of double quotes nested in one string.",
+    "\"Bạn là học sinh lớp 10\"": "\"Bạn là học sinh lớp 10\" (You are a Grade 10 student)",
+    "'Bạn là học sinh lớp 10'": "'Bạn là học sinh lớp 10' (You are a Grade 10 student)",
+    "print(\"Bạn Hoa năm nay 16 tuổi\")": "print(\"Bạn Hoa năm nay 16 tuổi\")  # Hoa is 16 years old this year",
+    "\"Bạn là học sinh, bạn tên là \"Nguyễn Việt Anh\"\": Chương trình không hiểu được 2 cặp dấu nháy kép trong cùng 1 dòng lệnh.": "\"Bạn là học sinh, bạn tên là \"Nguyễn Việt Anh\"\": Python cannot understand two pairs of double quotes nested in one string.",
     "3. Lệnh in ra màn hình các thông tin:": "3. The commands to print the information are:"
   },
 
@@ -363,7 +366,7 @@ window.BAI_GIANG = {
       ppt: 15, tieu: { vi: "Trả lời câu hỏi", en: "Answers to the questions" },
       giang: [
         ["Let's answer the questions in the textbook.", "Chúng ta cùng trả lời câu hỏi trong sách."],
-        ["Question one. Yes. In interactive mode we see the prompt, three greater-than signs. In script mode we only see the text cursor.", "Câu 1. Đúng. Chế độ gõ lệnh trực tiếp có dấu nhắc >>>, chế độ soạn thảo chỉ có con trỏ soạn thảo."],
+        ["Question one. False. The prompt is not the text cursor. In interactive mode we see the prompt, three greater-than signs. In script mode we only see the text cursor.", "Câu 1. Sai. Dấu nhắc không phải là con trỏ soạn thảo. Chế độ gõ lệnh trực tiếp có dấu nhắc >>>, chế độ soạn thảo chỉ có con trỏ soạn thảo."],
         ["Question two. Both modes let us write, debug and run Python code.", "Câu 2. Cả hai chế độ đều cho phép soạn thảo, gỡ lỗi và chạy mã Python."],
         ["Interactive mode is for quick calculations and testing commands. Script mode is for programs with many lines.", "Chế độ gõ lệnh trực tiếp dùng để tính nhanh, thử lệnh; chế độ soạn thảo dùng cho chương trình nhiều dòng."]
       ],
@@ -373,7 +376,7 @@ window.BAI_GIANG = {
         ["Which mode is good for a quick calculation?", "Tính nhanh một phép toán thì dùng chế độ nào?", "Interactive mode (chế độ gõ lệnh trực tiếp)."]
       ],
       tu: [["similarity", "/ˌsɪməˈlærəti/", "điểm giống"], ["difference", "/ˈdɪfrəns/", "điểm khác"], ["cursor", "/ˈkɜːsə(r)/", "con trỏ"]],
-      meo: "Câu 1 trên slide ghi “Đúng.” – thầy/cô xem lại câu hỏi 1 trong SGK để khớp cách trả lời (câu hỏi là “có phân biệt được… không?” thì nên trả lời “Có”)."
+      meo: "Đã sửa trên trang web: câu 1 slide gốc ghi “Đúng.”, sửa thành “Sai.” – câu hỏi SGK tr. 88 là “Dấu nhắc chính là con trỏ soạn thảo chương trình Python. Đúng hay sai?”, và chính lời giải trên slide cho thấy dấu nhắc (>>>) khác con trỏ soạn thảo."
     },
 
     /* ---- Thêm: kiểm tra nhanh 2 ---- */
@@ -409,7 +412,7 @@ window.BAI_GIANG = {
         ["Python has some basic data types.", "Python có một số kiểu dữ liệu cơ bản."],
         ["int is an integer, for example 5. float is a real number, for example 2.5.", "int là số nguyên, ví dụ 5. float là số thực, ví dụ 2.5."],
         ["complex is a complex number. bool is a logical value: True or False.", "complex là số phức. bool là giá trị lôgic: True hoặc False."],
-        ["str is a string of characters, written between quotation marks, for example “xin chào”.", "str là xâu kí tự, viết trong cặp dấu nháy, ví dụ “xin chào”."]
+        ["str is a string of characters, written between quotation marks, for example \"xin chào\".", "str là xâu kí tự, viết trong cặp dấu nháy, ví dụ \"xin chào\"."]
       ],
       hoiGV: [
         ["What is the data type of 5? And 2.5?", "5 có kiểu dữ liệu gì? Còn 2.5?", "5 is int; 2.5 is float."],
@@ -424,7 +427,7 @@ window.BAI_GIANG = {
         ["Boolean", "/ˈbuːliən/", "lôgic (đúng/sai)"],
         ["quotation mark", "/kwəʊˈteɪʃn mɑːk/", "dấu nháy"]
       ],
-      meo: "Hai điểm thầy/cô xem lại trên slide: (1) giá trị bool trong Python viết hoa chữ đầu: True, False (viết true, false Python báo lỗi NameError); (2) ô ví dụ của complex đang để trống, có thể thêm ví dụ 3+2j."
+      meo: "Đã sửa trên trang web: “true, false” → “True, False” (Python viết hoa chữ đầu, viết thường báo lỗi NameError); “xin chào” dùng dấu nháy cong → dấu nháy thẳng \"xin chào\". Góp ý thêm: ô ví dụ của complex đang để trống, có thể thêm ví dụ 3+2j."
     },
 
     /* ===== 18. Lệnh với phép toán (video) ===== */
@@ -456,7 +459,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What does the print command do?", "Lệnh print dùng để làm gì?", "It displays information on the screen (in thông tin ra màn hình)."]],
       tu: [["print", "/prɪnt/", "in ra"], ["comma", "/ˈkɒmə/", "dấu phẩy"], ["screen", "/skriːn/", "màn hình"]],
-      meo: "Lệnh in là print (viết thường); tiêu đề slide ghi “Lệnh Print”, khi gõ lệnh trong Python phải viết thường."
+      meo: "Đã sửa trên trang web: tiêu đề “Lệnh Print” → “Lệnh print” (khi gõ lệnh trong Python phải viết thường)."
     },
 
     /* ===== 20. Bảng kết quả ===== */
@@ -474,7 +477,8 @@ window.BAI_GIANG = {
         ["Why is 10 + 7//2 equal to 13, not 8?", "Vì sao 10 + 7//2 bằng 13 chứ không phải 8?", "7//2 = 3 is done first, then 10 + 3 = 13 (ưu tiên phép chia trước)."],
         ["Can you explain how we get 19?", "Em giải thích vì sao được 19?", "10*3 = 30; 30//2 = 15; 3**2 = 9; 13 + 15 − 9 = 19."]
       ],
-      tu: [["expression", "/ɪkˈspreʃn/", "biểu thức"], ["result", "/rɪˈzʌlt/", "kết quả"], ["order of operations", "/ˈɔːdə(r) əv ˌɒpəˈreɪʃnz/", "thứ tự thực hiện phép toán"]]
+      tu: [["expression", "/ɪkˈspreʃn/", "biểu thức"], ["result", "/rɪˈzʌlt/", "kết quả"], ["order of operations", "/ˈɔːdə(r) əv ˌɒpəˈreɪʃnz/", "thứ tự thực hiện phép toán"]],
+      meo: "Đã sửa trên trang web: dấu nháy cong “ ” ‘ ’ trong mã → dấu nháy thẳng \" ' (gõ nháy cong vào Python sẽ báo SyntaxError)."
     },
 
     /* ---- Thêm: thử ngay ---- */
@@ -558,12 +562,14 @@ window.BAI_GIANG = {
         ["What is missing in 3 + * 5?", "3 + * 5 thiếu gì?", "An operand – a number between + and * (thiếu toán hạng)."],
         ["How can we fix the second command?", "Sửa lệnh thứ hai thế nào?", "Use single quotes outside: 'Bạn tên là \"Nguyễn Việt Anh\"'"]
       ],
-      tu: [["operand", "/ˈɒpərænd/", "toán hạng"], ["syntax error", "/ˈsɪntæks ˈerə(r)/", "lỗi cú pháp"]]
+      tu: [["operand", "/ˈɒpərænd/", "toán hạng"], ["syntax error", "/ˈsɪntæks ˈerə(r)/", "lỗi cú pháp"]],
+      meo: "Đã sửa trên trang web: lệnh ví dụ ở câu 2 viết bằng dấu nháy cong, đổi thành dấu nháy thẳng \" để đúng là mã Python."
     },
     {
       ppt: 25, tieu: { vi: "Luyện tập – Bài 3", en: "Exercise 3" },
       giang: [["Exercise three. We use print with a string and an expression, separated by a comma.", "Bài 3. Dùng print với một xâu và một biểu thức, cách nhau dấu phẩy."]],
-      hoiGV: [["What is 1 times 3 times 5 times 7?", "1×3×5×7 bằng bao nhiêu?", "105"]]
+      hoiGV: [["What is 1 times 3 times 5 times 7?", "1×3×5×7 bằng bao nhiêu?", "105"]],
+      meo: "Đã sửa trên trang web: dấu nháy cong trong các lệnh print (và lệnh ví dụ câu 2) → dấu nháy thẳng \"."
     },
 
     /* ---- Thêm: chạy thử đáp án luyện tập ---- */

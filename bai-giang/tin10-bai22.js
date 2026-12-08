@@ -41,7 +41,6 @@ window.BAI_GIANG = {
     "Danh sách điểm thi cuối kì": "List of final exam results",
     "Không đạt": "Fail",
     "Đạt": "Pass",
-    "Không Đạt": "Fail",
     "Khởi tạo kiểu danh sách": "Creating a list",
     "Cú pháp:": "Syntax:",
     "<tên list> = [<v1>, <v2>, …<vn>]": "<list name> = [<v1>, <v2>, …<vn>]",
@@ -53,7 +52,7 @@ window.BAI_GIANG = {
     "Kiểu danh sách": "List type",
     "Biểu diễn dữ liệu là tập hợp gồm nhiều phần tử": "Represents data as a collection of many elements",
     "Các phần tử có kiểu dữ liệu giống nhau hoặc khác nhau": "The elements can have the same or different data types",
-    "Diem2=[7.5, 4, “Đạt”, “Không đạt”, 0]": "Diem2=[7.5, 4, \"Pass\", \"Fail\", 0]",
+    "Diem2=[7.5, 4, \"Đạt\", \"Không đạt\", 0]":"Diem2=[7.5, 4, \"Pass\", \"Fail\", 0]",
     "Kiểu mảng": "Array type",
     "Các phần tử phải có kiểu dữ liệu giống nhau": "The elements must have the same data type",
     "Một số thao tác với kiểu dữ liệu danh sách": "Some operations on lists",
@@ -65,7 +64,7 @@ window.BAI_GIANG = {
     "Tạo danh sách rỗng:": "Create an empty list:",
     "Ghép 2 danh sách:": "Join 2 lists:",
     "1. Giá trị các phần tử:": "1. Values of the elements:",
-    "A[0]=1 A[2]=“One” A[7]=False A[len(A)]=A[8]=không tồn tại": "A[0]=1 A[2]=\"One\" A[7]=False A[len(A)]=A[8]=does not exist",
+    "A[0]=1 A[2]=\"One\" A[7]=False A[len(A)]=A[8]=không tồn tại": "A[0]=1 A[2]=\"One\" A[7]=False A[len(A)]=A[8]=does not exist",
     "2. Các lệnh sau thực hiện công việc:": "2. What the statements do:",
     "A=A+[10]: Ghép phần tử 10 vào sau danh sách A": "A=A+[10]: adds the element 10 to the end of list A",
     "del A[0]: Xóa phần tử thứ nhất của danh sách A": "del A[0]: deletes the first element of list A",
@@ -208,7 +207,7 @@ window.BAI_GIANG = {
         ["How many students are in this list?", "Danh sách này có bao nhiêu học sinh?", "Nine (9)."]
       ],
       tu: [["exam result", "/ɪɡˈzæm rɪˈzʌlt/", "kết quả thi"], ["pass", "/pɑːs/", "đạt"], ["fail", "/feɪl/", "không đạt"]],
-      meo: "Lỗi chính tả nhỏ: danh sách điểm vừa ghi “Không đạt” vừa ghi “Không Đạt” (chữ Đ hoa) – đề nghị thầy thống nhất “Không đạt”."
+      meo: "Đã sửa trên trang web: danh sách điểm vừa ghi “Không đạt” vừa ghi “Không Đạt” (chữ Đ hoa) → thống nhất “Không đạt” (cả ở slide này và slide 6). Thầy nên sửa cả trong tệp PowerPoint gốc."
     },
 
     /* ===== 6. Khởi tạo danh sách ===== */
@@ -226,7 +225,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the syntax into your notebook.", "Các em chép cú pháp vào vở."]],
       tu: [["index", "/ˈɪndeks/", "chỉ số"], ["square brackets", "/skweə(r) ˈbrækɪts/", "ngoặc vuông"], ["comma", "/ˈkɒmə/", "dấu phẩy"], ["create", "/kriˈeɪt/", "khởi tạo, tạo"]],
-      meo: "Dòng ví dụ B = [1.5, 2, “Python”, “List”, 0] trên slide dùng dấu nháy cong “ ” (PowerPoint tự đổi); gõ vào Python phải dùng nháy thẳng \"Python\", nếu không sẽ lỗi SyntaxError. Nhấn mạnh: chỉ số bắt đầu từ 0, phần tử cuối có chỉ số len(B) − 1 = 4."
+      meo: "Đã sửa trên trang web: dòng ví dụ B = [1.5, 2, “Python”, “List”, 0] (nháy cong do PowerPoint tự đổi, chép vào Python sẽ báo SyntaxError) → B = [1.5, 2, \"Python\", \"List\", 0] với nháy thẳng; “Không Đạt” → “Không đạt”. Thầy nên sửa cả trong tệp PowerPoint gốc. Nhấn mạnh: chỉ số bắt đầu từ 0, phần tử cuối có chỉ số len(B) − 1 = 4."
     },
 
     /* ===== 7. Danh sách và mảng ===== */
@@ -242,7 +241,7 @@ window.BAI_GIANG = {
         ["Can Diem1 be an array?", "Diem1 có thể là mảng không?", "Yes – all elements are real numbers (có, đều là số thực)."]
       ],
       tu: [["array", "/əˈreɪ/", "mảng"], ["collection", "/kəˈlekʃn/", "tập hợp"], ["the same", "/ðə seɪm/", "giống nhau"], ["different", "/ˈdɪfrənt/", "khác nhau"]],
-      meo: "Diem2 trên slide dùng nháy cong “Đạt” – khi gõ mã cần nháy thẳng \"Đạt\"."
+      meo: "Đã sửa trên trang web: Diem2=[7.5, 4, “Đạt”, “Không đạt”, 0] (nháy cong, nằm trong khối SmartArt) → Diem2=[7.5, 4, \"Đạt\", \"Không đạt\", 0]. Thầy nên sửa cả trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thử ngay 1 ---- */
@@ -320,7 +319,7 @@ window.BAI_GIANG = {
         ["If A = [2, 3, 4], what is A after A = A[1]*25?", "Nếu A = [2, 3, 4], sau A = A[1]*25 thì A là gì?", "75 – a number, not a list (một số, không còn là danh sách)."]
       ],
       tu: [["exist", "/ɪɡˈzɪst/", "tồn tại"], ["front", "/frʌnt/", "đầu, phía trước"], ["end", "/end/", "cuối"]],
-      meo: "Đáp án trên slide đúng. Góp ý bổ sung cho câu 2d: “A=A[1]*25” không chỉ tính tích mà còn GÁN kết quả cho A, nên A trở thành MỘT SỐ (mất danh sách cũ) – đây là câu bẫy của SGK, nên nói rõ với học sinh. Với 1d, có thể nói thêm Python báo lỗi IndexError: list index out of range. A[2]=“One” trên slide dùng nháy cong; Python hiển thị 'One'."
+      meo: "Đáp án trên slide đúng. Góp ý bổ sung cho câu 2d: “A=A[1]*25” không chỉ tính tích mà còn GÁN kết quả cho A, nên A trở thành MỘT SỐ (mất danh sách cũ) – đây là câu bẫy của SGK, nên nói rõ với học sinh. Với 1d, có thể nói thêm Python báo lỗi IndexError: list index out of range. Đã sửa trên trang web: A[2]=“One” (nháy cong) → A[2]=\"One\" (nháy thẳng; Python hiển thị 'One')."
     },
 
     /* ---- Thêm: kiểm tra nhanh 1 ---- */
@@ -370,7 +369,7 @@ window.BAI_GIANG = {
         ["What values does i take?", "i nhận những giá trị nào?", "0, 1, 2, …, 7."]
       ],
       tu: [["traverse", "/trəˈvɜːs/", "duyệt"], ["each", "/iːtʃ/", "mỗi, từng"]],
-      meo: "LỖI TRÊN SLIDE: dòng lệnh ghi “for i in range(len[A]):” – dùng ngoặc vuông sau len là sai, Python báo lỗi TypeError. Đúng phải là for i in range(len(A)): (ngoặc tròn). Đề nghị thầy sửa. Ngoài ra print(A[i], end=“ ”) dùng nháy cong, khi gõ phải là end=\" \"."
+      meo: "Đã sửa trên trang web: “for i in range(len[A]):” (ngoặc vuông sau len, Python báo lỗi TypeError) → for i in range(len(A)): (ngoặc tròn); print(A[i], end=“ ”) (nháy cong) → print(A[i], end=\" \"). Thầy nên sửa cả trong tệp PowerPoint gốc."
     },
 
     /* ===== 12. Duyệt một phần ===== */
@@ -386,7 +385,7 @@ window.BAI_GIANG = {
         ["Which range prints the last two elements?", "Vùng nào in hai phần tử cuối?", "range(6, 8) or range(len(A)-2, len(A)) → 7 12."]
       ],
       tu: [["part", "/pɑːt/", "một phần"], ["the first", "/ðə fɜːst/", "đầu tiên"], ["the last", "/ðə lɑːst/", "cuối cùng"]],
-      meo: "print(A[i], end=“ ”) trên slide dùng nháy cong – khi gõ phải là end=\" \". Danh sách A trên slide có 8 phần tử (SGK Ví dụ 2 có thêm số 18), kết quả 1 5 6 vẫn giống SGK."
+      meo: "Đã sửa trên trang web: print(A[i], end=“ ”) (nháy cong) → print(A[i], end=\" \"). Danh sách A trên slide có 8 phần tử (SGK Ví dụ 2 có thêm số 18), kết quả 1 5 6 vẫn giống SGK."
     },
 
     /* ---- Thêm: thử ngay 3 ---- */
@@ -438,7 +437,7 @@ window.BAI_GIANG = {
         ["What is the output?", "Kết quả in ra là gì?", "2 6 10 12"]
       ],
       tu: [["even number", "/ˈiːvn ˈnʌmbə(r)/", "số chẵn"], ["odd number", "/ɒd ˈnʌmbə(r)/", "số lẻ"]],
-      meo: "LỖI TRÊN SLIDE: dòng “print(A[i]), end=“ “)” thừa một dấu “)” sau A[i] và dùng nháy cong → Python báo lỗi SyntaxError. Đúng phải là print(A[i], end=\" \"). Đề nghị thầy sửa. Trên slide dòng A=[…] đặt sau vòng for; khi viết chương trình phải khởi tạo A TRƯỚC vòng lặp."
+      meo: "Đã sửa trên trang web: dòng “print(A[i]), end=“ “)” (thừa dấu “)” sau A[i] và nháy cong → SyntaxError) → print(A[i], end=\" \"). Thầy nên sửa cả trong tệp PowerPoint gốc. Trên slide dòng A=[…] đặt sau vòng for; khi viết chương trình phải khởi tạo A TRƯỚC vòng lặp."
     },
 
     /* ---- Thêm: thử ngay 4 ---- */
@@ -708,7 +707,7 @@ window.BAI_GIANG = {
         ["Why shouldn't we type real names of our friends into AI?", "Vì sao không gõ họ tên thật của bạn vào AI?", "To protect personal information (bảo vệ thông tin cá nhân)."]
       ],
       tu: [["prompt", "/prɒmpt/", "câu lệnh/câu hỏi gửi AI"], ["error message", "/ˈerə(r) ˈmesɪdʒ/", "thông báo lỗi"], ["artificial intelligence (AI)", "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/", "trí tuệ nhân tạo"]],
-      meo: "Gắn với yêu cầu tích hợp AI trong PPCT của trường; ví dụ lỗi len[A] lấy đúng từ slide 11 nên học sinh sẽ nhớ. Nếu phòng máy không có Internet, thầy/cô chỉ cần trình chiếu ví dụ."
+      meo: "Gắn với yêu cầu tích hợp AI trong PPCT của trường; ví dụ lỗi len[A] là lỗi gõ nhầm hay gặp (trước đây có trên slide 11, nay đã sửa thành len(A)). Nếu phòng máy không có Internet, thầy/cô chỉ cần trình chiếu ví dụ."
     },
 
     /* ---- Thêm: ôn tập 1 – ghép thẻ ---- */

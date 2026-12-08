@@ -19,17 +19,18 @@ window.BAI_GIANG = {
     "XÂU LÀ MỘT DÃY CÁC KÍ TỰ 1": "A STRING IS A SEQUENCE OF CHARACTERS 1",
     "LỆNH DUYỆT KÍ TỰ CỦA XÂU 2": "TRAVERSING THE CHARACTERS OF A STRING 2",
     "Kiểu dữ liệu xâu kí tự": "The string data type",
-    "s = “Thời khóa biểu”": "s = \"Thời khóa biểu\" (= “Timetable”)",
-    "Cau_tho = “””Mình về mình có nhớ ta": "Cau_tho = \"\"\"Mình về mình có nhớ ta (a line of a Vietnamese poem)",
-    "Mười lăm năm ấy thiết tha mặn nồng”””": "Mười lăm năm ấy thiết tha mặn nồng\"\"\" (a triple-quoted string can span two lines)",
+    "s = \"Thời khóa biểu\"": "s = \"Thời khóa biểu\" (= “Timetable”)",
+    "Cau_tho = \"\"\"Mình về mình có nhớ ta": "Cau_tho = \"\"\"Mình về mình có nhớ ta (a line of a Vietnamese poem)",
+    "Mười lăm năm ấy thiết tha mặn nồng\"\"\"":"Mười lăm năm ấy thiết tha mặn nồng\"\"\" (a triple-quoted string can span two lines)",
     "Xâu kí tự là dãy các kí tự Unicode": "A string is a sequence of Unicode characters",
     "Độ dài của xâu kí tự chính là số kí tự trong xâu": "The length of a string is the number of characters in it",
     "Xâu có độ dài bằng 1 chỉ gồm 1 kí tự": "A string of length 1 has only one character",
     "Xâu rỗng là xâu không có kí tự nào": "An empty string has no characters",
     "X I N CHÀO": "X I N CHÀO (“hello”)",
+    "ch=\"À\"": "ch=\"À\"",
     "Truy cập từng kí tự của xâu": "Accessing each character of a string",
     "Xâu là danh sách các kí tự": "A string is like a list of characters",
-    "S = “XIN CHÀO”": "S = \"XIN CHÀO\" (“hello”)",
+    "S = \"XIN CHÀO\"":"S = \"XIN CHÀO\" (“hello”)",
     "Truy cập từng kí tự của xâu qua chỉ số, chỉ số từ 0 đến độ dài len()-1": "Access each character by its index, from 0 to len()-1",
     "Chỉ số": "Index",
     "Truy cập kí tự của xâu": "Accessing the characters of a string",
@@ -38,42 +39,42 @@ window.BAI_GIANG = {
     "1. Các xâu kí tự hợp lệ: a, b, c": "1. The valid strings are: a, b, c",
     "Xâu d không hợp lệ do không đặt trong cặp dấu nháy kép": "d is not a valid string because it is not inside a pair of double quotes",
     "2. Độ dài của các xâu:": "2. The lengths of the strings:",
-    "c) “Tây nguyên”:10": "c) \"Tây nguyên\" (the Central Highlands): 10",
+    "c) \"Tây Nguyên\":10": "c) \"Tây Nguyên\" (the Central Highlands): 10",
     "Duyệt theo chỉ số của xâu:": "Traverse by index:",
     "Duyệt theo kí tự của xâu:": "Traverse by character:",
     "Hai cách duyệt kí tự của xâu": "Two ways to traverse a string",
     "Kiểm tra xâu con của một xâu": "Checking for a substring",
-    "1. Sau khi thực hiện các lệnh của chương trình, biến skq sẽ có giá trị là “173”": "1. After the program runs, the variable skq has the value \"173\"",
-    "ch=8: int(8)%2!=0 (ĐK sai)  không thực hiện lệnh skq=skq+ch": "ch=8: int(8)%2!=0 (False) → skq=skq+ch is not executed",
-    "ch=1: int(1)%2!=0 (ĐK đúng)  skq=skq+ch=“”+”1”=“1”": "ch=1: int(1)%2!=0 (True) → skq=skq+ch=\"\"+\"1\"=\"1\"",
-    "ch=7: int(7)%2!=0 (ĐK đúng)  skq=skq+ch=“1”+”7”=“17”": "ch=7: int(7)%2!=0 (True) → skq=skq+ch=\"1\"+\"7\"=\"17\"",
-    "ch=2: int(2)%2!=0 (ĐK sai)  không thực hiện lệnh skq=skq+ch": "ch=2: int(2)%2!=0 (False) → skq=skq+ch is not executed",
-    "ch=3: int(3)%2!=0 (ĐK đúng)  skq=skq+ch=“17”+”3”=“173”": "ch=3: int(3)%2!=0 (True) → skq=skq+ch=\"17\"+\"3\"=\"173\"",
+    "1. Sau khi thực hiện các lệnh của chương trình, biến skq sẽ có giá trị là \"173\"": "1. After the program runs, the variable skq has the value \"173\"",
+    "ch=\"8\": int(\"8\")%2!=0 (ĐK sai)   không thực hiện lệnh skq=skq+ch": "ch=\"8\": int(\"8\")%2!=0 (False) → skq=skq+ch is not executed",
+    "ch=\"1\": int(\"1\")%2!=0 (ĐK đúng)   skq=skq+ch=\"\"+\"1\"=\"1\"": "ch=\"1\": int(\"1\")%2!=0 (True) → skq=skq+ch=\"\"+\"1\"=\"1\"",
+    "ch=\"7\": int(\"7\")%2!=0 (ĐK đúng)   skq=skq+ch=\"1\"+\"7\"=\"17\"": "ch=\"7\": int(\"7\")%2!=0 (True) → skq=skq+ch=\"1\"+\"7\"=\"17\"",
+    "ch=\"2\": int(\"2\")%2!=0 (ĐK sai)   không thực hiện lệnh skq=skq+ch": "ch=\"2\": int(\"2\")%2!=0 (False) → skq=skq+ch is not executed",
+    "ch=\"3\": int(\"3\")%2!=0 (ĐK đúng)   skq=skq+ch=\"17\"+\"3\"=\"173\"": "ch=\"3\": int(\"3\")%2!=0 (True) → skq=skq+ch=\"17\"+\"3\"=\"173\"",
     "2. Kết quả của các biểu thức:": "2. The results of the expressions:",
     "Đúng": "True",
     "Sai": "False",
     "THỰC HÀNH": "HANDS-ON PRACTICE",
     "1. Nhập số học sinh (n):": "1. Enter the number of students (n):",
-    "n=int(input(“Nhập số học sinh trong lớp: “))": "n=int(input(\"Enter the number of students in the class: \"))",
+    "n=int(input(\"Nhập số học sinh trong lớp: \"))":"n=int(input(\"Enter the number of students in the class: \"))",
     "2. Nhập họ và tên học sinh và lưu vào danh sách lớp:": "2. Enter the students' full names and store them in the class list:",
-    "hoten=input(“Nhập họ tên học sinh thứ “ + str(i+1) + “: “)": "hoten=input(\"Enter the full name of student \" + str(i+1) + \": \")",
+    "hoten=input(\"Nhập họ tên học sinh thứ \" + str(i+1) + \": \")":"hoten=input(\"Enter the full name of student \" + str(i+1) + \": \")",
     "3. In danh sách ra màn hình (mỗi họ tên trên 1 dòng):": "3. Print the list on the screen (one full name per line):",
     "Cách 1: Duyệt kí tự của xâu theo chỉ số": "Way 1: Traverse the string by index",
     "1. Nhập xâu kí tự bất kì:": "1. Enter any string:",
-    "S=input(“Nhập xâu kí tự bất kì: “)": "S=input(\"Enter any string: \")",
-    "2. Lệnh kiểm tra xâu S có chứa xâu con “10”:": "2. The statement that checks if S contains the substring \"10\":",
+    "S=input(\"Nhập xâu kí tự bất kì: \")": "S=input(\"Enter any string: \")",
+    "2. Lệnh kiểm tra xâu S có chứa xâu con \"10\":":"2. The statement that checks if S contains the substring \"10\":",
     "3. Duyệt từng kí tự của xâu để kiểm tra xâu con và dừng lại nếu tìm thấy:": "3. Visit each character to check for the substring and stop when it is found:",
     "lệnh kiểm tra xâu con": "check for the substring",
     "4. Hiển thị kết quả ra màn hình:": "4. Show the result on the screen:",
-    "print(“Xâu gốc có chứa xâu ‘10’”)": "print(\"The string contains '10'\")",
-    "print(“Xâu gốc không chứa xâu ‘10’”)": "print(\"The string does not contain '10'\")",
+    "print(\"Xâu gốc có chứa xâu '10'\")": "print(\"The string contains '10'\")",
+    "print(\"Xâu gốc không chứa xâu '10'\")":"print(\"The string does not contain '10'\")",
     "Cách 2: Sử dụng toán tử in:": "Way 2: Use the in operator:",
     "LUYỆN TẬP": "EXERCISES",
     "1. Chương trình:": "1. Program:",
     "2. Chương trình:": "2. Program:",
     "S = input( \"Nhập xâu kí tự bất kì: \")": "S = input( \"Enter any string: \")",
-    "print(“Xâu S có chữ số”)": "print(\"S has a digit\")",
-    "print(“Xâu S không có chữ số nào”)": "print(\"S has no digits\")",
+    "print(\"Xâu S có chữ số\")": "print(\"S has a digit\")",
+    "print(\"Xâu S không có chữ số nào\")":"print(\"S has no digits\")",
     "s1 = input(\"Nhập xâu s1 bất kì: \")": "s1 = input(\"Enter any string s1: \")",
     "s2 = input(\"Nhập xâu s2 bất kì: \")": "s2 = input(\"Enter any string s2: \")",
     "VẬN DỤNG": "APPLICATION",
@@ -198,7 +199,7 @@ window.BAI_GIANG = {
         ["How do we write an empty string?", "Viết xâu rỗng thế nào?", "\"\" – two quotes with nothing between them (hai dấu nháy liền nhau)."]
       ],
       tu: [["Unicode", "/ˈjuːnɪkəʊd/", "bảng mã Unicode"], ["empty string", "/ˈempti strɪŋ/", "xâu rỗng"], ["space", "/speɪs/", "dấu cách"]],
-      meo: "LỖI TRÊN SLIDE: dòng Xau_rong = “ “ có một DẤU CÁCH giữa hai dấu nháy, nên đây là xâu gồm 1 kí tự (dấu cách), len = 1, KHÔNG phải xâu rỗng. Xâu rỗng phải viết liền: Xau_rong = \"\" (SGK tr. 120: empty = \"\"). Đề nghị thầy xóa dấu cách. Ngoài ra các dấu nháy trên slide là nháy cong (“ ” và “”” ”””) do PowerPoint tự đổi – gõ vào Python phải dùng nháy thẳng. SGK dùng xâu thứ hai là 'Hoa học trò' (nháy đơn), slide dùng “tin-10@123” – vẫn đúng."
+      meo: "Đã sửa trên trang web: (1) Xau_rong = “ “ (có DẤU CÁCH giữa hai dấu nháy – là xâu 1 kí tự, len = 1, không phải xâu rỗng) → Xau_rong = \"\" (viết liền, như SGK tr. 120: empty = \"\"); (2) các dấu nháy cong (“ ” và “”” ”””, PowerPoint tự đổi) → nháy thẳng như khi gõ Python (cả ở slide 5, 6). SGK dùng xâu thứ hai là 'Hoa học trò' (nháy đơn), slide dùng “tin-10@123” – vẫn đúng."
     },
 
     /* ===== 5. Truy cập kí tự ===== */
@@ -230,7 +231,7 @@ window.BAI_GIANG = {
         ["How is a string different from a list?", "Xâu khác danh sách ở điểm nào?", "We can change the elements of a list, but not the characters of a string (danh sách thay được phần tử, xâu thì không)."]
       ],
       tu: [["change", "/tʃeɪndʒ/", "thay đổi"], ["assign", "/əˈsaɪn/", "gán"], ["difference", "/ˈdɪfrəns/", "sự khác nhau"]],
-      meo: "LỖI NHỎ TRÊN SLIDE: “A[0] = [“T”]” – có thêm cặp ngoặc vuông, nên A[0] sẽ thành một danh sách [\"T\"] chứ không phải kí tự \"T\" (A thành [['T'], 'I', 'N', …]). Đúng phải là A[0] = \"T\" (như SGK: d[0] = \"A\"). Ngoài ra danh sách A trên slide không có phần tử dấu cách nên chỉ có 7 phần tử, còn xâu \"XIN CHAO\" có 8 kí tự – không ảnh hưởng ý chính. Phần S[0] = “T” bị gạch đi rồi gán S = “TIN CHAO” là đúng."
+      meo: "Đã sửa trên trang web: “A[0] = [“T”]” → A[0] = \"T\" (cặp ngoặc vuông thừa làm A[0] thành danh sách [\"T\"], A thành [['T'], 'I', 'N', …]; SGK: d[0] = \"A\"); các dấu nháy cong → nháy thẳng. Ngoài ra danh sách A trên slide không có phần tử dấu cách nên chỉ có 7 phần tử, còn xâu \"XIN CHAO\" có 8 kí tự – không ảnh hưởng ý chính. Phần S[0] = “T” bị gạch đi rồi gán S = “TIN CHAO” là đúng."
     },
 
     /* ---- Thêm: thử ngay 1 ---- */
@@ -292,7 +293,7 @@ window.BAI_GIANG = {
         ["Count the characters of “Tây Nguyên” with me.", "Cùng thầy đếm số kí tự của “Tây Nguyên”.", "T-â-y, space, N-g-u-y-ê-n: 10."]
       ],
       tu: [["valid", "/ˈvælɪd/", "hợp lệ"], ["quote", "/kwəʊt/", "dấu nháy"]],
-      meo: "Đáp án khớp SGK (tr. 120). Lưu ý nhỏ: slide ghi “Tây nguyên” (chữ n thường), SGK là “Tây Nguyên” – không ảnh hưởng độ dài. Câu “không đặt trong cặp dấu nháy kép” – thật ra nháy đơn '…' cũng hợp lệ; nên nói “không đặt trong cặp dấu nháy”."
+      meo: "Đáp án khớp SGK (tr. 120). Đã sửa trên trang web: “Tây nguyên” → “Tây Nguyên” (viết hoa như SGK, độ dài vẫn là 10) và dấu nháy cong của các xâu → nháy thẳng. Câu “không đặt trong cặp dấu nháy kép” – thật ra nháy đơn '…' cũng hợp lệ; nên nói “không đặt trong cặp dấu nháy”."
     },
 
     /* ===== 8. Chuyển sang phần 2 ===== */
@@ -314,7 +315,7 @@ window.BAI_GIANG = {
         ["Which way do we need if we want to know the position?", "Muốn biết vị trí của kí tự thì dùng cách nào?", "Way 1 – traverse by index (cách 1, theo chỉ số)."]
       ],
       tu: [["traverse by index", "/trəˈvɜːs baɪ ˈɪndeks/", "duyệt theo chỉ số"], ["character", "/ˈkærəktə(r)/", "kí tự"]],
-      meo: "Nhỏ: xâu trên slide là “XIN CHÀO” (có dấu) nhưng hình minh họa ghi ch=“A” ở vị trí 6 – đúng ra là “À”. Có thể hỏi học sinh phát hiện."
+      meo: "Đã sửa trên trang web: xâu trên slide là “XIN CHÀO” (có dấu) nên ô minh họa ch=“A” ở vị trí 6 → ch=\"À\"; các dấu nháy cong → nháy thẳng."
     },
 
     /* ===== 10. Xâu con (video) ===== */
@@ -369,7 +370,7 @@ window.BAI_GIANG = {
         ["What is “1” + “7”?", "“1” + “7” bằng gì?", "\"17\" – joining, not 8 (nối xâu, không phải 8)."]
       ],
       tu: [["join", "/dʒɔɪn/", "nối"], ["odd", "/ɒd/", "lẻ"], ["even", "/ˈiːvn/", "chẵn"]],
-      meo: "Đáp án khớp SGK (tr. 121). Trên slide ghi int(8), int(1)… để dễ đọc; thật ra ch là xâu nên phải hiểu là int(\"8\"), int(\"1\")…"
+      meo: "Đáp án khớp SGK (tr. 121). Đã sửa trên trang web: ch=8: int(8)… → ch=\"8\": int(\"8\")… (ch là xâu kí tự, không phải số) và các dấu nháy cong → nháy thẳng."
     },
 
     /* ===== 12. Câu hỏi 2 ===== */
@@ -434,7 +435,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Type the program and save it as Bai24_1.py.", "Gõ chương trình và lưu với tên Bai24_1.py."], ["Raise your hand if you need help.", "Cần giúp thì giơ tay."]],
       tu: [["full name", "/fʊl neɪm/", "họ tên"], ["store", "/stɔː(r)/", "lưu trữ"]],
-      meo: "Các lệnh input trên slide dùng dấu nháy cong (“ ”) do PowerPoint tự đổi – khi gõ vào Python phải dùng nháy thẳng \" \", nếu không sẽ báo SyntaxError."
+      meo: "Đã sửa trên trang web: dấu nháy cong (“ ”, PowerPoint tự đổi) trong các lệnh input → nháy thẳng \" \" (chép nguyên nháy cong vào Python sẽ báo SyntaxError)."
     },
 
     /* ===== 15. Mã Nhiệm vụ 1 ===== */
@@ -488,7 +489,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Save it as Bai24_2.py.", "Lưu thành Bai24_2.py."]],
       tu: [["contain", "/kənˈteɪn/", "chứa"], ["break", "/breɪk/", "thoát khỏi vòng lặp"], ["flag", "/flæɡ/", "biến cờ (như kq)"]],
-      meo: "Các lệnh trên slide dùng nháy cong “ ” và ‘ ’ – khi gõ phải dùng nháy thẳng. Trong sơ đồ các bước, lệnh break phải nằm TRONG if (thụt lề cùng kq=True), đúng như SGK; nếu đặt ngoài if thì vòng lặp dừng ngay lần đầu."
+      meo: "Đã sửa trên trang web: nháy cong “ ” và ‘ ’ → nháy thẳng; dòng break ở bước 3 thụt vào thêm một nấc (trước đây thẳng hàng với “lệnh kiểm tra xâu con”, tức là nằm ngoài if). Khi gõ, break phải nằm TRONG if (thụt lề cùng kq=True), đúng như SGK; nếu đặt ngoài if thì vòng lặp dừng ngay lần đầu."
     },
 
     /* ===== 18. Video Cách 1 ===== */
@@ -512,7 +513,7 @@ window.BAI_GIANG = {
         ["Can we write if \"10\" in S: without the variable s10?", "Có viết if \"10\" in S: mà không cần biến s10 được không?", "Yes (được)."]
       ],
       tu: [["shorter", "/ˈʃɔːtə(r)/", "ngắn hơn"]],
-      meo: "Các lệnh trên slide dùng nháy cong – khi gõ phải dùng nháy thẳng."
+      meo: "Đã sửa trên trang web: các dấu nháy cong (PowerPoint tự đổi) → nháy thẳng như khi gõ Python."
     },
 
     /* ===== 20. Video Cách 2 ===== */
@@ -555,7 +556,7 @@ window.BAI_GIANG = {
         ["How can we write it without a loop?", "Viết không dùng vòng lặp thế nào?", "A = S[0] + S[1] + S[2]"]
       ],
       tu: [["take out", "/teɪk aʊt/", "trích ra"], ["first", "/fɜːst/", "đầu tiên"]],
-      meo: "Slide viết A=“” bằng nháy cong – khi gõ phải dùng A = \"\". Chương trình ngầm giả thiết S có ít nhất 3 kí tự (SGK cũng vậy)."
+      meo: "Đã sửa trên trang web: A=“” (nháy cong) → A=\"\". Chương trình ngầm giả thiết S có ít nhất 3 kí tự (SGK cũng vậy)."
     },
 
     /* ===== 22. Luyện tập 2 ===== */
@@ -571,7 +572,7 @@ window.BAI_GIANG = {
         ["Can we use in instead?", "Có thể dùng in thay thế không?", "Yes: if ch in \"0123456789\": (được)."]
       ],
       tu: [["digit", "/ˈdɪdʒɪt/", "chữ số"], ["compare", "/kəmˈpeə(r)/", "so sánh"]],
-      meo: "Slide dùng nháy cong ‘0’, ‘9’ và “ ” – khi gõ phải dùng nháy thẳng. Lời giải đúng; có thể gợi ý cách gọn hơn: thêm break khi gặp chữ số đầu tiên, hoặc dùng ch in \"0123456789\". SGK yêu cầu thông báo “S có chứa chữ số”/“S không chứa chữ số nào”, slide ghi “Xâu S có chữ số” – cùng ý."
+      meo: "Đã sửa trên trang web: nháy cong ‘0’, ‘9’ và “ ” → nháy thẳng '0', '9', \" \". Lời giải đúng; có thể gợi ý cách gọn hơn: thêm break khi gặp chữ số đầu tiên, hoặc dùng ch in \"0123456789\". SGK yêu cầu thông báo “S có chứa chữ số”/“S không chứa chữ số nào”, slide ghi “Xâu S có chữ số” – cùng ý."
     },
 
     /* ===== 23. Video Luyện tập ===== */

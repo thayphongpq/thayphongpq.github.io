@@ -83,7 +83,7 @@ window.BAI_GIANG = {
     "Nhập số tự nhiên n từ bàn phím và in ra màn hình dãy các ước số của n theo chiều ngang màn hình. Ví dụ nếu n=10 thì chương trình sẽ in ra dãy số 1, 2, 5, 10.": "Enter a natural number n from the keyboard and print all the divisors of n on one line. For example, if n=10, the program prints 1, 2, 5, 10.",
     "Kiểm tra từng số tự nhiên từ 1 đến n: sử dụng lệnh lặp for với vùng giá trị là range(1, n+1)": "Check each natural number from 1 to n: use a for loop over range(1, n+1)",
     "Câu lệnh kiểm tra một số tự nhiên là ước của n: if n%k==0: <in ra màn hình>": "The statement that checks if a number is a divisor of n: if n%k==0: <print it>",
-    "Câu lệnh in ra màn hình theo chiều ngang: print(k, end=“ “)": "The statement that prints on one line: print(k, end=\" \")",
+    "Câu lệnh in ra màn hình theo chiều ngang: print(k, end=\" \")":"The statement that prints on one line: print(k, end=\" \")",
     "Nhiệm vụ 2.": "Task 2.",
     "Nhập số tự nhiên n từ bàn phím và đếm số các ước số thực sự của n. Ước số thực sự của n là số tự nhiên k<n và là ước của n.": "Enter a natural number n from the keyboard and count the proper divisors of n. A proper divisor of n is a natural number k<n that divides n.",
     "Kiểm tra từng số tự nhiên từ 1 đến n-1: sử dụng lệnh lặp for với vùng giá trị là range (1, n)": "Check each natural number from 1 to n-1: use a for loop over range (1, n)",
@@ -92,7 +92,7 @@ window.BAI_GIANG = {
     "LUYỆN TẬP": "EXERCISES",
     "1. Đoạn chương trình trên in ra kết quả là bình phương của tổng các số tự nhiên liên tiếp từ 0 đến n.": "1. The program above prints the square of the sum of the natural numbers from 0 to n.",
     "Tính tổng các số tự nhiên từ 0 đến n": "Find the sum of the natural numbers from 0 to n",
-    "Nhân đôi tổng và in ra màn hình kết quả": "Square the sum (S*S) and print the result",
+    "Bình phương tổng và in ra màn hình kết quả":"Square the sum (S*S) and print the result",
     "n = int(input(\"Nhập số tự nhiên n:\"))": "n = int(input(\"Enter a natural number n:\"))",
     "VẬN DỤNG": "APPLICATION",
     "1. Chương trình:": "1. Program:",
@@ -625,7 +625,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Type the program and save it as Bai20_1.py.", "Gõ chương trình và lưu với tên Bai20_1.py."], ["Raise your hand if you need help.", "Cần giúp thì giơ tay."]],
       tu: [["divisor", "/dɪˈvaɪzə(r)/", "ước số"], ["enter", "/ˈentə(r)/", "nhập"], ["keyboard", "/ˈkiːbɔːd/", "bàn phím"]],
-      meo: "Trên slide lệnh mẫu ghi print(k, end=“ “) với dấu nháy cong (do PowerPoint tự đổi); khi gõ vào Python phải dùng dấu nháy thẳng: print(k, end=\" \"), nếu chép nguyên dấu nháy cong sẽ bị lỗi SyntaxError. Ví dụ ghi “1, 2, 5, 10” nhưng chương trình thật in “1 2 5 10” (cách nhau bằng dấu cách, không có dấu phẩy)."
+      meo: "Đã sửa trên trang web: lệnh mẫu print(k, end=“ “) (dấu nháy cong do PowerPoint tự đổi, chép vào Python sẽ báo SyntaxError) thành print(k, end=\" \") với dấu nháy thẳng. Thầy nên sửa cả trong tệp PowerPoint gốc (tắt AutoCorrect “Straight quotes with smart quotes”). Ví dụ ghi “1, 2, 5, 10” nhưng chương trình thật in “1 2 5 10” (cách nhau bằng dấu cách, không có dấu phẩy)."
     },
 
     /* ===== 23. Video Nhiệm vụ 1 ===== */
@@ -705,7 +705,7 @@ window.BAI_GIANG = {
         ["If n = 10, what is printed?", "Nếu n = 10 thì in ra gì?", "3025 (S = 55, 55 × 55 = 3025)."]
       ],
       tu: [["square", "/skweə(r)/", "bình phương"], ["double", "/ˈdʌbl/", "nhân đôi"]],
-      meo: "LỖI TRÊN SLIDE: dòng kết luận ghi đúng “bình phương của tổng”, nhưng ô giải thích bước 2 lại ghi “Nhân đôi tổng và in ra màn hình kết quả”. Chương trình in print(S*S) nên là BÌNH PHƯƠNG tổng (S×S), không phải nhân đôi (2×S). Đề nghị thầy sửa ô đó thành “Bình phương tổng và in ra màn hình kết quả”. Bản tiếng Anh đã ghi đúng “Square the sum”. Kiểm tra: n = 3 → S = 6 → in 36 (nếu nhân đôi sẽ là 12)."
+      meo: "Đã sửa trên trang web: ô giải thích bước 2 “Nhân đôi tổng và in ra màn hình kết quả” → “Bình phương tổng và in ra màn hình kết quả”, vì chương trình in print(S*S) là BÌNH PHƯƠNG tổng (S×S), không phải nhân đôi (2×S). Thầy nên sửa cả trong tệp PowerPoint gốc. Kiểm tra: n = 3 → S = 6 → in 36 (nếu nhân đôi sẽ là 12)."
     },
 
     /* ===== 27. Luyện tập 2 ===== */

@@ -34,7 +34,7 @@ window.BAI_GIANG = {
     "2. Lời gọi hàm f(10,a) có lỗi khi biến a chưa có giá trị và không lỗi khi biến a đã có giá trị": "2. The call f(10,a) gives an error if the variable a has no value yet, and no error if a already has a value",
     "n=int(input(\"Nhập số học sinh trong lớp: \"))": "n=int(input(\"Enter the number of students in the class: \"))",
     "Nhập số tự nhiên n là số học sinh": "Enter a natural number n: the number of students",
-    "hoten=input(“Nhập họ tên học sinh thứ “ + str(i+1) + “: “)": "hoten=input(“Enter the full name of student number “ + str(i+1) + “: “)",
+    "hoten=input(\"Nhập họ tên học sinh thứ \" + str(i+1) + \": \")": "hoten=input(\"Enter the full name of student number \" + str(i+1) + \": \")",
     "Nhập họ và tên học sinh, lưu họ tên học sinh vào một danh sách": "Enter the students' full names and store them in a list",
     "In danh sách ra màn hình mỗi họ tên trên một dòng.": "Print the list on the screen, one name per line.",
     "Viết chương trình nhập số tự nhiên n là số học sinh, sau đó nhập họ và tên học sinh. Lưu họ tên học sinh vào một danh sách. In danh sách ra màn hình mỗi họ tên trên một dòng.": "Write a program that reads a natural number n (the number of students), then reads the students' full names. Store the names in a list. Print the list on the screen, one name per line.",
@@ -49,7 +49,7 @@ window.BAI_GIANG = {
     "Dễ dàng nâng cấp, mở rộng, chỉnh sửa": "Easy to upgrade, extend and edit",
     "Ví dụ 1. Việc kiểm tra một số có là số nguyên tố được lặp đi lặp lại từ 1 đến n và do đó nên sử dụng hàm prime(n) để kiểm tra sẽ giúp chương trình cấu trúc rõ ràng và dễ hiểu hơn.": "Example 1. Checking whether a number is prime is repeated for every number from 1 to n, so using the function prime(n) for the check gives the program a clearer structure and makes it easier to understand.",
     "Kiểm tra một số có là số nguyên tố không": "Check whether a number is prime",
-    "n=int(input(“Nhập số tự nhiên n: “))": "n=int(input(“Enter a natural number n: “))",
+    "n=int(input(\"Nhập số tự nhiên n: \"))": "n=int(input(\"Enter a natural number n: \"))",
     "Chương trình chính": "Main program",
     "Ví dụ 2. Cho trước hai dãy số A, B, chương trình chính cần tính tổng các số hạng dương của mỗi dãy này. Chúng ta sẽ thiết lập hàm tongduong(A) để tính tổng các số hạng lớn hơn 0 của một dãy A. Chương trình chính sẽ gọi hàm tongduong(A)": "Example 2. Given two sequences A and B, the main program must find the sum of the positive terms of each sequence. We will create the function tongduong(A) to find the sum of the terms greater than 0 of a sequence A. The main program will call tongduong(A)",
     "Tính tổng các số hạng dương của dãy số": "Find the sum of the positive terms of a sequence",
@@ -59,7 +59,7 @@ window.BAI_GIANG = {
     "2. Bài toán: Đếm có bao nhiêu số nhỏ hơn n cho trước chia hết cho 5.": "2. Problem: Count how many numbers less than a given n are divisible by 5.",
     "Hàm kiểm tra số chia hết cho 5:": "Function that checks if a number is divisible by 5:",
     "Chương trình chính:": "Main program:",
-    "print(“Có “, C, “số chia hết cho 5”)": "print(“There are “, C, “numbers divisible by 5”)",
+    "print(\"Có \", C, \"số chia hết cho 5\")": "print(\"There are \", C, \"numbers divisible by 5\")",
     "THỰC HÀNH": "HANDS-ON PRACTICE",
     "1. Thiết lập hàm f_sum(A,b) tính tổng các số của danh sách A": "1. Create the function f_sum(A,b) that finds the sum of the numbers in the list A",
     "Nếu b=0 thì tính tổng các số của danh sách A": "If b=0, find the sum of all the numbers in A",
@@ -70,13 +70,13 @@ window.BAI_GIANG = {
     "Nếu có một xâu hết kí tự thì đưa phần còn lại của xâu dài hơn vào xâu kết quả": "When one string runs out of characters, add the rest of the longer string to the result",
     "LUYỆN TẬP": "EXERCISES",
     "Hàm tính tổng 2 số tự nhiên:": "Function that adds 2 natural numbers:",
-    "s=input(“Nhập 2 số tự nhiên: “)": "s=input(“Enter 2 natural numbers: “)",
-    "print(“Tổng 2 số là: “, Tong(int(A[0]), int(A[1]))": "print(“The sum of the 2 numbers is: “, Tong(int(A[0]), int(A[1]))",
+    "s=input(\"Nhập 2 số tự nhiên: \")": "s=input(\"Enter 2 natural numbers: \")",
+    "print(\"Tổng 2 số là: \", Tong(int(A[0]), int(A[1])))": "print(\"The sum of the 2 numbers is: \", Tong(int(A[0]), int(A[1])))",
     "VẬN DỤNG": "APPLICATION",
     "Hàm tìm ước chung lớn nhất của 2 số:": "Function that finds the greatest common divisor (GCD) of 2 numbers:",
-    "m=int(input(“Nhập số tự nhiên m: “)": "m=int(input(“Enter a natural number m: “)",
-    "n=int(input(“Nhập số tự nhiên n: “)": "n=int(input(“Enter a natural number n: “)",
-    "print(“UCLN của 2 số trên là: “, UCLN(m,n)": "print(“The GCD of the 2 numbers is: “, UCLN(m,n)"
+    "m=int(input(\"Nhập số tự nhiên m: \"))": "m=int(input(\"Enter a natural number m: \"))",
+    "n=int(input(\"Nhập số tự nhiên n: \"))": "n=int(input(\"Enter a natural number n: \"))",
+    "print(\"UCLN của 2 số trên là: \", UCLN(m,n))": "print(\"The GCD of the 2 numbers is: \", UCLN(m,n))"
   },
 
   slides: [
@@ -198,7 +198,7 @@ window.BAI_GIANG = {
         ["In f(x, y, z), what are the arguments?", "Trong f(x, y, z), đối số là gì?", "x, y and z (their values 10, 20, 5)."]
       ],
       tu: [["declare", "/dɪˈkleə(r)/", "khai báo"], ["function call", "/ˈfʌŋkʃn kɔːl/", "lời gọi hàm"], ["return", "/rɪˈtɜːn/", "trả lại"]],
-      meo: "Trên slide dòng khai báo ghi “def f(a,b,c)” thiếu dấu hai chấm cuối dòng (SGK: def f(a,b,c):). Gõ thiếu dấu “:” Python sẽ báo SyntaxError – đề nghị thầy thêm dấu hai chấm (lỗi lặp lại ở slide 5, 6)."
+      meo: "Đã sửa trên trang web: “def f(a,b,c)” → “def f(a,b,c):” (thiếu dấu hai chấm → SyntaxError; SGK: def f(a,b,c):). Đã sửa cả ở slide 5; slide 6 chưa sửa được (xem góp ý ở slide 6)."
     },
 
     /* ===== 5. Định nghĩa ===== */
@@ -215,7 +215,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the two definitions into your notebook.", "Các em chép hai định nghĩa vào vở."]],
       tu: [["value", "/ˈvæljuː/", "giá trị"], ["pass by value", "/pɑːs baɪ ˈvæljuː/", "truyền bằng giá trị"]],
-      meo: "Khung ghi nhớ SGK (tr. 132): số lượng giá trị truyền vào hàm bằng số tham số trong khai báo. Dòng “def f(a,b,c)” trên slide thiếu dấu “:”."
+      meo: "Khung ghi nhớ SGK (tr. 132): số lượng giá trị truyền vào hàm bằng số tham số trong khai báo. Đã sửa trên trang web: “def f(a,b,c)” → “def f(a,b,c):” (thêm dấu hai chấm)."
     },
 
     /* ===== 6. Các loại đối số ===== */
@@ -232,7 +232,7 @@ window.BAI_GIANG = {
         ["If m = 1, n = 2, q = 3, what is f(m, n, q)?", "Nếu m = 1, n = 2, q = 3 thì f(m, n, q) bằng bao nhiêu?", "6"]
       ],
       tu: [["specific value", "/spəˈsɪfɪk ˈvæljuː/", "giá trị cụ thể"], ["error", "/ˈerə(r)/", "lỗi"], ["not defined", "/nɒt dɪˈfaɪnd/", "chưa được định nghĩa"]],
-      meo: "Lỗi Python báo là: NameError: name 'm' is not defined. Slide dùng m, n, q thay cho a, b, c của SGK – tốt, vì tránh hiểu nhầm a, b, c (tham số) đã có giá trị. Dòng “def f(a,b,c)” trên slide vẫn thiếu dấu “:”."
+      meo: "Lỗi Python báo là: NameError: name 'm' is not defined. Slide dùng m, n, q thay cho a, b, c của SGK – tốt, vì tránh hiểu nhầm a, b, c (tham số) đã có giá trị. Đã sửa trên trang web: “def f(a,b,c)” → “def f(a,b,c):” (thêm dấu hai chấm). Thầy nên sửa cả trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thử ngay 1 ---- */
@@ -325,7 +325,7 @@ window.BAI_GIANG = {
         ["Why do we write str(i+1)?", "Vì sao viết str(i+1)?", "i starts at 0, so i+1 gives 1, 2, 3…; str() turns the number into a string to join with +."]
       ],
       tu: [["list", "/lɪst/", "danh sách"], ["full name", "/fʊl neɪm/", "họ và tên"], ["append", "/əˈpend/", "thêm vào cuối"]],
-      meo: "Dòng hoten=input(“…“ + str(i+1) + “: “) trên slide dùng dấu nháy cong (PowerPoint tự đổi); gõ vào Python phải dùng nháy thẳng \"…\", nếu không sẽ báo SyntaxError. Tên “Nhập_danh_sách_học_sinh(n)” chỉ là tên minh họa; khi viết thật nên dùng tên không dấu, ví dụ nhap_danh_sach(n)."
+      meo: "Đã sửa trên trang web: dòng hoten=input(“…“ + str(i+1) + “: “) dùng nháy cong (PowerPoint tự đổi) → nháy thẳng \"…\". Thầy nên sửa cả trong tệp PowerPoint gốc. Tên “Nhập_danh_sách_học_sinh(n)” chỉ là tên minh họa; khi viết thật nên dùng tên không dấu, ví dụ nhap_danh_sach(n)."
     },
 
     /* ===== 10. Bài toán đếm tên Hương ===== */
@@ -341,7 +341,7 @@ window.BAI_GIANG = {
         ["Is “Lê Hương Giang” named Hương?", "Bạn “Lê Hương Giang” có tên là Hương không?", "No, her given name is Giang – but \"Hương\" in the name is True, so she is counted too (không, nhưng vẫn bị đếm)."]
       ],
       tu: [["reuse", "/ˌriːˈjuːz/", "dùng lại"], ["count", "/kaʊnt/", "đếm"]],
-      meo: "Góp ý cho slide: đoạn “if \"Hương\" in dslop[i]: C=C+1” cần đặt trong vòng lặp for i in range(n): và cần C=0 trước vòng lặp. Phép “in” kiểm tra chuỗi con nên đếm cả bạn có tên đệm Hương (Lê Hương Giang). Muốn đếm đúng TÊN thì dùng dslop[i].split()[-1] == \"Hương\" (xem ô chạy thử ở slide sau). Nháy cong trong dòng input cũng cần đổi thành nháy thẳng."
+      meo: "Đã sửa trên trang web: dòng if \"Hương\" in dslop[i]: thụt vào trong vòng lặp for i in range(n): (trước đó thẳng với for → IndentationError). Góp ý còn lại (chưa sửa được vì phải thêm dòng mới): cần dòng C=0 trước vòng lặp. Phép “in” kiểm tra chuỗi con nên đếm cả bạn có tên đệm Hương (Lê Hương Giang). Muốn đếm đúng TÊN thì dùng dslop[i].split()[-1] == \"Hương\" (xem ô chạy thử ở slide sau)."
     },
 
     /* ---- Thêm: thử ngay 2 ---- */
@@ -397,7 +397,7 @@ window.BAI_GIANG = {
         ["For n = 20, what is printed?", "Với n = 20 thì in ra gì?", "2 3 5 7 11 13 17 19"]
       ],
       tu: [["prime number", "/praɪm ˈnʌmbə(r)/", "số nguyên tố"], ["main program", "/meɪn ˈprəʊɡræm/", "chương trình chính"], ["divisor", "/dɪˈvaɪzə(r)/", "ước số"]],
-      meo: "Trên slide: dòng “def prime(n)” thiếu dấu hai chấm cuối dòng; các dòng input và print(k, end=“ “) dùng dấu nháy cong – gõ vào Python phải dùng def prime(n): và nháy thẳng \" \"."
+      meo: "Đã sửa trên trang web: “def prime(n)” → “def prime(n):”; các dòng input và print(k, end=“ “) dùng nháy cong → nháy thẳng \" \". Thầy nên sửa cả trong tệp PowerPoint gốc."
     },
 
     /* ===== 13. Ví dụ 2: tongduong ===== */
@@ -413,7 +413,7 @@ window.BAI_GIANG = {
         ["Is 0 added to the sum?", "Số 0 có được cộng vào tổng không?", "No, only k > 0 (không, chỉ cộng số > 0)."]
       ],
       tu: [["sequence", "/ˈsiːkwəns/", "dãy số"], ["positive", "/ˈpɒzətɪv/", "dương"], ["term", "/tɜːm/", "số hạng"]],
-      meo: "Slide đã sửa đúng tên hai dãy là A, B (SGK in nhầm “B, C”). Dòng “def tongduong(A)” trên slide thiếu dấu hai chấm. Lưu ý SGK in sai kết quả: sau tongduong(B) có dòng print(B) cho 11 – thực tế tongduong(B) cho 11, còn print(B) in cả danh sách; slide không có dòng này nên ổn."
+      meo: "Slide đã sửa đúng tên hai dãy là A, B (SGK in nhầm “B, C”). Đã sửa trên trang web: “def tongduong(A)” → “def tongduong(A):” (thêm dấu hai chấm; thầy nên sửa cả trong PowerPoint gốc). Lưu ý SGK in sai kết quả: sau tongduong(B) có dòng print(B) cho 11 – thực tế tongduong(B) cho 11, còn print(B) in cả danh sách; slide không có dòng này nên ổn."
     },
 
     /* ---- Thêm: thử ngay 3 ---- */
@@ -450,7 +450,7 @@ window.BAI_GIANG = {
         ["For m = 10, n = 30, what is printed?", "Với m = 10, n = 30 thì in ra gì?", "11 13 17 19 23 29"]
       ],
       tu: [["from … to …", "/frɒm tuː/", "từ … đến …"]],
-      meo: "Chương trình trên slide chỉ chạy được khi đã có định nghĩa hàm prime ở trên (slide 12). Dòng print(k, end=“ “) dùng nháy cong, cần đổi thành nháy thẳng khi gõ."
+      meo: "Chương trình trên slide chỉ chạy được khi đã có định nghĩa hàm prime ở trên (slide 12). Đã sửa trên trang web: print(k, end=“ “) → print(k, end=\" \") (nháy cong → nháy thẳng)."
     },
 
     /* ===== 15. Video câu hỏi 1 ===== */
@@ -478,7 +478,7 @@ window.BAI_GIANG = {
         ["Can you think of another problem that uses a function?", "Em nghĩ ra một bài toán khác dùng hàm không?", "GCD of two numbers, area of a circle, leap year… (ƯCLN, diện tích hình tròn, năm nhuận…)."]
       ],
       tu: [["divisible by", "/dɪˈvɪzəbl baɪ/", "chia hết cho"], ["multiple", "/ˈmʌltɪpl/", "bội số"]],
-      meo: "Vòng lặp range(n) có xét cả số 0 (0 chia hết cho 5) nên với n = 20 kết quả là 4 chứ không phải 3 – nên hỏi học sinh vì sao. Dòng print(“Có “, C, “số chia hết cho 5”) dùng nháy cong, cần đổi thành nháy thẳng khi gõ. Hàm Boi_cua_5 có thể viết gọn: return n%5 == 0."
+      meo: "Vòng lặp range(n) có xét cả số 0 (0 chia hết cho 5) nên với n = 20 kết quả là 4 chứ không phải 3 – nên hỏi học sinh vì sao. Đã sửa trên trang web: nháy cong trong print(“Có “, C, “số chia hết cho 5”) → nháy thẳng. Hàm Boi_cua_5 có thể viết gọn: return n%5 == 0."
     },
 
     /* ===== 17. Video câu hỏi 2 ===== */
@@ -571,7 +571,7 @@ window.BAI_GIANG = {
         ["Is l the letter l or the number 1?", "l là chữ l hay số 1?", "The letter l (chữ l thường) – a variable name."]
       ],
       tu: [["merge", "/mɜːdʒ/", "gộp"], ["character", "/ˈkærəktə(r)/", "kí tự"], ["length", "/leŋθ/", "độ dài"], ["the rest", "/ðə rest/", "phần còn lại"]],
-      meo: "Dòng S=“” trên slide dùng nháy cong – phải gõ S=\"\" (hai dấu nháy thẳng). Tên biến l, l1, l2 dễ nhầm với số 1, nên nhắc học sinh. Bấm vào video để phát."
+      meo: "Đã sửa trên trang web: S=“” (nháy cong) → S=\"\" (hai dấu nháy thẳng). Thầy nên sửa cả trong PowerPoint gốc. Tên biến l, l1, l2 dễ nhầm với số 1, nên nhắc học sinh. Bấm vào video để phát."
     },
 
     /* ---- Thêm: thực hành chạy ngay ---- */
@@ -633,7 +633,7 @@ window.BAI_GIANG = {
         ["Why do we need int()?", "Vì sao cần int()?", "Without int, \"12\" + \"30\" = \"1230\" (nối xâu)."]
       ],
       tu: [["space", "/speɪs/", "dấu cách"], ["convert", "/kənˈvɜːt/", "chuyển đổi"]],
-      meo: "LỖI TRÊN SLIDE: dòng print(“Tổng 2 số là: “, Tong(int(A[0]), int(A[1])) thiếu một dấu đóng ngoặc “)” ở cuối (đếm: print( Tong( int( ) int( ) ) – còn thiếu ngoặc của print). Đúng là: print(\"Tổng 2 số là: \", Tong(int(A[0]), int(A[1]))). Ngoài ra các dấu nháy cong trong input/print cần đổi thành nháy thẳng."
+      meo: "Đã sửa trên trang web: dòng print(“Tổng 2 số là: “, Tong(int(A[0]), int(A[1])) thiếu một dấu đóng ngoặc “)” của print → print(\"Tổng 2 số là: \", Tong(int(A[0]), int(A[1]))); nháy cong trong input/print → nháy thẳng."
     },
 
     /* ===== 25. Video luyện tập 2 ===== */
@@ -675,7 +675,7 @@ window.BAI_GIANG = {
         ["What happens if one number is 0?", "Nếu một số bằng 0 thì sao?", "The loop never stops (vòng lặp chạy mãi) – m, n must be positive."]
       ],
       tu: [["greatest common divisor (GCD)", "/ˈɡreɪtɪst ˈkɒmən dɪˈvaɪzə(r)/", "ước chung lớn nhất"], ["subtract", "/səbˈtrækt/", "trừ"]],
-      meo: "LỖI TRÊN SLIDE: hai dòng m=int(input(“Nhập số tự nhiên m: “) và n=int(input(“…“) đều thiếu một dấu “)” (đúng: m=int(input(\"Nhập số tự nhiên m: \"))); dòng print(“UCLN của 2 số trên là: “, UCLN(m,n) cũng thiếu “)” cuối. Nháy cong cần đổi thành nháy thẳng. Khác SGK: đề SGK yêu cầu nhập hai số trên MỘT dòng, cách nhau bởi dấu phẩy (dùng split(\",\")), slide nhập hai lần riêng – ô chạy thử phía sau có cả hai cách. Thuật toán trừ liên tiếp sẽ lặp vô hạn nếu nhập 0 – nên nói rõ m, n là số nguyên dương."
+      meo: "Đã sửa trên trang web: hai dòng m=int(input(“Nhập số tự nhiên m: “) và n=int(input(“…“) thiếu một dấu “)” → m=int(input(\"Nhập số tự nhiên m: \")); dòng print(“UCLN của 2 số trên là: “, UCLN(m,n) thêm “)” cuối; nháy cong → nháy thẳng. Khác SGK: đề SGK yêu cầu nhập hai số trên MỘT dòng, cách nhau bởi dấu phẩy (dùng split(\",\")), slide nhập hai lần riêng – ô chạy thử phía sau có cả hai cách. Thuật toán trừ liên tiếp sẽ lặp vô hạn nếu nhập 0 – nên nói rõ m, n là số nguyên dương."
     },
 
     /* ===== 27. Video vận dụng 1 ===== */

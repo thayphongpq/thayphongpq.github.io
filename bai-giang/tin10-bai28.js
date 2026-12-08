@@ -16,7 +16,7 @@ window.BAI_GIANG = {
     "MỤC TIÊU": "OBJECTIVES",
     "Phạm vi hoạt động của biến trong chương trình và hàm.": "The scope of variables in a program and in a function.",
     "Kiểm tra một số có là số nguyên tố không": "Check whether a number is prime",
-    "n=int(input(“Nhập số tự nhiên n: “))": "n=int(input(“Enter a natural number n: “))",
+    "n=int(input(\"Nhập số tự nhiên n: \"))": "n=int(input(\"Enter a natural number n: \"))",
     "Chương trình chính": "Main program",
     "Biến của hàm prime": "Variables of the function prime",
     "Biến của chương trình chính": "Variables of the main program",
@@ -35,7 +35,7 @@ window.BAI_GIANG = {
     "1. Giá trị của a và b vẫn không thay đổi sau khi thực hiện các lệnh ở cả 2 câu a) và b) vì a, b là các biến ngoài hàm nên sẽ không bị ảnh hưởng bởi các thay đổi bên trong hàm.": "1. The values of a and b do not change after the commands in both a) and b), because a and b are variables outside the function, so the changes inside the function do not affect them.",
     "Đáp án: a=1, b=2": "Answer: a=1, b=2",
     "2. Có thể khai báo một biến bên trong hàm trùng tên với biến đã khai báo trước đó bên ngoài hàm.": "2. Yes, we can declare a variable inside a function with the same name as a variable already declared outside the function.",
-    "Biến khai báo bên ngoài hàm chỉ được sử dụng ngoài hàm, không có tác dụng bên trong hàm": "A variable declared outside a function is only used outside it; it does not work inside the function",
+    "Biến khai báo bên ngoài hàm: trong hàm chỉ đọc được, lệnh gán trong hàm không làm thay đổi biến đó": "A variable declared outside a function: inside the function we can only read it; an assignment inside the function does not change it",
     "Bên trong hàm có thể sử dụng giá trị của biến đã khai báo trước đó ở ngoài hàm nếu trong hàm không khai báo biến đó": "Inside a function, we can use the value of a variable declared earlier outside the function, if the function does not declare that variable itself",
     "Muốn biến ngoài hàm có tác dụng ở trong hàm cần khai báo lại biến đó trong hàm với từ khóa global": "To make a variable outside the function work inside the function, declare it again inside the function with the keyword global",
     "Kết quả in ra số 16": "The program prints 16",
@@ -49,26 +49,26 @@ window.BAI_GIANG = {
     "Chúc mừng năm mới": "Happy new year",
     "Nhiệm vụ 3. Viết chương trình yêu cầu thực hiện lần lượt các việc sau, mỗi việc cần được thực hiện bởi một hàm.": "Task 3. Write a program that does the following jobs in order; each job must be done by a function.",
     "1. Nhập từ bàn phím một dãy các số nguyên, mỗi số cách nhau bởi dấu cách. Chuyển các số này vào danh sách A và in danh sách A ra màn hình.": "1. Enter a sequence of integers from the keyboard, separated by spaces. Put the numbers into a list A and print A on the screen.",
-    "s=input(“Nhập các số nguyên cách nhau bởi dấu cách: “)": "s=input(“Enter integers separated by spaces: “)",
+    "s=input(\"Nhập các số nguyên cách nhau bởi dấu cách: \")": "s=input(\"Enter integers separated by spaces: \")",
     "2. Trích từ danh sách A ra một danh sách B gồm các phần tử lớn hơn 0. In danh sách B ra màn hình.": "2. From list A, extract a list B of the elements greater than 0. Print B on the screen.",
     "3. Trích từ danh sách A ra một danh sách C gồm các phần tử nhỏ hơn 0. In danh sách C ra màn hình.": "3. From list A, extract a list C of the elements less than 0. Print C on the screen.",
     "Chương trình chính:": "Main program:",
-    "print(“Danh sách A: “, A)": "print(“List A: “, A)",
-    "print(“Danh sách B: “, B)": "print(“List B: “, B)",
-    "print(“Danh sách C: “, C)": "print(“List C: “, C)",
+    "print(\"Danh sách A: \", A)": "print(\"List A: \", A)",
+    "print(\"Danh sách B: \", B)": "print(\"List B: \", B)",
+    "print(\"Danh sách C: \", C)": "print(\"List C: \", C)",
     "Danh sách A: [5, 4, -3, 8, -7, 11, -20]": "List A: [5, 4, -3, 8, -7, 11, -20]",
     "Danh sách B: [5, 4, 8, 11]": "List B: [5, 4, 8, 11]",
     "Danh sách C: [-3, -7, -20]": "List C: [-3, -7, -20]",
     "LUYỆN TẬP": "EXERCISES",
-    "sList=[“Xuân”, “Hạ”, “Thu”, “Đông”]": "sList=[“Xuân”, “Hạ”, “Thu”, “Đông”] (spring, summer, autumn, winter)",
-    "x=“Xuân”: cList=[“X”]": "x=“Xuân”: cList=[“X”]",
-    "x=“Hạ”: cList=[“X”, “H”]": "x=“Hạ”: cList=[“X”, “H”]",
-    "x=“Đông”: cList=[“X”, “H”, “T”, “Đ”]": "x=“Đông”: cList=[“X”, “H”, “T”, “Đ”]",
-    "  cList=[“X”, “H”, “T”, “Đ”]": "→ cList=[“X”, “H”, “T”, “Đ”]",
+    "sList=[\"Xuân\", \"Hạ\", \"Thu\", \"Đông\"]": "sList=[\"Xuân\", \"Hạ\", \"Thu\", \"Đông\"] (spring, summer, autumn, winter)",
+    "x=\"Xuân\": cList=[\"X\"]": "x=\"Xuân\": cList=[\"X\"]",
+    "x=\"Hạ\": cList=[\"X\", \"H\"]": "x=\"Hạ\": cList=[\"X\", \"H\"]",
+    "x=\"Đông\": cList=[\"X\", \"H\", \"T\", \"Đ\"]": "x=\"Đông\": cList=[\"X\", \"H\", \"T\", \"Đ\"]",
+    "  cList=[\"X\", \"H\", \"T\", \"Đ\"]": "→ cList=[\"X\", \"H\", \"T\", \"Đ\"]",
     "VẬN DỤNG": "APPLICATION",
-    "msg=input(“Nhập ngày, tháng, năm cách nhau bởi dấu cách: “)": "msg=input(“Enter the day, month and year separated by spaces: “)",
-    "print(“Ngày tháng năm trên là hợp lệ.”)": "print(“This date is valid.”)",
-    "print(“Ngày tháng năm trên không hợp lệ.”)": "print(“This date is not valid.”)"
+    "msg=input(\"Nhập ngày, tháng, năm cách nhau bởi dấu cách: \")": "msg=input(\"Enter the day, month and year separated by spaces: \")",
+    "print(\"Ngày tháng năm trên là hợp lệ.\")": "print(\"This date is valid.\")",
+    "print(\"Ngày tháng năm trên không hợp lệ.\")": "print(\"This date is not valid.\")"
   },
 
   slides: [
@@ -172,7 +172,7 @@ window.BAI_GIANG = {
         ["Which variables belong to the main program?", "Những biến nào thuộc chương trình chính?", "n and i."]
       ],
       tu: [["belong to", "/bɪˈlɒŋ tuː/", "thuộc về"], ["prime number", "/praɪm ˈnʌmbə(r)/", "số nguyên tố"]],
-      meo: "Trên slide dòng “def prime(n)” thiếu dấu hai chấm cuối dòng (phải là def prime(n):); các dòng input/print dùng dấu nháy cong (“ “) – gõ vào Python phải dùng nháy thẳng. Lưu ý: n còn là tham số của hàm prime (cũng là biến cục bộ của hàm, khác n của chương trình chính) – có thể hỏi thêm học sinh giỏi."
+      meo: "Đã sửa trên trang web: “def prime(n)” → “def prime(n):” (thêm dấu hai chấm); các dòng input/print dùng nháy cong (“ “) → nháy thẳng. Thầy nên sửa cả trong PowerPoint gốc. Lưu ý: n còn là tham số của hàm prime (cũng là biến cục bộ của hàm, khác n của chương trình chính) – có thể hỏi thêm học sinh giỏi."
     },
 
     /* ===== 4. Biến cục bộ, biến tổng thể ===== */
@@ -308,7 +308,7 @@ window.BAI_GIANG = {
         ["What is t after f(5)?", "Sau f(5), t bằng bao nhiêu?", "10"]
       ],
       tu: [["assign", "/əˈsaɪn/", "gán"]],
-      meo: "Câu kết luận trên slide “Biến khai báo bên ngoài hàm chỉ được sử dụng ngoài hàm, không có tác dụng bên trong hàm” (theo tiêu đề Ví dụ 1 của SGK) dễ gây hiểu nhầm với slide sau (trong hàm vẫn ĐỌC được N). Nên giải thích: lệnh GÁN t = … trong hàm tạo ra biến cục bộ mới, không làm thay đổi t bên ngoài; còn đọc giá trị thì được (Ví dụ 2)."
+      meo: "Đã sửa trên trang web: câu kết luận “Biến khai báo bên ngoài hàm chỉ được sử dụng ngoài hàm, không có tác dụng bên trong hàm” (theo tiêu đề Ví dụ 1 của SGK) mâu thuẫn với slide sau (trong hàm vẫn ĐỌC được N) → “Biến khai báo bên ngoài hàm: trong hàm chỉ đọc được, lệnh gán trong hàm không làm thay đổi biến đó” (đúng ý khung ghi nhớ SGK tr. 138). Giải thích: lệnh GÁN t = … trong hàm tạo ra biến cục bộ mới, không làm thay đổi t bên ngoài; còn đọc giá trị thì được (Ví dụ 2)."
     },
 
     /* ===== 11. Ví dụ 2 ===== */
@@ -471,7 +471,7 @@ window.BAI_GIANG = {
         ["Why does Nhap_Dulieu have no parameters?", "Vì sao Nhap_Dulieu không có tham số?", "It reads its data from the keyboard (nó tự nhập dữ liệu từ bàn phím)."]
       ],
       tu: [["integer", "/ˈɪntɪdʒə(r)/", "số nguyên"], ["input data", "/ˈɪnpʊt ˈdeɪtə/", "dữ liệu vào"]],
-      meo: "Dòng s=input(“…“) trên slide dùng dấu nháy cong – gõ vào Python phải dùng nháy thẳng \"…\"."
+      meo: "Đã sửa trên trang web: dòng s=input(“…“) dùng dấu nháy cong → nháy thẳng \"…\". (Các dòng “5 4 -3 …” và “5” “4” … chỉ là hình minh họa dữ liệu, giữ nguyên.)"
     },
 
     /* ===== 20. getB ===== */
@@ -507,7 +507,7 @@ window.BAI_GIANG = {
         ["Is B in the main program the same variable as B inside getB?", "B trong chương trình chính có phải cùng biến với B trong getB không?", "No – same name, different variables; the value is passed by return (khác biến, giá trị đưa ra nhờ return)."]
       ],
       tu: [["in order", "/ɪn ˈɔːdə(r)/", "lần lượt"]],
-      meo: "Các lệnh print(“…“, A) trên slide dùng dấu nháy cong – cần nháy thẳng khi gõ. Vì chuỗi có dấu cách cuối “Danh sách A: ” và print tự thêm dấu cách, Python sẽ in hai dấu cách “Danh sách A:  [5, …]” (khác chút so với dòng kết quả trên slide; SGK viết \"Danh sách A:\" không có dấu cách cuối)."
+      meo: "Đã sửa trên trang web: ba lệnh print(“…“, A/B/C) dùng dấu nháy cong → nháy thẳng. Lưu ý: vì chuỗi có dấu cách cuối “Danh sách A: ” và print tự thêm dấu cách, Python sẽ in hai dấu cách “Danh sách A:  [5, …]” (khác chút so với dòng kết quả trên slide; SGK viết \"Danh sách A:\" không có dấu cách cuối)."
     },
 
     /* ===== 23. Video NV3 ===== */
@@ -554,7 +554,7 @@ window.BAI_GIANG = {
         ["What happens if sList has an empty string \"\"?", "Nếu sList có xâu rỗng \"\" thì sao?", "IndexError – an empty string has no x[0] (xâu rỗng không có kí tự đầu)."]
       ],
       tu: [["first character", "/fɜːst ˈkærəktə(r)/", "kí tự đầu tiên"], ["index", "/ˈɪndeks/", "chỉ số"]],
-      meo: "Các xâu trên slide dùng nháy cong (“Xuân”) – chỉ là bảng lần theo, nhưng khi gõ mã phải dùng nháy thẳng."
+      meo: "Đã sửa trên trang web: các xâu dùng nháy cong (“Xuân”, “X”…) ở dòng sList=[…] và bảng lần theo → nháy thẳng \"Xuân\", để học sinh chép đúng mã."
     },
 
     /* ===== 25. Video LT1 ===== */
@@ -619,7 +619,7 @@ window.BAI_GIANG = {
         ["What are the GCD and LCM of 12 and 18?", "ƯCLN và BCNN của 12 và 18?", "6 and 36."]
       ],
       tu: [["least common multiple (LCM)", "/liːst ˈkɒmən ˈmʌltɪpl/", "bội chung nhỏ nhất"], ["formula", "/ˈfɔːmjələ/", "công thức"]],
-      meo: "Dòng cuối slide ghi “p//m=24/2=12”: nên ghi 24//2 cho thống nhất với phép chia nguyên //. Thuật toán trừ liên tiếp lặp vô hạn nếu m hoặc n bằng 0 – cần m, n nguyên dương."
+      meo: "Đã sửa trên trang web: dòng cuối “p//m=24/2=12” → “p//m=24//2=12” (thống nhất với phép chia nguyên //; 24/2 trong Python cho 12.0). Thuật toán trừ liên tiếp lặp vô hạn nếu m hoặc n bằng 0 – cần m, n nguyên dương."
     },
 
     /* ===== 29. Video VD1 ===== */
@@ -657,7 +657,7 @@ window.BAI_GIANG = {
         ["Why do we write thang[month-1]?", "Vì sao viết thang[month-1]?", "List indexes start at 0, so month 1 is thang[0] (chỉ số bắt đầu từ 0)."]
       ],
       tu: [["date", "/deɪt/", "ngày tháng"], ["February", "/ˈfebruəri/", "tháng Hai"]],
-      meo: "Mã slide đúng (có hàm nam_nhuan ở slide 30). Góp ý nhỏ: các dấu nháy cong trong input/print phải đổi thành nháy thẳng khi gõ; hàm không kiểm tra năm ≤ 0 (SGK không yêu cầu)."
+      meo: "Mã slide đúng (có hàm nam_nhuan ở slide 30). Đã sửa trên trang web: các dấu nháy cong trong input/print → nháy thẳng. Góp ý nhỏ: hàm không kiểm tra năm ≤ 0 (SGK không yêu cầu)."
     },
 
     /* ===== 32. Video VD2 ===== */

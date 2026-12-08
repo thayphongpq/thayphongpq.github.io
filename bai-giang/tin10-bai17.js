@@ -21,9 +21,10 @@ window.BAI_GIANG = {
     "TỪ KHÓA 3": "KEYWORDS 3",
     "Tại sao phải cần đến biến trong lập trình?": "Why do we need variables in programming?",
     "Hãy nhập số báo danh:": "Enter your candidate number:",
-    "KẾT QUẢ THI TỐT NGHIỆP THPH": "HIGH SCHOOL GRADUATION EXAM RESULTS",
+    "KẾT QUẢ THI TỐT NGHIỆP THPT": "HIGH SCHOOL GRADUATION EXAM RESULTS",
     "SBD": "Candidate No.",
     "Họ tên": "Full name",
+    "Nguyễn Văn An": "Nguyễn Văn An",
     "Điểm": "Score",
     "Biến và giá trị của biến": "Variables and their values",
     "Vùng nhớ (ô nhớ)": "Memory location (memory cell)",
@@ -37,13 +38,13 @@ window.BAI_GIANG = {
     "Gán giá trị cho biến": "Assigning a value to a variable",
     "Lệnh gán:": "Assignment statement:",
     "<biến> = <giá trị>": "<variable> = <value>",
-    "Y=“Xin chào”": "Y=“Xin chào” (Hello)",
+    "Y=\"Xin chào\"": "Y=\"Xin chào\" (Hello)",
     "Xin chào": "Xin chào (Hello)",
     "Ví dụ tạo biến và giá trị của biến": "Example: creating variables and giving them values",
     "Tạo biến x": "Create the variable x",
     "Gán giá trị 5 cho biến x": "Assign the value 5 to x",
     "Tạo kiểu dữ liệu của biến x là kiểu int": "The data type of x becomes int",
-    "y=“Tin Học 10”": "y=“Tin Học 10” (Informatics 10)",
+    "y=\"Tin Học 10\"": "y=\"Tin Học 10\" (Informatics 10)",
     "Tạo biến y": "Create the variable y",
     "Gán giá trị “Tin Học 10” cho biến y": "Assign the value “Tin Học 10” to y",
     "Tạo kiểu dữ liệu của biến y là kiểu str": "The data type of y becomes str",
@@ -54,7 +55,7 @@ window.BAI_GIANG = {
     "Gán nhiều giá trị đồng thời cho nhiều biến:": "Assign several values to several variables at once:",
     "Tăng giá trị của biến:": "Increase the value of a variable:",
     "Tên biến": "Variable names",
-    "Qui tắt đặt tên biến": "Rules for naming variables",
+    "Quy tắc đặt tên biến":"Rules for naming variables",
     "Tên biến gồm:": "A variable name may contain:",
     "- Chữ cái tiếng Anh": "- English letters",
     "- Chữ số từ 0 đến 9": "- Digits from 0 to 9",
@@ -75,8 +76,8 @@ window.BAI_GIANG = {
     "Phép toán với dữ liệu kiểu xâu kí tự": "Operations on strings",
     "Phép nối xâu (+)": "String concatenation (+)",
     "Phép lặp (*)": "String repetition (*)",
-    "Đúng. (12 – 10 // 2) ** 2 – 1 = (12 - 5) **2 - 1 = 49 -1 = 48": "Correct. (12 – 10 // 2) ** 2 – 1 = (12 - 5) **2 - 1 = 49 -1 = 48",
-    "Sai. (13 + 45 ** 2)(30 // 12 – 5 / 2): Bị lỗi do thiếu phép toán giữa hai cặp dấu ngoặc đơn.": "Wrong. (13 + 45 ** 2)(30 // 12 – 5 / 2): error, because an operator is missing between the two pairs of brackets.",
+    "Đúng. (12 - 10 // 2) ** 2 - 1 = (12 - 5) **2 - 1 = 49 -1 = 48": "Correct. (12 - 10 // 2) ** 2 - 1 = (12 - 5) **2 - 1 = 49 -1 = 48",
+    "Sai. (13 + 45 ** 2)(30 // 12 - 5 / 2): Bị lỗi do thiếu phép toán giữa hai cặp dấu ngoặc đơn.": "Wrong. (13 + 45 ** 2)(30 // 12 - 5 / 2): error, because an operator is missing between the two pairs of brackets.",
     "Từ khóa là gì?": "What is a keyword?",
     "Một số từ khóa trong ngôn ngữ lập trình Python:": "Some keywords in the Python programming language:",
     "Tên biến hợp lệ: a, c, e": "Valid variable names: a, c, e",
@@ -212,7 +213,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Look at the screen, please.", "Các em nhìn lên màn hình."]],
       tu: [["candidate number", "/ˈkændɪdət ˈnʌmbə(r)/", "số báo danh"], ["score", "/skɔː(r)/", "điểm"], ["memory", "/ˈmeməri/", "bộ nhớ"]],
-      meo: "Tiêu đề bảng trên slide ghi “THPH”, nên sửa thành “THPT”."
+      meo: "Đã sửa trên trang web: tiêu đề bảng “THPH” → “THPT”."
     },
 
     /* ===== 5. Biến và giá trị của biến ===== */
@@ -238,14 +239,14 @@ window.BAI_GIANG = {
       giang: [
         ["How do we put a value into a variable? We use an assignment statement.", "Làm sao đưa giá trị vào biến? Ta dùng lệnh gán."],
         ["The syntax is: variable, equals sign, value. The value on the right goes into the variable on the left.", "Cú pháp: biến, dấu bằng, giá trị. Giá trị bên phải được đưa vào biến bên trái."],
-        ["X equals 15 puts 15 into X. Y equals “Xin chào” puts a string into Y.", "X = 15 đưa số 15 vào X. Y = “Xin chào” đưa một xâu kí tự vào Y."]
+        ["X equals 15 puts 15 into X. Y equals \"Xin chào\" puts a string into Y.", "X = 15 đưa số 15 vào X. Y = \"Xin chào\" đưa một xâu kí tự vào Y."]
       ],
       hoiGV: [
         ["In X = 15, which is the variable and which is the value?", "Trong X = 15, đâu là biến, đâu là giá trị?", "X is the variable; 15 is the value."],
         ["What is the data type of the value in Y?", "Giá trị trong Y có kiểu dữ liệu gì?", "A string – str (xâu kí tự)."]
       ],
       tu: [["assign", "/əˈsaɪn/", "gán"], ["equals sign", "/ˈiːkwəlz saɪn/", "dấu bằng"]],
-      meo: "Nhấn mạnh: dấu “=” trong Python là phép gán, không phải “bằng nhau” như trong Toán. Slide dùng nháy cong “ ”; khi gõ trong Python phải dùng nháy thẳng \" \" hoặc ' ', nếu không sẽ báo lỗi."
+      meo: "Nhấn mạnh: dấu “=” trong Python là phép gán, không phải “bằng nhau” như trong Toán. Đã sửa trên trang web: Y=“Xin chào” (nháy cong) → Y=\"Xin chào\" (nháy thẳng); gõ nháy cong vào Python sẽ báo lỗi."
     },
 
     /* ===== 7. Ví dụ tạo biến (video) ===== */
@@ -254,7 +255,7 @@ window.BAI_GIANG = {
       giang: [
         ["Watch the video. We type x = 5 in Python IDLE.", "Các em xem video: ta gõ x = 5 trong Python IDLE."],
         ["This command creates the variable x, assigns 5 to it, and x gets the type int.", "Lệnh này tạo biến x, gán giá trị 5 cho x, và x có kiểu int."],
-        ["Then y = “Tin học 10” creates y, and y gets the type str. We type x or y and press Enter to see their values.", "Sau đó y = “Tin học 10” tạo biến y, y có kiểu str. Gõ x hoặc y rồi Enter để xem giá trị."]
+        ["Then y = \"Tin học 10\" creates y, and y gets the type str. We type x or y and press Enter to see their values.", "Sau đó y = \"Tin học 10\" tạo biến y, y có kiểu str. Gõ x hoặc y rồi Enter để xem giá trị."]
       ],
       hoiGV: [
         ["Do we need to declare the type of x before we assign it?", "Có cần khai báo kiểu của x trước khi gán không?", "No. Python sets the type when we assign the value (không, kiểu được xác định khi gán)."],
@@ -262,7 +263,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Watch the video carefully.", "Các em xem kĩ video."], ["Click the play button.", "Bấm nút phát."]],
       tu: [["create", "/kriˈeɪt/", "tạo"], ["declare", "/dɪˈkleə(r)/", "khai báo"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo. SGK tr. 92: tránh phép toán giữa các biến khác kiểu (z = x + y báo lỗi). Slide ghi “Tin Học 10” (SGK: “Tin học 10”) – không ảnh hưởng."
+      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo. SGK tr. 92: tránh phép toán giữa các biến khác kiểu (z = x + y báo lỗi). Đã sửa trên trang web: y=“Tin Học 10” (nháy cong) → y=\"Tin Học 10\" (nháy thẳng). Slide ghi “Tin Học 10” (SGK: “Tin học 10”) – không ảnh hưởng."
     },
 
     /* ===== 8. Các kiểu gán (video) ===== */
@@ -322,7 +323,7 @@ window.BAI_GIANG = {
         ["Can we use Vietnamese letters like “điểm”?", "Có dùng chữ tiếng Việt như “điểm” được không?", "No, by the textbook rule we only use English letters (chỉ dùng chữ cái tiếng Anh)."]
       ],
       tu: [["underscore", "/ˌʌndəˈskɔː(r)/", "dấu gạch dưới"], ["digit", "/ˈdɪdʒɪt/", "chữ số"], ["case-sensitive", "/ˈkeɪs ˌsensətɪv/", "phân biệt chữ hoa, chữ thường"], ["valid", "/ˈvælɪd/", "hợp lệ"]],
-      meo: "Slide ghi “Qui tắt đặt tên biến” – lỗi chính tả, nên sửa thành “Quy tắc đặt tên biến”. Có thể bổ sung ý: không đặt tên trùng từ khóa (phần 3)."
+      meo: "Đã sửa trên trang web: “Qui tắt đặt tên biến” → “Quy tắc đặt tên biến” (lỗi chính tả). Góp ý thêm: có thể bổ sung ý không đặt tên trùng từ khóa (phần 3)."
     },
 
     /* ===== 10. Trả lời câu hỏi phần 1 ===== */
@@ -340,7 +341,7 @@ window.BAI_GIANG = {
         ["Why is b equal to -1, not 2?", "Vì sao b bằng −1 chứ không phải 2?", "Both values on the right are calculated first, using the old a = 2 and b = 3: b = 2 − 3 = −1."]
       ],
       tu: [["invalid", "/ɪnˈvælɪd/", "không hợp lệ"], ["space", "/speɪs/", "dấu cách"], ["remainder", "/rɪˈmeɪndə(r)/", "số dư"]],
-      meo: "Câu 2 trong ảnh SGK là x = x//2 + y%2 → x = 6 (đáp án slide đúng). Lưu ý: trang tóm tắt tin-hoc/tin10-bai17.html và ghi chú SGK đang ghi x = x/2 + y (x = 104.0) – khác ảnh SGK trên slide, cần thầy kiểm lại sách."
+      meo: "Đã sửa trên trang web: câu 3 “b = 2 – 3” (gạch dài) → “b = 2 - 3” (dấu trừ). Câu 2 trong ảnh SGK là x = x//2 + y%2 → x = 6 (đáp án slide đúng). Lưu ý: trang tóm tắt tin-hoc/tin10-bai17.html và ghi chú SGK đang ghi x = x/2 + y (x = 104.0) – khác ảnh SGK trên slide, cần thầy kiểm lại sách."
     },
 
     /* ---- Thêm: kiểm tra nhanh 1 ---- */
@@ -454,7 +455,7 @@ window.BAI_GIANG = {
         ["Why is \"10\" + \"0\" * 5 equal to '1000000'?", "Vì sao \"10\" + \"0\" * 5 cho '1000000'?", "\"0\" * 5 = '00000' is done first, then joined to \"10\"."]
       ],
       tu: [["correct", "/kəˈrekt/", "đúng"], ["wrong", "/rɒŋ/", "sai"], ["operator", "/ˈɒpəreɪtə(r)/", "phép toán (toán tử)"]],
-      meo: "Lệnh (13 + 45**2)(30//12 - 5/2) trong Python báo TypeError ('int' object is not callable), không phải SyntaxError. Câu 2a: \"\"*20 là xâu rỗng nên kết quả '010'; nếu sách in \" \"*20 (có dấu cách) thì kết quả là 20 dấu cách rồi 010 – ảnh scan khó phân biệt."
+      meo: "Đã sửa trên trang web: dấu gạch dài “–” dùng làm dấu trừ trong các biểu thức → “-”; ‘010’, ‘1000000’ (nháy cong) → '010', '1000000' (nháy thẳng). Lưu ý: lệnh (13 + 45**2)(30//12 - 5/2) trong Python báo TypeError ('int' object is not callable), không phải SyntaxError. Câu 2a: \"\"*20 là xâu rỗng nên kết quả '010'; nếu sách in \" \"*20 (có dấu cách) thì kết quả là 20 dấu cách rồi 010 – ảnh scan khó phân biệt."
     },
 
     /* ===== 16. Kiểm tra bằng Python (video) ===== */

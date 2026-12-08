@@ -54,7 +54,7 @@ window.BAI_GIANG = {
     "Nếu a chia hết cho 2 thì in ra màn hình “a là số chẵn”": "If a is divisible by 2, display “a is an even number”",
     "Nếu a chia hết cho 2 thì in ra màn hình “a là số chẵn”, ngược lại in ra màn hình “a là số lẻ”": "If a is divisible by 2, display “a is an even number”; otherwise, display “a is an odd number”",
     "Câu lệnh điều kiện của Python": "Conditional statements in Python",
-    "If <điều kiện>:": "if <condition>:",
+    "if <điều kiện>:": "if <condition>:",
     "<khối lệnh>": "<block of code>",
     "<khối lệnh 1>": "<block 1>",
     "<khối lệnh 2>": "<block 2>",
@@ -73,7 +73,6 @@ window.BAI_GIANG = {
     "0 – 50kwh: 1.678đ": "0 – 50 kWh: 1,678 VND",
     "51 – 100kwh: 1.734đ": "51 – 100 kWh: 1,734 VND",
     ">100kwh: 2.014đ": "Over 100 kWh: 2,014 VND",
-    ">101kwh: 2.014đ": "Over 100 kWh (from 101 kWh): 2,014 VND",
     "Viết chương trình nhập số điện tiêu thụ trong tháng của gia đình em và tính số tiền điện phải trả.": "Write a program to input your family's electricity use for the month and calculate the bill.",
     "LUYỆN TẬP": "EXERCISES",
     "a) 100 chia cho m dư 0 và n chia cho 5 dư khác 0:": "a) 100 divided by m leaves remainder 0, and n divided by 5 leaves a remainder other than 0:",
@@ -398,7 +397,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the two forms into your notebook.", "Các em chép hai dạng vào vở."]],
       tu: [["colon", "/ˈkəʊlən/", "dấu hai chấm"], ["indent", "/ɪnˈdent/", "viết lùi vào"], ["else", "/els/", "ngược lại"]],
-      meo: "Trên slide 13, 14, 19, 20 từ khóa viết “If” (hoa chữ I). Python phân biệt chữ hoa/thường: phải viết “if”, gõ “If n > 0:” sẽ báo SyntaxError. Bản tiếng Anh đã ghi “if”; thầy/cô nên nhắc học sinh và có thể sửa slide sau."
+      meo: "Đã sửa trên trang web: từ khóa “If” (hoa chữ I) trên slide 13, 14, 19 → “if”. Python phân biệt chữ hoa/thường: gõ “If n > 0:” sẽ báo SyntaxError – nên nhắc học sinh."
     },
 
     /* ===== 14. Cú pháp if (video) ===== */
@@ -546,7 +545,7 @@ window.BAI_GIANG = {
         ["What does round(t) do?", "round(t) làm gì?", "It rounds t to the nearest whole number (làm tròn số)."]
       ],
       tu: [["electricity bill", "/ɪˌlekˈtrɪsəti bɪl/", "hóa đơn tiền điện"], ["kilowatt-hour (kWh)", "/ˈkɪləwɒt ˈaʊə(r)/", "ki-lô-oát giờ (số điện)"], ["tier", "/tɪə(r)/", "bậc (giá)"], ["round", "/raʊnd/", "làm tròn"]],
-      meo: "Trên slide giá ghi theo đồng (1.678đ), còn chương trình SGK nhân với 1.678 nên kết quả có đơn vị nghìn đồng (dòng in ra ghi “nghìn đồng”) – nên nói rõ để học sinh không nhầm. Từ khóa “If” trên slide viết hoa, trong Python phải là “if”. “Lũy kế” = giá tăng theo bậc: mỗi bậc chỉ tính phần số điện nằm trong bậc đó."
+      meo: "Trên slide giá ghi theo đồng (1.678đ), còn chương trình SGK nhân với 1.678 nên kết quả có đơn vị nghìn đồng (dòng in ra ghi “nghìn đồng”) – nên nói rõ để học sinh không nhầm. Đã sửa trên trang web: từ khóa “If” viết hoa trên slide → “if” (Python phải viết thường). “Lũy kế” = giá tăng theo bậc: mỗi bậc chỉ tính phần số điện nằm trong bậc đó."
     },
 
     /* ===== 20. Nhiệm vụ 2 (video) ===== */
@@ -563,7 +562,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Test your program with three different numbers.", "Chạy thử chương trình với ba số khác nhau."]],
       tu: [["nested", "/ˈnestɪd/", "lồng nhau"], ["test", "/test/", "chạy thử, kiểm thử"]],
-      meo: "Slide 20 ghi “>101kwh: 2.014đ”, khác slide 19 (“>100kwh”). Theo SGK, bậc 3 là “từ 101 trở lên”, tức > 100 kWh (đúng như điều kiện k > 100 trong chương trình); ghi “>101” thì bỏ sót mức 101 kWh. Bản tiếng Anh đã ghi đúng “Over 100 kWh”; thầy/cô nên sửa slide thành “>100kwh” (hoặc “≥ 101kwh”)."
+      meo: "Đã sửa trên trang web: “>101kwh: 2.014đ” → “>100kwh: 2.014đ” cho khớp slide 19 và SGK (bậc 3 là từ 101 kWh trở lên, tức > 100 kWh, đúng như điều kiện k > 100 trong chương trình; ghi “>101” thì bỏ sót mức 101 kWh)."
     },
 
     /* ---- Thêm: tiền điện chạy ngay ---- */
@@ -597,7 +596,7 @@ window.BAI_GIANG = {
         ["Why do we use > in a) but >= in c)?", "Vì sao câu a dùng > còn câu c dùng >=?", "(0; 10) is an open interval – 0 and 10 are not included; [0; 1] is a closed segment – the ends are included."]
       ],
       tu: [["interval", "/ˈɪntəvl/", "khoảng"], ["segment", "/ˈseɡmənt/", "đoạn"], ["outside", "/ˌaʊtˈsaɪd/", "nằm ngoài"]],
-      meo: "LỖI TRÊN SLIDE: đáp án câu b ghi “y < 1 and y > 2” – biểu thức này luôn False (không có số nào vừa < 1 vừa > 2). Đúng phải là “y < 1 or y > 2”. Lời giảng đã nói đáp án đúng; thầy/cô nên sửa slide (đổi and → or). Ô chạy thử sau slide 22 có minh họa."
+      meo: "Đã sửa trên trang web: đáp án câu b “y < 1 and y > 2” → “y < 1 or y > 2” (biểu thức với and luôn False vì không có số nào vừa < 1 vừa > 2). Ô chạy thử sau slide 22 có minh họa vì sao phải dùng or."
     },
 
     /* ===== 22. Luyện tập 2 ===== */
