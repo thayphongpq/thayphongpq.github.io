@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thiết bị nào sau đây là thiết bị ra của máy tính?
+A. Bàn phím.
+*B. Máy chiếu.
+C. Máy đọc mã vạch.
+D. Camera số.
+Lời giải: Thiết bị ra chuyển thông tin từ máy tính ra ngoài như màn hình, máy in, máy chiếu. Bàn phím, máy đọc mã vạch, camera số là thiết bị vào.
+
+Câu 2. Theo SGK, hai thông số quan trọng nhất của chuột máy tính là
+A. màu sắc và khối lượng của chuột.
+B. số nút bấm và chiều dài dây cáp.
+C. kích thước và hình dáng của chuột.
+*D. phương thức kết nối và độ phân giải.
+Lời giải: Hai thông số quan trọng nhất của chuột là phương thức kết nối (có dây hoặc không dây) và độ phân giải, đo bằng dpi (dots per inch).
+
+Câu 3. Kích thước của màn hình máy tính được đo bằng
+*A. độ dài đường chéo màn hình, tính theo inch.
+B. chiều rộng của màn hình, tính theo xentimét.
+C. số điểm ảnh theo chiều ngang của màn hình.
+D. diện tích mặt kính của màn hình, tính theo mét vuông.
+Lời giải: Kích thước màn hình được đo bằng độ dài đường chéo màn hình, tính theo inch. Số điểm ảnh theo chiều ngang và chiều dọc là độ phân giải.
+
+Câu 4. Loại máy in nào dùng tia laser tạo ra sự thay đổi điện áp trên bề mặt một trống tĩnh điện, sau đó trống hút các hạt mực siêu nhỏ, áp vào mặt giấy và đốt nóng để tạo bản in?
+A. Máy in kim.
+B. Máy in phun.
+*C. Máy in laser.
+D. Máy in nhiệt.
+Lời giải: Máy in laser dùng tia laser để tạo ra sự thay đổi điện áp trên bề mặt trống tĩnh điện; trống hút các hạt mực siêu nhỏ rồi áp vào mặt giấy, đốt nóng để tạo thành bản in.
+
+Câu 5. Cổng kết nối nào không dùng tín hiệu số mà dùng tín hiệu tương tự để truyền hình ảnh tới màn hình hoặc máy chiếu?
+A. Cổng HDMI.
+B. Cổng USB.
+*C. Cổng VGA.
+D. Cổng mạng.
+Lời giải: Cổng VGA không dùng tín hiệu số mà dùng tín hiệu tương tự để truyền hình ảnh tới màn hình hoặc máy chiếu, không truyền âm thanh.
+
+Câu 6. USB là viết tắt của cụm từ nào?
+A. Universal System Board.
+*B. Universal Serial Bus.
+C. United Serial Base.
+D. Unique Storage Bus.
+Lời giải: USB là viết tắt của Universal Serial Bus. Đặc điểm chung của phương thức truyền dữ liệu USB là truyền tuần tự, đa năng.
+
+Câu 7. Bluetooth là phương thức kết nối không dây trong khoảng cách gần, cụ thể là
+A. dưới 1 m.
+B. dưới 100 m.
+C. dưới 1 km.
+*D. dưới 10 m.
+Lời giải: Bluetooth là phương thức kết nối không dây trong khoảng cách gần (dưới 10 m) để truyền tệp, thu phát âm thanh hay video hoặc điều khiển thiết bị.
+
+Câu 8. Khi cắm cáp USB nối máy ảnh số với máy tính, máy ảnh hiện thông báo “USB Mode, Mass Storage”. Thông báo này có ý nghĩa gì?
+*A. Bộ nhớ của máy ảnh được chia sẻ qua cổng USB.
+B. Máy ảnh đang được sạc pin qua cổng USB.
+C. Máy ảnh đang tải phần mềm mới từ Internet.
+D. Máy ảnh đã bị khoá, không truy cập được.
+Lời giải: Thông báo “USB Mode, Mass Storage” có ý nghĩa bộ nhớ được chia sẻ qua cổng USB; khi đó có thể truy cập thẻ nhớ của máy ảnh như một bộ nhớ ngoài.
+
+Câu 9. Bàn cảm ứng (trackpad) và bi lăn (trackball) thuộc nhóm thiết bị nào?
+A. Thiết bị ra dùng để hiển thị hình ảnh.
+*B. Thiết bị chỉ định đối tượng làm việc trên màn hình (pointing device).
+C. Thiết bị lưu trữ dữ liệu lâu dài.
+D. Thiết bị kết nối mạng không dây.
+Lời giải: Trong các thiết bị chỉ định đối tượng làm việc trên màn hình (pointing device) có loại luôn gắn với máy tính như bàn cảm ứng (trackpad), bi lăn (trackball), có loại kết nối từ bên ngoài như chuột.
+
+Câu 10. Tần số quét của màn hình là
+A. số điểm ảnh theo chiều ngang của màn hình.
+B. thời gian cần thiết để đổi màu một điểm ảnh.
+*C. số lần hiển thị lại hình ảnh trong một giây.
+D. số màu mà màn hình thể hiện được.
+Lời giải: Hình ảnh trên màn hình được tạo lại liên tục; tần số quét là số lần hiển thị lại hình ảnh trong một giây, thường là 50 Hz, 60 Hz, 75 Hz hay 100 Hz.
+
+Câu 11. Thiết bị nào sau đây có thể được coi vừa là thiết bị vào, vừa là thiết bị ra?
+A. Máy in.
+B. Máy quét ảnh.
+C. Loa.
+*D. Bộ nhớ ngoài kết nối theo cổng USB.
+Lời giải: Một số thiết bị có khả năng trao đổi thông tin hai chiều với máy tính có thể được coi vừa là thiết bị vào, vừa là thiết bị ra, ví dụ các bộ nhớ ngoài kết nối theo cổng USB.
+
+Câu 12. Một số loại máy in, trước lần sử dụng đầu tiên với máy tính, đòi hỏi phải
+*A. cài đặt trình điều khiển (driver) do hãng sản xuất máy in cung cấp.
+B. cài đặt lại toàn bộ hệ điều hành của máy tính.
+C. thay toàn bộ hộp mực bằng mực của hãng khác.
+D. tắt hẳn kết nối Internet của máy tính.
+Lời giải: Một số loại máy in khi kết nối với máy tính, trước lần sử dụng đầu tiên đòi hỏi phải cài đặt trình điều khiển (driver) do hãng sản xuất máy in cung cấp.
+
+Câu 13. Cơ chế nào giúp việc kết nối máy tính với các thiết bị số ngày nay dễ dàng hơn, trong nhiều trường hợp chỉ cần cắm cáp là sử dụng được thiết bị ngay?
+*A. Plug & play.
+B. Pairing.
+C. Mass Storage.
+D. Full HD.
+Lời giải: Nhờ cơ chế plug & play nên việc kết nối máy tính với các thiết bị số dễ dàng hơn nhiều; trong nhiều trường hợp chỉ cần cắm cáp là dùng được ngay, ví dụ chuột hay bộ nhớ ngoài.
+
+Câu 14. Theo SGK, để mở cửa sổ tuỳ chỉnh chuột trên Windows 10, sau khi mở tiện ích Settings, em chọn nhóm chức năng nào rồi chọn Mouse?
+A. Accounts.
+*B. Devices.
+C. Personalization.
+D. Update & Security.
+Lời giải: Để tuỳ chỉnh chế độ làm việc của chuột, mở tiện ích Settings, chọn nhóm chức năng Devices, sau đó chọn Mouse.
+
+Câu 15. Trong cửa sổ tuỳ chỉnh chuột (Mouse), người thuận tay trái muốn chọn nút ưu tiên là nút phải (Right) thì thay đổi ở mục nào?
+A. Cursor speed.
+B. Roll the mouse wheel to scroll.
+*C. Select your primary button.
+D. Choose how many lines to scroll each time.
+Lời giải: Chọn lại nút ưu tiên là phải (Right) thay vì trái (Left) dưới vị trí Select your primary button cho người thuận tay trái. Cursor speed dùng để chỉnh tốc độ chuột.
+
+Câu 16. Màn hình loại màu 24 bit có thể thể hiện được khoảng bao nhiêu sắc màu khác nhau?
+A. 24 màu.
+B. 256 màu.
+C. 65 nghìn màu.
+*D. 16,7 triệu màu.
+Lời giải: Loại màn hình màu 24 bit có thể thể hiện được khoảng 16,7 triệu sắc màu khác nhau (2 mũ 24 = 16 777 216); loại đơn sắc chỉ có hai màu.
+
+Câu 17. Vì sao màn hình có tần số quét cao giúp ảnh không bị giật, đỡ mỏi mắt?
+A. Vì màn hình có tần số quét cao luôn có kích thước lớn hơn.
+*B. Vì thời gian tái hiện hình ảnh ngắn hơn thời gian lưu ảnh trên võng mạc.
+C. Vì màn hình có tần số quét cao chỉ hiển thị hai màu.
+D. Vì màn hình có tần số quét cao không cần dùng điện.
+Lời giải: Khi tần số quét cao, thời gian tái hiện hình ảnh ngắn hơn thời gian lưu ảnh trên võng mạc, ảnh sẽ không bị giật, đỡ mỏi mắt.
+
+Câu 18. Vì sao máy in kim còn được gọi là máy in ma trận (matrix printer) hay máy in điểm (dot printer)?
+A. Vì máy in kim chỉ in được các dấu chấm câu.
+B. Vì máy in kim in bằng cách phun các điểm mực màu nước.
+*C. Vì chữ hay hình vẽ được tạo thành từ một lưới các điểm.
+D. Vì máy in kim chỉ in được bảng tính có nhiều ô.
+Lời giải: Máy in kim dùng một hàng kim gõ vào băng mực để lại vết trên giấy; các chữ hay hình vẽ được tạo thành từ một lưới các điểm nên còn gọi là máy in ma trận hay máy in điểm.
+
+Câu 19. Một cửa hàng quảng cáo cần in ảnh màu và phông bạt quảng cáo với kích thước đa dạng, chi phí thấp. Loại máy in nào thích hợp nhất?
+A. Máy in kim.
+B. Máy in nhiệt.
+C. Máy in laser khổ A4.
+*D. Máy in phun.
+Lời giải: Máy in phun phun các hạt mực màu nước siêu nhỏ để tạo ảnh, thích hợp để in ảnh màu, phông bạt quảng cáo với kích thước đa dạng và chi phí thấp.
+
+Câu 20. Thầy giáo muốn nối máy tính xách tay với máy chiếu để chiếu một video có cả hình và tiếng, chỉ dùng một sợi cáp. Nên chọn cách nối nào?
+*A. Cáp HDMI, vì truyền được đồng thời cả âm thanh và hình ảnh.
+B. Cáp VGA, vì truyền được đồng thời cả âm thanh và hình ảnh.
+C. Cáp mạng, vì mọi máy chiếu đều chỉ nhận video qua cổng mạng.
+D. Cáp PS/2, vì đây là cổng dành riêng cho máy chiếu.
+Lời giải: Cổng HDMI truyền tín hiệu số, truyền đồng thời cả âm thanh và hình ảnh với băng thông lớn nên truyền được video độ phân giải cao. Cổng VGA không truyền âm thanh; PS/2 là cổng cũ cho bàn phím, chuột.
+
+Câu 21. Bạn Mai chỉnh sửa ảnh, cần di chuyển con trỏ rất nhỏ nhưng con trỏ chạy quá nhanh, khó làm việc. Mai nên làm gì?
+A. Chọn lại nút ưu tiên của chuột là nút phải (Right).
+B. Thay chuột có dây đang dùng bằng một chuột không dây.
+*C. Kéo con trượt trên thanh Cursor speed sang trái.
+D. Tăng tần số quét của màn hình lên 100 Hz.
+Lời giải: Khi chỉnh sửa ảnh cần những di chuyển rất nhỏ nên khó làm việc nếu tốc độ chuột quá cao. Để giảm tốc độ chuột, kéo con trượt trên thanh Cursor speed sang trái.
+
+Câu 22. Một con chuột có độ phân giải 1600 dpi. Biết 1 inch = 2,54 cm. Khi chuột dịch chuyển được 2,54 cm, chuột xác định được bao nhiêu điểm riêng rẽ?
+*A. 1600 điểm.
+B. 800 điểm.
+C. 3200 điểm.
+D. 4064 điểm.
+Lời giải: dpi (dots per inch) là số điểm riêng rẽ chuột xác định được khi dịch chuyển một inch; 2,54 cm đúng bằng 1 inch nên khi dịch chuyển 2,54 cm chuột xác định được 1600 điểm.
+
+Câu 23. Bạn Nam muốn lấy ảnh từ máy ảnh số về máy tính bằng cáp USB. Cách làm nào sau đây đúng?
+A. Cắm cáp, mở trình duyệt web rồi tải ảnh từ trang web của hãng máy ảnh.
+B. Cắm cáp, cài lại hệ điều hành rồi mới mở được ảnh.
+C. Cắm cáp, ghép đôi bằng mã xác thực rồi mới thấy ảnh.
+*D. Cắm cáp, mở File Explorer, vào thư mục DCIM rồi sao chép ảnh.
+Lời giải: Khi nối qua cáp USB, thẻ nhớ của máy ảnh được truy cập như một bộ nhớ ngoài; dùng File Explorer mở thư mục DCIM (nơi chứa các tệp ảnh) để xem, xoá, sao chép ảnh.
+
+Câu 24. Bạn Hùng đã ghép đôi chiếc tai nghe bluetooth với điện thoại từ tuần trước. Hôm nay muốn dùng lại, Hùng cần làm gì?
+A. Bắt buộc ghép đôi lại từ đầu và gõ một mã xác thực mới.
+*B. Bật bluetooth của tai nghe, chọn tên tai nghe rồi đợi kết nối.
+C. Nối tai nghe với điện thoại bằng một sợi cáp HDMI.
+D. Cài trình điều khiển máy in cho chiếc điện thoại.
+Lời giải: Nếu muốn kết nối với thiết bị đã được ghép đôi sẵn, chỉ cần bật bluetooth của thiết bị đó rồi chọn tên thiết bị và đợi thông báo kết nối thành công.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn An tìm hiểu để chọn mua máy in in tài liệu học tập ở nhà.
+a) Máy in laser được dùng phổ biến để in tài liệu. (Đ)
+b) Độ phân giải của máy in tính bằng dpi, là số điểm ảnh trên một inch theo cả hai chiều ngang/dọc. (Đ)
+c) Máy in kim có độ phân giải cao hơn nhiều so với máy in laser. (S)
+d) Tốc độ in thường được tính theo số trang in được trong một giờ. (S)
+Lời giải: a) Đúng theo SGK. b) Đúng theo SGK. c) Máy in laser hay in phun có thể đạt từ 300 dpi đến 600 dpi hoặc hơn, còn máy in kim hay in nhiệt có độ phân giải thấp hơn nhiều. d) Tốc độ in thường tính theo số trang in được trong một phút.
+
+Câu 2. Các cổng kết nối thuộc họ USB và cổng mạng trên máy tính.
+a) Đặc điểm chung của phương thức truyền dữ liệu USB là truyền tuần tự, đa năng. (Đ)
+b) USB đã thay thế và giúp loại bỏ cổng PS/2 trước đây dùng cho bàn phím và chuột. (Đ)
+c) Cổng Parallel trước đây được dùng chủ yếu cho máy chiếu. (S)
+d) Không có thiết bị nào kết nối được với máy tính qua mạng; cổng mạng chỉ để vào Internet. (S)
+Lời giải: a) Đúng theo SGK. b) USB đã thay thế các cổng COM, Parallel, PS/2. c) Cổng Parallel trước đây dùng cho máy in. d) Nhiều thiết bị có thể kết nối với máy tính qua mạng, ví dụ máy in kết nối qua mạng có dây hay không dây.
+
+Câu 3. Bạn Chi mua một chiếc loa bluetooth mới và muốn phát nhạc từ máy tính.
+a) Trước khi kết nối, máy tính cần ghép đôi (pairing) với loa để trao đổi tham số kết nối. (Đ)
+b) Trên máy tính, Chi chọn “+ Add Bluetooth or other device” để tìm thiết bị. (Đ)
+c) Bluetooth là phương thức kết nối có dây, phải cắm cáp vào cổng USB. (S)
+d) Nếu loa gửi một mã xác thực, Chi không cần gõ lại mã đó, việc ghép đôi luôn tự hoàn tất. (S)
+Lời giải: a) Đúng theo SGK. b) Để ghép đôi thiết bị mới, bật bluetooth rồi tìm thiết bị bằng cách chọn “+ Add Bluetooth or other device” (trên điện thoại chọn “Dò”). c) Bluetooth là phương thức kết nối không dây. d) Một số thiết bị bluetooth gửi mã xác thực, yêu cầu gõ lại mã đó rồi mới thực hiện ghép đôi.
+
+Câu 4. Tài liệu kĩ thuật của một màn hình ghi: 24 inch, Full HD 1920 × 1080, 75 Hz, thời gian phản hồi 1 ms.
+a) Thời gian phản hồi 1 ms là khoảng thời gian cần thiết để có thể đổi màu một điểm ảnh. (Đ)
+b) Màn hình này có tổng cộng 1920 × 1080 = 2 073 600 điểm ảnh. (Đ)
+c) Màn hình này có độ phân giải thấp hơn độ phân giải VGA 640 × 480. (S)
+d) Dù dùng công nghệ LCD hay LED, màn hình đều có một số thông số chung như kích thước, độ phân giải, tần số quét. (Đ)
+Lời giải: a) Đúng theo SGK; màn hình chất lượng tốt có thể có thời gian phản hồi 1 ms. b) 1920 × 1080 = 2 073 600. c) 1920 × 1080 có nhiều điểm ảnh hơn 640 × 480 nên độ phân giải cao hơn, ảnh nét hơn. d) Đúng theo SGK: dù dùng công nghệ gì, màn hình đều có một số thông số chung.

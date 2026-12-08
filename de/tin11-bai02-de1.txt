@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, tiện ích là
+A. phần cứng gắn thêm vào máy tính để tăng tốc độ xử lí.
+*B. những phần mềm công cụ hỗ trợ nhiều công việc khác nhau, nâng cao hiệu quả làm việc với máy tính.
+C. hệ điều hành thứ hai được cài song song với hệ điều hành chính.
+D. các tệp dữ liệu do người dùng tạo ra và lưu trong thư mục.
+Lời giải: Tiện ích là những phần mềm công cụ hỗ trợ nhiều công việc khác nhau như ứng dụng tính toán, chụp ảnh màn hình, gõ tiếng Việt hoặc các phần mềm nâng cao hiệu quả làm việc với máy tính như nén tệp, quét virus.
+
+Câu 2. Trên đĩa cứng, mỗi cung (sector) ghi được bao nhiêu byte dữ liệu?
+A. 8 byte.
+B. 256 byte.
+C. 1024 byte.
+*D. 512 byte.
+Lời giải: Mỗi đường ghi (track) gồm nhiều cung (sector), mỗi cung ghi 512 byte dữ liệu.
+
+Câu 3. Tiện ích tối ưu hoá (Optimize) trên Windows còn có tên là
+*A. hợp mảnh (Defragment).
+B. dọn rác (Recycle).
+C. nén tệp (Compress).
+D. sao lưu (Backup).
+Lời giải: Tiện ích tối ưu hoá (Optimize), còn có tên là hợp mảnh (Defragment), tổ chức lại tệp sao cho các liên cung của một tệp được ghi liên tục.
+
+Câu 4. Theo các bước sửa lỗi đĩa và hợp mảnh trong SGK, sau khi mở cửa sổ Properties của đĩa cứng, em chọn mục nào để tìm các nút kiểm tra lỗi đĩa và tối ưu hoá?
+A. General.
+B. Hardware.
+*C. Tools.
+D. Sharing.
+Lời giải: Bước 2 là trong cửa sổ Properties của đĩa cứng, chọn Tools; Bước 3 là chọn Check để kiểm tra và khắc phục lỗi đĩa, chọn Optimize để tối ưu hoá, hợp mảnh.
+
+Câu 5. Thanh trạng thái (Status bar) trên màn hình nền cho biết những thông tin nào?
+*A. Trạng thái làm việc của máy như kết nối mạng, dung lượng pin, mức loa, chế độ bàn phím.
+B. Danh sách tất cả các tệp và thư mục có trong ổ đĩa C.
+C. Nội dung văn bản đang soạn thảo trong cửa sổ ứng dụng.
+D. Danh sách các cung bị hỏng trên đĩa cứng.
+Lời giải: Thanh trạng thái hiển thị các biểu tượng cho biết trạng thái làm việc của máy tính như kết nối mạng, dung lượng pin, mức loa, chế độ bàn phím,...
+
+Câu 6. Theo SGK, việc đọc, ghi dữ liệu trên đĩa cứng được thực hiện theo đơn vị nào?
+A. Từng bit một.
+*B. Liên cung (cluster).
+C. Toàn bộ một đường ghi.
+D. Toàn bộ một mặt đĩa.
+Lời giải: Việc đọc, ghi được thực hiện theo đơn vị liên cung (cluster), thường gồm 8 cung.
+
+Câu 7. Theo SGK, tiện ích nào sau đây thường không có sẵn mà được cài đặt sau, rồi tích hợp như một dịch vụ trên hệ điều hành?
+A. Tiện ích kiểm tra đĩa cứng.
+B. Tiện ích kiểm tra kết nối mạng.
+C. Tiện ích quản lí tệp File Explorer của Windows.
+*D. Bộ gõ bàn phím Unikey.
+Lời giải: Có tiện ích được cài đặt cùng hệ điều hành (kiểm tra đĩa cứng, kiểm tra kết nối mạng; File Explorer là tiện ích của Windows), có tiện ích không có sẵn, được cài đặt sau và tích hợp như một dịch vụ trên hệ điều hành, ví dụ tiện ích nén dữ liệu zip hay bộ gõ bàn phím Unikey.
+
+Câu 8. Trong File Explorer, lệnh Rename dùng để
+A. xoá tệp hoặc thư mục đang chọn.
+B. sao chép tệp hoặc thư mục sang nơi khác.
+*C. đổi tên tệp hoặc thư mục đang chọn.
+D. tạo một thư mục mới.
+Lời giải: Rename là lệnh đổi tên. Xoá là Delete, sao chép là Copy (Copy to), tạo thư mục mới là New folder.
+
+Câu 9. Đường ghi (track) trên đĩa cứng là
+A. các tia chia mặt đĩa thành các hình quạt bằng nhau.
+B. một nhóm gồm 8 cung nằm liền nhau.
+*C. các đường tròn đồng tâm mà theo đó đầu từ đọc, ghi dữ liệu.
+D. vùng bị hỏng vật lí trên mặt đĩa.
+Lời giải: Dữ liệu được đọc, ghi bởi các đầu từ theo các đường tròn đồng tâm gọi là đường ghi (track); mỗi đường gồm nhiều cung (sector).
+
+Câu 10. Theo SGK, chức năng hợp mảnh chỉ có tác dụng đối với loại bộ nhớ nào?
+*A. Đĩa từ.
+B. Thẻ nhớ.
+C. Bộ nhớ RAM.
+D. Bộ nhớ ROM.
+Lời giải: Chức năng hợp mảnh chỉ có tác dụng đối với đĩa từ (đĩa cứng HDD), nơi đầu từ phải dịch chuyển cơ học giữa các đường ghi.
+
+Câu 11. Thao tác nào làm xuất hiện bảng chọn gồm các lệnh có thể thực hiện được với một đối tượng (tệp, thư mục, ổ đĩa)?
+A. Nháy đúp chuột vào đối tượng.
+B. Kéo thả đối tượng sang vị trí khác.
+C. Đưa con trỏ chuột ra ngoài cửa sổ.
+*D. Nháy nút phải chuột vào đối tượng.
+Lời giải: Nháy nút phải chuột vào một đối tượng để làm xuất hiện bảng chọn gồm các lệnh có thể thực hiện được với đối tượng đó.
+
+Câu 12. Trên Ubuntu, trong chương trình quản lí thư mục và tệp, lệnh nào dùng để xoá tệp (đưa vào thùng rác)?
+A. Compress...
+*B. Move to Trash
+C. Send to...
+D. Copy to...
+Lời giải: Move to Trash đưa tệp vào thùng rác (xoá). Compress... nén tệp, Send to... gửi tệp, Copy to... sao chép tệp sang nơi khác.
+
+Câu 13. Trên đĩa cứng, lỗi “chồng chéo” là tình trạng
+A. một số cung bị hỏng về vật lí, đọc ghi không được.
+*B. có vài tệp liên kết đến cùng một liên cung.
+C. hai tệp được đặt cùng một tên trong hai thư mục khác nhau.
+D. một tệp được ghi trên nhiều đường ghi khác nhau.
+Lời giải: Tình trạng chồng chéo xảy ra khi có vài tệp liên kết đến cùng một liên cung. Cung hỏng vật lí là bad sector; hai tệp trùng tên ở hai thư mục khác nhau không phải lỗi đĩa; tệp nằm trên nhiều đường ghi là tệp bị phân mảnh.
+
+Câu 14. Đoạn dữ liệu “mồ côi” trên đĩa cứng xuất hiện khi
+A. đĩa cứng đã đầy, không còn chỗ trống để ghi.
+B. tệp được nén lại bằng tiện ích zip.
+*C. một liên cung mất liên kết với tệp.
+D. người dùng tạo một tệp mới mà chưa đặt tên.
+Lời giải: Một liên cung mất liên kết với tệp tạo thành các đoạn dữ liệu “mồ côi”, có trên đĩa nhưng không được khai thác. Tiện ích kiểm tra đĩa (Check disk) khử lỗi này.
+
+Câu 15. Theo SGK, trên điện thoại Android, để xem các ứng dụng đã cài và xoá ứng dụng không cần thiết, em mở Cài đặt rồi chọn mục nào?
+*A. Quản lý ứng dụng.
+B. Tăng tốc game.
+C. Chia đôi màn hình.
+D. Tài khoản và đồng bộ.
+Lời giải: Truy cập tiện ích quản lí ứng dụng: chạm Cài đặt trên màn hình chính, rồi chọn Quản lý ứng dụng để xem các ứng dụng được tải và cài trên máy, xoá ứng dụng không cần thiết.
+
+Câu 16. Vì sao khi tệp bị phân mảnh thì thời gian đọc, ghi tệp tăng lên nhiều lần?
+A. Vì tệp bị phân mảnh luôn có dung lượng lớn gấp nhiều lần.
+B. Vì hệ điều hành phải giải nén tệp trước khi đọc.
+C. Vì các cung chứa tệp đều đã bị hỏng về vật lí.
+*D. Vì đầu từ phải dịch chuyển (một cách cơ học) từ đường ghi này sang đường ghi khác.
+Lời giải: Khi các phần của tệp nằm trên các đường ghi khác nhau, đầu từ phải dịch chuyển cơ học qua lại giữa các đường ghi nên thời gian đọc, ghi tăng lên nhiều lần.
+
+Câu 17. Theo SGK, tiện ích đồng hồ trên thiết bị di động có khả năng đếm thời gian chính xác đến
+A. 1 phút.
+B. 1 giây.
+C. 10 giây.
+*D. 1% giây.
+Lời giải: Đồng hồ không chỉ cho phép đặt nhắc hẹn mà còn đếm thời gian chính xác đến 1% giây, rất cần cho các hoạt động cần độ chính xác cao như đo các kỉ lục thể thao.
+
+Câu 18. Một tệp được ghi trên 5 liên cung, mỗi liên cung gồm 8 cung. Tệp đó được ghi trên tất cả bao nhiêu cung?
+*A. 40 cung.
+B. 13 cung.
+C. 5 cung.
+D. 8 cung.
+Lời giải: Số cung là 5 × 8 = 40 cung.
+
+Câu 19. Ổ đĩa cứng HDD của máy tính nhà An đã dùng lâu, việc sao chép, xoá tệp diễn ra thường xuyên nên nhiều tệp bị ghi rải rác trên các đường ghi khác nhau, máy mở tệp ngày càng chậm. An nên dùng tiện ích nào?
+A. Bộ gõ bàn phím Unikey.
+B. Tiện ích nén dữ liệu zip.
+*C. Tiện ích Optimize trong cửa sổ Properties của ổ đĩa.
+D. Lệnh Move to Trash trên Ubuntu.
+Lời giải: Tệp bị ghi rải rác trên các đường ghi là tệp bị phân mảnh. Tiện ích tối ưu hoá (Optimize) sắp xếp lại để các liên cung của tệp được ghi liên tục, giảm di chuyển đầu từ, tăng tốc độ truy cập đĩa.
+
+Câu 20. Máy tính của Hùng báo không đọc được một số tệp trên ổ D, Hùng nghi ổ đĩa có lỗi tệp và có cung bị hỏng. Trong cửa sổ Properties của ổ D, Hùng nên dùng chức năng nào?
+A. Optimize.
+*B. Check.
+C. Sharing.
+D. Customize.
+Lời giải: Nút Check (mục Error checking) để kiểm tra và khắc phục lỗi đĩa: khử các lỗi tệp, loại các cung hỏng (bad sector) khỏi danh sách sử dụng. Optimize dùng để tối ưu hoá, hợp mảnh.
+
+Câu 21. Trong File Explorer, Lan muốn chuyển thư mục “Bai tap” từ ổ C sang ổ D, sau đó ở ổ C không còn thư mục này nữa. Lan dùng lệnh nào?
+*A. Move to.
+B. Copy to.
+C. Rename.
+D. Delete.
+Lời giải: Move to di chuyển thư mục sang nơi mới (chỗ cũ không còn). Copy to tạo thêm một bản ở nơi mới, bản cũ vẫn còn; Rename đổi tên; Delete xoá.
+
+Câu 22. Nháy đúp chuột vào biểu tượng của một tệp dữ liệu (ví dụ tệp văn bản) thì điều gì xảy ra?
+A. Tệp bị xoá vào Thùng rác.
+B. Tệp được đổi tên.
+C. Tệp được sao chép thêm một bản.
+*D. Ứng dụng tương ứng được kích hoạt để mở tệp.
+Lời giải: Nháy đúp chuột vào biểu tượng của tệp ứng dụng hoặc tệp dữ liệu để kích hoạt ứng dụng tương ứng.
+
+Câu 23. Hệ điều hành mã nguồn mở Ubuntu được dùng trong bài thực hành là một biến thể ra đời từ hệ điều hành nào?
+A. Windows.
+B. macOS.
+*C. LINUX.
+D. iOS.
+Lời giải: Từ LINUX đã có nhiều biến thể ra đời như Red Hat, Suse, Ubuntu (2004). Ubuntu là hệ điều hành nguồn mở.
+
+Câu 24. Bạn Hà muốn sáng nào lúc 6 giờ điện thoại cũng nhắc Hà tập thể dục. Hà nên làm gì?
+A. Thêm một người tên “Tập thể dục” vào danh bạ.
+*B. Mở giao diện đồng hồ, đặt hẹn công việc lúc 6 giờ, lặp lại hằng ngày.
+C. Vào Cài đặt, xoá các ứng dụng không cần thiết.
+D. Dùng tiện ích hợp mảnh để sắp xếp lại bộ nhớ điện thoại.
+Lời giải: Mở giao diện đồng hồ để đặt hẹn một công việc hằng ngày, máy sẽ nhắc hằng ngày vào giờ đã định.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Minh thực hành quản lí tệp và thư mục trên Windows bằng File Explorer.
+a) Nháy chuột (nháy đúp chuột) vào biểu tượng thư mục trong File Explorer để xem các tệp và thư mục con bên trong. (Đ)
+b) Lệnh Delete dùng để xoá thư mục đang chọn. (Đ)
+c) File Explorer là tiện ích quản lí tệp của hệ điều hành Ubuntu. (S)
+d) Lệnh Copy to chuyển thư mục sang nơi mới và xoá thư mục ở chỗ cũ. (S)
+Lời giải: a) Đúng theo SGK. b) Delete là lệnh xoá trong nhóm Organize. c) File Explorer là tiện ích của Windows. d) Copy to tạo thêm một bản ở nơi mới, thư mục ở chỗ cũ vẫn còn; chuyển đi là Move to.
+
+Câu 2. Tìm hiểu cách tổ chức ghi dữ liệu trên đĩa cứng (HDD).
+a) Đĩa cứng là loại đĩa kim loại phủ vật liệu từ tính, dữ liệu được đọc, ghi bởi các đầu từ. (Đ)
+b) Mỗi đường ghi trên đĩa cứng gồm nhiều cung. (Đ)
+c) Một tệp có dung lượng vài nghìn byte bắt buộc phải nằm trên nhiều đường ghi khác nhau. (S)
+d) Hệ điều hành luôn ghi các liên cung của một tệp liền nhau nên tệp trên đĩa cứng không bao giờ bị phân mảnh. (S)
+Lời giải: a), b) Đúng theo SGK. c) Một đường ghi gồm nhiều cung nên tệp vài nghìn byte vẫn có thể nằm liền nhau trên cùng một đường ghi; tệp chỉ bị phân mảnh khi các vùng trống nằm trên các đường ghi khác nhau. d) Khi ghi tệp, hệ điều hành tìm các vùng trống để ghi, các vùng này có thể nằm trên các đường ghi khác nhau làm tệp bị phân mảnh.
+
+Câu 3. Bạn Lan dùng điện thoại thông minh để thực hành các tiện ích của hệ điều hành di động.
+a) Tiện ích danh bạ cho phép thêm một người với số điện thoại, địa chỉ, nhóm và chia sẻ thông tin danh bạ. (Đ)
+b) Trong danh bạ, mỗi số điện thoại chỉ được thuộc một nhóm duy nhất. (S)
+c) Lan có thể dùng tiện ích đồng hồ để đếm thời gian tiến hoặc đếm lùi. (Đ)
+d) Các ứng dụng đã cài trên điện thoại không thể xoá được. (S)
+Lời giải: a) Đúng theo SGK. b) Mỗi nhóm có thể gồm nhiều số điện thoại, mỗi số điện thoại có thể thuộc nhiều nhóm. c) Đúng: đồng hồ có chức năng đếm thời gian tiến hay lùi. d) Có thể xem các ứng dụng đã cài và xoá ứng dụng không cần thiết bằng tiện ích quản lí ứng dụng.
+
+Câu 4. Bạn Nam so sánh môi trường giao tiếp của Windows và Ubuntu.
+a) Cả Windows và Ubuntu đều có giao diện đồ hoạ với cửa sổ, biểu tượng và con trỏ. (Đ)
+b) Trên Windows có thể truy cập nhanh các phần mềm ứng dụng nhờ thanh công việc hay nút Start. (Đ)
+c) Trên giao diện đồ hoạ, người dùng bắt buộc phải gõ lệnh đúng cú pháp mới mở được tệp. (S)
+d) Con trỏ chuột dùng để hiển thị mức pin còn lại của máy. (S)
+Lời giải: a) Đúng: mỗi cửa sổ hay biểu tượng đều có tên, con trỏ dùng để chọn đối tượng làm việc. b) Đúng theo SGK. c) Gõ lệnh theo cú pháp là giao diện dòng lệnh (như DOS); giao diện đồ hoạ chỉ cần nháy đúp chuột vào biểu tượng tệp. d) Con trỏ dùng để chọn đối tượng làm việc; mức pin được hiển thị trên thanh trạng thái.

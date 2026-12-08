@@ -1,0 +1,198 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thiết bị nào sau đây là thiết bị vào của máy tính?
+A. Màn hình.
+B. Máy in.
+*C. Máy quét ảnh.
+D. Máy chiếu.
+Lời giải: Thiết bị vào cho phép nhập dữ liệu vào máy tính như bàn phím, chuột, máy đọc mã vạch, máy quét ảnh, camera số. Màn hình, máy in, máy chiếu là thiết bị ra.
+
+Câu 2. Theo SGK, nhóm thiết bị ngoại vi đa dạng và phong phú nhất của máy tính là
+*A. các thiết bị vào – ra.
+B. các bộ xử lí trung tâm.
+C. các thanh ghi.
+D. các bộ nhớ trong.
+Lời giải: Các thiết bị vào – ra là nhóm các thiết bị ngoại vi đa dạng và phong phú nhất của máy tính.
+
+Câu 3. Tốc độ của chuột thể hiện điều gì?
+A. Số lần nháy chuột tối đa mà máy tính nhận được trong một giây.
+B. Thời gian từ lúc bấm nút chuột đến lúc máy tính nhận được lệnh.
+C. Số điểm ảnh trên màn hình mà con trỏ chuột đi qua trong một giây.
+*D. Tỉ lệ giữa khoảng cách con trỏ di chuyển trên màn hình so với khoảng cách chuột di chuyển trên mặt bàn.
+Lời giải: Tốc độ chuột thể hiện tỉ lệ giữa khoảng cách con trỏ màn hình di chuyển được so với khoảng cách di chuyển của chuột trên mặt bàn.
+Câu 4. Màn hình loại đơn sắc (monochrome) thể hiện được bao nhiêu màu?
+A. Một màu.
+*B. Hai màu.
+C. 256 màu.
+D. Khoảng 16,7 triệu màu.
+Lời giải: Loại màn hình đơn sắc (monochrome) chỉ có hai màu, còn loại màu 24 bit thể hiện được khoảng 16,7 triệu sắc màu.
+
+Câu 5. Thời gian phản hồi của màn hình là
+*A. khoảng thời gian cần thiết để có thể đổi màu một điểm ảnh.
+B. thời gian từ lúc bật máy đến khi màn hình sáng.
+C. số lần hiển thị lại hình ảnh trong một giây.
+D. thời gian màn hình tự tắt khi không sử dụng.
+Lời giải: Thời gian phản hồi là khoảng thời gian cần thiết để có thể đổi màu một điểm ảnh; màn hình chất lượng tốt có thể có thời gian phản hồi 1 ms. Số lần hiển thị lại hình ảnh trong một giây là tần số quét.
+
+Câu 6. Máy in nhiệt tạo bản in bằng cách nào?
+A. Dùng một hàng kim gõ vào băng mực.
+B. Phun các hạt mực màu nước siêu nhỏ lên giấy.
+*C. In trên giấy cảm ứng nhiệt, vùng giấy bị làm nóng đổi sang màu đen.
+D. Dùng tia laser và trống tĩnh điện hút mực rồi đốt nóng.
+Lời giải: Máy in nhiệt in trên giấy cảm ứng nhiệt, vùng giấy bị làm nóng đổi sang màu đen; máy in nhiệt thường dùng để in hoá đơn bán hàng.
+
+Câu 7. Máy in phun tạo ảnh bằng cách
+A. gõ các kim lên băng mực.
+*B. phun các hạt mực màu nước siêu nhỏ.
+C. làm nóng giấy cảm ứng nhiệt.
+D. chiếu ánh sáng lên giấy ảnh.
+Lời giải: Máy in phun sẽ phun các hạt mực màu nước siêu nhỏ để tạo ảnh.
+
+Câu 8. Theo SGK, máy in khổ giấy nào phổ biến nhất?
+A. A0.
+B. A2.
+C. A6.
+*D. A4.
+Lời giải: Kích thước giấy có thể in được là một thông số của máy in; máy in khổ giấy A4 phổ biến nhất, các máy in phông, bạt có thể in khổ lớn đến vài mét.
+
+Câu 9. Tốc độ in của máy in thường được tính theo
+A. số dòng in được trong một giây.
+B. số điểm ảnh trên một inch.
+*C. số trang in được trong một phút.
+D. số tờ giấy chứa được trong khay.
+Lời giải: Tốc độ in thường tính theo số trang in được trong một phút; máy in laser có thể in vài chục trang một phút. Số điểm ảnh trên một inch là độ phân giải.
+
+Câu 10. Với tốc độ được cải thiện nhanh, USB đã thay thế và giúp loại bỏ những cổng nào được dùng trước đây?
+*A. Cổng COM, cổng Parallel, cổng PS/2.
+B. Cổng HDMI, cổng mạng, cổng VGA.
+C. Cổng HDMI, cổng Parallel, cổng mạng.
+D. Cổng mạng, cổng COM, cổng HDMI.
+Lời giải: USB đã thay thế và giúp loại bỏ nhiều cổng khác được dùng trước đây như cổng COM, cổng Parallel dùng cho máy in, cổng PS/2 cho bàn phím và chuột.
+
+Câu 11. Phát biểu nào sau đây đúng về cổng HDMI?
+A. Chỉ dùng để nối bàn phím và chuột với máy tính.
+*B. Truyền tín hiệu số, truyền đồng thời cả âm thanh và hình ảnh với băng thông lớn.
+C. Chỉ dùng để nối máy tính với mạng Internet.
+D. Là cổng dùng cho máy in trước khi có USB.
+Lời giải: Cổng HDMI truyền tín hiệu số, truyền đồng thời cả âm thanh và hình ảnh với băng thông lớn nên có thể truyền video với độ phân giải cao.
+
+Câu 12. Bluetooth được dùng để làm gì?
+A. Truyền điện năng để sạc pin cho các máy tính ở xa nhau.
+B. Nối có dây giữa máy tính và màn hình qua cổng HDMI.
+C. Kết nối các máy tính ở các quốc gia khác nhau qua Internet.
+*D. Truyền tệp, thu phát âm thanh hay video hoặc điều khiển thiết bị trong khoảng cách gần.
+Lời giải: Bluetooth là phương thức kết nối không dây trong khoảng cách gần (dưới 10 m) để truyền tệp, thu phát âm thanh hay video hoặc điều khiển thiết bị.
+
+Câu 13. Trước khi kết nối với một thiết bị bluetooth, máy tính hay điện thoại thông minh cần ghép đôi (pairing) với thiết bị đó nhằm mục đích gì?
+A. Sạc pin cho thiết bị bluetooth.
+B. Cài đặt hệ điều hành mới cho thiết bị.
+C. Xoá dữ liệu cũ trong thiết bị.
+*D. Trao đổi tham số kết nối.
+Lời giải: Trước khi kết nối với một thiết bị nào, máy tính hay điện thoại thông minh cần phải ghép đôi (pairing) với thiết bị đó để trao đổi tham số kết nối.
+
+Câu 14. Theo SGK, máy ảnh số có thể hỗ trợ những cách kết nối nào với máy tính?
+A. Chỉ qua cổng VGA.
+B. Chỉ qua cáp HDMI.
+*C. Qua cáp USB, wifi hoặc bluetooth.
+D. Chỉ qua cổng PS/2.
+Lời giải: Máy ảnh số có thể hỗ trợ một số cách kết nối khác nhau với máy tính: qua cáp USB, wifi hoặc bluetooth.
+
+Câu 15. Các thông tin về đặc tính của thiết bị số, cách sử dụng và cách liên lạc với nhà sản xuất để được hỗ trợ thường có ở đâu?
+*A. Trong tài liệu kĩ thuật được cung cấp kèm theo thiết bị.
+B. Trong thư mục DCIM của máy tính.
+C. Trong cửa sổ tuỳ chỉnh chuột của Windows.
+D. Trên vỏ cáp kết nối của thiết bị.
+Lời giải: Các thiết bị số được cung cấp kèm theo tài liệu kĩ thuật, nêu rõ các đặc tính của thiết bị, cách sử dụng và cách liên lạc với nhà sản xuất để được hỗ trợ.
+
+Câu 16. Trên điện thoại thông minh, sau khi bật bluetooth, em chọn nút nào để tìm một thiết bị bluetooth mới?
+A. “Xoá”.
+*B. “Dò”.
+C. “Chia sẻ”.
+D. “Tắt”.
+Lời giải: Để làm việc với một thiết bị mới, bật chức năng bluetooth rồi tìm thiết bị bằng cách chọn “+ Add Bluetooth or other device” (trên máy tính) hoặc “Dò” (trên điện thoại).
+
+Câu 17. Khi kết nối máy in với máy tính qua mạng (có dây hay không dây), ngoài việc cắm nối, có thể còn phải
+*A. tuỳ chỉnh các tham số kết nối mạng.
+B. thay cáp mạng bằng cáp VGA.
+C. ghép đôi máy in bằng bluetooth với mọi máy tính trong trường.
+D. giảm tần số quét của màn hình.
+Lời giải: Nếu kết nối máy in với máy tính qua mạng (có dây hay không dây) thì có thể còn phải tuỳ chỉnh các tham số kết nối mạng.
+
+Câu 18. Phát biểu nào sau đây đúng về độ phân giải của các loại máy in?
+A. Máy in kim có độ phân giải cao nhất trong các loại máy in thông dụng.
+B. Máy in nhiệt có độ phân giải cao hơn nhiều so với máy in laser.
+C. Mọi loại máy in đều có cùng một độ phân giải là 600 dpi.
+*D. Máy in laser, in phun có thể đạt 300–600 dpi hoặc hơn; máy in kim, in nhiệt thấp hơn nhiều.
+Lời giải: Máy in laser hay in phun có thể đạt được từ 300 dpi đến 600 dpi hoặc hơn, trong khi đó máy in kim hay in nhiệt có độ phân giải thấp hơn nhiều.
+
+Câu 19. Theo SGK, trong nhiều trường hợp chỉ cần cắm cáp kết nối là có thể sử dụng ngay thiết bị nào sau đây?
+A. Máy in kết nối qua mạng không dây lần đầu.
+B. Loa bluetooth mới mua, chưa từng kết nối.
+*C. Chuột hay bộ nhớ ngoài (USB, ổ đĩa rời).
+D. Máy ảnh số kết nối với máy tính qua wifi lần đầu, chưa thiết lập gì.
+Lời giải: Nhờ cơ chế plug & play, trong nhiều trường hợp chỉ cần cắm cáp kết nối là có thể sử dụng thiết bị ngay, ví dụ chuột hay bộ nhớ ngoài (USB, ổ đĩa rời). Các trường hợp còn lại không cắm cáp, cần thiết lập tham số kết nối hoặc ghép đôi.
+
+Câu 20. Một con chuột có độ phân giải 1000 dpi. Biết 1 inch = 2,54 cm. Khi chuột dịch chuyển được 5,08 cm, chuột xác định được bao nhiêu điểm riêng rẽ?
+A. 1000 điểm.
+*B. 2000 điểm.
+C. 5080 điểm.
+D. 500 điểm.
+Lời giải: dpi là số điểm riêng rẽ chuột xác định được khi dịch chuyển một inch (2,54 cm). 5,08 cm = 2 inch nên chuột xác định được 2 × 1000 = 2000 điểm.
+
+Câu 21. Một màn hình máy tính xách tay có độ phân giải 1366 × 768 pixel. Màn hình này có tất cả bao nhiêu điểm ảnh?
+A. 2134 điểm ảnh.
+B. 1 048 576 điểm ảnh.
+C. 1 366 768 điểm ảnh.
+*D. 1 049 088 điểm ảnh.
+Lời giải: Độ phân giải thể hiện bởi số điểm ảnh theo chiều ngang và chiều dọc, nên tổng số điểm ảnh là 1366 × 768 = 1 049 088.
+
+Câu 22. Phòng kế toán của một công ty cần in các hoá đơn có nhiều liên (in một lần ra nhiều bản chồng lên nhau). Theo SGK, loại máy in nào phù hợp nhất?
+A. Máy in phun.
+B. Máy in laser.
+*C. Máy in kim.
+D. Máy in nhiệt.
+Lời giải: Máy in kim tuy chất lượng ảnh rất thấp nhưng chưa có phương pháp nào tốt hơn khi phải in hoá đơn có nhiều liên.
+
+Câu 23. Thầy giáo nối một máy in mới với máy tính bằng cáp đúng loại nhưng lần đầu ra lệnh in thì máy tính không in được. Theo SGK, nguyên nhân hợp lí nhất là gì?
+A. Màn hình máy tính có tần số quét quá thấp.
+*B. Máy in này đòi hỏi cài đặt trình điều khiển (driver) do hãng sản xuất cung cấp nhưng chưa được cài.
+C. Tốc độ chuột đang được đặt quá cao.
+D. Máy tính chưa ghép đôi bluetooth với loa.
+Lời giải: Một số loại máy in khi kết nối với máy tính, trước lần sử dụng đầu tiên đòi hỏi phải cài đặt trình điều khiển (driver) do hãng sản xuất máy in cung cấp.
+
+Câu 24. Bạn Hà thuận tay trái, muốn dùng nút phải của chuột làm nút ưu tiên trên máy tính Windows 10. Theo SGK, Hà làm thế nào?
+*A. Mở Settings, chọn Devices, chọn Mouse, rồi chọn Right ở mục Select your primary button.
+B. Mở Settings, chọn Devices, chọn Mouse, rồi kéo thanh Cursor speed sang phải.
+C. Mở File Explorer, chọn thư mục DCIM, rồi chọn Right.
+D. Mở Settings, chọn Bluetooth & other devices, rồi chọn Add Bluetooth or other device.
+Lời giải: Mở tiện ích Settings, chọn nhóm Devices rồi chọn Mouse; dưới vị trí Select your primary button chọn lại nút ưu tiên là phải (Right) thay vì trái (Left). Cursor speed dùng để chỉnh tốc độ chuột.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Lan nối máy ảnh số với máy tính bằng cáp USB để lấy ảnh.
+a) Khi cắm cáp, máy ảnh hiện thông báo “USB Mode, Mass Storage” với ý nghĩa bộ nhớ được chia sẻ qua cổng USB. (Đ)
+b) Khi đó, thẻ nhớ của máy ảnh có thể được truy cập như một bộ nhớ ngoài. (Đ)
+c) Dùng File Explorer, Lan mở thư mục DCIM là nơi chứa các tệp ảnh. (Đ)
+d) Từ máy tính, Lan chỉ có thể xem ảnh, không thể sao chép hay xoá các tệp ảnh trong máy ảnh. (S)
+Lời giải: a), b) Đúng theo SGK. c) Thư mục DCIM là nơi chứa các tệp ảnh. d) Dùng File Explorer có thể xem, xoá, sao chép,... các tệp ảnh trong máy ảnh số.
+
+Câu 2. Bạn Minh tìm hiểu các thông số chung của màn hình máy tính.
+a) Kích thước màn hình được đo bằng độ dài đường chéo màn hình, tính theo inch. (Đ)
+b) Độ phân giải Full HD là 1920 × 1080 pixel. (Đ)
+c) Tần số quét càng thấp thì ảnh càng ít bị giật và càng đỡ mỏi mắt. (S)
+d) Màn hình CRT, LCD, LED dùng công nghệ khác nhau nên chúng không có thông số chung nào. (S)
+Lời giải: a), b) Đúng theo SGK. c) Ngược lại: khi tần số quét cao, thời gian tái hiện hình ảnh ngắn hơn thời gian lưu ảnh trên võng mạc nên ảnh không bị giật, đỡ mỏi mắt. d) Dù dùng công nghệ gì, các màn hình đều có một số thông số chung: kích thước, độ phân giải, khả năng thể hiện màu, tần số quét, thời gian phản hồi.
+
+Câu 3. Bạn Tuấn sử dụng bàn phím và chuột với máy tính.
+a) Bàn phím rời nối bằng cáp thì chỉ cần cắm đúng cổng, không phải thiết lập gì thêm. (Đ)
+b) Bàn cảm ứng (trackpad), bi lăn (trackball) là loại thiết bị chỉ định đối tượng làm việc trên màn hình luôn gắn với máy tính. (Đ)
+c) Khi chỉnh sửa ảnh cần những di chuyển rất nhỏ, Tuấn nên đặt tốc độ chuột thật cao. (S)
+d) Hai thông số quan trọng nhất của chuột là màu sắc và khối lượng của chuột. (S)
+Lời giải: a), b) Đúng theo SGK. c) Khi chỉnh sửa ảnh cần những di chuyển rất nhỏ nên sẽ khó làm việc nếu tốc độ chuột quá cao. d) Hai thông số quan trọng nhất của chuột là phương thức kết nối (có dây hoặc không dây) và độ phân giải (dpi).
+
+Câu 4. Trường học kết nối máy tính với màn hình, máy chiếu và các thiết bị khác.
+a) Cổng VGA dùng tín hiệu tương tự để truyền hình ảnh tới màn hình hoặc máy chiếu. (Đ)
+b) Cổng VGA truyền đồng thời cả âm thanh và hình ảnh. (S)
+c) Nhiều thiết bị có thể kết nối với máy tính qua mạng. (Đ)
+d) Mọi thiết bị số đều dùng chung một phương thức kết nối với máy tính nên không cần đọc tài liệu kĩ thuật. (S)
+Lời giải: a) Đúng theo SGK. b) Cổng VGA không truyền âm thanh, chỉ truyền hình ảnh. c) Đúng theo SGK (cổng mạng). d) Không có một phương thức kết nối chung nào cho các thiết bị số với máy tính; cần đọc kĩ tài liệu kĩ thuật hoặc nhờ chuyên gia tư vấn.

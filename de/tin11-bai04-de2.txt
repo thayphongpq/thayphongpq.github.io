@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thành phần nào được coi là quan trọng nhất của máy tính, đảm nhận việc thực hiện các chương trình máy tính?
+A. Bộ nhớ ngoài.
+B. Bảng mạch mở rộng.
+*C. Bộ xử lí trung tâm (CPU).
+D. Các cổng kết nối.
+Lời giải: Bộ xử lí trung tâm (CPU), còn gọi là bộ xử lí, là thành phần quan trọng nhất của máy tính, đảm nhận việc thực hiện các chương trình máy tính.
+
+Câu 2. ROM là viết tắt của cụm từ nào?
+*A. Read Only Memory.
+B. Random Access Memory.
+C. Run On Machine.
+D. Register Of Memory.
+Lời giải: Bộ nhớ trong chia thành hai loại RAM (Random Access Memory) và ROM (Read Only Memory – bộ nhớ chỉ đọc).
+
+Câu 3. Trong SGK, phép toán lôgic nào được gọi là phép nhân lôgic?
+A. OR.
+B. NOT.
+C. XOR.
+*D. AND.
+Lời giải: Phép nhân lôgic kí hiệu là AND hoặc ∧; phép cộng lôgic là OR, phép phủ định là NOT, phép hoặc loại trừ là XOR.
+
+Câu 4. Phép cộng lôgic được kí hiệu là
+A. AND hoặc ∧.
+*B. OR hoặc ∨.
+C. XOR hoặc ⊕.
+D. NOT hoặc dấu gạch ngang trên đối tượng.
+Lời giải: Phép cộng lôgic kí hiệu là OR hoặc ∨.
+
+Câu 5. Các thiết bị bên trong máy tính được gắn trên bảng mạch chính, gồm có bộ xử lí, bộ nhớ trong, bộ nhớ ngoài và có thể gắn thêm
+*A. các bảng mạch mở rộng.
+B. màn hình và máy chiếu.
+C. bàn phím và chuột.
+D. máy in và loa.
+Lời giải: Theo SGK, các thiết bị bên trong máy tính được gắn trên bảng mạch chính, gồm có bộ xử lí, bộ nhớ trong, bộ nhớ ngoài và có thể gắn thêm các bảng mạch mở rộng. Màn hình, bàn phím, chuột, máy chiếu, máy in, loa là các thiết bị bên ngoài.
+
+Câu 6. Đại lượng lôgic là đại lượng
+A. nhận mọi giá trị số nguyên, kể cả số âm, được thể hiện bằng dãy bit.
+B. chỉ nhận một trong ba giá trị 0, 1, 2, thể hiện bằng các mức điện áp.
+*C. chỉ nhận một trong hai giá trị “Đúng” và “Sai”, thể hiện bởi các bit 1 và 0.
+D. chỉ nhận các giá trị là số thực, được biểu diễn dạng dấu phẩy động.
+Lời giải: Các đại lượng lôgic là các đại lượng chỉ nhận một trong hai giá trị lôgic là “Đúng” và “Sai”, được thể hiện tương ứng bởi các bit 1 và 0.
+
+Câu 7. Với ROM, các chương trình ứng dụng có thể
+A. ghi và xoá dữ liệu tuỳ ý.
+*B. chỉ đọc mà không thể ghi hay xoá.
+C. chỉ ghi mà không thể đọc.
+D. đọc và ghi khi máy có kết nối Internet.
+Lời giải: ROM là bộ nhớ được ghi bằng phương tiện chuyên dùng, các chương trình ứng dụng chỉ có thể đọc mà không thể ghi hay xoá.
+
+Câu 8. Dung lượng của bộ nhớ ngoài thường được tính theo đơn vị nào?
+A. GHz hay MHz.
+B. Bit hay byte.
+C. Giây hay phút.
+*D. GB hay TB.
+Lời giải: Dung lượng của bộ nhớ ngoài thường tính theo GB hay TB; các bộ nhớ ngoài cỡ TB ngày nay đã rất phổ biến. GHz là đơn vị tần số.
+
+Câu 9. Kí hiệu của cổng XOR có đặc điểm nào sau đây?
+A. Hình chữ D, có hai đầu vào và một đầu ra.
+B. Hình tam giác có vòng tròn nhỏ ở đầu ra, chỉ có một đầu vào.
+*C. Giống kí hiệu cổng OR nhưng có thêm một vạch cong ở phía đầu vào.
+D. Hình chữ nhật có dấu cộng ở giữa, có hai đầu ra.
+Lời giải: Cổng XOR có kí hiệu giống cổng OR (hình khiên cong) và có thêm một vạch cong ở phía đầu vào. Hình chữ D là cổng AND; hình tam giác có vòng tròn nhỏ là cổng NOT.
+
+Câu 10. Mạch lôgic (mạch số) là
+*A. mạch điện hay điện tử có đầu vào và đầu ra thể hiện các giá trị lôgic.
+B. mạch điện chỉ dùng để thắp sáng bóng đèn trong các thiết bị.
+C. phần mềm dùng để tính giá trị các biểu thức lôgic trên máy tính.
+D. dây cáp dùng để nối đĩa cứng với bảng mạch chính của máy tính.
+Lời giải: Các mạch điện có đầu vào và đầu ra được dùng để thể hiện các giá trị lôgic được gọi chung là các mạch lôgic hay mạch số.
+
+Câu 11. Theo SGK, đĩa cứng được xếp vào loại nào sau đây?
+A. Bộ nhớ trong, chỉ đọc.
+B. Bộ nhớ đệm bên trong CPU.
+C. Đĩa thể rắn (SSD).
+*D. Đĩa từ, là thiết bị điện cơ.
+Lời giải: Bộ nhớ ngoài thường là đĩa từ (đĩa cứng, đĩa mềm), đĩa thể rắn (SSD) hay đĩa quang. Đĩa cứng là đĩa từ và là thiết bị điện cơ.
+
+Câu 12. Theo SGK, bất cứ mạch lôgic nào cũng có thể xây dựng được từ các cổng nào?
+A. XOR và NOT.
+*B. AND, OR và NOT.
+C. Chỉ cổng OR.
+D. Chỉ cổng XOR.
+Lời giải: Có thể chứng minh được cổng XOR cũng như mọi cổng lôgic đều có thể tổng hợp được từ các cổng AND, OR, NOT. Nói cách khác, bất cứ mạch lôgic nào cũng có thể xây dựng được từ các cổng AND, OR, NOT.
+
+Câu 13. Trong hệ nhị phân, giá trị của chữ số 1 ở hàng thứ k tính từ phải sang trái là
+A. 10 mũ (k – 1).
+B. 2 nhân k.
+*C. 2 mũ (k – 1).
+D. 2 mũ k.
+Lời giải: Trong hệ nhị phân, giá trị của chữ số 1 ở hàng thứ k tính từ phải sang trái là 2 mũ (k – 1); ví dụ hàng thứ 1 có giá trị 1, hàng thứ 5 có giá trị 16.
+
+Câu 14. Mạch lôgic cộng hai số 1 bit x và y cho hai đầu ra: số nhớ z và kết quả t. Phát biểu nào sau đây đúng?
+*A. z = x AND y, t = x XOR y.
+B. z = x OR y, t = x AND y.
+C. z = x XOR y, t = x AND y.
+D. z = NOT x, t = NOT y.
+Lời giải: z chỉ bằng 1 khi cả x và y bằng 1 nên z = x AND y; t bằng 1 khi và chỉ khi x, y khác nhau nên t = x XOR y.
+
+Câu 15. Kết quả của phép cộng hai số nhị phân 1001 + 1011 là
+A. 10010.
+B. 11100.
+C. 10000.
+*D. 10100.
+Lời giải: Cộng từ phải: 1 + 1 = 10, viết 0 nhớ 1; 0 + 1 + 1 = 10, viết 0 nhớ 1; 0 + 0 + 1 = 1; 1 + 1 = 10, viết 0 nhớ 1; viết 1. Kết quả 10100, tức 9 + 11 = 20.
+
+Câu 16. So với RAM, ROM thường có
+A. dung lượng lớn hơn và thời gian truy cập trung bình nhỏ hơn.
+*B. dung lượng nhỏ hơn và thời gian truy cập trung bình lớn hơn.
+C. dung lượng lớn hơn và thời gian truy cập trung bình lớn hơn.
+D. dung lượng và thời gian truy cập trung bình đều bằng RAM.
+Lời giải: So với RAM, ROM thường có dung lượng nhỏ hơn và thời gian truy cập trung bình lớn hơn.
+
+Câu 17. CPU có thêm bộ nhớ đệm (cache) nhằm mục đích gì?
+A. Lưu dữ liệu và chương trình lâu dài, kể cả khi tắt máy.
+B. Tạo ra các xung điện áp gửi đến mọi thành phần để đồng bộ hoạt động.
+*C. Chứa dữ liệu nạp trước từ bộ nhớ trong nhằm giảm thời gian đọc dữ liệu.
+D. Gắn thêm các cổng kết nối USB cho máy tính qua khe mở rộng.
+Lời giải: Bộ nhớ đệm là một bộ nhớ nhỏ chứa dữ liệu được nạp trước từ bộ nhớ trong nhằm giảm thời gian đọc dữ liệu.
+
+Câu 18. Số nhị phân 1011 có giá trị trong hệ thập phân là
+A. 13.
+B. 7.
+C. 22.
+*D. 11.
+Lời giải: 1011 = 1 × 8 + 0 × 4 + 1 × 2 + 1 × 1 = 11.
+
+Câu 19. Cho x = 1, y = 1. Giá trị của x XOR y là
+*A. 0.
+B. 1.
+C. 10.
+D. 11.
+Lời giải: Phép XOR cho kết quả 1 khi và chỉ khi hai đại lượng khác nhau; x và y bằng nhau nên x XOR y = 0.
+
+Câu 20. Cho x = 0, y = 0. Giá trị của biểu thức lôgic (NOT x) AND (NOT y) là
+A. 0.
+*B. 1.
+C. 10.
+D. 11.
+Lời giải: NOT 0 = 1 nên biểu thức là 1 AND 1 = 1.
+
+Câu 21. Kết quả của phép cộng hai số nhị phân 1010 + 101 là
+A. 1011.
+B. 1110.
+C. 10111.
+*D. 1111.
+Lời giải: Cộng từng hàng, không có lần nhớ nào: 0 + 1 = 1; 1 + 0 = 1; 0 + 1 = 1; 1 + 0 = 1. Kết quả 1111, tức 10 + 5 = 15.
+
+Câu 22. Phép cộng hai số nhị phân nào sau đây có đúng một lần nhớ sang hàng bên trái?
+A. 100 + 11.
+B. 1000 + 101.
+*C. 101 + 1.
+D. 111 + 11.
+Lời giải: 101 + 1: hàng 1: 1 + 1 = 10, viết 0 nhớ 1; hàng 2: 0 + 0 + 1 = 1; hàng 3: 1. Kết quả 110, có đúng một lần nhớ. 100 + 11 = 111 và 1000 + 101 = 1101 không có lần nhớ nào; 111 + 11 = 1010 có ba lần nhớ.
+
+Câu 23. Bạn Lan nâng cấp RAM của máy tính từ 8 GB lên 16 GB. Lan đã thay đổi tham số nào?
+*A. Dung lượng của bộ nhớ trong.
+B. Tần số đồng hồ xung của CPU.
+C. Số lõi của CPU.
+D. Dung lượng của bộ nhớ ngoài.
+Lời giải: RAM là bộ nhớ trong; 8 GB, 16 GB là dung lượng của bộ nhớ (dung lượng nhớ). Tần số đồng hồ xung và số lõi là thông số của CPU.
+
+Câu 24. Một mạch lôgic có hai đầu vào x, y và một đầu ra R. Thử mọi trường hợp, thấy R = 1 chỉ khi x = 1 và y = 1. Mạch này thực hiện phép toán nào?
+A. OR.
+*B. AND.
+C. XOR.
+D. NOT.
+Lời giải: Phép nhân lôgic (AND) chỉ nhận giá trị 1 khi và chỉ khi cả hai đại lượng đều bằng 1. OR bằng 1 khi ít nhất một đầu vào bằng 1; XOR bằng 0 khi cả hai bằng 1; NOT chỉ có một đầu vào.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Minh tìm hiểu về bộ xử lí trung tâm (CPU) của máy tính.
+a) CPU được cấu tạo từ hai bộ phận chính là bộ số học và lôgic (ALU) và bộ điều khiển (Control Unit). (Đ)
+b) Tần số đồng hồ xung 1 GHz nghĩa là đồng hồ tạo ra 1 triệu xung trong một giây. (S)
+c) Thanh ghi là vùng nhớ đặc biệt lưu trữ tạm thời các lệnh và dữ liệu đang được xử lí, CPU truy cập tới với tốc độ rất nhanh. (Đ)
+d) Mỗi lõi (nhân) của CPU đa lõi là một chương trình ứng dụng được cài đặt sẵn trong CPU. (S)
+Lời giải: a) Đúng theo SGK. b) 1 GHz là 1 tỉ xung một giây. c) Đúng theo SGK. d) Mỗi lõi là một đơn vị xử lí được đóng gói trong cùng một chíp, không phải chương trình ứng dụng.
+
+Câu 2. Cho hai đại lượng lôgic x = 1 và y = 0.
+a) x AND y = 0. (Đ)
+b) x OR y = 1. (Đ)
+c) NOT x = 1. (S)
+d) x XOR y = 0. (S)
+Lời giải: a) Phép AND chỉ bằng 1 khi cả hai bằng 1. b) Phép OR bằng 1 khi ít nhất một đại lượng bằng 1. c) Phủ định của 1 là 0. d) x và y khác nhau nên x XOR y = 1.
+
+Câu 3. Máy tính xách tay của bạn Hùng có RAM 8 GB và một ổ SSD 512 GB.
+a) Ổ SSD (đĩa thể rắn) là một loại bộ nhớ ngoài. (Đ)
+b) Khi tắt máy, dữ liệu trong RAM vẫn được giữ nguyên để lần sau dùng tiếp. (S)
+c) Ổ SSD dùng để lưu dữ liệu lâu dài và không cần nguồn nuôi. (Đ)
+d) Nếu thay ổ SSD bằng một đĩa cứng cùng dung lượng thì tốc độ truy cập dữ liệu sẽ nhanh hơn. (S)
+Lời giải: a) Bộ nhớ ngoài thường là đĩa từ, đĩa thể rắn (SSD) hay đĩa quang. b) RAM không giữ được dữ liệu lâu dài, khi tắt máy dữ liệu trong RAM bị xoá. c) Bộ nhớ ngoài dùng để lưu dữ liệu lâu dài, không cần nguồn nuôi. d) Đĩa cứng là thiết bị điện cơ, tốc độ truy cập chậm hơn nhiều so với đĩa SSD.
+
+Câu 4. Để dễ hình dung các mạch lôgic, SGK dùng rơ le điện từ và bóng đèn, quy ước có dòng điện là giá trị lôgic 1.
+a) Rơ le thường mở chỉ đóng mạch khi được cấp điện. (Đ)
+b) Khi hai rơ le thường mở mắc nối tiếp với bóng đèn, đèn sáng ngay cả khi chỉ một rơ le được cấp điện. (S)
+c) Mạch thực hiện phép phủ định lôgic dùng một rơ le thường đóng. (Đ)
+d) Trạng thái lôgic của bóng đèn chính là đầu ra của mạch lôgic. (Đ)
+Lời giải: a) Rơ le thường mở có cuộn cảm ứng, khi được cấp điện sẽ hút các tiếp điểm để đóng mạch. b) Mắc nối tiếp là mạch AND: chỉ khi cả hai rơ le có điện thì mạch mới đóng, đèn mới sáng. c) Đúng theo SGK. d) Trạng thái lôgic của đèn là kết quả của phép toán lôgic thực hiện trên trạng thái của các rơ le (ví dụ phép nhân với mạch nối tiếp).

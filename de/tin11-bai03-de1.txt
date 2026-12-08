@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Chương trình viết bằng ngôn ngữ lập trình bậc cao, dưới dạng văn bản gần với ngôn ngữ tự nhiên, được gọi là
+A. mã máy.
+*B. mã nguồn.
+C. giấy phép.
+D. dãy nhị phân.
+Lời giải: Với ngôn ngữ lập trình bậc cao, chương trình được viết dưới dạng văn bản gần với ngôn ngữ tự nhiên; văn bản này gọi là mã nguồn. Muốn máy tính chạy trực tiếp, chương trình phải được dịch thành dãy lệnh máy gọi là mã máy.
+
+Câu 2. Theo SGK, phần mềm thương mại (commercial software) là
+A. phần mềm được cung cấp cả mã nguồn để ai cũng được sửa đổi.
+B. phần mềm chỉ dùng được khi kết nối Internet.
+C. phần mềm do cộng đồng phát triển và phân phối miễn phí.
+*D. phần mềm để bán.
+Lời giải: Phần mềm thương mại là phần mềm để bán, người dùng phải mua mới được quyền sử dụng. Hầu hết phần mềm thương mại là loại nguồn đóng để bảo vệ ý tưởng và chống sửa đổi.
+
+Câu 3. Phần mềm nguồn mở (open-source software) là phần mềm
+*A. được cung cấp cả mã nguồn để người dùng có thể tự sửa đổi, cải tiến, phát triển, phân phối lại theo giấy phép.
+B. chỉ được chuyển giao dưới dạng mã máy để chống người dùng sửa đổi.
+C. được bán kèm hợp đồng bảo hành theo yêu cầu riêng của từng khách hàng.
+D. chỉ được cài đặt và sử dụng trên một số lượng máy tính nhất định.
+Lời giải: Phần mềm nguồn mở là phần mềm được cung cấp cả mã nguồn để người dùng có thể tự sửa đổi, cải tiến, phát triển, phân phối lại theo một quy định gọi là giấy phép.
+
+Câu 4. Phần mềm nào sau đây là phần mềm nguồn mở được giới thiệu trong bộ sách giáo khoa Tin học?
+A. Photoshop.
+B. Microsoft Word.
+*C. GIMP.
+D. Acrobat Pro DC.
+Lời giải: Một số phần mềm mã nguồn mở được giới thiệu trong bộ sách là Inkscape, GIMP, môi trường lập trình cho ngôn ngữ Python. Photoshop, Microsoft Word, Acrobat Pro DC là phần mềm thương mại.
+
+Câu 5. Giấy phép phần mềm nguồn mở nào được áp dụng rộng rãi nhất?
+A. Giấy phép cài đặt trên một máy tính.
+B. Giấy phép dùng thử 30 ngày.
+*C. Giấy phép công cộng GNU GPL.
+D. Giấy phép bản quyền của Microsoft.
+Lời giải: Có nhiều loại giấy phép phần mềm nguồn mở, trong đó giấy phép công cộng GNU GPL (GNU General Public License) được áp dụng rộng rãi nhất.
+
+Câu 6. Theo SGK, phần mềm “đặt hàng” còn được gọi là phần mềm
+*A. “may-đo”.
+B. nguồn mở.
+C. tự do.
+D. trực tuyến.
+Lời giải: Phần mềm thương mại có hai loại: phần mềm “đặt hàng” (phần mềm “may-đo”) và phần mềm “đóng gói”.
+
+Câu 7. Phần mềm chạy trên Internet được hiểu là phần mềm
+A. chỉ chạy được trên máy chủ của các trường đại học.
+B. bắt buộc phải mua giấy phép cho từng máy tính.
+C. chỉ dùng để truy cập các trang web tin tức.
+*D. cho phép sử dụng qua Internet mà không cần phải cài đặt vào máy.
+Lời giải: Phần mềm chạy trên Internet (phần mềm trực tuyến) được hiểu là phần mềm cho phép sử dụng qua Internet mà không cần phải cài đặt vào máy.
+
+Câu 8. Theo SGK, phần mềm nguồn mở nào có thể thay thế hệ điều hành Windows của Microsoft?
+A. GIMP.
+*B. LINUX và các phiên bản như Ubuntu, Red Hat.
+C. MySQL.
+D. Writer.
+Lời giải: Trong lĩnh vực hệ điều hành, LINUX và các phiên bản (Ubuntu, Red Hat,...) là phần mềm nguồn mở có thể thay thế Windows. GIMP là phần mềm xử lí ảnh, MySQL là hệ quản trị cơ sở dữ liệu, Writer là phần mềm soạn thảo văn bản.
+
+Câu 9. Phần mềm được chuyển giao dưới dạng mã máy thường được gọi là
+*A. phần mềm nguồn đóng.
+B. phần mềm nguồn mở.
+C. phần mềm trực tuyến.
+D. phần mềm công cộng GPL.
+Lời giải: Phần mềm chuyển giao dưới dạng mã máy thường được gọi là phần mềm nguồn đóng.
+
+Câu 10. Phần mềm trực tuyến Google Sheets của Google giúp người dùng
+A. soạn thảo văn bản.
+B. trình chiếu trực tuyến.
+*C. tạo lập các bảng tính.
+D. chỉnh sửa ảnh.
+Lời giải: Google Docs giúp soạn thảo văn bản, Google Sheets giúp tạo lập các bảng tính, Google Slides giúp trình chiếu trực tuyến.
+
+Câu 11. Vì sao việc dịch chương trình sang mã máy còn giúp bảo vệ chống đánh cắp ý tưởng hay sửa đổi phần mềm?
+A. Vì mã máy được mã hoá bằng mật khẩu của tác giả.
+*B. Vì mã máy rất khó đọc, hiểu.
+C. Vì mã máy chỉ chạy được khi có kết nối Internet.
+D. Vì mã máy tự xoá khi bị sao chép sang máy khác.
+Lời giải: Mã máy là dãy lệnh máy, rất khó đọc, hiểu nên việc dịch sang mã máy còn giúp bảo vệ chống đánh cắp ý tưởng hay sửa đổi phần mềm.
+
+Câu 12. Theo giấy phép GNU GPL 3.0, khi sao chép và phân phối một phần mềm nguồn mở theo giấy phép này, người phân phối
+A. không bao giờ được thu bất kì khoản phí nào cho việc chuyển giao phần mềm.
+B. được xoá thông tin về bản quyền gốc để ghi tên mình là tác giả phần mềm.
+C. phải bảo hành phần mềm trọn đời và chịu trách nhiệm mọi sai sót cho người nhận.
+*D. có quyền thu phí chuyển giao nhưng phải thông báo rõ bản quyền gốc và miễn trừ bảo hành.
+Lời giải: Theo GNU GPL 3.0, được sao chép và phân phối phần mềm; có quyền yêu cầu trả phí cho việc chuyển giao đó nhưng phải thông báo rõ ràng về bản quyền gốc và thông báo miễn trừ trách nhiệm bảo hành.
+
+Câu 13. Vì sao cần có giấy phép cho phần mềm nguồn mở?
+A. Vì phần mềm nguồn mở chỉ được phép bán cho các cơ quan nhà nước có giấy phép.
+B. Vì giấy phép giúp phần mềm nguồn mở chạy nhanh hơn và ít lỗi hơn trên mọi máy tính.
+C. Vì không có giấy phép thì phần mềm nguồn mở không thể cài đặt được vào máy tính.
+*D. Vì quyền sử dụng phần mềm nguồn mở mâu thuẫn với quy định bản quyền; giấy phép cấp cho người dùng các quyền vốn bị bản quyền cấm.
+Lời giải: Theo quy định bản quyền, quyền tạo bản sao, sửa đổi, nâng cấp, chuyển giao thuộc về tác giả; phần mềm nguồn mở lại cho người dùng các quyền đó. Chính vì sự mâu thuẫn này mà cần có giấy phép cho phần mềm nguồn mở, cung cấp cho người dùng các quyền vốn bị cấm bởi quy định bản quyền.
+
+Câu 14. Theo SGK, ưu điểm của phần mềm nguồn mở là
+A. được thiết kế chính xác theo yêu cầu riêng của từng khách hàng.
+*B. chi phí thấp, minh bạch, không bị phụ thuộc nhiều vào nhà cung cấp.
+C. luôn có tính năng nhiều hơn mọi phần mềm thương mại cùng loại.
+D. là nguồn thu nhập chính của các tổ chức làm phần mềm.
+Lời giải: Ưu điểm của phần mềm nguồn mở: chi phí thấp, minh bạch, không bị phụ thuộc nhiều vào nhà cung cấp. Thiết kế theo yêu cầu riêng và là nguồn thu nhập chính là đặc điểm của phần mềm thương mại.
+
+Câu 15. Về hỗ trợ kĩ thuật, phần mềm nguồn mở được SGK nhận xét như thế nào?
+A. Luôn được nhà cung cấp hỗ trợ kĩ thuật trọn đời.
+B. Được hỗ trợ kĩ thuật theo hợp đồng đã kí với người bán.
+*C. Không có, nhưng có thể được hỗ trợ từ cộng đồng.
+D. Không có và cũng không ai được phép hỗ trợ.
+Lời giải: Theo bảng so sánh, phần mềm thương mại nguồn đóng có hỗ trợ kĩ thuật; phần mềm nguồn mở thì không, nhưng có thể được hỗ trợ từ cộng đồng.
+
+Câu 16. Phần mềm thương mại “đóng gói” có đặc điểm nào sau đây?
+*A. Được thiết kế dựa trên yêu cầu chung của nhiều người, viết rất hoàn chỉnh và kèm công cụ cài đặt tự động.
+B. Được cung cấp kèm mã nguồn để người mua tự sửa đổi, nâng cấp và phân phối lại cho người khác.
+C. Chỉ dùng được qua trình duyệt web khi có Internet, không cần cài đặt vào máy tính.
+D. Được phát hành miễn phí theo giấy phép công cộng GNU GPL cho mọi người cùng phát triển.
+Lời giải: Phần mềm “đóng gói” được thiết kế dựa trên những yêu cầu chung của nhiều người, được viết rất hoàn chỉnh và kèm theo công cụ cài đặt tự động giúp người dùng dễ sử dụng; người bán có thể nâng cấp định kì.
+
+Câu 17. Theo SGK, phần mềm nguồn mở nào là hệ quản trị cơ sở dữ liệu có thể thay thế Oracle hay SQL server?
+*A. MySQL.
+B. Calc.
+C. Ubuntu.
+D. Impress.
+Lời giải: Trong lĩnh vực hệ quản trị cơ sở dữ liệu, MySQL và PostgreSQL là phần mềm nguồn mở có thể thay thế Oracle, SQL server. Calc là bảng tính, Impress là trình chiếu (bộ OpenOffice), Ubuntu là một phiên bản của LINUX.
+
+Câu 18. Theo SGK, việc chia sẻ mã nguồn để cùng phát triển phần mềm, dẫn tới sự ra đời của phần mềm nguồn mở, đã xuất hiện ở một số trường đại học ở Mỹ vào
+A. những năm 1940.
+B. những năm 1950.
+C. những năm 2000.
+*D. những năm 1970.
+Lời giải: Vào những năm 1970, trong một số trường đại học ở Mỹ đã xuất hiện việc chia sẻ mã nguồn để cùng phát triển phần mềm, dẫn tới sự ra đời của phần mềm nguồn mở.
+
+Câu 19. Một trường học cần phần mềm quản lí điểm làm đúng theo quy trình riêng của trường, có nhà cung cấp bảo hành theo hợp đồng. Loại phần mềm phù hợp nhất là
+A. phần mềm thương mại “đóng gói” bán rộng rãi cho mọi người.
+*B. phần mềm thương mại “đặt hàng”.
+C. phần mềm miễn phí tải trên mạng, không kèm mã nguồn.
+D. phần mềm nguồn mở do cộng đồng phát triển theo chuẩn chung.
+Lời giải: Phần mềm “đặt hàng” được thiết kế theo yêu cầu của từng khách hàng, không những được thiết kế chính xác theo yêu cầu mà còn được bảo hành theo hợp đồng; nó đáp ứng được nhu cầu riêng của trường.
+
+Câu 20. Theo SGK, giấy phép GNU GPL 3.0 được phát hành vào năm nào?
+A. 1970.
+B. 1997.
+*C. 2007.
+D. 2017.
+Lời giải: Giấy phép GNU GPL 3.0 phát hành năm 2007 (xem www.gnu.org/licenses/gpl.html).
+
+Câu 21. Một cửa hàng nhỏ cần soạn thảo văn bản và lập bảng tính nhưng không muốn mất chi phí mua bản quyền Word và Excel. Theo SGK, giải pháp phần mềm nguồn mở phù hợp là dùng
+A. Photoshop và GIMP.
+B. Oracle và SQL server.
+*C. Writer và Calc trong bộ OpenOffice.
+D. PowerPoint và Impress.
+Lời giải: Writer, Calc và Impress trong bộ OpenOffice là phần mềm nguồn mở cùng chức năng với Word, Excel và PowerPoint. Để soạn thảo văn bản và lập bảng tính, cửa hàng dùng Writer và Calc.
+
+Câu 22. Trong các cách chuyển giao phần mềm cho người sử dụng, cách nào đem lại cho người dùng nhiều quyền lợi nhất?
+A. Bán phần mềm dưới dạng mã máy kèm giấy phép sử dụng.
+*B. Cho sử dụng, cung cấp cả mã nguồn để có thể sửa, nâng cấp, phát triển và phân phối lại.
+C. Cho sử dụng miễn phí có điều kiện, không cung cấp mã nguồn để sửa đổi.
+D. Cho sử dụng miễn phí không điều kiện nhưng không cung cấp mã nguồn.
+Lời giải: Theo chiều hướng “mở dần”: bán dưới dạng mã máy; cho sử dụng miễn phí (có hoặc không điều kiện) nhưng không cung cấp mã nguồn; cho sử dụng phần mềm tự do kèm cả mã nguồn để sửa, nâng cấp, phát triển, phân phối lại. Cách cuối cùng mở nhất nên người dùng có nhiều quyền lợi nhất.
+
+Câu 23. Bạn Ngọc đang dùng Acrobat Reader để đọc và in các tệp pdf. Nay Ngọc muốn quét một ảnh thành bản pdf và chuyển tệp pdf sang định dạng Word. Theo SGK, Ngọc cần làm gì?
+A. Cài lại Acrobat Reader là có thêm các tính năng đó.
+B. Đổi tên tệp pdf thành tệp có đuôi .docx.
+C. Dùng Acrobat Reader trên một máy tính khác.
+*D. Mua bản thương mại Acrobat Pro DC.
+Lời giải: Acrobat Reader chỉ có thể đọc, ghi chú và in văn bản. Muốn có các tính năng cao hơn như soạn thảo, quét một ảnh thành bản pdf, kí, theo dõi vết chỉnh sửa, chuyển định dạng,... thì phải mua bản thương mại Acrobat Pro DC.
+
+Câu 24. Bạn Khang viết một chương trình Python, gửi tệp mã nguồn cho các bạn chạy thử nhưng ghi rõ: không ai được sửa đổi hay phân phối lại chương trình. Nhận định nào sau đây đúng?
+*A. Chương trình đó không phải phần mềm nguồn mở vì người dùng không được cấp quyền sửa đổi, phân phối lại theo giấy phép nguồn mở.
+B. Chương trình đó chắc chắn là phần mềm nguồn mở vì mọi chương trình viết bằng Python đều ở dạng mã nguồn.
+C. Chương trình đó là phần mềm chạy trên Internet vì tệp mã nguồn được gửi cho các bạn qua mạng.
+D. Chương trình đó là phần mềm thương mại “đóng gói” vì được gửi cho nhiều người cùng dùng.
+Lời giải: Phần mềm nguồn mở không chỉ cho xem mã nguồn mà còn cho người dùng quyền tự sửa đổi, cải tiến, phát triển, phân phối lại theo giấy phép. Khang không cho phép sửa đổi, phân phối lại nên chương trình không phải phần mềm nguồn mở, dù ở dạng mã nguồn.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trang web tải phần mềm làm việc với tệp pdf có hai bản: Acrobat Reader và Acrobat Pro DC.
+a) Acrobat Reader là phần mềm miễn phí, cho phép đọc, ghi chú và in văn bản pdf. (Đ)
+b) Theo SGK, Acrobat Reader được chuyển giao ở dạng mã nguồn để người dùng tự sửa đổi, phát triển. (S)
+c) Thông thường, phần mềm nguồn mở được nhà cung cấp bảo hành đầy đủ như phần mềm thương mại. (S)
+d) Phần mềm soạn thảo văn bản Microsoft Word là một ví dụ về phần mềm thương mại. (Đ)
+Lời giải: a) Đúng: Acrobat Reader là bản dùng miễn phí, chỉ có thể đọc, ghi chú và in văn bản. b) Sai: Acrobat Reader được cung cấp ở dạng mã máy, không phải dạng mã nguồn; người dùng không được sửa đổi. c) Sai: thông thường, phần mềm nguồn mở là tự do và không được bảo hành. d) Đúng theo SGK.
+
+Câu 2. Bạn Huy tải về một phần mềm nguồn mở được phát hành theo giấy phép GNU GPL 3.0.
+a) Huy được sao chép và phân phối phần mềm này cho bạn bè. (Đ)
+b) Nếu Huy sửa đổi phần mềm rồi phân phối bản sửa đổi, Huy được phép giữ kín mã nguồn phần đã sửa. (S)
+c) Bản sửa đổi của Huy phải nêu rõ đó là bản đã được thay đổi và chỉ rõ các thành phần được thay đổi. (Đ)
+d) Huy được phép đem bản sửa đổi bán dưới dạng phần mềm nguồn đóng của riêng mình. (S)
+Lời giải: a) Đúng: GNU GPL cho phép sao chép và phân phối phần mềm. b) Sai: phải công bố mã nguồn phần sửa đổi. c) Đúng theo GPL 3.0. d) Sai: phần thay đổi cũng phải áp dụng GNU GPL, tức phần mềm có nguồn gốc từ việc sửa đổi một phần mềm nguồn mở theo GPL cũng phải là phần mềm nguồn mở theo GPL.
+
+Câu 3. Về vai trò của phần mềm thương mại và phần mềm nguồn mở.
+a) Phần mềm thương mại là nguồn thu nhập chính của các tổ chức, cá nhân làm phần mềm chuyên nghiệp. (Đ)
+b) Đến nay, hầu như lĩnh vực nào của tin học cũng có các phần mềm nguồn mở có thể thay thế được các phần mềm nguồn đóng. (Đ)
+c) Khi phần mềm nguồn mở phát triển đủ mạnh, nó sẽ thay thế hoàn toàn phần mềm thương mại trong thực tế. (S)
+d) Theo SGK, Android là phần mềm thương mại dành riêng cho iPhone, iPad. (S)
+Lời giải: a) Đúng theo SGK. b) Đúng theo SGK. c) Sai: phần mềm nguồn mở chỉ đáp ứng nhu cầu chung; các nhu cầu riêng, phong phú hơn rất nhiều, cần phần mềm đặt hàng (thương mại); phần mềm thương mại còn là nguồn tài chính chủ yếu duy trì các tổ chức làm phần mềm. d) Sai: iOS là hệ điều hành thương mại cho iPhone, iPad; Android là phần mềm nguồn mở cho hầu hết các dòng điện thoại thông minh khác.
+
+Câu 4. Bạn Lan dùng phần mềm trực tuyến Google Docs để soạn thảo văn bản.
+a) Để sử dụng Google Docs, Lan cần có tài khoản Google và truy cập trang docs.google.com. (Đ)
+b) Văn bản Lan soạn được lưu tự động trên không gian lưu trữ của Lan trên đám mây của Google. (Đ)
+c) Muốn tạo một văn bản mới, Lan phải nháy chuột chọn một văn bản trong danh sách các văn bản đã soạn từ trước ở phía dưới trang. (S)
+d) Google Docs chỉ dùng được trên đúng chiếc máy tính mà Lan đã dùng để tạo tài khoản Google. (S)
+Lời giải: a) Đúng theo lưu ý của SGK. b) Đúng theo SGK. c) Sai: nháy chọn văn bản đã có là để sửa văn bản đó; muốn tạo mới thì nháy biểu tượng dấu + nhiều màu ở phần mẫu văn bản phía trên. d) Sai: phần mềm trực tuyến dùng được ở bất cứ đâu, bất cứ khi nào, trên bất cứ máy tính nào miễn là có kết nối Internet.

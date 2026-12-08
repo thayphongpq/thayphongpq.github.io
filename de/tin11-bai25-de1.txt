@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, ảnh bitmap là
+A. tập hợp các đường nét được tính bằng phương trình toán học.
+*B. tập hợp các điểm ảnh (pixel).
+C. tập hợp các kí tự văn bản được mã hoá theo bảng mã.
+D. tập hợp các mẫu âm thanh được lấy theo thời gian.
+Lời giải: Ảnh bitmap thường được chụp từ camera hay máy quét,... là tập hợp các điểm ảnh (pixel); mỗi điểm ảnh được gán một bộ giá trị biểu thị màu sắc, mật độ và cường độ tại điểm đó.
+
+Câu 2. Kí hiệu dpi dùng để đo độ phân giải của ảnh là viết tắt của cụm từ nào?
+A. digital picture image.
+B. data per image.
+C. dots per image.
+*D. dots per inch.
+Lời giải: Độ phân giải thường được xác định bởi số điểm ảnh trên một inch: dpi – dots per inch hay ppi – pixels per inch.
+
+Câu 3. Theo SGK, ảnh dùng để in thường có độ phân giải ít nhất là
+*A. 300 dpi.
+B. 30 dpi.
+C. 72 dpi.
+D. 3000 dpi.
+Lời giải: SGK nêu ví dụ: ảnh dùng để in thường có độ phân giải ít nhất là 300 dpi.
+
+Câu 4. Tệp tin chính của phần mềm GIMP, có thể lưu trữ nhiều lớp, độ trong suốt và nhiều thông tin khác của cùng một dự án, có định dạng nào?
+A. jpeg.
+B. bmp.
+*C. xcf.
+D. svg.
+Lời giải: Tệp tin chính của GIMP là xcf, có thể lưu trữ nhiều lớp, chứa thông tin về ảnh, độ trong suốt,... và nhiều thông tin khác cùng một dự án.
+
+Câu 5. Để chuyển giao diện GIMP sang chế độ một cửa sổ, em chọn lệnh nào?
+A. File → Open.
+*B. Windows → Single-window Mode.
+C. Image → Scale Image.
+D. Edit → Preferences.
+Lời giải: Chế độ mặc định của GIMP là nhiều cửa sổ; để chuyển sang chế độ một cửa sổ, chọn Windows → Single-window Mode.
+
+Câu 6. Trong GIMP, nút lệnh nào dùng để cắt ảnh, chỉ giữ lại phần ảnh được chọn?
+*A. Crop.
+B. Zoom.
+C. Rotate.
+D. Scale.
+Lời giải: Chọn nút lệnh Crop, kéo thả chuột để chọn phần ảnh được giữ lại, nhấn Enter để thực hiện cắt ảnh. Zoom dùng để phóng to, thu nhỏ; Rotate dùng để xoay ảnh.
+
+Câu 7. Trong GIMP, tổ hợp phím nào dùng để chọn nhanh công cụ xoay ảnh (Rotate)?
+A. Ctrl+R.
+B. Alt+R.
+C. Shift+C.
+*D. Shift+R.
+Lời giải: Chọn nút lệnh Rotate hoặc nhấn tổ hợp phím Shift+R để xoay ảnh. Shift+C là tổ hợp phím chọn công cụ cắt ảnh Crop.
+
+Câu 8. Để thay đổi kích thước và độ phân giải của ảnh trong GIMP, em chọn lệnh nào?
+A. File → Export.
+B. Windows → Single-window Mode.
+*C. Image → Scale Image.
+D. File → Open.
+Lời giải: Chọn Image → Scale Image, thay đổi các ô Width, Height (kích thước) hoặc X resolution, Y resolution (độ phân giải) rồi nháy nút Scale.
+
+Câu 9. Thành phần nào trong giao diện GIMP nằm dưới hộp công cụ và hiển thị các thuộc tính liên quan đến công cụ đang sử dụng?
+*A. Hộp tuỳ chọn công cụ.
+B. Thanh bảng chọn.
+C. Vùng hiển thị ảnh.
+D. Hộp quản lí lớp ảnh.
+Lời giải: Hộp tuỳ chọn công cụ nằm dưới hộp công cụ, hiển thị các thuộc tính liên quan đến công cụ đang sử dụng (ví dụ khi dùng Zoom thì có Zoom in, Zoom out).
+
+Câu 10. Một ảnh cỡ 4 × 6 inch có độ phân giải 300 dpi thì có bao nhiêu điểm ảnh theo chiều rộng và chiều dài?
+A. 75 × 50 pixel.
+*B. 1200 × 1800 pixel.
+C. 304 × 306 pixel.
+D. 12 000 × 18 000 pixel.
+Lời giải: Số điểm ảnh mỗi chiều = kích thước (inch) × độ phân giải: 4 × 300 = 1200 pixel và 6 × 300 = 1800 pixel.
+
+Câu 11. Một camera chụp được ảnh có kích thước 2560 × 1920 pixel. Theo SGK, camera này được gọi là camera bao nhiêu megapixel?
+A. 2,5 megapixel.
+B. 4,5 megapixel.
+*C. 5 megapixel.
+D. 50 megapixel.
+Lời giải: Ảnh có 2560 × 1920 = 4 915 200 điểm ảnh, xấp xỉ 5 triệu điểm ảnh nên được gọi là camera 5 megapixel (mega là triệu).
+
+Câu 12. Hai bức ảnh có cùng kích thước. Theo SGK, ảnh sắc nét hơn là ảnh
+A. có định dạng tệp bmp.
+B. có dung lượng tệp nhỏ hơn.
+C. được chụp bằng điện thoại mới hơn.
+*D. có độ phân giải cao hơn.
+Lời giải: Hai bức ảnh có cùng kích thước, ảnh sắc nét hơn là ảnh có độ phân giải cao hơn, chứa nhiều thông tin và có dung lượng lớn hơn.
+
+Câu 13. Khi dùng công cụ cắt ảnh trong GIMP và kéo thả chuột để chọn phần ảnh được giữ lại, phần ảnh bị cắt được hiển thị như thế nào?
+A. Bị xoá ngay khỏi màn hình.
+B. Được tô màu đỏ.
+C. Được phóng to lên.
+*D. Được hiển thị mờ đi.
+Lời giải: Khi kéo thả chuột chọn phần ảnh được giữ lại, phần ảnh bị cắt sẽ được hiển thị mờ đi; ảnh chỉ thực sự bị cắt khi nhấn phím Enter.
+
+Câu 14. Trong GIMP, ngoài cách dùng nút lệnh Zoom, em có thể phóng to hay thu nhỏ ảnh tại vị trí của con trỏ bằng cách nào?
+*A. Nhấn giữ phím Ctrl và lăn nút cuộn của chuột.
+B. Nhấn giữ phím Shift và nháy đúp chuột.
+C. Nhấn tổ hợp phím Shift+R.
+D. Nhấn phím Esc rồi kéo thả chuột.
+Lời giải: Có thể nhấn giữ phím Ctrl và lăn nút cuộn của chuột để phóng to hay thu nhỏ tại vị trí của con trỏ.
+
+Câu 15. Bạn Nam đã chỉnh sửa xong ảnh trong GIMP và muốn xuất ra tệp ảnh dạng jpg. Nam cần chọn lệnh nào?
+A. File → Open.
+*B. File → Export.
+C. Image → Scale Image.
+D. Edit → Preferences.
+Lời giải: Để xuất ảnh dạng jpg, chọn File → Export; hộp thoại Export Image xuất hiện để nhập tên, đường dẫn và chọn định dạng.
+
+Câu 16. Một ảnh có 600 × 900 điểm ảnh được in với độ phân giải 150 dpi. Ảnh in ra có kích thước là
+A. 2 × 3 inch.
+B. 3 × 4,5 inch.
+*C. 4 × 6 inch.
+D. 6 × 9 inch.
+Lời giải: Kích thước in = số điểm ảnh ÷ độ phân giải: 600 ÷ 150 = 4 inch và 900 ÷ 150 = 6 inch.
+
+Câu 17. Bạn Lan cần làm sáng một bức ảnh chụp bị thiếu sáng. Phần mềm nào sau đây phù hợp nhất?
+A. Inkscape.
+B. Microsoft Word.
+*C. GIMP.
+D. Microsoft PowerPoint.
+Lời giải: Ảnh chụp là ảnh bitmap; GIMP là phần mềm chỉnh sửa ảnh bitmap miễn phí. Inkscape là phần mềm thiết kế đồ hoạ vectơ, Word là phần mềm soạn thảo văn bản, PowerPoint là phần mềm trình chiếu.
+
+Câu 18. Một ảnh có 3000 × 3000 điểm ảnh, độ phân giải 100 dpi. Bạn Hoà chỉ đổi độ phân giải của ảnh thành 200 dpi (như ví dụ đổi độ phân giải trong SGK). Theo lưu ý trong SGK về thay đổi độ phân giải, kết quả là gì?
+A. Số điểm ảnh tăng lên 6000 × 6000, kích thước in vẫn là 30 × 30 inch.
+B. Số điểm ảnh giảm còn 1500 × 1500, kích thước in vẫn là 30 × 30 inch.
+C. Số điểm ảnh giữ nguyên, kích thước in tăng lên 60 × 60 inch.
+*D. Số điểm ảnh giữ nguyên, kích thước in giảm còn 15 × 15 inch.
+Lời giải: Khi thay đổi độ phân giải, số điểm ảnh vẫn giữ nguyên 3000 × 3000. Kích thước in = 3000 ÷ 200 = 15 inch mỗi chiều (trước đó là 3000 ÷ 100 = 30 inch).
+
+Câu 19. Bạn An chỉnh ảnh trong GIMP rồi dùng lệnh Save để lưu, nhưng không tìm thấy tệp jpg để gửi cho bạn. Giải thích nào đúng?
+*A. Lệnh Save trong GIMP chỉ lưu tệp đang làm việc ở định dạng xcf.
+B. Lệnh Save chỉ lưu được ảnh có độ phân giải dưới 72 dpi.
+C. GIMP không làm việc được với tệp ảnh jpeg.
+D. Tệp jpg chỉ được tạo ra khi chuyển GIMP sang chế độ một cửa sổ.
+Lời giải: Lệnh Save trong GIMP chỉ sử dụng để lưu tệp tin đang làm việc ở định dạng xcf. Muốn có tệp jpg cần dùng lệnh xuất ảnh File → Export. GIMP vẫn làm việc được với bmp, jpeg, png,...
+
+Câu 20. Bạn Minh đang kéo khung chọn phần ảnh cần giữ lại bằng công cụ cắt ảnh nhưng đổi ý, không muốn cắt nữa. Minh nhấn phím nào để bỏ chọn?
+A. Enter.
+*B. Esc.
+C. Ctrl.
+D. Shift.
+Lời giải: Khi cắt ảnh, nhấn phím Enter để thực hiện cắt ảnh, nhấn phím Esc để bỏ chọn ảnh.
+
+Câu 21. In một ảnh ở độ phân giải 300 dpi thì được ảnh in kích thước 8 × 8 inch. Để in chính ảnh đó (không đổi số điểm ảnh) với kích thước 4 × 4 inch thì cần độ phân giải
+*A. 600 dpi.
+B. 150 dpi.
+C. 300 dpi.
+D. 1200 dpi.
+Lời giải: Ảnh có 8 × 300 = 2400 điểm ảnh mỗi chiều. Để in 4 inch mỗi chiều cần độ phân giải 2400 ÷ 4 = 600 dpi (cao hơn 300 dpi).
+
+Câu 22. Trong hộp Rotate của GIMP, sau khi đã nhập góc quay, em muốn quay lại hình ảnh ban đầu thì nháy chuột vào nút nào?
+A. Rotate.
+B. Readjust.
+*C. Reset.
+D. Scale.
+Lời giải: Trong hộp Rotate, nháy nút Rotate để xoay hoặc nháy nút Reset nếu muốn quay lại hình ảnh ban đầu.
+
+Câu 23. Một ảnh số có 3000 × 2000 điểm ảnh. Khi in với độ phân giải 600 dpi, ảnh có kích thước xấp xỉ (làm tròn đến hàng phần trăm)
+A. 41,67 × 27,78 inch.
+B. 20 × 13,33 inch.
+C. 10 × 6,67 inch.
+*D. 5 × 3,33 inch.
+Lời giải: 3000 ÷ 600 = 5 inch; 2000 ÷ 600 ≈ 3,33 inch. (Ở 72 dpi được khoảng 41,67 × 27,78 inch; 150 dpi: 20 × 13,33 inch; 300 dpi: 10 × 6,67 inch.)
+
+Câu 24. Bạn Bình muốn in một ảnh vừa khít tờ giấy cỡ 8,5 × 11 inch với độ phân giải 300 dpi. Ảnh cần có ít nhất bao nhiêu điểm ảnh?
+A. 850 × 1100 điểm ảnh.
+*B. 2550 × 3300 điểm ảnh.
+C. 1275 × 1650 điểm ảnh.
+D. 5100 × 6600 điểm ảnh.
+Lời giải: Số điểm ảnh mỗi chiều = kích thước × độ phân giải: 8,5 × 300 = 2550 và 11 × 300 = 3300.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Minh dùng phần mềm GIMP để chỉnh các ảnh kỉ yếu của lớp trước khi in.
+a) GIMP là phần mềm nguồn mở, được sử dụng miễn phí để chỉnh sửa ảnh bitmap. (Đ)
+b) GIMP chỉ làm việc được với tệp ảnh định dạng bmp, không mở được ảnh jpeg hay png. (S)
+c) Minh có thể mở tệp ảnh bằng lệnh File → Open hoặc kéo thả tệp ảnh vào màn hình GIMP. (Đ)
+d) Chế độ hiển thị mặc định của GIMP là chế độ một cửa sổ. (S)
+Lời giải: a) Đúng theo SGK (GNU Image Manipulation Program). b) GIMP làm việc được với nhiều loại tệp như bmp, jpeg, png,... c) Đúng theo SGK. d) Chế độ mặc định là nhiều cửa sổ, mỗi cửa sổ hiển thị một chức năng; muốn dùng một cửa sổ thì chọn Windows → Single-window Mode.
+
+Câu 2. Một ảnh chụp có 2400 × 3000 điểm ảnh, độ phân giải 300 dpi.
+a) Ảnh có 7 200 000 điểm ảnh, tức là khoảng 7,2 megapixel. (Đ)
+b) Nếu in ở độ phân giải 300 dpi, ảnh in ra có kích thước 8 × 10 inch. (Đ)
+c) Nếu giảm kích thước ảnh mỗi chiều một nửa, giữ độ phân giải 300 dpi, thì số điểm ảnh vẫn là 2400 × 3000. (S)
+d) Nếu in ở độ phân giải 200 dpi, ảnh in ra có kích thước 12 × 15 inch, lớn hơn khi in ở 300 dpi. (Đ)
+Lời giải: a) 2400 × 3000 = 7 200 000 ≈ 7,2 triệu điểm ảnh. b) 2400 ÷ 300 = 8; 3000 ÷ 300 = 10. c) Khi thay đổi kích thước ảnh, số điểm ảnh thay đổi: còn 4 × 300 = 1200 và 5 × 300 = 1500, tức 1200 × 1500. d) 2400 ÷ 200 = 12; 3000 ÷ 200 = 15.
+
+Câu 3. Tìm hiểu giao diện của phần mềm GIMP.
+a) Thanh bảng chọn chứa các lệnh thường dùng liên quan đến tệp ảnh, các lệnh mở, lưu tệp ảnh. (Đ)
+b) Hộp quản lí lớp ảnh (Layer) và hộp quản lí kênh màu (Channels) nằm trong bảng công cụ. (S)
+c) Có thể quan sát và so sánh ảnh trước và sau mỗi bước chỉnh sửa bằng chế độ xem trước Split view. (Đ)
+d) Bảng công cụ chỉ chứa các lệnh mở và lưu tệp ảnh, không có công cụ chỉnh sửa. (S)
+Lời giải: a) Đúng theo SGK. b) Hộp quản lí lớp ảnh và kênh màu nằm ở phía dưới của các hộp chức năng (phần trên là Brushes, Patterns, Gradients). c) Đúng theo SGK. d) Bảng công cụ chứa các công cụ như di chuyển, sao chép, cắt phần ảnh đang chọn, thêm chữ, tạo hiệu ứng đặc biệt,...; lệnh mở, lưu tệp nằm ở thanh bảng chọn.
+
+Câu 4. Bạn Hằng có một ảnh chụp bị nghiêng, muốn xoay cho thẳng, cắt bớt phần thừa rồi xuất ra tệp ảnh.
+a) Trong hộp Rotate, Hằng có thể thay đổi giá trị góc quay (Angle) và tâm quay rồi nháy nút Rotate để xoay ảnh. (Đ)
+b) Khi cắt ảnh, Hằng có thể kéo thả các nút trên khung để thay đổi kích thước và vị trí của khung hình. (Đ)
+c) Ngay khi kéo thả xong khung chọn, ảnh tự động được cắt mà không cần nhấn phím nào. (S)
+d) Trong hộp thoại Export Image, muốn đổi định dạng ảnh thì nháy chuột vào ô Select File Type và chọn loại định dạng. (Đ)
+Lời giải: a) Đúng theo SGK. b) Đúng theo SGK. c) Phải nhấn phím Enter để hoàn thành việc cắt ảnh. d) Đúng theo SGK.

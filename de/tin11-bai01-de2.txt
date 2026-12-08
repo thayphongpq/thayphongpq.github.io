@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, những tiện ích nào sau đây được hệ điều hành cung cấp để nâng cao hiệu quả sử dụng máy tính?
+*A. Định dạng đĩa, nén tệp, kiểm tra lỗi đĩa cứng, cấu hình kết nối mạng.
+B. Soạn thảo văn bản, tạo bảng tính, làm bài trình chiếu.
+C. Chỉnh sửa ảnh, cắt ghép video, thiết kế đồ hoạ.
+D. Duyệt web, gửi thư điện tử, nhắn tin trên mạng xã hội.
+Lời giải: Một nhóm chức năng của hệ điều hành là cung cấp một số tiện ích giúp nâng cao hiệu quả sử dụng máy tính như định dạng đĩa, nén tệp, kiểm tra lỗi đĩa cứng, cấu hình kết nối mạng,... Các việc còn lại do phần mềm ứng dụng thực hiện.
+
+Câu 2. Trong giao diện đồ hoạ, cửa sổ là
+A. hình ảnh nhỏ, dễ gợi nhớ, đại diện cho một đối tượng.
+B. thanh nằm ở cạnh dưới màn hình chứa nút Start.
+*C. một vùng hình chữ nhật trên màn hình dành cho một ứng dụng.
+D. dòng nhắc để người dùng gõ lệnh theo cú pháp.
+Lời giải: Cửa sổ là một vùng hình chữ nhật trên màn hình dành cho một ứng dụng; cửa sổ có thể phóng to, thu nhỏ, ẩn đi hoặc đóng lại. Hình ảnh nhỏ dễ gợi nhớ là biểu tượng.
+
+Câu 3. Trong giao diện đồ hoạ, chuột là
+A. thiết bị lưu trữ dữ liệu lâu dài của máy tính, kể cả khi tắt máy.
+B. chương trình điều khiển giúp máy tính làm việc được với máy in.
+C. bảng liệt kê tên các tệp và thư mục con trong một thư mục.
+*D. phương tiện chỉ định điểm làm việc trên màn hình, thể hiện bởi một con trỏ màn hình.
+Lời giải: Chuột là phương tiện chỉ định điểm làm việc trên màn hình thể hiện bởi một con trỏ màn hình.
+
+Câu 4. Cụm từ “plug & play” trong hệ điều hành được hiểu là
+A. “chơi và học”.
+*B. “cắm và chạy” (cắm vào là chạy).
+C. “cài đặt và gỡ bỏ”.
+D. “kéo và thả”.
+Lời giải: Cơ chế plug & play (“cắm và chạy”, còn được hiểu là “cắm vào là chạy”) giúp hệ điều hành nhận biết các thiết bị ngoại vi ngay khi khởi động máy.
+
+Câu 5. Microsoft phát hành Windows XP vào năm nào?
+A. 1995.
+*B. 2001.
+C. 2009.
+D. 2015.
+Lời giải: Năm 2001, Microsoft phát hành Windows XP với nhiều cải tiến đáng kể về giao diện và hiệu suất làm việc.
+
+Câu 6. Theo SGK, biến thể nào của LINUX ra đời năm 2004?
+A. Red Hat.
+B. Suse.
+C. MacOS.
+*D. Ubuntu.
+Lời giải: Các biến thể của LINUX: Red Hat (viết năm 1994, phát hành rộng rãi năm 1999), Suse (1996), Ubuntu (2004). MacOS là hệ điều hành của Apple, không phải biến thể của LINUX.
+
+Câu 7. Hệ điều hành iOS của Apple được dùng cho thiết bị nào?
+*A. iPhone, iPad.
+B. Hầu hết các dòng điện thoại của các hãng khác.
+C. Các máy chủ của Microsoft.
+D. Các máy tính dòng PC.
+Lời giải: Hệ điều hành iOS của Apple dùng cho iPhone, iPad; Android của Google dùng cho hầu hết các dòng điện thoại khác.
+
+Câu 8. Theo SGK, giao tiếp gần NFC là
+A. một kiểu giao diện dòng lệnh của DOS.
+B. một tiện ích chỉnh sửa ảnh trên điện thoại.
+*C. một hình thức kết nối không dây mà hệ điều hành cho thiết bị di động chú trọng.
+D. một loại bộ nhớ chỉ đọc gắn trong thiết bị.
+Lời giải: Do tính di động mà hệ điều hành cho thiết bị di động chú trọng đến khả năng kết nối mạng không dây như wifi, Internet di động (3G, 4G, 5G,...), bluetooth hay giao tiếp gần NFC.
+
+Câu 9. Ở các thiết bị được điều khiển bởi bộ vi xử lí nhưng không có hệ điều hành, chương trình điều khiển được cài sẵn ở đâu?
+*A. Trong bộ nhớ ROM.
+B. Trên các tấm bìa đục lỗ.
+C. Trên một trang web.
+D. Trong một tệp tải về từ mạng xã hội.
+Lời giải: Ngày nay, có nhiều thiết bị được điều khiển bởi các bộ vi xử lí, cài sẵn chương trình ghi trong bộ nhớ ROM, bật lên là chạy không cần hệ điều hành.
+
+Câu 10. Vì sao khi chưa có hệ điều hành, hiệu quả khai thác sử dụng máy tính rất thấp?
+A. Vì máy tính khi đó chưa có bộ xử lí trung tâm.
+B. Vì máy tính khi đó chưa có bộ nhớ để chứa chương trình.
+C. Vì máy tính khi đó chỉ chạy được bằng pin.
+*D. Vì con người phải can thiệp vào hầu hết quá trình hoạt động của máy tính.
+Lời giải: Khi chưa có hệ điều hành, con người phải can thiệp vào hầu hết quá trình hoạt động của máy tính nên hiệu quả khai thác sử dụng máy tính rất thấp. Sự ra đời của hệ điều hành đã khắc phục tình trạng đó.
+
+Câu 11. Thời kì đầu, vì sao thiết bị ngoại vi nhiều khi gây phiền phức cho người sử dụng máy tính cá nhân?
+A. Vì thiết bị ngoại vi khi đó chỉ dùng được với siêu máy tính.
+B. Vì máy tính khi đó chưa có cổng nào để cắm thiết bị ngoại vi.
+*C. Vì mỗi thiết bị ngoại vi của một hãng đòi hỏi một phần mềm điều khiển riêng, khó cài đặt.
+D. Vì thiết bị ngoại vi khi đó tự động xoá dữ liệu trong máy.
+Lời giải: Thời kì đầu, mỗi thiết bị ngoại vi của một hãng đòi hỏi phải có một phần mềm điều khiển riêng, việc cài đặt không phải luôn dễ dàng với những người ít hiểu biết về tính năng của thiết bị ngoại vi và hoạt động của nó.
+
+Câu 12. Máy chủ, siêu máy tính khác máy tính cá nhân ở điểm nào được SGK nêu?
+A. Máy chủ, siêu máy tính hoàn toàn không cần hệ điều hành.
+*B. Máy chủ, siêu máy tính do kĩ sư vận hành, còn máy tính cá nhân dành cho người dùng phổ thông.
+C. Máy tính cá nhân chỉ dùng được giao diện dòng lệnh.
+D. Siêu máy tính chỉ dùng hệ điều hành Android.
+Lời giải: Khác với các máy chủ, siêu máy tính do kĩ sư vận hành, máy tính cá nhân dành cho người dùng phổ thông nên sự thân thiện, dễ sử dụng là tiêu chí quan trọng nhất.
+
+Câu 13. Theo SGK, điểm thay đổi quan trọng của Windows 95 so với các phiên bản Windows trước đó là gì?
+A. Lần đầu tiên Windows có giao diện đồ hoạ.
+B. Lần đầu tiên Windows chạy được trên bộ xử lí 64 bit.
+C. Lần đầu tiên Windows chạy được nhiều chương trình đồng thời.
+*D. Nhiều tính năng cơ bản của hệ điều hành được tích hợp trực tiếp vào Windows.
+Lời giải: Trong vòng 10 năm đầu, Windows chỉ là vỏ bọc đồ hoạ gọi các dịch vụ của DOS; chỉ từ Windows 95 nhiều tính năng cơ bản của hệ điều hành mới được tích hợp trực tiếp vào Windows. Giao diện đồ hoạ có từ phiên bản 1, đa nhiệm từ phiên bản 3, nâng cấp cho bộ xử lí 64 bit ở Windows XP.
+
+Câu 14. Phát biểu nào sau đây đúng về các phiên bản Windows 7, Windows 8, Windows 10 và Windows 11?
+*A. Là thế hệ mới với những thay đổi lớn so với Windows XP về độ an toàn, ổn định và hiệu quả sử dụng tài nguyên.
+B. Là các hệ điều hành mã nguồn mở, ai cũng có thể sửa đổi.
+C. Chỉ là vỏ bọc đồ hoạ, mọi việc đều gọi dịch vụ của DOS.
+D. Là các hệ điều hành dành riêng cho iPhone và iPad.
+Lời giải: Các phiên bản Windows 7 (2009), Windows 8 (2012), Windows 10 (2015) và Windows 11 (2021) là một thế hệ mới với những thay đổi lớn so với Windows XP về độ an toàn, ổn định và hiệu quả sử dụng tài nguyên.
+
+Câu 15. LINUX khác phần lớn các phiên bản UNIX thương mại chủ yếu ở điểm nào?
+A. LINUX không thể chạy đồng thời nhiều chương trình như UNIX.
+*B. LINUX là mã nguồn mở, còn UNIX thương mại có giá thành khá cao.
+C. LINUX chỉ chạy được trên máy chủ, không chạy trên máy tính cá nhân.
+D. LINUX là hệ điều hành thương mại do Microsoft phát triển.
+Lời giải: Phần lớn các phiên bản UNIX thương mại có giá thành khá cao. LINUX 1.0 được công bố dưới dạng mã nguồn mở cho phép bất cứ ai cũng có thể sử dụng và phát triển thêm; LINUX chạy trên cả máy tính cá nhân, máy chủ và thiết bị nhúng.
+
+Câu 16. Theo SGK, việc một số hệ điều hành máy tính cá nhân hỗ trợ giao tiếp bằng giọng nói thể hiện điều gì?
+A. Hệ điều hành không còn cần đến phần cứng.
+B. Máy tính không cần bộ nhớ để lưu chương trình.
+*C. Hệ điều hành ngày càng thân thiện, giúp người dùng giao tiếp với máy dễ dàng hơn.
+D. Máy tính chỉ dùng được giao diện dòng lệnh.
+Lời giải: Các hệ điều hành cho máy tính cá nhân càng ngày càng thân thiện, một số hệ điều hành đã hỗ trợ giao tiếp bằng giọng nói; giao diện chuyển từ dòng lệnh sang đồ hoạ và tích hợp nhận dạng tiếng nói.
+
+Câu 17. Câu “hệ điều hành là môi trường để chạy các ứng dụng” gắn với nhóm chức năng nào của hệ điều hành?
+A. Quản lí việc lưu trữ dữ liệu (quản lí tệp và thư mục).
+B. Cung cấp tiện ích như định dạng đĩa, nén tệp.
+*C. Tổ chức thực hiện các chương trình, điều phối tài nguyên cho các tiến trình xử lí.
+D. Quản lí thiết bị ngoại vi.
+Lời giải: Nhóm chức năng “tổ chức thực hiện các chương trình, điều phối tài nguyên cho các tiến trình xử lí trên máy tính”; nói cách khác, hệ điều hành là môi trường để chạy các ứng dụng.
+
+Câu 18. Giao diện của hệ điều hành cho thiết bị di động đặc biệt thân thiện nhờ đâu?
+*A. Nhận dạng hành vi của người dùng thông qua các cảm biến.
+B. Yêu cầu người dùng gõ lệnh theo đúng cú pháp.
+C. Bắt buộc dùng chuột và bàn phím rời.
+D. Chỉ hiển thị chữ, không dùng hình ảnh.
+Lời giải: Một khác biệt của hệ điều hành cho thiết bị di động là giao diện đặc biệt thân thiện nhờ nhận dạng hành vi của người dùng thông qua các cảm biến.
+
+Câu 19. Một phần mềm bảng tính cần mở một tệp dữ liệu đang lưu trên ổ đĩa. Theo SGK, phần mềm này làm thế nào?
+A. Tự điều khiển trực tiếp ổ đĩa để tìm và đọc tệp.
+B. Yêu cầu người dùng nạp thủ công tệp vào bộ nhớ bằng bìa đục lỗ.
+C. Tắt hệ điều hành rồi tự chạy một mình trên phần cứng.
+*D. Gọi dịch vụ mở tệp do hệ điều hành cung cấp.
+Lời giải: Hệ điều hành có các dịch vụ tìm kiếm tệp trong bộ nhớ ngoài, mở tệp, ghi dữ liệu vào tệp và đóng tệp. Các ứng dụng không tự điều khiển máy tính làm những việc này mà chỉ gọi các dịch vụ do hệ điều hành cung cấp.
+
+Câu 20. Một chiếc máy giặt chỉ có vài chế độ giặt cố định; một chiếc ti vi thông minh cho phép cài nhiều ứng dụng xem phim, duyệt web, chơi trò chơi. Nhận định nào sau đây phù hợp với SGK?
+A. Cả hai thiết bị đều bắt buộc phải cài hệ điều hành Windows.
+*B. Máy giặt chỉ làm một việc nên có thể không cần hệ điều hành; ti vi thông minh đa năng nên cần hệ điều hành.
+C. Cả hai thiết bị đều không bao giờ cần đến hệ điều hành.
+D. Máy giặt cần hệ điều hành, còn ti vi thông minh thì không cần.
+Lời giải: Chạy chương trình cài sẵn trong ROM, không cần hệ điều hành chỉ phù hợp với thiết bị chuyên dụng, chỉ làm một việc (như lò vi sóng trong SGK). Thiết bị đa năng cần nạp nhiều phần mềm, chọn phần mềm để chạy, điều phối tài nguyên nên cần hệ điều hành (SGK cũng nêu LINUX được dùng cho thiết bị nhúng như ti vi). Chỉ nói máy giặt "có thể" không cần hệ điều hành vì thực tế một số máy giặt thông minh đời mới vẫn có hệ điều hành.
+
+Câu 21. Bạn Nam mua một máy tính xách tay MacBook. Theo SGK, máy này thường dùng hệ điều hành nào?
+*A. macOS của Apple.
+B. Windows của Microsoft.
+C. Android của Google.
+D. DOS.
+Lời giải: Dòng máy Mac (MacBook, iMac) sử dụng hệ điều hành đồ hoạ macOS của Apple; dòng PC sử dụng Windows của Microsoft.
+
+Câu 22. Điện thoại của bạn Hoa đếm số bước chân và đo nhịp tim mỗi ngày. Theo SGK, đây là ví dụ về đặc điểm nào của thiết bị di động và hệ điều hành của nó?
+A. Cơ chế plug & play nhận biết thiết bị ngoại vi.
+B. Hệ điều hành đa người dùng.
+C. Giao diện dòng lệnh.
+*D. Có nhiều tiện ích hỗ trợ cá nhân, như ghi nhận tình trạng sức khoẻ.
+Lời giải: Điện thoại thông minh không chỉ dùng để nghe, gọi mà còn có rất nhiều tiện ích như chụp ảnh, quay phim, định vị, ghi nhận tình trạng sức khoẻ; hệ điều hành di động có nhiều tiện ích hỗ trợ cá nhân.
+
+Câu 23. Ông Tư lớn tuổi, không nhớ được các câu lệnh và muốn dùng máy tính dễ dàng. Theo SGK, loại giao diện nào phù hợp với ông và vì sao?
+A. Giao diện dòng lệnh, vì chỉ cần gõ đúng cú pháp.
+B. Giao diện dòng lệnh, vì có tính trực quan cao.
+*C. Giao diện đồ hoạ, vì trực quan, không phải nhớ cú pháp lệnh.
+D. Giao diện đồ hoạ, vì không cần dùng đến chuột hay biểu tượng.
+Lời giải: Giao diện dòng lệnh thiếu tính trực quan, đòi hỏi người dùng nhớ cú pháp của từng câu lệnh. Giao diện đồ hoạ với cửa sổ, biểu tượng, chuột có tính trực quan, giúp người sử dụng giao tiếp với máy dễ dàng hơn.
+
+Câu 24. Một máy tính cài Windows 3.0 (thuộc phiên bản 3, năm 1990). Người dùng muốn có cả chức năng kéo thả và các tính năng làm việc với mạng. Theo SGK, cần nâng cấp tối thiểu lên phiên bản nào?
+A. Windows 3.1.
+*B. Windows 3.11.
+C. Windows 95.
+D. Windows XP.
+Lời giải: Chức năng kéo thả có từ phiên bản 3.1, còn các tính năng làm việc với mạng bắt đầu có từ phiên bản 3.11. Vậy phiên bản thấp nhất có đủ cả hai là Windows 3.11; Windows 3.1 chưa có tính năng mạng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hệ điều hành LINUX.
+a) LINUX do Linus Torvalds viết vào năm 1991. (Đ)
+b) Red Hat và Suse là các biến thể ra đời từ LINUX. (Đ)
+c) Hệ điều hành Android của phần lớn điện thoại di động được xây dựng trên lõi của Windows. (S)
+d) LINUX chỉ dùng được cho máy tính cá nhân, không dùng cho máy chủ. (S)
+Lời giải: a) Đúng theo SGK. b) Đúng: đối với máy tính cá nhân đã có nhiều biến thể ra đời từ LINUX như Red Hat, Suse, Ubuntu. c) Android được xây dựng trên lõi của LINUX. d) LINUX dùng cho máy tính cá nhân, máy chủ và cả các thiết bị nhúng.
+
+Câu 2. Quan hệ giữa phần cứng, hệ điều hành và phần mềm ứng dụng.
+a) Ngay từ thời kì mới có máy tính, chưa có hệ điều hành, người dùng đã làm việc qua giao diện đồ hoạ với cửa sổ, biểu tượng và chuột. (S)
+b) Phần cứng là thiết bị xử lí thông tin. (Đ)
+c) Hệ điều hành không cung cấp môi trường giao tiếp nào với người sử dụng; chỉ phần mềm ứng dụng mới giao tiếp với người dùng. (S)
+d) Phần mềm ứng dụng nằm giữa người dùng và hệ điều hành; hệ điều hành nằm giữa phần mềm ứng dụng và phần cứng. (Đ)
+Lời giải: a) Khi chưa có hệ điều hành, người dùng phải nạp thủ công chương trình (băng giấy, bìa đục lỗ); giao diện đồ hoạ là bước phát triển sau giao diện dòng lệnh. b) Đúng theo SGK. c) Cung cấp môi trường giao tiếp với người sử dụng là một trong năm nhóm chức năng của hệ điều hành. d) Đúng: người dùng làm việc với phần mềm ứng dụng; hệ điều hành là môi trường trung gian giúp phần mềm ứng dụng khai thác phần cứng.
+
+Câu 3. Lịch sử phát triển của Windows.
+a) Windows XP là một trong các phiên bản hệ điều hành thành công nhất của Microsoft với số người sử dụng rất lớn. (Đ)
+b) Một thống kê năm 2018 cho thấy hơn 86% người dùng máy tính sử dụng Windows. (Đ)
+c) Windows phiên bản 3 (1990) chưa thể chạy nhiều chương trình đồng thời. (S)
+d) Windows là hệ điều hành mã nguồn mở do Linus Torvalds viết. (S)
+Lời giải: a) Đúng theo SGK. b) Đúng: Windows gần như thống trị thị trường hệ điều hành máy tính cá nhân. c) Phiên bản 3 (1990) bắt đầu có khả năng đa nhiệm, cho phép chạy nhiều chương trình đồng thời. d) Windows là hệ điều hành thương mại của Microsoft; hệ điều hành nguồn mở do Linus Torvalds viết là LINUX.
+
+Câu 4. Thiết bị di động và hệ điều hành của nó.
+a) iOS của Apple và Android của Google là hai hệ điều hành phổ biến cho thiết bị di động. (Đ)
+b) Người dùng thiết bị di động chủ yếu giao tiếp với máy bằng cách gõ lệnh theo cú pháp như trong DOS. (S)
+c) Thiết bị di động thường được trang bị màn hình cảm ứng và bàn phím ảo. (Đ)
+d) Máy tính bảng không phải là máy tính cá nhân vì không có bàn phím rời. (S)
+Lời giải: a) Đúng theo SGK. b) Thiết bị di động giao tiếp phổ biến nhờ các thao tác vuốt, chạm, lắc,... trên màn hình cảm ứng. c) Đúng theo SGK. d) Điện thoại thông minh, máy tính bảng (gọi chung là thiết bị di động) thực chất là các máy tính cá nhân.

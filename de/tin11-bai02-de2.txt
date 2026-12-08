@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, tiện ích kiểm tra đĩa (Check disk) dùng để
+A. tăng dung lượng của đĩa cứng lên gấp đôi.
+B. nén các tệp lớn thành tệp zip cho gọn.
+*C. khử các lỗi trên đĩa để việc đọc, ghi đĩa trở lại bình thường.
+D. gõ tiếng Việt khi soạn thảo văn bản.
+Lời giải: Tiện ích kiểm tra đĩa (Check disk) dùng để khử các lỗi tệp (liên cung mất liên kết, chồng chéo) và loại các cung hỏng để việc đọc, ghi đĩa trở lại bình thường.
+
+Câu 2. Theo SGK, đĩa cứng (HDD) là
+*A. loại đĩa kim loại phủ vật liệu từ tính, dữ liệu được đọc, ghi bởi các đầu từ.
+B. loại đĩa nhựa, dữ liệu được đọc bằng tia laser.
+C. loại chip nhớ chỉ lưu dữ liệu khi máy đang bật điện.
+D. loại thẻ nhớ gắn trong điện thoại thông minh.
+Lời giải: Đĩa cứng (HDD) là loại đĩa kim loại phủ vật liệu từ tính. Dữ liệu được đọc, ghi bởi các đầu từ theo các đường ghi.
+
+Câu 3. Thuật ngữ “bad sector” trên đĩa cứng chỉ
+A. một tệp chứa virus máy tính.
+B. một thư mục rỗng, không có tệp nào bên trong.
+C. một liên cung được dùng chung cho vài tệp.
+*D. cung bị hỏng về vật lí, đọc ghi không được.
+Lời giải: Bad sector là tình trạng một số cung bị hỏng về vật lí, đọc ghi không được, cần phải loại khỏi danh sách sử dụng. Liên cung dùng chung cho vài tệp là lỗi chồng chéo.
+
+Câu 4. Trong cửa sổ Properties của đĩa cứng, sau khi chọn Tools, muốn tối ưu hoá, hợp mảnh đĩa thì nháy nút nào?
+A. Check.
+*B. Optimize.
+C. Sharing.
+D. Customize.
+Lời giải: Chọn Check để kiểm tra và khắc phục lỗi đĩa; chọn Optimize để tối ưu hoá, hợp mảnh.
+
+Câu 5. Theo SGK, sau khi được cài đặt, các tiện ích như nén dữ liệu zip hay bộ gõ bàn phím Unikey
+A. thay thế hoàn toàn hệ điều hành đang dùng.
+*B. được tích hợp như một dịch vụ trên hệ điều hành.
+C. chỉ chạy được trên điện thoại thông minh.
+D. tự động bị xoá mỗi khi tắt máy.
+Lời giải: Có những tiện ích không có sẵn, được cài đặt sau. Sau khi được cài đặt, chúng được tích hợp như một dịch vụ trên hệ điều hành, ví dụ các tiện ích nén dữ liệu zip hay bộ gõ bàn phím Unikey.
+
+Câu 6. Trên màn hình nền Windows, thanh công việc (Taskbar) cùng nút Start giúp người dùng
+A. kiểm tra và sửa lỗi đĩa cứng.
+B. đổi tên các tệp và thư mục.
+C. hiển thị dung lượng pin và mức loa.
+*D. truy cập nhanh các phần mềm ứng dụng.
+Lời giải: Truy cập nhanh các phần mềm ứng dụng nhờ thanh công việc hay nút Start. Dung lượng pin, mức loa được hiển thị trên thanh trạng thái.
+
+Câu 7. Tiện ích File Explorer của Windows dùng để
+*A. quản lí tệp và thư mục.
+B. đặt lịch, hẹn giờ, nhắc việc.
+C. quản lí danh bạ điện thoại.
+D. gõ tiếng Việt có dấu.
+Lời giải: Sử dụng tiện ích File Explorer của Windows để quản lí tệp và thư mục: xem nội dung thư mục, tạo mới, đổi tên, xoá, di chuyển thư mục.
+
+Câu 8. Trên Ubuntu, khi nháy nút phải chuột vào một tệp, lệnh Rename trong bảng chọn dùng để
+A. nén tệp.
+B. xoá tệp.
+*C. đổi tên tệp.
+D. gửi tệp đi.
+Lời giải: Rename là đổi tên. Nén tệp là Compress..., xoá tệp là Move to Trash, gửi tệp là Send to...
+
+Câu 9. Theo SGK, các thiết bị di động như điện thoại thông minh, máy tính bảng thực tế cũng là
+A. máy chủ.
+B. siêu máy tính.
+C. thiết bị không cần hệ điều hành.
+*D. máy tính cá nhân.
+Lời giải: Các thiết bị di động thực tế cũng là máy tính cá nhân; hệ điều hành của chúng có giao diện người dùng nhiều điểm tương đồng với máy tính.
+
+Câu 10. Tệp trên đĩa cứng bị phân mảnh khi
+A. tệp bị nhiễm virus và mất một phần dữ liệu.
+B. tệp được nén lại bằng tiện ích zip.
+*C. các phần của tệp được ghi vào những vùng trống nằm trên các đường ghi khác nhau.
+D. tệp được đổi sang tên mới.
+Lời giải: Khi ghi tệp, hệ điều hành sẽ tìm các vùng trống trên đĩa để ghi, những vùng này có thể nằm trên các đường ghi khác nhau làm tệp bị phân mảnh.
+
+Câu 11. Theo SGK, một liên cung (cluster) trên đĩa cứng thường gồm bao nhiêu cung?
+*A. 8 cung.
+B. 2 cung.
+C. 16 cung.
+D. 512 cung.
+Lời giải: Việc đọc, ghi được thực hiện theo đơn vị liên cung (cluster), thường gồm 8 cung.
+
+Câu 12. Theo SGK, ở Nhiệm vụ 1 (sử dụng chức năng cơ bản của hệ điều hành cho máy tính cá nhân), học sinh có thể thực hành với hệ điều hành nào?
+A. Chỉ iOS.
+*B. Windows hoặc Ubuntu.
+C. Chỉ Android.
+D. Chỉ DOS.
+Lời giải: Nhiệm vụ 1 thực hành với hệ điều hành Windows hoặc hệ điều hành mã nguồn mở Ubuntu. iOS, Android là hệ điều hành cho thiết bị di động.
+
+Câu 13. Trên điện thoại thông minh, ứng dụng nào dùng để đặt nhắc hẹn và đếm thời gian tiến, lùi?
+*A. Đồng hồ.
+B. Danh bạ.
+C. Tệp.
+D. Thời tiết.
+Lời giải: Đồng hồ là tiện ích cơ bản của hệ điều hành di động, cho phép đặt nhắc hẹn (một lần hay định kì) và đếm thời gian tiến hay lùi.
+
+Câu 14. Giả sử mỗi liên cung trên một đĩa cứng có dung lượng 4096 byte và đĩa đọc, ghi theo đơn vị liên cung. Một tệp có dung lượng 10 000 byte cần ít nhất bao nhiêu liên cung để lưu?
+A. 1 liên cung.
+B. 2 liên cung.
+C. 20 liên cung.
+*D. 3 liên cung.
+Lời giải: 2 liên cung chỉ chứa 8192 byte, chưa đủ 10 000 byte; 3 liên cung chứa 12 288 byte. Vậy cần ít nhất 3 liên cung.
+
+Câu 15. Vì sao hợp mảnh (tối ưu hoá) giúp tăng tốc độ truy cập đĩa cứng?
+A. Vì hợp mảnh làm tăng dung lượng của đĩa cứng.
+B. Vì hợp mảnh xoá bớt các tệp ít dùng.
+*C. Vì các liên cung của một tệp được ghi liên tục, giảm hoạt động di chuyển đầu từ.
+D. Vì hợp mảnh làm đĩa cứng quay chậm lại.
+Lời giải: Việc tổ chức lại tệp sao cho các liên cung của một tệp được ghi liên tục, giảm hoạt động di chuyển đầu từ sẽ giúp tăng tốc độ truy cập đĩa cứng.
+
+Câu 16. Bạn Bình muốn đưa một bản của thư mục “Anh lop 11A” từ ổ D sang USB nhưng vẫn giữ thư mục ở ổ D. Trong File Explorer, Bình dùng lệnh nào?
+A. Move to.
+*B. Copy to.
+C. Delete.
+D. Rename.
+Lời giải: Copy to tạo thêm một bản ở nơi mới, thư mục ở chỗ cũ vẫn còn. Move to thì ở chỗ cũ không còn thư mục.
+
+Câu 17. Bạn Tú muốn kiểm tra và sửa lỗi ổ đĩa E trên Windows. Thứ tự thao tác nào sau đây đúng?
+A. Chọn Tools → nháy nút phải chuột vào ổ E → chọn Optimize.
+B. Nháy đúp chuột vào ổ E → chọn Delete → chọn Check.
+*C. Trong File Explorer nháy nút phải chuột vào ổ E, chọn Properties → chọn Tools → chọn Check.
+D. Trong File Explorer nháy nút phải chuột vào ổ E, chọn Rename → chọn Optimize.
+Lời giải: Bước 1: dùng File Explorer, nháy nút phải chuột vào ổ đĩa, chọn Properties. Bước 2: chọn Tools. Bước 3: chọn Check để kiểm tra và khắc phục lỗi đĩa (Optimize là hợp mảnh).
+
+Câu 18. Trên Ubuntu, Lan muốn mở tệp văn bản .docx bằng phần mềm soạn thảo LibreOffice Writer. Trong bảng chọn khi nháy nút phải chuột vào tệp, Lan chọn lệnh nào?
+*A. Open With LibreOffice Writer.
+B. Compress...
+C. Properties.
+D. Send to...
+Lời giải: Lệnh Open With LibreOffice Writer chạy ứng dụng LibreOffice Writer để mở tệp. Cũng có thể nháy đúp chuột vào tệp dữ liệu để kích hoạt ứng dụng tương ứng.
+
+Câu 19. Bạn Nga muốn biết máy tính đang có kết nối mạng không và còn bao nhiêu pin. Nga nhìn vào đâu trên màn hình nền?
+A. Vùng lệnh của File Explorer.
+*B. Thanh trạng thái.
+C. Cửa sổ Properties của ổ đĩa.
+D. Danh bạ.
+Lời giải: Thanh trạng thái hiển thị các biểu tượng cho biết trạng thái làm việc của máy tính như kết nối mạng, dung lượng pin, mức loa, chế độ bàn phím.
+
+Câu 20. Bạn Hùng vừa là bạn cùng lớp 11A vừa ở câu lạc bộ bóng đá với Mai. Theo SGK, trong tiện ích danh bạ của Mai thì
+A. số của Hùng chỉ được đăng kí vào một trong hai nhóm.
+B. Mai phải lưu số của Hùng hai lần với hai tên khác nhau.
+C. danh bạ không có chức năng quản lí nhóm.
+*D. số của Hùng có thể được đăng kí vào cả nhóm “Lớp 11A” và nhóm “CLB bóng đá”.
+Lời giải: Tiện ích danh bạ có chức năng quản lí nhóm: mỗi nhóm có thể gồm nhiều số điện thoại, mỗi số điện thoại có thể thuộc nhiều nhóm.
+
+Câu 21. Nhiệm vụ 3 của bài thực hành dùng các tiện ích của hệ điều hành Android hoặc iOS. Hai hệ điều hành này phổ biến trên loại thiết bị nào?
+A. Máy chủ.
+B. Lò vi sóng.
+C. Siêu máy tính.
+*D. Thiết bị di động.
+Lời giải: Hai hệ điều hành phổ biến cho thiết bị di động là iOS của Apple và Android của Google.
+
+Câu 22. Theo SGK, khả năng đếm thời gian chính xác đến 1% giây của một tiện ích trên điện thoại đặc biệt cần cho hoạt động nào?
+A. Gọi điện thoại cho người thân.
+*B. Đo các kỉ lục thể thao.
+C. Xem ảnh trong bộ sưu tập.
+D. Soạn tin nhắn.
+Lời giải: Đồng hồ có khả năng đếm thời gian chính xác đến 1% giây, rất cần cho các hoạt động cần độ chính xác cao như đo các kỉ lục thể thao.
+
+Câu 23. Điện thoại của Nam báo sắp đầy bộ nhớ vì cài quá nhiều trò chơi không còn chơi. Theo SGK, Nam nên làm gì?
+A. Xoá hết các số điện thoại trong danh bạ.
+B. Tắt hết các lời nhắc hẹn giờ trong đồng hồ.
+*C. Vào Cài đặt, mở mục quản lí ứng dụng và xoá các ứng dụng không cần thiết.
+D. Chuyển điện thoại sang chế độ chia đôi màn hình.
+Lời giải: Tiện ích quản lí ứng dụng (Cài đặt → Quản lý ứng dụng) cho phép xem các ứng dụng được tải và cài trên máy và xoá ứng dụng không cần thiết.
+
+Câu 24. Các thao tác tạo mới, đổi tên, xoá, di chuyển thư mục thuộc nhóm chức năng nào của hệ điều hành?
+*A. Quản lí việc lưu trữ dữ liệu (quản lí tệp và thư mục).
+B. Quản lí thiết bị (CPU, bộ nhớ, thiết bị ngoại vi).
+C. Tổ chức thực hiện các chương trình, điều phối tài nguyên.
+D. Cung cấp một số tiện ích như định dạng đĩa, nén tệp.
+Lời giải: Tạo mới, đổi tên, xoá, di chuyển thư mục là các thao tác quản lí tệp và thư mục, thuộc nhóm chức năng quản lí việc lưu trữ dữ liệu.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Khánh tìm hiểu tiện ích kiểm tra đĩa và hợp mảnh trên Windows.
+a) Việc hợp mảnh có thể mất nhiều thời gian nếu đĩa có dung lượng lớn. (Đ)
+b) Hợp mảnh có tác dụng với mọi loại bộ nhớ, kể cả thẻ nhớ và USB. (S)
+c) Tình trạng có vài tệp liên kết đến cùng một liên cung được gọi là tình trạng chồng chéo. (Đ)
+d) Chạy tiện ích kiểm tra đĩa sẽ xoá toàn bộ dữ liệu trên ổ đĩa đó. (S)
+Lời giải: a) Đúng theo lưu ý trong SGK. b) Chức năng hợp mảnh chỉ có tác dụng đối với đĩa từ. c) Đúng theo SGK. d) Kiểm tra đĩa chỉ khử các lỗi để việc đọc, ghi đĩa trở lại bình thường, không xoá dữ liệu.
+
+Câu 2. Bạn Hưng thực hành quản lí tệp trên Ubuntu.
+a) Ubuntu là hệ điều hành mã nguồn mở. (Đ)
+b) Lệnh Move to Trash trong bảng chọn nút phải chuột dùng để xoá tệp (đưa vào thùng rác). (Đ)
+c) Trên Ubuntu không thể kích hoạt ứng dụng bằng cách nháy đúp chuột vào tệp. (S)
+d) Ubuntu chỉ có giao diện dòng lệnh, không có cửa sổ và biểu tượng. (S)
+Lời giải: a) Đúng theo SGK. b) Đúng. c) Nháy đúp chuột vào biểu tượng của tệp ứng dụng hoặc tệp dữ liệu để kích hoạt ứng dụng tương ứng. d) Màn hình nền của Ubuntu là giao diện đồ hoạ với cửa sổ ứng dụng, biểu tượng, thanh trạng thái, danh mục ứng dụng.
+
+Câu 3. Tìm hiểu về tiện ích của hệ điều hành máy tính cá nhân.
+a) Ứng dụng tính toán, chụp ảnh màn hình, gõ tiếng Việt là những ví dụ về tiện ích. (Đ)
+b) Tiện ích kiểm tra kết nối mạng có thể được cài đặt cùng với hệ điều hành. (Đ)
+c) Mọi tiện ích đều có sẵn khi cài hệ điều hành, người dùng không thể cài thêm tiện ích nào. (S)
+d) Phần mềm quét virus không phải là tiện ích vì không giúp nâng cao hiệu quả làm việc với máy tính. (S)
+Lời giải: a), b) Đúng theo SGK. c) Có những tiện ích không có sẵn, được cài đặt sau. d) SGK nêu quét virus là ví dụ về phần mềm nâng cao hiệu quả làm việc với máy tính, tức là một tiện ích.
+
+Câu 4. Bạn Quân thực hành các tiện ích trên điện thoại thông minh.
+a) Quân có thể truy cập danh bạ để gọi điện thoại nhanh. (Đ)
+b) Quân có thể đặt hẹn một công việc hằng ngày để được nhắc hằng ngày. (Đ)
+c) Muốn xoá một người khỏi danh bạ, Quân phải cài đặt lại hệ điều hành của điện thoại. (S)
+d) Tiện ích danh bạ không cho phép chia sẻ thông tin danh bạ cho người khác. (S)
+Lời giải: a), b) Đúng theo SGK. c) Xoá một người khỏi danh bạ là chức năng có sẵn của tiện ích danh bạ. d) Tiện ích danh bạ cho phép chia sẻ thông tin danh bạ.

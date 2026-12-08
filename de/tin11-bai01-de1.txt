@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nhóm chức năng nào sau đây là một nhóm chức năng của hệ điều hành?
+A. Soạn thảo văn bản và trình chiếu bài giảng.
+*B. Quản lí việc lưu trữ dữ liệu (quản lí tệp và thư mục).
+C. Chỉnh sửa ảnh và làm phim hoạt hình.
+D. Thiết kế đồ hoạ và vẽ hình minh hoạ.
+Lời giải: Hệ điều hành có năm nhóm chức năng: quản lí thiết bị; quản lí việc lưu trữ dữ liệu (tệp và thư mục); tổ chức thực hiện các chương trình, điều phối tài nguyên; cung cấp môi trường giao tiếp với người sử dụng; cung cấp một số tiện ích. Soạn thảo, chỉnh ảnh, thiết kế đồ hoạ là việc của phần mềm ứng dụng.
+
+Câu 2. Theo SGK, cơ chế plug & play lần đầu tiên được sử dụng ở phiên bản Windows nào?
+A. Windows 1.
+B. Windows 3.1.
+C. Windows XP.
+*D. Windows 95.
+Lời giải: Windows 95 (1995) tích hợp trực tiếp nhiều tính năng cơ bản của hệ điều hành, có bảng chọn Start, thanh công việc,... và cơ chế plug & play lần đầu tiên được sử dụng.
+
+Câu 3. Theo SGK, các tính năng làm việc với mạng của Windows bắt đầu có từ phiên bản nào?
+*A. Windows 3.11.
+B. Windows 95.
+C. Windows XP.
+D. Windows 1.
+Lời giải: Phiên bản 3 (1990) bắt đầu có khả năng đa nhiệm; chức năng kéo thả có từ phiên bản 3.1; các tính năng làm việc với mạng bắt đầu có từ phiên bản 3.11.
+
+Câu 4. Thành phần nào sau đây KHÔNG phải là thành phần cơ bản của giao diện đồ hoạ được nêu trong SGK?
+A. Cửa sổ.
+B. Biểu tượng.
+*C. Ổ đĩa cứng.
+D. Chuột.
+Lời giải: Một số thành phần cơ bản của giao diện đồ hoạ gồm cửa sổ, biểu tượng và chuột (thể hiện bởi con trỏ màn hình). Ổ đĩa cứng là thiết bị lưu trữ (phần cứng), không phải thành phần của giao diện.
+
+Câu 5. Phiên bản 1 của hệ điều hành Windows được phát hành vào năm nào?
+*A. 1985.
+B. 1990.
+C. 1995.
+D. 2001.
+Lời giải: Phiên bản 1 của Windows phát hành vào năm 1985 với giao diện đồ hoạ. Năm 1990 là phiên bản 3, năm 1995 là Windows 95, năm 2001 là Windows XP.
+
+Câu 6. Hệ điều hành LINUX do ai viết?
+A. Bill Gates.
+*B. Linus Torvalds.
+C. Steve Jobs.
+D. Tim Berners-Lee.
+Lời giải: Ý tưởng xây dựng hệ điều hành kiểu UNIX chạy trên máy tính cá nhân chỉ thực sự thành công với hệ điều hành LINUX do Linus Torvalds viết.
+
+Câu 7. Hệ điều hành Android dùng cho thiết bị di động là sản phẩm của hãng nào?
+A. Apple.
+B. Microsoft.
+*C. Google.
+D. Red Hat.
+Lời giải: Hai hệ điều hành phổ biến cho thiết bị di động là iOS của Apple (dùng cho iPhone, iPad) và Android của Google (dùng cho hầu hết các dòng điện thoại khác).
+
+Câu 8. Dòng máy tính cá nhân Mac (MacBook, iMac) sử dụng hệ điều hành đồ hoạ nào?
+A. Windows.
+B. Android.
+C. Ubuntu.
+*D. macOS.
+Lời giải: Hai dòng máy tính cá nhân chủ đạo là dòng Mac (MacBook, iMac) sử dụng hệ điều hành đồ hoạ macOS của Apple và dòng PC sử dụng hệ điều hành đồ hoạ Windows của Microsoft.
+
+Câu 9. Theo SGK, thiết bị nhúng là
+A. máy chủ phục vụ nhiều người dùng truy cập cùng lúc qua mạng.
+B. máy tính để bàn cài và chạy được nhiều phần mềm ứng dụng khác nhau.
+C. thiết bị lưu trữ ngoài được cắm vào máy tính qua cổng USB.
+*D. thiết bị có phần mềm được tích hợp vào phần cứng và được thiết kế riêng.
+Lời giải: Thiết bị nhúng là các thiết bị có phần mềm được tích hợp vào phần cứng và được thiết kế riêng như ti vi, xe ô tô tự lái,...
+
+Câu 10. Vì sao sự thân thiện, dễ sử dụng là tiêu chí quan trọng nhất đối với hệ điều hành máy tính cá nhân?
+*A. Vì máy tính cá nhân dành cho người dùng phổ thông, không phải do kĩ sư vận hành.
+B. Vì máy tính cá nhân luôn có cấu hình mạnh hơn siêu máy tính.
+C. Vì máy tính cá nhân chỉ chạy được một phần mềm ứng dụng.
+D. Vì máy tính cá nhân không thể kết nối thiết bị ngoại vi.
+Lời giải: Khác với máy chủ, siêu máy tính do kĩ sư vận hành, máy tính cá nhân dành cho người dùng phổ thông nên sự thân thiện, dễ sử dụng là tiêu chí quan trọng nhất.
+
+Câu 11. Nhược điểm chính của giao diện dòng lệnh như trong hệ điều hành DOS là gì?
+A. Không thể xoá được tệp trên ổ đĩa.
+*B. Thiếu tính trực quan, người dùng phải nhớ cú pháp của từng câu lệnh.
+C. Không quản lí được thư mục trên ổ đĩa.
+D. Bắt buộc phải dùng chuột để ra lệnh.
+Lời giải: Giao diện dòng lệnh đơn giản nhưng thiếu tính trực quan, đòi hỏi người dùng phải nhớ cú pháp của từng câu lệnh. DOS vẫn xoá được tệp, quản lí được thư mục bằng lệnh gõ từ bàn phím.
+
+Câu 12. Trong vòng 10 năm đầu, về cơ bản Windows là
+A. một hệ điều hành chỉ có giao diện dòng lệnh.
+B. một hệ điều hành mã nguồn mở.
+*C. một vỏ bọc đồ hoạ, từ đó gọi các dịch vụ của DOS.
+D. một hệ điều hành dành cho điện thoại di động.
+Lời giải: Trong vòng 10 năm đầu, Windows chỉ là một vỏ bọc đồ hoạ và từ đó gọi các dịch vụ của DOS; chỉ từ Windows 95 nhiều tính năng cơ bản của hệ điều hành mới được tích hợp trực tiếp vào Windows.
+
+Câu 13. Phát biểu nào sau đây về LINUX là đúng?
+A. LINUX là một phiên bản UNIX thương mại, có giá thành khá cao.
+B. LINUX là hệ điều hành do Apple phát triển cho dòng máy Mac.
+*C. Phiên bản LINUX 1.0 được công bố năm 1994 dưới dạng mã nguồn mở.
+D. LINUX do Microsoft phát hành năm 1985 cùng với Windows 1.
+Lời giải: Phiên bản LINUX 1.0 được công bố chính thức năm 1994 dưới dạng mã nguồn mở cho phép bất cứ ai cũng có thể sử dụng và phát triển thêm.
+
+Câu 14. Theo SGK, hệ điều hành Android của phần lớn điện thoại di động được xây dựng
+A. trên nền hệ điều hành Windows XP.
+B. từ hệ điều hành DOS.
+C. dựa trên hệ điều hành iOS.
+*D. trên lõi của LINUX.
+Lời giải: Đã có nhiều biến thể ra đời từ LINUX như Red Hat, Suse, Ubuntu, thậm chí hệ điều hành Android của phần lớn điện thoại di động cũng được xây dựng trên lõi của LINUX.
+
+Câu 15. Theo SGK, các thiết bị di động giao tiếp phổ biến nhờ những thao tác nào?
+*A. Vuốt, chạm, lắc,...
+B. Gõ lệnh theo đúng cú pháp.
+C. Kéo thả bằng chuột có dây.
+D. Chỉ dùng bàn phím rời và chuột.
+Lời giải: Các thiết bị di động phần lớn nhỏ, gọn và giao tiếp phổ biến nhờ các thao tác vuốt, chạm, lắc,...; chúng thường có màn hình cảm ứng, bàn phím ảo và nhiều cảm biến.
+
+Câu 16. Theo SGK, Red Hat là
+A. một phiên bản của hệ điều hành Windows do Microsoft phát hành.
+*B. một biến thể của LINUX dành cho máy tính cá nhân.
+C. hệ điều hành của Apple dùng cho iPhone, iPad.
+D. hệ điều hành dòng lệnh của Microsoft có trước Windows.
+Lời giải: Đối với máy tính cá nhân, đã có nhiều biến thể ra đời từ LINUX như Red Hat (viết năm 1994 và phát hành rộng rãi năm 1999), Suse (1996), Ubuntu (2004).
+
+Câu 17. Thời kì mới có máy tính, khi chưa có hệ điều hành, người sử dụng chạy một chương trình bằng cách nào?
+*A. Nạp thủ công chương trình vào bộ nhớ, ví dụ nhập chương trình mã hoá trên bìa đục lỗ.
+B. Nháy đúp chuột vào biểu tượng của chương trình trên màn hình nền.
+C. Chạm vào biểu tượng chương trình trên màn hình cảm ứng.
+D. Ra lệnh bằng giọng nói cho máy tính tự tìm và chạy chương trình.
+Lời giải: Thời kì mới có máy tính, chưa có hệ điều hành, người sử dụng phải nạp thủ công chương trình vào bộ nhớ như gõ lệnh hay nhập chương trình được mã hoá trên băng giấy hoặc bìa đục lỗ, sau đó nhấn một phím trên bàn điều khiển và đợi kết quả.
+
+Câu 18. Trong mối quan hệ giữa phần cứng, hệ điều hành và phần mềm ứng dụng, phần cứng đóng vai trò gì?
+A. Là môi trường trung gian giúp phần mềm ứng dụng khai thác máy tính.
+B. Là phần mềm phục vụ một nhu cầu cụ thể của người dùng.
+*C. Là thiết bị xử lí thông tin.
+D. Là giao diện để người dùng ra lệnh cho máy tính.
+Lời giải: Phần cứng là thiết bị xử lí thông tin; hệ điều hành là môi trường trung gian giúp phần mềm ứng dụng khai thác phần cứng.
+
+Câu 19. Bạn An cắm một con chuột mới vào máy tính cài Windows 10. Máy tự nhận ra chuột và An dùng được ngay mà không phải tự cài chương trình điều khiển. Tính năng nào của hệ điều hành đã giúp An?
+A. Đa nhiệm.
+B. Kéo thả.
+C. Giao diện dòng lệnh.
+*D. Plug & play.
+Lời giải: Cơ chế plug & play (cắm và chạy) giúp hệ điều hành nhận biết các thiết bị ngoại vi và có thể hỗ trợ cài đặt chương trình điều khiển một cách tự động, người dùng không cần quan tâm tới trình điều khiển.
+
+Câu 20. Bạn Bình vừa nghe nhạc, vừa soạn văn bản, vừa tải một tệp từ Internet trên cùng một máy tính. Đây là khả năng nào của hệ điều hành và theo SGK, Windows có khả năng này từ phiên bản nào?
+A. Kéo thả, chỉ có từ Windows XP (2001).
+*B. Đa nhiệm, bắt đầu có từ phiên bản 3 (1990).
+C. Plug & play, chỉ có từ Windows 7 (2009).
+D. Đa nhiệm, chỉ có từ Windows XP (2001).
+Lời giải: Chạy nhiều chương trình đồng thời là khả năng đa nhiệm. Windows phiên bản 3, phát hành năm 1990, bắt đầu có khả năng đa nhiệm, giúp nâng cao hiệu quả máy tính.
+
+Câu 21. Dãy nào sau đây sắp xếp đúng thứ tự thời gian ra đời (từ sớm đến muộn) theo SGK?
+A. LINUX, UNIX, Windows 1, Ubuntu.
+B. Windows 1, UNIX, Ubuntu, LINUX.
+C. UNIX, LINUX, Windows 1, Ubuntu.
+*D. UNIX, Windows 1, LINUX, Ubuntu.
+Lời giải: UNIX được phát triển từ năm 1969; Windows 1 phát hành năm 1985; LINUX do Linus Torvalds viết năm 1991; Ubuntu ra đời năm 2004.
+
+Câu 22. Ứng dụng trên điện thoại của bạn Chi tự xoay hình khi Chi xoay ngang điện thoại và tự giảm độ sáng khi Chi ở chỗ tối. Điều này thể hiện đặc điểm nào của hệ điều hành cho thiết bị di động?
+A. Dễ dàng kết nối mạng di động.
+B. Cơ chế plug & play nhận biết thiết bị ngoại vi.
+*C. Giao diện đặc biệt thân thiện nhờ nhận dạng hành vi của người dùng thông qua các cảm biến.
+D. Giao diện dòng lệnh đòi hỏi nhớ cú pháp.
+Lời giải: Thiết bị di động có nhiều cảm biến; hệ điều hành cho thiết bị di động có giao diện đặc biệt thân thiện nhờ nhận dạng hành vi của người dùng thông qua các cảm biến (xoay máy, ánh sáng xung quanh,...).
+
+Câu 23. Một máy tính chỉ có giao diện dòng lệnh DOS. Người dùng muốn xoá tệp baitap.txt nằm trong thư mục hocsinh của ổ đĩa D. Lệnh nào sau đây đúng?
+*A. `erase D:\hocsinh\baitap.txt`
+B. `erase baitap.txt\hocsinh\D:`
+C. `D:\hocsinh\baitap.txt erase`
+D. `erase D:\baitap.txt\hocsinh`
+Lời giải: Trong DOS, lệnh `erase C:\dulieu\danhsach.txt` xoá tệp danhsach.txt nằm trong thư mục dulieu của ổ đĩa C. Tương tự, cần viết tên lệnh erase, sau đó là đường dẫn: ổ đĩa D:, thư mục hocsinh, rồi tên tệp baitap.txt.
+
+Câu 24. Bạn Dũng đang đi trên đường, mở ứng dụng bản đồ trên máy tính bảng để định vị và tìm đường đến trường. Hai đặc điểm nào của hệ điều hành cho thiết bị di động được thể hiện rõ nhất?
+A. Cơ chế plug & play và giao diện dòng lệnh.
+*B. Nhiều tiện ích hỗ trợ cá nhân (định vị) và dễ dàng kết nối mạng di động.
+C. Đa người dùng và mã nguồn mở.
+D. Chức năng kéo thả và khả năng đa nhiệm của Windows 3.
+Lời giải: Hệ điều hành cho thiết bị di động có nhiều tiện ích hỗ trợ cá nhân như định vị và dễ dàng kết nối mạng di động (wifi, 3G, 4G, 5G,...) nên Dũng có thể tìm đường ngay khi đang di chuyển.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Các phiên bản của hệ điều hành Windows.
+a) Các phiên bản Windows 7, Windows 10, Windows 11 dễ dùng hơn và hầu như không còn lỗi bất thường như các phiên bản trước. (Đ)
+b) Chức năng kéo thả tiện lợi bắt đầu có từ phiên bản Windows 3.1. (Đ)
+c) Windows XP là phiên bản đầu tiên của Windows có giao diện đồ hoạ. (S)
+d) Theo một thống kê năm 2018, chưa đến 10% người dùng máy tính sử dụng Windows. (S)
+Lời giải: a) Đúng: các phiên bản Windows 7 (2009), Windows 8 (2012), Windows 10 (2015), Windows 11 (2021) là thế hệ mới, an toàn, ổn định hơn Windows XP, dễ dùng hơn và hầu như không còn lỗi bất thường. b) Đúng theo SGK. c) Ngay phiên bản 1 (1985) đã có giao diện đồ hoạ; Windows XP (2001) cải tiến giao diện, hiệu suất và chạy trên bộ xử lí 64 bit. d) Thống kê năm 2018 cho thấy hơn 86% người dùng máy tính sử dụng Windows.
+
+Câu 2. Hệ điều hành cho thiết bị di động.
+a) Điện thoại thông minh, máy tính bảng thực chất là các máy tính cá nhân. (Đ)
+b) Ra đời sau máy tính nhưng điện thoại thông minh và máy tính bảng được phổ cập nhanh, thúc đẩy mạnh mẽ tiến trình tin học hoá xã hội. (Đ)
+c) Android là hệ điều hành dùng riêng cho iPhone và iPad. (S)
+d) iOS là hệ điều hành của Apple dùng cho iPhone, iPad. (Đ)
+Lời giải: a) Đúng theo SGK. b) Đúng theo SGK. c) iPhone, iPad dùng iOS; Android dùng cho hầu hết các dòng điện thoại khác. d) Đúng theo SGK.
+
+Câu 3. Vai trò của hệ điều hành.
+a) Một ứng dụng muốn ghi dữ liệu vào tệp phải tự điều khiển ổ đĩa, không cần đến hệ điều hành. (S)
+b) Các thiết bị chuyên dụng như hệ thống điều khiển lò vi sóng có thể chạy chương trình ghi sẵn trong bộ nhớ ROM mà không cần hệ điều hành. (Đ)
+c) Cách cài sẵn chương trình trong ROM, không dùng hệ điều hành, cũng thích hợp cho các thiết bị đa năng như máy tính. (S)
+d) Với thiết bị đa năng, khi chạy các ứng dụng cần điều phối tài nguyên như bộ nhớ, công suất CPU, thiết bị ngoại vi; hệ điều hành đáp ứng nhu cầu này. (Đ)
+Lời giải: a) Các ứng dụng không tự điều khiển máy tính mà chỉ gọi các dịch vụ do hệ điều hành cung cấp (tìm tệp, mở tệp, ghi dữ liệu vào tệp, đóng tệp). b) Đúng theo SGK. c) Cách này chỉ phù hợp với thiết bị chuyên dụng, chỉ làm một việc, không thích hợp với thiết bị đa năng. d) Đúng: cần có hệ điều hành để tổ chức dữ liệu, cung cấp giao diện làm việc và điều phối tài nguyên.
+
+Câu 4. Hệ điều hành UNIX và LINUX.
+a) UNIX là hệ điều hành đa nhiệm và đa người dùng. (Đ)
+b) Phần lớn các phiên bản UNIX thương mại có giá rất rẻ, thậm chí miễn phí. (S)
+c) LINUX không chỉ dùng cho máy tính cá nhân mà còn dùng cho máy chủ và các thiết bị nhúng. (Đ)
+d) LINUX đã khởi đầu trào lưu phần mềm nguồn mở. (Đ)
+Lời giải: a) Đúng: UNIX có thể chạy đồng thời nhiều chương trình và nhiều người có thể làm việc đồng thời. b) Phần lớn các phiên bản UNIX thương mại đều có giá thành khá cao. c) Đúng theo SGK. d) Đúng: LINUX đã khởi đầu trào lưu phần mềm nguồn mở, có ảnh hưởng rất lớn đến sự phát triển của công nghệ thông tin.

@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Bảng mạch chính (mainboard) của máy tính là
+A. bảng mạch chỉ dùng để gắn thêm các cổng USB cho máy tính.
+*B. bảng mạch mà tất cả thiết bị bên trong máy tính được gắn với nó.
+C. bảng mạch nằm trong màn hình, dùng để hiển thị hình ảnh.
+D. bảng mạch nằm trong bàn phím, dùng để nhận các phím gõ.
+Lời giải: Tất cả thiết bị bên trong máy tính được gắn với một bảng mạch, gọi là bảng mạch chính (mainboard).
+
+Câu 2. Bộ số học và lôgic (ALU) của CPU có chức năng
+A. lưu dữ liệu lâu dài kể cả khi tắt máy.
+B. nối đĩa cứng và các bảng mạch mở rộng với bảng mạch chính.
+C. tạo ra các xung điện áp gửi đến mọi thành phần của máy.
+*D. thực hiện tất cả các phép tính số học và lôgic trong máy tính.
+Lời giải: Bộ số học và lôgic (Arithmetic & Logic Unit, viết tắt là ALU) thực hiện tất cả các phép tính số học và lôgic trong máy tính. Tạo xung là việc của đồng hồ xung; đĩa cứng nối với bảng mạch chính bằng cáp nối.
+
+Câu 3. Tần số đồng hồ xung dùng để đánh giá tốc độ của CPU thường được tính theo đơn vị nào?
+*A. GHz.
+B. GB.
+C. TB.
+D. MB.
+Lời giải: Người ta thường dùng tần số đồng hồ xung, thường là GHz (1 tỉ xung một giây), để đánh giá tốc độ của CPU. GB, TB, MB là đơn vị đo dung lượng nhớ.
+
+Câu 4. Bộ điều khiển (Control Unit) của CPU có chức năng
+A. thực hiện các phép cộng, trừ, nhân, chia trên dữ liệu nhị phân.
+B. lưu trữ lâu dài các chương trình khởi động máy tính kể cả khi tắt máy.
+*C. phối hợp đồng bộ các thiết bị, đảm bảo máy tính thực hiện đúng chương trình.
+D. ghi dữ liệu tạm thời trong khi chạy chương trình, mất khi tắt máy.
+Lời giải: Bộ điều khiển phối hợp đồng bộ các thiết bị của máy tính, đảm bảo máy tính thực hiện đúng chương trình. Các phép tính do bộ số học và lôgic thực hiện.
+
+Câu 5. Thanh ghi (register) trong CPU là
+A. bộ nhớ ngoài dung lượng lớn, giá thành rẻ, dùng để lưu dữ liệu lâu dài.
+*B. vùng nhớ đặc biệt lưu tạm thời các lệnh và dữ liệu đang được xử lí, CPU truy cập rất nhanh.
+C. bảng mạch gắn thêm vào khe cắm mở rộng để có thêm các cổng kết nối.
+D. thiết bị tạo ra các xung điện áp gửi đến mọi thành phần để đồng bộ hoạt động.
+Lời giải: Thanh ghi là vùng nhớ đặc biệt được dùng để lưu trữ tạm thời các lệnh và dữ liệu đang được xử lí, cho phép CPU truy cập tới với tốc độ rất nhanh.
+
+Câu 6. RAM là viết tắt của cụm từ nào?
+*A. Random Access Memory.
+B. Read Only Memory.
+C. Rapid Arithmetic Machine.
+D. Register And Memory.
+Lời giải: Bộ nhớ trong chia thành hai loại RAM (Random Access Memory) và ROM (Read Only Memory).
+
+Câu 7. ROM thường được dùng để lưu
+A. các tệp văn bản mà học sinh đang soạn thảo và thường xuyên sửa đổi.
+B. các bộ phim, bài hát tải về từ Internet để xem, nghe nhiều lần.
+C. dữ liệu tạm thời của các trò chơi, ứng dụng đang chạy trên máy.
+*D. các dữ liệu hệ thống cố định và các chương trình kiểm tra hay khởi động máy tính.
+Lời giải: ROM được ghi bằng phương tiện chuyên dùng, không cần nguồn nuôi; nó thường được dùng để lưu các dữ liệu hệ thống cố định và các chương trình kiểm tra hay khởi động máy tính.
+
+Câu 8. Hai tham số thường dùng để đo hiệu năng của bộ nhớ (bộ nhớ trong cũng như bộ nhớ ngoài) là
+A. kích thước và khối lượng của thiết bị nhớ.
+B. tên hãng sản xuất và năm sản xuất.
+*C. dung lượng nhớ và thời gian truy cập trung bình.
+D. số lõi và tần số đồng hồ xung.
+Lời giải: Các tham số đo hiệu năng của bộ nhớ là dung lượng nhớ và thời gian truy cập trung bình (thời gian cần thiết để ghi hay đọc thông tin). Số lõi và tần số đồng hồ xung là thông số của CPU.
+
+Câu 9. Phép hoặc loại trừ XOR của hai đại lượng lôgic cho kết quả bằng 1 khi và chỉ khi
+*A. hai đại lượng đó có giá trị khác nhau.
+B. hai đại lượng đó đều bằng 1.
+C. hai đại lượng đó đều bằng 0.
+D. ít nhất một trong hai đại lượng bằng 0.
+Lời giải: Phép XOR (OR EXCLUSIVE) của hai đại lượng lôgic cho kết quả bằng 1 khi và chỉ khi hai đại lượng đó có giá trị khác nhau.
+
+Câu 10. Giá trị của biểu thức lôgic (1 OR 0) AND (NOT 1) là
+A. 1.
+*B. 0.
+C. 2.
+D. 10.
+Lời giải: 1 OR 0 = 1; NOT 1 = 0; 1 AND 0 = 0. Kết quả của phép toán lôgic chỉ có thể là 0 hoặc 1.
+
+Câu 11. Kí hiệu của cổng NOT có đặc điểm nào sau đây?
+A. Hình chữ D, có hai đầu vào và một đầu ra.
+B. Hình khiên cong, có hai đầu vào và một đầu ra.
+*C. Hình tam giác có vòng tròn nhỏ ở đầu ra, chỉ có một đầu vào.
+D. Hình khiên cong có thêm một vạch cong ở phía đầu vào.
+Lời giải: Cổng NOT có kí hiệu hình tam giác với vòng tròn nhỏ ở đầu ra, một đầu vào p, đầu ra R là phủ định của p. Hình chữ D là cổng AND, hình khiên cong là cổng OR, có thêm vạch cong ở phía đầu vào là cổng XOR.
+
+Câu 12. Số nhị phân 10011 có giá trị trong hệ thập phân là
+A. 35.
+B. 25.
+C. 11.
+*D. 19.
+Lời giải: Chữ số 1 ở hàng thứ k (tính từ phải sang trái) có giá trị 2 mũ (k – 1). 10011 = 1 × 16 + 1 × 2 + 1 × 1 = 19.
+
+Câu 13. Trong hệ nhị phân, kết quả của phép cộng 1 + 1 được viết là
+*A. 10.
+B. 2.
+C. 0.
+D. 11.
+Lời giải: Theo bảng cộng trên hệ nhị phân, 1 + 1 = 10 (viết 0, nhớ 1 sang hàng bên trái). Hệ nhị phân chỉ dùng hai chữ số 0 và 1.
+
+Câu 14. Theo SGK, bộ nhớ ngoài có thể được đặt ở đâu?
+A. Chỉ ở bên trong thân máy.
+B. Chỉ ở bên ngoài thân máy.
+C. Chỉ ở bên trong CPU.
+*D. Bên trong hay bên ngoài thân máy.
+Lời giải: Bộ nhớ ngoài có thể đặt bên trong hay bên ngoài thân máy, ví dụ đĩa cứng gắn trong thân máy hoặc đĩa cứng rời, thẻ nhớ USB.
+
+Câu 15. Bộ nhớ đệm (cache) của CPU là
+A. bộ nhớ ngoài dung lượng lớn, dùng để sao lưu dữ liệu lâu dài khi tắt máy.
+*B. bộ nhớ nhỏ chứa dữ liệu được nạp trước từ bộ nhớ trong nhằm giảm thời gian đọc dữ liệu.
+C. bộ nhớ chỉ đọc mà các chương trình ứng dụng không thể ghi hay xoá.
+D. một lõi xử lí phụ đóng gói cùng chíp, giúp CPU thực hiện các phép tính nhanh hơn.
+Lời giải: Bộ nhớ đệm (bộ nhớ truy cập nhanh – cache) là một bộ nhớ nhỏ chứa dữ liệu được nạp trước từ bộ nhớ trong nhằm giảm thời gian đọc dữ liệu.
+
+Câu 16. Kết quả của phép cộng hai số nhị phân 110 + 111 là
+A. 1011.
+B. 1111.
+*C. 1101.
+D. 1100.
+Lời giải: 110 + 111: hàng 1: 0 + 1 = 1; hàng 2: 1 + 1 = 10, viết 0 nhớ 1; hàng 3: 1 + 1 + 1 = 11, viết 1 nhớ 1; hàng 4: viết 1. Kết quả 1101, tức 6 + 7 = 13.
+
+Câu 17. Theo SGK, việc giảm thời gian truy cập bộ nhớ trong có ý nghĩa gì?
+*A. Nâng cao hiệu suất tổng thể của máy tính.
+B. Làm tăng dung lượng của đĩa cứng.
+C. Giúp dữ liệu trong bộ nhớ trong không bị mất khi tắt máy.
+D. Làm giảm số lõi cần có của CPU.
+Lời giải: Thời gian truy cập trung bình là thời gian cần thiết để ghi hay đọc thông tin; việc giảm thời gian truy cập bộ nhớ trong có ý nghĩa quan trọng để nâng cao hiệu suất tổng thể của máy tính.
+
+Câu 18. Phát biểu nào sau đây về mạch lôgic là đúng?
+A. Mạch lôgic chỉ có trong máy tính để bàn, không có trong các thiết bị số khác.
+*B. Tất cả các thiết bị số, gồm cả máy tính, đều được chế tạo từ các mạch lôgic.
+C. Mạch lôgic chỉ xử lí được số thập phân, không xử lí được số nhị phân.
+D. Mạch lôgic là mạch có đầu vào nhưng không có đầu ra.
+Lời giải: Mạch lôgic (mạch số) là mạch điện hay điện tử có đầu vào và đầu ra thể hiện các giá trị lôgic. Tất cả các thiết bị số, gồm cả máy tính, đều được chế tạo từ các mạch lôgic.
+
+Câu 19. Thiết bị nào sau đây là bộ nhớ ngoài?
+A. Thanh ghi.
+B. ROM.
+C. Bộ nhớ đệm.
+*D. Đĩa quang.
+Lời giải: Bộ nhớ ngoài thường là đĩa từ (đĩa cứng, đĩa mềm), đĩa thể rắn (SSD) hay đĩa quang. ROM là bộ nhớ trong; thanh ghi và bộ nhớ đệm là thành phần của CPU.
+
+Câu 20. Cho x = 0, y = 1. Giá trị của biểu thức lôgic (x OR y) AND (NOT x) là
+A. 0.
+B. 10.
+*C. 1.
+D. 11.
+Lời giải: x OR y = 0 OR 1 = 1; NOT x = NOT 0 = 1; 1 AND 1 = 1.
+
+Câu 21. Một cổng lôgic có hai đầu vào p, q và đầu ra R. Đầu ra R bằng 1 khi và chỉ khi ít nhất một trong hai đầu vào bằng 1. Đó là cổng nào?
+A. AND.
+*B. OR.
+C. NOT.
+D. XOR.
+Lời giải: Phép cộng lôgic (OR) chỉ bằng 1 khi và chỉ khi ít nhất một trong hai đại lượng bằng 1. AND cần cả hai bằng 1; XOR bằng 0 khi cả hai bằng 1; NOT chỉ có một đầu vào.
+
+Câu 22. Kết quả của phép cộng hai số nhị phân 1100 + 1010 là
+*A. 10110.
+B. 10010.
+C. 11110.
+D. 0110.
+Lời giải: Cộng từ phải sang trái: 0 + 0 = 0; 0 + 1 = 1; 1 + 0 = 1; 1 + 1 = 10, viết 0 nhớ 1; viết số nhớ 1. Kết quả 10110, tức 12 + 10 = 22.
+
+Câu 23. Vì sao CPU đa lõi cho phép máy tính xử lí nhanh hơn?
+A. Vì CPU đa lõi có dung lượng nhớ lớn hơn đĩa cứng.
+B. Vì CPU đa lõi không cần đồng hồ xung.
+C. Vì CPU đa lõi lưu được dữ liệu khi tắt máy.
+*D. Vì mỗi lõi là một đơn vị xử lí nên có thể thực hiện song song nhiều công việc.
+Lời giải: Mỗi đơn vị xử lí được gọi là một lõi hoặc nhân (core). CPU đa lõi cho phép máy tính xử lí nhanh hơn vì có thể thực hiện song song nhiều công việc.
+
+Câu 24. Số 21 ở hệ thập phân được viết trong hệ nhị phân là
+A. 10011.
+B. 11001.
+*C. 10101.
+D. 11010.
+Lời giải: 21 = 16 + 4 + 1, nên các chữ số 1 nằm ở hàng thứ 5, 3, 1 (tính từ phải): 10101. Kiểm tra: 10011 = 19; 11001 = 25; 11010 = 26.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Máy tính của bạn Hà có RAM, ROM, một đĩa cứng và một đĩa SSD.
+a) Khi tắt máy, dữ liệu trong RAM sẽ bị xoá. (Đ)
+b) So với RAM, ROM thường có dung lượng lớn hơn và thời gian truy cập trung bình nhỏ hơn. (S)
+c) Đĩa cứng là thiết bị điện cơ nên tốc độ truy cập chậm hơn nhiều so với đĩa SSD. (Đ)
+d) Bộ nhớ ngoài có giá thành đắt hơn RAM và có dung lượng nhỏ hơn RAM. (S)
+Lời giải: a) RAM ghi dữ liệu tạm thời khi chạy chương trình, không giữ được lâu dài. b) Ngược lại: ROM thường có dung lượng nhỏ hơn và thời gian truy cập trung bình lớn hơn RAM. c) Đúng theo SGK; đĩa cứng vẫn nhanh hơn nhiều so với đĩa quang. d) Bộ nhớ ngoài có giá thành rẻ hơn RAM và có dung lượng lớn.
+
+Câu 2. Để minh hoạ các phép toán lôgic, người ta dùng rơ le điện từ, bóng đèn và quy ước: có dòng điện là giá trị lôgic 1, không có dòng điện là giá trị lôgic 0.
+a) Mạch thực hiện phép nhân lôgic (AND) gồm hai rơ le thường mở mắc nối tiếp với bóng đèn. (Đ)
+b) Mạch thực hiện phép cộng lôgic (OR) gồm hai rơ le thường đóng mắc nối tiếp với bóng đèn. (S)
+c) Mạch thực hiện phép phủ định (NOT) dùng một rơ le thường đóng: khi cấp điện cho rơ le thì đèn tắt. (Đ)
+d) Các mạch xử lí trong máy tính hiện nay đều được làm từ rơ le điện từ. (S)
+Lời giải: a) Chỉ khi cả hai rơ le có điện thì mạch mới đóng, đèn sáng. b) Mạch OR dùng hai rơ le thường mở mắc song song: chỉ cần ít nhất một rơ le có điện là đèn sáng. c) Rơ le thường đóng khi được cấp điện sẽ tách các tiếp điểm để ngắt mạch. d) Rơ le chỉ dùng để dễ hình dung; thực tế các mạch xử lí trong máy tính là mạch điện tử hoặc vi mạch có cùng tính năng.
+
+Câu 3. Bạn An thực hiện phép cộng hai số nhị phân 1011 + 110.
+a) Kết quả của phép cộng là 10001. (Đ)
+b) Chuyển sang hệ thập phân, phép cộng này là 11 + 6 = 17. (Đ)
+c) Phép cộng này không có lần nhớ nào sang hàng bên trái. (S)
+d) Trong số 10001, chữ số 1 ở hàng thứ 5 tính từ phải sang trái có giá trị là 32. (S)
+Lời giải: a) Cộng từ phải: 1 + 0 = 1; 1 + 1 = 10, viết 0 nhớ 1; 0 + 1 + 1 = 10, viết 0 nhớ 1; 1 + 0 + 1 = 10, viết 0 nhớ 1; viết 1. Kết quả 10001. b) 1011 = 11, 110 = 6, 10001 = 17. c) Có ba lần nhớ. d) Chữ số 1 ở hàng thứ k có giá trị 2 mũ (k – 1), hàng thứ 5 có giá trị 16.
+
+Câu 4. Mạch lôgic cộng hai số 1 bit có hai đầu vào x, y và hai đầu ra: số nhớ z và kết quả t (x + y = zt).
+a) Khi x = 1 và y = 1 thì z = 1 và t = 0. (Đ)
+b) Đầu ra t chính là x OR y. (S)
+c) Đầu ra z có thể tạo bằng một cổng AND. (Đ)
+d) Mọi mạch lôgic, kể cả cổng XOR, đều có thể xây dựng từ các cổng AND, OR, NOT. (Đ)
+Lời giải: a) 1 + 1 = 10 nên số nhớ z = 1, kết quả t = 0. b) t bằng 1 khi và chỉ khi x, y khác nhau nên t = x XOR y; nếu x = y = 1 thì x OR y = 1 nhưng t = 0. c) z chỉ bằng 1 khi cả x và y bằng 1 nên z = x AND y. d) Đúng theo SGK.
