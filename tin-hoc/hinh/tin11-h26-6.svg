@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 310" width="520" height="310" font-family="Segoe UI, Arial, sans-serif">
+  <title>Lưu các thiết lập: trong hộp Brightness-Contrast (Brightness 42, Contrast 59), nút dấu cộng bên phải ô Presets được khoanh đỏ; mũi tên chỉ tới hộp thoại Save Settings as Named Preset có dòng Enter a name for the preset, ô nhập tên B&amp;C được khoanh đỏ, nút OK và Cancel</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d63a2f"/></marker>
+  </defs>
+  <rect width="520" height="310" fill="#fbf8f1"/>
+  <!-- hộp sau -->
+  <g transform="translate(16 12)">
+    <rect width="320" height="250" fill="#fff" stroke="#7b8794"/>
+    <rect width="320" height="24" fill="#e9edf2"/>
+    <text x="10" y="17" font-size="13" fill="#17283b">Brightness-Contrast</text>
+    <text x="10" y="46" font-size="14" font-weight="700" fill="#17283b">Adjust Brightness and Contrast</text>
+    <text x="10" y="76" font-size="13" fill="#17283b">Presets:</text>
+    <rect x="66" y="62" width="190" height="20" fill="#fff" stroke="#9aa5b1"/>
+    <text x="72" y="77" font-size="13" fill="#17283b">T1</text>
+    <text x="270" y="78" font-size="16" font-weight="700" fill="#17283b">+</text>
+    <circle cx="275" cy="72" r="11" fill="none" stroke="#d63a2f" stroke-width="2"/>
+    <rect x="10" y="94" width="300" height="22" fill="#c9d3de"/>
+    <text x="16" y="110" font-size="13" fill="#17283b">Brightness</text>
+    <text x="304" y="110" font-size="13" fill="#17283b" text-anchor="end">42</text>
+    <rect x="10" y="122" width="300" height="22" fill="#c9d3de"/>
+    <text x="16" y="138" font-size="13" fill="#17283b">Contrast</text>
+    <text x="304" y="138" font-size="13" fill="#17283b" text-anchor="end">59</text>
+  </g>
+  <!-- hộp trước -->
+  <g transform="translate(150 150)">
+    <rect width="350" height="128" fill="#fff" stroke="#55606b" stroke-width="1.5"/>
+    <rect width="350" height="24" fill="#e9edf2"/>
+    <text x="10" y="17" font-size="13" fill="#17283b">Save Settings as Named ...</text>
+    <path d="M14 76 L32 42 L50 76 Z" fill="#d63a2f"/>
+    <text x="32" y="71" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">?</text>
+    <text x="62" y="52" font-size="14" fill="#17283b">Enter a name for the preset</text>
+    <rect x="62" y="62" width="200" height="24" fill="#fff" stroke="#9aa5b1"/>
+    <text x="68" y="79" font-size="14" fill="#17283b">B&amp;C</text>
+    <ellipse cx="162" cy="74" rx="112" ry="18" fill="none" stroke="#d63a2f" stroke-width="2"/>
+    <rect x="160" y="96" width="70" height="24" fill="#dbeaf7" stroke="#2f5f8f"/>
+    <text x="195" y="113" font-size="13" fill="#17283b" text-anchor="middle">OK</text>
+    <rect x="240" y="96" width="80" height="24" fill="#eef1f4" stroke="#9aa5b1"/>
+    <text x="280" y="113" font-size="13" fill="#17283b" text-anchor="middle">Cancel</text>
+  </g>
+  <path d="M290 96 C 330 120, 330 170, 290 212" stroke="#d63a2f" stroke-width="2" fill="none" marker-end="url(#mt)"/>
+  <text x="352" y="80" font-size="14" fill="#17283b">① Nháy nút +</text>
+  <text x="352" y="98" font-size="13" fill="#5c6b7a">bên phải ô Presets</text>
+  <text x="150" y="300" font-size="14" fill="#17283b">② Gõ tên cho thiết đặt rồi nháy OK để lưu lại</text>
+</svg>

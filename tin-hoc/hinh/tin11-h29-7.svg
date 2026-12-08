@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 420" width="520" height="420" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp Intro của trình tạo phim. Trên cùng là khung mẫu đoạn mở đầu nền xanh gồm 1 ảnh và 2 dòng chữ (Our Incredible Vacation). Số 1: ở mục Select Media for Intro, nháy chuột chọn ảnh muốn đưa vào đoạn mở đầu (đang chọn Ảnh 3.png). Số 2: ở mục Enter Intro Text, gõ nội dung chữ vào hai ô (Mùa hè, đáng nhớ). Số 3: chọn màu chữ ở ô màu cạnh mỗi dòng (trắng, vàng). Số 4: chọn phông chữ (Bahnschrift Light Condensed). Số 5: nháy chọn Next để chuyển sang bước tiếp theo.</title>
+  <rect width="520" height="420" fill="#fbf8f1"/>
+  <rect x="10" y="10" width="500" height="280" fill="#2b2f36"/>
+  <rect x="10" y="10" width="500" height="22" fill="#1f2228"/>
+  <text x="18" y="26" font-size="13" fill="#eef2f6">VideoPad Video Editor - Wizard</text>
+  <text x="20" y="52" font-size="13" fill="#eef2f6">← Intro</text>
+  <!-- khung mẫu -->
+  <rect x="30" y="62" width="460" height="76" fill="#2aa7df"/>
+  <rect x="52" y="72" width="104" height="56" fill="#fff"/>
+  <rect x="56" y="76" width="96" height="48" fill="#bfe3f5"/>
+  <rect x="56" y="108" width="96" height="16" fill="#f3d9a4"/>
+  <g fill="#555"><rect x="76" y="90" width="5" height="20"/><rect x="94" y="88" width="5" height="22"/><rect x="112" y="90" width="5" height="20"/><rect x="128" y="89" width="5" height="21"/></g>
+  <text x="320" y="96" font-size="20" fill="#fff" text-anchor="middle">Our Incredible</text>
+  <text x="320" y="122" font-size="20" fill="#fff" text-anchor="middle">Vacation</text>
+  <!-- chọn ảnh -->
+  <text x="30" y="158" font-size="13" fill="#dfe5ec">Select Media for Intro</text>
+  <rect x="30" y="166" width="150" height="104" fill="#1c1f24"/>
+  <rect x="50" y="174" width="110" height="64" fill="#fff"/>
+  <rect x="68" y="196" width="72" height="28" rx="6" fill="#f2c230"/>
+  <circle cx="82" cy="226" r="6" fill="#333"/><circle cx="126" cy="226" r="6" fill="#333"/>
+  <text x="105" y="258" font-size="13" fill="#eef2f6" text-anchor="middle">Ảnh 3.png</text>
+  <rect x="44" y="170" width="122" height="96" fill="none" stroke="#2aa7df" stroke-width="2"/>
+  <!-- chữ -->
+  <text x="214" y="158" font-size="13" fill="#dfe5ec">Enter Intro Text</text>
+  <rect x="214" y="166" width="190" height="22" fill="#444a53"/>
+  <text x="220" y="182" font-size="13" fill="#eef2f6">Mùa hè</text>
+  <rect x="412" y="166" width="22" height="22" fill="#fff" stroke="#9aa5b1"/>
+  <rect x="214" y="196" width="190" height="22" fill="#444a53"/>
+  <text x="220" y="212" font-size="13" fill="#eef2f6">đáng nhớ</text>
+  <rect x="412" y="196" width="22" height="22" fill="#f5e23a" stroke="#9aa5b1"/>
+  <rect x="214" y="228" width="220" height="22" fill="#444a53"/>
+  <text x="220" y="244" font-size="13" fill="#eef2f6">Bahnschrift Light Condensed ▾</text>
+  <!-- nút -->
+  <rect x="340" y="258" width="70" height="24" fill="#2f7fc1"/><rect x="420" y="258" width="70" height="24" fill="#444a53"/>
+  <g font-size="13" fill="#fff" text-anchor="middle"><text x="375" y="275">Next</text><text x="455" y="275">Cancel</text></g>
+  <!-- số -->
+  <g fill="#1e88c8"><circle cx="186" cy="182" r="11"/><circle cx="196" cy="206" r="11"/><circle cx="452" cy="192" r="11"/><circle cx="452" cy="239" r="11"/><circle cx="324" cy="270" r="11"/></g>
+  <g font-size="13" font-weight="700" fill="#fff" text-anchor="middle"><text x="186" y="187">1</text><text x="196" y="211">2</text><text x="452" y="197">3</text><text x="452" y="244">4</text><text x="324" y="275">5</text></g>
+  <!-- chú thích -->
+  <g font-size="14" fill="#17283b">
+    <text x="14" y="314">Khung xanh trên cùng: mẫu đoạn mở đầu gồm 1 ảnh và 2 dòng chữ.</text>
+    <text x="14" y="336"><tspan font-weight="700" fill="#1e88c8">1.</tspan> Nháy chuột chọn ảnh muốn đưa vào đoạn mở đầu.</text>
+    <text x="14" y="358"><tspan font-weight="700" fill="#1e88c8">2.</tspan> Gõ nội dung chữ xuất hiện trên đoạn mở đầu.</text>
+    <text x="14" y="380"><tspan font-weight="700" fill="#1e88c8">3.</tspan> Chọn màu chữ. <tspan font-weight="700" fill="#1e88c8">4.</tspan> Chọn phông chữ.</text>
+    <text x="14" y="402"><tspan font-weight="700" fill="#1e88c8">5.</tspan> Nháy chọn <tspan font-weight="700">Next</tspan> để chuyển sang bước tiếp theo.</text>
+  </g>
+</svg>

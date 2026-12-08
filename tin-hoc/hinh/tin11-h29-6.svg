@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 340" width="520" height="340" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp Add Music của trình tạo phim. Use Theme Music (đang chọn): sử dụng nhạc nền đi kèm mẫu. No Music: không sử dụng nhạc nền. Load My Own Music: tải nhạc nền của em. Nút + Add Music...: chọn tệp âm thanh từ máy tính (có dòng Drag audio file(s) here). Nút Load From Stock Library: tải nhạc từ thư viện của phần mềm. Nút Preview Theme Music: nghe thử nhạc nền của mẫu. Dưới cùng là nút Next và Cancel.</title>
+  <defs><marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2aa7df"/></marker></defs>
+  <rect width="520" height="340" fill="#fbf8f1"/>
+  <rect x="10" y="10" width="226" height="320" fill="#2b2f36"/>
+  <rect x="10" y="10" width="226" height="20" fill="#1f2228"/>
+  <text x="18" y="25" font-size="13" fill="#eef2f6">Wizard</text>
+  <text x="20" y="52" font-size="13" fill="#eef2f6">← Add Music</text>
+  <g font-size="13" fill="#eef2f6"><text x="24" y="78">◉ Use Theme Music</text><text x="24" y="102">○ No Music</text><text x="24" y="126">○ Load My Own Music</text></g>
+  <rect x="22" y="140" width="202" height="82" fill="#1c1f24"/>
+  <rect x="64" y="154" width="118" height="24" fill="#444a53"/>
+  <text x="123" y="171" font-size="13" fill="#eef2f6" text-anchor="middle">+ Add Music...</text>
+  <text x="123" y="206" font-size="13" fill="#9aa5b1" text-anchor="middle">Drag audio file(s) here</text>
+  <rect x="22" y="232" width="202" height="24" fill="#444a53"/>
+  <text x="123" y="249" font-size="13" fill="#eef2f6" text-anchor="middle">Load From Stock Library</text>
+  <rect x="22" y="264" width="202" height="24" fill="#444a53"/>
+  <text x="123" y="281" font-size="13" fill="#eef2f6" text-anchor="middle">Preview Theme Music</text>
+  <rect x="70" y="298" width="70" height="24" fill="#2f7fc1"/><rect x="150" y="298" width="70" height="24" fill="#444a53"/>
+  <g font-size="13" fill="#fff" text-anchor="middle"><text x="105" y="315">Next</text><text x="185" y="315">Cancel</text></g>
+  <!-- chú thích -->
+  <g stroke="#2aa7df" stroke-width="1.8" marker-end="url(#mt)">
+    <line x1="258" y1="74" x2="154" y2="74"/>
+    <line x1="258" y1="98" x2="102" y2="98"/>
+    <line x1="258" y1="122" x2="168" y2="122"/>
+    <line x1="258" y1="166" x2="186" y2="166"/>
+    <line x1="258" y1="244" x2="228" y2="244"/>
+    <line x1="258" y1="276" x2="228" y2="276"/>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="264" y="79">Sử dụng nhạc nền đi kèm mẫu</text>
+    <text x="264" y="103">Không sử dụng nhạc nền</text>
+    <text x="264" y="127">Tải nhạc nền của em</text>
+    <text x="264" y="171">Chọn tệp âm thanh từ máy tính</text>
+    <text x="264" y="249">Tải nhạc từ Thư viện của phần mềm</text>
+    <text x="264" y="281">Nghe thử nhạc nền của mẫu</text>
+  </g>
+</svg>

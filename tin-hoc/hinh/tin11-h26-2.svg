@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 660" width="520" height="660" font-family="Segoe UI, Arial, sans-serif">
+  <title>Ba hộp thoại trong bảng chọn Colors của GIMP. a) Brightness-Contrast: ô Presets, thanh Brightness, thanh Contrast, nút Edit these Settings as Levels, Preview, Split view, các nút Help, Reset, OK, Cancel. b) Color Balance: Select Range to Adjust gồm Shadows, Midtones, Highlights; Adjust Color Levels gồm ba thanh Cyan–Red, Magenta–Green, Yellow–Blue; nút Reset Range; Preserve luminosity. c) Hue-Saturation: Select Primary Color to Adjust gồm sáu màu R, Y, G, C, B, M quanh nút Master; Adjust Selected Color gồm Hue, Lightness, Saturation; nút Reset Color</title>
+  <rect width="520" height="660" fill="#fbf8f1"/>
+
+  <!-- ===== a) Brightness-Contrast ===== -->
+  <text x="10" y="20" font-size="14" font-weight="700" fill="#17283b">a)</text>
+  <g transform="translate(10 28)">
+    <rect width="245" height="262" fill="#fff" stroke="#7b8794"/>
+    <rect width="245" height="24" fill="#e9edf2"/>
+    <text x="10" y="17" font-size="13" fill="#17283b">Brightness-Contrast</text>
+    <text x="10" y="46" font-size="13" font-weight="700" fill="#17283b">Adjust Brightness and Contrast</text>
+    <text x="10" y="74" font-size="13" fill="#17283b">Presets:</text>
+    <rect x="66" y="60" width="140" height="20" fill="#fff" stroke="#9aa5b1"/>
+    <text x="216" y="75" font-size="15" font-weight="700" fill="#17283b">+</text>
+    <rect x="10" y="90" width="225" height="22" fill="#c9d3de"/>
+    <text x="16" y="106" font-size="13" fill="#17283b">Brightness</text>
+    <text x="228" y="106" font-size="13" fill="#17283b" text-anchor="end">0</text>
+    <rect x="10" y="118" width="225" height="22" fill="#c9d3de"/>
+    <text x="16" y="134" font-size="13" fill="#17283b">Contrast</text>
+    <text x="228" y="134" font-size="13" fill="#17283b" text-anchor="end">0</text>
+    <rect x="10" y="148" width="225" height="24" fill="#eef1f4" stroke="#9aa5b1"/>
+    <text x="122" y="165" font-size="13" fill="#17283b" text-anchor="middle">Edit these Settings as Levels</text>
+    <text x="10" y="194" font-size="13" fill="#17283b">⊞ Blending Options</text>
+    <text x="10" y="218" font-size="13" fill="#17283b">☑ Preview</text>
+    <text x="235" y="218" font-size="13" fill="#17283b" text-anchor="end">☐ Split view</text>
+    <g font-size="13" fill="#17283b" text-anchor="middle">
+      <rect x="8" y="230" width="52" height="22" fill="#eef1f4" stroke="#9aa5b1"/><text x="34" y="246">Help</text>
+      <rect x="66" y="230" width="52" height="22" fill="#eef1f4" stroke="#9aa5b1"/><text x="92" y="246">Reset</text>
+      <rect x="124" y="230" width="52" height="22" fill="#eef1f4" stroke="#9aa5b1"/><text x="150" y="246">OK</text>
+      <rect x="182" y="230" width="55" height="22" fill="#eef1f4" stroke="#9aa5b1"/><text x="209" y="246">Cancel</text>
+    </g>
+  </g>
+
+  <!-- ===== b) Color Balance ===== -->
+  <text x="265" y="20" font-size="14" font-weight="700" fill="#17283b">b)</text>
+  <g transform="translate(265 28)">
+    <rect width="245" height="318" fill="#fff" stroke="#7b8794"/>
+    <rect width="245" height="24" fill="#e9edf2"/>
+    <text x="10" y="17" font-size="13" fill="#17283b">Color Balance</text>
+    <text x="10" y="46" font-size="13" fill="#17283b">Presets:</text>
+    <rect x="66" y="32" width="140" height="20" fill="#fff" stroke="#9aa5b1"/>
+    <text x="216" y="47" font-size="15" font-weight="700" fill="#17283b">+</text>
+    <text x="10" y="74" font-size="13" font-weight="700" fill="#17283b">Select Range to Adjust</text>
+    <text x="20" y="94" font-size="13" fill="#17283b">○ Shadows</text>
+    <text x="20" y="112" font-size="13" fill="#17283b">◉ Midtones</text>
+    <text x="20" y="130" font-size="13" fill="#17283b">○ Highlights</text>
+    <text x="10" y="154" font-size="13" font-weight="700" fill="#17283b">Adjust Color Levels</text>
+    <g font-size="13" fill="#17283b">
+      <text x="62" y="178" text-anchor="end">Cyan</text>
+      <rect x="66" y="165" width="88" height="18" fill="#c9d3de"/>
+      <text x="180" y="178" text-anchor="end">0.0</text>
+      <text x="186" y="178">Red</text>
+      <text x="62" y="202" text-anchor="end">Magenta</text>
+      <rect x="66" y="189" width="88" height="18" fill="#c9d3de"/>
+      <text x="180" y="202" text-anchor="end">0.0</text>
+      <text x="186" y="202">Green</text>
+      <text x="62" y="226" text-anchor="end">Yellow</text>
+      <rect x="66" y="213" width="88" height="18" fill="#c9d3de"/>
+      <text x="180" y="226" text-anchor="end">0.0</text>
+      <text x="186" y="226">Blue</text>
+    </g>
+    <rect x="140" y="236" width="95" height="22" fill="#eef1f4" stroke="#9aa5b1"/>
+    <text x="187" y="252" font-size="13" fill="#17283b" text-anchor="middle">Reset Range</text>
+    <text x="10" y="252" font-size="13" fill="#17283b">☑ Preserve</text>
+    <text x="10" y="268" font-size="13" fill="#17283b">   luminosity</text>
+    <text x="10" y="290" font-size="13" fill="#17283b">☑ Preview</text>
+    <text x="235" y="290" font-size="13" fill="#17283b" text-anchor="end">☐ Split view</text>
+    <text x="122" y="311" font-size="13" fill="#5c6b7a" text-anchor="middle">Help · Reset · OK · Cancel</text>
+  </g>
+
+  <!-- ===== c) Hue-Saturation ===== -->
+  <text x="10" y="372" font-size="14" font-weight="700" fill="#17283b">c)</text>
+  <g transform="translate(10 380)">
+    <rect width="500" height="270" fill="#fff" stroke="#7b8794"/>
+    <rect width="500" height="24" fill="#e9edf2"/>
+    <text x="10" y="17" font-size="13" fill="#17283b">Hue-Saturation</text>
+    <text x="10" y="46" font-size="13" font-weight="700" fill="#17283b">Select Primary Color to Adjust</text>
+    <!-- vòng màu -->
+    <g font-size="13" fill="#17283b">
+      <rect x="100" y="60" width="34" height="16" fill="#e8262b"/><text x="104" y="94">○ R</text>
+      <rect x="28" y="98" width="34" height="16" fill="#f2e33a"/><text x="66" y="112">○ Y</text>
+      <rect x="196" y="98" width="34" height="16" fill="#c8329e"/><text x="150" y="112">○ M</text>
+      <rect x="88" y="122" width="58" height="24" fill="#eef1f4" stroke="#2f5f8f" stroke-width="1.5"/><text x="117" y="139" text-anchor="middle">Master</text>
+      <rect x="28" y="160" width="34" height="16" fill="#4caf50"/><text x="66" y="174">○ G</text>
+      <rect x="196" y="160" width="34" height="16" fill="#2a3fb0"/><text x="150" y="174">○ B</text>
+      <text x="104" y="198">○ C</text><rect x="100" y="204" width="34" height="16" fill="#3cc8e0"/>
+    </g>
+    <text x="10" y="246" font-size="13" fill="#5c6b7a">Sáu màu: R đỏ, Y vàng, G xanh lục,</text>
+    <text x="10" y="262" font-size="13" fill="#5c6b7a">C xanh lơ, B xanh lam, M hồng</text>
+    <!-- bên phải -->
+    <g font-size="13" fill="#17283b">
+      <rect x="260" y="34" width="228" height="20" fill="#eef1f4"/>
+      <text x="266" y="49">Overlap</text><text x="482" y="49" text-anchor="end">0.0</text>
+      <text x="260" y="76" font-weight="700">Adjust Selected Color</text>
+      <rect x="260" y="84" width="228" height="20" fill="#c9d3de"/>
+      <text x="266" y="99">Hue</text><text x="482" y="99" text-anchor="end">0.0</text>
+      <rect x="260" y="110" width="228" height="20" fill="#c9d3de"/>
+      <text x="266" y="125">Lightness</text><text x="482" y="125" text-anchor="end">0.0</text>
+      <rect x="260" y="136" width="228" height="20" fill="#c9d3de"/>
+      <text x="266" y="151">Saturation</text><text x="482" y="151" text-anchor="end">0.0</text>
+      <rect x="398" y="162" width="90" height="22" fill="#eef1f4" stroke="#9aa5b1"/>
+      <text x="443" y="178" text-anchor="middle">Reset Color</text>
+      <text x="260" y="204">Mode: Replace · Opacity: 100.0</text>
+      <text x="260" y="228">☑ Preview</text>
+      <text x="488" y="228" text-anchor="end">☐ Split view</text>
+    </g>
+    <g font-size="13" fill="#17283b" text-anchor="middle">
+      <rect x="260" y="238" width="52" height="22" fill="#eef1f4" stroke="#9aa5b1"/><text x="286" y="254">Help</text>
+      <rect x="318" y="238" width="52" height="22" fill="#eef1f4" stroke="#9aa5b1"/><text x="344" y="254">Reset</text>
+      <rect x="376" y="238" width="52" height="22" fill="#eef1f4" stroke="#9aa5b1"/><text x="402" y="254">OK</text>
+      <rect x="434" y="238" width="55" height="22" fill="#eef1f4" stroke="#9aa5b1"/><text x="461" y="254">Cancel</text>
+    </g>
+  </g>
+</svg>

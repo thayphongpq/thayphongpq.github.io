@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 280" width="520" height="280" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp Layer của GIMP: các thẻ Layers, Channels, Paths; Mode Normal; Opacity 100.0 là độ trong suốt của lớp; dòng Lock; danh sách lớp từ trên xuống: LSC có hình con mắt, SK có hình con mắt và đang được chọn (lớp đang chỉnh sửa), Org không có hình con mắt. Mũi tên từ dưới lên chỉ thứ tự hiển thị các lớp</title>
+  <defs>
+    <marker id="md" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d63a2f"/></marker>
+    <marker id="mx" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f86c8"/></marker>
+  </defs>
+  <rect width="520" height="280" fill="#fbf8f1"/>
+  <rect x="20" y="14" width="300" height="252" fill="#fff" stroke="#9aa5b1"/>
+  <!-- thẻ -->
+  <rect x="20" y="14" width="300" height="30" fill="#eef1f4"/>
+  <text x="30" y="34" font-size="14" font-weight="700" fill="#17283b">Layers</text>
+  <text x="92" y="34" font-size="14" fill="#5c6b7a">Channels</text>
+  <text x="168" y="34" font-size="14" fill="#5c6b7a">Paths</text>
+  <text x="30" y="66" font-size="14" fill="#17283b">Mode</text>
+  <rect x="200" y="52" width="110" height="22" fill="#fff" stroke="#b8c0c8"/>
+  <text x="210" y="68" font-size="14" fill="#17283b">Normal  ▾</text>
+  <rect x="26" y="82" width="288" height="24" fill="#c9d6e3"/>
+  <text x="32" y="99" font-size="14" fill="#17283b">Opacity</text>
+  <text x="270" y="99" font-size="14" fill="#17283b">100.0</text>
+  <text x="30" y="126" font-size="14" fill="#17283b">Lock:  ✎  ✚  ▦</text>
+  <!-- các lớp -->
+  <rect x="26" y="138" width="288" height="36" fill="#fff" stroke="#e1e5ea"/>
+  <ellipse cx="46" cy="156" rx="11" ry="6" fill="none" stroke="#17283b" stroke-width="1.8"/><circle cx="46" cy="156" r="3.5" fill="#17283b"/>
+  <rect x="96" y="143" width="40" height="26" fill="#8b5a4a"/>
+  <text x="146" y="162" font-size="14" fill="#17283b">LSC</text>
+  <rect x="26" y="174" width="288" height="36" fill="#3a78c9"/>
+  <ellipse cx="46" cy="192" rx="11" ry="6" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="46" cy="192" r="3.5" fill="#fff"/>
+  <rect x="96" y="179" width="40" height="26" fill="#cfe6fb" stroke="#fff"/>
+  <text x="146" y="198" font-size="14" font-weight="700" fill="#fff">SK</text>
+  <rect x="26" y="210" width="288" height="36" fill="#fff" stroke="#e1e5ea"/>
+  <rect x="96" y="215" width="40" height="26" fill="#4a3a3a"/>
+  <text x="146" y="234" font-size="14" fill="#17283b">Org</text>
+  <text x="200" y="234" font-size="13" fill="#5c6b7a">(không có mắt)</text>
+  <!-- mũi tên thứ tự -->
+  <line x1="78" y1="244" x2="78" y2="146" stroke="#d63a2f" stroke-width="2.4" marker-end="url(#md)"/>
+  <!-- chú thích -->
+  <line x1="336" y1="94" x2="318" y2="94" stroke="#1f86c8" stroke-width="1.6" marker-end="url(#mx)"/>
+  <text x="340" y="90" font-size="14" fill="#17283b">Độ trong suốt</text>
+  <text x="340" y="108" font-size="14" fill="#17283b">của lớp (Opacity)</text>
+  <line x1="336" y1="192" x2="318" y2="192" stroke="#1f86c8" stroke-width="1.6" marker-end="url(#mx)"/>
+  <text x="340" y="188" font-size="14" fill="#17283b">Lớp đang</text>
+  <text x="340" y="206" font-size="14" fill="#17283b">chỉnh sửa</text>
+  <text x="340" y="240" font-size="14" fill="#d63a2f">Mũi tên đỏ: thứ tự</text>
+  <text x="340" y="258" font-size="14" fill="#d63a2f">hiển thị, từ dưới lên</text>
+  <ellipse cx="352" cy="142" rx="10" ry="5.5" fill="none" stroke="#17283b" stroke-width="1.6"/><circle cx="352" cy="142" r="3" fill="#17283b"/>
+  <text x="368" y="147" font-size="13" fill="#5c6b7a">= lớp đang hiện</text>
+</svg>

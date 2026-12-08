@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 250" width="520" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình tròn tạo bởi 8 nét gạch ngắn màu xám đậm, xếp đều quanh tâm theo hướng bán kính (trên, dưới, trái, phải và 4 nét chéo 45 độ), nằm trong khung ảnh vuông viền đứt nét</title>
+  <rect width="520" height="250" fill="#fbf8f1"/>
+  <rect x="160" y="30" width="200" height="200" fill="#fff" stroke="#333" stroke-width="2" stroke-dasharray="8 6"/>
+  <g stroke="#3a3a3a" stroke-width="11" stroke-linecap="round" transform="translate(260 130)">
+    <line x1="0" y1="-60" x2="0" y2="-90"/>
+    <line x1="0" y1="-60" x2="0" y2="-90" transform="rotate(45)"/>
+    <line x1="0" y1="-60" x2="0" y2="-90" transform="rotate(90)"/>
+    <line x1="0" y1="-60" x2="0" y2="-90" transform="rotate(135)"/>
+    <line x1="0" y1="-60" x2="0" y2="-90" transform="rotate(180)"/>
+    <line x1="0" y1="-60" x2="0" y2="-90" transform="rotate(225)"/>
+    <line x1="0" y1="-60" x2="0" y2="-90" transform="rotate(270)"/>
+    <line x1="0" y1="-60" x2="0" y2="-90" transform="rotate(315)"/>
+  </g>
+  <text x="376" y="60" font-size="13" fill="#5c6b7a">khung ảnh</text>
+  <text x="376" y="78" font-size="13" fill="#5c6b7a">500 × 500</text>
+  <text x="20" y="125" font-size="13" fill="#5c6b7a">8 nét, mỗi nét</text>
+  <text x="20" y="143" font-size="13" fill="#5c6b7a">cách nhau 45°</text>
+</svg>

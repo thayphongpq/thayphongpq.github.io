@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 170" width="520" height="170" font-family="Segoe UI, Arial, sans-serif">
+  <title>Các thuộc tính khoá của lớp trong hộp Layers: sau chữ Lock có ba biểu tượng – cây cọ (khoá điểm ảnh), mũi tên bốn chiều (khoá vị trí và kích thước lớp), ô caro (khoá kênh Alpha)</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d63a2f"/></marker>
+    <pattern id="caro" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><rect width="4" height="4" fill="#9aa5b1"/><rect x="4" y="4" width="4" height="4" fill="#9aa5b1"/></pattern>
+  </defs>
+  <rect width="520" height="170" fill="#fbf8f1"/>
+  <rect x="120" y="50" width="280" height="50" rx="4" fill="#fff" stroke="#9aa5b1"/>
+  <text x="136" y="83" font-size="20" fill="#17283b">Lock</text>
+  <!-- cọ: điểm ảnh -->
+  <line x1="208" y1="88" x2="224" y2="66" stroke="#2f5f8f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M204 92 l6 -6 l3 3 z" fill="#c9a227"/>
+  <!-- mũi tên bốn chiều: vị trí -->
+  <g stroke="#2f5f8f" stroke-width="3" stroke-linecap="round" fill="none">
+    <line x1="262" y1="62" x2="262" y2="92"/><line x1="247" y1="77" x2="277" y2="77"/>
+  </g>
+  <g fill="#2f5f8f"><path d="M262 58 l-5 7 h10 z"/><path d="M262 96 l-5 -7 h10 z"/><path d="M243 77 l7 -5 v10 z"/><path d="M281 77 l-7 -5 v10 z"/></g>
+  <!-- ô caro: alpha -->
+  <rect x="304" y="64" width="26" height="26" fill="url(#caro)" stroke="#555"/>
+  <!-- chú thích -->
+  <line x1="214" y1="130" x2="214" y2="96" stroke="#d63a2f" stroke-width="1.6" marker-end="url(#mt)"/>
+  <text x="214" y="150" font-size="14" fill="#17283b" text-anchor="middle">Điểm ảnh</text>
+  <line x1="262" y1="30" x2="262" y2="56" stroke="#d63a2f" stroke-width="1.6" marker-end="url(#mt)"/>
+  <text x="262" y="22" font-size="14" fill="#17283b" text-anchor="middle">Vị trí và kích thước lớp</text>
+  <line x1="420" y1="77" x2="334" y2="77" stroke="#d63a2f" stroke-width="1.6" marker-end="url(#mt)"/>
+  <text x="426" y="82" font-size="14" fill="#17283b">Kênh Alpha</text>
+</svg>

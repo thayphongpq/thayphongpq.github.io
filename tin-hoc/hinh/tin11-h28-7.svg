@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 140" width="520" height="140" font-family="Segoe UI, Arial, sans-serif">
+  <title>Tám lớp ảnh dùng làm ảnh động biểu tượng chờ, xếp theo thứ tự từ lớp dưới cùng (1) đến lớp trên cùng (8). Mỗi hình có 8 nét quanh vòng tròn, trong đó một nét màu nhạt; vị trí nét nhạt dịch dần theo chiều kim đồng hồ: lớp 1 ở vị trí 12 giờ, lớp 2 ở nét chéo trên bên phải, và cứ thế đến lớp 8</title>
+  <defs>
+    <line id="d" x1="0" y1="-13" x2="0" y2="-24" stroke="#3a3a3a" stroke-width="5" stroke-linecap="round"/>
+    <line id="n" x1="0" y1="-13" x2="0" y2="-24" stroke="#d2d2d2" stroke-width="5" stroke-linecap="round"/>
+  </defs>
+  <rect width="520" height="140" fill="#fbf8f1"/>
+  <g transform="translate(32.5 50)"><use href="#n"/><use href="#d" transform="rotate(45)"/><use href="#d" transform="rotate(90)"/><use href="#d" transform="rotate(135)"/><use href="#d" transform="rotate(180)"/><use href="#d" transform="rotate(225)"/><use href="#d" transform="rotate(270)"/><use href="#d" transform="rotate(315)"/></g>
+  <g transform="translate(97.5 50)"><use href="#d"/><use href="#n" transform="rotate(45)"/><use href="#d" transform="rotate(90)"/><use href="#d" transform="rotate(135)"/><use href="#d" transform="rotate(180)"/><use href="#d" transform="rotate(225)"/><use href="#d" transform="rotate(270)"/><use href="#d" transform="rotate(315)"/></g>
+  <g transform="translate(162.5 50)"><use href="#d"/><use href="#d" transform="rotate(45)"/><use href="#n" transform="rotate(90)"/><use href="#d" transform="rotate(135)"/><use href="#d" transform="rotate(180)"/><use href="#d" transform="rotate(225)"/><use href="#d" transform="rotate(270)"/><use href="#d" transform="rotate(315)"/></g>
+  <g transform="translate(227.5 50)"><use href="#d"/><use href="#d" transform="rotate(45)"/><use href="#d" transform="rotate(90)"/><use href="#n" transform="rotate(135)"/><use href="#d" transform="rotate(180)"/><use href="#d" transform="rotate(225)"/><use href="#d" transform="rotate(270)"/><use href="#d" transform="rotate(315)"/></g>
+  <g transform="translate(292.5 50)"><use href="#d"/><use href="#d" transform="rotate(45)"/><use href="#d" transform="rotate(90)"/><use href="#d" transform="rotate(135)"/><use href="#n" transform="rotate(180)"/><use href="#d" transform="rotate(225)"/><use href="#d" transform="rotate(270)"/><use href="#d" transform="rotate(315)"/></g>
+  <g transform="translate(357.5 50)"><use href="#d"/><use href="#d" transform="rotate(45)"/><use href="#d" transform="rotate(90)"/><use href="#d" transform="rotate(135)"/><use href="#d" transform="rotate(180)"/><use href="#n" transform="rotate(225)"/><use href="#d" transform="rotate(270)"/><use href="#d" transform="rotate(315)"/></g>
+  <g transform="translate(422.5 50)"><use href="#d"/><use href="#d" transform="rotate(45)"/><use href="#d" transform="rotate(90)"/><use href="#d" transform="rotate(135)"/><use href="#d" transform="rotate(180)"/><use href="#d" transform="rotate(225)"/><use href="#n" transform="rotate(270)"/><use href="#d" transform="rotate(315)"/></g>
+  <g transform="translate(487.5 50)"><use href="#d"/><use href="#d" transform="rotate(45)"/><use href="#d" transform="rotate(90)"/><use href="#d" transform="rotate(135)"/><use href="#d" transform="rotate(180)"/><use href="#d" transform="rotate(225)"/><use href="#d" transform="rotate(270)"/><use href="#n" transform="rotate(315)"/></g>
+  <g font-size="14" fill="#17283b" text-anchor="middle">
+    <text x="32.5" y="100">1</text><text x="97.5" y="100">2</text><text x="162.5" y="100">3</text><text x="227.5" y="100">4</text>
+    <text x="292.5" y="100">5</text><text x="357.5" y="100">6</text><text x="422.5" y="100">7</text><text x="487.5" y="100">8</text>
+  </g>
+  <text x="260" y="126" font-size="13" fill="#5c6b7a" text-anchor="middle">thứ tự lớp: 1 = lớp dưới cùng (hiện trước) … 8 = lớp trên cùng</text>
+</svg>

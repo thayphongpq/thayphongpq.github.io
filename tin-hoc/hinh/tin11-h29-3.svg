@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 250" width="520" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <title>Ngăn tiến trình ở chế độ Dòng thời gian (Timeline): thước thời gian 0:00:00.000, 0:00:10.000, 0:00:20.000; con trỏ thời điểm màu đỏ ở khoảng giây thứ 15. Các lớp: Video Track 2 (trống, ghi Drag and drop your video, text and image clips here to overlay), Video Track 1 gồm chuỗi ảnh và video clip, Audio Track 1 là dạng sóng âm của nhạc nền kéo dài suốt phim, Audio Track 2 (trống, ghi Drag and drop your audio clips here to mix). Tại vị trí con trỏ, phim hiển thị phân cảnh ở Video Track 1 và nhạc nền ở Audio Track 1.</title>
+  <rect width="520" height="250" fill="#fbf8f1"/>
+  <rect x="6" y="6" width="508" height="238" fill="#2b2f36"/>
+  <text x="12" y="24" font-size="13" fill="#eef2f6">Sequence 1 | Intro | Outro | +</text>
+  <rect x="12" y="32" width="84" height="18" fill="#444a53"/>
+  <text x="54" y="46" font-size="13" fill="#eef2f6" text-anchor="middle">Timeline ▾</text>
+  <!-- thước: 0 s tại x=104, 16 px mỗi giây -->
+  <line x1="104" y1="52" x2="508" y2="52" stroke="#8c96a3"/>
+  <g stroke="#8c96a3"><line x1="104" y1="46" x2="104" y2="52"/><line x1="264" y1="46" x2="264" y2="52"/><line x1="424" y1="46" x2="424" y2="52"/></g>
+  <g font-size="13" fill="#dfe5ec"><text x="106" y="44">0:00:00.000</text><text x="264" y="44" text-anchor="middle">0:00:10.000</text><text x="424" y="44" text-anchor="middle">0:00:20.000</text></g>
+  <!-- tên lớp -->
+  <g font-size="13" fill="#eef2f6">
+    <text x="12" y="80">Video Track 2</text>
+    <text x="12" y="122">Video Track 1</text>
+    <text x="12" y="172">Audio Track 1</text>
+    <text x="12" y="222">Audio Track 2</text>
+  </g>
+  <line x1="6" y1="96" x2="514" y2="96" stroke="#444a53"/>
+  <line x1="6" y1="146" x2="514" y2="146" stroke="#444a53"/>
+  <line x1="6" y1="198" x2="514" y2="198" stroke="#444a53"/>
+  <rect x="102" y="66" width="406" height="20" fill="#2b2f36"/>
+  <text x="104" y="80" font-size="13" fill="#9aa5b1">Drag and drop your video, text and image clips here to overlay</text>
+  <!-- Video Track 1 -->
+  <rect x="104" y="102" width="112" height="38" fill="#2aa7df"/>
+  <rect x="216" y="102" width="48" height="38" fill="#cfe9f6"/>
+  <rect x="264" y="102" width="48" height="38" fill="#f6e3b5"/>
+  <rect x="312" y="102" width="48" height="38" fill="#bfe3c9"/>
+  <rect x="360" y="102" width="40" height="38" fill="#f7d36b"/>
+  <rect x="400" y="102" width="32" height="38" fill="#f6e3b5"/>
+  <rect x="432" y="102" width="76" height="38" fill="#111"/>
+  <text x="160" y="126" font-size="13" fill="#fff" text-anchor="middle">Mùa hè đáng nhớ</text>
+  <text x="470" y="126" font-size="13" fill="#fff" text-anchor="middle">Kết thúc</text>
+  <!-- Audio Track 1: sóng âm -->
+  <rect x="104" y="152" width="404" height="40" fill="#1f3b40"/>
+  <path d="M104 172 L112 162 L118 180 L126 158 L132 184 L140 164 L148 178 L156 160 L164 182 L172 166 L180 176 L188 158 L196 186 L204 164 L212 178 L220 160 L228 182 L236 166 L244 176 L252 158 L260 186 L268 162 L276 180 L284 160 L292 184 L300 166 L308 176 L316 158 L324 184 L332 164 L340 178 L348 160 L356 182 L364 166 L372 178 L380 158 L388 186 L396 162 L404 180 L412 160 L420 184 L428 166 L436 176 L444 158 L452 184 L460 164 L468 178 L476 160 L484 182 L492 166 L500 176 L508 172" fill="none" stroke="#4fd1c5" stroke-width="2"/>
+  <text x="104" y="222" font-size="13" fill="#9aa5b1">Drag and drop your audio clips here to mix</text>
+  <!-- con trỏ tại 15 s -->
+  <line x1="344" y1="86" x2="344" y2="198" stroke="#e53935" stroke-width="2.5"/>
+  <path d="M338 52 L350 52 L350 60 L344 66 L338 60 Z" fill="#e53935"/>
+</svg>

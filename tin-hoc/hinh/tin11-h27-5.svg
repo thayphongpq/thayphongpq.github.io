@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <title>Ảnh cần sửa ban đầu: ảnh dọc có trời xanh, cây thông cao bên phải, dãy nhà phố phía dưới. Vòng đỏ ở mép trên đánh dấu đoạn dây điện vắt ngang bầu trời; vòng đỏ nhỏ cạnh ngọn cây thông đánh dấu một vạch đen sát lá cây</title>
+  <rect width="520" height="300" fill="#fbf8f1"/>
+  <!-- ảnh -->
+  <rect x="60" y="14" width="170" height="272" fill="#2f7fd0"/>
+  <!-- dây điện -->
+  <path d="M60 30 Q140 44 230 26" fill="none" stroke="#1d2833" stroke-width="2"/>
+  <path d="M60 36 Q150 52 230 32" fill="none" stroke="#1d2833" stroke-width="1.5"/>
+  <!-- nhà -->
+  <rect x="60" y="196" width="40" height="90" fill="#d7c9b4"/><rect x="100" y="180" width="44" height="106" fill="#efe9dd"/><rect x="144" y="200" width="30" height="86" fill="#c96c4c"/>
+  <g fill="#6c7d8c"><rect x="68" y="206" width="8" height="10"/><rect x="84" y="206" width="8" height="10"/><rect x="108" y="192" width="10" height="12"/><rect x="126" y="192" width="10" height="12"/><rect x="108" y="220" width="10" height="12"/><rect x="126" y="220" width="10" height="12"/></g>
+  <!-- cây thông -->
+  <rect x="190" y="240" width="8" height="46" fill="#5b3b25"/>
+  <path d="M194 60 L172 120 L184 118 L164 180 L180 178 L158 250 L230 250 L210 178 L224 180 L206 118 L216 120 Z" fill="#2f5a2a"/>
+  <!-- vạch đen sát lá -->
+  <line x1="212" y1="96" x2="230" y2="94" stroke="#111" stroke-width="3"/>
+  <!-- khoanh đỏ -->
+  <ellipse cx="190" cy="32" rx="32" ry="11" fill="none" stroke="#d63a2f" stroke-width="2.4"/>
+  <ellipse cx="220" cy="95" rx="13" ry="7" fill="none" stroke="#d63a2f" stroke-width="2.4"/>
+  <!-- chú thích -->
+  <line x1="266" y1="32" x2="224" y2="32" stroke="#d63a2f" stroke-width="1.4"/>
+  <text x="270" y="30" font-size="14" fill="#17283b">Dây điện vắt ngang trời</text>
+  <text x="270" y="48" font-size="13" fill="#5c6b7a">→ xoá bằng Healing</text>
+  <line x1="266" y1="100" x2="234" y2="96" stroke="#d63a2f" stroke-width="1.4"/>
+  <text x="270" y="98" font-size="14" fill="#17283b">Vạch đen sát lá cây</text>
+  <text x="270" y="116" font-size="13" fill="#5c6b7a">→ xoá bằng Clone, cọ nhỏ</text>
+  <text x="270" y="270" font-size="13" fill="#5c6b7a">Hình vẽ mô phỏng ảnh trong SGK.</text>
+</svg>

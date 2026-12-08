@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 230" width="520" height="230" font-family="Segoe UI, Arial, sans-serif">
+  <title>Xoá dây điện bằng công cụ Healing: trên nền trời xanh có hai đường dây điện chéo; vòng tròn nét chấm bên trái là vùng nguồn (chọn bằng cách giữ Ctrl và nháy chuột), vòng tròn nét chấm bên phải đè lên dây điện là vùng chỉnh sửa, nơi kéo chuột để sao chép điểm ảnh từ vùng nguồn sang</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#fff"/></marker>
+  </defs>
+  <rect width="520" height="230" fill="#fbf8f1"/>
+  <rect x="20" y="14" width="480" height="170" fill="#2f86d6"/>
+  <line x1="190" y1="14" x2="500" y2="58" stroke="#1d2833" stroke-width="2"/>
+  <line x1="240" y1="14" x2="500" y2="44" stroke="#1d2833" stroke-width="1.5"/>
+  <circle cx="130" cy="104" r="62" fill="none" stroke="#e8f2fb" stroke-width="2" stroke-dasharray="3 4"/>
+  <text x="130" y="109" font-size="15" text-anchor="middle" fill="#fff">Vùng nguồn</text>
+  <circle cx="360" cy="80" r="62" fill="none" stroke="#e8f2fb" stroke-width="2" stroke-dasharray="3 4"/>
+  <text x="360" y="72" font-size="15" text-anchor="middle" fill="#fff">Vùng chỉnh sửa</text>
+  <g stroke="#fff" stroke-width="2"><line x1="360" y1="86" x2="360" y2="104"/><line x1="351" y1="95" x2="369" y2="95"/></g>
+  <line x1="196" y1="104" x2="294" y2="88" stroke="#fff" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#mt)"/>
+  <text x="20" y="206" font-size="14" fill="#17283b">1) Giữ Ctrl + nháy chuột ở vùng trời xanh để chọn vùng nguồn.</text>
+  <text x="20" y="224" font-size="14" fill="#17283b">2) Nhấn giữ chuột, di qua dây điện: điểm ảnh vùng nguồn được sao sang.</text>
+</svg>
