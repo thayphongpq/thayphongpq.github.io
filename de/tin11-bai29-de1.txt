@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, phần mềm làm phim được dùng để minh hoạ trong phần thực hành tạo và biên tập đoạn phim là
+A. GIMP.
+*B. VideoPad.
+C. Inkscape.
+D. Microsoft PowerPoint.
+Lời giải: Hướng dẫn thực hành sử dụng phần mềm VideoPad của nhà sản xuất NCH Software, phiên bản không thương mại. GIMP là phần mềm chỉnh sửa ảnh, Inkscape là phần mềm thiết kế đồ hoạ, PowerPoint là phần mềm trình chiếu.
+
+Câu 2. Thành phần nào trong giao diện của phần mềm làm phim chứa các tệp ảnh, tệp video clip, tệp âm thanh,... là tư liệu đầu vào cho phim?
+A. Thanh công cụ.
+B. Ngăn xem trước.
+C. Ngăn tiến trình.
+*D. Ngăn tư liệu.
+Lời giải: Ngăn tư liệu chứa các tệp ảnh, tệp video clip, tệp âm thanh,... là tư liệu đầu vào cho phim.
+
+Câu 3. Ở chế độ hiển thị theo Phân cảnh (Story board), con số chỉ thời lượng dưới mỗi phân cảnh thể hiện điều gì?
+*A. Thời gian xuất hiện trên phim của phân cảnh đó.
+B. Dung lượng của tệp ảnh hoặc tệp video của phân cảnh đó.
+C. Số thứ tự của phân cảnh đó trong phim.
+D. Thời điểm chụp ảnh hoặc quay video của phân cảnh đó.
+Lời giải: Theo SGK, con số chỉ thời lượng dưới mỗi phân cảnh thể hiện thời gian xuất hiện trên phim của phân cảnh đó.
+
+Câu 4. Chế độ hiển thị nào của ngăn tiến trình thể hiện toàn bộ các thành phần của đoạn phim dưới dạng các lớp (track) theo đúng trình tự thời gian của phim?
+A. Phân cảnh (Story board).
+B. Xem trước (Preview).
+*C. Dòng thời gian (Timeline).
+D. Một cửa sổ (Single-window Mode).
+Lời giải: Hiển thị theo Dòng thời gian (Timeline) là chế độ hiển thị toàn bộ các thành phần của đoạn phim dưới dạng các lớp (track) theo đúng trình tự thời gian. Chế độ Phân cảnh chỉ cho thấy chuỗi các phân cảnh.
+
+Câu 5. Theo SGK, mỗi phân cảnh trong phim có thể là
+A. chỉ một ảnh tĩnh.
+B. một đoạn âm thanh làm nhạc nền.
+*C. một ảnh hoặc một video clip.
+D. một dòng phụ đề.
+Lời giải: Ở chế độ Phân cảnh, mỗi phân cảnh có thể là một ảnh hoặc một video clip; âm thanh nhạc nền nằm ở lớp âm thanh riêng.
+
+Câu 6. Theo SGK, tính năng tạo phim theo các mẫu có sẵn, được chọn tại màn hình khởi động của VideoPad, có đặc điểm nào?
+*A. Hỗ trợ tạo phim đơn giản và nhanh nhất.
+B. Chỉ tạo được phim không có nhạc nền.
+C. Chỉ đưa được video clip vào phim, không đưa được ảnh.
+D. Bắt buộc phải tự vẽ từng phân cảnh của phim.
+Lời giải: Theo SGK, tạo phim theo các mẫu có sẵn của phần mềm là tính năng hỗ trợ tạo phim đơn giản và nhanh nhất; em vẫn đưa được cả ảnh, video clip và chọn nhạc nền cho phim.
+
+Câu 7. Ở bước chọn âm thanh, nhạc nền cho phim, lựa chọn Use Theme Music có nghĩa là
+A. không sử dụng nhạc nền.
+B. tải nhạc nền của em từ máy tính.
+C. nghe thử nhạc nền của mẫu.
+*D. sử dụng nhạc nền đi kèm mẫu.
+Lời giải: Use Theme Music là sử dụng nhạc nền đi kèm mẫu; No Music là không sử dụng nhạc nền; Load My Own Music là tải nhạc nền của em; Preview Theme Music là nghe thử nhạc nền của mẫu.
+
+Câu 8. Theo SGK, tệp dự án làm phim của VideoPad (lưu lại để quay lại chỉnh sửa ở các tiết học sau) có phần mở rộng là
+A. .mp4.
+*B. .vpj.
+C. .xcf.
+D. .mp3.
+Lời giải: SGK hướng dẫn lưu lại dự án làm phim, đặt tên theo cấu trúc tên phim, ngày tạo và phần mở rộng .vpj. Tệp .mp4 là tệp phim xuất bản, .xcf là tệp chính của GIMP, .mp3 là tệp âm thanh.
+
+Câu 9. Để xuất bản đoạn phim vừa tạo thành tệp phim, em nháy chọn lệnh nào trên thanh công cụ của VideoPad?
+*A. Export Video.
+B. Add Files.
+C. Add Text.
+D. Narrate.
+Lời giải: Nháy chọn lệnh Export Video trên thanh công cụ để xuất bản phim vừa tạo, sau đó đặt tên, chọn thư mục lưu, chọn định dạng và nháy Create.
+
+Câu 10. Thanh công cụ trong giao diện của phần mềm làm phim chứa
+A. các tệp nhạc nền đã tải về máy tính.
+B. các ô chọn màu chữ và phông chữ của đoạn mở đầu.
+*C. các nút lệnh để thiết lập các tính năng hay các thao tác chỉnh sửa phim.
+D. danh sách các mẫu phim có sẵn của phần mềm.
+Lời giải: Theo SGK, thanh công cụ chứa các nút lệnh để thiết lập các tính năng hay các thao tác chỉnh sửa phim.
+
+Câu 11. Ở hộp thoại Add Content của VideoPad, sau khi nháy chọn Add Files, hộp thoại nào hiện ra để em mở thư mục và chọn các ảnh, video tư liệu?
+A. Export Video.
+*B. Add Files To Your Project.
+C. Add Music.
+D. Select a Template.
+Lời giải: Hộp thoại Add Files To Your Project hiện ra, mở thư mục chứa các tư liệu, chọn các ảnh và video rồi chọn Open; tư liệu được đưa vào hộp thoại Add Content.
+
+Câu 12. Ở bước biên tập đoạn phim mở đầu (Intro), sau khi chọn ảnh, gõ nội dung chữ, chọn màu chữ và phông chữ, em nháy chọn nút nào để chuyển sang bước tiếp theo?
+A. Select.
+B. Open.
+C. Export Video.
+*D. Next.
+Lời giải: Khi biên tập đoạn mở đầu: chọn ảnh muốn đưa vào, gõ nội dung chữ, chọn màu chữ, chọn phông chữ rồi nháy chọn Next để chuyển sang bước tiếp theo.
+
+Câu 13. Phát biểu nào sau đây đúng về ngăn tiến trình của phần mềm làm phim?
+A. Ngăn tiến trình chỉ dùng để phát nhạc nền của phim.
+B. Ngăn tiến trình chỉ có một chế độ hiển thị duy nhất.
+C. Ngăn tiến trình là nơi gõ nội dung chữ cho đoạn mở đầu.
+*D. Ngăn tiến trình là khu vực giúp theo dõi, quản lí toàn bộ trình tự cũng như các thành phần của phim.
+Lời giải: Ngăn tiến trình là khu vực giúp theo dõi, quản lí toàn bộ trình tự cũng như các thành phần của phim; có hai chế độ hiển thị là Phân cảnh (Story board) và Dòng thời gian (Timeline).
+
+Câu 14. Một đoạn phim có hai lớp Video track 1 và Audio track 1. Theo SGK, tại mỗi thời điểm, đoạn phim sẽ
+*A. thể hiện đồng thời các lớp đối tượng này.
+B. chỉ thể hiện lớp nằm trên cùng.
+C. thể hiện lần lượt từng lớp, hết lớp này mới đến lớp kia.
+D. chỉ thể hiện lớp có thời lượng dài hơn.
+Lời giải: Tại mỗi thời điểm, đoạn phim thể hiện đồng thời các lớp đối tượng: hiển thị phân cảnh ở Video track 1 và phát âm thanh nhạc nền ở Audio track 1.
+
+Câu 15. Ở chế độ hiển thị theo Phân cảnh, nút lệnh nằm giữa hai phân cảnh dùng để
+A. xoá phân cảnh đứng trước.
+B. ghép hai phân cảnh thành một ảnh.
+*C. thiết lập hiệu ứng chuyển cảnh và thời gian diễn ra hiệu ứng.
+D. thay đổi phông chữ của phân cảnh.
+Lời giải: Theo SGK, nút lệnh giữa các phân cảnh dùng để thiết lập hiệu ứng chuyển cảnh và thời gian diễn ra hiệu ứng.
+
+Câu 16. Khi chuẩn bị tư liệu và kịch bản phim, SGK khuyên nên đặt tên cho các tư liệu như thế nào?
+A. Đặt theo ngày giờ chụp ảnh, quay video.
+*B. Đặt theo thứ tự phân đoạn dự kiến, chẳng hạn Ảnh 1, Ảnh 2,..., Video 1, Video 2,...
+C. Đặt tên càng ngắn càng tốt, không cần theo thứ tự.
+D. Giữ nguyên tên do máy ảnh, điện thoại tự đặt.
+Lời giải: Sau khi xây dựng ý tưởng, kịch bản và xác định thứ tự các phân đoạn, nên đặt tên tư liệu theo thứ tự phân đoạn dự kiến (Ảnh 1, Ảnh 2,..., Video 1, Video 2,...) để dễ sắp xếp.
+
+Câu 17. Ở bước chọn nhạc nền, bạn Lan muốn dùng một bài nhạc có sẵn trong máy tính của mình làm nhạc nền cho phim. Lan nên chọn
+*A. Load My Own Music.
+B. No Music.
+C. Preview Theme Music.
+D. Use Theme Music.
+Lời giải: Load My Own Music là tải nhạc nền của em; nút + Add Music... dùng để chọn tệp âm thanh từ máy tính. No Music là không dùng nhạc nền, Preview Theme Music chỉ để nghe thử nhạc của mẫu, Use Theme Music dùng nhạc đi kèm mẫu.
+
+Câu 18. Khi xuất bản phim, phần mềm cho biết dung lượng đoạn phim ước tính (Estimated File Size). Theo SGK, dung lượng này phụ thuộc vào
+A. số lần em đã lưu dự án.
+B. tên em đặt cho đoạn phim.
+C. thư mục em chọn để lưu đoạn phim.
+*D. độ dài phim và định dạng tệp phim.
+Lời giải: Dung lượng đoạn phim ước tính phụ thuộc độ dài phim và định dạng tệp phim; tên phim hay thư mục lưu không làm thay đổi dung lượng.
+
+Câu 19. Bạn Minh làm xong đoạn phim kỉ niệm lớp bằng VideoPad và muốn gửi cho các bạn xem trên điện thoại. Minh nên gửi tệp nào?
+A. Tệp dự án làm phim vừa lưu.
+B. Thư mục chứa các ảnh tư liệu.
+*C. Tệp phim đã xuất bản ở định dạng .mp4.
+D. Tệp xcf của ảnh mở đầu.
+Lời giải: Tệp dự án chỉ dùng để mở lại trong phần mềm làm phim và chỉnh sửa tiếp. Muốn người khác xem được như một đoạn phim thì phải xuất bản phim thành tệp phim, chẳng hạn định dạng .mp4.
+
+Câu 20. Một đoạn phim gồm phân cảnh mở đầu dài 6 giây, 5 phân cảnh ảnh mỗi phân cảnh dài 3 giây, 1 video clip dài 10 giây và phân cảnh kết thúc dài 5 giây. Bỏ qua phần chồng lấn giữa các phân cảnh, thời lượng của cả đoạn phim là
+A. 24 giây.
+*B. 36 giây.
+C. 31 giây.
+D. 41 giây.
+Lời giải: Thời lượng cả đoạn phim bằng tổng thời lượng các phân cảnh: 6 + 5 × 3 + 10 + 5 = 36 giây.
+
+Câu 21. Trước khi đưa vào phim, bạn Hà kiểm tra một ảnh tư liệu có 1800 × 1200 điểm ảnh. Nếu in ảnh này với độ phân giải 300 dpi thì ảnh in ra có kích thước là
+A. 3 × 2 inch.
+B. 12 × 8 inch.
+*C. 6 × 4 inch.
+D. 18 × 12 inch.
+Lời giải: Kích thước in = số điểm ảnh ÷ độ phân giải: 1800 ÷ 300 = 6 inch và 1200 ÷ 300 = 4 inch.
+
+Câu 22. Bạn Hà có một ảnh chụp bị nghiêng, muốn xoay cho thẳng và cắt bỏ phần thừa trước khi đưa vào ngăn tư liệu của phần mềm làm phim. Phần mềm nào sau đây phù hợp nhất cho việc này?
+*A. GIMP.
+B. Microsoft Excel.
+C. Microsoft Word.
+D. Trình duyệt web.
+Lời giải: GIMP là phần mềm chỉnh sửa ảnh bitmap, có công cụ Rotate để xoay ảnh và Crop để cắt ảnh. Excel là bảng tính, Word là phần mềm soạn thảo văn bản, trình duyệt web dùng để truy cập trang web.
+
+Câu 23. Bạn Tuấn tải một số ảnh và bản nhạc trên Internet để làm phim rồi đăng lên mạng xã hội. Việc làm nào sau đây là phù hợp nhất?
+A. Dùng tuỳ ý vì các tư liệu đã được đăng công khai trên Internet.
+*B. Lưu ý về bản quyền, chỉ dùng tư liệu được phép sử dụng và ghi rõ nguồn khi cần.
+C. Đổi tên các tệp tải về thì được dùng mà không cần quan tâm bản quyền.
+D. Chỉ cần cắt ngắn bản nhạc thì không phải lưu ý bản quyền.
+Lời giải: SGK Bài 29 lưu ý: nếu tải tư liệu từ mạng Internet cần lưu ý về bản quyền của chúng. Theo Tin học 10 Bài 11, truyền đạt tác phẩm đến công chúng (như đưa lên mạng) mà không được phép của chủ sở hữu quyền tác giả là vi phạm. Tư liệu đăng công khai vẫn được bảo hộ quyền tác giả; đổi tên tệp hay cắt ngắn không làm mất quyền tác giả.
+
+Câu 24. Ở bước chọn âm thanh, nhạc nền, bạn Khoa muốn lấy một bản nhạc có sẵn trong thư viện của phần mềm làm nhạc nền. Khoa nháy chọn
+A. No Music.
+B. Preview Theme Music.
+C. Use Theme Music.
+*D. Load From Stock Library.
+Lời giải: Nút Load From Stock Library dùng để tải nhạc từ thư viện của phần mềm.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Tìm hiểu về phần mềm làm phim.
+a) Có thể tìm các phần mềm làm phim bằng cách vào Internet, gõ từ khoá tìm kiếm, chẳng hạn "phần mềm làm phim". (Đ)
+b) Phần mềm làm phim có các tính năng giúp sắp xếp các tư liệu theo một trình tự, thời lượng nhất định tạo thành chuỗi các phân cảnh để làm thành một đoạn phim hoàn chỉnh. (Đ)
+c) Lồng tiếng và phụ đề là những tính năng mà phần mềm làm phim không hỗ trợ. (S)
+d) Phần mềm làm phim chỉ dành cho các nhà làm phim chuyên nghiệp, mỗi cá nhân không thể tự tạo được đoạn phim. (S)
+Lời giải: a) Đúng theo SGK. b) Đúng theo khung ghi nhớ của SGK. c) Hầu hết phần mềm làm phim cho phép ghép âm thanh làm nhạc nền, lồng tiếng hay phụ đề,... d) Ngày nay việc tạo đoạn phim đang dần trở thành nhu cầu khá phổ biến của mỗi cá nhân, có thể dễ dàng tìm thấy rất nhiều đoạn phim do cá nhân tạo ra.
+
+Câu 2. Bạn Hoa chuẩn bị tư liệu và tạo đoạn phim theo mẫu bằng phần mềm VideoPad.
+a) Theo gợi ý của bài thực hành, Hoa chuẩn bị tư liệu đầu vào khoảng 5 ảnh và 1 video clip. (Đ)
+b) Khi các ảnh, video đã được đưa vào hộp thoại Add Content thì Hoa không thể bổ sung hay xoá tư liệu, phải làm lại từ đầu. (S)
+c) Sau khi chọn xong tư liệu đầu vào, Hoa chọn Next để sang bước chọn âm thanh, nhạc nền cho phim. (Đ)
+d) Trình tạo phim theo mẫu chỉ đưa được ảnh vào phim, không đưa được video clip. (S)
+Lời giải: a) Đúng theo hướng dẫn Nhiệm vụ 1. b) Ở hộp thoại Add Content có thể bổ sung hoặc xoá các tư liệu nếu cần. c) Đúng: sau bước chọn ảnh và video clip đầu vào là bước chọn âm thanh hoặc nhạc nền. d) Ở hộp thoại Add Files To Your Project có thể chọn cả ảnh và video tư liệu.
+
+Câu 3. Bạn Long đang hoàn thiện đoạn phim tạo theo mẫu có sẵn.
+a) Đoạn phim kết thúc (Outro) được biên tập tương tự như đoạn phim mở đầu (Intro). (Đ)
+b) Khi xem trước đoạn phim vừa tạo, Long không thể quay lại các bước trước để sửa mà phải làm lại từ đầu. (S)
+c) Sau khi tạo xong, phần mềm hiện ra giao diện chính và Long có thể xem lại đoạn phim ở ngăn xem trước. (Đ)
+d) Bước xem trước đoạn phim vừa tạo được thực hiện trước khi chọn tư liệu đầu vào. (S)
+Lời giải: a) Đúng: Bước 3.4 thực hiện tương tự Bước 3.3. b) Ở bước xem trước có nút quay lại các bước trước để sửa lại nếu cần. c) Đúng theo Bước 5: sau các bước tạo phim, phần mềm hiện ra giao diện chính, em xem lại đoạn phim ở ngăn xem trước. d) Xem trước là bước cuối cùng (Bước 3.5), sau khi đã chọn tư liệu, nhạc nền, biên tập đoạn mở đầu và kết thúc.
+
+Câu 4. Bạn An mở tệp dự án phim vừa tạo bằng VideoPad, lần lượt mở các trang Sequences, Video Files, Audio Files, Images để quan sát.
+a) Trang Sequences lưu 3 chuỗi phân cảnh chính: đoạn phim mở đầu, đoạn phim chính và đoạn phim kết thúc. (Đ)
+b) Trang Images lưu các tệp ảnh đã được đưa vào phim. (Đ)
+c) Trang Audio Files lưu các video clip của phim. (S)
+d) Trang Video Files lưu các tệp nhạc nền của phim. (S)
+Lời giải: a) Đúng theo bảng mẫu ở phần Luyện tập của SGK. b) Images là trang chứa các ảnh. c) Audio Files chứa các tệp âm thanh, nhạc nền. d) Video Files chứa các tệp video clip.

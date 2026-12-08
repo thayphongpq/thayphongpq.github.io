@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, đoạn phim hoạt hình em tạo trong bài thực hành cần đáp ứng yêu cầu nào?
+A. Chỉ có nhạc nền, không có lời nói.
+B. Được quay trực tiếp bằng camera, không cần chỉnh sửa.
+*C. Được tạo từ ảnh, có hội thoại giữa các nhân vật và có phụ đề.
+D. Chỉ gồm các dòng chữ chạy trên nền đen.
+Lời giải: Mục tiêu của bài: tạo được đoạn phim hoạt hình từ ảnh, có hội thoại giữa các nhân vật và có phụ đề.
+
+Câu 2. Đang ghi âm lời thoại trong hộp thoại Record Narration, bạn Minh đã đọc xong toàn bộ lời thoại và muốn dừng hẳn việc ghi âm. Minh chọn lệnh nào?
+*A. Lệnh kết thúc ghi âm.
+B. Lệnh tạm dừng ghi âm.
+C. Lệnh Apply.
+D. Lệnh Export Video.
+Lời giải: Sau khi ghi âm xong, nháy chọn lệnh kết thúc; khi đó đoạn ghi âm vừa thực hiện được lưu lại. Lệnh tạm dừng chỉ dừng tạm thời để sau đó ghi tiếp; Apply dùng trong hộp thoại Subtitles; Export Video dùng để xuất bản phim.
+
+Câu 3. Phần mềm làm phim được SGK Tin học 11 dùng để hướng dẫn thực hành tạo phim hoạt hình là
+A. GIMP.
+B. Inkscape.
+C. Microsoft PowerPoint.
+*D. VideoPad.
+Lời giải: Bài thực hành khởi động phần mềm làm phim VideoPad (của NCH Software) như ở Bài 29, 30. GIMP là phần mềm chỉnh sửa ảnh, Inkscape là phần mềm đồ hoạ vectơ, PowerPoint là phần mềm trình chiếu.
+
+Câu 4. Sau khi ghi âm lời thoại bằng Record Narration, tệp ghi âm xuất hiện ở trang nào của ngăn Tư liệu?
+A. Images.
+*B. Audio Files.
+C. Video Files.
+D. Sequences.
+Lời giải: Đoạn ghi âm được lưu trong ngăn Tư liệu ở trang Audio Files (tệp âm thanh), ví dụ tệp Lời thoại-001.wav.
+
+Câu 5. Theo ví dụ trong SGK, tệp ghi âm lời thoại tạo bởi lệnh Record Narration có định dạng nào?
+*A. .wav
+B. .vpj
+C. .xcf
+D. .gif
+Lời giải: Ví dụ trong SGK: tệp Lời thoại-001.wav trong ngăn Tư liệu; wav là định dạng tệp âm thanh. Tệp vpj là dự án phim, xcf là tệp của GIMP, gif là tệp ảnh.
+
+Câu 6. Theo SGK, trong nhiệm vụ "Xây dựng kịch bản, chuẩn bị tư liệu", sau khi suy nghĩ ý tưởng và xây dựng kịch bản theo bảng mẫu, em cần làm gì?
+A. Xuất bản phim ra tệp .mp4.
+B. Ghi âm lời thoại.
+C. Chọn hiệu ứng chuyển cảnh.
+*D. Chuẩn bị các tư liệu cần thiết theo kịch bản.
+Lời giải: Em hãy: 1) suy nghĩ về ý tưởng cho đoạn phim; 2) xây dựng kịch bản theo bảng như mẫu; 3) chuẩn bị các tư liệu cần thiết theo kịch bản.
+
+Câu 7. Khi tạo phim bằng Video Wizard, ở bước chọn âm thanh, nhạc nền, lựa chọn Use Theme Music có nghĩa là gì?
+A. Không sử dụng nhạc nền.
+*B. Sử dụng nhạc nền đi kèm mẫu.
+C. Tải nhạc nền của em từ máy tính.
+D. Nghe thử nhạc nền của mẫu.
+Lời giải: Use Theme Music là sử dụng nhạc nền đi kèm mẫu; No Music là không sử dụng nhạc nền; Load My Own Music là tải nhạc nền của em; Preview Theme Music là nghe thử nhạc nền của mẫu.
+
+Câu 8. Trong giao diện chung của một phần mềm làm phim, thanh công cụ chứa gì?
+A. Các tệp ảnh, tệp video clip, tệp âm thanh của phim.
+B. Con trỏ thời điểm.
+*C. Các nút lệnh để thiết lập các tính năng hay các thao tác chỉnh sửa phim.
+D. Danh sách các phụ đề và thời điểm xuất hiện của chúng.
+Lời giải: Thanh công cụ chứa các nút lệnh để thiết lập các tính năng hay các thao tác chỉnh sửa phim; các tệp ảnh, video clip, âm thanh nằm ở ngăn tư liệu.
+
+Câu 9. Khi xuất bản phim bằng lệnh Export Video, dung lượng đoạn phim ước tính (Estimated File Size) phụ thuộc vào yếu tố nào?
+A. Tên đặt cho đoạn phim.
+B. Thư mục lưu đoạn phim.
+*C. Độ dài phim và định dạng tệp phim.
+D. Số nhân vật xuất hiện trong phim.
+Lời giải: Theo SGK, dung lượng đoạn phim ước tính phụ thuộc độ dài phim và định dạng tệp phim.
+
+Câu 10. Vì sao trước khi ghi âm, SGK hướng dẫn chọn At the end of sequence trong hộp thoại Record Narration?
+A. Để phần mềm tự động tạo phụ đề.
+*B. Để việc ghi âm dừng khi kết thúc đoạn phim.
+C. Để ghi đè lên nhạc nền của mẫu phim.
+D. Để xuất phim ra định dạng .mp4.
+Lời giải: Trước tiên chọn lựa chọn dừng ghi âm khi kết thúc đoạn phim (At the end of sequence).
+
+Câu 11. Một đoạn phim có nhiều lớp băng hình, lớp âm thanh, lớp chữ hay phụ đề. Theo SGK, việc căn chỉnh thời gian xuất hiện giữa các phân cảnh trên các lớp này được hỗ trợ thực hiện tại đâu?
+*A. Ngăn tiến trình.
+B. Ngăn tư liệu.
+C. Hộp thoại Export Video.
+D. Hộp thoại Add Content.
+Lời giải: Việc căn chỉnh thời gian xuất hiện giữa các phân cảnh trên các lớp cần khớp với kịch bản; những thao tác này được hỗ trợ thực hiện tại ngăn tiến trình của phần mềm làm phim.
+
+Câu 12. Theo SGK, khi chuẩn bị tư liệu đầu vào (ảnh, video clip) cho đoạn phim, nên đặt tên các tư liệu như thế nào?
+A. Theo ngày chụp ảnh.
+B. Đặt tên ngẫu nhiên cho nhanh.
+C. Theo dung lượng tệp từ nhỏ đến lớn.
+*D. Theo thứ tự phân đoạn dự kiến.
+Lời giải: SGK hướng dẫn: nên đặt tên cho các tư liệu theo thứ tự phân đoạn dự kiến, chẳng hạn Ảnh 1, Ảnh 2,..., Video 1, Video 2,... để dễ sắp xếp theo kịch bản.
+
+Câu 13. Chủ đề nào sau đây có trong các chủ đề gợi ý của SGK cho đoạn phim hoạt hình?
+A. Quảng cáo bán hàng trực tuyến.
+*B. Ca ngợi tình bạn.
+C. Hướng dẫn chơi trò chơi điện tử.
+D. Giới thiệu sản phẩm điện thoại mới.
+Lời giải: Các chủ đề gợi ý: bảo vệ môi trường; nếp sống văn minh; văn hoá ứng xử nơi công cộng; tấm gương đạo đức; ca ngợi tình bạn;...
+
+Câu 14. Trong ngăn tiến trình ở chế độ Phân cảnh (Storyboard), con số dưới mỗi phân cảnh cho biết điều gì?
+A. Dung lượng tệp ảnh của phân cảnh.
+B. Số thứ tự của phân cảnh.
+*C. Thời lượng xuất hiện trên phim của phân cảnh đó.
+D. Số điểm ảnh của ảnh trong phân cảnh.
+Lời giải: Ở chế độ Phân cảnh, con số chỉ thời lượng dưới mỗi phân cảnh thể hiện thời gian xuất hiện trên phim của phân cảnh đó.
+
+Câu 15. Trong hộp thoại Subtitles, sau khi đã tạo xong các phụ đề khớp với các phân cảnh, em chọn lệnh nào để đóng hộp thoại và lưu lại các phụ đề vừa tạo?
+A. Close.
+B. Create.
+C. Add.
+*D. Apply.
+Lời giải: Chọn Add để bổ sung từng phụ đề; sau khi tạo xong, chọn Apply để đóng hộp thoại và lưu lại các phụ đề vừa tạo.
+
+Câu 16. Trong hộp thoại tạo phụ đề Subtitles của VideoPad, lệnh Format dùng để làm gì?
+*A. Định dạng chữ cho phụ đề.
+B. Ghi âm lời thoại cho phụ đề.
+C. Chọn hiệu ứng chuyển cảnh.
+D. Tạo một mẫu phim mới.
+Lời giải: Trong hộp thoại Subtitles, lệnh Format dùng để định dạng chữ cho phụ đề.
+
+Câu 17. Trong ngăn xem trước của VideoPad, muốn xem lại đoạn phim để kiểm tra kết quả chỉnh sửa, em nháy nút nào?
+*A. Play.
+B. Record.
+C. Add.
+D. Create.
+Lời giải: Chọn nút Play trong ngăn xem trước để kiểm tra kết quả (ví dụ sau khi thay ảnh).
+
+Câu 18. Bạn Lan muốn nhạc nền nhỏ dần ở cuối phim. Ở chế độ Timeline, Lan nháy nút phải chuột vào đoạn âm thanh trong lớp Audio track rồi chọn lệnh nào?
+A. Cross Fade.
+B. Speech to Text.
+C. Reverse Clip.
+*D. Fade Out.
+Lời giải: Chọn Fade Out trong bảng lệnh hiện ra; hộp thoại Fade Out cho phép thiết lập các thông số để điều chỉnh âm lượng nhỏ dần về cuối phim.
+
+Câu 19. Kịch bản phim hoạt hình gồm 6 phân cảnh nối tiếp nhau với thời lượng lần lượt là 4, 5, 6, 5, 4, 6 giây (không tính thời gian hiệu ứng). Tổng thời lượng các phân cảnh là
+A. 24 giây.
+B. 25 giây.
+*C. 30 giây.
+D. 36 giây.
+Lời giải: 4 + 5 + 6 + 5 + 4 + 6 = 30 giây.
+
+Câu 20. Phim của bạn An dài 2 phút 50 giây, có ảnh, video clip, nhạc nền, hiệu ứng chuyển cảnh và có thuyết minh, nhưng chưa có phụ đề. So với yêu cầu phần Vận dụng của SGK, An cần làm gì?
+A. Rút ngắn phim xuống dưới 2 phút.
+*B. Bổ sung phụ đề cho phim.
+C. Bỏ nhạc nền.
+D. Bỏ phần thuyết minh.
+Lời giải: Yêu cầu: thời lượng dưới 3 phút; tư liệu có ảnh, video clip, nhạc nền; kĩ thuật có hiệu ứng chuyển cảnh phù hợp, có phụ đề, có thuyết minh hoặc hội thoại. Phim của An (170 giây) chỉ còn thiếu phụ đề.
+
+Câu 21. Lời thoại của phân cảnh 3 dài 7 giây nhưng phân cảnh 3 đang có thời lượng 5 giây. Ở chế độ Dòng thời gian, em đưa con trỏ chuột vào vị trí cuối của phân cảnh 3 cho tới khi con trỏ có hình mũi tên hai chiều. Em cần làm gì?
+A. Kéo thả chuột sang trái để giảm 2 giây.
+B. Kéo thả chuột sang trái để giảm 7 giây.
+C. Kéo thả chuột sang phải để tăng thêm 7 giây.
+*D. Kéo thả chuột sang phải để tăng thêm 2 giây.
+Lời giải: Kéo sang trái để giảm, sang phải để tăng thời lượng; ô Duration hiện bên phải con trỏ cho biết thời lượng. Cần tăng 7 − 5 = 2 giây để phân cảnh dài 7 giây.
+
+Câu 22. Ảnh nền hành lang dùng trong phim có kích thước 1920 × 1080 điểm ảnh. Ảnh này có khoảng bao nhiêu điểm ảnh?
+*A. Khoảng 2 megapixel (2 073 600 điểm ảnh).
+B. Khoảng 3 megapixel (3 000 000 điểm ảnh).
+C. Khoảng 20 megapixel (20 736 000 điểm ảnh).
+D. Khoảng 0,2 megapixel (207 360 điểm ảnh).
+Lời giải: Số điểm ảnh = 1920 × 1080 = 2 073 600, xấp xỉ 2 triệu điểm ảnh, tức khoảng 2 megapixel (mega là triệu).
+
+Câu 23. Ảnh nhân vật có 1500 × 1200 điểm ảnh. Nếu in ảnh này với độ phân giải 300 dpi thì ảnh in ra có kích thước là
+A. 4,5 × 3,6 inch.
+*B. 5 × 4 inch.
+C. 15 × 12 inch.
+D. 50 × 40 inch.
+Lời giải: Kích thước in = số điểm ảnh ÷ độ phân giải: 1500 ÷ 300 = 5 inch; 1200 ÷ 300 = 4 inch.
+
+Câu 24. Ảnh nhân vật nhóm em vẽ bị nghiêng và thừa nhiều khoảng trống. Trước khi đưa ảnh vào phim, nhóm dùng GIMP để sửa. Cách làm nào phù hợp?
+A. Dùng công cụ Zoom phóng to nhân vật rồi lưu bằng lệnh Save.
+B. Dùng Image → Scale Image để tăng độ phân giải cho ảnh thẳng lại.
+*C. Dùng Rotate để xoay ảnh cho thẳng, dùng Crop cắt bớt phần thừa, rồi dùng File → Export xuất ra tệp ảnh jpg.
+D. Chọn Windows → Single-window Mode rồi xuất ảnh.
+Lời giải: Rotate dùng để xoay ảnh, Crop để cắt ảnh, File → Export để xuất ra tệp ảnh jpg dùng cho phim. Zoom chỉ phóng to, thu nhỏ khi xem; Scale Image đổi kích thước, độ phân giải; Single-window Mode chỉ đổi giao diện.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Tìm hiểu kịch bản mẫu của đoạn phim hoạt hình trong SGK: phân cảnh 1 có hình ảnh Tú và Lan, Tú nói "Chào Nam! Sao giờ này cậu mới tới?", phụ đề "Trưa thứ 7, tại hành lang câu lạc bộ ngoại khoá".
+a) Lời thoại của phân cảnh 1 do nhân vật Tú nói, hỏi bạn Nam. (Đ)
+b) Theo SGK, kịch bản mẫu này cũng được dùng làm ví dụ để hướng dẫn trong bài thực hành tạo phim hoạt hình. (Đ)
+c) Khi xây dựng kịch bản, không cần quan tâm phần mềm làm phim có những tính năng gì. (S)
+d) Trong kịch bản mẫu, hình ảnh của phân cảnh 2 là Tú và Lan. (S)
+Lời giải: a) Đúng theo bảng kịch bản. b) Đúng: Bảng kịch bản chi tiết trong SGK là kịch bản của đoạn phim ở phần Khởi động, cũng là ví dụ để hướng dẫn trong bài thực hành. c) Kịch bản phải khả thi, phù hợp với các tính năng sẵn có của phần mềm làm phim đang sử dụng. d) Hình ảnh của phân cảnh 2 là Nam.
+
+Câu 2. Bạn Minh ghi âm lời thoại cho phim bằng hộp thoại Record Narration.
+a) Hộp thoại Record Narration có khung xem đoạn phim, giúp Minh vừa quan sát các phân cảnh vừa đọc lời thoại tương ứng. (Đ)
+b) Ô Audio filename dùng để đặt tên cho tệp âm thanh thoại. (Đ)
+c) Lệnh Record Narration nằm trong dải lệnh Sequence. (S)
+d) Sau khi ghi âm, trên ngăn Timeline sẽ xuất hiện đoạn ghi âm vừa thực hiện. (Đ)
+Lời giải: a), b), d) Đúng theo SGK. c) Lệnh Record Narration được chọn từ dải lệnh Home → Record.
+
+Câu 3. Bạn Hà tạo đoạn phim bằng Video Wizard theo hướng dẫn của Bài 29.
+a) Ở hộp thoại Add Content, Hà nháy Add Files để chọn các ảnh, video đưa vào phim. (Đ)
+b) Đoạn phim mở đầu gọi là Outro, đoạn phim kết thúc gọi là Intro. (S)
+c) Khi biên tập đoạn mở đầu, Hà có thể gõ nội dung chữ, chọn màu chữ và phông chữ. (Đ)
+d) Phim đã tạo bằng Video Wizard thì không thể biên tập, chỉnh sửa thêm. (S)
+Lời giải: a) Đúng theo SGK. b) Ngược lại: đoạn mở đầu là Intro, đoạn kết thúc là Outro. c) Đúng theo SGK. d) Có thể lưu dự án (.vpj) rồi mở lại để biên tập như ở Bài 30 (thay ảnh, chỉnh âm thanh, hiệu ứng chuyển cảnh, thời lượng, phụ đề).
+
+Câu 4. Ôn tập kiến thức liên quan đến phần mềm và thiết bị.
+a) Phần mềm nguồn mở là phần mềm được cung cấp cả mã nguồn, người dùng có quyền sử dụng, thay đổi và phân phối lại theo các giấy phép thích hợp. (Đ)
+b) Trong GIMP, công cụ Crop dùng để cắt ảnh; nhấn phím Enter để thực hiện cắt ảnh. (Đ)
+c) Hai bức ảnh có cùng kích thước, ảnh có độ phân giải cao hơn thì kém sắc nét hơn. (S)
+d) Cổng VGA truyền đồng thời cả âm thanh và hình ảnh bằng tín hiệu số. (S)
+Lời giải: a) Đúng theo SGK Tin học 11 Bài 3. b) Đúng theo SGK Bài 25. c) Ảnh sắc nét hơn là ảnh có độ phân giải cao hơn. d) Cổng VGA dùng tín hiệu tương tự, không truyền âm thanh; cổng HDMI mới truyền tín hiệu số, đồng thời cả âm thanh và hình ảnh.

@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, để ghi âm lời hội thoại cho đoạn phim trong phần mềm VideoPad, em chọn lệnh nào?
+A. Dải lệnh Home → Add Text.
+*B. Dải lệnh Home → Record → Record Narration.
+C. Dải lệnh Home → Add Title.
+D. Dải lệnh Home → Open.
+Lời giải: Để ghi âm lời hội thoại, chọn dải lệnh Home → chọn lệnh Record → chọn lệnh Record Narration; hộp thoại Record Narration hiện ra.
+
+Câu 2. Trong hộp thoại Record Narration của VideoPad, ô nào dùng để đặt tên cho tệp âm thanh thoại?
+A. Save to Folder.
+B. Export File Name.
+C. Duration.
+*D. Audio filename.
+Lời giải: Trong hộp thoại Record Narration, gõ tên cho tệp âm thanh (chẳng hạn "Lời thoại") vào ô Audio filename.
+
+Câu 3. Trong hộp thoại Record Narration, muốn việc ghi âm tự dừng khi kết thúc đoạn phim, em chọn lựa chọn nào?
+*A. At the end of sequence.
+B. Manually.
+C. After duration.
+D. Use Theme Music.
+Lời giải: Trước khi ghi âm, chọn lựa chọn dừng ghi âm khi kết thúc đoạn phim (At the end of sequence). Manually và After duration là các cách dừng ghi âm khác trong hộp thoại; Use Theme Music là lựa chọn nhạc nền khi tạo phim bằng Video Wizard.
+
+Câu 4. Sau khi ghi âm xong và nháy chọn lệnh kết thúc trong hộp thoại Record Narration, đoạn ghi âm vừa thực hiện được lưu ở đâu?
+A. Chỉ hiện ở ngăn xem trước, chưa được lưu thành tệp.
+B. Trong hộp thoại tạo phụ đề.
+*C. Trong ngăn Tư liệu, với tên đã đặt trong hộp thoại Record Narration.
+D. Ghi đè lên tệp nhạc nền của mẫu phim.
+Lời giải: Khi chọn lệnh kết thúc, đoạn ghi âm vừa thực hiện sẽ được lưu lại trong ngăn Tư liệu, với tên ta đã đặt trong hộp thoại Record Narration (ví dụ tệp Lời thoại-001.wav).
+
+Câu 5. Theo SGK, kịch bản cho đoạn phim hoạt hình cần được xây dựng như thế nào?
+A. Càng nhiều phân cảnh càng tốt, không cần quan tâm đến phần mềm.
+B. Phải dùng hết tất cả các hiệu ứng có trong phần mềm.
+*C. Khả thi, phù hợp với các tính năng sẵn có của phần mềm làm phim đang sử dụng.
+D. Chỉ cần ghi tên các tệp ảnh, không cần lời thoại.
+Lời giải: Kịch bản phải được xây dựng sao cho khả thi, phù hợp với các tính năng sẵn có của phần mềm làm phim mà em đang sử dụng.
+
+Câu 6. Trong bài thực hành tạo phim hoạt hình, đoạn phim hoạt hình được tạo từ tư liệu đầu vào chủ yếu nào?
+*A. Các ảnh nhân vật, bối cảnh được chuẩn bị theo kịch bản.
+B. Các đoạn mã lệnh Python.
+C. Các bảng tính số liệu.
+D. Các tệp văn bản soạn thảo.
+Lời giải: Mục tiêu của bài là tạo được đoạn phim hoạt hình từ ảnh, có hội thoại giữa các nhân vật và có phụ đề; tư liệu (ảnh) được chuẩn bị theo kịch bản.
+
+Câu 7. Trong VideoPad, tính năng nào hỗ trợ tạo phim đơn giản và nhanh nhất theo các mẫu có sẵn của phần mềm?
+A. Record Narration.
+B. Subtitles.
+C. Replace File.
+*D. Video Wizard.
+Lời giải: Video Wizard (chọn tại màn hình khởi động) là tính năng hỗ trợ tạo phim đơn giản và nhanh nhất theo các mẫu có sẵn; SGK khuyên dùng tính năng này khi tạo phim hoạt hình.
+
+Câu 8. Theo SGK, dự án làm phim trong VideoPad được lưu với tên theo cấu trúc <Tên phim>.<Ngày tạo> và phần mở rộng nào?
+A. .mp4
+*B. .vpj
+C. .xcf
+D. .wav
+Lời giải: Dự án làm phim được lưu với tên <Tên phim>.<Ngày tạo>.vpj để có thể quay lại biên tập tiếp. Tệp xcf là tệp của GIMP, wav là tệp âm thanh.
+
+Câu 9. Trong ngăn tiến trình của phần mềm làm phim ở chế độ Phân cảnh (Storyboard), nút lệnh có dấu ✕ nằm giữa hai phân cảnh dùng để làm gì?
+*A. Thiết lập hiệu ứng chuyển cảnh và thời gian diễn ra hiệu ứng.
+B. Xoá phân cảnh đứng trước nó.
+C. Đóng phần mềm làm phim.
+D. Tắt âm thanh của phân cảnh.
+Lời giải: Nút lệnh dấu ✕ giữa các phân cảnh dùng để thiết lập hiệu ứng chuyển cảnh và thời gian diễn ra hiệu ứng.
+
+Câu 10. Trong khi ghi âm lời thoại bằng hộp thoại Record Narration, bạn Lan đã nháy lệnh tạm dừng. Muốn ghi âm tiếp, Lan cần làm gì?
+A. Nháy Close rồi mở lại hộp thoại.
+B. Nháy lệnh kết thúc ghi âm.
+*C. Nháy lại nút lệnh bắt đầu ghi âm.
+D. Nhấn phím Enter.
+Lời giải: Trong quá trình ghi âm, có thể nháy chọn lệnh tạm dừng, sau đó lại nháy chọn nút lệnh bắt đầu ghi âm để tiếp tục. Lệnh kết thúc sẽ dừng hẳn và lưu đoạn ghi âm.
+
+Câu 11. Vì sao khi ghi âm, em nên vừa quan sát các phân cảnh trên ngăn xem vừa đọc lời thoại tương ứng?
+A. Để phần mềm tự động tạo phụ đề.
+*B. Vì lời hội thoại cần khớp với các phân cảnh trên phim.
+C. Vì nếu không quan sát thì phần mềm không cho ghi âm.
+D. Để giảm dung lượng tệp âm thanh.
+Lời giải: Lời hội thoại cần khớp với các phân cảnh trên phim, nên vừa quan sát phân cảnh vừa đọc lời thoại tương ứng; nếu vẫn chưa khớp thì căn chỉnh lại thời lượng các phân cảnh.
+
+Câu 12. Lời thoại của phân cảnh 2 dài 6 giây nhưng phân cảnh 2 đang có thời lượng 4 giây. Theo SGK, cách nào sau đây giúp thay đổi thời lượng phân cảnh 2?
+A. Xoá phân cảnh 2 khỏi phim.
+B. Đổi tên tệp âm thanh lời thoại.
+C. Chọn No Music khi chọn nhạc nền.
+*D. Ở chế độ Storyboard, chọn phân cảnh 2, gõ thời lượng vào ô Duration rồi nhấn Enter.
+Lời giải: Để thay đổi thời lượng một phân cảnh: bật chế độ Storyboard, nháy chọn phân cảnh, gõ thời lượng mong muốn vào ô Duration ở ngăn xem trước rồi nhấn Enter (ở đây gõ 6 giây).
+
+Câu 13. Sau khi ghi âm lời thoại, trên ngăn Timeline của VideoPad, đoạn ghi âm xuất hiện ở lớp nào?
+A. Lớp Video Track 1, thay cho các ảnh phân cảnh.
+B. Lớp Video Track 2.
+C. Thẻ Intro.
+*D. Lớp âm thanh (Audio Track).
+Lời giải: Đoạn âm thanh ghi âm lời thoại xuất hiện trên ngăn Timeline ở lớp âm thanh (Audio Track 1), các ảnh phân cảnh vẫn ở lớp Video Track 1.
+
+Câu 14. Kịch bản chi tiết của đoạn phim hoạt hình theo mẫu trong SGK gồm các cột nào?
+A. Tên tệp, Dung lượng, Định dạng, Ngày tạo.
+*B. Phân cảnh, Hình ảnh, Lời thoại/Âm thanh, Phụ đề.
+C. Nhân vật, Tuổi, Lớp, Sở thích.
+D. Hiệu ứng, Màu chữ, Phông chữ, Cỡ chữ.
+Lời giải: Bảng kịch bản mẫu có các cột Phân cảnh, Hình ảnh, Lời thoại/Âm thanh, Phụ đề.
+
+Câu 15. Trong kịch bản mẫu, phân cảnh 1 (Tú và Lan) có phụ đề "Trưa thứ 7, tại hành lang câu lạc bộ ngoại khoá". Phụ đề này có tác dụng gì?
+*A. Cho người xem biết thời gian và địa điểm diễn ra phân cảnh.
+B. Là lời nói của nhân vật Tú.
+C. Là tên tệp âm thanh lời thoại.
+D. Là tên hiệu ứng chuyển cảnh.
+Lời giải: Lời nói của Tú nằm ở cột Lời thoại ("Chào Nam! Sao giờ này cậu mới tới?"); phụ đề hiện chữ trên phim, ở đây cho biết thời gian (trưa thứ 7) và địa điểm (hành lang câu lạc bộ ngoại khoá).
+
+Câu 16. Để bổ sung phụ đề cho đoạn phim theo cách đã học, em mở hộp thoại tạo phụ đề bằng cách nào?
+A. Dải lệnh Home → Record.
+B. Dải lệnh Home → Video Maker.
+*C. Dải lệnh Sequence → Subtitles.
+D. Nháy nút phải chuột vào một ảnh → Replace File….
+Lời giải: Mở hộp thoại tạo phụ đề: trên dải lệnh chọn Sequence, tiếp theo chọn lệnh Subtitles.
+
+Câu 17. Thứ tự đúng các bước trong nhiệm vụ "Bổ sung phụ đề và hội thoại" theo SGK là
+A. lưu dự án và xuất bản phim → ghi âm lời hội thoại → bổ sung phụ đề.
+B. bổ sung phụ đề → lưu dự án và xuất bản phim → ghi âm lời hội thoại.
+*C. ghi âm lời hội thoại → bổ sung phụ đề → lưu dự án và xuất bản phim.
+D. ghi âm lời hội thoại → lưu dự án và xuất bản phim → bổ sung phụ đề.
+Lời giải: Bước 1 ghi âm lời hội thoại; Bước 2 bổ sung phụ đề; Bước 3 lưu lại dự án và xuất bản phim hoạt hình.
+
+Câu 18. Sau khi kết thúc ghi âm, bạn An muốn đóng hộp thoại Record Narration. An chọn lệnh nào?
+*A. Close.
+B. Apply.
+C. Create.
+D. Export.
+Lời giải: Chọn lệnh Close để đóng hộp thoại Record Narration sau khi kết thúc ghi âm.
+
+Câu 19. Trong hộp thoại tạo phụ đề, một phụ đề được đặt thời điểm bắt đầu là 0:00:12.000 và thời điểm kết thúc là 0:00:18.000. Phụ đề đó hiện trên phim trong bao lâu?
+A. 12 giây.
+B. 18 giây.
+C. 30 giây.
+*D. 6 giây.
+Lời giải: Thời gian hiện phụ đề = thời điểm kết thúc − thời điểm bắt đầu = 18 − 12 = 6 giây.
+
+Câu 20. Đoạn phim dài 40 giây, đoạn nhạc nền kết thúc cùng lúc với phim. Em dùng lệnh Fade Out, chọn From the end of the clip và nhập thời lượng 3 giây. Âm lượng nhạc nền sẽ nhỏ dần trong khoảng thời gian nào của phim?
+A. Từ giây 0 đến giây 3.
+*B. Từ giây 37 đến giây 40.
+C. Từ giây 40 đến giây 43.
+D. Từ giây 3 đến giây 40.
+Lời giải: Fade Out với lựa chọn From the end of the clip làm âm lượng nhỏ dần trong khoảng thời lượng đã nhập tính đến cuối đoạn âm thanh: 3 giây cuối, tức từ giây 40 − 3 = 37 đến giây 40.
+
+Câu 21. Theo yêu cầu phần Vận dụng, bộ phim phải có thời lượng dưới 3 phút. Bạn Minh dự định làm phim gồm 8 phân cảnh nối tiếp nhau, mỗi phân cảnh 25 giây (không tính thời gian hiệu ứng). Nhận xét nào đúng?
+A. Đạt yêu cầu, vì phim dài 2 phút.
+*B. Chưa đạt, vì phim dài 200 giây, vượt quá 3 phút (180 giây).
+C. Đạt yêu cầu, vì phim dài 2 phút 30 giây.
+D. Chưa đạt, vì phim phải có ít nhất 10 phân cảnh.
+Lời giải: Thời lượng = 8 × 25 = 200 giây = 3 phút 20 giây > 180 giây nên chưa đạt; Minh cần giảm số phân cảnh hoặc thời lượng mỗi phân cảnh.
+
+Câu 22. Khi tạo phim bằng Video Wizard, ở bước chọn âm thanh, nhạc nền, bạn Nam muốn dùng một bài nhạc của mình lưu trên máy tính. Nam cần chọn
+A. Use Theme Music.
+B. No Music.
+C. Preview Theme Music.
+*D. Load My Own Music.
+Lời giải: Load My Own Music là tải nhạc nền của em, nút Add Music… để chọn tệp âm thanh từ máy tính. Use Theme Music là dùng nhạc đi kèm mẫu, No Music là không dùng nhạc nền, Preview Theme Music là nghe thử nhạc nền của mẫu.
+
+Câu 23. Bạn Hoa mới chỉ lưu dự án phim hoạt hình. Để có tệp phim gửi cho bạn bè xem, Hoa cần làm gì?
+*A. Dùng lệnh Export Video để xuất bản phim, chẳng hạn ra tệp .mp4.
+B. Đổi phần mở rộng của tệp dự án thành .mp4.
+C. Lưu lại dự án với một tên mới.
+D. Mở lại hộp thoại Record Narration và ghi âm lần nữa.
+Lời giải: Để xuất bản phim, nháy lệnh Export Video, đặt tên cho đoạn phim, chọn đường dẫn tới thư mục lưu, chọn định dạng (chẳng hạn .mp4) rồi nháy Create để tạo đoạn phim.
+
+Câu 24. Bạn Tú lấy ảnh nhân vật hoạt hình trên Internet để làm phim rồi đăng lên mạng xã hội. Theo SGK, khi tải tư liệu từ mạng Internet, Tú cần lưu ý điều gì?
+A. Chọn ảnh có dung lượng lớn nhất.
+B. Đổi tên tệp ảnh là có thể sử dụng như ảnh của mình.
+*C. Lưu ý về bản quyền của các tư liệu đó.
+D. Chỉ dùng ảnh có định dạng bmp.
+Lời giải: Khi chuẩn bị tư liệu, nếu tải từ mạng Internet, cần lưu ý về bản quyền của chúng. Đổi tên tệp không làm thay đổi quyền tác giả.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Tìm hiểu giao diện của phần mềm làm phim VideoPad.
+a) Ngăn tư liệu chứa các tệp ảnh, tệp video clip, tệp âm thanh,... là đầu vào cho phim. (Đ)
+b) Ở chế độ hiển thị Dòng thời gian, các thành phần của phim được hiển thị dưới dạng các lớp (track); tại mỗi thời điểm, phim thể hiện đồng thời các lớp này. (Đ)
+c) Ngăn xem trước dùng để xem trước đoạn phim và có các lệnh chỉnh sửa, điều khiển đối tượng đang xem trước. (Đ)
+d) Phần mềm làm phim chỉ ghép được các ảnh, không đưa được video clip vào phim. (S)
+Lời giải: a), b), c) Đúng theo SGK. d) Phần mềm làm phim cho phép tạo các phân cảnh từ tư liệu đầu vào như ảnh hay video clip; mỗi phân cảnh có thể là một ảnh hoặc một video clip.
+
+Câu 2. Nhóm của bạn Hà làm đoạn phim hoạt hình về chủ đề "bảo vệ môi trường".
+a) "Bảo vệ môi trường" là một trong các chủ đề gợi ý của SGK cho đoạn phim hoạt hình. (Đ)
+b) Kịch bản đã viết xong thì không được sửa trong quá trình tạo phim. (S)
+c) Khi tạo phim, nhóm nên căn chỉnh thời lượng và lựa chọn hiệu ứng giữa các phân cảnh cho phù hợp. (Đ)
+d) Mỗi phân cảnh trong kịch bản bắt buộc phải có phụ đề. (S)
+Lời giải: a) Các chủ đề gợi ý: bảo vệ môi trường; nếp sống văn minh; văn hoá ứng xử nơi công cộng; tấm gương đạo đức; ca ngợi tình bạn;... b) Trong quá trình thực hiện, có thể chỉnh sửa lại kịch bản cho phù hợp. c) Đúng theo lưu ý của SGK. d) Trong kịch bản mẫu, phân cảnh 2 ghi phụ đề là "Không có".
+
+Câu 3. Bạn Bình biên tập lại đoạn phim của mình trong VideoPad.
+a) Để thay ảnh 5 bằng ảnh mới, Bình nháy nút phải chuột vào ảnh 5 ở trang Images của ngăn Tư liệu rồi chọn Replace File…. (Đ)
+b) Sau khi thay ảnh trong ngăn Tư liệu, phân cảnh dùng ảnh 5 cũ trong phim vẫn giữ nguyên ảnh cũ. (S)
+c) Trong ngăn tiến trình, Bình có thể thay đổi vị trí các phân cảnh bằng cách kéo thả. (Đ)
+d) Hiệu ứng chuyển cảnh chỉ đặt được một lần, không thể đổi sang hiệu ứng khác. (S)
+Lời giải: a) Đúng theo SGK. b) Ảnh mới thay thế ảnh 5 cũ trong ngăn Tư liệu, khi đó phân cảnh sử dụng ảnh 5 cũ trong phim cũng sẽ thay đổi theo. c) Đúng theo SGK. d) Có thể thực hiện lại việc chọn hiệu ứng để đổi sang hiệu ứng khác nếu muốn.
+
+Câu 4. Ôn tập về phần mềm dùng trong Chủ đề 7.
+a) GIMP là phần mềm nguồn mở dùng để chỉnh sửa ảnh bitmap; tệp tin chính của GIMP có định dạng xcf. (Đ)
+b) Phần mềm VideoPad được dùng để minh hoạ trong SGK là phiên bản không thương mại của nhà sản xuất NCH Software. (Đ)
+c) Trong GIMP, chỉ cần dùng lệnh Save là có ngay tệp ảnh định dạng jpg. (S)
+d) Trong hộp thoại Export Image của GIMP, muốn đổi định dạng ảnh thì nháy chuột vào ô Select File Type và chọn loại định dạng. (Đ)
+Lời giải: a) Đúng theo SGK Bài 25. b) Đúng theo SGK Bài 29. c) Lệnh Save trong GIMP chỉ lưu tệp đang làm việc ở định dạng xcf; muốn có tệp jpg phải dùng File → Export. d) Đúng theo SGK Bài 25.

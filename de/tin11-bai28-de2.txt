@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, phần mềm GIMP hỗ trợ tạo ảnh động có định dạng nào từ các lớp ảnh mà ta đưa vào?
+A. png.
+B. jpeg.
+*C. gif.
+D. xcf.
+Lời giải: GIMP hỗ trợ tạo ảnh gif từ các lớp ảnh mà ta đưa vào; mỗi lớp ảnh tương ứng với một khung hình.
+
+Câu 2. Khi tạo ảnh động trong GIMP, các lớp ảnh được hiển thị lần lượt và mỗi lớp ảnh tương ứng với
+A. một tệp tin xcf.
+B. một kênh màu.
+C. một vùng chọn.
+*D. một khung hình.
+Lời giải: Các lớp ảnh được hiển thị lần lượt từ lớp dưới cùng, mỗi lớp ảnh tương ứng với một khung hình; vì vậy để làm ảnh động cần nhiều lớp ảnh.
+
+Câu 3. Khi xuất ảnh động trong GIMP, muốn ảnh chạy lặp lại sau khi hiển thị hết một lượt, em nháy chọn ô nào?
+*A. Loop forever.
+B. As animation.
+C. Interlace.
+D. GIF comment.
+Lời giải: Nháy vào ô Loop forever nếu muốn ảnh lặp lại sau khi hiển thị một lượt từ đầu đến cuối; nếu không, ảnh chỉ chạy một lần rồi dừng.
+
+Câu 4. Theo SGK, khi xuất ảnh động bằng lệnh File → Export As và gõ tên tệp với phần mở rộng gif, loại tệp trong mục Select File Type là
+A. Show All Files.
+*B. By Extension.
+C. JPEG image.
+D. XCF image.
+Lời giải: Chọn File → Export As và gõ tên tệp với phần mở rộng là gif (loại tệp trong Select File Type là By Extension) rồi nháy nút Export.
+
+Câu 5. Theo SGK, thao tác khoá lớp trong GIMP nhằm mục đích gì?
+*A. Đảm bảo lớp đã sửa xong không bị sửa nhầm khi sửa các lớp khác.
+B. Xoá lớp đó khỏi ảnh.
+C. Xem trước ảnh động.
+D. Đặt thời gian xuất hiện cho lớp đó.
+Lời giải: Khi một lớp đã sửa xong và muốn đảm bảo không bị sửa nhầm khi sửa các lớp khác, em thực hiện khoá lớp.
+
+Câu 6. Bạn Nam muốn di chuyển cùng lúc ba lớp ảnh. Theo SGK, thao tác nào trên các lớp giúp Nam thực hiện một thao tác cùng lúc trên nhiều lớp?
+A. Khoá lớp.
+B. Gộp lớp.
+*C. Gom cụm.
+D. Nhân đôi lớp.
+Lời giải: Gom cụm: khi muốn thực hiện một thao tác nào đó cùng lúc trên nhiều lớp, nháy chuột vào ô vuông thứ hai (hình sợi dây xích) bên tay trái của các lớp muốn cùng thực hiện.
+
+Câu 7. Theo SGK, ba thuộc tính có thể khoá của một lớp ảnh trong GIMP là
+A. điểm ảnh; kênh Alpha; độ phân giải.
+B. màu nổi; màu nền; kênh Alpha.
+C. vị trí; độ phân giải; điểm ảnh.
+*D. điểm ảnh; vị trí và kích thước lớp; kênh Alpha.
+Lời giải: Dòng Lock có ba thuộc tính khoá: điểm ảnh, vị trí và kích thước lớp, kênh Alpha.
+
+Câu 8. Theo SGK, phím tắt để chọn công cụ Unified Transform Tool là
+A. Shift+R.
+*B. Shift+T.
+C. U.
+D. Shift+C.
+Lời giải: Chọn lệnh Unified Transform Tool trong hộp công cụ (nhấn tổ hợp Shift + T). Shift+R là Rotate, U là Fuzzy Select Tool, Shift+C là Crop.
+
+Câu 9. Theo SGK, tổ hợp phím nào dùng để chọn nhanh công cụ tô màu?
+A. Shift+C.
+*B. Shift+B.
+C. Shift+T.
+D. Ctrl+B.
+Lời giải: Chọn công cụ tô màu hoặc nhấn tổ hợp phím Shift+B rồi tô màu cho lớp hoặc vùng chọn.
+
+Câu 10. Trong bài thực hành vẽ hình tròn bằng các nét, sau khi chọn File → New, em nhập 500 vào hai ô nào?
+*A. Width và Height.
+B. X resolution và Y resolution.
+C. Position.
+D. Radius.
+Lời giải: Bước 1: chọn File → New rồi nhập 500 vào hai ô Width và Height rồi nháy OK để có ảnh 500 × 500.
+
+Câu 11. Trong GIMP, công cụ Flip với tuỳ chọn Vertical dùng để
+A. xoay lớp ảnh một góc 45°.
+B. phóng to lớp ảnh.
+*C. lật lớp ảnh theo chiều dọc.
+D. cắt bỏ phần ngoài khung hình.
+Lời giải: Trong bài thực hành, chọn công cụ Flip, chọn Vertical rồi nháy vào lớp Layer 1 copy: nét gạch ở giữa cạnh trên được lật thành nét ở giữa cạnh dưới.
+
+Câu 12. Trong hiệu ứng Blend của GIMP, lớp dưới cùng đóng vai trò gì?
+A. Lớp đích.
+B. Lớp bị xoá sau khi tạo hiệu ứng.
+C. Khung hình trung gian đầu tiên.
+*D. Lớp nền.
+Lời giải: Trong hiệu ứng Blend, lớp dưới cùng là lớp nền, hình ảnh được chuyển dần dần từ lớp 2 lên lớp trên cùng.
+
+Câu 13. Một ảnh động có hai lớp, từ dưới lên là "Frame 1 (1000ms)" và "Frame 2". Khi xuất, ô Delay between frames where unspecified là 300. Khung hình Frame 2 hiện trong bao lâu?
+*A. 300 ms.
+B. 1000 ms.
+C. 1300 ms.
+D. 0 ms.
+Lời giải: Frame 2 chưa được đặt thời gian nên dùng giá trị trong ô Delay between frames where unspecified là 300 ms.
+
+Câu 14. Một ảnh động có 5 lớp, từ dưới lên là: "Cảnh 1 (400ms)", "Cảnh 2 (400ms)", "Cảnh 3", "Cảnh 4", "Cảnh 5 (1200ms)". Khi xuất, ô Delay between frames where unspecified là 600. Một lượt hiển thị ảnh động kéo dài bao lâu?
+A. 2000 ms.
+*B. 3200 ms.
+C. 3000 ms.
+D. 2600 ms.
+Lời giải: Cảnh 1 và Cảnh 2 mỗi khung 400 ms, Cảnh 5 là 1200 ms; Cảnh 3 và Cảnh 4 chưa đặt thời gian nên mỗi khung 600 ms. Tổng: 400 + 400 + 600 + 600 + 1200 = 3200 ms.
+
+Câu 15. Trong hộp Layers, ba lớp ảnh được xếp từ trên xuống là "Mặt trời mọc", "Bình minh", "Đêm". Khi xem ảnh động tạo từ ba lớp này, khung hình nào hiện đầu tiên?
+A. Mặt trời mọc.
+B. Bình minh.
+C. Cả ba khung hình hiện cùng lúc.
+*D. Đêm.
+Lời giải: Các khung hình hiện lần lượt theo thứ tự từ dưới lên trên; lớp "Đêm" nằm dưới cùng nên hiện đầu tiên, sau đó "Bình minh" rồi "Mặt trời mọc".
+
+Câu 16. Bạn An tạo nhiều lớp ảnh rồi xuất ra tệp gif, nhưng khi mở tệp chỉ thấy một hình đứng yên. Theo SGK, nguyên nhân hợp lí nhất là gì?
+A. An chưa nháy chọn ô Loop forever.
+B. Ô Delay between frames where unspecified để giá trị 500.
+*C. An chưa nháy chọn ô As animation khi xuất.
+D. An chưa khoá các lớp ảnh.
+Lời giải: Phải nháy vào ô As animation để tạo ảnh động. Nếu chỉ thiếu ô lặp lại thì ảnh vẫn chạy một lượt rồi dừng, không đứng yên ngay từ đầu.
+
+Câu 17. Bạn Hoa mở ba ảnh làm ba lớp, trong đó có một ảnh lớn hơn khung của hình động. Khi xuất ảnh động, GIMP thông báo có các lớp vượt ra ngoài đường viền thật của ảnh. Theo SGK, Hoa nên làm gì?
+A. Đổi phần mở rộng tệp thành xcf.
+B. Xoá hết các lớp rồi làm lại.
+C. Bỏ chọn ô As animation.
+*D. Nháy nút Crop để cắt các lớp cho vừa với khung hình.
+Lời giải: Nếu trong các ảnh đã tải có ảnh mà kích thước lớn hơn khung của hình động, khi xuất sẽ có thông báo; nháy nút Crop để cắt các lớp này cho vừa với khung hình.
+
+Câu 18. Biểu tượng chờ gồm 8 khung hình (mỗi khung có một nét khác màu, dịch dần quanh vòng tròn 8 nét). Nếu mỗi khung hình hiện trong 125 ms thì nét khác màu đi hết một vòng trong bao lâu?
+*A. 1 giây.
+B. 125 ms.
+C. 8 giây.
+D. 0,5 giây.
+Lời giải: 8 khung hình × 125 ms = 1000 ms = 1 giây.
+
+Câu 19. Ảnh có ba lớp đều đang hiển thị, từ trên xuống là "Chữ", "Hoa", "Nền". Em nháy nút phải chuột vào lớp "Chữ" và chọn Merge Down. Kết quả là gì?
+A. Lớp "Chữ" được gộp với lớp "Nền", còn 2 lớp.
+*B. Lớp "Chữ" được gộp với lớp "Hoa", còn 2 lớp.
+C. Cả ba lớp được gộp thành một lớp.
+D. Lớp "Chữ" bị xoá.
+Lời giải: Merge Down gộp lớp được chọn với lớp ngay bên dưới; ngay dưới "Chữ" là "Hoa" nên hai lớp này gộp lại, ảnh còn 2 lớp.
+
+Câu 20. Trong bài thực hành, vùng chọn Position 235, 0; Size 30, 90 trên ảnh 500 × 500 pixel cho nét gạch ở giữa cạnh trên. Nếu em tạo vùng chọn Position 235, 410; Size 30, 90 rồi tô màu thì nét gạch nằm ở đâu?
+A. Ở giữa cạnh trên.
+B. Ở giữa cạnh trái.
+*C. Ở giữa cạnh dưới.
+D. Ở tâm ảnh.
+Lời giải: Vì Position 235, 0 cho nét sát mép trên nên số thứ hai của Position tính từ mép trên xuống. Vùng chọn mới nằm từ x = 235 đến 265 (quanh giữa chiều ngang 250) và từ y = 410 đến 500 (sát mép dưới), nên nét gạch ở giữa cạnh dưới.
+
+Câu 21. Lớp Layer 1 có 4 nét: trên, dưới và hai nét chéo (nét chéo trên bên phải, nét chéo dưới bên trái). Em nhân đôi lớp, xoay bản sao rồi gộp xuống để được đủ 8 nét cách đều nhau. Bản sao cần xoay một góc bao nhiêu?
+A. 45°.
+*B. 90°.
+C. 180°.
+D. 135°.
+Lời giải: Xoay 90° thì 4 nét thành nét phải, nét trái và hai nét chéo còn thiếu, không trùng nét cũ nên được 8 nét. Xoay 45° hoặc 135° có nét trùng nét cũ; xoay 180° trùng hoàn toàn. SGK cũng làm lại các bước với góc quay 90°.
+
+Câu 22. Theo SGK, để thêm hiệu ứng làm ảnh động sinh động hơn (ví dụ hiệu ứng Blend), em chọn
+A. File → Open as Layers.
+B. Image → Scale Image.
+C. File → Export As.
+*D. Filters → Animation.
+Lời giải: Để thêm hiệu ứng cho ảnh, chọn Filters → Animation và chọn trong các hiệu ứng có sẵn, ví dụ hiệu ứng Blend.
+
+Câu 23. Sau khi tạo các lớp cho ảnh động, bạn Nam dùng lệnh Save của GIMP để lưu. Tệp nhận được có định dạng nào?
+*A. xcf.
+B. gif.
+C. jpg.
+D. bmp.
+Lời giải: Lệnh Save trong GIMP chỉ dùng để lưu tệp đang làm việc ở định dạng xcf (lưu được nhiều lớp). Muốn có tệp gif phải dùng lệnh xuất ảnh.
+
+Câu 24. Một khung hình của ảnh động có 400 × 300 điểm ảnh. Nếu in khung hình này với độ phân giải 100 dpi thì ảnh in ra có kích thước là
+A. 0,25 × 0,33 inch.
+B. 40 000 × 30 000 inch.
+*C. 4 × 3 inch.
+D. 400 × 300 inch.
+Lời giải: Kích thước in = số điểm ảnh ÷ độ phân giải: 400 ÷ 100 = 4 inch và 300 ÷ 100 = 3 inch.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Tú tạo ảnh động gồm 4 lớp, từ dưới lên là: "Hình 1 (500ms)", "Hình 2", "Hình 3 (1500ms)", "Hình 4". Khi xuất, Tú nhập 1000 vào ô Delay between frames where unspecified.
+a) Hình 2 và Hình 4, mỗi hình hiện trong 1000 ms. (Đ)
+b) Một lượt hiển thị ảnh động kéo dài 4 giây. (Đ)
+c) Hình 1 hiện trong 500 ms. (Đ)
+d) Nếu đổi giá trị ô Delay between frames where unspecified thành 2000 thì Hình 3 hiện trong 2000 ms. (S)
+Lời giải: a) Hai hình chưa đặt thời gian nên dùng giá trị 1000 ms. b) 500 + 1000 + 1500 + 1000 = 4000 ms = 4 giây. c) Tên lớp có cụm (500ms). d) Hình 3 đã đặt thời gian riêng 1500 ms nên không đổi; giá trị Delay chỉ dùng cho khung hình chưa được đặt thời gian.
+
+Câu 2. Bạn Lan thực hành vẽ hình tròn bằng 8 nét trong GIMP.
+a) Chọn ô Rounded corners và đặt Radius trong tuỳ chọn của Rectangle Select Tool giúp vùng chọn được bo tròn góc. (Đ)
+b) Sau khi vẽ nét đầu tiên, Lan chọn Duplicate layer để tạo bản sao Layer 1 copy. (Đ)
+c) Nét gạch đầu tiên được vẽ ngay trên lớp nền màu trắng, không cần tạo lớp mới. (S)
+d) Khi xoay bằng Unified Transform Tool, Lan giữ chuột bên ngoài khung hình để quay rồi nháy vào nút Transform. (Đ)
+Lời giải: a) Đúng theo SGK (Rounded corners, Radius 30). b) Đúng theo SGK. c) Sau khi tô trắng lớp nền, SGK tạo lớp mới (New Layer) tên Layer 1 rồi mới vẽ nét gạch trên Layer 1. d) Đúng theo SGK.
+
+Câu 3. Một số nhận định về tạo ảnh động trong GIMP.
+a) Thời gian xuất hiện của các khung hình khác nhau có thể được đặt khác nhau. (Đ)
+b) GIMP chỉ tạo được ảnh động từ các tệp ảnh có sẵn mở bằng File → Open as Layers, không tạo được từ các lớp em tự vẽ. (S)
+c) Có thể mở thư mục chứa ảnh, chọn các ảnh và kéo vào màn hình làm việc của GIMP để đưa ảnh vào làm lớp. (Đ)
+d) Hiệu ứng Blend cần ít nhất 3 lớp ảnh. (Đ)
+Lời giải: a) Đúng theo SGK. b) Mỗi lớp ảnh là một khung hình, dù lớp đó mở từ tệp có sẵn hay tự vẽ; trong bài thực hành, biểu tượng chờ Waiting.gif được tạo từ các lớp tự vẽ. c) Đúng theo SGK. d) Đúng theo SGK.
+
+Câu 4. Bạn Khoa làm ảnh động biểu tượng chờ từ hình tròn 8 nét theo hướng dẫn của SGK.
+a) Nhấn phím U để chọn công cụ Fuzzy Select Tool. (Đ)
+b) Khi nháy chọn ô BG color fill, nét được chọn sẽ được tô bằng màu nền. (Đ)
+c) Phải xoá lớp Layer 1 trước khi xuất ảnh động. (Đ)
+d) Khi nháy vào một nét gạch bằng Fuzzy Select Tool, chỉ một nửa nét gạch được chọn. (S)
+Lời giải: a) Đúng theo SGK. b) BG color fill là tô bằng màu nền (background). c) Đúng theo SGK (Bước 9: xoá lớp Layer 1). d) Fuzzy Select Tool chọn vùng có màu tương tự nên toàn bộ nét gạch được chọn.

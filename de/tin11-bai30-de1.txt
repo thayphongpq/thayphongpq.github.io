@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, để đoạn phim trở nên chuyên nghiệp và hấp dẫn, phần mềm làm phim cung cấp các công cụ biên tập cơ bản nào?
+*A. Chỉnh sửa hình ảnh, âm thanh, tạo các hiệu ứng chuyển cảnh, căn chỉnh thời gian và tạo phụ đề.
+B. Soạn thảo văn bản, tạo bảng, chèn công thức, in ấn và gửi thư điện tử.
+C. Cắt ảnh, xoay ảnh, đổi độ phân giải ảnh và lưu tệp xcf.
+D. Vẽ đường cong, tô màu, nhóm các đối tượng và xuất tệp svg.
+Lời giải: Phần mềm làm phim cung cấp các công cụ biên tập cơ bản như chỉnh sửa hình ảnh, âm thanh, tạo các hiệu ứng chuyển cảnh, căn chỉnh thời gian và tạo phụ đề. Các nhóm còn lại là công việc của phần mềm soạn thảo, phần mềm chỉnh sửa ảnh GIMP và phần mềm đồ hoạ vectơ.
+
+Câu 2. Phần mềm làm phim được SGK Tin học 11 dùng để minh hoạ phần thực hành tạo và biên tập phim là
+A. GIMP.
+*B. VideoPad.
+C. Inkscape.
+D. Microsoft PowerPoint.
+Lời giải: SGK dùng phần mềm VideoPad của nhà sản xuất NCH Software (phiên bản không thương mại). GIMP là phần mềm chỉnh sửa ảnh, Inkscape là phần mềm đồ hoạ vectơ, PowerPoint là phần mềm trình chiếu.
+
+Câu 3. Trong phần thực hành, dự án phim làm bằng VideoPad được lưu với tên theo cấu trúc <Tên phim>.<Ngày tạo> và phần mở rộng nào?
+A. .xcf
+B. .mp4
+*C. .vpj
+D. .svg
+Lời giải: Dự án phim được lưu với tên <Tên phim>.<Ngày tạo>.vpj. Tệp mp4 là tệp phim xuất bản ra; xcf là tệp của GIMP; svg là tệp đồ hoạ vectơ.
+
+Câu 4. Theo SGK, các lệnh chỉnh sửa ảnh, video clip (thay thế, xoá, xoay, tạo hiệu ứng,...) trong ngăn Tư liệu hiện ra khi em
+A. nháy đúp chuột vào ngăn xem trước.
+B. nhấn phím Enter tại ngăn tiến trình.
+C. nhấn phím Esc tại ngăn Tư liệu.
+*D. nháy nút phải chuột vào một tư liệu bất kì như ảnh hoặc video.
+Lời giải: Các thao tác chỉnh sửa ảnh, video clip có thể thực hiện bởi các lệnh trong ngăn Tư liệu; các lệnh này hiện ra khi nháy nút phải chuột vào một tư liệu bất kì như ảnh hoặc video.
+
+Câu 5. Trong bảng lệnh chỉnh sửa ảnh của ngăn Tư liệu, lệnh nào dùng để thay thế một ảnh bằng một tệp ảnh mới?
+A. Rename.
+*B. Replace File...
+C. Copy.
+D. Delete.
+Lời giải: Chọn lệnh Replace File... rồi chọn đường dẫn tới tệp ảnh mới. Rename là đổi tên, Copy là sao chép, Delete là xoá.
+
+Câu 6. Sau khi biên tập xong, để xuất bản phim thành tệp video, em chọn lệnh nào trên thanh công cụ của VideoPad?
+*A. Export Video.
+B. Save Project.
+C. Add Text.
+D. Narrate.
+Lời giải: Lệnh Export Video trên thanh công cụ dùng để xuất bản phim; trong hộp thoại hiện ra, đặt tên, chọn thư mục lưu, chọn định dạng phim rồi nháy Create.
+
+Câu 7. Trong danh sách hiệu ứng chuyển cảnh của VideoPad, hiệu ứng Cross Fade có chú thích "Fade from the current clip, into the following clip". Hiệu ứng này
+A. làm tăng dần âm lượng nhạc nền của phân cảnh.
+B. thêm một dòng phụ đề vào phân cảnh tiếp theo.
+C. xoay ảnh của phân cảnh hiện tại một góc 90 độ.
+*D. làm phân cảnh hiện tại mờ dần để chuyển sang phân cảnh tiếp theo.
+Lời giải: "Fade from the current clip, into the following clip" nghĩa là mờ dần từ phân cảnh (clip) hiện tại sang phân cảnh tiếp theo – một hiệu ứng chuyển cảnh, không liên quan đến âm lượng, phụ đề hay xoay ảnh.
+
+Câu 8. Theo SGK, việc tạo phụ đề cho phim có tác dụng gì?
+A. Làm cho các ảnh trong phim rõ nét hơn.
+B. Làm giảm thời lượng của đoạn phim.
+*C. Giúp đoạn phim trở nên chuyên nghiệp, góp phần truyền tải thông tin tốt hơn.
+D. Tự động căn chỉnh âm lượng của nhạc nền.
+Lời giải: Tạo phụ đề cho phim là một trong những yếu tố giúp đoạn phim trở nên chuyên nghiệp, góp phần truyền tải thông tin tốt hơn.
+
+Câu 9. Theo hướng dẫn thực hành của SGK, hiệu ứng chuyển cảnh được thiết lập ở đâu?
+*A. Ở chế độ hiển thị Storyboard của ngăn tiến trình, tại nút lệnh nằm giữa các phân cảnh.
+B. Ở trang Images của ngăn Tư liệu.
+C. Trong hộp thoại tạo phụ đề.
+D. Trong hộp thoại Fade Out.
+Lời giải: Mở chế độ hiển thị Storyboard trên ngăn tiến trình, nháy chọn nút lệnh chuyển cảnh tại phân cảnh muốn thực hiện rồi chọn một hiệu ứng trong danh sách hiện ra.
+
+Câu 10. Theo SGK, việc sử dụng hiệu ứng chuyển cảnh trong đoạn phim có tác dụng gì?
+A. Tăng độ phân giải của các ảnh trong phim.
+B. Giảm dung lượng của tệp phim.
+C. Tự động tạo phụ đề cho các phân cảnh.
+*D. Giúp đoạn phim mượt mà, hấp dẫn hơn.
+Lời giải: Với đoạn phim tạo từ chuỗi các phân cảnh là ảnh hay video đầu vào, hiệu ứng chuyển cảnh giúp đoạn phim mượt mà, hấp dẫn hơn.
+
+Câu 11. Trong VideoPad, em mở hộp thoại tạo phụ đề bằng cách nào?
+A. Trên dải lệnh, chọn lệnh Sequence, tiếp theo chọn lệnh Transition.
+*B. Trên dải lệnh, chọn lệnh Sequence, tiếp theo chọn lệnh Subtitles.
+C. Trên dải lệnh, chọn lệnh Sequence, tiếp theo chọn lệnh Audio Effects.
+D. Trên dải lệnh, chọn lệnh Sequence, tiếp theo chọn lệnh Duplicate.
+Lời giải: Theo SGK, trên dải lệnh chọn lệnh Sequence, tiếp theo chọn lệnh Subtitles (phụ đề) thì hộp thoại tạo phụ đề hiện ra. Transition là hiệu ứng chuyển cảnh, Audio Effects là hiệu ứng âm thanh, Duplicate là nhân bản.
+
+Câu 12. Trong hộp thoại tạo phụ đề, sau khi đặt con trỏ vào thời điểm bắt đầu và gõ nội dung phụ đề, em chọn nút nào để bổ sung phụ đề đó?
+A. Apply.
+B. Delete.
+*C. Add.
+D. Undo.
+Lời giải: Chọn Add để bổ sung phụ đề. Apply dùng để đóng hộp thoại và lưu lại các phụ đề sau khi đã tạo xong.
+
+Câu 13. Để thay đổi thời lượng của một phân cảnh theo cách gõ số, em chọn phân cảnh đó rồi gõ thời lượng mong muốn vào ô nào, sau đó nhấn phím Enter?
+A. Cursor.
+B. Start Time.
+C. Text.
+*D. Duration.
+Lời giải: Gõ thời lượng mong muốn tại ô Duration trong dãy lệnh ở ngăn xem trước rồi nhấn phím Enter.
+
+Câu 14. Ở chế độ Dòng thời gian (Timeline) của ngăn tiến trình, muốn tăng thời lượng của một phân cảnh bằng chuột, em làm thế nào?
+*A. Đưa con trỏ chuột vào cuối phân cảnh đến khi có hình mũi tên hai chiều rồi kéo thả sang phải.
+B. Đưa con trỏ chuột vào cuối phân cảnh đến khi có hình mũi tên hai chiều rồi kéo thả sang trái.
+C. Nháy đúp chuột vào phân cảnh rồi nhấn phím Esc.
+D. Nháy nút phải chuột vào phân cảnh rồi chọn Rename.
+Lời giải: Đưa con trỏ chuột vào vị trí cuối của phân cảnh, khi con trỏ có hình mũi tên hai chiều thì kéo thả sang phải để tăng thời lượng (sang trái để giảm), đạt thời lượng mong muốn thì thả tay.
+
+Câu 15. Trong hộp thoại tạo phụ đề của VideoPad, thẻ Format dùng để
+A. xuất đoạn phim ra tệp mp4.
+B. đổi định dạng của tệp ảnh trong phim.
+*C. định dạng chữ cho phụ đề.
+D. chọn hiệu ứng chuyển cảnh.
+Lời giải: Theo chú thích trong SGK, lệnh Format dùng để định dạng chữ cho phụ đề.
+
+Câu 16. Một phân cảnh phim có yêu cầu: tại giây thứ 10 của phim, video clip số 1 hiện ra; từ giây thứ 12 đến giây thứ 18, dòng chữ "Video clip này được thực hiện tại Nha Trang, ngày 20/6/2021" hiện ra. Các công cụ cần thiết để thực hiện yêu cầu này là
+A. công cụ chỉnh sửa âm thanh và công cụ tạo phụ đề.
+*B. công cụ tạo phụ đề và công cụ căn chỉnh thời gian.
+C. công cụ chỉnh sửa âm thanh và công cụ căn chỉnh thời gian.
+D. công cụ chỉnh sửa âm thanh, công cụ tạo phụ đề và công cụ căn chỉnh thời gian.
+Lời giải: Cần căn chỉnh thời gian để video clip hiện ra ở giây thứ 10 và dòng chữ xuất hiện từ giây 12 đến giây 18; cần tạo phụ đề để có dòng chữ. Yêu cầu không nhắc đến âm thanh nên không cần công cụ chỉnh sửa âm thanh.
+
+Câu 17. Một ảnh dùng làm phân cảnh trong phim có kích thước 1920 × 1080 điểm ảnh. Ảnh này có khoảng bao nhiêu điểm ảnh?
+A. Khoảng 0,2 megapixel.
+B. Khoảng 20 megapixel.
+C. Khoảng 3 megapixel.
+*D. Khoảng 2 megapixel.
+Lời giải: 1920 × 1080 = 2 073 600 điểm ảnh, xấp xỉ 2 triệu điểm ảnh, tức khoảng 2 megapixel (mega là triệu).
+
+Câu 18. Khi xuất bản phim, hộp thoại thiết lập xuất phim của VideoPad cho biết dung lượng đoạn phim ước tính (Estimated File Size). Theo SGK, dung lượng này phụ thuộc vào
+*A. độ dài phim và định dạng tệp phim.
+B. tên đặt cho đoạn phim.
+C. thư mục chọn để lưu đoạn phim.
+D. số lần đã lưu dự án phim.
+Lời giải: Theo chú thích trong SGK, dung lượng đoạn phim ước tính phụ thuộc độ dài phim và định dạng tệp phim; tên phim và thư mục lưu không làm thay đổi dung lượng.
+
+Câu 19. Trong hộp thoại tạo phụ đề, phụ đề "Ngày thứ 3, lướt ván" có Start Time là 0:00:17.122 và End Time là 0:00:19.861. Phụ đề này hiện trên màn hình trong khoảng
+A. 17,1 giây.
+B. 19,9 giây.
+*C. 2,7 giây.
+D. 37,0 giây.
+Lời giải: Start Time là thời điểm xuất hiện, End Time là thời điểm kết thúc. Thời gian hiện = 19,861 − 17,122 = 2,739 giây, khoảng 2,7 giây.
+
+Câu 20. Một đoạn phim chỉ gồm 5 phân cảnh ảnh (không có đoạn mở đầu, đoạn kết thúc, không tính thời gian hiệu ứng chuyển cảnh). Muốn phim dài đúng 30 giây và các phân cảnh dài bằng nhau thì mỗi phân cảnh cần có thời lượng là
+A. 5 giây.
+*B. 6 giây.
+C. 25 giây.
+D. 150 giây.
+Lời giải: Thời lượng mỗi phân cảnh = 30 : 5 = 6 giây.
+
+Câu 21. Trước khi đưa vào phim, bạn Lan muốn xoay thẳng và cắt bỏ phần thừa của một ảnh chụp bị nghiêng. Theo SGK Tin học 11, phần mềm phù hợp để làm việc này là
+*A. GIMP.
+B. Inkscape.
+C. Microsoft Excel.
+D. Notepad.
+Lời giải: GIMP là phần mềm chỉnh sửa ảnh bitmap miễn phí, có công cụ xoay (Rotate) và cắt (Crop) ảnh. Inkscape là phần mềm đồ hoạ vectơ, Excel là bảng tính, Notepad là trình soạn thảo văn bản đơn giản.
+
+Câu 22. Theo SGK, phần mềm làm phim có các tính năng giúp sắp xếp các tư liệu (ảnh, video clip, âm thanh) theo một trình tự, thời lượng nhất định để tạo thành
+A. một tệp ảnh động duy nhất.
+B. một bảng tính thống kê tư liệu.
+C. một thư mục chứa các tệp ảnh.
+*D. chuỗi các phân cảnh để làm thành một đoạn phim hoàn chỉnh.
+Lời giải: Phần mềm làm phim có các tính năng giúp sắp xếp các tư liệu theo một trình tự, thời lượng nhất định tạo thành chuỗi các phân cảnh để làm thành một đoạn phim hoàn chỉnh.
+
+Câu 23. Sau khi thay một ảnh trong phim bằng ảnh mới, để kiểm tra kết quả, em chọn nút Play ở khu vực nào của giao diện VideoPad?
+A. Ngăn Tư liệu.
+B. Hộp thoại Fade Out.
+*C. Ngăn xem trước.
+D. Hộp thoại tạo phụ đề.
+Lời giải: Theo hướng dẫn của SGK, chọn nút Play trong ngăn xem trước để kiểm tra kết quả thay thế ảnh vừa thực hiện.
+
+Câu 24. Bạn Nam muốn thay nhạc nền bằng một bài hát tải từ Internet rồi đăng đoạn phim lên mạng xã hội. Nam cần lưu ý điều gì?
+A. Chỉ cần chọn bài hát có dung lượng tệp nhỏ.
+*B. Cần lưu ý về bản quyền của bài hát.
+C. Phải chuyển tệp bài hát sang định dạng xcf.
+D. Không cần lưu ý gì vì mọi nội dung trên Internet đều được dùng tự do.
+Lời giải: Tư liệu tải từ mạng Internet cần lưu ý về bản quyền; sử dụng, đăng tải sản phẩm của người khác phải tôn trọng bản quyền. Tệp xcf là tệp của GIMP, không dùng cho âm thanh.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Nam muốn nhạc nền của đoạn phim nhỏ dần trong 2 giây cuối trước khi kết thúc.
+a) Nam cần chuyển ngăn tiến trình sang chế độ hiển thị Dòng thời gian (Timeline) để điều chỉnh âm lượng của âm thanh. (Đ)
+b) Nam nháy nút phải chuột vào vị trí bất kì của đoạn âm thanh trong lớp Âm thanh (Audio track) rồi chọn lệnh Fade Out. (Đ)
+c) Trong hộp thoại Fade Out, theo hướng dẫn của SGK, Nam chọn From the cursor position để âm lượng nhỏ dần về cuối phim. (S)
+d) Nếu thiết lập theo hướng dẫn của SGK với Duration (seconds) là 2.000 rồi chọn OK thì trong 2 giây cuối, âm lượng nhạc nền nhỏ dần cho đến hết đoạn phim. (Đ)
+Lời giải: a) Đúng: việc điều chỉnh âm lượng cần thực hiện tại ngăn tiến trình, ở chế độ Dòng thời gian. b) Đúng theo SGK. c) Sai: SGK hướng dẫn chọn From the end of the clip. d) Đúng: đường biểu thị âm lượng đi xuống ở 2 giây cuối, nhạc nền nhỏ dần đến hết phim.
+
+Câu 2. Bạn Lan tạo nhanh một đoạn phim bằng tính năng Video Wizard của VideoPad trước khi biên tập.
+a) Khi chuẩn bị tư liệu, nên đặt tên các tư liệu theo thứ tự phân đoạn dự kiến, chẳng hạn Ảnh 1, Ảnh 2,..., Video 1. (Đ)
+b) Video Wizard là tính năng hỗ trợ tạo phim đơn giản và nhanh nhất theo các mẫu có sẵn của phần mềm. (Đ)
+c) Ở bước chọn âm thanh, lựa chọn No Music nghĩa là sử dụng nhạc nền đi kèm mẫu. (S)
+d) Sau khi xem trước đoạn phim vừa tạo trong Video Wizard, Lan nháy chọn Create để kết thúc quá trình tạo đoạn phim. (Đ)
+Lời giải: a) Đúng theo hướng dẫn chuẩn bị tư liệu. b) Đúng theo SGK. c) Sai: No Music là không sử dụng nhạc nền; sử dụng nhạc nền đi kèm mẫu là Use Theme Music. d) Đúng: nháy chọn Create để kết thúc quá trình tạo đoạn phim.
+
+Câu 3. Một đoạn phim gồm 4 phân cảnh ảnh nối tiếp nhau, thời lượng lần lượt là 3 giây, 5 giây, 4 giây và 6 giây. Phim bắt đầu từ giây 0, không tính thời gian của hiệu ứng chuyển cảnh.
+a) Đoạn phim dài 18 giây. (Đ)
+b) Phân cảnh thứ ba bắt đầu xuất hiện tại giây thứ 8. (Đ)
+c) Nếu tăng thời lượng phân cảnh thứ hai lên 7 giây thì đoạn phim dài 20 giây. (Đ)
+d) Với thời lượng ban đầu, phân cảnh thứ tư kết thúc tại giây thứ 16. (S)
+Lời giải: a) 3 + 5 + 4 + 6 = 18 giây. b) Phân cảnh thứ ba bắt đầu sau 3 + 5 = 8 giây. c) 18 − 5 + 7 = 20 giây. d) Phân cảnh thứ tư bắt đầu tại giây 12 và kết thúc tại giây 12 + 6 = 18, không phải giây 16.
+
+Câu 4. Tìm hiểu các công cụ biên tập phim theo SGK.
+a) Các thao tác chỉnh sửa hình ảnh, video clip thường dùng gồm: bổ sung, thay thế hoặc xoá; căn chỉnh hướng, góc quay; tạo hiệu ứng cho ảnh hoặc video clip. (Đ)
+b) Phần mềm làm phim cho phép đưa các tệp âm thanh vào đoạn phim, ghép nối, thay đổi độ dài, âm lượng và các chỉnh sửa khác. (Đ)
+c) Việc căn chỉnh thời gian xuất hiện giữa các phân cảnh trên các lớp băng hình, âm thanh, phụ đề được hỗ trợ thực hiện tại ngăn Tư liệu. (S)
+d) Mọi đoạn phim bắt buộc phải có phụ đề thì phần mềm mới cho xuất bản. (S)
+Lời giải: a) Đúng theo SGK. b) Đúng theo SGK. c) Sai: những thao tác căn chỉnh thời gian này được hỗ trợ thực hiện tại ngăn tiến trình; ngăn Tư liệu chứa các tệp ảnh, video, âm thanh đầu vào. d) Sai: tạo phụ đề giúp phim chuyên nghiệp hơn nhưng không bắt buộc; ở Bài 29, phim tạo theo mẫu chưa có phụ đề vẫn xuất bản được.

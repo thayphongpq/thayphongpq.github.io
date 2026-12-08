@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, công cụ Brightness-Contrast của GIMP tuy dễ sử dụng nhưng
+A. chỉ dùng được với ảnh vectơ.
+B. chỉ mở được tệp có định dạng xcf.
+*C. không thích hợp để sửa ảnh phức tạp.
+D. chỉ chỉnh được các điểm ảnh màu đỏ.
+Lời giải: Tuy dễ sử dụng, công cụ Brightness-Contrast không thích hợp để sửa ảnh phức tạp; công cụ Levels giúp điều chỉnh chi tiết hơn.
+
+Câu 2. Trong bảng điều khiển của các công cụ chỉnh màu trong GIMP, nút Reset dùng để
+*A. bỏ qua các thay đổi đang thực hiện.
+B. lưu các giá trị vừa đặt thành một thiết đặt có tên.
+C. xuất ảnh ra tệp jpg.
+D. phóng to ảnh tại vị trí con trỏ.
+Lời giải: Chọn Reset nếu muốn bỏ qua các thay đổi đang thực hiện.
+
+Câu 3. Trong công cụ Color Balance, ba dải độ sáng dùng để chỉnh các điểm ảnh tối, các điểm ảnh trung bình và các điểm ảnh sáng lần lượt là
+A. Highlights, Midtones, Shadows.
+*B. Shadows, Midtones, Highlights.
+C. Midtones, Shadows, Highlights.
+D. Shadows, Highlights, Midtones.
+Lời giải: Shadows chỉnh các điểm ảnh tối, Midtones chỉnh các điểm ảnh trung bình, Highlights chỉnh các điểm ảnh sáng.
+
+Câu 4. Phím tắt để chọn nhanh công cụ Ellipse Select Tool trong GIMP là
+A. R.
+B. C.
+C. S.
+*D. E.
+Lời giải: Ellipse Select Tool tạo một vùng chọn hình tròn hoặc hình elip, phím tắt E. Phím R chọn Rectangle Select Tool.
+
+Câu 5. Trong các tuỳ chọn màu của công cụ Hue-Saturation, ba màu in cơ bản là
+*A. cyan, magenta, yellow.
+B. red, green, blue.
+C. red, yellow, blue.
+D. black, white, gray.
+Lời giải: Sáu tuỳ chọn màu gồm ba màu cơ bản red, green, blue và ba màu in cơ bản cyan (xanh lơ), magenta (hồng), yellow (vàng).
+
+Câu 6. Trong hộp thoại Hue-Saturation, ô Lightness dùng để
+A. đổi kích thước của ảnh.
+B. đổi góc quay của ảnh.
+*C. đổi độ sáng của màu đang chọn.
+D. đổi định dạng của tệp ảnh.
+Lời giải: Sau khi chọn màu tinh chỉnh, thay đổi giá trị Lightness để đổi độ sáng của màu đang chọn.
+
+Câu 7. Theo SGK, nếu không có vùng chọn thì các lệnh chỉnh sửa ảnh
+A. không thực hiện được.
+*B. được thực hiện cho toàn bộ ảnh.
+C. chỉ được thực hiện ở phần giữa ảnh.
+D. chỉ được thực hiện ở góc trên bên trái của ảnh.
+Lời giải: Vùng chọn cho phép chia nhỏ hình ảnh để thực hiện các thao tác khác nhau trên từng phần riêng; nếu không có vùng chọn thì các lệnh chỉnh sửa ảnh được thực hiện cho toàn bộ ảnh.
+
+Câu 8. Trong GIMP, nhấn giữ các phím Alt+Ctrl và kéo thả vùng chọn để
+A. phóng to vùng chọn tại vị trí con trỏ.
+B. xoay vùng chọn quanh tâm của nó.
+C. xoá vùng chọn khỏi ảnh.
+*D. cắt và di chuyển vùng chọn tới vị trí mới.
+Lời giải: Nhấn giữ các phím Alt+Ctrl và kéo thả vùng chọn để cắt và di chuyển vùng chọn tới vị trí mới.
+
+Câu 9. Với công cụ chọn hình chữ nhật hoặc hình elip, khi đang có một vùng chọn, em nhấn giữ phím nào trong lúc tạo vùng chọn mới để vùng chọn được trừ bớt đi vùng chọn mới?
+A. Alt.
+B. Tab.
+*C. Ctrl.
+D. Esc.
+Lời giải: Nhấn giữ phím Ctrl để tạo vùng chọn thì vùng chọn được trừ bớt đi vùng chọn mới.
+
+Câu 10. Khi tạo vùng chọn quanh một bông hoa nhỏ, em muốn phóng to ảnh tại vị trí con trỏ để chọn chính xác hơn. Cách nào đúng?
+*A. Nhấn giữ phím Ctrl và lăn nút cuộn của chuột.
+B. Nhấn phím Esc.
+C. Nhấn phím Enter.
+D. Nhấn tổ hợp phím Shift+R.
+Lời giải: Theo Bài 25, có thể nhấn giữ phím Ctrl và lăn nút cuộn của chuột để phóng to hay thu nhỏ tại vị trí của con trỏ. Shift+R là phím tắt chọn công cụ xoay ảnh Rotate.
+
+Câu 11. Không kể Master, công cụ Hue-Saturation cho phép chọn bao nhiêu màu để chỉnh?
+A. 3 màu.
+*B. 6 màu.
+C. 8 màu.
+D. 12 màu.
+Lời giải: Có sáu tuỳ chọn màu chỉnh: red, green, blue, cyan, magenta, yellow.
+
+Câu 12. Với công cụ Free Select Tool, em tạo vùng chọn bằng cách nào?
+A. Nhập toạ độ tâm quay và góc quay trong hộp Rotate.
+B. Nhập độ phân giải mới trong các ô X resolution, Y resolution.
+C. Nhấn phím Enter để cắt ảnh, nhấn Esc để bỏ chọn ảnh.
+*D. Kéo thả chuột bao quanh vùng cần chọn hoặc nháy chuột tạo các điểm của đường bao kín.
+Lời giải: Với Free Select Tool, kéo thả chuột bao quanh vùng cần chọn hoặc nháy chuột lên ảnh để tạo ra các điểm xác định đường bao kín cho vùng chọn. Các cách còn lại là thao tác xoay ảnh, đổi độ phân giải và cắt ảnh (Bài 25).
+
+Câu 13. Bạn Hằng đã tạo vùng chọn chứa các bông hoa thược dược và muốn hoa đỏ hơn. Cách làm phù hợp là
+A. dùng công cụ Crop cắt bỏ phần hoa.
+B. dùng công cụ Rotate xoay vùng hoa.
+*C. dùng Color Balance, kéo thanh Cyan – Red về phía Red.
+D. dùng Image → Scale Image tăng độ phân giải.
+Lời giải: Color Balance cân bằng màu của phần ảnh đang chọn; kéo thanh Cyan – Red về phía Red để tăng màu đỏ. Crop, Rotate, Scale Image không làm đổi màu.
+
+Câu 14. Trong ảnh có một chiếc bánh xe đạp hình tròn. Để chọn chiếc bánh xe đó, công cụ chọn phù hợp nhất là
+*A. Ellipse Select Tool.
+B. Rectangle Select Tool.
+C. Crop.
+D. Zoom.
+Lời giải: Ellipse Select Tool tạo vùng chọn hình tròn hoặc hình elip; Rectangle Select Tool tạo vùng chọn hình vuông, hình chữ nhật; Crop dùng cắt ảnh; Zoom dùng phóng to, thu nhỏ.
+
+Câu 15. Em muốn lưu các giá trị Brightness, Contrast vừa đặt để lần sau dùng lại cho ảnh khác. Em làm thế nào?
+A. Nhấn phím Enter để GIMP tự lưu các giá trị.
+*B. Nháy chuột vào nút + bên phải ô Presets, đặt tên rồi nháy OK.
+C. Chọn File → Export và đặt tên cho các giá trị.
+D. Chọn Windows → Single-window Mode rồi nháy OK.
+Lời giải: Nháy chuột vào nút + bên phải ô Presets, hộp thoại xuất hiện để đặt tên cho cách thiết đặt và nháy OK để lưu. Lần sau chỉ cần chọn tên đã nhập ở ô Presets.
+
+Câu 16. Bạn Nam đã tạo vùng chọn chứa bầu trời và muốn bầu trời có màu xanh lam đậm hơn. Trong Color Balance, Nam nên
+A. kéo thanh Yellow – Blue về phía Yellow.
+B. kéo thanh Magenta – Green về phía Green.
+C. giảm giá trị ô Brightness.
+*D. kéo thanh Yellow – Blue về phía Blue.
+Lời giải: Muốn thành phần màu xanh lam tăng lên thì sửa trên kênh Blue, tức kéo thanh Yellow – Blue về phía Blue. Ô Brightness thuộc công cụ Brightness-Contrast.
+
+Câu 17. Một ảnh chụp bị tối. Cách đơn giản để làm sáng toàn bộ ảnh là
+*A. dùng Brightness-Contrast, tăng giá trị ô Brightness.
+B. dùng Crop cắt bỏ phần tối.
+C. dùng Ellipse Select Tool chọn một vùng tròn.
+D. dùng Hue-Saturation, chọn Master rồi giảm Lightness.
+Lời giải: Giá trị ô Brightness càng lớn thì ảnh càng sáng. Giảm Lightness làm màu tối đi; Crop và Ellipse Select Tool không làm ảnh sáng lên.
+
+Câu 18. Em muốn mọi màu trong ảnh cùng nhạt bớt (giảm độ bão hoà) bằng công cụ Hue-Saturation. Em chọn ô màu nào rồi giảm Saturation?
+A. R.
+B. Y.
+*C. Master.
+D. B.
+Lời giải: Nếu chọn Master thì tất cả các màu đều được thay đổi; chọn R, Y hoặc B thì chỉ chỉnh mảng màu đỏ, vàng hoặc xanh lam.
+
+Câu 19. Bạn Lan muốn đổi các bông hoa màu vàng sang một tông màu khác. Trong Hue-Saturation, sau khi chọn ô màu Y, Lan thay đổi giá trị ô nào?
+A. Contrast.
+*B. Hue.
+C. Brightness.
+D. X resolution.
+Lời giải: Thay đổi giá trị Hue để đổi tông màu trên vòng tròn màu của màu đang chọn. Contrast, Brightness thuộc Brightness-Contrast; X resolution thuộc hộp thoại Scale Image.
+
+Câu 20. Em muốn chỉ các mảng lá cây màu xanh lục tươi hơn bằng công cụ Hue-Saturation. Em chọn ô màu nào để chỉnh?
+A. R.
+B. M.
+C. Master.
+*D. G.
+Lời giải: G là green – xanh lục. R là red – đỏ, M là magenta – hồng; Master làm thay đổi tất cả các màu.
+
+Câu 21. Bạn Minh chỉnh màu ảnh chưa xong, muốn lưu tệp đang làm việc (giữ đủ các lớp) để hôm sau chỉnh tiếp. Minh dùng lệnh nào và tệp có định dạng gì?
+*A. Lệnh Save, định dạng xcf.
+B. Lệnh File → Export, định dạng jpg.
+C. Lệnh Image → Scale Image, định dạng png.
+D. Lệnh Windows → Single-window Mode, định dạng bmp.
+Lời giải: Theo Bài 25, lệnh Save trong GIMP lưu tệp đang làm việc ở định dạng xcf; tệp xcf lưu được nhiều lớp, độ trong suốt và nhiều thông tin khác của cùng một dự án.
+
+Câu 22. Đang chỉnh trong hộp thoại Hue-Saturation, Lan muốn tạm xem lại hình gốc để so sánh nhưng không muốn mất các giá trị đã nhập. Lan làm gì?
+A. Nháy nút Help.
+B. Nháy nút Cancel.
+C. Nhấn phím Esc.
+*D. Bỏ chọn ô Preview.
+Lời giải: Chọn Preview để xem trước kết quả và bỏ chọn để xem hình gốc; các giá trị đã nhập vẫn còn trong hộp thoại.
+
+Câu 23. Một ảnh có 1200 × 1800 điểm ảnh. Bạn Hoà dùng Color Balance chỉnh màu cho cả ảnh rồi nháy OK. Số điểm ảnh của ảnh lúc này là
+A. 2400 × 3600 điểm ảnh.
+*B. vẫn là 1200 × 1800 điểm ảnh.
+C. 600 × 900 điểm ảnh.
+D. tăng hay giảm tuỳ theo giá trị kênh Red.
+Lời giải: Chỉnh màu chỉ thay đổi bộ giá trị màu sắc, cường độ của từng điểm ảnh, không thay đổi số điểm ảnh. Theo Bài 25, số điểm ảnh thay đổi khi thay đổi kích thước ảnh (Image → Scale Image).
+
+Câu 24. Từ ảnh một quả táo màu đỏ, muốn có trái táo gồm hai nửa với màu sắc khác nhau, cách làm đúng là
+A. tăng độ phân giải của ảnh lên 600 dpi rồi chỉnh màu cho cả ảnh.
+B. xoay ảnh 180 độ bằng công cụ Rotate rồi chỉnh màu cho cả ảnh.
+*C. tạo vùng chọn chứa một nửa quả táo rồi chỉnh màu trên vùng chọn đó.
+D. dùng Crop cắt bỏ một nửa quả táo rồi chỉnh màu phần còn lại.
+Lời giải: Vùng chọn giúp chỉnh sửa trong từng phần của ảnh: chọn một nửa quả táo (ví dụ bằng Rectangle Select Tool) rồi chỉnh màu thì chỉ nửa đó đổi màu. Không có vùng chọn thì lệnh chỉnh màu tác động lên cả ảnh, cả quả táo đổi màu như nhau; Crop cắt bỏ phần ảnh nên quả táo chỉ còn một nửa.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Tìm hiểu các công cụ tinh chỉnh màu sắc của GIMP.
+a) Các công cụ Brightness-Contrast, Color Balance và Hue-Saturation được mở từ bảng chọn Colors. (Đ)
+b) Công cụ Color Balance thường dùng để hiệu chỉnh các màu nổi trội. (Đ)
+c) Có thể chỉnh màu và ánh sáng cho toàn bộ ảnh hoặc chỉ cho từng phần của ảnh. (Đ)
+d) Nút Edit these Settings as Levels nằm trong hộp thoại Hue-Saturation. (S)
+Lời giải: a) Đúng: Colors → Brightness-Contrast, Colors → Color Balance, Colors → Hue-Saturation. b) Đúng theo SGK. c) Đúng theo SGK. d) Nút này nằm phía dưới ô Contrast trong hộp thoại Brightness-Contrast.
+
+Câu 2. Bạn Tú tạo vùng chọn trong GIMP.
+a) Rectangle Select Tool chỉ tạo được vùng chọn hình vuông, không tạo được vùng chọn hình chữ nhật. (S)
+b) Free Select Tool tạo một vùng chọn có hình dạng tuỳ ý. (Đ)
+c) Nhấn giữ các phím Alt+Shift và kéo thả vùng chọn thì vùng chọn bị cắt đi, phần ảnh gốc không còn. (S)
+d) Với công cụ chọn hình chữ nhật, khi đang có một vùng chọn, nhấn giữ phím Shift để tạo vùng chọn mới thì vùng chọn mở rộng thêm vùng chọn mới. (Đ)
+Lời giải: a) Rectangle Select Tool tạo vùng chọn hình vuông hoặc hình chữ nhật. b) Đúng theo SGK. c) Alt+Shift kéo thả là sao chép và di chuyển vùng chọn, phần gốc vẫn còn. d) Đúng theo SGK.
+
+Câu 3. Bạn Linh chỉnh một ảnh cảnh bình minh hơi mờ và có tông màu hơi lạnh.
+a) Trước tiên Linh tăng độ sáng và độ tương phản để ảnh rõ ràng hơn, sau đó mới chỉnh màu cho ảnh ấm hơn. (Đ)
+b) Để ảnh ấm hơn, Linh nên tăng thành phần màu xanh lam (Blue). (S)
+c) Trong Color Balance, Linh chọn dải màu theo độ sáng cần chỉnh rồi điều chỉnh giá trị của từng kênh màu. (Đ)
+d) Các giá trị Brightness, Contrast dùng trong ví dụ của SGK là giá trị bắt buộc, phải dùng đúng cho mọi ảnh bình minh. (S)
+Lời giải: a) Đúng theo hướng dẫn Nhiệm vụ 1. b) Màu xanh lam làm ảnh lạnh hơn; muốn ấm hơn thì tăng màu đỏ, vàng. c) Đúng theo SGK. d) Đó chỉ là giá trị hợp với ảnh trong SGK; với ảnh khác phải thay đổi cho đến khi thu được kết quả hợp lí.
+
+Câu 4. Tìm hiểu hộp thoại Hue-Saturation.
+a) Ô Saturation dùng để đổi độ bão hoà của màu đang chọn. (Đ)
+b) Ô Hue dùng để đổi độ sáng của màu đang chọn. (S)
+c) Sau khi thay đổi các giá trị, nháy chuột vào nút OK để thay đổi màu sắc trên ảnh. (Đ)
+d) Công cụ Hue-Saturation chỉ chỉnh được độ sáng, không chỉnh được tông màu. (S)
+Lời giải: a) Đúng theo SGK. b) Hue dùng để đổi tông màu trên vòng tròn màu; độ sáng đổi bằng Lightness. c) Đúng theo SGK. d) Hue-Saturation điều chỉnh tông màu, độ bão hoà và độ sáng.

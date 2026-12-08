@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, lớp ảnh (Layer) đóng vai trò quan trọng trong chỉnh sửa ảnh vì nó giúp
+A. tăng độ phân giải của ảnh khi in.
+*B. xử lí các phần riêng biệt của bức ảnh mà không làm ảnh hưởng đến các phần khác.
+C. giảm dung lượng tệp ảnh khi xuất ra định dạng jpg.
+D. chuyển ảnh bitmap thành ảnh vectơ.
+Lời giải: Lớp ảnh giúp xử lí các phần riêng biệt của bức ảnh mà không làm ảnh hưởng đến các phần khác và dễ dàng sử dụng lại từng phần nhỏ trong ảnh.
+
+Câu 2. Trong GIMP, các lớp ảnh được sắp theo thứ tự hiển thị như thế nào?
+*A. Từ dưới lên trên.
+B. Từ trên xuống dưới.
+C. Theo thứ tự bảng chữ cái của tên lớp.
+D. Theo thời gian tạo lớp, lớp mới nhất luôn ở dưới cùng.
+Lời giải: Các lớp ảnh được sắp theo thứ tự hiển thị từ dưới lên trên; lớp ở trên được vẽ đè lên lớp ở dưới.
+
+Câu 3. Theo SGK, muốn thay đổi thứ tự các lớp ảnh trong GIMP, em làm thế nào?
+A. Chọn lệnh Image → Scale Image.
+B. Nhấn tổ hợp phím Shift+R.
+C. Xoá lớp đi rồi tạo lại lớp mới.
+*D. Kéo thả lớp lên trên hoặc xuống dưới trong hộp Layer.
+Lời giải: Có thể thay đổi thứ tự lớp bằng cách kéo thả lên trên hoặc xuống dưới trong hộp thoại Layer.
+
+Câu 4. Các công cụ vẽ trong GIMP được cung cấp trong bảng chọn nào?
+A. Image → Scale Image.
+B. File → Export.
+*C. Tools → Paint Tools.
+D. Windows → Single-window Mode.
+Lời giải: Các công cụ vẽ trong GIMP được cung cấp trong bảng chọn Tools → Paint Tools; cũng có thể nháy chuột vào biểu tượng tương ứng trong hộp công cụ.
+
+Câu 5. Theo SGK, công cụ vẽ nào sau đây thuộc nhóm tẩy?
+*A. Eraser.
+B. Bucket Fill.
+C. Clone.
+D. Gradient.
+Lời giải: Công cụ vẽ gồm ba nhóm: vẽ thêm (Paint Brush, Bucket Fill, Gradient), tẩy (Eraser) và vẽ bằng vùng chọn (Clone, Healing).
+
+Câu 6. Công cụ vẽ nào của GIMP có chức năng tô màu vùng chọn (tô một màu, không chuyển sắc)?
+A. Paint Brush.
+B. Healing.
+*C. Bucket Fill.
+D. Color Picker.
+Lời giải: Bucket Fill dùng để tô màu vùng chọn; mặc định dùng màu nổi và tô cả vùng chọn. Paint Brush vẽ thêm theo nét cọ, Healing sao chép vùng chọn, Color Picker lấy màu từ một điểm ảnh.
+
+Câu 7. Theo SGK, công cụ Clone có chức năng gì?
+A. Tô màu chuyển sắc cho vùng chọn.
+*B. Vẽ bằng cách sao chép chính xác một vùng chọn.
+C. Xoá điểm ảnh trên lớp đang chọn.
+D. Lấy màu từ một điểm ảnh.
+Lời giải: Clone vẽ bằng cách sao chép chính xác một vùng chọn; có thể chọn độ nhoè và kích thước nét vẽ trong hộp tuỳ chọn.
+
+Câu 8. Ngoài ba kênh màu cơ bản R, G và B, giá trị màu sắc của các điểm ảnh còn có thêm kênh nào?
+A. Kênh xcf.
+B. Kênh dpi.
+C. Kênh pixel.
+*D. Kênh alpha.
+Lời giải: Ngoài ba kênh màu cơ bản R, G và B, giá trị màu sắc của điểm ảnh còn có kênh alpha, cho phép điểm ảnh trong suốt.
+
+Câu 9. Theo SGK, khi lớp ảnh không có kênh alpha thì lớp ảnh giống như
+A. tấm kính, nhìn xuyên qua được.
+B. một khung trống, không chứa điểm ảnh nào.
+C. một bức ảnh vectơ.
+*D. tờ giấy, không thể nhìn thấy các hình ảnh ở dưới.
+Lời giải: Khi không có kênh alpha, lớp ảnh giống như tờ giấy, không thể nhìn thấy các hình ảnh ở dưới; khi có kênh alpha, lớp có thể có điểm ảnh trong suốt như tấm kính.
+
+Câu 10. Trong GIMP, màu nền (Background) được coi là
+A. màu của các đối tượng được vẽ bằng cọ vẽ, bút chì.
+*B. màu của giấy vẽ.
+C. màu của thanh bảng chọn.
+D. màu của khung viền ảnh khi in.
+Lời giải: GIMP phân biệt màu nổi (Foreground) là màu của các đối tượng được vẽ và màu nền (Background) được coi là màu của giấy vẽ.
+
+Câu 11. Công cụ nào trong GIMP dùng để lấy màu từ một điểm ảnh?
+A. Eraser.
+B. Clone.
+*C. Color Picker.
+D. Bucket Fill.
+Lời giải: Có thể sử dụng công cụ Color Picker (hình ống hút) để lấy màu từ một điểm ảnh.
+
+Câu 12. Để thêm kênh alpha vào một lớp ảnh trong GIMP, em thực hiện thao tác nào?
+*A. Nháy nút phải chuột vào lớp và chọn Add Alpha Channel.
+B. Chọn lệnh Edit → Clear.
+C. Nháy nút phải chuột vào lớp và chọn Duplicate layer.
+D. Chọn lệnh File → Export.
+Lời giải: Nháy nút phải chuột vào lớp và chọn Add Alpha Channel để thêm kênh alpha; chọn Remove Alpha Channel để xoá kênh alpha.
+
+Câu 13. Trong hộp Layer của GIMP, mục Opacity thể hiện điều gì của lớp ảnh?
+A. Số điểm ảnh của lớp.
+B. Tên của lớp.
+*C. Độ trong suốt của lớp.
+D. Thứ tự của lớp.
+Lời giải: Trong hộp Layer, Opacity là độ trong suốt của lớp; thứ tự và độ trong suốt của các lớp ảnh hưởng đến hình ảnh tổng thể.
+
+Câu 14. Bạn Mai dùng công cụ Eraser xoá một vùng trên một lớp ảnh có kênh alpha. Vùng bị xoá sẽ như thế nào?
+A. Có màu nổi đang chọn.
+B. Có màu nền đang chọn.
+C. Bị tô màu chuyển sắc.
+*D. Trở nên trong suốt, hiển thị bởi lưới ô vuông xám – đen và nhìn thấy được lớp bên dưới.
+Lời giải: Nếu lớp có kênh alpha thì điểm ảnh bị xoá trở nên trong suốt, hiển thị bởi lưới ô vuông xám – đen; ta nhìn thấy hình ảnh ở lớp dưới tại vị trí được xoá.
+
+Câu 15. Điểm khác nhau giữa công cụ Healing và công cụ Clone là gì?
+*A. Healing kết hợp giữa điểm ảnh ở vùng chọn và điểm ảnh cần vẽ, còn Clone sao chép chính xác vùng chọn.
+B. Healing chỉ dùng để tô màu chuyển sắc, còn Clone dùng để xoá điểm ảnh.
+C. Healing sao chép chính xác vùng chọn, còn Clone kết hợp điểm ảnh ở vùng chọn với điểm ảnh cần vẽ.
+D. Healing chỉ dùng được trên lớp dưới cùng, còn Clone dùng được trên mọi lớp.
+Lời giải: Theo Bảng 27.1, Clone vẽ bằng cách sao chép chính xác một vùng chọn; Healing tương tự Clone nhưng kết hợp giữa điểm ảnh ở vùng chọn và điểm ảnh cần vẽ (chỉnh sửa).
+
+Câu 16. Khi dùng công cụ Healing để xoá hình dây điện trên nền trời, em chọn vùng nguồn (nơi lấy điểm ảnh để sao chép) bằng cách nào?
+A. Nhấn tổ hợp phím Shift+R rồi kéo thả chuột.
+*B. Đưa con trỏ chuột lên vùng trời màu xanh, nhấn giữ phím Ctrl và nháy chuột.
+C. Nhấn phím Esc rồi nháy đúp chuột vào vùng trời.
+D. Chọn lệnh Edit → Clear tại vùng trời.
+Lời giải: Đưa con trỏ chuột lên vùng trời màu xanh, nhấn giữ phím Ctrl và nháy chuột để chọn vùng nguồn; sau đó nhấn giữ và di chuyển chuột vào vùng dây điện để sao chép điểm ảnh từ vùng nguồn.
+
+Câu 17. Theo SGK, công cụ Gradient mặc định tô màu chuyển sắc như thế nào?
+A. Từ màu nền sang màu nổi.
+*B. Từ màu nổi sang màu nền.
+C. Từ màu đen sang màu trắng, không phụ thuộc màu đang chọn.
+D. Chỉ tô một màu nổi cho cả vùng chọn.
+Lời giải: Gradient mặc định chuyển từ màu nổi sang màu nền, tuy nhiên có thể thay đổi trong hộp tuỳ chọn.
+
+Câu 18. Cần xoá một vạch đen nằm trên nền trời xanh, sát ngay lá cây. Vì sao SGK khuyên dùng công cụ Clone thay cho Healing ở chỗ này?
+A. Vì Healing không dùng được trên ảnh có bầu trời.
+B. Vì Clone tự động nhận ra lá cây và bỏ qua.
+*C. Vì Healing kết hợp với mẫu tại điểm vẽ nên gây lem màu do ảnh hưởng của phần lá cây.
+D. Vì Clone xoá điểm ảnh thành trong suốt.
+Lời giải: Healing kết hợp với mẫu tại điểm vẽ nên ở điểm giao với lá cây sẽ tạo ra hiện tượng lem màu, viền bị nhoè. Clone sao chép chính xác nên nền trời xanh hoàn toàn; ở sát lá cây cần giảm độ lớn của cọ.
+
+Câu 19. Hộp Layer của một tệp ảnh có ba lớp, liệt kê từ trên xuống: Chu (có hình con mắt bên cạnh), Hoa (không có hình con mắt), Goc (có hình con mắt). Những lớp nào đang được hiển thị?
+A. Chỉ có lớp Hoa.
+B. Cả ba lớp Chu, Hoa và Goc.
+C. Chỉ có lớp Chu.
+*D. Lớp Chu và lớp Goc.
+Lời giải: Có hình con mắt bên cạnh tên lớp thì lớp được hiển thị, không có thì lớp bị ẩn. Vậy Chu và Goc được hiển thị, Hoa bị ẩn.
+
+Câu 20. Khi thay nền trời trong ảnh cánh đồng hoa, vì sao SGK hướng dẫn nháy nút phải chuột vào lớp ảnh và chọn Duplicate layer, rồi sửa trên bản sao phong_canh?
+*A. Để sửa trên bản sao mà không ảnh hưởng đến ảnh gốc.
+B. Để tăng độ phân giải của ảnh.
+C. Để xuất ảnh ra định dạng jpg.
+D. Để xoá kênh alpha của ảnh gốc.
+Lời giải: Duplicate layer tạo một bản sao của lớp; sửa trên bản sao phong_canh để không ảnh hưởng đến ảnh gốc.
+
+Câu 21. Một tệp ảnh có ba lớp, theo thứ tự từ dưới lên: lớp 1 là cánh đồng (phủ kín cả khung ảnh), lớp 2 là một con trâu, lớp 3 là một cánh diều. Lớp 2 và lớp 3 có kênh alpha, phần ngoài hình con trâu và cánh diều là trong suốt; Opacity của cả ba lớp đều là 100 và cả ba lớp đều hiển thị. Em nhìn thấy gì?
+A. Chỉ thấy cánh diều.
+B. Chỉ thấy cánh đồng.
+C. Con trâu và cánh đồng, không thấy cánh diều.
+*D. Cánh diều và con trâu trên nền cánh đồng.
+Lời giải: Lớp 3 và lớp 2 có phần trong suốt nên nhìn xuyên qua được tới lớp dưới. Lớp 3 (cánh diều) ở trên cùng, rồi đến con trâu, cánh đồng ở dưới cùng làm nền: thấy cả ba.
+
+Câu 22. Bạn Tú mở một ảnh jpg trong GIMP (chỉ có một lớp, lớp này không có kênh alpha). Màu nổi đang là (0, 0, 255), màu nền là (255, 255, 255). Tú chọn phần bầu trời rồi chọn Edit → Clear. Phần bầu trời sẽ
+*A. có màu trắng (255, 255, 255).
+B. có màu xanh lam (0, 0, 255).
+C. trở nên trong suốt.
+D. giữ nguyên như cũ.
+Lời giải: Lớp không có kênh alpha giống như tờ giấy nên vùng bị xoá không thể trong suốt mà có màu nền, ở đây là (255, 255, 255), màu trắng.
+
+Câu 23. Trong nhiệm vụ thay nền trời, lớp bau_troi (tô màu chuyển xanh lam) phải nằm ở đâu so với lớp phong_canh (đã xoá bầu trời thành trong suốt) để thấy cánh đồng hoa với trời xanh?
+A. Nằm trên lớp phong_canh.
+*B. Nằm dưới lớp phong_canh.
+C. Ở vị trí nào cũng được vì lớp bau_troi có Opacity 100.
+D. Phải gộp vào cùng một lớp với phong_canh.
+Lời giải: Các lớp hiển thị từ dưới lên. Lớp bau_troi nằm dưới lớp phong_canh thì lộ ra qua phần trời trong suốt; nếu nằm trên thì lớp trời sẽ che mất cánh đồng hoa.
+
+Câu 24. Một ảnh có 1500 × 1200 điểm ảnh. Nếu in ảnh với độ phân giải 300 dpi thì ảnh in ra có kích thước là
+A. 4,5 × 3,6 inch.
+B. 50 × 40 inch.
+*C. 5 × 4 inch.
+D. 0,2 × 0,25 inch.
+Lời giải: Kích thước in = số điểm ảnh ÷ độ phân giải: 1500 ÷ 300 = 5 inch và 1200 ÷ 300 = 4 inch.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Tìm hiểu về lớp ảnh trong phần mềm GIMP.
+a) Trong GIMP có thể thêm mới, xoá hay thay đổi thứ tự các lớp ảnh. (Đ)
+b) Khái niệm lớp ảnh trong GIMP khác hoàn toàn khái niệm lớp trong phần mềm Inkscape. (S)
+c) Mỗi tệp ảnh trong GIMP chỉ có thể có duy nhất một lớp. (S)
+d) Tệp tin xcf của GIMP có thể lưu trữ nhiều lớp của cùng một dự án. (Đ)
+Lời giải: a) Đúng theo SGK. b) SGK nêu khái niệm lớp ảnh tương tự như trong Inkscape: mỗi lớp chứa một số đối tượng, thứ tự và độ trong suốt của các lớp ảnh hưởng đến hình ảnh tổng thể. c) Một tệp ảnh có thể có nhiều lớp (ví dụ ảnh gốc, phong_canh, bau_troi). d) Đúng theo Bài 25: tệp xcf lưu được nhiều lớp, độ trong suốt,...
+
+Câu 2. Bạn Hà sửa một ảnh có hình dây điện vắt ngang bầu trời và một vạch đen nằm sát lá cây.
+a) Để xoá dây điện, Hà chọn công cụ Healing, dùng cọ đầu tròn, độ lớn 300 như hướng dẫn của SGK. (Đ)
+b) Ở phần ảnh sát lá cây, Hà nên tăng độ lớn của cọ để xoá nhanh hơn. (S)
+c) Các công cụ Clone và Healing thường dùng để sửa nhược điểm trên ảnh hay lấp đầy một vùng ảnh đã cắt. (Đ)
+d) Theo SGK, Clone thuộc nhóm công cụ vẽ thêm giống như Paint Brush. (S)
+Lời giải: a) Đúng theo hướng dẫn Nhiệm vụ 1. b) Với phần ảnh sát lá cây cần giảm độ lớn của cọ (10) để không ảnh hưởng đến phần lá cây. c) Đúng theo SGK. d) Clone và Healing thuộc nhóm vẽ bằng vùng chọn; nhóm vẽ thêm gồm Paint Brush, Bucket Fill, Gradient.
+
+Câu 3. Bạn Long thay nền trời xám trong ảnh cánh đồng hoa bằng một lớp màu chuyển xanh lam.
+a) Khi chọn phần bầu trời, để đơn giản có thể chọn cả phần cây phía trên. (Đ)
+b) Để chọn màu nổi là xanh lam có mã 4b9dde, Long nhập mã này vào ô HTML notation trong hộp thoại chọn màu. (Đ)
+c) Để trời đậm ở trên, nhạt dần xuống dưới, Long kéo thả chuột bằng công cụ Gradient theo phương nằm ngang từ trái sang phải. (S)
+d) Lớp bau_troi được tạo bằng cách nháy nút phải chuột vào lớp ảnh gốc, chọn New Layer và nhập tên trong ô Layer Name. (Đ)
+Lời giải: a) Đúng theo lưu ý của SGK (nên phóng to ảnh, để đơn giản nên cắt cả phần cây phía trên). b) Đúng theo SGK. c) Phải nháy chuột vào điểm sát phía trên cùng của ảnh, kéo thả theo phương thẳng đứng xuống dưới thì màu mới chuyển từ trên xuống. d) Đúng theo SGK.
+
+Câu 4. Bạn Nam dùng các công cụ vẽ của GIMP để vẽ thêm chi tiết cho ảnh.
+a) Paint Brush dùng để vẽ thêm cho lớp đang chọn; kiểu cọ vẽ được chọn trong hộp thoại Brushes. (Đ)
+b) Với công cụ Bucket Fill, có thể thay đổi cách tô trong mục Fill Type. (Đ)
+c) Để chọn màu nổi, Nam nháy chuột vào ô màu nổi, trong hộp thoại chọn màu chọn dải màu trước rồi nháy chuột vào màu muốn chọn. (Đ)
+d) Công cụ Bucket Fill mặc định tô vùng chọn bằng màu nền. (S)
+Lời giải: a) Đúng theo Bảng 27.1. b) Đúng theo Bảng 27.1 (có thể thay đổi trong mục Fill Type). c) Đúng theo SGK. d) Bucket Fill mặc định dùng màu nổi và tô màu cả vùng chọn.
