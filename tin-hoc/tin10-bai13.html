@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 13. Bổ sung các đối tượng đồ hoạ – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Ứng dụng tin học</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 13</small>Bổ sung các đối tượng đồ hoạ</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 69–74. Phần mềm dùng trong bài: <b>Inkscape</b> (SGK dùng phiên bản 1.0.1).</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết và sử dụng được một số chức năng của các lệnh tạo, điều chỉnh các đối tượng đồ hoạ đơn giản.</li>
+  <li>Biết và thực hiện được các phép ghép đối tượng đồ hoạ.</li>
+</ul></div>
+
+<p><b>Nhắc lại Bài 12.</b> Màn hình làm việc của Inkscape gồm: <b>Thanh bảng chọn</b> (Menu bar: File, Edit, View, Layer, Object, <b>Path</b>, Text, Filters, Extensions, Help), <b>Hộp công cụ</b> (Tool box – cột bên trái, chứa các công cụ vẽ), <b>Thanh điều khiển thuộc tính</b> (Tool control bar – thuộc tính của đối tượng đang chọn), <b>Vùng làm việc</b> (Canvas), <b>Bảng màu</b> (Color Palette), <b>Thanh trạng thái</b> (Status bar) và các <b>hộp thoại lệnh</b> ở bên phải. Trong bài này em dùng thêm hộp thoại <b>Fill and Stroke</b> và bảng chọn <b>Path</b>.</p>
+
+<div class="khoi-dong"><b>Khởi động.</b> Quan sát hình vẽ miếng dưa hấu ở Hình 13.1 và kể các đối tượng có trong hình vẽ. Xác định thứ tự các lớp của các đối tượng trong hình vẽ.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Các đối tượng: một <b>nửa hình tròn xanh đậm</b> (vỏ), một <b>nửa hình tròn xanh nhạt</b> nhỏ hơn, một <b>nửa hình tròn đỏ</b> nhỏ hơn nữa (ruột) và nhiều <b>hình elip đen</b> nhỏ (hạt).</p>
+<p>Thứ tự lớp từ dưới lên: vỏ xanh đậm (lớp dưới cùng) → dải xanh nhạt → ruột đỏ → các hạt đen (lớp trên cùng). Hình ở lớp trên che một phần hình ở lớp dưới, nên chỉ còn thấy viền xanh bao quanh ruột đỏ.</p></details></div>
+<figure class="hinh"><img src="hinh/tin10-h13-1.svg" width="520" height="230" alt="Miếng dưa hấu hình nửa hình tròn, phần phẳng ở trên: ngoài cùng là viền xanh đậm, tiếp theo là dải xanh nhạt, bên trong là ruột đỏ có nhiều hạt đen hình elip nhỏ."><figcaption>Hình 13.1. Miếng dưa hấu</figcaption></figure>
+
+<h2>1. Các đối tượng hình khối</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Các đối tượng hình khối.</b> Các hình sau được vẽ từ một công cụ có sẵn của Inkscape. Theo em đó là công cụ nào? Thảo luận để tìm cách vẽ được các hình đó.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Cả bốn hình đều vẽ bằng công cụ <b>hình đa giác, hình sao</b> (biểu tượng ngôi sao vàng trên hộp công cụ). Vẽ một hình rồi thay đổi các thuộc tính <b>Corners</b> (số đỉnh/số cánh), <b>Rounded</b> (độ cong ở đỉnh), <b>Spoke ratio</b> (độ "gầy/béo" của cánh sao) trên thanh điều khiển thuộc tính để được từng hình: sao 5 cánh nhọn, ngũ giác, sao 5 cánh bo tròn đầu, hình nhiều cánh cong.</p></details></div>
+<figure class="hinh"><img src="hinh/tin10-h13-2.svg" width="520" height="170" alt="Bốn hình màu đỏ cam: ngôi sao 5 cánh nhọn, hình ngũ giác bo góc, ngôi sao 5 cánh mảnh đầu cánh bo tròn, hình 6 thùy tròn."><figcaption>Hình 13.2</figcaption></figure>
+
+<p>Inkscape cung cấp một số đối tượng đã được định nghĩa sẵn trong <b>hộp công cụ</b> như hình chữ nhật, hình vuông, hình tròn, hình elip, vòng cung, ngôi sao, đa giác,... Mỗi hình khối được đặc trưng bởi các <b>thuộc tính</b> khác nhau. Ta có thể thay đổi giá trị các thuộc tính trên <b>thanh điều khiển thuộc tính</b> để chỉnh hình theo ý muốn. Bảng sau mô tả thuộc tính cơ bản của một số đối tượng:</p>
+<div class="bang"><table>
+  <tr><th>Đối tượng</th><th>Thuộc tính</th><th>Ý nghĩa</th></tr>
+  <tr><td rowspan="2">Hình vuông, hình chữ nhật</td><td>W, H</td><td>Chiều rộng, chiều dài.</td></tr>
+  <tr><td>Rx, Ry</td><td>Bán kính của góc bo (bằng 0 nếu góc của hình là góc vuông).</td></tr>
+  <tr><td rowspan="2">Hình tròn, hình elip</td><td>Rx, Ry</td><td>Bán kính theo phương ngang và thẳng đứng.</td></tr>
+  <tr><td>Start, End</td><td>Góc của điểm đầu và điểm cuối khi sử dụng chế độ vẽ hình quạt, cung hở hoặc cung có dây cung (đơn vị: độ).</td></tr>
+  <tr><td rowspan="4">Hình đa giác, hình sao</td><td>Corners</td><td>Số đỉnh của đa giác hoặc số cánh của hình sao.</td></tr>
+  <tr><td>Rounded</td><td>Độ cong tại các đỉnh của hình.</td></tr>
+  <tr><td>Spoke ratio</td><td>Tỉ lệ bán kính từ tâm đến góc trong và từ tâm tới đỉnh đầu hình sao.</td></tr>
+  <tr><td>Randomized</td><td>Tham số làm méo hình ngẫu nhiên.</td></tr>
+</table></div>
+<p>Ví dụ (mở rộng): hình chữ nhật có Rx = Ry = 0 thì bốn góc vuông; tăng Rx, Ry thì góc được bo tròn. Hình tròn có Rx = Ry; hình elip có Rx ≠ Ry.</p>
+<div class="ghi-nho"><ul>
+  <li>Ta có thể thay đổi thuộc tính của mỗi đối tượng được tạo từ công cụ có sẵn trên hình vẽ.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Nếu trên hình vẽ có sẵn một hình sao 5 cánh nhọn, em cần thay đổi tham số nào để các đỉnh ngôi sao trở nên cong?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Thay đổi tham số <b>Rounded</b> (độ cong tại các đỉnh của hình). Rounded = 0 thì đỉnh nhọn; tăng Rounded thì các đỉnh cong dần.</p></details>
+
+<h2>2. Thiết lập màu tô, màu vẽ và tô màu cho đối tượng</h2>
+<div class="hoat-dong"><b>Hoạt động 2. So sánh điểm khác nhau.</b> Quan sát các hình sau và nhận xét các hình có điểm gì khác nhau.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Năm hình vuông có cùng <b>màu vẽ</b> (đường viền đỏ) nhưng khác nhau ở <b>màu tô</b> (phần bên trong): hình 1 không màu (trong suốt); hình 2 màu xanh đồng nhất; hình 3 màu chuyển dần từ xanh sang trắng theo chiều ngang; hình 4 màu chuyển từ tâm (xanh đậm ở giữa, nhạt dần ra ngoài); hình 5 màu chuyển theo nhiều hướng.</p></details></div>
+<figure class="hinh"><img src="hinh/tin10-h13-3.svg" width="520" height="120" alt="Năm hình vuông cùng viền đỏ: hình 1 không tô màu; hình 2 tô xanh đồng nhất; hình 3 xanh chuyển dần sang trắng theo chiều ngang; hình 4 xanh đậm ở tâm nhạt dần ra ngoài; hình 5 xanh chuyển theo nhiều hướng."><figcaption>Hình 13.3</figcaption></figure>
+
+<p>Mỗi đối tượng có hai loại màu: <b>màu tô</b> (Fill – tô phần bên trong) và <b>màu vẽ</b> (Stroke – màu của đường viền). Trong Inkscape có một số tuỳ chọn khác nhau cho màu tô và màu vẽ của một đối tượng. Có thể thiết lập màu tô và màu vẽ <b>độc lập</b> với nhau. Để tuỳ chỉnh màu tô và màu vẽ ta sử dụng hộp thoại <b>Fill and Stroke</b>:</p>
+<figure class="hinh"><img src="hinh/tin10-h13-4.svg" width="520" height="430" alt="Hộp thoại Fill and Stroke vẽ giản lược. Ba thẻ: Fill (màu tô), Stroke paint (màu vẽ), Stroke style (kiểu nét vẽ). Hàng nút kiểu tô trong khung đỏ: không màu, màu đồng nhất, màu chuyển, màu chuyển từ tâm, lưới, hoa văn, mẫu màu, dấu hỏi huỷ đặt, cuối hàng hai nút kiểu tô; dòng No paint. Bên dưới là chú thích sáu kiểu tô theo SGK."><figcaption>Hình 13.4. Hộp thoại Fill and Stroke</figcaption></figure>
+<div class="bang"><table>
+  <tr><th>Kiểu tô (nút trong hộp thoại)</th><th>Ý nghĩa</th></tr>
+  <tr><td>✕</td><td>Không màu (trong suốt).</td></tr>
+  <tr><td>Ô vuông tô đặc</td><td>Màu đồng nhất.</td></tr>
+  <tr><td>Ô vuông chuyển màu theo chiều ngang</td><td>Màu chuyển giữa hai hoặc nhiều màu.</td></tr>
+  <tr><td>Ô vuông chuyển màu từ giữa ra</td><td>Màu chuyển giữa hai hoặc nhiều màu từ tâm của đối tượng.</td></tr>
+  <tr><td>Ô vuông kẻ lưới hoa văn</td><td>Hoa văn (đối tượng được lấp đầy bởi một mẫu hoa văn).</td></tr>
+  <tr><td>?</td><td>Huỷ đặt (loại bỏ tất cả các thiết lập liên quan đến màu sắc của đối tượng, điều này cần thiết khi ta sao chép đối tượng và thay đổi thuộc tính cho đối tượng).</td></tr>
+</table></div>
+
+<h3>Các bước thực hiện việc chỉnh sửa nền và đường nét</h3>
+<p><b>Bước 1:</b> Chọn đối tượng cần chỉnh, chọn lệnh <b>Object/Fill and Stroke</b> (SGK in là “Objects/Fill and Stroke”; trên thanh bảng chọn tên là <b>Object</b>) hoặc nháy nút phải chuột vào đối tượng, chọn <b>Fill and Stroke</b>. Hộp thoại <b>Fill and Stroke</b> xuất hiện.</p>
+<p><b>Bước 2:</b> Chọn thẻ <b>Fill</b> để chọn kiểu tô cho <b>màu tô</b>, chọn <b>Stroke paint</b> để chọn kiểu tô cho <b>màu vẽ</b>, chọn <b>Stroke style</b> để thay đổi thiết lập <b>kiểu nét vẽ</b> (nét liền, nét đứt,...) và <b>độ dày mỏng</b> của nét.</p>
+<p><b>Bước 3:</b> Tuỳ chỉnh màu sắc bằng cách chọn kiểu tô và thiết lập màu.</p>
+<p><b>Lưu ý:</b></p>
+<ul>
+  <li>Khi tô <b>màu chuyển</b> thì màu của đối tượng được tô sẽ chuyển dần từ màu này sang màu khác. Để tô màu chuyển ta sử dụng hai kiểu tô là <b>màu chuyển giữa hai hoặc nhiều màu</b> và <b>màu chuyển từ tâm</b>. Nháy vào biểu tượng <b>cây bút</b> phía dưới của hộp thoại Fill and Stroke để thay đổi thông số của màu chuyển. Ta có thể thay đổi thông số của màu chuyển bằng bảng điều khiển hoặc <b>kéo thả chuột tại các vị trí điều khiển</b> trên hình.</li>
+  <li>Khi sử dụng kiểu tô <b>màu đồng nhất</b>, ta có thể <b>sao chép màu</b> tại một vị trí nào đó trong vùng làm việc bằng công cụ <b>ống hút màu</b> phía dưới của hộp thoại Fill and Stroke.</li>
+  <li>Giá trị <b>Opacity</b> thể hiện <b>độ trong suốt</b> của màu khi tô lên đối tượng; độ trong suốt của màu cũng được xác định bởi giá trị <b>A (alpha)</b> khi sử dụng bảng màu.</li>
+</ul>
+<div class="ghi-nho"><ul>
+  <li>Có thể thiết lập màu tô, màu vẽ và các thuộc tính về màu tô và màu vẽ cho đối tượng.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Để xác định đường viền của đối tượng dạng nét đứt, em cần chọn trang nào trong hộp thoại Fill and Stroke?<br>A. Fill. &nbsp; B. Stroke paint. &nbsp; C. Stroke style. &nbsp; D. Cả A và B.</li>
+  <li>Để chỉnh thông số của màu chuyển, em cần chọn biểu tượng nào?<br>A. Dấu cộng (+). &nbsp; B. Cây bút. &nbsp; C. Ống hút màu. &nbsp; D. Dấu trừ (−).</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. <b>C. Stroke style</b> – trang thiết lập kiểu nét vẽ (liền, đứt) và độ dày của nét. (Fill là màu tô, Stroke paint là màu của nét vẽ.)</p>
+<p>2. <b>B. Cây bút</b> – nháy biểu tượng cây bút phía dưới hộp thoại Fill and Stroke để thay đổi thông số của màu chuyển. (Ống hút màu dùng để sao chép màu.)</p></details>
+
+<h2>3. Các phép ghép đối tượng đồ hoạ</h2>
+<div class="hoat-dong"><b>Hoạt động 3. Ghép các đối tượng hình khối.</b> Tìm cách xếp ba mẩu giấy như Hình 13.5 thành một hình trái tim. <i>Gợi ý:</i> Em có thể xoay hình và xếp các hình lên nhau.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Xoay hình vuông 45° để nó đứng trên một đỉnh (như hình thoi). Đặt hai hình tròn sao cho tâm mỗi hình tròn nằm ở trung điểm của một cạnh phía trên của hình vuông (đường kính hình tròn trùng với cạnh hình vuông). Ba mẩu giấy ghép lại thành hình trái tim. Trong Inkscape, chọn cả ba hình rồi dùng phép <b>hợp</b> sẽ được một hình trái tim duy nhất.</p></details></div>
+<figure class="hinh"><img src="hinh/tin10-h13-5.svg" width="520" height="150" alt="Ba mẩu giấy màu đỏ: hai hình tròn bằng nhau và một hình vuông có cạnh bằng đường kính hình tròn."><figcaption>Hình 13.5</figcaption></figure>
+
+<p>Các hình phức tạp có thể thu được bằng cách <b>ghép từ các hình đơn giản</b>. Các phép ghép được sử dụng để ghép và cắt hình trong Inkscape gồm: <b>hợp, hiệu, giao, hiệu đối xứng, chia, cắt</b> của hai hay nhiều đối tượng đơn. Các phép ghép này được thực hiện bằng cách chọn lệnh trong bảng chọn <b>Path</b>.</p>
+<div class="bang"><table>
+  <tr><th>Phép ghép</th><th>Lệnh trong bảng chọn Path</th><th>Tổ hợp phím</th><th>Kết quả</th></tr>
+  <tr><td>Phép hợp</td><td>Union</td><td>Ctrl + +</td><td>Tất cả các phần thuộc một trong các hình đơn.</td></tr>
+  <tr><td>Phép hiệu</td><td>Difference</td><td>Ctrl + –</td><td>Phần thuộc hình lớp dưới nhưng không thuộc hình lớp trên.</td></tr>
+  <tr><td>Phép giao</td><td>Intersection</td><td>Ctrl + *</td><td>Phần thuộc cả hai hình được chọn.</td></tr>
+  <tr><td>Phép hiệu đối xứng</td><td>Exclusion</td><td>Ctrl + ^</td><td>Phần hình thuộc các hình trừ phần giao nhau.</td></tr>
+  <tr><td>Phép chia</td><td>Division</td><td>Ctrl + /</td><td>Hình lớp dưới được chia thành các phần bởi đường nét của hình lớp trên.</td></tr>
+  <tr><td>Phép cắt</td><td>Cut Path</td><td>Ctrl + Alt + /</td><td>Cắt hình lớp dưới thành các phần bởi các điểm giao ở viền với hình lớp trên. Kết quả là các hình mới <b>không có màu</b>.</td></tr>
+</table></div>
+<p>Hình 13.6 thể hiện kết quả của các phép ghép trên hai đối tượng: hình vuông ở lớp dưới, hình tròn ở lớp trên.</p>
+<figure class="hinh"><img src="hinh/tin10-h13-6.svg" width="520" height="425" alt="Hình gốc: hình vuông đỏ ở lớp dưới, hình tròn hồng viền đen ở lớp trên đè lên góc dưới phải. Kết quả: phép hợp cho một khối đỏ gồm cả hình vuông và hình tròn; phép hiệu cho hình vuông bị khoét một cung tròn ở góc; phép giao chỉ còn miếng chung nhỏ; phép hiệu đối xứng cho cả hai hình nhưng phần chung bị bỏ trống; phép chia cho hình vuông tách thành hai mảnh, phần hình tròn thừa bị bỏ; phép cắt chỉ còn đường viền hình vuông không màu, bị cắt rời tại hai điểm giao."><figcaption>Hình 13.6. Các phép ghép hai hay nhiều hình</figcaption></figure>
+<p>Cách thực hiện chung: chọn các đối tượng cần ghép (thứ tự lớp quan trọng với phép hiệu, chia, cắt: hình <b>lớp dưới</b> là hình bị khoét/bị chia/bị cắt, hình <b>lớp trên</b> là hình dùng để khoét, chia, cắt), rồi chọn lệnh tương ứng trong bảng chọn <b>Path</b> hoặc nhấn tổ hợp phím.</p>
+<div class="chu-y"><ul>
+  <li>Đặt nhầm thứ tự lớp khi dùng phép hiệu: kết quả là hình <b>lớp dưới</b> trừ đi hình <b>lớp trên</b>. Muốn khoét hình nào thì hình đó phải ở lớp dưới.</li>
+  <li>Nhầm phép hiệu đối xứng với phép hợp: phép hiệu đối xứng <b>bỏ phần giao nhau</b>, phép hợp giữ tất cả.</li>
+  <li>Dùng phép cắt rồi thấy hình “mất màu”: kết quả phép cắt là các hình mới không có màu, cần tô màu lại nếu muốn.</li>
+</ul></div>
+<div class="ghi-nho"><ul>
+  <li>Trong Inkscape, ta có thể làm các phép ghép với các hình để thu được hình mới.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Em hãy nêu phép ghép hình và các bước thực hiện để vẽ đám mây như Hình 13.7.</p>
+<figure class="hinh"><img src="hinh/tin10-h13-7.svg" width="520" height="170" alt="Bên trái: sáu hình tròn viền đen chồng lên nhau. Mũi tên chỉ sang phải: đám mây chỉ còn một đường viền ngoài, bên trong trắng."><figcaption>Hình 13.7. Vẽ đám mây</figcaption></figure>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Dùng <b>phép hợp</b> (Union). Các bước:</p>
+<ol>
+  <li>Chọn công cụ vẽ hình tròn, vẽ một hình tròn (hoặc elip).</li>
+  <li>Tạo bản sao (<b>Ctrl + D</b>) nhiều lần, di chuyển (có thể chỉnh kích thước) để các hình tròn chồng lên nhau thành dáng đám mây.</li>
+  <li>Chọn tất cả các hình tròn.</li>
+  <li>Chọn lệnh <b>Path/Union</b> (hoặc nhấn Ctrl + +): các hình tròn hợp thành một hình, các đường nét bên trong biến mất.</li>
+  <li>Thiết lập màu tô (ví dụ trắng) và màu vẽ (ví dụ đen) bằng hộp thoại Fill and Stroke.</li>
+</ol></details>
+
+<h2>4. Thực hành</h2>
+<p>Mở phần mềm Inkscape (đã cài ở Bài 12) và làm theo từng bước.</p>
+
+<h3>Nhiệm vụ 1. Vẽ logo tương tự Hình 13.8</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Chọn công cụ vẽ <b>hình tròn</b> (biểu tượng hình tròn hồng) trên hộp công cụ, vẽ hình tròn (H.13.9a).</p>
+<p><b>Bước 2:</b> Chọn công cụ <b>chỉnh sửa nút</b> (biểu tượng mũi tên có nút ở đầu, ngay dưới công cụ chọn) trên hộp công cụ, kéo thả chuột ở <b>nút tròn</b> trên hình để thay đổi độ mở (H.13.9b). Hình tròn bị khuyết một phần thành hình quạt.</p>
+<p><b>Bước 3:</b> Trên <b>thanh điều khiển thuộc tính</b>, chọn dạng của hình là <b>cung hở</b> (biểu tượng cung tròn không có hai bán kính) (H.13.9c).</p>
+<p><b>Bước 4:</b> Nháy nút phải chuột vào hình, chọn <b>Fill and Stroke</b>; trong hộp thoại <b>Fill and Stroke</b> chọn <b>Stroke style</b> và thay đổi giá trị trong ô <b>Width</b> để có độ dày phù hợp (H.13.9d).</p>
+<p><b>Bước 5:</b> Tạo bản sao của hình (nhấn tổ hợp phím <b>Ctrl + D</b>), quay hình và di chuyển vào vị trí phù hợp (H.13.9e). Làm hai lần để có ba cung.</p>
+<p><b>Bước 6:</b> Thiết lập màu vẽ như Hình 13.8 (chọn cả ba cung, trong hộp thoại Fill and Stroke chọn <b>Stroke paint</b>, kiểu màu đồng nhất, chọn màu đỏ).</p>
+<figure class="hinh"><img src="hinh/tin10-h13-9.svg" width="520" height="145" alt="Sáu hình nhỏ từ trái sang phải: a) hình tròn nét mảnh; b) hình quạt bị khuyết một góc bên phải, có khung chọn nét đứt và hai nút tròn ở hai đầu cung; c) cung hở không có hai bán kính; d) cung đen nét rất dày giống chữ C; e) ba cung đen nét dày xếp thành hình ba thùy, mỗi cung hở về phía tâm; cuối cùng là logo màu đỏ của Hình 13.8."><figcaption>Hình 13.9. Các bước vẽ logo (hình cuối là logo hoàn chỉnh – Hình 13.8)</figcaption></figure>
+
+<h3>Nhiệm vụ 2. Vẽ hình cây như Hình 13.10</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Vẽ một vòng tròn và sao chép thành ba hình, di chuyển về vị trí thích hợp (Hình 13.11a) – một hình ở trên, hai hình ở dưới, chồng lên nhau làm tán cây.</p>
+<p><b>Bước 2:</b> Vẽ hình chữ nhật và hai hình tròn như Hình 13.11b. <i>Chú ý:</i> hình chữ nhật vẽ trước hoặc chuyển xuống <b>lớp dưới</b> hai hình tròn.</p>
+<p><b>Bước 3:</b> Chọn hình chữ nhật và một hình tròn, rồi chọn lệnh <b>Path/Difference</b>. Tiếp tục chọn hình vừa được tạo với hình tròn còn lại, rồi chọn lệnh <b>Path/Difference</b> (Hình 13.11c). Ta được thân cây thắt ở giữa.</p>
+<p><b>Bước 4:</b> Di chuyển kết quả của bước 3 vào vị trí của hình trong bước 1 (Hình 13.11d).</p>
+<p><b>Bước 5:</b> Chọn cả bốn phần trong Hình 13.11d và chọn lệnh <b>Path/Union</b> (Hình 13.11e), tô màu xanh cho hình (Hình 13.11f).</p>
+<figure class="hinh"><img src="hinh/tin10-h13-11.svg" width="520" height="145" alt="Sáu bước vẽ hình cây: a) ba hình tròn chồng nhau, một trên hai dưới; b) hình chữ nhật đứng có hai hình tròn đè hai bên; c) thân cây là hình chữ nhật bị khoét lõm hai bên; d) thân cây đặt dưới ba hình tròn; e) sau phép hợp chỉ còn một đường viền hình cây; f) hình cây tô màu xanh lá."><figcaption>Hình 13.11. Các bước vẽ hình cây (hình f chính là Hình 13.10)</figcaption></figure>
+
+<h3>Nhiệm vụ 3. Vẽ hình cầu như Hình 13.12</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Vẽ các hình có <b>màu vẽ trong suốt</b> (không màu): một hình chữ nhật màu tô vàng, một hình tròn to màu tô đen và một hình tròn nhỏ màu tô trắng (Hình 13.13a).</p>
+<p><b>Bước 2:</b> Chọn hình tròn màu đen. Trong hộp thoại Fill and Stroke chọn kiểu tô <b>màu chuyển giữa hai hoặc nhiều màu</b>, sau đó chọn biểu tượng <b>cây bút</b>, di chuyển các điểm điều khiển để hình tròn đen chuyển màu từ trái qua phải, từ trên xuống dưới (Hình 13.13b).</p>
+<p><b>Bước 3:</b> Chọn hình tròn màu trắng, chọn kiểu tô <b>màu chuyển từ tâm</b> (Hình 13.13c).</p>
+<p><b>Bước 4:</b> Tăng cỡ hình của hình tròn trắng và di chuyển các hình cho phù hợp (Hình 13.13d). Ta được sản phẩm hình cầu.</p>
+<figure class="hinh"><img src="hinh/tin10-h13-13.svg" width="520" height="145" alt="Bốn bước vẽ hình cầu trên nền vuông vàng: a) hình tròn đen và hình tròn trắng nhỏ; b) hình tròn đen tô màu chuyển từ đen ở góc trên trái sang trong suốt ở góc dưới phải, có đường điều khiển màu chuyển; c) hình tròn trắng tô màu chuyển từ tâm thành đốm sáng; d) đốm sáng được phóng to, ta được quả cầu bóng."><figcaption>Hình 13.13. Vẽ hình cầu (hình d chính là Hình 13.12)</figcaption></figure>
+
+<h2>5. Luyện tập</h2>
+<ol>
+  <li>Hãy vẽ một hình sao rồi thay đổi giá trị <b>Rounded</b> và quan sát tác động của thuộc tính này. Vẽ bông hoa Hình 13.14 bằng hình sao và hình tròn.<br><i>Gợi ý:</i> Tuỳ chỉnh thuộc tính <b>Corners</b>, <b>Rounded</b>, <b>Spoke ratio</b> của ngôi sao.</li>
+  <li>Hãy vẽ hình như Hình 13.15.</li>
+  <li>Hãy vẽ chùm bóng (Hình 13.16).<br><i>Gợi ý:</i> Sử dụng hình tròn, cắt hình để tạo hiệu ứng ánh sáng, sử dụng công cụ vẽ đường (biểu tượng cây bút, sẽ học kĩ ở Bài 14) để vẽ dây.</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin10-h13-14.svg" width="520" height="200" alt="Ba hình luyện tập: bông hoa đỏ có nhiều cánh bo tròn và nhụy tròn vàng; hình con bích màu đỏ với đỉnh nhọn, hai thùy tròn và chân loe; chùm ba quả bóng xanh ngọc, cam, vàng có dây xoăn."><figcaption>Hình 13.14. Vẽ bông hoa · Hình 13.15 · Hình 13.16. Chùm bóng</figcaption></figure>
+<details class="goi-y"><summary>Gợi ý làm</summary>
+<p>1. Rounded = 0: cánh nhọn; tăng dần Rounded: các đỉnh cong dần; giá trị lớn làm cánh phình, xoắn lại. Bông hoa: vẽ hình sao, tăng <b>Corners</b> (khoảng 10–12 cánh), giảm <b>Spoke ratio</b> cho cánh dài, tăng <b>Rounded</b> cho đầu cánh tròn, tô đỏ; vẽ hình tròn tô vàng đặt lên giữa (lớp trên).</p>
+<p>2. Phần trên là trái tim lộn ngược: ghép hai hình tròn và một hình vuông xoay 45° (như Hoạt động 3) bằng <b>Path/Union</b>, rồi quay 180°. Phần chân làm giống thân cây ở Nhiệm vụ 2: hình chữ nhật trừ hai hình tròn hai bên bằng <b>Path/Difference</b>. Cuối cùng chọn cả hai phần và dùng <b>Path/Union</b>, tô đỏ.</p>
+<p>3. Mỗi quả bóng là một hình tròn (elip) tô màu; để tạo mảng sáng, vẽ thêm một hình tròn lệch và dùng phép ghép (hiệu hoặc chia) để cắt ra phần sáng, tô màu nhạt hơn (hoặc tô màu chuyển từ tâm như Nhiệm vụ 3). Nút buộc là một tam giác nhỏ (đa giác 3 đỉnh). Dây bóng vẽ bằng công cụ vẽ đường.</p></details>
+
+<h2>6. Vận dụng</h2>
+<ol>
+  <li>Hãy vẽ miếng dưa hấu Hình 13.1.</li>
+  <li>Sử dụng kiến thức học trong bài, hãy vẽ hình trong không gian.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Vẽ hình tròn, chọn chế độ hình quạt trên thanh điều khiển thuộc tính với <b>Start</b> = 0, <b>End</b> = 180 để được nửa hình tròn (nếu ra nửa trên thì đổi thành Start = 180, End = 0; hoặc vẽ hình tròn rồi dùng phép hiệu với một hình chữ nhật che nửa trên). Tạo hai bản sao (Ctrl + D), thu nhỏ dần, tô xanh đậm, xanh nhạt, đỏ. Hạt: vẽ một elip nhỏ tô đen, Ctrl + D nhiều lần, quay và rải đều. Thứ tự lớp: vỏ xanh đậm dưới cùng, hạt trên cùng.</p>
+<p>2. Ví dụ: <b>khối cầu</b> làm như Nhiệm vụ 3 (màu chuyển, màu chuyển từ tâm); <b>khối hộp</b> ghép từ ba hình bình hành tô ba độ đậm khác nhau (mặt sáng, mặt tối); <b>hình trụ</b> gồm một hình chữ nhật và hai hình elip, tô màu chuyển theo chiều ngang để thấy mặt cong.</p></details>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Thuộc tính nào của hình chữ nhật cho biết bán kính góc bo? Giá trị bao nhiêu thì góc là góc vuông?</li>
+  <li>Ý nghĩa của Corners và Spoke ratio ở hình đa giác, hình sao?</li>
+  <li>Start và End của hình tròn, hình elip là gì, đơn vị gì?</li>
+  <li>Màu tô và màu vẽ khác nhau thế nào? Ba thẻ của hộp thoại Fill and Stroke dùng để làm gì?</li>
+  <li>Kể các kiểu tô theo SGK. Dấu “?” dùng để làm gì?</li>
+  <li>Opacity cho biết điều gì?</li>
+  <li>Các phép ghép nằm trong bảng chọn nào? Kể tên sáu phép ghép và tên tiếng Anh.</li>
+  <li>Phép hiệu và phép hiệu đối xứng khác nhau thế nào? Kết quả phép cắt có đặc điểm gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Rx, Ry; bằng 0 thì góc là góc vuông.</li>
+  <li>Corners: số đỉnh của đa giác hoặc số cánh của hình sao. Spoke ratio: tỉ lệ bán kính từ tâm đến góc trong và từ tâm tới đỉnh đầu hình sao.</li>
+  <li>Góc của điểm đầu và điểm cuối khi vẽ hình quạt/cung; đơn vị: độ.</li>
+  <li>Màu tô tô phần bên trong, màu vẽ là màu của đường viền; hai màu thiết lập độc lập. Fill: kiểu tô cho màu tô; Stroke paint: kiểu tô cho màu vẽ; Stroke style: kiểu nét vẽ và độ dày mỏng của nét.</li>
+  <li>Không màu (trong suốt), màu đồng nhất, màu chuyển giữa hai hoặc nhiều màu, màu chuyển từ tâm, hoa văn. Dấu “?” là huỷ đặt: loại bỏ tất cả các thiết lập liên quan đến màu sắc của đối tượng.</li>
+  <li>Độ trong suốt của màu khi tô lên đối tượng (trong bảng màu là giá trị A – alpha).</li>
+  <li>Bảng chọn Path. Hợp (Union), hiệu (Difference), giao (Intersection), hiệu đối xứng (Exclusion), chia (Division), cắt (Cut Path).</li>
+  <li>Phép hiệu: phần thuộc hình lớp dưới nhưng không thuộc hình lớp trên (chỉ giữ một phần của hình dưới). Phép hiệu đối xứng: phần thuộc các hình trừ phần giao nhau (giữ phần riêng của cả hai hình). Kết quả phép cắt là các hình mới không có màu.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai12.html">← Bài 12. Phần mềm thiết kế đồ hoạ</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 13 ›</a>
+  <a href="tin10-bai14.html">Bài 14. Làm việc với đối tượng đường và văn bản →</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 12. Phần mềm thiết kế đồ hoạ – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Ứng dụng tin học</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 12</small>Phần mềm thiết kế đồ hoạ</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 63–68.</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết được khái niệm về thiết kế đồ hoạ, phân biệt được đồ hoạ vectơ và đồ hoạ điểm ảnh.</li>
+  <li>Sử dụng được các chức năng cơ bản của phần mềm thiết kế đồ hoạ <b>Inkscape</b> để vẽ hình đơn giản.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Em hãy quan sát hai hình sau và đưa ra nhận xét về màu sắc, độ nét và sự đa dạng các chi tiết của mỗi hình.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<ul>
+  <li><b>Hình a (ảnh chụp)</b>: độ chi tiết cao, đa dạng về màu sắc, màu chuyển liền mạch và chân thực; nhưng khi phóng to có thể bị nhoè, vỡ hình.</li>
+  <li><b>Hình b (hình vẽ bằng phần mềm)</b>: là tổ hợp từ các hình khối đơn giản, số màu ít; giữ nguyên độ nét khi phóng to hay thu nhỏ.</li>
+</ul></details></div>
+<figure class="hinh"><img src="hinh/tin10-h12-1.svg" width="520" height="250" alt="Hai hình bông hoa đặt cạnh nhau. Hình a là ảnh chụp: bông hoa màu hồng tím có màu chuyển đậm nhạt, nền xanh trắng mờ. Hình b là hình vẽ bằng phần mềm: tám cánh hoa hình elip cùng một màu hồng, nhuỵ tròn vàng, cuống xanh, đặt trên nền elip vàng nhạt."><figcaption>Hình 12.1. a) Ảnh chụp; b) Hình vẽ bằng phần mềm</figcaption></figure>
+
+<h2>1. Thiết kế đồ hoạ</h2>
+<div class="hoat-dong"><b>Hoạt động 1. So sánh giữa ảnh chụp và hình vẽ.</b> Thảo luận về sự khác nhau giữa ảnh chụp và hình vẽ bằng phần mềm.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Ảnh chụp được tạo thành từ rất nhiều điểm ảnh, nhiều chi tiết, màu sắc phong phú, nhưng phóng to thì bị nhoè, vỡ hình. Hình vẽ bằng phần mềm được ghép từ các hình khối đơn giản (tròn, elip, chữ nhật...), ít màu, phóng to hay thu nhỏ vẫn nét.</p></details></div>
+
+<p><b>Thiết kế đồ hoạ</b> (graphic design) là quá trình thiết kế các thông điệp truyền thông bằng hình ảnh; giải quyết vấn đề thông qua sự kết hợp giữa hình ảnh, kiểu chữ với ý tưởng để truyền tải thông tin đến người xem.</p>
+<p>Có hai loại đồ hoạ cơ bản: <b>đồ hoạ điểm ảnh</b> (bitmap) và <b>đồ hoạ vectơ</b> (vector).</p>
+<ul>
+  <li>Trong đồ hoạ điểm ảnh, hình ảnh được tạo thành từ các <b>điểm ảnh</b> (pixel), mỗi điểm ảnh có màu riêng.</li>
+  <li>Trong đồ hoạ vectơ, hình ảnh được xác định theo <b>đường nét</b>, mỗi một đường có điểm đầu và điểm cuối, được tính bằng một <b>phương trình toán học</b>.</li>
+</ul>
+<p>Sự khác biệt trong hai loại đồ hoạ này thể hiện rõ <b>khi phóng to hình ảnh</b>. Trong ví dụ ở phần Khởi động, Hình 12.1a là ảnh chụp có độ chi tiết cao, đa dạng về màu sắc nhưng có thể bị nhoè, vỡ hình khi phóng to – <b>hình bitmap</b>; còn Hình 12.1b là hình vẽ bằng phần mềm, thường là tổ hợp từ các hình khối đơn giản, số màu ít và giữ nguyên độ nét khi phóng to hay thu nhỏ – <b>hình vectơ</b>.</p>
+<figure class="hinh"><img src="hinh/tin10-h12-2.svg" width="520" height="300" alt="Hai kính lúp phóng to đầu một cánh hoa. Bên trái, phóng to ảnh chụp: đầu cánh hoa hiện thành các ô vuông màu hồng đậm nhạt khác nhau, mép bậc thang răng cưa. Bên phải, phóng to hình vẽ: đầu cánh hoa vẫn là đường cong trơn, một màu đều."><figcaption>Hình 12.2. Phóng to một phần ảnh gốc</figcaption></figure>
+
+<p>So sánh giữa đồ hoạ điểm ảnh và đồ hoạ vectơ:</p>
+<div class="bang"><table>
+  <tr><th>Đồ hoạ điểm ảnh</th><th>Đồ hoạ vectơ</th></tr>
+  <tr><td>Định nghĩa bằng tập điểm.</td><td>Định nghĩa bằng phương trình toán học.</td></tr>
+  <tr><td>Phù hợp chỉnh sửa ảnh, nhiều chi tiết, màu sắc liền mạch và chân thực.</td><td>Phù hợp tạo logo, minh hoạ và bản vẽ kĩ thuật,...</td></tr>
+  <tr><td>Phóng to có ảnh hưởng chất lượng hình.</td><td>Có thể co dãn mà không bị vỡ hình.</td></tr>
+  <tr><td>Ảnh lớn, độ chi tiết cao tương ứng tệp có kích thước lớn.</td><td>Tạo bản in với kích thước tuỳ ý, độ lớn của tệp không thay đổi.</td></tr>
+  <tr><td>Không thể chuyển sang đồ hoạ vectơ mà giữ nguyên chất lượng.</td><td>Dễ dàng chuyển sang đồ hoạ điểm ảnh.</td></tr>
+</table></div>
+<div class="ghi-nho"><ul>
+  <li>Thiết kế đồ hoạ là tạo ra sản phẩm bằng hình ảnh, chữ để truyền tải thông tin đến người xem.</li>
+  <li>Hai loại đồ hoạ là đồ hoạ điểm ảnh (bitmap) và đồ hoạ vectơ.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Ảnh chụp là loại đồ hoạ nào?</li>
+  <li>Tại sao dùng đồ hoạ vectơ phù hợp hơn dùng đồ hoạ điểm ảnh khi thiết kế logo?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Ảnh chụp là <b>đồ hoạ điểm ảnh</b> (bitmap): ảnh được tạo thành từ các điểm ảnh, mỗi điểm có màu riêng.</p>
+<p>2. Logo thường phải in và hiển thị ở nhiều kích thước khác nhau (trên danh thiếp, áo, biển quảng cáo...). Đồ hoạ vectơ <b>co dãn mà không bị vỡ hình</b>, tạo bản in với kích thước tuỳ ý mà độ lớn của tệp không thay đổi; logo lại thường gồm các hình khối đơn giản, ít màu – đúng thế mạnh của đồ hoạ vectơ.</p></details>
+
+<h2>2. Phần mềm đồ hoạ</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Phần mềm đồ hoạ.</b> Minh muốn thiết kế logo cho câu lạc bộ bóng đá của trường nhưng bạn ấy không biết bắt đầu từ đâu. Theo em, Minh cần những gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Trước tiên Minh cần có một <b>phần mềm thiết kế đồ hoạ</b> cài trên máy tính. Logo là sản phẩm cần in với nhiều kích thước nên nên dùng phần mềm tạo, chỉnh sửa hình vectơ, ví dụ Inkscape (miễn phí).</p></details></div>
+
+<p>Để tạo ra một logo, trước tiên bạn Minh cần có phần mềm thiết kế đồ hoạ cài trên máy tính. Có hai loại phần mềm đồ hoạ:</p>
+<div class="bang"><table>
+  <tr><th>Loại phần mềm</th><th>Ví dụ</th></tr>
+  <tr><td>Phần mềm tạo, chỉnh sửa hình vectơ</td><td>Adobe Illustrator, CorelDRAW, <b>Inkscape</b>,...</td></tr>
+  <tr><td>Phần mềm xử lí ảnh bitmap</td><td>Adobe Photoshop, <b>GIMP</b>,...</td></tr>
+</table></div>
+<p><b>Inkscape, GIMP</b> là các phần mềm được sử dụng <b>miễn phí</b>. Tuỳ vào tính chất của công việc cần chọn loại phần mềm phù hợp. Ví dụ để thiết kế các sản phẩm cần in với kích thước đa dạng như logo, biển quảng cáo,... thì chọn phần mềm <b>Inkscape</b>; để xử lí ảnh dùng phần mềm <b>GIMP</b>.</p>
+
+<h3>a) Tải và cài đặt phần mềm</h3>
+<p>Tải phần mềm tại địa chỉ: <code>https://inkscape.org/release/inkscape-1.0/</code>. Chọn phiên bản tương ứng với hệ điều hành đang sử dụng (Windows (32/64 bits), MacOS,...) để tải về máy. Sau khi tải xong, cài đặt theo hướng dẫn.</p>
+<p>(Mở rộng, không có trong SGK: hiện nay trang inkscape.org đã có các phiên bản mới hơn 1.0; giao diện các bản mới có thể khác đôi chút so với hình trong SGK nhưng các thành phần chính vẫn giống nhau. Nên tải từ trang chính thức inkscape.org.)</p>
+
+<h3>b) Giao diện của Inkscape</h3>
+<p>Nháy đúp chuột vào biểu tượng <b>Inkscape</b> để khởi động phần mềm. Màn hình làm việc của Inkscape tương tự như sau:</p>
+<figure class="hinh"><img src="hinh/tin10-h12-3.svg" width="520" height="530" alt="Sơ đồ giản lược cửa sổ New document 1 - Inkscape, có 10 số đánh dấu. 1: Thanh bảng chọn ở trên cùng với các mục File, Edit, View, Layer, Object, Path, Text, Filters, Extensions, Help. 2: Thanh điều khiển thuộc tính ngay bên dưới, có các ô X, Y, W, H. 3: Hộp công cụ là cột biểu tượng dọc bên trái. 4: Vùng làm việc là phần nền trắng ở giữa. 5: Trang in là hình chữ nhật xám đứng trong vùng làm việc. 6: Hộp thoại lệnh ở bên phải, đang mở hộp Fill and Stroke với Fill, Stroke paint, Stroke style, Blur, Opacity, Objects. 7: Các nút lệnh nhanh là cột nút dọc sát bên phải hộp thoại. 8: Thanh thiết lập chế độ kết dính là cột nút ngoài cùng bên phải. 9: Bảng màu là dải ô màu nằm ngang phía dưới. 10: Thanh trạng thái ở dưới cùng, ghi Fill: N/A, Stroke: N/A, Layer 1, No objects selected."><figcaption>Hình 12.3. Màn hình làm việc của Inkscape 1.0.1 (sơ đồ vẽ lại, giản lược)</figcaption></figure>
+<div class="bang"><table>
+  <tr><th>Thành phần</th><th>Chức năng (theo SGK)</th></tr>
+  <tr><td><b>Thanh bảng chọn</b> (Menu bar)</td><td>Chứa các lệnh thường dùng liên quan đến tệp tin, các lệnh tạo và biến đổi đối tượng.</td></tr>
+  <tr><td><b>Hộp công cụ</b> (Tool box)</td><td>Chứa các công cụ để khởi tạo, vẽ, điều chỉnh các đối tượng đồ hoạ. Đây là các công cụ làm việc <b>chính, cơ bản</b> của phần mềm.</td></tr>
+  <tr><td><b>Thanh điều khiển thuộc tính</b> (Tool control bar)</td><td>Chứa thuộc tính của đối tượng đang được lựa chọn, các thuộc tính thay đổi tuỳ theo đối tượng đang chọn.</td></tr>
+  <tr><td><b>Vùng làm việc</b> (Canvas)</td><td>Là toàn bộ phần nền trắng, ta sẽ thực hiện việc thêm các đối tượng vào để thu được hình vẽ. Phần <b>trang in</b> ứng với kích thước khi in của sản phẩm.</td></tr>
+  <tr><td><b>Bảng màu</b> (Color Palette)</td><td>Chứa các màu có sẵn để thiết lập màu tô và màu vẽ của đối tượng.</td></tr>
+  <tr><td><b>Thanh trạng thái</b> (Status bar)</td><td>Chứa chỉ báo kiểu, lớp vẽ hiện tại, vị trí con trỏ, mức thu phóng hiện tại, thay đổi kích thước cửa sổ,...</td></tr>
+</table></div>
+<p>Trên hình còn có <b>Hộp thoại lệnh</b> (khung bên phải, trong hình đang mở hộp <b>Fill and Stroke</b> – tô màu và nét vẽ), <b>Các nút lệnh nhanh</b> và <b>Thanh thiết lập chế độ kết dính</b> (hai cột nút dọc ở mép phải). SGK chỉ ghi tên các thành phần này trên hình.</p>
+<div class="ghi-nho"><ul>
+  <li>Có hai loại phần mềm đồ hoạ: Phần mềm tạo, chỉnh sửa hình vectơ và phần mềm xử lí ảnh bitmap.</li>
+  <li>Inkscape là phần mềm miễn phí để tạo, chỉnh sửa sản phẩm đồ hoạ vectơ.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Cần thiết kế một bộ các sản phẩm bút, sổ, danh thiếp, bì thư, túi giấy. Theo em nên dùng phần mềm nào?<br>A. Photoshop. &nbsp; B. Inkscape.</li>
+  <li>Em hãy cho biết có thể vẽ hình vào đâu trên màn hình làm việc của Inkscape.<br>A. Toàn bộ vùng làm việc. &nbsp; B. Trong khu vực trang in.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. <b>B. Inkscape.</b> Đây là các sản phẩm cần in với nhiều kích thước khác nhau, phù hợp với đồ hoạ vectơ; Photoshop là phần mềm xử lí ảnh bitmap.</p>
+<p>2. <b>A. Toàn bộ vùng làm việc.</b> Vùng làm việc là toàn bộ phần nền trắng, ta có thể thêm đối tượng vào bất cứ chỗ nào; tuy nhiên chỉ phần nằm trong <b>trang in</b> mới ứng với kích thước khi in của sản phẩm.</p></details>
+
+<h2>3. Các đối tượng đồ hoạ của hình vẽ</h2>
+<div class="hoat-dong"><b>Hoạt động 3. Sắp xếp các đối tượng.</b> Nếu chúng ta có một quả dưa hấu và một quả cam ở trên bàn. Xác định xem cần xếp hai quả này như thế nào để:
+<ol type="a">
+  <li>Nhìn thấy đủ cả hai quả, không quả nào bị che khuất.</li>
+  <li>Chỉ nhìn thấy quả dưa hấu.</li>
+  <li>Nhìn thấy đủ quả cam, quả dưa hấu bị che một phần.</li>
+  <li>Nhìn thấy đủ quả dưa hấu, quả cam bị che một phần.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<ol type="a">
+  <li>Đặt hai quả cạnh nhau, cách nhau một khoảng.</li>
+  <li>Đặt quả cam ở phía sau, khuất hẳn sau quả dưa hấu (dưa hấu to hơn).</li>
+  <li>Đặt quả cam ở phía trước, lệch sang một bên so với quả dưa hấu.</li>
+  <li>Đặt quả dưa hấu ở phía trước, che một phần quả cam.</li>
+</ol>
+<p>Trong hình vẽ cũng vậy: đối tượng nào ở <b>lớp trên</b> sẽ che đối tượng ở <b>lớp dưới</b>.</p></details></div>
+
+<p>Khi em khởi động Inkscape, phần mềm sẽ mở một tệp trống và sẵn sàng để cho em vẽ hình. Em cũng có thể tạo tệp mới bằng lệnh <b>File/New...</b> hoặc nhấn tổ hợp phím <b>Ctrl + N</b>.</p>
+<p>Các đối tượng được thêm vào hình bằng cách tạo ra các <b>bản sao</b> của các đối tượng đã có trong vùng làm việc hoặc chọn đối tượng từ <b>hộp công cụ</b> và vẽ vào vùng làm việc. Các đối tượng sẽ xuất hiện theo <b>thứ tự lớp</b>: đối tượng vẽ trước sẽ ở lớp dưới, đối tượng này có thể bị che khuất toàn bộ hay một phần bởi các đối tượng vẽ sau ở lớp trên.</p>
+<p>Để thêm các đối tượng có sẵn trên hộp công cụ như hình chữ nhật, hình vuông, hình tròn, hình elip, cung tròn, ngôi sao, đa giác, hình xoắn ốc hoặc vẽ đối tượng tự do hay chèn chữ,... ta thực hiện theo <b>ba bước</b>:</p>
+<p><b>Bước 1:</b> Chọn công cụ tương ứng trên hộp công cụ.</p>
+<figure class="hinh"><img src="hinh/tin10-h12-4.svg" width="520" height="150" alt="Năm biểu tượng công cụ, mỗi biểu tượng có nhãn: ô vuông xanh là công cụ Hình vuông, hình chữ nhật; hình tròn hồng là Hình tròn, hình elip; ngôi sao vàng trên đa giác là Hình đa giác, hình sao; ngòi bút với đường cong là Bút vẽ; chữ A có con trỏ là Văn bản."><figcaption>Hình 12.4. Một số công cụ có sẵn trong hộp công cụ</figcaption></figure>
+<p><b>Bước 2:</b> Chỉnh tuỳ chọn trên thanh điều khiển thuộc tính nếu cần.</p>
+<p><b>Bước 3:</b> Xác định vị trí hình vẽ trong vùng làm việc, kéo thả chuột để vẽ hình.</p>
+<p>Ta có thể <b>chọn đối tượng</b> trên hình vẽ bằng cách chọn công cụ <b>Select</b> (biểu tượng mũi tên đen) trong hộp công cụ rồi nháy chuột vào đối tượng. Đối tượng được chọn có thể được di chuyển, phóng to, thu nhỏ, xoay, thay đổi thứ tự lớp hay tô màu,...</p>
+<p>Để chọn màu cho một đối tượng, ta cần xác định <b>màu tô</b> (<b>Fill Color</b>) và <b>màu vẽ</b> (<b>Stroke Color</b>). Ta chọn màu tô và màu vẽ trên bảng màu (lưu ý: để chọn <b>màu vẽ</b> cần <b>nhấn giữ phím Shift</b> khi chọn màu).</p>
+<p>Sau khi hoàn thành việc vẽ hình, em lưu tệp bằng lệnh <b>File/Save</b> hoặc nhấn tổ hợp phím <b>Ctrl + S</b>. Phần mềm Inkscape lưu lại sản phẩm đã tạo dưới dạng tệp hình vectơ có phần mở rộng là <b>svg</b>.</p>
+<div class="bang"><table>
+  <tr><th>Việc cần làm</th><th>Cách làm (theo SGK)</th></tr>
+  <tr><td>Tạo tệp mới</td><td>File/New... hoặc Ctrl + N</td></tr>
+  <tr><td>Chọn đối tượng</td><td>Công cụ Select rồi nháy chuột vào đối tượng</td></tr>
+  <tr><td>Chọn màu tô (Fill Color)</td><td>Nháy chuột vào màu trên bảng màu</td></tr>
+  <tr><td>Chọn màu vẽ (Stroke Color)</td><td>Giữ phím Shift và nháy chuột vào màu trên bảng màu</td></tr>
+  <tr><td>Lưu tệp</td><td>File/Save hoặc Ctrl + S (tệp có phần mở rộng svg)</td></tr>
+</table></div>
+<div class="ghi-nho"><ul>
+  <li>Mỗi hình vẽ bao gồm các đối tượng đồ hoạ. Các đối tượng này sẽ xuất hiện theo thứ tự lớp, các đối tượng vẽ trước sẽ ở lớp dưới, đối tượng vẽ sau sẽ ở lớp trên. Ta có thể thay đổi thứ tự lớp của đối tượng.</li>
+</ul></div>
+<div class="chu-y"><ul>
+  <li>Muốn đổi màu <b>đường viền</b> nhưng quên giữ Shift: nháy thẳng vào bảng màu chỉ đổi <b>màu tô</b> bên trong.</li>
+  <li>Vẽ nền (hình chữ nhật) sau cùng nên nền che mất các hình vẽ trước: cần đưa hình nền xuống lớp dưới.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Theo em, thanh công cụ nào được sử dụng nhiều nhất trong Inkscape?<br>A. Bảng màu. &nbsp; B. Thanh thiết lập chế độ kết dính. &nbsp; C. Thanh điều khiển thuộc tính. &nbsp; D. Hộp công cụ.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p><b>D. Hộp công cụ.</b> Hộp công cụ chứa các công cụ để khởi tạo, vẽ, điều chỉnh các đối tượng đồ hoạ – đây là các công cụ làm việc chính, cơ bản của phần mềm.</p></details>
+
+<h2>4. Thực hành</h2>
+<p>Mở phần mềm Inkscape trên máy tính ở trường hoặc ở nhà rồi làm lần lượt từng bước dưới đây.</p>
+<h3>Nhiệm vụ 1. Vẽ một bông hoa</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Chọn công cụ <b>hình tròn, hình elip</b> trên hộp công cụ, vẽ hình tròn và hình elip là nhuỵ hoa và cánh hoa, chọn màu bông hoa ở bảng màu (hình a).</p>
+<p><b>Bước 2:</b> Chọn hình elip rồi nháy nút phải chuột, chọn <b>Duplicate</b> để có các bản sao của cánh hoa (hình b).</p>
+<p><b>Bước 3:</b> Quay cánh hoa và di chuyển đến vị trí phù hợp.</p>
+<ul>
+  <li>Chọn công cụ <b>Select</b> (mũi tên) trên hộp công cụ. Nháy chuột lên một cánh hoa: <b>nháy lần một</b> để hiển thị chế độ <b>phóng to thu nhỏ</b> (hình c, các mũi tên thẳng), <b>nháy lần hai</b> để hiển thị chế độ <b>quay</b> (hình d, các mũi tên cong ở góc).</li>
+  <li>Nháy chuột vào các mũi tên, kéo thả chuột để điều chỉnh cánh hoa quay hướng phù hợp (hình e).</li>
+  <li>Nháy chuột vào cánh hoa và kéo thả đến vị trí phù hợp. Làm tương tự với các cánh còn lại để được bông hoa (hình g).</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin10-h12-5.svg" width="520" height="210" alt="Sáu bước vẽ bông hoa màu vàng. a) Một hình tròn và một hình elip đứng. b) Hình tròn và bốn hình elip đã nhân bản. c) Một hình elip được chọn, quanh nó có khung nét đứt và tám mũi tên thẳng hai đầu ở góc và cạnh, là chế độ phóng to thu nhỏ. d) Hình elip được chọn lần hai, có mũi tên cong ở bốn góc và mũi tên ở các cạnh, dấu cộng ở tâm, là chế độ quay. e) Một cánh hoa đang được xoay nghiêng cạnh hình tròn. g) Bông hoa hoàn chỉnh: hình tròn ở giữa, mười hai cánh elip xếp toả tròn."><figcaption>Hình 12.5. Vẽ bông hoa từ hình tròn và những hình elip (SGK đánh nhãn a, b, c, d, e, g – không có f)</figcaption></figure>
+
+<h3>Nhiệm vụ 2. Vẽ Quốc kì Việt Nam</h3>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Vẽ ngôi sao 5 cánh.</p>
+<ul>
+  <li>Chọn công cụ <b>hình đa giác, hình sao</b> trên hộp công cụ.</li>
+  <li>Trên <b>thanh điều khiển thuộc tính</b>, chọn nút lệnh <b>ngôi sao</b>, đặt giá trị <b>Corners</b> là <b>5</b> và <b>Spoke ratio</b> là <b>0.4</b>.</li>
+  <li>Vẽ hình và tô màu vàng cho ngôi sao (quay cho thẳng nếu cần) (hình a).</li>
+</ul>
+<p><b>Bước 2:</b> Vẽ hình chữ nhật tỉ lệ rộng và dài là <b>2 : 3</b>, tô nền màu đỏ (hình b). Vì hình chữ nhật vẽ sau nên khi di chuyển ngôi sao vào giữa hình chữ nhật thì ngôi sao sẽ bị che khuất.</p>
+<p><b>Bước 3:</b> Đưa hình chữ nhật xuống lớp dưới (hình c). Chọn công cụ <b>Select</b> rồi chọn hình chữ nhật, nháy vào nút <b>đưa xuống lớp dưới</b> trên thanh điều khiển thuộc tính để đưa hình chữ nhật xuống lớp dưới. Sau đó di chuyển ngôi sao vào giữa hình chữ nhật.</p>
+<figure class="hinh"><img src="hinh/tin10-h12-6.svg" width="520" height="170" alt="Ba bước vẽ Quốc kì Việt Nam. a) Ngôi sao vàng năm cánh, ghi Corners 5, Spoke ratio 0.4. b) Hình chữ nhật đỏ nằm ngang, ghi rộng : dài = 2 : 3. c) Lá cờ đỏ có ngôi sao vàng ở giữa, ghi chữ nhật ở lớp dưới."><figcaption>Hình 12.6. Vẽ Quốc kì Việt Nam</figcaption></figure>
+<p>Cuối cùng lưu tệp bằng <b>File/Save</b> (hoặc Ctrl + S); tệp có phần mở rộng <b>svg</b>.</p>
+
+<h2>5. Luyện tập</h2>
+<ol>
+  <li>Sau khi vẽ một hình tròn trong Inkscape, ta thực hiện liên tục các thao tác sau: nháy vào công cụ Select trên hộp công cụ, nháy chuột lên hình tròn, nháy chuột chọn lần lượt <b>ba ô màu khác nhau</b> trên bảng màu (SGK in ba ô màu: cam đỏ, nâu đỏ, cam nhạt), giữ phím <b>Shift</b> và nháy chuột vào ô màu <b>đỏ</b> trên bảng màu. Em hãy xác định xem kết quả hình tròn sẽ có màu sắc như thế nào. (SGK chỉ in các ô màu, không ghi tên màu; tên màu ở đây là gọi gần đúng.)</li>
+  <li>Để chuyển một ngôi sao thành một đa giác, em sẽ tìm công cụ ở thanh công cụ nào?<br>A. Bảng màu. &nbsp; B. Thanh điều khiển thuộc tính. &nbsp; C. Hộp công cụ. &nbsp; D. Hộp thoại lệnh.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Nháy vào màu (không giữ Shift) là chọn <b>màu tô</b>; mỗi lần chọn màu mới sẽ thay màu cũ, nên màu tô cuối cùng là <b>màu thứ ba</b> trong ba màu đã chọn (màu cam nhạt – màu chọn sau cùng). Giữ Shift và nháy màu đỏ là chọn <b>màu vẽ</b> (đường viền). Kết quả: hình tròn <b>được tô bằng màu chọn sau cùng (cam nhạt), đường viền màu đỏ</b>.</p>
+<p>2. <b>B. Thanh điều khiển thuộc tính.</b> Khi chọn công cụ hình đa giác, hình sao, trên thanh điều khiển thuộc tính có nút để chọn vẽ đa giác hay ngôi sao (giống Nhiệm vụ 2, chọn nút ngôi sao ở thanh này).</p></details>
+
+<h2>6. Vận dụng</h2>
+<ol>
+  <li>Hãy vẽ quốc kì các nước: Thái Lan, Lào, Myanmar và Anh.</li>
+  <li>Hãy vẽ các hình sau bằng các hình cơ bản: một chú chó và một chú hươu (SGK in hình hai con vật ghép từ các hình chữ nhật, hình vuông, hình tròn).</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Phân tích lá cờ thành các hình cơ bản (mô tả theo hình trong SGK):</p>
+<ul>
+  <li><b>Thái Lan</b>: 5 sọc ngang đỏ – trắng – xanh lam – trắng – đỏ, sọc xanh lam ở giữa dày gấp đôi. Vẽ các hình chữ nhật xếp chồng.</li>
+  <li><b>Lào</b>: 3 sọc ngang đỏ – xanh lam – đỏ (sọc xanh dày gấp đôi), hình tròn trắng ở giữa. Vẽ hình tròn sau cùng (lớp trên).</li>
+  <li><b>Myanmar</b>: 3 sọc ngang vàng – xanh lá – đỏ, ngôi sao trắng 5 cánh lớn ở giữa. Dùng công cụ hình sao như Nhiệm vụ 2.</li>
+  <li><b>Anh</b>: nền xanh lam, các dải chéo trắng và đỏ, chữ thập trắng và chữ thập đỏ ở giữa. Vẽ hình chữ nhật dài rồi xoay để có dải chéo; chú ý thứ tự lớp: nền dưới cùng, chữ thập đỏ trên cùng.</li>
+</ul>
+<p>2. Chia con vật thành các hình chữ nhật (thân, đầu, chân, tai, sừng), hình tròn (mắt, mũi). Vẽ phần lớn trước, chi tiết nhỏ sau; dùng <b>Duplicate</b> cho các chi tiết giống nhau (chân, tai, mắt); dùng Select để xoay, di chuyển, đổi thứ tự lớp khi bị che.</p></details>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Thiết kế đồ hoạ là gì? Có mấy loại đồ hoạ cơ bản, đó là những loại nào?</li>
+  <li>Hình ảnh trong đồ hoạ điểm ảnh và đồ hoạ vectơ được tạo thành như thế nào? Khi phóng to, hai loại khác nhau ra sao?</li>
+  <li>Kể tên hai phần mềm tạo, chỉnh sửa hình vectơ và hai phần mềm xử lí ảnh bitmap. Phần mềm nào trong số đó miễn phí?</li>
+  <li>Nêu chức năng của hộp công cụ, thanh điều khiển thuộc tính và bảng màu trong Inkscape.</li>
+  <li>Đối tượng vẽ trước và đối tượng vẽ sau, đối tượng nào ở lớp trên?</li>
+  <li>Làm thế nào để chọn màu vẽ (Stroke Color) cho đối tượng?</li>
+  <li>Inkscape lưu sản phẩm dưới dạng tệp có phần mở rộng là gì? Dùng lệnh hay phím tắt nào?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Là quá trình thiết kế các thông điệp truyền thông bằng hình ảnh, kết hợp hình ảnh, kiểu chữ với ý tưởng để truyền tải thông tin đến người xem. Hai loại: đồ hoạ điểm ảnh (bitmap) và đồ hoạ vectơ.</li>
+  <li>Điểm ảnh: tạo từ các điểm ảnh (pixel), mỗi điểm có màu riêng – phóng to bị nhoè, vỡ hình. Vectơ: xác định theo đường nét, tính bằng phương trình toán học – co dãn không bị vỡ hình.</li>
+  <li>Vectơ: Adobe Illustrator, CorelDRAW, Inkscape. Bitmap: Adobe Photoshop, GIMP. Miễn phí: Inkscape, GIMP.</li>
+  <li>Hộp công cụ: chứa các công cụ khởi tạo, vẽ, điều chỉnh đối tượng (công cụ làm việc chính). Thanh điều khiển thuộc tính: chứa thuộc tính của đối tượng đang chọn, thay đổi tuỳ đối tượng. Bảng màu: chứa các màu có sẵn để thiết lập màu tô, màu vẽ.</li>
+  <li>Đối tượng vẽ sau ở lớp trên, có thể che đối tượng vẽ trước (lớp dưới).</li>
+  <li>Chọn đối tượng, nhấn giữ phím Shift rồi nháy vào màu trên bảng màu.</li>
+  <li>Phần mở rộng svg. Lệnh File/Save hoặc Ctrl + S.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai11.html">← Bài 11. Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 12 ›</a>
+  <a href="tin10-bai13.html">Bài 13. Bổ sung các đối tượng đồ hoạ →</a>
+</nav>
+</main>
+</body>
+</html>

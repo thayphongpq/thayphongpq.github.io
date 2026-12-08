@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 14. Làm việc với đối tượng đường và văn bản – Tin học 10 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/10">← Tin học 10</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Ứng dụng tin học</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 10 · BÀI 14</small>Làm việc với đối tượng đường và văn bản</h1>
+<p class="trang-sgk">Theo SGK Tin học 10 – Kết nối tri thức với cuộc sống, trang 75–81. Phần mềm sử dụng: Inkscape (đã làm quen ở Bài 12, Bài 13).</p>
+
+<div class="muc-tieu"><b>Sau bài này em sẽ:</b>
+<ul>
+  <li>Biết các thao tác chỉnh sửa hình.</li>
+  <li>Thực hiện được việc vẽ, chỉnh sửa hình để được đường cong mong muốn.</li>
+  <li>Biết tạo và định dạng văn bản.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Cần ít nhất bao nhiêu điểm để xác định một đường thẳng? Đường parabol? Đường elip?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>(SGK không cho đáp án, dưới đây là gợi ý theo kiến thức Toán.)</p>
+<ul>
+  <li>Đường thẳng: <b>2 điểm</b>.</li>
+  <li>Parabol dạng y = ax² + bx + c: <b>3 điểm</b> không thẳng hàng, có hoành độ khác nhau.</li>
+  <li>Elip có các trục song song với các trục toạ độ: <b>4 điểm</b> (elip ở vị trí bất kì cần 5 điểm).</li>
+</ul>
+<p>Như vậy, chỉ cần một vài điểm là xác định được cả một đường. Inkscape cũng dùng ý tưởng này: mỗi đường cong được xác định bởi một số ít điểm (điểm neo, điểm điều khiển).</p></details></div>
+
+<h2>1. Làm quen với đối tượng dạng đường</h2>
+<div class="hoat-dong"><b>Hoạt động 1. So sánh hai hình chữ nhật.</b> Quan sát hai hình chữ nhật ở Hình 14.1 và tìm ra điểm khác nhau giữa hai hình.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<ul>
+  <li>Hình a) là <b>hình khối</b> chữ nhật (vẽ bằng công cụ vẽ hình chữ nhật): các nút ở góc (ô vuông, hình tròn) chỉ dùng để thay đổi kích thước và độ cong (bo tròn) các góc; hình luôn vẫn là hình chữ nhật.</li>
+  <li>Hình b) là <b>đối tượng dạng đường</b>: bốn góc là bốn <b>điểm neo</b>; có thể kéo từng điểm, uốn từng cạnh độc lập để tạo ra hình dạng khác.</li>
+</ul></details></div>
+<figure class="hinh"><img src="hinh/tin10-h14-1.svg" width="520" height="210" alt="Hai hình vuông viền nét đứt xanh, giữa có dấu nhân. Hình a: góc trên trái có ô vuông rỗng nhỏ, góc trên phải có hình tròn rỗng nhỏ, góc dưới phải có ô vuông rỗng nhỏ. Hình b: bốn góc đều có ô vuông đặc màu xám đậm."><figcaption>Hình 14.1. Hai hình chữ nhật</figcaption></figure>
+
+<p><b>Hình khối</b> là đối tượng được định nghĩa sẵn trong Inkscape và xác định bởi các tính chất toán học chặt chẽ. <b>Đối tượng tự do dạng đường</b> do người dùng tạo ra, là tổ hợp của một hay nhiều đoạn cong hoặc thẳng nối lại với nhau.</p>
+<p>Khi điều chỉnh hình khối ta thu được hình khối mới với <b>đặc trưng không đổi</b>, trong khi đó với các đối tượng tự do dạng đường có thể điều chỉnh <b>các đoạn độc lập với nhau</b> để tạo ra hình dạng khác.</p>
+<p>Ví dụ, đối tượng hình khối chữ nhật (Hình 14.2a) cho phép thay đổi thuộc tính là độ cong tại bốn góc (Hình 14.2b). Trong khi đó Hình 14.2c và Hình 14.2d là các đối tượng tự do có hình dạng ban đầu là hình chữ nhật có thể điều chỉnh thành các hình dạng khác nhau.</p>
+<figure class="hinh"><img src="hinh/tin10-h14-2.svg" width="520" height="180" alt="Bốn hình: a) hình khối chữ nhật có các nút điều khiển; b) hình chữ nhật bo tròn đều bốn góc; c) hình chữ nhật có góc trên bên phải bị uốn cong phồng ra; d) hình chữ nhật có cạnh trên uốn thành vòm cong, bốn góc là bốn điểm neo hình thoi."><figcaption>Hình 14.2. Hình chữ nhật sau khi điều chỉnh</figcaption></figure>
+<div class="bang"><table>
+  <tr><th></th><th>Hình khối</th><th>Đối tượng tự do dạng đường</th></tr>
+  <tr><td>Do đâu mà có</td><td>Định nghĩa sẵn trong Inkscape, xác định bởi tính chất toán học chặt chẽ</td><td>Do người dùng tạo ra, gồm một hay nhiều đoạn cong hoặc thẳng nối với nhau</td></tr>
+  <tr><td>Khi điều chỉnh</td><td>Được hình khối mới, đặc trưng không đổi (ví dụ chữ nhật chỉ đổi kích thước, độ cong góc)</td><td>Điều chỉnh từng đoạn độc lập, tạo được hình dạng bất kì</td></tr>
+</table></div>
+
+<p>Đối tượng đường thường được biểu diễn bởi một chuỗi các đoạn thẳng hoặc đoạn cong nối với nhau. <b>Mỗi đoạn cong biểu diễn bởi bốn điểm</b>: hai <b>điểm đầu mút</b> và hai <b>điểm điều khiển</b>. Mỗi điểm điều khiển kết hợp với một điểm đầu mút tạo ra <b>tiếp tuyến</b> của đường cong tại điểm mút tương ứng (Hình 14.3).</p>
+<figure class="hinh"><img src="hinh/tin10-h14-3.svg" width="520" height="240" alt="Một đoạn cong nối hai điểm mút hình thoi ở dưới trái và dưới phải. Từ mỗi điểm mút có một đoạn thẳng mảnh tới một điểm điều khiển hình tròn rỗng; đoạn thẳng này tiếp xúc với đường cong tại điểm mút. Nhãn: Điểm điều khiển, Điểm mút."><figcaption>Hình 14.3. Một đoạn cong</figcaption></figure>
+<p>(Mở rộng: đoạn cong xác định bởi hai điểm mút và hai điểm điều khiển như trên còn được gọi là <b>đường cong Bézier</b>.)</p>
+
+<h3>Các bước vẽ đối tượng đường</h3>
+<p><b>Bước 1:</b> Chọn công cụ <b>Pen</b> (biểu tượng ngòi bút) trên hộp công cụ.</p>
+<p><b>Bước 2:</b> Chọn kiểu vẽ tạo đường cong (biểu tượng đường gấp khúc màu xanh) trên thanh điều khiển thuộc tính.</p>
+<p><b>Bước 3:</b> Nháy chuột để đặt các điểm neo trên hình vẽ (có thể kết hợp nháy chuột và kéo thả).</p>
+<p><b>Bước 4:</b> Kết thúc đường bằng cách nhấn phím <b>Enter</b> hoặc <b>nháy đúp chuột</b> tại vị trí neo cuối cùng.</p>
+<p>(Mở rộng) Chỉ nháy chuột thì hai điểm neo liên tiếp được nối bằng đoạn thẳng; nháy chuột rồi kéo thả thì đoạn nối sẽ cong theo hướng kéo.</p>
+<div class="ghi-nho"><ul>
+  <li>Đường cong thường được biểu diễn bởi một chuỗi các đoạn cong ghép với nhau.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Để vẽ một hình chữ nhật tròn góc em nên dùng công cụ nào? Giải thích tại sao.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Nên dùng <b>công cụ vẽ hình chữ nhật</b> (hình khối) rồi điều chỉnh <b>độ cong tại bốn góc</b> (kéo nút hình tròn ở góc). Vì hình khối được xác định bởi tính chất toán học chặt chẽ: bốn góc được bo tròn đều nhau, các cạnh luôn thẳng, làm nhanh và chính xác. Nếu dùng công cụ Pen thì rất khó vẽ được bốn góc tròn đều nhau.</p></details>
+
+<h2>2. Sử dụng công cụ tinh chỉnh đường</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Nhận dạng điểm neo.</b> Quan sát hình trái tim, xác định xem các điểm được đánh dấu nằm trên Hình 14.4 có những đặc điểm gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<ul>
+  <li>Điểm ở <b>chỗ lõm phía trên</b> và ở <b>mũi nhọn phía dưới</b> có dạng <b>hình thoi</b>: tại đó đường đổi hướng đột ngột, tạo thành góc – đây là <b>điểm neo góc</b>.</li>
+  <li>Điểm ở <b>hai bên sườn</b> có dạng <b>hình vuông</b>: đường đi qua mượt, hai đường chỉ hướng nằm trên cùng một đường thẳng – đây là <b>điểm neo trơn</b>.</li>
+</ul></details></div>
+<figure class="hinh"><img src="hinh/tin10-h14-4.svg" width="520" height="250" alt="Hình trái tim trong khung nét đứt. Điểm neo hình thoi ở chỗ lõm phía trên và ở mũi nhọn phía dưới. Điểm neo hình vuông ở hai bên sườn, mỗi điểm có hai đường chỉ hướng thẳng hàng theo phương thẳng đứng, đầu mỗi đường là điểm chỉ hướng hình tròn nhỏ."><figcaption>Hình 14.4. Điểm neo góc và điểm neo trơn</figcaption></figure>
+
+<p>Khi nối các đoạn thẳng hoặc đoạn cong với nhau ta thu được đường cong phức tạp hơn.</p>
+<p>Các điểm nối giữa các đoạn có thể là điểm <b>neo trơn</b> (smooth nodes – thể hiện bởi <b>hình vuông hay hình tròn</b>) hoặc điểm <b>neo góc</b> (corner nodes – thể hiện bởi một <b>hình thoi</b>) (Hình 14.4).</p>
+<p>Khi xác định điểm neo trên bản vẽ, các đoạn ở giữa sẽ được <b>tự động tạo ra</b> để nối các điểm neo đã có. Hình vẽ ban đầu có thể chưa đúng với ý tưởng hoàn chỉnh, điều này sẽ được chỉnh sửa bằng <b>công cụ tinh chỉnh điểm</b> (biểu tượng mũi tên trỏ vào nút, trên hộp công cụ).</p>
+<p>Độ cong tại mỗi điểm neo phụ thuộc vào <b>điểm chỉ hướng</b> và <b>đường chỉ hướng</b> tại điểm đó (Hình 14.5). Độ cong tại một điểm neo thay đổi bằng cách <b>kéo thả điểm chỉ hướng</b>.</p>
+<figure class="hinh"><img src="hinh/tin10-h14-5.svg" width="520" height="240" alt="Đường hình hai bướu. Trên đỉnh mỗi bướu là một điểm neo trơn hình vuông có hai đường chỉ hướng nằm ngang, đầu mỗi đường là điểm chỉ hướng hình tròn. Chỗ hai bướu gặp nhau phía dưới là điểm neo góc hình thoi; hai đầu đường cũng là hình thoi. Có nhãn: Điểm neo trơn, Điểm chỉ hướng, Đường chỉ hướng, Điểm neo góc."><figcaption>Hình 14.5. Điểm và đường</figcaption></figure>
+<p><b>Điểm neo trơn có hai đường chỉ hướng luôn cùng phương với nhau.</b></p>
+<div class="bang"><table>
+  <tr><th>Loại điểm neo</th><th>Hình dạng khi hiển thị</th><th>Đặc điểm</th></tr>
+  <tr><td>Neo trơn (smooth nodes)</td><td>Hình vuông hay hình tròn</td><td>Đường đi qua mượt; hai đường chỉ hướng luôn cùng phương</td></tr>
+  <tr><td>Neo góc (corner nodes)</td><td>Hình thoi</td><td>Đường tạo thành góc tại điểm đó</td></tr>
+</table></div>
+
+<h3>Các bước thực hiện việc chỉnh sửa điểm neo</h3>
+<p><b>Bước 1:</b> Chọn công cụ tinh chỉnh điểm trên hộp công cụ.</p>
+<p><b>Bước 2:</b> Nháy chuột vào hình muốn chỉnh sửa.</p>
+<p><b>Bước 3:</b> Nháy vào điểm neo cần sửa, chọn điểm neo hoặc điểm chỉ hướng rồi kéo thả chuột sang vị trí mới.</p>
+<p>Nếu muốn loại bỏ, thêm mới hay chuyển đổi loại điểm neo,... ta chọn vào biểu tượng tương ứng trên <b>thanh điều khiển thuộc tính</b> (Hình 14.6).</p>
+<figure class="hinh"><img src="hinh/tin10-h14-6.svg" width="520" height="200" alt="Dải nút trên thanh điều khiển thuộc tính, từ trái sang: Thêm điểm, mũi tên xổ xuống, Bỏ điểm; Gộp điểm, Tách điểm; Thêm liên kết, Bỏ liên kết; khung đỏ bao bốn nút Chuyển đổi loại điểm neo (nút đầu hình chữ V là neo góc, ba nút hình chữ U là neo trơn); hai nút đoạn thẳng, đoạn cong; cuối cùng là nút Chuyển một đối tượng hình khối thành đối tượng đường."><figcaption>Hình 14.6. Các biểu tượng trên thanh điều khiển thuộc tính</figcaption></figure>
+<p>Cụ thể:</p>
+<ul>
+  <li>Để <b>chuyển loại điểm neo</b>, ta nháy chuột vào điểm neo muốn chuyển và nháy chuột vào biểu tượng điểm neo tương ứng (biểu tượng hình chữ V là <b>neo góc</b>, còn lại là <b>neo trơn</b>).</li>
+  <li>Muốn <b>thêm</b> một điểm neo vào giữa hai điểm neo, ta nháy chuột vào đoạn đó trên đường cong và chọn biểu tượng <b>thêm điểm</b>.</li>
+  <li>Muốn <b>bỏ</b> một hay nhiều điểm neo, ta chọn các điểm này và chọn biểu tượng <b>bỏ điểm</b>.</li>
+  <li>Muốn <b>gộp</b> hai hay nhiều điểm ta chọn các điểm đó và chọn biểu tượng <b>gộp điểm</b>.</li>
+  <li>Biểu tượng <b>tách điểm</b> sẽ tách điểm được chọn thành hai điểm rời nhau; sau khi thực hiện tách điểm, ta nháy chuột vào vị trí điểm neo và kéo ra chỗ khác sẽ thấy được hai điểm tách rời – không có đường nối liên kết ở giữa.</li>
+  <li>Giữa hai điểm neo không liên kết và vẫn còn dư liên kết (mỗi điểm mới liên kết với không quá một điểm khác) ta có thể thêm đường nối bằng cách chọn biểu tượng <b>thêm liên kết</b>.</li>
+  <li>Với hai điểm neo đã có sẵn liên kết, đoạn liên kết này có thể bỏ đi bằng cách chọn biểu tượng <b>bỏ liên kết</b>.</li>
+</ul>
+<div class="bang"><table>
+  <tr><th>Muốn</th><th>Chọn gì trước</th><th>Bấm biểu tượng</th></tr>
+  <tr><td>Thêm một điểm neo</td><td>Nháy vào đoạn giữa hai điểm neo</td><td>Thêm điểm</td></tr>
+  <tr><td>Bỏ điểm neo</td><td>Một hay nhiều điểm neo</td><td>Bỏ điểm</td></tr>
+  <tr><td>Nhập nhiều điểm thành một</td><td>Hai hay nhiều điểm neo</td><td>Gộp điểm</td></tr>
+  <tr><td>Tách một điểm thành hai điểm rời</td><td>Một điểm neo</td><td>Tách điểm</td></tr>
+  <tr><td>Nối hai điểm chưa liên kết</td><td>Hai điểm còn dư liên kết</td><td>Thêm liên kết</td></tr>
+  <tr><td>Bỏ đoạn nối giữa hai điểm</td><td>Hai điểm đang liên kết</td><td>Bỏ liên kết</td></tr>
+  <tr><td>Đổi neo góc ↔ neo trơn</td><td>Điểm neo cần đổi</td><td>Biểu tượng loại điểm neo tương ứng</td></tr>
+</table></div>
+<div class="ghi-nho"><ul>
+  <li>Ta có thể tinh chỉnh đối tượng đường dựa vào điểm neo và các điểm, đường chỉ hướng.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Hình 14.7 có mấy đoạn cong? Xác định điểm neo trơn và neo góc của hình.</p>
+<figure class="hinh"><img src="hinh/tin10-h14-7.svg" width="520" height="190" alt="Đường lượn sóng đi lên rồi xuống rồi lên. Có ba điểm neo: đầu trái hình thoi, điểm giữa hình vuông có hai đường chỉ hướng thẳng hàng, đầu phải hình thoi. Các điểm chỉ hướng là vòng tròn nhỏ."><figcaption>Hình 14.7</figcaption></figure>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Hình có <b>2 đoạn cong</b> (3 điểm neo: hai đầu và một điểm ở giữa). <b>Điểm neo trơn</b>: điểm ở giữa (hình vuông, hai đường chỉ hướng thẳng hàng). <b>Điểm neo góc</b>: hai điểm ở hai đầu (hình thoi).</p></details>
+
+<h2>3. Đối tượng văn bản</h2>
+<div class="hoat-dong"><b>Hoạt động 3. Tìm hiểu đối tượng văn bản.</b> Trong các cách trình bày văn bản sau, em thấy cách nào đẹp hơn? Các phần mềm em đã học có thể thiết kế văn bản như vậy không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Cách b) đẹp và sinh động hơn: dòng chữ uốn theo đường tròn bao quanh logo. Phần mềm soạn thảo, trình chiếu đã học chỉ uốn chữ được theo một số kiểu có sẵn (ví dụ chữ nghệ thuật), còn Inkscape cho phép đặt chữ theo một đường có hình dạng tuỳ ý và tuỳ chỉnh từng kí tự.</p></details></div>
+<figure class="hinh"><img src="hinh/tin10-h14-8.svg" width="520" height="270" alt="Hai cách trình bày khẩu hiệu TIẾT KIỆM ĐIỆN, NƯỚC LÀ GÓP PHẦN BẢO VỆ MÔI TRƯỜNG cùng logo hình tròn xanh có hai chiếc lá. a) chữ nằm ngang phía trên logo. b) chữ màu nâu uốn thành vòng tròn bao quanh logo."><figcaption>Hình 14.8. Trình bày văn bản trên hình</figcaption></figure>
+
+<p>Inkscape có thể tạo các đối tượng văn bản như tiêu đề và chú thích,... một cách đơn giản. Đồng thời có thể điều chỉnh các đối tượng này để cho sinh động và phù hợp với nội dung.</p>
+<p>Để bổ sung đối tượng văn bản, ta chọn <b>biểu tượng chữ A</b> (công cụ văn bản) trên hộp công cụ. Inkscape cung cấp các tính năng chuẩn để điều chỉnh một đoạn văn bản như thay đổi <b>phông chữ, kiểu chữ, màu chữ, kích thước, khoảng cách giữa các dòng</b> và <b>căn chỉnh lề</b> đoạn văn bản.</p>
+<ul>
+  <li>Văn bản có thể nằm <b>ngang</b> hoặc <b>dọc</b>.</li>
+  <li><b>Mỗi kí tự</b> trong văn bản có thể được chọn và tuỳ chỉnh riêng lẻ.</li>
+  <li>Văn bản có thể được đặt trong một <b>khuôn dạng</b> hoặc <b>uốn lượn theo một đường</b> có sẵn hay theo một đường có hình dạng tuỳ ý.</li>
+</ul>
+<p>Ta có thể tuỳ chỉnh <i>từng phần</i> trong một đối tượng văn bản bằng cách chọn đối tượng văn bản và <b>bôi đen</b> phần văn bản muốn căn chỉnh, sau đó điều chỉnh tham số trên thanh điều khiển thuộc tính hoặc lệnh trong bảng chọn <b>Text</b>.</p>
+<p><b>Bốn ô đầu tiên</b> trên thanh điều khiển thuộc tính (Hình 14.9) cho phép ta thay đổi phông chữ, kiểu chữ (bình thường/ in nghiêng/ in đậm/ in đậm và nghiêng), cỡ chữ và khoảng cách giữa các dòng,...</p>
+<figure class="hinh"><img src="hinh/tin10-h14-9.svg" width="520" height="120" alt="Thanh điều khiển thuộc tính khi dùng công cụ văn bản gồm các ô: sans-serif (phông chữ), Normal (kiểu chữ), 32 (cỡ chữ), pt (đơn vị), 2.50 với nút trừ cộng và ô lines (khoảng cách giữa các dòng)."><figcaption>Hình 14.9. Điều chỉnh phông chữ, cỡ chữ, kiểu chữ, khoảng cách dòng</figcaption></figure>
+<p><b>Năm ô phía sau</b> điều chỉnh các thông tin như trên Hình 14.10.</p>
+<figure class="hinh"><img src="hinh/tin10-h14-10.svg" width="520" height="190" alt="Năm ô số 0.00, mỗi ô có nút trừ cộng. Lần lượt: khoảng cách giữa các kí tự; khoảng cách giữa các từ; dịch chuyển cụm kí tự theo phương ngang; dịch chuyển cụm từ theo phương thẳng đứng; xoay các kí tự được chọn."><figcaption>Hình 14.10. Điều chỉnh thuộc tính từng cụm kí tự</figcaption></figure>
+<p>Ví dụ: Với đoạn văn bản “TIẾT KIỆM <b>ĐIỆN, NƯỚC</b> LÀ GÓP PHẦN BẢO VỆ MÔI TRƯỜNG”, trong đó <b>ĐIỆN, NƯỚC</b> là cụm kí tự được bôi đen, kết quả thu được khi ta thay đổi giá trị tham số như sau:</p>
+<div class="bang"><table>
+  <tr><th>Ý nghĩa</th><th>Lệnh (ô trên thanh điều khiển thuộc tính)</th><th>Kết quả</th></tr>
+  <tr><td>Thay đổi khoảng cách giữa các kí tự</td><td>Ô thứ 1 trong năm ô, đặt 20.00</td><td>Các chữ cái trong “ĐIỆN, NƯỚC” giãn xa nhau ra</td></tr>
+  <tr><td>Thay đổi khoảng cách giữa các từ</td><td>Ô thứ 2, đặt 20.00</td><td>Khoảng trống giữa “ĐIỆN,” và “NƯỚC” rộng ra</td></tr>
+  <tr><td>Dịch cụm kí tự theo chiều ngang</td><td>Ô thứ 3, đặt 20.00</td><td>Cụm “ĐIỆN, NƯỚC” dịch sang phải, đè lên phần chữ phía sau</td></tr>
+  <tr><td>Dịch cụm kí tự theo chiều thẳng đứng</td><td>Ô thứ 4, đặt 20.00</td><td>Cụm “ĐIỆN, NƯỚC” dịch xuống dưới dòng chữ, để lại chỗ trống</td></tr>
+  <tr><td>Quay cụm kí tự được chọn một góc (20 độ)</td><td>Ô thứ 5, đặt 20.00</td><td>Từng kí tự trong cụm bị xoay nghiêng đi</td></tr>
+</table></div>
+<p>Các lệnh trong bảng chọn <b>Text</b>:</p>
+<ul>
+  <li>Muốn <b>bỏ các tuỳ chỉnh</b> đã đặt, ta chọn đối tượng văn bản rồi chọn lệnh <b>Text/ Remove Manual Kerns</b>.</li>
+  <li>Muốn <b>đặt văn bản theo đường</b> đã có, ta chọn đối tượng văn bản và đối tượng đường, sau đó chọn lệnh <b>Text/ Put on Path</b>.</li>
+  <li>Muốn <b>bỏ đặt văn bản theo đường</b>, ta chọn đối tượng và chọn lệnh <b>Text/ Remove from Path</b>.</li>
+</ul>
+<div class="chu-y"><ul>
+  <li>Chỉ chọn dòng chữ rồi chọn <b>Text/ Put on Path</b>: chữ không uốn theo đường. Phải chọn <b>cả hai đối tượng</b> – dòng chữ và đường – rồi mới chọn lệnh.</li>
+</ul></div>
+<div class="ghi-nho"><ul>
+  <li>Trong Inkscape, văn bản được bổ sung có thể tuỳ chỉnh theo từng kí tự và có thể đặt đoạn văn bản theo đường hoặc vào một khuôn dạng.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Hãy cho biết phát biểu nào sau đây là <b>sai</b> khi làm việc với đoạn văn bản trong Inkscape.<br>
+A. Trong một đoạn văn có nhiều chữ ta có thể tô mỗi chữ bằng một màu khác nhau.<br>
+B. Nếu đặt đoạn văn uốn lượn theo một đường, ta không thể thay đổi định dạng đó.<br>
+C. Trong một đoạn văn có nhiều chữ, ta có thể tuỳ chỉnh để mỗi chữ độ cao thấp khác nhau.<br>
+D. Ta có thể đặt đoạn văn bản theo một khuôn dạng nhất định.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p><b>B.</b> Văn bản đã đặt theo đường vẫn thay đổi được: có thể bỏ đặt theo đường bằng lệnh <b>Text/ Remove from Path</b>. Các phát biểu A, C, D đều đúng vì mỗi kí tự có thể được chọn và tuỳ chỉnh riêng (màu, dịch lên xuống) và văn bản có thể đặt vào một khuôn dạng.</p></details>
+
+<h2>4. Thực hành</h2>
+<p>Mở phần mềm Inkscape (như ở Bài 12). Ở mỗi nhiệm vụ, làm lần lượt từng bước và so sánh kết quả với hình minh hoạ của bước đó trước khi làm bước tiếp theo.</p>
+
+<h3>Nhiệm vụ 1. Vẽ chiếc lá và tô màu cho chiếc lá (Hình 14.11)</h3>
+<figure class="hinh"><img src="hinh/tin10-h14-11.svg" width="520" height="230" alt="Chiếc lá hình giọt nước màu xanh lá đậm, nhọn ở trên, tròn ở dưới, có cuống mảnh màu vàng nâu chạy dọc giữa lá và cong ra ở phía dưới."><figcaption>Hình 14.11. Chiếc lá</figcaption></figure>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Vẽ hình chữ nhật (dùng công cụ vẽ hình chữ nhật như Bài 12), ta được hình chữ nhật với các điểm neo như Hình 14.12a.</p>
+<p><b>Bước 2:</b> Chọn hình chữ nhật và chọn lệnh <b>Path/ Object to Path</b> để đưa hình chữ nhật thành bốn cạnh với các điểm neo rời nhau (Hình 14.12b).</p>
+<p><b>Bước 3:</b> Chọn công cụ tinh chỉnh điểm. Chọn <b>hai điểm neo cạnh trên</b> của hình chữ nhật để nhập thành một điểm bằng cách chọn biểu tượng <b>gộp điểm</b> trên thanh điều khiển thuộc tính. Ta được hình tam giác (Hình 14.12c).</p>
+<p><b>Bước 4:</b> Chọn <b>hai điểm neo ở cạnh dưới</b> của hình tam giác để chuyển thành <b>điểm neo trơn</b> bằng cách chọn nút lệnh neo trơn (biểu tượng hình chữ U) (Hình 14.12d).</p>
+<p><b>Bước 5:</b> Thêm <b>cuống lá</b> bằng công cụ <b>Pen</b> trên hộp công cụ (Hình 14.12e).</p>
+<figure class="hinh"><img src="hinh/tin10-h14-12.svg" width="520" height="210" alt="Năm hình: a) hình chữ nhật đứng có nút điều khiển của hình khối; b) hình chữ nhật có bốn điểm neo hình thoi ở bốn góc; c) tam giác cân sau khi gộp hai điểm trên thành một điểm ở đỉnh; d) hình giọt nước, hai điểm dưới thành điểm neo trơn hình vuông có đường chỉ hướng; e) chiếc lá có thêm đường cuống chạy dọc giữa, thò ra phía dưới."><figcaption>Hình 14.12. Vẽ chiếc lá</figcaption></figure>
+<p><b>Bước 6:</b> Tô màu cho lá như Hình 14.11 (tô màu, màu nét như đã học ở Bài 12, 13).</p>
+<p>Gợi ý thêm: muốn lá thon hay bầu hơn, dùng công cụ tinh chỉnh điểm kéo các <b>điểm chỉ hướng</b> của hai điểm neo trơn ở đáy.</p>
+
+<h3>Nhiệm vụ 2. Viết chữ theo khuôn dạng của hình (Hình 14.13)</h3>
+<figure class="hinh"><img src="hinh/tin10-h14-13.svg" width="520" height="210" alt="Dây cờ đuôi nheo gồm năm lá cờ tam giác chĩa xuống màu vàng, xanh lá, cam, xanh lá, đỏ treo trên một sợi dây võng xuống ở giữa. Phía trên là dòng chữ màu cam CHÚC MỪNG NĂM MỚI! uốn võng theo dây."><figcaption>Hình 14.13. Viết chữ theo hình</figcaption></figure>
+<p><b>Hướng dẫn.</b></p>
+<p><b>Bước 1:</b> Chọn công cụ <b>Pen</b>, chọn kiểu vẽ đường cong trên thanh điều khiển thuộc tính (như ở mục 1).</p>
+<p><b>Bước 2:</b> Nháy chuột vào các điểm để xác định điểm neo thứ nhất và thứ hai, cuối cùng <b>nháy đúp chuột</b> tại điểm neo thứ ba, ta nhận được hình tương tự Hình 14.14a.</p>
+<p><b>Bước 3:</b> Chọn công cụ tinh chỉnh điểm trên hộp công cụ, ta xác định được các điểm neo (Hình 14.14b). Chọn điểm neo thứ hai, rồi chọn biểu tượng neo trơn để chuyển điểm neo góc thành neo trơn (Hình 14.14c).</p>
+<p><b>Bước 4:</b> Nháy vào biểu tượng chữ <b>A</b> trong hộp công cụ và gõ dòng chữ “Chúc mừng năm mới!” (Hình 14.14d).</p>
+<p><b>Bước 5:</b> Chọn <b>hai đối tượng</b> đường cong và dòng chữ. Chọn lệnh <b>Text/ Put on Path</b> để đặt dòng chữ uốn theo đường cong (Hình 14.14e). Tô màu cho chữ và chọn nét đường cong <b>không màu</b> (Hình 14.14f).</p>
+<figure class="hinh"><img src="hinh/tin10-h14-14.svg" width="520" height="320" alt="Sáu bước: a) đường gấp khúc hình chữ V rộng qua ba điểm: điểm thứ nhất bên trái, điểm thứ hai ở giữa phía dưới, điểm thứ ba bên phải; b) các điểm neo hình thoi, điểm giữa đang được chọn; c) điểm giữa thành neo trơn hình vuông, đường thành cong võng mượt; d) đường cong và dòng chữ CHÚC MỪNG NĂM MỚI! nằm ngang riêng; e) dòng chữ uốn theo đường cong; f) chữ màu cam uốn cong, đường cong không còn thấy."><figcaption>Hình 14.14. Các bước vẽ đường cong và tạo chữ theo đường cong</figcaption></figure>
+<p><b>Bước 6:</b> Vẽ hình tam giác tương tự nhiệm vụ 1 (Bước 1 đến Bước 3). Sao chép, xoay, tô màu và di chuyển đến vị trí phù hợp (Hình 14.13).</p>
+
+<h2>5. Luyện tập</h2>
+<ol>
+  <li>Hãy vẽ hình con chuột (Hình 14.15).</li>
+  <li>Hãy vẽ chiếc lá và tô màu (Hình 14.16).</li>
+  <li>Em hãy mở lại hình miếng dưa hấu đã vẽ ở bài trước và thêm chi tiết để được hình như Hình 14.17.</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin10-h14-15.svg" width="520" height="260" alt="Con chuột nhìn từ trên xuống, vẽ bằng nét xám đen: thân hình giọt nước mũi nhọn chĩa xuống, hai tai tròn ở trên, đuôi uốn lượn từ đỉnh đầu đi lên, hai mắt chấm đen gần mũi, ria hai bên."><figcaption>Hình 14.15</figcaption></figure>
+<figure class="hinh"><img src="hinh/tin10-h14-16.svg" width="520" height="260" alt="Chiếc lá bốn thuỳ màu xanh, mỗi thuỳ hình trái tim có mũi nhọn quay vào tâm, có cuống cong dài màu xanh đậm ở phía dưới."><figcaption>Hình 14.16</figcaption></figure>
+<figure class="hinh"><img src="hinh/tin10-h14-17.svg" width="520" height="280" alt="Miếng dưa hấu hình nửa tròn: vỏ xanh, cùi xanh nhạt, ruột đỏ có hạt đen; góc trên bên phải bị cắn mất một miếng tròn. Phía trên là dòng chữ Mùa hè đã đến! mỗi chữ một màu xanh, cam, vàng; một vài kí tự bị dịch xuống thấp hơn."><figcaption>Hình 14.17. Vẽ dưa hấu</figcaption></figure>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. <b>Con chuột</b>: thân vẽ giống chiếc lá ở Nhiệm vụ 1 nhưng quay ngược (gộp hai điểm neo cạnh <b>dưới</b> thành mũi nhọn, chuyển hai điểm neo trên thành neo trơn); hai tai là hai hình tròn; đuôi dùng công cụ Pen đặt nhiều điểm rồi chuyển thành neo trơn; ria là các đoạn thẳng vẽ bằng Pen; mắt là hình tròn nhỏ tô đen.</p>
+<p>2. <b>Lá bốn thuỳ</b>: vẽ một thuỳ hình trái tim bằng công cụ Pen và công cụ tinh chỉnh điểm (neo góc ở chỗ lõm và mũi nhọn, neo trơn ở hai bên – như Hình 14.4); sao chép thêm ba thuỳ, xoay mỗi thuỳ một góc 90° và ghép mũi nhọn vào tâm; cuống lá vẽ bằng Pen; tô màu xanh.</p>
+<p>3. <b>Dưa hấu</b>: vết cắn: thêm điểm neo trên cạnh phía trên bên phải rồi kéo lõm vào, chỉnh điểm chỉ hướng cho tròn. Dòng chữ “Mùa hè đã đến!”: dùng công cụ chữ A, bôi đen từng cụm kí tự để đổi màu và dùng ô <b>dịch chuyển theo phương thẳng đứng</b> để đưa một số kí tự xuống thấp.</p></details>
+
+<h2>6. Vận dụng</h2>
+<p>Em hãy sưu tầm các mẫu logo đơn giản và vẽ lại mẫu.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Chọn logo gồm các hình đơn giản, đường cong và chữ (ví dụ logo câu lạc bộ, logo khẩu hiệu như Hình 14.8b). Phân tích logo thành: hình khối (tròn, chữ nhật, đa giác...), đường tự do (vẽ bằng Pen rồi tinh chỉnh điểm), chữ (công cụ chữ A; chữ uốn tròn thì vẽ một hình tròn, chuyển thành đường bằng <b>Path/ Object to Path</b>, rồi dùng <b>Text/ Put on Path</b>).</p></details>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Hình khối khác đối tượng tự do dạng đường ở điểm nào?</li>
+  <li>Mỗi đoạn cong được biểu diễn bởi mấy điểm? Đó là những điểm nào?</li>
+  <li>Nêu các bước vẽ đối tượng đường bằng công cụ Pen. Có mấy cách kết thúc đường?</li>
+  <li>Điểm neo trơn và điểm neo góc được thể hiện bằng hình gì? Điểm neo trơn có đặc điểm gì về hai đường chỉ hướng?</li>
+  <li>Muốn thay đổi độ cong tại một điểm neo ta làm thế nào?</li>
+  <li>Muốn nhập hai điểm neo thành một điểm thì dùng biểu tượng nào? Muốn tách một điểm thành hai điểm rời thì sao?</li>
+  <li>Lệnh nào chuyển hình chữ nhật (hình khối) thành đối tượng đường?</li>
+  <li>Lệnh nào đặt văn bản theo đường, bỏ đặt văn bản theo đường, bỏ các tuỳ chỉnh kí tự?</li>
+  <li>Năm ô phía sau trên thanh điều khiển thuộc tính của văn bản dùng để làm gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Hình khối được định nghĩa sẵn, xác định bởi tính chất toán học chặt chẽ, khi điều chỉnh vẫn giữ đặc trưng; đối tượng dạng đường do người dùng tạo, gồm các đoạn cong hoặc thẳng nối nhau, điều chỉnh được từng đoạn độc lập.</li>
+  <li>Bốn điểm: hai điểm đầu mút và hai điểm điều khiển.</li>
+  <li>Chọn công cụ Pen → chọn kiểu tạo đường cong trên thanh điều khiển thuộc tính → nháy chuột (có thể kéo thả) để đặt các điểm neo → kết thúc. Hai cách: nhấn phím Enter hoặc nháy đúp chuột tại vị trí neo cuối cùng.</li>
+  <li>Neo trơn: hình vuông hay hình tròn; neo góc: hình thoi. Hai đường chỉ hướng của điểm neo trơn luôn cùng phương với nhau.</li>
+  <li>Dùng công cụ tinh chỉnh điểm, kéo thả điểm chỉ hướng tại điểm neo đó.</li>
+  <li>Chọn các điểm rồi bấm biểu tượng gộp điểm. Tách: chọn điểm rồi bấm biểu tượng tách điểm.</li>
+  <li>Path/ Object to Path.</li>
+  <li>Text/ Put on Path; Text/ Remove from Path; Text/ Remove Manual Kerns.</li>
+  <li>Thay đổi khoảng cách giữa các kí tự, khoảng cách giữa các từ, dịch chuyển cụm kí tự theo phương ngang, theo phương thẳng đứng và xoay các kí tự được chọn.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin10-bai13.html">← Bài 13. Bổ sung các đối tượng đồ hoạ</a>
+  <a class="chinh" href="../#/tin-hoc/10">Làm đề luyện tập Bài 14 ›</a>
+  <a href="tin10-bai15.html">Bài 15. Hoàn thiện hình ảnh đồ hoạ →</a>
+</nav>
+</main>
+</body>
+</html>
