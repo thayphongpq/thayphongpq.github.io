@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 10. Lưu trữ dữ liệu và khai thác thông tin phục vụ quản lí – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 10</small>Lưu trữ dữ liệu và khai thác thông tin phục vụ quản lí</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 49–52. Đây là bài mở đầu Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết được sự cần thiết phải lưu trữ dữ liệu và khai thác thông tin từ dữ liệu lưu trữ cho các bài toán quản lí.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Các công việc quản lí trong thực tế rất đa dạng: quản lí nhân viên, tài chính, thiết bị,... tại các cơ quan, tổ chức; quản lí chỗ ngồi trên các chuyến bay, tàu xe tại các phòng bán vé; quản lí hồ sơ bệnh án tại bệnh viện; quản lí học sinh và kết quả học tập trong các trường.<br>
+Để quản lí kết quả học tập, như em biết, phải quản lí điểm của từng môn học bao gồm điểm đánh giá (ĐĐG) thường xuyên, ĐĐG giữa kì, ĐĐG cuối kì,... Theo em, hoạt động này có cần lưu trữ dữ liệu không? Nếu có, đó là những dữ liệu gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Có. Điểm được ghi nhiều lần trong năm học và được dùng lại để tính điểm trung bình, xếp loại, lập bảng điểm chung của lớp... nên phải lưu trữ. Cần lưu: danh sách học sinh từng lớp (số thứ tự, họ và tên,...); với mỗi môn học: các ĐĐG thường xuyên, ĐĐG giữa kì, ĐĐG cuối kì của từng học sinh.</p></details></div>
+
+<h2>1. Cập nhật dữ liệu</h2>
+<div class="hoat-dong"><b>Hoạt động. Thảo luận về ghi chép điểm môn học.</b> Giáo viên dạy môn Toán dùng cuốn sổ điểm môn học để ghi lại điểm của từng học sinh lớp 11A (Bảng 10.1). Hãy cùng thảo luận để xác định xem có thể khai thác được những thông tin gì từ sổ điểm môn học này. Ngoài việc ghi điểm vào sổ điểm, có thể có những công việc nào khác?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Thông tin khai thác được: điểm của từng học sinh; ai có điểm cuối kì cao nhất, thấp nhất; danh sách học sinh xếp theo điểm học kì từ cao xuống thấp; danh sách học sinh có điểm học kì từ 7 trở lên, từ 8 trở lên; số lượng và tỉ lệ học sinh xếp loại Tốt, Khá, Đạt, Chưa đạt;...</p>
+<p>Công việc khác ngoài ghi điểm: xoá một điểm ghi nhầm hoặc không còn hợp lệ, sửa điểm hay sửa họ tên bị ghi sai, thêm học sinh mới chuyển đến,... (thêm, xoá, sửa dữ liệu).</p></details></div>
+
+<p>Việc ghi điểm vào sổ điểm được thực hiện thường xuyên, mỗi khi có ĐĐG thường xuyên, giữa kì hay cuối kì. Việc ghi chép này được gọi là <b>lưu trữ dữ liệu điểm</b>.</p>
+
+<p><b>Bảng 10.1. Bảng điểm môn Toán lớp 11A (học kì I)</b></p>
+<div class="bang"><table>
+  <tr><th rowspan="2">STT</th><th rowspan="2">Họ và tên</th><th colspan="4">ĐĐG thường xuyên</th><th rowspan="2">ĐĐG giữa kì</th><th rowspan="2">ĐĐG cuối kì</th></tr>
+  <tr><th>1</th><th>2</th><th>3</th><th>4</th></tr>
+  <tr><td>1</td><td>Dương Hồng Anh</td><td>8</td><td>7</td><td></td><td>7</td><td>9</td><td>8</td></tr>
+  <tr><td>2</td><td>Lương Việt Anh</td><td></td><td>5</td><td>6</td><td>5</td><td>5</td><td>5</td></tr>
+  <tr><td>3</td><td>Nguyễn Kì Duyên</td><td>7</td><td></td><td>8</td><td>0</td><td>10</td><td>9</td></tr>
+  <tr><td>4</td><td>Bùi Quý Dương</td><td>5</td><td>7</td><td></td><td>7</td><td>6</td><td>6</td></tr>
+  <tr><td>5</td><td>Đỗ Hồng Dương</td><td></td><td>7</td><td>8</td><td>6</td><td>6</td><td>7</td></tr>
+  <tr><td></td><td>...</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+<p class="trang-sgk">SGK để chung một cột “ĐĐG thường xuyên” gồm 4 ô; các số 1–4 ở hàng tiêu đề phụ được thêm cho dễ đọc. Ô trống là chưa có điểm.</p>
+
+<p>Việc ghi chép điểm có thể có sai sót, nhầm lẫn. Vì vậy:</p>
+<ul>
+  <li>Có thể phải <b>xoá</b> một dữ liệu điểm. Chẳng hạn xoá điểm 0 trong điểm đánh giá thường xuyên của Nguyễn Kì Duyên vì nghỉ học có lí do.</li>
+  <li>Có thể phải <b>sửa</b> một dữ liệu nào đó. Chẳng hạn trong danh sách có tên Dương Hồng Anh nhưng thực tế tên chính xác phải là Dương Hoàng Anh.</li>
+</ul>
+
+<p><b>Bảng 10.2. Bảng điểm môn Toán lớp 11A (học kì I) sau khi chỉnh sửa</b></p>
+<div class="bang"><table>
+  <tr><th rowspan="2">STT</th><th rowspan="2">Họ và tên</th><th colspan="4">ĐĐG thường xuyên</th><th rowspan="2">ĐĐG giữa kì</th><th rowspan="2">ĐĐG cuối kì</th></tr>
+  <tr><th>1</th><th>2</th><th>3</th><th>4</th></tr>
+  <tr><td>1</td><td><b>Dương Hoàng Anh</b></td><td>8</td><td>7</td><td></td><td>7</td><td>9</td><td>8</td></tr>
+  <tr><td>2</td><td>Lương Việt Anh</td><td></td><td>5</td><td>6</td><td>5</td><td>5</td><td>5</td></tr>
+  <tr><td>3</td><td>Nguyễn Kì Duyên</td><td>7</td><td></td><td>8</td><td></td><td>10</td><td>9</td></tr>
+  <tr><td>4</td><td>Bùi Quý Dương</td><td>5</td><td>7</td><td></td><td>7</td><td>6</td><td>6</td></tr>
+  <tr><td>5</td><td>Đỗ Hồng Dương</td><td></td><td>7</td><td>8</td><td>6</td><td>6</td><td>7</td></tr>
+  <tr><td></td><td>...</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+<p class="trang-sgk">So với Bảng 10.1: tên ở dòng 1 đã sửa thành Dương Hoàng Anh; điểm 0 của Nguyễn Kì Duyên đã được xoá.</p>
+
+<p>Việc <b>thêm, xoá và chỉnh sửa</b> dữ liệu tương tự như trên là những công việc thường được thực hiện với dữ liệu của tất cả các bài toán quản lí và chúng được gọi chung là <b>cập nhật dữ liệu</b>.</p>
+
+<h2>2. Truy xuất dữ liệu và khai thác thông tin</h2>
+<p>Rõ ràng việc ghi chép điểm các môn học như trên không chỉ nhằm mục đích lưu trữ. Từ dữ liệu lưu trữ này, có thể:</p>
+<ul>
+  <li>Lập được danh sách học sinh với điểm học kì từ cao xuống thấp.</li>
+  <li>Tìm kiếm và lập danh sách học sinh có điểm học kì &gt;= 7, &gt;= 8 (tức là từ 7 trở lên, từ 8 trở lên).</li>
+</ul>
+<p>Việc <b>tìm kiếm, sắp xếp hay lọc ra</b> các dữ liệu theo những tiêu chí nào đó từ dữ liệu đã có thường được gọi là <b>truy xuất dữ liệu</b>.</p>
+<p>Một ví dụ phức tạp hơn về truy xuất dữ liệu là lập bảng điểm cuối học kì I (Bảng điểm lớp 11A) đòi hỏi <b>ghép dữ liệu</b> từ các bảng điểm môn học theo danh sách lớp (Hình 10.1).</p>
+<figure class="hinh"><img src="hinh/tin11-h10-1.svg" width="520" height="513" alt="Trên cùng là Danh sách lớp 11A gồm STT và họ tên: 1 Dương Hoàng Anh, 2 Lương Việt Anh, 3 Nguyễn Kì Duyên. Ở giữa là bảng ĐĐG cuối kì I môn Toán lớp 11A (8, 5, 9) và bảng ĐĐG cuối kì I môn Địa lí lớp 11A (6, 8, 7), giữa hai bảng có dấu ba chấm chỉ các môn khác. Ba mũi tên chỉ xuống Bảng ĐĐG các môn cuối học kì I lớp 11A với các cột Toán, Tin học, Vật lí, Hoá học, Sinh học, Ngữ văn, Lịch sử, Địa lí: Dương Hoàng Anh 8, 10, 10, 9, 10, 6, 8, 6; Lương Việt Anh 5, 6, 6, 7, 6, 7, 8, 8; Nguyễn Kì Duyên 9, 10, 10, 10, 8, 6, 7, 7."><figcaption>Hình 10.1. Ví dụ truy xuất dữ liệu</figcaption></figure>
+<p>Ở Hình 10.1, điểm cuối kì của mỗi học sinh được lấy từ bảng điểm của từng môn (Toán, ..., Địa lí) rồi ghép vào đúng dòng của học sinh đó trong bảng chung, theo thứ tự của danh sách lớp.</p>
+
+<p>Cũng có những công việc khác, chẳng hạn lập bảng phân loại kết quả học tập như Bảng 10.3, đòi hỏi phải <b>phân tích, thống kê, tính toán</b> từ dữ liệu đã có để được thông tin cần thiết. Những công việc kiểu như vậy được gọi là <b>khai thác thông tin</b> từ dữ liệu đã có.</p>
+<p><b>Bảng 10.3. Thống kê kết quả trung bình năm học môn Toán</b></p>
+<div class="bang"><table>
+  <tr><th>STT</th><th>Phân loại</th><th>Số lượng</th><th>Tỉ lệ</th></tr>
+  <tr><td>1</td><td>Tốt</td><td>8</td><td>20%</td></tr>
+  <tr><td>2</td><td>Khá</td><td>16</td><td>40%</td></tr>
+  <tr><td>3</td><td>Đạt</td><td>16</td><td>40%</td></tr>
+  <tr><td>4</td><td>Chưa đạt</td><td>0</td><td>0%</td></tr>
+</table></div>
+<p class="trang-sgk">Tổng số học sinh trong Bảng 10.3 là 8 + 16 + 16 + 0 = 40; tỉ lệ = số lượng : 40 (ví dụ 8 : 40 = 20%).</p>
+<p>Từ bảng điểm của lớp 11A, tương tự như với các môn học, có thể tìm kiếm hoặc thống kê theo các tiêu chí khác nhau, để khai thác thông tin phục vụ đánh giá phân loại, so sánh kết quả các môn học của lớp,...</p>
+<p>Quản lí kết quả học tập của học sinh từ bảng điểm môn học đến bảng điểm chung của lớp chỉ là một ví dụ cho thấy nhu cầu lưu trữ dữ liệu và khai thác thông tin rất đa dạng. Trong thực tế, nhiều lĩnh vực hoạt động khác, khối lượng dữ liệu được lưu trữ và khai thác thường xuyên lớn hơn rất nhiều, chẳng hạn:</p>
+<ul>
+  <li>ở <b>bệnh viện</b> là dữ liệu về các bệnh nhân đến khám chữa bệnh, các loại thuốc, vật tư y tế được mua, sử dụng;</li>
+  <li>ở <b>ngân hàng</b> là dữ liệu về khách hàng, lượng tiền gửi vào rút ra hằng ngày;</li>
+  <li>ở các <b>trung tâm dự báo thời tiết</b> là các dữ liệu về những thay đổi nhiệt độ, độ ẩm, hướng và cường độ gió;...</li>
+</ul>
+<p>Chính vì thế, ngày nay dữ liệu đã trở thành đối tượng nghiên cứu của một lĩnh vực khoa học liên ngành mới nổi đó là <b>Khoa học dữ liệu</b>.</p>
+
+<div class="bang"><table>
+  <tr><th>Công việc</th><th>Gồm những việc gì</th><th>Ví dụ với bảng điểm lớp 11A</th></tr>
+  <tr><td>Cập nhật dữ liệu</td><td>Thêm, xoá, chỉnh sửa dữ liệu</td><td>Ghi điểm mới; xoá điểm 0 của Nguyễn Kì Duyên; sửa tên Dương Hồng Anh thành Dương Hoàng Anh</td></tr>
+  <tr><td>Truy xuất dữ liệu</td><td>Tìm kiếm, sắp xếp, lọc ra dữ liệu theo tiêu chí</td><td>Danh sách điểm học kì từ cao xuống thấp; danh sách học sinh có điểm học kì &gt;= 7; ghép điểm các môn thành bảng điểm chung của lớp</td></tr>
+  <tr><td>Khai thác thông tin</td><td>Phân tích, thống kê, tính toán từ dữ liệu đã có</td><td>Bảng 10.3: số lượng, tỉ lệ học sinh Tốt, Khá, Đạt, Chưa đạt</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng tóm tắt trên do trang web tổng hợp từ nội dung SGK.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Bài toán quản lí là bài toán phổ biến trong thực tế. Cần phải tổ chức lưu trữ dữ liệu để phục vụ các yêu cầu quản lí đa dạng.</li>
+  <li>Dữ liệu lưu trữ có thể được cập nhật thường xuyên, được truy xuất theo nhiều tiêu chí khác nhau để thu được các thông tin hữu ích.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Cập nhật dữ liệu là gì? Tại sao dữ liệu cần được cập nhật thường xuyên?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Cập nhật dữ liệu là các công việc thêm, xoá và chỉnh sửa dữ liệu đã lưu trữ.</p>
+<p>Dữ liệu cần được cập nhật thường xuyên vì: dữ liệu mới luôn phát sinh (mỗi lần có ĐĐG thường xuyên, giữa kì, cuối kì lại có điểm mới cần ghi thêm); việc ghi chép có thể có sai sót, nhầm lẫn cần xoá hoặc sửa (như điểm 0 của bạn nghỉ học có lí do, tên ghi sai). Dữ liệu có đầy đủ, chính xác và mới nhất thì thông tin truy xuất, khai thác từ đó mới đúng, giúp quản lí đúng.</p></details>
+
+<h2>3. Thu thập dữ liệu tự động</h2>
+<p>Hầu hết các hoạt động quản lí truyền thống đều phải <b>nhập dữ liệu thủ công</b>. Trong bối cảnh tự động hoá trên cơ sở máy tính, đặc biệt là sự xuất hiện của các hệ thống <b>kết nối vạn vật (IoT)</b> nói riêng và <b>Cách mạng Công nghiệp 4.0</b> nói chung, rất nhiều hoạt động quản lí đã thực hiện việc <b>thu thập dữ liệu tự động</b>.</p>
+<figure class="hinh"><img src="hinh/tin11-h10-2.svg" width="520" height="260" alt="Một mã vạch gồm các vạch đen dọc dày mỏng khác nhau, dãy số bên dưới là 8 934674 012415. Dòng chú thích: mã vạch dán trên bao bì mang thông tin về mặt hàng; đầu đọc mã vạch đọc mã và gửi cho máy tính để lập đơn hàng."><figcaption>Hình 10.2. Mã vạch</figcaption></figure>
+
+<h3>Ví dụ 1. Thanh toán ở siêu thị</h3>
+<p>Ở các siêu thị lớn, mỗi ngày có hàng nghìn khách mua hàng, nhiều người mua hàng chục mặt hàng trong số hàng trăm mặt hàng có trong siêu thị. Nếu nhập dữ liệu thủ công, phải mất nhiều thời gian cho mỗi đơn hàng. Việc này có thể gây tắc nghẽn tại các quầy thanh toán, làm giảm năng suất bán hàng.</p>
+<p>Để khắc phục tình trạng này, người ta đã tạo các <b>mã vạch</b> mang thông tin về mặt hàng dán trên bao bì (Hình 10.2). Tại các quầy thanh toán, người thu tiền không cần nhập dữ liệu, chỉ cần đưa hàng qua <b>đầu đọc mã vạch</b>. Đầu đọc sẽ đọc mã và gửi cho máy tính để lập đơn hàng. Toàn bộ dữ liệu về hàng hoá cùng doanh thu được lưu trữ tự động.</p>
+<p>Dựa trên các dữ liệu đó, máy tính sẽ giúp lập các <b>báo cáo doanh thu</b>, thống kê, tổng hợp, phân tích để cải thiện hoạt động kinh doanh, <b>báo tồn kho</b> (để đặt thêm hàng khi cần), <b>lượng hàng tồn trên quầy</b> (để bổ sung từ kho) và nhiều thông tin có ích khác để quản lí siêu thị.</p>
+
+<h3>Ví dụ 2. Công tơ điện tử</h3>
+<p>Một ví dụ khác đó là việc lưu trữ chỉ số tiêu thụ điện. Người ta thay các đồng hồ đo điện với hộp số cơ khí trước đây bằng <b>công tơ điện tử</b>. Các công tơ điện tử có thể đều đặn gửi về công ti điện lực không chỉ lượng điện tiêu thụ mà còn cả các giá trị tức thời của điện áp, dòng, tần số và độ lệch pha,...</p>
+<p>Với công tơ điện tử, nhân viên điện lực không cần phải ghi số thủ công hằng tháng rồi nhập vào máy tính, giảm bớt nhiều công sức làm hoá đơn tiền điện. Tuy nhiên <b>lợi ích lớn nhất</b> mà ngành điện có được từ giải pháp này là có thể <b>quản lí kĩ thuật qua phân tích dữ liệu</b> từ các công tơ điện tử liên tục gửi về. Chẳng hạn có thể biết khu vực nào đang mất điện, khu vực nào đang quá tải,... để đưa ra những quyết định phù hợp.</p>
+
+<div class="bang"><table>
+  <tr><th></th><th>Siêu thị</th><th>Ngành điện</th></tr>
+  <tr><td>Thiết bị thu thập tự động</td><td>Mã vạch trên bao bì + đầu đọc mã vạch ở quầy thanh toán</td><td>Công tơ điện tử (thay đồng hồ đo điện với hộp số cơ khí)</td></tr>
+  <tr><td>Dữ liệu thu được</td><td>Dữ liệu về hàng hoá cùng doanh thu</td><td>Lượng điện tiêu thụ; giá trị tức thời của điện áp, dòng, tần số, độ lệch pha,...</td></tr>
+  <tr><td>Giảm bớt công sức</td><td>Người thu tiền không cần nhập dữ liệu, tránh tắc nghẽn ở quầy</td><td>Không phải ghi số thủ công hằng tháng rồi nhập vào máy tính để làm hoá đơn</td></tr>
+  <tr><td>Thông tin khai thác để ra quyết định</td><td>Báo cáo doanh thu, thống kê, phân tích; báo tồn kho; lượng hàng tồn trên quầy</td><td>Biết khu vực nào đang mất điện, khu vực nào đang quá tải,... (lợi ích lớn nhất)</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng so sánh trên do trang web tổng hợp từ hai ví dụ của SGK.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Quản lí là hoạt động rất phổ biến. Mục đích chính của quản lí là xử lí thông tin để đưa ra các quyết định. Vì vậy việc thu thập, lưu trữ dữ liệu có ý nghĩa quan trọng hàng đầu.</li>
+  <li>Việc thu thập dữ liệu tự động mang lại nhiều lợi ích, không chỉ giảm bớt công sức thu thập mà còn cung cấp một khối lượng dữ liệu lớn giúp nâng cao hiệu quả của việc ra các quyết định cần thiết.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Hãy nêu tầm quan trọng của việc thu thập và lưu trữ dữ liệu đối với các bài toán quản lí.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Mục đích chính của quản lí là xử lí thông tin để đưa ra các quyết định. Thông tin đó có được nhờ truy xuất, khai thác từ dữ liệu đã thu thập và lưu trữ, nên việc thu thập, lưu trữ dữ liệu có ý nghĩa quan trọng hàng đầu:</p>
+<ul>
+  <li>Dữ liệu được lưu trữ thì mới cập nhật được (thêm, xoá, sửa) và dùng lại được nhiều lần.</li>
+  <li>Từ dữ liệu lưu trữ có thể truy xuất theo nhiều tiêu chí (tìm kiếm, sắp xếp, lọc, ghép bảng) và khai thác thông tin (thống kê, phân tích) phục vụ quản lí, ví dụ: bảng điểm chung, thống kê xếp loại của lớp; báo cáo doanh thu, báo tồn kho của siêu thị; biết khu vực mất điện, quá tải của ngành điện.</li>
+  <li>Thu thập dữ liệu tự động còn giảm bớt công sức và cung cấp khối lượng dữ liệu lớn, giúp ra quyết định hiệu quả hơn.</li>
+</ul></details>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Quản lí điểm chỉ là một ứng dụng quản lí trong trường học. Hãy tìm thêm các nhu cầu quản lí khác trong nhà trường và chỉ ra hoạt động quản lí đó cần những dữ liệu nào.</li>
+  <li>Người ta thường nói, ở bất cứ nơi nào có một tổ chức là nơi ấy có nhu cầu quản lí. Hãy kể tên một vài bài toán quản lí mà em biết.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Một số nhu cầu quản lí trong nhà trường:</p>
+<ul>
+  <li><b>Quản lí thư viện</b>: dữ liệu về sách (tên sách, tác giả, nhà xuất bản, năm xuất bản, số lượng), về bạn đọc (họ tên, lớp), về việc mượn – trả sách (ai mượn cuốn nào, ngày mượn, ngày trả).</li>
+  <li><b>Quản lí hồ sơ học sinh</b>: họ tên, ngày sinh, giới tính, địa chỉ, lớp, họ tên và số điện thoại của cha mẹ,...</li>
+  <li><b>Quản lí giáo viên, nhân viên</b>: họ tên, ngày sinh, môn dạy, các lớp được phân công, trình độ,...</li>
+  <li><b>Quản lí thiết bị dạy học, phòng học</b>: tên thiết bị, số lượng, tình trạng, phòng đặt thiết bị, lịch mượn thiết bị,...</li>
+  <li><b>Thời khoá biểu, điểm danh</b>: lớp, môn, giáo viên, tiết, phòng; ngày học sinh vắng, có phép hay không phép.</li>
+</ul>
+<p>2. Ví dụ: quản lí bán hàng ở siêu thị, cửa hàng; quản lí khách hàng và tiền gửi, rút ở ngân hàng; quản lí bệnh nhân, thuốc, vật tư y tế ở bệnh viện; quản lí bán vé, chỗ ngồi trên các chuyến bay, tàu xe; quản lí nhân viên, tài chính, thiết bị ở cơ quan; quản lí tiền điện, tiền nước; quản lí khách đặt phòng khách sạn;...</p></details>
+
+<h2>5. Vận dụng</h2>
+<ol>
+  <li>Hãy cho một ví dụ về một bài toán quản lí và nêu những dữ liệu mà hoạt động quản lí đó cần thu thập.</li>
+  <li>Tại các trạm bán xăng, việc thu thập dữ liệu về lượng xăng bán và doanh thu được thực hiện như thế nào?</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p class="trang-sgk">Phần gợi ý này có một số thông tin thêm (mở rộng), không có trong SGK.</p>
+<p>1. Ví dụ quản lí một cửa hàng bán điện thoại: dữ liệu về mặt hàng (tên, hãng, giá, số lượng trong kho), về khách hàng (họ tên, số điện thoại), về đơn hàng (ngày bán, mặt hàng, số lượng, thành tiền), về bảo hành. Từ đó có thể tính doanh thu theo ngày, biết mặt hàng bán chạy, mặt hàng sắp hết để đặt thêm.</p>
+<p>2. Ở các trạm xăng hiện nay, mỗi cột bơm có bộ phận đo lượng xăng bơm ra và hiện số lít, số tiền; dữ liệu mỗi lần bơm (loại xăng, số lít, đơn giá, thành tiền, thời điểm) được ghi tự động, nhiều nơi còn được gửi về máy tính của cửa hàng hoặc công ti để lập hoá đơn, tính doanh thu, theo dõi lượng xăng còn trong bồn chứa – tương tự cách siêu thị dùng đầu đọc mã vạch hay ngành điện dùng công tơ điện tử. Ở nơi chưa tự động, nhân viên phải đọc số trên cột bơm cuối ca và ghi chép, nhập dữ liệu thủ công.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Cập nhật dữ liệu gồm những công việc nào?</li>
+  <li>Trong bảng điểm môn Toán lớp 11A, vì sao điểm 0 của Nguyễn Kì Duyên bị xoá? Tên nào được sửa và sửa thành gì?</li>
+  <li>Truy xuất dữ liệu là gì? Cho hai ví dụ với bảng điểm.</li>
+  <li>Lập bảng điểm cuối học kì I của lớp 11A cần làm gì với các bảng điểm môn học?</li>
+  <li>Khai thác thông tin khác truy xuất dữ liệu ở chỗ nào? Cho ví dụ.</li>
+  <li>Kể ba lĩnh vực có khối lượng dữ liệu lưu trữ lớn theo SGK. Lĩnh vực khoa học nào nghiên cứu về dữ liệu?</li>
+  <li>Ở quầy thanh toán siêu thị, dữ liệu mặt hàng được đưa vào máy tính như thế nào?</li>
+  <li>Theo SGK, lợi ích lớn nhất của công tơ điện tử đối với ngành điện là gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Thêm, xoá và chỉnh sửa dữ liệu.</li>
+  <li>Xoá điểm 0 vì bạn đó nghỉ học có lí do; tên Dương Hồng Anh được sửa thành Dương Hoàng Anh.</li>
+  <li>Truy xuất dữ liệu là tìm kiếm, sắp xếp hay lọc ra các dữ liệu theo những tiêu chí nào đó từ dữ liệu đã có. Ví dụ: lập danh sách học sinh với điểm học kì từ cao xuống thấp; lập danh sách học sinh có điểm học kì &gt;= 7.</li>
+  <li>Ghép dữ liệu từ các bảng điểm môn học (Toán, ..., Địa lí) theo danh sách lớp thành một bảng chung.</li>
+  <li>Khai thác thông tin phải phân tích, thống kê, tính toán từ dữ liệu đã có để được thông tin cần thiết, không chỉ tìm, sắp xếp, lọc. Ví dụ: Bảng 10.3 thống kê số lượng, tỉ lệ học sinh Tốt, Khá, Đạt, Chưa đạt môn Toán.</li>
+  <li>Bệnh viện, ngân hàng, trung tâm dự báo thời tiết. Khoa học dữ liệu.</li>
+  <li>Người thu tiền đưa hàng qua đầu đọc mã vạch; đầu đọc đọc mã vạch trên bao bì và gửi cho máy tính để lập đơn hàng, không cần nhập dữ liệu thủ công.</li>
+  <li>Quản lí kĩ thuật qua phân tích dữ liệu từ các công tơ điện tử liên tục gửi về, chẳng hạn biết khu vực nào đang mất điện, quá tải để đưa ra quyết định phù hợp.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai09.html">← Bài 9. Giao tiếp an toàn trên Internet</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 10 ›</a>
+  <span></span>
+</nav>
+</main>
+</body>
+</html>
