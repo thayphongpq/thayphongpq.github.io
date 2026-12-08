@@ -59,7 +59,7 @@
   <tr><td>4</td><td>Các đoạn văn bản</td><td>Công cụ văn bản; cỡ chữ, màu chữ</td></tr>
   <tr><td>5</td><td>Hai bóng hội thoại</td><td>Hình elip, hình tam giác, <b>Union</b>, chỉnh lớp (layer)</td></tr>
   <tr><td>6</td><td>Đoạn nét đứt</td><td>Công cụ <b>Pen</b>, hộp thoại <b>Fill and Stroke</b> (<b>Width</b>, <b>Dashes</b>)</td></tr>
-  <tr><td>7</td><td>Xuất sản phẩm</td><td><b>File/Export PNG Image</b></td></tr>
+  <tr><td>7</td><td>Xuất sản phẩm</td><td><b>File/Export...</b> (SGK: File/Export PNG Image – bản cũ)</td></tr>
 </table></div>
 
 <h3>Nhắc lại kiến thức đã học được dùng trong bài</h3>
@@ -96,6 +96,7 @@
 <p><b>Bước 2:</b> Nhóm các tam giác lại bằng lệnh <b>Group</b>, sau đó thực hiện co dãn để được dây tam giác lớn hơn và có kích thước vừa với khung đã vẽ (Hình 15.3b).</p>
 <p><b>Bước 3:</b> Bỏ nhóm dây tam giác bằng lệnh <b>Ungroup</b> và tô màu phù hợp (Hình 15.3c).</p>
 <p>Xếp dây tam giác lên trên cùng của cụm nền tờ rơi.</p>
+<p><i>Mở rộng (SGK không ghi): hai lệnh Group, Ungroup nằm trong bảng chọn <b>Object</b> (hoặc nháy nút phải chuột vào đối tượng), tổ hợp phím <b>Ctrl + G</b> (Group) và <b>Shift + Ctrl + G</b> (Ungroup).</i></p>
 <figure class="hinh"><img src="hinh/tin10-h15-3.svg" width="520" height="210" alt="Ba dây tam giác. a) Một dây nhỏ gồm tám tam giác viền đen, đỉnh chúc xuống. b) Dây đã được phóng to gồm chín tam giác viền đen. c) Dây chín tam giác đã tô màu xen kẽ xanh đen, cam, xanh ngọc."><figcaption>Hình 15.3. Vẽ dây cờ tam giác</figcaption></figure>
 <details class="goi-y"><summary>Vì sao phải Group rồi lại Ungroup?</summary>
 <ul>
@@ -146,30 +147,32 @@
 <h3>Nhiệm vụ 7. Xuất sản phẩm hoàn thiện ra định dạng đồ hoạ điểm ảnh</h3>
 <p><b>Hướng dẫn.</b></p>
 <p>Sau khi hoàn tất sản phẩm, ta có thể xuất ra tệp dạng <b>đồ hoạ điểm ảnh</b> để dễ dàng sử dụng cho các mục đích khác bằng cách:</p>
-<p>Chọn lệnh <b>File/Export PNG Image</b>. Cửa sổ thiết lập thông số sẽ xuất hiện như Hình 15.8. Các nội dung chính cần chú ý là:</p>
+<p>Chọn lệnh <b>File/Export...</b> (tổ hợp phím <b>Shift + Ctrl + E</b>). Hộp thoại <b>Export</b> xuất hiện ở khung bên phải, thẻ <b>Single File</b> (xuất một tệp). Các nội dung chính cần chú ý là:</p>
 <ul>
-  <li><b>Export area</b> – Vùng xuất ảnh: thường dùng nhất là <b>Page</b> – trang giấy in được đóng khung và <b>Selection</b> – chỉ xuất tệp ảnh cho các đối tượng đang được chọn.</li>
-  <li><b>Image size</b> – Kích thước và độ phân giải của ảnh.</li>
-  <li><b>Filename</b> – Tên tệp và đường dẫn tới tệp.</li>
+  <li><b>Vùng xuất ảnh</b> (hàng nút trên cùng): thường dùng nhất là <b>Page</b> – trang giấy in được đóng khung và <b>Selection</b> – chỉ xuất tệp ảnh cho các đối tượng đang được chọn. (Ngoài ra còn <b>Document</b> – mọi thứ có trong tài liệu, và <b>Custom</b> – tự nhập toạ độ vùng xuất.)</li>
+  <li><b>Image Size</b> – Kích thước (Width, Height tính bằng pixel) và độ phân giải (<b>DPI</b>) của ảnh.</li>
+  <li><b>Tên tệp</b> và <b>định dạng</b> (ở cuối hộp thoại): gõ tên tệp, đường dẫn tới tệp, và chọn định dạng <b>PNG</b> trong ô chọn định dạng (bản mới xuất được nhiều định dạng: PNG, JPEG, WebP, TIFF, SVG, PDF...).</li>
 </ul>
-<p>Sau khi thiết lập các thông số, chọn lệnh <b>Export</b> để xuất ra tệp PNG.</p>
-<figure class="hinh"><img src="hinh/tin10-h15-8.svg" width="520" height="440" alt="Cửa sổ Export PNG Image (Shift+Ctrl+E). Mục Export area có bốn nút Page, Drawing (đang chọn), Selection, Custom và các ô x0 67.012, y0 74.325, x1 115.173, y1 186.468, Width 48.161, Height 112.143, Units mm. Mục Image size: Width 379 pixels at 200.00 dpi, Height 883 pixels at 200.00 dpi. Mục Filename: C:\Quang_cao\To_roi.png và nút Export As... Các ô đánh dấu Batch export 2 selected objects, Hide all except selected, mục Advanced, ô Close when complete và nút Export. Chú thích tiếng Việt: Export area là vùng xuất ảnh, Image size là kích thước và độ phân giải, Filename là tên tệp và đường dẫn, Export là xuất ra tệp PNG."><figcaption>Hình 15.8. Thiết lập thông số để xuất ra tệp đồ hoạ điểm ảnh</figcaption></figure>
+<p>Sau khi thiết lập các thông số, chọn lệnh (nút) <b>Export</b> để xuất ra tệp PNG.</p>
+<figure class="hinh"><img src="hinh/tin10-h15-8b.svg" width="520" height="400" alt="Sơ đồ giản lược hộp thoại Export (Shift+Ctrl+E) của Inkscape bản mới. Trên cùng có hai thẻ Single File (đang chọn) và Batch Export. Hàng nút vùng xuất: Document, Page (đang chọn), Selection, Custom. Bên dưới là ô xem trước. Mục Image Size: Width 379 px, Height 883 px, DPI 200.00. Ô đánh dấu Export Selected Only. Cuối hộp thoại: ô tên tệp C:\Quang_cao\To_roi.png, ô chọn định dạng PNG và nút Export. Chú thích tiếng Việt: vùng xuất ảnh, kích thước và độ phân giải, tên tệp và định dạng, Export là xuất tệp."><figcaption>Hộp thoại Export trên Inkscape bản mới (1.2 trở đi, sơ đồ giản lược; vị trí các ô có thể hơi khác tuỳ kích thước cửa sổ)</figcaption></figure>
+<p><i>SGK ghi (giao diện cũ, Inkscape 1.0.1): chọn lệnh File/Export PNG Image; cửa sổ Export PNG Image có các mục Export area (Page, Drawing, Selection, Custom), Image size, Filename (kèm nút Export As...) như Hình 15.8 dưới đây. Từ bản 1.2, cửa sổ này được thay bằng hộp thoại Export chung cho nhiều định dạng; vùng Drawing nay gọi là Document.</i></p>
+<figure class="hinh"><img src="hinh/tin10-h15-8.svg" width="520" height="440" alt="Cửa sổ Export PNG Image (Shift+Ctrl+E). Mục Export area có bốn nút Page, Drawing (đang chọn), Selection, Custom và các ô x0 67.012, y0 74.325, x1 115.173, y1 186.468, Width 48.161, Height 112.143, Units mm. Mục Image size: Width 379 pixels at 200.00 dpi, Height 883 pixels at 200.00 dpi. Mục Filename: C:\Quang_cao\To_roi.png và nút Export As... Các ô đánh dấu Batch export 2 selected objects, Hide all except selected, mục Advanced, ô Close when complete và nút Export. Chú thích tiếng Việt: Export area là vùng xuất ảnh, Image size là kích thước và độ phân giải, Filename là tên tệp và đường dẫn, Export là xuất ra tệp PNG."><figcaption>Hình 15.8 (SGK, giao diện cũ Inkscape 1.0.1). Thiết lập thông số để xuất ra tệp đồ hoạ điểm ảnh</figcaption></figure>
 <div class="bang"><table>
-  <tr><th>Thông số</th><th>Ý nghĩa</th></tr>
-  <tr><td>Export area – Page</td><td>Xuất cả trang giấy in được đóng khung.</td></tr>
-  <tr><td>Export area – Selection</td><td>Chỉ xuất các đối tượng đang được chọn.</td></tr>
-  <tr><td>Image size</td><td>Kích thước (Width, Height tính bằng pixel) và độ phân giải (dpi) của ảnh.</td></tr>
-  <tr><td>Filename</td><td>Tên tệp và đường dẫn tới tệp, ví dụ C:\Quang_cao\To_roi.png.</td></tr>
-  <tr><td>Export</td><td>Lệnh xuất ra tệp PNG.</td></tr>
+  <tr><th>Thông số (bản mới)</th><th>Ý nghĩa</th><th>Tên trong SGK (bản cũ)</th></tr>
+  <tr><td>Vùng xuất – Page</td><td>Xuất cả trang giấy in được đóng khung.</td><td>Export area – Page</td></tr>
+  <tr><td>Vùng xuất – Selection</td><td>Chỉ xuất các đối tượng đang được chọn.</td><td>Export area – Selection</td></tr>
+  <tr><td>Image Size</td><td>Kích thước (Width, Height tính bằng pixel) và độ phân giải (DPI) của ảnh.</td><td>Image size</td></tr>
+  <tr><td>Ô tên tệp + ô định dạng</td><td>Tên tệp và đường dẫn tới tệp, ví dụ C:\Quang_cao\To_roi.png; định dạng chọn PNG.</td><td>Filename</td></tr>
+  <tr><td>Export</td><td>Lệnh xuất ra tệp.</td><td>Export</td></tr>
 </table></div>
-<p>Trong hình, tiêu đề cửa sổ ghi <b>Shift+Ctrl+E</b>: đó là tổ hợp phím mở nhanh cửa sổ Export PNG Image. <i>Mở rộng:</i> tệp PNG là ảnh điểm ảnh nên mở được bằng hầu hết các phần mềm xem ảnh, dễ dùng để in, đăng lên mạng hay chèn vào văn bản; tệp gốc của Inkscape vẫn nên giữ lại để sau này sửa tiếp.</p>
+<p>Tổ hợp phím <b>Shift + Ctrl + E</b> mở nhanh hộp thoại xuất ảnh (bản mới: hộp thoại Export; trong hình SGK là cửa sổ Export PNG Image). <i>Mở rộng:</i> tệp PNG là ảnh điểm ảnh nên mở được bằng hầu hết các phần mềm xem ảnh, dễ dùng để in, đăng lên mạng hay chèn vào văn bản; tệp gốc của Inkscape vẫn nên giữ lại để sau này sửa tiếp.</p>
 
 <div class="chu-y"><ul>
   <li>Thực hiện <b>Difference</b> khi dây tam giác lại nằm ở <b>lớp dưới</b> hình chữ nhật: kết quả sai, vì phép hiệu giữ phần thuộc hình lớp dưới. Dây tam giác (hình dùng để khoét) phải ở lớp trên.</li>
   <li>Thực hiện Difference khi dây tam giác <b>chưa Union</b>: dây vẫn là nhiều tam giác rời nhau nên không khoét được mép răng cưa như mong muốn. Phải chọn tất cả tam giác và Union trước.</li>
   <li>Muốn tô mỗi lá cờ một màu nhưng quên <b>Ungroup</b>: khi đang là nhóm, nháy chọn sẽ chọn cả dây và tô cả dây một màu.</li>
   <li>Cụm chữ đặt vào bóng hội thoại nhưng không thấy: cụm chữ đang nằm ở lớp dưới bóng hội thoại, cần chỉnh lớp để chữ lên trên.</li>
-  <li>Chọn Export area là <b>Selection</b> mà chưa chọn hết các đối tượng: ảnh xuất ra chỉ có một phần tờ rơi. Muốn xuất cả tờ rơi thì chọn <b>Page</b> (nếu tờ rơi nằm vừa trang giấy) hoặc chọn tất cả đối tượng trước.</li>
+  <li>Chọn vùng xuất là <b>Selection</b> mà chưa chọn hết các đối tượng: ảnh xuất ra chỉ có một phần tờ rơi. Muốn xuất cả tờ rơi thì chọn <b>Page</b> (nếu tờ rơi nằm vừa trang giấy) hoặc chọn tất cả đối tượng trước.</li>
 </ul></div>
 
 <h2>3. Luyện tập</h2>
@@ -185,7 +188,7 @@
   <li><b>Hạt giấy màu:</b> vẽ vài hình tròn nhỏ rồi <b>Duplicate</b> (Ctrl + D), di chuyển, đổi màu.</li>
   <li><b>Bóng bay:</b> hình elip (hoặc hình tròn) tô màu; dây bóng vẽ bằng công cụ <b>Pen</b>, chỉnh độ dày nét trong <b>Fill and Stroke</b>. Vẽ một quả, nhóm lại (Group), sao chép thành nhiều quả rồi đổi màu.</li>
   <li><b>Chữ:</b> mỗi dòng là một đối tượng văn bản riêng; tiêu đề chữ to, màu nổi bật.</li>
-  <li>Sắp xếp, chỉnh lớp cho hợp lí, rồi <b>File/Export PNG Image</b> để xuất ra tệp ảnh.</li>
+  <li>Sắp xếp, chỉnh lớp cho hợp lí, rồi <b>File/Export...</b> (chọn định dạng PNG) để xuất ra tệp ảnh.</li>
 </ul>
 <p>2. Theo cách làm ở Bài 13, 14:</p>
 <ul>
@@ -217,7 +220,7 @@
   <li>Vì sao mỗi nội dung chữ trên tờ rơi nên là một đối tượng văn bản riêng?</li>
   <li>Bóng hội thoại được tạo từ những hình nào, bằng phép ghép nào?</li>
   <li>Để vẽ đoạn nét đứt, cần dùng công cụ nào và thiết lập gì trong hộp thoại Fill and Stroke?</li>
-  <li>Lệnh nào xuất sản phẩm ra tệp ảnh PNG? Export area Page và Selection khác nhau thế nào?</li>
+  <li>Lệnh nào xuất sản phẩm ra tệp ảnh PNG? Vùng xuất Page và Selection khác nhau thế nào?</li>
 </ol>
 <details class="goi-y"><summary>Xem đáp án</summary><ol>
   <li>Chia nhỏ hình vẽ thành các nhóm đối tượng, vẽ từng nhóm, sắp xếp các đối tượng vào vị trí phù hợp và chỉnh sửa màu sắc (nếu cần); cuối cùng xuất ra tệp ảnh.</li>
@@ -227,7 +230,7 @@
   <li>Để định dạng cỡ chữ, màu sắc riêng và sắp xếp từng đoạn vào đúng vị trí tương ứng.</li>
   <li>Từ một hình elip và một hình tam giác xếp chồng nhau, dùng phép hợp Union.</li>
   <li>Dùng công cụ Pen vẽ đoạn thẳng đứng; trong Fill and Stroke đặt độ dày Width là 1 và chọn kiểu nét đứt ở Dashes.</li>
-  <li>File/Export PNG Image (rồi bấm Export). Page xuất cả trang giấy in được đóng khung; Selection chỉ xuất các đối tượng đang được chọn.</li>
+  <li>File/Export... (Shift + Ctrl + E), chọn định dạng PNG rồi bấm Export (SGK, bản cũ: File/Export PNG Image). Page xuất cả trang giấy in được đóng khung; Selection chỉ xuất các đối tượng đang được chọn.</li>
 </ol></details>
 
 <nav class="chuyen">

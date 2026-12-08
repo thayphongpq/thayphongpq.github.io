@@ -36,6 +36,7 @@
 <ul>
   <li>Nháy chuột chọn <b>Preview</b> để xem trước kết quả và bỏ chọn để xem hình gốc.</li>
   <li>Chọn <b>Reset</b> nếu muốn bỏ qua các thay đổi đang thực hiện.</li>
+  <li>(Bản mới) Ô <b>Split view</b> chia đôi ảnh: một bên là kết quả, một bên là ảnh gốc để so sánh. Ô <b>Merge filter</b> (mới có từ GIMP 3): để trống (mặc định) thì thay đổi được lưu như một hiệu ứng của lớp, sau này còn mở ra sửa lại được; đánh dấu thì thay đổi được ghi hẳn vào điểm ảnh, không sửa lại được.</li>
 </ul>
 <p>Một số công cụ thường dùng là <b>Brightness-Contrast</b> (chỉnh độ sáng và độ tương phản), <b>Color Balance</b> (chỉnh cân bằng màu), <b>Hue</b> (Hue-Saturation), <b>Levels</b>, <b>Curves</b>,...</p>
 
@@ -81,7 +82,7 @@
   <tr><th>Công cụ</th><th>Chức năng</th><th>Cách thực hiện</th></tr>
   <tr><td><b>Rectangle Select Tool</b> (biểu tượng khung chữ nhật nét đứt)</td><td>Tạo một vùng chọn hình vuông hoặc hình chữ nhật. Phím tắt <b>R</b>.</td><td rowspan="2">Bước 1. Kéo thả chuột để tạo vùng chọn.<br>Bước 2. Điều chỉnh kích thước của vùng chọn.</td></tr>
   <tr><td><b>Ellipse Select Tool</b> (biểu tượng hình elip nét đứt)</td><td>Tạo một vùng chọn hình tròn hoặc hình elip. Phím tắt <b>E</b>.</td></tr>
-  <tr><td><b>Free Select Tool</b> (biểu tượng sợi dây thòng lọng)</td><td>Tạo một vùng chọn có hình dạng tuỳ ý.</td><td>Kéo thả chuột bao quanh vùng cần chọn hoặc nháy chuột lên ảnh để tạo ra các điểm xác định đường bao kín cho vùng chọn.</td></tr>
+  <tr><td><b>Free Select Tool</b> (biểu tượng sợi dây thòng lọng)</td><td>Tạo một vùng chọn có hình dạng tuỳ ý. Phím tắt <b>F</b> (SGK không nêu; theo hướng dẫn chính thức của GIMP).</td><td>Kéo thả chuột bao quanh vùng cần chọn hoặc nháy chuột lên ảnh để tạo ra các điểm xác định đường bao kín cho vùng chọn.</td></tr>
 </table></div>
 <p>Một số thao tác với vùng chọn:</p>
 <div class="bang"><table>
@@ -155,7 +156,7 @@
 <h2>5. Vận dụng</h2>
 <p>Chọn một bức ảnh phong cảnh em đã chụp trong điều kiện ánh sáng kém. Thực hiện các chỉnh sửa cần thiết để bức ảnh đẹp và sống động hơn.</p>
 <details class="goi-y"><summary>Gợi ý</summary>
-<p>Làm giống Nhiệm vụ 2: <b>Colors → Brightness-Contrast</b> cho cả ảnh → dùng <b>Rectangle Select Tool</b>, <b>Ellipse Select Tool</b> hoặc <b>Free Select Tool</b> chọn từng mảng màu (bầu trời, cây cối, mặt nước...) → chỉnh bằng <b>Color Balance</b> hoặc <b>Hue-Saturation</b> → <b>File → Export</b> để xuất ra tệp jpg (Bài 25). Có thể lưu thiết đặt hay dùng bằng nút <b>+</b> cạnh ô Presets.</p></details>
+<p>Làm giống Nhiệm vụ 2: <b>Colors → Brightness-Contrast</b> cho cả ảnh → dùng <b>Rectangle Select Tool</b>, <b>Ellipse Select Tool</b> hoặc <b>Free Select Tool</b> chọn từng mảng màu (bầu trời, cây cối, mặt nước...) → chỉnh bằng <b>Color Balance</b> hoặc <b>Hue-Saturation</b> → <b>File → Export As…</b> để xuất ra tệp jpg (Bài 25). Có thể lưu thiết đặt hay dùng bằng nút <b>+</b> cạnh ô Presets.</p></details>
 
 <h2>6. Tự kiểm tra nhanh</h2>
 <ol>
@@ -174,7 +175,7 @@
   <li>Ba dải: Shadows (điểm ảnh tối), Midtones (điểm ảnh trung bình), Highlights (điểm ảnh sáng).</li>
   <li>Sáu màu: red, green, blue (ba màu cơ bản) và cyan, magenta, yellow (ba màu in cơ bản). Chọn Master thì tất cả các màu đều được thay đổi. Hue đổi tông màu trên vòng tròn màu, Lightness đổi độ sáng, Saturation đổi độ bão hoà.</li>
   <li>Vùng chọn cho phép chia nhỏ hình ảnh để thực hiện các lệnh xử lí khác nhau trên từng phần riêng. Không có vùng chọn thì lệnh thực hiện cho toàn bộ ảnh.</li>
-  <li>Rectangle Select Tool: hình vuông, hình chữ nhật, phím R. Ellipse Select Tool: hình tròn, hình elip, phím E. Free Select Tool: hình dạng tuỳ ý (SGK không nêu phím tắt).</li>
+  <li>Rectangle Select Tool: hình vuông, hình chữ nhật, phím R. Ellipse Select Tool: hình tròn, hình elip, phím E. Free Select Tool: hình dạng tuỳ ý, phím F (SGK không nêu phím này; theo hướng dẫn chính thức của GIMP).</li>
   <li>Shift: vùng chọn mở rộng thêm vùng chọn mới; Ctrl: vùng chọn bị trừ bớt đi vùng chọn mới. Alt+Ctrl kéo thả: cắt và di chuyển vùng chọn; Alt+Shift kéo thả: sao chép và di chuyển vùng chọn.</li>
   <li>Nháy nút + bên phải ô Presets, đặt tên trong hộp thoại rồi nháy OK; lần sau chọn tên đó ở ô Presets.</li>
 </ol></details>

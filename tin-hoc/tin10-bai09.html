@@ -144,37 +144,40 @@
   <tr><td>Worm</td><td>Là phần mềm hoàn chỉnh.</td><td>Lợi dụng lỗ hổng bảo mật của hệ điều hành hoặc lừa người dùng chạy (liên kết ngầm trong email, tin nhắn).</td><td>Làm hỏng phần mềm, xoá dữ liệu, làm tê liệt hệ thống, tống tiền (WannaCry), tấn công từ chối dịch vụ; rất khó phát hiện.</td></tr>
 </table></div></details>
 
-<h2>3. Thực hành: Dùng phần mềm phòng chống virus Windows Defender</h2>
+<h2>3. Thực hành: Dùng phần mềm phòng chống virus Microsoft Defender (SGK: Windows Defender)</h2>
 <p>Có hàng trăm phần mềm phòng chống virus như Kaspersky, AVG, Avast, McAfee, Norton Antivirus, Panda hay một phần mềm của Việt Nam là <b>BKAV</b>. Thực tế, các phần mềm này không chỉ phát hiện và diệt virus mà còn phòng chống nhiều nguy cơ làm mất an toàn khác như kiểm tra các tệp tải về, cảnh báo truy cập các website có mã độc,... Chính vì thế, các phần mềm này còn được gọi là <b>Firewall</b> (bức tường lửa) với ý nghĩa ngăn chặn các nguy cơ từ ngoài.</p>
-<p>Bài thực hành này giới thiệu sử dụng phần mềm <b>Windows Defender</b> được tích hợp sẵn trong hệ điều hành Windows phiên bản 10, tự động chạy ngầm để bảo vệ các máy tính dùng hệ điều hành Windows. Defender tự động cập nhật các mẫu virus mới mỗi khi hệ điều hành được cập nhật (theo tiện ích <b>Windows Update</b>).</p>
-<p class="trang-sgk">Ghi chú: trên Windows 11, phần mềm này mang tên Microsoft Defender, nằm trong ứng dụng Windows Security (Bảo mật Windows); các bước làm tương tự.</p>
+<p>Bài thực hành này giới thiệu sử dụng phần mềm <b>Microsoft Defender</b> (SGK gọi là <b>Windows Defender</b>) được tích hợp sẵn trong hệ điều hành Windows, nằm trong ứng dụng <b>Windows Security</b> (Bảo mật Windows), tự động chạy ngầm để bảo vệ các máy tính dùng hệ điều hành Windows. Defender tự động cập nhật các mẫu virus mới mỗi khi hệ điều hành được cập nhật (theo tiện ích <b>Windows Update</b>).</p>
+<p class="trang-sgk">Cập nhật (08/12/2026): SGK hướng dẫn trên Windows 10, nhưng Windows 10 đã hết hỗ trợ từ ngày 14/10/2025 (theo Microsoft), nên dưới đây hướng dẫn theo <b>Windows 11</b>. Các tên trong ứng dụng (Virus &amp; threat protection, Quick scan, Full scan, Custom scan, Scan options, Scan now) vẫn giống SGK; chỗ nào khác có ghi “SGK ghi: …”.</p>
 
-<p><b>Nhiệm vụ:</b> Thiết lập các lựa chọn và quét virus với Windows Defender.</p>
-<p><b>Bước 1:</b> Từ nút <b>Start</b> chọn <b>Settings</b> (có thể dùng cách nhanh hơn là gõ chữ “Defender” vào hộp tìm kiếm nằm ở thanh trạng thái và nhấn Enter), màn hình xuất hiện tương tự như Hình 9.1.</p>
-<figure class="hinh"><img src="hinh/tin10-h09-1.svg" width="520" height="380" alt="Cửa sổ Settings của Windows 10. Cột trái: Home, ô Find a setting, mục Update và Security gồm Windows Update, Delivery Optimization, Windows Security (khoanh đỏ, số 1), Backup, Troubleshoot, Recovery. Cột phải: tiêu đề Windows Security, nút Open Windows Security, mục Protection areas gồm Virus and threat protection (khoanh đỏ, số 2), Account protection, Firewall and network protection, App and browser control, mỗi mục ghi No actions needed. Chú thích: 1. Chọn Windows Security; 2. Chọn Virus and threat protection."><figcaption>Hình 9.1. Truy cập chức năng bảo vệ chống virus</figcaption></figure>
-<p><b>Bước 2:</b> Thực hiện các thao tác như hướng dẫn ở Hình 9.1 (chọn <b>Windows Security</b>, rồi chọn <b>Virus &amp; threat protection</b>) sẽ xuất hiện cửa sổ như Hình 9.2.</p>
-<figure class="hinh"><img src="hinh/tin10-h09-2.svg" width="520" height="420" alt="Cửa sổ Windows Security, trang Virus and threat protection. Mục Current threats: No current threats, Last scan 5/12/2021 8:21 AM (quick scan), 0 threats found, Scan lasted 2 minutes 2 seconds, 22560 files scanned, có nhãn Thông báo các nguy cơ. Nút Quick scan có nhãn Quét nhanh; liên kết Scan options có nhãn Kiểu quét; liên kết Threat history có nhãn Lịch sử quét. Bên dưới là Virus and threat protection settings, No action needed, Manage settings."><figcaption>Hình 9.2. Chức năng bảo vệ chống virus và các nguy cơ</figcaption></figure>
+<p><b>Nhiệm vụ:</b> Thiết lập các lựa chọn và quét virus với Microsoft Defender.</p>
+<p><b>Bước 1:</b> Từ nút <b>Start</b> chọn <b>Settings</b> → <b>Privacy &amp; security</b> → <b>Windows Security</b>, màn hình xuất hiện tương tự như Hình 9.1. (Cách nhanh hơn: gõ “Windows Security” hoặc “Bảo mật Windows” vào ô tìm kiếm trên thanh tác vụ rồi nhấn Enter.)</p>
+<p class="trang-sgk">SGK ghi (Windows 10, giao diện cũ): Start → Settings → Update &amp; Security → Windows Security; hoặc gõ “Defender” vào hộp tìm kiếm ở thanh trạng thái.</p>
+<figure class="hinh"><img src="hinh/tin10-h09-1.svg" width="520" height="380" alt="Cửa sổ Settings của Windows 11 (vẽ giản lược). Cột trái: ô Find a setting, các mục System, Bluetooth và devices, Network và internet, Apps, Accounts, Accessibility, Privacy và security (khoanh đỏ, số 1), Windows Update. Cột phải: dòng Privacy và security ›, tiêu đề Windows Security, nút Open Windows Security, mục Protection areas gồm Virus and threat protection (khoanh đỏ, số 2), Account protection, Firewall and network protection, App and browser control, mỗi mục ghi No actions needed. Chú thích: 1. Privacy và security, rồi Windows Security; 2. Virus and threat protection."><figcaption>Hình 9.1. Truy cập chức năng bảo vệ chống virus (vẽ lại theo Windows 11; hình trong SGK là Windows 10, mục Windows Security nằm trong Update &amp; Security)</figcaption></figure>
+<p><b>Bước 2:</b> Thực hiện các thao tác như hướng dẫn ở Hình 9.1 (chọn <b>Windows Security</b>, rồi chọn <b>Virus &amp; threat protection</b>; có thể bấm <b>Open Windows Security</b> để mở ứng dụng) sẽ xuất hiện cửa sổ như Hình 9.2.</p>
+<figure class="hinh"><img src="hinh/tin10-h09-2.svg" width="520" height="420" alt="Cửa sổ Windows Security, trang Virus and threat protection. Mục Current threats: No current threats, Last scan 5/12/2021 8:21 AM (quick scan), 0 threats found, Scan lasted 2 minutes 2 seconds, 22560 files scanned, có nhãn Thông báo các nguy cơ. Nút Quick scan có nhãn Quét nhanh; liên kết Scan options có nhãn Kiểu quét; liên kết Protection history có nhãn Lịch sử bảo vệ. Bên dưới là Virus and threat protection settings, No action needed, Manage settings."><figcaption>Hình 9.2. Chức năng bảo vệ chống virus và các nguy cơ</figcaption></figure>
 <ul>
   <li><b>Current threats</b>: thống kê những nguy cơ tìm thấy trong thời gian gần nhất khi các tệp được quét kiểm tra.</li>
   <li><b>Quick scan</b>: nếu nháy vào nút này phần mềm sẽ quét tất cả các tệp chương trình ở các thư mục mà virus thường lây nhiễm.</li>
+  <li><b>Protection history</b> (lịch sử bảo vệ): xem các nguy cơ đã phát hiện và việc Defender đã xử lí. SGK ghi: Threat history (lịch sử quét – giao diện cũ).</li>
 </ul>
 <p><b>Bước 3: Quét virus.</b> Ta có thể nháy vào nút <b>Quick scan</b> hoặc vào lựa chọn <b>Scan options</b> để lựa chọn kiểu quét và quét. Trong Scan options, ta có thể lựa chọn các kiểu quét, có bốn lựa chọn:</p>
 <ol>
   <li><b>Quét nhanh</b> (Quick scan): quét các thư mục có nguy cơ cao.</li>
   <li><b>Quét hết</b> (Full scan): quét tất cả các ổ đĩa.</li>
   <li><b>Quét theo yêu cầu</b> (Custom scan), chỉ quét trên một thư mục nào đó. Khi đó, Defender sẽ yêu cầu chỉ ra thư mục em muốn quét.</li>
-  <li><b>Quét ngoại tuyến</b> (Windows Defender Offline scan). Chúng ta sẽ không bàn đến lựa chọn này vì nó là trường hợp đòi hỏi những hiểu biết rất sâu.</li>
+  <li><b>Quét ngoại tuyến</b> – nay có tên <b>Microsoft Defender Antivirus (offline scan)</b>. Chúng ta sẽ không bàn đến lựa chọn này vì nó là trường hợp đòi hỏi những hiểu biết rất sâu. <span class="trang-sgk">SGK ghi: Windows Defender Offline scan (tên cũ).</span></li>
 </ol>
-<figure class="hinh"><img src="hinh/tin10-h09-3.svg" width="520" height="375" alt="Trang Scan options với bốn nút chọn tròn: Quick scan – kiểm tra các thư mục thường có nguy cơ; Full scan – kiểm tra mọi tệp và chương trình đang chạy trên đĩa cứng, có thể lâu hơn một giờ; Custom scan (đang được chọn) – chọn tệp và vị trí muốn kiểm tra; Windows Defender Offline scan – khởi động lại máy, mất khoảng 15 phút. Bên dưới là nút Scan now."><figcaption>Hình 9.3. Các lựa chọn trong Scan options</figcaption></figure>
+<figure class="hinh"><img src="hinh/tin10-h09-3.svg" width="520" height="375" alt="Trang Scan options với bốn nút chọn tròn: Quick scan – kiểm tra các thư mục thường có nguy cơ; Full scan – kiểm tra mọi tệp và chương trình đang chạy trên đĩa cứng, có thể lâu hơn một giờ; Custom scan (đang được chọn) – chọn tệp và vị trí muốn kiểm tra; Microsoft Defender Antivirus (offline scan) – khởi động lại máy, mất khoảng 15 phút. Bên dưới là nút Scan now."><figcaption>Hình 9.3. Các lựa chọn trong Scan options</figcaption></figure>
 <p>Sau khi chọn một lựa chọn, nháy nút <b>Scan now</b> và đợi kết quả.</p>
-<p>Nếu đang làm việc ở thư mục mà muốn quét thư mục đó thì không cần truy cập vào Defender, ta có thể <b>nháy nút phải chuột vào tên thư mục</b> để xuất hiện bảng chọn tắt, chọn lệnh <b>Scan with Windows Defender</b> (Hình 9.4).</p>
-<figure class="hinh"><img src="hinh/tin10-h09-4.svg" width="520" height="230" alt="Danh sách thư mục Olltwit, PerfLogs, Program Files (đang được chọn), ProgramData. Bảng chọn tắt khi nháy nút phải chuột vào Program Files: Scan with Windows Defender (đang trỏ chuột), Give access to, Restore previous versions, Combine files in Acrobat."><figcaption>Hình 9.4. Truy cập nhanh lệnh quét trên thư mục</figcaption></figure>
+<p>Nếu đang làm việc ở thư mục mà muốn quét thư mục đó thì không cần truy cập vào Defender, ta có thể <b>nháy nút phải chuột vào tên thư mục</b> để xuất hiện bảng chọn tắt, chọn lệnh <b>Scan with Microsoft Defender</b> (Hình 9.4). Trên Windows 11, nếu bảng chọn tắt chưa có lệnh này thì chọn <b>Show more options</b> trước.</p>
+<p class="trang-sgk">SGK ghi: Scan with Windows Defender (tên cũ).</p>
+<figure class="hinh"><img src="hinh/tin10-h09-4.svg" width="520" height="250" alt="Danh sách thư mục Olltwit, PerfLogs, Program Files (đang được chọn), ProgramData. Bảng chọn tắt khi nháy nút phải chuột vào Program Files: Scan with Microsoft Defender (đang trỏ chuột), Give access to, Restore previous versions, Combine files in Acrobat. Dòng ghi chú: trên Windows 11 có thể phải chọn Show more options trước."><figcaption>Hình 9.4. Truy cập nhanh lệnh quét trên thư mục</figcaption></figure>
 <div class="bang"><table>
   <tr><th>Kiểu quét</th><th>Quét những gì</th></tr>
   <tr><td>Quick scan (quét nhanh)</td><td>Các thư mục có nguy cơ cao (nơi virus thường lây nhiễm)</td></tr>
   <tr><td>Full scan (quét hết)</td><td>Tất cả các ổ đĩa; có thể mất hơn một giờ</td></tr>
   <tr><td>Custom scan (quét theo yêu cầu)</td><td>Chỉ một thư mục do người dùng chỉ ra</td></tr>
-  <tr><td>Windows Defender Offline scan (quét ngoại tuyến)</td><td>Dùng cho phần mềm độc hại rất khó gỡ; máy sẽ khởi động lại, mất khoảng 15 phút</td></tr>
+  <tr><td>Microsoft Defender Antivirus (offline scan) – quét ngoại tuyến; SGK ghi Windows Defender Offline scan</td><td>Dùng cho phần mềm độc hại rất khó gỡ; máy sẽ khởi động lại, mất khoảng 15 phút</td></tr>
 </table></div>
 
 <h2>4. Luyện tập</h2>
@@ -213,7 +216,7 @@
   <li>Virus và worm khác nhau ở điểm nào?</li>
   <li>Spyware, keylogger, backdoor, rootkit là gì? Chúng thuộc loại phần mềm độc hại nào?</li>
   <li>Tấn công từ chối dịch vụ (DoS) diễn ra như thế nào?</li>
-  <li>Windows Defender có những kiểu quét nào? Muốn quét nhanh một thư mục đang mở thì làm thế nào?</li>
+  <li>Microsoft Defender (SGK: Windows Defender) có những kiểu quét nào? Muốn quét nhanh một thư mục đang mở thì làm thế nào?</li>
 </ol>
 <details class="goi-y"><summary>Xem đáp án</summary><ol>
   <li>Tin giả và tin phản văn hoá; lừa đảo trên mạng; lộ thông tin cá nhân; bắt nạt trên không gian mạng; nghiện mạng.</li>
@@ -223,7 +226,7 @@
   <li>Virus chỉ là đoạn mã độc, phải gắn với một phần mềm mới phát tác và lây lan được; worm là phần mềm hoàn chỉnh, lây bằng cách lợi dụng lỗ hổng bảo mật của hệ điều hành hoặc lừa người dùng chạy.</li>
   <li>Đều là các dạng trojan (phần mềm nội gián). Spyware ăn trộm thông tin chuyển ra ngoài; keylogger là spyware ngầm ghi hoạt động bàn phím, chuột; backdoor tạo tài khoản bí mật để truy cập ngầm; rootkit chiếm quyền cao nhất của máy, có thể xoá dấu vết.</li>
   <li>Nhiều máy bị nhiễm virus hay worm trở thành đội quân ngầm; khi nhận lệnh, chúng truy cập đồng thời vào một máy chủ định trước, gây quá tải, làm tê liệt máy chủ.</li>
-  <li>Quick scan, Full scan, Custom scan, Windows Defender Offline scan. Muốn quét thư mục đang mở: nháy nút phải chuột vào tên thư mục, chọn Scan with Windows Defender.</li>
+  <li>Quick scan, Full scan, Custom scan, Microsoft Defender Antivirus (offline scan) (SGK ghi Windows Defender Offline scan). Muốn quét thư mục đang mở: nháy nút phải chuột vào tên thư mục, chọn Scan with Microsoft Defender (Windows 11: có thể phải chọn Show more options trước).</li>
 </ol></details>
 
 <nav class="chuyen">
