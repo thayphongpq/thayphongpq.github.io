@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK Tin học 11, ba nguyên tắc mang tính định hướng chung để nhận biết và phòng tránh lừa đảo trên không gian số là
+A. Hãy trả lời ngay; Gửi một phần tiền; Chờ kết quả.
+*B. Hãy chậm lại; Kiểm tra ngay; Dừng lại, không gửi.
+C. Hãy làm theo hướng dẫn; Giữ bí mật; Báo lại cho người gửi.
+D. Hãy chặn tài khoản; Xoá tin nhắn; Đổi số điện thoại.
+Lời giải: Ba nguyên tắc mang tính định hướng chung là: Hãy chậm lại!; Kiểm tra ngay!; Dừng lại, không gửi!
+
+Câu 2. Theo SGK, những kẻ lừa đảo thường tạo ra cảm giác cấp bách nhằm mục đích gì?
+A. Giúp nạn nhân tiết kiệm thời gian giao dịch.
+B. Để nạn nhân có thời gian tra cứu, xác minh thông tin.
+C. Để chứng minh rằng thông tin chúng đưa ra là chính thống.
+*D. Để vượt qua khả năng nhận định một cách sáng suốt của nạn nhân.
+Lời giải: Những kẻ lừa đảo thường tạo ra cảm giác cấp bách để chúng có thể vượt qua khả năng nhận định một cách sáng suốt của nạn nhân; vì vậy nguyên tắc thứ nhất là "Hãy chậm lại!".
+
+Câu 3. Nguyên tắc "Kiểm tra ngay!" trong phòng tránh lừa đảo yêu cầu làm gì?
+*A. Tra cứu số điện thoại, địa chỉ cơ quan hoặc tổ chức mà người gửi thông tin mang danh để liên hệ xác minh trực tiếp.
+B. Kiểm tra ngay số dư tài khoản của mình rồi chuyển tiền theo yêu cầu của người gửi để tránh rắc rối.
+C. Trả lời ngay tin nhắn và gọi vào số điện thoại do chính người gửi cung cấp để hỏi thêm thông tin.
+D. Chuyển tiếp ngay tin nhắn cho tất cả bạn bè trong danh bạ để mọi người cùng làm theo hướng dẫn.
+Lời giải: Nguyên tắc thứ hai yêu cầu thực hiện ngay việc tra cứu số điện thoại, địa chỉ cơ quan hoặc tổ chức mà người gửi thông tin mang danh để liên hệ xác minh trực tiếp.
+
+Câu 4. Theo SGK, những kẻ lừa đảo trên không gian số thường hướng tới mục đích nào?
+A. Giúp người bị hại cập nhật phần mềm bảo mật.
+B. Tuyên truyền cách sử dụng mạng xã hội an toàn.
+*C. Hưởng lợi tài chính hoặc gây ảnh hưởng tinh thần, thể xác người bị hại.
+D. Quảng bá hình ảnh tốt đẹp của con người Việt Nam.
+Lời giải: Những kẻ lừa đảo thường hướng tới mục đích hưởng lợi tài chính hoặc gây ảnh hưởng tinh thần, thể xác người bị hại.
+
+Câu 5. Khi đang dùng máy tính, Nam thấy hiện lên thông báo khẩn cấp: "Máy tính của bạn đang gặp sự cố nghiêm trọng, hãy gọi ngay số tổng đài và thanh toán phí sửa chữa". Theo SGK, nếu thấy cần, việc đầu tiên Nam nên làm là gì?
+A. Gọi ngay số tổng đài ghi trên thông báo.
+B. Thanh toán phí sửa chữa bằng thẻ điện thoại.
+*C. Cập nhật phần mềm bảo mật và quét virus.
+D. Gửi mật khẩu máy tính cho người hỗ trợ.
+Lời giải: Với lừa đảo hỗ trợ kĩ thuật, các cảnh báo bảo mật thực sự không bao giờ yêu cầu phải thực hiện ngay một cuộc điện thoại hay một khoản thanh toán. Nếu thấy cần, việc đầu tiên nên làm là cập nhật phần mềm bảo mật và quét virus.
+
+Câu 6. Theo SGK, phát biểu nào đúng về các đơn vị hỗ trợ công nghệ hợp pháp?
+*A. Không yêu cầu thanh toán ngay bằng thẻ điện thoại, chuyển khoản hay tiền mã hoá, nhất là khi dịch vụ chưa được thực hiện.
+B. Luôn chủ động gọi điện cho khách hàng và yêu cầu thanh toán ngay trước khi kiểm tra thiết bị để giữ chỗ.
+C. Thường yêu cầu khách hàng gửi mã thẻ cào điện thoại hoặc chuyển khoản ngay để xử lí sự cố nhanh hơn.
+D. Chỉ nhận thanh toán bằng tiền mã hoá hoặc ứng dụng chuyển tiền để bảo mật thông tin cho khách hàng.
+Lời giải: Các đơn vị hỗ trợ công nghệ hợp pháp sẽ không yêu cầu thanh toán ngay dưới dạng thẻ điện thoại, chuyển khoản, ứng dụng chuyển tiền hoặc tiền mã hoá, nhất là khi dịch vụ còn chưa được thực hiện.
+
+Câu 7. Lan nhận được tin nhắn: "Chúc mừng bạn trúng phiếu mua hàng trị giá 10 triệu đồng. Hãy chuyển phí xử lí 200 nghìn đồng để nhận thưởng". Theo nguyên tắc "Dừng lại, không gửi", Lan cần ghi nhớ điều gì?
+A. Phí 200 nghìn đồng rất nhỏ so với phần thưởng nên có thể chuyển.
+B. Chỉ cần chuyển phí bằng ứng dụng chuyển tiền là an toàn.
+C. Nên chuyển phí trước rồi mới tìm hiểu về chương trình.
+*D. Không bao giờ trả phí trước để nhận thưởng sau, cho dù mức phí đó rất nhỏ so với phần thưởng.
+Lời giải: Không bao giờ trả phí trước để nhận thưởng sau cho dù mức phí đó rất nhỏ so với phần thưởng sắp nhận được. Khi kẻ lừa đảo nhận được tiền, món tiền thưởng sẽ không bao giờ đến tay người trả phí.
+
+Câu 8. Với dạng lừa đảo thông báo tin tốt (trúng thưởng, nhận phiếu mua hàng trị giá cao), nguyên tắc "Hãy chậm lại" khuyên làm gì khi không chắc thông tin có đáng tin cậy hay không?
+A. Trả lời ngay để không bị mất phần thưởng.
+*B. Tìm kiếm lời khuyên từ người hiểu biết như thành viên trong gia đình hoặc bạn bè.
+C. Chia sẻ tin trúng thưởng lên mạng xã hội để mọi người cùng biết.
+D. Cung cấp số tài khoản ngân hàng để nhận thưởng nhanh hơn.
+Lời giải: Với lừa đảo dưới dạng thông báo tin tốt, "Hãy chậm lại" khuyên tìm kiếm lời khuyên từ người hiểu biết (thành viên trong gia đình hoặc bạn bè) nếu không chắc đây là thông tin đáng tin cậy.
+
+Câu 9. Ông Tư nhận cuộc gọi của một người tự xưng là nhân viên cơ quan nhà nước, yêu cầu ông nộp ngay một khoản tiền bằng hình thức chuyển tiền nhanh nhưng không có văn bản nào kèm theo. Theo nguyên tắc "Dừng lại, không gửi", ông Tư nên làm gì?
+*A. Không đồng ý với khoản giao dịch bất thường khi không có văn bản cụ thể kèm theo, để có thời gian tra cứu, xác minh.
+B. Chuyển tiền ngay bằng phương thức chuyển tiền nhanh để kịp thời hạn và tránh bị xử phạt nặng hơn.
+C. Chuyển trước một nửa số tiền để thể hiện thiện chí, phần còn lại chờ văn bản gửi tới sau.
+D. Đọc số tài khoản ngân hàng và mã OTP để người gọi tự trừ đúng số tiền cần nộp.
+Lời giải: Với lừa đảo dưới dạng thông báo tin xấu, nguyên tắc "Dừng lại, không gửi" khuyên không đồng ý với các khoản giao dịch bất thường mà không có các văn bản cụ thể kèm theo để có thời gian tra cứu, xác minh, nhất là với những yêu cầu thanh toán ngay bằng các phương thức chuyển tiền nhanh.
+
+Câu 10. Theo SGK, với dạng lừa đảo thông báo tin xấu, dấu hiệu nào sau đây cho thấy có thể đó là một vụ lừa đảo?
+A. Người liên hệ đồng ý gửi văn bản cụ thể để mình có thời gian xác minh.
+B. Người liên hệ khuyên mình đến trực tiếp trụ sở cơ quan để giải quyết.
+*C. Người liên hệ tỏ ra cáu kỉnh khi thấy quá trình thanh toán không được thực hiện ngay.
+D. Người liên hệ khuyên mình tra cứu trang web chính thức của cơ quan.
+Lời giải: Hãy đặt những câu hỏi để làm rõ vấn đề. Nếu người liên hệ tỏ ra cáu kỉnh khi thấy quá trình thanh toán không được thực hiện ngay, có thể đó là một vụ lừa đảo.
+
+Câu 11. Theo SGK, dấu hiệu nào thường gặp ở các trang web giả mạo trang thương mại điện tử?
+A. Nội dung phong phú, được trình bày cẩn trọng.
+*B. Nội dung chỉ là những cóp nhặt sơ sài với nhiều lỗi chính tả.
+C. Các liên kết trên trang đều tồn tại và hoạt động bình thường.
+D. Giá hàng hoá tương đương giá ở các siêu thị uy tín.
+Lời giải: Kẻ lừa đảo thường không có thời gian chăm chút cho các trang web của mình nên nội dung các trang web đó thường chỉ là những cóp nhặt sơ sài với nhiều lỗi chính tả.
+
+Câu 12. Theo SGK, khi mua bán hàng qua mạng, phương thức nào là một giao dịch an toàn nên chọn, nếu có thể?
+A. Chuyển khoản trước toàn bộ tiền hàng.
+B. Gửi mã thẻ cào điện thoại cho người bán.
+C. Thanh toán bằng tiền mã hoá.
+*D. Nhận hàng – trả tiền.
+Lời giải: Khi mua bán hàng qua mạng, quyền lựa chọn phương thức "nhận hàng – trả tiền" là một giao dịch an toàn nên chọn, nếu có thể.
+
+Câu 13. SGK nêu ví dụ nào về các kênh thanh toán uy tín khi mua hàng qua mạng?
+A. Mã thẻ cào điện thoại.
+B. Tiền mã hoá.
+C. Chuyển tiền nhanh theo hướng dẫn qua điện thoại.
+*D. Thẻ tín dụng, thẻ ghi nợ.
+Lời giải: SGK khuyên không vội thanh toán ngay bằng các phương thức chuyển tiền nhanh, không phải qua các kênh thanh toán uy tín như thẻ tín dụng, thẻ ghi nợ.
+
+Câu 14. Bốn quy tắc ứng xử chính trong môi trường số được nêu trong SGK là theo văn bản nào?
+*A. Quyết định số 874/QĐ-BTTTT về Bộ Quy tắc ứng xử trên mạng xã hội ngày 17/6/2021.
+B. Nghị định 90/2008/NĐ-CP về chống thư rác.
+C. Nghị định 72/2013/NĐ-CP về quản lí, cung cấp và sử dụng dịch vụ Internet.
+D. Luật Giao dịch điện tử năm 2005.
+Lời giải: Bốn quy tắc chính được nêu theo Quyết định số 874/QĐ-BTTTT về Bộ Quy tắc ứng xử trên mạng xã hội ngày 17/6/2021.
+
+Câu 15. Quy tắc nào đòi hỏi mọi hành vi, ứng xử trên mạng xã hội phải phù hợp với các giá trị đạo đức, văn hoá truyền thống tốt đẹp của dân tộc Việt Nam?
+A. Quy tắc trách nhiệm.
+B. Quy tắc an toàn, bảo mật thông tin.
+*C. Quy tắc lành mạnh.
+D. Quy tắc tôn trọng, tuân thủ pháp luật.
+Lời giải: Quy tắc lành mạnh đòi hỏi mọi hành vi, ứng xử trên mạng xã hội phải phù hợp với các giá trị đạo đức, văn hoá truyền thống tốt đẹp của dân tộc Việt Nam.
+
+Câu 16. Yêu cầu "khi có yêu cầu, phải chủ động phối hợp, hợp tác với cơ quan chức năng để xử lí hành vi, nội dung thông tin vi phạm pháp luật" thuộc quy tắc ứng xử nào?
+A. Quy tắc lành mạnh.
+*B. Quy tắc trách nhiệm.
+C. Quy tắc an toàn, bảo mật thông tin.
+D. Quy tắc tôn trọng, tuân thủ pháp luật.
+Lời giải: Quy tắc trách nhiệm hướng tới việc cần chịu trách nhiệm về các hành vi, ứng xử trên mạng xã hội; khi có yêu cầu, phải chủ động phối hợp, hợp tác với cơ quan chức năng để xử lí hành vi, nội dung thông tin vi phạm pháp luật.
+
+Câu 17. Việc nào sau đây thuộc nhóm những điều không nên làm khi tham gia mạng xã hội?
+A. Tìm hiểu và tuân thủ các điều khoản quy định khi tham gia mạng xã hội.
+*B. Sử dụng từ ngữ gây thù hận, kích động bạo lực.
+C. Chia sẻ thông tin chính thống, thông tin tích cực.
+D. Tuyên truyền và tham gia hướng dẫn sử dụng mạng xã hội an toàn, có văn hoá.
+Lời giải: Sử dụng từ ngữ gây thù hận, kích động bạo lực là điều không nên làm. Ba việc còn lại đều là những điều nên làm khi tham gia mạng xã hội.
+
+Câu 18. Tài khoản mạng xã hội của Hà bị người khác chiếm, Hà không còn đăng nhập được. Theo SGK, Hà nên làm gì?
+A. Lập tài khoản mới và không nói với ai để tránh phiền phức.
+B. Nhắn tin đe doạ người đã chiếm tài khoản.
+C. Chờ vài tháng xem tài khoản có tự trở lại không.
+*D. Thông báo kịp thời cho cơ quan chức năng và người thân.
+Lời giải: Một trong những điều nên làm là quản lí, bảo mật thông tin cá nhân, thông báo kịp thời cho cơ quan chức năng và người thân khi bị mất quyền kiểm soát.
+
+Câu 19. Vì sao SGK khuyên cần cân nhắc một cách cẩn trọng trước khi đưa một hành vi, biểu cảm, ngôn từ lên mạng xã hội?
+*A. Vì chúng chỉ trong chốc lát đã lan truyền tới mọi nơi trên thế giới.
+B. Vì mạng xã hội chỉ cho phép mỗi người đăng một bài mỗi ngày.
+C. Vì mọi bài đăng trên mạng xã hội đều phải trả phí.
+D. Vì mạng xã hội chỉ là môi trường ảo, không ai đọc được.
+Lời giải: Mỗi hành vi, mỗi biểu cảm, mỗi ngôn từ khi đưa lên mạng xã hội chỉ trong chốc lát đã lan truyền tới mọi nơi trên thế giới, vì vậy cần cân nhắc cẩn trọng.
+
+Câu 20. Loại phần mềm độc hại nào ngầm ghi hoạt động của bàn phím và chuột để tìm hiểu người sử dụng máy làm gì?
+A. Worm.
+B. Virus.
+*C. Keylogger.
+D. Rootkit.
+Lời giải: Keylogger là một loại spyware (thuộc nhóm trojan) ngầm ghi hoạt động của bàn phím và chuột để tìm hiểu người sử dụng máy làm gì. Rootkit chiếm quyền cao nhất của máy; virus và worm là các phần mềm độc hại có khả năng lây nhiễm.
+
+Câu 21. Mai liên tục bị một tài khoản lạ nhắn tin lăng mạ trên mạng. Theo SGK Tin học 10, Mai nên làm gì?
+A. Trả lời lại bằng những lời lẽ gay gắt hơn.
+B. Tranh luận với kẻ bắt nạt trên diễn đàn để phân rõ đúng sai.
+*C. Không trả lời, lưu giữ tất cả các bằng chứng và chia sẻ với bố mẹ hoặc thầy cô.
+D. Xoá hết tin nhắn và giữ kín chuyện này với mọi người.
+Lời giải: Các biện pháp phòng chống bắt nạt: không trả lời thư từ hay tin nhắn, không tranh luận với kẻ bắt nạt; lưu giữ tất cả các bằng chứng; chia sẻ với bố mẹ hoặc thầy cô; khi sự việc nghiêm trọng hãy báo cho cơ quan công an kèm theo bằng chứng.
+
+Câu 22. Theo SGK Tin học 10, vì sao cần cẩn trọng khi truy cập mạng qua wifi công cộng?
+*A. Vì hầu hết những trạm wifi công cộng không mã hoá thông tin khi truyền.
+B. Vì wifi công cộng luôn chậm hơn mạng có dây.
+C. Vì wifi công cộng không cho phép truy cập mạng xã hội.
+D. Vì dùng wifi công cộng phải trả phí rất cao.
+Lời giải: Cần cẩn trọng khi truy cập mạng qua wifi công cộng vì hầu hết những trạm wifi công cộng không mã hoá thông tin khi truyền, dễ làm lộ thông tin cá nhân.
+
+Câu 23. Một người thấy tin bịa đặt về dịch bệnh gây hoang mang trên mạng và bấm chia sẻ lại cho nhiều người. Theo SGK Tin học 10, hành vi chia sẻ lại đó
+A. không vi phạm gì vì người đó không phải là người bịa ra tin.
+B. chỉ vi phạm khi người đó viết thêm bình luận.
+C. chỉ vi phạm khi tin được chia sẻ trên một trang báo.
+*D. là vi phạm pháp luật, vì chia sẻ một tin vi phạm luật cũng là vi phạm luật.
+Lời giải: Khi đưa tin lên mạng, cần xem xét nội dung có vi phạm pháp luật hay không; việc chia sẻ một tin vi phạm luật cũng là vi phạm luật (Nghị định 15/2020/NĐ-CP xử phạt cả hành vi chia sẻ thông tin bịa đặt, gây hoang mang trong Nhân dân).
+
+Câu 24. Theo SGK Tin học 11, phần mềm nguồn mở là
+A. phần mềm chỉ được bán ở dạng mã máy, người dùng phải mua mới được sử dụng.
+*B. phần mềm được cung cấp cả mã nguồn mà người dùng có quyền sử dụng, thay đổi và phân phối lại theo các giấy phép thích hợp.
+C. phần mềm độc hại được phát tán công khai trên Internet.
+D. phần mềm chỉ chạy được trên máy chủ của nhà cung cấp.
+Lời giải: Phần mềm nguồn mở là phần mềm được cung cấp cả mã nguồn mà người dùng có quyền sử dụng, thay đổi và phân phối lại theo các "giấy phép" thích hợp. Phần mềm bán ở dạng mã máy là phần mềm nguồn đóng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Minh nhận được tin nhắn trên Facebook từ tài khoản mang tên anh họ: "Anh đang cần tiền rất gấp, em chuyển ngay 2 triệu đồng vào tài khoản này giúp anh, hoặc gửi mã thẻ cào điện thoại cũng được".
+a) Lời giục "rất gấp", "chuyển ngay" là dấu hiệu tạo cảm giác cấp bách, Minh cần chậm lại. (Đ)
+b) Vì tin nhắn gửi từ tài khoản mang đúng tên anh họ nên không thể là giả mạo. (S)
+c) Minh nên gọi điện cho anh họ qua số điện thoại đã biết từ trước hoặc hỏi người thân để xác minh. (Đ)
+d) Khi chưa xác minh được, Minh có thể gửi mã thẻ cào thay cho chuyển khoản vì như vậy an toàn hơn. (S)
+Lời giải: a) Đúng: kẻ lừa đảo thường tạo cảm giác cấp bách; nguyên tắc thứ nhất là "Hãy chậm lại!". b) Sai: kẻ xấu có thể chiếm tài khoản hoặc lấy ảnh, tin tức của một người để lập trang giống hệt rồi mạo danh vay mượn. c) Đúng: liên hệ xác minh trực tiếp qua kênh mình tự biết, không qua kênh do người nhắn cung cấp. d) Sai: theo nguyên tắc "Dừng lại, không gửi!", mọi yêu cầu gửi tiền ngay đều cần đặt dấu hỏi; gửi mã thẻ cào cũng là gửi tiền cho kẻ lừa đảo.
+
+Câu 2. Hoa nhận được tin nhắn SMS kèm đường liên kết tới một trang web bán điện thoại "giá rẻ bất ngờ", chỉ bằng một phần ba giá cùng loại ở các siêu thị uy tín.
+a) Giá "rẻ bất ngờ" so với hàng hoá cùng chủng loại ở các siêu thị uy tín là một dấu hiệu cần cảnh giác. (Đ)
+b) Trang web giả mạo luôn được chăm chút kĩ lưỡng, không thể nhận biết qua nội dung của trang. (S)
+c) Hoa không nên cung cấp thông tin thẻ, mật khẩu đăng nhập, mã số OTP cho những đối tượng không quen biết. (Đ)
+d) Kẻ lừa đảo thường gửi đường liên kết truy cập trang web giả mạo qua tin nhắn SMS, thư điện tử hoặc gọi điện thoại hướng dẫn. (Đ)
+Lời giải: a) Đúng: kẻ lừa đảo dụ khách mua món hàng "giá rẻ bất ngờ", thậm chí "miễn phí" so với hàng cùng chủng loại ở siêu thị uy tín. b) Sai: kẻ lừa đảo thường không có thời gian chăm chút trang web nên có thể nhận biết qua nội dung, liên kết, đánh giá của người mua. c) Đúng theo nguyên tắc "Hãy chậm lại". d) Đúng theo SGK.
+
+Câu 3. Hùng mới lập tài khoản mạng xã hội và đang tìm hiểu cách ứng xử trên mạng.
+a) Chia sẻ những bài viết quảng bá hình ảnh tốt đẹp của con người Việt Nam là việc nên làm. (Đ)
+b) Hùng có thể đăng hình ảnh, chuyện riêng tư của bạn mà không cần hỏi ý bạn vì đó là trang cá nhân của Hùng. (S)
+c) Mạng xã hội là môi trường ảo nên Hùng có thể dùng ngôn ngữ phản cảm khi bình luận. (S)
+d) Hùng không nên cho người khác mượn hoặc mua tài khoản mạng xã hội của mình. (Đ)
+Lời giải: a) Đúng: quảng bá hình ảnh tốt đẹp của con người Việt Nam là một điều nên làm. b) Sai: cần được sự đồng ý khi chia sẻ hình ảnh và chuyện riêng tư của bạn bè. c) Sai: sử dụng ngôn ngữ phản cảm, vô văn hoá là điều không nên làm; ứng xử trên mạng phải lành mạnh. d) Đúng: không bán, cho mượn tài khoản để bảo vệ thông tin, tránh bị kẻ xấu lợi dụng.
+
+Câu 4. An nhận được thư điện tử từ một địa chỉ lạ với nội dung "Bấm vào đây để nhận tin trúng thưởng" kèm một tệp đính kèm.
+a) An không nên mở liên kết hoặc tệp đính kèm khi không rõ nguồn gốc vì có thể chứa phần mềm độc hại. (Đ)
+b) Một số phần mềm độc hại được tải vào máy khi người dùng bị lừa bấm vào liên kết ngầm trong thư với vỏ bọc là nội dung lành mạnh. (Đ)
+c) Virus là phần mềm hoàn chỉnh, tự chạy độc lập mà không cần gắn vào phần mềm khác. (S)
+d) Nếu một thư tương tự gửi đến từ hộp thư của bạn bè thì cứ bấm vào liên kết, không cần xác minh. (S)
+Lời giải: a) Đúng: khi nhận được thư hay tin nhắn có liên kết, nếu không rõ nguồn gốc thì không nên mở. b) Đúng: ví dụ worm thường để một liên kết ngầm trong email, khi bấm vào thì phần mềm độc hại cũng được tải vào máy. c) Sai: virus không phải phần mềm hoàn chỉnh, chỉ là đoạn mã độc phải gắn với một phần mềm khác mới phát tác và lây lan được. d) Sai: ngay cả thư từ hộp thư của bạn bè, nếu có yêu cầu nháy vào liên kết thì nên liên lạc qua phương tiện khác (gọi điện) để xác minh trước.

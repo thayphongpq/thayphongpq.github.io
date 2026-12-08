@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, vì sao lượng thông tin, dữ liệu được tạo ra ngày nay tăng lên gấp bội?
+A. Vì giá máy tính ngày càng đắt hơn.
+B. Vì dung lượng đĩa cứng ngày càng nhỏ đi.
+*C. Vì nhu cầu ứng dụng công nghệ thông tin trong mọi lĩnh vực ngày càng lớn.
+D. Vì số lượng thiết bị nhớ ngoài giảm mạnh.
+Lời giải: Cùng với sự phát triển của công nghệ thông tin và Internet, nhu cầu ứng dụng công nghệ thông tin trong tất cả các lĩnh vực học tập, khoa học, đời sống, kinh tế, xã hội,... ngày càng lớn, do đó lượng thông tin, dữ liệu được tạo ra cũng tăng lên gấp bội.
+
+Câu 2. Dung lượng của một ổ đĩa trực tuyến thường được đo bằng đơn vị nào sau đây?
+*A. GB.
+B. Hz.
+C. dpi.
+D. inch.
+Lời giải: Dung lượng lưu trữ được đo bằng các đơn vị byte, KB, MB, GB,... Hz là đơn vị đo tần số, dpi là đơn vị đo độ phân giải, inch là đơn vị đo độ dài (kích thước màn hình).
+
+Câu 3. Theo SGK, dịch vụ lưu trữ và chia sẻ tệp tin trên Internet còn được gọi là dịch vụ gì?
+A. Mạng cục bộ.
+B. Bộ nhớ đệm.
+C. Hệ điều hành trực tuyến.
+*D. Lưu trữ đám mây.
+Lời giải: Dịch vụ lưu trữ và chia sẻ tệp tin trên Internet còn được gọi là dịch vụ “Lưu trữ đám mây”: dữ liệu được lưu trên Internet (thường được vẽ bằng hình đám mây), truy cập được từ nhiều thiết bị.
+
+Câu 4. Tính năng “tải tệp lên ổ đĩa trực tuyến” chuyển tệp hay thư mục theo chiều nào?
+A. Từ ổ đĩa trực tuyến về máy tính của mình.
+*B. Từ máy tính của mình lên ổ đĩa trực tuyến.
+C. Từ máy in về ổ đĩa trực tuyến.
+D. Từ ổ đĩa trực tuyến sang thẻ nhớ máy ảnh.
+Lời giải: Tính năng tải tệp lên cho phép tải các tệp hay thư mục từ máy tính của mình lên ổ đĩa trực tuyến để lưu trữ và sử dụng.
+
+Câu 5. 1 GB bằng bao nhiêu MB?
+*A. 1024 MB.
+B. 100 MB.
+C. 1 000 000 MB.
+D. 8 MB.
+Lời giải: Các đơn vị đo dung lượng hơn kém nhau 1024 lần: 1 GB = 1024 MB.
+
+Câu 6. Trong Nhiệm vụ chia sẻ tệp trên Google Drive, bước đầu tiên là gì?
+A. Nháy chuột vào lệnh + Mới rồi chọn Tải tệp lên.
+B. Mở hộp thoại Open trên máy tính.
+*C. Nháy nút phải chuột vào tệp cần chia sẻ trên ổ đĩa trực tuyến, rồi chọn Chia sẻ.
+D. Xoá tệp khỏi ổ đĩa trực tuyến.
+Lời giải: Bước 1 của Nhiệm vụ 2: nháy nút phải chuột vào tệp tin cần chia sẻ trên ổ đĩa trực tuyến, bảng lệnh hiện ra, chọn Chia sẻ. Lệnh + Mới và hộp thoại Open dùng khi tải tệp lên.
+
+Câu 7. Trong hộp thoại chia sẻ tệp, để xác định những người được chia sẻ, em nhập thông tin nào của họ?
+A. Số điện thoại bàn.
+*B. Địa chỉ thư điện tử.
+C. Mật khẩu tài khoản.
+D. Ngày sinh.
+Lời giải: Trong hộp thoại chia sẻ, nhập địa chỉ thư điện tử của các thành viên trong nhóm. Không bao giờ hỏi hay nhập mật khẩu tài khoản của người khác.
+
+Câu 8. Trong hộp thoại chia sẻ của Google Drive, tích chọn ô “Thông báo cho những người này” có tác dụng gì?
+A. Cho phép những người được chia sẻ đổi tên tệp.
+B. Tự động xoá tệp sau khi chia sẻ.
+C. Chuyển quyền chủ sở hữu cho người được chia sẻ.
+*D. Để các thành viên được chia sẻ đều nhận được thư điện tử thông báo.
+Lời giải: Tích chọn ô thông báo để các thành viên đều nhận được thư điện tử thông báo về việc chia sẻ.
+
+Câu 9. Một số nhà cung cấp dịch vụ lưu trữ trực tuyến còn cho phép mở và chỉnh sửa trực tuyến các tệp được tạo ra bởi loại phần mềm nào?
+A. Phần mềm diệt virus.
+B. Trình điều khiển máy in.
+*C. Các ứng dụng văn phòng như soạn thảo văn bản, bảng tính, trình chiếu.
+D. Hệ điều hành.
+Lời giải: Một số nhà cung cấp dịch vụ còn cung cấp tính năng cho phép mở và chỉnh sửa trực tuyến các tệp được tạo ra bởi các ứng dụng văn phòng (phần mềm soạn thảo văn bản, phần mềm bảng tính, phần mềm trình chiếu,...).
+
+Câu 10. Điểm khác nhau cơ bản giữa ổ đĩa trực tuyến và ổ đĩa cứng (ổ C:, D:) của máy tính là gì?
+*A. Ổ đĩa trực tuyến là không gian nhớ trên Internet; ổ đĩa cứng nằm trong máy tính.
+B. Ổ đĩa trực tuyến nằm trong thiết bị nhớ USB cắm vào máy tính.
+C. Ổ đĩa cứng chỉ lưu được thư mục, ổ đĩa trực tuyến chỉ lưu được tệp.
+D. Hai loại ổ đĩa giống hệt nhau, chỉ khác tên gọi.
+Lời giải: Ổ đĩa trực tuyến là không gian nhớ trực tuyến do nhà cung cấp dịch vụ cấp cho người dùng, nằm trên Internet nên truy cập qua Internet; ổ đĩa cứng là thiết bị lưu trữ nằm trong máy tính. Cả hai đều lưu được tệp và thư mục.
+
+Câu 11. Sau khi gửi chia sẻ một tệp trên Google Drive, em kiểm tra thông tin chia sẻ của tệp ở đâu?
+A. Trong hộp thoại Open trên máy tính.
+B. Trong bảng lệnh hiện ra khi nháy + Mới.
+C. Trong Thùng rác.
+*D. Tại khu vực hiển thị các thông tin chi tiết của tệp, thư mục đang được chọn.
+Lời giải: Bước 3 của Nhiệm vụ 2: kiểm tra thông tin chia sẻ của tệp tại khu vực hiển thị các thông tin chi tiết của tệp, thư mục đang được chọn.
+
+Câu 12. Sắp xếp ba chế độ chia sẻ theo mức quyền tăng dần (từ thấp đến cao) như thế nào là đúng?
+A. Chỉnh sửa → nhận xét → chỉ xem.
+*B. Chỉ xem → nhận xét → chỉnh sửa.
+C. Nhận xét → chỉ xem → chỉnh sửa.
+D. Chỉ xem → chỉnh sửa → nhận xét.
+Lời giải: Quyền chỉ xem thấp nhất; quyền được nhận xét gồm xem và nhận xét; quyền chỉnh sửa là quyền cao nhất, cho phép xem, nhận xét và mọi thao tác với thư mục, tệp.
+
+Câu 13. Khi em soạn văn bản bằng phần mềm trực tuyến Google Docs, văn bản được lưu tự động ở đâu?
+*A. Trên không gian lưu trữ của em trên đám mây của Google.
+B. Chỉ trong bộ nhớ RAM của máy tính đang dùng.
+C. Trong thẻ nhớ của máy ảnh số.
+D. Trong ổ đĩa CD của máy tính.
+Lời giải: Khi soạn thảo bằng Google Docs, văn bản được lưu tự động trên không gian lưu trữ của em trên đám mây của Google; nhờ vậy có thể mở lại ở bất cứ máy tính nào có kết nối Internet.
+
+Câu 14. Khi chia sẻ thư mục, tệp trên ổ đĩa trực tuyến, “chế độ chia sẻ” được hiểu là gì?
+A. Tốc độ tải tệp lên ổ đĩa trực tuyến.
+B. Dung lượng tối đa của tệp được chia sẻ.
+C. Số lần người khác được mở tệp.
+*D. Quyền của người được chia sẻ đối với thư mục, tệp đó.
+Lời giải: Theo SGK, chế độ chia sẻ là quyền của người được chia sẻ đối với thư mục, tệp đó (chỉ xem, được nhận xét hoặc chỉnh sửa), do chủ sở hữu quyết định khi chia sẻ.
+
+Câu 15. Ổ đĩa trực tuyến của Lan có rất nhiều tệp. Lan muốn nhanh chóng tìm ra tệp “Đề cương tiểu luận.docx”. Trên giao diện Google Drive, Lan nên dùng thành phần nào?
+A. Lệnh + Mới.
+B. Thùng rác.
+*C. Ô tìm kiếm trong ổ đĩa trực tuyến.
+D. Hộp thoại chia sẻ tệp.
+Lời giải: Ô tìm kiếm trong ổ đĩa trực tuyến (Tìm trong Drive) dùng để tìm tệp, thư mục. Lệnh + Mới dùng để tạo mới hoặc tải thư mục, tệp lên; hộp thoại chia sẻ dùng để chia sẻ tệp.
+
+Câu 16. Phần mềm trực tuyến Google Sheets của Google được dùng để làm gì?
+A. Soạn thảo văn bản.
+*B. Tạo lập các bảng tính.
+C. Lưu trữ ảnh trên điện thoại.
+D. Gửi thư điện tử.
+Lời giải: Google Sheets giúp tạo lập các bảng tính, có thể thay thế cho Excel; Google Docs giúp soạn thảo văn bản; Google Slides giúp trình chiếu trực tuyến.
+
+Câu 17. Cô chủ nhiệm đưa thời khoá biểu lên ổ đĩa trực tuyến và chia sẻ cho cả lớp. Cô chỉ muốn học sinh đọc được, không thêm nhận xét và không thay đổi được tệp. Cô nên chọn chế độ chia sẻ nào?
+A. Quyền chỉnh sửa.
+B. Quyền được nhận xét.
+C. Không cần chọn, mọi người được chia sẻ đều chỉ xem được.
+*D. Quyền chỉ xem.
+Lời giải: Quyền chỉ xem chỉ cho phép xem. Quyền nhận xét cho phép ghi nhận xét; quyền chỉnh sửa cho phép sửa, xoá, đổi tên tệp. Chủ sở hữu phải chọn một trong ba chế độ khi chia sẻ.
+
+Câu 18. Nhóm của Huy cùng soạn một bài trình chiếu trên ổ đĩa trực tuyến; mỗi thành viên cần thêm, sửa nội dung các trang của mình. Huy (chủ sở hữu tệp) nên chia sẻ cho các bạn với chế độ nào?
+*A. Quyền chỉnh sửa.
+B. Quyền chỉ xem.
+C. Quyền được nhận xét.
+D. Không chia sẻ, chỉ gửi tên tệp cho các bạn.
+Lời giải: Các thành viên cần thêm, sửa nội dung nên phải có quyền chỉnh sửa. Quyền chỉ xem và quyền nhận xét không cho sửa nội dung tệp.
+
+Câu 19. Ổ đĩa trực tuyến của Mai có dung lượng 15 GB, đã sử dụng 12,5 GB. Mỗi tệp ảnh Mai muốn lưu có dung lượng 5 MB. Biết 1 GB = 1024 MB, Mai có thể tải lên thêm tối đa bao nhiêu tệp ảnh như vậy?
+A. 500 tệp.
+*B. 512 tệp.
+C. 2560 tệp.
+D. 250 tệp.
+Lời giải: Dung lượng còn trống: 15 − 12,5 = 2,5 GB = 2,5 × 1024 = 2560 MB. Số tệp tối đa: 2560 : 5 = 512 tệp.
+
+Câu 20. Máy tính ở nhà của Hoa bị hỏng, nhưng bài tập của Hoa đã được lưu trên Google Drive. Hoa có thể làm gì để tiếp tục làm bài?
+A. Chờ sửa xong máy tính ở nhà, vì tệp chỉ mở được trên máy đó.
+B. Mua một ổ đĩa cứng mới, tệp sẽ tự xuất hiện trong đó.
+*C. Đăng nhập tài khoản Google trên một máy tính khác để mở hoặc tải tệp xuống.
+D. Không làm được gì vì tệp đã bị mất cùng máy tính.
+Lời giải: Tệp lưu trên ổ đĩa trực tuyến không nằm trong máy tính ở nhà, nên Hoa có thể đăng nhập tài khoản trên máy tính khác có kết nối Internet để truy cập, mở hoặc tải tệp xuống.
+
+Câu 21. Đâu là một hạn chế của việc lưu trữ và chia sẻ tệp trên Internet?
+*A. Cần có kết nối Internet để truy cập tệp.
+B. Không thể chia sẻ tệp cho người khác.
+C. Chỉ mở được tệp trên một máy tính duy nhất.
+D. Không thể tạo thư mục để sắp xếp tệp.
+Lời giải: Ổ đĩa trực tuyến nằm trên Internet nên phải có kết nối Internet mới truy cập được; mạng chậm thì tải lên, tải xuống chậm. Các phương án còn lại đều là việc ổ đĩa trực tuyến làm được.
+
+Câu 22. Sau khi dùng Google Drive trên máy tính ở phòng máy công cộng, em nên làm gì để bảo vệ tài khoản và các tệp của mình?
+A. Ghi mật khẩu lên giấy dán cạnh máy để lần sau dễ đăng nhập.
+B. Chia sẻ toàn bộ tệp với quyền chỉnh sửa cho người dùng máy sau.
+C. Để nguyên trang Google Drive đang đăng nhập rồi rời đi.
+*D. Đăng xuất khỏi tài khoản trước khi rời máy.
+Lời giải: Trên máy dùng chung, nếu không đăng xuất thì người dùng sau có thể truy cập toàn bộ ổ đĩa trực tuyến của em; cần đăng xuất và giữ bí mật mật khẩu.
+
+Câu 23. Bảo cần gửi cho cô giáo cả một thư mục gồm 50 tệp ảnh đang lưu trên máy tính. Cách nào thuận tiện nhất khi dùng ổ đĩa trực tuyến?
+A. Tải từng tệp ảnh lên rồi chia sẻ lần lượt 50 tệp cho cô.
+B. In 50 ảnh ra giấy rồi chụp lại bằng điện thoại.
+*C. Tải cả thư mục lên ổ đĩa trực tuyến rồi chia sẻ thư mục đó cho cô.
+D. Đổi tên thư mục trên máy tính, cô sẽ tự nhìn thấy.
+Lời giải: Ổ đĩa trực tuyến cho phép tải cả thư mục từ máy tính lên và chia sẻ thư mục cho người khác; chia sẻ thư mục thì người được chia sẻ truy cập được các tệp bên trong.
+
+Câu 24. Bình tải một tệp dung lượng 300 MB lên ổ đĩa trực tuyến với tốc độ tải lên trung bình 2 MB mỗi giây. Thời gian tải lên khoảng bao nhiêu?
+A. 600 giây.
+*B. 150 giây.
+C. 60 giây.
+D. 302 giây.
+Lời giải: Thời gian tải lên khoảng 300 : 2 = 150 giây (2,5 phút).
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Tìm hiểu các nhà cung cấp dịch vụ lưu trữ và chia sẻ tệp tin trên Internet.
+a) Google cung cấp dịch vụ Google Drive, Apple cung cấp dịch vụ iCloud. (Đ)
+b) Mỗi dịch vụ lưu trữ trực tuyến chỉ cho phép người dùng lưu một tệp duy nhất. (S)
+c) Microsoft cung cấp dịch vụ OneDrive. (Đ)
+d) Chỉ có Google cung cấp dịch vụ lưu trữ và chia sẻ tệp tin trên Internet. (S)
+Lời giải: a) Đúng theo SGK. b) Người dùng được cấp một ổ đĩa trực tuyến để lưu trữ các tệp cũng như thư mục của mình. c) Đúng theo SGK. d) Có nhiều nhà cung cấp: Google, Microsoft, Apple, Dropbox,...
+
+Câu 2. Tâm tải tệp “Bao-cao.docx” từ máy tính lên Google Drive.
+a) Tâm cần đăng nhập Google Drive bằng tài khoản Google của mình. (Đ)
+b) Trong bảng chọn hiện ra sau khi nháy + Mới, muốn tải một tệp, Tâm chọn lệnh Tải thư mục lên. (S)
+c) Trong hộp thoại Open, Tâm chọn tệp “Bao-cao.docx” rồi nháy chọn Open. (Đ)
+d) Tệp tải lên sẽ xuất hiện trên ổ đĩa trực tuyến của Tâm. (Đ)
+Lời giải: a) Bước 2 của Nhiệm vụ 1: đăng nhập bằng tài khoản Google để truy cập ổ đĩa trực tuyến. b) Muốn tải một tệp thì chọn lệnh Tải tệp lên. c) Trong hộp thoại Open: chọn tệp để tải lên rồi nháy chọn Open. d) Đúng theo hướng dẫn thực hành.
+
+Câu 3. Quân là chủ sở hữu thư mục “Tu-lieu” trên ổ đĩa trực tuyến. Quân chia sẻ thư mục cho Hà với quyền được nhận xét và cho Sơn với quyền chỉnh sửa.
+a) Hà xem được và nhận xét được. (Đ)
+b) Hà có thể đổi tên thư mục “Tu-lieu”. (S)
+c) Sơn có thể tạo mới tệp trong thư mục “Tu-lieu”. (Đ)
+d) Sau khi đã chia sẻ, Quân không thể đổi quyền của Hà sang quyền chỉnh sửa. (S)
+Lời giải: a) Quyền được nhận xét là được xem và nhận xét. b) Đổi tên là thao tác của quyền chỉnh sửa. c) Quyền chỉnh sửa cho phép mọi thao tác với thư mục và tệp: chỉnh sửa, xoá, tạo mới, đổi tên,... d) Sau khi chia sẻ, người dùng có thể huỷ bỏ việc chia sẻ hoặc thay đổi chế độ chia sẻ.
+
+Câu 4. Lớp 11A tìm hiểu về việc lưu trữ và chia sẻ tệp trên Internet.
+a) Một ưu điểm nổi bật là cho phép chia sẻ thư mục, tệp cho những người dùng khác. (Đ)
+b) Nếu em làm mất USB, các tệp đã lưu trên ổ đĩa trực tuyến vẫn còn. (Đ)
+c) Nếu bị lộ mật khẩu tài khoản, người lạ có thể truy cập các tệp trên ổ đĩa trực tuyến của em. (Đ)
+d) Ngày nay, việc lưu trữ thông tin, dữ liệu vẫn chỉ bị giới hạn bởi dung lượng đĩa cứng của máy tính đang dùng. (S)
+Lời giải: a) Đúng theo SGK. b) Tệp trên ổ đĩa trực tuyến được lưu trên Internet, không phụ thuộc vào USB. c) Ai có tài khoản và mật khẩu đều đăng nhập được ổ đĩa trực tuyến, vì vậy phải giữ bí mật mật khẩu. d) Trước đây việc lưu trữ bị hạn chế bởi tài nguyên máy tính (dung lượng đĩa cứng, thiết bị nhớ ngoài,...); ngày nay các dịch vụ lưu trữ và chia sẻ tệp tin trên Internet đã giúp khắc phục rào cản đó.

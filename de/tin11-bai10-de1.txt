@@ -1,0 +1,216 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK Tin học 11, bài toán quản lí là bài toán
+A. chỉ xuất hiện trong trường học, khi quản lí điểm.
+*B. phổ biến trong thực tế.
+C. chỉ xuất hiện ở ngân hàng, khi quản lí tiền gửi.
+D. hiếm gặp, chỉ dành cho các nhà khoa học.
+Lời giải: Bài toán quản lí là bài toán phổ biến trong thực tế: quản lí nhân viên, tài chính, thiết bị ở cơ quan; quản lí chỗ ngồi ở phòng bán vé; quản lí hồ sơ bệnh án ở bệnh viện; quản lí học sinh ở trường,...
+
+Câu 2. Việc tìm kiếm, sắp xếp hay lọc ra các dữ liệu theo những tiêu chí nào đó từ dữ liệu đã có thường được gọi là
+A. cập nhật dữ liệu.
+B. thu thập dữ liệu.
+C. lưu trữ dữ liệu.
+*D. truy xuất dữ liệu.
+Lời giải: Theo SGK, tìm kiếm, sắp xếp hay lọc ra các dữ liệu theo tiêu chí nào đó từ dữ liệu đã có được gọi là truy xuất dữ liệu.
+
+Câu 3. Theo SGK, mục đích chính của quản lí là
+*A. xử lí thông tin để đưa ra các quyết định.
+B. thu thập càng nhiều dữ liệu càng tốt.
+C. in dữ liệu ra giấy để lưu giữ lâu dài.
+D. thay con người bằng máy tính trong mọi công việc.
+Lời giải: Mục đích chính của quản lí là xử lí thông tin để đưa ra các quyết định. Vì vậy việc thu thập, lưu trữ dữ liệu có ý nghĩa quan trọng hàng đầu.
+
+Câu 4. Theo SGK, ngày nay dữ liệu đã trở thành đối tượng nghiên cứu của một lĩnh vực khoa học liên ngành mới nổi, đó là
+A. Khoa học máy tính.
+B. Công nghệ thông tin.
+*C. Khoa học dữ liệu.
+D. Trí tuệ nhân tạo.
+Lời giải: SGK viết: dữ liệu đã trở thành đối tượng nghiên cứu của một lĩnh vực khoa học liên ngành mới nổi đó là Khoa học dữ liệu.
+
+Câu 5. Trong ngành điện, công tơ điện tử được dùng để thay thế cho
+A. các máy phát điện ở nhà máy điện.
+B. các dây dẫn điện trong nhà.
+*C. các đồng hồ đo điện với hộp số cơ khí trước đây.
+D. các máy tính của công ti điện lực.
+Lời giải: Người ta thay các đồng hồ đo điện với hộp số cơ khí trước đây bằng công tơ điện tử.
+
+Câu 6. Theo SGK, ở các trung tâm dự báo thời tiết, dữ liệu được lưu trữ và khai thác thường xuyên là dữ liệu về
+*A. những thay đổi nhiệt độ, độ ẩm, hướng và cường độ gió.
+B. khách hàng và lượng tiền gửi vào, rút ra hằng ngày.
+C. các bệnh nhân và các loại thuốc được sử dụng.
+D. hàng hoá và doanh thu của các quầy thanh toán.
+Lời giải: Ở các trung tâm dự báo thời tiết là các dữ liệu về những thay đổi nhiệt độ, độ ẩm, hướng và cường độ gió. Các dữ liệu còn lại thuộc ngân hàng, bệnh viện, siêu thị.
+
+Câu 7. Theo SGK, lợi ích lớn nhất mà ngành điện có được khi dùng công tơ điện tử là
+A. làm cho đồng hồ đo điện vẫn chạy chính xác khi khu vực đó bị mất điện.
+B. giúp người dùng không phải trả tiền điện hằng tháng cho công ti điện lực.
+C. thay thế hoàn toàn hệ thống đường dây truyền tải điện đến các hộ gia đình.
+*D. có thể quản lí kĩ thuật qua phân tích dữ liệu từ các công tơ liên tục gửi về.
+Lời giải: Lợi ích lớn nhất là có thể quản lí kĩ thuật qua phân tích dữ liệu từ các công tơ điện tử liên tục gửi về, chẳng hạn biết khu vực nào đang mất điện, khu vực nào đang quá tải để đưa ra quyết định phù hợp.
+
+Câu 8. Theo SGK, ở ngân hàng, dữ liệu được lưu trữ và khai thác thường xuyên là dữ liệu về
+A. những thay đổi nhiệt độ, độ ẩm của từng chi nhánh.
+*B. khách hàng, lượng tiền gửi vào, rút ra hằng ngày.
+C. các loại thuốc, vật tư y tế được mua, sử dụng.
+D. chỗ ngồi trên các chuyến bay, tàu xe.
+Lời giải: Ở ngân hàng là dữ liệu về khách hàng, lượng tiền gửi vào rút ra hằng ngày.
+
+Câu 9. Theo SGK, sự xuất hiện của các hệ thống nào nói riêng và Cách mạng Công nghiệp 4.0 nói chung đã giúp rất nhiều hoạt động quản lí thực hiện việc thu thập dữ liệu tự động?
+*A. Các hệ thống kết nối vạn vật (IoT).
+B. Các hệ thống sổ sách ghi chép bằng tay.
+C. Các hệ thống loa phát thanh.
+D. Các hệ thống máy in kim.
+Lời giải: Trong bối cảnh tự động hoá trên cơ sở máy tính, đặc biệt là sự xuất hiện của các hệ thống kết nối vạn vật (IoT) nói riêng và Cách mạng Công nghiệp 4.0 nói chung, rất nhiều hoạt động quản lí đã thực hiện việc thu thập dữ liệu tự động.
+
+Câu 10. Theo SGK Tin học 10, trong tin học, dữ liệu là
+A. ý nghĩa mà con người rút ra được sau khi xem một bảng số.
+B. chỉ các con số được ghi trong sổ sách.
+C. các thiết bị dùng để lưu trữ như ổ cứng, thẻ nhớ.
+*D. thông tin đã được đưa vào máy tính để máy tính có thể nhận biết và xử lí được.
+Lời giải: Trong tin học, dữ liệu là thông tin (âm thanh, hình ảnh, văn bản, số,...) đã được đưa vào máy tính để máy tính có thể nhận biết và xử lí được. Ý nghĩa của dữ liệu là thông tin.
+
+Câu 11. Theo SGK, công việc quản lí hồ sơ bệnh án được thực hiện tại
+A. ngân hàng.
+B. trung tâm dự báo thời tiết.
+*C. bệnh viện.
+D. phòng bán vé tàu xe.
+Lời giải: Trong phần khởi động, SGK nêu: quản lí hồ sơ bệnh án tại bệnh viện.
+
+Câu 12. Để quản lí kết quả học tập, nhà trường phải quản lí điểm của từng môn học. Theo SGK, điểm của mỗi môn học bao gồm
+A. chỉ điểm thi cuối năm.
+*B. điểm đánh giá thường xuyên, điểm đánh giá giữa kì, điểm đánh giá cuối kì,...
+C. chỉ điểm kiểm tra miệng và điểm thi học kì.
+D. điểm rèn luyện và điểm hạnh kiểm.
+Lời giải: Để quản lí kết quả học tập phải quản lí điểm của từng môn học bao gồm điểm đánh giá (ĐĐG) thường xuyên, ĐĐG giữa kì, ĐĐG cuối kì,...
+
+Câu 13. Vì sao trong các bài toán quản lí cần phải tổ chức lưu trữ dữ liệu?
+A. Vì dữ liệu đã lưu trữ thì không bao giờ cần thay đổi nữa.
+B. Vì lưu trữ dữ liệu là mục đích cuối cùng của mọi hoạt động quản lí.
+C. Vì máy tính chỉ làm việc được với dữ liệu ghi trên giấy.
+*D. Vì cần dùng dữ liệu đó để phục vụ các yêu cầu quản lí đa dạng.
+Lời giải: Bài toán quản lí là bài toán phổ biến; cần tổ chức lưu trữ dữ liệu để phục vụ các yêu cầu quản lí đa dạng. Dữ liệu còn có thể thay đổi khi cần; lưu trữ không phải mục đích cuối cùng, mục đích chính của quản lí là xử lí thông tin để ra quyết định.
+
+Câu 14. Phát biểu nào sau đây về thu thập dữ liệu tự động là SAI?
+*A. Thu thập dữ liệu tự động chỉ giảm bớt công sức, không giúp gì cho việc ra quyết định.
+B. Thu thập dữ liệu tự động giúp giảm bớt công sức thu thập dữ liệu.
+C. Thu thập dữ liệu tự động cung cấp một khối lượng dữ liệu lớn.
+D. Thu thập dữ liệu tự động được thực hiện nhờ máy tính và các thiết bị tự động.
+Lời giải: Theo SGK, thu thập dữ liệu tự động không chỉ giảm bớt công sức thu thập mà còn cung cấp một khối lượng dữ liệu lớn giúp nâng cao hiệu quả của việc ra các quyết định cần thiết. Vậy phát biểu "không giúp gì cho việc ra quyết định" là sai.
+
+Câu 15. Khi dùng công tơ điện tử, nhân viên điện lực không cần phải làm công việc nào sau đây?
+A. Bảo trì đường dây điện khi có sự cố.
+*B. Ghi số điện thủ công hằng tháng rồi nhập vào máy tính.
+C. Phân tích dữ liệu để biết khu vực nào đang quá tải.
+D. Đưa ra các quyết định phù hợp khi một khu vực mất điện.
+Lời giải: Với công tơ điện tử, nhân viên điện lực không cần phải ghi số thủ công hằng tháng rồi nhập vào máy tính, giảm bớt nhiều công sức làm hoá đơn tiền điện. Phân tích dữ liệu và ra quyết định vẫn cần làm.
+
+Câu 16. Theo SGK, so với việc quản lí kết quả học tập của học sinh, khối lượng dữ liệu được lưu trữ và khai thác thường xuyên ở nhiều lĩnh vực khác như bệnh viện, ngân hàng thường
+A. nhỏ hơn rất nhiều.
+B. bằng nhau.
+*C. lớn hơn rất nhiều.
+D. không đáng kể.
+Lời giải: SGK viết: trong thực tế, nhiều lĩnh vực hoạt động khác, khối lượng dữ liệu được lưu trữ và khai thác thường xuyên lớn hơn rất nhiều, chẳng hạn ở bệnh viện, ngân hàng, trung tâm dự báo thời tiết.
+
+Câu 17. Cách làm nào sau đây là thu thập dữ liệu tự động?
+*A. Máy quét thẻ đặt ở cổng trường tự ghi lại thời điểm mỗi học sinh vào trường và gửi về máy tính.
+B. Giáo viên đọc tên điểm danh, ghi vào sổ rồi cuối tuần nhập vào máy tính.
+C. Học sinh tự viết họ tên và giờ đến lớp vào một tờ giấy.
+D. Lớp trưởng đếm số bạn có mặt rồi báo lại cho giáo viên chủ nhiệm.
+Lời giải: Thu thập tự động là dữ liệu được thiết bị ghi nhận và gửi vào máy tính mà không cần người nhập thủ công. Các cách còn lại đều ghi chép, nhập dữ liệu thủ công.
+
+Câu 18. Máy tính lưu bảng điểm cuối kì môn Toán của một lớp. Sau khi xử lí bảng điểm, giáo viên biết được "Bạn Chi có điểm cuối kì cao nhất lớp". Nhận định nào sau đây đúng?
+A. "Bạn Chi có điểm cuối kì cao nhất lớp" là dữ liệu, còn bảng điểm là thông tin.
+B. Bảng điểm và câu nhận xét là một, không có gì khác nhau.
+*C. Bảng điểm trong máy tính là dữ liệu; "Bạn Chi có điểm cuối kì cao nhất lớp" là thông tin có được nhờ xử lí dữ liệu đó.
+D. Không thể rút ra thông tin gì từ một bảng điểm.
+Lời giải: Bảng điểm đã được đưa vào máy tính là dữ liệu. Xử lí dữ liệu (so sánh các điểm) cho ta hiểu biết mới "Chi có điểm cao nhất", đó là thông tin.
+
+Câu 19. Bảng điểm học kì môn Toán của bốn bạn: Lan 8, Minh 5, Hoa 9, Nam 6. Danh sách các bạn xếp theo điểm học kì từ cao xuống thấp là
+A. Lan, Minh, Hoa, Nam.
+B. Minh, Nam, Lan, Hoa.
+C. Hoa, Nam, Lan, Minh.
+*D. Hoa, Lan, Nam, Minh.
+Lời giải: Điểm từ cao xuống thấp: Hoa 9, Lan 8, Nam 6, Minh 5.
+
+Câu 20. Cho đoạn chương trình sau:
+```python
+diem = [8, 5, 9, 6, 7]
+dem = 0
+for d in diem:
+    if d >= 7:
+        dem = dem + 1
+print(dem)
+```
+Chương trình in ra kết quả nào?
+A. 5
+*B. 3
+C. 2
+D. 4
+Lời giải: Các điểm lớn hơn hoặc bằng 7 là 8, 9, 7 nên dem = 3. Điểm 5 và 6 không được đếm.
+
+Câu 21. Cho đoạn chương trình sau:
+```python
+ten = ["An", "Bình", "Chi", "Dũng"]
+diem = [8, 5, 9, 7]
+for i in range(len(ten)):
+    if diem[i] >= 8:
+        print(ten[i])
+```
+Chương trình in ra kết quả nào?
+A. Chi rồi An, mỗi tên trên một dòng.
+B. An, Chi, Dũng, mỗi tên trên một dòng.
+*C. An rồi Chi, mỗi tên trên một dòng.
+D. Bình rồi Dũng, mỗi tên trên một dòng.
+Lời giải: Duyệt i = 0, 1, 2, 3 theo thứ tự danh sách. Chỉ An (8) và Chi (9) có điểm lớn hơn hoặc bằng 8, nên in An trước, Chi sau. Dũng có 7 nên không được in.
+
+Câu 22. Một cửa hàng tạp hoá muốn biết mặt hàng nào sắp hết để kịp đặt thêm. Cách làm nào sau đây phù hợp nhất?
+*A. Lưu trữ dữ liệu về số lượng hàng nhập vào, bán ra của từng mặt hàng rồi tính lượng hàng còn lại.
+B. Chỉ ghi tổng số tiền bán được của cửa hàng vào cuối mỗi ngày.
+C. Xoá toàn bộ dữ liệu bán hàng của ngày hôm trước để máy tính đỡ tốn chỗ lưu trữ.
+D. Chủ cửa hàng cố gắng tự ghi nhớ lượng hàng còn lại của từng mặt hàng.
+Lời giải: Phải lưu trữ dữ liệu về hàng nhập, hàng bán của từng mặt hàng; từ đó tính toán được lượng hàng còn lại và quyết định đặt thêm. Chỉ có tổng tiền thì không biết từng mặt hàng còn bao nhiêu.
+
+Câu 23. Một phòng bán vé tàu hoả cần quản lí chỗ ngồi trên các chuyến tàu. Nhóm dữ liệu nào sau đây cần được lưu trữ?
+A. Nhiệt độ, độ ẩm, hướng và cường độ gió trên tuyến đường tàu chạy.
+B. Điểm đánh giá thường xuyên, giữa kì, cuối kì của hành khách.
+C. Lượng điện tiêu thụ và độ lệch pha của từng toa tàu.
+*D. Các chuyến tàu (ngày giờ chạy, ga đi, ga đến), các chỗ ngồi, chỗ nào đã bán và thông tin người mua vé.
+Lời giải: Để quản lí chỗ ngồi cần biết có những chuyến tàu nào, mỗi chuyến có những chỗ nào, chỗ nào đã bán cho ai. Các dữ liệu khác không phục vụ việc quản lí chỗ ngồi.
+
+Câu 24. Để so sánh kết quả, giáo viên tính điểm trung bình cuối kì môn Toán của nhóm bốn bạn có điểm lần lượt là 8, 5, 9, 6. Điểm trung bình đó là
+A. 6,5
+*B. 7
+C. 7,5
+D. 28
+Lời giải: (8 + 5 + 9 + 6) : 4 = 28 : 4 = 7. Đây là công việc tính toán từ dữ liệu đã có.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cô giáo môn Toán ghi điểm của lớp 11A vào sổ điểm. Sau đó cô phát hiện: bạn Nguyễn Kì Duyên bị ghi điểm 0 ở một cột đánh giá thường xuyên vì hôm đó nghỉ học có lí do; trong danh sách có tên Dương Hồng Anh nhưng tên đúng của bạn là Dương Hoàng Anh.
+a) Xoá điểm 0 của bạn Nguyễn Kì Duyên là một việc cập nhật dữ liệu. (Đ)
+b) Sửa tên Dương Hồng Anh thành Dương Hoàng Anh là chỉnh sửa dữ liệu. (Đ)
+c) Khi xoá điểm 0 thì phải xoá luôn cả điểm đánh giá cuối kì của bạn Nguyễn Kì Duyên. (S)
+d) Việc ghi chép điểm không bao giờ có sai sót, nhầm lẫn nên không cần cập nhật dữ liệu. (S)
+Lời giải: a) Thêm, xoá, chỉnh sửa dữ liệu đều gọi chung là cập nhật dữ liệu. b) Đúng, đây là ví dụ trong SGK. c) Chỉ xoá điểm 0 bị ghi sai, các điểm khác vẫn giữ nguyên. d) SGK nêu việc ghi chép điểm có thể có sai sót, nhầm lẫn nên có thể phải xoá hoặc sửa dữ liệu.
+
+Câu 2. Nhà trường có danh sách lớp gồm An, Bình, Chi; bảng điểm cuối kì môn Toán: An 8, Bình 5, Chi 9; bảng điểm cuối kì môn Tin học: An 10, Bình 6, Chi 10. Nhà trường cần lập bảng điểm chung có cả hai môn cho lớp này.
+a) Lập bảng điểm chung đòi hỏi ghép dữ liệu từ các bảng điểm môn học theo danh sách lớp. (Đ)
+b) Trong bảng điểm chung, dòng của Bình có điểm Toán là 5 và điểm Tin học là 6. (Đ)
+c) Trong ba bạn, An là bạn có tổng điểm hai môn cao nhất. (S)
+d) Sau khi ghép, điểm trong bảng điểm môn Toán và bảng điểm môn Tin học bị thay đổi theo bảng chung. (S)
+Lời giải: a) Đúng theo SGK. b) Bình: Toán 5, Tin học 6. c) Tổng điểm: An 8 + 10 = 18, Bình 5 + 6 = 11, Chi 9 + 10 = 19; Chi cao nhất. d) Ghép chỉ lấy dữ liệu từ các bảng môn học để lập bảng mới, không làm thay đổi dữ liệu của các bảng đó.
+
+Câu 3. Lớp 11B có 40 học sinh. Kết quả môn Toán cả năm: 12 bạn xếp loại Tốt, 18 bạn Khá, 10 bạn Đạt, không có bạn nào Chưa đạt. Giáo viên lập bảng phân loại gồm số lượng và tỉ lệ từng loại.
+a) Việc phân tích, thống kê, tính toán từ bảng điểm để lập bảng phân loại này là khai thác thông tin từ dữ liệu đã có. (Đ)
+b) Tỉ lệ học sinh xếp loại Tốt là 30%. (Đ)
+c) Tỉ lệ học sinh xếp loại Khá là 18%. (S)
+d) Tổng tỉ lệ học sinh xếp loại Đạt và Chưa đạt là 30%. (S)
+Lời giải: a) Đúng theo SGK. b) 12 : 40 = 0,3 = 30%. c) 18 : 40 = 45%, không phải 18% (18 là số lượng). d) Đạt 10 : 40 = 25%, Chưa đạt 0%; tổng 25%.
+
+Câu 4. Một siêu thị lớn mỗi ngày có hàng nghìn khách, mỗi khách mua hàng chục mặt hàng. Siêu thị dán mã vạch lên bao bì hàng hoá và dùng đầu đọc mã vạch ở các quầy thanh toán.
+a) Người thu tiền không cần nhập dữ liệu, chỉ cần đưa hàng qua đầu đọc mã vạch. (Đ)
+b) Mã vạch dán trên bao bì mang thông tin về mặt hàng. (Đ)
+c) Toàn bộ dữ liệu về hàng hoá và doanh thu vẫn phải được nhân viên nhập lại vào máy tính vào cuối mỗi ngày. (S)
+d) Đầu đọc mã vạch là thiết bị ra của máy tính. (S)
+Lời giải: a), b) Đúng theo SGK: đầu đọc đọc mã và gửi cho máy tính để lập đơn hàng. c) Toàn bộ dữ liệu về hàng hoá cùng doanh thu được lưu trữ tự động, không phải nhập lại. d) Máy đọc mã vạch là thiết bị vào vì nó đưa dữ liệu vào máy tính (Tin học 11, Bài 5).

@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, sau bài thực hành tìm kiếm thông tin trên Internet, em sử dụng được máy tìm kiếm trên PC và thiết bị số thông minh bằng cách nào?
+A. Chỉ bằng cách gõ từ khoá trên máy tính để bàn.
+*B. Gõ từ khoá hoặc bằng tiếng nói.
+C. Chỉ bằng cách chụp ảnh đối tượng cần tìm.
+D. Chỉ bằng tiếng nói trên điện thoại thông minh.
+Lời giải: Mục tiêu của bài: sử dụng được máy tìm kiếm trên PC và thiết bị số thông minh bằng cách gõ từ khoá hoặc bằng tiếng nói.
+
+Câu 2. Bước khởi động công cụ tìm kiếm trên máy tính theo SGK gồm những thao tác nào?
+A. Mở File Explorer rồi gõ tên thông tin cần tìm vào thanh địa chỉ.
+B. Mở Google Drive rồi tải tệp cần tìm lên ổ đĩa trực tuyến.
+C. Mở hộp thoại Open rồi chọn tệp chứa thông tin cần tìm.
+*D. Mở trình duyệt Internet rồi gõ địa chỉ URL máy tìm kiếm, chẳng hạn Google.com.
+Lời giải: Bước 1 (khởi động công cụ tìm kiếm): mở trình duyệt Internet trên máy tính, gõ địa chỉ URL máy tìm kiếm, chẳng hạn Google.com.
+
+Câu 3. Sau khi nhập từ khoá bằng bàn phím vào ô tìm kiếm, em nhấn phím nào để máy tìm kiếm bắt đầu tìm?
+*A. Enter.
+B. Esc.
+C. Delete.
+D. Tab.
+Lời giải: Nhập từ khoá bằng bàn phím rồi nhấn phím Enter để tìm kiếm.
+
+Câu 4. Đọc kết quả tìm kiếm thấy chưa được như ý muốn, theo hướng dẫn của SGK em nên làm gì?
+A. Kết luận rằng thông tin đó không có trên Internet.
+B. Chọn ngay kết quả đầu tiên vì đó chắc chắn là thông tin đúng.
+*C. Quay lại bước nhập từ khoá, tìm lại với từ khoá khác.
+D. Tắt trình duyệt rồi khởi động lại máy tính.
+Lời giải: Nếu kết quả tìm kiếm chưa được như ý muốn, quay lại bước nhập từ khoá với từ khoá khác để việc tìm kiếm hiệu quả hơn.
+
+Câu 5. Để tìm kiếm bằng tiếng nói, em nháy chuột vào đâu trên trang máy tìm kiếm?
+A. Biểu tượng loa ở góc dưới trang.
+B. Biểu tượng bàn phím trong ô tìm kiếm.
+*C. Biểu tượng micro cạnh ô nhập từ khoá tìm kiếm.
+D. Nút Công cụ ở bên phải trang kết quả.
+Lời giải: Nháy chuột vào biểu tượng micro cạnh ô nhập từ khoá tìm kiếm, sau đó đọc từ khoá.
+
+Câu 6. Theo SGK, khi tìm kiếm bằng tiếng nói, máy tìm kiếm hiển thị kết quả tìm kiếm vào lúc nào?
+*A. Sau khi em dừng đọc từ khoá.
+B. Chỉ sau khi em gõ lại từ khoá bằng bàn phím.
+C. Chỉ sau khi em khởi động lại trình duyệt.
+D. Chỉ sau khi em chọn dạng kết quả Video.
+Lời giải: Sau khi nháy vào biểu tượng micro và đọc từ khoá tìm kiếm, sau khi dừng đọc, máy tìm kiếm sẽ hiển thị kết quả tìm kiếm.
+
+Câu 7. Khi tìm kiếm bằng tiếng nói, máy tìm kiếm tự động điền từ khoá vào ô tìm kiếm sau khi em đọc. Nếu từ khoá được điền không khớp với điều em đã đọc thì em nên làm gì?
+A. Nhấn tổ hợp phím Ctrl + V để dán từ khoá cũ.
+B. Chọn dạng kết quả Hình ảnh.
+C. Chuyển sang dùng phần mềm dịch.
+*D. Thực hiện lại bước tìm kiếm bằng tiếng nói để đọc lại từ khoá.
+Lời giải: Kiểm tra từ khoá được tự động điền sau khi đọc; nếu không khớp, thực hiện lại bước tìm bằng tiếng nói để đọc lại từ khoá.
+
+Câu 8. Bạn Nam chỉ muốn xem các kết quả là video về thí nghiệm vật lí. Sau khi gõ từ khoá, Nam nên làm gì?
+A. Đặt toàn bộ từ khoá trong dấu nháy kép.
+*B. Chọn dạng phân loại kết quả tìm kiếm là Video.
+C. Tìm lại bằng tiếng nói với cùng từ khoá.
+D. Đổi sang một trình duyệt khác.
+Lời giải: Có thể tìm kiếm thông tin dạng hình ảnh, tin tức hay video bằng cách chọn dạng phân loại kết quả tìm kiếm tương ứng.
+
+Câu 9. Theo SGK, để yêu cầu máy tìm kiếm trả về kết quả dưới dạng tệp .pdf, em bổ sung cụm từ nào vào sau từ khoá cần tìm?
+*A. `filetype:pdf`
+B. `"pdf"`
+C. `type=pdf`
+D. `file-pdf`
+Lời giải: Nhập từ khoá cần tìm và bổ sung cụm từ filetype:pdf để tìm thông tin dưới dạng tệp .pdf.
+
+Câu 10. Theo SGK, khi tìm thông báo tuyển sinh của một trường Đại học, vì sao người dùng có thể yêu cầu tìm dưới dạng tệp .pdf?
+A. Vì tệp .pdf luôn có dung lượng nhỏ hơn trang web.
+B. Vì máy tìm kiếm không tìm được trang web thông thường.
+*C. Để xem được nội dung thông báo đó bằng văn bản.
+D. Để tệp tự động được tải lên ổ đĩa trực tuyến.
+Lời giải: Khi tìm thông báo của một tổ chức, đơn vị, để nâng cao tính chính xác và hiệu quả, có thể yêu cầu tìm dưới dạng tệp .pdf để xem được nội dung thông báo đó bằng văn bản.
+
+Câu 11. Ở bước chọn máy tìm kiếm để trải nghiệm, SGK gợi ý dùng từ khoá nào để tìm các máy tìm kiếm được đánh giá tốt?
+A. "trình duyệt" kết hợp với "mới nhất".
+*B. "máy tìm kiếm" hay "công cụ tìm kiếm" kết hợp với "tốt nhất" hay "phổ biến nhất".
+C. "hệ điều hành" kết hợp với "miễn phí".
+D. "ổ đĩa trực tuyến" kết hợp với "dung lượng lớn".
+Lời giải: Gợi ý của SGK: dùng từ khoá "máy tìm kiếm" hay "công cụ tìm kiếm", kết hợp với các từ khoá "tốt nhất" hay "phổ biến nhất".
+
+Câu 12. Theo SGK, việc đặt từ khoá cần tìm trong dấu nháy kép có tác dụng gì?
+A. Mở rộng phạm vi tìm kiếm để có nhiều kết quả hơn.
+B. Chỉ hiển thị kết quả là hình ảnh.
+C. Tự động dịch từ khoá sang tiếng Anh.
+*D. Thu hẹp phạm vi tìm kiếm, cho kết quả tìm kiếm chính xác hơn.
+Lời giải: Đặt từ khoá cần tìm trong dấu nháy kép là cách thông dụng để thu hẹp phạm vi tìm kiếm, cho kết quả chính xác hơn.
+
+Câu 13. Theo SGK, vì sao xây dựng từ khoá tìm kiếm là một kĩ năng quan trọng?
+A. Vì giúp máy tính chạy nhanh hơn.
+B. Vì giúp tải tệp lên ổ đĩa trực tuyến nhanh hơn.
+C. Vì giúp máy tìm kiếm không cần kết nối Internet.
+*D. Vì làm tăng độ chính xác, hiệu quả và tiết kiệm thời gian tìm kiếm.
+Lời giải: Xây dựng từ khoá tìm kiếm là một trong những kĩ năng quan trọng làm tăng độ chính xác, hiệu quả và tiết kiệm thời gian tìm kiếm.
+
+Câu 14. Trong nhiệm vụ trải nghiệm và so sánh các máy tìm kiếm, sau khi đọc các kết quả tìm được, SGK yêu cầu em chọn và ghi lại thông tin gì?
+A. Mật khẩu của các tài khoản máy tìm kiếm.
+*B. Địa chỉ URL của ba công cụ/máy tìm kiếm được chọn để trải nghiệm.
+C. Tên của mười trang web xuất hiện đầu tiên.
+D. Số lượng kết quả mà máy tìm kiếm tìm được.
+Lời giải: Đọc thông tin từ các kết quả tìm được, chọn và ghi lại địa chỉ URL của ba công cụ/máy tìm kiếm được đánh giá là phổ biến nhất hoặc tốt nhất.
+
+Câu 15. Theo các ví dụ SGK gợi ý cho bảng so sánh tính năng cơ bản của các máy tìm kiếm, nội dung nào sau đây KHÔNG thuộc các gợi ý đó?
+A. Có cho phép tìm kiếm bằng giọng nói hay không.
+B. Có phân loại kết quả tìm kiếm như tin tức, hình ảnh, video hay không.
+*C. Có cho phép tải tệp lên ổ đĩa trực tuyến hay không.
+D. Có cho phép tìm dưới dạng tệp tin, chẳng hạn .pdf hay không.
+Lời giải: SGK gợi ý so sánh: tìm bằng giọng nói, phân loại kết quả (tin tức, hình ảnh, video...), tìm dưới dạng tệp tin (.pdf). Tải tệp lên ổ đĩa trực tuyến là tính năng của dịch vụ lưu trữ, không phải của máy tìm kiếm.
+
+Câu 16. Dịch vụ lưu trữ và chia sẻ tệp tin trên Internet còn được gọi là dịch vụ gì?
+*A. Lưu trữ đám mây.
+B. Mạng cục bộ.
+C. Thư điện tử.
+D. Học liệu mở.
+Lời giải: Dịch vụ lưu trữ và chia sẻ tệp tin trên Internet còn được gọi là dịch vụ "Lưu trữ đám mây".
+
+Câu 17. Theo phần Vận dụng của bài, em sử dụng máy tìm kiếm để tìm hiểu thông tin về nghề nghiệp mơ ước dưới những dạng nào?
+*A. Văn bản, hình ảnh và video.
+B. Chỉ văn bản.
+C. Chỉ tệp .pdf.
+D. Chỉ âm thanh.
+Lời giải: Vận dụng: sử dụng máy tìm kiếm để tìm hiểu thông tin về nghề nghiệp mơ ước dưới các dạng văn bản, hình ảnh và video.
+
+Câu 18. Trước khi dùng Google Drive để lưu trữ và chia sẻ tệp trong nhóm, mỗi thành viên cần đảm bảo điều gì?
+A. Đã cài đặt máy in vào máy tính.
+B. Đã có micro để nói chuyện với nhau.
+C. Đã sao chép tất cả tệp vào USB.
+*D. Đã đăng kí tài khoản với nhà cung cấp dịch vụ (tài khoản Google).
+Lời giải: Trước tiên cần đảm bảo mọi thành viên trong nhóm đã đăng kí tài khoản với nhà cung cấp dịch vụ, chẳng hạn tài khoản Google khi muốn sử dụng Google Drive.
+
+Câu 19. Dịch vụ lưu trữ trực tuyến nào do Microsoft cung cấp?
+A. Google Drive.
+*B. One Drive.
+C. iCloud.
+D. Dropbox.
+Lời giải: Google có Google Drive, Microsoft có One Drive, Apple có iCloud, Dropbox có ứng dụng cùng tên.
+
+Câu 20. Để tải một tệp từ máy tính lên Google Drive, thao tác đầu tiên theo SGK là nháy chuột vào lệnh nào ở góc trên bên trái cửa sổ Google Drive?
+A. Thùng rác.
+B. Gần đây.
+*C. + Mới.
+D. Bộ nhớ.
+Lời giải: Nháy chuột vào lệnh + Mới ở góc trên bên trái, chọn Tải tệp lên, rồi chọn tệp trong hộp thoại Open và nháy Open.
+
+Câu 21. Khái niệm học liệu mở được dùng rộng rãi khi cơ sở giáo dục nào đưa toàn bộ nội dung giảng dạy của mình lên Internet để sử dụng miễn phí vào năm 2002?
+A. Đại học Oxford của Anh.
+B. Bộ Giáo dục và Đào tạo Việt Nam.
+*C. Học viện Công nghệ Massachusetts của Mỹ.
+D. Đại học Bắc Kinh của Trung Quốc.
+Lời giải: Theo SGK Tin học 10, năm 2002 Học viện Công nghệ Massachusetts của Mỹ đưa toàn bộ nội dung giảng dạy lên Internet để sử dụng miễn phí.
+
+Câu 22. Khi tìm kiếm bằng từ khoá nhập từ bàn phím, bàn phím dùng để nhập từ khoá vào máy tính. Theo SGK Tin học 11, bàn phím thuộc loại thiết bị nào?
+*A. Thiết bị vào.
+B. Thiết bị ra.
+C. Dịch vụ lưu trữ trực tuyến.
+D. Phần mềm chạy trên Internet.
+Lời giải: Thiết bị vào cho phép nhập dữ liệu vào máy tính như bàn phím, chuột, máy đọc mã vạch, máy quét ảnh, camera số; thiết bị ra chuyển thông tin từ máy tính ra ngoài như màn hình, máy in, máy chiếu.
+
+Câu 23. Em dùng máy tìm kiếm ngay trên trình duyệt mà không cần cài đặt thêm phần mềm nào vào máy. Theo cách phân loại đã học, đây là ví dụ về loại phần mềm nào?
+A. Phần mềm nguồn mở cài trên máy.
+B. Hệ điều hành.
+C. Trình điều khiển thiết bị.
+*D. Phần mềm chạy trên Internet.
+Lời giải: Phần mềm chạy trên Internet là phần mềm cho phép sử dụng qua Internet mà không cần phải cài đặt vào máy.
+
+Câu 24. Theo SGK Tin học 10, trong Google Dịch, muốn đảo lại vai trò của ngôn ngữ nguồn và ngôn ngữ đích, em nháy chuột vào biểu tượng nào?
+A. Biểu tượng micro.
+*B. Biểu tượng ⇄.
+C. Biểu tượng loa.
+D. Biểu tượng ×.
+Lời giải: Đảo lại vai trò của ngôn ngữ nguồn và đích bằng cách nháy chuột vào biểu tượng ⇄.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm của Minh thực hiện nhiệm vụ trải nghiệm và so sánh các máy tìm kiếm phổ biến.
+a) Nhóm có thể dùng chính máy tìm kiếm mà mình quen sử dụng để tìm các máy tìm kiếm được đánh giá tốt. (Đ)
+b) Khi trải nghiệm, nhóm có thể gõ từ khoá để tìm thông tin mình quan tâm như đội bóng, ban nhạc, thời tiết hay kì quan thiên nhiên. (Đ)
+c) Chỉ cần trải nghiệm một máy tìm kiếm là đủ để rút ra kết luận chung về mọi máy tìm kiếm. (S)
+d) Sau khi điền đầy đủ bảng so sánh, nhóm rút ra kết luận và chia sẻ với bạn bè các thông tin thu được. (Đ)
+Lời giải: a) Đúng: bước chọn máy tìm kiếm dùng công cụ tìm kiếm quen sử dụng. b) Đúng: SGK gợi ý đội bóng, ban nhạc, thời tiết, kì quan thiên nhiên. c) Sai: phải lặp lại các thao tác với các máy tìm kiếm còn lại rồi so sánh. d) Đúng: bước cuối là đọc lại bảng, rút ra kết luận và chia sẻ.
+
+Câu 2. Nhóm học tập của Lan dùng Google Drive để chia sẻ tệp "Kế hoạch Nhóm.docx" cho các thành viên.
+a) Quyền chỉnh sửa cho phép người được chia sẻ xem, nhận xét và thực hiện mọi thao tác như chỉnh sửa, xoá, tạo mới, đổi tên. (Đ)
+b) Người được chia sẻ với quyền nhận xét có thể xoá tệp. (S)
+c) Sau khi chia sẻ, Lan có thể huỷ bỏ việc chia sẻ hoặc thay đổi chế độ chia sẻ. (Đ)
+d) Để chia sẻ, Lan nháy nút phải chuột vào tệp, chọn Chia sẻ rồi nhập địa chỉ thư điện tử của các thành viên. (Đ)
+Lời giải: a) Đúng: quyền chỉnh sửa là quyền cao nhất. b) Sai: quyền nhận xét chỉ được xem và nhận xét. c) Đúng: người dùng có thể huỷ chia sẻ hoặc thay đổi chế độ chia sẻ. d) Đúng: theo các bước chia sẻ tệp trên Google Drive.
+
+Câu 3. Khoa tìm được một tệp PDF tiếng Anh trên Internet và muốn dùng Google Dịch để dịch sang tiếng Việt.
+a) Khoa có thể nháy Tài liệu rồi nháy nút Tìm tệp trên máy tính của bạn để chọn tệp PDF cần dịch. (Đ)
+b) Sau khi chọn tệp, Khoa nháy nút Dịch để dịch. (Đ)
+c) Bản dịch của máy luôn chính xác tuyệt đối nên có thể dùng ngay mà không cần xem lại. (S)
+d) Nháy vào biểu tượng loa lần thứ hai thì máy đọc nhanh hơn lần thứ nhất. (S)
+Lời giải: a) Đúng và b) Đúng: nhập từ tệp (Word, Excel, PowerPoint, PDF) bằng Tài liệu, chọn tệp rồi nháy Dịch. c) Sai: bản dịch có thể chưa trau chuốt, còn nhầm, chỉ dùng để hỗ trợ. d) Sai: nháy lần hai thì máy đọc chậm hơn.
+
+Câu 4. Xét các nhận định về việc tìm kiếm thông tin trên Internet.
+a) Ngày nay, mọi thông tin đều chắc chắn tìm thấy được trên Internet. (S)
+b) Máy tìm kiếm có thể sử dụng được cả trên PC và trên thiết bị số thông minh như điện thoại. (Đ)
+c) Kết quả đứng đầu danh sách luôn là thông tin chính xác nhất nên không cần đọc, đối chiếu các kết quả khác. (S)
+d) Tham khảo các "thủ thuật tìm kiếm" trên Internet giúp nâng cao kĩ năng tìm kiếm. (Đ)
+Lời giải: a) Sai: có những thông tin không được đưa lên Internet (thông tin cá nhân, bí mật, tài liệu chưa số hoá...). b) Đúng: bài học hướng dẫn dùng máy tìm kiếm trên PC và thiết bị số thông minh. c) Sai: cần đọc kết quả, nếu chưa như ý thì tìm lại với từ khoá khác. d) Đúng: SGK khuyên tham khảo các thủ thuật tìm kiếm.

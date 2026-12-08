@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, việc xác lập các lựa chọn theo tiêu chí tìm kiếm nhằm mục đích gì?
+A. Tăng tốc độ đường truyền Internet.
+B. Giảm dung lượng ổ đĩa cứng của máy tính.
+*C. Nâng cao hiệu quả tìm kiếm thông tin.
+D. Bảo vệ máy tính khỏi phần mềm độc hại.
+Lời giải: Mục tiêu của bài: xác lập được các lựa chọn theo tiêu chí tìm kiếm để nâng cao hiệu quả tìm kiếm thông tin.
+
+Câu 2. Khi khởi động công cụ tìm kiếm, SGK hướng dẫn gõ Google.com. Google.com là gì?
+*A. Địa chỉ URL của một máy tìm kiếm.
+B. Tên của một hệ điều hành.
+C. Tên của một tệp văn bản.
+D. Tên của một thiết bị vào.
+Lời giải: Bước khởi động công cụ tìm kiếm: gõ địa chỉ URL máy tìm kiếm, chẳng hạn Google.com.
+
+Câu 3. Để sử dụng máy tìm kiếm trên máy tính, trước tiên em cần mở phần mềm nào?
+A. Phần mềm soạn thảo văn bản.
+B. File Explorer.
+C. Phần mềm bảng tính.
+*D. Trình duyệt Internet.
+Lời giải: Bước 1: mở trình duyệt Internet trên máy tính rồi gõ địa chỉ URL máy tìm kiếm.
+
+Câu 4. Nội dung em nhập vào ô tìm kiếm để máy tìm kiếm tìm thông tin được gọi là gì?
+A. Địa chỉ URL.
+*B. Từ khoá.
+C. Tên tệp.
+D. Mật khẩu.
+Lời giải: Em nhập từ khoá (bằng bàn phím hoặc bằng tiếng nói) vào ô tìm kiếm, chẳng hạn "tuyển sinh Đại học Dược Hà Nội 2022".
+
+Câu 5. Khi tìm kiếm bằng tiếng nói, sau khi em dừng đọc từ khoá thì máy tìm kiếm sẽ làm gì?
+A. Yêu cầu em gõ lại từ khoá bằng bàn phím.
+*B. Hiển thị kết quả tìm kiếm cho từ khoá vừa đọc.
+C. Dịch từ khoá sang tiếng Anh rồi dừng lại.
+D. Lưu lời đọc thành tệp âm thanh trên máy tính.
+Lời giải: Nháy vào biểu tượng micro, đọc từ khoá; sau khi dừng đọc, máy tìm kiếm sẽ hiển thị kết quả tìm kiếm.
+
+Câu 6. Theo SGK Tin học 11, một số nhà cung cấp dịch vụ lưu trữ trực tuyến còn cho phép mở và chỉnh sửa trực tuyến các tệp được tạo ra bởi loại ứng dụng nào?
+A. Các trò chơi điện tử.
+B. Các trình điều khiển thiết bị.
+C. Các phần mềm diệt virus.
+*D. Các ứng dụng văn phòng.
+Lời giải: Một số nhà cung cấp dịch vụ cho phép mở và chỉnh sửa trực tuyến các tệp được tạo ra bởi các ứng dụng văn phòng (phần mềm soạn thảo văn bản, bảng tính, trình chiếu...).
+
+Câu 7. Biểu tượng micro dùng để tìm kiếm bằng tiếng nói nằm ở đâu trên trang máy tìm kiếm?
+*A. Cạnh ô nhập từ khoá tìm kiếm.
+B. Trong thùng rác của máy tính.
+C. Trên hộp thoại Open.
+D. Trong danh sách kết quả tìm kiếm.
+Lời giải: Nháy chuột vào biểu tượng micro cạnh ô nhập từ khoá tìm kiếm để tìm kiếm bằng tiếng nói.
+
+Câu 8. Theo SGK, có thể tìm kiếm thông tin dạng hình ảnh, tin tức hay video bằng cách nào?
+A. Đổi sang một trình duyệt khác.
+B. Đặt toàn bộ từ khoá trong dấu nháy kép.
+*C. Chọn dạng phân loại kết quả tìm kiếm tương ứng.
+D. Chuyển sang tìm kiếm bằng tiếng nói.
+Lời giải: Có thể tìm kiếm thông tin dạng hình ảnh, tin tức hay video bằng cách chọn dạng phân loại kết quả tìm kiếm tương ứng.
+
+Câu 9. Minh muốn tìm văn bản thông báo của Sở Giáo dục và Đào tạo dưới dạng tệp .pdf. Theo cách SGK hướng dẫn, Minh nên nhập vào ô tìm kiếm nội dung nào?
+A. `thông báo Sở Giáo dục và Đào tạo pdf.com`
+B. `thông báo Sở Giáo dục và Đào tạo type=pdf`
+C. `thông báo Sở Giáo dục và Đào tạo file:pdf`
+*D. `thông báo Sở Giáo dục và Đào tạo filetype:pdf`
+Lời giải: Để tìm thông tin dưới dạng tệp .pdf, nhập từ khoá cần tìm và bổ sung cụm từ filetype:pdf.
+
+Câu 10. Tìm với từ khoá `tuyển sinh Đại học Dược Hà Nội`, kết quả có cả thông báo tuyển sinh của các trường Đại học khác. Theo gợi ý của SGK, em nên sửa từ khoá như thế nào để tìm chính xác hơn?
+A. Bỏ tên trường, chỉ giữ từ "tuyển sinh".
+*B. Đặt tên trường Đại học cần tìm trong dấu nháy kép.
+C. Viết toàn bộ từ khoá bằng chữ in hoa.
+D. Thêm nhiều từ không liên quan vào từ khoá.
+Lời giải: Để tìm chính xác hơn, tên trường Đại học cần tìm nên đặt trong dấu nháy kép, ví dụ: tuyển sinh "đại học Dược Hà Nội".
+
+Câu 11. Theo SGK, kĩ năng nào là một trong những kĩ năng quan trọng làm tăng độ chính xác, hiệu quả và tiết kiệm thời gian tìm kiếm?
+*A. Xây dựng từ khoá tìm kiếm.
+B. Gõ bàn phím thật nhanh.
+C. Dùng màn hình có độ phân giải cao.
+D. Mở thật nhiều thẻ trình duyệt cùng lúc.
+Lời giải: Xây dựng từ khoá tìm kiếm là một trong những kĩ năng quan trọng làm tăng độ chính xác, hiệu quả và tiết kiệm thời gian tìm kiếm.
+
+Câu 12. Khi trải nghiệm các máy tìm kiếm, SGK gợi ý em gõ từ khoá để tìm loại thông tin nào?
+A. Mật khẩu thư điện tử của bạn bè.
+B. Số tài khoản ngân hàng của người thân.
+*C. Thông tin em quan tâm như đội bóng, ban nhạc, thời tiết hay kì quan thiên nhiên.
+D. Thông tin cá nhân của người lạ trên mạng xã hội.
+Lời giải: SGK gợi ý gõ từ khoá để tìm một thông tin mà em quan tâm (đội bóng, ban nhạc, thời tiết hay kì quan thiên nhiên...).
+
+Câu 13. Trong nhiệm vụ trải nghiệm và so sánh, SGK đề nghị em chọn và trải nghiệm bao nhiêu công cụ/máy tìm kiếm?
+*A. Ba.
+B. Một.
+C. Hai.
+D. Năm.
+Lời giải: Chọn và ghi lại địa chỉ URL của ba công cụ/máy tìm kiếm, trải nghiệm máy thứ nhất rồi lặp lại với hai máy tìm kiếm còn lại.
+
+Câu 14. Sau khi chia sẻ một tệp trên ổ đĩa trực tuyến, chủ sở hữu tệp có thể làm gì?
+A. Không thể thay đổi gì nữa.
+B. Chỉ có thể xoá tệp đi.
+*C. Huỷ bỏ việc chia sẻ hoặc thay đổi chế độ chia sẻ.
+D. Chỉ có thể chia sẻ thêm, không thể huỷ.
+Lời giải: Sau khi chia sẻ thư mục, tệp, người dùng có thể huỷ bỏ việc chia sẻ này hoặc thay đổi chế độ chia sẻ.
+
+Câu 15. Theo SGK Tin học 10, Google Dịch cho phép dịch từ những loại tệp nào?
+A. Chỉ tệp ảnh.
+B. Chỉ tệp âm thanh.
+C. Chỉ tệp video.
+*D. Tệp Word, Excel, PowerPoint hay PDF.
+Lời giải: Khi nhập từ tệp, tệp được chọn có thể là tệp văn bản Word, bảng tính Excel, trình chiếu PowerPoint hay tệp PDF.
+
+Câu 16. Có ý kiến cho rằng "Ngày nay, tất cả mọi thông tin đều có thể tìm thấy trên Internet". Nhận xét nào sau đây hợp lí?
+A. Hoàn toàn đúng, vì Internet chứa mọi thông tin trên thế giới.
+*B. Không hoàn toàn đúng, vì có những thông tin không được đưa lên Internet như thông tin cá nhân, thông tin bí mật.
+C. Hoàn toàn sai, vì Internet không có thông tin hữu ích.
+D. Chỉ đúng với thông tin viết bằng tiếng Anh.
+Lời giải: Lượng thông tin trên Internet rất lớn nhưng không phải mọi thông tin đều được đưa lên (thông tin cá nhân, bí mật, tài liệu chưa số hoá...); người dùng cũng cần kĩ năng tìm kiếm để tìm được thông tin cần thiết.
+
+Câu 17. Dịch vụ lưu trữ trực tuyến nào do Apple cung cấp?
+A. One Drive.
+*B. iCloud.
+C. Google Drive.
+D. Dropbox.
+Lời giải: Google có Google Drive, Microsoft có One Drive, Apple có iCloud, Dropbox có ứng dụng cùng tên.
+
+Câu 18. Khi chia sẻ tệp trên ổ đĩa trực tuyến, chế độ nào cho phép người được chia sẻ xem và nhận xét nhưng không được chỉnh sửa tệp?
+*A. Người nhận xét.
+B. Người chỉnh sửa.
+C. Chủ sở hữu.
+D. Người xem.
+Lời giải: Ba chế độ chia sẻ: chỉ xem; được nhận xét (được xem và nhận xét); chỉnh sửa (quyền cao nhất).
+
+Câu 19. Theo SGK, trước khi có các dịch vụ lưu trữ trên Internet, việc lưu trữ thông tin, dữ liệu bị hạn chế bởi điều gì?
+A. Tốc độ gõ bàn phím của người dùng.
+B. Số lượng trình duyệt cài trên máy.
+C. Độ sáng của màn hình.
+*D. Các tài nguyên máy tính như dung lượng đĩa cứng.
+Lời giải: Trước đây, việc lưu trữ thông tin, dữ liệu bị hạn chế bởi các tài nguyên máy tính (dung lượng đĩa cứng, dung lượng thiết bị nhớ ngoài...).
+
+Câu 20. Theo SGK Tin học 10, kho học liệu số với hàng vạn học liệu mở của Bộ Giáo dục và Đào tạo đặt tại địa chỉ nào?
+A. translate.google.com
+B. drive.google.com
+*C. igiaoduc.vn
+D. google.com
+Lời giải: Bộ Giáo dục và Đào tạo có một kho học liệu với hàng vạn học liệu mở đặt tại địa chỉ https://igiaoduc.vn.
+
+Câu 21. Muốn đưa kết quả dịch của Google Dịch vào một tệp văn bản, em chọn phần văn bản ở khung ngôn ngữ đích rồi dùng các tổ hợp phím nào?
+A. Ctrl + S rồi Ctrl + O.
+B. Ctrl + X rồi Ctrl + Z.
+C. Ctrl + A rồi Ctrl + P.
+*D. Ctrl + C rồi Ctrl + V.
+Lời giải: Chọn phần văn bản ở khung ngôn ngữ đích, nhấn Ctrl + C để sao chép, mở tệp văn bản và nhấn Ctrl + V để dán.
+
+Câu 22. Phần mềm chạy trên Internet được hiểu là gì?
+A. Phần mềm chỉ chạy được khi không có kết nối mạng.
+B. Phần mềm bắt buộc phải cài đặt vào ổ đĩa cứng.
+*C. Phần mềm cho phép sử dụng qua Internet mà không cần phải cài đặt vào máy.
+D. Phần mềm chỉ dùng để duyệt các trang web.
+Lời giải: Phần mềm chạy trên Internet là phần mềm cho phép sử dụng qua Internet mà không cần phải cài đặt vào máy.
+
+Câu 23. Máy tính để bàn của phòng máy có kết nối Internet nhưng không có micro. Nhận định nào sau đây đúng?
+A. Vẫn tìm kiếm bằng tiếng nói được bình thường.
+*B. Chưa thể tìm kiếm bằng tiếng nói, nhưng vẫn tìm kiếm được bằng cách gõ từ khoá.
+C. Không thể sử dụng máy tìm kiếm theo bất kì cách nào.
+D. Phải cài lại hệ điều hành mới tìm kiếm được.
+Lời giải: Cần có micro để tìm kiếm bằng tiếng nói; không có micro thì vẫn tìm kiếm được bằng từ khoá nhập từ bàn phím.
+
+Câu 24. Phần Vận dụng của bài yêu cầu em sử dụng máy tìm kiếm để tìm hiểu thông tin về nội dung nào?
+*A. Nghề nghiệp mà em mơ ước được làm trong tương lai.
+B. Lịch sử ra đời của Internet.
+C. Cấu tạo bên trong của máy tính.
+D. Cách cài đặt hệ điều hành.
+Lời giải: Vận dụng: sử dụng máy tìm kiếm để tìm hiểu thông tin về nghề nghiệp mà em mơ ước được làm trong tương lai dưới các dạng văn bản, hình ảnh và video.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Huy dùng điện thoại thông minh để tìm kiếm bằng tiếng nói với từ khoá "thời tiết Phú Quốc".
+a) Huy chạm vào biểu tượng micro rồi đọc từ khoá. (Đ)
+b) Nếu ô tìm kiếm hiện "thời tiết phú cốc", Huy nên thực hiện lại để đọc lại từ khoá. (Đ)
+c) Tìm kiếm bằng tiếng nói chỉ dùng được trên máy tính, không dùng được trên điện thoại thông minh. (S)
+d) Huy không cần kết nối Internet vẫn nhận được kết quả tìm kiếm từ máy tìm kiếm. (S)
+Lời giải: a) Đúng: nháy (chạm) biểu tượng micro rồi đọc từ khoá. b) Đúng: từ khoá tự động điền không khớp thì đọc lại. c) Sai: bài học yêu cầu thực hiện lại các nhiệm vụ bằng thiết bị số thông minh. d) Sai: máy tìm kiếm hoạt động trên Internet nên cần kết nối Internet.
+
+Câu 2. Nhóm của Linh lập bảng so sánh tính năng cơ bản của một số máy tìm kiếm phổ biến.
+a) Một tiêu chí trong bảng có thể là: máy tìm kiếm có cho phép tìm kiếm bằng giọng nói hay không. (Đ)
+b) Để chọn máy tìm kiếm, nhóm có thể dùng một máy tìm kiếm quen dùng để tìm các máy tìm kiếm được đánh giá là tốt nhất hoặc phổ biến nhất. (Đ)
+c) Mỗi máy tìm kiếm chỉ cần mở trang chủ, không cần gõ từ khoá, quan sát và nhận xét kết quả. (S)
+d) Nhóm nên chia sẻ với bạn bè các thông tin thu được sau khi so sánh. (Đ)
+Lời giải: a) Đúng: đây là một ví dụ tiêu chí SGK gợi ý. b) Đúng: theo bước chọn máy tìm kiếm để trải nghiệm. c) Sai: phải gõ từ khoá, quan sát và nhận xét kết quả tìm kiếm rồi điền vào bảng. d) Đúng: SGK yêu cầu chia sẻ với bạn bè các thông tin thu được.
+
+Câu 3. Lớp trưởng tải tệp "DanhSachLop.xlsx" lên Google Drive và chia sẻ cho các bạn trong lớp.
+a) Để tải tệp lên, lớp trưởng nháy lệnh + Mới, chọn Tải tệp lên rồi chọn tệp trong hộp thoại Open. (Đ)
+b) Bạn được chia sẻ với quyền chỉ xem có thể đổi tên tệp. (S)
+c) Quyền chỉnh sửa là quyền cao nhất trong ba chế độ chia sẻ. (Đ)
+d) Muốn chia sẻ tệp này, lớp trưởng bắt buộc phải sao chép tệp vào USB rồi đưa cho từng bạn. (S)
+Lời giải: a) Đúng: theo các bước tải tệp lên Google Drive. b) Sai: quyền chỉ xem không cho chỉnh sửa, đổi tên. c) Đúng: quyền chỉnh sửa cho phép xem, nhận xét và mọi thao tác với tệp. d) Sai: ổ đĩa trực tuyến cho phép chia sẻ tệp qua Internet.
+
+Câu 4. Khoa dùng Google Dịch để dịch một đoạn văn tiếng Anh tìm được trên Internet sang tiếng Việt.
+a) Ngôn ngữ nguồn là tiếng Anh, ngôn ngữ đích là tiếng Việt. (Đ)
+b) Khoa có thể nháy biểu tượng ⇄ để đảo lại vai trò của ngôn ngữ nguồn và ngôn ngữ đích. (Đ)
+c) Sau khi Khoa gõ văn bản vào khung ngôn ngữ nguồn, bản dịch xuất hiện ngay trong chính khung ngôn ngữ nguồn đó. (S)
+d) Bản dịch có thể chưa trau chuốt, còn nhầm, nên Khoa dùng nó để hỗ trợ rồi tự hoàn thiện bản dịch. (Đ)
+Lời giải: a) Đúng: ngôn ngữ nguồn là ngôn ngữ đầu vào cần dịch, ngôn ngữ đích là ngôn ngữ đầu ra. b) Đúng: biểu tượng ⇄ đảo vai trò hai ngôn ngữ. c) Sai: khung bên trái là khung ngôn ngữ nguồn (nơi nhập văn bản), bản dịch xuất hiện ở khung ngôn ngữ đích. d) Đúng: theo SGK, bản dịch có thể dùng để hỗ trợ hoàn thiện bản dịch.

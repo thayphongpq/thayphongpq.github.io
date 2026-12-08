@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, Gmail đánh dấu thư thuộc loại quan trọng bằng dấu quan trọng có màu gì?
+A. Màu đỏ.
+*B. Màu vàng.
+C. Màu xanh lá.
+D. Màu tím.
+Lời giải: Gmail hỗ trợ tự động xác định và đánh dấu thư thuộc loại quan trọng bằng dấu quan trọng màu vàng.
+
+Câu 2. Trong Gmail, "Nhãn" dùng để sắp xếp, phân loại thư có tên tiếng Anh là
+*A. Label.
+B. Folder.
+C. Filter.
+D. Draft.
+Lời giải: SGK viết: sử dụng Nhãn (Label) để sắp xếp, phân loại thư trong hộp thư đến.
+
+Câu 3. Theo SGK, Fanpage của lớp được tạo ra để
+A. gửi thư điện tử hàng loạt cho phụ huynh.
+B. lưu trữ tệp như một ổ đĩa trực tuyến.
+*C. đăng tải các bài viết, ảnh, video và sự kiện của trường, lớp.
+D. quét virus cho các máy tính của lớp.
+Lời giải: Nhiệm vụ 3: em hãy tạo Fanpage của lớp mình để đăng tải các bài viết, ảnh, video và sự kiện của trường, lớp.
+
+Câu 4. Theo SGK, dấu hiệu nào sau đây được Gmail dựa vào để tự động xác định thư quan trọng?
+A. Thư có tiêu đề dài.
+B. Thư được gửi lúc nửa đêm.
+C. Thư dùng phông chữ cỡ lớn.
+*D. Thư điện tử được mở và trả lời.
+Lời giải: Gmail dựa vào các dấu hiệu như: người gửi và tần suất gửi cho một người; thư điện tử được mở và trả lời; từ khoá có trong thư thường xuyên đọc; thư được gắn dấu sao, lưu trữ hoặc xoá,...
+
+Câu 5. Theo SGK, Fanpage là
+*A. trang web trên Facebook giúp các tổ chức, doanh nghiệp quảng bá hình ảnh, thương hiệu và sản phẩm.
+B. nhãn dùng để phân loại thư trong Gmail.
+C. ổ đĩa trực tuyến dùng để lưu trữ tệp.
+D. phần mềm phòng chống virus.
+Lời giải: Fanpage là trang web trên Facebook giúp các tổ chức, doanh nghiệp quảng bá hình ảnh, thương hiệu và sản phẩm.
+
+Câu 6. Theo SGK, để tạo nhãn trong Gmail, đầu tiên em nháy chuột vào mục nào ở bên trái cửa sổ?
+A. Thư rác.
+B. Thùng rác.
+C. Đã gửi.
+*D. Danh sách mở rộng.
+Lời giải: Tạo nhãn: truy cập Gmail, nháy chuột vào Danh sách mở rộng ở bên trái cửa sổ, nháy chuột vào Tạo nhãn mới, đặt tên nhãn rồi lưu lại.
+
+Câu 7. Theo SGK, khi tạo Fanpage, ngoài nhập tên trang và nhập mô tả, em còn cần
+A. nhập mật khẩu hộp thư Gmail.
+B. gán nhãn cho trang.
+*C. chọn hạng mục phù hợp trong danh sách.
+D. chọn kiểu quét virus.
+Lời giải: Các bước tạo trang theo hình minh hoạ: nhập tên trang cần tạo, chọn hạng mục phù hợp trong danh sách, nhập mô tả, chọn Tạo Trang để hoàn thành.
+
+Câu 8. Loại phần mềm độc hại nào ngầm ghi hoạt động của bàn phím và chuột để tìm hiểu người sử dụng máy làm gì?
+A. Worm.
+*B. Keylogger.
+C. Rootkit.
+D. Virus.
+Lời giải: Theo Tin học 10, keylogger là một loại spyware ngầm ghi hoạt động của bàn phím và chuột để tìm hiểu người sử dụng máy làm gì; kẻ xấu có thể lấy được mật khẩu tài khoản thư điện tử, mạng xã hội.
+
+Câu 9. Theo SGK, để tìm kiếm thông tin bằng tiếng nói trên máy tìm kiếm, máy tính cần có thiết bị nào?
+*A. Micro.
+B. Máy in.
+C. Máy quét ảnh.
+D. Máy chiếu.
+Lời giải: Theo Bài 7, cần có micro để thực hiện tìm kiếm bằng tiếng nói.
+
+Câu 10. Khi chia sẻ tệp trên Google Drive, chế độ chia sẻ nào có quyền cao nhất?
+A. Người xem.
+*B. Người chỉnh sửa.
+C. Người nhận xét.
+D. Người tải xuống.
+Lời giải: Theo Bài 6, có ba chế độ chia sẻ: chỉ xem, được nhận xét và chỉnh sửa; chỉnh sửa là quyền cao nhất (xem, nhận xét, chỉnh sửa, xoá, tạo mới, đổi tên...).
+
+Câu 11. Bộ Quy tắc ứng xử trên mạng xã hội được Bộ Thông tin và Truyền thông ban hành năm 2021 theo văn bản nào?
+*A. Quyết định số 874/QĐ-BTTTT.
+B. Nghị định 72/2013/NĐ-CP.
+C. Nghị định 90/2008/NĐ-CP.
+D. Nghị định 15/2020/NĐ-CP.
+Lời giải: Theo Tin học 10, tháng 6/2021 Bộ Thông tin và Truyền thông ban hành Bộ Quy tắc ứng xử trên mạng xã hội theo Quyết định số 874/QĐ-BTTTT. Nghị định 90/2008 về chống thư rác, 72/2013 về dịch vụ Internet, 15/2020 về xử phạt vi phạm hành chính.
+
+Câu 12. Biện pháp nào sau đây giúp bảo vệ thông tin cá nhân khi dùng thư điện tử và mạng xã hội?
+A. Ghi mật khẩu vào cuốn sổ để trên bàn học cho khỏi quên.
+B. Đăng số điện thoại, ngày sinh công khai lên trang cá nhân cho bạn bè dễ liên lạc.
+C. Dùng chung một mật khẩu cho mọi tài khoản và đưa cho bạn thân giữ hộ.
+*D. Cẩn trọng khi truy cập mạng qua wifi công cộng vì hầu hết các trạm này không mã hoá thông tin.
+Lời giải: Theo Tin học 10, các biện pháp bảo vệ thông tin cá nhân gồm: không ghi chép thông tin cá nhân ở những nơi người khác có thể đọc; giữ máy tính không bị nhiễm phần mềm gián điệp; cẩn trọng khi truy cập mạng qua wifi công cộng vì hầu hết những trạm wifi công cộng không mã hoá thông tin khi truyền.
+
+Câu 13. Bạn Tú đã đánh dấu chọn 3 thư trong hộp thư đến Gmail. Để gán nhãn "Câu lạc bộ" (đã tạo sẵn) cho 3 thư này, Tú làm tiếp thế nào?
+A. Chuyển cả 3 thư vào thư rác.
+B. Xoá 3 thư rồi tạo lại nhãn "Câu lạc bộ".
+*C. Nháy chuột vào biểu tượng nhãn để mở danh sách nhãn rồi chọn nhãn "Câu lạc bộ".
+D. Trả lời cả 3 thư.
+Lời giải: Gán nhãn theo SGK: chọn thư cần gán nhãn; nháy chuột để mở danh sách nhãn; chọn nhãn muốn gán.
+
+Câu 14. Theo SGK, để hiển thị danh sách tất cả thư điện tử quan trọng trong Gmail, em thực hiện tìm kiếm
+A. quan trọng.pdf
+*B. is:important
+C. Inbox
+D. important@gmail.com
+Lời giải: Bước 3 của Nhiệm vụ 1: thực hiện tìm kiếm is:important trong Gmail để hiển thị danh sách tất cả thư điện tử quan trọng.
+
+Câu 15. Bạn Nga thắc mắc vì sao một thư quảng cáo lại được Gmail đánh dấu quan trọng. Theo SGK, Nga nên làm gì để biết lí do?
+A. Xoá tài khoản Gmail rồi tạo lại.
+B. Gán cho thư đó một nhãn mới.
+*C. Di chuyển con trỏ chuột vào dấu quan trọng của thư đó.
+D. Chuyển thư đó vào thư rác.
+Lời giải: Bước 1 của Nhiệm vụ 1: vào hộp thư đến, di chuyển con trỏ chuột vào dấu quan trọng để biết lí do thư đó được đánh dấu là quan trọng.
+
+Câu 16. Vì sao khi hộp thư có rất nhiều thư, việc tìm lại một thư cũ thường mất thời gian nếu không đánh dấu, phân loại?
+A. Vì Gmail tự động xoá mọi thư cũ sau một tuần.
+B. Vì thư cũ tự động được chuyển sang Facebook.
+C. Vì thư cũ luôn bị Gmail đánh dấu không quan trọng.
+*D. Vì thư thường được hiển thị theo trình tự thời gian gửi tới, thư cũ bị đẩy xuống xa.
+Lời giải: Thư điện tử trong hộp thư (Inbox) thường được hiển thị theo trình tự thời gian thư được gửi tới, thư cũ nằm sau rất nhiều thư mới nên khó tìm; đánh dấu, phân loại thư giúp tìm lại thuận tiện hơn.
+
+Câu 17. Bạn Vân thấy Facebook hiện rất nhiều quảng cáo. Theo phần Vận dụng của SGK, Vân có thể khám phá việc nào để ngăn Facebook phát tán quảng cáo đến người dùng?
+*A. Xoá lịch sử hoạt động Facebook.
+B. Tạo thêm một Fanpage cho riêng mình.
+C. Gán nhãn cho các thư trong Gmail.
+D. Đổi tên trang cá nhân.
+Lời giải: Vận dụng 2a): xoá lịch sử hoạt động Facebook để ngăn Facebook phát tán quảng cáo đến người dùng.
+
+Câu 18. Theo phần Vận dụng của SGK, ngoài dấu quan trọng, em khám phá thêm cách phân loại thư trong Gmail bằng
+A. dấu chấm than.
+*B. dấu sao.
+C. dấu thăng.
+D. dấu gạch chéo.
+Lời giải: Vận dụng 1: khám phá phân loại thư bằng dấu sao, nhận xét, so sánh ưu, nhược điểm với cách phân loại thư bằng dấu quan trọng.
+
+Câu 19. Bạn Quân định chia sẻ lên Fanpage của lớp một tin bịa đặt về dịch bệnh đọc được trên mạng, với lí do "mình chỉ chia sẻ lại, không phải người viết". Nhận định nào đúng?
+A. Chỉ người viết tin đầu tiên mới vi phạm, người chia sẻ lại thì không.
+B. Fanpage của lớp không phải tuân theo các quy định pháp luật.
+C. Tin càng được nhiều người chia sẻ thì càng đúng sự thật.
+*D. Chia sẻ một tin vi phạm luật cũng là vi phạm luật, cần kiểm tra tin trước khi đăng.
+Lời giải: Theo Tin học 10, khi đưa tin lên mạng cần xem xét nội dung có vi phạm pháp luật hay không; việc chia sẻ một tin vi phạm luật cũng là vi phạm luật; chia sẻ tin giả là tiếp tay cho hành vi tung tin giả.
+
+Câu 20. Theo SGK Tin học 11, phần mềm chạy trên Internet được hiểu là
+A. phần mềm phải cài đặt vào máy rồi mới dùng được, không cần mạng.
+B. phần mềm chỉ chạy trên máy chủ, người dùng không truy cập được.
+*C. phần mềm cho phép sử dụng qua Internet mà không cần phải cài đặt vào máy.
+D. phần mềm chỉ được lưu và chạy trên thiết bị nhớ USB.
+Lời giải: Theo Bài 3, phần mềm chạy trên Internet là phần mềm cho phép sử dụng qua Internet mà không cần phải cài đặt vào máy, ví dụ phần mềm mạng xã hội, thư điện tử.
+
+Câu 21. Bạn Lan gắn nhãn "Học tập" cho 10 thư trong hộp thư đến Gmail. Sau đó Lan xoá 2 thư trong số đó. Khi mở nhãn "Học tập", Lan thấy bao nhiêu thư?
+*A. 8 thư.
+B. 10 thư.
+C. 2 thư.
+D. 0 thư.
+Lời giải: Nhãn khác với thư mục: khi xoá một thư, thư đó bị xoá khỏi mọi nhãn đính kèm cũng như trong hộp thư đến. Nhãn "Học tập" còn 10 − 2 = 8 thư.
+
+Câu 22. Theo phần Luyện tập của SGK, em kiểm tra việc cài đặt quyền riêng tư hiện tại trong tài khoản Facebook rồi thực hiện các cài đặt phù hợp nhằm
+A. tăng số người theo dõi trang cá nhân.
+*B. tăng tính bảo mật cho tài khoản.
+C. làm cho bài viết được đăng nhanh hơn.
+D. tự động kết bạn với mọi người.
+Lời giải: Luyện tập 2: kiểm tra việc cài đặt quyền riêng tư hiện tại trong tài khoản Facebook, thực hiện các cài đặt phù hợp để tăng tính bảo mật cho tài khoản.
+
+Câu 23. Bạn Minh muốn dùng máy tìm kiếm để tìm tài liệu hướng dẫn tạo Fanpage dưới dạng tệp PDF. Theo cách SGK hướng dẫn, Minh nên nhập từ khoá nào?
+A. hướng dẫn tạo Fanpage label:pdf
+B. hướng dẫn tạo Fanpage is:pdf
+*C. hướng dẫn tạo Fanpage filetype:pdf
+D. pdf.hướng dẫn tạo Fanpage
+Lời giải: Theo Bài 7, để tìm thông tin dưới dạng tệp .pdf, nhập từ khoá cần tìm và bổ sung cụm từ filetype:pdf.
+
+Câu 24. Bạn Hùng nhận được tin nhắn từ một tài khoản tự xưng là "Fanpage lớp 11A", yêu cầu bấm vào liên kết và nhập mật khẩu Facebook để nhận quà. Hùng nên làm gì?
+A. Bấm vào liên kết và nhập mật khẩu ngay vì đó là trang của lớp mình.
+B. Chuyển tiếp liên kết cho cả lớp để mọi người cùng nhận quà.
+C. Nhập mật khẩu rồi đổi mật khẩu khác ngay sau khi nhận quà.
+*D. Không bấm liên kết, không nhập mật khẩu; hỏi bạn quản lí trang qua kênh khác.
+Lời giải: Theo Tin học 10, kẻ xấu có thể mạo danh để lừa đảo; không mở liên kết không rõ nguồn gốc, không để lộ mật khẩu để tránh bị chiếm quyền, mạo danh; nên xác minh qua phương tiện khác.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Phúc tìm hiểu dấu quan trọng trong Gmail.
+a) Dấu quan trọng chỉ do người dùng tự gắn, Gmail không tự đánh dấu. (S)
+b) Gmail có thể dựa vào từ khoá có trong thư thường xuyên đọc để xác định thư quan trọng. (Đ)
+c) Nháy chuột vào dấu quan trọng sẽ thay đổi trạng thái quan trọng/không quan trọng của thư đó. (Đ)
+d) Thư được đánh dấu quan trọng sẽ tự động bị chuyển vào thùng rác sau một ngày. (S)
+Lời giải: a) Gmail hỗ trợ tự động xác định và đánh dấu thư quan trọng. b) Đúng theo SGK. c) Đúng: Bước 2 của Nhiệm vụ 1. d) Dấu quan trọng giúp tìm thư thuận tiện, không làm thư bị xoá.
+
+Câu 2. Bạn Vy dùng nhãn để sắp xếp, phân loại thư trong Gmail.
+a) Sử dụng nhãn giúp tiết kiệm thời gian khi tìm kiếm lại các thư. (Đ)
+b) Mỗi tài khoản Gmail chỉ được tạo tối đa một nhãn. (S)
+c) Gán nhãn cho một thư sẽ làm thư đó được gửi lại cho người gửi. (S)
+d) Sử dụng nhãn giúp tránh thất lạc thông tin ở các thư cũ. (Đ)
+Lời giải: a), d) Đúng: lợi ích của nhãn theo SGK (còn giúp quản lí việc nhận thư từ các địa chỉ dễ dàng hơn). b) Có thể tạo nhiều nhãn, ví dụ Luyện tập yêu cầu tạo một vài nhãn cho thư học tập và giải trí; danh sách nhãn có nhiều nhãn. c) Gán nhãn chỉ để phân loại thư trong hộp thư, không gửi thư đi.
+
+Câu 3. Câu lạc bộ tiếng Anh của trường muốn có một Fanpage trên Facebook.
+a) Fanpage chỉ dùng được bên trong Gmail. (S)
+b) Việc tạo và quản lí Fanpage cho một trang thương mại điện tử được thực hiện theo cách tương tự như Fanpage của lớp. (Đ)
+c) Đăng ảnh và số điện thoại của các thành viên lên Fanpage mà không xin phép là việc bình thường. (S)
+d) Sau khi tạo, có thể nhập nội dung, hình ảnh, các bài viết cho Fanpage và chia sẻ với bạn bè về trang này. (Đ)
+Lời giải: a) Fanpage là trang web trên Facebook. b) Đúng theo lưu ý của Nhiệm vụ 3. c) Theo Tin học 10, công bố thông tin cá nhân của người khác mà không được phép là hành vi vi phạm. d) Đúng: Bước 3 của Nhiệm vụ 3.
+
+Câu 4. Bạn Kiên tìm hiểu và cài đặt quyền riêng tư trên Facebook.
+a) Kiên có thể thiết lập những người có thể xem các bài viết của mình trong tương lai. (Đ)
+b) Chỉ khi đã tạo Fanpage thì Kiên mới thiết lập được quyền riêng tư cho tài khoản. (S)
+c) Sau khi thiết lập, Kiên nên kiểm thử các cài đặt vừa thiết lập. (Đ)
+d) Dịch vụ chia sẻ vị trí của người dùng Facebook luôn bật, người dùng không tắt được. (S)
+Lời giải: a) Đúng: Nhiệm vụ 4. b) Mọi tài khoản đều thiết lập được quyền riêng tư trong phần Cài đặt, không cần Fanpage. c) Đúng: bước cuối của mỗi phần trong Nhiệm vụ 4 là kiểm thử. d) Vận dụng 2b) của SGK yêu cầu khám phá việc bật, tắt dịch vụ chia sẻ vị trí của người dùng.
