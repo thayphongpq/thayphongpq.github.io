@@ -292,6 +292,27 @@
   var nutToan = nut("⛶", "Toàn màn hình (phím F)");
   [nutDoc, nutDung, oToc, oGiong, nutGiang, nutGio, nutGoi, nutChieu, nutToan].forEach(function (x) { thanh.appendChild(x); });
 
+  // Mở nhanh các mục kế bên: trò chơi trong bài (nhảy tới slide trò chơi kế tiếp), tóm tắt bài, đề trắc nghiệm (tab mới).
+  var soTro = [];
+  BG.slides.forEach(function (s, i) { if (s.troChoi || (s.khoi || []).some(function (k) { return k && k.troChoi; })) soTro.push(i); });
+  if (soTro.length) {
+    var nutTro = nut("🎮 Trò chơi", "Nhảy tới trò chơi tiếp theo trong bài (" + soTro.length + " trò chơi)");
+    thanh.appendChild(nutTro);
+    nutTro.addEventListener("click", function () {
+      var k = soTro.filter(function (i) { return i > hienTai; })[0];
+      den(k === undefined ? soTro[0] : k);
+    });
+  }
+  var mLop = /^tin(\d+)-bai\d+$/.exec(BG.ma || "");
+  if (mLop && !mayChieu) {
+    [["📄 Tóm tắt", "../tin-hoc/" + BG.ma + ".html", "Tóm tắt bài học và chạy thử Python (tab mới)"],
+     ["📝 Trắc nghiệm", "../#/tin-hoc/" + mLop[1], "Đề trắc nghiệm, trò chơi Leo tháp của các bài (tab mới)"]].forEach(function (x) {
+      var a = tao("a", "lien-ket", x[0]);
+      a.href = x[1]; a.target = "_blank"; a.rel = "noopener"; a.title = x[2];
+      thanh.appendChild(a);
+    });
+  }
+
   oToc.addEventListener("change", function () { tocDo = parseFloat(oToc.value); luu("toc-do", oToc.value); });
   oGiong.addEventListener("change", function () { luu("giong", oGiong.value); chonGiong(); noi("Hello class. Good morning, everyone!"); });
   if (tts) { chonGiong(); tts.onvoiceschanged = chonGiong; }

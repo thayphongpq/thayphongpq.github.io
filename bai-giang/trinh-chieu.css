@@ -25,6 +25,8 @@ button:focus-visible, select:focus-visible { outline: 3px solid #f59e0b; outline
 .thanh button { background: #2b4058; color: #fff; padding: 5px 10px; }
 .thanh button.bat { background: var(--chinh); }
 .thanh select { background: #2b4058; color: #fff; border: 0; border-radius: 8px; padding: 5px 6px; max-width: 220px; }
+.thanh a.lien-ket { background: #2b4058; border-radius: 8px; padding: 5px 10px; margin-right: 0; font-weight: 500; font-size: 14px; }
+.thanh a.lien-ket:hover { background: var(--chinh); }
 @media (max-width: 1500px) {
   .thanh .ten { display: none; }
   .thanh select { max-width: 150px; }
