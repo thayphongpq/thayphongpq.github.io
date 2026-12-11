@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 262" width="520" height="262" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 14.1. Năm họ phông chữ chung của CSS: serif, sans-serif, monospace, cursive, fantasy</title>
+<rect width="520" height="262" fill="#fbf8f1"/>
+<text x="260" y="22" font-size="14" fill="#0b7a75" text-anchor="middle" font-weight="700">Năm họ phông chữ chung (generic family) của CSS</text>
+<text x="16" y="46" font-size="12" fill="#5b6877" font-weight="700">Họ phông</text>
+<text x="140" y="46" font-size="12" fill="#5b6877" font-weight="700">Chữ mẫu</text>
+<text x="352" y="46" font-size="12" fill="#5b6877" font-weight="700">Đặc điểm</text>
+<rect x="8" y="58" width="504" height="36" rx="4" fill="#ffffff" stroke="#e3dccd" stroke-width="1"/>
+<text x="16" y="74" font-size="13.5" fill="#b45309" font-weight="700">serif</text>
+<text x="16" y="88" font-size="10.5" fill="#5b6877">VD: Times New Roman</text>
+<text x="140" y="83" font-size="20" fill="#17283b" font-family="Times New Roman, Times, serif">Tin học 12 – CSS</text>
+<text x="352" y="81" font-size="12" fill="#17283b">có chân (nét đuôi)</text>
+<rect x="8" y="98" width="504" height="36" rx="4" fill="#f1f6f5" stroke="#e3dccd" stroke-width="1"/>
+<text x="16" y="114" font-size="13.5" fill="#b45309" font-weight="700">sans-serif</text>
+<text x="16" y="128" font-size="10.5" fill="#5b6877">VD: Arial, Tahoma</text>
+<text x="140" y="123" font-size="20" fill="#17283b" font-family="Arial, Helvetica, sans-serif">Tin học 12 – CSS</text>
+<text x="352" y="121" font-size="12" fill="#17283b">không chân</text>
+<rect x="8" y="138" width="504" height="36" rx="4" fill="#ffffff" stroke="#e3dccd" stroke-width="1"/>
+<text x="16" y="154" font-size="13.5" fill="#b45309" font-weight="700">monospace</text>
+<text x="16" y="168" font-size="10.5" fill="#5b6877">VD: Courier New</text>
+<text x="140" y="163" font-size="20" fill="#17283b" font-family="Courier New, Courier, monospace">Tin học 12 – CSS</text>
+<text x="352" y="161" font-size="12" fill="#17283b">các kí tự rộng bằng nhau</text>
+<rect x="8" y="178" width="504" height="36" rx="4" fill="#f1f6f5" stroke="#e3dccd" stroke-width="1"/>
+<text x="16" y="194" font-size="13.5" fill="#b45309" font-weight="700">cursive</text>
+<text x="16" y="208" font-size="10.5" fill="#5b6877">VD: Brush Script MT</text>
+<text x="140" y="203" font-size="20" fill="#17283b" font-family="Brush Script MT, Comic Sans MS, cursive">Tin học 12 – CSS</text>
+<text x="352" y="201" font-size="12" fill="#17283b">giống chữ viết tay</text>
+<rect x="8" y="218" width="504" height="36" rx="4" fill="#ffffff" stroke="#e3dccd" stroke-width="1"/>
+<text x="16" y="234" font-size="13.5" fill="#b45309" font-weight="700">fantasy</text>
+<text x="16" y="248" font-size="10.5" fill="#5b6877">VD: Impact</text>
+<text x="140" y="243" font-size="20" fill="#17283b" font-family="Impact, Papyrus, fantasy">Tin học 12 – CSS</text>
+<text x="352" y="241" font-size="12" fill="#17283b">kiểu trang trí</text>
+</svg>

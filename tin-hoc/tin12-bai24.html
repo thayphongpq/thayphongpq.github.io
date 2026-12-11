@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 24. Xây dựng phần đầu trang web – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Ứng dụng tin học</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 24</small>Xây dựng phần đầu trang web</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống. Bài thực hành trên <b>Google Sites</b>, tiếp tục dự án “Việt Nam – Vẻ đẹp tiềm ẩn” của Bài 23. Tên các mục ghi theo giao diện tiếng Việt của Google Sites (kèm tên tiếng Anh); Google thường cập nhật giao diện nên tên và vị trí có thể khác đôi chút. Các hình là sơ đồ giản lược do trang web vẽ.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Làm quen với màn hình làm việc của Google Sites, tạo được một trang web mới.</li>
+  <li>Xây dựng được phần đầu trang: đặt tên tệp, logo, favicon, tên trang web, thông báo, loại tiêu đề, hình nền và tiêu đề trang.</li>
+  <li>Xem trước, xuất bản và truy cập được trang web qua địa chỉ URL.</li>
+  <li>(Mở rộng) Đọc được đoạn mã HTML, CSS tạo một phần đầu trang tương tự.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Ở Bài 23, em đã biết phần đầu trang là “trang bìa thu gọn” của trang web. Google Sites là ứng dụng miễn phí trong hệ sinh thái của Google, giúp xây dựng và xuất bản trang web mà không cần viết mã. Theo em, để làm phần đầu trang cho dự án “Việt Nam – Vẻ đẹp tiềm ẩn” cần chuẩn bị và thực hiện những việc gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Cần chuẩn bị sẵn tư liệu (logo, favicon, ảnh nền, câu tiêu đề). Sau đó đăng nhập tài khoản Google, mở Google Sites, tạo trang web mới; đặt tên tệp; thêm logo, tên trang web, favicon; chọn loại tiêu đề và hình nền; nhập tiêu đề trang và định dạng; xem trước trên các thiết bị; cuối cùng xuất bản để có địa chỉ URL chia sẻ cho mọi người.</p></details></div>
+
+<h2>1. Làm quen với Google Sites</h2>
+<h3>a) Mở Google Sites và tạo trang web mới</h3>
+<p>Đăng nhập tài khoản Google, mở trình duyệt và truy cập <code>sites.google.com</code> (hoặc trong Google Drive chọn <b>Mới</b> → <b>Thêm</b> → <b>Google Sites</b>). Màn hình đầu tiên có ba phần:</p>
+<ul>
+  <li><b>Phần trên cùng:</b> ô tìm kiếm trang web, biểu tượng các ứng dụng khác của Google, tài khoản đang đăng nhập.</li>
+  <li><b>Phần bắt đầu trang web mới:</b> chọn <b>Trống</b> (Blank) để tạo trang web trống hoặc chọn một <b>mẫu</b> (template) có sẵn.</li>
+  <li><b>Danh sách các trang web gần đây</b> mà em đã tạo hoặc mở.</li>
+</ul>
+<p>Nháy chọn <b>Trống</b> để mở màn hình soạn thảo trang web mới.</p>
+
+<h3>b) Màn hình soạn thảo</h3>
+<figure class="hinh"><img src="hinh/tin12-h24-1.svg" width="520" height="340" alt="Màn hình soạn thảo Google Sites giản lược. Thanh trên cùng: ô Trang web không có tiêu đề (số 1), các nút hoàn tác, làm lại, Xem trước (số 5), Cài đặt và nút Xuất bản màu xanh (số 6). Vùng giữa là phần đầu trang có hình nền núi màu xanh: góc trên trái có ô nét đứt Thêm biểu trưng và chữ Nhập tên trang web (số 2); giữa là chữ lớn Tiêu đề trang (số 4); góc dưới trái có hai nút Thay đổi hình ảnh và Loại tiêu đề (số 3). Bảng bên phải có ba thẻ Chèn (đang chọn), Trang, Giao diện; bên dưới là các ô Hộp văn bản, Hình ảnh, Nhúng, Drive và danh sách Bố cục, Thu gọn văn bản, Mục lục, Băng chuyền hình, Nút, YouTube, Lịch, Bản đồ, Biểu mẫu, Biểu đồ. Chú giải phía dưới: 1 tên tệp trang web, 2 logo và tên trang web, 3 hình nền, loại tiêu đề, 4 tiêu đề trang, 5 xem trước, 6 xuất bản trang web; Cài đặt gồm Hình ảnh thương hiệu (logo, favicon), Biểu ngữ thông báo, Điều hướng."><figcaption>Hình 24.1. Màn hình soạn thảo Google Sites và vị trí các mục dùng trong bài (sơ đồ giản lược)</figcaption></figure>
+<div class="bang"><table>
+  <tr><th>Vùng</th><th>Chức năng</th></tr>
+  <tr><td>Thanh trên cùng</td><td>Tên tệp trang web; Hoàn tác, Làm lại; <b>Xem trước</b>; Sao chép liên kết; Chia sẻ với người khác; <b>Cài đặt</b>; nút <b>Xuất bản</b></td></tr>
+  <tr><td>Vùng làm việc (giữa)</td><td>Trang đang soạn: phần đầu trang ở trên, phần thân trang bên dưới</td></tr>
+  <tr><td>Bảng bên phải</td><td>Thẻ <b>Chèn</b> (chèn hộp văn bản, hình ảnh, video, bản đồ, biểu mẫu,...), thẻ <b>Trang</b> (tạo, quản lí các trang), thẻ <b>Giao diện</b> (chọn chủ đề, màu sắc, kiểu phông chữ)</td></tr>
+</table></div>
+<p>Google Sites <b>tự động lưu</b> mọi thay đổi vào Google Drive; không có nút Lưu.</p>
+
+<h2>2. Thực hành xây dựng phần đầu trang</h2>
+<p><b>Nhiệm vụ.</b> Xây dựng phần đầu trang cho trang web “Việt Nam – Vẻ đẹp tiềm ẩn” theo thiết kế ở Bài 23: có logo, favicon, tên trang web, hình nền và tiêu đề trang; sau đó xuất bản trang web.</p>
+
+<h3>Bước 1. Đặt tên tệp trang web</h3>
+<p>Nháy vào ô <b>Trang web không có tiêu đề</b> (Untitled site) ở góc trên bên trái, nhập tên dễ nhớ, ví dụ <b>VN - Ver 1</b>, rồi nhấn Enter. Đây là <b>tên tệp</b> lưu trong Google Drive, chỉ người soạn thấy; nó khác với tên trang web hiện cho người xem.</p>
+
+<h3>Bước 2. Thiết lập logo, favicon, tên trang web và thông báo</h3>
+<ul>
+  <li><b>Tên trang web:</b> nháy vào chữ <b>Nhập tên trang web</b> ở góc trên bên trái của đầu trang, nhập <b>Tiềm ẩn – Việt Nam</b>. Tên này hiện ở đầu trang và trên thẻ trình duyệt.</li>
+  <li><b>Logo:</b> di chuột lên góc trên bên trái của đầu trang, chọn <b>Thêm biểu trưng</b> (Add logo) → <b>Tải lên</b> ảnh từ máy tính hoặc <b>Chọn hình ảnh</b> từ Google Drive.</li>
+  <li><b>Favicon:</b> nháy <b>Cài đặt</b> → <b>Hình ảnh thương hiệu</b> (Brand images) → mục <b>Biểu tượng trang web</b> (Favicon) → <b>Tải lên</b>. Nên dùng ảnh vuông, đơn giản vì favicon rất nhỏ.</li>
+  <li><b>Thông báo (tuỳ chọn):</b> <b>Cài đặt</b> → <b>Biểu ngữ thông báo</b> (Announcement banner) → bật, nhập nội dung thông báo, chọn màu, liên kết (nếu có) và nơi hiển thị (chỉ trang chủ hoặc mọi trang).</li>
+</ul>
+
+<h3>Bước 3. Thiết lập loại tiêu đề và hình nền</h3>
+<p>Di chuột vào phần đầu trang, xuất hiện các nút ở góc dưới bên trái:</p>
+<ul>
+  <li><b>Loại tiêu đề</b> (Header type): chọn kích thước phần đầu trang – <b>Ảnh bìa</b> (Cover), <b>Biểu ngữ lớn</b> (Large banner), <b>Biểu ngữ</b> (Banner) hoặc <b>Chỉ tiêu đề</b> (Title only).</li>
+  <li><b>Thay đổi hình ảnh</b> (Change image): <b>Tải lên</b> ảnh từ máy tính hoặc <b>Chọn hình ảnh</b> từ thư viện, Google Drive, Google Photos, tìm kiếm trên Internet,...</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin12-h24-2.svg" width="520" height="210" alt="Bốn khung trang web nhỏ đặt cạnh nhau, minh hoạ chiều cao phần đầu trang. Ảnh bìa (Cover): hình nền chiếm gần hết khung, chữ Tiêu đề ở giữa. Biểu ngữ lớn (Large banner): hình nền cao khoảng một nửa khung. Biểu ngữ (Banner): hình nền là một dải thấp. Chỉ tiêu đề (Title only): không có hình nền, chỉ có chữ Tiêu đề màu tối trên nền trắng. Bên dưới mỗi phần đầu trang là các vạch xám tượng trưng nội dung."><figcaption>Hình 24.2. Bốn loại tiêu đề của phần đầu trang (sơ đồ giản lược)</figcaption></figure>
+<p class="trang-sgk">Ghi chú: có tài liệu gọi loại thứ nhất là “Bìa”. Ảnh bìa và biểu ngữ lớn hợp với trang chủ cần gây ấn tượng; biểu ngữ hoặc chỉ tiêu đề hợp với các trang con nhiều nội dung.</p>
+
+<h3>Bước 4. Thiết lập tiêu đề trang</h3>
+<ol>
+  <li>Nháy vào chữ <b>Tiêu đề trang</b> (Your page title), nhập <b>Việt Nam – Vẻ đẹp tiềm ẩn</b>. Có thể nhấn Enter để thêm một dòng tóm tắt nổi bật bên dưới.</li>
+  <li>Chọn (bôi đen) chữ, dùng thanh định dạng hiện ra để chọn kiểu đoạn (Tiêu đề, Đầu đề, Tiêu đề phụ, Văn bản thường), cỡ chữ, chữ đậm, nghiêng, màu chữ, căn lề trái/giữa/phải.</li>
+  <li>Phông chữ của toàn trang chọn ở thẻ <b>Giao diện</b>: chọn một chủ đề, màu chủ đạo và kiểu phông chữ phù hợp với thiết kế mĩ thuật ở Bài 23.</li>
+</ol>
+
+<h3>Bước 5. Xem trước và chỉnh sửa</h3>
+<p>Nháy biểu tượng <b>Xem trước</b> (Preview) trên thanh trên cùng. Chọn kích thước màn hình <b>điện thoại</b>, <b>máy tính bảng</b>, <b>màn hình lớn</b> để kiểm tra phần đầu trang hiển thị đẹp trên các thiết bị. Đóng chế độ xem trước để quay lại sửa nếu cần (ví dụ chữ tiêu đề lẫn vào ảnh nền thì đổi màu chữ hoặc đổi ảnh).</p>
+
+<h3>Bước 6. Xuất bản và truy cập trang web qua địa chỉ URL</h3>
+<ol>
+  <li>Nháy nút <b>Xuất bản</b> (Publish; có tài liệu gọi là Công bố).</li>
+  <li>Lần đầu xuất bản, nhập phần địa chỉ web sau <code>sites.google.com/view/</code>, ví dụ <code>vn-vedeptieman</code> (chữ thường, không dấu, không khoảng trắng), chọn ai được xem, rồi nháy <b>Xuất bản</b>.</li>
+  <li>Nháy mũi tên bên cạnh nút Xuất bản → <b>Xem trang web đã xuất bản</b>, hoặc nháy biểu tượng <b>Sao chép liên kết</b> rồi dán địa chỉ vào thanh địa chỉ của trình duyệt để mở trang web.</li>
+</ol>
+<p>Sau mỗi lần sửa, phải nháy <b>Xuất bản</b> lại thì người xem mới thấy nội dung mới.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Tạo trang web: <code>sites.google.com</code> → Trống (hoặc chọn mẫu). Màn hình soạn thảo có thanh trên cùng, vùng làm việc và bảng bên phải với ba thẻ Chèn, Trang, Giao diện.</li>
+  <li>Sáu bước xây dựng phần đầu trang: (1) đặt tên tệp ở ô “Trang web không có tiêu đề”; (2) logo (Thêm biểu trưng), tên trang web (Nhập tên trang web), favicon (Cài đặt → Hình ảnh thương hiệu), thông báo; (3) loại tiêu đề và hình nền (Loại tiêu đề, Thay đổi hình ảnh); (4) tiêu đề trang; (5) xem trước; (6) xuất bản, truy cập qua URL.</li>
+  <li>Bốn loại tiêu đề: Ảnh bìa, Biểu ngữ lớn, Biểu ngữ, Chỉ tiêu đề.</li>
+  <li>Google Sites tự lưu; sửa xong phải Xuất bản lại.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Nhầm <b>tên tệp</b> (ô Trang web không có tiêu đề, chỉ người soạn thấy) với <b>tên trang web</b> (Nhập tên trang web, người xem thấy) và <b>tiêu đề trang</b> (chữ lớn giữa đầu trang).</li>
+  <li>Dùng ảnh logo hoặc favicon quá chi tiết: khi thu nhỏ chỉ còn một chấm mờ. Chọn hình đơn giản, rõ nét.</li>
+  <li>Chữ tiêu đề cùng màu với ảnh nền nên không đọc được: đổi màu chữ, chọn ảnh tối hơn hoặc đổi loại tiêu đề.</li>
+  <li>Sửa trang xong nhưng quên nháy <b>Xuất bản</b>: người xem vẫn thấy phiên bản cũ.</li>
+  <li>Dùng ảnh trên mạng không được phép sử dụng: vi phạm bản quyền. Dùng ảnh tự chụp, ảnh có giấy phép phù hợp hoặc thư viện ảnh của Google Sites.</li>
+</ul></div>
+
+<h2>3. Mở rộng: phần đầu trang viết bằng HTML và CSS</h2>
+<p>Ở Chủ đề 4, em đã học HTML và CSS. Phần đầu trang mà Google Sites tạo ra bằng thao tác kéo thả cũng có thể viết bằng mã. Thẻ <code>&lt;header&gt;</code> chứa logo (<code>&lt;img&gt;</code> có thuộc tính <code>alt</code> mô tả ảnh), tiêu đề <code>&lt;h1&gt;</code>, dòng tóm tắt <code>&lt;p&gt;</code> và thanh điều hướng <code>&lt;nav&gt;</code>; favicon khai báo trong <code>&lt;head&gt;</code> bằng thẻ <code>&lt;link rel="icon"&gt;</code>.</p>
+<p>Tệp <b>index.html</b>:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Việt Nam – Vẻ đẹp tiềm ẩn&lt;/title&gt;
+  &lt;link rel="icon" href="favicon.png"&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;img src="logo.png" alt="Logo Việt Nam – Vẻ đẹp tiềm ẩn" width="64" height="64"&gt;
+    &lt;h1&gt;Việt Nam – Vẻ đẹp tiềm ẩn&lt;/h1&gt;
+    &lt;p&gt;Khám phá thiên nhiên, văn hoá, con người Việt Nam&lt;/p&gt;
+    &lt;nav&gt;
+      &lt;a href="index.html"&gt;Trang chủ&lt;/a&gt;
+      &lt;a href="vung-mien.html"&gt;Vùng miền&lt;/a&gt;
+      &lt;a href="lien-he.html"&gt;Liên hệ&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p>Tệp <b>style.css</b>:</p>
+<pre><code>header {
+  background-color: #0b7a75;
+  background-image: url("nen.jpg");
+  background-size: cover;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+header h1 {
+  font-family: Arial, sans-serif;
+  font-size: 32px;
+  margin: 8px 0;
+}
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+}</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h24-3.svg" width="520" height="250" alt="Cửa sổ trình duyệt mở tệp index.html. Thẻ trình duyệt có favicon màu cam và tên Việt Nam – Vẻ đẹp tiềm ẩn. Phần header nền xanh lục lam, ở giữa có logo tròn chữ VN, tiêu đề lớn màu trắng Việt Nam – Vẻ đẹp tiềm ẩn, dòng tóm tắt Khám phá thiên nhiên, văn hoá, con người Việt Nam và thanh điều hướng gồm Trang chủ, Vùng miền, Liên hệ. Dòng chú thích bên dưới: img là logo, h1 là tiêu đề, p là tóm tắt, nav là thanh điều hướng; favicon trên thẻ trình duyệt khai báo bằng link rel icon href favicon.png."><figcaption>Hình 24.3. Mô phỏng kết quả hiển thị của đoạn mã (khi chưa có ảnh nen.jpg, trình duyệt dùng màu nền #0b7a75)</figcaption></figure>
+<p class="trang-sgk">Ghi chú: <code>background-color</code> đặt màu nền; <code>background-image</code> đặt ảnh nền phủ lên màu nền, nếu không tải được ảnh thì vẫn còn màu nền. Thuộc tính <code>alt</code> của <code>&lt;img&gt;</code> là chữ thay thế khi ảnh không hiển thị và giúp phần mềm đọc màn hình mô tả ảnh cho người khiếm thị.</p>
+
+<h2>4. Luyện tập</h2>
+<p>Tóm tắt các bước xây dựng phần đầu trang web bằng Google Sites. Thay đổi loại tiêu đề, hình nền, nội dung tiêu đề cùng màu chữ và kiểu phông chữ của tiêu đề.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li>Đặt tên tệp ở ô Trang web không có tiêu đề (ví dụ VN - Ver 1).</li>
+  <li>Thêm biểu trưng (logo), Nhập tên trang web (Tiềm ẩn – Việt Nam); favicon ở Cài đặt → Hình ảnh thương hiệu; thông báo ở Cài đặt → Biểu ngữ thông báo (tuỳ chọn).</li>
+  <li>Loại tiêu đề: thử lần lượt Ảnh bìa, Biểu ngữ lớn, Biểu ngữ, Chỉ tiêu đề; Thay đổi hình ảnh: tải lên hoặc chọn ảnh khác.</li>
+  <li>Nháy Tiêu đề trang, sửa nội dung; bôi đen, chọn màu chữ, căn giữa; vào thẻ Giao diện chọn chủ đề, kiểu phông chữ khác.</li>
+  <li>Xem trước trên điện thoại, máy tính bảng, màn hình lớn; chỉnh lại nếu chữ khó đọc.</li>
+  <li>Xuất bản; sao chép liên kết, dán vào trình duyệt để kiểm tra.</li>
+</ol></details>
+
+<h2>5. Vận dụng</h2>
+<p>Xây dựng phần đầu trang web cho đề tài “Những bài ca đi cùng năm tháng” (đã phân tích ý tưởng và thiết kế ở phần Vận dụng của Bài 23).</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li>Tạo trang web Trống, đặt tên tệp dễ nhớ, ví dụ <b>BaiCaDiCungNamThang</b>.</li>
+  <li>Thêm logo (ví dụ hình nốt nhạc, chiếc đàn), tên trang web <b>Những bài ca đi cùng năm tháng</b>; tải favicon là hình nốt nhạc đơn giản.</li>
+  <li>Chọn loại tiêu đề Ảnh bìa hoặc Biểu ngữ lớn cho trang chủ; ảnh nền gợi không khí hoài cổ (đàn, đĩa than, ảnh tư liệu được phép sử dụng).</li>
+  <li>Tiêu đề trang: <b>Những bài ca đi cùng năm tháng</b>, kèm dòng tóm tắt như “Giai điệu của lịch sử dân tộc”; ở thẻ Giao diện chọn gam màu trung tính (nâu, be, kem) như thiết kế.</li>
+  <li>Xem trước, chỉnh sửa; xuất bản với địa chỉ ví dụ <code>sites.google.com/view/baicadicungnamthang</code> (thêm chữ hoặc số nếu địa chỉ đã có người dùng) và chia sẻ liên kết cho bạn bè.</li>
+</ol></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Muốn tạo một trang web mới trống trong Google Sites, em làm thế nào?</li>
+  <li>Bảng bên phải màn hình soạn thảo có những thẻ nào? Mỗi thẻ dùng để làm gì?</li>
+  <li>Ô “Trang web không có tiêu đề” dùng để làm gì? Tên này có hiện cho người xem không?</li>
+  <li>Thêm logo và favicon ở đâu?</li>
+  <li>Kể tên bốn loại tiêu đề của phần đầu trang.</li>
+  <li>Muốn đổi ảnh nền của phần đầu trang, em chọn nút nào?</li>
+  <li>Vì sao nên xem trước trang web trên nhiều kích thước màn hình trước khi xuất bản?</li>
+  <li>Sau khi đã xuất bản, em sửa tiêu đề trang. Người xem có thấy ngay tiêu đề mới không? Cần làm gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Đăng nhập tài khoản Google, vào <code>sites.google.com</code> (hoặc Google Drive → Mới → Thêm → Google Sites), chọn Trống.</li>
+  <li>Chèn: chèn nội dung, đối tượng (hộp văn bản, hình ảnh, video, bản đồ, biểu mẫu,...); Trang: tạo, quản lí các trang; Giao diện: chọn chủ đề, màu sắc, kiểu phông chữ.</li>
+  <li>Đặt tên tệp trang web (lưu trong Google Drive). Tên này chỉ người soạn thấy, không phải tên hiện cho người xem.</li>
+  <li>Logo: Thêm biểu trưng ở góc trên bên trái của đầu trang. Favicon: Cài đặt → Hình ảnh thương hiệu → Biểu tượng trang web.</li>
+  <li>Ảnh bìa, Biểu ngữ lớn, Biểu ngữ, Chỉ tiêu đề.</li>
+  <li>Thay đổi hình ảnh (Tải lên hoặc Chọn hình ảnh).</li>
+  <li>Vì người xem dùng nhiều thiết bị khác nhau; xem trước giúp phát hiện chữ bị che, ảnh bị cắt, bố cục vỡ trên điện thoại để sửa trước khi công khai.</li>
+  <li>Không. Google Sites tự lưu bản đang soạn, nhưng phải nháy Xuất bản lại thì trang web đã xuất bản mới được cập nhật.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai23.html">← Bài 23. Chuẩn bị xây dựng trang web</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 24 ›</a>
+  <a href="tin12-bai25.html">Bài 25. Xây dựng phần thân và chân trang web →</a>
+</nav>
+</main>
+</body>
+</html>

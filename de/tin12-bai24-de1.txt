@@ -1,0 +1,191 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Để làm việc với Google Sites, em truy cập địa chỉ nào?
+A. maps.google.com
+*B. sites.google.com
+C. translate.google.com
+D. mail.google.com
+Lời giải: Google Sites có địa chỉ sites.google.com. Các địa chỉ còn lại là Google Maps, Google Dịch, Gmail.
+
+Câu 2. Điều kiện cần có để tạo trang web bằng Google Sites là
+A. cài đặt phần mềm soạn thảo HTML trên máy tính.
+B. mua tên miền riêng.
+*C. có tài khoản Google và đăng nhập.
+D. thuê máy chủ web.
+Lời giải: Google Sites là ứng dụng trực tuyến miễn phí; chỉ cần đăng nhập tài khoản Google và có Internet.
+
+Câu 3. Trên màn hình đầu tiên của Google Sites, phần nào dùng để tạo một trang web mới?
+A. Phần trên cùng có ô tìm kiếm.
+*B. Phần bắt đầu trang web mới, gồm lựa chọn trang trống hoặc các mẫu.
+C. Danh sách các trang web gần đây.
+D. Biểu tượng các ứng dụng của Google.
+Lời giải: Màn hình đầu có ba phần: phần trên cùng (tìm kiếm, ứng dụng), phần bắt đầu trang web mới (trống hoặc mẫu), danh sách trang web gần đây.
+
+Câu 4. Muốn tạo một trang web mới hoàn toàn trống, em chọn
+*A. Trống (Blank).
+B. Xuất bản.
+C. Xem trước.
+D. Chia sẻ.
+Lời giải: Ở phần bắt đầu trang web mới, chọn Trống để tạo trang web trống; chọn một mẫu nếu muốn dùng thiết kế có sẵn.
+
+Câu 5. Ô dùng để nhập tên tệp trang web (ví dụ VN - Ver 1) là
+A. Nhập tên trang web.
+*B. Trang web không có tiêu đề.
+C. Tiêu đề trang.
+D. Thay đổi hình ảnh.
+Lời giải: Ô “Trang web không có tiêu đề” ở góc trên bên trái dùng để đặt tên tệp lưu trong Google Drive.
+
+Câu 6. Tên trang web hiển thị ở đầu trang và trên thẻ trình duyệt (ví dụ Tiềm ẩn – Việt Nam) được nhập ở đâu?
+A. Ở ô “Trang web không có tiêu đề”.
+B. Ở thẻ Trang.
+*C. Ở chữ “Nhập tên trang web” tại góc trên bên trái của phần đầu trang.
+D. Ở nút Xuất bản.
+Lời giải: Nháy vào “Nhập tên trang web” để nhập tên trang web mà người xem nhìn thấy.
+
+Câu 7. Muốn thêm logo vào phần đầu trang, em chọn
+*A. Thêm biểu trưng.
+B. Loại tiêu đề.
+C. Xem trước.
+D. Thay đổi hình ảnh.
+Lời giải: Di chuột lên góc trên bên trái của đầu trang, chọn Thêm biểu trưng (Add logo) rồi tải ảnh lên hoặc chọn từ Google Drive.
+
+Câu 8. Trong Google Sites, favicon được thiết lập ở đâu?
+*A. Cài đặt → Hình ảnh thương hiệu.
+B. Thẻ Chèn → Hình ảnh.
+C. Nút Loại tiêu đề.
+D. Ô Tiêu đề trang.
+Lời giải: Favicon (biểu tượng trang web) được tải lên ở Cài đặt → Hình ảnh thương hiệu (Brand images).
+
+Câu 9. Lựa chọn nào sau đây không phải là một loại tiêu đề (kích thước phần đầu trang) trong Google Sites?
+A. Ảnh bìa.
+B. Biểu ngữ.
+*C. Chân trang lớn.
+D. Chỉ tiêu đề.
+Lời giải: Bốn loại tiêu đề là Ảnh bìa, Biểu ngữ lớn, Biểu ngữ, Chỉ tiêu đề. Không có loại “Chân trang lớn”.
+
+Câu 10. Muốn đổi ảnh nền của phần đầu trang, em di chuột vào đầu trang và chọn
+A. Thêm biểu trưng.
+*B. Thay đổi hình ảnh.
+C. Nhập tên trang web.
+D. Xuất bản.
+Lời giải: Nút Thay đổi hình ảnh cho phép tải ảnh từ máy tính hoặc chọn ảnh từ thư viện, Google Drive, Google Photos, tìm kiếm.
+
+Câu 11. Nội dung “Việt Nam – Vẻ đẹp tiềm ẩn” ở giữa phần đầu trang được nhập vào ô
+A. Trang web không có tiêu đề.
+B. Thêm biểu trưng.
+C. Biểu ngữ thông báo.
+*D. Tiêu đề trang.
+Lời giải: Ô Tiêu đề trang (Your page title) chứa tiêu đề lớn của trang, có thể định dạng màu, cỡ, căn lề.
+
+Câu 12. Trong Google Sites, thẻ Giao diện dùng để
+A. chèn video YouTube vào trang.
+B. thêm một trang con.
+C. đặt địa chỉ web khi xuất bản.
+*D. chọn chủ đề, màu chủ đạo và kiểu phông chữ cho trang web.
+Lời giải: Thẻ Giao diện chứa các chủ đề có sẵn và tuỳ chọn màu, kiểu phông chữ áp dụng cho toàn trang.
+
+Câu 13. Thẻ Chèn ở bảng bên phải dùng để
+A. đổi tên tệp trang web.
+*B. chèn hộp văn bản, hình ảnh, video, bản đồ, biểu mẫu,... vào trang.
+C. xoá trang web.
+D. chọn chủ đề giao diện.
+Lời giải: Thẻ Chèn chứa các đối tượng có thể đưa vào trang.
+
+Câu 14. Khi soạn trang web, Google Sites lưu các thay đổi như thế nào?
+A. Phải nhấn Ctrl + S sau mỗi thay đổi.
+B. Phải xuất bản thì mới lưu.
+*C. Tự động lưu vào Google Drive.
+D. Không lưu, đóng trình duyệt là mất.
+Lời giải: Google Sites tự động lưu bản đang soạn vào Google Drive; không có nút Lưu.
+
+Câu 15. Trước khi xuất bản, bước nào nên làm để kiểm tra trang hiển thị trên các thiết bị?
+*A. Xem trước và chỉnh sửa.
+B. Đặt tên tệp.
+C. Thêm biểu trưng.
+D. Chọn mẫu mới.
+Lời giải: Xem trước (Preview) cho phép xem trang ở kích thước điện thoại, máy tính bảng, màn hình lớn để sửa trước khi xuất bản.
+
+Câu 16. Để mọi người truy cập được trang web qua Internet, em cần
+A. nháy Xem trước.
+B. đổi tên tệp.
+C. chọn loại tiêu đề Ảnh bìa.
+*D. nháy Xuất bản và đặt địa chỉ web.
+Lời giải: Chỉ sau khi xuất bản, trang web mới có địa chỉ URL công khai để truy cập.
+
+Câu 17. Địa chỉ của một trang web Google Sites sau khi xuất bản thường có dạng
+*A. sites.google.com/view/tên-trang
+B. drive.google.com/tên-trang
+C. www.tên-trang.gov.vn
+D. C:\Documents\tên-trang
+Lời giải: Trang web Google Sites xuất bản có địa chỉ dạng sites.google.com/view/... với phần cuối do người tạo đặt.
+
+Câu 18. Trang web đã xuất bản, sau đó em sửa lại tiêu đề trang. Để người xem thấy tiêu đề mới, em cần
+A. không làm gì vì Google Sites tự cập nhật trang công khai.
+B. tạo một trang web mới.
+*C. nháy Xuất bản lại.
+D. đổi tên tệp.
+Lời giải: Bản đang soạn được tự lưu, nhưng trang công khai chỉ cập nhật khi nháy Xuất bản lại.
+
+Câu 19. Muốn hiện một dòng thông báo nổi bật ở trên cùng trang web, em vào
+A. Thẻ Trang → Thêm trang.
+B. Thẻ Chèn → Hộp văn bản.
+C. Loại tiêu đề → Biểu ngữ.
+*D. Cài đặt → Biểu ngữ thông báo.
+Lời giải: Biểu ngữ thông báo (Announcement banner) ở Cài đặt cho phép nhập nội dung, chọn màu và nơi hiển thị thông báo.
+
+Câu 20. Khi viết trang web bằng HTML, thẻ nào khai báo favicon cho trang?
+*A. `<link rel="icon" href="favicon.png">`
+B. `<img src="favicon.png">`
+C. `<a href="favicon.png">`
+D. `<h1>favicon.png</h1>`
+Lời giải: Favicon khai báo trong phần head bằng thẻ link với rel="icon". Thẻ img hiện ảnh trong trang; a tạo liên kết; h1 là tiêu đề.
+
+Câu 21. Thuộc tính CSS nào đặt màu nền cho phần tử header?
+A. color
+B. font-size
+C. text-align
+*D. background-color
+Lời giải: background-color đặt màu nền; color đặt màu chữ; font-size đặt cỡ chữ; text-align căn lề chữ.
+
+Câu 22. Bạn Nam chọn ảnh nền rất sáng nên tiêu đề màu trắng gần như không đọc được. Cách khắc phục hợp lí là
+A. xoá tiêu đề trang.
+B. xuất bản ngay rồi sửa sau.
+C. tăng số lượng chữ trong tiêu đề.
+*D. đổi màu chữ tiêu đề cho tương phản với nền, hoặc chọn ảnh nền khác tối hơn.
+Lời giải: Chữ phải tương phản với nền mới dễ đọc; có thể đổi màu chữ, đổi ảnh nền hoặc đổi loại tiêu đề.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Khi xây dựng phần đầu trang trên Google Sites, có ba “tên” khác nhau.
+a) Ô “Trang web không có tiêu đề” là tên tệp lưu trong Google Drive, người xem không thấy. (Đ)
+b) “Nhập tên trang web” là tên hiện ở đầu trang và trên thẻ trình duyệt. (Đ)
+c) “Tiêu đề trang” chính là tên tệp lưu trong Google Drive. (S)
+d) Ba tên này bắt buộc phải giống hệt nhau. (S)
+Lời giải: a), b) Đúng chức năng của hai ô. c) Tiêu đề trang là chữ lớn trong đầu trang, không phải tên tệp. d) Ba tên có thể khác nhau, ví dụ VN - Ver 1, Tiềm ẩn – Việt Nam, Việt Nam – Vẻ đẹp tiềm ẩn.
+
+Câu 2. Về loại tiêu đề của phần đầu trang:
+a) Google Sites có bốn loại tiêu đề. (Đ)
+b) Loại Chỉ tiêu đề không có ảnh nền. (Đ)
+c) Loại Ảnh bìa có phần đầu trang thấp nhất. (S)
+d) Loại tiêu đề được chọn ở nút Loại tiêu đề khi di chuột vào phần đầu trang. (Đ)
+Lời giải: a) Ảnh bìa, Biểu ngữ lớn, Biểu ngữ, Chỉ tiêu đề. b) Chỉ tiêu đề không có ảnh. c) Ảnh bìa có phần đầu trang lớn nhất. d) Đúng vị trí nút.
+
+Câu 3. Về xem trước và xuất bản trang web:
+a) Xem trước cho phép kiểm tra trang ở kích thước điện thoại, máy tính bảng, màn hình lớn. (Đ)
+b) Nháy Xem trước là trang web đã được công khai trên Internet. (S)
+c) Sau khi xuất bản, có thể sao chép liên kết để chia sẻ trang web. (Đ)
+d) Sửa trang đã xuất bản thì không cần xuất bản lại. (S)
+Lời giải: a) Đúng chức năng Xem trước. b) Xem trước chỉ để người soạn kiểm tra; phải Xuất bản mới công khai. c) Liên kết là địa chỉ URL của trang. d) Phải Xuất bản lại thì trang công khai mới cập nhật.
+
+Câu 4. Cho đoạn mã HTML tạo phần đầu trang:
+```html
+<header>
+  <img src="logo.png" alt="Logo Việt Nam – Vẻ đẹp tiềm ẩn">
+  <h1>Việt Nam – Vẻ đẹp tiềm ẩn</h1>
+</header>
+```
+a) Thẻ header bao quanh nội dung phần đầu trang. (Đ)
+b) Thuộc tính alt là chữ thay thế, hiện khi ảnh logo không hiển thị được. (Đ)
+c) Thẻ h1 trong đoạn mã tạo thanh điều hướng. (S)
+d) Đoạn mã đã khai báo favicon cho trang web. (S)
+Lời giải: a) header là phần đầu trang. b) alt mô tả ảnh, dùng khi ảnh không tải được và cho phần mềm đọc màn hình. c) h1 là tiêu đề mức 1; thanh điều hướng dùng nav. d) Favicon cần thẻ link rel="icon" trong head.

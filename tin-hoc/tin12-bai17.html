@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 17. Các mức ưu tiên của bộ chọn – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 17</small>Các mức ưu tiên của bộ chọn</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 96–101. Các ví dụ và hình trên trang này do trang web soạn, vẽ để minh hoạ; số hiệu bảng, hình có thể khác SGK.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết và sử dụng được bộ chọn dạng pseudo-class (lớp giả) và pseudo-element (phần tử giả).</li>
+  <li>Hiểu được thứ tự ưu tiên khi nhiều mẫu định dạng CSS cùng áp dụng cho một phần tử.</li>
+  <li>Tính được trọng số của bộ chọn; giải thích được vì sao phần tử hiển thị theo mẫu định dạng này mà không theo mẫu kia.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Đến nay em đã biết nhiều cách gán mẫu định dạng cho một phần tử HTML: theo tên thẻ (<code>p</code>), theo lớp (<code>.test</code>), theo mã định danh (<code>#p11</code>), theo quan hệ giữa các phần tử (<code>h2 + p</code>), viết CSS nội tuyến bằng thuộc tính style ngay trong thẻ,... Nếu một đoạn văn cùng lúc chịu hai mẫu định dạng mâu thuẫn nhau, một mẫu tô chữ màu đỏ, một mẫu tô chữ màu xanh, thì trình duyệt sẽ chọn mẫu nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Trình duyệt không chọn ngẫu nhiên. CSS có một bộ <b>quy tắc ưu tiên</b>: trước hết xét từ khoá <code>!important</code> và CSS nội tuyến, sau đó so <b>trọng số</b> của các bộ chọn (bộ chọn càng “cụ thể” thì trọng số càng lớn), nếu trọng số bằng nhau thì mẫu <b>viết sau</b> được dùng; khi không có mẫu nào áp dụng trực tiếp, phần tử <b>kế thừa</b> từ phần tử cha hoặc dùng mặc định của trình duyệt. Bài này tìm hiểu các quy tắc đó.</p></details></div>
+
+<h2>1. Bộ chọn dạng pseudo-class và pseudo-element</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Tìm hiểu bộ chọn pseudo-class và pseudo-element.</b> Xét các mẫu định dạng sau áp dụng cho một trang có liên kết và đoạn văn:
+<pre><code>a:link    { color: red; }
+a:visited { color: green; }
+a:hover   { color: hotpink; }
+p::first-line { color: red; font-family: monospace; font-size: 1.2em; }</code></pre>
+Em hãy cho biết: liên kết có màu gì khi chưa mở, khi đã mở, khi đưa chuột lên? Phần nào của đoạn văn có chữ đỏ? Có cần thêm thuộc tính class hay thẻ mới vào HTML không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Liên kết chưa mở có màu đỏ, đã mở có màu xanh lá, khi con trỏ chuột đặt lên thì có màu hồng. Đây là các <b>trạng thái</b> của phần tử <code>a</code>, CSS đã định nghĩa sẵn nên không cần thêm class.</p>
+<p>Chỉ <b>dòng đầu tiên</b> của mỗi đoạn văn có chữ đỏ, phông chữ độ rộng đều, cỡ chữ gấp 1,2 lần. Dòng đầu tiên là một <b>phần</b> của phần tử <code>p</code>; không cần thêm thẻ nào để bao dòng đó.</p></details></div>
+
+<h3>a) Pseudo-class (lớp giả)</h3>
+<p><b>Pseudo-class</b> mô tả một <b>trạng thái đặc biệt</b> của phần tử HTML (đang được trỏ chuột, đang được nháy chuột, là con đầu tiên,...). Các trạng thái này đã có sẵn trong CSS, không cần định nghĩa. Tên lớp giả viết ngay sau bộ chọn, bắt đầu bằng <b>một dấu hai chấm</b>:</p>
+<pre><code>bộ_chọn:tên-lớp-giả { thuộc_tính: giá_trị; }</code></pre>
+<p><b>Bảng 17.1. Một số pseudo-class thường dùng</b></p>
+<div class="bang"><table>
+  <tr><th>Pseudo-class</th><th>Ý nghĩa</th><th>Ví dụ</th></tr>
+  <tr><td><code>:link</code></td><td>Liên kết chưa được mở</td><td><code>a:link { color: red; }</code></td></tr>
+  <tr><td><code>:visited</code></td><td>Liên kết đã được mở</td><td><code>a:visited { color: green; }</code></td></tr>
+  <tr><td><code>:hover</code></td><td>Con trỏ chuột đang đặt trên phần tử</td><td><code>p:hover { font-size: 120%; }</code></td></tr>
+  <tr><td><code>:active</code></td><td>Phần tử đang được nháy (nhấn giữ) chuột</td><td><code>button:active { color: blue; }</code></td></tr>
+  <tr><td><code>:focus</code></td><td>Phần tử đang nhận tiêu điểm (ví dụ ô nhập đang gõ)</td><td><code>input:focus { border: 2px solid blue; }</code></td></tr>
+  <tr><td><code>:first-child</code></td><td>Phần tử là con đầu tiên của phần tử cha</td><td><code>li:first-child { font-weight: bold; }</code></td></tr>
+  <tr><td><code>:last-child</code></td><td>Phần tử là con cuối cùng của phần tử cha</td><td><code>li:last-child { color: gray; }</code></td></tr>
+  <tr><td><code>:nth-child(n)</code></td><td>Phần tử là con thứ n (n có thể là số, <code>odd</code> – lẻ, <code>even</code> – chẵn)</td><td><code>tr:nth-child(even) { background-color: #eee; }</code></td></tr>
+</table></div>
+<p class="trang-sgk">Lưu ý: với liên kết, nên viết các mẫu theo thứ tự <b>:link → :visited → :hover → :active</b>. Bốn bộ chọn này có cùng trọng số nên mẫu viết sau được ưu tiên (xem mục 2); viết sai thứ tự, ví dụ :hover trước :visited, thì liên kết đã mở sẽ không đổi màu khi trỏ chuột.</p>
+
+<h3>b) Pseudo-element (phần tử giả)</h3>
+<p><b>Pseudo-element</b> chỉ một <b>phần</b> (một bộ phận) của phần tử thông thường, ví dụ dòng đầu, chữ cái đầu. Có thể định dạng riêng phần đó như thể nó là một phần tử. Tên phần tử giả viết sau <b>hai dấu hai chấm</b> <code>::</code>:</p>
+<pre><code>bộ_chọn::tên-phần-tử-giả { thuộc_tính: giá_trị; }</code></pre>
+<p><b>Bảng 17.2. Một số pseudo-element thường dùng</b></p>
+<div class="bang"><table>
+  <tr><th>Pseudo-element</th><th>Ý nghĩa</th><th>Ví dụ</th></tr>
+  <tr><td><code>::first-line</code></td><td>Dòng đầu tiên của văn bản trong phần tử</td><td><code>p::first-line { color: red; }</code></td></tr>
+  <tr><td><code>::first-letter</code></td><td>Chữ cái đầu tiên của văn bản trong phần tử</td><td><code>p::first-letter { font-size: 200%; }</code></td></tr>
+  <tr><td><code>::before</code></td><td>Nội dung chèn vào <b>trước</b> nội dung của phần tử (dùng cùng thuộc tính <code>content</code>)</td><td><code>h2::before { content: "» "; }</code></td></tr>
+  <tr><td><code>::after</code></td><td>Nội dung chèn vào <b>sau</b> nội dung của phần tử</td><td><code>a::after { content: " ↗"; }</code></td></tr>
+  <tr><td><code>::selection</code></td><td>Phần văn bản người dùng đang bôi đen</td><td><code>::selection { background-color: yellow; }</code></td></tr>
+</table></div>
+<p>Ví dụ với mẫu <code>p::first-line</code> ở Hoạt động 1: “dòng đầu tiên” phụ thuộc vào <b>độ rộng cửa sổ trình duyệt</b>. Thu hẹp cửa sổ thì dòng đầu ngắn lại, số chữ màu đỏ ít đi; nội dung HTML không thay đổi.</p>
+
+<h3>c) Nhắc lại: bộ chọn theo quan hệ</h3>
+<p>Trong bài này và bài thực hành sau, em sẽ gặp lại các cách kết hợp bộ chọn:</p>
+<div class="bang"><table>
+  <tr><th>Cách viết</th><th>Chọn phần tử nào</th></tr>
+  <tr><td><code>A, B</code></td><td>Mọi phần tử A và mọi phần tử B (nhóm bộ chọn)</td></tr>
+  <tr><td><code>A B</code></td><td>Phần tử B nằm bên trong A (con, cháu,...)</td></tr>
+  <tr><td><code>A &gt; B</code></td><td>Phần tử B là con trực tiếp của A</td></tr>
+  <tr><td><code>A + B</code></td><td>Phần tử B đứng <b>ngay sau</b> A, cùng cha với A</td></tr>
+  <tr><td><code>p.test</code>, <code>h2#p123</code></td><td>Thẻ p có lớp test; thẻ h2 có id là p123</td></tr>
+</table></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Cần thiết lập mẫu định dạng để khi nháy chuột (nhấn giữ) vào một vùng thì chữ trong vùng đó đổi màu. Em sẽ dùng pseudo-class nào?</li>
+  <li>Hãy viết mẫu định dạng làm tăng kích thước chữ của đoạn văn khi di chuyển chuột qua đoạn văn đó.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Dùng <code>:active</code> (trạng thái đang được nháy chuột). Ví dụ vùng là thẻ <code>div</code> có lớp <code>vung</code>:</p>
+<pre><code>.vung:active { color: red; }</code></pre>
+<p>Nếu chỉ cần đổi màu khi con trỏ chuột đặt lên vùng (chưa nháy) thì dùng <code>:hover</code>.</p>
+<p>2.</p>
+<pre><code>p:hover { font-size: 120%; }</code></pre></details>
+
+<h2>2. Mức ưu tiên khi áp dụng CSS</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Mẫu định dạng nào được áp dụng?</b> Cho đoạn HTML và CSS:
+<pre><code>&lt;p class="test"&gt;Tin học 12&lt;/p&gt;</code></pre>
+<pre><code>.test { color: green; }
+p     { color: red; }</code></pre>
+Cụm chữ “Tin học 12” có màu gì? Nếu đổi chỗ hai mẫu (viết <code>p</code> trước, <code>.test</code> sau) thì kết quả có thay đổi không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Cả hai mẫu đều áp dụng cho thẻ p này. Bộ chọn lớp <code>.test</code> có trọng số 10, bộ chọn thẻ <code>p</code> có trọng số 1, nên mẫu <code>.test</code> thắng: chữ màu <b>xanh lá</b>, dù mẫu <code>p</code> viết sau. Đổi chỗ hai mẫu thì kết quả vẫn là xanh lá: thứ tự viết chỉ có tác dụng khi hai mẫu có <b>cùng trọng số</b>.</p></details></div>
+
+<h3>a) Thứ tự ưu tiên</h3>
+<p>Khi nhiều mẫu định dạng cùng đặt giá trị cho <b>một thuộc tính</b> của <b>một phần tử</b>, CSS lần lượt xét theo thứ tự ưu tiên từ cao xuống thấp:</p>
+<p><b>Bảng 17.3. Thứ tự ưu tiên khi áp dụng CSS</b></p>
+<div class="bang"><table>
+  <tr><th>Mức</th><th>Quy tắc</th><th>Giải thích</th></tr>
+  <tr><td>1</td><td><code>!important</code></td><td>Giá trị có ghi <code>!important</code> được ưu tiên cao nhất</td></tr>
+  <tr><td>2</td><td>CSS nội tuyến (inline)</td><td>Định dạng viết bằng thuộc tính style ngay trong thẻ HTML</td></tr>
+  <tr><td>3</td><td>CSS theo thiết bị (media type)</td><td>Mẫu đặt trong <code>@media ...</code> chỉ dùng khi thiết bị (kích thước màn hình, máy in,...) thoả điều kiện</td></tr>
+  <tr><td>4</td><td>Trọng số (specificity)</td><td>Trong các mẫu còn lại, mẫu có bộ chọn trọng số lớn nhất được áp dụng</td></tr>
+  <tr><td>5</td><td>Thứ tự cuối cùng (cascading)</td><td>Các mẫu cùng trọng số: mẫu viết <b>sau cùng</b> được áp dụng</td></tr>
+  <tr><td>6</td><td>Kế thừa (inheritance)</td><td>Không có mẫu nào áp dụng trực tiếp: nhận giá trị kế thừa từ phần tử cha (với các thuộc tính kế thừa được)</td></tr>
+  <tr><td>7</td><td>Mặc định của trình duyệt</td><td>Không có định dạng CSS nào: trình duyệt dùng định dạng mặc định</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin12-h17-1.svg" width="520" height="330" alt="Bậc thang bảy mức ưu tiên từ cao xuống thấp: 1 !important; 2 CSS nội tuyến (thuộc tính style); 3 CSS theo thiết bị @media; 4 trọng số của bộ chọn; 5 thứ tự cuối cùng, mẫu viết sau thắng; 6 kế thừa từ phần tử cha; 7 mặc định của trình duyệt. Mũi tên bên trái ghi ưu tiên cao ở trên, thấp ở dưới."><figcaption>Hình 17.1. Thứ tự ưu tiên khi áp dụng CSS (hình do trang web vẽ để tóm tắt)</figcaption></figure>
+<p>Ví dụ mức 3 (media type): khi màn hình rộng không quá 600 px thì chữ to hơn:</p>
+<pre><code>@media only screen and (max-width: 600px) {
+  body { font-size: 150%; }
+}</code></pre>
+<p class="trang-sgk">Ghi chú: thứ tự trong Bảng 17.3 là cách SGK sắp xếp để dễ nhớ. Nói chính xác hơn, mẫu trong @media là mẫu có điều kiện: khi thiết bị thoả điều kiện, mẫu đó vẫn được so trọng số và thứ tự viết như các mẫu khác (vì vậy khối @media thường được đặt ở cuối tệp CSS).</p>
+
+<h3>b) Cách tính trọng số của bộ chọn</h3>
+<p>Trọng số của một mẫu định dạng bằng <b>tổng giá trị</b> các thành phần có trong bộ chọn của nó:</p>
+<p><b>Bảng 17.4. Giá trị trọng số của các thành phần bộ chọn</b></p>
+<div class="bang"><table>
+  <tr><th>Thành phần trong bộ chọn</th><th>Ví dụ</th><th>Giá trị</th></tr>
+  <tr><td>Mã định danh (id)</td><td><code>#p11</code>, <code>#menu</code></td><td>100</td></tr>
+  <tr><td>Lớp (class), lớp giả (pseudo-class), thuộc tính</td><td><code>.test</code>, <code>:hover</code>, <code>[type="text"]</code></td><td>10</td></tr>
+  <tr><td>Phần tử (tên thẻ), phần tử giả (pseudo-element)</td><td><code>p</code>, <code>em</code>, <code>::first-line</code></td><td>1</td></tr>
+  <tr><td>Bộ chọn tất cả, các dấu kết hợp</td><td><code>*</code>, <code>&gt;</code>, <code>+</code>, dấu cách</td><td>0</td></tr>
+</table></div>
+<p><b>Bảng 17.5. Ví dụ tính trọng số</b></p>
+<div class="bang"><table>
+  <tr><th>Bộ chọn</th><th>Cách tính</th><th>Trọng số</th></tr>
+  <tr><td><code>p &gt; em</code></td><td>2 phần tử: 1 + 1</td><td>2</td></tr>
+  <tr><td><code>.test #p11</code></td><td>1 lớp + 1 id: 10 + 100</td><td>110</td></tr>
+  <tr><td><code>p.test em.more</code></td><td>2 phần tử + 2 lớp: 2 + 20</td><td>22</td></tr>
+  <tr><td><code>p &gt; em#p123</code></td><td>2 phần tử + 1 id: 2 + 100</td><td>102</td></tr>
+  <tr><td><code>a:hover</code></td><td>1 phần tử + 1 lớp giả: 1 + 10</td><td>11</td></tr>
+  <tr><td><code>#menu li a:hover</code></td><td>1 id + 2 phần tử + 1 lớp giả: 100 + 2 + 10</td><td>112</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin12-h17-2.svg" width="520" height="300" alt="Bộ chọn #menu li a:hover được tách thành bốn thành phần: #menu là id, giá trị 100; li là phần tử, giá trị 1; a là phần tử, giá trị 1; :hover là lớp giả, giá trị 10. Tổng trọng số 112. Bên dưới so sánh hai mẫu cùng áp dụng cho một liên kết: #menu a có trọng số 101, .menu a:hover có trọng số 21; mẫu #menu a thắng."><figcaption>Hình 17.2. Tách bộ chọn thành từng thành phần để tính trọng số</figcaption></figure>
+<p class="trang-sgk">Ghi chú: cách cộng thành một số như trên đúng khi mỗi loại có ít hơn 10 thành phần (các bài tập ở trường đều như vậy). Quy tắc chính xác là so lần lượt: số id trước, bằng nhau thì so số lớp (lớp giả, thuộc tính), bằng nhau nữa mới so số phần tử. Với nhóm bộ chọn <code>A, B</code>, trọng số được tính <b>riêng cho từng bộ chọn</b> trong nhóm.</p>
+
+<h3>c) Nguyên tắc thứ tự cuối cùng (cascading) và kế thừa</h3>
+<p><b>Cascading:</b> nếu các mẫu có <b>cùng mức ưu tiên và cùng trọng số</b> thì mẫu được viết <b>sau cùng</b> sẽ được áp dụng (kể cả khi các mẫu nằm ở các tệp CSS khác nhau: tệp được liên kết sau được tính là viết sau).</p>
+<pre><code>p     { color: red; }
+p     { color: blue; }   /* cùng trọng số 1: chữ màu xanh lam */
+.do   { color: red; }
+.xanh { color: green; }  /* với class="xanh do", chữ màu xanh lá vì .xanh viết sau */</code></pre>
+<p>Thứ tự ghi các lớp trong thuộc tính class của thẻ (class="xanh do" hay class="do xanh") <b>không</b> ảnh hưởng; chỉ thứ tự các mẫu trong CSS mới có tác dụng.</p>
+<p><b>Kế thừa:</b> một số thuộc tính như <code>color</code>, <code>font-family</code>, <code>font-size</code>, <code>text-align</code> được phần tử con <b>kế thừa</b> từ phần tử cha; các thuộc tính như <code>border</code>, <code>margin</code>, <code>padding</code> thì không. Giá trị kế thừa có mức ưu tiên <b>thấp hơn</b> mọi mẫu áp dụng trực tiếp cho phần tử con, dù mẫu của cha có trọng số rất lớn:</p>
+<pre><code>&lt;div id="khung"&gt;&lt;p&gt;Xin chào&lt;/p&gt;&lt;/div&gt;</code></pre>
+<pre><code>#khung { color: red; }   /* áp dụng cho div */
+p      { color: blue; }  /* áp dụng trực tiếp cho p: chữ "Xin chào" màu xanh lam */</code></pre>
+<p><b>!important</b> đặt sau giá trị, trước dấu <code>;</code>, để vượt lên trên trọng số:</p>
+<pre><code>p  { color: red !important; }
+#x { color: blue; }      /* &lt;p id="x"&gt; vẫn có chữ màu đỏ */</code></pre>
+<p>Không nên lạm dụng !important, vì khi đó rất khó tìm ra mẫu nào đang quyết định cách hiển thị.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Tính trọng số của các mẫu định dạng có bộ chọn sau: a) <code>#n12 &gt; .test</code>; b) <code>h1, h2, h3, h4 &gt; #new</code>; c) <code>p + em.test</code>.</li>
+  <li>Khi nào nguyên tắc cascading (thứ tự cuối cùng) được áp dụng cho một dãy định dạng CSS?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. a) 1 id + 1 lớp: 100 + 10 = <b>110</b>.</p>
+<p>b) Đây là nhóm bốn bộ chọn, tính riêng từng bộ chọn: <code>h1</code>, <code>h2</code>, <code>h3</code> mỗi bộ chọn có trọng số <b>1</b>; <code>h4 &gt; #new</code> có 1 phần tử + 1 id: <b>101</b>.</p>
+<p>c) 2 phần tử (p, em) + 1 lớp: 2 + 10 = <b>12</b>.</p>
+<p>2. Khi có nhiều mẫu định dạng cùng áp dụng cho một thuộc tính của một phần tử mà các mẫu đó có <b>cùng mức ưu tiên và cùng trọng số</b>; khi đó mẫu viết sau cùng được dùng.</p></details>
+
+<div class="ghi-nho"><ul>
+  <li>Pseudo-class (<code>:</code>) mô tả trạng thái của phần tử: :link, :visited, :hover, :active, :focus, :first-child, :nth-child(n),...</li>
+  <li>Pseudo-element (<code>::</code>) mô tả một phần của phần tử: ::first-line, ::first-letter, ::before, ::after,...</li>
+  <li>Thứ tự ưu tiên: !important → CSS nội tuyến → media type → trọng số → thứ tự cuối cùng → kế thừa → mặc định của trình duyệt.</li>
+  <li>Trọng số: id = 100; lớp, lớp giả, thuộc tính = 10; phần tử, phần tử giả = 1; trọng số của mẫu là tổng các giá trị đó.</li>
+</ul></div>
+
+<h2>3. Thực hành</h2>
+<p><b>Nhiệm vụ.</b> Tạo trang web giới thiệu HTML và CSS gồm: tiêu đề trang, thanh điều hướng, hai mục nội dung, mỗi mục có một ảnh logo. Định dạng bằng tệp CSS ngoài với các yêu cầu:</p>
+<ul>
+  <li>Tiêu đề <code>h1</code> màu đỏ, căn giữa; các tiêu đề <code>h2</code> màu xanh lam.</li>
+  <li>Thanh điều hướng căn phải, các mục xếp ngang, có khung và màu nền; khi đưa chuột lên một mục thì chữ đổi màu đỏ, nền đổi màu xanh lơ (cyan).</li>
+  <li>Đoạn văn đứng ngay sau tiêu đề <code>h2</code> có chữ màu đỏ.</li>
+  <li>Các ảnh logo ban đầu bị ẩn; khi nhấn giữ chuột vào dòng chữ ngay trước ảnh thì ảnh hiện ra.</li>
+</ul>
+<p><b>Bước 1.</b> Tạo thư mục <b>bai17</b>, chép vào đó hai ảnh logo, đặt tên <b>html.png</b> và <b>css.png</b>.</p>
+<p><b>Bước 2.</b> Tạo tệp <b>bai17.html</b> trong thư mục bai17:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Giới thiệu HTML và CSS&lt;/title&gt;
+  &lt;link rel="stylesheet" href="bai17.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;HTML và CSS&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#html"&gt;HTML&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#css"&gt;CSS&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+  &lt;h2 id="html"&gt;HTML là gì?&lt;/h2&gt;
+  &lt;p&gt;HTML là ngôn ngữ đánh dấu siêu văn bản, dùng để tạo cấu trúc và nội dung của trang web.&lt;/p&gt;
+  &lt;p class="img"&gt;Nhấn giữ chuột vào dòng này để xem logo HTML.&lt;/p&gt;
+  &lt;img src="html.png" alt="Logo HTML" width="120"&gt;
+  &lt;h2 id="css"&gt;CSS là gì?&lt;/h2&gt;
+  &lt;p&gt;CSS là ngôn ngữ định kiểu, dùng để mô tả cách trình bày các phần tử HTML.&lt;/p&gt;
+  &lt;p class="img"&gt;Nhấn giữ chuột vào dòng này để xem logo CSS.&lt;/p&gt;
+  &lt;img src="css.png" alt="Logo CSS" width="120"&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p><b>Bước 3.</b> Tạo tệp <b>bai17.css</b> cùng thư mục:</p>
+<pre><code>h1 { color: red; text-align: center; }
+h2 { color: blue; }
+nav { text-align: right; }
+nav ul { margin: 0; padding: 0; list-style: none; }
+nav li { display: inline-block; }
+nav a {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid green;
+  background-color: lightgreen;
+  color: black;
+  text-decoration: none;
+}
+nav a:hover { color: red; background-color: cyan; }
+h2 + p { color: red; }
+.img { font-style: italic; cursor: pointer; }
+img { display: none; }
+.img:active + img { display: block; }</code></pre>
+<p><b>Bước 4.</b> Mở tệp bai17.html bằng trình duyệt. Đưa chuột lên các mục của thanh điều hướng; nhấn và giữ chuột vào dòng chữ in nghiêng để thấy ảnh hiện ra, thả chuột thì ảnh lại ẩn.</p>
+<figure class="hinh"><img src="hinh/tin12-h17-3.svg" width="520" height="330" alt="Cửa sổ trình duyệt mô phỏng trang bai17.html. Tiêu đề HTML và CSS màu đỏ, căn giữa. Thanh điều hướng căn phải gồm hai ô HTML và CSS có khung xanh lá, nền xanh lá nhạt; ô HTML đang được trỏ chuột nên chữ đỏ, nền xanh lơ. Tiêu đề HTML là gì? màu xanh lam, đoạn văn ngay sau nó màu đỏ, dòng chữ in nghiêng Nhấn giữ chuột vào dòng này để xem logo HTML đang được nhấn giữ nên ảnh logo HTML hiện ra bên dưới. Tiếp theo là tiêu đề CSS là gì? màu xanh lam, đoạn văn đỏ và dòng in nghiêng; ảnh logo CSS đang ẩn."><figcaption>Hình 17.3. Kết quả hiển thị (mô phỏng) khi trỏ chuột vào mục HTML và nhấn giữ dòng chữ đầu tiên</figcaption></figure>
+<p><b>Phân tích trọng số</b> các bộ chọn trong bài17.css:</p>
+<div class="bang"><table>
+  <tr><th>Bộ chọn</th><th>Trọng số</th><th>Nhận xét</th></tr>
+  <tr><td><code>nav a</code></td><td>2</td><td>Đặt màu chữ đen, nền xanh lá nhạt cho các mục</td></tr>
+  <tr><td><code>nav a:hover</code></td><td>12</td><td>Lớn hơn 2, nên khi trỏ chuột, chữ đỏ và nền xanh lơ thay cho màu của <code>nav a</code></td></tr>
+  <tr><td><code>h2 + p</code></td><td>2</td><td>Chỉ chọn đoạn văn đứng ngay sau h2, các đoạn class="img" không bị tô đỏ</td></tr>
+  <tr><td><code>img</code></td><td>1</td><td>Ẩn mọi ảnh</td></tr>
+  <tr><td><code>.img:active + img</code></td><td>21</td><td>Lớn hơn 1, nên ảnh đứng ngay sau dòng đang nhấn giữ được hiện ra</td></tr>
+</table></div>
+
+<div class="chu-y"><ul>
+  <li>Viết <code>a:hover</code> có dấu cách thành <code>a :hover</code>: nghĩa bị đổi thành “phần tử con bên trong a đang được trỏ chuột”, mẫu không còn tác dụng như mong muốn.</li>
+  <li>Nhầm một dấu và hai dấu hai chấm: lớp giả viết <code>:hover</code>, phần tử giả viết <code>::first-line</code>.</li>
+  <li>Viết <code>h2 + p</code> nhưng giữa h2 và p còn một thẻ khác: p không còn đứng ngay sau h2 nên không được chọn.</li>
+  <li>Thêm mẫu mới mà “không thấy tác dụng”: hãy so trọng số, nhiều khi đã có một mẫu khác có trọng số lớn hơn (ví dụ bộ chọn có id).</li>
+  <li>Ghi !important sai chỗ, như <code>color: !important red;</code>: phải viết <code>color: red !important;</code>.</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Giải thích sự khác nhau giữa hai định dạng: <code>#p123 + p { color: red; }</code> và <code>h2#p123 + p { color: red; }</code>.</li>
+  <li>Trong trang ở phần Thực hành, hãy làm cho các tên riêng HTML và CSS trong các đoạn văn được in nghiêng và đóng khung.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. <code>#p123 + p</code> chọn đoạn p đứng ngay sau phần tử có id là p123, <b>dù phần tử đó là thẻ gì</b>; trọng số 100 + 1 = 101. <code>h2#p123 + p</code> chỉ chọn khi phần tử có id p123 <b>là thẻ h2</b>; trọng số 1 + 100 + 1 = 102. Nếu cả hai mẫu cùng áp dụng mà đặt màu khác nhau, mẫu thứ hai thắng vì trọng số lớn hơn.</p>
+<p>2. Bao các tên riêng bằng thẻ <code>em</code> có lớp <code>ten</code>, ví dụ:</p>
+<pre><code>&lt;p&gt;&lt;em class="ten"&gt;HTML&lt;/em&gt; là ngôn ngữ đánh dấu siêu văn bản, ...&lt;/p&gt;</code></pre>
+<p>rồi thêm vào bai17.css:</p>
+<pre><code>.ten {
+  font-style: italic;
+  border: 1px solid gray;
+  padding: 0 4px;
+}</code></pre>
+<p>Thẻ em vốn đã in nghiêng; khai báo font-style ở đây để chắc chắn tên riêng in nghiêng cả khi em đổi sang dùng thẻ span.</p></details>
+
+<h2>5. Vận dụng</h2>
+<ol>
+  <li>Tìm hiểu thêm một số pseudo-class khác (ví dụ <code>:focus</code>, <code>:nth-child()</code>, <code>:not()</code>), nêu ý nghĩa và một ví dụ ứng dụng.</li>
+  <li>Tìm hiểu thêm một số pseudo-element khác (ví dụ <code>::before</code>, <code>::after</code>, <code>::selection</code>), nêu ý nghĩa và một ví dụ trong thực tế.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<pre><code>input:focus { background-color: lightyellow; }     /* ô đang nhập có nền vàng nhạt */
+tr:nth-child(even) { background-color: #eeeeee; } /* các hàng chẵn của bảng có nền xám */
+li:not(:last-child) { border-bottom: 1px solid #cccccc; } /* kẻ dưới mọi mục trừ mục cuối */</code></pre>
+<pre><code>a[target="_blank"]::after { content: " ↗"; }     /* thêm mũi tên sau liên kết mở thẻ mới */
+.chu-y::before { content: "Lưu ý: "; font-weight: bold; }
+::selection { background-color: orange; color: white; }</code></pre>
+<p>Với <code>::before</code> và <code>::after</code> bắt buộc phải có thuộc tính <code>content</code> (có thể là xâu rỗng <code>""</code>), nếu không phần tử giả không xuất hiện.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Pseudo-class và pseudo-element khác nhau thế nào? Viết bằng mấy dấu hai chấm?</li>
+  <li>Muốn đổi màu chữ của liên kết khi đưa con trỏ chuột lên, dùng pseudo-class nào?</li>
+  <li>Kể theo thứ tự từ cao xuống thấp các mức ưu tiên khi áp dụng CSS.</li>
+  <li>Tính trọng số của các bộ chọn: <code>ul li</code>; <code>.menu a:hover</code>; <code>#main p::first-line</code>.</li>
+  <li>Cho <code>&lt;p id="x" class="y"&gt;A&lt;/p&gt;</code> với CSS <code>#x { color: red; } .y { color: blue; } p { color: green; }</code>. Chữ A có màu gì?</li>
+  <li>Cho CSS <code>.a { color: red; } .b { color: blue; }</code> và thẻ <code>&lt;p class="b a"&gt;</code>. Chữ có màu gì? Vì sao?</li>
+  <li>Thẻ div có <code>#khung { color: red; }</code>, đoạn p bên trong không có mẫu nào đặt color. Chữ của p có màu gì? Nếu thêm <code>p { color: blue; }</code> thì sao?</li>
+  <li>Bộ chọn <code>.img:active + img</code> chọn phần tử nào?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Pseudo-class mô tả <b>trạng thái</b> của phần tử, viết sau một dấu <code>:</code>; pseudo-element mô tả một <b>phần</b> của phần tử, viết sau hai dấu <code>::</code>.</li>
+  <li><code>:hover</code>, ví dụ <code>a:hover { color: red; }</code>.</li>
+  <li>!important → CSS nội tuyến → CSS theo thiết bị (media type) → trọng số → thứ tự cuối cùng (cascading) → kế thừa → mặc định của trình duyệt.</li>
+  <li><code>ul li</code>: 2; <code>.menu a:hover</code>: 10 + 1 + 10 = 21; <code>#main p::first-line</code>: 100 + 1 + 1 = 102.</li>
+  <li>Màu đỏ: <code>#x</code> có trọng số 100, lớn nhất trong ba mẫu.</li>
+  <li>Màu xanh lam: <code>.a</code> và <code>.b</code> cùng trọng số 10, mẫu <code>.b</code> viết sau trong CSS nên thắng; thứ tự “b a” trong thuộc tính class không ảnh hưởng.</li>
+  <li>Màu đỏ, do p kế thừa color từ div. Thêm <code>p { color: blue; }</code> thì chữ màu xanh lam, vì mẫu áp dụng trực tiếp luôn ưu tiên hơn giá trị kế thừa.</li>
+  <li>Thẻ img đứng ngay sau phần tử có lớp img đang được nhấn giữ chuột.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai16.html">← Bài 16. Định dạng khung</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 17 ›</a>
+  <a href="tin12-bai18.html">Bài 18. Thực hành tổng hợp thiết kế trang web →</a>
+</nav>
+</main>
+</body>
+</html>

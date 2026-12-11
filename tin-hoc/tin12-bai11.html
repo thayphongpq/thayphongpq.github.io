@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 11. Chèn tệp tin đa phương tiện và khung nội tuyến vào trang web – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 11</small>Chèn tệp tin đa phương tiện và khung nội tuyến vào trang web</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 62–66, và bài giảng của thầy. Số hiệu hình trên trang này do trang web đánh, có thể khác SGK. Các tên tệp ảnh, âm thanh, video trong ví dụ là tên giả định: em thay bằng tệp có thật trong thư mục website của mình.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết các định dạng ảnh, âm thanh, video thường dùng trên trang web.</li>
+  <li>Chèn được ảnh, âm thanh, video vào trang web bằng các thẻ <code>&lt;img&gt;</code>, <code>&lt;audio&gt;</code>, <code>&lt;video&gt;</code> và các thuộc tính của chúng.</li>
+  <li>Hiểu khung nội tuyến; chèn được khung nội tuyến bằng thẻ <code>&lt;iframe&gt;</code> và mở trang trong khung bằng liên kết có target.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Cùng một nội dung (ví dụ giới thiệu về một danh lam thắng cảnh), vì sao nhiều người thấy xem trên trang web hứng thú hơn đọc trong sách?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Trang web ngoài chữ còn có <b>đa phương tiện</b>: ảnh màu, ảnh động, âm thanh, video, bản đồ tương tác; người xem tự điều khiển (phát, dừng, phóng to), nháy liên kết để xem thêm, bình luận, chia sẻ; nội dung được cập nhật nhanh và xem được trên nhiều thiết bị. Bài này học cách đưa các tệp đa phương tiện và khung nội tuyến vào trang web.</p></details></div>
+
+<h2>1. Chèn ảnh</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Các định dạng ảnh.</b> Kể tên các định dạng tệp ảnh mà em biết. Hãy xếp chúng vào hai nhóm: ảnh đồ hoạ vectơ và ảnh điểm ảnh (bitmap).
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p><b>Ảnh điểm ảnh</b> (lưu màu của từng điểm ảnh, phóng to sẽ bị vỡ hạt): JPEG/JPG, PNG, GIF, BMP, TIFF, WebP. <b>Ảnh vectơ</b> (lưu các đường, hình bằng công thức, phóng to vẫn nét): SVG, EPS, AI. Trên trang web thường dùng JPG, PNG, GIF, SVG, WebP.</p></details></div>
+<div class="bang"><table>
+  <tr><th>Định dạng</th><th>Loại</th><th>Đặc điểm, thường dùng cho</th></tr>
+  <tr><td>JPEG (.jpg, .jpeg)</td><td>Điểm ảnh</td><td>Nén mạnh, dung lượng nhỏ; ảnh chụp nhiều màu</td></tr>
+  <tr><td>PNG (.png)</td><td>Điểm ảnh</td><td>Nén không mất dữ liệu, có nền trong suốt; biểu tượng, ảnh chụp màn hình</td></tr>
+  <tr><td>GIF (.gif)</td><td>Điểm ảnh</td><td>Tối đa 256 màu, tạo được ảnh động</td></tr>
+  <tr><td>WebP (.webp)</td><td>Điểm ảnh</td><td>Định dạng mới, dung lượng nhỏ hơn JPG, PNG</td></tr>
+  <tr><td>SVG (.svg)</td><td>Vectơ</td><td>Phóng to không vỡ nét; logo, sơ đồ, biểu đồ (các hình trên trang này là SVG)</td></tr>
+</table></div>
+<p>Ảnh được chèn bằng thẻ <b>rỗng</b> (không có thẻ đóng) <code>&lt;img&gt;</code>:</p>
+<div class="bang"><table>
+  <tr><th>Thuộc tính</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>src</code></td><td>Đường dẫn tới tệp ảnh (tương đối hoặc tuyệt đối) – <b>bắt buộc</b></td></tr>
+  <tr><td><code>alt</code></td><td>Văn bản thay thế: hiện ra khi ảnh không tải được; được phần mềm đọc màn hình đọc cho người khiếm thị – nên luôn có</td></tr>
+  <tr><td><code>width</code>, <code>height</code></td><td>Chiều rộng, chiều cao hiển thị (pixel). Chỉ đặt một trong hai thì trình duyệt tự tính chiều còn lại <b>theo tỉ lệ của ảnh gốc</b></td></tr>
+  <tr><td><code>title</code></td><td>Dòng chú thích hiện ra khi đưa chuột lên ảnh</td></tr>
+</table></div>
+<pre><code>&lt;img src="hinh/san_truong.jpg" alt="Sân trường giờ ra chơi" width="400"&gt;</code></pre>
+<p>Ảnh san_truong.jpg nằm trong thư mục con hinh, hiển thị rộng 400 pixel, chiều cao tự tính theo tỉ lệ.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Có bạn cho rằng thẻ <code>&lt;img&gt;</code> chỉ chèn được ảnh định dạng JPG. Ý kiến đó đúng hay sai?</li>
+  <li>Hãy liệt kê một số trường hợp có thể gây lỗi khi hiển thị ảnh trên trang web.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Sai. Thẻ <code>&lt;img&gt;</code> chèn được mọi định dạng ảnh mà trình duyệt hỗ trợ: JPG, PNG, GIF, SVG, WebP, BMP,...</p>
+<p>2. Đường dẫn trong src sai (sai tên tệp, sai thư mục, sai chữ hoa/thường khi đưa lên máy chủ); tệp ảnh đã bị xoá hoặc chưa được chép cùng website; định dạng ảnh trình duyệt không hỗ trợ (ví dụ .psd, .tiff); máy chủ chứa ảnh gặp sự cố hoặc mất kết nối mạng; viết sai mã HTML (thiếu dấu nháy, gõ nhầm tên thuộc tính “scr” thay cho src). Khi đó trình duyệt hiện biểu tượng ảnh hỏng kèm nội dung alt.</p></details>
+
+<h2>2. Chèn âm thanh và video</h2>
+<p>Âm thanh chèn bằng thẻ <code>&lt;audio&gt;</code>, video chèn bằng thẻ <code>&lt;video&gt;</code>. Dòng chữ giữa thẻ mở và thẻ đóng chỉ hiện ra khi trình duyệt không hỗ trợ thẻ đó.</p>
+<pre><code>&lt;audio src="am_thanh/quoc_ca.mp3" controls&gt;
+  Trình duyệt của em không hỗ trợ thẻ audio.
+&lt;/audio&gt;</code></pre>
+<pre><code>&lt;video src="video/le_khai_giang.mp4" width="480" height="270" controls&gt;
+  Trình duyệt của em không hỗ trợ thẻ video.
+&lt;/video&gt;</code></pre>
+<div class="bang"><table>
+  <tr><th>Thuộc tính</th><th>Dùng cho</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>src</code></td><td>audio, video, source</td><td>Đường dẫn tới tệp âm thanh, video</td></tr>
+  <tr><td><code>controls</code></td><td>audio, video</td><td>Hiện thanh điều khiển: phát/tạm dừng, thanh thời gian, âm lượng, toàn màn hình</td></tr>
+  <tr><td><code>autoplay</code></td><td>audio, video</td><td>Tự động phát khi tải trang</td></tr>
+  <tr><td><code>muted</code></td><td>audio, video</td><td>Tắt tiếng lúc bắt đầu</td></tr>
+  <tr><td><code>loop</code></td><td>audio, video</td><td>Phát lặp lại khi hết</td></tr>
+  <tr><td><code>width</code>, <code>height</code></td><td>video</td><td>Kích thước khung video (pixel)</td></tr>
+  <tr><td><code>poster</code></td><td>video</td><td>Ảnh hiển thị trước khi video được phát</td></tr>
+</table></div>
+<p>Các định dạng được hầu hết trình duyệt hỗ trợ: âm thanh <b>MP3</b>, WAV, OGG; video <b>MP4</b>, WebM, OGG. Có thể khai báo nhiều tệp bằng các thẻ <code>&lt;source&gt;</code>, trình duyệt sẽ dùng tệp đầu tiên mà nó phát được:</p>
+<pre><code>&lt;video width="480" height="270" controls muted loop poster="hinh/anh_bia.jpg"&gt;
+  &lt;source src="video/le_khai_giang.mp4" type="video/mp4"&gt;
+  &lt;source src="video/le_khai_giang.webm" type="video/webm"&gt;
+  Trình duyệt của em không hỗ trợ thẻ video.
+&lt;/video&gt;</code></pre>
+<p class="trang-sgk">Ghi chú: các thuộc tính controls, autoplay, muted, loop là thuộc tính logic – chỉ cần ghi tên là có tác dụng. Hầu hết trình duyệt hiện nay chặn video tự phát có tiếng, nên muốn autoplay chạy được thì thường phải kèm muted.</p>
+
+<div class="hoat-dong"><b>Hoạt động 2. Đọc mã chèn video.</b> Giải thích ý nghĩa của đoạn mã sau:
+<pre><code>&lt;video width="320" height="240" controls autoplay muted&gt;
+  &lt;source src="video/war_is_over.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Đoạn mã chèn một khung video rộng 320 pixel, cao 240 pixel, có thanh điều khiển (controls), tự động phát (autoplay) ở chế độ tắt tiếng (muted) khi mở trang. Tệp video là war_is_over.mp4 trong thư mục con video, kiểu video/mp4.</p>
+<p class="trang-sgk">Ở một số tài liệu, đoạn mã này bị gõ nhầm “with” thay cho width hoặc dùng dấu nháy cong “ ”; khi đó trình duyệt bỏ qua thuộc tính bị sai.</p></details></div>
+<figure class="hinh"><img src="hinh/tin12-h11-1.svg" width="520" height="300" alt="Cửa sổ trình duyệt mô phỏng. Phía trên bên trái là ảnh minh hoạ sân trường có chú thích img src alt width; bên phải là ô ảnh bị hỏng kèm biểu tượng ảnh vỡ và dòng chữ alt Sân trường giờ ra chơi, chú thích khi src sai thì hiện nội dung alt. Phía dưới bên trái là thanh phát âm thanh của thẻ audio controls gồm nút phát, thời gian 0:00 / 3:25, thanh tiến trình và biểu tượng loa. Bên phải là khung video của thẻ video controls với nút phát lớn ở giữa và thanh điều khiển ở cạnh dưới."><figcaption>Hình 11.1. Kết quả hiển thị thẻ img, audio và video (hình mô phỏng)</figcaption></figure>
+
+<p><b>Câu hỏi.</b> Thuộc tính src của thẻ <code>&lt;audio&gt;</code> dùng để làm gì?</p>
+<details class="goi-y"><summary>Đáp án</summary><p>src chỉ đường dẫn tới tệp âm thanh cần phát (ví dụ <code>am_thanh/quoc_ca.mp3</code>). Nếu không ghi src thì phải khai báo tệp bằng các thẻ <code>&lt;source&gt;</code> bên trong <code>&lt;audio&gt;</code>.</p></details>
+
+<h2>3. Khung nội tuyến</h2>
+<p><b>Khung nội tuyến</b> (inline frame) là một khung chữ nhật nằm trong trang web, hiển thị <b>một trang web khác</b> (của cùng website hoặc của website khác) ngay bên trong trang hiện tại. Khung nội tuyến được tạo bằng thẻ <code>&lt;iframe&gt;...&lt;/iframe&gt;</code>:</p>
+<div class="bang"><table>
+  <tr><th>Thuộc tính</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>src</code></td><td>Đường dẫn tới trang hiển thị trong khung</td></tr>
+  <tr><td><code>width</code>, <code>height</code></td><td>Kích thước khung (pixel hoặc %, ví dụ width="45%")</td></tr>
+  <tr><td><code>name</code></td><td>Tên khung; liên kết có <code>target</code> bằng tên này sẽ mở trang đích <b>bên trong khung</b></td></tr>
+  <tr><td><code>title</code></td><td>Mô tả nội dung khung (giúp phần mềm đọc màn hình)</td></tr>
+  <tr><td><code>allowfullscreen</code></td><td>Cho phép nội dung trong khung (như video) phóng toàn màn hình</td></tr>
+</table></div>
+<pre><code>&lt;iframe src="thoi_khoa_bieu.html" width="600" height="300" title="Thời khoá biểu lớp 12A"&gt;&lt;/iframe&gt;
+
+&lt;!-- Nhúng video YouTube: dùng địa chỉ dạng /embed/ mà YouTube cung cấp trong mục Chia sẻ → Nhúng --&gt;
+&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/MA_VIDEO"
+        title="Video YouTube" allowfullscreen&gt;&lt;/iframe&gt;</code></pre>
+<p>Khung nội tuyến thường dùng để nhúng video YouTube, bản đồ Google Maps, biểu mẫu Google Forms, hoặc để hiển thị lần lượt nhiều trang con trong một vùng cố định của trang chính.</p>
+<figure class="hinh"><img src="hinh/tin12-h11-2.svg" width="520" height="290" alt="Trang chính cau_lac_bo.html trong cửa sổ trình duyệt mô phỏng, có tiêu đề Câu lạc bộ ngoại khoá của trường và hai liên kết Câu lạc bộ Thể thao, Câu lạc bộ Nghệ thuật, mỗi liên kết có target bằng iframe. Bên dưới là khung nội tuyến có viền nét đứt, ghi iframe name bằng iframe, bên trong đang hiển thị trang the_thao.html với danh sách Bóng đá, Bóng chuyền, Bóng rổ, Võ, Bơi. Bên phải là hai tệp the_thao.html và nghe_thuat.html; mũi tên đỏ chỉ: nháy liên kết thì trang tương ứng được mở bên trong khung, phần còn lại của trang chính giữ nguyên."><figcaption>Hình 11.2. Liên kết có target trùng tên khung nội tuyến: trang đích mở bên trong khung</figcaption></figure>
+
+<div class="hoat-dong"><b>Hoạt động 3. Nhận xét giao diện.</b> Mở một trang có nhúng video trong khung nội tuyến (ví dụ trang tin tức có video YouTube). Khi em phát, tua, phóng to video trong khung, giao diện chung của trang thay đổi thế nào? Em có nhận xét gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Thao tác trong khung chỉ tác động tới nội dung trong khung; phần còn lại của trang giữ nguyên, không phải chuyển sang trang khác. Ưu điểm: người xem ở lại trang, trải nghiệm liền mạch, tiết kiệm chỗ (nội dung lớn gói trong một khung). Nhược điểm: khung video nổi bật dễ làm phân tán sự chú ý; nhúng quá nhiều khung làm trang tải chậm; nội dung trong khung phụ thuộc website khác (có thể bị xoá, đổi địa chỉ, hoặc website đó không cho nhúng).</p></details></div>
+
+<p><b>Câu hỏi.</b> Viết các câu lệnh để tạo hai khung nội tuyến có kích thước bằng nhau, nằm cạnh nhau theo chiều ngang.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p><b>Cách 1 – chỉ dùng HTML:</b> thẻ iframe là phần tử nội dòng nên hai khung viết liền nhau sẽ nằm trên cùng một hàng nếu đủ chỗ; đặt cùng kích thước:</p>
+<pre><code>&lt;iframe src="frame1.html" width="45%" height="300"&gt;&lt;/iframe&gt;
+&lt;iframe src="frame2.html" width="45%" height="300"&gt;&lt;/iframe&gt;</code></pre>
+<p><b>Cách 2 – dùng tệp CSS styles.css:</b> bọc hai khung trong một <code>&lt;div class="container"&gt;</code>, dùng bố cục flex để hai khung chia đều chiều ngang:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Hai khung nội tuyến&lt;/title&gt;
+  &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="container"&gt;
+    &lt;iframe src="frame1.html" title="Khung 1"&gt;&lt;/iframe&gt;
+    &lt;iframe src="frame2.html" title="Khung 2"&gt;&lt;/iframe&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p>Nội dung tệp styles.css (đặt cùng thư mục):</p>
+<pre><code>.container {
+  display: flex;
+  gap: 10px;
+}
+.container iframe {
+  flex: 1;
+  height: 300px;
+  border: 1px solid gray;
+}</code></pre>
+<p class="trang-sgk">CSS sẽ học từ Bài 13. flex: 1 làm mỗi khung chiếm một phần bằng nhau của chiều ngang.</p></details>
+
+<div class="ghi-nho"><ul>
+  <li>Ảnh: <code>&lt;img src="..." alt="..." width="..." height="..."&gt;</code> – thẻ rỗng; chỉ đặt một chiều thì chiều kia tự tính theo tỉ lệ.</li>
+  <li>Âm thanh: <code>&lt;audio src="..." controls&gt;</code>; video: <code>&lt;video src="..." width height controls autoplay muted loop poster&gt;</code>; nhiều định dạng dùng <code>&lt;source src type&gt;</code>.</li>
+  <li>Khung nội tuyến: <code>&lt;iframe src="..." width height name&gt;&lt;/iframe&gt;</code> hiển thị trang khác bên trong trang hiện tại.</li>
+  <li>Liên kết <code>&lt;a href="trang.html" target="tên_khung"&gt;</code> mở trang đích trong khung có name = tên_khung.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Gõ nhầm tên thuộc tính: <code>scr</code> thay cho <code>src</code>, <code>with</code> thay cho <code>width</code>: trình duyệt bỏ qua, ảnh hoặc video không hiện.</li>
+  <li>Đặt cả width và height không đúng tỉ lệ ảnh gốc: ảnh bị méo. Thường chỉ nên đặt một chiều.</li>
+  <li>Quên thuộc tính <code>controls</code>: video, âm thanh không có nút phát (audio thì không hiện gì trên trang).</li>
+  <li>Dùng địa chỉ trang xem YouTube (dạng watch?v=...) làm src của iframe: YouTube không cho hiển thị. Phải dùng địa chỉ dạng <code>/embed/...</code> trong mục Chia sẻ → Nhúng.</li>
+  <li>target của liên kết viết khác name của iframe: trang đích mở ở thẻ mới thay vì trong khung.</li>
+</ul></div>
+
+<h2>4. Thực hành</h2>
+<p class="trang-sgk">Nhiệm vụ 2 theo bài giảng của thầy (trang câu lạc bộ có khung nội tuyến); Nhiệm vụ 1 do trang web soạn thêm để luyện chèn ảnh, video, âm thanh. Chuẩn bị trong thư mục website: thư mục con hinh, video, am_thanh chứa vài tệp ảnh .jpg, video .mp4, âm thanh .mp3 (đổi tên tệp cho khớp với mã).</p>
+<h3>Nhiệm vụ 1. Chèn ảnh, video và âm thanh</h3>
+<p><b>Yêu cầu:</b> tạo trang giới thiệu Câu lạc bộ Nhiếp ảnh có một ảnh, một video giới thiệu và một bài hát truyền thống.</p>
+<p><b>Bước 1.</b> Chép tệp ảnh vào thư mục hinh, video vào thư mục video, âm thanh vào thư mục am_thanh.</p>
+<p><b>Bước 2.</b> Chèn ảnh bằng <code>&lt;img&gt;</code>, chỉ đặt width để ảnh không méo.</p>
+<p><b>Bước 3.</b> Chèn video bằng <code>&lt;video&gt;</code> có controls; chèn âm thanh bằng <code>&lt;audio&gt;</code> có controls.</p>
+<p><b>Bước 4.</b> Lưu tệp (ví dụ <b>nhiep_anh.html</b>), mở bằng trình duyệt, thử phát video và âm thanh.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Câu lạc bộ Nhiếp ảnh&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Câu lạc bộ Nhiếp ảnh&lt;/h1&gt;
+  &lt;p&gt;Câu lạc bộ sinh hoạt vào chiều thứ Bảy hằng tuần tại phòng đa năng.&lt;/p&gt;
+  &lt;img src="hinh/clb_nhiep_anh.jpg" alt="Thành viên câu lạc bộ chụp ảnh ngoài trời" width="400"&gt;
+  &lt;h2&gt;Video giới thiệu&lt;/h2&gt;
+  &lt;video width="400" height="225" controls&gt;
+    &lt;source src="video/gioi_thieu_clb.mp4" type="video/mp4"&gt;
+    Trình duyệt không hỗ trợ thẻ video.
+  &lt;/video&gt;
+  &lt;h2&gt;Bài hát truyền thống&lt;/h2&gt;
+  &lt;audio src="am_thanh/bai_hat_clb.mp3" controls&gt;&lt;/audio&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+<h3>Nhiệm vụ 2. Trang câu lạc bộ có khung nội tuyến</h3>
+<p><b>Yêu cầu:</b> tạo trang <b>cau_lac_bo.html</b> có hai liên kết “Câu lạc bộ Thể thao” và “Câu lạc bộ Nghệ thuật”; nháy vào liên kết nào thì trang tương ứng (the_thao.html, nghe_thuat.html) hiện ra trong một khung nội tuyến bên dưới, phần đầu trang giữ nguyên.</p>
+<p><b>Bước 1.</b> Tạo hai trang con the_thao.html, nghe_thuat.html (có thể dùng lại danh sách câu lạc bộ ở Bài 9). Ví dụ trang the_thao.html:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Câu lạc bộ Thể thao&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h3&gt;Câu lạc bộ Thể thao&lt;/h3&gt;
+  &lt;ol&gt;
+    &lt;li&gt;Bóng đá&lt;/li&gt;
+    &lt;li&gt;Bóng chuyền&lt;/li&gt;
+    &lt;li&gt;Bóng rổ&lt;/li&gt;
+    &lt;li&gt;Võ&lt;/li&gt;
+    &lt;li&gt;Bơi&lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p><b>Bước 2.</b> Trong trang chính, tạo khung <code>&lt;iframe&gt;</code> và đặt tên cho khung bằng thuộc tính <code>name="iframe"</code>; src là trang hiển thị lúc đầu.</p>
+<p><b>Bước 3.</b> Tạo hai liên kết với <code>target="iframe"</code> (trùng tên khung).</p>
+<p><b>Bước 4.</b> Lưu ba tệp trong cùng thư mục, mở cau_lac_bo.html và nháy thử hai liên kết.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Câu lạc bộ ngoại khoá&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Câu lạc bộ ngoại khoá của trường&lt;/h2&gt;
+  [&lt;a href="the_thao.html" target="iframe"&gt;Câu lạc bộ Thể thao&lt;/a&gt;]
+  [&lt;a href="nghe_thuat.html" target="iframe"&gt;Câu lạc bộ Nghệ thuật&lt;/a&gt;]
+  &lt;br&gt;
+  &lt;iframe name="iframe" src="the_thao.html" width="650" height="400"
+          title="Nội dung câu lạc bộ"&gt;&lt;/iframe&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p class="trang-sgk">Tên khung có thể đặt tuỳ ý (ví dụ name="khung_clb"), miễn target của các liên kết ghi đúng tên đó. Trang câu lạc bộ này sẽ được dùng lại ở phần Vận dụng của Bài 12.</p>
+
+<h2>5. Luyện tập</h2>
+<ol>
+  <li>Một ảnh gốc có kích thước 720 × 450 pixel được chèn bằng thẻ <code>&lt;img&gt;</code> với thuộc tính width="600" (không có height). Hỏi ảnh hiển thị trên trang có kích thước bao nhiêu?</li>
+  <li>Chèn thêm một số ảnh của em vào trang web giới thiệu bản thân đã làm ở Bài 10.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Chỉ đặt chiều rộng nên chiều cao được tính theo tỉ lệ ảnh gốc: chiều cao = 450 × 600 : 720 = <b>375</b> pixel. Ảnh hiển thị có kích thước <b>600 × 375</b> pixel.</p>
+<p>2. Thêm vào phần body của trang giới thiệu bản thân (ảnh để trong thư mục hinh):</p>
+<pre><code>&lt;h2&gt;Ảnh của tôi&lt;/h2&gt;
+&lt;img src="hinh/anh_1.jpg" alt="Em trong buổi dã ngoại" width="300"&gt;
+&lt;img src="hinh/anh_2.jpg" alt="Em cùng đội bóng rổ của lớp" width="300"&gt;
+&lt;img src="hinh/anh_3.jpg" alt="Em nhận giấy khen" width="300"&gt;</code></pre></details>
+
+<h2>6. Vận dụng</h2>
+<p>Hãy tạo một khung nội tuyến chứa bài hát mà em yêu thích (ví dụ trên YouTube) và đưa vào trang web giới thiệu bản thân.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Trên YouTube, mở video, chọn <b>Chia sẻ → Nhúng</b> để lấy đoạn mã iframe có sẵn (địa chỉ dạng https://www.youtube.com/embed/...). Dán vào trang, có thể đổi width, height. Ví dụ (thay MA_VIDEO bằng mã của video):</p>
+<pre><code>&lt;h2&gt;Bài hát yêu thích của tôi&lt;/h2&gt;
+&lt;iframe width="560" height="315"
+        src="https://www.youtube.com/embed/MA_VIDEO"
+        title="Bài hát yêu thích"
+        allowfullscreen&gt;&lt;/iframe&gt;</code></pre>
+<p class="trang-sgk">Khi mở tệp trực tiếp từ ổ đĩa (địa chỉ bắt đầu bằng file://), một số video YouTube có thể báo lỗi không phát được; khi trang được đưa lên máy chủ web thì video phát bình thường.</p></details>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kể ba định dạng ảnh điểm ảnh và một định dạng ảnh vectơ dùng được trên trang web.</li>
+  <li>Thuộc tính nào của thẻ <code>&lt;img&gt;</code> là bắt buộc? Thuộc tính alt dùng để làm gì?</li>
+  <li>Ảnh gốc 800 × 600 pixel, chèn với height="300" (không có width). Ảnh hiển thị có kích thước bao nhiêu?</li>
+  <li>Thẻ nào chèn âm thanh, thẻ nào chèn video? Thuộc tính controls có tác dụng gì?</li>
+  <li>Thuộc tính poster dùng cho thẻ nào, để làm gì?</li>
+  <li>Thẻ <code>&lt;source&gt;</code> dùng để làm gì?</li>
+  <li>Khung nội tuyến là gì? Thẻ nào tạo khung nội tuyến?</li>
+  <li>Muốn nháy vào liên kết thì trang tin_tuc.html mở bên trong khung <code>&lt;iframe name="khung"&gt;</code>, viết liên kết thế nào?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Điểm ảnh: JPG, PNG, GIF (hoặc WebP, BMP); vectơ: SVG.</li>
+  <li>src là bắt buộc. alt là văn bản thay thế, hiện khi ảnh không tải được và được phần mềm đọc màn hình đọc.</li>
+  <li>Chiều rộng = 800 × 300 : 600 = 400 pixel; ảnh hiển thị 400 × 300 pixel.</li>
+  <li><code>&lt;audio&gt;</code> chèn âm thanh, <code>&lt;video&gt;</code> chèn video. controls hiện thanh điều khiển (phát/dừng, thời gian, âm lượng).</li>
+  <li>poster dùng cho <code>&lt;video&gt;</code>: ảnh hiển thị trong khung trước khi video được phát.</li>
+  <li>Khai báo một tệp nguồn (src, type) cho audio hoặc video; có thể khai báo nhiều tệp ở các định dạng khác nhau, trình duyệt dùng tệp đầu tiên phát được.</li>
+  <li>Khung nội tuyến là khung trong trang web hiển thị một trang web khác bên trong trang hiện tại; tạo bằng thẻ <code>&lt;iframe&gt;</code>.</li>
+  <li><code>&lt;a href="tin_tuc.html" target="khung"&gt;Tin tức&lt;/a&gt;</code></li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai10.html">← Bài 10. Tạo liên kết</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 11 ›</a>
+  <a href="tin12-bai12.html">Bài 12. Tạo biểu mẫu →</a>
+</nav>
+</main>
+</body>
+</html>

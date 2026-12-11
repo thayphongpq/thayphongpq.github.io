@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+<title>Hình 5.3. Các bước chia sẻ máy in và kết nối tới máy in chia sẻ</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#5b6877"/></marker></defs>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<text x="130" y="24" font-size="14" fill="#0b7a75" text-anchor="middle" font-weight="700">Trên MAY_1 (có máy in)</text>
+<text x="390" y="24" font-size="14" fill="#b45309" text-anchor="middle" font-weight="700">Trên MAY_2 (máy dùng chung)</text>
+<g fill="#dcf1ef" stroke="#0b7a75">
+<rect x="12" y="38" width="236" height="44" rx="6"/><rect x="12" y="100" width="236" height="44" rx="6"/><rect x="12" y="162" width="236" height="44" rx="6"/><rect x="12" y="224" width="236" height="44" rx="6"/>
+</g>
+<g fill="#fff4e5" stroke="#b45309">
+<rect x="272" y="38" width="236" height="44" rx="6"/><rect x="272" y="100" width="236" height="44" rx="6"/><rect x="272" y="162" width="236" height="44" rx="6"/><rect x="272" y="224" width="236" height="44" rx="6"/>
+</g>
+<g fill="#17283b" text-anchor="middle">
+<text x="130" y="56" font-weight="700">1. Control Panel</text><text x="130" y="73">Hardware and Sound</text>
+<text x="130" y="118" font-weight="700">2. Devices and Printers</text><text x="130" y="135">chuột phải vào máy in</text>
+<text x="130" y="180" font-weight="700">3. Printer properties</text><text x="130" y="197">mở thẻ Sharing</text>
+<text x="130" y="242" font-weight="700">4. Share this printer</text><text x="130" y="259">đặt Share name → OK</text>
+<text x="390" y="56" font-weight="700">1. Settings</text><text x="390" y="73">Printers &amp; scanners</text>
+<text x="390" y="118" font-weight="700">2. Add device</text><text x="390" y="135">(Thêm máy in)</text>
+<text x="390" y="180" font-weight="700">3. The printer that I want</text><text x="390" y="197">isn't listed</text>
+<text x="390" y="242" font-weight="700">4. Select a shared printer</text><text x="390" y="259">by name → Browse… → Next</text>
+</g>
+<g stroke="#5b6877" stroke-width="1.5" fill="none">
+<path d="M130,82V98" marker-end="url(#m)"/><path d="M130,144V160" marker-end="url(#m)"/><path d="M130,206V222" marker-end="url(#m)"/>
+<path d="M390,82V98" marker-end="url(#m)"/><path d="M390,144V160" marker-end="url(#m)"/><path d="M390,206V222" marker-end="url(#m)"/>
+</g>
+<text x="260" y="290" font-size="11" fill="#5b6877" text-anchor="middle">Tên mục theo Windows 10/11, có thể khác đôi chút tuỳ phiên bản. Xong thì in thử một trang.</text>
+</svg>

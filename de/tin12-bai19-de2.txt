@@ -1,0 +1,171 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Việc nào sau đây là công việc bảo trì máy tính định kì?
+*A. Vệ sinh bụi trong máy, kiểm tra nhiệt độ, cập nhật phần mềm, sao lưu dữ liệu.
+B. Thay ổ cứng sau khi ổ cứng đã hỏng hẳn.
+C. Mua một máy tính mới thay cho máy cũ.
+D. Gỡ bỏ toàn bộ phần mềm trên máy.
+Lời giải: Bảo trì định kì nhằm phòng ngừa hỏng hóc, giữ máy hoạt động tốt. Thay linh kiện khi đã hỏng là sửa chữa.
+
+Câu 2. Lợi ích chính của việc bảo trì máy tính định kì đối với một cơ quan là
+A. máy tính không bao giờ phải thay linh kiện.
+*B. phát hiện sớm hỏng hóc, giảm gián đoạn công việc và nguy cơ mất dữ liệu.
+C. không cần cài phần mềm diệt virus.
+D. nhân viên không cần sao lưu dữ liệu nữa.
+Lời giải: Bảo trì giúp phát hiện sớm sự cố, kéo dài tuổi thọ thiết bị; chi phí phòng ngừa thường thấp hơn thiệt hại khi máy hỏng đột ngột.
+
+Câu 3. Cài hệ điều hành, phần mềm văn phòng và trình duyệt web cho máy tính mới mua thuộc nhóm công việc
+A. khôi phục dữ liệu.
+B. nâng cấp phần cứng.
+*C. cài đặt và cập nhật phần mềm.
+D. sửa chữa phần cứng.
+Lời giải: Đây là công việc cài đặt phần mềm; khi có phiên bản, bản vá mới thì cập nhật.
+
+Câu 4. Quét toàn bộ ổ đĩa và loại bỏ các tệp mã độc trên máy tính của khách hàng thuộc nhóm công việc
+A. tư vấn giải pháp tối ưu máy tính.
+B. khắc phục sự cố mạng.
+C. hướng dẫn sử dụng phần mềm mới.
+*D. bảo vệ máy tính khỏi virus và phần mềm độc hại.
+Lời giải: Cài, cập nhật phần mềm diệt virus; quét và loại bỏ mã độc là công việc bảo vệ máy tính khỏi virus và phần mềm độc hại.
+
+Câu 5. Một học sinh hỏi nên mua máy tính cấu hình thế nào để học lập trình và soạn bài trình chiếu. Người làm nghề trả lời câu hỏi này đang thực hiện công việc
+A. khôi phục dữ liệu bị mất.
+*B. tư vấn các giải pháp tối ưu máy tính.
+C. sửa chữa phần cứng.
+D. khắc phục sự cố mạng.
+Lời giải: Tư vấn cấu hình phù hợp nhu cầu, cách sử dụng máy hiệu quả là công việc tư vấn giải pháp tối ưu.
+
+Câu 6. Nhân viên một công ti dịch vụ trả lời điện thoại của khách hàng và điều khiển máy tính của khách từ xa (khi khách đồng ý) để xử lí lỗi phần mềm. Đây là công việc
+*A. hỗ trợ kĩ thuật.
+B. nâng cấp phần cứng.
+C. lắp ráp máy tính.
+D. thiết kế trang web.
+Lời giải: Tiếp nhận, xử lí yêu cầu của người dùng trực tiếp hoặc từ xa là công việc hỗ trợ kĩ thuật.
+
+Câu 7. Sau khi cài phần mềm quản lí thư viện mới cho trường, kĩ thuật viên giải thích cho cô thủ thư cách sử dụng. Đây là công việc
+A. khôi phục dữ liệu.
+B. bảo vệ máy khỏi virus.
+C. nâng cấp phần cứng.
+*D. hướng dẫn cài đặt và sử dụng các phần mềm mới.
+Lời giải: Hướng dẫn người dùng cài đặt, sử dụng phần mềm mới là một trong các công việc của nghề.
+
+Câu 8. Công việc nào sau đây không phải là công việc chính của nghề sửa chữa và bảo trì máy tính?
+A. Khắc phục sự cố máy tính, mạng máy tính.
+B. Nâng cấp phần cứng, phần mềm.
+*C. Viết mới một phần mềm quản lí bán hàng cho siêu thị.
+D. Khôi phục dữ liệu bị hỏng.
+Lời giải: Viết phần mềm mới là công việc của lập trình viên. Ba việc còn lại thuộc nghề sửa chữa và bảo trì máy tính.
+
+Câu 9. Người làm nghề sửa chữa phần cứng cần hiểu biết về những thành phần nào?
+A. Các ngôn ngữ lập trình và thư viện phần mềm.
+B. Các quy tắc soạn thảo văn bản hành chính.
+*C. Các thành phần cơ bản của máy tính như bo mạch chủ, CPU, RAM, ổ đĩa, bộ nguồn.
+D. Các phương pháp tính thuế thu nhập.
+Lời giải: Kiến thức phần cứng gồm hiểu biết về các thành phần cơ bản của máy tính và cách kiểm tra, tháo lắp, thay thế.
+
+Câu 10. Xử lí lỗi nghẽn mạng, mất kết nối mạng đòi hỏi người làm nghề có kiến thức về
+*A. mạng máy tính.
+B. phần cứng âm thanh.
+C. thiết kế đồ hoạ.
+D. kế toán.
+Lời giải: Kiến thức mạng: kết nối, cấu hình mạng cục bộ, Internet; kiểm tra và xử lí các lỗi mạng.
+
+Câu 11. Biểu hiện nào thể hiện kĩ năng giải quyết vấn đề của kĩ thuật viên khi máy tính không khởi động được?
+A. Khuyên khách mua máy mới ngay.
+B. Thay ngẫu nhiên nhiều linh kiện cùng lúc.
+C. Từ chối sửa vì lỗi khó.
+*D. Kiểm tra lần lượt nguồn điện, RAM, ổ đĩa để khoanh vùng nguyên nhân rồi chọn cách khắc phục phù hợp.
+Lời giải: Giải quyết vấn đề là xác định nguyên nhân có hệ thống rồi chọn phương án xử lí hợp lí, tiết kiệm.
+
+Câu 12. Kĩ năng quản lí thời gian giúp người làm nghề
+A. sửa được mọi loại máy mà không cần học.
+*B. sắp xếp, xử lí nhiều yêu cầu sửa chữa theo thứ tự ưu tiên và hẹn trả máy đúng hẹn.
+C. không cần giao tiếp với khách hàng.
+D. tháo máy nhanh hơn khi chưa ngắt điện.
+Lời giải: Người làm nghề thường nhận nhiều yêu cầu cùng lúc; quản lí thời gian tốt giúp đúng hẹn và tạo uy tín.
+
+Câu 13. Khi trả máy, kĩ thuật viên giải thích cho khách bằng lời dễ hiểu nguyên nhân hỏng và cách sử dụng để tránh lặp lại. Đây là biểu hiện của kĩ năng
+A. lập trình.
+B. thiết kế.
+C. tính toán.
+*D. giao tiếp.
+Lời giải: Trao đổi, giải thích, hướng dẫn khách hàng thể hiện kĩ năng giao tiếp.
+
+Câu 14. Nghề nào sau đây nằm trong các nhóm nghề liên quan đến dịch vụ sửa chữa và bảo trì máy tính?
+A. Kiến trúc sư công trình.
+*B. Kĩ sư hệ thống thông tin.
+C. Dược sĩ.
+D. Hướng dẫn viên du lịch.
+Lời giải: Các nhóm nghề liên quan gồm kĩ thuật viên công nghệ thông tin, kĩ sư công nghệ thông tin, kĩ sư kĩ thuật máy tính, kĩ sư truyền thông và mạng máy tính, kĩ sư khoa học máy tính, kĩ sư hệ thống thông tin, kĩ sư công nghệ phần mềm.
+
+Câu 15. Ngành học nào sau đây không được nêu là ngành học ở bậc đại học liên quan đến nghề sửa chữa và bảo trì máy tính?
+A. Mạng máy tính.
+B. Khoa học máy tính.
+*C. Quản trị nhà hàng.
+D. An toàn thông tin.
+Lời giải: Các ngành đại học liên quan: Kĩ thuật máy tính, Mạng máy tính, Khoa học máy tính, An toàn thông tin, Công nghệ phần mềm.
+
+Câu 16. Vì sao việc công nghệ phát triển nhanh làm tăng nhu cầu nhân lực cho dịch vụ sửa chữa, bảo trì máy tính?
+*A. Vì thiết bị phải liên tục được nâng cấp, thay thế để đáp ứng công nghệ mới.
+B. Vì thiết bị mới không cần cài phần mềm.
+C. Vì người dùng không còn dùng máy tính cá nhân.
+D. Vì mọi phần mềm đều tự sửa lỗi.
+Lời giải: Công nghệ mới đòi hỏi nâng cấp phần cứng, phần mềm, chuyển dữ liệu, cấu hình lại; mỗi việc đều cần người làm dịch vụ.
+
+Câu 17. Khi sửa máy tính cho khách, kĩ thuật viên thấy trong máy có nhiều ảnh và tài liệu riêng tư. Cách ứng xử đúng là
+*A. không xem, không sao chép; chỉ thao tác với dữ liệu khi cần cho việc sửa chữa và được khách đồng ý.
+B. sao chép về máy mình để xem sau.
+C. chia sẻ cho bạn bè xem.
+D. xoá hết để máy nhẹ hơn mà không hỏi khách.
+Lời giải: Tôn trọng và giữ bí mật dữ liệu của khách hàng là yêu cầu đạo đức nghề nghiệp.
+
+Câu 18. Kĩ thuật viên đeo vòng chống tĩnh điện hoặc chạm tay vào vỏ kim loại trước khi cầm linh kiện nhằm mục đích
+A. làm máy chạy nhanh hơn.
+*B. tránh làm hỏng linh kiện điện tử do tĩnh điện trên cơ thể.
+C. giúp phần mềm cài đặt nhanh.
+D. đo nhiệt độ của CPU.
+Lời giải: Tĩnh điện từ cơ thể có thể làm hỏng RAM, bo mạch; cần xả tĩnh điện trước khi chạm vào linh kiện.
+
+Câu 19. Một tập đoàn có hàng nghìn máy tính, nhiều máy chủ và mạng phức tạp tuyển người phụ trách hạ tầng máy tính. Yêu cầu tuyển dụng thường là
+A. chỉ cần biết cài phần mềm văn phòng.
+B. không cần kiến thức về mạng.
+*C. kiến thức rộng và chuyên sâu, vận hành được hệ thống lớn, phức tạp; phù hợp với kĩ sư.
+D. chỉ cần biết vệ sinh bàn phím, chuột.
+Lời giải: Doanh nghiệp, tổ chức lớn cần người có kiến thức rộng, chuyên sâu như kĩ sư kĩ thuật máy tính, kĩ sư công nghệ thông tin.
+
+Câu 20. Khi tìm thông tin tuyển dụng nghề sửa chữa và bảo trì máy tính trên Internet, cách làm nào phù hợp?
+A. Tin mọi quảng cáo hứa lương rất cao, không cần kinh nghiệm.
+B. Gửi ngay ảnh căn cước và mật khẩu tài khoản cho nhà tuyển dụng để đăng kí nhanh.
+C. Nộp tiền đặt cọc để được ưu tiên phỏng vấn.
+*D. Tìm trên các trang tuyển dụng uy tín hoặc trang chính thức của doanh nghiệp, đọc kĩ yêu cầu về công việc, kiến thức, kĩ năng.
+Lời giải: Chọn nguồn tin cậy, đọc kĩ yêu cầu; không gửi thông tin cá nhân nhạy cảm hay nộp tiền cho nơi không rõ nguồn gốc.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Máy tính của một văn phòng gặp các tình huống: (1) chạy rất chậm vì ổ cứng HDD đã cũ; (2) không vào được mạng nội bộ; (3) nhân viên xoá nhầm thư mục hợp đồng; (4) xuất hiện cửa sổ quảng cáo lạ liên tục.
+a) Tình huống (1) có thể xử lí bằng nâng cấp phần cứng, ví dụ thay ổ HDD bằng SSD. (Đ)
+b) Tình huống (2) thuộc công việc khắc phục sự cố mạng máy tính. (Đ)
+c) Tình huống (3) thuộc công việc hướng dẫn sử dụng phần mềm mới. (S)
+d) Tình huống (4) có thể do phần mềm độc hại, cần quét và loại bỏ mã độc. (Đ)
+Lời giải: a) Nâng cấp phần cứng. b) Sự cố mạng. c) Lấy lại dữ liệu xoá nhầm là khôi phục dữ liệu. d) Cửa sổ quảng cáo lạ thường do phần mềm quảng cáo, mã độc.
+
+Câu 2. Xét các phát biểu về kiến thức, kĩ năng của nghề sửa chữa và bảo trì máy tính:
+a) Người làm nghề cần biết cài đặt, cấu hình, sửa lỗi hệ điều hành và phần mềm ứng dụng. (Đ)
+b) Chỉ cần kiến thức phần cứng là đủ để làm tốt mọi công việc của nghề. (S)
+c) Kĩ năng học hỏi, cập nhật kiến thức giúp người làm nghề theo kịp thiết bị và phần mềm mới. (Đ)
+d) Kĩ năng quản lí thời gian không liên quan đến nghề vì máy tính tự sửa theo lịch. (S)
+Lời giải: a), c) Đúng theo bài. b) Cần cả kiến thức phần mềm và mạng máy tính. d) Người làm nghề phải sắp xếp nhiều yêu cầu, hẹn đúng giờ nên cần quản lí thời gian.
+
+Câu 3. Bạn Hùng muốn trở thành kĩ thuật viên sửa chữa máy tính sau khi tốt nghiệp THPT.
+a) Hùng có thể học ngành Kĩ thuật sửa chữa, lắp ráp máy tính ở trường trung cấp, cao đẳng hoặc trường nghề. (Đ)
+b) Hùng bắt buộc phải học ngành Y đa khoa để làm nghề này. (S)
+c) Hùng nên tra cứu ngành học trên trang tuyển sinh chính thức của các trường. (Đ)
+d) Học xong ở trường nghề, Hùng vẫn cần tiếp tục tự học vì công nghệ thay đổi nhanh. (Đ)
+Lời giải: a) Đây là ngành học liên quan ở bậc trung cấp, cao đẳng. b) Y đa khoa không liên quan. c) Thông tin chính thức, cập nhật nhất ở trang của nhà trường. d) Kĩ năng học hỏi, cập nhật là yêu cầu quan trọng của nghề.
+
+Câu 4. Về an toàn và đạo đức khi làm nghề sửa chữa và bảo trì máy tính:
+a) Được phép tháo vỏ máy khi máy đang bật để kiểm tra cho nhanh. (S)
+b) Nên sao lưu dữ liệu trước khi thay ổ đĩa hoặc cài lại hệ điều hành. (Đ)
+c) Có thể tự ý sao chép dữ liệu của khách hàng nếu khách không biết. (S)
+d) Chỉ cài cho khách phần mềm có bản quyền hoặc phần mềm miễn phí hợp pháp. (Đ)
+Lời giải: a) Phải tắt máy, rút điện trước khi tháo. b) Tránh mất dữ liệu. c) Vi phạm đạo đức nghề nghiệp và quyền riêng tư của khách. d) Tôn trọng bản quyền và tránh phần mềm bẻ khoá chứa mã độc.

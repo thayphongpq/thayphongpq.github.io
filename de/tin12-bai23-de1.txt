@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Một trang web thường gồm ba thành phần chính nào?
+*A. Phần đầu trang, phần thân trang, phần chân trang.
+B. Tiêu đề, đoạn văn, hình ảnh.
+C. Logo, favicon, thanh điều hướng.
+D. Trang chủ, trang con, trang liên hệ.
+Lời giải: SGK nêu ba thành phần chính của trang web: phần đầu trang (header), phần thân trang (body) và phần chân trang (footer).
+
+Câu 2. Theo SGK, phần đầu trang có vai trò như
+A. mục lục ở cuối cuốn sách.
+*B. trang bìa thu gọn của một cuốn sách.
+C. lời nói đầu của tác giả.
+D. phần phụ lục của cuốn sách.
+Lời giải: Phần đầu trang giúp người xem nhận ra ngay trang web là gì, giống như trang bìa thu gọn của một cuốn sách.
+
+Câu 3. Favicon là
+A. logo lớn đặt ở giữa phần thân trang.
+B. hình nền của phần đầu trang.
+C. một liên kết ở chân trang.
+*D. biểu tượng nhỏ của website, hiện trên thẻ (tab) của trình duyệt.
+Lời giải: Favicon là biểu tượng nhỏ đại diện cho website, hiển thị cạnh tên trang trên thẻ trình duyệt.
+
+Câu 4. Thành phần nào sau đây thường không đặt ở phần đầu trang?
+A. Logo.
+B. Thanh điều hướng.
+*C. Tuyên bố bản quyền.
+D. Ô tìm kiếm.
+Lời giải: Tuyên bố bản quyền thường đặt ở chân trang. Logo, thanh điều hướng, ô tìm kiếm là các thành phần của đầu trang.
+
+Câu 5. Tên trang web và logo thường được đặt ở phần nào của trang web?
+A. Phần thân trang.
+B. Phần chân trang.
+C. Ở một trang riêng.
+*D. Phần đầu trang.
+Lời giải: Tên trang web và logo đặt ở phần đầu trang để người xem nhận diện ngay.
+
+Câu 6. Thông tin liên hệ của chủ thể trang web thường được đặt ở
+A. phần đầu trang.
+B. giữa phần thân trang.
+*C. phần chân trang.
+D. trên thẻ của trình duyệt.
+Lời giải: Thông tin liên hệ, bản quyền, bảo mật thường được đặt ở phần chân trang (footer).
+
+Câu 7. Phần thân trang web thường được trình bày theo bố cục
+A. một đoạn văn bản dài liên tục.
+B. chỉ gồm một hình ảnh lớn.
+C. ngẫu nhiên, không theo quy tắc.
+*D. hình khối, mỗi khối là một nội dung với tiêu đề riêng.
+Lời giải: Phần thân trang gồm các khối (thường là hình chữ nhật), mỗi khối trình bày một nội dung có tiêu đề riêng.
+
+Câu 8. Thanh điều hướng (bảng chọn) ở phần đầu trang dùng để
+A. hiển thị thông tin bản quyền.
+B. phát nhạc nền cho trang web.
+*C. chứa các liên kết tới những trang khác của website.
+D. đổi màu chữ của trang.
+Lời giải: Thanh điều hướng chứa các liên kết giúp người dùng chuyển giữa các trang của website.
+
+Câu 9. Nhóm thông tin nào thường được trình bày ở phần chân trang?
+A. Logo, favicon, hình nền.
+B. Tiêu đề lớn và thanh điều hướng.
+*C. Bản quyền, thông tin bảo mật, thông tin liên hệ, liên kết mạng xã hội.
+D. Ô tìm kiếm và tên trang web.
+Lời giải: Chân trang có thể gồm giới thiệu thương hiệu, bản quyền, bảo mật, tóm tắt thông tin nhấn mạnh, liên hệ, liên kết mạng xã hội.
+
+Câu 10. Thứ tự đúng các bước chuẩn bị xây dựng trang web là
+*A. Định hình ý tưởng → Xây dựng thiết kế → Lựa chọn phần mềm, chuẩn bị tư liệu.
+B. Xây dựng thiết kế → Định hình ý tưởng → Lựa chọn phần mềm, chuẩn bị tư liệu.
+C. Lựa chọn phần mềm, chuẩn bị tư liệu → Xây dựng thiết kế → Định hình ý tưởng.
+D. Định hình ý tưởng → Lựa chọn phần mềm, chuẩn bị tư liệu → Xuất bản trang web.
+Lời giải: Phải có ý tưởng (mục đích, đối tượng, yêu cầu) mới thiết kế được; có thiết kế mới biết cần phần mềm và tư liệu gì.
+
+Câu 11. Định hình ý tưởng xây dựng trang web gồm xác định những gì?
+A. Phông chữ, cỡ chữ, màu sắc.
+*B. Mục đích, đối tượng sử dụng, yêu cầu về nội dung và yêu cầu về hình thức.
+C. Logo, favicon, hình nền.
+D. Dàn ý và bố cục các trang.
+Lời giải: Định hình ý tưởng là xác định mục đích, đối tượng phục vụ và thiết lập yêu cầu cần đạt về nội dung, hình thức. Phông chữ, dàn ý thuộc thiết kế; logo thuộc tư liệu.
+
+Câu 12. Công việc thiết kế trang web bao gồm
+*A. xây dựng dàn ý, bố cục và thiết kế mĩ thuật (định dạng chữ, bảng màu).
+B. đăng kí tài khoản Google.
+C. xuất bản trang web lên Internet.
+D. viết thư mời mọi người truy cập.
+Lời giải: Thiết kế gồm dàn ý (các trang), bố cục (các phần của trang) và mĩ thuật (phông, kiểu, cỡ chữ, màu sắc).
+
+Câu 13. Mục đích của trang web “Việt Nam – Vẻ đẹp tiềm ẩn” trong SGK là
+A. bán vé máy bay giá rẻ.
+B. dạy học lập trình.
+C. đăng tin tuyển dụng.
+*D. giới thiệu vẻ đẹp của thiên nhiên, văn hoá, con người Việt Nam.
+Lời giải: Dự án nhằm giới thiệu vẻ đẹp thiên nhiên, văn hoá, con người Việt Nam.
+
+Câu 14. Đối tượng sử dụng của trang web “Việt Nam – Vẻ đẹp tiềm ẩn” là
+A. chỉ học sinh lớp 12.
+*B. những người yêu thích và muốn tìm hiểu về đất nước, con người Việt Nam, ở trong và ngoài nước.
+C. chỉ các công ti du lịch.
+D. chỉ người nước ngoài.
+Lời giải: SGK xác định đối tượng là những người yêu thích, muốn tìm hiểu về Việt Nam, cả trong và ngoài nước.
+
+Câu 15. Trong dàn ý của dự án, trang chủ có nhiệm vụ
+*A. giới thiệu sơ lược các thông tin nổi bật.
+B. trình bày chi tiết từng địa danh.
+C. chỉ chứa thông tin liên hệ.
+D. chứa biểu mẫu đăng kí tài khoản.
+Lời giải: Trang chủ giới thiệu sơ lược; trang vùng miền trình bày tổng quan từng vùng; trang địa danh trình bày chi tiết.
+
+Câu 16. Trong dàn ý của dự án, địa danh Hội An thuộc trang vùng miền nào?
+A. Tây Bắc – Đông Bắc.
+B. Tây Nguyên.
+*C. Duyên hải miền Trung.
+D. Tây Nam Bộ.
+Lời giải: Dàn ý gồm: Tây Bắc – Đông Bắc (Mù Cang Chải), Đồng bằng – Trung du Bắc Bộ (Thung Nham), Duyên hải miền Trung (Hội An), Tây Nguyên (Bản Đôn), Đông Nam Bộ (Củ Chi), Tây Nam Bộ (Đồng Tháp Mười).
+
+Câu 17. Theo gợi ý thiết kế mĩ thuật của dự án, phông chữ cho phần nội dung nên là
+*A. phông chữ không chân.
+B. phông chữ nghệ thuật cầu kì.
+C. phông chữ viết tay.
+D. mỗi đoạn một phông chữ khác nhau.
+Lời giải: Phông chữ không chân dễ đọc trên màn hình, dùng cho nội dung; phông chữ nghệ thuật dành cho tiêu đề đầu trang.
+
+Câu 18. Theo gợi ý thiết kế, kiểu chữ đậm nên dùng cho
+A. toàn bộ nội dung.
+*B. các tiêu đề.
+C. thông tin bản quyền.
+D. địa chỉ trang web.
+Lời giải: Chữ đậm cho tiêu đề, chữ bình thường cho nội dung giúp phân biệt rõ các cấp thông tin.
+
+Câu 19. Đặc điểm nào sau đây là của phần mềm Google Sites?
+A. Phải trả phí hằng tháng mới dùng được.
+*B. Miễn phí, giao diện trực quan, dữ liệu lưu trữ trên Google Drive.
+C. Bắt buộc phải viết mã HTML.
+D. Chỉ dùng được khi không có Internet.
+Lời giải: Google Sites miễn phí, dễ dùng (kéo thả), có hệ sinh thái hỗ trợ, lưu trên Google Drive, xuất bản trực tuyến có địa chỉ URL.
+
+Câu 20. Tư liệu cần chuẩn bị cho dự án trang web gồm
+*A. logo, favicon, hình nền, nội dung và hình ảnh minh hoạ, biểu mẫu tương tác.
+B. chỉ cần một bức ảnh.
+C. chỉ cần danh sách bạn bè.
+D. bảng điểm của học sinh.
+Lời giải: SGK liệt kê tư liệu: logo, favicon, hình nền, nội dung và hình ảnh minh hoạ, biểu mẫu tương tác,...
+
+Câu 21. Bạn Khoa đặt dòng bản quyền và địa chỉ liên hệ ngay dưới logo ở đầu trang. Em góp ý thế nào?
+A. Hợp lí, vì đầu trang là nơi chứa mọi thông tin.
+B. Nên chuyển các thông tin đó vào giữa phần thân trang.
+C. Nên xoá hẳn thông tin liên hệ.
+*D. Nên chuyển bản quyền và địa chỉ liên hệ xuống phần chân trang.
+Lời giải: Theo đặc điểm chung, bản quyền và thông tin liên hệ thường đặt ở chân trang; đầu trang dành cho logo, tên trang, tiêu đề, thanh điều hướng.
+
+Câu 22. Với đề tài “Những bài ca đi cùng năm tháng”, đối tượng sử dụng phù hợp nhất của trang web là
+A. người cần mua thiết bị điện tử.
+*B. những người yêu âm nhạc, quan tâm đến các bài hát gắn với lịch sử dân tộc.
+C. người muốn học nấu ăn.
+D. người cần tra cứu lịch tàu xe.
+Lời giải: Trang web giới thiệu bài hát, nhạc sĩ, ca sĩ qua các giai đoạn lịch sử nên phục vụ người yêu âm nhạc.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Các nhận định về thành phần của trang web:
+a) Favicon hiển thị trên thẻ của trình duyệt, cạnh tên trang. (Đ)
+b) Phần thân trang chỉ được chứa văn bản. (S)
+c) Thanh điều hướng thường được đặt ở phần đầu trang. (Đ)
+d) Logo chính là biểu tượng nhỏ hiển thị trên thẻ của trình duyệt. (S)
+Lời giải: a) Đúng định nghĩa favicon. b) Thân trang chứa văn bản, hình ảnh, âm thanh, video, biểu mẫu, bản đồ,... c) Thanh điều hướng thuộc đầu trang. d) Biểu tượng nhỏ trên thẻ là favicon; logo là biểu trưng hiện trong đầu trang.
+
+Câu 2. Về dự án trang web “Việt Nam – Vẻ đẹp tiềm ẩn”:
+a) Dàn ý có ba cấp: trang chủ, các trang vùng miền, các trang địa danh. (Đ)
+b) Mù Cang Chải được xếp vào trang Tây Nguyên. (S)
+c) Một yêu cầu về hình thức là trang web có tương tác với người dùng. (Đ)
+d) Phần mềm được chọn để xây dựng trang web là Google Sites. (Đ)
+Lời giải: a) Trang chủ → 6 vùng miền → địa danh. b) Mù Cang Chải thuộc Tây Bắc – Đông Bắc; Tây Nguyên có Bản Đôn. c) Yêu cầu hình thức gồm trình bày đẹp, thông tin đa dạng, có tương tác. d) Dự án dùng Google Sites.
+
+Câu 3. Về thiết kế mĩ thuật cho trang web:
+a) Dùng cỡ chữ lớn cho tiêu đề chính, cỡ chữ nhỏ cho nội dung. (Đ)
+b) Nên dùng thật nhiều phông chữ khác nhau trên một trang cho sinh động. (S)
+c) Màu sắc nên có độ tương phản nhẹ nhàng, phân bố hài hoà. (Đ)
+d) Nên dùng chữ đậm cho nội dung và chữ thường cho tiêu đề. (S)
+Lời giải: a), c) Đúng gợi ý thiết kế. b) Nhiều phông chữ làm trang rối mắt. d) Ngược lại: chữ đậm cho tiêu đề, chữ thường cho nội dung.
+
+Câu 4. Bạn Hà phân tích trang chủ của một báo điện tử.
+a) Logo ở góc trên bên trái thuộc phần đầu trang. (Đ)
+b) Hàng các chuyên mục chạy ngang phía trên là thanh điều hướng (bảng chọn). (Đ)
+c) Thông tin cơ quan chủ quản, giấy phép hoạt động thường ở phần chân trang. (Đ)
+d) Ô tìm kiếm luôn luôn nằm ở phần chân trang. (S)
+Lời giải: a), b) Logo và bảng chọn là thành phần của đầu trang. c) Các thông tin pháp lí, bản quyền, liên hệ thường ở chân trang. d) Ô tìm kiếm thường ở đầu trang.

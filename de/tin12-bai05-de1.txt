@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Tài nguyên nào sau đây có thể chia sẻ cho các máy khác trong mạng cục bộ?
+*A. Thư mục, tệp, ổ đĩa và máy in.
+B. Chỉ máy in và máy quét.
+C. Chỉ các tệp văn bản.
+D. Chỉ bộ nhớ trong (RAM) của máy tính.
+Lời giải: Trong mạng cục bộ có thể chia sẻ thư mục, tệp, ổ đĩa, máy in, máy quét,... cho các máy khác dùng chung.
+
+Câu 2. Trước khi chia sẻ tệp và máy in trên Windows, nên đặt mạng đang dùng ở chế độ nào?
+A. Metered connection (kết nối giới hạn dung lượng).
+B. Public (mạng công cộng).
+*C. Private (mạng riêng).
+D. Airplane mode (chế độ máy bay).
+Lời giải: Ở chế độ Private, Windows cho phép các máy trong mạng nhìn thấy nhau; chế độ Public mặc định ẩn máy để an toàn ở nơi công cộng.
+
+Câu 3. Bật mục Network discovery trong Advanced sharing settings có tác dụng gì?
+A. Tự động tìm và diệt virus trên các máy trong mạng.
+*B. Cho máy mình nhìn thấy các máy khác trong mạng và các máy khác nhìn thấy máy mình.
+C. Tự động sao lưu dữ liệu lên dịch vụ đám mây.
+D. Tự động kết nối Internet tốc độ cao hơn.
+Lời giải: Network discovery (phát hiện mạng) giúp các máy trong mạng cục bộ phát hiện, nhìn thấy nhau.
+
+Câu 4. Mục nào trong Advanced sharing settings cần bật để chia sẻ được thư mục và máy in?
+A. Media streaming.
+*B. File and printer sharing.
+C. Mobile hotspot.
+D. Network reset.
+Lời giải: File and printer sharing là chức năng chia sẻ tệp và máy in; phải bật thì máy khác mới dùng được thư mục, máy in của máy mình.
+
+Câu 5. Thư mục công cộng (Public) của Windows, dùng khi bật Public folder sharing, nằm ở đường dẫn nào?
+A. C:\Program Files
+B. D:\Public\Windows
+*C. C:\Users\Public
+D. C:\Windows\System32
+Lời giải: Thư mục công cộng nằm ở C:\Users\Public; khi bật Public folder sharing, người dùng trong mạng có thể đọc và ghi tệp ở đây.
+
+Câu 6. Muốn chia sẻ thư mục ChiaSe12A, sau khi nháy chuột phải vào thư mục cần chọn lần lượt các mục nào?
+*A. Properties → thẻ Sharing → Share…
+B. Copy → thẻ Security → Paste
+C. Open → thẻ General → Rename
+D. Delete → thẻ Previous Versions → Restore
+Lời giải: Chuột phải vào thư mục → Properties → thẻ Sharing → nút Share… để mở hộp thoại chia sẻ (Network access).
+
+Câu 7. Trong hộp thoại Network access, muốn chia sẻ thư mục cho mọi người dùng trong mạng thì làm thế nào?
+A. Chọn Guest rồi nháy Delete.
+B. Nháy Cancel rồi khởi động lại máy.
+C. Gõ địa chỉ email của từng người rồi nháy Send.
+*D. Chọn Everyone ở ô chọn người dùng rồi nháy Add.
+Lời giải: Everyone nghĩa là mọi người; chọn Everyone rồi nháy Add để thêm vào danh sách được chia sẻ, sau đó chọn mức quyền.
+
+Câu 8. Thư mục được chia sẻ với mức quyền Read thì người dùng ở máy khác
+A. đổi được quyền chia sẻ của thư mục.
+*B. mở, xem, sao chép được tệp nhưng không sửa, xoá hay thêm tệp được.
+C. không làm được gì với thư mục.
+D. sửa, xoá và thêm tệp được nhưng không mở được tệp.
+Lời giải: Read là quyền chỉ đọc: xem, mở, sao chép về máy mình; muốn sửa, xoá, thêm tệp cần quyền Read/Write.
+
+Câu 9. Mức quyền Read/Write khi chia sẻ thư mục cho phép người dùng ở máy khác
+*A. xem, sửa, thêm và xoá tệp trong thư mục chia sẻ.
+B. gỡ bỏ việc chia sẻ thư mục.
+C. chỉ xem tên tệp, không mở được nội dung.
+D. chỉ in tệp ra máy in.
+Lời giải: Read/Write là quyền đọc/ghi: ngoài xem còn được sửa, tạo mới, xoá tệp trong thư mục chia sẻ.
+
+Câu 10. Đường dẫn mạng `\\MAY_1\ChiaSe12A` cho biết điều gì?
+*A. Tài nguyên chia sẻ tên ChiaSe12A nằm trên máy có tên MAY_1.
+B. Trang web có địa chỉ MAY_1.ChiaSe12A trên Internet.
+C. Thư mục MAY_1 nằm bên trong thư mục ChiaSe12A trên ổ C.
+D. Máy ChiaSe12A đang dùng máy in MAY_1.
+Lời giải: Đường dẫn mạng có dạng \\tên máy\tên chia sẻ; ở đây là tài nguyên ChiaSe12A trên máy MAY_1.
+
+Câu 11. Ở máy MAY_2, cách nào sau đây mở được thư mục đã chia sẻ trên MAY_1?
+A. Mở Control Panel → Uninstall a program → MAY_1.
+B. Mở trình duyệt web và gõ MAY_1.com.
+*C. Mở File Explorer, chọn mục Network, nháy đúp vào MAY_1 rồi vào thư mục chia sẻ.
+D. Mở Paint, chọn File → Open → MAY_1.
+Lời giải: Trong File Explorer, mục Network liệt kê các máy trong mạng; nháy đúp vào MAY_1 sẽ thấy các thư mục được chia sẻ. Cũng có thể gõ \\MAY_1 vào thanh địa chỉ.
+
+Câu 12. Cách nào sau đây dùng để dừng chia sẻ một thư mục?
+*A. Properties → Sharing → Advanced Sharing… → bỏ đánh dấu Share this folder → OK.
+B. Đổi tên thư mục rồi nháy Share lại.
+C. Tắt màn hình của máy chia sẻ.
+D. Nháy chuột phải vào thư mục → Copy.
+Lời giải: Bỏ đánh dấu Share this folder trong Advanced Sharing là dừng chia sẻ (hoặc dùng Give access to → Remove access).
+
+Câu 13. Để chia sẻ máy in đang nối với MAY_1, trong hộp thoại Printer properties cần làm gì?
+A. Mở thẻ Color Management, chọn màu đen rồi nháy OK.
+*B. Mở thẻ Sharing, đánh dấu Share this printer, đặt Share name rồi nháy OK.
+C. Mở thẻ General, nháy Print Test Page rồi nháy Cancel.
+D. Mở thẻ Ports, xoá cổng USB rồi nháy OK.
+Lời giải: Chia sẻ máy in: Printer properties → thẻ Sharing → đánh dấu Share this printer → đặt tên chia sẻ → OK.
+
+Câu 14. Trên MAY_2, để bắt đầu thêm máy in được chia sẻ từ MAY_1, cần mở mục nào?
+A. Settings → Display → Night light.
+B. Settings → Personalization → Themes.
+C. Settings → Time & language → Date & time.
+*D. Settings → Printers & scanners → Add device.
+Lời giải: Thêm máy in (kể cả máy in chia sẻ) ở Printers & scanners → Add device (Add a printer or scanner).
+
+Câu 15. Khi Add device không tìm thấy máy in chia sẻ, chọn The printer that I want isn't listed rồi chọn mục nào để tìm máy in theo tên chia sẻ?
+A. Add a local printer with manual settings.
+B. Add a Bluetooth printer.
+*C. Select a shared printer by name.
+D. My printer is a little older.
+Lời giải: Select a shared printer by name cho phép nháy Browse… để chọn máy MAY_1 và máy in, hoặc gõ \\MAY_1\tên máy in.
+
+Câu 16. Máy in nối qua cổng USB với MAY_1 đã được chia sẻ. Điều kiện nào cần có để MAY_2 in được qua mạng?
+A. MAY_1 phải tắt để nhường máy in cho MAY_2.
+B. MAY_2 phải được nối dây USB trực tiếp vào MAY_1.
+C. MAY_2 phải đăng nhập mạng xã hội của MAY_1.
+*D. MAY_1 đang bật và vẫn nối với máy in.
+Lời giải: Lệnh in từ MAY_2 đi qua mạng tới MAY_1 rồi mới tới máy in, nên MAY_1 phải đang bật và nối với máy in.
+
+Câu 17. Lợi ích chính của việc chia sẻ một máy in cho cả văn phòng là gì?
+A. Mỗi trang in ra đẹp hơn và in nhanh gấp đôi.
+*B. Tiết kiệm chi phí mua sắm và dễ quản lí, bảo trì thiết bị.
+C. Máy tính trong văn phòng không cần điện.
+D. Không bao giờ phải thay mực cho máy in.
+Lời giải: Một máy in phục vụ nhiều máy tính nên tiết kiệm chi phí, chỉ phải quản lí, thay mực, sửa chữa cho một thiết bị.
+
+Câu 18. MAY_1 chia sẻ thư mục ChiaSe12A. Ở MAY_2, bạn An mở được tệp trong thư mục nhưng sửa xong thì không lưu đè được, Windows báo không có quyền. Nguyên nhân hợp lí nhất là gì?
+A. Thư mục đang được chia sẻ với quyền Read/Write.
+B. Mạng cục bộ không có kết nối Internet.
+*C. Thư mục đang được chia sẻ với quyền Read (chỉ đọc).
+D. MAY_2 chưa cài phần mềm diệt virus.
+Lời giải: Mở được nhưng không ghi được là dấu hiệu quyền chỉ đọc. Muốn lưu được, ở MAY_1 phải đổi quyền của Everyone sang Read/Write.
+
+Câu 19. Ở MAY_2, mục Network của File Explorer không hiện MAY_1 dù hai máy cùng nối một switch. Cần kiểm tra điều gì đầu tiên trên các máy?
+A. Hai máy có cùng hình nền không.
+B. Bàn phím của hai máy có cùng ngôn ngữ không.
+C. Màn hình của hai máy có cùng kích thước không.
+*D. Mạng có đang ở chế độ Private và đã bật Network discovery chưa.
+Lời giải: Muốn các máy thấy nhau, mạng phải là Private và bật Network discovery, File and printer sharing. Kích thước màn hình, hình nền, bàn phím không liên quan.
+
+Câu 20. Muốn chia sẻ toàn bộ ổ đĩa D: trên Windows, cách làm phù hợp là
+A. chuột phải vào ổ D: → Format → Quick Format.
+B. kéo ổ D: thả vào thùng rác rồi khôi phục.
+C. chuột phải vào ổ D: → Properties → Tools → Optimize.
+*D. chuột phải vào ổ D: → Properties → Sharing → Advanced Sharing… → đánh dấu Share this folder → Permissions.
+Lời giải: Với ổ đĩa, nút Share… thường bị mờ; phải dùng Advanced Sharing: đánh dấu Share this folder, đặt tên chia sẻ, cấp quyền ở Permissions.
+
+Câu 21. Thầy giáo muốn học sinh trong phòng máy chỉ xem được thư mục đề bài trên máy giáo viên, không ai sửa hay xoá được. Thầy nên chia sẻ thư mục đó cho Everyone với mức quyền nào?
+A. Read/Write.
+*B. Read.
+C. Full Control.
+D. Owner.
+Lời giải: Chỉ cho xem, không cho sửa, xoá thì cấp quyền Read (chỉ đọc). Read/Write, Full Control cho phép thay đổi dữ liệu; Owner là chủ sở hữu.
+
+Câu 22. Không thấy tên MAY_1 trong mục Network, nhưng biết địa chỉ IP của MAY_1 là 192.168.1.10. Ở MAY_2 có thể gõ gì vào thanh địa chỉ của File Explorer để mở các thư mục chia sẻ của MAY_1?
+*A. `\\192.168.1.10`
+B. `C:\192.168.1.10`
+C. `//192.168.1.10.com`
+D. `http://MAY_1.vn`
+Lời giải: Đường dẫn mạng bắt đầu bằng hai dấu gạch ngược, có thể dùng tên máy hoặc địa chỉ IP: \\192.168.1.10.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Lan làm Nhiệm vụ 1 trên hai máy MAY_1 và MAY_2 cùng một mạng cục bộ. Trên MAY_1, Lan nháy chuột phải vào thư mục ChiaSe12A → Properties → Sharing → Share…, chọn Everyone → Add, để mức quyền Read rồi nháy Share.
+a) Sau các thao tác trên, thư mục ChiaSe12A được chia sẻ cho mọi người dùng trong mạng. (Đ)
+b) Ở MAY_2, có thể mở thư mục bằng đường dẫn `\\MAY_1\ChiaSe12A`. (Đ)
+c) Ở MAY_2, người dùng xoá được các tệp trong thư mục ChiaSe12A. (S)
+d) Muốn MAY_2 nhìn thấy MAY_1, không cần bật Network discovery trên máy nào. (S)
+Lời giải: a) Everyone là mọi người; sau khi Share, thư mục đã được chia sẻ. b) Đường dẫn mạng dạng \\tên máy\tên chia sẻ. c) Quyền Read chỉ cho xem, sao chép; không xoá được. d) Phải bật Network discovery (và để mạng ở chế độ Private) thì các máy mới nhìn thấy nhau.
+
+Câu 2. Thư mục BaiNop trên máy giáo viên được chia sẻ cho Everyone với quyền Read/Write để học sinh nộp bài qua mạng.
+a) Học sinh ở các máy khác tạo được tệp mới trong thư mục BaiNop. (Đ)
+b) Một học sinh sửa tệp trong BaiNop thì giáo viên thấy ngay thay đổi trên máy mình. (Đ)
+c) Với quyền này, học sinh không xoá được tệp của bạn khác. (S)
+d) Sau buổi học, giáo viên dừng chia sẻ thì học sinh vẫn mở được BaiNop qua mạng. (S)
+Lời giải: a) Read/Write cho phép tạo, sửa, xoá tệp. b) Thư mục chỉ có một bản nằm trên máy giáo viên, nên sửa qua mạng là sửa chính bản đó. c) Read/Write cho phép xoá tệp, kể cả tệp của người khác; vì vậy nên cẩn thận khi cấp quyền ghi. d) Dừng chia sẻ thì máy khác không truy cập được nữa.
+
+Câu 3. Trên MAY_1 có máy in nối qua cổng USB. Bạn Minh thực hiện: Control Panel → Hardware and Sound → Devices and Printers, nháy chuột phải vào máy in → Printer properties → thẻ Sharing → đánh dấu Share this printer, đặt Share name là MayIn_P1 → OK.
+a) Sau các thao tác trên, máy in đã được chia sẻ trong mạng với tên MayIn_P1. (Đ)
+b) Ở MAY_2, có thể thêm máy in bằng Printers & scanners → Add device. (Đ)
+c) Ở MAY_2, nếu Add device không thấy máy in thì không còn cách nào khác để thêm. (S)
+d) MAY_2 vẫn in được khi MAY_1 đã tắt máy. (S)
+Lời giải: a) Đánh dấu Share this printer và đặt tên chia sẻ là chia sẻ máy in. b) Add device dùng để thêm máy in. c) Có thể chọn The printer that I want isn't listed → Select a shared printer by name → Browse… hoặc gõ \\MAY_1\MayIn_P1. d) Lệnh in đi qua MAY_1 nên MAY_1 phải đang bật.
+
+Câu 4. Khi thực hành ở phòng máy, máy khác vẫn không thấy MAY_1 dù đã bật Network discovery và File and printer sharing. Theo hướng dẫn, bạn Hoa tạm tắt tường lửa trong Windows Security → Firewall & network protection → Private network.
+a) Tường lửa có thể chặn các kết nối chia sẻ giữa các máy trong mạng. (Đ)
+b) Làm xong bài thực hành, Hoa cần bật lại tường lửa. (Đ)
+c) Để máy luôn chia sẻ thuận tiện, nên tắt tường lửa vĩnh viễn trên mọi máy. (S)
+d) Tắt tường lửa giúp máy tính an toàn hơn trước các tấn công từ mạng. (S)
+Lời giải: a) Tường lửa lọc kết nối ra vào máy, có thể chặn chia sẻ. b) Việc tắt chỉ là tạm thời khi thực hành. c) Tắt vĩnh viễn làm máy dễ bị tấn công; bình thường bật File and printer sharing là Windows đã tự mở các cổng cần thiết. d) Ngược lại, tắt tường lửa làm máy kém an toàn hơn.

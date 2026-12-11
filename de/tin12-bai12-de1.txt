@@ -1,0 +1,227 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Biểu mẫu (form) trên trang web dùng để
+*A. cho người dùng nhập dữ liệu và gửi tới máy chủ web xử lí.
+B. hiển thị ảnh và video.
+C. tạo liên kết tới trang web khác.
+D. trình bày dữ liệu dạng bảng.
+Lời giải: Biểu mẫu là công cụ để người dùng nhập dữ liệu (đăng nhập, đăng kí, tìm kiếm, đặt hàng,...) và gửi tới máy chủ xử lí.
+
+Câu 2. Thẻ nào dùng để tạo biểu mẫu?
+*A. `<form>`
+B. `<table>`
+C. `<input>`
+D. `<fieldset>`
+Lời giải: Biểu mẫu được tạo bằng cặp thẻ `<form>...</form>`; input là một phần tử bên trong biểu mẫu; fieldset dùng để nhóm phần tử.
+
+Câu 3. Thuộc tính `action` của thẻ `<form>` cho biết
+A. phương thức gửi dữ liệu.
+B. tên của biểu mẫu.
+*C. trang (chương trình) trên máy chủ sẽ xử lí dữ liệu của biểu mẫu.
+D. số phần tử có trong biểu mẫu.
+Lời giải: action chỉ địa chỉ trang xử lí dữ liệu; method mới là phương thức gửi (GET hoặc POST).
+
+Câu 4. Thuộc tính `method` của thẻ `<form>` nhận các giá trị nào?
+A. text hoặc password
+*B. GET hoặc POST
+C. ol hoặc ul
+D. _self hoặc _blank
+Lời giải: method là phương thức gửi dữ liệu: get hoặc post.
+
+Câu 5. Với phương thức GET, dữ liệu của biểu mẫu được gửi đi như thế nào?
+A. Được gửi trong phần thân của yêu cầu, không hiện trên thanh địa chỉ.
+*B. Được gắn vào cuối địa chỉ URL, nhìn thấy trên thanh địa chỉ.
+C. Được lưu vào một tệp trên máy người dùng.
+D. Được in ra máy in.
+Lời giải: GET gắn dữ liệu vào URL dạng ?ten=gia_tri&...; POST mới gửi trong thân yêu cầu.
+
+Câu 6. Kiểu input nào tạo ô nhập văn bản một dòng?
+A. `type="password"`
+B. `type="file"`
+C. `type="submit"`
+*D. `type="text"`
+Lời giải: text là ô nhập văn bản một dòng; password là ô mật khẩu; submit là nút gửi; file là nút chọn tệp.
+
+Câu 7. Khi gõ vào ô tạo bởi `<input type="password">`, các kí tự hiển thị như thế nào?
+A. Hiển thị bình thường.
+B. Hiển thị bằng chữ in hoa.
+C. Không hiển thị gì và không nhận kí tự.
+*D. Hiển thị thành các dấu chấm (hoặc dấu *).
+Lời giải: Ô mật khẩu che các kí tự gõ vào bằng dấu chấm hoặc dấu * để người bên cạnh không nhìn thấy.
+
+Câu 8. Kiểu input nào cho phép chọn một ngày trên lịch?
+A. `type="time"`
+B. `type="text"`
+*C. `type="date"`
+D. `type="number"`
+Lời giải: type="date" tạo ô nhập ngày tháng, trình duyệt hiển thị lịch để chọn.
+
+Câu 9. Kiểu input nào dùng khi người dùng chỉ được chọn MỘT lựa chọn trong một nhóm, ví dụ giới tính?
+A. `checkbox`
+*B. `radio`
+C. `text`
+D. `file`
+Lời giải: Các nút radio cùng name tạo thành nhóm, chỉ chọn được một nút. checkbox chọn được nhiều.
+
+Câu 10. Kiểu input nào dùng khi người dùng có thể chọn NHIỀU lựa chọn, ví dụ các sở thích?
+A. `radio`
+B. `password`
+*C. `checkbox`
+D. `submit`
+Lời giải: Mỗi checkbox bật/tắt độc lập nên chọn được một hoặc nhiều ô.
+
+Câu 11. `<input type="submit">` tạo ra
+*A. nút gửi dữ liệu của biểu mẫu tới máy chủ.
+B. nút chọn tệp.
+C. ô nhập mật khẩu.
+D. nút xoá trang web.
+Lời giải: Nút submit gửi dữ liệu của biểu mẫu tới trang ghi trong action.
+
+Câu 12. `<input type="file">` dùng để
+A. mở một trang web khác.
+*B. chọn một tệp trên máy để tải lên máy chủ.
+C. lưu trang web hiện tại thành tệp.
+D. nhập tên tệp bằng bàn phím.
+Lời giải: type="file" tạo nút chọn tệp, tệp được gửi kèm khi gửi biểu mẫu.
+
+Câu 13. Phần tử nào tạo danh sách thả xuống để chọn một lựa chọn?
+*A. `<select>` cùng các `<option>`
+B. `<ul>` cùng các `<li>`
+C. `<textarea>`
+D. `<fieldset>`
+Lời giải: select tạo danh sách thả xuống, mỗi option là một lựa chọn. ul tạo danh sách hiển thị, không chọn được.
+
+Câu 14. Phần tử nào tạo vùng nhập văn bản có nhiều dòng?
+*A. `<textarea>`
+B. `<label>`
+C. `<input type="text">`
+D. `<option>`
+Lời giải: textarea tạo vùng nhập nhiều dòng (rows là số dòng, cols là số cột kí tự); input text chỉ một dòng.
+
+Câu 15. Thẻ `<fieldset>` dùng để
+A. tạo một ô nhập dữ liệu.
+B. gửi dữ liệu tới máy chủ.
+*C. nhóm các phần tử có liên quan trong một khung viền.
+D. tạo danh sách thả xuống.
+Lời giải: fieldset nhóm các phần tử liên quan trong một khung; legend ghi tên nhóm trên viền khung.
+
+Câu 16. Thuộc tính `for` của thẻ `<label>` ghi giá trị nào?
+A. name của phần tử tương ứng.
+B. value của phần tử tương ứng.
+*C. id của phần tử tương ứng.
+D. địa chỉ trang xử lí.
+Lời giải: for ghi id của phần tử mà nhãn gắn với; nháy vào nhãn thì con trỏ chuyển vào (hoặc chọn) phần tử đó.
+
+Câu 17. Biểu mẫu đăng nhập có ô mật khẩu nên dùng phương thức gửi nào? Vì sao?
+A. GET, vì dữ liệu được gửi nhanh hơn.
+B. Không cần phương thức vì mật khẩu không được gửi đi.
+C. GET, vì POST không gửi được mật khẩu.
+*D. POST, vì dữ liệu không hiện trên thanh địa chỉ và không lưu trong lịch sử duyệt web.
+Lời giải: Với GET, mật khẩu bị gắn vào URL, lộ trên thanh địa chỉ và trong lịch sử. POST gửi trong thân yêu cầu nên phù hợp hơn.
+
+Câu 18. Đoạn mã nào tạo hai nút chọn Nam, Nữ mà chỉ chọn được một nút?
+A. `<input type="radio" name="nam"> Nam <input type="radio" name="nu"> Nữ`
+*B. `<input type="radio" name="gioitinh" value="nam"> Nam <input type="radio" name="gioitinh" value="nu"> Nữ`
+C. `<input type="checkbox" name="gioitinh"> Nam <input type="checkbox" name="gioitinh"> Nữ`
+D. `<input type="text" name="gioitinh" value="nam"> Nam <input type="text" name="gioitinh" value="nu"> Nữ`
+Lời giải: Các nút radio phải có cùng name mới thành một nhóm chỉ chọn được một. Khác name thì chọn được cả hai; checkbox luôn chọn được nhiều.
+
+Câu 19. Câu lệnh nào thêm một nút có chữ “Quên mật khẩu” (không gửi biểu mẫu) vào biểu mẫu?
+A. `<input type="submit" value="Quên mật khẩu">`
+B. `<input type="text" value="Quên mật khẩu">`
+C. `<input type="button" value="Quên mật khẩu"</button>`
+*D. `<input type="button" value="Quên mật khẩu">`
+Lời giải: type="button" tạo nút bấm thông thường, chữ trên nút ghi trong value. submit sẽ gửi biểu mẫu; text là ô nhập; cách viết cuối thiếu dấu > và thừa thẻ đóng.
+
+Câu 20. Cho đoạn mã `<label for="hoten">Họ tên:</label> <input type="text" id="ten" name="hoten">`. Khi nháy vào chữ “Họ tên:”, con trỏ không chuyển vào ô nhập. Cần sửa thế nào?
+A. Đổi name="hoten" thành name="ten".
+B. Đổi type="text" thành type="password".
+C. Thêm thẻ đóng `</input>`.
+*D. Đổi id="ten" thành id="hoten" (hoặc đổi for thành "ten").
+Lời giải: for của label phải trùng id của ô nhập. Ở đây for="hoten" nhưng id="ten" nên không khớp; name không liên quan tới label.
+
+Câu 21. Đoạn mã nào tạo vùng nhập địa chỉ gồm 5 dòng, 20 cột kí tự?
+A. `<input type="text" rows="5" cols="20">`
+B. `<textarea size="5x20"></textarea>`
+*C. `<textarea id="diachi" name="diachi" rows="5" cols="20"></textarea>`
+D. `<select rows="5" cols="20"></select>`
+Lời giải: textarea với rows="5" cols="20". input text chỉ một dòng, không có rows; select là danh sách thả xuống.
+
+Câu 22. Một biểu mẫu tìm kiếm dùng `method="get"`, ô tìm kiếm có name="q". Người dùng gõ tinhoc rồi gửi. Địa chỉ trang kết quả có dạng nào?
+A. `tim_kiem.php#tinhoc`
+*B. `tim_kiem.php?q=tinhoc`
+C. `tim_kiem.php/q/tinhoc.html`
+D. `tinhoc.php?q`
+Lời giải: Với GET, dữ liệu được gắn vào cuối URL sau dấu ?, dạng name=giá trị, ở đây là ?q=tinhoc.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho biểu mẫu đăng nhập:
+```html
+<form action="login.asp" method="post">
+  <label for="tendangnhap">Tên đăng nhập:</label>
+  <input type="text" id="tendangnhap" name="tendangnhap">
+  <label for="matkhau">Mật khẩu:</label>
+  <input type="password" id="matkhau" name="matkhau">
+  <input type="submit" value="Đăng nhập">
+</form>
+```
+a) Dữ liệu của biểu mẫu được gửi tới trang login.asp. (Đ)
+b) Kí tự gõ vào ô mật khẩu được hiển thị thành dấu chấm. (Đ)
+c) Sau khi nhấn Đăng nhập, mật khẩu hiện trên thanh địa chỉ của trình duyệt. (S)
+d) Nút Đăng nhập là nút bấm thông thường, không gửi dữ liệu đi. (S)
+Lời giải: a) action="login.asp". b) type="password". c) method="post" nên dữ liệu không gắn vào URL. d) type="submit" là nút gửi dữ liệu.
+
+Câu 2. Cho đoạn mã:
+```html
+<p>Khối lớp:
+  <input type="radio" id="k10" name="khoi" value="10"><label for="k10">10</label>
+  <input type="radio" id="k11" name="khoi" value="11"><label for="k11">11</label>
+  <input type="radio" id="k12" name="khoi" value="12"><label for="k12">12</label>
+</p>
+<p>Câu lạc bộ:
+  <input type="checkbox" id="bd" name="bongda" value="co"><label for="bd">Bóng đá</label>
+  <input type="checkbox" id="ca" name="camtrai" value="co"><label for="ca">Cắm trại</label>
+</p>
+```
+a) Người dùng chỉ chọn được một khối lớp. (Đ)
+b) Người dùng có thể chọn cả Bóng đá và Cắm trại. (Đ)
+c) Nháy vào chữ “Bóng đá” không có tác dụng gì vì label không phải là ô đánh dấu. (S)
+d) Nếu đổi name của nút k12 thành "khoi12" thì vẫn chỉ chọn được một trong ba nút khối lớp. (S)
+Lời giải: a) Ba nút radio cùng name="khoi". b) Checkbox chọn độc lập. c) label for="bd" gắn với ô có id="bd": nháy vào nhãn sẽ bật/tắt ô đó. d) Nút k12 khác name thì thành nhóm riêng, có thể chọn đồng thời với k10 hoặc k11.
+
+Câu 3. Biểu mẫu nhập thông tin món ăn có đoạn mã:
+```html
+<label for="loai">Loại món:</label>
+<select id="loai" name="loai">
+  <option value="mon_chinh">Món chính</option>
+  <option value="an_vat" selected>Ăn vặt</option>
+  <option value="do_uong">Đồ uống</option>
+</select>
+<label for="mota">Mô tả:</label>
+<textarea id="mota" name="mota" rows="4" cols="40"></textarea>
+```
+a) Danh sách thả xuống có ba lựa chọn. (Đ)
+b) Khi mở trang, lựa chọn “Ăn vặt” được chọn sẵn. (Đ)
+c) Nếu chọn “Đồ uống”, giá trị gửi tới máy chủ là chữ “Đồ uống”. (S)
+d) Vùng Mô tả chỉ cho nhập một dòng vì có thuộc tính rows. (S)
+Lời giải: a) Có ba thẻ option. b) Thuộc tính selected. c) Giá trị gửi đi là value của option: do_uong. d) textarea là vùng nhập nhiều dòng, rows="4" là cao 4 dòng.
+
+Câu 4. Biểu mẫu đăng kí môn thi có đoạn mã:
+```html
+<form action="dang_ki_thi.php" method="post">
+  <fieldset>
+    <legend>Thông tin cá nhân</legend>
+    <label for="hoten">Họ và tên:</label>
+    <input type="text" id="hoten" name="hoten">
+    <label for="ngaysinh">Ngày sinh:</label>
+    <input type="date" id="ngaysinh" name="ngaysinh">
+  </fieldset>
+  <input type="submit" value="Đăng kí">
+</form>
+```
+a) Dòng chữ “Thông tin cá nhân” hiện trên viền của khung nhóm. (Đ)
+b) Ô Ngày sinh cho phép chọn ngày trên lịch. (Đ)
+c) Thẻ fieldset làm dữ liệu họ tên và ngày sinh không được gửi đi. (S)
+d) Muốn thêm ô chọn ảnh thẻ để tải lên, dùng `<input type="image">`. (S)
+Lời giải: a) legend là tên nhóm, hiện trên viền khung. b) type="date". c) fieldset chỉ nhóm phần tử, dữ liệu vẫn được gửi vì các ô nằm trong form và có name. d) Chọn tệp để tải lên dùng type="file"; type="image" tạo nút gửi dạng hình ảnh.

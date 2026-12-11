@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 220" width="520" height="220" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+<title>Hai chế độ hiển thị thanh điều hướng</title>
+<rect width="520" height="220" fill="#fbf8f1"/>
+<text x="130" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#17283b">Chế độ Trên cùng</text>
+<text x="390" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#17283b">Chế độ Bên cạnh</text>
+<!-- trái -->
+<rect x="10" y="26" width="240" height="184" rx="6" fill="#fff" stroke="#8a97a3"/>
+<rect x="11" y="27" width="238" height="30" fill="#7a5c3e"/>
+<g fill="#fff"><text x="16" y="46" font-weight="700">Trang chủ</text><text x="80" y="46">Ca khúc</text><text x="126" y="46">Nhạc sĩ</text><text x="170" y="46">Ca sĩ</text><text x="204" y="46">Góp ý</text></g>
+<line x1="16" y1="51" x2="68" y2="51" stroke="#fff" stroke-width="2"/>
+<rect x="11" y="57" width="238" height="60" fill="#c9a77c"/>
+<text x="130" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Những bài ca đi cùng năm tháng</text>
+<g fill="#e3d7c6"><rect x="30" y="132" width="200" height="7"/><rect x="30" y="146" width="200" height="7"/><rect x="30" y="160" width="150" height="7"/><rect x="30" y="182" width="90" height="16"/></g>
+<!-- phải -->
+<rect x="270" y="26" width="240" height="184" rx="6" fill="#fff" stroke="#8a97a3"/>
+<rect x="271" y="27" width="238" height="30" fill="#7a5c3e"/>
+<text x="282" y="47" font-size="15" fill="#fff">≡</text>
+<rect x="271" y="57" width="82" height="152" fill="#f3ece2"/>
+<g fill="#17283b"><text x="280" y="78" font-weight="700">Trang chủ</text><text x="280" y="100">Ca khúc</text><text x="280" y="122">Nhạc sĩ</text><text x="280" y="144">Ca sĩ</text><text x="280" y="166">Góp ý</text></g>
+<rect x="353" y="57" width="156" height="60" fill="#c9a77c"/>
+<text x="431" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Những bài ca</text>
+<text x="431" y="101" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">đi cùng năm tháng</text>
+<g fill="#e3d7c6"><rect x="366" y="132" width="130" height="7"/><rect x="366" y="146" width="130" height="7"/><rect x="366" y="160" width="100" height="7"/><rect x="366" y="182" width="70" height="16"/></g>
+</svg>

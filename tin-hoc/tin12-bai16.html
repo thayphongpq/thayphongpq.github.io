@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 16. Định dạng khung – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 16</small>Định dạng khung</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, và bài giảng của thầy. Số hiệu bảng, hình trên trang này do trang web đánh, có thể khác SGK.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Phân biệt được phần tử khối và phần tử nội tuyến; biết dùng thuộc tính display.</li>
+  <li>Hiểu các thông số của khung (nội dung, vùng đệm, khung viền, lề khung) và định dạng được khung bằng CSS.</li>
+  <li>Sử dụng được các bộ chọn đặc biệt: bộ chọn lớp (class), bộ chọn mã định danh (id), bộ chọn thuộc tính.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Trang web có nhiều đoạn văn <code>&lt;p&gt;</code>. Em muốn một đoạn có khung viền đỏ, hai đoạn khác có nền vàng, các đoạn còn lại giữ nguyên. Mẫu <code>p {...}</code> đã học áp dụng cho <b>mọi</b> đoạn văn. Vậy có cách nào phân biệt các thẻ p cùng loại để định dạng riêng không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Có. Ta đặt tên cho phần tử bằng thuộc tính <b>class</b> (tên nhóm, dùng chung cho nhiều phần tử) hoặc <b>id</b> (mã định danh riêng của một phần tử), rồi viết mẫu CSS cho lớp <code>.tên_lớp</code> hoặc mã định danh <code>#mã</code>. Khung viền, nền, khoảng cách được định dạng bằng các thuộc tính khung: border, background-color, padding, margin.</p></details></div>
+
+<h2>1. Phân loại phần tử khối và nội tuyến</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Quan sát.</b> Tô màu nền cho tiêu đề h1, đoạn văn p và cụm từ strong trong đoạn văn. Vùng được tô màu của chúng khác nhau thế nào?
+<figure class="hinh"><img src="hinh/tin12-h16-1.svg" width="520" height="270" alt="Cửa sổ trình duyệt. Tiêu đề Thư Bác Hồ gửi học sinh có nền xanh nhạt trải hết chiều ngang. Đoạn văn Non sông Việt Nam có trở nên tươi đẹp hay không, dân tộc Việt Nam có bước tới đài vinh quang để sánh vai với các cường quốc năm châu được hay không, chính là nhờ một phần lớn ở công học tập của các cháu có nền cam nhạt trải hết chiều ngang; riêng cụm công học tập in đậm có nền vàng, viền đỏ, chỉ vừa bao quanh chữ. Chú thích: phần tử khối (h1, p) rộng hết khung chứa, luôn bắt đầu ở dòng mới; phần tử nội tuyến (strong) rộng vừa nội dung, nằm ngay trong dòng chữ."><figcaption>Hình 16.1. Phần tử khối và phần tử nội tuyến</figcaption></figure>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Nền của h1 và p trải <b>hết chiều ngang</b> của trang (dù chữ ngắn), mỗi phần tử bắt đầu ở một dòng mới. Nền của strong chỉ <b>vừa bao quanh chữ</b>, nằm ngay trong dòng văn bản.</p></details></div>
+
+<div class="bang"><table>
+  <tr><th></th><th>Phần tử khối (block)</th><th>Phần tử nội tuyến (inline)</th></tr>
+  <tr><td><b>Đặc điểm</b></td><td>Chiếm một khoảng không gian riêng, luôn bắt đầu ở dòng mới; mặc định rộng hết khung chứa (phụ thuộc cửa sổ trình duyệt); đặt được width, height</td><td>Nhúng bên trong một phần tử khác, nằm ngay trong dòng chữ; rộng, cao vừa nội dung, không phụ thuộc cửa sổ trình duyệt</td></tr>
+  <tr><td><b>Ví dụ</b></td><td><code>h1</code>–<code>h6</code>, <code>p</code>, <code>div</code>, <code>form</code>, <code>header</code>, <code>footer</code>, <code>table</code>, <code>hr</code>, <code>ol</code>, <code>ul</code>, <code>li</code>,...</td><td><code>span</code>, <code>a</code>, <code>img</code>, <code>strong</code>, <code>b</code>, <code>i</code>, <code>u</code>, <code>em</code>, <code>sub</code>, <code>sup</code>, <code>br</code>, <code>label</code>, <code>input</code>, <code>textarea</code>,...</td></tr>
+</table></div>
+<p><b>Thay đổi loại phần tử</b> bằng thuộc tính <code>display</code>:</p>
+<ul>
+  <li><code>display: block;</code> – hiển thị như phần tử khối.</li>
+  <li><code>display: inline;</code> – hiển thị như phần tử nội tuyến.</li>
+  <li><code>display: none;</code> – ẩn phần tử (không hiển thị, không chiếm chỗ trên trang).</li>
+</ul>
+<pre><code>li {display: inline;}      /* các mục danh sách nằm trên cùng một dòng */
+a {display: block;}        /* mỗi liên kết nằm trên một dòng riêng */
+.an {display: none;}       /* ẩn các phần tử thuộc lớp an */</code></pre>
+<p class="trang-sgk">Mở rộng: <code>display: inline-block;</code> cho phần tử nằm trong dòng như nội tuyến nhưng đặt được width, height như phần tử khối. Các phần tử như <code>img</code>, <code>input</code>, <code>textarea</code> tuy nội tuyến nhưng vẫn nhận width, height.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Chiều rộng của các phần tử nội tuyến phụ thuộc vào những yếu tố nào? Có phụ thuộc vào chiều rộng của cửa sổ trình duyệt không?</li>
+  <li>Khẳng định “Chiều rộng của các phần tử khối chỉ phụ thuộc vào kích thước cửa sổ trình duyệt” đúng hay sai?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Phụ thuộc vào <b>nội dung</b> của phần tử (độ dài văn bản, phông chữ, cỡ chữ) và vùng đệm, khung viền của nó; <b>không</b> phụ thuộc vào chiều rộng cửa sổ trình duyệt.</p>
+<p>2. <b>Sai.</b> Mặc định phần tử khối rộng hết khung chứa nên thay đổi theo cửa sổ trình duyệt, nhưng chiều rộng còn phụ thuộc vào thuộc tính <code>width</code> của CSS (ví dụ <code>width: 300px;</code> thì không đổi khi kéo cửa sổ), vào khung chứa nó và các thông số khung.</p></details>
+
+<h2>2. Thiết lập định dạng khung bằng CSS</h2>
+<p>Mỗi phần tử HTML được trình duyệt hiển thị như một <b>khung</b> (hộp) hình chữ nhật gồm, từ trong ra ngoài:</p>
+<ul>
+  <li><b>Nội dung</b> (content): văn bản, bảng, biểu mẫu,... có chiều rộng <code>width</code> và chiều cao <code>height</code>.</li>
+  <li><b>Vùng đệm</b> (<code>padding</code>): khoảng cách từ nội dung đến đường viền khung; có màu nền của phần tử.</li>
+  <li><b>Khung viền</b> (<code>border</code>): đường viền với loại nét, độ dày, màu.</li>
+  <li><b>Lề khung</b> (<code>margin</code>): khoảng cách từ đường viền đến các phần tử bên ngoài; luôn trong suốt.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin12-h16-2.svg" width="520" height="300" alt="Các hình chữ nhật lồng nhau. Ngoài cùng là vùng nét đứt màu cam ghi margin – lề khung (ngoài viền). Tiếp theo là đường viền dày màu xanh ghi border – khung viền. Bên trong viền là vùng xanh nhạt ghi padding – vùng đệm (trong viền). Trong cùng là ô trắng ghi Nội dung (content): văn bản, bảng, biểu mẫu; mũi tên ngang dưới ô ghi width – chiều rộng, mũi tên dọc bên trái ghi height – chiều cao. Dòng chú thích: khoảng cách từ nội dung đến viền là padding; từ viền đến phần tử bên ngoài là margin."><figcaption>Hình 16.2. Các thông số chính của khung</figcaption></figure>
+
+<p><b>Bảng 16.1. Các thuộc tính của khung</b></p>
+<div class="bang"><table>
+  <tr><th>Thuộc tính</th><th>Ý nghĩa</th><th>Ví dụ</th></tr>
+  <tr><td><code>width</code>, <code>height</code></td><td>Chiều rộng, chiều cao vùng nội dung</td><td><code>width: 80%;</code> <code>height: 100px;</code></td></tr>
+  <tr><td><code>padding</code></td><td>Vùng đệm; viết riêng từng phía: <code>padding-top</code>, <code>padding-right</code>, <code>padding-bottom</code>, <code>padding-left</code></td><td><code>padding: 10px;</code></td></tr>
+  <tr><td><code>border</code></td><td>Khung viền: độ dày, loại nét, màu (viết gộp); viết riêng: <code>border-width</code>, <code>border-style</code>, <code>border-color</code></td><td><code>border: 2px solid blue;</code></td></tr>
+  <tr><td><code>border-style</code></td><td>Loại nét: <code>solid</code> (liền), <code>dashed</code> (đứt), <code>dotted</code> (chấm), <code>double</code> (đôi), <code>none</code> (không viền)</td><td><code>border-style: dashed;</code></td></tr>
+  <tr><td><code>margin</code></td><td>Lề khung; viết riêng: <code>margin-top</code>, <code>margin-right</code>, <code>margin-bottom</code>, <code>margin-left</code>; <code>margin: auto</code> căn giữa khối đã đặt width</td><td><code>margin: 20px auto;</code></td></tr>
+  <tr><td><code>border-radius</code></td><td>Bo tròn góc đường viền</td><td><code>border-radius: 10px;</code></td></tr>
+</table></div>
+<p>Với padding, margin có thể ghi 1 đến 4 giá trị: <code>padding: 10px;</code> (cả bốn phía); <code>padding: 10px 20px;</code> (trên–dưới 10px, trái–phải 20px); <code>padding: 5px 10px 15px 20px;</code> (lần lượt <b>trên, phải, dưới, trái</b> – theo chiều kim đồng hồ).</p>
+
+<p><b>Ví dụ.</b> Định dạng khung cho đoạn văn và cụm từ in đậm:</p>
+<pre><code>p {
+  width: 60%;
+  padding: 10px 20px;
+  border: 3px double teal;
+  margin: 20px auto;
+  border-radius: 8px;
+  background-color: #FFF4E5;
+}
+strong {
+  padding: 2px 4px;
+  border: 1px solid red;
+  background-color: yellow;
+  width: 200px;      /* không có tác dụng: strong là phần tử nội tuyến */
+}</code></pre>
+<p>Đoạn văn rộng 60% khung chứa, nằm giữa trang, cách các phần tử xung quanh 20px, viền đôi bo góc. Cụm strong có viền đỏ sát quanh chữ; khai báo width của nó bị bỏ qua vì phần tử nội tuyến không nhận chiều rộng, chiều cao.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Trong các thông số khung của một phần tử HTML, khoảng cách từ vùng văn bản đến đường viền khung được gọi là gì?</li>
+  <li>Lề khung khác gì với vùng đệm?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Vùng đệm (<code>padding</code>).</p>
+<p>2. Lề khung (margin) nằm <b>ngoài</b> đường viền, là khoảng cách từ khung đến các phần tử bên ngoài, luôn trong suốt. Vùng đệm (padding) nằm <b>trong</b> đường viền, là khoảng cách từ đường viền đến nội dung bên trong, mang màu nền của phần tử.</p></details>
+
+<h2>3. Một số bộ chọn đặc biệt của CSS</h2>
+<h3>a) Bộ chọn lớp (class)</h3>
+<p>Dùng để định dạng chung cho một <b>nhóm phần tử</b> có ý nghĩa gần giống nhau, có thể khác loại thẻ. Gán lớp cho phần tử bằng thuộc tính <code>class</code>; một phần tử có thể thuộc nhiều lớp, các tên lớp cách nhau bởi dấu cách.</p>
+<pre><code>.tên_lớp {thuộc_tính: giá_trị;}          /* mọi phần tử thuộc lớp */
+thẻ.tên_lớp {thuộc_tính: giá_trị;}       /* chỉ thẻ đó thuộc lớp */</code></pre>
+<pre><code>&lt;style&gt;
+  .test1 {color: blue; font-family: "Courier New", monospace;}
+  p.test2 {font-size: 20px; text-indent: 15px;}
+&lt;/style&gt;
+...
+&lt;h1 class="test1"&gt;Tiêu đề màu xanh&lt;/h1&gt;
+&lt;p class="test1 test2"&gt;Đoạn văn thuộc cả hai lớp test1 và test2.&lt;/p&gt;
+&lt;h2 class="test2"&gt;Tiêu đề h2 không nhận mẫu p.test2&lt;/h2&gt;</code></pre>
+<p>h1 có chữ xanh, phông Courier New; đoạn p nhận cả hai mẫu (chữ xanh, Courier New, cỡ 20px, thụt lề 15px); h2 thuộc lớp test2 nhưng không phải thẻ p nên không nhận mẫu <code>p.test2</code>.</p>
+
+<h3>b) Bộ chọn mã định danh (id)</h3>
+<p>Dùng để định dạng riêng cho <b>một phần tử</b> cụ thể. Gán mã bằng thuộc tính <code>id</code>; mỗi mã chỉ được dùng cho <b>duy nhất</b> một phần tử trong trang.</p>
+<pre><code>#mã_định_danh {thuộc_tính: giá_trị;}
+thẻ#mã_định_danh {thuộc_tính: giá_trị;}</code></pre>
+<pre><code>&lt;style&gt;
+  #doan1 {color: blue; font-family: "Courier New", monospace; font-size: 18px;}
+  #doan2 {color: green; font-family: Verdana, sans-serif; font-size: 20px;}
+&lt;/style&gt;
+...
+&lt;p id="doan1"&gt;Đoạn văn thứ nhất.&lt;/p&gt;
+&lt;p id="doan2"&gt;Đoạn văn thứ hai.&lt;/p&gt;</code></pre>
+
+<h3>c) Bộ chọn thuộc tính</h3>
+<p>Dùng để định dạng các phần tử có một <b>thuộc tính HTML</b> nhất định, hoặc thuộc tính có giá trị nhất định. Tên thuộc tính đặt trong cặp ngoặc vuông.</p>
+<pre><code>[thuộc_tính] {...}                 /* phần tử có thuộc tính đó */
+[thuộc_tính="giá_trị"] {...}       /* thuộc tính có đúng giá trị đó */
+
+a[target] {color: red;}                      /* liên kết có thuộc tính target */
+input[type="text"] {border: 1px solid gray;} /* ô nhập văn bản của biểu mẫu */
+[title] {border-bottom: 1px dotted blue;}    /* phần tử có thuộc tính title */</code></pre>
+
+<p><b>Lưu ý khi đặt tên lớp, mã định danh:</b></p>
+<ul>
+  <li>Tên phân biệt chữ hoa và chữ thường: <code>Test</code> và <code>test</code> là hai tên khác nhau.</li>
+  <li>Tên không bắt đầu bằng chữ số, không chứa dấu cách và các kí tự đặc biệt; nên dùng chữ cái không dấu, chữ số, dấu gạch ngang <code>-</code>, gạch dưới <code>_</code>.</li>
+  <li>Trong CSS, viết dấu chấm trước tên lớp, dấu <code>#</code> trước mã định danh; trong HTML thì không có các dấu này.</li>
+</ul>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Nêu sự khác biệt cơ bản giữa thuộc tính id và class của các phần tử HTML.</li>
+  <li>Mỗi bộ chọn sau có ý nghĩa gì? a) <code>div#bat_dau &gt; p</code>; b) <code>p.test em#p123</code>.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. <b>id</b> chỉ gán cho <b>duy nhất một</b> phần tử, để xác định một phần tử riêng trong trang (mỗi phần tử có tối đa một id). <b>class</b> có thể gán cho <b>nhiều</b> phần tử (kể cả khác loại thẻ), để xác định một nhóm phần tử cùng đặc điểm; một phần tử có thể thuộc nhiều lớp.</p>
+<p>2. a) Các phần tử p là con trực tiếp của phần tử div có id là bat_dau. b) Phần tử em có id là p123 và là con cháu của một phần tử p thuộc lớp test.</p></details>
+
+<h2>4. Thực hành</h2>
+<p><b>Nhiệm vụ.</b> Tạo trang web mô tả bảng 16 tên màu cơ bản của CSS. Bảng có tiêu đề (caption) và 4 cột: Tên màu, #hex, rgb(r,g,b), Thể hiện (ô tô màu tương ứng).</p>
+<p><b>Bước 1. Thiết lập bảng.</b> Dùng các thẻ table, caption, tr, th, td (Bài 9). Ô “Thể hiện” của mỗi dòng gán một lớp trùng tên màu.</p>
+<p><b>Bước 2. Định dạng khung bằng CSS:</b> bảng viền xanh lá dày 4px, nằm giữa trang; tiêu đề bảng chữ đỏ, đậm, cỡ 150%; ô tiêu đề cột nền vàng, viền xanh lam; các ô dữ liệu viền xanh lam, rộng 25%; các lớp màu tô nền cho ô Thể hiện.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;16 tên màu cơ bản của CSS&lt;/title&gt;
+  &lt;style&gt;
+    table {border: 4px solid green; padding: 2px; margin: 10px auto; width: 80%;}
+    caption {color: red; font-size: 150%; font-weight: bold; padding: 5px;}
+    th {border: 1px solid blue; background-color: yellow; padding: 5px;}
+    td {border: 1px solid blue; width: 25%; padding: 5px;}
+    .black {background-color: black;}     .silver {background-color: silver;}
+    .gray {background-color: gray;}       .white {background-color: white;}
+    .maroon {background-color: maroon;}   .red {background-color: red;}
+    .purple {background-color: purple;}   .fuchsia {background-color: fuchsia;}
+    .green {background-color: green;}     .lime {background-color: lime;}
+    .olive {background-color: olive;}     .yellow {background-color: yellow;}
+    .navy {background-color: navy;}       .blue {background-color: blue;}
+    .teal {background-color: teal;}       .aqua {background-color: aqua;}
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;table&gt;
+    &lt;caption&gt;16 tên màu cơ bản của CSS&lt;/caption&gt;
+    &lt;tr&gt;&lt;th&gt;Tên màu&lt;/th&gt;&lt;th&gt;#hex&lt;/th&gt;&lt;th&gt;rgb(r,g,b)&lt;/th&gt;&lt;th&gt;Thể hiện&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;black&lt;/td&gt;&lt;td&gt;#000000&lt;/td&gt;&lt;td&gt;rgb(0,0,0)&lt;/td&gt;&lt;td class="black"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;silver&lt;/td&gt;&lt;td&gt;#C0C0C0&lt;/td&gt;&lt;td&gt;rgb(192,192,192)&lt;/td&gt;&lt;td class="silver"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;gray&lt;/td&gt;&lt;td&gt;#808080&lt;/td&gt;&lt;td&gt;rgb(128,128,128)&lt;/td&gt;&lt;td class="gray"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;white&lt;/td&gt;&lt;td&gt;#FFFFFF&lt;/td&gt;&lt;td&gt;rgb(255,255,255)&lt;/td&gt;&lt;td class="white"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;maroon&lt;/td&gt;&lt;td&gt;#800000&lt;/td&gt;&lt;td&gt;rgb(128,0,0)&lt;/td&gt;&lt;td class="maroon"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;red&lt;/td&gt;&lt;td&gt;#FF0000&lt;/td&gt;&lt;td&gt;rgb(255,0,0)&lt;/td&gt;&lt;td class="red"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;purple&lt;/td&gt;&lt;td&gt;#800080&lt;/td&gt;&lt;td&gt;rgb(128,0,128)&lt;/td&gt;&lt;td class="purple"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;fuchsia&lt;/td&gt;&lt;td&gt;#FF00FF&lt;/td&gt;&lt;td&gt;rgb(255,0,255)&lt;/td&gt;&lt;td class="fuchsia"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;green&lt;/td&gt;&lt;td&gt;#008000&lt;/td&gt;&lt;td&gt;rgb(0,128,0)&lt;/td&gt;&lt;td class="green"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;lime&lt;/td&gt;&lt;td&gt;#00FF00&lt;/td&gt;&lt;td&gt;rgb(0,255,0)&lt;/td&gt;&lt;td class="lime"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;olive&lt;/td&gt;&lt;td&gt;#808000&lt;/td&gt;&lt;td&gt;rgb(128,128,0)&lt;/td&gt;&lt;td class="olive"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;yellow&lt;/td&gt;&lt;td&gt;#FFFF00&lt;/td&gt;&lt;td&gt;rgb(255,255,0)&lt;/td&gt;&lt;td class="yellow"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;navy&lt;/td&gt;&lt;td&gt;#000080&lt;/td&gt;&lt;td&gt;rgb(0,0,128)&lt;/td&gt;&lt;td class="navy"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;blue&lt;/td&gt;&lt;td&gt;#0000FF&lt;/td&gt;&lt;td&gt;rgb(0,0,255)&lt;/td&gt;&lt;td class="blue"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;teal&lt;/td&gt;&lt;td&gt;#008080&lt;/td&gt;&lt;td&gt;rgb(0,128,128)&lt;/td&gt;&lt;td class="teal"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;aqua&lt;/td&gt;&lt;td&gt;#00FFFF&lt;/td&gt;&lt;td&gt;rgb(0,255,255)&lt;/td&gt;&lt;td class="aqua"&gt;&lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h16-3.svg" width="520" height="406" alt="Trang web có tiêu đề màu đỏ in đậm 16 tên màu cơ bản của CSS. Bảng có viền ngoài xanh lá dày, bốn cột Tên màu, #hex, rgb(r,g,b), Thể hiện; ô tiêu đề cột nền vàng viền xanh lam. Mười sáu dòng: black #000000, silver #C0C0C0, gray #808080, white #FFFFFF, maroon #800000, red #FF0000, purple #800080, fuchsia #FF00FF, green #008000, lime #00FF00, olive #808000, yellow #FFFF00, navy #000080, blue #0000FF, teal #008080, aqua #00FFFF, mỗi dòng có hàm rgb tương ứng và ô cuối tô đúng màu đó."><figcaption>Hình 16.3. Kết quả trang bảng 16 tên màu (hình mô phỏng)</figcaption></figure>
+<p class="trang-sgk">Ghi chú: SGK tô màu ô “Thể hiện” bằng CSS nội tuyến ngay trong thẻ td; ở đây dùng bộ chọn lớp để mã HTML gọn và luyện cách dùng class. Ô td “Thể hiện” không có chữ nhưng vẫn hiện màu vì nó cao bằng dòng chứa nó; muốn ô cao hơn có thể thêm <code>height: 24px;</code> cho td.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Phần tử khối bắt đầu ở dòng mới, rộng hết khung chứa, nhận width, height. Phần tử nội tuyến nằm trong dòng, rộng vừa nội dung. <code>display: block | inline | none</code> đổi loại phần tử hoặc ẩn phần tử.</li>
+  <li>Khung gồm: nội dung (width, height) → padding (vùng đệm) → border (khung viền) → margin (lề khung). border-radius bo góc.</li>
+  <li>Bộ chọn lớp <code>.lớp</code>, <code>thẻ.lớp</code>; bộ chọn mã định danh <code>#mã</code>; bộ chọn thuộc tính <code>[thuộc_tính]</code>, <code>[thuộc_tính="giá_trị"]</code>.</li>
+  <li>id dùng cho duy nhất một phần tử; class dùng cho nhiều phần tử, một phần tử có thể thuộc nhiều lớp.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Viết dấu chấm hoặc # vào trong HTML (<code>class=".test"</code>): phải viết <code>class="test"</code>, dấu chấm chỉ dùng trong CSS.</li>
+  <li>Viết hai lớp bằng hai thuộc tính class trong một thẻ: phải viết chung, cách nhau bởi dấu cách, <code>class="test1 test2"</code>.</li>
+  <li>Dùng một id cho nhiều phần tử: sai quy định; muốn định dạng chung cho nhiều phần tử thì dùng class.</li>
+  <li>Đặt width, height cho span, strong, a mà không đổi display: không có tác dụng.</li>
+  <li>Nhầm padding (trong viền) với margin (ngoài viền); quên loại nét khi viết border (<code>border: 2px red;</code> không hiện viền vì thiếu <code>solid</code>).</li>
+</ul></div>
+
+<h2>5. Luyện tập</h2>
+<p><b>1.</b> Phần tử HTML có thể ẩn đi trên trang web được không? Nếu có thì dùng lệnh CSS gì?</p>
+<details class="goi-y"><summary>Gợi ý</summary><p>Có. Dùng thuộc tính <code>display</code> với giá trị <code>none</code>, ví dụ <code>#ghi_chu {display: none;}</code>. Phần tử bị ẩn không hiển thị và không chiếm chỗ trên trang, nhưng vẫn có trong mã HTML.</p></details>
+<p><b>2.</b> Hãy giải thích ý nghĩa mẫu định dạng <code>.test .test_more {background-color: red;}</code>.</p>
+<details class="goi-y"><summary>Gợi ý</summary><p>Đây là bộ chọn con cháu (có dấu cách giữa hai lớp): tô nền đỏ cho các phần tử thuộc lớp <b>test_more</b> với điều kiện chúng là con hoặc cháu của một phần tử thuộc lớp <b>test</b>.</p>
+<p>So sánh: <code>.test.test_more</code> (viết liền, không có dấu cách) lại chọn các phần tử thuộc <b>đồng thời cả hai lớp</b>, ví dụ <code>&lt;p class="test test_more"&gt;</code>.</p></details>
+
+<h2>6. Vận dụng</h2>
+<p><b>1.</b> Trang web của em có rất nhiều thẻ p, trong đó có ba đoạn quan trọng nhất là P1, P2, P3. Hãy thiết lập CSS để P1 có định dạng khác biệt, P2 và P3 có cùng một kiểu định dạng (cũng khác biệt), các đoạn còn lại định dạng giống nhau.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Dùng <b>id</b> cho P1, <b>class</b> cho P2 và P3, mẫu thường <code>p</code> cho các đoạn còn lại:</p>
+<pre><code>&lt;style&gt;
+  p {color: black;}
+  #p1 {color: red; font-weight: bold; border: 2px solid red; padding: 8px;}
+  .quan_trong {color: navy; background-color: #FFFFCC; border-left: 5px solid navy;}
+&lt;/style&gt;
+...
+&lt;p id="p1"&gt;Đoạn P1 – quan trọng nhất.&lt;/p&gt;
+&lt;p&gt;Đoạn văn thường.&lt;/p&gt;
+&lt;p class="quan_trong"&gt;Đoạn P2.&lt;/p&gt;
+&lt;p class="quan_trong"&gt;Đoạn P3.&lt;/p&gt;</code></pre>
+<p>Mẫu id và class được ưu tiên hơn mẫu p (Bài 17), nên P1, P2, P3 có màu chữ riêng.</p></details>
+<p><b>2.</b> Có thể định dạng khung với viền trên, dưới, trái, phải khác nhau không? Hãy tìm hiểu và trình bày cách làm.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Có. Dùng <code>border-top</code>, <code>border-right</code>, <code>border-bottom</code>, <code>border-left</code> (mỗi thuộc tính gồm độ dày, loại nét, màu). Tương tự với padding, margin.</p>
+<pre><code>div {
+  border-top: 4px solid red;
+  border-right: 4px double purple;
+  border-bottom: 2px dashed blue;
+  border-left: 3px dotted green;
+  padding: 10px;
+}</code></pre></details>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kể tên ba phần tử khối và ba phần tử nội tuyến.</li>
+  <li>Thuộc tính display có những giá trị nào đã học? Giá trị nào dùng để ẩn phần tử?</li>
+  <li>Kể tên các thông số chính của khung theo thứ tự từ trong ra ngoài.</li>
+  <li>Viết <code>margin: 10px 20px 30px 40px;</code> nghĩa là gì?</li>
+  <li>Viết mẫu tạo khung viền nét đứt màu xanh lam dày 2px, bo góc 10px cho mọi thẻ div.</li>
+  <li>Muốn tô nền vàng cho mọi phần tử thuộc lớp chu_y thì viết mẫu thế nào? Trong HTML gán lớp đó cho một đoạn văn thế nào?</li>
+  <li>Bộ chọn <code>h2#tieu_de</code> và <code>p.ghi_chu</code> có nghĩa gì?</li>
+  <li>Viết mẫu tô viền đỏ cho mọi ô nhập văn bản (<code>input</code> có type là text) của biểu mẫu.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Khối: h1, p, div (hoặc ul, li, table, form,...). Nội tuyến: span, a, strong (hoặc em, img, input,...).</li>
+  <li>block, inline, none; <code>display: none</code> dùng để ẩn phần tử.</li>
+  <li>Nội dung (width, height) → vùng đệm (padding) → khung viền (border) → lề khung (margin).</li>
+  <li>Lề trên 10px, phải 20px, dưới 30px, trái 40px.</li>
+  <li><code>div {border: 2px dashed blue; border-radius: 10px;}</code></li>
+  <li><code>.chu_y {background-color: yellow;}</code>; trong HTML: <code>&lt;p class="chu_y"&gt;...&lt;/p&gt;</code>.</li>
+  <li><code>h2#tieu_de</code>: phần tử h2 có id là tieu_de. <code>p.ghi_chu</code>: các phần tử p thuộc lớp ghi_chu.</li>
+  <li><code>input[type="text"] {border: 1px solid red;}</code></li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai15.html">← Bài 15. Tạo màu cho chữ và nền</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 16 ›</a>
+  <a href="tin12-bai17.html">Bài 17. Các mức ưu tiên của bộ chọn →</a>
+</nav>
+</main>
+</body>
+</html>

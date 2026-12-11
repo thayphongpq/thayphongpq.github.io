@@ -1,0 +1,207 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Hệ màu HSL được tạo thành từ ba yếu tố nào?
+A. Red, Green, Blue.
+B. Chiều rộng, chiều cao, độ dày.
+*C. Hue (vùng màu), Saturation (độ bão hoà), Lightness (độ sáng).
+D. Tên màu, mã hexa, độ trong suốt.
+Lời giải: HSL là viết tắt của Hue, Saturation, Lightness. Red, Green, Blue là ba thành phần của hệ RGB.
+
+Câu 2. Khai báo nào đặt chữ màu đỏ cho phần tử?
+*A. `color: red;`
+B. `background-color: red;`
+C. `border: red;`
+D. `font-color: red;`
+Lời giải: color đặt màu chữ; background-color đặt màu nền; CSS không có thuộc tính font-color.
+
+Câu 3. Mã màu `#000000` là màu gì?
+A. Trắng.
+*B. Đen.
+C. Xanh lam.
+D. Xám.
+Lời giải: Cả ba thành phần bằng 0, tức rgb(0, 0, 0) là màu đen.
+
+Câu 4. Mã màu viết gọn `#F00` tương đương với mã nào?
+*A. `#FF0000`
+B. `#F00000`
+C. `#0F0F0F`
+D. `#F0F0F0`
+Lời giải: Mã 3 chữ số được hiểu bằng cách nhân đôi từng chữ số: F → FF, 0 → 00, 0 → 00, nên #F00 = #FF0000 (đỏ).
+
+Câu 5. Theo SGK, CSS2 có bao nhiêu tên màu cơ bản?
+A. 8
+*B. 16
+C. 140
+D. 256
+Lời giải: CSS2 có 16 tên màu cơ bản; CSS2.1 thêm orange thành 17; CSS3 mở rộng lên khoảng 140 tên màu.
+
+Câu 6. Giá trị `rgb(100%, 0%, 0%)` là màu gì?
+A. Đen.
+B. Trắng.
+*C. Đỏ.
+D. Xanh lam.
+Lời giải: Thành phần đỏ bằng 100% (tức 255), hai thành phần còn lại bằng 0, nên đây là rgb(255, 0, 0) – màu đỏ.
+
+Câu 7. Trong hàm hsl, độ sáng (Lightness) bằng 100% thì được màu gì?
+A. Đen.
+*B. Trắng.
+C. Xám.
+D. Màu chuẩn của vùng màu.
+Lời giải: Độ sáng 100% là trắng, 0% là đen, 50% là màu chuẩn.
+
+Câu 8. Giá trị `hsl(240, 100%, 50%)` là màu gì?
+*A. Xanh lam.
+B. Xanh lục.
+C. Vàng.
+D. Đỏ.
+Lời giải: Trên vòng tròn màu, 0 là đỏ, 60 vàng, 120 xanh lục, 240 xanh lam.
+
+Câu 9. Màu xanh lam rgb(0, 0, 255) có mã hexa là
+A. `#00FF00`
+B. `#FF0000`
+*C. `#0000FF`
+D. `#000255`
+Lời giải: 0 = 00, 255 = FF; thành phần cuối (blue) bằng FF nên mã là #0000FF.
+
+Câu 10. Trong CSS, tên màu green và lime khác nhau thế nào?
+A. Hai tên chỉ cùng một màu rgb(0, 255, 0).
+B. lime không phải tên màu hợp lệ trong CSS.
+C. green là xanh lam, lime là vàng.
+*D. green là rgb(0, 128, 0) (xanh lục tối), lime là rgb(0, 255, 0) (xanh lục tươi).
+Lời giải: Trong bảng màu cơ bản của CSS, green = #008000, còn màu xanh lục tươi #00FF00 có tên là lime.
+
+Câu 11. Bộ chọn nào chọn mọi phần tử F đứng sau E (không cần liền kề) và cùng phần tử cha với E?
+A. `E F`
+*B. `E ~ F`
+C. `E + F`
+D. `E > F`
+Lời giải: E ~ F là quan hệ anh em; E + F chỉ chọn F đứng ngay sau E.
+
+Câu 12. Bộ chọn nào biểu thị quan hệ anh em liền kề?
+A. `E, F`
+B. `E > F`
+*C. `E + F`
+D. `E F`
+Lời giải: E + F chọn F đứng ngay sau E, cùng cha. E, F là định dạng chung cho cả E và F.
+
+Câu 13. Với các bộ chọn tổ hợp `E F`, `E > F`, `E + F`, `E ~ F`, mẫu định dạng được áp dụng cho phần tử nào?
+A. Phần tử E.
+B. Phần tử cha của E.
+C. Cả E và F.
+*D. Phần tử F.
+Lời giải: Trong cả bốn trường hợp, mẫu chỉ áp dụng cho phần tử đứng cuối bộ chọn là F; E chỉ là điều kiện để chọn F.
+
+Câu 14. Khi nào hai bộ chọn `E F` và `E > F` cho cùng kết quả?
+*A. Khi mọi phần tử F nằm trong E đều là con trực tiếp của E.
+B. Khi F đứng ngay sau E.
+C. Khi E và F là cùng một loại thẻ.
+D. Không bao giờ.
+Lời giải: E F chọn F là con hoặc cháu của E; nếu không có F nào là cháu, chắt thì hai bộ chọn chọn cùng các phần tử.
+
+Câu 15. Mẫu nào làm cho tiêu đề h1 có chữ trắng trên nền đen?
+A. `h1 {color: black; background-color: white;}`
+B. `h1 {background: white; color-background: black;}`
+C. `h1 {color: white; border: black;}`
+*D. `h1 {color: white; background-color: black;}`
+Lời giải: Màu chữ đặt bằng color, màu nền đặt bằng background-color.
+
+Câu 16. Khai báo nào tạo khung viền nét liền màu đỏ dày 1px?
+*A. `border: 1px solid red;`
+B. `border-color: 1px solid red;`
+C. `border: red 1px;`
+D. `color: 1px solid red;`
+Lời giải: border viết gộp gồm độ dày, loại nét (solid là nét liền) và màu.
+
+Câu 17. Trong mã hexa `#FFA500`, cặp chữ số A5 ứng với giá trị thập phân nào của thành phần xanh lục?
+A. 105
+B. 150
+*C. 165
+D. 175
+Lời giải: Trong hệ 16, A = 10, nên A5 = 10 × 16 + 5 = 165. Vậy #FFA500 = rgb(255, 165, 0), màu cam.
+
+Câu 18. Cho mã HTML:
+```html
+<div>
+  <p>Đoạn 1</p>
+  <ul>
+    <li><p>Đoạn 2</p></li>
+  </ul>
+</div>
+```
+Mẫu `div p {color: green;}` làm cho đoạn nào có chữ xanh lá?
+*A. Cả Đoạn 1 và Đoạn 2.
+B. Chỉ Đoạn 1.
+C. Chỉ Đoạn 2.
+D. Không đoạn nào.
+Lời giải: E F chọn F là con hoặc cháu ở cấp bất kì: Đoạn 1 là con, Đoạn 2 là chắt của div, nên cả hai được chọn.
+
+Câu 19. Phần body lần lượt chứa các phần tử: h2, p, p, h2, p. Bộ chọn `h2 + p` chọn bao nhiêu đoạn văn?
+A. 1
+*B. 2
+C. 3
+D. 5
+Lời giải: Mỗi h2 có đúng một p đứng ngay sau nó: đoạn thứ nhất và đoạn thứ ba. Đoạn thứ hai đứng sau một p khác.
+
+Câu 20. Với cấu trúc ở câu trên (h2, p, p, h2, p), bộ chọn `h2 ~ p` chọn bao nhiêu đoạn văn?
+A. 1
+B. 2
+*C. 3
+D. 0
+Lời giải: Mọi p đứng sau một h2 (cùng cha body) đều được chọn, gồm cả ba đoạn văn.
+
+Câu 21. Giá trị nào sau đây biểu diễn một màu xám?
+A. `rgb(100, 0, 100)`
+B. `rgb(255, 255, 0)`
+C. `rgb(0, 100, 0)`
+*D. `rgb(100, 100, 100)`
+Lời giải: Màu xám có ba thành phần R, G, B bằng nhau. rgb(255, 255, 0) là vàng; rgb(100, 0, 100) là tím; rgb(0, 100, 0) là xanh lục tối.
+
+Câu 22. Mẫu `p em + strong {color: red;}` áp dụng cho phần tử nào?
+A. Mọi phần tử em nằm trong p.
+B. Mọi phần tử strong nằm trong p.
+C. Cả em và strong trong p.
+*D. Phần tử strong đứng ngay sau một em, trong đó em nằm trong một đoạn văn p.
+Lời giải: Đọc từ phải sang trái: chọn strong đứng ngay sau em (anh em liền kề), với em là con cháu của p. Mẫu chỉ áp dụng cho strong.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Các phát biểu sau về hệ màu RGB:
+a) Mỗi thành phần R, G, B được biểu diễn bằng 8 bit. (Đ)
+b) `#FFA500` và `rgb(255, 165, 0)` là cùng một màu. (Đ)
+c) `rgb(256, 0, 0)` là giá trị hợp lệ chỉ màu đỏ đậm nhất. (S)
+d) Hệ màu RGB có 256 màu xám, kể cả đen và trắng. (Đ)
+Lời giải: a) 8 bit cho 256 giá trị 0 đến 255. b) FF = 255, A5 = 165, 00 = 0. c) Giá trị lớn nhất là 255. d) Các màu rgb(k, k, k) với k từ 0 đến 255.
+
+Câu 2. Trang web có mã:
+```html
+<h1>Tim Berners-Lee và World Wide Web</h1>
+<p>Năm 1989, <em>nhà khoa học</em> <strong>Tim Berners-Lee</strong>
+đề xuất ý tưởng World Wide Web khi làm việc tại <strong>CERN</strong>.</p>
+<p>Năm 1990, Tim Berners-Lee viết trình duyệt web đầu tiên và ngôn ngữ <strong>HTML</strong>.</p>
+```
+và các mẫu:
+```css
+h1 {color: white; background-color: teal;}
+h1 + p {background-color: lightcyan;}
+p strong {color: red;}
+em + strong {background-color: yellow;}
+```
+a) Chữ "HTML" có màu đỏ. (Đ)
+b) Chữ "HTML" có nền vàng. (S)
+c) Đoạn văn thứ hai có nền lightcyan. (S)
+d) Chữ "Tim Berners-Lee" có nền vàng. (Đ)
+Lời giải: a) Mọi strong trong p đều đỏ. b) Trước strong "HTML" không có em liền kề. c) h1 + p chỉ chọn đoạn văn thứ nhất. d) strong "Tim Berners-Lee" đứng ngay sau em.
+
+Câu 3. Các phát biểu sau về bộ chọn tổ hợp:
+a) `div ul li` chọn các li nằm trong một ul, ul đó nằm trong một div (ở cấp bất kì). (Đ)
+b) `ul > li > strong` chọn cả strong nằm trong một em bên trong li. (S)
+c) `h1 + p + p` chọn đoạn văn thứ hai đứng liền ngay sau tiêu đề h1. (Đ)
+d) Với `E > F + G`, phần tử G phải là con trực tiếp của E. (Đ)
+Lời giải: a) Quan hệ con cháu nối tiếp. b) Dấu > đòi hỏi strong là con trực tiếp của li; strong nằm trong em là cháu của li. c) h1, p, p là ba phần tử liền kề, mẫu áp dụng cho p cuối. d) F là con trực tiếp của E, G là anh em liền sau F nên cùng cha E.
+
+Câu 4. Các phát biểu sau về tính kế thừa khi định dạng màu:
+a) Thuộc tính color được kế thừa từ phần tử cha xuống các phần tử con. (Đ)
+b) Thuộc tính border không có tính kế thừa. (Đ)
+c) Đặt khung viền cho body thì mọi đoạn văn trong trang cũng có khung viền. (S)
+d) Phần tử con nhìn thấy nền của phần tử cha vì nền mặc định của phần tử con là trong suốt. (Đ)
+Lời giải: a) Màu chữ kế thừa. b), c) border không kế thừa nên chỉ body có khung. d) background-color không kế thừa, nhưng nền mặc định trong suốt nên ta vẫn thấy nền của phần tử cha.

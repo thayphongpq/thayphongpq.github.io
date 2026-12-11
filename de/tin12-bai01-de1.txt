@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. AI là viết tắt của cụm từ tiếng Anh nào?
+*A. Artificial Intelligence.
+B. Automatic Information.
+C. Advanced Internet.
+D. Applied Informatics.
+Lời giải: AI là viết tắt của Artificial Intelligence, nghĩa là trí tuệ nhân tạo.
+
+Câu 2. Theo SGK, trí tuệ nhân tạo (AI) là
+A. khả năng của máy tính tính toán nhanh hơn con người hàng triệu lần.
+*B. khả năng của máy tính có thể làm những công việc mang tính trí tuệ của con người.
+C. một loại robot có hình dáng giống con người.
+D. phần mềm tự động bật, tắt thiết bị theo giờ đã hẹn trước.
+Lời giải: AI là khả năng của máy tính có thể làm những công việc mang tính trí tuệ của con người như đọc chữ, hiểu tiếng nói, dịch thuật, lái xe, học và ra quyết định. Tính nhanh hay hẹn giờ chưa phải là trí tuệ; robot hình người chỉ là một dạng thiết bị có thể dùng AI.
+
+Câu 3. Thuật ngữ trí tuệ nhân tạo được chính thức đề cập một cách khoa học tại
+A. Hội nghị Liên hợp quốc ở Geneva năm 1980.
+B. Hội chợ triển lãm thế giới ở Paris năm 1900.
+C. Hội nghị thượng đỉnh công nghệ ở Tokyo năm 2000.
+*D. Hội thảo Dartmouth (Mỹ) năm 1956.
+Lời giải: Thuật ngữ AI do John McCarthy đề xuất và được chính thức đề cập tại Hội thảo Dartmouth năm 1956.
+
+Câu 4. Đặc trưng nào sau đây không phải là một trong những đặc trưng chính của AI?
+A. Khả năng học.
+B. Khả năng suy luận.
+C. Khả năng hiểu ngôn ngữ.
+*D. Khả năng tự cung cấp năng lượng cho chính nó.
+Lời giải: Các đặc trưng chính của AI: khả năng học, suy luận, nhận thức, hiểu ngôn ngữ, giải quyết vấn đề. Tự cung cấp năng lượng không phải là đặc trưng trí tuệ.
+
+Câu 5. Trường hợp nào sau đây không được coi là ứng dụng AI?
+A. Phần mềm Google Dịch dịch một đoạn văn bản.
+B. Máy tìm kiếm hiểu câu hỏi và xếp các trang phù hợp nhất lên đầu.
+*C. Ấm đun nước tự ngắt điện khi nước sôi.
+D. Trợ lí ảo trả lời câu hỏi bằng giọng nói.
+Lời giải: Ấm đun nước chỉ tự ngắt theo một quy tắc cố định (nước sôi thì rơ-le ngắt), không học, không suy luận: đó là tự động hoá. Các trường hợp còn lại thể hiện năng lực hiểu ngôn ngữ, suy luận, học.
+
+Câu 6. Điểm khác nhau cơ bản giữa AI và tự động hoá là
+*A. AI thể hiện các đặc trưng trí tuệ như con người, còn tự động hoá chỉ làm theo quy tắc định sẵn.
+B. AI không thể thực hiện các thao tác lặp đi lặp lại.
+C. AI không thể đạt hiệu suất cao như máy tự động.
+D. AI không bao giờ được dùng trong các dây chuyền sản xuất.
+Lời giải: AI thể hiện các đặc trưng trí tuệ (học, suy luận, nhận thức...). AI vẫn có thể làm việc lặp lại, đạt hiệu suất cao và được dùng trong dây chuyền lắp ráp.
+
+Câu 7. AI hẹp (AI yếu) là loại AI
+A. làm được mọi công việc trí tuệ như con người.
+*B. được thiết kế để thực hiện tốt một nhiệm vụ cụ thể.
+C. chỉ chạy được trên các máy tính có cấu hình thấp.
+D. có ý thức và cảm xúc giống con người.
+Lời giải: AI hẹp chuyên một nhiệm vụ cụ thể như chơi cờ, nhận dạng khuôn mặt, dịch văn bản. Làm được nhiều việc như người là AI tổng quát.
+
+Câu 8. Phát biểu nào sau đây đúng về AI tổng quát (AI mạnh) hiện nay?
+A. Đã được cài sẵn trên hầu hết các điện thoại thông minh.
+B. Chỉ được dùng trong lĩnh vực quân sự.
+*C. Là mục tiêu lâu dài, hiện nay chưa đạt được.
+D. Đã thay thế con người trong mọi ngành nghề.
+Lời giải: AI tổng quát có khả năng tự học, tự thích nghi và làm nhiều việc như con người; đây là mục tiêu lâu dài, hiện nay chưa đạt được. Các ứng dụng hiện có đều là AI hẹp.
+
+Câu 9. Hệ chuyên gia MYCIN được sử dụng trong lĩnh vực nào?
+A. Giao thông vận tải.
+B. Tài chính, ngân hàng.
+*C. Y học.
+D. Giáo dục.
+Lời giải: MYCIN là hệ chuyên gia trong y học, mô phỏng việc ra quyết định của bác sĩ chuyên khoa.
+
+Câu 10. Hệ chuyên gia MYCIN có chức năng chính là
+A. trực tiếp phẫu thuật cho bệnh nhân.
+B. chụp và in phim X-quang cho bệnh nhân.
+C. quản lí hồ sơ, lịch khám của bệnh viện.
+*D. xác định loại vi khuẩn có thể gây nhiễm trùng máu và đề xuất thuốc kháng sinh, liều lượng phù hợp.
+Lời giải: MYCIN dựa trên tri thức do chuyên gia cung cấp để suy luận ra vi khuẩn có thể gây nhiễm trùng máu và đề xuất kháng sinh, liều dùng.
+
+Câu 11. Robot ASIMO do hãng nào phát triển?
+A. Apple (Mỹ).
+*B. Honda (Nhật Bản).
+C. Google (Mỹ).
+D. Microsoft (Mỹ).
+Lời giải: ASIMO là robot hình người do hãng Honda của Nhật Bản phát triển.
+
+Câu 12. Trợ lí ảo Alexa là sản phẩm của công ti nào?
+A. Microsoft.
+B. Apple.
+*C. Amazon.
+D. Samsung.
+Lời giải: Alexa của Amazon; Siri của Apple; Cortana của Microsoft.
+
+Câu 13. Xe tự lái nhận biết được làn đường, biển báo và người đi bộ nhờ camera, cảm biến. Đây chủ yếu là biểu hiện của khả năng nào của AI?
+*A. Khả năng nhận thức.
+B. Khả năng hiểu ngôn ngữ.
+C. Khả năng tự sửa chữa phần cứng.
+D. Khả năng lưu trữ dữ liệu.
+Lời giải: Khả năng nhận thức là cảm nhận, hiểu được môi trường xung quanh qua cảm biến, camera. Đây là ví dụ SGK dùng cho đặc trưng nhận thức.
+
+Câu 14. YouTube ngày càng gợi ý đúng các video em thích sau khi em xem nhiều video. Điều này thể hiện chủ yếu đặc trưng nào của AI?
+*A. Khả năng học.
+B. Khả năng nhận thức qua camera.
+C. Khả năng giải quyết vấn đề hình học.
+D. Khả năng tự động bật, tắt.
+Lời giải: Hệ thống điều chỉnh, cải thiện việc gợi ý dựa trên dữ liệu mới (lịch sử xem của em): đó là khả năng học.
+
+Câu 15. Google Dịch dịch một câu tiếng Anh sang tiếng Việt. Ứng dụng này thể hiện rõ nhất đặc trưng nào của AI?
+A. Khả năng tự cung cấp năng lượng.
+B. Khả năng nhận thức qua cảm biến nhiệt.
+C. Khả năng di chuyển.
+*D. Khả năng hiểu ngôn ngữ.
+Lời giải: Dịch máy phải hiểu ngôn ngữ tự nhiên của câu nguồn rồi diễn đạt lại bằng ngôn ngữ khác.
+
+Câu 16. Một hệ thống y tế nhận các triệu chứng của bệnh nhân rồi dựa vào tri thức y học để kết luận bệnh có thể mắc. Hệ thống thể hiện chủ yếu khả năng nào?
+A. Khả năng hiểu ngôn ngữ cử chỉ.
+*B. Khả năng suy luận.
+C. Khả năng nhận thức qua camera.
+D. Khả năng di chuyển tự động.
+Lời giải: Suy luận là vận dụng logic và tri thức đã có để rút ra kết luận, đưa ra quyết định.
+
+Câu 17. Ứng dụng bản đồ tìm ra đường đi ngắn nhất giữa hai địa điểm trong thành phố có nhiều đường giao nhau. Ứng dụng thể hiện rõ đặc trưng nào?
+A. Khả năng tự động hoá cơ khí.
+B. Khả năng hiểu ngôn ngữ.
+C. Khả năng nhận dạng chữ viết tay.
+*D. Khả năng giải quyết vấn đề.
+Lời giải: Tìm đường đi tốt nhất trong mạng lưới đường phức tạp là giải quyết một bài toán (vấn đề) phức tạp.
+
+Câu 18. Ứng dụng nhận dạng chữ viết tay dùng để
+*A. chuyển chữ viết tay thành văn bản trên máy tính để lưu trữ, tìm kiếm, chỉnh sửa.
+B. chấm điểm chữ viết đẹp cho học sinh tiểu học.
+C. in chữ viết tay ra giấy với nhiều màu.
+D. tạo phông chữ mới cho phần mềm soạn thảo.
+Lời giải: Nhận dạng chữ viết tay chuyển chữ viết trên giấy hay màn hình cảm ứng thành kí tự văn bản trên máy tính.
+
+Câu 19. Ví dụ nào sau đây là AI hẹp?
+A. Một máy tính hiểu và làm được mọi việc trí tuệ của con người.
+B. Một robot tự học được mọi nghề như con người.
+C. Một hệ thống có ý thức, tự đặt ra mục tiêu cho bản thân.
+*D. Phần mềm nhận dạng khuôn mặt để mở khoá điện thoại.
+Lời giải: Nhận dạng khuôn mặt chỉ làm tốt một nhiệm vụ cụ thể nên là AI hẹp. Các phương án còn lại mô tả AI tổng quát, hiện chưa có.
+
+Câu 20. Bạn An nói: "Đèn cầu thang tự sáng khi có người đi qua là một ứng dụng AI". Nhận xét nào sau đây đúng?
+A. Đúng, vì đèn hoạt động bằng điện.
+B. Đúng, vì đèn có gắn cảm biến.
+*C. Chưa đúng, vì đèn chỉ làm theo một quy tắc cố định (cảm biến thấy người thì bật): đó là tự động hoá.
+D. Đúng, vì không cần người bấm công tắc.
+Lời giải: Có cảm biến hay hoạt động không cần người chưa đủ để gọi là AI. Đèn không học, không suy luận, chỉ làm một việc theo quy tắc định sẵn, giống ví dụ cửa tự động trong SGK.
+
+Câu 21. Bộ lọc thư rác của hộp thư điện tử lọc ngày càng chính xác hơn sau khi người dùng đánh dấu nhiều thư là thư rác. Đặc trưng nào của AI được thể hiện?
+A. Khả năng di chuyển.
+B. Khả năng nhận thức qua micro.
+*C. Khả năng học.
+D. Khả năng tự sửa lỗi chính tả.
+Lời giải: Hệ thống tự cải thiện cách phân loại dựa trên dữ liệu mới (các thư được đánh dấu): đó là khả năng học.
+
+Câu 22. Em nói với trợ lí ảo: "Nếu sáng mai trời mưa thì nhắc tôi mang áo mưa". Để làm đúng yêu cầu, trợ lí ảo cần thể hiện những năng lực trí tuệ nào?
+A. Chỉ cần khả năng nhận thức qua camera.
+*B. Hiểu ngôn ngữ (hiểu câu nói) và suy luận (xem dự báo thời tiết để quyết định có nhắc hay không).
+C. Chỉ cần đặt một báo thức cố định, không cần năng lực trí tuệ nào.
+D. Chỉ cần khả năng di chuyển.
+Lời giải: Trợ lí ảo phải hiểu câu nói có điều kiện, rồi dựa vào thông tin thời tiết để suy ra có cần nhắc hay không. Một hệ thống AI thường kết hợp nhiều đặc trưng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. SGK đưa ra bốn trường hợp: ấm đun nước tự ngắt điện khi nước sôi; tìm kiếm thông tin trên Internet; cửa tự động mở khi có người tới; guồng nước tự quay để đưa nước lên ruộng.
+a) Ấm đun nước tự ngắt điện khi nước sôi không được coi là ứng dụng AI. (Đ)
+b) Tìm kiếm thông tin trên Internet là một ứng dụng của AI. (Đ)
+c) Cửa tự động là ứng dụng AI vì nó có gắn cảm biến. (S)
+d) Guồng nước là ứng dụng AI vì nó tự quay mà không cần con người. (S)
+Lời giải: a) Ấm chỉ ngắt theo quy tắc cố định: tự động hoá. b) Máy tìm kiếm hiểu câu truy vấn, suy luận để xếp hạng kết quả, học từ thói quen người dùng. c) Cảm biến chỉ giúp cửa làm đúng một việc định sẵn, không học, không suy luận. d) Guồng nước quay nhờ sức nước, hoàn toàn không có năng lực trí tuệ.
+
+Câu 2. Khi tìm hiểu các đặc trưng chính của AI, một nhóm học sinh đưa ra các nhận định sau.
+a) Khả năng học giúp hệ thống AI tự cải thiện cách làm dựa trên dữ liệu mới. (Đ)
+b) Xe tự lái nhận biết người đi bộ qua camera là biểu hiện của khả năng nhận thức. (Đ)
+c) Khả năng hiểu ngôn ngữ của AI chỉ là hiểu các ngôn ngữ lập trình như Python. (S)
+d) Mỗi hệ thống AI chỉ có thể có duy nhất một đặc trưng trí tuệ. (S)
+Lời giải: a), b) Đúng theo SGK. c) Hiểu ngôn ngữ là hiểu và dùng được ngôn ngữ tự nhiên của con người (nói, viết). d) Một hệ thống AI thường kết hợp nhiều đặc trưng, ví dụ trợ lí ảo vừa hiểu ngôn ngữ, vừa học, vừa suy luận.
+
+Câu 3. Một phần mềm chơi cờ vua đã thắng nhiều kiện tướng thế giới.
+a) Phần mềm này là một ví dụ về AI hẹp. (Đ)
+b) AI hẹp còn được gọi là AI yếu. (Đ)
+c) Vì là AI chơi cờ giỏi nên phần mềm này cũng tự dịch được văn bản sang nhiều ngôn ngữ. (S)
+d) Hiện nay đã có nhiều hệ thống AI tổng quát được dùng phổ biến như phần mềm này. (S)
+Lời giải: a), b) Phần mềm chỉ làm tốt một nhiệm vụ cụ thể (chơi cờ) nên là AI hẹp, hay AI yếu. c) AI hẹp chỉ giỏi việc nó được thiết kế. d) AI tổng quát hiện nay chưa đạt được.
+
+Câu 4. Về một số ứng dụng AI tiêu biểu được giới thiệu trong SGK.
+a) MYCIN là một hệ chuyên gia, mô phỏng cách ra quyết định của chuyên gia y tế. (Đ)
+b) Trợ lí ảo Siri là sản phẩm của Apple. (Đ)
+c) ASIMO là một trợ lí ảo chạy trên điện thoại thông minh. (S)
+d) Google Dịch chỉ dịch được văn bản gõ từ bàn phím, không dịch được giọng nói. (S)
+Lời giải: a), b) Đúng. c) ASIMO là robot hình người của Honda, có thể đi lại, nhận dạng khuôn mặt, giọng nói. d) Google Dịch dịch được cả văn bản, giọng nói và chữ trong ảnh.

@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Google Sites, nội dung phần thân trang được tạo chủ yếu bằng các lệnh của bảng chọn nào?
+*A. Chèn
+B. Trang
+C. Giao diện
+D. Cài đặt
+Lời giải: Bảng chọn Chèn chứa các lệnh chèn văn bản, hình ảnh, bố cục, tư liệu từ ứng dụng Google vào phần thân trang. Bảng chọn Trang quản lí các trang; Giao diện chọn mẫu giao diện.
+
+Câu 2. Nhóm lệnh chèn đối tượng cơ bản của bảng chọn Chèn gồm
+A. Nút, Mục lục, Đường phân cách, Phần giữ chỗ.
+B. YouTube, Lịch, Bản đồ, Biểu đồ.
+*C. Hộp văn bản, Hình ảnh, Nhúng, Drive.
+D. Trang, Giao diện, Xem trước, Xuất bản.
+Lời giải: Nhóm 1 gồm Hộp văn bản, Hình ảnh, Nhúng, Drive. YouTube, Lịch, Bản đồ, Biểu đồ thuộc nhóm tư liệu từ ứng dụng Google; Nút, Mục lục, Đường phân cách, Phần giữ chỗ là các thành phần nội dung.
+
+Câu 3. Lệnh Hình ảnh trong bảng chọn Chèn cho phép
+A. vẽ hình bằng chuột trên trang.
+*B. tải ảnh lên từ máy tính hoặc chọn ảnh từ Drive, từ tìm kiếm.
+C. chụp màn hình trang web.
+D. đổi ảnh đại diện của tài khoản Google.
+Lời giải: Lệnh Hình ảnh có các lựa chọn tải lên từ máy hoặc chọn ảnh (từ Drive, từ tìm kiếm, theo URL) để chèn vào trang.
+
+Câu 4. Trong Google Sites, mỗi khối nội dung trải hết chiều ngang trang được gọi là
+A. một trang con.
+*B. một phần (section).
+C. một chân trang.
+D. một trang tính.
+Lời giải: Phần thân trang gồm nhiều phần (section), mỗi phần là một khối có thể chứa nhiều đối tượng.
+
+Câu 5. Thành phần Đường phân cách trong bảng chọn Chèn dùng để
+A. ngắt liên kết giữa hai trang.
+B. chia trang web thành hai trang con.
+C. tách chân trang khỏi đầu trang.
+*D. tạo đường kẻ ngăn cách giữa các khối nội dung.
+Lời giải: Đường phân cách là một đường kẻ ngang giúp ngăn cách, phân biệt các khối nội dung cho dễ nhìn.
+
+Câu 6. Thành phần Nút trong bảng chọn Chèn dùng để
+A. tạo chân trang có màu nổi bật.
+B. đóng trang web đang thiết kế.
+*C. tạo một nút bấm có tên, khi nháy vào sẽ mở một đường liên kết.
+D. chèn một biểu đồ từ trang tính.
+Lời giải: Nút là một nút bấm có nhãn và đường liên kết; người xem nháy nút để mở trang hoặc địa chỉ đã gắn.
+
+Câu 7. Lệnh Trang tính trong bảng chọn Chèn dùng để
+*A. chèn một bảng tính Google Sheets vào trang.
+B. chèn một tệp trình chiếu.
+C. thêm một trang mới vào trang web.
+D. tạo bảng chọn trên thanh điều hướng.
+Lời giải: Trang tính là tên tiếng Việt của Google Sheets; lệnh này chèn bảng tính đã lưu trong Drive vào trang.
+
+Câu 8. Thông tin nào sau đây KHÔNG nên đặt ở chân trang?
+A. Tuyên bố bản quyền.
+*B. Ảnh nền lớn kèm tiêu đề chính của trang web.
+C. Liên kết tới trang mạng xã hội.
+D. Thông tin liên hệ.
+Lời giải: Ảnh nền và tiêu đề chính thuộc phần đầu trang. Chân trang chứa bản quyền, liên hệ, liên kết mạng xã hội, thông tin bảo mật.
+
+Câu 9. Khi đưa con trỏ chuột vào vùng dưới phần cuối cùng của trang, nút nào xuất hiện?
+A. Xuất bản
+B. Thêm trang con
+*C. Thêm chân trang
+D. Nhân bản trang
+Lời giải: Nút Thêm chân trang xuất hiện ở cuối trang; nháy vào để tạo chân trang.
+
+Câu 10. Muốn di chuyển một hộp văn bản sang vị trí khác trong khối, em làm thế nào?
+A. Xoá hộp văn bản rồi gõ lại ở vị trí khác.
+*B. Kéo thả hộp văn bản tới vị trí mới.
+C. Đổi mẫu giao diện.
+D. Chọn bảng chọn Trang rồi chọn Di chuyển.
+Lời giải: Google Sites hỗ trợ kéo thả: giữ chuột vào đối tượng và kéo tới vị trí mới, các đường lưới giúp căn thẳng.
+
+Câu 11. Biểu tượng Nền phần (bảng màu) ở mép trái một khối cho phép
+*A. chọn kiểu nền cho khối: Bình thường, Nhấn mạnh 1, Nhấn mạnh 2 hoặc Hình ảnh.
+B. xoá toàn bộ nội dung khối.
+C. đổi ảnh logo của trang web.
+D. đổi màu chữ của tiêu đề trang web.
+Lời giải: Nền phần dùng để đổi nền của riêng khối đang chọn, giúp làm nổi bật hoặc phân biệt các khối.
+
+Câu 12. Trình tự hợp lí khi xây dựng phần thân trang chủ là
+A. xuất bản trang web, rồi mới thiết lập các khối.
+B. tạo chân trang, rồi xoá phần đầu trang.
+*C. thiết lập cấu trúc các khối, rồi đưa nội dung vào từng khối và chỉnh sửa.
+D. chọn mẫu giao diện, rồi xoá các khối.
+Lời giải: Trước hết thiết lập cấu trúc phần thân (các khối bằng hộp văn bản, bố cục), sau đó thêm văn bản, hình ảnh, tư liệu vào từng khối và chỉnh sửa.
+
+Câu 13. Thành phần Băng chuyền hình ảnh phù hợp nhất với yêu cầu nào?
+A. Hiển thị một đoạn văn dài.
+B. Ghi thông tin bản quyền.
+C. Chèn bản đồ chỉ đường.
+*D. Trình chiếu lần lượt nhiều ảnh cảnh đẹp trong cùng một khung.
+Lời giải: Băng chuyền hình ảnh đặt nhiều ảnh trong một khung, tự chuyển hoặc chuyển bằng nút, tiết kiệm diện tích trang.
+
+Câu 14. Nhóm của Nam muốn giới thiệu một bài hát bằng video có sẵn trên YouTube. Thao tác phù hợp là
+A. Chèn → Hình ảnh, chọn ảnh bìa video.
+B. Chèn → Trang tính.
+C. Chèn → Hộp văn bản, gõ tên video.
+*D. Chèn → YouTube, tìm hoặc dán đường liên kết video rồi chèn.
+Lời giải: Lệnh YouTube chèn trực tiếp trình phát video vào trang; người xem bấm phát ngay trên trang.
+
+Câu 15. Bạn Lan chèn một bản đồ vào khối nhưng bản đồ quá nhỏ, khó nhìn. Lan nên
+*A. chọn bản đồ rồi kéo các nút ở góc khung để phóng to.
+B. chuyển bản đồ xuống chân trang.
+C. đổi mẫu giao diện của trang.
+D. xoá bản đồ và chèn ảnh chụp bản đồ.
+Lời giải: Bản đồ là một đối tượng như ảnh, có thể thay đổi kích thước bằng cách kéo các nút điều khiển ở khung viền.
+
+Câu 16. Bạn Khoa muốn sao chép một hình ảnh trong khối Hội An sang khối Bản Đôn. Cách làm đúng là
+A. thêm chân trang rồi dán ảnh vào chân trang.
+B. chọn ảnh rồi nhấn Delete.
+C. chọn bảng chọn Trang rồi nhân bản trang.
+*D. chọn ảnh, nhấn Ctrl+C, chọn vị trí trong khối Bản Đôn rồi nhấn Ctrl+V.
+Lời giải: Có thể sao chép đối tượng bằng Ctrl+C và dán bằng Ctrl+V; Delete là xoá; nhân bản trang tạo cả một trang mới.
+
+Câu 17. Một trang web có 7 trang; chân trang được tạo bằng nút Thêm chân trang. Nhóm sửa số điện thoại liên hệ trong chân trang ở trang chủ. Số trang hiển thị số điện thoại mới (nếu không trang nào ẩn chân trang) là
+A. 1
+B. 6
+*C. 7
+D. 0
+Lời giải: Chân trang dùng chung cho mọi trang, nên sửa ở trang chủ thì cả 7 trang đều hiển thị nội dung mới.
+
+Câu 18. Bạn Hùng chèn ảnh dung lượng 40 MB vào trang chủ, trang tải rất chậm trên điện thoại. Cách khắc phục hợp lí là
+A. chèn thêm nhiều ảnh lớn khác.
+B. chuyển ảnh xuống chân trang.
+*C. thu nhỏ kích thước, dung lượng ảnh trước khi tải lên.
+D. xoá phần đầu trang.
+Lời giải: Ảnh dung lượng lớn làm trang tải chậm; nên giảm kích thước, nén ảnh trước khi tải lên.
+
+Câu 19. Phát biểu nào đúng về các bố cục dựng sẵn trong bảng chọn Chèn?
+*A. Có thể kéo thả ô bố cục vào vị trí mong muốn trên trang.
+B. Chỉ chứa được văn bản, không chứa được ảnh.
+C. Chỉ dùng được một lần trên mỗi trang.
+D. Tự động tạo nội dung giới thiệu cho khối.
+Lời giải: Bố cục có thể nháy chọn hoặc kéo thả vào vị trí trên trang, dùng bao nhiêu lần cũng được; ô bố cục là chỗ giữ sẵn để em tự đưa ảnh, chữ vào.
+
+Câu 20. Nhóm của Thảo đã làm xong phần thân và chân trang nhưng người xem vẫn thấy trang web cũ. Nguyên nhân nhiều khả năng nhất là
+A. chân trang chưa có biểu tượng bản quyền.
+*B. nhóm chưa Xuất bản lại trang web sau khi chỉnh sửa.
+C. trang chưa có trang con.
+D. ảnh chưa được ghi nguồn.
+Lời giải: Những thay đổi trong cửa sổ thiết kế chỉ đến với người xem sau khi nháy Xuất bản.
+
+Câu 21. Khi chèn một bài viết lấy từ trang báo điện tử vào trang web của nhóm, việc làm đúng là
+*A. tóm tắt bằng lời của nhóm, ghi rõ nguồn và tác giả.
+B. chép nguyên văn và ghi là của nhóm.
+C. chép nguyên văn, xoá tên tác giả.
+D. chụp ảnh bài báo rồi chèn mà không ghi nguồn.
+Lời giải: Tôn trọng bản quyền: viết lại bằng lời của mình, trích dẫn có ghi nguồn, không nhận là sản phẩm của mình.
+
+Câu 22. Nhóm muốn có một khu vực giới thiệu sáu vùng miền mà người xem nháy vào tên vùng để mở ra đoạn mô tả, nháy lần nữa để thu lại, giúp trang gọn. Thành phần phù hợp là
+A. Đường phân cách
+*B. Nhóm có thể thu gọn
+C. Phần giữ chỗ
+D. Lịch
+Lời giải: Nhóm có thể thu gọn hiển thị tiêu đề, nháy vào để mở hoặc thu lại phần văn bản bên dưới.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Phúc muốn phần thân trang chủ có: một video giới thiệu Việt Nam lấy từ YouTube, một bản đồ Việt Nam, một bảng tính thống kê số lượt khách du lịch lưu trên Google Drive.
+a) Phúc dùng lệnh YouTube để chèn video. (Đ)
+b) Phúc dùng lệnh Bản đồ để chèn bản đồ. (Đ)
+c) Bảng tính trên Drive chỉ có thể chèn bằng cách chụp màn hình rồi chèn ảnh. (S)
+d) Sau khi chèn, các đối tượng này không thể di chuyển sang vị trí khác. (S)
+Lời giải: a), b) Đúng lệnh tương ứng. c) Có thể dùng lệnh Trang tính (hoặc Drive) để chèn trực tiếp bảng tính. d) Mọi đối tượng có thể kéo thả để di chuyển, kéo nút để đổi kích thước.
+
+Câu 2. Trang chủ của nhóm có ba khối trong phần thân: khối A (giới thiệu chung), khối B (Mù Cang Chải), khối C (Hội An). Nhóm muốn đổi thứ tự thành A, C, B và làm khối A nổi bật.
+a) Kéo biểu tượng sáu chấm ở mép trái khối C lên trên khối B để đổi thứ tự. (Đ)
+b) Muốn đổi thứ tự khối phải xoá khối B rồi làm lại ở cuối trang. (S)
+c) Có thể dùng Nền phần chọn kiểu Nhấn mạnh hoặc Hình ảnh để khối A nổi bật. (Đ)
+d) Đổi nền khối A sẽ làm thay đổi nền của mọi khối khác. (S)
+Lời giải: a) Kéo biểu tượng kéo của khối để đổi vị trí. b) Không cần xoá, chỉ cần kéo thả. c) Nền phần đổi nền cho khối đang chọn. d) Nền phần chỉ áp dụng cho khối đang chọn.
+
+Câu 3. Nhóm thêm chân trang: "Trang web do nhóm học sinh lớp 12A2 thực hiện – Liên hệ: (email của nhóm) – Ảnh: nhóm tự chụp và nguồn đã ghi – © 2026".
+a) Chân trang có tuyên bố bản quyền và ghi nguồn tư liệu. (Đ)
+b) Chân trang được tạo bằng nút Thêm chân trang ở cuối trang. (Đ)
+c) Chân trang phải gõ lại ở mỗi trang con. (S)
+d) Đặt thông tin liên hệ ở chân trang là trái với cách trình bày thông thường của trang web. (S)
+Lời giải: a) Có "© 2026" và ghi nguồn ảnh. b) Đúng thao tác tạo chân trang. c) Chân trang dùng chung, không phải gõ lại. d) Thông tin liên hệ thường đặt ở chân trang.
+
+Câu 4. Bạn Vy nói về các nhóm lệnh của bảng chọn Chèn trong Google Sites.
+a) Nhúng thuộc nhóm chèn đối tượng cơ bản cùng với Hộp văn bản, Hình ảnh, Drive. (Đ)
+b) Nút, Mục lục, Đường phân cách là các thành phần nội dung dựng sẵn. (Đ)
+c) Lịch, Bản đồ, Biểu mẫu là các lệnh lấy tư liệu từ ứng dụng Google. (Đ)
+d) Bảng chọn Chèn còn có lệnh Thêm trang con để tạo trang mới. (S)
+Lời giải: a), b), c) Đúng theo ba nhóm lệnh của bảng chọn Chèn. d) Tạo trang, trang con là việc của bảng chọn Trang (Bài 26).

@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, vì sao nhu cầu nhân lực công nghệ thông tin (CNTT) không chỉ có ở các công việc thuộc ngành CNTT?
+A. Vì ngành CNTT đã có quá nhiều người làm việc.
+*B. Vì CNTT đã trở thành một phần không thể thiếu của cuộc sống hiện đại, hầu hết các lĩnh vực đều ứng dụng CNTT.
+C. Vì các ngành khác không cần người có chuyên môn.
+D. Vì máy tính ngày càng rẻ nên ai cũng có thể làm CNTT mà không cần học.
+Lời giải: CNTT có mặt trong mọi lĩnh vực của đời sống (y tế, công nghiệp, tài chính, giáo dục,...), vì vậy nhu cầu nhân lực CNTT không chỉ giới hạn ở các công việc thuộc ngành CNTT.
+
+Câu 2. Công việc nào sau đây là công việc của nhân lực CNTT trong ngành y tế?
+A. Khám bệnh và kê đơn thuốc cho bệnh nhân.
+*B. Xây dựng và vận hành hệ thống hồ sơ bệnh án điện tử.
+C. Trực tiếp phẫu thuật cho bệnh nhân.
+D. Pha chế thuốc theo đơn của bác sĩ.
+Lời giải: Hồ sơ bệnh án điện tử là một hệ thống phần mềm và dữ liệu; xây dựng, vận hành nó là việc của nhân lực CNTT. Khám bệnh, phẫu thuật, pha chế thuốc là việc của bác sĩ, dược sĩ.
+
+Câu 3. Trong ngành công nghiệp, nhân lực CNTT có thể tham gia công việc nào?
+A. Bốc xếp hàng hoá trong kho.
+*B. Kết nối máy móc bằng Internet vạn vật (IoT) và phân tích dữ liệu để cải tiến sản xuất.
+C. Vận hành máy tiện bằng tay.
+D. Sơn sửa nhà xưởng.
+Lời giải: SGK nêu nhân lực CNTT trong công nghiệp xây dựng hệ thống số an toàn, ứng dụng Internet vạn vật, phân tích dữ liệu để cải thiện quá trình sản xuất.
+
+Câu 4. Trong ngân hàng, biện pháp nào sau đây do nhân lực CNTT thực hiện để chống gian lận và bảo vệ giao dịch?
+*A. Mã hoá dữ liệu, xác thực hai lớp và giám sát an ninh hệ thống.
+B. Tăng số quầy giao dịch.
+C. Kéo dài giờ làm việc của ngân hàng.
+D. In thêm sổ tiết kiệm bằng giấy.
+Lời giải: Mã hoá, xác thực hai lớp, giám sát an ninh là các biện pháp kĩ thuật của CNTT giúp ngăn chặn gian lận trong giao dịch tài chính.
+
+Câu 5. Thuật ngữ FinTech dùng để chỉ
+A. một loại máy tính dùng riêng cho ngân hàng.
+B. một ngôn ngữ lập trình để viết phần mềm kế toán.
+*C. công nghệ tài chính, tức ứng dụng CNTT để tạo ra các sản phẩm, dịch vụ tài chính.
+D. một loại tiền giấy mới.
+Lời giải: FinTech (Financial Technology) là công nghệ tài chính: các ứng dụng quản lí tài chính cá nhân, đầu tư, ngân hàng số, ví điện tử,...
+
+Câu 6. Trong giáo dục, LMS là viết tắt của hệ thống nào?
+*A. Hệ thống quản lí học tập (Learning Management System).
+B. Hệ thống quản lí thư viện.
+C. Hệ thống quản lí nhân sự.
+D. Hệ thống quản lí mạng.
+Lời giải: LMS (Learning Management System) là hệ thống quản lí học tập, dùng để tổ chức lớp học trực tuyến, giao bài, kiểm tra và đánh giá.
+
+Câu 7. Mục đích chính của một buổi hội thảo hướng nghiệp ở lớp là
+*A. giúp học sinh tìm hiểu thông tin về các ngành nghề, từ đó định hướng chọn nghề phù hợp.
+B. để các nhóm thi đua làm trang chiếu đẹp nhất.
+C. để luyện kĩ năng đánh máy nhanh.
+D. để quảng cáo cho một trường đại học.
+Lời giải: Hội thảo hướng nghiệp giúp học sinh cùng tìm hiểu vai trò, công việc, yêu cầu, nơi đào tạo, cơ hội việc làm của các ngành nghề để định hướng nghề nghiệp.
+
+Câu 8. Thứ tự đúng của các bước tổ chức một buổi hội thảo hướng nghiệp là
+A. Tổ chức hội thảo → Chuẩn bị → Xây dựng bài trình bày → Đánh giá kết quả.
+*B. Chuẩn bị → Xây dựng bài trình bày → Tổ chức hội thảo → Đánh giá kết quả.
+C. Xây dựng bài trình bày → Đánh giá kết quả → Chuẩn bị → Tổ chức hội thảo.
+D. Chuẩn bị → Tổ chức hội thảo → Xây dựng bài trình bày → Đánh giá kết quả.
+Lời giải: Phải chuẩn bị (chủ đề, nhóm, thông tin), rồi xây dựng bài trình bày, sau đó mới tổ chức hội thảo và cuối cùng đánh giá kết quả.
+
+Câu 9. Việc nào sau đây thuộc bước chuẩn bị hội thảo?
+A. Các nhóm lần lượt lên trình bày.
+B. Chấm điểm phiếu đánh giá các nhóm.
+C. Tổng kết những thông tin chính của buổi hội thảo.
+*D. Chọn chủ đề, chia nhóm và phân công nhiệm vụ cho các thành viên.
+Lời giải: Chọn chủ đề, chia nhóm, phân công, tìm thông tin, lập kế hoạch là việc của bước chuẩn bị. Trình bày, tổng kết thuộc bước tổ chức; chấm phiếu thuộc bước đánh giá.
+
+Câu 10. Muốn biết chương trình đào tạo của một ngành học, nguồn thông tin đáng tin cậy nhất là
+A. một bình luận không rõ tên trên mạng xã hội.
+B. lời đồn của bạn bè cùng lớp.
+C. một quảng cáo ngẫu nhiên hiện ra khi lướt web.
+*D. website chính thức của trường đại học, cao đẳng có đào tạo ngành đó.
+Lời giải: Website chính thức của trường đăng chương trình đào tạo, môn học, phương thức tuyển sinh do chính trường công bố nên đáng tin cậy nhất.
+
+Câu 11. Thông tin về yêu cầu kiến thức, kĩ năng của một vị trí việc làm cụ thể thường được tìm thấy trong
+A. lịch thi của trường trung học phổ thông.
+B. thời khoá biểu của lớp.
+*C. thông báo tuyển dụng của các doanh nghiệp.
+D. sách giáo khoa Ngữ văn.
+Lời giải: Thông báo tuyển dụng nêu rõ mô tả công việc và các yêu cầu đối với người dự tuyển.
+
+Câu 12. Khi chọn lọc thông tin hướng nghiệp tìm được trên Internet, cách làm nào đúng?
+A. Lấy tất cả thông tin tìm được, càng nhiều càng tốt.
+B. Chỉ dùng kết quả đầu tiên của máy tìm kiếm.
+*C. Đối chiếu nhiều nguồn, ưu tiên nguồn chính thức và ghi lại nguồn của từng thông tin.
+D. Tự sửa số liệu cho đẹp hơn trước khi trình bày.
+Lời giải: Thông tin cần được kiểm chứng qua nhiều nguồn, ưu tiên nguồn chính thức và ghi nguồn để người nghe có thể kiểm tra.
+
+Câu 13. Một trang chiếu trình bày tốt trong buổi hội thảo cần
+A. chứa thật nhiều chữ để người nghe đọc.
+B. dùng nhiều màu chữ và nhiều hiệu ứng nhất có thể.
+*C. trình bày một ý chính, ít chữ, chữ đủ lớn và có hình minh hoạ phù hợp.
+D. không có hình ảnh để khỏi rối mắt.
+Lời giải: Mỗi trang chiếu nên tập trung một ý, ít chữ, chữ đủ lớn, có hình ảnh hoặc sơ đồ minh hoạ để người nghe dễ theo dõi.
+
+Câu 14. Khi dùng hình ảnh lấy trên Internet cho bài trình bày, em nên
+A. dùng bất kì hình nào vì hình trên mạng là miễn phí.
+B. xoá dấu bản quyền trên hình rồi dùng.
+C. chụp màn hình rồi ghi tên mình là tác giả.
+*D. chọn hình được phép sử dụng và ghi rõ nguồn.
+Lời giải: Hình ảnh trên mạng có thể có bản quyền; cần chọn hình được phép dùng và ghi nguồn để tôn trọng tác giả.
+
+Câu 15. Trong buổi hội thảo, thư kí có nhiệm vụ
+A. trình bày thay cho tất cả các nhóm.
+B. chấm điểm thay cho giáo viên.
+*C. ghi lại các câu hỏi, câu trả lời và ý kiến thảo luận.
+D. điều khiển máy chiếu cho cả buổi.
+Lời giải: Thư kí ghi chép diễn biến, câu hỏi và câu trả lời, giúp tổng kết và rút kinh nghiệm sau hội thảo.
+
+Câu 16. Tiêu chí nào sau đây thuộc phần đánh giá nội dung bài trình bày?
+A. Chọn phông chữ đẹp cho trang chiếu.
+B. Người trình bày nói to, rõ.
+*C. Thông tin chính xác, đủ các ý chính và có nguồn.
+D. Nhóm trình bày đúng thời gian.
+Lời giải: Nội dung được đánh giá qua tính chính xác, đầy đủ, đúng chủ đề và có nguồn. Phông chữ thuộc hình thức; nói rõ, đúng giờ thuộc kĩ năng trình bày.
+
+Câu 17. Ngoài hội thảo hướng nghiệp, học sinh có thể tìm hiểu về các ngành nghề có sử dụng nhân lực CNTT qua hoạt động nào?
+*A. Tham gia ngày hội tư vấn tuyển sinh, hội chợ việc làm, triển lãm nghề nghiệp.
+B. Chơi trò chơi điện tử nhiều giờ mỗi ngày.
+C. Đọc các tin đồn trên diễn đàn.
+D. Chỉ hỏi ý kiến một người bạn.
+Lời giải: Ngày hội tư vấn tuyển sinh, hội chợ việc làm, triển lãm nghề nghiệp giúp gặp trực tiếp người tư vấn và người đang làm nghề.
+
+Câu 18. Bạn Lan tìm hiểu nghề phân tích dữ liệu trong ngân hàng. Nội dung nào phù hợp nhất để đưa vào trang chiếu “Yêu cầu đối với người làm nghề”?
+A. Danh sách các chi nhánh ngân hàng trong tỉnh.
+B. Lịch sử ra đời của đồng tiền.
+C. Lãi suất tiết kiệm của các ngân hàng.
+*D. Thành thạo bảng tính, biết SQL hoặc Python, có tư duy logic và đọc được tài liệu tiếng Anh.
+Lời giải: Trang “Yêu cầu” trình bày kiến thức, kĩ năng, phẩm chất cần có. Người phân tích dữ liệu cần xử lí dữ liệu (bảng tính, SQL, Python), tư duy logic và ngoại ngữ.
+
+Câu 19. Nhóm của Huy tìm thấy trên một diễn đàn con số về mức lương của một nghề nhưng không rõ nguồn và thời điểm. Nhóm nên làm gì?
+*A. Đối chiếu với nguồn chính thức; nếu dùng thì ghi rõ nguồn và thời điểm, nếu không kiểm chứng được thì không dùng.
+B. Đưa ngay con số đó vào bài trình bày cho hấp dẫn.
+C. Tăng con số đó lên để thu hút người nghe.
+D. Ghi là số liệu do nhóm tự khảo sát.
+Lời giải: Số liệu không rõ nguồn dễ sai hoặc đã cũ. Cần kiểm chứng và ghi nguồn; không được bịa hay sửa số liệu.
+
+Câu 20. Mỗi nhóm có 5 phút trình bày nhưng nhóm của Mai chuẩn bị 25 trang chiếu dày đặc chữ. Nhóm nên điều chỉnh thế nào?
+A. Đọc thật nhanh để kịp hết 25 trang chiếu.
+B. Giữ nguyên và xin thêm 20 phút.
+C. Thu nhỏ chữ để mỗi trang chứa được nhiều hơn.
+*D. Chọn lọc ý chính, rút gọn còn khoảng 6–8 trang chiếu, mỗi trang một ý.
+Lời giải: Bài trình bày cần vừa thời lượng. Chọn lọc ý chính, giảm số trang chiếu và số chữ giúp người nghe dễ theo dõi.
+
+Câu 21. Người dẫn chương trình (điều phối) trong buổi hội thảo có nhiệm vụ
+A. làm trang chiếu cho tất cả các nhóm.
+*B. khai mạc, giới thiệu các nhóm, giữ thời gian, điều khiển phần hỏi – đáp và tổng kết.
+C. chỉ ngồi nghe và không phát biểu.
+D. trả lời mọi câu hỏi thay cho các nhóm.
+Lời giải: Người dẫn chương trình điều phối buổi hội thảo: mở đầu, chuyển phần, giữ thời gian, điều khiển thảo luận và tổng kết.
+
+Câu 22. Khi đăng video hướng nghiệp có phỏng vấn một anh kĩ sư CNTT lên mạng xã hội, việc nào em cần làm?
+A. Đăng kèm số điện thoại và địa chỉ nhà của anh kĩ sư.
+B. Dùng bản nhạc đang thịnh hành mà không cần xem quyền sử dụng.
+C. Cắt ghép lời nói của anh kĩ sư để video hấp dẫn hơn.
+*D. Xin phép anh kĩ sư trước khi đăng và không để lộ thông tin cá nhân.
+Lời giải: Cần tôn trọng quyền của người được phỏng vấn: xin phép, không công khai thông tin cá nhân, không cắt ghép làm sai lệch lời nói; nhạc nền cũng phải được phép sử dụng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Lớp 12A tổ chức hội thảo hướng nghiệp với chủ đề “Nhân lực CNTT trong các ngành nghề – vai trò và công việc”.
+a) Quy trình tổ chức gồm: chuẩn bị hội thảo, xây dựng bài trình bày, tổ chức hội thảo và đánh giá kết quả. (Đ)
+b) Bài trình bày càng chứa nhiều thông tin thì người nghe càng dễ hiểu. (S)
+c) Lớp có thể mời cựu học sinh hoặc người đang làm nghề tới chia sẻ. (Đ)
+d) Việc đánh giá chỉ do giáo viên thực hiện, học sinh không tham gia. (S)
+Lời giải: a) Đó là bốn bước tổ chức hội thảo. b) Quá nhiều thông tin làm người nghe khó theo dõi; cần chọn lọc ý chính. c) Khách mời có kinh nghiệm thực tế giúp buổi hội thảo phong phú hơn. d) Cả lớp cùng đánh giá theo phiếu và rút kinh nghiệm.
+
+Câu 2. Các nhận định về nhân lực CNTT trong một số lĩnh vực:
+a) Trong ngân hàng, nhân lực CNTT phân tích dữ liệu để quản lí rủi ro và phát hiện gian lận. (Đ)
+b) Ngành nông nghiệp hoàn toàn không cần nhân lực CNTT. (S)
+c) Trong giáo dục, nhân lực CNTT xây dựng và vận hành các hệ thống quản lí học tập (LMS). (Đ)
+d) Trong y tế, hồ sơ bệnh án điện tử là một ứng dụng của CNTT. (Đ)
+Lời giải: a) Phân tích dữ liệu lớn giúp dự báo, quản lí rủi ro, phát hiện giao dịch bất thường. b) Nông nghiệp dùng cảm biến, tưới tiêu tự động, truy xuất nguồn gốc nên vẫn cần nhân lực CNTT. c) LMS là ứng dụng CNTT trong giáo dục. d) Hồ sơ bệnh án điện tử được SGK nêu là ví dụ về CNTT trong y tế.
+
+Câu 3. Bạn Nam tìm thông tin hướng nghiệp về ngành An toàn thông tin.
+a) Website chính thức của các trường đại học cho biết chương trình đào tạo của ngành. (Đ)
+b) Thông tin đăng trên mạng xã hội luôn chính xác, không cần kiểm tra lại. (S)
+c) Thông báo tuyển dụng của doanh nghiệp cho biết các yêu cầu kĩ năng đối với vị trí việc làm. (Đ)
+d) Khi đưa điểm chuẩn tuyển sinh vào bài trình bày thì không cần ghi năm của số liệu. (S)
+Lời giải: a) Trường công bố chương trình đào tạo trên website chính thức. b) Thông tin trên mạng xã hội chỉ để tham khảo, cần đối chiếu nguồn chính thức. c) Tin tuyển dụng có mô tả công việc và yêu cầu. d) Điểm chuẩn thay đổi theo năm nên phải ghi năm và nguồn.
+
+Câu 4. Trong buổi hội thảo hướng nghiệp của lớp:
+a) Người dẫn chương trình giữ thời gian và điều phối phần hỏi – đáp. (Đ)
+b) Tất cả các nhóm nên tìm hiểu cùng một ngành để buổi hội thảo đơn giản hơn. (S)
+c) Phiếu đánh giá nên có cả tiêu chí về làm việc nhóm. (Đ)
+d) Sau khi trình bày xong thì không cần rút kinh nghiệm. (S)
+Lời giải: a) Đó là nhiệm vụ của người dẫn chương trình. b) Mỗi nhóm nên tìm hiểu một ngành khác nhau để cả lớp biết được nhiều ngành nghề. c) Làm việc nhóm là một tiêu chí đánh giá (phân công hợp lí, mọi thành viên tham gia). d) Rút kinh nghiệm thuộc bước đánh giá kết quả, giúp lần sau làm tốt hơn.

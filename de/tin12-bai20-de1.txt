@@ -1,0 +1,171 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Vai trò chính của nhóm nghề quản trị trong ngành Công nghệ thông tin đối với một tổ chức là
+*A. giữ cho hệ thống thông tin (mạng, máy chủ, dữ liệu, dịch vụ) hoạt động ổn định, an toàn và hiệu quả.
+B. bán thiết bị máy tính cho khách hàng.
+C. thiết kế quảng cáo cho sản phẩm của tổ chức.
+D. soạn thảo văn bản hành chính cho lãnh đạo.
+Lời giải: Người làm nghề quản trị vận hành, bảo vệ hệ thống thông tin, phòng ngừa và xử lí sự cố.
+
+Câu 2. WannaCry (năm 2017) là
+A. một phần mềm soạn thảo văn bản.
+*B. một phần mềm tống tiền (ransomware) mã hoá dữ liệu trên máy và đòi tiền chuộc để giải mã.
+C. một hệ điều hành mới.
+D. một thiết bị mạng không dây.
+Lời giải: WannaCry là mã độc tống tiền lây lan toàn cầu, làm hàng trăm nghìn máy tính bị mã hoá dữ liệu.
+
+Câu 3. WannaCry lây nhiễm được vào rất nhiều máy tính chủ yếu vì các máy đó
+A. không có bàn phím.
+B. dùng màn hình cỡ nhỏ.
+*C. chưa cập nhật bản vá cho lỗ hổng của hệ điều hành Windows mà mã độc khai thác.
+D. không kết nối với máy in.
+Lời giải: Mã độc khai thác một lỗ hổng của Windows; những máy đã cập nhật bản vá thì không bị lỗ hổng này. Cập nhật bản vá kịp thời là việc của người quản trị hệ thống.
+
+Câu 4. Công việc nào sau đây là của người quản trị mạng?
+A. Viết nội dung bài đăng cho trang mạng xã hội của công ti.
+B. Thiết kế logo cho công ti.
+C. Tính lương cho nhân viên.
+*D. Thiết lập, cấu hình mạng máy tính, theo dõi hiệu suất và xử lí sự cố để mạng hoạt động ổn định.
+Lời giải: Quản trị mạng: thiết lập, cấu hình, bảo đảm an toàn, theo dõi hiệu suất và xử lí sự cố mạng.
+
+Câu 5. Người phụ trách bảo mật hệ thống thông tin có nhiệm vụ
+A. lắp đặt điều hoà cho phòng máy chủ.
+*B. phân tích rủi ro, triển khai biện pháp bảo mật, giám sát để phát hiện truy cập trái phép và xử lí sự cố an ninh.
+C. nhập điểm cho học sinh.
+D. quay video quảng cáo sản phẩm.
+Lời giải: Đây là các công việc chính của bảo mật hệ thống thông tin (quản trị an ninh thông tin).
+
+Câu 6. Quản lí máy chủ, hệ điều hành và các dịch vụ; cài đặt, cập nhật, sao lưu; khắc phục sự cố để hệ thống vận hành ổn định là công việc của
+*A. người quản trị và bảo trì hệ thống.
+B. lập trình viên trò chơi.
+C. nhà phân tích tài chính.
+D. nhân viên bán hàng trực tuyến.
+Lời giải: Quản trị và bảo trì hệ thống quản lí phần cứng, phần mềm của hệ thống để hệ thống chạy ổn định.
+
+Câu 7. Sao lưu, phục hồi dữ liệu, tối ưu hiệu năng và phân quyền truy cập cho cơ sở dữ liệu là công việc của
+A. người quản lí dự án.
+B. kĩ thuật viên sửa máy in.
+C. nhà thiết kế giao diện.
+*D. người quản trị cơ sở dữ liệu.
+Lời giải: Quản trị CSDL vận hành hệ quản trị CSDL, sao lưu, phục hồi, tối ưu và bảo mật dữ liệu.
+
+Câu 8. Người quản lí dự án công nghệ thông tin chịu trách nhiệm chính về
+A. lắp ráp từng máy tính trong dự án.
+B. vệ sinh thiết bị mạng.
+*C. lập kế hoạch, phân công, giám sát để dự án hoàn thành đúng tiến độ, chi phí và chất lượng.
+D. viết toàn bộ mã nguồn của phần mềm.
+Lời giải: Quản lí dự án điều phối nguồn lực và công việc của cả nhóm dự án.
+
+Câu 9. Công việc nào sau đây không thuộc nhóm nghề quản trị trong ngành Công nghệ thông tin?
+A. Theo dõi lưu lượng mạng để phát hiện bất thường.
+B. Cập nhật bản vá cho các máy chủ.
+*C. Thiết kế nhân vật cho phim hoạt hình.
+D. Phân quyền truy cập cơ sở dữ liệu cho nhân viên.
+Lời giải: Thiết kế nhân vật hoạt hình thuộc lĩnh vực đồ hoạ, mĩ thuật. Ba việc còn lại thuộc quản trị mạng, quản trị hệ thống, quản trị CSDL.
+
+Câu 10. Kiến thức nào là yêu cầu quan trọng đối với người làm bảo mật hệ thống thông tin?
+*A. Hiểu các phương thức tấn công mạng như mã độc, lừa đảo, tấn công từ chối dịch vụ (DoS) và biện pháp phòng chống.
+B. Kĩ thuật nấu ăn trong nhà hàng.
+C. Kĩ thuật vẽ tranh sơn dầu.
+D. Kiến thức về chăn nuôi.
+Lời giải: Phải hiểu cách kẻ tấn công hoạt động mới xây dựng được biện pháp phòng thủ phù hợp.
+
+Câu 11. Vì sao người làm nghề quản trị cần hiểu biết về pháp luật?
+A. Để không phải tuân theo quy định nào.
+B. Để được tự do truy cập dữ liệu của mọi người.
+C. Để thay thế luật sư của tổ chức.
+*D. Để tuân thủ các quy định về an toàn thông tin, an ninh mạng, bảo vệ dữ liệu cá nhân và xử lí sự cố đúng quy định.
+Lời giải: Người quản trị có quyền cao trong hệ thống, phải biết giới hạn quyền hạn và nghĩa vụ theo pháp luật.
+
+Câu 12. Văn bản pháp luật nào sau đây của Việt Nam liên quan trực tiếp đến công việc của nhóm nghề quản trị?
+A. Luật Giao thông đường bộ.
+*B. Luật An ninh mạng năm 2018.
+C. Luật Hôn nhân và gia đình.
+D. Luật Đất đai.
+Lời giải: Luật An ninh mạng (2018) và Luật An toàn thông tin mạng (2015) quy định về bảo vệ hệ thống thông tin, phòng chống tấn công mạng.
+
+Câu 13. Nhóm kĩ năng mềm nào được coi là quan trọng đối với người làm nghề quản trị?
+A. Ca hát, nhảy múa.
+B. Bơi lội, chạy bộ.
+C. May vá, thêu thùa.
+*D. Giao tiếp, làm việc nhóm, quản lí thời gian, tự học.
+Lời giải: Người quản trị phải phối hợp với nhiều bộ phận, xử lí nhiều việc cùng lúc và liên tục cập nhật công nghệ.
+
+Câu 14. Người quản trị phát hiện một máy tính trong công ti bị mã độc tống tiền mã hoá dữ liệu. Việc nên làm ngay là
+A. trả tiền chuộc ngay lập tức.
+*B. cô lập (ngắt mạng) máy bị nhiễm để mã độc không lây sang các máy khác.
+C. kết nối thêm máy đó với nhiều máy khác để kiểm tra.
+D. tắt toàn bộ tường lửa.
+Lời giải: Ứng phó trước hết là ngăn sự cố lan rộng, sau đó mới làm sạch và khôi phục.
+
+Câu 15. Biện pháp nào giúp tổ chức lấy lại dữ liệu sau khi bị mã độc tống tiền mà không cần trả tiền chuộc?
+A. Đổi tên các tệp bị mã hoá.
+B. Tăng độ sáng màn hình.
+*C. Khôi phục từ các bản sao lưu được thực hiện định kì và cất giữ tách biệt.
+D. Cài thêm trình duyệt web.
+Lời giải: Sao lưu định kì, bản sao tách khỏi mạng chính là cách phòng ngừa hiệu quả trước mã độc tống tiền.
+
+Câu 16. Yếu tố nào làm nhu cầu nhân lực của nhóm nghề quản trị tăng?
+*A. Chuyển đổi số ở mọi lĩnh vực và tấn công mạng ngày càng nhiều, tinh vi.
+B. Các tổ chức ngừng sử dụng máy tính.
+C. Tấn công mạng ngày càng ít đi.
+D. Dịch vụ trực tuyến ngày càng giảm.
+Lời giải: Càng nhiều hệ thống trực tuyến và càng nhiều mối đe doạ thì càng cần người quản trị, bảo mật.
+
+Câu 17. Ngành học nào ở bậc đại học liên quan trực tiếp đến nhóm nghề quản trị?
+*A. An toàn thông tin.
+B. Sư phạm Âm nhạc.
+C. Quản lí đất đai.
+D. Kiến trúc.
+Lời giải: Các ngành liên quan: Mạng máy tính và truyền thông dữ liệu, An toàn thông tin, Hệ thống thông tin, Công nghệ thông tin,...
+
+Câu 18. Ở bậc trung cấp, cao đẳng, ngành nào phù hợp với người muốn làm quản trị mạng?
+A. Kĩ thuật chế biến món ăn.
+*B. Quản trị mạng máy tính.
+C. Hướng dẫn du lịch.
+D. Kế toán doanh nghiệp.
+Lời giải: Quản trị mạng máy tính là ngành đào tạo ở trình độ trung cấp, cao đẳng, gắn trực tiếp với nghề quản trị mạng.
+
+Câu 19. Xu hướng nào sau đây đang làm thay đổi công việc của nhóm nghề quản trị?
+A. Các tổ chức chuyển hết về lưu trữ hồ sơ giấy.
+B. Mạng máy tính bị thay thế hoàn toàn bằng thư tay.
+*C. Dịch chuyển hệ thống lên điện toán đám mây và tự động hoá việc giám sát, quản trị.
+D. Không còn tấn công mạng.
+Lời giải: Quản trị hệ thống trên đám mây, tự động hoá bằng kịch bản và công cụ giám sát (có ứng dụng trí tuệ nhân tạo) là các xu hướng nổi bật.
+
+Câu 20. Website của một công ti bán hàng trực tuyến có dấu hiệu bị truy cập trái phép vào dữ liệu khách hàng. Công ti nên ưu tiên tuyển người làm nghề nào?
+A. Nhân viên thiết kế bao bì sản phẩm.
+B. Nhân viên giao hàng.
+C. Nhân viên chăm sóc khách hàng qua điện thoại.
+*D. Chuyên gia bảo mật hệ thống thông tin.
+Lời giải: Chuyên gia bảo mật đánh giá lỗ hổng, triển khai mã hoá, xác thực, phân quyền và giám sát để bảo vệ dữ liệu khách hàng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Về sự cố mã độc tống tiền WannaCry năm 2017:
+a) Mã độc mã hoá dữ liệu trên máy nạn nhân và đòi tiền chuộc. (Đ)
+b) Những máy đã cập nhật bản vá cho lỗ hổng mà mã độc khai thác thì không bị lây qua lỗ hổng đó. (Đ)
+c) Sự cố chỉ ảnh hưởng đến máy tính cá nhân, không ảnh hưởng tới bệnh viện hay doanh nghiệp. (S)
+d) Sự cố cho thấy sao lưu dữ liệu định kì là việc không cần thiết. (S)
+Lời giải: a), b) Đúng. c) Nhiều bệnh viện, doanh nghiệp phải tạm ngừng hoạt động. d) Ngược lại, bản sao lưu giúp khôi phục dữ liệu mà không phải trả tiền chuộc.
+
+Câu 2. Xét yêu cầu về kiến thức, kĩ năng của người làm nghề quản trị:
+a) Cần hiểu cấu trúc và cách hoạt động của mạng máy tính, các thiết bị và giao thức mạng. (Đ)
+b) Hiểu biết về các phương thức tấn công giúp xây dựng biện pháp phòng thủ. (Đ)
+c) Người quản trị có thể tự ý dò quét, xâm nhập hệ thống của tổ chức khác để luyện tập. (S)
+d) Kĩ năng tự học không quan trọng vì công nghệ quản trị hầu như không thay đổi. (S)
+Lời giải: a), b) Đúng. c) Tự ý xâm nhập hệ thống của người khác là vi phạm pháp luật. d) Công nghệ thay đổi rất nhanh, người làm nghề phải học tập liên tục.
+
+Câu 3. Về nhu cầu nhân lực và ngành học của nhóm nghề quản trị:
+a) Nhu cầu nhân lực đang tăng và được dự báo tiếp tục tăng. (Đ)
+b) Thương mại điện tử, dịch vụ trực tuyến phát triển làm tăng nhu cầu người quản lí hệ thống và dữ liệu. (Đ)
+c) Mạng máy tính và truyền thông dữ liệu là một ngành học liên quan. (Đ)
+d) Chỉ có thể học nghề quản trị qua các khoá học ngắn hạn, không có ngành đào tạo chính quy. (S)
+Lời giải: a), b), c) Đúng. d) Có nhiều ngành đào tạo chính quy ở trung cấp, cao đẳng (Quản trị mạng máy tính,...) và đại học (An toàn thông tin, Hệ thống thông tin,...), bên cạnh các khoá ngắn hạn.
+
+Câu 4. Một trường THPT có mạng Wi-Fi cho toàn trường, một máy chủ lưu CSDL điểm và một website. Nhà trường muốn hệ thống hoạt động ổn định, an toàn.
+a) Cấu hình bộ định tuyến, điểm truy cập Wi-Fi là công việc của người quản trị mạng. (Đ)
+b) Sao lưu CSDL điểm hằng ngày là công việc của người quản trị cơ sở dữ liệu (hoặc quản trị hệ thống). (Đ)
+c) Rà soát lỗ hổng của website là việc của nhân viên văn thư. (S)
+d) Ở trường quy mô nhỏ, một người có thể đảm nhận nhiều công việc quản trị. (Đ)
+Lời giải: a), b) Đúng nhiệm vụ của từng nghề. c) Rà soát lỗ hổng là việc của người làm bảo mật hệ thống thông tin. d) Tổ chức nhỏ thường giao một người làm nhiều việc; tổ chức lớn mới có nhóm chuyên trách.

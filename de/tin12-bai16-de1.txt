@@ -1,0 +1,208 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phần tử HTML nào sau đây là phần tử khối?
+*A. div
+B. a
+C. strong
+D. span
+Lời giải: div là phần tử khối (bắt đầu ở dòng mới, rộng hết khung chứa); span, a, strong là phần tử nội tuyến.
+
+Câu 2. Phần tử HTML nào sau đây là phần tử nội tuyến?
+*A. span
+B. p
+C. h2
+D. ul
+Lời giải: span là phần tử nội tuyến, nằm ngay trong dòng chữ; p, h2, ul là phần tử khối.
+
+Câu 3. Muốn ẩn một phần tử trên trang web (không hiển thị, không chiếm chỗ), dùng khai báo nào?
+A. `display: block;`
+B. `display: inline;`
+*C. `display: none;`
+D. `color: none;`
+Lời giải: display: none ẩn phần tử; block và inline đổi loại hiển thị của phần tử.
+
+Câu 4. Khoảng cách từ nội dung (vùng văn bản) đến đường viền khung được gọi là
+A. lề khung (margin).
+B. chiều rộng (width).
+C. khung viền (border).
+*D. vùng đệm (padding).
+Lời giải: padding là vùng đệm nằm trong viền, giữa nội dung và đường viền.
+
+Câu 5. Khoảng cách từ đường viền khung đến các phần tử bên ngoài được gọi là
+A. bo góc (border-radius).
+B. vùng đệm (padding).
+C. chiều cao (height).
+*D. lề khung (margin).
+Lời giải: margin là lề khung, nằm ngoài viền, luôn trong suốt.
+
+Câu 6. Thuộc tính CSS nào dùng để bo tròn các góc của khung viền?
+A. border-style
+B. border-width
+*C. border-radius
+D. border-corner
+Lời giải: border-radius bo góc, ví dụ border-radius: 10px. CSS không có thuộc tính border-corner.
+
+Câu 7. Trong CSS, bộ chọn lớp (class) được viết với kí hiệu nào đứng trước tên lớp?
+A. Dấu #
+*B. Dấu chấm (.)
+C. Dấu *
+D. Dấu @
+Lời giải: Bộ chọn lớp có dạng .tên_lớp hoặc thẻ.tên_lớp; dấu # dùng cho mã định danh id.
+
+Câu 8. Trong CSS, bộ chọn mã định danh (id) được viết với kí hiệu nào đứng trước mã?
+*A. Dấu #
+B. Dấu >
+C. Dấu chấm (.)
+D. Dấu ~
+Lời giải: Bộ chọn id có dạng #mã_định_danh, ví dụ #doan1.
+
+Câu 9. Bộ chọn thuộc tính đặt tên thuộc tính HTML trong cặp dấu nào?
+A. Ngoặc tròn ( ).
+*B. Ngoặc vuông [ ].
+C. Dấu nháy kép " ".
+D. Ngoặc nhọn { }.
+Lời giải: Ví dụ a[target] hoặc input[type="text"] – tên thuộc tính đặt trong ngoặc vuông.
+
+Câu 10. Thứ tự các thông số của khung tính từ trong ra ngoài là
+A. nội dung → lề khung → khung viền → vùng đệm.
+*B. nội dung → vùng đệm (padding) → khung viền (border) → lề khung (margin).
+C. khung viền → nội dung → vùng đệm → lề khung.
+D. lề khung → khung viền → vùng đệm → nội dung.
+Lời giải: Trong cùng là nội dung (width, height), bao quanh là padding, rồi đến border, ngoài cùng là margin.
+
+Câu 11. Chiều rộng của một phần tử nội tuyến (chưa đổi display) phụ thuộc chủ yếu vào yếu tố nào?
+A. Chiều rộng cửa sổ trình duyệt.
+B. Thuộc tính width của phần tử.
+*C. Nội dung của phần tử (độ dài văn bản, phông, cỡ chữ).
+D. Số lượng phần tử trong trang.
+Lời giải: Phần tử nội tuyến rộng vừa nội dung, không phụ thuộc cửa sổ trình duyệt; thuộc tính width không có tác dụng với span, strong, a,...
+
+Câu 12. Khai báo `margin: 10px 20px;` có ý nghĩa gì?
+*A. Lề trên và dưới 10px, lề trái và phải 20px.
+B. Lề trái 10px, lề phải 20px.
+C. Lề trên 10px, lề dưới 20px.
+D. Vùng đệm trên dưới 10px, trái phải 20px.
+Lời giải: Với hai giá trị, giá trị đầu cho trên – dưới, giá trị sau cho trái – phải.
+
+Câu 13. Với khai báo `padding: 5px 10px 15px 20px;`, vùng đệm bên trái bằng bao nhiêu?
+A. 5px
+*B. 20px
+C. 15px
+D. 10px
+Lời giải: Bốn giá trị lần lượt là trên, phải, dưới, trái (theo chiều kim đồng hồ), nên bên trái là 20px.
+
+Câu 14. Phát biểu nào đúng về thuộc tính id và class?
+A. id và class đều chỉ được gán cho một phần tử duy nhất.
+B. Một phần tử không thể vừa có id vừa có class.
+C. class chỉ gán cho một phần tử; id có thể gán cho nhiều phần tử.
+*D. id chỉ gán cho duy nhất một phần tử; class có thể gán cho nhiều phần tử.
+Lời giải: id xác định một phần tử riêng trong trang; class xác định một nhóm phần tử, một phần tử có thể thuộc nhiều lớp và đồng thời có id.
+
+Câu 15. Muốn một đoạn văn thuộc cả hai lớp test1 và test2, viết thẻ mở như thế nào?
+A. `<p class="test1" class="test2">`
+B. `<p class="test1, test2">`
+*C. `<p class="test1 test2">`
+D. `<p class=".test1 .test2">`
+Lời giải: Các tên lớp viết chung trong một thuộc tính class, cách nhau bởi dấu cách, không có dấu chấm.
+
+Câu 16. Bộ chọn `p.ghi_chu` áp dụng cho phần tử nào?
+*A. Các phần tử p thuộc lớp ghi_chu.
+B. Mọi phần tử thuộc lớp ghi_chu.
+C. Phần tử p có id là ghi_chu.
+D. Các phần tử thuộc lớp ghi_chu nằm trong p.
+Lời giải: thẻ.tên_lớp chỉ chọn thẻ đó khi thuộc lớp; .ghi_chu mới chọn mọi phần tử thuộc lớp; p.ghi_chu viết liền, không có dấu cách.
+
+Câu 17. Bộ chọn `div#bat_dau > p` áp dụng cho phần tử nào?
+A. Mọi phần tử p là con cháu của div bất kì.
+B. Phần tử div có id là bat_dau.
+*C. Các phần tử p là con trực tiếp của phần tử div có id là bat_dau.
+D. Phần tử p có id là bat_dau.
+Lời giải: div#bat_dau là div có id bat_dau; dấu > chỉ chọn các p là con trực tiếp của div đó.
+
+Câu 18. Bộ chọn `p.test em#p123` áp dụng cho phần tử nào?
+A. Phần tử p có id là p123, thuộc lớp test.
+B. Mọi phần tử em nằm trong p.
+*C. Phần tử em có id là p123, là con hoặc cháu của một phần tử p thuộc lớp test.
+D. Phần tử em thuộc lớp test, có id p123.
+Lời giải: Dấu cách biểu thị quan hệ con cháu; phần tử được định dạng là em#p123, nằm trong p.test.
+
+Câu 19. Cho mẫu `strong {width: 200px; border: 1px solid red;}`. Phát biểu nào đúng?
+A. Chữ strong nằm trong khung rộng 200px.
+*B. Có khung viền đỏ sát quanh chữ, còn khai báo width không có tác dụng vì strong là phần tử nội tuyến.
+C. Cả hai khai báo đều không có tác dụng.
+D. strong trở thành phần tử khối.
+Lời giải: Phần tử nội tuyến vẫn có viền, vùng đệm, nhưng không nhận width, height (trừ khi đổi display).
+
+Câu 20. Mẫu nào làm cho khối div rộng 60% khung chứa và nằm giữa theo chiều ngang?
+A. `div {width: 60%; text-align: center;}`
+*B. `div {width: 60%; margin: auto;}`
+C. `div {width: 60%; padding: auto;}`
+D. `div {height: 60%; margin: auto;}`
+Lời giải: Đặt chiều rộng rồi để lề trái, phải tự động (margin: auto) thì khối nằm giữa. text-align: center chỉ căn giữa chữ bên trong.
+
+Câu 21. Mẫu `.test .test_more {background-color: red;}` có ý nghĩa gì?
+A. Tô nền đỏ cho mọi phần tử thuộc lớp test hoặc lớp test_more.
+B. Tô nền đỏ cho phần tử thuộc đồng thời cả hai lớp test và test_more.
+C. Tô nền đỏ cho phần tử thuộc lớp test chứa phần tử test_more.
+*D. Tô nền đỏ cho các phần tử thuộc lớp test_more là con hoặc cháu của một phần tử thuộc lớp test.
+Lời giải: Dấu cách giữa hai lớp là quan hệ con cháu; mẫu áp dụng cho .test_more. Thuộc đồng thời hai lớp phải viết liền .test.test_more; định dạng chung cho hai lớp phải viết .test, .test_more.
+
+Câu 22. Khai báo nào tạo khung viền nét đứt, màu xanh lam, dày 2px?
+*A. `border: 2px dashed blue;`
+B. `border: 2px dotted blue;`
+C. `border: 2px solid blue;`
+D. `border: dashed 2px;`
+Lời giải: dashed là nét đứt, dotted là nét chấm, solid là nét liền; khai báo gộp ghi độ dày, loại nét, màu.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Các phát biểu sau về phần tử khối và phần tử nội tuyến:
+a) Phần tử p luôn bắt đầu ở một dòng mới. (Đ)
+b) Phần tử strong mặc định rộng hết chiều ngang khung chứa. (S)
+c) Mẫu `li {display: inline;}` làm cho các mục của danh sách nằm trên cùng một dòng. (Đ)
+d) Phần tử có `display: none` bị xoá khỏi mã HTML của trang. (S)
+Lời giải: a) p là phần tử khối. b) strong là nội tuyến, rộng vừa nội dung. c) Các li chuyển thành nội tuyến nên nằm cùng dòng. d) Phần tử chỉ bị ẩn khi hiển thị, vẫn còn trong mã HTML.
+
+Câu 2. Cho mẫu định dạng (trình duyệt tính width cho vùng nội dung):
+```css
+div {
+  width: 300px;
+  padding: 10px;
+  border: 2px solid red;
+  margin: 20px;
+}
+```
+a) Khoảng cách từ nội dung đến đường viền là 10px. (Đ)
+b) Khoảng cách từ đường viền đến các phần tử bên ngoài là 20px. (Đ)
+c) Khung viền dày 2px, màu đỏ, nét đứt. (S)
+d) Khoảng cách từ mép ngoài viền trái đến mép ngoài viền phải là 324px. (Đ)
+Lời giải: a) padding 10px. b) margin 20px. c) solid là nét liền. d) 300 + 2 × 10 (padding) + 2 × 2 (viền) = 324px.
+
+Câu 3. Cho đoạn mã:
+```html
+<style>
+  .test1 {color: blue;}
+  p.test2 {font-size: 20px;}
+  #doan3 {color: green;}
+</style>
+<h1 class="test1">Tiêu đề</h1>
+<p class="test1 test2">Đoạn 1</p>
+<h2 class="test2">Tiêu đề phụ</h2>
+<p id="doan3">Đoạn 3</p>
+```
+a) Tiêu đề h1 có chữ màu xanh dương. (Đ)
+b) "Đoạn 1" có chữ xanh dương, cỡ 20px. (Đ)
+c) Tiêu đề phụ h2 có cỡ chữ 20px. (S)
+d) "Đoạn 3" có chữ màu xanh lá. (Đ)
+Lời giải: a) h1 thuộc lớp test1. b) Đoạn 1 thuộc cả hai lớp và là thẻ p nên nhận cả hai mẫu. c) h2 thuộc lớp test2 nhưng không phải thẻ p nên không nhận mẫu p.test2. d) id doan3 có mẫu màu xanh lá.
+
+Câu 4. Cho các mẫu định dạng:
+```css
+a[target] {color: red;}
+input[type="text"] {border: 1px solid gray;}
+```
+a) Mẫu thứ nhất áp dụng cho các liên kết có thuộc tính target. (Đ)
+b) Mọi ô input, kể cả ô có type="password", đều có viền xám. (S)
+c) Trong bộ chọn thuộc tính, tên thuộc tính được đặt trong cặp ngoặc vuông. (Đ)
+d) Liên kết không có thuộc tính target không bị mẫu thứ nhất tác động. (Đ)
+Lời giải: a), d) a[target] chỉ chọn liên kết có thuộc tính target. b) Chỉ input có type đúng bằng "text" được chọn. c) Bộ chọn thuộc tính có dạng [thuộc_tính] hoặc [thuộc_tính="giá_trị"].

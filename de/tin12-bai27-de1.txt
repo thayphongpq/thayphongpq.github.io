@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Biểu mẫu trên trang web dùng để
+A. trang trí cho phần đầu trang.
+B. chèn video vào trang.
+C. tạo thanh điều hướng.
+*D. thu thập thông tin, ý kiến của người xem gửi về cho chủ trang web.
+Lời giải: Biểu mẫu là nơi người xem nhập hoặc chọn thông tin (đăng kí, khảo sát, góp ý,...) rồi gửi đi.
+
+Câu 2. Với trang web làm bằng Google Sites, biểu mẫu thường được tạo bằng ứng dụng nào?
+A. Google Docs (Tài liệu)
+*B. Google Forms (Biểu mẫu)
+C. Google Maps (Bản đồ)
+D. Google Slides (Trang trình bày)
+Lời giải: Google Forms là ứng dụng tạo biểu mẫu, thu thập và thống kê câu trả lời; biểu mẫu sau đó được đưa vào Google Sites.
+
+Câu 3. Việc đầu tiên khi xây dựng biểu mẫu cho trang web là
+A. chọn màu nền cho biểu mẫu.
+B. nhúng biểu mẫu vào trang web.
+C. xem thống kê các câu trả lời.
+*D. chuẩn bị: xác định mục đích và nội dung các câu hỏi.
+Lời giải: Phải biết thu thập thông tin gì, để làm gì, hỏi những câu nào trước khi tạo biểu mẫu.
+
+Câu 4. Cửa sổ soạn biểu mẫu Google Forms có các thẻ nào?
+A. Chèn, Trang, Giao diện.
+B. Tệp, Sửa, Xem.
+*C. Câu hỏi, Câu trả lời, Cài đặt.
+D. Trang chủ, Bố cục, Xuất bản.
+Lời giải: Thẻ Câu hỏi để soạn, thẻ Câu trả lời để xem phản hồi, thẻ Cài đặt để thiết lập cách thu thập.
+
+Câu 5. Loại câu hỏi nào cho phép người trả lời chọn đúng một lựa chọn trong danh sách hiện sẵn?
+*A. Trắc nghiệm
+B. Đoạn
+C. Trả lời ngắn
+D. Hộp kiểm
+Lời giải: Trắc nghiệm chỉ chọn được một lựa chọn. Hộp kiểm chọn được nhiều; Đoạn và Trả lời ngắn để gõ chữ.
+
+Câu 6. Loại câu hỏi nào cho phép người trả lời chọn một hoặc nhiều lựa chọn?
+*A. Hộp kiểm
+B. Trắc nghiệm
+C. Menu thả xuống
+D. Phạm vi tuyến tính
+Lời giải: Hộp kiểm cho đánh dấu nhiều ô. Trắc nghiệm, Menu thả xuống, Phạm vi tuyến tính chỉ chọn một.
+
+Câu 7. Câu hỏi "Góp ý khác của bạn" để người xem viết nhiều câu nên dùng loại nào?
+A. Trả lời ngắn
+B. Hộp kiểm
+C. Ngày
+*D. Đoạn
+Lời giải: Đoạn là ô trả lời dài, phù hợp để viết góp ý chi tiết.
+
+Câu 8. Công tắc Bắt buộc ở một câu hỏi có tác dụng gì?
+A. Câu hỏi đó tự có đáp án đúng.
+*B. Người trả lời phải trả lời câu đó mới gửi được biểu mẫu.
+C. Câu hỏi đó bị ẩn với người xem.
+D. Câu hỏi đó được chuyển lên đầu biểu mẫu.
+Lời giải: Câu bật Bắt buộc có dấu *, bỏ trống thì không gửi được.
+
+Câu 9. Trong Google Sites, lệnh nào đưa trực tiếp một biểu mẫu Google Forms vào trang?
+*A. Chèn → Biểu mẫu
+B. Chèn → Bản đồ
+C. Chèn → Hộp văn bản
+D. Chèn → Lịch
+Lời giải: Lệnh Biểu mẫu (nhóm tư liệu từ ứng dụng Google) liệt kê các biểu mẫu trong Drive để chọn và chèn.
+
+Câu 10. Muốn xem thống kê các câu trả lời đã gửi về, chủ biểu mẫu mở Google Forms và chọn
+A. thẻ Câu hỏi.
+B. biểu tượng bảng màu.
+C. nút Xem trước.
+*D. thẻ Câu trả lời.
+Lời giải: Thẻ Câu trả lời có các mục Tóm tắt (biểu đồ), Câu hỏi, Cá nhân.
+
+Câu 11. Biểu tượng bảng màu trên thanh trên cùng của Google Forms dùng để
+*A. tuỳ chỉnh giao diện: màu chủ đạo, màu nền, phông chữ, ảnh đầu biểu mẫu.
+B. xoá biểu mẫu.
+C. thêm câu hỏi mới.
+D. gửi biểu mẫu qua email.
+Lời giải: Tuỳ chỉnh giao diện giúp biểu mẫu hợp với màu sắc của trang web.
+
+Câu 12. Mã nhúng mà Google Forms cung cấp (ở nút Gửi → biểu tượng < >) là một thẻ HTML nào?
+A. `<form>`
+B. `<table>`
+C. `<img>`
+*D. `<iframe>`
+Lời giải: Mã nhúng là thẻ iframe (khung nội tuyến) hiển thị biểu mẫu bên trong trang web.
+
+Câu 13. Câu hỏi "Bạn chấm trang web bao nhiêu điểm, từ 1 đến 5?" nên dùng loại câu hỏi nào?
+*A. Phạm vi tuyến tính
+B. Hộp kiểm
+C. Đoạn
+D. Tải tệp lên
+Lời giải: Phạm vi tuyến tính hiện thang số (ví dụ 1 đến 5) để chọn một mức.
+
+Câu 14. Câu hỏi "Tỉnh/thành phố bạn đang sống" có danh sách lựa chọn rất dài. Loại câu hỏi giúp biểu mẫu gọn nhất là
+A. Hộp kiểm
+B. Đoạn
+*C. Menu thả xuống
+D. Lưới hộp kiểm
+Lời giải: Menu thả xuống chỉ hiện một ô, nháy vào mới mở danh sách, chọn một lựa chọn; biểu mẫu gọn hơn so với hiện toàn bộ danh sách.
+
+Câu 15. Câu hỏi "Bạn muốn trang web bổ sung những loại tư liệu nào: ảnh, video, bản đồ, bài viết?" nên dùng loại nào?
+A. Trả lời ngắn
+B. Trắc nghiệm
+*C. Hộp kiểm
+D. Ngày
+Lời giải: Người xem có thể muốn nhiều loại tư liệu cùng lúc nên dùng Hộp kiểm.
+
+Câu 16. Bạn An tạo câu hỏi chọn nhiều vùng miền yêu thích nhưng chọn loại Trắc nghiệm. Khi điền biểu mẫu, người xem
+A. chọn được tất cả các vùng.
+B. không chọn được vùng nào.
+C. phải gõ tên vùng.
+*D. chỉ chọn được một vùng.
+Lời giải: Trắc nghiệm chỉ cho chọn một lựa chọn; muốn chọn nhiều phải đổi sang Hộp kiểm.
+
+Câu 17. Nhóm muốn người xem đánh giá ba tiêu chí Nội dung, Hình ảnh, Bố cục, mỗi tiêu chí theo các mức Chưa tốt – Tốt – Rất tốt, trong một câu hỏi. Loại câu hỏi phù hợp là
+A. Trả lời ngắn
+*B. Lưới trắc nghiệm
+C. Menu thả xuống
+D. Đoạn
+Lời giải: Lưới trắc nghiệm có các hàng (tiêu chí) và các cột (mức); mỗi hàng chọn một mức.
+
+Câu 18. Sau khi nhúng biểu mẫu vào trang Góp ý, nhóm sửa lại một câu hỏi trong Google Forms. Biểu mẫu trên trang web sẽ
+A. vẫn hiển thị câu hỏi cũ mãi mãi.
+*B. tự hiển thị câu hỏi đã sửa, không cần chèn lại.
+C. bị xoá khỏi trang.
+D. chuyển thành ảnh tĩnh.
+Lời giải: Biểu mẫu nhúng luôn lấy phiên bản mới nhất từ Google Forms.
+
+Câu 19. Biểu mẫu góp ý trang web của nhóm có các câu hỏi sau. Câu hỏi nào KHÔNG nên có?
+A. Bạn thích vùng miền nào nhất?
+B. Bạn chấm trang web mấy điểm?
+*C. Mật khẩu tài khoản email của bạn.
+D. Góp ý khác của bạn.
+Lời giải: Không bao giờ hỏi mật khẩu; chỉ hỏi thông tin thật cần thiết để tôn trọng quyền riêng tư và an toàn của người trả lời.
+
+Câu 20. Biểu mẫu nhận được 40 câu trả lời; ở câu "Vùng miền yêu thích", có 10 người chọn Tây Nguyên. Trong mục Tóm tắt, phần của Tây Nguyên trên biểu đồ hình tròn chiếm
+A. 10%
+*B. 25%
+C. 40%
+D. 4%
+Lời giải: 10 : 40 = 0,25, tức 25%.
+
+Câu 21. Nhóm muốn lọc, sắp xếp và tính trung bình điểm đánh giá từ các câu trả lời. Nhóm nên
+A. chép tay từng câu trả lời vào vở.
+B. xoá biểu mẫu và tạo lại.
+*C. dùng Liên kết với Trang tính để đưa câu trả lời sang Google Trang tính rồi xử lí.
+D. chèn thêm câu hỏi mới.
+Lời giải: Liên kết với Trang tính đưa mỗi lượt trả lời thành một hàng, mỗi câu hỏi một cột, thuận tiện cho lọc, sắp xếp, tính toán.
+
+Câu 22. Trên trang Góp ý, khung biểu mẫu quá thấp, người xem không thấy nút Gửi ở cuối. Cách khắc phục là
+A. xoá bớt câu hỏi Bắt buộc.
+*B. chọn khung biểu mẫu trên trang và kéo cho cao hơn (hoặc tăng height trong mã nhúng).
+C. đổi màu chủ đạo của biểu mẫu.
+D. tắt Chấp nhận phản hồi.
+Lời giải: Khung nhúng có kích thước điều chỉnh được; tăng chiều cao để hiện đủ biểu mẫu và nút Gửi.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm của Lan tạo biểu mẫu "Góp ý về trang web" với các câu: (1) Họ tên – Trả lời ngắn, không bắt buộc; (2) Vùng miền yêu thích – Trắc nghiệm, bắt buộc; (3) Tư liệu muốn bổ sung – Hộp kiểm; (4) Điểm đánh giá – Phạm vi tuyến tính 1–5, bắt buộc.
+a) Người trả lời có thể bỏ trống câu (1) mà vẫn gửi được. (Đ)
+b) Ở câu (2), người trả lời chọn được nhiều vùng miền. (S)
+c) Ở câu (3), người trả lời chọn được cả ảnh và video. (Đ)
+d) Có thể gửi biểu mẫu khi bỏ trống câu (4). (S)
+Lời giải: a) Câu không bắt buộc được phép bỏ trống. b) Trắc nghiệm chỉ chọn một. c) Hộp kiểm chọn nhiều. d) Câu (4) bắt buộc nên phải trả lời mới gửi được.
+
+Câu 2. Lan nhúng biểu mẫu vào trang "Góp ý" của Google Sites.
+a) Có thể dùng Chèn → Biểu mẫu rồi chọn biểu mẫu trong danh sách. (Đ)
+b) Có thể lấy mã nhúng ở Google Forms (Gửi → < >) rồi dùng Chèn → Nhúng → Nhúng mã. (Đ)
+c) Sau khi nhúng, câu trả lời của người xem được lưu vào Google Sites, Google Forms không nhận được. (S)
+d) Khung biểu mẫu trên trang có thể thay đổi kích thước. (Đ)
+Lời giải: a), b) Hai cách nhúng. c) Câu trả lời được lưu ở Google Forms, xem ở thẻ Câu trả lời. d) Kéo nút ở khung viền để đổi kích thước.
+
+Câu 3. Sau một tuần, biểu mẫu nhận 50 câu trả lời. Ở câu Phạm vi tuyến tính 1–5, có 20 người chọn 5, 20 người chọn 4, 10 người chọn 3.
+a) Xem thống kê ở thẻ Câu trả lời → Tóm tắt. (Đ)
+b) Điểm đánh giá trung bình là 4,2. (Đ)
+c) Có 40% số người chọn mức 5. (Đ)
+d) Muốn ngừng nhận câu trả lời phải xoá biểu mẫu. (S)
+Lời giải: a) Tóm tắt có biểu đồ cho từng câu. b) (20 × 5 + 20 × 4 + 10 × 3) : 50 = 210 : 50 = 4,2. c) 20 : 50 = 40%. d) Chỉ cần tắt công tắc Chấp nhận phản hồi.
+
+Câu 4. Bạn Minh nêu ý kiến về việc thiết kế biểu mẫu góp ý.
+a) Nên xác định mục đích, nội dung câu hỏi trước khi tạo biểu mẫu. (Đ)
+b) Nên bật Bắt buộc cho tất cả các câu, kể cả họ tên và số điện thoại. (S)
+c) Có thể bắt đầu từ một mẫu có sẵn của Google Forms rồi sửa lại. (Đ)
+d) Biểu mẫu góp ý nên hỏi cả địa chỉ nhà để gửi thư cảm ơn cho mọi người. (S)
+Lời giải: a) Chuẩn bị là bước đầu tiên. b) Chỉ bắt buộc câu thật cần; bắt buộc khai thông tin cá nhân khiến người xem bỏ dở. c) Mẫu có sẵn giúp làm nhanh. d) Không nên thu thập thông tin cá nhân không cần thiết.

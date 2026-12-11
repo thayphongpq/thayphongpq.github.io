@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 25. Xây dựng phần thân và chân trang web – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Ứng dụng tin học</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 25</small>Xây dựng phần thân và chân trang web</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, và bài giảng của thầy. Bài này tiếp tục dự án trang web <b>“Việt Nam – Vẻ đẹp tiềm ẩn”</b> đã chuẩn bị ở Bài 23 và làm phần đầu trang ở Bài 24, bằng phần mềm <b>Google Sites</b>. Hình trên trang này là sơ đồ giản lược do trang web vẽ; tên lệnh có thể khác đôi chút tuỳ phiên bản Google Sites.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết các nhóm lệnh của bảng chọn <b>Chèn</b> trong Google Sites.</li>
+  <li>Thiết lập được cấu trúc phần thân trang gồm các khối; thêm văn bản, hình ảnh, tư liệu nhúng vào từng khối.</li>
+  <li>Chỉnh sửa được các đối tượng: thay đổi kích thước, di chuyển, sao chép, xoá.</li>
+  <li>Tạo được chân trang với thông tin liên hệ, bản quyền.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Ở Bài 24, em đã có phần đầu trang chủ gồm tên trang web, logo, favicon, ảnh nền và tiêu đề “Việt Nam – Vẻ đẹp tiềm ẩn”. Theo em, phần nội dung chính (phần thân) và phần chân trang của trang chủ nên có những gì? Em có tự thiết kế được hai phần này bằng Google Sites không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Theo dàn ý ở Bài 23, trang chủ <b>giới thiệu sơ lược các thông tin nổi bật</b>. Phần thân có thể gồm các khối: một khối lời giới thiệu chung về đất nước, con người Việt Nam; các khối giới thiệu ngắn từng vùng miền kèm hình ảnh (Mù Cang Chải, Hội An, Đồng Tháp Mười,...), có thể thêm bản đồ, video. Phần chân trang gồm thông tin liên hệ của nhóm làm trang, tuyên bố bản quyền, liên kết mạng xã hội. Google Sites cung cấp sẵn bảng chọn <b>Chèn</b> với các bố cục và đối tượng để làm những việc đó chỉ bằng nháy chuột và kéo thả.</p></details></div>
+
+<h2>1. Bảng chọn Chèn của Google Sites</h2>
+<p>Cửa sổ thiết kế Google Sites có khung bên phải gồm ba bảng chọn: <b>Chèn</b>, <b>Trang</b> và <b>Giao diện</b>. Nội dung phần thân trang được tạo chủ yếu bằng các lệnh của bảng chọn <b>Chèn</b>, chia thành ba nhóm:</p>
+<div class="bang"><table>
+  <tr><th>Nhóm</th><th>Các lệnh</th><th>Dùng để</th></tr>
+  <tr><td><b>1. Chèn đối tượng cơ bản</b></td><td>Hộp văn bản, Hình ảnh, Nhúng, Drive</td><td>Chèn văn bản (tiêu đề, đoạn văn); chèn ảnh tải lên từ máy hoặc chọn trên mạng; <b>Nhúng</b> nội dung từ ứng dụng Internet khác theo địa chỉ URL hoặc mã nhúng (thời tiết, âm nhạc,...); <b>Drive</b> chèn tệp lưu trên Google Drive</td></tr>
+  <tr><td><b>2. Thành phần nội dung</b></td><td>Các <b>bố cục</b> dựng sẵn; nhóm có thể thu gọn, mục lục, băng chuyền hình ảnh, nút, đường phân cách, phần giữ chỗ</td><td>Tạo nhanh cấu trúc một khối (ví dụ ảnh bên trái, chữ bên phải; hai hoặc ba cột) và các thành phần trình bày thường gặp</td></tr>
+  <tr><td><b>3. Tư liệu từ ứng dụng Google</b></td><td>YouTube, Lịch, Bản đồ, Tài liệu, Trang trình bày, Trang tính, Biểu mẫu, Biểu đồ</td><td>Đưa video YouTube, lịch, bản đồ Google Maps, tài liệu, trang chiếu, bảng tính, biểu mẫu Google Forms, biểu đồ vào trang</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin12-h25-1.svg" width="520" height="400" alt="Bên trái là vùng thiết kế trang, bên phải là khung bảng chọn với ba thẻ Chèn, Trang, Giao diện; thẻ Chèn đang mở. Nhóm 1 gồm bốn lệnh Hộp văn bản, Hình ảnh, Nhúng, Drive. Nhóm 2 gồm các ô bố cục dựng sẵn và danh sách Nhóm có thể thu gọn, Mục lục, Băng chuyền hình ảnh, Nút, Đường phân cách, Phần giữ chỗ. Nhóm 3 gồm YouTube, Lịch, Bản đồ, Tài liệu, Trang trình bày, Trang tính, Biểu mẫu, Biểu đồ."><figcaption>Hình 25.1. Ba nhóm lệnh của bảng chọn Chèn (sơ đồ giản lược)</figcaption></figure>
+<p class="trang-sgk">Ghi chú: trên giao diện hiện nay, các ô bố cục được ghi là “Bố cục” và nằm ngay trên danh sách thành phần; SGK gộp chúng vào nhóm thứ hai.</p>
+
+<h2>2. Xây dựng phần thân trang</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 1. Tạo phần thân cho trang chủ.</b> Phần thân trang chủ “Việt Nam – Vẻ đẹp tiềm ẩn” gồm <b>hai khối</b>: khối 1 là lời giới thiệu chung (tiêu đề và đoạn văn); khối 2 giới thiệu ngắn một vùng đất tiêu biểu, có hình ảnh bên trái và đoạn văn bên phải.</div>
+
+<h3>a) Thiết lập cấu trúc phần thân (các khối)</h3>
+<p>Mỗi khối trong Google Sites là một <b>phần</b> (section) chạy hết chiều ngang trang. Các bước:</p>
+<p><b>Bước 1:</b> Mở trang web đã tạo ở Bài 24, chọn trang chủ. Nháy bảng chọn <b>Chèn</b> ở khung bên phải.</p>
+<p><b>Bước 2:</b> Nháy lệnh <b>Hộp văn bản</b>: một phần mới chứa hộp văn bản xuất hiện ngay dưới phần đầu trang. Đây là khối 1.</p>
+<p><b>Bước 3:</b> Trong nhóm bố cục, nháy chọn bố cục <b>một ảnh và một khối chữ đặt cạnh nhau</b>: một phần mới gồm ô giữ chỗ hình ảnh và ô văn bản được thêm vào dưới khối 1. Đây là khối 2.</p>
+<p class="trang-sgk">Có thể kéo thả một ô bố cục vào đúng vị trí muốn đặt trên trang thay cho nháy chọn.</p>
+
+<h3>b) Thêm nội dung cho các khối</h3>
+<p><b>Khối 1 – văn bản:</b> nháy vào hộp văn bản, gõ tiêu đề “Việt Nam – Đất nước, con người” và đoạn giới thiệu. Thanh công cụ định dạng hiện ra phía trên hộp: chọn kiểu đoạn (Văn bản thường, Tiêu đề, Đầu trang, Tiêu đề phụ), in đậm, in nghiêng, gạch chân, màu chữ, căn lề, danh sách, chèn liên kết.</p>
+<p><b>Khối 2 – hình ảnh và văn bản:</b></p>
+<ol>
+  <li>Nháy biểu tượng <b>+</b> trên ô giữ chỗ hình ảnh, chọn <b>Tải lên</b> để lấy ảnh ruộng bậc thang Mù Cang Chải đã chuẩn bị trong máy (hoặc chọn ảnh từ Drive, từ tìm kiếm có ghi nguồn).</li>
+  <li>Nháy vào ô văn bản bên cạnh, gõ tiêu đề “Mù Cang Chải” và đoạn giới thiệu ngắn về ruộng bậc thang vào mùa lúa chín, mùa nước đổ.</li>
+</ol>
+<p><b>Chèn thêm tư liệu khác:</b> muốn thêm bản đồ vị trí, chọn <b>Chèn → Bản đồ</b> rồi tìm địa danh; muốn thêm video, chọn <b>Chèn → YouTube</b> rồi tìm hoặc dán đường liên kết video; muốn đưa nội dung từ trang web khác, chọn <b>Chèn → Nhúng</b> rồi dán URL hoặc mã nhúng.</p>
+<figure class="hinh"><img src="hinh/tin12-h25-2.svg" width="520" height="430" alt="Mô phỏng trang chủ Việt Nam – Vẻ đẹp tiềm ẩn chia làm ba phần. Phần đầu trang có ảnh nền, logo và tiêu đề. Phần thân gồm khối 1: tiêu đề Việt Nam – Đất nước, con người và đoạn văn; khối 2: ảnh ruộng bậc thang bên trái, bên phải là tiêu đề Mù Cang Chải và đoạn văn. Bên trái khối 2 có ba nút của phần: kéo để di chuyển, Nền phần, Nhân bản phần, Xoá phần. Phần chân trang ghi thông tin liên hệ và bản quyền. Nhãn bên phải ghi Đầu trang, Thân trang, Chân trang."><figcaption>Hình 25.2. Phần thân hai khối và chân trang của trang chủ (sơ đồ giản lược)</figcaption></figure>
+
+<h3>c) Chỉnh sửa các đối tượng và các khối</h3>
+<div class="bang"><table>
+  <tr><th>Muốn</th><th>Thao tác</th></tr>
+  <tr><td>Thay đổi kích thước đối tượng (ảnh, hộp văn bản, bản đồ,...)</td><td>Nháy chọn đối tượng, kéo các nút tròn ở cạnh/góc khung viền</td></tr>
+  <tr><td>Di chuyển đối tượng</td><td>Kéo thả đối tượng tới vị trí mới (trong cùng khối hoặc sang khối khác); các đường lưới hiện ra giúp căn thẳng</td></tr>
+  <tr><td>Sao chép, xoá đối tượng</td><td>Chọn đối tượng rồi dùng <b>Ctrl+C</b>, <b>Ctrl+V</b>; xoá bằng biểu tượng thùng rác trên thanh công cụ của đối tượng hoặc phím <b>Delete</b></td></tr>
+  <tr><td>Di chuyển cả khối</td><td>Kéo biểu tượng sáu chấm ở mép trái của phần lên hoặc xuống</td></tr>
+  <tr><td>Đổi nền khối</td><td>Biểu tượng bảng màu <b>Nền phần</b>: Bình thường, Nhấn mạnh 1, Nhấn mạnh 2 hoặc Hình ảnh</td></tr>
+  <tr><td>Nhân bản, xoá khối</td><td>Biểu tượng <b>Nhân bản phần</b> (tạo khối giống hệt ngay bên dưới, rồi sửa nội dung) và <b>Xoá phần</b></td></tr>
+</table></div>
+<p>Nhân bản khối 2 là cách nhanh để làm thêm khối cho các vùng khác (Hội An, Bản Đôn, Đồng Tháp Mười,...) với cùng một bố cục, giúp trang đồng đều.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Muốn chèn một bản đồ chỉ vị trí phố cổ Hội An vào phần thân trang, em dùng lệnh nào?</li>
+  <li>Em đã làm xong khối giới thiệu Mù Cang Chải và muốn làm khối Hội An có cùng bố cục. Cách nào nhanh nhất?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Bảng chọn Chèn → <b>Bản đồ</b> (nhóm tư liệu từ ứng dụng Google), gõ tìm “Hội An”, chọn địa điểm rồi chèn. Cũng có thể dùng lệnh <b>Nhúng</b> với mã nhúng lấy từ Google Maps.</p>
+<p>2. Dùng <b>Nhân bản phần</b> cho khối Mù Cang Chải, sau đó thay ảnh và sửa tiêu đề, đoạn văn thành nội dung về Hội An.</p></details>
+
+<h2>3. Xây dựng chân trang</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 2. Tạo chân trang.</b> Thêm chân trang cho trang web, ghi thông tin liên hệ của nhóm làm trang và tuyên bố bản quyền.</div>
+<p><b>Bước 1:</b> Di chuyển xuống cuối trang, đưa con trỏ chuột vào vùng dưới phần cuối cùng: nút <b>Thêm chân trang</b> hiện ra.</p>
+<p><b>Bước 2:</b> Nháy <b>Thêm chân trang</b>: một hộp văn bản chân trang xuất hiện.</p>
+<p><b>Bước 3:</b> Gõ nội dung, ví dụ: “Trang web <i>Việt Nam – Vẻ đẹp tiềm ẩn</i> do nhóm học sinh lớp 12A1 thực hiện. Liên hệ: (email của nhóm). © 2026 – Ảnh và bài viết thuộc nhóm thực hiện, ghi rõ nguồn khi chia sẻ.” Định dạng cỡ chữ nhỏ, căn giữa; có thể chèn liên kết tới trang mạng xã hội của nhóm.</p>
+<p>Chân trang <b>dùng chung cho mọi trang</b> của trang web: sửa ở một trang thì các trang khác cũng thay đổi. Nếu muốn, có thể ẩn chân trang trên từng trang riêng bằng nút ẩn/hiện chân trang khi chọn vùng chân trang. Ngoài ra, bảng chọn <b>Giao diện</b> có thể đổi màu, kiểu chữ chung cho cả đầu, thân và chân trang.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Bảng chọn <b>Chèn</b> có ba nhóm lệnh: chèn đối tượng cơ bản (Hộp văn bản, Hình ảnh, Nhúng, Drive); thành phần nội dung (bố cục, nút, đường phân cách, băng chuyền hình ảnh,...); tư liệu từ ứng dụng Google (YouTube, Lịch, Bản đồ, Tài liệu, Trang trình bày, Trang tính, Biểu mẫu, Biểu đồ).</li>
+  <li>Phần thân trang gồm nhiều khối (phần). Thiết lập cấu trúc các khối trước (hộp văn bản, bố cục), rồi đưa nội dung vào từng khối.</li>
+  <li>Đối tượng có thể thay đổi kích thước, di chuyển (kéo thả), sao chép, xoá; khối có thể kéo đổi vị trí, đổi nền, nhân bản, xoá.</li>
+  <li>Chân trang: cuối trang → <b>Thêm chân trang</b> → nhập thông tin liên hệ, bản quyền. Chân trang dùng chung cho mọi trang.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Chèn ảnh quá lớn (vài chục MB): trang tải chậm. Nên thu nhỏ ảnh trước khi tải lên.</li>
+  <li>Lấy ảnh, video trên mạng mà không ghi nguồn hoặc không được phép dùng: vi phạm bản quyền. Ưu tiên tư liệu tự chụp hoặc tư liệu cho phép sử dụng, ghi nguồn ở chú thích hoặc chân trang.</li>
+  <li>Kéo đối tượng thả nhầm vào khối khác, làm lệch bố cục: dùng <b>Ctrl+Z</b> (Hoàn tác) hoặc nút Hoàn tác trên thanh trên cùng.</li>
+  <li>Gõ thông tin liên hệ vào hộp văn bản cuối trang chủ thay vì dùng Thêm chân trang: thông tin chỉ có ở trang chủ, các trang khác không có.</li>
+  <li>Quên rằng mọi thay đổi chỉ hiện với người xem sau khi <b>Xuất bản</b> lại trang web.</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<p>Chèn thêm vào phần thân trang chủ một số thành phần nội dung khác từ nhóm tư liệu của ứng dụng Google, ví dụ một video YouTube giới thiệu cảnh đẹp Việt Nam, một trang tính, một lịch sự kiện văn hoá.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li>Chèn → <b>YouTube</b>: gõ từ khoá tìm video hoặc dán đường liên kết video, chọn video → <b>Chèn</b>. Kéo góc khung để chỉnh kích thước.</li>
+  <li>Chèn → <b>Trang tính</b>: chọn trang tính trong Google Drive (ví dụ bảng “Một số lễ hội theo vùng miền”) → <b>Chèn</b>.</li>
+  <li>Chèn → <b>Lịch</b>: chọn lịch Google (ví dụ lịch các ngày lễ) → <b>Chèn</b>.</li>
+  <li>Chỉ đưa vào những tư liệu phù hợp với dàn ý trang chủ; tư liệu chi tiết để ở các trang vùng miền (Bài 26).</li>
+</ol></details>
+
+<h2>5. Vận dụng</h2>
+<p>Với đề tài “Những bài ca đi cùng năm tháng” (đã phân tích ở phần Vận dụng của Bài 23 và làm phần đầu trang ở Bài 24), hãy xây dựng phần thân và chân trang cho trang chủ.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ul>
+  <li><b>Khối 1</b> (Hộp văn bản): lời giới thiệu mục đích trang web – giới thiệu những ca khúc, nhạc sĩ, ca sĩ gắn với các giai đoạn đấu tranh và xây dựng đất nước.</li>
+  <li><b>Khối 2</b> (bố cục ảnh – chữ): giới thiệu ngắn một ca khúc tiêu biểu (ví dụ “Tiến về Hà Nội” của Văn Cao) kèm ảnh minh hoạ; nhân bản khối để giới thiệu thêm ca khúc khác.</li>
+  <li><b>Khối 3</b> (Chèn → YouTube): video một bản thu âm ca khúc; có thể dùng <b>Đường phân cách</b> để ngăn các khối.</li>
+  <li><b>Chân trang</b>: tên nhóm thực hiện, email liên hệ, tuyên bố bản quyền, ghi nguồn tư liệu âm nhạc.</li>
+</ul></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Khung bên phải cửa sổ thiết kế Google Sites có những bảng chọn nào?</li>
+  <li>Kể các lệnh trong nhóm chèn đối tượng cơ bản của bảng chọn Chèn.</li>
+  <li>Lệnh Nhúng dùng để làm gì?</li>
+  <li>Muốn tạo nhanh một khối có ảnh bên trái, chữ bên phải, em dùng gì?</li>
+  <li>Làm thế nào để thay đổi kích thước một hình ảnh đã chèn?</li>
+  <li>Biểu tượng Nhân bản phần có tác dụng gì?</li>
+  <li>Nêu cách thêm chân trang. Chân trang thường chứa những thông tin gì?</li>
+  <li>Sửa nội dung chân trang ở trang chủ thì chân trang của các trang khác có thay đổi không?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Ba bảng chọn: Chèn, Trang, Giao diện.</li>
+  <li>Hộp văn bản, Hình ảnh, Nhúng, Drive.</li>
+  <li>Đưa nội dung từ ứng dụng hoặc trang web khác vào trang (theo URL hoặc mã nhúng), ví dụ dự báo thời tiết, trình phát nhạc.</li>
+  <li>Một <b>bố cục</b> dựng sẵn có ô ảnh và ô văn bản cạnh nhau (nhóm thành phần nội dung của bảng chọn Chèn).</li>
+  <li>Nháy chọn ảnh, kéo các nút tròn ở cạnh hoặc góc khung viền.</li>
+  <li>Tạo một khối giống hệt ngay bên dưới khối đang chọn, để sửa nội dung mà vẫn giữ bố cục.</li>
+  <li>Di chuyển xuống cuối trang, nháy <b>Thêm chân trang</b>, gõ nội dung. Thường chứa: thông tin liên hệ, tuyên bố bản quyền, giới thiệu thương hiệu, liên kết mạng xã hội, thông tin bảo mật.</li>
+  <li>Có. Chân trang dùng chung cho mọi trang của trang web.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai24.html">← Bài 24. Xây dựng phần đầu trang web</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 25 ›</a>
+  <a href="tin12-bai26.html">Bài 26. Liên kết và thanh điều hướng →</a>
+</nav>
+</main>
+</body>
+</html>

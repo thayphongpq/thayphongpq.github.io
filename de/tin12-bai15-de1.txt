@@ -1,0 +1,217 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Hệ màu RGB tạo mỗi màu từ ba màu cơ bản nào?
+A. Vùng màu, độ bão hoà, độ sáng.
+B. Đỏ, vàng, xanh lam.
+C. Đen, trắng, xám.
+*D. Đỏ (Red), xanh lục (Green), xanh lam (Blue).
+Lời giải: RGB là viết tắt của Red, Green, Blue. Vùng màu, độ bão hoà, độ sáng là ba yếu tố của hệ màu HSL.
+
+Câu 2. Trong hệ màu RGB, mỗi thành phần R, G, B nhận giá trị nguyên trong khoảng nào?
+A. Từ 0 đến 100.
+B. Từ 1 đến 256.
+C. Từ 0 đến 360.
+*D. Từ 0 đến 255.
+Lời giải: Mỗi thành phần dùng 8 bit nên có 256 giá trị, từ 0 đến 255.
+
+Câu 3. Hệ màu RGB biểu diễn được tất cả bao nhiêu màu?
+A. 256 màu.
+*B. 16 777 216 màu.
+C. 765 màu.
+D. 65 536 màu.
+Lời giải: Mỗi thành phần có 256 giá trị nên có 256 × 256 × 256 = 2^24 = 16 777 216 màu.
+
+Câu 4. Trong mã màu dạng `#rrggbb`, mỗi cặp kí tự rr, gg, bb là
+A. phần trăm của màu đó.
+B. một số có 2 chữ số trong hệ 10, từ 00 đến 99.
+C. tên viết tắt của màu bằng tiếng Anh.
+*D. một số có 2 chữ số trong hệ 16, từ 00 đến FF.
+Lời giải: Mỗi thành phần R, G, B (0 đến 255) được viết bằng 2 chữ số hệ 16 (00 đến FF).
+
+Câu 5. Trong hệ màu HSL, thành phần H (Hue) là
+A. độ sáng, từ 0% đến 100%.
+*B. vùng màu, là góc trên vòng tròn màu từ 0 đến 360.
+C. độ bão hoà, từ 0% đến 100%.
+D. độ trong suốt, từ 0 đến 1.
+Lời giải: Hue là vùng màu (0 là đỏ, 120 là xanh lục, 240 là xanh lam); S là độ bão hoà, L là độ sáng.
+
+Câu 6. Trong hệ màu HSL, thành phần S (Saturation) cho biết
+A. vùng màu.
+B. độ sáng của màu.
+*C. độ bão hoà (độ đậm đặc) của màu.
+D. kích thước của chữ.
+Lời giải: Saturation là độ bão hoà: 0% màu biến thành xám, 100% màu đầy đủ nhất.
+
+Câu 7. Trong hàm hsl, khi độ sáng (Lightness) bằng 0% thì ta được màu gì?
+A. Trắng.
+B. Xám.
+C. Màu chuẩn của vùng màu đó.
+*D. Đen.
+Lời giải: Độ sáng 0% cho màu đen, 100% cho màu trắng, 50% cho màu chuẩn nhất.
+
+Câu 8. Thuộc tính CSS nào dùng để đặt màu nền cho phần tử?
+*A. background-color
+B. border-color
+C. color
+D. font-color
+Lời giải: background-color là màu nền; color là màu chữ; border-color là màu khung viền.
+
+Câu 9. Giá trị `rgb(255, 0, 0)` là màu gì?
+A. Xanh lam.
+B. Xanh lục.
+*C. Đỏ.
+D. Trắng.
+Lời giải: Thành phần đỏ lớn nhất (255), hai thành phần còn lại bằng 0 nên được màu đỏ thuần.
+
+Câu 10. Mã màu `#FFFFFF` là màu gì?
+A. Đen.
+B. Đỏ.
+*C. Trắng.
+D. Vàng.
+Lời giải: FF = 255; cả ba thành phần đều lớn nhất, tức rgb(255, 255, 255) là màu trắng. #000000 là màu đen.
+
+Câu 11. Màu cam rgb(255, 165, 0) được viết dưới dạng mã hexa là
+A. `#FF1650`
+B. `#255165`
+C. `#A5FF00`
+*D. `#FFA500`
+Lời giải: Đổi sang hệ 16: 255 = FF, 165 = A5 (10 × 16 + 5), 0 = 00. Ghép lại được #FFA500.
+
+Câu 12. Giá trị `hsl(120, 100%, 50%)` cho màu gì?
+*A. Xanh lục tươi (lime).
+B. Đỏ.
+C. Xanh lam.
+D. Vàng.
+Lời giải: Vùng màu 120 là xanh lục; độ bão hoà 100%, độ sáng 50% cho màu chuẩn nhất, tức rgb(0, 255, 0).
+
+Câu 13. Trong hệ màu RGB, màu xám có ba thành phần R, G, B bằng nhau. Có bao nhiêu màu xám (kể cả đen và trắng)?
+A. 255
+*B. 256
+C. 128
+D. 16
+Lời giải: Các màu rgb(k, k, k) với k từ 0 đến 255, tức có 256 màu.
+
+Câu 14. Phát biểu nào đúng về thuộc tính border?
+A. border được kế thừa, khung viền của p tự xuất hiện quanh các phần tử con.
+B. border chỉ đặt được màu, không đặt được độ dày.
+*C. border không có tính kế thừa.
+D. border chỉ dùng được cho thẻ body.
+Lời giải: Khung viền của một phần tử không được truyền cho các phần tử con; muốn phần tử con có khung thì phải viết mẫu riêng.
+
+Câu 15. Bộ chọn `E F` (có dấu cách giữa E và F) áp dụng cho
+*A. mọi F là con hoặc cháu (ở cấp bất kì) của E.
+B. chỉ những F là con trực tiếp của E.
+C. cả phần tử E và phần tử F.
+D. F đứng ngay sau E.
+Lời giải: E F là quan hệ con cháu: F nằm trong E ở cấp bất kì. Áp dụng cho cả E và F phải viết E, F.
+
+Câu 16. Bộ chọn `E > F` áp dụng cho
+A. các phần tử F đứng sau E.
+B. các phần tử F là con hoặc cháu của E.
+*C. các phần tử F là con trực tiếp của E.
+D. phần tử E chứa F.
+Lời giải: Dấu > biểu thị quan hệ cha con trực tiếp; mẫu áp dụng cho F.
+
+Câu 17. Bộ chọn `E + F` áp dụng cho
+*A. phần tử F đứng ngay sau E, cùng phần tử cha với E.
+B. mọi F đứng sau E, cùng phần tử cha.
+C. cả E và F.
+D. F nằm bên trong E.
+Lời giải: E + F là quan hệ anh em liền kề: F phải đứng ngay sau E. Mọi F đứng sau E (không cần liền kề) là E ~ F.
+
+Câu 18. Cho mã HTML:
+```html
+<p>Năm 1989, <em>nhà khoa học</em> <strong>Tim Berners-Lee</strong>
+đề xuất ý tưởng World Wide Web khi làm việc tại <strong>CERN</strong>.</p>
+```
+và mẫu `em ~ strong {color: red;}`. Những chữ nào có màu đỏ?
+A. Chỉ "nhà khoa học".
+*B. "Tim Berners-Lee" và "CERN".
+C. Chỉ "Tim Berners-Lee".
+D. Cả đoạn văn.
+Lời giải: Hai phần tử strong đều là anh em đứng sau em (cùng cha là p), nên cả hai được chọn. Mẫu không áp dụng cho em.
+
+Câu 19. Với mã HTML ở câu trên, nếu thay mẫu bằng `em + strong {color: red;}` thì những chữ nào có màu đỏ?
+*A. Chỉ "Tim Berners-Lee".
+B. "Tim Berners-Lee" và "CERN".
+C. Chỉ "CERN".
+D. Không có chữ nào.
+Lời giải: Chỉ strong đứng ngay sau em được chọn. Ngay trước strong "CERN" là strong "Tim Berners-Lee" chứ không phải em; phần chữ thường nằm giữa các thẻ không tính.
+
+Câu 20. Trong phần body lần lượt có các phần tử: h1, p, p. Mẫu `h1 + p {font-style: italic;}` làm cho
+*A. chỉ đoạn văn thứ nhất in nghiêng.
+B. cả hai đoạn văn in nghiêng.
+C. tiêu đề h1 và đoạn văn thứ nhất in nghiêng.
+D. chỉ đoạn văn thứ hai in nghiêng.
+Lời giải: h1 + p chọn p đứng ngay sau h1, đó là đoạn văn thứ nhất; đoạn thứ hai đứng sau một p khác.
+
+Câu 21. Cho mã HTML:
+```html
+<div>
+  <p>Đoạn A</p>
+  <section>
+    <p>Đoạn B</p>
+  </section>
+</div>
+```
+Mẫu `div > p {color: blue;}` làm cho đoạn nào có chữ xanh dương?
+A. Cả đoạn A và đoạn B.
+B. Chỉ đoạn B.
+*C. Chỉ đoạn A.
+D. Không đoạn nào.
+Lời giải: Đoạn A là con trực tiếp của div. Đoạn B là cháu của div (con của section) nên không được chọn; muốn chọn cả hai phải viết div p.
+
+Câu 22. Màu teal có giá trị rgb(0, 128, 128). Mã hexa của màu này là
+A. `#012828`
+B. `#800080`
+C. `#008888`
+*D. `#008080`
+Lời giải: 0 = 00, 128 = 80 (8 × 16). Ghép lại được #008080. #800080 là màu tím (purple).
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Ba mẫu định dạng sau đặt màu chữ cho h1:
+```css
+h1 {color: rgb(128, 0, 128);}
+h1 {color: #800080;}
+h1 {color: hsl(300, 100%, 25.1%);}
+```
+a) Ba mẫu cho cùng một màu chữ. (Đ)
+b) Mã #800080 được viết theo hệ màu HSL. (S)
+c) Số 128 viết trong hệ 16 là 80. (Đ)
+d) Đổi độ sáng trong hàm hsl thành 100% thì được màu đen. (S)
+Lời giải: a) Cả ba là màu tím (purple). b) #800080 là mã hexa của hệ RGB. c) 128 = 8 × 16 + 0. d) Độ sáng 100% cho màu trắng; 0% mới là đen.
+
+Câu 2. Cho các mẫu định dạng:
+```css
+body {color: navy; background-color: #FFFFE0;}
+p {border: 2px solid teal;}
+strong {color: white; background-color: red;}
+```
+a) Chữ thường trong các đoạn văn có màu navy. (Đ)
+b) Các chữ in đậm strong trong đoạn văn có khung viền teal do kế thừa từ p. (S)
+c) Các chữ in đậm strong có chữ trắng trên nền đỏ. (Đ)
+d) Mỗi đoạn văn có khung viền nét liền, màu teal, dày 2px. (Đ)
+Lời giải: a) p kế thừa màu chữ của body. b) border không có tính kế thừa. c) strong có mẫu riêng. d) border: 2px solid teal.
+
+Câu 3. Cho mã HTML:
+```html
+<body>
+  <h1>Lịch sử World Wide Web</h1>
+  <p>Năm 1989, <em>nhà khoa học</em> <strong>Tim Berners-Lee</strong>
+  làm việc tại <strong>CERN</strong>.</p>
+  <p>Trang web đầu tiên ra đời năm 1991.</p>
+</body>
+```
+a) Bộ chọn `p > strong` chọn cả hai phần tử strong. (Đ)
+b) Bộ chọn `em + strong` chọn cả hai phần tử strong. (S)
+c) Bộ chọn `h1 ~ p` chọn cả hai đoạn văn. (Đ)
+d) Bộ chọn `h1 + p` chọn cả hai đoạn văn. (S)
+Lời giải: a) Hai strong đều là con trực tiếp của p. b) Chỉ strong "Tim Berners-Lee" đứng ngay sau em. c) Cả hai p là anh em đứng sau h1. d) Chỉ đoạn văn thứ nhất đứng ngay sau h1.
+
+Câu 4. Các phát biểu sau về hệ màu HSL:
+a) `hsl(0, 100%, 50%)` là màu đỏ. (Đ)
+b) `hsl(240, 100%, 50%)` là màu xanh lam. (Đ)
+c) Khi độ bão hoà bằng 0%, màu trở thành màu xám. (Đ)
+d) Màu vàng được biểu diễn là `hsl(30, 100%, 50%)`. (S)
+Lời giải: a), b) Vùng màu 0 là đỏ, 240 là xanh lam. c) Độ bão hoà 0% làm mất màu, chỉ còn xám (đậm nhạt theo độ sáng). d) Màu vàng có vùng màu 60: hsl(60, 100%, 50%).

@@ -1,0 +1,210 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thuộc tính của thẻ HTML được đặt ở đâu?
+*A. Trong thẻ bắt đầu, sau tên thẻ.
+B. Trong thẻ kết thúc, trước tên thẻ.
+C. Ở dòng đầu tiên của tệp, trước `<!DOCTYPE html>`.
+D. Giữa thẻ bắt đầu và thẻ kết thúc, cùng với nội dung.
+Lời giải: Thuộc tính viết trong thẻ bắt đầu, sau tên thẻ, ví dụ <meta charset="utf-8">.
+
+Câu 2. Cú pháp viết một thuộc tính của thẻ là
+A. `tên_thuộc_tính: "giá trị";`
+B. `"giá trị" = tên_thuộc_tính`
+*C. `tên_thuộc_tính="giá trị"`
+D. `(tên_thuộc_tính, giá trị)`
+Lời giải: Thuộc tính viết dạng tên_thuộc_tính="giá trị". Dấu hai chấm và chấm phẩy dùng bên trong giá trị của thuộc tính style.
+
+Câu 3. Khi một thẻ có nhiều thuộc tính, các thuộc tính được ngăn cách bởi
+*A. dấu cách.
+B. dấu phẩy.
+C. dấu gạch chéo.
+D. dấu chấm phẩy.
+Lời giải: Ví dụ <img src="hoa.png" alt="Hoa sen">: hai thuộc tính src và alt cách nhau bởi dấu cách.
+
+Câu 4. HTML có bao nhiêu mức thẻ tiêu đề?
+*A. 6 mức, từ h1 đến h6.
+B. 3 mức, từ h1 đến h3.
+C. 5 mức, từ h1 đến h5.
+D. 10 mức, từ h1 đến h10.
+Lời giải: Thẻ tiêu đề <hx>…</hx> với x = 1, 2, 3, 4, 5, 6.
+
+Câu 5. Thẻ tiêu đề nào hiển thị chữ to nhất (theo mặc định của trình duyệt)?
+A. `<h3>`
+B. `<p>`
+C. `<h6>`
+*D. `<h1>`
+Lời giải: h1 là tiêu đề cấp cao nhất, chữ to nhất; h6 nhỏ nhất.
+
+Câu 6. Thẻ nào dùng để tạo một đoạn văn bản, có khoảng trống trước và sau đoạn?
+A. `<hr>`
+B. `<br>`
+*C. `<p>`
+D. `<span>`
+Lời giải: <p>…</p> tạo đoạn văn. br chỉ xuống dòng, span là khối nhỏ trong dòng, hr là đường kẻ ngang.
+
+Câu 7. Muốn xuống dòng trong cùng một đoạn văn, dùng thẻ nào?
+A. `<div>`
+*B. `<br>`
+C. `<h1>`
+D. `<hr>`
+Lời giải: <br> là thẻ đơn dùng để xuống dòng, không tạo đoạn mới.
+
+Câu 8. Thẻ `<hr>` dùng để
+A. tạo tiêu đề.
+B. tạo chỉ số trên.
+C. in đậm chữ.
+*D. tạo đường kẻ ngang.
+Lời giải: hr là thẻ đơn tạo đường kẻ ngang, thường để phân tách các phần nội dung.
+
+Câu 9. Thẻ `<span>` thường được dùng để
+*A. đánh dấu một vài chữ nằm trong dòng để định dạng riêng, ví dụ đổi màu.
+B. tạo tiêu đề cấp 1.
+C. chèn một đường kẻ ngang.
+D. tạo một trang web mới.
+Lời giải: span là khối nhỏ nằm trong dòng (inline); kết hợp với thuộc tính style để định dạng riêng vài chữ.
+
+Câu 10. Trình duyệt hiển thị đoạn mã sau thành mấy dòng?
+```html
+<h2>Ôn tập</h2>
+<p>Dòng một<br>Dòng hai<br>Dòng ba</p>
+<p>Dòng bốn</p>
+```
+*A. 5 dòng.
+B. 4 dòng.
+C. 6 dòng.
+D. 3 dòng.
+Lời giải: Tiêu đề h2 (1 dòng), đoạn thứ nhất có 2 thẻ br nên thành 3 dòng, đoạn thứ hai 1 dòng: tổng 5 dòng.
+
+Câu 11. Đoạn mã sau được trình duyệt hiển thị như thế nào?
+```html
+<p>Học
+   tập
+   chăm chỉ</p>
+```
+A. Không hiển thị gì.
+*B. Một dòng: Học tập chăm chỉ.
+C. Hai dòng: Học tập / chăm chỉ.
+D. Ba dòng: Học / tập / chăm chỉ.
+Lời giải: Trình duyệt bỏ qua dấu xuống dòng trong mã và gộp nhiều dấu cách thành một; muốn xuống dòng phải dùng <br>.
+
+Câu 12. Để hiển thị công thức hoá học H2O với số 2 là chỉ số dưới, viết mã nào?
+A. `H<small>2</small>O`
+B. `H<b>2</b>O`
+*C. `H<sub>2</sub>O`
+D. `H<sup>2</sup>O`
+Lời giải: sub là chỉ số dưới (subscript); sup là chỉ số trên.
+
+Câu 13. Mã `x<sup>2</sup> + 1` hiển thị trên trình duyệt là
+A. x2 + 1, số 2 in đậm.
+*B. x mũ 2 cộng 1, số 2 nằm cao hơn và nhỏ hơn chữ x.
+C. x chỉ số dưới 2 cộng 1.
+D. x + 2 + 1.
+Lời giải: sup tạo chỉ số trên, dùng để viết số mũ.
+
+Câu 14. Thẻ `<b>` và thẻ `<strong>` giống và khác nhau thế nào?
+*A. Đều hiển thị chữ đậm; strong còn mang ý nghĩa nội dung quan trọng, cần nhấn mạnh.
+B. Đều hiển thị chữ gạch chân.
+C. b hiển thị chữ nghiêng, strong hiển thị chữ đậm.
+D. b là thẻ đơn, strong là thẻ đôi.
+Lời giải: Hai thẻ đều làm chữ đậm; strong còn cho biết nội dung quan trọng (ý nghĩa), b chỉ thay đổi hình thức.
+
+Câu 15. Thẻ `<em>` thường hiển thị nội dung
+A. có nền vàng.
+*B. in nghiêng, đồng thời nhấn mạnh ý.
+C. nhỏ hơn chữ thường.
+D. in đậm và gạch chân.
+Lời giải: em (emphasis) nhấn mạnh, trình duyệt hiển thị chữ nghiêng.
+
+Câu 16. Mã `Giá <del>200 000</del> 150 000 đồng` hiển thị số 200 000 như thế nào?
+A. Có nền vàng.
+*B. Có đường gạch ngang qua chữ.
+C. In đậm.
+D. Là chỉ số trên.
+Lời giải: del đánh dấu nội dung bị xoá, hiển thị gạch ngang chữ.
+
+Câu 17. Đoạn mã nào hiển thị đoạn văn chữ màu đỏ?
+A. `<red><p>Cảnh báo</p></red>`
+B. `<p color="red">Cảnh báo</p>`
+*C. `<p style="color: red">Cảnh báo</p>`
+D. `<p style="color = red">Cảnh báo</p>`
+Lời giải: Màu chữ đặt bằng đặc tính color trong thuộc tính style, viết dạng đặc_tính: giá_trị.
+
+Câu 18. Muốn đoạn văn có cỡ chữ 20 điểm ảnh, viết thuộc tính nào?
+A. `size="font 20"`
+B. `style="font-family: 20px"`
+C. `style="text-size: 20"`
+*D. `style="font-size: 20px"`
+Lời giải: Đặc tính font-size đặt cỡ chữ, giá trị cần có đơn vị, ví dụ 20px. font-family là phông chữ.
+
+Câu 19. Muốn căn giữa một dòng tiêu đề, dùng đặc tính nào trong thuộc tính style?
+A. `color: center`
+*B. `text-align: center`
+C. `font-family: center`
+D. `text-decoration: center`
+Lời giải: text-align căn lề với các giá trị left, right, center, justify.
+
+Câu 20. Đặc tính nào trong thuộc tính style dùng để gạch chân chữ?
+A. `color: underline`
+B. `text-align: underline`
+C. `font-size: underline`
+*D. `text-decoration: underline`
+Lời giải: text-decoration nhận các giá trị underline (gạch chân), line-through (gạch ngang), overline, none.
+
+Câu 21. So sánh hai dòng mã sau:
+```html
+<p style="color: red; font-size: 15px">Kiểu 1</p>
+<p style="color: rgb(255, 0, 0); font-size: 10px">Kiểu 2</p>
+```
+Nhận xét nào đúng?
+A. Kiểu 1 màu đỏ, Kiểu 2 màu xanh.
+B. Kiểu 2 to hơn Kiểu 1.
+*C. Hai dòng cùng màu đỏ, chữ Kiểu 1 to hơn chữ Kiểu 2.
+D. Hai dòng cùng cỡ chữ, khác màu.
+Lời giải: red và rgb(255, 0, 0) là cùng màu đỏ, chỉ khác cách viết; 15px lớn hơn 10px.
+
+Câu 22. Bạn Minh viết `<p style="color: blue font-size: 18px">Xin chào</p>` nhưng chữ không đổi màu, không đổi cỡ. Lỗi ở đâu?
+A. Thẻ p không có thuộc tính style.
+B. Không được đặt hai đặc tính trong cùng một thuộc tính style.
+C. Màu blue không tồn tại trong HTML.
+*D. Thiếu dấu chấm phẩy ngăn cách hai đặc tính color và font-size.
+Lời giải: Các cặp đặc tính phải cách nhau bởi dấu ;. Viết đúng: style="color: blue; font-size: 18px".
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho đoạn mã:
+```html
+<h1>Câu lạc bộ Tin học</h1>
+<hr>
+<p>Lịch sinh hoạt: <b>thứ Sáu</b><br>Địa điểm: <i>phòng máy 2</i></p>
+```
+a) Dòng “Câu lạc bộ Tin học” hiển thị chữ to, đậm. (Đ)
+b) Giữa tiêu đề và đoạn văn có một đường kẻ ngang. (Đ)
+c) Chữ “phòng máy 2” được in đậm. (S)
+d) Đoạn văn p hiển thị trên một dòng duy nhất. (S)
+Lời giải: a) h1 là tiêu đề lớn nhất, in đậm. b) hr tạo đường kẻ ngang. c) “phòng máy 2” nằm trong thẻ i nên in nghiêng; “thứ Sáu” mới in đậm. d) Thẻ br làm đoạn văn hiển thị thành hai dòng.
+
+Câu 2. Bạn Hà cần viết các công thức trên trang web.
+a) Viết `CO<sub>2</sub>` để hiển thị công thức khí cacbonic với chỉ số dưới. (Đ)
+b) Viết `a<sup>2</sup> + b<sup>2</sup>` để hiển thị tổng bình phương của a và b. (Đ)
+c) Viết `H<sup>2</sup>O` để hiển thị đúng công thức của nước. (S)
+d) Thẻ sub và sup là thẻ đơn, không cần thẻ kết thúc. (S)
+Lời giải: a) sub tạo chỉ số dưới. b) sup tạo chỉ số trên (số mũ). c) Chỉ số trong công thức hoá học là chỉ số dưới, phải dùng sub. d) sub, sup là thẻ đôi.
+
+Câu 3. Về thuộc tính style:
+a) Giá trị của thuộc tính style gồm các cặp đặc_tính: giá_trị cách nhau bởi dấu chấm phẩy. (Đ)
+b) `color: #FF0000` và `color: red` cho cùng một màu chữ. (Đ)
+c) `text-align: justify` làm chữ gạch chân. (S)
+d) Đặc tính font-family dùng để đặt cỡ chữ. (S)
+Lời giải: a) Ví dụ style="color: red; font-size: 15px". b) #FF0000 là mã hex của màu đỏ. c) justify là căn đều hai bên; gạch chân dùng text-decoration: underline. d) font-family đặt phông chữ; cỡ chữ dùng font-size.
+
+Câu 4. Một bạn viết đoạn mã trình bày văn bản như sau:
+```html
+<h2 style="text-align: center">Nước và sự sống</h2>
+<p><b>Nước</b> có công thức <b>H<sub>2</sub>O</b>.<br>
+<span style="color: red">Hãy tiết kiệm nước!</span></p>
+```
+a) Tiêu đề “Nước và sự sống” được căn giữa. (Đ)
+b) Câu “Hãy tiết kiệm nước!” hiển thị màu đỏ ở dòng thứ hai của đoạn văn. (Đ)
+c) Chữ “Nước” ở đầu đoạn văn được in nghiêng. (S)
+d) Thẻ span làm câu “Hãy tiết kiệm nước!” tách thành một đoạn văn mới, cách xa dòng trên. (S)
+Lời giải: a) text-align: center. b) br xuống dòng, span có color: red. c) “Nước” nằm trong b nên in đậm. d) span là khối trong dòng, không tạo đoạn mới; câu xuống dòng là do br nên nằm sát dòng trên.

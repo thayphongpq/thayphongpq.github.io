@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 14. Định dạng văn bản bằng CSS – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 14</small>Định dạng văn bản bằng CSS</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, và bài giảng của thầy. Số hiệu hình trên trang này do trang web đánh, có thể khác SGK.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Dùng được CSS để định dạng phông chữ: họ phông, cỡ chữ, kiểu chữ, độ đậm.</li>
+  <li>Định dạng được màu chữ và các thuộc tính dòng văn bản: chiều cao dòng, thụt lề, căn lề, gạch chân.</li>
+  <li>Hiểu tính kế thừa của CSS, thứ tự áp dụng các mẫu và ý nghĩa của kí hiệu <code>*</code>, <code>!important</code>.</li>
+  <li>Thiết lập được các mẫu CSS để trình bày một trang văn bản theo yêu cầu.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Quan sát một trang báo điện tử: tiêu đề và đoạn văn khác nhau ở những điểm nào về phông chữ, cỡ chữ, màu chữ, căn lề? Em đoán CSS cần những “thuộc tính” nào để làm được như vậy?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Tiêu đề thường cỡ lớn, đậm, có thể dùng phông không chân và màu nổi; đoạn văn cỡ vừa, có thể dùng phông có chân, thụt đầu dòng, căn đều hai bên, khoảng cách dòng thoáng. CSS có các nhóm thuộc tính tương ứng: <b>phông chữ</b> (font-family, font-size, font-style, font-weight), <b>màu chữ</b> (color) và <b>dòng văn bản</b> (line-height, text-indent, text-align, text-decoration).</p></details></div>
+
+<h2>1. Định dạng văn bản bằng CSS</h2>
+<h3>a) Định dạng phông chữ</h3>
+<p><b>Họ phông chữ – font-family.</b> Liệt kê một hoặc nhiều tên phông, cách nhau bởi dấu phẩy. Trình duyệt dùng phông đầu tiên mà máy có; tên phông có dấu cách đặt trong dấu nháy. Cuối danh sách nên ghi một <b>họ phông chung</b> để dự phòng.</p>
+<pre><code>h1 {font-family: Times, "Times New Roman", Tahoma, serif;}</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h14-1.svg" width="520" height="262" alt="Bảng năm dòng, mỗi dòng gồm tên họ phông, chữ mẫu Tin học 12 – CSS viết bằng phông đó, và đặc điểm. serif, ví dụ Times New Roman: có chân (nét đuôi). sans-serif, ví dụ Arial, Tahoma: không chân. monospace, ví dụ Courier New: các kí tự rộng bằng nhau. cursive, ví dụ Brush Script MT: giống chữ viết tay. fantasy, ví dụ Impact: kiểu trang trí."><figcaption>Hình 14.1. Năm họ phông chữ chung của CSS (chữ mẫu hiển thị theo phông có trên máy em)</figcaption></figure>
+
+<p><b>Cỡ chữ – font-size.</b> Cỡ chữ mặc định của trình duyệt thường là <b>16px</b>. Có thể dùng các đơn vị:</p>
+<div class="bang"><table>
+  <tr><th>Đơn vị</th><th>Ý nghĩa</th><th>Ví dụ</th></tr>
+  <tr><td><code>cm</code>, <code>mm</code>, <code>in</code></td><td>Đơn vị độ dài tuyệt đối; 1in = 2,54cm</td><td><code>font-size: 1cm;</code></td></tr>
+  <tr><td><code>px</code></td><td>Điểm ảnh, 1px = 1/96in</td><td><code>font-size: 20px;</code></td></tr>
+  <tr><td><code>pt</code></td><td>Point, 1pt = 1/72in (như cỡ chữ trong Word)</td><td><code>font-size: 12pt;</code></td></tr>
+  <tr><td><code>em</code></td><td>Tương đối, so với cỡ chữ của phần tử cha</td><td><code>font-size: 1.5em;</code></td></tr>
+  <tr><td><code>%</code></td><td>Tương đối, phần trăm cỡ chữ của phần tử cha</td><td><code>font-size: 200%;</code></td></tr>
+  <tr><td>Từ khoá</td><td>xx-small, x-small, small, <b>medium</b> (= 16px), large, x-large, xx-large</td><td><code>font-size: large;</code></td></tr>
+</table></div>
+<p>Ví dụ, phần tử cha có cỡ chữ 16px thì <code>1.5em</code> = 1,5 × 16 = 24px, <code>200%</code> = 2 × 16 = 32px. Nếu phần tử cha có cỡ chữ 20px thì <code>1.5em</code> = 30px, <code>200%</code> = 40px.</p>
+
+<p><b>Kiểu chữ – font-style:</b> <code>normal</code> (chữ thường), <code>italic</code> (chữ nghiêng), <code>oblique</code> (chữ xiên).</p>
+<p><b>Độ đậm – font-weight:</b> <code>normal</code> (thường), <code>bold</code> (đậm), hoặc các số <code>100</code>, <code>200</code>, ..., <code>900</code> (càng lớn càng đậm; normal ứng với 400, bold ứng với 700).</p>
+<pre><code>p {font-size: 1.5em;}
+em {font-style: italic;}
+strong {font-weight: normal;}   /* chữ trong thẻ strong không còn đậm */
+h3 {font-weight: 900;}</code></pre>
+
+<h3>b) Định dạng màu chữ</h3>
+<p>Thuộc tính <code>color</code> đặt màu chữ. Giá trị có thể là tên màu, mã hexa, hàm <code>rgb()</code> hoặc <code>hsl()</code> (học kĩ ở Bài 15). Bốn cách sau cho cùng màu xanh lá:</p>
+<pre><code>h1 {color: lime;}
+h1 {color: #00ff00;}
+h1 {color: rgb(0, 255, 0);}
+h1 {color: hsl(120, 100%, 50%);}</code></pre>
+
+<h3>c) Định dạng dòng văn bản</h3>
+<div class="bang"><table>
+  <tr><th>Thuộc tính</th><th>Ý nghĩa</th><th>Giá trị thường dùng</th></tr>
+  <tr><td><code>line-height</code></td><td>Chiều cao dòng (khoảng cách giữa các dòng)</td><td>Số nhân (<code>1.5</code>, <code>2</code>, <code>3</code>: bằng số đó nhân cỡ chữ), độ dài (<code>24px</code>, <code>1em</code>), phần trăm (<code>200%</code>)</td></tr>
+  <tr><td><code>text-indent</code></td><td>Thụt lề dòng đầu tiên của đoạn</td><td><code>10px</code>, <code>2em</code>, <code>5%</code> (so với chiều rộng khối chứa)</td></tr>
+  <tr><td><code>text-align</code></td><td>Căn lề</td><td><code>left</code> (trái), <code>right</code> (phải), <code>center</code> (giữa), <code>justify</code> (đều hai bên)</td></tr>
+  <tr><td><code>text-decoration</code></td><td>Đường kẻ trang trí chữ</td><td><code>underline</code> (gạch chân), <code>overline</code> (gạch trên), <code>line-through</code> (gạch ngang), <code>none</code> (không kẻ)</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin12-h14-2.svg" width="520" height="290" alt="Bên trái là một đoạn văn bốn dòng vẽ bằng các thanh xám; dòng đầu lùi vào, mũi tên ghi text-indent: thụt lề dòng đầu; mũi tên hai đầu giữa hai dòng ghi line-height: chiều cao dòng; dưới ghi Đoạn văn: text-indent: 2em; line-height: 2. Bên phải là bốn ô nhỏ minh hoạ text-align: left, center, right, justify. Phía dưới là text-decoration với bốn chữ mẫu: gạch chân (underline), gạch trên (overline), gạch ngang (line-through), không gạch (none)."><figcaption>Hình 14.2. Các thuộc tính định dạng dòng văn bản</figcaption></figure>
+<pre><code>p {line-height: 2; text-indent: 2em;}
+a {text-decoration: none;}      /* bỏ gạch chân của liên kết */</code></pre>
+<p>Với chữ cỡ 16px: <code>line-height: 2</code> cho dòng cao 2 × 16 = 32px; <code>line-height: 3em</code> cho dòng cao 48px; <code>line-height: 100%</code> cho dòng cao 16px.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Giải thích các mẫu định dạng sau:
+<pre><code>h1 {color: red; text-align: center;}
+p {text-align: justify;}</code></pre></li>
+  <li>Giả sử có mẫu <code>body {color: blue;}</code>. Hãy dự đoán tác dụng của mẫu này trên một trang HTML bất kì.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Mọi tiêu đề <code>&lt;h1&gt;</code> có chữ màu đỏ, căn giữa; mọi đoạn văn <code>&lt;p&gt;</code> được căn đều hai bên.</p>
+<p>2. Toàn bộ văn bản trong trang có chữ màu xanh dương, vì các phần tử nằm trong <code>&lt;body&gt;</code> kế thừa màu chữ của body (xem mục 2). Riêng các liên kết <code>&lt;a&gt;</code> vẫn giữ màu riêng do trình duyệt quy định sẵn.</p></details>
+
+<h2>2. Tính kế thừa và thứ tự áp dụng của CSS</h2>
+<h3>a) Tính kế thừa</h3>
+<p>Các phần tử HTML lồng nhau tạo thành một <b>cây</b>: <code>&lt;html&gt;</code> chứa <code>&lt;body&gt;</code>, body chứa h1, p; p chứa strong, em,... Nếu một mẫu CSS áp dụng cho một phần tử thì nó được <b>tự động áp dụng cho các phần tử con, cháu</b> của phần tử đó, trừ khi phần tử con, cháu có mẫu định dạng riêng.</p>
+<pre><code>body {font-family: Arial, sans-serif; color: navy;}
+p {color: black;}</code></pre>
+<p>Mọi chữ trong trang dùng phông Arial (kế thừa từ body). Tiêu đề có màu navy (kế thừa), còn đoạn văn có màu đen vì p có mẫu riêng; các chữ <code>&lt;strong&gt;</code> trong đoạn văn cũng màu đen (kế thừa từ p).</p>
+<p class="trang-sgk">Lưu ý: các thuộc tính về chữ và dòng văn bản (font-..., color, line-height, text-align, text-indent) được kế thừa; các thuộc tính về khung như border, margin, padding, width <b>không</b> kế thừa (Bài 15, 16).</p>
+
+<h3>b) Thứ tự áp dụng các mẫu</h3>
+<p>Khi một phần tử có <b>nhiều mẫu định dạng</b> cùng đặt một thuộc tính (với cùng loại bộ chọn), <b>mẫu viết sau cùng</b> sẽ được áp dụng.</p>
+<pre><code>h1 {color: red;}
+h1 {color: green;}      /* h1 có màu xanh lá */</code></pre>
+
+<h3>c) Kí hiệu * và !important</h3>
+<ul>
+  <li><code>*</code> là bộ chọn áp dụng cho <b>mọi phần tử</b>, có mức ưu tiên <b>thấp nhất</b>: mẫu viết riêng cho một phần tử (h1, p,...) luôn được ưu tiên hơn mẫu <code>*</code>.</li>
+  <li><code>!important</code> viết sau giá trị (trước dấu <code>;</code>) cho khai báo đó mức ưu tiên <b>cao nhất</b>, không phụ thuộc thứ tự viết.</li>
+</ul>
+<pre><code>* {color: gray;}
+body {font-family: sans-serif;}
+h1 {text-align: left;}
+h1 {text-align: center !important;}
+h1 {text-align: right;}
+p {color: black;}</code></pre>
+<p>Kết quả: h1 căn giữa (có <code>!important</code>, dù mẫu căn phải viết sau); p màu đen (mẫu riêng của p thắng <code>*</code>); h1 màu xám (từ <code>*</code>); mọi chữ dùng phông không chân (kế thừa từ body).</p>
+<p class="trang-sgk">Lưu ý thêm: mẫu <code>*</code> nhắm trực tiếp vào từng phần tử, nên nó vẫn mạnh hơn giá trị phần tử chỉ <b>kế thừa</b> từ cha. Ở ví dụ trên, nếu bỏ mẫu <code>p {color: black;}</code> và thêm <code>body {color: blue;}</code> thì đoạn văn vẫn màu xám chứ không phải xanh. Vì vậy chỉ nên dùng <code>*</code> cho những thuộc tính muốn đặt chung cho mọi phần tử. Mức ưu tiên của các bộ chọn sẽ học kĩ ở Bài 17.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Giả sử chỉ có mẫu định dạng <code>body {font-family: serif;}</code>. Khi đó toàn bộ văn bản của trang web mặc định thể hiện với phông có chân, đúng hay sai?</li>
+  <li>Với các mẫu ở ví dụ mục c), muốn h1 căn phải thì phải sửa thế nào?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. <b>Đúng.</b> Mọi phần tử trong body kế thừa họ phông serif (có chân) của body, trừ phần tử có mẫu định dạng phông riêng. (Ngoại lệ do trình duyệt quy định sẵn: chữ trong các thẻ như <code>&lt;code&gt;</code>, <code>&lt;pre&gt;</code> mặc định dùng phông monospace; các ô nhập, nút của biểu mẫu dùng phông riêng của hệ điều hành.)</p>
+<p>2. Bỏ <code>!important</code> ở mẫu căn giữa (khi đó mẫu căn phải viết sau cùng được áp dụng), hoặc viết <code>h1 {text-align: right !important;}</code> ở sau mẫu đó.</p></details>
+
+<h2>3. Thực hành</h2>
+<p><b>Nhiệm vụ 1.</b> Tạo trang web “Lịch sử CSS” gồm một tiêu đề h1, hai tiêu đề h2 và các đoạn văn. Yêu cầu trình bày:</p>
+<ul>
+  <li>Toàn bộ văn bản, trừ tiêu đề, dùng phông chữ có chân.</li>
+  <li>Các tiêu đề căn trái, cỡ chữ 16px, màu đỏ, phông chữ không chân.</li>
+  <li>Các đoạn văn thụt lề dòng đầu 2em (khoảng 2 kí tự), căn trái.</li>
+</ul>
+<p><b>Bước 1.</b> Mở Notepad (hoặc Notepad++, VS Code), gõ mã dưới đây, lưu với tên <b>lich-su-css.html</b>, bảng mã UTF-8.</p>
+<p><b>Bước 2.</b> Mở tệp bằng trình duyệt để xem kết quả. Mỗi lần sửa CSS thì lưu tệp rồi nhấn F5 để tải lại trang.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Lịch sử CSS&lt;/title&gt;
+  &lt;style&gt;
+    body {font-family: "Times New Roman", serif;}
+    h1, h2 {
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      color: red;
+      text-align: left;
+    }
+    p {
+      text-align: left;
+      text-indent: 2em;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Lịch sử CSS&lt;/h1&gt;
+  &lt;p&gt;Ý tưởng về CSS do kĩ sư người Na Uy &lt;strong&gt;Håkon Wium Lie&lt;/strong&gt; đưa ra
+  năm 1994, khi làm việc cùng Tim Berners-Lee tại CERN. CSS giúp
+  &lt;em&gt;tách nội dung với hình thức&lt;/em&gt; trang web.&lt;/p&gt;
+  &lt;h2&gt;Các phiên bản đầu tiên&lt;/h2&gt;
+  &lt;p&gt;Phiên bản &lt;strong&gt;CSS1&lt;/strong&gt; chính thức ra đời năm 1996. Phiên bản CSS2
+  hoàn thành năm 1998; bản hoàn thiện CSS2.1 được công bố năm 2011.&lt;/p&gt;
+  &lt;h2&gt;Các phiên bản tiếp theo&lt;/h2&gt;
+  &lt;p&gt;Từ &lt;strong&gt;CSS3&lt;/strong&gt;, CSS được phát triển thành nhiều mô-đun riêng.
+  Tổ chức &lt;em&gt;W3C&lt;/em&gt; chịu trách nhiệm phát triển các chuẩn HTML và CSS.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+<p><b>Nhiệm vụ 2.</b> Sửa định dạng trang web ở Nhiệm vụ 1:</p>
+<ul>
+  <li>Các tiêu đề căn giữa, cỡ chữ 16px, màu xanh dương.</li>
+  <li>Các đoạn văn thụt lề dòng đầu 2em, căn đều hai bên.</li>
+  <li>Các từ in đậm, in nghiêng có cỡ chữ bằng cỡ chữ của đoạn văn chứa nó.</li>
+</ul>
+<p>Thay khối <code>&lt;style&gt;</code> bằng:</p>
+<pre><code>&lt;style&gt;
+  body {font-family: "Times New Roman", serif;}
+  h1, h2 {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: blue;
+    text-align: center;
+  }
+  p {
+    text-align: justify;
+    text-indent: 2em;
+  }
+  strong, em {font-size: 100%;}
+&lt;/style&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h14-3.svg" width="520" height="330" alt="Cửa sổ trình duyệt mở tệp lich-su-css.html. Ba tiêu đề Lịch sử CSS, Các phiên bản đầu tiên, Các phiên bản tiếp theo có chữ xanh dương, in đậm, phông không chân, căn giữa. Dưới mỗi tiêu đề là đoạn văn phông có chân, thụt đầu dòng, căn đều hai bên."><figcaption>Hình 14.3. Kết quả Nhiệm vụ 2 (hình mô phỏng)</figcaption></figure>
+<p class="trang-sgk">Ghi chú: <code>font-size: 100%</code> nghĩa là bằng cỡ chữ của phần tử cha (đoạn văn). Thẻ strong, em vốn đã có cỡ chữ như vậy, mẫu này chỉ khẳng định rõ yêu cầu; nó có tác dụng khi ở đâu đó strong, em đã bị đặt cỡ chữ khác.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Phông chữ: <code>font-family</code> (danh sách phông, cuối là họ chung serif, sans-serif, monospace, cursive, fantasy), <code>font-size</code> (px, pt, em, %, từ khoá), <code>font-style</code> (normal, italic), <code>font-weight</code> (normal, bold, 100–900).</li>
+  <li>Màu chữ: <code>color</code>. Dòng văn bản: <code>line-height</code>, <code>text-indent</code>, <code>text-align</code>, <code>text-decoration</code>.</li>
+  <li>Kế thừa: phần tử con, cháu nhận định dạng của phần tử cha, trừ khi có mẫu riêng.</li>
+  <li>Nhiều mẫu cùng loại cho một phần tử: mẫu viết sau cùng được áp dụng. <code>*</code> ưu tiên thấp nhất, <code>!important</code> ưu tiên cao nhất.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Viết số và đơn vị cách nhau (<code>16 px</code>) hoặc quên đơn vị (<code>font-size: 16;</code>): khai báo bị bỏ qua. Riêng <code>line-height</code> được phép viết số không đơn vị.</li>
+  <li>Dùng dấu phẩy thập phân (<code>1,5em</code>): CSS dùng dấu chấm, phải viết <code>1.5em</code>.</li>
+  <li>Tên phông có dấu cách mà không đặt trong nháy, hoặc quên họ phông dự phòng ở cuối danh sách.</li>
+  <li>Viết <code>! important</code> sai chỗ, ví dụ sau dấu <code>;</code>: phải viết <code>text-align: center !important;</code>.</li>
+  <li>Nhầm <code>text-align: justify</code> (căn đều) với <code>text-indent</code> (thụt lề dòng đầu).</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<p><b>1.</b> Mỗi phông chữ sau thuộc họ phông chung nào (serif, sans-serif, monospace, cursive, fantasy)? a) Times New Roman; b) Courier; c) Abadi; d) Bradley Hand ITC; e) Berlin Sans FB; f) Algerian; g) Consolas; h) Cascadia Code.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<div class="bang"><table>
+  <tr><th>Phông</th><th>Họ phông</th><th>Phông</th><th>Họ phông</th></tr>
+  <tr><td>a) Times New Roman</td><td>serif</td><td>e) Berlin Sans FB</td><td>sans-serif</td></tr>
+  <tr><td>b) Courier</td><td>monospace</td><td>f) Algerian</td><td>fantasy</td></tr>
+  <tr><td>c) Abadi</td><td>sans-serif</td><td>g) Consolas</td><td>monospace</td></tr>
+  <tr><td>d) Bradley Hand ITC</td><td>cursive</td><td>h) Cascadia Code</td><td>monospace</td></tr>
+</table></div>
+<p>Mẹo: phông có chữ “Sans” thường là không chân; phông dùng để viết mã (Courier, Consolas, Cascadia) là monospace.</p></details>
+
+<p><b>2.</b> Một đoạn văn được trình bày như sau: phông Arial, cỡ chữ 18px, chữ màu xanh dương, nghiêng; khoảng cách dòng gấp rưỡi cỡ chữ; dòng đầu thụt vào 30px; căn đều hai bên. Hãy liệt kê các thuộc tính CSS liên quan và viết mẫu định dạng cho đoạn văn đó.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Các thuộc tính: font-family, font-size, color, font-style, line-height, text-indent, text-align.</p>
+<pre><code>p {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: blue;
+  font-style: italic;
+  line-height: 1.5;
+  text-indent: 30px;
+  text-align: justify;
+}</code></pre></details>
+
+<h2>5. Vận dụng</h2>
+<p><b>1.</b> Tìm hiểu thêm các thuộc tính <code>font-variant</code>, <code>letter-spacing</code>, <code>word-spacing</code>, <code>text-shadow</code>.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<div class="bang"><table>
+  <tr><th>Thuộc tính</th><th>Ý nghĩa</th><th>Ví dụ</th></tr>
+  <tr><td><code>font-variant</code></td><td>Chữ thường hay chữ in hoa cỡ nhỏ</td><td><code>font-variant: small-caps;</code> (hoặc <code>normal</code>)</td></tr>
+  <tr><td><code>letter-spacing</code></td><td>Khoảng cách giữa các kí tự (âm thì sát lại)</td><td><code>letter-spacing: 2px;</code></td></tr>
+  <tr><td><code>word-spacing</code></td><td>Khoảng cách giữa các từ</td><td><code>word-spacing: 5px;</code></td></tr>
+  <tr><td><code>text-shadow</code></td><td>Bóng chữ: độ lệch ngang, độ lệch dọc, độ nhoè, màu bóng</td><td><code>text-shadow: 2px 2px 4px gray;</code></td></tr>
+</table></div></details>
+
+<p><b>2.</b> Với trang “Lịch sử CSS” ở phần Thực hành, hãy tạo hai tệp CSS ngoài <b>kieu1.css</b> và <b>kieu2.css</b> khác nhau về phông chữ, cỡ chữ và màu chữ. Đổi qua lại giữa hai tệp để thấy trang web thay đổi hình thức mà không cần sửa nội dung.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Bỏ khối <code>&lt;style&gt;</code>, thêm vào phần <code>&lt;head&gt;</code>: <code>&lt;link rel="stylesheet" href="kieu1.css"&gt;</code>. Muốn đổi kiểu chỉ cần sửa kieu1.css thành kieu2.css.</p>
+<pre><code>/* kieu1.css */
+body {font-family: "Times New Roman", serif; font-size: 16px; color: #333333;}
+h1, h2 {font-family: Arial, sans-serif; color: #990000;}
+h1 {font-size: 28px;}
+p {text-indent: 2em; text-align: justify;}</code></pre>
+<pre><code>/* kieu2.css */
+body {font-family: Verdana, sans-serif; font-size: 18px; color: #003366;}
+h1, h2 {font-family: Georgia, serif; color: green; text-align: center;}
+h1 {font-size: 32px;}
+p {line-height: 1.6;}</code></pre></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kể tên năm họ phông chữ chung của CSS. Họ nào có các kí tự rộng bằng nhau?</li>
+  <li>Vì sao nên kết thúc danh sách font-family bằng một họ phông chung?</li>
+  <li>Phần tử cha có cỡ chữ 16px. Các giá trị <code>1.5em</code>, <code>200%</code>, <code>medium</code> ứng với bao nhiêu px?</li>
+  <li>Viết mẫu làm cho chữ trong mọi thẻ strong không đậm và mọi thẻ em không nghiêng.</li>
+  <li>Thuộc tính nào thụt lề dòng đầu? Thuộc tính nào căn đều hai bên?</li>
+  <li>Viết mẫu bỏ gạch chân của mọi liên kết.</li>
+  <li>Tính kế thừa của CSS là gì?</li>
+  <li>Có hai mẫu <code>p {color: red !important;}</code> rồi <code>p {color: blue;}</code>. Đoạn văn có màu gì? Vì sao?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>serif, sans-serif, monospace, cursive, fantasy. Họ monospace có các kí tự rộng bằng nhau.</li>
+  <li>Nếu máy không có các phông đã liệt kê, trình duyệt vẫn chọn được một phông cùng họ, trang không bị đổi kiểu chữ tuỳ tiện.</li>
+  <li>24px, 32px, 16px.</li>
+  <li><code>strong {font-weight: normal;}</code> và <code>em {font-style: normal;}</code></li>
+  <li><code>text-indent</code> thụt lề dòng đầu; <code>text-align: justify</code> căn đều hai bên.</li>
+  <li><code>a {text-decoration: none;}</code></li>
+  <li>Mẫu CSS áp dụng cho một phần tử thì tự động áp dụng cho các phần tử con, cháu của nó, trừ khi phần tử con, cháu có mẫu riêng.</li>
+  <li>Màu đỏ, vì khai báo có <code>!important</code> được ưu tiên cao nhất, dù mẫu màu xanh viết sau.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai13.html">← Bài 13. Khái niệm, vai trò của CSS</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 14 ›</a>
+  <a href="tin12-bai15.html">Bài 15. Tạo màu cho chữ và nền →</a>
+</nav>
+</main>
+</body>
+</html>

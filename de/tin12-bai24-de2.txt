@@ -1,0 +1,192 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Google Sites là
+A. một trình duyệt web.
+*B. ứng dụng trực tuyến miễn phí của Google để tạo và xuất bản trang web.
+C. một ngôn ngữ lập trình.
+D. một phần mềm diệt virus.
+Lời giải: Google Sites là ứng dụng trực tuyến miễn phí trong hệ sinh thái Google, giúp xây dựng và xuất bản trang web bằng thao tác kéo thả.
+
+Câu 2. Ngoài truy cập sites.google.com, em còn có thể tạo trang Google Sites mới từ
+A. Bảng điều khiển (Control Panel) của Windows.
+*B. Google Drive: Mới → Thêm → Google Sites.
+C. phần mềm Paint.
+D. thanh tác vụ của Windows.
+Lời giải: Trong Google Drive, nút Mới → Thêm có mục Google Sites để tạo trang web mới.
+
+Câu 3. Phần cuối của màn hình đầu tiên khi mở Google Sites hiển thị
+A. các nút định dạng chữ.
+B. ô nhập tiêu đề trang.
+C. bảng chọn loại tiêu đề.
+*D. danh sách các trang web gần đây.
+Lời giải: Màn hình đầu: phần trên cùng (tìm kiếm, ứng dụng), phần bắt đầu trang web mới, danh sách trang web gần đây.
+
+Câu 4. Phần trên cùng của màn hình đầu tiên Google Sites có
+A. các nút Ảnh bìa, Biểu ngữ.
+B. ô Tiêu đề trang.
+*C. ô tìm kiếm và biểu tượng các ứng dụng khác của Google.
+D. nút Xuất bản.
+Lời giải: Phần trên cùng chứa ô tìm kiếm trang web và biểu tượng truy cập các ứng dụng khác của Google.
+
+Câu 5. Muốn tạo trang web dựa trên thiết kế có sẵn, em
+A. chọn Trống rồi tự vẽ.
+B. chọn Xuất bản.
+C. vào Cài đặt → Biểu ngữ thông báo.
+*D. chọn một mẫu (template) ở phần bắt đầu trang web mới.
+Lời giải: Google Sites cung cấp các mẫu có sẵn bố cục, màu sắc; chọn mẫu để tiết kiệm thời gian.
+
+Câu 6. Ở Bước 1 của bài thực hành, tên “VN - Ver 1” được nhập vào
+*A. ô Trang web không có tiêu đề ở góc trên bên trái.
+B. ô Tiêu đề trang ở giữa đầu trang.
+C. chữ Nhập tên trang web.
+D. ô tìm kiếm.
+Lời giải: Bước 1 là đặt tên tệp trang web ở ô “Trang web không có tiêu đề”.
+
+Câu 7. Tệp trang web Google Sites được lưu ở đâu?
+*A. Trong Google Drive của tài khoản tạo trang.
+B. Trong ổ đĩa C của máy tính.
+C. Trong ổ USB.
+D. Trong hộp thư Gmail.
+Lời giải: Trang web được lưu tự động trong Google Drive, mở được từ bất kì máy tính nào khi đăng nhập.
+
+Câu 8. Trong dự án, tên trang web “Tiềm ẩn – Việt Nam” được nhập vào
+A. ô Trang web không có tiêu đề.
+*B. chữ Nhập tên trang web.
+C. Biểu ngữ thông báo.
+D. thẻ Giao diện.
+Lời giải: Tên trang web (hiện cho người xem) nhập ở “Nhập tên trang web”, bên cạnh logo.
+
+Câu 9. Ảnh dùng làm favicon nên có đặc điểm nào?
+A. Ảnh phong cảnh nhiều chi tiết, kích thước rất lớn.
+B. Ảnh có nhiều chữ nhỏ.
+*C. Ảnh vuông, đơn giản, rõ nét khi thu nhỏ.
+D. Ảnh động có âm thanh.
+Lời giải: Favicon hiển thị rất nhỏ trên thẻ trình duyệt nên cần hình vuông, đơn giản, dễ nhận ra.
+
+Câu 10. Muốn hiện dòng “Mời bạn gửi ảnh quê hương mình!” ở trên cùng của mọi trang, em dùng
+A. Loại tiêu đề → Biểu ngữ.
+*B. Cài đặt → Biểu ngữ thông báo, chọn hiển thị ở mọi trang.
+C. Thêm biểu trưng.
+D. Thẻ Trang.
+Lời giải: Biểu ngữ thông báo cho phép nhập nội dung, màu, liên kết và chọn hiển thị chỉ ở trang chủ hay mọi trang.
+
+Câu 11. Loại tiêu đề nào có ảnh nền chiếm diện tích lớn nhất?
+A. Biểu ngữ lớn.
+B. Biểu ngữ.
+C. Chỉ tiêu đề.
+*D. Ảnh bìa.
+Lời giải: Ảnh bìa (Cover) cho phần đầu trang lớn nhất, tiếp theo là Biểu ngữ lớn, Biểu ngữ; Chỉ tiêu đề không có ảnh.
+
+Câu 12. Loại tiêu đề nào không có ảnh nền?
+A. Ảnh bìa.
+B. Biểu ngữ lớn.
+C. Biểu ngữ.
+*D. Chỉ tiêu đề.
+Lời giải: Chỉ tiêu đề (Title only) chỉ có chữ tiêu đề, không có ảnh nền.
+
+Câu 13. Khi nháy Thay đổi hình ảnh → Chọn hình ảnh, em có thể lấy ảnh từ
+A. máy in.
+B. máy chiếu.
+C. loa máy tính.
+*D. thư viện ảnh, Google Drive, Google Photos hoặc tìm kiếm trên Internet.
+Lời giải: Ngoài Tải lên từ máy tính, Google Sites cho chọn ảnh từ thư viện, Google Drive, Google Photos, tìm kiếm.
+
+Câu 14. Để định dạng chữ trong ô Tiêu đề trang, em làm thế nào?
+*A. Bôi đen chữ, dùng thanh định dạng để chọn kiểu đoạn, cỡ, đậm, nghiêng, màu chữ, căn lề.
+B. Vào Cài đặt → Hình ảnh thương hiệu.
+C. Nháy Xuất bản.
+D. Đổi tên tệp trang web.
+Lời giải: Khi chọn chữ, Google Sites hiện thanh định dạng để chỉnh kiểu, màu, căn lề cho chữ.
+
+Câu 15. Muốn đổi kiểu phông chữ cho toàn bộ trang web Google Sites, em dùng
+A. thẻ Chèn.
+*B. thẻ Giao diện.
+C. thẻ Trang.
+D. nút Xem trước.
+Lời giải: Thẻ Giao diện chứa chủ đề và tuỳ chọn kiểu phông chữ, màu sắc áp dụng cho toàn trang.
+
+Câu 16. Thẻ Trang ở bảng bên phải dùng để
+A. chọn ảnh nền.
+B. chèn bản đồ.
+*C. tạo và quản lí các trang của trang web.
+D. xem trước trang.
+Lời giải: Thẻ Trang cho phép thêm trang, trang con, đổi tên, sắp xếp, ẩn các trang.
+
+Câu 17. Khi soạn trang web bằng Google Sites, nút Lưu nằm ở đâu?
+A. Trong thẻ Chèn.
+B. Cạnh nút Xem trước.
+*C. Không có nút Lưu vì Google Sites tự động lưu thay đổi.
+D. Trong Cài đặt.
+Lời giải: Mọi thay đổi được tự động lưu vào Google Drive.
+
+Câu 18. Lần đầu nháy Xuất bản, Google Sites yêu cầu em
+A. nhập số điện thoại.
+*B. nhập phần địa chỉ web của trang (sau sites.google.com/view/).
+C. chọn loại tiêu đề.
+D. tải favicon lên.
+Lời giải: Khi xuất bản lần đầu, cần đặt địa chỉ web cho trang rồi nháy Xuất bản.
+
+Câu 19. Phần địa chỉ web nào sau đây phù hợp khi xuất bản trang web “Việt Nam – Vẻ đẹp tiềm ẩn”?
+A. Việt Nam vẻ đẹp
+B. VN @ vẻ đẹp!
+C. vn vẻ đẹp tiềm ẩn
+*D. vn-vedeptieman
+Lời giải: Địa chỉ web nên dùng chữ thường, không dấu, không khoảng trắng và kí tự đặc biệt; có thể dùng dấu gạch nối.
+
+Câu 20. Trong HTML, thuộc tính alt của thẻ img dùng để
+*A. mô tả ảnh, là chữ thay thế khi ảnh không hiển thị được.
+B. đặt kích thước ảnh.
+C. tạo liên kết cho ảnh.
+D. đặt màu nền cho ảnh.
+Lời giải: alt chứa văn bản thay thế, hiện khi ảnh không tải được và giúp phần mềm đọc màn hình mô tả ảnh.
+
+Câu 21. Thuộc tính CSS nào đặt ảnh nền cho phần đầu trang?
+A. background-color
+B. color
+*C. background-image
+D. font-family
+Lời giải: background-image: url("nen.jpg") đặt ảnh nền; background-color đặt màu nền; color là màu chữ; font-family là phông chữ.
+
+Câu 22. Bạn Hà đã xuất bản trang web và gửi liên kết cho các bạn. Sau đó Hà đổi ảnh nền, nhưng các bạn mở liên kết vẫn thấy ảnh cũ. Nguyên nhân là
+*A. Hà chưa nháy Xuất bản lại sau khi sửa.
+B. Google Sites chưa lưu bản đang soạn.
+C. liên kết đã bị đổi.
+D. các bạn chưa có tài khoản Google.
+Lời giải: Bản soạn được tự lưu nhưng trang công khai chỉ cập nhật khi Xuất bản lại.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Về màn hình đầu tiên khi mở Google Sites:
+a) Phần trên cùng có ô tìm kiếm và biểu tượng các ứng dụng của Google. (Đ)
+b) Phần thứ hai cho phép tạo trang web mới, trống hoặc theo mẫu. (Đ)
+c) Phần thứ ba chứa các nút thiết lập loại tiêu đề, hình nền. (S)
+d) Muốn tạo trang web trống, em chọn Trống. (Đ)
+Lời giải: a), b) Đúng nội dung hai phần đầu. c) Phần thứ ba là danh sách trang web gần đây; nút Loại tiêu đề, Thay đổi hình ảnh nằm trong màn hình soạn thảo. d) Trống (Blank) tạo trang web trống.
+
+Câu 2. Về Bước 2 của bài thực hành (logo, favicon, tên trang web, thông báo):
+a) Logo được thêm bằng mục Thêm biểu trưng ở góc trên bên trái đầu trang. (Đ)
+b) Ảnh logo chỉ được lấy từ máy tính, không chọn được từ Google Drive. (S)
+c) Favicon được tải lên ở Cài đặt → Hình ảnh thương hiệu. (Đ)
+d) Trang web bắt buộc phải có biểu ngữ thông báo mới xuất bản được. (S)
+Lời giải: a), c) Đúng vị trí thao tác. b) Có thể tải lên từ máy tính hoặc chọn từ Google Drive. d) Biểu ngữ thông báo là tuỳ chọn.
+
+Câu 3. Bạn Lan xây dựng phần đầu trang cho trang chủ của trang web “Những bài ca đi cùng năm tháng”.
+a) Lan có thể chọn loại tiêu đề Biểu ngữ lớn để trang chủ ấn tượng. (Đ)
+b) Lan dùng Thay đổi hình ảnh → Tải lên để lấy ảnh nền từ máy tính. (Đ)
+c) Muốn đổi kiểu phông chữ cho toàn trang, Lan vào thẻ Chèn. (S)
+d) Trước khi xuất bản, Lan nên xem trước trang ở kích thước điện thoại. (Đ)
+Lời giải: a) Biểu ngữ lớn có ảnh nền khá lớn, hợp trang chủ. b) Đúng thao tác. c) Kiểu phông chữ chọn ở thẻ Giao diện; thẻ Chèn để chèn đối tượng. d) Nhiều người xem bằng điện thoại nên cần kiểm tra.
+
+Câu 4. Cho đoạn CSS định dạng phần đầu trang:
+```css
+header {
+  background-color: #0b7a75;
+  color: white;
+  text-align: center;
+}
+```
+a) background-color đặt màu nền cho phần tử header. (Đ)
+b) color: white làm chữ trong header có màu trắng. (Đ)
+c) text-align: center căn giữa chữ trong header. (Đ)
+d) Đoạn CSS trên đặt một ảnh nền cho header. (S)
+Lời giải: a), b), c) Đúng tác dụng của từng thuộc tính. d) Đoạn mã chỉ đặt màu nền; muốn có ảnh nền phải dùng background-image: url("...").

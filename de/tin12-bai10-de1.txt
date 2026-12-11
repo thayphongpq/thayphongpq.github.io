@@ -1,0 +1,200 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phát biểu nào sau đây mô tả đúng siêu văn bản?
+A. Văn bản chỉ đọc được khi in ra giấy.
+B. Văn bản chỉ gồm các kí tự, không có định dạng.
+C. Văn bản có dung lượng rất lớn, trên 1 GB.
+*D. Văn bản chứa nhiều dạng dữ liệu và các liên kết tới siêu văn bản khác.
+Lời giải: Siêu văn bản có thể chứa văn bản, hình ảnh, âm thanh, video,... và các liên kết tới siêu văn bản khác. Trang web là một siêu văn bản.
+
+Câu 2. Loại tệp nào sau đây KHÔNG thể là siêu văn bản?
+A. Tệp .html tạo bằng trình soạn thảo mã.
+*B. Tệp .txt tạo bằng Notepad.
+C. Tệp .docx tạo bằng Microsoft Word.
+D. Tệp .htm lưu từ trình duyệt.
+Lời giải: Tệp .txt chỉ chứa văn bản thuần, không có định dạng, hình ảnh hay liên kết nên không phải siêu văn bản. Tệp .docx, .html, .htm chứa được liên kết.
+
+Câu 3. URL là
+A. tên một ngôn ngữ lập trình dùng để tạo trang web.
+*B. địa chỉ (đường dẫn) xác định vị trí của một tài nguyên trên Internet.
+C. tên của trình duyệt web.
+D. tên một thẻ HTML dùng để tạo liên kết.
+Lời giải: URL (Uniform Resource Locator) là địa chỉ của một tài nguyên (trang web, hình ảnh, tệp) trên Internet, thường gọi là đường dẫn.
+
+Câu 4. Trong URL `https://www.example.com/tin-hoc/bai10.html`, phần `www.example.com` là
+A. giao thức.
+B. tên tệp.
+*C. tên miền của máy chủ.
+D. tên thư mục chứa tệp.
+Lời giải: https là giao thức, www.example.com là tên miền, /tin-hoc/bai10.html là đường dẫn tới tệp bai10.html trong thư mục tin-hoc.
+
+Câu 5. Đường dẫn nào sau đây là đường dẫn tuyệt đối?
+A. `thong_tin.html`
+B. `html/cach_tao_lien_ket.html`
+*C. `https://vi.wikipedia.org/wiki/HTML`
+D. `../index.html`
+Lời giải: Đường dẫn tuyệt đối ghi đầy đủ giao thức và tên miền. Các đường dẫn còn lại không có giao thức, tên miền nên là đường dẫn tương đối.
+
+Câu 6. Đường dẫn tương đối chỉ ra vị trí của tài nguyên
+A. bắt đầu từ ổ đĩa C của máy tính.
+B. bắt đầu từ tên miền của máy chủ.
+C. so với vị trí của trình duyệt.
+*D. so với vị trí của trang web hiện tại.
+Lời giải: Đường dẫn tương đối được tính từ thư mục chứa trang hiện tại, thường dùng cho các trang trong cùng website.
+
+Câu 7. Thẻ nào dùng để tạo liên kết trong trang web?
+*A. `<a>`
+B. `<link>`
+C. `<href>`
+D. `<url>`
+Lời giải: Liên kết được tạo bằng cặp thẻ `<a>...</a>`. href là thuộc tính của thẻ a; `<link>` dùng trong head để nối tệp CSS; `<url>` không phải thẻ HTML.
+
+Câu 8. Trong thẻ `<a>`, thuộc tính nào chỉ ra đường dẫn tới đích của liên kết?
+A. `target`
+*B. `href`
+C. `src`
+D. `id`
+Lời giải: href (hypertext reference) chứa đường dẫn tới đích; target chỉ nơi mở trang đích; id là mã định danh; src dùng cho ảnh, video.
+
+Câu 9. Thuộc tính `target="_blank"` trong thẻ `<a>` có tác dụng
+*A. mở trang đích trong một cửa sổ hoặc thẻ (tab) mới.
+B. mở trang đích trong cửa sổ hiện tại.
+C. làm liên kết không hoạt động.
+D. tải trang đích về máy dưới dạng tệp.
+Lời giải: _blank mở trang đích ở cửa sổ hoặc thẻ mới; mặc định _self mở ngay trong cửa sổ hiện tại.
+
+Câu 10. Khi thẻ `<a>` không có thuộc tính target, trang đích được mở ở đâu?
+*A. Ngay trong cửa sổ (thẻ) hiện tại.
+B. Trong một thẻ mới.
+C. Trong một khung nội tuyến.
+D. Trong chương trình thư điện tử.
+Lời giải: Giá trị mặc định của target là _self: trang đích thay thế trang hiện tại trong cùng cửa sổ.
+
+Câu 11. Phần nào của thẻ `<a href="thong_tin.html">Xem chi tiết</a>` được hiển thị trên trang để người dùng nháy chuột vào?
+A. `thong_tin.html`
+B. `href`
+C. Toàn bộ dòng mã
+*D. Xem chi tiết
+Lời giải: Nội dung nằm giữa `<a>` và `</a>` (ở đây là chữ Xem chi tiết) được hiển thị và là phần nhận nháy chuột.
+
+Câu 12. Để tạo liên kết tới một vị trí trong cùng trang, phần tử đích cần có thuộc tính nào?
+A. `href`
+B. `name`
+*C. `id`
+D. `target`
+Lời giải: Phần tử đích được gán id (mã định danh); liên kết ghi href="#id" để trỏ tới phần tử đó.
+
+Câu 13. Liên kết `<a href="mailto:clb@example.com">Gửi thư</a>` có tác dụng gì khi được nháy chuột?
+A. Mở trang web có tên miền example.com.
+B. Chuyển tới vị trí có id là clb trong trang.
+C. Tải tệp clb@example.com về máy.
+*D. Mở chương trình thư điện tử để soạn thư gửi tới clb@example.com.
+Lời giải: Tiền tố mailto: tạo liên kết tới địa chỉ thư điện tử, máy mở chương trình gửi thư với người nhận đã điền sẵn.
+
+Câu 14. Tệp `index.html` và `thong_tin.html` nằm cùng một thư mục. Trong index.html, liên kết tới thong_tin.html nên viết thế nào?
+A. `<a href="C:\website\thong_tin.html">Thông tin</a>`
+*B. `<a href="thong_tin.html">Thông tin</a>`
+C. `<a href="../thong_tin.html">Thông tin</a>`
+D. `<a href="#thong_tin">Thông tin</a>`
+Lời giải: Hai tệp cùng thư mục thì đường dẫn tương đối chỉ cần tên tệp. Đường dẫn ổ đĩa C sẽ hỏng khi chuyển website sang máy khác; ../ là thư mục cha; #thong_tin là vị trí trong trang.
+
+Câu 15. Trang `bai_tap/bai_tap_1.html` (trong thư mục con bai_tap) muốn liên kết về trang `index.html` ở thư mục cha. Giá trị href đúng là
+A. `index.html`
+B. `bai_tap/index.html`
+*C. `../index.html`
+D. `/bai_tap/index.html`
+Lời giải: Dấu ../ nghĩa là lùi lên thư mục cha. Ghi index.html sẽ tìm tệp trong chính thư mục bai_tap.
+
+Câu 16. Trong trang có tiêu đề `<h2 id="lich">Lịch hoạt động</h2>`. Liên kết nào chuyển tới tiêu đề đó?
+*A. `<a href="#lich">Xem lịch</a>`
+B. `<a href="lich">Xem lịch</a>`
+C. `<a id="#lich">Xem lịch</a>`
+D. `<a target="lich">Xem lịch</a>`
+Lời giải: Liên kết tới vị trí trong trang ghi href bằng dấu # và id của phần tử đích. Thiếu dấu # thì trình duyệt hiểu là tệp tên lich.
+
+Câu 17. Liên kết nào mở bài viết tại `https://vi.wikipedia.org/wiki/Vovinam` trong một thẻ mới?
+A. `<a href="vi.wikipedia.org/wiki/Vovinam">Vovinam</a>`
+*B. `<a href="https://vi.wikipedia.org/wiki/Vovinam" target="_blank">Vovinam</a>`
+C. `<a href="https://vi.wikipedia.org/wiki/Vovinam" target="_self">Vovinam</a>`
+D. `<a target="https://vi.wikipedia.org/wiki/Vovinam">Vovinam</a>`
+Lời giải: Liên kết tới website khác cần đường dẫn tuyệt đối có https://; target="_blank" mở thẻ mới. Thiếu https:// thì trình duyệt hiểu là đường dẫn tương đối; _self mở ở thẻ hiện tại.
+
+Câu 18. Bạn An viết `<a href="www.google.com">Google</a>` trong trang index.html. Khi nháy vào liên kết, trình duyệt báo không tìm thấy trang. Nguyên nhân là
+*A. thiếu phần giao thức https:// nên trình duyệt hiểu đó là đường dẫn tương đối.
+B. thiếu thuộc tính target.
+C. Google không cho phép tạo liên kết tới trang của mình.
+D. phải viết tên miền bằng chữ in hoa.
+Lời giải: Không có giao thức, trình duyệt tìm tệp hoặc thư mục tên www.google.com nằm cạnh index.html. Phải viết href="https://www.google.com".
+
+Câu 19. Đoạn mã `<a href="index.html"><img src="logo.png" alt="Trang chủ"></a>` tạo ra
+A. một hình ảnh không thể nháy chuột.
+B. hai liên kết riêng biệt.
+C. một liên kết dạng chữ ghi “Trang chủ”.
+*D. một liên kết dạng hình ảnh, nháy vào ảnh logo thì mở trang index.html.
+Lời giải: Nội dung của thẻ a là ảnh logo.png nên ảnh trở thành liên kết tới index.html. Chữ “Trang chủ” trong alt chỉ hiện khi ảnh không tải được.
+
+Câu 20. Trang thong_tin.html có phần tử `<p id="lien_he">`. Trong trang CLB.html (cùng thư mục), liên kết đi thẳng tới phần liên hệ của trang thong_tin.html viết thế nào?
+A. `<a href="#lien_he">Liên hệ</a>`
+B. `<a href="lien_he.html">Liên hệ</a>`
+*C. `<a href="thong_tin.html#lien_he">Liên hệ</a>`
+D. `<a href="thong_tin.html" id="lien_he">Liên hệ</a>`
+Lời giải: Liên kết tới vị trí trong trang khác ghi tên trang rồi đến #id. Chỉ ghi #lien_he thì tìm vị trí trong chính trang CLB.html.
+
+Câu 21. Vì sao nên dùng đường dẫn tương đối cho các liên kết giữa các trang trong cùng một website?
+*A. Vì khi chuyển cả thư mục website sang máy khác hoặc đưa lên máy chủ, các liên kết vẫn đúng.
+B. Vì đường dẫn tương đối luôn ngắn hơn đường dẫn tuyệt đối.
+C. Vì trình duyệt không hiểu đường dẫn tuyệt đối.
+D. Vì đường dẫn tương đối làm trang web tải nhanh gấp đôi.
+Lời giải: Đường dẫn tương đối không phụ thuộc vào ổ đĩa hay tên miền, chỉ phụ thuộc vị trí các tệp với nhau, nên giữ đúng khi di chuyển cả website.
+
+Câu 22. Liên kết “Lên đầu trang” đặt ở cuối trang, trong khi tiêu đề đầu trang là `<h1 id="dau_trang">`. Cách viết nào đúng?
+A. `<a href="dau_trang">Lên đầu trang</a>`
+B. `<a href="#h1">Lên đầu trang</a>`
+*C. `<a href="#dau_trang">Lên đầu trang</a>`
+D. `<a id="dau_trang">Lên đầu trang</a>`
+Lời giải: Trỏ tới id dau_trang nên href="#dau_trang". #h1 tìm phần tử có id là h1 chứ không phải thẻ h1.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Xét ba đường dẫn: (1) `html/cach_tao_lien_ket.html`; (2) `https://google.com`; (3) `https://mail.google.com/mail/u/0/#inbox`.
+a) Đường dẫn (1) là đường dẫn tương đối. (Đ)
+b) Đường dẫn (2) và (3) là đường dẫn tuyệt đối. (Đ)
+c) Đường dẫn (1) chỉ tới tệp nằm trong thư mục cha của trang hiện tại. (S)
+d) Trong đường dẫn (3), mail.google.com là giao thức. (S)
+Lời giải: a) Không có giao thức, tên miền. b) Có đủ https và tên miền. c) html/ là thư mục con của thư mục chứa trang hiện tại; thư mục cha mới viết ../. d) https là giao thức, mail.google.com là tên miền.
+
+Câu 2. Trang CLB.html có đoạn mã:
+```html
+<p>Xem <a href="thong_tin.html">thông tin các câu lạc bộ</a>.</p>
+<p><a href="https://vi.wikipedia.org/wiki/Vovinam" target="_blank">Môn võ Vovinam</a></p>
+<p><a href="mailto:clb@example.com">Gửi thư cho ban chủ nhiệm</a></p>
+```
+a) Liên kết thứ nhất dùng đường dẫn tương đối. (Đ)
+b) Nháy vào “Môn võ Vovinam”, bài viết mở ra ở một thẻ mới. (Đ)
+c) Liên kết thứ nhất chỉ chạy đúng khi tệp thong_tin.html nằm trong thư mục con của thư mục chứa CLB.html. (S)
+d) Liên kết thứ ba mở trang web của tên miền example.com. (S)
+Lời giải: a) Chỉ có tên tệp. b) target="_blank". c) Chỉ ghi tên tệp nghĩa là thong_tin.html nằm cùng thư mục với CLB.html. d) mailto: mở chương trình thư điện tử để gửi thư tới địa chỉ clb@example.com.
+
+Câu 3. Trang thong_tin.html có đoạn mã:
+```html
+<h1 id="dau_trang">Thông tin các câu lạc bộ</h1>
+<ul>
+  <li><a href="#the_thao">Câu lạc bộ thể thao</a></li>
+  <li><a href="#nghe_thuat">Câu lạc bộ nghệ thuật</a></li>
+</ul>
+<h2 id="the_thao">Câu lạc bộ thể thao</h2>
+<h2 id="nghethuat">Câu lạc bộ nghệ thuật</h2>
+<p><a href="#dau_trang">Lên đầu trang</a></p>
+```
+a) Nháy vào “Câu lạc bộ thể thao” trong danh sách, trình duyệt chuyển tới tiêu đề h2 thứ nhất. (Đ)
+b) Liên kết “Câu lạc bộ nghệ thuật” không chuyển tới tiêu đề h2 thứ hai vì id viết khác với href. (Đ)
+c) Liên kết “Lên đầu trang” mở trang dau_trang.html. (S)
+d) Hai phần tử trong cùng một trang được phép có cùng giá trị id. (S)
+Lời giải: a) href="#the_thao" khớp id="the_thao". b) href ghi nghe_thuat nhưng id là nghethuat, không khớp. c) href="#dau_trang" chuyển tới phần tử có id dau_trang trong cùng trang. d) id là mã định danh, phải duy nhất trong một trang.
+
+Câu 4. Website của lớp có cấu trúc: thư mục website chứa index.html và hai thư mục con bai_tap (chứa bai_tap_1.html) và hinh (chứa logo.png).
+a) Trong index.html, liên kết tới bài tập 1 viết `href="bai_tap/bai_tap_1.html"`. (Đ)
+b) Trong bai_tap_1.html, chèn ảnh logo bằng đường dẫn `../hinh/logo.png`. (Đ)
+c) Trong bai_tap_1.html, liên kết về trang chủ viết `href="index.html"`. (S)
+d) Nếu đổi tên thư mục bai_tap thành baitap thì các liên kết trong index.html tới bài tập vẫn chạy đúng mà không phải sửa. (S)
+Lời giải: a) Từ thư mục website đi xuống thư mục con bai_tap. b) Từ bai_tap lùi lên website (../) rồi vào hinh. c) Phải viết ../index.html vì index.html ở thư mục cha. d) Đường dẫn chứa tên thư mục cũ nên phải sửa thành baitap/bai_tap_1.html.

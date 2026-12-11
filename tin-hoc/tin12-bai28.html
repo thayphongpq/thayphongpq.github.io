@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 28. Thực hành tổng hợp – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Ứng dụng tin học</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 28</small>Thực hành tổng hợp</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, và bài giảng của thầy. Bài thực hành khép lại dự án xây dựng trang web bằng Google Sites (Bài 23–27). Hình trên trang này là sơ đồ giản lược do trang web vẽ; tên lệnh có thể khác đôi chút tuỳ phiên bản Google Sites.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Vận dụng các bước chuẩn bị, thiết kế và các kĩ năng ở Bài 23–27 để xây dựng hoàn chỉnh một trang web theo chủ đề tự chọn bằng Google Sites.</li>
+  <li>Thay đổi được vị trí và cấp của các trang; thay đổi hình thức hiển thị bảng chọn trên thanh điều hướng; chọn mẫu giao diện phù hợp.</li>
+  <li>Xem trước, xuất bản và thuyết minh, giới thiệu được sản phẩm của nhóm.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Qua Bài 23–27, em đã cùng nhóm xây dựng trang web “Việt Nam – Vẻ đẹp tiềm ẩn”. Hãy tóm tắt quy trình chung để xây dựng một trang web thành các bước hợp lí, để có thể tự làm một trang web theo chủ đề khác.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<ol>
+  <li><b>Chuẩn bị</b> (Bài 23): định hình ý tưởng (mục đích, đối tượng, yêu cầu nội dung và hình thức); thiết kế (dàn ý các trang, bố cục, mĩ thuật: phông chữ, màu sắc); chọn phần mềm, chuẩn bị tư liệu (logo, favicon, ảnh nền, bài viết, ảnh, video,...).</li>
+  <li><b>Xây dựng</b> bằng Google Sites: phần đầu trang (Bài 24); phần thân và chân trang (Bài 25); các trang con, liên kết, thanh điều hướng (Bài 26); biểu mẫu (Bài 27).</li>
+  <li><b>Hoàn thiện</b>: sắp xếp các trang, chỉnh thanh điều hướng, chọn giao diện; xem trước trên các kích thước màn hình, sửa lỗi.</li>
+  <li><b>Xuất bản</b> trang web và <b>giới thiệu</b> sản phẩm.</li>
+</ol></details></div>
+
+<figure class="hinh"><img src="hinh/tin12-h28-1.svg" width="520" height="230" alt="Bốn ô nối nhau bằng mũi tên. Nhiệm vụ 1: Chọn chủ đề. Nhiệm vụ 2: Phân tích, thiết kế – ý tưởng, dàn ý, bố cục, mĩ thuật, tư liệu. Nhiệm vụ 3: Xây dựng bằng Google Sites – đầu trang, thân, chân trang, trang con, liên kết, biểu mẫu, giao diện, xuất bản. Nhiệm vụ 4: Thuyết minh – giới thiệu mục đích, ý nghĩa sản phẩm."><figcaption>Hình 28.1. Bốn nhiệm vụ của bài thực hành tổng hợp</figcaption></figure>
+
+<h2>1. Yêu cầu của sản phẩm</h2>
+<p>Mỗi nhóm xây dựng một trang web theo chủ đề tự chọn bằng Google Sites. Trang web cần đáp ứng:</p>
+<div class="bang"><table>
+  <tr><th>Mặt</th><th>Yêu cầu</th></tr>
+  <tr><td>Nội dung</td><td>Có ít nhất <b>3–4 bài viết</b> ngắn gọn, đúng chủ đề; mỗi trang có <b>tư liệu đa phương tiện</b> (ảnh, video, bản đồ, âm thanh,...)</td></tr>
+  <tr><td>Bố cục và hình thức</td><td>Bố cục nội dung và hình thức <b>hợp lí</b> (đủ đầu trang, thân, chân trang); <b>màu sắc, phông chữ hợp lí</b>, dễ đọc</td></tr>
+  <tr><td>Liên kết, điều hướng</td><td>Có <b>liên kết</b> trong bài viết tới các trang khác; <b>thanh điều hướng</b> có bảng chọn dẫn tới các trang con</td></tr>
+  <tr><td>Tương tác</td><td>Có <b>biểu mẫu</b> với nội dung hợp lí (góp ý, đăng kí, khảo sát,...)</td></tr>
+  <tr><td>Bản quyền</td><td>Tư liệu tự làm hoặc được phép sử dụng, ghi rõ nguồn</td></tr>
+</table></div>
+
+<h2>2. Các nhiệm vụ</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 1. Lựa chọn chủ đề.</b> Nhóm thảo luận, chọn một chủ đề gần gũi, có đủ tư liệu. Gợi ý: Trường em; Quê hương em (danh lam, đặc sản, lễ hội); Câu lạc bộ của lớp; Sách hay nên đọc; Những bài ca đi cùng năm tháng; Sống xanh – bảo vệ môi trường; Góc học tập môn Tin học.</div>
+<div class="hoat-dong"><b>Nhiệm vụ 2. Phân tích, thiết kế.</b> Vận dụng Bài 23, lập bản thiết kế trên giấy hoặc tệp văn bản:
+<ul>
+  <li><b>Ý tưởng</b>: mục đích, đối tượng người xem, yêu cầu nội dung, yêu cầu hình thức.</li>
+  <li><b>Dàn ý</b>: sơ đồ cây các trang (trang chủ, các trang con, trang con cấp dưới) và nội dung chính của từng trang.</li>
+  <li><b>Bố cục, mĩ thuật</b>: các khối của trang chủ; phông chữ, cỡ chữ, bảng màu.</li>
+  <li><b>Tư liệu</b>: logo, favicon, ảnh nền, bài viết, ảnh, video; câu hỏi của biểu mẫu. Phân công ai chuẩn bị phần nào.</li>
+</ul></div>
+<div class="hoat-dong"><b>Nhiệm vụ 3. Xây dựng trang web bằng Google Sites.</b> Theo thiết kế, lần lượt: tạo trang web, làm phần đầu trang (tên, logo, favicon, ảnh nền, tiêu đề); tạo các trang theo dàn ý; xây dựng phần thân từng trang và chân trang; tạo liên kết “Đọc tiếp”, nút; tạo biểu mẫu bằng Google Forms và nhúng vào trang Góp ý; hoàn thiện điều hướng, giao diện (mục 3); xem trước và xuất bản.
+<p class="trang-sgk">Có thể chia sẻ quyền chỉnh sửa trang web cho các bạn trong nhóm (nút Chia sẻ với người khác, biểu tượng hình người có dấu +) để cùng làm trên một trang web.</p></div>
+<div class="hoat-dong"><b>Nhiệm vụ 4. Thuyết minh sản phẩm.</b> Viết một bài giới thiệu ngắn (khoảng nửa trang) về <b>mục đích và ý nghĩa</b> của sản phẩm: trang web nói về gì, dành cho ai, gồm những trang nào, điểm nổi bật, những khó khăn và cách nhóm giải quyết; ghi địa chỉ trang web. Trình bày trước lớp và mở trang web để minh hoạ.</div>
+
+<h2>3. Hoàn thiện trang web</h2>
+<h3>a) Thay đổi vị trí và cấp của trang</h3>
+<p>Trong bảng chọn <b>Trang</b>, <b>kéo thả</b> tên một trang:</p>
+<ul>
+  <li>Kéo <b>lên hoặc xuống</b>: đổi thứ tự trang, thứ tự mục trên thanh điều hướng cũng đổi theo.</li>
+  <li>Kéo <b>vào dưới một trang khác</b> (thả lệch sang phải, thụt vào): trang trở thành <b>trang con</b> của trang đó, tức xuống một cấp. Kéo ra ngoài (lệch sang trái) thì lên một cấp.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin12-h28-2.svg" width="520" height="230" alt="Hai khung bảng chọn Trang. Trước: Trang chủ, Tây Nguyên, Bản Đôn và Đông Nam Bộ cùng cấp; mũi tên kéo Bản Đôn sang phải, thả vào dưới Tây Nguyên. Sau: Trang chủ, Tây Nguyên, Bản Đôn thụt vào làm trang con của Tây Nguyên, rồi Đông Nam Bộ."><figcaption>Hình 28.2. Kéo thả trang Bản Đôn vào dưới trang Tây Nguyên để thành trang con</figcaption></figure>
+
+<h3>b) Thay đổi hình thức hiển thị bảng chọn trên thanh điều hướng</h3>
+<p><b>Bước 1:</b> Nháy biểu tượng <b>Cài đặt</b> (bánh răng) trên thanh trên cùng, chọn mục <b>Điều hướng</b>.</p>
+<p><b>Bước 2:</b> Ở <b>Chế độ</b>, chọn <b>Trên cùng</b> (bảng chọn nằm ngang ở phần đầu trang) hoặc <b>Bên cạnh</b> (bảng chọn dọc ở bên trái, mở ra khi nháy biểu tượng ba gạch). Có thể chọn thêm màu cho thanh điều hướng.</p>
+<p>Cách mở nhanh: nháy chuột vào thanh điều hướng trên trang đang thiết kế, chọn biểu tượng bánh răng hiện ra.</p>
+<figure class="hinh"><img src="hinh/tin12-h28-3.svg" width="520" height="220" alt="Hai trang web mô phỏng đặt cạnh nhau. Trái: chế độ Trên cùng, bảng chọn nằm ngang ở đầu trang gồm Trang chủ, Ca khúc, Nhạc sĩ, Ca sĩ, Góp ý. Phải: chế độ Bên cạnh, bảng chọn dọc ở cột bên trái gồm các mục như trên, đầu trang có biểu tượng ba gạch."><figcaption>Hình 28.3. Hai chế độ hiển thị thanh điều hướng: Trên cùng và Bên cạnh (sơ đồ giản lược)</figcaption></figure>
+
+<h3>c) Chọn mẫu giao diện</h3>
+<p>Nháy bảng chọn <b>Giao diện</b> ở khung bên phải, chọn một <b>mẫu giao diện</b> có sẵn (ví dụ mẫu Đơn giản); mỗi mẫu có sẵn kiểu phông chữ, kiểu đầu trang, màu sắc phối hợp. Chọn tiếp <b>màu</b> chủ đạo và <b>kiểu phông chữ</b> của mẫu. Mẫu giao diện áp dụng cho <b>toàn bộ</b> trang web, giúp tiết kiệm thời gian và các trang trình bày thống nhất.</p>
+
+<h3>d) Xem trước và xuất bản</h3>
+<ul>
+  <li><b>Xem trước</b> (biểu tượng con mắt): xem trang web như người xem; chọn kích thước màn hình điện thoại, máy tính bảng, màn hình lớn để kiểm tra bố cục; nháy thử mọi liên kết, điền thử biểu mẫu.</li>
+  <li><b>Xuất bản</b> (nút ở góc trên bên phải): lần đầu, nhập phần cuối địa chỉ web (dạng <code>sites.google.com/view/ten-trang-web</code>), nháy Xuất bản. Có thể chọn ai được xem trang web đã xuất bản.</li>
+  <li>Mỗi lần chỉnh sửa sau đó, phải nháy <b>Xuất bản</b> lại thì người xem mới thấy thay đổi.</li>
+</ul>
+
+<div class="ghi-nho"><ul>
+  <li>Bốn nhiệm vụ: chọn chủ đề → phân tích, thiết kế → xây dựng bằng Google Sites → thuyết minh sản phẩm.</li>
+  <li>Sản phẩm: ít nhất 3–4 bài viết, đa phương tiện, bố cục và màu sắc, phông chữ hợp lí, có liên kết, thanh điều hướng với bảng chọn tới trang con, có biểu mẫu.</li>
+  <li>Kéo thả trang trong bảng chọn Trang để đổi thứ tự và cấp của trang.</li>
+  <li>Hình thức bảng chọn: Cài đặt → Điều hướng → Chế độ Trên cùng (ngang) hoặc Bên cạnh (dọc). Mẫu giao diện: bảng chọn Giao diện.</li>
+  <li>Xem trước trên nhiều kích thước màn hình, rồi Xuất bản; sửa xong phải xuất bản lại.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Làm ngay trên Google Sites mà không có bản thiết kế: các trang lộn xộn, phải làm lại nhiều lần. Luôn làm Nhiệm vụ 2 trước.</li>
+  <li>Thả nhầm một trang vào dưới trang khác khi chỉ muốn đổi thứ tự: trang bị biến thành trang con. Kéo trang ra lại bên trái để lên cấp.</li>
+  <li>Đổi mẫu giao diện khi đã chỉnh màu từng khối rất kĩ: màu chữ, phông chữ có thể đổi theo mẫu mới. Nên chọn mẫu giao diện sớm.</li>
+  <li>Chỉ xem trước ở màn hình máy tính: trên điện thoại ảnh, bảng có thể bị tràn. Xem trước ở cả chế độ điện thoại.</li>
+  <li>Đưa lên trang web thông tin cá nhân (số điện thoại, địa chỉ nhà, ảnh bạn bè khi chưa được đồng ý): trang web xuất bản thì ai cũng có thể xem.</li>
+</ul></div>
+
+<h2>4. Đánh giá sản phẩm</h2>
+<p>Các nhóm xem trang web của nhau và nhận xét theo bảng tiêu chí gợi ý sau:</p>
+<div class="bang"><table>
+  <tr><th>Tiêu chí</th><th>Câu hỏi kiểm tra</th></tr>
+  <tr><td>Nội dung</td><td>Đúng chủ đề? Đủ 3–4 bài viết? Mỗi trang có tư liệu đa phương tiện? Ghi nguồn tư liệu?</td></tr>
+  <tr><td>Hình thức</td><td>Đủ đầu trang, thân, chân trang? Màu sắc, phông chữ hài hoà, dễ đọc? Hiển thị tốt trên điện thoại?</td></tr>
+  <tr><td>Điều hướng</td><td>Thanh điều hướng đúng cấu trúc cây? Liên kết “Đọc tiếp”, nút đều mở đúng trang?</td></tr>
+  <tr><td>Tương tác</td><td>Biểu mẫu có câu hỏi hợp lí, đúng loại câu hỏi, không hỏi thông tin không cần thiết?</td></tr>
+  <tr><td>Thuyết minh</td><td>Nêu rõ mục đích, ý nghĩa, đối tượng, điểm nổi bật của sản phẩm?</td></tr>
+</table></div>
+
+<h2>5. Luyện tập</h2>
+<p>Dùng thao tác kéo thả trong bảng chọn Trang để thay đổi vị trí và mức hiển thị (cấp) của một trang so với các trang khác. Quan sát sự thay đổi trên thanh điều hướng.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li>Mở bảng chọn Trang. Kéo trang “Tây Nam Bộ” lên trên trang “Tây Nguyên”: trên thanh điều hướng, mục Tây Nam Bộ đứng trước Tây Nguyên.</li>
+  <li>Kéo trang “Củ Chi” lệch sang trái ra khỏi “Đông Nam Bộ”: Củ Chi lên cấp 2, thành một mục riêng trên thanh điều hướng.</li>
+  <li>Kéo “Củ Chi” trở lại, thả lệch sang phải dưới “Đông Nam Bộ”: Củ Chi lại là trang con, nằm trong bảng chọn thả xuống của Đông Nam Bộ.</li>
+  <li>Xem trước để kiểm tra, rồi Xuất bản lại.</li>
+</ol></details>
+
+<h2>6. Vận dụng</h2>
+<p>Với trang web “Những bài ca đi cùng năm tháng”, hãy thiết lập bảng chọn trên thanh điều hướng theo chiều ngang và chọn mẫu giao diện phù hợp với chủ đề.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li>Kiểm tra bảng chọn Trang: Trang chủ, Ca khúc, Nhạc sĩ, Ca sĩ, Góp ý; sắp xếp lại thứ tự bằng kéo thả nếu cần.</li>
+  <li>Cài đặt (bánh răng) → Điều hướng → Chế độ: <b>Trên cùng</b> để có bảng chọn ngang.</li>
+  <li>Bảng chọn Giao diện → chọn một mẫu trang nhã; chọn màu chủ đạo gam trung tính, ấm (nâu, be) gợi cảm giác hoài cổ như thiết kế ở Bài 23; chọn kiểu phông chữ dễ đọc.</li>
+  <li>Xem trước ở chế độ máy tính và điện thoại; xuất bản lại trang web.</li>
+</ol></details>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Nêu bốn nhiệm vụ của bài thực hành tổng hợp.</li>
+  <li>Trang web theo chủ đề tự chọn cần đáp ứng những yêu cầu nào?</li>
+  <li>Bài thuyết minh sản phẩm cần nêu những gì?</li>
+  <li>Muốn đổi thứ tự hai trang trên thanh điều hướng, em làm gì?</li>
+  <li>Muốn biến một trang thành trang con của trang khác mà không tạo lại, em làm gì?</li>
+  <li>Nêu cách đặt thanh điều hướng dạng bảng chọn ngang ở đầu trang.</li>
+  <li>Mẫu giao diện của Google Sites có lợi ích gì?</li>
+  <li>Vì sao nên xem trước trên nhiều kích thước màn hình trước khi xuất bản? Sửa trang sau khi xuất bản thì cần làm gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Nhiệm vụ 1: chọn chủ đề; Nhiệm vụ 2: phân tích, thiết kế; Nhiệm vụ 3: xây dựng trang web bằng Google Sites; Nhiệm vụ 4: thuyết minh sản phẩm.</li>
+  <li>Ít nhất 3–4 bài viết ngắn gọn; tư liệu đa phương tiện ở mỗi trang; bố cục, màu sắc, phông chữ hợp lí; có liên kết tới trang khác; thanh điều hướng với bảng chọn tới các trang con; có biểu mẫu hợp lí.</li>
+  <li>Mục đích, ý nghĩa của sản phẩm: nói về gì, dành cho ai, các trang chính, điểm nổi bật, địa chỉ trang web.</li>
+  <li>Kéo thả trang lên hoặc xuống trong bảng chọn Trang.</li>
+  <li>Kéo trang đó thả vào dưới trang mẹ (lệch sang phải) trong bảng chọn Trang.</li>
+  <li>Cài đặt (bánh răng) → Điều hướng → Chế độ: Trên cùng.</li>
+  <li>Cung cấp sẵn bố cục, phông chữ, màu sắc phối hợp, áp dụng cho toàn bộ trang web; tiết kiệm thời gian và các trang thống nhất.</li>
+  <li>Người xem dùng điện thoại, máy tính bảng, máy tính; xem trước giúp phát hiện ảnh, bảng bị tràn, liên kết sai. Sửa xong phải nháy Xuất bản lại.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai27.html">← Bài 27. Biểu mẫu trên trang web</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 28 ›</a>
+  <span></span>
+</nav>
+</main>
+</body>
+</html>

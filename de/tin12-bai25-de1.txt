@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khung bên phải cửa sổ thiết kế Google Sites gồm những bảng chọn nào?
+A. Trang chủ, Chèn, Bố cục.
+B. Tệp, Chỉnh sửa, Xem.
+*C. Chèn, Trang, Giao diện.
+D. Chèn, Định dạng, Công cụ.
+Lời giải: Khung bên phải có ba bảng chọn Chèn (chèn đối tượng), Trang (quản lí các trang) và Giao diện (chọn mẫu giao diện, màu, phông chữ).
+
+Câu 2. Để thêm tiêu đề và một đoạn văn giới thiệu vào phần thân trang, em dùng lệnh nào của bảng chọn Chèn?
+A. Drive
+B. Nhúng
+C. Bản đồ
+*D. Hộp văn bản
+Lời giải: Lệnh Hộp văn bản tạo một khối chứa hộp văn bản để gõ tiêu đề và đoạn văn. Drive chèn tệp từ Google Drive, Nhúng đưa nội dung từ trang web khác, Bản đồ chèn Google Maps.
+
+Câu 3. Lệnh Nhúng trong bảng chọn Chèn dùng để
+*A. đưa nội dung từ ứng dụng hoặc trang web khác vào trang theo URL hoặc mã nhúng.
+B. tải ảnh từ máy tính lên trang.
+C. tạo một trang con mới cho trang web.
+D. đổi phông chữ cho toàn bộ trang web.
+Lời giải: Nhúng cho phép đưa vào trang nội dung của ứng dụng Internet khác (thời tiết, âm nhạc,...) bằng cách dán địa chỉ URL hoặc mã nhúng.
+
+Câu 4. Lệnh nào dùng để chèn một tệp đang lưu trên Google Drive vào trang?
+A. Hình ảnh
+B. Lịch
+C. Hộp văn bản
+*D. Drive
+Lời giải: Lệnh Drive mở danh sách tệp trong Google Drive để chọn và chèn vào trang (văn bản, hình ảnh, video, tư liệu khác).
+
+Câu 5. Muốn chèn bản đồ chỉ vị trí một địa danh vào trang, em dùng lệnh nào?
+A. Nút
+B. Trang tính
+*C. Bản đồ
+D. Mục lục
+Lời giải: Lệnh Bản đồ (nhóm tư liệu từ ứng dụng Google) chèn bản đồ Google Maps; gõ tên địa danh để tìm vị trí.
+
+Câu 6. Lệnh YouTube trong bảng chọn Chèn dùng để
+A. tải trang web lên YouTube.
+*B. chèn một video YouTube vào trang.
+C. tạo kênh YouTube cho nhóm.
+D. đổi ảnh nền phần đầu trang.
+Lời giải: Lệnh YouTube cho tìm hoặc dán đường liên kết video, chọn video rồi chèn vào trang.
+
+Câu 7. Trong Google Sites, các bố cục dựng sẵn (ví dụ ô ảnh bên trái, ô chữ bên phải) dùng để
+A. đổi màu nền cho cả trang web.
+B. tạo trang con của trang chủ.
+*C. tạo nhanh cấu trúc một khối gồm nhiều ô đặt sẵn vị trí.
+D. xuất bản trang web lên Internet.
+Lời giải: Bố cục tạo ngay một khối (phần) với các ô giữ chỗ cho ảnh, văn bản đã sắp sẵn; người dùng chỉ việc đưa nội dung vào từng ô.
+
+Câu 8. Phần chân trang thường chứa thông tin nào sau đây?
+A. Logo, tên trang web và thanh điều hướng.
+*B. Thông tin liên hệ, tuyên bố bản quyền, liên kết mạng xã hội.
+C. Ảnh nền lớn của trang web.
+D. Nội dung chi tiết của từng bài viết.
+Lời giải: Chân trang thường có giới thiệu thương hiệu, bản quyền, thông tin bảo mật, liên hệ, liên kết mạng xã hội. Logo, tên trang, thanh điều hướng thuộc phần đầu trang.
+
+Câu 9. Để thêm chân trang cho trang web trong Google Sites, em làm thế nào?
+A. Chọn bảng chọn Giao diện rồi chọn mẫu có chân trang.
+*B. Di chuyển xuống cuối trang, nháy nút Thêm chân trang rồi nhập nội dung.
+C. Chọn bảng chọn Trang, thêm trang tên là Chân trang.
+D. Chèn một hộp văn bản ở đầu trang chủ.
+Lời giải: Ở cuối trang, khi đưa chuột vào vùng dưới phần cuối cùng sẽ hiện nút Thêm chân trang; nháy nút đó và gõ nội dung.
+
+Câu 10. Muốn thay đổi kích thước một hình ảnh đã chèn vào khối, em làm thế nào?
+A. Nháy đúp vào ảnh rồi gõ kích thước mới.
+B. Xoá ảnh rồi chèn lại ảnh khác.
+C. Chọn bảng chọn Trang rồi chọn kích thước.
+*D. Nháy chọn ảnh rồi kéo các nút tròn ở cạnh hoặc góc khung viền.
+Lời giải: Khi chọn đối tượng, khung viền có các nút điều khiển; kéo các nút này để phóng to, thu nhỏ đối tượng.
+
+Câu 11. Phát biểu nào đúng về phần thân trang web xây dựng bằng Google Sites?
+A. Phần thân chỉ chứa được văn bản.
+B. Mỗi trang chỉ có đúng một khối nội dung.
+C. Phần thân luôn được dùng chung cho mọi trang.
+*D. Phần thân gồm các khối (phần), mỗi khối có thể chứa văn bản, hình ảnh, video, bản đồ,...
+Lời giải: Phần thân trình bày theo bố cục hình khối; mỗi khối chứa một nội dung với tiêu đề riêng, có thể gồm nhiều loại đối tượng.
+
+Câu 12. Biểu tượng Nhân bản phần ở mép trái một khối có tác dụng gì?
+A. Chuyển khối đang chọn sang trang khác.
+B. Xoá khối đang chọn.
+*C. Tạo một khối giống hệt ngay bên dưới khối đang chọn.
+D. Đổi màu nền khối đang chọn.
+Lời giải: Nhân bản phần sao chép nguyên khối (cả bố cục và nội dung) ngay bên dưới; sau đó sửa nội dung để có khối mới cùng bố cục.
+
+Câu 13. Lệnh nào thuộc nhóm tư liệu từ ứng dụng Google trong bảng chọn Chèn?
+*A. Trang tính
+B. Đường phân cách
+C. Hộp văn bản
+D. Nhúng
+Lời giải: Nhóm tư liệu từ ứng dụng Google gồm YouTube, Lịch, Bản đồ, Tài liệu, Trang trình bày, Trang tính, Biểu mẫu, Biểu đồ. Hộp văn bản, Nhúng thuộc nhóm chèn đối tượng cơ bản; Đường phân cách là thành phần nội dung.
+
+Câu 14. Bạn An gõ thông tin liên hệ vào một hộp văn bản ở cuối trang chủ thay vì dùng Thêm chân trang. Hệ quả là gì?
+A. Thông tin liên hệ tự xuất hiện ở cuối mọi trang.
+*B. Thông tin liên hệ chỉ có ở trang chủ, các trang khác không có.
+C. Google Sites không cho lưu trang.
+D. Hộp văn bản tự chuyển thành chân trang.
+Lời giải: Hộp văn bản trong phần thân chỉ thuộc trang đó. Chân trang tạo bằng Thêm chân trang mới dùng chung cho mọi trang.
+
+Câu 15. Bạn Bình đã làm xong khối giới thiệu Hội An (ảnh bên trái, chữ bên phải) và muốn làm khối giới thiệu Bản Đôn cùng bố cục. Cách nhanh và đồng đều nhất là
+A. vẽ lại khối mới bằng nhiều hộp văn bản rời.
+*B. nhân bản khối Hội An rồi thay ảnh và sửa nội dung.
+C. đổi mẫu giao diện của trang web.
+D. thêm chân trang mới cho khối Bản Đôn.
+Lời giải: Nhân bản phần giữ nguyên bố cục, kích thước các ô; chỉ cần thay ảnh và sửa chữ, các khối vùng miền trông đồng đều.
+
+Câu 16. Muốn đưa khối giới thiệu Đồng Tháp Mười lên trên khối Mù Cang Chải, em làm thế nào?
+*A. Kéo biểu tượng sáu chấm ở mép trái khối Đồng Tháp Mười lên trên khối Mù Cang Chải.
+B. Xoá khối Mù Cang Chải rồi làm lại ở dưới.
+C. Đổi tên trang chủ.
+D. Chọn bảng chọn Giao diện rồi chọn mẫu khác.
+Lời giải: Mỗi khối có biểu tượng kéo (sáu chấm) ở mép trái; kéo lên hoặc xuống để đổi vị trí khối.
+
+Câu 17. Muốn khối lời giới thiệu chung nổi bật hơn các khối khác, em có thể
+A. chèn thêm một trang con.
+B. xoá chân trang.
+*C. dùng Nền phần, chọn kiểu Nhấn mạnh hoặc một hình ảnh làm nền khối.
+D. tắt thanh điều hướng.
+Lời giải: Nền phần cho chọn kiểu nền Bình thường, Nhấn mạnh 1, Nhấn mạnh 2 hoặc Hình ảnh cho từng khối.
+
+Câu 18. Nhóm của Lan muốn hiển thị lịch các lễ hội văn hoá trong năm, lấy từ lịch Google của nhóm, ngay trên trang. Lệnh phù hợp nhất là
+*A. Chèn → Lịch.
+B. Chèn → Hộp văn bản, gõ lại từng ngày.
+C. Chèn → Hình ảnh, chụp màn hình lịch.
+D. Chèn → Đường phân cách.
+Lời giải: Lệnh Lịch chèn trực tiếp lịch Google; khi lịch được cập nhật thì trang cũng hiện nội dung mới, không phải gõ lại.
+
+Câu 19. Phát biểu nào sai về chân trang trong Google Sites?
+A. Chân trang dùng chung cho mọi trang của trang web.
+B. Sửa chân trang ở một trang thì các trang khác cũng thay đổi theo.
+*C. Mỗi trang phải tự nhập chân trang riêng, không dùng chung được.
+D. Có thể ẩn chân trang trên từng trang nếu muốn.
+Lời giải: Chân trang là thành phần dùng chung, sửa ở một trang là áp dụng cho mọi trang; có thể ẩn ở trang riêng lẻ. Vì vậy phát biểu "mỗi trang phải tự nhập chân trang riêng" là sai.
+
+Câu 20. Khi chèn ảnh vào trang web, việc làm nào thể hiện ý thức tôn trọng bản quyền?
+*A. Dùng ảnh tự chụp hoặc ảnh được phép sử dụng và ghi nguồn.
+B. Cắt bỏ phần ghi tên tác giả trên ảnh.
+C. Lấy bất kì ảnh nào tìm được trên mạng.
+D. Đổi tên tệp ảnh trước khi tải lên.
+Lời giải: Tư liệu trên mạng có thể có bản quyền; nên dùng ảnh tự chụp hoặc được phép dùng, ghi rõ nguồn ở chú thích hoặc chân trang.
+
+Câu 21. Bạn Minh kéo một hình ảnh thả nhầm sang khối khác làm lệch bố cục. Cách sửa nhanh nhất là
+A. xoá cả trang và làm lại.
+B. xuất bản trang web rồi sửa sau.
+C. đổi mẫu giao diện.
+*D. nhấn Ctrl+Z (Hoàn tác) để trở lại trạng thái trước.
+Lời giải: Ctrl+Z hoặc nút Hoàn tác trên thanh trên cùng huỷ thao tác vừa làm, đưa ảnh về vị trí cũ.
+
+Câu 22. Nhóm của Hà muốn đưa một khung dự báo thời tiết lấy từ một trang web khác vào trang, trang đó cung cấp sẵn mã nhúng. Em chọn lệnh nào?
+A. Drive
+*B. Nhúng
+C. Hình ảnh
+D. Trang trình bày
+Lời giải: Lệnh Nhúng có lựa chọn dán mã nhúng (hoặc URL) để đưa nội dung từ trang web, ứng dụng khác vào trang.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm của Hoa xây dựng phần thân trang chủ "Việt Nam – Vẻ đẹp tiềm ẩn" như sau: nháy Chèn → Hộp văn bản để tạo khối 1 và gõ lời giới thiệu; chọn một bố cục có ô ảnh và ô chữ để tạo khối 2, tải ảnh ruộng bậc thang Mù Cang Chải vào ô ảnh và gõ đoạn giới thiệu vào ô chữ.
+a) Phần thân trang chủ của nhóm có hai khối. (Đ)
+b) Bố cục là lệnh dùng để xuất bản trang web. (S)
+c) Có thể kéo các nút ở góc khung ảnh để thay đổi kích thước ảnh trong khối 2. (Đ)
+d) Ảnh tải vào ô ảnh không thể xoá hay thay thế được nữa. (S)
+Lời giải: a) Khối 1 tạo bằng Hộp văn bản, khối 2 tạo bằng bố cục. b) Bố cục tạo nhanh cấu trúc một khối; xuất bản là việc khác. c) Chọn ảnh rồi kéo các nút điều khiển để đổi kích thước. d) Ảnh có thể xoá (biểu tượng thùng rác, phím Delete) hoặc thay bằng ảnh khác.
+
+Câu 2. Bảng chọn Chèn của Google Sites có các lệnh: Hộp văn bản, Hình ảnh, Nhúng, Drive; các bố cục và thành phần như Nút, Đường phân cách, Băng chuyền hình ảnh; YouTube, Lịch, Bản đồ, Tài liệu, Trang tính, Biểu mẫu.
+a) Lệnh Drive dùng để chèn tệp từ Google Drive. (Đ)
+b) Lệnh Bản đồ dùng để chèn bản đồ Google Maps. (Đ)
+c) Lệnh Biểu mẫu dùng để tạo chân trang. (S)
+d) Lệnh Băng chuyền hình ảnh hiển thị nhiều ảnh lần lượt trong một khung. (Đ)
+Lời giải: a), b) Đúng chức năng của Drive và Bản đồ. c) Biểu mẫu chèn biểu mẫu Google Forms; chân trang tạo bằng nút Thêm chân trang. d) Băng chuyền hình ảnh trình chiếu nhiều ảnh trong cùng một khung, có nút chuyển ảnh.
+
+Câu 3. Bạn Tuấn thêm chân trang cho trang web: di chuyển xuống cuối trang, nháy Thêm chân trang rồi gõ "Nhóm thực hiện: lớp 12A1 – Liên hệ: (email của nhóm) – © 2026".
+a) Chân trang của Tuấn có thông tin liên hệ và bản quyền. (Đ)
+b) Chân trang này chỉ hiện ở trang chủ, các trang khác không có. (S)
+c) Nếu Tuấn sửa email trong chân trang ở trang Tây Nguyên thì chân trang ở trang chủ cũng đổi theo. (Đ)
+d) Logo và thanh điều hướng của trang web cũng phải đặt trong chân trang. (S)
+Lời giải: a) Có "Liên hệ" và "© 2026". b) Chân trang dùng chung cho mọi trang. c) Vì dùng chung, sửa ở trang nào cũng áp dụng cho tất cả. d) Logo, thanh điều hướng thuộc phần đầu trang.
+
+Câu 4. Bạn Mai làm phần thân trang chủ gồm 6 khối giới thiệu sáu vùng miền, mỗi khối có ảnh bên trái, chữ bên phải. Mai làm khối đầu tiên rồi nhân bản thêm 5 khối và sửa nội dung từng khối.
+a) Nhân bản phần giúp các khối có cùng bố cục, trình bày đồng đều. (Đ)
+b) Sau khi nhân bản, nội dung khối mới đã tự đổi thành vùng miền khác. (S)
+c) Mai có thể kéo biểu tượng sáu chấm ở mép trái khối để sắp xếp lại thứ tự các vùng miền. (Đ)
+d) Muốn bỏ một khối thừa, Mai phải xoá cả trang chủ. (S)
+Lời giải: a) Khối nhân bản giữ nguyên bố cục. b) Khối nhân bản giống hệt khối gốc, phải tự thay ảnh và sửa chữ. c) Kéo biểu tượng kéo để đổi vị trí khối. d) Chỉ cần dùng Xoá phần cho khối đó.

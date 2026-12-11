@@ -1,0 +1,208 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đối tượng đa phương tiện trên trang web gồm những loại nào?
+A. Chỉ có văn bản và bảng.
+*B. Ảnh, âm thanh, video, ảnh động.
+C. Chỉ có liên kết.
+D. Chỉ có biểu mẫu.
+Lời giải: Đa phương tiện là sự kết hợp nhiều dạng thông tin: chữ, ảnh, ảnh động, âm thanh, video.
+
+Câu 2. Định dạng ảnh nào nén mạnh, dung lượng nhỏ, thường dùng cho ảnh chụp nhiều màu?
+*A. JPG
+B. SVG
+C. GIF
+D. BMP
+Lời giải: JPG nén mạnh, phù hợp ảnh chụp. SVG là ảnh vectơ; GIF tối đa 256 màu; BMP thường không nén, dung lượng lớn.
+
+Câu 3. Định dạng ảnh nào có thể có nền trong suốt và nén không làm mất dữ liệu?
+A. JPG
+B. MP3
+*C. PNG
+D. MP4
+Lời giải: PNG nén không mất dữ liệu, hỗ trợ nền trong suốt. MP3, MP4 là tệp âm thanh, video.
+
+Câu 4. Đặc điểm nào là của ảnh đồ hoạ vectơ (như SVG)?
+*A. Phóng to không bị vỡ nét vì hình được lưu bằng các đường, hình học.
+B. Chỉ hiển thị được 256 màu.
+C. Luôn có dung lượng lớn hơn ảnh JPG.
+D. Phóng to nhiều lần sẽ bị vỡ hạt.
+Lời giải: Ảnh vectơ mô tả hình bằng đường và hình học nên phóng to vẫn nét; ảnh điểm ảnh phóng to bị vỡ hạt.
+
+Câu 5. Phát biểu nào về thẻ `<img>` là đúng?
+A. Thẻ img có thẻ đóng `</img>` bắt buộc.
+B. Thẻ img chỉ chèn được ảnh từ Internet, không chèn được ảnh trong máy.
+C. Thẻ img dùng để chèn video.
+*D. Thẻ img chèn được ảnh JPG, PNG, GIF, SVG,...
+Lời giải: img là thẻ rỗng, chèn được mọi định dạng ảnh trình duyệt hỗ trợ, đường dẫn có thể tương đối (ảnh trong thư mục website) hoặc tuyệt đối.
+
+Câu 6. Thuộc tính `title` của thẻ `<img>` có tác dụng gì?
+A. Đặt tên tệp ảnh.
+*B. Hiện dòng chú thích khi người dùng đưa chuột lên ảnh.
+C. Đặt ảnh làm tiêu đề của trang.
+D. Thay thế cho thuộc tính src.
+Lời giải: title hiện chú thích nhỏ khi đưa chuột lên ảnh; văn bản thay thế khi ảnh lỗi là alt.
+
+Câu 7. Thẻ nào dùng để chèn video vào trang web?
+A. `<movie>`
+B. `<media>`
+*C. `<video>`
+D. `<audio>`
+Lời giải: Video chèn bằng `<video>`; `<audio>` chèn âm thanh; movie, media không phải thẻ HTML.
+
+Câu 8. Thuộc tính `autoplay` có tác dụng gì?
+A. Hiện thanh điều khiển.
+B. Hiển thị ảnh bìa trước khi phát.
+C. Tắt tiếng khi bắt đầu phát.
+*D. Tự động phát âm thanh hoặc video khi tải trang.
+Lời giải: autoplay tự phát; controls hiện thanh điều khiển; muted tắt tiếng; poster là ảnh bìa.
+
+Câu 9. Thuộc tính `muted` dùng để
+A. phát lặp lại video.
+B. tăng âm lượng tối đa.
+*C. tắt tiếng âm thanh, video lúc bắt đầu.
+D. ẩn khung video.
+Lời giải: muted tắt tiếng khi bắt đầu phát; người xem có thể bật tiếng lại bằng thanh điều khiển.
+
+Câu 10. Thuộc tính nào KHÔNG có ý nghĩa đối với thẻ `<audio>`?
+A. `controls`
+B. `loop`
+C. `src`
+*D. `poster`
+Lời giải: poster là ảnh bìa của khung video; audio không có khung hình nên không dùng poster.
+
+Câu 11. Định dạng nào là định dạng video được hầu hết trình duyệt hỗ trợ?
+A. TXT
+B. MP3
+C. PNG
+*D. MP4
+Lời giải: MP4 (cùng WebM, OGG) là định dạng video phổ biến trên web; MP3 là âm thanh; PNG là ảnh; TXT là văn bản.
+
+Câu 12. Dòng chữ đặt giữa thẻ mở `<video>` và thẻ đóng `</video>` (ngoài các thẻ source) hiển thị khi nào?
+A. Luôn hiện phía trên video.
+*B. Khi trình duyệt không hỗ trợ thẻ video.
+C. Khi video phát xong.
+D. Khi người dùng đưa chuột lên video.
+Lời giải: Đó là nội dung dự phòng, chỉ hiện ở trình duyệt không hỗ trợ thẻ video.
+
+Câu 13. Thuộc tính `name` của thẻ `<iframe>` dùng để
+A. chỉ đường dẫn tới trang hiển thị trong khung.
+*B. đặt tên cho khung để liên kết có target bằng tên đó mở trang trong khung.
+C. đặt kích thước cho khung.
+D. đặt tiêu đề cho trang web.
+Lời giải: name là tên khung; liên kết ghi target bằng tên này sẽ mở trang đích bên trong khung. Đường dẫn ghi trong src.
+
+Câu 14. Nội dung nào sau đây thường được nhúng vào trang web bằng khung nội tuyến?
+*A. Bản đồ Google Maps hoặc video YouTube.
+B. Một bảng điểm.
+C. Một danh sách có thứ tự.
+D. Tiêu đề h1 của trang.
+Lời giải: iframe dùng để hiển thị trang của website khác (bản đồ, video, biểu mẫu khảo sát) ngay trong trang. Danh sách, bảng, tiêu đề viết trực tiếp bằng HTML.
+
+Câu 15. Ảnh gốc 800 × 600 pixel được chèn với `height="300"`, không có width. Ảnh hiển thị có kích thước bao nhiêu?
+*A. 400 × 300 pixel
+B. 300 × 300 pixel
+C. 600 × 300 pixel
+D. 800 × 300 pixel
+Lời giải: Chiều rộng tự tính theo tỉ lệ: 800 × 300 : 600 = 400 pixel.
+
+Câu 16. Bạn Hùng viết `<img scr="hinh/hoa.jpg" alt="Hoa sen">`, ảnh không hiển thị dù tệp có thật. Lỗi ở đâu?
+A. Thiếu thẻ đóng `</img>`.
+*B. Gõ nhầm tên thuộc tính scr thay cho src.
+C. Ảnh JPG không chèn được.
+D. Thuộc tính alt phải viết trước.
+Lời giải: Trình duyệt không hiểu thuộc tính scr nên không có đường dẫn ảnh, chỉ hiện nội dung alt. Sửa thành src.
+
+Câu 17. Đoạn mã nào chèn video có thanh điều khiển, rộng 480 pixel?
+*A. `<video src="video/clip.mp4" width="480" controls></video>`
+B. `<img src="video/clip.mp4" width="480" controls>`
+C. `<video href="video/clip.mp4" width="480"></video>`
+D. `<video src="video/clip.mp4" with="480" control></video>`
+Lời giải: Dùng thẻ video, thuộc tính src, width và controls. href không dùng cho video; img không phát video; with và control là tên thuộc tính sai.
+
+Câu 18. Trong đoạn mã sau, trình duyệt hỗ trợ cả MP4 và WebM sẽ phát tệp nào?
+```html
+<video controls>
+  <source src="clip.mp4" type="video/mp4">
+  <source src="clip.webm" type="video/webm">
+</video>
+```
+A. Phát cả hai tệp lần lượt.
+B. clip.webm
+*C. clip.mp4
+D. Không phát tệp nào.
+Lời giải: Trình duyệt chọn thẻ source đầu tiên mà nó phát được; clip.mp4 đứng trước nên được phát.
+
+Câu 19. Thẻ audio nào chỉ phát âm thanh nền lặp lại, tự phát và không hiển thị gì trên trang?
+*A. `<audio src="nen.mp3" autoplay loop></audio>`
+B. `<audio src="nen.mp3" controls></audio>`
+C. `<audio src="nen.mp3" poster="nen.jpg"></audio>`
+D. `<audio href="nen.mp3" loop></audio>`
+Lời giải: Không có controls thì thẻ audio không hiển thị; autoplay tự phát, loop phát lặp. Lưu ý: nhiều trình duyệt chặn âm thanh tự phát cho tới khi người dùng thao tác trên trang.
+
+Câu 20. Đoạn mã nào tạo một khung nội tuyến hiển thị trang thoi_khoa_bieu.html, rộng 600, cao 300 pixel?
+A. `<frame href="thoi_khoa_bieu.html" width="600" height="300">`
+B. `<iframe name="thoi_khoa_bieu.html" width="600" height="300"></iframe>`
+C. `<a href="thoi_khoa_bieu.html" width="600" height="300"></a>`
+*D. `<iframe src="thoi_khoa_bieu.html" width="600" height="300"></iframe>`
+Lời giải: iframe với src là trang cần hiển thị. name chỉ là tên khung; thẻ a tạo liên kết chứ không tạo khung.
+
+Câu 21. Để hai khung nội tuyến có kích thước bằng nhau và nằm cạnh nhau theo chiều ngang (chỉ dùng HTML), có thể viết
+A. `<iframe src="a.html" width="100%"></iframe><iframe src="b.html" width="100%"></iframe>`
+*B. `<iframe src="a.html" width="45%" height="300"></iframe><iframe src="b.html" width="45%" height="300"></iframe>`
+C. `<iframe src="a.html"><iframe src="b.html"></iframe></iframe>`
+D. `<iframe src="a.html b.html" width="200%"></iframe>`
+Lời giải: iframe là phần tử nội dòng; hai khung cùng kích thước, mỗi khung 45% chiều rộng thì vừa một hàng. Mỗi khung 100% thì khung thứ hai xuống dòng; không lồng iframe và mỗi iframe chỉ có một src.
+
+Câu 22. Trang chính có `<iframe name="khung_clb">` và liên kết `<a href="nghe_thuat.html" target="khung">Nghệ thuật</a>`. Nháy vào liên kết thì
+A. trang nghe_thuat.html mở trong khung khung_clb.
+B. khung khung_clb bị xoá khỏi trang.
+*C. trang nghe_thuat.html không mở trong khung vì target khác name của khung.
+D. trang chính bị đóng.
+Lời giải: target phải trùng hoàn toàn với name. Không có khung tên khung nên trình duyệt mở trang ở một cửa sổ hoặc thẻ mới.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trang giới thiệu Câu lạc bộ Nhiếp ảnh có đoạn mã:
+```html
+<img src="hinh/clb.jpg" alt="Thành viên câu lạc bộ" width="400">
+<video width="400" height="225" controls>
+  <source src="video/gioi_thieu.mp4" type="video/mp4">
+</video>
+<audio src="am_thanh/bai_hat.mp3" controls></audio>
+```
+a) Ảnh, video và âm thanh đều dùng đường dẫn tương đối. (Đ)
+b) Video và âm thanh đều có thanh điều khiển. (Đ)
+c) Video sẽ tự phát khi mở trang. (S)
+d) Ảnh hiển thị luôn có kích thước 400 × 225 pixel giống khung video. (S)
+Lời giải: a) Các đường dẫn bắt đầu bằng tên thư mục con. b) Cả hai có controls. c) Không có autoplay nên người xem phải bấm phát. d) Ảnh chỉ đặt width, chiều cao tính theo tỉ lệ ảnh gốc.
+
+Câu 2. Xét các định dạng tệp: logo.svg, anh_chup.jpg, bieu_tuong.png, nhac.mp3, clip.mp4.
+a) logo.svg là ảnh vectơ, phóng to không vỡ nét. (Đ)
+b) anh_chup.jpg và bieu_tuong.png đều chèn được bằng thẻ img. (Đ)
+c) nhac.mp3 chèn bằng thẻ video với thuộc tính poster. (S)
+d) clip.mp4 chèn bằng thẻ img vì đó cũng là tệp hình ảnh. (S)
+Lời giải: a) SVG là ảnh vectơ. b) img chèn được JPG, PNG. c) MP3 là âm thanh, chèn bằng thẻ audio; poster chỉ dùng cho video. d) MP4 là video, chèn bằng thẻ video.
+
+Câu 3. Bạn Minh tạo trang chính có đoạn mã:
+```html
+<a href="tin_tuc.html" target="khung">Tin tức</a>
+<a href="lich_thi.html" target="khung">Lịch thi</a>
+<iframe name="khung" src="tin_tuc.html" width="600" height="300"></iframe>
+```
+a) Khung nội tuyến có tên là khung. (Đ)
+b) Nháy vào “Lịch thi” thì trang lich_thi.html hiện trong khung nội tuyến. (Đ)
+c) Thuộc tính src của iframe là trang sẽ hiện ra khi nháy liên kết “Lịch thi”. (S)
+d) Muốn liên kết “Tin tức” mở ở thẻ mới mà vẫn giữ khung, chỉ cần đổi name của iframe thành _blank. (S)
+Lời giải: a) name="khung". b) target trùng name. c) src là trang hiện trong khung lúc mới mở trang. d) Phải đổi target của liên kết Tin tức thành _blank; đổi name của khung thì cả hai liên kết không còn mở trong khung.
+
+Câu 4. Ảnh gốc anh.jpg có kích thước 1000 × 500 pixel. Xét các cách chèn:
+```html
+<img src="anh.jpg" alt="Ảnh 1" width="500">
+<img src="anh.jpg" alt="Ảnh 2" height="100">
+<img src="anh.jpg" alt="Ảnh 3" width="300" height="300">
+```
+a) Ảnh 1 hiển thị kích thước 500 × 250 pixel. (Đ)
+b) Ảnh 2 hiển thị kích thước 200 × 100 pixel. (Đ)
+c) Ảnh 3 giữ đúng tỉ lệ ảnh gốc. (S)
+d) Cả ba thẻ img đều thiếu thẻ đóng nên trình duyệt báo lỗi. (S)
+Lời giải: a) 500 × 500 : 1000 = 250. b) 1000 × 100 : 500 = 200. c) Tỉ lệ gốc 2 : 1, ảnh 3 bị kéo thành 1 : 1 nên méo. d) img là thẻ rỗng, không có thẻ đóng.

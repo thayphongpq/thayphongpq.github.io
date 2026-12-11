@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thiết bị số là thiết bị
+A. chỉ gồm các loại máy tính để bàn.
+*B. làm việc với dữ liệu ở dạng số (dãy bit).
+C. chỉ dùng để hiển thị con số.
+D. không thể kết nối với máy tính.
+Lời giải: Thiết bị số lưu trữ, xử lí, truyền dữ liệu dạng số, ví dụ máy tính, điện thoại, máy in, máy ảnh số, ổ USB.
+
+Câu 2. Thiết bị nào sau đây thường được kết nối với máy tính bằng cáp USB?
+A. Đồng hồ treo tường loại cơ.
+*B. Máy in để bàn.
+C. Bóng đèn sợi đốt.
+D. Quạt điện loại cơ.
+Lời giải: Máy in là thiết bị số, thường nối với máy tính qua cáp USB (hoặc qua mạng). Các thiết bị còn lại không phải thiết bị số.
+
+Câu 3. Cáp mạng Ethernet dùng loại đầu cắm nào?
+A. HDMI.
+*B. RJ45.
+C. VGA.
+D. Jack 3,5 mm.
+Lời giải: Cáp mạng Ethernet dùng đầu cắm RJ45 để nối máy tính với bộ chuyển mạch, bộ định tuyến.
+
+Câu 4. Cáp DisplayPort thường được dùng để
+A. sạc pin cho đồng hồ thông minh.
+*B. truyền hình ảnh, âm thanh số độ phân giải cao tới màn hình.
+C. nối máy tính với bộ định tuyến.
+D. truyền tín hiệu Bluetooth.
+Lời giải: DisplayPort là chuẩn kết nối hiển thị số, truyền hình ảnh độ phân giải cao (và âm thanh) tới màn hình.
+
+Câu 5. Máy tính xách tay chỉ có cổng USB-C, máy chiếu chỉ có cổng HDMI. Muốn nối hai thiết bị, em cần
+A. một cáp mạng Ethernet.
+*B. một bộ chuyển đổi (hoặc cáp) từ USB-C sang HDMI.
+C. bật Bluetooth trên máy chiếu.
+D. một cáp âm thanh 3,5 mm.
+Lời giải: Khi hai thiết bị có cổng khác nhau, dùng bộ chuyển đổi phù hợp (USB-C có hỗ trợ xuất hình sang HDMI).
+
+Câu 6. Trên máy chiếu, nút dùng để chọn nguồn tín hiệu vào (HDMI, VGA,...) thường có tên là
+A. Menu Off.
+B. Volume.
+C. Freeze.
+*D. Source hoặc Input.
+Lời giải: Nút Source/Input chuyển giữa các cổng vào của máy chiếu để chọn đúng cổng đang cắm cáp.
+
+Câu 7. Khi trình chiếu cho cả lớp, người trình bày muốn màn hình máy tính hiện đúng nội dung đang chiếu trên máy chiếu. Nên chọn chế độ
+A. Mở rộng.
+B. Chỉ màn hình PC.
+C. Chỉ màn hình thứ hai.
+*D. Nhân bản.
+Lời giải: Nhân bản cho hai màn hình giống nhau, người trình bày nhìn máy tính là biết lớp đang thấy gì.
+
+Câu 8. Một nhân viên văn phòng muốn mở bảng tính ở màn hình này và mở thư điện tử ở màn hình kia. Nên chọn chế độ
+A. Nhân bản.
+B. Chỉ màn hình PC.
+C. Chỉ màn hình thứ hai.
+*D. Mở rộng.
+Lời giải: Mở rộng ghép hai màn hình thành một vùng làm việc lớn, mỗi màn hình hiện cửa sổ khác nhau.
+
+Câu 9. Khi chọn chế độ Chỉ màn hình PC (PC screen only) thì
+A. cả hai màn hình hiện cùng nội dung.
+B. chỉ màn hình ngoài có hình.
+C. hai màn hình ghép thành một màn rộng.
+*D. màn hình ngoài không hiển thị, chỉ màn hình máy tính có hình.
+Lời giải: Chỉ màn hình PC tắt hiển thị ở màn hình ngoài, thường dùng khi tạm dừng trình chiếu.
+
+Câu 10. Hình ảnh chiếu lên bị mờ hoặc tràn ra ngoài khung. Em nên làm gì trên máy tính?
+A. Tắt Bluetooth.
+B. Gỡ bỏ phần mềm trình chiếu.
+*C. Vào Display settings và chọn độ phân giải phù hợp với máy chiếu.
+D. Đổi hình nền màn hình.
+Lời giải: Độ phân giải không khớp với máy chiếu làm hình mờ, tràn khung; chỉnh trong Display settings (Cài đặt hiển thị).
+
+Câu 11. Trên Windows, tổ hợp phím Windows + K thường dùng để
+*A. kết nối với màn hình hoặc ti vi không dây.
+B. khoá máy tính.
+C. mở trình quản lí tệp.
+D. chụp màn hình.
+Lời giải: Windows + K mở bảng kết nối (Cast) để chiếu màn hình máy tính lên thiết bị hiển thị không dây.
+
+Câu 12. Bluetooth là
+A. một loại cáp truyền hình ảnh.
+B. một chuẩn mạng có dây.
+*C. công nghệ kết nối không dây ở khoảng cách gần.
+D. một phần mềm trình chiếu.
+Lời giải: Bluetooth kết nối không dây các thiết bị ở gần nhau như tai nghe, loa, chuột, điện thoại, máy tính.
+
+Câu 13. Trên Windows 10, đường dẫn để thêm thiết bị Bluetooth là
+*A. Settings → Devices → Bluetooth & other devices → Add Bluetooth or other device.
+B. Settings → Apps → Default apps.
+C. Settings → Time & Language.
+D. Settings → Update & Security.
+Lời giải: Trong Windows 10, thiết bị Bluetooth được thêm ở mục Devices → Bluetooth & other devices.
+
+Câu 14. Khi thêm thiết bị Bluetooth, máy tính không tìm thấy điện thoại. Nguyên nhân thường gặp là
+*A. điện thoại chưa bật Bluetooth hoặc chưa để chế độ cho phép thiết bị khác tìm thấy.
+B. máy tính chưa nối cáp HDMI.
+C. máy chiếu đang tắt.
+D. điện thoại đang để chế độ rung.
+Lời giải: Máy tính chỉ thấy điện thoại khi điện thoại bật Bluetooth, cho phép tìm thấy và ở đủ gần.
+
+Câu 15. Để gửi một ảnh từ điện thoại sang máy tính đang chờ nhận tệp qua Bluetooth, trên điện thoại em chọn
+*A. mở ảnh → Chia sẻ → Bluetooth → chọn tên máy tính.
+B. Cài đặt → Màn hình → Độ sáng.
+C. mở ảnh → Xoá.
+D. Cài đặt → Âm thanh → Nhạc chuông.
+Lời giải: Lệnh Chia sẻ qua Bluetooth gửi ảnh tới thiết bị đã ghép đôi.
+
+Câu 16. Sau khi máy tính gửi tệp qua Bluetooth, trên điện thoại cần
+A. tắt Bluetooth ngay.
+B. khởi động lại điện thoại.
+*C. chạm Chấp nhận để nhận tệp.
+D. nhập mật khẩu Wi-Fi.
+Lời giải: Bên nhận phải chấp nhận thì tệp mới được truyền và lưu vào máy.
+
+Câu 17. Đặc điểm của việc kết nối máy tính với một thiết bị ở xa qua Internet là
+A. bắt buộc phải nối hai thiết bị bằng cáp HDMI dài.
+*B. hai thiết bị không nối trực tiếp mà trao đổi dữ liệu qua Internet, thường thông qua máy chủ trung gian.
+C. chỉ thực hiện được bằng Bluetooth.
+D. không cần tài khoản hay mật khẩu.
+Lời giải: Kết nối từ xa đi qua Internet, thường qua dịch vụ đám mây; vì vậy cần tài khoản, mật khẩu để bảo vệ.
+
+Câu 18. Thứ tự hợp lí các bước kết nối điện thoại với thiết bị nhà thông minh là
+A. Đặt chế độ làm việc → Cài phần mềm → Đăng kí thiết bị → Kết nối mạng.
+B. Đăng kí thiết bị → Đặt chế độ làm việc → Kết nối mạng → Cài phần mềm.
+*C. Cài phần mềm điều khiển → Kết nối mạng Wi-Fi → Đăng kí thiết bị lên đám mây → Đặt chế độ làm việc.
+D. Kết nối mạng → Đặt chế độ làm việc → Cài phần mềm → Đăng kí thiết bị.
+Lời giải: Cần có phần mềm và mạng trước, sau đó thêm, đăng kí thiết bị, cuối cùng mới đặt bật/tắt, hẹn giờ.
+
+Câu 19. Để đưa công tắc thông minh vào chế độ ghép nối, thường phải
+*A. nhấn giữ nút trên công tắc đến khi đèn báo nháy.
+B. rút điện công tắc trong một tuần.
+C. nối công tắc với máy tính bằng cáp VGA.
+D. nhấn Windows + P trên máy tính.
+Lời giải: Nhiều thiết bị nhà thông minh vào chế độ ghép nối khi nhấn giữ nút vài giây đến khi đèn báo nháy; xem hướng dẫn của nhà sản xuất.
+
+Câu 20. Bạn Hoa muốn đèn phòng khách tự bật lúc 18:30 mỗi ngày. Cách làm phù hợp là
+A. nhờ người bật đèn mỗi ngày.
+B. gửi ảnh chụp đèn cho công tắc qua Bluetooth.
+*C. tạo hẹn giờ hoặc kịch bản bật đèn lúc 18:30 trong ứng dụng điều khiển.
+D. chọn chế độ Mở rộng trên điện thoại.
+Lời giải: Ứng dụng điều khiển cho phép đặt chế độ làm việc: hẹn giờ, kịch bản tự động.
+
+Câu 21. Bạn Minh cần chuyển một video dung lượng 2 GB từ điện thoại sang máy tính nhanh nhất. Minh nên dùng
+A. Bluetooth.
+B. cáp VGA.
+C. cáp âm thanh 3,5 mm.
+*D. cáp USB nối điện thoại với máy tính.
+Lời giải: Cáp USB truyền dữ liệu nhanh hơn nhiều so với Bluetooth. VGA và cáp âm thanh không truyền tệp.
+
+Câu 22. Nên tải phần mềm điều khiển thiết bị nhà thông minh từ đâu?
+A. Một đường liên kết lạ gửi qua tin nhắn.
+B. Một trang web có nhiều quảng cáo bật lên.
+C. Tệp do người lạ gửi qua Bluetooth.
+*D. Kho ứng dụng chính thức (CH Play, App Store) hoặc theo hướng dẫn của nhà sản xuất.
+Lời giải: Phần mềm điều khiển có quyền với thiết bị trong nhà; tải từ nguồn chính thức giúp tránh phần mềm độc hại.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Thầy giáo nối máy tính xách tay với máy chiếu và mở bảng chọn chế độ hiển thị.
+a) Ở chế độ Mở rộng, thầy có thể kéo cửa sổ trình chiếu sang màn hình thứ hai. (Đ)
+b) Ở chế độ Chỉ màn hình thứ hai, màn hình máy tính tắt. (Đ)
+c) Ở chế độ Nhân bản, hai màn hình hiển thị hai nội dung khác nhau. (S)
+d) Bảng chọn chế độ hiển thị được mở bằng tổ hợp phím Windows + P. (Đ)
+Lời giải: a) Mở rộng ghép hai màn hình thành vùng làm việc chung. b) Chỉ màn hình ngoài có hình. c) Nhân bản cho hai màn hình giống nhau. d) Windows + P mở bảng chọn chế độ.
+
+Câu 2. Các nhận định về cáp và kết nối:
+a) Cáp VGA truyền được cả hình ảnh và âm thanh. (S)
+b) Cáp HDMI truyền được cả hình ảnh và âm thanh. (Đ)
+c) Tai nghe không dây thường kết nối với điện thoại qua Bluetooth. (Đ)
+d) Ethernet là một kiểu kết nối không dây. (S)
+Lời giải: a) VGA chỉ truyền hình ảnh. b) HDMI truyền cả hình và tiếng. c) Tai nghe không dây dùng Bluetooth. d) Ethernet là kết nối có dây bằng cáp mạng.
+
+Câu 3. Bạn Minh gửi một tệp tài liệu từ máy tính sang điện thoại qua Bluetooth.
+a) Trên máy tính, Minh chọn Send a File (Gửi tệp). (Đ)
+b) Không cần ghép đôi hai thiết bị trước khi gửi tệp. (S)
+c) Điện thoại phải chấp nhận thì mới nhận được tệp. (Đ)
+d) Muốn nhận tệp từ điện thoại, trên máy tính chọn Receive a File (Nhận tệp). (Đ)
+Lời giải: a), d) Send a File để gửi, Receive a File để nhận. b) Phải ghép đôi (so mã PIN, xác nhận) trước. c) Bên nhận phải chấp nhận.
+
+Câu 4. Về thiết bị nhà thông minh:
+a) Phần lớn thiết bị nhà thông minh không có màn hình hay bàn phím để thao tác trực tiếp. (Đ)
+b) Khi ở xa, lệnh từ điện thoại đi qua Internet tới máy chủ của nhà sản xuất rồi tới thiết bị. (Đ)
+c) Nên tải phần mềm điều khiển từ đường liên kết lạ gửi qua tin nhắn cho nhanh. (S)
+d) Muốn hẹn giờ thì phải nhấn nút trên thiết bị vào đúng giờ đó mỗi ngày. (S)
+Lời giải: a) Vì vậy phải điều khiển qua ứng dụng. b) Đó là vai trò của đám mây. c) Liên kết lạ có thể chứa phần mềm độc hại; tải từ kho ứng dụng chính thức. d) Hẹn giờ được đặt một lần trong ứng dụng, thiết bị tự thực hiện.

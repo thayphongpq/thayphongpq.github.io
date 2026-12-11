@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong thiết kế trang web, “header” là tên gọi của
+*A. phần đầu trang.
+B. phần thân trang.
+C. phần chân trang.
+D. thanh địa chỉ của trình duyệt.
+Lời giải: Header là phần đầu trang; body là phần thân trang; footer là phần chân trang.
+
+Câu 2. “Footer” của trang web là
+A. phần đầu trang.
+B. thanh điều hướng.
+C. hình nền.
+*D. phần chân trang.
+Lời giải: Footer là phần chân trang, nằm ở cuối trang web.
+
+Câu 3. Biểu tượng nhỏ hiển thị cạnh tên trang trên thẻ (tab) của trình duyệt gọi là
+*A. favicon.
+B. logo.
+C. banner.
+D. menu.
+Lời giải: Đó là favicon – biểu tượng của website.
+
+Câu 4. Logo trên trang web dùng để
+*A. thể hiện biểu trưng, thương hiệu của chủ thể trang web.
+B. chứa liên kết tới các trang con.
+C. tìm kiếm nội dung trong website.
+D. hiển thị thông tin bảo mật.
+Lời giải: Logo là biểu trưng giúp nhận diện thương hiệu của tổ chức, cá nhân sở hữu trang web.
+
+Câu 5. Thành phần nào sau đây thường thuộc phần đầu trang?
+A. Tuyên bố bản quyền.
+B. Chính sách bảo mật.
+C. Giấy phép hoạt động.
+*D. Ô tìm kiếm.
+Lời giải: Ô tìm kiếm (công cụ tìm kiếm) là một thành phần của đầu trang. Bản quyền, bảo mật, giấy phép thường ở chân trang.
+
+Câu 6. Phần nào của trang web chứa nội dung chính?
+A. Phần đầu trang.
+B. Phần chân trang.
+*C. Phần thân trang.
+D. Thẻ của trình duyệt.
+Lời giải: Phần thân trang chứa nội dung của trang web, trình bày theo các khối.
+
+Câu 7. Mỗi khối trong phần thân trang có thể chứa những loại thông tin nào?
+A. Chỉ văn bản.
+*B. Văn bản, hình ảnh, âm thanh, biểu mẫu, bản đồ,...
+C. Chỉ hình ảnh.
+D. Chỉ địa chỉ liên hệ.
+Lời giải: SGK nêu mỗi khối có thể chứa văn bản, hình ảnh, âm thanh, biểu mẫu, bản đồ,...
+
+Câu 8. Tuyên bố bản quyền của trang web thường được đặt ở
+A. phần đầu trang, cạnh logo.
+B. giữa phần thân trang.
+*C. phần chân trang.
+D. trên thanh điều hướng.
+Lời giải: Bản quyền là thông tin thường đặt ở chân trang.
+
+Câu 9. Địa chỉ trang web (URL) hiển thị ở đâu khi mở trang bằng trình duyệt?
+A. Ở chân trang, dưới dòng bản quyền.
+B. Trong ô tìm kiếm của trang.
+*C. Trên thanh địa chỉ của trình duyệt.
+D. Trong phần thân trang.
+Lời giải: Địa chỉ URL của trang hiện trên thanh địa chỉ của trình duyệt; SGK xếp nó vào nhóm thông tin của phần đầu trang.
+
+Câu 10. Bước đầu tiên trong chuẩn bị xây dựng trang web là
+A. xây dựng thiết kế.
+*B. định hình ý tưởng.
+C. lựa chọn phần mềm.
+D. xuất bản trang web.
+Lời giải: Ba bước: định hình ý tưởng → xây dựng thiết kế → lựa chọn phần mềm, chuẩn bị tư liệu.
+
+Câu 11. Trả lời câu hỏi “Trang web phục vụ những ai?” là xác định
+A. yêu cầu về hình thức.
+*B. đối tượng sử dụng.
+C. bố cục của trang.
+D. bảng màu.
+Lời giải: Câu hỏi này xác định đối tượng sử dụng, một nội dung của bước định hình ý tưởng.
+
+Câu 12. “Trình bày đẹp, sinh động, bố cục hợp lí, màu sắc hài hoà” là
+A. mục đích của trang web.
+B. đối tượng sử dụng.
+*C. yêu cầu về hình thức.
+D. yêu cầu về nội dung.
+Lời giải: Các yêu cầu về cách trình bày là yêu cầu về hình thức.
+
+Câu 13. “Phản ánh được nét đẹp riêng của thiên nhiên, văn hoá, con người ở mỗi vùng miền” là
+A. yêu cầu về hình thức.
+B. đối tượng sử dụng.
+C. thiết kế mĩ thuật.
+*D. yêu cầu về nội dung.
+Lời giải: Đây là yêu cầu trang web cần đạt về nội dung.
+
+Câu 14. Trong thiết kế trang web, xây dựng dàn ý là
+A. chọn màu cho chữ.
+B. chọn hình nền cho đầu trang.
+C. đặt tên tệp trang web.
+*D. xác định trang web gồm những trang nào và quan hệ giữa các trang.
+Lời giải: Dàn ý cho biết cấu trúc các trang (trang chủ, trang con) và cách chúng liên quan với nhau.
+
+Câu 15. Mỗi trang của dự án “Việt Nam – Vẻ đẹp tiềm ẩn” có bố cục gồm
+*A. ba phần: đầu trang, thân trang, chân trang.
+B. một phần duy nhất.
+C. hai phần: đầu trang và chân trang.
+D. bốn phần, trong đó có hai thân trang.
+Lời giải: Bố cục được thiết kế gồm ba phần: phần đầu trang, phần thân trang, phần chân trang.
+
+Câu 16. Theo gợi ý thiết kế của dự án, phông chữ nghệ thuật nên dùng cho
+*A. tiêu đề ở phần đầu trang.
+B. các đoạn nội dung dài.
+C. thông tin bản quyền.
+D. biểu mẫu góp ý.
+Lời giải: Phông chữ nghệ thuật dùng cho tiêu đề đầu trang để tạo ấn tượng; nội dung dùng phông không chân.
+
+Câu 17. Gam màu được gợi ý cho trang web của dự án là
+A. chỉ một màu đỏ rực.
+*B. pha trộn giữa các màu ấm, màu lạnh và màu trung tính.
+C. nhiều màu tương phản thật mạnh.
+D. chỉ màu đen và trắng.
+Lời giải: SGK gợi ý màu sắc có độ tương phản nhẹ nhàng, hài hoà, pha trộn màu ấm, lạnh, trung tính.
+
+Câu 18. Trang web làm bằng Google Sites được lưu trữ ở đâu?
+A. Trên ổ đĩa D của máy tính.
+B. Trên đĩa CD.
+C. Trong bộ nhớ của máy chiếu.
+*D. Trên Google Drive của tài khoản tạo trang.
+Lời giải: Một ưu điểm của Google Sites là tệp trang web được lưu trữ trên Google Drive.
+
+Câu 19. Ở bên phải màn hình soạn thảo của Google Sites có ba thẻ chức năng là
+A. Tệp, Sửa, Xem.
+B. Trang đầu, Chèn, Thiết kế.
+*C. Chèn, Trang, Giao diện.
+D. Nhà, Bố cục, Tham chiếu.
+Lời giải: Thẻ Chèn chèn nội dung, đối tượng; thẻ Trang tạo và quản lí trang; thẻ Giao diện tuỳ chỉnh giao diện.
+
+Câu 20. Trong Google Sites, thẻ Giao diện dùng để
+A. chèn hình ảnh, video vào trang.
+*B. chọn chủ đề giao diện có sẵn hoặc tự tuỳ chỉnh giao diện cho trang web.
+C. tạo thêm trang mới.
+D. xuất bản trang web.
+Lời giải: Thẻ Giao diện cho phép chọn chủ đề có sẵn, thêm giao diện mới hoặc tự thiết kế theo ý thích.
+
+Câu 21. Với đề tài “Những bài ca đi cùng năm tháng”, dàn ý nào hợp lí?
+*A. Trang chủ, Ca khúc, Nhạc sĩ, Ca sĩ.
+B. Trang chủ, Thời tiết, Giá vàng, Tỉ giá.
+C. Trang chủ, Bán hàng, Giỏ hàng, Thanh toán.
+D. Chỉ một trang chứa danh bạ điện thoại.
+Lời giải: Đề tài giới thiệu bài hát, nhạc sĩ, ca sĩ nên dàn ý gồm Trang chủ và các trang Ca khúc, Nhạc sĩ, Ca sĩ.
+
+Câu 22. Nhóm của Vy muốn lấy một bức ảnh trên Internet làm hình nền đầu trang. Nhóm nên
+A. dùng ngay bất kì ảnh nào tìm được.
+*B. chọn ảnh được phép sử dụng và ghi nguồn.
+C. cắt bỏ tên tác giả trên ảnh rồi dùng.
+D. ghi tên nhóm là tác giả của ảnh.
+Lời giải: Tư liệu lấy từ Internet phải được phép sử dụng và ghi nguồn để tôn trọng bản quyền.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Về các bước chuẩn bị xây dựng trang web:
+a) Gồm ba bước: định hình ý tưởng, xây dựng thiết kế, lựa chọn phần mềm và chuẩn bị tư liệu. (Đ)
+b) Thiết kế mĩ thuật (phông chữ, màu sắc) thuộc bước định hình ý tưởng. (S)
+c) Chuẩn bị logo, favicon, hình nền thuộc bước chuẩn bị tư liệu. (Đ)
+d) Nên làm xong trang web rồi mới xác định mục đích của nó. (S)
+Lời giải: a) Đúng ba bước. b) Mĩ thuật thuộc bước xây dựng thiết kế. c) Đó là các tư liệu cần chuẩn bị. d) Mục đích phải xác định đầu tiên khi định hình ý tưởng.
+
+Câu 2. Bạn Long định hình ý tưởng cho trang web “Những bài ca đi cùng năm tháng”.
+a) Mục tiêu là giới thiệu các bài hát, nhạc sĩ, ca sĩ được yêu thích trong các giai đoạn lịch sử. (Đ)
+b) Có thể dùng gam màu trung tính để gợi cảm giác hoài cổ. (Đ)
+c) Có thể tạo nơi để người dùng chia sẻ cảm nhận về các bài hát. (Đ)
+d) Đề tài này không cần chuẩn bị tư liệu âm thanh. (S)
+Lời giải: a), b), c) Phù hợp với đề tài và yêu cầu có tương tác. d) Trang giới thiệu bài hát nên có bản thu âm, video (được phép sử dụng).
+
+Câu 3. Các nhận định về Google Sites:
+a) Google Sites là ứng dụng miễn phí. (Đ)
+b) Có thể tạo trang web bằng cách kéo thả mà không cần viết mã. (Đ)
+c) Thẻ Trang dùng để tạo và quản lí các trang của website. (Đ)
+d) Trang web làm bằng Google Sites không có địa chỉ URL để truy cập. (S)
+Lời giải: a), b), c) Đúng đặc điểm của Google Sites. d) Sau khi xuất bản, trang web có địa chỉ URL để mọi người truy cập.
+
+Câu 4. Bạn Quân phân tích website của một trường đại học.
+a) Thông tin chương trình đào tạo, tuyển sinh được trình bày trong phần thân trang. (Đ)
+b) Thông tin liên hệ và liên kết mạng xã hội của trường thường ở phần chân trang. (Đ)
+c) Phông chữ không chân thường được dùng cho nội dung vì dễ đọc trên màn hình. (Đ)
+d) Logo của trường thường đặt ở phần chân trang thay vì đầu trang. (S)
+Lời giải: a) Nội dung chính nằm ở thân trang. b) Liên hệ, mạng xã hội thường ở chân trang. c) Phông không chân dễ đọc, tiết kiệm diện tích. d) Logo thường đặt ở đầu trang để nhận diện ngay.

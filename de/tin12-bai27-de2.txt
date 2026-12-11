@@ -1,0 +1,188 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Ví dụ nào sau đây là một biểu mẫu trên trang web?
+A. Ảnh nền ở phần đầu trang.
+*B. Phiếu đăng kí tham quan có các ô nhập họ tên, ngày tham quan và nút Gửi.
+C. Dòng bản quyền ở chân trang.
+D. Thanh điều hướng có các mục vùng miền.
+Lời giải: Biểu mẫu có các ô, lựa chọn để người xem nhập thông tin và nút gửi thông tin đi.
+
+Câu 2. Để mở Google Forms tạo biểu mẫu mới, em có thể
+A. mở bảng chọn Trang của Google Sites.
+*B. vào forms.google.com hoặc trong Google Drive chọn Mới → Google Biểu mẫu.
+C. mở Google Maps.
+D. nháy Thêm chân trang.
+Lời giải: Google Forms mở từ địa chỉ forms.google.com hoặc từ nút Mới của Google Drive; cần đăng nhập tài khoản Google.
+
+Câu 3. Khi tạo biểu mẫu, Google Forms cho phép
+*A. bắt đầu từ biểu mẫu trống hoặc chọn một mẫu có sẵn.
+B. chỉ bắt đầu từ biểu mẫu trống.
+C. chỉ dùng mẫu có sẵn, không sửa được.
+D. chỉ tạo biểu mẫu có đúng một câu hỏi.
+Lời giải: Có thể chọn Biểu mẫu trống hoặc các mẫu như Thông tin liên hệ, Phản hồi sự kiện, Lời mời dự tiệc,... rồi sửa lại.
+
+Câu 4. Trên thanh công cụ bên phải của cửa sổ soạn biểu mẫu, nút có dấu + (Thêm câu hỏi) dùng để
+A. thêm trang con.
+B. gửi biểu mẫu.
+C. đổi màu biểu mẫu.
+*D. thêm một câu hỏi mới vào biểu mẫu.
+Lời giải: Nút Thêm câu hỏi tạo khung câu hỏi mới ngay dưới câu đang chọn.
+
+Câu 5. Nút Thêm phần trên thanh công cụ của Google Forms dùng để
+*A. chia biểu mẫu thành nhiều phần (nhiều trang) để người trả lời điền lần lượt.
+B. thêm chân trang cho biểu mẫu.
+C. thêm một ảnh vào câu hỏi.
+D. xoá phần mô tả.
+Lời giải: Mỗi phần là một trang của biểu mẫu; người trả lời nháy Tiếp để sang phần sau.
+
+Câu 6. Biểu tượng con mắt (Xem trước) trong Google Forms dùng để
+*A. xem và thử điền biểu mẫu như người trả lời.
+B. ẩn biểu mẫu.
+C. xem thống kê câu trả lời.
+D. tuỳ chỉnh giao diện.
+Lời giải: Xem trước mở biểu mẫu ở dạng người trả lời thấy để kiểm tra.
+
+Câu 7. Câu hỏi "Họ và tên của bạn" nên dùng loại câu hỏi nào?
+A. Đoạn
+*B. Trả lời ngắn
+C. Hộp kiểm
+D. Lưới trắc nghiệm
+Lời giải: Họ tên chỉ là một dòng chữ ngắn.
+
+Câu 8. Câu hỏi "Bạn muốn tham quan vào ngày nào?" nên dùng loại câu hỏi nào?
+A. Hộp kiểm
+*B. Ngày
+C. Đoạn
+D. Phạm vi tuyến tính
+Lời giải: Loại Ngày hiện bộ chọn ngày, dữ liệu thu về đúng định dạng ngày.
+
+Câu 9. Nút Gửi ở góc trên của cửa sổ Google Forms cho phép
+A. xoá biểu mẫu.
+B. in biểu mẫu ra giấy.
+C. chuyển biểu mẫu thành trang web Google Sites.
+*D. gửi biểu mẫu qua email, lấy đường liên kết hoặc lấy mã nhúng HTML.
+Lời giải: Hộp thoại Gửi có các cách chia sẻ: email, đường liên kết, nhúng HTML (biểu tượng < >).
+
+Câu 10. Khi dùng mã nhúng, trong Google Sites em chọn lệnh nào để dán mã?
+*A. Chèn → Nhúng → Nhúng mã
+B. Chèn → Hình ảnh
+C. Chèn → Hộp văn bản
+D. Trang → Thêm trang con
+Lời giải: Lệnh Nhúng có thẻ Nhúng mã để dán mã HTML.
+
+Câu 11. Trong thẻ Câu trả lời của Google Forms, mục Tóm tắt hiển thị
+A. danh sách các câu hỏi chưa có người trả lời.
+B. mã nhúng của biểu mẫu.
+*C. tổng hợp câu trả lời của từng câu hỏi, có biểu đồ.
+D. giao diện của biểu mẫu.
+Lời giải: Tóm tắt thống kê từng câu: biểu đồ hình tròn, biểu đồ cột, danh sách câu trả lời dạng chữ.
+
+Câu 12. Mục Cá nhân trong thẻ Câu trả lời cho xem
+A. danh sách người được chia sẻ biểu mẫu.
+B. tất cả câu trả lời của một câu hỏi.
+C. biểu đồ tổng hợp.
+*D. từng lượt trả lời của mỗi người.
+Lời giải: Cá nhân hiện lần lượt từng phiếu đã gửi; mục Câu hỏi mới hiện mọi câu trả lời của một câu.
+
+Câu 13. Công tắc Chấp nhận phản hồi trong thẻ Câu trả lời dùng để
+A. bật, tắt câu hỏi bắt buộc.
+B. đổi loại câu hỏi.
+C. xoá các câu trả lời đã có.
+*D. cho phép hoặc ngừng nhận thêm câu trả lời.
+Lời giải: Tắt Chấp nhận phản hồi thì người xem không gửi được nữa, các câu trả lời cũ vẫn còn.
+
+Câu 14. Khi Liên kết với Trang tính, các câu trả lời được sắp xếp trong bảng tính như thế nào?
+A. Mỗi câu hỏi một hàng, mỗi lượt trả lời một trang tính.
+B. Tất cả câu trả lời trong một ô.
+*C. Mỗi lượt trả lời một hàng, mỗi câu hỏi một cột.
+D. Chỉ lưu câu trả lời của câu hỏi đầu tiên.
+Lời giải: Bảng tính có cột thời gian và mỗi câu hỏi một cột, mỗi lượt gửi thành một hàng.
+
+Câu 15. Bạn Hùng muốn khảo sát "Bạn đã từng đến những vùng miền nào?". Hùng nên chọn
+A. Trắc nghiệm, vì mỗi người chỉ đến một vùng.
+B. Trả lời ngắn, để người xem tự gõ.
+*C. Hộp kiểm, vì người xem có thể đã đến nhiều vùng.
+D. Ngày, để chọn ngày đến.
+Lời giải: Câu có thể có nhiều đáp án đúng với một người thì dùng Hộp kiểm.
+
+Câu 16. Biểu mẫu đăng kí tham gia câu lạc bộ có câu "Lớp của bạn" với 30 lớp của trường. Loại câu hỏi phù hợp, giúp dữ liệu thống nhất (không có kiểu gõ "12a1", "12 A1", "lớp 12A1") là
+A. Trả lời ngắn
+B. Đoạn
+C. Tải tệp lên
+*D. Menu thả xuống
+Lời giải: Menu thả xuống cho chọn trong danh sách lớp có sẵn nên dữ liệu đồng nhất, dễ thống kê; danh sách dài vẫn gọn.
+
+Câu 17. Nhóm muốn mỗi tài khoản chỉ gửi được một lần trả lời. Nhóm tìm thiết lập này ở
+A. thẻ Câu hỏi.
+*B. thẻ Cài đặt.
+C. biểu tượng bảng màu.
+D. nút Thêm phần.
+Lời giải: Thẻ Cài đặt chứa các thiết lập thu thập câu trả lời như thu địa chỉ email, giới hạn một lần trả lời.
+
+Câu 18. Biểu mẫu "Góp ý" được đặt trên trang Góp ý của trang web. Người xem nháy Gửi thì câu trả lời được lưu ở đâu?
+*A. Trong biểu mẫu Google Forms (xem ở thẻ Câu trả lời).
+B. Trong chân trang của trang web.
+C. Trong máy tính của người xem.
+D. Trong bảng chọn Trang của Google Sites.
+Lời giải: Google Sites chỉ hiển thị biểu mẫu; dữ liệu do Google Forms lưu và thống kê.
+
+Câu 19. Ở câu "Vùng miền yêu thích" (Trắc nghiệm), có 60 câu trả lời: Duyên hải miền Trung 24, Tây Bắc – Đông Bắc 18, các vùng còn lại 18. Phát biểu đúng là
+*A. Duyên hải miền Trung chiếm 40% số câu trả lời.
+B. Tây Bắc – Đông Bắc được chọn nhiều nhất.
+C. Các vùng còn lại chiếm 50%.
+D. Mỗi người chọn được hai vùng.
+Lời giải: 24 : 60 = 40%; đây là vùng được chọn nhiều nhất. Các vùng còn lại 18 : 60 = 30%. Trắc nghiệm chỉ chọn một vùng.
+
+Câu 20. Bạn Vy bật Bắt buộc cho câu "Số điện thoại của bạn" trong biểu mẫu góp ý trang web. Nhận xét hợp lí là
+A. Rất tốt, vì càng nhiều thông tin càng tốt.
+B. Bắt buộc là cách duy nhất để biểu mẫu gửi được.
+*C. Chưa hợp lí: góp ý không cần số điện thoại, bắt buộc khai thông tin cá nhân khiến người xem ngại và không tôn trọng quyền riêng tư.
+D. Số điện thoại phải dùng loại câu hỏi Đoạn.
+Lời giải: Chỉ hỏi và chỉ bắt buộc những thông tin thật cần cho mục đích biểu mẫu.
+
+Câu 21. Một thành viên lỡ xoá câu hỏi trong Google Forms sau khi đã nhúng biểu mẫu vào trang. Trên trang web, câu hỏi đó
+A. vẫn hiện như cũ.
+*B. không còn hiện, vì biểu mẫu nhúng hiển thị phiên bản mới nhất.
+C. hiện thành ảnh lỗi.
+D. tự chuyển xuống chân trang.
+Lời giải: Biểu mẫu nhúng luôn đồng bộ với Google Forms nên mọi sửa đổi (kể cả xoá) đều thể hiện trên trang.
+
+Câu 22. Trong mã nhúng sau, thuộc tính nào quy định chiều cao khung hiển thị biểu mẫu?
+```html
+<iframe src="https://docs.google.com/forms/d/e/MA-BIEU-MAU/viewform?embedded=true" width="640" height="900" frameborder="0">Đang tải…</iframe>
+```
+A. `src`
+B. `width`
+*C. `height`
+D. `frameborder`
+Lời giải: height là chiều cao, width là chiều rộng của khung; src là địa chỉ biểu mẫu; frameborder="0" bỏ đường viền khung.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm của Khoa làm biểu mẫu "Đăng kí nhận bản tin của trang web" gồm: Họ tên (Trả lời ngắn, bắt buộc); Vùng miền muốn nhận tin (Hộp kiểm); Tần suất nhận tin: hằng tuần / hằng tháng (Trắc nghiệm); Ý kiến khác (Đoạn).
+a) Người đăng kí có thể chọn nhiều vùng miền. (Đ)
+b) Người đăng kí có thể chọn cả "hằng tuần" và "hằng tháng". (S)
+c) Có thể gửi biểu mẫu mà không nhập họ tên. (S)
+d) Câu Ý kiến khác cho phép viết nhiều dòng. (Đ)
+Lời giải: a) Hộp kiểm chọn nhiều. b) Trắc nghiệm chỉ chọn một. c) Họ tên bắt buộc. d) Đoạn là câu trả lời dài.
+
+Câu 2. Để đưa biểu mẫu lên trang web, Khoa nháy Gửi trong Google Forms, chọn biểu tượng < >, sao chép mã; sang Google Sites chọn Chèn → Nhúng → Nhúng mã, dán mã, nháy Chèn.
+a) Mã Khoa sao chép là mã HTML có thẻ iframe. (Đ)
+b) Khoa cũng có thể dùng Chèn → Biểu mẫu để chèn mà không cần sao chép mã. (Đ)
+c) Mỗi khi sửa biểu mẫu, Khoa phải sao chép mã mới và dán lại. (S)
+d) Thẻ iframe là khung nội tuyến hiển thị một trang khác bên trong trang web. (Đ)
+Lời giải: a), d) Mã nhúng là thẻ iframe – khung nội tuyến. b) Lệnh Biểu mẫu là cách thứ hai. c) Biểu mẫu nhúng tự cập nhật.
+
+Câu 3. Sau khi thu được 80 câu trả lời, Khoa mở thẻ Câu trả lời.
+a) Mục Tóm tắt có biểu đồ cho các câu Hộp kiểm, Trắc nghiệm. (Đ)
+b) Muốn xem phiếu của từng người, Khoa chọn mục Cá nhân. (Đ)
+c) Liên kết với Trang tính sẽ xoá các câu trả lời khỏi Google Forms. (S)
+d) Tắt Chấp nhận phản hồi sẽ xoá 80 câu trả lời đã có. (S)
+Lời giải: a), b) Đúng chức năng Tóm tắt, Cá nhân. c) Liên kết với Trang tính chỉ sao dữ liệu sang bảng tính, dữ liệu trong Forms vẫn còn. d) Chỉ ngừng nhận câu trả lời mới.
+
+Câu 4. Bạn Thảo nêu các bước làm biểu mẫu góp ý cho trang web.
+a) Bước chuẩn bị gồm xác định mục đích và nội dung câu hỏi. (Đ)
+b) Biểu mẫu tạo xong phải tải về máy rồi mới đưa lên Google Sites được. (S)
+c) Nên dùng Xem trước để thử điền trước khi đưa biểu mẫu lên trang. (Đ)
+d) Biểu mẫu góp ý có thể hỏi mật khẩu để xác nhận người gửi. (S)
+Lời giải: a) Đúng. b) Biểu mẫu lưu trên Google Drive, chèn trực tiếp vào Sites. c) Xem trước giúp phát hiện lỗi. d) Không bao giờ hỏi mật khẩu.

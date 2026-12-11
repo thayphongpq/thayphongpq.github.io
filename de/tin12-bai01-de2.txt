@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, mục đích của AI là
+A. giúp máy tính tiêu thụ ít điện năng hơn.
+B. thay thế toàn bộ phần cứng của máy tính bằng robot.
+C. làm cho đường truyền Internet nhanh hơn.
+*D. tạo ra các phần mềm giúp máy tính có được những năng lực trí tuệ tương tự con người.
+Lời giải: Mục đích của AI là tạo ra các phần mềm giúp máy tính có được những năng lực trí tuệ tương tự con người.
+
+Câu 2. Nhà khoa học nào đã đề xuất thuật ngữ trí tuệ nhân tạo tại Hội thảo Dartmouth?
+A. Steve Jobs.
+B. Bill Gates.
+*C. John McCarthy.
+D. Tim Berners-Lee.
+Lời giải: John McCarthy đề xuất thuật ngữ AI; Hội thảo Dartmouth năm 1956 được coi là mốc ra đời của lĩnh vực AI.
+
+Câu 3. Hội thảo Dartmouth, nơi thuật ngữ trí tuệ nhân tạo được chính thức đề cập, diễn ra vào năm nào?
+A. 1946.
+*B. 1956.
+C. 1966.
+D. 1976.
+Lời giải: Thuật ngữ AI được chính thức đề cập tại Hội thảo Dartmouth năm 1956.
+
+Câu 4. Những công việc nào sau đây được SGK nêu làm ví dụ về công việc mang tính trí tuệ của con người mà AI hướng tới?
+*A. Đọc chữ, hiểu tiếng nói, dịch thuật, lái xe.
+B. Sạc pin, phát điện, làm mát máy tính.
+C. Bật, tắt máy theo giờ hẹn trước.
+D. Nâng vật nặng, khuân vác hàng hoá.
+Lời giải: AI là khả năng của máy tính làm những công việc mang tính trí tuệ như đọc chữ, hiểu tiếng nói, dịch thuật, lái xe, học và ra quyết định.
+
+Câu 5. Trường hợp nào sau đây là một ứng dụng AI?
+A. Đèn giao thông đổi màu theo chu kì thời gian cố định.
+B. Máy giặt tự chạy theo chương trình giặt đã chọn sẵn.
+C. Quạt điện tự quay đảo chiều qua lại.
+*D. Phần mềm kiểm tra chính tả nhận ra từ viết sai theo ngữ cảnh và gợi ý từ đúng.
+Lời giải: Kiểm tra chính tả hiện đại dựa vào ngôn ngữ, ngữ cảnh và dữ liệu đã học để gợi ý sửa. Các thiết bị còn lại chỉ làm theo quy tắc cố định: tự động hoá.
+
+Câu 6. Đặc trưng "khả năng nhận thức" của AI là
+*A. khả năng cảm nhận, hiểu được môi trường xung quanh qua cảm biến, camera, micro.
+B. khả năng nhận biết lỗi chính tả trong văn bản tiếng Anh.
+C. khả năng ghi nhớ thật nhiều dữ liệu vào ổ cứng.
+D. khả năng tính toán các phép tính số học.
+Lời giải: Nhận thức (perception) là cảm nhận, hiểu môi trường qua cảm biến, ví dụ xe tự lái nhận biết đường đi, biển báo.
+
+Câu 7. Đặc trưng "khả năng suy luận" của AI là
+*A. khả năng vận dụng logic và tri thức đã có để rút ra kết luận, đưa ra quyết định.
+B. khả năng nghe và nhận ra giọng nói của người dùng.
+C. khả năng di chuyển, tránh vật cản.
+D. khả năng lưu dữ liệu lên đám mây.
+Lời giải: Suy luận là áp dụng logic và tri thức để đưa ra kết luận, quyết định, ví dụ hệ thống chẩn đoán y tế.
+
+Câu 8. AI tổng quát còn được gọi là
+A. AI yếu.
+*B. AI mạnh.
+C. AI hẹp.
+D. AI tự động hoá.
+Lời giải: AI tổng quát (General AI) còn gọi là AI mạnh; AI hẹp còn gọi là AI yếu.
+
+Câu 9. Phát biểu nào sau đây đúng khi nói về AI mạnh và AI yếu?
+A. AI yếu chạy trên điện thoại, AI mạnh chạy trên máy tính để bàn.
+B. AI yếu là AI chạy chậm, AI mạnh là AI chạy nhanh.
+*C. AI yếu chỉ làm tốt một nhiệm vụ cụ thể; AI mạnh có thể làm được nhiều loại việc trí tuệ như con người.
+D. AI mạnh đã phổ biến, AI yếu chỉ còn trong phòng thí nghiệm.
+Lời giải: "Yếu" hay "mạnh" nói về phạm vi năng lực, không phải tốc độ hay thiết bị. Hiện nay các ứng dụng thực tế đều là AI yếu (AI hẹp); AI mạnh chưa đạt được.
+
+Câu 10. ASIMO là
+A. một trợ lí ảo trên máy tính.
+B. một hệ chuyên gia chẩn đoán bệnh.
+C. một phần mềm dịch máy.
+*D. một robot hình người ứng dụng AI.
+Lời giải: ASIMO là robot hình người do Honda phát triển, là ví dụ ứng dụng AI trong điều khiển robot.
+
+Câu 11. Robot ASIMO có những khả năng nào sau đây?
+A. Bay trên không trung để giao hàng.
+*B. Đi lại, leo cầu thang, tránh vật cản; nhận dạng khuôn mặt, giọng nói và tương tác với con người.
+C. Chẩn đoán nhiễm trùng máu và kê đơn kháng sinh.
+D. Dịch tự động hơn một trăm ngôn ngữ trên trang web.
+Lời giải: ASIMO nổi tiếng với khả năng đi lại bằng hai chân, giữ thăng bằng, nhận dạng hình ảnh, giọng nói. Chẩn đoán nhiễm trùng máu là MYCIN; dịch là Google Dịch.
+
+Câu 12. Google Dịch có thể làm được việc nào sau đây?
+A. Điều khiển xe tự lái.
+B. Chẩn đoán bệnh từ ảnh X-quang.
+*C. Dịch văn bản, giọng nói và chữ trong ảnh giữa nhiều ngôn ngữ.
+D. Đi lại và leo cầu thang.
+Lời giải: Google Dịch là ứng dụng dịch máy, dịch được văn bản, giọng nói và chữ chụp bằng camera.
+
+Câu 13. Trợ lí ảo hiện nay không thể thực hiện công việc nào sau đây?
+A. Đặt báo thức theo lệnh giọng nói.
+*B. Tự tay nấu một bữa ăn hoàn chỉnh thay con người.
+C. Tra cứu và đọc dự báo thời tiết.
+D. Gọi điện cho một người trong danh bạ theo yêu cầu.
+Lời giải: Trợ lí ảo là phần mềm, hiểu lệnh và thực hiện các việc trên thiết bị số; nó không có tay chân để nấu ăn.
+
+Câu 14. Nhận dạng khuôn mặt thường được ứng dụng trong việc nào sau đây?
+*A. Mở khoá điện thoại, điểm danh, kiểm soát người ra vào.
+B. Nén tệp tin để gửi qua thư điện tử.
+C. Sửa lỗi chính tả trong văn bản.
+D. Tính tổng các ô trong bảng tính.
+Lời giải: Nhận dạng khuôn mặt nhận ra một người trong ảnh, video nên được dùng để mở khoá, điểm danh, kiểm soát ra vào, gắn tên trong ảnh.
+
+Câu 15. Ứng dụng nhận dạng chữ viết tay thể hiện chủ yếu những năng lực trí tuệ nào?
+A. Suy luận về đạo đức và cảm xúc của người viết.
+*B. Nhận thức (phân tích ảnh nét chữ) và học từ rất nhiều mẫu chữ.
+C. Di chuyển và tránh vật cản.
+D. Hiểu tiếng nói qua micro.
+Lời giải: Phần mềm phải "nhìn" và phân tích ảnh nét chữ (nhận thức), đã học từ nhiều mẫu chữ khác nhau để nhận ra kí tự.
+
+Câu 16. Trợ lí ảo Cortana là sản phẩm của công ti nào?
+A. Honda.
+B. Amazon.
+C. Apple.
+*D. Microsoft.
+Lời giải: Cortana của Microsoft, Siri của Apple, Alexa của Amazon.
+
+Câu 17. Hệ chuyên gia là
+A. một phần mềm chỉ dùng để soạn thảo văn bản chuyên nghiệp.
+B. người có trình độ cao về sửa chữa máy tính.
+C. một loại robot chuyên làm việc nhà.
+*D. chương trình mô phỏng cách ra quyết định của chuyên gia trong một lĩnh vực, dựa trên tri thức do chuyên gia cung cấp.
+Lời giải: Hệ chuyên gia (như MYCIN trong y học) dùng tri thức và luật suy diễn để đưa ra kết luận, lời khuyên như một chuyên gia.
+
+Câu 18. Phần mềm dịch máy và phần mềm kiểm tra lỗi chính tả có phải là ứng dụng AI không?
+A. Có, vì mọi phần mềm chạy trên máy tính đều là AI.
+B. Không, vì chúng chỉ là phần mềm văn phòng.
+C. Không, vì chúng không chạy trên robot.
+*D. Có, vì chúng thể hiện năng lực hiểu ngôn ngữ và học từ dữ liệu.
+Lời giải: Hai phần mềm này phải hiểu ngôn ngữ tự nhiên và học từ lượng dữ liệu văn bản rất lớn nên là ứng dụng AI. Không phải phần mềm nào cũng là AI.
+
+Câu 19. Ứng dụng nào sau đây thể hiện rõ nhất khả năng giải quyết vấn đề của AI?
+A. Bóng đèn sáng khi bật công tắc.
+*B. Phần mềm chơi cờ tìm ra nước đi tốt nhất trong một thế cờ phức tạp.
+C. Máy in in ra đúng văn bản được gửi tới.
+D. Bàn phím gõ ra đúng kí tự được nhấn.
+Lời giải: Chơi cờ đòi hỏi phân tích nhiều khả năng và chọn cách đi tốt nhất. Các thiết bị còn lại chỉ thực hiện đúng thao tác cố định.
+
+Câu 20. Camera ở cổng trường tự nhận ra từng học sinh và ghi lại giờ đến lớp. Nhận định nào sau đây đúng?
+*A. Đây là ứng dụng nhận dạng khuôn mặt, thuộc loại AI hẹp.
+B. Đây là AI tổng quát vì camera làm việc thay người bảo vệ.
+C. Đây chỉ là tự động hoá đơn thuần, không có AI.
+D. Đây là hệ chuyên gia MYCIN.
+Lời giải: Nhận ra từng người qua khuôn mặt cần năng lực nhận thức và học từ ảnh mẫu, nên là ứng dụng AI; nó chỉ làm một nhiệm vụ cụ thể nên là AI hẹp.
+
+Câu 21. Một robot hút bụi đời mới tự vẽ bản đồ căn phòng, nhớ vị trí các vật cản và lần sau đi theo đường hợp lí hơn. Robot thể hiện những đặc trưng nào của AI?
+A. Chỉ có khả năng hiểu ngôn ngữ.
+*B. Nhận thức (cảm nhận phòng qua cảm biến) và học (lần sau làm tốt hơn).
+C. Không có đặc trưng nào, vì robot chỉ hút bụi.
+D. Chỉ có khả năng tự cung cấp năng lượng.
+Lời giải: Robot dùng cảm biến để hiểu không gian (nhận thức) và cải thiện đường đi dựa trên kinh nghiệm (học). Khác với máy chỉ chạy theo đường cố định.
+
+Câu 22. Nhận định nào sau đây đúng về AI hiện nay?
+A. AI không bao giờ đưa ra kết quả sai.
+B. AI đã có ý thức và cảm xúc như con người.
+*C. Hầu hết các ứng dụng AI hiện nay là AI hẹp.
+D. AI không cần dữ liệu để học.
+Lời giải: Các ứng dụng AI thực tế đều là AI hẹp. AI chưa có ý thức, vẫn có thể sai, và cần nhiều dữ liệu để học.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Lan dùng trợ lí ảo trên điện thoại: hỏi thời tiết bằng giọng nói, nhờ đặt báo thức và gọi điện cho mẹ.
+a) Trợ lí ảo hiểu được câu nói của Lan là biểu hiện của khả năng hiểu ngôn ngữ. (Đ)
+b) Trợ lí ảo là một ví dụ về AI hẹp. (Đ)
+c) Vì làm được nhiều việc (hỏi thời tiết, báo thức, gọi điện) nên trợ lí ảo là AI tổng quát. (S)
+d) Siri là trợ lí ảo do Microsoft phát triển. (S)
+Lời giải: a) Đúng. b), c) Trợ lí ảo chỉ chuyên hỗ trợ người dùng trên thiết bị số, không làm được mọi việc trí tuệ như con người, nên vẫn là AI hẹp. d) Siri của Apple; Cortana mới là của Microsoft.
+
+Câu 2. Về khái niệm và lịch sử của AI.
+a) Thuật ngữ trí tuệ nhân tạo được chính thức đề cập tại Hội thảo Dartmouth năm 1956. (Đ)
+b) AI là khả năng của máy tính có thể làm những công việc mang tính trí tuệ của con người. (Đ)
+c) Mọi thiết bị hoạt động tự động đều là ứng dụng AI. (S)
+d) Mục đích của AI là tạo ra phần mềm giúp máy tính có năng lực trí tuệ tương tự con người. (Đ)
+Lời giải: a), b), d) Đúng theo SGK. c) Nhiều thiết bị chỉ tự động hoá theo quy tắc cố định (ấm điện, cửa tự động) chứ không có năng lực trí tuệ.
+
+Câu 3. Bạn Minh dùng phần mềm dịch máy để dịch câu "I left my bag on the bank of the river" sang tiếng Việt.
+a) Dịch máy là một ứng dụng của AI. (Đ)
+b) Các phần mềm dịch máy hiện nay học từ lượng rất lớn văn bản song ngữ. (Đ)
+c) Bản dịch máy luôn đúng tuyệt đối nên Minh không cần đọc lại. (S)
+d) Phần mềm dựa vào ngữ cảnh "of the river" để dịch "bank" là "bờ" chứ không phải "ngân hàng" là thể hiện khả năng suy luận. (Đ)
+Lời giải: a), b) Đúng. c) Dịch máy vẫn có thể sai, nhất là với câu nhiều nghĩa, nên cần kiểm tra lại. d) Chọn nghĩa đúng của từ nhiều nghĩa dựa vào ngữ cảnh là suy luận kết hợp hiểu ngôn ngữ.
+
+Câu 4. Về một số ứng dụng điển hình của AI.
+a) MYCIN đề xuất loại thuốc kháng sinh và liều lượng phù hợp cho bệnh nhân nhiễm trùng máu. (Đ)
+b) Nhận dạng chữ viết tay chuyển chữ viết tay thành văn bản trên máy tính. (Đ)
+c) ASIMO là robot hình người do hãng Honda phát triển. (Đ)
+d) Phần mềm nhận dạng khuôn mặt để mở khoá điện thoại là một ví dụ về AI tổng quát. (S)
+Lời giải: a), b), c) Đúng. d) Nhận dạng khuôn mặt chỉ làm tốt một nhiệm vụ cụ thể nên là AI hẹp.

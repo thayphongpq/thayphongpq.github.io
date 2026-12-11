@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+<title>Hình 8.2. Một số thẻ định dạng kiểu chữ và kết quả hiển thị (mô phỏng)</title>
+<rect width="520" height="330" fill="#fbf8f1"/>
+<rect x="10" y="10" width="500" height="310" rx="8" fill="#fff" stroke="#8a97a3"/>
+<rect x="10" y="10" width="500" height="26" rx="8" fill="#dcf1ef"/>
+<g font-weight="700" fill="#17283b" font-size="13"><text x="22" y="28">Mã HTML</text><text x="292" y="28">Hiển thị</text></g>
+<g fill="#10263a" font-family="Consolas, Courier New, monospace" font-size="13">
+<text x="22" y="60">&lt;b&gt;Chữ đậm&lt;/b&gt;</text>
+<text x="22" y="86">&lt;strong&gt;Quan trọng&lt;/strong&gt;</text>
+<text x="22" y="112">&lt;i&gt;Chữ nghiêng&lt;/i&gt;</text>
+<text x="22" y="138">&lt;em&gt;Nhấn mạnh&lt;/em&gt;</text>
+<text x="22" y="164">&lt;u&gt;Gạch chân&lt;/u&gt;</text>
+<text x="22" y="190">&lt;mark&gt;Đánh dấu&lt;/mark&gt;</text>
+<text x="22" y="216">&lt;small&gt;Chữ nhỏ&lt;/small&gt;</text>
+<text x="22" y="242">&lt;del&gt;Đã xoá&lt;/del&gt;</text>
+<text x="22" y="268">H&lt;sub&gt;2&lt;/sub&gt;O</text>
+<text x="22" y="294">x&lt;sup&gt;2&lt;/sup&gt;</text>
+</g>
+<path d="M280,40V314" stroke="#e3dccd"/>
+<g fill="#17283b">
+<text x="292" y="60" font-weight="700">Chữ đậm</text>
+<text x="292" y="86" font-weight="700">Quan trọng</text>
+<text x="292" y="112" font-style="italic">Chữ nghiêng</text>
+<text x="292" y="138" font-style="italic">Nhấn mạnh</text>
+<text x="292" y="164" text-decoration="underline">Gạch chân</text>
+<rect x="290" y="176" width="66" height="19" fill="#fde047"/><text x="292" y="190">Đánh dấu</text>
+<text x="292" y="216" font-size="11.5">Chữ nhỏ</text>
+<text x="292" y="242" text-decoration="line-through">Đã xoá</text>
+<text x="292" y="268">H<tspan dy="4" font-size="10">2</tspan><tspan dy="-4">O</tspan></text>
+<text x="292" y="294">x<tspan dy="-7" font-size="10">2</tspan></text>
+</g>
+<g fill="#5b6877" font-size="11">
+<text x="400" y="60">in đậm</text><text x="400" y="86">đậm, nhấn mạnh</text><text x="400" y="112">in nghiêng</text><text x="400" y="138">nghiêng, nhấn mạnh</text>
+<text x="400" y="164">gạch chân</text><text x="400" y="190">tô nền nổi bật</text><text x="400" y="216">nhỏ hơn chữ thường</text>
+<text x="400" y="242">gạch ngang (xoá)</text><text x="400" y="268">chỉ số dưới</text><text x="400" y="294">chỉ số trên</text>
+</g>
+</svg>

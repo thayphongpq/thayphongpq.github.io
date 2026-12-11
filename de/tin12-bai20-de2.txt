@@ -1,0 +1,171 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Hệ thống thông tin của một doanh nghiệp mà người làm nghề quản trị phụ trách thường gồm
+*A. mạng máy tính, máy chủ, cơ sở dữ liệu và các dịch vụ trực tuyến.
+B. bàn ghế, tủ hồ sơ và xe ô tô của doanh nghiệp.
+C. chỉ một chiếc máy tính của giám đốc.
+D. hàng hoá trong kho.
+Lời giải: Người quản trị vận hành và bảo vệ hạ tầng công nghệ thông tin: mạng, máy chủ, dữ liệu, dịch vụ.
+
+Câu 2. Hậu quả nào có thể xảy ra khi hệ thống thông tin của doanh nghiệp gặp sự cố an ninh mạng?
+A. Doanh nghiệp được tăng doanh thu ngay lập tức.
+*B. Gián đoạn hoạt động, lộ dữ liệu khách hàng, thiệt hại về tiền bạc và uy tín.
+C. Máy tính tự động chạy nhanh hơn.
+D. Không có ảnh hưởng gì.
+Lời giải: Sự cố có thể làm ngừng dịch vụ, mất hoặc lộ dữ liệu, ảnh hưởng nghiêm trọng đến doanh nghiệp và khách hàng.
+
+Câu 3. Cấu hình bộ định tuyến, điểm truy cập Wi-Fi cho toàn trường là công việc của
+A. người quản lí dự án.
+B. người quản trị cơ sở dữ liệu.
+*C. người quản trị mạng.
+D. lập trình viên ứng dụng di động.
+Lời giải: Thiết lập, cấu hình thiết bị và kết nối mạng là công việc của quản trị mạng.
+
+Câu 4. Rà soát lỗ hổng của website, triển khai mã hoá và xác thực người dùng là công việc của
+A. nhân viên thiết kế đồ hoạ.
+B. kĩ thuật viên sửa chữa máy in.
+C. người quản lí kho hàng.
+*D. chuyên gia bảo mật hệ thống thông tin.
+Lời giải: Bảo mật hệ thống thông tin: phân tích rủi ro, triển khai biện pháp bảo mật, giám sát, xử lí sự cố an ninh.
+
+Câu 5. Mỗi tháng, anh Tâm cập nhật bản vá hệ điều hành cho các máy chủ của công ti, kiểm tra dung lượng ổ đĩa và lịch sao lưu. Anh Tâm làm nghề
+A. thiết kế trang web.
+*B. quản trị và bảo trì hệ thống.
+C. kiểm thử phần mềm.
+D. phân tích dữ liệu kinh doanh.
+Lời giải: Quản lí, cập nhật, sao lưu máy chủ và hệ điều hành là công việc quản trị hệ thống.
+
+Câu 6. Chị Lan thiết lập lịch sao lưu hằng ngày cho CSDL điểm của trường và phân quyền cho giáo viên chỉ được sửa điểm lớp mình dạy. Chị Lan đang làm công việc của
+*A. quản trị cơ sở dữ liệu.
+B. quản trị mạng.
+C. quản lí dự án.
+D. sửa chữa phần cứng.
+Lời giải: Sao lưu, phục hồi, phân quyền và bảo mật dữ liệu trong CSDL là công việc quản trị CSDL.
+
+Câu 7. Điều phối nhóm làm dự án xây dựng phần mềm quản lí thư viện, bảo đảm hoàn thành đúng hạn và trong phạm vi chi phí là công việc của
+A. quản trị mạng.
+B. chuyên gia bảo mật.
+C. kĩ thuật viên phần cứng.
+*D. quản lí dự án công nghệ thông tin.
+Lời giải: Quản lí dự án lập kế hoạch, phân công, giám sát tiến độ, chi phí và chất lượng dự án.
+
+Câu 8. Tấn công từ chối dịch vụ (DoS, DDoS) là kiểu tấn công
+A. đánh cắp máy tính xách tay của nhân viên.
+B. gửi thư chúc mừng sinh nhật hàng loạt.
+*C. gửi lượng yêu cầu khổng lồ làm máy chủ quá tải, không phục vụ được người dùng hợp lệ.
+D. cài phần mềm diệt virus cho máy chủ.
+Lời giải: Mục tiêu của DoS/DDoS là làm dịch vụ ngừng hoặc chậm đi do quá tải.
+
+Câu 9. Tường lửa (firewall) được người quản trị mạng dùng để
+A. làm mát phòng máy chủ.
+B. tăng dung lượng ổ đĩa.
+*C. kiểm soát lưu lượng ra vào mạng theo các quy tắc, chặn kết nối không được phép.
+D. thay thế cho việc sao lưu dữ liệu.
+Lời giải: Tường lửa lọc lưu lượng mạng theo quy tắc; nó không thay thế được sao lưu.
+
+Câu 10. Cập nhật bản vá (patch) cho hệ điều hành và phần mềm có tác dụng chính là
+*A. sửa các lỗi, lỗ hổng bảo mật đã được phát hiện, giảm nguy cơ bị tấn công.
+B. thay đổi hình nền máy tính.
+C. xoá toàn bộ dữ liệu cũ.
+D. làm máy tính không cần kết nối mạng.
+Lời giải: Nhiều mã độc như WannaCry khai thác lỗ hổng mà nhà sản xuất đã có bản vá; cập nhật kịp thời giúp phòng tránh.
+
+Câu 11. Trong các giai đoạn đối phó sự cố an ninh mạng, việc giám sát hệ thống và lưu lượng mạng để nhận ra hành vi bất thường thuộc giai đoạn
+A. khôi phục.
+B. ứng phó.
+C. thanh lí thiết bị.
+*D. phát hiện.
+Lời giải: Các giai đoạn: phòng ngừa, phát hiện, ứng phó, khôi phục. Giám sát để nhận ra bất thường là giai đoạn phát hiện.
+
+Câu 12. Sau khi khôi phục hệ thống từ sự cố, người quản trị phân tích nguyên nhân nhằm mục đích
+A. tìm người để xử phạt là chính.
+*B. rút kinh nghiệm, hoàn thiện biện pháp phòng ngừa để sự cố không lặp lại.
+C. xoá các dấu vết của sự cố.
+D. ngừng sử dụng hệ thống vĩnh viễn.
+Lời giải: Phân tích nguyên nhân giúp vá lỗ hổng, sửa quy trình, đào tạo người dùng.
+
+Câu 13. Người quản trị hệ thống có quyền truy cập rất cao. Ứng xử nào đúng với đạo đức nghề nghiệp?
+A. Đọc thư điện tử của nhân viên khác cho vui.
+B. Bán dữ liệu khách hàng để có thêm thu nhập.
+C. Tự cấp thêm quyền cho bạn bè ngoài công ti.
+*D. Chỉ truy cập dữ liệu trong phạm vi công việc được giao, giữ bí mật thông tin.
+Lời giải: Quyền càng cao thì trách nhiệm càng lớn; vi phạm có thể bị xử lí theo pháp luật.
+
+Câu 14. Kiến thức về các phương thức tấn công mạng của người làm nghề quản trị phải được dùng để
+A. thử xâm nhập hệ thống của trường khác khi chưa được phép.
+*B. phòng thủ, bảo vệ hệ thống của tổ chức mình.
+C. tấn công website của đối thủ cạnh tranh.
+D. phát tán mã độc để kiểm tra phần mềm diệt virus.
+Lời giải: Tự ý dò quét, xâm nhập hệ thống của người khác là vi phạm pháp luật, dù với mục đích “thử”.
+
+Câu 15. Kiến thức về mạng máy tính cần có của người quản trị mạng gồm
+A. cách pha chế đồ uống.
+B. cách vẽ phối cảnh kiến trúc.
+*C. cấu trúc, cách hoạt động của mạng, các thiết bị mạng và giao thức mạng.
+D. các quy định về kế toán.
+Lời giải: Đây là nền tảng để cấu hình, giám sát và xử lí sự cố mạng (liên quan Bài 3, Bài 4).
+
+Câu 16. Vì sao người làm nghề quản trị nên đọc hiểu được tài liệu tiếng Anh chuyên ngành?
+*A. Vì phần lớn tài liệu kĩ thuật, hướng dẫn của thiết bị, phần mềm và thông báo về lỗ hổng được viết bằng tiếng Anh.
+B. Vì máy chủ chỉ hoạt động khi người quản trị nói tiếng Anh.
+C. Vì luật Việt Nam bắt buộc dùng tiếng Anh trong mọi công việc.
+D. Vì không có tài liệu tiếng Việt nào về công nghệ thông tin.
+Lời giải: Đọc tài liệu gốc giúp cập nhật công nghệ và xử lí sự cố nhanh, chính xác.
+
+Câu 17. Ngành học nào sau đây không liên quan đến nhóm nghề quản trị trong ngành Công nghệ thông tin?
+*A. Thiết kế thời trang.
+B. Hệ thống thông tin.
+C. Mạng máy tính và truyền thông dữ liệu.
+D. An toàn thông tin.
+Lời giải: Thiết kế thời trang thuộc lĩnh vực mĩ thuật ứng dụng; ba ngành còn lại liên quan trực tiếp.
+
+Câu 18. Học viện Kĩ thuật mật mã là một cơ sở nổi tiếng đào tạo ngành nào liên quan đến nhóm nghề quản trị?
+A. Y học cổ truyền.
+*B. An toàn thông tin.
+C. Sư phạm Mầm non.
+D. Nông học.
+Lời giải: An toàn thông tin là ngành đào tạo trọng điểm của Học viện Kĩ thuật mật mã, gắn với công việc bảo mật hệ thống thông tin.
+
+Câu 19. Thương mại điện tử phát triển làm tăng nhu cầu người quản trị hệ thống và dữ liệu vì
+A. các cửa hàng trực tuyến không cần máy chủ.
+B. khách hàng không còn mua hàng qua Internet.
+*C. dữ liệu và giao dịch trực tuyến ngày càng nhiều, hệ thống phải hoạt động liên tục và an toàn.
+D. dữ liệu bán hàng không cần sao lưu.
+Lời giải: Hệ thống bán hàng ngừng hoạt động hay lộ dữ liệu đều gây thiệt hại lớn, nên cần người quản trị chuyên nghiệp.
+
+Câu 20. Điểm khác nhau chính giữa người quản trị hệ thống và lập trình viên là
+A. quản trị hệ thống chỉ làm việc với giấy tờ, lập trình viên làm việc với máy tính.
+B. hai nghề hoàn toàn giống nhau.
+C. lập trình viên chịu trách nhiệm cấu hình mạng Wi-Fi của công ti.
+*D. quản trị hệ thống tập trung vận hành, duy trì, bảo vệ hệ thống; lập trình viên tập trung viết, phát triển phần mềm.
+Lời giải: Hai nghề cùng ngành Công nghệ thông tin, liên quan nhau nhưng trọng tâm công việc khác nhau.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Công ti X có các nhân viên công nghệ thông tin: anh An cấu hình mạng và xử lí khi mạng mất kết nối; chị Bình giám sát truy cập bất thường và xử lí các vụ tấn công; anh Cường cập nhật, sao lưu các máy chủ; chị Dung lập kế hoạch và theo dõi tiến độ các dự án phần mềm.
+a) Anh An làm công việc quản trị mạng. (Đ)
+b) Chị Bình làm công việc bảo mật hệ thống thông tin. (Đ)
+c) Anh Cường làm công việc quản lí dự án công nghệ thông tin. (S)
+d) Chị Dung làm công việc quản lí dự án công nghệ thông tin. (Đ)
+Lời giải: a), b), d) Đúng với nhiệm vụ từng nghề. c) Cập nhật, sao lưu máy chủ là quản trị và bảo trì hệ thống.
+
+Câu 2. Website bán hàng của công ti Y chạy rất chậm vào giờ cao điểm và từng bị tấn công từ chối dịch vụ.
+a) Tấn công từ chối dịch vụ có thể làm website không phục vụ được khách hàng. (Đ)
+b) Người quản trị mạng, quản trị hệ thống có thể theo dõi hiệu suất, nâng cấp đường truyền, máy chủ để giảm tình trạng chậm. (Đ)
+c) Cách phòng chống tốt nhất là tắt website vĩnh viễn. (S)
+d) Công ti không cần người làm bảo mật vì đã có nhân viên bán hàng. (S)
+Lời giải: a), b) Đúng. c) Tắt website làm mất khách hàng; cần các biện pháp kĩ thuật như lọc lưu lượng, tăng năng lực hệ thống. d) Nhân viên bán hàng không có chuyên môn bảo mật; cần chuyên gia bảo mật hệ thống thông tin.
+
+Câu 3. Về xu hướng phát triển của nhóm nghề quản trị:
+a) Nhiều tổ chức chuyển hệ thống lên điện toán đám mây, đòi hỏi người quản trị có kiến thức về đám mây. (Đ)
+b) Các công cụ giám sát tự động, có ứng dụng trí tuệ nhân tạo, ngày càng được dùng để phát hiện bất thường. (Đ)
+c) Vì có tự động hoá nên nhóm nghề quản trị không còn cần nhân lực. (S)
+d) An ninh mạng ngày càng quan trọng, nhu cầu chuyên gia bảo mật rất lớn. (Đ)
+Lời giải: a), b), d) Đúng. c) Tự động hoá thay đổi cách làm việc, người quản trị vẫn cần để thiết kế, cấu hình, giám sát các công cụ và xử lí sự cố phức tạp.
+
+Câu 4. Bạn Minh muốn làm nghề bảo mật hệ thống thông tin trong tương lai.
+a) Minh có thể chọn học ngành An toàn thông tin ở bậc đại học. (Đ)
+b) Minh nên tra cứu thông tin ngành học trên trang tuyển sinh chính thức của các trường. (Đ)
+c) Để luyện tập, Minh có thể tự ý dò tìm lỗ hổng trên website của trường khi chưa được phép. (S)
+d) Ngoài kiến thức chuyên môn, Minh cần rèn kĩ năng giao tiếp, làm việc nhóm và tự học. (Đ)
+Lời giải: a), b), d) Đúng. c) Dò tìm, khai thác lỗ hổng hệ thống của người khác khi chưa được phép là vi phạm pháp luật; nên luyện tập trên môi trường thực hành hợp pháp.

@@ -1,0 +1,218 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Một website có nhiều trang HTML. Cách làm nào giúp các trang có định dạng thống nhất và dễ sửa giao diện nhất?
+*A. Dùng chung một tệp CSS ngoài và liên kết tệp đó vào tất cả các trang.
+B. Viết CSS nội tuyến bằng thuộc tính style cho từng thẻ ở từng trang.
+C. Mỗi trang tự viết một thẻ `<style>` riêng với nội dung khác nhau.
+D. Không dùng CSS, chỉ dùng các thẻ HTML.
+Lời giải: Khi dùng chung một tệp CSS, mọi trang có cùng định dạng; muốn đổi giao diện chỉ cần sửa một tệp.
+
+Câu 2. Dòng lệnh nào liên kết trang HTML với tệp CSS ngoài style.css?
+*A. `<link rel="stylesheet" href="style.css">`
+B. `<style src="style.css">`
+C. `<css href="style.css">`
+D. `<a href="style.css">`
+Lời giải: Tệp CSS ngoài được liên kết bằng thẻ link với rel="stylesheet" và href là đường dẫn tới tệp CSS. Thẻ a tạo liên kết để người dùng nháy chuột, không áp dụng CSS.
+
+Câu 3. Thẻ `<link>` liên kết tới tệp CSS ngoài thường được đặt ở đâu trong trang HTML?
+A. Trong phần `<footer>`.
+*B. Trong phần `<head>`.
+C. Ngay sau thẻ `</html>`.
+D. Trong thẻ `<title>`.
+Lời giải: Thẻ link khai báo tài nguyên của trang nên đặt trong phần head; trình duyệt đọc CSS trước khi hiển thị nội dung body.
+
+Câu 4. Trong dự án website CLB, trang chủ của website thường được đặt tên là
+A. home.css
+B. main.txt
+*C. index.html
+D. trang chu.html
+Lời giải: index.html là tên quen thuộc của trang chủ; máy chủ web mở tệp này khi người dùng truy cập thư mục của website. Tên có dấu cách như “trang chu.html” dễ gây lỗi liên kết.
+
+Câu 5. Theo bố cục trong bài, mỗi trang của website CLB gồm các vùng nào?
+A. Chỉ một vùng duy nhất chứa toàn bộ nội dung.
+B. Phần đầu và chân trang, không có phần nội dung.
+C. Bảng tính, biểu đồ và chân trang.
+*D. Phần đầu (banner), phần nội dung, chân trang.
+Lời giải: Bố cục thống nhất gồm phần đầu (banner với tên website, khẩu hiệu), phần nội dung và chân trang chứa liên kết.
+
+Câu 6. Mẫu định dạng `.row { display: flex; }` có tác dụng gì đối với các khối con nằm trong phần tử có lớp row?
+A. Ẩn tất cả các khối con.
+B. Xếp các khối con chồng lên nhau theo chiều dọc.
+*C. Xếp các khối con thành một hàng ngang.
+D. Đóng khung từng khối con.
+Lời giải: display: flex biến phần tử thành hộp linh hoạt, các phần tử con được xếp theo hàng ngang. Bình thường các thẻ div xếp theo chiều dọc.
+
+Câu 7. Khai báo `flex-wrap: wrap;` cho hộp flex có ý nghĩa là
+A. các khối con luôn nằm trên một hàng dù bị tràn.
+*B. khi hết chỗ trên hàng, các khối con tự xuống hàng mới.
+C. các khối con được bọc khung viền.
+D. các khối con bị thu nhỏ chữ.
+Lời giải: wrap cho phép các khối con xuống hàng khi tổng độ rộng vượt quá độ rộng của hộp.
+
+Câu 8. Khai báo `.block_3 { flex: 0 0 33.33%; }` có tác dụng gì?
+*A. Mỗi khối chiếm cố định 33,33% chiều rộng của hàng, mỗi hàng có ba khối.
+B. Mỗi khối có độ rộng 33,33 px.
+C. Mỗi khối chiếm 33,33% chiều cao màn hình.
+D. Khối thứ ba bị ẩn.
+Lời giải: Giá trị thứ ba (33.33%) là độ rộng cơ sở của khối; hai số 0 đầu cho biết khối không giãn, không co. Ba khối 33,33% vừa đủ một hàng.
+
+Câu 9. Muốn mỗi hàng có bốn khối bằng nhau, mỗi khối nên khai báo
+A. `flex: 0 0 40%;`
+B. `flex: 0 0 4%;`
+C. `flex: 0 0 33.33%;`
+*D. `flex: 0 0 25%;`
+Lời giải: 4 × 25% = 100%. Với 40% thì 4 khối cần 160%, khối thứ ba trở đi bị đẩy xuống hàng dưới.
+
+Câu 10. Vì sao trong style.css có khai báo `* { box-sizing: border-box; }`?
+A. Để mọi phần tử có viền màu đen.
+B. Để ẩn phần đệm của các phần tử.
+*C. Để độ rộng khai báo của phần tử đã tính cả phần đệm (padding) và viền, các khối không tràn quá 100%.
+D. Để các phần tử tự căn giữa.
+Lời giải: Với border-box, khối 33,33% có padding 12px vẫn rộng đúng 33,33%; nếu không, padding cộng thêm làm tổng vượt 100% và khối thứ ba bị đẩy xuống hàng.
+
+Câu 11. Mẫu định dạng `background-image: url("anh/banner.jpg");` cho phần banner có nghĩa là
+A. chèn ảnh banner.jpg vào cuối trang.
+B. tạo liên kết tới ảnh banner.jpg.
+*C. dùng ảnh banner.jpg trong thư mục anh làm ảnh nền của phần banner.
+D. tải ảnh banner.jpg từ một trang web khác.
+Lời giải: background-image đặt ảnh nền cho phần tử; anh/banner.jpg là đường dẫn tương đối tới tệp trong thư mục con anh.
+
+Câu 12. Trong phần banner có khai báo `background-color: #1d6fa5;` cùng với ảnh nền. Khai báo màu nền này có tác dụng gì?
+*A. Phần banner vẫn có màu nền khi ảnh chưa tải được hoặc không có ảnh.
+B. Làm ảnh nền bị mất.
+C. Đổi màu chữ trong banner.
+D. Tạo viền màu xanh quanh banner.
+Lời giải: Ảnh nền được vẽ đè lên màu nền; khi ảnh lỗi hoặc chưa có, người xem vẫn thấy màu nền và chữ trắng vẫn đọc được.
+
+Câu 13. Cách nhanh nhất để tạo trang nghe_thuat.html có cùng bố cục với the_thao.html là
+A. viết lại toàn bộ mã từ đầu.
+B. chép tệp style.css thành nghe_thuat.html.
+C. đổi tên tệp the_thao.html thành nghe_thuat.html.
+*D. nhân bản the_thao.html thành nghe_thuat.html, giữ phần head, banner, chân trang và sửa phần nội dung.
+Lời giải: Nhân bản rồi sửa nội dung giữ được bố cục thống nhất và tiết kiệm thời gian. Đổi tên thì mất trang the_thao.html.
+
+Câu 14. Liên kết `<a href="the_thao.html">CLB Thể thao</a>` đặt ở trang index.html sẽ mở tệp the_thao.html ở đâu?
+A. Trong thư mục anh.
+*B. Trong cùng thư mục với tệp index.html.
+C. Ở thư mục gốc của ổ đĩa C.
+D. Trên một máy chủ web bất kì trên Internet.
+Lời giải: Đây là đường dẫn tương đối: chỉ có tên tệp nghĩa là tệp nằm cùng thư mục với trang đang mở.
+
+Câu 15. Đặt tên tệp nào sau đây phù hợp nhất cho trang giới thiệu CLB Thể thao?
+A. `CLB Thể Thao.html`
+B. `the thao.html`
+C. `thể_thao.HTML`
+*D. `the_thao.html`
+Lời giải: Tên tệp nên viết thường, không dấu, không khoảng trắng (thay bằng dấu gạch dưới) để liên kết không bị lỗi khi đưa lên máy chủ web.
+
+Câu 16. Bạn Nam quên thêm thẻ `<link rel="stylesheet" href="style.css">` vào trang nghe_thuat.html. Khi mở trang này, hiện tượng nào xảy ra?
+A. Trình duyệt báo lỗi và không mở được trang.
+*B. Nội dung vẫn hiện nhưng không có các định dạng trong style.css (chỉ có định dạng mặc định của trình duyệt).
+C. Trang vẫn có đủ định dạng như các trang khác.
+D. Mọi trang khác của website cũng mất định dạng.
+Lời giải: Thiếu liên kết thì riêng trang đó không nhận các mẫu trong style.css; trình duyệt dùng định dạng mặc định.
+
+Câu 17. Trong mẫu định dạng `footer a { color: #f5a524; }`, bộ chọn chọn những phần tử nào?
+A. Mọi liên kết trong trang.
+B. Phần tử footer đứng ngay sau một liên kết.
+*C. Các liên kết nằm bên trong phần chân trang footer.
+D. Chỉ liên kết đầu tiên của trang.
+Lời giải: Bộ chọn A B (có dấu cách) chọn B nằm bên trong A. Ở đây là các thẻ a nằm trong footer.
+
+Câu 18. Để khối `.block_3` đổi màu nền khi đưa chuột vào, bạn Hà cần thêm mẫu nào?
+*A. `.block_3:hover { background-color: #dcf1ef; }`
+B. `.block_3:active { background-color: #dcf1ef; }`
+C. `.block_3::first-line { background-color: #dcf1ef; }`
+D. `.block_3:visited { background-color: #dcf1ef; }`
+Lời giải: Trạng thái đưa con trỏ chuột vào phần tử là :hover. :active chỉ có tác dụng khi nhấn giữ chuột; :visited dành cho liên kết đã mở.
+
+Câu 19. Trong style.css có `.block_3 h3 { color: #1d6fa5; }` và `.block_3:hover h3 { color: #b42318; }`. Khi đưa chuột vào một khối, tiêu đề h3 trong khối có màu gì?
+*A. #b42318, vì `.block_3:hover h3` có trọng số 21 lớn hơn 11.
+B. #1d6fa5, vì mẫu `.block_3 h3` viết trước.
+C. #1d6fa5, vì lớp giả không được tính trọng số.
+D. Màu đen mặc định của trình duyệt.
+Lời giải: .block_3 h3: 10 + 1 = 11; .block_3:hover h3: 10 + 10 + 1 = 21. Khi đang trỏ chuột, cả hai mẫu cùng áp dụng, mẫu có trọng số lớn hơn thắng.
+
+Câu 20. Trong trang dang_ki.html, phần tử nào phù hợp nhất để học sinh chọn một trong các CLB Thể thao, Nghệ thuật?
+A. `<input type="password">`
+*B. `<select>` với các thẻ `<option>`
+C. `<textarea>`
+D. `<img>`
+Lời giải: Danh sách chọn select gồm các option giúp chọn một trong các giá trị cho sẵn. textarea dùng để nhập đoạn văn dài, password để nhập mật khẩu.
+
+Câu 21. Mã nào tạo đúng ô nhập họ tên có nhãn, nháy vào nhãn thì con trỏ chuyển vào ô nhập?
+A. `<label>Họ và tên:</label><input type="text" name="hoten">`
+B. `<label id="hoten">Họ và tên:</label><input type="text" for="hoten">`
+*C. `<label for="hoten">Họ và tên:</label><input type="text" id="hoten" name="hoten">`
+D. `<input type="label" value="Họ và tên:">`
+Lời giải: Thuộc tính for của label phải trùng với id của ô nhập thì nhãn mới gắn với ô đó.
+
+Câu 22. Tệp style.css có khối sau ở cuối tệp:
+```css
+@media only screen and (max-width: 600px) {
+  .block_3 { flex: 0 0 100%; }
+}
+```
+Khi xem trang chủ trên điện thoại có màn hình rộng 400 px thì
+A. ba khối vẫn nằm trên một hàng.
+B. các khối bị ẩn.
+C. trang không hiển thị.
+*D. mỗi khối chiếm cả hàng, ba khối xếp từ trên xuống.
+Lời giải: Màn hình 400 px thoả điều kiện max-width 600px nên mẫu bên trong được dùng; mẫu này cùng trọng số với .block_3 ở trên nhưng viết sau nên thắng, mỗi khối rộng 100%.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm của Linh xây dựng website CLB gồm các tệp index.html, the_thao.html, nghe_thuat.html, dang_ki.html và style.css trong cùng thư mục clb; các ảnh đặt trong thư mục con anh.
+a) Mỗi tệp HTML đều cần có thẻ `<link rel="stylesheet" href="style.css">` trong phần head. (Đ)
+b) Muốn đổi màu nền chân trang của cả bốn trang, phải sửa riêng từng tệp HTML. (S)
+c) Trong trang the_thao.html, ảnh trong thư mục anh được chèn bằng `<img src="anh/the_thao.jpg" alt="Tập bóng chuyền">`. (Đ)
+d) Khi chép cả thư mục clb sang máy khác, các liên kết dùng đường dẫn tương đối vẫn hoạt động. (Đ)
+Lời giải: a) Mỗi trang phải tự liên kết với tệp CSS. b) Chỉ cần sửa mẫu footer trong style.css. c) anh/the_thao.jpg là đường dẫn tương đối từ thư mục clb. d) Đường dẫn tương đối không phụ thuộc vị trí thư mục clb trên ổ đĩa.
+
+Câu 2. Cho đoạn CSS và HTML của vùng slogan:
+```css
+.row { display: flex; flex-wrap: wrap; }
+.block_3 { flex: 0 0 33.33%; padding: 0 12px; }
+```
+```html
+<div class="row">
+  <div class="block_3">Thể thao</div>
+  <div class="block_3">Nghệ thuật</div>
+  <div class="block_3">Vì sao nên tham gia?</div>
+</div>
+```
+a) Nếu không có khai báo `display: flex` thì ba khối xếp theo chiều dọc. (Đ)
+b) Ba khối có tổng tỉ lệ chiều rộng là 99,99%, không vượt quá 100%. (Đ)
+c) Nếu không có `box-sizing: border-box`, phần padding không làm thay đổi độ rộng thực của khối. (S)
+d) Nếu thêm khối thứ tư cũng có lớp block_3 thì khối này nằm ở hàng thứ hai. (Đ)
+Lời giải: a) Các thẻ div mặc định xếp dọc. b) 3 × 33,33% = 99,99%. c) Mặc định độ rộng khai báo chưa gồm padding; padding làm khối rộng thêm 24px và có thể đẩy khối thứ ba xuống hàng. d) flex-wrap: wrap cho khối thứ tư xuống hàng mới.
+
+Câu 3. Bạn Khoa viết thêm vào style.css các mẫu sau:
+```css
+footer a { color: #f5a524; }
+footer a:hover { color: white; }
+p:hover { color: red; font-weight: bold; }
+```
+a) Khi đưa chuột vào một liên kết ở chân trang, liên kết có màu trắng. (Đ)
+b) Bộ chọn `footer a:hover` có trọng số 12. (Đ)
+c) Mẫu `p:hover` chỉ áp dụng cho đoạn văn đầu tiên của trang. (S)
+d) Nếu đổi chỗ hai mẫu footer (viết `footer a:hover` trước), khi trỏ chuột liên kết có màu cam #f5a524. (S)
+Lời giải: a), b) footer a:hover (1 + 1 + 10 = 12) lớn hơn footer a (2). c) p:hover áp dụng cho mọi đoạn văn đang được trỏ chuột. d) Hai mẫu khác trọng số nên thứ tự viết không ảnh hưởng, liên kết vẫn màu trắng.
+
+Câu 4. Trang dang_ki.html có biểu mẫu sau:
+```html
+<form>
+  <p><label for="lop">Lớp:</label>
+     <input type="text" id="lop" name="lop"></p>
+  <p><input type="checkbox" id="b1" name="buoi" value="chieu">
+     <label for="b1">Buổi chiều</label>
+     <input type="checkbox" id="b2" name="buoi" value="cuoi_tuan">
+     <label for="b2">Cuối tuần</label></p>
+  <p><input type="submit" value="Gửi đăng kí"></p>
+</form>
+```
+a) Học sinh có thể đánh dấu cả hai ô Buổi chiều và Cuối tuần. (Đ)
+b) Nháy chuột vào chữ “Lớp:” thì con trỏ chuyển vào ô nhập lớp. (Đ)
+c) Nút gửi hiển thị chữ “submit”. (S)
+d) Để mọi trang có liên kết tới trang đăng kí, chỉ cần thêm `<a href="dang_ki.html">Đăng kí</a>` vào chân trang của index.html. (S)
+Lời giải: a) Ô checkbox cho phép chọn nhiều ô. b) label for="lop" gắn với ô có id="lop". c) Nút hiển thị giá trị value: “Gửi đăng kí”. d) Mỗi trang có chân trang riêng trong tệp của nó, phải thêm liên kết vào chân trang của tất cả các trang.

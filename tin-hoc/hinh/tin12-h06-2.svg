@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+<title>Hình 6.2. Bốn biểu hiện của ứng xử nhân văn và bốn câu hỏi trước khi đăng, chia sẻ</title>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<text x="260" y="24" font-size="15" fill="#17283b" text-anchor="middle" font-weight="700">Ứng xử nhân văn trong không gian mạng</text>
+<g stroke-width="1.5">
+<rect x="12" y="40" width="118" height="92" rx="8" fill="#dcf1ef" stroke="#0b7a75"/>
+<rect x="138" y="40" width="118" height="92" rx="8" fill="#eef0fb" stroke="#4b5bb5"/>
+<rect x="264" y="40" width="118" height="92" rx="8" fill="#fff4e5" stroke="#b45309"/>
+<rect x="390" y="40" width="118" height="92" rx="8" fill="#f3e6f5" stroke="#7a3e8a"/>
+</g>
+<g text-anchor="middle" font-weight="700" font-size="14">
+<text x="71" y="64" fill="#0b7a75">Tôn trọng</text><text x="197" y="64" fill="#4b5bb5">Lịch sự</text>
+<text x="323" y="64" fill="#b45309">Thấu hiểu</text><text x="449" y="64" fill="#7a3e8a">Hỗ trợ</text>
+</g>
+<g text-anchor="middle" fill="#17283b" font-size="11">
+<text x="71" y="86">quyền riêng tư,</text><text x="71" y="102">ý kiến, quan điểm</text><text x="71" y="118">của người khác</text>
+<text x="197" y="86">ngôn từ đúng mực,</text><text x="197" y="102">không lăng mạ,</text><text x="197" y="118">không phân biệt</text>
+<text x="323" y="86">đặt mình vào vị trí</text><text x="323" y="102">người khác, cảm</text><text x="323" y="118">thông, chia sẻ</text>
+<text x="449" y="86">động viên, an ủi,</text><text x="449" y="102">giúp người gặp</text><text x="449" y="118">khó khăn</text>
+</g>
+<rect x="12" y="146" width="496" height="142" rx="8" fill="#fff" stroke="#8a97a3"/>
+<text x="260" y="170" font-size="14" fill="#17283b" text-anchor="middle" font-weight="700">Trước khi đăng hoặc chia sẻ, hãy tự hỏi</text>
+<g fill="#10263a"><rect x="28" y="184" width="26" height="26" rx="13"/><rect x="268" y="184" width="26" height="26" rx="13"/><rect x="28" y="234" width="26" height="26" rx="13"/><rect x="268" y="234" width="26" height="26" rx="13"/></g>
+<g fill="#e8f1f8" text-anchor="middle" font-weight="700" font-size="13"><text x="41" y="202">1</text><text x="281" y="202">2</text><text x="41" y="252">3</text><text x="281" y="252">4</text></g>
+<g fill="#17283b">
+<text x="62" y="195" font-weight="700">Có đúng sự thật không?</text><text x="62" y="210" font-size="11" fill="#5b6877">kiểm tra nguồn tin chính thống</text>
+<text x="302" y="195" font-weight="700">Có cần thiết, bổ ích không?</text><text x="302" y="210" font-size="11" fill="#5b6877">thông tin lành mạnh, có ích</text>
+<text x="62" y="245" font-weight="700">Có làm tổn thương ai không?</text><text x="62" y="260" font-size="11" fill="#5b6877">không chê bai, xúc phạm</text>
+<text x="302" y="245" font-weight="700">Đã được người đó cho phép?</text><text x="302" y="260" font-size="11" fill="#5b6877">ảnh, tin nhắn, thông tin cá nhân</text>
+</g>
+</svg>

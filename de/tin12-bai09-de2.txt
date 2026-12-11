@@ -1,0 +1,237 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khi không đặt thêm định dạng, mỗi mục của danh sách tạo bằng thẻ `<ul>` có dấu đầu dòng là gì?
+A. Ô vuông.
+*B. Chấm tròn đặc.
+C. Số thứ tự 1, 2, 3.
+D. Không có dấu.
+Lời giải: Kiểu mặc định của `<ul>` là disc (chấm tròn đặc).
+
+Câu 2. Nội dung nào sau đây nên trình bày bằng danh sách có thứ tự `<ol>`?
+A. Các món ăn yêu thích của em, không cần thứ tự.
+*B. Các bước pha một cốc trà sữa, phải làm lần lượt.
+C. Bảng giá các món ăn kèm số lượng và thành tiền.
+D. Các thuật ngữ tin học kèm lời giải thích.
+Lời giải: Danh sách có thứ tự dùng khi thứ tự các mục có ý nghĩa, như các bước làm lần lượt. Bảng giá nên dùng bảng; thuật ngữ kèm giải thích nên dùng danh sách mô tả.
+
+Câu 3. Thẻ mở `<ol type="A">` đánh thứ tự các mục theo dạng nào?
+*A. A, B, C,...
+B. 1, 2, 3,...
+C. a, b, c,...
+D. I, II, III,...
+Lời giải: type="A" là chữ cái in hoa. Chữ thường là "a", số La Mã in hoa là "I".
+
+Câu 4. Nếu thẻ `<ol>` không có thuộc tính type thì các mục được đánh thứ tự theo dạng nào?
+A. a, b, c,...
+*B. 1, 2, 3,...
+C. i, ii, iii,...
+D. Không đánh thứ tự.
+Lời giải: Giá trị mặc định của type là "1", các mục được đánh số 1, 2, 3.
+
+Câu 5. Trong danh sách mô tả, thẻ `<dt>` dùng để chứa
+A. toàn bộ danh sách mô tả.
+B. phần mô tả của mục.
+*C. tên mục (thuật ngữ) cần mô tả.
+D. một ô dữ liệu của bảng.
+Lời giải: `<dt>` chứa tên mục, `<dd>` chứa phần mô tả, `<dl>` bọc toàn bộ danh sách.
+
+Câu 6. Thẻ `<td>` trong bảng HTML dùng để tạo
+*A. một ô dữ liệu.
+B. một ô tiêu đề.
+C. một hàng của bảng.
+D. tiêu đề của bảng.
+Lời giải: `<td>` (table data) là ô dữ liệu; `<th>` là ô tiêu đề; `<tr>` là hàng; `<caption>` là tiêu đề bảng.
+
+Câu 7. Thuộc tính `rowspan="2"` đặt trong một ô của bảng có tác dụng
+A. gộp ô đó với ô bên phải thành một ô rộng 2 cột.
+B. tạo thêm 2 hàng trống ở cuối bảng.
+*C. gộp ô đó thành một ô cao 2 hàng theo chiều dọc.
+D. đặt khoảng đệm 2 pixel trong ô.
+Lời giải: rowspan gộp ô theo chiều dọc qua nhiều hàng; gộp theo chiều ngang là colspan.
+
+Câu 8. Thẻ nào bọc toàn bộ một bảng trong HTML?
+*A. `<table>`
+B. `<tr>`
+C. `<caption>`
+D. `<th>`
+Lời giải: Mọi thành phần của bảng (caption, các hàng, các ô) nằm trong `<table>...</table>`.
+
+Câu 9. Thẻ `<caption>` của bảng cần được đặt ở vị trí nào?
+*A. Ngay sau thẻ mở `<table>`.
+B. Trong ô đầu tiên `<td>` của bảng.
+C. Trong thẻ `<head>` của trang.
+D. Sau thẻ đóng `</table>`.
+Lời giải: `<caption>` là phần tử con đầu tiên của `<table>`, đặt ngay sau thẻ mở `<table>`.
+
+Câu 10. Khi không định dạng thêm, nội dung trong ô tạo bởi thẻ `<th>` được trình duyệt hiển thị như thế nào?
+A. Chữ nghiêng, căn trái.
+B. Chữ thường, căn phải.
+*C. Chữ đậm, căn giữa.
+D. Chữ gạch chân, căn trái.
+Lời giải: Ô tiêu đề `<th>` mặc định hiển thị chữ đậm và căn giữa để phân biệt với ô dữ liệu.
+
+Câu 11. Thuộc tính `cellspacing="0"` của thẻ `<table>` có tác dụng gì?
+A. Bảng có chiều rộng bằng 0.
+B. Bảng không có đường viền.
+C. Nội dung trong ô sát vào viền ô.
+*D. Các ô nằm sát nhau, không có khoảng cách giữa các ô.
+Lời giải: cellspacing là khoảng cách giữa các ô; bằng 0 thì các ô sát nhau. Khoảng đệm giữa viền và nội dung là cellpadding.
+
+Câu 12. Thuộc tính `bgcolor="#9FE2BF"` đặt trong thẻ `<tr>` dùng để
+A. đổi màu chữ của hàng đó.
+B. đặt màu đường viền cho hàng đó.
+*C. đặt màu nền cho hàng đó.
+D. đặt màu cho tiêu đề bảng.
+Lời giải: bgcolor (background color) là màu nền; màu chữ dùng color trong thuộc tính style.
+
+Câu 13. Thuộc tính `align="center"` đặt trong thẻ `<td>` có tác dụng
+A. đặt bảng vào giữa trang web.
+*B. căn giữa nội dung trong ô theo chiều ngang.
+C. tăng cỡ chữ trong ô.
+D. gộp ô đó với các ô bên cạnh.
+Lời giải: align căn lề ngang nội dung của ô: left, center, right.
+
+Câu 14. Giá trị nào của `list-style-type` tạo dấu đầu dòng là vòng tròn rỗng?
+A. `disc`
+B. `none`
+C. `square`
+*D. `circle`
+Lời giải: circle là vòng tròn rỗng; disc là chấm tròn đặc; square là ô vuông; none là không có dấu.
+
+Câu 15. Muốn danh sách đánh số La Mã chữ hoa và mục đầu tiên mang số IV, viết thẻ mở như thế nào?
+*A. `<ol type="I" start="4">`
+B. `<ol type="I" start="IV">`
+C. `<ol type="i" start="4">`
+D. `<ul type="I" start="4">`
+Lời giải: Số La Mã chữ hoa là type="I"; start luôn ghi bằng số nguyên, 4 ứng với IV. `<ul>` không đánh thứ tự.
+
+Câu 16. Trong đoạn mã sau có mấy mục được mô tả?
+```html
+<dl>
+  <dt>HTML</dt>
+  <dd>Ngôn ngữ đánh dấu siêu văn bản</dd>
+  <dt>CSS</dt>
+  <dd>Ngôn ngữ định kiểu cho trang web</dd>
+</dl>
+```
+A. 1
+*B. 2
+C. 3
+D. 4
+Lời giải: Có hai cặp `<dt>`–`<dd>`, tức hai mục HTML và CSS, mỗi mục có một dòng mô tả.
+
+Câu 17. Đoạn mã nào hiển thị danh sách ba mục không có dấu đầu dòng?
+A. `<ol><li>Một</li><li>Hai</li><li>Ba</li></ol>`
+B. `<ul style="list-style-type: square;"><li>Một</li><li>Hai</li><li>Ba</li></ul>`
+C. `<dl><dt>Một</dt><dd>Hai</dd><dd>Ba</dd></dl>`
+*D. `<ul style="list-style-type: none;"><li>Một</li><li>Hai</li><li>Ba</li></ul>`
+Lời giải: list-style-type: none bỏ dấu đầu dòng của ba mục. `<ol>` đánh số; square có ô vuông; danh sách mô tả không phải ba mục cùng mức.
+
+Câu 18. Một bảng có 1 hàng tiêu đề gồm 5 ô `<th>` và 3 hàng dữ liệu (không có ô gộp). Trong mã HTML của bảng có bao nhiêu cặp thẻ `<td>`?
+A. 3
+B. 5
+C. 8
+*D. 15
+Lời giải: Bảng có 5 cột; mỗi hàng dữ liệu có 5 ô `<td>`, 3 hàng nên có 3 × 5 = 15 cặp thẻ `<td>`.
+
+Câu 19. Bảng có hàng 1 là `<tr><td colspan="2">Lớp 12A</td><td>Sĩ số</td></tr>` và hàng 2 gồm 3 ô `<td>`. Bảng có mấy cột?
+A. 2
+*B. 3
+C. 4
+D. 5
+Lời giải: Hàng 1 có ô rộng 2 cột và 1 ô thường, tổng 3 cột; hàng 2 có 3 ô, khớp với 3 cột.
+
+Câu 20. Bảng có 4 cột. Muốn hàng cuối chỉ có một ô ghi “Tổng cộng” trải ngang hết chiều rộng bảng, viết hàng đó như thế nào?
+A. `<tr><td rowspan="4">Tổng cộng</td></tr>`
+*B. `<tr><td colspan="4">Tổng cộng</td></tr>`
+C. `<tr colspan="4"><td>Tổng cộng</td></tr>`
+D. `<td><tr colspan="4">Tổng cộng</tr></td>`
+Lời giải: Ô cần trải ngang qua 4 cột nên đặt colspan="4" trong thẻ ô `<td>`. rowspan gộp theo chiều dọc; colspan không đặt trong `<tr>`; `<tr>` không nằm trong `<td>`.
+
+Câu 21. Trong chương trình Python tạo bảng HTML, với `ten = "An"` và `diem = 8`, câu lệnh `dong = f"<tr><td>{ten}</td><td>{diem}</td></tr>"` cho biến dong giá trị nào?
+*A. `<tr><td>An</td><td>8</td></tr>`
+B. `<tr><td>{ten}</td><td>{diem}</td></tr>`
+C. `<tr><td>ten</td><td>diem</td></tr>`
+D. `<td><tr>An</tr><tr>8</tr></td>`
+Lời giải: Trong xâu f, các biểu thức trong cặp ngoặc nhọn được thay bằng giá trị: {ten} thành An, {diem} thành 8.
+
+Câu 22. Bạn Nam viết `<table style="border: 1px solid black;">` cho một bảng có nhiều ô. Khi hiển thị, bảng có đặc điểm gì?
+A. Mọi ô của bảng đều có viền đen.
+B. Bảng không có viền nào.
+*C. Chỉ có đường viền đen bao quanh bên ngoài bảng, các ô không có viền.
+D. Bảng có viền đỏ dày 3 pixel.
+Lời giải: Viền đặt trong style của `<table>` chỉ áp dụng cho khung ngoài của bảng. Muốn từng ô có viền phải đặt border cho các ô `<th>`, `<td>` (hoặc dùng thuộc tính border="1" của bảng).
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Đoạn mã sau tạo một phần trang “Danh sách Câu lạc bộ”:
+```html
+<h2>Danh sách Câu lạc bộ</h2>
+<ul>
+  <li>THỂ THAO
+    <ol>
+      <li>Bóng đá</li>
+      <li>Võ
+        <ol>
+          <li>Karatedo</li>
+          <li>Vovinam</li>
+        </ol>
+      </li>
+      <li>Bơi</li>
+    </ol>
+  </li>
+</ul>
+```
+a) Mục THỂ THAO có dấu chấm tròn đặc ở đầu dòng. (Đ)
+b) Danh sách có ba mức lồng nhau. (Đ)
+c) Mục “Bơi” được đánh số 5. (S)
+d) Hai mục Karatedo và Vovinam là mục con của Bóng đá. (S)
+Lời giải: a) THỂ THAO là mục của `<ul>`, mặc định dấu chấm tròn đặc. b) Mức 1: THỂ THAO; mức 2: Bóng đá, Võ, Bơi; mức 3: Karatedo, Vovinam. c) Ở mức 2, Bơi là mục thứ ba nên được đánh số 3. d) Danh sách Karatedo, Vovinam nằm trong `<li>Võ ...</li>` nên là mục con của Võ.
+
+Câu 2. Để tạo bảng lịch hoạt động câu lạc bộ có 7 cột (Câu lạc bộ, Thứ Hai đến Thứ Sáu, Địa điểm), bạn Lan viết hai hàng đầu như sau:
+```html
+<table border="1">
+  <caption>Lịch hoạt động câu lạc bộ</caption>
+  <tr>
+    <th rowspan="2">Câu lạc bộ</th>
+    <th colspan="5">Ngày trong tuần</th>
+    <th rowspan="2">Địa điểm</th>
+  </tr>
+  <tr>
+    <th>Thứ Hai</th><th>Thứ Ba</th><th>Thứ Tư</th><th>Thứ Năm</th><th>Thứ Sáu</th>
+  </tr>
+</table>
+```
+a) Hàng thứ nhất chỉ cần viết 3 ô vì có ô gộp 5 cột. (Đ)
+b) Hàng thứ hai viết 5 ô là đúng vì cột đầu và cột cuối đã bị hai ô rowspan="2" chiếm. (Đ)
+c) Mỗi hàng dữ liệu phía dưới (ví dụ hàng của câu lạc bộ Bóng đá) cần viết 5 ô `<td>`. (S)
+d) Đổi colspan="5" thành rowspan="5" thì ô “Ngày trong tuần” vẫn trải ngang 5 cột. (S)
+Lời giải: a) 1 + 5 + 1 = 7 cột nhưng chỉ cần 3 ô. b) Hàng thứ hai có 7 cột, hai cột đã bị chiếm, còn 5 ô. c) Hàng dữ liệu không có ô gộp nên phải viết đủ 7 ô. d) rowspan gộp theo chiều dọc, ô sẽ cao 5 hàng chứ không rộng 5 cột.
+
+Câu 3. Để thực hiện bài luyện tập, một bạn viết các ô ở hàng thứ hai của bảng điểm:
+```html
+<td style="border: 1px solid blue; color: red;">Toán</td>
+<td style="border: 1px solid blue; color: gold;">Vật lí</td>
+<td style="border: 1px solid blue; color: green;">Hoá học</td>
+```
+a) Chữ “Toán” hiển thị màu đỏ. (Đ)
+b) Ba ô đều có đường viền màu xanh dương dày 1 pixel. (Đ)
+c) Thuộc tính color trong style quy định màu đường viền của ô. (S)
+d) Thuộc tính style chỉ được dùng trong thẻ `<table>`, không dùng được trong thẻ `<td>`. (S)
+Lời giải: a) color: red là chữ đỏ. b) border: 1px solid blue là viền liền nét, xanh dương, dày 1 pixel. c) color là màu chữ; màu viền ghi trong border. d) style dùng được trong hầu hết các thẻ, kể cả `<td>`.
+
+Câu 4. Chương trình Python sau tạo tệp HTML chứa bảng điểm:
+```python
+du_lieu = [("An", 8, 7, 9), ("Bình", 9, 8, 7)]
+dong = ['<table border="1">', '<tr><th>Họ tên</th><th>Toán</th><th>Lí</th><th>Hoá</th></tr>']
+for ten, toan, ly, hoa in du_lieu:
+    dong.append(f'<tr><td>{ten}</td><td>{toan}</td><td>{ly}</td><td>{hoa}</td></tr>')
+dong.append('</table>')
+with open("bang.html", "w", encoding="utf-8") as f:
+    f.write("\n".join(dong))
+```
+a) Bảng trong tệp bang.html có 3 hàng. (Đ)
+b) Thêm bộ ("Cường", 7, 8, 8) vào danh sách du_lieu rồi chạy lại thì bảng có thêm một hàng. (Đ)
+c) Mỗi hàng dữ liệu có 3 ô `<td>`. (S)
+d) Tham số encoding="utf-8" là không cần thiết vì tên học sinh không có chữ có dấu. (S)
+Lời giải: a) 1 hàng tiêu đề + 2 hàng dữ liệu = 3 hàng. b) Mỗi bộ dữ liệu sinh ra một hàng `<tr>`. c) Mỗi hàng dữ liệu có 4 ô: họ tên và ba điểm. d) Tên “Bình” và tiêu đề “Họ tên”, “Lí”, “Hoá” đều có chữ có dấu nên cần ghi tệp với bảng mã UTF-8.

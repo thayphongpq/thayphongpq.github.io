@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+<title>Màn hình soạn thảo Google Sites và vị trí các mục dùng khi xây dựng phần đầu trang</title>
+<rect width="520" height="340" fill="#fbf8f1"/>
+<rect x="6" y="6" width="508" height="328" rx="6" fill="#fff" stroke="#8a97a3"/>
+<!-- thanh trên -->
+<rect x="6" y="6" width="508" height="36" rx="6" fill="#f1f3f4"/>
+<rect x="14" y="13" width="168" height="22" rx="3" fill="#fff" stroke="#9aa8b2"/>
+<text x="22" y="28" fill="#5b6877">Trang web không có tiêu đề</text>
+<g fill="#5b6877" font-size="10"><text x="236" y="28">↶  ↷</text></g>
+<rect x="276" y="16" width="20" height="14" rx="2" fill="none" stroke="#5b6877" stroke-width="1.5"/>
+<circle cx="318" cy="23" r="7" fill="none" stroke="#5b6877" stroke-width="1.5"/>
+<g fill="#5b6877" font-size="10"><text x="268" y="40">Xem trước</text><text x="306" y="40">Cài đặt</text></g>
+<rect x="428" y="13" width="78" height="22" rx="4" fill="#1a73e8"/>
+<text x="467" y="28" text-anchor="middle" fill="#fff" font-weight="700">Xuất bản</text>
+<!-- đầu trang -->
+<rect x="12" y="48" width="364" height="160" fill="#2f6f62"/>
+<path d="M12,208L80,150L140,180L220,128L300,176L376,140V208Z" fill="#1f4f46"/>
+<rect x="22" y="58" width="96" height="22" rx="3" fill="none" stroke="#fff" stroke-dasharray="4 3"/>
+<text x="30" y="73" fill="#fff" font-size="10">Thêm biểu trưng</text>
+<text x="128" y="74" fill="#fff" font-weight="700">Nhập tên trang web</text>
+<text x="194" y="134" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">Tiêu đề trang</text>
+<rect x="22" y="176" width="110" height="22" rx="11" fill="#fff"/><rect x="140" y="176" width="82" height="22" rx="11" fill="#fff"/>
+<g fill="#17283b" font-size="10"><text x="32" y="191">Thay đổi hình ảnh</text><text x="150" y="191">Loại tiêu đề</text></g>
+<!-- bảng bên phải -->
+<rect x="382" y="48" width="126" height="280" fill="#f7fafb" stroke="#d0d7de"/>
+<g fill="#1a73e8" font-weight="700" font-size="10"><text x="388" y="64">Chèn</text></g>
+<g fill="#5b6877" font-size="10"><text x="420" y="64">Trang</text><text x="455" y="64">Giao diện</text></g>
+<path d="M386,70H414" stroke="#1a73e8" stroke-width="2"/>
+<g fill="#fff" stroke="#d0d7de"><rect x="388" y="80" width="56" height="34" rx="4"/><rect x="448" y="80" width="56" height="34" rx="4"/><rect x="388" y="120" width="56" height="34" rx="4"/><rect x="448" y="120" width="56" height="34" rx="4"/></g>
+<g text-anchor="middle" fill="#17283b" font-size="9"><text x="416" y="101">Hộp văn bản</text><text x="476" y="101">Hình ảnh</text><text x="416" y="141">Nhúng</text><text x="476" y="141">Drive</text></g>
+<g fill="#5b6877" font-size="10"><text x="390" y="176">Bố cục</text><text x="390" y="196">Thu gọn văn bản</text><text x="390" y="216">Mục lục</text><text x="390" y="236">Băng chuyền hình</text><text x="390" y="256">Nút</text><text x="390" y="276">YouTube, Lịch, Bản đồ</text><text x="390" y="296">Biểu mẫu, Biểu đồ</text></g>
+<!-- chú thích số -->
+<g fill="#b42318"><circle cx="186" cy="24" r="8"/><circle cx="122" cy="62" r="8"/><circle cx="228" cy="187" r="8"/><circle cx="296" cy="124" r="8"/><circle cx="286" cy="12" r="8"/><circle cx="422" cy="12" r="8"/></g>
+<g fill="#fff" font-size="10" font-weight="700" text-anchor="middle"><text x="186" y="28">1</text><text x="122" y="66">2</text><text x="228" y="191">3</text><text x="296" y="128">4</text><text x="286" y="16">5</text><text x="422" y="16">6</text></g>
+<!-- chú giải -->
+<g fill="#17283b" font-size="10.5"><text x="16" y="230">1 Tên tệp trang web</text><text x="16" y="250">2 Logo và tên trang web</text><text x="16" y="270">3 Hình nền, loại tiêu đề</text><text x="196" y="230">4 Tiêu đề trang</text><text x="196" y="250">5 Xem trước</text><text x="196" y="270">6 Xuất bản trang web</text></g>
+<text x="16" y="300" fill="#5b6877" font-size="10">Cài đặt: Hình ảnh thương hiệu (logo, favicon),</text>
+<text x="16" y="316" fill="#5b6877" font-size="10">Biểu ngữ thông báo, Điều hướng,…</text>
+</svg>

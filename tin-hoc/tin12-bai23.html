@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 23. Chuẩn bị xây dựng trang web – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Ứng dụng tin học</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 23</small>Chuẩn bị xây dựng trang web</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống và bài giảng của thầy. Ví dụ xuyên suốt Chủ đề 7 là dự án trang web <b>“Việt Nam – Vẻ đẹp tiềm ẩn”</b>. Số hiệu hình trên trang này do trang web đánh, có thể khác SGK.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết được các thành phần chính của một trang web: phần đầu trang, phần thân trang, phần chân trang.</li>
+  <li>Biết các bước chuẩn bị xây dựng trang web: định hình ý tưởng, xây dựng thiết kế, lựa chọn phần mềm và chuẩn bị tư liệu.</li>
+  <li>Phân tích được thiết kế (nội dung, bố cục, phông chữ, màu sắc) của một số trang web và phác thảo được thiết kế cho trang web của mình.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Em hãy mở trang web của một tờ báo điện tử hoặc của một trường đại học. Quan sát từ trên xuống dưới, em thấy trang web được chia thành mấy phần? Mỗi phần thường chứa những gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Hầu hết các trang web đều có ba phần: <b>phần đầu trang</b> ở trên cùng (logo, tên trang, thanh bảng chọn, ô tìm kiếm), <b>phần thân trang</b> ở giữa (các bài viết, hình ảnh, video xếp thành từng khối) và <b>phần chân trang</b> ở cuối (bản quyền, địa chỉ liên hệ, liên kết mạng xã hội). Biết được cấu trúc chung này là bước đầu để thiết kế trang web của riêng mình.</p></details></div>
+
+<h2>1. Những đặc điểm chung của trang web</h2>
+<p>Một trang web thường có ba thành phần chính: <b>phần đầu trang</b> (header), <b>phần thân trang</b> (body) và <b>phần chân trang</b> (footer).</p>
+<figure class="hinh"><img src="hinh/tin12-h23-1.svg" width="520" height="340" alt="Khung trình duyệt mở trang Việt Nam – Vẻ đẹp tiềm ẩn. Trên thẻ có biểu tượng favicon màu cam và tên trang, thanh địa chỉ ghi sites.google.com/view/…. Phần đầu trang có hình nền núi màu xanh, logo tròn chữ VN, tên trang Tiềm ẩn – Việt Nam, ô Tìm kiếm, tiêu đề lớn Việt Nam – Vẻ đẹp tiềm ẩn và thanh điều hướng: Trang chủ, Tây Bắc, Trung Bộ, Tây Nguyên, Nam Bộ. Phần thân trang có ba khối: khối lớn có hình ảnh và tiêu đề Mù Cang Chải, ruộng bậc thang; khối Hội An có văn bản, âm thanh; khối Bản đồ có biểu mẫu, video. Phần chân trang màu tối: bản quyền thuộc nhóm 12A, liên hệ, chính sách bảo mật và ba biểu tượng mạng xã hội. Bên phải là ba nhãn: Phần đầu trang (header) gồm logo, favicon, tên trang, tiêu đề, hình nền, thanh điều hướng, ô tìm kiếm; Phần thân trang (body) gồm các khối nội dung, mỗi khối có tiêu đề riêng; Phần chân trang (footer) gồm bản quyền, liên hệ, bảo mật, liên kết mạng xã hội."><figcaption>Hình 23.1. Ba phần chính của một trang web (sơ đồ do trang web vẽ)</figcaption></figure>
+
+<h3>a) Phần đầu trang</h3>
+<p>Phần đầu trang có vai trò như <b>trang bìa thu gọn</b> của một cuốn sách: giúp người xem nhận ra ngay trang web là gì và đi tới đâu. Phần đầu trang có thể gồm:</p>
+<div class="bang"><table>
+  <tr><th>Thành phần</th><th>Ý nghĩa</th></tr>
+  <tr><td>Logo</td><td>Biểu trưng, thể hiện thương hiệu của chủ thể trang web</td></tr>
+  <tr><td>Biểu tượng của website (<b>favicon</b>)</td><td>Hình nhỏ hiện trên thẻ (tab) của trình duyệt, cạnh tên trang</td></tr>
+  <tr><td>Tên trang web, địa chỉ trang web (URL)</td><td>Tên hiện trên thẻ trình duyệt, đầu trang; địa chỉ hiện trên thanh địa chỉ</td></tr>
+  <tr><td>Hình nền, tiêu đề</td><td>Tạo ấn tượng, nêu chủ đề chính của trang</td></tr>
+  <tr><td>Tóm tắt thông tin nổi bật</td><td>Một câu giới thiệu ngắn, khẩu hiệu</td></tr>
+  <tr><td>Thanh điều hướng (bảng chọn)</td><td>Các liên kết tới những trang khác của website</td></tr>
+  <tr><td>Công cụ tìm kiếm</td><td>Ô tìm nội dung trong website</td></tr>
+</table></div>
+
+<h3>b) Phần thân trang</h3>
+<p>Phần thân trang chứa <b>nội dung</b> của trang web, thường trình bày theo <b>bố cục hình khối</b>: mỗi khối (thường là hình chữ nhật) là một nội dung với tiêu đề riêng. Mỗi khối có thể chứa văn bản, hình ảnh, âm thanh, video, biểu mẫu, bản đồ,...</p>
+
+<h3>c) Phần chân trang</h3>
+<p>Phần chân trang ở cuối trang, có thể gồm: giới thiệu thương hiệu, tuyên bố bản quyền, thông tin bảo mật, tóm tắt thông tin cần nhấn mạnh, thông tin liên hệ, liên kết tới các trang mạng xã hội liên quan,...</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Tên trang web và logo trang được đặt ở phần nào của trang web?</li>
+  <li>Phần thân trang web thường có bố cục như thế nào?</li>
+  <li>Thông tin liên hệ của chủ thể trang web được đặt ở phần nào của trang web?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>Ở phần đầu trang (header).</li>
+  <li>Gồm các khối hình chữ nhật, mỗi khối trình bày một nội dung với tiêu đề riêng; khối có thể chứa văn bản, hình ảnh, âm thanh, biểu mẫu nhập dữ liệu và các ứng dụng nhúng khác.</li>
+  <li>Ở phần chân trang (footer).</li>
+</ol></details>
+
+<h2>2. Các bước chuẩn bị để xây dựng trang web</h2>
+<p>Trước khi bắt tay làm, cần chuẩn bị theo ba bước. Bài này và các bài tiếp theo của Chủ đề 7 cùng thực hiện dự án trang web với chủ đề <b>“Việt Nam – Vẻ đẹp tiềm ẩn”</b>.</p>
+<figure class="hinh"><img src="hinh/tin12-h23-3.svg" width="520" height="210" alt="Ba khung nối bằng mũi tên. Khung 1, Định hình ý tưởng: mục đích trang web, đối tượng sử dụng, yêu cầu về nội dung, yêu cầu về hình thức. Khung 2, Xây dựng thiết kế: dàn ý gồm các trang và quan hệ giữa chúng; bố cục đầu, thân, chân trang; mĩ thuật gồm phông chữ, cỡ, kiểu chữ, màu sắc. Khung 3, Tư liệu, phần mềm: chọn phần mềm (ví dụ Google Sites); logo, favicon; hình nền, hình ảnh; bài viết, âm thanh; biểu mẫu tương tác. Dòng dưới: ví dụ dự án trang web Việt Nam – Vẻ đẹp tiềm ẩn."><figcaption>Hình 23.2. Ba bước chuẩn bị xây dựng trang web</figcaption></figure>
+
+<h3>a) Định hình ý tưởng</h3>
+<p>Xác định <b>mục đích</b>, <b>đối tượng sử dụng</b> và đặt ra các <b>yêu cầu về nội dung</b>, <b>yêu cầu về hình thức</b> mà trang web cần đạt.</p>
+<div class="bang"><table>
+  <tr><th>Câu hỏi</th><th>Dự án “Việt Nam – Vẻ đẹp tiềm ẩn”</th></tr>
+  <tr><td>Mục đích của trang web</td><td>Giới thiệu vẻ đẹp của thiên nhiên, văn hoá, con người Việt Nam</td></tr>
+  <tr><td>Đối tượng sử dụng</td><td>Những người yêu thích và muốn tìm hiểu về đất nước, con người Việt Nam (trong và ngoài nước)</td></tr>
+  <tr><td>Yêu cầu về nội dung</td><td>Phản ánh nét đẹp riêng của thiên nhiên, văn hoá, con người mỗi vùng miền; giúp khám phá văn hoá truyền thống và nét độc đáo của thiên nhiên Việt Nam</td></tr>
+  <tr><td>Yêu cầu về hình thức</td><td>Trình bày đẹp, sinh động, bố cục hợp lí, màu sắc hài hoà; thông tin đa dạng (văn bản, hình ảnh, âm thanh, bản đồ,...); có tương tác với người dùng</td></tr>
+</table></div>
+
+<h3>b) Xây dựng thiết kế</h3>
+<p><b>Dàn ý.</b> Xác định trang web gồm những trang nào và quan hệ giữa các trang. Dự án có ba cấp: trang chủ giới thiệu sơ lược các thông tin nổi bật; mỗi trang vùng miền trình bày tổng quan đặc điểm của vùng; mỗi trang địa danh trình bày chi tiết nét đẹp thiên nhiên, con người địa phương.</p>
+<figure class="hinh"><img src="hinh/tin12-h23-2.svg" width="520" height="330" alt="Sơ đồ ba cột. Cột trái là Trang chủ, giới thiệu sơ lược, nối tới sáu trang vùng miền ở cột giữa, tổng quan từng vùng: Tây Bắc – Đông Bắc; Đồng bằng – Trung du Bắc Bộ; Duyên hải miền Trung; Tây Nguyên; Đông Nam Bộ; Tây Nam Bộ. Mỗi trang vùng miền nối với một trang địa danh ở cột phải, chi tiết nét đẹp: Mù Cang Chải; Thung Nham; Hội An; Bản Đôn; Củ Chi; Đồng Tháp Mười."><figcaption>Hình 23.3. Dàn ý trang web “Việt Nam – Vẻ đẹp tiềm ẩn”</figcaption></figure>
+<p><b>Bố cục.</b> Mỗi trang gồm ba phần: đầu trang, thân trang (các khối nội dung) và chân trang như Hình 23.1.</p>
+<p><b>Mĩ thuật.</b></p>
+<div class="bang"><table>
+  <tr><th>Yếu tố</th><th>Gợi ý thiết kế</th></tr>
+  <tr><td>Phông chữ</td><td>Phông chữ nghệ thuật cho tiêu đề đầu trang; phông chữ không chân cho nội dung (dễ đọc trên màn hình)</td></tr>
+  <tr><td>Kiểu chữ</td><td>Chữ đậm cho tiêu đề, chữ bình thường cho nội dung</td></tr>
+  <tr><td>Cỡ chữ</td><td>Lớn cho tiêu đề chính, vừa cho tiêu đề phụ, nhỏ cho nội dung</td></tr>
+  <tr><td>Màu sắc</td><td>Độ tương phản nhẹ nhàng, phân bố hài hoà; gam màu pha trộn giữa màu ấm, màu lạnh và màu trung tính</td></tr>
+</table></div>
+
+<h3>c) Lựa chọn phần mềm, chuẩn bị tư liệu</h3>
+<p><b>Phần mềm.</b> Dự án dùng <b>Google Sites</b> vì: miễn phí; giao diện trực quan, dễ sử dụng (kéo thả); có hệ sinh thái hỗ trợ mạnh (biểu mẫu, bảng tính, văn bản, bản đồ, video YouTube,...); dữ liệu lưu trữ trên Google Drive; hỗ trợ địa chỉ URL, xuất bản và truy cập trực tiếp trên Google Sites.</p>
+<p><b>Tư liệu cần chuẩn bị:</b> logo, favicon; hình nền; nội dung (bài viết) và hình ảnh minh hoạ; âm thanh, video, bản đồ; biểu mẫu tương tác (ví dụ phiếu góp ý).</p>
+<p class="trang-sgk">Lưu ý: hình ảnh, âm thanh lấy từ Internet phải được phép sử dụng và ghi nguồn. Nên đặt tên tệp tư liệu không dấu, dễ nhận biết (ví dụ logo-vn.png, nen-mu-cang-chai.jpg) và để chung một thư mục.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Để định hình được ý tưởng xây dựng một trang web cần phải thực hiện những công việc gì?</li>
+  <li>Công việc thiết kế trang web bao gồm những nội dung gì?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>Xác định mục đích và đối tượng phục vụ của trang web; thiết lập các yêu cầu cần đạt cả về nội dung lẫn hình thức.</li>
+  <li>Xây dựng dàn ý và bố cục; thiết kế mĩ thuật (định dạng chữ: phông, kiểu, cỡ chữ; bảng màu).</li>
+</ol></details>
+
+<div class="ghi-nho"><ul>
+  <li>Trang web gồm ba phần: đầu trang (logo, favicon, tên trang, tiêu đề, hình nền, thanh điều hướng, tìm kiếm), thân trang (các khối nội dung), chân trang (bản quyền, liên hệ, bảo mật, mạng xã hội).</li>
+  <li>Ba bước chuẩn bị: định hình ý tưởng (mục đích, đối tượng, yêu cầu nội dung và hình thức) → xây dựng thiết kế (dàn ý, bố cục, mĩ thuật) → lựa chọn phần mềm, chuẩn bị tư liệu.</li>
+  <li>Google Sites: miễn phí, trực quan, tích hợp nhiều dịch vụ của Google, lưu trên Google Drive, xuất bản thành trang web có địa chỉ URL.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Nhầm favicon với logo: favicon là biểu tượng nhỏ trên thẻ trình duyệt; logo là biểu trưng hiện trong phần đầu trang.</li>
+  <li>Đặt thông tin liên hệ, bản quyền ở đầu trang: các thông tin này thường đặt ở chân trang.</li>
+  <li>Bắt tay làm ngay mà chưa có dàn ý: dễ thiếu trang, các trang không liên kết hợp lí, phải làm lại nhiều lần.</li>
+  <li>Dùng quá nhiều phông chữ, màu sắc tương phản mạnh: trang rối mắt, khó đọc. Chỉ nên dùng 2–3 phông và một bảng màu hài hoà.</li>
+</ul></div>
+
+<h2>3. Luyện tập</h2>
+<ol>
+  <li>Hãy phân tích phần đầu trang và chân trang của một trang báo điện tử (SGK dùng trang tin 24 giờ) và chỉ rõ vị trí các phần tử em nhận ra: tên trang, logo, favicon, bảng chọn,... Tóm tắt những thông tin được trình bày ở phần chân trang.</li>
+  <li>Hãy vào website của Tổng cục Du lịch Việt Nam (như SGK gợi ý). Phân tích thiết kế nội dung, bố cục, phông chữ, màu sắc và nêu nhận xét của em.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. <b>Đầu trang:</b> favicon và tên trang trên thẻ trình duyệt; địa chỉ trang trên thanh địa chỉ; logo ở góc trên bên trái; bảng chọn các chuyên mục (thời sự, thể thao, giải trí,...) chạy ngang; có thể có ô tìm kiếm. <b>Chân trang:</b> thông tin bản quyền, giấy phép hoạt động, cơ quan chủ quản; thông tin liên hệ (địa chỉ, điện thoại, thư điện tử); chính sách bảo mật; thông tin quảng cáo, hợp tác tài trợ; biểu mẫu để người dùng gửi góp ý, thắc mắc.</p>
+<p>2. <b>Nội dung:</b> giới thiệu chính sách về du lịch, tin tức hoạt động du lịch, quảng bá các điểm đến. <b>Bố cục</b> ba phần: đầu trang đầy đủ logo, tiêu đề, bảng chọn, hình nền; thân trang chia thành các khối hình chữ nhật; chân trang có bản quyền, thông tin liên hệ. <b>Mĩ thuật:</b> phông chữ không chân dễ đọc, tiết kiệm diện tích; gam màu lạnh tạo cảm giác sang trọng. <b>Nhận xét:</b> trang đẹp, chuyên nghiệp, ngắn gọn, nhiều hình ảnh minh hoạ nên hấp dẫn với khách du lịch. (Giao diện website có thể đã thay đổi; em nhận xét theo trang em đang xem.)</p></details>
+
+<h2>4. Vận dụng</h2>
+<ol>
+  <li>Hãy truy cập website của ít nhất ba trường đại học trong và ngoài nước (SGK gợi ý: Đại học Quốc gia Hà Nội, Đại học Quốc gia TP. Hồ Chí Minh, Đại học Bách khoa Hà Nội, Trường Đại học Cần Thơ, Đại học Đà Nẵng, Stanford University,...). Phân tích nội dung, bố cục, phông chữ, màu sắc và rút ra nhận xét.</li>
+  <li>“Những bài ca đi cùng năm tháng” là đề tài làm trang web giới thiệu những bản nhạc, nhạc sĩ, ca sĩ được các thế hệ công chúng yêu thích trong các giai đoạn đấu tranh giành độc lập và xây dựng đất nước. Em hãy xây dựng ý tưởng và phác thảo thiết kế trang web cho đề tài này.</li>
+  <li>Hãy tìm hiểu phần mềm hỗ trợ làm trang web Google Sites của Google.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. <b>Nội dung:</b> tin tức, sự kiện; lịch sử, cơ cấu tổ chức; chương trình đào tạo; tuyển sinh. <b>Bố cục:</b> ba phần; thân trang theo khối chữ nhật; chân trang có thương hiệu, bản quyền, liên kết mạng xã hội. <b>Mĩ thuật:</b> phông chữ không chân; nhiều trường dùng màu đặc trưng của trường (màu nóng thể hiện sự sôi nổi của tuổi trẻ). <b>Nhận xét:</b> đơn giản, chuyên nghiệp, đầy đủ thông tin cần thiết cho sinh viên, giảng viên và người quan tâm.</p>
+<p>2. <b>Định hình ý tưởng.</b> Mục đích: giới thiệu những bài hát, nhạc sĩ, ca sĩ được yêu thích qua các giai đoạn lịch sử. Đối tượng: người yêu âm nhạc. Yêu cầu nội dung: liệt kê các bài hát tiêu biểu theo giai đoạn hoặc chủ đề; giới thiệu nhạc sĩ, ca sĩ; tư liệu (bài viết, hình ảnh, âm thanh, video) gắn với sự kiện lịch sử; nơi để người dùng chia sẻ cảm nhận. Yêu cầu hình thức: đẹp, bố cục hợp lí, màu sắc hài hoà, thông tin đa dạng, có tương tác.</p>
+<p><b>Thiết kế.</b> Dàn ý 4 trang: Trang chủ, Ca khúc, Nhạc sĩ, Ca sĩ. Bố cục ba phần. Mĩ thuật: phông, kiểu, cỡ chữ riêng cho tiêu đề chính, tiêu đề phụ, nội dung; gam màu trung tính, tương phản nhẹ để gợi cảm giác hoài cổ.</p>
+<p><b>Phần mềm và tư liệu.</b> Google Sites; logo, favicon, hình nền, bài viết, ảnh nhạc sĩ, ca sĩ, bản thu âm (được phép sử dụng), biểu mẫu góp ý.</p>
+<p>3. <b>Google Sites</b> là ứng dụng trực tuyến miễn phí của Google (địa chỉ <code>sites.google.com</code>, đăng nhập bằng tài khoản Google), cho phép tạo trang web bằng cách kéo thả, dễ chỉnh sửa nội dung và thay đổi giao diện. Google Sites tích hợp với Google Drive, Docs, Sheets, Forms, Calendar, Maps, YouTube nên dễ nhúng nội dung vào trang. Ở bên phải màn hình soạn thảo có ba thẻ: <b>Chèn</b> (chèn hộp văn bản, hình ảnh, video, biểu đồ, biểu mẫu, bản đồ,...), <b>Trang</b> (tạo và quản lí các trang), <b>Giao diện</b> (chọn chủ đề có sẵn hoặc tự tuỳ chỉnh màu, phông chữ).</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Trang web thường có mấy phần chính? Kể tên.</li>
+  <li>Phần đầu trang có vai trò gì? Kể năm thành phần có thể có ở phần đầu trang.</li>
+  <li>Favicon là gì, hiển thị ở đâu?</li>
+  <li>Phần thân trang thường trình bày theo bố cục nào? Mỗi khối có thể chứa những loại thông tin gì?</li>
+  <li>Kể bốn loại thông tin thường đặt ở phần chân trang.</li>
+  <li>Nêu ba bước chuẩn bị xây dựng trang web.</li>
+  <li>Định hình ý tưởng gồm xác định những gì?</li>
+  <li>Vì sao dự án chọn phần mềm Google Sites?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Ba phần: đầu trang (header), thân trang (body), chân trang (footer).</li>
+  <li>Như trang bìa thu gọn của cuốn sách. Ví dụ: logo, favicon, tên trang, hình nền, tiêu đề, tóm tắt thông tin nổi bật, thanh điều hướng, ô tìm kiếm.</li>
+  <li>Biểu tượng nhỏ của website, hiện trên thẻ (tab) trình duyệt cạnh tên trang (và trong danh sách dấu trang).</li>
+  <li>Bố cục hình khối, mỗi khối một nội dung có tiêu đề riêng; chứa văn bản, hình ảnh, âm thanh, video, biểu mẫu, bản đồ,...</li>
+  <li>Giới thiệu thương hiệu, tuyên bố bản quyền, thông tin bảo mật, thông tin liên hệ, liên kết mạng xã hội, tóm tắt thông tin cần nhấn mạnh.</li>
+  <li>Định hình ý tưởng → xây dựng thiết kế → lựa chọn phần mềm, chuẩn bị tư liệu.</li>
+  <li>Mục đích, đối tượng sử dụng, yêu cầu về nội dung, yêu cầu về hình thức.</li>
+  <li>Miễn phí, giao diện trực quan, dễ dùng, hệ sinh thái hỗ trợ mạnh, lưu trữ trên Google Drive, có địa chỉ URL và xuất bản được ngay.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai22.html">← Bài 22. Thực hành kết nối các thiết bị số</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 23 ›</a>
+  <a href="tin12-bai24.html">Bài 24. Xây dựng phần đầu trang web →</a>
+</nav>
+</main>
+</body>
+</html>

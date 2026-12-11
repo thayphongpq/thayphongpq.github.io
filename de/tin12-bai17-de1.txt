@@ -1,0 +1,226 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong CSS, bộ chọn dạng pseudo-class (lớp giả) dùng để mô tả
+*A. một trạng thái đặc biệt của phần tử HTML, ví dụ đang được trỏ chuột.
+B. một tệp CSS ngoài được liên kết vào trang web.
+C. một lớp do người viết tự đặt tên bằng thuộc tính class.
+D. một thẻ HTML mới do người dùng tự định nghĩa.
+Lời giải: Pseudo-class mô tả trạng thái đặc biệt của phần tử (đang được trỏ chuột, đang được nháy chuột, là con đầu tiên,...). Các trạng thái này có sẵn trong CSS, không cần thêm class vào HTML.
+
+Câu 2. Tên của pseudo-element (phần tử giả) được viết sau kí hiệu nào?
+A. Một dấu chấm `.`
+*B. Hai dấu hai chấm `::`
+C. Một dấu thăng `#`
+D. Một dấu cộng `+`
+Lời giải: Pseudo-element viết sau hai dấu hai chấm, ví dụ `p::first-line`. Pseudo-class viết sau một dấu hai chấm, ví dụ `a:hover`.
+
+Câu 3. Mẫu định dạng `a:hover { color: hotpink; }` có tác dụng khi nào?
+A. Khi liên kết chưa từng được mở.
+B. Khi trang web vừa được tải xong.
+*C. Khi con trỏ chuột đang đặt trên liên kết.
+D. Khi liên kết đã được mở ít nhất một lần.
+Lời giải: `:hover` là trạng thái con trỏ chuột đang đặt trên phần tử. Liên kết chưa mở ứng với `:link`, đã mở ứng với `:visited`.
+
+Câu 4. Pseudo-class `:visited` dùng để định dạng
+A. ô nhập liệu đang được gõ.
+B. phần tử con đầu tiên của phần tử cha.
+C. dòng đầu tiên của đoạn văn.
+*D. liên kết đã được mở.
+Lời giải: `:visited` là trạng thái liên kết đã được mở. Ô nhập đang gõ ứng với `:focus`; con đầu tiên ứng với `:first-child`; dòng đầu tiên là pseudo-element `::first-line`.
+
+Câu 5. Mẫu định dạng nào làm cho dòng đầu tiên của mọi đoạn văn có chữ màu đỏ?
+A. `p:first-child { color: red; }`
+*B. `p::first-line { color: red; }`
+C. `p.first-line { color: red; }`
+D. `p #first-line { color: red; }`
+Lời giải: Dòng đầu tiên của phần tử là pseudo-element `::first-line`. `p:first-child` chọn đoạn p là con đầu tiên của phần tử cha (cả đoạn), còn `.first-line`, `#first-line` là lớp, id do người viết đặt.
+
+Câu 6. Theo cách tính trọng số trong SGK, mỗi mã định danh (id, ví dụ `#p11`) có trong bộ chọn đóng góp giá trị
+A. 1.
+B. 10.
+*C. 100.
+D. 1000.
+Lời giải: id có giá trị 100; lớp, lớp giả, thuộc tính có giá trị 10; phần tử, phần tử giả có giá trị 1.
+
+Câu 7. Trong bộ chọn, mỗi pseudo-class (ví dụ `:hover`) đóng góp vào trọng số giá trị
+A. 0.
+B. 1.
+*C. 10.
+D. 100.
+Lời giải: Lớp giả được tính như lớp: 10 cho mỗi lớp giả.
+
+Câu 8. Theo SGK, khi nhiều mẫu định dạng cùng áp dụng cho một phần tử, quy tắc nào có mức ưu tiên cao nhất?
+*A. Giá trị có ghi `!important`.
+B. Mẫu có trọng số lớn nhất.
+C. Mẫu được viết sau cùng.
+D. Giá trị kế thừa từ phần tử cha.
+Lời giải: Thứ tự ưu tiên: !important → CSS nội tuyến → CSS theo thiết bị → trọng số → thứ tự cuối cùng → kế thừa → mặc định của trình duyệt.
+
+Câu 9. Nguyên tắc thứ tự cuối cùng (cascading) phát biểu rằng
+A. mẫu có bộ chọn dài nhất luôn được áp dụng.
+B. mẫu viết đầu tiên trong tệp CSS được áp dụng.
+C. phần tử con luôn lấy định dạng của phần tử cha.
+*D. các mẫu có cùng trọng số thì mẫu được viết sau cùng được áp dụng.
+Lời giải: Cascading chỉ dùng để phân xử giữa các mẫu cùng mức ưu tiên và cùng trọng số: mẫu viết sau cùng thắng.
+
+Câu 10. Trọng số của bộ chọn `p > em` là
+*A. 2.
+B. 11.
+C. 20.
+D. 101.
+Lời giải: Bộ chọn có 2 phần tử (p, em), mỗi phần tử 1; dấu `>` không có trọng số. Tổng 1 + 1 = 2.
+
+Câu 11. Trọng số của bộ chọn `.test #p11` là
+A. 11.
+B. 20.
+C. 101.
+*D. 110.
+Lời giải: 1 lớp (10) + 1 id (100) = 110.
+
+Câu 12. Trọng số của bộ chọn `p.test em.more` là
+A. 4.
+B. 13.
+C. 20.
+*D. 22.
+Lời giải: 2 phần tử (p, em) được 2, 2 lớp (.test, .more) được 20. Tổng 22.
+
+Câu 13. Thuộc tính nào sau đây được phần tử con kế thừa từ phần tử cha?
+A. `border`
+B. `margin`
+*C. `color`
+D. `padding`
+Lời giải: Các thuộc tính về chữ như color, font-family, font-size, text-align được kế thừa. Các thuộc tính khung như border, margin, padding không được kế thừa.
+
+Câu 14. Cho đoạn HTML `<p class="test">Tin học 12</p>` và CSS:
+```css
+.test { color: green; }
+p { color: red; }
+```
+Cụm chữ “Tin học 12” hiển thị màu gì?
+*A. Xanh lá, vì `.test` có trọng số 10 lớn hơn trọng số 1 của `p`.
+B. Đỏ, vì mẫu `p` được viết sau.
+C. Đen, vì hai mẫu mâu thuẫn nên trình duyệt bỏ cả hai.
+D. Đỏ, vì bộ chọn thẻ luôn được ưu tiên hơn bộ chọn lớp.
+Lời giải: Cả hai mẫu cùng áp dụng cho thẻ p. Trọng số được xét trước thứ tự viết: .test (10) lớn hơn p (1), nên chữ màu xanh lá dù mẫu p viết sau.
+
+Câu 15. Cho CSS sau áp dụng cho mọi đoạn văn trong trang:
+```css
+p { color: red; }
+p { color: blue; }
+```
+Chữ trong các đoạn văn có màu gì?
+A. Đỏ, vì mẫu đỏ được viết trước.
+B. Tím, vì trình duyệt trộn hai màu.
+*C. Xanh lam, vì hai mẫu cùng trọng số và mẫu xanh lam viết sau.
+D. Đen, vì trình duyệt dùng màu mặc định khi có mâu thuẫn.
+Lời giải: Hai mẫu cùng bộ chọn p, cùng trọng số 1; theo nguyên tắc cascading, mẫu viết sau cùng được áp dụng.
+
+Câu 16. Trọng số của bộ chọn `#menu li a:hover` là
+A. 103.
+*B. 112.
+C. 121.
+D. 211.
+Lời giải: 1 id (100) + 2 phần tử li, a (2) + 1 lớp giả :hover (10) = 112.
+
+Câu 17. Bộ chọn `h2 + p` chọn phần tử nào?
+*A. Thẻ p đứng ngay sau một thẻ h2 và có cùng phần tử cha với h2.
+B. Mọi thẻ h2 và mọi thẻ p trong trang.
+C. Mọi thẻ p nằm bên trong thẻ h2.
+D. Thẻ h2 đứng ngay sau một thẻ p.
+Lời giải: Dấu `+` chọn phần tử đứng ngay sau, cùng cha. Mọi h2 và mọi p là `h2, p`; p bên trong h2 là `h2 p`.
+
+Câu 18. Mẫu định dạng `li:first-child { font-weight: bold; }` làm cho
+A. mọi mục của mọi danh sách được in đậm.
+B. chữ cái đầu tiên của mỗi mục được in đậm.
+C. danh sách đầu tiên trong trang được in đậm.
+*D. mục đầu tiên của mỗi danh sách được in đậm.
+Lời giải: `:first-child` chọn phần tử là con đầu tiên của phần tử cha; li là con của ul hoặc ol nên mục đầu của mỗi danh sách được in đậm. Chữ cái đầu tiên là `::first-letter`.
+
+Câu 19. Khi dùng pseudo-element `::before` để chèn chữ vào trước nội dung của phần tử, bắt buộc phải khai báo thuộc tính nào?
+A. `display`
+*B. `content`
+C. `color`
+D. `font-size`
+Lời giải: `::before` và `::after` cần thuộc tính `content` (có thể là xâu rỗng); thiếu content thì phần tử giả không xuất hiện.
+
+Câu 20. Để các trạng thái của liên kết đều có tác dụng, nên viết bốn mẫu định dạng liên kết theo thứ tự nào?
+A. `:hover`, `:active`, `:link`, `:visited`
+B. `:active`, `:hover`, `:visited`, `:link`
+C. `:visited`, `:link`, `:active`, `:hover`
+*D. `:link`, `:visited`, `:hover`, `:active`
+Lời giải: Bốn bộ chọn `a:link`, `a:visited`, `a:hover`, `a:active` cùng trọng số 11, nên mẫu viết sau thắng. Viết theo thứ tự link, visited, hover, active thì khi trỏ chuột hay nháy chuột, mẫu hover, active được viết sau sẽ có tác dụng.
+
+Câu 21. Cho HTML và CSS:
+```html
+<div id="khung"><p>Xin chào</p></div>
+```
+```css
+#khung { color: red; }
+p { color: blue; }
+```
+Chữ “Xin chào” có màu gì?
+A. Đỏ, vì `#khung` có trọng số 100.
+*B. Xanh lam, vì mẫu `p` áp dụng trực tiếp cho thẻ p, còn màu đỏ chỉ là giá trị kế thừa.
+C. Đỏ, vì phần tử con luôn lấy định dạng của phần tử cha.
+D. Đen, vì hai mẫu không cùng bộ chọn.
+Lời giải: Mẫu #khung áp dụng cho div; thẻ p chỉ có thể kế thừa màu đỏ. Theo SGK, kế thừa có mức ưu tiên thấp hơn trọng số: mẫu p áp dụng trực tiếp cho p nên chữ màu xanh lam.
+
+Câu 22. Cho thẻ `<p id="x">Chú ý</p>` và CSS:
+```css
+#x { color: red; }
+p { color: green !important; }
+```
+Chữ “Chú ý” có màu gì?
+A. Đỏ, vì `#x` có trọng số lớn hơn.
+B. Đỏ, vì `!important` chỉ dùng được cho bộ chọn id.
+*C. Xanh lá, vì giá trị có `!important` được ưu tiên cao nhất.
+D. Xanh lá, vì mẫu `p` có trọng số lớn hơn.
+Lời giải: !important đứng ở mức ưu tiên cao nhất, cao hơn cả trọng số. Trọng số của p (1) vẫn nhỏ hơn #x (100), nhưng không cần xét đến trọng số nữa.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Lan viết các mẫu định dạng sau cho thanh điều hướng:
+```css
+nav a { color: black; background-color: lightgreen; }
+nav a:hover { color: red; background-color: cyan; }
+```
+a) Bộ chọn `nav a` có trọng số 2. (Đ)
+b) Bộ chọn `nav a:hover` có trọng số 3. (S)
+c) Khi trỏ chuột lên một liên kết trong nav, chữ đổi sang màu đỏ, nền đổi sang màu xanh lơ. (Đ)
+d) Nếu đổi chỗ hai mẫu (viết `nav a:hover` trước), khi trỏ chuột chữ vẫn đổi màu đỏ. (Đ)
+Lời giải: a) Hai phần tử nav, a: 1 + 1 = 2. b) Thêm lớp giả :hover (10): 2 + 10 = 12. c) Khi trỏ chuột, cả hai mẫu cùng áp dụng, nav a:hover có trọng số lớn hơn nên thắng. d) Hai mẫu khác trọng số nên thứ tự viết không ảnh hưởng; nav a:hover vẫn thắng.
+
+Câu 2. Xét các phát biểu về pseudo-class và pseudo-element:
+a) `:active` là trạng thái phần tử đang được nháy (nhấn giữ) chuột. (Đ)
+b) `::first-letter` là một pseudo-class. (S)
+c) Phần văn bản được chọn bởi `p::first-line` phụ thuộc vào độ rộng cửa sổ trình duyệt. (Đ)
+d) Muốn dùng `:hover` cho một thẻ, phải khai báo thêm `class="hover"` cho thẻ đó. (S)
+Lời giải: a) Đúng định nghĩa. b) `::first-letter` viết bằng hai dấu hai chấm, là pseudo-element (chữ cái đầu tiên). c) Dòng đầu tiên thay đổi khi cửa sổ rộng hay hẹp. d) Trạng thái hover có sẵn trong CSS, không cần thêm class.
+
+Câu 3. Cho đoạn HTML `<p id="p1" class="note">Bài 17</p>` và CSS:
+```css
+p { color: green; }
+.note { color: blue; }
+#p1 { color: red; }
+p.note { color: orange; }
+```
+a) Bộ chọn `p.note` có trọng số 11. (Đ)
+b) Chữ “Bài 17” có màu cam vì mẫu `p.note` viết sau cùng. (S)
+c) Chữ “Bài 17” có màu đỏ. (Đ)
+d) Nếu xoá mẫu `#p1`, chữ “Bài 17” có màu xanh lam. (S)
+Lời giải: Trọng số: p = 1, .note = 10, #p1 = 100, p.note = 11. a) 1 + 10 = 11. b), c) #p1 có trọng số lớn nhất nên chữ màu đỏ; thứ tự viết chỉ xét khi trọng số bằng nhau. d) Xoá #p1 thì p.note (11) lớn nhất, chữ màu cam.
+
+Câu 4. Trong bài thực hành, bạn Minh dùng HTML và CSS sau để ảnh chỉ hiện ra khi nhấn giữ chuột vào dòng chữ đứng ngay trước ảnh:
+```html
+<p class="img">Nhấn giữ để xem logo.</p>
+<img src="html.png" alt="Logo HTML">
+```
+```css
+img { display: none; }
+.img:active + img { display: block; }
+```
+a) Mẫu `img` làm ẩn mọi ảnh khi trang vừa mở. (Đ)
+b) Bộ chọn `.img:active + img` có trọng số 21. (Đ)
+c) Ảnh hiện ra vì mẫu `.img:active + img` được viết sau mẫu `img`, còn trọng số không quan trọng. (S)
+d) Nếu đặt thêm một thẻ `<br>` giữa thẻ p và thẻ img thì ảnh vẫn hiện ra khi nhấn giữ. (S)
+Lời giải: a) display: none ẩn phần tử. b) 1 lớp (10) + 1 lớp giả (10) + 1 phần tử (1) = 21. c) Ảnh hiện vì trọng số 21 lớn hơn 1; dù đổi thứ tự viết, kết quả vẫn vậy. d) Dấu + chỉ chọn phần tử đứng ngay sau; có br xen giữa thì img không còn đứng ngay sau p.

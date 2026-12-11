@@ -1,0 +1,229 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong cụm từ “ngôn ngữ đánh dấu siêu văn bản”, “đánh dấu” có nghĩa là
+A. gõ dấu tiếng Việt cho văn bản.
+B. tô màu vàng lên các từ quan trọng.
+*C. dùng các thẻ để đánh dấu từng phần nội dung, cho trình duyệt biết cách trình bày phần đó.
+D. đặt dấu tích vào các ô lựa chọn.
+Lời giải: HTML dùng thẻ để đánh dấu nội dung (đâu là tiêu đề, đoạn văn, ảnh,...); trình duyệt dựa vào thẻ để hiển thị.
+
+Câu 2. Siêu văn bản (hypertext) khác văn bản thông thường ở chỗ
+*A. có thể chứa liên kết tới văn bản khác, cùng hình ảnh, âm thanh, video.
+B. chỉ in được ra giấy.
+C. chỉ chứa chữ in hoa.
+D. không mở được trên máy tính.
+Lời giải: Siêu văn bản là văn bản có thể tích hợp nhiều dạng dữ liệu và chứa các liên kết tới văn bản khác.
+
+Câu 3. Trong phần tử `<h1>Trang web và HTML</h1>`, phần nội dung của phần tử là
+A. `<h1>` và `</h1>`
+B. h1
+*C. Trang web và HTML
+D. `/h1`
+Lời giải: Phần tử gồm thẻ bắt đầu <h1>, nội dung “Trang web và HTML” và thẻ kết thúc </h1>.
+
+Câu 4. Thẻ nào sau đây là thẻ đôi?
+A. `<br>`
+*B. `<title>`
+C. `<meta>`
+D. `<hr>`
+Lời giải: title có thẻ bắt đầu và thẻ kết thúc: <title>…</title>. hr, br, meta là thẻ đơn.
+
+Câu 5. Thẻ `<hr>` có tác dụng gì?
+A. Tạo tiêu đề lớn nhất.
+B. In đậm chữ.
+C. Xuống dòng mới trong đoạn văn.
+*D. Tạo đường kẻ ngang trên trang.
+Lời giải: <hr> (horizontal rule) là thẻ đơn tạo một đường kẻ ngang.
+
+Câu 6. Cách viết nào sau đây của thẻ đơn hr đều được trình duyệt hiểu?
+A. `(hr)` hoặc `[hr]`
+*B. `<hr>` hoặc `<hr/>`
+C. `<hr/>` hoặc `</hr>`
+D. `<hr></hr>` hoặc `</hr>`
+Lời giải: Thẻ đơn có thể viết <hr> hoặc <hr/>. Thẻ </hr> không có ý nghĩa vì hr không có thẻ kết thúc.
+
+Câu 7. Phần head của tệp HTML thường chứa
+A. danh sách các trình duyệt hỗ trợ.
+B. các bảng điểm của học sinh.
+C. tất cả đoạn văn và hình ảnh hiển thị trên trang.
+*D. thông tin về trang như bảng mã (meta) và tên trang (title).
+Lời giải: head chứa thông tin về trang, không hiện trong vùng nội dung; nội dung hiển thị nằm trong body.
+
+Câu 8. Trong cấu trúc chuẩn của tệp HTML, thứ tự các phần tử con của html là
+A. title trước, html sau.
+B. body trước, head sau.
+C. body nằm bên trong head.
+*D. head trước, body sau.
+Lời giải: Cấu trúc chuẩn: <html><head>…</head><body>…</body></html>.
+
+Câu 9. Một tệp HTML chuẩn có bao nhiêu phần tử html?
+A. Bằng số đoạn văn trên trang.
+B. Hai.
+*C. Một.
+D. Không có phần tử html.
+Lời giải: html là phần tử gốc duy nhất, chứa toàn bộ trang.
+
+Câu 10. Trên trình duyệt, tổ hợp phím nào thường dùng để xem mã nguồn HTML của trang đang mở?
+A. Ctrl + P
+*B. Ctrl + U
+C. Ctrl + S
+D. Ctrl + Z
+Lời giải: Ctrl + U (View page source) mở mã nguồn của trang. Ctrl + P là in, Ctrl + S là lưu, Ctrl + Z là hoàn tác.
+
+Câu 11. Trong đoạn mã sau, phần tử body có bao nhiêu phần tử con?
+```html
+<body>
+  <h1>Thơ</h1>
+  <p>Câu 1<br>Câu 2</p>
+  <hr>
+  <p>Hết</p>
+</body>
+```
+*A. 4
+B. 6
+C. 3
+D. 5
+Lời giải: Con trực tiếp của body: h1, p, hr, p – tổng 4. br là con của p thứ nhất, không phải con trực tiếp của body.
+
+Câu 12. Đoạn mã sau có bao nhiêu phần tử HTML (không tính dòng DOCTYPE)?
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ôn tập</title>
+</head>
+<body>
+  <p>Xin <b>chào</b></p>
+</body>
+</html>
+```
+A. 7
+*B. 6
+C. 5
+D. 12
+Lời giải: html, head, title, body, p, b: 6 phần tử. Con số 12 là đếm nhầm riêng từng thẻ mở và thẻ đóng.
+
+Câu 13. Với tệp HTML ở câu trên, chữ nào không xuất hiện trong vùng nội dung của trang khi mở bằng trình duyệt?
+A. Xin
+*B. Ôn tập
+C. chào
+D. Xin chào
+Lời giải: “Ôn tập” nằm trong title thuộc head nên hiện trên thẻ trang, không hiện trong vùng nội dung. “Xin chào” nằm trong body nên hiển thị.
+
+Câu 14. Đoạn mã sau có một dòng lồng thẻ sai. Đó là dòng nào?
+```html
+<p>Dòng 1: <b>đậm</b></p>
+<p>Dòng 2: <i><b>nghiêng đậm</b></i></p>
+<p>Dòng 3: <b><i>đậm nghiêng</b></i></p>
+<p>Dòng 4: <u>gạch chân</u></p>
+```
+*A. Dòng 3.
+B. Dòng 1.
+C. Dòng 4.
+D. Dòng 2.
+Lời giải: Ở dòng 3 mở b rồi mở i nhưng lại đóng b trước i. Phải viết <b><i>đậm nghiêng</i></b>.
+
+Câu 15. Trong cây HTML, quan hệ giữa phần tử head và phần tử body là
+A. head là cha của body.
+B. body là cha của head.
+C. head là gốc của cây.
+*D. hai phần tử con ngang hàng của html, không phần tử nào chứa phần tử kia.
+Lời giải: html là cha của cả head và body; head và body ngang hàng.
+
+Câu 16. Tên nào sau đây không phải là trình duyệt web?
+A. Firefox.
+B. Cốc Cốc.
+*C. Sublime Text.
+D. Opera.
+Lời giải: Sublime Text là phần mềm soạn thảo HTML. Opera, Firefox, Cốc Cốc là trình duyệt web.
+
+Câu 17. Tính năng nào sau đây thường có ở phần mềm soạn thảo chuyên nghiệp như Notepad++ mà Notepad không có?
+A. Gõ được chữ.
+*B. Tô màu các thẻ, thuộc tính và gợi ý, tự hoàn thành thẻ.
+C. Lưu tệp vào ổ đĩa.
+D. Mở được tệp văn bản.
+Lời giải: Notepad cũng lưu, mở, gõ chữ được; nhưng chỉ phần mềm chuyên nghiệp mới tô màu cú pháp, đánh số dòng, gợi ý thẻ, tự đóng thẻ.
+
+Câu 18. Điều kiện cần để dùng trang web soạn thảo HTML trực tuyến (như W3Schools Tryit Editor, CodePen) là
+A. phải cài Notepad++.
+B. phải có máy in.
+*C. máy tính có kết nối Internet và trình duyệt web.
+D. phải có ổ đĩa D.
+Lời giải: Trình soạn thảo trực tuyến chạy trên trình duyệt, cần Internet; không cần cài phần mềm.
+
+Câu 19. Bạn Minh đang mở trang lop12.html trên trình duyệt. Minh sửa tệp bằng Notepad và lưu lại. Để thấy thay đổi, Minh cần
+*A. tải lại trang trên trình duyệt (nhấn F5).
+B. xoá tệp rồi tạo lại.
+C. đổi đuôi tệp thành .txt.
+D. khởi động lại máy tính.
+Lời giải: Trình duyệt hiển thị bản đã đọc trước đó; nhấn F5 để đọc lại tệp vừa lưu.
+
+Câu 20. Bạn An lưu tệp bằng Notepad, để Save as type là Text Documents (*.txt) và gõ tên trang.html. Nháy đúp vào tệp thì nó mở bằng Notepad chứ không phải trình duyệt. Nguyên nhân là
+*A. tệp thực ra có tên trang.html.txt vì Notepad tự thêm đuôi .txt.
+B. trình duyệt không đọc được tệp có chữ tiếng Việt.
+C. tệp thiếu thẻ hr.
+D. tệp HTML phải đặt ở ổ C.
+Lời giải: Với Save as type là Text Documents, Notepad có thể tự thêm .txt. Phải chọn All Files khi lưu.
+
+Câu 21. Bạn Hoa đặt dòng `<p>Chào mừng</p>` bên trong phần head, giữa `<title>` và `</head>`. Cách sửa đúng là
+*A. chuyển phần tử p vào trong body, vì nội dung hiển thị phải nằm trong body.
+B. đổi thẻ p thành thẻ title.
+C. xoá thẻ meta.
+D. đặt p ra sau thẻ `</html>`.
+Lời giải: head chỉ chứa thông tin về trang; nội dung hiển thị như đoạn văn phải đặt trong body.
+
+Câu 22. Trong thẻ `<img src="hoa-sen.png">`, thành phần `src="hoa-sen.png"` là
+A. tên trang web hiện trên thẻ trang.
+B. thẻ kết thúc của thẻ img.
+C. nội dung chữ hiển thị dưới ảnh.
+*D. thuộc tính cho biết đường dẫn của tệp ảnh cần hiển thị.
+Lời giải: src là tên thuộc tính, "hoa-sen.png" là giá trị (đường dẫn tệp ảnh). img là thẻ đơn.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Về thẻ và phần tử HTML:
+a) Thẻ đôi gồm thẻ bắt đầu và thẻ kết thúc. (Đ)
+b) Một thẻ có thể có nhiều thuộc tính, các thuộc tính cách nhau bởi dấu cách. (Đ)
+c) Thẻ và phần tử HTML là hai tên gọi khác nhau của cùng một thứ. (S)
+d) Các thẻ HTML không được lồng vào nhau. (S)
+Lời giải: a) Ví dụ <p>…</p>. b) Ví dụ <img src="a.png" alt="Ảnh">. c) Phần tử gồm thẻ và nội dung chịu tác động của thẻ. d) Thẻ lồng nhau được, ví dụ <p>…<b>…</b>…</p>.
+
+Câu 2. Cho đoạn mã:
+```html
+<body>
+  <h2>Ca dao</h2>
+  <p>Công cha như núi Thái Sơn<br>Nghĩa mẹ như nước trong nguồn chảy ra</p>
+</body>
+```
+a) Phần tử p có một phần tử con là br. (Đ)
+b) Trên trình duyệt, hai câu ca dao hiện trên hai dòng. (Đ)
+c) Phần tử h2 là con của phần tử p. (S)
+d) Phần tử br là thẻ đôi nên phải có `</br>`. (S)
+Lời giải: a) br nằm trong p. b) br làm xuống dòng. c) h2 và p cùng là con của body. d) br là thẻ đơn, không có thẻ kết thúc.
+
+Câu 3. Bạn Tú muốn xếp các phần mềm: Notepad, Chrome, Sublime Text, Microsoft Edge, Notepad++, Cốc Cốc.
+a) Notepad, Sublime Text, Notepad++ là phần mềm soạn thảo HTML. (Đ)
+b) Chrome, Microsoft Edge, Cốc Cốc là trình duyệt web. (Đ)
+c) Có thể dùng Chrome để soạn thảo và lưu tệp HTML thay cho Notepad. (S)
+d) Muốn soạn HTML bắt buộc phải mua phần mềm có bản quyền. (S)
+Lời giải: a), b) Đúng phân loại. c) Trình duyệt dùng để hiển thị (và xem mã nguồn), không dùng để soạn và lưu tệp HTML. d) Notepad có sẵn trong Windows; Notepad++ là phần mềm nguồn mở miễn phí.
+
+Câu 4. Bạn Hùng soạn tệp sau và lưu thành gioithieu.html:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Giới thiệu</title>
+</head>
+<body>
+  <h1>Xin chào</h1>
+  <p>Mình là học sinh lớp 12.
+</body>
+</html>
+```
+a) Phần tử p chưa có thẻ kết thúc `</p>`. (Đ)
+b) Nên viết lại dòng đó thành `<p>Mình là học sinh lớp 12.</p>`. (Đ)
+c) Phần tử h1 là cha của phần tử p. (S)
+d) Tên tệp gioithieu.html không mở được bằng trình duyệt vì không có chữ in hoa. (S)
+Lời giải: a), b) Phải đóng thẻ p để mã đúng chuẩn (trình duyệt vẫn cố hiển thị nhưng dễ sai khi trang phức tạp). c) h1 và p cùng là con của body. d) Tên tệp có đuôi .html là mở được, không phụ thuộc chữ hoa hay thường.

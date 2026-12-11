@@ -1,0 +1,209 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, CSS là
+A. một loại thẻ HTML dùng để chèn hình ảnh.
+B. một phần mềm trình duyệt dùng để mở trang web.
+C. ngôn ngữ dùng để tạo cấu trúc, nội dung cho trang web.
+*D. tập hợp các mẫu định dạng được viết độc lập với mã nguồn HTML, dùng để định dạng cho các phần tử HTML.
+Lời giải: CSS (Cascading Style Sheets) là tập hợp các mẫu định dạng viết độc lập với mã HTML và dùng để định dạng cho các phần tử HTML tương ứng.
+
+Câu 2. Phát biểu nào sau đây SAI?
+A. CSS có cú pháp riêng, khác với HTML.
+*B. CSS là một phần của ngôn ngữ HTML.
+C. Một mẫu CSS có thể dùng cho nhiều trang web.
+D. CSS tập trung vào trình bày bố cục và hình thức của trang web.
+Lời giải: CSS là ngôn ngữ riêng, độc lập với HTML, không phải một phần của HTML. Các phát biểu còn lại đều đúng.
+
+Câu 3. Một đặc điểm quan trọng của CSS là mẫu định dạng được "định nghĩa một lần, ..."
+A. chỉ dùng được một lần.
+B. phải viết lại ở mỗi thẻ.
+C. chỉ dùng cho một phần tử duy nhất.
+*D. sử dụng nhiều lần.
+Lời giải: Mẫu CSS định nghĩa một lần và được dùng nhiều lần: cho mọi phần tử phù hợp trong trang và cho nhiều trang web.
+
+Câu 4. Trong mẫu định dạng `h1 {color: red;}`, `h1` là
+*A. bộ chọn.
+B. thuộc tính.
+C. giá trị.
+D. vùng mô tả.
+Lời giải: h1 là bộ chọn (chỉ ra phần tử được định dạng); color là thuộc tính, red là giá trị; phần {color: red;} là vùng mô tả.
+
+Câu 5. Trong mẫu định dạng `p {text-align: center;}`, giá trị là
+A. p
+B. text-align
+C. text-align: center
+*D. center
+Lời giải: Khai báo có dạng thuộc tính: giá trị; ở đây thuộc tính là text-align, giá trị là center.
+
+Câu 6. Mỗi khai báo trong vùng mô tả của mẫu CSS kết thúc bằng dấu gì?
+A. Dấu chấm (.).
+B. Dấu phẩy (,).
+*C. Dấu chấm phẩy (;).
+D. Dấu hai chấm (:).
+Lời giải: Mỗi khai báo thuộc tính: giá trị kết thúc bằng dấu chấm phẩy để ngăn cách với khai báo sau.
+
+Câu 7. Khi nhiều bộ chọn dùng chung một định dạng, các bộ chọn được viết cách nhau bởi dấu gì?
+A. Dấu chấm phẩy.
+B. Dấu hai chấm.
+*C. Dấu phẩy.
+D. Dấu gạch ngang.
+Lời giải: Ví dụ h1, h2, h3 {color: red;} – các bộ chọn cách nhau bởi dấu phẩy.
+
+Câu 8. Cách thiết lập CSS nào chỉ có tác dụng với chính thẻ HTML chứa nó?
+A. CSS trong.
+B. CSS ngoài.
+C. Cả ba cách đều như vậy.
+*D. CSS nội tuyến.
+Lời giải: CSS nội tuyến viết trong thuộc tính style của một thẻ nên chỉ áp dụng cho thẻ đó. CSS trong áp dụng cho cả trang, CSS ngoài áp dụng cho mọi trang liên kết tới nó.
+
+Câu 9. Thẻ `<style>` chứa CSS trong được đặt trong phần tử nào của trang HTML?
+A. `<title>`
+*B. `<head>`
+C. `<p>`
+D. `<footer>`
+Lời giải: Thẻ style đặt trong phần tử head. Thẻ title chỉ chứa tiêu đề của trang, không chứa thẻ khác.
+
+Câu 10. Tệp CSS ngoài có phần mở rộng là
+A. .html
+*B. .css
+C. .txt
+D. .js
+Lời giải: Tệp CSS ngoài là tệp văn bản có phần mở rộng .css, ví dụ kieu.css.
+
+Câu 11. Trong thẻ link dùng để liên kết với tệp CSS ngoài, thuộc tính rel nhận giá trị nào?
+A. css
+B. style
+*C. stylesheet
+D. link
+Lời giải: Thẻ đúng là `<link rel="stylesheet" href="kieu.css">`; rel="stylesheet" cho trình duyệt biết tệp liên kết là bảng mẫu định dạng.
+
+Câu 12. Mẫu định dạng nào sau đây viết đúng cú pháp CSS?
+A. `p {color blue; font-family Tahoma;}`
+*B. `p {color: blue; font-family: Tahoma;}`
+C. `p {color: blue, font-family: Tahoma,}`
+D. `p [color: blue; font-family: Tahoma;]`
+Lời giải: Các khai báo đặt trong ngoặc nhọn, mỗi khai báo có dấu hai chấm giữa thuộc tính và giá trị, kết thúc bằng dấu chấm phẩy.
+
+Câu 13. Hai cách viết mẫu CSS sau cho kết quả thế nào?
+```css
+h1 {color: red; text-align: center;}
+
+h1 {
+  color: red;
+  text-align: center;
+}
+```
+*A. Hai cách cho cùng kết quả; trình duyệt bỏ qua dấu cách và xuống dòng thừa.
+B. Chỉ cách viết trên nhiều dòng là đúng.
+C. Chỉ cách viết trên một dòng là đúng.
+D. Cách viết nhiều dòng chỉ đúng với CSS ngoài.
+Lời giải: Mẫu CSS có thể viết trên một dòng hoặc nhiều dòng; viết mỗi khai báo một dòng giúp dễ đọc, dễ sửa.
+
+Câu 14. So sánh CSS trong và CSS ngoài, phát biểu nào đúng?
+*A. CSS trong áp dụng cho trang chứa nó, CSS ngoài áp dụng cho mọi trang có liên kết tới tệp .css.
+B. CSS trong áp dụng cho nhiều trang, CSS ngoài chỉ áp dụng cho một trang.
+C. CSS trong phải đặt trong tệp riêng, CSS ngoài đặt trong thẻ style.
+D. CSS ngoài không dùng được thuộc tính color.
+Lời giải: CSS trong nằm trong thẻ style của một trang nên chỉ có tác dụng với trang đó; tệp CSS ngoài có thể được nhiều trang liên kết tới.
+
+Câu 15. Dòng mã `<p style="color: red;">Xin chào</p>` sử dụng cách thiết lập CSS nào và có tác dụng thế nào?
+*A. CSS nội tuyến; chỉ đoạn văn "Xin chào" có chữ đỏ.
+B. CSS ngoài; mọi trang của website có chữ đỏ.
+C. CSS trong; mọi đoạn văn của trang có chữ đỏ.
+D. CSS nội tuyến; mọi đoạn văn đứng sau nó có chữ đỏ.
+Lời giải: Định dạng viết trong thuộc tính style của thẻ p là CSS nội tuyến, chỉ áp dụng cho chính thẻ đó.
+
+Câu 16. Muốn mọi đoạn văn bản của trang web có chữ màu xanh dương, cần mẫu định dạng nào?
+A. `body {text-align: blue;}`
+B. `h1 {color: blue;}`
+*C. `p {color: blue;}`
+D. `p {blue: color;}`
+Lời giải: Đoạn văn bản là phần tử p, màu chữ đặt bằng thuộc tính color. Viết blue: color là đảo ngược thuộc tính và giá trị.
+
+Câu 17. Muốn mọi đoạn văn và mọi tiêu đề h2 cùng có chữ màu xanh lá, cần mẫu nào?
+*A. `p, h2 {color: green;}`
+B. `p h2 {color: green;}`
+C. `p + h2 {color: green;}`
+D. `p {h2: green;}`
+Lời giải: Hai bộ chọn cách nhau bởi dấu phẩy dùng chung định dạng. p h2 (dấu cách) chỉ chọn h2 nằm trong p; p + h2 chỉ chọn h2 đứng ngay sau p.
+
+Câu 18. Mẫu định dạng sau có tác dụng gì?
+```css
+h1 {
+  color: red;
+  border: 2px solid blue;
+  font-family: Tahoma;
+}
+```
+A. Tiêu đề h1 có chữ xanh, khung viền đỏ, phông Tahoma.
+B. Mọi phần tử của trang có chữ đỏ và khung viền xanh.
+C. Chỉ tiêu đề h1 đầu tiên của trang có chữ đỏ.
+*D. Tiêu đề h1 có chữ đỏ, khung viền xanh dương nét liền dày 2px, phông Tahoma.
+Lời giải: Bộ chọn h1 áp dụng cho mọi tiêu đề h1; vùng mô tả có ba khai báo: màu chữ đỏ, khung viền 2px nét liền màu xanh dương, phông chữ Tahoma.
+
+Câu 19. Trang web có ba đoạn văn. Trong phần head có CSS trong `p {color: green;}`, riêng đoạn văn thứ hai được viết `<p style="color: red;">...</p>`. Kết quả hiển thị là
+A. cả ba đoạn có chữ xanh lá.
+B. cả ba đoạn có chữ đỏ.
+C. chỉ đoạn thứ hai có chữ xanh lá.
+*D. đoạn thứ nhất và thứ ba có chữ xanh lá, đoạn thứ hai có chữ đỏ.
+Lời giải: Mẫu p áp dụng cho mọi đoạn văn. Đoạn thứ hai có định dạng nội tuyến riêng, định dạng này được ưu tiên hơn nên đoạn đó có chữ đỏ.
+
+Câu 20. Hai trang trang1.html và trang2.html cùng liên kết tới kieu.css có mẫu `h1 {color: red;}`. Trong phần head của trang2.html còn có, ngay sau thẻ link, khối style chứa `h1 {color: blue;}`. Tiêu đề h1 của hai trang có màu gì?
+A. trang1: xanh dương; trang2: xanh dương.
+B. trang1: đỏ; trang2: đỏ.
+*C. trang1: đỏ; trang2: xanh dương.
+D. trang1: xanh dương; trang2: đỏ.
+Lời giải: trang1 chỉ nhận mẫu trong kieu.css nên h1 đỏ. Ở trang2 có hai mẫu cùng bộ chọn h1, mẫu trong khối style viết sau thẻ link nên được áp dụng: h1 xanh dương.
+
+Câu 21. Bạn An lưu tệp kieu.css cùng thư mục với index.html, nhưng trong index.html lại viết `<link rel="stylesheet" href="kieu.ccs">`. Kết quả là gì?
+A. Trình duyệt tự sửa tên tệp và vẫn định dạng đúng.
+*B. Trang vẫn mở được nhưng không nhận được các định dạng trong kieu.css.
+C. Trang web không mở được.
+D. Chỉ các tiêu đề nhận được định dạng.
+Lời giải: Đường dẫn trong href sai tên tệp nên trình duyệt không tìm thấy tệp CSS; nội dung trang vẫn hiển thị nhưng không có định dạng từ kieu.css.
+
+Câu 22. Lợi ích nào sau đây là của việc sử dụng CSS?
+A. Không cần viết thẻ HTML cho trang web.
+B. Tự động tạo nội dung cho trang web.
+*C. Dễ bảo trì, nâng cấp: khi đổi hình thức trang web chỉ cần sửa CSS.
+D. Giúp trang web không cần kết nối Internet.
+Lời giải: CSS tách hình thức khỏi nội dung nên đổi giao diện chỉ cần sửa CSS. CSS không tạo nội dung và không thay thế HTML.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho mẫu định dạng:
+```css
+h1, h2 {
+  color: navy;
+  text-align: center;
+}
+```
+a) Bộ chọn của mẫu gồm hai thẻ h1 và h2. (Đ)
+b) Vùng mô tả có hai khai báo. (Đ)
+c) Trong mẫu này, navy là một thuộc tính. (S)
+d) Nếu viết h1 h2 (không có dấu phẩy) thay cho h1, h2 thì kết quả không thay đổi. (S)
+Lời giải: a) h1, h2 là hai bộ chọn dùng chung định dạng. b) Có hai khai báo color và text-align. c) navy là giá trị của thuộc tính color. d) h1 h2 chỉ chọn h2 nằm trong h1, kết quả khác hẳn.
+
+Câu 2. Trong trang web có dòng mã:
+```html
+<p style="color: red; font-size: 20px;">Thông báo quan trọng</p>
+```
+a) Đây là cách thiết lập CSS nội tuyến. (Đ)
+b) Định dạng này áp dụng cho mọi thẻ p của trang web. (S)
+c) Thuộc tính style ở đây chứa hai khai báo. (Đ)
+d) Nếu có 50 đoạn văn được định dạng theo cách này, muốn đổi màu cho cả 50 đoạn phải sửa ở 50 chỗ. (Đ)
+Lời giải: a) Định dạng viết trong thuộc tính style của thẻ. b) Chỉ áp dụng cho chính thẻ p này. c) color và font-size. d) Đó là nhược điểm của CSS nội tuyến; dùng CSS trong hoặc ngoài thì chỉ sửa một chỗ.
+
+Câu 3. Bạn Bình làm website cho lớp 12A gồm 10 trang và muốn các trang có cùng phong cách trình bày.
+a) Bình nên dùng CSS ngoài, đặt các mẫu định dạng trong một tệp .css. (Đ)
+b) Mỗi trang cần có thẻ link trỏ tới tệp .css đó. (Đ)
+c) Thẻ link nên đặt ở cuối phần body của mỗi trang. (S)
+d) Tên tệp .css bắt buộc phải trùng với tên trang HTML. (S)
+Lời giải: a), b) Dùng chung một tệp CSS ngoài, mỗi trang có thẻ link tới tệp đó. c) Thẻ link đặt trong phần tử head. d) Tệp .css đặt tên tuỳ ý, chỉ cần href ghi đúng đường dẫn.
+
+Câu 4. So sánh các kiểu định dạng (Style) trong phần mềm soạn thảo văn bản với CSS của trang web:
+a) Cả hai đều là các mẫu định dạng có sẵn, áp dụng được cho nhiều phần của văn bản. (Đ)
+b) Ở cả hai, khi sửa một mẫu thì mọi phần đang áp dụng mẫu đó đều thay đổi theo. (Đ)
+c) Mỗi mẫu CSS chỉ định dạng được một phần tử duy nhất trên trang. (S)
+d) Cả hai đều giúp văn bản hoặc trang web có phong cách trình bày thống nhất. (Đ)
+Lời giải: a), b), d) Đúng: Style và CSS đều là mẫu định dạng dùng chung, sửa mẫu thì các phần áp dụng đổi theo, giúp trình bày thống nhất. c) Một mẫu CSS áp dụng cho mọi phần tử phù hợp với bộ chọn.

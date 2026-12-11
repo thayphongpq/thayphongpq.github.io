@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 270" width="520" height="270" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<title>Hình 6.1. Ưu điểm và nhược điểm của giao tiếp trong không gian mạng</title>
+<rect width="520" height="270" fill="#fbf8f1"/>
+<text x="260" y="24" font-size="15" fill="#17283b" text-anchor="middle" font-weight="700">Giao tiếp trong không gian mạng</text>
+<rect x="12" y="38" width="240" height="220" rx="8" fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5"/>
+<text x="132" y="62" font-size="15" fill="#0b7a75" text-anchor="middle" font-weight="700">Ưu điểm</text>
+<g fill="#fff" stroke="#0b7a75"><rect x="24" y="74" width="216" height="38" rx="5"/><rect x="24" y="118" width="216" height="38" rx="5"/><rect x="24" y="162" width="216" height="38" rx="5"/><rect x="24" y="206" width="216" height="38" rx="5"/></g>
+<g fill="#17283b" text-anchor="middle">
+<text x="132" y="98">Thuận tiện, mọi lúc, mọi nơi</text>
+<text x="132" y="142">Tiết kiệm thời gian, chi phí</text>
+<text x="132" y="186">Mở rộng kết nối xã hội</text>
+<text x="132" y="230">Công cụ giao tiếp đa dạng</text>
+</g>
+<rect x="268" y="38" width="240" height="220" rx="8" fill="#fff4e5" stroke="#b45309" stroke-width="1.5"/>
+<text x="388" y="62" font-size="15" fill="#b45309" text-anchor="middle" font-weight="700">Nhược điểm</text>
+<g fill="#fff" stroke="#b45309"><rect x="280" y="74" width="216" height="38" rx="5"/><rect x="280" y="118" width="216" height="38" rx="5"/><rect x="280" y="162" width="216" height="38" rx="5"/><rect x="280" y="206" width="216" height="38" rx="5"/></g>
+<g fill="#17283b" text-anchor="middle">
+<text x="388" y="98">Thiếu tín hiệu phi ngôn ngữ</text>
+<text x="388" y="136" font-size="12">Nguy cơ về bảo mật</text><text x="388" y="150" font-size="12">và quyền riêng tư</text>
+<text x="388" y="180" font-size="12">Quan hệ cá nhân kém</text><text x="388" y="194" font-size="12">gắn bó, chặt chẽ</text>
+<text x="388" y="224" font-size="12">Dễ bị ảnh hưởng bởi</text><text x="388" y="238" font-size="12">sự cố kĩ thuật</text>
+</g>
+</svg>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 7. HTML và cấu trúc trang web – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 7</small>HTML và cấu trúc trang web</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, và bài giảng của thầy. Ví dụ trang “Lớp 12A1” do trang web soạn để minh hoạ, thay cho tệp trong Hình 7.1 của SGK; số hiệu hình trên trang này có thể khác SGK.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết HTML là ngôn ngữ đánh dấu siêu văn bản dùng để tạo trang web; phân biệt được thẻ HTML và phần tử HTML.</li>
+  <li>Biết cấu trúc cơ bản của một tệp HTML và mô tả được cấu trúc đó dưới dạng cây.</li>
+  <li>Soạn thảo được tệp HTML đơn giản bằng Notepad hoặc phần mềm soạn thảo chuyên nghiệp, lưu và xem được trên trình duyệt.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Hằng ngày em xem rất nhiều trang web trên trình duyệt. Theo em, trang web được tạo ra từ đâu? Trình duyệt “đọc” cái gì để hiển thị được tiêu đề, đoạn văn, hình ảnh đúng vị trí và đúng kiểu chữ?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Mỗi trang web là một <b>tệp văn bản</b> viết bằng ngôn ngữ <b>HTML</b>: nội dung được “đánh dấu” bằng các thẻ cho biết đâu là tiêu đề, đâu là đoạn văn, đâu là ảnh,... Trình duyệt đọc tệp đó, hiểu các thẻ rồi hiển thị nội dung theo đúng định dạng. Muốn xem tệp nguồn của một trang, trong trình duyệt nhấn <b>Ctrl + U</b> (View page source). Ngoài HTML, trang web hiện đại còn dùng CSS để trang trí và JavaScript để tạo tương tác.</p></details></div>
+
+<h2>1. Trang web và HTML</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Quan sát tệp nguồn của một trang web.</b> Dưới đây là tệp nguồn <code>lop12a1.html</code> và trang web tương ứng khi mở bằng trình duyệt (Hình 7.3). Em hãy tìm các cặp dấu <code>&lt; &gt;</code>, cho biết phần nào hiện lên trang web, phần nào không.
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Trang của em&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Lớp 12A1&lt;/h1&gt;
+  &lt;p&gt;Chào mừng các bạn đến với trang web của lớp.&lt;/p&gt;
+  &lt;hr&gt;
+  &lt;p&gt;Năm học này lớp có &lt;b&gt;40&lt;/b&gt; học sinh.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Những gì nằm trong cặp <code>&lt; &gt;</code> là <b>thẻ</b>, không hiện lên trang; chúng cho trình duyệt biết cách trình bày phần chữ nằm giữa. Chữ “Lớp 12A1” nằm giữa <code>&lt;h1&gt;</code> và <code>&lt;/h1&gt;</code> nên hiện thành tiêu đề lớn; các câu nằm giữa <code>&lt;p&gt;…&lt;/p&gt;</code> hiện thành đoạn văn; <code>&lt;hr&gt;</code> tạo đường kẻ ngang; số 40 nằm trong <code>&lt;b&gt;</code> nên in đậm. “Trang của em” trong <code>&lt;title&gt;</code> không nằm trong vùng nội dung mà hiện trên thẻ trang của trình duyệt.</p></details></div>
+<figure class="hinh"><img src="hinh/tin12-h07-3.svg" width="520" height="250" alt="Cửa sổ trình duyệt mô phỏng. Thẻ trang ghi Trang của em, chú thích: nội dung thẻ title. Thanh địa chỉ D:/web/lop12a1.html. Vùng nội dung: tiêu đề lớn Lớp 12A1 (h1); đoạn Chào mừng các bạn đến với trang web của lớp (p); một đường kẻ ngang (hr); đoạn Năm học này lớp có 40 học sinh, số 40 in đậm (p chứa b). Ghi chú: phần head không hiện trong vùng nội dung; title hiện ở thẻ trang."><figcaption>Hình 7.3. Trang lop12a1.html hiển thị trên trình duyệt (mô phỏng)</figcaption></figure>
+
+<p><b>HTML</b> (HyperText Markup Language – <b>ngôn ngữ đánh dấu siêu văn bản</b>) là ngôn ngữ dùng để tạo trang web. Trang web viết bằng HTML gọi là <b>trang HTML</b>, được lưu thành tệp văn bản có phần mở rộng <b>.html</b> hoặc <b>.htm</b> và được hiển thị bởi <b>trình duyệt web</b>. Một trang HTML gồm các <b>phần tử HTML</b>; mỗi phần tử gồm nội dung được đánh dấu bởi các <b>thẻ HTML</b>.</p>
+
+<h3>a) Thẻ đánh dấu HTML (tag)</h3>
+<ul>
+  <li>Thẻ được viết trong cặp dấu <code>&lt;</code> và <code>&gt;</code>, ví dụ <code>&lt;p&gt;</code>. Tên thẻ <b>không phân biệt chữ hoa, chữ thường</b> (<code>&lt;P&gt;</code> và <code>&lt;p&gt;</code> như nhau), nhưng nên viết chữ thường.</li>
+  <li><b>Thẻ đôi</b> gồm thẻ bắt đầu (opening tag) và thẻ kết thúc (closing tag); thẻ kết thúc có thêm dấu <code>/</code> trước tên thẻ: <code>&lt;p&gt; … &lt;/p&gt;</code>.</li>
+  <li><b>Thẻ đơn</b> chỉ có thẻ bắt đầu: <code>&lt;hr&gt;</code> (cũng có thể viết <code>&lt;hr/&gt;</code>), <code>&lt;br&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;meta&gt;</code>.</li>
+  <li>Thẻ có thể kèm <b>thuộc tính</b> đặt trong thẻ bắt đầu, sau tên thẻ, ví dụ <code>&lt;meta charset="utf-8"&gt;</code>, <code>&lt;h1 title="Lời chào"&gt;</code>.</li>
+  <li>Các thẻ có thể <b>lồng nhau</b>: <code>&lt;body&gt;&lt;div&gt;&lt;p&gt; … &lt;/p&gt;&lt;/div&gt;&lt;/body&gt;</code>. Thẻ mở sau thì phải đóng trước.</li>
+</ul>
+
+<h3>b) Phần tử HTML (element)</h3>
+<p><b>Phần tử HTML</b> gồm thẻ và nội dung chịu tác động của thẻ:</p>
+<ul>
+  <li>Với thẻ đôi: <code>&lt;tên thẻ&gt;Nội dung&lt;/tên thẻ&gt;</code>, ví dụ <code>&lt;h1&gt;Trang web và HTML&lt;/h1&gt;</code>.</li>
+  <li>Với thẻ đơn: chỉ gồm thẻ, ví dụ <code>&lt;hr&gt;</code>.</li>
+  <li>Phần tử lồng nhau: nội dung của phần tử cha chứa phần tử con, ví dụ <code>&lt;head&gt;&lt;title&gt;Tên trang web&lt;/title&gt;&lt;/head&gt;</code>.</li>
+</ul>
+<p>Một tệp HTML là tập hợp các phần tử HTML. Trình duyệt hiển thị nội dung theo đúng định dạng mà các thẻ quy định.</p>
+<figure class="hinh"><img src="hinh/tin12-h07-1.svg" width="520" height="250" alt="Dòng ghi chú: trong thẻ bắt đầu, title là tên thuộc tính, &quot;Lời chào&quot; là giá trị thuộc tính. Ba ô liền nhau: &lt;h1 title=&quot;Lời chào&quot;&gt; là thẻ bắt đầu (thẻ mở); Xin chào các bạn là nội dung; &lt;/h1&gt; là thẻ kết thúc. Ngoặc bên dưới bao cả ba: phần tử HTML bằng thẻ bắt đầu cộng nội dung cộng thẻ kết thúc. Khung dưới: &lt;hr&gt; là thẻ đơn, chỉ có thẻ bắt đầu, không có thẻ kết thúc; ví dụ &lt;br&gt; xuống dòng, &lt;img&gt; chèn ảnh, &lt;meta&gt; thông tin về trang."><figcaption>Hình 7.1. Cấu tạo của một phần tử HTML</figcaption></figure>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Tệp <code>lop12a1.html</code> ở Hoạt động 1 có bao nhiêu phần tử HTML? Kể tên.</li>
+  <li>Nêu sự giống và khác nhau giữa thẻ HTML và phần tử HTML.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Có <b>10</b> phần tử: html, head, meta, title, body, h1, p, hr, p, b. Dòng <code>&lt;!DOCTYPE html&gt;</code> chỉ là khai báo kiểu tài liệu cho trình duyệt, không phải phần tử. Chú ý: một phần tử thẻ đôi được đếm một lần (gồm cả thẻ mở và thẻ đóng).</p>
+<p>2. <b>Giống nhau:</b> đều là thành phần cơ bản của trang HTML, dùng để định dạng nội dung trang web. <b>Khác nhau:</b> thẻ là từ khoá của ngôn ngữ HTML viết trong <code>&lt; &gt;</code>, xác định một kiểu định dạng cụ thể; phần tử gồm thẻ và nội dung chịu tác động của thẻ, là đơn vị tạo nên trang web.</p></details>
+
+<h2>2. Cấu trúc cơ bản của một tệp HTML</h2>
+<p>Mọi tệp HTML đều có khung chung như sau:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;Tên trang web&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    Nội dung hiển thị trên trang web
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<div class="bang"><table>
+  <tr><th>Thành phần</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td>Khai báo tài liệu là HTML (phiên bản HTML5), đặt ở dòng đầu tiên</td></tr>
+  <tr><td><code>&lt;html&gt; … &lt;/html&gt;</code></td><td>Phần tử <b>gốc</b>, chứa toàn bộ trang</td></tr>
+  <tr><td><code>&lt;head&gt; … &lt;/head&gt;</code></td><td>Phần đầu: thông tin về trang, không hiện trong vùng nội dung</td></tr>
+  <tr><td><code>&lt;meta charset="utf-8"&gt;</code></td><td>Khai báo bảng mã UTF-8 để hiển thị đúng chữ tiếng Việt</td></tr>
+  <tr><td><code>&lt;title&gt; … &lt;/title&gt;</code></td><td>Tên trang, hiện trên thẻ trang (tab) của trình duyệt</td></tr>
+  <tr><td><code>&lt;body&gt; … &lt;/body&gt;</code></td><td>Phần thân: chứa mọi nội dung hiển thị trên trang</td></tr>
+</table></div>
+<p>Các phần tử lồng nhau tạo thành <b>cấu trúc hình cây</b>: gốc cây là phần tử <code>&lt;html&gt;</code>; phần tử chứa phần tử khác là <b>cha</b>, phần tử nằm trực tiếp bên trong là <b>con</b>. Trình duyệt cũng lưu trang web dưới dạng cây như vậy.</p>
+<figure class="hinh"><img src="hinh/tin12-h07-2.svg" width="520" height="260" alt="Sơ đồ cây. Gốc là html. html có hai con là head và body. head có hai con là meta và title. body có bốn con là h1, p, hr, p; phần tử p cuối có một con là b. Chú thích: head chứa thông tin về trang, không hiện trong nội dung trang; body là nội dung hiển thị trên trình duyệt. Nối trực tiếp là quan hệ cha – con: body là cha của h1, p, hr, p."><figcaption>Hình 7.2. Cây các phần tử HTML của tệp lop12a1.html</figcaption></figure>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Vẽ sơ đồ cây của đoạn văn bản HTML sau:
+<pre><code>&lt;p&gt;Trời &lt;b&gt;xanh&lt;/b&gt;, mây &lt;i&gt;trắng&lt;/i&gt;, nắng &lt;u&gt;vàng&lt;/u&gt;.&lt;/p&gt;</code></pre></li>
+  <li>Cây HTML có bao nhiêu phần tử gốc?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Phần tử <b>p</b> là cha, có ba con ngang hàng nhau là <b>b</b>, <b>i</b>, <b>u</b>:</p>
+<pre class="ket-qua">      p
+   /  |  \
+  b   i   u</pre>
+<p>Nếu viết lồng <code>&lt;p&gt;&lt;b&gt;&lt;i&gt;&lt;u&gt;chữ&lt;/u&gt;&lt;/i&gt;&lt;/b&gt;&lt;/p&gt;</code> thì cây là một nhánh dọc: p → b → i → u (u là con của i, i là con của b).</p>
+<p>2. Có đúng <b>một</b> phần tử gốc là <code>&lt;html&gt;</code>.</p></details>
+
+<div class="chu-y"><ul>
+  <li>Quên thẻ kết thúc hoặc gõ thiếu dấu <code>/</code>, ví dụ <code>&lt;h1&gt;Tiêu đề&lt;h1&gt;</code>: cả phần sau cũng bị hiện thành chữ to.</li>
+  <li>Đóng thẻ sai thứ tự: <code>&lt;b&gt;&lt;i&gt;chữ&lt;/b&gt;&lt;/i&gt;</code>. Phải đóng thẻ mở sau trước: <code>&lt;b&gt;&lt;i&gt;chữ&lt;/i&gt;&lt;/b&gt;</code>.</li>
+  <li>Thiếu <code>&lt;meta charset="utf-8"&gt;</code> hoặc lưu tệp không phải UTF-8: chữ tiếng Việt bị lỗi thành kí tự lạ.</li>
+  <li>Đặt nội dung cần hiển thị vào <code>&lt;head&gt;</code>: nội dung không hiện ra đúng chỗ. Nội dung trang phải nằm trong <code>&lt;body&gt;</code>.</li>
+  <li>Lưu tệp bằng Notepad thành <b>trang.html.txt</b> (vì để Save as type là Text Documents): trình duyệt không mở như trang web.</li>
+</ul></div>
+
+<h2>3. Phần mềm soạn thảo HTML</h2>
+<h3>a) Phần mềm Notepad</h3>
+<p>Notepad có sẵn trong Windows, đủ để soạn trang HTML:</p>
+<p><b>Bước 1:</b> Khởi động Notepad, gõ nội dung tệp HTML.</p>
+<p><b>Bước 2:</b> Chọn <b>File → Save As</b>; ở <b>Save as type</b> chọn <b>All Files (*.*)</b>, ở <b>File name</b> gõ tên có đuôi <b>.html</b>, ví dụ <code>lop12a1.html</code>; ở <b>Encoding</b> chọn <b>UTF-8</b>; nháy <b>Save</b>.</p>
+<p><b>Bước 3:</b> Nháy đúp vào tệp vừa lưu (hoặc kéo thả tệp vào cửa sổ trình duyệt) để xem kết quả. Sửa tệp trong Notepad, lưu lại rồi nhấn <b>F5</b> ở trình duyệt để xem thay đổi.</p>
+<h3>b) Phần mềm soạn thảo HTML chuyên nghiệp nguồn mở</h3>
+<p>Ví dụ: <b>Notepad++</b>, <b>Sublime Text</b>, Visual Studio Code. Các phần mềm này <b>tô màu</b> thẻ, thuộc tính, nội dung khác nhau; đánh số dòng; <b>gợi ý, tự hoàn thành</b> tên thẻ; tự thêm thẻ kết thúc; giúp phát hiện lỗi nhanh hơn.</p>
+<h3>c) Trang web hỗ trợ soạn thảo HTML trực tuyến</h3>
+<p>Một số trang web cho phép gõ mã HTML ở một khung và xem ngay kết quả ở khung bên cạnh mà không cần cài phần mềm, ví dụ trình soạn thảo thử (Tryit Editor) của W3Schools, CodePen, JSFiddle, JS Bin. Cần có kết nối Internet.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Xếp các tên sau vào hai nhóm: phần mềm soạn thảo HTML và trình duyệt web: a) Notepad; b) Opera; c) Sublime Text; d) Chrome; e) Cốc Cốc; f) Notepad++; g) Firefox; h) Microsoft Edge.</li>
+  <li>Em có nhận xét gì về sự khác biệt khi soạn thảo HTML giữa các phần mềm chuyên nghiệp (Notepad++, Sublime Text) và phần mềm soạn thảo văn bản thông thường (Notepad)?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Phần mềm soạn thảo HTML: <b>a, c, f</b> (Notepad, Sublime Text, Notepad++). Trình duyệt web: <b>b, d, e, g, h</b> (Opera, Chrome, Cốc Cốc, Firefox, Microsoft Edge).</p>
+<p>2. Notepad chỉ hiện chữ đen trắng, không hỗ trợ gì thêm. Phần mềm chuyên nghiệp tự tô màu thẻ và thuộc tính, đánh số dòng, gợi ý và tự điền thẻ, tự đóng thẻ, có thể thu gọn từng khối mã,... nên soạn nhanh hơn và ít lỗi hơn.</p></details>
+
+<div class="ghi-nho"><ul>
+  <li>HTML là ngôn ngữ đánh dấu siêu văn bản dùng để tạo trang web; tệp HTML có đuôi .html hoặc .htm, được hiển thị bởi trình duyệt.</li>
+  <li>Thẻ viết trong <code>&lt; &gt;</code>; thẻ đôi <code>&lt;p&gt;…&lt;/p&gt;</code>, thẻ đơn <code>&lt;hr&gt;</code>; thẻ có thể có thuộc tính và lồng nhau.</li>
+  <li>Phần tử HTML = thẻ + nội dung chịu tác động của thẻ.</li>
+  <li>Cấu trúc: <code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code> gồm <code>&lt;head&gt;</code> (meta, title) và <code>&lt;body&gt;</code> (nội dung). Cây HTML có một gốc là html.</li>
+  <li>Soạn bằng Notepad (lưu đuôi .html, bảng mã UTF-8), Notepad++, Sublime Text hoặc trình soạn thảo trực tuyến.</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Tìm ví dụ về phần tử HTML không thể lồng, tức là không thể có quan hệ cha – con trong cây thông tin của trang web.</li>
+  <li>Chọn một văn bản đơn giản. Soạn thảo tệp HTML để hiển thị nội dung văn bản đó. Vẽ cây thông tin các phần tử HTML của trang web vừa soạn thảo.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Ví dụ:</p>
+<ul>
+  <li><code>&lt;head&gt;</code> và <code>&lt;body&gt;</code>: là hai con ngang hàng của html, không phần tử nào được nằm trong phần tử kia.</li>
+  <li>Đoạn văn <code>&lt;p&gt;</code> không chứa được đoạn văn <code>&lt;p&gt;</code> khác hay tiêu đề <code>&lt;h1&gt;</code>…<code>&lt;h6&gt;</code>; ngược lại tiêu đề cũng không chứa đoạn văn. Nếu viết <code>&lt;p&gt;A&lt;p&gt;B&lt;/p&gt;&lt;/p&gt;</code>, trình duyệt tự tách thành hai đoạn ngang hàng.</li>
+  <li>Các phần tử thẻ đơn như <code>&lt;hr&gt;</code>, <code>&lt;br&gt;</code>, <code>&lt;img&gt;</code> không có nội dung nên không thể là cha của phần tử nào.</li>
+</ul>
+<p>(Các thẻ định dạng chữ như b, i, u thì lồng được vào nhau, như ví dụ cây p → b → i → u ở trên.)</p>
+<p>2. Ví dụ với bài ca dao:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Ca dao Việt Nam&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h3&gt;Ca dao Việt Nam&lt;/h3&gt;
+  &lt;p&gt;
+    Trong đầm gì đẹp bằng sen&lt;br&gt;
+    Lá xanh bông trắng lại chen nhị vàng&lt;br&gt;
+    Nhị vàng bông trắng lá xanh&lt;br&gt;
+    Gần bùn mà chẳng hôi tanh mùi bùn
+  &lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p>Cây thông tin: html có hai con head và body; head có hai con meta và title; body có hai con h3 và p; p có ba con là ba phần tử br.</p>
+<pre class="ket-qua">            html
+         /        \
+      head         body
+     /    \       /    \
+  meta   title   h3     p
+                      / | \
+                    br  br  br</pre>
+<p class="trang-sgk">Trong bài giảng có dùng thêm thuộc tính <code>align="center"</code> để căn giữa. Thuộc tính này đã cũ, HTML5 khuyên dùng CSS (học ở các bài sau) để căn lề; trình duyệt hiện nay vẫn hiểu.</p></details>
+
+<h2>5. Vận dụng</h2>
+<ol>
+  <li>Em hãy tìm trên mạng các trang web hỗ trợ soạn thảo HTML trực tuyến.</li>
+  <li>Sử dụng phần mềm soạn thảo HTML, soạn trang web “Lịch sử phát triển HTML” gồm một tiêu đề, vài đoạn văn và một hình ảnh. Thẻ chèn ảnh có dạng <code>&lt;img src="tên tệp ảnh"&gt;</code>, trong đó “tên tệp ảnh” là đường dẫn tới tệp ảnh cần đưa lên trang.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Ví dụ: W3Schools Tryit Editor, CodePen, JSFiddle, JS Bin, Replit. Khi dùng, không đưa thông tin cá nhân vào mã đăng công khai.</p>
+<p>2. Đặt tệp ảnh <code>lichsu-html.png</code> cùng thư mục với tệp HTML:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Lịch sử phát triển HTML&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Lịch sử phát triển HTML&lt;/h1&gt;
+  &lt;p&gt;HTML do nhà vật lí Tim Berners-Lee đề xuất khi làm việc tại
+  trung tâm nghiên cứu hạt nhân châu Âu CERN, cuối những năm 1980.&lt;/p&gt;
+  &lt;p&gt;Ý tưởng ban đầu là tạo một chuẩn chung để trình bày và chia sẻ
+  các văn bản liên kết với nhau, gọi là siêu văn bản (hypertext).&lt;/p&gt;
+  &lt;img src="lichsu-html.png" alt="Sơ đồ ý tưởng siêu văn bản"&gt;
+  &lt;p&gt;Năm 1991, tài liệu đầu tiên mô tả các thẻ HTML được công bố.
+  Phiên bản HTML5 được công nhận là chuẩn chính thức năm 2014.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p>Thuộc tính <code>alt</code> là dòng chữ thay thế khi ảnh không hiện được. Nếu ảnh không hiện, kiểm tra tên tệp (kể cả đuôi .png hay .jpg) và vị trí tệp ảnh.</p>
+<p class="trang-sgk">Gợi ý của SGK viết thẻ ảnh là <code>&lt;image src="…"&gt;</code>; tên thẻ chuẩn trong HTML là <code>&lt;img&gt;</code> (trình duyệt tự hiểu image thành img, nhưng nên viết đúng img).</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>HTML là viết tắt của cụm từ nào? Dùng để làm gì?</li>
+  <li>Tệp HTML có phần mở rộng gì? Phần mềm nào hiển thị trang HTML?</li>
+  <li>Thẻ đôi và thẻ đơn khác nhau thế nào? Cho ví dụ.</li>
+  <li>Phần tử <code>&lt;title&gt;Ôn tập&lt;/title&gt;</code> gồm những thành phần nào?</li>
+  <li>Nêu vai trò của phần head và phần body trong tệp HTML.</li>
+  <li>Dòng <code>&lt;meta charset="utf-8"&gt;</code> dùng để làm gì?</li>
+  <li>Trong đoạn <code>&lt;body&gt;&lt;h1&gt;A&lt;/h1&gt;&lt;p&gt;B &lt;i&gt;C&lt;/i&gt;&lt;/p&gt;&lt;/body&gt;</code>, phần tử nào là cha của i? body có mấy con?</li>
+  <li>Khi lưu tệp HTML bằng Notepad cần chú ý gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>HyperText Markup Language – ngôn ngữ đánh dấu siêu văn bản; dùng để tạo trang web.</li>
+  <li>.html hoặc .htm; trình duyệt web (Chrome, Edge, Firefox, Cốc Cốc,...).</li>
+  <li>Thẻ đôi có thẻ bắt đầu và thẻ kết thúc, ví dụ <code>&lt;p&gt;…&lt;/p&gt;</code>; thẻ đơn chỉ có thẻ bắt đầu, ví dụ <code>&lt;hr&gt;</code>, <code>&lt;br&gt;</code>.</li>
+  <li>Thẻ bắt đầu <code>&lt;title&gt;</code>, nội dung “Ôn tập”, thẻ kết thúc <code>&lt;/title&gt;</code>.</li>
+  <li>head chứa thông tin về trang (bảng mã, tên trang,...), không hiện trong vùng nội dung; body chứa nội dung hiển thị trên trang.</li>
+  <li>Khai báo bảng mã UTF-8 để trình duyệt hiển thị đúng chữ tiếng Việt.</li>
+  <li>p là cha của i; body có 2 con là h1 và p.</li>
+  <li>Đặt tên có đuôi .html, chọn Save as type là All Files, Encoding là UTF-8.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai06.html">← Bài 6. Giao tiếp và ứng xử trong không gian mạng</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 7 ›</a>
+  <a href="tin12-bai08.html">Bài 8. Định dạng văn bản →</a>
+</nav>
+</main>
+</body>
+</html>

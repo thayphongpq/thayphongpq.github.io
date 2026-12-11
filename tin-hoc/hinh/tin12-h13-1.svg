@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 13.1. Cấu trúc một mẫu định dạng CSS: bộ chọn và vùng mô tả gồm các cặp thuộc tính: giá trị</title>
+<rect width="520" height="240" fill="#fbf8f1"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6877"/></marker></defs>
+<text x="260" y="22" font-size="15" fill="#0b7a75" text-anchor="middle" font-weight="700">Cấu trúc một mẫu định dạng CSS</text>
+<text x="240" y="48" font-size="13" fill="#17283b" text-anchor="end" font-weight="700">thuộc tính</text>
+<text x="262" y="48" font-size="13" fill="#17283b" font-weight="700">giá trị</text>
+<rect x="170" y="58" width="220" height="114" rx="8" fill="#10263a"/>
+<text x="186" y="84" font-size="15" fill="#ffd479" font-family="Consolas, Courier New, monospace">h1 {</text>
+<text x="206" y="112" font-size="15" fill="#e8f1f8" font-family="Consolas, Courier New, monospace">color: red;</text>
+<text x="206" y="138" font-size="15" fill="#e8f1f8" font-family="Consolas, Courier New, monospace">text-align: center;</text>
+<text x="186" y="162" font-size="15" fill="#ffd479" font-family="Consolas, Courier New, monospace">}</text>
+<line x1="228" y1="54" x2="228" y2="96" stroke="#17283b" stroke-width="1.2" marker-end="url(#m)"/>
+<line x1="282" y1="54" x2="282" y2="96" stroke="#17283b" stroke-width="1.2" marker-end="url(#m)"/>
+<text x="20" y="76" font-size="13" fill="#b45309" font-weight="700">Bộ chọn</text>
+<text x="20" y="92" font-size="12" fill="#5b6877">(selector)</text>
+<text x="20" y="110" font-size="12" fill="#5b6877">chọn phần tử</text>
+<text x="20" y="126" font-size="12" fill="#5b6877">cần định dạng</text>
+<line x1="104" y1="79" x2="180" y2="79" stroke="#b45309" stroke-width="1.5" marker-end="url(#m)"/>
+<path d="M400 66 q10 0 10 10 v28 q0 8 8 10 q-8 2 -8 10 v28 q0 10 -10 10" fill="none" stroke="#0b7a75" stroke-width="1.5"/>
+<text x="424" y="104" font-size="13" fill="#0b7a75" font-weight="700">Vùng mô tả</text>
+<text x="424" y="122" font-size="12" fill="#5b6877">(declaration</text>
+<text x="424" y="138" font-size="12" fill="#5b6877">block)</text>
+<text x="260" y="200" font-size="12.5" fill="#17283b" text-anchor="middle">Mỗi khai báo có dạng  thuộc tính: giá trị;</text>
+<text x="260" y="222" font-size="12.5" fill="#5b6877" text-anchor="middle">Các khai báo đặt trong cặp ngoặc nhọn { }, cách nhau bởi dấu ;</text>
+</svg>

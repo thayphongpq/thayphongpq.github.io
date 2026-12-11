@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 4. Giao thức mạng – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 2. Mạng máy tính và Internet</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 4</small>Giao thức mạng</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống. Bài tiếp theo của Bài 3. Một số thiết bị mạng thông dụng.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết được giao thức mạng là gì, nêu được vai trò của giao thức mạng qua ví dụ giao thức Ethernet.</li>
+  <li>Biết được nội dung và ý nghĩa của bộ giao thức TCP/IP: giao thức IP (địa chỉ IP, định tuyến) và giao thức TCP (cổng ứng dụng, chia gói, xác nhận).</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Hai người muốn nói chuyện được với nhau thì phải dùng chung một ngôn ngữ và theo những phép tắc nhất định: chào hỏi, lần lượt người nói người nghe, hỏi lại khi nghe không rõ,... Các máy tính, thiết bị trong mạng do nhiều hãng khác nhau sản xuất, chạy những hệ điều hành khác nhau. Theo em, làm thế nào để chúng "hiểu" nhau và trao đổi dữ liệu được với nhau?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Mọi thiết bị phải cùng tuân theo một bộ quy tắc chung về cách đánh địa chỉ, cách đóng gói dữ liệu, cách gửi, nhận, kiểm tra lỗi, gửi lại khi bị lỗi,... Bộ quy tắc chung đó gọi là <b>giao thức mạng</b>. Nhờ dùng chung giao thức, thiết bị của các hãng khác nhau vẫn giao tiếp được với nhau.</p></details></div>
+
+<h2>1. Giao thức mạng</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Tìm hiểu giao thức Ethernet.</b> Ethernet là giao thức được dùng phổ biến trong mạng LAN có dây. Hãy đọc các quy định chính của Ethernet dưới đây và cho biết mỗi quy định giúp ích gì cho việc truyền dữ liệu.
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Địa chỉ MAC giúp xác định đúng máy gửi, máy nhận; chia dữ liệu thành khung có độ dài xác định giúp truyền, kiểm tra và gửi lại từng phần nhỏ; mã kiểm tra giúp phát hiện dữ liệu bị lỗi để yêu cầu gửi lại; kiểm tra đường truyền trước khi gửi giúp tránh xung đột tín hiệu. Tất cả nhằm truyền dữ liệu chính xác, tin cậy và hiệu quả.</p></details></div>
+
+<p>Một số quy định chính của giao thức Ethernet:</p>
+<ul>
+  <li><b>Địa chỉ</b>: mỗi thiết bị tham gia mạng phải có một <b>địa chỉ MAC</b> gắn với card mạng (ví dụ 18-03-73-95-D1-1A). Địa chỉ MAC dài 6 byte, thường viết thành 6 cặp chữ số hệ hexa.</li>
+  <li><b>Truyền dữ liệu</b>: dữ liệu được truyền trong mạng cục bộ căn cứ vào địa chỉ MAC của nơi nhận.</li>
+  <li><b>Khung truyền dữ liệu</b>: dữ liệu được truyền theo từng gói (khung – frame) có độ dài xác định.</li>
+  <li><b>Mã kiểm tra</b>: dữ liệu chuyển đi có kèm mã kiểm tra để nơi nhận phát hiện lỗi; nếu có lỗi sẽ yêu cầu gửi lại dữ liệu.</li>
+  <li><b>Xử lí xung đột tín hiệu</b>: thiết bị kiểm tra xem đường truyền có đang được sử dụng hay không trước khi bắt đầu truyền dữ liệu.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin12-h04-1.svg" width="520" height="300" alt="Máy A có MAC 18-03-73-95-D1-1A gửi tới máy B có MAC 94-39-E5-DE-B1-F1, ghi chú gửi theo địa chỉ MAC. Bên dưới là một khung dữ liệu (frame) có độ dài xác định gồm bốn phần liền nhau: MAC nhận 94-39-..., MAC gửi 18-03-..., Dữ liệu (một phần thông tin), Mã kiểm tra để phát hiện lỗi. Hai dòng chú thích: trước khi truyền kiểm tra đường truyền có đang bận không để tránh xung đột; nơi nhận tính lại mã kiểm tra, nếu thấy lỗi thì yêu cầu gửi lại khung đó. Dòng cuối: sơ đồ giản lược, không vẽ đủ các trường của khung Ethernet."><figcaption>Minh hoạ: khung dữ liệu và địa chỉ MAC trong Ethernet (sơ đồ giản lược)</figcaption></figure>
+
+<p><b>Giao thức mạng</b> là tập hợp các quy định về cách thức giao tiếp để truyền dữ liệu giữa các đối tượng tham gia mạng. Các quy định này liên quan tới định dạng, ý nghĩa và cách xử lí dữ liệu, nhằm đảm bảo việc gửi và nhận được thực hiện <b>chính xác, tin cậy và hiệu quả</b>.</p>
+
+<p>Một số giao thức mạng phổ biến:</p>
+<div class="bang"><table>
+  <tr><th>Giao thức</th><th>Công dụng</th></tr>
+  <tr><td>HTTP, HTTPS</td><td>Truyền tải dữ liệu trên web (HTTPS có mã hoá, bảo mật)</td></tr>
+  <tr><td>FTP</td><td>Truyền tệp (tải tệp lên, tải tệp về máy chủ)</td></tr>
+  <tr><td>TCP, UDP</td><td>Điều khiển việc truyền dữ liệu giữa các ứng dụng trong mạng (TCP tin cậy; UDP nhanh nhưng không đảm bảo)</td></tr>
+  <tr><td>IP</td><td>Đánh địa chỉ và định tuyến dữ liệu trong mạng</td></tr>
+  <tr><td>SMTP</td><td>Gửi thư điện tử</td></tr>
+  <tr><td>POP3, IMAP</td><td>Nhận thư điện tử</td></tr>
+  <tr><td>SSH</td><td>Truy cập, điều khiển máy tính từ xa một cách an toàn</td></tr>
+  <tr><td>DNS</td><td>Chuyển đổi tên miền (như vnexpress.net) thành địa chỉ IP</td></tr>
+</table></div>
+
+<div class="ghi-nho"><ul>
+  <li>Giao thức mạng là tập hợp các quy định về cách thức giao tiếp để truyền dữ liệu giữa các đối tượng tham gia mạng.</li>
+  <li>Giao thức tạo ra một cơ chế chuẩn để các thiết bị, hệ thống khác nhau trong mạng giao tiếp và làm việc với nhau chính xác, tin cậy, hiệu quả.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Giao thức mạng là gì?</li>
+  <li>Nêu ý nghĩa của giao thức mạng.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Giao thức mạng là tập hợp các quy định về cách thức giao tiếp để truyền dữ liệu giữa các đối tượng tham gia mạng (về định dạng, ý nghĩa và cách xử lí dữ liệu).</p>
+<p>2. Giao thức mạng tạo ra một cơ chế chuẩn để các thiết bị và hệ thống trong mạng (dù của nhiều hãng, nhiều hệ điều hành khác nhau) có thể giao tiếp và làm việc với nhau, đảm bảo việc gửi, nhận dữ liệu chính xác, tin cậy và hiệu quả.</p></details>
+
+<h2>2. Giao thức TCP/IP</h2>
+<p>Internet là mạng của rất nhiều mạng. Để dữ liệu đi được từ một máy tới một máy bất kì trên Internet, người ta dùng bộ giao thức <b>TCP/IP</b>, trong đó hai giao thức quan trọng nhất là <b>IP</b> (Internet Protocol) và <b>TCP</b> (Transmission Control Protocol).</p>
+
+<h3>a) Giao thức IP</h3>
+<p><b>Nội dung</b> của giao thức IP gồm hai phần chính:</p>
+<ul>
+  <li><b>Thiết lập địa chỉ IP</b> cho các thiết bị tham gia mạng.</li>
+  <li><b>Định tuyến</b> để dữ liệu có thể đi từ thiết bị gửi đến thiết bị nhận.</li>
+</ul>
+<p><b>Địa chỉ IP.</b> Địa chỉ MAC chỉ dùng được trong một mạng cục bộ, không đủ để tìm đường trên Internet. Vì vậy mỗi thiết bị còn được gán một <b>địa chỉ IP</b>:</p>
+<div class="bang"><table>
+  <tr><th>Loại địa chỉ</th><th>Mô tả</th></tr>
+  <tr><td>Địa chỉ MAC</td><td>6 byte, gắn với phần cứng (card mạng), không thay đổi</td></tr>
+  <tr><td>Địa chỉ IPv4</td><td>4 byte (32 bit, khoảng hơn 4 tỉ địa chỉ), được gán cho thiết bị, có thể thay đổi (gán lại). Viết thành 4 số thập phân từ 0 đến 255, ngăn cách bởi dấu chấm, ví dụ 192.168.1.10</td></tr>
+  <tr><td>Địa chỉ IPv6</td><td>16 byte (128 bit), dần thay thế IPv4 để cung cấp đủ địa chỉ cho mọi thiết bị trên toàn cầu</td></tr>
+</table></div>
+<p>Mỗi số trong địa chỉ IPv4 ứng với 1 byte (8 bit). Ví dụ địa chỉ 192.168.1.10 ở dạng nhị phân là:</p>
+<pre><code>192      . 168      . 1        . 10
+11000000 . 10101000 . 00000001 . 00001010</code></pre>
+<p>Các thiết bị trong cùng một mạng LAN có chung phần đầu của địa chỉ (phần mạng). Ví dụ mạng 192.168.1.0/24 (mặt nạ mạng 255.255.255.0) có 3 byte đầu là phần mạng; các máy trong mạng được đánh địa chỉ từ 192.168.1.1 đến 192.168.1.254.</p>
+
+<p><b>Định tuyến.</b> Khi gửi dữ liệu tới một mạng khác, gói dữ liệu được gửi tới router. Mỗi router có một <b>bảng định tuyến</b> cho biết muốn tới mạng nào thì chuyển gói ra cổng nào. Router đọc địa chỉ IP đích trong gói, tra bảng rồi chuyển gói tới router tiếp theo, cứ thế cho tới mạng đích. Bảng định tuyến có thể do người quản trị khai báo sẵn (<b>định tuyến tĩnh</b>) hoặc do các router tự trao đổi thông tin để cập nhật, tự tìm đường khác khi một đường bị hỏng (<b>định tuyến động</b>).</p>
+<figure class="hinh"><img src="hinh/tin12-h04-2.svg" width="520" height="340" alt="Ba router nối nhau thành hàng ngang: Router 1 (10.10.10.1), Router 2 (20.20.20.1), Router 3 (30.30.30.1). Mỗi router nối xuống một mạng: mạng 10.10.10.0/24 có các máy 10.10.10.2 và 10.10.10.3; mạng 20.20.20.0/24 có 20.20.20.2 và 20.20.20.3; mạng 30.30.30.0/24 có 30.30.30.3 và 30.30.30.2. Mũi tên đỏ đi từ máy 10.10.10.2 lên Router 1, sang Router 2, sang Router 3 rồi xuống máy 30.30.30.3. Chú thích: mỗi router đọc địa chỉ IP đích, tra bảng định tuyến rồi chuyển gói sang đường tiếp theo."><figcaption>Minh hoạ: định tuyến gói tin qua các router</figcaption></figure>
+<p><b>Ý nghĩa</b> của giao thức IP: cho phép các thiết bị trên mạng (trên Internet) kết nối và giao tiếp với nhau; giúp dữ liệu đi từ nguồn đến đích qua con đường tối ưu nhất.</p>
+
+<h3>b) Giao thức TCP</h3>
+<p>Trên một máy tính có thể có nhiều ứng dụng cùng trao đổi dữ liệu qua mạng (trình duyệt web, ứng dụng nhắn tin, truyền tệp...). Giao thức IP chỉ đưa dữ liệu tới đúng <b>máy</b>; giao thức TCP đảm bảo dữ liệu tới đúng <b>ứng dụng</b>, đủ và đúng thứ tự. <b>Nội dung</b> của TCP:</p>
+<ul>
+  <li>Mỗi ứng dụng được cấp phát một số hiệu gọi là <b>cổng ứng dụng</b> (port); số cổng này được gắn vào gói dữ liệu. Ví dụ dịch vụ web thường dùng cổng 80 (HTTPS dùng 443), dịch vụ truyền tệp FTP dùng cổng 21.</li>
+  <li>Dữ liệu được <b>chia thành nhiều gói</b> có độ dài xác định; các gói được <b>đánh số thứ tự</b> để nơi nhận có thể ráp lại đúng.</li>
+  <li>Có <b>cơ chế xác nhận</b> để nơi gửi biết các gói tin đến có sai sót hay bị thất lạc không, nhằm <b>gửi lại</b> khi cần.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin12-h04-3.svg" width="520" height="320" alt="Hai ứng dụng trên cùng một máy gửi dữ liệu cùng lúc: Trình duyệt web cổng 80 và Truyền tệp FTP cổng 21. Mỗi ứng dụng có ba gói đánh số gói 1, gói 2, gói 3, mỗi gói ghi số cổng 80 hoặc 21. Mũi tên tới Máy nhận: xem số cổng, giao đúng ứng dụng; ghép các gói theo số thứ tự. Khung dưới: Cơ chế xác nhận của TCP – nơi nhận báo lại đã nhận được những gói nào; gói bị lỗi hoặc thất lạc (ví dụ gói 2) thì nơi gửi gửi lại gói đó; nhờ vậy dữ liệu đến đúng ứng dụng, đủ, đúng thứ tự: tin cậy."><figcaption>Minh hoạ: TCP chia gói, đánh số và dùng cổng ứng dụng</figcaption></figure>
+<p><b>Ý nghĩa</b> của giao thức TCP: đảm bảo việc truyền dữ liệu theo từng ứng dụng một cách chính xác, tin cậy và hiệu quả.</p>
+<p class="trang-sgk">Mở rộng: giao thức UDP cũng truyền dữ liệu theo cổng ứng dụng nhưng không đánh số, không xác nhận, không gửi lại nên nhanh hơn TCP; thường dùng cho gọi video, xem trực tiếp, trò chơi trực tuyến – nơi mất vài gói không quan trọng bằng độ trễ.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Giao thức IP: thiết lập địa chỉ IP cho thiết bị và định tuyến để dữ liệu đi từ nơi gửi đến nơi nhận. IPv4 dài 4 byte, IPv6 dài 16 byte; địa chỉ MAC dài 6 byte gắn với card mạng.</li>
+  <li>Giao thức TCP: gán cổng ứng dụng vào gói dữ liệu, chia dữ liệu thành các gói đánh số thứ tự, xác nhận và gửi lại gói lỗi hoặc thất lạc – giúp truyền dữ liệu theo từng ứng dụng chính xác, tin cậy.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Em hãy nêu nội dung và ý nghĩa của giao thức IP.</li>
+  <li>Em hãy nêu nội dung và ý nghĩa của giao thức TCP.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Nội dung: thiết lập địa chỉ IP cho các thiết bị tham gia mạng; định tuyến để dữ liệu có thể đi từ thiết bị gửi đến thiết bị nhận. Ý nghĩa: cho phép các thiết bị trên Internet kết nối và giao tiếp với nhau; giúp dữ liệu đi từ nguồn đến đích qua con đường tối ưu nhất.</p>
+<p>2. Nội dung: mỗi ứng dụng được cấp một số hiệu cổng, số cổng được gắn vào gói dữ liệu; dữ liệu được chia thành các gói có độ dài xác định và đánh số thứ tự để nơi nhận ráp lại; có cơ chế xác nhận để nơi gửi biết gói nào sai sót, thất lạc mà gửi lại. Ý nghĩa: đảm bảo việc truyền dữ liệu theo từng ứng dụng một cách chính xác, tin cậy và hiệu quả.</p></details>
+
+<div class="chu-y"><ul>
+  <li>Nhầm địa chỉ MAC với địa chỉ IP: MAC gắn cố định với card mạng (6 byte), dùng trong mạng cục bộ; IP được gán cho thiết bị (IPv4 4 byte), có thể thay đổi, dùng để tìm đường trên Internet.</li>
+  <li>Viết địa chỉ IPv4 có số lớn hơn 255 (ví dụ 192.168.1.300): sai, vì mỗi số chỉ chiếm 1 byte (0–255).</li>
+  <li>Khi đổi sang nhị phân quên viết đủ 8 bit cho mỗi byte: 1 phải viết là 00000001.</li>
+</ul></div>
+
+<h2>3. Luyện tập</h2>
+<ol>
+  <li>Hãy quan sát việc gọi điện thoại bằng máy bàn. Những hành động và sự kiện khi gọi điện như nhấc ống nghe, quay số, phát nhạc chờ, reo chuông, báo lỗi, nói chuyện, kết thúc cuộc gọi đều phải theo một quy tắc chặt chẽ. Hãy kể ra các quy tắc đó để làm rõ "giao thức gọi điện thoại".</li>
+  <li>Xác định địa chỉ IP tương ứng ở dạng thập phân và nhị phân: a) 192.168.13.210; b) 10000011 11010110 00010111 00010000.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Ví dụ các quy tắc: nhấc ống nghe → tổng đài gửi tín hiệu mời quay số (tiếng tút dài); quay số → mỗi số tạo một tín hiệu gửi tới tổng đài; tổng đài tìm máy nhận: nếu máy bận hoặc số không đúng thì phát tín hiệu báo lỗi (tút ngắn, thông báo), nếu được thì máy nhận <b>reo chuông</b>, người gọi nghe <b>nhạc chờ</b>/hồi chuông; bên kia nhấc máy → chuông ngừng, cuộc gọi được kết nối, hai bên <b>nói chuyện</b>; một bên đặt ống nghe → <b>kết thúc cuộc gọi</b>, tổng đài giải phóng đường dây. Mỗi bước có định dạng tín hiệu, ý nghĩa và cách xử lí xác định – giống một giao thức mạng.</p>
+<p>2. Mỗi byte đổi riêng (8 bit):</p>
+<pre><code>a) 192.168.13.210
+   192 = 11000000   168 = 10101000   13 = 00001101   210 = 11010010
+   =&gt; 11000000 10101000 00001101 11010010
+
+b) 10000011 11010110 00010111 00010000
+   10000011 = 128+2+1 = 131
+   11010110 = 128+64+16+4+2 = 214
+   00010111 = 16+4+2+1 = 23
+   00010000 = 16
+   =&gt; 131.214.23.16</code></pre></details>
+
+<h2>4. Vận dụng</h2>
+<ol>
+  <li>Hãy tìm hiểu giao thức tên miền DNS theo các gợi ý: lợi ích của việc dùng tên miền thay cho địa chỉ IP; các lớp (cấp) tên miền; tổ chức phụ trách việc cấp tên miền ở Việt Nam.</li>
+  <li>Giao thức ICMP cho phép gửi một yêu cầu đến một máy tính, một thiết bị mạng khác để lấy thông tin phản hồi. Một ứng dụng của giao thức này là lệnh <code>ping</code> của hệ điều hành, giúp kiểm tra máy tính của em có kết nối được với một máy tính hay thiết bị mạng khác hay không. Hãy tìm hiểu và thử dùng lệnh <code>ping</code>.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p class="trang-sgk">Phần gợi ý này có một số thông tin thêm (mở rộng), không có trong SGK.</p>
+<p>1. <b>Lợi ích</b>: tên miền dễ nhớ hơn dãy số địa chỉ IP; dễ quản lí, nhận diện (tên gắn với tổ chức, thương hiệu); khi máy chủ đổi địa chỉ IP, người dùng vẫn dùng tên miền cũ. Hệ thống DNS tự chuyển tên miền thành địa chỉ IP. <b>Các cấp tên miền</b> đọc từ phải sang trái, ví dụ <code>thayphongpq.github.io</code>: <code>.io</code> là tên miền cấp cao nhất (Top-Level Domain), <code>github</code> là tên miền cấp hai (Second-Level Domain), <code>thayphongpq</code> là tên miền cấp dưới (subdomain). Tên miền cấp cao nhất có loại theo lĩnh vực (.com, .org, .edu, .net...) và loại theo quốc gia (.vn, .jp...). <b>Ở Việt Nam</b>, tên miền quốc gia .vn do Trung tâm Internet Việt Nam (<b>VNNIC</b>) quản lí và cấp phát (thông qua các nhà đăng kí tên miền). VNNIC trước đây thuộc Bộ Thông tin và Truyền thông, nay thuộc Bộ Khoa học và Công nghệ.</p>
+<p>2. Trên Windows mở <b>Command Prompt</b> (gõ <code>cmd</code> ở ô tìm kiếm), gõ <code>ping</code> và địa chỉ IP hoặc tên miền cần kiểm tra, ví dụ địa chỉ của router (xem bằng lệnh <code>ipconfig</code>, dòng Default Gateway):</p>
+<pre><code>ping 192.168.1.1</code></pre>
+<pre class="ket-qua">Pinging 192.168.1.1 with 32 bytes of data:
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=1ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=1ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=3ms TTL=64
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),</pre>
+<p>Nếu nhận được các dòng <b>Reply from ...</b> kèm thời gian phản hồi (time) thì hai máy kết nối được với nhau. Nếu hiện <b>Request timed out</b> (hoặc Destination host unreachable) thì kết nối bị chặn hoặc bị lỗi ở đâu đó (máy kia tắt, sai địa chỉ, tường lửa chặn,...). Có thể thử <code>ping</code> tới một máy tính bạn bên cạnh trong phòng máy (cần biết địa chỉ IP của máy đó).</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Giao thức mạng là gì?</li>
+  <li>Trong Ethernet, dữ liệu được truyền trong mạng cục bộ căn cứ vào địa chỉ nào? Địa chỉ đó dài bao nhiêu byte?</li>
+  <li>Mã kiểm tra kèm theo dữ liệu trong Ethernet dùng để làm gì?</li>
+  <li>Giao thức IP có những nội dung chính nào?</li>
+  <li>Địa chỉ IPv4 và IPv6 dài bao nhiêu byte?</li>
+  <li>Đổi địa chỉ 10.0.0.255 sang dạng nhị phân.</li>
+  <li>Cổng ứng dụng trong TCP dùng để làm gì?</li>
+  <li>Vì sao TCP được coi là giao thức truyền dữ liệu tin cậy?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Tập hợp các quy định về cách thức giao tiếp để truyền dữ liệu giữa các đối tượng tham gia mạng.</li>
+  <li>Địa chỉ MAC gắn với card mạng; dài 6 byte.</li>
+  <li>Để nơi nhận phát hiện dữ liệu bị lỗi; nếu có lỗi thì yêu cầu gửi lại.</li>
+  <li>Thiết lập địa chỉ IP cho các thiết bị tham gia mạng; định tuyến để dữ liệu đi từ thiết bị gửi đến thiết bị nhận.</li>
+  <li>IPv4: 4 byte; IPv6: 16 byte.</li>
+  <li>00001010 00000000 00000000 11111111.</li>
+  <li>Để phân biệt các ứng dụng trên cùng một máy: số cổng gắn vào gói dữ liệu giúp nơi nhận giao dữ liệu cho đúng ứng dụng.</li>
+  <li>Vì dữ liệu được chia thành gói đánh số thứ tự để ráp lại đúng, và có cơ chế xác nhận để gửi lại gói bị lỗi hoặc thất lạc.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai03.html">← Bài 3. Một số thiết bị mạng thông dụng</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 4 ›</a>
+  <a href="tin12-bai05.html">Bài 5. Thực hành chia sẻ tài nguyên trên mạng →</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 360" width="520" height="360" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+<title>Cửa sổ soạn biểu mẫu Google Forms</title>
+<rect width="520" height="360" fill="#f0ebf8"/>
+<!-- thanh trên -->
+<rect x="0" y="0" width="520" height="34" fill="#fff"/>
+<rect x="10" y="8" width="16" height="20" rx="2" fill="#673ab7"/>
+<text x="34" y="23" font-weight="700" fill="#17283b">Góp ý về trang web</text>
+<g fill="#5b6877" font-size="14"><text x="356" y="23">◐</text><text x="378" y="23">◎</text></g>
+<rect x="410" y="7" width="60" height="22" rx="4" fill="#673ab7"/><text x="440" y="22" text-anchor="middle" font-weight="700" fill="#fff">Gửi</text>
+<text x="486" y="23" fill="#5b6877">⋮</text>
+<rect x="0" y="34" width="520" height="24" fill="#fff"/>
+<g text-anchor="middle"><text x="200" y="51" font-weight="700" fill="#673ab7">Câu hỏi</text><text x="270" y="51" fill="#5b6877">Câu trả lời</text><text x="340" y="51" fill="#5b6877">Cài đặt</text></g>
+<line x1="176" y1="57" x2="224" y2="57" stroke="#673ab7" stroke-width="3"/>
+<!-- tiêu đề -->
+<rect x="40" y="68" width="390" height="70" rx="8" fill="#fff"/>
+<rect x="40" y="68" width="390" height="8" rx="4" fill="#673ab7"/>
+<text x="54" y="98" font-size="14" font-weight="700" fill="#17283b">Góp ý về trang web Việt Nam – Vẻ đẹp tiềm ẩn</text>
+<text x="54" y="120" font-size="11" fill="#5b6877">Ý kiến của bạn giúp nhóm hoàn thiện trang web.</text>
+<!-- câu hỏi -->
+<rect x="40" y="146" width="390" height="204" rx="8" fill="#fff"/>
+<rect x="40" y="146" width="5" height="204" fill="#4285f4"/>
+<rect x="54" y="158" width="210" height="26" fill="#f1f3f4"/>
+<text x="60" y="175" fill="#17283b">Bạn thích vùng miền nào nhất?</text>
+<rect x="276" y="158" width="140" height="26" rx="4" fill="#fff" stroke="#c9d3da"/>
+<text x="284" y="175" fill="#17283b">◉ Trắc nghiệm   ▾</text>
+<g fill="#17283b"><text x="60" y="210">○ Tây Bắc – Đông Bắc</text><text x="60" y="234">○ Tây Nguyên</text><text x="60" y="258" fill="#5b6877">○ Thêm tuỳ chọn</text></g>
+<line x1="54" y1="300" x2="420" y2="300" stroke="#e0e0e0"/>
+<g fill="#5b6877"><text x="250" y="326">⧉   ✕</text></g>
+<text x="322" y="326" fill="#17283b">Bắt buộc</text>
+<rect x="382" y="314" width="30" height="16" rx="8" fill="#b39ddb"/><circle cx="404" cy="322" r="7" fill="#673ab7"/>
+<!-- menu loại câu hỏi -->
+<rect x="276" y="186" width="150" height="112" fill="#fff" stroke="#9aa8b2"/>
+<g fill="#17283b" font-size="11"><text x="286" y="200">Trả lời ngắn</text><text x="286" y="213">Đoạn</text><text x="286" y="226" font-weight="700">Trắc nghiệm</text><text x="286" y="239">Hộp kiểm</text><text x="286" y="252">Menu thả xuống</text><text x="286" y="265">Phạm vi tuyến tính</text><text x="286" y="278">Ngày</text><text x="286" y="291">Giờ</text></g>
+<rect x="280" y="216" width="142" height="14" fill="none" stroke="#b42318" stroke-width="1.5"/>
+<!-- thanh công cụ phải -->
+<rect x="436" y="146" width="40" height="176" rx="6" fill="#fff" stroke="#e0e0e0"/>
+<g text-anchor="middle" font-size="15" fill="#5b6877"><text x="456" y="172">⊕</text><text x="456" y="200">⇩</text><text x="456" y="228">Tт</text><text x="456" y="256">▣</text><text x="456" y="284">▶</text><text x="456" y="312">═</text></g>
+<g font-size="10" fill="#5b6877"><text x="479" y="170">Thêm</text><text x="479" y="181">câu hỏi</text><text x="479" y="226">Tiêu đề</text><text x="479" y="254">Ảnh</text><text x="479" y="282">Video</text><text x="479" y="310">Phần</text></g>
+</svg>

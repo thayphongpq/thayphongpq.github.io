@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Giao thức mạng là
+*A. tập hợp các quy định về cách thức giao tiếp để truyền dữ liệu giữa các đối tượng tham gia mạng.
+B. thiết bị dùng để nối các máy tính trong mạng LAN.
+C. dây cáp dùng để truyền dữ liệu giữa hai máy tính.
+D. phần mềm diệt virus cho máy tính trong mạng.
+Lời giải: Giao thức mạng là tập hợp các quy định về cách thức giao tiếp để truyền dữ liệu giữa các đối tượng tham gia mạng. Thiết bị, dây cáp, phần mềm không phải là giao thức.
+
+Câu 2. Các quy định của giao thức mạng liên quan tới
+A. số lượng người dùng của một mạng xã hội.
+B. màu sắc và kích thước của dây cáp mạng.
+C. giá bán của các thiết bị mạng.
+*D. định dạng, ý nghĩa và cách xử lí dữ liệu.
+Lời giải: Giao thức quy định định dạng, ý nghĩa và cách xử lí dữ liệu để việc gửi, nhận diễn ra đúng.
+
+Câu 3. Các quy định của giao thức mạng nhằm đảm bảo việc gửi và nhận dữ liệu được thực hiện
+A. miễn phí cho mọi người dùng.
+*B. chính xác, tin cậy và hiệu quả.
+C. chỉ trong giờ hành chính.
+D. không cần địa chỉ của nơi nhận.
+Lời giải: Mục đích của các quy định trong giao thức là việc gửi và nhận được thực hiện chính xác, tin cậy và hiệu quả.
+
+Câu 4. Giao thức Ethernet được dùng phổ biến trong
+A. truyền hình vệ tinh.
+B. mạng điện thoại di động 4G.
+*C. mạng cục bộ (LAN) có dây.
+D. hệ thống phát thanh FM.
+Lời giải: Ethernet là giao thức phổ biến của mạng LAN có dây.
+
+Câu 5. Theo giao thức Ethernet, dữ liệu được truyền trong mạng cục bộ căn cứ vào
+A. số điện thoại của người dùng.
+B. tên miền của trang web.
+C. địa chỉ thư điện tử.
+*D. địa chỉ MAC.
+Lời giải: Mỗi thiết bị phải có địa chỉ MAC gắn với card mạng; dữ liệu trong mạng cục bộ được truyền căn cứ vào địa chỉ MAC.
+
+Câu 6. Địa chỉ MAC của một card mạng có độ dài là
+A. 4 byte.
+B. 32 byte.
+C. 16 byte.
+*D. 6 byte.
+Lời giải: Địa chỉ MAC dài 6 byte, thường viết thành 6 cặp chữ số hệ hexa, ví dụ 18-03-73-95-D1-1A. IPv4 mới là 4 byte, IPv6 là 16 byte.
+
+Câu 7. Trong giao thức Ethernet, mã kiểm tra được gửi kèm dữ liệu để
+A. ghi tên người gửi vào dữ liệu.
+B. mã hoá dữ liệu để người khác không đọc được.
+*C. nơi nhận phát hiện lỗi; nếu có lỗi sẽ yêu cầu gửi lại dữ liệu.
+D. tăng độ dài của dữ liệu cho đủ chuẩn.
+Lời giải: Dữ liệu chuyển đi có kèm mã kiểm tra để phát hiện lỗi; nếu có lỗi sẽ yêu cầu gửi lại.
+
+Câu 8. Để xử lí xung đột tín hiệu, giao thức Ethernet quy định thiết bị phải
+A. tắt các máy khác trong mạng trước khi truyền.
+B. truyền dữ liệu càng nhanh càng tốt, không cần kiểm tra.
+*C. kiểm tra xem đường truyền có đang được sử dụng hay không trước khi bắt đầu truyền dữ liệu.
+D. chỉ truyền dữ liệu vào ban đêm.
+Lời giải: Kiểm tra đường truyền có bận không trước khi truyền giúp tránh xung đột tín hiệu.
+
+Câu 9. Trong Ethernet, khung truyền dữ liệu (frame) có nghĩa là
+A. dữ liệu được hiển thị trong một cửa sổ trên màn hình.
+B. dữ liệu được in ra giấy có khung viền.
+C. toàn bộ dữ liệu phải được gửi trong một lần duy nhất.
+*D. dữ liệu được truyền theo từng gói có độ dài xác định.
+Lời giải: Dữ liệu được chia và truyền theo từng gói (khung) có độ dài xác định.
+
+Câu 10. Giao thức nào dùng để truyền tải dữ liệu trên web?
+A. SMTP.
+*B. HTTP.
+C. POP3.
+D. FTP.
+Lời giải: HTTP (và HTTPS có bảo mật) là giao thức truyền tải dữ liệu trên web. SMTP gửi thư, POP3 nhận thư, FTP truyền tệp.
+
+Câu 11. Giao thức nào dùng để gửi thư điện tử?
+A. IMAP.
+*B. SMTP.
+C. HTTP.
+D. SSH.
+Lời giải: SMTP dùng để gửi thư; POP3, IMAP dùng để nhận thư.
+
+Câu 12. Giao thức FTP được dùng để
+*A. truyền tệp giữa máy tính và máy chủ.
+B. gửi thư điện tử.
+C. truy cập máy tính từ xa có bảo mật.
+D. chuyển tên miền thành địa chỉ IP.
+Lời giải: FTP (File Transfer Protocol) là giao thức truyền tệp. Truy cập từ xa là SSH, chuyển tên miền là DNS.
+
+Câu 13. Nội dung chính của giao thức IP gồm
+*A. thiết lập địa chỉ IP cho các thiết bị tham gia mạng và định tuyến để dữ liệu đi từ thiết bị gửi đến thiết bị nhận.
+B. gán cổng ứng dụng và chia dữ liệu thành các gói đánh số thứ tự.
+C. gửi và nhận thư điện tử.
+D. phát sóng Wi-Fi cho các thiết bị.
+Lời giải: IP gồm đánh địa chỉ và định tuyến. Gán cổng, chia gói đánh số là nội dung của TCP.
+
+Câu 14. Địa chỉ IPv4 có độ dài là
+A. 16 bit.
+B. 48 bit.
+*C. 32 bit.
+D. 128 bit.
+Lời giải: IPv4 dài 4 byte = 32 bit. 48 bit (6 byte) là độ dài địa chỉ MAC; 128 bit (16 byte) là IPv6.
+
+Câu 15. Địa chỉ nào sau đây là một địa chỉ IPv4 hợp lệ?
+*A. 172.16.254.1
+B. 192.168.1.256
+C. 10.0.0
+D. 300.1.2.3
+Lời giải: IPv4 gồm đúng 4 số, mỗi số từ 0 đến 255. 256 và 300 lớn hơn 255; 10.0.0 chỉ có 3 số.
+
+Câu 16. Byte nhị phân 11000000 trong một địa chỉ IPv4 ứng với số thập phân nào?
+A. 128
+B. 160
+*C. 192
+D. 224
+Lời giải: 11000000 = 128 + 64 = 192.
+
+Câu 17. Khi chuyển một gói dữ liệu, router dựa vào thông tin nào để chọn đường đi tiếp theo?
+*A. Địa chỉ IP đích trong gói và bảng định tuyến của router.
+B. Địa chỉ MAC của máy gửi.
+C. Tên người dùng của máy nhận.
+D. Kích thước màn hình của máy nhận.
+Lời giải: Router đọc địa chỉ IP đích, tra bảng định tuyến để biết phải chuyển gói ra cổng nào, tới router nào tiếp theo.
+
+Câu 18. Định tuyến động là cách định tuyến trong đó
+A. bảng định tuyến không bao giờ thay đổi.
+B. người quản trị phải gõ tay đường đi cho từng gói dữ liệu.
+*C. các router tự trao đổi thông tin để cập nhật bảng định tuyến và có thể tự tìm đường khác khi một đường bị hỏng.
+D. dữ liệu được gửi tới mọi máy trên Internet.
+Lời giải: Định tuyến tĩnh do người quản trị khai báo sẵn; định tuyến động do router tự cập nhật, linh hoạt khi mạng thay đổi.
+
+Câu 19. Trong giao thức TCP, cổng ứng dụng (port) được dùng để
+*A. phân biệt các ứng dụng trên cùng một máy, giúp nơi nhận giao dữ liệu cho đúng ứng dụng.
+B. cắm dây cáp mạng vào máy tính.
+C. xác định vị trí của máy tính trên bản đồ.
+D. đo tốc độ đường truyền Internet.
+Lời giải: Mỗi ứng dụng được cấp phát một số hiệu cổng; số cổng được gắn vào gói dữ liệu. Cổng ứng dụng là số hiệu, không phải cổng cắm vật lí.
+
+Câu 20. Dịch vụ web (HTTP) thường sử dụng cổng ứng dụng số mấy?
+A. 21
+B. 25
+C. 53
+*D. 80
+Lời giải: Dịch vụ web HTTP thường dùng cổng 80 (HTTPS dùng 443); FTP dùng cổng 21.
+
+Câu 21. Theo giao thức TCP, các gói dữ liệu được đánh số thứ tự để
+A. tăng tốc độ của đường truyền.
+B. người dùng dễ đếm số gói đã gửi.
+C. router biết gói nào quan trọng hơn.
+*D. nơi nhận có thể ráp lại dữ liệu theo đúng thứ tự.
+Lời giải: Các gói có thể đến không theo thứ tự; nhờ số thứ tự, nơi nhận ráp lại đúng dữ liệu ban đầu.
+
+Câu 22. Trong khi truyền một tệp bằng TCP, gói số 5 bị thất lạc. Điều gì sẽ xảy ra?
+*A. Nhờ cơ chế xác nhận, nơi gửi biết gói 5 chưa đến và gửi lại gói đó.
+B. Tệp nhận được sẽ thiếu vĩnh viễn gói số 5.
+C. Toàn bộ mạng Internet phải dừng lại.
+D. Nơi nhận tự tạo ra gói số 5 thay thế.
+Lời giải: TCP có cơ chế xác nhận để nơi gửi biết gói nào sai sót, thất lạc và gửi lại khi cần, nên truyền dữ liệu tin cậy.
+
+Câu 23. Địa chỉ IPv4 192.168.13.210 viết ở dạng nhị phân là
+A. 11000000 10101000 00001101 11001010
+B. 11000000 10101000 00001011 11010010
+*C. 11000000 10101000 00001101 11010010
+D. 10100000 10101000 00001101 11010010
+Lời giải: 192 = 11000000; 168 = 10101000; 13 = 8 + 4 + 1 = 00001101; 210 = 128 + 64 + 16 + 2 = 11010010.
+
+Câu 24. Gõ lệnh `ping` tới địa chỉ IP của một máy trong mạng, em nhận được các dòng "Request timed out". Điều này cho biết
+A. hai máy kết nối với nhau rất tốt.
+*B. không nhận được phản hồi từ máy đó: kết nối bị chặn hoặc bị lỗi ở đâu đó.
+C. máy của em vừa được cập nhật hệ điều hành.
+D. máy kia đã gửi tệp cho em thành công.
+Lời giải: Lệnh ping (dùng giao thức ICMP) gửi yêu cầu và chờ phản hồi. Có dòng Reply kèm thời gian là kết nối được; Request timed out là không có phản hồi.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Về các quy định chính của giao thức Ethernet.
+a) Mỗi thiết bị tham gia mạng phải có địa chỉ MAC gắn với card mạng. (Đ)
+b) Dữ liệu được truyền theo từng khung (frame) có độ dài xác định. (Đ)
+c) Ethernet không có cơ chế nào để phát hiện dữ liệu bị lỗi. (S)
+d) Trước khi truyền, thiết bị kiểm tra xem đường truyền có đang được sử dụng hay không. (Đ)
+Lời giải: a), b), d) Đúng theo SGK. c) Dữ liệu có kèm mã kiểm tra để phát hiện lỗi và yêu cầu gửi lại.
+
+Câu 2. Máy tính của An có địa chỉ IPv4 là 192.168.1.15, mặt nạ mạng 255.255.255.0 (mạng 192.168.1.0/24).
+a) Địa chỉ IPv4 của máy An dài 4 byte. (Đ)
+b) Máy có địa chỉ 192.168.1.20 nằm cùng mạng LAN với máy An. (Đ)
+c) Byte cuối của địa chỉ máy An viết ở dạng nhị phân là 00001111. (Đ)
+d) Địa chỉ IP này gắn cố định với card mạng, không thể thay đổi. (S)
+Lời giải: a) Đúng. b) Hai địa chỉ có chung 3 byte đầu 192.168.1 nên cùng mạng. c) 15 = 8 + 4 + 2 + 1 = 00001111. d) Địa chỉ IP được gán cho thiết bị và có thể gán lại; địa chỉ MAC mới gắn với card mạng.
+
+Câu 3. Trên máy tính của Bình, trình duyệt web và phần mềm truyền tệp FTP cùng trao đổi dữ liệu qua mạng.
+a) Mỗi ứng dụng được cấp phát một số hiệu cổng riêng. (Đ)
+b) TCP chia dữ liệu thành các gói có độ dài xác định và đánh số thứ tự. (Đ)
+c) TCP không có cơ chế xác nhận nên nơi gửi không biết gói nào bị thất lạc. (S)
+d) Gói dữ liệu bị lỗi sẽ bị bỏ qua và không bao giờ được gửi lại. (S)
+Lời giải: a), b) Đúng. c), d) TCP có cơ chế xác nhận để nơi gửi biết gói tin sai sót, thất lạc và gửi lại khi cần.
+
+Câu 4. Bạn Cường dùng lệnh `ping` để kiểm tra kết nối từ máy mình tới router có địa chỉ 192.168.1.1.
+a) Lệnh ping là một ứng dụng của giao thức ICMP. (Đ)
+b) Nếu nhận được các dòng "Reply from 192.168.1.1 ... time=2ms" thì hai thiết bị kết nối được với nhau. (Đ)
+c) Lệnh ping chỉ dùng được với tên miền, không dùng được với địa chỉ IP. (S)
+d) Trên Windows, Cường có thể dùng lệnh `ipconfig` để xem địa chỉ IP của máy mình. (Đ)
+Lời giải: a), b), d) Đúng. c) Có thể ping tới địa chỉ IP hoặc tên miền.

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 240" width="520" height="240" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 12.1. Dữ liệu biểu mẫu được gửi tới máy chủ web</title>
+<rect width="520" height="240" fill="#fbf8f1"/>
+<defs><marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker></defs>
+<rect x="8" y="8" width="236" height="224" rx="8" fill="#fff" stroke="#9aa5ad" stroke-width="1.2"/>
+<path d="M8 16 a8 8 0 0 1 8 -8 h220 a8 8 0 0 1 8 8 v22 h-236 z" fill="#e7ecef"/>
+<circle cx="22" cy="23" r="4.5" fill="#e06c5f" stroke="none" stroke-width="1"/>
+<circle cx="36" cy="23" r="4.5" fill="#e6b84c" stroke="none" stroke-width="1"/>
+<circle cx="50" cy="23" r="4.5" fill="#69b96b" stroke="none" stroke-width="1"/>
+<rect x="68" y="14" width="166" height="18" rx="9" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="78" y="27" font-size="11" fill="#556">dang_nhap.html</text>
+<line x1="8" y1="38" x2="244" y2="38" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="62" font-size="14" fill="#17283b" font-weight="700">Đăng nhập</text>
+<text x="22" y="86" font-size="11.5" fill="#222">Tên đăng nhập:</text>
+<rect x="22" y="92" width="206" height="22" rx="3" fill="#fff" stroke="#8a959c" stroke-width="1"/>
+<text x="28" y="107" font-size="11.5" fill="#222">nguyenan</text>
+<text x="22" y="134" font-size="11.5" fill="#222">Mật khẩu:</text>
+<rect x="22" y="140" width="206" height="22" rx="3" fill="#fff" stroke="#8a959c" stroke-width="1"/>
+<circle cx="32" cy="151" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="42" cy="151" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="52" cy="151" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="62" cy="151" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="72" cy="151" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="82" cy="151" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="92" cy="151" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="102" cy="151" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<rect x="22" y="182" width="90" height="22" rx="4" fill="#e9edf0" stroke="#8a959c" stroke-width="1"/>
+<text x="67.0" y="197" font-size="11.5" fill="#17283b" text-anchor="middle">Đăng nhập</text>
+<path d="M252 104 H 384" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#mt)"/>
+<text x="318" y="74" font-size="10.5" fill="#0b7a75" text-anchor="middle" font-family="Consolas, Courier New, monospace">action="login.asp"</text>
+<text x="318" y="92" font-size="10.5" fill="#0b7a75" text-anchor="middle" font-family="Consolas, Courier New, monospace">method="post"</text>
+<text x="318" y="124" font-size="10" fill="#5b6877" text-anchor="middle" font-family="Consolas, Courier New, monospace">tendangnhap=nguyenan</text>
+<text x="318" y="138" font-size="10" fill="#5b6877" text-anchor="middle" font-family="Consolas, Courier New, monospace">matkhau=********</text>
+<rect x="400" y="64" width="96" height="26" rx="4" fill="#dce3e8" stroke="#5b6877" stroke-width="1.2"/>
+<circle cx="414" cy="77" r="3" fill="#69b96b" stroke="none" stroke-width="1"/>
+<line x1="426" y1="77" x2="484" y2="77" stroke="#9aa5ad" stroke-width="2"/>
+<rect x="400" y="94" width="96" height="26" rx="4" fill="#dce3e8" stroke="#5b6877" stroke-width="1.2"/>
+<circle cx="414" cy="107" r="3" fill="#69b96b" stroke="none" stroke-width="1"/>
+<line x1="426" y1="107" x2="484" y2="107" stroke="#9aa5ad" stroke-width="2"/>
+<rect x="400" y="124" width="96" height="26" rx="4" fill="#dce3e8" stroke="#5b6877" stroke-width="1.2"/>
+<circle cx="414" cy="137" r="3" fill="#69b96b" stroke="none" stroke-width="1"/>
+<line x1="426" y1="137" x2="484" y2="137" stroke="#9aa5ad" stroke-width="2"/>
+<text x="448" y="172" font-size="12.5" fill="#17283b" text-anchor="middle" font-weight="700">Máy chủ web</text>
+<text x="448" y="188" font-size="11" fill="#5b6877" text-anchor="middle">(xử lí dữ liệu)</text>
+<path d="M400 206 C 340 222, 300 222, 252 212" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#mt)"/>
+<text x="322" y="234" font-size="11" fill="#b45309" text-anchor="middle">trả về trang kết quả</text>
+</svg>

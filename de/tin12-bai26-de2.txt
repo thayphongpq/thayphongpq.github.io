@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phát biểu nào đúng về cấu trúc hình cây của trang web?
+*A. Có một trang gốc (trang chủ) và các trang con; trang con có thể có trang con của nó.
+B. Các trang liên kết với nhau một cách ngẫu nhiên.
+C. Mọi trang đều ngang hàng, không có trang gốc.
+D. Mỗi trang web chỉ có đúng hai trang.
+Lời giải: Cấu trúc hình cây giống cây thư mục: trang chủ ở gốc, các trang con nhiều cấp bên dưới.
+
+Câu 2. Một trang web có thể có bao nhiêu cấp trang con?
+A. Chỉ một cấp.
+B. Đúng hai cấp.
+C. Không có trang con.
+*D. Nhiều cấp.
+Lời giải: Trang con lại có thể có trang con, tạo thành nhiều cấp; dự án "Việt Nam – Vẻ đẹp tiềm ẩn" dùng ba cấp.
+
+Câu 3. Liên kết trong bài giới thiệu ngắn trên trang chủ giúp người xem
+*A. truy cập nhanh tới trang có nội dung chi tiết.
+B. thay đổi giao diện trang web.
+C. gửi biểu mẫu góp ý.
+D. tải trang web về máy.
+Lời giải: Liên kết (như "Đọc tiếp") mở trang chi tiết, người xem không phải tự tìm.
+
+Câu 4. Trong Google Sites, biểu tượng ngôi nhà bên cạnh tên một trang trong khung Trang cho biết
+*A. trang đó là trang chủ.
+B. trang đó là trang con.
+C. trang đó chưa có nội dung.
+D. trang đó đã bị ẩn.
+Lời giải: Trang chủ (trang mở đầu khi truy cập trang web) được đánh dấu bằng biểu tượng ngôi nhà.
+
+Câu 5. Trong khung Trang, nút + ở cuối danh sách dùng để
+A. thêm chân trang.
+B. phóng to trang.
+*C. thêm trang mới (ở cấp trên cùng).
+D. chèn hình ảnh.
+Lời giải: Nút + có lựa chọn Trang mới; trang tạo ra nằm cùng cấp với trang chủ. Muốn trang con thì dùng Thêm trang con.
+
+Câu 6. Lệnh Thêm trang con nằm ở đâu trong Google Sites?
+A. Trong bảng chọn Chèn.
+B. Trong bảng chọn Giao diện.
+C. Trên thanh công cụ định dạng văn bản.
+*D. Trong menu ⋮ bên cạnh tên một trang ở bảng chọn Trang.
+Lời giải: Mở bảng chọn Trang, nháy dấu ⋮ bên cạnh trang mẹ, chọn Thêm trang con.
+
+Câu 7. Biểu tượng Chèn đường liên kết trên thanh công cụ định dạng văn bản có hình
+A. cái kéo.
+B. ngôi nhà.
+C. thùng rác.
+*D. mắt xích.
+Lời giải: Biểu tượng mắt xích là Chèn đường liên kết (phím tắt Ctrl+K).
+
+Câu 8. Lệnh Đặt làm trang chủ trong menu ⋮ của một trang dùng để
+A. thêm trang con cho trang đó.
+*B. chọn trang đó làm trang mở đầu khi truy cập trang web.
+C. ẩn trang khỏi thanh điều hướng.
+D. đổi phông chữ của trang.
+Lời giải: Trang được đặt làm trang chủ là trang hiện ra đầu tiên khi mở địa chỉ trang web.
+
+Câu 9. Lệnh Nhân bản trang có tác dụng gì?
+*A. Tạo một bản sao của trang, giữ nguyên bố cục và nội dung.
+B. Gửi trang cho người khác.
+C. Xoá trang và các trang con.
+D. Tách trang thành hai khối.
+Lời giải: Nhân bản trang tạo trang mới giống hệt; tiện để làm nhiều trang địa danh có cùng bố cục rồi sửa nội dung.
+
+Câu 10. Thứ tự các mục trên thanh điều hướng của Google Sites phụ thuộc vào
+A. thứ tự bảng chữ cái của tên trang.
+B. thứ tự thời gian tạo trang, không thay đổi được.
+*C. thứ tự các trang trong khung Trang (có thể kéo thả để thay đổi).
+D. số ảnh có trong mỗi trang.
+Lời giải: Thanh điều hướng lấy theo thứ tự trang trong khung Trang; kéo thả trang lên xuống để đổi thứ tự.
+
+Câu 11. Cặp nào ghép SAI giữa việc cần làm và lệnh trong Google Sites?
+*A. Tạo liên kết cho cụm văn bản – Nhân bản trang.
+B. Đổi tên trang – Thuộc tính.
+C. Không cho trang hiện trên thanh điều hướng – Ẩn khỏi thanh điều hướng.
+D. Tạo trang con – Thêm trang con.
+Lời giải: Tạo liên kết cho văn bản dùng Chèn đường liên kết (Ctrl+K); Nhân bản trang dùng để sao chép trang.
+
+Câu 12. Khi tạo liên kết, ô Văn bản trong hộp thoại Chèn đường liên kết chứa
+A. địa chỉ của trang đích.
+*B. dòng chữ hiển thị cho người xem nháy vào (ví dụ "Đọc tiếp").
+C. tên tệp ảnh.
+D. mật khẩu tài khoản Google.
+Lời giải: Văn bản là phần chữ hiển thị; Liên kết là trang hoặc URL đích.
+
+Câu 13. Trên thanh điều hướng, mục "Tây Nguyên ▾" có dấu ▾ cho biết
+A. trang Tây Nguyên đã bị ẩn.
+*B. trang Tây Nguyên có trang con, đưa chuột vào sẽ mở bảng chọn thả xuống.
+C. trang Tây Nguyên là trang chủ.
+D. trang Tây Nguyên chưa xuất bản.
+Lời giải: Mục có trang con hiển thị dấu ▾ và mở bảng chọn thả xuống chứa các trang con.
+
+Câu 14. Để kiểm tra các liên kết trên trang có mở đúng trang hay không trước khi xuất bản, em nên
+A. xoá các liên kết rồi tạo lại.
+B. đổi mẫu giao diện.
+*C. dùng chế độ Xem trước và nháy thử từng liên kết.
+D. thêm chân trang.
+Lời giải: Xem trước cho thấy trang như người xem; nháy thử từng liên kết để phát hiện liên kết sai.
+
+Câu 15. Muốn bỏ liên kết đã gắn cho cụm từ "Đọc tiếp" nhưng vẫn giữ chữ, em làm thế nào?
+A. Xoá cả đoạn văn.
+*B. Nháy vào cụm từ đó, chọn Xoá đường liên kết.
+C. Ẩn trang khỏi thanh điều hướng.
+D. Xoá trang đích.
+Lời giải: Lựa chọn Xoá đường liên kết bỏ liên kết, chữ vẫn còn.
+
+Câu 16. Nhóm làm trang web có Trang chủ và 4 trang con của trang chủ là Ca khúc, Nhạc sĩ, Ca sĩ, Góp ý. Nhóm ẩn trang Góp ý khỏi thanh điều hướng. Thanh điều hướng có bao nhiêu mục?
+A. 5
+B. 3
+C. 2
+*D. 4
+Lời giải: Có 5 trang; trang Góp ý bị ẩn nên còn 4 mục: Trang chủ, Ca khúc, Nhạc sĩ, Ca sĩ.
+
+Câu 17. Bạn Tuấn tạo trang "Thung Nham" nhưng nó lại nằm cùng cấp với "Đồng bằng – Trung du Bắc Bộ" thay vì là trang con. Cách sửa nhanh là
+A. xoá cả trang web rồi làm lại.
+B. chèn một nút tên Thung Nham.
+C. đổi tên trang Thung Nham.
+*D. trong khung Trang, kéo thả trang Thung Nham vào dưới trang Đồng bằng – Trung du Bắc Bộ.
+Lời giải: Kéo thả trang trong khung Trang để đổi vị trí và cấp; thả vào dưới một trang để thành trang con của trang đó.
+
+Câu 18. Nhóm muốn từ trang Hội An có liên kết tới trang chính thức của một khu di sản. Nhóm nên
+A. chọn trang Hội An trong danh sách ở ô Liên kết.
+B. dùng lệnh Thêm trang con.
+C. gõ tên khu di sản vào ô Văn bản, để trống ô Liên kết.
+*D. sao chép địa chỉ URL của trang khu di sản từ thanh địa chỉ trình duyệt rồi dán vào ô Liên kết.
+Lời giải: Liên kết ra ngoài cần URL đầy đủ; sao chép từ thanh địa chỉ giúp tránh gõ sai.
+
+Câu 19. Bạn Mai muốn trang "Đáp án trò chơi" chỉ mở được khi người xem nháy nút trên trang Trò chơi, không hiện trên thanh điều hướng. Mai cần
+A. xoá trang Đáp án trò chơi.
+B. đặt trang Đáp án trò chơi làm trang chủ.
+C. nhân bản trang Trò chơi.
+*D. ẩn trang Đáp án trò chơi khỏi thanh điều hướng và tạo nút liên kết tới nó trên trang Trò chơi.
+Lời giải: Trang ẩn khỏi thanh điều hướng vẫn mở được qua liên kết (nút); xoá thì mất trang.
+
+Câu 20. Đoạn giới thiệu Mù Cang Chải trên trang chủ dài 30 dòng, đoạn Hội An chỉ 5 dòng. Cách trình bày tốt nhất là
+*A. rút gọn cả hai thành tóm tắt dài gần bằng nhau, thêm "Đọc tiếp" liên kết tới trang chi tiết.
+B. xoá đoạn Hội An.
+C. đặt cả hai đoạn vào chân trang.
+D. tăng cỡ chữ đoạn Hội An cho dài bằng đoạn Mù Cang Chải.
+Lời giải: Tóm tắt cân đối trên trang chủ, nội dung đầy đủ ở trang riêng mở bằng liên kết.
+
+Câu 21. Đâu là ưu điểm của thanh điều hướng tự động trong Google Sites?
+A. Thanh điều hướng tự tạo biểu mẫu góp ý.
+B. Thanh điều hướng tự viết nội dung cho các trang.
+*C. Thêm, đổi tên, ẩn trang thì thanh điều hướng tự cập nhật, không phải sửa tay.
+D. Thanh điều hướng tự xuất bản trang web mỗi phút.
+Lời giải: Thanh điều hướng được sinh từ danh sách trang nên luôn khớp với cấu trúc trang web.
+
+Câu 22. Bạn Khoa xoá trang "Tây Nam Bộ" (có trang con "Đồng Tháp Mười"). Trên trang chủ, liên kết "Đọc tiếp" trỏ tới trang Đồng Tháp Mười sẽ
+A. tự chuyển sang trang Tây Nguyên.
+B. vẫn mở được trang Đồng Tháp Mười như cũ.
+*C. không còn trang đích để mở, vì trang Đồng Tháp Mười đã bị xoá cùng trang mẹ.
+D. tự biến thành nút.
+Lời giải: Xoá trang mẹ thì trang con cũng bị xoá; liên kết trỏ tới trang đó không còn trang đích, cần sửa hoặc bỏ.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm của Phúc lần lượt làm: (1) mở bảng chọn Trang; (2) nháy ⋮ bên cạnh Trang chủ → Thêm trang con, gõ "Duyên hải miền Trung" → Xong; (3) nháy ⋮ bên cạnh "Duyên hải miền Trung" → Thêm trang con, gõ "Hội An" → Xong.
+a) Sau bước (2), trang Duyên hải miền Trung là trang con của Trang chủ. (Đ)
+b) Sau bước (3), Hội An là trang cùng cấp với Duyên hải miền Trung. (S)
+c) Trên thanh điều hướng, Hội An nằm trong bảng chọn thả xuống của mục Duyên hải miền Trung. (Đ)
+d) Mỗi trang mới tạo đều có sẵn phần đầu trang. (Đ)
+Lời giải: a) Thêm trang con của Trang chủ. b) Hội An là trang con (cấp dưới) của Duyên hải miền Trung. c) Trang con hiện ở bảng chọn thả xuống của trang mẹ. d) Trang mới có sẵn phần đầu trang để nhập tiêu đề.
+
+Câu 2. Trên trang chủ, Lan gắn liên kết như sau: cụm "Đọc tiếp" ở khối Hội An liên kết tới trang Hội An; ảnh Bản Đôn liên kết tới trang Bản Đôn; một nút "Bản đồ du lịch" liên kết tới một trang bản đồ bên ngoài.
+a) Cả văn bản, hình ảnh và nút đều có thể gắn liên kết. (Đ)
+b) Liên kết của nút "Bản đồ du lịch" dùng địa chỉ URL. (Đ)
+c) Liên kết từ ảnh Bản Đôn là liên kết ra ngoài trang web. (S)
+d) Gắn liên kết sẽ làm nội dung trang Hội An được chép sang trang chủ. (S)
+Lời giải: a) Ba loại đối tượng đều gắn được liên kết. b) Trang bên ngoài cần URL. c) Trang Bản Đôn thuộc chính trang web. d) Liên kết chỉ mở trang đích, không chép nội dung.
+
+Câu 3. Về thanh điều hướng của Google Sites:
+a) Thanh điều hướng được tạo tự động từ danh sách trang. (Đ)
+b) Muốn thêm một mục vào thanh điều hướng phải chèn Hộp văn bản lên phần đầu trang. (S)
+c) Trang bị ẩn khỏi thanh điều hướng thì không còn mở được bằng bất kì cách nào. (S)
+d) Kéo thả trang trong khung Trang làm thay đổi thứ tự mục trên thanh điều hướng. (Đ)
+Lời giải: a) Đúng. b) Chỉ cần tạo trang, mục tự xuất hiện. c) Trang ẩn vẫn mở được qua liên kết. d) Thứ tự mục theo thứ tự trang trong khung Trang.
+
+Câu 4. Bạn Hùng đổi tên trang "Củ Chi" thành "Địa đạo Củ Chi" bằng lệnh Thuộc tính, rồi xoá nhầm trang "Đông Nam Bộ".
+a) Lệnh Thuộc tính dùng được để đổi tên trang. (Đ)
+b) Xoá trang Đông Nam Bộ thì trang con Địa đạo Củ Chi vẫn còn nguyên. (S)
+c) Nếu chỉ muốn tạm không hiện trang Đông Nam Bộ, Hùng nên dùng Ẩn khỏi thanh điều hướng. (Đ)
+d) Sau khi đổi tên trang, nên dùng Xem trước để kiểm tra lại các liên kết. (Đ)
+Lời giải: a) Thuộc tính sửa tên, đường dẫn. b) Xoá trang mẹ thì trang con cũng bị xoá. c) Ẩn giữ trang mà không hiện trên thanh. d) Kiểm tra liên kết sau khi sửa trang là thói quen tốt.

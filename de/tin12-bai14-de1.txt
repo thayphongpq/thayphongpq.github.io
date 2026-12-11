@@ -1,0 +1,226 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thuộc tính CSS nào dùng để đặt họ phông chữ (tên phông) cho văn bản?
+A. text-align
+B. font-size
+C. font-style
+*D. font-family
+Lời giải: font-family đặt phông chữ; font-size đặt cỡ chữ; font-style đặt kiểu chữ (nghiêng); text-align căn lề.
+
+Câu 2. Thuộc tính CSS nào dùng để đặt cỡ chữ?
+A. font-weight
+B. line-height
+*C. font-size
+D. text-indent
+Lời giải: font-size đặt cỡ chữ. font-weight là độ đậm, line-height là chiều cao dòng, text-indent là thụt lề dòng đầu.
+
+Câu 3. Muốn chữ hiển thị nghiêng, cần khai báo nào?
+A. `font-weight: italic;`
+B. `text-decoration: italic;`
+*C. `font-style: italic;`
+D. `font-family: italic;`
+Lời giải: Kiểu chữ nghiêng đặt bằng thuộc tính font-style với giá trị italic (normal là chữ thường).
+
+Câu 4. Muốn chữ hiển thị đậm, cần khai báo nào?
+A. `font-style: bold;`
+*B. `font-weight: bold;`
+C. `font-size: bold;`
+D. `text-align: bold;`
+Lời giải: Độ đậm của chữ đặt bằng font-weight; giá trị bold là đậm, normal là thường, hoặc các số 100 đến 900.
+
+Câu 5. Họ phông chữ chung nào gồm các phông có chân (có nét đuôi ở đầu và chân các nét chữ)?
+A. sans-serif
+B. monospace
+C. fantasy
+*D. serif
+Lời giải: serif là họ phông có chân, ví dụ Times New Roman; sans-serif là không chân, ví dụ Arial.
+
+Câu 6. Họ phông chữ chung nào có các kí tự rộng bằng nhau?
+A. cursive
+B. serif
+*C. monospace
+D. sans-serif
+Lời giải: monospace (ví dụ Courier New, Consolas) có mọi kí tự chiếm cùng một độ rộng, thường dùng để hiển thị mã lệnh.
+
+Câu 7. Thuộc tính nào dùng để thụt lề dòng đầu tiên của đoạn văn?
+*A. text-indent
+B. line-height
+C. text-align
+D. text-decoration
+Lời giải: text-indent đặt độ thụt lề cho dòng đầu tiên của đoạn văn, ví dụ text-indent: 2em.
+
+Câu 8. Khai báo nào làm cho đoạn văn được căn đều hai bên?
+A. `text-align: center;`
+*B. `text-align: justify;`
+C. `text-indent: justify;`
+D. `text-align: left;`
+Lời giải: Thuộc tính text-align nhận các giá trị left, right, center, justify; justify là căn đều hai bên.
+
+Câu 9. Khai báo nào tạo đường gạch chân cho chữ?
+*A. `text-decoration: underline;`
+B. `text-decoration: line-through;`
+C. `text-decoration: overline;`
+D. `font-style: underline;`
+Lời giải: underline là gạch chân; overline là gạch trên; line-through là gạch ngang qua chữ.
+
+Câu 10. Cỡ chữ mặc định của trình duyệt là 16px. Phần tử p nằm trực tiếp trong body (body giữ cỡ chữ mặc định) và có mẫu `p {font-size: 1.5em;}`. Cỡ chữ của đoạn văn là
+*A. 24px.
+B. 16px.
+C. 1,5px.
+D. 32px.
+Lời giải: em là đơn vị tương đối so với cỡ chữ của phần tử cha: 1,5 × 16 = 24px.
+
+Câu 11. Phần tử div có cỡ chữ 20px. Tiêu đề h2 nằm trực tiếp trong div có mẫu `h2 {font-size: 200%;}`. Cỡ chữ của h2 là
+A. 16px.
+B. 20px.
+C. 32px.
+*D. 40px.
+Lời giải: Phần trăm tính theo cỡ chữ của phần tử cha: 200% × 20px = 40px (không tính theo cỡ mặc định 16px).
+
+Câu 12. Đoạn văn có cỡ chữ 16px và mẫu `p {line-height: 2;}`. Chiều cao mỗi dòng của đoạn văn là
+*A. 32px.
+B. 16px.
+C. 2px.
+D. 18px.
+Lời giải: Giá trị số không có đơn vị của line-height là hệ số nhân với cỡ chữ: 2 × 16 = 32px.
+
+Câu 13. Với mẫu `h1 {font-family: Tahoma, Arial, sans-serif;}`, trình duyệt chọn phông cho tiêu đề h1 như thế nào?
+A. Dùng đồng thời cả ba phông cho các chữ khác nhau.
+B. Luôn dùng phông cuối cùng là sans-serif.
+*C. Dùng phông đầu tiên trong danh sách mà máy có; nếu không có phông nào thì dùng một phông thuộc họ sans-serif.
+D. Báo lỗi nếu máy không có phông Tahoma.
+Lời giải: Trình duyệt lần lượt thử các phông trong danh sách và dùng phông đầu tiên có trên máy; họ phông chung ở cuối là phương án dự phòng.
+
+Câu 14. Cách viết nào đúng khi tên phông chữ có dấu cách?
+A. `font-family: Times New Roman serif;`
+B. `font-family: (Times New Roman), serif;`
+C. `font-family: Times-New-Roman, serif;`
+*D. `font-family: "Times New Roman", serif;`
+Lời giải: Tên phông có dấu cách nên đặt trong dấu nháy; các phông trong danh sách cách nhau bởi dấu phẩy.
+
+Câu 15. So sánh hai mẫu `p {font-weight: 100;}` và `h3 {font-weight: 900;}`, phát biểu nào đúng?
+A. Đoạn văn có cỡ chữ 100px, tiêu đề có cỡ chữ 900px.
+*B. Chữ của tiêu đề h3 đậm hơn chữ của đoạn văn.
+C. Hai mẫu cho độ đậm như nhau.
+D. Chữ của đoạn văn đậm hơn chữ của tiêu đề h3.
+Lời giải: Với font-weight, số càng lớn chữ càng đậm (normal ứng với 400, bold ứng với 700). Mức đậm thực tế còn phụ thuộc phông có những độ đậm nào.
+
+Câu 16. Có mẫu `body {color: blue;}` và không có mẫu màu nào khác. Đoạn văn p trong trang có chữ màu gì?
+A. Đỏ, theo màu mặc định của đoạn văn.
+B. Đen, vì mẫu chỉ áp dụng cho chính thẻ body.
+*C. Xanh dương, vì p kế thừa màu chữ từ body.
+D. Không xác định được.
+Lời giải: Theo tính kế thừa, định dạng của phần tử cha được tự động áp dụng cho các phần tử con, cháu khi chúng không có mẫu riêng.
+
+Câu 17. Cho hai mẫu viết liên tiếp:
+```css
+h1 {color: red;}
+h1 {color: green;}
+```
+Tiêu đề h1 có chữ màu gì?
+*A. Xanh lá.
+B. Đỏ.
+C. Nửa đỏ nửa xanh.
+D. Đen, vì hai mẫu mâu thuẫn nên bị bỏ cả hai.
+Lời giải: Khi một phần tử có nhiều mẫu định dạng cùng đặt một thuộc tính, mẫu viết sau cùng được áp dụng.
+
+Câu 18. Cho các mẫu:
+```css
+p {color: red !important;}
+p {color: blue;}
+```
+Đoạn văn có chữ màu gì?
+*A. Đỏ, vì khai báo có !important được ưu tiên cao nhất.
+B. Xanh dương, vì mẫu đó viết sau cùng.
+C. Đen, vì hai mẫu mâu thuẫn.
+D. Tím, do trộn hai màu.
+Lời giải: !important cho khai báo mức ưu tiên cao nhất, không phụ thuộc thứ tự viết.
+
+Câu 19. Cho các mẫu:
+```css
+body {font-family: Arial, sans-serif;}
+h1 {font-family: Georgia, serif;}
+```
+Phát biểu nào đúng?
+A. Mọi chữ trong trang đều dùng phông Georgia.
+B. Tiêu đề h1 dùng phông Arial vì kế thừa từ body.
+C. Đoạn văn p dùng phông Georgia; tiêu đề h1 dùng phông Arial.
+*D. Đoạn văn p dùng phông Arial; tiêu đề h1 dùng phông Georgia.
+Lời giải: p không có mẫu riêng nên kế thừa phông Arial của body; h1 có mẫu riêng nên dùng Georgia thay vì kế thừa.
+
+Câu 20. Cho các mẫu:
+```css
+* {color: gray;}
+p {color: black;}
+```
+Phát biểu nào đúng?
+A. Mọi phần tử, kể cả đoạn văn, có chữ màu xám.
+B. Đoạn văn có chữ xám; tiêu đề h1 có chữ đen.
+*C. Đoạn văn có chữ đen; tiêu đề h1 có chữ xám.
+D. Mọi phần tử có chữ màu đen.
+Lời giải: Bộ chọn * áp dụng cho mọi phần tử nhưng có mức ưu tiên thấp nhất, nên mẫu riêng của p (chữ đen) được áp dụng cho đoạn văn; h1 không có mẫu riêng nên nhận màu xám từ *.
+
+Câu 21. Mẫu nào làm cho các liên kết trong trang không còn đường gạch chân?
+A. `a {text-decoration: underline;}`
+B. `a {font-style: normal;}`
+C. `a {text-align: none;}`
+*D. `a {text-decoration: none;}`
+Lời giải: Trình duyệt mặc định gạch chân liên kết; text-decoration: none bỏ đường gạch chân đó.
+
+Câu 22. Yêu cầu: mọi đoạn văn có cỡ chữ 18px, thụt lề dòng đầu 2em và căn đều hai bên. Mẫu nào đáp ứng yêu cầu?
+A. `p {font-size: 18px; text-align: 2em; text-indent: justify;}`
+*B. `p {font-size: 18px; text-indent: 2em; text-align: justify;}`
+C. `p {font-weight: 18px; text-indent: 2em; text-align: center;}`
+D. `p {font-size: 18; text-indent: 2em; text-decoration: justify;}`
+Lời giải: Cỡ chữ dùng font-size (phải có đơn vị px), thụt lề dòng đầu dùng text-indent, căn đều hai bên dùng text-align: justify.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho các mẫu định dạng:
+```css
+body {font-family: "Times New Roman", serif; color: navy;}
+h1 {font-family: Arial, sans-serif; text-align: center;}
+p {text-indent: 2em; text-align: justify;}
+```
+a) Đoạn văn p dùng phông Times New Roman do kế thừa từ body. (Đ)
+b) Tiêu đề h1 có chữ màu navy. (Đ)
+c) Tiêu đề h1 dùng phông chữ có chân. (S)
+d) Mọi dòng của đoạn văn đều được thụt vào 2em. (S)
+Lời giải: a) p không có mẫu phông riêng nên kế thừa từ body. b) h1 không có mẫu màu riêng nên kế thừa màu navy. c) h1 có mẫu riêng dùng Arial, sans-serif là phông không chân. d) text-indent chỉ thụt lề dòng đầu tiên.
+
+Câu 2. Trong trang web, body có mẫu `body {font-size: 20px;}`; tiêu đề h1 và đoạn văn p nằm trực tiếp trong body với các mẫu:
+```css
+h1 {font-size: 200%;}
+p {font-size: 1.5em;}
+```
+a) Tiêu đề h1 có cỡ chữ 40px. (Đ)
+b) Đoạn văn p có cỡ chữ 30px. (Đ)
+c) Nếu xoá mẫu của body (cỡ chữ mặc định 16px) thì đoạn văn có cỡ chữ 24px. (Đ)
+d) 1.5em luôn bằng 1,5 lần 16px, không phụ thuộc phần tử cha. (S)
+Lời giải: a) 200% × 20 = 40px. b) 1,5 × 20 = 30px. c) 1,5 × 16 = 24px. d) em tính theo cỡ chữ của phần tử cha nên thay đổi khi phần tử cha đổi cỡ chữ.
+
+Câu 3. Cho các mẫu định dạng:
+```css
+h1 {text-align: left;}
+h1 {text-align: center !important;}
+h1 {text-align: right;}
+p {color: red;}
+p {color: blue;}
+```
+a) Tiêu đề h1 căn phải vì mẫu căn phải viết sau cùng. (S)
+b) Tiêu đề h1 căn giữa. (Đ)
+c) Đoạn văn có chữ màu xanh dương. (Đ)
+d) Nếu xoá !important thì tiêu đề h1 căn phải. (Đ)
+Lời giải: a), b) Khai báo có !important được ưu tiên cao nhất nên h1 căn giữa. c) Hai mẫu p không có !important, mẫu viết sau (blue) được áp dụng. d) Khi không còn !important, mẫu viết sau cùng (right) được áp dụng.
+
+Câu 4. Cho các mẫu định dạng:
+```css
+p {font-size: 16px; line-height: 1.5;}
+a {text-decoration: none;}
+h2 {text-decoration: underline; font-style: italic;}
+```
+a) Chiều cao mỗi dòng của đoạn văn là 24px. (Đ)
+b) Các liên kết không có đường gạch chân. (Đ)
+c) Tiêu đề h2 có đường gạch ngang qua chữ. (S)
+d) Khai báo font-style: italic làm tiêu đề h2 mất chữ đậm. (S)
+Lời giải: a) 1,5 × 16 = 24px. b) text-decoration: none bỏ gạch chân. c) underline là gạch chân, gạch ngang là line-through. d) font-style chỉ đổi kiểu nghiêng; độ đậm do font-weight quyết định nên h2 vẫn đậm như mặc định.

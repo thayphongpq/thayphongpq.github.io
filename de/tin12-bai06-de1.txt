@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, không gian mạng (thế giới ảo) là
+A. một căn phòng chứa nhiều máy tính nối mạng.
+B. nơi chỉ dành cho các trò chơi điện tử trực tuyến.
+C. hệ thống dây cáp quang nối các quốc gia.
+*D. nơi con người giao tiếp với nhau bằng các phương tiện truyền thông dựa trên công nghệ số và nền tảng trực tuyến.
+Lời giải: Không gian mạng là môi trường giao tiếp, trao đổi thông tin qua các phương tiện truyền thông dựa trên công nghệ số và nền tảng trực tuyến.
+
+Câu 2. Hình thức nào sau đây là giao tiếp trong không gian mạng?
+A. Trao đổi trực tiếp với thầy giáo sau giờ học.
+B. Nói chuyện với bạn trong giờ ra chơi ở sân trường.
+*C. Trao đổi bài tập với bạn qua ứng dụng nhắn tin.
+D. Viết thư tay gửi qua bưu điện.
+Lời giải: Nhắn tin qua ứng dụng diễn ra trên nền tảng trực tuyến. Các hình thức còn lại là giao tiếp trực tiếp hoặc qua thư giấy.
+
+Câu 3. Nhật kí web (blog) là
+A. dịch vụ chuyển tiền trực tuyến.
+B. phần mềm soạn thảo văn bản ngoại tuyến.
+C. ứng dụng chỉ dùng để gọi điện thoại video.
+*D. trang web cá nhân, nơi người viết đăng các bài viết theo thời gian để chia sẻ với người đọc.
+Lời giải: Blog (nhật kí web) là một hình thức giao tiếp trong không gian mạng: người viết đăng bài, người đọc bình luận, trao đổi.
+
+Câu 4. Phần mềm, dịch vụ nào sau đây chủ yếu dùng để họp, học trực tuyến bằng video và chia sẻ màn hình?
+*A. Zoom.
+B. Paint.
+C. Microsoft Excel.
+D. Notepad.
+Lời giải: Zoom (cũng như Google Meet, Microsoft Teams) cho phép tổ chức họp, lớp học trực tuyến qua video, chia sẻ màn hình, ghi lại buổi họp.
+
+Câu 5. Ưu điểm “thuận tiện” của giao tiếp trong không gian mạng thể hiện ở chỗ
+*A. không phụ thuộc thời gian và địa điểm, hai bên không cần có mặt cùng lúc, cùng nơi.
+B. người giao tiếp luôn nhìn rõ nét mặt, cử chỉ của nhau.
+C. thông tin trao đổi không bao giờ bị lộ.
+D. không cần thiết bị và kết nối mạng.
+Lời giải: Có thể giao tiếp mọi lúc, mọi nơi; ví dụ ở nhà vẫn hỏi bài thầy cô qua email, tin nhắn.
+
+Câu 6. Ví dụ nào thể hiện ưu điểm “tiết kiệm thời gian và chi phí” của giao tiếp trong không gian mạng?
+A. Đi xe buýt đến nhà bạn để hỏi bài.
+*B. Gọi video cho người thân ở nước ngoài qua Internet thay cho gọi điện thoại quốc tế.
+C. Mua thêm điện thoại để gọi nhiều hơn.
+D. Đọc một bài báo in trên giấy.
+Lời giải: Gọi video qua Internet gần như miễn phí và không mất thời gian đi lại.
+
+Câu 7. Nhược điểm “thiếu tín hiệu phi ngôn ngữ” khi nhắn tin là
+A. không gửi được ảnh và video.
+B. người nhận phải trả phí cho mỗi tin nhắn.
+*C. không thấy nét mặt, cử chỉ, không nghe giọng điệu nên dễ hiểu sai ý nhau.
+D. tin nhắn không gửi được chữ tiếng Việt.
+Lời giải: Tín hiệu phi ngôn ngữ là nét mặt, ánh mắt, cử chỉ, giọng điệu; thiếu chúng thì một câu đùa có thể bị hiểu là nghiêm túc.
+
+Câu 8. Nhược điểm nào sau đây của giao tiếp trong không gian mạng liên quan đến việc thông tin cá nhân bị đánh cắp, lợi dụng?
+A. Công cụ giao tiếp đa dạng.
+B. Tiết kiệm thời gian và chi phí.
+C. Mở rộng kết nối xã hội.
+*D. Nguy cơ về bảo mật và quyền riêng tư.
+Lời giải: Thông tin gửi, lưu trên mạng có thể bị lộ, bị đánh cắp, bị lợi dụng để lừa đảo; đó là nguy cơ về bảo mật và quyền riêng tư.
+
+Câu 9. Cuộc họp trực tuyến của lớp bị gián đoạn vì mất điện và mất kết nối Internet. Đây là biểu hiện của nhược điểm nào?
+*A. Dễ bị ảnh hưởng bởi sự cố kĩ thuật.
+B. Thiếu kết nối quan hệ cá nhân chặt chẽ.
+C. Thiếu tín hiệu phi ngôn ngữ.
+D. Nguy cơ về quyền riêng tư.
+Lời giải: Giao tiếp qua mạng phụ thuộc vào điện, thiết bị, đường truyền; sự cố kĩ thuật làm gián đoạn giao tiếp.
+
+Câu 10. Biểu tượng cảm xúc, ảnh, video, tệp đính kèm, chia sẻ màn hình,... thể hiện ưu điểm nào của giao tiếp trong không gian mạng?
+A. Thiếu tín hiệu phi ngôn ngữ.
+*B. Công cụ giao tiếp đa dạng.
+C. Dễ bị ảnh hưởng bởi sự cố kĩ thuật.
+D. Nguy cơ về bảo mật.
+Lời giải: Giao tiếp qua mạng có nhiều công cụ: văn bản, hình ảnh, âm thanh, video, biểu tượng cảm xúc,...
+
+Câu 11. Tính nhân văn được thể hiện qua
+*A. việc giúp đỡ nhau trong hoạn nạn, biết lắng nghe, chia sẻ, đặt mình vào vị trí người khác để đồng cảm.
+B. việc luôn tranh luận để giành phần thắng.
+C. việc có thật nhiều bạn bè trên mạng xã hội.
+D. việc đăng bài thật nhiều mỗi ngày.
+Lời giải: Theo SGK, tính nhân văn là giúp đỡ lẫn nhau, lắng nghe, chia sẻ khó khăn, thấu hiểu và đồng cảm với người khác.
+
+Câu 12. Hành vi nào sau đây thể hiện ứng xử nhân văn trong không gian mạng?
+A. Bình luận chê bai ngoại hình của người khác.
+*B. Nhắn tin động viên một bạn trong lớp vừa gặp chuyện buồn.
+C. Chia sẻ số điện thoại của bạn lên mạng khi chưa hỏi bạn.
+D. Chụp ảnh bạn đang ngủ gật rồi đăng lên nhóm lớp để trêu.
+Lời giải: Động viên, an ủi người gặp khó khăn là biểu hiện của sự thấu hiểu và hỗ trợ.
+
+Câu 13. Hành vi nào sau đây xâm phạm quyền riêng tư của người khác?
+A. Hỏi ý kiến bạn trước khi đăng ảnh chụp chung.
+*B. Chụp màn hình tin nhắn riêng của bạn rồi gửi vào nhóm lớp khi bạn chưa đồng ý.
+C. Chia sẻ đường dẫn bài báo chính thống về kì thi tốt nghiệp.
+D. Gửi lời chúc mừng sinh nhật bạn qua tin nhắn.
+Lời giải: Tin nhắn riêng là thông tin cá nhân; đưa cho người khác xem khi chưa được phép là xâm phạm quyền riêng tư.
+
+Câu 14. Khi tham gia thảo luận trên diễn đàn và có người nêu ý kiến trái ngược với mình, ứng xử phù hợp là
+*A. bình tĩnh, lịch sự trình bày quan điểm và tôn trọng ý kiến khác.
+B. dùng lời lẽ gay gắt để bảo vệ quan điểm.
+C. kêu gọi mọi người chặn tài khoản người đó.
+D. đăng thông tin cá nhân của người đó lên diễn đàn.
+Lời giải: Trong thảo luận cần lịch sự, bình tĩnh, góp ý vào vấn đề chứ không công kích cá nhân.
+
+Câu 15. Trước khi chia sẻ một tin bài trên mạng xã hội, em cần làm gì trước tiên?
+A. Sửa nội dung cho hấp dẫn hơn.
+B. Chia sẻ ngay để mọi người biết sớm.
+C. Thêm bình luận giật gân để nhiều người chú ý.
+*D. Kiểm tra tính chính xác và nguồn gốc của tin bài.
+Lời giải: Kiểm tra tin từ nguồn chính thống để không góp phần lan truyền tin giả, tin chưa kiểm chứng.
+
+Câu 16. Câu nào sau đây thể hiện nguyên tắc ứng xử “đối xử với người khác theo cách mà mình muốn được đối xử”?
+*A. Mình không muốn bị chế giễu trên mạng thì cũng không chế giễu người khác.
+B. Chỉ cần lịch sự với người quen, còn người lạ thì không cần.
+C. Người khác chê mình thì mình chê lại gấp đôi.
+D. Trên mạng ẩn danh nên nói gì cũng được.
+Lời giải: Đặt mình vào vị trí người khác; điều mình không muốn thì đừng làm với người khác.
+
+Câu 17. Vì sao không nên viết bình luận toàn bằng chữ IN HOA kèm nhiều dấu chấm than?
+A. Vì mạng xã hội cấm viết chữ in hoa.
+B. Vì chữ in hoa làm hỏng bàn phím.
+*C. Người đọc dễ hiểu là người viết đang quát, tức giận, thiếu lịch sự.
+D. Vì máy tính không hiển thị được chữ in hoa.
+Lời giải: Trong giao tiếp trên mạng, chữ in hoa toàn bộ thường được hiểu là đang “hét”, dễ gây hiểu lầm và khó chịu.
+
+Câu 18. Bạn Nam thấy một bài đăng kêu gọi quyên góp cho một em nhỏ bị bệnh, kèm số tài khoản cá nhân lạ và chưa rõ nguồn. Nam nên làm gì?
+A. Chuyển tiền ngay vì việc tốt không cần kiểm tra.
+B. Bình luận chửi người đăng là lừa đảo.
+C. Chia sẻ ngay vào mọi nhóm để nhiều người cùng chuyển tiền.
+*D. Kiểm tra thông tin qua kênh chính thống (nhà trường, chính quyền, tổ chức từ thiện uy tín) trước khi chia sẻ hay quyên góp.
+Lời giải: Giúp đỡ là nhân văn nhưng phải tỉnh táo: kiểm tra nguồn tin để tránh lừa đảo và không lan truyền thông tin sai.
+
+Câu 19. Một video quay cảnh học sinh đánh nhau đang được lan truyền. Ứng xử nhân văn là
+A. tìm và đăng tên, địa chỉ của những người trong video.
+*B. không chia sẻ tiếp, khuyên bạn bè không phát tán và báo cho thầy cô, người có trách nhiệm.
+C. tải về và đăng lại lên nhiều trang để tăng lượt xem.
+D. chia sẻ kèm bình luận chế giễu những người trong video.
+Lời giải: Phát tán video bạo lực làm tổn thương người trong cuộc và cổ vũ hành vi xấu; cần ngăn lan truyền và báo người có trách nhiệm.
+
+Câu 20. Bạn Hoa bị một số tài khoản để lại nhiều bình luận chế giễu, đe doạ dưới ảnh của mình. Lời khuyên nào phù hợp nhất?
+A. Tìm thông tin cá nhân của những người đó để đăng lên mạng.
+*B. Không đáp trả bằng lời lẽ xấu, lưu lại bằng chứng, chặn và báo cáo các tài khoản đó, nói với thầy cô hoặc cha mẹ.
+C. Giữ kín một mình, không nói với ai.
+D. Đáp trả bằng những lời lẽ nặng nề hơn.
+Lời giải: Gặp bắt nạt trên mạng cần bình tĩnh, giữ bằng chứng, dùng chức năng chặn, báo cáo và tìm sự hỗ trợ của người lớn.
+
+Câu 21. Bạn Minh bị ốm phải nghỉ học, muốn viết thư điện tử nhờ bạn cho mượn vở. Thư nào sau đây phù hợp nhất?
+A. Gửi cùng một thư cho tất cả mọi người trong danh bạ.
+B. Không có tiêu đề, viết toàn chữ in hoa: “CHO MƯỢN VỞ NGAY!!!”.
+*C. Có tiêu đề rõ ràng, lời chào, nêu lí do và đề nghị cụ thể, lời cảm ơn và chữ kí.
+D. Chỉ gửi tệp đính kèm trống, không có nội dung.
+Lời giải: Thư điện tử lịch sự cần tiêu đề, lời chào, nội dung rõ ràng (lí do, đề nghị), lời cảm ơn, chữ kí.
+
+Câu 22. Biện pháp nào giúp hạn chế nhược điểm “thiếu tín hiệu phi ngôn ngữ” khi trao đổi việc quan trọng qua mạng?
+A. Viết thật ngắn, dùng nhiều từ viết tắt.
+B. Viết toàn bộ bằng chữ in hoa cho rõ.
+*C. Diễn đạt rõ ràng, đọc lại trước khi gửi, có thể gọi video hoặc gặp trực tiếp khi cần.
+D. Không trả lời tin nhắn để tránh hiểu lầm.
+Lời giải: Viết rõ ràng, đọc lại, chọn hình thức có hình ảnh, giọng nói (gọi video) giúp giảm hiểu lầm.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Xét các tình huống: (1) Hỏi đáp với chatbot tư vấn tuyển sinh trên trang web của một trường đại học; (2) Tham gia một lớp học trực tuyến; (3) Gọi điện video cho ông bà ở quê; (4) Hẹn bạn gặp nhau ở quán nước để trò chuyện.
+a) Tình huống (1) là giao tiếp trong không gian mạng. (Đ)
+b) Tình huống (2) và (3) là giao tiếp trong không gian mạng. (Đ)
+c) Tình huống (4) là giao tiếp trong không gian mạng vì cuộc hẹn được nhắn qua điện thoại. (S)
+d) Giao tiếp trong không gian mạng chỉ gồm giao tiếp giữa người với người qua mạng xã hội. (S)
+Lời giải: a), b) Đều diễn ra qua nền tảng trực tuyến. c) Cuộc trò chuyện diễn ra trực tiếp, mặt đối mặt. d) Còn có email, nhắn tin, gọi video, diễn đàn, blog, lớp học trực tuyến, trao đổi với chatbot,...
+
+Câu 2. Lớp 12A học trực tuyến trong mấy ngày mưa bão qua Google Meet.
+a) Học sinh vẫn học được dù không đến trường; đó là ưu điểm thuận tiện. (Đ)
+b) Thầy giáo khó nhận ra học sinh có hiểu bài hay không qua nét mặt; đó là nhược điểm thiếu tín hiệu phi ngôn ngữ. (Đ)
+c) Gửi đường dẫn và mật khẩu phòng học lên một trang công khai là an toàn vì chỉ học sinh mới quan tâm. (S)
+d) Giao tiếp trực tuyến không bao giờ bị gián đoạn vì sự cố kĩ thuật. (S)
+Lời giải: a) Không phụ thuộc địa điểm. b) Đó là nhược điểm thiếu tín hiệu phi ngôn ngữ. c) Người lạ có thể vào phá rối, lộ thông tin; cần giữ kín đường dẫn, mật khẩu. d) Mất điện, mất mạng, lỗi thiết bị có thể làm gián đoạn.
+
+Câu 3. Bạn An đọc được một bài viết chê bai trường mình trên một diễn đàn và rất bực tức.
+a) An nên bình tĩnh, đọc kĩ và kiểm tra thông tin trước khi phản hồi. (Đ)
+b) Nếu phản hồi, An nên dùng lời lẽ lịch sự và nêu dẫn chứng cụ thể. (Đ)
+c) An nên kêu gọi bạn bè vào bình luận xúc phạm người viết. (S)
+d) Dùng tài khoản ẩn danh để lăng mạ người viết thì không vi phạm gì. (S)
+Lời giải: a), b) Ứng xử nhân văn: bình tĩnh, lịch sự, tôn trọng, góp ý vào vấn đề. c) Kêu gọi xúc phạm là bắt nạt trên mạng. d) Xúc phạm, vu khống trên mạng vẫn có thể bị xử lí theo pháp luật dù dùng tài khoản ẩn danh.
+
+Câu 4. Trước khi đăng một bức ảnh chụp chung cả nhóm lên mạng xã hội, bạn Linh tự hỏi bốn câu: có đúng sự thật không, có bổ ích không, có làm tổn thương ai không, đã được mọi người cho phép chưa.
+a) Hỏi ý kiến các bạn trong ảnh trước khi đăng là tôn trọng quyền riêng tư. (Đ)
+b) Nếu có bạn trong ảnh không đồng ý, Linh nên không đăng hoặc chọn ảnh khác. (Đ)
+c) Ảnh do Linh chụp thì Linh được đăng mà không cần hỏi ai. (S)
+d) Bốn câu hỏi trên chỉ cần dùng khi đăng bài, không cần khi chia sẻ bài của người khác. (S)
+Lời giải: a), b) Ảnh có hình người khác thì cần sự đồng ý của họ. c) Người chụp không có quyền tự ý công khai hình ảnh của người khác. d) Chia sẻ lại cũng là phát tán thông tin nên cũng phải cân nhắc như vậy.

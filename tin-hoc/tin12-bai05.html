@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 5. Thực hành chia sẻ tài nguyên trên mạng – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 2. Mạng máy tính và Internet</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 5</small>Thực hành chia sẻ tài nguyên trên mạng</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống. Các bước thao tác viết theo Windows 10/11; tên mục, nút có thể khác đôi chút tuỳ phiên bản. Hình trên trang này là sơ đồ giản lược do trang web vẽ, số hiệu hình có thể khác SGK.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết điều kiện và các thiết lập cần có để chia sẻ tài nguyên trong mạng cục bộ (LAN).</li>
+  <li>Chia sẻ được thư mục, tệp cho các máy khác trong mạng với quyền chỉ đọc hoặc đọc/ghi, và biết dừng chia sẻ.</li>
+  <li>Chia sẻ được máy in và kết nối tới máy in chia sẻ từ máy khác.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Một văn phòng có 5 nhân viên, mỗi người một máy tính nối chung một mạng cục bộ. Có cần mua 5 máy in không? Nếu muốn mọi người cùng xem một thư mục tài liệu chung thì có cách nào thay cho việc chép qua USB?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Không cần. Chỉ cần một máy in nối với một máy tính (hoặc nối thẳng vào mạng), sau đó <b>chia sẻ máy in</b> để cả 5 máy cùng in được. Tài liệu chung cũng vậy: đặt vào một thư mục rồi <b>chia sẻ thư mục</b> đó trên mạng, các máy khác mở trực tiếp qua mạng. Cách này tiết kiệm chi phí, thiết bị và thời gian; dữ liệu chỉ có một bản nên không bị lệch nhau.</p></details></div>
+
+<h2>1. Chuẩn bị</h2>
+<p><b>Tài nguyên mạng</b> là những gì một máy trong mạng có thể cho máy khác dùng chung: thư mục, tệp, ổ đĩa, máy in, máy quét,... Muốn chia sẻ được, cần:</p>
+<ul>
+  <li>Các máy <b>cùng một mạng cục bộ</b> (nối cùng switch hoặc cùng điểm truy cập Wi-Fi) và nhìn thấy nhau.</li>
+  <li>Máy chia sẻ <b>bật chức năng chia sẻ</b> và <b>cấp quyền truy cập</b> cho người dùng khác (chỉ đọc, đọc/ghi,...).</li>
+  <li>Máy được chia sẻ biết <b>tên máy</b> hoặc <b>địa chỉ IP</b> của máy chia sẻ.</li>
+</ul>
+<p>Trong bài, máy chia sẻ tên là <b>MAY_1</b>, các máy dùng chung là <b>MAY_2</b>, <b>MAY_3</b>. Xem tên máy ở <b>Settings → System → About</b> (mục Device name).</p>
+<figure class="hinh"><img src="hinh/tin12-h05-1.svg" width="520" height="290" alt="Sơ đồ mạng cục bộ. Bên trái là MAY_1, máy chia sẻ, có thư mục chia sẻ ChiaSe12A và máy in chia sẻ MayIn_P1. Ở giữa là Switch hoặc Wi-Fi. Bên phải là MAY_2 mở thư mục ChiaSe12A qua mục Network, và MAY_3 thêm máy in MayIn_P1 rồi in tài liệu. Dưới cùng là đường dẫn mạng \\MAY_1\ChiaSe12A và \\MAY_1\MayIn_P1, dạng \\tên máy\tên chia sẻ, có thể thay tên máy bằng địa chỉ IP."><figcaption>Hình 5.1. Chia sẻ thư mục và máy in trong mạng cục bộ</figcaption></figure>
+
+<h2>2. Nhiệm vụ 1. Chia sẻ tệp, thư mục trên mạng cục bộ</h2>
+<p><b>Yêu cầu.</b> Trên MAY_1 tạo thư mục <b>ChiaSe12A</b> chứa vài tệp văn bản; chia sẻ thư mục đó để MAY_2 đọc được, sau đó cho phép MAY_2 sửa được, cuối cùng dừng chia sẻ.</p>
+
+<h3>a) Bật phát hiện mạng và chia sẻ tệp, máy in (làm trên các máy)</h3>
+<p><b>Bước 1:</b> Đặt mạng đang dùng là mạng riêng: <b>Settings → Network &amp; Internet</b> → chọn kết nối đang dùng (Ethernet hoặc Wi-Fi) → <b>Network profile type</b> chọn <b>Private</b> (mạng riêng). Mạng công cộng (Public) mặc định chặn việc các máy nhìn thấy nhau.</p>
+<p><b>Bước 2:</b> Mở <b>Control Panel → Network and Internet → Network and Sharing Center → Change advanced sharing settings</b> (Windows 11: Settings → Network &amp; Internet → Advanced network settings → <b>Advanced sharing settings</b>).</p>
+<p><b>Bước 3:</b> Ở mục <b>Private</b>: bật <b>Network discovery</b> (cho phép phát hiện mạng – máy mình thấy máy khác và ngược lại) và bật <b>File and printer sharing</b> (chia sẻ tệp và máy in).</p>
+<p><b>Bước 4:</b> Ở mục <b>All networks</b>: bật <b>Public folder sharing</b> nếu muốn dùng thư mục công cộng <code>C:\Users\Public</code>; trong phòng máy có thể tắt <b>Password protected sharing</b> để máy khác vào mà không cần tài khoản của MAY_1. Nháy <b>Save changes</b> (nếu có).</p>
+<p class="trang-sgk">Nếu đã làm đủ các bước mà máy khác vẫn không thấy MAY_1, SGK hướng dẫn tạm dừng tường lửa: <b>Windows Security → Firewall &amp; network protection → Private network</b> → tắt <b>Microsoft Defender Firewall</b>. Đây chỉ là thao tác tạm thời khi thực hành; làm xong phải <b>bật lại tường lửa</b>. Bình thường, khi bật File and printer sharing, Windows đã tự mở các cổng cần thiết cho mạng riêng.</p>
+
+<h3>b) Chia sẻ thư mục ChiaSe12A (làm trên MAY_1)</h3>
+<p><b>Bước 1:</b> Nháy chuột phải vào thư mục <b>ChiaSe12A</b>, chọn <b>Properties</b>, mở thẻ <b>Sharing</b>, nháy nút <b>Share…</b>.</p>
+<p><b>Bước 2:</b> Trong hộp thoại <b>Network access</b>, ở ô chọn người dùng chọn <b>Everyone</b> (mọi người) rồi nháy <b>Add</b>.</p>
+<p><b>Bước 3:</b> Ở cột <b>Permission Level</b> của Everyone, chọn mức quyền:</p>
+<div class="bang"><table>
+  <tr><th>Mức quyền</th><th>Người dùng ở máy khác được</th></tr>
+  <tr><td><b>Read</b> (chỉ đọc)</td><td>Mở, xem, sao chép tệp về máy mình; <b>không</b> sửa, xoá, thêm tệp được</td></tr>
+  <tr><td><b>Read/Write</b> (đọc/ghi)</td><td>Xem, sửa, thêm, xoá tệp trong thư mục chia sẻ</td></tr>
+  <tr><td><b>Remove</b></td><td>Gỡ người dùng đó khỏi danh sách được chia sẻ</td></tr>
+</table></div>
+<p><b>Bước 4:</b> Nháy <b>Share</b>. Windows báo thư mục đã được chia sẻ và cho biết đường dẫn mạng, ví dụ <code>\\MAY_1\ChiaSe12A</code>. Nháy <b>Done</b>.</p>
+<figure class="hinh"><img src="hinh/tin12-h05-2.svg" width="520" height="330" alt="a) Hộp thoại ChiaSe12A Properties, thẻ Sharing được khoanh đỏ, nút Share… được khoanh đỏ, mũi tên dẫn sang hộp thoại Network access. b) Ô chọn người dùng ghi Everyone, nút Add được khoanh đỏ. Bảng gồm cột Name và Permission Level: Admin (chủ máy) là Owner; Everyone là Read, ô Read được khoanh đỏ và mở danh sách gồm Read (chỉ đọc) đang được chọn, Read/Write (đọc/ghi), Remove (gỡ bỏ). c) Chọn mức quyền cho Everyone. d) Nút Share được khoanh đỏ, bên cạnh là nút Cancel; nháy Share rồi Done."><figcaption>Hình 5.2. Thêm Everyone và chọn mức quyền khi chia sẻ thư mục</figcaption></figure>
+<p class="trang-sgk">Cách khác: ở thẻ Sharing nháy <b>Advanced Sharing…</b> → đánh dấu <b>Share this folder</b> → đặt tên chia sẻ → nút <b>Permissions</b> để cấp quyền cho Everyone (Read, Change, Full Control) → OK. Muốn chia sẻ cả một ổ đĩa thì phải dùng cách này.</p>
+
+<h3>c) Truy cập thư mục chia sẻ (làm trên MAY_2)</h3>
+<p><b>Bước 1:</b> Mở <b>File Explorer</b>, nháy mục <b>Network</b> ở khung bên trái. Các máy trong mạng hiện ra; nháy đúp vào <b>MAY_1</b>.</p>
+<p><b>Bước 2:</b> Nháy đúp vào thư mục <b>ChiaSe12A</b> để xem các tệp. Cũng có thể gõ thẳng đường dẫn <code>\\MAY_1\ChiaSe12A</code> (hoặc <code>\\</code> + địa chỉ IP của MAY_1, ví dụ <code>\\192.168.1.10</code>) vào thanh địa chỉ của File Explorer hoặc hộp thoại Run (Windows + R).</p>
+<p><b>Bước 3:</b> Kiểm tra quyền: với quyền <b>Read</b>, mở được tệp nhưng khi sửa rồi lưu đè hoặc tạo tệp mới thì Windows báo không có quyền. Quay lại MAY_1 đổi quyền sang <b>Read/Write</b>, thử lại thì sửa, lưu được.</p>
+
+<h3>d) Dừng chia sẻ (làm trên MAY_1)</h3>
+<p>Mở lại <b>Properties → Sharing → Advanced Sharing…</b>, bỏ đánh dấu <b>Share this folder</b> → OK. Hoặc nháy chuột phải vào thư mục → <b>Give access to</b> (Windows 11: Show more options → Give access to) → <b>Remove access</b>. Sau đó MAY_2 không mở được thư mục nữa.</p>
+
+<p><b>Câu hỏi.</b> Điều kiện nào sau đây là cần thiết để một máy trong mạng cục bộ dùng được thư mục trên máy khác?</p>
+<ol type="A">
+  <li>Hai máy phải cùng hãng sản xuất.</li>
+  <li>Hai người dùng phải kết bạn với nhau trên mạng xã hội.</li>
+  <li>Người dùng phải trả phí cho nhà cung cấp dịch vụ Internet.</li>
+  <li>Máy có thư mục phải chia sẻ thư mục đó và cấp quyền truy cập (đọc, ghi,...) cho người dùng khác.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><p><b>D.</b> Chia sẻ trong mạng cục bộ là thiết lập kĩ thuật bên trong mạng: máy chủ của tài nguyên bật chia sẻ và cấp quyền. Không liên quan tới hãng máy, mạng xã hội hay phí Internet (mạng LAN không có Internet vẫn chia sẻ được).</p></details>
+
+<div class="chu-y"><ul>
+  <li>Mạng đang để chế độ <b>Public</b> hoặc chưa bật Network discovery: mục Network không hiện máy khác.</li>
+  <li>Chỉ thêm Everyone mà quên nháy <b>Share</b>: thư mục chưa được chia sẻ.</li>
+  <li>Cấp <b>Read/Write</b> cho Everyone với thư mục quan trọng: bất kì ai trong mạng cũng xoá được dữ liệu. Chỉ cấp quyền ghi khi thật cần.</li>
+  <li>Tắt tường lửa để thử rồi quên bật lại: máy dễ bị tấn công.</li>
+  <li>Gõ sai dấu gạch: đường dẫn mạng dùng hai dấu gạch ngược <code>\\</code>, không phải <code>//</code>.</li>
+</ul></div>
+
+<h2>3. Nhiệm vụ 2. Chia sẻ máy in trên mạng cục bộ</h2>
+<p><b>Yêu cầu.</b> MAY_1 đã cài đặt và in được bằng máy in nối qua cổng USB. Chia sẻ máy in đó để MAY_2 in được qua mạng.</p>
+<h3>a) Chia sẻ máy in (làm trên MAY_1)</h3>
+<p><b>Bước 1:</b> Mở <b>Control Panel → Hardware and Sound → Devices and Printers</b> (View devices and printers). Nháy chuột phải vào máy in cần chia sẻ, chọn <b>Printer properties</b>.</p>
+<p><b>Bước 2:</b> Mở thẻ <b>Sharing</b>, đánh dấu <b>Share this printer</b>, đặt tên chia sẻ ở ô <b>Share name</b>, ví dụ <b>MayIn_P1</b>. Nháy <b>OK</b>.</p>
+<h3>b) Kết nối tới máy in chia sẻ (làm trên MAY_2)</h3>
+<p><b>Bước 1:</b> Mở <b>Settings → Bluetooth &amp; devices</b> (Windows 10: Devices) <b>→ Printers &amp; scanners</b>, nháy <b>Add device</b> (Add a printer or scanner). Windows tìm các máy in trong mạng; nếu thấy MayIn_P1 thì chọn và thêm luôn.</p>
+<p><b>Bước 2:</b> Nếu không thấy, nháy <b>The printer that I want isn't listed</b> (Add manually), chọn <b>Select a shared printer by name</b>, nháy <b>Browse…</b> để chọn MAY_1 rồi chọn máy in MayIn_P1 (hoặc gõ <code>\\MAY_1\MayIn_P1</code>), nháy <b>Next</b>.</p>
+<p><b>Bước 3:</b> Windows tự cài trình điều khiển (driver) lấy từ MAY_1; nháy <b>Next</b>, có thể nháy <b>Print a test page</b> để in thử, rồi <b>Finish</b>. Từ nay, khi in ở MAY_2, chọn máy in MayIn_P1 trong danh sách máy in.</p>
+<figure class="hinh"><img src="hinh/tin12-h05-3.svg" width="520" height="300" alt="Hai cột các bước. Trên MAY_1 có máy in: 1. Control Panel, Hardware and Sound; 2. Devices and Printers, chuột phải vào máy in; 3. Printer properties, mở thẻ Sharing; 4. Share this printer, đặt Share name rồi OK. Trên MAY_2 máy dùng chung: 1. Settings, Printers and scanners; 2. Add device (thêm máy in); 3. The printer that I want isn't listed; 4. Select a shared printer by name, Browse rồi Next. Ghi chú: tên mục theo Windows 10/11, có thể khác đôi chút tuỳ phiên bản; xong thì in thử một trang."><figcaption>Hình 5.3. Chia sẻ máy in và kết nối tới máy in chia sẻ</figcaption></figure>
+<p class="trang-sgk">Lưu ý: muốn MAY_2 in được thì MAY_1 phải đang <b>bật</b> và máy in phải đang nối với MAY_1. Máy in có cổng mạng (LAN, Wi-Fi) thì có thể nối thẳng vào mạng, các máy thêm máy in theo địa chỉ IP của máy in mà không cần qua MAY_1.</p>
+
+<p><b>Câu hỏi.</b> Chia sẻ máy in trong mạng cục bộ mang lại những lợi ích gì?</p>
+<details class="goi-y"><summary>Đáp án</summary><ul>
+  <li><b>Tiết kiệm chi phí:</b> một máy in phục vụ nhiều máy tính, không phải mua máy in cho từng người.</li>
+  <li><b>Thuận tiện:</b> in ngay từ máy của mình, không phải chép tệp sang máy có máy in.</li>
+  <li><b>Dễ quản lí, bảo trì:</b> chỉ phải lo mực, giấy, sửa chữa cho một thiết bị.</li>
+  <li>Có thể kiểm soát việc in (ai được in, in hai mặt để tiết kiệm giấy,...).</li>
+</ul></details>
+
+<div class="ghi-nho"><ul>
+  <li>Chuẩn bị: các máy cùng LAN, mạng ở chế độ Private, bật Network discovery và File and printer sharing.</li>
+  <li>Chia sẻ thư mục: chuột phải → Properties → Sharing → Share… → chọn Everyone → Add → chọn Read hoặc Read/Write → Share → Done.</li>
+  <li>Truy cập: File Explorer → Network → tên máy, hoặc gõ <code>\\tên_máy\tên_chia_sẻ</code>.</li>
+  <li>Chia sẻ máy in: Devices and Printers → chuột phải máy in → Printer properties → Sharing → Share this printer → OK.</li>
+  <li>Dùng máy in chia sẻ: Printers &amp; scanners → Add device → The printer that I want isn't listed → Select a shared printer by name → Browse… → Next.</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Làm theo nhóm hai máy A và B. Trên mỗi máy tạo một thư mục có một thư mục con và vài tệp văn bản.
+    <ol type="a">
+      <li>Máy A chia sẻ thư mục cho máy B với quyền chỉ đọc. Máy B kiểm tra xem đọc được, sửa được không.</li>
+      <li>Máy A đổi quyền thành đọc/ghi. Máy B kiểm tra lại.</li>
+      <li>Máy A dừng chia sẻ. Máy B kiểm tra xem còn mở được không.</li>
+      <li>Đổi vai trò hai máy và làm lại.</li>
+    </ol></li>
+  <li>Hai nhóm: nhóm 1 có máy tính nối máy in, nhóm 2 có một máy tính. Nhóm 1 chia sẻ máy in, nhóm 2 kết nối và in thử một văn bản; sau đó đổi vai trò (nếu có hai máy in).</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1a) Kết quả mong đợi: máy B mở, xem, sao chép được tệp, kể cả trong thư mục con; khi sửa và lưu đè hoặc tạo tệp mới thì bị báo không có quyền (Access denied / You need permission).</p>
+<p>1b) Sau khi đổi sang Read/Write, máy B sửa, lưu, tạo, xoá tệp được; thay đổi thấy ngay trên máy A (thư mục chỉ có một bản, nằm trên máy A).</p>
+<p>1c) Sau khi dừng chia sẻ, thư mục biến mất khỏi danh sách của máy A trong Network; mở đường dẫn cũ thì Windows báo không truy cập được.</p>
+<p>2) Làm theo mục 3. Nếu không thấy máy in, kiểm tra: máy có máy in đang bật, đã đánh dấu Share this printer, hai máy cùng mạng và đã bật File and printer sharing.</p></details>
+
+<h2>5. Vận dụng</h2>
+<p>Hãy chia sẻ toàn bộ một ổ đĩa (ví dụ ổ D:) trên máy tính chạy Windows cho các máy trong mạng cục bộ chỉ được đọc.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li>Đăng nhập bằng tài khoản có quyền quản trị (Administrator).</li>
+  <li>Mở This PC, nháy chuột phải vào ổ <b>D:</b> → <b>Properties</b> → thẻ <b>Sharing</b> → <b>Advanced Sharing…</b> (với ổ đĩa, nút Share… thường bị mờ).</li>
+  <li>Đánh dấu <b>Share this folder</b>, đặt tên chia sẻ, ví dụ <b>O_D</b>.</li>
+  <li>Nháy <b>Permissions</b>: chọn Everyone, chỉ đánh dấu cột Allow ở dòng <b>Read</b> → OK → OK.</li>
+  <li>Từ máy khác, mở <code>\\tên_máy\O_D</code> để kiểm tra.</li>
+</ol>
+<p>Chú ý: không nên chia sẻ ổ C: (chứa hệ điều hành) và không cấp quyền ghi cho cả ổ đĩa; chia sẻ xong việc thì nên dừng chia sẻ.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kể tên một số tài nguyên có thể chia sẻ trong mạng cục bộ.</li>
+  <li>Vì sao phải đặt mạng ở chế độ Private và bật Network discovery trước khi chia sẻ?</li>
+  <li>Nêu các thao tác chia sẻ thư mục ChiaSe12A cho mọi người trong mạng với quyền chỉ đọc.</li>
+  <li>Quyền Read và Read/Write khác nhau thế nào?</li>
+  <li>Đường dẫn <code>\\MAY_1\ChiaSe12A</code> cho biết điều gì?</li>
+  <li>Làm thế nào để dừng chia sẻ một thư mục?</li>
+  <li>Muốn máy khác in được qua máy in nối với MAY_1, trên MAY_1 cần đánh dấu mục nào?</li>
+  <li>Ở máy MAY_2, khi Add device không thấy máy in chia sẻ thì làm gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Thư mục, tệp, ổ đĩa, máy in, máy quét,...</li>
+  <li>Ở chế độ Private và bật Network discovery thì các máy trong mạng mới nhìn thấy nhau; chế độ Public mặc định ẩn máy để an toàn ở mạng công cộng.</li>
+  <li>Chuột phải vào thư mục → Properties → Sharing → Share… → chọn Everyone → Add → Permission Level chọn Read → Share → Done.</li>
+  <li>Read: chỉ xem, mở, sao chép. Read/Write: thêm được cả quyền sửa, tạo mới, xoá tệp.</li>
+  <li>Thư mục chia sẻ có tên ChiaSe12A nằm trên máy tên MAY_1 trong mạng.</li>
+  <li>Properties → Sharing → Advanced Sharing… → bỏ đánh dấu Share this folder → OK (hoặc Give access to → Remove access).</li>
+  <li>Trong Printer properties, thẻ Sharing, đánh dấu Share this printer (và đặt Share name).</li>
+  <li>Chọn The printer that I want isn't listed → Select a shared printer by name → Browse… chọn MAY_1 và máy in (hoặc gõ <code>\\MAY_1\MayIn_P1</code>) → Next.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai04.html">← Bài 4. Giao thức mạng</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 5 ›</a>
+  <a href="tin12-bai06.html">Bài 6. Giao tiếp và ứng xử trong không gian mạng →</a>
+</nav>
+</main>
+</body>
+</html>

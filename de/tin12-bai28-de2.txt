@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nhiệm vụ nào của bài thực hành tổng hợp yêu cầu dùng Google Sites để xây dựng trang web?
+A. Nhiệm vụ 1
+*B. Nhiệm vụ 3
+C. Nhiệm vụ 2
+D. Nhiệm vụ 4
+Lời giải: Nhiệm vụ 3 là xây dựng trang web theo chủ đề đã chọn bằng Google Sites.
+
+Câu 2. Nhiệm vụ 4 của bài thực hành tổng hợp là
+*A. thuyết minh, giới thiệu sản phẩm.
+B. tạo biểu mẫu.
+C. phân tích, thiết kế.
+D. lựa chọn chủ đề.
+Lời giải: Nhiệm vụ 4: viết bài giới thiệu ngắn về mục đích, ý nghĩa sản phẩm và trình bày.
+
+Câu 3. Tiêu chí nào sau đây nên ưu tiên khi chọn chủ đề cho trang web?
+*A. Gần gũi, nhóm hiểu rõ và có đủ tư liệu.
+B. Càng xa lạ càng tốt.
+C. Chỉ chọn chủ đề có sẵn trang web giống hệt để sao chép.
+D. Chủ đề không có hình ảnh nào.
+Lời giải: Chủ đề gần gũi, có tư liệu giúp nhóm viết bài, chụp ảnh, làm trang web hoàn chỉnh.
+
+Câu 4. Trong bản thiết kế (Nhiệm vụ 2), phần dàn ý thể hiện
+A. bảng màu của trang web.
+*B. sơ đồ cây các trang và nội dung chính của từng trang.
+C. mật khẩu tài khoản Google Sites.
+D. địa chỉ xuất bản của trang web.
+Lời giải: Dàn ý là cấu trúc các trang (trang chủ, trang con) và nội dung của mỗi trang, như dàn ý ở Bài 23.
+
+Câu 5. Yêu cầu về hình thức của trang web trong bài thực hành là
+A. dùng càng nhiều màu, nhiều phông chữ càng tốt.
+B. cỡ chữ lớn nhất có thể.
+C. không cần đầu trang và chân trang.
+*D. bố cục hợp lí, màu sắc và phông chữ hợp lí, dễ đọc.
+Lời giải: Bố cục, màu sắc, phông chữ cần hợp lí để người xem dễ tìm và tiếp nhận thông tin.
+
+Câu 6. Điều nào sau đây KHÔNG phải yêu cầu đối với trang web của bài thực hành?
+*A. Phải có một trang chỉ gồm văn bản thuần chữ.
+B. Có biểu mẫu với nội dung hợp lí.
+C. Có tư liệu đa phương tiện ở các trang.
+D. Có liên kết trong bài viết tới các trang khác.
+Lời giải: Bài không yêu cầu trang thuần chữ; ngược lại, mỗi trang cần tư liệu đa phương tiện.
+
+Câu 7. Biểu tượng Cài đặt trong Google Sites có hình
+*A. bánh răng
+B. con mắt
+C. ngôi nhà
+D. mắt xích
+Lời giải: Cài đặt (bánh răng) chứa mục Điều hướng, Thương hiệu (logo, favicon),... Con mắt là Xem trước, ngôi nhà đánh dấu trang chủ, mắt xích là chèn liên kết.
+
+Câu 8. Trong Cài đặt → Điều hướng, Chế độ Bên cạnh hiển thị bảng chọn
+A. nằm ngang ở chân trang.
+B. ở giữa phần thân trang.
+*C. dọc ở bên trái trang, mở bằng biểu tượng ba gạch.
+D. trong biểu mẫu Google Forms.
+Lời giải: Bên cạnh: bảng chọn dọc ở bên trái; Trên cùng: bảng chọn ngang ở đầu trang.
+
+Câu 9. Bảng chọn nào của Google Sites dùng để chọn mẫu giao diện, màu chủ đạo, kiểu phông chữ cho toàn bộ trang web?
+*A. Giao diện
+B. Trang
+C. Chèn
+D. Xem trước
+Lời giải: Bảng chọn Giao diện chứa các mẫu giao diện và lựa chọn màu, kiểu phông chữ.
+
+Câu 10. Trong bảng chọn Trang, kéo một trang con lệch sang trái ra khỏi trang mẹ thì
+A. trang đó bị xoá.
+*B. trang đó lên một cấp.
+C. trang đó trở thành trang chủ.
+D. trang đó bị ẩn khỏi thanh điều hướng.
+Lời giải: Kéo lệch trái: lên cấp; kéo lệch phải vào dưới trang khác: xuống cấp, thành trang con.
+
+Câu 11. Khi xem trước trang web, có thể chọn những kích thước màn hình nào để kiểm tra?
+A. Chỉ màn hình máy tính.
+B. Chỉ máy in.
+*C. Điện thoại, máy tính bảng, màn hình lớn.
+D. Chỉ ti vi.
+Lời giải: Chế độ Xem trước có các nút chuyển giữa kích thước điện thoại, máy tính bảng và màn hình lớn.
+
+Câu 12. Nút Xuất bản ở góc trên bên phải cửa sổ Google Sites dùng để
+A. xem trước trang web.
+B. tạo bản sao trang web.
+C. thêm trang con.
+*D. đưa trang web lên Internet với một địa chỉ để mọi người truy cập.
+Lời giải: Xuất bản tạo phiên bản công khai của trang web tại địa chỉ đã đặt.
+
+Câu 13. Sắp xếp các việc sau theo đúng trình tự: (1) xuất bản; (2) lập dàn ý, bố cục; (3) xây dựng các trang; (4) xem trước, sửa lỗi.
+A. (1), (2), (3), (4)
+B. (3), (2), (4), (1)
+*C. (2), (3), (4), (1)
+D. (2), (1), (3), (4)
+Lời giải: Thiết kế trước, xây dựng, kiểm tra bằng xem trước rồi mới xuất bản.
+
+Câu 14. Trang web có thanh điều hướng: Trang chủ, Danh lam, Đặc sản, Lễ hội. Nhóm muốn mục Lễ hội đứng ngay sau Trang chủ. Nhóm cần
+A. đổi tên trang Lễ hội thành "1. Lễ hội".
+B. xoá và tạo lại trang Danh lam, Đặc sản.
+*C. kéo trang Lễ hội lên ngay dưới Trang chủ trong bảng chọn Trang (không lệch sang phải).
+D. đổi mẫu giao diện.
+Lời giải: Thứ tự trên thanh điều hướng theo thứ tự trang; kéo lên đúng chỗ, giữ cùng cấp.
+
+Câu 15. Nhóm làm trang "Những bài ca đi cùng năm tháng" muốn gợi cảm giác hoài cổ. Lựa chọn màu sắc phù hợp với thiết kế đã nêu ở Bài 23 là
+*A. gam màu trung tính, ấm (nâu, be), tương phản nhẹ nhàng.
+B. nhiều màu neon chói, tương phản mạnh.
+C. chỉ dùng màu đỏ cho mọi chữ.
+D. nền đen, chữ đen.
+Lời giải: Thiết kế đề xuất màu tương phản nhẹ nhàng, gam trung tính thể hiện sự hoài cổ.
+
+Câu 16. Bạn Vy xem trước ở chế độ máy tính thấy đẹp nên xuất bản ngay. Nhiều bạn mở trên điện thoại thấy ảnh bị tràn. Bài học rút ra là
+A. không nên chèn ảnh vào trang web.
+B. người xem nên dùng máy tính.
+C. nên tắt thanh điều hướng.
+*D. cần xem trước ở cả chế độ điện thoại, máy tính bảng trước khi xuất bản.
+Lời giải: Trang web được xem trên nhiều thiết bị; kiểm tra mọi kích thước giúp phát hiện lỗi hiển thị.
+
+Câu 17. Nhóm sửa lỗi chính tả trong bài viết sau khi đã xuất bản, nhưng bạn bè vẫn thấy lỗi cũ. Nguyên nhân là
+A. trang chưa có chân trang.
+B. nhóm chưa đổi chế độ điều hướng.
+C. trang chưa có biểu mẫu.
+*D. nhóm chưa nháy Xuất bản lại.
+Lời giải: Chỉnh sửa chỉ hiện với người xem sau khi xuất bản lại.
+
+Câu 18. Một trang web có Trang chủ; 4 trang con của Trang chủ; mỗi trang con có 2 trang con. Trang web có bao nhiêu trang?
+A. 9
+*B. 13
+C. 8
+D. 7
+Lời giải: 1 + 4 + 4 × 2 = 13 trang.
+
+Câu 19. Để cả nhóm cùng sửa trang web mà an toàn, cách làm đúng là
+A. đăng mật khẩu tài khoản lên nhóm chat.
+B. mỗi người đăng nhập bằng tài khoản của chủ trang web.
+*C. chủ trang web chia sẻ quyền chỉnh sửa cho tài khoản của từng thành viên.
+D. xuất bản trang web rồi cho mọi người sửa bản đã xuất bản.
+Lời giải: Chia sẻ quyền chỉnh sửa (Chia sẻ với người khác) cho từng tài khoản; không bao giờ chia sẻ mật khẩu.
+
+Câu 20. Trang "Đặc sản" của nhóm có đoạn văn lấy từ một trang báo. Cách làm đúng là
+A. chép nguyên văn, không ghi nguồn.
+B. chụp ảnh bài báo, cắt bỏ tên tác giả.
+C. chép nguyên văn, ghi là nhóm tự viết.
+*D. viết lại bằng lời của nhóm, ghi rõ nguồn tham khảo.
+Lời giải: Tôn trọng bản quyền: viết lại, trích dẫn có ghi nguồn.
+
+Câu 21. Nhóm muốn trang chủ nổi bật nhưng các trang còn lại vẫn thống nhất về màu sắc, phông chữ. Cách làm hợp lí là
+A. mỗi trang dùng một mẫu giao diện khác nhau.
+B. không dùng mẫu giao diện, tô màu từng chữ.
+*C. chọn một mẫu giao diện chung cho cả trang web, dùng Nền phần kiểu Nhấn mạnh hoặc Hình ảnh cho một số khối của trang chủ.
+D. xoá phần đầu trang ở các trang còn lại.
+Lời giải: Mẫu giao diện áp dụng thống nhất; Nền phần làm nổi bật từng khối mà không phá vỡ sự thống nhất.
+
+Câu 22. Bài thuyết minh nào sau đây đáp ứng tốt nhất yêu cầu của Nhiệm vụ 4?
+A. "Trang web của nhóm em rất đẹp."
+B. Danh sách tên tệp ảnh đã dùng.
+C. Mật khẩu tài khoản Google Sites của nhóm.
+*D. "Trang web Sống xanh giúp học sinh THPT tìm hiểu cách phân loại rác, tiết kiệm điện, nước; gồm 4 trang có video, bản đồ điểm thu gom pin cũ và biểu mẫu cam kết sống xanh."
+Lời giải: Thuyết minh cần nêu mục đích, đối tượng, nội dung chính, điểm nổi bật của sản phẩm.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm của Nam thiết kế trang web "Sách hay nên đọc": Trang chủ (giới thiệu, sách nổi bật); trang Văn học, Khoa học, Kĩ năng sống (mỗi trang giới thiệu 3 cuốn sách kèm ảnh bìa, video điểm sách); trang Góp ý (biểu mẫu đề xuất sách).
+a) Trang web có đủ 3–4 bài viết theo yêu cầu. (Đ)
+b) Trang Góp ý đáp ứng yêu cầu có biểu mẫu. (Đ)
+c) Ảnh bìa và video điểm sách là tư liệu đa phương tiện. (Đ)
+d) Vì đã có thanh điều hướng nên trang chủ không cần liên kết "Đọc tiếp" tới các trang khác. (S)
+Lời giải: a) Có nhiều bài giới thiệu sách. b) Có biểu mẫu đề xuất sách. c) Ảnh, video là đa phương tiện. d) Yêu cầu có liên kết trong bài viết tới các trang khác, ngoài thanh điều hướng.
+
+Câu 2. Trong bảng chọn Trang của nhóm Nam có thứ tự: Trang chủ, Khoa học, Văn học, Kĩ năng sống, Góp ý. Nam muốn thứ tự Văn học, Khoa học và muốn Góp ý không hiện trên thanh điều hướng.
+a) Nam kéo Văn học lên trên Khoa học (giữ cùng cấp). (Đ)
+b) Nam chọn Ẩn khỏi thanh điều hướng cho trang Góp ý. (Đ)
+c) Nếu thả Văn học lệch sang phải dưới Trang chủ, Văn học vẫn chắc chắn ở cùng cấp với Khoa học. (S)
+d) Trang Góp ý sau khi ẩn không thể mở được nữa, kể cả bằng liên kết. (S)
+Lời giải: a) Kéo lên xuống đổi thứ tự. b) Ẩn khỏi thanh điều hướng giữ trang nhưng không hiện mục. c) Thả lệch phải dưới một trang có thể biến Văn học thành trang con, phải quan sát độ thụt khi thả. d) Trang ẩn vẫn mở được qua liên kết hoặc nút.
+
+Câu 3. Nam chọn Cài đặt → Điều hướng → Chế độ Trên cùng, rồi chọn một mẫu giao diện trong bảng chọn Giao diện.
+a) Thanh điều hướng có bảng chọn ngang ở đầu trang. (Đ)
+b) Mẫu giao diện được áp dụng cho mọi trang của trang web. (Đ)
+c) Chọn mẫu giao diện sẽ xoá nội dung các bài viết. (S)
+d) Chế độ điều hướng chỉ chọn được một lần, không đổi lại được. (S)
+Lời giải: a) Trên cùng là bảng chọn ngang. b) Mẫu áp dụng toàn trang web. c) Mẫu chỉ đổi cách trình bày (màu, phông, kiểu đầu trang), không xoá nội dung. d) Có thể đổi chế độ bất cứ lúc nào.
+
+Câu 4. Nhóm hoàn thiện và xuất bản trang web.
+a) Trước khi xuất bản nên xem trước và nháy thử các liên kết. (Đ)
+b) Xuất bản lần đầu cần đặt phần cuối địa chỉ web. (Đ)
+c) Sau khi xuất bản, mọi chỉnh sửa trong cửa sổ thiết kế tự động hiện ngay với người xem mà không cần xuất bản lại. (S)
+d) Có thể ghi địa chỉ trang web trong bài thuyết minh để mọi người truy cập. (Đ)
+Lời giải: a) Kiểm tra trước giúp tránh lỗi. b) Địa chỉ dạng sites.google.com/view/... c) Phải xuất bản lại. d) Bài thuyết minh nên kèm địa chỉ.

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 12. Tạo biểu mẫu – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 12</small>Tạo biểu mẫu</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 67–70, và bài giảng của thầy. Số hiệu hình trên trang này do trang web đánh, có thể khác SGK. Các hình biểu mẫu là hình vẽ mô phỏng; giao diện thật có thể khác đôi chút tuỳ trình duyệt.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết vai trò của biểu mẫu trên trang web; hiểu ý nghĩa các thuộc tính action, method (GET, POST) của thẻ <code>&lt;form&gt;</code>.</li>
+  <li>Tạo được biểu mẫu với các phần tử: <code>&lt;label&gt;</code>, <code>&lt;input&gt;</code> (text, password, date, radio, checkbox, file, button, submit), <code>&lt;select&gt;</code>, <code>&lt;textarea&gt;</code>, <code>&lt;fieldset&gt;</code>.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Lớp em làm một trang web quảng cáo các sản phẩm thủ công do lớp làm ra và muốn khách hàng đặt hàng ngay trên trang: ghi họ tên, số điện thoại, chọn sản phẩm, số lượng rồi nhấn nút gửi. Theo em, cần dùng loại phần tử HTML nào để làm việc này?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Những phần tử đã học (đoạn văn, danh sách, bảng, liên kết) chỉ để <b>hiển thị</b> thông tin. Muốn người dùng <b>nhập</b> thông tin và gửi về cho người bán thì cần <b>biểu mẫu</b> (form) gồm các ô nhập chữ, ô chọn, danh sách thả xuống và nút gửi.</p></details></div>
+
+<h2>1. Biểu mẫu web</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Đăng kí tài khoản.</b> Em đã từng đăng kí tài khoản trên một trang web (thư điện tử, mạng xã hội, học trực tuyến,...). Hãy mô tả các bước em đã làm.
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Truy cập trang web → chọn “Đăng kí” → điền thông tin vào các ô (họ tên, ngày sinh, giới tính, thư điện tử hoặc số điện thoại, tên đăng nhập, mật khẩu, nhập lại mật khẩu) → đánh dấu đồng ý điều khoản → nhấn nút “Đăng kí” → xác nhận qua mã gửi về thư điện tử hoặc điện thoại → đăng nhập. Các ô nhập, ô đánh dấu và nút bấm đó chính là các phần tử của một biểu mẫu.</p></details></div>
+
+<p><b>Biểu mẫu</b> (form) là công cụ để người dùng <b>nhập dữ liệu</b> vào trang web và gửi dữ liệu đó tới <b>máy chủ web</b> xử lí: đăng nhập, đăng kí tài khoản, tìm kiếm, đặt hàng, khảo sát, đăng kí môn thi,...</p>
+<p>Biểu mẫu được tạo bằng cặp thẻ <code>&lt;form&gt;...&lt;/form&gt;</code>, bên trong chứa các phần tử của biểu mẫu:</p>
+<pre><code>&lt;form action="..." method="..."&gt;
+  ... các phần tử của biểu mẫu ...
+&lt;/form&gt;</code></pre>
+<ul>
+  <li><b>action</b>: địa chỉ trang (chương trình) trên máy chủ sẽ <b>xử lí dữ liệu</b> của biểu mẫu.</li>
+  <li><b>method</b>: <b>phương thức gửi dữ liệu</b>, gồm <b>GET</b> hoặc <b>POST</b>.</li>
+</ul>
+<div class="bang"><table>
+  <tr><th></th><th>GET</th><th>POST</th></tr>
+  <tr><td>Cách gửi</td><td>Dữ liệu được gắn vào cuối địa chỉ (URL) dạng <code>?ten=gia_tri&amp;ten2=gia_tri2</code></td><td>Dữ liệu được gửi trong phần thân của yêu cầu, không hiện trên thanh địa chỉ</td></tr>
+  <tr><td>Thích hợp</td><td>Dữ liệu ngắn, không bí mật, ví dụ ô tìm kiếm (có thể lưu, chia sẻ địa chỉ kết quả)</td><td>Dữ liệu bí mật (mật khẩu), dữ liệu dài, tệp tải lên</td></tr>
+</table></div>
+<p>Ví dụ biểu mẫu đăng nhập: dữ liệu được gửi tới trang login.asp trên máy chủ bằng phương thức POST.</p>
+<pre><code>&lt;form action="login.asp" method="post"&gt;
+  &lt;label for="tendangnhap"&gt;Tên đăng nhập:&lt;/label&gt;
+  &lt;input type="text" id="tendangnhap" name="tendangnhap"&gt;&lt;br&gt;
+  &lt;label for="matkhau"&gt;Mật khẩu:&lt;/label&gt;
+  &lt;input type="password" id="matkhau" name="matkhau"&gt;&lt;br&gt;
+  &lt;input type="submit" value="Đăng nhập"&gt;
+&lt;/form&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h12-1.svg" width="520" height="240" alt="Bên trái là biểu mẫu đăng nhập trong cửa sổ trình duyệt mô phỏng: ô Tên đăng nhập ghi nguyenan, ô Mật khẩu hiện các dấu chấm, nút Đăng nhập. Mũi tên lớn từ biểu mẫu sang bên phải tới hình máy chủ web, trên mũi tên ghi action bằng login.asp, method bằng post, kèm dữ liệu tendangnhap và matkhau. Máy chủ xử lí rồi mũi tên quay lại ghi trang kết quả: đăng nhập thành công hoặc báo sai mật khẩu."><figcaption>Hình 12.1. Dữ liệu của biểu mẫu được gửi tới máy chủ web để xử lí</figcaption></figure>
+<p>Thuộc tính <b>name</b> của mỗi phần tử là tên của dữ liệu khi gửi đi (máy chủ nhận được cặp <i>name = giá trị đã nhập</i>); phần tử không có name thì dữ liệu của nó không được gửi.</p>
+<p class="trang-sgk">Ghi chú: trang login.asp chỉ là ví dụ; muốn xử lí dữ liệu cần chương trình chạy trên máy chủ (PHP, ASP, Python,...) – ngoài phạm vi bài học. Khi mở tệp HTML trên máy, nhấn nút gửi sẽ báo không tìm thấy trang xử lí, đó là bình thường. Bỏ action thì dữ liệu được gửi về chính trang hiện tại.</p>
+
+<h2>2. Các phần tử của biểu mẫu</h2>
+<div class="bang"><table>
+  <tr><th>Phần tử</th><th>Tạo ra</th></tr>
+  <tr><td><code>&lt;label for="id"&gt;</code></td><td>Nhãn (dòng chữ) cho một phần tử khác; for ghi id của phần tử đó. Nháy vào nhãn thì con trỏ chuyển vào ô tương ứng</td></tr>
+  <tr><td><code>&lt;input type="text"&gt;</code></td><td>Ô nhập văn bản một dòng</td></tr>
+  <tr><td><code>&lt;input type="password"&gt;</code></td><td>Ô nhập mật khẩu: kí tự gõ vào hiện thành dấu chấm (hoặc dấu *)</td></tr>
+  <tr><td><code>&lt;input type="date"&gt;</code></td><td>Ô nhập ngày tháng (có lịch để chọn)</td></tr>
+  <tr><td><code>&lt;input type="radio"&gt;</code></td><td>Nút chọn: trong một nhóm (cùng name) chỉ chọn được <b>một</b></td></tr>
+  <tr><td><code>&lt;input type="checkbox"&gt;</code></td><td>Ô đánh dấu: mỗi ô bật/tắt độc lập, chọn được <b>nhiều</b></td></tr>
+  <tr><td><code>&lt;input type="file"&gt;</code></td><td>Nút chọn tệp trên máy để tải lên máy chủ</td></tr>
+  <tr><td><code>&lt;input type="button"&gt;</code></td><td>Nút bấm thông thường (chữ trên nút ghi trong value)</td></tr>
+  <tr><td><code>&lt;input type="submit"&gt;</code></td><td>Nút <b>gửi</b> dữ liệu của biểu mẫu tới máy chủ</td></tr>
+  <tr><td><code>&lt;select&gt;</code> + <code>&lt;option&gt;</code></td><td>Danh sách thả xuống, mỗi option là một lựa chọn</td></tr>
+  <tr><td><code>&lt;textarea&gt;</code></td><td>Vùng nhập văn bản nhiều dòng (rows: số dòng, cols: số cột kí tự)</td></tr>
+  <tr><td><code>&lt;fieldset&gt;</code> + <code>&lt;legend&gt;</code></td><td>Khung nhóm các phần tử có liên quan; legend là tên của nhóm, hiện trên viền khung</td></tr>
+</table></div>
+<p>Các thuộc tính chung: <b>id</b> – mã định danh (dùng cho label for); <b>name</b> – tên dữ liệu gửi đi; <b>value</b> – giá trị (với radio, checkbox, option là giá trị được gửi; với nút là chữ ghi trên nút).</p>
+
+<h3>a) Ô nhập văn bản, mật khẩu, ngày tháng và nhãn</h3>
+<pre><code>&lt;label for="hoten"&gt;Họ tên:&lt;/label&gt;
+&lt;input type="text" id="hoten" name="hoten"&gt;
+
+&lt;label for="matkhau"&gt;Mật khẩu:&lt;/label&gt;
+&lt;input type="password" id="matkhau" name="matkhau"&gt;
+
+&lt;label for="ngaysinh"&gt;Ngày sinh:&lt;/label&gt;
+&lt;input type="date" id="ngaysinh" name="ngaysinh"&gt;</code></pre>
+<h3>b) Nút chọn radio và ô đánh dấu checkbox</h3>
+<p>Các nút radio cùng một nhóm phải có <b>cùng name</b> (ở đây name="gioitinh") thì mới chỉ chọn được một nút; value là giá trị gửi đi khi nút đó được chọn. Thêm thuộc tính <code>checked</code> để một nút, một ô được chọn sẵn.</p>
+<pre><code>&lt;p&gt;Giới tính:
+  &lt;input type="radio" id="gioitinh1" name="gioitinh" value="nam"&gt;
+  &lt;label for="gioitinh1"&gt;Nam&lt;/label&gt;
+  &lt;input type="radio" id="gioitinh2" name="gioitinh" value="nu"&gt;
+  &lt;label for="gioitinh2"&gt;Nữ&lt;/label&gt;
+&lt;/p&gt;
+&lt;p&gt;Sở thích:
+  &lt;input type="checkbox" id="sothich1" name="sothich1" value="covua"&gt;
+  &lt;label for="sothich1"&gt;Cờ vua&lt;/label&gt;
+  &lt;input type="checkbox" id="sothich2" name="sothich2" value="dulich"&gt;
+  &lt;label for="sothich2"&gt;Du lịch&lt;/label&gt;
+  &lt;input type="checkbox" id="sothich3" name="sothich3" value="nauan"&gt;
+  &lt;label for="sothich3"&gt;Nấu ăn&lt;/label&gt;
+&lt;/p&gt;</code></pre>
+<h3>c) Chọn tệp, nút bấm, nút gửi</h3>
+<pre><code>&lt;label for="hoso"&gt;Ảnh hồ sơ:&lt;/label&gt;
+&lt;input type="file" id="hoso" name="hoso"&gt;
+
+&lt;input type="button" name="loichao" value="Lời chào"&gt;
+&lt;input type="submit" name="dangki" value="Đăng kí"&gt;</code></pre>
+<h3>d) Danh sách thả xuống, vùng văn bản nhiều dòng, nhóm phần tử</h3>
+<pre><code>&lt;label for="thethao"&gt;Môn thể thao:&lt;/label&gt;
+&lt;select id="thethao" name="thethao"&gt;
+  &lt;option value="bongda"&gt;Bóng đá&lt;/option&gt;
+  &lt;option value="bongban"&gt;Bóng bàn&lt;/option&gt;
+  &lt;option value="bongro"&gt;Bóng rổ&lt;/option&gt;
+  &lt;option value="caulong"&gt;Cầu lông&lt;/option&gt;
+  &lt;option value="boiloi"&gt;Bơi lội&lt;/option&gt;
+&lt;/select&gt;</code></pre>
+<p>Thêm thuộc tính <code>selected</code> vào một option để lựa chọn đó được chọn sẵn.</p>
+<pre><code>&lt;fieldset&gt;
+  &lt;legend&gt;Thông tin cá nhân:&lt;/legend&gt;
+  &lt;label for="diachi"&gt;Địa chỉ:&lt;/label&gt;&lt;br&gt;
+  &lt;textarea id="diachi" name="diachi" rows="5" cols="20"&gt;&lt;/textarea&gt;
+&lt;/fieldset&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h12-2.svg" width="520" height="330" alt="Bảng mô phỏng hình dạng các phần tử biểu mẫu trên trình duyệt, mỗi hàng ghi tên kiểu bên trái và hình bên phải. text: ô nhập chữ ghi Nguyễn An. password: ô có các dấu chấm. date: ô ghi ngày tháng năm kèm biểu tượng lịch. radio: hai nút tròn Nam, Nữ, nút Nam được chọn. checkbox: ba ô vuông Cờ vua, Du lịch, Nấu ăn, hai ô được đánh dấu. file: nút Chọn tệp và dòng chữ Không có tệp nào được chọn. button và submit: hai nút Lời chào và Đăng kí. select: ô thả xuống ghi Bóng đá kèm mũi tên. textarea: vùng chữ nhật nhiều dòng. fieldset: khung viền có chữ Thông tin cá nhân trên viền."><figcaption>Hình 12.2. Hình dạng các phần tử của biểu mẫu (hình mô phỏng)</figcaption></figure>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Điểm khác biệt giữa radio, checkbox và select là gì?</li>
+  <li>Hãy viết câu lệnh để thêm một nút có tên “Quên mật khẩu” vào biểu mẫu.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1.</p>
+<div class="bang"><table>
+  <tr><th></th><th>radio</th><th>checkbox</th><th>select</th></tr>
+  <tr><td>Là</td><td>Một kiểu của input</td><td>Một kiểu của input</td><td>Phần tử riêng, chứa các option</td></tr>
+  <tr><td>Số lựa chọn</td><td>Chọn <b>một</b> trong nhóm (các nút cùng name)</td><td>Chọn <b>một hoặc nhiều</b>, mỗi ô có/không độc lập</td><td>Chọn <b>một</b> trong danh sách thả xuống</td></tr>
+  <tr><td>Phù hợp</td><td>Ít lựa chọn, hiện hết trên trang (giới tính)</td><td>Các lựa chọn không loại trừ nhau (sở thích)</td><td>Nhiều lựa chọn, tiết kiệm chỗ (tỉnh/thành phố)</td></tr>
+</table></div>
+<p>2. Nút bấm thông thường (không gửi biểu mẫu):</p>
+<pre><code>&lt;form&gt;
+  &lt;input type="button" value="Quên mật khẩu"&gt;
+&lt;/form&gt;</code></pre>
+<p>Hoặc dùng thẻ button: <code>&lt;button type="button"&gt;Quên mật khẩu&lt;/button&gt;</code>. Thực tế, “Quên mật khẩu” thường là một liên kết tới trang lấy lại mật khẩu.</p>
+<p class="trang-sgk">Lưu ý: viết <code>&lt;input type="button" value="Quên mật khẩu"&lt;/button&gt;</code> là sai cú pháp (thẻ input là thẻ rỗng, thiếu dấu &gt; và thừa thẻ đóng của button).</p></details>
+
+<div class="ghi-nho"><ul>
+  <li>Biểu mẫu: <code>&lt;form action="trang xử lí" method="get|post"&gt;...&lt;/form&gt;</code>; GET gắn dữ liệu vào URL, POST gửi trong thân yêu cầu.</li>
+  <li><code>&lt;input type="..."&gt;</code>: text, password, date, radio, checkbox, file, button, submit (và number, email, reset,...).</li>
+  <li><code>&lt;label for="id"&gt;</code> gắn nhãn với phần tử có id tương ứng; name là tên dữ liệu gửi đi; value là giá trị.</li>
+  <li>radio: chọn một trong nhóm cùng name; checkbox: chọn nhiều; select/option: danh sách thả xuống; textarea: nhiều dòng; fieldset/legend: nhóm phần tử.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Đặt name khác nhau cho các nút radio cùng nhóm: chọn được nhiều nút cùng lúc như checkbox.</li>
+  <li>Giá trị for của label không trùng id của phần tử: nháy vào nhãn không có tác dụng.</li>
+  <li>Viết thẻ đóng <code>&lt;/input&gt;</code>: input là thẻ rỗng, không có thẻ đóng.</li>
+  <li>Đặt các phần tử ra ngoài cặp thẻ <code>&lt;form&gt;...&lt;/form&gt;</code> (hoặc quên name): dữ liệu của chúng không được gửi đi.</li>
+  <li>Dùng method="get" cho biểu mẫu có mật khẩu: mật khẩu hiện trên thanh địa chỉ và lưu trong lịch sử duyệt web.</li>
+</ul></div>
+
+<h2>3. Thực hành tạo biểu mẫu</h2>
+<p class="trang-sgk">Nội dung chi tiết hai biểu mẫu (các ô, lựa chọn) do trang web soạn theo yêu cầu của SGK, có thể khác hình trong SGK.</p>
+<h3>Nhiệm vụ 1. Biểu mẫu nhập thông tin món ăn</h3>
+<p><b>Yêu cầu:</b> tạo biểu mẫu để nhập thông tin các món ăn của hội chợ ẩm thực: tên món, đơn giá, loại món, vị, mô tả, ảnh món ăn và nút lưu.</p>
+<p><b>Bước 1. Phân tích:</b> tên món – text; đơn giá – number (ô nhập số); loại món – select; vị (có thể vừa cay vừa ngọt) – checkbox; mô tả nhiều dòng – textarea; ảnh – file; nút lưu – submit. Mỗi ô có một label.</p>
+<p><b>Bước 2.</b> Tạo thẻ form, lần lượt thêm các phần tử; dùng <code>&lt;br&gt;</code> để xuống dòng.</p>
+<p><b>Bước 3.</b> Lưu tệp <b>mon_an.html</b>, mở bằng trình duyệt, thử nhập dữ liệu, nháy vào các nhãn.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Nhập thông tin món ăn&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Thông tin món ăn&lt;/h2&gt;
+  &lt;form action="luu_mon_an.php" method="post"&gt;
+    &lt;label for="tenmon"&gt;Tên món:&lt;/label&gt;
+    &lt;input type="text" id="tenmon" name="tenmon"&gt;&lt;br&gt;&lt;br&gt;
+
+    &lt;label for="gia"&gt;Đơn giá (nghìn đồng):&lt;/label&gt;
+    &lt;input type="number" id="gia" name="gia" min="0"&gt;&lt;br&gt;&lt;br&gt;
+
+    &lt;label for="loai"&gt;Loại món:&lt;/label&gt;
+    &lt;select id="loai" name="loai"&gt;
+      &lt;option value="mon_chinh"&gt;Món chính&lt;/option&gt;
+      &lt;option value="an_vat"&gt;Ăn vặt&lt;/option&gt;
+      &lt;option value="do_uong"&gt;Đồ uống&lt;/option&gt;
+    &lt;/select&gt;&lt;br&gt;&lt;br&gt;
+
+    &lt;p&gt;Vị:
+      &lt;input type="checkbox" id="cay" name="cay" value="co"&gt;
+      &lt;label for="cay"&gt;Cay&lt;/label&gt;
+      &lt;input type="checkbox" id="ngot" name="ngot" value="co"&gt;
+      &lt;label for="ngot"&gt;Ngọt&lt;/label&gt;
+    &lt;/p&gt;
+
+    &lt;label for="mota"&gt;Mô tả:&lt;/label&gt;&lt;br&gt;
+    &lt;textarea id="mota" name="mota" rows="4" cols="40"&gt;&lt;/textarea&gt;&lt;br&gt;&lt;br&gt;
+
+    &lt;label for="anh"&gt;Ảnh món ăn:&lt;/label&gt;
+    &lt;input type="file" id="anh" name="anh"&gt;&lt;br&gt;&lt;br&gt;
+
+    &lt;input type="submit" value="Lưu món ăn"&gt;
+  &lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+<h3>Nhiệm vụ 2. Biểu mẫu đăng kí môn thi tốt nghiệp</h3>
+<p><b>Yêu cầu:</b> tạo biểu mẫu để học sinh nhập thông tin đăng kí môn thi tốt nghiệp THPT.</p>
+<p><b>Bước 1. Phân tích biểu mẫu:</b> tiêu đề – h1; họ và tên, lớp – text; ngày sinh – date; giới tính – radio; môn lựa chọn – checkbox; nơi đăng kí dự thi – select; nút Đăng kí – submit; các nhãn – label; hai nhóm thông tin – fieldset; toàn bộ đặt trong form.</p>
+<p><b>Bước 2.</b> Tạo biểu mẫu với các phần tử đã phân tích.</p>
+<p><b>Bước 3.</b> Bổ sung thẻ <code>&lt;h1&gt;</code> và các thẻ <code>&lt;fieldset&gt;</code>, <code>&lt;legend&gt;</code> để nhóm thông tin cá nhân và thông tin môn thi.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Đăng kí môn thi tốt nghiệp&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Đăng kí môn thi tốt nghiệp THPT&lt;/h1&gt;
+  &lt;form action="dang_ki_thi.php" method="post"&gt;
+    &lt;fieldset&gt;
+      &lt;legend&gt;Thông tin cá nhân&lt;/legend&gt;
+      &lt;label for="hoten"&gt;Họ và tên:&lt;/label&gt;
+      &lt;input type="text" id="hoten" name="hoten"&gt;&lt;br&gt;&lt;br&gt;
+      &lt;label for="lop"&gt;Lớp:&lt;/label&gt;
+      &lt;input type="text" id="lop" name="lop"&gt;&lt;br&gt;&lt;br&gt;
+      &lt;label for="ngaysinh"&gt;Ngày sinh:&lt;/label&gt;
+      &lt;input type="date" id="ngaysinh" name="ngaysinh"&gt;&lt;br&gt;&lt;br&gt;
+      Giới tính:
+      &lt;input type="radio" id="nam" name="gioitinh" value="nam"&gt;
+      &lt;label for="nam"&gt;Nam&lt;/label&gt;
+      &lt;input type="radio" id="nu" name="gioitinh" value="nu"&gt;
+      &lt;label for="nu"&gt;Nữ&lt;/label&gt;
+    &lt;/fieldset&gt;
+    &lt;br&gt;
+    &lt;fieldset&gt;
+      &lt;legend&gt;Môn thi&lt;/legend&gt;
+      &lt;p&gt;Môn bắt buộc: Toán, Ngữ văn&lt;/p&gt;
+      &lt;p&gt;Môn lựa chọn (chọn 2 môn):&lt;/p&gt;
+      &lt;input type="checkbox" id="ly" name="mon" value="vat_li"&gt;
+      &lt;label for="ly"&gt;Vật lí&lt;/label&gt;
+      &lt;input type="checkbox" id="hoa" name="mon" value="hoa_hoc"&gt;
+      &lt;label for="hoa"&gt;Hoá học&lt;/label&gt;
+      &lt;input type="checkbox" id="tin" name="mon" value="tin_hoc"&gt;
+      &lt;label for="tin"&gt;Tin học&lt;/label&gt;
+      &lt;input type="checkbox" id="anh" name="mon" value="tieng_anh"&gt;
+      &lt;label for="anh"&gt;Tiếng Anh&lt;/label&gt;&lt;br&gt;&lt;br&gt;
+      &lt;label for="noithi"&gt;Nơi đăng kí dự thi:&lt;/label&gt;
+      &lt;select id="noithi" name="noithi"&gt;
+        &lt;option value="truong"&gt;Tại trường đang học&lt;/option&gt;
+        &lt;option value="khac"&gt;Điểm thi khác&lt;/option&gt;
+      &lt;/select&gt;
+    &lt;/fieldset&gt;
+    &lt;br&gt;
+    &lt;input type="submit" value="Đăng kí"&gt;
+  &lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h12-3.svg" width="520" height="400" alt="Cửa sổ trình duyệt mô phỏng hiển thị biểu mẫu Đăng kí môn thi tốt nghiệp THPT. Khung Thông tin cá nhân gồm ô Họ và tên, ô Lớp, ô Ngày sinh dạng ngày tháng năm, Giới tính với hai nút tròn Nam, Nữ. Khung Môn thi ghi Môn bắt buộc: Toán, Ngữ văn; Môn lựa chọn (chọn 2 môn) với bốn ô đánh dấu Vật lí, Hoá học, Tin học, Tiếng Anh; ô thả xuống Nơi đăng kí dự thi ghi Tại trường đang học. Dưới cùng là nút Đăng kí."><figcaption>Hình 12.3. Kết quả Nhiệm vụ 2: biểu mẫu đăng kí môn thi tốt nghiệp (hình mô phỏng)</figcaption></figure>
+<p class="trang-sgk">Ghi chú: biểu mẫu HTML không tự kiểm tra được “chọn đúng 2 môn”; việc đó cần JavaScript hoặc chương trình ở máy chủ. Có thể thêm thuộc tính <code>required</code> vào ô họ tên để trình duyệt bắt buộc phải nhập trước khi gửi.</p>
+
+<h2>4. Luyện tập</h2>
+<p>Lần lượt tạo các loại phần tử của biểu mẫu và các phần tử input với những kiểu dữ liệu khác nhau; với mỗi loại, liệt kê ba ví dụ sử dụng.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<div class="bang"><table>
+  <tr><th>Phần tử</th><th>Ví dụ sử dụng</th></tr>
+  <tr><td>text</td><td>Họ tên; địa chỉ; tên trường</td></tr>
+  <tr><td>password</td><td>Mật khẩu đăng nhập; nhập lại mật khẩu; mã PIN</td></tr>
+  <tr><td>date</td><td>Ngày sinh; ngày đặt bàn; ngày bắt đầu khoá học</td></tr>
+  <tr><td>radio</td><td>Giới tính; khối lớp (10, 11, 12); hình thức nộp học phí</td></tr>
+  <tr><td>checkbox</td><td>Sở thích; các môn đăng kí học thêm; đồng ý điều khoản</td></tr>
+  <tr><td>file</td><td>Ảnh thẻ; bài nộp; ảnh minh chứng</td></tr>
+  <tr><td>button / submit</td><td>Quên mật khẩu, Xem trước; Đăng kí, Gửi bài</td></tr>
+  <tr><td>select</td><td>Tỉnh/thành phố; lớp; câu lạc bộ</td></tr>
+  <tr><td>textarea</td><td>Góp ý; lời nhắn; mô tả sản phẩm</td></tr>
+  <tr><td>number, email (mở rộng)</td><td>Số lượng, tuổi, điểm; địa chỉ thư điện tử</td></tr>
+</table></div></details>
+
+<h2>5. Vận dụng</h2>
+<ol>
+  <li>Tạo một biểu mẫu đăng kí thành viên câu lạc bộ.</li>
+  <li>Sửa lại mã nguồn trang câu lạc bộ đã viết ở Nhiệm vụ 2, Bài 11 để thêm một liên kết cho cụm từ “Đăng kí”. Khi nháy vào liên kết, trang biểu mẫu đã viết ở câu 1 sẽ được hiển thị trong khung nội tuyến.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Lưu biểu mẫu thành tệp <b>dang_ki_clb.html</b> (cùng thư mục với trang câu lạc bộ). Nút <code>type="reset"</code> xoá hết dữ liệu đã nhập.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Đăng kí thành viên câu lạc bộ&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Đăng kí thành viên câu lạc bộ&lt;/h2&gt;
+  &lt;form action="dang_ki_clb.php" method="post"&gt;
+    &lt;label for="hoten"&gt;Họ và tên:&lt;/label&gt;
+    &lt;input type="text" id="hoten" name="hoten"&gt;&lt;br&gt;&lt;br&gt;
+    &lt;label for="email"&gt;Thư điện tử:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email"&gt;&lt;br&gt;&lt;br&gt;
+    &lt;label for="ngaysinh"&gt;Ngày sinh:&lt;/label&gt;
+    &lt;input type="date" id="ngaysinh" name="ngaysinh"&gt;&lt;br&gt;&lt;br&gt;
+    &lt;label for="clb"&gt;Câu lạc bộ:&lt;/label&gt;
+    &lt;select id="clb" name="clb"&gt;
+      &lt;option value="bong_da"&gt;Bóng đá&lt;/option&gt;
+      &lt;option value="bong_ro"&gt;Bóng rổ&lt;/option&gt;
+      &lt;option value="nhiep_anh"&gt;Nhiếp ảnh&lt;/option&gt;
+      &lt;option value="am_nhac"&gt;Âm nhạc&lt;/option&gt;
+    &lt;/select&gt;&lt;br&gt;&lt;br&gt;
+    Hình thức:
+    &lt;input type="radio" id="chinh_thuc" name="hinhthuc" value="chinh_thuc"&gt;
+    &lt;label for="chinh_thuc"&gt;Thành viên chính thức&lt;/label&gt;
+    &lt;input type="radio" id="du_bi" name="hinhthuc" value="du_bi"&gt;
+    &lt;label for="du_bi"&gt;Dự bị&lt;/label&gt;&lt;br&gt;&lt;br&gt;
+    &lt;label for="ly_do"&gt;Vì sao em muốn tham gia?&lt;/label&gt;&lt;br&gt;
+    &lt;textarea id="ly_do" name="ly_do" rows="3" cols="40"&gt;&lt;/textarea&gt;&lt;br&gt;&lt;br&gt;
+    &lt;input type="submit" value="Gửi đăng kí"&gt;
+    &lt;input type="reset" value="Nhập lại"&gt;
+  &lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p>2. Trong trang cau_lac_bo.html (Bài 11), thêm liên kết thứ ba có target trùng tên khung; tăng chiều cao khung cho vừa biểu mẫu:</p>
+<pre><code>[&lt;a href="the_thao.html" target="iframe"&gt;Câu lạc bộ Thể thao&lt;/a&gt;]
+[&lt;a href="nghe_thuat.html" target="iframe"&gt;Câu lạc bộ Nghệ thuật&lt;/a&gt;]
+[&lt;a href="dang_ki_clb.html" target="iframe"&gt;Đăng kí&lt;/a&gt;]
+&lt;br&gt;
+&lt;iframe name="iframe" src="the_thao.html" width="650" height="650"
+        title="Nội dung câu lạc bộ"&gt;&lt;/iframe&gt;</code></pre></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Biểu mẫu dùng để làm gì? Thẻ nào tạo biểu mẫu?</li>
+  <li>Thuộc tính action và method của thẻ form có ý nghĩa gì?</li>
+  <li>Phương thức GET và POST khác nhau thế nào? Biểu mẫu đăng nhập nên dùng phương thức nào?</li>
+  <li>Kiểu input nào làm kí tự gõ vào hiện thành dấu chấm?</li>
+  <li>Muốn ba nút radio Khối 10, Khối 11, Khối 12 chỉ chọn được một nút thì cần đặt thuộc tính nào giống nhau?</li>
+  <li>Thẻ label có tác dụng gì? Thuộc tính for của label ghi gì?</li>
+  <li>Phần tử nào tạo danh sách thả xuống? Phần tử nào tạo vùng nhập văn bản nhiều dòng?</li>
+  <li>Thẻ fieldset và legend dùng để làm gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Để người dùng nhập dữ liệu vào trang web và gửi tới máy chủ xử lí. Thẻ <code>&lt;form&gt;</code>.</li>
+  <li>action: trang (chương trình) trên máy chủ xử lí dữ liệu; method: phương thức gửi dữ liệu (GET hoặc POST).</li>
+  <li>GET gắn dữ liệu vào cuối URL (nhìn thấy trên thanh địa chỉ); POST gửi trong thân yêu cầu, không hiện trên thanh địa chỉ. Biểu mẫu đăng nhập nên dùng POST.</li>
+  <li><code>type="password"</code>.</li>
+  <li>Thuộc tính name (ví dụ name="khoi" cho cả ba nút).</li>
+  <li>label tạo nhãn cho một phần tử; nháy vào nhãn thì chọn hoặc đưa con trỏ vào phần tử đó. for ghi id của phần tử tương ứng.</li>
+  <li>Danh sách thả xuống: <code>&lt;select&gt;</code> với các <code>&lt;option&gt;</code>; nhiều dòng: <code>&lt;textarea&gt;</code>.</li>
+  <li>fieldset nhóm các phần tử liên quan trong một khung viền; legend ghi tên nhóm trên viền khung.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai11.html">← Bài 11. Chèn tệp tin đa phương tiện và khung nội tuyến vào trang web</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 12 ›</a>
+  <a href="tin12-bai13.html">Bài 13. Khái niệm, vai trò của CSS →</a>
+</nav>
+</main>
+</body>
+</html>

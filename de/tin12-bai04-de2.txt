@@ -1,0 +1,199 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Ý nghĩa của giao thức mạng là
+A. thay thế hoàn toàn các thiết bị mạng.
+B. làm cho các thiết bị mạng có giá rẻ hơn.
+C. giúp người dùng không cần mật khẩu khi đăng nhập.
+*D. tạo ra một cơ chế chuẩn để các thiết bị và hệ thống khác nhau trong mạng có thể giao tiếp, làm việc với nhau.
+Lời giải: Nhờ cùng tuân theo giao thức, thiết bị của nhiều hãng, nhiều hệ điều hành khác nhau vẫn giao tiếp được với nhau một cách hiệu quả, tin cậy.
+
+Câu 2. Tình huống nào sau đây trong đời sống giống với một giao thức mạng nhất?
+*A. Gọi điện thoại bàn: nhấc ống nghe, quay số, chuông reo, bên kia nhấc máy, nói chuyện, đặt máy kết thúc.
+B. Một người đọc sách một mình trong thư viện.
+C. Một người tự nấu ăn theo sở thích.
+D. Một người đi bộ tập thể dục buổi sáng.
+Lời giải: Gọi điện thoại là trao đổi giữa hai bên theo các quy tắc chặt chẽ về thứ tự, tín hiệu và cách xử lí, giống như giao thức mạng.
+
+Câu 3. Giao thức HTTPS khác HTTP ở điểm nào?
+A. HTTPS không dùng được trên điện thoại.
+B. HTTPS chỉ dùng để gửi thư điện tử.
+C. HTTPS chỉ dùng trong mạng LAN.
+*D. HTTPS có mã hoá dữ liệu, bảo mật hơn khi truyền tải trên web.
+Lời giải: HTTP và HTTPS đều truyền tải dữ liệu trên web; HTTPS có thêm mã hoá, bảo mật.
+
+Câu 4. Những giao thức nào sau đây dùng để nhận thư điện tử?
+A. HTTP và HTTPS.
+B. SMTP và FTP.
+*C. POP3 và IMAP.
+D. TCP và UDP.
+Lời giải: POP3, IMAP dùng để nhận thư; SMTP dùng để gửi thư.
+
+Câu 5. Giao thức SSH được dùng để
+A. truyền tải trang web.
+*B. truy cập, điều khiển máy tính từ xa một cách an toàn.
+C. nhận thư điện tử.
+D. phát sóng Wi-Fi.
+Lời giải: SSH (Secure Shell) là giao thức truy cập từ xa có bảo mật.
+
+Câu 6. Giao thức DNS có nhiệm vụ
+A. kiểm tra lỗi chính tả của trang web.
+B. gửi thư điện tử tới người nhận.
+C. nén dữ liệu trước khi gửi.
+*D. chuyển đổi tên miền (như vnexpress.net) thành địa chỉ IP.
+Lời giải: Người dùng nhớ tên miền, còn máy tính cần địa chỉ IP; DNS chuyển tên miền thành địa chỉ IP tương ứng.
+
+Câu 7. Bộ giao thức dùng trên Internet được gọi là TCP/IP vì hai giao thức quan trọng nhất của nó là
+A. SMTP và POP3.
+B. HTTP và FTP.
+*C. TCP và IP.
+D. Ethernet và Wi-Fi.
+Lời giải: TCP (Transmission Control Protocol) và IP (Internet Protocol) là hai giao thức cốt lõi của bộ giao thức TCP/IP.
+
+Câu 8. Địa chỉ IPv6 có độ dài là
+A. 4 byte.
+*B. 16 byte.
+C. 6 byte.
+D. 32 byte.
+Lời giải: IPv6 dài 16 byte (128 bit); IPv4 dài 4 byte; địa chỉ MAC dài 6 byte.
+
+Câu 9. Vì sao người ta xây dựng địa chỉ IPv6 để thay thế dần IPv4?
+A. Vì IPv4 chỉ dùng được trong mạng Wi-Fi.
+B. Vì địa chỉ IPv4 quá khó nhớ.
+C. Vì IPv4 không dùng được cho máy tính để bàn.
+*D. Vì số địa chỉ IPv4 (khoảng hơn 4 tỉ) không đủ cho tất cả các thiết bị trên toàn cầu.
+Lời giải: Số thiết bị kết nối Internet tăng rất nhanh; IPv6 dài 16 byte cung cấp đủ địa chỉ cho mọi thiết bị.
+
+Câu 10. Phát biểu nào sau đây đúng khi so sánh địa chỉ MAC và địa chỉ IP?
+*A. Địa chỉ MAC gắn với card mạng, không thay đổi; địa chỉ IP được gán cho thiết bị và có thể thay đổi.
+B. Địa chỉ MAC và địa chỉ IP luôn giống hệt nhau.
+C. Địa chỉ IP gắn cố định với card mạng, còn địa chỉ MAC thay đổi mỗi lần bật máy.
+D. Địa chỉ MAC dài 4 byte, địa chỉ IPv4 dài 6 byte.
+Lời giải: MAC là địa chỉ phần cứng 6 byte; IPv4 là địa chỉ 4 byte được gán cho thiết bị, có thể gán lại.
+
+Câu 11. Ý nghĩa của giao thức IP là
+A. giúp người dùng soạn thảo thư điện tử.
+B. đảm bảo dữ liệu được giao đúng ứng dụng nhờ số hiệu cổng.
+*C. cho phép các thiết bị trên Internet kết nối, giao tiếp với nhau và giúp dữ liệu đi từ nguồn đến đích qua con đường tối ưu.
+D. giúp màn hình hiển thị trang web đẹp hơn.
+Lời giải: Giao thức IP đánh địa chỉ và định tuyến. Giao dữ liệu đúng ứng dụng qua số cổng là vai trò của TCP.
+
+Câu 12. Bảng định tuyến của router cho biết
+A. tên và tuổi của người dùng trong mạng.
+B. danh sách mật khẩu Wi-Fi của các gia đình.
+*C. muốn chuyển gói dữ liệu tới mạng nào thì phải chuyển ra cổng nào (tới router nào tiếp theo).
+D. số lượng trang web trên Internet.
+Lời giải: Router tra bảng định tuyến theo địa chỉ mạng đích để chọn cổng ra cho gói dữ liệu.
+
+Câu 13. Định tuyến tĩnh là cách định tuyến trong đó
+*A. bảng định tuyến do người quản trị mạng khai báo sẵn.
+B. router tự trao đổi thông tin để cập nhật bảng định tuyến.
+C. dữ liệu không cần đi qua router.
+D. mỗi gói tin tự chọn ngẫu nhiên một đường đi.
+Lời giải: Định tuyến tĩnh do người quản trị khai báo; định tuyến động do các router tự cập nhật.
+
+Câu 14. Mỗi số trong một địa chỉ IPv4 viết ở dạng thập phân có giá trị trong khoảng
+A. từ 0 đến 99.
+*B. từ 0 đến 255.
+C. từ 1 đến 128.
+D. từ 0 đến 1023.
+Lời giải: Mỗi số ứng với 1 byte (8 bit) nên có giá trị từ 0 (00000000) đến 255 (11111111).
+
+Câu 15. Byte nhị phân 10000011 ứng với số thập phân nào?
+A. 129
+*B. 131
+C. 133
+D. 193
+Lời giải: 10000011 = 128 + 2 + 1 = 131.
+
+Câu 16. Địa chỉ IP 10000011 11010110 00010111 00010000 viết ở dạng thập phân là
+A. 130.214.23.16
+B. 131.212.23.16
+*C. 131.214.23.16
+D. 131.214.23.32
+Lời giải: 10000011 = 131; 11010110 = 128 + 64 + 16 + 4 + 2 = 214; 00010111 = 16 + 4 + 2 + 1 = 23; 00010000 = 16.
+
+Câu 17. Trong mạng 192.168.1.0/24 (mặt nạ mạng 255.255.255.0), các máy được đánh địa chỉ trong khoảng nào?
+A. Từ 192.168.0.1 đến 192.168.255.254.
+*B. Từ 192.168.1.1 đến 192.168.1.254.
+C. Từ 192.168.1.1 đến 192.168.1.999.
+D. Từ 1.1.1.1 đến 255.255.255.255.
+Lời giải: 3 byte đầu 192.168.1 là phần mạng; byte cuối dùng cho các máy, từ 1 đến 254.
+
+Câu 18. Máy A có địa chỉ 192.168.5.10 trong mạng 192.168.5.0/24. Máy nào sau đây cùng mạng LAN với máy A?
+A. 10.168.5.10
+*B. 192.168.5.200
+C. 192.168.6.10
+D. 192.169.5.10
+Lời giải: Các máy cùng mạng /24 có chung 3 byte đầu 192.168.5. Chỉ 192.168.5.200 thoả mãn.
+
+Câu 19. Ý nghĩa của giao thức TCP là
+A. phát sóng Wi-Fi cho các thiết bị không dây.
+B. thiết lập địa chỉ IP cho các thiết bị.
+C. chuyển tên miền thành địa chỉ IP.
+*D. đảm bảo việc truyền dữ liệu theo từng ứng dụng một cách chính xác, tin cậy và hiệu quả.
+Lời giải: TCP dùng cổng ứng dụng, chia gói đánh số và cơ chế xác nhận để truyền dữ liệu đúng ứng dụng, đủ, đúng thứ tự.
+
+Câu 20. Trong bộ giao thức TCP/IP, nếu giao thức IP giúp dữ liệu đến được đúng máy tính nhận thì giao thức TCP giúp dữ liệu
+*A. đến đúng ứng dụng trên máy đó, đầy đủ và đúng thứ tự.
+B. có màu sắc đẹp hơn.
+C. được in ra giấy.
+D. được lưu vĩnh viễn trên router.
+Lời giải: Số hiệu cổng giúp giao dữ liệu cho đúng ứng dụng; đánh số gói và xác nhận giúp dữ liệu đủ, đúng thứ tự.
+
+Câu 21. Dịch vụ truyền tệp FTP thường sử dụng cổng ứng dụng số mấy?
+A. 8
+*B. 21
+C. 80
+D. 443
+Lời giải: FTP thường dùng cổng 21; HTTP dùng 80, HTTPS dùng 443.
+
+Câu 22. Gọi video trực tuyến thường dùng giao thức UDP thay cho TCP. Lí do chính là
+A. UDP chỉ dùng được trong mạng LAN có dây.
+B. UDP tin cậy hơn TCP vì luôn gửi lại gói bị mất.
+C. UDP không cần địa chỉ IP.
+*D. UDP không đánh số, không xác nhận, không gửi lại nên nhanh hơn; mất vài gói không quan trọng bằng độ trễ.
+Lời giải: Với gọi video, chờ gửi lại gói bị mất sẽ làm hình, tiếng bị trễ; UDP chấp nhận mất ít dữ liệu để truyền nhanh.
+
+Câu 23. Trên Windows, lệnh nào giúp xem địa chỉ IP của máy tính đang dùng?
+A. `notepad`
+*B. `ipconfig`
+C. `calc`
+D. `mspaint`
+Lời giải: Lệnh `ipconfig` (gõ trong Command Prompt) hiện địa chỉ IPv4, mặt nạ mạng, địa chỉ router (Default Gateway). Các lệnh còn lại mở Notepad, Calculator, Paint.
+
+Câu 24. Trong tên miền thayphongpq.github.io, phần nào là tên miền cấp cao nhất (Top-Level Domain)?
+A. thayphongpq
+B. github
+*C. io
+D. thayphongpq.github
+Lời giải: Tên miền được đọc theo cấp từ phải sang trái: io là cấp cao nhất, github là cấp hai, thayphongpq là tên miền cấp dưới.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. So sánh việc gọi điện thoại bằng máy bàn với một giao thức mạng.
+a) Nhấc ống nghe gửi tín hiệu tới tổng đài để bắt đầu một cuộc gọi mới. (Đ)
+b) Mỗi hành động khi gọi điện đều theo quy tắc chặt chẽ, giống các quy định của giao thức. (Đ)
+c) Người gọi có thể nói chuyện với bên kia trước khi bên kia nhấc máy. (S)
+d) Tín hiệu báo lỗi khi số máy bận hoặc không đúng giống cơ chế báo lỗi trong giao thức mạng. (Đ)
+Lời giải: a), b), d) Đúng. c) Chỉ khi bên kia nhấc máy, cuộc gọi mới được kết nối và hai bên mới nói chuyện được.
+
+Câu 2. Học sinh đổi các số trong địa chỉ IPv4 giữa hệ thập phân và hệ nhị phân.
+a) 192 viết ở dạng nhị phân 8 bit là 11000000. (Đ)
+b) 210 viết ở dạng nhị phân 8 bit là 11010010. (Đ)
+c) 00010111 ứng với số thập phân 27. (S)
+d) Trong địa chỉ 10.0.0.255, byte cuối viết ở dạng nhị phân là 11111111. (Đ)
+Lời giải: a) 128 + 64 = 192. b) 128 + 64 + 16 + 2 = 210. c) 00010111 = 16 + 4 + 2 + 1 = 23. d) 255 = 11111111.
+
+Câu 3. Ba mạng 10.10.10.0/24, 20.20.20.0/24 và 30.30.30.0/24 được nối với nhau qua ba router. Máy 10.10.10.2 gửi một gói dữ liệu tới máy 30.30.30.3.
+a) Gói dữ liệu phải đi qua router vì hai máy thuộc hai mạng khác nhau. (Đ)
+b) Mỗi router đọc địa chỉ IP đích của gói để quyết định chuyển gói đi tiếp. (Đ)
+c) Router dùng địa chỉ MAC của máy 30.30.30.3 để tìm đường qua các mạng. (S)
+d) Với định tuyến động, khi một đường nối giữa hai router bị hỏng, các router có thể tự tìm đường khác. (Đ)
+Lời giải: a), b), d) Đúng. c) Việc tìm đường giữa các mạng dựa vào địa chỉ IP; địa chỉ MAC chỉ dùng trong một mạng cục bộ.
+
+Câu 4. Về tên miền và giao thức DNS.
+a) Tên miền dễ nhớ hơn địa chỉ IP dạng dãy số. (Đ)
+b) DNS chuyển tên miền thành địa chỉ IP tương ứng. (Đ)
+c) .vn là tên miền cấp cao nhất của quốc gia Việt Nam. (Đ)
+d) Tên miền .vn do công ti Google quản lí và cấp phát. (S)
+Lời giải: a), b), c) Đúng. d) Tên miền .vn do Trung tâm Internet Việt Nam (VNNIC) quản lí, cấp phát.

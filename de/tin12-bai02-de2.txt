@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nhận định nào sau đây đúng về phạm vi ứng dụng của AI hiện nay?
+A. AI chỉ được ứng dụng trong y tế.
+*B. AI đã và đang được ứng dụng trong hầu hết các lĩnh vực khoa học và đời sống.
+C. AI chỉ được ứng dụng trong quân sự.
+D. AI chỉ được ứng dụng trong trò chơi điện tử.
+Lời giải: AI có mặt trong y tế, giáo dục, tài chính, sản xuất, giao thông, thương mại, nông nghiệp, nghiên cứu khoa học,...
+
+Câu 2. Lĩnh vực xử lí ngôn ngữ tự nhiên của AI giúp máy tính
+A. tự di chuyển và tránh vật cản.
+B. hiểu các ngôn ngữ lập trình để biên dịch chương trình.
+C. nhìn và hiểu nội dung của ảnh, video.
+*D. hiểu và tạo ra ngôn ngữ của con người (nói, viết).
+Lời giải: Xử lí ngôn ngữ tự nhiên dùng trong dịch máy, trợ lí ảo, chatbot. Hiểu ảnh, video là thị giác máy tính.
+
+Câu 3. Lĩnh vực thị giác máy tính của AI giúp máy tính
+A. phát ra âm thanh to hơn.
+*B. "nhìn" và hiểu nội dung của ảnh, video.
+C. hiển thị màu sắc đẹp hơn trên màn hình.
+D. in ảnh ra giấy nhanh hơn.
+Lời giải: Thị giác máy tính giúp nhận dạng khuôn mặt, vân tay, chữ trong ảnh, biển số xe,...
+
+Câu 4. Robot thông minh khác robot chỉ làm theo chương trình cố định ở điểm nào?
+A. Có kích thước lớn hơn.
+*B. Có cảm biến và AI để nhận biết môi trường, tự ra quyết định và giao tiếp với con người.
+C. Được làm bằng kim loại.
+D. Chỉ hoạt động khi có người bấm nút.
+Lời giải: Robot thông minh kết hợp cảm biến và AI để hiểu môi trường xung quanh và tự quyết định cách hành động.
+
+Câu 5. Xe tự lái là ví dụ ứng dụng AI kết hợp những lĩnh vực nào?
+A. Soạn thảo văn bản và bảng tính.
+*B. Điều khiển tự động và thị giác máy tính.
+C. Nén dữ liệu và in ấn.
+D. Thư điện tử và mạng xã hội.
+Lời giải: Xe tự lái dùng camera, cảm biến để nhận biết đường, biển báo, người đi bộ (thị giác máy tính) và tự điều khiển xe (điều khiển tự động).
+
+Câu 6. Ví dụ nào sau đây là ứng dụng của học máy?
+*A. Bộ lọc thư rác học từ các thư người dùng đã đánh dấu là thư rác để lọc chính xác hơn.
+B. Đồng hồ báo thức reo đúng giờ đã cài.
+C. Máy tính bỏ túi thực hiện phép cộng.
+D. Bàn phím gõ ra kí tự được nhấn.
+Lời giải: Học máy là máy tự rút ra quy luật từ dữ liệu. Các ví dụ còn lại chỉ thực hiện thao tác cố định.
+
+Câu 7. Thẻ ngân hàng của ông Bình thường chỉ dùng ở Việt Nam. Một đêm, thẻ bị dùng để thanh toán số tiền lớn ở nước ngoài. Hệ thống AI của ngân hàng có thể làm gì?
+A. Không làm gì vì AI không liên quan đến ngân hàng.
+B. Tự động tăng hạn mức thẻ cho ông Bình.
+C. Tự động mở thêm một thẻ mới.
+*D. Nhận ra đây là giao dịch đáng ngờ, cảnh báo hoặc tạm dừng giao dịch để xác minh.
+Lời giải: AI phân tích hành vi giao dịch quen thuộc của khách hàng để phát hiện giao dịch bất thường, có dấu hiệu gian lận.
+
+Câu 8. Trong thương mại điện tử, AI thường được dùng để
+A. sản xuất hàng hoá trong kho.
+*B. gợi ý sản phẩm dựa trên lịch sử mua hàng, tìm kiếm của khách hàng.
+C. đóng gói hàng hoá bằng tay.
+D. in hoá đơn giấy.
+Lời giải: Hệ thống gợi ý học sở thích của khách hàng từ dữ liệu mua sắm để đề xuất sản phẩm phù hợp.
+
+Câu 9. Trong nông nghiệp, AI có thể được ứng dụng để
+*A. theo dõi sức khoẻ cây trồng qua ảnh chụp từ drone, điều khiển tưới tiêu tự động.
+B. thay thế toàn bộ đất trồng bằng máy tính.
+C. làm cho cây lớn nhanh gấp mười lần.
+D. tạo ra giống cây mới chỉ bằng phần mềm.
+Lời giải: AI phân tích ảnh để phát hiện cây bị bệnh, thiếu nước, kết hợp cảm biến để tưới tiêu hợp lí.
+
+Câu 10. Nhận dạng vân tay, khuôn mặt để mở khoá điện thoại mang lại lợi ích chính nào?
+*A. Tăng cường bảo mật và tiện lợi cho người dùng.
+B. Làm điện thoại nhẹ hơn.
+C. Làm pin điện thoại dùng lâu hơn.
+D. Làm màn hình sáng hơn.
+Lời giải: Người dùng không phải nhớ, gõ mật khẩu mà người khác cũng khó mở khoá: vừa tiện lợi vừa bảo mật.
+
+Câu 11. Robot có AI được đưa vào dò tìm bom mìn, cứu hộ trong đám cháy. Đây là lợi ích nào của AI?
+*A. Làm việc ở những nơi nguy hiểm thay cho con người.
+B. Giải trí cho người dân.
+C. Giảm giá thành điện thoại.
+D. Tăng số giờ làm việc của con người.
+Lời giải: Robot thông minh có thể thay con người làm việc ở môi trường nguy hiểm, giảm rủi ro về tính mạng.
+
+Câu 12. Nguy cơ về an ninh thông tin khi phát triển AI là
+A. bàn phím bị liệt phím.
+B. máy tính bị bám bụi.
+*C. hệ thống AI có thể bị tấn công, xâm nhập hoặc bị thay đổi dữ liệu để cho kết quả sai.
+D. mạng Wi-Fi bị yếu sóng.
+Lời giải: Kẻ xấu có thể tấn công hệ thống học máy, đưa dữ liệu sai, hoặc dùng AI để tấn công các hệ thống khác.
+
+Câu 13. Vì sao một hệ thống AI có thể đưa ra quyết định thiên vị?
+A. Vì người dùng gõ phím quá nhanh.
+B. Vì máy tính bị nhiễm virus.
+C. Vì màn hình hiển thị sai màu.
+*D. Vì hệ thống học từ dữ liệu bị thiên lệch.
+Lời giải: AI học từ dữ liệu; nếu dữ liệu thiên lệch (thiếu một nhóm người, chứa định kiến) thì kết quả cũng thiên lệch. Đây là một vấn đề đạo đức của AI.
+
+Câu 14. Để thích ứng với nguy cơ mất việc làm do AI, người lao động nên
+A. không học thêm gì nữa.
+B. phá huỷ các máy móc có AI.
+*C. chủ động học kĩ năng mới, sẵn sàng chuyển đổi nghề nghiệp.
+D. từ chối mọi công nghệ mới.
+Lời giải: AI thay đổi cơ cấu nghề nghiệp; người lao động cần học tập suốt đời để làm được các công việc mới.
+
+Câu 15. AI có thể làm tăng nguy cơ tin giả vì
+A. AI chỉ dùng được cho báo in.
+B. AI làm cho Internet chậm hơn.
+*C. AI có thể tạo ra hàng loạt bài viết, hình ảnh, video giả rất giống thật.
+D. AI xoá hết các tin thật trên mạng.
+Lời giải: Công cụ AI tạo nội dung nhanh, giống thật nên có thể bị lợi dụng để lan truyền tin giả.
+
+Câu 16. Một chiếc xe tự lái gây tai nạn. Câu hỏi "ai phải chịu trách nhiệm: hãng sản xuất, người lập trình hay chủ xe?" thể hiện nguy cơ nào của AI?
+A. Bất bình đẳng kinh tế.
+B. Mất việc làm.
+*C. Vấn đề đạo đức và trách nhiệm pháp lí.
+D. Lỗi chính tả.
+Lời giải: Khi AI gây hậu quả, rất khó xác định trách nhiệm: đây là vấn đề về đạo đức và pháp lí.
+
+Câu 17. Nguyên tắc "con người giữ quyền quyết định cuối cùng" khi sử dụng AI có nghĩa là
+*A. AI chỉ hỗ trợ; các quyết định quan trọng do con người đưa ra và chịu trách nhiệm.
+B. con người không được dùng AI.
+C. AI được tự quyết định mọi việc.
+D. con người phải làm mọi việc bằng tay.
+Lời giải: AI giúp phân tích, gợi ý; con người cân nhắc, quyết định và chịu trách nhiệm.
+
+Câu 18. Bạn Phúc dùng ứng dụng camera dịch, chĩa điện thoại vào biển hiệu tiếng Anh và thấy ngay bản dịch tiếng Việt hiện trên màn hình. Ứng dụng đã kết hợp những năng lực nào?
+A. Chỉ in ảnh.
+B. Chỉ điều khiển tự động.
+C. Chỉ nén ảnh.
+*D. Nhận dạng chữ trong ảnh (thị giác máy tính) và dịch máy (xử lí ngôn ngữ tự nhiên).
+Lời giải: Ứng dụng phải nhận ra chữ trong ảnh rồi dịch nghĩa sang ngôn ngữ khác.
+
+Câu 19. Google Maps gợi ý quán ăn, cây xăng dựa trên những nơi em thường đến. Hành vi "thông minh" này dựa chủ yếu vào
+A. danh sách cố định giống nhau cho mọi người.
+B. việc đoán ngẫu nhiên.
+*C. việc học thói quen, lịch sử của người dùng.
+D. ý kiến của nhân viên bán hàng.
+Lời giải: Ứng dụng học từ dữ liệu lịch sử của từng người để cá nhân hoá gợi ý.
+
+Câu 20. Một ứng dụng chỉnh ảnh bằng AI miễn phí yêu cầu quyền truy cập toàn bộ ảnh, danh bạ và vị trí của điện thoại. Em nên xử lí như thế nào?
+*A. Cân nhắc kĩ, đọc chính sách sử dụng, chỉ cấp những quyền thật cần thiết vì có nguy cơ lộ dữ liệu cá nhân.
+B. Cấp mọi quyền vì ứng dụng miễn phí.
+C. Gửi thêm mật khẩu các tài khoản cho ứng dụng.
+D. Chia sẻ ứng dụng cho mọi người trước khi tìm hiểu.
+Lời giải: Ứng dụng chỉnh ảnh không cần danh bạ, vị trí; cấp quyền tràn lan có thể làm lộ dữ liệu cá nhân.
+
+Câu 21. Phát biểu nào sau đây sai?
+A. AI có thể bị kẻ xấu lợi dụng để tạo tin giả.
+B. AI có thể hỗ trợ bác sĩ chẩn đoán bệnh từ ảnh chụp.
+C. AI có thể giúp ngân hàng phát hiện giao dịch gian lận.
+*D. AI hiện nay không bao giờ mắc lỗi nên có thể tin tuyệt đối mọi kết quả của AI.
+Lời giải: AI vẫn có thể sai, thiên vị hoặc bị tấn công nên cần được kiểm tra, giám sát. Các phát biểu còn lại đều đúng.
+
+Câu 22. Để AI phát triển an toàn, việc nào sau đây cần làm?
+A. Giao cho AI quyền tự quyết định sử dụng vũ khí.
+B. Cho phép mọi người dùng AI tạo video giả mạo người khác.
+C. Bỏ qua mọi lời cảnh báo của các nhà khoa học.
+*D. Bảo vệ dữ liệu cá nhân và xây dựng các quy định pháp luật, đạo đức về AI.
+Lời giải: Cần luật pháp, đạo đức, minh bạch, giám sát và bảo vệ dữ liệu cá nhân; con người giữ quyền quyết định.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Robot Grace được phát triển ở Hồng Kông để hỗ trợ trong y tế.
+a) Grace được thiết kế để chăm sóc, trò chuyện với bệnh nhân. (Đ)
+b) Grace có thể giao tiếp bằng nhiều ngôn ngữ. (Đ)
+c) Grace là một ví dụ về robot thông minh. (Đ)
+d) Robot như Grace có thể thay thế hoàn toàn đội ngũ bác sĩ của bệnh viện. (S)
+Lời giải: a), b), c) Đúng. d) Robot chỉ hỗ trợ chăm sóc, giao tiếp; việc chẩn đoán, điều trị và các quyết định quan trọng vẫn do bác sĩ thực hiện.
+
+Câu 2. Về ứng dụng AI trong ngân hàng và sản xuất.
+a) AI phân tích hành vi giao dịch để phát hiện gian lận. (Đ)
+b) Chatbot tư vấn khách hàng của ngân hàng dựa trên xử lí ngôn ngữ tự nhiên. (Đ)
+c) Camera có AI trên dây chuyền chỉ quay video, không thể phát hiện sản phẩm lỗi. (S)
+d) AI có thể phân tích dữ liệu máy móc để dự báo hỏng hóc. (Đ)
+Lời giải: a), b), d) Đúng. c) Camera AI nhận dạng hình ảnh để quét, phát hiện và loại sản phẩm lỗi.
+
+Câu 3. Về việc giao cho AI quyền điều khiển vũ khí sát thương.
+a) Không nên giao cho AI toàn quyền điều khiển vũ khí sát thương. (Đ)
+b) AI có thể nhận nhầm mục tiêu do lỗi kĩ thuật hoặc hiểu sai ngữ cảnh. (Đ)
+c) AI có khả năng phán đoán đạo đức tốt hơn con người trong mọi tình huống. (S)
+d) Hệ thống vũ khí tự động không thể bị tấn công hay chiếm quyền điều khiển. (S)
+Lời giải: a), b) Đúng. c) AI không có phán đoán đạo đức như con người. d) Mọi hệ thống máy tính đều có thể bị tấn công; vũ khí bị chiếm quyền sẽ rất nguy hiểm.
+
+Câu 4. Về trách nhiệm của người dùng khi sử dụng AI.
+a) Cần kiểm tra lại thông tin do AI tạo ra trước khi sử dụng, chia sẻ. (Đ)
+b) Dùng AI tạo video giả mạo bạn bè để trêu chọc là hành vi có thể gây hại và vi phạm. (Đ)
+c) Có thể chia sẻ ngay mọi tin tức do AI tạo ra mà không cần kiểm chứng. (S)
+d) Cần xây dựng luật pháp và quy tắc đạo đức về AI. (Đ)
+Lời giải: a), b), d) Đúng. c) Tin do AI tạo có thể sai hoặc là tin giả; chia sẻ khi chưa kiểm chứng có thể gây hại.

@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 18. Thực hành tổng hợp thiết kế trang web – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 18</small>Thực hành tổng hợp thiết kế trang web</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống. Tên tệp, nội dung và mã mẫu trên trang này do trang web soạn theo gợi ý của SGK (đã chạy thử trên trình duyệt), có thể khác chi tiết trong sách; số hiệu hình do trang web đánh.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Thiết kế được một website nhỏ gồm nhiều trang có bố cục và định dạng thống nhất.</li>
+  <li>Dùng chung một tệp CSS ngoài cho tất cả các trang của website.</li>
+  <li>Vận dụng tổng hợp HTML (tiêu đề, đoạn văn, danh sách, bảng, liên kết, ảnh, biểu mẫu) và CSS (bộ chọn, màu sắc, khung, pseudo-class, bố cục khối) để hoàn thành sản phẩm.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Giả sử website của em có nhiều tệp HTML. Có thể chỉ dùng <b>một tệp CSS</b> để định dạng cho tất cả các trang hay không? Nếu được, em cần làm những bước nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Được, và nên làm như vậy để các trang có cùng phong cách, khi cần đổi giao diện chỉ phải sửa một tệp. Các bước:</p>
+<ol>
+  <li>Viết các mẫu định dạng cho từng loại đối tượng (tiêu đề, đoạn văn, khung, liên kết,...) và lưu vào một tệp, ví dụ <b>style.css</b>.</li>
+  <li>Trong phần <code>&lt;head&gt;</code> của <b>mỗi</b> tệp HTML, thêm một dòng liên kết tới tệp đó: <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>.</li>
+</ol></details></div>
+
+<h2>1. Nhiệm vụ</h2>
+<p><b>Dự án.</b> Xây dựng website giới thiệu các <b>câu lạc bộ (CLB) ngoại khoá</b> của trường em. Website gồm một trang chủ và các trang giới thiệu từng CLB; các trang có bố cục và định dạng thống nhất.</p>
+<div class="hoat-dong"><b>Hoạt động 1. Thảo luận nhóm.</b> Trước khi viết mã, nhóm em hãy trả lời các câu hỏi:
+<ol>
+  <li>Website nên có cấu trúc (gồm những trang nào, liên kết với nhau ra sao) như thế nào?</li>
+  <li>Mỗi CLB cần đưa lên những thông tin gì?</li>
+  <li>Trình bày các trang như thế nào để vừa đẹp vừa thống nhất?</li>
+  <li>Làm thế nào để website sinh động, hấp dẫn?</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><ol>
+  <li>Trang chủ <b>index.html</b> giới thiệu chung và có liên kết tới các trang con: <b>the_thao.html</b> (CLB Thể thao), <b>nghe_thuat.html</b> (CLB Nghệ thuật); sau này thêm trang <b>dang_ki.html</b> để đăng kí tham gia. Mọi trang đều có liên kết quay về trang chủ.</li>
+  <li>Tên CLB, mô tả ngắn về hoạt động, lịch sinh hoạt, người phụ trách, thành tích nổi bật, hình ảnh.</li>
+  <li>Mọi trang dùng chung <b>một tệp CSS</b> và cùng một bố cục: phần đầu (banner), phần nội dung, phần chân trang. Có thể nhân bản một trang rồi chỉ sửa phần nội dung để tạo trang khác.</li>
+  <li>Chèn ảnh; chọn màu sắc, phông chữ hài hoà; chia nội dung thành các khối; thêm hiệu ứng khi đưa chuột qua (<code>:hover</code>) như đã học ở Bài 17.</li>
+</ol></details></div>
+<figure class="hinh"><img src="hinh/tin12-h18-1.svg" width="520" height="300" alt="Thư mục clb chứa các tệp index.html (trang chủ), the_thao.html, nghe_thuat.html, dang_ki.html, tệp style.css và thư mục anh chứa banner.jpg, the_thao.jpg. Bên phải là sơ đồ liên kết: trang chủ index.html nối hai chiều với the_thao.html, nghe_thuat.html và dang_ki.html; cả bốn trang có mũi tên nét đứt cùng trỏ tới style.css."><figcaption>Hình 18.1. Cấu trúc thư mục và sơ đồ liên kết của website CLB</figcaption></figure>
+
+<h2>2. Hướng dẫn thực hành</h2>
+<h3>Bước 1. Chuẩn bị thư mục</h3>
+<p>Tạo thư mục <b>clb</b>; trong đó tạo thư mục con <b>anh</b> và chép vào vài ảnh: <b>banner.jpg</b> (ảnh nền phần đầu trang), <b>the_thao.jpg</b>, <b>nghe_thuat.jpg</b>. Các tệp HTML và tệp style.css đặt ngay trong thư mục clb, như Hình 18.1.</p>
+
+<h3>Bước 2. Viết tệp CSS dùng chung style.css</h3>
+<p>Bố cục mỗi trang gồm: phần đầu <b>.banner</b> (ảnh nền, tên website, khẩu hiệu), phần nội dung (ở trang chủ là vùng <b>.slogan</b> gồm một hàng <b>.row</b> chia ba khối <b>.block_3</b>), phần chân trang <b>footer</b> chứa các liên kết.</p>
+<pre><code>* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #333333; }
+
+/* Phần đầu trang */
+.banner {
+  background-color: #1d6fa5;              /* màu nền khi chưa có ảnh */
+  background-image: url("anh/banner.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+}
+.banner h1 { margin: 0; font-size: 36px; }
+.banner p { margin: 8px 0 0; font-size: 18px; }
+
+/* Vùng giới thiệu ở trang chủ */
+.slogan {
+  background-color: rgb(248, 249, 250);
+  text-align: center;
+  padding: 30px 20px;
+}
+.row { display: flex; flex-wrap: wrap; }
+.block_3 { flex: 0 0 33.33%; padding: 0 12px; }
+.block_3 h3 { font-size: 24px; color: #1d6fa5; }
+.text-content { font-size: 16px; line-height: 1.5; }
+
+/* Nội dung các trang con */
+.noi-dung { max-width: 900px; margin: 0 auto; padding: 20px; }
+.noi-dung img { max-width: 100%; border-radius: 8px; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #999999; padding: 6px 10px; }
+th { background-color: #dcf1ef; }
+
+/* Chân trang */
+footer { background-color: #10263a; color: white; text-align: center; padding: 16px; }
+footer a { color: #f5a524; margin: 0 8px; }
+
+/* Màn hình hẹp: mỗi khối chiếm cả hàng */
+@media only screen and (max-width: 600px) {
+  .block_3 { flex: 0 0 100%; }
+}</code></pre>
+<p>Giải thích một số mẫu mới:</p>
+<ul>
+  <li><code>.row { display: flex; flex-wrap: wrap; }</code>: các khối con của .row được xếp <b>thành hàng ngang</b> (bình thường các thẻ div xếp chồng theo chiều dọc); hết chỗ thì tự xuống hàng.</li>
+  <li><code>.block_3 { flex: 0 0 33.33%; }</code>: mỗi khối chiếm cố định 33,33% chiều rộng của hàng, tức một hàng có ba khối. Tổng tỉ lệ các khối trên một hàng không được vượt quá 100%.</li>
+  <li><code>* { box-sizing: border-box; }</code>: độ rộng của khối <b>đã tính cả</b> phần đệm (padding) và đường viền, nên padding 12px không làm ba khối tràn quá 100%.</li>
+  <li>Khối <code>@media</code> đặt ở <b>cuối tệp</b>: khi màn hình hẹp, mẫu <code>.block_3</code> bên trong (cùng trọng số 10, viết sau) sẽ thắng mẫu <code>.block_3</code> ở trên (Bài 17).</li>
+</ul>
+
+<h3>Bước 3. Viết trang chủ index.html</h3>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;title&gt;Câu lạc bộ ngoại khoá&lt;/title&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header class="banner"&gt;
+    &lt;h1&gt;Các câu lạc bộ ngoại khoá&lt;/h1&gt;
+    &lt;p&gt;Học tập – Rèn luyện – Sẻ chia&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;section class="slogan"&gt;
+    &lt;h2&gt;Chọn câu lạc bộ em yêu thích&lt;/h2&gt;
+    &lt;div class="row"&gt;
+      &lt;div class="block_3"&gt;
+        &lt;h3&gt;Thể thao&lt;/h3&gt;
+        &lt;p class="text-content"&gt;Bóng đá, bóng chuyền, cầu lông. Tập luyện chiều thứ Ba và thứ Năm.&lt;/p&gt;
+        &lt;p&gt;&lt;a href="the_thao.html"&gt;Xem chi tiết&lt;/a&gt;&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="block_3"&gt;
+        &lt;h3&gt;Nghệ thuật&lt;/h3&gt;
+        &lt;p class="text-content"&gt;Hát, múa, vẽ tranh. Sinh hoạt sáng Chủ nhật hằng tuần.&lt;/p&gt;
+        &lt;p&gt;&lt;a href="nghe_thuat.html"&gt;Xem chi tiết&lt;/a&gt;&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="block_3"&gt;
+        &lt;h3&gt;Vì sao nên tham gia?&lt;/h3&gt;
+        &lt;p class="text-content"&gt;Rèn sức khoẻ, kĩ năng làm việc nhóm và có thêm nhiều bạn mới.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;footer&gt;
+    &lt;a href="index.html"&gt;Trang chủ&lt;/a&gt;
+    &lt;a href="the_thao.html"&gt;CLB Thể thao&lt;/a&gt;
+    &lt;a href="nghe_thuat.html"&gt;CLB Nghệ thuật&lt;/a&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h18-2.svg" width="520" height="340" alt="Cửa sổ trình duyệt mô phỏng trang index.html. Trên cùng là banner nền xanh với tiêu đề Các câu lạc bộ ngoại khoá và khẩu hiệu Học tập – Rèn luyện – Sẻ chia. Bên dưới là vùng slogan nền xám nhạt, tiêu đề Chọn câu lạc bộ em yêu thích và ba khối đặt cạnh nhau trên một hàng: Thể thao, Nghệ thuật, Vì sao nên tham gia?, mỗi khối có tiêu đề màu xanh, đoạn mô tả, hai khối đầu có liên kết Xem chi tiết. Cuối trang là chân trang nền xanh đậm với ba liên kết màu cam: Trang chủ, CLB Thể thao, CLB Nghệ thuật. Chú thích bên phải ghi tên các vùng: .banner, .slogan với .row chứa ba .block_3, footer."><figcaption>Hình 18.2. Bố cục trang chủ (mô phỏng kết quả hiển thị)</figcaption></figure>
+
+<h3>Bước 4. Tạo các trang con</h3>
+<p>Nhân bản (sao chép) tệp index.html thành <b>the_thao.html</b>. Giữ nguyên phần <code>&lt;head&gt;</code>, <code>&lt;footer&gt;</code>; sửa tiêu đề trong banner và thay vùng <code>section.slogan</code> bằng nội dung riêng của CLB:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;title&gt;CLB Thể thao&lt;/title&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header class="banner"&gt;
+    &lt;h1&gt;Câu lạc bộ Thể thao&lt;/h1&gt;
+    &lt;p&gt;Khoẻ để học tốt&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;main class="noi-dung"&gt;
+    &lt;p&gt;CLB Thể thao gồm ba nhóm: bóng đá, bóng chuyền và cầu lông, do thầy cô giáo dạy Giáo dục thể chất phụ trách.&lt;/p&gt;
+    &lt;img src="anh/the_thao.jpg" alt="Học sinh tập bóng chuyền"&gt;
+    &lt;h2&gt;Lịch sinh hoạt&lt;/h2&gt;
+    &lt;table&gt;
+      &lt;tr&gt;&lt;th&gt;Nhóm&lt;/th&gt;&lt;th&gt;Thời gian&lt;/th&gt;&lt;th&gt;Địa điểm&lt;/th&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;Bóng đá&lt;/td&gt;&lt;td&gt;Chiều thứ Ba&lt;/td&gt;&lt;td&gt;Sân trường&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;Bóng chuyền&lt;/td&gt;&lt;td&gt;Chiều thứ Năm&lt;/td&gt;&lt;td&gt;Sân bóng chuyền&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;Cầu lông&lt;/td&gt;&lt;td&gt;Chiều thứ Sáu&lt;/td&gt;&lt;td&gt;Nhà đa năng&lt;/td&gt;&lt;/tr&gt;
+    &lt;/table&gt;
+    &lt;h2&gt;Thành tích nổi bật&lt;/h2&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Giải Nhì bóng chuyền nữ hội khoẻ Phù Đổng cấp trường.&lt;/li&gt;
+      &lt;li&gt;Tổ chức giải bóng đá giao hữu giữa các khối lớp.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;
+    &lt;a href="index.html"&gt;Trang chủ&lt;/a&gt;
+    &lt;a href="the_thao.html"&gt;CLB Thể thao&lt;/a&gt;
+    &lt;a href="nghe_thuat.html"&gt;CLB Nghệ thuật&lt;/a&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p>Làm tương tự để tạo <b>nghe_thuat.html</b> (tiêu đề “Câu lạc bộ Nghệ thuật”, ảnh anh/nghe_thuat.jpg, lịch sinh hoạt và thành tích của CLB Nghệ thuật). Nội dung lịch, thành tích ở trên là ví dụ; nhóm em thay bằng thông tin thật của trường.</p>
+
+<h3>Bước 5. Kiểm tra</h3>
+<ol>
+  <li>Mở index.html bằng trình duyệt; nháy các liên kết “Xem chi tiết” và các liên kết ở chân trang để chắc chắn mọi trang mở được, không có liên kết hỏng.</li>
+  <li>Kiểm tra các trang có cùng phần đầu, chân trang và cùng kiểu chữ, màu sắc.</li>
+  <li>Thu hẹp cửa sổ trình duyệt dưới 600 px: ba khối ở trang chủ chuyển thành xếp dọc.</li>
+  <li>Thử sửa một màu trong style.css rồi tải lại: mọi trang đều đổi theo.</li>
+</ol>
+
+<div class="ghi-nho"><ul>
+  <li>Website nhiều trang nên dùng chung một tệp CSS, liên kết bằng <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> trong <code>&lt;head&gt;</code> của mọi trang.</li>
+  <li>Bố cục thống nhất: phần đầu, phần nội dung, chân trang; tạo trang mới bằng cách nhân bản rồi sửa phần nội dung.</li>
+  <li><code>display: flex</code> xếp các khối con thành hàng; <code>flex: 0 0 33.33%</code> chia hàng thành ba cột; tổng tỉ lệ các cột không vượt quá 100%.</li>
+  <li>Đường dẫn tương đối như <code>anh/banner.jpg</code>, <code>the_thao.html</code> giúp website chạy đúng khi chép cả thư mục sang máy khác.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Đặt tên tệp có dấu, có khoảng trắng hoặc sai chữ hoa/thường (The_Thao.html thay vì the_thao.html): liên kết bị hỏng khi đưa lên máy chủ web.</li>
+  <li>Quên dòng <code>&lt;link&gt;</code> ở một trang: trang đó hiện chữ đen trên nền trắng, không có định dạng.</li>
+  <li>Viết <code>url(anh\banner.jpg)</code> với dấu gạch ngược: trên web phải dùng dấu gạch xuôi <code>/</code>.</li>
+  <li>Đặt padding cho .block_3 mà không có <code>box-sizing: border-box</code>: tổng độ rộng vượt 100%, khối thứ ba bị đẩy xuống hàng dưới.</li>
+  <li>Đặt khối <code>@media</code> ở đầu tệp CSS: mẫu .block_3 viết sau đè lên, giao diện trên điện thoại không đổi.</li>
+</ul></div>
+
+<h2>3. Luyện tập</h2>
+<ol>
+  <li>Tạo trang <b>dang_ki.html</b> chứa biểu mẫu đăng kí tham gia CLB (họ tên, lớp, chọn CLB, buổi có thể tham gia, nút gửi) và bổ sung liên kết tới trang này ở chân trang của tất cả các trang.</li>
+  <li>Thiết lập định dạng cho các vùng khi di chuyển chuột qua: khối .block_3 đổi màu nền, tiêu đề trong khối đổi màu chữ.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Nhân bản index.html thành dang_ki.html, đổi tiêu đề banner, thay vùng nội dung bằng:</p>
+<pre><code>&lt;main class="noi-dung"&gt;
+  &lt;h2&gt;Phiếu đăng kí tham gia câu lạc bộ&lt;/h2&gt;
+  &lt;form&gt;
+    &lt;p&gt;&lt;label for="hoten"&gt;Họ và tên:&lt;/label&gt;&lt;br&gt;
+       &lt;input type="text" id="hoten" name="hoten" required&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;label for="lop"&gt;Lớp:&lt;/label&gt;&lt;br&gt;
+       &lt;input type="text" id="lop" name="lop"&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;label for="clb"&gt;Câu lạc bộ:&lt;/label&gt;&lt;br&gt;
+       &lt;select id="clb" name="clb"&gt;
+         &lt;option value="the_thao"&gt;Thể thao&lt;/option&gt;
+         &lt;option value="nghe_thuat"&gt;Nghệ thuật&lt;/option&gt;
+       &lt;/select&gt;&lt;/p&gt;
+    &lt;p&gt;Buổi có thể tham gia:&lt;br&gt;
+       &lt;input type="checkbox" id="b1" name="buoi" value="chieu"&gt; &lt;label for="b1"&gt;Buổi chiều&lt;/label&gt;
+       &lt;input type="checkbox" id="b2" name="buoi" value="cuoi_tuan"&gt; &lt;label for="b2"&gt;Cuối tuần&lt;/label&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;input type="submit" value="Gửi đăng kí"&gt;&lt;/p&gt;
+  &lt;/form&gt;
+&lt;/main&gt;</code></pre>
+<p>Thêm vào style.css (trước khối @media):</p>
+<pre><code>form { max-width: 420px; }
+input[type="text"], select { width: 100%; padding: 6px; }
+input[type="submit"] { padding: 8px 20px; background-color: #1d6fa5; color: white; border: none; }</code></pre>
+<p>Trong chân trang của <b>cả bốn</b> trang, thêm dòng <code>&lt;a href="dang_ki.html"&gt;Đăng kí&lt;/a&gt;</code>.</p>
+<p>2. Thêm vào style.css (trước khối @media):</p>
+<pre><code>.block_3:hover { background-color: #dcf1ef; border-radius: 8px; }
+.block_3:hover h3 { color: #b42318; }
+footer a:hover { color: white; }</code></pre>
+<p>Mẫu <code>.block_3:hover h3</code> có trọng số 10 + 10 + 1 = 21, lớn hơn 11 của <code>.block_3 h3</code>, nên khi trỏ chuột vào khối, tiêu đề đổi sang màu đỏ. Tương tự <code>footer a:hover</code> (12) thắng <code>footer a</code> (2).</p></details>
+
+<h2>4. Vận dụng</h2>
+<p>Hãy đưa ra một thiết kế khác cho website đã tạo ở phần Thực hành.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p><b>Cách 1 – chỉ sửa CSS:</b> sao chép style.css thành <b>style2.css</b>, đổi màu chủ đạo, phông chữ, bo góc và đổ bóng cho các khối; rồi trong mọi trang sửa dòng link thành <code>href="style2.css"</code>. Ví dụ các mẫu thay đổi:</p>
+<pre><code>body { font-family: Georgia, "Times New Roman", serif; }
+.banner { background-color: #0b7a75; }
+.block_3 {
+  flex: 0 0 31%;
+  margin: 1%;
+  padding: 12px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+footer { background-color: #0b7a75; }</code></pre>
+<p>Ba khối mỗi khối 31% cộng lề trái, phải 1% mỗi bên: 3 × (31% + 2%) = 99%, không vượt 100%.</p>
+<p><b>Cách 2 – đổi bố cục:</b> thêm thanh điều hướng ngay dưới banner ở mọi trang, hoặc chia trang con thành hai cột (nội dung 70%, cột bên 30% chứa ảnh và lịch). Cách này phải sửa HTML ở tất cả các trang, nên cần thống nhất trong nhóm trước khi làm.</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Vì sao website nhiều trang nên dùng chung một tệp CSS?</li>
+  <li>Viết dòng lệnh liên kết trang HTML với tệp style.css. Dòng đó đặt ở phần nào của trang?</li>
+  <li>Bố cục các trang trong bài gồm những vùng nào?</li>
+  <li>Mẫu <code>.row { display: flex; flex-wrap: wrap; }</code> có tác dụng gì?</li>
+  <li>Muốn một hàng có bốn khối bằng nhau thì khai báo flex cho mỗi khối như thế nào?</li>
+  <li>Cách nhanh nhất để tạo trang nghe_thuat.html có cùng bố cục với the_thao.html là gì?</li>
+  <li>Muốn tiêu đề trong khối đổi màu khi đưa chuột vào khối, viết bộ chọn như thế nào? Trọng số bao nhiêu?</li>
+  <li>Muốn đổi toàn bộ giao diện website mà không sửa nội dung, em làm thế nào?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Để các trang có định dạng thống nhất; muốn đổi giao diện chỉ cần sửa một tệp; mã HTML gọn hơn.</li>
+  <li><code>&lt;link rel="stylesheet" href="style.css"&gt;</code>, đặt trong phần <code>&lt;head&gt;</code> của mỗi trang.</li>
+  <li>Phần đầu (banner: ảnh nền, tên website, khẩu hiệu), phần nội dung (ở trang chủ là vùng slogan gồm một hàng ba khối) và chân trang chứa các liên kết.</li>
+  <li>Xếp các khối con của .row thành hàng ngang; hết chỗ thì tự xuống hàng.</li>
+  <li><code>flex: 0 0 25%;</code> (bốn khối × 25% = 100%), kèm <code>box-sizing: border-box</code> nếu khối có padding.</li>
+  <li>Nhân bản the_thao.html thành nghe_thuat.html, giữ phần head, banner, footer; chỉ sửa tiêu đề và phần nội dung.</li>
+  <li><code>.block_3:hover h3 { color: ...; }</code>, trọng số 21.</li>
+  <li>Chỉ sửa tệp CSS dùng chung (hoặc viết tệp CSS mới rồi đổi đường dẫn trong thẻ link của các trang).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai17.html">← Bài 17. Các mức ưu tiên của bộ chọn</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 18 ›</a>
+  <a href="tin12-bai19.html">Bài 19. Dịch vụ sửa chữa và bảo trì máy tính →</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,244 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong HTML, thẻ nào dùng để tạo danh sách có thứ tự?
+*A. `<ol>`
+B. `<ul>`
+C. `<dl>`
+D. `<li>`
+Lời giải: `<ol>` (ordered list) tạo danh sách có thứ tự. `<ul>` tạo danh sách không có thứ tự, `<dl>` tạo danh sách mô tả, `<li>` là một mục của danh sách.
+
+Câu 2. Mỗi mục của danh sách có thứ tự hoặc không có thứ tự được đặt trong cặp thẻ nào?
+A. `<dt>...</dt>`
+B. `<td>...</td>`
+*C. `<li>...</li>`
+D. `<dd>...</dd>`
+Lời giải: Mỗi mục (list item) của `<ol>` hoặc `<ul>` đặt trong `<li>...</li>`. `<dt>`, `<dd>` dùng trong danh sách mô tả; `<td>` là ô dữ liệu của bảng.
+
+Câu 3. Thẻ `<ul>` dùng để tạo
+A. danh sách có thứ tự, các mục được đánh số 1, 2, 3.
+B. danh sách mô tả gồm tên mục và lời mô tả.
+C. một hàng của bảng.
+*D. danh sách không có thứ tự, các mục có dấu đầu dòng.
+Lời giải: `<ul>` (unordered list) là danh sách không có thứ tự; mặc định các mục có dấu chấm tròn đặc ở đầu dòng.
+
+Câu 4. Với thẻ mở `<ol type="i">`, các mục của danh sách được đánh thứ tự theo dạng nào?
+A. 1, 2, 3,...
+B. a, b, c,...
+*C. i, ii, iii,...
+D. I, II, III,...
+Lời giải: type="i" là số La Mã chữ thường (i, ii, iii); type="I" là số La Mã chữ hoa; type="a" là chữ cái thường; type="1" là số (mặc định).
+
+Câu 5. Thuộc tính `start` của thẻ `<ol>` dùng để
+A. chỉ ra kiểu dấu đầu dòng của danh sách.
+B. chỉ ra kiểu đánh thứ tự (số, chữ cái, số La Mã).
+C. chỉ ra số mục tối đa của danh sách.
+*D. chỉ ra giá trị bắt đầu đánh thứ tự của danh sách.
+Lời giải: start chỉ giá trị bắt đầu, ví dụ start="5" thì mục đầu mang số 5. Kiểu đánh thứ tự do thuộc tính type quy định.
+
+Câu 6. Đoạn mã `<ul style="list-style-type: square;">` tạo danh sách mà mỗi mục có dấu đầu dòng là
+*A. ô vuông.
+B. vòng tròn rỗng.
+C. chấm tròn đặc.
+D. số thứ tự.
+Lời giải: square là ô vuông; disc là chấm tròn đặc (mặc định); circle là vòng tròn rỗng; none là không có dấu.
+
+Câu 7. Thẻ nào dùng để bọc toàn bộ một danh sách mô tả?
+*A. `<dl>`
+B. `<dt>`
+C. `<dd>`
+D. `<ol>`
+Lời giải: Danh sách mô tả (description list) được bọc trong `<dl>...</dl>`, bên trong là các cặp `<dt>` (tên mục) và `<dd>` (mô tả).
+
+Câu 8. Trong danh sách mô tả, phần mô tả của một mục được đặt trong thẻ nào?
+A. `<dt>`
+B. `<li>`
+*C. `<dd>`
+D. `<caption>`
+Lời giải: `<dd>` chứa phần mô tả, trình duyệt hiển thị thụt vào so với `<dt>` (tên mục).
+
+Câu 9. Khi tạo danh sách lồng nhau, danh sách con cần được đặt ở đâu?
+A. Ngay sau thẻ đóng `</ol>` hoặc `</ul>` của danh sách cha.
+*B. Bên trong cặp thẻ `<li>...</li>` của mục cha, trước thẻ đóng `</li>`.
+C. Trước thẻ mở `<ol>` hoặc `<ul>` của danh sách cha.
+D. Trong thẻ `<head>` của trang web.
+Lời giải: Danh sách con là một phần nội dung của mục cha nên phải nằm bên trong `<li>...</li>` của mục đó.
+
+Câu 10. Trong bảng HTML, thẻ nào dùng để tạo một hàng?
+A. `<td>`
+*B. `<tr>`
+C. `<th>`
+D. `<table>`
+Lời giải: `<tr>` (table row) tạo một hàng; trong mỗi hàng có các ô `<th>` hoặc `<td>`; `<table>` bọc toàn bộ bảng.
+
+Câu 11. Thẻ `<th>` dùng để tạo
+A. một hàng tiêu đề gồm nhiều ô.
+B. ô dữ liệu thông thường của bảng.
+C. tiêu đề của cả bảng, hiển thị phía trên bảng.
+*D. ô tiêu đề của bảng, mặc định chữ đậm và căn giữa.
+Lời giải: `<th>` (table header) là một ô tiêu đề. Tiêu đề của cả bảng dùng `<caption>`; ô dữ liệu dùng `<td>`.
+
+Câu 12. Muốn bảng có dòng tiêu đề (chú thích) “Bảng điểm” hiển thị phía trên bảng, cần dùng thẻ nào?
+A. `<title>`
+B. `<th>`
+*C. `<caption>`
+D. `<h1>`
+Lời giải: `<caption>` đặt ngay sau thẻ mở `<table>` tạo tiêu đề cho bảng. `<title>` là tiêu đề trang hiển thị trên thanh tab của trình duyệt.
+
+Câu 13. Thuộc tính `colspan="3"` đặt trong một ô của bảng có tác dụng
+A. gộp ô đó với 2 ô phía dưới thành một ô cao 3 hàng.
+B. tạo ra 3 cột mới ở cuối bảng.
+*C. gộp ô đó thành một ô rộng 3 cột theo chiều ngang.
+D. đặt khoảng cách giữa các ô là 3 pixel.
+Lời giải: colspan gộp ô theo chiều ngang qua nhiều cột; rowspan mới là gộp theo chiều dọc qua nhiều hàng.
+
+Câu 14. Thuộc tính nào của thẻ `<table>` dùng để tạo đường viền cho bảng?
+*A. `border`
+B. `caption`
+C. `cellspacing`
+D. `start`
+Lời giải: border="1" tạo viền dày 1 pixel. cellspacing là khoảng cách giữa các ô; caption là thẻ chứ không phải thuộc tính; start là thuộc tính của `<ol>`.
+
+Câu 15. Thuộc tính `cellpadding` của thẻ `<table>` quy định
+A. khoảng cách giữa hai ô liền nhau.
+*B. khoảng cách từ viền ô tới nội dung bên trong ô.
+C. chiều rộng của toàn bộ bảng.
+D. độ dày đường viền của bảng.
+Lời giải: cellpadding là khoảng đệm bên trong ô, giúp chữ không sát viền. Khoảng cách giữa các ô là cellspacing.
+
+Câu 16. Lớp em cần đăng lên trang web danh sách món ăn ở hội chợ, mỗi món có đơn giá, số lượng và thành tiền. Cách trình bày nào phù hợp nhất?
+A. Danh sách mô tả, mỗi món là một thuật ngữ.
+B. Danh sách không có thứ tự, mỗi thông tin là một mục.
+*C. Bảng, mỗi món là một hàng, mỗi loại thông tin là một cột.
+D. Một đoạn văn liệt kê tất cả các món.
+Lời giải: Mỗi món có nhiều thông tin cùng loại cần so sánh nên bảng là phù hợp nhất: các thông tin cùng loại thẳng cột, dễ đọc, dễ cộng.
+
+Câu 17. Đoạn mã sau hiển thị các mục được đánh thứ tự như thế nào?
+```html
+<ol type="a" start="3">
+  <li>Toán</li>
+  <li>Ngữ văn</li>
+  <li>Tin học</li>
+</ol>
+```
+A. 3. 4. 5.
+B. a. b. c.
+C. C. D. E.
+*D. c. d. e.
+Lời giải: type="a" là chữ cái thường, start="3" là bắt đầu từ chữ thứ 3 (c), nên ba mục là c, d, e.
+
+Câu 18. Với đoạn mã `<ol start="5"><li>Lan</li><li>Huệ</li><li>Cúc</li></ol>`, mục “Cúc” được đánh số mấy?
+A. 3
+B. 5
+C. 6
+*D. 7
+Lời giải: Mục đầu tiên mang số 5, các mục sau tăng dần: Lan 5, Huệ 6, Cúc 7.
+
+Câu 19. Một bảng được tạo bởi thẻ `<table>` chứa 3 cặp thẻ `<tr>`, mỗi `<tr>` chứa 4 cặp thẻ `<td>` (không có ô gộp). Bảng đó có
+A. 7 hàng và 1 cột.
+B. 4 hàng và 3 cột.
+C. 3 hàng và 3 cột.
+*D. 3 hàng và 4 cột.
+Lời giải: Mỗi `<tr>` là một hàng nên có 3 hàng; mỗi hàng có 4 ô nên bảng có 4 cột.
+
+Câu 20. Hàng đầu tiên của bảng điểm là `<tr><th rowspan="2">Họ và tên</th><th colspan="3">Điểm thi</th></tr>`. Ở hàng thứ hai (các môn Toán, Vật lí, Hoá học) cần viết bao nhiêu ô?
+A. 2
+*B. 3
+C. 4
+D. 5
+Lời giải: Bảng có 4 cột (1 cột Họ và tên + 3 cột Điểm thi). Ở hàng thứ hai, cột đầu đã bị ô Họ và tên (rowspan="2") chiếm nên chỉ viết 3 ô.
+
+Câu 21. Đoạn mã nào tạo đúng danh sách lồng nhau, trong đó mục “Thể thao” có hai mục con “Bóng đá” và “Bơi”?
+A. `<ul><li>Thể thao</li></ul><ol><li>Bóng đá</li><li>Bơi</li></ol>`
+*B. `<ul><li>Thể thao<ol><li>Bóng đá</li><li>Bơi</li></ol></li></ul>`
+C. `<ul><li>Thể thao</li><li>Bóng đá</li><li>Bơi</li></ul>`
+D. `<ol><li>Bóng đá</li><li>Bơi</li><ul><li>Thể thao</li></ul></ol>`
+Lời giải: Danh sách con `<ol>` phải nằm bên trong `<li>Thể thao ... </li>`. Các đoạn còn lại hoặc đặt danh sách con bên ngoài mục cha, hoặc đưa mọi mục về cùng một mức.
+
+Câu 22. Muốn danh sách không có thứ tự hiển thị các mục mà không có dấu đầu dòng, viết thẻ mở như thế nào?
+*A. `<ul style="list-style-type: none;">`
+B. `<ol type="none">`
+C. `<ul style="list-style-type: disc;">`
+D. `<ul start="0">`
+Lời giải: Giá trị none của list-style-type bỏ dấu đầu dòng. disc là chấm tròn đặc; type="none" không phải giá trị hợp lệ của `<ol>`; start không dùng cho `<ul>`.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Hà viết đoạn mã sau để liệt kê các môn học bậc THPT:
+```html
+<ol type="A">
+  <li>Môn học bắt buộc
+    <ol type="1" start="1">
+      <li>Toán</li>
+      <li>Ngữ văn</li>
+      <li>Ngoại ngữ</li>
+    </ol>
+  </li>
+  <li>Môn học lựa chọn
+    <ol type="1" start="4">
+      <li>Vật lí</li>
+      <li>Hoá học</li>
+    </ol>
+  </li>
+</ol>
+```
+a) Đây là danh sách lồng nhau có hai mức. (Đ)
+b) Hai mục mức 1 được đánh dấu A và B. (Đ)
+c) Mục “Hoá học” được đánh số 2. (S)
+d) Nếu bỏ thuộc tính type="1" ở hai danh sách con thì các môn sẽ được đánh dấu bằng chữ cái. (S)
+Lời giải: a) Mỗi mục mức 1 chứa một danh sách con nên có hai mức. b) type="A" đánh chữ hoa A, B. c) Danh sách con thứ hai bắt đầu từ 4 nên Vật lí là 4, Hoá học là 5. d) Kiểu mặc định của `<ol>` là "1" (số), danh sách con không thừa hưởng type="A" của danh sách cha, nên vẫn đánh số.
+
+Câu 2. Cho đoạn mã tạo bảng món ăn ở hội chợ:
+```html
+<table border="1">
+  <tr>
+    <th>Món ăn</th><th>Đơn giá</th><th>Số lượng</th><th>Thành tiền</th>
+  </tr>
+  <tr>
+    <td>Thịt xiên</td><td>10k</td><td>3</td><td>30k</td>
+  </tr>
+  <tr>
+    <td>Cá viên</td><td>5k</td><td>6</td><td>30k</td>
+  </tr>
+</table>
+```
+a) Bảng có 3 hàng và 4 cột. (Đ)
+b) Các ô ở hàng đầu tiên là ô tiêu đề. (Đ)
+c) Thuộc tính border="1" làm bảng có tiêu đề “Món ăn” phía trên. (S)
+d) Muốn thêm món “Bánh flan” thì thêm một cặp thẻ `<td>` ngay sau thẻ `</table>`. (S)
+Lời giải: a) 3 thẻ `<tr>`, mỗi hàng 4 ô. b) Hàng đầu dùng `<th>`. c) border tạo đường viền; tiêu đề bảng phải dùng `<caption>`. d) Muốn thêm một món phải thêm một hàng `<tr>` có 4 ô `<td>`, đặt trước thẻ `</table>`.
+
+Câu 3. Xét đoạn mã tạo phần đầu bảng điểm:
+```html
+<table border="1" cellspacing="0">
+  <caption>Bảng điểm</caption>
+  <tr>
+    <th rowspan="2">Họ và tên</th>
+    <th colspan="3">Điểm thi</th>
+  </tr>
+  <tr>
+    <td>Toán</td><td>Vật lí</td><td>Hoá học</td>
+  </tr>
+</table>
+```
+a) Ô “Họ và tên” chiếm hai hàng theo chiều dọc. (Đ)
+b) Ô “Điểm thi” chiếm ba cột theo chiều ngang. (Đ)
+c) Bảng có tất cả 5 cột. (S)
+d) Dòng chữ “Bảng điểm” hiển thị trong ô đầu tiên của bảng. (S)
+Lời giải: a) rowspan="2" gộp hai hàng. b) colspan="3" gộp ba cột. c) Bảng có 1 + 3 = 4 cột. d) `<caption>` là tiêu đề của cả bảng, hiển thị phía trên bảng, không nằm trong ô nào.
+
+Câu 4. Một bạn viết đoạn mã sau cho trang giới thiệu đồ uống:
+```html
+<ul style="list-style-type: circle;">
+  <li>Trà sữa</li>
+  <li>Nước cam</li>
+</ul>
+<dl>
+  <dt>Trà sữa</dt>
+  <dd>Đồ uống làm từ trà và sữa</dd>
+</dl>
+```
+a) Hai mục của danh sách `<ul>` có dấu đầu dòng là vòng tròn rỗng. (Đ)
+b) Trong danh sách mô tả, “Đồ uống làm từ trà và sữa” là phần mô tả của mục “Trà sữa”. (Đ)
+c) Danh sách `<ul>` hiển thị các mục được đánh số 1, 2. (S)
+d) Thẻ `<dd>` có thể đứng một mình bên ngoài thẻ `<dl>` mà vẫn đúng cấu trúc danh sách mô tả. (S)
+Lời giải: a) circle là vòng tròn rỗng. b) `<dd>` mô tả cho `<dt>` đứng trước nó. c) `<ul>` không đánh số. d) `<dt>` và `<dd>` phải nằm trong `<dl>`.

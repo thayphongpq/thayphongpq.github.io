@@ -1,0 +1,178 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phương tiện nào sau đây không phải là hình thức giao tiếp trong không gian mạng?
+A. Diễn đàn trực tuyến.
+*B. Bảng tin dán ở hành lang của trường.
+C. Ứng dụng nhắn tin.
+D. Thư điện tử.
+Lời giải: Bảng tin giấy dán ở hành lang không dùng công nghệ số và nền tảng trực tuyến. Các phương án còn lại đều là giao tiếp trong không gian mạng.
+
+Câu 2. Dịch vụ nào sau đây là dịch vụ thư điện tử?
+*A. Gmail.
+B. Google Maps.
+C. YouTube Kids.
+D. Zoom.
+Lời giải: Gmail (cũng như Outlook) là dịch vụ thư điện tử: gửi, nhận thư kèm tệp.
+
+Câu 3. Zalo là
+A. trình duyệt web của Việt Nam.
+B. phần mềm bảng tính để tính toán số liệu.
+*C. ứng dụng nhắn tin, gọi thoại và gọi video, tạo nhóm chat được phát triển tại Việt Nam.
+D. hệ điều hành cho máy tính để bàn.
+Lời giải: Zalo cho phép nhắn tin, gửi ảnh, video, tệp, gọi thoại, gọi video, tạo nhóm; là ứng dụng do doanh nghiệp Việt Nam phát triển.
+
+Câu 4. Hoạt động nào sau đây thể hiện ưu điểm “mở rộng kết nối xã hội” của giao tiếp trong không gian mạng?
+A. Đọc sách giáo khoa in.
+B. Xem tivi một mình ở nhà.
+*C. Tham gia một cộng đồng trực tuyến về lập trình để học hỏi những người cùng sở thích ở nhiều nơi.
+D. Tắt điện thoại khi đi ngủ.
+Lời giải: Không gian mạng giúp kết nối với nhiều người ở khắp nơi có cùng mối quan tâm.
+
+Câu 5. Bạn Hùng nhắn tin “Bài thuyết trình của cậu hay ghê :)” nhưng bạn Mai lại nghĩ Hùng đang mỉa mai. Tình huống này minh hoạ cho nhược điểm nào?
+A. Tiết kiệm thời gian và chi phí.
+B. Dễ bị ảnh hưởng bởi sự cố kĩ thuật.
+C. Công cụ giao tiếp đa dạng.
+*D. Thiếu tín hiệu phi ngôn ngữ nên dễ hiểu lầm.
+Lời giải: Không thấy nét mặt, không nghe giọng điệu nên người đọc có thể hiểu sai ý của người viết.
+
+Câu 6. Một người chỉ trò chuyện với bạn bè qua mạng, dần ngại gặp gỡ, nói chuyện trực tiếp. Đây là biểu hiện của nhược điểm nào?
+*A. Thiếu kết nối quan hệ cá nhân chặt chẽ.
+B. Thuận tiện, mọi lúc mọi nơi.
+C. Công cụ giao tiếp đa dạng.
+D. Mở rộng kết nối xã hội.
+Lời giải: Quan hệ chỉ qua mạng thường kém gắn bó; lạm dụng có thể làm giảm kĩ năng giao tiếp trực tiếp.
+
+Câu 7. Phát biểu nào sau đây về giao tiếp trong không gian mạng là đúng?
+A. Giao tiếp qua mạng luôn dễ hiểu hơn giao tiếp trực tiếp.
+B. Giao tiếp qua mạng không cần tuân theo pháp luật.
+C. Mọi thông tin gửi qua mạng đều được bảo mật tuyệt đối.
+*D. Hai bên không cần có mặt cùng lúc; người nhận có thể đọc và trả lời thư điện tử sau đó.
+Lời giải: Nhiều hình thức như email, tin nhắn không đòi hỏi hai bên trực tuyến cùng lúc. Thông tin vẫn có nguy cơ bị lộ, và hành vi trên mạng vẫn phải tuân theo pháp luật.
+
+Câu 8. Ứng xử nhân văn khi giao tiếp trong không gian mạng gồm các biểu hiện nào?
+A. Tranh luận, chỉ trích, phán xét, chê bai.
+B. Im lặng, né tránh, không trả lời ai.
+C. Nhanh, nhiều, nổi bật, gây chú ý.
+*D. Tôn trọng, lịch sự, thấu hiểu, hỗ trợ.
+Lời giải: Bốn biểu hiện: tôn trọng (quyền riêng tư, ý kiến người khác), lịch sự (ngôn từ đúng mực), thấu hiểu (cảm thông), hỗ trợ (giúp đỡ người khó khăn).
+
+Câu 9. “Sử dụng ngôn từ đúng mực” khi giao tiếp trên mạng có nghĩa là
+*A. không dùng từ ngữ thô tục, lăng mạ, phỉ báng, phân biệt giới tính, tôn giáo, vùng miền.
+B. không được dùng biểu tượng cảm xúc.
+C. chỉ được viết bằng tiếng Anh.
+D. phải viết thật dài.
+Lời giải: Ngôn từ đúng mực là lịch sự, tôn trọng người khác, không xúc phạm, không phân biệt đối xử.
+
+Câu 10. Hành vi nào sau đây thể hiện sự tôn trọng quan điểm của người khác trên mạng?
+*A. Lắng nghe, đọc kĩ ý kiến khác mình và phản hồi bằng lí lẽ lịch sự.
+B. Gắn thẻ nhiều người để cùng chê ý kiến đó.
+C. Đổi ảnh đại diện của người đó để chế giễu.
+D. Xoá bình luận của người khác trong nhóm vì không thích.
+Lời giải: Tôn trọng là chấp nhận có ý kiến khác, phản hồi lịch sự, có lí lẽ.
+
+Câu 11. Khi đọc tin trên mạng xã hội, ứng xử phù hợp là
+A. chỉ đọc tiêu đề rồi chia sẻ ngay.
+*B. chọn lọc thông tin lành mạnh, bổ ích, từ nguồn đáng tin cậy.
+C. đọc và tin mọi thông tin được nhiều người thích.
+D. theo dõi các trang đăng nội dung bạo lực cho biết.
+Lời giải: Cần chọn lọc thông tin lành mạnh, bổ ích và kiểm tra nguồn tin.
+
+Câu 12. Đăng bài nào sau đây góp phần lan toả giá trị nhân văn?
+A. Bài chia sẻ địa chỉ nhà của một người nổi tiếng.
+B. Bài đăng ảnh bạn bị ngã để mọi người cười.
+*C. Bài ca ngợi một bạn học sinh nhặt được ví và trả lại người đánh rơi (đã được bạn đồng ý nêu tên).
+D. Bài tung tin đồn chưa kiểm chứng về một thầy giáo.
+Lời giải: Ca ngợi người tốt, việc tốt là lan toả giá trị nhân văn; cần tôn trọng ý muốn của người được nêu tên.
+
+Câu 13. Hành vi nào sau đây có thể bị coi là bắt nạt trên mạng?
+A. Rủ bạn tham gia câu lạc bộ đọc sách trực tuyến.
+B. Góp ý lịch sự về một lỗi chính tả trong bài viết.
+C. Gửi lời cảm ơn thầy cô qua email.
+*D. Liên tục nhắn tin đe doạ, chế giễu một bạn và kêu gọi người khác cùng làm.
+Lời giải: Đe doạ, chế giễu lặp đi lặp lại, kêu gọi người khác hùa theo là bắt nạt trên mạng, gây tổn thương và có thể vi phạm pháp luật.
+
+Câu 14. Vì sao không nên chia sẻ thông tin cá nhân của người khác (số điện thoại, địa chỉ, ảnh) khi chưa được phép?
+A. Vì mạng xã hội không cho đăng số.
+*B. Vì xâm phạm quyền riêng tư và có thể khiến người đó gặp nguy hiểm, bị làm phiền hoặc bị lừa đảo.
+C. Vì thông tin đó không có giá trị gì.
+D. Vì người khác sẽ không đọc.
+Lời giải: Thông tin cá nhân thuộc quyền riêng tư; bị phát tán có thể bị lợi dụng để làm phiền, lừa đảo, đe doạ.
+
+Câu 15. Bộ Quy tắc ứng xử trên mạng xã hội của Việt Nam (năm 2021) nêu các nguyên tắc chung nào?
+A. Chỉ dùng mạng xã hội trong giờ hành chính.
+B. Ẩn danh; tự do tuyệt đối; không cần kiểm chứng; không chịu trách nhiệm.
+C. Nhanh chóng; nổi tiếng; nhiều lượt thích; nhiều người theo dõi.
+*D. Tôn trọng, tuân thủ pháp luật; lành mạnh; an toàn, bảo mật thông tin; trách nhiệm.
+Lời giải: Bộ Quy tắc ứng xử trên mạng xã hội ban hành kèm Quyết định 874/QĐ-BTTTT năm 2021 nêu bốn nguyên tắc chung: tôn trọng, tuân thủ pháp luật; lành mạnh; an toàn, bảo mật thông tin; trách nhiệm.
+
+Câu 16. Trong nhóm Zalo của lớp, một bạn liên tục gửi nhiều hình dán, tin nhắn không liên quan tới học tập. Em nên làm gì?
+A. Đăng ảnh của bạn kèm lời chế giễu lên nhóm.
+B. Rời nhóm và không nhận thông báo học tập nữa.
+*C. Nhắn riêng nhắc nhở bạn một cách nhẹ nhàng, hoặc đề nghị lớp thống nhất quy định của nhóm.
+D. Gửi lại thật nhiều hình dán để trả đũa.
+Lời giải: Góp ý riêng, nhẹ nhàng hoặc thống nhất quy định chung là cách ứng xử lịch sự, tôn trọng.
+
+Câu 17. Em nhận được tin nhắn từ một tài khoản giống tài khoản của bạn thân, nhờ chuyển gấp tiền vào một số tài khoản lạ. Em nên làm gì?
+A. Gửi cho tài khoản đó mã OTP của mình.
+*B. Gọi điện hoặc hỏi trực tiếp bạn để xác minh trước, không chuyển tiền khi chưa rõ.
+C. Chia sẻ tin nhắn đó lên mạng kèm thông tin cá nhân của bạn.
+D. Chuyển tiền ngay vì là bạn thân.
+Lời giải: Kẻ gian có thể giả danh người quen. Cần xác minh qua kênh khác và không bao giờ cung cấp mã OTP, mật khẩu.
+
+Câu 18. Một bạn đăng bài tâm sự đang buồn vì kết quả thi chưa tốt. Bình luận nào thể hiện tính nhân văn?
+*A. “Cố lên nhé, lần sau cậu sẽ làm tốt hơn. Nếu cần ôn bài cùng thì nhắn tớ.”
+B. “Học thế thì trượt là phải.”
+C. “Đăng lên đây làm gì cho mọi người cười.”
+D. “Haha, tớ được điểm cao hơn cậu.”
+Lời giải: Lời động viên, đề nghị giúp đỡ là cảm thông và hỗ trợ; các bình luận khác chê bai, chế giễu.
+
+Câu 19. Khi phát hiện mình đã lỡ chia sẻ một tin giả lên trang cá nhân, em nên làm gì?
+A. Chia sẻ thêm sang các nhóm khác.
+B. Khoá bình luận để không ai nhắc.
+*C. Gỡ bài đã chia sẻ và thông báo đính chính để người khác biết đó là tin sai.
+D. Để nguyên vì đã có nhiều người xem.
+Lời giải: Gỡ bài, đính chính là cách chịu trách nhiệm, ngăn tin giả lan rộng.
+
+Câu 20. Bạn Tâm muốn hỏi thầy chủ nhiệm về lịch thi qua thư điện tử. Cách viết nào phù hợp?
+A. Gửi cùng nội dung 10 lần liên tiếp để thầy trả lời nhanh.
+*B. Ghi tiêu đề rõ ràng, mở đầu bằng lời chào thầy, nêu câu hỏi ngắn gọn, cảm ơn và ghi họ tên, lớp.
+C. Không ghi tiêu đề, chỉ viết “lịch thi???”.
+D. Viết toàn chữ in hoa để thầy chú ý.
+Lời giải: Thư gửi thầy cô cần lịch sự, rõ ràng: tiêu đề, lời chào, nội dung, lời cảm ơn, họ tên và lớp.
+
+Câu 21. Câu nào sau đây đúng về hành vi trên không gian mạng?
+*A. Hành vi xúc phạm, vu khống người khác trên mạng có thể bị xử lí theo pháp luật như ngoài đời thực.
+B. Chỉ người lớn mới phải chịu trách nhiệm về hành vi trên mạng.
+C. Không gian mạng là thế giới ảo nên không có quy tắc nào.
+D. Dùng tài khoản ẩn danh thì không ai chịu trách nhiệm về lời nói trên mạng.
+Lời giải: Không gian mạng là nơi thực hiện các hành vi xã hội; mọi người, kể cả học sinh, phải tuân thủ pháp luật và chịu trách nhiệm.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Về các dịch vụ hỗ trợ giao tiếp trong không gian mạng:
+a) Zoom, Google Meet cho phép họp, học trực tuyến bằng video và chia sẻ màn hình. (Đ)
+b) Thư điện tử cho phép gửi thư kèm tệp tin và người nhận có thể đọc sau. (Đ)
+c) Facebook chỉ cho phép gửi tin nhắn văn bản, không gọi video được. (S)
+d) Muốn giao tiếp qua Zalo, hai người bắt buộc phải ở cùng một thành phố. (S)
+Lời giải: a), b) Đúng khả năng của các dịch vụ. c) Facebook (Messenger) có nhắn tin, đăng bài, bình luận, gọi video. d) Giao tiếp trong không gian mạng không phụ thuộc địa điểm.
+
+Câu 2. Xét các trường hợp: (1) Đăng ảnh bạn đang trong tư thế xấu để trêu; (2) Dùng lời lẽ khiếm nhã khi phê phán một bài viết; (3) Khuyên bạn đừng đăng video cảnh học sinh đánh nhau; (4) Chụp nhật kí của bạn rồi gửi cho người khác.
+a) Trường hợp (1) không thể hiện ứng xử nhân văn. (Đ)
+b) Trường hợp (4) xâm phạm quyền riêng tư của bạn. (Đ)
+c) Trường hợp (3) là hành vi thiếu nhân văn vì ngăn cản quyền đăng bài của bạn. (S)
+d) Trường hợp (2) chấp nhận được vì người viết bài có quan điểm sai. (S)
+Lời giải: a) Làm bạn xấu hổ. b) Nhật kí là thông tin riêng tư. c) Ngăn lan truyền nội dung bạo lực là hành vi nhân văn. d) Dù không đồng tình vẫn phải dùng lời lẽ lịch sự, góp ý vào vấn đề.
+
+Câu 3. Bạn Phong thường dùng điện thoại nhắn tin với bạn bè đến khuya và hầu như chỉ trò chuyện qua mạng.
+a) Giao tiếp qua mạng giúp Phong liên lạc với bạn bè ở xa thuận tiện. (Đ)
+b) Nếu chỉ giao tiếp qua mạng, quan hệ của Phong với mọi người có thể kém gắn bó. (Đ)
+c) Nhắn tin đến khuya không ảnh hưởng gì tới sức khoẻ và học tập. (S)
+d) Giao tiếp qua mạng có thể thay thế hoàn toàn giao tiếp trực tiếp. (S)
+Lời giải: a) Ưu điểm thuận tiện, mở rộng kết nối. b) Nhược điểm thiếu kết nối quan hệ cá nhân chặt chẽ. c) Thức khuya ảnh hưởng tới giấc ngủ, sức khoẻ, việc học. d) Nên kết hợp, cân bằng giao tiếp qua mạng và trực tiếp.
+
+Câu 4. Một tài khoản lạ liên tục để lại bình luận đe doạ dưới các bài đăng của bạn Thảo.
+a) Thảo nên lưu lại bằng chứng (ảnh chụp màn hình các bình luận). (Đ)
+b) Thảo có thể dùng chức năng chặn và báo cáo tài khoản đó với mạng xã hội. (Đ)
+c) Thảo nên đáp trả bằng những lời đe doạ nặng hơn để đối phương sợ. (S)
+d) Thảo nên giấu chuyện này, không nói với thầy cô hay cha mẹ. (S)
+Lời giải: a), b) Giữ bằng chứng, chặn, báo cáo là cách xử lí đúng. c) Đáp trả làm sự việc căng thẳng hơn, có thể khiến Thảo cũng vi phạm. d) Cần chia sẻ với người lớn tin cậy để được hỗ trợ kịp thời.

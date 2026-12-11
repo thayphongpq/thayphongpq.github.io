@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 3. Một số thiết bị mạng thông dụng – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 2. Mạng máy tính và Internet</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 3</small>Một số thiết bị mạng thông dụng</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống. Đây là bài mở đầu Chủ đề 2. Mạng máy tính và Internet.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết được chức năng của một số thiết bị mạng thông dụng: Hub, Switch, Access Point, Router, Modem.</li>
+  <li>Kết nối được máy tính, thiết bị thông minh (điện thoại, máy tính bảng) vào mạng Wi-Fi.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Ở nhà em hoặc phòng máy của trường, các máy tính, điện thoại được nối với nhau và nối ra Internet nhờ những thiết bị nào? Em đã từng thấy chiếc hộp nhỏ có đèn nhấp nháy và vài chiếc ăng-ten mà nhân viên nhà mạng lắp đặt chưa? Nó có tác dụng gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Ở gia đình thường có một thiết bị do nhà cung cấp dịch vụ Internet lắp đặt (hay gọi chung là "modem Wi-Fi"). Thiết bị này thường tích hợp nhiều chức năng trong một: <b>modem</b> (chuyển đổi tín hiệu trên đường dây cáp quang/cáp đồng của nhà mạng), <b>router</b> (nối mạng gia đình với Internet), <b>access point</b> (phát sóng Wi-Fi) và vài cổng cắm dây mạng như một <b>switch</b> nhỏ. Phòng máy của trường thường có thêm switch nhiều cổng để nối các máy tính bằng cáp mạng.</p></details></div>
+
+<h2>1. Một số thiết bị mạng thông dụng</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Tìm hiểu thiết bị mạng.</b> Quan sát các thiết bị mạng ở phòng máy của trường hoặc ở gia đình. Thiết bị đó có bao nhiêu cổng cắm dây, có ăng-ten không? Theo em nó được dùng để làm gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Thiết bị nhiều cổng cắm dây giống nhau (8, 16, 24 cổng), không có ăng-ten thường là <b>switch</b> dùng nối các máy tính trong phòng. Thiết bị có ăng-ten là thiết bị phát Wi-Fi (<b>access point</b>, hoặc <b>router Wi-Fi</b> nếu có thêm cổng WAN nối ra Internet). Thiết bị có cổng nối với dây của nhà mạng (cáp quang, dây điện thoại) có chức năng <b>modem</b>.</p></details></div>
+
+<figure class="hinh"><img src="hinh/tin12-h03-1.svg" width="520" height="380" alt="Sơ đồ: Internet (nhà cung cấp) nối hai chiều với Modem (đổi tín hiệu), Modem nối với Router (dẫn đường, nối mạng). Router nối xuống Switch (chuyển tới đúng máy) và Access Point (phát sóng Wi-Fi). Switch nối bằng cáp tới ba máy tính PC 1, PC 2, PC 3. Access Point nối bằng sóng Wi-Fi (nét đứt) tới laptop và điện thoại. Chú thích: nét liền là cáp mạng, nét đứt là sóng Wi-Fi."><figcaption>Minh hoạ: các thiết bị mạng trong một mạng LAN nối Internet</figcaption></figure>
+
+<h3>a) Hub (bộ chia)</h3>
+<p><b>Hub</b> là thiết bị có nhiều cổng để nối các máy tính trong mạng LAN bằng cáp mạng. Khi nhận dữ liệu từ một cổng, Hub <b>chuyển tiếp dữ liệu đó tới tất cả các cổng còn lại</b>, tức là tới mọi thiết bị đang nối với nó; thiết bị nào đúng là nơi nhận thì giữ lại, các thiết bị khác bỏ qua. Vì mọi máy cùng nhận dữ liệu nên khi nhiều máy truyền cùng lúc rất dễ <b>xung đột tín hiệu</b>, mạng chậm. Hub ngày nay ít được dùng.</p>
+
+<h3>b) Switch (bộ chuyển mạch)</h3>
+<p><b>Switch</b> cũng có nhiều cổng để nối các thiết bị trong mạng LAN, nhưng thông minh hơn Hub: Switch ghi nhớ <b>địa chỉ MAC</b> (địa chỉ vật lí gắn với card mạng) của thiết bị nối ở từng cổng, nên khi nhận dữ liệu nó <b>chỉ chuyển tới đúng cổng của thiết bị đích</b>. Nhờ vậy giảm xung đột tín hiệu, các cặp máy khác nhau có thể truyền cùng lúc, mạng nhanh và an toàn hơn. Switch là thiết bị trung tâm phổ biến của mạng LAN có dây.</p>
+<figure class="hinh"><img src="hinh/tin12-h03-2.svg" width="520" height="300" alt="Hai khung so sánh. Khung trái Hub: gửi tới mọi cổng; máy A gửi cho máy B, mũi tên đỏ đi từ A vào Hub rồi tới cả B, C và D. Khung phải Switch: chỉ gửi tới máy đích; mũi tên đỏ đi từ A vào Switch rồi chỉ tới B, đường tới C và D để xám. Chú thích: mũi tên đỏ là đường đi của dữ liệu A gửi cho B; Switch dựa vào địa chỉ MAC của B."><figcaption>Minh hoạ: Hub và Switch chuyển dữ liệu khác nhau</figcaption></figure>
+
+<h3>c) Access Point – AP (điểm truy cập không dây)</h3>
+<p><b>Access Point</b> (còn gọi là <b>WAP</b> – Wireless Access Point, hay "bộ phát Wi-Fi") là thiết bị <b>thu phát sóng vô tuyến Wi-Fi</b>, cho phép máy tính xách tay, điện thoại, máy tính bảng kết nối vào mạng mà không cần dây. Access Point thường được nối với Switch hoặc Router bằng cáp mạng; có thể dùng nhiều AP để <b>mở rộng phạm vi</b> của mạng LAN không dây. Chỉ với một AP cũng có thể tạo được một mạng LAN đơn giản giữa các thiết bị không dây mà không cần cáp.</p>
+
+<h3>d) Router (bộ định tuyến)</h3>
+<p><b>Router</b> dùng để <b>kết nối các mạng với nhau</b> và <b>dẫn đường (định tuyến)</b> cho các gói dữ liệu đi từ mạng này sang mạng khác, chẳng hạn nối mạng LAN của gia đình, trường học với Internet. Muốn hai mạng LAN ở xa nhau kết nối được với nhau qua Internet thì phải dùng router và dịch vụ của nhà cung cấp, chỉ Hub hay Switch là không đủ.</p>
+<ul>
+  <li>Router của nhà cung cấp dịch vụ Internet thường có <b>nhiều cổng WAN</b> để nối tới nhiều mạng khác nhau.</li>
+  <li>Router dùng ở gia đình thường chỉ có <b>một cổng WAN</b> (nối ra Internet), vài cổng LAN (như một switch nhỏ) và thường <b>tích hợp Wi-Fi</b> (có chức năng Access Point) – gọi là router Wi-Fi.</li>
+</ul>
+
+<h3>e) Modem</h3>
+<p><b>Modem</b> (viết tắt của MOdulator – DEModulator, bộ điều chế – giải điều chế) <b>chuyển đổi tín hiệu số</b> của máy tính thành tín hiệu truyền được trên đường truyền của nhà cung cấp (và ngược lại). Modem thường được dùng để <b>kết nối mạng LAN với Internet</b>. Có nhiều loại modem ứng với các công nghệ đường truyền khác nhau: modem quay số qua đường điện thoại (đã lỗi thời), modem ADSL, modem quang (dùng cáp quang, nay phổ biến nhất), modem di động 3G/4G/5G (USB, bộ phát Wi-Fi di động).</p>
+
+<div class="bang"><table>
+  <tr><th>Thiết bị</th><th>Chức năng chính</th><th>Đặc điểm nhận biết</th></tr>
+  <tr><td>Hub</td><td>Nối các máy trong LAN; chuyển dữ liệu tới tất cả các cổng</td><td>Nhiều cổng LAN; dễ xung đột, ít dùng</td></tr>
+  <tr><td>Switch</td><td>Nối các máy trong LAN; chỉ chuyển dữ liệu tới cổng của máy đích (dựa vào địa chỉ MAC)</td><td>Nhiều cổng LAN (8, 16, 24, 48...)</td></tr>
+  <tr><td>Access Point</td><td>Thu phát sóng Wi-Fi cho thiết bị không dây; mở rộng LAN không dây</td><td>Có ăng-ten (trong hoặc ngoài)</td></tr>
+  <tr><td>Router</td><td>Nối các mạng với nhau; định tuyến gói dữ liệu, nối LAN với Internet</td><td>Có cổng WAN; router gia đình thường tích hợp Wi-Fi</td></tr>
+  <tr><td>Modem</td><td>Chuyển đổi tín hiệu số của máy tính với tín hiệu trên đường truyền của nhà mạng</td><td>Có cổng nối đường dây của nhà mạng (cáp quang, dây điện thoại)</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng tóm tắt trên do trang web tổng hợp. Thiết bị nhà mạng lắp đặt cho gia đình thường gộp modem, router, switch và access point trong một hộp.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Hub và Switch dùng để nối các thiết bị trong mạng LAN có dây: Hub gửi dữ liệu tới mọi cổng; Switch chỉ gửi tới cổng của thiết bị đích dựa vào địa chỉ MAC.</li>
+  <li>Access Point phát sóng Wi-Fi để thiết bị không dây kết nối vào mạng.</li>
+  <li>Router kết nối các mạng với nhau và dẫn đường cho dữ liệu; Modem chuyển đổi tín hiệu để nối mạng LAN với Internet.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Hub và Switch giống và khác nhau ở điểm nào?</li>
+  <li>Muốn nối mạng LAN của trường với Internet cần những thiết bị nào?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Giống: đều có nhiều cổng, dùng để nối các thiết bị trong mạng LAN có dây. Khác: Hub chuyển dữ liệu nhận được tới <b>tất cả</b> các cổng nên dễ xung đột tín hiệu; Switch dựa vào địa chỉ MAC, chỉ chuyển dữ liệu tới <b>đúng cổng</b> của thiết bị đích nên giảm xung đột, nhanh hơn.</p>
+<p>2. Cần <b>modem</b> (chuyển đổi tín hiệu với đường truyền của nhà cung cấp) và <b>router</b> (nối mạng LAN với mạng Internet, định tuyến dữ liệu), cùng với dịch vụ của nhà cung cấp Internet. Bên trong trường dùng switch để nối các máy tính và access point để phát Wi-Fi.</p></details>
+
+<h2>2. Thực hành kết nối thiết bị vào mạng Wi-Fi</h2>
+<p><b>Nhiệm vụ.</b> Kết nối máy tính (Windows), điện thoại hoặc máy tính bảng (Android, iOS) vào một mạng Wi-Fi có mật khẩu do giáo viên cung cấp; kiểm tra kết nối.</p>
+
+<h3>a) Máy tính chạy Windows 10/11</h3>
+<p><b>Bước 1:</b> Nháy chuột vào biểu tượng mạng (hình sóng Wi-Fi) ở góc phải thanh Taskbar. Nếu Wi-Fi đang tắt, nháy nút Wi-Fi để bật.</p>
+<p><b>Bước 2:</b> Danh sách các trạm Wi-Fi ở gần hiện ra. Chọn tên mạng (SSID) cần kết nối. Biểu tượng <b>khoá</b> bên cạnh tên cho biết trạm đó yêu cầu mật khẩu.</p>
+<p><b>Bước 3:</b> Nháy <b>Connect</b> (Kết nối), nhập mật khẩu Wi-Fi rồi nháy <b>Next</b>. Có thể đánh dấu Connect automatically để lần sau máy tự kết nối.</p>
+<p><b>Bước 4:</b> Khi dưới tên mạng hiện <b>Connected</b> (Đã kết nối) là thành công. Mở trình duyệt, truy cập một trang web để kiểm tra.</p>
+<figure class="hinh"><img src="hinh/tin12-h03-3.svg" width="520" height="330" alt="Bảng Wi-Fi của Windows giản lược: tiêu đề Wi-Fi, trạng thái Bật. Danh sách mạng: THPT-AnThoi có khoá, đang được chọn, có ô Mật khẩu và nút Connect; Nha-Minh có khoá; Cafe-Free mở. Dưới cùng là thanh Taskbar với biểu tượng Wi-Fi được khoanh đỏ và đồng hồ 10:15. Chú thích đỏ: Bước 1 nháy biểu tượng Wi-Fi; Bước 2 chọn tên mạng; Bước 3 nhập mật khẩu, nháy Connect."><figcaption>Minh hoạ: các bước kết nối Wi-Fi trên Windows (sơ đồ giản lược)</figcaption></figure>
+
+<h3>b) Điện thoại, máy tính bảng Android</h3>
+<p><b>Bước 1:</b> Vuốt màn hình từ trên xuống để mở bảng thông báo, chọn biểu tượng cài đặt (bánh răng), hoặc mở ứng dụng <b>Cài đặt</b> (Settings).</p>
+<p><b>Bước 2:</b> Chọn <b>Kết nối</b> / <b>Wi-Fi</b> (tên mục có thể khác nhau tuỳ hãng), bật Wi-Fi.</p>
+<p><b>Bước 3:</b> Chọn tên mạng trong danh sách, nhập mật khẩu, chọn <b>Kết nối</b>.</p>
+
+<h3>c) iPhone, iPad (iOS)</h3>
+<p><b>Bước 1:</b> Mở <b>Cài đặt</b> (Settings) → <b>Wi-Fi</b>, bật Wi-Fi. Danh sách các trạm Wi-Fi ở gần hiện ra cùng biểu tượng khoá (nếu cần mật khẩu) và cường độ sóng.</p>
+<p><b>Bước 2:</b> Chạm vào tên mạng, nhập mật khẩu, chạm <b>Kết nối</b> (Join).</p>
+<p><b>Bước 3:</b> Chạm vào biểu tượng <b>i</b> cạnh tên mạng đã kết nối để xem thông tin kết nối như địa chỉ IP, router.</p>
+
+<div class="chu-y"><ul>
+  <li>Nhập sai mật khẩu (nhầm chữ hoa, chữ thường; thừa dấu cách): máy báo sai mật khẩu hoặc không kết nối được. Mật khẩu Wi-Fi phân biệt chữ hoa, chữ thường.</li>
+  <li>Đã kết nối Wi-Fi nhưng không vào được Internet: có thể đường truyền của nhà mạng bị lỗi hoặc router chưa nối ra Internet – kết nối Wi-Fi chỉ là kết nối vào mạng LAN.</li>
+  <li>Kết nối vào Wi-Fi công cộng không có mật khẩu rồi đăng nhập tài khoản ngân hàng, mạng xã hội: dễ bị đánh cắp thông tin.</li>
+</ul></div>
+
+<h2>3. Luyện tập</h2>
+<ol>
+  <li>Vẽ sơ đồ mạng của gia đình em (hoặc phòng máy của trường) và ghi rõ tên, chức năng từng thiết bị.</li>
+  <li>Một phòng máy có 30 máy tính cần nối với nhau bằng cáp và dùng chung đường Internet của trường. Em hãy đề xuất các thiết bị cần dùng.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Ví dụ mạng gia đình: dây cáp quang của nhà mạng → thiết bị của nhà mạng (modem quang + router + Wi-Fi) → điện thoại, laptop kết nối Wi-Fi; máy tính để bàn, tivi nối bằng cáp mạng vào cổng LAN. Có thể có thêm bộ kích sóng (một dạng access point) ở tầng trên.</p>
+<p>2. Dùng một (hoặc hai) <b>switch</b> 24/48 cổng nối 30 máy tính bằng cáp mạng; nối switch với <b>router</b> của trường (router nối với modem/đường truyền Internet). Nếu cần cho máy xách tay, điện thoại dùng Wi-Fi thì thêm <b>access point</b>.</p></details>
+
+<h2>4. Vận dụng</h2>
+<p>Quan sát thiết bị Wi-Fi nhà mạng lắp ở gia đình em (hoặc tìm hiểu trên Internet): thiết bị có những cổng nào, đèn báo nào? Thiết bị đó gộp những chức năng nào trong các thiết bị đã học?</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p class="trang-sgk">Phần gợi ý này có một số thông tin thêm (mở rộng), không có trong SGK.</p>
+<p>Thường có: cổng nối cáp quang (PON) hoặc dây điện thoại – chức năng <b>modem</b>; 1–4 cổng LAN để cắm dây mạng – chức năng <b>switch</b>; ăng-ten phát Wi-Fi – chức năng <b>access point</b>; bên trong có chức năng <b>router</b> nối mạng gia đình với Internet. Đèn báo thường gặp: POWER (nguồn), PON/LOS (tín hiệu quang; đèn LOS đỏ là mất tín hiệu), INTERNET, LAN, WLAN/Wi-Fi.</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Thiết bị nào chuyển dữ liệu nhận được tới tất cả các cổng?</li>
+  <li>Switch dựa vào thông tin gì để chuyển dữ liệu tới đúng thiết bị đích?</li>
+  <li>Thiết bị nào thu phát sóng Wi-Fi? Nó còn được gọi là gì?</li>
+  <li>Router có chức năng gì? Router gia đình thường có bao nhiêu cổng WAN?</li>
+  <li>Modem làm nhiệm vụ gì? Kể hai loại modem.</li>
+  <li>Biểu tượng khoá bên cạnh tên một trạm Wi-Fi có ý nghĩa gì?</li>
+  <li>Trên Windows, mở danh sách Wi-Fi bằng cách nào?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Hub.</li>
+  <li>Địa chỉ MAC của thiết bị đích.</li>
+  <li>Access Point; còn gọi là WAP (điểm truy cập không dây), bộ phát Wi-Fi.</li>
+  <li>Kết nối các mạng với nhau, định tuyến (dẫn đường) cho gói dữ liệu, nối LAN với Internet. Router gia đình thường có một cổng WAN.</li>
+  <li>Chuyển đổi tín hiệu số của máy tính với tín hiệu trên đường truyền của nhà cung cấp, để nối LAN với Internet. Ví dụ: modem ADSL, modem quang, modem 3G/4G.</li>
+  <li>Trạm đó yêu cầu mật khẩu khi kết nối.</li>
+  <li>Nháy biểu tượng mạng (sóng Wi-Fi) ở góc phải thanh Taskbar.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai02.html">← Bài 2. Trí tuệ nhân tạo trong khoa học và đời sống</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 3 ›</a>
+  <a href="tin12-bai04.html">Bài 4. Giao thức mạng →</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Bài thực hành tổng hợp gồm bốn nhiệm vụ. Nhiệm vụ đầu tiên là
+A. tạo biểu mẫu góp ý.
+B. thuyết minh sản phẩm.
+C. xuất bản trang web.
+*D. lựa chọn chủ đề cho trang web.
+Lời giải: Thứ tự: Nhiệm vụ 1 chọn chủ đề; Nhiệm vụ 2 phân tích, thiết kế; Nhiệm vụ 3 xây dựng bằng Google Sites; Nhiệm vụ 4 thuyết minh sản phẩm.
+
+Câu 2. Trong Nhiệm vụ 2, học sinh cần làm gì?
+A. Chỉ sưu tầm hình ảnh.
+B. Trình bày sản phẩm trước lớp.
+C. Xuất bản trang web lên Internet.
+*D. Vận dụng kiến thức đã học để phân tích, thiết kế trang web (ý tưởng, dàn ý, bố cục, mĩ thuật, tư liệu).
+Lời giải: Nhiệm vụ 2 là phân tích, thiết kế theo các bước chuẩn bị ở Bài 23.
+
+Câu 3. Phần mềm được dùng trong Nhiệm vụ 3 để xây dựng trang web là
+A. Google Forms
+B. Microsoft Word
+C. Google Maps
+*D. Google Sites
+Lời giải: Trang web được xây dựng bằng Google Sites; Google Forms dùng để tạo biểu mẫu nhúng vào trang.
+
+Câu 4. Bài thuyết minh trong Nhiệm vụ 4 là
+A. bản sao toàn bộ nội dung các trang.
+B. danh sách mật khẩu tài khoản của nhóm.
+*C. bài giới thiệu ngắn về mục đích và ý nghĩa của sản phẩm.
+D. mã nhúng của biểu mẫu.
+Lời giải: Thuyết minh giới thiệu trang web nói về gì, dành cho ai, điểm nổi bật, mục đích, ý nghĩa.
+
+Câu 5. Theo yêu cầu của bài, trang web theo chủ đề tự chọn phải có ít nhất
+A. 1 bài viết
+*B. 3–4 bài viết ngắn gọn
+C. 10 bài viết dài
+D. 20 trang con
+Lời giải: Yêu cầu: ít nhất 3–4 bài viết ngắn gọn, kèm tư liệu đa phương tiện.
+
+Câu 6. Yêu cầu nào sau đây đúng với nội dung trang web trong bài thực hành?
+*A. Mỗi trang có tư liệu đa phương tiện (ảnh, video, bản đồ,...).
+B. Chỉ cần một ảnh minh hoạ ở trang chủ.
+C. Chỉ cần văn bản thuần chữ.
+D. Không cần liên kết giữa các trang.
+Lời giải: Tư liệu đa phương tiện giúp trang sinh động, hấp dẫn; yêu cầu có ở mọi trang.
+
+Câu 7. Tính năng nào giúp người xem di chuyển dễ dàng giữa các trang của trang web?
+A. Chân trang có dòng bản quyền.
+*B. Thanh điều hướng với bảng chọn dẫn tới các trang con.
+C. Ảnh nền phần đầu trang.
+D. Biểu tượng favicon.
+Lời giải: Thanh điều hướng chứa bảng chọn liên kết tới các trang, là yêu cầu bắt buộc của sản phẩm.
+
+Câu 8. Muốn đặt bảng chọn của thanh điều hướng nằm ngang ở phần đầu trang, em chọn
+A. Giao diện → mẫu Đơn giản.
+*B. Cài đặt → Điều hướng → Chế độ Trên cùng.
+C. Chèn → Nút.
+D. Trang → Thêm trang con.
+Lời giải: Trong Cài đặt (bánh răng) → Điều hướng, Chế độ Trên cùng cho bảng chọn ngang, Bên cạnh cho bảng chọn dọc.
+
+Câu 9. Mẫu giao diện của Google Sites giúp
+A. tự động viết nội dung các bài viết.
+B. tạo biểu mẫu góp ý.
+*C. cung cấp sẵn bố cục, phông chữ, màu sắc phối hợp cho toàn bộ trang web.
+D. tăng số lượng trang con.
+Lời giải: Mẫu giao diện (bảng chọn Giao diện) áp dụng thống nhất cho cả trang web, tiết kiệm thời gian, công sức.
+
+Câu 10. Trong bảng chọn Trang, kéo một trang lên hoặc xuống có tác dụng
+A. xoá trang đó.
+*B. thay đổi thứ tự trang và thứ tự mục trên thanh điều hướng.
+C. đổi tên trang đó.
+D. xuất bản trang đó.
+Lời giải: Thứ tự trang trong khung Trang quyết định thứ tự mục trên thanh điều hướng.
+
+Câu 11. Muốn trang "Hội An" thành trang con của trang "Duyên hải miền Trung" mà không phải tạo lại, em làm thế nào?
+A. Xoá trang Hội An rồi tạo trang mới.
+*B. Trong bảng chọn Trang, kéo Hội An thả vào dưới Duyên hải miền Trung (lệch sang phải).
+C. Đổi tên Hội An thành "Duyên hải miền Trung – Hội An".
+D. Chèn một nút trên trang Duyên hải miền Trung.
+Lời giải: Kéo thả lệch sang phải dưới một trang làm trang được kéo xuống một cấp, thành trang con.
+
+Câu 12. Chức năng Xem trước trong Google Sites dùng để
+A. đưa trang web lên Internet.
+*B. xem trang web như người xem, trên các kích thước màn hình khác nhau.
+C. chọn mẫu giao diện.
+D. tạo bản sao trang web.
+Lời giải: Xem trước cho chọn chế độ điện thoại, máy tính bảng, màn hình lớn để kiểm tra trước khi xuất bản.
+
+Câu 13. Sau khi trang web đã được xuất bản, nhóm sửa thêm bài viết. Người xem chỉ thấy bài viết mới khi
+*A. nhóm nháy Xuất bản lại.
+B. nhóm tạo thêm trang con.
+C. nhóm đổi mẫu giao diện.
+D. người xem xoá lịch sử trình duyệt.
+Lời giải: Mọi chỉnh sửa chỉ được đưa tới người xem sau khi xuất bản lại.
+
+Câu 14. Khi xuất bản lần đầu, nhóm nhập phần cuối địa chỉ web. Địa chỉ trang web Google Sites thường có dạng
+A. www.ten-trang-web.vn
+B. forms.google.com/ten-trang-web
+*C. sites.google.com/view/ten-trang-web
+D. drive.google.com/ten-trang-web
+Lời giải: Trang Google Sites xuất bản có địa chỉ dạng sites.google.com/view/... (với tài khoản cá nhân).
+
+Câu 15. Trình tự hợp lí của quy trình xây dựng trang web là
+A. Xuất bản → Chuẩn bị → Xây dựng → Hoàn thiện.
+B. Xây dựng → Xuất bản → Chuẩn bị → Thiết kế.
+*C. Chuẩn bị (ý tưởng, thiết kế, tư liệu) → Xây dựng → Hoàn thiện, xem trước → Xuất bản, giới thiệu.
+D. Hoàn thiện → Xây dựng → Chuẩn bị → Xuất bản.
+Lời giải: Phải chuẩn bị, thiết kế trước; xây dựng; hoàn thiện và kiểm tra; cuối cùng xuất bản và giới thiệu.
+
+Câu 16. Nhóm của An bắt tay làm ngay trên Google Sites mà không lập bản thiết kế. Hậu quả dễ gặp nhất là
+*A. cấu trúc các trang lộn xộn, phải sửa và làm lại nhiều lần.
+B. trang web tự động đẹp hơn.
+C. Google Sites không cho tạo trang.
+D. không thể chèn ảnh.
+Lời giải: Thiếu dàn ý, bố cục thì các trang, liên kết thiếu thống nhất; Nhiệm vụ 2 giúp tránh việc làm lại.
+
+Câu 17. Nhóm muốn ba bạn cùng chỉnh sửa một trang web Google Sites. Nhóm nên
+A. mỗi bạn tạo một trang web riêng rồi gộp lại bằng tay.
+B. gửi mật khẩu tài khoản Google cho nhau.
+*C. chủ trang web dùng chức năng Chia sẻ với người khác, cấp quyền chỉnh sửa cho các bạn.
+D. xuất bản trang web ba lần.
+Lời giải: Chia sẻ quyền chỉnh sửa cho phép nhiều người cùng làm; không bao giờ chia sẻ mật khẩu tài khoản.
+
+Câu 18. Trang web "Quê hương em" có Trang chủ, 3 trang con của Trang chủ (Danh lam, Đặc sản, Lễ hội) và trang Góp ý bị ẩn khỏi thanh điều hướng. Thanh điều hướng có bao nhiêu mục?
+A. 5
+*B. 4
+C. 3
+D. 1
+Lời giải: Có 5 trang nhưng trang Góp ý bị ẩn, còn 4 mục: Trang chủ, Danh lam, Đặc sản, Lễ hội.
+
+Câu 19. Khi xem trước ở chế độ điện thoại, nhóm thấy bảng lịch lễ hội bị tràn khỏi màn hình. Nhóm nên làm gì?
+*A. Chỉnh lại kích thước, bố cục khối chứa bảng rồi xem trước lại.
+B. Chỉ xem trước ở chế độ máy tính cho đỡ thấy lỗi.
+C. Xoá thanh điều hướng.
+D. Xuất bản ngay vì người xem chủ yếu dùng máy tính.
+Lời giải: Người xem dùng nhiều loại thiết bị; phải sửa bố cục cho hiển thị tốt rồi kiểm tra lại.
+
+Câu 20. Nhóm đã chỉnh màu từng khối rất kĩ, sau đó mới đổi sang mẫu giao diện khác. Điều có thể xảy ra là
+*A. màu chữ, phông chữ của các khối thay đổi theo mẫu mới, phải chỉnh lại.
+B. trang web bị xoá.
+C. thanh điều hướng biến mất.
+D. biểu mẫu ngừng nhận câu trả lời.
+Lời giải: Mẫu giao diện áp dụng cho toàn trang web; nên chọn mẫu giao diện sớm để đỡ chỉnh lại.
+
+Câu 21. Việc nào sau đây vi phạm yêu cầu tôn trọng bản quyền và quyền riêng tư khi làm trang web?
+A. Dùng ảnh tự chụp phong cảnh quê hương.
+B. Ghi nguồn bài viết tham khảo.
+C. Viết lại thông tin bằng lời của nhóm.
+*D. Đăng ảnh và số điện thoại của bạn cùng lớp khi chưa được bạn đồng ý.
+Lời giải: Trang web xuất bản thì ai cũng xem được; không đăng thông tin, hình ảnh cá nhân của người khác khi chưa được đồng ý.
+
+Câu 22. Nhóm muốn kéo trang "Lễ hội" lên trước trang "Đặc sản" nhưng thả lệch sang phải, khiến "Lễ hội" thành trang con của "Danh lam". Cách sửa là
+A. xoá trang Lễ hội.
+B. đổi tên trang Danh lam.
+C. đổi chế độ điều hướng sang Bên cạnh.
+*D. kéo Lễ hội lệch sang trái ra khỏi Danh lam để lên cấp, rồi đặt lại vị trí.
+Lời giải: Kéo lệch trái làm trang lên một cấp; kéo lên xuống để đặt đúng thứ tự.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm của Hoa xây dựng trang web "Trường em": Trang chủ; các trang Lịch sử trường, Thành tích, Câu lạc bộ (mỗi trang có ảnh, video); trang Câu lạc bộ có hai trang con CLB Tin học, CLB Văn nghệ; trang Đăng kí có biểu mẫu Google Forms.
+a) Trang web có thanh điều hướng với bảng chọn dẫn tới các trang con. (Đ)
+b) Trang web đáp ứng yêu cầu có biểu mẫu. (Đ)
+c) CLB Tin học là trang cùng cấp với trang Câu lạc bộ. (S)
+d) Các trang không cần tư liệu đa phương tiện vì đã có biểu mẫu. (S)
+Lời giải: a) Thanh điều hướng tự tạo từ các trang, Câu lạc bộ có bảng chọn thả xuống. b) Trang Đăng kí có biểu mẫu. c) CLB Tin học là trang con của Câu lạc bộ. d) Yêu cầu đa phương tiện ở mọi trang là riêng, không thay bằng biểu mẫu.
+
+Câu 2. Để hoàn thiện, nhóm vào Cài đặt → Điều hướng chọn Chế độ Bên cạnh, rồi vào bảng chọn Giao diện chọn một mẫu.
+a) Chế độ Bên cạnh đặt bảng chọn dọc ở bên trái. (Đ)
+b) Muốn bảng chọn ngang ở đầu trang, nhóm chọn Chế độ Trên cùng. (Đ)
+c) Mẫu giao diện chỉ áp dụng cho trang chủ. (S)
+d) Đổi chế độ điều hướng sẽ xoá các trang con. (S)
+Lời giải: a), b) Hai chế độ Bên cạnh, Trên cùng. c) Mẫu giao diện áp dụng cho toàn bộ trang web. d) Chỉ đổi cách hiển thị, các trang giữ nguyên.
+
+Câu 3. Trước khi xuất bản, nhóm xem trước ở chế độ điện thoại và máy tính, nháy thử mọi liên kết "Đọc tiếp" và điền thử biểu mẫu.
+a) Xem trước giúp phát hiện liên kết sai, nội dung bị tràn. (Đ)
+b) Xem trước làm trang web được đưa lên Internet. (S)
+c) Sau khi xuất bản, nếu sửa nội dung thì cần xuất bản lại. (Đ)
+d) Điền thử biểu mẫu khi xem trước giúp kiểm tra câu hỏi, loại câu hỏi có hợp lí không. (Đ)
+Lời giải: a), d) Đúng mục đích của việc kiểm tra. b) Chỉ nút Xuất bản mới đưa trang web lên Internet. c) Sửa xong phải xuất bản lại.
+
+Câu 4. Nhóm viết bài thuyết minh: "Trang web Trường em giới thiệu lịch sử, thành tích, các câu lạc bộ của trường cho học sinh lớp 10 mới vào trường và phụ huynh; có biểu mẫu đăng kí câu lạc bộ; địa chỉ: (địa chỉ trang web của nhóm)."
+a) Bài thuyết minh nêu mục đích và đối tượng người xem của trang web. (Đ)
+b) Bài thuyết minh nên kèm địa chỉ trang web để mọi người truy cập. (Đ)
+c) Bài thuyết minh phải chép lại toàn bộ nội dung các trang. (S)
+d) Thuyết minh là Nhiệm vụ 1 của bài thực hành. (S)
+Lời giải: a) Có mục đích (giới thiệu trường) và đối tượng (học sinh lớp 10, phụ huynh). b) Địa chỉ giúp người nghe truy cập. c) Thuyết minh là bài giới thiệu ngắn. d) Thuyết minh là Nhiệm vụ 4.

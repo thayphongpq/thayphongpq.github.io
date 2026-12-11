@@ -1,0 +1,211 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. HTML là viết tắt của cụm từ nào?
+A. High Technology Modern Language.
+B. Home Tool Markup Language.
+*C. HyperText Markup Language.
+D. HyperText Machine Logic.
+Lời giải: HTML là HyperText Markup Language – ngôn ngữ đánh dấu siêu văn bản.
+
+Câu 2. Ngôn ngữ HTML được dùng để
+A. điều khiển máy in.
+*B. tạo trang web.
+C. tính toán trên bảng tính.
+D. quản trị cơ sở dữ liệu.
+Lời giải: HTML là ngôn ngữ dùng để tạo trang web; trình duyệt đọc tệp HTML để hiển thị trang.
+
+Câu 3. Tệp trang web viết bằng HTML thường có phần mở rộng nào?
+*A. .html hoặc .htm
+B. .docx hoặc .doc
+C. .xlsx hoặc .xls
+D. .exe hoặc .com
+Lời giải: Trang HTML được lưu thành tệp văn bản có đuôi .html hoặc .htm.
+
+Câu 4. Phần mềm nào dùng để hiển thị trang HTML cho người xem?
+A. Phần mềm trình chiếu, ví dụ PowerPoint.
+B. Phần mềm nén tệp, ví dụ WinRAR.
+*C. Trình duyệt web, ví dụ Chrome, Microsoft Edge.
+D. Phần mềm bảng tính, ví dụ Excel.
+Lời giải: Trình duyệt web đọc mã HTML và hiển thị nội dung theo đúng định dạng được thiết lập bởi các thẻ.
+
+Câu 5. Thẻ HTML được viết trong cặp dấu nào?
+A. `(` và `)`
+B. `[` và `]`
+C. `{` và `}`
+*D. `<` và `>`
+Lời giải: Thẻ HTML được viết trong cặp dấu < >, ví dụ <p>, <h1>.
+
+Câu 6. Thẻ kết thúc của thẻ đôi `<h1>` được viết là
+A. `<end h1>`
+B. `<h1/>`
+*C. `</h1>`
+D. `<\h1>`
+Lời giải: Thẻ kết thúc có thêm dấu / trước tên thẻ: </h1>.
+
+Câu 7. Thẻ nào sau đây là thẻ đơn (chỉ có thẻ bắt đầu)?
+A. `<body>`
+B. `<p>`
+*C. `<br>`
+D. `<title>`
+Lời giải: <br> (xuống dòng) là thẻ đơn, giống <hr>, <img>, <meta>. Các thẻ p, title, body là thẻ đôi.
+
+Câu 8. Phát biểu nào sau đây về tên thẻ HTML là đúng?
+A. Tên thẻ phải có dấu cách ở giữa.
+*B. Tên thẻ không phân biệt chữ hoa, chữ thường; `<P>` và `<p>` có tác dụng như nhau.
+C. Tên thẻ phải viết bằng chữ in hoa.
+D. Tên thẻ được tự đặt tuỳ ý người soạn.
+Lời giải: Tên thẻ không phân biệt chữ hoa, chữ thường; nên viết chữ thường cho thống nhất.
+
+Câu 9. Phần tử HTML gồm
+A. chỉ nội dung văn bản, không có thẻ.
+*B. thẻ và nội dung chịu tác động của thẻ.
+C. tên tệp và đuôi tệp.
+D. chỉ tên của thẻ.
+Lời giải: Phần tử = thẻ bắt đầu + nội dung + thẻ kết thúc (với thẻ đôi); với thẻ đơn, phần tử chỉ gồm thẻ.
+
+Câu 10. Thuộc tính của thẻ được đặt ở đâu?
+A. Ở cuối tệp HTML, sau thẻ `</html>`.
+B. Trong thẻ kết thúc, ví dụ `</meta charset="utf-8">`.
+*C. Trong thẻ bắt đầu, sau tên thẻ, ví dụ `<meta charset="utf-8">`.
+D. Ở một tệp riêng có đuôi .txt.
+Lời giải: Thuộc tính viết trong thẻ bắt đầu, sau tên thẻ, dạng tên_thuộc_tính="giá trị".
+
+Câu 11. Phần tử gốc của cây HTML là phần tử nào?
+*A. `<html>`
+B. `<head>`
+C. `<body>`
+D. `<title>`
+Lời giải: Mọi phần tử của trang nằm trong <html>, nên html là gốc của cây; head và body là hai con của html.
+
+Câu 12. Nội dung hiển thị trong vùng trang web của trình duyệt được đặt trong phần tử nào?
+*A. `<body>`
+B. `<meta>`
+C. `<title>`
+D. `<head>`
+Lời giải: Phần body chứa nội dung hiển thị. Phần head chứa thông tin về trang, không hiện trong vùng nội dung.
+
+Câu 13. Nội dung của phần tử `<title>` hiển thị ở đâu?
+A. Không hiển thị ở bất cứ đâu.
+*B. Trên thẻ trang (tab) của trình duyệt.
+C. Ở giữa vùng nội dung, chữ to nhất trang.
+D. Ở cuối trang, chữ nhỏ.
+Lời giải: title là tên trang, hiện trên thẻ trang của trình duyệt (và khi lưu trang vào mục yêu thích).
+
+Câu 14. Dòng `<meta charset="utf-8">` trong phần head có tác dụng gì?
+A. Chèn ảnh vào trang web.
+*B. Khai báo bảng mã UTF-8 để trình duyệt hiển thị đúng chữ tiếng Việt.
+C. Đặt tên cho trang web.
+D. Tạo đường kẻ ngang trên trang.
+Lời giải: charset="utf-8" khai báo bảng mã Unicode UTF-8, giúp hiển thị đúng kí tự của nhiều ngôn ngữ, trong đó có tiếng Việt.
+
+Câu 15. Dòng `<!DOCTYPE html>` ở đầu tệp có vai trò gì?
+*A. Khai báo cho trình duyệt biết tài liệu là trang HTML (HTML5).
+B. Đánh dấu chú thích, không có ý nghĩa gì.
+C. Tạo tiêu đề lớn nhất trên trang.
+D. Là phần tử chứa nội dung chính của trang.
+Lời giải: <!DOCTYPE html> là khai báo kiểu tài liệu, đặt ở dòng đầu; nó không phải là một phần tử HTML.
+
+Câu 16. Đoạn mã sau có bao nhiêu phần tử HTML?
+```html
+<body>
+  <h2>Tin học 12</h2>
+  <p>Bài 7. <i>HTML</i></p>
+  <hr>
+</body>
+```
+*A. 5
+B. 6
+C. 8
+D. 4
+Lời giải: Các phần tử: body, h2, p, i, hr – tổng 5. Mỗi phần tử thẻ đôi đếm một lần (không đếm riêng thẻ mở và thẻ đóng).
+
+Câu 17. Trong đoạn mã sau, phần tử nào là cha của phần tử `<b>`?
+```html
+<body>
+  <h1>Lớp 12A1</h1>
+  <p>Lớp có <b>40</b> học sinh.</p>
+</body>
+```
+A. body
+B. html
+C. h1
+*D. p
+Lời giải: <b> nằm trực tiếp trong <p> nên p là cha của b; body là cha của h1 và p.
+
+Câu 18. Cách viết lồng thẻ nào sau đây đúng?
+A. `<p><b><i>Chào</b></i></p>`
+*B. `<p><b><i>Chào</i></b></p>`
+C. `<b><p><i>Chào</b></p></i>`
+D. `<p><b><i>Chào</p></b></i>`
+Lời giải: Thẻ mở sau phải đóng trước: mở p, b, i thì đóng i, b, p.
+
+Câu 19. Khi lưu tệp HTML bằng Notepad, cần làm gì để được tệp trang web hiển thị đúng tiếng Việt?
+A. Đặt tên tệp có dấu cách và không có đuôi.
+B. Chỉ cần nháy Save, Notepad tự đổi thành trang web.
+C. Ở Save as type chọn Text Documents, đặt tên có đuôi .txt.
+*D. Ở Save as type chọn All Files, đặt tên có đuôi .html, chọn Encoding là UTF-8.
+Lời giải: Nếu để Text Documents, Notepad có thể lưu thành tên.html.txt. Chọn All Files, đuôi .html và bảng mã UTF-8.
+
+Câu 20. Phần mềm nào sau đây là phần mềm soạn thảo HTML chuyên nghiệp nguồn mở?
+A. Microsoft Edge.
+B. Cốc Cốc.
+C. Firefox.
+*D. Notepad++.
+Lời giải: Notepad++ (và Sublime Text) là phần mềm soạn thảo có tô màu mã, gợi ý thẻ. Edge, Cốc Cốc, Firefox là trình duyệt.
+
+Câu 21. Bạn Hà soạn trang web có chữ tiếng Việt, mở bằng trình duyệt thấy chữ bị lỗi thành các kí tự lạ. Nguyên nhân hợp lí nhất là
+A. thiếu thẻ `<hr>` ở cuối trang.
+B. tên tệp có đuôi .html.
+C. trang web chưa có hình ảnh.
+*D. thiếu `<meta charset="utf-8">` hoặc tệp không được lưu với bảng mã UTF-8.
+Lời giải: Chữ tiếng Việt cần bảng mã Unicode UTF-8: khai báo meta charset và lưu tệp ở UTF-8.
+
+Câu 22. Bạn Nam viết dòng `<h1>Giới thiệu<h1>` rồi các đoạn văn phía sau. Khi mở trên trình duyệt, điều gì có thể xảy ra?
+*A. Các nội dung phía sau cũng bị hiện thành chữ tiêu đề to vì phần tử h1 chưa được đóng.
+B. Chữ Giới thiệu hiện thành chữ nhỏ nhất trang.
+C. Trình duyệt tự xoá dòng đó.
+D. Trình duyệt không hiển thị gì cả.
+Lời giải: Thẻ thứ hai thiếu dấu / nên là một thẻ mở h1 mới, phần tử h1 chưa đóng; nội dung sau bị trình bày như tiêu đề. Phải viết </h1>.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho tệp HTML sau:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Câu lạc bộ Tin học</title>
+</head>
+<body>
+  <h1>Câu lạc bộ Tin học</h1>
+  <p>Sinh hoạt vào chiều thứ Sáu.</p>
+</body>
+</html>
+```
+a) Dòng chữ “Câu lạc bộ Tin học” trong phần tử title hiện trên thẻ trang của trình duyệt. (Đ)
+b) Phần tử body có hai phần tử con là h1 và p. (Đ)
+c) Phần tử meta là con của phần tử body. (S)
+d) Dòng `<!DOCTYPE html>` là phần tử gốc của cây HTML. (S)
+Lời giải: a) title là tên trang, hiện trên thẻ trang. b) h1 và p nằm trực tiếp trong body. c) meta nằm trong head nên là con của head. d) DOCTYPE chỉ là khai báo kiểu tài liệu; gốc của cây là html.
+
+Câu 2. Cây HTML của một trang web có: html là gốc; html có hai con head và body; head có con title; body có ba con h2, p, p; phần tử p thứ hai có một con là em.
+a) Trang này có 8 phần tử HTML. (Đ)
+b) Phần tử em là con của phần tử p thứ hai. (Đ)
+c) Phần tử h2 là cha của hai phần tử p. (S)
+d) Cây này có hai phần tử gốc là head và body. (S)
+Lời giải: a) html, head, title, body, h2, p, p, em: 8 phần tử. b) Đúng theo mô tả. c) h2 và hai p cùng là con của body, ngang hàng nhau. d) Cây HTML chỉ có một gốc là html.
+
+Câu 3. Bạn Lan dùng Notepad soạn tệp trang web, sau đó chọn File → Save As.
+a) Lan nên chọn Save as type là All Files và đặt tên có đuôi .html. (Đ)
+b) Lan nên chọn Encoding là UTF-8 để lưu đúng chữ tiếng Việt. (Đ)
+c) Notepad tự tô màu các thẻ HTML giống như Notepad++. (S)
+d) Sau khi sửa và lưu tệp, trang đang mở trên trình duyệt tự thay đổi mà không cần tải lại. (S)
+Lời giải: a), b) Đúng cách lưu tệp HTML. c) Notepad không tô màu mã; Notepad++, Sublime Text mới có. d) Phải nhấn F5 (tải lại trang) để thấy thay đổi.
+
+Câu 4. Xét phần tử HTML `<a title="Trang chủ">Về đầu trang</a>`.
+a) `<a title="Trang chủ">` là thẻ bắt đầu. (Đ)
+b) title là tên thuộc tính, "Trang chủ" là giá trị thuộc tính. (Đ)
+c) Thuộc tính title có thể viết trong thẻ kết thúc `</a title="Trang chủ">`. (S)
+d) Phần tử này chỉ gồm thẻ bắt đầu và thẻ kết thúc, không có nội dung. (S)
+Lời giải: a) Thẻ bắt đầu gồm tên thẻ a và thuộc tính. b) Thuộc tính viết dạng tên="giá trị". c) Thuộc tính chỉ đặt trong thẻ bắt đầu. d) Nội dung của phần tử là “Về đầu trang”.

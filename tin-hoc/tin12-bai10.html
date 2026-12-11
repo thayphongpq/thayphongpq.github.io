@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 10. Tạo liên kết – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 10</small>Tạo liên kết</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 57–61. Số hiệu hình trên trang này do trang web đánh, có thể khác SGK. Tên miền example.com trong các ví dụ là tên miền dành riêng cho ví dụ; khi làm bài, em thay bằng địa chỉ thật.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Hiểu được khái niệm siêu văn bản, đường dẫn (URL); phân biệt được đường dẫn tuyệt đối và đường dẫn tương đối.</li>
+  <li>Tạo được liên kết bằng thẻ <code>&lt;a&gt;</code> với thuộc tính <code>href</code>, <code>target</code>: liên kết tới trang khác, tới vị trí trong trang, tới địa chỉ thư điện tử, tới tệp tải về.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Em hãy nêu những điểm khác biệt khi đọc thông tin trên một trang web so với đọc trên sách, báo giấy. Theo em, điểm khác biệt nào là quan trọng nhất?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Trang web có thể chứa hình ảnh động, âm thanh, video; được cập nhật thường xuyên; tìm kiếm nhanh; người đọc bình luận, chia sẻ được. Điểm quan trọng nhất là <b>tính tương tác</b>: chỉ cần nháy chuột vào một <b>liên kết</b> là chuyển ngay tới phần nội dung liên quan ở trang khác, trang web khác, thậm chí ở máy chủ bên kia Trái Đất, điều mà sách giấy không làm được.</p></details></div>
+
+<h2>1. Siêu văn bản và đường dẫn</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Tìm hiểu siêu văn bản.</b> Tệp .docx do Microsoft Word tạo ra có thể là một siêu văn bản, còn tệp .txt tạo bằng Notepad thì không. Em hãy nêu đặc điểm của siêu văn bản.
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Tệp .txt chỉ chứa văn bản thuần (các kí tự), không có định dạng, hình ảnh hay liên kết. Tệp .docx chứa được chữ có định dạng, hình ảnh, bảng,... và các <b>liên kết</b> (hyperlink) – nháy vào liên kết thì mở trang web hoặc chuyển tới vị trí khác. Vậy siêu văn bản là văn bản chứa nhiều dạng dữ liệu và có <b>liên kết</b> tới các văn bản (siêu văn bản) khác.</p></details></div>
+
+<p><b>Siêu văn bản</b> (hypertext) là văn bản có thể chứa nhiều dạng dữ liệu khác nhau (văn bản, hình ảnh, âm thanh, video,...) và chứa các <b>siêu liên kết</b> (gọi tắt là liên kết) tới các siêu văn bản khác. Trang web là một siêu văn bản được viết bằng ngôn ngữ đánh dấu siêu văn bản HTML.</p>
+<p>Mỗi tài nguyên trên Internet (trang web, hình ảnh, tệp tin) có một địa chỉ gọi là <b>URL</b> (Uniform Resource Locator – định vị tài nguyên thống nhất), thường gọi là <b>đường dẫn</b>. Một URL đầy đủ gồm: <b>giao thức</b> (https, http,...), <b>tên miền</b> của máy chủ và <b>đường dẫn tới tệp</b> trên máy chủ.</p>
+<figure class="hinh"><img src="hinh/tin12-h10-1.svg" width="520" height="250" alt="Đường dẫn https://www.example.com/tin-hoc/bai10.html được chia thành ba phần có ngoặc chú thích: https là giao thức, www.example.com là tên miền của máy chủ, /tin-hoc/bai10.html là đường dẫn tới tệp trên máy chủ. Phía dưới là hai khung so sánh. Đường dẫn tuyệt đối: ghi đầy đủ giao thức và tên miền, ví dụ https://vi.wikipedia.org/wiki/HTML, dùng để liên kết tới trang của website khác. Đường dẫn tương đối: tính từ vị trí trang hiện tại, ví dụ thong_tin.html hoặc bai_tap/bai_tap_1.html, dùng cho các trang trong cùng website."><figcaption>Hình 10.1. Cấu trúc một URL; đường dẫn tuyệt đối và đường dẫn tương đối</figcaption></figure>
+<div class="bang"><table>
+  <tr><th>Loại đường dẫn</th><th>Đặc điểm</th><th>Ví dụ</th></tr>
+  <tr><td><b>Tuyệt đối</b></td><td>Chỉ ra đầy đủ vị trí của tài nguyên: giao thức, tên miền, đường dẫn tới tệp. Dùng khi liên kết tới trang của website khác.</td><td><code>https://vi.wikipedia.org/wiki/HTML</code></td></tr>
+  <tr><td><b>Tương đối</b></td><td>Chỉ ra vị trí của tài nguyên <b>so với trang hiện tại</b>. Dùng cho các trang, tệp trong cùng website; chuyển cả thư mục website sang máy khác vẫn chạy đúng.</td><td><code>thong_tin.html</code>, <code>bai_tap/bai_tap_1.html</code>, <code>../index.html</code></td></tr>
+</table></div>
+<p><b>Cách viết đường dẫn tương đối:</b></p>
+<ul>
+  <li><code>ten_tep.html</code>: tệp nằm <b>cùng thư mục</b> với trang hiện tại;</li>
+  <li><code>thu_muc/ten_tep.html</code>: tệp nằm trong <b>thư mục con</b> thu_muc;</li>
+  <li><code>../ten_tep.html</code>: tệp nằm ở <b>thư mục cha</b> (lùi lên một cấp); <code>../../</code> là lùi hai cấp.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin12-h10-2.svg" width="520" height="270" alt="Cây thư mục của website: thư mục website chứa index.html, CLB.html, thong_tin.html, thư mục html chứa cach_tao_lien_ket.html, thư mục bai_tap chứa bai_tap_1.html và bai_tap_2.html, thư mục hinh chứa logo.png. Bên phải là bảng đường dẫn tương đối: từ index.html tới thong_tin.html viết thong_tin.html; từ index.html tới bai_tap_1.html viết bai_tap/bai_tap_1.html; từ bai_tap_1.html về index.html viết ../index.html; từ bai_tap_1.html tới logo.png viết ../hinh/logo.png."><figcaption>Hình 10.2. Đường dẫn tương đối trong một website (cây thư mục minh hoạ)</figcaption></figure>
+
+<p><b>Câu hỏi.</b> Trong ba đường dẫn sau, đâu là đường dẫn tuyệt đối, đâu là đường dẫn tương đối?</p>
+<ol type="a">
+  <li><code>html/cach_tao_lien_ket.html</code></li>
+  <li><code>https://google.com</code></li>
+  <li><code>https://mail.google.com/mail/u/0/#inbox</code></li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>a) Đường dẫn <b>tương đối</b>: không có giao thức và tên miền, chỉ tệp cach_tao_lien_ket.html trong thư mục con html của thư mục chứa trang hiện tại.</p>
+<p>b) và c) Đường dẫn <b>tuyệt đối</b>: có đủ giao thức (https) và tên miền (google.com, mail.google.com), chỉ tới một trang cụ thể trên Internet. Phần <code>#inbox</code> ở cuối c) chỉ một vị trí (phần) trong trang.</p>
+<p class="trang-sgk">Lưu ý: khi viết trong thuộc tính href, đường dẫn tuyệt đối phải có đủ <code>https://</code>. Nếu chỉ viết <code>mail.google.com/mail</code>, trình duyệt sẽ hiểu đó là đường dẫn tương đối (thư mục tên mail.google.com nằm cạnh trang hiện tại) và báo không tìm thấy trang.</p></details>
+
+<h2>2. Tạo liên kết</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Các loại liên kết.</b> Hãy kể tên các loại liên kết mà em đã gặp khi duyệt web hoặc đọc văn bản.
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Liên kết dạng chữ (thường có màu xanh, gạch chân); liên kết dạng hình ảnh, nút bấm; các mục của thanh điều hướng (menu); liên kết tới trang của website khác; liên kết tải tệp về máy; liên kết mở chương trình gửi thư điện tử; liên kết tới một vị trí trong cùng trang (như mục lục, nút “Lên đầu trang”); liên kết chia sẻ lên mạng xã hội.</p></details></div>
+
+<p>Liên kết được tạo bằng cặp thẻ <code>&lt;a&gt;...&lt;/a&gt;</code> (anchor – mỏ neo):</p>
+<pre><code>&lt;a href="đường dẫn tới đích" target="nơi mở"&gt;nội dung hiển thị&lt;/a&gt;</code></pre>
+<ul>
+  <li><b>Nội dung</b> giữa hai thẻ (chữ hoặc hình ảnh) là phần người dùng nháy chuột vào.</li>
+  <li><b>href</b> (hypertext reference): đường dẫn tới đích của liên kết (tuyệt đối hoặc tương đối).</li>
+  <li><b>target</b>: nơi mở trang đích.</li>
+</ul>
+<div class="bang"><table>
+  <tr><th>Giá trị target</th><th>Trang đích được mở ở đâu</th></tr>
+  <tr><td><code>_self</code></td><td>Ngay trong cửa sổ (thẻ) hiện tại – <b>mặc định</b> khi không ghi target</td></tr>
+  <tr><td><code>_blank</code></td><td>Trong một cửa sổ hoặc thẻ (tab) mới</td></tr>
+  <tr><td><code>_parent</code></td><td>Trong khung cha của khung chứa liên kết</td></tr>
+  <tr><td><code>_top</code></td><td>Toàn bộ cửa sổ, bỏ mọi khung</td></tr>
+  <tr><td>tên một khung</td><td>Trong khung nội tuyến (iframe) có tên đó – học ở Bài 11</td></tr>
+</table></div>
+<pre><code>&lt;a href="https://www.w3schools.com" target="_blank"&gt;Học HTML trên W3Schools&lt;/a&gt;</code></pre>
+<p>Nháy vào dòng chữ “Học HTML trên W3Schools”, trang www.w3schools.com mở ra ở một thẻ mới của trình duyệt.</p>
+
+<h3>Các loại liên kết thường dùng</h3>
+<pre><code>&lt;!-- 1. Tới trang web khác trên Internet (đường dẫn tuyệt đối) --&gt;
+&lt;a href="https://vi.wikipedia.org/wiki/HTML"&gt;Bài viết về HTML&lt;/a&gt;
+
+&lt;!-- 2. Tới trang khác trong cùng website (đường dẫn tương đối) --&gt;
+&lt;a href="thong_tin.html"&gt;Thông tin câu lạc bộ&lt;/a&gt;
+&lt;a href="bai_tap/bai_tap_1.html"&gt;Bài tập 1&lt;/a&gt;
+
+&lt;!-- 3. Tới một vị trí trong cùng trang: đích có id, href bắt đầu bằng # --&gt;
+&lt;a href="#lich"&gt;Xem lịch hoạt động&lt;/a&gt;
+...
+&lt;h2 id="lich"&gt;Lịch hoạt động&lt;/h2&gt;
+
+&lt;!-- 4. Tới một vị trí trong trang khác --&gt;
+&lt;a href="thong_tin.html#lien_he"&gt;Liên hệ&lt;/a&gt;
+
+&lt;!-- 5. Mở chương trình thư điện tử --&gt;
+&lt;a href="mailto:clb.tinhoc@example.com"&gt;Gửi thư cho câu lạc bộ&lt;/a&gt;
+
+&lt;!-- 6. Tải tệp về máy --&gt;
+&lt;a href="tai_lieu/noi_quy.pdf" download&gt;Tải nội quy câu lạc bộ&lt;/a&gt;
+
+&lt;!-- 7. Dùng hình ảnh làm liên kết --&gt;
+&lt;a href="index.html"&gt;&lt;img src="logo.png" alt="Về trang chủ"&gt;&lt;/a&gt;</code></pre>
+<p>Ở liên kết loại 3, phần tử đích có thuộc tính <code>id</code> (mã định danh, không trùng nhau trong một trang); <code>href</code> ghi dấu <code>#</code> rồi đến id đó. Nháy vào liên kết, trình duyệt cuộn tới phần tử có id tương ứng. Viết <code>href="#"</code> (không có id) thì trình duyệt cuộn về đầu trang.</p>
+<figure class="hinh"><img src="hinh/tin12-h10-3.svg" width="520" height="280" alt="Cửa sổ trình duyệt mô phỏng trang thong_tin.html. Ở đầu trang có mục lục gồm hai liên kết màu xanh gạch chân: Câu lạc bộ thể thao có href là #the_thao, Câu lạc bộ nghệ thuật có href là #nghe_thuat. Phía dưới là hai tiêu đề h2 có id là the_thao và nghe_thuat. Hai mũi tên đỏ đi từ mỗi liên kết tới tiêu đề có id tương ứng. Cuối trang là liên kết Lên đầu trang có href là #dau_trang, mũi tên quay lên tiêu đề h1 có id là dau_trang."><figcaption>Hình 10.3. Liên kết tới vị trí trong trang: href="#id" trỏ tới phần tử có id tương ứng</figcaption></figure>
+<p class="trang-sgk">Mở rộng: thuộc tính <code>download</code> gợi ý trình duyệt tải tệp về thay vì mở tệp; với tệp không mở được trong trình duyệt (như .zip, .docx) thì không cần download trình duyệt vẫn tải về. Liên kết <code>mailto:</code> chỉ hoạt động khi máy có cài và thiết lập chương trình thư điện tử. Khi dùng <code>target="_blank"</code> tới website lạ, nên thêm <code>rel="noopener"</code> để trang mới không điều khiển được trang của mình.</p>
+
+<p><b>Câu hỏi.</b> Trong thư mục chứa tệp index.html có ba tệp bai_tap_1.html, bai_tap_2.html và bai_tap_on_tap.html. Hãy viết mã cho trang index.html gồm một danh sách không có thứ tự, mỗi mục là một liên kết tới một tệp bài tập.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Ba tệp nằm cùng thư mục với index.html nên dùng đường dẫn tương đối chỉ gồm tên tệp:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Bài tập HTML&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Danh sách bài tập&lt;/h1&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="bai_tap_1.html"&gt;Bài tập 1&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="bai_tap_2.html"&gt;Bài tập 2&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="bai_tap_on_tap.html"&gt;Bài tập ôn tập&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p>Nếu ba tệp nằm trong thư mục con bai_tap thì sửa thành <code>href="bai_tap/bai_tap_1.html"</code>,...</p></details>
+
+<div class="ghi-nho"><ul>
+  <li>Siêu văn bản chứa nhiều dạng dữ liệu và các liên kết tới siêu văn bản khác; trang web là siêu văn bản viết bằng HTML.</li>
+  <li>URL = giao thức + tên miền + đường dẫn tới tệp. Đường dẫn tuyệt đối ghi đầy đủ; đường dẫn tương đối tính từ vị trí trang hiện tại (cùng thư mục: tên tệp; thư mục con: thu_muc/tệp; thư mục cha: ../tệp).</li>
+  <li>Thẻ <code>&lt;a href="..." target="..."&gt;nội dung&lt;/a&gt;</code>; target mặc định <code>_self</code>, <code>_blank</code> mở thẻ mới.</li>
+  <li>Liên kết trong trang: đích có <code>id="ten"</code>, liên kết ghi <code>href="#ten"</code>. Thư điện tử: <code>href="mailto:địa chỉ"</code>.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Viết đường dẫn tuyệt đối thiếu <code>https://</code> (ví dụ <code>href="www.google.com"</code>): trình duyệt hiểu là đường dẫn tương đối và báo lỗi không tìm thấy trang.</li>
+  <li>Liên kết tới vị trí trong trang nhưng quên dấu <code>#</code> (<code>href="the_thao"</code>), hoặc id ở đích viết khác (chữ hoa/thường, dấu gạch) so với href.</li>
+  <li>Dùng đường dẫn tuyệt đối kiểu <code>C:\Users\...\thong_tin.html</code> cho trang trong website: chuyển sang máy khác hoặc đưa lên mạng thì liên kết hỏng. Hãy dùng đường dẫn tương đối.</li>
+  <li>Đặt tên tệp, thư mục có dấu cách hoặc chữ có dấu (“thông tin.html”): dễ gây lỗi đường dẫn. Dùng tên không dấu, nối bằng dấu gạch dưới.</li>
+  <li>Quên thẻ đóng <code>&lt;/a&gt;</code>: toàn bộ nội dung phía sau trở thành liên kết.</li>
+</ul></div>
+
+<h2>3. Thực hành tạo liên kết</h2>
+<p class="trang-sgk">Phần thực hành dưới đây do trang web soạn theo các yêu cầu của SGK (trang chủ CLB.html, trang thong_tin.html); các bước có thể khác đôi chút so với SGK.</p>
+<p><b>Chuẩn bị:</b> tạo thư mục <b>website_clb</b>; các tệp ở nhiệm vụ dưới đây đều lưu trong thư mục này, bảng mã UTF-8.</p>
+<h3>Nhiệm vụ 1. Liên kết tới trang khác, website khác và thư điện tử</h3>
+<p><b>Yêu cầu:</b> tạo trang chủ <b>CLB.html</b> có ba liên kết: tới trang thong_tin.html trong cùng thư mục; tới bài viết về môn võ Vovinam trên Wikipedia (mở ở thẻ mới); tới địa chỉ thư điện tử của ban chủ nhiệm.</p>
+<p><b>Bước 1.</b> Mở trình soạn thảo (Notepad, Visual Studio Code,...), gõ khung trang HTML.</p>
+<p><b>Bước 2.</b> Viết liên kết tới thong_tin.html bằng <b>đường dẫn tương đối</b>.</p>
+<p><b>Bước 3.</b> Viết liên kết tới Wikipedia bằng <b>đường dẫn tuyệt đối</b>, thêm <code>target="_blank"</code>.</p>
+<p><b>Bước 4.</b> Viết liên kết <code>mailto:</code>, lưu tệp CLB.html, mở bằng trình duyệt và nháy thử từng liên kết.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Câu lạc bộ của trường&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Các câu lạc bộ của trường&lt;/h1&gt;
+  &lt;p&gt;Trường có nhiều câu lạc bộ thể thao và nghệ thuật.
+     Xem &lt;a href="thong_tin.html"&gt;thông tin chi tiết các câu lạc bộ&lt;/a&gt;.&lt;/p&gt;
+  &lt;p&gt;Tìm hiểu thêm về
+     &lt;a href="https://vi.wikipedia.org/wiki/Vovinam" target="_blank"&gt;môn võ Vovinam&lt;/a&gt;
+     (mở ở thẻ mới).&lt;/p&gt;
+  &lt;p&gt;Mọi thắc mắc xin
+     &lt;a href="mailto:clb@example.com"&gt;gửi thư cho ban chủ nhiệm&lt;/a&gt;.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+<h3>Nhiệm vụ 2. Liên kết tới vị trí trong trang</h3>
+<p><b>Yêu cầu:</b> tạo trang <b>thong_tin.html</b> có mục lục ở đầu trang; nháy vào mỗi mục thì chuyển tới phần tương ứng; cuối trang có liên kết “Lên đầu trang”.</p>
+<p><b>Bước 1.</b> Đặt <code>id</code> cho các phần tử đích: tiêu đề h1 (<code>dau_trang</code>), hai tiêu đề h2 (<code>the_thao</code>, <code>nghe_thuat</code>).</p>
+<p><b>Bước 2.</b> Tạo mục lục là danh sách không có thứ tự, mỗi mục là liên kết <code>href="#id"</code>.</p>
+<p><b>Bước 3.</b> Thêm liên kết <code>href="#dau_trang"</code> ở cuối trang, lưu tệp rồi mở CLB.html, nháy vào liên kết để sang thong_tin.html và thử mục lục.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Thông tin câu lạc bộ&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1 id="dau_trang"&gt;Thông tin các câu lạc bộ&lt;/h1&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="#the_thao"&gt;Câu lạc bộ thể thao&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#nghe_thuat"&gt;Câu lạc bộ nghệ thuật&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h2 id="the_thao"&gt;Câu lạc bộ thể thao&lt;/h2&gt;
+  &lt;p&gt;Gồm bóng đá, bóng chuyền, bóng rổ, võ và bơi. Sinh hoạt sau giờ học.&lt;/p&gt;
+
+  &lt;h2 id="nghe_thuat"&gt;Câu lạc bộ nghệ thuật&lt;/h2&gt;
+  &lt;p&gt;Gồm mĩ thuật, nhiếp ảnh, âm nhạc và khiêu vũ. Sinh hoạt vào cuối tuần.&lt;/p&gt;
+
+  &lt;p&gt;&lt;a href="#dau_trang"&gt;Lên đầu trang&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p class="trang-sgk">Mẹo: khi trang ngắn, nội dung vừa một màn hình thì nháy liên kết trong trang có vẻ “không có tác dụng” vì trang không cần cuộn. Hãy thu nhỏ cửa sổ trình duyệt hoặc thêm nhiều đoạn văn để thấy rõ.</p>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Viết đoạn mã tạo liên kết quay trở về trang chủ CLB.html, đặt trong trang thong_tin.html.</li>
+  <li>Viết trang web giới thiệu bản thân có ít nhất ba liên kết tới trang web (ví dụ trang mạng xã hội) của ba bạn cùng lớp.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Hai tệp cùng thư mục nên chỉ cần ghi tên tệp. Thêm vào cuối phần <code>&lt;body&gt;</code> của thong_tin.html:</p>
+<pre><code>&lt;p&gt;&lt;a href="CLB.html"&gt;Quay về trang chủ&lt;/a&gt;&lt;/p&gt;</code></pre>
+<p>2. Liên kết tới trang của bạn bè là liên kết ra website khác: dùng đường dẫn tuyệt đối, nên mở ở thẻ mới. Thay các địa chỉ example.com bằng địa chỉ trang thật của các bạn.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Giới thiệu bản thân&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Xin chào, mình là Minh&lt;/h1&gt;
+  &lt;p&gt;Mình là học sinh lớp 12, thích lập trình và chơi bóng rổ.&lt;/p&gt;
+  &lt;h2&gt;Bạn bè cùng lớp&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://www.example.com/ban-lan" target="_blank"&gt;Bạn Lan&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://www.example.com/ban-hung" target="_blank"&gt;Bạn Hùng&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://www.example.com/ban-mai" target="_blank"&gt;Bạn Mai&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></details>
+
+<h2>5. Vận dụng</h2>
+<p>Phía dưới bảng lịch hoạt động các câu lạc bộ thể thao (Bài 9), hãy viết phần giới thiệu từng câu lạc bộ: địa điểm, thành viên, thành tích, phí tham gia, số điện thoại liên hệ. Sau đó tạo liên kết từ tên mỗi câu lạc bộ trong bảng tới phần giới thiệu của câu lạc bộ đó.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Mỗi phần giới thiệu bắt đầu bằng một tiêu đề có id riêng; tên câu lạc bộ trong ô bảng là liên kết <code>href="#id"</code>. Ví dụ rút gọn với hai câu lạc bộ (bảng thu gọn còn 3 ngày):</p>
+<pre><code>&lt;table border="1" cellspacing="0" cellpadding="6"&gt;
+  &lt;caption&gt;LỊCH HOẠT ĐỘNG CÁC CÂU LẠC BỘ THỂ THAO&lt;/caption&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Câu lạc bộ&lt;/th&gt;&lt;th&gt;Thứ Hai&lt;/th&gt;&lt;th&gt;Thứ Tư&lt;/th&gt;&lt;th&gt;Thứ Sáu&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;&lt;a href="#bong_da"&gt;Bóng đá&lt;/a&gt;&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;&lt;a href="#bong_ro"&gt;Bóng rổ&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;h2 id="bong_da"&gt;Câu lạc bộ Bóng đá&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Địa điểm: sân bóng của trường&lt;/li&gt;
+  &lt;li&gt;Thành viên: 30 học sinh khối 10, 11, 12&lt;/li&gt;
+  &lt;li&gt;Thành tích: giải Ba bóng đá học sinh cấp tỉnh&lt;/li&gt;
+  &lt;li&gt;Phí tham gia: 50 000 đồng/tháng&lt;/li&gt;
+  &lt;li&gt;Liên hệ: bạn Nam, lớp 12A1 (đội trưởng)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id="bong_ro"&gt;Câu lạc bộ Bóng rổ&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Địa điểm: nhà thi đấu&lt;/li&gt;
+  &lt;li&gt;Thành viên: 20 học sinh&lt;/li&gt;
+  &lt;li&gt;Thành tích: giải Nhì hội khoẻ Phù Đổng cấp trường&lt;/li&gt;
+  &lt;li&gt;Phí tham gia: 50 000 đồng/tháng&lt;/li&gt;
+  &lt;li&gt;Liên hệ: bạn Hoa, lớp 11A2 (đội trưởng)&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+<p>Thêm dòng “Số điện thoại” với số thật của câu lạc bộ. Làm tương tự cho các câu lạc bộ còn lại (id <code>bong_chuyen</code>, <code>vo</code>, <code>boi</code>).</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Siêu văn bản là gì? Trang web có phải là siêu văn bản không?</li>
+  <li>URL đầy đủ gồm những phần nào? Cho biết các phần của URL <code>https://www.example.com/tin-hoc/bai10.html</code>.</li>
+  <li>Đường dẫn tuyệt đối và đường dẫn tương đối khác nhau thế nào? Khi nào nên dùng mỗi loại?</li>
+  <li>Trang <code>bai_tap/bai_tap_1.html</code> muốn liên kết về trang <code>index.html</code> ở thư mục cha thì href ghi gì?</li>
+  <li>Thuộc tính href và target của thẻ <code>&lt;a&gt;</code> có ý nghĩa gì? Giá trị mặc định của target là gì?</li>
+  <li>Viết liên kết mở trang https://www.example.com ở một thẻ mới với dòng chữ “Trang ví dụ”.</li>
+  <li>Muốn nháy vào chữ “Lịch hoạt động” thì chuyển tới tiêu đề <code>&lt;h2 id="lich"&gt;</code> trong cùng trang, viết liên kết thế nào?</li>
+  <li>Viết liên kết mở chương trình thư điện tử gửi tới địa chỉ clb@example.com.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Siêu văn bản là văn bản chứa nhiều dạng dữ liệu (chữ, hình ảnh, âm thanh, video) và các liên kết tới siêu văn bản khác. Trang web là siêu văn bản viết bằng HTML.</li>
+  <li>Giao thức, tên miền, đường dẫn tới tệp. Ở đây: https là giao thức; www.example.com là tên miền; /tin-hoc/bai10.html là đường dẫn tới tệp bai10.html trong thư mục tin-hoc.</li>
+  <li>Tuyệt đối ghi đầy đủ giao thức, tên miền, đường dẫn – dùng khi liên kết tới website khác. Tương đối tính từ vị trí trang hiện tại – dùng cho các trang, tệp trong cùng website.</li>
+  <li><code>href="../index.html"</code>.</li>
+  <li>href: đường dẫn tới đích của liên kết; target: nơi mở trang đích. Mặc định là <code>_self</code> (mở ngay trong cửa sổ, thẻ hiện tại).</li>
+  <li><code>&lt;a href="https://www.example.com" target="_blank"&gt;Trang ví dụ&lt;/a&gt;</code></li>
+  <li><code>&lt;a href="#lich"&gt;Lịch hoạt động&lt;/a&gt;</code></li>
+  <li><code>&lt;a href="mailto:clb@example.com"&gt;Gửi thư&lt;/a&gt;</code></li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai09.html">← Bài 9. Tạo danh sách, bảng</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 10 ›</a>
+  <a href="tin12-bai11.html">Bài 11. Chèn tệp tin đa phương tiện và khung nội tuyến vào trang web →</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thiết bị nào sau đây không phải là thiết bị hiển thị hình ảnh?
+A. Máy chiếu.
+B. Ti vi.
+*C. Tai nghe.
+D. Màn hình LED.
+Lời giải: Tai nghe là thiết bị ra âm thanh, không hiển thị hình ảnh. Máy chiếu, ti vi, màn hình LED đều là thiết bị hiển thị.
+
+Câu 2. Cổng kết nối nào thường dùng để nối máy tính với ti vi, truyền được cả hình ảnh và âm thanh số?
+A. Cổng Ethernet (RJ45).
+*B. Cổng HDMI.
+C. Cổng âm thanh 3,5 mm.
+D. Cổng VGA.
+Lời giải: HDMI truyền cả hình ảnh và âm thanh số chất lượng cao. VGA chỉ truyền hình ảnh; Ethernet dùng cho mạng; cổng 3,5 mm chỉ truyền âm thanh.
+
+Câu 3. Cáp VGA dùng để truyền
+A. cả hình ảnh và âm thanh số.
+B. chỉ tín hiệu âm thanh.
+*C. tín hiệu hình ảnh dạng tương tự, không kèm âm thanh.
+D. dữ liệu mạng Internet.
+Lời giải: VGA truyền tín hiệu hình ảnh dạng tương tự tới màn hình, máy chiếu; muốn có tiếng phải nối thêm cáp âm thanh.
+
+Câu 4. Trên Windows, tổ hợp phím nào mở bảng chọn chế độ hiển thị khi nối thêm màn hình ngoài?
+A. Windows + D.
+*B. Windows + P.
+C. Ctrl + P.
+D. Alt + Tab.
+Lời giải: Windows + P (Project) mở bảng chọn các chế độ: Chỉ màn hình PC, Nhân bản, Mở rộng, Chỉ màn hình thứ hai. Ctrl + P là lệnh in.
+
+Câu 5. Ở chế độ Nhân bản (Duplicate), hai màn hình
+*A. hiển thị cùng một nội dung.
+B. hiển thị hai nội dung khác nhau.
+C. đều tắt.
+D. chỉ màn hình máy tính có hình.
+Lời giải: Nhân bản sao chép hình ảnh của màn hình máy tính sang màn hình ngoài, hai màn hình giống nhau.
+
+Câu 6. Chế độ Mở rộng (Extend) cho phép
+*A. ghép hai màn hình thành một vùng làm việc rộng, kéo được cửa sổ từ màn hình này sang màn hình kia.
+B. chỉ dùng màn hình máy tính.
+C. tắt màn hình máy tính và chỉ dùng màn hình ngoài.
+D. hiển thị cùng một hình ảnh trên cả hai màn hình.
+Lời giải: Mở rộng biến màn hình ngoài thành phần nối dài của màn hình máy tính, thuận tiện làm nhiều việc cùng lúc.
+
+Câu 7. Khi chọn chế độ Chỉ màn hình thứ hai (Second screen only) thì
+A. chỉ màn hình máy tính có hình.
+B. hai màn hình hiển thị giống nhau.
+*C. chỉ màn hình ngoài có hình, màn hình máy tính tắt.
+D. hai màn hình ghép thành một màn rộng.
+Lời giải: Chế độ này dùng màn hình ngoài thay hẳn cho màn hình máy tính.
+
+Câu 8. Đã cắm chặt cáp HDMI từ máy tính sang máy chiếu nhưng máy chiếu báo “No signal”. Việc cần làm trước tiên là
+A. cài lại hệ điều hành cho máy tính.
+*B. nhấn nút Source (Input) trên máy chiếu để chọn đúng nguồn vào HDMI đang cắm.
+C. thay máy chiếu khác.
+D. tắt Bluetooth trên máy tính.
+Lời giải: “No signal” thường do máy chiếu đang chọn nguồn vào khác (VGA, HDMI 2,...). Chọn đúng nguồn vào bằng nút Source/Input.
+
+Câu 9. Bluetooth là công nghệ kết nối không dây thường dùng trong phạm vi
+A. vài trăm ki-lô-mét.
+B. toàn cầu, qua vệ tinh.
+C. chỉ khi hai thiết bị chạm vào nhau.
+*D. gần, khoảng 10 m.
+Lời giải: Bluetooth dùng để kết nối các thiết bị ở gần nhau (khoảng 10 m), như tai nghe, loa, chuột, điện thoại với máy tính.
+
+Câu 10. Bước đầu tiên để kết nối điện thoại với máy tính qua Bluetooth là
+*A. bật Bluetooth trên cả hai thiết bị.
+B. ghép đôi hai thiết bị.
+C. gửi tệp.
+D. xác nhận mã PIN trên điện thoại.
+Lời giải: Phải bật Bluetooth (điện thoại để chế độ cho phép tìm thấy) thì máy tính mới tìm thấy và ghép đôi được.
+
+Câu 11. Trên Windows 11, để thêm một thiết bị Bluetooth, em thực hiện
+*A. Settings → Bluetooth & devices → Add device → Bluetooth.
+B. Control Panel → Fonts → Add.
+C. File Explorer → This PC → New folder.
+D. Settings → Personalization → Themes.
+Lời giải: Mục Bluetooth & devices (Bluetooth và thiết bị) trong Settings chứa nút Add device (Thêm thiết bị), sau đó chọn loại Bluetooth.
+
+Câu 12. Khi ghép đôi, máy tính và điện thoại cùng hiện một mã PIN. Kiểm tra mã PIN nhằm mục đích
+A. để tăng tốc độ truyền tệp.
+B. để tiết kiệm pin.
+*C. để chắc chắn đang ghép đôi đúng thiết bị của mình.
+D. để đổi tên thiết bị.
+Lời giải: Hai mã giống nhau cho biết hai thiết bị đang kết nối đúng với nhau, tránh ghép nhầm hoặc bị thiết bị lạ kết nối.
+
+Câu 13. Sau khi ghép đôi Bluetooth, máy tính hiện thông báo “Your device is ready to go”. Thông báo này cho biết
+A. cần nhập lại mật khẩu Wi-Fi.
+B. tệp đã được gửi xong.
+*C. hai thiết bị đã ghép đôi thành công.
+D. điện thoại đã từ chối kết nối.
+Lời giải: “Your device is ready to go” nghĩa là thiết bị đã sẵn sàng, ghép đôi thành công.
+
+Câu 14. Để gửi một tệp từ máy tính sang điện thoại đã ghép đôi qua Bluetooth, em chọn
+A. nháy chuột phải vào màn hình nền → Refresh.
+B. nhấn Windows + P → Duplicate.
+C. mở trình duyệt → tải tệp lên.
+*D. nháy chuột phải vào biểu tượng Bluetooth → Send a File.
+Lời giải: Send a File (Gửi tệp) mở trình hướng dẫn chọn thiết bị nhận, chọn tệp rồi gửi.
+
+Câu 15. Muốn máy tính nhận ảnh gửi từ điện thoại qua Bluetooth, trên máy tính em chọn
+A. Send a File.
+B. Display settings.
+C. Add printer.
+*D. Receive a File.
+Lời giải: Receive a File (Nhận tệp) đặt máy tính ở trạng thái chờ nhận; sau đó điện thoại chia sẻ ảnh qua Bluetooth tới máy tính.
+
+Câu 16. Điểm đặc biệt của phần lớn thiết bị nhà thông minh (công tắc, ổ cắm, van nước) là
+*A. không có màn hình, bàn phím nên phải điều khiển qua phần mềm trên điện thoại hoặc máy tính.
+B. luôn phải nối với máy tính bằng cáp HDMI.
+C. chỉ hoạt động khi có người đứng cạnh.
+D. không cần điện để hoạt động.
+Lời giải: Thiết bị nhà thông minh thường không có giao diện người dùng; việc cài đặt, điều khiển thực hiện qua ứng dụng của nhà sản xuất.
+
+Câu 17. Muốn dùng điện thoại điều khiển một công tắc thông minh qua Internet, bước đầu tiên là
+A. đặt chế độ hẹn giờ cho công tắc.
+B. đăng kí công tắc lên đám mây.
+*C. cài phần mềm điều khiển của nhà sản xuất trên điện thoại.
+D. bật chế độ Mở rộng trên điện thoại.
+Lời giải: Phải có phần mềm điều khiển (và tài khoản) trước, sau đó mới kết nối mạng, đăng kí thiết bị và đặt chế độ làm việc.
+
+Câu 18. Việc đăng kí thiết bị nhà thông minh lên đám mây của nhà sản xuất giúp
+*A. người dùng điều khiển được thiết bị qua Internet, kể cả khi ở xa nhà.
+B. thiết bị dùng được mà không cần điện.
+C. thiết bị không cần Wi-Fi nữa.
+D. thiết bị tự sửa chữa khi hỏng.
+Lời giải: Lệnh từ điện thoại đi qua Internet tới máy chủ của nhà sản xuất rồi tới thiết bị, nhờ đó điều khiển được từ xa.
+
+Câu 19. Muốn van nước thông minh tự mở lúc 6:00 mỗi sáng để tưới cây, em thực hiện ở đâu?
+A. Nhấn Windows + P trên máy tính.
+B. Bấm nút trên van nước lúc 6:00 mỗi ngày.
+C. Gửi tệp qua Bluetooth cho van nước.
+*D. Đặt hẹn giờ (chế độ làm việc) trong phần mềm điều khiển trên điện thoại.
+Lời giải: Việc hẹn giờ, kịch bản được đặt trong ứng dụng điều khiển; thiết bị sẽ tự làm theo.
+
+Câu 20. Cô giáo muốn học sinh nhìn thấy bài trình chiếu trên máy chiếu, còn cô xem phần ghi chú riêng trên màn hình máy tính. Cô nên chọn chế độ
+A. Chỉ màn hình PC.
+*B. Mở rộng.
+C. Nhân bản.
+D. Chỉ màn hình thứ hai.
+Lời giải: Ở chế độ Mở rộng, hai màn hình hiển thị nội dung khác nhau: máy chiếu hiện trang chiếu, máy tính hiện ghi chú.
+
+Câu 21. Trình chiếu một video bằng máy chiếu nối qua cáp VGA nhưng không nghe thấy tiếng. Cách khắc phục phù hợp là
+A. nhấn Windows + P chọn Nhân bản.
+B. tăng độ sáng máy chiếu.
+C. bật Bluetooth trên máy chiếu.
+*D. nối thêm cáp âm thanh từ máy tính tới loa, hoặc thay bằng cáp HDMI.
+Lời giải: VGA không truyền âm thanh, nên phải nối loa riêng hoặc dùng HDMI để truyền cả hình và tiếng.
+
+Câu 22. Đang ở nơi công cộng, điện thoại của Nam nhận được yêu cầu ghép nối Bluetooth từ một thiết bị lạ. Nam nên
+A. chấp nhận để xem đó là thiết bị gì.
+B. chấp nhận rồi gửi ảnh cho thiết bị đó.
+C. đổi tên điện thoại rồi chấp nhận.
+*D. từ chối yêu cầu và tắt Bluetooth khi không dùng.
+Lời giải: Chỉ ghép đôi với thiết bị mình biết. Chấp nhận thiết bị lạ có thể bị lấy dữ liệu hoặc nhận tệp độc hại.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn An nối máy tính xách tay với máy chiếu của lớp bằng cáp HDMI để trình bày bài.
+a) Cáp HDMI truyền được cả hình ảnh và âm thanh. (Đ)
+b) Sau khi cắm cáp, máy chiếu luôn tự hiện hình mà không bao giờ cần chọn nguồn vào. (S)
+c) Nhấn Windows + P rồi chọn Nhân bản thì máy chiếu và máy tính hiện cùng một nội dung. (Đ)
+d) Nếu chọn Chỉ màn hình PC thì máy chiếu hiện bài trình chiếu, còn màn hình máy tính tắt. (S)
+Lời giải: a) HDMI truyền hình và tiếng số. b) Nhiều khi phải nhấn Source/Input chọn đúng cổng HDMI. c) Đó là chế độ Nhân bản. d) Chỉ màn hình PC thì máy chiếu không hiện; muốn chỉ máy chiếu có hình thì chọn Chỉ màn hình thứ hai.
+
+Câu 2. Về kết nối điện thoại với máy tính qua Bluetooth:
+a) Cần bật Bluetooth trên cả hai thiết bị. (Đ)
+b) Nếu mã PIN hai bên khác nhau thì vẫn nên xác nhận để kết nối nhanh. (S)
+c) Sau khi đã ghép đôi, lần sau chỉ cần bật Bluetooth là hai thiết bị có thể tự kết nối. (Đ)
+d) Bluetooth là cách nhanh nhất để chuyển một bộ phim dung lượng vài GB. (S)
+Lời giải: a) Đúng, đó là bước đầu tiên. b) Mã khác nhau có thể là thiết bị lạ, không được xác nhận. c) Thiết bị đã ghép đôi được ghi nhớ. d) Bluetooth truyền chậm, chỉ hợp tệp nhỏ; tệp lớn nên dùng cáp USB hoặc mạng.
+
+Câu 3. Gia đình bạn Hưng lắp công tắc thông minh cho đèn phòng khách và muốn điều khiển bằng điện thoại.
+a) Cần cài phần mềm điều khiển của nhà sản xuất trên điện thoại. (Đ)
+b) Công tắc được đăng kí vào tài khoản trên máy chủ (đám mây) của nhà sản xuất. (Đ)
+c) Khi Hưng đi học xa nhà thì không thể điều khiển đèn bằng điện thoại. (S)
+d) Nên giữ nguyên mật khẩu mặc định của tài khoản điều khiển cho dễ nhớ. (S)
+Lời giải: a), b) Đó là các bước cài phần mềm và đăng kí thiết bị lên đám mây. c) Nhờ Internet và đám mây vẫn điều khiển được từ xa. d) Mật khẩu mặc định dễ bị đoán, cần đặt mật khẩu mạnh.
+
+Câu 4. Các nhận định về cách kết nối thiết bị số:
+a) Cáp USB vừa truyền dữ liệu vừa có thể sạc pin cho điện thoại. (Đ)
+b) Cáp Ethernet (đầu RJ45) dùng để nối máy tính với bộ định tuyến. (Đ)
+c) Đồng hồ thông minh thường kết nối với điện thoại qua Bluetooth. (Đ)
+d) Wi-Fi chỉ hoạt động khi có cáp nối trực tiếp hai thiết bị với nhau. (S)
+Lời giải: a) USB truyền dữ liệu và cấp điện. b) Ethernet là cáp mạng có dây. c) Đồng hồ thông minh ghép đôi với điện thoại qua Bluetooth để đồng bộ dữ liệu. d) Wi-Fi là kết nối không dây.

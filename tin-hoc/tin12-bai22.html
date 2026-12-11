@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 22. Thực hành kết nối các thiết bị số – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 6. Máy tính và xã hội tri thức</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 22</small>Thực hành kết nối các thiết bị số</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống. Các bước thao tác viết theo Windows 10/11 và điện thoại Android; tên mục có thể khác đôi chút tuỳ phiên bản và hãng sản xuất. Các hình là sơ đồ giản lược do trang web vẽ.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Kết nối được máy tính với thiết bị hiển thị (máy chiếu, ti vi) và chọn được chế độ hiển thị phù hợp.</li>
+  <li>Kết nối được điện thoại thông minh với máy tính qua Bluetooth để truyền tệp.</li>
+  <li>Biết cách dùng điện thoại kết nối và điều khiển một số thiết bị nhà thông minh.</li>
+  <li>Có ý thức kết nối an toàn: chỉ ghép nối với thiết bị tin cậy, bảo vệ tài khoản và dữ liệu.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Em hãy nhớ lại thế nào là thiết bị số và kể tên một số thiết bị số mà em đã từng kết nối với máy tính.
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Thiết bị số là thiết bị làm việc với dữ liệu dạng số (dãy bit). Các thiết bị số thường kết nối với máy tính: bàn phím, chuột, máy in, loa, tai nghe, ổ đĩa cứng gắn ngoài, ổ USB (USB flash), ổ đĩa CD/DVD, máy ảnh số, điện thoại thông minh, máy chiếu.</p></details></div>
+
+<h2>1. Các cách kết nối thiết bị số</h2>
+<p>Thiết bị số có thể kết nối với máy tính bằng <b>dây cáp</b> (có dây) hoặc <b>không dây</b>. Ngoài ra, nhờ Internet, máy tính và điện thoại có thể kết nối với cả những thiết bị ở rất xa.</p>
+<div class="bang"><table>
+  <tr><th>Cách kết nối</th><th>Ví dụ</th><th>Thường dùng để</th></tr>
+  <tr><td>Cáp <b>USB</b></td><td>USB-A, USB-C</td><td>Nối điện thoại, máy in, ổ USB, máy ảnh,... với máy tính; truyền dữ liệu và sạc pin</td></tr>
+  <tr><td>Cáp <b>HDMI</b></td><td>HDMI, mini HDMI</td><td>Truyền hình ảnh và âm thanh số chất lượng cao tới ti vi, máy chiếu, màn hình</td></tr>
+  <tr><td>Cáp <b>VGA</b></td><td>Đầu cắm 15 chân</td><td>Truyền hình ảnh dạng tương tự tới máy chiếu, màn hình đời cũ (không truyền âm thanh)</td></tr>
+  <tr><td>Cáp <b>DisplayPort</b></td><td>DisplayPort, mini DisplayPort</td><td>Truyền hình ảnh, âm thanh số độ phân giải cao tới màn hình</td></tr>
+  <tr><td>Cáp mạng <b>Ethernet</b></td><td>Đầu cắm RJ45</td><td>Nối máy tính với bộ chuyển mạch, bộ định tuyến</td></tr>
+  <tr><td><b>Bluetooth</b></td><td>Tai nghe, loa, chuột không dây, đồng hồ thông minh</td><td>Kết nối không dây ở khoảng cách gần (khoảng 10 m), truyền tệp dung lượng nhỏ</td></tr>
+  <tr><td><b>Wi-Fi</b></td><td>Máy in Wi-Fi, ti vi thông minh, thiết bị nhà thông minh</td><td>Kết nối không dây trong mạng cục bộ, truy cập Internet</td></tr>
+</table></div>
+
+<div class="hoat-dong"><b>Hoạt động. Kết nối với thiết bị ở xa.</b> Có thể kết nối máy tính với một thiết bị ở rất xa thông qua Internet không? Việc kết nối như vậy có gì đặc biệt?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Có. Đó là <b>kết nối từ xa</b>. Đặc biệt là hai thiết bị không nối trực tiếp với nhau mà trao đổi dữ liệu qua Internet, thường thông qua một <b>máy chủ trung gian</b> (dịch vụ đám mây của nhà cung cấp):</p>
+<ul>
+  <li>Phần mềm điều khiển máy tính từ xa: xem và thao tác trên máy tính ở nơi khác.</li>
+  <li>Dịch vụ lưu trữ đám mây: tải tệp lên từ máy này, mở tệp ở máy khác.</li>
+  <li>Thiết bị nhà thông minh: điều khiển đèn, quạt, camera ở nhà bằng điện thoại khi đang ở xa.</li>
+</ul>
+<p>Vì đi qua Internet nên cần tài khoản, mật khẩu mạnh và phải cấp quyền cẩn thận để người lạ không điều khiển được thiết bị của mình.</p></details></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Kể tên một số loại cáp dùng để kết nối các thiết bị.</li>
+  <li>Việc kết nối máy tính hay điện thoại để điều khiển thiết bị nhà thông minh có gì đặc biệt?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Cáp USB, cáp HDMI, cáp VGA, cáp DisplayPort, cáp mạng Ethernet (RJ45), cáp âm thanh 3,5 mm.</p>
+<p>2. Phần lớn thiết bị nhà thông minh (công tắc, ổ cắm, van nước, bóng đèn) <b>không có màn hình, bàn phím</b> để người dùng thao tác. Phải cài <b>phần mềm điều khiển</b> của nhà sản xuất trên điện thoại, dùng phần mềm đó ghép nối và <b>đăng kí thiết bị</b> vào tài khoản (lên đám mây của nhà sản xuất). Thiết bị luôn được giữ kết nối Internet để sẵn sàng nhận lệnh bất cứ khi nào điện thoại gửi tới, kể cả khi người dùng ở xa nhà.</p></details>
+
+<h2>2. Nhiệm vụ 1. Kết nối máy tính với thiết bị hiển thị</h2>
+<p><b>Yêu cầu.</b> Kết nối máy tính xách tay với máy chiếu (hoặc ti vi) để trình chiếu bài giảng cho cả lớp xem.</p>
+<p><b>Bước 1:</b> Xác định cổng kết nối của hai thiết bị (HDMI hay VGA) và chuẩn bị cáp phù hợp. Nếu máy tính chỉ có cổng USB-C hoặc mini HDMI thì cần thêm bộ chuyển đổi.</p>
+<p><b>Bước 2:</b> Cắm cáp vào cổng của máy tính và máy chiếu. Với cáp VGA, cần nối thêm cáp âm thanh tới loa vì VGA không truyền âm thanh.</p>
+<p><b>Bước 3:</b> Bật máy chiếu, nhấn nút <b>Source</b> (hoặc <b>Input</b>) trên máy chiếu hay điều khiển từ xa để chọn đúng nguồn vào (HDMI 1, HDMI 2, VGA/Computer,...).</p>
+<p><b>Bước 4:</b> Trên máy tính, nhấn tổ hợp phím <b>Windows + P</b> và chọn chế độ hiển thị.</p>
+<figure class="hinh"><img src="hinh/tin12-h22-1.svg" width="520" height="300" alt="Bên trái là máy tính xách tay, cổng HDMI ở cạnh máy. Cáp HDMI (hoặc VGA kèm cáp âm thanh) nối sang máy chiếu hoặc ti vi bên phải, máy chiếu ghi nguồn vào HDMI, chọn đúng nguồn vào bằng nút Source hoặc Input. Phía dưới là bảng: nhấn Windows + P để chọn chế độ hiển thị, gồm bốn ô: Chỉ màn hình PC – màn ngoài không hiện (PC screen only); Nhân bản – hai màn giống nhau (Duplicate), ô này được khoanh đỏ; Mở rộng – ghép thành màn lớn (Extend); Chỉ màn hình thứ hai (Second screen only). Dòng cuối: trình chiếu cho cả lớp cùng xem thì chọn Nhân bản."><figcaption>Hình 22.1. Nối máy tính với máy chiếu và bốn chế độ hiển thị khi nhấn Windows + P</figcaption></figure>
+<div class="bang"><table>
+  <tr><th>Chế độ</th><th>Hiển thị</th><th>Dùng khi</th></tr>
+  <tr><td><b>Chỉ màn hình PC</b> (PC screen only)</td><td>Chỉ màn hình máy tính có hình, màn hình ngoài tắt</td><td>Tạm dừng trình chiếu, chuẩn bị nội dung riêng</td></tr>
+  <tr><td><b>Nhân bản</b> (Duplicate)</td><td>Hai màn hình hiện cùng một nội dung</td><td>Trình chiếu cho nhiều người cùng xem, người trình bày vẫn nhìn được màn hình máy tính</td></tr>
+  <tr><td><b>Mở rộng</b> (Extend)</td><td>Hai màn hình ghép thành một màn hình rộng, có thể kéo cửa sổ từ màn này sang màn kia</td><td>Làm nhiều việc cùng lúc; trình chiếu ở màn ngoài, xem ghi chú ở màn máy tính</td></tr>
+  <tr><td><b>Chỉ màn hình thứ hai</b> (Second screen only)</td><td>Chỉ màn hình ngoài có hình, màn hình máy tính tắt</td><td>Dùng màn hình lớn thay hẳn cho màn hình máy tính</td></tr>
+</table></div>
+<p><b>Bước 5:</b> Nếu hình bị mờ hoặc tràn khung, chỉnh độ phân giải: nháy chuột phải ở màn hình nền → <b>Display settings</b> (Cài đặt hiển thị) → chọn độ phân giải phù hợp với máy chiếu.</p>
+<p class="trang-sgk">Mở rộng: nhiều ti vi, máy chiếu đời mới hỗ trợ kết nối <b>không dây</b>. Trên Windows, nhấn <b>Windows + K</b> (hoặc Windows + P → kết nối với màn hình không dây) rồi chọn tên ti vi; có thể phải nhập mã hiện trên ti vi. Hai thiết bị thường cần cùng mạng Wi-Fi hoặc thiết bị hiển thị phải hỗ trợ chuẩn chiếu màn hình không dây.</p>
+
+<h2>3. Nhiệm vụ 2. Kết nối điện thoại với máy tính qua Bluetooth</h2>
+<p><b>Yêu cầu.</b> Ghép đôi điện thoại thông minh với máy tính qua Bluetooth, sau đó gửi một tệp từ máy tính sang điện thoại.</p>
+<h3>a) Ghép đôi (pair) hai thiết bị</h3>
+<p><b>Bước 1:</b> Bật Bluetooth trên điện thoại (Cài đặt → Kết nối → Bluetooth) và để điện thoại ở chế độ <b>cho phép thiết bị khác tìm thấy</b>.</p>
+<p><b>Bước 2:</b> Trên máy tính, mở <b>Settings</b> (Cài đặt) → <b>Bluetooth &amp; devices</b> (Bluetooth và thiết bị) → bật Bluetooth → <b>Add device</b> (Thêm thiết bị) → chọn <b>Bluetooth</b>. (Windows 10: Settings → Devices → Bluetooth &amp; other devices → Add Bluetooth or other device.)</p>
+<p><b>Bước 3:</b> Trong danh sách thiết bị tìm thấy, chọn tên điện thoại.</p>
+<p><b>Bước 4:</b> Máy tính và điện thoại cùng hiện một <b>mã PIN</b>. Kiểm tra hai mã giống nhau rồi xác nhận trên cả hai thiết bị (nút Kết nối trên máy tính, nút Ghép nối trên điện thoại).</p>
+<p><b>Bước 5:</b> Khi máy tính báo <b>“Your device is ready to go”</b> (thiết bị đã sẵn sàng), hai thiết bị đã ghép đôi thành công. Lần sau chỉ cần bật Bluetooth, hai thiết bị tự kết nối.</p>
+<figure class="hinh"><img src="hinh/tin12-h22-2.svg" width="520" height="290" alt="Bên trái là cửa sổ Thêm thiết bị trên máy tính, chọn loại Bluetooth; dòng Điện thoại của Lan được khoanh đỏ, bên dưới là Tai nghe BT-200; mã PIN hiện trên máy tính là 482 915 và nút Kết nối. Ở giữa là biểu tượng Bluetooth với đường nét đứt. Bên phải là điện thoại hiện hộp thoại Ghép nối với LAPTOP-12A?, mã ghép nối 482 915, hai nút Huỷ và Ghép nối. Phía dưới là bốn bước: 1. Bật Bluetooth trên cả hai thiết bị, cho phép tìm thấy; 2. Tìm thiết bị: Thêm thiết bị, Bluetooth, chọn; 3. So mã PIN: hai mã giống nhau thì xác nhận cả hai; 4. Gửi, nhận tệp: Gửi tệp hoặc Nhận tệp, bên nhận chấp nhận."><figcaption>Hình 22.2. Ghép đôi điện thoại với máy tính qua Bluetooth (sơ đồ giản lược)</figcaption></figure>
+<h3>b) Gửi tệp từ máy tính sang điện thoại</h3>
+<p><b>Bước 1:</b> Nháy chuột phải vào biểu tượng Bluetooth ở góc phải thanh tác vụ (hoặc vào trang Bluetooth trong Settings) → chọn <b>Send a File</b> (Gửi tệp).</p>
+<p><b>Bước 2:</b> Chọn tên điện thoại đã ghép đôi → <b>Next</b>.</p>
+<p><b>Bước 3:</b> Nháy <b>Browse</b> (Duyệt), chọn tệp cần gửi → <b>Next</b>.</p>
+<p><b>Bước 4:</b> Trên điện thoại, chạm <b>Chấp nhận</b> để nhận tệp. Tệp thường được lưu trong thư mục Bluetooth hoặc Download của điện thoại.</p>
+<p><b>Nhận tệp từ điện thoại:</b> trên máy tính chọn <b>Receive a File</b> (Nhận tệp) để máy chờ; trên điện thoại mở ảnh → <b>Chia sẻ</b> → <b>Bluetooth</b> → chọn tên máy tính; khi máy tính nhận xong, chọn thư mục lưu → <b>Finish</b>.</p>
+
+<h2>4. Nhiệm vụ 3. Điều khiển thiết bị nhà thông minh bằng điện thoại</h2>
+<p><b>Yêu cầu.</b> Dùng điện thoại kết nối với công tắc thông minh (nối với đèn) và van nước thông minh; điều khiển bật/tắt và hẹn giờ tưới cây.</p>
+<p><b>Bước 1. Cài phần mềm điều khiển:</b> tải ứng dụng của nhà sản xuất thiết bị từ kho ứng dụng chính thức (CH Play, App Store), tạo tài khoản và đăng nhập.</p>
+<p><b>Bước 2. Kết nối mạng cục bộ:</b> lắp đặt thiết bị theo hướng dẫn (việc đấu nối điện phải do người lớn hoặc thợ điện làm); điện thoại kết nối với mạng Wi-Fi trong nhà, bật Bluetooth nếu ứng dụng yêu cầu.</p>
+<p><b>Bước 3. Đăng kí thiết bị lên đám mây:</b> đưa thiết bị vào chế độ ghép nối (thường nhấn giữ nút trên thiết bị đến khi đèn nháy), trong ứng dụng chọn <b>Thêm thiết bị</b>, chọn loại thiết bị, nhập mật khẩu Wi-Fi. Ứng dụng gửi thông tin mạng cho thiết bị và đăng kí thiết bị vào tài khoản trên máy chủ (đám mây) của nhà sản xuất.</p>
+<p><b>Bước 4. Đặt chế độ làm việc:</b> đặt tên thiết bị (Đèn phòng khách, Van tưới cây), bật/tắt thử; đặt <b>hẹn giờ</b> (ví dụ van nước mở lúc 6:00 trong 10 phút) hoặc <b>kịch bản</b> (ví dụ 18:30 tự bật đèn).</p>
+<figure class="hinh"><img src="hinh/tin12-h22-3.svg" width="520" height="290" alt="Bên trái là điện thoại mở ứng dụng điều khiển, có ba dòng: Đèn phòng khách đang bật, Van tưới cây hẹn giờ 6:00, Ổ cắm quạt đang tắt. Điện thoại nối qua Internet tới đám mây là máy chủ của nhà sản xuất; đám mây nối qua Internet xuống bộ định tuyến Wi-Fi trong nhà; bộ định tuyến nối Wi-Fi tới ba thiết bị bên phải: công tắc thông minh nối với đèn, van nước thông minh tưới cây theo giờ, ổ cắm thông minh nối với quạt. Đường nét đứt phía dưới nối điện thoại với thiết bị: Bluetooth hoặc Wi-Fi trực tiếp khi ghép nối lần đầu."><figcaption>Hình 22.3. Điện thoại điều khiển thiết bị nhà thông minh qua Internet và đám mây</figcaption></figure>
+<p>Sau khi đăng kí lên đám mây, lệnh từ điện thoại đi qua Internet tới máy chủ của nhà sản xuất rồi tới thiết bị trong nhà. Vì vậy em có thể điều khiển thiết bị cả khi đang ở xa nhà, miễn là điện thoại và thiết bị đều có Internet.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Kết nối có dây: USB, HDMI, VGA, DisplayPort, Ethernet. Kết nối không dây: Bluetooth (gần), Wi-Fi (mạng cục bộ), qua Internet (từ xa).</li>
+  <li>Nối máy chiếu: cắm cáp HDMI/VGA → chọn nguồn vào (Source) trên máy chiếu → Windows + P chọn chế độ: Chỉ màn hình PC, Nhân bản, Mở rộng, Chỉ màn hình thứ hai.</li>
+  <li>Bluetooth: bật trên cả hai thiết bị → tìm và chọn thiết bị → so mã PIN, xác nhận → gửi tệp (Send a File) / nhận tệp (Receive a File).</li>
+  <li>Nhà thông minh: cài phần mềm điều khiển → kết nối Wi-Fi → đăng kí thiết bị lên đám mây → đặt chế độ làm việc (bật/tắt, hẹn giờ).</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Máy chiếu báo “No signal”: chưa chọn đúng nguồn vào hoặc cáp lỏng. Nhấn Source chọn đúng cổng đang cắm, cắm lại cáp.</li>
+  <li>Chọn nhầm chế độ <b>Mở rộng</b> khi trình chiếu: cửa sổ bài giảng vẫn nằm ở màn hình máy tính, máy chiếu chỉ hiện màn hình nền. Chọn <b>Nhân bản</b> hoặc kéo cửa sổ sang màn hình thứ hai.</li>
+  <li>Không tìm thấy điện thoại khi thêm thiết bị Bluetooth: điện thoại chưa bật Bluetooth hoặc chưa để chế độ cho phép tìm thấy; hai thiết bị để quá xa nhau.</li>
+  <li>Chấp nhận ghép đôi khi mã PIN hai bên khác nhau, hoặc chấp nhận yêu cầu từ thiết bị lạ: có thể bị kẻ xấu kết nối. Chỉ ghép đôi với thiết bị mình biết; tắt Bluetooth khi không dùng.</li>
+  <li>Giữ mật khẩu mặc định cho tài khoản điều khiển nhà thông minh: người khác có thể chiếm quyền điều khiển. Đặt mật khẩu mạnh, không chia sẻ tài khoản.</li>
+</ul></div>
+
+<h2>5. Luyện tập</h2>
+<ol>
+  <li>Thực hành truyền một ảnh từ điện thoại sang máy tính qua Bluetooth.</li>
+  <li>Kết nối hai điện thoại qua Bluetooth và truyền một bộ ảnh từ điện thoại này sang điện thoại kia.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Bật Bluetooth trên cả hai thiết bị (đã ghép đôi ở Nhiệm vụ 2) → trên máy tính chọn <b>Receive a File</b> (Nhận tệp) → trên điện thoại mở ảnh → <b>Chia sẻ</b> → <b>Bluetooth</b> → chọn tên máy tính → máy tính nhận xong, chọn nơi lưu → <b>Finish</b>.</p>
+<p>2. Bật Bluetooth trên hai điện thoại; điện thoại nhận để chế độ cho phép tìm thấy → trên điện thoại gửi chọn <b>Ghép nối thiết bị mới</b>, chọn tên điện thoại nhận, so mã và xác nhận trên cả hai → mở thư viện ảnh, chọn nhiều ảnh → <b>Chia sẻ</b> → <b>Bluetooth</b> → chọn điện thoại nhận → điện thoại nhận chạm <b>Chấp nhận</b>. Bluetooth truyền chậm, chỉ hợp với tệp dung lượng nhỏ.</p></details>
+
+<h2>6. Vận dụng</h2>
+<ol>
+  <li>Thực hành kết nối máy tính với ti vi, máy chiếu hay màn hình LED có hỗ trợ kết nối không dây.</li>
+  <li>Tìm hiểu cách kết nối vòng đeo tay thông minh hoặc đồng hồ thông minh với máy tính, điện thoại.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Kiểm tra thiết bị hiển thị có hỗ trợ chiếu màn hình không dây và đang bật → trên máy tính Windows nhấn <b>Windows + K</b> (hoặc Windows + P → kết nối với màn hình không dây) → chọn tên ti vi/máy chiếu → nhập mã hiện trên màn hình nếu được hỏi → màn hình máy tính hiện lên ti vi; vẫn có thể nhấn Windows + P để chọn Nhân bản hay Mở rộng. Một số ti vi hỗ trợ chiếu từ trình duyệt Chrome: mở menu ba chấm → <b>Truyền</b> (Cast) → chọn thiết bị.</p>
+<p>2. Vòng đeo tay, đồng hồ thông minh thường kết nối với <b>điện thoại</b> qua <b>Bluetooth</b>: cài ứng dụng đi kèm của hãng → bật Bluetooth → trong ứng dụng chọn thêm thiết bị, ghép đôi → đồng hồ đồng bộ giờ, thông báo, tin nhắn; dữ liệu sức khoẻ (bước chân, nhịp tim, giấc ngủ) được lưu trong ứng dụng trên điện thoại hoặc tài khoản đám mây. Một số loại có thêm Wi-Fi, NFC. Muốn xem dữ liệu trên máy tính thường phải đăng nhập tài khoản của hãng trên trình duyệt.</p></details>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kể tên ba loại cáp dùng để kết nối máy tính với thiết bị hiển thị.</li>
+  <li>Cáp VGA khác cáp HDMI ở điểm nào khi trình chiếu video có tiếng?</li>
+  <li>Máy chiếu đã nối cáp nhưng báo “No signal”. Em kiểm tra những gì?</li>
+  <li>Tổ hợp phím nào mở bảng chọn chế độ hiển thị? Nêu bốn chế độ.</li>
+  <li>Muốn trình chiếu ở máy chiếu và xem ghi chú riêng ở màn hình máy tính thì chọn chế độ nào?</li>
+  <li>Bước đầu tiên để kết nối điện thoại với máy tính qua Bluetooth là gì?</li>
+  <li>Vì sao cần so mã PIN trên hai thiết bị trước khi xác nhận ghép đôi?</li>
+  <li>Muốn dùng điện thoại điều khiển công tắc thông minh qua Internet, cần làm những bước nào?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>HDMI, VGA, DisplayPort (hoặc USB-C có hỗ trợ xuất hình).</li>
+  <li>VGA chỉ truyền hình ảnh (dạng tương tự), không truyền âm thanh nên phải nối thêm cáp âm thanh; HDMI truyền cả hình ảnh và âm thanh số.</li>
+  <li>Cáp đã cắm chặt chưa; đã nhấn Source/Input chọn đúng nguồn vào chưa; trên máy tính đã nhấn Windows + P chọn chế độ có màn hình thứ hai chưa.</li>
+  <li>Windows + P. Chỉ màn hình PC, Nhân bản, Mở rộng, Chỉ màn hình thứ hai.</li>
+  <li>Mở rộng (Extend).</li>
+  <li>Bật Bluetooth trên cả hai thiết bị (điện thoại để chế độ cho phép tìm thấy).</li>
+  <li>Để chắc chắn đang ghép đôi đúng thiết bị của mình, tránh kết nối nhầm với thiết bị lạ.</li>
+  <li>Cài phần mềm điều khiển của nhà sản xuất → kết nối mạng Wi-Fi → đưa thiết bị vào chế độ ghép nối, thêm và đăng kí thiết bị lên đám mây → đặt chế độ làm việc (bật/tắt, hẹn giờ).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai21.html">← Bài 21. Hội thảo hướng nghiệp</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 22 ›</a>
+  <a href="tin12-bai23.html">Bài 23. Chuẩn bị xây dựng trang web →</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 13. Khái niệm, vai trò của CSS – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 13</small>Khái niệm, vai trò của CSS</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, và bài giảng của thầy. Số hiệu hình trên trang này do trang web đánh, có thể khác SGK.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết CSS là gì và đặc điểm của ngôn ngữ CSS.</li>
+  <li>Đọc và viết được mẫu định dạng CSS gồm bộ chọn và vùng mô tả.</li>
+  <li>Phân biệt được ba cách thiết lập CSS: CSS trong, CSS ngoài, CSS nội tuyến.</li>
+  <li>Hiểu được vai trò và ý nghĩa của CSS trong việc trình bày trang web.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Một trang web có mười tiêu đề <code>&lt;h2&gt;</code>, em muốn tất cả đều có chữ màu đỏ và căn giữa. Nếu phải định dạng riêng từng tiêu đề thì sẽ gặp khó khăn gì? Có cách nào định dạng <b>một lần</b> rồi áp dụng cho mọi tiêu đề <code>&lt;h2&gt;</code> không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Định dạng từng tiêu đề thì phải viết lặp lại mười lần cùng một nội dung định dạng; mã dài, dễ sót, và khi muốn đổi màu khác lại phải sửa đủ mười chỗ. Với CSS, em chỉ viết <b>một mẫu định dạng</b> cho bộ chọn <code>h2</code>; mọi tiêu đề <code>&lt;h2&gt;</code> trong trang đều được trình bày theo mẫu đó, muốn đổi chỉ cần sửa một chỗ.</p></details></div>
+
+<h2>1. Khái niệm mẫu định dạng CSS</h2>
+<div class="hoat-dong"><b>Hoạt động 1. So sánh hai cách định dạng.</b> Quan sát hai đoạn mã cùng tạo ra ba tiêu đề màu đỏ, căn giữa.
+<p><b>Cách 1</b> – định dạng ngay trong từng thẻ:</p>
+<pre><code>&lt;h2 style&#61;"color: red; text-align: center;"&gt;Mở đầu&lt;/h2&gt;
+&lt;h2 style&#61;"color: red; text-align: center;"&gt;Nội dung&lt;/h2&gt;
+&lt;h2 style&#61;"color: red; text-align: center;"&gt;Kết luận&lt;/h2&gt;</code></pre>
+<p><b>Cách 2</b> – viết một mẫu định dạng chung trong phần <code>&lt;head&gt;</code>:</p>
+<pre><code>&lt;style&gt;
+  h2 {
+    color: red;
+    text-align: center;
+  }
+&lt;/style&gt;
+...
+&lt;h2&gt;Mở đầu&lt;/h2&gt;
+&lt;h2&gt;Nội dung&lt;/h2&gt;
+&lt;h2&gt;Kết luận&lt;/h2&gt;</code></pre>
+Em có nhận xét gì về hai cách trên?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Cách 1 lặp lại cùng một định dạng ở mọi thẻ, nội dung và hình thức trộn lẫn với nhau, sửa định dạng phải sửa từng thẻ.</p>
+<p>Cách 2 tách riêng phần định dạng: mẫu <code>h2 {...}</code> được định nghĩa <b>một lần</b> và tự áp dụng cho <b>mọi</b> phần tử <code>&lt;h2&gt;</code>. Mã HTML gọn, chỉ còn nội dung; đổi màu chỉ cần sửa một dòng. Đó chính là cách làm của CSS.</p></details></div>
+
+<p><b>CSS</b> (Cascading Style Sheets – tạm dịch: <b>bảng mẫu định dạng xếp chồng</b>) là tập hợp các <b>mẫu định dạng</b> được viết độc lập với mã nguồn HTML của trang web và dùng để định dạng cho các phần tử HTML tương ứng.</p>
+<p><b>Đặc điểm của CSS:</b></p>
+<ul>
+  <li>CSS là một <b>ngôn ngữ riêng</b>, có cú pháp riêng, độc lập với HTML.</li>
+  <li>Mẫu định dạng được <b>định nghĩa một lần, sử dụng nhiều lần</b>: một mẫu áp dụng cho mọi phần tử phù hợp, có thể dùng chung cho nhiều trang web.</li>
+  <li><b>HTML</b> hướng đến <b>nội dung và cấu trúc</b> của trang web; <b>CSS</b> tập trung vào <b>trình bày bố cục và hình thức</b> (phông chữ, màu sắc, khoảng cách, khung viền,...).</li>
+</ul>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Ngôn ngữ CSS có phải là HTML không?</li>
+  <li>Các mẫu định dạng CSS thường được mô tả như thế nào: trong một bảng, phải viết trên một hàng, hay có thể viết trên nhiều hàng?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Không. CSS là ngôn ngữ riêng, có cú pháp riêng, dùng để định dạng; HTML dùng để mô tả nội dung và cấu trúc trang web. Hai ngôn ngữ phối hợp với nhau.</p>
+<p>2. Mẫu định dạng CSS <b>có thể viết trên nhiều hàng</b> (cũng có thể viết trên một hàng). Trình duyệt bỏ qua dấu cách và xuống dòng thừa, nên viết mỗi khai báo một dòng cho dễ đọc.</p></details>
+
+<h2>2. Cấu trúc CSS</h2>
+<h3>a) Cấu trúc tổng quát của mẫu định dạng</h3>
+<p>Mỗi mẫu định dạng CSS gồm hai phần: <b>bộ chọn</b> (selector) và <b>vùng mô tả</b> (declaration block) đặt trong cặp ngoặc nhọn.</p>
+<pre><code>bộ_chọn {
+  thuộc_tính_1: giá_trị_1;
+  thuộc_tính_2: giá_trị_2;
+  ...
+}</code></pre>
+<ul>
+  <li><b>Bộ chọn</b> chỉ ra phần tử được định dạng. Ở bài này bộ chọn là tên thẻ HTML, ví dụ <code>h1</code>, <code>p</code>, <code>body</code>.</li>
+  <li><b>Vùng mô tả</b> gồm một hoặc nhiều khai báo dạng <code>thuộc tính: giá trị;</code>. Giữa thuộc tính và giá trị là dấu hai chấm, mỗi khai báo kết thúc bằng dấu chấm phẩy.</li>
+  <li>Bộ chọn có thể gồm <b>nhiều thẻ</b>, viết cách nhau bởi dấu phẩy: các thẻ đó dùng chung một định dạng.</li>
+  <li>Chú thích trong CSS đặt giữa <code>/*</code> và <code>*/</code>; trình duyệt bỏ qua phần chú thích.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin12-h13-1.svg" width="520" height="240" alt="Khung mã CSS gồm bốn dòng: h1 {, color: red;, text-align: center;, }. Mũi tên chỉ h1 ghi Bộ chọn (selector), chọn phần tử cần định dạng. Ngoặc bên phải bao phần trong cặp ngoặc nhọn ghi Vùng mô tả (declaration block). Hai mũi tên phía trên chỉ chữ color ghi thuộc tính và chữ red ghi giá trị. Dòng chú thích: mỗi khai báo có dạng thuộc tính: giá trị; các khai báo đặt trong cặp ngoặc nhọn, cách nhau bởi dấu chấm phẩy."><figcaption>Hình 13.1. Cấu trúc một mẫu định dạng CSS</figcaption></figure>
+
+<p><b>Ví dụ.</b></p>
+<pre><code>h1 {color: red;}                 /* một thuộc tính */
+
+h1 {                             /* nhiều thuộc tính */
+  color: red;
+  border: 2px solid blue;
+  font-family: Tahoma;
+}
+
+h1, h2, h3 {color: red;}         /* nhiều bộ chọn dùng chung định dạng */</code></pre>
+<p>Mẫu thứ hai làm cho mọi tiêu đề <code>&lt;h1&gt;</code> có chữ đỏ, phông Tahoma và khung viền xanh nét liền dày 2 điểm ảnh (2px).</p>
+
+<h3>b) Các cách thiết lập CSS</h3>
+<p><b>CSS trong</b> (internal CSS): các mẫu định dạng đặt giữa cặp thẻ <code>&lt;style&gt;...&lt;/style&gt;</code> nằm trong phần tử <code>&lt;head&gt;</code> của tệp HTML.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;CSS trong&lt;/title&gt;
+  &lt;style&gt;
+    h1 {color: red; text-align: center;}
+    p {color: blue;}
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Lịch sử CSS&lt;/h1&gt;
+  &lt;p&gt;CSS ra đời năm 1996.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p><b>CSS ngoài</b> (external CSS): các mẫu định dạng ghi trong một <b>tệp riêng có phần mở rộng .css</b> (không có thẻ <code>&lt;style&gt;</code>). Mỗi trang web muốn dùng tệp này thì đặt một thẻ <code>&lt;link&gt;</code> trong phần tử <code>&lt;head&gt;</code>:</p>
+<pre><code>/* Tệp kieu.css */
+h1 {color: red; text-align: center;}
+p {color: blue;}</code></pre>
+<pre><code>&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;CSS ngoài&lt;/title&gt;
+  &lt;link rel="stylesheet" href="kieu.css"&gt;
+&lt;/head&gt;</code></pre>
+<p><b>CSS nội tuyến</b> (inline CSS): các khai báo viết ngay trong thuộc tính <code>style</code> của một thẻ HTML, chỉ có tác dụng với chính thẻ đó:</p>
+<pre><code>&lt;p style&#61;"color: red; font-size: 20px;"&gt;Đoạn văn chữ đỏ.&lt;/p&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h13-2.svg" width="520" height="330" alt="Ba cột. a) CSS trong: tệp trang.html có phần head chứa thẻ style với các mẫu h1 và p; đặt trong thẻ style ở phần head, áp dụng cho một trang web. b) CSS ngoài: tệp kieu.css có mũi tên tới ba tệp trang1.html, trang2.html, trang3.html; mỗi trang dùng thẻ link rel=stylesheet href=kieu.css; áp dụng cho nhiều trang web. c) CSS nội tuyến: thẻ p có thuộc tính style ghi color: red; viết trong thuộc tính style của một thẻ, chỉ áp dụng cho thẻ chứa nó."><figcaption>Hình 13.2. Ba cách thiết lập CSS</figcaption></figure>
+
+<div class="bang"><table>
+  <tr><th></th><th>CSS trong</th><th>CSS ngoài</th><th>CSS nội tuyến</th></tr>
+  <tr><td><b>Vị trí</b></td><td>Giữa cặp thẻ <code>&lt;style&gt;</code> trong phần tử <code>&lt;head&gt;</code></td><td>Trong tệp .css riêng; trang HTML liên kết tới bằng thẻ <code>&lt;link&gt;</code></td><td>Trong thuộc tính <code>style</code> của thẻ HTML</td></tr>
+  <tr><td><b>Phạm vi</b></td><td>Trang web chứa nó</td><td>Mọi trang web có liên kết tới tệp .css</td><td>Chỉ thẻ chứa nó</td></tr>
+  <tr><td><b>Nhận xét</b></td><td>Tạo, sửa nhanh; định dạng thống nhất trong một trang</td><td>Tạo, sửa nhanh; định dạng thống nhất cho nhiều trang, cả website</td><td>Phải viết lặp lại ở từng thẻ, sửa chậm, dễ thiếu thống nhất</td></tr>
+</table></div>
+<p class="trang-sgk">Ghi chú: trong thẻ <code>&lt;link&gt;</code> có thể thêm <code>type="text/css"</code>; với HTML5 thuộc tính này không bắt buộc. Tên tệp .css trong thuộc tính href viết theo đường dẫn tương đối như liên kết ở Bài 10, ví dụ <code>css/kieu.css</code> nếu tệp nằm trong thư mục con css.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Nếu muốn thiết lập CSS để áp dụng cho toàn bộ một tệp HTML thì làm thế nào?</li>
+  <li>Nếu muốn thiết lập CSS để có thể áp dụng đồng thời cho nhiều trang web thì làm thế nào?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Dùng <b>CSS trong</b>: viết các mẫu định dạng giữa cặp thẻ <code>&lt;style&gt;...&lt;/style&gt;</code> và đặt trong phần tử <code>&lt;head&gt;</code> của trang đó. (Dùng CSS ngoài cho một trang cũng được.)</p>
+<p>2. Dùng <b>CSS ngoài</b>: viết các mẫu vào một tệp .css, rồi ở phần <code>&lt;head&gt;</code> của từng trang thêm <code>&lt;link rel="stylesheet" href="kieu.css"&gt;</code>.</p></details>
+
+<h2>3. Vai trò, ý nghĩa của CSS</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Thảo luận.</b> Một website trường học có 50 trang dùng chung tệp kieu.css. Nhà trường muốn đổi màu chữ mọi tiêu đề từ xanh sang đỏ. Nếu dùng CSS ngoài thì cần sửa bao nhiêu chỗ? Nếu mỗi tiêu đề đều định dạng bằng CSS nội tuyến thì sao?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Dùng CSS ngoài: chỉ sửa <b>một dòng</b> trong tệp kieu.css, cả 50 trang đổi theo. Dùng CSS nội tuyến: phải mở cả 50 trang, sửa từng thẻ tiêu đề; mất thời gian và dễ bỏ sót.</p></details></div>
+<p><b>Vai trò, ý nghĩa của CSS:</b></p>
+<ul>
+  <li><b>Thiết lập một lần, dùng nhiều lần</b>, cho nhiều phần tử và nhiều trang web: tiết kiệm thời gian, mã HTML ngắn gọn.</li>
+  <li><b>Thống nhất</b>: định dạng một kiểu chung cho toàn bộ trang web hoặc cả website, trông chuyên nghiệp.</li>
+  <li><b>Tách nội dung (HTML) và hình thức (CSS)</b>: có thể thiết kế phần trình bày độc lập; nhiều người cùng làm việc thuận tiện.</li>
+  <li><b>Dễ bảo trì, nâng cấp</b>: khi đổi hình thức trang web chỉ cần sửa CSS, không ảnh hưởng đến nội dung.</li>
+</ul>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Nếu muốn tất cả các đoạn văn bản của trang web có chữ màu xanh dương (blue) thì cần thiết lập mẫu định dạng CSS như thế nào?</li>
+  <li>Giải thích ý nghĩa của mẫu định dạng <code>h1, h2, h3 {border: 2px solid red;}</code>.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Các đoạn văn bản là phần tử <code>&lt;p&gt;</code>:</p>
+<pre><code>p {
+  color: blue;
+}</code></pre>
+<p>2. Các tiêu đề <code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code>, <code>&lt;h3&gt;</code> có cùng định dạng: khung viền nét liền (solid), màu đỏ, độ dày 2px.</p></details>
+
+<div class="ghi-nho"><ul>
+  <li>CSS là tập hợp các mẫu định dạng viết độc lập với HTML, dùng để định dạng các phần tử HTML. HTML lo nội dung, cấu trúc; CSS lo hình thức, bố cục.</li>
+  <li>Mẫu định dạng: <code>bộ_chọn {thuộc_tính: giá_trị; ...}</code>. Nhiều bộ chọn cách nhau bởi dấu phẩy.</li>
+  <li>CSS trong: thẻ <code>&lt;style&gt;</code> trong <code>&lt;head&gt;</code>. CSS ngoài: tệp .css + thẻ <code>&lt;link rel="stylesheet" href="..."&gt;</code>. CSS nội tuyến: thuộc tính <code>style</code> của một thẻ.</li>
+  <li>CSS giúp định dạng nhanh, thống nhất, tách nội dung với hình thức, dễ bảo trì và nâng cấp.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Dùng dấu bằng thay dấu hai chấm (<code>color = red;</code>) hoặc quên dấu chấm phẩy giữa hai khai báo: trình duyệt bỏ qua khai báo sai, định dạng không có tác dụng.</li>
+  <li>Thiếu ngoặc nhọn đóng <code>}</code>: các mẫu viết sau đó bị đọc sai.</li>
+  <li>Viết thẻ <code>&lt;style&gt;</code> vào trong tệp .css: tệp CSS ngoài chỉ chứa các mẫu định dạng.</li>
+  <li>Đặt sai tên hoặc sai đường dẫn tệp trong <code>href</code> của thẻ <code>&lt;link&gt;</code>: trang web không nhận được định dạng.</li>
+  <li>Viết <code>h1 h2 {...}</code> khi muốn định dạng cả h1 và h2: phải có dấu phẩy, <code>h1, h2 {...}</code> (không có dấu phẩy là bộ chọn khác, sẽ học ở Bài 15).</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Ngôn ngữ định dạng CSS chính là ngôn ngữ HTML, đúng hay sai?</li>
+  <li>Khẳng định sau đúng hay sai: chỉ cần thay đổi thông tin của một tệp CSS có thể làm thay đổi định dạng của nhiều trang web, thậm chí cả một website.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. <b>Sai.</b> CSS là ngôn ngữ độc lập với HTML. HTML định hình nội dung, cấu trúc; CSS lo trình bày, hình thức. Hai ngôn ngữ phối hợp với nhau để tạo trang web.</p>
+<p>2. <b>Đúng.</b> Tệp CSS ngoài quy định định dạng cho mọi trang web có liên kết tới nó, nên sửa tệp này thì tất cả các trang đó (có thể là cả website) đổi định dạng theo.</p></details>
+
+<h2>5. Vận dụng</h2>
+<p><b>1.</b> Các phần mềm soạn thảo văn bản (như Word) có chức năng tạo các <b>kiểu định dạng</b> (Style) để áp dụng cho các đoạn văn bản. Hãy nêu sự giống nhau giữa Style trong phần mềm soạn thảo văn bản và CSS của trang web.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ul>
+  <li>Đều là các <b>mẫu định dạng có sẵn</b>, đặt tên một lần rồi áp dụng cho nhiều phần tử (đoạn văn, tiêu đề,...) của văn bản.</li>
+  <li>Đều giúp văn bản có <b>phong cách trình bày thống nhất</b>; sửa mẫu thì mọi phần áp dụng mẫu đổi theo.</li>
+  <li>Đều cho phép người dùng <b>tự tạo kiểu định dạng</b> theo ý thích (phông, cỡ, màu chữ, khoảng cách, căn lề,...).</li>
+  <li>Đều tách nội dung với hình thức: Heading 1, Heading 2 trong Word giống như các thẻ h1, h2 được định dạng bằng CSS.</li>
+</ul></details>
+
+<p><b>2.</b> Tạo trang web giới thiệu “Lịch sử CSS” (dựa vào bài đọc thêm trong SGK) và định dạng bằng CSS: nền trang màu xanh nhạt; nội dung đặt trong một khung viền xanh rộng 80% ở giữa trang; đoạn văn thụt đầu dòng 15px và căn đều hai bên.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Tệp <b>lich-su-css.html</b> (dùng CSS trong):</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Lịch sử CSS&lt;/title&gt;
+  &lt;style&gt;
+    body {
+      background-color: powderblue;
+    }
+    div {
+      width: 80%;
+      margin: auto;
+      padding: 20px;
+      border: 2px solid blue;
+    }
+    p {
+      text-indent: 15px;
+      text-align: justify;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;h1&gt;Lịch sử CSS&lt;/h1&gt;
+    &lt;p&gt;Ý tưởng về CSS do kĩ sư người Na Uy Håkon Wium Lie đưa ra năm 1994,
+    khi làm việc cùng Tim Berners-Lee tại CERN.&lt;/p&gt;
+    &lt;p&gt;Phiên bản CSS1 ra đời năm 1996, CSS2 năm 1998. Từ CSS3, CSS được
+    phát triển thành nhiều mô-đun riêng.&lt;/p&gt;
+    &lt;p&gt;Tổ chức W3C chịu trách nhiệm phát triển các chuẩn HTML và CSS.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h13-3.svg" width="520" height="330" alt="Cửa sổ trình duyệt mở tệp lich-su-css.html. Nền trang màu xanh nhạt powderblue. Ở giữa là khung viền xanh dương bao nội dung: tiêu đề Lịch sử CSS in đậm, cỡ lớn; ba đoạn văn thụt đầu dòng: Ý tưởng về CSS do kĩ sư người Na Uy Håkon Wium Lie đưa ra năm 1994, khi làm việc cùng Tim Berners-Lee tại CERN; Phiên bản CSS1 ra đời năm 1996, CSS2 năm 1998, từ CSS3 CSS được phát triển thành nhiều mô-đun riêng; Tổ chức W3C chịu trách nhiệm phát triển các chuẩn HTML và CSS. Dòng ghi chú: width 80%, margin auto."><figcaption>Hình 13.3. Kết quả hiển thị trang Lịch sử CSS (hình mô phỏng)</figcaption></figure>
+<p>Muốn dùng CSS ngoài: chép ba mẫu định dạng (không có thẻ <code>&lt;style&gt;</code>) vào tệp <b>kieu.css</b> đặt cùng thư mục, rồi thay khối <code>&lt;style&gt;...&lt;/style&gt;</code> bằng <code>&lt;link rel="stylesheet" href="kieu.css"&gt;</code>. Các thuộc tính width, margin, padding, border sẽ học kĩ ở Bài 16.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>CSS là viết tắt của cụm từ nào? CSS dùng để làm gì?</li>
+  <li>Nêu ba đặc điểm của CSS.</li>
+  <li>Một mẫu định dạng CSS gồm những phần nào? Trong mẫu <code>p {color: blue;}</code>, đâu là bộ chọn, thuộc tính, giá trị?</li>
+  <li>Muốn ba loại tiêu đề h1, h2, h3 có cùng định dạng thì viết bộ chọn thế nào?</li>
+  <li>CSS trong được đặt ở đâu trong tệp HTML?</li>
+  <li>Viết thẻ liên kết trang HTML với tệp CSS ngoài tên kieu.css. Thẻ đó đặt ở đâu?</li>
+  <li>CSS nội tuyến có phạm vi tác dụng thế nào? Vì sao không nên lạm dụng?</li>
+  <li>Nêu ít nhất ba lợi ích của việc dùng CSS.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Cascading Style Sheets. Dùng để định dạng (trình bày hình thức, bố cục) cho các phần tử HTML của trang web.</li>
+  <li>Là ngôn ngữ riêng, độc lập với HTML; định nghĩa một lần, dùng nhiều lần; HTML lo nội dung, cấu trúc còn CSS lo trình bày, hình thức.</li>
+  <li>Gồm bộ chọn và vùng mô tả (các khai báo thuộc tính: giá trị). Bộ chọn: <code>p</code>; thuộc tính: <code>color</code>; giá trị: <code>blue</code>.</li>
+  <li><code>h1, h2, h3 {...}</code> – các thẻ cách nhau bởi dấu phẩy.</li>
+  <li>Giữa cặp thẻ <code>&lt;style&gt;...&lt;/style&gt;</code> nằm trong phần tử <code>&lt;head&gt;</code>.</li>
+  <li><code>&lt;link rel="stylesheet" href="kieu.css"&gt;</code>, đặt trong phần tử <code>&lt;head&gt;</code> của trang.</li>
+  <li>Chỉ tác dụng với chính thẻ chứa nó. Phải viết lặp lại ở từng thẻ, trộn định dạng vào nội dung, khó sửa và khó thống nhất.</li>
+  <li>Định dạng nhanh (một lần dùng nhiều lần); thống nhất cho cả trang, cả website; tách nội dung với hình thức; dễ bảo trì, nâng cấp.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai12.html">← Bài 12. Tạo biểu mẫu</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 13 ›</a>
+  <a href="tin12-bai14.html">Bài 14. Định dạng văn bản bằng CSS →</a>
+</nav>
+</main>
+</body>
+</html>

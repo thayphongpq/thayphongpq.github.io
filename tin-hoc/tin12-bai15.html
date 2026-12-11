@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 15. Tạo màu cho chữ và nền – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 15</small>Tạo màu cho chữ và nền</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, và bài giảng của thầy. Số hiệu bảng, hình trên trang này do trang web đánh, có thể khác SGK.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết các cách biểu diễn màu trong CSS: hệ màu RGB, mã hexa, hệ màu HSL và tên màu.</li>
+  <li>Thiết lập được màu chữ, màu nền, màu khung viền cho các phần tử HTML.</li>
+  <li>Hiểu và sử dụng được bộ chọn là tổ hợp các phần tử có quan hệ: <code>E F</code>, <code>E &gt; F</code>, <code>E + F</code>, <code>E ~ F</code>.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Ba mẫu định dạng sau có cho cùng một màu chữ không? Em có nhận xét gì?
+<pre><code>h1 {color: rgb(128, 0, 128);}
+h1 {color: #800080;}
+h1 {color: hsl(300, 100%, 25.1%);}</code></pre>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Có, cả ba đều là <b>màu tím</b> (purple). Cùng một màu có thể được biểu diễn theo nhiều cách: theo hệ màu RGB bằng hàm <code>rgb()</code>, bằng mã hexa <code>#rrggbb</code> (cũng là RGB, viết ở hệ 16), hoặc theo hệ màu HSL bằng hàm <code>hsl()</code>. Viết <code>color: purple;</code> cũng cho đúng màu này.</p></details></div>
+
+<h2>1. Hệ thống màu của CSS</h2>
+<h3>a) Hệ màu RGB</h3>
+<p>Mỗi màu được pha từ ba màu cơ bản <b>Red</b> (đỏ), <b>Green</b> (xanh lục), <b>Blue</b> (xanh lam). Mỗi thành phần nhận giá trị nguyên từ <b>0 đến 255</b> (8 bit), nên có tất cả 256 × 256 × 256 = 2<sup>24</sup> = <b>16 777 216</b> màu.</p>
+<div class="bang"><table>
+  <tr><th>Cách viết</th><th>Ý nghĩa</th><th>Ví dụ (màu cam)</th></tr>
+  <tr><td><code>rgb(r, g, b)</code></td><td>r, g, b là số nguyên từ 0 đến 255</td><td><code>rgb(255, 165, 0)</code></td></tr>
+  <tr><td><code>rgb(r%, g%, b%)</code></td><td>Mỗi thành phần tính theo phần trăm của 255</td><td><code>rgb(100%, 65%, 0%)</code> (gần đúng)</td></tr>
+  <tr><td><code>#rrggbb</code></td><td>Mỗi thành phần viết bằng 2 chữ số hệ 16, từ 00 đến FF</td><td><code>#FFA500</code></td></tr>
+</table></div>
+<p>Ví dụ đổi sang hệ 16: 255 = FF, 165 = A5, 0 = 00, nên rgb(255, 165, 0) = #FFA500. Mã hexa không phân biệt chữ hoa, chữ thường; khi mỗi cặp gồm hai chữ số giống nhau có thể viết gọn 3 chữ số, ví dụ <code>#F00</code> = <code>#FF0000</code> (đỏ).</p>
+<p class="trang-sgk">Mở rộng: hàm <code>rgba(r, g, b, a)</code> thêm độ trong suốt a từ 0 (trong suốt hoàn toàn) đến 1 (không trong suốt), ví dụ <code>rgba(255, 0, 0, 0.5)</code> là màu đỏ trong suốt một nửa.</p>
+
+<h3>b) Hệ màu HSL</h3>
+<p>Màu được tạo từ ba yếu tố:</p>
+<ul>
+  <li><b>Hue</b> (vùng màu): góc trên vòng tròn màu, từ 0 đến 360; 0 là đỏ, 120 là xanh lục, 240 là xanh lam.</li>
+  <li><b>Saturation</b> (độ bão hoà, độ đậm đặc của màu): từ 0% đến 100%; 0% màu biến mất thành xám, 100% màu đầy đủ nhất.</li>
+  <li><b>Lightness</b> (độ sáng): từ 0% đến 100%; 0% là đen, 100% là trắng, 50% cho màu “chuẩn” nhất.</li>
+</ul>
+<p>Cách viết: <code>hsl(hue, saturation%, lightness%)</code>, ví dụ <code>hsl(0, 100%, 50%)</code> là màu đỏ.</p>
+<figure class="hinh"><img src="hinh/tin12-h15-1.svg" width="520" height="280" alt="Bên trái là vòng tròn màu Hue từ 0 đến 360: 0 red ở trên cùng, theo chiều kim đồng hồ là 60 yellow, 120 lime, 180 cyan ở dưới cùng, 240 blue, 300 magenta. Bên phải là thanh Saturation – độ bão hoà chuyển từ xám (0%) sang đỏ đậm nhất (100%), và thanh Lightness – độ sáng chuyển từ đen (0%) qua đỏ chuẩn (50%) tới trắng (100%). Dưới ghi hsl(0, 100%, 50%) = red và hsl(240, 100%, 50%) = blue."><figcaption>Hình 15.1. Hệ màu HSL</figcaption></figure>
+
+<h3>c) Các tên màu có sẵn</h3>
+<p>CSS cho phép dùng tên màu tiếng Anh: CSS2 có 16 tên màu cơ bản (CSS2.1 thêm orange thành 17 màu); CSS3 mở rộng lên khoảng 140 tên màu, ví dụ <code>powderblue</code>, <code>tomato</code>, <code>gold</code>, <code>pink</code>, <code>brown</code>.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Các màu cơ bản red, yellow, green (lime), cyan, blue, magenta được thể hiện bằng hàm hsl như thế nào?</li>
+  <li>Trong hệ màu RGB có bao nhiêu màu thuộc màu xám (kể cả đen và trắng)?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Các màu này đều có độ bão hoà 100%, độ sáng 50%, chỉ khác nhau vùng màu (cách nhau 60):</p>
+<div class="bang"><table>
+  <tr><th>Màu</th><th>RGB</th><th>Hexa</th><th>HSL</th></tr>
+  <tr><td>red</td><td>rgb(255, 0, 0)</td><td>#FF0000</td><td>hsl(0, 100%, 50%)</td></tr>
+  <tr><td>yellow</td><td>rgb(255, 255, 0)</td><td>#FFFF00</td><td>hsl(60, 100%, 50%)</td></tr>
+  <tr><td>lime</td><td>rgb(0, 255, 0)</td><td>#00FF00</td><td>hsl(120, 100%, 50%)</td></tr>
+  <tr><td>cyan (aqua)</td><td>rgb(0, 255, 255)</td><td>#00FFFF</td><td>hsl(180, 100%, 50%)</td></tr>
+  <tr><td>blue</td><td>rgb(0, 0, 255)</td><td>#0000FF</td><td>hsl(240, 100%, 50%)</td></tr>
+  <tr><td>magenta (fuchsia)</td><td>rgb(255, 0, 255)</td><td>#FF00FF</td><td>hsl(300, 100%, 50%)</td></tr>
+</table></div>
+<p class="trang-sgk">Lưu ý: trong CSS, tên <code>green</code> là màu xanh lục tối rgb(0, 128, 0); màu xanh lục tươi rgb(0, 255, 0) có tên là <code>lime</code>.</p>
+<p>2. Màu xám có ba giá trị R, G, B bằng nhau: rgb(0, 0, 0) (đen), rgb(1, 1, 1), ..., rgb(255, 255, 255) (trắng). Vì mỗi giá trị có 256 khả năng nên có <b>256</b> màu xám.</p></details>
+
+<h3>d) Thiết lập màu cho chữ, nền và khung viền</h3>
+<div class="bang"><table>
+  <tr><th>Thuộc tính</th><th>Ý nghĩa</th><th>Ví dụ</th></tr>
+  <tr><td><code>color</code></td><td>Màu chữ</td><td><code>color: navy;</code></td></tr>
+  <tr><td><code>background-color</code></td><td>Màu nền của phần tử</td><td><code>background-color: #FFFFE0;</code></td></tr>
+  <tr><td><code>border</code></td><td>Khung viền: độ dày, kiểu nét, màu</td><td><code>border: 2px solid teal;</code></td></tr>
+</table></div>
+<pre><code>body {color: navy; background-color: #FFFFE0;}
+p {border: 2px solid teal;}
+strong {color: white; background-color: red;}</code></pre>
+<p>Trang có nền vàng nhạt, chữ xanh đậm; mỗi đoạn văn có khung viền xanh mòng két; các chữ in đậm có chữ trắng trên nền đỏ.</p>
+<p class="trang-sgk">Lưu ý: thuộc tính <code>color</code> được kế thừa. Thuộc tính <code>border</code> <b>không có tính kế thừa</b>: khung viền của p không tự xuất hiện quanh strong, em bên trong. <code>background-color</code> cũng không kế thừa, nhưng nền mặc định của phần tử con là trong suốt nên ta vẫn nhìn thấy nền của phần tử cha.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Sửa CSS ở ví dụ trên để cụm từ in đậm có nền vàng và khung viền màu đỏ.</li>
+  <li>Đổi khung viền của p thành nét đứt màu tím. Các phần tử con của p có được kế thừa khung viền này không?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<pre><code>strong {color: red; background-color: yellow; border: 1px solid red;}
+p {border: 2px dashed purple;}</code></pre>
+<p>Khung viền chỉ bao quanh mỗi đoạn văn; các phần tử con (strong, em) không có khung viền này, vì <code>border</code> không kế thừa. Phần tử con chỉ có khung khi có mẫu border riêng, như mẫu strong ở trên.</p></details>
+
+<h2>2. Bộ chọn là tổ hợp các phần tử có quan hệ</h2>
+<p>Trong cây HTML, giữa các phần tử có quan hệ <b>cha – con</b>, <b>tổ tiên – con cháu</b> và <b>anh em</b> (cùng một phần tử cha). CSS cho phép viết bộ chọn theo các quan hệ này. Trong cả bốn trường hợp, mẫu định dạng được áp dụng cho phần tử <b>F</b> (phần tử đứng cuối bộ chọn).</p>
+<div class="bang"><table>
+  <tr><th>Bộ chọn</th><th>Quan hệ</th><th>Áp dụng cho</th></tr>
+  <tr><td><code>E F</code> (dấu cách)</td><td>Con cháu</td><td>Mọi F là con hoặc cháu (ở cấp bất kì) của E</td></tr>
+  <tr><td><code>E &gt; F</code></td><td>Cha con trực tiếp</td><td>Mọi F là con trực tiếp của E</td></tr>
+  <tr><td><code>E + F</code></td><td>Anh em liền kề</td><td>F đứng <b>ngay sau</b> E, cùng phần tử cha với E</td></tr>
+  <tr><td><code>E ~ F</code></td><td>Anh em</td><td>Mọi F đứng sau E (không cần liền kề), cùng phần tử cha với E</td></tr>
+</table></div>
+
+<div class="hoat-dong"><b>Hoạt động. Quan sát ví dụ.</b> Cho đoạn mã:
+<pre><code>&lt;h1&gt;Lịch sử World Wide Web&lt;/h1&gt;
+&lt;p&gt;Năm 1989, &lt;em&gt;nhà khoa học&lt;/em&gt; &lt;strong&gt;Tim Berners-Lee&lt;/strong&gt;
+đề xuất ý tưởng World Wide Web khi làm việc tại &lt;strong&gt;CERN&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Trang web đầu tiên ra đời năm 1991.&lt;/p&gt;</code></pre>
+và mẫu định dạng <code>em ~ strong {color: red;}</code>. Những chữ nào có màu đỏ?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Trong đoạn văn thứ nhất, sau em có hai phần tử anh em strong là “Tim Berners-Lee” và “CERN”, nên <b>cả hai</b> có màu đỏ. Chữ “nhà khoa học” (em) không đổi màu, vì mẫu chỉ áp dụng cho strong.</p></details></div>
+<figure class="hinh"><img src="hinh/tin12-h15-2.svg" width="520" height="360" alt="Cây phần tử: body có ba con h1, p①, p②; p① có ba con em, strong①, strong②. Thứ tự anh em trong p①: em, strong①, strong②; trong body: h1, p①, p②. Bảng: p strong, quan hệ con hoặc cháu, chọn strong① và strong②; p > strong, con trực tiếp, chọn strong① và strong②; em + strong, anh em liền ngay sau, chọn strong①; em ~ strong, anh em đứng sau, chọn strong① và strong②; h1 + p, anh em liền ngay sau, chọn p①; h1 ~ p, anh em đứng sau, chọn p① và p②. Quy tắc chung: mẫu định dạng áp dụng cho phần tử đứng cuối bộ chọn."><figcaption>Hình 15.2. Cây phần tử của ví dụ và các phần tử được chọn (strong① là Tim Berners-Lee, strong② là CERN)</figcaption></figure>
+
+<p><b>Câu hỏi.</b> Trong ví dụ trên, nếu thay mẫu <code>em ~ strong</code> bằng:</p>
+<ol>
+  <li><code>p &gt; strong</code> thì kết quả thế nào?</li>
+  <li><code>em + strong</code> thì kết quả thế nào?</li>
+  <li><code>p strong</code> thì kết quả thế nào?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary><ol>
+  <li>Không đổi: “Tim Berners-Lee” và “CERN” vẫn màu đỏ, vì cả hai strong là con trực tiếp của p.</li>
+  <li>Chỉ “Tim Berners-Lee” màu đỏ (strong đứng ngay sau em); “CERN” không đỏ vì đứng ngay trước nó là một strong chứ không phải em. Phần chữ thường nằm giữa các thẻ không làm mất quan hệ liền kề.</li>
+  <li>Không đổi: cả hai strong đều là con cháu của p.</li>
+</ol></details>
+
+<h2>3. Thực hành</h2>
+<p><b>Nhiệm vụ.</b> Tạo trang HTML giới thiệu “Tim Berners-Lee và World Wide Web” và định dạng màu bằng CSS.</p>
+<p><b>Bước 1. Nhập văn bản thành tệp HTML</b> (tên <b>tim-berners-lee.html</b>, bảng mã UTF-8), xác định các phần tử: một tiêu đề h1, hai đoạn văn p, các cụm từ nhấn mạnh em, strong.</p>
+<p><b>Bước 2. Viết ra các yêu cầu trình bày:</b></p>
+<ul>
+  <li>Cả trang: nền vàng nhạt, chữ màu navy.</li>
+  <li>Tiêu đề: chữ trắng trên nền teal (xanh mòng két), căn giữa.</li>
+  <li>Mỗi đoạn văn có khung viền teal nét liền dày 2px; riêng đoạn đứng ngay sau tiêu đề có nền xanh nhạt.</li>
+  <li>Chữ in đậm trong đoạn văn có màu đỏ; riêng strong đứng ngay sau em thì có thêm nền vàng.</li>
+</ul>
+<p><b>Bước 3. Thiết lập các mẫu định dạng CSS</b> tương ứng với từng yêu cầu, rồi mở trang bằng trình duyệt để kiểm tra.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Tim Berners-Lee và World Wide Web&lt;/title&gt;
+  &lt;style&gt;
+    body {background-color: #FFFBEA; color: navy;}
+    h1 {color: white; background-color: teal; text-align: center;}
+    p {border: 2px solid teal;}
+    h1 + p {background-color: hsl(180, 60%, 92%);}
+    p strong {color: red;}
+    em + strong {background-color: yellow;}
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Tim Berners-Lee và World Wide Web&lt;/h1&gt;
+  &lt;p&gt;Năm 1989, &lt;em&gt;nhà khoa học&lt;/em&gt; &lt;strong&gt;Tim Berners-Lee&lt;/strong&gt; đề xuất
+  ý tưởng World Wide Web khi làm việc tại &lt;strong&gt;CERN&lt;/strong&gt;.&lt;/p&gt;
+  &lt;p&gt;Năm 1990, Tim Berners-Lee viết trình duyệt web đầu tiên và ngôn ngữ
+  &lt;strong&gt;HTML&lt;/strong&gt;. Trang web đầu tiên được đưa lên mạng năm 1991.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h15-3.svg" width="520" height="300" alt="Cửa sổ trình duyệt mở tệp tim-berners-lee.html, nền trang vàng nhạt. Tiêu đề Tim Berners-Lee và World Wide Web chữ trắng in đậm trên dải nền xanh mòng két, căn giữa. Đoạn văn thứ nhất có nền xanh nhạt và khung viền xanh mòng két, chữ navy; cụm nhà khoa học in nghiêng; cụm Tim Berners-Lee chữ đỏ in đậm trên nền vàng; chữ CERN đỏ in đậm. Đoạn văn thứ hai có khung viền xanh mòng két, nền vàng nhạt của trang; chữ HTML đỏ in đậm."><figcaption>Hình 15.3. Kết quả thực hành (hình mô phỏng)</figcaption></figure>
+<p class="trang-sgk">Ghi chú: <code>hsl(180, 60%, 92%)</code> là một màu xanh nhạt cùng vùng màu với teal; có thể thay bằng tên màu <code>lightcyan</code>. Strong “HTML” ở đoạn thứ hai chỉ có chữ đỏ, không có nền vàng, vì đứng trước nó không có em.</p>
+
+<div class="ghi-nho"><ul>
+  <li>RGB: <code>rgb(r, g, b)</code> với 0–255, hoặc <code>#rrggbb</code> (hệ 16), có 16 777 216 màu. HSL: <code>hsl(vùng màu 0–360, độ bão hoà %, độ sáng %)</code>. Có thể dùng tên màu.</li>
+  <li><code>color</code>: màu chữ; <code>background-color</code>: màu nền; <code>border</code>: khung viền (độ dày, kiểu nét, màu). border không kế thừa.</li>
+  <li><code>E F</code> con cháu; <code>E &gt; F</code> con trực tiếp; <code>E + F</code> anh em liền ngay sau; <code>E ~ F</code> anh em đứng sau. Mẫu áp dụng cho F.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Quên dấu <code>#</code> trước mã hexa (<code>color: FF0000;</code>): khai báo bị bỏ qua.</li>
+  <li>Viết giá trị RGB lớn hơn 255 hoặc mã hexa sai số chữ số (<code>#FF00</code>).</li>
+  <li>Thiếu dấu % ở hai thành phần sau của hàm hsl (<code>hsl(120, 100, 50)</code>).</li>
+  <li>Nhầm <code>E F</code> (dấu cách – con cháu) với <code>E, F</code> (dấu phẩy – định dạng chung cho cả E và F).</li>
+  <li>Tưởng mẫu <code>E + F</code> định dạng cả E: mẫu chỉ áp dụng cho F.</li>
+  <li>Chọn màu chữ và màu nền quá giống nhau, chữ khó đọc.</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<p><b>1.</b> Lập bảng 17 màu cơ bản của CSS2.1 theo bộ ba tham số R, G, B.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<div class="bang"><table>
+  <tr><th>Tên màu</th><th>rgb</th><th>Hexa</th><th>Tên màu</th><th>rgb</th><th>Hexa</th></tr>
+  <tr><td>black</td><td>(0, 0, 0)</td><td>#000000</td><td>green</td><td>(0, 128, 0)</td><td>#008000</td></tr>
+  <tr><td>silver</td><td>(192, 192, 192)</td><td>#C0C0C0</td><td>lime</td><td>(0, 255, 0)</td><td>#00FF00</td></tr>
+  <tr><td>gray</td><td>(128, 128, 128)</td><td>#808080</td><td>olive</td><td>(128, 128, 0)</td><td>#808000</td></tr>
+  <tr><td>white</td><td>(255, 255, 255)</td><td>#FFFFFF</td><td>yellow</td><td>(255, 255, 0)</td><td>#FFFF00</td></tr>
+  <tr><td>maroon</td><td>(128, 0, 0)</td><td>#800000</td><td>navy</td><td>(0, 0, 128)</td><td>#000080</td></tr>
+  <tr><td>red</td><td>(255, 0, 0)</td><td>#FF0000</td><td>blue</td><td>(0, 0, 255)</td><td>#0000FF</td></tr>
+  <tr><td>purple</td><td>(128, 0, 128)</td><td>#800080</td><td>teal</td><td>(0, 128, 128)</td><td>#008080</td></tr>
+  <tr><td>fuchsia</td><td>(255, 0, 255)</td><td>#FF00FF</td><td>aqua</td><td>(0, 255, 255)</td><td>#00FFFF</td></tr>
+  <tr><td>orange</td><td>(255, 165, 0)</td><td>#FFA500</td><td></td><td></td><td></td></tr>
+</table></div></details>
+
+<p><b>2.</b> Khi nào các mẫu định dạng <code>E F</code> và <code>E &gt; F</code> có tác dụng như nhau?</p>
+<details class="goi-y"><summary>Gợi ý</summary><p>Khi mọi phần tử F nằm trong E đều là <b>con trực tiếp</b> của E (không có F nào là cháu, chắt của E). Ví dụ ở Hoạt động, <code>p strong</code> và <code>p &gt; strong</code> cho cùng kết quả.</p></details>
+
+<h2>5. Vận dụng</h2>
+<p><b>1.</b> Tìm ví dụ và giải thích ý nghĩa các mẫu định dạng tổng quát: a) <code>E1 E2 E3</code>; b) <code>E1 &gt; E2 &gt; E3</code>.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>a) Áp dụng cho E3 là con cháu của E2, đồng thời E2 là con cháu của E1. Ví dụ <code>div ul li {color: green;}</code>: các mục li nằm trong một danh sách ul, danh sách đó nằm trong một div.</p>
+<p>b) Áp dụng cho E3 là con trực tiếp của E2, đồng thời E2 là con trực tiếp của E1. Ví dụ <code>ul &gt; li &gt; strong {color: red;}</code>: chữ strong nằm trực tiếp trong một mục li, mục li đó nằm trực tiếp trong danh sách ul; strong nằm sâu hơn (ví dụ trong một thẻ em bên trong li) thì không được chọn.</p></details>
+<p><b>2.</b> Tìm ví dụ và giải thích ý nghĩa các mẫu: a) <code>E + F + G</code>; b) <code>E &gt; F + G</code>.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>a) Áp dụng cho G đứng ngay sau F, và F đứng ngay sau E (ba phần tử anh em liền kề E, F, G). Ví dụ <code>h1 + p + p {color: gray;}</code>: đoạn văn thứ hai ngay sau tiêu đề h1.</p>
+<p>b) Áp dụng cho G đứng ngay sau F, trong đó F là con trực tiếp của E (nên G cũng là con trực tiếp của E). Ví dụ <code>div &gt; h2 + p {font-weight: bold;}</code>: đoạn văn đứng ngay sau tiêu đề h2, cả hai nằm trực tiếp trong một div.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Hệ màu RGB có bao nhiêu màu? Vì sao?</li>
+  <li>Viết màu cam rgb(255, 165, 0) dưới dạng mã hexa.</li>
+  <li>Trong hàm hsl, ba tham số có ý nghĩa gì và nhận giá trị trong khoảng nào?</li>
+  <li><code>hsl(240, 100%, 50%)</code> là màu gì? Đổi độ sáng thành 100% thì được màu gì?</li>
+  <li>Thuộc tính nào đặt màu chữ, màu nền? Viết mẫu cho các tiêu đề h2 chữ trắng trên nền xanh lam.</li>
+  <li>Thuộc tính border có kế thừa không?</li>
+  <li>Phân biệt <code>div p</code> và <code>div &gt; p</code>.</li>
+  <li>Phân biệt <code>h2 + p</code> và <code>h2 ~ p</code>.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>256 × 256 × 256 = 16 777 216 màu, vì mỗi thành phần R, G, B có 256 giá trị (0–255).</li>
+  <li><code>#FFA500</code> (255 = FF, 165 = A5, 0 = 00).</li>
+  <li>Hue – vùng màu (0–360), Saturation – độ bão hoà (0%–100%), Lightness – độ sáng (0%–100%).</li>
+  <li>Màu xanh lam (blue). Độ sáng 100% cho màu trắng.</li>
+  <li><code>color</code>, <code>background-color</code>. <code>h2 {color: white; background-color: blue;}</code></li>
+  <li>Không. Khung viền của phần tử cha không tự áp dụng cho các phần tử con.</li>
+  <li><code>div p</code>: mọi p là con hoặc cháu của div; <code>div &gt; p</code>: chỉ các p là con trực tiếp của div.</li>
+  <li><code>h2 + p</code>: chỉ p đứng ngay sau h2; <code>h2 ~ p</code>: mọi p đứng sau h2 (cùng phần tử cha).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai14.html">← Bài 14. Định dạng văn bản bằng CSS</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 15 ›</a>
+  <a href="tin12-bai16.html">Bài 16. Định dạng khung →</a>
+</nav>
+</main>
+</body>
+</html>

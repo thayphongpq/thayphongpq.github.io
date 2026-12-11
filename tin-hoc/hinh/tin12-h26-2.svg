@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+<title>Bảng chọn Trang, menu của một trang và hộp thoại chèn liên kết</title>
+<rect width="520" height="330" fill="#fbf8f1"/>
+<!-- khung Trang -->
+<rect x="10" y="10" width="210" height="250" fill="#fff" stroke="#8a97a3"/>
+<g text-anchor="middle" font-weight="700"><text x="45" y="30" fill="#5b6877">Chèn</text><text x="110" y="30" fill="#0b7a75">Trang</text><text x="180" y="30" fill="#5b6877">Giao diện</text></g>
+<line x1="84" y1="38" x2="136" y2="38" stroke="#0b7a75" stroke-width="3"/>
+<g fill="#eef3f2" stroke="#c9d3da"><rect x="18" y="50" width="194" height="26" rx="4"/><rect x="34" y="82" width="178" height="26" rx="4"/><rect x="50" y="114" width="162" height="26" rx="4"/><rect x="34" y="146" width="178" height="26" rx="4"/></g>
+<g fill="#17283b"><text x="26" y="68">⌂  Trang chủ</text><text x="42" y="100">Tây Bắc – Đông Bắc</text><text x="58" y="132">Mù Cang Chải</text><text x="42" y="164">Tây Nguyên</text></g>
+<text x="200" y="100" font-weight="700" fill="#17283b">⋮</text>
+<rect x="194" y="86" width="16" height="18" fill="none" stroke="#b42318" stroke-width="2"/>
+<circle cx="32" cy="200" r="13" fill="#0b7a75"/><text x="32" y="205" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">+</text>
+<text x="50" y="204" font-size="11" fill="#5b6877">Trang mới</text>
+<!-- menu -->
+<rect x="150" y="108" width="170" height="146" fill="#fff" stroke="#8a97a3"/>
+<g fill="#17283b"><text x="162" y="128">Đặt làm trang chủ</text><text x="162" y="150">Nhân bản trang</text><text x="162" y="172">Thuộc tính</text><text x="162" y="194" font-weight="700">Thêm trang con</text><text x="162" y="216">Ẩn khỏi thanh điều hướng</text><text x="162" y="238">Xoá</text></g>
+<rect x="154" y="180" width="162" height="20" fill="none" stroke="#b42318" stroke-width="2"/>
+<text x="20" y="282" font-size="11" fill="#5b6877">a) Bảng chọn Trang và menu ⋮ của một trang</text>
+<!-- hộp thoại liên kết -->
+<rect x="330" y="40" width="180" height="200" rx="6" fill="#fff" stroke="#8a97a3"/>
+<text x="340" y="60" font-weight="700" fill="#17283b">Chèn đường liên kết</text>
+<text x="340" y="82" font-size="11" fill="#5b6877">Văn bản</text>
+<rect x="340" y="88" width="160" height="22" fill="#fff" stroke="#9aa8b2"/><text x="346" y="103" fill="#17283b">Đọc tiếp</text>
+<text x="340" y="126" font-size="11" fill="#5b6877">Liên kết</text>
+<rect x="340" y="132" width="160" height="22" fill="#fff" stroke="#0b7a75" stroke-width="2"/><text x="346" y="147" fill="#17283b">Bản Đôn</text>
+<rect x="340" y="156" width="160" height="44" fill="#f7fafb" stroke="#c9d3da"/>
+<text x="346" y="172" font-size="11" fill="#17283b">▭ Bản Đôn</text><text x="346" y="192" font-size="11" fill="#5b6877">▭ Tây Nguyên</text>
+<rect x="430" y="208" width="70" height="24" rx="4" fill="#0b7a75"/><text x="465" y="224" text-anchor="middle" font-weight="700" fill="#fff">Áp dụng</text>
+<text x="340" y="282" font-size="11" fill="#5b6877">b) Ctrl+K: chọn trang</text>
+<text x="340" y="298" font-size="11" fill="#5b6877">hoặc dán URL bên ngoài</text>
+</svg>

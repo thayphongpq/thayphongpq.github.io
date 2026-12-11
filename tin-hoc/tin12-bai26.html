@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 26. Liên kết và thanh điều hướng – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Ứng dụng tin học</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 26</small>Liên kết và thanh điều hướng</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, và bài giảng của thầy. Tiếp tục dự án trang web <b>“Việt Nam – Vẻ đẹp tiềm ẩn”</b> làm bằng Google Sites (Bài 23–25). Hình trên trang này là sơ đồ giản lược do trang web vẽ; tên lệnh có thể khác đôi chút tuỳ phiên bản Google Sites.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Hiểu vì sao trang web cần nhiều trang tổ chức theo cấu trúc hình cây, nối với nhau bằng liên kết và thanh điều hướng.</li>
+  <li>Tạo được trang mới, trang con; đổi tên, ẩn, xoá trang bằng bảng chọn Trang.</li>
+  <li>Tạo được liên kết từ văn bản, hình ảnh, nút tới trang trong trang web hoặc tới địa chỉ bên ngoài.</li>
+  <li>Biết thanh điều hướng của Google Sites được tạo tự động từ danh sách trang.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Trên trang chủ “Việt Nam – Vẻ đẹp tiềm ẩn”, nhóm của Lan viết đoạn giới thiệu Mù Cang Chải dài gần một trang màn hình, còn đoạn giới thiệu Hội An chỉ vài dòng. Người xem phải cuộn rất lâu, trang chủ trông mất cân đối. Theo em nên giải quyết thế nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Trên trang chủ chỉ để <b>đoạn tóm tắt ngắn</b> cho mỗi vùng đất, các đoạn dài bằng nhau, kèm cụm “<b>Đọc tiếp</b>”. Nội dung đầy đủ đặt ở một <b>trang riêng</b> (trang con); cụm “Đọc tiếp” là <b>liên kết</b> mở trang đó. Ngoài ra, <b>thanh điều hướng</b> ở đầu trang có bảng chọn liệt kê các trang để người xem đi thẳng tới nội dung mình cần.</p></details></div>
+
+<h2>1. Cấu trúc trang web và liên kết</h2>
+<p>Một trang web (website) thường gồm <b>nhiều trang</b> tổ chức theo <b>cấu trúc hình cây</b>, giống cây thư mục: <b>trang chủ</b> ở gốc; các trang mở từ bảng chọn của trang chủ là <b>trang con</b>; mỗi trang con lại có thể có trang con của nó (nhiều cấp). Theo dàn ý ở Bài 23, trang web “Việt Nam – Vẻ đẹp tiềm ẩn” có ba cấp:</p>
+<div class="bang"><table>
+  <tr><th>Cấp</th><th>Trang</th><th>Nội dung</th></tr>
+  <tr><td>1</td><td>Trang chủ</td><td>Giới thiệu sơ lược các thông tin nổi bật</td></tr>
+  <tr><td>2</td><td>Tây Bắc – Đông Bắc; Đồng bằng – Trung du Bắc Bộ; Duyên hải miền Trung; Tây Nguyên; Đông Nam Bộ; Tây Nam Bộ</td><td>Tổng quan đặc điểm từng vùng miền</td></tr>
+  <tr><td>3</td><td>Mù Cang Chải; Thung Nham; Hội An; Bản Đôn; Củ Chi; Đồng Tháp Mười</td><td>Trình bày chi tiết nét đẹp thiên nhiên, con người địa phương</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin12-h26-1.svg" width="520" height="300" alt="Sơ đồ cây: Trang chủ ở trên cùng nối xuống sáu trang con cấp 2 là Tây Bắc – Đông Bắc, Đồng bằng – Trung du Bắc Bộ, Duyên hải miền Trung, Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ. Mỗi trang cấp 2 nối xuống một trang cấp 3 lần lượt là Mù Cang Chải, Thung Nham, Hội An, Bản Đôn, Củ Chi, Đồng Tháp Mười. Một mũi tên nét đứt ghi Đọc tiếp đi từ trang chủ tới trang Bản Đôn."><figcaption>Hình 26.1. Cấu trúc hình cây của trang web “Việt Nam – Vẻ đẹp tiềm ẩn”</figcaption></figure>
+<p>Các trang được nối với nhau bằng hai cách:</p>
+<ul>
+  <li><b>Thanh điều hướng</b> (ở phần đầu trang): chứa bảng chọn với liên kết tới các trang; trang có trang con hiện thành bảng chọn thả xuống.</li>
+  <li><b>Liên kết trong nội dung</b>: một cụm từ (ví dụ “Đọc tiếp”), hình ảnh hoặc nút trong phần thân, khi nháy vào sẽ mở trang chứa thông tin chi tiết, hoặc mở một trang web bên ngoài.</li>
+</ul>
+
+<h2>2. Tạo trang và trang con</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 1. Tạo các trang theo dàn ý.</b> Tạo trang con “Tây Bắc – Đông Bắc” của trang chủ và trang con “Mù Cang Chải” của trang “Tây Bắc – Đông Bắc”.</div>
+<p><b>Bước 1:</b> Nháy bảng chọn <b>Trang</b> ở khung bên phải. Danh sách các trang hiện ra; lúc đầu chỉ có Trang chủ (biểu tượng ngôi nhà).</p>
+<p><b>Bước 2:</b> Nháy dấu <b>⋮</b> (ba chấm) bên cạnh <b>Trang chủ</b>, chọn <b>Thêm trang con</b>. Gõ tên trang “Tây Bắc – Đông Bắc”, nháy <b>Xong</b>. Trang mới xuất hiện thụt vào dưới Trang chủ.</p>
+<p><b>Bước 3:</b> Nháy dấu ⋮ bên cạnh trang “Tây Bắc – Đông Bắc”, chọn <b>Thêm trang con</b>, gõ “Mù Cang Chải”, nháy <b>Xong</b>.</p>
+<p><b>Bước 4:</b> Làm tương tự cho các vùng miền và địa danh còn lại. Mỗi trang mới có sẵn phần đầu trang; em xây dựng phần thân cho từng trang như ở Bài 25.</p>
+<p>Muốn tạo một trang cùng cấp (không phải trang con), nháy nút <b>+</b> ở cuối khung Trang và chọn <b>Trang mới</b>.</p>
+<figure class="hinh"><img src="hinh/tin12-h26-2.svg" width="520" height="330" alt="Bên trái là khung bảng chọn Trang: Trang chủ có biểu tượng ngôi nhà, dưới là Tây Bắc – Đông Bắc thụt vào một bậc, rồi Mù Cang Chải thụt vào hai bậc, Tây Nguyên thụt một bậc; nút cộng ở cuối. Bên cạnh Tây Bắc – Đông Bắc có dấu ba chấm mở menu gồm Đặt làm trang chủ, Nhân bản trang, Thuộc tính, Thêm trang con (khoanh đỏ), Ẩn khỏi thanh điều hướng, Xoá. Bên phải là hộp thoại chèn liên kết: ô Văn bản ghi Đọc tiếp, ô Liên kết ghi Bản Đôn với danh sách gợi ý các trang trong trang web, nút Áp dụng."><figcaption>Hình 26.2. Bảng chọn Trang, menu của một trang và hộp thoại chèn liên kết (sơ đồ giản lược)</figcaption></figure>
+<p><b>Các lệnh trong menu ⋮ của một trang:</b></p>
+<div class="bang"><table>
+  <tr><th>Lệnh</th><th>Tác dụng</th></tr>
+  <tr><td>Đặt làm trang chủ</td><td>Chọn trang này làm trang mở đầu khi truy cập trang web</td></tr>
+  <tr><td>Nhân bản trang</td><td>Tạo bản sao của trang (giữ bố cục để làm trang tương tự)</td></tr>
+  <tr><td>Thuộc tính</td><td>Đổi tên trang, đổi đường dẫn (phần cuối địa chỉ URL) của trang</td></tr>
+  <tr><td>Thêm trang con</td><td>Tạo trang con của trang này</td></tr>
+  <tr><td>Ẩn khỏi thanh điều hướng</td><td>Trang vẫn tồn tại, mở được bằng liên kết, nhưng không hiện trên thanh điều hướng</td></tr>
+  <tr><td>Xoá</td><td>Xoá trang (cùng các trang con của nó)</td></tr>
+</table></div>
+<p>Trong khung Trang còn có thể <b>kéo thả</b> một trang lên/xuống để đổi thứ tự, hoặc kéo vào dưới một trang khác để biến nó thành trang con (xem thêm ở Bài 28).</p>
+
+<h2>3. Thanh điều hướng</h2>
+<p>Google Sites <b>tự động</b> tạo thanh điều hướng từ danh sách trang trong khung Trang: mỗi trang cấp 2 là một mục; trang có trang con hiện mũi tên ▾, đưa chuột vào sẽ mở bảng chọn thả xuống. Thứ tự các mục trên thanh điều hướng theo thứ tự trang trong khung Trang. Trang bị <b>Ẩn khỏi thanh điều hướng</b> thì không có mục trên thanh.</p>
+<figure class="hinh"><img src="hinh/tin12-h26-3.svg" width="520" height="200" alt="Phần đầu trang web có tên Việt Nam ở bên trái và thanh điều hướng bên phải gồm các mục Trang chủ, Tây Bắc – Đông Bắc, Tây Nguyên, Tây Nam Bộ, mỗi mục vùng miền có dấu mũi tên xuống. Mục Tây Nguyên đang mở bảng chọn thả xuống chứa mục Bản Đôn."><figcaption>Hình 26.3. Thanh điều hướng với bảng chọn thả xuống chứa trang con (sơ đồ giản lược)</figcaption></figure>
+<p class="trang-sgk">Thanh điều hướng có thể đặt ở trên cùng (bảng chọn ngang) hoặc ở bên cạnh (bảng chọn dọc) trong Cài đặt → Điều hướng. Cách thay đổi hình thức hiển thị bảng chọn được thực hành ở Bài 28.</p>
+
+<h2>4. Tạo liên kết</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 2. Tạo liên kết “Đọc tiếp”.</b> Trên trang chủ, ở cuối đoạn tóm tắt về Mù Cang Chải, tạo cụm “Đọc tiếp” liên kết tới trang Mù Cang Chải.</div>
+<p><b>Bước 1:</b> Mở trang chủ, gõ “Đọc tiếp” ở cuối đoạn tóm tắt, bôi đen cụm từ này.</p>
+<p><b>Bước 2:</b> Nháy biểu tượng <b>Chèn đường liên kết</b> (hình mắt xích) trên thanh công cụ định dạng, hoặc nhấn <b>Ctrl+K</b>.</p>
+<p><b>Bước 3:</b> Trong hộp thoại, ô Văn bản đã có “Đọc tiếp”. Ở ô Liên kết, chọn trang <b>Mù Cang Chải</b> trong danh sách các trang của trang web (có thể gõ tên trang để tìm). Nháy <b>Áp dụng</b>.</p>
+<p>Muốn liên kết tới một trang web <b>bên ngoài</b>, ở Bước 3 dán địa chỉ URL đầy đủ (ví dụ địa chỉ trang du lịch chính thức) vào ô Liên kết thay vì chọn trang trong danh sách.</p>
+<div class="bang"><table>
+  <tr><th>Gắn liên kết cho</th><th>Cách làm</th></tr>
+  <tr><td>Cụm văn bản</td><td>Bôi đen → Chèn đường liên kết (Ctrl+K) → chọn trang hoặc dán URL → Áp dụng</td></tr>
+  <tr><td>Hình ảnh</td><td>Chọn ảnh → biểu tượng Chèn đường liên kết trên thanh công cụ của ảnh → chọn trang hoặc dán URL</td></tr>
+  <tr><td>Nút</td><td>Chèn → <b>Nút</b> → nhập Tên (nhãn nút, ví dụ “Khám phá Tây Nguyên”) và Liên kết → Chèn</td></tr>
+</table></div>
+<p>Muốn sửa hoặc bỏ liên kết: nháy vào cụm từ đã gắn liên kết, chọn biểu tượng chỉnh sửa (bút chì) hoặc <b>Xoá đường liên kết</b>.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Trang web gồm nhiều trang theo cấu trúc hình cây: trang chủ → trang con → trang con cấp dưới.</li>
+  <li>Tạo trang con: bảng chọn <b>Trang</b> → dấu ⋮ bên cạnh trang mẹ → <b>Thêm trang con</b> → gõ tên → <b>Xong</b>. Tạo trang cùng cấp: nút <b>+</b> → Trang mới.</li>
+  <li>Thanh điều hướng được tạo tự động từ danh sách trang; trang con hiện ở bảng chọn thả xuống; có thể ẩn một trang khỏi thanh điều hướng.</li>
+  <li>Tạo liên kết: chọn văn bản/ảnh → <b>Chèn đường liên kết</b> (Ctrl+K) → chọn trang trong trang web hoặc dán URL → Áp dụng. Có thể dùng thành phần <b>Nút</b> để tạo nút liên kết.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Dùng <b>+ → Trang mới</b> khi cần trang con: trang mới nằm cùng cấp với trang chủ, thanh điều hướng có thêm mục thay vì nằm trong bảng chọn thả xuống. Kéo trang đó vào dưới trang mẹ để sửa.</li>
+  <li>Gõ URL ngoài thiếu phần <code>https://</code> hoặc gõ sai: liên kết không mở được. Nên sao chép địa chỉ từ thanh địa chỉ trình duyệt rồi dán.</li>
+  <li>Chọn <b>Xoá</b> trang mẹ khi chỉ muốn ẩn: các trang con của nó cũng bị xoá. Muốn trang không hiện trên thanh điều hướng thì dùng <b>Ẩn khỏi thanh điều hướng</b>.</li>
+  <li>Đổi tên hoặc xoá trang mà quên kiểm tra các liên kết “Đọc tiếp” trỏ tới trang đó. Sau khi sửa trang, hãy dùng <b>Xem trước</b> nháy thử từng liên kết.</li>
+</ul></div>
+
+<h2>5. Luyện tập</h2>
+<p>Tạo trang con “Tây Nguyên” của trang chủ, trang con “Bản Đôn” của trang “Tây Nguyên”. Ở trang chủ, viết vài dòng giới thiệu Bản Đôn và tạo liên kết tới trang Bản Đôn.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li>Bảng chọn Trang → ⋮ bên cạnh Trang chủ → Thêm trang con → gõ “Tây Nguyên” → Xong.</li>
+  <li>⋮ bên cạnh Tây Nguyên → Thêm trang con → gõ “Bản Đôn” → Xong. Trên thanh điều hướng, mục Tây Nguyên có bảng chọn thả xuống chứa Bản Đôn.</li>
+  <li>Mở Trang chủ, thêm khối (Hộp văn bản hoặc bố cục ảnh – chữ): “Bản Đôn – vùng đất nổi tiếng với nghề thuần dưỡng voi, những ngôi nhà dài và cầu treo bắc qua sông Sêrêpốk... <u>Đọc tiếp</u>”.</li>
+  <li>Bôi đen “Đọc tiếp” → Ctrl+K → chọn trang Bản Đôn → Áp dụng.</li>
+  <li>Nháy <b>Xem trước</b>, nháy “Đọc tiếp” để kiểm tra liên kết mở đúng trang.</li>
+</ol></details>
+
+<h2>6. Vận dụng</h2>
+<p>Với đề tài “Những bài ca đi cùng năm tháng”, hãy xây dựng các trang con “Ca khúc”, “Nhạc sĩ”, “Ca sĩ” và tạo liên kết từ trang chủ tới các trang đó.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ul>
+  <li>Bảng chọn Trang → ⋮ bên cạnh Trang chủ → Thêm trang con, lần lượt tạo ba trang Ca khúc, Nhạc sĩ, Ca sĩ.</li>
+  <li><b>Ca khúc</b>: giới thiệu các ca khúc tiêu biểu theo từng giai đoạn, kèm tác giả, ca sĩ thể hiện, video YouTube. <b>Nhạc sĩ</b>: sự nghiệp, tác phẩm tiêu biểu. <b>Ca sĩ</b>: sự nghiệp, phong cách biểu diễn.</li>
+  <li>Ở trang chủ, mỗi khối tóm tắt có cụm “Đọc tiếp” hoặc một <b>Nút</b> (“Xem các ca khúc”, “Gặp gỡ nhạc sĩ”,...) liên kết tới trang tương ứng.</li>
+  <li>Có thể tạo thêm cấp 3, ví dụ trang con “Văn Cao” của trang Nhạc sĩ, liên kết từ tên nhạc sĩ ở trang Ca khúc.</li>
+</ul></details>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Cấu trúc trang web thường được tổ chức theo dạng nào? Trang con là gì?</li>
+  <li>Vì sao không nên đặt toàn bộ bài viết dài trên trang chủ? Cụm “Đọc tiếp” dùng để làm gì?</li>
+  <li>Nêu các thao tác tạo trang con của trang chủ.</li>
+  <li>Thanh điều hướng của Google Sites được tạo ra như thế nào? Trang con hiển thị ở đâu trên thanh điều hướng?</li>
+  <li>Muốn một trang không hiện trên thanh điều hướng nhưng vẫn mở được qua liên kết, em chọn lệnh nào?</li>
+  <li>Nêu các bước gắn liên kết cho một cụm văn bản tới một trang trong trang web.</li>
+  <li>Liên kết tới trang trong trang web khác liên kết tới trang web bên ngoài ở thao tác nào?</li>
+  <li>Thành phần Nút dùng để làm gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Cấu trúc hình cây: có trang chủ và các trang con. Trang con là trang mở từ bảng chọn của trang chủ (hoặc của trang mẹ); trang con lại có thể có trang con của nó.</li>
+  <li>Bài dài làm trang chủ mất cân đối, khó đọc. Trang chủ chỉ để phần tóm tắt; “Đọc tiếp” là liên kết tới trang có thông tin chi tiết.</li>
+  <li>Bảng chọn Trang → dấu ⋮ bên cạnh Trang chủ → Thêm trang con → gõ tên trang → Xong.</li>
+  <li>Tạo tự động từ danh sách trang trong khung Trang. Trang con hiện trong bảng chọn thả xuống của trang mẹ.</li>
+  <li>Ẩn khỏi thanh điều hướng.</li>
+  <li>Bôi đen cụm văn bản → Chèn đường liên kết (Ctrl+K) → chọn trang trong danh sách → Áp dụng.</li>
+  <li>Ở ô Liên kết: liên kết trong trang web thì chọn trang trong danh sách; liên kết ra ngoài thì dán địa chỉ URL đầy đủ.</li>
+  <li>Tạo một nút bấm có nhãn; người xem nháy nút sẽ mở trang hoặc địa chỉ đã gắn.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai25.html">← Bài 25. Xây dựng phần thân và chân trang web</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 26 ›</a>
+  <a href="tin12-bai27.html">Bài 27. Biểu mẫu trên trang web →</a>
+</nav>
+</main>
+</body>
+</html>

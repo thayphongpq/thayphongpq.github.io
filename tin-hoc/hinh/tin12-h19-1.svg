@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" width="520" height="290" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 19.1. Chín nhóm công việc chính của nghề sửa chữa và bảo trì máy tính</title>
+<rect width="520" height="290" fill="#fbf8f1"/>
+<text x="260" y="24" font-size="15" fill="#17283b" text-anchor="middle" font-weight="700">Công việc của nghề sửa chữa và bảo trì máy tính</text>
+<rect x="14" y="40" width="156" height="70" rx="7" fill="#ffffff" stroke="#1d6fa5" stroke-width="1.4"/>
+<text x="92.0" y="71.0" font-size="12.5" fill="#17283b" text-anchor="middle">Sửa chữa, bảo trì</text>
+<text x="92.0" y="87.0" font-size="12.5" fill="#17283b" text-anchor="middle">phần cứng</text>
+<rect x="182" y="40" width="156" height="70" rx="7" fill="#ffffff" stroke="#1d6fa5" stroke-width="1.4"/>
+<text x="260.0" y="71.0" font-size="12.5" fill="#17283b" text-anchor="middle">Cài đặt, cập nhật</text>
+<text x="260.0" y="87.0" font-size="12.5" fill="#17283b" text-anchor="middle">phần mềm</text>
+<rect x="350" y="40" width="156" height="70" rx="7" fill="#ffffff" stroke="#1d6fa5" stroke-width="1.4"/>
+<text x="428.0" y="71.0" font-size="12.5" fill="#17283b" text-anchor="middle">Nâng cấp phần cứng,</text>
+<text x="428.0" y="87.0" font-size="12.5" fill="#17283b" text-anchor="middle">phần mềm</text>
+<rect x="14" y="122" width="156" height="70" rx="7" fill="#ffffff" stroke="#0b7a75" stroke-width="1.4"/>
+<text x="92.0" y="153.0" font-size="12.5" fill="#17283b" text-anchor="middle">Khôi phục dữ liệu</text>
+<text x="92.0" y="169.0" font-size="12.5" fill="#17283b" text-anchor="middle">bị hỏng, mất mát</text>
+<rect x="182" y="122" width="156" height="70" rx="7" fill="#ffffff" stroke="#0b7a75" stroke-width="1.4"/>
+<text x="260.0" y="153.0" font-size="12.5" fill="#17283b" text-anchor="middle">Khắc phục sự cố</text>
+<text x="260.0" y="169.0" font-size="12.5" fill="#17283b" text-anchor="middle">máy tính, mạng</text>
+<rect x="350" y="122" width="156" height="70" rx="7" fill="#ffffff" stroke="#0b7a75" stroke-width="1.4"/>
+<text x="428.0" y="153.0" font-size="12.5" fill="#17283b" text-anchor="middle">Bảo vệ khỏi virus,</text>
+<text x="428.0" y="169.0" font-size="12.5" fill="#17283b" text-anchor="middle">phần mềm độc hại</text>
+<rect x="14" y="204" width="156" height="70" rx="7" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+<text x="92.0" y="235.0" font-size="12.5" fill="#17283b" text-anchor="middle">Tư vấn giải pháp</text>
+<text x="92.0" y="251.0" font-size="12.5" fill="#17283b" text-anchor="middle">tối ưu máy tính</text>
+<rect x="182" y="204" width="156" height="70" rx="7" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+<text x="260.0" y="235.0" font-size="12.5" fill="#17283b" text-anchor="middle">Hướng dẫn dùng</text>
+<text x="260.0" y="251.0" font-size="12.5" fill="#17283b" text-anchor="middle">phần mềm mới</text>
+<rect x="350" y="204" width="156" height="70" rx="7" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+<text x="428.0" y="235.0" font-size="12.5" fill="#17283b" text-anchor="middle">Hỗ trợ</text>
+<text x="428.0" y="251.0" font-size="12.5" fill="#17283b" text-anchor="middle">kĩ thuật</text>
+<circle cx="28" cy="54" r="9" fill="#1d6fa5"/><text x="28" y="58" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="196" cy="54" r="9" fill="#1d6fa5"/><text x="196" y="58" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<circle cx="364" cy="54" r="9" fill="#1d6fa5"/><text x="364" y="58" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<circle cx="28" cy="136" r="9" fill="#0b7a75"/><text x="28" y="140" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<circle cx="196" cy="136" r="9" fill="#0b7a75"/><text x="196" y="140" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<circle cx="364" cy="136" r="9" fill="#0b7a75"/><text x="364" y="140" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">6</text>
+<circle cx="28" cy="218" r="9" fill="#b45309"/><text x="28" y="222" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">7</text>
+<circle cx="196" cy="218" r="9" fill="#b45309"/><text x="196" y="222" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">8</text>
+<circle cx="364" cy="218" r="9" fill="#b45309"/><text x="364" y="222" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">9</text>
+<text x="260" y="284" font-size="11" fill="#5b6877" text-anchor="middle">Hàng 1: phần cứng, phần mềm · Hàng 2: dữ liệu, sự cố, an toàn · Hàng 3: hỗ trợ người dùng</text>
+</svg>

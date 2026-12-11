@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Ví dụ nào sau đây là ứng dụng CNTT trong ngành y tế được SGK nêu?
+*A. Cổng thông tin sức khoẻ và ứng dụng chăm sóc sức khoẻ trên thiết bị số.
+B. Máy cày điều khiển bằng tay.
+C. Sổ khám bệnh viết tay.
+D. Bảng tin dán ở hành lang bệnh viện.
+Lời giải: SGK nêu hồ sơ bệnh án điện tử, cổng thông tin sức khoẻ, ứng dụng chăm sóc sức khoẻ kĩ thuật số, hỗ trợ nghiên cứu dược phẩm.
+
+Câu 2. Trong nghiên cứu dược phẩm, CNTT hỗ trợ chủ yếu qua việc
+A. trực tiếp pha chế thuốc.
+*B. lưu trữ và phân tích dữ liệu nghiên cứu.
+C. bán thuốc tại quầy.
+D. in nhãn thuốc bằng tay.
+Lời giải: Nhân lực CNTT xây dựng công cụ lưu trữ, xử lí và phân tích dữ liệu, giúp các nhà khoa học nghiên cứu dược phẩm nhanh và chính xác hơn.
+
+Câu 3. Xây dựng hệ thống số an toàn cho nhà máy và ứng dụng Internet vạn vật để theo dõi máy móc là ví dụ về nhân lực CNTT trong lĩnh vực
+A. y tế.
+B. du lịch.
+C. thể thao.
+*D. công nghiệp.
+Lời giải: SGK nêu ví dụ này cho lĩnh vực công nghiệp: hệ thống số an toàn, Internet vạn vật, phân tích dữ liệu để cải thiện sản xuất.
+
+Câu 4. Trong khoa học xã hội, nhân lực CNTT có thể làm công việc nào?
+A. Xây cầu đường.
+B. Sửa chữa ô tô.
+*C. Thu thập, phân tích dữ liệu từ khảo sát trực tuyến và mạng xã hội để nghiên cứu hành vi xã hội.
+D. Trồng và chăm sóc cây ăn quả.
+Lời giải: CNTT giúp nhà nghiên cứu xã hội thu thập và phân tích lượng dữ liệu lớn về hành vi, cảm xúc, xu hướng của con người.
+
+Câu 5. Trong thương mại điện tử, công việc nào là của nhân lực CNTT?
+A. Giao hàng tận nhà bằng xe máy.
+B. Đóng gói hàng hoá.
+C. Trực tiếp bán hàng ở chợ.
+*D. Thiết kế website bán hàng và quản trị dữ liệu khách hàng, kho hàng.
+Lời giải: Website bán hàng, cơ sở dữ liệu khách hàng và kho hàng, thanh toán điện tử đều do nhân lực CNTT xây dựng và quản trị.
+
+Câu 6. Trong nông nghiệp thông minh, nhân lực CNTT có thể
+*A. lắp đặt, lập trình hệ thống cảm biến và tưới tiêu tự động.
+B. thay thế hoàn toàn người nông dân.
+C. chỉ làm việc trong văn phòng, không liên quan đến trang trại.
+D. bán phân bón.
+Lời giải: Cảm biến độ ẩm, nhiệt độ kết hợp phần mềm điều khiển giúp tưới tiêu tự động; đây là công việc của nhân lực CNTT trong nông nghiệp.
+
+Câu 7. Khi tìm hiểu một nghề, câu hỏi “Nhân lực CNTT làm gì ở ngành này?” giúp làm rõ ý nào?
+*A. Công việc cụ thể của nhân lực CNTT.
+B. Nơi đào tạo.
+C. Lịch sử của ngành.
+D. Điểm chuẩn tuyển sinh.
+Lời giải: Câu hỏi này làm rõ các vị trí, công việc cụ thể (lập trình, quản trị mạng, quản trị CSDL, phân tích dữ liệu, bảo mật,...).
+
+Câu 8. Ý “Ngành học, trường đào tạo, cách xét tuyển” trả lời cho câu hỏi nào khi tìm hiểu nghề?
+*A. Học ở đâu?
+B. CNTT có vai trò gì?
+C. Cơ hội việc làm ra sao?
+D. Cần những phẩm chất gì?
+Lời giải: Ngành học, trường đại học, cao đẳng, cơ sở đào tạo nghề và cách xét tuyển trả lời cho câu hỏi “Học ở đâu?”.
+
+Câu 9. Bước “Xây dựng bài trình bày” gồm những việc nào?
+A. Chọn chủ đề và chia nhóm.
+B. Chấm phiếu đánh giá các nhóm.
+*C. Lập dàn ý, làm trang chiếu (hoặc áp phích, video) và tập trình bày.
+D. Khai mạc và tổng kết hội thảo.
+Lời giải: Xây dựng bài trình bày là chuẩn bị sản phẩm để trình bày: dàn ý, trang chiếu, ghi nguồn, tập trình bày.
+
+Câu 10. Việc nào diễn ra trong bước “Tổ chức hội thảo”?
+A. Tìm kiếm thông tin trên Internet.
+*B. Các nhóm lần lượt trình bày, thảo luận hỏi – đáp và tổng kết.
+C. Chia nhóm và phân công nhiệm vụ.
+D. Thiết kế mẫu trang chiếu.
+Lời giải: Bước tổ chức hội thảo gồm khai mạc, các nhóm trình bày, hỏi – đáp và tổng kết. Tìm thông tin, chia nhóm thuộc bước chuẩn bị.
+
+Câu 11. Bước cuối cùng của quy trình tổ chức hội thảo hướng nghiệp là
+*A. đánh giá kết quả.
+B. chuẩn bị hội thảo.
+C. xây dựng bài trình bày.
+D. tổ chức hội thảo.
+Lời giải: Sau khi tổ chức hội thảo, lớp đánh giá kết quả theo các tiêu chí và rút kinh nghiệm.
+
+Câu 12. Người giữ thời gian, giới thiệu các nhóm và điều khiển phần hỏi – đáp trong hội thảo là
+A. thư kí.
+*B. người dẫn chương trình (điều phối).
+C. người làm trang chiếu.
+D. khách mời.
+Lời giải: Người dẫn chương trình điều phối toàn bộ buổi hội thảo; thư kí ghi chép.
+
+Câu 13. Với hội thảo có nhiều nhóm trình bày trong một tiết học, thời lượng hợp lí cho mỗi nhóm là khoảng
+A. 30 phút.
+B. 1 phút.
+C. 45 phút.
+*D. 5–7 phút.
+Lời giải: Trong một tiết có nhiều nhóm, mỗi nhóm trình bày khoảng 5–7 phút là vừa, còn thời gian cho hỏi – đáp và tổng kết.
+
+Câu 14. Vì sao cần ghi nguồn của thông tin và hình ảnh trong bài trình bày?
+*A. Để người nghe có thể kiểm chứng và để tôn trọng bản quyền của tác giả.
+B. Để bài trình bày dài hơn.
+C. Vì phần mềm trình chiếu bắt buộc.
+D. Để không phải chọn lọc thông tin.
+Lời giải: Ghi nguồn giúp người nghe biết thông tin lấy từ đâu, kiểm tra được độ tin cậy, đồng thời thể hiện sự tôn trọng tác giả.
+
+Câu 15. Thông tin hướng nghiệp trên mạng xã hội và diễn đàn nên được sử dụng như thế nào?
+A. Dùng ngay vì đó là thông tin mới nhất.
+*B. Chỉ để tham khảo, cần đối chiếu với nguồn chính thức trước khi dùng.
+C. Tin tưởng hoàn toàn nếu bài đăng có nhiều lượt thích.
+D. Không bao giờ được đọc.
+Lời giải: Thông tin trên mạng xã hội có thể sai hoặc cũ; nhiều lượt thích không bảo đảm đúng. Cần đối chiếu với nguồn chính thức.
+
+Câu 16. Theo phần Vận dụng của bài, có thể chia sẻ thông tin hướng nghiệp về ngành nghề yêu thích với bạn bè, người thân dưới dạng
+A. tin nhắn rác gửi hàng loạt.
+B. bài kiểm tra trắc nghiệm.
+*C. áp phích hoặc video clip đăng trên mạng xã hội.
+D. thư tay gửi qua bưu điện cho người lạ.
+Lời giải: SGK gợi ý làm áp phích hoặc video clip rồi chia sẻ với bạn bè, người thân trên mạng xã hội.
+
+Câu 17. Yêu cầu nào sau đây là một phẩm chất (không phải kiến thức chuyên môn) của người làm CNTT?
+A. Biết lập trình Python.
+B. Biết viết câu truy vấn SQL.
+C. Biết cấu hình bộ định tuyến.
+*D. Trung thực, cẩn thận và ham học hỏi.
+Lời giải: Lập trình, SQL, cấu hình mạng là kiến thức, kĩ năng chuyên môn. Trung thực, cẩn thận, ham học hỏi là phẩm chất.
+
+Câu 18. Bạn Minh muốn biết công việc hằng ngày của một kĩ sư CNTT làm ở bệnh viện. Cách tìm hiểu nào cho thông tin thực tế nhất?
+A. Đoán dựa trên phim ảnh.
+B. Đọc thời khoá biểu của lớp.
+C. Hỏi một người chưa từng làm việc ở bệnh viện.
+*D. Phỏng vấn trực tiếp một người đang làm CNTT ở bệnh viện.
+Lời giải: Người đang làm nghề có kinh nghiệm thực tế về công việc hằng ngày, thuận lợi và khó khăn của nghề.
+
+Câu 19. Trong phần hỏi – đáp, một bạn hỏi câu mà nhóm chưa tìm hiểu. Nhóm nên làm gì?
+A. Tự bịa ra câu trả lời cho nhanh.
+*B. Ghi nhận câu hỏi, nói rõ nhóm sẽ tìm hiểu thêm và trả lời sau.
+C. Từ chối và yêu cầu bạn không hỏi nữa.
+D. Chuyển sang nói về chủ đề khác.
+Lời giải: Trung thực khi chưa biết, ghi nhận câu hỏi và tìm hiểu để trả lời sau là thái độ đúng; bịa câu trả lời dễ gây hiểu sai.
+
+Câu 20. Nhóm của Hà thấy hai trang web ghi tổ hợp xét tuyển của một ngành khác nhau. Nhóm nên tin theo thông tin nào?
+A. Trang web có nhiều quảng cáo hơn.
+B. Trang web xuất hiện đầu tiên khi tìm kiếm.
+C. Thông tin của năm cũ nhất.
+*D. Thông tin trên trang tuyển sinh chính thức của trường, đúng năm tuyển sinh hiện tại.
+Lời giải: Tổ hợp xét tuyển do trường công bố và có thể thay đổi theo năm; cần dùng thông tin chính thức của trường cho năm hiện tại.
+
+Câu 21. Theo gợi ý ở phần Vận dụng, một video clip hướng nghiệp nên có độ dài khoảng
+A. 30 giây, chỉ có nhạc.
+B. 1 giờ, càng dài càng đầy đủ.
+*C. 2–3 phút, nội dung ngắn gọn, hấp dẫn.
+D. 10 giây, chỉ có tên nghề.
+Lời giải: Video khoảng 2–3 phút đủ để giới thiệu công việc, kĩ năng, triển vọng của nghề mà vẫn giữ được sự chú ý của người xem.
+
+Câu 22. Nhóm 5 bạn chuẩn bị cho hội thảo. Cách phân công nào hợp lí nhất?
+A. Một bạn làm tất cả, các bạn còn lại chỉ đứng xem.
+*B. Nhóm trưởng theo dõi tiến độ; các bạn khác lần lượt phụ trách tìm thông tin, làm trang chiếu, trình bày, ghi câu hỏi.
+C. Cả 5 bạn cùng làm trang chiếu, không ai tìm thông tin.
+D. Không phân công, đến ngày hội thảo mới bàn.
+Lời giải: Phân công rõ ràng giúp mọi thành viên cùng tham gia, công việc đủ và kịp tiến độ; làm việc nhóm cũng là một tiêu chí đánh giá.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm của Tuấn xây dựng bài trình bày về nhân lực CNTT trong ngành ngân hàng.
+a) Bài trình bày nên có phần nêu vai trò của CNTT đối với ngân hàng. (Đ)
+b) Nên chép nguyên văn cả trang web vào trang chiếu để đủ thông tin. (S)
+c) Trang chiếu cuối nên ghi các nguồn thông tin đã dùng. (Đ)
+d) Mức lương lấy từ một bình luận không rõ tên trên mạng là đủ tin cậy để trình bày. (S)
+Lời giải: a) Vai trò của CNTT là một ý chính khi tìm hiểu nghề. b) Cần tóm tắt ý chính, chép nguyên văn làm trang chiếu dày chữ. c) Ghi nguồn giúp kiểm chứng và tôn trọng bản quyền. d) Thông tin không rõ nguồn cần kiểm chứng, không nên dùng.
+
+Câu 2. Về phiếu đánh giá kết quả buổi hội thảo:
+a) Phiếu có tiêu chí về nội dung: đúng chủ đề, đủ ý, chính xác, có nguồn. (Đ)
+b) Phiếu có tiêu chí về hình thức trang chiếu. (Đ)
+c) Chỉ cần đánh giá người trình bày, không cần xét sự tham gia của các thành viên khác. (S)
+d) Kết quả đánh giá giúp các nhóm rút kinh nghiệm cho lần sau. (Đ)
+Lời giải: a), b) Nội dung và hình thức là các tiêu chí chính. c) Làm việc nhóm (phân công, sự tham gia của mọi thành viên) cũng được đánh giá. d) Mục đích của đánh giá là rút kinh nghiệm.
+
+Câu 3. Các nhận định về ứng dụng CNTT trong các lĩnh vực:
+a) Xác thực hai lớp giúp bảo vệ tài khoản ngân hàng của khách hàng. (Đ)
+b) Internet vạn vật trong nhà máy giúp kết nối máy móc và thu thập dữ liệu sản xuất. (Đ)
+c) Chỉ người học ngành CNTT mới cần biết sử dụng máy tính trong công việc. (S)
+d) Hệ thống quản lí học tập hỗ trợ giao bài và kiểm tra, đánh giá tự động. (Đ)
+Lời giải: a) Xác thực hai lớp thêm một bước xác minh, khó bị chiếm tài khoản. b) IoT kết nối thiết bị để thu thập, phân tích dữ liệu. c) Ngày nay hầu hết các nghề đều dùng máy tính. d) LMS có chức năng giao bài, kiểm tra, đánh giá.
+
+Câu 4. Lan làm video hướng nghiệp về nghề lập trình viên để đăng lên mạng xã hội.
+a) Lan cần xin phép người được phỏng vấn trước khi đăng video. (Đ)
+b) Lan được tự do dùng bất kì bản nhạc nào làm nhạc nền. (S)
+c) Lan không nên đăng số điện thoại, địa chỉ nhà của người được phỏng vấn. (Đ)
+d) Video chỉ cần đăng nhanh, không cần kiểm tra lỗi chính tả trong phụ đề. (S)
+Lời giải: a), c) Phải tôn trọng quyền riêng tư và hình ảnh của người khác. b) Nhạc nền phải được phép sử dụng, tránh vi phạm bản quyền. d) Cần kiểm tra nội dung, chính tả trước khi chia sẻ.

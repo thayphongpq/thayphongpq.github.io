@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 250" width="520" height="250" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<title>Hình 8.3. Văn bản cần trình bày trong phần thực hành (mô phỏng trình duyệt)</title>
+<rect width="520" height="250" fill="#fbf8f1"/>
+<rect x="10" y="10" width="500" height="230" rx="8" fill="#fff" stroke="#8a97a3"/>
+<rect x="10" y="10" width="500" height="26" rx="8" fill="#e7eef0"/>
+<text x="22" y="28" fill="#5b6877" font-size="11">thuchanh-bai8.html</text>
+<text x="22" y="66" fill="#17283b" font-size="22" font-weight="700">Nước và sự sống</text>
+<text x="22" y="96" fill="#17283b" font-size="16" font-weight="700">Môn Hoá học – Lớp 12A1</text>
+<g fill="#17283b">
+<text x="22" y="128"><tspan font-weight="700">Nước</tspan> có công thức hoá học là <tspan font-weight="700">H<tspan dy="4" font-size="9">2</tspan><tspan dy="-4">O</tspan></tspan>, gồm hai nguyên tử hiđro</text>
+<text x="22" y="148">và một nguyên tử oxi.</text>
+<text x="22" y="170" font-style="italic">Một giọt nước nhỏ chứa khoảng 1,7 × 10<tspan dy="-6" font-size="9">21</tspan><tspan dy="6"> phân tử nước.</tspan></text>
+<text x="22" y="192" fill="#d11a1a">Hãy tiết kiệm nước!</text>
+</g>
+<g fill="#b45309" font-size="11">
+<text x="22" y="214">h2 · h3 · p chứa: b (đậm), sub (chỉ số dưới), br (xuống dòng),</text>
+<text x="22" y="230">i (nghiêng), sup (chỉ số trên), span có màu chữ đỏ</text>
+</g>
+</svg>

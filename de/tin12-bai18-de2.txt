@@ -1,0 +1,220 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Lợi ích chính của việc dùng chung một tệp CSS cho tất cả các trang của website là
+*A. các trang có định dạng thống nhất, muốn đổi giao diện chỉ cần sửa một tệp.
+B. trang web không cần dùng thẻ HTML nữa.
+C. trang web tự động có thêm nhiều nội dung.
+D. trang web không cần tải ảnh.
+Lời giải: Tệp CSS dùng chung giúp giao diện thống nhất, mã HTML gọn và sửa giao diện nhanh.
+
+Câu 2. Trong thẻ `<link rel="stylesheet" href="style.css">`, thuộc tính href cho biết
+A. tên của trang web.
+*B. đường dẫn tới tệp CSS cần áp dụng.
+C. màu chủ đạo của trang.
+D. kiểu chữ của trang.
+Lời giải: href chỉ vị trí tệp CSS; rel="stylesheet" cho biết tệp đó là bảng định kiểu.
+
+Câu 3. Trước khi viết mã cho dự án website CLB, nhóm học sinh nên làm việc gì trước tiên?
+A. Đưa ngay website lên Internet.
+B. Viết CSS cho từng thẻ một cách ngẫu nhiên.
+*C. Thảo luận để thống nhất cấu trúc website, thông tin mỗi trang và cách trình bày.
+D. Chép một website có sẵn của trường khác.
+Lời giải: Hoạt động 1 của bài yêu cầu thảo luận cấu trúc website, thông tin cần đưa, cách trình bày thống nhất và cách làm website sinh động trước khi thực hành.
+
+Câu 4. Trong website CLB, thông tin nào phù hợp để đưa vào trang giới thiệu một CLB?
+A. Mật khẩu tài khoản của các thành viên.
+B. Số điện thoại cá nhân của tất cả học sinh trong trường.
+C. Điểm thi của từng thành viên.
+*D. Tên CLB, mô tả hoạt động, lịch sinh hoạt, thành tích nổi bật, hình ảnh.
+Lời giải: Trang giới thiệu CLB nên có thông tin về hoạt động của CLB. Mật khẩu, số điện thoại cá nhân, điểm thi là thông tin riêng tư, không đưa lên website.
+
+Câu 5. Mẫu nào làm cho phần banner có ảnh nền phủ kín vùng banner?
+A. `.banner { background-size: 10px; }`
+B. `.banner { background-repeat: repeat; }`
+C. `.banner { font-size: cover; }`
+*D. `.banner { background-size: cover; }`
+Lời giải: background-size: cover co giãn ảnh để phủ kín vùng của phần tử (có thể bị cắt bớt mép ảnh).
+
+Câu 6. Khai báo `background-repeat: no-repeat;` cho phần banner có tác dụng
+A. ảnh nền được lặp lại kín vùng banner.
+*B. ảnh nền không bị lặp lại.
+C. ảnh nền bị ẩn.
+D. ảnh nền chuyển thành ảnh chèn trong nội dung.
+Lời giải: Mặc định ảnh nền nhỏ hơn vùng phần tử sẽ được lặp lại; no-repeat chỉ vẽ ảnh một lần.
+
+Câu 7. Bình thường (không có CSS bố cục) các thẻ `div` liên tiếp trong trang được hiển thị như thế nào?
+*A. Mỗi thẻ div bắt đầu một dòng mới, xếp theo chiều dọc.
+B. Nằm trên cùng một hàng ngang.
+C. Chồng lên nhau tại cùng một vị trí.
+D. Bị ẩn cho tới khi được trỏ chuột.
+Lời giải: div là phần tử khối, mặc định chiếm cả dòng nên các div xếp dọc. Muốn xếp ngang cần display: flex cho phần tử cha.
+
+Câu 8. Để các khối con của `.row` xếp thành hàng ngang và tự xuống hàng khi hết chỗ, cần khai báo
+A. `.row { display: none; }`
+B. `.row { text-align: center; }`
+C. `.row { flex: 0 0 100%; }`
+*D. `.row { display: flex; flex-wrap: wrap; }`
+Lời giải: display: flex xếp các khối con thành hàng; flex-wrap: wrap cho phép xuống hàng.
+
+Câu 9. Mỗi khối có `flex: 0 0 50%;` thì một hàng có tối đa bao nhiêu khối?
+A. 1
+*B. 2
+C. 3
+D. 5
+Lời giải: Hai khối × 50% = 100%; khối thứ ba bị đẩy xuống hàng tiếp theo.
+
+Câu 10. Một hàng có ba khối, mỗi khối khai báo `flex: 0 0 40%;` (có flex-wrap: wrap). Kết quả hiển thị là
+A. ba khối nằm vừa một hàng.
+B. ba khối bị ẩn.
+*C. hai khối đầu nằm trên một hàng, khối thứ ba xuống hàng dưới.
+D. mỗi khối chiếm cả một hàng.
+Lời giải: 3 × 40% = 120% vượt quá 100%; hai khối đầu chiếm 80%, khối thứ ba không còn đủ chỗ nên xuống hàng.
+
+Câu 11. Trong bài, vì sao khối `@media` nên đặt ở cuối tệp style.css?
+A. Vì trình duyệt chỉ đọc dòng cuối của tệp CSS.
+B. Vì @media không được đứng trước thẻ link.
+*C. Vì mẫu trong @media thường có cùng trọng số với mẫu thường, phải viết sau mới thắng.
+D. Vì đặt ở đầu tệp thì trang không hiển thị.
+Lời giải: Khi thiết bị thoả điều kiện, mẫu .block_3 trong @media và mẫu .block_3 bên ngoài cùng trọng số 10; theo nguyên tắc cascading mẫu viết sau được dùng.
+
+Câu 12. Mẫu `.noi-dung img { max-width: 100%; }` có tác dụng gì?
+*A. Ảnh trong vùng nội dung không bao giờ rộng hơn vùng chứa nó.
+B. Mọi ảnh trong trang luôn rộng gấp đôi.
+C. Ảnh trong vùng nội dung bị ẩn.
+D. Ảnh được lặp lại kín vùng nội dung.
+Lời giải: max-width: 100% giới hạn độ rộng của ảnh không vượt quá độ rộng phần tử cha, ảnh không tràn ra ngoài trên màn hình hẹp.
+
+Câu 13. Mẫu `.noi-dung { max-width: 900px; margin: 0 auto; }` làm cho vùng nội dung
+A. luôn rộng đúng 900 px và nằm sát lề trái.
+B. bị ẩn khi màn hình rộng hơn 900 px.
+C. có chữ cỡ 900 px.
+*D. rộng tối đa 900 px và nằm giữa trang theo chiều ngang.
+Lời giải: Lề trái, phải auto chia đều khoảng trống hai bên nên khối nằm giữa; max-width giới hạn độ rộng tối đa.
+
+Câu 14. Trang index.html nằm trong thư mục clb, ảnh logo.png nằm trong thư mục clb/anh. Thẻ nào chèn đúng ảnh vào index.html?
+A. `<img src="logo.png" alt="Logo">`
+*B. `<img src="anh/logo.png" alt="Logo">`
+C. `<img src="anh\logo.png" alt="Logo">`
+D. `<img href="anh/logo.png" alt="Logo">`
+Lời giải: Đường dẫn tương đối từ thư mục clb là anh/logo.png, dùng dấu gạch xuôi; thẻ img dùng thuộc tính src, không dùng href.
+
+Câu 15. Sau khi tạo xong các trang, việc kiểm tra nào là cần thiết nhất trước khi giới thiệu website?
+A. Đếm số dòng mã HTML của mỗi trang.
+*B. Nháy lần lượt các liên kết để chắc chắn mọi trang mở được, không có liên kết hỏng.
+C. Xoá tệp style.css để trang tải nhanh hơn.
+D. Đổi tên tất cả các tệp thành chữ in hoa.
+Lời giải: Kiểm tra liên kết, định dạng thống nhất và hiển thị trên màn hình hẹp giúp phát hiện lỗi trước khi giới thiệu.
+
+Câu 16. Liên kết `<a href="The_Thao.html">` không mở được trang khi đưa website lên máy chủ web, trong khi tệp có tên the_thao.html. Nguyên nhân có thể là
+A. thẻ a không dùng được trên máy chủ web.
+B. tệp HTML không được có dấu gạch dưới.
+C. liên kết phải viết bằng thẻ link.
+*D. máy chủ web phân biệt chữ hoa, chữ thường trong tên tệp.
+Lời giải: Nhiều máy chủ web phân biệt chữ hoa, chữ thường; The_Thao.html và the_thao.html là hai tên khác nhau. Nên đặt tên tệp toàn chữ thường và viết đúng tên trong liên kết.
+
+Câu 17. Mẫu định dạng `.block_3 h3 { font-size: 24px; }` áp dụng cho
+A. mọi tiêu đề h3 trong trang.
+*B. các tiêu đề h3 nằm bên trong phần tử có lớp block_3.
+C. phần tử có lớp block_3 đứng ngay sau h3.
+D. chỉ khối block_3 thứ ba.
+Lời giải: Bộ chọn có dấu cách chọn phần tử nằm bên trong. h3 ở ngoài các khối block_3 không bị ảnh hưởng.
+
+Câu 18. Trọng số của bộ chọn `.block_3:hover h3` là
+A. 3
+B. 12
+*C. 21
+D. 30
+Lời giải: 1 lớp (10) + 1 lớp giả (10) + 1 phần tử (1) = 21.
+
+Câu 19. Bạn Vy muốn mọi đoạn văn đổi sang chữ đỏ, đậm khi di chuột qua. Mẫu nào đúng?
+A. `p:active { color: red; font-weight: bold; }`
+B. `p::first-line { color: red; font-weight: bold; }`
+*C. `p:hover { color: red; font-weight: bold; }`
+D. `p:link { color: red; font-weight: bold; }`
+Lời giải: Di chuột qua ứng với :hover. :link chỉ dùng cho liên kết chưa mở.
+
+Câu 20. Trong biểu mẫu đăng kí, nút gửi biểu mẫu được tạo bằng
+*A. `<input type="submit" value="Gửi đăng kí">`
+B. `<input type="text" value="Gửi">`
+C. `<input type="checkbox" value="Gửi">`
+D. `<option>Gửi</option>`
+Lời giải: input type="submit" tạo nút gửi; chữ trên nút là giá trị của thuộc tính value.
+
+Câu 21. Muốn đổi sang một thiết kế giao diện mới cho website mà không phải sửa nội dung các trang, cách làm phù hợp là
+A. viết lại toàn bộ nội dung các trang HTML.
+B. thêm CSS nội tuyến vào từng thẻ.
+*C. viết tệp CSS mới (ví dụ style2.css) rồi đổi đường dẫn trong thẻ link của các trang, hoặc sửa trực tiếp style.css.
+D. xoá thẻ link khỏi tất cả các trang.
+Lời giải: Nội dung (HTML) và cách trình bày (CSS) tách riêng, nên đổi giao diện chỉ cần thay đổi tệp CSS.
+
+Câu 22. Trong thiết kế mới, mỗi khối có `flex: 0 0 31%; margin: 1%;` (margin áp dụng cả bốn phía). Một hàng có tối đa bao nhiêu khối như vậy?
+*A. 3
+B. 4
+C. 5
+D. 6
+Lời giải: Mỗi khối chiếm 31% cộng lề trái, phải 1% mỗi bên là 33%; ba khối chiếm 99%, khối thứ tư (132%) phải xuống hàng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm của Tùng viết trang chủ index.html như sau (rút gọn):
+```html
+<head>
+  <meta charset="UTF-8">
+  <title>Câu lạc bộ ngoại khoá</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="banner"><h1>Các câu lạc bộ ngoại khoá</h1></header>
+  <section class="slogan">...</section>
+  <footer>
+    <a href="index.html">Trang chủ</a>
+    <a href="the_thao.html">CLB Thể thao</a>
+  </footer>
+</body>
+```
+a) Trang được định dạng bởi tệp style.css nằm cùng thư mục với index.html. (Đ)
+b) Thẻ `<meta charset="UTF-8">` giúp hiển thị đúng chữ tiếng Việt có dấu. (Đ)
+c) Liên kết “CLB Thể thao” sẽ mở trang the_thao.html trong thư mục anh. (S)
+d) Thẻ header có lớp banner nên nhận các mẫu định dạng của bộ chọn `.banner` trong style.css. (Đ)
+Lời giải: a) href="style.css" là tệp cùng thư mục. b) UTF-8 là bảng mã Unicode. c) Chỉ có tên tệp nên the_thao.html nằm cùng thư mục với index.html. d) Bộ chọn lớp .banner chọn mọi phần tử có class="banner".
+
+Câu 2. Tệp style.css có các mẫu:
+```css
+.block_3 { flex: 0 0 33.33%; }
+.block_3 h3 { color: #1d6fa5; }
+.block_3:hover { background-color: #dcf1ef; }
+.block_3:hover h3 { color: #b42318; }
+```
+a) Khi chưa trỏ chuột, tiêu đề h3 trong các khối có màu #1d6fa5. (Đ)
+b) Khi trỏ chuột vào một khối, cả ba khối cùng đổi màu nền. (S)
+c) Khi trỏ chuột vào một khối, tiêu đề h3 của khối đó đổi sang màu #b42318. (Đ)
+d) Bộ chọn `.block_3 h3` có trọng số lớn hơn `.block_3:hover h3`. (S)
+Lời giải: a) Chỉ mẫu .block_3 h3 áp dụng. b) :hover chỉ áp dụng cho khối đang được trỏ chuột. c) .block_3:hover h3 (21) thắng .block_3 h3 (11). d) 11 nhỏ hơn 21.
+
+Câu 3. Xét trang the_thao.html được tạo bằng cách nhân bản index.html rồi sửa phần nội dung, trong đó có bảng:
+```html
+<table>
+  <tr><th>Nhóm</th><th>Thời gian</th></tr>
+  <tr><td>Bóng đá</td><td>Chiều thứ Ba</td></tr>
+  <tr><td>Cầu lông</td><td>Chiều thứ Sáu</td></tr>
+</table>
+```
+a) Trang the_thao.html giữ nguyên phần banner và chân trang nên có bố cục giống trang chủ. (Đ)
+b) Bảng có 3 hàng và 2 cột. (Đ)
+c) Thẻ `<th>` tạo ô tiêu đề của bảng. (Đ)
+d) Mẫu `th, td { border: 1px solid #999999; }` chỉ kẻ khung cho các ô tiêu đề. (S)
+Lời giải: a) Nhân bản giữ nguyên các phần chung. b) 3 thẻ tr, mỗi hàng 2 ô. c) th là ô tiêu đề, td là ô dữ liệu. d) Dấu phẩy nhóm hai bộ chọn: cả th và td đều được kẻ khung.
+
+Câu 4. Bạn Mai xem trang chủ trên điện thoại thấy ba khối vẫn chen chúc trên một hàng. Tệp style.css của Mai như sau (rút gọn):
+```css
+@media only screen and (max-width: 600px) {
+  .block_3 { flex: 0 0 100%; }
+}
+.row { display: flex; flex-wrap: wrap; }
+.block_3 { flex: 0 0 33.33%; }
+```
+a) Màn hình điện thoại rộng 400 px thoả điều kiện của khối @media. (Đ)
+b) Hai mẫu `.block_3` có cùng trọng số 10. (Đ)
+c) Lỗi xảy ra vì mẫu `.block_3` bên ngoài viết sau nên thắng mẫu trong @media. (Đ)
+d) Cách sửa đúng là xoá khai báo `flex-wrap: wrap` của `.row`. (S)
+Lời giải: a) 400 ≤ 600. b) Mỗi bộ chọn có 1 lớp. c) Cùng trọng số thì mẫu viết sau thắng. d) Cần chuyển khối @media xuống cuối tệp; xoá flex-wrap thì các khối càng không thể xuống hàng.

@@ -1,0 +1,203 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thẻ nào dùng để chèn ảnh vào trang web?
+A. `<photo>`
+B. `<image>`
+C. `<picture-src>`
+*D. `<img>`
+Lời giải: Ảnh được chèn bằng thẻ rỗng `<img>`, đường dẫn tới tệp ảnh ghi trong thuộc tính src.
+
+Câu 2. Thuộc tính bắt buộc của thẻ `<img>`, chỉ ra đường dẫn tới tệp ảnh, là
+A. `alt`
+*B. `src`
+C. `href`
+D. `title`
+Lời giải: src (source) chứa đường dẫn tới tệp ảnh. href dùng cho liên kết; alt là văn bản thay thế; title là chú thích khi đưa chuột lên.
+
+Câu 3. Thuộc tính `alt` của thẻ `<img>` dùng để
+A. đặt chiều cao cho ảnh.
+B. tạo liên kết cho ảnh.
+C. làm ảnh tự động đổi màu.
+*D. ghi văn bản thay thế, hiện ra khi ảnh không tải được.
+Lời giải: alt là văn bản thay thế: hiện khi ảnh lỗi và được phần mềm đọc màn hình đọc cho người khiếm thị.
+
+Câu 4. Định dạng ảnh nào sau đây là ảnh đồ hoạ vectơ?
+A. JPG
+B. PNG
+*C. SVG
+D. GIF
+Lời giải: SVG lưu hình bằng các đường, hình học nên là ảnh vectơ, phóng to không vỡ nét. JPG, PNG, GIF là ảnh điểm ảnh.
+
+Câu 5. Định dạng ảnh nào tạo được ảnh động và chỉ dùng tối đa 256 màu?
+A. JPG
+B. BMP
+C. SVG
+*D. GIF
+Lời giải: GIF hỗ trợ ảnh động, bảng màu tối đa 256 màu.
+
+Câu 6. Phát biểu nào sau đây về thẻ `<img>` là đúng?
+A. Thẻ `<img>` chỉ chèn được ảnh định dạng JPG.
+B. Thẻ `<img>` bắt buộc phải có cả width và height.
+C. Thẻ `<img>` phải đặt trong thẻ `<head>`.
+*D. Thẻ `<img>` là thẻ rỗng, không có thẻ đóng.
+Lời giải: `<img>` không có thẻ đóng; chèn được nhiều định dạng (JPG, PNG, GIF, SVG,...); đặt trong body; width, height không bắt buộc.
+
+Câu 7. Thẻ nào dùng để chèn âm thanh vào trang web?
+A. `<sound>`
+B. `<music>`
+*C. `<audio>`
+D. `<video>`
+Lời giải: Âm thanh chèn bằng `<audio>`, video chèn bằng `<video>`. `<sound>`, `<music>` không phải thẻ HTML.
+
+Câu 8. Thuộc tính `controls` trong thẻ `<video>` có tác dụng gì?
+A. Làm video phát lặp lại.
+B. Làm video tự động phát khi mở trang.
+*C. Hiện thanh điều khiển: phát/tạm dừng, thời gian, âm lượng.
+D. Đặt ảnh bìa cho video.
+Lời giải: controls hiện thanh điều khiển. Tự phát là autoplay, lặp lại là loop, ảnh bìa là poster.
+
+Câu 9. Thuộc tính nào làm video phát lặp lại khi hết?
+A. `autoplay`
+*B. `loop`
+C. `muted`
+D. `poster`
+Lời giải: loop phát lặp; autoplay tự phát; muted tắt tiếng; poster là ảnh hiển thị trước khi phát.
+
+Câu 10. Thuộc tính `poster` dùng cho thẻ nào?
+*A. `<video>`
+B. `<audio>`
+C. `<img>`
+D. `<iframe>`
+Lời giải: poster là ảnh hiển thị trong khung video trước khi video được phát; audio không có khung hình nên không có poster.
+
+Câu 11. Định dạng tệp nào sau đây là tệp âm thanh được hầu hết trình duyệt hỗ trợ?
+*A. .mp3
+B. .png
+C. .docx
+D. .exe
+Lời giải: MP3 là định dạng âm thanh phổ biến (cùng WAV, OGG). .png là ảnh, .docx là văn bản Word, .exe là chương trình.
+
+Câu 12. Thẻ `<source>` bên trong thẻ `<video>` dùng để
+A. tạo liên kết tới trang web khác.
+B. hiển thị mã nguồn HTML của trang.
+*C. khai báo một tệp nguồn của video; có thể khai báo nhiều tệp ở các định dạng khác nhau.
+D. đặt chú thích cho video.
+Lời giải: Mỗi `<source src="..." type="...">` khai báo một tệp; trình duyệt dùng tệp đầu tiên mà nó phát được.
+
+Câu 13. Khung nội tuyến (iframe) là
+A. một khung viền trang trí bao quanh ảnh.
+*B. một khung trong trang web dùng để hiển thị một trang web khác bên trong trang hiện tại.
+C. một bảng có viền đậm.
+D. thanh điều khiển của video.
+Lời giải: iframe (inline frame) hiển thị một trang web khác (cùng hoặc khác website) bên trong trang hiện tại.
+
+Câu 14. Thuộc tính nào của thẻ `<iframe>` chỉ ra trang được hiển thị trong khung?
+A. `href`
+B. `name`
+C. `target`
+*D. `src`
+Lời giải: src của iframe là đường dẫn tới trang hiển thị trong khung; name là tên khung; target là thuộc tính của thẻ a.
+
+Câu 15. Ảnh gốc có kích thước 720 × 450 pixel được chèn với `width="600"`, không có height. Ảnh hiển thị có kích thước bao nhiêu?
+A. 600 × 450 pixel
+B. 600 × 600 pixel
+C. 720 × 375 pixel
+*D. 600 × 375 pixel
+Lời giải: Chiều cao tự tính theo tỉ lệ ảnh gốc: 450 × 600 : 720 = 375 pixel.
+
+Câu 16. Ảnh gốc 800 × 600 pixel được chèn với `width="400" height="400"`. Khi hiển thị, ảnh sẽ
+A. giữ đúng tỉ lệ, kích thước 400 × 300 pixel.
+*B. bị méo vì tỉ lệ 400 × 400 khác tỉ lệ ảnh gốc.
+C. giữ nguyên kích thước 800 × 600 pixel.
+D. không hiển thị.
+Lời giải: Đặt cả hai chiều thì trình duyệt kéo ảnh đúng 400 × 400 pixel; tỉ lệ 1 : 1 khác 4 : 3 nên ảnh bị méo (bị co theo chiều ngang).
+
+Câu 17. Đoạn mã `<img src="hinh/logo.png" alt="Logo trường">` hiển thị dòng chữ “Logo trường” thay cho ảnh. Nguyên nhân có thể là
+A. thiếu thuộc tính width.
+B. ảnh PNG không chèn được bằng thẻ img.
+*C. không có tệp logo.png trong thư mục hinh (đường dẫn sai hoặc tệp bị xoá).
+D. thuộc tính alt làm ảnh bị ẩn.
+Lời giải: Khi không tải được ảnh (sai đường dẫn, tệp không tồn tại,...), trình duyệt hiện nội dung alt.
+
+Câu 18. Đoạn mã nào chèn tệp âm thanh `am_thanh/bai_hat.mp3` có thanh điều khiển?
+*A. `<audio src="am_thanh/bai_hat.mp3" controls></audio>`
+B. `<audio href="am_thanh/bai_hat.mp3"></audio>`
+C. `<img src="am_thanh/bai_hat.mp3" controls>`
+D. `<a src="am_thanh/bai_hat.mp3" controls></a>`
+Lời giải: Thẻ audio, thuộc tính src chứa đường dẫn, controls hiện thanh điều khiển. audio không dùng href; img, a không phát được âm thanh.
+
+Câu 19. Đoạn mã `<video src="video/khai_giang.mp4" width="480" height="270"></video>` hiển thị khung video nhưng người xem không có nút để phát. Cần sửa thế nào?
+*A. Thêm thuộc tính controls vào thẻ mở `<video>`.
+B. Đổi thẻ video thành thẻ audio.
+C. Thêm thuộc tính alt.
+D. Xoá thuộc tính width và height.
+Lời giải: Không có controls thì không có thanh điều khiển. Thêm controls: `<video src="..." width="480" height="270" controls>`.
+
+Câu 20. Để video tự phát khi mở trang mà không bị trình duyệt chặn, thường phải ghi kèm những thuộc tính nào?
+*A. `autoplay` và `muted`
+B. `loop` và `controls`
+C. `autoplay` và `poster`
+D. `width` và `height`
+Lời giải: Hầu hết trình duyệt chặn video tự phát có tiếng; ghi autoplay kèm muted (tắt tiếng) thì video tự phát được.
+
+Câu 21. Trang chính có khung `<iframe name="noi_dung"></iframe>`. Liên kết nào khi nháy sẽ mở trang tin_tuc.html bên trong khung đó?
+A. `<a href="tin_tuc.html" target="_blank">Tin tức</a>`
+*B. `<a href="tin_tuc.html" target="noi_dung">Tin tức</a>`
+C. `<a href="tin_tuc.html" name="noi_dung">Tin tức</a>`
+D. `<a href="noi_dung" target="tin_tuc.html">Tin tức</a>`
+Lời giải: target của liên kết phải trùng name của iframe. _blank mở thẻ mới; name trong thẻ a không chỉ nơi mở.
+
+Câu 22. Muốn nhúng video YouTube vào trang bằng iframe, địa chỉ ghi trong src nên có dạng nào?
+A. `https://www.youtube.com/watch?v=MA_VIDEO`
+*B. `https://www.youtube.com/embed/MA_VIDEO`
+C. `youtube/MA_VIDEO.mp4`
+D. `https://www.youtube.com/results?search_query=MA_VIDEO`
+Lời giải: YouTube chỉ cho nhúng qua địa chỉ dạng /embed/ (lấy ở mục Chia sẻ → Nhúng). Địa chỉ trang xem watch?v= không hiển thị được trong iframe.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho đoạn mã:
+```html
+<img src="hinh/san_truong.jpg" alt="Sân trường giờ ra chơi" width="400">
+```
+Biết ảnh gốc có kích thước 1200 × 800 pixel.
+a) Ảnh san_truong.jpg nằm trong thư mục con hinh của thư mục chứa trang. (Đ)
+b) Ảnh hiển thị có chiều cao khoảng 267 pixel. (Đ)
+c) Nếu đổi tên tệp ảnh thành san-truong.jpg mà không sửa mã thì ảnh vẫn hiển thị bình thường. (S)
+d) Dòng chữ “Sân trường giờ ra chơi” luôn hiện bên dưới ảnh. (S)
+Lời giải: a) Đường dẫn tương đối hinh/... b) 800 × 400 : 1200 ≈ 266,7 pixel. c) Tên tệp trong src không khớp nên ảnh lỗi, trình duyệt hiện nội dung alt. d) alt chỉ hiện khi ảnh không tải được.
+
+Câu 2. Cho đoạn mã:
+```html
+<video width="320" height="240" controls autoplay muted>
+  <source src="video/war_is_over.mp4" type="video/mp4">
+  Trình duyệt không hỗ trợ thẻ video.
+</video>
+```
+a) Khung video rộng 320 pixel, cao 240 pixel. (Đ)
+b) Video tự phát ở chế độ tắt tiếng khi mở trang. (Đ)
+c) Dòng chữ “Trình duyệt không hỗ trợ thẻ video.” luôn hiện phía dưới khung video. (S)
+d) Đoạn mã này không có thanh điều khiển vì đã dùng thẻ source. (S)
+Lời giải: a) width, height. b) autoplay kèm muted. c) Dòng chữ đó chỉ hiện ở trình duyệt không hỗ trợ thẻ video. d) Có thuộc tính controls nên có thanh điều khiển; thẻ source chỉ khai báo tệp nguồn.
+
+Câu 3. Trang cau_lac_bo.html có đoạn mã:
+```html
+[<a href="the_thao.html" target="iframe">Câu lạc bộ Thể thao</a>]
+[<a href="nghe_thuat.html" target="iframe">Câu lạc bộ Nghệ thuật</a>]
+<iframe name="iframe" src="the_thao.html" width="650" height="400"></iframe>
+```
+a) Khi mới mở trang, khung nội tuyến hiển thị trang the_thao.html. (Đ)
+b) Nháy vào “Câu lạc bộ Nghệ thuật”, trang nghe_thuat.html hiện ra bên trong khung, hai liên kết vẫn giữ nguyên ở đầu trang. (Đ)
+c) Nháy vào một trong hai liên kết, trang đích mở ra ở một thẻ mới của trình duyệt. (S)
+d) Nếu đổi name="iframe" thành name="khung" mà không sửa hai liên kết thì trang đích vẫn mở trong khung. (S)
+Lời giải: a) src="the_thao.html". b) target="iframe" trùng name của khung. c) Trang đích mở trong khung, không phải thẻ mới. d) target phải trùng name; không còn khung tên iframe nên trình duyệt mở trang ở thẻ mới.
+
+Câu 4. Bạn Lan muốn đưa một bài hát yêu thích trên YouTube vào trang giới thiệu bản thân bằng đoạn mã:
+```html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MA_VIDEO" title="Bài hát yêu thích" allowfullscreen></iframe>
+```
+a) Đây là cách nhúng video bằng khung nội tuyến. (Đ)
+b) Thuộc tính allowfullscreen cho phép phóng video ra toàn màn hình. (Đ)
+c) Lan phải tải tệp video về máy và chép vào thư mục website thì khung mới hiển thị được. (S)
+d) Có thể thay thẻ iframe bằng `<img src="https://www.youtube.com/embed/MA_VIDEO">` để video vẫn phát được. (S)
+Lời giải: a) iframe hiển thị trang trình phát của YouTube ngay trong trang. b) allowfullscreen cho phép toàn màn hình. c) Video vẫn nằm trên máy chủ YouTube, không cần tải về. d) Thẻ img chỉ hiển thị ảnh, không phát được video hay trang web.

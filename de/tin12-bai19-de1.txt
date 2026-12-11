@@ -1,0 +1,171 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Vì sao dịch vụ sửa chữa và bảo trì máy tính ngày càng phổ biến và phát triển?
+*A. Vì công nghệ thông tin được ứng dụng trong hầu hết các lĩnh vực, nhu cầu sử dụng máy tính ngày càng tăng.
+B. Vì máy tính hiện nay không bao giờ bị hỏng.
+C. Vì người dùng không còn sử dụng phần mềm.
+D. Vì máy tính chỉ được dùng trong các phòng thí nghiệm.
+Lời giải: Máy tính và thiết bị số có mặt ở mọi gia đình, cơ quan, doanh nghiệp; càng nhiều thiết bị thì nhu cầu sửa chữa, bảo trì càng lớn.
+
+Câu 2. Điểm khác nhau cơ bản giữa bảo trì và sửa chữa máy tính là
+A. bảo trì chỉ làm khi máy đã hỏng hoàn toàn.
+*B. bảo trì được thực hiện định kì để phòng ngừa hỏng hóc, sửa chữa thực hiện khi máy đã gặp sự cố.
+C. sửa chữa được thực hiện định kì, cả khi máy đang hoạt động tốt.
+D. bảo trì chỉ liên quan đến phần mềm, sửa chữa chỉ liên quan đến phần cứng.
+Lời giải: Bảo trì là phòng ngừa, duy trì hiệu năng (vệ sinh, kiểm tra, cập nhật, sao lưu); sửa chữa là khắc phục khi máy đã hỏng. Cả hai đều có thể liên quan đến phần cứng lẫn phần mềm.
+
+Câu 3. Công việc nào sau đây thuộc nghề sửa chữa và bảo trì máy tính?
+A. Thiết kế logo quảng cáo cho doanh nghiệp.
+B. Lập báo cáo tài chính hằng quý.
+*C. Cài đặt và cập nhật phần mềm cho máy tính.
+D. Biên tập nội dung bài báo.
+Lời giải: Cài đặt, cập nhật phần mềm là một trong các công việc chính của nghề; các công việc còn lại thuộc nghề thiết kế, kế toán, báo chí.
+
+Câu 4. Lắp thêm RAM và thay ổ đĩa cứng HDD bằng ổ SSD để máy chạy nhanh hơn thuộc nhóm công việc nào?
+A. Khôi phục dữ liệu bị hỏng hay mất mát.
+B. Hướng dẫn sử dụng phần mềm mới.
+C. Bảo vệ máy tính khỏi virus.
+*D. Nâng cấp phần cứng máy tính.
+Lời giải: Thay, lắp thêm linh kiện để tăng khả năng của máy là nâng cấp phần cứng.
+
+Câu 5. Một cô giáo xoá nhầm tệp bài giảng quan trọng và nhờ kĩ thuật viên lấy lại. Đây là công việc
+A. tư vấn giải pháp tối ưu máy tính.
+*B. khôi phục dữ liệu bị hỏng hay mất mát.
+C. nâng cấp phần mềm.
+D. cài đặt hệ điều hành.
+Lời giải: Lấy lại tệp bị xoá nhầm, dữ liệu trên ổ đĩa bị lỗi thuộc công việc khôi phục dữ liệu.
+
+Câu 6. Cả phòng máy của trường đột nhiên không truy cập được Internet. Kĩ thuật viên được gọi đến để
+*A. khắc phục sự cố mạng máy tính.
+B. thay mới toàn bộ máy tính.
+C. hướng dẫn học sinh soạn thảo văn bản.
+D. cài thêm trò chơi cho các máy.
+Lời giải: Mất kết nối Internet là sự cố mạng; khắc phục sự cố máy tính, mạng máy tính là một công việc chính của nghề.
+
+Câu 7. Kiến thức về phần cứng của người làm nghề sửa chữa và bảo trì máy tính gồm
+A. biết viết chương trình bằng nhiều ngôn ngữ lập trình.
+B. biết thiết kế giao diện trang web.
+C. biết quản lí dự án phần mềm.
+*D. hiểu các thành phần cơ bản của máy tính, biết kiểm tra, tháo lắp, sửa chữa hoặc thay thế chúng.
+Lời giải: Kiến thức phần cứng: hiểu bo mạch chủ, CPU, RAM, ổ đĩa, nguồn,... và cách kiểm tra, tháo lắp, thay thế.
+
+Câu 8. Yêu cầu nào sau đây thuộc nhóm kiến thức về phần mềm của nghề?
+A. Biết hàn, thay linh kiện trên bo mạch.
+B. Biết bấm đầu dây mạng.
+*C. Biết cài đặt, cấu hình, sửa lỗi hệ điều hành, phần mềm văn phòng, trình duyệt; biết phát hiện và loại bỏ phần mềm độc hại.
+D. Biết vệ sinh quạt tản nhiệt.
+Lời giải: Các ý còn lại thuộc kiến thức phần cứng hoặc mạng.
+
+Câu 9. Kiến thức về mạng máy tính giúp người làm nghề
+A. vẽ tranh minh hoạ cho tài liệu.
+B. thay vỏ máy tính bị nứt.
+*C. kết nối, cấu hình mạng cục bộ, Internet và xử lí lỗi như nghẽn mạng, mất kết nối.
+D. tính lương cho nhân viên.
+Lời giải: Kiến thức mạng gồm cách kết nối, cấu hình mạng cục bộ, Internet và kiểm tra, xử lí các lỗi mạng.
+
+Câu 10. Kĩ năng nào sau đây được nêu là kĩ năng cần có của người làm nghề sửa chữa và bảo trì máy tính?
+*A. Kĩ năng giao tiếp.
+B. Kĩ năng biểu diễn nhạc cụ.
+C. Kĩ năng chạy cự li dài.
+D. Kĩ năng nấu ăn.
+Lời giải: Các kĩ năng cần có: học hỏi, cập nhật kiến thức; giải quyết vấn đề; giao tiếp; quản lí thời gian.
+
+Câu 11. Vì sao người làm nghề sửa chữa và bảo trì máy tính cần kĩ năng học hỏi, cập nhật kiến thức?
+A. Vì máy tính không thay đổi trong nhiều chục năm.
+B. Vì khách hàng yêu cầu thợ phải có nhiều bằng cấp.
+C. Vì nghề này không cần kiến thức chuyên môn.
+*D. Vì phần cứng, phần mềm thay đổi rất nhanh, liên tục có thiết bị và phiên bản mới.
+Lời giải: Công nghệ phát triển nhanh; không cập nhật thì người làm nghề không xử lí được thiết bị, phần mềm mới.
+
+Câu 12. Yếu tố nào làm nhu cầu nhân lực cho dịch vụ sửa chữa, bảo trì máy tính tăng cao?
+A. Số lượng máy tính và thiết bị số ngày càng giảm.
+*B. Cách mạng công nghiệp lần thứ tư đưa đến sự bùng nổ việc sử dụng máy tính và thiết bị số.
+C. Thiết bị không còn cần nâng cấp, thay thế.
+D. Mọi người dùng đều tự sửa được máy tính.
+Lời giải: Bùng nổ thiết bị số, công nghệ thay đổi nhanh và mô hình làm việc mới làm nhu cầu nhân lực tăng.
+
+Câu 13. Thay đổi nào trong mô hình làm việc của nghề sửa chữa và bảo trì máy tính được nêu trong bài?
+A. Chỉ nhận sửa máy tại nhà khách hàng.
+B. Ngừng hỗ trợ phần mềm, chỉ sửa phần cứng.
+C. Không còn tư vấn cho khách hàng.
+*D. Chẩn đoán và sửa lỗi từ xa, cung cấp dịch vụ trực tuyến.
+Lời giải: Nhờ Internet, nhiều lỗi phần mềm được chẩn đoán, sửa từ xa; dịch vụ hỗ trợ trực tuyến tạo thêm việc làm mới.
+
+Câu 14. Ngành học nào ở bậc trung cấp, cao đẳng, trường nghề liên quan trực tiếp đến nghề sửa chữa và bảo trì máy tính?
+A. Kĩ thuật chế biến món ăn.
+*B. Kĩ thuật sửa chữa, lắp ráp máy tính.
+C. Kế toán doanh nghiệp.
+D. Điều dưỡng.
+Lời giải: Ở bậc trung cấp, cao đẳng, trường nghề có các ngành Kĩ thuật máy tính; Kĩ thuật sửa chữa, lắp ráp máy tính.
+
+Câu 15. Ngành học nào ở bậc đại học có liên quan đến nghề sửa chữa và bảo trì máy tính?
+A. Luật kinh tế.
+B. Ngôn ngữ Anh.
+*C. Kĩ thuật máy tính.
+D. Quản trị khách sạn.
+Lời giải: Các ngành đại học liên quan: Kĩ thuật máy tính, Mạng máy tính, Khoa học máy tính, An toàn thông tin, Công nghệ phần mềm.
+
+Câu 16. Một cửa hàng sửa chữa máy tính nhỏ đăng tin tuyển người biết lắp ráp, cài đặt, sửa lỗi thông thường cho máy tính cá nhân. Vị trí này phù hợp nhất với
+*A. kĩ thuật viên máy tính.
+B. kĩ sư khoa học máy tính chuyên nghiên cứu thuật toán.
+C. nhà thiết kế đồ hoạ.
+D. chuyên viên phân tích tài chính.
+Lời giải: Cơ sở nhỏ thường yêu cầu kiến thức cơ bản và thành thạo thao tác lắp đặt, sửa chữa, phù hợp với kĩ thuật viên máy tính.
+
+Câu 17. Trước khi cài lại hệ điều hành cho máy tính của khách hàng, việc nào cần làm trước tiên?
+*A. Sao lưu dữ liệu quan trọng của khách hàng.
+B. Xoá hết dữ liệu để máy chạy nhanh hơn.
+C. Tháo RAM ra khỏi máy.
+D. Đổi tên người dùng của máy.
+Lời giải: Cài lại hệ điều hành thường xoá dữ liệu trên phân vùng hệ thống; cần sao lưu trước để không làm mất dữ liệu.
+
+Câu 18. Khi chuẩn bị tháo vỏ máy tính để kiểm tra linh kiện, việc đầu tiên phải làm là
+A. bật máy để xem quạt có quay không.
+*B. tắt máy và rút dây nguồn điện.
+C. cắm thêm dây mạng.
+D. mở phần mềm diệt virus.
+Lời giải: Không tháo máy khi còn cắm điện để đảm bảo an toàn cho người và linh kiện.
+
+Câu 19. Bạn An nhận được cuộc gọi tự xưng là “nhân viên hỗ trợ kĩ thuật”, báo máy tính của An nhiễm virus và yêu cầu cài phần mềm điều khiển từ xa rồi chuyển khoản phí sửa chữa. An nên làm gì?
+A. Làm theo ngay để máy được sửa sớm.
+B. Cung cấp mật khẩu để họ kiểm tra giúp.
+*C. Từ chối, không cài phần mềm, không chuyển tiền; báo cho người lớn hoặc liên hệ đơn vị hỗ trợ chính thức.
+D. Chuyển tiền trước rồi mới hỏi lại.
+Lời giải: Giả danh hỗ trợ kĩ thuật để chiếm quyền điều khiển máy và lừa tiền là hình thức lừa đảo phổ biến.
+
+Câu 20. Theo yêu cầu Vận dụng, nội dung nào không cần có trong báo cáo hướng nghiệp về một nghề dịch vụ thuộc ngành Công nghệ thông tin?
+A. Những công việc chính mà người làm nghề phải thực hiện.
+B. Ngành học có liên quan ở các bậc học tiếp theo.
+C. Nhu cầu nhân lực của xã hội hiện tại và trong tương lai gần.
+*D. Giá bán các mẫu máy tính mới nhất trên thị trường.
+Lời giải: Báo cáo gồm: tên nghề; công việc chính; yêu cầu kiến thức, kĩ năng; ngành học liên quan; nhu cầu nhân lực.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một trường học kí hợp đồng bảo trì định kì phòng máy với một công ti dịch vụ. Mỗi tháng, kĩ thuật viên đến vệ sinh máy, kiểm tra phần cứng, cập nhật phần mềm và sao lưu dữ liệu.
+a) Các công việc trên giúp phát hiện sớm hỏng hóc và kéo dài tuổi thọ máy. (Đ)
+b) Vì đã có hợp đồng bảo trì nên phòng máy chắc chắn không bao giờ bị hỏng. (S)
+c) Thuê dịch vụ bảo trì có thể tiết kiệm hơn khi trường không có nhân viên kĩ thuật riêng. (Đ)
+d) Bảo trì định kì chỉ cần làm khi máy tính đã hỏng. (S)
+Lời giải: a) Đây là mục đích của bảo trì. b) Bảo trì giảm nguy cơ hỏng chứ không loại bỏ hoàn toàn. c) Đơn vị nhỏ thường không có nhân viên kĩ thuật, thuê dịch vụ giúp tiết kiệm. d) Bảo trì làm định kì, cả khi máy chạy bình thường; khắc phục khi đã hỏng là sửa chữa.
+
+Câu 2. Xét các phát biểu về yêu cầu đối với người làm nghề sửa chữa và bảo trì máy tính:
+a) Cần biết cách kiểm tra, tháo lắp, sửa chữa hoặc thay thế phần cứng. (Đ)
+b) Không cần hiểu biết về mạng máy tính vì nghề chỉ sửa từng máy riêng lẻ. (S)
+c) Cần biết phát hiện và loại bỏ virus, phần mềm độc hại. (Đ)
+d) Kĩ năng giao tiếp không cần thiết vì người làm nghề chỉ làm việc với máy móc. (S)
+Lời giải: a), c) Thuộc kiến thức phần cứng, phần mềm. b) Khắc phục sự cố mạng là một công việc chính, cần kiến thức mạng. d) Người làm nghề phải trao đổi với khách hàng để hiểu sự cố, giải thích và hướng dẫn, nên giao tiếp là kĩ năng quan trọng.
+
+Câu 3. Về nhu cầu nhân lực và ngành học liên quan đến nghề sửa chữa và bảo trì máy tính:
+a) Nhu cầu nhân lực của nghề đang tăng cao. (Đ)
+b) Ở bậc đại học, An toàn thông tin là một ngành học có liên quan. (Đ)
+c) Chỉ người có bằng đại học mới làm được nghề sửa chữa máy tính. (S)
+d) Sự phát triển của dịch vụ sửa lỗi từ xa làm nghề này không còn cần nhân lực. (S)
+Lời giải: a), b) Đúng theo bài. c) Có thể học ở trung cấp, cao đẳng, trường nghề (Kĩ thuật sửa chữa, lắp ráp máy tính) để làm kĩ thuật viên. d) Dịch vụ từ xa là mô hình làm việc mới, tạo thêm việc làm chứ không làm mất nhu cầu nhân lực.
+
+Câu 4. Bạn Bình so sánh hai tin tuyển dụng: tin thứ nhất của một cửa hàng sửa chữa máy tính nhỏ, tin thứ hai của một tập đoàn có hàng nghìn máy tính và nhiều máy chủ.
+a) Tin thứ nhất thường yêu cầu thành thạo thao tác lắp đặt, sửa chữa, cài đặt máy tính cá nhân. (Đ)
+b) Tin thứ hai thường yêu cầu kiến thức rộng, chuyên sâu, vận hành được hệ thống lớn và phức tạp. (Đ)
+c) Vị trí ở tin thứ hai phù hợp với kĩ sư kĩ thuật máy tính, kĩ sư công nghệ thông tin hơn là kĩ thuật viên mới học nghề. (Đ)
+d) Nếu một tin tuyển dụng yêu cầu nộp phí giữ chỗ trước khi phỏng vấn, Bình nên nộp ngay để không lỡ cơ hội. (S)
+Lời giải: a), b), c) Đúng như nhận xét trong phần Luyện tập. d) Tin tuyển dụng đòi nộp tiền trước thường là dấu hiệu lừa đảo; không nộp tiền, không gửi thông tin cá nhân cho nơi không rõ nguồn gốc.

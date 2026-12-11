@@ -1,0 +1,208 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Công việc nào sau đây trên trang web cần dùng biểu mẫu?
+A. Hiển thị bảng điểm của lớp.
+B. Chèn video giới thiệu trường.
+*C. Đăng kí tài khoản thành viên.
+D. Tạo liên kết tới trang chủ.
+Lời giải: Đăng kí tài khoản cần người dùng nhập dữ liệu và gửi lên máy chủ, nên dùng biểu mẫu. Các việc còn lại chỉ hiển thị nội dung.
+
+Câu 2. Các phần tử của biểu mẫu (ô nhập, nút chọn, nút gửi) cần đặt ở đâu để dữ liệu được gửi cùng biểu mẫu?
+A. Trong thẻ `<head>`.
+B. Trong thẻ `<title>`.
+C. Sau thẻ đóng `</html>`.
+*D. Bên trong cặp thẻ `<form>...</form>`.
+Lời giải: Chỉ các phần tử nằm trong form (và có name) mới được gửi khi nhấn nút gửi.
+
+Câu 3. Với phương thức POST, dữ liệu của biểu mẫu được gửi như thế nào?
+*A. Gửi trong phần thân của yêu cầu, không hiện trên thanh địa chỉ.
+B. Gắn vào cuối URL sau dấu ?.
+C. Gửi qua thư điện tử của người dùng.
+D. Lưu vào bộ nhớ đệm của trình duyệt và không gửi đi.
+Lời giải: POST gửi dữ liệu trong thân yêu cầu; GET mới gắn vào URL.
+
+Câu 4. Biểu mẫu nào thích hợp dùng phương thức GET?
+A. Biểu mẫu đăng nhập có mật khẩu.
+*B. Ô tìm kiếm sách trên trang thư viện.
+C. Biểu mẫu tải ảnh hồ sơ lên máy chủ.
+D. Biểu mẫu đổi mật khẩu.
+Lời giải: Từ khoá tìm kiếm ngắn, không bí mật; dùng GET còn lưu và chia sẻ được địa chỉ trang kết quả. Mật khẩu và tệp tải lên nên dùng POST.
+
+Câu 5. Thuộc tính `name` của các phần tử biểu mẫu dùng để
+A. hiển thị chữ trên nút.
+B. đặt nhãn cho phần tử.
+*C. đặt tên cho dữ liệu khi gửi tới máy chủ.
+D. chọn màu cho phần tử.
+Lời giải: Máy chủ nhận các cặp name = giá trị. Phần tử không có name thì dữ liệu của nó không được gửi.
+
+Câu 6. Với `<input type="submit" value="Đăng kí">`, thuộc tính value có tác dụng gì?
+*A. Ghi chữ “Đăng kí” hiển thị trên nút.
+B. Đặt tên cho dữ liệu gửi đi.
+C. Chỉ trang xử lí dữ liệu.
+D. Làm nút không bấm được.
+Lời giải: Với các nút (submit, button, reset), value là chữ hiển thị trên nút.
+
+Câu 7. Thẻ `<label>` dùng để
+A. tạo ô nhập văn bản.
+*B. tạo nhãn cho một phần tử khác của biểu mẫu.
+C. tạo tiêu đề cho trang web.
+D. tạo nút gửi.
+Lời giải: label tạo dòng chữ mô tả (nhãn) gắn với một phần tử qua thuộc tính for.
+
+Câu 8. Thẻ `<legend>` được đặt trong thẻ nào?
+A. `<select>`
+B. `<textarea>`
+C. `<option>`
+*D. `<fieldset>`
+Lời giải: legend ghi tên của nhóm phần tử, đặt đầu tiên trong fieldset và hiện trên viền khung.
+
+Câu 9. Trong thẻ `<select>`, mỗi lựa chọn được tạo bằng thẻ nào?
+A. `<li>`
+B. `<input>`
+*C. `<option>`
+D. `<label>`
+Lời giải: Mỗi lựa chọn của danh sách thả xuống là một `<option value="...">nội dung</option>`.
+
+Câu 10. Thuộc tính `rows` và `cols` dùng cho phần tử nào?
+*A. `<textarea>`
+B. `<input type="text">`
+C. `<select>`
+D. `<label>`
+Lời giải: rows là số dòng, cols là số cột kí tự hiển thị của vùng nhập nhiều dòng textarea.
+
+Câu 11. Thuộc tính nào làm một ô checkbox được đánh dấu sẵn khi mở trang?
+*A. `checked`
+B. `value`
+C. `selected`
+D. `for`
+Lời giải: checked dùng cho radio, checkbox; selected dùng cho option của select.
+
+Câu 12. Thuộc tính nào làm một lựa chọn trong danh sách thả xuống được chọn sẵn?
+A. `checked`
+*B. `selected`
+C. `name`
+D. `rows`
+Lời giải: Thêm selected vào thẻ option cần chọn sẵn.
+
+Câu 13. Kiểu input nào tạo nút xoá hết dữ liệu đã nhập, đưa biểu mẫu về như ban đầu?
+A. `submit`
+B. `button`
+C. `file`
+*D. `reset`
+Lời giải: type="reset" khôi phục các phần tử về giá trị ban đầu. submit gửi dữ liệu; button là nút thông thường.
+
+Câu 14. Để người dùng nhập số lượng sản phẩm (chỉ nhập số), nên dùng kiểu input nào?
+*A. `type="number"`
+B. `type="password"`
+C. `type="date"`
+D. `type="radio"`
+Lời giải: type="number" tạo ô chỉ nhận số, có nút tăng giảm; có thể đặt min, max.
+
+Câu 15. Muốn người dùng chọn một tỉnh/thành phố trong danh sách rất nhiều tỉnh, nên dùng phần tử nào?
+A. Nhiều ô checkbox.
+*B. Một danh sách thả xuống select.
+C. Một ô textarea.
+D. Nhiều nút radio.
+Lời giải: Danh sách dài mà chỉ chọn một nên dùng select để tiết kiệm chỗ. Hiện tất cả bằng radio sẽ rất dài; checkbox lại cho chọn nhiều.
+
+Câu 16. Cho `<input type="checkbox" id="dongy" name="dongy" value="co">`. Khi ô này được đánh dấu và biểu mẫu được gửi, máy chủ nhận được dữ liệu nào?
+A. id=dongy
+B. co=dongy
+C. checkbox=dongy
+*D. dongy=co
+Lời giải: Dữ liệu gửi đi là cặp name = value. Nếu ô không được đánh dấu thì không gửi gì.
+
+Câu 17. Đoạn mã nào tạo danh sách thả xuống chọn môn thể thao với hai lựa chọn Bóng đá và Cầu lông?
+A. `<select><li>Bóng đá</li><li>Cầu lông</li></select>`
+B. `<input type="select" value="Bóng đá, Cầu lông">`
+C. `<option name="thethao"><select>Bóng đá</select><select>Cầu lông</select></option>`
+*D. `<select name="thethao"><option value="bongda">Bóng đá</option><option value="caulong">Cầu lông</option></select>`
+Lời giải: Danh sách thả xuống là thẻ select chứa các thẻ option. li dùng cho danh sách hiển thị; không có kiểu input select.
+
+Câu 18. Bạn Nam viết `<input type="radio" name="lop1" value="12A1"> 12A1 <input type="radio" name="lop2" value="12A2"> 12A2` và thấy chọn được cả hai nút. Nguyên nhân là
+A. thiếu thẻ label.
+*B. hai nút radio có name khác nhau nên không thuộc cùng một nhóm.
+C. radio luôn cho chọn nhiều.
+D. value của hai nút khác nhau.
+Lời giải: Các nút radio chỉ loại trừ nhau khi có cùng name. Sửa cả hai thành name="lop"; value khác nhau là đúng.
+
+Câu 19. Đoạn mã nào gắn nhãn “Thư điện tử:” với ô nhập có id="email" đúng cách?
+A. `<label id="email">Thư điện tử:</label><input type="email" for="email">`
+B. `<label name="email">Thư điện tử:</label><input type="email" name="label">`
+*C. `<label for="email">Thư điện tử:</label><input type="email" id="email" name="email">`
+D. `<input type="label" value="Thư điện tử:"><input type="email">`
+Lời giải: Thuộc tính for của label ghi id của ô nhập. for không đặt trong input; label không dùng name để gắn.
+
+Câu 20. Để nhóm các ô họ tên, ngày sinh, giới tính vào một khung có tên “Thông tin cá nhân”, viết thế nào?
+A. `<form><legend>Thông tin cá nhân</legend> ... </form>` không có fieldset.
+*B. `<fieldset><legend>Thông tin cá nhân</legend> ... </fieldset>`
+C. `<select><legend>Thông tin cá nhân</legend> ... </select>`
+D. `<legend><fieldset>Thông tin cá nhân</fieldset> ... </legend>`
+Lời giải: fieldset bao các phần tử của nhóm, legend đặt đầu tiên trong fieldset để ghi tên nhóm.
+
+Câu 21. Trang cau_lac_bo.html có khung `<iframe name="iframe">`. Muốn nháy vào chữ “Đăng kí” thì biểu mẫu dang_ki_clb.html hiện ra trong khung, viết liên kết thế nào?
+A. `<a href="dang_ki_clb.html" target="_blank">Đăng kí</a>`
+B. `<form action="dang_ki_clb.html" target="iframe">Đăng kí</form>`
+*C. `<a href="dang_ki_clb.html" target="iframe">Đăng kí</a>`
+D. `<a href="iframe" target="dang_ki_clb.html">Đăng kí</a>`
+Lời giải: Liên kết có href là trang biểu mẫu và target trùng name của khung. _blank mở thẻ mới; đảo href với target là sai.
+
+Câu 22. Bạn Hoa mở tệp biểu mẫu dang_ki.html trên máy (form có action="xu_li.php"), điền thông tin rồi nhấn nút gửi thì trình duyệt báo không tìm thấy tệp. Giải thích nào đúng?
+A. Biểu mẫu viết sai vì không được có thuộc tính action.
+B. Trình duyệt không hỗ trợ biểu mẫu.
+*C. Trang xu_li.php không có trên máy và cần một máy chủ web chạy chương trình xử lí; mã biểu mẫu vẫn đúng.
+D. Phải đổi method thành get thì sẽ hết lỗi.
+Lời giải: Dữ liệu được gửi tới trang ghi trong action; việc xử lí cần chương trình chạy trên máy chủ web. Đổi method không tạo ra trang xử lí.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Minh viết biểu mẫu đăng kí thành viên câu lạc bộ:
+```html
+<form action="dang_ki_clb.php" method="post">
+  <label for="hoten">Họ và tên:</label>
+  <input type="text" id="hoten" name="hoten">
+  <label for="email">Thư điện tử:</label>
+  <input type="email" id="email" name="email">
+  <input type="submit" value="Gửi đăng kí">
+  <input type="reset" value="Nhập lại">
+</form>
+```
+a) Biểu mẫu có hai ô nhập và hai nút. (Đ)
+b) Nhấn “Nhập lại” thì các ô trở về trống như ban đầu. (Đ)
+c) Nhấn “Gửi đăng kí” thì dữ liệu được gắn vào cuối địa chỉ trang dang_ki_clb.php. (S)
+d) Nhãn “Thư điện tử:” không gắn với ô nào vì ô có name="email". (S)
+Lời giải: a) Ô họ tên, ô thư điện tử; nút gửi và nút nhập lại. b) type="reset". c) method="post" nên dữ liệu gửi trong thân yêu cầu. d) for="email" trùng id="email" nên nhãn gắn với ô đó; việc gắn nhãn dựa vào id chứ không phải name.
+
+Câu 2. Biểu mẫu đăng kí môn thi có các ô đánh dấu:
+```html
+<input type="checkbox" id="ly" name="mon" value="vat_li"><label for="ly">Vật lí</label>
+<input type="checkbox" id="hoa" name="mon" value="hoa_hoc"><label for="hoa">Hoá học</label>
+<input type="checkbox" id="tin" name="mon" value="tin_hoc" checked><label for="tin">Tin học</label>
+```
+a) Khi mở trang, ô Tin học đã được đánh dấu sẵn. (Đ)
+b) Người dùng có thể đánh dấu cùng lúc Vật lí và Tin học. (Đ)
+c) Vì ba ô cùng name="mon" nên chỉ đánh dấu được một ô. (S)
+d) Nếu đánh dấu ô Vật lí, giá trị gửi đi là chữ “Vật lí”. (S)
+Lời giải: a) Thuộc tính checked. b) Checkbox chọn độc lập. c) Cùng name chỉ làm radio loại trừ nhau; checkbox cùng name vẫn chọn được nhiều, máy chủ nhận nhiều giá trị cho mon. d) Giá trị gửi đi là value: vat_li.
+
+Câu 3. Xét các yêu cầu khi thiết kế biểu mẫu đặt bàn ở nhà hàng:
+a) Ô nhập ngày đặt bàn nên dùng `<input type="date">`. (Đ)
+b) Lời nhắn cho nhà hàng (có thể dài nhiều dòng) nên dùng `<textarea>`. (Đ)
+c) Chọn một trong ba khung giờ (trưa, chiều, tối) nên dùng ba ô checkbox. (S)
+d) Số điện thoại của khách nên nhập bằng `<input type="password">` để bảo mật. (S)
+Lời giải: a) date có lịch để chọn ngày. b) textarea cho nhập nhiều dòng. c) Chỉ chọn một nên dùng radio (hoặc select); checkbox cho chọn nhiều. d) Ô password che kí tự, khách khó kiểm tra số mình nhập; số điện thoại dùng text (hoặc tel); bảo mật khi gửi dựa vào method="post" và kết nối https.
+
+Câu 4. Cho đoạn mã:
+```html
+<form action="tim_kiem.php" method="get">
+  <label for="q">Từ khoá:</label>
+  <input type="text" id="q" name="q">
+  <input type="submit" value="Tìm">
+</form>
+```
+Người dùng gõ html rồi nhấn Tìm.
+a) Địa chỉ trang kết quả có dạng tim_kiem.php?q=html. (Đ)
+b) Có thể lưu địa chỉ trang kết quả để lần sau mở lại đúng kết quả tìm kiếm. (Đ)
+c) Phương thức get phù hợp hơn post cho biểu mẫu đăng nhập có mật khẩu. (S)
+d) Nếu xoá thuộc tính name="q" thì từ khoá vẫn được gửi đi với tên q. (S)
+Lời giải: a) GET gắn name=giá trị vào sau dấu ?. b) Dữ liệu nằm trong URL nên lưu, chia sẻ được. c) Mật khẩu nên gửi bằng post để không lộ trên URL. d) Không có name thì dữ liệu của ô không được gửi; id chỉ dùng để gắn nhãn.

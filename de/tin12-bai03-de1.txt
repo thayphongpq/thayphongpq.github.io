@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khi nhận được dữ liệu từ một cổng, Hub sẽ
+A. chuyển dữ liệu ra Internet.
+B. chỉ chuyển dữ liệu tới cổng của thiết bị đích.
+*C. chuyển tiếp dữ liệu đó tới tất cả các cổng còn lại.
+D. xoá dữ liệu nếu không biết thiết bị đích.
+Lời giải: Hub gửi dữ liệu tới mọi thiết bị nối với nó; thiết bị nào đúng là nơi nhận thì giữ lại, thiết bị khác bỏ qua.
+
+Câu 2. Điểm khác biệt chính của Switch so với Hub là Switch
+*A. chỉ chuyển dữ liệu tới cổng của thiết bị đích.
+B. chuyển dữ liệu tới tất cả các cổng.
+C. phát sóng Wi-Fi cho điện thoại.
+D. chuyển đổi tín hiệu số thành tín hiệu tương tự.
+Lời giải: Switch biết thiết bị nào nối ở cổng nào nên chỉ gửi dữ liệu tới đúng cổng của thiết bị đích.
+
+Câu 3. Switch dựa vào thông tin nào để chuyển dữ liệu tới đúng thiết bị đích trong mạng LAN?
+A. Tên của người dùng máy tính.
+*B. Địa chỉ MAC của thiết bị.
+C. Dung lượng ổ cứng của máy.
+D. Màu của dây cáp mạng.
+Lời giải: Switch ghi nhớ địa chỉ MAC (địa chỉ vật lí gắn với card mạng) của thiết bị nối ở từng cổng.
+
+Câu 4. Nhược điểm lớn của Hub là
+*A. dễ xảy ra xung đột tín hiệu khi nhiều máy truyền dữ liệu cùng lúc.
+B. không nối được các máy tính bằng cáp mạng.
+C. chỉ nối được đúng hai máy tính.
+D. bắt buộc phải có Wi-Fi mới hoạt động.
+Lời giải: Vì dữ liệu được gửi tới mọi cổng, khi nhiều máy cùng truyền rất dễ xung đột, làm mạng chậm. Do đó Hub ngày nay ít được dùng.
+
+Câu 5. Access Point (điểm truy cập không dây) có chức năng chính là
+A. định tuyến dữ liệu giữa các mạng ở xa nhau.
+*B. thu phát sóng Wi-Fi để thiết bị không dây kết nối vào mạng.
+C. chuyển đổi tín hiệu trên đường dây điện thoại.
+D. lưu trữ dữ liệu của các máy trong mạng.
+Lời giải: Access Point thu phát sóng vô tuyến Wi-Fi cho laptop, điện thoại, máy tính bảng kết nối vào mạng.
+
+Câu 6. Access Point còn được viết tắt là
+A. WAN.
+*B. WAP.
+C. MAC.
+D. HUB.
+Lời giải: WAP là viết tắt của Wireless Access Point. WAN là mạng diện rộng, MAC là địa chỉ vật lí.
+
+Câu 7. Muốn mở rộng phạm vi phủ sóng của mạng LAN không dây trong một toà nhà lớn, nên dùng thêm thiết bị nào?
+*A. Access Point.
+B. Hub.
+C. Modem quay số.
+D. Máy in.
+Lời giải: Có thể lắp nhiều Access Point ở các vị trí khác nhau để mở rộng phạm vi mạng LAN không dây.
+
+Câu 8. Router (bộ định tuyến) có chức năng chính là
+*A. kết nối các mạng với nhau và dẫn đường cho các gói dữ liệu.
+B. chỉ nối các máy tính trong cùng một phòng.
+C. chuyển đổi tín hiệu số và tín hiệu tương tự.
+D. phát điện cho các thiết bị mạng.
+Lời giải: Router kết nối các mạng (ví dụ LAN với Internet) và định tuyến gói dữ liệu từ mạng này sang mạng khác.
+
+Câu 9. Router dùng trong gia đình thường có bao nhiêu cổng WAN?
+*A. 1.
+B. 2.
+C. 4.
+D. 8.
+Lời giải: Router gia đình thường chỉ có một cổng WAN để nối ra Internet, kèm vài cổng LAN và thường tích hợp Wi-Fi. Router của nhà cung cấp mới có nhiều cổng WAN.
+
+Câu 10. Modem có chức năng
+A. lưu trữ các trang web.
+B. phát sóng Wi-Fi cho các thiết bị trong nhà.
+C. chỉ chuyển dữ liệu tới cổng của máy đích dựa vào địa chỉ MAC.
+*D. chuyển đổi tín hiệu số của máy tính với tín hiệu truyền trên đường truyền của nhà cung cấp.
+Lời giải: Modem (điều chế – giải điều chế) chuyển đổi tín hiệu, thường dùng để kết nối mạng LAN với Internet.
+
+Câu 11. Tên gọi Modem là viết tắt của
+A. Model – Data – Manager.
+B. Mobile – Device – Memory.
+C. Monitor – Desktop – Mouse.
+*D. Modulator – Demodulator (điều chế – giải điều chế).
+Lời giải: Modem = MOdulator – DEModulator: điều chế tín hiệu khi gửi và giải điều chế khi nhận.
+
+Câu 12. Loại modem được dùng phổ biến nhất hiện nay để kết nối Internet cho các gia đình ở Việt Nam là
+A. modem quay số qua đường điện thoại.
+*B. modem quang (dùng cáp quang).
+C. modem dùng sóng radio FM.
+D. modem dùng đĩa mềm.
+Lời giải: Hiện nay các nhà mạng chủ yếu kéo cáp quang tới gia đình nên modem quang phổ biến nhất; modem quay số đã lỗi thời.
+
+Câu 13. Thiết bị Wi-Fi do nhà mạng lắp đặt cho các gia đình hiện nay thường
+*A. tích hợp nhiều chức năng: modem, router, switch nhỏ và access point trong một thiết bị.
+B. chỉ có chức năng của Hub.
+C. chỉ có chức năng in tài liệu.
+D. không cần nối với đường truyền của nhà mạng.
+Lời giải: Thiết bị này thường gộp modem (nối đường truyền), router (nối ra Internet), vài cổng LAN (như switch) và phát Wi-Fi (access point).
+
+Câu 14. Trong danh sách các mạng Wi-Fi, biểu tượng khoá bên cạnh tên một trạm Wi-Fi cho biết
+*A. trạm đó yêu cầu mật khẩu để kết nối.
+B. trạm đó không có kết nối Internet.
+C. trạm đó đang bị hỏng.
+D. trạm đó chỉ dành cho máy tính để bàn.
+Lời giải: Biểu tượng khoá nghĩa là mạng được bảo vệ, cần nhập mật khẩu mới kết nối được.
+
+Câu 15. Trên máy tính chạy Windows 10/11, để xem danh sách các mạng Wi-Fi ở gần, em làm thế nào?
+A. Mở phần mềm Paint.
+B. Nháy đúp vào biểu tượng Thùng rác.
+*C. Nháy chuột vào biểu tượng mạng (hình sóng Wi-Fi) ở góc phải thanh Taskbar.
+D. Nhấn tổ hợp phím Ctrl + C.
+Lời giải: Biểu tượng mạng ở góc phải Taskbar mở bảng Wi-Fi với danh sách các trạm Wi-Fi ở gần.
+
+Câu 16. Trên điện thoại Android, cách thường dùng để vào phần cài đặt Wi-Fi là
+A. mở ứng dụng Danh bạ.
+B. nhấn nút nguồn ba lần liên tiếp.
+C. vuốt từ dưới lên rồi chọn biểu tượng máy ảnh.
+*D. vuốt màn hình từ trên xuống, chọn biểu tượng cài đặt rồi chọn Wi-Fi (hoặc mở ứng dụng Cài đặt).
+Lời giải: Vuốt từ trên xuống mở bảng thông báo, chọn biểu tượng bánh răng (Cài đặt) → Kết nối/Wi-Fi.
+
+Câu 17. Điện thoại của Mai đã hiện "Đã kết nối" với Wi-Fi của gia đình nhưng không mở được trang web nào. Nguyên nhân có thể là
+A. Wi-Fi luôn luôn có Internet nên không thể xảy ra tình huống này.
+B. điện thoại đã kết nối Internet nhưng màn hình bị tắt.
+*C. đường truyền của nhà mạng bị lỗi hoặc router chưa kết nối ra Internet.
+D. mật khẩu Wi-Fi đã nhập đúng.
+Lời giải: Kết nối Wi-Fi chỉ là kết nối vào mạng LAN. Muốn vào Internet, router còn phải nối được ra Internet qua đường truyền của nhà mạng.
+
+Câu 18. Một phòng máy có 30 máy tính cần được nối với nhau bằng cáp mạng. Thiết bị trung tâm phù hợp nhất là
+A. Loa máy tính.
+B. Access Point.
+C. Modem quay số.
+*D. Switch nhiều cổng.
+Lời giải: Switch nhiều cổng (24, 48 cổng) dùng để nối các máy tính trong mạng LAN có dây, ít xung đột hơn Hub.
+
+Câu 19. Hai văn phòng của một công ti ở Hà Nội và Cần Thơ muốn trao đổi dữ liệu qua mạng. Cần những gì?
+A. Một sợi cáp mạng dài nối hai thành phố.
+B. Chỉ cần một Hub thật nhiều cổng.
+C. Chỉ cần một Switch đặt ở Hà Nội.
+*D. Router và dịch vụ của nhà cung cấp Internet để nối hai mạng LAN.
+Lời giải: Kết nối hai mạng ở xa nhau phải qua Internet, cần router và dịch vụ của nhà cung cấp; chỉ Hub hay Switch là không đủ.
+
+Câu 20. Một thiết bị có ăng-ten phát Wi-Fi, một cổng WAN nối ra Internet và bốn cổng LAN. Thiết bị này thường được gọi là
+A. card mạng.
+B. Hub.
+*C. router Wi-Fi.
+D. ổ cứng mạng.
+Lời giải: Router gia đình thường có một cổng WAN, vài cổng LAN và tích hợp Wi-Fi (chức năng access point), nên gọi là router Wi-Fi.
+
+Câu 21. Trong mạng LAN dùng Switch, máy A gửi dữ liệu cho máy B. Máy C cùng nối vào Switch đó sẽ
+A. nhận được và tự động in ra.
+*B. không nhận được dữ liệu này.
+C. nhận được dữ liệu trước máy B.
+D. phải gửi lại dữ liệu cho máy A.
+Lời giải: Switch chỉ chuyển dữ liệu tới cổng của máy B (thiết bị đích). Nếu dùng Hub thì máy C cũng nhận nhưng sẽ bỏ qua.
+
+Câu 22. Chiếc USB 4G cắm vào máy tính xách tay để truy cập Internet qua mạng di động là một loại
+A. Switch.
+B. Hub.
+*C. modem.
+D. loa.
+Lời giải: Thiết bị này chuyển đổi tín hiệu giữa máy tính và mạng di động của nhà cung cấp: đó là modem di động (3G/4G/5G).
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một mạng LAN có bốn máy A, B, C, D. Máy A gửi dữ liệu cho máy B.
+a) Nếu các máy nối qua Hub thì máy C, D cũng nhận được dữ liệu đó. (Đ)
+b) Nếu các máy nối qua Switch thì dữ liệu chỉ được chuyển tới máy B. (Đ)
+c) Dùng Hub ít xảy ra xung đột tín hiệu hơn dùng Switch. (S)
+d) Switch được dùng để nối các thiết bị trong mạng LAN có dây. (Đ)
+Lời giải: a), b) Đúng theo cách hoạt động của Hub và Switch. c) Ngược lại: Hub gửi tới mọi cổng nên dễ xung đột hơn. d) Đúng.
+
+Câu 2. Về mạng không dây Wi-Fi và Access Point.
+a) Access Point thu phát sóng Wi-Fi cho các thiết bị không dây. (Đ)
+b) Có thể tạo một mạng LAN đơn giản giữa các thiết bị không dây chỉ với một Access Point, không cần cáp. (Đ)
+c) Wi-Fi truyền dữ liệu tới từng điện thoại bằng cáp quang. (S)
+d) Có thể dùng nhiều Access Point để mở rộng phạm vi mạng LAN không dây. (Đ)
+Lời giải: a), b), d) Đúng. c) Wi-Fi truyền dữ liệu bằng sóng vô tuyến, không dùng cáp tới thiết bị.
+
+Câu 3. Về Router và Modem.
+a) Router dẫn đường cho các gói dữ liệu khi đi từ mạng này sang mạng khác. (Đ)
+b) Router của nhà cung cấp dịch vụ Internet thường có nhiều cổng WAN. (Đ)
+c) Modem chỉ có chức năng phát sóng Wi-Fi. (S)
+d) Có nhiều loại modem ứng với các công nghệ đường truyền khác nhau. (Đ)
+Lời giải: a), b), d) Đúng. c) Modem chuyển đổi tín hiệu giữa máy tính và đường truyền của nhà mạng; phát Wi-Fi là chức năng của access point (có thể được tích hợp chung một hộp).
+
+Câu 4. Bạn Tuấn thực hành kết nối các thiết bị vào mạng Wi-Fi của trường.
+a) Trên Windows, Tuấn nháy biểu tượng mạng ở góc phải Taskbar rồi chọn tên mạng cần kết nối. (Đ)
+b) Mật khẩu Wi-Fi phân biệt chữ hoa và chữ thường. (Đ)
+c) Wi-Fi công cộng không có mật khẩu là nơi an toàn để đăng nhập tài khoản ngân hàng. (S)
+d) Trên iPhone, phải cắm cáp mạng vào điện thoại trước khi kết nối Wi-Fi. (S)
+Lời giải: a), b) Đúng. c) Wi-Fi công cộng không bảo mật dễ bị đánh cắp thông tin. d) iPhone kết nối Wi-Fi không cần cáp: vào Cài đặt → Wi-Fi, chọn mạng, nhập mật khẩu.

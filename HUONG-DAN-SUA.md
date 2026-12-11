@@ -48,7 +48,7 @@ Mỗi tệp có `window.BAI_GIANG = { ma, tieuDe, slides: [...] }`. Mỗi phần
 
 - Tin 10: đủ 34 bài trang bài học, đủ đề luyện tập, đủ 34 bài giảng song ngữ.
 - Tin 11: đủ 31 bài trang bài học và đề luyện tập. Bài giảng song ngữ Tin 11 chưa đưa lên.
-- Tin 12: chưa có.
+- Tin 12 (Tin học ứng dụng): đủ 28 bài trang bài học và đề luyện tập (tệp tin12-baiXX). Chưa có bài giảng song ngữ.
 
 ## 6. Kiểm tra trước khi đưa lên (thư mục `cong-cu/`)
 

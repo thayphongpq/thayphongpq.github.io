@@ -1,0 +1,210 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Tên của pseudo-class (lớp giả) được viết ngay sau bộ chọn, bắt đầu bằng kí hiệu nào?
+*A. Một dấu hai chấm `:`
+B. Hai dấu hai chấm `::`
+C. Một dấu chấm `.`
+D. Một dấu lớn hơn `>`
+Lời giải: Pseudo-class viết sau một dấu hai chấm, ví dụ `a:hover`. Hai dấu hai chấm dành cho pseudo-element, dấu chấm dành cho lớp tự đặt, dấu > chọn phần tử con trực tiếp.
+
+Câu 2. Pseudo-element (phần tử giả) dùng để định dạng
+A. một trạng thái của phần tử, ví dụ đang được trỏ chuột.
+*B. một phần (bộ phận) của phần tử, ví dụ dòng đầu tiên, chữ cái đầu tiên.
+C. toàn bộ các phần tử trong trang web.
+D. một phần tử HTML chưa có trong trang.
+Lời giải: Pseudo-element chỉ một phần của phần tử thông thường, như `::first-line`, `::first-letter`. Trạng thái của phần tử là pseudo-class.
+
+Câu 3. Pseudo-class `:active` ứng với trạng thái nào của phần tử?
+A. Phần tử là con cuối cùng của phần tử cha.
+B. Liên kết chưa được mở.
+*C. Phần tử đang được nháy (nhấn giữ) chuột.
+D. Phần tử đang bị ẩn.
+Lời giải: `:active` là trạng thái đang được nháy chuột. Con cuối cùng là `:last-child`, liên kết chưa mở là `:link`.
+
+Câu 4. Mẫu định dạng `input:focus { background-color: lightyellow; }` có tác dụng gì?
+A. Mọi ô nhập luôn có nền vàng nhạt.
+B. Ô nhập có nền vàng nhạt khi trang vừa tải.
+C. Ô nhập có nền vàng nhạt khi đã gõ xong và rời khỏi ô.
+*D. Ô nhập đang nhận tiêu điểm (đang được chọn để gõ) có nền vàng nhạt.
+Lời giải: `:focus` là trạng thái phần tử đang nhận tiêu điểm, ví dụ ô nhập đang có con trỏ gõ phím.
+
+Câu 5. Mẫu định dạng nào làm cho chữ cái đầu tiên của mỗi đoạn văn có cỡ gấp đôi?
+A. `p::first-line { font-size: 200%; }`
+*B. `p::first-letter { font-size: 200%; }`
+C. `p:first-child { font-size: 200%; }`
+D. `p::before { font-size: 200%; }`
+Lời giải: `::first-letter` là chữ cái đầu tiên. `::first-line` là cả dòng đầu; `:first-child` là đoạn p là con đầu tiên; `::before` là nội dung chèn vào trước.
+
+Câu 6. Theo cách tính trọng số trong SGK, mỗi tên thẻ (phần tử, ví dụ `p`, `em`) có trong bộ chọn đóng góp giá trị
+*A. 1.
+B. 10.
+C. 100.
+D. 0.
+Lời giải: Phần tử và phần tử giả có giá trị 1; lớp, lớp giả, thuộc tính có giá trị 10; id có giá trị 100.
+
+Câu 7. Bộ chọn theo thuộc tính `input[type="text"]` có trọng số là
+A. 2.
+*B. 11.
+C. 101.
+D. 110.
+Lời giải: 1 phần tử input (1) + 1 bộ chọn thuộc tính [type="text"] (10) = 11.
+
+Câu 8. CSS nội tuyến (inline CSS) là định dạng được viết
+*A. bằng thuộc tính `style` ngay trong thẻ HTML.
+B. trong một tệp có phần mở rộng .css.
+C. trong thẻ `<style>` ở phần `<head>`.
+D. trong thẻ `<link>` ở phần `<head>`.
+Lời giải: Ví dụ `<p style="color: blue;">`. Theo SGK, CSS nội tuyến đứng ngay sau !important trong thứ tự ưu tiên.
+
+Câu 9. Theo SGK, mức ưu tiên thấp nhất khi hiển thị một phần tử là
+A. kế thừa từ phần tử cha.
+B. trọng số của bộ chọn.
+C. thứ tự cuối cùng (cascading).
+*D. định dạng mặc định của trình duyệt.
+Lời giải: Khi không có định dạng CSS nào (kể cả kế thừa), trình duyệt dùng định dạng mặc định, ví dụ h1 chữ to đậm, liên kết màu xanh gạch chân.
+
+Câu 10. Theo thứ tự ưu tiên trong SGK, quy tắc nào được xét ngay sau (thấp hơn một mức) quy tắc trọng số?
+A. CSS nội tuyến.
+B. Kế thừa từ phần tử cha.
+*C. Thứ tự cuối cùng (cascading).
+D. Mặc định của trình duyệt.
+Lời giải: Thứ tự: !important → CSS nội tuyến → CSS theo thiết bị → trọng số → thứ tự cuối cùng → kế thừa → mặc định của trình duyệt.
+
+Câu 11. Trọng số của bộ chọn `p > em#p123` là
+A. 3.
+B. 12.
+*C. 102.
+D. 120.
+Lời giải: 2 phần tử p, em (2) + 1 id #p123 (100) = 102.
+
+Câu 12. Trọng số của bộ chọn `a:hover` là
+A. 2.
+*B. 11.
+C. 20.
+D. 101.
+Lời giải: 1 phần tử a (1) + 1 lớp giả :hover (10) = 11.
+
+Câu 13. Trọng số của bộ chọn `#main p::first-line` là
+A. 111.
+B. 120.
+C. 201.
+*D. 102.
+Lời giải: 1 id (100) + 1 phần tử p (1) + 1 phần tử giả ::first-line (1) = 102.
+
+Câu 14. Cho CSS:
+```css
+ul li { color: black; }
+.menu li { color: blue; }
+```
+và danh sách `<ul class="menu">` có các mục li. Các mục li có màu gì?
+A. Đen, vì `ul li` được viết trước.
+B. Đen, vì bộ chọn có tên thẻ ul cụ thể hơn.
+*C. Xanh lam, vì `.menu li` có trọng số 11 lớn hơn 2 của `ul li`.
+D. Xanh lam, vì bộ chọn lớp luôn có trọng số 100.
+Lời giải: ul li gồm 2 phần tử: 2. .menu li gồm 1 lớp và 1 phần tử: 11. Mẫu có trọng số lớn hơn được áp dụng.
+
+Câu 15. Cho CSS `.a { color: red; } .b { color: blue; }` và thẻ `<p class="b a">Chữ</p>`. Chữ hiển thị màu gì?
+*A. Xanh lam, vì hai mẫu cùng trọng số và mẫu `.b` được viết sau trong CSS.
+B. Đỏ, vì lớp a được ghi sau cùng trong thuộc tính class.
+C. Đỏ, vì `.a` được viết trước nên ưu tiên hơn.
+D. Không có màu, vì thẻ không được có hai lớp.
+Lời giải: .a và .b cùng trọng số 10; theo cascading, mẫu viết sau cùng trong CSS thắng. Thứ tự tên lớp trong thuộc tính class không ảnh hưởng.
+
+Câu 16. Thuộc tính nào sau đây không được phần tử con kế thừa từ phần tử cha?
+A. `font-family`
+B. `color`
+C. `text-align`
+*D. `border`
+Lời giải: border (cũng như margin, padding) không kế thừa; nếu kế thừa thì mọi phần tử con đều có khung. Các thuộc tính về chữ thì được kế thừa.
+
+Câu 17. Mẫu định dạng `tr:nth-child(even) { background-color: #eee; }` có tác dụng gì?
+A. Tô nền cho hàng đầu tiên của bảng.
+*B. Tô nền xám nhạt cho các hàng ở vị trí chẵn của bảng.
+C. Tô nền cho các hàng ở vị trí lẻ của bảng.
+D. Tô nền cho mọi ô của bảng.
+Lời giải: `:nth-child(even)` chọn phần tử là con thứ chẵn (2, 4, 6,...) của phần tử cha. `odd` ứng với vị trí lẻ.
+
+Câu 18. Mẫu định dạng nào làm tăng kích thước chữ của đoạn văn khi di chuyển chuột qua đoạn văn đó?
+A. `p:active { font-size: 120%; }`
+B. `p::first-line { font-size: 120%; }`
+C. `p:visited { font-size: 120%; }`
+*D. `p:hover { font-size: 120%; }`
+Lời giải: Trạng thái con trỏ chuột đặt trên phần tử là `:hover`. `:active` chỉ có tác dụng khi đang nhấn giữ chuột; `:visited` dùng cho liên kết đã mở.
+
+Câu 19. Với mẫu `p::first-line { color: red; }`, khi thu hẹp cửa sổ trình duyệt thì
+A. cả đoạn văn chuyển sang màu đỏ.
+*B. dòng đầu tiên ngắn lại nên số chữ màu đỏ ít đi.
+C. không còn chữ nào màu đỏ.
+D. dòng đầu tiên luôn giữ nguyên số chữ như trước.
+Lời giải: Dòng đầu tiên phụ thuộc độ rộng cửa sổ, không phụ thuộc vào nội dung HTML. Cửa sổ hẹp hơn thì dòng đầu chứa ít chữ hơn.
+
+Câu 20. Mẫu định dạng có bộ chọn nhóm `h1, h2 > #new` được tính trọng số như thế nào?
+A. Cộng tất cả: 1 + 1 + 100 = 102 cho cả nhóm.
+B. Lấy trọng số nhỏ nhất của nhóm: 1.
+*C. Tính riêng từng bộ chọn: `h1` có trọng số 1, `h2 > #new` có trọng số 101.
+D. Nhóm bộ chọn có trọng số 0.
+Lời giải: Dấu phẩy tách các bộ chọn độc lập; mỗi bộ chọn được tính trọng số riêng khi so sánh với các mẫu khác.
+
+Câu 21. Hai mẫu `#p123 + p { color: red; }` và `h2#p123 + p { color: blue; }` cùng áp dụng cho đoạn p đứng ngay sau thẻ `<h2 id="p123">`. Đoạn p có màu gì?
+A. Đỏ, vì `#p123 + p` ngắn gọn hơn.
+B. Đỏ, vì hai mẫu cùng trọng số và mẫu đỏ viết trước.
+*C. Xanh lam, vì `h2#p123 + p` có trọng số 102 lớn hơn 101.
+D. Xanh lam, vì bộ chọn có dấu + luôn thắng.
+Lời giải: #p123 + p: 100 + 1 = 101; h2#p123 + p: 1 + 100 + 1 = 102. Mẫu có trọng số lớn hơn được áp dụng.
+
+Câu 22. Mẫu định dạng sau có ý nghĩa gì?
+```css
+@media only screen and (max-width: 600px) {
+  body { font-size: 150%; }
+}
+```
+*A. Khi màn hình rộng không quá 600 px, chữ trong trang to gấp 1,5 lần.
+B. Trang web chỉ được hiển thị trên màn hình rộng hơn 600 px.
+C. Chữ luôn to gấp 1,5 lần, trừ khi in trang ra giấy.
+D. Trang web luôn rộng đúng 600 px.
+Lời giải: Mẫu trong @media chỉ được dùng khi thiết bị thoả điều kiện: màn hình (screen) có chiều rộng tối đa 600 px. Đây là mức CSS theo thiết bị (media type) trong SGK.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho đoạn HTML `<div class="hop"><p class="ghi" id="g1">Ghi nhớ</p></div>` và CSS:
+```css
+.hop { color: purple; }
+.ghi { color: green; }
+#g1 { color: red; }
+.ghi { color: blue; }
+```
+a) Hai mẫu `.ghi` có cùng trọng số 10. (Đ)
+b) Chữ “Ghi nhớ” có màu xanh lam vì mẫu `.ghi` thứ hai được viết sau cùng. (S)
+c) Nếu xoá mẫu `#g1`, chữ “Ghi nhớ” có màu xanh lam. (Đ)
+d) Nếu xoá cả `#g1` và hai mẫu `.ghi`, chữ “Ghi nhớ” có màu tím do kế thừa từ div. (Đ)
+Lời giải: a) Mỗi mẫu có 1 lớp: 10. b) #g1 (100) lớn hơn nên chữ màu đỏ; cascading chỉ phân xử giữa các mẫu cùng trọng số. c) Còn hai mẫu .ghi cùng trọng số, mẫu viết sau (xanh lam) thắng. d) Không còn mẫu nào áp dụng trực tiếp cho p, p kế thừa color từ div lớp hop.
+
+Câu 2. Xét các phát biểu về cách tính trọng số theo SGK:
+a) Bộ chọn `#nav li a:hover` có trọng số 112. (Đ)
+b) Bộ chọn `ul li:first-child` có trọng số 3. (S)
+c) Bộ chọn `.test #p11` có trọng số lớn hơn bộ chọn `#p11`. (Đ)
+d) Dấu kết hợp `>` và `+` trong bộ chọn mỗi dấu đóng góp 10 vào trọng số. (S)
+Lời giải: a) 100 + 1 + 1 + 10 = 112. b) 2 phần tử (2) + 1 lớp giả (10) = 12. c) 110 lớn hơn 100. d) Các dấu kết hợp không đóng góp vào trọng số.
+
+Câu 3. Bạn An viết các mẫu định dạng sau cho liên kết:
+```css
+a:link { color: red; }
+a:hover { color: hotpink; }
+a:visited { color: green; }
+```
+a) Ba bộ chọn trên có cùng trọng số 11. (Đ)
+b) Liên kết chưa mở có màu đỏ. (Đ)
+c) Khi trỏ chuột lên một liên kết đã mở, liên kết có màu hồng. (S)
+d) Để liên kết đã mở cũng đổi sang màu hồng khi trỏ chuột, nên chuyển mẫu `a:hover` xuống sau mẫu `a:visited`. (Đ)
+Lời giải: a) 1 phần tử + 1 lớp giả = 11. b) Đúng nghĩa :link. c) Liên kết đã mở đang được trỏ chuột thoả cả :visited và :hover; cùng trọng số nên mẫu viết sau (a:visited, màu xanh lá) thắng. d) Đổi thứ tự thành link, visited, hover thì mẫu hover viết sau và thắng.
+
+Câu 4. Bạn Hoa muốn đóng khung và in nghiêng các tên riêng trong trang. Bạn viết HTML `<p><em class="ten">HTML</em> là ngôn ngữ đánh dấu.</p>` và CSS:
+```css
+.ten { font-style: italic; border: 1px solid gray; padding: 0 4px; }
+p::before { content: "» "; }
+```
+a) Chữ “HTML” được in nghiêng và có khung màu xám. (Đ)
+b) Đoạn văn được kế thừa khung màu xám từ thẻ em bên trong. (S)
+c) Trước nội dung của đoạn văn xuất hiện kí hiệu “» ”. (Đ)
+d) Mẫu `p::before` có trọng số 11. (S)
+Lời giải: a) Mẫu .ten áp dụng cho thẻ em. b) Kế thừa đi từ cha xuống con, và border không phải thuộc tính kế thừa. c) ::before chèn nội dung trong content vào trước nội dung của p. d) 1 phần tử + 1 phần tử giả = 2.

@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Có hai quan điểm: (1) AI sẽ thay thế hoàn toàn con người; (2) AI làm được nhiều việc nhưng không thể thay thế con người. Nhận định nào sau đây phù hợp nhất với thực tế hiện nay?
+*A. AI làm được nhiều việc, hỗ trợ con người rất tốt nhưng chưa thể thay thế hoàn toàn con người.
+B. AI đã thay thế hoàn toàn con người trong mọi lĩnh vực.
+C. AI không làm được việc gì có ích cho con người.
+D. AI chỉ được dùng trong các trò chơi điện tử.
+Lời giải: Các ứng dụng AI hiện nay đều là AI hẹp, rất giỏi ở từng việc cụ thể nhưng không có ý thức, khó sáng tạo cái mới thật sự và khó phán đoán đạo đức trong mọi hoàn cảnh; con người vẫn phải giám sát và chịu trách nhiệm.
+
+Câu 2. Trong lĩnh vực y tế, AI thường được dùng để
+A. thay bác sĩ kí giấy ra viện cho bệnh nhân.
+B. sản xuất giường bệnh và xe lăn.
+*C. phân tích ảnh X-quang, ảnh cắt lớp để hỗ trợ phát hiện sớm bệnh.
+D. xây dựng các toà nhà bệnh viện.
+Lời giải: AI phân tích ảnh y tế, hỗ trợ chẩn đoán và lập phác đồ điều trị; bác sĩ vẫn là người quyết định.
+
+Câu 3. Hệ thống DeepMind của Google được nhắc đến như một ví dụ ứng dụng AI trong lĩnh vực nào?
+A. Thể thao: bấm giờ thi đấu.
+B. Ngân hàng: in sao kê tài khoản.
+C. Nông nghiệp: cày ruộng tự động.
+*D. Y tế: hỗ trợ chẩn đoán bệnh và lập phác đồ điều trị.
+Lời giải: DeepMind của Google được dùng làm ví dụ ứng dụng AI trong y tế, hỗ trợ chẩn đoán và lập phác đồ điều trị.
+
+Câu 4. Các hệ thống học trực tuyến (E-learning) ứng dụng AI chủ yếu để
+A. thay thế hoàn toàn giáo viên và nhà trường.
+B. in sách giáo khoa nhanh hơn.
+*C. cá nhân hoá việc học: đề xuất bài học, bài tập phù hợp với năng lực từng học sinh.
+D. tăng tốc độ đường truyền Internet của học sinh.
+Lời giải: AI phân tích kết quả học của từng học sinh để đề xuất nội dung phù hợp, chỉ ra phần kiến thức còn yếu.
+
+Câu 5. Trong lĩnh vực tài chính, ngân hàng, AI thường được dùng để phân tích hành vi giao dịch nhằm
+A. thay khách hàng tiêu tiền.
+B. in tiền giấy mới.
+C. quyết định lãi suất của ngân hàng trung ương.
+*D. phát hiện gian lận, giao dịch đáng ngờ.
+Lời giải: AI học các thói quen giao dịch bình thường, từ đó phát hiện giao dịch bất thường có dấu hiệu gian lận.
+
+Câu 6. Robot Grace ở Hồng Kông là ví dụ về robot thông minh được phát triển để
+A. lắp ráp ô tô trong nhà máy.
+*B. chăm sóc bệnh nhân và giao tiếp với họ bằng nhiều ngôn ngữ.
+C. dò tìm khoáng sản dưới lòng đất.
+D. thi đấu bóng đá chuyên nghiệp.
+Lời giải: Grace được thiết kế để chăm sóc, trò chuyện với bệnh nhân, người cao tuổi và giao tiếp được bằng nhiều ngôn ngữ.
+
+Câu 7. Thiết bị bay không người lái (drone) tự bay giao hàng theo lộ trình là ví dụ ứng dụng AI trong lĩnh vực
+A. xử lí bảng tính.
+*B. điều khiển tự động.
+C. soạn thảo văn bản.
+D. nén dữ liệu.
+Lời giải: Điều khiển tự động là máy móc, phương tiện tự hoạt động, tự điều chỉnh mà không cần con người điều khiển trực tiếp.
+
+Câu 8. Google Drive có thể chuyển chữ viết trong ảnh chụp hoặc tệp PDF thành văn bản chỉnh sửa được. Đây là ứng dụng của
+A. điều khiển tự động.
+B. hệ chuyên gia y tế.
+*C. nhận dạng chữ (thị giác máy tính).
+D. nén tệp tin.
+Lời giải: Máy phải "nhìn" và nhận ra các kí tự trong ảnh: đó là nhận dạng chữ, thuộc lĩnh vực thị giác máy tính – nhận dạng.
+
+Câu 9. Chatbot trên trang web của một cửa hàng trả lời câu hỏi của khách hàng suốt ngày đêm chủ yếu dựa trên lĩnh vực nào của AI?
+*A. Xử lí ngôn ngữ tự nhiên.
+B. Robot thông minh.
+C. Điều khiển tự động.
+D. Thị giác máy tính.
+Lời giải: Chatbot phải hiểu câu hỏi viết bằng ngôn ngữ tự nhiên và tạo câu trả lời: đó là xử lí ngôn ngữ tự nhiên.
+
+Câu 10. Trong sản xuất, camera có tích hợp AI trên dây chuyền thường được dùng để
+A. trang trí nhà xưởng.
+*B. giám sát nguyên vật liệu, quét và phát hiện sản phẩm bị lỗi.
+C. trả lương cho công nhân.
+D. phát nhạc cho công nhân nghe.
+Lời giải: Camera AI nhận dạng hình ảnh sản phẩm, phát hiện sản phẩm lỗi để loại bỏ, giúp nâng cao chất lượng.
+
+Câu 11. Công cụ nào sau đây là công cụ AI có khả năng đọc, hiểu và trả lời câu hỏi của người dùng?
+A. Máy tính bỏ túi Calculator.
+B. Microsoft Paint.
+C. WinRAR.
+*D. ChatGPT.
+Lời giải: ChatGPT là chatbot dùng xử lí ngôn ngữ tự nhiên để hiểu câu hỏi và trả lời. Paint vẽ hình, WinRAR nén tệp, Calculator chỉ tính toán.
+
+Câu 12. Học máy là lĩnh vực của AI trong đó
+*A. máy tính tự rút ra quy luật từ dữ liệu để dự đoán, phân loại mà không cần lập trình chi tiết từng bước.
+B. con người học cách sửa chữa máy tính.
+C. máy tính được lắp thêm bộ nhớ để chạy nhanh hơn.
+D. học sinh học lập trình trên máy tính.
+Lời giải: Học máy giúp máy tính tự học từ dữ liệu, ví dụ lọc thư rác, gợi ý video, dự báo nhu cầu.
+
+Câu 13. Nguy cơ nào sau đây liên quan đến việc làm khi AI phát triển?
+*A. Robot và phần mềm AI có thể thay người ở các công việc lặp lại, khiến một số người mất việc.
+B. Mọi người phải làm việc nhiều giờ hơn trước.
+C. Tất cả các nghề nghiệp sẽ biến mất.
+D. Không còn ai cần học thêm kĩ năng mới.
+Lời giải: AI có thể thay thế con người ở các công việc lặp lại (nhập liệu, trực tổng đài, lắp ráp...), người lao động cần học kĩ năng mới để chuyển đổi. Không phải mọi nghề đều biến mất.
+
+Câu 14. "Deepfake" là
+A. phần mềm sao lưu dữ liệu.
+B. một loại virus máy tính làm hỏng ổ cứng.
+C. một trò chơi điện tử dưới nước.
+*D. hình ảnh, video, giọng nói giả mạo được tạo ra bằng AI, trông và nghe rất giống thật.
+Lời giải: Deepfake dùng AI để giả mạo khuôn mặt, giọng nói, có thể bị dùng để lừa đảo, tạo tin giả.
+
+Câu 15. Nguy cơ xâm phạm quyền riêng tư do AI gây ra là
+A. màn hình điện thoại bị vỡ.
+B. máy tính bị chậm khi chạy nhiều chương trình.
+*C. dữ liệu cá nhân (khuôn mặt, vị trí, thói quen) bị thu thập, giám sát, sử dụng sai mục đích.
+D. pin điện thoại nhanh hết.
+Lời giải: AI cần rất nhiều dữ liệu; nếu thu thập, sử dụng không đúng quy định sẽ xâm phạm quyền riêng tư.
+
+Câu 16. Giải pháp nào sau đây giúp sự phát triển của AI an toàn hơn?
+A. Giao mọi quyết định quan trọng cho AI để tránh sai sót của con người.
+*B. Tăng cường minh bạch và giám sát các hệ thống AI, xây dựng luật và quy tắc đạo đức về AI.
+C. Không cần bất kì quy định nào để AI phát triển tự do.
+D. Cấm hoàn toàn việc sử dụng máy tính.
+Lời giải: Cần minh bạch, giám sát, luật pháp và đạo đức; con người giữ quyền quyết định cuối cùng.
+
+Câu 17. Tại sao không nên giao cho AI toàn quyền điều khiển các loại vũ khí sát thương?
+A. Vì AI phản ứng chậm hơn con người.
+B. Vì AI điều khiển vũ khí kém chính xác hơn mọi người lính.
+C. Vì AI tiêu tốn quá nhiều điện năng.
+*D. Vì AI không có phán đoán đạo đức như con người, có thể nhận nhầm mục tiêu do lỗi kĩ thuật và con người mất quyền kiểm soát.
+Lời giải: Lí do chính là đạo đức, nguy cơ nhầm lẫn, mất kiểm soát, bị tấn công chiếm quyền, khó xác định trách nhiệm và đe doạ an ninh toàn cầu.
+
+Câu 18. Google Maps gợi ý được đường đi tránh đoạn đang ùn tắc chủ yếu là nhờ
+*A. phân tích dữ liệu vị trí, tốc độ di chuyển thu được từ rất nhiều thiết bị theo thời gian thực.
+B. các tài xế gọi điện báo cho Google.
+C. nhân viên của Google đứng ở các ngã tư để quan sát.
+D. bản đồ giấy được cập nhật mỗi năm một lần.
+Lời giải: Ứng dụng tổng hợp dữ liệu từ rất nhiều điện thoại đang di chuyển để biết đoạn đường nào chậm, rồi tính đường đi tối ưu.
+
+Câu 19. Ứng dụng nào sau đây là ứng dụng AI tương tác với con người qua hình ảnh?
+A. Gửi thư điện tử cho bạn.
+*B. Chụp ảnh một đôi giày để ứng dụng tìm nơi bán đôi giày đó.
+C. Nghe nhạc trực tuyến.
+D. Gõ văn bản bằng bàn phím.
+Lời giải: Tìm kiếm, mua sắm bằng hình ảnh dùng AI nhận dạng nội dung ảnh. Các việc còn lại không cần AI phân tích hình ảnh.
+
+Câu 20. Hành động nào sau đây thể hiện việc sử dụng AI có trách nhiệm?
+*A. Kiểm tra lại thông tin chatbot đưa ra ở nguồn đáng tin cậy trước khi sử dụng.
+B. Dùng chatbot làm hộ bài kiểm tra rồi nộp như bài của mình.
+C. Dùng AI tạo ảnh giả mạo bạn bè để trêu chọc.
+D. Nhập mật khẩu tài khoản vào chatbot để nhờ ghi nhớ hộ.
+Lời giải: AI có thể đưa ra thông tin sai nghe rất hợp lí nên cần kiểm chứng. Các hành động còn lại là gian lận, gây hại cho người khác hoặc làm lộ thông tin cá nhân.
+
+Câu 21. Bà của Hoa nhận được cuộc gọi video có hình ảnh và giọng nói giống hệt Hoa, nhờ chuyển tiền gấp. Bà nên làm gì?
+A. Gửi thêm số tài khoản ngân hàng và mã OTP cho người gọi.
+B. Chuyển tiền ngay vì đã nhìn thấy mặt Hoa.
+*C. Không chuyển tiền ngay, gọi lại cho Hoa hoặc người nhà bằng số điện thoại quen thuộc để xác minh vì có thể là lừa đảo bằng deepfake.
+D. Chia sẻ cuộc gọi lên mạng xã hội trước khi xác minh.
+Lời giải: Kẻ xấu có thể dùng AI giả mạo khuôn mặt, giọng nói. Cần xác minh qua kênh khác, tuyệt đối không cung cấp mã OTP.
+
+Câu 22. Nguy cơ gia tăng bất bình đẳng xã hội, kinh tế do AI được hiểu là
+A. AI chỉ được dùng ở các nước nghèo.
+B. mọi người đều có thu nhập như nhau nhờ AI.
+C. AI chia đều của cải cho mọi người.
+*D. lợi ích từ AI có thể tập trung vào một số công ti, quốc gia, còn người không tiếp cận được công nghệ bị tụt lại.
+Lời giải: Người, doanh nghiệp, quốc gia làm chủ công nghệ AI hưởng lợi nhiều hơn, làm khoảng cách giàu nghèo có thể tăng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một bệnh viện đưa vào sử dụng hệ thống AI phân tích ảnh chụp X-quang phổi.
+a) Hệ thống có thể giúp phát hiện sớm dấu hiệu bệnh từ ảnh chụp. (Đ)
+b) AI có thể hỗ trợ bác sĩ lập phác đồ điều trị. (Đ)
+c) Khi đã có hệ thống AI, bác sĩ không cần kiểm tra lại kết luận của máy. (S)
+d) AI còn được dùng để rút ngắn thời gian nghiên cứu thuốc mới. (Đ)
+Lời giải: a), b), d) Đúng: AI hỗ trợ chẩn đoán, điều trị và nghiên cứu thuốc. c) AI vẫn có thể sai; bác sĩ phải kiểm tra và chịu trách nhiệm về quyết định cuối cùng.
+
+Câu 2. Khi thảo luận về mặt trái của AI, các bạn trong lớp đưa ra nhận định sau.
+a) AI có thể khiến một số người mất việc ở các công việc lặp lại. (Đ)
+b) Các hệ thống học máy có thể bị tấn công, bị đưa dữ liệu sai để cho kết quả sai. (Đ)
+c) AI không thu thập dữ liệu cá nhân nên không ảnh hưởng đến quyền riêng tư. (S)
+d) Khi một hệ thống AI gây ra hậu quả, luôn dễ dàng xác định ai phải chịu trách nhiệm. (S)
+Lời giải: a), b) Đúng. c) AI cần rất nhiều dữ liệu, kể cả dữ liệu cá nhân, nên có nguy cơ xâm phạm quyền riêng tư. d) Đây là một vấn đề khó về đạo đức và pháp lí (hãng sản xuất, người lập trình hay người dùng?).
+
+Câu 3. Bạn Nam dùng Google Maps để tìm đường từ nhà đến sân vận động. Ứng dụng gợi ý một đường vòng vì đường chính đang ùn tắc.
+a) Ứng dụng dùng dữ liệu vị trí, tốc độ từ nhiều điện thoại để biết đường chính đang ùn tắc. (Đ)
+b) Ứng dụng có thể tự đổi đường khi phát hiện tắc nghẽn trên đường Nam đang đi. (Đ)
+c) Nam nói "tìm cây xăng gần đây" và ứng dụng hiểu được là nhờ khả năng hiểu ngôn ngữ. (Đ)
+d) Google Maps là một ví dụ về AI tổng quát. (S)
+Lời giải: a), b), c) Đúng: đó là các hành vi "thông minh" của ứng dụng. d) Google Maps chỉ chuyên về bản đồ, chỉ đường nên là AI hẹp.
+
+Câu 4. Bạn Hà dùng chatbot AI để hỗ trợ học tập.
+a) Hà có thể nhờ chatbot giải thích lại một khái niệm khó theo cách dễ hiểu hơn. (Đ)
+b) Chatbot có thể đưa ra thông tin sai nhưng nghe rất hợp lí. (Đ)
+c) Hà chép nguyên câu trả lời của chatbot và nộp như bài tự làm là hành động trung thực. (S)
+d) Hà nên nhập số căn cước và mật khẩu tài khoản để chatbot hỗ trợ tốt hơn. (S)
+Lời giải: a), b) Đúng. c) Đó là gian lận trong học tập. d) Không đưa thông tin cá nhân nhạy cảm vào các công cụ AI trực tuyến.

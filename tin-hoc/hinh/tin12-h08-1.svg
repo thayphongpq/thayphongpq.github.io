@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 290" width="520" height="290" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<title>Hình 8.1. Sáu mức tiêu đề h1 đến h6 hiển thị trên trình duyệt (mô phỏng)</title>
+<rect width="520" height="290" fill="#fbf8f1"/>
+<rect x="10" y="10" width="216" height="270" rx="8" fill="#10263a"/>
+<g fill="#e8f1f8" font-family="Consolas, Courier New, monospace" font-size="13">
+<text x="22" y="56">&lt;h1&gt;Tiêu đề 1&lt;/h1&gt;</text>
+<text x="22" y="100">&lt;h2&gt;Tiêu đề 2&lt;/h2&gt;</text>
+<text x="22" y="140">&lt;h3&gt;Tiêu đề 3&lt;/h3&gt;</text>
+<text x="22" y="176">&lt;h4&gt;Tiêu đề 4&lt;/h4&gt;</text>
+<text x="22" y="208">&lt;h5&gt;Tiêu đề 5&lt;/h5&gt;</text>
+<text x="22" y="236">&lt;h6&gt;Tiêu đề 6&lt;/h6&gt;</text>
+</g>
+<text x="22" y="32" fill="#7dd3fc" font-size="12">Mã HTML</text>
+<rect x="236" y="10" width="274" height="270" rx="8" fill="#fff" stroke="#8a97a3"/>
+<text x="248" y="32" fill="#5b6877" font-size="12">Hiển thị trên trình duyệt</text>
+<g fill="#17283b" font-weight="700">
+<text x="248" y="62" font-size="32">Tiêu đề 1</text>
+<text x="248" y="102" font-size="24">Tiêu đề 2</text>
+<text x="248" y="141" font-size="18.7">Tiêu đề 3</text>
+<text x="248" y="176" font-size="16">Tiêu đề 4</text>
+<text x="248" y="208" font-size="13.3">Tiêu đề 5</text>
+<text x="248" y="236" font-size="10.7">Tiêu đề 6</text>
+</g>
+<text x="248" y="266" fill="#b45309" font-size="11">h1 to nhất, h6 nhỏ nhất; đều in đậm</text>
+</svg>

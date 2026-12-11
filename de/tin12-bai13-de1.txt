@@ -1,0 +1,214 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. CSS là viết tắt của cụm từ nào?
+A. Creative Style Sheets.
+B. Computer Style System.
+*C. Cascading Style Sheets.
+D. Colorful Site Structure.
+Lời giải: CSS là viết tắt của Cascading Style Sheets – bảng mẫu định dạng xếp chồng.
+
+Câu 2. CSS được dùng để làm gì?
+A. Tạo nội dung và cấu trúc cho trang web.
+B. Lưu trữ dữ liệu của trang web trên máy chủ.
+*C. Định dạng, trình bày hình thức cho các phần tử HTML của trang web.
+D. Kết nối máy tính với mạng Internet.
+Lời giải: CSS là tập hợp các mẫu định dạng dùng để định dạng (trình bày hình thức, bố cục) cho các phần tử HTML. Nội dung và cấu trúc trang web do HTML đảm nhận.
+
+Câu 3. Phát biểu nào sau đây đúng về HTML và CSS?
+*A. HTML hướng đến nội dung, cấu trúc; CSS tập trung vào trình bày bố cục, hình thức.
+B. HTML lo hình thức, còn CSS lo nội dung của trang web.
+C. CSS là một phần của ngôn ngữ HTML, không có cú pháp riêng.
+D. Muốn dùng CSS thì không cần viết mã HTML.
+Lời giải: CSS là ngôn ngữ riêng, độc lập với HTML. HTML mô tả nội dung và cấu trúc, CSS mô tả cách trình bày; hai ngôn ngữ phối hợp với nhau để tạo trang web.
+
+Câu 4. Một mẫu định dạng CSS gồm hai phần chính nào?
+A. Thẻ mở và thẻ đóng.
+*B. Bộ chọn và vùng mô tả.
+C. Tên tệp và đường dẫn.
+D. Phần đầu (head) và phần thân (body).
+Lời giải: Mẫu định dạng CSS có dạng bộ_chọn {thuộc_tính: giá_trị; ...}: bộ chọn chỉ ra phần tử được định dạng, vùng mô tả gồm các khai báo đặt trong cặp ngoặc nhọn.
+
+Câu 5. Trong mẫu định dạng `p {color: blue;}`, `color` là
+A. bộ chọn.
+B. giá trị.
+*C. thuộc tính.
+D. tên thẻ HTML.
+Lời giải: p là bộ chọn, color là thuộc tính (màu chữ), blue là giá trị của thuộc tính.
+
+Câu 6. Vùng mô tả của một mẫu định dạng CSS được đặt trong cặp dấu nào?
+A. Cặp ngoặc tròn ( ).
+*B. Cặp ngoặc nhọn { }.
+C. Cặp ngoặc vuông [ ].
+D. Cặp dấu nhỏ hơn, lớn hơn < >.
+Lời giải: Các khai báo thuộc tính: giá trị được đặt trong cặp ngoặc nhọn { } ngay sau bộ chọn.
+
+Câu 7. Trong một khai báo CSS, giữa thuộc tính và giá trị là dấu gì?
+A. Dấu bằng (=).
+*B. Dấu hai chấm (:).
+C. Dấu phẩy (,).
+D. Dấu chấm phẩy (;).
+Lời giải: Khai báo có dạng thuộc_tính: giá_trị; – dấu hai chấm ngăn cách thuộc tính với giá trị, dấu chấm phẩy kết thúc khai báo.
+
+Câu 8. Với cách thiết lập CSS trong (internal CSS), các mẫu định dạng được đặt ở đâu?
+A. Trong một tệp riêng có phần mở rộng .css.
+*B. Giữa cặp thẻ `<style>...</style>` nằm trong phần tử `<head>`.
+C. Ngay sau thẻ đóng `</html>`.
+D. Trong thuộc tính style của từng thẻ HTML.
+Lời giải: CSS trong đặt giữa cặp thẻ style, thẻ style nằm trong phần tử head của tệp HTML và áp dụng cho trang đó.
+
+Câu 9. Thẻ nào dùng để liên kết trang HTML với tệp CSS ngoài tên kieu.css?
+A. `<style href="kieu.css">`
+B. `<css src="kieu.css">`
+C. `<a href="kieu.css">`
+*D. `<link rel="stylesheet" href="kieu.css">`
+Lời giải: Thẻ link với rel="stylesheet" và href là đường dẫn tới tệp CSS, đặt trong phần tử head. Thẻ a tạo liên kết để người dùng nháy chuột, không nạp định dạng.
+
+Câu 10. Với CSS nội tuyến (inline CSS), các khai báo định dạng được viết ở đâu?
+*A. Trong thuộc tính style của chính thẻ HTML cần định dạng.
+B. Trong thẻ `<style>` ở phần `<head>`.
+C. Trong tệp .css riêng.
+D. Trong thẻ `<title>` của trang.
+Lời giải: Ví dụ `<p style="color: red;">...</p>`: định dạng viết ngay trong thuộc tính style và chỉ áp dụng cho thẻ đó.
+
+Câu 11. Chú thích trong CSS được viết như thế nào?
+A. `<!-- chú thích -->`
+B. `# chú thích`
+C. `// chú thích`
+*D. `/* chú thích */`
+Lời giải: Chú thích CSS đặt giữa /* và */, trình duyệt bỏ qua phần này. Dạng <!-- --> là chú thích của HTML.
+
+Câu 12. Mẫu định dạng nào sau đây viết đúng cú pháp CSS để mọi tiêu đề h1 có chữ đỏ và căn giữa?
+*A. `h1 {color: red; text-align: center;}`
+B. `h1 {color = red, text-align = center}`
+C. `h1 (color: red; text-align: center;)`
+D. `h1: {color red; text-align center;}`
+Lời giải: Vùng mô tả đặt trong ngoặc nhọn, mỗi khai báo dạng thuộc tính: giá trị và kết thúc bằng dấu chấm phẩy. Các phương án khác dùng sai ngoặc, sai dấu bằng hoặc thiếu dấu hai chấm.
+
+Câu 13. Muốn ba loại tiêu đề h1, h2, h3 có cùng chữ màu xanh dương, cần viết mẫu nào?
+A. `h1 h2 h3 {color: blue;}`
+B. `h1; h2; h3 {color: blue;}`
+*C. `h1, h2, h3 {color: blue;}`
+D. `{h1, h2, h3} color: blue;`
+Lời giải: Nhiều bộ chọn dùng chung một định dạng được viết cách nhau bởi dấu phẩy. Viết h1 h2 h3 (dấu cách) là một bộ chọn khác, chỉ chọn h3 nằm trong h2 nằm trong h1.
+
+Câu 14. Một tệp CSS ngoài có tác dụng với những trang web nào?
+A. Chỉ với trang web đầu tiên trong thư mục.
+*B. Với mọi trang web có thẻ link liên kết tới tệp CSS đó.
+C. Với mọi trang web trên Internet.
+D. Chỉ với các trang có cùng tên với tệp CSS.
+Lời giải: Tệp CSS ngoài chỉ được trình duyệt nạp cho những trang có thẻ link trỏ tới nó; có thể dùng chung cho nhiều trang, cả một website.
+
+Câu 15. Website của trường có rất nhiều trang và cần định dạng thống nhất. Cách thiết lập CSS nào phù hợp nhất?
+*A. CSS ngoài, vì một tệp .css dùng chung cho mọi trang, sửa một chỗ thì cả website đổi theo.
+B. CSS trong, đặt một khối style giống nhau vào từng trang.
+C. CSS nội tuyến, vì định dạng nằm ngay trong từng thẻ.
+D. Không dùng CSS mà định dạng bằng các thẻ HTML.
+Lời giải: CSS ngoài cho phép định dạng một lần cho nhiều trang. Dùng CSS trong hoặc nội tuyến thì mỗi lần đổi định dạng phải sửa ở nhiều trang, nhiều thẻ.
+
+Câu 16. Nhược điểm chính của CSS nội tuyến là gì?
+A. Không định dạng được màu chữ.
+B. Trình duyệt không hiểu được CSS nội tuyến.
+*C. Phải viết lặp lại ở từng thẻ, sửa chậm và dễ thiếu thống nhất.
+D. Phải đặt trong một tệp riêng nên khó quản lí.
+Lời giải: CSS nội tuyến chỉ áp dụng cho thẻ chứa nó, nên muốn nhiều phần tử giống nhau phải viết lại nhiều lần; khi đổi định dạng phải sửa từng thẻ.
+
+Câu 17. Tệp CSS ngoài kieu.css có thể chứa nội dung nào sau đây?
+A. `<style> p {color: red;} </style>`
+B. `<link rel="stylesheet" href="kieu.css">`
+C. `<p style="color: red;">Xin chào</p>`
+*D. `p {color: red;}`
+Lời giải: Tệp .css chỉ chứa các mẫu định dạng CSS, không chứa thẻ HTML nào (kể cả thẻ style). Thẻ link được đặt trong trang HTML.
+
+Câu 18. Cho đoạn mã:
+```html
+<head>
+  <style>
+    p {color: blue;}
+    h1 {color: red;}
+  </style>
+</head>
+<body>
+  <h1>Lịch sử CSS</h1>
+  <p>CSS1 ra đời năm 1996.</p>
+</body>
+```
+Khi mở trang bằng trình duyệt, kết quả là
+A. tiêu đề và đoạn văn đều có chữ màu xanh dương.
+B. tiêu đề và đoạn văn đều có chữ màu đỏ.
+C. tiêu đề có chữ màu xanh dương, đoạn văn có chữ màu đỏ.
+*D. tiêu đề có chữ màu đỏ, đoạn văn có chữ màu xanh dương.
+Lời giải: Mẫu p áp dụng cho mọi đoạn văn (chữ xanh dương), mẫu h1 áp dụng cho tiêu đề h1 (chữ đỏ). Thứ tự viết hai mẫu không ảnh hưởng vì chúng dùng cho hai loại phần tử khác nhau.
+
+Câu 19. Bạn Nam viết mẫu `h1 {color: red text-align: center;}` nhưng tiêu đề không đổi màu và cũng không căn giữa. Nguyên nhân là gì?
+A. Thuộc tính color không áp dụng được cho thẻ h1.
+*B. Thiếu dấu chấm phẩy sau red nên trình duyệt đọc sai khai báo và bỏ qua nó.
+C. Phải viết thuộc tính text-align trước thuộc tính color.
+D. Tên màu red phải viết hoa thành RED.
+Lời giải: Không có dấu chấm phẩy ngăn cách, trình duyệt coi "red text-align: center" là giá trị của color. Giá trị này không hợp lệ nên khai báo bị bỏ qua, cả màu và căn lề đều không có tác dụng.
+
+Câu 20. Một website có 30 trang cùng liên kết tới tệp kieu.css. Muốn đổi phông chữ của toàn bộ website nhanh nhất, em làm thế nào?
+*A. Sửa mẫu định dạng phông chữ trong tệp kieu.css.
+B. Mở từng trang và thêm một khối style vào phần head.
+C. Mở từng trang và thêm thuộc tính style vào mọi thẻ.
+D. Đổi tên tệp kieu.css thành tên khác.
+Lời giải: Các trang đều dùng chung tệp CSS ngoài, nên chỉ cần sửa một chỗ trong kieu.css là cả 30 trang đổi theo.
+
+Câu 21. Mẫu định dạng `h1, h2, h3 {border: 2px solid red;}` có ý nghĩa gì?
+A. Chỉ tiêu đề h3 nằm trong h2, h1 có khung viền đỏ.
+B. Chỉ tiêu đề h1 có khung viền đỏ, h2 và h3 không đổi.
+C. Các tiêu đề h1, h2, h3 có chữ màu đỏ, cỡ 2px.
+*D. Các tiêu đề h1, h2, h3 có khung viền nét liền, màu đỏ, dày 2px.
+Lời giải: Bộ chọn gồm ba thẻ cách nhau bởi dấu phẩy nên cả ba loại tiêu đề dùng chung định dạng; border: 2px solid red là khung viền dày 2px, nét liền (solid), màu đỏ.
+
+Câu 22. Trang index.html có thẻ `<link rel="stylesheet" href="css/kieu.css">`. Tệp kieu.css phải được đặt ở đâu thì trang nhận được định dạng?
+*A. Trong thư mục con css nằm cùng chỗ với tệp index.html.
+B. Cùng thư mục với tệp index.html.
+C. Ở bất kì thư mục nào trên máy tính.
+D. Trong thư mục cha của thư mục chứa index.html.
+Lời giải: Đường dẫn tương đối css/kieu.css nghĩa là tệp kieu.css nằm trong thư mục con css, thư mục này đặt cùng chỗ với trang index.html. Đặt sai chỗ thì trình duyệt không tìm thấy tệp.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Các phát biểu sau về khái niệm CSS:
+a) CSS là ngôn ngữ riêng, có cú pháp riêng, độc lập với HTML. (Đ)
+b) Mỗi mẫu định dạng CSS bắt buộc phải viết trên một dòng. (S)
+c) Một mẫu định dạng CSS có thể được áp dụng cho nhiều phần tử HTML. (Đ)
+d) Khi dùng CSS, trang web không cần mã HTML nữa. (S)
+Lời giải: a) CSS là ngôn ngữ độc lập. b) Mẫu định dạng có thể viết trên nhiều dòng; trình duyệt bỏ qua dấu cách, xuống dòng thừa. c) Đó là đặc điểm "định nghĩa một lần, dùng nhiều lần". d) HTML vẫn tạo nội dung và cấu trúc, CSS chỉ định dạng cho các phần tử HTML.
+
+Câu 2. Cho đoạn mã:
+```html
+<head>
+  <style>
+    h1 {color: red; text-align: center;}
+    p {color: blue;}
+  </style>
+</head>
+<body>
+  <h1>Lịch sử CSS</h1>
+  <p>CSS1 ra đời năm 1996.</p>
+  <p>CSS2 ra đời năm 1998.</p>
+</body>
+```
+a) Đây là cách thiết lập CSS trong. (Đ)
+b) Cả hai đoạn văn đều có chữ màu xanh dương. (Đ)
+c) Tiêu đề có chữ màu đỏ và căn trái. (S)
+d) Các mẫu này cũng tự động áp dụng cho những trang web khác nằm cùng thư mục. (S)
+Lời giải: a) Các mẫu nằm trong thẻ style ở phần head. b) Mẫu p áp dụng cho mọi đoạn văn. c) text-align: center làm tiêu đề căn giữa. d) CSS trong chỉ có tác dụng với trang chứa nó.
+
+Câu 3. Tệp kieu.css chứa mẫu `h1 {color: green;}`. Hai trang trang1.html và trang2.html đều có trong phần head thẻ:
+```html
+<link rel="stylesheet" href="kieu.css">
+```
+a) Đây là cách thiết lập CSS ngoài. (Đ)
+b) Sửa green thành red trong kieu.css thì tiêu đề h1 của cả hai trang đều chuyển sang màu đỏ. (Đ)
+c) Tệp kieu.css phải có cặp thẻ `<style>...</style>` bao quanh các mẫu định dạng. (S)
+d) Thẻ link phải đặt ở cuối phần body thì mới có tác dụng. (S)
+Lời giải: a) Mẫu nằm trong tệp .css riêng. b) Mọi trang liên kết tới tệp đều đổi theo. c) Tệp CSS ngoài chỉ chứa mẫu định dạng, không có thẻ HTML. d) Thẻ link đặt trong phần tử head.
+
+Câu 4. Các phát biểu sau về vai trò, ý nghĩa của CSS:
+a) CSS giúp tách việc tạo trang web thành hai phần: nội dung (HTML) và hình thức (CSS). (Đ)
+b) Khi muốn đổi hình thức trang web, có thể chỉ sửa CSS mà không ảnh hưởng đến nội dung. (Đ)
+c) CSS nội tuyến là cách nhanh nhất để định dạng thống nhất cho toàn bộ website. (S)
+d) Dùng CSS làm mã HTML dài hơn vì phải lặp lại định dạng ở từng thẻ. (S)
+Lời giải: a), b) Đúng với vai trò của CSS: tách nội dung và hình thức, dễ bảo trì. c) CSS nội tuyến phải viết ở từng thẻ, cách nhanh và thống nhất nhất là CSS ngoài. d) Dùng mẫu định dạng chung thì không phải lặp lại, mã HTML gọn hơn.

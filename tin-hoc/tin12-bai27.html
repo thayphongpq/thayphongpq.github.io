@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 27. Biểu mẫu trên trang web – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 7. Ứng dụng tin học</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 27</small>Biểu mẫu trên trang web</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, và bài giảng của thầy. Biểu mẫu được tạo bằng <b>Google Forms</b> (Google Biểu mẫu) rồi đưa vào trang web “Việt Nam – Vẻ đẹp tiềm ẩn” làm bằng Google Sites. Hình trên trang này là sơ đồ giản lược do trang web vẽ; tên lệnh có thể khác đôi chút tuỳ phiên bản.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết vai trò của biểu mẫu trên trang web: thu thập thông tin, ý kiến của người xem.</li>
+  <li>Tạo được biểu mẫu bằng Google Forms với các loại câu hỏi phù hợp.</li>
+  <li>Nhúng được biểu mẫu vào trang Google Sites.</li>
+  <li>Xem được dữ liệu thống kê các câu trả lời.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Nhóm làm trang web “Việt Nam – Vẻ đẹp tiềm ẩn” muốn biết người xem thích vùng miền nào, đánh giá trang web ra sao và có góp ý gì để nhóm cải thiện. Theo em, làm thế nào để thu thập những ý kiến đó ngay trên trang web, và tổng hợp lại nhanh chóng?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Đặt trên trang web một <b>biểu mẫu</b> (form) gồm các câu hỏi: người xem chọn hoặc gõ câu trả lời rồi nháy <b>Gửi</b>. Với Google Sites, cách đơn giản là tạo biểu mẫu bằng <b>Google Forms</b>, sau đó dùng lệnh <b>Chèn → Biểu mẫu</b> đưa vào trang. Google Forms tự <b>tổng hợp</b> các câu trả lời thành biểu đồ, bảng, có thể chuyển sang Google Trang tính để xử lí tiếp.</p></details></div>
+
+<h2>1. Chuẩn bị biểu mẫu</h2>
+<p><b>Biểu mẫu</b> trên trang web là nơi người xem nhập hoặc chọn thông tin để gửi về cho chủ trang web: đăng kí, khảo sát, góp ý, đặt hàng, liên hệ,... Trước khi tạo, cần xác định:</p>
+<ul>
+  <li><b>Mục đích</b>: thu thập thông tin gì, để làm gì. Ví dụ: thu thập ý kiến người xem để cải thiện trang web.</li>
+  <li><b>Nội dung</b>: danh sách câu hỏi và kiểu câu trả lời mong muốn (chọn một, chọn nhiều, gõ chữ, thang điểm,...). Chỉ hỏi những thông tin thật sự cần.</li>
+</ul>
+<div class="hoat-dong"><b>Nhiệm vụ 1. Thiết kế biểu mẫu “Góp ý về trang web”.</b> Dự kiến các câu hỏi:
+<ol>
+  <li>Họ và tên của bạn (không bắt buộc) – trả lời ngắn.</li>
+  <li>Bạn thích nội dung về vùng miền nào nhất? – chọn một trong sáu vùng.</li>
+  <li>Bạn muốn trang web bổ sung loại tư liệu nào? – chọn được nhiều: ảnh, video, bản đồ, bài viết.</li>
+  <li>Bạn đánh giá trang web bao nhiêu điểm? – thang từ 1 đến 5.</li>
+  <li>Góp ý khác của bạn – trả lời dài.</li>
+</ol></div>
+
+<h2>2. Giao diện Google Forms</h2>
+<p>Mở Google Forms tại <b>forms.google.com</b> (hoặc trong Google Drive chọn <b>Mới → Google Biểu mẫu</b>), đăng nhập tài khoản Google. Có thể bắt đầu từ <b>biểu mẫu trống</b> hoặc chọn một <b>mẫu có sẵn</b> như Thông tin liên hệ, Phản hồi sự kiện, Lời mời dự tiệc, Đơn đặt hàng,... Cửa sổ soạn biểu mẫu gồm:</p>
+<div class="bang"><table>
+  <tr><th>Thành phần</th><th>Chức năng</th></tr>
+  <tr><td>Các thẻ <b>Câu hỏi</b>, <b>Câu trả lời</b>, <b>Cài đặt</b></td><td>Soạn câu hỏi; xem các câu trả lời đã gửi về; thiết lập cách thu thập (thu email, giới hạn một lần trả lời,...)</td></tr>
+  <tr><td>Ô tiêu đề và mô tả</td><td>Tên biểu mẫu và lời giới thiệu ngắn cho người trả lời</td></tr>
+  <tr><td>Thanh công cụ bên phải</td><td>Thêm câu hỏi, nhập câu hỏi, thêm tiêu đề và mô tả, thêm hình ảnh, thêm video, thêm phần (chia biểu mẫu thành nhiều trang)</td></tr>
+  <tr><td>Biểu tượng bảng màu (Tuỳ chỉnh giao diện)</td><td>Chọn màu chủ đạo, màu nền, kiểu phông chữ, ảnh đầu biểu mẫu</td></tr>
+  <tr><td>Biểu tượng con mắt (Xem trước), nút <b>Gửi</b></td><td>Xem biểu mẫu như người trả lời; lấy đường liên kết, mã nhúng HTML hoặc gửi qua email</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin12-h27-1.svg" width="520" height="360" alt="Cửa sổ soạn biểu mẫu Google Forms. Trên cùng có tên biểu mẫu Góp ý về trang web, biểu tượng bảng màu, con mắt Xem trước và nút Gửi; dưới là ba thẻ Câu hỏi (đang chọn), Câu trả lời, Cài đặt. Khung tiêu đề Góp ý về trang web Việt Nam – Vẻ đẹp tiềm ẩn kèm mô tả. Khung câu hỏi Bạn thích nội dung về vùng miền nào nhất với danh sách loại câu hỏi đang mở: Trả lời ngắn, Đoạn, Trắc nghiệm (được chọn), Hộp kiểm, Menu thả xuống, Phạm vi tuyến tính, Ngày, Giờ; các lựa chọn Tây Bắc – Đông Bắc, Tây Nguyên; dưới cùng có công tắc Bắt buộc. Bên phải là thanh công cụ dọc gồm Thêm câu hỏi, Nhập câu hỏi, Thêm tiêu đề và mô tả, Thêm hình ảnh, Thêm video, Thêm phần."><figcaption>Hình 27.1. Cửa sổ soạn biểu mẫu Google Forms (sơ đồ giản lược)</figcaption></figure>
+
+<h2>3. Tạo biểu mẫu mới</h2>
+<p><b>Bước 1:</b> Chọn <b>Biểu mẫu trống</b>. Nháy vào ô tiêu đề, gõ “Góp ý về trang web Việt Nam – Vẻ đẹp tiềm ẩn”; gõ mô tả “Cảm ơn bạn đã ghé thăm! Ý kiến của bạn giúp nhóm hoàn thiện trang web.”</p>
+<p><b>Bước 2:</b> Ở khung câu hỏi đầu tiên, gõ nội dung câu hỏi, chọn <b>loại câu hỏi</b> ở hộp bên phải, nhập các lựa chọn (nếu có). Bật công tắc <b>Bắt buộc</b> nếu người trả lời phải trả lời câu đó mới gửi được.</p>
+<p><b>Bước 3:</b> Nháy <b>Thêm câu hỏi</b> (dấu + trên thanh công cụ bên phải) để tạo câu tiếp theo. Dùng biểu tượng <b>Nhân bản</b> để sao chép câu hỏi, biểu tượng thùng rác để xoá câu hỏi.</p>
+<p><b>Bước 4:</b> Nháy biểu tượng bảng màu để tuỳ chỉnh giao diện cho hợp với màu trang web. Nháy <b>Xem trước</b> (con mắt) để thử điền biểu mẫu. Biểu mẫu được <b>tự động lưu</b> trong Google Drive.</p>
+<p><b>Một số loại câu hỏi thường dùng:</b></p>
+<div class="bang"><table>
+  <tr><th>Loại câu hỏi</th><th>Người trả lời</th><th>Dùng cho câu</th></tr>
+  <tr><td>Trả lời ngắn</td><td>Gõ một dòng chữ</td><td>Họ tên, lớp, địa chỉ email</td></tr>
+  <tr><td>Đoạn</td><td>Gõ một đoạn dài</td><td>Góp ý khác</td></tr>
+  <tr><td>Trắc nghiệm</td><td>Chọn đúng <b>một</b> lựa chọn</td><td>Vùng miền yêu thích nhất</td></tr>
+  <tr><td>Hộp kiểm</td><td>Chọn <b>một hoặc nhiều</b> lựa chọn</td><td>Loại tư liệu muốn bổ sung</td></tr>
+  <tr><td>Menu thả xuống</td><td>Chọn một lựa chọn trong danh sách thả xuống</td><td>Tỉnh/thành phố đang sống (danh sách dài)</td></tr>
+  <tr><td>Phạm vi tuyến tính</td><td>Chọn một mức trên thang số (ví dụ 1 đến 5)</td><td>Điểm đánh giá trang web</td></tr>
+  <tr><td>Lưới trắc nghiệm, Lưới hộp kiểm</td><td>Chọn theo từng hàng của một bảng</td><td>Đánh giá nhiều tiêu chí cùng lúc (nội dung, hình ảnh, bố cục)</td></tr>
+  <tr><td>Ngày, Giờ</td><td>Chọn ngày, giờ</td><td>Ngày muốn đăng kí tham quan</td></tr>
+  <tr><td>Tải tệp lên</td><td>Gửi kèm tệp</td><td>Gửi ảnh tự chụp (người trả lời cần đăng nhập Google)</td></tr>
+</table></div>
+<p><b>Câu hỏi.</b> Với năm câu hỏi dự kiến ở Nhiệm vụ 1, em chọn loại câu hỏi nào cho mỗi câu? Câu nào nên bật Bắt buộc?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Câu 1: Trả lời ngắn (không bật Bắt buộc, vì đề ghi “không bắt buộc”). Câu 2: Trắc nghiệm (chọn một). Câu 3: Hộp kiểm (chọn nhiều). Câu 4: Phạm vi tuyến tính từ 1 đến 5. Câu 5: Đoạn. Nên bật Bắt buộc cho câu 2 và câu 4, là những thông tin nhóm cần để thống kê.</p></details>
+
+<h2>4. Nhúng biểu mẫu vào trang web</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 2. Đưa biểu mẫu vào trang “Góp ý”.</b> Tạo trang “Góp ý” (Bài 26) và đặt biểu mẫu vừa tạo vào phần thân trang.</div>
+<p><b>Cách 1 – dùng lệnh Biểu mẫu của Google Sites:</b></p>
+<p><b>Bước 1:</b> Mở trang “Góp ý” trong Google Sites, chọn bảng chọn <b>Chèn</b> → <b>Biểu mẫu</b> (nhóm tư liệu từ ứng dụng Google).</p>
+<p><b>Bước 2:</b> Danh sách biểu mẫu trong Google Drive hiện ra; chọn biểu mẫu “Góp ý về trang web...”, nháy <b>Chèn</b>.</p>
+<p><b>Bước 3:</b> Kéo các nút ở khung viền để chỉnh kích thước cho biểu mẫu hiển thị đủ. Xem trước để thử điền và gửi.</p>
+<p><b>Cách 2 – dùng mã nhúng:</b> trong Google Forms nháy <b>Gửi</b>, chọn biểu tượng <b>&lt; &gt;</b> (nhúng HTML), sao chép mã; trong Google Sites chọn <b>Chèn → Nhúng → Nhúng mã</b>, dán mã rồi nháy Tiếp theo, Chèn. Mã nhúng là một thẻ <code>&lt;iframe&gt;</code> (khung nội tuyến) giống Bài 11, có dạng:</p>
+<pre><code>&lt;iframe src="https://docs.google.com/forms/d/e/MÃ-BIỂU-MẪU/viewform?embedded=true"
+        width="640" height="900" frameborder="0"&gt;Đang tải…&lt;/iframe&gt;</code></pre>
+<p class="trang-sgk">MÃ-BIỂU-MẪU là chuỗi kí tự riêng của từng biểu mẫu do Google Forms tạo ra; em không cần gõ tay mà sao chép nguyên mã từ nút Gửi.</p>
+<figure class="hinh"><img src="hinh/tin12-h27-2.svg" width="520" height="250" alt="Sơ đồ bốn bước từ trái sang phải: 1. Tạo biểu mẫu trong Google Forms; 2. Google Sites: Chèn rồi Biểu mẫu, hoặc Nhúng mã; 3. Người xem điền và nháy Gửi trên trang web; 4. Google Forms thẻ Câu trả lời: tóm tắt bằng biểu đồ, liên kết Google Trang tính. Mũi tên nối các bước."><figcaption>Hình 27.2. Từ tạo biểu mẫu đến thu thập câu trả lời</figcaption></figure>
+
+<h2>5. Xem dữ liệu thống kê phản hồi</h2>
+<p>Mỗi lần người xem nháy <b>Gửi</b>, câu trả lời được lưu vào biểu mẫu. Chủ biểu mẫu mở Google Forms, chọn thẻ <b>Câu trả lời</b>:</p>
+<ul>
+  <li><b>Tóm tắt</b>: tổng hợp từng câu hỏi bằng <b>biểu đồ</b> (biểu đồ hình tròn cho câu trắc nghiệm, biểu đồ cột cho hộp kiểm, thang điểm) và danh sách câu trả lời dạng chữ.</li>
+  <li><b>Câu hỏi</b>: xem tất cả câu trả lời của một câu hỏi. <b>Cá nhân</b>: xem từng lượt trả lời.</li>
+  <li><b>Liên kết với Trang tính</b>: đưa toàn bộ câu trả lời sang một bảng Google Trang tính (mỗi lượt trả lời một hàng, mỗi câu hỏi một cột) để lọc, sắp xếp, tính toán.</li>
+  <li>Công tắc <b>Chấp nhận phản hồi</b>: tắt khi muốn dừng nhận câu trả lời.</li>
+</ul>
+
+<div class="ghi-nho"><ul>
+  <li>Biểu mẫu giúp trang web thu thập thông tin, ý kiến của người xem. Trước khi tạo cần xác định mục đích và nội dung câu hỏi.</li>
+  <li>Tạo biểu mẫu bằng <b>Google Forms</b>: tiêu đề, mô tả; mỗi câu hỏi chọn loại phù hợp (Trả lời ngắn, Đoạn, Trắc nghiệm, Hộp kiểm, Menu thả xuống, Phạm vi tuyến tính, Lưới, Ngày, Giờ,...), bật <b>Bắt buộc</b> khi cần.</li>
+  <li>Nhúng vào Google Sites: <b>Chèn → Biểu mẫu</b> → chọn biểu mẫu → Chèn; hoặc lấy mã nhúng ở nút <b>Gửi → &lt; &gt;</b> rồi dùng <b>Chèn → Nhúng</b>.</li>
+  <li>Xem phản hồi ở thẻ <b>Câu trả lời</b> của Google Forms (biểu đồ tóm tắt, từng câu hỏi, từng cá nhân, liên kết với Trang tính).</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Dùng Trắc nghiệm cho câu cần chọn nhiều đáp án: người trả lời chỉ chọn được một. Câu chọn nhiều phải dùng <b>Hộp kiểm</b>.</li>
+  <li>Bật Bắt buộc cho mọi câu, kể cả câu hỏi họ tên: nhiều người bỏ dở vì không muốn khai. Chỉ bắt buộc những câu thật cần.</li>
+  <li>Hỏi thông tin cá nhân không cần thiết (số điện thoại, địa chỉ nhà, mật khẩu,...): không tôn trọng quyền riêng tư và không an toàn. Biểu mẫu góp ý không bao giờ cần mật khẩu.</li>
+  <li>Sửa biểu mẫu trong Google Forms nhưng tưởng phải chèn lại vào trang: biểu mẫu nhúng luôn hiển thị phiên bản mới nhất, không cần chèn lại.</li>
+  <li>Khung biểu mẫu trên trang quá thấp, người xem không thấy nút Gửi: kéo khung cao hơn hoặc tăng giá trị height trong mã nhúng.</li>
+</ul></div>
+
+<h2>6. Luyện tập</h2>
+<p>Quan sát một số mẫu biểu mẫu có sẵn của Google Forms (Thông tin liên hệ, Phản hồi sự kiện, Lời mời dự tiệc, Đơn đặt hàng) và cho nhận xét: mỗi mẫu dùng cho mục đích gì, gồm những loại câu hỏi nào?</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<div class="bang"><table>
+  <tr><th>Mẫu</th><th>Mục đích</th><th>Câu hỏi thường có</th></tr>
+  <tr><td>Thông tin liên hệ</td><td>Thu thập cách liên lạc</td><td>Tên, email (trả lời ngắn), địa chỉ, ý kiến (đoạn)</td></tr>
+  <tr><td>Phản hồi sự kiện</td><td>Lấy ý kiến sau sự kiện</td><td>Mức độ hài lòng (phạm vi tuyến tính, lưới), góp ý (đoạn)</td></tr>
+  <tr><td>Lời mời dự tiệc</td><td>Xác nhận tham dự</td><td>Có tham dự không (trắc nghiệm), số người đi cùng, món ăn muốn có (hộp kiểm)</td></tr>
+  <tr><td>Đơn đặt hàng</td><td>Nhận đơn hàng</td><td>Mặt hàng, số lượng, thông tin giao hàng, ngày giao (ngày)</td></tr>
+</table></div>
+<p>Nhận xét: các mẫu có bố cục rõ ràng, câu hỏi ngắn gọn, mỗi câu chọn loại câu hỏi phù hợp với kiểu câu trả lời; có thể dùng mẫu rồi sửa lại cho nhanh.</p></details>
+
+<h2>7. Vận dụng</h2>
+<p>Tạo một biểu mẫu thu thập ý kiến người dùng để cải thiện trang web “Những bài ca đi cùng năm tháng” và nhúng vào trang web.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li>Google Forms → Biểu mẫu trống; tiêu đề “Góp ý cho trang Những bài ca đi cùng năm tháng”, mô tả ngắn.</li>
+  <li>Câu hỏi gợi ý: Ca khúc bạn yêu thích nhất trên trang (Menu thả xuống); Bạn muốn trang bổ sung giai đoạn nào (Hộp kiểm); Đánh giá chất lượng âm thanh, hình ảnh, bài viết (Lưới trắc nghiệm, các mức Chưa tốt – Tốt – Rất tốt); Mức độ hài lòng chung (Phạm vi tuyến tính 1–5, Bắt buộc); Đề xuất ca khúc nên giới thiệu thêm (Đoạn).</li>
+  <li>Tuỳ chỉnh giao diện hợp màu trang web; Xem trước để thử.</li>
+  <li>Trong Google Sites, tạo trang “Góp ý”, chọn Chèn → Biểu mẫu → chọn biểu mẫu → Chèn; chỉnh kích thước; xuất bản lại trang web.</li>
+  <li>Sau vài ngày, xem thẻ Câu trả lời → Tóm tắt để biết ca khúc được yêu thích, liên kết với Trang tính để tổng hợp.</li>
+</ol></details>
+
+<h2>8. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Biểu mẫu trên trang web dùng để làm gì? Cần chuẩn bị gì trước khi tạo biểu mẫu?</li>
+  <li>Google Sites dùng ứng dụng nào để tạo biểu mẫu?</li>
+  <li>Cửa sổ soạn biểu mẫu Google Forms có những thẻ nào?</li>
+  <li>Phân biệt loại câu hỏi Trắc nghiệm và Hộp kiểm.</li>
+  <li>Muốn người xem chấm điểm trang web từ 1 đến 5, em chọn loại câu hỏi nào?</li>
+  <li>Công tắc Bắt buộc có tác dụng gì?</li>
+  <li>Nêu hai cách đưa biểu mẫu Google Forms vào trang Google Sites.</li>
+  <li>Xem dữ liệu thống kê các câu trả lời ở đâu? Muốn tính toán thêm trên dữ liệu đó thì làm gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Thu thập thông tin, ý kiến của người xem (đăng kí, khảo sát, góp ý,...). Cần xác định mục đích và nội dung các câu hỏi.</li>
+  <li>Google Forms (Google Biểu mẫu).</li>
+  <li>Câu hỏi, Câu trả lời, Cài đặt.</li>
+  <li>Trắc nghiệm: chỉ chọn được một lựa chọn. Hộp kiểm: chọn được một hoặc nhiều lựa chọn.</li>
+  <li>Phạm vi tuyến tính (thang từ 1 đến 5).</li>
+  <li>Bắt buộc người trả lời phải trả lời câu đó thì mới gửi được biểu mẫu.</li>
+  <li>Cách 1: Chèn → Biểu mẫu → chọn biểu mẫu → Chèn. Cách 2: Google Forms → Gửi → &lt; &gt; sao chép mã nhúng; Google Sites → Chèn → Nhúng → Nhúng mã → dán mã.</li>
+  <li>Thẻ Câu trả lời của Google Forms (Tóm tắt, Câu hỏi, Cá nhân). Liên kết với Trang tính để đưa dữ liệu sang Google Trang tính rồi lọc, sắp xếp, tính toán.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai26.html">← Bài 26. Liên kết và thanh điều hướng</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 27 ›</a>
+  <a href="tin12-bai28.html">Bài 28. Thực hành tổng hợp →</a>
+</nav>
+</main>
+</body>
+</html>

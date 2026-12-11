@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 9. Tạo danh sách, bảng – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 9</small>Tạo danh sách, bảng</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 52–56, và bài giảng của thầy. Số hiệu hình trên trang này do trang web đánh, có thể khác SGK. Các hình “kết quả” là hình vẽ mô phỏng cửa sổ trình duyệt.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Tạo được danh sách có thứ tự, không có thứ tự, danh sách mô tả và danh sách lồng nhau bằng các thẻ <code>&lt;ol&gt;</code>, <code>&lt;ul&gt;</code>, <code>&lt;li&gt;</code>, <code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code>, <code>&lt;dd&gt;</code>.</li>
+  <li>Tạo được bảng bằng các thẻ <code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code>, <code>&lt;caption&gt;</code>; biết gộp ô bằng <code>rowspan</code>, <code>colspan</code> và định dạng bảng.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Ở Bài 8, em đã biết cách định dạng đoạn văn, tiêu đề. Nếu một trang web chỉ toàn những đoạn văn bản dài nối tiếp nhau thì người đọc sẽ thấy rối mắt. Theo em, nên trình bày nội dung như thế nào để trang web dễ nhìn, dễ đọc hơn?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Chia nội dung thành các đoạn ngắn có tiêu đề; làm nổi bật từ khoá (in đậm, in nghiêng, đổi màu); những nội dung gồm nhiều ý cùng loại thì trình bày thành <b>danh sách</b> (có đánh số hoặc gạch đầu dòng); những thông tin có nhiều thuộc tính cần so sánh (tên, giá, số lượng,...) thì trình bày thành <b>bảng</b>. Bài này học cách tạo danh sách và bảng bằng HTML.</p></details></div>
+
+<h2>1. Tạo danh sách</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Cải tiến cách trình bày.</b> Trang web giới thiệu các ngành học được nhiều bạn quan tâm viết tên sáu ngành nối tiếp nhau trong một đoạn văn: “Công nghệ thông tin, Truyền thông marketing, Công nghệ ô tô, Du lịch – khách sạn, Thiết kế đồ hoạ, Trí tuệ nhân tạo”. Em hãy nhận xét và đề xuất cách trình bày tốt hơn.
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Viết liền trong một đoạn thì khó đếm, khó tìm từng ngành. Nên tách mỗi ngành thành một dòng và đánh số thứ tự 1, 2, 3,... (nếu thứ tự có ý nghĩa, ví dụ xếp hạng) hoặc dùng dấu đầu dòng (nếu thứ tự không quan trọng). HTML có sẵn các thẻ để làm việc này.</p></details></div>
+
+<h3>a) Danh sách có thứ tự và không có thứ tự</h3>
+<p>Mỗi danh sách gồm nhiều <b>mục</b>, mỗi mục đặt trong cặp thẻ <code>&lt;li&gt;...&lt;/li&gt;</code> (list item). Các mục được bọc trong:</p>
+<div class="bang"><table>
+  <tr><th>Thẻ</th><th>Loại danh sách</th><th>Hiển thị</th></tr>
+  <tr><td><code>&lt;ol&gt;...&lt;/ol&gt;</code></td><td>Danh sách <b>có thứ tự</b> (ordered list)</td><td>Các mục được đánh số hoặc chữ thứ tự: 1, 2, 3,...</td></tr>
+  <tr><td><code>&lt;ul&gt;...&lt;/ul&gt;</code></td><td>Danh sách <b>không có thứ tự</b> (unordered list)</td><td>Các mục có dấu đầu dòng (chấm tròn, ô vuông,...)</td></tr>
+</table></div>
+<p>Ví dụ danh sách có thứ tự:</p>
+<pre><code>&lt;p&gt;Các ngành học được nhiều bạn quan tâm:&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;Công nghệ thông tin&lt;/li&gt;
+  &lt;li&gt;Truyền thông marketing&lt;/li&gt;
+  &lt;li&gt;Công nghệ ô tô&lt;/li&gt;
+  &lt;li&gt;Du lịch – khách sạn&lt;/li&gt;
+  &lt;li&gt;Thiết kế đồ hoạ&lt;/li&gt;
+  &lt;li&gt;Trí tuệ nhân tạo&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+<p>Thay <code>&lt;ol&gt;</code> bằng <code>&lt;ul&gt;</code> (và <code>&lt;/ol&gt;</code> bằng <code>&lt;/ul&gt;</code>) thì các số thứ tự được thay bằng dấu chấm tròn.</p>
+
+<p><b>Thuộc tính của thẻ &lt;ol&gt;:</b></p>
+<div class="bang"><table>
+  <tr><th>Thuộc tính</th><th>Ý nghĩa</th><th>Giá trị</th></tr>
+  <tr><td><code>type</code></td><td>Kiểu đánh thứ tự</td><td><code>"1"</code> (1, 2, 3 – mặc định), <code>"a"</code> (a, b, c), <code>"A"</code> (A, B, C), <code>"i"</code> (i, ii, iii), <code>"I"</code> (I, II, III)</td></tr>
+  <tr><td><code>start</code></td><td>Giá trị bắt đầu đánh thứ tự</td><td>Số nguyên, ví dụ <code>start="5"</code> thì mục đầu tiên mang số 5</td></tr>
+</table></div>
+<pre><code>&lt;ol type="A" start="3"&gt;
+  &lt;li&gt;Mục thứ nhất&lt;/li&gt;
+  &lt;li&gt;Mục thứ hai&lt;/li&gt;
+  &lt;li&gt;Mục thứ ba&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+<p>Đoạn mã trên hiển thị ba mục đánh dấu <b>C. D. E.</b> (kiểu chữ hoa, bắt đầu từ chữ thứ 3).</p>
+
+<p><b>Kiểu dấu đầu dòng của &lt;ul&gt;</b> được đặt bằng thuộc tính <code>style</code> với thuộc tính định dạng <code>list-style-type</code>: <code>disc</code> (chấm tròn đặc – mặc định), <code>circle</code> (vòng tròn rỗng), <code>square</code> (ô vuông), <code>none</code> (không có dấu).</p>
+<pre><code>&lt;ul style&#61;"list-style-type: square;"&gt;
+  &lt;li&gt;Công nghệ thông tin&lt;/li&gt;
+  &lt;li&gt;Truyền thông marketing&lt;/li&gt;
+  &lt;li&gt;Công nghệ ô tô&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h09-1.svg" width="520" height="300" alt="Cửa sổ trình duyệt mô phỏng chia ba cột. Cột trái: danh sách có thứ tự ol, sáu ngành học đánh số 1 đến 6: Công nghệ thông tin, Truyền thông marketing, Công nghệ ô tô, Du lịch – khách sạn, Thiết kế đồ hoạ, Trí tuệ nhân tạo. Cột giữa: danh sách ul với list-style-type square, ba mục có dấu ô vuông; bên dưới là ol type A start 3, ba mục đánh C, D, E. Cột phải: danh sách mô tả dl: Kem, dòng thụt vào Món ăn ngọt, ở dạng đông lạnh; Trà sữa, dòng thụt vào Đồ uống làm từ trà và sữa; Bánh bông lan, dòng thụt vào Loại bánh làm từ bột mì và trứng."><figcaption>Hình 9.1. Kết quả hiển thị của danh sách có thứ tự, không có thứ tự và danh sách mô tả (hình mô phỏng)</figcaption></figure>
+<p class="trang-sgk">Ghi chú: <code>&lt;ul&gt;</code> cũ còn có thuộc tính <code>type</code> (disc, circle, square) nhưng HTML5 không khuyến khích dùng; nên dùng <code>style&#61;"list-style-type: ..."</code> như trên (hoặc CSS ở các bài sau). Ở bài giảng có chỗ gõ nhầm “list-stype-type”, tên đúng là <b>list-style-type</b>.</p>
+
+<h3>b) Danh sách mô tả</h3>
+<p>Danh sách mô tả (description list) dùng để liệt kê các <b>thuật ngữ kèm lời mô tả</b>, giống một bảng chú giải:</p>
+<ul>
+  <li><code>&lt;dl&gt;...&lt;/dl&gt;</code>: bọc toàn bộ danh sách mô tả;</li>
+  <li><code>&lt;dt&gt;...&lt;/dt&gt;</code>: tên mục (thuật ngữ);</li>
+  <li><code>&lt;dd&gt;...&lt;/dd&gt;</code>: phần mô tả của mục, trình duyệt hiển thị thụt vào so với tên mục.</li>
+</ul>
+<pre><code>&lt;dl&gt;
+  &lt;dt&gt;Kem&lt;/dt&gt;
+  &lt;dd&gt;Món ăn ngọt, ở dạng đông lạnh&lt;/dd&gt;
+  &lt;dt&gt;Trà sữa&lt;/dt&gt;
+  &lt;dd&gt;Đồ uống làm từ trà và sữa&lt;/dd&gt;
+  &lt;dt&gt;Bánh bông lan&lt;/dt&gt;
+  &lt;dd&gt;Loại bánh làm từ bột mì và trứng&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+
+<h3>c) Danh sách lồng nhau</h3>
+<p>Một mục <code>&lt;li&gt;</code> có thể chứa cả một danh sách khác, tạo thành <b>danh sách nhiều mức</b>. Danh sách con phải đặt <b>bên trong</b> cặp thẻ <code>&lt;li&gt;...&lt;/li&gt;</code> của mục cha (trước thẻ đóng <code>&lt;/li&gt;</code>).</p>
+<pre><code>&lt;p&gt;Danh sách các môn học bậc THPT:&lt;/p&gt;
+&lt;ol type="A"&gt;
+  &lt;li&gt;Môn học bắt buộc
+    &lt;ol type="1" start="1"&gt;
+      &lt;li&gt;Toán&lt;/li&gt;
+      &lt;li&gt;Ngữ văn&lt;/li&gt;
+      &lt;li&gt;Ngoại ngữ&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Môn học lựa chọn
+    &lt;ol type="1" start="4"&gt;
+      &lt;li&gt;Vật lí&lt;/li&gt;
+      &lt;li&gt;Hoá học&lt;/li&gt;
+      &lt;li&gt;Sinh học&lt;/li&gt;
+      &lt;li&gt;Lịch sử&lt;/li&gt;
+      &lt;li&gt;Địa lí&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+<pre class="ket-qua">Danh sách các môn học bậc THPT:
+A. Môn học bắt buộc
+     1. Toán
+     2. Ngữ văn
+     3. Ngoại ngữ
+B. Môn học lựa chọn
+     4. Vật lí
+     5. Hoá học
+     6. Sinh học
+     7. Lịch sử
+     8. Địa lí</pre>
+<p>Danh sách con thứ hai dùng <code>start="4"</code> để số thứ tự nối tiếp danh sách con thứ nhất.</p>
+
+<p><b>Câu hỏi.</b> Làm thế nào để tạo một danh sách lồng nhau, danh sách mức 1 đánh số dạng 1, 2, 3,... và danh sách mức 2 đánh số dạng a, b, c,...?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Mức 1 dùng <code>&lt;ol type="1"&gt;</code> (hoặc chỉ <code>&lt;ol&gt;</code> vì "1" là mặc định); mỗi danh sách mức 2 là một <code>&lt;ol type="a"&gt;</code> đặt bên trong mục <code>&lt;li&gt;</code> tương ứng của mức 1. Ví dụ:</p>
+<pre><code>&lt;ol type="1"&gt;
+  &lt;li&gt;Khối tự nhiên
+    &lt;ol type="a"&gt;
+      &lt;li&gt;Vật lí&lt;/li&gt;
+      &lt;li&gt;Hoá học&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Khối xã hội
+    &lt;ol type="a"&gt;
+      &lt;li&gt;Lịch sử&lt;/li&gt;
+      &lt;li&gt;Địa lí&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+<pre class="ket-qua">1. Khối tự nhiên
+     a. Vật lí
+     b. Hoá học
+2. Khối xã hội
+     a. Lịch sử
+     b. Địa lí</pre></details>
+
+<h2>2. Thiết lập bảng</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Chọn cách trình bày.</b> Lớp em tham gia hội chợ ẩm thực của trường và cần đăng lên trang web của lớp các món ăn, đơn giá, số lượng và thành tiền. Nên dùng danh sách, danh sách mô tả hay bảng? Vì sao?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Nên dùng <b>bảng</b>. Mỗi món ăn có nhiều thông tin cùng loại (đơn giá, số lượng, thành tiền); bảng xếp các thông tin cùng loại thẳng cột nên dễ đọc, dễ so sánh, dễ cộng tổng. Danh sách hay danh sách mô tả chỉ hợp với một hoặc hai thông tin cho mỗi mục.</p></details></div>
+
+<h3>a) Cấu trúc HTML của bảng</h3>
+<div class="bang"><table>
+  <tr><th>Thẻ</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>&lt;table&gt;...&lt;/table&gt;</code></td><td>Bọc toàn bộ bảng</td></tr>
+  <tr><td><code>&lt;caption&gt;...&lt;/caption&gt;</code></td><td>Tiêu đề (chú thích) của bảng, đặt ngay sau thẻ mở <code>&lt;table&gt;</code></td></tr>
+  <tr><td><code>&lt;tr&gt;...&lt;/tr&gt;</code></td><td>Một <b>hàng</b> của bảng (table row)</td></tr>
+  <tr><td><code>&lt;th&gt;...&lt;/th&gt;</code></td><td>Một <b>ô tiêu đề</b> (table header): chữ đậm, căn giữa</td></tr>
+  <tr><td><code>&lt;td&gt;...&lt;/td&gt;</code></td><td>Một <b>ô dữ liệu</b> (table data)</td></tr>
+</table></div>
+<p>Bảng được tạo <b>theo từng hàng</b>: trong <code>&lt;table&gt;</code> có các <code>&lt;tr&gt;</code>, trong mỗi <code>&lt;tr&gt;</code> có các ô <code>&lt;th&gt;</code> hoặc <code>&lt;td&gt;</code>. Số ô trong hàng quyết định số cột. Ví dụ bảng món ăn ở hội chợ:</p>
+<pre><code>&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Món ăn&lt;/th&gt;
+    &lt;th&gt;Đơn giá&lt;/th&gt;
+    &lt;th&gt;Số lượng&lt;/th&gt;
+    &lt;th&gt;Thành tiền&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Thịt xiên&lt;/td&gt;
+    &lt;td&gt;10k&lt;/td&gt;
+    &lt;td&gt;3&lt;/td&gt;
+    &lt;td&gt;30k&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Cá viên&lt;/td&gt;
+    &lt;td&gt;5k&lt;/td&gt;
+    &lt;td&gt;6&lt;/td&gt;
+    &lt;td&gt;30k&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+<div class="bang"><table>
+  <tr><th>Món ăn</th><th>Đơn giá</th><th>Số lượng</th><th>Thành tiền</th></tr>
+  <tr><td>Thịt xiên</td><td>10k</td><td>3</td><td>30k</td></tr>
+  <tr><td>Cá viên</td><td>5k</td><td>6</td><td>30k</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng trên là kết quả của đoạn mã (hiển thị theo kiểu chữ của trang này). Nếu bỏ thuộc tính <code>border</code>, trình duyệt hiển thị bảng không có đường viền.</p>
+
+<h3>b) Gộp ô và định dạng bảng</h3>
+<div class="bang"><table>
+  <tr><th>Thuộc tính</th><th>Đặt trong thẻ</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>border="1"</code></td><td><code>&lt;table&gt;</code></td><td>Độ dày đường viền (pixel)</td></tr>
+  <tr><td><code>cellspacing="0"</code></td><td><code>&lt;table&gt;</code></td><td>Khoảng cách giữa các ô (0: các viền ô sát nhau)</td></tr>
+  <tr><td><code>cellpadding="6"</code></td><td><code>&lt;table&gt;</code></td><td>Khoảng cách từ viền ô tới nội dung trong ô</td></tr>
+  <tr><td><code>rowspan="2"</code></td><td><code>&lt;th&gt;</code>, <code>&lt;td&gt;</code></td><td>Ô chiếm (gộp) 2 <b>hàng</b> liền nhau theo chiều dọc</td></tr>
+  <tr><td><code>colspan="3"</code></td><td><code>&lt;th&gt;</code>, <code>&lt;td&gt;</code></td><td>Ô chiếm (gộp) 3 <b>cột</b> liền nhau theo chiều ngang</td></tr>
+  <tr><td><code>align="center"</code></td><td><code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code></td><td>Căn lề ngang nội dung: left, center, right</td></tr>
+  <tr><td><code>bgcolor="#9FE2BF"</code></td><td><code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;td&gt;</code>,...</td><td>Màu nền</td></tr>
+  <tr><td><code>style&#61;"..."</code></td><td>mọi thẻ</td><td>Định dạng bằng các thuộc tính CSS, ví dụ <code>border</code>, <code>width</code>, <code>height</code>, <code>color</code></td></tr>
+</table></div>
+<p>Ví dụ bảng điểm có ô “Họ và tên” gộp 2 hàng và ô “Điểm thi” gộp 3 cột:</p>
+<pre><code>&lt;table border="1" cellspacing="0"&gt;
+  &lt;caption&gt;Bảng điểm&lt;/caption&gt;
+  &lt;tr bgcolor="#9FE2BF"&gt;
+    &lt;th rowspan="2"&gt;Họ và tên&lt;/th&gt;
+    &lt;th colspan="3"&gt;Điểm thi&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr bgcolor="#9FE2BF"&gt;
+    &lt;td align="center"&gt;Toán&lt;/td&gt;
+    &lt;td align="center"&gt;Vật lí&lt;/td&gt;
+    &lt;td align="center"&gt;Hoá học&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Nguyễn Văn An&lt;/td&gt;
+    &lt;td&gt;8.5&lt;/td&gt;
+    &lt;td&gt;7.0&lt;/td&gt;
+    &lt;td&gt;9.0&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h09-2.svg" width="520" height="290" alt="Bên trái là sơ đồ lưới 4 cột, 3 hàng của bảng điểm. Ô Họ và tên ở góc trên trái được tô màu và ghi rowspan bằng 2, chiếm hai hàng đầu. Ô Điểm thi ở hàng 1 trải ngang ba cột, ghi colspan bằng 3. Hàng 2 có ba ô Toán, Vật lí, Hoá học. Hàng 3 là dữ liệu Nguyễn Văn An, 8.5, 7.0, 9.0. Bên phải là chú thích: hàng 1 chỉ cần viết 2 ô, hàng 2 chỉ cần viết 3 ô, hàng 3 viết đủ 4 ô. Phía dưới ghi: ô đã bị ô gộp chiếm chỗ thì không viết lại."><figcaption>Hình 9.2. Gộp ô bằng rowspan và colspan trong bảng điểm</figcaption></figure>
+<p>Chú ý cách đếm ô: hàng 1 chỉ viết <b>2 ô</b> (Họ và tên, Điểm thi) vì ô Điểm thi chiếm 3 cột; hàng 2 chỉ viết <b>3 ô</b> (Toán, Vật lí, Hoá học) vì cột đầu đã bị ô Họ và tên (rowspan="2") chiếm.</p>
+
+<p>Có thể định dạng bảng bằng thuộc tính <code>style</code> thay cho các thuộc tính border, width,... Ví dụ bảng có viền đỏ dày 3 pixel, rộng bằng chiều rộng trang và cao 50 pixel:</p>
+<pre><code>&lt;table style&#61;"border: 3px solid red; width: 100%; height: 50px;"&gt;
+  ...
+&lt;/table&gt;</code></pre>
+<p class="trang-sgk">Mở rộng: viền đặt trong <code>style</code> của <code>&lt;table&gt;</code> chỉ là viền bao ngoài bảng; muốn từng ô có viền phải đặt <code>border</code> cho các ô <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code>. Thêm <code>border-collapse: collapse;</code> vào style của bảng để viền các ô gộp thành một nét. Các thuộc tính <code>align</code>, <code>bgcolor</code>, <code>cellspacing</code>, <code>cellpadding</code> vẫn chạy trên trình duyệt nhưng HTML5 khuyến khích dùng CSS (học từ Bài 13).</p>
+
+<p><b>Câu hỏi.</b> Một bạn tạo bảng điểm như trên nhưng không đặt độ rộng cho các ô và không đặt khoảng đệm: các cột Toán, Vật lí, Hoá học rộng hẹp khác nhau, chữ trong ô sát vào đường viền. Bảng đó có nhược điểm gì? Cần làm thế nào để khắc phục?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p><b>Nhược điểm:</b> các cột không đều nhau (cột rộng hẹp theo độ dài chữ); đường viền sát vào chữ nên khó đọc, kém thẩm mĩ.</p>
+<p><b>Cách khắc phục:</b> đặt độ rộng cho các ô, ví dụ <code>&lt;td width="80"&gt;</code> hoặc <code>style&#61;"width: 80px;"</code>; đặt khoảng đệm cho bảng bằng <code>cellpadding="6"</code> (hoặc <code>padding</code> trong style của ô).</p></details>
+
+<div class="ghi-nho"><ul>
+  <li>Danh sách có thứ tự <code>&lt;ol&gt;</code> (thuộc tính type: 1, a, A, i, I; start); không có thứ tự <code>&lt;ul&gt;</code> (list-style-type: disc, circle, square, none); mỗi mục là <code>&lt;li&gt;</code>.</li>
+  <li>Danh sách mô tả: <code>&lt;dl&gt;</code> chứa các cặp <code>&lt;dt&gt;</code> (tên mục) – <code>&lt;dd&gt;</code> (mô tả).</li>
+  <li>Danh sách lồng nhau: đặt danh sách con bên trong <code>&lt;li&gt;...&lt;/li&gt;</code> của mục cha.</li>
+  <li>Bảng: <code>&lt;table&gt;</code> → các hàng <code>&lt;tr&gt;</code> → các ô <code>&lt;th&gt;</code> (tiêu đề) / <code>&lt;td&gt;</code> (dữ liệu); <code>&lt;caption&gt;</code> là tiêu đề bảng.</li>
+  <li>Gộp ô: <code>rowspan</code> gộp theo hàng (dọc), <code>colspan</code> gộp theo cột (ngang).</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Đặt danh sách con <b>sau</b> thẻ <code>&lt;/li&gt;</code> của mục cha (hoặc quên đóng <code>&lt;/li&gt;</code>): danh sách lồng nhau hiển thị sai mức.</li>
+  <li>Viết thẻ <code>&lt;li&gt;</code> trực tiếp trong <code>&lt;table&gt;</code> hoặc viết ô <code>&lt;td&gt;</code> không nằm trong <code>&lt;tr&gt;</code>: cấu trúc bảng sai.</li>
+  <li>Nhầm <code>rowspan</code> (gộp hàng, theo chiều dọc) với <code>colspan</code> (gộp cột, theo chiều ngang).</li>
+  <li>Đã gộp ô nhưng vẫn viết đủ số ô ở hàng bị chiếm chỗ: bảng thừa ô, lệch cột.</li>
+  <li>Gõ dấu nháy cong “ ” (do phần mềm soạn thảo tự đổi) quanh giá trị thuộc tính, ví dụ <code>type=“A”</code>: trình duyệt không nhận giá trị. Hãy dùng nháy thẳng <code>"</code>.</li>
+</ul></div>
+
+<h2>3. Thực hành tạo danh sách và bảng</h2>
+<h3>Nhiệm vụ 1. Tạo danh sách</h3>
+<p><b>Yêu cầu:</b> viết mã HTML tạo trang “Danh sách Câu lạc bộ” của trường, gồm hai nhóm THỂ THAO và NGHỆ THUẬT; mỗi nhóm có các câu lạc bộ đánh số; câu lạc bộ Võ và Âm nhạc lại chia thành các bộ môn nhỏ.</p>
+<p><b>Bước 1. Xác định các thành phần:</b> tiêu đề “Danh sách Câu lạc bộ” dùng <code>&lt;h2&gt;</code>; hai nhóm THỂ THAO, NGHỆ THUẬT là danh sách không có thứ tự <code>&lt;ul&gt;</code>; các câu lạc bộ trong mỗi nhóm là danh sách có thứ tự <code>&lt;ol&gt;</code>; các bộ môn của Võ (Karatedo, Taekwondo, Vovinam) và Âm nhạc (Thanh nhạc, Piano, Violin) là danh sách có thứ tự mức 3.</p>
+<p><b>Bước 2.</b> Tạo tiêu đề bằng thẻ <code>&lt;h2&gt;</code>.</p>
+<p><b>Bước 3.</b> Tạo danh sách không có thứ tự gồm hai mục THỂ THAO và NGHỆ THUẬT.</p>
+<p><b>Bước 4.</b> Trong mục THỂ THAO, trước thẻ <code>&lt;/li&gt;</code>, chèn danh sách có thứ tự gồm Bóng đá, Bóng chuyền, Bóng rổ, Võ, Bơi; trong mục Võ chèn tiếp danh sách các bộ môn võ.</p>
+<p><b>Bước 5.</b> Làm tương tự với mục NGHỆ THUẬT, lưu tệp (ví dụ <b>danh_sach_clb.html</b>, bảng mã UTF-8) rồi mở bằng trình duyệt để kiểm tra.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Danh sách câu lạc bộ&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Danh sách Câu lạc bộ&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;THỂ THAO
+      &lt;ol&gt;
+        &lt;li&gt;Bóng đá&lt;/li&gt;
+        &lt;li&gt;Bóng chuyền&lt;/li&gt;
+        &lt;li&gt;Bóng rổ&lt;/li&gt;
+        &lt;li&gt;Võ
+          &lt;ol&gt;
+            &lt;li&gt;Karatedo&lt;/li&gt;
+            &lt;li&gt;Taekwondo&lt;/li&gt;
+            &lt;li&gt;Vovinam&lt;/li&gt;
+          &lt;/ol&gt;
+        &lt;/li&gt;
+        &lt;li&gt;Bơi&lt;/li&gt;
+      &lt;/ol&gt;
+    &lt;/li&gt;
+    &lt;li&gt;NGHỆ THUẬT
+      &lt;ol&gt;
+        &lt;li&gt;Mĩ thuật&lt;/li&gt;
+        &lt;li&gt;Nhiếp ảnh&lt;/li&gt;
+        &lt;li&gt;Âm nhạc
+          &lt;ol&gt;
+            &lt;li&gt;Thanh nhạc&lt;/li&gt;
+            &lt;li&gt;Piano&lt;/li&gt;
+            &lt;li&gt;Violin&lt;/li&gt;
+          &lt;/ol&gt;
+        &lt;/li&gt;
+        &lt;li&gt;Khiêu vũ&lt;/li&gt;
+      &lt;/ol&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<pre class="ket-qua">Danh sách Câu lạc bộ
+ • THỂ THAO
+     1. Bóng đá
+     2. Bóng chuyền
+     3. Bóng rổ
+     4. Võ
+          1. Karatedo
+          2. Taekwondo
+          3. Vovinam
+     5. Bơi
+ • NGHỆ THUẬT
+     1. Mĩ thuật
+     2. Nhiếp ảnh
+     3. Âm nhạc
+          1. Thanh nhạc
+          2. Piano
+          3. Violin
+     4. Khiêu vũ</pre>
+
+<h3>Nhiệm vụ 2. Tạo bảng</h3>
+<p><b>Yêu cầu:</b> tạo bảng lịch hoạt động của các câu lạc bộ thể thao, có tiêu đề bảng, có viền; bảng gồm 7 hàng và 7 cột, trong đó ô “Câu lạc bộ” và ô “Địa điểm” gộp 2 hàng, ô “Ngày trong tuần” gộp 5 cột.</p>
+<p><b>Bước 1. Xác định thông số của bảng:</b> tiêu đề bảng dùng <code>&lt;caption&gt;</code>; bảng có <code>border="1"</code>; 7 hàng = 2 hàng tiêu đề + 5 câu lạc bộ; 7 cột = Câu lạc bộ + 5 ngày + Địa điểm; hai ô <code>rowspan="2"</code>, một ô <code>colspan="5"</code>.</p>
+<p><b>Bước 2.</b> Tạo thẻ <code>&lt;table&gt;</code> kèm <code>&lt;caption&gt;</code>.</p>
+<p><b>Bước 3.</b> Tạo hai hàng đầu: hàng 1 có 3 ô (Câu lạc bộ, Ngày trong tuần, Địa điểm); hàng 2 có 5 ô (Thứ Hai đến Thứ Sáu).</p>
+<p><b>Bước 4.</b> Tạo 5 hàng còn lại, mỗi hàng đủ 7 ô; đánh dấu x vào ngày câu lạc bộ hoạt động.</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Lịch hoạt động câu lạc bộ&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;table border="1" cellspacing="0" cellpadding="6"&gt;
+    &lt;caption&gt;LỊCH HOẠT ĐỘNG CÁC CÂU LẠC BỘ THỂ THAO&lt;/caption&gt;
+    &lt;tr&gt;
+      &lt;th rowspan="2"&gt;Câu lạc bộ&lt;/th&gt;
+      &lt;th colspan="5"&gt;Ngày trong tuần&lt;/th&gt;
+      &lt;th rowspan="2"&gt;Địa điểm&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Thứ Hai&lt;/th&gt;
+      &lt;th&gt;Thứ Ba&lt;/th&gt;
+      &lt;th&gt;Thứ Tư&lt;/th&gt;
+      &lt;th&gt;Thứ Năm&lt;/th&gt;
+      &lt;th&gt;Thứ Sáu&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Bóng đá&lt;/td&gt;
+      &lt;td&gt;x&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;Sân bóng&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Bóng chuyền&lt;/td&gt;
+      &lt;td&gt;&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;Sân bóng chuyền&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Bóng rổ&lt;/td&gt;
+      &lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;
+      &lt;td&gt;Nhà thi đấu&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Võ&lt;/td&gt;
+      &lt;td&gt;x&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;Phòng đa năng&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Bơi&lt;/td&gt;
+      &lt;td&gt;&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;x&lt;/td&gt;
+      &lt;td&gt;Bể bơi&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<figure class="hinh"><img src="hinh/tin12-h09-3.svg" width="520" height="300" alt="Cửa sổ trình duyệt mô phỏng hiển thị bảng có tiêu đề LỊCH HOẠT ĐỘNG CÁC CÂU LẠC BỘ THỂ THAO. Hàng tiêu đề: ô Câu lạc bộ cao hai hàng, ô Ngày trong tuần rộng năm cột, ô Địa điểm cao hai hàng; hàng thứ hai gồm Thứ Hai, Thứ Ba, Thứ Tư, Thứ Năm, Thứ Sáu. Năm hàng dữ liệu: Bóng đá x ở Thứ Hai và Thứ Tư, Sân bóng; Bóng chuyền x ở Thứ Ba và Thứ Năm, Sân bóng chuyền; Bóng rổ x ở Thứ Tư và Thứ Sáu, Nhà thi đấu; Võ x ở Thứ Hai và Thứ Năm, Phòng đa năng; Bơi x ở Thứ Ba và Thứ Sáu, Bể bơi."><figcaption>Hình 9.3. Kết quả Nhiệm vụ 2: bảng lịch hoạt động câu lạc bộ (hình mô phỏng)</figcaption></figure>
+<p class="trang-sgk">Lịch, địa điểm trong bảng do trang web đặt ra để minh hoạ, có thể khác hình trong SGK; điều quan trọng là cấu trúc 7 hàng × 7 cột và cách gộp ô.</p>
+
+<h2>4. Luyện tập</h2>
+<p>Sửa lại chương trình tạo bảng điểm ở mục 2b, dùng thuộc tính <code>style</code> thay vì thuộc tính <code>border</code> để tạo viền cho bảng. Dùng màu xanh cho viền các ô ở hai dòng đầu và dùng ba màu đỏ, vàng, xanh cho ba chữ Toán, Vật lí, Hoá học.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Đặt viền bằng <code>border: 1px solid ...;</code> trong style của từng ô; màu chữ bằng <code>color: ...;</code>. Thêm <code>border-collapse: collapse;</code> cho bảng để viền các ô không bị nhân đôi.</p>
+<pre><code>&lt;table style&#61;"border: 1px solid black; border-collapse: collapse;"&gt;
+  &lt;caption&gt;Bảng điểm&lt;/caption&gt;
+  &lt;tr&gt;
+    &lt;th rowspan="2" style&#61;"border: 1px solid blue;"&gt;Họ và tên&lt;/th&gt;
+    &lt;th colspan="3" style&#61;"border: 1px solid blue;"&gt;Điểm thi&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td style&#61;"border: 1px solid blue; color: red;"&gt;Toán&lt;/td&gt;
+    &lt;td style&#61;"border: 1px solid blue; color: gold;"&gt;Vật lí&lt;/td&gt;
+    &lt;td style&#61;"border: 1px solid blue; color: green;"&gt;Hoá học&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td style&#61;"border: 1px solid black;"&gt;Nguyễn Văn An&lt;/td&gt;
+    &lt;td style&#61;"border: 1px solid black;"&gt;8.5&lt;/td&gt;
+    &lt;td style&#61;"border: 1px solid black;"&gt;7.0&lt;/td&gt;
+    &lt;td style&#61;"border: 1px solid black;"&gt;9.0&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+<p>Màu vàng thuần (yellow) rất khó đọc trên nền trắng nên ở đây dùng <code>gold</code> (vàng đậm); có thể dùng mã màu như <code>#d4a000</code>.</p></details>
+
+<h2>5. Vận dụng</h2>
+<p>Cho trước một bảng dữ liệu cỡ n × 4, mỗi hàng là một bộ (họ tên, điểm Toán, điểm Vật lí, điểm Hoá học). Viết chương trình Python tạo ra tệp HTML vẽ bảng tương tự bảng điểm ở mục 2b và bổ sung dữ liệu vào các hàng phía dưới.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Chương trình ghép các xâu mã HTML: hai hàng tiêu đề viết cố định, mỗi bộ dữ liệu sinh ra một hàng <code>&lt;tr&gt;</code> có 4 ô <code>&lt;td&gt;</code>; cuối cùng ghi xâu vào tệp với bảng mã UTF-8.</p>
+<pre><code>def tao_bang_html(du_lieu):
+    """Trả về xâu HTML của bảng điểm, mỗi phần tử du_lieu là (họ tên, Toán, Vật lí, Hoá học)."""
+    dong = ['&lt;table border="1" cellspacing="0" cellpadding="6"&gt;',
+            '  &lt;caption&gt;Bảng điểm&lt;/caption&gt;',
+            '  &lt;tr&gt;&lt;th rowspan="2"&gt;Họ và tên&lt;/th&gt;&lt;th colspan="3"&gt;Điểm thi&lt;/th&gt;&lt;/tr&gt;',
+            '  &lt;tr&gt;&lt;th&gt;Toán&lt;/th&gt;&lt;th&gt;Vật lí&lt;/th&gt;&lt;th&gt;Hoá học&lt;/th&gt;&lt;/tr&gt;']
+    for ten, toan, ly, hoa in du_lieu:
+        dong.append(f'  &lt;tr&gt;&lt;td&gt;{ten}&lt;/td&gt;&lt;td&gt;{toan}&lt;/td&gt;&lt;td&gt;{ly}&lt;/td&gt;&lt;td&gt;{hoa}&lt;/td&gt;&lt;/tr&gt;')
+    dong.append('&lt;/table&gt;')
+    return '\n'.join(dong)
+
+du_lieu = [("Nguyễn Văn An", 8.5, 7.0, 9.0),
+           ("Trần Thị Bình", 9.0, 8.25, 7.5),
+           ("Lê Hoàng Cường", 6.75, 8.0, 8.5)]
+du_lieu = du_lieu + [("Phạm Minh Dũng", 7.25, 9.5, 8.0)]   # bổ sung thêm hàng
+
+trang = ('&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n&lt;head&gt;\n&lt;meta charset="utf-8"&gt;\n'
+         '&lt;title&gt;Bảng điểm&lt;/title&gt;\n&lt;/head&gt;\n&lt;body&gt;\n'
+         + tao_bang_html(du_lieu) + '\n&lt;/body&gt;\n&lt;/html&gt;\n')
+with open("bang_diem.html", "w", encoding="utf-8") as f:
+    f.write(trang)
+print("Đã tạo tệp bang_diem.html với", len(du_lieu), "học sinh")</code></pre>
+<pre class="ket-qua">Đã tạo tệp bang_diem.html với 4 học sinh</pre>
+<p>Mở tệp <b>bang_diem.html</b> bằng trình duyệt sẽ thấy bảng điểm gồm 2 hàng tiêu đề và 4 hàng dữ liệu. Muốn thêm học sinh, chỉ cần thêm bộ dữ liệu vào danh sách <code>du_lieu</code> rồi chạy lại chương trình.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Thẻ nào tạo danh sách có thứ tự, thẻ nào tạo danh sách không có thứ tự? Mỗi mục của danh sách đặt trong thẻ nào?</li>
+  <li>Muốn danh sách có thứ tự đánh số La Mã I, II, III và bắt đầu từ IV thì viết thẻ mở như thế nào?</li>
+  <li>Kể bốn giá trị của list-style-type cho danh sách không có thứ tự.</li>
+  <li>Danh sách mô tả gồm những thẻ nào? Mỗi thẻ dùng để làm gì?</li>
+  <li>Khi tạo danh sách lồng nhau, danh sách con được đặt ở đâu?</li>
+  <li>Thẻ <code>&lt;th&gt;</code> và <code>&lt;td&gt;</code> khác nhau thế nào? Thẻ <code>&lt;caption&gt;</code> dùng để làm gì?</li>
+  <li>Thuộc tính rowspan và colspan khác nhau thế nào?</li>
+  <li>Một bảng có hàng đầu là <code>&lt;tr&gt;&lt;th rowspan="2"&gt;Lớp&lt;/th&gt;&lt;th colspan="2"&gt;Sĩ số&lt;/th&gt;&lt;/tr&gt;</code>. Hàng thứ hai cần viết mấy ô? Bảng có mấy cột?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li><code>&lt;ol&gt;</code>: có thứ tự; <code>&lt;ul&gt;</code>: không có thứ tự; mỗi mục đặt trong <code>&lt;li&gt;...&lt;/li&gt;</code>.</li>
+  <li><code>&lt;ol type="I" start="4"&gt;</code> (giá trị start là số nguyên, 4 ứng với IV).</li>
+  <li>disc (chấm tròn đặc), circle (vòng tròn rỗng), square (ô vuông), none (không có dấu).</li>
+  <li><code>&lt;dl&gt;</code> bọc danh sách; <code>&lt;dt&gt;</code> ghi tên mục (thuật ngữ); <code>&lt;dd&gt;</code> ghi phần mô tả của mục.</li>
+  <li>Bên trong cặp thẻ <code>&lt;li&gt;...&lt;/li&gt;</code> của mục cha, trước thẻ đóng <code>&lt;/li&gt;</code>.</li>
+  <li><code>&lt;th&gt;</code> là ô tiêu đề (chữ đậm, căn giữa), <code>&lt;td&gt;</code> là ô dữ liệu. <code>&lt;caption&gt;</code> tạo tiêu đề (chú thích) cho cả bảng.</li>
+  <li>rowspan gộp ô theo chiều dọc qua nhiều hàng; colspan gộp ô theo chiều ngang qua nhiều cột.</li>
+  <li>Hàng thứ hai viết 2 ô (hai cột con của Sĩ số), vì cột đầu đã bị ô Lớp chiếm. Bảng có 3 cột.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai08.html">← Bài 8. Định dạng văn bản</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 9 ›</a>
+  <a href="tin12-bai10.html">Bài 10. Tạo liên kết →</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 8. Định dạng văn bản – Tin học 12 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/12">← Tin học 12</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 12 · BÀI 8</small>Định dạng văn bản</h1>
+<p class="trang-sgk">Theo SGK Tin học 12 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, và bài giảng của thầy. Các ví dụ và văn bản thực hành do trang web soạn theo đúng yêu cầu của SGK; hình là mô phỏng kết quả trên trình duyệt, số hiệu hình có thể khác SGK.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết thuộc tính của thẻ HTML và cách viết thuộc tính.</li>
+  <li>Sử dụng được các thẻ định dạng tiêu đề, đoạn văn, xuống dòng, đường kẻ ngang.</li>
+  <li>Sử dụng được các thẻ định dạng kiểu chữ (đậm, nghiêng, gạch chân, chỉ số trên, chỉ số dưới,...) và thuộc tính style để đặt màu, phông, cỡ chữ, căn lề.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Cùng một bài thơ, một bạn trình bày tất cả bằng chữ thường, cùng cỡ, cùng màu; bạn khác để tên bài thơ to, đậm, có màu, tên tác giả in nghiêng, các khổ thơ cách nhau. Em thấy cách nào dễ đọc và đẹp hơn? Trong HTML, làm thế nào để có các định dạng đó?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Cách thứ hai dễ đọc và đẹp hơn vì người đọc nhận ra ngay đâu là tiêu đề, đâu là nội dung, đâu là ý nhấn mạnh. Trong HTML, ta dùng các <b>thẻ định dạng</b> (tiêu đề, đoạn văn, đậm, nghiêng,...) và <b>thuộc tính</b> của thẻ (như thuộc tính style để đặt màu, cỡ chữ, phông chữ).</p></details></div>
+
+<h2>1. Thuộc tính thẻ</h2>
+<ul>
+  <li>Thẻ có thể có hoặc không có thuộc tính. Thuộc tính <b>bổ sung thông tin</b>, làm rõ cách xử lí của thẻ.</li>
+  <li>Cú pháp: <code>tên_thuộc_tính="giá trị"</code>, đặt <b>trong thẻ bắt đầu</b>, sau tên thẻ.</li>
+  <li>Một thẻ có thể có nhiều thuộc tính, các thuộc tính cách nhau bởi <b>dấu cách</b>.</li>
+</ul>
+<pre><code>&lt;tên_thẻ thuộc_tính_1="giá trị 1" thuộc_tính_2="giá trị 2"&gt;Nội dung&lt;/tên_thẻ&gt;</code></pre>
+<div class="hoat-dong"><b>Hoạt động 1. Tìm thuộc tính đã gặp.</b> Ở Bài 7, em đã gặp một số thẻ có thuộc tính. Hãy chỉ ra tên thuộc tính và thẻ chứa thuộc tính đó.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<div class="bang"><table>
+  <tr><th>Phần tử</th><th>Thẻ</th><th>Thuộc tính</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>&lt;meta charset="utf-8"&gt;</code></td><td>meta</td><td>charset</td><td>Bảng mã của trang</td></tr>
+  <tr><td><code>&lt;img src="lichsu-html.png" alt="Sơ đồ"&gt;</code></td><td>img</td><td>src, alt</td><td>Đường dẫn tệp ảnh; chữ thay thế khi ảnh không hiện</td></tr>
+  <tr><td><code>&lt;h1 title="Lời chào"&gt;…&lt;/h1&gt;</code></td><td>h1</td><td>title</td><td>Dòng chú thích hiện khi di chuột lên</td></tr>
+  <tr><td><code>&lt;p style&#61;"color: red"&gt;…&lt;/p&gt;</code></td><td>p</td><td>style</td><td>Định dạng hiển thị (ở đây: chữ màu đỏ)</td></tr>
+</table></div></details></div>
+
+<h2>2. Các thẻ định dạng trình bày văn bản</h2>
+<h3>a) Định dạng tiêu đề</h3>
+<p>HTML có 6 mức tiêu đề, từ <code>&lt;h1&gt;</code> (quan trọng nhất, chữ to nhất) đến <code>&lt;h6&gt;</code> (chữ nhỏ nhất): <code>&lt;hx&gt; … &lt;/hx&gt;</code> với x = 1, 2, 3, 4, 5, 6. Tiêu đề được in đậm, nằm riêng một dòng, có khoảng trống phía trên và phía dưới.</p>
+<figure class="hinh"><img src="hinh/tin12-h08-1.svg" width="520" height="290" alt="Bên trái là mã HTML gồm sáu dòng từ &lt;h1&gt;Tiêu đề 1&lt;/h1&gt; đến &lt;h6&gt;Tiêu đề 6&lt;/h6&gt;. Bên phải là kết quả hiển thị trên trình duyệt: sáu dòng chữ đậm Tiêu đề 1 đến Tiêu đề 6, cỡ chữ giảm dần, Tiêu đề 1 to nhất, Tiêu đề 6 nhỏ nhất."><figcaption>Hình 8.1. Sáu mức tiêu đề h1 – h6 (mô phỏng trình duyệt)</figcaption></figure>
+<p class="trang-sgk">Nên dùng tiêu đề đúng thứ bậc nội dung (h1 cho tên trang, h2 cho các mục lớn, h3 cho mục nhỏ hơn,...), không nên chọn h chỉ vì muốn chữ to hay nhỏ.</p>
+
+<h3>b) Định dạng đoạn văn bản</h3>
+<div class="bang"><table>
+  <tr><th>Thẻ</th><th>Mô tả</th></tr>
+  <tr><td><code>&lt;p&gt; … &lt;/p&gt;</code></td><td>Đoạn văn bản, có khoảng trống trước và sau đoạn</td></tr>
+  <tr><td><code>&lt;div&gt; … &lt;/div&gt;</code></td><td>Khối (block) chứa nội dung bất kì giữa hai thẻ, bắt đầu ở dòng mới</td></tr>
+  <tr><td><code>&lt;span&gt; … &lt;/span&gt;</code></td><td>Khối nhỏ nằm trong dòng (inline), thường dùng để định dạng riêng vài chữ</td></tr>
+  <tr><td><code>&lt;br&gt;</code></td><td>Xuống dòng (thẻ đơn), không tạo đoạn mới</td></tr>
+  <tr><td><code>&lt;hr&gt;</code></td><td>Đường kẻ ngang (thẻ đơn)</td></tr>
+</table></div>
+<p>Chú ý: trình duyệt <b>bỏ qua</b> các dấu xuống dòng và gộp nhiều dấu cách liên tiếp trong mã HTML thành một dấu cách. Muốn xuống dòng phải dùng <code>&lt;br&gt;</code> hoặc tách đoạn bằng <code>&lt;p&gt;</code>.</p>
+<p><b>Ví dụ 1.</b></p>
+<pre><code>&lt;h2&gt;Tin Học 12&lt;/h2&gt;
+&lt;p&gt;Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính&lt;/p&gt;
+&lt;p&gt;Bài 7. HTML và cấu trúc trang web&lt;br&gt;
+Bài 8. Định dạng văn bản&lt;br&gt;
+Bài 9. Tạo danh sách, bảng&lt;/p&gt;
+&lt;p&gt;Bài 10. Tạo liên kết&lt;/p&gt;</code></pre>
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Trình duyệt hiển thị đoạn mã trong Ví dụ 1 thành mấy dòng? Em có nhận xét gì về khoảng cách giữa các dòng?</li>
+  <li>Chỉnh sửa đoạn mã trong Ví dụ 1 để hiển thị thêm một đường kẻ ngang phân tách dòng tiêu đề “Tin Học 12” với nội dung phía dưới.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Hiển thị thành <b>6 dòng</b>:</p>
+<pre class="ket-qua">Tin Học 12                                   (tiêu đề h2, chữ to, đậm)
+
+Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính
+
+Bài 7. HTML và cấu trúc trang web
+Bài 8. Định dạng văn bản
+Bài 9. Tạo danh sách, bảng
+
+Bài 10. Tạo liên kết</pre>
+<p>Các dòng thuộc <b>các đoạn khác nhau</b> (tách bằng <code>&lt;p&gt;</code>) cách nhau xa hơn; các dòng trong <b>cùng một đoạn</b> tách bằng <code>&lt;br&gt;</code> nằm sát nhau.</p>
+<p>2. Thêm thẻ <code>&lt;hr&gt;</code> ngay sau dòng tiêu đề:</p>
+<pre><code>&lt;h2&gt;Tin Học 12&lt;/h2&gt;
+&lt;hr&gt;
+&lt;p&gt;Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính&lt;/p&gt;
+…</code></pre></details>
+
+<h2>3. Các thẻ định dạng phông chữ</h2>
+<h3>a) Định dạng kiểu chữ</h3>
+<div class="bang"><table>
+  <tr><th>Thẻ</th><th>Ý nghĩa</th><th>Ví dụ</th></tr>
+  <tr><td><code>&lt;b&gt;</code></td><td>Chữ đậm</td><td><code>&lt;b&gt;Tin học&lt;/b&gt;</code> → <b>Tin học</b></td></tr>
+  <tr><td><code>&lt;strong&gt;</code></td><td>Chữ đậm, đồng thời đánh dấu nội dung <b>quan trọng</b></td><td><code>Đây &lt;strong&gt;là câu&lt;/strong&gt; chuẩn</code> → Đây <strong>là câu</strong> chuẩn</td></tr>
+  <tr><td><code>&lt;i&gt;</code></td><td>Chữ nghiêng</td><td><i>Tên tác giả</i></td></tr>
+  <tr><td><code>&lt;em&gt;</code></td><td>Chữ nghiêng, đồng thời <em>nhấn mạnh</em> ý</td><td>Phải <em>đọc kĩ</em> đề</td></tr>
+  <tr><td><code>&lt;u&gt;</code>, <code>&lt;ins&gt;</code></td><td>Gạch chân (ins: nội dung được chèn thêm)</td><td><u>gạch chân</u></td></tr>
+  <tr><td><code>&lt;del&gt;</code>, <code>&lt;s&gt;</code></td><td>Gạch ngang chữ (nội dung bị xoá, không còn đúng)</td><td>Giá <del>200 000</del> 150 000 đồng</td></tr>
+  <tr><td><code>&lt;mark&gt;</code></td><td>Tô nền làm nổi bật</td><td><mark>từ khoá</mark></td></tr>
+  <tr><td><code>&lt;small&gt;</code></td><td>Chữ nhỏ hơn chữ thường</td><td><small>ghi chú</small></td></tr>
+  <tr><td><code>&lt;sub&gt;</code></td><td>Chỉ số dưới</td><td><code>H&lt;sub&gt;2&lt;/sub&gt;O</code> → H<sub>2</sub>O</td></tr>
+  <tr><td><code>&lt;sup&gt;</code></td><td>Chỉ số trên</td><td><code>x&lt;sup&gt;2&lt;/sup&gt;</code> → x<sup>2</sup></td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin12-h08-2.svg" width="520" height="330" alt="Bảng hai cột Mã HTML và Hiển thị. &lt;b&gt;Chữ đậm&lt;/b&gt; hiện chữ đậm; &lt;strong&gt;Quan trọng&lt;/strong&gt; hiện chữ đậm, nhấn mạnh; &lt;i&gt;Chữ nghiêng&lt;/i&gt; hiện chữ nghiêng; &lt;em&gt;Nhấn mạnh&lt;/em&gt; hiện chữ nghiêng, nhấn mạnh; &lt;u&gt;Gạch chân&lt;/u&gt; hiện chữ gạch chân; &lt;mark&gt;Đánh dấu&lt;/mark&gt; hiện chữ được tô nền vàng; &lt;small&gt;Chữ nhỏ&lt;/small&gt; hiện chữ nhỏ hơn chữ thường; &lt;del&gt;Đã xoá&lt;/del&gt; hiện chữ gạch ngang; H&lt;sub&gt;2&lt;/sub&gt;O hiện H2O với số 2 là chỉ số dưới; x&lt;sup&gt;2&lt;/sup&gt; hiện x mũ 2, số 2 là chỉ số trên."><figcaption>Hình 8.2. Một số thẻ định dạng kiểu chữ (mô phỏng trình duyệt)</figcaption></figure>
+<p class="trang-sgk">Về hiển thị, b và strong đều đậm, i và em đều nghiêng. Khác nhau ở ý nghĩa: strong, em cho biết nội dung quan trọng, cần nhấn mạnh (phần mềm đọc màn hình cho người khiếm thị sẽ đọc nhấn giọng), còn b, i chỉ thay đổi hình thức.</p>
+
+<h3>b) Định dạng phông chữ bằng thuộc tính style</h3>
+<p>Thuộc tính <b>style</b> đặt được cho hầu hết các thẻ, giá trị gồm các cặp <code>đặc_tính: giá_trị</code> cách nhau bởi dấu chấm phẩy <code>;</code>:</p>
+<div class="bang"><table>
+  <tr><th>Đặc tính</th><th>Ý nghĩa</th><th>Ví dụ</th></tr>
+  <tr><td><code>color</code></td><td>Màu chữ: tên màu, mã RGB hoặc mã hex</td><td><code>&lt;p style&#61;"color: red"&gt;</code>, <code>color: rgb(255, 0, 0)</code>, <code>color: #FF0000</code></td></tr>
+  <tr><td><code>font-family</code></td><td>Phông chữ</td><td><code>&lt;p style&#61;"font-family: Tahoma"&gt;</code></td></tr>
+  <tr><td><code>font-size</code></td><td>Cỡ chữ</td><td><code>&lt;p style&#61;"font-size: 20px"&gt;</code></td></tr>
+  <tr><td><code>text-align</code></td><td>Căn lề: left (trái), right (phải), center (giữa), justify (đều hai bên)</td><td><code>&lt;h2 style&#61;"text-align: center"&gt;</code></td></tr>
+  <tr><td><code>text-decoration</code></td><td>Đường kẻ trên chữ: underline (gạch chân), line-through (gạch ngang), overline (gạch trên), none (không kẻ)</td><td><code>&lt;span style&#61;"text-decoration: underline"&gt;</code></td></tr>
+</table></div>
+<p>Ví dụ kết hợp nhiều đặc tính:</p>
+<pre><code>&lt;p style&#61;"color: blue; font-family: Arial; font-size: 18px; text-align: center"&gt;
+  Chào mừng đến với lớp 12A1
+&lt;/p&gt;</code></pre>
+<p class="trang-sgk">Mở rộng: <code>rgb(đỏ, lục, lam)</code> với mỗi thành phần từ 0 đến 255; ví dụ rgb(0, 0, 0) là đen, rgb(255, 255, 255) là trắng. Thuộc tính style viết trực tiếp trong thẻ chính là cách dùng CSS đơn giản nhất; từ Bài 13 em sẽ học CSS đầy đủ hơn.</p>
+
+<p><b>Câu hỏi.</b> Với cùng một đoạn văn bản, kết quả định dạng theo hai kiểu sau giống và khác nhau như thế nào?</p>
+<pre><code>&lt;p style&#61;"color: red; font-family: Tahoma; font-size: 15px; text-decoration: underline"&gt;Kiểu 1&lt;/p&gt;
+&lt;p style&#61;"color: rgb(255, 0, 0); font-family: Tahoma; font-size: 10px"&gt;Kiểu 2&lt;/p&gt;</code></pre>
+<details class="goi-y"><summary>Đáp án</summary><p><b>Giống nhau:</b> cùng màu đỏ (red và rgb(255, 0, 0) là một màu, chỉ khác cách viết), cùng phông Tahoma. <b>Khác nhau:</b> Kiểu 1 có cỡ chữ 15px, to hơn Kiểu 2 (10px), và được gạch chân; Kiểu 2 không gạch chân.</p></details>
+
+<h2>4. Thực hành định dạng văn bản và phông chữ</h2>
+<p><b>Nhiệm vụ.</b> Viết đoạn mã HTML để trình bày văn bản như Hình 8.3.</p>
+<figure class="hinh"><img src="hinh/tin12-h08-3.svg" width="520" height="250" alt="Cửa sổ trình duyệt mô phỏng, tệp thuchanh-bai8.html. Dòng tiêu đề lớn, đậm: Nước và sự sống. Dòng tiêu đề nhỏ hơn: Môn Hoá học – Lớp 12A1. Đoạn văn: chữ Nước in đậm, có công thức hoá học là H2O in đậm với số 2 là chỉ số dưới, gồm hai nguyên tử hiđro và một nguyên tử oxi. Dòng tiếp theo in nghiêng: Một giọt nước nhỏ chứa khoảng 1,7 × 10 mũ 21 phân tử nước, số 21 là chỉ số trên. Dòng cuối chữ màu đỏ: Hãy tiết kiệm nước! Ghi chú: h2, h3, p chứa b (đậm), sub (chỉ số dưới), br (xuống dòng), i (nghiêng), sup (chỉ số trên), span có màu chữ đỏ."><figcaption>Hình 8.3. Văn bản cần trình bày</figcaption></figure>
+<p><b>Bước 1. Phân tích các thành phần của văn bản.</b></p>
+<div class="bang"><table>
+  <tr><th>Thành phần</th><th>Định dạng</th><th>Thẻ dùng</th></tr>
+  <tr><td>Nước và sự sống</td><td>Tiêu đề lớn</td><td><code>&lt;h2&gt;</code></td></tr>
+  <tr><td>Môn Hoá học – Lớp 12A1</td><td>Tiêu đề nhỏ hơn</td><td><code>&lt;h3&gt;</code></td></tr>
+  <tr><td>Ba dòng còn lại</td><td>Một đoạn văn, xuống dòng trong đoạn</td><td><code>&lt;p&gt;</code>, <code>&lt;br&gt;</code></td></tr>
+  <tr><td>Nước, H2O</td><td>In đậm</td><td><code>&lt;b&gt;</code></td></tr>
+  <tr><td>Số 2 trong H2O</td><td>Chỉ số dưới</td><td><code>&lt;sub&gt;</code></td></tr>
+  <tr><td>Câu về giọt nước</td><td>In nghiêng</td><td><code>&lt;i&gt;</code></td></tr>
+  <tr><td>Số 21 trong 10<sup>21</sup></td><td>Chỉ số trên</td><td><code>&lt;sup&gt;</code></td></tr>
+  <tr><td>Hãy tiết kiệm nước!</td><td>Màu đỏ</td><td><code>&lt;span&gt;</code> với thuộc tính style, đặc tính color</td></tr>
+</table></div>
+<p><b>Bước 2. Dùng thẻ HTML để định dạng văn bản.</b> Soạn tệp <code>thuchanh-bai8.html</code>:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Thực hành Bài 8&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Nước và sự sống&lt;/h2&gt;
+  &lt;h3&gt;Môn Hoá học – Lớp 12A1&lt;/h3&gt;
+  &lt;p&gt;&lt;b&gt;Nước&lt;/b&gt; có công thức hoá học là &lt;b&gt;H&lt;sub&gt;2&lt;/sub&gt;O&lt;/b&gt;, gồm hai nguyên tử hiđro và một nguyên tử oxi.&lt;br&gt;
+  &lt;i&gt;Một giọt nước nhỏ chứa khoảng 1,7 × 10&lt;sup&gt;21&lt;/sup&gt; phân tử nước.&lt;/i&gt;&lt;br&gt;
+  &lt;span style&#61;"color: red"&gt;Hãy tiết kiệm nước!&lt;/span&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p><b>Bước 3.</b> Lưu tệp (đuôi .html, bảng mã UTF-8), mở bằng trình duyệt và so sánh với Hình 8.3; sửa cho đến khi giống.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Thuộc tính: <code>tên_thuộc_tính="giá trị"</code>, đặt trong thẻ bắt đầu, nhiều thuộc tính cách nhau bởi dấu cách.</li>
+  <li>Tiêu đề <code>&lt;h1&gt;</code>…<code>&lt;h6&gt;</code>; đoạn <code>&lt;p&gt;</code>; khối <code>&lt;div&gt;</code>, <code>&lt;span&gt;</code>; xuống dòng <code>&lt;br&gt;</code>; kẻ ngang <code>&lt;hr&gt;</code>.</li>
+  <li>Kiểu chữ: b, strong (đậm); i, em (nghiêng); u, ins (gạch chân); del, s (gạch ngang); mark; small; sub (chỉ số dưới); sup (chỉ số trên).</li>
+  <li>Thuộc tính style với các đặc tính color, font-family, font-size, text-align, text-decoration; các cặp đặc tính cách nhau bởi dấu <code>;</code>.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Xuống dòng trong mã nhưng không dùng <code>&lt;br&gt;</code>: trình duyệt vẫn hiện liền một dòng.</li>
+  <li>Viết <code>&lt;/br&gt;</code> hoặc <code>&lt;br&gt;&lt;/br&gt;</code>: br là thẻ đơn, chỉ viết <code>&lt;br&gt;</code>.</li>
+  <li>Viết sai cú pháp style: dùng dấu <code>=</code> thay cho dấu <code>:</code> (<code>color = red</code>), quên dấu <code>;</code> giữa các đặc tính, hoặc gõ dấu nháy cong “ ” (do phần mềm soạn thảo văn bản tự đổi) thay cho nháy thẳng <code>"</code>.</li>
+  <li>Viết cỡ chữ thiếu đơn vị: <code>font-size: 20</code> phải là <code>font-size: 20px</code>.</li>
+  <li>Dùng <code>&lt;sup&gt;</code> cho chỉ số của nguyên tố hoá học (H<sup>2</sup>O): chỉ số trong công thức hoá học là chỉ số dưới <code>&lt;sub&gt;</code>.</li>
+</ul></div>
+
+<h2>5. Luyện tập</h2>
+<ol>
+  <li>Hãy sửa lại phần tử sau để làm nổi bật ý chính của câu:
+<pre><code>&lt;p&gt;Thẻ b dùng để in đậm nội dung, thẻ strong dùng để in đậm và nhấn mạnh nội dung quan trọng, thẻ i dùng để in nghiêng nội dung.&lt;/p&gt;</code></pre></li>
+  <li>Trình bày đoạn văn bản sau bằng mã HTML (tiêu đề là “Phương trình bậc hai”, các số mũ là chỉ số trên, chữ “biệt thức” in đậm, câu cuối in nghiêng):
+<pre class="ket-qua">Phương trình bậc hai
+Phương trình ax² + bx + c = 0 (a ≠ 0) có biệt thức Δ = b² − 4ac.
+Nếu Δ &gt; 0 thì phương trình có hai nghiệm phân biệt.</pre></li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Ý chính là sự khác nhau giữa ba thẻ, nên làm nổi bật tên thẻ và kết quả của từng thẻ:</p>
+<pre><code>&lt;p&gt;Thẻ &lt;mark&gt;b&lt;/mark&gt; dùng để &lt;b&gt;in đậm&lt;/b&gt; nội dung, thẻ &lt;mark&gt;strong&lt;/mark&gt; dùng để
+&lt;strong&gt;in đậm và nhấn mạnh&lt;/strong&gt; nội dung quan trọng, thẻ &lt;mark&gt;i&lt;/mark&gt; dùng để
+&lt;i&gt;in nghiêng&lt;/i&gt; nội dung.&lt;/p&gt;</code></pre>
+<p>2.</p>
+<pre><code>&lt;h3&gt;Phương trình bậc hai&lt;/h3&gt;
+&lt;p&gt;Phương trình ax&lt;sup&gt;2&lt;/sup&gt; + bx + c = 0 (a ≠ 0) có &lt;b&gt;biệt thức&lt;/b&gt; Δ = b&lt;sup&gt;2&lt;/sup&gt; − 4ac.&lt;br&gt;
+&lt;i&gt;Nếu Δ &amp;gt; 0 thì phương trình có hai nghiệm phân biệt.&lt;/i&gt;&lt;/p&gt;</code></pre>
+<p>Chú ý: kí tự <code>&gt;</code> trong nội dung nên viết là <code>&amp;gt;</code> (và <code>&lt;</code> viết là <code>&amp;lt;</code>) để trình duyệt không nhầm với dấu của thẻ.</p></details>
+
+<h2>6. Vận dụng</h2>
+<ol>
+  <li>Hãy chỉ ra các bước cần thực hiện để dùng một màu cụ thể trong một bức ảnh làm màu cho tiêu đề một bài thơ.</li>
+  <li>Hãy đưa ra cách định dạng đoạn văn bản sau: tên bài thơ “Sóng” căn giữa, màu xanh lam, cỡ chữ 28px; dòng tác giả “Xuân Quỳnh” căn giữa, in nghiêng, cỡ chữ 14px; hai câu thơ đầu “Dữ dội và dịu êm / Ồn ào và lặng lẽ” căn giữa, mỗi câu một dòng.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Các bước:</p>
+<ol>
+  <li>Mở ảnh bằng phần mềm có công cụ lấy màu (Paint, GIMP,...).</li>
+  <li>Dùng công cụ lấy màu (Color picker – biểu tượng ống nhỏ giọt), nháy vào vị trí có màu cần lấy.</li>
+  <li>Mở bảng chỉnh màu (Paint: Edit colors) để đọc giá trị Red, Green, Blue (hoặc mã hex) của màu vừa lấy.</li>
+  <li>Dùng giá trị đó cho đặc tính color, ví dụ <code>&lt;h2 style&#61;"color: rgb(189, 85, 40)"&gt;Tên bài thơ&lt;/h2&gt;</code>.</li>
+</ol>
+<p>2. Một cách viết:</p>
+<pre><code>&lt;h2 style&#61;"text-align: center; color: blue; font-size: 28px"&gt;Sóng&lt;/h2&gt;
+&lt;p style&#61;"text-align: center; font-size: 14px"&gt;&lt;i&gt;Xuân Quỳnh&lt;/i&gt;&lt;/p&gt;
+&lt;p style&#61;"text-align: center"&gt;Dữ dội và dịu êm&lt;br&gt;
+Ồn ào và lặng lẽ&lt;/p&gt;</code></pre></details>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Thuộc tính của thẻ được viết theo cú pháp nào và đặt ở đâu?</li>
+  <li>HTML có mấy mức tiêu đề? Mức nào có chữ to nhất?</li>
+  <li>Thẻ <code>&lt;p&gt;</code> và thẻ <code>&lt;br&gt;</code> khác nhau thế nào?</li>
+  <li>Thẻ <code>&lt;div&gt;</code> và <code>&lt;span&gt;</code> khác nhau thế nào?</li>
+  <li>Viết mã HTML hiển thị công thức CO<sub>2</sub> và biểu thức a<sup>3</sup>.</li>
+  <li>Thẻ b và strong giống, khác nhau thế nào?</li>
+  <li>Viết thẻ p có chữ màu xanh lá (green), cỡ chữ 16px, căn phải.</li>
+  <li>Đặc tính nào dùng để gạch chân chữ bằng thuộc tính style? Giá trị là gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li><code>tên_thuộc_tính="giá trị"</code>, đặt trong thẻ bắt đầu, sau tên thẻ; nhiều thuộc tính cách nhau bởi dấu cách.</li>
+  <li>6 mức, từ h1 đến h6; h1 có chữ to nhất.</li>
+  <li>p tạo một đoạn văn mới (có khoảng trống trước, sau đoạn, là thẻ đôi); br chỉ xuống dòng trong cùng đoạn (thẻ đơn).</li>
+  <li>div là khối lớn, bắt đầu ở dòng mới; span là khối nhỏ nằm trong dòng, dùng để định dạng vài chữ.</li>
+  <li><code>CO&lt;sub&gt;2&lt;/sub&gt;</code> và <code>a&lt;sup&gt;3&lt;/sup&gt;</code>.</li>
+  <li>Đều hiển thị chữ đậm; strong còn mang ý nghĩa nội dung quan trọng, cần nhấn mạnh.</li>
+  <li><code>&lt;p style&#61;"color: green; font-size: 16px; text-align: right"&gt;…&lt;/p&gt;</code></li>
+  <li>text-decoration, giá trị underline.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin12-bai07.html">← Bài 7. HTML và cấu trúc trang web</a>
+  <a class="chinh" href="../#/tin-hoc/12">Làm đề luyện tập Bài 8 ›</a>
+  <a href="tin12-bai09.html">Bài 9. Tạo danh sách, bảng →</a>
+</nav>
+</main>
+</body>
+</html>
