@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 14. SQL – Ngôn ngữ truy vấn có cấu trúc – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 14</small>SQL – Ngôn ngữ truy vấn có cấu trúc</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 69–72, và bài giảng của thầy. Các ví dụ dùng CSDL âm nhạc <b>music</b> đã gặp ở Bài 11 và Bài 13. Số hiệu bảng, hình trên trang này do trang web đánh, có thể khác SGK.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Hiểu được CSDL được tạo lập, thêm mới, cập nhật và truy xuất qua SQL.</li>
+  <li>Biết SQL gồm ba thành phần DDL, DML, DCL và vai trò của mỗi thành phần.</li>
+  <li>Đọc và viết được các câu truy vấn đơn giản: CREATE, ALTER, SELECT, INSERT, UPDATE, DELETE, GRANT, REVOKE.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Ở bài trước, em đã biết hệ QTCSDL là bộ phần mềm giúp khởi tạo, cập nhật và truy xuất CSDL. Ngày nay, các công việc đó chủ yếu được thực hiện bằng ngôn ngữ <b>SQL</b>. Theo em, dùng SQL để truy xuất dữ liệu thì khác gì so với tự viết chương trình bằng một ngôn ngữ lập trình (như Python) để làm việc đó?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Khi tự lập trình, em phải chỉ ra từng bước: mở tệp, đọc từng dòng, tách từng trường, so sánh, rồi in kết quả. Với SQL, em chỉ cần viết ra <b>yêu cầu</b> (lấy dữ liệu gì, từ bảng nào, theo điều kiện nào); hệ QTCSDL tự lo việc thực hiện yêu cầu đó như thế nào. Câu truy vấn vì thế ngắn gọn, dễ viết, dễ sửa và dùng được với hầu hết các hệ QTCSDL quan hệ.</p></details></div>
+
+<h2>1. Lợi ích của ngôn ngữ truy vấn</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Truy vấn dữ liệu bằng chương trình và bằng ngôn ngữ truy vấn.</b> Cần lấy danh sách tên các bản nhạc của một nhạc sĩ (cho biết mã nhạc sĩ <code>Aid</code>) từ bảng Bản nhạc. Có hai cách:
+<ul>
+  <li><b>Cách 1 – lập trình:</b> viết chương trình mở tệp dữ liệu, đọc lần lượt từng bản ghi, tách lấy trường Aid; nếu Aid đúng mã cần tìm thì đưa ra tên bản nhạc (TenBN).</li>
+  <li><b>Cách 2 – ngôn ngữ truy vấn:</b> gửi cho hệ QTCSDL một câu truy vấn có dạng: <i>CHỌN TenBN TỪ Bản nhạc VỚI Aid = mã cần tìm</i>.</li>
+</ul>
+Sự khác biệt cơ bản giữa hai cách là gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Cách 1 phải mô tả <b>cách làm</b> từng bước, người viết phải biết dữ liệu được lưu trong tệp như thế nào; chương trình dài, dễ sai, mỗi yêu cầu mới lại phải viết chương trình mới.</p>
+<p>Cách 2 chỉ mô tả <b>cái cần lấy</b>; việc tìm dữ liệu ở đâu, đọc như thế nào do hệ QTCSDL đảm nhận. Câu truy vấn ngắn, dễ hiểu, dễ thay đổi điều kiện.</p></details></div>
+<p class="trang-sgk">Ghi chú: đề Hoạt động 1 trong SGK ghi “nhạc sĩ Văn Cao (Aid = 1)”. Trong bảng nhacsi dùng ở bài này (Hình 14.1), mã 1 là Đỗ Nhuận, Văn Cao có mã 2. Khi làm bài em cứ dựa vào bảng dữ liệu đang có.</p>
+
+<p><b>SQL</b> (Structured Query Language – <b>ngôn ngữ truy vấn có cấu trúc</b>) là ngôn ngữ dùng để <b>định nghĩa, cập nhật và truy xuất</b> dữ liệu trong các CSDL quan hệ. SQL gồm ba thành phần chính:</p>
+<div class="bang"><table>
+  <tr><th>Thành phần</th><th>Tên đầy đủ</th><th>Dùng để</th></tr>
+  <tr><td><b>DDL</b></td><td>Ngôn ngữ định nghĩa dữ liệu (Data Definition Language)</td><td>Khởi tạo CSDL, tạo bảng, khai báo khoá, thay đổi cấu trúc bảng</td></tr>
+  <tr><td><b>DML</b></td><td>Ngôn ngữ thao tác dữ liệu (Data Manipulation Language)</td><td>Cập nhật (thêm, xoá, sửa) và truy xuất dữ liệu</td></tr>
+  <tr><td><b>DCL</b></td><td>Ngôn ngữ kiểm soát dữ liệu (Data Control Language)</td><td>Cấp và thu hồi quyền truy cập của người dùng</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin11-h14-2.svg" width="520" height="272" alt="Ba khung đặt cạnh nhau. DDL – định nghĩa dữ liệu: khởi tạo CSDL, tạo bảng, khai báo khoá, sửa bảng; các lệnh CREATE DATABASE, CREATE TABLE, ALTER TABLE. DML – thao tác dữ liệu: cập nhật (thêm, xoá, sửa) và truy xuất dữ liệu; các lệnh SELECT, INSERT INTO, UPDATE, DELETE. DCL – kiểm soát dữ liệu: cấp và thu hồi quyền truy cập của người dùng; các lệnh GRANT, REVOKE."><figcaption>Hình 14.2. Ba thành phần chính của SQL (hình do trang web vẽ để tóm tắt)</figcaption></figure>
+<p><b>Lợi ích của SQL:</b></p>
+<ul>
+  <li>Được hỗ trợ và sử dụng bởi <b>hầu hết các hệ QTCSDL</b> quan hệ (MySQL, SQL Server, Oracle, PostgreSQL, SQLite,...).</li>
+  <li><b>Dễ sử dụng:</b> người dùng chỉ cần viết yêu cầu dưới dạng một câu truy vấn, không cần biết yêu cầu đó được thực hiện như thế nào.</li>
+</ul>
+
+<h2>2. Khởi tạo cơ sở dữ liệu</h2>
+<p>Các câu truy vấn khởi tạo CSDL thuộc nhóm <b>DDL</b>:</p>
+<p><b>Bảng 14.1. Một số câu truy vấn khởi tạo CSDL</b></p>
+<div class="bang"><table>
+  <tr><th>Câu truy vấn</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>CREATE DATABASE</code></td><td>Khởi tạo CSDL</td></tr>
+  <tr><td><code>CREATE TABLE</code></td><td>Khởi tạo bảng (khai báo tên bảng, tên và kiểu dữ liệu của từng trường)</td></tr>
+  <tr><td><code>ALTER TABLE</code></td><td>Thay đổi định nghĩa bảng (thêm trường, thêm khoá,...)</td></tr>
+  <tr><td><code>PRIMARY KEY</code></td><td>Khai báo khoá chính</td></tr>
+  <tr><td><code>FOREIGN KEY ... REFERENCES ...</code></td><td>Khai báo khoá ngoài, tham chiếu tới khoá của bảng khác</td></tr>
+</table></div>
+
+<p>Khi tạo bảng phải chỉ ra <b>kiểu dữ liệu</b> của mỗi trường:</p>
+<p><b>Bảng 14.2. Một số kiểu dữ liệu cơ bản trong SQL</b></p>
+<div class="bang"><table>
+  <tr><th>Kiểu dữ liệu</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>CHAR(n)</code>, <code>CHARACTER(n)</code></td><td>Xâu kí tự có độ dài cố định n kí tự</td></tr>
+  <tr><td><code>VARCHAR(n)</code></td><td>Xâu kí tự có độ dài thay đổi, không vượt quá n kí tự</td></tr>
+  <tr><td><code>BOOLEAN</code></td><td>Kiểu logic, chỉ gồm hai giá trị Đúng/Sai</td></tr>
+  <tr><td><code>INT</code>, <code>INTEGER</code></td><td>Số nguyên</td></tr>
+  <tr><td><code>REAL</code></td><td>Số thực</td></tr>
+  <tr><td><code>DATE</code></td><td>Ngày tháng, dạng 'YYYY-MM-DD' (năm-tháng-ngày), ví dụ '2026-12-11'</td></tr>
+  <tr><td><code>TIME</code></td><td>Thời gian, dạng 'HH:MM:SS' (giờ:phút:giây), ví dụ '07:30:00'</td></tr>
+</table></div>
+
+<h3>Ví dụ. Khởi tạo CSDL music</h3>
+<p>Tạo CSDL có tên music:</p>
+<pre><code>CREATE DATABASE music;</code></pre>
+<p>Tạo bảng bannhac gồm ba trường: mã bản nhạc Mid (xâu 4 kí tự), mã nhạc sĩ Aid (số nguyên), tên bản nhạc TenBN (xâu không quá 128 kí tự):</p>
+<pre><code>CREATE TABLE bannhac (
+  Mid CHAR(4),
+  Aid INT,
+  TenBN VARCHAR(128)
+);</code></pre>
+<p>Thêm khoá chính Mid cho bảng bannhac:</p>
+<pre><code>ALTER TABLE bannhac ADD PRIMARY KEY (Mid);</code></pre>
+<p>Tạo bảng nhacsi gồm mã nhạc sĩ Aid và tên nhạc sĩ TenNS:</p>
+<pre><code>CREATE TABLE nhacsi (
+  Aid INT,
+  TenNS VARCHAR(64)
+);</code></pre>
+<figure class="hinh"><img src="hinh/tin11-h14-1.svg" width="520" height="446" alt="CSDL music gồm bốn bảng. Bảng nhacsi (Aid, TenNS): 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ. Bảng bannhac (Mid, Aid, TenBN): 0001, 1, Du kích sông Thao; 0002, 2, Trường ca sông Lô; 0003, 3, Tình ca; 0004, 4, Xa khơi; 0005, 1, Việt Nam quê hương tôi; 0006, 2, Tiến về Hà Nội. Bảng casi (Sid, TenCS): TK Trần Khánh, LD Lê Dung, TN Tân Nhàn, QH Quốc Hương. Bảng banthuam (Mid, Sid): 0001 TK, 0001 LD, 0005 TK, 0005 TN, 0002 LD, 0002 QH. Các cột Aid của nhacsi, Mid của bannhac, Sid của casi được gạch chân là khoá chính. Mũi tên Aid đi từ bảng bannhac sang bảng nhacsi; mũi tên Mid đi từ bảng banthuam lên bảng bannhac; mũi tên Sid đi từ bảng banthuam sang bảng casi."><figcaption>Hình 14.1. CSDL music với bốn bảng và các liên kết khoá ngoài</figcaption></figure>
+<p class="trang-sgk">Mở rộng: trong MySQL, sau khi tạo CSDL cần chọn CSDL đó bằng lệnh <code>USE music;</code> rồi mới tạo bảng. Cũng có thể khai báo khoá chính ngay khi tạo bảng, ví dụ <code>Aid INT PRIMARY KEY</code>.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Hãy viết câu truy vấn tạo bảng Ca sĩ như đã mô tả trong Bài 11 với tên bảng là casi.</li>
+  <li>Hãy viết câu truy vấn thêm khoá chính Sid cho bảng casi.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Bảng casi có mã ca sĩ Sid (2 kí tự, như TK, LD) và tên ca sĩ TenCS:</p>
+<pre><code>CREATE TABLE casi (
+  Sid CHAR(2),
+  TenCS VARCHAR(64)
+);</code></pre>
+<p>2.</p>
+<pre><code>ALTER TABLE casi ADD PRIMARY KEY (Sid);</code></pre></details>
+
+<h2>3. Cập nhật và truy xuất dữ liệu</h2>
+<p>Các câu truy vấn cập nhật và truy xuất dữ liệu thuộc nhóm <b>DML</b>.</p>
+<p><b>Bảng 14.3. Câu truy vấn truy xuất dữ liệu</b></p>
+<div class="bang"><table>
+  <tr><th>Mệnh đề</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>SELECT &lt;dữ liệu cần lấy&gt;</code></td><td>Dữ liệu cần lấy là danh sách các trường (dấu <code>*</code> nghĩa là lấy tất cả các trường)</td></tr>
+  <tr><td><code>FROM &lt;tên bảng&gt;</code></td><td>Dữ liệu được lấy từ bảng này</td></tr>
+  <tr><td><code>WHERE &lt;điều kiện chọn&gt;</code></td><td>Chỉ chọn các dòng thoả mãn điều kiện</td></tr>
+  <tr><td><code>ORDER BY &lt;tên trường&gt;</code></td><td>Sắp xếp các dòng kết quả theo trường chỉ định (mặc định tăng dần; thêm <code>DESC</code> để giảm dần)</td></tr>
+  <tr><td><code>INNER JOIN ... ON ...</code></td><td>Liên kết các bảng theo điều kiện sau ON</td></tr>
+</table></div>
+<p><b>Bảng 14.4. Câu truy vấn cập nhật dữ liệu</b></p>
+<div class="bang"><table>
+  <tr><th>Câu truy vấn</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>INSERT INTO &lt;tên bảng&gt;<br>VALUES &lt;danh sách giá trị&gt;</code></td><td>Thêm dòng vào bảng với giá trị lấy từ danh sách giá trị</td></tr>
+  <tr><td><code>DELETE FROM &lt;tên bảng&gt;<br>WHERE &lt;điều kiện&gt;</code></td><td>Xoá các dòng của bảng thoả mãn điều kiện</td></tr>
+  <tr><td><code>UPDATE &lt;tên bảng&gt;<br>SET &lt;tên trường&gt; = &lt;giá trị&gt;<br>WHERE &lt;điều kiện&gt;</code></td><td>Sửa giá trị của trường đã chỉ ra, ở các dòng thoả mãn điều kiện</td></tr>
+</table></div>
+
+<h3>Ví dụ 1. Lọc và sắp xếp</h3>
+<p>Lấy mã và tên các bản nhạc của nhạc sĩ có Aid = 1, sắp xếp theo tên bản nhạc:</p>
+<pre><code>SELECT Mid, TenBN
+FROM bannhac
+WHERE Aid = 1
+ORDER BY TenBN;</code></pre>
+<div class="bang"><table>
+  <tr><th>Mid</th><th>TenBN</th></tr>
+  <tr><td>0001</td><td>Du kích sông Thao</td></tr>
+  <tr><td>0005</td><td>Việt Nam quê hương tôi</td></tr>
+</table></div>
+
+<h3>Ví dụ 2. Liên kết hai bảng</h3>
+<p>Lấy tên bản nhạc cùng tên nhạc sĩ sáng tác. Tên nhạc sĩ nằm ở bảng nhacsi nên phải liên kết hai bảng theo trường chung Aid. Khi dùng nhiều bảng, viết <code>tên_bảng.tên_trường</code> để chỉ rõ trường thuộc bảng nào.</p>
+<pre><code>SELECT bannhac.TenBN, nhacsi.TenNS
+FROM bannhac INNER JOIN nhacsi
+ON bannhac.Aid = nhacsi.Aid;</code></pre>
+<figure class="hinh"><img src="hinh/tin11-h14-3.svg" width="520" height="472" alt="Trên cùng là câu truy vấn SELECT bannhac.TenBN, nhacsi.TenNS FROM bannhac INNER JOIN nhacsi ON bannhac.Aid = nhacsi.Aid. Bên trái là bảng bannhac, bên phải là bảng nhacsi, cột Aid của cả hai bảng được tô màu, mũi tên ghi ghép theo Aid. Mũi tên chỉ xuống bảng Kết quả gồm TenBN và TenNS: Du kích sông Thao – Đỗ Nhuận; Trường ca sông Lô – Văn Cao; Tình ca – Hoàng Việt; Xa khơi – Nguyễn Tài Tuệ; Việt Nam quê hương tôi – Đỗ Nhuận; Tiến về Hà Nội – Văn Cao."><figcaption>Hình 14.3. Liên kết bảng bannhac và bảng nhacsi theo trường Aid</figcaption></figure>
+<p>Cũng có thể viết điều kiện liên kết trong WHERE: <code>SELECT bannhac.TenBN, nhacsi.TenNS FROM bannhac, nhacsi WHERE bannhac.Aid = nhacsi.Aid;</code> – kết quả như trên.</p>
+
+<h3>Ví dụ 3. Thêm, xoá, sửa dữ liệu</h3>
+<p>Thêm hai nhạc sĩ mới vào bảng nhacsi (xâu kí tự đặt trong dấu nháy đơn):</p>
+<pre><code>INSERT INTO nhacsi VALUES
+(5, 'Phú Quang'),
+(6, 'Phan Huỳnh Điểu');</code></pre>
+<p>Xoá bản nhạc có mã 0005 khỏi bảng bannhac:</p>
+<pre><code>DELETE FROM bannhac
+WHERE Mid = '0005';</code></pre>
+<p>Sửa tên nhạc sĩ có Aid = 6 thành Hoàng Hiệp:</p>
+<pre><code>UPDATE nhacsi
+SET TenNS = 'Hoàng Hiệp'
+WHERE Aid = 6;</code></pre>
+<p>Sau hai lệnh INSERT và UPDATE, bảng nhacsi có 6 dòng: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ, 5 Phú Quang, 6 Hoàng Hiệp.</p>
+<p class="trang-sgk">Lưu ý: nếu bảng banthuam đã khai báo khoá ngoài Mid tham chiếu bảng bannhac và đang có bản thu âm của bản nhạc 0005, hệ QTCSDL sẽ <b>từ chối</b> lệnh xoá trên để giữ ràng buộc khoá ngoài (Bài 13). Khi đó phải xoá các dòng của 0005 trong banthuam trước.</p>
+
+<h3>Ví dụ 4. Tính toán với hàm</h3>
+<p>Bảng diemtoan_11A lưu điểm trung bình môn Toán của 6 học sinh: 6.50; 8.00; 7.25; 4.00; 6.25; 9.75. Tính điểm trung bình của cả nhóm:</p>
+<pre><code>SELECT AVG(DTB_Toan) FROM diemtoan_11A;</code></pre>
+<pre class="ket-qua">AVG(DTB_Toan)
+6.9583...   (= 41,75 : 6)</pre>
+<p>Một số hàm thường dùng khác: <code>COUNT</code> (đếm số dòng), <code>SUM</code> (tính tổng), <code>MAX</code> (giá trị lớn nhất), <code>MIN</code> (giá trị nhỏ nhất). Ví dụ <code>SELECT COUNT(*) FROM bannhac WHERE Aid = 1;</code> cho kết quả 2.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Hãy viết câu truy vấn lấy tất cả các dòng của bảng nhacsi.</li>
+  <li>Hãy viết câu truy vấn thêm các dòng cho bảng casi với các giá trị là ('TK', 'Nguyễn Trung Kiên'), ('QD', 'Quý Dương'), ('YM', 'Y Moan').</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Liệt kê đủ các trường hoặc dùng dấu *:</p>
+<pre><code>SELECT Aid, TenNS FROM nhacsi;
+-- hoặc
+SELECT * FROM nhacsi;</code></pre>
+<p>2.</p>
+<pre><code>INSERT INTO casi VALUES
+('TK', 'Nguyễn Trung Kiên'),
+('QD', 'Quý Dương'),
+('YM', 'Y Moan');</code></pre>
+<p>Chú ý: nếu bảng casi đã có ca sĩ Trần Khánh mang mã TK (dữ liệu ở Hình 14.1) thì câu lệnh bị từ chối vì <b>trùng khoá chính</b> Sid. Khi đó phải dùng mã khác, ví dụ 'NK' cho Nguyễn Trung Kiên như trong bài giảng.</p></details>
+
+<h2>4. Kiểm soát quyền truy cập</h2>
+<p>Các câu truy vấn kiểm soát quyền thuộc nhóm <b>DCL</b>:</p>
+<p><b>Bảng 14.5. Câu truy vấn kiểm soát quyền người dùng</b></p>
+<div class="bang"><table>
+  <tr><th>Câu truy vấn</th><th>Ý nghĩa</th></tr>
+  <tr><td><code>GRANT &lt;quyền&gt; ON &lt;đối tượng&gt; TO &lt;người dùng&gt;</code></td><td>Cấp quyền cho người dùng</td></tr>
+  <tr><td><code>REVOKE &lt;quyền&gt; ON &lt;đối tượng&gt; FROM &lt;người dùng&gt;</code></td><td>Thu hồi quyền đã cấp cho người dùng</td></tr>
+</table></div>
+<p>Quyền có thể là SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER,... Đối tượng viết dạng <code>music.*</code> (mọi bảng của CSDL music) hoặc <code>music.bannhac</code> (riêng bảng bannhac).</p>
+<p>Cấp cho người dùng guest quyền xem (SELECT) mọi bảng trong CSDL music:</p>
+<pre><code>GRANT SELECT
+ON music.*
+TO 'guest';</code></pre>
+<p>Thu hồi quyền CREATE và ALTER trên bảng bannhac của người dùng mod:</p>
+<pre><code>REVOKE CREATE, ALTER
+ON music.bannhac
+FROM 'mod';</code></pre>
+<p class="trang-sgk">Ghi chú cú pháp MySQL: câu REVOKE dùng từ khoá <b>FROM</b> (cấp quyền thì TO, thu hồi thì FROM). Tên tài khoản nên đặt trong nháy đơn, như 'mod' (MOD còn là tên một từ khoá của MySQL); dạng đầy đủ là 'mod'@'localhost'. Tài khoản phải được tạo trước, ví dụ <code>CREATE USER 'guest'@'localhost' IDENTIFIED BY 'mật khẩu';</code>.</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Hãy viết câu truy vấn cấp quyền UPDATE đối với tất cả các bảng trong CSDL music cho người dùng mod.</li>
+  <li>Hãy viết câu truy vấn thu hồi quyền DELETE đối với bảng nhacsi trong CSDL music của người dùng mod.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<pre><code>GRANT UPDATE ON music.* TO 'mod';</code></pre>
+<pre><code>REVOKE DELETE ON music.nhacsi FROM 'mod';</code></pre></details>
+
+<div class="ghi-nho"><ul>
+  <li>SQL là ngôn ngữ truy vấn dùng để định nghĩa, cập nhật và truy xuất dữ liệu trong CSDL quan hệ; được hầu hết các hệ QTCSDL hỗ trợ.</li>
+  <li>DDL: CREATE DATABASE, CREATE TABLE, ALTER TABLE (khai báo PRIMARY KEY, FOREIGN KEY ... REFERENCES ...).</li>
+  <li>DML: SELECT ... FROM ... WHERE ... ORDER BY ...; INNER JOIN ... ON ...; INSERT INTO ... VALUES ...; UPDATE ... SET ... WHERE ...; DELETE FROM ... WHERE ...</li>
+  <li>DCL: GRANT (cấp quyền), REVOKE (thu hồi quyền).</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Quên dấu <code>;</code> cuối câu truy vấn khi chạy nhiều câu liên tiếp.</li>
+  <li>Gõ dấu nháy cong ‘ ’ (do phần mềm soạn thảo tự đổi) thay cho nháy đơn thẳng <code>'</code>: hệ QTCSDL báo lỗi cú pháp.</li>
+  <li>Viết UPDATE hoặc DELETE mà <b>quên WHERE</b>: lệnh tác động lên <b>tất cả</b> các dòng của bảng.</li>
+  <li>Thêm dòng có giá trị khoá chính trùng với dòng đã có, hoặc có khoá ngoài không tồn tại ở bảng được tham chiếu: lệnh bị từ chối.</li>
+  <li>Viết <code>REVOKE ... TO ...</code>: thu hồi quyền phải dùng <code>FROM</code>.</li>
+</ul></div>
+
+<h2>5. Luyện tập</h2>
+<ol>
+  <li>Hãy viết câu truy vấn tạo bảng Bản thu âm (banthuam) như đã mô tả trong Bài 13.</li>
+  <li>Viết câu truy vấn tạo khoá ngoài Mid và Sid cho bảng banthuam.</li>
+  <li>Viết câu truy vấn lấy ra tất cả các dòng trong liên kết bảng banthuam với bảng bannhac, mỗi dòng lấy các cột Mid, Sid của bảng banthuam và cột TenBN của bảng bannhac.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Kiểu dữ liệu phải giống kiểu của trường được tham chiếu: Mid CHAR(4) như bảng bannhac, Sid CHAR(2) như bảng casi.</p>
+<pre><code>CREATE TABLE banthuam (
+  Mid CHAR(4),
+  Sid CHAR(2)
+);</code></pre>
+<p>2. Bảng bannhac phải có khoá chính Mid, bảng casi phải có khoá chính Sid:</p>
+<pre><code>ALTER TABLE banthuam ADD FOREIGN KEY (Mid) REFERENCES bannhac(Mid);
+ALTER TABLE banthuam ADD FOREIGN KEY (Sid) REFERENCES casi(Sid);</code></pre>
+<p>3.</p>
+<pre><code>SELECT banthuam.Mid, banthuam.Sid, bannhac.TenBN
+FROM banthuam INNER JOIN bannhac
+ON banthuam.Mid = bannhac.Mid;</code></pre>
+<p>Hoặc: <code>SELECT banthuam.Mid, banthuam.Sid, bannhac.TenBN FROM banthuam, bannhac WHERE banthuam.Mid = bannhac.Mid;</code></p>
+<div class="bang"><table>
+  <tr><th>Mid</th><th>Sid</th><th>TenBN</th></tr>
+  <tr><td>0001</td><td>TK</td><td>Du kích sông Thao</td></tr>
+  <tr><td>0001</td><td>LD</td><td>Du kích sông Thao</td></tr>
+  <tr><td>0005</td><td>TK</td><td>Việt Nam quê hương tôi</td></tr>
+  <tr><td>0005</td><td>TN</td><td>Việt Nam quê hương tôi</td></tr>
+  <tr><td>0002</td><td>LD</td><td>Trường ca sông Lô</td></tr>
+  <tr><td>0002</td><td>QH</td><td>Trường ca sông Lô</td></tr>
+</table></div>
+<p class="trang-sgk">Kết quả với dữ liệu ở Hình 14.1 (đã kiểm tra bằng SQLite). Thứ tự các dòng có thể khác tuỳ hệ QTCSDL, nếu cần thứ tự cố định thì thêm ORDER BY.</p></details>
+
+<h2>6. Vận dụng</h2>
+<p>Viết câu truy vấn lấy ra tất cả các dòng trong liên kết bảng banthuam với bảng bannhac và bảng casi, mỗi dòng lấy các cột Mid, Sid của bảng banthuam, cột TenBN của bảng bannhac và cột TenCS của bảng casi.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<pre><code>SELECT banthuam.Mid, banthuam.Sid, bannhac.TenBN, casi.TenCS
+FROM banthuam
+INNER JOIN bannhac ON banthuam.Mid = bannhac.Mid
+INNER JOIN casi ON banthuam.Sid = casi.Sid;</code></pre>
+<p>Hoặc viết hai điều kiện liên kết nối bằng AND trong WHERE:</p>
+<pre><code>SELECT banthuam.Mid, banthuam.Sid, bannhac.TenBN, casi.TenCS
+FROM banthuam, bannhac, casi
+WHERE banthuam.Mid = bannhac.Mid AND banthuam.Sid = casi.Sid;</code></pre>
+<div class="bang"><table>
+  <tr><th>Mid</th><th>Sid</th><th>TenBN</th><th>TenCS</th></tr>
+  <tr><td>0001</td><td>TK</td><td>Du kích sông Thao</td><td>Trần Khánh</td></tr>
+  <tr><td>0001</td><td>LD</td><td>Du kích sông Thao</td><td>Lê Dung</td></tr>
+  <tr><td>0005</td><td>TK</td><td>Việt Nam quê hương tôi</td><td>Trần Khánh</td></tr>
+  <tr><td>0005</td><td>TN</td><td>Việt Nam quê hương tôi</td><td>Tân Nhàn</td></tr>
+  <tr><td>0002</td><td>LD</td><td>Trường ca sông Lô</td><td>Lê Dung</td></tr>
+  <tr><td>0002</td><td>QH</td><td>Trường ca sông Lô</td><td>Quốc Hương</td></tr>
+</table></div>
+<p>Nếu quên điều kiện liên kết (chỉ viết <code>FROM banthuam, bannhac, casi</code>), kết quả sẽ ghép mọi dòng của bảng này với mọi dòng của bảng kia: 6 × 6 × 4 = 144 dòng, phần lớn vô nghĩa.</p></details>
+
+<h2>7. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>SQL là viết tắt của cụm từ nào? SQL dùng để làm gì?</li>
+  <li>SQL gồm ba thành phần nào? Mỗi thành phần dùng để làm gì?</li>
+  <li>Kiểu CHAR(n) và VARCHAR(n) khác nhau thế nào? Kiểu DATE ghi theo dạng nào?</li>
+  <li>Câu truy vấn nào thêm khoá chính Mid cho bảng bannhac đã có?</li>
+  <li>Trong câu SELECT, mệnh đề WHERE và ORDER BY dùng để làm gì?</li>
+  <li>Với dữ liệu ở Hình 14.1, câu <code>SELECT TenBN FROM bannhac WHERE Aid = 2;</code> cho kết quả gì?</li>
+  <li>Vì sao không nên viết <code>DELETE FROM bannhac;</code> khi chỉ muốn xoá một bản nhạc?</li>
+  <li>Câu lệnh nào cấp quyền, câu lệnh nào thu hồi quyền? Viết câu thu hồi quyền INSERT trên mọi bảng của CSDL music của người dùng mod.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Structured Query Language – ngôn ngữ truy vấn có cấu trúc. Dùng để định nghĩa, cập nhật và truy xuất dữ liệu trong các CSDL quan hệ.</li>
+  <li>DDL – định nghĩa dữ liệu (tạo CSDL, tạo bảng, khai báo khoá); DML – thao tác dữ liệu (thêm, xoá, sửa, truy xuất); DCL – kiểm soát dữ liệu (cấp, thu hồi quyền).</li>
+  <li>CHAR(n) có độ dài cố định n kí tự; VARCHAR(n) có độ dài thay đổi, không vượt quá n kí tự. DATE ghi dạng 'YYYY-MM-DD'.</li>
+  <li><code>ALTER TABLE bannhac ADD PRIMARY KEY (Mid);</code></li>
+  <li>WHERE: chỉ chọn các dòng thoả mãn điều kiện. ORDER BY: sắp xếp các dòng kết quả theo trường chỉ định.</li>
+  <li>Hai dòng: Trường ca sông Lô và Tiến về Hà Nội (hai bản nhạc của Văn Cao).</li>
+  <li>Vì không có WHERE thì mọi dòng của bảng bannhac đều bị xoá. Phải viết, ví dụ, <code>DELETE FROM bannhac WHERE Mid = '0003';</code>.</li>
+  <li>GRANT cấp quyền, REVOKE thu hồi quyền. <code>REVOKE INSERT ON music.* FROM 'mod';</code></li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai13.html">← Bài 13. Cơ sở dữ liệu quan hệ</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 14 ›</a>
+  <a href="tin11-bai15.html">Bài 15. Bảo mật và an toàn hệ cơ sở dữ liệu →</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,193 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, ứng dụng cơ sở dữ liệu trong quản lí đem lại những lợi ích to lớn như
+*A. tiện lợi, kịp thời, nhanh chóng, hạn chế sai sót.
+B. tốn nhiều giấy tờ, sổ sách hơn.
+C. chỉ người quản lí mới làm được, không cần máy tính.
+D. dữ liệu không cần cập nhật thường xuyên.
+Lời giải: Ứng dụng CSDL trong quản lí đem lại nhiều lợi ích to lớn như tiện lợi, kịp thời, nhanh chóng và hạn chế sai sót.
+
+Câu 2. Lợi ích nào sau đây có được nhờ quản trị cơ sở dữ liệu trên máy tính?
+*A. Tăng tính sẵn sàng của hệ thống và khả năng phục hồi dữ liệu khi có sự cố.
+B. Dữ liệu được công khai cho tất cả mọi người.
+C. Không cần đến người quản trị cơ sở dữ liệu.
+D. Mọi hệ CSDL đều truy cập được từ xa mà không cần tài khoản.
+Lời giải: Hệ QTCSDL giúp hệ thống luôn sẵn sàng phục vụ và có thể sao lưu, phục hồi dữ liệu. Dữ liệu thường cần được bảo mật, không công khai; vẫn cần người quản trị và tài khoản hợp lệ.
+
+Câu 3. MySQL làm việc theo mô hình nào?
+A. Mô hình một người dùng duy nhất.
+*B. Mô hình khách – chủ: phần mềm chủ lưu trữ, xử lí dữ liệu; phần mềm khách gửi yêu cầu và nhận kết quả.
+C. Mô hình ngang hàng, mọi máy đều lưu toàn bộ dữ liệu.
+D. Mô hình chỉ đọc, không cập nhật được dữ liệu.
+Lời giải: Máy chủ MySQL (phần mềm chủ) lưu các CSDL và thực hiện truy vấn; các phần mềm khách như mysql.exe, HeidiSQL gửi câu truy vấn và nhận kết quả.
+
+Câu 4. Sau khi cài đặt, phần mềm chủ của MySQL chạy như thế nào trên máy tính?
+A. Chỉ chạy khi em mở HeidiSQL lần đầu.
+B. Chạy như một trò chơi, phải mở bằng tay mỗi lần dùng.
+*C. Chạy thường trực như một dịch vụ (Service) của hệ điều hành.
+D. Không chạy, chỉ là một tệp dữ liệu.
+Lời giải: Sau khi cài đặt, máy chủ MySQL chạy như một dịch vụ của hệ điều hành, sẵn sàng nhận kết nối từ phần mềm khách.
+
+Câu 5. Theo mặc định, máy chủ MySQL nhận kết nối ở cổng nào?
+A. 80
+B. 443
+*C. 3306
+D. 8080
+Lời giải: Cổng mặc định của MySQL là 3306. Trong hộp thoại quản lí phiên của HeidiSQL, cổng thường để 3306.
+
+Câu 6. Phát biểu nào sau đây về mysql.exe là đúng?
+A. mysql.exe là toàn bộ hệ quản trị CSDL MySQL.
+B. mysql.exe là phần mềm có giao diện đồ hoạ để vẽ sơ đồ CSDL.
+C. mysql.exe chỉ chạy được trên hệ điều hành Linux.
+*D. mysql.exe là thành phần khách được đóng gói trong bộ cài đặt MySQL, có thể truy cập MySQL tại chỗ hay từ xa.
+Lời giải: mysql.exe là phần mềm khách dạng dòng lệnh, có trong bộ cài MySQL; nó không phải là toàn bộ hệ QTCSDL.
+
+Câu 7. Để quản trị CSDL trên máy tính bằng MySQL, cần có
+A. chỉ phần mềm khách mysql.exe.
+*B. máy chủ MySQL (phần mềm chủ) và ít nhất một phần mềm khách để truy cập.
+C. chỉ phần mềm HeidiSQL.
+D. chỉ một trình duyệt web.
+Lời giải: Phần mềm chủ lưu trữ và xử lí CSDL; phần mềm khách (mysql.exe hoặc HeidiSQL) giúp người dùng làm việc với máy chủ. Thiếu một trong hai thì không làm việc được.
+
+Câu 8. Bản MySQL miễn phí mà học sinh có thể tải về từ trang web chính thức để thực hành có tên là
+*A. MySQL Community.
+B. MySQL Enterprise.
+C. MySQL Cluster CGE.
+D. MySQL Standard Pro.
+Lời giải: Bản miễn phí, nguồn mở là MySQL Community. Các bản Enterprise, Cluster CGE là bản thương mại dành cho doanh nghiệp.
+
+Câu 9. Phát biểu nào sau đây về HeidiSQL là đúng?
+A. HeidiSQL là phần mềm thương mại, phải mua bản quyền.
+B. HeidiSQL chỉ làm việc được bằng cách gõ lệnh.
+C. HeidiSQL không có giao diện tiếng Việt.
+*D. HeidiSQL là phần mềm nguồn mở, miễn phí, có giao diện đồ hoạ thân thiện.
+Lời giải: HeidiSQL là phần mềm nguồn mở, miễn phí, có giao diện đồ hoạ thân thiện và có giao diện tiếng Việt.
+
+Câu 10. Bản Portable của HeidiSQL có đặc điểm gì?
+A. Phải cài đặt và khởi động lại máy tính mới dùng được.
+B. Chỉ dùng được trên điện thoại.
+*C. Không cần cài đặt, chỉ cần giải nén là chạy được.
+D. Có kèm theo máy chủ MySQL.
+Lời giải: Bản Portable chạy ngay sau khi giải nén; bản Installer mới phải cài đặt. Cả hai đều không kèm máy chủ MySQL.
+
+Câu 11. Trong hộp thoại quản lí phiên của HeidiSQL, để kết nối tới MySQL, ở ô Kiểu mạng em chọn
+A. PostgreSQL (TCP/IP).
+B. Microsoft SQL Server (TCP/IP).
+*C. MySQL (TCP/IP).
+D. SQLite.
+Lời giải: Để kết nối tới máy chủ MySQL, chọn kiểu mạng MySQL (TCP/IP). Các kiểu khác dùng cho hệ QTCSDL khác.
+
+Câu 12. Khi kết nối, ô máy chủ nhập 127.0.0.1 (hay localhost) có nghĩa là
+*A. kết nối tới máy chủ MySQL cài trên chính máy tính đang dùng.
+B. kết nối tới máy chủ MySQL của trang web chính thức.
+C. kết nối tới máy tính của giáo viên.
+D. không kết nối tới máy chủ nào.
+Lời giải: 127.0.0.1 hay localhost là địa chỉ chỉ chính máy tính đang dùng, tức truy cập tại chỗ.
+
+Câu 13. Trong hộp thoại quản lí phiên của HeidiSQL, nút nào dùng để tạo một phiên kết nối mới?
+A. Mở
+B. Huỷ
+C. Xoá
+*D. Mới
+Lời giải: Nút Mới (New) tạo phiên kết nối mới; nút Mở (Open) kết nối theo phiên đã chọn; Xoá xoá phiên; Huỷ đóng hộp thoại.
+
+Câu 14. Trong vùng làm việc chính của HeidiSQL, thẻ nào dùng để gõ và chạy câu truy vấn SQL?
+A. Máy chủ
+*B. Truy vấn
+C. Cơ sở dữ liệu
+D. Bảng
+Lời giải: Thẻ Truy vấn (Query) cho phép gõ câu lệnh SQL và xem kết quả; các thẻ khác dùng để xem thông tin máy chủ, CSDL, cấu trúc bảng.
+
+Câu 15. Vùng nhật kí ở phía dưới cửa sổ HeidiSQL hiện nội dung gì?
+A. Danh sách các cơ sở dữ liệu.
+B. Mật khẩu của người dùng root.
+C. Danh sách các phiên kết nối đã lưu.
+*D. Các câu lệnh SQL mà HeidiSQL đã gửi tới máy chủ.
+Lời giải: Mỗi thao tác bằng chuột trên HeidiSQL đều được chuyển thành câu lệnh SQL gửi tới máy chủ; vùng nhật kí hiện các câu lệnh đó.
+
+Câu 16. Trong cửa sổ lệnh mysql, mỗi câu lệnh SQL phải kết thúc bằng kí tự nào thì mới được thực hiện?
+A. Dấu chấm (.)
+*B. Dấu chấm phẩy (;)
+C. Dấu phẩy (,)
+D. Dấu hai chấm (:)
+Lời giải: Câu lệnh kết thúc bằng dấu chấm phẩy rồi nhấn Enter. Nếu thiếu dấu ;, chương trình hiện dấu nhắc -> và chờ gõ tiếp.
+
+Câu 17. Trong cửa sổ lệnh MySQL, câu lệnh `SHOW DATABASES;` dùng để
+A. xoá tất cả các cơ sở dữ liệu.
+*B. xem danh sách các cơ sở dữ liệu có trên máy chủ.
+C. tạo một cơ sở dữ liệu mới.
+D. xem nội dung của bảng nhacsi.
+Lời giải: SHOW DATABASES liệt kê các CSDL có trên máy chủ MySQL (đây là câu lệnh riêng của MySQL).
+
+Câu 18. Không dùng câu lệnh USE, câu truy vấn nào đọc được toàn bộ bảng nhacsi của CSDL mymusic?
+A. `SELECT * FROM nhacsi.mymusic;`
+B. `SELECT mymusic FROM nhacsi;`
+*C. `SELECT * FROM mymusic.nhacsi;`
+D. `SELECT * IN mymusic FROM nhacsi;`
+Lời giải: Có thể viết tên CSDL, dấu chấm, rồi tên bảng: mymusic.nhacsi. Viết ngược thành nhacsi.mymusic là sai.
+
+Câu 19. Để mở cửa sổ lệnh và đăng nhập MySQL, em gõ `mysql -u root -p`. Phần `-p` có ý nghĩa gì?
+*A. Yêu cầu nhập mật khẩu khi đăng nhập.
+B. Chọn cổng kết nối.
+C. In ra danh sách các cơ sở dữ liệu.
+D. Chọn ngôn ngữ tiếng Việt.
+Lời giải: -u root là đăng nhập với tên người dùng root; -p là yêu cầu nhập mật khẩu (password).
+
+Câu 20. Ở phòng máy, nếu mọi học sinh đều dùng chung tài khoản root để thực hành trên một máy chủ MySQL thì có thể xảy ra điều gì?
+*A. Một học sinh có thể vô tình xoá hay sửa CSDL của bạn khác, vì root có toàn quyền.
+B. Không có gì đáng lo, vì root chỉ được xem dữ liệu.
+C. Máy chủ MySQL sẽ tự động ngừng chạy.
+D. HeidiSQL sẽ chuyển sang giao diện tiếng Anh.
+Lời giải: root có toàn quyền với MySQL nên dùng chung root rất dễ thao tác nhầm trên dữ liệu của người khác. Nên tạo tài khoản riêng, chỉ cấp những quyền cần thiết.
+
+Câu 21. Bảng nhacsi có dữ liệu: (1, Đỗ Nhuận), (2, Văn Cao), (3, Hoàng Việt), (4, Nguyễn Tài Tuệ). Câu truy vấn sau cho kết quả là gì?
+```sql
+SELECT tenNhacsi FROM nhacsi WHERE idNhacsi = 2;
+```
+A. Đỗ Nhuận
+*B. Văn Cao
+C. Hoàng Việt
+D. 2
+Lời giải: Chọn bản ghi có idNhacsi = 2 và chỉ lấy trường tenNhacsi, kết quả là Văn Cao.
+
+Câu 22. Một cửa hàng nhỏ muốn xây dựng trang web bán hàng, cần một hệ quản trị CSDL miễn phí, được nhiều người dùng và dễ tìm tài liệu hướng dẫn. Lựa chọn nào sau đây phù hợp nhất?
+A. Ghi chép đơn hàng vào sổ tay.
+B. Dùng một bảng tính trên một máy tính riêng.
+*C. Dùng hệ quản trị CSDL MySQL.
+D. Mua bản quyền một hệ quản trị CSDL thương mại đắt tiền.
+Lời giải: MySQL là hệ QTCSDL nguồn mở, miễn phí, được dùng rất rộng rãi cho các trang web, có cộng đồng người dùng lớn.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Về mô hình khách – chủ của MySQL:
+a) Máy chủ MySQL lưu trữ các cơ sở dữ liệu và thực hiện các câu truy vấn được gửi đến. (Đ)
+b) mysql.exe và HeidiSQL đều là phần mềm khách. (Đ)
+c) Phần mềm khách chỉ truy cập được máy chủ MySQL khi cùng nằm trên một máy tính. (S)
+d) Phần mềm khách gửi câu truy vấn tới máy chủ và nhận lại kết quả. (Đ)
+Lời giải: a), b), d) Đúng. c) Phần mềm khách có thể truy cập MySQL tại chỗ (cùng máy) hoặc từ xa qua mạng, miễn là có tài khoản hợp lệ.
+
+Câu 2. Về việc cài đặt và sử dụng HeidiSQL:
+a) Có thể đổi giao diện sang tiếng Việt bằng Tools → Preferences → General → Application language. (Đ)
+b) HeidiSQL chỉ có giao diện tiếng Anh. (S)
+c) Bản Installer của HeidiSQL phải cài đặt trước khi dùng. (Đ)
+d) Muốn dùng HeidiSQL phải trả phí bản quyền. (S)
+Lời giải: a), c) Đúng. b) HeidiSQL có giao diện tiếng Việt. d) HeidiSQL là phần mềm nguồn mở, miễn phí.
+
+Câu 3. Trong cửa sổ lệnh của MySQL, bạn Minh gõ:
+```sql
+USE mymusic;
+SELECT * FROM casi;
+```
+Bảng casi trong CSDL mymusic có 2 trường idCasi, tenCasi và 5 bản ghi: Trần Khánh, Lê Dung, Tân Nhàn, Quốc Hương, Doãn Tần.
+a) Câu lệnh USE mymusic; chọn CSDL mymusic để làm việc. (Đ)
+b) Kết quả của câu truy vấn có 5 dòng. (Đ)
+c) Kết quả chỉ có một cột tenCasi. (S)
+d) Nếu bỏ dấu ; ở cuối câu SELECT rồi nhấn Enter thì câu lệnh vẫn được thực hiện ngay. (S)
+Lời giải: a) Đúng. b) Không có WHERE nên lấy tất cả 5 bản ghi. c) Dấu * lấy tất cả các trường nên có 2 cột idCasi và tenCasi. d) Thiếu dấu ; thì mysql hiện dấu nhắc -> và chờ gõ tiếp, chưa thực hiện.
+
+Câu 4. Một ngân hàng có nhiều chi nhánh quản lí tài khoản khách hàng bằng một hệ CSDL trên máy tính.
+a) Khách rút tiền ở cây ATM tại tỉnh khác, số dư tài khoản được cập nhật ngay. (Đ)
+b) Dữ liệu được lưu tập trung giúp nhiều chi nhánh cùng khai thác. (Đ)
+c) Đã quản trị CSDL trên máy tính thì dữ liệu an toàn tuyệt đối, không cần biện pháp bảo mật nào. (S)
+d) Sao lưu dữ liệu giúp phục hồi được dữ liệu khi có sự cố. (Đ)
+Lời giải: a), b), d) Là lợi ích của quản trị CSDL trên máy tính: nhanh, kịp thời, dùng chung, phục hồi được. c) Không có hệ thống nào an toàn tuyệt đối; vẫn cần tài khoản, mật khẩu, phân quyền, sao lưu và các biện pháp bảo mật khác.

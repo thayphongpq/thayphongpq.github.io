@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 12. Hệ quản trị cơ sở dữ liệu và hệ cơ sở dữ liệu – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 12</small>Hệ quản trị cơ sở dữ liệu và hệ cơ sở dữ liệu</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 58–63. Bài thuộc Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Hiểu được khái niệm hệ quản trị cơ sở dữ liệu (hệ QTCSDL) và các nhóm chức năng của nó.</li>
+  <li>Hiểu được khái niệm hệ cơ sở dữ liệu (hệ CSDL) và các thành phần của nó.</li>
+  <li>Phân biệt được hệ CSDL tập trung và hệ CSDL phân tán.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Một CSDL lưu dữ liệu trên hệ thống máy tính dưới dạng các tệp có cấu trúc được thiết kế riêng, để nhiều người có thể cùng khai thác. Tuy nhiên, người dùng thường không biết cấu trúc của các tệp đó và cũng không thể tự viết chương trình để đọc, ghi dữ liệu. Theo em, cần giải quyết vấn đề này như thế nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Cần có một <b>phần mềm chuyên dụng</b> đứng giữa người dùng và các tệp dữ liệu: nó biết cách lưu trữ, đọc, ghi dữ liệu trong CSDL, còn người dùng chỉ cần nêu yêu cầu (thêm, sửa, tìm dữ liệu...). Phần mềm đó là <b>hệ quản trị cơ sở dữ liệu</b>. Ngoài ra, có thể xây dựng thêm các phần mềm ứng dụng có giao diện dễ dùng để người dùng khai thác dữ liệu thuận tiện.</p></details></div>
+
+<h2>1. Khái niệm hệ quản trị cơ sở dữ liệu</h2>
+<div class="hoat-dong"><b>Hoạt động 1.</b> Để tạo ra, lưu trữ và sửa đổi văn bản trên máy tính ta cần phần mềm soạn thảo văn bản; để lập và cập nhật bảng số liệu ta dùng phần mềm bảng tính. Tương tự như vậy, theo em, một phần mềm làm việc với CSDL cần có những khả năng nào trong các khả năng sau?
+<ol type="A">
+  <li>Cung cấp công cụ tạo lập CSDL.</li>
+  <li>Cập nhật dữ liệu và tự động kiểm tra tính đúng đắn của dữ liệu.</li>
+  <li>Hỗ trợ truy xuất dữ liệu.</li>
+  <li>Cung cấp giao diện để mọi người dễ dàng xem nội dung các bảng dữ liệu.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Cần <b>tất cả</b> các khả năng A, B, C, D: phải tạo lập được CSDL (khai báo các bảng, các cột), cập nhật được dữ liệu và tự kiểm tra dữ liệu nhập vào có hợp lệ không, tìm kiếm, lọc, sắp xếp được dữ liệu và có giao diện để xem dữ liệu. Ngoài ra còn cần bảo vệ dữ liệu (ai được xem, ai được sửa) và sao lưu phòng khi hỏng, mất.</p></details></div>
+
+<div class="ghi-nho"><ul>
+  <li><b>Hệ quản trị cơ sở dữ liệu</b> (hệ QTCSDL, tiếng Anh: <i>Database Management System – DBMS</i>) là phần mềm cung cấp phương thức để tạo lập, lưu trữ, cập nhật và truy xuất CSDL, đảm bảo bảo mật, an toàn cho CSDL và cung cấp công cụ để các phần mềm ứng dụng khai thác CSDL.</li>
+</ul></div>
+<p>Hệ QTCSDL có các nhóm chức năng sau. Để minh hoạ, xét CSDL quản lí thư viện gồm ba bảng: <b>Danh mục sách</b> (Mã sách, Tên sách, Tác giả, Thể loại, Nhà xuất bản, Năm xuất bản), <b>Bạn đọc</b> (Mã bạn đọc, Họ tên, Địa chỉ, Số thẻ) và <b>Thẻ thư viện</b> (Số thẻ, Ngày bắt đầu, Ngày kết thúc, Ghi chú).</p>
+
+<h3>a) Nhóm chức năng định nghĩa dữ liệu</h3>
+<ul>
+  <li><b>Khai báo CSDL</b>: đặt tên CSDL, khai báo các bảng, các trường (cột) của mỗi bảng và kiểu dữ liệu của từng trường.</li>
+  <li><b>Tạo lập, sửa đổi kiến trúc bên trong CSDL</b>: tạo bảng mới, thêm hoặc bớt trường, đổi kiểu dữ liệu của trường,...</li>
+  <li><b>Thiết lập các ràng buộc dữ liệu</b>: quy định dữ liệu phải thoả mãn điều kiện nào. Ví dụ: Ngày kết thúc của thẻ thư viện phải là dữ liệu ngày tháng và lớn hơn Ngày bắt đầu; Mã sách không được trùng nhau.</li>
+</ul>
+
+<h3>b) Nhóm chức năng cập nhật và truy xuất dữ liệu</h3>
+<ul>
+  <li><b>Cập nhật dữ liệu</b>: thêm, sửa, xoá dữ liệu. Ví dụ: thêm cuốn sách mới vào Danh mục sách, thêm bạn đọc mới và thẻ thư viện của bạn đó. Khi cập nhật, hệ QTCSDL tự kiểm tra các ràng buộc đã thiết lập, dữ liệu vi phạm sẽ bị từ chối.</li>
+  <li><b>Truy xuất dữ liệu</b>: tìm kiếm, sắp xếp, lọc, tổng hợp dữ liệu theo yêu cầu. Ví dụ: tìm trong bảng Danh mục sách cuốn sách có tên “Tin học 11”; liệt kê các thẻ thư viện đã hết hạn.</li>
+</ul>
+
+<h3>c) Nhóm chức năng bảo mật, an toàn CSDL</h3>
+<ul>
+  <li><b>Kiểm soát quyền truy cập CSDL</b>: mỗi người dùng chỉ được làm những việc trong phạm vi được cấp quyền. Ví dụ: thủ thư được thêm, sửa, xoá sách và bạn đọc; bạn đọc chỉ được tra cứu sách.</li>
+  <li><b>Kiểm soát các giao dịch</b>: khi nhiều người cùng truy cập, cập nhật CSDL một lúc, hoặc khi có sự cố (mất điện, lỗi mạng) giữa chừng, hệ QTCSDL đảm bảo dữ liệu vẫn đúng và nhất quán. Ví dụ: hai bạn cùng đăng kí mượn cuốn sách cuối cùng thì chỉ một bạn mượn được; việc ghi phiếu mượn và giảm số sách trong kho phải cùng hoàn thành, hoặc cùng không được thực hiện.</li>
+  <li><b>Sao lưu dự phòng</b>: tạo bản sao CSDL định kì để khôi phục khi dữ liệu bị hỏng, mất.</li>
+</ul>
+
+<h3>d) Giao diện lập trình ứng dụng</h3>
+<p>Hệ QTCSDL <b>cung cấp công cụ để các phần mềm ứng dụng truy vấn CSDL</b>: người lập trình viết phần mềm (bằng các ngôn ngữ như Python, Java, PHP,...) có thể kết nối tới hệ QTCSDL, gửi yêu cầu cập nhật, truy xuất dữ liệu và nhận kết quả mà không cần biết dữ liệu được lưu trong các tệp như thế nào. Ví dụ: trang web tra cứu sách của thư viện gửi yêu cầu tìm sách tới hệ QTCSDL rồi hiển thị kết quả cho bạn đọc.</p>
+
+<div class="bang"><table>
+  <tr><th>Nhóm chức năng</th><th>Gồm các chức năng</th></tr>
+  <tr><td>Định nghĩa dữ liệu</td><td>Khai báo CSDL; tạo lập, sửa đổi kiến trúc bên trong CSDL; thiết lập các ràng buộc dữ liệu</td></tr>
+  <tr><td>Cập nhật và truy xuất dữ liệu</td><td>Cập nhật dữ liệu (thêm, sửa, xoá); truy xuất dữ liệu (tìm kiếm, sắp xếp, lọc, tổng hợp)</td></tr>
+  <tr><td>Bảo mật, an toàn CSDL</td><td>Kiểm soát quyền truy cập; kiểm soát các giao dịch; sao lưu dự phòng</td></tr>
+  <tr><td>Giao diện lập trình ứng dụng</td><td>Cung cấp công cụ để phần mềm ứng dụng truy vấn CSDL</td></tr>
+</table></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Nêu những khó khăn trong việc khai thác CSDL nếu không có hệ QTCSDL.</li>
+  <li>Tóm tắt các nhóm chức năng của hệ QTCSDL.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Nếu không có hệ QTCSDL thì: người dùng phải tự biết cấu trúc các tệp dữ liệu và tự viết chương trình để đọc, ghi, tìm kiếm, sắp xếp dữ liệu – rất khó với người không chuyên; mỗi phần mềm lại phải tự làm lại những việc đó; khó kiểm soát dữ liệu nhập vào có đúng ràng buộc không (dễ sai, mất toàn vẹn); khó đảm bảo nhất quán khi nhiều người cùng cập nhật; khó phân quyền, bảo vệ dữ liệu khỏi truy cập trái phép; việc sao lưu, khôi phục phải làm thủ công.</p>
+<p>2. Bốn nhóm chức năng: định nghĩa dữ liệu; cập nhật và truy xuất dữ liệu; bảo mật, an toàn CSDL; giao diện lập trình ứng dụng (xem bảng tóm tắt ở trên).</p></details>
+
+<h2>2. Hệ cơ sở dữ liệu</h2>
+<div class="hoat-dong"><b>Hoạt động 2.</b> Khi lên mạng tra cứu điểm thi vào lớp 10, thông thường em chỉ cần nhập vài dữ liệu tối thiểu như số báo danh; gần như ngay lập tức màn hình hiện ra họ tên, trường, điểm các môn thi và kết quả xét tuyển. Hãy thảo luận xem, ngoài CSDL điểm thi, cần có những gì để có thể cung cấp cho em thông tin như vậy.
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Ngoài <b>CSDL điểm thi</b> (thí sinh, môn thi, điểm, kết quả xét tuyển) còn cần:</p>
+<ul>
+  <li>một <b>hệ QTCSDL</b> để lưu trữ CSDL đó, nhận yêu cầu tìm theo số báo danh và truy xuất dữ liệu nhanh, chính xác, an toàn (chỉ cho xem, không cho sửa);</li>
+  <li>một <b>phần mềm ứng dụng</b> – ở đây là trang web tra cứu – có ô nhập số báo danh, gửi yêu cầu tới hệ QTCSDL và hiển thị kết quả cho em.</li>
+</ul>
+<p>Ba thành phần đó cùng với máy chủ, mạng Internet tạo nên hệ thống tra cứu điểm thi.</p></details></div>
+
+<div class="ghi-nho"><ul>
+  <li><b>Hệ cơ sở dữ liệu</b> (hệ CSDL) gồm ba thành phần: <b>CSDL</b>, <b>hệ QTCSDL</b> quản trị CSDL đó và các <b>phần mềm ứng dụng CSDL</b>.</li>
+  <li><b>Phần mềm ứng dụng CSDL</b> là phần mềm được xây dựng để tương tác với hệ QTCSDL, nhằm hỗ trợ người dùng khai thác thông tin từ CSDL một cách thuận tiện theo các yêu cầu xác định.</li>
+</ul></div>
+<figure class="hinh"><img src="hinh/tin11-h12-1.svg" width="520" height="250" alt="Sơ đồ: bên trái là người dùng. Một khung nét đứt ghi Hệ cơ sở dữ liệu bao ba thành phần nối với nhau bằng mũi tên hai chiều: Phần mềm ứng dụng CSDL (giao diện để người dùng khai thác thông tin), Hệ QTCSDL (lưu trữ, cập nhật, truy xuất dữ liệu) và CSDL hình trụ (dữ liệu có liên quan, lưu có tổ chức). Người dùng nối với phần mềm ứng dụng. Chú thích: người dùng làm việc với phần mềm ứng dụng, phần mềm gửi yêu cầu cho hệ QTCSDL, hệ QTCSDL đọc ghi dữ liệu trong CSDL rồi trả kết quả."><figcaption>Minh hoạ: các thành phần của một hệ CSDL</figcaption></figure>
+
+<p>Ví dụ một số hệ CSDL:</p>
+<div class="bang"><table>
+  <tr><th>Hệ CSDL</th><th>CSDL</th><th>Hệ QTCSDL</th><th>Phần mềm ứng dụng</th></tr>
+  <tr><td>Quản lí điểm học sinh</td><td>Học sinh, môn học, điểm các môn</td><td>Ví dụ MySQL</td><td>Phần mềm sổ điểm điện tử của trường, trang web tra cứu điểm cho phụ huynh</td></tr>
+  <tr><td>Thư viện trường</td><td>Sách, bạn đọc, thẻ thư viện, mượn – trả</td><td>Ví dụ SQL Server</td><td>Phần mềm quản lí thư viện cho thủ thư, trang tra cứu sách cho bạn đọc</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng ví dụ do trang web tổng hợp; tên hệ QTCSDL chỉ là ví dụ, mỗi đơn vị có thể dùng hệ QTCSDL khác.</p>
+<p>Người dùng thông thường chỉ làm việc với phần mềm ứng dụng, không cần biết hệ QTCSDL nào đang chạy phía sau hay dữ liệu được lưu như thế nào.</p>
+
+<p><b>Câu hỏi.</b> Hệ QTCSDL và hệ CSDL khác nhau như thế nào?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p><b>Hệ QTCSDL</b> là <b>một phần mềm</b> (như MySQL, SQL Server): cung cấp phương thức để tạo lập, cập nhật, truy xuất CSDL, đảm bảo bảo mật, an toàn. Một hệ QTCSDL có thể dùng để quản trị nhiều CSDL khác nhau.</p>
+<p><b>Hệ CSDL</b> là <b>một hệ thống</b> gồm ba thành phần: CSDL, hệ QTCSDL và các phần mềm ứng dụng CSDL. Như vậy hệ QTCSDL chỉ là một thành phần của hệ CSDL.</p></details>
+
+<h2>3. Hệ CSDL tập trung và hệ CSDL phân tán</h2>
+<p>Căn cứ vào cách lưu trữ dữ liệu, có thể chia các hệ CSDL thành hai loại:</p>
+<ul>
+  <li><b>Hệ CSDL tập trung</b>: toàn bộ CSDL được lưu trữ tập trung tại một máy tính (hoặc một dàn máy tại một trung tâm dữ liệu, được điều hành chung như một máy). Người dùng có thể truy cập CSDL tại chỗ hoặc từ xa thông qua mạng máy tính.</li>
+  <li><b>Hệ CSDL phân tán</b>: dữ liệu không lưu tập trung ở một nơi mà được lưu trữ ở nhiều máy tính đặt tại các địa điểm khác nhau, kết nối với nhau qua mạng máy tính. Dữ liệu ở mỗi nơi gọi là <b>CSDL cục bộ</b>. Người dùng ở một nơi vẫn có thể khai thác dữ liệu ở các nơi khác như với một CSDL thống nhất, không cần biết dữ liệu thực sự nằm ở đâu.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin11-h12-2.svg" width="520" height="300" alt="Hai sơ đồ. a) Hệ CSDL tập trung: một máy chủ chứa toàn bộ CSDL ở giữa, bốn máy khách xung quanh nối vào máy chủ. b) Hệ CSDL phân tán: ba trạm, mỗi trạm có một CSDL cục bộ, nối với nhau thành hình tam giác qua mạng máy tính. Chú thích: a) dữ liệu lưu ở một nơi, người dùng truy cập tại chỗ hoặc từ xa qua mạng; b) dữ liệu lưu ở nhiều trạm, người dùng vẫn khai thác như một CSDL thống nhất."><figcaption>Minh hoạ: hệ CSDL tập trung (a) và hệ CSDL phân tán (b)</figcaption></figure>
+<p>Ví dụ: CSDL thư viện của một trường thường là tập trung (lưu trên một máy chủ của trường). Hệ thống của một ngân hàng có nhiều chi nhánh ở nhiều tỉnh, thành phố, hệ thống bán vé máy bay, các mạng xã hội lớn thường dùng CSDL phân tán: dữ liệu được đặt ở nhiều nơi, gần người dùng.</p>
+
+<div class="bang"><table>
+  <tr><th></th><th>Hệ CSDL tập trung</th><th>Hệ CSDL phân tán</th></tr>
+  <tr><td>Nơi lưu dữ liệu</td><td>Một máy tính (một trung tâm dữ liệu)</td><td>Nhiều máy tính ở nhiều nơi, nối mạng</td></tr>
+  <tr><td>Ưu điểm</td><td>Thiết kế, triển khai đơn giản; dễ đảm bảo tính nhất quán và bảo mật dữ liệu; chi phí bảo trì thấp</td><td>Dễ mở rộng (thêm trạm mới không ảnh hưởng các trạm cũ); tính sẵn sàng và độ tin cậy cao (một trạm hỏng, các trạm khác vẫn hoạt động, dữ liệu có thể có bản sao ở trạm khác); truy xuất, cập nhật nhanh vì dữ liệu đặt gần nơi sử dụng</td></tr>
+  <tr><td>Nhược điểm</td><td>Khó mở rộng; khi máy chủ gặp sự cố thì cả hệ thống ngừng hoạt động</td><td>Thiết kế, triển khai phức tạp; khó đảm bảo bảo mật và tính nhất quán; chi phí cao hơn</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng so sánh do trang web tổng hợp.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Hệ QTCSDL là phần mềm có bốn nhóm chức năng: định nghĩa dữ liệu; cập nhật và truy xuất dữ liệu; bảo mật, an toàn CSDL; giao diện lập trình ứng dụng.</li>
+  <li>Hệ CSDL gồm CSDL, hệ QTCSDL và các phần mềm ứng dụng CSDL.</li>
+  <li>Hệ CSDL tập trung lưu toàn bộ dữ liệu ở một nơi; hệ CSDL phân tán lưu dữ liệu ở nhiều nơi trên mạng.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Nhầm <b>hệ QTCSDL</b> (một phần mềm, như MySQL) với <b>hệ CSDL</b> (cả hệ thống gồm ba thành phần).</li>
+  <li>Nghĩ rằng hệ CSDL tập trung thì người dùng phải ngồi tại máy chủ: thực ra người dùng vẫn truy cập được từ xa qua mạng; “tập trung” chỉ nói về nơi <b>lưu trữ</b> dữ liệu.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Hệ CSDL tập trung và hệ CSDL phân tán khác nhau như thế nào?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Khác nhau ở cách lưu trữ dữ liệu: hệ CSDL tập trung lưu toàn bộ CSDL ở một máy tính (một nơi), người dùng truy cập tại chỗ hoặc từ xa; hệ CSDL phân tán lưu dữ liệu ở nhiều máy tính tại nhiều nơi, tổ chức thành các CSDL cục bộ nối với nhau qua mạng, người dùng có thể khai thác dữ liệu của cả hệ thống hoặc của CSDL cục bộ. Từ đó dẫn đến khác nhau về độ phức tạp, khả năng mở rộng, độ tin cậy, chi phí (xem bảng so sánh).</p></details>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Hãy lập danh sách các chức năng của hệ QTCSDL trong từng nhóm chức năng của hệ QTCSDL.</li>
+  <li>Hãy phân tích điểm mạnh và điểm yếu của CSDL phân tán so với CSDL tập trung.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Định nghĩa dữ liệu: khai báo CSDL; tạo lập, sửa đổi kiến trúc bên trong CSDL; thiết lập ràng buộc dữ liệu. Cập nhật và truy xuất dữ liệu: cập nhật (thêm, sửa, xoá); truy xuất (tìm kiếm, sắp xếp, lọc,...). Bảo mật, an toàn CSDL: kiểm soát quyền truy cập; kiểm soát giao dịch; sao lưu dự phòng. Giao diện lập trình ứng dụng: cung cấp công cụ để phần mềm ứng dụng truy vấn CSDL.</p>
+<p>2. <b>Điểm mạnh</b> của CSDL phân tán: dữ liệu ở nhiều nơi nhưng mỗi nơi vẫn quản lí được dữ liệu của mình; độ tin cậy, tính sẵn sàng cao (một trạm gặp sự cố có thể khôi phục từ bản sao ở trạm khác, các trạm khác vẫn làm việc); dễ mở rộng (thêm trạm mới không ảnh hưởng hoạt động của các trạm sẵn có); truy cập nhanh vì dữ liệu gần nơi dùng. <b>Điểm yếu</b>: hệ thống phức tạp hơn (phải làm cho người dùng không thấy sự phân tán của dữ liệu); đảm bảo nhất quán và an ninh dữ liệu khó hơn; thiết kế, triển khai phức tạp; chi phí cao hơn.</p></details>
+
+<h2>5. Vận dụng</h2>
+<ol>
+  <li>Cho ví dụ về một hệ CSDL trên thực tế, chỉ rõ những thành phần của nó.</li>
+  <li>Hãy tìm hiểu qua Internet tên một số hệ QTCSDL quan hệ thông dụng.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Ví dụ hệ CSDL bán hàng của một siêu thị: <b>CSDL</b> gồm dữ liệu mặt hàng, khách hàng, hoá đơn, kho; <b>hệ QTCSDL</b> (chẳng hạn MySQL) lưu trữ và quản trị CSDL đó; <b>phần mềm ứng dụng</b> là phần mềm bán hàng ở quầy thu ngân (đọc mã vạch, in hoá đơn), phần mềm quản lí kho, trang web bán hàng trực tuyến.</p>
+<p>2. Một số hệ QTCSDL quan hệ thông dụng: MySQL, MariaDB, Microsoft SQL Server, Oracle Database, PostgreSQL, IBM Db2, SQLite, Microsoft Access. Các bài thực hành sau sẽ dùng MySQL.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Hệ QTCSDL là gì? Kể tên hai hệ QTCSDL.</li>
+  <li>Kể tên bốn nhóm chức năng của hệ QTCSDL.</li>
+  <li>Thiết lập ràng buộc “Ngày kết thúc lớn hơn Ngày bắt đầu” thuộc nhóm chức năng nào?</li>
+  <li>Tìm cuốn sách “Tin học 11” trong danh mục sách thuộc nhóm chức năng nào?</li>
+  <li>Kiểm soát các giao dịch nhằm mục đích gì?</li>
+  <li>Hệ CSDL gồm những thành phần nào?</li>
+  <li>Phần mềm ứng dụng CSDL là gì?</li>
+  <li>Nêu một ưu điểm và một nhược điểm của hệ CSDL phân tán so với hệ CSDL tập trung.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Là phần mềm cung cấp phương thức để tạo lập, lưu trữ, cập nhật, truy xuất CSDL, đảm bảo bảo mật, an toàn và cung cấp công cụ cho phần mềm ứng dụng. Ví dụ: MySQL, SQL Server.</li>
+  <li>Định nghĩa dữ liệu; cập nhật và truy xuất dữ liệu; bảo mật, an toàn CSDL; giao diện lập trình ứng dụng.</li>
+  <li>Nhóm định nghĩa dữ liệu.</li>
+  <li>Nhóm cập nhật và truy xuất dữ liệu (truy xuất).</li>
+  <li>Đảm bảo dữ liệu vẫn đúng, nhất quán khi nhiều người cùng truy cập, cập nhật một lúc hoặc khi có sự cố giữa chừng.</li>
+  <li>CSDL, hệ QTCSDL, các phần mềm ứng dụng CSDL.</li>
+  <li>Là phần mềm được xây dựng để tương tác với hệ QTCSDL, giúp người dùng khai thác thông tin từ CSDL thuận tiện theo các yêu cầu xác định.</li>
+  <li>Ưu điểm: dễ mở rộng hoặc độ tin cậy, tính sẵn sàng cao. Nhược điểm: thiết kế phức tạp, khó đảm bảo nhất quán, bảo mật, chi phí cao.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai11.html">← Bài 11. Cơ sở dữ liệu</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 12 ›</a>
+  <a href="tin11-bai13.html">Bài 13. Cơ sở dữ liệu quan hệ →</a>
+</nav>
+</main>
+</body>
+</html>

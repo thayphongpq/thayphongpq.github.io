@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 20. Thực hành tạo lập các bảng có khoá ngoài – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 20</small>Thực hành tạo lập các bảng có khoá ngoài</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu. Thực hành với hệ quản trị CSDL MySQL qua phần mềm HeidiSQL, tiếp tục với CSDL <b>mymusic</b> đã tạo ở Bài 19.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Tạo mới được bảng có khoá ngoài trong HeidiSQL.</li>
+  <li>Khai báo được khoá chính, khoá chống trùng lặp (UNIQUE) và khoá ngoài (FOREIGN KEY) của một bảng.</li>
+  <li>Hiểu vì sao trường khoá ngoài phải cùng kiểu dữ liệu với trường mà nó tham chiếu.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Các em đã biết, khoá ngoài có tác dụng liên kết dữ liệu giữa các bảng. Vậy khi tạo một bảng có khoá ngoài thì cần khai báo những gì và khai báo như thế nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Ngoài việc khai báo tên bảng, các trường, kiểu dữ liệu và khoá chính như với bảng bình thường, cần khai báo thêm <b>khoá ngoài</b>: chỉ ra <b>trường nào</b> của bảng đang tạo là khoá ngoài, nó tham chiếu tới <b>bảng nào</b> và <b>trường nào</b> của bảng đó (thường là khoá chính của bảng tham chiếu). Trường khoá ngoài phải <b>cùng kiểu dữ liệu</b> với trường được tham chiếu, và bảng tham chiếu phải có sẵn trước. Trong HeidiSQL, việc này làm ở thẻ <b>Foreign keys</b> của cửa sổ thiết kế bảng.</p></details></div>
+
+<h2>1. Nhắc lại cấu trúc CSDL mymusic</h2>
+<p>CSDL <b>mymusic</b> quản lí các bản thu âm âm nhạc, gồm bốn bảng (đã xác định ở Bài 18):</p>
+<div class="bang"><table>
+  <tr><th>Bảng</th><th>Các trường</th><th>Khoá chính</th><th>Khoá ngoài</th></tr>
+  <tr><td><b>nhacsi</b></td><td>idNhacsi, tenNhacsi</td><td>idNhacsi</td><td>không có</td></tr>
+  <tr><td><b>casi</b></td><td>idCasi, tenCasi</td><td>idCasi</td><td>không có</td></tr>
+  <tr><td><b>bannhac</b></td><td>idBannhac, tenBannhac, idNhacsi</td><td>idBannhac</td><td>idNhacsi → nhacsi(idNhacsi)</td></tr>
+  <tr><td><b>banthuam</b></td><td>idBanthuam, idBannhac, idCasi</td><td>idBanthuam</td><td>idBannhac → bannhac(idBannhac); idCasi → casi(idCasi)</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin11-h20-1.svg" width="520" height="300" alt="Sơ đồ CSDL mymusic gồm bốn khung bảng. nhacsi có idNhacsi (khoá chính) và tenNhacsi. casi có idCasi (khoá chính) và tenCasi. bannhac có idBannhac (khoá chính), tenBannhac và idNhacsi (khoá ngoài). banthuam có idBanthuam (khoá chính), idBannhac và idCasi (đều là khoá ngoài). Mũi tên chỉ từ bannhac.idNhacsi tới nhacsi.idNhacsi, từ banthuam.idBannhac tới bannhac.idBannhac và từ banthuam.idCasi tới casi.idCasi."><figcaption>Sơ đồ các bảng của CSDL mymusic và các quan hệ tham chiếu (hình vẽ của trang web)</figcaption></figure>
+<p>Hai bảng <b>nhacsi</b> và <b>casi</b> không có khoá ngoài nên đã tạo được ở Bài 19. Bảng <b>bannhac</b> có khoá ngoài tham chiếu tới bảng nhacsi; bảng <b>banthuam</b> có hai khoá ngoài tham chiếu tới bannhac và casi. Vì vậy phải tạo theo thứ tự: <b>nhacsi, casi → bannhac → banthuam</b> (bảng được tham chiếu phải có trước).</p>
+
+<p><b>Câu hỏi.</b> Có thể tạo bảng banthuam trước bảng bannhac được không? Vì sao?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Không nên (và nếu khai báo khoá ngoài ngay thì không làm được). Bảng banthuam có khoá ngoài idBannhac tham chiếu tới bảng bannhac; khi khai báo khoá ngoài phải chọn được bảng tham chiếu và trường tham chiếu, nên bảng bannhac phải có sẵn. Thứ tự hợp lí: nhacsi, casi → bannhac → banthuam.</p></details>
+
+<h2>2. Thực hành: tạo lập bảng bannhac</h2>
+<div class="hoat-dong"><b>Nhiệm vụ. Tạo lập bảng bannhac</b> với cấu trúc <b>bannhac (idBannhac, tenBannhac, idNhacsi)</b>:
+<ul>
+  <li>Khoá chính: <b>idBannhac</b>.</li>
+  <li>Khoá chống trùng lặp: cặp trường <b>tenBannhac – idNhacsi</b>.</li>
+  <li>Khoá ngoài: <b>idNhacsi</b>, tham chiếu tới trường idNhacsi của bảng nhacsi.</li>
+  <li>Kiểu dữ liệu: idBannhac – INT (tự tăng, AUTO_INCREMENT); tenBannhac – VARCHAR(255); idNhacsi – INT.</li>
+</ul>
+<details class="goi-y"><summary>Vì sao khoá chống trùng lặp là cặp tenBannhac – idNhacsi?</summary><p>Hai nhạc sĩ khác nhau có thể sáng tác hai bản nhạc trùng tên, nên không thể bắt <b>tenBannhac</b> một mình không trùng. Nhưng một nhạc sĩ thì không có hai bản nhạc trùng tên, nên <b>cặp (tenBannhac, idNhacsi)</b> không được trùng nhau giữa hai dòng. Khoá này giúp tránh nhập một bản nhạc hai lần.</p></details></div>
+
+<p>Các bước thực hiện gồm: (1) khai báo bảng bannhac với các trường idBannhac, tenBannhac; (2) khai báo trường khoá ngoài idNhacsi; (3) khai báo các khoá: khoá chính, khoá chống trùng lặp, khoá ngoài; (4) lưu bảng.</p>
+
+<h3>Bước 1. Khai báo bảng bannhac với các trường idBannhac, tenBannhac</h3>
+<ol>
+  <li>Nháy chuột phải vào CSDL <b>mymusic</b> ở khung bên trái, chọn <b>Tạo mới</b>, rồi chọn <b>Table</b>.</li>
+  <li>Nhập tên bảng: <b>bannhac</b>.</li>
+  <li>Chọn <b>Thêm mới</b> để thêm trường. Nhập tên trường <b>idBannhac</b>, chọn kiểu <b>INT</b>; ở cột giá trị mặc định chọn <b>AUTO_INCREMENT</b> (tự tăng).</li>
+  <li>Chọn <b>Thêm mới</b> lần nữa, nhập trường <b>tenBannhac</b>, kiểu <b>VARCHAR</b>, độ dài <b>255</b>.</li>
+</ol>
+<p class="trang-sgk">Cách khai báo trường giống như khi tạo bảng nhacsi ở Bài 19.</p>
+
+<h3>Bước 2. Khai báo trường khoá ngoài idNhacsi</h3>
+<ol>
+  <li>Chọn <b>Thêm mới</b> để thêm trường.</li>
+  <li>Nhập tên trường <b>idNhacsi</b>, chọn kiểu <b>INT</b> – <b>cùng kiểu dữ liệu</b> với trường idNhacsi của bảng nhacsi (trường được tham chiếu). Trường này <b>không</b> đặt tự tăng, vì giá trị của nó phải lấy theo mã nhạc sĩ đã có trong bảng nhacsi.</li>
+</ol>
+<p>Ví dụ dữ liệu sẽ nhập ở Bài 22: mỗi bản nhạc ghi mã nhạc sĩ sáng tác, mã này phải có trong bảng nhacsi.</p>
+<div class="bang"><table>
+  <tr><th colspan="2">nhacsi (bảng tham chiếu)</th><th></th><th colspan="3">bannhac (bảng có khoá ngoài)</th></tr>
+  <tr><th>idNhacsi (khoá chính, INT)</th><th>tenNhacsi</th><th></th><th>idBannhac</th><th>tenBannhac</th><th>idNhacsi (khoá ngoài, INT)</th></tr>
+  <tr><td>1</td><td>Đỗ Nhuận</td><td></td><td>1</td><td>Du kích sông Thao</td><td>1</td></tr>
+  <tr><td>2</td><td>Văn Cao</td><td></td><td>2</td><td>Trường ca sông Lô</td><td>2</td></tr>
+  <tr><td>3</td><td>Hoàng Việt</td><td></td><td>3</td><td>Tình ca</td><td>3</td></tr>
+  <tr><td>4</td><td>Nguyễn Tài Tuệ</td><td></td><td>4</td><td>Xa khơi</td><td>4</td></tr>
+  <tr><td></td><td></td><td></td><td>5</td><td>Việt Nam quê hương tôi</td><td>1</td></tr>
+  <tr><td></td><td></td><td></td><td>6</td><td>Tiến về Hà Nội</td><td>2</td></tr>
+  <tr><td></td><td></td><td></td><td>7</td><td>Nhạc rừng</td><td>3</td></tr>
+  <tr><td></td><td></td><td></td><td>8</td><td>Tiếng hát giữa rừng Pắc Bó</td><td>4</td></tr>
+</table></div>
+<p class="trang-sgk">Dữ liệu theo bài giảng của thầy. Trường idNhacsi của bannhac là trường tham chiếu (khoá ngoài), trỏ tới khoá chính idNhacsi của bảng tham chiếu nhacsi. Ví dụ bản nhạc số 6 “Tiến về Hà Nội” có idNhacsi = 2, tức nhạc sĩ Văn Cao.</p>
+
+<h3>Bước 3. Khai báo các khoá</h3>
+<p><b>a) Khai báo khoá chính (idBannhac)</b></p>
+<ol>
+  <li>Nháy chuột phải vào trường <b>idBannhac</b>, chọn <b>Create new index</b>.</li>
+  <li>Chọn <b>PRIMARY</b>. Biểu tượng chìa khoá màu vàng xuất hiện bên cạnh tên trường.</li>
+</ol>
+<p><b>b) Khai báo khoá chống trùng lặp (tenBannhac – idNhacsi)</b></p>
+<ol>
+  <li>Chọn (đánh dấu) cả hai trường <b>tenBannhac</b> và <b>idNhacsi</b> (giữ phím Ctrl rồi nháy chuột vào từng trường).</li>
+  <li>Nháy chuột phải vào cặp trường đã đánh dấu, chọn <b>Create new index</b>, rồi chọn <b>UNIQUE</b>.</li>
+</ol>
+<p><b>c) Khai báo khoá ngoài (idNhacsi)</b></p>
+<ol>
+  <li>Vào thẻ <b>Foreign keys</b>, chọn <b>Thêm mới</b>.</li>
+  <li>Ở cột <b>Columns</b>: chọn trường khoá ngoài <b>idNhacsi</b>.</li>
+  <li>Ở cột <b>Reference table</b>: chọn bảng tham chiếu <b>nhacsi</b> (hiện là mymusic.nhacsi).</li>
+  <li>Ở cột <b>Foreign columns</b>: chọn trường tham chiếu <b>idNhacsi</b> (của bảng nhacsi).</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin11-h20-2.svg" width="520" height="408" alt="Cửa sổ thiết kế bảng bannhac. Phía trên là danh sách trường: 1 idBannhac kiểu INT, mặc định AUTO_INCREMENT, có chấm vàng là khoá chính; 2 tenBannhac kiểu VARCHAR độ dài 255; 3 idNhacsi kiểu INT; tenBannhac và idNhacsi có chấm xanh là khoá UNIQUE. Phía dưới là thẻ Foreign keys có nút Thêm mới (số 1) và một dòng: Key name FK_nhacsi, Columns idNhacsi (số 2), Reference table mymusic.nhacsi (số 3), Foreign columns idNhacsi (số 4), On UPDATE RESTRICT, On DELETE RESTRICT; nút Lưu (số 5)."><figcaption>Khai báo khoá ngoài của bảng bannhac ở thẻ Foreign keys (sơ đồ giản lược; vị trí, tên nút có thể khác đôi chút tuỳ phiên bản HeidiSQL)</figcaption></figure>
+<p>Hai cột <b>On UPDATE</b>, <b>On DELETE</b> quy định cách xử lí khi dữ liệu ở bảng tham chiếu bị sửa hoặc xoá. Để giá trị mặc định <b>RESTRICT</b> (ngăn không cho sửa, xoá nếu còn dữ liệu tham chiếu tới) – em sẽ thấy tác dụng của nó ở Bài 22.</p>
+
+<h3>Bước 4. Lưu bảng</h3>
+<p>Nháy nút <b>Lưu</b>. Bảng bannhac xuất hiện trong danh sách bảng của CSDL mymusic ở khung bên trái.</p>
+
+<p><b>Câu lệnh SQL tương đương.</b> Các thao tác trên HeidiSQL thực chất sinh ra câu lệnh SQL (xem ở thẻ <b>CREATE code</b> của cửa sổ thiết kế bảng). Câu lệnh tạo bảng bannhac có dạng như sau (cú pháp MySQL):</p>
+<pre><code>CREATE TABLE bannhac (
+  idBannhac  INT NOT NULL AUTO_INCREMENT,
+  tenBannhac VARCHAR(255) NOT NULL,
+  idNhacsi   INT NOT NULL,
+  PRIMARY KEY (idBannhac),
+  UNIQUE (tenBannhac, idNhacsi),
+  CONSTRAINT FK_nhacsi FOREIGN KEY (idNhacsi)
+    REFERENCES nhacsi (idNhacsi)
+    ON UPDATE RESTRICT ON DELETE RESTRICT
+);</code></pre>
+<p class="trang-sgk">AUTO_INCREMENT là cách viết riêng của MySQL. Tên khoá ngoài (FK_nhacsi) là ví dụ; HeidiSQL tự đặt tên và em có thể sửa. Ở lớp 11 em chỉ cần đọc hiểu câu lệnh này, các thao tác thực hành làm trên giao diện HeidiSQL.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Bảng được tham chiếu phải được tạo <b>trước</b> bảng có khoá ngoài.</li>
+  <li>Trường khoá ngoài phải <b>cùng kiểu dữ liệu</b> với trường được tham chiếu (ở đây đều là INT) và không đặt tự tăng.</li>
+  <li>Trong HeidiSQL: khoá chính và khoá UNIQUE khai báo bằng <b>Create new index</b> (PRIMARY, UNIQUE); khoá ngoài khai báo ở thẻ <b>Foreign keys</b> với ba cột Columns – Reference table – Foreign columns.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Khai báo idNhacsi của bannhac khác kiểu với idNhacsi của nhacsi (ví dụ VARCHAR hay BIGINT): MySQL báo lỗi, không tạo được khoá ngoài.</li>
+  <li>Đặt AUTO_INCREMENT cho trường khoá ngoài idNhacsi: sai, vì giá trị khoá ngoài phải lấy theo mã đã có ở bảng nhacsi chứ không tự sinh.</li>
+  <li>Khai báo UNIQUE riêng cho tenBannhac: khi đó hai nhạc sĩ không thể có hai bản nhạc trùng tên – không hợp với thực tế.</li>
+  <li>Nhầm cột: <b>Columns</b> là trường của bảng đang tạo; <b>Foreign columns</b> là trường của bảng tham chiếu.</li>
+  <li>Quên nháy <b>Lưu</b> nên bảng chưa được tạo.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Vì sao trường idNhacsi trong bảng bannhac phải khai báo kiểu INT?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Vì idNhacsi của bannhac là khoá ngoài tham chiếu tới idNhacsi của bảng nhacsi, mà trường đó có kiểu INT. Khoá ngoài phải cùng kiểu dữ liệu với trường được tham chiếu thì hệ quản trị mới so khớp được giá trị và tạo được liên kết giữa hai bảng.</p></details>
+
+<h2>3. Luyện tập</h2>
+<p>Hãy tạo lập bảng <b>banthuam</b> trong CSDL mymusic với cấu trúc <b>banthuam (idBanthuam, idBannhac, idCasi)</b>.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li>Nháy chuột phải vào mymusic → <b>Tạo mới</b> → <b>Table</b>, nhập tên bảng <b>banthuam</b>.</li>
+  <li>Thêm ba trường: <b>idBanthuam</b> (INT, AUTO_INCREMENT), <b>idBannhac</b> (INT), <b>idCasi</b> (INT).</li>
+  <li>Khoá chính: nháy chuột phải vào idBanthuam → <b>Create new index</b> → <b>PRIMARY</b>.</li>
+  <li>Khoá ngoài thứ nhất: thẻ <b>Foreign keys</b> → <b>Thêm mới</b>; Columns: idBannhac; Reference table: bannhac; Foreign columns: idBannhac.</li>
+  <li>Khoá ngoài thứ hai: <b>Thêm mới</b> lần nữa; Columns: idCasi; Reference table: casi; Foreign columns: idCasi.</li>
+  <li>Nháy <b>Lưu</b>.</li>
+</ol>
+<p>Câu lệnh SQL tương đương:</p>
+<pre><code>CREATE TABLE banthuam (
+  idBanthuam INT NOT NULL AUTO_INCREMENT,
+  idBannhac  INT NOT NULL,
+  idCasi     INT NOT NULL,
+  PRIMARY KEY (idBanthuam),
+  CONSTRAINT FK_bannhac FOREIGN KEY (idBannhac) REFERENCES bannhac (idBannhac),
+  CONSTRAINT FK_casi FOREIGN KEY (idCasi) REFERENCES casi (idCasi)
+);</code></pre>
+<p>Mở rộng: nếu muốn một ca sĩ không thu âm cùng một bản nhạc hai lần, có thể khai báo thêm khoá UNIQUE cho cặp (idBannhac, idCasi).</p></details>
+
+<h2>4. Vận dụng</h2>
+<p>Hãy tạo lập bảng Quận/Huyện trong CSDL quản lí tên các Quận/Huyện, Tỉnh/Thành phố.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p class="trang-sgk">Cấu trúc dưới đây theo bài giảng của thầy (CSDL <b>mylist</b>, bảng <b>huyen</b>); trường idTinh là phần trang web bổ sung để liên kết với bảng tỉnh.</p>
+<p>Giả sử trong CSDL <b>mylist</b> đã có bảng <b>tinh (idTinh, tenTinh)</b> với idTinh là khoá chính kiểu INT (tạo ở phần Vận dụng của Bài 19). Bảng Quận/Huyện:</p>
+<div class="bang"><table>
+  <tr><th>Trường</th><th>Kiểu dữ liệu</th><th>Khoá</th></tr>
+  <tr><td>idHuyen</td><td>INT, AUTO_INCREMENT</td><td>khoá chính (PRIMARY)</td></tr>
+  <tr><td>tenHuyen</td><td>VARCHAR(255)</td><td>cặp (tenHuyen, idTinh) là khoá UNIQUE (hai tỉnh có thể có huyện trùng tên)</td></tr>
+  <tr><td>idTinh</td><td>INT</td><td>khoá ngoài → tinh(idTinh)</td></tr>
+</table></div>
+<p>Thao tác giống như tạo bảng bannhac: Tạo mới → Table, tên <b>huyen</b>; thêm ba trường; Create new index → PRIMARY cho idHuyen, UNIQUE cho cặp tenHuyen – idTinh; thẻ Foreign keys: Columns idTinh, Reference table tinh, Foreign columns idTinh; Lưu.</p>
+<pre><code>CREATE TABLE huyen (
+  idHuyen  INT NOT NULL AUTO_INCREMENT,
+  tenHuyen VARCHAR(255) NOT NULL,
+  idTinh   INT NOT NULL,
+  PRIMARY KEY (idHuyen),
+  UNIQUE (tenHuyen, idTinh),
+  CONSTRAINT FK_tinh FOREIGN KEY (idTinh) REFERENCES tinh (idTinh)
+);</code></pre>
+<p class="trang-sgk">Lưu ý thực tế: từ ngày 01/7/2025 nước ta tổ chức chính quyền địa phương hai cấp (tỉnh và xã), không còn cấp huyện. Bài tập vẫn giữ theo SGK để luyện tập; em có thể làm tương tự với bảng xã/phường.</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Bảng bannhac có những trường nào? Trường nào là khoá chính, trường nào là khoá ngoài?</li>
+  <li>Khoá ngoài idNhacsi của bannhac tham chiếu tới bảng nào, trường nào?</li>
+  <li>Vì sao phải tạo bảng nhacsi trước bảng bannhac?</li>
+  <li>Trong HeidiSQL, khai báo khoá chính bằng thao tác nào?</li>
+  <li>Khoá chống trùng lặp của bannhac là gì? Nó ngăn điều gì?</li>
+  <li>Ở thẻ Foreign keys, ba cột Columns, Reference table, Foreign columns lần lượt nhập gì cho bảng bannhac?</li>
+  <li>Bảng banthuam có mấy khoá ngoài? Kể tên và bảng tham chiếu của từng khoá.</li>
+  <li>Có nên đặt AUTO_INCREMENT cho trường khoá ngoài không? Vì sao?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>idBannhac, tenBannhac, idNhacsi. Khoá chính: idBannhac; khoá ngoài: idNhacsi.</li>
+  <li>Bảng nhacsi, trường idNhacsi (khoá chính của nhacsi).</li>
+  <li>Vì khi khai báo khoá ngoài phải chọn bảng tham chiếu và trường tham chiếu; bảng nhacsi phải có sẵn thì mới chọn được.</li>
+  <li>Nháy chuột phải vào trường, chọn Create new index → PRIMARY.</li>
+  <li>Cặp trường tenBannhac – idNhacsi (UNIQUE). Nó ngăn có hai dòng cùng tên bản nhạc và cùng nhạc sĩ, tức nhập trùng một bản nhạc.</li>
+  <li>Columns: idNhacsi; Reference table: nhacsi; Foreign columns: idNhacsi.</li>
+  <li>Hai khoá ngoài: idBannhac tham chiếu bannhac(idBannhac); idCasi tham chiếu casi(idCasi).</li>
+  <li>Không. Giá trị khoá ngoài phải là giá trị đã có trong bảng tham chiếu, không được tự sinh ra.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai19.html">← Bài 19. Thực hành tạo lập cơ sở dữ liệu và các bảng</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 20 ›</a>
+  <a href="tin11-bai21.html">Bài 21. Thực hành cập nhật và truy xuất dữ liệu các bảng →</a>
+</nav>
+</main>
+</body>
+</html>

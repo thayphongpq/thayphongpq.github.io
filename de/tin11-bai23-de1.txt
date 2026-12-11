@@ -1,0 +1,223 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong CSDL mymusic, bảng bannhac(idBannhac, tenBannhac, idNhacsi, idTheloai) chỉ lưu mã nhạc sĩ, tên nhạc sĩ được lưu ở bảng nhacsi(idNhacsi, tenNhacsi). Muốn lập danh sách các bản nhạc kèm tên nhạc sĩ, cách làm đúng là
+A. thêm trường tenNhacsi vào bảng bannhac rồi gõ lại tên nhạc sĩ cho từng bản nhạc.
+*B. viết câu truy vấn ghép bảng bannhac với bảng nhacsi qua trường idNhacsi.
+C. xoá bảng nhacsi rồi chép dữ liệu của nó sang bảng bannhac.
+D. sắp xếp bảng bannhac theo trường idNhacsi.
+Lời giải: idNhacsi trong bannhac là khoá ngoài tham chiếu tới nhacsi, nên ghép hai bảng bằng INNER JOIN … ON bannhac.idNhacsi = nhacsi.idNhacsi là lấy được tên nhạc sĩ. Thêm trường tenNhacsi vào bannhac sẽ gây dư thừa dữ liệu; sắp xếp không làm xuất hiện tên nhạc sĩ.
+
+Câu 2. Trong câu truy vấn SQL, mệnh đề nào dùng để ghép hai bảng có liên kết với nhau?
+*A. INNER JOIN … ON …
+B. GROUP BY …
+C. ORDER BY …
+D. WHERE … LIKE …
+Lời giải: INNER JOIN … ON … ghép các dòng của hai bảng thoả điều kiện sau ON. ORDER BY dùng để sắp xếp, GROUP BY để gộp nhóm, WHERE để lọc.
+
+Câu 3. Trong câu truy vấn `SELECT bannhac.tenBannhac, nhacsi.tenNhacsi FROM bannhac INNER JOIN nhacsi ON …;` điều kiện ghép đúng là
+*A. `bannhac.idNhacsi = nhacsi.idNhacsi`
+B. `bannhac.idBannhac = nhacsi.idNhacsi`
+C. `bannhac.tenBannhac = nhacsi.tenNhacsi`
+D. `bannhac.idNhacsi = nhacsi.tenNhacsi`
+Lời giải: Điều kiện ghép là khoá ngoài idNhacsi của bannhac bằng khoá chính idNhacsi của nhacsi. Ghép mã bản nhạc với mã nhạc sĩ hay ghép các trường tên với nhau đều cho kết quả sai.
+
+Câu 4. Điều kiện sau ON khi ghép hai bảng có liên kết thường có dạng
+A. khoá chính của bảng này bằng khoá chính của một bảng bất kì.
+B. trường tên của bảng này bằng trường tên của bảng kia.
+*C. khoá ngoài của một bảng bằng khoá chính của bảng mà nó tham chiếu.
+D. khoá ngoài của một bảng bằng một hằng số cho trước.
+Lời giải: Liên kết giữa hai bảng thể hiện qua khoá ngoài, khoá ngoài tham chiếu tới khoá chính của bảng kia; vì vậy điều kiện ghép là khoá ngoài = khoá chính được tham chiếu.
+
+Câu 5. Trong HeidiSQL, câu truy vấn SELECT được soạn thảo và chạy ở
+A. thẻ Máy chủ (Host).
+B. thẻ Bảng (Table).
+*C. thẻ Truy vấn (Query).
+D. hộp thoại Export database as SQL.
+Lời giải: Chọn CSDL rồi mở thẻ Truy vấn (Query), gõ câu lệnh vào ô soạn thảo và chạy; kết quả hiện ở vùng phía dưới.
+
+Câu 6. Sau khi gõ xong câu truy vấn trong HeidiSQL, để chạy câu truy vấn ta nháy nút ► hoặc nhấn phím
+*A. F9.
+B. F5.
+C. F1.
+D. F12.
+Lời giải: Nút ► (Thực hiện) tương ứng với phím F9. Phím F5 dùng để làm mới hiển thị.
+
+Câu 7. Chạy câu lệnh sau trong MySQL thì bị báo lỗi:
+```sql
+SELECT idNhacsi, tenBannhac, tenNhacsi
+FROM bannhac INNER JOIN nhacsi
+ON bannhac.idNhacsi = nhacsi.idNhacsi;
+```
+Nguyên nhân là
+A. câu lệnh thiếu mệnh đề WHERE.
+B. câu SELECT không được lấy quá hai trường khi ghép bảng.
+C. bảng nhacsi không có trường tenNhacsi.
+*D. trường idNhacsi có ở cả hai bảng nên không rõ phải lấy trường của bảng nào.
+Lời giải: Cả bannhac và nhacsi đều có trường idNhacsi; viết idNhacsi không kèm tên bảng thì MySQL báo lỗi trường không rõ ràng (ambiguous). Sửa thành bannhac.idNhacsi hoặc nhacsi.idNhacsi.
+
+Câu 8. Muốn cột bannhac.idNhacsi hiện trong kết quả truy vấn với tên idNS_BN, ta viết trong danh sách trường của SELECT là
+*A. `bannhac.idNhacsi AS idNS_BN`
+B. `bannhac.idNhacsi IS idNS_BN`
+C. `bannhac.idNhacsi = idNS_BN`
+D. `idNS_BN AS bannhac.idNhacsi`
+Lời giải: Bí danh (alias) được đặt bằng từ khoá AS viết sau tên trường: tên_trường AS bí_danh.
+
+Câu 9. Muốn lấy dữ liệu từ 4 bảng có liên kết trong một câu truy vấn thì sau bảng ở FROM cần thêm bao nhiêu mệnh đề INNER JOIN?
+A. 2.
+*B. 3.
+C. 4.
+D. 5.
+Lời giải: Bảng đầu tiên viết sau FROM, mỗi bảng ghép thêm cần một INNER JOIN … ON …; ghép n bảng cần n − 1 mệnh đề JOIN, với 4 bảng là 3.
+
+Câu 10. Bảng banthuam(idBanthuam, idBannhac, idCasi) của CSDL mymusic có những khoá ngoài nào?
+A. Chỉ idBanthuam.
+B. idBanthuam và idBannhac.
+C. Bảng banthuam không có khoá ngoài.
+*D. idBannhac và idCasi.
+Lời giải: idBanthuam là khoá chính. idBannhac tham chiếu tới bảng bannhac, idCasi tham chiếu tới bảng casi; đó là hai khoá ngoài.
+
+Câu 11. Cho bảng nhacsi gồm các dòng (idNhacsi, tenNhacsi): (1, Văn Cao), (2, Hoàng Việt) và bảng bannhac gồm các dòng (idBannhac, tenBannhac, idNhacsi): (1, Tiến quân ca, 1), (2, Tình ca, 2), (3, Làng tôi, 1). Câu truy vấn sau trả về bao nhiêu dòng?
+```sql
+SELECT bannhac.tenBannhac, nhacsi.tenNhacsi
+FROM bannhac INNER JOIN nhacsi
+ON bannhac.idNhacsi = nhacsi.idNhacsi
+WHERE nhacsi.tenNhacsi = 'Văn Cao';
+```
+A. 1.
+*B. 2.
+C. 3.
+D. 4.
+Lời giải: Văn Cao có idNhacsi = 1; trong bannhac có hai bản nhạc có idNhacsi = 1 là Tiến quân ca và Làng tôi, nên kết quả có 2 dòng.
+
+Câu 12. Khi ghép bảng bannhac với bảng banthuam bằng INNER JOIN theo điều kiện bannhac.idBannhac = banthuam.idBannhac, một bản nhạc chưa có bản thu âm nào sẽ
+*A. không xuất hiện trong kết quả.
+B. xuất hiện trong kết quả với mã bản thu âm bằng 0.
+C. làm câu truy vấn bị báo lỗi.
+D. xuất hiện hai lần trong kết quả.
+Lời giải: INNER JOIN chỉ giữ các cặp dòng thoả điều kiện ghép. Bản nhạc không có dòng nào tương ứng trong banthuam thì không ghép được nên bị bỏ khỏi kết quả.
+
+Câu 13. Thứ tự đúng của các mệnh đề trong một câu truy vấn liên kết có lọc và sắp xếp là
+A. SELECT → FROM → ORDER BY → INNER JOIN … ON … → WHERE.
+B. SELECT → WHERE → FROM … INNER JOIN … ON … → ORDER BY.
+C. FROM … INNER JOIN … ON … → SELECT → ORDER BY → WHERE.
+*D. SELECT → FROM … INNER JOIN … ON … → WHERE → ORDER BY.
+Lời giải: Sau SELECT là FROM cùng các mệnh đề JOIN; điều kiện lọc WHERE viết sau phần JOIN; ORDER BY viết cuối cùng.
+
+Câu 14. Câu truy vấn sau lập danh sách các bản thu âm kèm tên bản nhạc và tên ca sĩ. Cần điền gì vào chỗ trống (……)?
+```sql
+SELECT banthuam.idBanthuam, bannhac.tenBannhac, casi.tenCasi
+FROM banthuam
+INNER JOIN bannhac ON banthuam.idBannhac = bannhac.idBannhac
+INNER JOIN casi ON ……;
+```
+A. `bannhac.idBannhac = casi.idCasi`
+*B. `banthuam.idCasi = casi.idCasi`
+C. `banthuam.idBanthuam = casi.idCasi`
+D. `casi.tenCasi = bannhac.tenBannhac`
+Lời giải: Bảng casi liên kết với banthuam qua khoá ngoài banthuam.idCasi tham chiếu tới khoá chính casi.idCasi.
+
+Câu 15. Trong câu truy vấn có đoạn `FROM banthuam bt INNER JOIN bannhac bn ON bt.idBannhac = bn.idBannhac`, thì bt là
+A. tên của CSDL chứa bảng banthuam.
+B. tên một trường mới được tạo trong bảng banthuam.
+*C. bí danh (tên ngắn) đặt cho bảng banthuam.
+D. một hàm có sẵn của MySQL.
+Lời giải: Tên viết ngay sau tên bảng ở FROM/JOIN (có hoặc không có AS) là bí danh của bảng, giúp câu lệnh ngắn gọn: bt là banthuam, bn là bannhac.
+
+Câu 16. Trong một câu truy vấn đã đặt bí danh bt cho bảng banthuam (viết `FROM banthuam bt`), cách viết nào đúng để lấy trường idBanthuam?
+A. `bt->idBanthuam`
+B. `banthuam.bt`
+C. `idBanthuam.bt`
+*D. `bt.idBanthuam`
+Lời giải: Dùng bí danh thay cho tên bảng theo dạng bí_danh.tên_trường, tức bt.idBanthuam.
+
+Câu 17. Cho các bảng: casi (idCasi, tenCasi): (1, Lê Dung), (2, Thu Hiền); bannhac (idBannhac, tenBannhac): (1, Mùa xuân đầu tiên), (2, Tình ca), (3, Làng tôi); banthuam (idBanthuam, idBannhac, idCasi): (1, 1, 1), (2, 2, 2), (3, 3, 1), (4, 2, 1). Câu truy vấn sau cho kết quả gồm những bản nhạc nào?
+```sql
+SELECT bannhac.tenBannhac
+FROM banthuam
+INNER JOIN bannhac ON banthuam.idBannhac = bannhac.idBannhac
+INNER JOIN casi ON banthuam.idCasi = casi.idCasi
+WHERE casi.tenCasi = 'Lê Dung';
+```
+A. Chỉ Mùa xuân đầu tiên.
+B. Mùa xuân đầu tiên và Làng tôi.
+C. Tình ca.
+*D. Mùa xuân đầu tiên, Làng tôi và Tình ca.
+Lời giải: Lê Dung có idCasi = 1; các bản thu âm có idCasi = 1 là 1, 3, 4 với idBannhac lần lượt 1, 3, 2, tức Mùa xuân đầu tiên, Làng tôi, Tình ca.
+
+Câu 18. Đã có câu truy vấn lập danh sách bản thu âm ghép banthuam với bannhac. Muốn có thêm tên thể loại (tenTheloai ở bảng theloai) của bản nhạc thì cần ghép thêm bảng theloai theo điều kiện
+A. `banthuam.idTheloai = theloai.idTheloai`
+B. `banthuam.idBanthuam = theloai.idTheloai`
+*C. `bannhac.idTheloai = theloai.idTheloai`
+D. `bannhac.idBannhac = theloai.idTheloai`
+Lời giải: Thể loại là thuộc tính của bản nhạc: bảng bannhac có khoá ngoài idTheloai tham chiếu tới theloai. Bảng banthuam không có trường idTheloai.
+
+Câu 19. Sau khi đã ghép đủ các bảng banthuam, bannhac, casi, theloai, muốn chỉ lấy các bản thu âm do ca sĩ Lê Dung thể hiện và thuộc thể loại Nhạc trữ tình thì mệnh đề WHERE đúng là
+A. `WHERE casi.tenCasi = 'Lê Dung' OR theloai.tenTheloai = 'Nhạc trữ tình'`
+*B. `WHERE casi.tenCasi = 'Lê Dung' AND theloai.tenTheloai = 'Nhạc trữ tình'`
+C. `WHERE casi.tenCasi = Lê Dung AND theloai.tenTheloai = Nhạc trữ tình`
+D. `WHERE casi.tenCasi = 'Lê Dung', theloai.tenTheloai = 'Nhạc trữ tình'`
+Lời giải: Hai điều kiện phải cùng thoả nên nối bằng AND; giá trị xâu đặt trong dấu nháy đơn. OR lấy cả bản thu âm chỉ thoả một điều kiện; dấu phẩy không dùng để nối điều kiện.
+
+Câu 20. Bảng bannhac có 7 dòng, bảng nhacsi có 4 dòng. Nếu viết `SELECT * FROM bannhac INNER JOIN nhacsi;` (quên phần ON) thì MySQL vẫn chạy và trả về bao nhiêu dòng?
+A. 4.
+B. 7.
+C. 11.
+*D. 28.
+Lời giải: Không có điều kiện ON, MySQL ghép mỗi dòng của bannhac với mọi dòng của nhacsi: 7 × 4 = 28 dòng. Kết quả này không có ý nghĩa, vì vậy không được quên ON.
+
+Câu 21. Muốn danh sách các bản nhạc kèm tên nhạc sĩ được sắp xếp theo tên nhạc sĩ, ta thêm vào cuối câu truy vấn
+A. `SORT BY nhacsi.tenNhacsi`
+*B. `ORDER BY nhacsi.tenNhacsi`
+C. `GROUP BY nhacsi.tenNhacsi`
+D. `ORDER nhacsi.tenNhacsi`
+Lời giải: Mệnh đề sắp xếp là ORDER BY, viết ở cuối câu truy vấn; mặc định sắp xếp tăng dần.
+
+Câu 22. Trong CSDL mymusic, tên nhạc sĩ chỉ được lưu một lần ở bảng nhacsi, khi cần thì dùng truy vấn liên kết để lấy ra. Lợi ích chính của cách tổ chức này là
+A. câu truy vấn luôn ngắn hơn so với khi lưu tất cả trong một bảng.
+B. không cần đến khoá chính cho các bảng.
+*C. tránh dư thừa dữ liệu; khi sửa tên nhạc sĩ chỉ cần sửa ở một chỗ.
+D. dữ liệu không bao giờ phải cập nhật.
+Lời giải: Nếu ghi tên nhạc sĩ vào từng bản nhạc thì tên bị lặp nhiều lần, sửa sẽ dễ sót, sai lệch. Tách bảng và liên kết qua khoá ngoài giúp tránh dư thừa, giữ dữ liệu nhất quán.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bảng nhacsi (idNhacsi, tenNhacsi) gồm: (1, Văn Cao), (2, Hoàng Việt), (3, Phạm Tuyên). Bảng bannhac (idBannhac, tenBannhac, idNhacsi) gồm: (1, Tiến quân ca, 1), (2, Làng tôi, 1), (3, Tình ca, 2), (4, Mùa xuân đầu tiên, 1). Bạn An chạy câu truy vấn:
+```sql
+SELECT bannhac.tenBannhac, nhacsi.tenNhacsi
+FROM bannhac INNER JOIN nhacsi
+ON bannhac.idNhacsi = nhacsi.idNhacsi
+WHERE nhacsi.tenNhacsi = 'Văn Cao'
+ORDER BY bannhac.tenBannhac;
+```
+a) Điều kiện sau ON ghép khoá ngoài idNhacsi của bannhac với khoá chính idNhacsi của nhacsi. (Đ)
+b) Có thể chuyển mệnh đề WHERE lên trước INNER JOIN mà câu lệnh vẫn đúng. (S)
+c) Kết quả có 3 dòng, đều có tên nhạc sĩ là Văn Cao. (Đ)
+d) Nhạc sĩ Phạm Tuyên xuất hiện ở dòng cuối của kết quả. (S)
+Lời giải: a) Đúng: khoá ngoài = khoá chính được tham chiếu. b) WHERE phải viết sau phần FROM … INNER JOIN … ON …; đặt trước sẽ sai cú pháp. c) Văn Cao (idNhacsi = 1) có Tiến quân ca, Làng tôi, Mùa xuân đầu tiên: 3 dòng. d) Điều kiện WHERE chỉ giữ Văn Cao; Phạm Tuyên chưa có bản nhạc nào trong bảng bannhac nên càng không xuất hiện.
+
+Câu 2. Bạn Bình thực hành Nhiệm vụ “Lập danh sách các bản nhạc với tên bản nhạc và tên tác giả” trong HeidiSQL.
+a) Để lấy tên tác giả, Bình phải thêm trường tenNhacsi vào bảng bannhac rồi nhập tên cho từng bản nhạc. (S)
+b) Bình chọn CSDL mymusic ở cây bên trái rồi mở thẻ Truy vấn để gõ câu lệnh. (Đ)
+c) Nếu viết `SELECT idNhacsi, …` mà không có tên bảng đứng trước thì MySQL tự hiểu là lấy trường của bảng nhacsi. (S)
+d) Sau khi gõ câu lệnh, Bình nhấn F9 (hoặc nút ►) để chạy, kết quả hiện ở vùng bên dưới ô soạn thảo. (Đ)
+Lời giải: a) Không cần sửa bảng; dùng INNER JOIN ghép bannhac với nhacsi qua idNhacsi là lấy được tenNhacsi. b), d) Đúng với các bước thực hành trong HeidiSQL. c) idNhacsi có ở cả hai bảng nên MySQL báo lỗi không rõ ràng (ambiguous), phải viết bannhac.idNhacsi hoặc nhacsi.idNhacsi.
+
+Câu 3. Cho các bảng: casi (idCasi, tenCasi): (1, Lê Dung), (2, Thu Hiền), (3, Trọng Tấn); bannhac (idBannhac, tenBannhac): (1, Tiến quân ca), (2, Tình ca), (3, Làng tôi); banthuam (idBanthuam, idBannhac, idCasi): (1, 2, 1), (2, 2, 2), (3, 1, 3), (4, 3, 1). Xét câu truy vấn:
+```sql
+SELECT bt.idBanthuam, bn.tenBannhac, cs.tenCasi
+FROM banthuam bt
+INNER JOIN bannhac bn ON bt.idBannhac = bn.idBannhac
+INNER JOIN casi cs ON bt.idCasi = cs.idCasi;
+```
+a) Ca sĩ Trọng Tấn không xuất hiện trong kết quả. (S)
+b) Câu truy vấn ghép ba bảng nên dùng hai mệnh đề INNER JOIN. (Đ)
+c) Kết quả có 4 dòng. (Đ)
+d) Bản nhạc Tình ca xuất hiện đúng một lần trong kết quả. (S)
+Lời giải: a) Bản thu âm 3 là Tiến quân ca do Trọng Tấn thể hiện nên Trọng Tấn có trong kết quả. b) Ghép n bảng cần n − 1 JOIN: 3 bảng cần 2 JOIN. c) Mỗi bản thu âm ghép được với đúng một bản nhạc và một ca sĩ nên có 4 dòng. d) Tình ca (idBannhac = 2) có hai bản thu âm (1 và 2) của Lê Dung và Thu Hiền nên xuất hiện hai lần.
+
+Câu 4. Bạn Chi muốn lấy danh sách gồm idBanthuam, tenBannhac, tenTheloai, tenNhacsi, tenCasi của mọi bản thu âm trong CSDL mymusic (các bảng banthuam, bannhac, nhacsi, casi, theloai).
+a) Bảng nhacsi được ghép với bảng bannhac theo điều kiện bannhac.idNhacsi = nhacsi.idNhacsi. (Đ)
+b) Bảng theloai được ghép trực tiếp với banthuam theo điều kiện banthuam.idTheloai = theloai.idTheloai. (S)
+c) Chi phải ghép cả 5 bảng, dùng 4 mệnh đề INNER JOIN. (Đ)
+d) Muốn cột tenNhacsi hiện với tên tenTacgia, Chi viết `tenTacgia AS nhacsi.tenNhacsi`. (S)
+Lời giải: a) Đúng: khoá ngoài idNhacsi của bannhac tham chiếu nhacsi. b) banthuam không có idTheloai; theloai được ghép với bannhac qua bannhac.idTheloai = theloai.idTheloai. c) Năm trường nằm ở năm bảng khác nhau, ghép 5 bảng cần 4 JOIN. d) Viết đúng là nhacsi.tenNhacsi AS tenTacgia (tên trường trước, bí danh sau AS).

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 19. Thực hành tạo lập cơ sở dữ liệu và các bảng – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 19</small>Thực hành tạo lập cơ sở dữ liệu và các bảng</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 91–94.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Tạo lập được một CSDL mới bằng phần mềm HeidiSQL.</li>
+  <li>Tạo lập được bảng, khai báo các trường, kiểu dữ liệu và khoá chính (cũng như khoá cấm trùng lặp) cho bảng.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Việc đầu tiên để làm việc với một CSDL là tạo lập CSDL đó. Ở Bài 18, em đã thiết kế được CSDL âm nhạc gồm các bảng nhacsi, casi, bannhac, banthuam. Theo em, để đưa thiết kế đó vào máy tính bằng HeidiSQL, cần làm những việc gì và theo thứ tự nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Kết nối HeidiSQL với máy chủ MySQL (Bài 17) → <b>tạo CSDL</b> (đặt tên, chọn bộ mã kí tự) → trong CSDL đó <b>tạo từng bảng</b>: đặt tên bảng, thêm các trường với kiểu dữ liệu, khai báo khoá chính (và khoá cấm trùng lặp nếu có) → <b>lưu</b>. Nên tạo trước các bảng không có khoá ngoài (nhacsi, casi); bảng có khoá ngoài (bannhac, banthuam) sẽ tạo ở Bài 20.</p></details></div>
+
+<h2>1. Nhiệm vụ</h2>
+<p><b>Nhiệm vụ.</b> Tạo lập CSDL mới tên là <b>mymusic</b>; khởi tạo bảng <b>nhacsi</b>, khai báo các khoá cho bảng này như thiết kế ở Bài 18:</p>
+<p><b>nhacsi</b>(<u>idNhacsi</u>, tenNhacsi) &nbsp;–&nbsp; idNhacsi: INT, AUTO_INCREMENT, khoá chính; tenNhacsi: VARCHAR(255).</p>
+<div class="bang"><table>
+  <tr><th>Phần việc</th><th>Nội dung</th></tr>
+  <tr><td>1. Tạo lập CSDL mymusic</td><td>Tạo CSDL mới, đặt tên, chọn bộ mã kí tự</td></tr>
+  <tr><td>2a. Khai báo bảng</td><td>Đặt tên bảng, thêm các trường, chọn kiểu dữ liệu và thuộc tính cho trường</td></tr>
+  <tr><td>2b. Khai báo khoá chính</td><td>Chọn trường làm khoá chính (PRIMARY)</td></tr>
+  <tr><td>2c. Lưu kết quả</td><td>Nháy Lưu để HeidiSQL tạo bảng trong CSDL</td></tr>
+</table></div>
+
+<h2>2. Hướng dẫn thực hành</h2>
+<h3>a) Tạo lập CSDL mymusic</h3>
+<p>Mở HeidiSQL và kết nối tới máy chủ MySQL như ở Bài 17, sau đó:</p>
+<p><b>Bước 1:</b> Ở vùng danh sách bên trái, nháy chuột phải vào <b>phiên kết nối</b> (tên phiên, ví dụ Unnamed), chọn <b>Tạo mới</b> (Create new).</p>
+<p><b>Bước 2:</b> Chọn tiếp <b>Cơ sở dữ liệu</b> (Database).</p>
+<p><b>Bước 3:</b> Trong hộp thoại, nhập tên CSDL là <b>mymusic</b> và chọn bộ mã kí tự Unicode 4 byte ở ô đối chiếu (Collation), ví dụ <b>utf8mb4_general_ci</b>, để lưu đúng chữ tiếng Việt có dấu.</p>
+<p><b>Bước 4:</b> Nháy <b>OK</b>. CSDL mymusic xuất hiện trong danh sách bên trái.</p>
+<figure class="hinh"><img src="hinh/tin11-h19-1.svg" width="520" height="300" alt="a) Cây CSDL bên trái của HeidiSQL, phiên Unnamed đang được chọn, có information_schema, mysql, sys. Menu chuột phải hiện ra với các mục Làm mới, Tạo mới, Xuất SQL, Ngắt kết nối; mục Tạo mới được khoanh đỏ và mở menu con gồm Cơ sở dữ liệu (khoanh đỏ), Người dùng. Mũi tên dẫn tới b) hộp thoại Tạo cơ sở dữ liệu: ô Tên là mymusic, ô Đối chiếu (Collation) là utf8mb4_general_ci, nút OK được khoanh đỏ và nút Huỷ."><figcaption>Minh hoạ: tạo CSDL mymusic trong HeidiSQL (sơ đồ giản lược)</figcaption></figure>
+<p>Câu lệnh SQL tương ứng mà HeidiSQL gửi tới máy chủ (xem được ở vùng nhật kí phía dưới):</p>
+<pre><code>CREATE DATABASE mymusic
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;</code></pre>
+<p class="trang-sgk">Ghi chú: utf8mb4 là bộ mã Unicode dùng tối đa 4 byte cho một kí tự; đuôi _ci (case insensitive) nghĩa là khi so sánh không phân biệt chữ hoa, chữ thường. Bộ mã utf8mb4 theo bài giảng trên lớp; kiểu đối chiếu mặc định có thể khác tuỳ phiên bản MySQL. CREATE DATABASE … CHARACTER SET … là cú pháp riêng của MySQL.</p>
+
+<h3>b) Tạo lập bảng nhacsi</h3>
+<p><b>Khai báo bảng, các trường và kiểu dữ liệu:</b></p>
+<p><b>Bước 1:</b> Nháy chuột phải vào CSDL <b>mymusic</b>, chọn <b>Tạo mới</b> → <b>Bảng</b> (Table).</p>
+<p><b>Bước 2:</b> Ở vùng làm việc chính (thẻ Bảng), nhập tên bảng là <b>nhacsi</b> vào ô <b>Tên</b>.</p>
+<p><b>Bước 3:</b> Ở phần <b>Các cột</b>, nháy nút <b>Thêm</b> (Add) để thêm một trường. Nhập tên trường, chọn kiểu dữ liệu và thuộc tính cho trường:</p>
+<div class="bang"><table>
+  <tr><th>Tên trường</th><th>Kiểu dữ liệu</th><th>Độ dài</th><th>Cho phép NULL</th><th>Mặc định</th></tr>
+  <tr><td>idNhacsi</td><td>INT</td><td></td><td>không đánh dấu</td><td><b>AUTO_INCREMENT</b></td></tr>
+  <tr><td>tenNhacsi</td><td>VARCHAR</td><td>255</td><td>không đánh dấu</td><td>(không mặc định)</td></tr>
+</table></div>
+<p>Thêm xong trường idNhacsi thì nháy <b>Thêm</b> lần nữa để thêm trường tenNhacsi.</p>
+
+<p><b>Khai báo khoá chính:</b></p>
+<p><b>Bước 4:</b> Nháy chuột phải vào trường được chọn làm khoá chính (<b>idNhacsi</b>), chọn <b>Create new index</b> (tạo chỉ mục mới) rồi chọn <b>PRIMARY</b>. Bên cạnh tên trường xuất hiện biểu tượng chìa khoá, phần Chỉ mục ghi PRIMARY KEY.</p>
+<p>Muốn khai báo <b>khoá cấm trùng lặp</b> cho một trường (hoặc một nhóm trường đã chọn), cũng làm như vậy nhưng chọn <b>UNIQUE</b> thay cho PRIMARY.</p>
+
+<p><b>Lưu kết quả:</b></p>
+<p><b>Bước 5:</b> Nháy nút <b>Lưu</b> (Save) để lưu lại các khai báo. Bảng nhacsi xuất hiện trong CSDL mymusic ở vùng danh sách bên trái.</p>
+<figure class="hinh"><img src="hinh/tin11-h19-2.svg" width="520" height="330" alt="Thẻ Bảng: nhacsi trong HeidiSQL. Ô Tên là nhacsi; phần Chỉ mục ghi PRIMARY KEY (idNhacsi). Hàng nút của phần Các cột: Thêm (khoanh đỏ), Xoá, lên, xuống. Lưới các cột có tiêu đề: số thứ tự, Tên, Kiểu dữ liệu, Độ dài, Không dấu, Cho NULL, Mặc định. Dòng 1: biểu tượng khoá, idNhacsi, INT, Mặc định AUTO_INCREMENT. Dòng 2: tenNhacsi, VARCHAR, độ dài 255, không mặc định. Menu chuột phải có Thêm cột, Create new index (khoanh đỏ), Xoá cột; menu con gồm PRIMARY (khoanh đỏ), KEY, UNIQUE. Góc dưới bên phải là nút Lưu (khoanh đỏ) và Bỏ qua."><figcaption>Minh hoạ: khai báo bảng nhacsi và khoá chính trong HeidiSQL (sơ đồ giản lược)</figcaption></figure>
+<p>Câu lệnh SQL tương ứng (có thể xem ở thẻ <b>CREATE code</b> – mã CREATE – của bảng):</p>
+<pre><code>CREATE TABLE nhacsi (
+  idNhacsi  INT NOT NULL AUTO_INCREMENT,
+  tenNhacsi VARCHAR(255) NOT NULL,
+  PRIMARY KEY (idNhacsi)
+);</code></pre>
+<p class="trang-sgk">Ghi chú: HeidiSQL tự sinh câu lệnh có thêm dấu `…` quanh tên và phần COLLATE; ở đây viết gọn. AUTO_INCREMENT là cú pháp của MySQL. Các hình là sơ đồ giản lược do trang web vẽ; tên mục có thể khác đôi chút tuỳ phiên bản HeidiSQL.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Tạo CSDL: chuột phải vào phiên kết nối → Tạo mới → Cơ sở dữ liệu → nhập tên, chọn bộ mã (utf8mb4) → OK.</li>
+  <li>Tạo bảng: chuột phải vào CSDL → Tạo mới → Bảng → nhập tên bảng → Thêm các trường (tên, kiểu dữ liệu, thuộc tính) → chuột phải vào trường khoá → Create new index → PRIMARY (hoặc UNIQUE) → Lưu.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Quên nháy <b>Lưu</b>: bảng chưa được tạo; chuyển sang việc khác thì HeidiSQL hỏi có lưu thay đổi không.</li>
+  <li>Đặt AUTO_INCREMENT cho trường chưa phải khoá: MySQL báo lỗi khi lưu, vì trường tự tăng phải là một khoá. Hãy khai báo PRIMARY cho idNhacsi rồi Lưu lại.</li>
+  <li>Để bộ mã không phải Unicode (ví dụ latin1): tên tiếng Việt có dấu bị lỗi thành dấu hỏi. Chọn bộ mã utf8mb4 ngay khi tạo CSDL.</li>
+  <li>Đặt tên CSDL, bảng, trường có dấu hoặc khoảng trắng (ví dụ “nhạc sĩ”): dễ gây lỗi khi viết câu truy vấn. Dùng tên không dấu, không khoảng trắng như nhacsi, tenNhacsi.</li>
+</ul></div>
+
+<h2>3. Luyện tập</h2>
+<p>Khai báo tạo lập bảng <b>casi</b> như thiết kế ở Bài 18.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li>Nháy chuột phải vào CSDL mymusic → Tạo mới → Bảng; nhập tên bảng <b>casi</b>.</li>
+  <li>Nháy Thêm, khai báo trường <b>idCasi</b>: kiểu INT, Mặc định AUTO_INCREMENT.</li>
+  <li>Nháy Thêm, khai báo trường <b>tenCasi</b>: kiểu VARCHAR, độ dài 255.</li>
+  <li>Chuột phải vào idCasi → Create new index → PRIMARY.</li>
+  <li>Nháy Lưu.</li>
+</ol>
+<pre><code>CREATE TABLE casi (
+  idCasi  INT NOT NULL AUTO_INCREMENT,
+  tenCasi VARCHAR(255) NOT NULL,
+  PRIMARY KEY (idCasi)
+);</code></pre></details>
+
+<h2>4. Vận dụng</h2>
+<p>Hãy lập CSDL quản lí tên các quận/huyện, tỉnh/thành phố của Việt Nam (theo thiết kế ở phần Vận dụng của Bài 18). Tạo bảng tỉnh/thành phố.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li>Chuột phải vào phiên kết nối → Tạo mới → Cơ sở dữ liệu; đặt tên <b>mylist</b>, bộ mã utf8mb4 → OK.</li>
+  <li>Chuột phải vào mylist → Tạo mới → Bảng; tên bảng <b>tinh</b>.</li>
+  <li>Thêm trường <b>idTinh</b> (INT, AUTO_INCREMENT) và <b>tenTinh</b> (VARCHAR, 255).</li>
+  <li>Chuột phải vào idTinh → Create new index → PRIMARY. Vì tên tỉnh không trùng nhau, có thể chuột phải vào tenTinh → Create new index → UNIQUE.</li>
+  <li>Nháy Lưu.</li>
+</ol>
+<pre><code>CREATE DATABASE mylist
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+USE mylist;
+CREATE TABLE tinh (
+  idTinh  INT NOT NULL AUTO_INCREMENT,
+  tenTinh VARCHAR(255) NOT NULL,
+  PRIMARY KEY (idTinh),
+  UNIQUE (tenTinh)
+);</code></pre>
+<p>Bảng quận/huyện có khoá ngoài idTinh tham chiếu tới bảng tinh, nên sẽ tạo ở Bài 20 (tạo lập các bảng có khoá ngoài).</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Muốn tạo CSDL mới trong HeidiSQL, nháy chuột phải vào đâu và chọn những mục nào?</li>
+  <li>Khi tạo CSDL mymusic, vì sao chọn bộ mã utf8mb4?</li>
+  <li>Muốn tạo bảng nhacsi trong CSDL mymusic, nháy chuột phải vào đâu?</li>
+  <li>Nút nào dùng để thêm một trường vào bảng?</li>
+  <li>Khai báo kiểu dữ liệu và thuộc tính cho trường idNhacsi, tenNhacsi như thế nào?</li>
+  <li>Nêu các thao tác khai báo khoá chính cho trường idNhacsi.</li>
+  <li>Muốn khai báo khoá cấm trùng lặp thì chọn mục nào thay cho PRIMARY?</li>
+  <li>Sau khi khai báo xong các trường và khoá, phải làm gì để bảng được tạo?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Nháy chuột phải vào phiên kết nối ở vùng danh sách bên trái → Tạo mới → Cơ sở dữ liệu.</li>
+  <li>utf8mb4 là bộ mã Unicode 4 byte, lưu được đúng chữ tiếng Việt có dấu (tên nhạc sĩ, ca sĩ, bản nhạc).</li>
+  <li>Nháy chuột phải vào CSDL mymusic → Tạo mới → Bảng.</li>
+  <li>Nút Thêm (Add) ở phần Các cột.</li>
+  <li>idNhacsi: kiểu INT, Mặc định AUTO_INCREMENT; tenNhacsi: kiểu VARCHAR, độ dài 255.</li>
+  <li>Nháy chuột phải vào trường idNhacsi → Create new index → PRIMARY.</li>
+  <li>Chọn UNIQUE.</li>
+  <li>Nháy nút Lưu.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai18.html">← Bài 18. Thực hành xác định cấu trúc bảng và các trường khoá</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 19 ›</a>
+  <a href="tin11-bai20.html">Bài 20. Thực hành tạo lập các bảng có khoá ngoài →</a>
+</nav>
+</main>
+</body>
+</html>

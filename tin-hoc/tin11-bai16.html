@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 16. Công việc quản trị cơ sở dữ liệu – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 5. Hướng nghiệp với tin học</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 16</small>Công việc quản trị cơ sở dữ liệu</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 77–80, và bài giảng của thầy. Đây là bài của Chủ đề 5. Hướng nghiệp với tin học.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết được nghề quản trị CSDL: công việc chính, những kiến thức, kĩ năng và phẩm chất cần có, nơi đào tạo và nhu cầu nhân lực của xã hội.</li>
+  <li>Tìm kiếm, khai thác và trao đổi được thông tin hướng nghiệp liên quan đến nghề quản trị CSDL.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Trong các tổ chức, những CSDL phục vụ công tác quản lí có thể rất lớn, gồm nhiều bảng với các mối quan hệ phức tạp, và không phải nhân viên nào cũng hiểu hết. Vậy cần làm gì để CSDL luôn vận hành ổn định, sẵn sàng phục vụ khai thác? Có cần những cán bộ chuyên trách việc quản trị CSDL không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Cần. Phải có người chuyên trách để: cài đặt và nâng cấp phần mềm; theo dõi các bảng và quan hệ giữa các bảng, giữ cho dữ liệu đúng và nhất quán; sao lưu dữ liệu định kì, phân quyền, bảo mật; phát hiện và xử lí sự cố; điều chỉnh CSDL khi tổ chức có yêu cầu mới; hướng dẫn nhân viên khai thác CSDL. Người làm những việc đó là <b>nhà quản trị CSDL</b>.</p></details></div>
+
+<h2>1. Nhà quản trị cơ sở dữ liệu</h2>
+<div class="hoat-dong"><b>Hoạt động 1. Công việc quản trị CSDL.</b> Quản trị là hoạt động hỗ trợ, đi song song với một hoạt động cơ bản (hoạt động chính) để hoạt động đó đạt hiệu quả. Ví dụ, trong làm phần mềm, quản trị dự án phải điều phối nhân lực, thiết bị, tài chính, theo dõi tiến độ và chất lượng để sản phẩm đạt yêu cầu, chi phí hợp lí, đúng thời hạn. Nếu hoạt động cơ bản là khai thác CSDL cho các ứng dụng tin học thì quản trị CSDL cần làm những công việc gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<ul>
+  <li>Cài đặt và cập nhật các hệ QTCSDL.</li>
+  <li>Tạo lập và điều chỉnh CSDL.</li>
+  <li>Bảo đảm tài nguyên cho các hoạt động khai thác CSDL.</li>
+  <li>Bảo đảm an toàn, bảo mật.</li>
+</ul></details></div>
+
+<p><b>Quản trị CSDL</b> là các hoạt động nhằm bảo đảm cho việc sử dụng CSDL được <b>thông suốt, an toàn và hiệu quả</b>, bảo đảm CSDL luôn ở trạng thái <b>sẵn sàng</b> khi cần khai thác. Người thực hiện các hoạt động đó gọi là <b>nhà quản trị CSDL</b> (tiếng Anh: database administrator, viết tắt DBA).</p>
+<figure class="hinh"><img src="hinh/tin11-h16-1.svg" width="520" height="322" alt="Hình bầu dục ở giữa ghi Nhà quản trị CSDL (DBA). Năm khung xung quanh nối với hình bầu dục bằng nét đứt: cài đặt, cập nhật hệ QTCSDL; tạo lập và điều chỉnh CSDL; bảo đảm tài nguyên cho khai thác CSDL; bảo đảm an toàn, bảo mật; nghiên cứu, tư vấn các vấn đề về CSDL."><figcaption>Hình 16.1. Các công việc chính của nhà quản trị CSDL (hình do trang web vẽ)</figcaption></figure>
+<p>Các công việc chính của nhà quản trị CSDL:</p>
+<div class="bang"><table>
+  <tr><th>Công việc</th><th>Cụ thể</th></tr>
+  <tr><td><b>Cài đặt và cập nhật hệ QTCSDL</b></td><td>Chọn, cài đặt hệ QTCSDL (như MySQL), thiết lập các thông số; cập nhật phiên bản mới, các bản vá lỗi.</td></tr>
+  <tr><td><b>Tạo lập và điều chỉnh CSDL</b></td><td>Tạo CSDL, các bảng, khoá theo thiết kế; điều chỉnh cấu trúc khi yêu cầu quản lí thay đổi.</td></tr>
+  <tr><td><b>Bảo đảm tài nguyên</b> cho các hoạt động khai thác CSDL</td><td>Bảo đảm đủ dung lượng lưu trữ, năng lực máy chủ, đường truyền mạng để CSDL hoạt động nhanh, ổn định; theo dõi hiệu năng.</td></tr>
+  <tr><td><b>Bảo đảm an toàn, bảo mật</b></td><td>Tạo tài khoản, phân quyền (Bài 15); giám sát, ghi nhật kí; sao lưu định kì, khôi phục dữ liệu khi có sự cố.</td></tr>
+  <tr><td>Nghiên cứu, tư vấn</td><td>Tìm hiểu công nghệ mới, tư vấn các vấn đề liên quan đến CSDL cho tổ chức (theo bài giảng của thầy).</td></tr>
+</table></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Kể ra các nội dung quản trị CSDL.</li>
+  <li>Trong ba nhóm đối tượng: những người làm phần mềm, những người sử dụng phần mềm quản lí và những người quản trị CSDL, ai là người chịu trách nhiệm chính mỗi công việc sau đây: cập nhật dữ liệu, thiết kế dữ liệu, sao lưu dữ liệu?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Cài đặt và cập nhật các hệ QTCSDL; tạo lập và điều chỉnh CSDL; bảo đảm tài nguyên cho các hoạt động khai thác CSDL; bảo đảm an toàn, bảo mật (bài giảng nêu thêm: nghiên cứu, tư vấn các vấn đề liên quan đến CSDL).</p>
+<div class="bang"><table>
+  <tr><th>Nhóm đối tượng</th><th>Chịu trách nhiệm chính</th></tr>
+  <tr><td>Người làm phần mềm</td><td>Thiết kế dữ liệu</td></tr>
+  <tr><td>Người sử dụng phần mềm quản lí</td><td>Cập nhật dữ liệu</td></tr>
+  <tr><td>Người quản trị CSDL</td><td>Sao lưu dữ liệu</td></tr>
+</table></div></details>
+<figure class="hinh"><img src="hinh/tin11-h16-2.svg" width="520" height="166" alt="Ba cột. Người làm phần mềm: thiết kế dữ liệu, xác định bảng, trường, khoá. Người sử dụng phần mềm: cập nhật dữ liệu, thêm, sửa, xoá hằng ngày. Nhà quản trị CSDL: sao lưu dữ liệu, định kì, khôi phục khi cần."><figcaption>Hình 16.2. Ba nhóm đối tượng và công việc chịu trách nhiệm chính</figcaption></figure>
+
+<h2>2. Phẩm chất và năng lực của nhà quản trị cơ sở dữ liệu</h2>
+<div class="hoat-dong"><b>Hoạt động 2. Kiến thức, kĩ năng và phẩm chất.</b> 1. Căn cứ vào các công việc cần làm để quản trị CSDL, em hãy đề xuất những kiến thức, kĩ năng và phẩm chất cần có của nhà quản trị CSDL. 2. Có thể học những kiến thức và rèn luyện những kĩ năng đó ở đâu?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>1. Cài đặt hệ QTCSDL cần hiểu hệ điều hành, phần cứng; tạo lập CSDL cần hiểu mô hình dữ liệu, thiết kế CSDL và SQL; bảo đảm tài nguyên, an toàn cần hiểu mạng máy tính, bảo mật. Về phẩm chất: dữ liệu rất quan trọng nên phải cẩn thận, tỉ mỉ, có trách nhiệm cao; sự cố có thể xảy ra bất cứ lúc nào nên phải bình tĩnh, biết phân tích và giải quyết vấn đề.</p>
+<p>2. Học ở các trường đại học, cao đẳng có ngành liên quan; các khoá học cấp chứng chỉ ở trung tâm đào tạo; khoá học trực tuyến; tự học qua tài liệu và thực hành trên các hệ QTCSDL; rèn luyện trong môi trường công việc thực tế.</p></details></div>
+
+<h3>a) Kiến thức và năng lực chuyên môn</h3>
+<ul>
+  <li>Có kiến thức về CSDL, hiểu các mô hình CSDL (đặc biệt là mô hình quan hệ).</li>
+  <li>Sử dụng thành thạo các hệ QTCSDL (cài đặt, thiết lập thông số,...).</li>
+  <li>Thành thạo ngôn ngữ truy vấn SQL – công cụ làm việc hằng ngày của nhà quản trị.</li>
+  <li>Hiểu biết về thiết kế CSDL.</li>
+  <li>Hiểu biết về hệ điều hành, mạng máy tính, phần cứng máy tính.</li>
+</ul>
+<h3>b) Kĩ năng và phẩm chất</h3>
+<ul>
+  <li>Cẩn thận, tỉ mỉ, kiên trì, ham học hỏi; có tinh thần trách nhiệm cao (một thao tác sai có thể làm mất dữ liệu của cả tổ chức).</li>
+  <li>Khả năng phân tích và giải quyết vấn đề (phát hiện và xử lí sự cố).</li>
+  <li>Khả năng giao tiếp và làm việc nhóm (phối hợp với người làm phần mềm, người sử dụng).</li>
+  <li>Khả năng tự học, tự tìm kiếm thông tin để nắm bắt công nghệ mới.</li>
+  <li>Khả năng ngoại ngữ, nhất là tiếng Anh (tài liệu, phần mềm, chứng chỉ phần lớn bằng tiếng Anh).</li>
+</ul>
+<h3>c) Học quản trị CSDL ở đâu?</h3>
+<p>Kiến thức về quản trị CSDL được đào tạo bài bản ở các trường đại học, cao đẳng trong những ngành như: <b>Công nghệ thông tin</b>, <b>Hệ thống thông tin</b>, <b>Kĩ thuật phần mềm</b>, <b>Tin học quản lí</b> (Hệ thống thông tin quản lí), <b>Khoa học dữ liệu</b>,... Ngoài ra có các khoá học lấy <b>chứng chỉ quản trị CSDL</b> ở các trung tâm đào tạo, kể cả chứng chỉ của các hãng phần mềm lớn (Oracle, Microsoft, IBM,...).</p>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Hãy kể ra các phẩm chất và năng lực cần có của một nhà quản trị CSDL.</li>
+  <li>Cần làm gì để có các kiến thức và kĩ năng cần thiết về quản trị CSDL?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Có kiến thức về CSDL, sử dụng thành thạo hệ QTCSDL; thành thạo SQL; hiểu biết về thiết kế CSDL; hiểu biết về hệ điều hành, mạng máy tính, phần cứng; cẩn thận, tỉ mỉ, kiên trì, ham học hỏi, có trách nhiệm; khả năng phân tích và giải quyết vấn đề; giao tiếp và làm việc nhóm; tự học, tự tìm kiếm thông tin; ngoại ngữ.</p>
+<p>2. Học bài bản ở các cơ sở đào tạo chuyên ngành (đại học, cao đẳng, trung tâm đào tạo); rèn luyện kĩ năng trong các khoá học nghề nghiệp về quản trị CSDL, về các hệ QTCSDL cụ thể; tự thực hành nhiều và rèn luyện trong môi trường công việc thực tế. Ngay từ lớp 11, em có thể bắt đầu bằng các bài thực hành MySQL, HeidiSQL ở Chủ đề 6.</p></details>
+
+<h2>3. Cơ hội việc làm</h2>
+<div class="hoat-dong"><b>Hoạt động 3. Tìm hiểu nhu cầu tuyển dụng.</b> Em hãy dùng cụm từ khoá “tuyển dụng quản trị cơ sở dữ liệu” để tìm kiếm thông tin trên mạng. Hãy cho biết những ngành, những loại cơ quan, doanh nghiệp nào đang cần tuyển, họ yêu cầu những gì.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Có thể thử thêm các từ khoá: “tuyển dụng DBA”, “database administrator”, “chuyên viên quản trị cơ sở dữ liệu”, kèm tên ngành (ngân hàng, viễn thông, thương mại điện tử) hoặc tên tỉnh, thành phố. Các tin tuyển dụng thường đến từ ngân hàng, công ti tài chính, bảo hiểm, công ti phần mềm, viễn thông, thương mại điện tử, bệnh viện, cơ quan nhà nước. Yêu cầu hay gặp: tốt nghiệp ngành CNTT hoặc gần; thành thạo SQL và một hệ QTCSDL cụ thể (MySQL, SQL Server, Oracle, PostgreSQL); biết sao lưu, phục hồi, phân quyền, tối ưu hiệu năng; có kinh nghiệm; đọc hiểu tài liệu tiếng Anh; có chứng chỉ là lợi thế.</p>
+<p>Khi đọc tin tuyển dụng, em nên ưu tiên trang chính thức của doanh nghiệp hoặc các trang việc làm uy tín, cảnh giác với tin đòi nộp tiền trước.</p></details></div>
+<p>Nhu cầu nhân lực về quản trị CSDL <b>ngày càng tăng</b> vì:</p>
+<ul>
+  <li>Cách mạng công nghiệp lần thứ tư và <b>chuyển đổi số</b>: hoạt động của các tổ chức, doanh nghiệp đang dần được tin học hoá, hầu như tổ chức nào cũng có CSDL cần quản trị.</li>
+  <li>Các CSDL ngày càng <b>lớn và phức tạp</b> (sàn thương mại điện tử, mạng xã hội, ngân hàng, tổ chức tài chính,...), yêu cầu bảo mật ngày càng cao nên rất cần người quản trị chuyên nghiệp.</li>
+</ul>
+
+<p><b>Câu hỏi.</b> Tại sao nhu cầu nhân lực về quản trị CSDL ngày một tăng?</p>
+<details class="goi-y"><summary>Đáp án</summary><p>Vì cuộc Cách mạng công nghiệp 4.0 và chuyển đổi số khiến hoạt động của các tổ chức, doanh nghiệp dần được tin học hoá, ngày càng nhiều tổ chức dùng CSDL; đồng thời các CSDL lớn và phức tạp (sàn thương mại điện tử, mạng xã hội, ngân hàng, tài chính,...) cùng yêu cầu bảo mật cao đòi hỏi phải có người quản trị chuyên nghiệp.</p></details>
+
+<div class="ghi-nho"><ul>
+  <li>Quản trị CSDL là các hoạt động bảo đảm cho việc sử dụng CSDL thông suốt, an toàn, hiệu quả, CSDL luôn sẵn sàng khi cần. Nhà quản trị CSDL làm các việc: cài đặt, cập nhật hệ QTCSDL; tạo lập, điều chỉnh CSDL; bảo đảm tài nguyên; bảo đảm an toàn, bảo mật.</li>
+  <li>Nhà quản trị CSDL cần kiến thức về CSDL, hệ QTCSDL, SQL, thiết kế CSDL, hệ điều hành, mạng, phần cứng; cần cẩn thận, trách nhiệm, biết giải quyết vấn đề, làm việc nhóm, tự học và giỏi ngoại ngữ.</li>
+  <li>Có thể học ở các ngành Công nghệ thông tin, Hệ thống thông tin, Tin học quản lí, Khoa học dữ liệu,... và các khoá học chứng chỉ. Nhu cầu nhân lực ngày càng tăng do chuyển đổi số.</li>
+</ul></div>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Hãy tìm danh sách ít nhất 5 trường đại học có đào tạo CSDL hay tin học quản lí.</li>
+  <li>Hãy tìm một số địa chỉ cung cấp các dịch vụ đào tạo để cấp chứng chỉ về CSDL của các công ty như IBM, Oracle, Microsoft.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Tìm với từ khoá “ngành hệ thống thông tin”, “ngành hệ thống thông tin quản lí”, “ngành khoa học dữ liệu” kèm chữ “tuyển sinh”, rồi đọc trang tuyển sinh chính thức của trường. Một số trường thầy nêu trong bài giảng: Trường Đại học Bách khoa Hà Nội; Trường Đại học Công nghệ Thông tin – Đại học Quốc gia TP. Hồ Chí Minh; Trường Đại học Kinh tế Quốc dân; Trường Đại học Đông Á; Trường Đại học Kinh tế – Đại học Đà Nẵng. Ở khu vực đồng bằng sông Cửu Long, em có thể tìm hiểu thêm Trường Đại học Cần Thơ (có các ngành Hệ thống thông tin, Công nghệ thông tin).</p>
+<p>2. Tìm với từ khoá “chứng chỉ Oracle Database”, “chứng chỉ Microsoft SQL Server / Azure Database”, “chứng chỉ IBM Db2”. Bài giảng của thầy nêu ví dụ: Trung tâm Tin học – Trường Đại học Khoa học Tự nhiên (ĐHQG TP. Hồ Chí Minh), FUNiX (FPT), iPMAC. Thông tin khoá học, học phí thay đổi theo thời gian, em cần xem trên trang chính thức của từng nơi.</p>
+<p class="trang-sgk">Danh sách chỉ là ví dụ để em bắt đầu tìm hiểu, không phải bảng xếp hạng hay lời giới thiệu chính thức.</p></details>
+
+<h2>5. Vận dụng</h2>
+<ol>
+  <li>Hãy tìm ba địa chỉ tuyển dụng nhà quản trị CSDL trong ngành ngân hàng.</li>
+  <li>Hãy tìm ba địa chỉ tuyển dụng nhà quản trị CSDL trong các công ty tin học.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Tìm với từ khoá “tuyển dụng quản trị cơ sở dữ liệu ngân hàng”, “tuyển dụng DBA ngân hàng”, “tuyển dụng database administrator công ty phần mềm”. Mở trang tuyển dụng chính thức (mục “Tuyển dụng”, “Cơ hội nghề nghiệp”) trên website của ngân hàng hoặc công ti. Với mỗi địa chỉ, ghi lại: tên đơn vị, vị trí tuyển, nơi làm việc, yêu cầu về bằng cấp, kĩ năng (SQL, hệ QTCSDL nào), kinh nghiệm, ngoại ngữ. So sánh các yêu cầu đó với phần 2 của bài để thấy mình cần chuẩn bị những gì.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Quản trị CSDL là gì? Người thực hiện gọi là gì?</li>
+  <li>Kể bốn công việc chính của nhà quản trị CSDL theo SGK.</li>
+  <li>Việc sao lưu dữ liệu định kì thuộc công việc nào của nhà quản trị CSDL?</li>
+  <li>Trong ba nhóm người làm phần mềm, người sử dụng phần mềm quản lí, người quản trị CSDL, ai chịu trách nhiệm chính việc thiết kế dữ liệu? Việc cập nhật dữ liệu hằng ngày?</li>
+  <li>Vì sao nhà quản trị CSDL phải thành thạo SQL?</li>
+  <li>Kể ba kĩ năng, phẩm chất cần có của nhà quản trị CSDL. Vì sao cần ngoại ngữ?</li>
+  <li>Kể ba ngành học ở đại học liên quan đến quản trị CSDL.</li>
+  <li>Nêu hai lí do khiến nhu cầu nhân lực quản trị CSDL ngày một tăng.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Là các hoạt động bảo đảm cho việc sử dụng CSDL thông suốt, an toàn, hiệu quả, CSDL luôn sẵn sàng khi cần. Người thực hiện là nhà quản trị CSDL (DBA).</li>
+  <li>Cài đặt và cập nhật hệ QTCSDL; tạo lập và điều chỉnh CSDL; bảo đảm tài nguyên cho các hoạt động khai thác CSDL; bảo đảm an toàn, bảo mật.</li>
+  <li>Bảo đảm an toàn, bảo mật.</li>
+  <li>Thiết kế dữ liệu: người làm phần mềm. Cập nhật dữ liệu: người sử dụng phần mềm quản lí.</li>
+  <li>Vì SQL là ngôn ngữ để tạo lập, điều chỉnh CSDL, cập nhật, truy xuất dữ liệu và cấp, thu hồi quyền – đúng các việc nhà quản trị làm hằng ngày; SQL lại được hầu hết các hệ QTCSDL hỗ trợ.</li>
+  <li>Ví dụ: cẩn thận, tỉ mỉ, có trách nhiệm; phân tích và giải quyết vấn đề; tự học; giao tiếp, làm việc nhóm. Cần ngoại ngữ vì tài liệu, phần mềm, chứng chỉ phần lớn bằng tiếng Anh và công nghệ thay đổi nhanh.</li>
+  <li>Công nghệ thông tin; Hệ thống thông tin; Tin học quản lí (Hệ thống thông tin quản lí); Khoa học dữ liệu (chọn ba).</li>
+  <li>Chuyển đổi số làm hoạt động của các tổ chức, doanh nghiệp dần được tin học hoá; các CSDL ngày càng lớn, phức tạp (thương mại điện tử, mạng xã hội, ngân hàng) cần người quản trị.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai15.html">← Bài 15. Bảo mật và an toàn hệ cơ sở dữ liệu</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 16 ›</a>
+  <a href="tin11-bai17.html">Bài 17. Quản trị cơ sở dữ liệu trên máy tính →</a>
+</nav>
+</main>
+</body>
+</html>

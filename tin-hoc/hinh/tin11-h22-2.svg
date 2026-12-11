@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 290" width="520" height="290" font-family="Segoe UI, Arial, sans-serif">
+<title>Xoá nhạc sĩ Văn Cao (idNhacsi = 2) trong bảng nhacsi khi bảng bannhac còn hai bản nhạc Trường ca sông Lô và Tiến về Hà Nội có idNhacsi = 2: hệ quản trị báo lỗi SQL Error 1451 và không cho xoá</title>
+<defs><marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker></defs>
+<rect width="520" height="290" fill="#fbf8f1"/>
+<text x="90" y="22" font-size="13" font-weight="700" fill="#17283b" text-anchor="middle">nhacsi (bảng tham chiếu)</text>
+<text x="370" y="22" font-size="13" font-weight="700" fill="#17283b" text-anchor="middle">bannhac (bảng có khoá ngoài)</text>
+<!-- nhacsi -->
+<rect x="10" y="30" width="160" height="22" fill="#f6c453"/>
+<g font-size="12" font-weight="700" fill="#3b2a00"><text x="16" y="46">idNhacsi</text><text x="76" y="46">tenNhacsi</text></g>
+<g stroke="#e1d6bd"><rect x="10" y="52" width="160" height="88" fill="#fff"/><line x1="10" y1="74" x2="170" y2="74"/><line x1="10" y1="96" x2="170" y2="96"/><line x1="10" y1="118" x2="170" y2="118"/><line x1="70" y1="30" x2="70" y2="140"/></g>
+<rect x="11" y="75" width="158" height="21" fill="#fde2df"/>
+<g font-size="12" fill="#17283b"><text x="16" y="68">1</text><text x="76" y="68">Đỗ Nhuận</text><text x="16" y="90" font-weight="700">2</text><text x="76" y="90" font-weight="700">Văn Cao</text><text x="16" y="112">3</text><text x="76" y="112">Hoàng Việt</text><text x="16" y="134">4</text><text x="76" y="134">Nguyễn Tài Tuệ</text></g>
+<text x="90" y="158" font-size="12" fill="#c0392b" text-anchor="middle" font-weight="700">Xoá hàng Văn Cao?</text>
+<!-- bannhac -->
+<rect x="230" y="30" width="280" height="22" fill="#f6c453"/>
+<g font-size="12" font-weight="700" fill="#3b2a00"><text x="236" y="46">idBannhac</text><text x="306" y="46">tenBannhac</text><text x="452" y="46">idNhacsi</text></g>
+<g stroke="#e1d6bd"><rect x="230" y="52" width="280" height="88" fill="#fff"/><line x1="230" y1="74" x2="510" y2="74"/><line x1="230" y1="96" x2="510" y2="96"/><line x1="230" y1="118" x2="510" y2="118"/><line x1="300" y1="30" x2="300" y2="140"/><line x1="446" y1="30" x2="446" y2="140"/></g>
+<rect x="231" y="75" width="278" height="21" fill="#fde2df"/><rect x="231" y="119" width="278" height="20" fill="#fde2df"/>
+<g font-size="12" fill="#17283b"><text x="236" y="68">1</text><text x="306" y="68">Du kích sông Thao</text><text x="452" y="68">1</text>
+<text x="236" y="90">2</text><text x="306" y="90">Trường ca sông Lô</text><text x="452" y="90" font-weight="700">2</text>
+<text x="236" y="112">...</text><text x="306" y="112">...</text><text x="452" y="112">...</text>
+<text x="236" y="134">6</text><text x="306" y="134">Tiến về Hà Nội</text><text x="452" y="134" font-weight="700">2</text></g>
+<g fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#mt)"><path d="M230 86 H172"/><path d="M230 130 H200 V90 H172"/></g>
+<!-- hộp lỗi -->
+<rect x="10" y="172" width="500" height="108" fill="#fff" stroke="#55606b"/>
+<rect x="10" y="172" width="500" height="22" fill="#e9edf2" stroke="#55606b"/>
+<text x="18" y="188" font-size="12" fill="#17283b">Lỗi</text>
+<circle cx="34" cy="228" r="14" fill="#c0392b"/><text x="34" y="234" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">×</text>
+<g font-size="12" fill="#17283b">
+  <text x="58" y="214">SQL Error (1451): Cannot delete or update a parent row:</text>
+  <text x="58" y="232">a foreign key constraint fails (mymusic.bannhac, CONSTRAINT</text>
+  <text x="58" y="250">FK_nhacsi FOREIGN KEY (idNhacsi) REFERENCES nhacsi (idNhacsi))</text>
+  <text x="58" y="270" fill="#c0392b" font-weight="700">→ Không xoá được vì còn bản nhạc tham chiếu tới nhạc sĩ này.</text>
+</g>
+</svg>

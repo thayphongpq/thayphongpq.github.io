@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 18. Thực hành xác định cấu trúc bảng và các trường khoá – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 18</small>Thực hành xác định cấu trúc bảng và các trường khoá</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 86–90.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Xác định được các bảng dữ liệu, cấu trúc bảng (tên bảng, các trường, kiểu dữ liệu) và các trường khoá (khoá chính, khoá ngoài, khoá cấm trùng lặp) cho một CSDL cụ thể.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Ở Bài 13, em đã phần nào thấy được lợi ích khi tổ chức CSDL âm nhạc thành nhiều bảng thay vì chỉ một bảng chứa đầy đủ thông tin của mỗi bản thu âm. Từ yêu cầu quản lí danh sách các bản thu âm với đầy đủ tên bản nhạc, tên nhạc sĩ, tên ca sĩ, làm thế nào để đi đến được CSDL gồm các bảng như ở Bài 13?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Đi từng bước: xem xét bài toán để biết cần lưu những thông tin gì → lập một bảng ban đầu và chọn khoá chính → phân tích chỗ dữ liệu bị lặp lại để <b>tách thành nhiều bảng</b> → xác định <b>khoá chính, khoá ngoài</b> (để liên kết các bảng) và <b>khoá cấm trùng lặp</b> → chọn <b>kiểu dữ liệu</b> cho từng trường. Đó chính là nội dung thực hành của bài này.</p></details></div>
+
+<h2>1. Nhiệm vụ</h2>
+<p><b>Nhiệm vụ.</b> Xác định các bảng dữ liệu, cấu trúc của chúng và các trường khoá cho CSDL của một <b>website âm nhạc</b>. Website lưu các bản thu âm; mỗi bản thu âm là một bản nhạc (của một nhạc sĩ) do một ca sĩ thể hiện.</p>
+<p>Công việc gồm 5 bước:</p>
+<div class="bang"><table>
+  <tr><th>Bước</th><th>Việc cần làm</th></tr>
+  <tr><td>1. Xem xét bài toán</td><td>Xác định và ghi chép lại các thông tin cần có trong CSDL</td></tr>
+  <tr><td>2. Tạo lập bảng</td><td>Đặt tên bảng, tên các trường, chọn khoá chính</td></tr>
+  <tr><td>3. Tổ chức lại bảng dữ liệu</td><td>Phân tích và tách bảng để hạn chế dư thừa, trùng lặp dữ liệu</td></tr>
+  <tr><td>4. Các loại khoá</td><td>Xác định khoá chính, khoá ngoài, khoá cấm trùng lặp của từng bảng</td></tr>
+  <tr><td>5. Kiểu dữ liệu</td><td>Xác định kiểu dữ liệu sẽ khai báo cho từng trường</td></tr>
+</table></div>
+
+<h3>Bước 1. Xem xét bài toán</h3>
+<p>Dữ liệu cần quản lí là danh sách các bản thu âm, mỗi bản thu âm cần có: <b>tên bản nhạc</b>, <b>tên nhạc sĩ</b> (tác giả) và <b>tên ca sĩ</b> (người thể hiện).</p>
+<p><b>Danh sách các bản thu âm</b></p>
+<div class="bang"><table>
+  <tr><th>STT</th><th>Tên bản nhạc</th><th>Tên nhạc sĩ</th><th>Tên ca sĩ</th></tr>
+  <tr><td>1</td><td>Du kích sông Thao</td><td>Đỗ Nhuận</td><td>Doãn Tần</td></tr>
+  <tr><td>2</td><td>Trường ca sông Lô</td><td>Văn Cao</td><td>Lê Dung</td></tr>
+  <tr><td>3</td><td>Tình ca</td><td>Hoàng Việt</td><td>Trần Khánh</td></tr>
+  <tr><td>4</td><td>Xa khơi</td><td>Nguyễn Tài Tuệ</td><td>Tân Nhàn</td></tr>
+  <tr><td>5</td><td>Việt Nam quê hương tôi</td><td>Đỗ Nhuận</td><td>Quốc Hương</td></tr>
+  <tr><td>6</td><td>Tiến về Hà Nội</td><td>Văn Cao</td><td>Doãn Tần</td></tr>
+  <tr><td>7</td><td>Nhạc rừng</td><td>Hoàng Việt</td><td>Quốc Hương</td></tr>
+  <tr><td>8</td><td>Tiếng hát giữa rừng Pắc Bó</td><td>Nguyễn Tài Tuệ</td><td>Lê Dung</td></tr>
+  <tr><td>9</td><td>Trường ca sông Lô</td><td>Văn Cao</td><td>Trần Khánh</td></tr>
+  <tr><td>10</td><td>Tiến về Hà Nội</td><td>Văn Cao</td><td>Quốc Hương</td></tr>
+</table></div>
+<p class="trang-sgk">Dữ liệu ví dụ theo bài giảng trên lớp.</p>
+
+<h3>Bước 2. Tạo lập bảng</h3>
+<p>Từ danh sách trên, lập một bảng tên <b>banthuam</b> (bản thu âm). Tên bảng, tên trường viết <b>không dấu, không có khoảng trắng</b> để dễ khai báo trong hệ QTCSDL:</p>
+<p><b>banthuam</b>(<u>idBanthuam</u>, tenBannhac, tenNhacsi, tenCasi)</p>
+<p>Không có trường nào trong ba trường tenBannhac, tenNhacsi, tenCasi có giá trị không trùng nhau (ví dụ “Trường ca sông Lô” có ở hai dòng, “Văn Cao” có ở bốn dòng). Vì vậy thêm trường <b>idBanthuam</b> (số thứ tự của bản thu âm) làm <b>khoá chính</b>.</p>
+<div class="bang"><table>
+  <tr><th>idBanthuam</th><th>tenBannhac</th><th>tenNhacsi</th><th>tenCasi</th></tr>
+  <tr><td>1</td><td>Du kích sông Thao</td><td>Đỗ Nhuận</td><td>Doãn Tần</td></tr>
+  <tr><td>2</td><td>Trường ca sông Lô</td><td>Văn Cao</td><td>Lê Dung</td></tr>
+  <tr><td>...</td><td>...</td><td>...</td><td>...</td></tr>
+  <tr><td>9</td><td>Trường ca sông Lô</td><td>Văn Cao</td><td>Trần Khánh</td></tr>
+  <tr><td>10</td><td>Tiến về Hà Nội</td><td>Văn Cao</td><td>Quốc Hương</td></tr>
+</table></div>
+
+<h3>Bước 3. Tổ chức lại bảng dữ liệu</h3>
+<p>Bảng banthuam ở Bước 2 có nhiều <b>dư thừa dữ liệu</b>: tên nhạc sĩ “Văn Cao” lặp lại 4 lần, “Đỗ Nhuận”, “Hoàng Việt”, “Nguyễn Tài Tuệ” mỗi tên 2 lần; tên ca sĩ, tên bản nhạc cũng lặp lại. Dư thừa làm tốn chỗ lưu trữ và dễ gây <b>sai lệch</b>: nếu sửa một tên ở dòng này mà quên sửa ở dòng khác thì dữ liệu không còn nhất quán.</p>
+<p>Ta phân tích và tách thành các bảng, mỗi bảng chỉ quản lí một loại đối tượng; mỗi tên chỉ được ghi <b>một lần</b>, các bảng khác dùng mã số (id) để chỉ tới nó:</p>
+<ul>
+  <li><b>nhacsi</b>(<u>idNhacsi</u>, tenNhacsi) – danh sách nhạc sĩ.</li>
+  <li><b>casi</b>(<u>idCasi</u>, tenCasi) – danh sách ca sĩ.</li>
+  <li><b>bannhac</b>(<u>idBannhac</u>, tenBannhac, idNhacsi) – mỗi bản nhạc và nhạc sĩ sáng tác bản nhạc đó.</li>
+  <li><b>banthuam</b>(<u>idBanthuam</u>, idBannhac, idCasi) – mỗi bản thu âm là một bản nhạc do một ca sĩ thể hiện.</li>
+</ul>
+<div class="bang"><table>
+  <tr><th colspan="2">nhacsi</th><th></th><th colspan="2">casi</th></tr>
+  <tr><th>idNhacsi</th><th>tenNhacsi</th><th></th><th>idCasi</th><th>tenCasi</th></tr>
+  <tr><td>1</td><td>Đỗ Nhuận</td><td></td><td>1</td><td>Trần Khánh</td></tr>
+  <tr><td>2</td><td>Văn Cao</td><td></td><td>2</td><td>Lê Dung</td></tr>
+  <tr><td>3</td><td>Hoàng Việt</td><td></td><td>3</td><td>Tân Nhàn</td></tr>
+  <tr><td>4</td><td>Nguyễn Tài Tuệ</td><td></td><td>4</td><td>Quốc Hương</td></tr>
+  <tr><td></td><td></td><td></td><td>5</td><td>Doãn Tần</td></tr>
+</table></div>
+<div class="bang"><table>
+  <tr><th colspan="3">bannhac</th><th></th><th colspan="3">banthuam</th></tr>
+  <tr><th>idBannhac</th><th>tenBannhac</th><th>idNhacsi</th><th></th><th>idBanthuam</th><th>idBannhac</th><th>idCasi</th></tr>
+  <tr><td>1</td><td>Du kích sông Thao</td><td>1</td><td></td><td>1</td><td>1</td><td>5</td></tr>
+  <tr><td>2</td><td>Trường ca sông Lô</td><td>2</td><td></td><td>2</td><td>2</td><td>2</td></tr>
+  <tr><td>3</td><td>Tình ca</td><td>3</td><td></td><td>3</td><td>3</td><td>1</td></tr>
+  <tr><td>4</td><td>Xa khơi</td><td>4</td><td></td><td>4</td><td>4</td><td>3</td></tr>
+  <tr><td>5</td><td>Việt Nam quê hương tôi</td><td>1</td><td></td><td>5</td><td>5</td><td>4</td></tr>
+  <tr><td>6</td><td>Tiến về Hà Nội</td><td>2</td><td></td><td>6</td><td>6</td><td>5</td></tr>
+  <tr><td>7</td><td>Nhạc rừng</td><td>3</td><td></td><td>7</td><td>7</td><td>4</td></tr>
+  <tr><td>8</td><td>Tiếng hát giữa rừng Pắc Bó</td><td>4</td><td></td><td>8</td><td>8</td><td>2</td></tr>
+  <tr><td></td><td></td><td></td><td></td><td>9</td><td>2</td><td>1</td></tr>
+  <tr><td></td><td></td><td></td><td></td><td>10</td><td>6</td><td>4</td></tr>
+</table></div>
+<p class="trang-sgk">Đọc ví dụ: bản thu âm số 9 có idBannhac = 2 (Trường ca sông Lô, idNhacsi = 2 là Văn Cao) và idCasi = 1 (Trần Khánh) – đúng với dòng 9 của danh sách ban đầu. Nay tên “Văn Cao” chỉ còn ghi một lần trong bảng nhacsi.</p>
+
+<h3>Bước 4. Các loại khoá</h3>
+<figure class="hinh"><img src="hinh/tin11-h18-1.svg" width="520" height="330" alt="Bốn bảng: nhacsi gồm idNhacsi (khoá chính) và tenNhacsi; bannhac gồm idBannhac (khoá chính), tenBannhac và idNhacsi (khoá ngoài); banthuam gồm idBanthuam (khoá chính), idBannhac và idCasi (khoá ngoài); casi gồm idCasi (khoá chính) và tenCasi. Mũi tên từ idNhacsi của bannhac chỉ tới idNhacsi của nhacsi, từ idBannhac của banthuam chỉ tới idBannhac của bannhac, từ idCasi của banthuam chỉ tới idCasi của casi. Hai trường tenBannhac và idNhacsi của bảng bannhac được đánh dấu U: cặp này không được trùng nhau."><figcaption>Minh hoạ: các bảng của CSDL âm nhạc và các liên kết khoá</figcaption></figure>
+<div class="bang"><table>
+  <tr><th>Loại khoá</th><th>Ý nghĩa</th><th>Trong CSDL âm nhạc</th></tr>
+  <tr><td><b>Khoá chính</b> (PRIMARY KEY)</td><td>Giá trị không trùng nhau và không được để trống, giúp phân biệt từng bản ghi trong bảng</td><td>idNhacsi (nhacsi), idCasi (casi), idBannhac (bannhac), idBanthuam (banthuam)</td></tr>
+  <tr><td><b>Khoá ngoài</b> (FOREIGN KEY)</td><td>Trường của bảng này tham chiếu tới khoá chính của bảng khác, tạo <b>liên kết</b> giữa các bảng; giá trị của nó phải có trong bảng được tham chiếu</td><td>idNhacsi (bannhac) → nhacsi; idBannhac (banthuam) → bannhac; idCasi (banthuam) → casi</td></tr>
+  <tr><td><b>Khoá cấm trùng lặp</b> (UNIQUE)</td><td>Một trường hay một nhóm trường không phải khoá chính nhưng giá trị không được trùng nhau</td><td>Cặp (tenBannhac, idNhacsi) của bảng bannhac</td></tr>
+</table></div>
+<p>Vì sao khoá cấm trùng lặp là <b>cặp</b> (tenBannhac, idNhacsi) mà không phải riêng tenBannhac? Hai nhạc sĩ khác nhau vẫn có thể đặt tên bài hát giống nhau, nên tenBannhac riêng lẻ được phép trùng. Nhưng <b>một nhạc sĩ</b> không có hai bản nhạc cùng tên, nên cặp (tên bản nhạc, nhạc sĩ) không được trùng; khai báo UNIQUE giúp tránh nhập một bản nhạc hai lần.</p>
+
+<h3>Bước 5. Về các kiểu dữ liệu của các trường</h3>
+<div class="bang"><table>
+  <tr><th>Trường</th><th>Kiểu dữ liệu</th><th>Giải thích</th></tr>
+  <tr><td>Khoá chính: idNhacsi, idCasi, idBannhac, idBanthuam</td><td><b>INT</b>, thuộc tính <b>AUTO_INCREMENT</b></td><td>Số nguyên; hệ QTCSDL tự tăng 1, 2, 3,... mỗi khi thêm bản ghi mới, không cần nhập và luôn không trùng</td></tr>
+  <tr><td>Khoá ngoài: idNhacsi (bannhac), idBannhac, idCasi (banthuam)</td><td><b>INT</b></td><td>Cùng kiểu với khoá chính mà nó tham chiếu; không đặt AUTO_INCREMENT</td></tr>
+  <tr><td>tenNhacsi, tenCasi, tenBannhac</td><td><b>VARCHAR(255)</b></td><td>Xâu kí tự có độ dài thay đổi, tối đa 255 kí tự</td></tr>
+</table></div>
+<p>Một số kiểu dữ liệu hay dùng khác trong MySQL: <b>DATE</b> (ngày, dạng năm-tháng-ngày, ví dụ <code>'2007-06-15'</code>), <b>CHAR(n)</b> (xâu đúng n kí tự), <b>FLOAT</b>/<b>DECIMAL</b> (số thực), <b>TEXT</b> (văn bản dài).</p>
+
+<p>Ở các bài sau, thiết kế này sẽ được khai báo trong HeidiSQL. Câu lệnh SQL tương ứng (cú pháp MySQL) như sau, để em đối chiếu:</p>
+<pre><code>CREATE TABLE nhacsi (
+  idNhacsi  INT NOT NULL AUTO_INCREMENT,
+  tenNhacsi VARCHAR(255) NOT NULL,
+  PRIMARY KEY (idNhacsi)
+);
+CREATE TABLE casi (
+  idCasi  INT NOT NULL AUTO_INCREMENT,
+  tenCasi VARCHAR(255) NOT NULL,
+  PRIMARY KEY (idCasi)
+);
+CREATE TABLE bannhac (
+  idBannhac  INT NOT NULL AUTO_INCREMENT,
+  tenBannhac VARCHAR(255) NOT NULL,
+  idNhacsi   INT NOT NULL,
+  PRIMARY KEY (idBannhac),
+  UNIQUE (tenBannhac, idNhacsi),
+  FOREIGN KEY (idNhacsi) REFERENCES nhacsi (idNhacsi)
+);
+CREATE TABLE banthuam (
+  idBanthuam INT NOT NULL AUTO_INCREMENT,
+  idBannhac  INT NOT NULL,
+  idCasi     INT NOT NULL,
+  PRIMARY KEY (idBanthuam),
+  FOREIGN KEY (idBannhac) REFERENCES bannhac (idBannhac),
+  FOREIGN KEY (idCasi) REFERENCES casi (idCasi)
+);</code></pre>
+<p class="trang-sgk">Ghi chú: SGK hướng dẫn khai báo bằng giao diện HeidiSQL (Bài 19, Bài 20), không bắt buộc gõ các câu lệnh trên. Thứ tự tạo bảng: bảng được tham chiếu (nhacsi, casi) phải có trước bảng chứa khoá ngoài (bannhac, banthuam).</p>
+
+<p><b>Câu hỏi.</b> Em hãy chỉ ra những lợi ích có được khi tổ chức CSDL âm nhạc với các bảng như đã trình bày trong bài học.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<ul>
+  <li><b>Hạn chế dư thừa dữ liệu</b>: mỗi tên nhạc sĩ, ca sĩ, bản nhạc chỉ ghi một lần, tiết kiệm không gian lưu trữ.</li>
+  <li><b>Đảm bảo nhất quán</b>, dễ sửa: sửa tên một nhạc sĩ chỉ cần sửa một dòng trong bảng nhacsi, mọi bản nhạc, bản thu âm liên quan đều “thấy” tên mới; không có chuyện cùng một người mà ghi hai kiểu tên.</li>
+  <li><b>Hạn chế sai sót</b>: khoá ngoài không cho nhập mã nhạc sĩ, ca sĩ, bản nhạc không tồn tại; khoá UNIQUE không cho nhập trùng một bản nhạc của cùng nhạc sĩ.</li>
+  <li><b>Dễ mở rộng, dễ khai thác</b>: muốn quản lí thêm thông tin về nhạc sĩ (ngày sinh, quê quán) chỉ cần thêm trường vào bảng nhacsi; dễ thống kê số bản nhạc của mỗi nhạc sĩ, số bản thu âm của mỗi ca sĩ.</li>
+</ul></details>
+
+<div class="ghi-nho"><ul>
+  <li>Thiết kế CSDL: xem xét bài toán → tạo lập bảng → tổ chức lại (tách bảng) để hạn chế dư thừa → xác định các khoá → xác định kiểu dữ liệu.</li>
+  <li><b>Khoá chính</b> phân biệt từng bản ghi; <b>khoá ngoài</b> tham chiếu tới khoá chính của bảng khác để liên kết các bảng; <b>khoá cấm trùng lặp</b> (UNIQUE) ngăn trùng giá trị của trường hay nhóm trường không phải khoá chính.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Chọn tenNhacsi làm khoá chính của bảng nhacsi: không nên, vì có thể có hai nhạc sĩ trùng tên; tên lại dài và có thể phải sửa. Dùng mã số idNhacsi (INT, AUTO_INCREMENT).</li>
+  <li>Đặt AUTO_INCREMENT cho khoá ngoài: sai, khoá ngoài phải nhận đúng giá trị khoá chính của bảng được tham chiếu, không tự tăng.</li>
+  <li>Chỉ đặt UNIQUE cho riêng tenBannhac: sẽ không lưu được hai bài hát khác nhau trùng tên của hai nhạc sĩ khác nhau.</li>
+</ul></div>
+
+<h2>2. Luyện tập</h2>
+<ol>
+  <li>Có thể có những nhạc sĩ, ca sĩ trùng tên nên người ta muốn quản lí thêm thông tin ngày sinh của các nhạc sĩ, ca sĩ. Để làm được việc đó, CSDL cần thay đổi như thế nào?</li>
+  <li>Nếu muốn quản lí thêm thông tin nơi sinh của nhạc sĩ, ca sĩ (tên tỉnh/thành phố), CSDL cần thay đổi như thế nào?</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Thêm trường <b>ngaysinh</b> kiểu <b>DATE</b> vào bảng <b>nhacsi</b> và bảng <b>casi</b>. Khi đó có thể đặt khoá cấm trùng lặp (UNIQUE) cho cặp (tenNhacsi, ngaysinh) và cặp (tenCasi, ngaysinh): hai người trùng tên vẫn lưu được nếu khác ngày sinh, còn nhập trùng cả tên lẫn ngày sinh thì bị từ chối.</p>
+<p><b>nhacsi</b>(<u>idNhacsi</u>, tenNhacsi, ngaysinh) &nbsp; <b>casi</b>(<u>idCasi</u>, tenCasi, ngaysinh)</p>
+<p>2. Cách đơn giản: thêm trường <b>noisinh</b> kiểu <b>VARCHAR(255)</b> vào bảng nhacsi và bảng casi. Cách tốt hơn (hạn chế dư thừa vì nhiều người cùng một nơi sinh): tạo bảng <b>tinh</b>(<u>idTinh</u>, tenTinh) và thêm trường <b>idTinh</b> (INT) làm <b>khoá ngoài</b> vào bảng nhacsi và casi.</p>
+<pre><code>ALTER TABLE nhacsi ADD ngaysinh DATE;
+ALTER TABLE nhacsi ADD noisinh VARCHAR(255);</code></pre>
+<p class="trang-sgk">Câu lệnh ALTER TABLE (sửa cấu trúc bảng) chỉ để tham khảo, không có trong SGK; trong HeidiSQL chỉ cần mở bảng, nháy Thêm để thêm trường rồi Lưu.</p></details>
+
+<h2>3. Vận dụng</h2>
+<p>Thực hiện các bước phân tích để thiết lập mô hình dữ liệu cho một bài toán quản lí thực tế, ví dụ quản lí danh sách tên quận/huyện của các tỉnh/thành phố.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p><b>Bước 1.</b> Thông tin cần có: tên quận/huyện và tên tỉnh/thành phố chứa nó. Ví dụ:</p>
+<div class="bang"><table>
+  <tr><th>STT</th><th>Tên quận/huyện</th><th>Tên tỉnh/thành phố</th></tr>
+  <tr><td>1</td><td>An Lão</td><td>Bình Định</td></tr>
+  <tr><td>2</td><td>An Lão</td><td>Hải Phòng</td></tr>
+  <tr><td>3</td><td>Hải An</td><td>Hải Phòng</td></tr>
+  <tr><td>4</td><td>Châu Thành</td><td>An Giang</td></tr>
+  <tr><td>5</td><td>Châu Thành</td><td>Bến Tre</td></tr>
+  <tr><td>6</td><td>Hà Đông</td><td>Hà Nội</td></tr>
+  <tr><td>7</td><td>Gia Lâm</td><td>Hà Nội</td></tr>
+</table></div>
+<p><b>Bước 2–3.</b> Tên tỉnh bị lặp lại nhiều lần (Hà Nội, Hải Phòng) nên tách thành hai bảng:</p>
+<ul>
+  <li><b>tinh</b>(<u>idTinh</u>, tenTinh)</li>
+  <li><b>huyen</b>(<u>idHuyen</u>, tenHuyen, idTinh)</li>
+</ul>
+<p><b>Bước 4.</b> Khoá chính: idTinh (tinh), idHuyen (huyen). Khoá ngoài: idTinh của bảng huyen tham chiếu tới bảng tinh. Tên huyện có thể trùng nhau ở các tỉnh khác nhau (An Lão, Châu Thành) nên khoá cấm trùng lặp là cặp <b>(tenHuyen, idTinh)</b>; tên tỉnh không trùng nên có thể đặt UNIQUE cho tenTinh.</p>
+<p><b>Bước 5.</b> idTinh, idHuyen (khoá chính): INT, AUTO_INCREMENT; idTinh trong bảng huyen (khoá ngoài): INT; tenTinh, tenHuyen: VARCHAR(255).</p>
+<p class="trang-sgk">Bài giảng trên lớp còn trình bày cách làm khác: tách thành ba bảng tinh(idTinh, tenTinh), huyen(idHuyen, tenHuyen) và danhsach(idDS, idHuyen, idTinh), giống cách tổ chức nhacsi – casi – banthuam. Dữ liệu ví dụ theo SGK là đơn vị hành chính trước khi sắp xếp lại năm 2025 (nay không còn cấp huyện); em có thể làm tương tự với xã/phường và tỉnh/thành phố.</p></details>
+
+<h2>4. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Kể tên 5 bước xác định cấu trúc bảng và các trường khoá trong bài.</li>
+  <li>Vì sao phải thêm trường idBanthuam vào bảng banthuam ban đầu?</li>
+  <li>Bảng banthuam ban đầu (idBanthuam, tenBannhac, tenNhacsi, tenCasi) có nhược điểm gì?</li>
+  <li>Sau khi tổ chức lại, CSDL âm nhạc gồm những bảng nào? Viết cấu trúc từng bảng.</li>
+  <li>Nêu các khoá ngoài của CSDL âm nhạc và bảng mà mỗi khoá ngoài tham chiếu tới.</li>
+  <li>Khoá cấm trùng lặp của bảng bannhac là gì? Giải thích.</li>
+  <li>Chọn kiểu dữ liệu cho các trường idCasi (casi), idCasi (banthuam), tenCasi.</li>
+  <li>Trong bảng banthuam, dòng (10, 6, 4) cho biết điều gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Xem xét bài toán; tạo lập bảng; tổ chức lại bảng dữ liệu; xác định các loại khoá; xác định kiểu dữ liệu của các trường.</li>
+  <li>Vì không có trường nào có giá trị không trùng nhau để làm khoá chính (tên bản nhạc, nhạc sĩ, ca sĩ đều có thể lặp lại).</li>
+  <li>Dư thừa dữ liệu (tên nhạc sĩ, ca sĩ, bản nhạc bị lặp lại nhiều lần), tốn chỗ lưu trữ, khi sửa dễ gây không nhất quán.</li>
+  <li>nhacsi(idNhacsi, tenNhacsi); casi(idCasi, tenCasi); bannhac(idBannhac, tenBannhac, idNhacsi); banthuam(idBanthuam, idBannhac, idCasi).</li>
+  <li>idNhacsi của bannhac → bảng nhacsi; idBannhac của banthuam → bảng bannhac; idCasi của banthuam → bảng casi.</li>
+  <li>Cặp (tenBannhac, idNhacsi): một nhạc sĩ không có hai bản nhạc cùng tên; còn hai nhạc sĩ khác nhau có thể có bài trùng tên nên riêng tenBannhac không phải khoá cấm trùng lặp.</li>
+  <li>idCasi (casi): INT, AUTO_INCREMENT; idCasi (banthuam): INT (khoá ngoài, không tự tăng); tenCasi: VARCHAR(255).</li>
+  <li>Bản thu âm số 10 là bản nhạc số 6 (Tiến về Hà Nội, của Văn Cao) do ca sĩ số 4 (Quốc Hương) thể hiện.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai17.html">← Bài 17. Quản trị cơ sở dữ liệu trên máy tính</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 18 ›</a>
+  <a href="tin11-bai19.html">Bài 19. Thực hành tạo lập cơ sở dữ liệu và các bảng →</a>
+</nav>
+</main>
+</body>
+</html>

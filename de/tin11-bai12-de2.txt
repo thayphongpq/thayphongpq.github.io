@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Vấn đề nào sau đây được giải quyết nhờ có hệ QTCSDL?
+A. Máy tính không có ổ cứng để lưu dữ liệu.
+*B. Người dùng không biết cấu trúc các tệp dữ liệu và không tự viết được chương trình truy cập dữ liệu.
+C. Máy tính không kết nối được mạng Internet.
+D. Người dùng không biết sử dụng chuột và bàn phím.
+Lời giải: Hệ QTCSDL đứng giữa người dùng và các tệp dữ liệu, cung cấp phương thức lưu trữ, cập nhật, truy xuất để người dùng không cần biết cấu trúc tệp.
+
+Câu 2. Nhóm chức năng nào KHÔNG phải là nhóm chức năng của hệ QTCSDL?
+A. Định nghĩa dữ liệu.
+B. Cập nhật và truy xuất dữ liệu.
+*C. Soạn thảo và trình bày văn bản.
+D. Bảo mật, an toàn CSDL.
+Lời giải: Bốn nhóm chức năng là định nghĩa dữ liệu; cập nhật và truy xuất; bảo mật, an toàn; giao diện lập trình ứng dụng. Soạn thảo văn bản là việc của phần mềm soạn thảo.
+
+Câu 3. Chức năng nào sau đây thuộc nhóm định nghĩa dữ liệu?
+*A. Thêm một trường “Số điện thoại” vào bảng Bạn đọc.
+B. Sửa họ tên một bạn đọc bị ghi sai.
+C. Tìm các thẻ thư viện đã hết hạn.
+D. Sao lưu CSDL vào cuối tuần.
+Lời giải: Thêm trường là sửa đổi kiến trúc bên trong CSDL, thuộc nhóm định nghĩa dữ liệu. Sửa họ tên là cập nhật dữ liệu; tìm thẻ hết hạn là truy xuất; sao lưu thuộc nhóm bảo mật, an toàn.
+
+Câu 4. Việc sửa họ tên của một bạn đọc bị ghi sai thuộc nhóm chức năng nào?
+A. Định nghĩa dữ liệu.
+B. Giao diện lập trình ứng dụng.
+*C. Cập nhật và truy xuất dữ liệu.
+D. Bảo mật, an toàn CSDL.
+Lời giải: Thêm, sửa, xoá dữ liệu là cập nhật dữ liệu.
+
+Câu 5. Chức năng nào KHÔNG thuộc nhóm bảo mật, an toàn CSDL?
+A. Kiểm soát quyền truy cập CSDL.
+B. Kiểm soát các giao dịch.
+C. Sao lưu dự phòng.
+*D. Khai báo kiểu dữ liệu cho các trường.
+Lời giải: Khai báo kiểu dữ liệu thuộc nhóm định nghĩa dữ liệu.
+
+Câu 6. Khi cập nhật dữ liệu, nếu thủ thư nhập Ngày kết thúc của thẻ sớm hơn Ngày bắt đầu (đã có ràng buộc Ngày kết thúc lớn hơn Ngày bắt đầu) thì hệ QTCSDL sẽ
+A. tự động đổi chỗ hai ngày.
+*B. từ chối dữ liệu vi phạm ràng buộc.
+C. xoá toàn bộ bảng Thẻ thư viện.
+D. vẫn ghi nhận bình thường.
+Lời giải: Khi cập nhật, hệ QTCSDL tự kiểm tra các ràng buộc đã thiết lập và từ chối dữ liệu vi phạm.
+
+Câu 7. Kiểm soát quyền truy cập CSDL nghĩa là
+*A. mỗi người dùng chỉ được làm những việc trong phạm vi được cấp quyền.
+B. mọi người đều được làm mọi việc với dữ liệu.
+C. không ai được xem dữ liệu.
+D. chỉ máy tính mới được truy cập dữ liệu.
+Lời giải: Mỗi người dùng được cấp quyền xem, thêm, sửa, xoá khác nhau. Ví dụ thủ thư được sửa dữ liệu bạn đọc, bạn đọc chỉ được tra cứu.
+
+Câu 8. Sao lưu dự phòng nhằm mục đích
+A. làm cho CSDL chạy nhanh hơn.
+B. tăng dư thừa dữ liệu trong các bảng.
+C. cho phép nhiều người sửa dữ liệu cùng lúc.
+*D. có bản sao để khôi phục CSDL khi dữ liệu bị hỏng, mất.
+Lời giải: Sao lưu tạo bản sao CSDL định kì để khôi phục khi cần.
+
+Câu 9. Một lập trình viên viết ứng dụng điện thoại bằng ngôn ngữ lập trình, kết nối tới hệ QTCSDL để lấy danh sách sách của thư viện. Ứng dụng đó đang sử dụng nhóm chức năng nào của hệ QTCSDL?
+A. Định nghĩa dữ liệu.
+*B. Giao diện lập trình ứng dụng.
+C. Sao lưu dự phòng.
+D. Kiểm soát giao dịch.
+Lời giải: Giao diện lập trình ứng dụng cung cấp công cụ để phần mềm ứng dụng gửi yêu cầu truy vấn CSDL.
+
+Câu 10. Phát biểu nào sau đây về hệ QTCSDL và hệ CSDL là đúng?
+*A. Hệ QTCSDL là một thành phần của hệ CSDL.
+B. Hệ CSDL là một thành phần của hệ QTCSDL.
+C. Hệ QTCSDL và hệ CSDL là hai tên gọi của cùng một phần mềm.
+D. Hệ CSDL không cần có CSDL.
+Lời giải: Hệ CSDL gồm CSDL, hệ QTCSDL và các phần mềm ứng dụng; hệ QTCSDL chỉ là một thành phần.
+
+Câu 11. Trong hệ CSDL bán hàng của siêu thị, phần mềm bán hàng ở quầy thu ngân (đọc mã vạch, in hoá đơn) là
+A. CSDL.
+*B. phần mềm ứng dụng CSDL.
+C. hệ QTCSDL.
+D. thiết bị lưu trữ.
+Lời giải: Đó là phần mềm được xây dựng để tương tác với hệ QTCSDL, giúp nhân viên khai thác CSDL theo yêu cầu bán hàng.
+
+Câu 12. Dữ liệu về mặt hàng, khách hàng, hoá đơn của siêu thị (được lưu có tổ chức) là thành phần nào của hệ CSDL?
+*A. CSDL.
+B. Hệ QTCSDL.
+C. Phần mềm ứng dụng CSDL.
+D. Người dùng.
+Lời giải: Tập hợp dữ liệu có liên quan, lưu có tổ chức là CSDL.
+
+Câu 13. Danh sách nào sau đây chỉ gồm các hệ QTCSDL quan hệ?
+*A. MySQL, SQL Server, Oracle, SQLite.
+B. Word, Excel, PowerPoint, Access.
+C. Chrome, Firefox, Edge, Safari.
+D. Python, Java, C++, Pascal.
+Lời giải: MySQL, SQL Server, Oracle, SQLite đều là hệ QTCSDL quan hệ. Word, Excel, PowerPoint là phần mềm văn phòng (chỉ Access là hệ QTCSDL); Chrome, Firefox,... là trình duyệt; Python, Java,... là ngôn ngữ lập trình.
+
+Câu 14. Trong hệ CSDL phân tán, dữ liệu được lưu ở mỗi nơi (mỗi trạm) được gọi là
+A. CSDL trung tâm.
+*B. CSDL cục bộ.
+C. phần mềm ứng dụng.
+D. hệ QTCSDL.
+Lời giải: Dữ liệu ở mỗi trạm là CSDL cục bộ; các CSDL cục bộ nối với nhau qua mạng.
+
+Câu 15. Phát biểu nào sau đây về hệ CSDL tập trung là đúng?
+A. Người dùng bắt buộc phải ngồi tại máy chủ mới khai thác được dữ liệu.
+B. Hệ tập trung luôn có độ tin cậy cao hơn hệ phân tán.
+C. Dữ liệu được chia nhỏ và đặt ở nhiều thành phố.
+*D. Người dùng có thể truy cập CSDL tại chỗ hoặc từ xa thông qua mạng.
+Lời giải: “Tập trung” chỉ nói về nơi lưu dữ liệu; người dùng vẫn có thể truy cập từ xa qua mạng.
+
+Câu 16. Ưu điểm nào sau đây là của hệ CSDL phân tán?
+A. Thiết kế đơn giản.
+B. Chi phí bảo trì thấp.
+C. Dễ đảm bảo tính nhất quán nhất.
+*D. Dễ mở rộng: thêm trạm mới không ảnh hưởng đến hoạt động của các trạm sẵn có.
+Lời giải: Dễ mở rộng, tính sẵn sàng và độ tin cậy cao là ưu điểm của hệ phân tán. Các phương án còn lại là ưu điểm của hệ tập trung.
+
+Câu 17. Nhược điểm của hệ CSDL tập trung là
+A. thiết kế, triển khai phức tạp.
+B. khó đảm bảo tính nhất quán.
+*C. khó mở rộng; khi máy chủ gặp sự cố thì cả hệ thống ngừng hoạt động.
+D. chi phí bảo trì rất cao.
+Lời giải: Hệ tập trung đơn giản, rẻ, dễ bảo mật nhưng khó mở rộng và phụ thuộc vào một máy chủ.
+
+Câu 18. Khi tra cứu điểm thi vào lớp 10, ngoài CSDL điểm thi, hệ thống cần thêm những thành phần nào để hiển thị kết quả cho em?
+A. Chỉ cần thêm máy in.
+B. Chỉ cần thêm phần mềm soạn thảo văn bản.
+*C. Hệ QTCSDL để truy xuất dữ liệu và phần mềm ứng dụng (trang web tra cứu) để nhập số báo danh, hiển thị kết quả.
+D. Không cần thêm gì, CSDL tự hiển thị kết quả.
+Lời giải: CSDL cùng hệ QTCSDL và phần mềm ứng dụng tạo thành một hệ CSDL phục vụ việc tra cứu.
+
+Câu 19. Một cửa hàng nhỏ chỉ có một máy tính lưu toàn bộ dữ liệu bán hàng, ít người dùng, ít tiền đầu tư. Lựa chọn phù hợp nhất là
+*A. hệ CSDL tập trung, vì đơn giản, chi phí thấp, dễ bảo mật.
+B. hệ CSDL phân tán, vì luôn rẻ hơn.
+C. không cần CSDL, ghi tất cả vào nhiều tệp văn bản khác nhau.
+D. hệ CSDL phân tán đặt ở nhiều tỉnh.
+Lời giải: Với quy mô nhỏ, hệ tập trung đơn giản, chi phí thấp là phù hợp. Hệ phân tán phức tạp và tốn kém hơn.
+
+Câu 20. Trong hệ thống ngân hàng, khi chuyển tiền phải trừ tiền tài khoản người gửi và cộng tiền tài khoản người nhận. Hệ QTCSDL đảm bảo hai việc này cùng hoàn thành, hoặc cùng không được thực hiện nếu có sự cố. Đó là chức năng
+A. khai báo CSDL.
+*B. kiểm soát các giao dịch.
+C. truy xuất dữ liệu.
+D. giao diện lập trình ứng dụng.
+Lời giải: Kiểm soát giao dịch đảm bảo dữ liệu vẫn đúng, nhất quán khi có sự cố hoặc khi nhiều người cùng cập nhật.
+
+Câu 21. Sắp xếp đúng đường đi của một yêu cầu tra cứu: người dùng gõ tên sách trên trang web của thư viện và nhận kết quả.
+A. Người dùng → CSDL → phần mềm ứng dụng → hệ QTCSDL.
+B. CSDL → người dùng → phần mềm ứng dụng.
+C. Người dùng → hệ QTCSDL → người dùng → CSDL.
+*D. Người dùng → phần mềm ứng dụng → hệ QTCSDL → CSDL, rồi kết quả trả ngược lại.
+Lời giải: Người dùng làm việc với phần mềm ứng dụng; phần mềm gửi yêu cầu cho hệ QTCSDL; hệ QTCSDL đọc dữ liệu trong CSDL rồi trả kết quả ngược lại.
+
+Câu 22. Phát biểu nào sau đây về hệ CSDL phân tán là SAI?
+A. Dữ liệu được lưu ở nhiều máy tính tại các địa điểm khác nhau.
+B. Người dùng có thể khai thác dữ liệu như với một CSDL thống nhất.
+*C. Việc thiết kế, triển khai đơn giản hơn hệ tập trung.
+D. Có độ tin cậy cao vì một trạm hỏng thì các trạm khác vẫn hoạt động.
+Lời giải: Hệ phân tán thiết kế, triển khai phức tạp hơn hệ tập trung.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trường THPT X dùng MySQL để quản trị CSDL điểm. Giáo viên nhập điểm qua phần mềm sổ điểm điện tử; phụ huynh xem điểm qua trang web.
+a) MySQL là hệ QTCSDL trong hệ CSDL của trường. (Đ)
+b) Phần mềm sổ điểm điện tử và trang web xem điểm đều là phần mềm ứng dụng CSDL. (Đ)
+c) Phụ huynh phải biết cách MySQL lưu các tệp dữ liệu thì mới xem được điểm. (S)
+d) Việc chỉ cho phụ huynh xem mà không cho sửa điểm thuộc nhóm chức năng bảo mật, an toàn CSDL. (Đ)
+Lời giải: a), b) Đúng theo các thành phần của hệ CSDL. c) Người dùng chỉ làm việc với phần mềm ứng dụng. d) Kiểm soát quyền truy cập thuộc nhóm bảo mật, an toàn.
+
+Câu 2. Cho các việc làm với CSDL thư viện: (1) tạo bảng Thẻ thư viện gồm Số thẻ, Ngày bắt đầu, Ngày kết thúc, Ghi chú; (2) thêm thẻ của một bạn đọc mới; (3) liệt kê các bạn đọc có thẻ hết hạn trong tháng này; (4) sao chép CSDL sang ổ đĩa khác mỗi tối.
+a) Việc (1) thuộc nhóm định nghĩa dữ liệu. (Đ)
+b) Việc (2) và việc (3) cùng thuộc nhóm cập nhật và truy xuất dữ liệu. (Đ)
+c) Việc (3) là cập nhật dữ liệu. (S)
+d) Việc (4) là sao lưu dự phòng, thuộc nhóm bảo mật, an toàn CSDL. (Đ)
+Lời giải: a) Tạo bảng là tạo lập kiến trúc CSDL. b) (2) là cập nhật, (3) là truy xuất, cùng một nhóm. c) (3) là truy xuất, không làm thay đổi dữ liệu. d) Đúng.
+
+Câu 3. Một chuỗi cửa hàng có trụ sở ở Hà Nội và các cửa hàng ở nhiều tỉnh. Công ti cân nhắc hai phương án: (P1) đặt toàn bộ CSDL trên máy chủ ở trụ sở; (P2) mỗi cửa hàng có máy chủ lưu dữ liệu của mình, các máy chủ nối mạng.
+a) P1 là hệ CSDL tập trung. (Đ)
+b) Với P2, khi đường truyền về trụ sở bị gián đoạn, cửa hàng vẫn có thể làm việc với dữ liệu cục bộ của mình. (Đ)
+c) P2 có chi phí thấp hơn và dễ bảo mật hơn P1. (S)
+d) Với P1, nếu máy chủ ở trụ sở gặp sự cố thì các cửa hàng có thể không truy cập được dữ liệu. (Đ)
+Lời giải: a) Toàn bộ dữ liệu ở một nơi. b) Ưu điểm tính sẵn sàng của hệ phân tán. c) Hệ phân tán chi phí cao hơn, khó bảo mật hơn. d) Nhược điểm của hệ tập trung.
+
+Câu 4. Khi phân tích hệ QTCSDL, một nhóm học sinh đưa ra các nhận định sau.
+a) Hệ QTCSDL là phần mềm, còn CSDL là dữ liệu được lưu có tổ chức. (Đ)
+b) Một hệ QTCSDL chỉ có thể quản trị một CSDL. (S)
+c) Nhờ giao diện lập trình ứng dụng, nhiều phần mềm viết bằng các ngôn ngữ khác nhau có thể cùng khai thác một CSDL. (Đ)
+d) Nếu không có hệ QTCSDL, việc kiểm soát nhiều người cùng cập nhật dữ liệu sẽ dễ dàng hơn. (S)
+Lời giải: a) Đúng. b) Một hệ QTCSDL quản trị được nhiều CSDL. c) Đúng, đây là vai trò của giao diện lập trình ứng dụng. d) Không có hệ QTCSDL thì việc kiểm soát giao dịch phải tự làm, khó hơn nhiều.

@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Tên tiếng Anh của cơ sở dữ liệu là
+A. software.
+B. spreadsheet.
+*C. database.
+D. hardware.
+Lời giải: Cơ sở dữ liệu (CSDL) trong tiếng Anh là database.
+
+Câu 2. Trong khái niệm CSDL, các dữ liệu trong một CSDL phải
+A. hoàn toàn không liên quan gì với nhau.
+*B. có liên quan với nhau và được lưu trữ một cách có tổ chức.
+C. được lưu trong nhiều tệp văn bản rời rạc, không theo cấu trúc nào.
+D. chỉ gồm các con số.
+Lời giải: CSDL là tập hợp các dữ liệu có liên quan với nhau, được lưu trữ một cách có tổ chức trên hệ thống máy tính.
+
+Câu 3. Ví dụ nào sau đây có thể coi là một CSDL?
+A. Một bức ảnh chụp lớp học lưu trên điện thoại.
+B. Một bài văn được soạn trong phần mềm soạn thảo.
+C. Một bản nhạc lưu dưới dạng tệp âm thanh.
+*D. Dữ liệu về học sinh, môn học và điểm các môn của một trường, được lưu trữ có tổ chức trên máy tính.
+Lời giải: Dữ liệu học sinh, môn học, điểm có liên quan với nhau và được lưu có tổ chức: đó là CSDL. Các trường hợp còn lại chỉ là một tệp đơn lẻ.
+
+Câu 4. Tính không dư thừa của CSDL đòi hỏi
+A. dữ liệu không được phép thay đổi.
+*B. hạn chế tối đa việc lưu trữ lặp lại một dữ liệu.
+C. mỗi bảng chỉ có một cột.
+D. không lưu dữ liệu số thập phân.
+Lời giải: Không dư thừa là hạn chế lưu lặp lại; dữ liệu nào tính được từ dữ liệu đã có thì không cần lưu.
+
+Câu 5. Tính nhất quán của CSDL có nghĩa là
+*A. một dữ liệu dù lấy ra ở đâu, lúc nào cũng có cùng một giá trị đúng, sau các thao tác cập nhật không mâu thuẫn nhau.
+B. CSDL chỉ có một bảng duy nhất.
+C. dữ liệu luôn được sắp xếp theo thứ tự bảng chữ cái.
+D. mọi người đều có quyền xem dữ liệu.
+Lời giải: Nhất quán: cùng một dữ liệu không có các giá trị khác nhau ở các nơi, các thời điểm.
+
+Câu 6. Tính bảo mật và an toàn của CSDL KHÔNG bao gồm việc nào sau đây?
+A. Cấp quyền truy cập, quyền sửa đổi khác nhau cho từng người dùng.
+*B. Lưu mỗi dữ liệu ở thật nhiều bảng khác nhau trong CSDL.
+C. Sao lưu để đề phòng dữ liệu bị hỏng, mất.
+D. Ngăn chặn việc sao chép dữ liệu trái phép.
+Lời giải: Lưu lặp lại ở nhiều bảng là dư thừa, dễ làm mất nhất quán, không phải biện pháp bảo mật, an toàn.
+
+Câu 7. Thuộc tính cơ bản nào của CSDL giúp nhiều phần mềm khác nhau có thể dùng chung dữ liệu, thay đổi cách lưu trữ không phải sửa phần mềm?
+A. Tính toàn vẹn.
+B. Tính không dư thừa.
+C. Tính nhất quán.
+*D. Tính độc lập.
+Lời giải: Đó là tính độc lập: dữ liệu được tổ chức lưu trữ độc lập với các phần mềm khai thác.
+
+Câu 8. Khi ghi chép điểm trên giấy, giáo viên chủ nhiệm cần chép lại điểm từ các sổ điểm môn học sang bảng điểm lớp. Với máy tính, bảng điểm lớp có thể có được bằng cách
+A. nhập lại toàn bộ điểm bằng tay vào một bảng mới.
+B. chụp ảnh các sổ điểm môn học.
+*C. ghép dữ liệu từ các bảng điểm môn học theo danh sách lớp mỗi khi cần.
+D. in các bảng điểm môn học rồi dán lại.
+Lời giải: Trên máy tính, bảng điểm lớp được tạo ra (truy xuất) bằng cách ghép các bảng điểm môn học, không phải lưu riêng.
+
+Câu 9. Dư thừa dữ liệu gây ra tác hại nào sau đây?
+*A. Tốn chỗ lưu trữ và dễ dẫn đến lỗi không nhất quán.
+B. Làm dữ liệu luôn chính xác hơn.
+C. Làm máy tính không thể đọc được dữ liệu.
+D. Làm mất hết các ràng buộc dữ liệu.
+Lời giải: Lưu lặp lại vừa tốn dung lượng vừa dễ làm cùng một dữ liệu có các giá trị khác nhau khi cập nhật không đồng bộ.
+
+Câu 10. Hoạt động 2 của bài yêu cầu so sánh các cách ghi chép, lưu trữ kết quả điểm. Lí do nào sau đây KHÔNG phải là lí do cần lưu trữ dữ liệu theo một cấu trúc xác định (dạng bảng)?
+A. Dễ tìm kiếm, sắp xếp, lọc, thống kê dữ liệu.
+B. Có thể đặt quy định cho từng cột để kiểm soát dữ liệu nhập vào.
+*C. Để mỗi dữ liệu được lưu lặp lại ở nhiều nơi cho chắc chắn.
+D. Nhiều người, nhiều phần mềm cùng hiểu và dùng chung được dữ liệu.
+Lời giải: Lưu lặp lại là dư thừa, trái với yêu cầu tổ chức lưu trữ khoa học. Các lí do còn lại đều đúng.
+
+Câu 11. Trong CSDL bán hàng, số lượng hàng tồn kho không được là số âm. Quy định này đảm bảo thuộc tính nào?
+A. Tính độc lập.
+B. Tính bảo mật.
+*C. Tính toàn vẹn.
+D. Tính không dư thừa.
+Lời giải: Đây là ràng buộc về giá trị dữ liệu, thể hiện tính toàn vẹn.
+
+Câu 12. Trong danh bạ điện thoại, chỉ người mở khoá được máy mới xem được các số liên lạc. Điều đó thể hiện thuộc tính nào?
+*A. Tính bảo mật và an toàn.
+B. Tính nhất quán.
+C. Tính toàn vẹn.
+D. Tính độc lập.
+Lời giải: Ngăn người không có quyền truy cập dữ liệu là biện pháp bảo mật.
+
+Câu 13. Một trường lưu tên học sinh ở cả bảng Danh sách học sinh và bảng Điểm. Bạn Minh đổi tên trong giấy khai sinh, nhà trường chỉ sửa ở bảng Danh sách học sinh. Hậu quả là
+A. CSDL vẫn nhất quán vì đã sửa ở một nơi.
+*B. CSDL mất tính nhất quán vì tên của Minh ở hai bảng khác nhau.
+C. CSDL mất tính độc lập.
+D. CSDL không còn bảo mật.
+Lời giải: Tên được lưu ở hai nơi (dư thừa), chỉ sửa một nơi nên hai bảng ghi hai tên khác nhau: mất nhất quán.
+
+Câu 14. Để khắc phục tình huống ở câu trên (tên học sinh lưu ở hai bảng), cách thiết kế tốt hơn là
+*A. chỉ lưu tên ở bảng Danh sách học sinh; bảng Điểm chỉ ghi mã học sinh.
+B. lưu tên học sinh ở thêm một bảng thứ ba để đối chiếu.
+C. xoá bảng Danh sách học sinh.
+D. không bao giờ sửa tên học sinh.
+Lời giải: Mỗi dữ liệu chỉ lưu một lần; bảng Điểm dùng mã học sinh để tham chiếu sang bảng Danh sách học sinh. Như vậy sửa tên chỉ cần sửa một nơi.
+
+Câu 15. Phát biểu nào sau đây là SAI?
+A. Lưu trữ dữ liệu trên máy tính cần được tổ chức một cách khoa học.
+B. Dư thừa dữ liệu dễ dẫn đến lỗi không nhất quán.
+*C. Dữ liệu được lưu lặp lại càng nhiều thì càng nhất quán.
+D. Dữ liệu nên được tổ chức lưu trữ độc lập với phần mềm khai thác.
+Lời giải: Lưu lặp lại càng nhiều thì càng khó cập nhật đồng bộ, càng dễ mất nhất quán.
+
+Câu 16. Người viết phần mềm khai thác dữ liệu KHÔNG cần biết điều gì khi dữ liệu được lưu trữ độc lập với phần mềm?
+A. Phần mềm cần lấy những thông tin nào.
+B. Yêu cầu của người dùng.
+C. Mục đích sử dụng phần mềm.
+*D. Dữ liệu được lưu ở đâu và theo cấu trúc tệp như thế nào.
+Lời giải: Với lưu trữ độc lập, người viết phần mềm không cần biết vị trí và cấu trúc tệp lưu dữ liệu.
+
+Câu 17. Cho bảng điểm: Phạm Như Anh có điểm Toán 10, Văn 8, Tin học 4, Anh văn 2. Nếu lưu sẵn cột điểm trung bình (trung bình cộng bốn môn) thì giá trị đúng phải là
+A. 5.
+*B. 6.
+C. 6.5.
+D. 8.
+Lời giải: (10 + 8 + 4 + 2) : 4 = 24 : 4 = 6.
+
+Câu 18. Tiếp câu trên, điểm Anh văn của Phạm Như Anh được sửa từ 2 thành 6 nhưng cột điểm trung bình lưu sẵn không được tính lại. Giá trị điểm trung bình đúng và lỗi xảy ra là
+A. 6.5; dữ liệu mất tính độc lập.
+B. 6; dữ liệu vẫn nhất quán.
+C. 7; dữ liệu mất tính bảo mật.
+*D. 7; dữ liệu mất nhất quán.
+Lời giải: (10 + 8 + 4 + 6) : 4 = 28 : 4 = 7, nhưng cột lưu sẵn vẫn là 6: hai dữ liệu mâu thuẫn, mất nhất quán.
+
+Câu 19. Trong CSDL điểm, người ta không cho nhập điểm là chữ cái (như “bảy”) vào cột điểm. Mục đích chính là
+A. tăng tính độc lập.
+*B. đảm bảo tính toàn vẹn của dữ liệu.
+C. giảm dư thừa.
+D. tăng tốc độ sao lưu.
+Lời giải: Cột điểm chỉ nhận số trong khoảng quy định: ràng buộc đảm bảo tính toàn vẹn.
+
+Câu 20. Một ngân hàng chuyển tiền: tài khoản người gửi đã bị trừ tiền nhưng tài khoản người nhận chưa được cộng do mất điện giữa chừng. Thuộc tính nào của CSDL bị ảnh hưởng?
+A. Tính độc lập.
+B. Tính thẩm mĩ.
+C. Tính không dư thừa.
+*D. Tính nhất quán.
+Lời giải: Dữ liệu sau cập nhật mâu thuẫn (tiền bị trừ mà không được cộng): mất nhất quán. CSDL cần đảm bảo các cập nhật liên quan cùng hoàn thành hoặc cùng không thực hiện.
+
+Câu 21. Đề xuất nào sau đây về dữ liệu cần quản lí của thư viện là hợp lí nhất?
+A. Chỉ cần một bảng ghi tên sách.
+*B. Sách (mã, tên, tác giả, nhà xuất bản,...), bạn đọc (mã, họ tên, lớp, số thẻ), thẻ thư viện (số thẻ, ngày cấp, ngày hết hạn), mượn trả (số thẻ, mã sách, ngày mượn, ngày trả).
+C. Mỗi lần mượn tạo một tệp văn bản ghi toàn bộ thông tin sách và bạn đọc.
+D. Chỉ cần lưu số lượng sách của thư viện.
+Lời giải: Phương án đúng tách dữ liệu theo từng loại đối tượng, có liên quan với nhau qua mã, đủ cho việc quản lí và hạn chế dư thừa.
+
+Câu 22. Phát biểu nào sau đây đúng khi so sánh tính toàn vẹn và tính nhất quán?
+*A. Toàn vẹn là dữ liệu đúng quy định (ràng buộc); nhất quán là cùng một dữ liệu không có các giá trị mâu thuẫn nhau.
+B. Hai thuộc tính này hoàn toàn giống nhau.
+C. Toàn vẹn là dữ liệu được sao lưu; nhất quán là dữ liệu được mã hoá.
+D. Toàn vẹn chỉ áp dụng cho số; nhất quán chỉ áp dụng cho chữ.
+Lời giải: Toàn vẹn gắn với ràng buộc (ví dụ điểm 0–10); nhất quán gắn với việc không có giá trị mâu thuẫn của cùng một dữ liệu.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một cửa hàng lưu dữ liệu bán hàng: bảng Mặt hàng (mã hàng, tên hàng, đơn giá) và bảng Hoá đơn (số hoá đơn, mã hàng, tên hàng, đơn giá, số lượng, thành tiền).
+a) Tên hàng và đơn giá được lưu ở cả hai bảng nên có dư thừa dữ liệu. (Đ)
+b) Cột thành tiền tính được bằng đơn giá nhân số lượng nên có thể không cần lưu. (Đ)
+c) Khi đổi tên một mặt hàng ở bảng Mặt hàng, dữ liệu vẫn chắc chắn nhất quán dù không sửa bảng Hoá đơn. (S)
+d) Có thể bỏ cột tên hàng ở bảng Hoá đơn vì đã có mã hàng để tra sang bảng Mặt hàng. (Đ)
+Lời giải: a) Tên hàng, đơn giá lặp lại ở hai bảng. b) Dữ liệu tính được từ dữ liệu khác thì không cần lưu. c) Hai bảng ghi hai tên khác nhau cho cùng một mặt hàng: mất nhất quán. d) Mã hàng đủ để tham chiếu, giúp hạn chế dư thừa. (Lưu ý mở rộng: đơn giá trên hoá đơn đôi khi được giữ lại vì giá bán có thể thay đổi theo thời gian.)
+
+Câu 2. CSDL điểm của một trường đặt các quy định: điểm từ 0 đến 10; học sinh chỉ được xem điểm của mình; giáo viên bộ môn chỉ được nhập, sửa điểm môn mình dạy; cuối mỗi ngày dữ liệu được sao lưu sang máy chủ dự phòng.
+a) Quy định điểm từ 0 đến 10 đảm bảo tính toàn vẹn. (Đ)
+b) Phân quyền xem, nhập, sửa điểm là biện pháp đảm bảo tính bảo mật. (Đ)
+c) Sao lưu cuối mỗi ngày giúp khôi phục dữ liệu khi máy chủ chính bị hỏng. (Đ)
+d) Nếu giáo viên nhập điểm 7,5 cho một học sinh thì CSDL sẽ từ chối vì vi phạm ràng buộc. (S)
+Lời giải: a), b), c) Đúng theo các thuộc tính toàn vẹn, bảo mật và an toàn. d) 7,5 nằm trong khoảng 0–10 nên hợp lệ, không vi phạm ràng buộc.
+
+Câu 3. Bệnh viện A lưu hồ sơ bệnh án trong một CSDL. Phần mềm khám chữa bệnh, phần mềm thanh toán bảo hiểm y tế và ứng dụng sổ sức khoẻ điện tử đều lấy dữ liệu từ CSDL này.
+a) Ví dụ này minh hoạ cho tính độc lập của dữ liệu với phần mềm. (Đ)
+b) Mỗi phần mềm nên tự lưu một bản hồ sơ bệnh án riêng để chạy nhanh hơn. (S)
+c) Nếu bệnh viện thay đổi cách lưu trữ bên trong CSDL thì cả ba phần mềm bắt buộc phải viết lại. (S)
+d) Mọi nhân viên bệnh viện nên được quyền sửa mọi hồ sơ bệnh án để làm việc thuận tiện. (S)
+Lời giải: a) Nhiều phần mềm dùng chung một nguồn dữ liệu nhờ lưu trữ độc lập. b) Mỗi phần mềm một bản sẽ dư thừa, dễ mất nhất quán. c) Với lưu trữ độc lập, thay đổi cách lưu không làm phải sửa các phần mềm. d) Trái với tính bảo mật: chỉ người có thẩm quyền mới được sửa.
+
+Câu 4. Bảng điểm lớp: Trần Quốc Bình có Toán 4, Văn 9, Tin học 6, Anh văn 3; Vũ Việt Quang có Toán 7, Văn 4, Tin học 8, Anh văn 6. Điểm trung bình là trung bình cộng bốn môn.
+a) Điểm trung bình của Trần Quốc Bình là 5.5. (Đ)
+b) Điểm trung bình của Vũ Việt Quang là 6.25. (Đ)
+c) Điểm trung bình của Trần Quốc Bình cao hơn của Vũ Việt Quang. (S)
+d) Vì điểm trung bình tính được từ bốn điểm môn nên lưu thêm cột điểm trung bình là dư thừa. (Đ)
+Lời giải: a) (4 + 9 + 6 + 3) : 4 = 22 : 4 = 5.5. b) (7 + 4 + 8 + 6) : 4 = 25 : 4 = 6.25. c) 5.5 < 6.25. d) Đúng theo Luyện tập 1 của bài.

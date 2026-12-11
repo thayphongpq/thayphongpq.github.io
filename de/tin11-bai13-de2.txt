@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Mô hình dữ liệu quan hệ là mô hình tổ chức dữ liệu thành
+A. các tệp văn bản không liên quan với nhau.
+B. một cây thư mục nhiều cấp.
+*C. các bảng chứa dữ liệu của các đối tượng có cùng các thuộc tính, và các bảng có quan hệ với nhau.
+D. các bức ảnh và đoạn video.
+Lời giải: Đây là khái niệm mô hình dữ liệu quan hệ trong SGK.
+
+Câu 2. Hệ QTCSDL dùng để tạo lập, cập nhật và khai thác CSDL quan hệ được gọi là
+A. hệ điều hành.
+*B. hệ QTCSDL quan hệ.
+C. phần mềm bảng tính.
+D. trình duyệt web.
+Lời giải: Ví dụ hệ QTCSDL quan hệ: MySQL, SQL Server, Oracle.
+
+Câu 3. Theo SGK, mô hình CSDL quan hệ
+A. ra đời sau năm 2020.
+B. hầu như không còn được sử dụng.
+C. chỉ dùng cho các trang web âm nhạc.
+*D. là mô hình phổ biến nhất, có mặt trong hầu hết các ứng dụng quản lí.
+Lời giải: Mô hình quan hệ được đề xuất từ những năm 1970 và nay là mô hình phổ biến nhất, có mặt trong hầu hết ứng dụng quản lí, kể cả thư điện tử, mạng xã hội.
+
+Câu 4. Trong bảng Nhạc sĩ, hàng “2 – Văn Cao” là
+A. một bảng.
+B. một trường.
+C. một khoá ngoài.
+*D. một bản ghi.
+Lời giải: Mỗi hàng là một bản ghi, chứa thông tin về một đối tượng cụ thể (nhạc sĩ Văn Cao).
+
+Câu 5. Bảng Ca sĩ gồm các cột Sid và TenCS. Bảng này có bao nhiêu trường?
+A. 1.
+*B. 2.
+C. 4.
+D. 8.
+Lời giải: Mỗi cột là một trường; bảng có hai cột Sid, TenCS.
+
+Câu 6. Khoá chính của bảng Ca sĩ (Sid, TenCS) là
+*A. Sid.
+B. TenCS.
+C. nhóm (Sid, TenCS).
+D. không có.
+Lời giải: Mỗi ca sĩ có mã Sid riêng, không trùng nhau, ít trường nhất: Sid là khoá chính.
+
+Câu 7. Phát biểu nào sau đây về khoá là đúng?
+A. Mỗi bảng chỉ có duy nhất một khoá.
+B. Khoá luôn là trường đầu tiên của bảng.
+*C. Một bảng có thể có nhiều khoá; ta chọn một khoá làm khoá chính.
+D. Giá trị của khoá có thể trùng nhau ở hai bản ghi.
+Lời giải: Bảng có thể có nhiều khoá; giá trị khoá không trùng nhau ở các bản ghi; ta chọn một khoá (thường ít trường nhất) làm khoá chính.
+
+Câu 8. Khoá ngoài của bảng A là
+A. trường có giá trị lớn nhất trong bảng A.
+B. trường không thuộc bảng nào.
+*C. trường hay nhóm trường của bảng A làm thành khoá chính ở một bảng B khác.
+D. trường dùng để sắp xếp bảng A.
+Lời giải: Đó là định nghĩa khoá ngoài; khi đó hai bảng A, B có quan hệ với nhau qua khoá ngoài.
+
+Câu 9. Trong CSDL âm nhạc, bảng Bản nhạc và bảng Nhạc sĩ có quan hệ với nhau qua trường
+A. Mid.
+*B. Aid.
+C. Sid.
+D. TenBN.
+Lời giải: Aid là khoá chính của bảng Nhạc sĩ và là khoá ngoài của bảng Bản nhạc.
+
+Câu 10. Trong CSDL âm nhạc, bảng Bản thu âm và bảng Bản nhạc có chung thuộc tính
+A. Aid.
+*B. Mid.
+C. Sid.
+D. TenNS.
+Lời giải: Mid (mã bản nhạc) có mặt ở cả hai bảng.
+
+Câu 11. Vì sao không chọn trường TenBN (tên bản nhạc) làm khoá chính của bảng Bản nhạc?
+*A. Vì hai bản nhạc khác nhau có thể trùng tên nên TenBN không chắc phân biệt được các bản ghi.
+B. Vì TenBN là trường kiểu số.
+C. Vì TenBN là khoá ngoài.
+D. Vì bảng chỉ được có một trường.
+Lời giải: Khoá phải có giá trị không trùng nhau ở các bản ghi; tên có thể trùng nên dùng mã Mid.
+
+Câu 12. Bảng Bản thu âm có các bản ghi (0001, TK), (0001, LD), (0005, TK), (0005, TN). Nhận định nào đúng?
+A. Mid là khoá vì giá trị không trùng nhau.
+B. Sid là khoá vì giá trị không trùng nhau.
+C. Bảng có hai bản ghi giống hệt nhau.
+*D. Mid và Sid đều có giá trị lặp lại; chỉ cặp (Mid, Sid) là không trùng nhau.
+Lời giải: 0001 lặp lại, TK lặp lại; các cặp (Mid, Sid) đều khác nhau nên khoá chính là (Mid, Sid).
+
+Câu 13. Bản ghi (0002, QH) trong bảng Bản thu âm cho biết
+*A. ca sĩ có mã QH đã thu âm (thể hiện) bản nhạc có mã 0002.
+B. ca sĩ Quốc Hương sáng tác bản nhạc “Trường ca sông Lô”.
+C. nhạc sĩ có mã 0002 là Quốc Hương.
+D. bản nhạc 0002 chưa có ai thu âm.
+Lời giải: Mỗi bản ghi của Bản thu âm gồm mã bản nhạc và mã ca sĩ thể hiện bản nhạc đó. Ca sĩ thể hiện, không phải sáng tác.
+
+Câu 14. Cho bảng Nhạc sĩ: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ; bảng Bản nhạc: (0001, 1, Du kích sông Thao), (0002, 2, Trường ca sông Lô), (0003, 3, Tình ca), (0004, 4, Xa khơi), (0005, 1, Việt Nam quê hương tôi), (0006, 2, Tiến về Hà Nội). Nhạc sĩ Đỗ Nhuận là tác giả của các bản nhạc nào?
+*A. Du kích sông Thao và Việt Nam quê hương tôi.
+B. Trường ca sông Lô và Tiến về Hà Nội.
+C. Tình ca.
+D. Xa khơi.
+Lời giải: Đỗ Nhuận có Aid = 1; các bản nhạc có Aid = 1 là 0001 (Du kích sông Thao) và 0005 (Việt Nam quê hương tôi).
+
+Câu 15. Liên kết bảng Bản nhạc với bảng Nhạc sĩ theo Aid (dữ liệu như câu trên) được một bảng gồm các cột Mid, Aid, TenNS, TenBN. Trong bảng liên kết đó, tên “Văn Cao” xuất hiện bao nhiêu lần?
+A. 1.
+*B. 2.
+C. 3.
+D. 6.
+Lời giải: Văn Cao có Aid = 2, ứng với hai bản nhạc 0002 và 0006, nên tên xuất hiện 2 lần. Đây là sự lặp lại (dư thừa) nếu lưu sẵn bảng liên kết.
+
+Câu 16. Bảng liên kết dữ liệu (ví dụ bảng gồm Mid, Aid, TenNS, TenBN) nên được
+*A. tạo ra khi cần truy xuất, không cần lưu cố định.
+B. lưu cố định thay cho hai bảng ban đầu.
+C. in ra giấy rồi xoá hai bảng ban đầu.
+D. dùng làm bảng duy nhất của CSDL.
+Lời giải: Lưu cố định bảng liên kết sẽ gây dư thừa, dễ mất nhất quán; nó được tạo ra từ các bảng gốc khi cần.
+
+Câu 17. Trong bảng điểm thi tiếng Anh, trường Họ tên nên được khai báo kiểu
+*A. xâu kí tự (ví dụ tối đa 64 kí tự).
+B. số nguyên.
+C. ngày tháng năm.
+D. logic.
+Lời giải: Họ tên là dữ liệu chữ, khai báo xâu kí tự với độ dài tối đa phù hợp.
+
+Câu 18. Trường Giới tính chỉ nhận một trong hai giá trị Nam hoặc Nữ. Theo ví dụ trong bài, kiểu dữ liệu phù hợp là
+A. số thập phân.
+B. ngày tháng năm.
+C. xâu 64 kí tự.
+*D. logic.
+Lời giải: Trường chỉ có hai giá trị có thể dùng kiểu logic (ví dụ đúng là Nam, sai là Nữ).
+
+Câu 19. Khai báo trường Mã KT là xâu 5 kí tự (như A1001) thay vì xâu 64 kí tự nhằm mục đích chủ yếu là
+A. làm dữ liệu dễ đọc hơn trên giấy.
+B. tăng số bản ghi.
+C. biến Mã KT thành khoá ngoài.
+*D. hạn chế lãng phí dung lượng lưu trữ.
+Lời giải: Chọn kiểu dữ liệu, độ dài phù hợp giúp hạn chế lãng phí dung lượng lưu trữ.
+
+Câu 20. Trong kì thi tốt nghiệp THPT, bảng Điểm thi gồm các trường SBD, Mã môn thi, Điểm. Mỗi thí sinh thi nhiều môn, mỗi môn thi một lần. Khoá chính phù hợp của bảng Điểm thi là
+A. SBD.
+*B. nhóm (SBD, Mã môn thi).
+C. Mã môn thi.
+D. Điểm.
+Lời giải: SBD lặp lại (một thí sinh nhiều môn), Mã môn thi lặp lại (một môn nhiều thí sinh); cặp (SBD, Mã môn thi) không trùng nhau.
+
+Câu 21. Tiếp câu trên, bảng Điểm thi có các khoá ngoài nào (biết có bảng Thí sinh với khoá chính SBD và bảng Môn thi với khoá chính Mã môn thi)?
+A. Chỉ có Điểm.
+B. Không có khoá ngoài.
+*C. SBD và Mã môn thi.
+D. Chỉ có Mã môn thi.
+Lời giải: SBD tham chiếu bảng Thí sinh, Mã môn thi tham chiếu bảng Môn thi. Hai khoá ngoài này cùng tạo thành khoá chính của bảng Điểm thi.
+
+Câu 22. Bảng Xe máy có các trường Số đăng kí, Số khung, Số máy, Màu xe. Biết mỗi xe có số đăng kí riêng; cặp (Số khung, Số máy) cũng không trùng nhau giữa các xe. Nên chọn khoá chính là
+A. nhóm (Số khung, Số máy, Màu xe).
+B. Màu xe.
+*C. Số đăng kí, vì là khoá có ít trường nhất.
+D. nhóm (Màu xe, Số máy).
+Lời giải: Bảng có hai khoá: Số đăng kí và (Số khung, Số máy). Chọn khoá có ít trường nhất làm khoá chính: Số đăng kí. Màu xe có thể trùng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho bảng Ca sĩ gồm các bản ghi (TK, Trần Khánh), (LD, Lê Dung), (TN, Tân Nhàn), (QH, Quốc Hương) và bảng Bản thu âm gồm (0001, TK), (0001, LD), (0005, TK), (0005, TN), (0002, QH).
+a) Bảng Ca sĩ có 4 bản ghi và 2 trường. (Đ)
+b) Ca sĩ Trần Khánh có 2 bản thu âm trong bảng Bản thu âm. (Đ)
+c) Thêm bản ghi (0002, QH) một lần nữa vào bảng Bản thu âm là hợp lệ. (S)
+d) Thêm bản ghi (0003, MT) vào bảng Bản thu âm là không hợp lệ nếu bảng Ca sĩ không có ca sĩ mã MT. (Đ)
+Lời giải: a) 4 hàng, 2 cột. b) TK xuất hiện ở (0001, TK) và (0005, TK). c) Trùng giá trị khoá chính (Mid, Sid) nên không hợp lệ. d) Giá trị khoá ngoài Sid phải có trong bảng Ca sĩ.
+
+Câu 2. Một nhóm học sinh thiết kế CSDL quản lí thư viện gồm: Sach(Mã sách, Tên sách, Tác giả), BanDoc(Số thẻ, Họ tên, Lớp), MuonTra(Số thẻ, Mã sách, Ngày mượn, Ngày trả).
+a) Khoá chính của bảng Sach là Mã sách. (Đ)
+b) Số thẻ là khoá ngoài của bảng MuonTra. (Đ)
+c) Có thể chọn Tên sách làm khoá chính của bảng Sach vì tên sách luôn khác nhau. (S)
+d) Nếu một bạn đọc có thể mượn cùng một cuốn sách nhiều lần vào các ngày khác nhau thì nhóm (Số thẻ, Mã sách) không đủ làm khoá chính của bảng MuonTra. (Đ)
+Lời giải: a) Mỗi cuốn một mã riêng. b) Số thẻ là khoá chính của BanDoc. c) Hai sách khác nhau có thể trùng tên. d) Cặp (Số thẻ, Mã sách) có thể lặp lại; cần thêm Ngày mượn vào khoá, chẳng hạn (Số thẻ, Mã sách, Ngày mượn).
+
+Câu 3. Bảng điểm thi tiếng Anh có các bản ghi: (1, Phan Việt An, Nam, 17/10/2005, 6,25), (2, Trần Duy Anh, Nam, 11/09/2004, 8,00), (3, Bùi Thị Hương, Nữ, 20/03/2006, 9,50), (4, Đỗ Hồng Hoa, Nữ, 15/09/2005, 7,75) với các trường SBD, Họ tên, Giới tính, Ngày sinh, Điểm.
+a) SBD có thể làm khoá chính của bảng. (Đ)
+b) Thí sinh có điểm cao nhất là Bùi Thị Hương. (Đ)
+c) Trung bình cộng điểm của 4 thí sinh là 8,00. (S)
+d) Trường Giới tính có thể làm khoá chính vì chỉ có hai giá trị. (S)
+Lời giải: a) Mỗi thí sinh một SBD riêng. b) 9,50 là cao nhất. c) (6,25 + 8,00 + 9,50 + 7,75) : 4 = 31,50 : 4 = 7,875. d) Giá trị Nam, Nữ lặp lại nên Giới tính không phải khoá.
+
+Câu 4. Bàn về việc tổ chức CSDL âm nhạc thành bốn bảng Nhạc sĩ, Ca sĩ, Bản nhạc, Bản thu âm, các bạn đưa ra nhận định sau.
+a) Nhờ các khoá ngoài, có thể biết bản nhạc nào do ai sáng tác, do ai thể hiện. (Đ)
+b) Gộp tất cả vào một bảng duy nhất (tên nhạc sĩ, tên ca sĩ, tên bản nhạc) sẽ làm tên nhạc sĩ, tên bản nhạc lặp lại nhiều lần. (Đ)
+c) Khoá ngoài của một bảng không thể đồng thời là một phần của khoá chính của bảng đó. (S)
+d) Mỗi bảng trong CSDL quan hệ chứa dữ liệu về một loại đối tượng có cùng các thuộc tính. (Đ)
+Lời giải: a) Liên kết các bảng theo Aid, Mid, Sid. b) Một bảng chung gây dư thừa. c) Ở bảng Bản thu âm, Mid và Sid vừa là khoá ngoài vừa cùng tạo thành khoá chính. d) Đúng với mô hình quan hệ.

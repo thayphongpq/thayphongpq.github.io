@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 272" width="520" height="272" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 14.2. Ba thành phần chính của SQL: DDL, DML, DCL và các câu lệnh tiêu biểu</title>
+<rect width="520" height="272" fill="#fbf8f1"/>
+<text x="260" y="24" font-size="15" fill="#1f3b4d" text-anchor="middle" font-weight="700">Ba thành phần chính của SQL</text>
+<rect x="10" y="40" width="160" height="220" rx="8" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="90" y="66" font-size="20" fill="#1f6f78" text-anchor="middle" font-weight="700">DDL</text>
+<text x="90" y="86" font-size="11.5" fill="#333" text-anchor="middle" font-weight="700">định nghĩa dữ liệu</text>
+<text x="90" y="106" font-size="11.5" fill="#444" text-anchor="middle" font-weight="400">Khởi tạo CSDL, tạo bảng,</text>
+<text x="90" y="122" font-size="11.5" fill="#444" text-anchor="middle" font-weight="400">khai báo khoá, sửa bảng</text>
+<rect x="28" y="136" width="124" height="22" rx="4" fill="#10263a"/>
+<text x="90" y="151" font-size="12" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">CREATE DATABASE</text>
+<rect x="28" y="164" width="124" height="22" rx="4" fill="#10263a"/>
+<text x="90" y="179" font-size="12" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">CREATE TABLE</text>
+<rect x="28" y="192" width="124" height="22" rx="4" fill="#10263a"/>
+<text x="90" y="207" font-size="12" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">ALTER TABLE</text>
+<rect x="180" y="40" width="160" height="220" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="260" y="66" font-size="20" fill="#b26a00" text-anchor="middle" font-weight="700">DML</text>
+<text x="260" y="86" font-size="11.5" fill="#333" text-anchor="middle" font-weight="700">thao tác dữ liệu</text>
+<text x="260" y="106" font-size="11.5" fill="#444" text-anchor="middle" font-weight="400">Cập nhật (thêm, xoá, sửa)</text>
+<text x="260" y="122" font-size="11.5" fill="#444" text-anchor="middle" font-weight="400">và truy xuất dữ liệu</text>
+<rect x="198" y="136" width="124" height="22" rx="4" fill="#10263a"/>
+<text x="260" y="151" font-size="12" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">SELECT</text>
+<rect x="198" y="164" width="124" height="22" rx="4" fill="#10263a"/>
+<text x="260" y="179" font-size="12" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">INSERT INTO</text>
+<rect x="198" y="192" width="124" height="22" rx="4" fill="#10263a"/>
+<text x="260" y="207" font-size="12" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">UPDATE</text>
+<rect x="198" y="220" width="124" height="22" rx="4" fill="#10263a"/>
+<text x="260" y="235" font-size="12" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">DELETE</text>
+<rect x="350" y="40" width="160" height="220" rx="8" fill="#f3e6f5" stroke="#7a3e8a" stroke-width="1.5"/>
+<text x="430" y="66" font-size="20" fill="#7a3e8a" text-anchor="middle" font-weight="700">DCL</text>
+<text x="430" y="86" font-size="11.5" fill="#333" text-anchor="middle" font-weight="700">kiểm soát dữ liệu</text>
+<text x="430" y="106" font-size="11.5" fill="#444" text-anchor="middle" font-weight="400">Cấp và thu hồi quyền</text>
+<text x="430" y="122" font-size="11.5" fill="#444" text-anchor="middle" font-weight="400">truy cập của người dùng</text>
+<rect x="368" y="136" width="124" height="22" rx="4" fill="#10263a"/>
+<text x="430" y="151" font-size="12" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">GRANT</text>
+<rect x="368" y="164" width="124" height="22" rx="4" fill="#10263a"/>
+<text x="430" y="179" font-size="12" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">REVOKE</text>
+</svg>

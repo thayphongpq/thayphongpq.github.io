@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif">
+<title>Minh hoạ: Phần mềm phụ thuộc vào cách lưu tệp dữ liệu</title>
+<rect width="520" height="330" fill="#fbf8f1"/>
+<!-- Cửa sổ phần mềm -->
+<rect x="150" y="10" width="220" height="104" rx="6" fill="#fff" stroke="#0b7a75" stroke-width="1.5"/>
+<rect x="150" y="10" width="220" height="22" rx="6" fill="#0b7a75"/>
+<text x="260" y="26" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">Phần mềm quản lí điểm</text>
+<text x="162" y="50" font-size="12" fill="#17283b">Hãy nhập họ tên học sinh:</text>
+<rect x="162" y="56" width="150" height="20" fill="#fff" stroke="#9aa5b1"/>
+<text x="168" y="71" font-size="12" fill="#17283b">Phan Thanh Bình</text>
+<rect x="318" y="56" width="40" height="20" rx="3" fill="#dcf1ef" stroke="#0b7a75"/>
+<text x="338" y="71" font-size="12" fill="#0b7a75" text-anchor="middle">OK</text>
+<text x="162" y="100" font-size="12" fill="#17283b">Điểm TB cả năm: <tspan font-weight="700">7.75</tspan></text>
+<!-- Tệp 1 -->
+<rect x="10" y="150" width="240" height="96" rx="6" fill="#fff" stroke="#e3dccd"/>
+<text x="20" y="168" font-size="12" font-weight="700" fill="#5a3a00">Tệp dữ liệu cũ (ngăn cách bằng dấu phẩy)</text>
+<g font-family="Consolas, Courier New, monospace" font-size="11" fill="#17283b">
+  <text x="20" y="188">1,Lê Thái Anh,9,7,8,9,8.25</text>
+  <text x="20" y="204">2,Đinh Hoàn An,7,8,10,6,7.75</text>
+  <text x="20" y="220">3,Phan Thanh Bình,9,6,9,7,7.75</text>
+  <text x="20" y="236">...</text>
+</g>
+<!-- Tệp 2 -->
+<rect x="270" y="150" width="240" height="96" rx="6" fill="#fff" stroke="#b42318"/>
+<text x="280" y="168" font-size="12" font-weight="700" fill="#b42318">Tệp dữ liệu mới (dấu chấm phẩy)</text>
+<g font-family="Consolas, Courier New, monospace" font-size="11" fill="#17283b">
+  <text x="280" y="188">1;Lê Thái Anh;9;7;8;9;8,25</text>
+  <text x="280" y="204">2;Đinh Hoàn An;7;8;10;6;7,75</text>
+  <text x="280" y="220">3;Phan Thanh Bình;9;6;9;7;7,75</text>
+  <text x="280" y="236">...</text>
+</g>
+<path d="M130 148 L190 116" stroke="#0b7a75" stroke-width="2" fill="none"/>
+<path d="M190 116 l-11 2 l5 8 z" fill="#0b7a75"/>
+<text x="62" y="134" font-size="12" fill="#0b7a75">đọc đúng</text>
+<path d="M390 148 L330 116" stroke="#b42318" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+<path d="M330 116 l11 2 l-5 8 z" fill="#b42318"/>
+<text x="392" y="134" font-size="12" fill="#b42318">đọc sai</text>
+<rect x="10" y="258" width="500" height="62" rx="10" fill="#fff" stroke="#e3dccd"/>
+<g font-size="12.5" fill="#17283b">
+  <text x="22" y="280">Chương trình được viết theo đúng cách lưu của tệp cũ. Khi đổi cách lưu</text>
+  <text x="22" y="298">(dấu ngăn cách, dấu thập phân) thì phải sửa lại chương trình.</text>
+  <text x="22" y="314" font-weight="700" fill="#0b7a75">→ Cần tổ chức lưu trữ dữ liệu độc lập với phần mềm.</text>
+</g>
+</svg>

@@ -1,0 +1,196 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nhiệm vụ của bài Thực hành tạo lập cơ sở dữ liệu và các bảng là
+*A. tạo lập CSDL mymusic, khởi tạo bảng nhacsi và khai báo khoá cho bảng như thiết kế ở Bài 18.
+B. cài đặt MySQL và HeidiSQL.
+C. nhập dữ liệu và truy vấn bảng banthuam.
+D. sao lưu CSDL mymusic ra tệp.
+Lời giải: Nhiệm vụ: tạo lập CSDL mới tên mymusic, khởi tạo bảng nhacsi, khai báo các khoá theo thiết kế ở Bài 18.
+
+Câu 2. Trước khi tạo CSDL bằng HeidiSQL, em cần làm gì?
+A. Tạo sẵn bảng nhacsi.
+*B. Mở HeidiSQL và kết nối tới máy chủ MySQL bằng tài khoản hợp lệ.
+C. Gỡ bỏ MySQL.
+D. Đổi giao diện HeidiSQL sang tiếng Anh.
+Lời giải: HeidiSQL là phần mềm khách; phải kết nối được tới máy chủ MySQL (Bài 17) thì mới tạo được CSDL.
+
+Câu 3. Sau khi tạo xong, CSDL mymusic xuất hiện ở đâu?
+A. Trong thẻ Truy vấn.
+B. Trong hộp thoại quản lí phiên.
+*C. Trong vùng danh sách bên trái của cửa sổ HeidiSQL.
+D. Trên màn hình nền của Windows.
+Lời giải: Vùng bên trái hiện danh sách các CSDL đã có trên máy chủ, trong đó có mymusic vừa tạo.
+
+Câu 4. Trong tên kiểu đối chiếu utf8mb4_general_ci, phần _ci (case insensitive) có nghĩa là
+A. chỉ lưu chữ in hoa.
+B. không lưu được chữ số.
+C. chỉ dùng cho tiếng Anh.
+*D. khi so sánh xâu không phân biệt chữ hoa và chữ thường.
+Lời giải: ci là viết tắt của case insensitive: khi so sánh, tìm kiếm, chữ hoa và chữ thường được coi như nhau.
+
+Câu 5. Khi tạo bảng nhacsi, tên bảng được nhập vào đâu?
+A. Vào ô Mật khẩu của hộp thoại quản lí phiên.
+*B. Vào ô Tên ở thẻ Bảng trong vùng làm việc chính.
+C. Vào vùng nhật kí phía dưới.
+D. Vào ô Application language.
+Lời giải: Sau khi chọn Tạo mới → Bảng, thẻ Bảng mở ra; nhập tên bảng nhacsi vào ô Tên.
+
+Câu 6. Đã thêm xong trường idNhacsi, muốn thêm tiếp trường tenNhacsi em làm gì?
+*A. Nháy nút Thêm lần nữa để thêm một trường.
+B. Tạo một bảng mới.
+C. Nháy nút Lưu.
+D. Đổi tên idNhacsi thành tenNhacsi.
+Lời giải: Mỗi lần nháy Thêm (Add) là thêm một trường mới vào lưới các cột.
+
+Câu 7. Khi chọn kiểu VARCHAR cho trường tenNhacsi, em cần nhập thêm thông tin nào?
+A. Giá trị AUTO_INCREMENT.
+B. Ngày tạo bảng.
+C. Tên CSDL.
+*D. Độ dài tối đa của xâu, ví dụ 255.
+Lời giải: Kiểu VARCHAR cần độ dài tối đa (ở cột Độ dài); theo thiết kế là VARCHAR(255).
+
+Câu 8. Sau khi khai báo khoá chính cho trường idNhacsi, trong lưới các cột của HeidiSQL thường thấy dấu hiệu nào bên cạnh tên trường?
+A. Dấu X màu đỏ.
+B. Dấu chấm hỏi.
+*C. Biểu tượng chìa khoá.
+D. Không có thay đổi gì.
+Lời giải: HeidiSQL hiện biểu tượng chìa khoá bên cạnh trường khoá, đồng thời phần chỉ mục ghi PRIMARY KEY.
+
+Câu 9. Khi khai báo trường tenNhacsi, ô Cho phép NULL không được đánh dấu. Điều đó có nghĩa là
+A. tenNhacsi bắt buộc phải là số.
+B. tenNhacsi là khoá chính.
+*C. tenNhacsi không được để trống khi thêm bản ghi.
+D. tenNhacsi tự động tăng.
+Lời giải: Không cho phép NULL (NOT NULL) nghĩa là trường không được để trống.
+
+Câu 10. Muốn xem câu lệnh SQL mà HeidiSQL đã gửi tới máy chủ khi tạo CSDL hay bảng, em xem ở đâu?
+*A. Vùng nhật kí phía dưới cửa sổ (hoặc thẻ CREATE code của bảng).
+B. Hộp thoại quản lí phiên.
+C. Thanh tiêu đề.
+D. Menu Trợ giúp.
+Lời giải: Các thao tác bằng chuột đều được chuyển thành câu lệnh SQL; vùng nhật kí hiện các câu lệnh đó, thẻ CREATE code của bảng hiện câu lệnh tạo bảng.
+
+Câu 11. Câu lệnh SQL nào sau đây tạo CSDL mymusic với bộ mã utf8mb4 (cú pháp MySQL)?
+A. `CREATE TABLE mymusic CHARACTER SET utf8mb4;`
+B. `USE mymusic CHARACTER SET utf8mb4;`
+C. `SELECT DATABASE mymusic utf8mb4;`
+*D. `CREATE DATABASE mymusic CHARACTER SET utf8mb4;`
+Lời giải: Tạo CSDL dùng CREATE DATABASE, sau đó có thể ghi CHARACTER SET để chọn bộ mã.
+
+Câu 12. Bạn Bình khai báo đầy đủ các trường của bảng nhacsi nhưng chuyển sang làm việc khác mà quên nháy Lưu. Kết quả là
+A. bảng nhacsi đã được tạo đầy đủ.
+*B. bảng nhacsi chưa được tạo trong CSDL; HeidiSQL sẽ hỏi có lưu thay đổi không.
+C. CSDL mymusic bị xoá.
+D. các trường được thêm vào bảng casi.
+Lời giải: Chỉ khi nháy Lưu, HeidiSQL mới gửi câu lệnh tạo bảng tới máy chủ.
+
+Câu 13. Vì sao không nên đặt tên trường là “tên nhạc sĩ”?
+A. Vì quá ngắn.
+B. Vì HeidiSQL chỉ cho đặt tên bằng chữ số.
+C. Vì tên trường phải trùng với tên bảng.
+*D. Vì có dấu tiếng Việt và khoảng trắng, dễ gây lỗi khi viết câu truy vấn.
+Lời giải: Nên đặt tên không dấu, không khoảng trắng như tenNhacsi để dễ dùng trong câu lệnh SQL.
+
+Câu 14. Trong phần Luyện tập, khoá chính của bảng casi là
+A. tenCasi
+*B. idCasi
+C. idNhacsi
+D. mymusic
+Lời giải: Theo thiết kế ở Bài 18, idCasi (INT, AUTO_INCREMENT) là khoá chính của bảng casi.
+
+Câu 15. Sắp xếp các thao tác tạo bảng casi theo đúng thứ tự: (1) nháy Lưu; (2) chuột phải vào CSDL mymusic, chọn Tạo mới → Bảng, nhập tên casi; (3) chuột phải vào idCasi, chọn Create new index → PRIMARY; (4) nháy Thêm để thêm các trường idCasi, tenCasi.
+A. (1) → (2) → (3) → (4)
+B. (4) → (2) → (1) → (3)
+*C. (2) → (4) → (3) → (1)
+D. (2) → (3) → (1) → (4)
+Lời giải: Tạo bảng và đặt tên → thêm các trường → khai báo khoá chính → lưu.
+
+Câu 16. Trong câu lệnh CREATE TABLE, dòng `PRIMARY KEY (idNhacsi)` dùng để
+*A. khai báo idNhacsi là khoá chính của bảng.
+B. tạo CSDL tên idNhacsi.
+C. xoá trường idNhacsi.
+D. cho phép idNhacsi để trống.
+Lời giải: PRIMARY KEY (tên trường) khai báo khoá chính; tương đương thao tác Create new index → PRIMARY trong HeidiSQL.
+
+Câu 17. Câu lệnh tạo bảng nào sau đây viết đúng cú pháp?
+*A. `CREATE TABLE casi (idCasi INT, tenCasi VARCHAR(255), PRIMARY KEY (idCasi));`
+B. `CREATE casi TABLE (idCasi INT, tenCasi VARCHAR(255));`
+C. `CREATE TABLE casi idCasi INT, tenCasi VARCHAR(255);`
+D. `CREATE TABLE casi (idCasi INT; tenCasi VARCHAR(255));`
+Lời giải: Cú pháp: CREATE TABLE tên_bảng (các trường cách nhau bằng dấu phẩy, ...). Các câu sai: viết CREATE casi TABLE (sai thứ tự từ khoá); thiếu cặp ngoặc bao các trường; dùng dấu chấm phẩy thay cho dấu phẩy giữa các trường.
+
+Câu 18. Trong phần Vận dụng, bảng tinh của CSDL mylist gồm các trường nào?
+A. idHuyen, tenHuyen
+*B. idTinh, tenTinh
+C. idTinh, tenHuyen, tenCasi
+D. tenTinh
+Lời giải: Bảng tinh(idTinh, tenTinh), idTinh kiểu INT AUTO_INCREMENT là khoá chính, tenTinh kiểu VARCHAR(255).
+
+Câu 19. Muốn tên ca sĩ trong bảng casi không bị nhập trùng, ngoài khoá chính idCasi, em khai báo thêm
+A. AUTO_INCREMENT cho tenCasi.
+B. khoá chính thứ hai cho tenCasi.
+*C. khoá cấm trùng lặp UNIQUE cho tenCasi (Create new index → UNIQUE).
+D. kiểu INT cho tenCasi.
+Lời giải: Khoá UNIQUE không cho giá trị trùng nhau. Mỗi bảng chỉ có một khoá chính; AUTO_INCREMENT chỉ dùng cho trường số.
+
+Câu 20. Bảng nhacsi vừa tạo còn trống, idNhacsi có thuộc tính AUTO_INCREMENT. Em lần lượt thêm ba nhạc sĩ Đỗ Nhuận, Văn Cao, Hoàng Việt mà không nhập idNhacsi. Giá trị idNhacsi của ba bản ghi lần lượt là
+A. 0, 1, 2
+*B. 1, 2, 3
+C. 3, 2, 1
+D. Cả ba đều để trống
+Lời giải: AUTO_INCREMENT tự cấp giá trị tăng dần bắt đầu từ 1 cho bảng mới: 1, 2, 3.
+
+Câu 21. Thư viện cần bảng sach(idSach, tenSach) trong đó idSach là mã số tự tăng của sách. Khai báo nào phù hợp cho idSach?
+A. VARCHAR(255), cho phép NULL.
+B. DATE, khoá chính.
+C. INT, khoá ngoài.
+*D. INT, AUTO_INCREMENT, khoá chính.
+Lời giải: Mã số tự tăng dùng kiểu INT, AUTO_INCREMENT và làm khoá chính, giống idNhacsi của bảng nhacsi.
+
+Câu 22. Trong câu lệnh tạo bảng sau, phần nào là cú pháp riêng của MySQL (các hệ QTCSDL khác có thể viết khác)?
+```sql
+CREATE TABLE nhacsi (
+  idNhacsi  INT NOT NULL AUTO_INCREMENT,
+  tenNhacsi VARCHAR(255) NOT NULL,
+  PRIMARY KEY (idNhacsi)
+);
+```
+A. CREATE TABLE
+*B. AUTO_INCREMENT
+C. NOT NULL
+D. PRIMARY KEY
+Lời giải: CREATE TABLE, NOT NULL, PRIMARY KEY là cú pháp SQL chuẩn; từ khoá AUTO_INCREMENT là của MySQL (các hệ khác dùng cách viết khác, ví dụ SQLite dùng AUTOINCREMENT).
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho câu lệnh (cú pháp MySQL):
+```sql
+CREATE DATABASE mylist
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+```
+a) Câu lệnh tạo một CSDL có tên mylist. (Đ)
+b) CSDL được tạo dùng bộ mã utf8mb4. (Đ)
+c) Câu lệnh này tạo luôn bảng tinh trong CSDL mylist. (S)
+d) Trong HeidiSQL, có thể tạo CSDL này bằng cách chuột phải vào phiên kết nối, chọn Tạo mới → Cơ sở dữ liệu. (Đ)
+Lời giải: a), b), d) Đúng. c) CREATE DATABASE chỉ tạo CSDL rỗng; bảng tinh phải tạo bằng CREATE TABLE (hoặc Tạo mới → Bảng).
+
+Câu 2. Bạn Nam khai báo bảng casi: idCasi kiểu INT, Mặc định AUTO_INCREMENT; tenCasi kiểu VARCHAR(255); nhưng quên khai báo khoá chính rồi nháy Lưu.
+a) MySQL báo lỗi vì trường tự tăng phải là một khoá. (Đ)
+b) Cách khắc phục: chuột phải vào idCasi, chọn Create new index → PRIMARY rồi nháy Lưu. (Đ)
+c) Có thể khắc phục bằng cách đặt AUTO_INCREMENT cho trường tenCasi. (S)
+d) Dù báo lỗi, bảng casi vẫn được tạo đầy đủ trong CSDL. (S)
+Lời giải: a), b) Đúng. c) AUTO_INCREMENT chỉ dùng cho trường số làm khoá, không dùng cho xâu kí tự. d) Câu lệnh bị lỗi thì bảng chưa được tạo.
+
+Câu 3. Sau khi hoàn thành nhiệm vụ của bài, bảng nhacsi đã được lưu.
+a) Bảng nhacsi thuộc CSDL mymusic. (Đ)
+b) Bảng nhacsi có 2 trường là idNhacsi và tenNhacsi. (Đ)
+c) Bảng nhacsi đã có sẵn dữ liệu 4 nhạc sĩ. (S)
+d) Khoá chính idNhacsi không cho hai bản ghi có cùng giá trị idNhacsi. (Đ)
+Lời giải: a), b), d) Đúng. c) Bài 19 chỉ tạo cấu trúc bảng; bảng còn trống, việc nhập dữ liệu học ở các bài sau.
+
+Câu 4. Về thứ tự tạo các bảng của CSDL âm nhạc:
+a) Ở Bài 19 tạo các bảng nhacsi (Nhiệm vụ) và casi (Luyện tập). (Đ)
+b) Bảng bannhac có khoá ngoài idNhacsi nên cần tạo sau bảng nhacsi. (Đ)
+c) Có thể tạo bảng banthuam với khoá ngoài idCasi trước khi có bảng casi. (S)
+d) Hai bảng nhacsi và casi không có khoá ngoài. (Đ)
+Lời giải: a), b), d) Đúng. c) Bảng được tham chiếu phải có trước thì mới khai báo được khoá ngoài tới nó.

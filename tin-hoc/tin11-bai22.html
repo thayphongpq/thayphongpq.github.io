@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 22. Thực hành cập nhật bảng dữ liệu có tham chiếu – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 22</small>Thực hành cập nhật bảng dữ liệu có tham chiếu</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu. Thực hành với MySQL qua phần mềm HeidiSQL trên CSDL <b>mymusic</b>: bảng nhacsi, casi đã có dữ liệu (Bài 21); bảng bannhac, banthuam đã tạo (Bài 20) nhưng chưa có dữ liệu.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Cập nhật được dữ liệu cho bảng có khoá ngoài (bảng có tham chiếu) trong HeidiSQL.</li>
+  <li>Biết hệ quản trị CSDL kiểm soát dữ liệu của trường khoá ngoài như thế nào: chỉ nhận giá trị có trong bảng tham chiếu, không cho xoá dữ liệu đang được tham chiếu.</li>
+  <li>Truy xuất được dữ liệu của bảng có khoá ngoài theo các tiêu chí khác nhau.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Khi cập nhật một bảng có khoá ngoài, dữ liệu của trường khoá ngoài phải là dữ liệu tham chiếu, tức là phải có sẵn trong bảng được tham chiếu. Chẳng hạn mỗi bản nhạc trong bảng bannhac phải ghi mã của một nhạc sĩ <b>đã có</b> trong bảng nhacsi. HeidiSQL hỗ trợ kiểm soát điều này như thế nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<ul>
+  <li>Khi nhập ô của trường khoá ngoài (idNhacsi), HeidiSQL hiện một <b>danh sách thả xuống</b> lấy từ bảng tham chiếu (nhacsi) để <b>chọn</b>, không phải nhớ và gõ mã; như vậy chỉ chọn được giá trị đã có.</li>
+  <li>Nếu cố nhập một giá trị không có trong bảng tham chiếu, hệ quản trị <b>báo lỗi</b> và không ghi dòng đó.</li>
+  <li>Nếu xoá (hoặc sửa mã) một dòng ở bảng tham chiếu mà còn dòng khác tham chiếu tới, hệ quản trị cũng <b>báo lỗi</b> và không cho thực hiện.</li>
+</ul>
+<p>Đó là cách hệ quản trị CSDL bảo đảm <b>toàn vẹn tham chiếu</b> giữa các bảng.</p></details></div>
+
+<h2>1. Cập nhật dữ liệu bảng bannhac</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 1. Cập nhật dữ liệu bảng bannhac</b> (idBannhac, tenBannhac, idNhacsi), trong đó idNhacsi là khoá ngoài tham chiếu tới bảng nhacsi.</div>
+<p><b>Thêm mới dữ liệu:</b></p>
+<ol>
+  <li>Chọn bảng <b>bannhac</b> ở khung bên trái, vào thẻ <b>Dữ liệu</b>.</li>
+  <li>Nháy chuột phải lên vùng dữ liệu, chọn <b>Chèn hàng</b>.</li>
+  <li>Để trống ô <b>idBannhac</b> (tự tăng). Nháy đúp ô <b>tenBannhac</b>, nhập tên bản nhạc.</li>
+  <li>Nháy đúp ô <b>idNhacsi</b>: HeidiSQL hiện <b>danh sách thả xuống</b> các giá trị lấy từ bảng nhacsi. Chọn đúng nhạc sĩ sáng tác bản nhạc.</li>
+  <li>Chuyển sang hàng khác (hoặc nhấn Enter) để ghi dữ liệu. Lặp lại cho các bản nhạc khác.</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin11-h22-1.svg" width="520" height="300" alt="Thẻ Dữ liệu của bảng mymusic.bannhac gồm ba cột idBannhac, tenBannhac, idNhacsi với các dòng 1 Du kích sông Thao 1, 2 Trường ca sông Lô 2, dấu ba chấm, 7 Nhạc rừng 3, 8 Tiếng hát giữa rừng Pắc Bó 4. Dòng mới màu vàng: idBannhac (tự tăng), tenBannhac Mùa xuân đầu tiên, ô idNhacsi đang mở danh sách thả xuống gồm 1: Đỗ Nhuận, 2: Văn Cao (đang chọn), 3: Hoàng Việt, 4: Nguyễn Tài Tuệ. Chú thích bên trái: nháy đúp ô idNhacsi (khoá ngoài), HeidiSQL hiện danh sách các nhạc sĩ lấy từ bảng nhacsi, chỉ cần chọn, không phải gõ mã."><figcaption>Nhập trường khoá ngoài idNhacsi bằng danh sách thả xuống (sơ đồ giản lược; cách hiện danh sách có thể khác đôi chút tuỳ phiên bản HeidiSQL)</figcaption></figure>
+<p>Nhập dữ liệu cho bảng bannhac:</p>
+<div class="bang"><table>
+  <tr><th>idBannhac</th><th>tenBannhac</th><th>idNhacsi</th><th>(nhạc sĩ tương ứng)</th></tr>
+  <tr><td>1</td><td>Du kích sông Thao</td><td>1</td><td>Đỗ Nhuận</td></tr>
+  <tr><td>2</td><td>Trường ca sông Lô</td><td>2</td><td>Văn Cao</td></tr>
+  <tr><td>3</td><td>Tình ca</td><td>3</td><td>Hoàng Việt</td></tr>
+  <tr><td>4</td><td>Xa khơi</td><td>4</td><td>Nguyễn Tài Tuệ</td></tr>
+  <tr><td>5</td><td>Việt Nam quê hương tôi</td><td>1</td><td>Đỗ Nhuận</td></tr>
+  <tr><td>6</td><td>Tiến về Hà Nội</td><td>2</td><td>Văn Cao</td></tr>
+  <tr><td>7</td><td>Nhạc rừng</td><td>3</td><td>Hoàng Việt</td></tr>
+  <tr><td>8</td><td>Tiếng hát giữa rừng Pắc Bó</td><td>4</td><td>Nguyễn Tài Tuệ</td></tr>
+</table></div>
+<p class="trang-sgk">Dữ liệu theo bài giảng của thầy. Cột “nhạc sĩ tương ứng” chỉ để em đối chiếu, không phải là một trường của bảng bannhac: bảng bannhac chỉ lưu <b>mã</b> nhạc sĩ.</p>
+<p><b>Chỉnh sửa, xoá dữ liệu</b> làm như Bài 21: nháy đúp vào ô để sửa (với ô idNhacsi thì chọn lại trong danh sách); chọn dòng, nháy chuột phải → <b>Xoá hàng</b> để xoá.</p>
+<p><b>Câu lệnh SQL tương đương (mở rộng):</b></p>
+<pre><code>INSERT INTO bannhac (tenBannhac, idNhacsi) VALUES
+  ('Du kích sông Thao', 1), ('Trường ca sông Lô', 2),
+  ('Tình ca', 3), ('Xa khơi', 4),
+  ('Việt Nam quê hương tôi', 1), ('Tiến về Hà Nội', 2),
+  ('Nhạc rừng', 3), ('Tiếng hát giữa rừng Pắc Bó', 4);</code></pre>
+
+<p><b>Câu hỏi.</b> Vì sao khi nhập ô idNhacsi, dùng danh sách thả xuống thì tốt hơn gõ trực tiếp con số?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Vì danh sách lấy từ bảng nhacsi nên chỉ chứa các mã đã có, kèm theo tên nhạc sĩ để dễ nhận ra. Người nhập không phải nhớ mã của từng nhạc sĩ, tránh gõ nhầm mã không tồn tại (bị báo lỗi) hoặc nhầm sang mã của nhạc sĩ khác.</p></details>
+
+<h2>2. Hệ quản trị kiểm soát dữ liệu tham chiếu như thế nào?</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 2. Thử vi phạm ràng buộc khoá ngoài</b> để thấy hệ quản trị CSDL bảo vệ dữ liệu. Làm lần lượt các thử nghiệm dưới đây và quan sát thông báo.
+<details class="goi-y"><summary>Kết quả thử nghiệm</summary>
+<div class="bang"><table>
+  <tr><th>Thử nghiệm</th><th>Kết quả</th></tr>
+  <tr><td>a) Thêm bản nhạc mới với idNhacsi = <b>9</b> (bảng nhacsi chỉ có mã từ 1 đến 7)</td><td>Báo lỗi <b>SQL Error (1452)</b>: <i>Cannot add or update a child row: a foreign key constraint fails</i>. Dòng mới không được ghi.</td></tr>
+  <tr><td>b) Xoá nhạc sĩ <b>Văn Cao</b> (idNhacsi = 2) trong bảng nhacsi</td><td>Báo lỗi <b>SQL Error (1451)</b>: <i>Cannot delete or update a parent row: a foreign key constraint fails</i>. Không xoá được vì bảng bannhac còn hai bản nhạc (mã 2 và 6) tham chiếu tới Văn Cao.</td></tr>
+  <tr><td>c) Sửa mã của Văn Cao trong bảng nhacsi từ 2 thành 20</td><td>Cũng báo lỗi 1451, không sửa được (vì khoá ngoài đặt On UPDATE là RESTRICT).</td></tr>
+  <tr><td>d) Xoá nhạc sĩ <b>Phan Nhân</b> (idNhacsi = 6) trong bảng nhacsi</td><td>Xoá được, vì chưa có bản nhạc nào tham chiếu tới mã 6.</td></tr>
+  <tr><td>e) Thêm lại bản nhạc “Xa khơi” với idNhacsi = 4</td><td>Báo lỗi <b>SQL Error (1062)</b>: <i>Duplicate entry</i> – vi phạm khoá chống trùng lặp (tenBannhac, idNhacsi) đã khai báo ở Bài 20.</td></tr>
+</table></div>
+<p>Sau thử nghiệm d), nếu muốn giữ đủ dữ liệu cho các bài sau, hãy thêm lại Phan Nhân (mã có thể khác 6 vì mã tự tăng không dùng lại số đã xoá; có thể nháy đúp ô để sửa lại thành 6).</p></details></div>
+<figure class="hinh"><img src="hinh/tin11-h22-2.svg" width="520" height="290" alt="Bên trái là bảng nhacsi (bảng tham chiếu) với dòng 2 Văn Cao được tô đỏ và dòng chữ Xoá hàng Văn Cao?. Bên phải là bảng bannhac (bảng có khoá ngoài) với hai dòng tô đỏ: 2 Trường ca sông Lô có idNhacsi 2 và 6 Tiến về Hà Nội có idNhacsi 2; hai mũi tên đỏ chỉ từ hai dòng này sang dòng Văn Cao. Phía dưới là hộp thông báo lỗi: SQL Error (1451): Cannot delete or update a parent row: a foreign key constraint fails (mymusic.bannhac, CONSTRAINT FK_nhacsi FOREIGN KEY (idNhacsi) REFERENCES nhacsi (idNhacsi)), kèm dòng giải thích: Không xoá được vì còn bản nhạc tham chiếu tới nhạc sĩ này."><figcaption>Không xoá được dòng ở bảng tham chiếu khi còn dữ liệu tham chiếu tới nó (thông báo lỗi giản lược)</figcaption></figure>
+<p>Muốn xoá nhạc sĩ Văn Cao thì trước hết phải xoá các bản nhạc của Văn Cao trong bảng bannhac (hoặc sửa chúng sang nhạc sĩ khác) – nếu các bản nhạc đó lại đang được bảng banthuam tham chiếu thì phải xử lí banthuam trước nữa. Thứ tự xoá ngược với thứ tự tạo bảng: banthuam → bannhac → nhacsi.</p>
+<p>Lưu ý: hệ quản trị chỉ kiểm tra được mã nhạc sĩ <b>có tồn tại</b> hay không. Nếu em chọn nhầm sang một nhạc sĩ khác (mã vẫn có trong bảng nhacsi) thì <b>không có lỗi nào</b> được báo, nhưng dữ liệu đã sai và các kết quả truy xuất sau đó cũng sai. Vì vậy vẫn phải nhập cẩn thận.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Dữ liệu của trường khoá ngoài phải là giá trị <b>đã có</b> trong trường được tham chiếu. HeidiSQL hỗ trợ bằng <b>danh sách thả xuống</b> để chọn.</li>
+  <li>Hệ quản trị CSDL <b>từ chối</b>: thêm/sửa dòng có giá trị khoá ngoài không tồn tại (lỗi 1452); xoá hoặc sửa mã một dòng ở bảng tham chiếu khi còn dữ liệu tham chiếu tới nó (lỗi 1451). Nhờ đó dữ liệu giữa các bảng luôn khớp nhau (<b>toàn vẹn tham chiếu</b>).</li>
+  <li>Thêm dữ liệu theo thứ tự: bảng được tham chiếu trước (nhacsi, casi), rồi bannhac, cuối cùng banthuam.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Nhập dữ liệu bannhac khi bảng nhacsi còn trống: danh sách thả xuống không có gì để chọn và mọi giá trị gõ vào đều bị báo lỗi 1452.</li>
+  <li>Gõ <b>tên</b> nhạc sĩ (ví dụ “Văn Cao”) vào ô idNhacsi: sai, ô này lưu <b>mã số</b> (INT) của nhạc sĩ.</li>
+  <li>Thấy lỗi 1451 khi xoá rồi nghĩ HeidiSQL bị hỏng: đây là hệ quản trị đang bảo vệ dữ liệu; hãy xoá các dòng tham chiếu ở bảng con trước.</li>
+</ul></div>
+
+<h2>3. Truy xuất dữ liệu bảng bannhac</h2>
+<p>Thao tác giống Bài 21: thẻ <b>Dữ liệu</b> để xem, nháy tên trường để sắp xếp, <b>Quick Filter</b> để lọc; hoặc gõ câu truy vấn ở thẻ <b>Truy vấn</b>. Ví dụ:</p>
+<pre><code>-- Các bản nhạc của nhạc sĩ Văn Cao (idNhacsi = 2)
+SELECT * FROM bannhac WHERE idNhacsi = 2;
+
+-- Tên các bản nhạc của Đỗ Nhuận và Hoàng Việt, xếp theo tên
+SELECT tenBannhac FROM bannhac
+WHERE idNhacsi IN (1, 3)
+ORDER BY tenBannhac;</code></pre>
+<pre class="ket-qua">Câu 1: 2 | Trường ca sông Lô | 2
+       6 | Tiến về Hà Nội    | 2
+Câu 2: Du kích sông Thao, Nhạc rừng, Tình ca, Việt Nam quê hương tôi</pre>
+<p>Kết quả chỉ hiện <b>mã</b> nhạc sĩ. Muốn hiện kèm <b>tên</b> nhạc sĩ (lấy từ bảng nhacsi) thì phải truy xuất qua liên kết hai bảng – nội dung của Bài 23.</p>
+
+<p><b>Câu hỏi.</b> Viết câu truy vấn đưa ra các bản nhạc có mã từ 3 đến 6 của nhạc sĩ mã 4, sắp xếp theo mã bản nhạc giảm dần. Kết quả là gì?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<pre><code>SELECT * FROM bannhac
+WHERE idBannhac &gt;= 3 AND idBannhac &lt;= 6 AND idNhacsi = 4
+ORDER BY idBannhac DESC;</code></pre>
+<p>Chỉ có một dòng: 4 | Xa khơi | 4 (bản nhạc 8 cũng của nhạc sĩ mã 4 nhưng có mã lớn hơn 6).</p></details>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Cập nhật dữ liệu vào bảng <b>banthuam</b>.</li>
+  <li>Truy xuất dữ liệu bảng banthuam theo các tiêu chí khác nhau.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Bảng banthuam có hai khoá ngoài nên khi nhập, cả ô <b>idBannhac</b> (lấy từ bannhac) và ô <b>idCasi</b> (lấy từ casi) đều chọn trong danh sách thả xuống. Ví dụ dữ liệu (minh hoạ):</p>
+<div class="bang"><table>
+  <tr><th>idBanthuam</th><th>idBannhac</th><th>idCasi</th><th>(đối chiếu)</th></tr>
+  <tr><td>1</td><td>1</td><td>1</td><td>Du kích sông Thao – Trần Khánh</td></tr>
+  <tr><td>2</td><td>2</td><td>4</td><td>Trường ca sông Lô – Quốc Hương</td></tr>
+  <tr><td>3</td><td>3</td><td>2</td><td>Tình ca – Lê Dung</td></tr>
+  <tr><td>4</td><td>4</td><td>3</td><td>Xa khơi – Tân Nhàn</td></tr>
+  <tr><td>5</td><td>5</td><td>5</td><td>Việt Nam quê hương tôi – Doãn Tần</td></tr>
+  <tr><td>6</td><td>6</td><td>1</td><td>Tiến về Hà Nội – Trần Khánh</td></tr>
+  <tr><td>7</td><td>7</td><td>2</td><td>Nhạc rừng – Lê Dung</td></tr>
+  <tr><td>8</td><td>8</td><td>3</td><td>Tiếng hát giữa rừng Pắc Bó – Tân Nhàn</td></tr>
+  <tr><td>9</td><td>4</td><td>4</td><td>Xa khơi – Quốc Hương</td></tr>
+</table></div>
+<p>Một bản nhạc có thể có nhiều bản thu âm của các ca sĩ khác nhau (bản nhạc 4 có hai bản thu âm: dòng 4 và dòng 9).</p>
+<p>2. Một số câu truy vấn:</p>
+<pre><code>SELECT * FROM banthuam WHERE idCasi = 3;             -- bản thu âm của ca sĩ mã 3
+SELECT * FROM banthuam WHERE idBannhac = 4;          -- các bản thu âm của bản nhạc mã 4
+SELECT idBannhac, idCasi FROM banthuam ORDER BY idCasi, idBannhac;
+SELECT * FROM banthuam WHERE idCasi = 1 OR idCasi = 2;</code></pre>
+<p>Kết quả: câu 1: dòng 4 và 8; câu 2: dòng 4 và 9; câu 3: các cặp (1, 1), (6, 1), (3, 2), (7, 2), (4, 3), (8, 3), (2, 4), (4, 4), (5, 5); câu 4: dòng 1, 3, 6, 7.</p>
+<p>Thử thêm một bản thu âm với idCasi = 9 (không có ca sĩ mã 9): bị báo lỗi 1452.</p></details>
+
+<h2>5. Vận dụng</h2>
+<p>Hãy thực hành cập nhật và truy xuất bảng Quận/Huyện (bảng <b>huyen</b>) trong CSDL quản lí danh sách tên các Quận/Huyện, Tỉnh/Thành phố (CSDL <b>mylist</b>).</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Bảng huyen (idHuyen, tenHuyen, idTinh) có khoá ngoài idTinh tham chiếu tới bảng tinh (Bài 20, 21). Khi nhập, ô idTinh chọn trong danh sách các tỉnh. Ví dụ dữ liệu (dùng mã tỉnh ở Bài 21: 1 An Giang, 4 Đồng Tháp, 5 Hà Nội, 6 Hải Phòng):</p>
+<div class="bang"><table>
+  <tr><th>idHuyen</th><th>tenHuyen</th><th>idTinh</th></tr>
+  <tr><td>1</td><td>Ba Đình</td><td>5</td></tr>
+  <tr><td>2</td><td>Hoàn Kiếm</td><td>5</td></tr>
+  <tr><td>3</td><td>Lê Chân</td><td>6</td></tr>
+  <tr><td>4</td><td>Ngô Quyền</td><td>6</td></tr>
+  <tr><td>5</td><td>Chợ Mới</td><td>1</td></tr>
+  <tr><td>6</td><td>Lai Vung</td><td>4</td></tr>
+</table></div>
+<pre><code>SELECT * FROM huyen WHERE idTinh = 5;            -- các quận của Hà Nội: Ba Đình, Hoàn Kiếm
+SELECT tenHuyen FROM huyen WHERE idTinh IN (1, 4) ORDER BY tenHuyen;  -- Chợ Mới, Lai Vung</code></pre>
+<p>Thử xoá tỉnh Hà Nội (idTinh = 5) trong bảng tinh: bị báo lỗi 1451 vì còn quận tham chiếu tới. Xoá tỉnh Quảng Trị (idTinh = 7) thì được, vì chưa có huyện nào của Quảng Trị trong bảng huyen.</p>
+<p class="trang-sgk">Dữ liệu chỉ để luyện tập, theo đơn vị hành chính trước ngày 01/7/2025; hiện nay không còn cấp huyện.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Khi cập nhật bảng có khoá ngoài, dữ liệu của trường khoá ngoài phải thoả mãn điều kiện gì?</li>
+  <li>HeidiSQL hỗ trợ nhập trường khoá ngoài như thế nào?</li>
+  <li>Thêm bản nhạc có idNhacsi không tồn tại trong bảng nhacsi thì xảy ra điều gì?</li>
+  <li>Vì sao không xoá được nhạc sĩ Văn Cao khỏi bảng nhacsi? Muốn xoá thì phải làm gì trước?</li>
+  <li>Vì sao xoá được nhạc sĩ Phan Nhân?</li>
+  <li>Nếu chọn nhầm nhạc sĩ (mã vẫn tồn tại) cho một bản nhạc, hệ quản trị có báo lỗi không?</li>
+  <li>Phải thêm dữ liệu cho các bảng của mymusic theo thứ tự nào?</li>
+  <li>Viết câu truy vấn đưa ra các bản nhạc của nhạc sĩ mã 3.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Phải là giá trị đã có trong trường được tham chiếu của bảng tham chiếu (ví dụ idNhacsi của bannhac phải có trong nhacsi).</li>
+  <li>Nháy đúp ô khoá ngoài thì hiện danh sách thả xuống các giá trị lấy từ bảng tham chiếu để chọn.</li>
+  <li>Hệ quản trị báo lỗi (SQL Error 1452 – a foreign key constraint fails) và không ghi dòng đó.</li>
+  <li>Vì bảng bannhac còn bản nhạc (mã 2, 6) tham chiếu tới Văn Cao. Phải xoá các bản nhạc đó (hoặc sửa sang nhạc sĩ khác) trước; nếu chúng có bản thu âm trong banthuam thì xử lí banthuam trước nữa.</li>
+  <li>Vì chưa có bản nhạc nào trong bannhac tham chiếu tới mã của Phan Nhân.</li>
+  <li>Không. Hệ quản trị chỉ kiểm tra mã có tồn tại hay không; dữ liệu sai do chọn nhầm phải do người nhập cẩn thận tránh.</li>
+  <li>nhacsi và casi trước, rồi bannhac, cuối cùng banthuam.</li>
+  <li><code>SELECT * FROM bannhac WHERE idNhacsi = 3;</code> (kết quả: 3 Tình ca, 7 Nhạc rừng).</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai21.html">← Bài 21. Thực hành cập nhật và truy xuất dữ liệu các bảng</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 22 ›</a>
+  <a href="tin11-bai23.html">Bài 23. Thực hành truy xuất dữ liệu qua liên kết các bảng →</a>
+</nav>
+</main>
+</body>
+</html>

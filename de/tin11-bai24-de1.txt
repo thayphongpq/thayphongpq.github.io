@@ -1,0 +1,189 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Sao lưu (backup) CSDL là
+A. xoá bớt các bảng không dùng đến để CSDL gọn hơn.
+*B. tạo bản sao cấu trúc và dữ liệu của CSDL, cất ra nơi khác để dùng khi cần.
+C. đặt mật khẩu cho tài khoản truy cập CSDL.
+D. sắp xếp lại dữ liệu trong các bảng theo khoá chính.
+Lời giải: Sao lưu là tạo bản sao của CSDL (cấu trúc các bảng và dữ liệu) cất ra nơi khác, để khi có sự cố có thể dùng bản sao đó phục hồi.
+
+Câu 2. Phục hồi (restore) CSDL là
+A. xoá tệp sao lưu sau khi đã dùng xong.
+B. tạo thêm một CSDL rỗng có cùng tên.
+C. cài đặt lại hệ điều hành cho máy chủ.
+*D. dùng bản sao lưu để dựng lại CSDL khi CSDL bị hỏng, bị xoá nhầm hay máy gặp sự cố.
+Lời giải: Phục hồi là dùng tệp sao lưu để dựng lại CSDL (cấu trúc và dữ liệu) như thời điểm sao lưu.
+
+Câu 3. Trong HeidiSQL, để sao lưu CSDL đang chọn thành tệp SQL, ta chọn
+A. Tập tin → Load SQL file…
+B. Chỉnh sửa → Sao chép
+C. Truy vấn → Thực hiện
+*D. Các công cụ → Export database as SQL
+Lời giải: Lệnh sao lưu là Export database as SQL trong bảng chọn Các công cụ (Tools). Load SQL file… trong bảng chọn Tập tin dùng khi phục hồi.
+
+Câu 4. Trong HeidiSQL, để nạp tệp sao lưu .sql vào ô soạn thảo khi phục hồi CSDL, ta chọn
+A. Đi đến → Trợ giúp
+B. Các công cụ → Export database as SQL
+*C. Tập tin → Load SQL file…
+D. Tìm kiếm → Tìm văn bản
+Lời giải: Tập tin (File) → Load SQL file… mở tệp .sql và nạp các câu lệnh vào thẻ Truy vấn để chạy.
+
+Câu 5. Sau khi đã nạp tệp sao lưu vào thẻ Truy vấn, để chạy toàn bộ các câu lệnh trong tệp ta nháy nút ► hoặc nhấn phím
+*A. F9.
+B. F5.
+C. F1.
+D. F12.
+Lời giải: Nút ► (Thực hiện) tương ứng phím F9, chạy các câu lệnh SQL trong ô soạn thảo.
+
+Câu 6. Sau khi phục hồi, cây CSDL bên trái của HeidiSQL chưa hiện CSDL mymusic. Em nhấn phím nào để làm mới?
+A. F1.
+B. F9.
+*C. F5.
+D. Esc.
+Lời giải: Phím F5 làm mới hiển thị; khi đó CSDL vừa phục hồi hiện lên ở cây bên trái.
+
+Câu 7. Tệp sao lưu CSDL do lệnh Export database as SQL của HeidiSQL tạo ra (với Output là một tệp) thường có phần mở rộng là
+*A. .sql
+B. .xlsx
+C. .docx
+D. .exe
+Lời giải: HeidiSQL ghi bản sao thành tệp văn bản đuôi .sql chứa các câu lệnh SQL.
+
+Câu 8. Nội dung của tệp sao lưu mymusic.sql do HeidiSQL tạo ra gồm
+A. hình ảnh chụp màn hình các bảng.
+B. mã máy của chương trình MySQL.
+C. chỉ danh sách tên các bảng.
+*D. các câu lệnh SQL như CREATE DATABASE, CREATE TABLE, INSERT INTO,...
+Lời giải: Tệp .sql là tệp văn bản chứa các câu lệnh SQL tạo CSDL, tạo bảng và chèn dữ liệu; phục hồi chính là chạy lại các câu lệnh này.
+
+Câu 9. Trong cửa sổ sao lưu, ở mục Table(s), đánh dấu Drop có tác dụng gì khi phục hồi từ tệp sao lưu?
+*A. Xoá bảng cũ (nếu đang tồn tại) trước khi tạo lại bảng.
+B. Xoá tệp sao lưu sau khi phục hồi xong.
+C. Không cho phép tạo lại bảng.
+D. Xoá toàn bộ máy chủ MySQL.
+Lời giải: Drop ghi vào tệp lệnh xoá bảng nếu bảng đã có (DROP TABLE IF EXISTS); sau đó Create tạo lại bảng đúng cấu trúc đã sao lưu.
+
+Câu 10. Tuỳ chọn Data là “Delete + insert (truncate existing data)” khi sao lưu có nghĩa là khi phục hồi sẽ
+A. chỉ xoá dữ liệu, không chèn dữ liệu.
+*B. xoá dữ liệu đang có trong bảng rồi chèn lại toàn bộ dữ liệu đã sao lưu.
+C. chỉ chèn thêm dữ liệu, giữ nguyên dữ liệu cũ.
+D. chỉ sao lưu cấu trúc, không sao lưu dữ liệu.
+Lời giải: Delete + insert: tệp có lệnh xoá dữ liệu cũ (DELETE) trước các lệnh INSERT, tránh trùng khoá chính hay lẫn dữ liệu cũ.
+
+Câu 11. Nếu khi sao lưu chọn Data là No data thì phục hồi từ tệp đó sẽ được
+A. đầy đủ cấu trúc và dữ liệu.
+B. dữ liệu nhưng không có bảng.
+*C. các bảng đúng cấu trúc nhưng không có dữ liệu.
+D. không có gì vì tệp bị lỗi.
+Lời giải: No data: tệp chỉ có lệnh tạo CSDL, tạo bảng, không có lệnh INSERT nên các bảng phục hồi là bảng rỗng.
+
+Câu 12. Ở mục Output của cửa sổ sao lưu, chọn Single .sql file nghĩa là
+*A. ghi toàn bộ nội dung sao lưu vào một tệp .sql.
+B. ghi mỗi bảng ra một máy tính khác nhau.
+C. chỉ sao lưu một bảng duy nhất.
+D. in nội dung sao lưu ra máy in.
+Lời giải: Single .sql file ghi tất cả các lệnh sao lưu vào một tệp; tên và nơi lưu tệp chọn ở ô Filename.
+
+Câu 13. Muốn chỉ sao lưu riêng bảng banthuam của CSDL mymusic, trong cửa sổ Export database as SQL em làm thế nào?
+A. Đánh dấu tất cả các bảng rồi xoá bớt nội dung tệp.
+B. Chọn Data là No data.
+*C. Ở danh sách bên trái chỉ đánh dấu bảng banthuam, bỏ đánh dấu các bảng khác.
+D. Đổi tên tệp thành banthuam.txt.
+Lời giải: Danh sách CSDL, bảng có ô đánh dấu ở bên trái cửa sổ; chỉ những bảng được đánh dấu mới được ghi vào tệp sao lưu.
+
+Câu 14. Ô Filename trong cửa sổ sao lưu dùng để
+*A. chọn thư mục lưu và đặt tên cho tệp sao lưu.
+B. đặt tên mới cho CSDL mymusic.
+C. nhập mật khẩu của tài khoản root.
+D. chọn bảng cần sao lưu.
+Lời giải: Filename là đường dẫn và tên tệp sao lưu, ví dụ D:\SaoLuu\mymusic.sql; nút bên cạnh ô giúp chọn thư mục.
+
+Câu 15. Vì sao không nên chỉ cất tệp sao lưu trên chính ổ đĩa của máy chủ chứa CSDL?
+A. Vì tệp sao lưu sẽ tự động bị xoá.
+B. Vì HeidiSQL không cho lưu tệp trên ổ đĩa đó.
+*C. Vì nếu ổ đĩa hoặc máy chủ hỏng thì mất cả CSDL lẫn bản sao lưu.
+D. Vì tệp sao lưu làm máy chủ chạy chậm.
+Lời giải: Bản sao phải cất ở nơi khác (ổ đĩa khác, USB, máy khác, lưu trữ trực tuyến) thì khi máy chủ gặp sự cố vẫn còn bản sao để phục hồi.
+
+Câu 16. Theo SGK, chính sách an toàn dữ liệu của một tổ chức cần có
+A. chỉ một mật khẩu dùng chung cho mọi người.
+B. quy định không bao giờ được cập nhật dữ liệu.
+*C. kế hoạch cho các sự cố có thể xảy ra, giải pháp hạn chế và khắc phục, quy định trách nhiệm của người vận hành hệ thống.
+D. quy định xoá dữ liệu cũ sau mỗi tháng.
+Lời giải: SGK nêu chính sách an toàn dữ liệu cần dự kiến sự cố, có giải pháp hạn chế, khắc phục và quy định trách nhiệm người vận hành; về phần mềm, hệ QTCSDL hỗ trợ sao lưu và phục hồi.
+
+Câu 17. Ngày 01/12 bạn Nam sao lưu CSDL mymusic (có chọn Drop). Từ đó đến ngày 10/12 Nam thêm 20 bản thu âm mới. Ngày 10/12 Nam phục hồi từ tệp sao lưu ngày 01/12. Điều gì xảy ra?
+A. CSDL có thêm cả dữ liệu cũ và dữ liệu mới.
+B. Không có gì thay đổi.
+C. HeidiSQL tự giữ lại 20 bản thu âm mới.
+*D. CSDL trở về như ngày 01/12, 20 bản thu âm thêm sau đó bị mất.
+Lời giải: Với Drop, CSDL hiện có bị xoá rồi tạo lại đúng như lúc sao lưu, nên mọi thay đổi sau ngày 01/12 bị mất. Vì vậy cần sao lưu thường xuyên.
+
+Câu 18. Cách hợp lí để chuyển CSDL mymusic từ máy A sang máy B là
+A. chép thư mục cài đặt HeidiSQL từ máy A sang máy B.
+*B. sao lưu CSDL trên máy A ra tệp .sql, chép tệp sang máy B rồi phục hồi trên máy B.
+C. gõ lại toàn bộ dữ liệu trên máy B.
+D. chụp ảnh màn hình các bảng trên máy A rồi gửi sang máy B.
+Lời giải: Tệp sao lưu chứa câu lệnh tạo bảng và chèn dữ liệu; chạy tệp đó trên máy B (đã có MySQL) sẽ tạo lại CSDL.
+
+Câu 19. Trong tệp sao lưu có câu lệnh sau:
+```sql
+INSERT INTO `nhacsi` (`idNhacsi`, `tenNhacsi`) VALUES (1, 'Văn Cao');
+```
+Khi phục hồi, câu lệnh này có tác dụng gì?
+A. Tạo bảng nhacsi.
+*B. Chèn dòng dữ liệu nhạc sĩ Văn Cao có mã 1 vào bảng nhacsi.
+C. Xoá nhạc sĩ Văn Cao khỏi bảng.
+D. Tìm nhạc sĩ có tên Văn Cao.
+Lời giải: INSERT INTO … VALUES … chèn dữ liệu vào bảng; lệnh tạo bảng là CREATE TABLE.
+
+Câu 20. Sau khi phục hồi CSDL mymusic, câu lệnh nào giúp kiểm tra nhanh bảng banthuam đã có đủ số bản thu âm như lúc sao lưu hay chưa?
+A. `DROP TABLE banthuam;`
+B. `CREATE TABLE banthuam;`
+C. `DELETE FROM banthuam;`
+*D. `SELECT COUNT(*) FROM banthuam;`
+Lời giải: SELECT COUNT(*) đếm số dòng của bảng để so với lúc sao lưu. Các lệnh còn lại xoá hoặc tạo bảng, không dùng để kiểm tra.
+
+Câu 21. Vì sao nên đặt tên tệp sao lưu có kèm ngày, ví dụ mymusic_2026-12-11.sql?
+A. Vì HeidiSQL bắt buộc tên tệp phải có ngày.
+B. Để tệp tự động bị xoá sau một ngày.
+C. Để tệp sao lưu nhỏ hơn.
+*D. Để biết mỗi bản sao lưu được tạo lúc nào và chọn đúng bản cần dùng khi phục hồi.
+Lời giải: Khi có nhiều bản sao lưu, tên kèm ngày giúp phân biệt và chọn bản gần nhất (hoặc bản trước khi xảy ra lỗi) để phục hồi.
+
+Câu 22. Trước khi thử “tạo sự cố” (xoá dữ liệu hoặc xoá CSDL) để luyện tập phục hồi, việc cần làm là
+A. gỡ cài đặt HeidiSQL.
+*B. kiểm tra chắc chắn đã có tệp sao lưu đầy đủ và chỉ làm trên máy thực hành.
+C. tắt máy chủ MySQL.
+D. xoá tệp sao lưu cũ.
+Lời giải: Chỉ khi đã có tệp sao lưu đầy đủ (mở tệp kiểm tra có các lệnh CREATE TABLE, INSERT) thì xoá thử mới an toàn, và chỉ làm trên máy thực hành.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Lan sao lưu CSDL mymusic trong HeidiSQL: chọn CSDL mymusic, chọn Các công cụ → Export database as SQL, đánh dấu mymusic và cả năm bảng, Database(s): Drop, Create; Table(s): Drop, Create; Data: Delete + insert; Output: Single .sql file; Filename: D:\SaoLuu\mymusic.sql rồi nháy Export.
+a) Vì chọn Drop nên ngay khi nháy Export, CSDL mymusic trên máy của Lan bị xoá. (S)
+b) Sau khi xuất xong, Lan có một tệp mymusic.sql trong thư mục D:\SaoLuu. (Đ)
+c) Tệp sao lưu chứa cả cấu trúc các bảng lẫn dữ liệu. (Đ)
+d) Tệp mymusic.sql chỉ mở được bằng HeidiSQL, không thể xem bằng Notepad. (S)
+Lời giải: a) Drop chỉ ghi lệnh xoá vào tệp; lệnh đó chỉ chạy khi phục hồi, lúc sao lưu CSDL không bị xoá. b) Single .sql file ghi tất cả vào một tệp ở đường dẫn trong Filename. c) Table(s): Create ghi cấu trúc, Data: Delete + insert ghi dữ liệu. d) Tệp .sql là tệp văn bản, xem được bằng Notepad.
+
+Câu 2. CSDL mymusic trên máy của bạn Minh bị xoá nhầm. Minh có tệp sao lưu mymusic.sql tạo hôm qua và tiến hành phục hồi trong HeidiSQL.
+a) Minh chọn Tập tin → Load SQL file…, chọn tệp mymusic.sql rồi nháy Open. (Đ)
+b) Các câu lệnh trong tệp được nạp vào ô soạn thảo; Minh nhấn F9 để chạy. (Đ)
+c) Sau khi chạy xong, Minh nhấn F5 để cây bên trái hiện lại CSDL mymusic. (Đ)
+d) Dữ liệu Minh nhập vào CSDL sau thời điểm sao lưu hôm qua cũng được phục hồi. (S)
+Lời giải: a), b), c) Đúng các bước phục hồi: nạp tệp, chạy (F9), làm mới (F5). d) Tệp sao lưu chỉ chứa dữ liệu tại thời điểm sao lưu; dữ liệu nhập sau đó không có trong tệp.
+
+Câu 3. Bảng banthuam có 7 dòng. Bạn Quân sao lưu riêng bảng banthuam ra tệp banthuam.sql (chỉ đánh dấu bảng banthuam; Table(s): Drop, Create; Data: Delete + insert). Sau đó Quân chạy `DELETE FROM banthuam WHERE idBanthuam > 5;` rồi phục hồi từ tệp banthuam.sql.
+a) Ngay sau lệnh DELETE, bảng banthuam còn 5 dòng (giả sử idBanthuam đánh số từ 1 đến 7). (Đ)
+b) Phục hồi từ tệp banthuam.sql làm dữ liệu của các bảng bannhac, casi bị xoá và tạo lại. (S)
+c) Tệp banthuam.sql chứa dữ liệu của cả năm bảng của CSDL mymusic. (S)
+d) Sau khi phục hồi, bảng banthuam có lại đủ 7 dòng. (Đ)
+Lời giải: a) Xoá các dòng có idBanthuam 6, 7, còn 5 dòng. b), c) Tệp chỉ chứa lệnh của bảng banthuam nên các bảng khác không bị ảnh hưởng. d) Tệp có lệnh tạo lại bảng và chèn lại 7 dòng đã sao lưu.
+
+Câu 4. Trường học cần chuyển CSDL quản lí thư viện từ máy tính cũ sang máy tính mới.
+a) Máy mới không cần cài hệ QTCSDL MySQL, chỉ cần mở tệp .sql bằng Notepad là dùng được CSDL. (S)
+b) Trên máy cũ, cần sao lưu CSDL ra tệp .sql có đủ cấu trúc và dữ liệu các bảng. (Đ)
+c) Có thể chép tệp sao lưu sang máy mới bằng USB hoặc qua mạng. (Đ)
+d) Tệp sao lưu chứa toàn bộ dữ liệu ở dạng văn bản đọc được nên cần được giữ cẩn thận. (Đ)
+Lời giải: a) Máy mới phải có MySQL (và HeidiSQL) để chạy các câu lệnh trong tệp, dựng lại CSDL; Notepad chỉ xem được nội dung tệp. b), c) Đúng: sao lưu ra tệp rồi chép sang máy mới. d) Đúng: ai có tệp cũng đọc được dữ liệu, nên phải bảo vệ tệp sao lưu.

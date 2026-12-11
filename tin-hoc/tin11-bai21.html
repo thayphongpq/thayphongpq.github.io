@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 21. Thực hành cập nhật và truy xuất dữ liệu các bảng – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 21</small>Thực hành cập nhật và truy xuất dữ liệu các bảng</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu. Thực hành với MySQL qua phần mềm HeidiSQL trên CSDL <b>mymusic</b> (Bài 19, 20).</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết cách cập nhật dữ liệu một bảng: thêm, sửa, xoá dữ liệu.</li>
+  <li>Biết cách truy xuất dữ liệu một bảng: xem, sắp xếp, tìm kiếm (lọc) trên giao diện HeidiSQL.</li>
+  <li>Viết và thực hiện được câu truy vấn SQL dạng SELECT ... FROM ... WHERE ... ORDER BY ... đơn giản.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Cập nhật và truy xuất dữ liệu là hai công việc chính khi làm việc với một CSDL. Với bảng nhacsi của CSDL mymusic, HeidiSQL hỗ trợ các công việc này như thế nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>HeidiSQL cho phép làm việc trực tiếp trên <b>lưới dữ liệu</b> của bảng (thẻ <b>Dữ liệu</b>): chèn hàng mới, nháy đúp vào ô để sửa, xoá hàng; nháy vào tên trường để sắp xếp; dùng <b>Quick Filter</b> để lọc, tìm kiếm. Ngoài ra có thể gõ câu truy vấn <b>SQL</b> ở thẻ <b>Truy vấn</b> để lấy ra đúng những dữ liệu cần theo điều kiện và thứ tự mong muốn.</p></details></div>
+
+<h2>1. Cập nhật dữ liệu bảng nhacsi</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 1. Cập nhật bảng nhacsi:</b> thêm mới dữ liệu, chỉnh sửa dữ liệu và xoá dòng dữ liệu trong bảng nhacsi (idNhacsi, tenNhacsi).</div>
+
+<h3>a) Thêm mới dữ liệu vào bảng</h3>
+<ol>
+  <li>Chọn bảng cần thêm dữ liệu (<b>nhacsi</b>) ở khung bên trái.</li>
+  <li>Vào thẻ <b>Dữ liệu</b>.</li>
+  <li>Nháy chuột phải lên vùng dữ liệu của bảng, chọn <b>Chèn hàng</b> (hoặc nhấn phím <b>Insert</b>). Một hàng trống xuất hiện.</li>
+  <li>Nháy đúp chuột vào từng ô của hàng để nhập dữ liệu. Trường <b>idNhacsi</b> là tự tăng (AUTO_INCREMENT) nên có thể để trống, hệ quản trị tự điền số tiếp theo.</li>
+  <li>Nhập xong một hàng, chuyển sang hàng khác (hoặc nhấn Enter) để dữ liệu được ghi vào bảng.</li>
+</ol>
+<p>Nhập lần lượt bốn nhạc sĩ:</p>
+<div class="bang"><table>
+  <tr><th>idNhacsi</th><th>tenNhacsi</th></tr>
+  <tr><td>1</td><td>Đỗ Nhuận</td></tr>
+  <tr><td>2</td><td>Văn Cao</td></tr>
+  <tr><td>3</td><td>Hoàng Việt</td></tr>
+  <tr><td>4</td><td>Nguyễn Tài Tuệ</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin11-h21-1.svg" width="520" height="300" alt="Cửa sổ HeidiSQL. Bên trái là cây CSDL mymusic gồm bannhac, banthuam, casi, nhacsi (đang chọn nhacsi). Bên phải là thẻ Dữ liệu đang mở, dòng trạng thái mymusic.nhacsi: 4 hàng. Lưới có hai cột idNhacsi và tenNhacsi, cột tenNhacsi có mũi tên tam giác chỉ lên; bốn dòng 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ và một dòng mới màu vàng, ô idNhacsi ghi (tự tăng). Bảng chọn khi nháy chuột phải gồm Chèn hàng (Ins), Xoá hàng (Ctrl+Del), Quick Filter, Dọn dẹp và Lọc."><figcaption>Thẻ Dữ liệu của bảng nhacsi và bảng chọn khi nháy chuột phải (sơ đồ giản lược)</figcaption></figure>
+
+<h3>b) Chỉnh sửa dữ liệu trong bảng</h3>
+<ol>
+  <li>Nháy đúp chuột vào ô dữ liệu cần sửa.</li>
+  <li>Sửa hoặc nhập lại dữ liệu mới, rồi nhấn Enter.</li>
+</ol>
+<p>Ví dụ: nháy đúp vào ô <b>Hoàng Việt</b>, sửa thành <b>Hoàng Vân</b> để thử; sau đó sửa lại thành <b>Hoàng Việt</b> như ban đầu.</p>
+
+<h3>c) Xoá dòng dữ liệu trong bảng</h3>
+<ol>
+  <li>Chọn (đánh dấu) dòng muốn xoá. Có thể chọn nhiều dòng.</li>
+  <li>Nháy chuột phải và chọn <b>Xoá hàng</b> (hoặc nhấn <b>Ctrl+Delete</b>), rồi xác nhận đồng ý xoá.</li>
+</ol>
+<p>Để thử mà không mất dữ liệu, em có thể chèn một dòng nháp (ví dụ tên “Thử”), rồi xoá dòng đó.</p>
+
+<p><b>Câu lệnh SQL tương đương (mở rộng, để biết).</b> Các thao tác trên lưới dữ liệu được HeidiSQL chuyển thành các câu lệnh SQL:</p>
+<pre><code>INSERT INTO nhacsi (tenNhacsi) VALUES ('Đỗ Nhuận');         -- thêm
+UPDATE nhacsi SET tenNhacsi = 'Hoàng Vân' WHERE idNhacsi = 3; -- sửa
+DELETE FROM nhacsi WHERE idNhacsi = 5;                       -- xoá</code></pre>
+
+<div class="chu-y"><ul>
+  <li>Gõ số vào ô idNhacsi trùng với mã đã có: bị báo lỗi trùng khoá chính. Với trường tự tăng, tốt nhất để trống.</li>
+  <li>Xoá một dòng rồi thêm dòng mới: mã tự tăng <b>không dùng lại</b> số đã xoá mà lấy số tiếp theo (ví dụ bảng có mã 1–4, thêm dòng nháp được mã 5, xoá dòng đó rồi thêm mới thì được mã 6 chứ không phải 5).</li>
+  <li>Xoá nhầm nhiều dòng do đang đánh dấu cả vùng: trước khi xoá hãy kiểm tra những dòng đang được chọn. Dữ liệu đã xoá không lấy lại được bằng Ctrl+Z.</li>
+</ul></div>
+
+<h2>2. Truy xuất dữ liệu từ bảng nhacsi</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 2. Truy xuất dữ liệu bảng nhacsi:</b> a) truy xuất đơn giản; b) truy xuất và sắp xếp kết quả theo thứ tự; c) tìm kiếm.</div>
+<div class="bang"><table>
+  <tr><th>Công việc</th><th>Thao tác trong HeidiSQL</th></tr>
+  <tr><td><b>a) Truy xuất đơn giản</b> (xem toàn bộ dữ liệu)</td><td>Chọn bảng cần xem, chọn thẻ <b>Dữ liệu</b>.</td></tr>
+  <tr><td><b>b) Sắp xếp</b> kết quả theo thứ tự</td><td>Sắp xếp theo trường nào thì nháy chuột vào <b>tên trường</b> đó ở hàng tiêu đề. Mũi tên chỉ <b>lên</b>: tăng dần; mũi tên chỉ <b>xuống</b>: giảm dần. Nháy tiếp để đổi chiều sắp xếp.</td></tr>
+  <tr><td><b>c) Tìm kiếm</b> (lọc)</td><td>Nháy chuột phải vào vùng dữ liệu cần tìm (ví dụ một ô của cột tenNhacsi), chọn <b>Quick Filter</b>, chọn kiểu điều kiện hoặc nhập thông tin cần tìm. Lưới chỉ còn các dòng thoả mãn. Để xoá bộ lọc, chọn <b>Dọn dẹp và Lọc</b>.</td></tr>
+</table></div>
+<p>Quick Filter thực chất tạo ra một điều kiện lọc (giống mệnh đề WHERE của SQL) và hiện ở khung lọc phía trên lưới dữ liệu, ví dụ <code>tenNhacsi LIKE '%Văn%'</code>.</p>
+
+<p><b>Câu hỏi.</b> Muốn xem danh sách nhạc sĩ theo mã từ lớn đến nhỏ thì làm thế nào trên thẻ Dữ liệu?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Nháy chuột vào tên trường <b>idNhacsi</b> ở hàng tiêu đề cho đến khi mũi tên chỉ <b>xuống</b> (giảm dần). Thứ tự hiện ra: 4, 3, 2, 1.</p></details>
+
+<h2>3. Truy xuất dữ liệu với câu truy vấn SQL</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 3.</b> Thêm ba nhạc sĩ <b>Nguyễn Văn Tí</b>, <b>Phan Nhân</b>, <b>Phan Huỳnh Điểu</b> vào bảng nhacsi với mã 5, 6, 7 (nếu trước đó em đã thêm rồi xoá dòng nháp thì mã tự tăng sẽ lớn hơn; có thể nháy đúp ô idNhacsi để sửa lại thành 5, 6, 7). Sau đó dùng câu truy vấn SQL để lấy ra danh sách các nhạc sĩ có tên bắt đầu bằng chữ P, sắp xếp theo tên.</div>
+<p>Các bước:</p>
+<ol>
+  <li>Chọn CSDL <b>mymusic</b> ở khung bên trái, chọn thẻ <b>Truy vấn</b>.</li>
+  <li>Nhập câu truy vấn vào khung soạn thảo.</li>
+  <li>Chọn <b>Thực hiện truy vấn</b> (nút tam giác ▶ trên thanh công cụ, hoặc phím <b>F9</b>). Kết quả hiện ở phía dưới.</li>
+</ol>
+<pre><code>SELECT idNhacsi, tenNhacsi
+FROM nhacsi
+WHERE tenNhacsi LIKE 'P%'
+ORDER BY tenNhacsi;</code></pre>
+<pre class="ket-qua">idNhacsi | tenNhacsi
+7        | Phan Huỳnh Điểu
+6        | Phan Nhân</pre>
+<figure class="hinh"><img src="hinh/tin11-h21-2.svg" width="520" height="300" alt="Thẻ Truy vấn của HeidiSQL. Thanh công cụ có nút tam giác xanh Thực hiện truy vấn (F9). Khung soạn có 4 dòng: SELECT idNhacsi, tenNhacsi; FROM nhacsi; WHERE tenNhacsi LIKE 'P%'; ORDER BY tenNhacsi;. Bên dưới là Kết quả #1 gồm hai cột idNhacsi, tenNhacsi với hai dòng 7 Phan Huỳnh Điểu và 6 Phan Nhân. Bên phải ghi chú WHERE là điều kiện lọc, LIKE 'P%' là bắt đầu bằng P, ORDER BY là sắp xếp, mặc định tăng dần."><figcaption>Thực hiện câu truy vấn ở thẻ Truy vấn (sơ đồ giản lược)</figcaption></figure>
+<p>“Phan Huỳnh Điểu” đứng trước “Phan Nhân” vì sau “Phan ” chữ H đứng trước chữ N trong bảng chữ cái.</p>
+
+<p><b>Cấu trúc câu truy vấn:</b></p>
+<div class="bang"><table>
+  <tr><th>Mệnh đề</th><th>Ý nghĩa</th><th>Ghi chú</th></tr>
+  <tr><td><code>SELECT</code> danh sách trường</td><td>Chọn các trường (cột) cần lấy</td><td>Các trường cách nhau bởi dấu phẩy; dấu <code>*</code> thay cho tất cả các trường.</td></tr>
+  <tr><td><code>FROM</code> tên bảng</td><td>Lấy dữ liệu từ bảng nào</td><td>Nếu làm việc với nhiều CSDL thì viết <b>tên CSDL.tên bảng</b>, ví dụ <code>mymusic.nhacsi</code>.</td></tr>
+  <tr><td><code>WHERE</code> điều kiện</td><td>Chỉ lấy các dòng thoả mãn điều kiện</td><td>Điều kiện là biểu thức logic: so sánh (=, &gt;, &lt;, &gt;=, &lt;=, &lt;&gt;), <code>IN (...)</code>, <code>LIKE</code>, kết hợp bằng <code>AND</code>, <code>OR</code>, <code>NOT</code>.</td></tr>
+  <tr><td><code>ORDER BY</code> trường</td><td>Sắp xếp kết quả</td><td><code>ASC</code> (Ascending): tăng dần – mặc định; <code>DESC</code> (Descending): giảm dần.</td></tr>
+</table></div>
+<p>Trong <code>LIKE</code>, dấu <code>%</code> thay cho một dãy kí tự bất kì (có thể rỗng), dấu <code>_</code> thay cho đúng một kí tự. Ví dụ <code>'P%'</code>: bắt đầu bằng P; <code>'%Văn%'</code>: có chứa “Văn”.</p>
+
+<p><b>Một số ví dụ</b> (bảng nhacsi có 7 dòng: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ, 5 Nguyễn Văn Tí, 6 Phan Nhân, 7 Phan Huỳnh Điểu):</p>
+<div class="bang"><table>
+  <tr><th>Câu truy vấn</th><th>Kết quả</th></tr>
+  <tr><td><code>SELECT * FROM nhacsi WHERE idNhacsi &gt; 5;</code></td><td>6 Phan Nhân; 7 Phan Huỳnh Điểu</td></tr>
+  <tr><td><code>SELECT * FROM nhacsi WHERE tenNhacsi IN ('Phan Nhân', 'Hoàng Việt');</code></td><td>3 Hoàng Việt; 6 Phan Nhân</td></tr>
+  <tr><td><code>SELECT * FROM nhacsi WHERE tenNhacsi LIKE '%Văn%';</code></td><td>2 Văn Cao; 5 Nguyễn Văn Tí</td></tr>
+  <tr><td><code>SELECT * FROM nhacsi WHERE tenNhacsi LIKE 'P%' AND (idNhacsi = 1 OR idNhacsi = 2);</code></td><td>Không có dòng nào (hai nhạc sĩ mã 1, 2 đều không có tên bắt đầu bằng P)</td></tr>
+  <tr><td><code>SELECT tenNhacsi FROM mymusic.nhacsi ORDER BY idNhacsi DESC;</code></td><td>Phan Huỳnh Điểu, Phan Nhân, Nguyễn Văn Tí, Nguyễn Tài Tuệ, Hoàng Việt, Văn Cao, Đỗ Nhuận</td></tr>
+</table></div>
+<p class="trang-sgk">Khi không có ORDER BY, các dòng thường hiện theo thứ tự khoá chính nhưng không được bảo đảm; muốn chắc chắn thứ tự thì dùng ORDER BY. Với bộ mã utf8mb4_general_ci đã chọn ở Bài 19, LIKE và so sánh chuỗi trong MySQL không phân biệt chữ hoa, chữ thường.</p>
+
+<div class="ghi-nho"><ul>
+  <li><b>Cập nhật</b> dữ liệu trên thẻ Dữ liệu: <b>Chèn hàng</b> để thêm, <b>nháy đúp</b> vào ô để sửa, <b>Xoá hàng</b> để xoá.</li>
+  <li><b>Truy xuất</b> trên thẻ Dữ liệu: nháy tên trường để <b>sắp xếp</b>, <b>Quick Filter</b> để tìm kiếm (lọc), <b>Dọn dẹp và Lọc</b> để bỏ lọc.</li>
+  <li>Câu truy vấn: <code>SELECT</code> các trường <code>FROM</code> bảng <code>WHERE</code> điều kiện <code>ORDER BY</code> trường <code>ASC/DESC</code>; gõ ở thẻ <b>Truy vấn</b> và chọn <b>Thực hiện truy vấn</b> (F9).</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Chép câu lệnh từ trình soạn thảo văn bản hay bài trình chiếu nên dấu nháy bị đổi thành nháy cong ‘P%’ hoặc “P%”: MySQL báo lỗi. Chuỗi trong SQL viết giữa hai dấu nháy đơn thẳng <code>'P%'</code>.</li>
+  <li>Viết <code>WHERE tenNhacsi = 'P%'</code>: dấu = so sánh bằng đúng nguyên chuỗi “P%”, không có tác dụng tìm theo mẫu. Muốn tìm theo mẫu phải dùng <code>LIKE</code>.</li>
+  <li>Viết sai tên trường, tên bảng (ví dụ <code>tenNhansi</code> thay cho <code>tenNhacsi</code>): MySQL báo lỗi không biết cột đó.</li>
+  <li>Quên dấu ngoặc khi trộn AND với OR: <code>A AND B OR C</code> được hiểu là <code>(A AND B) OR C</code>.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Viết câu truy vấn lấy ra tên các nhạc sĩ có mã từ 2 đến 4, sắp xếp theo mã giảm dần.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<pre><code>SELECT tenNhacsi FROM nhacsi
+WHERE idNhacsi &gt;= 2 AND idNhacsi &lt;= 4
+ORDER BY idNhacsi DESC;</code></pre>
+<p>Kết quả: Nguyễn Tài Tuệ, Hoàng Việt, Văn Cao.</p></details>
+
+<h2>4. Luyện tập</h2>
+<ol>
+  <li>Cập nhật dữ liệu vào bảng <b>casi</b>: 1 Trần Khánh, 2 Lê Dung, 3 Tân Nhàn, 4 Quốc Hương, 5 Doãn Tần.</li>
+  <li>Truy xuất dữ liệu bảng casi theo các tiêu chí khác nhau.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. Chọn bảng casi → thẻ <b>Dữ liệu</b> → nháy chuột phải → <b>Chèn hàng</b>; để trống ô idCasi (tự tăng), nháy đúp ô tenCasi để nhập tên; lặp lại cho 5 ca sĩ.</p>
+<div class="bang"><table>
+  <tr><th>idCasi</th><th>tenCasi</th></tr>
+  <tr><td>1</td><td>Trần Khánh</td></tr>
+  <tr><td>2</td><td>Lê Dung</td></tr>
+  <tr><td>3</td><td>Tân Nhàn</td></tr>
+  <tr><td>4</td><td>Quốc Hương</td></tr>
+  <tr><td>5</td><td>Doãn Tần</td></tr>
+</table></div>
+<p>2. Một số tiêu chí (có thể làm trên thẻ Dữ liệu hoặc bằng câu truy vấn ở thẻ Truy vấn):</p>
+<pre><code>SELECT * FROM casi ORDER BY tenCasi;                 -- sắp xếp theo tên
+SELECT * FROM casi WHERE tenCasi LIKE 'T%';          -- tên bắt đầu bằng T
+SELECT tenCasi FROM casi WHERE idCasi &gt;= 2 AND idCasi &lt;= 4;
+SELECT * FROM casi ORDER BY idCasi DESC;             -- mã giảm dần</code></pre>
+<p>Kết quả: câu 1: Doãn Tần, Lê Dung, Quốc Hương, Tân Nhàn, Trần Khánh; câu 2: 1 Trần Khánh, 3 Tân Nhàn; câu 3: Lê Dung, Tân Nhàn, Quốc Hương; câu 4: mã 5, 4, 3, 2, 1.</p>
+<p class="trang-sgk">Ở câu 1, MySQL (bộ mã utf8mb4_general_ci) so sánh “Tân” với “Trần” như “Tan” với “Tran” nên Tân Nhàn đứng trước Trần Khánh.</p></details>
+
+<h2>5. Vận dụng</h2>
+<p>Thực hành cập nhật và truy xuất dữ liệu bảng Tỉnh/Thành phố (bảng <b>tinh</b>) trong CSDL quản lí danh sách tên Quận/Huyện, Tỉnh/Thành phố (CSDL <b>mylist</b>, Bài 19).</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>Nhập dữ liệu (theo bài giảng của thầy):</p>
+<div class="bang"><table>
+  <tr><th>idTinh</th><th>tenTinh</th></tr>
+  <tr><td>1</td><td>An Giang</td></tr>
+  <tr><td>2</td><td>Bến Tre</td></tr>
+  <tr><td>3</td><td>Bình Định</td></tr>
+  <tr><td>4</td><td>Đồng Tháp</td></tr>
+  <tr><td>5</td><td>Hà Nội</td></tr>
+  <tr><td>6</td><td>Hải Phòng</td></tr>
+  <tr><td>7</td><td>Quảng Trị</td></tr>
+</table></div>
+<p>Một số câu truy vấn:</p>
+<pre><code>SELECT * FROM tinh WHERE tenTinh LIKE 'B%';                 -- 2 Bến Tre, 3 Bình Định
+SELECT * FROM tinh WHERE tenTinh LIKE 'H%' ORDER BY tenTinh; -- 5 Hà Nội, 6 Hải Phòng
+SELECT tenTinh FROM tinh WHERE idTinh IN (1, 4, 7);         -- An Giang, Đồng Tháp, Quảng Trị</code></pre>
+<p class="trang-sgk">Đây là danh sách để luyện tập theo bài giảng, có trước đợt sắp xếp đơn vị hành chính năm 2025 (từ 01/7/2025 một số tỉnh như Bến Tre, Bình Định đã được hợp nhất với tỉnh khác). Em có thể cập nhật lại dữ liệu cho đúng thực tế: đó cũng là một bài tập cập nhật dữ liệu.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Muốn thêm một dòng vào bảng nhacsi trên HeidiSQL, em làm thế nào?</li>
+  <li>Vì sao khi thêm nhạc sĩ mới có thể để trống ô idNhacsi?</li>
+  <li>Muốn sửa tên một nhạc sĩ thì thao tác thế nào?</li>
+  <li>Nêu cách xoá một dòng dữ liệu.</li>
+  <li>Trên thẻ Dữ liệu, làm thế nào để sắp xếp danh sách theo tên tăng dần?</li>
+  <li>Quick Filter dùng để làm gì? Muốn bỏ lọc thì chọn lệnh nào?</li>
+  <li>Câu truy vấn được gõ ở thẻ nào và thực hiện bằng cách nào?</li>
+  <li>Câu <code>SELECT * FROM nhacsi WHERE idNhacsi &gt; 5;</code> cho kết quả gì (bảng có 7 nhạc sĩ như trên)?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Chọn bảng nhacsi, vào thẻ Dữ liệu, nháy chuột phải lên vùng dữ liệu, chọn Chèn hàng (hoặc phím Insert), nháy đúp vào từng ô để nhập.</li>
+  <li>Vì idNhacsi được khai báo AUTO_INCREMENT (tự tăng), hệ quản trị tự điền số tiếp theo.</li>
+  <li>Nháy đúp vào ô tên cần sửa, sửa hoặc nhập lại rồi nhấn Enter.</li>
+  <li>Chọn dòng cần xoá, nháy chuột phải chọn Xoá hàng (hoặc Ctrl+Delete), xác nhận đồng ý.</li>
+  <li>Nháy vào tên trường tenNhacsi ở hàng tiêu đề cho đến khi mũi tên chỉ lên.</li>
+  <li>Quick Filter dùng để tìm kiếm, lọc ra các dòng thoả mãn điều kiện. Bỏ lọc: chọn Dọn dẹp và Lọc.</li>
+  <li>Gõ ở thẻ Truy vấn; chọn Thực hiện truy vấn (nút ▶ hoặc phím F9).</li>
+  <li>Hai dòng: 6 Phan Nhân và 7 Phan Huỳnh Điểu.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai20.html">← Bài 20. Thực hành tạo lập các bảng có khoá ngoài</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 21 ›</a>
+  <a href="tin11-bai22.html">Bài 22. Thực hành cập nhật bảng dữ liệu có tham chiếu →</a>
+</nav>
+</main>
+</body>
+</html>

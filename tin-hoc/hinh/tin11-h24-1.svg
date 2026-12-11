@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 440" width="520" height="440" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 24.1. Hộp thoại sao lưu CSDL mymusic thành tệp SQL trong HeidiSQL (giao diện giản lược)</title>
+<rect width="520" height="440" fill="#fbf8f1"/>
+<text x="10" y="18" font-size="12" fill="#444">Mở bằng: Các công cụ (Tools) → Export database as SQL</text>
+<rect x="6" y="26" width="508" height="408" fill="#fff" stroke="#8a9aa6"/>
+<rect x="6" y="26" width="508" height="24" fill="#2f6f8f"/>
+<text x="16" y="43" font-size="13" font-weight="700" fill="#fff">Table tools – SQL export (giản lược)</text>
+<!-- cây chọn bảng -->
+<rect x="14" y="60" width="150" height="190" fill="#f7f9fa" stroke="#d5dde3"/>
+<g fill="#fff" stroke="#2f6f8f">
+  <rect x="22" y="72" width="12" height="12"/>
+  <rect x="38" y="96" width="12" height="12"/><rect x="38" y="120" width="12" height="12"/>
+  <rect x="38" y="144" width="12" height="12"/><rect x="38" y="168" width="12" height="12"/><rect x="38" y="192" width="12" height="12"/>
+</g>
+<g fill="none" stroke="#2e9b4f" stroke-width="2">
+  <path d="M24,78 l3,3 l5,-6"/><path d="M40,102 l3,3 l5,-6"/><path d="M40,126 l3,3 l5,-6"/>
+  <path d="M40,150 l3,3 l5,-6"/><path d="M40,174 l3,3 l5,-6"/><path d="M40,198 l3,3 l5,-6"/>
+</g>
+<g font-size="12" fill="#1d2b36">
+  <text x="40" y="83" font-weight="700">mymusic</text>
+  <text x="56" y="107">bannhac</text><text x="56" y="131">banthuam</text><text x="56" y="155">casi</text>
+  <text x="56" y="179">nhacsi</text><text x="56" y="203">theloai</text>
+</g>
+<text x="20" y="232" font-size="11" fill="#c0392b">① Đánh dấu CSDL/bảng</text>
+<text x="20" y="245" font-size="11" fill="#c0392b">cần sao lưu</text>
+<!-- tuỳ chọn -->
+<g font-size="12" fill="#1d2b36">
+  <text x="180" y="78">Database(s):</text>
+  <text x="180" y="104">Table(s):</text>
+  <text x="180" y="132">Data:</text>
+  <text x="180" y="166">Output:</text>
+  <text x="180" y="200">Filename:</text>
+</g>
+<g fill="#fff" stroke="#2f6f8f">
+  <rect x="270" y="67" width="12" height="12"/><rect x="330" y="67" width="12" height="12"/>
+  <rect x="270" y="93" width="12" height="12"/><rect x="330" y="93" width="12" height="12"/>
+</g>
+<g fill="none" stroke="#2e9b4f" stroke-width="2">
+  <path d="M272,73 l3,3 l5,-6"/><path d="M332,73 l3,3 l5,-6"/><path d="M272,99 l3,3 l5,-6"/><path d="M332,99 l3,3 l5,-6"/>
+</g>
+<g font-size="12" fill="#1d2b36">
+  <text x="287" y="78">Drop</text><text x="347" y="78">Create</text>
+  <text x="287" y="104">Drop</text><text x="347" y="104">Create</text>
+</g>
+<g fill="#fff" stroke="#8a9aa6">
+  <rect x="245" y="118" width="259" height="22"/>
+  <rect x="245" y="152" width="259" height="22"/>
+  <rect x="245" y="186" width="233" height="22"/>
+  <rect x="482" y="186" width="22" height="22" fill="#eef3f6"/>
+</g>
+<g font-size="12" fill="#1d2b36">
+  <text x="251" y="133" font-size="11">Delete + insert (truncate existing data)</text>
+  <text x="251" y="167">Single .sql file</text>
+  <text x="251" y="201">D:\SaoLuu\mymusic.sql</text>
+  <text x="487" y="201">…</text>
+</g>
+<g font-size="10" fill="#555"><text x="494" y="133">▾</text><text x="494" y="167">▾</text></g>
+<!-- chú thích -->
+<g font-size="11" fill="#c0392b">
+  <text x="14" y="272">② Drop: xoá đối tượng cũ (nếu có) trước khi tạo lại; Create: tạo CSDL, bảng.</text>
+  <text x="14" y="288">③ Delete + insert: xoá dữ liệu cũ rồi chèn lại dữ liệu đã sao lưu.</text>
+  <text x="14" y="304">④ Single .sql file: ghi tất cả vào một tệp; chọn nơi lưu, tên tệp.</text>
+</g>
+<!-- nút -->
+<rect x="350" y="392" width="72" height="26" rx="3" fill="#e8f6ec" stroke="#c0392b" stroke-width="2"/>
+<text x="386" y="410" font-size="13" font-weight="700" fill="#1d2b36" text-anchor="middle">Export</text>
+<rect x="432" y="392" width="72" height="26" rx="3" fill="#eef3f6" stroke="#8a9aa6"/>
+<text x="468" y="410" font-size="13" fill="#1d2b36" text-anchor="middle">Close</text>
+<text x="14" y="410" font-size="11" fill="#c0392b">⑤ Nháy Export để tạo tệp sao lưu</text>
+<!-- tiến trình -->
+<rect x="14" y="318" width="490" height="44" fill="#f7f9fa" stroke="#d5dde3"/>
+<g font-family="Consolas, Courier New, monospace" font-size="11" fill="#1d2b36">
+  <text x="22" y="335">Exporting mymusic.bannhac … mymusic.theloai</text>
+  <text x="22" y="352">Done. Tệp D:\SaoLuu\mymusic.sql đã được tạo.</text>
+</g>
+</svg>

@@ -1,0 +1,220 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong CSDL mymusic, trường nào là khoá ngoài của bảng bannhac (idBannhac, tenBannhac, idNhacsi)?
+*A. idNhacsi.
+B. Bảng bannhac không có khoá ngoài.
+C. idBannhac.
+D. tenBannhac.
+Lời giải: idBannhac là khoá chính của bannhac; idNhacsi là khoá ngoài, tham chiếu tới bảng nhacsi.
+
+Câu 2. Khoá ngoài idNhacsi của bảng bannhac tham chiếu tới
+A. trường tenNhacsi của bảng nhacsi.
+B. trường idCasi của bảng casi.
+C. trường idBannhac của bảng bannhac.
+*D. trường idNhacsi của bảng nhacsi.
+Lời giải: Khoá ngoài idNhacsi trỏ tới khoá chính idNhacsi của bảng tham chiếu nhacsi, cho biết bản nhạc do nhạc sĩ nào sáng tác.
+
+Câu 3. Trong HeidiSQL, để bắt đầu tạo một bảng mới trong CSDL mymusic, em nháy chuột phải vào mymusic rồi chọn
+*A. Tạo mới, rồi chọn Table.
+B. Chèn hàng.
+C. Quick Filter.
+D. Xoá, rồi chọn Table.
+Lời giải: Nháy chuột phải vào CSDL mymusic, chọn Tạo mới → Table, sau đó nhập tên bảng.
+
+Câu 4. Trong cửa sổ thiết kế bảng của HeidiSQL, để khai báo idBannhac là khoá chính, em nháy chuột phải vào trường idBannhac, chọn
+A. Foreign keys rồi chọn Thêm mới.
+*B. Create new index rồi chọn PRIMARY.
+C. Chèn hàng rồi chọn PRIMARY.
+D. Create new index rồi chọn UNIQUE.
+Lời giải: Khoá chính được khai báo bằng Create new index → PRIMARY.
+
+Câu 5. Khoá chống trùng lặp (cấm trùng lặp) được khai báo bằng Create new index với loại
+A. FOREIGN.
+B. AUTO_INCREMENT.
+C. PRIMARY.
+*D. UNIQUE.
+Lời giải: Loại UNIQUE bảo đảm không có hai dòng trùng nhau ở trường (hoặc nhóm trường) được khai báo.
+
+Câu 6. Trong HeidiSQL, khoá ngoài của bảng được khai báo ở
+*A. thẻ Foreign keys của cửa sổ thiết kế bảng.
+B. thẻ Dữ liệu của bảng.
+C. thẻ Truy vấn của CSDL.
+D. hộp thoại tạo CSDL mới.
+Lời giải: Vào thẻ Foreign keys, chọn Thêm mới rồi khai báo các cột Columns, Reference table, Foreign columns.
+
+Câu 7. Ở thẻ Foreign keys, cột Reference table dùng để chọn
+A. trường khoá ngoài của bảng đang tạo.
+*B. bảng tham chiếu (bảng được tham chiếu tới).
+C. kiểu dữ liệu của khoá ngoài.
+D. tên của CSDL mới.
+Lời giải: Reference table là bảng tham chiếu, với bảng bannhac là nhacsi.
+
+Câu 8. Ở thẻ Foreign keys, cột Foreign columns dùng để chọn
+A. trường khoá ngoài của bảng đang tạo.
+B. bảng tham chiếu.
+*C. trường được tham chiếu trong bảng tham chiếu.
+D. tất cả các trường của bảng đang tạo.
+Lời giải: Foreign columns là trường của bảng tham chiếu mà khoá ngoài trỏ tới, với bannhac là idNhacsi của nhacsi. Cột Columns mới là trường khoá ngoài của bảng đang tạo.
+
+Câu 9. Khi khai báo khoá ngoài cho bảng bannhac, ở cột Columns em chọn
+A. tenBannhac.
+B. nhacsi.
+*C. idNhacsi.
+D. idBannhac.
+Lời giải: Columns là trường khoá ngoài của bảng đang tạo (bannhac), tức idNhacsi. Còn nhacsi là tên bảng, chọn ở Reference table.
+
+Câu 10. Trường idNhacsi của bảng bannhac cần khai báo kiểu dữ liệu nào?
+A. Kiểu nào cũng được vì đó chỉ là khoá ngoài.
+B. INT có thuộc tính AUTO_INCREMENT.
+C. VARCHAR(255), vì sẽ lưu tên nhạc sĩ.
+*D. INT, cùng kiểu với trường idNhacsi của bảng nhacsi.
+Lời giải: Khoá ngoài phải cùng kiểu dữ liệu với trường được tham chiếu (idNhacsi của nhacsi có kiểu INT), và không đặt tự tăng.
+
+Câu 11. Vì sao không đặt thuộc tính AUTO_INCREMENT cho trường idNhacsi của bảng bannhac?
+*A. Vì giá trị của nó phải lấy theo mã nhạc sĩ đã có trong bảng nhacsi, không được tự sinh ra.
+B. Vì một bảng không được có hai trường kiểu INT.
+C. Vì MySQL không cho đặt AUTO_INCREMENT cho kiểu INT.
+D. Vì trường idNhacsi phải để trống.
+Lời giải: Khoá ngoài ghi mã của nhạc sĩ sáng tác bản nhạc; mã đó phải là giá trị đã có trong bảng nhacsi. Nếu tự tăng thì giá trị sinh ra không ứng với đúng nhạc sĩ.
+
+Câu 12. Thứ tự tạo các bảng của CSDL mymusic nào dưới đây là hợp lí?
+A. bannhac → nhacsi → casi → banthuam.
+*B. nhacsi, casi → bannhac → banthuam.
+C. banthuam → casi → nhacsi → bannhac.
+D. banthuam → bannhac → nhacsi, casi.
+Lời giải: Bảng được tham chiếu phải có trước: bannhac tham chiếu nhacsi; banthuam tham chiếu bannhac và casi.
+
+Câu 13. Bảng banthuam (idBanthuam, idBannhac, idCasi) có bao nhiêu khoá ngoài?
+A. 0.
+B. 1.
+*C. 2.
+D. 3.
+Lời giải: idBannhac tham chiếu bannhac(idBannhac) và idCasi tham chiếu casi(idCasi); idBanthuam là khoá chính.
+
+Câu 14. Khoá chống trùng lặp của bảng bannhac là
+A. trường idBannhac.
+B. trường tenBannhac.
+*C. cặp trường tenBannhac – idNhacsi.
+D. cặp trường idBannhac – idNhacsi.
+Lời giải: Theo thiết kế, cặp (tenBannhac, idNhacsi) được khai báo UNIQUE: một nhạc sĩ không có hai bản nhạc trùng tên.
+
+Câu 15. Vì sao không khai báo khoá UNIQUE riêng cho trường tenBannhac?
+A. Vì tenBannhac đã là khoá chính.
+B. Vì tenBannhac là khoá ngoài.
+C. Vì tenBannhac có kiểu VARCHAR.
+*D. Vì hai nhạc sĩ khác nhau có thể có hai bản nhạc trùng tên.
+Lời giải: Nếu tenBannhac không được trùng thì hai nhạc sĩ khác nhau không thể có bản nhạc cùng tên – không hợp thực tế. Vì vậy chỉ cấm trùng cả cặp tên bản nhạc và mã nhạc sĩ.
+
+Câu 16. Sau khi khai báo xong các trường và các khoá của bảng bannhac, để ghi cấu trúc bảng vào CSDL em cần
+*A. nháy nút Lưu.
+B. nhấn phím F9.
+C. đóng HeidiSQL, bảng sẽ tự được lưu.
+D. nháy chuột phải chọn Chèn hàng.
+Lời giải: Nháy Lưu để HeidiSQL tạo bảng trong CSDL; khi đó bảng bannhac xuất hiện ở khung bên trái.
+
+Câu 17. Khi khai báo khoá ngoài, cột On DELETE để giá trị RESTRICT. Điều đó có nghĩa là
+A. được xoá nhạc sĩ, các bản nhạc của nhạc sĩ đó tự động bị xoá theo.
+*B. không cho xoá một nhạc sĩ trong bảng nhacsi nếu còn bản nhạc tham chiếu tới nhạc sĩ đó.
+C. không cho xoá bất kì dòng nào của bảng bannhac.
+D. không cho thêm dữ liệu vào bảng nhacsi.
+Lời giải: RESTRICT ngăn xoá dòng ở bảng tham chiếu khi còn dữ liệu ở bảng có khoá ngoài trỏ tới dòng đó. Tự động xoá theo là cách CASCADE, không phải RESTRICT.
+
+Câu 18. Bảng nhacsi có các dòng: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ. Trong bảng bannhac, bản nhạc “Tiến về Hà Nội” có idNhacsi = 2. Bản nhạc này của nhạc sĩ
+A. Nguyễn Tài Tuệ.
+B. Đỗ Nhuận.
+*C. Văn Cao.
+D. Hoàng Việt.
+Lời giải: idNhacsi = 2 ứng với dòng có idNhacsi = 2 trong bảng nhacsi, đó là Văn Cao.
+
+Câu 19. Trong câu lệnh tạo bảng bannhac, phần nào khai báo khoá ngoài?
+A. `idBannhac INT NOT NULL AUTO_INCREMENT`
+B. `PRIMARY KEY (idBannhac)`
+C. `UNIQUE (tenBannhac, idNhacsi)`
+*D. `FOREIGN KEY (idNhacsi) REFERENCES nhacsi (idNhacsi)`
+Lời giải: FOREIGN KEY (trường khoá ngoài) REFERENCES bảng tham chiếu (trường được tham chiếu) là cú pháp khai báo khoá ngoài.
+
+Câu 20. Cho đoạn lệnh:
+```sql
+CREATE TABLE bannhac (
+  idBannhac  INT NOT NULL AUTO_INCREMENT,
+  tenBannhac VARCHAR(255) NOT NULL,
+  idNhacsi   INT NOT NULL,
+  PRIMARY KEY (idBannhac),
+  UNIQUE (tenBannhac, idNhacsi),
+  CONSTRAINT FK_nhacsi FOREIGN KEY (idNhacsi) REFERENCES nhacsi (idNhacsi)
+);
+```
+Dòng `UNIQUE (tenBannhac, idNhacsi)` có tác dụng gì?
+*A. Không cho hai dòng trùng nhau cả tên bản nhạc lẫn mã nhạc sĩ.
+B. Biến tenBannhac và idNhacsi thành khoá chính.
+C. Không cho hai dòng có cùng tên bản nhạc.
+D. Không cho hai dòng có cùng mã nhạc sĩ.
+Lời giải: UNIQUE trên một cặp trường chỉ cấm trùng cả cặp. Hai dòng cùng tên nhưng khác nhạc sĩ, hoặc cùng nhạc sĩ nhưng khác tên, vẫn được.
+
+Câu 21. Bảng bannhac đang có 8 dòng, trong đó có (tenBannhac, idNhacsi) = ('Xa khơi', 4) và ('Tình ca', 3). Với khoá UNIQUE (tenBannhac, idNhacsi), thêm dòng nào dưới đây sẽ bị từ chối?
+A. ('Tình ca', 1).
+*B. ('Xa khơi', 4).
+C. ('Mùa xuân đầu tiên', 2).
+D. ('Xa khơi', 2).
+Lời giải: Chỉ ('Xa khơi', 4) trùng hoàn toàn một cặp đã có. Các dòng còn lại hoặc khác tên, hoặc khác nhạc sĩ nên hợp lệ.
+
+Câu 22. CSDL mylist có bảng tinh (idTinh, tenTinh) với idTinh là khoá chính. Tạo bảng huyen (idHuyen, tenHuyen, idTinh) để biết mỗi huyện thuộc tỉnh nào. Khoá ngoài hợp lí của bảng huyen là
+A. idHuyen tham chiếu tới tinh(idTinh).
+B. tenHuyen tham chiếu tới tinh(tenTinh).
+*C. idTinh tham chiếu tới tinh(idTinh).
+D. idTinh tham chiếu tới huyen(idHuyen).
+Lời giải: Trường idTinh của huyen ghi mã tỉnh, phải là mã đã có trong bảng tinh, nên idTinh là khoá ngoài tham chiếu tinh(idTinh).
+
+Câu 23. Bạn Nam khai báo trường idNhacsi của bảng bannhac kiểu VARCHAR(255), trong khi idNhacsi của bảng nhacsi có kiểu INT, rồi khai báo khoá ngoài giữa hai trường này. Điều gì xảy ra?
+A. Trường idNhacsi của nhacsi tự đổi sang kiểu VARCHAR.
+B. Bảng nhacsi bị xoá.
+C. Khoá ngoài vẫn được tạo bình thường.
+*D. Hệ quản trị báo lỗi, không tạo được khoá ngoài.
+Lời giải: Khoá ngoài và trường được tham chiếu phải cùng kiểu dữ liệu; khác kiểu thì MySQL báo lỗi và không tạo khoá ngoài.
+
+Câu 24. Khi khai báo khoá UNIQUE cho cặp trường tenBannhac – idNhacsi, trước khi nháy chuột phải chọn Create new index, em cần
+A. chọn riêng trường idBannhac.
+*B. chọn (đánh dấu) cả hai trường tenBannhac và idNhacsi.
+C. xoá trường idBannhac.
+D. vào thẻ Foreign keys.
+Lời giải: Phải đánh dấu cả cặp trường (ví dụ giữ Ctrl và nháy vào từng trường), rồi nháy chuột phải chọn Create new index → UNIQUE.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn An tạo bảng banthuam (idBanthuam, idBannhac, idCasi) trong CSDL mymusic. Hai bảng bannhac và casi đã có sẵn.
+a) idBanthuam nên khai báo kiểu INT, tự tăng và là khoá chính. (Đ)
+b) idBannhac là khoá ngoài tham chiếu tới trường idBannhac của bảng bannhac. (Đ)
+c) idCasi phải khai báo kiểu VARCHAR vì tên ca sĩ là chữ. (S)
+d) Nếu chưa có bảng bannhac và casi, An vẫn khai báo được ngay hai khoá ngoài của banthuam. (S)
+Lời giải: a), b) Đúng theo thiết kế. c) idCasi lưu mã ca sĩ, phải cùng kiểu INT với casi.idCasi; tên ca sĩ nằm ở bảng casi. d) Khai báo khoá ngoài phải chọn bảng tham chiếu, nên bảng tham chiếu phải có trước.
+
+Câu 2. Cho câu lệnh MySQL:
+```sql
+CREATE TABLE bannhac (
+  idBannhac  INT NOT NULL AUTO_INCREMENT,
+  tenBannhac VARCHAR(255) NOT NULL,
+  idNhacsi   INT NOT NULL,
+  PRIMARY KEY (idBannhac),
+  UNIQUE (tenBannhac, idNhacsi),
+  CONSTRAINT FK_nhacsi FOREIGN KEY (idNhacsi) REFERENCES nhacsi (idNhacsi)
+);
+```
+a) Trường idBannhac được hệ quản trị tự điền giá trị tăng dần khi thêm dòng mới. (Đ)
+b) Có thể có hai dòng cùng tên “Tình ca” nhưng idNhacsi khác nhau. (Đ)
+c) FK_nhacsi là tên đặt cho ràng buộc khoá ngoài. (Đ)
+d) Câu lệnh khai báo tenBannhac là khoá chính của bảng. (S)
+Lời giải: a) AUTO_INCREMENT là tự tăng. b) UNIQUE chỉ cấm trùng cả cặp (tenBannhac, idNhacsi). c) CONSTRAINT FK_nhacsi đặt tên cho khoá ngoài. d) Khoá chính là idBannhac (PRIMARY KEY (idBannhac)).
+
+Câu 3. Ở thẻ Foreign keys của bảng bannhac, Bình khai báo một dòng: Columns là idNhacsi, Reference table là nhacsi, Foreign columns là idNhacsi, On DELETE là RESTRICT.
+a) idNhacsi ở cột Columns là trường của bảng bannhac. (Đ)
+b) idNhacsi ở cột Foreign columns là trường của bảng nhacsi. (Đ)
+c) Với RESTRICT, xoá nhạc sĩ Văn Cao khi còn bản nhạc của Văn Cao thì vẫn được, các bản nhạc đó tự xoá theo. (S)
+d) Nếu Bình chọn nhầm Reference table là casi thì khoá ngoài idNhacsi sẽ liên kết tới sai bảng. (Đ)
+Lời giải: a), b) Columns là trường của bảng đang tạo; Foreign columns là trường của bảng tham chiếu. c) RESTRICT không cho xoá khi còn dữ liệu tham chiếu tới; tự xoá theo là CASCADE. d) Reference table quyết định bảng được tham chiếu, chọn casi là sai thiết kế.
+
+Câu 4. Trong CSDL mylist đã có bảng tinh (idTinh INT tự tăng, khoá chính; tenTinh VARCHAR(255)). Cần tạo bảng huyen để quản lí tên các Quận/Huyện của từng tỉnh.
+a) Bảng huyen nên có trường idTinh làm khoá ngoài tham chiếu tới tinh(idTinh). (Đ)
+b) Trường idTinh của huyen nên có kiểu INT. (Đ)
+c) Phải tạo bảng tinh sau khi tạo bảng huyen. (S)
+d) Nên khai báo UNIQUE riêng cho trường tenHuyen vì trong cả nước không có hai huyện trùng tên. (S)
+Lời giải: a), b) Khoá ngoài cùng kiểu INT với tinh.idTinh. c) Bảng tham chiếu tinh phải có trước. d) Trước đây có nhiều huyện trùng tên ở các tỉnh khác nhau (ví dụ huyện Châu Thành có ở nhiều tỉnh Nam Bộ), nên chỉ nên cấm trùng cặp (tenHuyen, idTinh).

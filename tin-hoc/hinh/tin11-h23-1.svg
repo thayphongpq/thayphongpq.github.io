@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 340" width="520" height="340" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 23.1. Các bảng của CSDL mymusic và liên kết qua khoá ngoài (sơ đồ do trang web vẽ; bảng theloai nét đứt là phần bổ sung)</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect width="520" height="340" fill="#fbf8f1"/>
+<!-- khung bảng -->
+<g fill="#fff" stroke="#2f6f8f" stroke-width="1.5">
+  <rect x="10" y="30" width="140" height="92"/>
+  <rect x="190" y="30" width="150" height="114"/>
+  <rect x="370" y="30" width="140" height="70"/>
+  <rect x="10" y="200" width="140" height="70"/>
+</g>
+<rect x="190" y="200" width="150" height="70" fill="#fff" stroke="#2f6f8f" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g fill="#2f6f8f">
+  <rect x="10" y="30" width="140" height="26"/>
+  <rect x="190" y="30" width="150" height="26"/>
+  <rect x="370" y="30" width="140" height="26"/>
+  <rect x="10" y="200" width="140" height="26"/>
+  <rect x="190" y="200" width="150" height="26"/>
+</g>
+<g stroke="#d5e3ea">
+  <path d="M10,78 H150 M10,100 H150"/>
+  <path d="M190,78 H340 M190,100 H340 M190,122 H340"/>
+  <path d="M370,78 H510"/>
+  <path d="M10,248 H150"/>
+  <path d="M190,248 H340"/>
+</g>
+<g font-size="14" font-weight="700" fill="#fff" text-anchor="middle">
+  <text x="80" y="48">banthuam</text>
+  <text x="265" y="48">bannhac</text>
+  <text x="440" y="48">nhacsi</text>
+  <text x="80" y="218">casi</text>
+  <text x="265" y="218">theloai</text>
+</g>
+<!-- khoá chính: đậm, gạch chân -->
+<g font-size="13" font-weight="700" fill="#1d2b36" text-decoration="underline">
+  <text x="20" y="72">idBanthuam</text>
+  <text x="200" y="72">idBannhac</text>
+  <text x="380" y="72">idNhacsi</text>
+  <text x="20" y="242">idCasi</text>
+  <text x="200" y="242">idTheloai</text>
+</g>
+<g font-size="13" fill="#1d2b36">
+  <text x="200" y="94">tenBannhac</text>
+  <text x="380" y="94">tenNhacsi</text>
+  <text x="20" y="264">tenCasi</text>
+  <text x="200" y="264">tenTheloai</text>
+</g>
+<!-- khoá ngoài: nghiêng, màu đỏ -->
+<g font-size="13" font-style="italic" fill="#c0392b">
+  <text x="20" y="94">idBannhac</text>
+  <text x="20" y="116">idCasi</text>
+  <text x="200" y="116">idNhacsi</text>
+  <text x="200" y="138">idTheloai</text>
+</g>
+<!-- mũi tên: khoá ngoài -> khoá chính -->
+<g fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#m)">
+  <path d="M150,89 H170 V67 H189"/>
+  <path d="M150,111 H162 V237 H151"/>
+  <path d="M340,111 H355 V67 H369"/>
+  </g>
+<path d="M340,133 H350 V237 H341" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#m)"/>
+<g font-size="12" fill="#444">
+  <text x="10" y="18">CSDL mymusic</text>
+  <text x="10" y="296"><tspan font-weight="700" text-decoration="underline">Gạch chân, chữ đậm</tspan>: khoá chính của bảng.</text>
+  <text x="10" y="314"><tspan font-style="italic" fill="#c0392b">Chữ nghiêng màu đỏ</tspan>: khoá ngoài; mũi tên chỉ tới khoá chính</text>
+  <text x="10" y="331">của bảng được tham chiếu.</text>
+  <text x="372" y="214">Nét đứt: bảng theloai</text>
+  <text x="372" y="232">và khoá ngoài idTheloai</text>
+  <text x="372" y="250">bổ sung để làm phần</text>
+  <text x="372" y="268">Luyện tập.</text>
+</g>
+</svg>

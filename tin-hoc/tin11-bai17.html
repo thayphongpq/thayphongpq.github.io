@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 17. Quản trị cơ sở dữ liệu trên máy tính – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 17</small>Quản trị cơ sở dữ liệu trên máy tính</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 81–85. Đây là bài mở đầu Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết được lợi ích của việc quản trị cơ sở dữ liệu (CSDL) trên máy tính.</li>
+  <li>Làm quen với hệ quản trị CSDL (hệ QTCSDL) <b>MySQL</b> và phần mềm <b>HeidiSQL</b> – công cụ dùng để thực hành tạo lập và khai thác CSDL ở các bài sau.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Trở lại với các bài toán quản lí điểm, quản lí các bản thu âm đã gặp từ Bài 10 đến Bài 15. Hãy so sánh việc cập nhật, chỉnh sửa dữ liệu khi quản lí thủ công (ghi chép trên sổ sách, giấy tờ) với khi quản lí bằng CSDL trên máy tính.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<div class="bang"><table>
+  <tr><th></th><th>Quản lí thủ công</th><th>Quản lí CSDL trên máy tính</th></tr>
+  <tr><td>Thêm, sửa, xoá</td><td>Phải tìm đúng trang sổ, gạch xoá, ghi đè; sửa một tên sai thì phải sửa ở mọi chỗ có tên đó</td><td>Gõ lại một lần, dữ liệu ở mọi nơi dùng đến được cập nhật; có thể cập nhật nhiều bản ghi cùng lúc</td></tr>
+  <tr><td>Độ chính xác</td><td>Dễ ghi nhầm, đọc nhầm, quên cập nhật</td><td>Hệ QTCSDL kiểm soát dữ liệu (kiểu dữ liệu, khoá, ràng buộc), hạn chế nhập sai</td></tr>
+  <tr><td>Tìm kiếm, thống kê</td><td>Lật từng trang, mất nhiều thời gian khi dữ liệu lớn</td><td>Truy vấn theo nhiều tiêu chí, có kết quả gần như tức thì</td></tr>
+  <tr><td>An toàn</td><td>Sổ sách dễ rách, mất, ai cầm được sổ cũng đọc được</td><td>Có tài khoản, mật khẩu, phân quyền và sao lưu dữ liệu</td></tr>
+</table></div></details></div>
+
+<h2>1. Lợi ích của việc quản trị cơ sở dữ liệu trên máy tính</h2>
+<div class="hoat-dong"><b>Hoạt động 1.</b> Các bài toán quản lí cùng với việc lưu trữ dữ liệu, khai thác thông tin đã xuất hiện từ rất lâu trong các hoạt động kinh tế – xã hội. Vì sao cần thay đổi cách quản lí thủ công, chuyển sang quản lí trên máy tính với hệ QTCSDL?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Khi chưa có máy tính, quản lí dữ liệu thủ công là công việc <b>rất vất vả</b>: dữ liệu ghi trên sổ sách, phiếu, hồ sơ giấy; tìm kiếm, tổng hợp mất nhiều thời gian và dễ sai sót. Ứng dụng CSDL trong quản lí đem lại lợi ích to lớn: <b>tiện lợi, kịp thời, nhanh chóng</b> và <b>hạn chế sai sót</b>. Vì vậy cần chuyển sang quản lí trên máy tính.</p></details></div>
+
+<p>Trước đây, khi chưa có máy tính, mọi dữ liệu quản lí đều được ghi chép trên giấy: sổ điểm, sổ mượn sách thư viện, sổ theo dõi hàng hoá, phiếu gửi tiền ở ngân hàng,... Khối lượng dữ liệu càng lớn thì việc cập nhật, tìm kiếm, tổng hợp càng vất vả, chậm và dễ nhầm lẫn.</p>
+<p>Ngày nay, dữ liệu được tổ chức thành <b>CSDL</b> và được quản trị bằng <b>hệ QTCSDL</b> trên máy tính. Việc quản trị CSDL trên máy tính đem lại nhiều lợi ích:</p>
+<ul>
+  <li><b>Nhanh chóng, kịp thời:</b> cập nhật, tìm kiếm, sắp xếp, thống kê trên khối lượng dữ liệu rất lớn chỉ trong thời gian ngắn.</li>
+  <li><b>Chính xác, hạn chế sai sót:</b> hệ QTCSDL kiểm soát kiểu dữ liệu, khoá chính, khoá ngoài,... nên ngăn được nhiều lỗi nhập liệu và giữ dữ liệu nhất quán.</li>
+  <li><b>Tiện lợi, dùng chung:</b> nhiều người, nhiều bộ phận có thể cùng khai thác một CSDL, kể cả truy cập từ xa qua mạng (ví dụ giao dịch ngân hàng trực tuyến, rút tiền ở cây ATM, đặt vé máy bay qua mạng).</li>
+  <li><b>An toàn, bảo mật:</b> có tài khoản người dùng, mật khẩu, phân quyền truy cập; dữ liệu có thể được <b>sao lưu</b> và <b>phục hồi</b> khi có sự cố, nên hệ thống luôn sẵn sàng phục vụ.</li>
+</ul>
+
+<p><b>Câu hỏi.</b> Hãy nêu vài ví dụ thực tế minh hoạ về việc ứng dụng quản trị CSDL trên máy tính và những lợi ích mà nó mang lại.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<ul>
+  <li><b>Ngân hàng:</b> CSDL về khách hàng, tài khoản, giao dịch. Khách có thể chuyển tiền, rút tiền ở bất kì cây ATM nào; số dư được cập nhật ngay, chính xác; dữ liệu được bảo mật và sao lưu.</li>
+  <li><b>Trường học:</b> phần mềm quản lí học sinh, sổ điểm điện tử. Giáo viên nhập điểm một lần, máy tính tự tính điểm trung bình, xếp loại; phụ huynh xem điểm qua mạng.</li>
+  <li><b>Siêu thị, cửa hàng:</b> CSDL hàng hoá, hoá đơn. Thanh toán nhanh bằng mã vạch, biết ngay lượng hàng tồn để đặt thêm, thống kê doanh thu theo ngày.</li>
+  <li><b>Bệnh viện:</b> hồ sơ bệnh án điện tử. Bác sĩ tra cứu nhanh tiền sử bệnh, đơn thuốc; giảm giấy tờ, hạn chế nhầm lẫn.</li>
+</ul></details>
+
+<div class="ghi-nho"><ul>
+  <li>Quản trị CSDL trên máy tính giúp quản lí dữ liệu <b>tiện lợi, kịp thời, nhanh chóng, chính xác</b>, hạn chế sai sót; dữ liệu được bảo vệ, sao lưu và có thể dùng chung, truy cập từ xa.</li>
+</ul></div>
+
+<h2>2. Hệ quản trị cơ sở dữ liệu MySQL và phần mềm HeidiSQL</h2>
+<div class="hoat-dong"><b>Hoạt động 2.</b> Hãy sử dụng từ khoá “hệ quản trị CSDL phổ biến” để tìm kiếm thông tin trên Internet. Nếu được lựa chọn, em sẽ chọn hệ QTCSDL nào để đáp ứng được các tiêu chí: có nhiều người dùng và là hệ QTCSDL miễn phí?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p>Một số hệ QTCSDL phổ biến: Oracle, Microsoft SQL Server, IBM DB2 (sản phẩm thương mại), MySQL, PostgreSQL, MariaDB, SQLite (nguồn mở, miễn phí),... Theo hai tiêu chí trên, có thể chọn <b>MySQL</b>: là phần mềm nguồn mở, miễn phí, được dùng rất rộng rãi (nhất là cho các trang web), có cộng đồng người dùng lớn nên dễ tìm tài liệu, hỏi đáp. Đây cũng là hệ QTCSDL được dùng để thực hành trong SGK.</p></details></div>
+
+<h3>a) Hệ quản trị CSDL MySQL</h3>
+<p><b>MySQL</b> là một hệ QTCSDL quan hệ (làm việc với CSDL gồm các bảng, như đã học ở Bài 13) và dùng ngôn ngữ <b>SQL</b> (Bài 14). Một số đặc điểm của MySQL:</p>
+<ul>
+  <li>Là phần mềm <b>nguồn mở</b>, <b>miễn phí</b>.</li>
+  <li><b>Gọn nhẹ, xử lí nhanh</b>, đảm bảo tính nhất quán và an ninh dữ liệu.</li>
+  <li>Thích hợp cho cả các bài toán quản lí <b>nhỏ và lớn</b>, cho CSDL trên máy tính cá nhân cũng như các <b>ứng dụng trên Internet</b>.</li>
+  <li>Có các phiên bản riêng để chạy trên nhiều hệ điều hành khác nhau: <b>Windows, Linux, macOS, Unix</b>.</li>
+</ul>
+
+<p>MySQL làm việc theo mô hình <b>khách – chủ</b> (Hình minh hoạ dưới đây):</p>
+<ul>
+  <li><b>Phần mềm chủ</b> (máy chủ MySQL, tên chương trình là <code>mysqld</code>) chạy thường trực như một <b>dịch vụ</b> (Service) của hệ điều hành. Nó lưu trữ các CSDL và thực hiện các câu truy vấn được gửi đến.</li>
+  <li><b>Phần mềm khách</b> giúp người dùng gửi câu truy vấn tới máy chủ và nhận kết quả. Bộ cài đặt MySQL có sẵn phần mềm khách dạng dòng lệnh <code>mysql.exe</code> (trên Windows). Phần mềm khách có thể truy cập MySQL <b>tại chỗ</b> (trên cùng máy) hoặc <b>từ xa</b> qua mạng.</li>
+</ul>
+<figure class="hinh"><img src="hinh/tin11-h17-1.svg" width="520" height="330" alt="Bên phải là khối máy chủ MySQL, ghi chú phần mềm chủ chạy như một dịch vụ, bên trong có hai hình trụ CSDL mymusic và CSDL mylist, dòng dưới: lưu trữ và xử lí dữ liệu. Bên trái là ba khối phần mềm khách: mysql.exe (gõ lệnh), HeidiSQL (đồ hoạ), ứng dụng, trang web (ví dụ website âm nhạc). Mỗi khối có mũi tên xanh sang máy chủ ghi gửi câu truy vấn SQL và mũi tên cam ngược lại ghi nhận kết quả."><figcaption>Minh hoạ: máy chủ MySQL và các phần mềm khách</figcaption></figure>
+
+<p><b>Cài đặt MySQL.</b> Tải bộ cài bản miễn phí <b>MySQL Community</b> từ trang web chính thức của MySQL (tìm với từ khoá “MySQL Community download”), chọn bản phù hợp với hệ điều hành rồi cài theo hướng dẫn. Lưu ý:</p>
+<ul>
+  <li>Trong khi cài, chương trình yêu cầu đặt <b>mật khẩu cho người dùng root</b>. Người dùng root có toàn quyền với MySQL (giống tài khoản Administrator của Windows). <b>Phải ghi nhớ mật khẩu này</b> để đăng nhập về sau.</li>
+  <li>Sau khi cài đặt, máy chủ MySQL chạy như một dịch vụ của hệ điều hành; mặc định nó nhận kết nối ở <b>cổng 3306</b>.</li>
+</ul>
+
+<p><b>Làm việc với MySQL qua cửa sổ lệnh.</b> Với phần mềm khách <code>mysql.exe</code>, em đăng nhập rồi gõ từng câu lệnh SQL, kết thúc bằng dấu chấm phẩy <code>;</code> và nhấn Enter. Ví dụ:</p>
+<pre><code>C:\&gt; mysql -u root -p
+Enter password: ******
+mysql&gt; SHOW DATABASES;        -- xem danh sách các CSDL
+mysql&gt; USE mymusic;           -- chọn CSDL mymusic để làm việc
+mysql&gt; SELECT * FROM nhacsi;  -- đọc toàn bộ bảng nhacsi</code></pre>
+<pre class="ket-qua">+----------+----------------+
+| idNhacsi | tenNhacsi      |
++----------+----------------+
+|        1 | Đỗ Nhuận       |
+|        2 | Văn Cao        |
+|        3 | Hoàng Việt     |
+|        4 | Nguyễn Tài Tuệ |
++----------+----------------+
+4 rows in set</pre>
+<p class="trang-sgk">Ghi chú: <code>-u root</code> là đăng nhập với tên người dùng root, <code>-p</code> là yêu cầu nhập mật khẩu. Thư mục chứa <code>mysql.exe</code> tuỳ máy (thường nằm trong thư mục bin của MySQL); có thể mở bằng mục MySQL Command Line Client trong menu Start. CSDL mymusic sẽ được tạo ở Bài 19–21, ở đây chỉ là ví dụ. <code>SHOW DATABASES</code> và <code>USE</code> là câu lệnh riêng của MySQL.</p>
+
+<p><b>Câu hỏi.</b> Cần gõ câu truy vấn nào trong cửa sổ lệnh của MySQL để đọc được toàn bộ thông tin bảng <code>nhacsi</code> trong CSDL <code>mymusic</code>?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Chọn CSDL rồi truy vấn bảng:</p>
+<pre><code>USE mymusic;
+SELECT * FROM nhacsi;</code></pre>
+<p>Hoặc ghi rõ tên CSDL trước tên bảng, không cần <code>USE</code>:</p>
+<pre><code>SELECT * FROM mymusic.nhacsi;</code></pre>
+<p>Dấu <code>*</code> nghĩa là lấy tất cả các trường (cột); không có <code>WHERE</code> nên lấy tất cả các bản ghi (dòng).</p></details>
+
+<h3>b) Phần mềm HeidiSQL</h3>
+<p>Gõ lệnh trong cửa sổ dòng lệnh không thuận tiện cho người mới học. <b>HeidiSQL</b> là phần mềm khách có <b>giao diện đồ hoạ</b> thân thiện, có thể dùng thay cho <code>mysql.exe</code>:</p>
+<ul>
+  <li>Là phần mềm <b>nguồn mở, miễn phí</b>, chạy trên Windows.</li>
+  <li>Có thể truy cập <b>tại chỗ hay từ xa</b> vào các hệ QTCSDL <b>MySQL, MariaDB, Microsoft SQL Server, PostgreSQL</b>,... khi có <b>tài khoản hợp lệ</b> (tên người dùng và mật khẩu).</li>
+  <li>Có giao diện <b>tiếng Việt</b>.</li>
+  <li>Cho phép tạo CSDL, tạo bảng, nhập và sửa dữ liệu bằng chuột và bàn phím; đồng thời vẫn cho phép gõ câu truy vấn SQL.</li>
+</ul>
+
+<p><b>Cài đặt HeidiSQL.</b> Tải từ trang web chính thức của HeidiSQL (trang Download). Có hai bản: <b>Installer</b> (bản cài đặt) và <b>Portable</b> (bản chạy ngay, chỉ cần giải nén, không phải cài).</p>
+<p><b>Đổi giao diện sang tiếng Việt:</b> chọn <b>Tools → Preferences</b>, ở thẻ <b>General</b> chọn <b>Vietnamese</b> trong ô <b>Application language</b>, rồi khởi động lại HeidiSQL.</p>
+
+<p><b>Kết nối tới MySQL.</b> Khi khởi động HeidiSQL, hộp thoại <b>quản lí phiên</b> (Session manager) xuất hiện:</p>
+<ol>
+  <li>Nháy nút <b>Mới</b> (New) để tạo một phiên kết nối (lần sau chỉ cần chọn phiên đã lưu).</li>
+  <li>Kiểu mạng: <b>MySQL (TCP/IP)</b>; máy chủ: <b>127.0.0.1</b> (hay <b>localhost</b>, tức chính máy đang dùng); cổng <b>3306</b>.</li>
+  <li>Nhập <b>Người dùng</b> (root) và <b>Mật khẩu</b> đã đặt khi cài MySQL.</li>
+  <li>Nháy nút <b>Mở</b> (Open) để vào cửa sổ làm việc.</li>
+</ol>
+<figure class="hinh"><img src="hinh/tin11-h17-2.svg" width="520" height="330" alt="Hộp thoại HeidiSQL Session manager. Bên trái là danh sách tên phiên, đang chọn phiên Unnamed. Bên phải: Kiểu mạng MySQL (TCP/IP), Máy chủ / IP 127.0.0.1, Người dùng root, Mật khẩu là các dấu chấm, Cổng 3306, Cơ sở dữ liệu để trống. Dưới cùng là các nút Mới, Lưu, Xoá ở bên trái và Mở, Huỷ ở bên phải; nút Mở được khoanh đỏ. Dòng nhắc: nhập người dùng, mật khẩu rồi nháy Mở (Open)."><figcaption>Minh hoạ: hộp thoại quản lí phiên kết nối của HeidiSQL (sơ đồ giản lược)</figcaption></figure>
+
+<p><b>Cửa sổ làm việc của HeidiSQL</b> có ba vùng chính:</p>
+<div class="bang"><table>
+  <tr><th>Vùng</th><th>Vị trí</th><th>Chức năng</th></tr>
+  <tr><td>(1)</td><td>bên trái</td><td>Danh sách các CSDL đã có trên máy chủ; mở một CSDL để thấy các bảng của nó</td></tr>
+  <tr><td>(2)</td><td>bên phải, phía trên</td><td>Vùng làm việc chính, gồm các thẻ <b>Máy chủ</b>, <b>Cơ sở dữ liệu</b>, <b>Bảng</b>, <b>Dữ liệu</b>, <b>Truy vấn</b>: xem, khai báo cấu trúc bảng, nhập dữ liệu, gõ và chạy câu truy vấn SQL</td></tr>
+  <tr><td>(3)</td><td>phía dưới</td><td>Nhật kí: hiện các câu lệnh SQL mà HeidiSQL đã gửi tới máy chủ</td></tr>
+</table></div>
+<figure class="hinh"><img src="hinh/tin11-h17-3.svg" width="520" height="360" alt="Cửa sổ HeidiSQL. Thanh bảng chọn: Tệp, Sửa, Tìm kiếm, Truy vấn, Công cụ, Đi tới, Trợ giúp. Vùng 1 bên trái là cây CSDL: Unnamed, information_schema, mymusic mở ra có các bảng bannhac, banthuam, casi, nhacsi, tiếp theo là mysql, sys. Vùng 2 bên phải có các thẻ Máy chủ, Cơ sở dữ liệu, Bảng, Dữ liệu, Truy vấn (đang chọn); trong thẻ Truy vấn có câu SELECT * FROM nhacsi; và bảng kết quả hai cột idNhacsi, tenNhacsi: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ. Vùng 3 ở dưới là nhật kí các lệnh SQL đã gửi."><figcaption>Minh hoạ: cửa sổ làm việc của HeidiSQL (sơ đồ giản lược)</figcaption></figure>
+<p class="trang-sgk">Ghi chú: các hình trên là sơ đồ giản lược do trang web vẽ; tên nút, tên thẻ có thể khác đôi chút tuỳ phiên bản HeidiSQL và ngôn ngữ giao diện. Bố cục ba vùng mô tả theo giao diện HeidiSQL; SGK có hình chụp riêng đánh số các vùng.</p>
+
+<div class="bang"><table>
+  <tr><th></th><th>MySQL</th><th>mysql.exe</th><th>HeidiSQL</th></tr>
+  <tr><td>Là gì</td><td>Hệ QTCSDL (phần mềm chủ)</td><td>Phần mềm khách dạng dòng lệnh, có trong bộ cài MySQL</td><td>Phần mềm khách có giao diện đồ hoạ</td></tr>
+  <tr><td>Cách làm việc</td><td>Chạy thường trực như một dịch vụ, lưu trữ và xử lí dữ liệu</td><td>Gõ câu lệnh SQL</td><td>Dùng chuột với các bảng chọn, hộp thoại; vẫn gõ được SQL</td></tr>
+  <tr><td>Bản quyền</td><td colspan="3">Đều là phần mềm nguồn mở, miễn phí</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng so sánh trên do trang web tổng hợp.</p>
+
+<div class="ghi-nho"><ul>
+  <li><b>MySQL</b> là hệ QTCSDL quan hệ nguồn mở, miễn phí, gọn nhẹ, xử lí nhanh, dùng được cho bài toán nhỏ và lớn, chạy trên nhiều hệ điều hành.</li>
+  <li><b>HeidiSQL</b> là phần mềm khách nguồn mở, miễn phí, có giao diện đồ hoạ, dùng thay cho phần mềm khách dòng lệnh <code>mysql.exe</code> để làm việc với MySQL.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Quên mật khẩu root đặt khi cài MySQL thì không đăng nhập được: hãy ghi lại mật khẩu ở nơi an toàn.</li>
+  <li>Chỉ cài HeidiSQL mà không cài (hoặc chưa chạy) máy chủ MySQL: HeidiSQL chỉ là phần mềm khách, không tự lưu CSDL, nên nháy Mở sẽ báo không kết nối được.</li>
+  <li>Quên dấu <code>;</code> cuối câu lệnh trong cửa sổ <code>mysql</code>: chương trình hiện dấu nhắc <code>-&gt;</code> và chờ gõ tiếp; gõ <code>;</code> rồi Enter.</li>
+</ul></div>
+
+<h2>3. Luyện tập</h2>
+<p>Thực hành cài đặt MySQL và cài đặt HeidiSQL.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li><b>Cài MySQL:</b> tải bộ cài MySQL Community cho Windows từ trang chính thức của MySQL; chạy bộ cài, chọn cài máy chủ (MySQL Server); đặt mật khẩu cho root và ghi nhớ; để mặc định cổng 3306 và chế độ chạy như dịch vụ Windows.</li>
+  <li><b>Cài HeidiSQL:</b> tải bản Installer (cài đặt) hoặc Portable (giải nén là chạy) từ trang chính thức của HeidiSQL.</li>
+  <li><b>Kiểm tra:</b> mở HeidiSQL, tạo phiên mới kiểu MySQL (TCP/IP), máy chủ 127.0.0.1, người dùng root, nhập mật khẩu, nháy Mở. Nếu thấy danh sách các CSDL hệ thống (information_schema, mysql, performance_schema, sys) ở vùng bên trái là kết nối thành công.</li>
+</ol>
+<p>Ở phòng máy của trường, MySQL và HeidiSQL thường đã được cài sẵn; em chỉ cần hỏi giáo viên tên người dùng và mật khẩu để kết nối.</p></details>
+
+<h2>4. Vận dụng</h2>
+<p>Truy cập Internet với các cụm từ khoá thích hợp để tìm hiểu thêm thông tin về MySQL và HeidiSQL.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p class="trang-sgk">Phần gợi ý này có một số thông tin thêm (mở rộng), không có trong SGK.</p>
+<p>Có thể dùng các từ khoá: “MySQL là gì”, “lịch sử MySQL”, “MySQL Workbench”, “HeidiSQL hướng dẫn”, “so sánh MySQL và PostgreSQL”. Một số thông tin tìm được:</p>
+<ul>
+  <li>MySQL ra đời ở Thuỵ Điển giữa thập niên 1990, hiện do tập đoàn Oracle phát triển. Ngoài bản miễn phí (Community) còn có các bản thương mại cho doanh nghiệp. MariaDB là một nhánh tách ra từ MySQL, cũng nguồn mở.</li>
+  <li>MySQL được dùng ở rất nhiều trang web và phần mềm quản lí; hãng cung cấp thêm công cụ đồ hoạ MySQL Workbench.</li>
+  <li>HeidiSQL do một lập trình viên người Đức khởi xướng, phát triển bằng ngôn ngữ Delphi; ngoài kết nối, tạo bảng, nhập dữ liệu, còn có chức năng xuất CSDL ra tệp SQL để sao lưu (sẽ học ở Bài 24), quản lí người dùng,...</li>
+</ul></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Nêu ba lợi ích của việc quản trị CSDL trên máy tính so với quản lí thủ công.</li>
+  <li>MySQL là gì? Nêu hai đặc điểm của MySQL.</li>
+  <li>Phần mềm chủ và phần mềm khách của MySQL khác nhau ở chỗ nào? <code>mysql.exe</code> thuộc loại nào?</li>
+  <li>Người dùng root của MySQL là ai? Mật khẩu root được đặt khi nào?</li>
+  <li>HeidiSQL có thể truy cập những hệ QTCSDL nào? Cần điều kiện gì để truy cập?</li>
+  <li>HeidiSQL có những bản nào để tải về? Khác nhau thế nào?</li>
+  <li>Muốn vào cửa sổ làm việc của HeidiSQL cần làm gì trong hộp thoại quản lí phiên?</li>
+  <li>Viết câu truy vấn đọc toàn bộ bảng <code>casi</code> trong CSDL <code>mymusic</code>.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Ví dụ: nhanh chóng, kịp thời; chính xác, hạn chế sai sót; tiện lợi, nhiều người dùng chung và truy cập từ xa; an toàn, có phân quyền, sao lưu và phục hồi.</li>
+  <li>MySQL là một hệ QTCSDL quan hệ. Đặc điểm: nguồn mở, miễn phí; gọn nhẹ, xử lí nhanh; dùng cho bài toán nhỏ và lớn, ứng dụng Internet; chạy trên Windows, Linux, macOS, Unix.</li>
+  <li>Phần mềm chủ (máy chủ MySQL) chạy thường trực, lưu trữ CSDL và thực hiện các câu truy vấn; phần mềm khách giúp người dùng gửi câu truy vấn tới máy chủ và nhận kết quả. <code>mysql.exe</code> là phần mềm khách (dạng dòng lệnh).</li>
+  <li>root là người dùng có toàn quyền với MySQL (giống Administrator của Windows). Mật khẩu root được đặt trong khi cài đặt MySQL.</li>
+  <li>MySQL, MariaDB, Microsoft SQL Server, PostgreSQL,...; truy cập tại chỗ hoặc từ xa nhưng phải có tài khoản hợp lệ (tên người dùng, mật khẩu).</li>
+  <li>Bản Installer phải cài đặt; bản Portable chỉ cần giải nén là chạy được, không phải cài.</li>
+  <li>Chọn (hoặc tạo mới) một phiên kết nối, nhập Người dùng và Mật khẩu, rồi nháy nút Mở.</li>
+  <li><code>SELECT * FROM mymusic.casi;</code> hoặc <code>USE mymusic;</code> rồi <code>SELECT * FROM casi;</code></li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai16.html">← Bài 16. Công việc quản trị cơ sở dữ liệu</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 17 ›</a>
+  <a href="tin11-bai18.html">Bài 18. Thực hành xác định cấu trúc bảng và các trường khoá →</a>
+</nav>
+</main>
+</body>
+</html>

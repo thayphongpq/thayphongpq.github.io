@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 11. Cơ sở dữ liệu – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 11</small>Cơ sở dữ liệu</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 53–57. Bài thuộc Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu (phần chung của hai định hướng Tin học ứng dụng và Khoa học máy tính).</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Biết được các yêu cầu khi tổ chức lưu trữ dữ liệu một cách khoa học: hạn chế dư thừa, khắc phục lỗi không nhất quán, lưu trữ độc lập với phần mềm.</li>
+  <li>Hiểu được khái niệm và các thuộc tính cơ bản của cơ sở dữ liệu (CSDL).</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Ở Bài 10 em đã thấy các bài toán quản lí đều cần lưu trữ dữ liệu. Theo em, việc lưu trữ dữ liệu phục vụ các bài toán quản lí có phải chỉ là việc chuyển các ghi chép trên giấy thành các văn bản (tệp) trên máy tính hay không?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p><b>Không.</b> Nếu chỉ chép nguyên các sổ sách giấy vào máy tính thì dữ liệu vẫn bị lặp lại ở nhiều nơi, dễ sai lệch, khó tìm kiếm, tổng hợp. Lưu trữ trên máy tính phải được <b>tổ chức một cách khoa học</b>: dữ liệu có cấu trúc xác định, không lưu lặp lại, luôn đúng và khớp nhau, có thể dùng chung cho nhiều phần mềm, được bảo vệ an toàn. Cách tổ chức như vậy chính là <b>cơ sở dữ liệu</b> – nội dung của bài này.</p></details></div>
+
+<h2>1. Yêu cầu tổ chức lưu trữ dữ liệu một cách khoa học</h2>
+<div class="hoat-dong"><b>Hoạt động 1.</b> Giáo viên dạy mỗi môn học bắt buộc phải có một sổ điểm – bảng điểm môn học. Một bản sao bảng điểm môn học được gửi cho giáo viên chủ nhiệm để tổng hợp thành bảng điểm của lớp. Hãy cùng thảo luận xem có cần lưu trữ bảng điểm của lớp học không.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p><b>Ghi chép trên giấy:</b> cần lưu cả bảng điểm lớp, vì đây là hồ sơ quan trọng để giáo viên chủ nhiệm và nhà trường đánh giá, tổng kết kết quả học tập; muốn có nó lại phải chép tay từ các bảng điểm môn học.</p>
+<p><b>Lưu trữ trên máy tính:</b> không cần lưu riêng bảng điểm lớp. Mọi điểm trong bảng điểm lớp đều đã có trong các bảng điểm môn học; khi cần, máy tính ghép các bảng điểm môn học lại (theo danh sách lớp) là có ngay bảng điểm lớp. Lưu thêm bảng điểm lớp chỉ làm dữ liệu bị lặp lại.</p></details></div>
+
+<p>Xét ví dụ: mỗi giáo viên bộ môn có bảng điểm môn học (cột họ tên và cột điểm môn mình dạy); giáo viên chủ nhiệm tổng hợp thành bảng điểm lớp học như dưới đây.</p>
+<p><b>Bảng ví dụ. Bảng điểm lớp học</b></p>
+<div class="bang"><table>
+  <tr><th>STT</th><th>Họ tên</th><th>Toán</th><th>Văn</th><th>Tin học</th><th>Anh văn</th><th>Điểm TB</th></tr>
+  <tr><td>1</td><td>Lê Thái Anh</td><td>9</td><td>7</td><td>8</td><td>9</td><td>8.25</td></tr>
+  <tr><td>2</td><td>Đinh Hoàn An</td><td>7</td><td>8</td><td>10</td><td>6</td><td>7.75</td></tr>
+  <tr><td>3</td><td>Phan Thanh Bình</td><td>9</td><td>6</td><td>9</td><td>7</td><td>7.75</td></tr>
+  <tr><td>4</td><td>Vũ Việt Quang</td><td>7</td><td>4</td><td>8</td><td>6</td><td>6.25</td></tr>
+  <tr><td>5</td><td>Phạm Như Anh</td><td>10</td><td>8</td><td>4</td><td>2</td><td>6</td></tr>
+  <tr><td>6</td><td>Trần Quốc Bình</td><td>4</td><td>9</td><td>6</td><td>3</td><td>5.5</td></tr>
+  <tr><td>7</td><td>Lê Thị Hoài An</td><td>5</td><td>5</td><td>4</td><td>8</td><td>5.5</td></tr>
+  <tr><td>8</td><td>Hoàng Anh Tuấn</td><td>3</td><td>7</td><td>4</td><td>5</td><td>4.75</td></tr>
+</table></div>
+<p class="trang-sgk">Bảng ví dụ dùng trong bài giảng, không phải bảng in trong SGK. Điểm TB ở đây là trung bình cộng bốn môn, ví dụ Lê Thái Anh: (9 + 7 + 8 + 9) : 4 = 8.25.</p>
+
+<h3>a) Hạn chế dư thừa, khắc phục lỗi không nhất quán</h3>
+<p>Cột Toán của bảng điểm lớp chính là bảng điểm môn Toán, cột Văn chính là bảng điểm môn Văn,... Nếu trên máy tính lưu cả các bảng điểm môn học lẫn bảng điểm lớp thì cùng một điểm được lưu ở hai nơi. Hiện tượng một dữ liệu được lưu lặp lại nhiều lần gọi là <b>dư thừa dữ liệu</b>. Dư thừa gây tốn chỗ lưu trữ, nhưng nguy hại hơn là dễ dẫn đến <b>lỗi không nhất quán</b>: khi cập nhật (sửa) dữ liệu ở nơi này mà quên sửa ở nơi kia thì cùng một dữ liệu lại có hai giá trị khác nhau, không biết giá trị nào đúng.</p>
+<figure class="hinh"><img src="hinh/tin11-h11-1.svg" width="520" height="300" alt="Bên trái là bảng điểm môn Toán: Lê Thái Anh 9, Đinh Hoàn An 7, Phan Thanh Bình đã được sửa từ 9 thành 8. Bên phải là bảng điểm lớp học có cột Toán và Văn: điểm Toán của Phan Thanh Bình vẫn là 9 vì quên sửa. Mũi tên nét đứt nối hai ô điểm khác nhau. Chú thích: dư thừa là điểm Toán được lưu ở cả hai bảng; không nhất quán là cùng một điểm có hai giá trị 8 và 9; cách khắc phục là chỉ lưu bảng điểm môn học, bảng lớp tạo ra khi cần."><figcaption>Minh hoạ: dư thừa dữ liệu dẫn đến lỗi không nhất quán</figcaption></figure>
+<p>Vì vậy, yêu cầu đầu tiên khi tổ chức lưu trữ là <b>hạn chế tối đa sự trùng lặp dữ liệu</b> (hạn chế dư thừa), qua đó <b>khắc phục lỗi không nhất quán</b> của dữ liệu. Với bảng điểm: chỉ cần lưu các bảng điểm môn học; bảng điểm lớp được tạo ra (truy xuất) từ đó mỗi khi cần.</p>
+
+<h3>b) Độc lập với phần mềm</h3>
+<p>Giả sử có một phần mềm quản lí điểm: người dùng nhập họ tên một học sinh, phần mềm cho biết điểm trung bình cả năm của học sinh đó. Dữ liệu điểm được lưu thành một <b>tệp văn bản</b>, mỗi dòng là dữ liệu của một học sinh, các giá trị cách nhau bởi dấu phẩy. Chương trình được viết để đọc đúng kiểu tệp đó.</p>
+<figure class="hinh"><img src="hinh/tin11-h11-2.svg" width="520" height="330" alt="Phía trên là cửa sổ Phần mềm quản lí điểm: ô nhập họ tên học sinh ghi Phan Thanh Bình, nút OK, kết quả Điểm TB cả năm 7.75. Phía dưới bên trái là tệp dữ liệu cũ ngăn cách bằng dấu phẩy, ví dụ dòng 3,Phan Thanh Bình,9,6,9,7,7.75; mũi tên ghi đọc đúng. Bên phải là tệp dữ liệu mới dùng dấu chấm phẩy và dấu phẩy thập phân, ví dụ 3;Phan Thanh Bình;9;6;9;7;7,75; mũi tên nét đứt ghi đọc sai. Chú thích: chương trình viết theo cách lưu của tệp cũ, khi đổi cách lưu thì phải sửa chương trình, vì vậy cần tổ chức lưu trữ dữ liệu độc lập với phần mềm."><figcaption>Minh hoạ: phần mềm phụ thuộc vào cách lưu tệp dữ liệu</figcaption></figure>
+<p>Nếu sau đó cách lưu thay đổi (chẳng hạn dùng dấu chấm phẩy để ngăn cách, viết điểm với dấu phẩy thập phân như 7,75), hoặc thêm một cột điểm mới, thì chương trình cũ sẽ đọc sai và phải viết lại. Mỗi phần mềm lại có một kiểu tệp riêng, nên dữ liệu khó dùng chung giữa các phần mềm.</p>
+<p>Do đó, yêu cầu thứ hai là dữ liệu cần được <b>tổ chức lưu trữ độc lập với phần mềm</b> khai thác dữ liệu: người viết phần mềm không cần biết dữ liệu được lưu ở đâu, theo cấu trúc tệp nào; khi thay đổi cách lưu trữ thì không phải sửa các phần mềm đang dùng dữ liệu đó. Nhờ vậy, nhiều phần mềm khác nhau có thể cùng dùng chung một nguồn dữ liệu, dễ bảo trì và phát triển.</p>
+
+<div class="ghi-nho"><ul>
+  <li>Lưu trữ dữ liệu trên máy tính không chỉ là chép lại sổ sách giấy mà phải được tổ chức một cách khoa học.</li>
+  <li>Cần hạn chế dư thừa dữ liệu (lưu lặp lại) để khắc phục lỗi không nhất quán (cùng một dữ liệu có các giá trị khác nhau).</li>
+  <li>Cần tổ chức lưu trữ dữ liệu độc lập với phần mềm khai thác dữ liệu.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Hãy giải thích yêu cầu về tính nhất quán dữ liệu trong lưu trữ dữ liệu.</li>
+  <li>Tại sao cần tổ chức lưu trữ dữ liệu độc lập với phần mềm?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Tính nhất quán đòi hỏi: một dữ liệu dù được lưu hay được lấy ra ở đâu, vào lúc nào cũng phải có cùng một giá trị, không mâu thuẫn nhau. Khi một dữ liệu được lưu ở nhiều nơi (dư thừa) thì mỗi lần cập nhật phải sửa đồng bộ ở tất cả các nơi; chỉ cần quên một nơi là dữ liệu mất tính nhất quán (ví dụ: điểm Toán của Phan Thanh Bình là 8 ở bảng điểm môn nhưng vẫn là 9 ở bảng điểm lớp). Dữ liệu không nhất quán thì thông tin khai thác ra không đáng tin cậy. Cách tốt nhất là hạn chế lưu trùng lặp.</p>
+<p>2. Vì nếu dữ liệu gắn chặt với một phần mềm thì: mỗi khi thay đổi cách lưu trữ (cấu trúc tệp, thêm trường,...) phải sửa lại phần mềm; các phần mềm khác khó dùng chung dữ liệu đó; mỗi phần mềm lại lưu một bản riêng gây dư thừa và mất nhất quán. Lưu trữ độc lập giúp dữ liệu dễ chia sẻ cho nhiều phần mềm, dễ bảo trì, phát triển, và hỗ trợ hạn chế dư thừa, đảm bảo nhất quán.</p></details>
+
+<h2>2. Cơ sở dữ liệu và một số thuộc tính cơ bản</h2>
+<div class="hoat-dong"><b>Hoạt động 2.</b> Hãy so sánh cách thức ghi chép và lưu trữ kết quả điểm môn học nêu trong Mục 1 với cách ghi chép, lưu trữ dữ liệu dưới dạng bảng. Em chọn cách nào? Qua ví dụ bảng điểm môn học, hãy nêu một vài lí do cần lưu trữ dữ liệu theo một cấu trúc xác định.
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>Nên chọn cách <b>lưu dưới dạng bảng</b>: mỗi hàng là một học sinh, mỗi cột là một loại dữ liệu (họ tên, điểm thường xuyên, giữa kì, cuối kì,...).</p>
+<p>Lí do cần lưu trữ theo cấu trúc xác định:</p>
+<ul>
+  <li>Dễ tìm kiếm, sắp xếp, lọc, ghép, thống kê dữ liệu (biết chắc điểm nằm ở cột nào).</li>
+  <li>Có thể đặt quy định cho từng cột (ví dụ cột điểm chỉ nhận số từ 0 đến 10) để kiểm soát dữ liệu nhập vào luôn hợp lệ.</li>
+  <li>Nhiều người, nhiều phần mềm có thể cùng hiểu và dùng chung dữ liệu.</li>
+  <li>Thuận tiện cho việc phân quyền, bảo vệ và sao lưu dữ liệu.</li>
+</ul></details></div>
+
+<h3>a) Khái niệm cơ sở dữ liệu</h3>
+<p>Các yêu cầu ở Mục 1 dẫn đến việc lưu trữ dữ liệu dưới dạng cơ sở dữ liệu.</p>
+<div class="ghi-nho"><ul>
+  <li><b>Cơ sở dữ liệu</b> (CSDL, tiếng Anh: <i>database</i>) là một tập hợp các dữ liệu có liên quan với nhau, được lưu trữ một cách có tổ chức trên hệ thống máy tính.</li>
+</ul></div>
+<p>Ví dụ: CSDL điểm học sinh của một trường gồm danh sách học sinh, danh sách môn học và các bảng điểm môn học. Các dữ liệu này liên quan với nhau (điểm nào của học sinh nào, môn nào) và được lưu theo những cấu trúc xác định. Từ CSDL này có thể tạo ra bảng điểm lớp, bảng xếp loại,... bất cứ khi nào cần mà không phải lưu thêm.</p>
+
+<h3>b) Một số thuộc tính cơ bản của CSDL</h3>
+<p>Một CSDL được tổ chức tốt cần có các thuộc tính cơ bản sau:</p>
+<div class="bang"><table>
+  <tr><th>Thuộc tính</th><th>Ý nghĩa</th><th>Ví dụ với CSDL điểm học sinh</th></tr>
+  <tr><td><b>Tính không dư thừa</b></td><td>Hạn chế tối đa việc lưu trữ lặp lại một dữ liệu; dữ liệu nào tính được từ dữ liệu đã có thì không cần lưu.</td><td>Chỉ lưu bảng điểm môn học, không lưu thêm bảng điểm lớp; không lưu cột điểm trung bình vì tính được từ các điểm thành phần.</td></tr>
+  <tr><td><b>Tính độc lập</b></td><td>Dữ liệu được tổ chức lưu trữ độc lập với các phần mềm khai thác: thay đổi cách lưu trữ không làm phải sửa phần mềm.</td><td>Phần mềm xem điểm, phần mềm in học bạ, trang web tra cứu điểm cùng dùng chung CSDL điểm.</td></tr>
+  <tr><td><b>Tính toàn vẹn</b></td><td>Dữ liệu phải thoả mãn các ràng buộc (quy định) đặt ra cho nó, phù hợp với thực tế.</td><td>Điểm là số không âm và không lớn hơn 10; không thể nhập điểm 12 hay −1.</td></tr>
+  <tr><td><b>Tính nhất quán</b></td><td>Một dữ liệu dù lấy ra ở đâu, lúc nào cũng có cùng một giá trị đúng; sau các thao tác cập nhật, dữ liệu không mâu thuẫn nhau.</td><td>Sửa điểm Toán của một bạn thì mọi bảng tổng hợp, mọi phần mềm đều thấy điểm mới, không nơi nào còn điểm cũ.</td></tr>
+  <tr><td><b>Tính bảo mật và an toàn</b></td><td>Dữ liệu được bảo vệ khỏi truy cập trái phép, không bị sửa đổi, sao chép trái phép; có biện pháp chống mất mát, hư hỏng.</td><td>Học sinh chỉ được xem điểm, giáo viên bộ môn mới được nhập, sửa điểm môn mình; dữ liệu được sao lưu định kì để đề phòng hỏng, mất.</td></tr>
+</table></div>
+<p class="trang-sgk">Ví dụ ở cột thứ ba do trang web tổng hợp, dựa theo bảng điểm ở Mục 1.</p>
+<p>Để đảm bảo tính bảo mật và an toàn, người ta thường: cấp <b>quyền truy cập</b> khác nhau cho từng người dùng (ai được xem, ai được sửa, xoá); ngăn chặn việc <b>sao chép trái phép</b>; <b>sao lưu</b> dữ liệu để đề phòng dữ liệu bị hỏng, mất.</p>
+
+<div class="ghi-nho"><ul>
+  <li>CSDL là tập hợp các dữ liệu có liên quan với nhau, được lưu trữ một cách có tổ chức trên hệ thống máy tính.</li>
+  <li>Một số thuộc tính cơ bản của CSDL: tính không dư thừa, tính độc lập, tính toàn vẹn, tính nhất quán, tính bảo mật và an toàn.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Nhầm <b>toàn vẹn</b> với <b>nhất quán</b>: toàn vẹn là dữ liệu phải <b>đúng quy định</b> (điểm trong khoảng 0–10); nhất quán là cùng một dữ liệu thì <b>không có hai giá trị khác nhau</b> ở các nơi, các thời điểm.</li>
+  <li>Nghĩ rằng cứ lưu nhiều bản sao trong CSDL là “an toàn hơn”: lưu lặp lại trong CSDL là dư thừa, dễ mất nhất quán. An toàn được đảm bảo bằng <b>sao lưu</b> (bản dự phòng cất riêng) chứ không phải lưu trùng lặp trong các bảng.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b> Hãy nêu ví dụ minh hoạ cho một vài thuộc tính cơ bản của CSDL.</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Ví dụ với CSDL của thư viện trường:</p>
+<ul>
+  <li><b>Tính toàn vẹn:</b> thư viện quy định mỗi bạn đọc mượn không quá một số cuốn sách trong một lần (chẳng hạn 6 cuốn); ngày trả sách không thể trước ngày mượn.</li>
+  <li><b>Tính bảo mật và an toàn:</b> không phải ai cũng xem được thông tin của bạn đọc khác; chỉ thủ thư mới có quyền thêm, sửa, xoá bạn đọc và sách.</li>
+  <li><b>Tính không dư thừa:</b> thông tin về một cuốn sách (tên sách, tác giả, nhà xuất bản) chỉ lưu một lần ở danh mục sách; phiếu mượn chỉ ghi mã sách.</li>
+  <li><b>Tính nhất quán:</b> khi một cuốn sách được trả, tình trạng của nó phải được cập nhật thành “còn trong kho” ở mọi nơi tra cứu.</li>
+</ul></details>
+
+<h2>3. Luyện tập</h2>
+<ol>
+  <li>Khi lưu trữ trên máy tính, theo em, có cần lưu trữ cột điểm trung bình trong bảng điểm môn học không?</li>
+  <li>Hãy lấy một ví dụ minh hoạ cho sự cần thiết của việc lưu trữ dữ liệu độc lập với phần mềm khai thác dữ liệu.</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p>1. <b>Không cần.</b> Điểm trung bình là kết quả tính toán theo công thức đã định từ các điểm thành phần đã lưu, máy tính có thể tính bất cứ lúc nào. Nếu lưu thêm cột điểm trung bình thì dữ liệu bị dư thừa; khi sửa một điểm thành phần mà quên tính lại thì điểm trung bình sai, dữ liệu mất nhất quán.</p>
+<p>2. Ví dụ CSDL hồ sơ bệnh án của bệnh nhân được nhiều phần mềm cùng dùng: phần mềm quản lí khám chữa bệnh của bệnh viện, phần mềm thanh toán bảo hiểm y tế, ứng dụng sổ sức khoẻ điện tử,... Nếu dữ liệu gắn với riêng một phần mềm thì các phần mềm khác không dùng được, mỗi nơi phải lưu một bản (dư thừa, dễ sai lệch), và mỗi lần nâng cấp cách lưu lại phải sửa tất cả các phần mềm. Lưu trữ độc lập giúp các phần mềm dùng chung một nguồn dữ liệu, dễ bảo trì, an toàn hơn.</p></details>
+
+<h2>4. Vận dụng</h2>
+<p>Thư viện là nơi em có thể đến để đọc hay mượn sách. Hãy đề xuất các dữ liệu cần quản lí của một thư viện.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ul>
+  <li><b>Sách:</b> mã sách, tên sách, tác giả, thể loại, nhà xuất bản, năm xuất bản, số lượng.</li>
+  <li><b>Bạn đọc:</b> mã bạn đọc, họ tên, lớp (hoặc địa chỉ), số thẻ thư viện.</li>
+  <li><b>Thẻ thư viện:</b> số thẻ, ngày cấp (bắt đầu), ngày hết hạn, ghi chú.</li>
+  <li><b>Thủ thư:</b> mã thủ thư, họ tên, số điện thoại.</li>
+  <li><b>Mượn – trả sách:</b> số thẻ người mượn, mã sách, ngày mượn, ngày hẹn trả, ngày trả thực tế, thủ thư xử lí.</li>
+</ul>
+<p>Lưu ý theo tính không dư thừa: phiếu mượn chỉ cần ghi <b>mã sách</b> và <b>số thẻ</b>, không chép lại tên sách, tên bạn đọc (vì đã có ở danh mục sách và danh sách bạn đọc).</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Dư thừa dữ liệu là gì? Vì sao dư thừa dễ dẫn đến lỗi không nhất quán?</li>
+  <li>Trên máy tính, có cần lưu riêng bảng điểm lớp học khi đã có các bảng điểm môn học không? Vì sao?</li>
+  <li>Thế nào là tổ chức lưu trữ dữ liệu độc lập với phần mềm?</li>
+  <li>Phát biểu khái niệm cơ sở dữ liệu.</li>
+  <li>Kể tên năm thuộc tính cơ bản của CSDL.</li>
+  <li>Quy định “điểm là số từ 0 đến 10” thể hiện thuộc tính nào của CSDL?</li>
+  <li>Điểm của một học sinh là 8 ở bảng này nhưng là 9 ở bảng khác: CSDL đã vi phạm thuộc tính nào?</li>
+  <li>Nêu ba biện pháp đảm bảo tính bảo mật và an toàn của CSDL.</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Dư thừa là một dữ liệu được lưu lặp lại ở nhiều nơi. Khi cập nhật phải sửa ở tất cả các nơi; chỉ cần quên một nơi là cùng một dữ liệu có các giá trị khác nhau (không nhất quán).</li>
+  <li>Không cần. Bảng điểm lớp có thể tạo ra bằng cách ghép các bảng điểm môn học theo danh sách lớp; lưu thêm sẽ gây dư thừa.</li>
+  <li>Là cách lưu sao cho phần mềm khai thác không phụ thuộc vào nơi lưu, cấu trúc tệp; thay đổi cách lưu trữ không phải sửa phần mềm, nhiều phần mềm dùng chung được dữ liệu.</li>
+  <li>CSDL là một tập hợp các dữ liệu có liên quan với nhau, được lưu trữ một cách có tổ chức trên hệ thống máy tính.</li>
+  <li>Tính không dư thừa, tính độc lập, tính toàn vẹn, tính nhất quán, tính bảo mật và an toàn.</li>
+  <li>Tính toàn vẹn.</li>
+  <li>Tính nhất quán (và đã có dư thừa vì điểm được lưu ở hai nơi).</li>
+  <li>Cấp quyền truy cập cho từng người dùng; ngăn sao chép trái phép; sao lưu dữ liệu định kì.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai10.html">← Bài 10. Lưu trữ dữ liệu và khai thác thông tin phục vụ quản lí</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 11 ›</a>
+  <a href="tin11-bai12.html">Bài 12. Hệ quản trị cơ sở dữ liệu và hệ cơ sở dữ liệu →</a>
+</nav>
+</main>
+</body>
+</html>

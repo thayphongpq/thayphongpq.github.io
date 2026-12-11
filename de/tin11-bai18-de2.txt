@@ -1,0 +1,196 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo bài thực hành, mỗi bản thu âm của website âm nhạc cần có những thông tin nào?
+*A. Tên bản nhạc, tên nhạc sĩ, tên ca sĩ.
+B. Tên bản nhạc, thời lượng, giá bán.
+C. Tên ca sĩ, địa chỉ, số điện thoại.
+D. Tên nhạc sĩ, năm sinh, quê quán.
+Lời giải: Danh sách bản thu âm cần có tên bản nhạc, tên nhạc sĩ (tác giả) và tên ca sĩ (người thể hiện).
+
+Câu 2. Khi đặt tên bảng và tên trường (ví dụ banthuam, tenCasi), nên viết
+A. có dấu tiếng Việt và có khoảng trắng cho dễ đọc.
+*B. không dấu, không có khoảng trắng.
+C. toàn bằng chữ số.
+D. bắt đầu bằng dấu cách.
+Lời giải: Tên không dấu, không khoảng trắng giúp dễ khai báo và viết câu truy vấn, tránh lỗi.
+
+Câu 3. Đặc điểm của khoá chính là
+A. giá trị có thể trùng nhau giữa các bản ghi.
+B. luôn có kiểu VARCHAR(255).
+*C. giá trị không trùng nhau và không được để trống, giúp phân biệt từng bản ghi.
+D. phải tham chiếu tới một bảng khác.
+Lời giải: Khoá chính xác định duy nhất mỗi bản ghi nên không trùng và không trống. Tham chiếu tới bảng khác là đặc điểm của khoá ngoài.
+
+Câu 4. Sau khi tổ chức lại, bảng bannhac có những trường nào?
+A. idBannhac, tenBannhac, tenCasi
+B. idBannhac, idCasi, idNhacsi
+C. idBanthuam, tenBannhac
+*D. idBannhac, tenBannhac, idNhacsi
+Lời giải: Mỗi bản nhạc có mã, tên và mã của nhạc sĩ sáng tác: bannhac(idBannhac, tenBannhac, idNhacsi).
+
+Câu 5. Trong CSDL âm nhạc gồm nhacsi, casi, bannhac, banthuam, bảng nào KHÔNG có khoá ngoài?
+A. bannhac
+B. banthuam
+*C. casi
+D. Cả bốn bảng đều có khoá ngoài
+Lời giải: Bảng casi(idCasi, tenCasi) không tham chiếu tới bảng nào; tương tự bảng nhacsi. Bảng bannhac và banthuam có khoá ngoài.
+
+Câu 6. Trường idBannhac trong bảng banthuam tham chiếu tới bảng nào?
+A. nhacsi
+*B. bannhac
+C. casi
+D. banthuam
+Lời giải: idBannhac của bảng banthuam là khoá ngoài, tham chiếu tới khoá chính idBannhac của bảng bannhac.
+
+Câu 7. Dư thừa dữ liệu (một thông tin được ghi lặp lại nhiều lần) gây ra hậu quả gì?
+*A. Tốn chỗ lưu trữ và dễ làm dữ liệu không nhất quán khi chỉnh sửa.
+B. Truy vấn dữ liệu nhanh hơn.
+C. Không thể khai báo khoá chính.
+D. Không gây hậu quả gì.
+Lời giải: Thông tin lặp lại vừa tốn chỗ, vừa dễ sai: sửa ở chỗ này mà quên chỗ khác thì dữ liệu mâu thuẫn.
+
+Câu 8. Vì sao khoá cấm trùng lặp của bảng bannhac là cặp (tenBannhac, idNhacsi) mà không phải riêng trường tenBannhac?
+A. Vì tenBannhac có kiểu INT.
+B. Vì tenBannhac đã là khoá chính.
+C. Vì một bảng chỉ được khai báo khoá trên hai trường.
+*D. Vì hai nhạc sĩ khác nhau vẫn có thể có bài hát trùng tên; chỉ một nhạc sĩ thì không có hai bài cùng tên.
+Lời giải: Nếu chỉ đặt UNIQUE cho tenBannhac thì không lưu được hai bài trùng tên của hai nhạc sĩ khác nhau. Cấm trùng cả cặp thì vừa đúng thực tế vừa tránh nhập lặp.
+
+Câu 9. Kiểu dữ liệu phù hợp cho trường idNhacsi của bảng nhacsi là
+A. VARCHAR(255)
+B. DATE
+*C. INT với thuộc tính AUTO_INCREMENT
+D. INT, không cần khai báo khoá
+Lời giải: idNhacsi là khoá chính dạng mã số nên dùng INT, AUTO_INCREMENT để hệ QTCSDL tự cấp số không trùng.
+
+Câu 10. Kiểu VARCHAR(255) dùng để lưu
+A. số nguyên lớn nhất là 255.
+B. ngày tháng năm.
+*C. xâu kí tự có độ dài thay đổi, tối đa 255 kí tự.
+D. số thực có 255 chữ số.
+Lời giải: VARCHAR(n) là xâu kí tự có độ dài thay đổi, tối đa n kí tự; phù hợp với tên nhạc sĩ, ca sĩ, bản nhạc.
+
+Câu 11. Muốn quản lí thêm nơi sinh (tên tỉnh/thành phố) của nhạc sĩ và ca sĩ, cách đơn giản là
+*A. thêm trường noisinh kiểu VARCHAR(255) vào bảng nhacsi và bảng casi.
+B. thêm trường noisinh kiểu INT vào bảng banthuam.
+C. thêm trường noisinh kiểu DATE vào bảng bannhac.
+D. đổi tên trường tenCasi thành noisinh.
+Lời giải: Nơi sinh là thông tin của từng nhạc sĩ, ca sĩ, là xâu kí tự nên thêm noisinh VARCHAR(255) vào nhacsi và casi.
+
+Câu 12. Giá trị của một khoá ngoài phải thoả mãn điều kiện nào?
+A. Không được trùng nhau trong bảng chứa nó.
+B. Phải là xâu kí tự.
+C. Phải lớn hơn giá trị khoá chính của bảng chứa nó.
+*D. Phải có trong khoá chính của bảng được tham chiếu.
+Lời giải: Khoá ngoài chỉ tới một bản ghi có thật trong bảng được tham chiếu. Trong bảng chứa nó, giá trị khoá ngoài có thể lặp lại (một ca sĩ hát nhiều bản).
+
+Câu 13. Bảng casi trong bài có các bản ghi: (1, Trần Khánh), (2, Lê Dung), (3, Tân Nhàn), (4, Quốc Hương), (5, Doãn Tần). Bảng casi có bao nhiêu bản ghi và bao nhiêu trường?
+A. 2 bản ghi, 5 trường.
+*B. 5 bản ghi, 2 trường.
+C. 5 bản ghi, 5 trường.
+D. 10 bản ghi, 2 trường.
+Lời giải: Mỗi dòng là một bản ghi (5 dòng); mỗi bản ghi có 2 trường idCasi và tenCasi.
+
+Câu 14. Cho bảng nhacsi: (1, Đỗ Nhuận), (2, Văn Cao), (3, Hoàng Việt), (4, Nguyễn Tài Tuệ). Bản ghi (7, Nhạc rừng, 3) của bảng bannhac(idBannhac, tenBannhac, idNhacsi) cho biết
+A. Nhạc rừng là bản nhạc số 3 của Văn Cao.
+B. Nhạc rừng do ca sĩ số 3 thể hiện.
+C. Nhạc rừng có 7 bản thu âm.
+*D. Nhạc rừng là bản nhạc số 7, của nhạc sĩ Hoàng Việt.
+Lời giải: idBannhac = 7 là mã bản nhạc; idNhacsi = 3 tham chiếu tới nhạc sĩ Hoàng Việt.
+
+Câu 15. Cho bannhac có bản ghi (1, Du kích sông Thao, 1) và casi có bản ghi (5, Doãn Tần). Bản ghi (1, 1, 5) của bảng banthuam(idBanthuam, idBannhac, idCasi) cho biết
+A. Bản thu âm số 5 là Du kích sông Thao.
+*B. Bản thu âm số 1 là Du kích sông Thao do Doãn Tần thể hiện.
+C. Doãn Tần là nhạc sĩ sáng tác Du kích sông Thao.
+D. Du kích sông Thao có 5 bản thu âm.
+Lời giải: idBannhac = 1 là Du kích sông Thao, idCasi = 5 là Doãn Tần. Doãn Tần là ca sĩ thể hiện, không phải nhạc sĩ.
+
+Câu 16. Bảng banthuam(idBanthuam, idBannhac, idCasi) có các bản ghi: (1, 1, 5), (2, 2, 2), (3, 3, 1), (4, 4, 3), (5, 5, 4), (6, 6, 5), (7, 7, 4), (8, 8, 2), (9, 2, 1), (10, 6, 4). Ca sĩ nào (theo idCasi) thể hiện nhiều bản thu âm nhất?
+A. idCasi = 1
+B. idCasi = 2
+*C. idCasi = 4
+D. idCasi = 3
+Lời giải: Đếm: idCasi 1 có 2 bản (3, 9); 2 có 2 bản (2, 8); 3 có 1 bản (4); 4 có 3 bản (5, 7, 10); 5 có 2 bản (1, 6). Nhiều nhất là idCasi = 4 (Quốc Hương).
+
+Câu 17. Đã thêm trường ngaysinh vào bảng nhacsi(idNhacsi, tenNhacsi, ngaysinh). Để cho phép hai nhạc sĩ trùng tên nhưng không cho nhập lặp một nhạc sĩ, nên khai báo khoá cấm trùng lặp cho
+*A. cặp (tenNhacsi, ngaysinh).
+B. riêng trường tenNhacsi.
+C. riêng trường ngaysinh.
+D. cặp (idNhacsi, tenNhacsi).
+Lời giải: Hai người trùng tên thường khác ngày sinh; cấm trùng cả cặp (tên, ngày sinh) thì vẫn lưu được người trùng tên mà tránh nhập một người hai lần. Cặp có idNhacsi luôn không trùng nên không có tác dụng.
+
+Câu 18. Khi khai báo các bảng có khoá ngoài trong hệ QTCSDL, thứ tự tạo bảng hợp lí là
+*A. nhacsi, casi → bannhac → banthuam
+B. banthuam → bannhac → nhacsi, casi
+C. bannhac → banthuam → nhacsi → casi
+D. Thứ tự nào cũng như nhau
+Lời giải: Bảng được tham chiếu phải có trước: nhacsi, casi không có khoá ngoài; bannhac tham chiếu nhacsi; banthuam tham chiếu bannhac và casi.
+
+Câu 19. Thiết kế CSDL quản lí quận/huyện gồm tinh(idTinh, tenTinh) và huyen(idHuyen, tenHuyen, idTinh). Khoá cấm trùng lặp phù hợp cho bảng huyen là
+A. tenHuyen
+*B. cặp (tenHuyen, idTinh)
+C. idTinh
+D. cặp (idHuyen, tenHuyen)
+Lời giải: Tên huyện có thể trùng ở các tỉnh khác nhau (như An Lão ở Bình Định và Hải Phòng), nhưng trong một tỉnh không có hai huyện cùng tên.
+
+Câu 20. Trong bài toán quản lí quận/huyện, vì sao không chọn tenHuyen làm khoá chính?
+A. Vì tên huyện quá ngắn.
+B. Vì khoá chính phải có kiểu DATE.
+*C. Vì có các huyện trùng tên ở các tỉnh khác nhau, ví dụ An Lão (Bình Định) và An Lão (Hải Phòng).
+D. Vì tên huyện không phải là dữ liệu cần quản lí.
+Lời giải: Khoá chính không được trùng, mà tên huyện thì có thể trùng, nên dùng mã số idHuyen.
+
+Câu 21. Cho câu lệnh tạo bảng (cú pháp MySQL):
+```sql
+CREATE TABLE bannhac (
+  idBannhac  INT NOT NULL AUTO_INCREMENT,
+  tenBannhac VARCHAR(255) NOT NULL,
+  idNhacsi   INT NOT NULL,
+  PRIMARY KEY (idBannhac),
+  UNIQUE (tenBannhac, idNhacsi),
+  FOREIGN KEY (idNhacsi) REFERENCES nhacsi (idNhacsi)
+);
+```
+Dòng UNIQUE (tenBannhac, idNhacsi) có tác dụng gì?
+A. Khai báo khoá chính của bảng bannhac.
+B. Liên kết bảng bannhac với bảng casi.
+C. Tự động tăng giá trị của idNhacsi.
+*D. Không cho hai bản ghi trùng nhau cả tên bản nhạc lẫn mã nhạc sĩ.
+Lời giải: UNIQUE khai báo khoá cấm trùng lặp. Khoá chính khai báo bằng PRIMARY KEY; liên kết với bảng nhacsi khai báo bằng FOREIGN KEY.
+
+Câu 22. Muốn biết tên các bản nhạc do ca sĩ Lê Dung thể hiện, cần khai thác dữ liệu từ những bảng nào?
+A. Chỉ bảng casi.
+*B. casi, banthuam và bannhac.
+C. casi và nhacsi.
+D. nhacsi và bannhac.
+Lời giải: Từ casi tìm idCasi của Lê Dung; từ banthuam tìm các idBannhac ứng với idCasi đó; từ bannhac lấy tenBannhac.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một trường cần quản lí học sinh và lớp học. Thiết kế gồm hai bảng: lop(idLop, tenLop) và hocsinh(idHS, hoten, ngaysinh, idLop).
+a) idLop trong bảng hocsinh là khoá ngoài, tham chiếu tới bảng lop. (Đ)
+b) idHS là khoá chính của bảng hocsinh, có thể khai báo kiểu INT với AUTO_INCREMENT. (Đ)
+c) Trường ngaysinh nên có kiểu VARCHAR(255). (S)
+d) Nên chọn trường hoten làm khoá chính của bảng hocsinh. (S)
+Lời giải: a), b) Đúng. c) Ngày sinh nên dùng kiểu DATE. d) Có thể có học sinh trùng họ tên nên không chọn hoten làm khoá chính.
+
+Câu 2. Cho dữ liệu: nhacsi gồm (1, Đỗ Nhuận), (2, Văn Cao), (3, Hoàng Việt), (4, Nguyễn Tài Tuệ); casi gồm (1, Trần Khánh), (2, Lê Dung), (3, Tân Nhàn), (4, Quốc Hương), (5, Doãn Tần); bannhac gồm 8 bản nhạc, trong đó (3, Tình ca, 3), (2, Trường ca sông Lô, 2), (6, Tiến về Hà Nội, 2); banthuam gồm 10 bản thu âm, trong đó (4, 4, 3).
+a) Nhạc sĩ Văn Cao có ít nhất 2 bản nhạc trong bảng bannhac. (Đ)
+b) Tình ca là bản nhạc của nhạc sĩ Hoàng Việt. (Đ)
+c) Bản thu âm số 4 do ca sĩ Lê Dung thể hiện. (S)
+d) CSDL có 10 bản thu âm nhưng chỉ có 8 bản nhạc, vì có bản nhạc được nhiều ca sĩ thể hiện. (Đ)
+Lời giải: a) Trường ca sông Lô và Tiến về Hà Nội đều có idNhacsi = 2. b) idNhacsi = 3 là Hoàng Việt. c) Bản ghi (4, 4, 3) có idCasi = 3 là Tân Nhàn. d) Đúng, ví dụ Trường ca sông Lô có hai bản thu âm.
+
+Câu 3. Về khoá ngoài trong CSDL âm nhạc (bảng casi có idCasi từ 1 đến 5):
+a) Khoá ngoài tạo liên kết giữa bảng banthuam với các bảng bannhac và casi. (Đ)
+b) Vẫn thêm được vào bảng banthuam bản ghi có idCasi = 9. (S)
+c) Bảng chứa khoá ngoài nên được tạo sau bảng mà nó tham chiếu tới. (Đ)
+d) Trong bảng banthuam, giá trị của khoá ngoài idCasi không được lặp lại. (S)
+Lời giải: a), c) Đúng. b) Không có ca sĩ số 9 nên hệ QTCSDL từ chối. d) Một ca sĩ có thể thể hiện nhiều bản thu âm nên idCasi lặp lại được (ví dụ idCasi = 4 xuất hiện 3 lần).
+
+Câu 4. Bảng nhacsi(idNhacsi, tenNhacsi) có idNhacsi là khoá chính kiểu INT, AUTO_INCREMENT, đang có 4 bản ghi với idNhacsi từ 1 đến 4.
+a) Khi thêm một nhạc sĩ mới mà không nhập idNhacsi, bản ghi mới tự nhận idNhacsi = 5. (Đ)
+b) Bắt buộc phải tự nhập idNhacsi cho mỗi nhạc sĩ mới. (S)
+c) Trường khoá chính idNhacsi không được để trống. (Đ)
+d) Có thể khai báo thêm tenNhacsi làm khoá chính thứ hai của bảng. (S)
+Lời giải: a) AUTO_INCREMENT tự cấp giá trị tiếp theo. b) Không bắt buộc, đó là tác dụng của AUTO_INCREMENT. c) Đúng. d) Mỗi bảng chỉ có một khoá chính; muốn tên không trùng thì khai báo khoá cấm trùng lặp.

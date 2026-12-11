@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+<title>Minh hoạ: Khoá chính, khoá ngoài và quan hệ giữa các bảng của CSDL âm nhạc</title>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<text x="260" y="24" font-size="13" font-weight="700" fill="#5a3a00" text-anchor="middle">CSDL ÂM NHẠC: CÁC BẢNG VÀ QUAN HỆ GIỮA CHÚNG</text>
+<!-- tiêu đề bảng -->
+<g fill="#0b7a75">
+  <rect x="10" y="40" width="120" height="22"/><rect x="180" y="40" width="120" height="22"/>
+  <rect x="380" y="40" width="120" height="22"/><rect x="380" y="170" width="120" height="22"/>
+</g>
+<g font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">
+  <text x="70" y="56">Nhạc sĩ</text><text x="240" y="56">Bản nhạc</text>
+  <text x="440" y="56">Bản thu âm</text><text x="440" y="186">Ca sĩ</text>
+</g>
+<!-- ô trường -->
+<g fill="#fff" stroke="#e3dccd">
+  <rect x="10" y="62" width="120" height="22"/><rect x="10" y="84" width="120" height="22"/>
+  <rect x="180" y="62" width="120" height="22"/><rect x="180" y="84" width="120" height="22"/><rect x="180" y="106" width="120" height="22"/>
+  <rect x="380" y="62" width="120" height="22"/><rect x="380" y="84" width="120" height="22"/>
+  <rect x="380" y="192" width="120" height="22"/><rect x="380" y="214" width="120" height="22"/>
+</g>
+<!-- tô nền khoá chính -->
+<g fill="#fbe3a0">
+  <rect x="11" y="63" width="118" height="20"/><rect x="181" y="63" width="118" height="20"/>
+  <rect x="381" y="63" width="118" height="20"/><rect x="381" y="85" width="118" height="20"/>
+  <rect x="381" y="193" width="118" height="20"/>
+</g>
+<g font-size="12.5" fill="#17283b">
+  <text x="20" y="78" font-weight="700">Aid</text><text x="20" y="100">TenNS</text>
+  <text x="190" y="78" font-weight="700">Mid</text><text x="190" y="100" fill="#b42318">Aid</text><text x="190" y="122">TenBN</text>
+  <text x="390" y="78" font-weight="700">Mid</text><text x="390" y="100" font-weight="700">Sid</text>
+  <text x="390" y="208" font-weight="700">Sid</text><text x="390" y="230">TenCS</text>
+</g>
+<g font-size="10.5" fill="#5b6877" text-anchor="end">
+  <text x="126" y="78">khoá chính</text>
+  <text x="296" y="78">khoá chính</text><text x="296" y="100" fill="#b42318">khoá ngoài</text>
+  <text x="496" y="78" fill="#b42318">khoá ngoài</text><text x="496" y="100" fill="#b42318">khoá ngoài</text>
+  <text x="496" y="208">khoá chính</text>
+</g>
+<!-- đường quan hệ -->
+<g stroke="#b42318" stroke-width="2" fill="none">
+  <path d="M180 95 H155 V73 H136"/>
+  <path d="M380 73 H306"/>
+  <path d="M500 95 H512 V203 H506"/>
+</g>
+<g fill="#b42318">
+  <path d="M130 73 l9 -5 v10 z"/><path d="M300 73 l9 -5 v10 z"/><path d="M500 203 l9 -5 v10 z"/>
+</g>
+<text x="250" y="150" font-size="11.5" fill="#5b6877" text-anchor="middle">Bản thu âm có khoá chính gồm</text>
+<text x="250" y="165" font-size="11.5" fill="#5b6877" text-anchor="middle">hai trường (Mid, Sid)</text>
+<rect x="10" y="246" width="500" height="46" rx="10" fill="#fff" stroke="#e3dccd"/>
+<rect x="22" y="258" width="16" height="12" fill="#fbe3a0" stroke="#e3dccd"/>
+<text x="44" y="269" font-size="12" fill="#17283b">ô tô màu: trường thuộc khoá chính của bảng</text>
+<path d="M22 284 H52" stroke="#b42318" stroke-width="2"/><path d="M58 284 l-8 -5 v10 z" fill="#b42318"/>
+<text x="64" y="288" font-size="12" fill="#17283b">mũi tên đi từ khoá ngoài đến khoá chính mà nó tham chiếu</text>
+</svg>

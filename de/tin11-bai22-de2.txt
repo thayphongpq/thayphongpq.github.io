@@ -1,0 +1,204 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Bảng bannhac có khoá ngoài idNhacsi tham chiếu tới nhacsi(idNhacsi). Trong quan hệ này, bảng tham chiếu (bảng được tham chiếu tới) là
+*A. nhacsi.
+B. bannhac.
+C. casi.
+D. banthuam.
+Lời giải: Khoá ngoài của bannhac trỏ tới bảng nhacsi, nên nhacsi là bảng tham chiếu; bannhac là bảng có khoá ngoài.
+
+Câu 2. Trường khoá ngoài của bảng bannhac (idBannhac, tenBannhac, idNhacsi) là
+A. tenBannhac.
+*B. idNhacsi.
+C. cặp tenBannhac – idNhacsi.
+D. idBannhac.
+Lời giải: idNhacsi là khoá ngoài; idBannhac là khoá chính; cặp tenBannhac – idNhacsi là khoá chống trùng lặp.
+
+Câu 3. Trên thẻ Dữ liệu của bảng bannhac, khi nháy đúp vào ô idNhacsi của một dòng, HeidiSQL
+A. sắp xếp bảng theo idNhacsi.
+B. mở thẻ Foreign keys.
+C. xoá dòng đó.
+*D. hiện danh sách thả xuống các giá trị lấy từ bảng nhacsi.
+Lời giải: Với trường khoá ngoài, HeidiSQL hiện danh sách các giá trị của bảng tham chiếu để chọn.
+
+Câu 4. Lợi ích chính của việc chọn giá trị khoá ngoài trong danh sách thả xuống là
+*A. không phải nhớ mã, tránh nhập mã không tồn tại.
+B. tự động sắp xếp bảng.
+C. làm bảng tham chiếu có thêm dòng mới.
+D. nhập được cả những mã chưa có trong bảng tham chiếu.
+Lời giải: Danh sách chỉ gồm các giá trị đã có ở bảng tham chiếu (kèm tên để dễ nhận ra), nên tránh gõ nhầm mã không tồn tại.
+
+Câu 5. Khi xoá một dòng ở bảng tham chiếu mà còn dữ liệu ở bảng khác tham chiếu tới dòng đó, MySQL báo lỗi có mã
+A. 1062.
+*B. 1451.
+C. 1452.
+D. 404.
+Lời giải: 1451: Cannot delete or update a parent row. 1452 là lỗi khi thêm/sửa bảng con với khoá ngoài không tồn tại; 1062 là trùng khoá.
+
+Câu 6. Thông báo “SQL Error (1062): Duplicate entry ...” cho biết
+A. câu truy vấn viết sai tên bảng.
+B. giá trị khoá ngoài không tồn tại.
+C. không xoá được dòng đang được tham chiếu.
+*D. dữ liệu nhập vào bị trùng ở khoá chính hoặc khoá UNIQUE.
+Lời giải: Duplicate entry là trùng giá trị ở một khoá không cho phép trùng.
+
+Câu 7. Hệ quản trị CSDL kiểm soát trường khoá ngoài idNhacsi của bảng bannhac bằng cách
+*A. kiểm tra mã nhạc sĩ có tồn tại trong bảng nhacsi hay không.
+B. kiểm tra tên bản nhạc có đúng chính tả không.
+C. không kiểm tra gì.
+D. kiểm tra tên nhạc sĩ có đúng là tác giả của bản nhạc không.
+Lời giải: Hệ quản trị chỉ biết mã có trong bảng tham chiếu hay không; nó không biết ai thật sự sáng tác bản nhạc.
+
+Câu 8. Khi nhập một dòng cho bảng banthuam (idBanthuam tự tăng, idBannhac, idCasi), có bao nhiêu ô được chọn từ danh sách thả xuống?
+A. 0.
+B. 1.
+*C. 2.
+D. 3.
+Lời giải: banthuam có hai khoá ngoài là idBannhac và idCasi; idBanthuam tự tăng nên để trống.
+
+Câu 9. Trên thẻ Dữ liệu của bảng bannhac, muốn chỉ xem các bản nhạc của nhạc sĩ có mã 1, em dùng Quick Filter trên trường
+A. tenBannhac.
+*B. idNhacsi.
+C. tenNhacsi.
+D. idBannhac.
+Lời giải: Lọc theo trường khoá ngoài idNhacsi với điều kiện bằng 1. Bảng bannhac không có trường tenNhacsi.
+
+Câu 10. Bảng bannhac (idBannhac tự tăng) có 8 bản nhạc với mã từ 1 đến 8 và chưa xoá dòng nào. Thêm bản nhạc “Mùa xuân đầu tiên”, để trống ô idBannhac, thì dòng mới có idBannhac là
+A. 1.
+B. 8.
+*C. 9.
+D. 0.
+Lời giải: Trường tự tăng lấy số tiếp theo sau số lớn nhất đã cấp, là 9.
+
+Câu 11. Bảng casi có các ca sĩ mã 1 đến 5; bảng bannhac có các bản nhạc mã 1 đến 8. Thao tác nào dưới đây bị hệ quản trị từ chối?
+A. Thêm bản thu âm với idBannhac = 1, idCasi = 2.
+B. Thêm bản thu âm với idBannhac = 3, idCasi = 5.
+C. Thêm bản thu âm với idBannhac = 8, idCasi = 1.
+*D. Thêm bản thu âm với idBannhac = 2, idCasi = 7.
+Lời giải: Không có ca sĩ mã 7 nên vi phạm khoá ngoài idCasi (lỗi 1452). Các thao tác còn lại dùng mã đã có.
+
+Câu 12. Bảng nhacsi có 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ; bảng bannhac có 8 bản nhạc, mỗi nhạc sĩ có hai bản, khoá UNIQUE (tenBannhac, idNhacsi), đã có ('Tình ca', 3). Thao tác nào dưới đây được hệ quản trị chấp nhận?
+*A. Sửa tên nhạc sĩ Hoàng Việt thành Hoàng Vân (giữ nguyên mã 3).
+B. Xoá nhạc sĩ Văn Cao trong bảng nhacsi.
+C. Sửa idNhacsi của bản nhạc Tình ca thành 15.
+D. Thêm lại bản nhạc ('Tình ca', 3).
+Lời giải: Sửa tên không đụng tới khoá nên được. Xoá Văn Cao bị từ chối vì còn bản nhạc của Văn Cao (lỗi 1451); sửa idNhacsi thành 15 bị từ chối vì không có nhạc sĩ mã 15 (lỗi 1452); thêm lại ('Tình ca', 3) bị từ chối vì trùng UNIQUE (lỗi 1062).
+
+Câu 13. Bản nhạc “Xa khơi” (idBannhac = 4) đang có hai bản thu âm trong bảng banthuam. Muốn xoá bản nhạc này khỏi bảng bannhac, trước hết phải
+A. xoá nhạc sĩ Nguyễn Tài Tuệ.
+*B. xoá hai bản thu âm đó trong bảng banthuam.
+C. xoá bảng casi.
+D. không cần làm gì, cứ xoá là được.
+Lời giải: banthuam còn tham chiếu tới bản nhạc mã 4; phải xoá (hoặc sửa) các bản thu âm đó trước thì mới xoá được bản nhạc.
+
+Câu 14. Câu lệnh SQL nào tương đương với việc thêm bản nhạc “Mùa xuân đầu tiên” của nhạc sĩ mã 2 vào bảng bannhac?
+A. `INSERT INTO bannhac (tenBannhac, idNhacsi) VALUES ('Mùa xuân đầu tiên', 'Văn Cao');`
+B. `INSERT INTO nhacsi (tenNhacsi) VALUES ('Mùa xuân đầu tiên');`
+*C. `INSERT INTO bannhac (tenBannhac, idNhacsi) VALUES ('Mùa xuân đầu tiên', 2);`
+D. `UPDATE bannhac SET idNhacsi = 2;`
+Lời giải: Thêm vào bảng bannhac, idBannhac tự tăng nên không cần ghi; idNhacsi ghi mã số 2, không ghi tên. Câu lệnh UPDATE bannhac SET idNhacsi = 2 (không có WHERE) sẽ sửa idNhacsi của mọi dòng thành 2.
+
+Câu 15. Một bạn đang nhập dữ liệu cho bảng bannhac thì thấy mọi giá trị nhập vào ô idNhacsi đều bị báo lỗi khoá ngoài, danh sách thả xuống cũng trống. Nguyên nhân hợp lí nhất là
+A. bảng casi chưa có dữ liệu.
+B. bảng banthuam chưa có dữ liệu.
+C. trường idBannhac đặt tự tăng.
+*D. bảng nhacsi chưa có dữ liệu.
+Lời giải: Danh sách lấy từ nhacsi; nhacsi trống thì không có giá trị tham chiếu hợp lệ nào.
+
+Câu 16. Truy xuất bảng bannhac chỉ thấy mã nhạc sĩ. Muốn hiện tên nhạc sĩ bên cạnh tên bản nhạc thì cần
+*A. truy xuất dữ liệu qua liên kết hai bảng bannhac và nhacsi.
+B. xoá khoá ngoài idNhacsi.
+C. đổi kiểu idNhacsi thành VARCHAR.
+D. thêm trường tenNhacsi vào bảng bannhac và nhập lại tên.
+Lời giải: Tên nhạc sĩ đã có ở bảng nhacsi; dùng truy vấn liên kết các bảng (Bài 23) để lấy ra, không cần lưu lặp lại.
+
+Câu 17. Bảng bannhac có 8 dòng (idBannhac, tenBannhac, idNhacsi): (1, Du kích sông Thao, 1), (2, Trường ca sông Lô, 2), (3, Tình ca, 3), (4, Xa khơi, 4), (5, Việt Nam quê hương tôi, 1), (6, Tiến về Hà Nội, 2), (7, Nhạc rừng, 3), (8, Tiếng hát giữa rừng Pắc Bó, 4). Câu truy vấn sau cho kết quả là gì?
+```sql
+SELECT * FROM bannhac
+WHERE idBannhac >= 3 AND idBannhac <= 6 AND idNhacsi = 4
+ORDER BY idBannhac DESC;
+```
+A. Không có dòng nào.
+*B. Một dòng: 4 | Xa khơi | 4.
+C. Hai dòng: 8 Tiếng hát giữa rừng Pắc Bó và 4 Xa khơi.
+D. Bốn dòng có mã 6, 5, 4, 3.
+Lời giải: Trong các bản nhạc mã 3 đến 6, chỉ bản nhạc 4 có idNhacsi = 4. Bản nhạc 8 cũng của nhạc sĩ mã 4 nhưng mã lớn hơn 6.
+
+Câu 18. Với bảng bannhac 8 dòng (idBannhac, tenBannhac, idNhacsi): (1, Du kích sông Thao, 1), (2, Trường ca sông Lô, 2), (3, Tình ca, 3), (4, Xa khơi, 4), (5, Việt Nam quê hương tôi, 1), (6, Tiến về Hà Nội, 2), (7, Nhạc rừng, 3), (8, Tiếng hát giữa rừng Pắc Bó, 4), câu `SELECT idBannhac FROM bannhac WHERE idNhacsi = 1 OR idNhacsi = 4;` cho kết quả là
+A. 1, 4.
+B. 1, 5.
+*C. 1, 4, 5, 8.
+D. 4, 8.
+Lời giải: idNhacsi = 1: bản nhạc 1, 5; idNhacsi = 4: bản nhạc 4, 8.
+
+Câu 19. Bảng banthuam có các dòng (idBanthuam, idBannhac, idCasi): (1, 1, 1), (2, 2, 4), (3, 3, 2), (4, 4, 3), (5, 5, 5), (6, 6, 1), (7, 7, 2), (8, 8, 3), (9, 4, 4). Câu `SELECT idBannhac, idCasi FROM banthuam ORDER BY idCasi, idBannhac;` cho hai dòng đầu tiên là
+A. (1, 1) và (3, 2).
+B. (5, 5) và (2, 4).
+C. (1, 1) và (2, 4).
+*D. (1, 1) và (6, 1).
+Lời giải: Sắp theo idCasi trước, cùng idCasi thì theo idBannhac: idCasi = 1 có (1, 1) và (6, 1).
+
+Câu 20. Với bảng banthuam có các dòng (idBanthuam, idBannhac, idCasi): (1, 1, 1), (2, 2, 4), (3, 3, 2), (4, 4, 3), (5, 5, 5), (6, 6, 1), (7, 7, 2), (8, 8, 3), (9, 4, 4), câu `SELECT * FROM banthuam WHERE idCasi = 1 OR idCasi = 2;` cho bao nhiêu dòng?
+A. 2.
+B. 3.
+*C. 4.
+D. 5.
+Lời giải: idCasi = 1: dòng 1, 6; idCasi = 2: dòng 3, 7. Tổng 4 dòng.
+
+Câu 21. Bảng casi có 4 Quốc Hương. Bảng banthuam có các dòng (idBanthuam, idBannhac, idCasi): (1, 1, 1), (2, 2, 4), (3, 3, 2), (4, 4, 3), (5, 5, 5), (6, 6, 1), (7, 7, 2), (8, 8, 3), (9, 4, 4). Ca sĩ Quốc Hương có bản thu âm của các bản nhạc có idBannhac là
+*A. 2 và 4.
+B. 2 và 9.
+C. chỉ 4.
+D. 4 và 9.
+Lời giải: Các dòng có idCasi = 4 là (2, 2, 4) và (9, 4, 4), ứng với bản nhạc mã 2 và mã 4. Số 9 là idBanthuam, không phải mã bản nhạc.
+
+Câu 22. Bảng nhacsi chỉ có các mã 1 đến 7. Trên thẻ Dữ liệu, bạn Toàn sửa ô idNhacsi của bản nhạc “Tình ca” trong bảng bannhac từ 3 thành 9. Kết quả là
+A. sửa được, nhạc sĩ mã 9 được tạo thêm.
+*B. bị báo lỗi khoá ngoài (1452), không sửa được.
+C. sửa được, mã tự đổi về 7.
+D. bản nhạc Tình ca bị xoá.
+Lời giải: Sửa một dòng ở bảng có khoá ngoài cũng phải thoả ràng buộc: mã 9 không có trong bảng nhacsi.
+
+Câu 23. Bảng huyen (idHuyen, tenHuyen, idTinh) có các dòng: (1, Ba Đình, 5), (2, Hoàn Kiếm, 5), (3, Lê Chân, 6), (4, Ngô Quyền, 6), (5, Chợ Mới, 1), (6, Lai Vung, 4). Câu `SELECT tenHuyen FROM huyen WHERE idTinh IN (1, 4) ORDER BY tenHuyen;` cho kết quả là
+A. Ba Đình, Hoàn Kiếm.
+B. Ba Đình, Ngô Quyền.
+*C. Chợ Mới, Lai Vung.
+D. Lai Vung, Chợ Mới.
+Lời giải: idTinh = 1: Chợ Mới; idTinh = 4: Lai Vung; xếp theo tên tăng dần: Chợ Mới rồi Lai Vung.
+
+Câu 24. Bảng tinh có 1 An Giang, 4 Đồng Tháp, 5 Hà Nội, 7 Quảng Trị (và một số tỉnh khác). Bảng huyen (khoá ngoài idTinh, RESTRICT) có các dòng: (1, Ba Đình, 5), (2, Hoàn Kiếm, 5), (3, Lê Chân, 6), (4, Ngô Quyền, 6), (5, Chợ Mới, 1), (6, Lai Vung, 4). Xoá tỉnh nào dưới đây trong bảng tinh thì được chấp nhận?
+A. An Giang.
+B. Đồng Tháp.
+C. Hà Nội.
+*D. Quảng Trị.
+Lời giải: Chỉ Quảng Trị (mã 7) chưa có huyện nào tham chiếu tới; các tỉnh khác còn huyện tham chiếu nên bị báo lỗi 1451.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Khoa nhập dữ liệu cho bảng bannhac và dùng danh sách thả xuống ở ô idNhacsi.
+a) Các giá trị trong danh sách được lấy từ bảng nhacsi. (Đ)
+b) Khi thêm một nhạc sĩ mới vào bảng nhacsi thì lần sau danh sách cũng có nhạc sĩ đó. (Đ)
+c) Các giá trị trong danh sách được lấy từ bảng bannhac. (S)
+d) Nhờ có danh sách thả xuống nên Khoa không thể nhập nhầm tác giả của bản nhạc. (S)
+Lời giải: a), b) Danh sách lấy từ dữ liệu hiện có của bảng tham chiếu nhacsi. c) Sai bảng. d) Vẫn có thể chọn nhầm một nhạc sĩ khác (mã có tồn tại) mà không bị báo lỗi.
+
+Câu 2. Bảng nhacsi có 7 dòng: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ, 5 Nguyễn Văn Tí, 6 Phan Nhân, 7 Phan Huỳnh Điểu. Bảng bannhac có 8 bản nhạc, chỉ của các nhạc sĩ mã 1 đến 4, có khoá UNIQUE (tenBannhac, idNhacsi), trong đó có bản nhạc ('Tình ca', 3). Bảng bannhac chưa có bản nhạc nào khác tên Tình ca.
+a) Xoá nhạc sĩ Nguyễn Văn Tí (mã 5) được chấp nhận. (Đ)
+b) Xoá nhạc sĩ Hoàng Việt (mã 3) được chấp nhận. (S)
+c) Thêm bản nhạc ('Tình ca', 3) bị báo lỗi trùng. (Đ)
+d) Thêm bản nhạc ('Tình ca', 2) bị báo lỗi trùng. (S)
+Lời giải: a) Chưa có bản nhạc nào của mã 5. b) Còn bản nhạc của Hoàng Việt (Tình ca, Nhạc rừng). c) Trùng cả cặp. d) Cặp ('Tình ca', 2) chưa có và mã 2 tồn tại nên hợp lệ.
+
+Câu 3. Bảng banthuam có hai khoá ngoài: idBannhac tham chiếu bannhac (có các mã 1 đến 8) và idCasi tham chiếu casi (có các mã 1 đến 5). Ca sĩ Doãn Tần (mã 5) đang có một bản thu âm trong bảng banthuam.
+a) Khi nhập dữ liệu, cả ô idBannhac và ô idCasi đều có thể chọn trong danh sách thả xuống. (Đ)
+b) Một bản nhạc có thể có nhiều bản thu âm của các ca sĩ khác nhau. (Đ)
+c) Thêm bản thu âm với idBannhac = 9, idCasi = 1 được chấp nhận. (S)
+d) Xoá ca sĩ Doãn Tần trong bảng casi bị báo lỗi. (Đ)
+Lời giải: a) Mỗi khoá ngoài đều có danh sách lấy từ bảng tham chiếu của nó. b) idBannhac được lặp lại ở nhiều dòng. c) Không có bản nhạc mã 9 (lỗi 1452). d) Còn bản thu âm tham chiếu tới Doãn Tần (lỗi 1451).
+
+Câu 4. Sau khi nhập đủ dữ liệu, bảng bannhac gồm 8 dòng (idBannhac, tenBannhac, idNhacsi): (1, Du kích sông Thao, 1), (2, Trường ca sông Lô, 2), (3, Tình ca, 3), (4, Xa khơi, 4), (5, Việt Nam quê hương tôi, 1), (6, Tiến về Hà Nội, 2), (7, Nhạc rừng, 3), (8, Tiếng hát giữa rừng Pắc Bó, 4).
+a) `SELECT * FROM bannhac WHERE idNhacsi = 2;` cho kết quả 2 dòng. (Đ)
+b) `SELECT tenBannhac FROM bannhac WHERE idNhacsi = 4 ORDER BY tenBannhac;` có dòng đầu tiên là Tiếng hát giữa rừng Pắc Bó. (Đ)
+c) `SELECT * FROM bannhac WHERE tenBannhac LIKE '%sông%';` cho kết quả 2 dòng. (Đ)
+d) Kết quả của câu ở ý a) có cột hiện tên nhạc sĩ Văn Cao. (S)
+Lời giải: a) Bản nhạc 2 và 6. b) Hai bản của mã 4 là Xa khơi và Tiếng hát giữa rừng Pắc Bó; T đứng trước X. c) Du kích sông Thao và Trường ca sông Lô. d) Bảng bannhac chỉ có mã nhạc sĩ (idNhacsi = 2), không có tên.

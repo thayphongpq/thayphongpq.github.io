@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, quản trị là
+*A. hoạt động hỗ trợ, đi song song với một hoạt động cơ bản để hoạt động đó đạt hiệu quả.
+B. hoạt động duy nhất của mọi tổ chức.
+C. công việc chỉ làm một lần khi thành lập tổ chức.
+D. việc nhập dữ liệu vào máy tính.
+Lời giải: Quản trị là hoạt động hỗ trợ song song với một hoạt động cơ bản, ví dụ quản trị dự án hỗ trợ việc làm phần mềm, quản trị CSDL hỗ trợ việc khai thác CSDL.
+
+Câu 2. Quản trị CSDL là các hoạt động nhằm bảo đảm cho việc sử dụng CSDL
+A. luôn miễn phí cho mọi người.
+B. chỉ dành cho người quản trị.
+C. không bao giờ phải thay đổi cấu trúc.
+*D. được thông suốt, an toàn, hiệu quả và CSDL luôn sẵn sàng khi cần khai thác.
+Lời giải: Quản trị CSDL bảo đảm việc sử dụng CSDL thông suốt, an toàn, hiệu quả, CSDL luôn ở trạng thái sẵn sàng.
+
+Câu 3. Người thực hiện các hoạt động quản trị CSDL được gọi là
+A. người dùng cuối.
+B. lập trình viên trò chơi.
+C. kĩ thuật viên phần cứng.
+*D. nhà quản trị CSDL.
+Lời giải: Người thực thi hoạt động quản trị CSDL là nhà quản trị CSDL (database administrator – DBA).
+
+Câu 4. Công việc nào sau đây là một công việc chính của nhà quản trị CSDL theo SGK?
+A. Thiết kế giao diện trang web bán hàng.
+B. Nhập toàn bộ hoá đơn hằng ngày của cửa hàng.
+C. Bán sản phẩm cho khách hàng.
+*D. Cài đặt và cập nhật các hệ QTCSDL.
+Lời giải: Các công việc chính: cài đặt và cập nhật hệ QTCSDL; tạo lập và điều chỉnh CSDL; bảo đảm tài nguyên cho các hoạt động khai thác CSDL; bảo đảm an toàn, bảo mật.
+
+Câu 5. Việc sao lưu dữ liệu định kì thuộc nhóm công việc nào của nhà quản trị CSDL?
+A. Cài đặt và cập nhật hệ QTCSDL.
+*B. Bảo đảm an toàn, bảo mật.
+C. Bảo đảm tài nguyên cho khai thác CSDL.
+D. Tạo lập và điều chỉnh CSDL.
+Lời giải: Sao lưu giúp khôi phục dữ liệu khi có sự cố, thuộc việc bảo đảm an toàn, bảo mật (Bài 15).
+
+Câu 6. Tổ chức có yêu cầu quản lí mới nên cần thêm một bảng và sửa cấu trúc một bảng cũ. Đây là công việc
+A. bảo đảm tài nguyên.
+B. cài đặt hệ điều hành.
+C. cập nhật dữ liệu của người dùng.
+*D. tạo lập và điều chỉnh CSDL.
+Lời giải: Tạo bảng mới, sửa cấu trúc bảng theo yêu cầu là tạo lập và điều chỉnh CSDL.
+
+Câu 7. Bảo đảm đủ dung lượng lưu trữ, năng lực máy chủ và đường truyền mạng để CSDL hoạt động nhanh, ổn định thuộc công việc
+*A. bảo đảm tài nguyên cho các hoạt động khai thác CSDL.
+B. thiết kế dữ liệu.
+C. cập nhật dữ liệu.
+D. phân quyền truy cập.
+Lời giải: Đó là bảo đảm tài nguyên (phần cứng, mạng) cho các hoạt động khai thác CSDL.
+
+Câu 8. Trong ba nhóm đối tượng, ai chịu trách nhiệm chính việc thiết kế dữ liệu?
+*A. Người làm phần mềm.
+B. Người sử dụng phần mềm quản lí.
+C. Người quản trị CSDL.
+D. Khách truy cập Internet.
+Lời giải: Thiết kế dữ liệu (xác định các bảng, trường, khoá) do người làm phần mềm chịu trách nhiệm chính; người sử dụng cập nhật dữ liệu; người quản trị sao lưu dữ liệu.
+
+Câu 9. Trong ba nhóm đối tượng, ai chịu trách nhiệm chính việc cập nhật dữ liệu hằng ngày?
+A. Người làm phần mềm.
+*B. Người sử dụng phần mềm quản lí.
+C. Người quản trị CSDL.
+D. Nhà sản xuất máy tính.
+Lời giải: Người sử dụng phần mềm ứng dụng (ví dụ nhân viên bán hàng, giáo viên nhập điểm) cập nhật dữ liệu.
+
+Câu 10. Kiến thức nào sau đây nhà quản trị CSDL cần thành thạo nhất để làm việc với CSDL quan hệ hằng ngày?
+*A. Ngôn ngữ truy vấn SQL.
+B. Vẽ tranh kĩ thuật số.
+C. Dựng video.
+D. Soạn thảo văn bản nghệ thuật.
+Lời giải: SQL là ngôn ngữ để tạo lập, cập nhật, truy xuất CSDL và phân quyền, nên nhà quản trị phải thành thạo.
+
+Câu 11. Ngoài kiến thức về CSDL, nhà quản trị CSDL còn cần hiểu biết về
+A. lịch sử âm nhạc.
+B. kĩ thuật nấu ăn.
+*C. hệ điều hành, mạng máy tính và phần cứng máy tính.
+D. luật thi đấu thể thao.
+Lời giải: Để cài đặt hệ QTCSDL, bảo đảm tài nguyên và an toàn, nhà quản trị cần hiểu hệ điều hành, mạng, phần cứng.
+
+Câu 12. Phẩm chất nào sau đây đặc biệt cần thiết với nhà quản trị CSDL?
+*A. Cẩn thận, tỉ mỉ, có tinh thần trách nhiệm cao.
+B. Hay vội vàng để làm việc nhanh.
+C. Thích làm việc một mình, không cần trao đổi với ai.
+D. Ngại học cái mới.
+Lời giải: Một thao tác sai có thể làm mất dữ liệu của cả tổ chức nên cần cẩn thận, tỉ mỉ, trách nhiệm; ngoài ra cần làm việc nhóm và ham học hỏi.
+
+Câu 13. Vì sao nhà quản trị CSDL cần có khả năng ngoại ngữ, đặc biệt là tiếng Anh?
+A. Vì phải dạy tiếng Anh cho nhân viên.
+B. Vì câu truy vấn SQL phải viết bằng câu tiếng Anh hoàn chỉnh.
+*C. Vì tài liệu, phần mềm, chứng chỉ về CSDL phần lớn bằng tiếng Anh và công nghệ thay đổi nhanh.
+D. Vì tất cả CSDL đều đặt ở nước ngoài.
+Lời giải: Ngoại ngữ giúp đọc tài liệu, dùng phần mềm, lấy chứng chỉ và cập nhật công nghệ mới.
+
+Câu 14. Khả năng phân tích và giải quyết vấn đề giúp nhà quản trị CSDL
+A. không bao giờ phải sao lưu.
+*B. phát hiện và xử lí sự cố tốt hơn.
+C. không cần học thêm công nghệ mới.
+D. tự động tăng dung lượng ổ đĩa.
+Lời giải: Sự cố có thể xảy ra bất cứ lúc nào; biết phân tích, giải quyết vấn đề giúp tìm nguyên nhân và xử lí nhanh.
+
+Câu 15. Theo bài học, ngành học nào ở đại học có đào tạo kiến thức liên quan đến quản trị CSDL?
+A. Thanh nhạc.
+B. Giáo dục thể chất.
+C. Kiến trúc cảnh quan.
+*D. Hệ thống thông tin.
+Lời giải: Các ngành như Công nghệ thông tin, Hệ thống thông tin, Tin học quản lí, Khoa học dữ liệu có đào tạo về CSDL và quản trị CSDL.
+
+Câu 16. Ngoài các trường đại học, có thể học quản trị CSDL ở đâu?
+*A. Các khoá học lấy chứng chỉ quản trị CSDL ở trung tâm đào tạo, kể cả chứng chỉ của các hãng như Oracle, Microsoft, IBM.
+B. Chỉ có thể học ở nước ngoài.
+C. Không có nơi nào khác ngoài trường đại học.
+D. Chỉ học qua trò chơi điện tử.
+Lời giải: Có các trung tâm đào tạo cấp chứng chỉ quản trị CSDL, các khoá học trực tuyến; quan trọng là rèn luyện thêm trong công việc thực tế.
+
+Câu 17. Theo SGK, vì sao nhu cầu nhân lực về quản trị CSDL ngày một tăng?
+A. Vì ngày càng ít tổ chức dùng máy tính.
+*B. Vì chuyển đổi số làm hoạt động của các tổ chức, doanh nghiệp dần được tin học hoá; CSDL ngày càng lớn, phức tạp.
+C. Vì các CSDL ngày càng nhỏ và đơn giản.
+D. Vì máy tính đã tự quản trị được mọi CSDL.
+Lời giải: Cách mạng công nghiệp 4.0, chuyển đổi số và các CSDL lớn, phức tạp (thương mại điện tử, mạng xã hội, ngân hàng) đòi hỏi nhiều người quản trị.
+
+Câu 18. Loại tổ chức nào sau đây có CSDL rất lớn và phức tạp, rất cần nhà quản trị CSDL chuyên nghiệp?
+A. Một nhóm bạn lập danh sách đi dã ngoại.
+B. Một gia đình ghi sổ chi tiêu.
+*C. Một sàn thương mại điện tử có hàng triệu khách hàng.
+D. Một lớp học ghi danh sách trực nhật.
+Lời giải: Sàn thương mại điện tử, mạng xã hội, ngân hàng có CSDL rất lớn, giao dịch liên tục, yêu cầu bảo mật cao.
+
+Câu 19. Ở một trường học, thầy phụ trách CSDL nâng cấp phần mềm MySQL lên phiên bản mới có vá lỗi bảo mật. Thầy đang làm công việc nào?
+A. Thiết kế dữ liệu.
+B. Cập nhật dữ liệu điểm.
+*C. Cài đặt và cập nhật hệ QTCSDL.
+D. Khai thác thông tin.
+Lời giải: Nâng cấp, vá lỗi hệ QTCSDL là cài đặt và cập nhật hệ QTCSDL.
+
+Câu 20. Trong Hoạt động 1, SGK lấy ví dụ quản trị dự án khi làm phần mềm. Việc của quản trị dự án là
+A. trực tiếp viết toàn bộ mã nguồn phần mềm.
+*B. điều phối nhân lực, thiết bị, tài chính, theo dõi tiến độ và chất lượng.
+C. chỉ bán phần mềm sau khi làm xong.
+D. sửa lỗi chính tả trong tài liệu.
+Lời giải: Quản trị dự án điều phối nhân lực, thiết bị, tài chính, theo dõi tiến độ, chất lượng để sản phẩm đạt yêu cầu, chi phí hợp lí, đúng thời hạn – hỗ trợ hoạt động cơ bản là làm phần mềm.
+
+Câu 21. Để tìm thông tin tuyển dụng nhà quản trị CSDL trên mạng, cụm từ khoá nào phù hợp nhất?
+A. "trò chơi cơ sở dữ liệu"
+B. "tải phần mềm miễn phí"
+C. "cơ sở dữ liệu là gì"
+*D. "tuyển dụng quản trị cơ sở dữ liệu"
+Lời giải: Từ khoá phải chứa đúng vị trí việc làm và việc cần tìm (tuyển dụng); có thể thêm "DBA", tên ngành hoặc tên tỉnh, thành phố.
+
+Câu 22. Bạn Nam học lớp 11, thích nghề quản trị CSDL. Kế hoạch nào phù hợp nhất?
+A. Bỏ học Tin học vì nghề này chỉ cần kinh nghiệm.
+B. Chỉ học thuộc lòng tên các câu lệnh SQL.
+*C. Học tốt Tin học và tiếng Anh, thực hành SQL, tìm hiểu các ngành như Công nghệ thông tin, Hệ thống thông tin để chọn trường.
+D. Đợi đi làm rồi mới tìm hiểu về CSDL.
+Lời giải: Nghề cần kiến thức nền vững (CSDL, SQL, máy tính), ngoại ngữ và thực hành nhiều; cần học bài bản ở cơ sở đào tạo phù hợp.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Về công việc quản trị CSDL:
+a) Quản trị CSDL là hoạt động hỗ trợ cho hoạt động cơ bản là khai thác CSDL. (Đ)
+b) Tạo lập và điều chỉnh CSDL là một công việc của nhà quản trị CSDL. (Đ)
+c) Nhà quản trị CSDL chịu trách nhiệm chính việc nhập toàn bộ dữ liệu hằng ngày của các nhân viên. (S)
+d) CSDL đã chạy ổn định thì không cần nhà quản trị nữa. (S)
+Lời giải: a), b) Đúng theo SGK. c) Cập nhật dữ liệu hằng ngày là việc chính của người sử dụng phần mềm quản lí. d) CSDL phải luôn được theo dõi, sao lưu, bảo mật, nâng cấp, xử lí sự cố nên vẫn cần nhà quản trị.
+
+Câu 2. Một công ti có ba nhóm: nhóm lập trình xây dựng phần mềm quản lí bán hàng, nhân viên bán hàng dùng phần mềm, và một nhà quản trị CSDL.
+a) Nhóm lập trình chịu trách nhiệm chính việc thiết kế dữ liệu. (Đ)
+b) Nhân viên bán hàng chịu trách nhiệm chính việc cập nhật dữ liệu đơn hàng. (Đ)
+c) Nhân viên bán hàng chịu trách nhiệm chính việc sao lưu dữ liệu. (S)
+d) Nhà quản trị CSDL chịu trách nhiệm chính việc thiết kế giao diện phần mềm cho nhân viên. (S)
+Lời giải: a), b) Đúng theo phân công ở câu hỏi của mục 1. c) Sao lưu là trách nhiệm chính của nhà quản trị CSDL. d) Thiết kế phần mềm là việc của nhóm lập trình.
+
+Câu 3. Về phẩm chất và năng lực của nhà quản trị CSDL:
+a) Cần sử dụng thành thạo hệ QTCSDL và ngôn ngữ truy vấn SQL. (Đ)
+b) Cần khả năng tự học, tự tìm kiếm thông tin để nắm bắt công nghệ mới. (Đ)
+c) Chỉ cần kiến thức về CSDL, không cần hiểu mạng máy tính hay hệ điều hành. (S)
+d) Không cần kĩ năng giao tiếp vì chỉ làm việc với máy tính. (S)
+Lời giải: a), b) Đúng. c) Nhà quản trị phải hiểu hệ điều hành, mạng, phần cứng để cài đặt, bảo đảm tài nguyên, an toàn. d) Phải phối hợp với người làm phần mềm, người sử dụng nên cần giao tiếp và làm việc nhóm.
+
+Câu 4. Về cơ hội việc làm của nghề quản trị CSDL:
+a) Chuyển đổi số làm nhu cầu nhân lực quản trị CSDL ngày càng tăng. (Đ)
+b) Ngân hàng, sàn thương mại điện tử, mạng xã hội là những nơi cần nhà quản trị CSDL. (Đ)
+c) Chỉ các công ti phần mềm mới tuyển nhà quản trị CSDL. (S)
+d) Để học quản trị CSDL chỉ có một con đường duy nhất là tự học trên mạng. (S)
+Lời giải: a), b) Đúng theo SGK. c) Mọi tổ chức có CSDL lớn đều cần: ngân hàng, viễn thông, bệnh viện, cơ quan nhà nước,... d) Có thể học ở đại học, cao đẳng, trung tâm đào tạo cấp chứng chỉ, học trực tuyến và rèn luyện trong công việc.

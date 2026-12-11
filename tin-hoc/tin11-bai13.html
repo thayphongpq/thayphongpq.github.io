@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 13. Cơ sở dữ liệu quan hệ – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 13</small>Cơ sở dữ liệu quan hệ</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 64–68. Bài thuộc Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Hiểu được mô hình CSDL quan hệ.</li>
+  <li>Hiểu được các thuật ngữ và khái niệm liên quan: bảng, bản ghi, trường, khoá, khoá chính, khoá ngoài, liên kết dữ liệu, kiểu dữ liệu của trường.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Ở bài trước em đã biết khái niệm CSDL. Có nhiều cách tổ chức CSDL khác nhau, gọi là các mô hình CSDL. Từ những năm 1970, Edgar Frank Codd đã đề xuất <b>mô hình CSDL quan hệ</b>; đến nay đây là mô hình phổ biến nhất, có mặt trong hầu hết các ứng dụng quản lí, kể cả thư điện tử, mạng xã hội. Theo em, mô hình CSDL là gì?
+<details class="goi-y"><summary>Gợi ý trả lời</summary><p><b>Mô hình CSDL</b> là cách mô tả cấu trúc (logic) của CSDL: dữ liệu được tổ chức thành những thành phần nào, liên hệ với nhau ra sao, được cập nhật và truy xuất như thế nào. Ví dụ: mô hình quan hệ tổ chức dữ liệu thành các <b>bảng</b> có quan hệ với nhau; ngoài ra còn có mô hình phân cấp (dữ liệu tổ chức thành cây), mô hình dạng tệp,... (mở rộng, ngoài SGK).</p></details></div>
+
+<h2>1. Khái niệm cơ sở dữ liệu quan hệ</h2>
+<div class="hoat-dong"><b>Hoạt động 1.</b> Một CSDL các bản nhạc trên một trang web âm nhạc được tổ chức như Hình 13.1: danh sách nhạc sĩ có mã định danh <code>Aid</code>; danh sách ca sĩ có mã định danh <code>Sid</code>; danh sách các bản nhạc gồm tên bản nhạc, mã nhạc sĩ là tác giả (<code>Aid</code>) và mã định danh bản nhạc (<code>Mid</code>); danh sách các bản thu âm gồm mã bản nhạc và mã ca sĩ thể hiện. Dựa vào Hình 13.1, hãy cho biết:
+<ol>
+  <li>Nhạc sĩ nào là tác giả của các bản nhạc “Trường ca sông Lô” và “Xa khơi”?</li>
+  <li>Bản thu âm “0005 TN” (Hình 13.1d) là bản thu âm của bản nhạc nào, do ca sĩ nào thể hiện?</li>
+</ol>
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<p>1. Trong bảng Bản nhạc, “Trường ca sông Lô” có <code>Aid</code> = 2, “Xa khơi” có <code>Aid</code> = 4. Tra bảng Nhạc sĩ: Aid 2 là <b>Văn Cao</b>, Aid 4 là <b>Nguyễn Tài Tuệ</b>.</p>
+<p>2. Bản thu âm “0005 TN” có <code>Mid</code> = 0005 và <code>Sid</code> = TN. Tra bảng Bản nhạc: Mid 0005 là bản nhạc <b>“Việt Nam quê hương tôi”</b> (của nhạc sĩ Đỗ Nhuận); tra bảng Ca sĩ: Sid TN là ca sĩ <b>Tân Nhàn</b>.</p>
+<p>Nhận xét: dữ liệu được chia thành nhiều bảng, các bảng “nối” với nhau qua các mã chung (Aid, Mid, Sid) nên tra từ bảng này sang bảng kia được.</p></details></div>
+
+<p><b>Hình 13.1. CSDL âm nhạc</b></p>
+<div class="bang"><table>
+  <tr><th colspan="2">a) Nhạc sĩ</th></tr>
+  <tr><th>Aid</th><th>TenNS</th></tr>
+  <tr><td>1</td><td>Đỗ Nhuận</td></tr>
+  <tr><td>2</td><td>Văn Cao</td></tr>
+  <tr><td>3</td><td>Hoàng Việt</td></tr>
+  <tr><td>4</td><td>Nguyễn Tài Tuệ</td></tr>
+</table></div>
+<div class="bang"><table>
+  <tr><th colspan="2">b) Ca sĩ</th></tr>
+  <tr><th>Sid</th><th>TenCS</th></tr>
+  <tr><td>TK</td><td>Trần Khánh</td></tr>
+  <tr><td>LD</td><td>Lê Dung</td></tr>
+  <tr><td>TN</td><td>Tân Nhàn</td></tr>
+  <tr><td>QH</td><td>Quốc Hương</td></tr>
+</table></div>
+<div class="bang"><table>
+  <tr><th colspan="3">c) Bản nhạc</th></tr>
+  <tr><th>Mid</th><th>Aid</th><th>TenBN</th></tr>
+  <tr><td>0001</td><td>1</td><td>Du kích sông Thao</td></tr>
+  <tr><td>0002</td><td>2</td><td>Trường ca sông Lô</td></tr>
+  <tr><td>0003</td><td>3</td><td>Tình ca</td></tr>
+  <tr><td>0004</td><td>4</td><td>Xa khơi</td></tr>
+  <tr><td>0005</td><td>1</td><td>Việt Nam quê hương tôi</td></tr>
+  <tr><td>0006</td><td>2</td><td>Tiến về Hà Nội</td></tr>
+</table></div>
+<div class="bang"><table>
+  <tr><th colspan="2">d) Bản thu âm</th></tr>
+  <tr><th>Mid</th><th>Sid</th></tr>
+  <tr><td>0001</td><td>TK</td></tr>
+  <tr><td>0001</td><td>LD</td></tr>
+  <tr><td>0005</td><td>TK</td></tr>
+  <tr><td>0005</td><td>TN</td></tr>
+  <tr><td>0002</td><td>QH</td></tr>
+  <tr><td>...</td><td>...</td></tr>
+</table></div>
+<p class="trang-sgk">Các bảng được trình bày lại theo SGK và bài giảng; bảng Bản thu âm chỉ trích một số dòng.</p>
+
+<p>CSDL âm nhạc gồm các <b>bảng</b>. Mỗi bảng chứa dữ liệu về một loại <b>đối tượng</b> (nhạc sĩ, ca sĩ, bản nhạc, bản thu âm); các đối tượng trong cùng một bảng có cùng các <b>thuộc tính</b> (mỗi thuộc tính là một cột). Các bảng có quan hệ với nhau qua những thuộc tính chung.</p>
+<div class="ghi-nho"><ul>
+  <li><b>Mô hình dữ liệu quan hệ</b> là mô hình tổ chức dữ liệu thành các bảng; mỗi bảng chứa dữ liệu của các đối tượng có cùng các thuộc tính, và các bảng có quan hệ với nhau.</li>
+  <li><b>CSDL quan hệ</b> là CSDL lưu trữ dữ liệu dưới dạng các bảng có quan hệ với nhau. Hệ QTCSDL dùng để tạo lập, cập nhật và khai thác CSDL quan hệ gọi là <b>hệ QTCSDL quan hệ</b> (như MySQL, SQL Server, Oracle,...).</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Hãy chỉ ra các cột của bảng “Bản nhạc”.</li>
+  <li>Bảng “Bản thu âm” và bảng “Ca sĩ” có chung thuộc tính nào?</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Bảng Bản nhạc có ba cột: <code>Mid</code> (mã định danh bản nhạc), <code>Aid</code> (mã nhạc sĩ là tác giả), <code>TenBN</code> (tên bản nhạc).</p>
+<p>2. Thuộc tính chung là <code>Sid</code> (mã ca sĩ). Tương tự, bảng Bản thu âm và bảng Bản nhạc có chung thuộc tính <code>Mid</code>; bảng Bản nhạc và bảng Nhạc sĩ có chung thuộc tính <code>Aid</code>.</p></details>
+
+<h2>2. Một số thuật ngữ, khái niệm liên quan</h2>
+
+<h3>a) Bản ghi, trường</h3>
+<ul>
+  <li>Mỗi <b>hàng</b> của bảng là một <b>bản ghi</b> (<i>record</i>): tập hợp các thông tin về một đối tượng cụ thể. Ví dụ hàng “2 – Văn Cao” trong bảng Nhạc sĩ là một bản ghi.</li>
+  <li>Mỗi <b>cột</b> của bảng là một <b>trường</b> (<i>field</i>): thể hiện một thuộc tính của đối tượng. Ví dụ bảng Nhạc sĩ có hai trường <code>Aid</code> và <code>TenNS</code>.</li>
+</ul>
+
+<h3>b) Khoá, khoá chính</h3>
+<p>Trong một bảng, không có hai bản ghi nào giống hệt nhau. Để phân biệt các bản ghi, người ta dùng khoá.</p>
+<ul>
+  <li><b>Khoá</b> của một bảng là một trường hay một nhóm trường mà giá trị của chúng tại các bản ghi khác nhau là không trùng nhau, nhờ đó xác định duy nhất một bản ghi, cho phép phân biệt các bản ghi trong bảng.</li>
+  <li>Một bảng có thể có nhiều khoá. Có thể chọn một khoá nào đó làm <b>khoá chính</b> của bảng; thường chọn khoá có ít trường nhất.</li>
+</ul>
+<p>Ví dụ: trong bảng Bản nhạc, <code>Mid</code> là khoá (mỗi bản nhạc một mã riêng); nhóm (<code>Mid</code>, <code>TenBN</code>) cũng không trùng nhau nhưng có nhiều trường hơn, nên chọn <code>Mid</code> làm khoá chính. Trường <code>TenBN</code> không dùng làm khoá vì hai bản nhạc khác nhau có thể trùng tên; <code>Aid</code> cũng không phải khoá vì một nhạc sĩ có nhiều bản nhạc (Aid = 1 xuất hiện hai lần). Trong bảng Bản thu âm, không trường nào đứng riêng là khoá (Mid 0001 lặp lại, Sid TK lặp lại), nhưng cặp (<code>Mid</code>, <code>Sid</code>) thì không trùng nhau, nên khoá chính là nhóm hai trường (<code>Mid</code>, <code>Sid</code>).</p>
+
+<h3>c) Khoá ngoài</h3>
+<p>Một bảng (A) có thể có một trường hay nhóm trường (k) là khoá chính của một bảng khác (B). Khi đó trường hay nhóm trường k được gọi là <b>khoá ngoài</b> của bảng A, và hai bảng A, B được gọi là <b>có quan hệ với nhau qua khoá ngoài</b>.</p>
+<p>Ví dụ: <code>Aid</code> là khoá chính của bảng Nhạc sĩ và có mặt trong bảng Bản nhạc, nên <code>Aid</code> là khoá ngoài của bảng Bản nhạc. Giá trị khoá ngoài phải có trong bảng mà nó tham chiếu: không thể có bản nhạc với Aid = 9 khi bảng Nhạc sĩ không có nhạc sĩ nào mã 9.</p>
+<figure class="hinh"><img src="hinh/tin11-h13-1.svg" width="520" height="300" alt="Sơ đồ bốn bảng của CSDL âm nhạc. Nhạc sĩ gồm Aid (khoá chính) và TenNS. Bản nhạc gồm Mid (khoá chính), Aid (khoá ngoài), TenBN. Bản thu âm gồm Mid và Sid, cả hai là khoá ngoài và cùng tạo thành khoá chính gồm hai trường. Ca sĩ gồm Sid (khoá chính) và TenCS. Mũi tên đỏ đi từ Aid của Bản nhạc đến Aid của Nhạc sĩ, từ Mid của Bản thu âm đến Mid của Bản nhạc, từ Sid của Bản thu âm đến Sid của Ca sĩ. Chú thích: ô tô màu là trường thuộc khoá chính; mũi tên đi từ khoá ngoài đến khoá chính mà nó tham chiếu."><figcaption>Minh hoạ: khoá chính, khoá ngoài và quan hệ giữa các bảng của CSDL âm nhạc</figcaption></figure>
+
+<h3>d) Liên kết dữ liệu</h3>
+<p>Dùng khoá ngoài có thể <b>ghép nối</b> dữ liệu của hai bảng với nhau: mỗi bản ghi của bảng này được ghép với bản ghi của bảng kia có cùng giá trị khoá. Ghép nối như thế gọi là <b>liên kết</b> (<i>join</i>) dữ liệu theo khoá. Ví dụ, liên kết bảng Bản nhạc với bảng Nhạc sĩ theo <code>Aid</code> cho bảng sau:</p>
+<div class="bang"><table>
+  <tr><th>Mid</th><th>Aid</th><th>TenNS</th><th>TenBN</th></tr>
+  <tr><td>0001</td><td>1</td><td>Đỗ Nhuận</td><td>Du kích sông Thao</td></tr>
+  <tr><td>0002</td><td>2</td><td>Văn Cao</td><td>Trường ca sông Lô</td></tr>
+  <tr><td>0003</td><td>3</td><td>Hoàng Việt</td><td>Tình ca</td></tr>
+  <tr><td>0004</td><td>4</td><td>Nguyễn Tài Tuệ</td><td>Xa khơi</td></tr>
+  <tr><td>0005</td><td>1</td><td>Đỗ Nhuận</td><td>Việt Nam quê hương tôi</td></tr>
+  <tr><td>0006</td><td>2</td><td>Văn Cao</td><td>Tiến về Hà Nội</td></tr>
+</table></div>
+<p>Bảng liên kết chỉ được tạo ra khi cần truy xuất. Nếu lưu cố định bảng này thì tên nhạc sĩ bị lặp lại nhiều lần (Đỗ Nhuận, Văn Cao mỗi tên hai lần): dữ liệu dư thừa, tốn chỗ lưu trữ và dễ mắc lỗi làm mất tính nhất quán (sửa tên ở dòng này mà quên dòng kia). Đó là lí do CSDL quan hệ tách dữ liệu thành nhiều bảng và nối chúng bằng khoá.</p>
+
+<h3>e) Các trường và kiểu dữ liệu</h3>
+<p>Mỗi trường chứa các dữ liệu <b>cùng một kiểu</b>, gọi là <b>kiểu dữ liệu của trường</b>. Ví dụ, bảng điểm thi tiếng Anh dưới đây có các trường với kiểu dữ liệu khác nhau:</p>
+<div class="bang"><table>
+  <tr><th>SBD</th><th>Họ tên</th><th>Giới tính</th><th>Ngày sinh</th><th>Điểm</th><th>Mã KT</th></tr>
+  <tr><td>1</td><td>Phan Việt An</td><td>Nam</td><td>17/10/2005</td><td>6,25</td><td>A1001</td></tr>
+  <tr><td>2</td><td>Trần Duy Anh</td><td>Nam</td><td>11/09/2004</td><td>8,00</td><td>A1001</td></tr>
+  <tr><td>3</td><td>Bùi Thị Hương</td><td>Nữ</td><td>20/03/2006</td><td>9,50</td><td>A1001</td></tr>
+  <tr><td>4</td><td>Đỗ Hồng Hoa</td><td>Nữ</td><td>15/09/2005</td><td>7,75</td><td>A1001</td></tr>
+  <tr><td>...</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><th>Số nguyên</th><th>Xâu kí tự (tối đa 64 kí tự)</th><th>Logic (Nam/Nữ)</th><th>Ngày tháng năm</th><th>Số thập phân</th><th>Xâu 5 kí tự</th></tr>
+</table></div>
+<p class="trang-sgk">Hàng cuối cùng ghi kiểu dữ liệu của từng trường.</p>
+<p>Xác định kiểu dữ liệu cho mỗi trường nhằm:</p>
+<ul>
+  <li><b>hạn chế lãng phí dung lượng lưu trữ</b> (ví dụ Mã KT chỉ cần 5 kí tự);</li>
+  <li><b>kiểm soát tính đúng đắn về logic của dữ liệu</b>: hệ QTCSDL không chấp nhận chữ trong trường Điểm, hay ngày 31/02 trong trường Ngày sinh.</li>
+</ul>
+
+<div class="ghi-nho"><ul>
+  <li>CSDL quan hệ lưu dữ liệu dưới dạng các bảng có quan hệ với nhau. Mỗi hàng là một bản ghi, mỗi cột là một trường.</li>
+  <li>Khoá là trường hay nhóm trường có giá trị không trùng nhau ở các bản ghi; khoá chính là khoá được chọn để xác định bản ghi, thường có ít trường nhất.</li>
+  <li>Khoá ngoài của bảng A là trường (nhóm trường) làm khoá chính ở bảng B; nhờ khoá ngoài có thể liên kết dữ liệu hai bảng.</li>
+  <li>Mỗi trường có một kiểu dữ liệu, giúp tiết kiệm dung lượng và kiểm soát tính đúng đắn của dữ liệu.</li>
+</ul></div>
+
+<div class="chu-y"><ul>
+  <li>Chọn trường <b>tên</b> (họ tên, tên bản nhạc) làm khoá chính: tên có thể trùng nhau, nên thường phải dùng <b>mã</b> (mã học sinh, Mid, SBD).</li>
+  <li>Nghĩ rằng mỗi bảng chỉ có một khoá ngoài, hoặc khoá ngoài thì không thể là một phần của khoá chính: bảng Bản thu âm có <b>hai</b> khoá ngoài (Mid, Sid) và chính chúng cùng tạo thành khoá chính.</li>
+</ul></div>
+
+<p><b>Câu hỏi.</b></p>
+<ol>
+  <li>Hãy chỉ ra khoá chính của bảng “Ca sĩ” và bảng “Bản nhạc”.</li>
+  <li>Hãy chỉ ra các khoá ngoài của bảng “Bản nhạc” và bảng “Bản thu âm”.</li>
+</ol>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>1. Khoá chính của bảng Ca sĩ là <code>Sid</code>; khoá chính của bảng Bản nhạc là <code>Mid</code>.</p>
+<p>2. Bảng Bản nhạc có khoá ngoài <code>Aid</code> (tham chiếu bảng Nhạc sĩ). Bảng Bản thu âm có hai khoá ngoài: <code>Mid</code> (tham chiếu bảng Bản nhạc) và <code>Sid</code> (tham chiếu bảng Ca sĩ).</p></details>
+
+<h3>Mở rộng: CSDL âm nhạc viết bằng SQL</h3>
+<p class="trang-sgk">Phần này không bắt buộc; ngôn ngữ SQL sẽ được học ở Bài 14. Các câu lệnh dưới đây chạy được trên MySQL (đã thử trên SQLite).</p>
+<p>Khai báo bảng với khoá chính (<code>PRIMARY KEY</code>) và khoá ngoài (<code>FOREIGN KEY ... REFERENCES ...</code>):</p>
+<pre><code>CREATE TABLE nhacsi (Aid INT PRIMARY KEY, TenNS VARCHAR(64));
+CREATE TABLE bannhac (
+  Mid CHAR(4) PRIMARY KEY,
+  Aid INT,
+  TenBN VARCHAR(64),
+  FOREIGN KEY (Aid) REFERENCES nhacsi(Aid)
+);</code></pre>
+<p>Liên kết hai bảng theo khoá <code>Aid</code> để được bảng tên nhạc sĩ – tên bản nhạc như ở mục d:</p>
+<pre><code>SELECT bannhac.Mid, bannhac.Aid, nhacsi.TenNS, bannhac.TenBN
+FROM bannhac JOIN nhacsi ON bannhac.Aid = nhacsi.Aid;</code></pre>
+
+<h2>3. Luyện tập</h2>
+<p>Cho CSDL học tập có các bảng sau: <b>Hocsinh</b> (họ tên, số CCCD, số thẻ học sinh, ngày sinh, địa chỉ), <b>Monhoc</b> (tên, mã môn), <b>Diem</b> (số thẻ học sinh, mã môn, năm, học kì, loại điểm, điểm), trong đó “loại điểm” chỉ các loại ĐĐG thường xuyên, ĐĐG giữa kì, ĐĐG cuối kì. Hãy xác định các khoá chính và các khoá ngoài của từng bảng. Có thể lấy số CCCD làm khoá chính của bảng Hocsinh được không?</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ul>
+  <li><b>Hocsinh</b>: khoá chính là <b>số thẻ học sinh</b>; không có khoá ngoài.</li>
+  <li><b>Monhoc</b>: khoá chính là <b>mã môn</b>; không có khoá ngoài.</li>
+  <li><b>Diem</b>: khoá ngoài là <b>số thẻ học sinh</b> (tham chiếu Hocsinh) và <b>mã môn</b> (tham chiếu Monhoc). Một học sinh có nhiều điểm của nhiều môn, nhiều năm, nhiều học kì, nhiều loại điểm, nên khoá chính phải là nhóm trường (số thẻ học sinh, mã môn, năm, học kì, loại điểm). Lưu ý: vì mỗi học kì có nhiều ĐĐG thường xuyên, trong thực tế cần thêm một trường như “lần kiểm tra” (thứ tự đầu điểm) vào khoá chính thì mới không bị trùng.</li>
+  <li><b>Số CCCD</b>: mỗi công dân có một số CCCD riêng, không trùng nhau, nên về nguyên tắc số CCCD là một khoá và có thể chọn làm khoá chính của bảng Hocsinh. Tuy vậy nhà trường thường chọn số thẻ học sinh làm khoá chính, vì mọi học sinh đều có số thẻ do trường cấp, còn số CCCD là thông tin cá nhân cần bảo mật và có thể chưa có ở một số học sinh. Số CCCD không thể là khoá chính của bảng Diem, vì một học sinh có nhiều bản ghi điểm.</li>
+</ul>
+<div class="bang"><table>
+  <tr><th>Số thẻ học sinh</th><th>Mã môn</th><th>Năm</th><th>Học kì</th><th>Loại điểm</th><th>Điểm</th></tr>
+  <tr><td>156</td><td>TO10</td><td>2023</td><td>1</td><td>TX</td><td>5</td></tr>
+  <tr><td>156</td><td>NV10</td><td>2023</td><td>1</td><td>GK</td><td>7</td></tr>
+  <tr><td>157</td><td>NV10</td><td>2023</td><td>1</td><td>CK</td><td>7</td></tr>
+  <tr><td>158</td><td>NV10</td><td>2023</td><td>1</td><td>CK</td><td>10</td></tr>
+</table></div>
+<p class="trang-sgk">Ví dụ vài bản ghi của bảng Diem (TX: thường xuyên, GK: giữa kì, CK: cuối kì).</p></details>
+
+<h2>4. Vận dụng</h2>
+<p>Trong kì thi tốt nghiệp trung học phổ thông, học sinh được đánh số báo danh, có thể thi một số môn, được chia vào các phòng thi được đánh số; sau khi chấm thi sẽ có điểm thi các môn đăng kí dự thi. Em hãy đề xuất một số bảng dữ liệu và các trường làm khoá chính, khoá ngoài cho các bảng đó.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<div class="bang"><table>
+  <tr><th>Bảng</th><th>Các trường</th><th>Khoá chính</th><th>Khoá ngoài</th></tr>
+  <tr><td>ThiSinh</td><td>SBD, Họ tên, Ngày sinh, Lớp, Trường</td><td>SBD</td><td>—</td></tr>
+  <tr><td>MonThi</td><td>Mã môn thi, Tên môn thi</td><td>Mã môn thi</td><td>—</td></tr>
+  <tr><td>PhongThi</td><td>Mã phòng thi, Số phòng, Điểm thi (địa điểm)</td><td>Mã phòng thi</td><td>—</td></tr>
+  <tr><td>DangKiThi</td><td>SBD, Mã môn thi, Mã phòng thi</td><td>(SBD, Mã môn thi)</td><td>SBD, Mã môn thi, Mã phòng thi</td></tr>
+  <tr><td>DiemThi</td><td>SBD, Mã môn thi, Điểm</td><td>(SBD, Mã môn thi)</td><td>SBD, Mã môn thi</td></tr>
+</table></div>
+<p>Có thể gộp DangKiThi và DiemThi thành một bảng (SBD, Mã môn thi, Mã phòng thi, Điểm) với khoá chính (SBD, Mã môn thi). Mỗi thí sinh thi mỗi môn một lần nên cặp (SBD, Mã môn thi) không trùng nhau.</p></details>
+
+<h2>5. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>CSDL quan hệ là gì? Ai đề xuất mô hình CSDL quan hệ?</li>
+  <li>Bản ghi là gì? Trường là gì?</li>
+  <li>Khoá của một bảng là gì? Khoá chính thường được chọn như thế nào?</li>
+  <li>Vì sao không nên chọn trường TenBN làm khoá chính của bảng Bản nhạc?</li>
+  <li>Khoá chính của bảng Bản thu âm là gì?</li>
+  <li>Khoá ngoài là gì? Cho ví dụ trong CSDL âm nhạc.</li>
+  <li>Liên kết (join) dữ liệu là gì? Vì sao không lưu sẵn bảng đã liên kết?</li>
+  <li>Xác định kiểu dữ liệu cho các trường nhằm mục đích gì?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>CSDL lưu trữ dữ liệu dưới dạng các bảng có quan hệ với nhau. Edgar Frank Codd (từ những năm 1970).</li>
+  <li>Bản ghi là một hàng của bảng, chứa thông tin về một đối tượng cụ thể. Trường là một cột, thể hiện một thuộc tính của đối tượng.</li>
+  <li>Khoá là trường hay nhóm trường có giá trị không trùng nhau ở các bản ghi, xác định duy nhất một bản ghi. Khoá chính là một khoá được chọn, thường là khoá có ít trường nhất.</li>
+  <li>Vì các bản nhạc khác nhau có thể trùng tên, giá trị TenBN không chắc phân biệt được các bản ghi.</li>
+  <li>Nhóm hai trường (Mid, Sid).</li>
+  <li>Khoá ngoài của bảng A là trường (nhóm trường) làm khoá chính ở bảng B. Ví dụ Aid là khoá ngoài của bảng Bản nhạc (khoá chính của bảng Nhạc sĩ); Mid, Sid là khoá ngoài của bảng Bản thu âm.</li>
+  <li>Là ghép nối dữ liệu hai bảng theo giá trị khoá (khoá ngoài – khoá chính). Lưu sẵn sẽ lặp lại dữ liệu (dư thừa), tốn chỗ và dễ mất nhất quán.</li>
+  <li>Hạn chế lãng phí dung lượng lưu trữ và kiểm soát tính đúng đắn về logic của dữ liệu.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai12.html">← Bài 12. Hệ quản trị cơ sở dữ liệu và hệ cơ sở dữ liệu</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 13 ›</a>
+  <a href="tin11-bai14.html">Bài 14. SQL – Ngôn ngữ truy vấn có cấu trúc →</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,204 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khi cập nhật một bảng có khoá ngoài, giá trị của trường khoá ngoài phải
+*A. là giá trị đã có trong trường được tham chiếu của bảng tham chiếu.
+B. khác với mọi giá trị của bảng tham chiếu.
+C. luôn để trống.
+D. là số lớn hơn mọi giá trị đã có.
+Lời giải: Dữ liệu của trường khoá ngoài phải là dữ liệu tham chiếu, tức là có trong bảng được tham chiếu.
+
+Câu 2. HeidiSQL hỗ trợ nhập dữ liệu cho trường khoá ngoài bằng cách
+A. không cho nhập trường khoá ngoài.
+B. tự sinh giá trị tăng dần.
+*C. hiện danh sách thả xuống các giá trị lấy từ bảng tham chiếu để chọn.
+D. tự chép tên nhạc sĩ vào bảng bannhac.
+Lời giải: Nháy đúp ô khoá ngoài (ví dụ idNhacsi) thì HeidiSQL hiện danh sách các giá trị của bảng tham chiếu để chọn.
+
+Câu 3. Khi nhập dữ liệu cho bảng bannhac, danh sách thả xuống ở ô idNhacsi lấy dữ liệu từ bảng
+A. casi.
+B. banthuam.
+C. bannhac.
+*D. nhacsi.
+Lời giải: idNhacsi của bannhac tham chiếu tới bảng nhacsi nên danh sách lấy từ nhacsi.
+
+Câu 4. Bảng nhacsi có các mã từ 1 đến 7. Thêm vào bảng bannhac một bản nhạc có idNhacsi = 9. Điều gì xảy ra?
+*A. Hệ quản trị báo lỗi (a foreign key constraint fails) và không ghi dòng đó.
+B. Bảng nhacsi bị xoá.
+C. Dòng được ghi, HeidiSQL tự thêm nhạc sĩ mã 9.
+D. Dòng được ghi, idNhacsi tự đổi thành 7.
+Lời giải: Không có nhạc sĩ mã 9 nên vi phạm ràng buộc khoá ngoài (SQL Error 1452), dòng không được ghi.
+
+Câu 5. Bảng bannhac còn hai bản nhạc có idNhacsi = 2 (của Văn Cao). Xoá dòng Văn Cao trong bảng nhacsi thì
+A. xoá được, hai bản nhạc tự bị xoá theo.
+*B. hệ quản trị báo lỗi và không cho xoá.
+C. Văn Cao được chuyển sang bảng casi.
+D. xoá được, hai bản nhạc giữ nguyên.
+Lời giải: Còn dữ liệu tham chiếu tới Văn Cao nên hệ quản trị từ chối (SQL Error 1451, khoá ngoài đặt RESTRICT).
+
+Câu 6. Nhạc sĩ Phan Nhân (idNhacsi = 6) chưa có bản nhạc nào trong bảng bannhac. Xoá dòng Phan Nhân trong bảng nhacsi thì
+A. bị báo lỗi vì mã 6 lớn hơn 4.
+B. cả bảng bannhac bị xoá.
+*C. xoá được bình thường.
+D. bị báo lỗi vì nhacsi là bảng tham chiếu.
+Lời giải: Không có dòng nào tham chiếu tới mã 6 nên việc xoá không làm hỏng liên kết, được phép.
+
+Câu 7. Việc hệ quản trị CSDL bảo đảm giá trị khoá ngoài luôn khớp với dữ liệu ở bảng tham chiếu được gọi là bảo đảm
+A. sao lưu dữ liệu.
+B. nén dữ liệu.
+C. tính bảo mật dữ liệu.
+*D. toàn vẹn tham chiếu.
+Lời giải: Ràng buộc khoá ngoài giữ cho dữ liệu giữa các bảng khớp nhau, đó là toàn vẹn tham chiếu.
+
+Câu 8. Thứ tự nhập dữ liệu cho các bảng của CSDL mymusic nào là hợp lí?
+*A. nhacsi, casi → bannhac → banthuam.
+B. bannhac → banthuam → nhacsi → casi.
+C. casi → banthuam → nhacsi → bannhac.
+D. banthuam → bannhac → nhacsi, casi.
+Lời giải: Phải có dữ liệu ở bảng được tham chiếu trước: nhacsi, casi rồi đến bannhac, cuối cùng banthuam.
+
+Câu 9. Bạn Quân nhập dữ liệu cho bảng bannhac khi bảng nhacsi chưa có dòng nào. Điều gì xảy ra?
+A. Nhập bình thường.
+*B. Danh sách thả xuống trống và mọi giá trị idNhacsi gõ vào đều bị báo lỗi.
+C. HeidiSQL tự tạo nhạc sĩ mới.
+D. Bảng bannhac bị đổi thành bảng không có khoá ngoài.
+Lời giải: Chưa có nhạc sĩ nào nên không có giá trị tham chiếu hợp lệ; phải nhập bảng nhacsi trước.
+
+Câu 10. Ô idNhacsi của bảng bannhac lưu
+A. số bản nhạc của nhạc sĩ.
+B. tên nhạc sĩ.
+*C. mã số (kiểu INT) của nhạc sĩ.
+D. tên bản nhạc.
+Lời giải: Bảng bannhac chỉ lưu mã nhạc sĩ; tên nhạc sĩ nằm trong bảng nhacsi.
+
+Câu 11. Bảng nhacsi có: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ. Bản nhạc “Xa khơi” trong bảng bannhac có idNhacsi = 4, đó là bản nhạc của
+A. Đỗ Nhuận.
+B. Văn Cao.
+C. Hoàng Việt.
+*D. Nguyễn Tài Tuệ.
+Lời giải: Mã 4 trong bảng nhacsi là Nguyễn Tài Tuệ.
+
+Câu 12. Bảng bannhac có các dòng (idBannhac, tenBannhac, idNhacsi): (1, Du kích sông Thao, 1), (2, Trường ca sông Lô, 2), (3, Tình ca, 3), (4, Xa khơi, 4), (5, Việt Nam quê hương tôi, 1), (6, Tiến về Hà Nội, 2), (7, Nhạc rừng, 3), (8, Tiếng hát giữa rừng Pắc Bó, 4). Các bản nhạc có idNhacsi = 2 là
+*A. Trường ca sông Lô, Tiến về Hà Nội.
+B. Du kích sông Thao, Việt Nam quê hương tôi.
+C. Tình ca, Nhạc rừng.
+D. Xa khơi, Tiếng hát giữa rừng Pắc Bó.
+Lời giải: Dòng 2 và dòng 6 có idNhacsi = 2.
+
+Câu 13. Câu truy vấn nào đưa ra các bản nhạc của nhạc sĩ có mã 2?
+A. `SELECT * FROM nhacsi WHERE idNhacsi = 2;`
+*B. `SELECT * FROM bannhac WHERE idNhacsi = 2;`
+C. `SELECT * FROM bannhac WHERE idBannhac = 2;`
+D. `SELECT * FROM bannhac WHERE tenBannhac = 2;`
+Lời giải: Bản nhạc nằm ở bảng bannhac; lọc theo trường khoá ngoài idNhacsi. idBannhac = 2 chỉ là một bản nhạc có mã 2.
+
+Câu 14. Bảng bannhac có khoá UNIQUE (tenBannhac, idNhacsi) và đã có dòng ('Xa khơi', 4). Thêm lại bản nhạc “Xa khơi” với idNhacsi = 4 thì
+A. dòng cũ bị thay bằng dòng mới.
+B. được ghi thành một dòng mới.
+*C. bị báo lỗi trùng (Duplicate entry) do vi phạm khoá chống trùng lặp.
+D. bị báo lỗi vì nhạc sĩ mã 4 không tồn tại.
+Lời giải: Cặp ('Xa khơi', 4) đã có, vi phạm UNIQUE (SQL Error 1062).
+
+Câu 15. Bảng bannhac có khoá UNIQUE (tenBannhac, idNhacsi), đã có dòng ('Xa khơi', 4) và chưa có dòng nào ('Xa khơi', 2); bảng nhacsi có nhạc sĩ mã 2. Thêm bản nhạc “Xa khơi” với idNhacsi = 2 thì
+A. bị báo lỗi trùng tên bản nhạc.
+B. bị báo lỗi khoá ngoài.
+C. bị đổi idNhacsi thành 4.
+*D. được ghi, vì tên trùng nhưng của nhạc sĩ khác.
+Lời giải: UNIQUE chỉ cấm trùng cả cặp; ('Xa khơi', 2) chưa có và nhạc sĩ mã 2 tồn tại nên hợp lệ.
+
+Câu 16. Khi nhập bản nhạc “Nhạc rừng” của Hoàng Việt (mã 3), bạn Vy chọn nhầm mã 2 (Văn Cao) trong danh sách. Hệ quản trị sẽ
+*A. không báo lỗi vì mã 2 có tồn tại, nhưng dữ liệu bị sai.
+B. xoá nhạc sĩ Văn Cao.
+C. báo lỗi khoá ngoài.
+D. tự sửa thành mã 3.
+Lời giải: Hệ quản trị chỉ kiểm tra mã có tồn tại hay không, không biết ai là tác giả thật; người nhập phải cẩn thận.
+
+Câu 17. Muốn xoá nhạc sĩ Văn Cao khỏi bảng nhacsi khi bảng bannhac còn bản nhạc của Văn Cao (và chưa có bản thu âm nào), trước hết phải
+A. xoá bảng nhacsi.
+*B. xoá các bản nhạc của Văn Cao trong bannhac hoặc sửa chúng sang nhạc sĩ khác.
+C. đổi tên Văn Cao.
+D. tắt HeidiSQL rồi mở lại.
+Lời giải: Khi không còn dòng nào tham chiếu tới mã của Văn Cao thì mới xoá được Văn Cao.
+
+Câu 18. Khoá ngoài idNhacsi đặt On UPDATE là RESTRICT. Sửa idNhacsi của Văn Cao trong bảng nhacsi từ 2 thành 20 khi bảng bannhac còn bản nhạc có idNhacsi = 2 thì
+A. sửa được, các bản nhạc tự đổi sang 20.
+B. sửa được, các bản nhạc vẫn ghi 2.
+*C. bị báo lỗi, không sửa được.
+D. bảng bannhac bị xoá.
+Lời giải: RESTRICT không cho sửa khoá ở bảng tham chiếu khi còn dữ liệu tham chiếu tới (SQL Error 1451).
+
+Câu 19. Với bảng bannhac 8 dòng (idBannhac, tenBannhac, idNhacsi): (1, Du kích sông Thao, 1), (2, Trường ca sông Lô, 2), (3, Tình ca, 3), (4, Xa khơi, 4), (5, Việt Nam quê hương tôi, 1), (6, Tiến về Hà Nội, 2), (7, Nhạc rừng, 3), (8, Tiếng hát giữa rừng Pắc Bó, 4), câu truy vấn sau cho dòng đầu tiên là gì?
+```sql
+SELECT tenBannhac FROM bannhac
+WHERE idNhacsi IN (1, 3)
+ORDER BY tenBannhac;
+```
+A. Tình ca.
+B. Việt Nam quê hương tôi.
+C. Nhạc rừng.
+*D. Du kích sông Thao.
+Lời giải: Các bản nhạc của mã 1 và 3: Du kích sông Thao, Tình ca, Việt Nam quê hương tôi, Nhạc rừng; xếp theo tên: Du kích sông Thao, Nhạc rừng, Tình ca, Việt Nam quê hương tôi.
+
+Câu 20. Khi nhập dữ liệu cho bảng banthuam (idBanthuam, idBannhac, idCasi), danh sách thả xuống ở ô idCasi lấy dữ liệu từ bảng
+*A. casi.
+B. bannhac.
+C. banthuam.
+D. nhacsi.
+Lời giải: idCasi là khoá ngoài tham chiếu casi(idCasi).
+
+Câu 21. Bảng banthuam có các dòng (idBanthuam, idBannhac, idCasi): (1, 1, 1), (2, 2, 4), (3, 3, 2), (4, 4, 3), (5, 5, 5), (6, 6, 1), (7, 7, 2), (8, 8, 3), (9, 4, 4). Câu `SELECT * FROM banthuam WHERE idCasi = 3;` cho kết quả là các bản thu âm có idBanthuam
+A. 3 và 4.
+*B. 4 và 8.
+C. 2 và 9.
+D. chỉ 3.
+Lời giải: Các dòng có idCasi = 3 là (4, 4, 3) và (8, 8, 3).
+
+Câu 22. Với bảng banthuam có các dòng (idBanthuam, idBannhac, idCasi): (1, 1, 1), (2, 2, 4), (3, 3, 2), (4, 4, 3), (5, 5, 5), (6, 6, 1), (7, 7, 2), (8, 8, 3), (9, 4, 4), bản nhạc có idBannhac = 4 có bao nhiêu bản thu âm?
+A. 1.
+*B. 2.
+C. 3.
+D. 4.
+Lời giải: Hai dòng (4, 4, 3) và (9, 4, 4) có idBannhac = 4.
+
+Câu 23. Bảng banthuam có dòng (2, 2, 4), tức một bản thu âm của bản nhạc mã 2. Xoá bản nhạc mã 2 trong bảng bannhac thì
+A. bị báo lỗi vì bannhac không có khoá chính.
+B. xoá được, dòng (2, 2, 4) vẫn giữ nguyên.
+*C. bị báo lỗi vì bảng banthuam còn tham chiếu tới bản nhạc này.
+D. xoá được và xoá luôn nhạc sĩ Văn Cao.
+Lời giải: bannhac là bảng tham chiếu của banthuam; còn bản thu âm tham chiếu tới bản nhạc mã 2 nên không xoá được.
+
+Câu 24. Lỗi “SQL Error (1452): Cannot add or update a child row: a foreign key constraint fails” xuất hiện khi
+A. nhập trùng khoá chính.
+B. gõ sai tên bảng trong câu truy vấn.
+C. xoá một dòng ở bảng tham chiếu đang được dùng.
+*D. thêm hoặc sửa một dòng ở bảng có khoá ngoài với giá trị khoá ngoài không có trong bảng tham chiếu.
+Lời giải: 1452 là lỗi ở bảng con (có khoá ngoài) khi giá trị khoá ngoài không tồn tại. Xoá dòng đang được tham chiếu là lỗi 1451; trùng khoá là 1062.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bảng nhacsi có 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ. Bảng bannhac (idBannhac tự tăng) đã có 8 bản nhạc, trong đó Văn Cao có hai bản. Bạn Nga thêm bản nhạc “Mùa xuân đầu tiên” của Văn Cao trên thẻ Dữ liệu.
+a) Nga có thể để trống ô idBannhac. (Đ)
+b) Ở ô idNhacsi, Nga gõ chữ “Văn Cao” là đúng. (S)
+c) Danh sách thả xuống ở ô idNhacsi chỉ gồm các nhạc sĩ có trong bảng nhacsi. (Đ)
+d) Sau khi Nga nhập đúng, Văn Cao có 3 bản nhạc trong bảng bannhac. (Đ)
+Lời giải: a) idBannhac tự tăng. b) Ô idNhacsi lưu mã số (chọn 2), không lưu tên. c) Danh sách lấy từ bảng tham chiếu. d) Hai bản cũ cộng bản mới là 3.
+
+Câu 2. CSDL mymusic đã có dữ liệu đầy đủ ở cả bốn bảng; bản nhạc mã 5 (Việt Nam quê hương tôi, của Đỗ Nhuận) có một bản thu âm trong bảng banthuam.
+a) Xoá nhạc sĩ Đỗ Nhuận trong bảng nhacsi bị từ chối vì còn bản nhạc của Đỗ Nhuận. (Đ)
+b) Xoá bản nhạc mã 5 trong bảng bannhac thì được ngay, không bị báo lỗi. (S)
+c) Muốn xoá an toàn thì xoá theo thứ tự banthuam → bannhac → nhacsi. (Đ)
+d) Lỗi 1451 khi xoá cho thấy HeidiSQL bị hỏng, cần cài lại. (S)
+Lời giải: a) Bản nhạc mã 1 và 5 tham chiếu tới Đỗ Nhuận. b) Còn bản thu âm tham chiếu tới bản nhạc mã 5 nên bị từ chối. c) Xoá bảng con trước, bảng tham chiếu sau. d) Đó là hệ quản trị đang bảo vệ toàn vẹn tham chiếu.
+
+Câu 3. Bảng bannhac có 8 dòng (idBannhac, tenBannhac, idNhacsi): (1, Du kích sông Thao, 1), (2, Trường ca sông Lô, 2), (3, Tình ca, 3), (4, Xa khơi, 4), (5, Việt Nam quê hương tôi, 1), (6, Tiến về Hà Nội, 2), (7, Nhạc rừng, 3), (8, Tiếng hát giữa rừng Pắc Bó, 4).
+a) `SELECT * FROM bannhac WHERE idNhacsi = 3;` cho kết quả Tình ca và Nhạc rừng. (Đ)
+b) `SELECT * FROM bannhac WHERE idNhacsi = 5;` cho kết quả 1 dòng. (S)
+c) `SELECT * FROM bannhac WHERE idBannhac > 6;` cho kết quả 2 dòng. (Đ)
+d) Kết quả của câu ở ý a) có hiện tên nhạc sĩ Hoàng Việt. (S)
+Lời giải: a) Dòng 3 và 7. b) Không có bản nhạc nào có idNhacsi = 5 nên kết quả rỗng. c) Mã 7 và 8. d) Bảng bannhac chỉ có mã nhạc sĩ; muốn hiện tên phải liên kết với bảng nhacsi (Bài 23).
+
+Câu 4. Trong CSDL mylist, bảng huyen (idHuyen, tenHuyen, idTinh) có khoá ngoài idTinh tham chiếu tinh(idTinh) và khoá UNIQUE (tenHuyen, idTinh). Bảng tinh có các mã 1 đến 7, trong đó 5 là Hà Nội, 7 là Quảng Trị. Bảng huyen đã có quận Ba Đình (idTinh = 5) và chưa có huyện nào của Quảng Trị.
+a) Khi nhập huyện mới, ô idTinh được chọn trong danh sách các tỉnh lấy từ bảng tinh. (Đ)
+b) Xoá tỉnh Hà Nội trong bảng tinh sẽ bị báo lỗi. (Đ)
+c) Xoá tỉnh Quảng Trị trong bảng tinh cũng bị báo lỗi. (S)
+d) Có thể thêm hai dòng huyện Châu Thành, một dòng có idTinh = 1 và một dòng có idTinh = 4. (Đ)
+Lời giải: a) Danh sách thả xuống của khoá ngoài. b) Ba Đình còn tham chiếu tới Hà Nội. c) Chưa có huyện nào tham chiếu tới mã 7 nên xoá được. d) Hai cặp (Châu Thành, 1) và (Châu Thành, 4) khác nhau nên không vi phạm UNIQUE.

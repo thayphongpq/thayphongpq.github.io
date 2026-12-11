@@ -1,0 +1,204 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong HeidiSQL, thẻ dùng để xem và cập nhật trực tiếp dữ liệu của một bảng trên lưới là
+*A. thẻ Dữ liệu.
+B. thẻ Truy vấn.
+C. thẻ Foreign keys.
+D. thẻ CREATE code.
+Lời giải: Thẻ Dữ liệu hiện lưới dữ liệu của bảng; trên lưới có thể chèn, sửa, xoá hàng, sắp xếp và lọc.
+
+Câu 2. Trên thẻ Dữ liệu, tổ hợp phím để xoá các dòng đang được chọn là
+A. F9.
+B. Ctrl+S.
+C. Insert.
+*D. Ctrl+Delete.
+Lời giải: Ctrl+Delete xoá hàng đã chọn (tương đương lệnh Xoá hàng ở bảng chọn chuột phải).
+
+Câu 3. Ở thẻ Truy vấn, sau khi nhập câu truy vấn, có thể nhấn phím nào để thực hiện truy vấn?
+*A. F9.
+B. Tab.
+C. Insert.
+D. Delete.
+Lời giải: Chọn Thực hiện truy vấn (nút tam giác trên thanh công cụ) hoặc nhấn F9.
+
+Câu 4. Trong câu truy vấn, mệnh đề nào dùng để chọn các trường (cột) cần lấy?
+A. ORDER BY.
+*B. SELECT.
+C. FROM.
+D. WHERE.
+Lời giải: SELECT danh sách trường; FROM tên bảng; WHERE điều kiện; ORDER BY sắp xếp.
+
+Câu 5. Trong câu truy vấn, mệnh đề nào chỉ ra bảng cần lấy dữ liệu?
+A. WHERE.
+B. LIKE.
+C. SELECT.
+*D. FROM.
+Lời giải: FROM tên bảng (hoặc tên CSDL.tên bảng).
+
+Câu 6. Trong câu truy vấn, mệnh đề WHERE dùng để
+*A. nêu điều kiện để chọn ra các dòng thoả mãn.
+B. đổi tên trường.
+C. sắp xếp kết quả.
+D. chọn bảng.
+Lời giải: Sau WHERE là một biểu thức logic; chỉ các dòng làm biểu thức đúng mới có trong kết quả.
+
+Câu 7. Phát biểu nào đúng về từ khoá ASC trong mệnh đề ORDER BY?
+A. ASC là sắp xếp giảm dần.
+*B. ASC là sắp xếp tăng dần và là chiều mặc định khi không ghi.
+C. ASC bắt buộc phải ghi, nếu không sẽ báo lỗi.
+D. ASC dùng để lọc dữ liệu.
+Lời giải: ASC (Ascending): tăng dần, mặc định; DESC (Descending): giảm dần.
+
+Câu 8. Trong mệnh đề SELECT, khi liệt kê nhiều trường thì các trường được viết cách nhau bởi
+A. dấu chấm.
+B. dấu chấm phẩy.
+*C. dấu phẩy.
+D. dấu hai chấm.
+Lời giải: Ví dụ SELECT idNhacsi, tenNhacsi. Dấu chấm phẩy dùng để kết thúc câu lệnh; dấu chấm dùng trong tên CSDL.tên bảng.
+
+Câu 9. Trong mẫu tìm kiếm của LIKE, dấu % thay cho
+A. một chữ số.
+B. dấu cách.
+C. đúng một kí tự.
+*D. một dãy kí tự bất kì (có thể rỗng).
+Lời giải: % thay cho dãy kí tự bất kì, kể cả dãy rỗng; dấu _ thay cho đúng một kí tự.
+
+Câu 10. Điều kiện `tenCasi LIKE '_ê%'` đúng với tên nào dưới đây?
+*A. Lê Dung.
+B. Tân Nhàn.
+C. Doãn Tần.
+D. Trần Khánh.
+Lời giải: Dấu _ thay cho đúng một kí tự đầu tiên, kí tự thứ hai phải là “ê”. Chỉ “Lê Dung” có kí tự thứ hai là ê.
+
+Câu 11. Trong câu lệnh SQL, giá trị chuỗi (ví dụ tên nhạc sĩ) được viết
+A. trong ngoặc tròn.
+*B. giữa hai dấu nháy đơn thẳng, ví dụ 'Văn Cao'.
+C. giữa hai dấu ngoặc nhọn.
+D. không cần dấu gì.
+Lời giải: Chuỗi viết giữa dấu nháy đơn thẳng. Nháy cong (do chép từ trình soạn thảo văn bản) làm câu lệnh bị lỗi.
+
+Câu 12. Điều kiện `tenNhacsi IN ('Phan Nhân', 'Hoàng Việt')` chọn ra các dòng có
+A. tên chứa cả hai chuỗi “Phan Nhân” và “Hoàng Việt”.
+*B. tên bằng “Phan Nhân” hoặc bằng “Hoàng Việt”.
+C. tên bắt đầu bằng P hoặc H.
+D. mã nhạc sĩ nằm giữa hai tên đó.
+Lời giải: IN (danh sách) đúng khi giá trị bằng một trong các giá trị của danh sách.
+
+Câu 13. Bảng nhacsi có 7 dòng: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ, 5 Nguyễn Văn Tí, 6 Phan Nhân, 7 Phan Huỳnh Điểu. Câu `SELECT * FROM nhacsi WHERE tenNhacsi LIKE '%Văn%';` cho kết quả là
+A. không có dòng nào.
+B. chỉ dòng Văn Cao.
+*C. hai dòng Văn Cao và Nguyễn Văn Tí.
+D. chỉ dòng Nguyễn Văn Tí.
+Lời giải: '%Văn%' là có chứa “Văn” ở bất kì vị trí nào: Văn Cao (đầu tên) và Nguyễn Văn Tí (giữa tên).
+
+Câu 14. Điều kiện `A AND B OR C` (không có dấu ngoặc) được hiểu là
+A. A AND (B OR C).
+B. (A OR C) AND B.
+C. A OR B OR C.
+*D. (A AND B) OR C.
+Lời giải: AND được ưu tiên thực hiện trước OR. Muốn hiểu khác thì phải đặt dấu ngoặc.
+
+Câu 15. Bạn Phúc viết `SELECT * FROM nhacsi WHERE tenNhacsi = 'P%';` để tìm các nhạc sĩ có tên bắt đầu bằng P. Kết quả thế nào?
+A. Đúng như mong muốn.
+B. Báo lỗi cú pháp.
+*C. Không có dòng nào, vì dấu = so sánh với đúng nguyên chuỗi “P%”.
+D. Hiện tất cả các nhạc sĩ.
+Lời giải: Muốn tìm theo mẫu phải dùng LIKE 'P%'. Dấu = không hiểu % là kí tự đại diện.
+
+Câu 16. Thao tác nháy đúp ô “Hoàng Việt” (idNhacsi = 3) và sửa thành “Hoàng Vân” tương đương với câu lệnh SQL nào?
+*A. `UPDATE nhacsi SET tenNhacsi = 'Hoàng Vân' WHERE idNhacsi = 3;`
+B. `DELETE FROM nhacsi WHERE idNhacsi = 3;`
+C. `SELECT * FROM nhacsi WHERE tenNhacsi = 'Hoàng Vân';`
+D. `INSERT INTO nhacsi (tenNhacsi) VALUES ('Hoàng Vân');`
+Lời giải: Sửa dữ liệu là UPDATE ... SET ... WHERE. INSERT là thêm, DELETE là xoá, SELECT là truy xuất.
+
+Câu 17. Thao tác Chèn hàng rồi nhập tên một ca sĩ mới vào bảng casi tương đương với câu lệnh SQL bắt đầu bằng
+A. CREATE TABLE.
+*B. INSERT INTO.
+C. UPDATE.
+D. DELETE FROM.
+Lời giải: Thêm dòng dữ liệu là INSERT INTO tên bảng (các trường) VALUES (các giá trị).
+
+Câu 18. Câu lệnh `DELETE FROM nhacsi WHERE idNhacsi = 5;` có tác dụng
+A. xoá bảng nhacsi.
+B. xoá trường idNhacsi.
+*C. xoá dòng có mã nhạc sĩ là 5.
+D. xoá 5 dòng đầu tiên.
+Lời giải: DELETE FROM ... WHERE xoá các dòng thoả điều kiện; ở đây chỉ dòng có idNhacsi = 5.
+
+Câu 19. Bảng casi có 5 dòng: 1 Trần Khánh, 2 Lê Dung, 3 Tân Nhàn, 4 Quốc Hương, 5 Doãn Tần. Thực hiện `SELECT * FROM casi ORDER BY tenCasi;` trong MySQL, dòng đầu tiên của kết quả là
+A. Trần Khánh.
+B. Lê Dung.
+C. Tân Nhàn.
+*D. Doãn Tần.
+Lời giải: Xếp theo tên tăng dần (theo bảng chữ cái): Doãn Tần, Lê Dung, Quốc Hương, Tân Nhàn, Trần Khánh.
+
+Câu 20. Bảng tinh có 7 dòng: 1 An Giang, 2 Bến Tre, 3 Bình Định, 4 Đồng Tháp, 5 Hà Nội, 6 Hải Phòng, 7 Quảng Trị. Câu `SELECT * FROM tinh WHERE tenTinh LIKE 'B%';` cho kết quả là
+*A. Bến Tre và Bình Định.
+B. An Giang và Bình Định.
+C. không có dòng nào.
+D. chỉ Bến Tre.
+Lời giải: Hai tỉnh có tên bắt đầu bằng B là Bến Tre (mã 2) và Bình Định (mã 3).
+
+Câu 21. Câu truy vấn nào đưa ra các ca sĩ có mã từ 2 đến 4?
+A. `SELECT * FROM casi WHERE idCasi > 2 AND idCasi < 4;`
+*B. `SELECT * FROM casi WHERE idCasi >= 2 AND idCasi <= 4;`
+C. `SELECT * FROM casi WHERE idCasi >= 2 OR idCasi <= 4;`
+D. `SELECT * FROM casi WHERE idCasi = 2 AND idCasi = 4;`
+Lời giải: “Từ 2 đến 4” gồm cả 2 và 4 nên dùng >= và <=, nối bằng AND. Dùng OR thì mọi dòng đều thoả; = 2 AND = 4 thì không dòng nào thoả.
+
+Câu 22. Với bảng tinh có 7 dòng: 1 An Giang, 2 Bến Tre, 3 Bình Định, 4 Đồng Tháp, 5 Hà Nội, 6 Hải Phòng, 7 Quảng Trị, câu `SELECT tenTinh FROM tinh WHERE idTinh IN (1, 4, 7);` cho kết quả là
+A. Đồng Tháp, Hà Nội, Hải Phòng, Quảng Trị.
+B. Bến Tre, Hà Nội.
+*C. An Giang, Đồng Tháp, Quảng Trị.
+D. An Giang, Bến Tre, Bình Định, Đồng Tháp.
+Lời giải: Lấy các tỉnh có mã 1, 4, 7.
+
+Câu 23. Câu truy vấn nào đưa ra chỉ tên (không lấy mã) các nhạc sĩ có mã lớn hơn 3, sắp xếp theo tên giảm dần?
+A. `SELECT tenNhacsi FROM nhacsi WHERE idNhacsi >= 3 ORDER BY tenNhacsi DESC;`
+B. `SELECT * FROM nhacsi WHERE idNhacsi > 3 ORDER BY tenNhacsi DESC;`
+C. `SELECT tenNhacsi FROM nhacsi WHERE idNhacsi > 3 ORDER BY tenNhacsi;`
+*D. `SELECT tenNhacsi FROM nhacsi WHERE idNhacsi > 3 ORDER BY tenNhacsi DESC;`
+Lời giải: Chỉ lấy tên nên SELECT tenNhacsi (không dùng *); mã lớn hơn 3 là > 3; giảm dần cần DESC.
+
+Câu 24. Bảng nhacsi có 7 dòng: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ, 5 Nguyễn Văn Tí, 6 Phan Nhân, 7 Phan Huỳnh Điểu. Câu `SELECT * FROM nhacsi WHERE tenNhacsi LIKE 'N%' OR idNhacsi = 2;` cho kết quả có bao nhiêu dòng?
+A. 1.
+B. 2.
+*C. 3.
+D. 4.
+Lời giải: Tên bắt đầu bằng N: Nguyễn Tài Tuệ, Nguyễn Văn Tí; thêm mã 2: Văn Cao. Tổng 3 dòng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bảng nhacsi (idNhacsi tự tăng) có 4 dòng với mã 1, 2, 3, 4. Bạn Minh vào thẻ Dữ liệu, chèn hàng mới, để trống ô idNhacsi và nhập tên Nguyễn Văn Tí.
+a) Dòng mới được hệ quản trị tự điền idNhacsi = 5. (Đ)
+b) Minh bắt buộc phải gõ mã vào ô idNhacsi trước, nếu không sẽ bị báo lỗi. (S)
+c) Nếu sau đó Minh xoá dòng Nguyễn Văn Tí rồi thêm lại (để trống ô mã) thì dòng mới có idNhacsi = 6. (Đ)
+d) Để xoá dòng, Minh chọn dòng đó, nháy chuột phải và chọn Xoá hàng. (Đ)
+Lời giải: a), c) Trường tự tăng lấy số tiếp theo và không dùng lại số đã xoá. b) Trường tự tăng có thể để trống. d) Đúng thao tác.
+
+Câu 2. Bảng casi có 5 dòng: 1 Trần Khánh, 2 Lê Dung, 3 Tân Nhàn, 4 Quốc Hương, 5 Doãn Tần. Cho câu truy vấn trong MySQL:
+```sql
+SELECT tenCasi FROM casi
+WHERE tenCasi LIKE 'T%'
+ORDER BY tenCasi;
+```
+a) Kết quả gồm 2 dòng. (Đ)
+b) Dòng đầu tiên của kết quả là Tân Nhàn. (Đ)
+c) Kết quả có cả cột idCasi. (S)
+d) Nếu đổi thành ORDER BY tenCasi DESC thì dòng đầu tiên là Trần Khánh. (Đ)
+Lời giải: a) Trần Khánh và Tân Nhàn. b) MySQL so sánh “Tân” với “Trần” như “Tan” với “Tran”: a đứng trước r nên Tân Nhàn đứng trước. c) Chỉ lấy tenCasi. d) Giảm dần thì Trần Khánh lên đầu.
+
+Câu 3. Các phát biểu về câu truy vấn dạng SELECT ... FROM ... WHERE ... ORDER BY ...
+a) Có thể bỏ mệnh đề WHERE; khi đó lấy tất cả các dòng của bảng. (Đ)
+b) Khi không ghi ASC hay DESC, ORDER BY sắp xếp giảm dần. (S)
+c) Có thể viết `FROM mymusic.casi` để chỉ rõ bảng casi của CSDL mymusic. (Đ)
+d) Dấu * trong SELECT * chỉ dùng được khi bảng có đúng một trường. (S)
+Lời giải: a) WHERE là không bắt buộc. b) Mặc định là tăng dần (ASC). c) Cách viết tên CSDL.tên bảng. d) * thay cho tất cả các trường, bảng có bao nhiêu trường cũng được.
+
+Câu 4. Bảng nhacsi có 7 dòng: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ, 5 Nguyễn Văn Tí, 6 Phan Nhân, 7 Phan Huỳnh Điểu.
+a) `SELECT * FROM nhacsi WHERE idNhacsi IN (2, 4, 9);` cho kết quả 2 dòng. (Đ)
+b) `SELECT * FROM nhacsi WHERE tenNhacsi LIKE 'Phan%' AND idNhacsi < 7;` cho kết quả là Phan Nhân. (Đ)
+c) `SELECT * FROM nhacsi WHERE idNhacsi <> 1;` cho kết quả 7 dòng. (S)
+d) `SELECT * FROM nhacsi WHERE NOT (idNhacsi > 2);` cho kết quả 2 dòng. (Đ)
+Lời giải: a) Chỉ có mã 2 và 4, không có mã 9. b) Phan Nhân (6) và Phan Huỳnh Điểu (7) bắt đầu bằng “Phan”, nhưng chỉ mã 6 nhỏ hơn 7. c) <> là khác; bỏ mã 1 còn 6 dòng. d) NOT (idNhacsi > 2) tức idNhacsi <= 2: mã 1, 2.

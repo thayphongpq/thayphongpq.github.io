@@ -1,0 +1,209 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, SQL gồm ba thành phần chính là
+*A. DDL, DML, DCL.
+B. HTML, CSS, JavaScript.
+C. CPU, RAM, ROM.
+D. CREATE, SELECT, PRINT.
+Lời giải: SQL gồm ngôn ngữ định nghĩa dữ liệu (DDL), ngôn ngữ thao tác dữ liệu (DML) và ngôn ngữ kiểm soát dữ liệu (DCL).
+
+Câu 2. Thành phần DCL của SQL dùng để
+*A. kiểm soát quyền truy cập của người dùng.
+B. thêm, xoá, sửa dữ liệu trong bảng.
+C. tạo bảng và khai báo khoá.
+D. sắp xếp các dòng kết quả truy xuất.
+Lời giải: DCL (Data Control Language) – ngôn ngữ kiểm soát dữ liệu, gồm GRANT (cấp quyền) và REVOKE (thu hồi quyền).
+
+Câu 3. Câu truy vấn CREATE TABLE dùng để
+A. khởi tạo một CSDL mới.
+B. cấp quyền tạo bảng cho người dùng.
+C. thêm một dòng vào bảng.
+*D. khởi tạo một bảng mới.
+Lời giải: CREATE TABLE khởi tạo bảng (khai báo tên bảng, tên và kiểu dữ liệu từng trường). Khởi tạo CSDL dùng CREATE DATABASE.
+
+Câu 4. Trong SQL, kiểu dữ liệu nào dùng để lưu số nguyên?
+A. VARCHAR
+B. DATE
+*C. INT
+D. BOOLEAN
+Lời giải: INT (INTEGER) là kiểu số nguyên. VARCHAR là xâu kí tự, DATE là ngày tháng, BOOLEAN là kiểu logic.
+
+Câu 5. Kiểu dữ liệu CHAR(n) dùng để lưu
+A. xâu kí tự có độ dài thay đổi, không quá n kí tự.
+*B. xâu kí tự có độ dài cố định n kí tự.
+C. số nguyên có n chữ số.
+D. một kí tự được lặp lại n lần.
+Lời giải: CHAR(n), CHARACTER(n): xâu kí tự độ dài cố định n kí tự; VARCHAR(n) mới là độ dài thay đổi.
+
+Câu 6. Kiểu dữ liệu BOOLEAN trong SQL
+A. lưu số thực có hai chữ số thập phân.
+*B. là kiểu logic, chỉ gồm hai giá trị Đúng/Sai.
+C. lưu ngày tháng năm.
+D. lưu xâu kí tự có độ dài tối đa 2.
+Lời giải: BOOLEAN là kiểu logic, chỉ gồm 2 giá trị Đúng/Sai.
+
+Câu 7. Cụm từ khoá FOREIGN KEY ... REFERENCES ... dùng để
+A. khai báo khoá chính của bảng.
+*B. khai báo khoá ngoài tham chiếu tới bảng khác.
+C. xoá liên kết giữa hai bảng.
+D. sắp xếp bảng theo khoá.
+Lời giải: FOREIGN KEY (trường) REFERENCES bảng_khác(trường) khai báo khoá ngoài; PRIMARY KEY khai báo khoá chính.
+
+Câu 8. Câu truy vấn INSERT INTO <tên bảng> VALUES <danh sách giá trị> dùng để
+A. xoá các dòng thoả mãn điều kiện.
+B. sửa giá trị của một trường trong bảng.
+*C. thêm dòng vào bảng với giá trị lấy từ danh sách giá trị.
+D. tạo bảng mới có các trường lấy từ danh sách.
+Lời giải: INSERT INTO ... VALUES ... thêm dòng mới; sửa dùng UPDATE; xoá dùng DELETE; tạo bảng dùng CREATE TABLE.
+
+Câu 9. Trong câu SELECT, mệnh đề FROM <tên bảng> cho biết
+A. điều kiện chọn các dòng.
+B. thứ tự sắp xếp các dòng kết quả.
+C. danh sách các trường cần lấy.
+*D. dữ liệu được lấy từ bảng nào.
+Lời giải: FROM chỉ bảng chứa dữ liệu cần lấy. Danh sách trường đặt sau SELECT, điều kiện sau WHERE, sắp xếp sau ORDER BY.
+
+Câu 10. Câu truy vấn REVOKE dùng để
+A. cấp quyền cho người dùng.
+B. khôi phục dữ liệu đã xoá.
+*C. thu hồi quyền đã cấp cho người dùng.
+D. đổi tên bảng.
+Lời giải: REVOKE thu hồi quyền; GRANT cấp quyền.
+
+Câu 11. Phát biểu nào sau đây về SQL là đúng?
+*A. SQL được hỗ trợ và sử dụng bởi hầu hết các hệ QTCSDL quan hệ.
+B. Muốn dùng SQL phải tự viết chương trình đọc từng dòng của tệp dữ liệu.
+C. SQL chỉ dùng được trong hệ QTCSDL MySQL.
+D. SQL chỉ truy xuất được dữ liệu, không tạo được bảng.
+Lời giải: SQL được hầu hết các hệ QTCSDL hỗ trợ (MySQL, SQL Server, Oracle, SQLite...), dùng được cả để định nghĩa, cập nhật và truy xuất dữ liệu; người dùng chỉ viết yêu cầu.
+
+Câu 12. Theo SGK, dữ liệu kiểu TIME được ghi theo dạng nào?
+*A. 'HH:MM:SS'
+B. 'YYYY-MM-DD'
+C. 'DD/MM/YYYY'
+D. 'SS-MM-HH'
+Lời giải: TIME ghi dạng 'HH:MM:SS' (giờ:phút:giây), ví dụ '07:30:00'. 'YYYY-MM-DD' là dạng của DATE.
+
+Câu 13. Câu truy vấn SELECT * FROM nhacsi; cho kết quả là
+A. chỉ trường đầu tiên của bảng nhacsi.
+B. chỉ dòng đầu tiên của bảng nhacsi.
+C. số dòng của bảng nhacsi.
+*D. tất cả các trường của tất cả các dòng trong bảng nhacsi.
+Lời giải: Dấu * sau SELECT nghĩa là lấy tất cả các trường; không có WHERE thì lấy mọi dòng. Đếm số dòng phải dùng COUNT(*).
+
+Câu 14. Câu truy vấn nào xoá bản nhạc có mã Mid là 0005 khỏi bảng bannhac?
+A. DELETE bannhac WHERE Mid = '0005' FROM;
+B. DROP FROM bannhac WHERE Mid = '0005';
+C. UPDATE bannhac DELETE Mid = '0005';
+*D. DELETE FROM bannhac WHERE Mid = '0005';
+Lời giải: Cú pháp xoá dòng: DELETE FROM <tên bảng> WHERE <điều kiện>; Mid kiểu xâu nên giá trị đặt trong nháy đơn.
+
+Câu 15. Trong bảng nhacsi, Văn Cao có Aid = 2. Câu truy vấn nào lấy tên các bản nhạc của Văn Cao trong bảng bannhac (Mid, Aid, TenBN), sắp xếp theo tên bản nhạc?
+A. SELECT TenBN FROM bannhac ORDER BY Aid = 2;
+B. SELECT bannhac FROM TenBN WHERE Aid = 2;
+*C. SELECT TenBN FROM bannhac WHERE Aid = 2 ORDER BY TenBN;
+D. SELECT TenBN WHERE Aid = 2 FROM bannhac ORDER BY TenBN;
+Lời giải: Thứ tự các mệnh đề: SELECT danh sách trường FROM bảng WHERE điều kiện ORDER BY trường. Các phương án sai: viết ORDER BY Aid = 2 chỉ sắp xếp chứ không lọc, vẫn lấy cả 6 bản nhạc; đảo tên bảng và tên trường; đặt WHERE trước FROM.
+
+Câu 16. Bảng hocsinh có trường NgaySinh kiểu DATE. Câu truy vấn nào ghi đúng giá trị ngày 5 tháng 9 năm 2009?
+A. INSERT INTO hocsinh VALUES ('HS01', 'An', '05/09/2009');
+*B. INSERT INTO hocsinh VALUES ('HS01', 'An', '2009-09-05');
+C. INSERT INTO hocsinh VALUES ('HS01', 'An', '2009-05-09');
+D. INSERT INTO hocsinh VALUES ('HS01', 'An', 05-09-2009);
+Lời giải: Kiểu DATE ghi dạng 'YYYY-MM-DD' nên ngày 5/9/2009 là '2009-09-05'. '2009-05-09' là ngày 9 tháng 5; '05/09/2009' sai dạng; 05-09-2009 không có nháy và sai thứ tự.
+
+Câu 17. Bảng banthuam (Mid, Sid) có khoá ngoài Sid tham chiếu bảng casi (Sid, TenCS). Câu truy vấn nào lấy mã bản nhạc và tên ca sĩ của mọi bản thu âm?
+A. SELECT Mid, TenCS FROM banthuam;
+*B. SELECT banthuam.Mid, casi.TenCS FROM banthuam INNER JOIN casi ON banthuam.Sid = casi.Sid;
+C. SELECT banthuam.Mid, casi.TenCS FROM banthuam INNER JOIN casi ON banthuam.Mid = casi.Sid;
+D. SELECT banthuam.Mid, casi.TenCS FROM casi WHERE Sid = Mid;
+Lời giải: Tên ca sĩ nằm ở bảng casi nên phải liên kết hai bảng theo trường chung Sid. Các phương án sai: chỉ dùng bảng banthuam (không có TenCS); ghép sai trường Mid với Sid; chỉ dùng bảng casi (không có Mid).
+
+Câu 18. Câu truy vấn nào sau đây thuộc nhóm DDL?
+A. SELECT TenNS FROM nhacsi;
+B. GRANT SELECT ON music.* TO 'guest';
+*C. ALTER TABLE casi ADD PRIMARY KEY (Sid);
+D. DELETE FROM casi WHERE Sid = 'TK';
+Lời giải: ALTER TABLE thay đổi định nghĩa bảng nên thuộc DDL. SELECT, DELETE thuộc DML; GRANT thuộc DCL.
+
+Câu 19. Với bảng banthuam: ('0001','TK'), ('0001','LD'), ('0005','TK'), ('0005','TN'), ('0002','LD'), ('0002','QH') và bảng casi: ('TK','Trần Khánh'), ('LD','Lê Dung'), ('TN','Tân Nhàn'), ('QH','Quốc Hương'), câu truy vấn sau cho kết quả gì?
+```sql
+SELECT casi.TenCS
+FROM banthuam INNER JOIN casi ON banthuam.Sid = casi.Sid
+WHERE banthuam.Mid = '0005';
+```
+A. Lê Dung; Quốc Hương.
+*B. Trần Khánh; Tân Nhàn.
+C. Trần Khánh; Lê Dung.
+D. Tân Nhàn.
+Lời giải: Bản nhạc 0005 có hai bản thu âm với Sid là TK và TN, tức Trần Khánh và Tân Nhàn.
+
+Câu 20. Bảng diemtoan_11A có trường DTB_Toan gồm các giá trị 6.50; 8.00; 7.25; 4.00; 6.25; 9.75. Câu truy vấn SELECT MAX(DTB_Toan) FROM diemtoan_11A; cho kết quả là
+A. 4.00
+B. 6.96
+*C. 9.75
+D. 41.75
+Lời giải: MAX cho giá trị lớn nhất là 9.75. 4.00 là MIN, khoảng 6.96 là AVG, 41.75 là SUM.
+
+Câu 21. Sau khi thực hiện GRANT SELECT ON music.* TO 'guest'; người dùng guest có thể
+*A. xem dữ liệu ở mọi bảng của CSDL music.
+B. thêm, sửa, xoá dữ liệu ở mọi bảng của CSDL music.
+C. xem dữ liệu ở mọi CSDL trên máy chủ.
+D. cấp quyền SELECT cho người dùng khác.
+Lời giải: SELECT là quyền xem; music.* là mọi bảng của riêng CSDL music. Câu lệnh không cấp quyền cập nhật, không cấp quyền trên CSDL khác, cũng không cho guest cấp quyền cho người khác.
+
+Câu 22. Bảng bannhac có 6 dòng, bảng nhacsi có 4 dòng. Bạn Hà quên điều kiện liên kết và viết SELECT bannhac.TenBN, nhacsi.TenNS FROM bannhac, nhacsi; Kết quả có bao nhiêu dòng?
+A. 4
+B. 6
+C. 10
+*D. 24
+Lời giải: Không có điều kiện liên kết thì mỗi dòng của bannhac được ghép với mọi dòng của nhacsi: 6 × 4 = 24 dòng, phần lớn sai ý nghĩa. Phải thêm WHERE bannhac.Aid = nhacsi.Aid (hoặc dùng INNER JOIN ... ON).
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Lan viết câu truy vấn tạo bảng lưu thông tin học sinh:
+```sql
+CREATE TABLE hocsinh (
+  MaHS CHAR(5),
+  HoTen VARCHAR(50),
+  NgaySinh DATE,
+  DoanVien BOOLEAN
+);
+ALTER TABLE hocsinh ADD PRIMARY KEY (MaHS);
+```
+a) Trường MaHS luôn lưu xâu có độ dài cố định 5 kí tự. (Đ)
+b) Trường HoTen lưu được họ tên dài tối đa 50 kí tự. (Đ)
+c) Giá trị '15/08/2009' đúng dạng cho trường NgaySinh. (S)
+d) Sau câu ALTER TABLE, hai học sinh có thể có cùng giá trị MaHS. (S)
+Lời giải: a) CHAR(5) là xâu độ dài cố định 5 kí tự. b) VARCHAR(50) là xâu độ dài thay đổi, không vượt quá 50 kí tự. c) Kiểu DATE ghi dạng 'YYYY-MM-DD', tức '2009-08-15'. d) MaHS là khoá chính nên không được trùng.
+
+Câu 2. Bảng diem (MaHS, Toan) có khoá chính MaHS và đang có 3 dòng: ('HS01', 7), ('HS02', 5), ('HS03', 9). Lần lượt thực hiện:
+```sql
+INSERT INTO diem VALUES ('HS04', 8);
+UPDATE diem SET Toan = 6 WHERE MaHS = 'HS02';
+SELECT MaHS FROM diem WHERE Toan >= 7 ORDER BY Toan DESC;
+```
+a) Sau câu INSERT, bảng diem có 4 dòng. (Đ)
+b) Sau câu UPDATE, điểm Toán của HS02 là 6. (Đ)
+c) Câu SELECT cho kết quả theo thứ tự HS03, HS04, HS01. (Đ)
+d) Nếu câu UPDATE bị viết thiếu WHERE thì chỉ dòng HS02 vẫn được sửa vì hệ QTCSDL tự hiểu. (S)
+Lời giải: a) 3 + 1 = 4 dòng. b) UPDATE sửa Toan của HS02 thành 6. c) Các dòng có Toan >= 7: HS01 (7), HS03 (9), HS04 (8); sắp giảm dần: HS03, HS04, HS01. d) Thiếu WHERE thì mọi dòng đều bị đổi điểm Toán thành 6.
+
+Câu 3. CSDL music có bảng bannhac (Mid, Aid, TenBN) và bảng nhacsi (Aid, TenNS), trong đó nhacsi có các dòng (1, 'Đỗ Nhuận'), (2, 'Văn Cao'), (3, 'Hoàng Việt'), (4, 'Nguyễn Tài Tuệ'). Xét câu truy vấn:
+```sql
+SELECT bannhac.TenBN, nhacsi.TenNS
+FROM bannhac, nhacsi
+WHERE bannhac.Aid = nhacsi.Aid AND nhacsi.TenNS = 'Đỗ Nhuận';
+```
+a) Điều kiện bannhac.Aid = nhacsi.Aid dùng để liên kết hai bảng. (Đ)
+b) Kết quả chỉ gồm các bản nhạc có Aid = 1. (Đ)
+c) Có thể viết lại câu trên bằng INNER JOIN ... ON bannhac.Aid = nhacsi.Aid kèm WHERE nhacsi.TenNS = 'Đỗ Nhuận'. (Đ)
+d) Câu truy vấn trên làm thay đổi dữ liệu của bảng nhacsi. (S)
+Lời giải: a) Đúng, đây là cách liên kết bằng WHERE. b) Đỗ Nhuận có Aid = 1 nên chỉ các bản nhạc có Aid = 1 được lấy. c) INNER JOIN ... ON cho cùng kết quả. d) SELECT chỉ truy xuất, không thay đổi dữ liệu.
+
+Câu 4. Về các câu truy vấn kiểm soát quyền trong SQL (cú pháp MySQL):
+a) GRANT và REVOKE thuộc thành phần DCL của SQL. (Đ)
+b) Câu GRANT UPDATE ON music.* TO 'mod'; cấp cho mod quyền sửa dữ liệu ở mọi bảng của CSDL music. (Đ)
+c) Câu REVOKE DELETE ON music.nhacsi FROM 'mod'; thu hồi quyền xoá dữ liệu của mod trên mọi bảng của CSDL music. (S)
+d) Muốn thu hồi quyền, chỉ cần dùng lại câu GRANT với tên người dùng viết sau từ khoá FROM. (S)
+Lời giải: a) Đúng. b) UPDATE là quyền sửa, music.* là mọi bảng. c) Đối tượng là music.nhacsi nên chỉ thu hồi trên bảng nhacsi. d) Thu hồi quyền phải dùng REVOKE; GRANT luôn là cấp quyền.

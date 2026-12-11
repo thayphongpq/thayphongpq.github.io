@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bài 24. Thực hành sao lưu dữ liệu – Tin học 11 – Góc Lý - Tin</title>
+<link rel="stylesheet" href="tin-hoc.css?v=2">
+</head>
+<body>
+<header class="dau">
+  <a href="../#/tin-hoc/11">← Tin học 11</a>
+  <div class="duong">Góc Lý - Tin · Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu</div>
+</header>
+<main class="khung">
+<h1><small>TIN HỌC 11 · BÀI 24</small>Thực hành sao lưu dữ liệu</h1>
+<p class="trang-sgk">Theo SGK Tin học 11 (Tin học ứng dụng) – Kết nối tri thức với cuộc sống, trang 113–115. Đây là bài cuối Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu; thực hành trên CSDL <b>mymusic</b> với MySQL và HeidiSQL.</p>
+
+<div class="muc-tieu"><b>Sau bài học này em sẽ:</b>
+<ul>
+  <li>Thực hiện được việc sao lưu (backup) CSDL, hoặc một số bảng của CSDL, ra tệp bằng HeidiSQL.</li>
+  <li>Thực hiện được việc phục hồi (restore) CSDL từ tệp sao lưu.</li>
+</ul></div>
+
+<div class="khoi-dong"><b>Khởi động.</b> Như đã biết, để đảm bảo an toàn CSDL phục vụ công tác quản lí, mỗi tổ chức cần có chính sách an toàn dữ liệu: dự kiến các sự cố có thể xảy ra, giải pháp hạn chế và khắc phục sự cố, quy định trách nhiệm của những người vận hành hệ thống. Về phần mềm, các hệ QTCSDL đều có nhóm chức năng <b>sao lưu dự phòng</b> thường xuyên và <b>phục hồi dữ liệu</b> khi có sự cố. Có thể khai thác nhóm chức năng này như thế nào?
+<details class="goi-y"><summary>Gợi ý trả lời</summary>
+<ul>
+  <li><b>Sao lưu định kì</b>: lập lịch sao lưu thường xuyên (hằng ngày, hằng tuần hoặc sau mỗi lần cập nhật quan trọng), ghi bản sao ra tệp và cất ở nơi khác với máy chủ (ổ đĩa khác, USB, máy khác, dịch vụ lưu trữ trực tuyến).</li>
+  <li><b>Chọn đúng nội dung sao lưu</b>: cả CSDL hay chỉ một số bảng; sao lưu cả cấu trúc bảng lẫn dữ liệu.</li>
+  <li><b>Phục hồi khi có sự cố</b>: dùng tệp sao lưu gần nhất để dựng lại CSDL; cũng dùng cách này để <b>chuyển CSDL</b> sang máy khác.</li>
+  <li><b>Kiểm tra</b> định kì xem tệp sao lưu có phục hồi được, có đủ dữ liệu không.</li>
+</ul>
+<p>Trong HeidiSQL, sao lưu dùng lệnh <b>Export database as SQL</b>, phục hồi bằng cách nạp và chạy tệp SQL đã sao lưu – đó là nội dung của bài này.</p></details></div>
+
+<h2>1. Sao lưu và phục hồi CSDL</h2>
+<p><b>Sao lưu</b> (backup) là tạo một bản sao của CSDL (cấu trúc các bảng và dữ liệu) cất ra nơi khác. <b>Phục hồi</b> (restore) là dùng bản sao đó dựng lại CSDL khi CSDL bị hỏng, bị xoá nhầm, máy bị sự cố,... Với MySQL, HeidiSQL ghi bản sao thành một <b>tệp văn bản đuôi .sql</b> chứa các câu lệnh SQL (CREATE DATABASE, CREATE TABLE, INSERT INTO,...). Phục hồi chính là <b>chạy lại các câu lệnh</b> trong tệp đó.</p>
+<figure class="hinh"><img src="hinh/tin11-h24-2.svg" width="520" height="330" alt="Sơ đồ: CSDL mymusic ở máy A, mũi tên Sao lưu tới tệp mymusic.sql chứa các lệnh DROP DATABASE, CREATE DATABASE, CREATE TABLE, INSERT INTO; mũi tên Phục hồi tới CSDL mymusic được phục hồi. Dòng chú thích: muốn chuyển CSDL sang máy B thì chép tệp .sql bằng USB, mạng rồi phục hồi trên máy B. Hai khung bên dưới. Sao lưu (HeidiSQL): 1. Chọn CSDL mymusic; 2. Các công cụ, Export database as SQL; 3. Chọn bảng, Drop/Create, Data, Output, Filename; 4. Nháy Export. Phục hồi (HeidiSQL): 1. Tập tin, Load SQL file; 2. Chọn tệp mymusic.sql, Open; 3. Nháy nút thực hiện (F9) để chạy các câu lệnh trong tệp; 4. Nhấn F5 để làm mới danh sách CSDL."><figcaption>Hình 24.2. Sao lưu CSDL ra tệp SQL và phục hồi từ tệp đó (sơ đồ do trang web vẽ)</figcaption></figure>
+
+<h2>2. Sao lưu CSDL</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 1. Sao lưu CSDL mymusic.</b> Tạo tệp sao lưu <b>mymusic.sql</b> chứa toàn bộ cấu trúc và dữ liệu của CSDL mymusic.
+<details class="goi-y"><summary>Gợi ý trước khi làm</summary><p>Cần chọn: sao lưu <b>CSDL nào, những bảng nào</b>; có ghi <b>lệnh xoá (Drop) và tạo lại (Create)</b> CSDL, bảng hay không; <b>dữ liệu</b> được ghi theo cách nào; <b>ghi ra đâu</b> (một tệp .sql) và tên tệp là gì.</p></details></div>
+<p><b>Bước 1:</b> Trong HeidiSQL, nháy chọn CSDL <b>mymusic</b> ở cây bên trái.</p>
+<p><b>Bước 2:</b> Chọn bảng chọn <b>Các công cụ</b> (Tools) → <b>Export database as SQL</b>. (Cũng có thể nháy nút phải chuột vào tên CSDL rồi chọn lệnh xuất CSDL dưới dạng SQL.)</p>
+<p><b>Bước 3:</b> Trong cửa sổ hiện ra (Hình 24.1), đánh dấu CSDL mymusic và các bảng cần sao lưu ở danh sách bên trái, rồi thiết đặt các tuỳ chọn:</p>
+<div class="bang"><table>
+  <tr><th>Tuỳ chọn</th><th>Thiết đặt</th><th>Ý nghĩa</th></tr>
+  <tr><td><b>Database(s)</b></td><td>Drop, Create</td><td>Tệp sao lưu có lệnh xoá CSDL cũ (nếu có) rồi tạo lại CSDL</td></tr>
+  <tr><td><b>Table(s)</b></td><td>Drop, Create</td><td>Tệp có lệnh xoá bảng cũ (nếu có) rồi tạo lại từng bảng với đúng cấu trúc</td></tr>
+  <tr><td><b>Data</b></td><td>Delete + insert (truncate existing data)</td><td>Xoá dữ liệu đang có trong bảng rồi chèn lại toàn bộ dữ liệu đã sao lưu (lệnh INSERT)</td></tr>
+  <tr><td><b>Output</b></td><td>Single .sql file</td><td>Ghi tất cả vào một tệp .sql</td></tr>
+  <tr><td><b>Filename</b></td><td>vd. D:\SaoLuu\mymusic.sql</td><td>Nháy nút bên phải ô để chọn thư mục lưu và đặt tên tệp</td></tr>
+</table></div>
+<p><b>Bước 4:</b> Nháy nút <b>Export</b>. Khi quá trình xuất kết thúc, tệp mymusic.sql được tạo ở thư mục đã chọn. Nháy <b>Close</b> để đóng cửa sổ.</p>
+<figure class="hinh"><img src="hinh/tin11-h24-1.svg" width="520" height="440" alt="Hộp thoại giản lược Table tools – SQL export, mở bằng Các công cụ, Export database as SQL. Bên trái là danh sách có ô đánh dấu: mymusic và các bảng bannhac, banthuam, casi, nhacsi, theloai đều đã được đánh dấu; chú thích 1: đánh dấu CSDL, bảng cần sao lưu. Bên phải: Database(s) đánh dấu Drop và Create; Table(s) đánh dấu Drop và Create; Data chọn Delete + insert (truncate existing data); Output chọn Single .sql file; Filename D:\SaoLuu\mymusic.sql có nút chọn tệp. Các chú thích: 2. Drop xoá đối tượng cũ nếu có trước khi tạo lại, Create tạo CSDL, bảng; 3. Delete + insert xoá dữ liệu cũ rồi chèn lại dữ liệu đã sao lưu; 4. Single .sql file ghi tất cả vào một tệp, chọn nơi lưu và tên tệp. Ô tiến trình ghi Exporting mymusic.bannhac đến mymusic.theloai, Done, tệp đã được tạo. Dưới cùng là nút Export được khoanh đỏ và nút Close; chú thích 5: nháy Export để tạo tệp sao lưu."><figcaption>Hình 24.1. Thiết đặt sao lưu CSDL mymusic thành tệp SQL trong HeidiSQL (giao diện giản lược do trang web vẽ)</figcaption></figure>
+<p class="trang-sgk">Tên bảng chọn, tên lệnh và vị trí các ô có thể hơi khác tuỳ phiên bản và ngôn ngữ giao diện của HeidiSQL (ví dụ bảng chọn Các công cụ là Tools ở giao diện tiếng Anh).</p>
+
+<p>Có thể mở tệp mymusic.sql bằng Notepad để xem. Tệp gồm các câu lệnh SQL, đại ý như sau (rút gọn):</p>
+<pre><code>DROP DATABASE IF EXISTS `mymusic`;
+CREATE DATABASE IF NOT EXISTS `mymusic`;
+USE `mymusic`;
+
+DROP TABLE IF EXISTS `nhacsi`;
+CREATE TABLE IF NOT EXISTS `nhacsi` (
+  `idNhacsi` int NOT NULL AUTO_INCREMENT,
+  `tenNhacsi` varchar(255) NOT NULL,
+  PRIMARY KEY (`idNhacsi`)
+);
+DELETE FROM `nhacsi`;
+INSERT INTO `nhacsi` (`idNhacsi`, `tenNhacsi`) VALUES
+  (1, 'Đỗ Nhuận'),
+  (2, 'Văn Cao'),
+  (3, 'Hoàng Việt'),
+  (4, 'Nguyễn Tài Tuệ'),
+  (5, 'Nguyễn Văn Tí'),
+  (6, 'Phan Nhân'),
+  (7, 'Phan Huỳnh Điểu');
+-- ... tương tự với các bảng bannhac, banthuam, casi, theloai</code></pre>
+<p>Dấu <code>`</code> (dấu huyền, cạnh phím số 1) bao quanh tên CSDL, tên bảng, tên trường là cách MySQL viết tên đối tượng. Tệp thật do HeidiSQL tạo còn có thêm các dòng chú thích và thiết đặt ở đầu, cuối tệp (ví dụ tạm tắt kiểm tra khoá ngoài để chèn dữ liệu các bảng theo thứ tự bất kì).</p>
+
+<p><b>Câu hỏi.</b> Vì sao nên chọn <b>Drop</b> và <b>Delete + insert</b> khi sao lưu? Nếu chọn Data là <b>No data</b> thì tệp sao lưu thiếu gì?</p>
+<details class="goi-y"><summary>Đáp án</summary>
+<p>Khi phục hồi, nếu CSDL hoặc bảng cũ vẫn còn (có thể đã hỏng hay sai), lệnh <b>Drop</b> xoá chúng trước rồi Create tạo lại, còn <b>Delete + insert</b> xoá dữ liệu cũ trước khi chèn dữ liệu đã sao lưu. Nhờ vậy không bị lỗi “đã tồn tại”, không bị trùng khoá chính hay lẫn dữ liệu cũ với dữ liệu sao lưu; CSDL sau phục hồi đúng như lúc sao lưu.</p>
+<p>Chọn <b>No data</b> thì tệp chỉ có lệnh tạo CSDL, tạo bảng (cấu trúc) mà <b>không có dữ liệu</b> (không có lệnh INSERT); phục hồi từ tệp này được các bảng rỗng.</p></details>
+
+<h2>3. Phục hồi CSDL</h2>
+<div class="hoat-dong"><b>Nhiệm vụ 2. Phục hồi CSDL mymusic từ tệp sao lưu.</b> Giả sử CSDL mymusic bị hỏng hoặc bị xoá nhầm. Hãy dùng tệp mymusic.sql ở Nhiệm vụ 1 để phục hồi lại CSDL.
+<details class="goi-y"><summary>Gợi ý thử nghiệm an toàn</summary><p>Trước khi thử, mở tệp mymusic.sql kiểm tra có đủ các lệnh CREATE TABLE, INSERT của các bảng. Để “tạo sự cố”, có thể xoá vài dòng dữ liệu, ví dụ <code>DELETE FROM banthuam WHERE idBanthuam &gt; 5;</code>, hoặc xoá hẳn CSDL mymusic trên máy thực hành. Chỉ làm việc này khi đã có tệp sao lưu và trên máy thực hành của lớp.</p></details></div>
+<p><b>Bước 1:</b> Chọn bảng chọn <b>Tập tin</b> (File) → <b>Load SQL file…</b>.</p>
+<p><b>Bước 2:</b> Trong hộp thoại mở tệp, tìm đến thư mục lưu, chọn tệp <b>mymusic.sql</b> rồi nháy <b>Open</b>. Các câu lệnh trong tệp được nạp vào ô soạn thảo của thẻ <b>Truy vấn</b>.</p>
+<p><b>Bước 3:</b> Nháy nút <b>►</b> (Thực hiện) hoặc nhấn phím <b>F9</b> để chạy toàn bộ các câu lệnh. CSDL mymusic cùng các bảng và dữ liệu được tạo lại.</p>
+<p><b>Bước 4:</b> Nhấn phím <b>F5</b> (làm mới) để cây bên trái hiện lại CSDL mymusic. Mở các bảng (thẻ Dữ liệu) hoặc chạy truy vấn để kiểm tra, ví dụ:</p>
+<pre><code>SELECT COUNT(*) FROM banthuam;</code></pre>
+<p>Với dữ liệu đã nhập ở Bài 21, 22 (cũng là dữ liệu dùng ở Bài 23), kết quả phải là 9 (đủ 9 bản thu âm như lúc sao lưu).</p>
+<p class="trang-sgk">Một số phiên bản HeidiSQL còn có lệnh <b>Tập tin → Run SQL file…</b> chạy thẳng tệp mà không nạp vào ô soạn thảo, tiện cho tệp sao lưu rất lớn.</p>
+
+<div class="chu-y"><ul>
+  <li>Quên đánh dấu một số bảng ở danh sách bên trái: tệp sao lưu thiếu bảng đó, phục hồi sẽ không có bảng ấy.</li>
+  <li>Chọn Data là <b>No data</b>: tệp chỉ có cấu trúc, phục hồi ra bảng rỗng.</li>
+  <li>Phục hồi từ tệp sao lưu <b>cũ</b> khi đã chọn Drop: CSDL hiện tại bị xoá và thay bằng dữ liệu cũ, những thay đổi sau lần sao lưu đó bị mất. Vì vậy phải sao lưu thường xuyên và đặt tên tệp có ngày, ví dụ mymusic_2026-12-11.sql.</li>
+  <li>Cất tệp sao lưu ngay trên ổ đĩa của máy chủ: nếu ổ đĩa hỏng thì mất cả CSDL lẫn bản sao. Nên cất thêm một bản ở nơi khác.</li>
+  <li>Chạy xong mà cây bên trái chưa thấy thay đổi: nhấn <b>F5</b> để làm mới.</li>
+</ul></div>
+
+<div class="ghi-nho"><ul>
+  <li><b>Sao lưu</b> CSDL trong HeidiSQL: chọn CSDL → <b>Các công cụ → Export database as SQL</b> → chọn bảng, các tuỳ chọn Drop/Create, Data, Output, Filename → <b>Export</b>.</li>
+  <li><b>Phục hồi</b>: <b>Tập tin → Load SQL file…</b> → chọn tệp .sql → chạy (<b>F9</b>) → <b>F5</b> làm mới.</li>
+  <li>Sao lưu thường xuyên và cất bản sao ở nơi an toàn là biện pháp quan trọng để bảo vệ dữ liệu; tệp sao lưu cũng dùng để chuyển CSDL sang máy khác.</li>
+</ul></div>
+
+<h3>Mở rộng: sao lưu bằng dòng lệnh</h3>
+<p class="trang-sgk">Phần này SGK không nêu.</p>
+<p>MySQL có sẵn chương trình <b>mysqldump</b> để sao lưu từ cửa sổ dòng lệnh, tiện khi muốn đặt lịch sao lưu tự động. Ví dụ (gõ ở cửa sổ lệnh, trong thư mục bin của MySQL; chương trình sẽ hỏi mật khẩu):</p>
+<pre><code>mysqldump -u root -p --databases mymusic &gt; mymusic.sql
+mysql -u root -p &lt; mymusic.sql</code></pre>
+<p>Lệnh thứ nhất ghi CSDL mymusic ra tệp mymusic.sql (có lệnh tạo CSDL); lệnh thứ hai chạy các câu lệnh trong tệp để phục hồi.</p>
+
+<h2>4. Luyện tập</h2>
+<p>Thực hành sao lưu và phục hồi riêng bảng <b>banthuam</b> của CSDL mymusic.</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<p><b>Sao lưu:</b></p>
+<ol>
+  <li>Chọn CSDL mymusic, chọn <b>Các công cụ → Export database as SQL</b>.</li>
+  <li>Ở danh sách bên trái chỉ đánh dấu bảng <b>banthuam</b> (bỏ đánh dấu các bảng khác).</li>
+  <li><b>Database(s)</b>: bỏ đánh dấu Drop (để khi phục hồi không xoá cả CSDL); <b>Table(s)</b>: Drop, Create; <b>Data</b>: Delete + insert; <b>Output</b>: Single .sql file; <b>Filename</b>: ví dụ D:\SaoLuu\banthuam.sql.</li>
+  <li>Nháy <b>Export</b>.</li>
+</ol>
+<p><b>Thử phục hồi:</b></p>
+<ol>
+  <li>Xoá vài dòng của bảng, ví dụ <code>DELETE FROM banthuam WHERE idBanthuam &gt; 5;</code>, kiểm tra bằng <code>SELECT * FROM banthuam;</code> thấy còn 5 dòng (từ 9 dòng ban đầu).</li>
+  <li>Chọn CSDL <b>mymusic</b> ở cây bên trái (để các lệnh trong tệp chạy đúng CSDL), chọn <b>Tập tin → Load SQL file…</b>, mở tệp banthuam.sql, nhấn <b>F9</b>.</li>
+  <li>Nhấn <b>F5</b>, chạy lại <code>SELECT * FROM banthuam;</code>: bảng có lại đủ 9 dòng. Các bảng khác không bị ảnh hưởng vì tệp chỉ chứa lệnh của bảng banthuam.</li>
+</ol>
+<p>Bảng banthuam có khoá ngoài tham chiếu tới bannhac và casi, nhưng không có bảng nào tham chiếu tới banthuam, nên xoá và tạo lại riêng bảng này không vướng ràng buộc khoá ngoài (các bản nhạc, ca sĩ được tham chiếu vẫn còn trong bannhac, casi).</p></details>
+
+<h2>5. Vận dụng</h2>
+<p>Giả sử cần di chuyển một CSDL từ máy tính này sang máy tính khác, em sẽ làm thế nào?</p>
+<details class="goi-y"><summary>Gợi ý</summary>
+<ol>
+  <li><b>Trên máy cũ:</b> sao lưu CSDL ra tệp .sql (Các công cụ → Export database as SQL; đánh dấu đủ các bảng; Database(s) và Table(s): Create; Data: Insert hoặc Delete + insert; Output: Single .sql file).</li>
+  <li><b>Chép tệp</b> .sql sang máy mới bằng USB, mạng nội bộ, thư điện tử hoặc dịch vụ lưu trữ trực tuyến.</li>
+  <li><b>Trên máy mới:</b> cài MySQL và HeidiSQL (nếu chưa có), kết nối tới máy chủ MySQL, chọn <b>Tập tin → Load SQL file…</b>, mở tệp, nhấn <b>F9</b>, rồi <b>F5</b>; kiểm tra lại các bảng và dữ liệu.</li>
+</ol>
+<p>Nếu CSDL có dữ liệu quan trọng hoặc riêng tư, cần giữ tệp sao lưu cẩn thận (không gửi cho người không có trách nhiệm) vì tệp chứa toàn bộ dữ liệu ở dạng văn bản đọc được.</p></details>
+
+<h2>6. Tự kiểm tra nhanh</h2>
+<ol>
+  <li>Sao lưu và phục hồi CSDL là gì?</li>
+  <li>Trong HeidiSQL, lệnh nào dùng để sao lưu CSDL ra tệp .sql? Nằm ở bảng chọn nào?</li>
+  <li>Tệp sao lưu .sql của HeidiSQL chứa gì?</li>
+  <li>Tuỳ chọn Drop và Create ở mục Table(s) có tác dụng gì khi phục hồi?</li>
+  <li>Tuỳ chọn Data “Delete + insert” nghĩa là gì?</li>
+  <li>Nêu các bước phục hồi CSDL từ tệp mymusic.sql.</li>
+  <li>Sau khi phục hồi, nhấn phím nào để cây CSDL bên trái được cập nhật?</li>
+  <li>Muốn chỉ sao lưu bảng banthuam thì làm thế nào?</li>
+</ol>
+<details class="goi-y"><summary>Xem đáp án</summary><ol>
+  <li>Sao lưu là tạo bản sao cấu trúc và dữ liệu của CSDL cất ra nơi khác; phục hồi là dùng bản sao đó dựng lại CSDL khi có sự cố (hỏng, xoá nhầm,...).</li>
+  <li>Lệnh <b>Export database as SQL</b> trong bảng chọn <b>Các công cụ</b> (Tools).</li>
+  <li>Các câu lệnh SQL: tạo CSDL, tạo bảng (CREATE), có thể có lệnh xoá (DROP, DELETE) và các lệnh chèn dữ liệu (INSERT INTO).</li>
+  <li>Drop: xoá bảng cũ nếu đang tồn tại; Create: tạo lại bảng đúng cấu trúc đã sao lưu. Nhờ vậy không bị lỗi bảng đã tồn tại và bảng sau phục hồi đúng như lúc sao lưu.</li>
+  <li>Xoá dữ liệu đang có trong bảng rồi chèn lại toàn bộ dữ liệu đã sao lưu.</li>
+  <li><b>Tập tin → Load SQL file…</b>, chọn tệp mymusic.sql, Open; nháy ► hoặc nhấn F9 để chạy các câu lệnh; nhấn F5 làm mới rồi kiểm tra dữ liệu.</li>
+  <li>Phím <b>F5</b>.</li>
+  <li>Trong cửa sổ Export database as SQL, chỉ đánh dấu bảng banthuam ở danh sách bên trái, đặt tên tệp (vd. banthuam.sql) rồi nháy Export.</li>
+</ol></details>
+
+<nav class="chuyen">
+  <a href="tin11-bai23.html">← Bài 23. Thực hành truy xuất dữ liệu qua liên kết các bảng</a>
+  <a class="chinh" href="../#/tin-hoc/11">Làm đề luyện tập Bài 24 ›</a>
+  <a href="tin11-bai25.html">Bài 25. Phần mềm chỉnh sửa ảnh →</a>
+</nav>
+</main>
+</body>
+</html>

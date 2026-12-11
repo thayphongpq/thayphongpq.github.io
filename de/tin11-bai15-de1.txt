@@ -1,0 +1,185 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Bảo mật hệ CSDL là
+*A. ngăn chặn các truy cập không được phép vào CSDL.
+B. làm cho CSDL chạy nhanh hơn.
+C. tăng dung lượng lưu trữ của máy chủ.
+D. thiết kế thêm các bảng mới cho CSDL.
+Lời giải: Bảo mật hệ CSDL là ngăn chặn các truy cập không được phép, để dữ liệu không bị lộ, không bị thêm, sửa, xoá bởi người không có quyền.
+
+Câu 2. Theo SGK, bảo đảm an toàn dữ liệu là bảo đảm để dữ liệu trong CSDL
+*A. không bị sai lệch, không bị mất mát khi có sự cố phần cứng hay phần mềm.
+B. luôn được công khai cho mọi người cùng xem.
+C. không bao giờ phải cập nhật.
+D. chỉ được lưu trên giấy.
+Lời giải: An toàn dữ liệu là để dữ liệu không bị sai lệch, mất mát khi phần cứng hoặc phần mềm gặp sự cố.
+
+Câu 3. Để hệ QTCSDL biết người đang truy cập là ai, mỗi người dùng thường được cấp
+A. một địa chỉ thư điện tử của máy chủ.
+B. một bản sao của toàn bộ CSDL.
+*C. một tài khoản gồm tên đăng nhập và mật khẩu.
+D. một bảng dữ liệu riêng.
+Lời giải: Mỗi người dùng có tài khoản (tên đăng nhập, mật khẩu); khi đăng nhập hệ QTCSDL xác thực tài khoản để biết người đó là ai, thuộc nhóm nào.
+
+Câu 4. Trong CSDL âm nhạc ở Hoạt động 1, người dùng Internet không đăng nhập (khách) nên được cấp quyền nào?
+A. Tạo lập và xoá bảng.
+B. Thêm bản nhạc mới.
+C. Sửa và xoá dữ liệu trong các bảng.
+*D. Chỉ tìm kiếm và xem dữ liệu.
+Lời giải: Khách không cần khai báo, đăng nhập nên chỉ được tìm kiếm, xem; không có quyền cập nhật dữ liệu.
+
+Câu 5. Câu truy vấn SQL nào dùng để cấp quyền cho người dùng?
+*A. GRANT
+B. REVOKE
+C. SELECT
+D. UPDATE
+Lời giải: GRANT cấp quyền, REVOKE thu hồi quyền (Bài 14).
+
+Câu 6. Việc chia người dùng thành các nhóm, mỗi nhóm có một số quyền nhất định đối với CSDL được gọi là
+A. sao lưu dữ liệu.
+B. khôi phục dữ liệu.
+C. mã hoá đường truyền.
+*D. phân quyền truy cập.
+Lời giải: Đó là phân quyền truy cập – một biện pháp bảo mật chính của hệ CSDL.
+
+Câu 7. Nội dung nào sau đây KHÔNG thuộc các quy định của chính sách bảo mật hệ CSDL nêu trong SGK?
+A. Quy định về ý thức, trách nhiệm của người dùng với tài khoản và dữ liệu.
+B. Danh sách các nhóm người dùng, tài khoản cùng quyền hạn.
+*C. Quy định mọi nhân viên đều dùng chung một tài khoản quản trị cho tiện.
+D. Giám sát hoạt động, ghi biên bản và có kế hoạch xử lí tình huống.
+Lời giải: Dùng chung tài khoản quản trị làm mất tác dụng của phân quyền và không biết ai đã làm gì, trái với chính sách bảo mật. Ba phương án còn lại đều là quy định cần có.
+
+Câu 8. Việc ghi biên bản (nhật kí) các hoạt động truy cập hệ thống giúp
+A. tăng tốc độ truy xuất dữ liệu.
+*B. biết ai đã làm gì, lúc nào, để phát hiện bất thường và tìm nguyên nhân khi có sự cố.
+C. tự động tạo bản sao lưu cho CSDL.
+D. thay thế hoàn toàn việc phân quyền.
+Lời giải: Nhật kí ghi lại các hoạt động, phục vụ giám sát, phát hiện truy cập bất thường và điều tra sự cố. Nó không thay thế phân quyền hay sao lưu.
+
+Câu 9. Sao lưu dữ liệu là
+A. xoá các dữ liệu cũ để giải phóng bộ nhớ.
+*B. tạo bản sao của dữ liệu và lưu trữ ở nơi an toàn.
+C. chia dữ liệu cho nhiều người cùng sửa.
+D. ẩn dữ liệu khỏi người dùng khách.
+Lời giải: Sao lưu (backup) là tạo bản sao của dữ liệu và cất giữ, để khi có sự cố có thể khôi phục.
+
+Câu 10. Theo lời giải Hoạt động 2, để hạn chế sự cố thiết bị lưu trữ bị hỏng do hết tuổi thọ, cần
+A. tắt máy chủ vào ban đêm.
+B. cấp thêm quyền cho người dùng.
+*C. quản lí thời gian sử dụng của thiết bị lưu trữ để thay thế kịp thời.
+D. xoá bớt các bảng trong CSDL.
+Lời giải: Thiết bị có tuổi thọ giới hạn; theo dõi thời gian sử dụng để thay trước khi hỏng, đồng thời sao lưu dữ liệu.
+
+Câu 11. Để hạn chế sự cố do mất điện đột ngột làm hỏng dữ liệu đang ghi, biện pháp phù hợp là
+*A. dùng bộ lưu điện (UPS) và hệ thống cấp điện đủ công suất.
+B. đặt mật khẩu mạnh cho tài khoản quản trị.
+C. cấp quyền SELECT cho mọi người.
+D. dùng câu truy vấn REVOKE.
+Lời giải: Sự cố nguồn điện được hạn chế bằng hệ thống cấp điện đủ công suất, ổn định và bộ lưu điện. Mật khẩu, phân quyền là biện pháp bảo mật, không chống được mất điện.
+
+Câu 12. Vì sao phải sao lưu dữ liệu định kì chứ không chỉ một lần?
+*A. Vì dữ liệu thay đổi liên tục; sao lưu định kì giúp khi khôi phục mất ít dữ liệu nhất.
+B. Vì bản sao lưu tự hỏng sau mỗi ngày.
+C. Vì hệ QTCSDL bắt buộc mỗi ngày phải tạo bảng mới.
+D. Vì sao lưu nhiều lần làm CSDL chạy nhanh hơn.
+Lời giải: Khi khôi phục, CSDL quay về trạng thái lúc sao lưu; mọi thay đổi sau lần sao lưu gần nhất sẽ mất. Sao lưu càng đều đặn thì càng mất ít.
+
+Câu 13. Nên cất bản sao lưu CSDL ở đâu là hợp lí nhất?
+A. Trên cùng ổ đĩa với dữ liệu gốc.
+B. Trong cùng thư mục với CSDL gốc để dễ tìm.
+C. Không cần cất, sao lưu xong thì xoá.
+*D. Trên thiết bị khác, đặt ở nơi khác với máy chủ.
+Lời giải: Nếu máy chủ hỏng, cháy nổ, nhiễm virus thì bản sao để cùng chỗ cũng mất theo; phải cất ở thiết bị và nơi khác.
+
+Câu 14. Một người dùng chỉ được cấp quyền GRANT SELECT ON music.* thì người đó
+A. được thêm bản nhạc mới vào CSDL music.
+B. được xem dữ liệu của mọi CSDL do hệ QTCSDL quản lí.
+*C. chỉ được xem dữ liệu các bảng của CSDL music.
+D. được xoá bảng bannhac.
+Lời giải: Quyền SELECT là quyền xem; music.* giới hạn trong các bảng của CSDL music. Muốn truy cập CSDL khác phải được cấp quyền trên CSDL đó.
+
+Câu 15. Nguyên tắc phân quyền nào sau đây là hợp lí?
+A. Cấp toàn quyền cho mọi người để không ai phải chờ.
+B. Người quản trị không được có quyền tạo bảng.
+C. Khách không đăng nhập được quyền sửa dữ liệu.
+*D. Mỗi người chỉ được cấp những quyền cần cho công việc của mình.
+Lời giải: Mỗi người chỉ có quyền vừa đủ cho công việc; nhóm quyền càng cao càng ít người. Như vậy hạn chế tối đa sai sót và thiệt hại khi một tài khoản bị lộ.
+
+Câu 16. Trong Hoạt động 1, nhóm người dùng có toàn quyền với các bảng, kể cả quyền tạo lập bảng trong CSDL, thường là
+A. khách truy cập Internet.
+B. người chỉ được thêm bản nhạc mới.
+*C. nhóm quản trị (admin), số lượng rất ít.
+D. người chỉ được sửa, xoá dữ liệu.
+Lời giải: Nhóm toàn quyền (quản trị) chịu trách nhiệm cả hệ thống nên chỉ gồm rất ít người.
+
+Câu 17. Bạn An cho bạn mượn tài khoản có quyền sửa điểm trên phần mềm quản lí của lớp. Việc làm đó vi phạm nội dung nào trong chính sách bảo mật?
+A. Quy định về tuổi thọ thiết bị lưu trữ.
+B. Quy định về hệ thống cấp điện.
+*C. Quy định về ý thức, trách nhiệm của người dùng đối với tài khoản của mình.
+D. Quy định về kiểu dữ liệu của các trường.
+Lời giải: Người dùng phải giữ kín tài khoản, không cho người khác dùng; nếu không, người không có quyền vẫn sửa được dữ liệu dưới danh nghĩa của An.
+
+Câu 18. Sự cố nào sau đây thuộc nhóm làm mất an toàn dữ liệu do phần cứng?
+A. Người dùng quên mật khẩu.
+B. Câu truy vấn thiếu dấu chấm phẩy.
+C. Bảng có hai trường trùng tên.
+*D. Ổ đĩa của máy chủ bị hỏng.
+Lời giải: Ổ đĩa là phần cứng; hỏng ổ đĩa có thể làm mất dữ liệu. Các phương án khác không phải sự cố phần cứng.
+
+Câu 19. Khi CSDL bị virus phá hỏng, việc dùng bản sao lưu để đưa dữ liệu trở lại được gọi là
+A. phân quyền.
+*B. khôi phục (restore) dữ liệu.
+C. xác thực.
+D. mã hoá dữ liệu.
+Lời giải: Khôi phục (restore) là dùng bản sao lưu để đưa CSDL về trạng thái lúc sao lưu.
+
+Câu 20. CSDL điểm của một trường được sao lưu vào 22 giờ mỗi tối thứ Bảy. Ổ đĩa máy chủ hỏng lúc 10 giờ sáng thứ Năm tuần sau và được khôi phục từ bản sao lưu gần nhất. Dữ liệu cập nhật trong khoảng thời gian nào bị mất?
+A. Không mất dữ liệu nào.
+*B. Từ sau 22 giờ tối thứ Bảy đến 10 giờ sáng thứ Năm.
+C. Chỉ dữ liệu của ngày thứ Năm.
+D. Toàn bộ dữ liệu từ khi tạo CSDL.
+Lời giải: Bản sao lưu gần nhất là lúc 22 giờ tối thứ Bảy; mọi thay đổi sau thời điểm đó chưa được sao lưu nên bị mất. Muốn mất ít hơn thì phải sao lưu thường xuyên hơn.
+
+Câu 21. Một trung tâm tiếng Anh có bốn bảng điểm nghe, nói, đọc, viết. Giáo viên luyện nghe chỉ được cập nhật bảng điểm nghe. Câu truy vấn nào cấp đúng quyền đó (cú pháp MySQL)?
+A. GRANT ALL PRIVILEGES ON tienganh.* TO 'gv_nghe';
+B. REVOKE INSERT, UPDATE, DELETE ON tienganh.diemnghe FROM 'gv_nghe';
+C. GRANT SELECT ON tienganh.diemnghe TO 'gv_nghe';
+*D. GRANT INSERT, UPDATE, DELETE ON tienganh.diemnghe TO 'gv_nghe';
+Lời giải: Cập nhật gồm thêm, sửa, xoá (INSERT, UPDATE, DELETE), đối tượng chỉ là bảng diemnghe. ALL PRIVILEGES trên tienganh.* là cấp quá nhiều quyền; chỉ SELECT thì chỉ được xem; REVOKE là thu hồi.
+
+Câu 22. Một nhân viên phát hiện có người lạ đăng nhập bằng tài khoản của mình vào lúc nửa đêm. Theo chính sách bảo mật, việc làm đầu tiên phù hợp nhất là
+A. im lặng vì không ảnh hưởng gì.
+*B. đổi mật khẩu và báo ngay cho người quản trị để kiểm tra nhật kí, xử lí theo kế hoạch.
+C. tự xoá hết dữ liệu để kẻ lạ không lấy được.
+D. cho thêm người khác biết mật khẩu để cùng theo dõi.
+Lời giải: Người dùng có trách nhiệm với tài khoản của mình; đổi mật khẩu và báo người quản trị để kiểm tra biên bản hoạt động, xử lí sự cố theo kế hoạch đã có.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một trang web âm nhạc cho mọi người dùng Internet tìm kiếm, xem danh sách bản nhạc mà không cần đăng nhập. Một số cộng tác viên được thêm bản nhạc mới. Người quản trị có toàn quyền.
+a) Người dùng không đăng nhập chỉ nên được cấp quyền xem (SELECT). (Đ)
+b) Cộng tác viên phải có tài khoản và đăng nhập thì hệ thống mới biết được họ thuộc nhóm nào. (Đ)
+c) Nên cho khách không đăng nhập quyền xoá bản nhạc để dữ liệu luôn gọn gàng. (S)
+d) Nhóm có toàn quyền nên có càng nhiều người càng tốt. (S)
+Lời giải: a) Khách chỉ tìm kiếm, xem. b) Hệ thống nhận biết người dùng qua tài khoản và xác thực khi đăng nhập. c) Ai cũng là khách được, cho khách quyền xoá thì bất kì ai cũng phá được dữ liệu. d) Nhóm quyền càng cao càng phải ít người để hạn chế sai sót và rủi ro lộ tài khoản.
+
+Câu 2. Về chính sách bảo mật của một hệ CSDL:
+a) Cần có danh sách các nhóm người dùng, các tài khoản và quyền hạn của từng nhóm, từng tài khoản. (Đ)
+b) Cần giám sát hoạt động của hệ thống, ghi biên bản và có kế hoạch xử lí khi có sự cố. (Đ)
+c) Đã phân quyền bằng hệ QTCSDL thì không cần quy định gì về ý thức của người dùng. (S)
+d) Chính sách bảo mật chỉ cần các biện pháp kĩ thuật, không cần quy định về an ninh mạng. (S)
+Lời giải: a), b) Đúng theo SGK. c) Người dùng để lộ mật khẩu thì người khác dùng được quyền của họ, phân quyền mất tác dụng; vì vậy cần quy định về ý thức, trách nhiệm của người dùng. d) Quy định về an ninh mạng, phần cứng, phần mềm là một nội dung của chính sách bảo mật.
+
+Câu 3. Phòng máy chủ của một bệnh viện thường xuyên bị mất điện đột ngột; ổ đĩa máy chủ đã dùng hơn 6 năm; bản sao lưu duy nhất được làm từ năm ngoái và để chung ổ đĩa với dữ liệu gốc.
+a) Bệnh viện nên trang bị bộ lưu điện và cải thiện hệ thống cấp điện. (Đ)
+b) Bệnh viện nên theo dõi tuổi thọ ổ đĩa và thay thế trước khi hỏng. (Đ)
+c) Bản sao lưu hiện có đủ an toàn vì đã sao lưu một lần. (S)
+d) Nếu ổ đĩa hỏng, bản sao lưu để chung ổ đĩa vẫn chắc chắn khôi phục được. (S)
+Lời giải: a), b) Là cách hạn chế sự cố nguồn điện và thiết bị lưu trữ. c) Bản sao từ năm ngoái đã quá cũ; cần sao lưu định kì. d) Ổ đĩa hỏng thì bản sao để chung cũng mất; phải cất bản sao ở thiết bị, nơi khác.
+
+Câu 4. Một trung tâm tiếng Anh có CSDL gồm bốn bảng điểm nghe, nói, đọc, viết; học viên được xem tất cả các bảng điểm; mỗi giáo viên chỉ được thêm, sửa, xoá điểm trong bảng điểm môn mình dạy; chỉ một người có toàn quyền.
+a) Cần chia người dùng ít nhất thành các nhóm: học viên, giáo viên từng kĩ năng, quản trị. (Đ)
+b) Học viên được cấp quyền SELECT trên cả bốn bảng điểm. (Đ)
+c) Giáo viên luyện nói được sửa điểm trong bảng điểm luyện viết. (S)
+d) Nên cấp toàn quyền cho cả bốn giáo viên để họ tự quản lí. (S)
+Lời giải: a) Mỗi nhóm có tập quyền khác nhau nên phải tách nhóm. b) Học viên chỉ được xem. c) Giáo viên chỉ cập nhật bảng điểm môn mình dạy. d) Đề bài yêu cầu chỉ một người có toàn quyền.

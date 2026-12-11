@@ -1,0 +1,214 @@
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo SGK, hai công việc chính khi làm việc với một CSDL là
+*A. cập nhật và truy xuất dữ liệu.
+B. tạo bảng và xoá bảng.
+C. in và sao chép dữ liệu.
+D. cài đặt và gỡ bỏ phần mềm.
+Lời giải: Cập nhật (thêm, sửa, xoá) và truy xuất (xem, sắp xếp, tìm kiếm, truy vấn) dữ liệu là hai công việc chính.
+
+Câu 2. Cập nhật dữ liệu một bảng gồm những công việc nào?
+A. Sao lưu và phục hồi dữ liệu.
+B. Sắp xếp, lọc, tìm kiếm.
+*C. Thêm mới, chỉnh sửa, xoá dữ liệu.
+D. Tạo bảng, khai báo khoá, lưu bảng.
+Lời giải: Thêm, sửa, xoá là cập nhật; sắp xếp, lọc, tìm kiếm là truy xuất.
+
+Câu 3. Để thêm một dòng dữ liệu vào bảng nhacsi trong HeidiSQL, em chọn bảng nhacsi rồi
+A. nháy chuột phải vào tên bảng chọn Tạo mới → Table.
+B. vào thẻ Foreign keys chọn Thêm mới.
+C. vào thẻ Truy vấn, nháy chuột phải chọn Xoá hàng.
+*D. vào thẻ Dữ liệu, nháy chuột phải lên vùng dữ liệu chọn Chèn hàng.
+Lời giải: Thêm dòng: thẻ Dữ liệu → nháy chuột phải → Chèn hàng, sau đó nháy đúp vào từng ô để nhập.
+
+Câu 4. Trên thẻ Dữ liệu, phím tắt để chèn một hàng mới là
+*A. Insert.
+B. F9.
+C. Ctrl+Delete.
+D. Esc.
+Lời giải: Insert chèn hàng; Ctrl+Delete xoá hàng đã chọn; F9 thực hiện truy vấn ở thẻ Truy vấn.
+
+Câu 5. Muốn sửa tên một nhạc sĩ trên lưới dữ liệu, em
+A. nháy chuột phải chọn Quick Filter.
+*B. nháy đúp chuột vào ô cần sửa, sửa hoặc nhập lại dữ liệu mới.
+C. nháy vào tên trường tenNhacsi.
+D. xoá cả dòng rồi nhập lại.
+Lời giải: Nháy đúp vào ô để vào chế độ sửa; nháy vào tên trường chỉ để sắp xếp.
+
+Câu 6. Để xoá một dòng dữ liệu trên thẻ Dữ liệu, em chọn dòng muốn xoá rồi
+A. chọn Dọn dẹp và Lọc.
+B. nháy đúp vào dòng đó.
+*C. nháy chuột phải và chọn Xoá hàng.
+D. nhấn phím Insert.
+Lời giải: Chọn (đánh dấu) dòng, nháy chuột phải → Xoá hàng (hoặc Ctrl+Delete), rồi xác nhận.
+
+Câu 7. Khi thêm một nhạc sĩ mới vào bảng nhacsi, có thể để trống ô idNhacsi vì
+A. ô trống sẽ được hiểu là số 0.
+B. idNhacsi không phải là khoá chính.
+C. HeidiSQL không cho nhập số vào ô này.
+*D. idNhacsi được khai báo tự tăng (AUTO_INCREMENT), hệ quản trị tự điền giá trị.
+Lời giải: Trường tự tăng được hệ quản trị tự điền số tiếp theo khi thêm dòng mới.
+
+Câu 8. Muốn xem toàn bộ dữ liệu của bảng casi (truy xuất đơn giản), em
+*A. chọn bảng casi rồi chọn thẻ Dữ liệu.
+B. chọn bảng casi rồi chọn Create new index.
+C. nháy chuột phải vào bảng casi chọn Xoá.
+D. vào thẻ Foreign keys của bảng casi.
+Lời giải: Thẻ Dữ liệu hiển thị các dòng dữ liệu của bảng đang chọn.
+
+Câu 9. Trên thẻ Dữ liệu, muốn sắp xếp danh sách theo một trường, em
+A. gõ tên trường vào ô đầu tiên.
+*B. nháy chuột vào tên trường đó ở hàng tiêu đề.
+C. nháy đúp vào một ô bất kì của trường.
+D. chọn Chèn hàng.
+Lời giải: Nháy vào tên trường ở hàng tiêu đề để sắp xếp theo trường đó; nháy tiếp để đổi chiều.
+
+Câu 10. Mũi tên chỉ lên cạnh tên trường trên thẻ Dữ liệu cho biết dữ liệu đang được sắp xếp
+A. ngẫu nhiên.
+B. theo thứ tự nhập.
+*C. tăng dần theo trường đó.
+D. giảm dần theo trường đó.
+Lời giải: Mũi tên đưa lên: tăng dần; mũi tên chỉ xuống: giảm dần.
+
+Câu 11. Trên thẻ Dữ liệu, lệnh dùng để tìm kiếm, lọc ra các dòng thoả mãn một điều kiện là
+A. Create new index.
+B. Chèn hàng.
+C. Xoá hàng.
+*D. Quick Filter.
+Lời giải: Nháy chuột phải vào vùng dữ liệu cần tìm → Quick Filter → nhập hoặc chọn điều kiện.
+
+Câu 12. Sau khi lọc bằng Quick Filter, muốn xoá bộ lọc để hiện lại toàn bộ dữ liệu, em chọn
+*A. Dọn dẹp và Lọc.
+B. Lưu.
+C. Thực hiện truy vấn.
+D. Xoá hàng.
+Lời giải: Lệnh Dọn dẹp và Lọc xoá điều kiện lọc; Xoá hàng thì xoá dữ liệu thật trong bảng.
+
+Câu 13. Trong HeidiSQL, câu truy vấn SQL được nhập và thực hiện ở
+A. thẻ Dữ liệu.
+*B. thẻ Truy vấn.
+C. thẻ Foreign keys.
+D. hộp thoại tạo CSDL.
+Lời giải: Chọn CSDL, vào thẻ Truy vấn, nhập câu truy vấn rồi chọn Thực hiện truy vấn (F9).
+
+Câu 14. Trong câu truy vấn SELECT, mệnh đề dùng để sắp xếp kết quả là
+A. WHERE.
+B. FROM.
+*C. ORDER BY.
+D. LIKE.
+Lời giải: ORDER BY trường [ASC | DESC] sắp xếp kết quả theo trường đó.
+
+Câu 15. Trong mệnh đề ORDER BY, từ khoá DESC có nghĩa là sắp xếp
+A. theo bảng chữ cái của tên bảng.
+B. ngẫu nhiên.
+C. tăng dần.
+*D. giảm dần.
+Lời giải: DESC (Descending): giảm dần; ASC (Ascending): tăng dần, là mặc định.
+
+Câu 16. Trong câu `SELECT * FROM casi;`, dấu * có nghĩa là
+A. nhân các giá trị với nhau.
+*B. lấy tất cả các trường của bảng.
+C. lấy dòng đầu tiên của bảng.
+D. lấy các dòng có giá trị khác rỗng.
+Lời giải: Dấu * thay cho danh sách tất cả các trường của bảng.
+
+Câu 17. Khi làm việc với nhiều CSDL, cách viết `mymusic.nhacsi` trong mệnh đề FROM có nghĩa là
+*A. bảng nhacsi của CSDL mymusic.
+B. bảng mymusic của CSDL nhacsi.
+C. ghép hai bảng mymusic và nhacsi.
+D. trường mymusic của bảng nhacsi.
+Lời giải: Viết tên CSDL.tên bảng để chỉ rõ bảng thuộc CSDL nào.
+
+Câu 18. Điều kiện `tenNhacsi LIKE 'P%'` chọn ra các nhạc sĩ có tên
+A. có đúng hai kí tự.
+*B. bắt đầu bằng chữ P.
+C. kết thúc bằng chữ P.
+D. đúng bằng “P%”.
+Lời giải: Trong LIKE, % thay cho một dãy kí tự bất kì, nên 'P%' là bắt đầu bằng P.
+
+Câu 19. Bảng nhacsi có 7 dòng: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ, 5 Nguyễn Văn Tí, 6 Phan Nhân, 7 Phan Huỳnh Điểu. Câu `SELECT * FROM nhacsi WHERE idNhacsi > 5;` cho kết quả gồm
+A. 5 dòng, từ Đỗ Nhuận đến Nguyễn Văn Tí.
+B. 3 dòng: Nguyễn Văn Tí, Phan Nhân, Phan Huỳnh Điểu.
+*C. 2 dòng: Phan Nhân, Phan Huỳnh Điểu.
+D. 1 dòng: Phan Huỳnh Điểu.
+Lời giải: idNhacsi > 5 chỉ có mã 6 và 7. Mã 5 không thoả vì 5 > 5 sai.
+
+Câu 20. Bảng nhacsi có 7 dòng: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ, 5 Nguyễn Văn Tí, 6 Phan Nhân, 7 Phan Huỳnh Điểu. Câu truy vấn sau cho kết quả gì?
+```sql
+SELECT * FROM nhacsi
+WHERE tenNhacsi LIKE 'P%' AND (idNhacsi = 1 OR idNhacsi = 2);
+```
+A. Hai dòng Phan Nhân và Phan Huỳnh Điểu.
+B. Hai dòng Đỗ Nhuận và Văn Cao.
+C. Bốn dòng.
+*D. Không có dòng nào.
+Lời giải: Phải vừa có tên bắt đầu bằng P, vừa có mã 1 hoặc 2. Mã 1 (Đỗ Nhuận), mã 2 (Văn Cao) không bắt đầu bằng P nên không có dòng nào.
+
+Câu 21. Câu truy vấn nào đưa ra danh sách các ca sĩ có tên bắt đầu bằng chữ T?
+*A. `SELECT * FROM casi WHERE tenCasi LIKE 'T%';`
+B. `SELECT * FROM casi WHERE tenCasi LIKE '%T';`
+C. `SELECT * FROM casi ORDER BY 'T%';`
+D. `SELECT * FROM casi WHERE tenCasi = 'T%';`
+Lời giải: Tìm theo mẫu phải dùng LIKE; 'T%' là bắt đầu bằng T. Dấu = so sánh đúng nguyên chuỗi “T%”; '%T' là kết thúc bằng T.
+
+Câu 22. Câu truy vấn nào đưa ra tên các nhạc sĩ xếp theo mã giảm dần?
+A. `SELECT tenNhacsi FROM nhacsi ORDER BY tenNhacsi DESC;`
+*B. `SELECT tenNhacsi FROM nhacsi ORDER BY idNhacsi DESC;`
+C. `SELECT tenNhacsi FROM nhacsi WHERE idNhacsi DESC;`
+D. `SELECT tenNhacsi FROM nhacsi ORDER BY idNhacsi ASC;`
+Lời giải: Sắp xếp theo mã thì ORDER BY idNhacsi; giảm dần dùng DESC. DESC không đặt sau WHERE.
+
+Câu 23. Bảng nhacsi có 7 dòng: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ, 5 Nguyễn Văn Tí, 6 Phan Nhân, 7 Phan Huỳnh Điểu. Câu truy vấn sau cho kết quả theo thứ tự nào?
+```sql
+SELECT tenNhacsi FROM nhacsi
+WHERE idNhacsi >= 2 AND idNhacsi <= 4
+ORDER BY idNhacsi DESC;
+```
+A. Nguyễn Văn Tí, Nguyễn Tài Tuệ, Hoàng Việt.
+B. Văn Cao, Hoàng Việt, Nguyễn Tài Tuệ.
+*C. Nguyễn Tài Tuệ, Hoàng Việt, Văn Cao.
+D. Hoàng Việt, Nguyễn Tài Tuệ, Văn Cao.
+Lời giải: Lấy các mã 2, 3, 4 rồi xếp giảm dần: 4 Nguyễn Tài Tuệ, 3 Hoàng Việt, 2 Văn Cao.
+
+Câu 24. Bảng nhacsi có 4 dòng với mã 1, 2, 3, 4 (idNhacsi tự tăng). Bạn Hùng chèn một dòng nháp (được mã 5), xoá dòng nháp đó, rồi thêm nhạc sĩ Nguyễn Văn Tí và để trống ô idNhacsi. Nguyễn Văn Tí nhận mã
+A. 0.
+B. 4.
+C. 5.
+*D. 6.
+Lời giải: Mã tự tăng không dùng lại số đã xoá (5) mà lấy số tiếp theo là 6.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bảng casi (idCasi tự tăng, khoá chính; tenCasi) có 5 dòng: 1 Trần Khánh, 2 Lê Dung, 3 Tân Nhàn, 4 Quốc Hương, 5 Doãn Tần. Bạn Mai thực hiện cập nhật bảng này trên thẻ Dữ liệu.
+a) Muốn thêm ca sĩ mới, Mai nháy chuột phải lên vùng dữ liệu và chọn Chèn hàng. (Đ)
+b) Muốn sửa tên Tân Nhàn, Mai nháy đúp vào ô chứa Tân Nhàn rồi sửa. (Đ)
+c) Sau khi xoá một dòng, Mai nhấn Ctrl+Z là lấy lại được dòng đó. (S)
+d) Nếu Mai gõ số 2 vào ô idCasi của dòng mới thì hệ quản trị báo lỗi trùng khoá chính. (Đ)
+Lời giải: a), b) Đúng thao tác. c) Xoá hàng được ghi ngay vào CSDL, không hoàn tác bằng Ctrl+Z. d) Đã có ca sĩ mã 2, khoá chính không được trùng.
+
+Câu 2. Bảng nhacsi có 7 dòng: 1 Đỗ Nhuận, 2 Văn Cao, 3 Hoàng Việt, 4 Nguyễn Tài Tuệ, 5 Nguyễn Văn Tí, 6 Phan Nhân, 7 Phan Huỳnh Điểu. Cho câu truy vấn:
+```sql
+SELECT idNhacsi, tenNhacsi
+FROM nhacsi
+WHERE tenNhacsi LIKE 'P%'
+ORDER BY tenNhacsi;
+```
+a) Kết quả gồm 2 dòng. (Đ)
+b) Dòng đầu tiên của kết quả là Phan Nhân. (S)
+c) Nếu bỏ dòng ORDER BY tenNhacsi thì kết quả vẫn gồm đúng hai nhạc sĩ đó. (Đ)
+d) Nếu thay LIKE bằng dấu = thì kết quả không thay đổi. (S)
+Lời giải: a) Phan Nhân và Phan Huỳnh Điểu. b) Sắp xếp theo tên: “Phan Huỳnh Điểu” đứng trước “Phan Nhân” (H trước N). c) ORDER BY chỉ đổi thứ tự, không đổi các dòng được chọn. d) tenNhacsi = 'P%' tìm tên đúng bằng “P%”, không có dòng nào.
+
+Câu 3. Bảng casi có 5 dòng: 1 Trần Khánh, 2 Lê Dung, 3 Tân Nhàn, 4 Quốc Hương, 5 Doãn Tần.
+a) `SELECT * FROM casi WHERE idCasi > 3;` cho kết quả 2 dòng. (Đ)
+b) `SELECT * FROM casi WHERE tenCasi IN ('Lê Dung', 'Doãn Tần');` cho kết quả 2 dòng. (Đ)
+c) `SELECT tenCasi FROM casi ORDER BY idCasi DESC;` có dòng đầu tiên là Trần Khánh. (S)
+d) `SELECT * FROM casi WHERE tenCasi LIKE '%Khánh';` cho kết quả là ca sĩ Trần Khánh. (Đ)
+Lời giải: a) Mã 4, 5. b) Lê Dung và Doãn Tần đều có trong bảng. c) Mã giảm dần nên dòng đầu là mã 5, Doãn Tần. d) '%Khánh' là kết thúc bằng “Khánh”.
+
+Câu 4. Bạn Tuấn tìm hiểu cách truy xuất dữ liệu bảng nhacsi trên thẻ Dữ liệu của HeidiSQL.
+a) Quick Filter tạo ra một điều kiện lọc có tác dụng giống mệnh đề WHERE của câu truy vấn. (Đ)
+b) Lọc bằng Quick Filter làm xoá vĩnh viễn các dòng không thoả mãn điều kiện khỏi bảng. (S)
+c) Nháy vào tên trường tenNhacsi rồi nháy thêm lần nữa thì chiều sắp xếp được đổi lại. (Đ)
+d) Sắp xếp trên thẻ Dữ liệu làm thay đổi giá trị idNhacsi của các nhạc sĩ. (S)
+Lời giải: a) Đúng. b) Lọc chỉ ẩn bớt dòng khi hiển thị; chọn Dọn dẹp và Lọc là thấy lại đủ dữ liệu. c) Đúng. d) Sắp xếp chỉ thay đổi thứ tự hiển thị, không sửa dữ liệu.

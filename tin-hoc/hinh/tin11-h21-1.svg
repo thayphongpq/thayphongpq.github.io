@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+<title>Mô phỏng thẻ Dữ liệu của bảng nhacsi trong HeidiSQL: bên trái là cây CSDL mymusic với bốn bảng, bên phải là lưới dữ liệu bốn dòng, tiêu đề cột tenNhacsi có mũi tên sắp xếp; bảng chọn khi nháy chuột phải gồm Chèn hàng, Xoá hàng, Quick Filter, Dọn dẹp và Lọc</title>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<rect x="6" y="6" width="508" height="288" fill="#fff" stroke="#7b8794"/>
+<!-- cây CSDL -->
+<rect x="6" y="6" width="124" height="288" fill="#f4f7f9" stroke="#7b8794"/>
+<g font-size="12" fill="#17283b">
+  <text x="14" y="26" font-weight="700">▾ mymusic</text>
+  <text x="30" y="48">▦ bannhac</text><text x="30" y="68">▦ banthuam</text><text x="30" y="88">▦ casi</text>
+  <rect x="24" y="94" width="96" height="20" fill="#cfe3f3"/><text x="30" y="108" font-weight="700">▦ nhacsi</text>
+</g>
+<!-- thẻ -->
+<g font-size="12" fill="#17283b">
+  <rect x="138" y="12" width="70" height="22" fill="#eef1f4" stroke="#b9c7cf"/><text x="173" y="27" text-anchor="middle">Truy vấn</text>
+  <rect x="208" y="12" width="70" height="22" fill="#fff" stroke="#1f6f8b" stroke-width="1.5"/><text x="243" y="27" text-anchor="middle" font-weight="700">Dữ liệu</text>
+</g>
+<text x="290" y="27" font-size="12" fill="#5b6b78">mymusic.nhacsi: 4 hàng</text>
+<!-- lưới -->
+<rect x="138" y="40" width="300" height="22" fill="#dfe9ef" stroke="#b9c7cf"/>
+<line x1="218" y1="40" x2="218" y2="172" stroke="#b9c7cf"/>
+<g font-size="12" font-weight="700" fill="#17283b"><text x="144" y="56">idNhacsi</text><text x="224" y="56">tenNhacsi</text></g>
+<path d="M418 56 L424 46 L430 56 Z" fill="#1f6f8b"/>
+<g stroke="#e1e7eb"><line x1="138" y1="84" x2="438" y2="84"/><line x1="138" y1="106" x2="438" y2="106"/><line x1="138" y1="128" x2="438" y2="128"/><line x1="138" y1="150" x2="438" y2="150"/><line x1="138" y1="172" x2="438" y2="172"/></g>
+<g font-size="12" fill="#17283b">
+  <text x="144" y="78">1</text><text x="224" y="78">Đỗ Nhuận</text>
+  <text x="144" y="100">2</text><text x="224" y="100">Văn Cao</text>
+  <text x="144" y="122">3</text><text x="224" y="122">Hoàng Việt</text>
+  <text x="144" y="144">4</text><text x="224" y="144">Nguyễn Tài Tuệ</text>
+</g>
+<rect x="138" y="150" width="300" height="22" fill="#fff7d6" stroke="#e0b84a"/>
+<g font-size="12" fill="#8a6d1a"><text x="144" y="166">(tự tăng)</text><text x="224" y="166">|</text></g>
+<!-- bảng chọn chuột phải -->
+<rect x="300" y="112" width="190" height="112" fill="#fff" stroke="#55606b"/>
+<g font-size="12" fill="#17283b">
+  <rect x="301" y="113" width="188" height="22" fill="#cfe3f3"/>
+  <text x="310" y="128">Chèn hàng</text><text x="482" y="128" text-anchor="end" fill="#5b6b78">Ins</text>
+  <text x="310" y="152">Xoá hàng</text><text x="482" y="152" text-anchor="end" fill="#5b6b78">Ctrl+Del</text>
+  <line x1="304" y1="162" x2="486" y2="162" stroke="#d5dbe0"/>
+  <text x="310" y="180">Quick Filter</text><text x="482" y="180" text-anchor="end">▸</text>
+  <text x="310" y="204">Dọn dẹp và Lọc</text>
+</g>
+<!-- chú thích -->
+<g font-size="12" fill="#17283b">
+  <text x="138" y="242"><tspan fill="#1f6f8b" font-weight="700">▲</tspan> Nháy vào tên trường để sắp xếp (▲ tăng dần, ▼ giảm dần).</text>
+  <text x="138" y="262">Nháy chuột phải vào vùng dữ liệu để hiện bảng chọn.</text>
+  <text x="138" y="282">Nháy đúp vào một ô để nhập hoặc sửa dữ liệu.</text>
+</g>
+</svg>
