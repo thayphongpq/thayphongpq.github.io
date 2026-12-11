@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="Segoe UI, Arial, sans-serif">
+<rect width="820" height="300" fill="#fbf8f1"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker></defs>
+<rect x="10" y="10" width="390" height="280" rx="16" fill="#fff" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="420" y="10" width="390" height="280" rx="16" fill="#e3f4f2" stroke="#0b7a75" stroke-width="2" stroke-dasharray="8 5"/>
+<g text-anchor="middle" font-weight="700" fill="#14263a" font-size="18">
+<text x="205" y="40">Real world · Thế giới thực</text>
+<text x="615" y="40">Virtual world · Thế giới số</text>
+</g>
+<!-- xe -->
+<path d="M120 190 l25 -38 h90 l30 38 h25 a8 8 0 0 1 8 8 v22 h-210 v-22 a8 8 0 0 1 8 -8 z" fill="#0b7a75"/>
+<rect x="152" y="160" width="36" height="26" rx="3" fill="#cdeeea"/><rect x="196" y="160" width="36" height="26" rx="3" fill="#cdeeea"/>
+<circle cx="150" cy="222" r="17" fill="#14263a"/><circle cx="270" cy="222" r="17" fill="#14263a"/>
+<circle cx="150" cy="222" r="6" fill="#ccc"/><circle cx="270" cy="222" r="6" fill="#ccc"/>
+<g fill="none" stroke="#ff8a3d" stroke-width="3" stroke-linecap="round">
+<path d="M300 175 q14 15 0 30"/><path d="M312 165 q24 25 0 50"/><path d="M108 175 q-14 15 0 30"/><path d="M96 165 q-24 25 0 50"/>
+</g>
+<text x="205" y="80" text-anchor="middle" font-size="15" fill="#14263a">Signs, vehicles, road, obstacles</text>
+<text x="205" y="100" text-anchor="middle" font-size="14" fill="#555">Biển báo, xe khác, đường, chướng ngại vật</text>
+<text x="205" y="268" text-anchor="middle" font-size="15" fill="#14263a">④ The car acts · Xe thực hiện</text>
+<!-- máy tính -->
+<rect x="540" y="120" width="150" height="80" rx="10" fill="#14263a"/>
+<text x="615" y="155" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">② Compute</text>
+<text x="615" y="178" text-anchor="middle" font-size="13" fill="#cdeeea">best speed &amp; direction</text>
+<text x="615" y="235" text-anchor="middle" font-size="14" fill="#555">Tính tốc độ, hướng đi tối ưu</text>
+<g stroke="#0b7a75" stroke-width="3" fill="none" marker-end="url(#m)">
+<path d="M320 120 C 420 80, 470 90, 535 140"/>
+<path d="M535 185 C 470 250, 400 250, 320 215"/>
+</g>
+<text x="440" y="62" text-anchor="middle" font-size="14" fill="#14263a">① Sensors send data</text>
+<text x="440" y="78" text-anchor="middle" font-size="13" fill="#555">Cảm biến gửi dữ liệu</text>
+<text x="430" y="262" text-anchor="middle" font-size="14" fill="#14263a">③ Send the decision</text>
+<text x="430" y="280" text-anchor="middle" font-size="13" fill="#555">Gửi quyết định</text>
+</svg>

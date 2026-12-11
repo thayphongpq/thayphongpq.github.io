@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 270" width="800" height="270" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="270" fill="#fbf8f1"/>
+<g fill="#fff" stroke="#c9d6d4" stroke-width="2">
+<rect x="15" y="15" width="180" height="240" rx="14"/>
+<rect x="215" y="15" width="180" height="240" rx="14"/>
+<rect x="415" y="15" width="180" height="240" rx="14"/>
+<rect x="615" y="15" width="180" height="240" rx="14"/>
+</g>
+<!-- a) đồng hồ lịch vạn niên -->
+<rect x="45" y="45" width="120" height="100" rx="8" fill="#14263a"/>
+<text x="105" y="88" text-anchor="middle" font-size="30" font-weight="700" fill="#ff6b5e">10:25</text>
+<text x="105" y="112" text-anchor="middle" font-size="13" fill="#9fe3a8">MON 14/09</text>
+<text x="105" y="132" text-anchor="middle" font-size="13" fill="#ffd166">28°C</text>
+<!-- b) điện thoại -->
+<rect x="270" y="38" width="70" height="120" rx="12" fill="#14263a"/>
+<rect x="277" y="50" width="56" height="92" rx="4" fill="#5ec4bd"/>
+<circle cx="305" cy="150" r="4" fill="#fff"/>
+<path d="M352 60 q12 12 0 24 M362 52 q20 20 0 40" fill="none" stroke="#0b7a75" stroke-width="3" stroke-linecap="round"/>
+<!-- c) camera Internet -->
+<path d="M455 70 h80 a10 10 0 0 1 10 10 v30 a10 10 0 0 1 -10 10 h-80 z" fill="#e8eeed" stroke="#14263a" stroke-width="3"/>
+<circle cx="520" cy="95" r="14" fill="#14263a"/><circle cx="520" cy="95" r="6" fill="#5ec4bd"/>
+<rect x="470" y="120" width="10" height="28" fill="#14263a"/><rect x="450" y="148" width="50" height="8" rx="3" fill="#14263a"/>
+<path d="M555 52 q12 12 0 24 M565 44 q20 20 0 40" fill="none" stroke="#0b7a75" stroke-width="3" stroke-linecap="round"/>
+<!-- d) máy ảnh số -->
+<rect x="650" y="68" width="110" height="74" rx="10" fill="#14263a"/>
+<rect x="665" y="58" width="30" height="14" rx="3" fill="#14263a"/>
+<circle cx="705" cy="105" r="26" fill="#e8eeed"/><circle cx="705" cy="105" r="14" fill="#14263a"/>
+<circle cx="745" cy="80" r="4" fill="#ffd166"/>
+<g text-anchor="middle" fill="#14263a">
+<text x="105" y="190" font-size="17" font-weight="700">a) Calendar clock</text>
+<text x="105" y="214" font-size="15" fill="#555">Đồng hồ lịch vạn niên</text>
+<text x="305" y="190" font-size="17" font-weight="700">b) Mobile phone</text>
+<text x="305" y="214" font-size="15" fill="#555">Điện thoại di động</text>
+<text x="505" y="190" font-size="17" font-weight="700">c) Internet camera</text>
+<text x="505" y="214" font-size="15" fill="#555">Camera kết nối Internet</text>
+<text x="705" y="190" font-size="17" font-weight="700">d) Digital camera</text>
+<text x="705" y="214" font-size="15" fill="#555">Máy ảnh số</text>
+</g>
+</svg>

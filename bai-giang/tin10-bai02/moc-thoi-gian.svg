@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" font-family="Segoe UI, Arial, sans-serif">
+<rect width="840" height="240" fill="#fbf8f1"/>
+<line x1="30" y1="120" x2="815" y2="120" stroke="#14263a" stroke-width="4" stroke-linecap="round"/>
+<g fill="#0b7a75" stroke="#fff" stroke-width="3">
+<circle cx="80" cy="120" r="11"/><circle cx="215" cy="120" r="11"/><circle cx="350" cy="120" r="11"/><circle cx="485" cy="120" r="11"/><circle cx="620" cy="120" r="11"/><circle cx="755" cy="120" r="11"/>
+</g>
+<g text-anchor="middle" fill="#14263a">
+<text x="80" y="92" font-size="22" font-weight="800">1957</text>
+<text x="80" y="158" font-size="16" font-weight="700">FORTRAN</text>
+<text x="80" y="178" font-size="13" fill="#555">first high-level</text>
+<text x="80" y="194" font-size="13" fill="#555">language</text>
+<text x="80" y="212" font-size="13" fill="#555">NNLT bậc cao đầu tiên</text>
+<text x="215" y="92" font-size="22" font-weight="800">1964</text>
+<text x="215" y="158" font-size="16" font-weight="700">OS/360</text>
+<text x="215" y="178" font-size="13" fill="#555">operating system</text>
+<text x="215" y="194" font-size="13" fill="#555">(IBM/360)</text>
+<text x="215" y="212" font-size="13" fill="#555">Hệ điều hành</text>
+<text x="350" y="92" font-size="20" font-weight="800">late 1960s</text>
+<text x="350" y="158" font-size="16" font-weight="700">First DBMS</text>
+<text x="350" y="178" font-size="13" fill="#555">database management</text>
+<text x="350" y="194" font-size="13" fill="#555">system</text>
+<text x="350" y="212" font-size="13" fill="#555">Hệ QTCSDL đầu tiên</text>
+<text x="485" y="92" font-size="20" font-weight="800">after 1970</text>
+<text x="485" y="158" font-size="16" font-weight="700">Table DBMS</text>
+<text x="485" y="178" font-size="13" fill="#555">data in tables</text>
+<text x="485" y="194" font-size="13" fill="#555">(Oracle, MySQL…)</text>
+<text x="485" y="212" font-size="13" fill="#555">Hệ QTCSDL dạng bảng</text>
+<text x="620" y="92" font-size="22" font-weight="800">1983</text>
+<text x="620" y="158" font-size="16" font-weight="700">TCP/IP</text>
+<text x="620" y="178" font-size="13" fill="#555">rules for the</text>
+<text x="620" y="194" font-size="13" fill="#555">global Internet</text>
+<text x="620" y="212" font-size="13" fill="#555">Giao thức Internet</text>
+<text x="755" y="92" font-size="20" font-weight="800">early 1990s</text>
+<text x="755" y="158" font-size="16" font-weight="700">World Wide Web</text>
+<text x="755" y="178" font-size="13" fill="#555">easy access</text>
+<text x="755" y="194" font-size="13" fill="#555">to the Internet</text>
+<text x="755" y="212" font-size="13" fill="#555">Phổ cập Internet</text>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="340" fill="#fbf8f1"/>
+<g stroke="#5ec4bd" stroke-width="3" stroke-dasharray="6 5">
+<line x1="400" y1="150" x2="120" y2="70"/><line x1="400" y1="150" x2="120" y2="230"/>
+<line x1="400" y1="150" x2="680" y2="70"/><line x1="400" y1="150" x2="680" y2="230"/>
+<line x1="400" y1="150" x2="400" y2="40"/><line x1="400" y1="150" x2="400" y2="260"/>
+</g>
+<path d="M330 175 a35 35 0 0 1 10 -68 a45 45 0 0 1 85 -8 a38 38 0 0 1 48 40 a28 28 0 0 1 -8 36 z" fill="#0b7a75"/>
+<text x="400" y="145" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Internet</text>
+<text x="400" y="166" text-anchor="middle" font-size="13" fill="#cdeeea">IoT</text>
+<g font-size="15" text-anchor="middle" fill="#14263a">
+<g><rect x="40" y="45" width="160" height="50" rx="10" fill="#fff" stroke="#c9d6d4" stroke-width="2"/><text x="120" y="66" font-weight="700">Smart camera</text><text x="120" y="85" font-size="13" fill="#555">Camera thông minh</text></g>
+<g><rect x="40" y="205" width="160" height="50" rx="10" fill="#fff" stroke="#c9d6d4" stroke-width="2"/><text x="120" y="226" font-weight="700">Smartphone</text><text x="120" y="245" font-size="13" fill="#555">Điện thoại thông minh</text></g>
+<g><rect x="600" y="45" width="160" height="50" rx="10" fill="#fff" stroke="#c9d6d4" stroke-width="2"/><text x="680" y="66" font-weight="700">Weather sensor</text><text x="680" y="85" font-size="13" fill="#555">Cảm biến thời tiết</text></g>
+<g><rect x="600" y="205" width="160" height="50" rx="10" fill="#fff" stroke="#c9d6d4" stroke-width="2"/><text x="680" y="226" font-weight="700">Factory robot</text><text x="680" y="245" font-size="13" fill="#555">Robot nhà máy</text></g>
+<g><rect x="320" y="10" width="160" height="40" rx="10" fill="#fff" stroke="#c9d6d4" stroke-width="2"/><text x="400" y="28" font-weight="700">Smartwatch</text><text x="400" y="44" font-size="12" fill="#555">Đồng hồ thông minh</text></g>
+<g><rect x="320" y="245" width="160" height="40" rx="10" fill="#fff" stroke="#c9d6d4" stroke-width="2"/><text x="400" y="263" font-weight="700">Self-driving car</text><text x="400" y="279" font-size="12" fill="#555">Xe tự hành</text></g>
+</g>
+<text x="400" y="310" text-anchor="middle" font-size="14" fill="#14263a">Collect and process information automatically, in real time, over a wide area</text>
+<text x="400" y="326" text-anchor="middle" font-size="13" fill="#555">Thu thập và xử lí thông tin tự động, tức thời, trên diện rộng</text>
+</svg>

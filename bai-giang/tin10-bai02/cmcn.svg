@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 250" width="820" height="250" font-family="Segoe UI, Arial, sans-serif">
+<rect width="820" height="250" fill="#fbf8f1"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker></defs>
+<g stroke="#0b7a75" stroke-width="3" marker-end="url(#m)">
+<line x1="190" y1="120" x2="215" y2="120"/><line x1="395" y1="120" x2="420" y2="120"/><line x1="600" y1="120" x2="625" y2="120"/>
+</g>
+<g stroke-width="2">
+<rect x="15" y="30" width="175" height="190" rx="14" fill="#fff" stroke="#c9d6d4"/>
+<rect x="220" y="30" width="175" height="190" rx="14" fill="#fff" stroke="#c9d6d4"/>
+<rect x="425" y="30" width="175" height="190" rx="14" fill="#fff" stroke="#c9d6d4"/>
+<rect x="630" y="30" width="175" height="190" rx="14" fill="#e3f4f2" stroke="#0b7a75"/>
+</g>
+<g text-anchor="middle">
+<text x="102" y="78" font-size="34" font-weight="800" fill="#8a6d3b">1.0</text>
+<text x="102" y="115" font-size="17" font-weight="700" fill="#14263a">Steam power</text>
+<text x="102" y="140" font-size="15" fill="#555">Máy hơi nước,</text>
+<text x="102" y="160" font-size="15" fill="#555">cơ khí hoá</text>
+<text x="102" y="198" font-size="13" fill="#777">late 18th century</text>
+<text x="307" y="78" font-size="34" font-weight="800" fill="#b5651d">2.0</text>
+<text x="307" y="115" font-size="17" font-weight="700" fill="#14263a">Electricity</text>
+<text x="307" y="140" font-size="15" fill="#555">Điện, sản xuất</text>
+<text x="307" y="160" font-size="15" fill="#555">hàng loạt</text>
+<text x="307" y="198" font-size="13" fill="#777">late 19th century</text>
+<text x="512" y="78" font-size="34" font-weight="800" fill="#2a6fb0">3.0</text>
+<text x="512" y="115" font-size="17" font-weight="700" fill="#14263a">Computers</text>
+<text x="512" y="140" font-size="15" fill="#555">Điện tử, máy tính,</text>
+<text x="512" y="160" font-size="15" fill="#555">tự động hoá</text>
+<text x="512" y="198" font-size="13" fill="#777">20th century</text>
+<text x="717" y="78" font-size="34" font-weight="800" fill="#0b7a75">4.0</text>
+<text x="717" y="115" font-size="17" font-weight="700" fill="#14263a">Digital &amp; smart</text>
+<text x="717" y="140" font-size="15" fill="#555">Công nghệ số, AI,</text>
+<text x="717" y="160" font-size="15" fill="#555">IoT, dữ liệu lớn</text>
+<text x="717" y="198" font-size="13" fill="#777">today · ngày nay</text>
+</g>
+</svg>

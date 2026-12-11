@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" font-family="Segoe UI, Arial, sans-serif">
+<title>Phép ghép hình trên hai hình tròn A (lớp dưới) và B (lớp trên): Union, Difference, Intersection, Exclusion</title>
+<rect width="600" height="220" fill="#fbf8f1"/>
+<text x="300" y="22" font-size="14" font-weight="600" fill="#6b7280" text-anchor="middle">Path menu · Bảng chọn Path</text>
+<circle cx="43" cy="88" r="34" fill="#17b39a" stroke="#17283b" stroke-width="1.5"/>
+<circle cx="77" cy="88" r="34" fill="#f07b3f" stroke="#17283b" stroke-width="1.5"/>
+<text x="31" y="94" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="89" y="94" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="70" y="155" font-size="13" font-weight="700" fill="#17283b" text-anchor="middle">A: bottom · B: top</text>
+<text x="60" y="174" font-size="13" font-weight="400" fill="#24475e" text-anchor="middle">A lớp dưới,</text>
+<text x="60" y="192" font-size="13" font-weight="400" fill="#24475e" text-anchor="middle">B lớp trên</text>
+<line x1="120" y1="36" x2="120" y2="215" stroke="#e5dfd2"/>
+<g fill="none" stroke="#9aa3ad" stroke-width="1.2" stroke-dasharray="4 3"><circle cx="163" cy="88" r="34"/><circle cx="197" cy="88" r="34"/></g>
+<path d="M180.0,58.6 A34,34 0 1,0 180.0,117.4 A34,34 0 1,0 180.0,58.6 Z" fill="#17b39a" stroke="#17283b" stroke-width="1.5"/>
+<text x="180" y="155" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">Union</text>
+<text x="180" y="174" font-size="13" font-weight="400" fill="#24475e" text-anchor="middle">Phép hợp</text>
+<text x="180" y="192" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="middle">Ctrl + +</text>
+<line x1="240" y1="36" x2="240" y2="215" stroke="#e5dfd2"/>
+<g fill="none" stroke="#9aa3ad" stroke-width="1.2" stroke-dasharray="4 3"><circle cx="283" cy="88" r="34"/><circle cx="317" cy="88" r="34"/></g>
+<path d="M300.0,58.6 A34,34 0 1,0 300.0,117.4 A34,34 0 0,1 300.0,58.6 Z" fill="#17b39a" stroke="#17283b" stroke-width="1.5"/>
+<text x="300" y="155" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">Difference</text>
+<text x="300" y="174" font-size="13" font-weight="400" fill="#24475e" text-anchor="middle">Phép hiệu (A − B)</text>
+<text x="300" y="192" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="middle">Ctrl + −</text>
+<line x1="360" y1="36" x2="360" y2="215" stroke="#e5dfd2"/>
+<g fill="none" stroke="#9aa3ad" stroke-width="1.2" stroke-dasharray="4 3"><circle cx="403" cy="88" r="34"/><circle cx="437" cy="88" r="34"/></g>
+<path d="M420.0,58.6 A34,34 0 0,1 420.0,117.4 A34,34 0 0,1 420.0,58.6 Z" fill="#17b39a" stroke="#17283b" stroke-width="1.5"/>
+<text x="420" y="155" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">Intersection</text>
+<text x="420" y="174" font-size="13" font-weight="400" fill="#24475e" text-anchor="middle">Phép giao</text>
+<text x="420" y="192" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="middle">Ctrl + *</text>
+<line x1="480" y1="36" x2="480" y2="215" stroke="#e5dfd2"/>
+<g fill="none" stroke="#9aa3ad" stroke-width="1.2" stroke-dasharray="4 3"><circle cx="523" cy="88" r="34"/><circle cx="557" cy="88" r="34"/></g>
+<path d="M557.0,88.0 A34,34 0 1,1 489.0,88.0 A34,34 0 1,1 557.0,88.0 Z M591.0,88.0 A34,34 0 1,1 523.0,88.0 A34,34 0 1,1 591.0,88.0 Z" fill-rule="evenodd" fill="#17b39a" stroke="#17283b" stroke-width="1.5"/>
+<text x="540" y="155" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">Exclusion</text>
+<text x="540" y="174" font-size="13" font-weight="400" fill="#24475e" text-anchor="middle">Phép hiệu đối xứng</text>
+<text x="540" y="192" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="middle">Ctrl + ^</text>
+</svg>

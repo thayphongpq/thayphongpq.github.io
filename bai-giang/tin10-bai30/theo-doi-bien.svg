@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" font-family="Segoe UI, Arial, sans-serif">
+  <title>Theo dõi giá trị m, n qua 5 lần dừng ở dòng 4 · Tracing m and n over 5 stops at line 4</title>
+  <rect x="1" y="1" width="758" height="268" rx="10" fill="#fbf8f1" stroke="#9aa5b1"/>
+  <text x="380" y="30" font-size="16" font-weight="bold" fill="#14263a" text-anchor="middle">Trace table · Bảng theo dõi (m = 20, n = 16)</text>
+  <g font-size="14" fill="#14263a">
+    <text x="20" y="78">Stop · Lần dừng</text>
+    <text x="20" y="126" font-family="Consolas, Menlo, monospace" font-size="16">m</text>
+    <text x="20" y="170" font-family="Consolas, Menlo, monospace" font-size="16">n</text>
+    <text x="20" y="214" font-family="Consolas, Menlo, monospace">m != n ?</text>
+  </g>
+  <g text-anchor="middle">
+    <g>
+      <rect x="160" y="52" width="106" height="186" rx="8" fill="#fff" stroke="#cbd5e1"/>
+      <text x="213" y="78" font-size="15" font-weight="bold" fill="#0b7a75">1</text>
+      <text x="213" y="127" font-size="20" font-family="Consolas, Menlo, monospace" fill="#14263a">20</text>
+      <text x="213" y="171" font-size="20" font-family="Consolas, Menlo, monospace" fill="#14263a">16</text>
+      <text x="213" y="214" font-size="14" fill="#047857">True</text>
+    </g>
+    <g>
+      <rect x="280" y="52" width="106" height="186" rx="8" fill="#fff" stroke="#cbd5e1"/>
+      <text x="333" y="78" font-size="15" font-weight="bold" fill="#0b7a75">2</text>
+      <rect x="303" y="104" width="60" height="32" rx="6" fill="#fef3c7"/>
+      <text x="333" y="127" font-size="20" font-family="Consolas, Menlo, monospace" fill="#b45309">4</text>
+      <text x="333" y="171" font-size="20" font-family="Consolas, Menlo, monospace" fill="#14263a">16</text>
+      <text x="333" y="214" font-size="14" fill="#047857">True</text>
+    </g>
+    <g>
+      <rect x="400" y="52" width="106" height="186" rx="8" fill="#fff" stroke="#cbd5e1"/>
+      <text x="453" y="78" font-size="15" font-weight="bold" fill="#0b7a75">3</text>
+      <text x="453" y="127" font-size="20" font-family="Consolas, Menlo, monospace" fill="#14263a">4</text>
+      <rect x="423" y="148" width="60" height="32" rx="6" fill="#fef3c7"/>
+      <text x="453" y="171" font-size="20" font-family="Consolas, Menlo, monospace" fill="#b45309">12</text>
+      <text x="453" y="214" font-size="14" fill="#047857">True</text>
+    </g>
+    <g>
+      <rect x="520" y="52" width="106" height="186" rx="8" fill="#fff" stroke="#cbd5e1"/>
+      <text x="573" y="78" font-size="15" font-weight="bold" fill="#0b7a75">4</text>
+      <text x="573" y="127" font-size="20" font-family="Consolas, Menlo, monospace" fill="#14263a">4</text>
+      <rect x="543" y="148" width="60" height="32" rx="6" fill="#fef3c7"/>
+      <text x="573" y="171" font-size="20" font-family="Consolas, Menlo, monospace" fill="#b45309">8</text>
+      <text x="573" y="214" font-size="14" fill="#047857">True</text>
+    </g>
+    <g>
+      <rect x="640" y="52" width="106" height="186" rx="8" fill="#e0f2f1" stroke="#0b7a75"/>
+      <text x="693" y="78" font-size="15" font-weight="bold" fill="#0b7a75">5</text>
+      <text x="693" y="127" font-size="20" font-family="Consolas, Menlo, monospace" fill="#14263a">4</text>
+      <rect x="663" y="148" width="60" height="32" rx="6" fill="#fef3c7"/>
+      <text x="693" y="171" font-size="20" font-family="Consolas, Menlo, monospace" fill="#b45309">4</text>
+      <text x="693" y="214" font-size="14" fill="#b91c1c">False → end</text>
+    </g>
+  </g>
+  <g stroke="#9aa5b1" stroke-width="2" fill="none">
+    <path d="M266 145 h12 m-5 -5 l5 5 l-5 5"/>
+    <path d="M386 145 h12 m-5 -5 l5 5 l-5 5"/>
+    <path d="M506 145 h12 m-5 -5 l5 5 l-5 5"/>
+    <path d="M626 145 h12 m-5 -5 l5 5 l-5 5"/>
+  </g>
+  <text x="380" y="258" font-size="13" fill="#475569" text-anchor="middle">Yellow = the value changed · Ô vàng = giá trị vừa thay đổi. Answer · Kết quả: m = 4</text>
+</svg>

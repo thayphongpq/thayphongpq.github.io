@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 560 250" width="560" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <title>try … except: catch an exception so the program does not stop · try … except: bắt lỗi ngoại lệ để chương trình không dừng</title>
+  <defs>
+    <marker id="mx" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f2d6b"/></marker>
+  </defs>
+  <rect width="560" height="250" fill="#fbf8f1"/>
+  <rect x="190" y="14" width="180" height="50" rx="8" fill="#27b6dc"/>
+  <text x="280" y="36" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" font-family="Consolas, monospace">try:</text>
+  <text x="280" y="55" font-size="12" fill="#fff" text-anchor="middle">run the commands · chạy các lệnh</text>
+  <line x1="240" y1="64" x2="130" y2="118" stroke="#1f2d6b" stroke-width="3" marker-end="url(#mx)"/>
+  <line x1="320" y1="64" x2="420" y2="118" stroke="#1f2d6b" stroke-width="3" marker-end="url(#mx)"/>
+  <text x="150" y="88" font-size="13" font-weight="700" fill="#0b7a75" text-anchor="middle">No error · Không lỗi</text>
+  <text x="410" y="88" font-size="13" font-weight="700" fill="#c4161c" text-anchor="middle">Error · Có lỗi</text>
+  <rect x="20" y="122" width="220" height="56" rx="8" fill="#dcf1ef" stroke="#0b7a75"/>
+  <text x="130" y="146" font-size="13" fill="#17283b" text-anchor="middle">Skip except</text>
+  <text x="130" y="166" font-size="12" fill="#5b6577" text-anchor="middle">Bỏ qua khối except</text>
+  <rect x="300" y="122" width="240" height="56" rx="8" fill="#fff1f0" stroke="#c4161c"/>
+  <text x="420" y="144" font-size="13" fill="#17283b" text-anchor="middle" font-family="Consolas, monospace">except ValueError:</text>
+  <text x="420" y="166" font-size="12" fill="#5b6577" text-anchor="middle">friendly message · báo lỗi dễ hiểu</text>
+  <line x1="130" y1="178" x2="250" y2="206" stroke="#1f2d6b" stroke-width="3" marker-end="url(#mx)"/>
+  <line x1="420" y1="178" x2="310" y2="206" stroke="#1f2d6b" stroke-width="3" marker-end="url(#mx)"/>
+  <rect x="170" y="206" width="220" height="38" rx="8" fill="#e3f2f8" stroke="#1f2d6b"/>
+  <text x="280" y="230" font-size="13" fill="#17283b" text-anchor="middle">The program goes on · Chương trình chạy tiếp</text>
+</svg>

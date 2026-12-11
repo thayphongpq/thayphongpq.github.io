@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0b7a75"/></marker>
+  <marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b45309"/></marker></defs>
+  <rect width="640" height="300" fill="#fbf8f1"/>
+  <!-- str -->
+  <rect x="235" y="20" width="170" height="70" rx="10" fill="#fff4e0" stroke="#b45309" stroke-width="2"/>
+  <text x="320" y="48" font-size="16" fill="#14263a" text-anchor="middle" font-weight="700" font-family="Consolas, monospace">str</text>
+  <text x="320" y="72" font-size="18" fill="#b45309" text-anchor="middle" font-family="Consolas, monospace">"123"</text>
+  <!-- int -->
+  <rect x="40" y="200" width="170" height="70" rx="10" fill="#e6f4f3" stroke="#0b7a75" stroke-width="2"/>
+  <text x="125" y="228" font-size="16" fill="#14263a" text-anchor="middle" font-weight="700" font-family="Consolas, monospace">int</text>
+  <text x="125" y="254" font-size="18" fill="#0b7a75" text-anchor="middle" font-family="Consolas, monospace">123</text>
+  <!-- float -->
+  <rect x="430" y="200" width="170" height="70" rx="10" fill="#e8eefb" stroke="#3b5bdb" stroke-width="2"/>
+  <text x="515" y="228" font-size="16" fill="#14263a" text-anchor="middle" font-weight="700" font-family="Consolas, monospace">float</text>
+  <text x="515" y="254" font-size="18" fill="#3b5bdb" text-anchor="middle" font-family="Consolas, monospace">123.0</text>
+  <!-- str -> int, int -> str -->
+  <line x1="250" y1="94" x2="150" y2="194" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="192" y="140" text-anchor="end" font-size="15" fill="#0b7a75" font-family="Consolas, monospace" font-weight="700">int()</text>
+  <line x1="185" y1="196" x2="282" y2="98" stroke="#b45309" stroke-width="2.5" marker-end="url(#d)"/>
+  <text x="236" y="170" font-size="15" fill="#b45309" font-family="Consolas, monospace" font-weight="700">str()</text>
+  <!-- str -> float, float -> str -->
+  <line x1="390" y1="94" x2="490" y2="194" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="440" y="132" font-size="15" fill="#0b7a75" font-family="Consolas, monospace" font-weight="700">float()</text>
+  <line x1="455" y1="196" x2="358" y2="98" stroke="#b45309" stroke-width="2.5" marker-end="url(#d)"/>
+  <text x="358" y="170" font-size="15" fill="#b45309" font-family="Consolas, monospace" font-weight="700">str()</text>
+  <!-- int <-> float -->
+  <line x1="214" y1="226" x2="424" y2="226" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="320" y="218" font-size="15" fill="#0b7a75" text-anchor="middle" font-family="Consolas, monospace" font-weight="700">float()</text>
+  <line x1="424" y1="250" x2="214" y2="250" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="320" y="270" font-size="15" fill="#0b7a75" text-anchor="middle" font-family="Consolas, monospace" font-weight="700">int()</text>
+  <text x="320" y="292" font-size="12" fill="#5b6b7d" text-anchor="middle">int(12.6) → 12: bỏ phần thập phân · drops the decimal part</text>
+</svg>

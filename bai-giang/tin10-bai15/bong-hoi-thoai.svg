@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 215" width="600" height="215" font-family="Segoe UI, Arial, sans-serif">
+<title>Vẽ bóng hội thoại: elip và tam giác, Union; chữ phải ở lớp trên bóng hội thoại mới thấy được</title>
+<rect width="600" height="215" fill="#fbf8f1"/>
+<line x1="150" y1="15" x2="150" y2="210" stroke="#e5dfd2"/>
+<line x1="300" y1="15" x2="300" y2="210" stroke="#e5dfd2"/>
+<line x1="450" y1="15" x2="450" y2="210" stroke="#e5dfd2"/>
+<g fill="none" stroke="#17283b" stroke-width="1.5"><ellipse cx="75" cy="70" rx="50" ry="30"/><polygon points="83.0,88.0 105.0,84.0 115.0,128.0"/></g>
+<text x="85" y="155" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">1. Ellipse + triangle</text>
+<text x="75" y="174" font-size="13" font-weight="400" fill="#24475e" text-anchor="middle">Elip + tam giác</text>
+<path d="M253.7,94.6 A50,30 0 1,0 220.6,99.9 L265.0,128.0 Z" fill="none" stroke="#17283b" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="225" y="155" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">2. Union</text>
+<text x="225" y="174" font-size="13" font-weight="400" fill="#24475e" text-anchor="middle">Phép hợp → một hình</text>
+<text x="225" y="192" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="middle">Ctrl + +</text>
+<path d="M403.7,94.6 A50,30 0 1,0 370.6,99.9 L415.0,128.0 Z" fill="#3cc1c8" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="375" y="66" font-size="14" font-weight="700" fill="#24475e" text-anchor="middle">Vào cửa</text>
+<text x="375" y="83" font-size="14" font-weight="700" fill="#24475e" text-anchor="middle">tự do</text>
+<text x="375" y="155" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">3. Text on top</text>
+<text x="375" y="174" font-size="13" font-weight="400" fill="#24475e" text-anchor="middle">Chữ ở lớp trên: thấy</text>
+<text x="375" y="192" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="middle">Object > Raise to Top</text>
+<text x="525" y="76" font-size="16" font-weight="700" fill="#24475e" text-anchor="middle">Giảm giá tới 70%</text>
+<path d="M553.7,94.6 A50,30 0 1,0 520.6,99.9 L565.0,128.0 Z" fill="#3cc1c8" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="525" y="155" font-size="14" font-weight="700" fill="#17283b" text-anchor="middle">Text under bubble</text>
+<text x="525" y="174" font-size="13" font-weight="400" fill="#24475e" text-anchor="middle">Chữ ở lớp dưới: bị che</text>
+<text x="525" y="192" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="middle">Object > Lower</text>
+</svg>

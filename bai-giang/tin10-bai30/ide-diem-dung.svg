@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Segoe UI, Arial, sans-serif">
+  <title>Mô phỏng phần mềm soạn thảo lập trình đang dừng ở điểm dừng dòng 4 · An IDE stopped at a breakpoint on line 4</title>
+  <rect x="1" y="1" width="758" height="398" rx="10" fill="#fbf8f1" stroke="#9aa5b1"/>
+  <rect x="1" y="1" width="758" height="34" rx="10" fill="#14263a"/>
+  <rect x="1" y="24" width="758" height="11" fill="#14263a"/>
+  <circle cx="22" cy="18" r="6" fill="#ef4444"/><circle cx="42" cy="18" r="6" fill="#f59e0b"/><circle cx="62" cy="18" r="6" fill="#10b981"/>
+  <text x="380" y="23" fill="#fff" font-size="15" text-anchor="middle">ucln.py – Debug mode · Chế độ gỡ lỗi</text>
+  <g font-size="13" text-anchor="middle">
+    <rect x="14" y="44" width="92" height="28" rx="6" fill="#0b7a75"/><text x="60" y="63" fill="#fff">▶ Debug</text>
+    <rect x="114" y="44" width="104" height="28" rx="6" fill="#e2e8f0" stroke="#9aa5b1"/><text x="166" y="63" fill="#14263a">Step Over</text>
+    <rect x="226" y="44" width="104" height="28" rx="6" fill="#e2e8f0" stroke="#9aa5b1"/><text x="278" y="63" fill="#14263a">Step Into</text>
+    <rect x="338" y="44" width="116" height="28" rx="6" fill="#e2e8f0" stroke="#9aa5b1"/><text x="396" y="63" fill="#14263a">Continue / Go</text>
+    <rect x="462" y="44" width="70" height="28" rx="6" fill="#fee2e2" stroke="#ef4444"/><text x="497" y="63" fill="#b91c1c">■ Stop</text>
+  </g>
+  <rect x="14" y="84" width="478" height="250" rx="6" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="14" y="84" width="40" height="250" rx="6" fill="#f1f5f9"/>
+  <rect x="54" y="181" width="438" height="26" fill="#fef3c7"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">
+    <g fill="#94a3b8" text-anchor="end">
+      <text x="46" y="106">1</text><text x="46" y="132">2</text><text x="46" y="158">3</text><text x="46" y="198">4</text>
+      <text x="46" y="224">5</text><text x="46" y="250">6</text><text x="46" y="276">7</text><text x="46" y="302">8</text><text x="46" y="328">9</text>
+    </g>
+    <text x="64" y="106" fill="#6b7280"># Tính ƯCLN của m, n</text>
+    <text x="64" y="132" fill="#14263a">m = int(input("Nhập số tự nhiên m: "))</text>
+    <text x="64" y="158" fill="#14263a">n = int(input("Nhập số tự nhiên n: "))</text>
+    <text x="64" y="198" fill="#14263a"><tspan fill="#7c3aed">while</tspan> m != n:</text>
+    <text x="64" y="224" fill="#14263a">    <tspan fill="#7c3aed">if</tspan> m &lt; n:</text>
+    <text x="64" y="250" fill="#14263a">        n = n - m</text>
+    <text x="64" y="276" fill="#14263a">    <tspan fill="#7c3aed">else</tspan>:</text>
+    <text x="64" y="302" fill="#14263a">        m = m - n</text>
+    <text x="64" y="328" fill="#14263a">print("Đáp số:", m)</text>
+  </g>
+  <circle cx="22" cy="194" r="7" fill="#dc2626"/>
+  <path d="M30 194 h14 l-5 -5 m5 5 l-5 5" stroke="#b45309" stroke-width="2.5" fill="none"/>
+  <rect x="506" y="84" width="240" height="160" rx="6" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="506" y="84" width="240" height="30" rx="6" fill="#e0f2f1"/>
+  <text x="518" y="104" font-size="14" font-weight="bold" fill="#0b7a75">Variables · Giá trị biến</text>
+  <g font-size="14" fill="#14263a">
+    <text x="522" y="138">Name</text><text x="640" y="138">Value</text>
+    <line x1="514" y1="146" x2="738" y2="146" stroke="#e2e8f0"/>
+    <text x="522" y="170" font-family="Consolas, Menlo, monospace">m</text><text x="640" y="170" font-family="Consolas, Menlo, monospace">20</text>
+    <text x="522" y="198" font-family="Consolas, Menlo, monospace">n</text><text x="640" y="198" font-family="Consolas, Menlo, monospace">16</text>
+  </g>
+  <rect x="506" y="256" width="240" height="78" rx="6" fill="#fff" stroke="#cbd5e1"/>
+  <text x="518" y="278" font-size="13" font-weight="bold" fill="#0b7a75">Shell</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="12" fill="#14263a">
+    <text x="518" y="300">Nhập số tự nhiên m: 20</text>
+    <text x="518" y="320">Nhập số tự nhiên n: 16</text>
+  </g>
+  <g font-size="13">
+    <circle cx="26" cy="362" r="7" fill="#dc2626"/>
+    <text x="40" y="367" fill="#14263a">Breakpoint · Điểm dừng (dòng 4)</text>
+    <rect x="290" y="354" width="24" height="16" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="322" y="367" fill="#14263a">Next line to run · Dòng sắp chạy</text>
+    <path d="M556 362 h18 l-5 -5 m5 5 l-5 5" stroke="#b45309" stroke-width="2.5" fill="none"/>
+    <text x="582" y="367" fill="#14263a">Paused · Đang tạm dừng</text>
+  </g>
+</svg>
