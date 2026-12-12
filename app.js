@@ -598,7 +598,7 @@
   }
   // Trang lớp: mục "Bài giảng" — mỗi bài một dòng: ▶ Vào dạy (bài giảng trình chiếu song ngữ), Tóm tắt, Trò chơi, Đề 1/2.
   // Lấy từ TAI_LIEU loai "Bài giảng song ngữ" / "Lý thuyết" ("Bài N. Tên ...") và đề "Bài N – Đề K. Tên" cùng số bài.
-  function mucBaiGiang(mon, lop, tlLop, de) {
+  function mucBaiGiang(mon, lop, tlLop, de, baiLop) {
     const bai = {};
     function lay(k) { return bai[k] || (bai[k] = { so: k, ten: "", day: "", tomTat: "", de: [] }); }
     tlLop.forEach(function (t) {
@@ -614,6 +614,10 @@
       const b = lay(Number(m[1]));
       b.de.push({ d: d, soDe: m[2] ? Number(m[2]) : 0 });
       if (!b.ten) b.ten = m[3];
+    });
+    if (mon === "Vật lý") (baiLop || []).forEach(function (x) { /* Vật lí: trang bài học bai/*.json làm nút Tóm tắt cho bài đã có */
+      const so = Number(x.soBai), b = bai[so];
+      if (b && x.tep && x.slug && !b.tomTat) b.tomTat = "#/bai/" + x.slug;
     });
     const so = Object.keys(bai).map(Number).sort(function (x, y) { return x - y; });
     if (!so.some(function (k) { return bai[k].day; })) return "";
@@ -638,7 +642,7 @@
     const muc = [];
     const baiLop = dsBai.filter(hop);
     let tlLop = dsTaiLieu.filter(hop);
-    const baiGiang = mucBaiGiang(mon, lop, tlLop, de.filter(function (d) { return !laThiThu(d); }));
+    const baiGiang = mucBaiGiang(mon, lop, tlLop, de.filter(function (d) { return !laThiThu(d); }), baiLop);
     if (baiGiang) {
       muc.push(["bai-giang", "Bài giảng", baiGiang]);
       tlLop = tlLop.filter(function (t) { return t.loai !== "Bài giảng song ngữ"; });

@@ -23,6 +23,7 @@
    - Bước 8 của PowerPoint (“lặp lại các bước … 2 lần nữa”) có lỗi gõ dãy số bước; slide ghi gọn “lặp lại bước 2 – 7 thêm 2 lần”. */
 window.BAI_GIANG = {
   ma: "vl10-bai22",
+  tomTat: "../#/bai/bai-22-thuc-hanh-tong-hop-luc",
   tieuDe: { vi: "Bài 22. Thực hành: Tổng hợp lực", en: "Lesson 22. Practical: Adding forces" },
 
   slides: [
@@ -629,6 +630,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["Return the equipment to the box.", "Cất dụng cụ vào hộp."]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["hand in", "/hænd ɪn/", "nộp"]],
       meo: "Tổng kết theo hai phần thí nghiệm của PowerPoint. Bài về nhà đã tính lại: 9 + 25 + 2·3·5·0,5 = 49 → F = 7 N."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 23. Năng lượng. Công cơ học.", en: "See you in Lesson 23. Energy. Mechanical work." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

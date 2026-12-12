@@ -20,6 +20,7 @@
    - Thời gian dừng có/không có túi khí (0,2 s; 0,01 s) theo trang bài học, là số liệu minh hoạ. */
 window.BAI_GIANG = {
   ma: "vl10-bai28",
+  tomTat: "../#/bai/bai-28-dong-luong",
   tieuDe: { vi: "Bài 28. Động lượng", en: "Lesson 28. Momentum" },
 
   slides: [
@@ -744,6 +745,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["conservation of momentum", "/ˌkɒnsəˈveɪʃn əv məˈmentəm/", "bảo toàn động lượng"]],
       meo: "Tóm tắt theo trang bài học. Bài về nhà đã tính lại: chiều dương là chiều bật ra: p₁ = 0,2 · (−15) = −3; p₂ = 0,2 · 10 = 2; Δp = 5 kg·m/s; F = 5 / 0,04 = 125 N. Trang bai/vl10-b28-dong-luong và các đề de/vl10-bai28-* để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 29. Định luật bảo toàn động lượng.", en: "See you in Lesson 29. Conservation of momentum." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

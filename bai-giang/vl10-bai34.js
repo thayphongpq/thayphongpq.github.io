@@ -24,6 +24,7 @@
    - Số liệu cảm biến ở hoạt động AI là số liệu minh hoạ. */
 window.BAI_GIANG = {
   ma: "vl10-bai34",
+  tomTat: "../#/bai/bai-34-khoi-luong-rieng-ap-suat-chat-long",
   tieuDe: { vi: "Bài 34. Khối lượng riêng. Áp suất chất lỏng", en: "Lesson 34. Density. Liquid pressure" },
 
   slides: [
@@ -765,6 +766,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Theo PowerPoint của thầy: “Củng cố” (3 ý: khối lượng riêng; áp lực và áp suất; áp suất chất lỏng) và “Nhiệm vụ về nhà” (nhiệm vụ 1, 2 – SGK tr. 135). Trang bai/vl10-b34-ap-suat-chat-long có câu tự kiểm tra để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở bài sau.", en: "See you in the next lesson." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

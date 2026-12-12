@@ -25,6 +25,7 @@
    - Bảng khảo sát vật rơi (slide 15) là SỐ LIỆU MINH HOẠ. Độ cao 40 m ở phiếu học tập 4 lấy theo lời giải PowerPoint (Hình 25.6). */
 window.BAI_GIANG = {
   ma: "vl10-bai25",
+  tomTat: "../#/bai/bai-25-dong-nang-the-nang",
   tieuDe: { vi: "Bài 25. Động năng, thế năng", en: "Lesson 25. Kinetic energy and potential energy" },
 
   slides: [
@@ -686,6 +687,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Tổng kết theo PowerPoint (khái niệm, công thức động năng, thế năng, liên hệ với công) và Phụ lục I. Bài ô tô đã tính lại: ½·1 200·(400 − 100) = 180 000 J. Trang bai/vl10-b25-dong-nang-the-nang có câu tự kiểm tra và đề luyện tập Bài 25 để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 26. Cơ năng và định luật bảo toàn cơ năng.", en: "See you in Lesson 26. Mechanical energy and its conservation." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

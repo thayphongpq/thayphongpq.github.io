@@ -25,6 +25,7 @@
    - Số liệu đo vị trí xe trong hoạt động AI dự báo (slide 16) là SỐ LIỆU MINH HOẠ. */
 window.BAI_GIANG = {
   ma: "vl10-bai09",
+  tomTat: "../#/bai/bai-9-chuyen-dong-thang-bien-doi-deu",
   tieuDe: { vi: "Bài 9. Chuyển động thẳng biến đổi đều", en: "Lesson 9. Uniformly accelerated linear motion" },
 
   slides: [
@@ -683,6 +684,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["free fall", "/friː fɔːl/", "rơi tự do"]],
       meo: "Theo PowerPoint của thầy, slide “Nội dung cần nắm” (I – IV) và nhiệm vụ “Học bài và làm bài tập trang 43 SGK; xem trước Bài 10”. Trang bai/vl10-chuyen-dong-bien-doi-deu và 3 đề luyện tập Bài 9 trên trang để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 10. Sự rơi tự do.", en: "See you in Lesson 10. Free fall." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

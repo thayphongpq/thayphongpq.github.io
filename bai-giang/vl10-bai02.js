@@ -22,6 +22,7 @@
    - Ampe kế ở Phiếu 5: giới hạn đo 3 A theo PowerPoint (Hình 2.5 SGK). */
 window.BAI_GIANG = {
   ma: "vl10-bai02",
+  tomTat: "../#/bai/bai-2-cac-quy-tac-an-toan-trong-phong-thuc-hanh-vat-li",
   tieuDe: { vi: "Bài 2. Các quy tắc an toàn trong phòng thực hành Vật lí", en: "Lesson 2. Safety rules in the physics laboratory" },
 
   slides: [
@@ -531,6 +532,13 @@ window.BAI_GIANG = {
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép"]],
       meo: "Phần thêm, dùng khi còn giờ hoặc đầu tiết sau (ôn bài cũ). Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 3. Thực hành tính sai số trong phép đo. Ghi kết quả đo.", en: "See you in Lesson 3. Practical: calculating measurement errors and recording results." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

@@ -25,6 +25,7 @@
      (mặt phẳng nghiêng) đã dùng ở Bài 15. */
 window.BAI_GIANG = {
   ma: "vl10-bai16",
+  tomTat: "../#/bai/bai-16-dinh-luat-3-newton",
   tieuDe: { vi: "Bài 16. Định luật 3 Newton", en: "Lesson 16. Newton's third law" },
 
   slides: [
@@ -572,6 +573,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."]],
       tu: [["mind map", "/ˈmaɪnd mæp/", "sơ đồ tư duy"]],
       meo: "Sơ đồ tư duy ba định luật theo phẩm chất “chăm chỉ” của Phụ lục I; sơ đồ lực vẽ bằng công cụ số theo năng lực 3.1.NC1a. Tên Bài 17 theo SGK KNTT: “Trọng lực và lực căng” (trùng tên tệp PowerPoint Bài 17 của thầy)."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 17. Trọng lực và lực căng.", en: "See you in Lesson 17. Weight and tension." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

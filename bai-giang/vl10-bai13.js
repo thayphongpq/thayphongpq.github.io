@@ -23,6 +23,7 @@
    - Ví dụ đèn treo, kéo xe sa lầy là ví dụ minh hoạ theo yêu cầu Phụ lục I, số liệu tự chọn. */
 window.BAI_GIANG = {
   ma: "vl10-bai13",
+  tomTat: "../#/bai/bai-13-tong-hop-va-phan-tich-luc-can-bang-luc",
   tieuDe: { vi: "Bài 13. Tổng hợp và phân tích lực. Cân bằng lực", en: "Lesson 13. Adding and resolving forces. Balanced forces" },
 
   slides: [
@@ -566,6 +567,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."]],
       tu: [["Newton's first law", "/ˈnjuːtnz fɜːst lɔː/", "định luật 1 Newton"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Theo PowerPoint của thầy, phần “Vận dụng”: ôn lại nội dung chính, làm bài tập sách bài tập; tìm hiểu thêm một số cặp lực cân bằng và không cân bằng trong thực tế; xem trước Bài 14: Định luật I Newton."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 14. Định luật 1 Newton.", en: "See you in Lesson 14. Newton's first law." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

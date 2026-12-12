@@ -23,6 +23,7 @@
    - Slide hiệu suất (12) do người soạn thêm theo Phụ lục I (học kĩ ở Bài 26). */
 window.BAI_GIANG = {
   ma: "vl10-bai24",
+  tomTat: "../#/bai/bai-24-cong-suat",
   tieuDe: { vi: "Bài 24. Công suất", en: "Lesson 24. Power" },
 
   slides: [
@@ -659,6 +660,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Tổng kết theo kế hoạch bài dạy của thầy (hướng dẫn về nhà: hoàn thành “Em có thể”, xem trước Bài 25) và Phụ lục I. Bài máy bơm đã tính lại: A = 1 500·10·10 = 150 000 J; t = 300 s; P = 500 W. Trang bai/vl10-b24-cong-suat có câu tự kiểm tra và đề luyện tập Bài 24 để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 25. Động năng, thế năng.", en: "See you in Lesson 25. Kinetic energy, potential energy." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

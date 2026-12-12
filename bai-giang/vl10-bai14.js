@@ -20,6 +20,7 @@
    - Khởi động Voyager: chỉ giữ các ý chắc chắn (phóng năm 1977 từ Florida, Mỹ; đã bay ra khỏi vùng gió Mặt Trời). */
 window.BAI_GIANG = {
   ma: "vl10-bai14",
+  tomTat: "../#/bai/bai-14-dinh-luat-1-newton",
   tieuDe: { vi: "Bài 14. Định luật 1 Newton", en: "Lesson 14. Newton's first law" },
 
   slides: [
@@ -750,6 +751,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Tóm tắt theo PowerPoint của thầy và trang bài học. Trang bai/vl10-b14-dinh-luat-1-newton có câu tự kiểm tra để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 15. Định luật 2 Newton.", en: "See you in Lesson 15. Newton's second law." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

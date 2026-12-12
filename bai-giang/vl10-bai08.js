@@ -24,6 +24,7 @@
    - Số liệu cảm biến (slide 11) và phanh khẩn cấp AEB (slide 12) là SỐ LIỆU MINH HOẠ do giáo viên soạn. */
 window.BAI_GIANG = {
   ma: "vl10-bai08",
+  tomTat: "../#/bai/bai-8-chuyen-dong-bien-doi-gia-toc",
   tieuDe: { vi: "Bài 8. Chuyển động biến đổi. Gia tốc", en: "Lesson 8. Non-uniform motion. Acceleration" },
 
   slides: [
@@ -669,6 +670,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Tổng kết theo nội dung PowerPoint và Phụ lục I. Bài về nhà ô tô đã tính lại: (20 − 10) : 5 = 2 m/s². Trang bai/vl10-b08-gia-toc có câu tự kiểm tra để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 9. Chuyển động thẳng biến đổi đều.", en: "See you in Lesson 9. Uniformly accelerated linear motion." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

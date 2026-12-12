@@ -26,6 +26,7 @@
      phân tích định tính; khi dạy, dùng đúng số liệu hình trong SGK. Giá điện 2 000 đ/kWh ở slide 14 là số liệu minh hoạ. */
 window.BAI_GIANG = {
   ma: "vl10-bai27",
+  tomTat: "../#/bai/bai-27-hieu-suat",
   tieuDe: { vi: "Bài 27. Hiệu suất", en: "Lesson 27. Efficiency" },
 
   slides: [
@@ -706,6 +707,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["momentum", "/məˈmentəm/", "động lượng"]],
       meo: "Theo PowerPoint của thầy, phần “IV. Vận dụng – HS thực hiện nhiệm vụ tại nhà: NV1 câu 3 trang 108, NV2 nội dung Em có thể trang 108”. Bài tấm ván theo ví dụ 3 của trang bài học, đã tính lại: W_ci = 50 · 10 · 1,5 = 750 J; W_tp = 200 · 5 = 1 000 J; H = 75% (F_ms = 250 / 5 = 50 N)."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 28. Động lượng.", en: "See you in Lesson 28. Momentum." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

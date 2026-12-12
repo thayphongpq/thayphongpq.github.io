@@ -22,6 +22,7 @@
    - Số liệu vệ tinh địa tĩnh (r ≈ 42 200 km, T ≈ 24 h, v ≈ 3,07 km/s) là giá trị làm tròn; bánh xe đạp, quạt là số liệu minh hoạ. */
 window.BAI_GIANG = {
   ma: "vl10-bai31",
+  tomTat: "../#/bai/bai-31-dong-hoc-cua-chuyen-dong-tron-deu",
   tieuDe: { vi: "Bài 31. Động học của chuyển động tròn đều", en: "Lesson 31. Kinematics of uniform circular motion" },
 
   slides: [
@@ -664,6 +665,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["centripetal", "/ˌsentrɪˈpiːtl/", "hướng tâm"]],
       meo: "Nhiệm vụ về nhà theo PowerPoint của thầy (tìm thêm ví dụ; bài tập SGK trang 122). Trang bai/vl10-b31-chuyen-dong-tron-deu có câu tự kiểm tra để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 32. Lực hướng tâm và gia tốc hướng tâm.", en: "See you in Lesson 32. Centripetal force and centripetal acceleration." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

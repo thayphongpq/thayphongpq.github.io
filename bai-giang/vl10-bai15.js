@@ -23,6 +23,7 @@
    - Hoạt động AI (slide 16): “mô hình” a ≈ 1,93·F là giáo viên tự khớp từ 3 điểm của bảng để minh hoạ, không phải phần mềm thật. */
 window.BAI_GIANG = {
   ma: "vl10-bai15",
+  tomTat: "../#/bai/bai-15-dinh-luat-2-newton",
   tieuDe: { vi: "Bài 15. Định luật 2 Newton", en: "Lesson 15. Newton's second law" },
 
   slides: [
@@ -750,6 +751,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["mind map", "/ˈmaɪnd mæp/", "sơ đồ tư duy"], ["sum up", "/sʌm ʌp/", "tổng kết"]],
       meo: "Bài tập ô tô 1 tấn là “BT2” trong PowerPoint Bài 16 của thầy (đã tính lại: v₀ = 20 m/s; a = −400/1 000 = −0,4 m/s²; F = 1 000 · (−0,4) = −400 N). Sơ đồ tư duy P – m theo năng lực số 3.1.NC1b của Phụ lục I/III."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 16. Định luật 3 Newton.", en: "See you in Lesson 16. Newton's third law." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

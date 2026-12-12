@@ -24,6 +24,7 @@
    - Ví dụ mô hình toán học: phương trình x = x₀ + v·t (PowerPoint mất công thức). */
 window.BAI_GIANG = {
   ma: "vl10-bai01",
+  tomTat: "../#/bai/bai-1-lam-quen-voi-vat-li",
   tieuDe: { vi: "Bài 1. Làm quen với Vật lí", en: "Lesson 1. Getting to know Physics" },
 
   slides: [
@@ -765,6 +766,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["digital report", "/ˈdɪdʒɪtl rɪˈpɔːt/", "báo cáo số"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Sản phẩm nhóm thực hiện năng lực số 3.1.NC1a, 2.4.NC1a và khung 3439 NLc (Phụ lục I/III); gắn với yêu cầu “nhận ra các ngành nghề phù hợp với bản thân”. Tiêu chí chấm gợi ý: nội dung đúng (4 điểm), có nguồn tin cậy (2), ghi rõ phần AI hỗ trợ và cách kiểm chứng (2), trình bày song ngữ (2). Không có máy tính ở nhà: làm áp phích giấy A3."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 2. Các quy tắc an toàn trong phòng thực hành Vật lí.", en: "See you in Lesson 2. Safety rules in the physics laboratory." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

@@ -23,6 +23,7 @@
    - Tên mục I–IV theo trang bài học của trang web; số thứ tự hình/mục trong SGK có thể khác. */
 window.BAI_GIANG = {
   ma: "vl10-bai26",
+  tomTat: "../#/bai/bai-26-co-nang-va-dinh-luat-bao-toan-co-nang",
   tieuDe: { vi: "Bài 26. Cơ năng và định luật bảo toàn cơ năng", en: "Lesson 26. Mechanical energy and the law of conservation of mechanical energy" },
 
   slides: [
@@ -770,6 +771,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["efficiency", "/ɪˈfɪʃnsi/", "hiệu suất"]],
       meo: "Tóm tắt theo trang bài học. Bài về nhà đã tính lại: h = 1 · (1 − 0,5) = 0,5 m; v = √(2 · 10 · 0,5) = √10 ≈ 3,16 m/s. Trang bai/vl10-b26-co-nang-bao-toan và các đề de/vl10-bai26-* để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 27. Hiệu suất.", en: "See you in Lesson 27. Efficiency." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

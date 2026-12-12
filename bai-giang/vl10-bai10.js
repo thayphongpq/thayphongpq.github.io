@@ -19,6 +19,7 @@
    - Giá trị g ở xích đạo ≈ 9,78 m/s², ở hai cực ≈ 9,83 m/s² là giá trị phổ biến; nếu SGK in bảng khác, dùng số liệu SGK. */
 window.BAI_GIANG = {
   ma: "vl10-bai10",
+  tomTat: "../#/bai/bai-10-su-roi-tu-do",
   tieuDe: { vi: "Bài 10. Sự rơi tự do", en: "Lesson 10. Free fall" },
 
   slides: [
@@ -506,6 +507,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["on impact", "/ɒn ˈɪmpækt/", "lúc chạm đất"], ["report form", "/rɪˈpɔːt fɔːm/", "mẫu báo cáo"]],
       meo: "Bài về nhà đã tính lại: t = √(2·80/10) = 4 s; v = 40 m/s; giây cuối: 80 − ½·10·3² = 80 − 45 = 35 m. Trang bai/vl10-b10-roi-tu-do có câu tự kiểm tra để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 11. Thực hành: Đo gia tốc rơi tự do.", en: "See you in Lesson 11. Practical: measuring the acceleration of free fall." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

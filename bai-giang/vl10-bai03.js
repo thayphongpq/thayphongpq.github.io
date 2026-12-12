@@ -26,6 +26,7 @@
      của trường. */
 window.BAI_GIANG = {
   ma: "vl10-bai03",
+  tomTat: "../#/bai/bai-3-thuc-hanh-tinh-sai-so-trong-phep-do-ghi-ket-qua-do",
   tieuDe: { vi: "Bài 3. Thực hành tính sai số trong phép đo. Ghi kết quả đo", en: "Lesson 3. Practical: calculating measurement errors and recording results" },
 
   slides: [
@@ -607,6 +608,13 @@ window.BAI_GIANG = {
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép"]],
       meo: "Phần thêm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 4. Độ dịch chuyển và quãng đường đi được.", en: "See you in Lesson 4. Displacement and distance travelled." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

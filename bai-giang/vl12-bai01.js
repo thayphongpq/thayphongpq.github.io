@@ -25,6 +25,7 @@
    Tiếng Việt dùng dấu phẩy thập phân (6,02), tiếng Anh dùng dấu chấm (6.02). Không có video, không liên kết ngoài trang. */
 window.BAI_GIANG = {
   ma: "vl12-bai01",
+  tomTat: "../#/bai/bai-1-cau-truc-cua-chat-su-chuyen-the",
   tieuDe: { vi: "Bài 1. Cấu trúc của chất. Sự chuyển thể", en: "Lesson 1. The structure of matter. Changes of state" },
 
   slides: [
@@ -923,6 +924,13 @@ window.BAI_GIANG = {
       lenh: [["Send your mind map to me before the next lesson.", "Gửi sơ đồ tư duy cho thầy/cô trước buổi học sau."]],
       tu: [["homework", "/ˈhəʊmwɜːk/", "bài về nhà"], ["internal energy", "/ɪnˈtɜːnl ˈenədʒi/", "nội năng"]],
       meo: "Theo PowerPoint KGV, slide “Hướng dẫn về nhà”. Sản phẩm sơ đồ tư duy đáp ứng năng lực số 3.1.NC1b (Phụ lục I/III). Tiêu chí gợi ý: đủ 6 quá trình (4 điểm), giải thích đúng bằng mô hình phân tử (3 điểm), ví dụ thực tế (2 điểm), ghi nguồn (1 điểm)."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 2. Nội năng. Định luật I của nhiệt động lực học.", en: "See you in Lesson 2. Internal energy. The first law of thermodynamics." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

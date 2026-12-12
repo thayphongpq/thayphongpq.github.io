@@ -25,6 +25,7 @@
      2 – 1 – 3 theo PowerPoint. */
 window.BAI_GIANG = {
   ma: "vl10-bai04",
+  tomTat: "../#/bai/bai-4-do-dich-chuyen-va-quang-duong-di-duoc",
   tieuDe: { vi: "Bài 4. Độ dịch chuyển và quãng đường đi được", en: "Lesson 4. Displacement and distance travelled" },
 
   slides: [
@@ -758,6 +759,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Nhiệm vụ về nhà lấy đúng theo PowerPoint của thầy (“Tính độ dịch chuyển và quãng đường từ nhà em đến trường bằng bản đồ”), gắn với hoạt động năng lực số slide 18 và lưu ý quyền riêng tư (NLb). Bài 6 km – 8 km đã tính lại: s = 14 km, d = √(6² + 8²) = 10 km (hướng Bắc lệch Đông, tan α = 6/8 so với hướng Bắc). Trang bai/vl10-b04-do-dich-chuyen có câu tự kiểm tra để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 5. Tốc độ và vận tốc.", en: "See you in Lesson 5. Speed and velocity." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

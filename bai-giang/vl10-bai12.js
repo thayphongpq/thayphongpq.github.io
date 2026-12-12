@@ -21,6 +21,7 @@
    - Đáp án câu trắc nghiệm KHBD số 3 (“hai chuyển động thành phần hợp với nhau góc …”): KHBD mất kí hiệu góc; ở đây lấy 90°. */
 window.BAI_GIANG = {
   ma: "vl10-bai12",
+  tomTat: "../#/bai/bai-12-chuyen-dong-nem",
   tieuDe: { vi: "Bài 12. Chuyển động ném", en: "Lesson 12. Projectile motion" },
 
   slides: [
@@ -711,6 +712,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Hướng dẫn về nhà theo KHBD: xem lại kiến thức Bài 12, hoàn thành hoạt động trải nghiệm, giải bài tập SGK, xem trước Bài 13. Bài hòn đá đã tính: t = √(2·80/10) = 4 s; L = 15·4 = 60 m."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 13. Tổng hợp và phân tích lực. Cân bằng lực.", en: "See you in Lesson 13. Composition and resolution of forces. Equilibrium of forces." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

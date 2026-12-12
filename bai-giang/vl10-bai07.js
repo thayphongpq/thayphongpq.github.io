@@ -25,6 +25,7 @@
      cùng nội dung ôn tập. */
 window.BAI_GIANG = {
   ma: "vl10-bai07",
+  tomTat: "../#/bai/bai-7-do-thi-do-dich-chuyen-thoi-gian",
   tieuDe: { vi: "Bài 7. Đồ thị độ dịch chuyển – thời gian", en: "Lesson 7. Displacement–time graphs" },
 
   slides: [
@@ -595,6 +596,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["velocity–time graph", "/vəˈlɒsəti taɪm ɡrɑːf/", "đồ thị vận tốc – thời gian"], ["speed up", "/spiːd ʌp/", "nhanh dần"]],
       meo: "Theo PowerPoint của thầy, slide “Kết luận” và “Vận dụng – Nhiệm vụ” (bảng v – t: 0, 5, 10, 15, 20, 25 m/s; xem trước Bài 8). Đáp án gợi ý: chuyển động nhanh dần đều; mỗi 1 s vận tốc tăng 5 m/s, 3 s đầu tăng 15 m/s, 5 s tăng 25 m/s → vận tốc tăng đều theo thời gian."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 8. Chuyển động biến đổi. Gia tốc.", en: "See you in Lesson 8. Non-uniform motion. Acceleration." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

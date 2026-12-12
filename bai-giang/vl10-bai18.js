@@ -24,6 +24,7 @@
    - Bài mặt phẳng nghiêng (2 kg, 30°, μ = 0,2) thêm theo yêu cầu Phụ lục I, không có trong PowerPoint. */
 window.BAI_GIANG = {
   ma: "vl10-bai18",
+  tomTat: "../#/bai/bai-18-luc-ma-sat",
   tieuDe: { vi: "Bài 18. Lực ma sát", en: "Lesson 18. Friction" },
 
   slides: [
@@ -740,6 +741,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Tóm tắt theo SGK và trang bài học. Bài về nhà (Ví dụ 1 trang bài học) đã tính lại: F_mst = 0,2 · 50 = 10 N; a = (15 − 10)/5 = 1 m/s²; ma sát nghỉ cực đại 12 N < 15 N nên hộp trượt (theo đồ thị minh hoạ)."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 19. Lực cản và lực nâng.", en: "See you in Lesson 19. Drag and lift forces." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

@@ -21,6 +21,7 @@
    - Công thức sai số tương đối δp = |p′ − p| / p · 100% do người soạn chọn cho bài này (cách tính theo Bài 3). */
 window.BAI_GIANG = {
   ma: "vl10-bai30",
+  tomTat: "../#/bai/bai-30-thuc-hanh-xac-dinh-dong-luong-cua-vat-truoc-va-sau-va-cham",
   tieuDe: { vi: "Bài 30. Thực hành: Xác định động lượng của vật trước và sau va chạm", en: "Lesson 30. Practical: determining the momentum of objects before and after a collision" },
 
   slides: [
@@ -642,6 +643,13 @@ window.BAI_GIANG = {
       lenh: [["Switch off the pump and the timer.", "Tắt bơm và đồng hồ."], ["Put the equipment back in the box.", "Cất dụng cụ vào hộp."]],
       tu: [["tidy up", "/ˈtaɪdi ʌp/", "thu dọn"], ["switch off", "/swɪtʃ ɒf/", "tắt"]],
       meo: "Nhắc học sinh thu dọn: tắt bơm và đồng hồ, tháo dây, cất xe, gia trọng. Trang bai/vl10-b30-thuc-hanh-dong-luong có thêm câu tự kiểm tra."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 31. Động học của chuyển động tròn đều.", en: "See you in Lesson 31. Kinematics of uniform circular motion." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

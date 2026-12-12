@@ -22,6 +22,7 @@
    - Ví dụ người nhảy từ thuyền (50 kg, 2 m/s; thuyền 100 kg) và số liệu thí nghiệm ở slide AI là số liệu minh hoạ. */
 window.BAI_GIANG = {
   ma: "vl10-bai29",
+  tomTat: "../#/bai/bai-29-dinh-luat-bao-toan-dong-luong",
   tieuDe: { vi: "Bài 29. Định luật bảo toàn động lượng", en: "Lesson 29. Law of conservation of momentum" },
 
   slides: [
@@ -703,6 +704,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["project", "/ˈprɒdʒekt/", "dự án"]],
       meo: "Bài tập về nhà đã tính lại: (3·2 + 1·(−2)) / 4 = 4/4 = 1 m/s > 0. Dự án nhóm thực hiện năng lực số 2.4.NC1a (cộng tác trực tuyến). Trang bai/vl10-b29-bao-toan-dong-luong có câu tự kiểm tra để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 30. Thực hành: Xác định động lượng của vật trước và sau va chạm.", en: "See you in Lesson 30. Practical: momentum before and after a collision." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

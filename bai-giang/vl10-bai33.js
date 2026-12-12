@@ -25,6 +25,7 @@
    - Số liệu ở hoạt động bảng tính và hệ thống cảnh báo AI là số liệu minh hoạ. */
 window.BAI_GIANG = {
   ma: "vl10-bai33",
+  tomTat: "../#/bai/bai-33-bien-dang-cua-vat-ran",
   tieuDe: { vi: "Bài 33. Biến dạng của vật rắn", en: "Lesson 33. Deformation of solids" },
 
   slides: [
@@ -788,6 +789,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Theo PowerPoint của thầy: “Nội dung ghi nhớ” (3 ý) và “Nhiệm vụ về nhà” (giải thích giảm xóc xe máy; bài tập SGK, SBT; xem trước bài Khối lượng riêng và áp suất chất lỏng). Trang bai/vl10-b33-bien-dang-vat-ran có câu tự kiểm tra để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 34. Khối lượng riêng. Áp suất chất lỏng.", en: "See you in Lesson 34. Density. Liquid pressure." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

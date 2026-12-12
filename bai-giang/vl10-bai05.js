@@ -21,6 +21,7 @@
    - Kí hiệu v_tb (tốc độ trung bình), v_t (vận tốc tức thời) theo cách viết thông dụng; nếu SGK in khác, sửa theo SGK. */
 window.BAI_GIANG = {
   ma: "vl10-bai05",
+  tomTat: "../#/bai/bai-5-toc-do-va-van-toc",
   tieuDe: { vi: "Bài 5. Tốc độ và vận tốc", en: "Lesson 5. Speed and velocity" },
 
   slides: [
@@ -966,6 +967,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Theo PowerPoint của thầy, slide “Em đã học” (tốc độ trung bình, tốc độ tức thời, vận tốc trung bình, vận tốc tức thời, công thức cộng vận tốc). Bài ô tô đã tính lại: (2·50 + 3·40) / 5 = 220 / 5 = 44 km/h. Trang bai/vl10-b05-toc-do-van-toc có câu tự kiểm tra và đề luyện tập Bài 5 để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 6. Thực hành: Đo tốc độ của vật chuyển động.", en: "See you in Lesson 6. Practical: measuring the speed of a moving object." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

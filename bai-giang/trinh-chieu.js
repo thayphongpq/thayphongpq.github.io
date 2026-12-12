@@ -304,6 +304,16 @@
     });
   }
   var mLop = /^tin(\d+)-bai\d+$/.exec(BG.ma || "");
+  var mVl = /^vl(\d+)-bai\d+$/.exec(BG.ma || "");
+  if (mVl && !mayChieu) { /* Vật lí: Tóm tắt là trang bài học #/bai/<slug>, ghi trong BG.tomTat */
+    [/^\.\.\/#\/bai\/[a-z0-9-]+$/.test(BG.tomTat || "") ? ["📄 Tóm tắt", BG.tomTat, "Tóm tắt bài học (tab mới)"] : null,
+     ["📝 Trắc nghiệm", "../#/vat-ly/" + mVl[1], "Đề trắc nghiệm, trò chơi Leo tháp của các bài (tab mới)"]].forEach(function (x) {
+      if (!x) return;
+      var a = tao("a", "lien-ket", x[0]);
+      a.href = x[1]; a.target = "_blank"; a.rel = "noopener"; a.title = x[2];
+      thanh.appendChild(a);
+    });
+  }
   if (mLop && !mayChieu) {
     [["📄 Tóm tắt", "../tin-hoc/" + BG.ma + ".html", "Tóm tắt bài học và chạy thử Python (tab mới)"],
      ["📝 Trắc nghiệm", "../#/tin-hoc/" + mLop[1], "Đề trắc nghiệm, trò chơi Leo tháp của các bài (tab mới)"]].forEach(function (x) {

@@ -20,6 +20,7 @@
    - PowerPoint có ảnh "tai nạn khi xe đi tốc độ cao ở đoạn đường vòng" – không đưa ảnh vào trang, thay bằng thảo luận an toàn. */
 window.BAI_GIANG = {
   ma: "vl10-bai32",
+  tomTat: "../#/bai/bai-32-luc-huong-tam-va-gia-toc-huong-tam",
   tieuDe: { vi: "Bài 32. Lực hướng tâm và gia tốc hướng tâm", en: "Lesson 32. Centripetal force and centripetal acceleration" },
 
   slides: [
@@ -786,6 +787,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Bài tập về nhà đã tính lại: a = 2²/0,8 = 5 m/s², F = 0,5·5 = 2,5 N; kim giờ T = 43 200 s, a = (2π/43 200)²·0,06 = 1,269·10⁻⁹ m/s². Trang bai/vl10-b32-luc-huong-tam có câu tự kiểm tra để giao thêm. Tên tiếng Anh Bài 33 theo trang bài học vl10-b33."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 33. Biến dạng của vật rắn.", en: "See you in Lesson 33. Deformation of solids." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

@@ -21,6 +21,7 @@
    - Các bước “Đo tốc độ tức thời” trong PowerPoint thiếu bước 5–6 (chỉ có 1–4, 7–10) → slide đánh số lại liền mạch. */
 window.BAI_GIANG = {
   ma: "vl10-bai06",
+  tomTat: "../#/bai/bai-6-thuc-hanh-do-toc-do-cua-vat-chuyen-dong",
   tieuDe: { vi: "Bài 6. Thực hành: Đo tốc độ của vật chuyển động", en: "Lesson 6. Practical: Measuring the speed of a moving object" },
 
   slides: [
@@ -715,6 +716,13 @@ window.BAI_GIANG = {
       lenh: [["Switch off the timer and the electromagnet.", "Tắt đồng hồ và nam châm điện."], ["Put the equipment back in the box.", "Cất dụng cụ vào hộp."]],
       tu: [["lab report", "/læb rɪˈpɔːt/", "báo cáo thực hành"], ["hand in", "/hænd ɪn/", "nộp"]],
       meo: "Mẫu báo cáo theo yêu cầu bài thực hành (hướng dẫn soạn) và tiến trình PowerPoint (“Báo cáo kết quả thí nghiệm”). Dành 2 phút cuối để các nhóm tắt thiết bị, kiểm tra và trả dụng cụ (phẩm chất trách nhiệm, bảo quản thiết bị – Phụ lục I)."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 7. Đồ thị độ dịch chuyển – thời gian.", en: "See you in Lesson 7. Displacement–time graphs." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

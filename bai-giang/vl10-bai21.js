@@ -23,6 +23,7 @@
    - Slide cuối PowerPoint có thông tin liên hệ của người soạn khác – không đưa vào bài. */
 window.BAI_GIANG = {
   ma: "vl10-bai21",
+  tomTat: "../#/bai/bai-21-moment-luc-can-bang-cua-vat-ran",
   tieuDe: { vi: "Bài 21. Moment lực. Cân bằng của vật rắn", en: "Lesson 21. Moment of a force. Equilibrium of a rigid body" },
 
   slides: [
@@ -660,6 +661,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["practical", "/ˈpræktɪkl/", "thực hành"]],
       meo: "Tổng kết theo slide sơ đồ tóm tắt cuối PowerPoint (bốn mục I–IV). Bài về nhà đã tính lại: 250 · 1,2 = 300 → d = 300 / 300 = 1 m."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 22. Thực hành: Tổng hợp lực.", en: "See you in Lesson 22. Practical: adding forces." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

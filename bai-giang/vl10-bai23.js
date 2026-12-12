@@ -25,6 +25,7 @@
      theo yêu cầu của Phụ lục I, không có trong PowerPoint. */
 window.BAI_GIANG = {
   ma: "vl10-bai23",
+  tomTat: "../#/bai/bai-23-nang-luong-cong-co-hoc",
   tieuDe: { vi: "Bài 23. Năng lượng. Công cơ học", en: "Lesson 23. Energy. Mechanical work" },
 
   slides: [
@@ -820,6 +821,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Tổng kết theo PowerPoint (kết luận định luật bảo toàn, công thức tính công) và Phụ lục I. Bài vali đã tính lại: 50·40·cos 60° = 1 000 J. Trang bai/vl10-b23-nang-luong-cong-co-hoc có câu tự kiểm tra và đề luyện tập Bài 23 để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 24. Công suất.", en: "See you in Lesson 24. Power." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

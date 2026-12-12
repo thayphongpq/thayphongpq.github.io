@@ -21,6 +21,7 @@
    - Slide thang máy (thêm) lấy ví dụ của trang bài học (g = 10 m/s²), không có trong PowerPoint. */
 window.BAI_GIANG = {
   ma: "vl10-bai20",
+  tomTat: "../#/bai/bai-20-mot-so-vi-du-ve-cach-giai-cac-bai-toan-thuoc-phan-dong-luc-hoc",
   tieuDe: { vi: "Bài 20. Một số ví dụ về cách giải các bài toán thuộc phần động lực học", en: "Lesson 20. Worked examples of solving dynamics problems" },
 
   slides: [
@@ -711,6 +712,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
       meo: "Tổng kết theo các ý chính của PowerPoint (các bước giải, ví dụ mặt ngang, mặt nghiêng, hệ vật). Bài về nhà là Ví dụ 2 của trang bài học, đã tính lại: a = 10 · (0,6 − 0,25 · 0,8) = 4 m/s²; t = √(2 · 8 / 4) = 2 s."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 21. Moment lực. Cân bằng của vật rắn.", en: "See you in Lesson 21. Moment of a force. Equilibrium of a rigid body." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

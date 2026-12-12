@@ -23,6 +23,7 @@
    - Phần vật chuyển động có gia tốc (gầu nước, thang máy) thêm theo yêu cầu cần đạt của Phụ lục I, không có trong PowerPoint. */
 window.BAI_GIANG = {
   ma: "vl10-bai17",
+  tomTat: "../#/bai/bai-17-trong-luc-va-luc-cang",
   tieuDe: { vi: "Bài 17. Trọng lực và lực căng", en: "Lesson 17. Weight and tension" },
 
   slides: [
@@ -836,6 +837,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["mind map", "/ˈmaɪnd mæp/", "sơ đồ tư duy"]],
       meo: "Theo PowerPoint của thầy, slide tổng kết (I. Trọng lực, II. Lực căng: phương, chiều, điểm đặt, độ lớn) và slide “NHIỆM VỤ VỀ NHÀ” (4 nhiệm vụ: trọng tâm vật đối xứng; vệ tinh rơi; ôn bài, bài tập SGK; xem trước Bài 18). Trang bai/vl10-b17-trong-luc-luc-cang có câu tự kiểm tra và đề luyện tập Bài 17 để giao thêm."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 18. Lực ma sát.", en: "See you in Lesson 18. Friction." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

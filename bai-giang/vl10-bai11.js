@@ -21,6 +21,7 @@
    - Bước 7 của PowerPoint ("thực hiện lại các thao tác 3, 4, 5, 6 bốn lần nữa") được hiểu theo bảng số liệu: mỗi quãng đường đo 5 lần. */
 window.BAI_GIANG = {
   ma: "vl10-bai11",
+  tomTat: "../#/bai/bai-11-thuc-hanh-do-gia-toc-roi-tu-do",
   tieuDe: { vi: "Bài 11. Thực hành: Đo gia tốc rơi tự do", en: "Lesson 11. Practical: measuring free-fall acceleration" },
 
   slides: [
@@ -657,6 +658,13 @@ window.BAI_GIANG = {
       lenh: [["Tidy up your table, please.", "Các em dọn dẹp bàn."], ["Hand in your data table before you leave.", "Nộp bảng số liệu trước khi về."]],
       tu: [["lab report", "/læb rɪˈpɔːt/", "báo cáo thực hành"], ["tidy up", "/ˈtaɪdi ʌp/", "dọn dẹp"]],
       meo: "Mẫu báo cáo theo hướng dẫn bài thực hành; các nhóm nộp bảng số liệu gốc ngay cuối tiết (trung thực), báo cáo hoàn chỉnh và tệp bảng tính nộp sau (năng lực số 1.3.NC1a – lưu trữ, chia sẻ dữ liệu). Kiểm tra lại dụng cụ trước khi học sinh rời phòng."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 12. Chuyển động ném.", en: "See you in Lesson 12. Projectile motion." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };

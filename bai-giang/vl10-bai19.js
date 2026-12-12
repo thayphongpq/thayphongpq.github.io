@@ -25,6 +25,7 @@
      nâng động lực học – nội dung này giải thích thêm để phân biệt hai loại lực theo yêu cầu Phụ lục I. */
 window.BAI_GIANG = {
   ma: "vl10-bai19",
+  tomTat: "../#/bai/bai-19-luc-can-va-luc-nang",
   tieuDe: { vi: "Bài 19. Lực cản và lực nâng", en: "Lesson 19. Drag and lift" },
 
   slides: [
@@ -683,6 +684,13 @@ window.BAI_GIANG = {
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["revise", "/rɪˈvaɪz/", "ôn tập"]],
       meo: "Tóm tắt theo Phụ lục I, PowerPoint tham khảo và trang bài học. Bài về nhà lấy từ câu tự kiểm tra 4 của trang bài học; đã tính lại: F_A = 1 000 · 10 · 1,2 · 10⁻³ = 12 N > 10 N."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 20. Một số ví dụ về cách giải các bài toán thuộc phần động lực học.", en: "See you in Lesson 20. Worked examples of dynamics problems." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
     }
   ]
 };
