@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+    <marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+    <marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+    <marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker>
+    <marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <rect x="20" y="195" width="620" height="50" fill="#e2e8f0"/>
+  <rect x="305" y="20" width="50" height="400" fill="#e2e8f0"/>
+  <line x1="20" y1="220" x2="640" y2="220" stroke="#ffffff" stroke-width="3" stroke-dasharray="18 12"/>
+  <line x1="330" y1="20" x2="330" y2="420" stroke="#ffffff" stroke-width="3" stroke-dasharray="18 12"/>
+  <rect x="40" y="206" width="56" height="28" rx="6" fill="#1d4ed8"/>
+  <line x1="100" y1="220" x2="170" y2="220" stroke="#1d4ed8" stroke-width="4" marker-end="url(#xanh)"/>
+  <text x="68" y="190" text-anchor="middle" font-size="18" fill="#1d4ed8">car · 36 km/h</text>
+  <circle cx="330" cy="220" r="9" fill="#14263a"/>
+  <text x="300" y="270" text-anchor="end" font-size="24" font-weight="700" fill="#14263a">O</text>
+  <circle cx="330" cy="70" r="9" fill="#b45309"/><text x="350" y="76" font-size="24" font-weight="700" fill="#b45309">B</text>
+  <circle cx="480" cy="220" r="9" fill="#b45309"/><text x="472" y="275" font-size="24" font-weight="700" fill="#b45309">C</text>
+  <circle cx="330" cy="370" r="9" fill="#b45309"/><text x="350" y="376" font-size="24" font-weight="700" fill="#b45309">D</text>
+  <circle cx="180" cy="220" r="9" fill="#b45309"/><text x="172" y="275" font-size="24" font-weight="700" fill="#b45309">A</text>
+  <text x="365" y="150" font-size="18" fill="#0b7a75">100 m</text>
+  <text x="380" y="300" font-size="18" fill="#0b7a75">100 m</text>
+  <text x="380" y="188" font-size="18" fill="#0b7a75">100 m</text>
+  <text x="200" y="188" font-size="18" fill="#0b7a75">100 m</text>
+  <g transform="translate(720,80)" font-size="18" text-anchor="middle" fill="#14263a">
+    <line x1="0" y1="-45" x2="0" y2="45" stroke="#64748b" stroke-width="2"/><line x1="-45" y1="0" x2="45" y2="0" stroke="#64748b" stroke-width="2"/>
+    <text x="0" y="-52" font-weight="700">N</text><text x="0" y="68" font-weight="700">S</text><text x="62" y="6" font-weight="700">E</text><text x="-62" y="6" font-weight="700">W</text>
+  </g>
+  <text x="720" y="250" text-anchor="middle" font-size="18" fill="#14263a">OA = OB = OC</text>
+  <text x="720" y="276" text-anchor="middle" font-size="18" fill="#14263a">= OD = 100 m</text>
+  <text x="720" y="330" text-anchor="middle" font-size="18" fill="#c2410c">t = 10 s</text>
+  <text x="720" y="356" text-anchor="middle" font-size="18" fill="#c2410c">s = 100 m</text>
+  <text x="720" y="382" text-anchor="middle" font-size="18" fill="#c2410c">where is the car?</text>
+</svg>

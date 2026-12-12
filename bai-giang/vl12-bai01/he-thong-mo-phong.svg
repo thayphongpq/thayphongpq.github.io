@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="340" fill="#ffffff"/>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker></defs>
+<rect x="15" y="30" width="260" height="190" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="15" y="30" width="260" height="50" rx="12" fill="#1d4ed8"/>
+<text x="145" y="53" text-anchor="middle" font-size="18" fill="#ffffff" font-weight="700">INPUT</text>
+<text x="145" y="73" text-anchor="middle" font-size="16" fill="#ffffff">Dữ liệu đầu vào</text>
+<text x="27" y="108" text-anchor="start" font-size="16" fill="#14263a">• temperature T (nhiệt độ)</text>
+<text x="27" y="136" text-anchor="start" font-size="16" fill="#14263a">• pressure p (áp suất)</text>
+<text x="27" y="164" text-anchor="start" font-size="16" fill="#14263a">• kind and number of</text>
+<text x="27" y="192" text-anchor="start" font-size="16" fill="#14263a">   molecules (chất, số phân tử)</text>
+<rect x="320" y="30" width="260" height="190" rx="12" fill="#ffffff" stroke="#0b7a75" stroke-width="3"/>
+<rect x="320" y="30" width="260" height="50" rx="12" fill="#0b7a75"/>
+<text x="450" y="53" text-anchor="middle" font-size="18" fill="#ffffff" font-weight="700">ALGORITHM</text>
+<text x="450" y="73" text-anchor="middle" font-size="16" fill="#ffffff">Thuật toán</text>
+<text x="332" y="108" text-anchor="start" font-size="16" fill="#14263a">1. forces between molecules</text>
+<text x="332" y="136" text-anchor="start" font-size="16" fill="#14263a">2. collisions (va chạm)</text>
+<text x="332" y="164" text-anchor="start" font-size="16" fill="#14263a">3. new position &amp; velocity</text>
+<text x="332" y="192" text-anchor="start" font-size="16" fill="#14263a">    after each time step Δt</text>
+<rect x="625" y="30" width="260" height="190" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="3"/>
+<rect x="625" y="30" width="260" height="50" rx="12" fill="#b45309"/>
+<text x="755" y="53" text-anchor="middle" font-size="18" fill="#ffffff" font-weight="700">OUTPUT</text>
+<text x="755" y="73" text-anchor="middle" font-size="16" fill="#ffffff">Kết quả đầu ra</text>
+<text x="637" y="108" text-anchor="start" font-size="16" fill="#14263a">• 3D picture of molecules</text>
+<text x="637" y="136" text-anchor="start" font-size="16" fill="#14263a">• solid, liquid or gas</text>
+<text x="637" y="164" text-anchor="start" font-size="16" fill="#14263a">• change of state</text>
+<text x="637" y="192" text-anchor="start" font-size="16" fill="#14263a">   (hình ảnh chuyển thể)</text>
+<line x1="277" y1="125" x2="316" y2="125" stroke="#14263a" stroke-width="3" marker-end="url(#h)"/>
+<line x1="582" y1="125" x2="621" y2="125" stroke="#14263a" stroke-width="3" marker-end="url(#h)"/>
+<path d="M390,220 L390,246 L510,246 L510,224" fill="none" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#h)"/>
+<text x="450" y="268" text-anchor="middle" font-size="16" fill="#0b7a75">repeat many times · lặp lại nhiều lần</text>
+<path d="M755,220 L755,300 L145,300 L145,224" fill="none" stroke="#b45309" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#g)"/>
+<text x="450" y="293" text-anchor="middle" font-size="16" fill="#b45309" font-weight="700">Check: does the picture fit the kinetic molecular model?</text>
+<text x="450" y="326" text-anchor="middle" font-size="16" fill="#475569">Kiểm chứng: hình ảnh có đúng mô hình động học phân tử không?</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="460" fill="#ffffff"/>
+  <text x="400" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#14263a">Measuring g · Đo gia tốc rơi tự do</text>
+  <!-- stand -->
+  <rect x="120" y="420" width="200" height="16" fill="#64748b"/>
+  <rect x="150" y="60" width="14" height="362" fill="#94a3b8"/>
+  <!-- electromagnet -->
+  <rect x="164" y="74" width="80" height="14" fill="#94a3b8"/>
+  <rect x="226" y="62" width="44" height="40" rx="6" fill="#b45309"/>
+  <circle cx="248" cy="114" r="12" fill="#14263a"/>
+  <!-- gate -->
+  <rect x="164" y="330" width="44" height="12" fill="#94a3b8"/>
+  <rect x="206" y="316" width="16" height="40" fill="#0b7a75"/>
+  <rect x="274" y="316" width="16" height="40" fill="#0b7a75"/>
+  <line x1="222" y1="336" x2="274" y2="336" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- distance s -->
+  <line x1="320" y1="114" x2="320" y2="336" stroke="#1d4ed8" stroke-width="2.5"/>
+  <polygon points="320,108 313,122 327,122" fill="#1d4ed8"/>
+  <polygon points="320,342 313,328 327,328" fill="#1d4ed8"/>
+  <text x="332" y="232" font-size="22" font-weight="700" fill="#1d4ed8">s</text>
+  <!-- path -->
+  <line x1="248" y1="130" x2="248" y2="300" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+  <polygon points="248,312 241,298 255,298" fill="#94a3b8"/>
+  <!-- timer -->
+  <rect x="470" y="160" width="230" height="110" rx="10" fill="#14263a"/>
+  <rect x="490" y="180" width="190" height="50" rx="6" fill="#0f172a" stroke="#0b7a75" stroke-width="2"/>
+  <text x="585" y="216" text-anchor="middle" font-size="28" font-weight="700" fill="#34d399">0.286 s</text>
+  <text x="585" y="258" text-anchor="middle" font-size="16" fill="#ffffff">digital timer</text>
+  <!-- switch -->
+  <rect x="470" y="330" width="130" height="60" rx="8" fill="#64748b"/>
+  <text x="535" y="366" text-anchor="middle" font-size="16" fill="#ffffff">switch box</text>
+  <!-- wires -->
+  <polyline points="270,82 400,82 400,200 470,200" fill="none" stroke="#475569" stroke-width="2.5"/>
+  <polyline points="290,336 420,336 420,240 470,240" fill="none" stroke="#475569" stroke-width="2.5"/>
+  <polyline points="400,200 400,360 470,360" fill="none" stroke="#475569" stroke-width="2.5"/>
+  <!-- labels -->
+  <g font-size="16" fill="#14263a">
+    <text x="276" y="58">electromagnet · nam châm điện</text>
+    <text x="140" y="110" text-anchor="end">steel ball</text><text x="140" y="130" text-anchor="end">bi thép</text><line x1="146" y1="116" x2="234" y2="116" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <text x="140" y="326" text-anchor="end">light gate</text><text x="140" y="346" text-anchor="end">cổng quang</text>
+    <text x="470" y="150">đồng hồ đo thời gian hiện số</text>
+    <text x="470" y="412">hộp công tắc</text>
+  </g>
+</svg>

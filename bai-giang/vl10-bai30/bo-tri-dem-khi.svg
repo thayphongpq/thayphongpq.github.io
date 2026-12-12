@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+  </defs>
+  <text x="400" y="30" text-anchor="middle" font-size="21" font-weight="700" fill="#14263a">Setup 1 – inelastic collision (carts stick)</text>
+  <!-- air track -->
+  <rect x="30" y="190" width="740" height="22" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <text x="760" y="240" text-anchor="end" font-size="16" fill="#475569">(1) air track</text>
+  <!-- gates -->
+  <polyline points="250,192 250,105 300,105 300,192" fill="none" stroke="#1d4ed8" stroke-width="6"/>
+  <line x1="250" y1="130" x2="300" y2="130" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="275" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#1d4ed8">(3) gate A</text>
+  <polyline points="560,192 560,105 610,105 610,192" fill="none" stroke="#1d4ed8" stroke-width="6"/>
+  <line x1="560" y1="130" x2="610" y2="130" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="585" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#1d4ed8">(3) gate B</text>
+  <!-- cart 1 -->
+  <rect x="60" y="150" width="110" height="40" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="115" y="176" text-anchor="middle" font-size="16" fill="#14263a">cart 1 (m₁)</text>
+  <rect x="108" y="118" width="12" height="32" fill="#14263a"/>
+  <rect x="170" y="160" width="8" height="20" fill="#b45309"/>
+  <line x1="70" y1="135" x2="100" y2="135" stroke="#b45309" stroke-width="4" marker-end="url(#a)"/>
+  <text x="40" y="128" font-size="16" font-weight="700" fill="#b45309">v₁</text>
+  <!-- cart 2 -->
+  <rect x="380" y="150" width="110" height="40" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="435" y="176" text-anchor="middle" font-size="16" fill="#14263a">cart 2 (m₂)</text>
+  <rect x="428" y="118" width="12" height="32" fill="#14263a"/>
+  <rect x="372" y="160" width="8" height="20" fill="#b45309"/>
+  <text x="435" y="110" text-anchor="middle" font-size="15" fill="#475569">at rest, v₂ = 0</text>
+  <text x="114" y="112" text-anchor="middle" font-size="14" fill="#14263a">(6) flag</text>
+  <!-- timer and pump -->
+  <line x1="275" y1="212" x2="275" y2="262" stroke="#475569" stroke-width="2"/>
+  <line x1="585" y1="212" x2="585" y2="262" stroke="#475569" stroke-width="2"/>
+  <rect x="300" y="245" width="250" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <rect x="318" y="255" width="140" height="36" rx="4" fill="#14263a"/>
+  <text x="388" y="280" text-anchor="middle" font-size="19" font-weight="700" fill="#4ade80">0.179 s</text>
+  <text x="505" y="280" text-anchor="middle" font-size="15" fill="#14263a">A  B</text>
+  <line x1="275" y1="262" x2="300" y2="262" stroke="#475569" stroke-width="2"/>
+  <line x1="585" y1="262" x2="550" y2="262" stroke="#475569" stroke-width="2"/>
+  <text x="425" y="322" text-anchor="middle" font-size="16" fill="#14263a">(2) digital timer</text>
+  <rect x="60" y="250" width="110" height="50" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <text x="115" y="281" text-anchor="middle" font-size="16" fill="#14263a">(4) pump</text>
+  <path d="M115 250 L115 230 L60 230 L60 212" fill="none" stroke="#475569" stroke-width="3"/>
+  <line x1="20" y1="345" x2="780" y2="345" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+  <!-- setup 2 -->
+  <text x="400" y="378" text-anchor="middle" font-size="21" font-weight="700" fill="#14263a">Setup 2 – spring pushes the carts apart</text>
+  <rect x="30" y="480" width="740" height="22" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <polyline points="150,482 150,405 200,405 200,482" fill="none" stroke="#1d4ed8" stroke-width="6"/>
+  <text x="175" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#1d4ed8">gate A</text>
+  <polyline points="600,482 600,405 650,405 650,482" fill="none" stroke="#1d4ed8" stroke-width="6"/>
+  <text x="625" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#1d4ed8">gate B</text>
+  <rect x="260" y="440" width="110" height="40" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="315" y="466" text-anchor="middle" font-size="16" fill="#14263a">cart 1</text>
+  <rect x="290" y="410" width="12" height="30" fill="#14263a"/>
+  <rect x="430" y="440" width="110" height="40" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="485" y="466" text-anchor="middle" font-size="16" fill="#14263a">cart 2</text>
+  <rect x="500" y="410" width="12" height="30" fill="#14263a"/>
+  <polyline points="370,460 378,450 386,470 394,450 402,470 410,450 418,470 426,460 430,460" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <line x1="365" y1="440" x2="435" y2="440" stroke="#b45309" stroke-width="2"/>
+  <text x="400" y="430" text-anchor="middle" font-size="15" fill="#0b7a75">(9) spring + string</text>
+  <text x="400" y="530" text-anchor="middle" font-size="16" fill="#14263a">Cut the string → the carts move apart; before: p = 0</text>
+</svg>

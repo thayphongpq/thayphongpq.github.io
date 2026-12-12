@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="350" fill="#ffffff"/>
+<defs><marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker><marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="400" y="30" font-size="20" fill="#14263a" text-anchor="middle" font-weight="700">Why is there friction? · Vì sao có ma sát?</text>
+<polygon points="60,80 60,150 80,170 100,158 120,162 140,154 160,170 180,154 200,170 220,158 240,162 260,158 280,162 300,154 320,166 340,158 360,162 380,150 400,170 420,154 440,170 460,158 480,166 500,154 520,170 540,150 560,162 580,158 600,162 620,158 640,166 660,158 680,162 700,158 720,162 740,150 740,80" fill="#fde7c8" stroke="#b45309" stroke-width="3"/>
+<polygon points="60,260 60,164 80,190 100,172 120,182 140,174 160,190 180,174 200,190 220,178 240,176 260,178 280,176 300,168 320,180 340,178 360,176 380,170 400,190 420,174 440,190 460,178 480,186 500,174 520,184 540,170 560,176 580,178 600,176 620,178 640,180 660,172 680,182 700,178 720,176 740,164 740,260" fill="#e2e8f0" stroke="#14263a" stroke-width="3"/>
+<text x="560" y="140" font-size="17" fill="#b45309" text-anchor="middle">object (magnified) · vật (phóng to)</text>
+<text x="400" y="240" font-size="17" fill="#14263a" text-anchor="middle">surface · mặt tiếp xúc</text>
+<line x1="560.0" y1="105.0" x2="700.0" y2="105.0" stroke="#14263a" stroke-width="4" marker-end="url(#den)"/>
+<text x="710" y="110" font-size="18" fill="#14263a" text-anchor="start" font-weight="700">v</text>
+<line x1="250.0" y1="105.0" x2="110.0" y2="105.0" stroke="#1d4ed8" stroke-width="5" marker-end="url(#xanh)"/>
+<text x="260" y="111" font-size="17" fill="#1d4ed8" text-anchor="start" font-weight="700">F_ms (on the object)</text>
+<text x="400" y="300" font-size="17" fill="#14263a" text-anchor="middle">Tiny bumps on both surfaces catch on each other and stick together.</text>
+<text x="400" y="328" font-size="17" fill="#0b7a75" text-anchor="middle">Rougher surfaces, or pressing harder (bigger N) → more friction.</text>
+
+</svg>

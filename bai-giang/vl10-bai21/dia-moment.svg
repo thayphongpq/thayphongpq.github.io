@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif"><rect width="800" height="400" fill="#ffffff"/><defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="32" font-size="22" font-weight="bold" fill="#14263a" text-anchor="middle">Moment disc: two forces in balance</text>
+<circle cx="300" cy="200" r="150" fill="#e0f2f1" stroke="#0b7a75" stroke-width="3"/>
+<line x1="150" y1="200" x2="450" y2="200" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="300" cy="200" r="8" fill="#14263a"/>
+<text x="290" y="185" font-size="20" font-weight="bold" fill="#14263a">O</text>
+<circle cx="420" cy="200" r="5" fill="#14263a"/>
+<circle cx="240" cy="200" r="5" fill="#14263a"/>
+<line x1="420" y1="200" x2="420" y2="320" stroke="#1d4ed8" stroke-width="5" marker-end="url(#m1)"/>
+<text x="432" y="300" font-size="22" font-weight="bold" fill="#1d4ed8">F₁</text>
+<line x1="240" y1="200" x2="240" y2="340" stroke="#b45309" stroke-width="5" marker-end="url(#m2)"/>
+<text x="196" y="320" font-size="22" font-weight="bold" fill="#b45309">F₂</text>
+<line x1="300" y1="230" x2="420" y2="230" stroke="#14263a" stroke-width="2"/>
+<line x1="300" y1="222" x2="300" y2="238" stroke="#14263a" stroke-width="2"/><text x="340" y="254" font-size="20" fill="#14263a">d₁</text>
+<line x1="240" y1="230" x2="300" y2="230" stroke="#14263a" stroke-width="2"/>
+<text x="258" y="254" font-size="20" fill="#14263a">d₂</text>
+<text x="500" y="120" font-size="19" fill="#1d4ed8">F₁ turns the disc clockwise</text>
+<text x="500" y="146" font-size="17" fill="#475569">(làm đĩa quay cùng chiều KĐH)</text>
+<text x="500" y="210" font-size="19" fill="#b45309">F₂ turns it anticlockwise</text>
+<text x="500" y="236" font-size="17" fill="#475569">(ngược chiều KĐH)</text>
+<text x="500" y="300" font-size="20" font-weight="bold" fill="#14263a">Balance: F₁d₁ = F₂d₂</text>
+</svg>

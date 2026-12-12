@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="400" fill="#ffffff"/>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+</defs>
+<text x="400" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">Whirling an eraser on a string (top view · nhìn từ trên xuống)</text>
+<text x="200" y="66" text-anchor="middle" font-size="18" font-weight="700" fill="#0b7a75">a) Holding the string</text>
+<circle cx="200" cy="225" r="130" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="200" cy="225" r="9" fill="#14263a"/>
+<text x="186" y="252" text-anchor="end" font-size="18" font-weight="700" fill="#14263a">O</text>
+<line x1="200" y1="225" x2="322" y2="225" stroke="#14263a" stroke-width="2"/>
+<rect x="322" y="215" width="20" height="20" fill="#b45309"/>
+<line x1="320" y1="240" x2="262" y2="240" stroke="#b45309" stroke-width="4" marker-end="url(#r)"/>
+<text x="276" y="266" font-size="18" font-weight="700" fill="#b45309">T</text>
+<line x1="332" y1="212" x2="332" y2="128" stroke="#1d4ed8" stroke-width="4" marker-end="url(#b)"/>
+<text x="342" y="140" font-size="18" font-weight="700" fill="#1d4ed8">v</text>
+<text x="200" y="385" text-anchor="middle" font-size="16" fill="#14263a">T points to the centre O</text>
+<text x="600" y="66" text-anchor="middle" font-size="18" font-weight="700" fill="#0b7a75">b) Letting go</text>
+<circle cx="580" cy="225" r="130" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="580" cy="225" r="9" fill="#14263a"/>
+<text x="566" y="252" text-anchor="end" font-size="18" font-weight="700" fill="#14263a">O</text>
+<rect x="700" y="215" width="20" height="20" fill="#b45309"/>
+<line x1="710" y1="210" x2="710" y2="90" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#b)"/>
+<text x="698" y="130" text-anchor="end" font-size="16" fill="#1d4ed8">along</text>
+<text x="698" y="150" text-anchor="end" font-size="16" fill="#1d4ed8">the tangent</text>
+<text x="600" y="385" text-anchor="middle" font-size="16" fill="#14263a">No string force → it flies off along v</text>
+</svg>

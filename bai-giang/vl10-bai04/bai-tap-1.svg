@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+    <marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+    <marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+    <marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker>
+    <marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <text x="30" y="60" font-size="22" font-weight="700" fill="#14263a">a)</text>
+  <line x1="100" y1="70" x2="348" y2="70" stroke="#1d4ed8" stroke-width="5" marker-end="url(#xanh)"/>
+  <text x="225" y="56" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">d⃗₁ = 10 m E</text>
+  <line x1="350" y1="100" x2="202" y2="100" stroke="#b45309" stroke-width="5" marker-end="url(#cam)"/>
+  <text x="400" y="106" font-size="19" font-weight="700" fill="#b45309">d⃗₂ = 6 m W</text>
+  <line x1="100" y1="135" x2="198" y2="135" stroke="#c2410c" stroke-width="5" marker-end="url(#do)"/>
+  <text x="215" y="142" font-size="19" font-weight="700" fill="#c2410c">d⃗ = 4 m E</text>
+  <text x="30" y="215" font-size="22" font-weight="700" fill="#14263a">b)</text>
+  <line x1="300" y1="225" x2="548" y2="225" stroke="#1d4ed8" stroke-width="5" marker-end="url(#xanh)"/>
+  <text x="425" y="211" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">d⃗₁ = 10 m E</text>
+  <line x1="550" y1="255" x2="102" y2="255" stroke="#b45309" stroke-width="5" marker-end="url(#cam)"/>
+  <text x="560" y="262" font-size="19" font-weight="700" fill="#b45309">3d⃗₂ = 18 m W</text>
+  <line x1="300" y1="290" x2="102" y2="290" stroke="#c2410c" stroke-width="5" marker-end="url(#do)"/>
+  <text x="200" y="322" text-anchor="middle" font-size="19" font-weight="700" fill="#c2410c">d⃗ = 8 m W</text>
+</svg>

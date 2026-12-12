@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="820" height="330" fill="#ffffff"/>
+  <text x="410" y="30" text-anchor="middle" font-size="22" font-weight="bold" fill="#14263a">An automatic measuring system</text>
+  <g stroke-width="2.5">
+    <rect x="15" y="60" width="180" height="150" rx="12" fill="#e6f4f3" stroke="#0b7a75"/>
+    <rect x="220" y="60" width="180" height="150" rx="12" fill="#fef3e2" stroke="#b45309"/>
+    <rect x="425" y="60" width="180" height="150" rx="12" fill="#e8eefc" stroke="#1d4ed8"/>
+    <rect x="630" y="60" width="175" height="150" rx="12" fill="#eef1f5" stroke="#14263a"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="105" y="92" font-size="19" font-weight="bold" fill="#0b7a75">1. INPUT</text>
+    <text x="105" y="122" font-size="17" fill="#14263a">photogate</text>
+    <text x="105" y="146" font-size="17" fill="#14263a">infrared beam</text>
+    <text x="105" y="170" font-size="17" fill="#14263a">is blocked</text>
+    <text x="105" y="196" font-size="15" fill="#475569">cổng quang (đầu vào)</text>
+    <text x="310" y="92" font-size="19" font-weight="bold" fill="#b45309">2. PROCESS</text>
+    <text x="310" y="122" font-size="17" fill="#14263a">digital timer</text>
+    <text x="310" y="146" font-size="17" fill="#14263a">counts time</text>
+    <text x="310" y="170" font-size="17" fill="#14263a">A → B</text>
+    <text x="310" y="196" font-size="15" fill="#475569">đồng hồ hiện số</text>
+    <text x="515" y="92" font-size="19" font-weight="bold" fill="#1d4ed8">3. DATA</text>
+    <text x="515" y="122" font-size="17" fill="#14263a">table of s, t</text>
+    <text x="515" y="146" font-size="17" fill="#14263a">g = 2s / t²</text>
+    <text x="515" y="170" font-size="17" fill="#14263a">(spreadsheet)</text>
+    <text x="515" y="196" font-size="15" fill="#475569">dữ liệu, bảng tính</text>
+    <text x="717" y="92" font-size="19" font-weight="bold" fill="#14263a">4. OUTPUT</text>
+    <text x="717" y="122" font-size="17" fill="#14263a">g ± Δg</text>
+    <text x="717" y="146" font-size="17" fill="#14263a">check: is it</text>
+    <text x="717" y="170" font-size="17" fill="#14263a">reliable?</text>
+    <text x="717" y="196" font-size="15" fill="#475569">kết quả, đánh giá</text>
+  </g>
+  <g fill="#14263a">
+    <polygon points="219,135 203,127 203,143"/><polygon points="424,135 408,127 408,143"/><polygon points="629,135 613,127 613,143"/>
+  </g>
+  <g stroke="#14263a" stroke-width="2.5">
+    <line x1="195" y1="135" x2="205" y2="135"/><line x1="400" y1="135" x2="410" y2="135"/><line x1="605" y1="135" x2="615" y2="135"/>
+  </g>
+  <rect x="15" y="240" width="790" height="70" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="410" y="268" text-anchor="middle" font-size="17" fill="#14263a">AI systems work in the same way: sensor data → processing → result → evaluation.</text>
+  <text x="410" y="294" text-anchor="middle" font-size="15" fill="#475569">Hệ thống AI cũng vậy: dữ liệu cảm biến → xử lí → kết quả → đánh giá.</text>
+</svg>

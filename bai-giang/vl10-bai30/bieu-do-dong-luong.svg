@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="440" fill="#ffffff"/>
+  <text x="400" y="30" text-anchor="middle" font-size="21" font-weight="700" fill="#14263a">Inelastic collision: total momentum (kg·m/s)</text>
+  <rect x="230" y="48" width="22" height="18" fill="#1d4ed8"/>
+  <text x="260" y="63" font-size="16" fill="#14263a">p before</text>
+  <rect x="420" y="48" width="22" height="18" fill="#b45309"/>
+  <text x="450" y="63" font-size="16" fill="#14263a">p′ after</text>
+  <!-- axes: 0 at y=370, 0.15 at y=100 → 1800 px per unit -->
+  <line x1="90" y1="370" x2="760" y2="370" stroke="#14263a" stroke-width="2"/>
+  <line x1="90" y1="370" x2="90" y2="90" stroke="#14263a" stroke-width="2"/>
+  <line x1="90" y1="280" x2="760" y2="280" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="90" y1="190" x2="760" y2="190" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="90" y1="100" x2="760" y2="100" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="80" y="375" text-anchor="end" font-size="15" fill="#475569">0</text>
+  <text x="80" y="285" text-anchor="end" font-size="15" fill="#475569">0.05</text>
+  <text x="80" y="195" text-anchor="end" font-size="15" fill="#475569">0.10</text>
+  <text x="80" y="105" text-anchor="end" font-size="15" fill="#475569">0.15</text>
+  <!-- trial 1: 0.117 / 0.119 -->
+  <rect x="140" y="159" width="70" height="211" fill="#1d4ed8"/>
+  <rect x="215" y="157" width="70" height="213" fill="#b45309"/>
+  <text x="175" y="150" text-anchor="middle" font-size="15" fill="#14263a">0.117</text>
+  <text x="250" y="147" text-anchor="middle" font-size="15" fill="#14263a">0.119</text>
+  <text x="212" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#14263a">Trial 1</text>
+  <text x="212" y="420" text-anchor="middle" font-size="14" fill="#475569">m₂ = 0.21 kg</text>
+  <!-- trial 2: 0.134 / 0.136 -->
+  <rect x="350" y="129" width="70" height="241" fill="#1d4ed8"/>
+  <rect x="425" y="126" width="70" height="244" fill="#b45309"/>
+  <text x="385" y="120" text-anchor="middle" font-size="15" fill="#14263a">0.134</text>
+  <text x="460" y="116" text-anchor="middle" font-size="15" fill="#14263a">0.136</text>
+  <text x="422" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#14263a">Trial 2</text>
+  <text x="422" y="420" text-anchor="middle" font-size="14" fill="#475569">m₂ = 0.31 kg</text>
+  <!-- trial 3: 0.117 / 0.114 -->
+  <rect x="560" y="160" width="70" height="210" fill="#1d4ed8"/>
+  <rect x="635" y="165" width="70" height="205" fill="#b45309"/>
+  <text x="595" y="150" text-anchor="middle" font-size="15" fill="#14263a">0.117</text>
+  <text x="670" y="156" text-anchor="middle" font-size="15" fill="#14263a">0.114</text>
+  <text x="632" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#14263a">Trial 3</text>
+  <text x="632" y="420" text-anchor="middle" font-size="14" fill="#475569">m₂ = 0.41 kg</text>
+</svg>

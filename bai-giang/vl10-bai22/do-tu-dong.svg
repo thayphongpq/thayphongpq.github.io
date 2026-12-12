@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Segoe UI, Arial, sans-serif"><rect width="800" height="330" fill="#ffffff"/><defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="32" font-size="22" font-weight="bold" fill="#14263a" text-anchor="middle">An automatic force-measuring system</text>
+<rect x="20" y="70" width="230" height="150" rx="12" fill="#e0f2f1" stroke="#0b7a75" stroke-width="3"/>
+<text x="135" y="102" font-size="20" font-weight="bold" fill="#0b7a75" text-anchor="middle">Input</text>
+<text x="135" y="134" font-size="17" fill="#14263a" text-anchor="middle">force sensors F₁, F₂</text>
+<text x="135" y="160" font-size="17" fill="#14263a" text-anchor="middle">angle α</text>
+<text x="135" y="190" font-size="15" fill="#475569" text-anchor="middle">(dữ liệu đầu vào)</text>
+<rect x="285" y="70" width="230" height="150" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="400" y="102" font-size="20" font-weight="bold" fill="#1d4ed8" text-anchor="middle">Processing</text>
+<text x="400" y="134" font-size="17" fill="#14263a" text-anchor="middle">add the vectors</text>
+<text x="400" y="160" font-size="17" fill="#14263a" text-anchor="middle">F = √(F₁²+F₂²+2F₁F₂cos α)</text>
+<text x="400" y="190" font-size="15" fill="#475569" text-anchor="middle">(xử lí)</text>
+<rect x="550" y="70" width="230" height="150" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="665" y="102" font-size="20" font-weight="bold" fill="#b45309" text-anchor="middle">Output</text>
+<text x="665" y="134" font-size="17" fill="#14263a" text-anchor="middle">Flt, Ftn on screen</text>
+<text x="665" y="160" font-size="17" fill="#14263a" text-anchor="middle">error (%)</text>
+<text x="665" y="190" font-size="15" fill="#475569" text-anchor="middle">(kết quả, sai số)</text>
+<line x1="250" y1="145" x2="279" y2="145" stroke="#14263a" stroke-width="3" marker-end="url(#m5)"/>
+<line x1="515" y1="145" x2="544" y2="145" stroke="#14263a" stroke-width="3" marker-end="url(#m5)"/>
+<polyline points="665,220 665,280 135,280 135,226" fill="none" stroke="#be123c" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#m4)"/>
+<text x="400" y="270" font-size="15" fill="#be123c" text-anchor="middle">more data, check errors, improve (thêm dữ liệu, đánh giá, cải tiến)</text>
+<text x="400" y="314" font-size="16" fill="#475569" text-anchor="middle">Like training in AI: collect data → process → evaluate the error</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="800" height="330" fill="#ffffff"/>
+<text x="400" y="30" text-anchor="middle" font-size="22" font-weight="bold" fill="#14263a">Goal → data → processing → output</text>
+<text x="400" y="54" text-anchor="middle" font-size="15" fill="#475569">Mục tiêu → dữ liệu → xử lí → kết quả đầu ra</text>
+<rect x="22" y="75" width="170" height="150" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="107.0" y="104" text-anchor="middle" font-size="19" font-weight="bold" fill="#1d4ed8">1. Goal</text>
+<text x="107.0" y="126" text-anchor="middle" font-size="15" fill="#475569">mục tiêu</text>
+<text x="107.0" y="162" text-anchor="middle" font-size="17" fill="#14263a">speed of</text>
+<text x="107.0" y="188" text-anchor="middle" font-size="17" fill="#14263a">the toy car</text>
+<line x1="195" y1="150" x2="211" y2="150" stroke="#14263a" stroke-width="3"/>
+<polygon points="219,150 209,144 209,156" fill="#14263a"/>
+<rect x="218" y="75" width="170" height="150" rx="12" fill="#ecfdf5" stroke="#0b7a75" stroke-width="2.5"/>
+<text x="303.0" y="104" text-anchor="middle" font-size="19" font-weight="bold" fill="#0b7a75">2. Data</text>
+<text x="303.0" y="126" text-anchor="middle" font-size="15" fill="#475569">dữ liệu</text>
+<text x="303.0" y="162" text-anchor="middle" font-size="17" fill="#14263a">s, t</text>
+<text x="303.0" y="188" text-anchor="middle" font-size="17" fill="#14263a">measured 5 times</text>
+<line x1="391" y1="150" x2="407" y2="150" stroke="#14263a" stroke-width="3"/>
+<polygon points="415,150 405,144 405,156" fill="#14263a"/>
+<rect x="414" y="75" width="170" height="150" rx="12" fill="#fff7ed" stroke="#b45309" stroke-width="2.5"/>
+<text x="499.0" y="104" text-anchor="middle" font-size="19" font-weight="bold" fill="#b45309">3. Processing</text>
+<text x="499.0" y="126" text-anchor="middle" font-size="15" fill="#475569">xử lí</text>
+<text x="499.0" y="162" text-anchor="middle" font-size="17" fill="#14263a">mean, errors,</text>
+<text x="499.0" y="188" text-anchor="middle" font-size="17" fill="#14263a">v = s / t</text>
+<line x1="587" y1="150" x2="603" y2="150" stroke="#14263a" stroke-width="3"/>
+<polygon points="611,150 601,144 601,156" fill="#14263a"/>
+<rect x="610" y="75" width="170" height="150" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="695.0" y="104" text-anchor="middle" font-size="19" font-weight="bold" fill="#7c3aed">4. Output</text>
+<text x="695.0" y="126" text-anchor="middle" font-size="15" fill="#475569">đầu ra</text>
+<text x="695.0" y="162" text-anchor="middle" font-size="17" fill="#14263a">v = 0.1854</text>
+<text x="695.0" y="188" text-anchor="middle" font-size="17" fill="#14263a">± 0.0018 m/s</text>
+<rect x="22" y="245" width="756" height="70" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="400" y="274" text-anchor="middle" font-size="18" font-weight="bold" fill="#b91c1c">Bad data in → bad result out (like training an AI model)</text>
+<text x="400" y="300" text-anchor="middle" font-size="15" fill="#475569">Dữ liệu đầu vào sai → kết quả sai (giống huấn luyện mô hình AI)</text>
+</svg>

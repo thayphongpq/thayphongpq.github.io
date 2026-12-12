@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="330" fill="#ffffff"/>
+  <defs>
+    <marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+    <marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+    <marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+    <marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker>
+    <marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <line x1="40" y1="230" x2="760" y2="230" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+  <text x="760" y="215" text-anchor="end" font-size="18" fill="#14263a">(+)</text>
+  <circle cx="80" cy="230" r="9" fill="#14263a"/><circle cx="280" cy="230" r="9" fill="#14263a"/>
+  <circle cx="480" cy="230" r="9" fill="#14263a"/><circle cx="680" cy="230" r="9" fill="#14263a"/>
+  <text x="80" y="268" text-anchor="middle" font-size="22" font-weight="700" fill="#14263a">A</text>
+  <text x="280" y="268" text-anchor="middle" font-size="22" font-weight="700" fill="#14263a">B</text>
+  <text x="480" y="268" text-anchor="middle" font-size="22" font-weight="700" fill="#14263a">C</text>
+  <text x="680" y="268" text-anchor="middle" font-size="22" font-weight="700" fill="#14263a">D</text>
+  <text x="80" y="296" text-anchor="middle" font-size="17" fill="#475569">home</text>
+  <text x="280" y="296" text-anchor="middle" font-size="17" fill="#475569">bus stop</text>
+  <text x="480" y="296" text-anchor="middle" font-size="17" fill="#475569">restaurant</text>
+  <text x="680" y="296" text-anchor="middle" font-size="17" fill="#475569">school</text>
+  <line x1="80" y1="190" x2="278" y2="190" stroke="#1d4ed8" stroke-width="5" marker-end="url(#xanh)"/>
+  <text x="180" y="178" text-anchor="middle" font-size="20" font-weight="700" fill="#1d4ed8">d₁ &gt; 0</text>
+  <line x1="80" y1="130" x2="678" y2="130" stroke="#0b7a75" stroke-width="5" marker-end="url(#luc)"/>
+  <text x="380" y="118" text-anchor="middle" font-size="20" font-weight="700" fill="#0b7a75">d₂ &gt; 0</text>
+  <line x1="680" y1="70" x2="282" y2="70" stroke="#c2410c" stroke-width="5" marker-end="url(#do)"/>
+  <text x="480" y="58" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">d₃ &lt; 0</text>
+</svg>

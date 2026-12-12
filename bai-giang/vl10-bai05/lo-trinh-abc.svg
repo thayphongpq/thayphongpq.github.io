@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+    <marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+  </defs>
+  <!-- đường đi A -> B -> C (tỉ lệ 1 m ↔ 0,9 đơn vị) -->
+  <line x1="110" y1="350" x2="462" y2="350" stroke="#1d4ed8" stroke-width="6" marker-end="url(#xanh)"/>
+  <line x1="470" y1="350" x2="470" y2="88" stroke="#1d4ed8" stroke-width="6" marker-end="url(#xanh)"/>
+  <!-- độ dịch chuyển A -> C -->
+  <line x1="110" y1="350" x2="464" y2="85" stroke="#b45309" stroke-width="5" stroke-dasharray="14 8" marker-end="url(#cam)"/>
+  <!-- góc vuông tại B -->
+  <polyline points="436,350 436,316 470,316" fill="none" stroke="#14263a" stroke-width="2"/>
+  <!-- các điểm -->
+  <circle cx="110" cy="350" r="8" fill="#14263a"/>
+  <circle cx="470" cy="350" r="8" fill="#14263a"/>
+  <circle cx="470" cy="80" r="8" fill="#14263a"/>
+  <text x="96" y="390" text-anchor="middle" font-size="24" font-weight="700" fill="#14263a">A</text>
+  <text x="96" y="412" text-anchor="middle" font-size="16" fill="#475569">home · nhà</text>
+  <text x="488" y="390" font-size="24" font-weight="700" fill="#14263a">B</text>
+  <text x="488" y="72" font-size="24" font-weight="700" fill="#14263a">C</text>
+  <text x="488" y="96" font-size="16" fill="#475569">school · trường</text>
+  <!-- nhãn đoạn đường -->
+  <text x="290" y="338" text-anchor="middle" font-size="20" fill="#1d4ed8">AB = 400 m (6 min)</text>
+  <text x="488" y="215" font-size="20" fill="#1d4ed8">BC = 300 m</text>
+  <text x="488" y="240" font-size="20" fill="#1d4ed8">(4 min)</text>
+  <text x="270" y="168" text-anchor="end" font-size="20" font-weight="700" fill="#b45309">d = AC = 500 m</text>
+  <text x="270" y="192" text-anchor="end" font-size="16" fill="#b45309">displacement · độ dịch chuyển</text>
+  <!-- chú giải -->
+  <rect x="630" y="120" width="150" height="120" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <line x1="645" y1="155" x2="700" y2="155" stroke="#1d4ed8" stroke-width="5"/>
+  <text x="708" y="161" font-size="16" fill="#14263a">path</text>
+  <text x="645" y="182" font-size="16" fill="#475569">quãng đường</text>
+  <line x1="645" y1="208" x2="700" y2="208" stroke="#b45309" stroke-width="4" stroke-dasharray="10 6"/>
+  <text x="708" y="214" font-size="16" fill="#14263a">d</text>
+  <text x="645" y="232" font-size="16" fill="#475569">dịch chuyển</text>
+</svg>

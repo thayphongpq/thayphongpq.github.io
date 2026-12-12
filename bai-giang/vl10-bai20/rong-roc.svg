@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="440" fill="#ffffff"/>
+<defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#14263a" text-anchor="middle">Two blocks joined over a pulley (hệ vật qua ròng rọc)</text>
+<rect x="60" y="180" width="520" height="24" fill="#e2e8f0" stroke="#14263a" stroke-width="2.5"/>
+<line x1="90" y1="204" x2="90" y2="420" stroke="#14263a" stroke-width="3"/>
+<line x1="550" y1="204" x2="550" y2="420" stroke="#14263a" stroke-width="3"/>
+<rect x="200" y="100" width="140" height="80" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<text x="270" y="148" font-size="24" font-weight="bold" fill="#14263a" text-anchor="middle">m₁</text>
+<line x1="580" y1="180" x2="600" y2="160" stroke="#14263a" stroke-width="3"/>
+<circle cx="610" cy="160" r="22" fill="#f1f5f9" stroke="#14263a" stroke-width="3"/>
+<circle cx="610" cy="160" r="4" fill="#14263a"/>
+<line x1="340" y1="140" x2="610" y2="140" stroke="#14263a" stroke-width="2"/>
+<line x1="632" y1="160" x2="632" y2="300" stroke="#14263a" stroke-width="2"/>
+<rect x="602" y="300" width="60" height="70" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="632" y="343" font-size="24" font-weight="bold" fill="#14263a" text-anchor="middle">m₂</text>
+<line x1="340" y1="140" x2="430" y2="140" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
+<text x="380" y="126" font-size="24" font-weight="bold" fill="#0b7a75">T</text>
+<line x1="270" y1="176" x2="170" y2="176" stroke="#be123c" stroke-width="5" marker-end="url(#m4)"/>
+<text x="110" y="160" font-size="22" font-weight="bold" fill="#be123c">Fms</text>
+<line x1="632" y1="300" x2="632" y2="235" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
+<text x="642" y="262" font-size="24" font-weight="bold" fill="#0b7a75">T</text>
+<line x1="632" y1="370" x2="632" y2="430" stroke="#b45309" stroke-width="5" marker-end="url(#m2)"/>
+<text x="644" y="425" font-size="24" font-weight="bold" fill="#b45309">P₂</text>
+<line x1="700" y1="250" x2="700" y2="330" stroke="#14263a" stroke-width="2.5" marker-end="url(#m5)"/>
+<text x="710" y="300" font-size="22" fill="#14263a">a</text>
+<line x1="200" y1="70" x2="300" y2="70" stroke="#14263a" stroke-width="2.5" marker-end="url(#m5)"/>
+<text x="310" y="77" font-size="22" fill="#14263a">a</text>
+</svg>

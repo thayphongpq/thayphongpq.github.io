@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="310" fill="#ffffff"/>
+<line x1="40" y1="230.0" x2="240" y2="230.0" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="252,230.0 238,224.0 238,236.0" fill="#14263a"/>
+<line x1="40" y1="230.0" x2="40" y2="36" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="40,24 34,38 46,38" fill="#14263a"/>
+<text x="50" y="38" font-size="17" font-weight="700" fill="#14263a">v (m/s)</text>
+<text x="250" y="256.0" font-size="17" font-weight="700" fill="#14263a" text-anchor="end">t (s)</text>
+<text x="32" y="250.0" font-size="16" text-anchor="end" fill="#14263a">0</text>
+<polyline points="40.0,230.0 207.4,86.0" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<text x="133" y="268" font-size="19" font-weight="700" text-anchor="middle" fill="#b91c1c">a) v = a·t</text>
+<text x="133" y="292" font-size="16" text-anchor="middle" fill="#14263a">(v₀ = 0, a &gt; 0)</text>
+<line x1="306" y1="230.0" x2="506" y2="230.0" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="518,230.0 504,224.0 504,236.0" fill="#14263a"/>
+<line x1="306" y1="230.0" x2="306" y2="36" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="306,24 300,38 312,38" fill="#14263a"/>
+<text x="316" y="38" font-size="17" font-weight="700" fill="#14263a">v (m/s)</text>
+<text x="516" y="256.0" font-size="17" font-weight="700" fill="#14263a" text-anchor="end">t (s)</text>
+<text x="298" y="250.0" font-size="16" text-anchor="end" fill="#14263a">0</text>
+<polyline points="306.0,176.0 473.4,68.0" fill="none" stroke="#0b7a75" stroke-width="4"/>
+<text x="300" y="182" font-size="17" font-weight="700" text-anchor="end" fill="#0b7a75">v₀</text>
+<text x="399" y="268" font-size="19" font-weight="700" text-anchor="middle" fill="#0b7a75">b) v = v₀ + a·t</text>
+<text x="399" y="292" font-size="16" text-anchor="middle" fill="#14263a">(a &gt; 0: speeding up)</text>
+<line x1="572" y1="230.0" x2="772" y2="230.0" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="784,230.0 770,224.0 770,236.0" fill="#14263a"/>
+<line x1="572" y1="230.0" x2="572" y2="36" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="572,24 566,38 578,38" fill="#14263a"/>
+<text x="582" y="38" font-size="17" font-weight="700" fill="#14263a">v (m/s)</text>
+<text x="782" y="256.0" font-size="17" font-weight="700" fill="#14263a" text-anchor="end">t (s)</text>
+<text x="564" y="250.0" font-size="16" text-anchor="end" fill="#14263a">0</text>
+<polyline points="572.0,86.0 720.8,230.0" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<text x="566" y="92" font-size="17" font-weight="700" text-anchor="end" fill="#1d4ed8">v₀</text>
+<text x="665" y="268" font-size="19" font-weight="700" text-anchor="middle" fill="#1d4ed8">c) v = v₀ + a·t</text>
+<text x="665" y="292" font-size="16" text-anchor="middle" fill="#14263a">(a &lt; 0: slowing down)</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="330" fill="#ffffff"/>
+<defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#14263a" text-anchor="middle">A simple prediction model (mô hình dự báo)</text>
+<rect x="20" y="70" width="220" height="150" rx="12" fill="#e0f2f1" stroke="#0b7a75" stroke-width="3"/>
+<text x="130" y="102" font-size="20" font-weight="bold" fill="#0b7a75" text-anchor="middle">Input data</text>
+<text x="130" y="134" font-size="18" fill="#14263a" text-anchor="middle">m, F, μ, α, g</text>
+<text x="130" y="164" font-size="16" fill="#475569" text-anchor="middle">(dữ liệu đầu vào)</text>
+<rect x="290" y="70" width="220" height="150" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="400" y="102" font-size="20" font-weight="bold" fill="#1d4ed8" text-anchor="middle">Algorithm</text>
+<text x="400" y="134" font-size="18" fill="#14263a" text-anchor="middle">ΣF = m·a</text>
+<text x="400" y="160" font-size="16" fill="#14263a" text-anchor="middle">project on Ox, Oy</text>
+<text x="400" y="188" font-size="16" fill="#475569" text-anchor="middle">(định luật II Newton)</text>
+<rect x="560" y="70" width="220" height="150" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="670" y="102" font-size="20" font-weight="bold" fill="#b45309" text-anchor="middle">Output</text>
+<text x="670" y="134" font-size="18" fill="#14263a" text-anchor="middle">a → v, s, t</text>
+<text x="670" y="164" font-size="16" fill="#475569" text-anchor="middle">(kết quả dự báo)</text>
+<line x1="240" y1="145" x2="284" y2="145" stroke="#14263a" stroke-width="3" marker-end="url(#m5)"/>
+<line x1="510" y1="145" x2="554" y2="145" stroke="#14263a" stroke-width="3" marker-end="url(#m5)"/>
+<polyline points="670,220 670,280 130,280 130,226" fill="none" stroke="#be123c" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#m4)"/>
+<text x="400" y="270" font-size="18" fill="#be123c" text-anchor="middle">evaluate and adjust μ, α (đánh giá, điều chỉnh tham số)</text>
+<text x="400" y="314" font-size="17" fill="#475569" text-anchor="middle">Compare with experiment or simulation (so sánh với thí nghiệm, mô phỏng)</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Segoe UI, Arial, sans-serif"><rect width="800" height="330" fill="#ffffff"/><defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="32" font-size="22" font-weight="bold" fill="#14263a" text-anchor="middle">A self-balancing system (hệ tự cân bằng, ví dụ gimbal)</text>
+<rect x="20" y="70" width="170" height="130" rx="12" fill="#e0f2f1" stroke="#0b7a75" stroke-width="3"/>
+<text x="105" y="102" font-size="19" font-weight="bold" fill="#0b7a75" text-anchor="middle">Sensors</text>
+<text x="105" y="132" font-size="16" fill="#14263a" text-anchor="middle">tilt angle,</text>
+<text x="105" y="154" font-size="16" fill="#14263a" text-anchor="middle">centre of mass</text>
+<text x="105" y="182" font-size="15" fill="#475569" text-anchor="middle">(cảm biến)</text>
+<rect x="225" y="70" width="170" height="130" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="310" y="102" font-size="19" font-weight="bold" fill="#1d4ed8" text-anchor="middle">AI controller</text>
+<text x="310" y="132" font-size="16" fill="#14263a" text-anchor="middle">finds the moment</text>
+<text x="310" y="154" font-size="16" fill="#14263a" text-anchor="middle">to cancel ΣM</text>
+<text x="310" y="182" font-size="15" fill="#475569" text-anchor="middle">(bộ điều khiển)</text>
+<rect x="430" y="70" width="160" height="130" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="510" y="102" font-size="19" font-weight="bold" fill="#b45309" text-anchor="middle">Motors</text>
+<text x="510" y="132" font-size="16" fill="#14263a" text-anchor="middle">make an</text>
+<text x="510" y="154" font-size="16" fill="#14263a" text-anchor="middle">opposite moment</text>
+<text x="510" y="182" font-size="15" fill="#475569" text-anchor="middle">(động cơ)</text>
+<rect x="625" y="70" width="160" height="130" rx="12" fill="#f1f5f9" stroke="#14263a" stroke-width="3"/>
+<text x="705" y="102" font-size="17" font-weight="bold" fill="#14263a" text-anchor="middle">Camera / robot</text>
+<text x="705" y="140" font-size="16" fill="#14263a" text-anchor="middle">stays balanced</text>
+<text x="705" y="166" font-size="15" fill="#475569" text-anchor="middle">(vật giữ cân bằng)</text>
+<line x1="190" y1="135" x2="219" y2="135" stroke="#14263a" stroke-width="3" marker-end="url(#m5)"/>
+<line x1="395" y1="135" x2="424" y2="135" stroke="#14263a" stroke-width="3" marker-end="url(#m5)"/>
+<line x1="590" y1="135" x2="619" y2="135" stroke="#14263a" stroke-width="3" marker-end="url(#m5)"/>
+<polyline points="705,200 705,260 105,260 105,206" fill="none" stroke="#be123c" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#m4)"/>
+<text x="400" y="250" font-size="17" fill="#be123c" text-anchor="middle">feedback: measure again many times per second (đo lại liên tục)</text>
+<text x="400" y="305" font-size="18" fill="#14263a" text-anchor="middle">Goal: ΣF = 0 and ΣM = 0</text>
+</svg>

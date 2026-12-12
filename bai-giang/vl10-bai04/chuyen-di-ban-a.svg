@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="340" fill="#ffffff"/>
+  <defs>
+    <marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+    <marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+    <marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+    <marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker>
+    <marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <line x1="50" y1="260" x2="770" y2="260" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+  <text x="770" y="245" text-anchor="end" font-size="18" fill="#14263a">x (m)</text>
+  <circle cx="100" cy="260" r="9" fill="#14263a"/><circle cx="300" cy="260" r="9" fill="#14263a"/>
+  <circle cx="500" cy="260" r="9" fill="#14263a"/><circle cx="700" cy="260" r="9" fill="#14263a"/>
+  <text x="100" y="292" text-anchor="middle" font-size="18" fill="#14263a">0</text>
+  <text x="300" y="292" text-anchor="middle" font-size="18" fill="#14263a">400</text>
+  <text x="500" y="292" text-anchor="middle" font-size="18" fill="#14263a">800</text>
+  <text x="700" y="292" text-anchor="middle" font-size="18" fill="#14263a">1200</text>
+  <text x="100" y="320" text-anchor="middle" font-size="17" fill="#475569">home</text>
+  <text x="300" y="320" text-anchor="middle" font-size="17" fill="#475569">petrol station</text>
+  <text x="500" y="320" text-anchor="middle" font-size="17" fill="#475569">supermarket</text>
+  <text x="700" y="320" text-anchor="middle" font-size="17" fill="#475569">school</text>
+  <line x1="100" y1="210" x2="498" y2="210" stroke="#1d4ed8" stroke-width="5" marker-end="url(#xanh)"/>
+  <text x="300" y="198" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">① 800 m</text>
+  <line x1="500" y1="150" x2="102" y2="150" stroke="#b45309" stroke-width="5" marker-end="url(#cam)"/>
+  <text x="300" y="138" text-anchor="middle" font-size="19" font-weight="700" fill="#b45309">② 800 m (back home)</text>
+  <line x1="100" y1="90" x2="698" y2="90" stroke="#0b7a75" stroke-width="5" marker-end="url(#luc)"/>
+  <text x="400" y="78" text-anchor="middle" font-size="19" font-weight="700" fill="#0b7a75">③ 1200 m</text>
+  <text x="400" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">s = 800 + 800 + 1200 = 2800 m;  d = 1200 m</text>
+</svg>

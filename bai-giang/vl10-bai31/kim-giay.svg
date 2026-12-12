@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="440" fill="#ffffff"/>
+  <text x="400" y="30" text-anchor="middle" font-size="21" font-weight="700" fill="#14263a">Two points on a second hand</text>
+  <circle cx="230" cy="235" r="195" fill="#f8fafc" stroke="#94a3b8" stroke-width="3"/>
+  <line x1="230" y1="235" x2="230.0" y2="50.0" stroke="#94a3b8" stroke-width="5" stroke-dasharray="8 5"/>
+  <line x1="230" y1="235" x2="371.7" y2="116.1" stroke="#14263a" stroke-width="5"/>
+  <polyline points="230.0,165.0 232.5,165.0 235.1,165.2 237.6,165.4 240.1,165.7 242.7,166.2 245.2,166.7 247.6,167.3 250.1,167.9 252.5,168.7 254.9,169.6 257.3,170.5 259.6,171.6 261.9,172.7 264.1,173.9 266.3,175.2 268.5,176.5 270.6,178.0 272.6,179.5 274.6,181.1 276.5,182.7 278.4,184.4 280.2,186.2 282.0,188.1 283.6,190.0" fill="none" stroke="#0b7a75" stroke-width="5"/>
+  <polyline points="230.0,70.0 236.0,70.1 242.0,70.4 248.0,71.0 253.9,71.7 259.8,72.7 265.7,73.9 271.5,75.3 277.3,76.9 283.0,78.8 288.7,80.8 294.2,83.0 299.7,85.5 305.1,88.1 310.4,90.9 315.6,93.9 320.7,97.1 325.6,100.5 330.4,104.1 335.1,107.8 339.7,111.7 344.1,115.8 348.4,120.0 352.5,124.4 356.4,128.9" fill="none" stroke="#b45309" stroke-width="5"/>
+  <polyline points="230.0,200.0 233.1,200.1 236.1,200.5 239.1,201.2 242.0,202.1 244.8,203.3 247.5,204.7 250.1,206.3 252.5,208.2 254.7,210.3 256.8,212.5" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="244" y="195" font-size="18" font-weight="700" fill="#1d4ed8">θ</text>
+  <circle cx="230" cy="235" r="7" fill="#14263a"/>
+  <text x="204" y="259" font-size="18" font-weight="700" fill="#14263a">O</text>
+  <circle cx="230.0" cy="165.0" r="6" fill="#0b7a75"/>
+  <circle cx="283.6" cy="190.0" r="7" fill="#0b7a75"/>
+  <circle cx="230.0" cy="70.0" r="6" fill="#b45309"/>
+  <circle cx="356.4" cy="128.9" r="7" fill="#b45309"/>
+  <text x="295.6" y="208.0" font-size="18" font-weight="700" fill="#0b7a75">1</text>
+  <text x="368.4" y="138.9" font-size="18" font-weight="700" fill="#b45309">2</text>
+  <text x="270" y="153" font-size="16" fill="#0b7a75">s₁</text>
+  <text x="325" y="55" font-size="16" fill="#b45309">s₂</text>
+  <text x="470" y="110" font-size="18" fill="#14263a">In the same time Δt:</text>
+  <text x="470" y="150" font-size="18" fill="#14263a">• same angle θ</text>
+  <text x="470" y="180" font-size="16" fill="#475569">  (same angular speed ω)</text>
+  <text x="470" y="220" font-size="18" fill="#14263a">• s₂ &gt; s₁</text>
+  <text x="470" y="250" font-size="16" fill="#475569">  (point 2 is farther from O)</text>
+  <text x="470" y="295" font-size="19" font-weight="700" fill="#b45309">→ v₂ &gt; v₁, v = ω·r</text>
+  <text x="470" y="345" font-size="16" fill="#475569">Cùng góc quay θ, điểm xa tâm</text>
+  <text x="470" y="370" font-size="16" fill="#475569">đi quãng đường dài hơn → nhanh hơn</text>
+</svg>

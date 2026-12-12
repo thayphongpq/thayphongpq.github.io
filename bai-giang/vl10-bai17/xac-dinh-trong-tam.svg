@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="430" fill="#ffffff"/>
+<defs><marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker><marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="400" y="32" font-size="20" fill="#14263a" text-anchor="middle" font-weight="700">Finding G with a plumb line · Xác định trọng tâm bằng dây dọi</text>
+<text x="140" y="66" font-size="17" fill="#14263a" text-anchor="middle" font-weight="700">Step 1: hang at A</text>
+<text x="140" y="88" font-size="15" fill="#475569" text-anchor="middle">Bước 1: treo tại A</text>
+<line x1="90.0" y1="110.0" x2="190.0" y2="110.0" stroke="#94a3b8" stroke-width="8"/>
+<line x1="140.0" y1="110.0" x2="140.0" y2="140.0" stroke="#14263a" stroke-width="2"/>
+<polygon points="140.0,140.0 237.3,255.9 191.3,332.5 86.2,316.4 60.2,238.1 78.6,155.3" fill="#fde7c8" stroke="#b45309" stroke-width="3"/>
+<line x1="140.0" y1="140.0" x2="140.0" y2="324.6" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="140.0" cy="140.0" r="5" fill="#14263a"/>
+<text x="126" y="136" font-size="18" fill="#14263a" text-anchor="middle" font-weight="700">A</text>
+<text x="150" y="347" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="700">B</text>
+<circle cx="140.0" cy="324.6" r="5" fill="#1d4ed8"/>
+<text x="400" y="66" font-size="17" fill="#14263a" text-anchor="middle" font-weight="700">Step 2: hang at C</text>
+<text x="400" y="88" font-size="15" fill="#475569" text-anchor="middle">Bước 2: treo tại C</text>
+<line x1="350.0" y1="110.0" x2="450.0" y2="110.0" stroke="#94a3b8" stroke-width="8"/>
+<line x1="400.0" y1="110.0" x2="400.0" y2="140.0" stroke="#14263a" stroke-width="2"/>
+<polygon points="349.4,332.7 322.1,183.9 400.0,140.0 483.3,206.0 467.3,286.9 410.3,349.7" fill="#fde7c8" stroke="#b45309" stroke-width="3"/>
+<line x1="400.0" y1="140.0" x2="400.0" y2="346.9" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="400.0" cy="140.0" r="5" fill="#14263a"/>
+<text x="386" y="136" font-size="18" fill="#14263a" text-anchor="middle" font-weight="700">C</text>
+<text x="410" y="369" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="700">D</text>
+<circle cx="400.0" cy="346.9" r="5" fill="#1d4ed8"/>
+<text x="660" y="66" font-size="17" fill="#14263a" text-anchor="middle" font-weight="700">Step 3: G = AB ∩ CD</text>
+<text x="660" y="88" font-size="15" fill="#475569" text-anchor="middle">Bước 3: G là giao điểm</text>
+<polygon points="573.6,195.1 723.6,175.1 763.6,255.1 693.6,335.1 613.6,315.1 553.6,255.1" fill="#fde7c8" stroke="#b45309" stroke-width="3"/>
+<line x1="573.6" y1="195.1" x2="729.4" y2="294.1" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="573.6" cy="195.1" r="5" fill="#14263a"/>
+<circle cx="729.4" cy="294.1" r="5" fill="#1d4ed8"/>
+<text x="560" y="187" font-size="18" fill="#14263a" text-anchor="middle" font-weight="700">A</text>
+<text x="737" y="318" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="700">B</text>
+<line x1="763.6" y1="255.1" x2="557.0" y2="244.9" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="763.6" cy="255.1" r="5" fill="#14263a"/>
+<circle cx="557.0" cy="244.9" r="5" fill="#1d4ed8"/>
+<text x="778" y="247" font-size="18" fill="#14263a" text-anchor="middle" font-weight="700">C</text>
+<text x="565" y="269" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="700">D</text>
+<circle cx="660.0" cy="250.0" r="7" fill="#dc2626"/>
+<text x="676" y="240" font-size="20" fill="#dc2626" text-anchor="start" font-weight="700">G</text>
+<text x="400" y="412" font-size="16" fill="#0b7a75" text-anchor="middle">At rest, T and P lie on one vertical line, so G is on the line of the string.</text>
+
+</svg>

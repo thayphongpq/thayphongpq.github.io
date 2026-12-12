@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, Arial, sans-serif"><rect width="800" height="440" fill="#ffffff"/><defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="30" font-size="21" font-weight="bold" fill="#14263a" text-anchor="middle">Two concurrent forces on a steel board (bảng thép)</text>
+<rect x="15" y="50" width="380" height="380" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<rect x="405" y="50" width="380" height="380" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="30" y="78" font-size="20" font-weight="bold" fill="#14263a">a) two force meters</text>
+<text x="420" y="78" font-size="20" font-weight="bold" fill="#14263a">b) one force meter</text>
+<rect x="185" y="370" width="40" height="22" fill="#475569"/>
+<line x1="205" y1="370" x2="205" y2="250" stroke="#b45309" stroke-width="5"/>
+<text x="214" y="330" font-size="16" fill="#b45309">rubber band</text>
+<circle cx="205" cy="250" r="7" fill="#14263a"/>
+<text x="216" y="276" font-size="18" font-weight="bold" fill="#14263a">O ≡ A₁</text>
+<path d="M150 250 L260 250" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M150 250 L160 222 L178 202 L205 195 L232 202 L250 222 L260 250" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="205" y1="250" x2="95" y2="120" stroke="#14263a" stroke-width="1.5"/>
+<line x1="205" y1="250" x2="345" y2="140" stroke="#14263a" stroke-width="1.5"/>
+<rect x="60" y="94" width="60" height="26" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<rect x="330" y="116" width="60" height="26" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<line x1="205" y1="250" x2="140" y2="173" stroke="#1d4ed8" stroke-width="5" marker-end="url(#m1)"/>
+<text x="96" y="200" font-size="22" font-weight="bold" fill="#1d4ed8">F₁</text>
+<line x1="205" y1="250" x2="290" y2="183" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
+<text x="292" y="214" font-size="22" font-weight="bold" fill="#0b7a75">F₂</text>
+<text x="196" y="232" font-size="18" fill="#14263a">α</text>
+<text x="30" y="420" font-size="15" fill="#475569">protractor centre O at the knot</text>
+<rect x="670" y="370" width="40" height="22" fill="#475569"/>
+<line x1="690" y1="370" x2="690" y2="250" stroke="#b45309" stroke-width="5"/>
+<circle cx="690" cy="250" r="7" fill="#14263a"/>
+<text x="655" y="270" font-size="18" font-weight="bold" fill="#14263a">A₁</text>
+<line x1="690" y1="250" x2="690" y2="120" stroke="#14263a" stroke-width="1.5"/>
+<rect x="677" y="94" width="26" height="60" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<line x1="690" y1="250" x2="690" y2="165" stroke="#be123c" stroke-width="5" marker-end="url(#m4)"/>
+<text x="701" y="200" font-size="22" font-weight="bold" fill="#be123c">Ftn</text>
+<text x="420" y="330" font-size="16" fill="#475569">pull the knot back to the</text>
+<text x="420" y="352" font-size="16" fill="#475569">same mark A₁ (cùng điểm A₁)</text>
+<text x="420" y="420" font-size="15" fill="#475569">reading = experimental resultant</text>
+</svg>

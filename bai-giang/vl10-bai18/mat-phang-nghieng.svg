@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="470" fill="#ffffff"/>
+<defs><marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker><marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="400" y="30" font-size="19" fill="#14263a" text-anchor="middle" font-weight="700">A block slides down a slope · Vật trượt xuống mặt phẳng nghiêng</text>
+<polygon points="80,400 680,400 680.0,53.6" fill="#f1f5f9" stroke="#14263a" stroke-width="2"/>
+<polygon points="322.5,260.0 409.1,210.0 374.1,149.4 287.5,199.4" fill="#fde7c8" stroke="#b45309" stroke-width="3"/>
+<line x1="348.3" y1="204.7" x2="348.3" y2="345.8" stroke="#dc2626" stroke-width="5" marker-end="url(#do)"/>
+<text x="360" y="346" font-size="20" fill="#dc2626" text-anchor="start" font-weight="700">P</text>
+<line x1="348.3" y1="204.7" x2="287.2" y2="98.9" stroke="#0b7a75" stroke-width="5" marker-end="url(#luc)"/>
+<text x="271" y="99" font-size="20" fill="#0b7a75" text-anchor="end" font-weight="700">N</text>
+<line x1="365.8" y1="235.0" x2="443.3" y2="190.3" stroke="#1d4ed8" stroke-width="5" marker-end="url(#xanh)"/>
+<text x="451" y="218" font-size="19" fill="#1d4ed8" text-anchor="start" font-weight="700">F_ms</text>
+<line x1="241.5" y1="179.7" x2="172.2" y2="219.7" stroke="#475569" stroke-width="3" marker-end="url(#den)"/>
+<text x="162" y="212" font-size="16" fill="#475569" text-anchor="end">motion</text>
+<circle cx="348.3" cy="204.7" r="5" fill="#14263a"/>
+<text x="160" y="392" font-size="18" fill="#14263a" text-anchor="start">α = 30°</text>
+<text x="400" y="446" font-size="18" fill="#14263a" text-anchor="middle">N = P·cos α ;  F_ms = μN ;  a = g(sin α − μ·cos α)</text>
+
+</svg>

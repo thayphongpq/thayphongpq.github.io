@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif"><rect width="800" height="400" fill="#ffffff"/><defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="32" font-size="22" font-weight="bold" fill="#14263a" text-anchor="middle">A uniform beam on two supports</text>
+<rect x="100" y="200" width="600" height="20" fill="#fde68a" stroke="#b45309" stroke-width="2.5"/>
+<polygon points="100,220 80,260 120,260" fill="#475569"/>
+<polygon points="700,220 680,260 720,260" fill="#475569"/>
+<text x="62" y="214" font-size="20" font-weight="bold" fill="#14263a">A</text>
+<text x="724" y="214" font-size="20" font-weight="bold" fill="#14263a">B</text>
+<line x1="100" y1="200" x2="100" y2="90" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
+<text x="112" y="100" font-size="22" font-weight="bold" fill="#0b7a75">NA</text>
+<line x1="700" y1="200" x2="700" y2="110" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
+<text x="712" y="120" font-size="22" font-weight="bold" fill="#0b7a75">NB</text>
+<rect x="225" y="150" width="50" height="50" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2.5"/>
+<line x1="250" y1="220" x2="250" y2="330" stroke="#1d4ed8" stroke-width="5" marker-end="url(#m1)"/>
+<text x="262" y="320" font-size="20" font-weight="bold" fill="#1d4ed8">P₁ = 600 N</text>
+<circle cx="400" cy="210" r="6" fill="#14263a"/>
+<text x="408" y="194" font-size="18" fill="#14263a">G</text>
+<line x1="400" y1="210" x2="400" y2="290" stroke="#b45309" stroke-width="5" marker-end="url(#m2)"/>
+<text x="412" y="280" font-size="20" font-weight="bold" fill="#b45309">P = 200 N</text>
+<line x1="100" y1="360" x2="242" y2="360" stroke="#14263a" stroke-width="2" marker-end="url(#m5)"/>
+<text x="150" y="385" font-size="18" fill="#14263a">1 m</text>
+<line x1="100" y1="300" x2="100" y2="370" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="400" y1="300" x2="400" y2="370" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="400" y1="360" x2="692" y2="360" stroke="#14263a" stroke-width="2" marker-end="url(#m5)"/>
+<text x="540" y="385" font-size="18" fill="#14263a">2 m</text>
+<text x="580" y="290" font-size="18" fill="#475569">AB = 4 m</text>
+</svg>

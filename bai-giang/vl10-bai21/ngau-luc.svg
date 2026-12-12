@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, Arial, sans-serif"><rect width="800" height="440" fill="#ffffff"/><defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="32" font-size="22" font-weight="bold" fill="#14263a" text-anchor="middle">A couple: two equal, opposite, parallel forces</text>
+<circle cx="330" cy="240" r="130" fill="#f1f5f9" stroke="#14263a" stroke-width="5"/>
+<line x1="330" y1="110" x2="330" y2="370" stroke="#14263a" stroke-width="3"/>
+<line x1="200" y1="240" x2="460" y2="240" stroke="#14263a" stroke-width="3"/>
+<circle cx="330" cy="240" r="9" fill="#14263a"/>
+<text x="342" y="232" font-size="20" font-weight="bold" fill="#14263a">O</text>
+<line x1="330" y1="110" x2="480" y2="110" stroke="#1d4ed8" stroke-width="5" marker-end="url(#m1)"/>
+<text x="490" y="118" font-size="24" font-weight="bold" fill="#1d4ed8">F₁</text>
+<line x1="330" y1="370" x2="180" y2="370" stroke="#1d4ed8" stroke-width="5" marker-end="url(#m1)"/>
+<text x="140" y="378" font-size="24" font-weight="bold" fill="#1d4ed8">F₂</text>
+<line x1="80" y1="110" x2="330" y2="110" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="330" y1="370" x2="600" y2="370" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="600" y1="240" x2="600" y2="118" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#m3)"/>
+<line x1="600" y1="240" x2="600" y2="362" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#m3)"/>
+<text x="612" y="250" font-size="22" font-weight="bold" fill="#0b7a75">d = d₁ + d₂</text>
+<text x="250" y="180" font-size="20" fill="#14263a">d₁</text>
+<text x="250" y="315" font-size="20" fill="#14263a">d₂</text>
+<text x="400" y="425" font-size="20" fill="#14263a" text-anchor="middle">F₁ = F₂ = F → M = F·d (steering wheel – vô lăng)</text>
+</svg>

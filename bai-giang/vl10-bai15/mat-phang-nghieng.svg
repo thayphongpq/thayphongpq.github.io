@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="380" fill="#ffffff"/>
+<defs>
+<marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+<marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+</defs>
+<text x="400" y="30" text-anchor="middle" font-size="21" font-weight="700" fill="#14263a">A block on a smooth incline · Vật trên mặt phẳng nghiêng</text>
+<polygon points="60,70 60,350 545,350" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<polygon points="228.9,167.5 289.5,202.5 311.5,164.4 250.9,129.4" fill="#94a3b8" stroke="#14263a" stroke-width="2"/>
+<line x1="270.2" y1="285.9" x2="322.2" y2="195.9" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="270.2" y1="285.9" x2="218.2" y2="255.9" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="270.2" y1="165.9" x2="270.2" y2="285.9" stroke="#b45309" stroke-width="5" marker-end="url(#cam)"/>
+<line x1="270.2" y1="165.9" x2="322.2" y2="195.9" stroke="#b91c1c" stroke-width="4" marker-end="url(#do)"/>
+<line x1="270.2" y1="165.9" x2="218.2" y2="255.9" stroke="#1d4ed8" stroke-width="4" marker-end="url(#xanh)"/>
+<line x1="270.2" y1="165.9" x2="322.1" y2="75.9" stroke="#0b7a75" stroke-width="5" marker-end="url(#luc)"/>
+<text x="280.2" y="285.9" font-size="21" font-weight="700" fill="#b45309">P⃗</text>
+<text x="330.2" y="199.9" font-size="21" font-weight="700" fill="#b91c1c">P⃗₁</text>
+<text x="176.2" y="265.9" font-size="21" font-weight="700" fill="#1d4ed8">P⃗₂</text>
+<text x="332.1" y="81.9" font-size="21" font-weight="700" fill="#0b7a75">N⃗</text>
+<circle cx="270.2" cy="165.9" r="5" fill="#14263a"/>
+<path d="M470,350 L474,330 L481,315" fill="none" stroke="#14263a" stroke-width="2"/>
+<text x="440" y="340" font-size="20" font-weight="700" fill="#14263a">α</text>
+<text x="590" y="110" font-size="18" fill="#14263a">m = 5 kg, α = 30°</text>
+<text x="572" y="140" font-size="17" fill="#14263a">g = 10 m/s², no friction</text>
+<text x="590" y="185" font-size="18" fill="#b91c1c">P₁ = P sin α = 25 N</text>
+<text x="590" y="215" font-size="18" fill="#1d4ed8">P₂ = P cos α ≈ 43.3 N</text>
+<text x="590" y="245" font-size="18" fill="#0b7a75">N = P₂ ≈ 43.3 N</text>
+<text x="590" y="285" font-size="19" font-weight="700" fill="#14263a">a = P₁ / m = 5 m/s²</text>
+</svg>

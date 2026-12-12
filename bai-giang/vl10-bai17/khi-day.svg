@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="550" fill="#ffffff"/>
+<defs><marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker><marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="400" y="30" font-size="20" fill="#14263a" text-anchor="middle" font-weight="700">A monkey hangs from a rope · Khỉ treo trên dây (minh hoạ)</text>
+<rect x="294" y="88" width="16" height="376" fill="#94a3b8"/>
+<rect x="670" y="88" width="16" height="376" fill="#94a3b8"/>
+<line x1="310.0" y1="94.1" x2="400.0" y2="250.0" stroke="#14263a" stroke-width="3"/>
+<line x1="400.0" y1="250.0" x2="670.2" y2="94.0" stroke="#14263a" stroke-width="3"/>
+<line x1="280.0" y1="250.0" x2="550.0" y2="250.0" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="338" y="238" font-size="17" fill="#475569" text-anchor="middle">60°</text>
+<text x="510" y="238" font-size="17" fill="#475569" text-anchor="middle">30°</text>
+<line x1="400.0" y1="250.0" x2="400.0" y2="290.0" stroke="#7c4a1e" stroke-width="6"/>
+<circle cx="400" cy="304" r="20" fill="#c08a52"/>
+<ellipse cx="400" cy="352" rx="24" ry="30" fill="#a86b32"/>
+<line x1="400.0" y1="250.0" x2="352.4" y2="167.5" stroke="#1d4ed8" stroke-width="5" marker-end="url(#xanh)"/>
+<line x1="400.0" y1="250.0" x2="447.6" y2="222.5" stroke="#0b7a75" stroke-width="5" marker-end="url(#luc)"/>
+<circle cx="400.0" cy="250.0" r="5" fill="#14263a"/>
+<line x1="400.0" y1="352.0" x2="400.0" y2="462.0" stroke="#dc2626" stroke-width="5" marker-end="url(#do)"/>
+<text x="378" y="174" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="700">T₁</text>
+<text x="454" y="210" font-size="20" fill="#0b7a75" text-anchor="middle" font-weight="700">T₂</text>
+<text x="418" y="462" font-size="20" fill="#dc2626" text-anchor="start" font-weight="700">P</text>
+<text x="60" y="505" font-size="17" fill="#14263a" text-anchor="start">Horizontal: T₁·cos 60° = T₂·cos 30°  →  T₁ = √3·T₂ ≈ 1.73·T₂</text>
+<text x="60" y="533" font-size="17" fill="#0b7a75" text-anchor="start" font-weight="700">The steeper part of the rope has the bigger tension: T₁ > T₂.</text>
+
+</svg>

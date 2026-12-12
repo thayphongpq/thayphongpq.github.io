@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="440" fill="#ffffff"/>
+<defs><marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker><marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="400" y="30" font-size="19" fill="#14263a" text-anchor="middle" font-weight="700">Sliding friction against normal force (illustrative data)</text>
+<line x1="110.0" y1="360.0" x2="750.0" y2="360.0" stroke="#14263a" stroke-width="2" marker-end="url(#den)"/>
+<line x1="110.0" y1="360.0" x2="110.0" y2="60.0" stroke="#14263a" stroke-width="2" marker-end="url(#den)"/>
+<text x="750" y="400" font-size="17" fill="#14263a" text-anchor="end">N (N)</text>
+<text x="100" y="62" font-size="17" fill="#14263a" text-anchor="end">F_ms (N)</text>
+<line x1="270.0" y1="360.0" x2="270.0" y2="366.0" stroke="#14263a" stroke-width="2"/>
+<text x="270" y="386" font-size="16" fill="#14263a" text-anchor="middle">0.8</text>
+<line x1="430.0" y1="360.0" x2="430.0" y2="366.0" stroke="#14263a" stroke-width="2"/>
+<text x="430" y="386" font-size="16" fill="#14263a" text-anchor="middle">1.6</text>
+<line x1="590.0" y1="360.0" x2="590.0" y2="366.0" stroke="#14263a" stroke-width="2"/>
+<text x="590" y="386" font-size="16" fill="#14263a" text-anchor="middle">2.4</text>
+<line x1="104.0" y1="280.0" x2="110.0" y2="280.0" stroke="#14263a" stroke-width="2"/>
+<text x="100" y="286" font-size="16" fill="#14263a" text-anchor="end">0.2</text>
+<line x1="110.0" y1="280.0" x2="750.0" y2="280.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="104.0" y1="200.0" x2="110.0" y2="200.0" stroke="#14263a" stroke-width="2"/>
+<text x="100" y="206" font-size="16" fill="#14263a" text-anchor="end">0.4</text>
+<line x1="110.0" y1="200.0" x2="750.0" y2="200.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="104.0" y1="120.0" x2="110.0" y2="120.0" stroke="#14263a" stroke-width="2"/>
+<text x="100" y="126" font-size="16" fill="#14263a" text-anchor="end">0.6</text>
+<line x1="110.0" y1="120.0" x2="750.0" y2="120.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110.0" y1="360.0" x2="670.0" y2="80.0" stroke="#0b7a75" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="270.0" cy="280.0" r="8" fill="#b45309"/>
+<circle cx="430.0" cy="200.0" r="8" fill="#b45309"/>
+<circle cx="590.0" cy="120.0" r="8" fill="#b45309"/>
+<text x="510" y="72" font-size="18" fill="#0b7a75" text-anchor="middle" font-weight="700">slope = μ = 0.25</text>
+<text x="400" y="422" font-size="16" fill="#475569" text-anchor="middle">1, 2, 3 wooden blocks · F_ms ∝ N</text>
+
+</svg>

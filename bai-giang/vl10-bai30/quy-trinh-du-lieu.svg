@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="330" fill="#ffffff"/>
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <text x="400" y="30" text-anchor="middle" font-size="21" font-weight="700" fill="#14263a">From light gate to momentum – like an AI pipeline</text>
+  <rect x="15" y="60" width="175" height="130" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="102" y="88" text-anchor="middle" font-size="17" font-weight="700" fill="#1d4ed8">1. INPUT</text>
+  <text x="102" y="118" text-anchor="middle" font-size="15" fill="#14263a">light beam is</text>
+  <text x="102" y="140" text-anchor="middle" font-size="15" fill="#14263a">blocked → time t</text>
+  <text x="102" y="170" text-anchor="middle" font-size="14" fill="#475569">(light gate)</text>
+  <line x1="192" y1="125" x2="218" y2="125" stroke="#14263a" stroke-width="3" marker-end="url(#k)"/>
+  <rect x="222" y="60" width="175" height="130" rx="10" fill="#ccfbf1" stroke="#0b7a75" stroke-width="2"/>
+  <text x="310" y="88" text-anchor="middle" font-size="17" font-weight="700" fill="#0b7a75">2. ALGORITHM</text>
+  <text x="310" y="118" text-anchor="middle" font-size="16" fill="#14263a">v = d / t</text>
+  <text x="310" y="142" text-anchor="middle" font-size="16" fill="#14263a">p = m · v</text>
+  <text x="310" y="170" text-anchor="middle" font-size="14" fill="#475569">(timer, spreadsheet)</text>
+  <line x1="399" y1="125" x2="425" y2="125" stroke="#14263a" stroke-width="3" marker-end="url(#k)"/>
+  <rect x="429" y="60" width="175" height="130" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="517" y="88" text-anchor="middle" font-size="17" font-weight="700" fill="#b45309">3. OUTPUT</text>
+  <text x="517" y="118" text-anchor="middle" font-size="15" fill="#14263a">p before,</text>
+  <text x="517" y="140" text-anchor="middle" font-size="15" fill="#14263a">p′ after</text>
+  <text x="517" y="170" text-anchor="middle" font-size="14" fill="#475569">(display, table)</text>
+  <line x1="606" y1="125" x2="632" y2="125" stroke="#14263a" stroke-width="3" marker-end="url(#k)"/>
+  <rect x="636" y="60" width="150" height="130" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="711" y="88" text-anchor="middle" font-size="17" font-weight="700" fill="#14263a">4. EVALUATE</text>
+  <text x="711" y="118" text-anchor="middle" font-size="15" fill="#14263a">error δ</text>
+  <text x="711" y="142" text-anchor="middle" font-size="15" fill="#14263a">compare</text>
+  <text x="711" y="164" text-anchor="middle" font-size="15" fill="#14263a">with theory</text>
+  <rect x="15" y="225" width="771" height="80" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="400" y="255" text-anchor="middle" font-size="17" font-weight="700" fill="#14263a">AI development: collect data → process with an algorithm → evaluate errors</text>
+  <text x="400" y="285" text-anchor="middle" font-size="16" fill="#475569">Thu thập dữ liệu → xử lí bằng thuật toán → đánh giá sai số</text>
+</svg>

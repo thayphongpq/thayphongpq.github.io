@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" font-family="Segoe UI, Arial, sans-serif">
+<rect width="720" height="390" fill="#ffffff"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<line x1="90" y1="330" x2="690" y2="330" stroke="#14263a" stroke-width="2.5" marker-end="url(#ax)"/>
+<line x1="90" y1="330" x2="90" y2="40" stroke="#14263a" stroke-width="2.5" marker-end="url(#ax)"/>
+<text x="78" y="46" text-anchor="end" font-size="17" fill="#14263a" font-weight="700">t (°C)</text>
+<text x="686" y="360" text-anchor="end" font-size="16" fill="#14263a">time (min) · thời gian</text>
+<text x="80" y="350" text-anchor="end" font-size="16" fill="#14263a">O</text>
+<line x1="90" y1="90.0" x2="380" y2="90.0" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="80" y="96.0" text-anchor="end" font-size="16" fill="#14263a">100</text>
+<text x="80" y="288.0" text-anchor="end" font-size="16" fill="#14263a">20</text>
+<path d="M90,282 C200,181 300,109 380,90 L660,90" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="380" cy="90" r="5" fill="#b45309"/><text x="255" y="219.60000000000002" text-anchor="middle" font-size="16" fill="#0b7a75" font-weight="700">Water heats up</text>
+<text x="255" y="239.60000000000002" text-anchor="middle" font-size="16" fill="#475569">nhiệt độ nước tăng dần</text>
+<text x="520" y="56.0" text-anchor="middle" font-size="16" fill="#b45309" font-weight="700">Boiling: t stays at 100 °C</text>
+<text x="520" y="76.0" text-anchor="middle" font-size="16" fill="#475569">đang sôi: nhiệt độ không đổi</text>
+<text x="560" y="288" text-anchor="middle" font-size="16" fill="#475569" font-style="italic">at standard pressure</text>
+<text x="560" y="310" text-anchor="middle" font-size="16" fill="#475569" font-style="italic">(ở áp suất tiêu chuẩn)</text>
+</svg>

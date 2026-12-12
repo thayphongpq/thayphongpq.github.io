@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="720" height="380" fill="#ffffff"/>
+<defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1d4ed8"/></marker>
+<marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b45309"/></marker>
+<marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b7a75"/></marker></defs>
+<polyline points="60,320 60,270 140,270 140,220 220,220 220,170 300,170 300,120 380,120 380,70 460,70 460,320 60,320" fill="#e2e8f0" stroke="#14263a" stroke-width="3"/>
+<line x1="60" y1="320" x2="452" y2="75" stroke="#1d4ed8" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#m1)"/>
+<text x="230" y="170" font-size="22" font-weight="bold" fill="#1d4ed8">d</text>
+<line x1="505" y1="320" x2="505" y2="74" stroke="#b45309" stroke-width="4" marker-end="url(#m2)"/>
+<line x1="460" y1="70" x2="540" y2="70" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="518" y="190" font-size="20" font-weight="bold" fill="#b45309">h = 20 × 0.15 m</text>
+<text x="518" y="216" font-size="20" font-weight="bold" fill="#b45309">= 3 m</text>
+<line x1="300" y1="300" x2="300" y2="215" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
+<text x="312" y="250" font-size="20" font-weight="bold" fill="#0b7a75">F = P = 500 N</text>
+<text x="60" y="360" font-size="18" fill="#14263a">20 steps, each 15 cm high (drawn: 5 steps) · 20 bậc, mỗi bậc cao 15 cm</text>
+<text x="60" y="34" font-size="20" font-weight="bold" fill="#14263a">A = F · d · cos α = F · h</text>
+</svg>

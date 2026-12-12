@@ -1,0 +1,755 @@
+/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 15. Định luật 2 Newton
+   Nguồn:
+   - PowerPoint của thầy Lâm Thế Phong: "Bai 15 định luật II Niu ton.pptx" (Google Drive) – đã đọc phần chữ và xem
+     ảnh các slide (chuyển sang PDF) để lấy lại công thức, đồ thị, đáp số bị mất khi đọc chữ.
+     Khởi động “Đuổi hình bắt chữ” (QUÁN TÍNH, ĐỊNH LUẬT I NEWTON, KHỐI LƯỢNG, LỰC, GIA TỐC, NEWTON); hoạt động đẩy xe chở hàng;
+     I. Định luật II Newton (bảng đại lượng – kí hiệu – đơn vị, 1 N = 1 kg·m/s²; bài tập VD 1, 2, 3); II. Khối lượng và quán tính
+     (đồ thị F – a, m = 0,5 kg); III. Thí nghiệm minh hoạ (máng đệm khí, bảng kết quả, hoạt động nhóm 1+3, 2+4);
+     luyện tập Câu 1–4 (hệ thức, quả bóng 0,5 kg, xe đồ chơi 20 N / 50 N, máy bay và đường băng).
+   - PowerPoint Bài 16 của thầy ("Bai 16 Dinh luat III Niuton.ppt", phần ôn tập): bài “BT3” vật 5 kg trên mặt phẳng nghiêng 30°
+     được dùng ở slide 17 vì Phụ lục I yêu cầu giải bài toán trên mặt phẳng nghiêng.
+   - Phụ lục I và Phụ lục III: 2 tiết, tuần 13, 14, địa điểm phòng thực hành; năng lực số 1.3.NC1a, 5.2.NC1b, 3.1.NC1b;
+     mục tiêu tích hợp AI; khung 3439 NLc, NLd.
+   - Trang bài học bai/vl10-b15-dinh-luat-2-newton.json (tên tiếng Anh của bài, thuật ngữ).
+   Hình: dùng lại ../bai/hinh/vl10-b15-a-cung-huong-F.svg, ../bai/hinh/vl10-b15-hop-luc-thung-hang.svg;
+   hình mới tự vẽ trong thư mục vl10-bai15/ (sơ đồ, đồ thị vẽ từ số liệu trong PowerPoint).
+   Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
+   giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
+   tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
+   Thầy/cô nên kiểm tra lại:
+   - Bảng kết quả thí nghiệm giữ đúng số liệu PowerPoint. Với s = 0,5 m, a = 2s/t² = 1/t²: cột F = 2 N, t = 0,50 s cho
+     a = 4,00 m/s² (PowerPoint ghi 4,03 – có thể do t đã làm tròn); các cột khác khớp (3,31; 2,44; 1,98≈1,99; 5,67).
+   - Bài BT3 (mặt phẳng nghiêng) trong PowerPoint Bài 16 ghi Q = 43,25 N; tính lại 5 · 10 · √3/2 ≈ 43,3 N.
+   - Hoạt động AI (slide 16): “mô hình” a ≈ 1,93·F là giáo viên tự khớp từ 3 điểm của bảng để minh hoạ, không phải phần mềm thật. */
+window.BAI_GIANG = {
+  ma: "vl10-bai15",
+  tieuDe: { vi: "Bài 15. Định luật 2 Newton", en: "Lesson 15. Newton's second law" },
+
+  slides: [
+    /* ===== 1. Bìa ===== */
+    {
+      bia: true,
+      hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
+      tieu: { vi: "Bài 15. Định luật 2 Newton", en: "Lesson 15. Newton's second law" },
+      khoi: [
+        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Thời lượng: 2 tiết · Tuần 13, 14 (theo kế hoạch giáo dục) · Phòng thực hành", en: "Time: 2 periods · Weeks 13 and 14 (teaching plan) · In the lab" } }
+      ],
+      giang: [
+        ["Good morning, class. Please sit down.", "Chào cả lớp. Các em ngồi xuống."],
+        ["Today we learn Newton's second law. It links force, mass and acceleration.", "Hôm nay chúng ta học định luật 2 Newton. Định luật nối lực, khối lượng và gia tốc."],
+        ["It is one of the most important laws in physics.", "Đây là một trong những định luật quan trọng nhất của vật lí."]
+      ],
+      lenh: [
+        ["Open your textbooks to Lesson 15, please.", "Các em mở sách đến Bài 15."],
+        ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
+      ],
+      tu: [["second law", "/ˈsekənd lɔː/", "định luật thứ hai"], ["acceleration", "/əkˌseləˈreɪʃn/", "gia tốc"], ["mass", "/mæs/", "khối lượng"]],
+      meo: "Bài 2 tiết (Phụ lục III: tuần 13, 14; phòng thực hành). Tiết 1: khởi động đuổi hình bắt chữ, hoạt động đẩy xe, I. Định luật 2 Newton, đơn vị lực, bài tập VD 1–3, II. Khối lượng và quán tính (slide 1–10). Tiết 2: đồ thị F – a, P = mg, III. Thí nghiệm minh hoạ và xử lí số liệu bằng bảng tính, mô phỏng PhET, AI, bài toán mặt phẳng nghiêng, trò chơi, vận dụng, củng cố (slide 11–23). Tiến trình bám theo PowerPoint của thầy."
+    },
+
+    /* ===== 2. Mục tiêu ===== */
+    {
+      phut: 2,
+      hd: { vi: "Mục tiêu · Objectives", en: "Objectives" },
+      tieu: { vi: "Sau bài học này, em sẽ…", en: "After this lesson, you will…" },
+      khoi: [
+        { p: { vi: "**Kiến thức**", en: "**Knowledge**" } },
+        { ds: [
+          { vi: "Phát biểu được định luật 2 Newton và viết được hệ thức F = ma (hay a = F/m).", en: "State Newton's second law and write F = ma (or a = F/m)." },
+          { vi: "Hiểu: gia tốc tỉ lệ thuận với lực, tỉ lệ nghịch với khối lượng; khối lượng đặc trưng cho mức quán tính.", en: "Understand: acceleration is proportional to force and inversely proportional to mass; mass measures inertia." },
+          { vi: "Xây dựng được P = mg; liên hệ đơn vị newton với các đơn vị cơ bản của hệ SI.", en: "Derive P = mg; link the newton to the SI base units." }
+        ], so: true },
+        { p: { vi: "**Năng lực**: dùng số liệu thí nghiệm rút ra a ∼ F và a ∼ 1/m; giải bài toán động lực học cơ bản (mặt phẳng ngang, mặt phẳng nghiêng); bước đầu thiết kế phương án thí nghiệm kiểm chứng.", en: "**Skills**: use experiment data to show a ∝ F and a ∝ 1/m; solve basic dynamics problems (horizontal surface, incline); start to design an experiment to test the law." } },
+        { p: { vi: "**Phẩm chất**: hứng thú, nghiêm túc; trung thực, khách quan khi xử lí số liệu; tỉ mỉ khi tính toán vectơ.", en: "**Attitudes**: be interested and serious; be honest and objective with data; be careful with vectors." } }
+      ],
+      giang: [
+        ["Here are our objectives for today.", "Đây là mục tiêu của bài hôm nay."],
+        ["We will find out how force and mass change acceleration.", "Chúng ta sẽ tìm hiểu lực và khối lượng làm thay đổi gia tốc thế nào."],
+        ["We will use real data and a spreadsheet, like scientists.", "Chúng ta sẽ dùng số liệu thật và bảng tính, như các nhà khoa học."]
+      ],
+      hoiGV: [["Which is easier to push: an empty trolley or a full one?", "Đẩy xe đẩy rỗng hay xe đẩy đầy hàng dễ hơn?", "An empty one – it has less mass (xe rỗng, khối lượng nhỏ hơn)."]],
+      lenh: [["Read the objectives after me.", "Đọc mục tiêu theo thầy/cô."]],
+      tu: [["proportional", "/prəˈpɔːʃənl/", "tỉ lệ thuận"], ["inversely proportional", "/ˌɪnvɜːsli prəˈpɔːʃənl/", "tỉ lệ nghịch"], ["SI base unit", "/ˌes ˈaɪ beɪs ˈjuːnɪt/", "đơn vị cơ bản SI"]],
+      meo: "Mục tiêu rút gọn từ “Yêu cầu cần đạt” của Phụ lục I (kiến thức – năng lực – phẩm chất), giữ đúng ý, không thêm."
+    },
+
+    /* ===== 3. Năng lực số và AI ===== */
+    {
+      phut: 2,
+      hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
+      tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Mã", en: "Code" }, { vi: "Em làm gì", en: "What you do" }],
+          hang: [
+            [{ vi: "1.3.NC1a", en: "1.3.NC1a" }, { vi: "Quản lí dữ liệu: nhập, tổ chức số liệu F, m, a từ thí nghiệm (thật hoặc ảo) vào bảng tính và tính các tỉ số.", en: "Manage data: enter and organise F, m, a data from a real or virtual experiment in a spreadsheet and calculate ratios." }],
+            [{ vi: "5.2.NC1b", en: "5.2.NC1b" }, { vi: "Dùng phần mềm mô phỏng (PhET) kiểm chứng định luật 2: thay đổi lực, khối lượng và quan sát gia tốc.", en: "Use a simulation (PhET) to test the second law: change the force and the mass and watch the acceleration." }],
+            [{ vi: "3.1.NC1b", en: "3.1.NC1b" }, { vi: "Thiết kế sơ đồ tư duy hoặc bảng hệ thống về mối liên hệ trọng lượng P – khối lượng m bằng công cụ trình chiếu.", en: "Design a mind map or a summary table about weight P and mass m with presentation software." }],
+            [{ vi: "AI · NLc", en: "AI · NLc" }, { vi: "Quy trình phát triển AI đơn giản: thu thập dữ liệu (F, m, a) → xử lí → “huấn luyện” mô hình toán → đánh giá độ chính xác.", en: "A simple AI process: collect data (F, m, a) → process it → “train” a maths model → check its accuracy." }],
+            [{ vi: "NLd", en: "NLd" }, { vi: "Mô tả cấu trúc một hệ thống mô phỏng: tham số đầu vào (F, m) → bộ tính toán → gia tốc hiển thị.", en: "Describe a simulation system: inputs (F, m) → calculation engine → acceleration on the screen." }]
+          ]
+        } }
+      ],
+      giang: [
+        ["Today we use a spreadsheet and a simulation to test the law.", "Hôm nay chúng ta dùng bảng tính và mô phỏng để kiểm chứng định luật."],
+        ["We will also see how an AI model learns from data, like F, m and a.", "Chúng ta cũng xem một mô hình AI học từ dữ liệu như F, m và a thế nào."]
+      ],
+      hoiGV: [["What is a simulation?", "Mô phỏng là gì?", "A computer model of a real experiment (mô hình thí nghiệm trên máy tính)."]],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["data set", "/ˈdeɪtə set/", "tập dữ liệu"], ["model", "/ˈmɒdl/", "mô hình"]],
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 14 (bảng tính), 15 (PhET), 16 (AI) và nhiệm vụ về nhà (sơ đồ tư duy P – m)."
+    },
+
+    /* ===== 4. Khởi động: ô chữ ===== */
+    {
+      phut: 6,
+      hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
+      tieu: { vi: "Trò chơi ô chữ: Ôn định luật 1 Newton", en: "Crossword: review Newton's first law" },
+      khoi: [
+        { troChoi: {
+          loai: "oChu",
+          tuKhoa: "NEWTON",
+          hang: [
+            { dap: "INERTIA", vt: 1, goiY: { vi: "Tính chất bảo toàn trạng thái đứng yên hay chuyển động của vật (7 chữ cái).", en: "The property of an object to keep its state of rest or motion (7 letters)." } },
+            { dap: "FORCE", vt: 4, goiY: { vi: "Đại lượng tác dụng vào vật làm vật bị biến dạng hoặc thay đổi vận tốc (5 chữ cái).", en: "It makes an object change shape or change its velocity (5 letters)." } },
+            { dap: "WEIGHT", vt: 0, goiY: { vi: "Độ lớn của trọng lực tác dụng lên vật: trọng … (6 chữ cái).", en: "The size of the gravitational force on an object (6 letters)." } },
+            { dap: "ACCELERATION", vt: 8, goiY: { vi: "Đại lượng cho biết mức độ nhanh chậm của sự thay đổi vận tốc (12 chữ cái).", en: "The quantity that tells how fast the velocity changes (12 letters)." } },
+            { dap: "KILOGRAM", vt: 3, goiY: { vi: "Đơn vị của khối lượng – đại lượng chỉ lượng chất chứa trong vật (8 chữ cái).", en: "The unit of mass – the amount of matter in an object (8 letters)." } },
+            { dap: "BALANCED", vt: 4, goiY: { vi: "Định luật 1: vật chịu các lực … (cân bằng) thì đứng yên hoặc chuyển động thẳng đều (8 chữ cái).", en: "First law: an object under … forces stays at rest or moves at constant velocity (8 letters)." } }
+          ],
+          loiKet: { vi: "NEWTON – tên nhà bác học gắn với chuyện quả táo rơi, cũng là đơn vị của lực!", en: "NEWTON – the scientist of the falling apple story, and the unit of force!" }
+        } }
+      ],
+      giang: [
+        ["Let's play a crossword. There are six rows and one secret keyword.", "Chúng ta chơi ô chữ. Có sáu hàng ngang và một từ khoá bí mật."],
+        ["The words come from Lesson 14 and from your old lessons.", "Các từ thuộc Bài 14 và các bài đã học."],
+        ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
+      ],
+      hoiGV: [
+        ["Which row do you choose?", "Đội em chọn hàng số mấy?", ""],
+        ["What is the keyword?", "Từ khoá là gì?", "NEWTON."]
+      ],
+      lenh: [["Let's divide the class into four teams.", "Cả lớp chia thành bốn đội."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]],
+      tu: [["crossword", "/ˈkrɒswɜːd/", "ô chữ"], ["keyword", "/ˈkiːwɜːd/", "từ khoá"]],
+      meo: "Theo PowerPoint của thầy, trò “Đuổi hình bắt chữ” (6 câu: QUÁN TÍNH, ĐỊNH LUẬT I NEWTON, KHỐI LƯỢNG, LỰC, GIA TỐC, NEWTON). Ở đây chuyển thành ô chữ tiếng Anh có từ khoá NEWTON: INERTIA, FORCE, ACCELERATION giữ đúng gợi ý của PowerPoint; KHỐI LƯỢNG → KILOGRAM; ĐỊNH LUẬT I → BALANCED; thêm WEIGHT để đủ chữ W."
+    },
+
+    /* ===== 5. Hoạt động đẩy xe ===== */
+    {
+      phut: 4,
+      hd: { vi: "Tiết 1 · I. Định luật 2 Newton", en: "Period 1 · I. Newton's second law" },
+      tieu: { vi: "Đẩy xe chở hàng: gia tốc tăng hay giảm?", en: "Pushing a trolley: more or less acceleration?" },
+      khoi: [
+        { p: { vi: "Đẩy một xe chở hàng cho nó chuyển động. Nhận xét gia tốc của xe tăng hay giảm, nếu:", en: "Push a shopping trolley to make it move. Does its acceleration increase or decrease if:" } },
+        { bang: {
+          dau: [{ vi: "Trường hợp", en: "Case" }, { vi: "Kết quả", en: "Result" }],
+          hang: [
+            [{ vi: "a) Giữ nguyên lực đẩy, khối lượng xe tăng lên", en: "a) The same push, more mass in the trolley" }, { vi: "gia tốc **giảm**", en: "acceleration **decreases**" }],
+            [{ vi: "b) Giữ nguyên khối lượng, lực đẩy tăng lên", en: "b) The same mass, a bigger push" }, { vi: "gia tốc **tăng**", en: "acceleration **increases**" }]
+          ]
+        } },
+        { hoi: {
+          cau: { vi: "Muốn xe đầy hàng có cùng gia tốc như xe rỗng, em phải làm gì?", en: "To give a full trolley the same acceleration as an empty one, what must you do?" },
+          chon: [{ vi: "Đẩy mạnh hơn", en: "Push harder" }, { vi: "Đẩy nhẹ hơn", en: "Push more gently" }, { vi: "Đẩy như cũ", en: "Push the same" }],
+          dung: 0,
+          giai: { vi: "Khối lượng lớn hơn cần lực lớn hơn để có cùng gia tốc.", en: "A bigger mass needs a bigger force for the same acceleration." }
+        } }
+      ],
+      giang: [
+        ["Imagine you are in a supermarket with a trolley.", "Hãy tưởng tượng em ở siêu thị với một chiếc xe đẩy."],
+        ["Same push, more mass: the trolley speeds up more slowly.", "Lực đẩy như cũ, khối lượng lớn hơn: xe tăng tốc chậm hơn."],
+        ["Same mass, bigger push: the trolley speeds up faster.", "Khối lượng như cũ, lực đẩy lớn hơn: xe tăng tốc nhanh hơn."]
+      ],
+      hoiGV: [["So acceleration depends on which two quantities?", "Vậy gia tốc phụ thuộc vào hai đại lượng nào?", "Force and mass (lực và khối lượng)."]],
+      lenh: [["Discuss with your partner and give your answer.", "Thảo luận với bạn bên cạnh và đưa ra câu trả lời."]],
+      tu: [["trolley", "/ˈtrɒli/", "xe đẩy"], ["push", "/pʊʃ/", "đẩy, lực đẩy"], ["increase", "/ɪnˈkriːs/", "tăng"], ["decrease", "/dɪˈkriːs/", "giảm"]],
+      meo: "Theo PowerPoint của thầy, slide “Đẩy một xe chở hàng…” (hình a, b, c; đáp án: a giảm, b tăng). Câu hỏi thêm dẫn tới ý “F tỉ lệ với m khi a như nhau”."
+    },
+
+    /* ===== 6. Định luật 2 Newton ===== */
+    {
+      phut: 7,
+      hd: { vi: "Tiết 1 · I. Định luật 2 Newton", en: "Period 1 · I. Newton's second law" },
+      tieu: { vi: "Phát biểu định luật 2 Newton", en: "Newton's second law" },
+      khoi: [
+        { cot: [
+          [ { hinh: "../bai/hinh/vl10-b15-a-cung-huong-F.svg", w: 520, h: 400, alt: "Cùng lực 10 N: vật 2 kg có gia tốc 5 m/s², vật 4 kg có gia tốc 2,5 m/s²",
+              chu: { vi: "a⃗ cùng hướng F⃗; cùng lực, khối lượng gấp đôi thì gia tốc giảm một nửa.", en: "a⃗ is in the direction of F⃗; with the same force, double mass gives half the acceleration." } } ],
+          [ { ghiNho: [
+              { vi: "**Định luật 2 Newton:** Gia tốc của một vật có cùng hướng với lực tác dụng lên vật. Độ lớn của gia tốc tỉ lệ thuận với độ lớn của lực và tỉ lệ nghịch với khối lượng của vật.", en: "**Newton's second law:** The acceleration of an object is in the direction of the force on it. Its size is proportional to the size of the force and inversely proportional to the mass of the object." },
+              { vi: "**a⃗ = F⃗ / m**  hay  **F⃗ = m·a⃗**", en: "**a⃗ = F⃗ / m**  or  **F⃗ = m·a⃗**" },
+              { vi: "Vật chịu nhiều lực: F⃗ là **hợp lực**, F⃗ = F⃗₁ + F⃗₂ + F⃗₃ + …", en: "With several forces, F⃗ is the **net force**: F⃗ = F⃗₁ + F⃗₂ + F⃗₃ + …" }
+            ] },
+            { p: { vi: "a⃗ ↑↑ F⃗ ; a ∼ F ; a ∼ 1/m", en: "a⃗ ↑↑ F⃗ ; a ∝ F ; a ∝ 1/m" } } ]
+        ] },
+        { hoi: {
+          cau: { vi: "Hệ thức nào của định luật 2 Newton viết đúng?", en: "Which is the correct way to write Newton's second law?" },
+          chon: [{ vi: "F⃗ = m·a", en: "F⃗ = m·a" }, { vi: "F⃗ = −m·a⃗", en: "F⃗ = −m·a⃗" }, { vi: "F⃗ = m·a⃗", en: "F⃗ = m·a⃗" }, { vi: "−F⃗ = m·a⃗", en: "−F⃗ = m·a⃗" }],
+          dung: 2,
+          giai: { vi: "Hai vế đều là vectơ và a⃗ cùng hướng F⃗ (m > 0): F⃗ = m·a⃗.", en: "Both sides are vectors and a⃗ is in the direction of F⃗ (m > 0): F⃗ = m·a⃗." }
+        } }
+      ],
+      giang: [
+        ["The acceleration is in the same direction as the force.", "Gia tốc cùng hướng với lực."],
+        ["Double the force, double the acceleration. Double the mass, half the acceleration.", "Lực tăng gấp đôi, gia tốc tăng gấp đôi. Khối lượng tăng gấp đôi, gia tốc giảm một nửa."],
+        ["We write F equals m a.", "Ta viết F bằng m nhân a."]
+      ],
+      hoiGV: [
+        ["If the net force is zero, what is the acceleration? Which law is that?", "Nếu hợp lực bằng 0 thì gia tốc bằng bao nhiêu? Đó là định luật nào?", "Zero – the first law (a = 0, định luật 1)."],
+        ["How do you read “F = ma” in English?", "Đọc “F = ma” bằng tiếng Anh thế nào?", "F equals m times a / Force equals mass times acceleration."]
+      ],
+      lenh: [["Copy the law and the formula into your notebook.", "Chép định luật và công thức vào vở."]],
+      tu: [["in the direction of", "/ɪn ðə dəˈrekʃn əv/", "cùng hướng với"], ["net force", "/net fɔːs/", "hợp lực"], ["vector", "/ˈvektə(r)/", "vectơ"]],
+      meo: "Theo PowerPoint của thầy, slide “Nhận xét mối liên hệ về hướng và độ lớn của vectơ gia tốc so với lực tác dụng” (a⃗ ↑↑ F⃗ và a ~ F; a ~ 1/m) và “I. Định luật II Newton” (phát biểu, a⃗ = F⃗/m, suy ra F⃗ = m.a⃗; nhiều lực: F⃗ = F⃗₁ + F⃗₂ + F⃗₃ + …). Câu trắc nghiệm là “Câu 1” trong PowerPoint (đổi thứ tự phương án)."
+    },
+
+    /* ===== 7. Đơn vị của lực ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tiết 1 · I. Định luật 2 Newton", en: "Period 1 · I. Newton's second law" },
+      tieu: { vi: "Đơn vị của lực: newton", en: "The unit of force: the newton" },
+      khoi: [
+        { cot: [
+          [ { bang: {
+              dau: [{ vi: "Đại lượng", en: "Quantity" }, { vi: "Kí hiệu", en: "Symbol" }, { vi: "Đơn vị", en: "Unit" }],
+              hang: [
+                [{ vi: "Gia tốc", en: "Acceleration" }, { vi: "a", en: "a" }, { vi: "m/s²", en: "m/s²" }],
+                [{ vi: "Khối lượng", en: "Mass" }, { vi: "m", en: "m" }, { vi: "kg", en: "kg" }],
+                [{ vi: "Lực", en: "Force" }, { vi: "F", en: "F" }, { vi: "N", en: "N" }]
+              ]
+            } },
+            { ghiNho: [
+              { vi: "**1 N = 1 kg · 1 m/s² = 1 kg·m/s²**", en: "**1 N = 1 kg × 1 m/s² = 1 kg·m/s²**" },
+              { vi: "1 N là độ lớn của lực gây ra gia tốc 1 m/s² cho vật khối lượng 1 kg, theo hướng của lực.", en: "1 N is the force that gives a 1 kg mass an acceleration of 1 m/s² in the direction of the force." }
+            ] } ],
+          [ { p: { vi: "**Bảy đơn vị cơ bản của hệ SI:** mét (m), kilôgam (kg), giây (s), ampe (A), kelvin (K), mol (mol), candela (cd).", en: "**The seven SI base units:** metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol), candela (cd)." } },
+            { p: { vi: "Newton là **đơn vị dẫn xuất**: N = kg·m·s⁻² (chỉ dùng 3 đơn vị cơ bản kg, m, s).", en: "The newton is a **derived unit**: N = kg·m·s⁻² (it uses only three base units: kg, m, s)." } },
+            { hoi: {
+              cau: { vi: "Biểu diễn đơn vị newton theo các đơn vị cơ bản của hệ SI.", en: "Write the newton in SI base units." },
+              chon: [{ vi: "kg·m/s²", en: "kg·m/s²" }, { vi: "kg·m/s", en: "kg·m/s" }, { vi: "kg·s²/m", en: "kg·s²/m" }, { vi: "g·cm/s²", en: "g·cm/s²" }],
+              dung: 0,
+              giai: { vi: "F = m·a ⇒ [N] = [kg]·[m/s²] = kg·m/s².", en: "F = m·a ⇒ N = kg × m/s² = kg·m/s²." }
+            } } ]
+        ] }
+      ],
+      giang: [
+        ["The unit of force is the newton. Its symbol is a capital N.", "Đơn vị của lực là newton, kí hiệu chữ N in hoa."],
+        ["One newton gives one kilogram an acceleration of one metre per second squared.", "Một newton gây cho vật 1 kg gia tốc 1 mét trên giây bình phương."],
+        ["The newton is a derived unit. It comes from three base units: kilogram, metre and second.", "Newton là đơn vị dẫn xuất, tạo từ ba đơn vị cơ bản: kilôgam, mét và giây."]
+      ],
+      hoiGV: [["How do you read “m/s²” in English?", "Đọc “m/s²” bằng tiếng Anh thế nào?", "Metres per second squared."]],
+      lenh: [["Say the seven base units with your partner.", "Cùng bạn đọc bảy đơn vị cơ bản."]],
+      tu: [["newton", "/ˈnjuːtən/", "niutơn (đơn vị lực)"], ["derived unit", "/dɪˈraɪvd ˈjuːnɪt/", "đơn vị dẫn xuất"], ["metre per second squared", "/ˈmiːtə pə ˈsekənd skweəd/", "mét trên giây bình phương"]],
+      meo: "Theo PowerPoint của thầy, slide bảng “Đại lượng – Kí hiệu – Đơn vị”, “1 N = 1kg.1m/s²” và định nghĩa 1 N. Phần 7 đơn vị cơ bản SI thêm theo Phụ lục I (“mối liên hệ giữa các đơn vị dẫn xuất (như Newton) với 7 đơn vị cơ bản của hệ SI”) – học sinh đã gặp ở Bài 3."
+    },
+
+    /* ===== 8. Bài tập VD 1 ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tiết 1 · I. Định luật 2 Newton", en: "Period 1 · I. Newton's second law" },
+      tieu: { vi: "Bài tập ví dụ 1", en: "Worked example 1" },
+      khoi: [
+        { p: { vi: "**Bài tập VD 1.** Một vật khối lượng 50 kg chuyển động thẳng nhanh dần đều không vận tốc đầu; sau khi đi được 50 m thì vật có vận tốc 6 m/s. Bỏ qua ma sát. a) Tính gia tốc và thời gian vật đi được quãng đường trên. b) Lực tác dụng lên vật là bao nhiêu?", en: "**Example 1.** A 50 kg object starts from rest and speeds up uniformly in a straight line. After 50 m its velocity is 6 m/s. Ignore friction. a) Find the acceleration and the time for those 50 m. b) What is the force on the object?" } },
+        { cot: [
+          [ { p: { vi: "**Tóm tắt:** m = 50 kg; v₀ = 0; s = 50 m; v = 6 m/s.", en: "**Given:** m = 50 kg; v₀ = 0; s = 50 m; v = 6 m/s." } } ],
+          [ { ds: [
+              { vi: "a) v² − v₀² = 2as ⇒ a = (6² − 0) / (2 · 50) = **0,36 m/s²**.", en: "a) v² − v₀² = 2as ⇒ a = (6² − 0) / (2 × 50) = **0.36 m/s²**." },
+              { vi: "v = v₀ + at ⇒ t = (v − v₀) / a = 6 / 0,36 ≈ **16,67 s**.", en: "v = v₀ + at ⇒ t = (v − v₀) / a = 6 / 0.36 ≈ **16.67 s**." },
+              { vi: "b) F = m·a = 50 · 0,36 = **18 N**.", en: "b) F = m·a = 50 × 0.36 = **18 N**." }
+            ] } ]
+        ] },
+        { hoi: {
+          cau: { vi: "Nếu lực tác dụng tăng gấp đôi (36 N), gia tốc của vật là", en: "If the force is doubled (36 N), the acceleration is" },
+          chon: [{ vi: "0,18 m/s²", en: "0.18 m/s²" }, { vi: "0,36 m/s²", en: "0.36 m/s²" }, { vi: "0,72 m/s²", en: "0.72 m/s²" }],
+          dung: 2,
+          giai: { vi: "a = 36 / 50 = 0,72 m/s² (a tỉ lệ thuận với F).", en: "a = 36 / 50 = 0.72 m/s² (a is proportional to F)." }
+        } }
+      ],
+      giang: [
+        ["First, write down what we know.", "Trước hết, ghi các đại lượng đã cho."],
+        ["We use v squared minus v nought squared equals two a s to find a.", "Ta dùng v² − v₀² = 2as để tìm a."],
+        ["Then F equals m a: fifty times zero point three six is eighteen newtons.", "Sau đó F = ma: 50 nhân 0,36 bằng 18 N."]
+      ],
+      hoiGV: [["Which formula from Lesson 8 do we use first?", "Ta dùng công thức nào của Bài 8 trước?", "v² − v₀² = 2as."]],
+      lenh: [["Solve part b by yourself.", "Tự giải ý b."]],
+      tu: [["from rest", "/frəm rest/", "không vận tốc đầu"], ["uniformly", "/ˈjuːnɪfɔːmli/", "đều"], ["given", "/ˈɡɪvn/", "cho biết (tóm tắt)"]],
+      meo: "Theo PowerPoint của thầy, “Bài tập VD 1” và hướng dẫn giải (a = 0,36 m/s²; t ≈ 16,67 s; F = 18 N) – đã tính lại: 36/100 = 0,36; 6/0,36 = 16,666…; 50 · 0,36 = 18."
+    },
+
+    /* ===== 9. Bài tập VD 2, VD 3 ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · I. Định luật 2 Newton", en: "Period 1 · I. Newton's second law" },
+      tieu: { vi: "Bài tập ví dụ 2 và 3", en: "Worked examples 2 and 3" },
+      khoi: [
+        { cot: [
+          [ { p: { vi: "**VD 2.** Dưới tác dụng của hợp lực 20 N, một chiếc xe đồ chơi chuyển động với gia tốc 0,4 m/s². Dưới tác dụng của hợp lực 50 N, xe chuyển động với gia tốc bao nhiêu?", en: "**Example 2.** A net force of 20 N gives a toy car an acceleration of 0.4 m/s². What acceleration does a net force of 50 N give?" } },
+            { ds: [
+              { vi: "m = F₁ / a₁ = F₂ / a₂ ⇒ a₂ = F₂·a₁ / F₁ = 50 · 0,4 / 20 = **1 m/s²**.", en: "m = F₁ / a₁ = F₂ / a₂ ⇒ a₂ = F₂·a₁ / F₁ = 50 × 0.4 / 20 = **1 m/s²**." },
+              { vi: "(Khối lượng xe: m = 20 / 0,4 = 50 kg.)", en: "(Mass of the car: m = 20 / 0.4 = 50 kg.)" }
+            ] } ],
+          [ { p: { vi: "**VD 3.** Dưới tác dụng của một lực 20 N không đổi, một vật chuyển động với gia tốc 0,4 m/s². a) Tìm khối lượng của vật. b) Nếu vận tốc ban đầu là 2 m/s thì sau bao lâu vật đạt tốc độ 10 m/s và đi được quãng đường bao nhiêu?", en: "**Example 3.** A constant force of 20 N gives an object an acceleration of 0.4 m/s². a) Find its mass. b) If its initial velocity is 2 m/s, how long does it take to reach 10 m/s, and how far does it go?" } },
+            { ds: [
+              { vi: "a) m = F / a = 20 / 0,4 = **50 kg**.", en: "a) m = F / a = 20 / 0.4 = **50 kg**." },
+              { vi: "b) t = (v − v₀) / a = (10 − 2) / 0,4 = **20 s**.", en: "b) t = (v − v₀) / a = (10 − 2) / 0.4 = **20 s**." },
+              { vi: "s = (v² − v₀²) / (2a) = (100 − 4) / 0,8 = **120 m**.", en: "s = (v² − v₀²) / (2a) = (100 − 4) / 0.8 = **120 m**." }
+            ] } ]
+        ] }
+      ],
+      giang: [
+        ["In example two, the mass does not change. So a is proportional to F.", "Ở ví dụ 2, khối lượng không đổi. Vậy a tỉ lệ thuận với F."],
+        ["Fifty newtons is two point five times twenty newtons, so the acceleration is two point five times bigger.", "50 N gấp 2,5 lần 20 N nên gia tốc cũng lớn gấp 2,5 lần."],
+        ["In example three, we use the formulas of uniformly accelerated motion.", "Ở ví dụ 3, ta dùng các công thức của chuyển động thẳng biến đổi đều."]
+      ],
+      hoiGV: [
+        ["Check part b with another formula: s = v₀t + ½at².", "Kiểm tra ý b bằng công thức khác: s = v₀t + ½at².", "s = 2 × 20 + 0.5 × 0.4 × 20² = 40 + 80 = 120 m."]
+      ],
+      lenh: [["Groups 1 and 2: example 2. Groups 3 and 4: example 3.", "Nhóm 1, 2 làm VD 2; nhóm 3, 4 làm VD 3."]],
+      tu: [["toy car", "/tɔɪ kɑː/", "xe đồ chơi"], ["initial velocity", "/ɪˈnɪʃl vəˈlɒsəti/", "vận tốc ban đầu"], ["uniformly accelerated motion", "/ˈjuːnɪfɔːmli əkˈseləreɪtɪd ˈməʊʃn/", "chuyển động biến đổi đều"]],
+      meo: "Theo PowerPoint của thầy, “Bài tập VD 2” (hướng dẫn: m = F₁/a₁ = F₂/a₂ ⇒ a₂ = 50·0,4/20 = 1 m/s²; cũng là “Câu 3” phần luyện tập) và “Bài tập VD 3” (PowerPoint không có lời giải; đã giải và kiểm tra lại: 50 kg; 20 s; 120 m)."
+    },
+
+    /* ===== 10. Khối lượng và quán tính ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tiết 1 · II. Khối lượng và quán tính", en: "Period 1 · II. Mass and inertia" },
+      tieu: { vi: "Khối lượng – thước đo mức quán tính", en: "Mass measures inertia" },
+      khoi: [
+        { ghiNho: [
+          { vi: "**Khối lượng** của vật là đại lượng đặc trưng cho **mức quán tính** của vật. Khối lượng càng lớn thì mức quán tính càng lớn và ngược lại.", en: "The **mass** of an object is the quantity that measures its **inertia**. The bigger the mass, the bigger the inertia, and the other way round." }
+        ] },
+        { cot: [
+          [ { p: { vi: "**Tính chất của khối lượng**", en: "**Properties of mass**" } },
+            { ds: [
+              { vi: "Là đại lượng vô hướng, dương và không đổi đối với mỗi vật.", en: "It is a scalar, it is positive, and it does not change for each object." },
+              { vi: "Có tính chất cộng: khối lượng của hệ bằng tổng khối lượng các vật.", en: "It is additive: the mass of a system is the sum of the masses." }
+            ] } ],
+          [ { p: { vi: "**Ví dụ:** ô tô tải chở nặng khó tăng tốc, khó dừng hơn ô tô con; đẩy xe chở bao hàng khó hơn xe rỗng. Ý nghĩa: cùng hợp lực mà hai vật có cùng gia tốc thì có khối lượng bằng nhau – cho phép so sánh khối lượng các vật làm bằng chất khác nhau.", en: "**Examples:** a loaded lorry is harder to speed up and stop than a car; a trolley with sacks is harder to push than an empty one. Meaning: if the same net force gives two objects the same acceleration, they have equal masses – so we can compare masses of different materials." } } ]
+        ] },
+        { hoi: {
+          cau: { vi: "Vì sao máy bay chiến đấu thường được thiết kế nhẹ?", en: "Why are fighter planes designed to be light?" },
+          chon: [{ vi: "Để có mức quán tính nhỏ, dễ thay đổi vận tốc (cơ động)", en: "So they have less inertia and can change velocity easily" }, { vi: "Để bay chậm hơn", en: "So they fly more slowly" }, { vi: "Để có quán tính lớn hơn", en: "So they have more inertia" }],
+          dung: 0,
+          giai: { vi: "Khối lượng nhỏ → quán tính nhỏ → cùng lực cho gia tốc lớn, dễ đổi hướng, tăng tốc.", en: "Small mass → small inertia → the same force gives a large acceleration, so it turns and speeds up easily." }
+        } }
+      ],
+      giang: [
+        ["Mass tells us how much inertia an object has.", "Khối lượng cho biết vật có mức quán tính bao nhiêu."],
+        ["A heavy lorry has a lot of inertia. It is hard to start and hard to stop.", "Xe tải nặng có quán tính lớn. Khó cho chạy và khó dừng lại."],
+        ["Mass is a positive scalar, and masses add up.", "Khối lượng là đại lượng vô hướng dương, và có tính cộng."]
+      ],
+      hoiGV: [["Give an example: a bigger mass means a bigger inertia. Why does it matter in real life?", "Nêu ví dụ khối lượng lớn thì quán tính lớn. Điều này có ý nghĩa gì trong thực tế?", "A loaded lorry needs a longer braking distance – drive slowly, keep distance (xe tải chở nặng cần quãng đường phanh dài)."]],
+      lenh: [["Groups 1 and 2: give examples. Groups 3 and 4: read the graph on the next slide.", "Nhóm 1, 2: nêu ví dụ. Nhóm 3, 4: đọc đồ thị ở slide sau."]],
+      tu: [["scalar", "/ˈskeɪlə(r)/", "vô hướng"], ["additive", "/ˈædətɪv/", "có tính cộng"], ["measure", "/ˈmeʒə(r)/", "đặc trưng, đo"]],
+      meo: "Theo PowerPoint của thầy, “II. Khối lượng và quán tính – 1. Định nghĩa, 2. Tính chất”, thảo luận nhóm 1+2 (ví dụ: kéo xe chở bao hàng, đẩy ô tô) và “Ý nghĩa trong thực tiễn”. Câu máy bay chiến đấu là câu tự soạn để vận dụng. Hết tiết 1: giao nhóm 3+4 chuẩn bị đọc đồ thị."
+    },
+
+    /* ===== 11. Đồ thị F – a ===== */
+    {
+      phut: 3,
+      hd: { vi: "Tiết 2 · II. Khối lượng và quán tính", en: "Period 2 · II. Mass and inertia" },
+      tieu: { vi: "Đọc đồ thị: tìm khối lượng của vật", en: "Read the graph: find the mass" },
+      khoi: [
+        { cot: [
+          [ { hinh: "vl10-bai15/do-thi-F-a.svg", w: 800, h: 420, alt: "Đồ thị lực F theo gia tốc a là đường thẳng qua gốc; khi a = 1,0 m/s² thì F = 0,5 N",
+              chu: { vi: "Đồ thị F theo a (Hình 15.1 trong PowerPoint, vẽ lại).", en: "Graph of F against a (redrawn from the PowerPoint)." } } ],
+          [ { hoi: {
+              cau: { vi: "Đồ thị biểu diễn mối liên hệ giữa lực tác dụng lên một vật và gia tốc gây ra. Khối lượng của vật là", en: "The graph shows the force on an object and the acceleration it causes. The mass of the object is" },
+              chon: [{ vi: "1,0 kg", en: "1.0 kg" }, { vi: "2,0 kg", en: "2.0 kg" }, { vi: "0,5 kg", en: "0.5 kg" }, { vi: "1,5 kg", en: "1.5 kg" }],
+              dung: 2,
+              giai: { vi: "Khi F = 0,5 N thì a = 1,0 m/s² ⇒ m = F / a = 0,5 / 1,0 = 0,5 kg.", en: "When F = 0.5 N, a = 1.0 m/s² ⇒ m = F / a = 0.5 / 1.0 = 0.5 kg." }
+            } },
+            { p: { vi: "Đồ thị là đường thẳng qua gốc toạ độ ⇒ F tỉ lệ thuận với a; độ dốc = m.", en: "The graph is a straight line through the origin ⇒ F is proportional to a; the slope = m." } } ]
+        ] }
+      ],
+      giang: [
+        ["Find one clear point on the line.", "Tìm một điểm rõ ràng trên đường thẳng."],
+        ["At one metre per second squared, the force is zero point five newtons.", "Tại 1 m/s², lực bằng 0,5 N."],
+        ["So the mass is zero point five kilograms.", "Vậy khối lượng là 0,5 kg."]
+      ],
+      hoiGV: [["What does the slope of this graph tell us?", "Độ dốc của đồ thị này cho biết gì?", "The mass, m = F / a (khối lượng)."]],
+      lenh: [["Group 3 and 4, present your answer.", "Nhóm 3 và 4 trình bày đáp án."]],
+      tu: [["slope", "/sləʊp/", "độ dốc"], ["origin", "/ˈɒrɪdʒɪn/", "gốc toạ độ"], ["graph", "/ɡrɑːf/", "đồ thị"]],
+      meo: "Theo PowerPoint của thầy, thảo luận nhóm 3+4 (đồ thị Hình 15.1, đáp án C: 0,5 kg; “Khi F = 0,5 N thì a = 1,0 m/s²”). Đồ thị vẽ lại theo đúng trục của PowerPoint (F trục đứng, a trục ngang)."
+    },
+
+    /* ===== 12. Trọng lượng P = mg ===== */
+    {
+      phut: 3,
+      hd: { vi: "Tiết 2 · II. Khối lượng và quán tính", en: "Period 2 · II. Mass and inertia" },
+      tieu: { vi: "Trọng lượng và khối lượng: P = mg", en: "Weight and mass: P = mg" },
+      khoi: [
+        { ds: [
+          { vi: "Vật rơi tự do chỉ chịu trọng lực P⃗ và có gia tốc g⃗.", en: "A freely falling object has only its weight P⃗ acting on it, and its acceleration is g⃗." },
+          { vi: "Áp dụng định luật 2: F⃗ = m·a⃗ ⇒ **P⃗ = m·g⃗**; độ lớn **P = mg** (g ≈ 9,8 m/s²).", en: "By the second law: F⃗ = m·a⃗ ⇒ **P⃗ = m·g⃗**; size **P = mg** (g ≈ 9.8 m/s²)." },
+          { vi: "Khối lượng m (kg) không đổi; trọng lượng P (N) phụ thuộc g tại nơi đặt vật.", en: "Mass m (kg) does not change; weight P (N) depends on g at that place." }
+        ] },
+        { hoi: {
+          cau: { vi: "Một học sinh có khối lượng 50 kg. Lấy g = 9,8 m/s². Trọng lượng của bạn đó là", en: "A student has a mass of 50 kg. Take g = 9.8 m/s². The student's weight is" },
+          chon: [{ vi: "50 N", en: "50 N" }, { vi: "490 N", en: "490 N" }, { vi: "5,1 N", en: "5.1 N" }, { vi: "59,8 N", en: "59.8 N" }],
+          dung: 1,
+          giai: { vi: "P = mg = 50 · 9,8 = 490 N.", en: "P = mg = 50 × 9.8 = 490 N." }
+        } }
+      ],
+      giang: [
+        ["A falling object has only one force on it: its weight.", "Vật rơi tự do chỉ chịu một lực: trọng lực."],
+        ["Its acceleration is g. So the second law gives P equals m g.", "Gia tốc của nó là g. Vậy định luật 2 cho P = mg."],
+        ["Mass is in kilograms. Weight is a force, in newtons.", "Khối lượng đo bằng kilôgam. Trọng lượng là lực, đo bằng newton."]
+      ],
+      hoiGV: [["On the Moon, g is smaller. Does your mass change? Does your weight change?", "Trên Mặt Trăng g nhỏ hơn. Khối lượng của em có đổi không? Trọng lượng có đổi không?", "Mass stays the same; weight is smaller (khối lượng không đổi, trọng lượng giảm)."]],
+      lenh: [["Calculate your own weight.", "Tính trọng lượng của chính em."]],
+      tu: [["weight", "/weɪt/", "trọng lượng"], ["free fall", "/friː fɔːl/", "rơi tự do"], ["gravitational acceleration", "/ˌɡrævɪˈteɪʃənl əkˌseləˈreɪʃn/", "gia tốc rơi tự do"]],
+      meo: "Theo Phụ lục I (“xây dựng được mối quan hệ giữa trọng lượng P và khối lượng m: P = mg”). PowerPoint của thầy không có slide riêng cho ý này; dẫn dắt từ rơi tự do (Bài 10). Đã tính lại: 50 · 9,8 = 490 N. Năng lực số 3.1.NC1b (sơ đồ tư duy P – m) giao về nhà."
+    },
+
+    /* ===== 13. Thí nghiệm: dụng cụ ===== */
+    {
+      phut: 4,
+      hd: { vi: "Tiết 2 · III. Thí nghiệm minh hoạ", en: "Period 2 · III. Experiment" },
+      tieu: { vi: "Thí nghiệm minh hoạ định luật 2 Newton", en: "An experiment to show the second law" },
+      khoi: [
+        { hinh: "vl10-bai15/dem-khi.svg", w: 800, h: 380, alt: "Máng đệm khí, xe trượt có tấm chắn sáng, hai cổng quang cách nhau 0,5 m, ròng rọc, quả nặng, đồng hồ đo thời gian hiện số, bơm khí",
+          chu: { vi: "Bộ thí nghiệm máng đệm khí (sơ đồ minh hoạ).", en: "The air track set-up (diagram)." } },
+        { ds: [
+          { vi: "Xe trượt M = 200 g, buộc vào dây vắt qua ròng rọc (dây không giãn, khối lượng không đáng kể); hộp 10 quả nặng, mỗi quả m = 50 g.", en: "A glider M = 200 g is tied to a string over a pulley (the string does not stretch and has negligible mass); a box of ten 50 g masses." },
+          { vi: "Hai cổng quang đặt cách nhau s = 0,5 m; tấm chắn sáng dài 10 cm; đồng hồ đo thời gian t xe đi từ cổng 1 đến cổng 2 (xe bắt đầu chuyển động tại cổng 1) ⇒ **a = 2s / t²**.", en: "Two light gates are s = 0.5 m apart; the card is 10 cm long; the timer measures the time t from gate 1 to gate 2 (the glider starts at gate 1) ⇒ **a = 2s / t²**." },
+          { vi: "“Vật” là hệ gồm xe và các quả nặng: khối lượng (M + m), (M + 2m)…; lực kéo F là trọng lượng các quả nặng treo.", en: "The “object” is the glider plus the masses: mass (M + m), (M + 2m)…; the pulling force F is the weight of the hanging masses." }
+        ] }
+      ],
+      giang: [
+        ["The air track makes friction very small.", "Máng đệm khí làm ma sát rất nhỏ."],
+        ["Two light gates and a timer measure the time between them.", "Hai cổng quang và đồng hồ đo thời gian xe đi giữa chúng."],
+        ["From s and t, we find a: a equals two s over t squared.", "Từ s và t, ta tìm a: a = 2s / t²."]
+      ],
+      hoiGV: [
+        ["Why do we blow air through the track?", "Vì sao phải thổi khí qua máng?", "To make a thin layer of air, so friction is very small (tạo lớp đệm khí, giảm ma sát)."],
+        ["Design: how can we keep the force the same but change the mass?", "Thiết kế: làm sao giữ nguyên lực mà thay đổi khối lượng?", "Keep the same hanging masses and add masses on the glider (giữ quả nặng treo, đặt thêm quả nặng lên xe)."]
+      ],
+      lenh: [["Name each part of the set-up in English.", "Gọi tên từng bộ phận bằng tiếng Anh."], ["Do not touch the track when the pump is on.", "Không chạm vào máng khi bơm đang chạy."]],
+      tu: [["air track", "/eə træk/", "máng đệm khí"], ["glider", "/ˈɡlaɪdə(r)/", "xe trượt"], ["light gate", "/laɪt ɡeɪt/", "cổng quang điện"], ["pulley", "/ˈpʊli/", "ròng rọc"]],
+      meo: "Theo PowerPoint của thầy, “III. Thí nghiệm minh hoạ định luật II Newton” (dụng cụ (1)–(9): tấm chắn sáng, máng đệm khí, cổng quang 1, 2, ròng rọc, quả nặng, đồng hồ hiện số, cân điện tử, bơm khí; M = 200 g; 10 quả nặng 50 g; cổng quang cách 0,5 m; chắn sáng 10 cm). Công thức a = 2s/t² lấy từ bảng của PowerPoint (xe xuất phát từ nghỉ tại cổng 1). Câu hỏi “thiết kế” theo Phụ lục I: bước đầu thiết kế phương án thí nghiệm."
+    },
+
+    /* ===== 14. Xử lí số liệu bằng bảng tính ===== */
+    {
+      phut: 7,
+      hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
+      tieu: { vi: "Xử lí số liệu bằng bảng tính", en: "Processing the data in a spreadsheet" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Lực kéo F (N)", en: "Force F (N)" }, { vi: "1", en: "1" }, { vi: "1", en: "1" }, { vi: "1", en: "1" }, { vi: "2", en: "2" }, { vi: "3", en: "3" }],
+          hang: [
+            [{ vi: "M + m (kg)", en: "M + m (kg)" }, { vi: "0,3", en: "0.3" }, { vi: "0,4", en: "0.4" }, { vi: "0,5", en: "0.5" }, { vi: "0,5", en: "0.5" }, { vi: "0,5", en: "0.5" }],
+            [{ vi: "t (s)", en: "t (s)" }, { vi: "0,55", en: "0.55" }, { vi: "0,64", en: "0.64" }, { vi: "0,71", en: "0.71" }, { vi: "0,50", en: "0.50" }, { vi: "0,42", en: "0.42" }],
+            [{ vi: "a = 2s/t² (m/s²)", en: "a = 2s/t² (m/s²)" }, { vi: "3,31", en: "3.31" }, { vi: "2,44", en: "2.44" }, { vi: "1,99", en: "1.99" }, { vi: "4,03", en: "4.03" }, { vi: "5,67", en: "5.67" }]
+          ]
+        } },
+        { cot: [
+          [ { hinh: "vl10-bai15/do-thi-a-F-a-1m.svg", w: 800, h: 400, alt: "Hai đồ thị: a theo F với M + m = 0,5 kg và a theo 1/(M + m) với F = 1 N, đều là đường thẳng qua gốc",
+              chu: { vi: "Nhóm 1 + 3: a theo F. Nhóm 2 + 4: a theo 1/(M + m).", en: "Groups 1 + 3: a against F. Groups 2 + 4: a against 1/(M + m)." } } ],
+          [ { ds: [
+              { vi: "Nhập bảng vào bảng tính; cột a: `=2*0.5/C2^2`. **[1.3.NC1a]**", en: "Type the table into a spreadsheet; column a: `=2*0.5/C2^2`. **[1.3.NC1a]**" },
+              { vi: "**Nhóm 1 + 3** (M + m = 0,5 kg): F/a = 1/1,99 ≈ 0,50; 2/4,03 ≈ 0,50; 3/5,67 ≈ 0,53 ≈ không đổi ⇒ **a ∼ F**.", en: "**Groups 1 + 3** (M + m = 0.5 kg): F/a = 1/1.99 ≈ 0.50; 2/4.03 ≈ 0.50; 3/5.67 ≈ 0.53 ≈ constant ⇒ **a ∝ F**." },
+              { vi: "**Nhóm 2 + 4** (F = 1 N): a·(M + m) = 3,31·0,3 ≈ 0,99; 2,44·0,4 ≈ 0,98; 1,99·0,5 ≈ 1,00 ≈ 1 ⇒ **a ∼ 1/m**.", en: "**Groups 2 + 4** (F = 1 N): a(M + m) = 3.31 × 0.3 ≈ 0.99; 2.44 × 0.4 ≈ 0.98; 1.99 × 0.5 ≈ 1.00 ≈ 1 ⇒ **a ∝ 1/m**." }
+            ] } ]
+        ] }
+      ],
+      giang: [
+        ["Type the data into a spreadsheet and let it calculate a.", "Nhập số liệu vào bảng tính và để bảng tính tính a."],
+        ["Draw a scatter chart. Is it a straight line through the origin?", "Vẽ biểu đồ phân tán. Có phải là đường thẳng qua gốc toạ độ không?"],
+        ["Yes. So acceleration is proportional to force, and inversely proportional to mass.", "Đúng. Vậy gia tốc tỉ lệ thuận với lực và tỉ lệ nghịch với khối lượng."]
+      ],
+      hoiGV: [
+        ["Why are the ratios not exactly equal?", "Vì sao các tỉ số không bằng nhau tuyệt đối?", "Measurement errors and a little friction (sai số đo và còn ma sát nhỏ)."],
+        ["Should we change the data to make the line perfect?", "Có nên sửa số liệu cho đồ thị thật thẳng không?", "No – we must be honest with data (không, phải trung thực với số liệu)."]
+      ],
+      lenh: [["Groups 1 and 3: graph a against F. Groups 2 and 4: graph a against 1/(M + m).", "Nhóm 1, 3 vẽ a theo F; nhóm 2, 4 vẽ a theo 1/(M + m)."], ["Save your file with your group's name.", "Lưu tệp bằng tên nhóm."]],
+      tu: [["data", "/ˈdeɪtə/", "số liệu"], ["ratio", "/ˈreɪʃiəʊ/", "tỉ số"], ["scatter chart", "/ˈskætə tʃɑːt/", "biểu đồ phân tán"], ["error", "/ˈerə(r)/", "sai số"]],
+      meo: "Theo PowerPoint của thầy, “Bảng ghi kết quả thí nghiệm” và “Hoạt động nhóm 1+3, 2+4” (kết luận: a tỉ lệ thuận với F, tỉ lệ nghịch với khối lượng). Số liệu giữ đúng PowerPoint; đã tính lại tỉ số: 0,503; 0,496; 0,529 và 0,993; 0,976; 0,995. Lưu ý: 2 · 0,5 / 0,50² = 4,00 (PowerPoint ghi 4,03). Năng lực số 1.3.NC1a. Không có máy tính: tính bằng máy tính cầm tay, vẽ đồ thị trên giấy kẻ ô. Đề cao tính trung thực khi xử lí số liệu (phẩm chất trong Phụ lục I)."
+    },
+
+    /* ===== 15. Mô phỏng PhET ===== */
+    {
+      phut: 4,
+      hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
+      tieu: { vi: "Kiểm chứng bằng mô phỏng PhET", en: "Testing the law with a PhET simulation" },
+      khoi: [
+        { ds: [
+          { vi: "Mở mô phỏng PhET “Forces and Motion: Basics” (Lực và chuyển động: Cơ bản), chọn mục **Acceleration**; bật hiển thị lực, khối lượng, gia tốc; đặt ma sát bằng 0.", en: "Open the PhET simulation “Forces and Motion: Basics”, choose **Acceleration**; show forces, masses and acceleration; set friction to zero." },
+          { vi: "**Thí nghiệm 1:** giữ khối lượng, đặt lực 50 N, 100 N, 150 N → ghi a.", en: "**Test 1:** keep the mass the same; use 50 N, 100 N, 150 N → write down a." },
+          { vi: "**Thí nghiệm 2:** giữ lực 100 N, thêm vật để tăng khối lượng → ghi a.", en: "**Test 2:** keep the force at 100 N; add objects to increase the mass → write down a." },
+          { vi: "Nhập vào bảng tính như slide trước, so sánh với kết quả thí nghiệm thật. **[5.2.NC1b]**", en: "Put the data in the spreadsheet as before and compare with the real experiment. **[5.2.NC1b]**" }
+        ], so: true },
+        { hoi: {
+          cau: { vi: "Trong mô phỏng, khối lượng 50 kg, lực 100 N, không ma sát. Gia tốc hiển thị phải là", en: "In the simulation, the mass is 50 kg, the force is 100 N and there is no friction. The acceleration shown should be" },
+          chon: [{ vi: "0,5 m/s²", en: "0.5 m/s²" }, { vi: "2 m/s²", en: "2 m/s²" }, { vi: "5 000 m/s²", en: "5 000 m/s²" }],
+          dung: 1,
+          giai: { vi: "a = F / m = 100 / 50 = 2 m/s².", en: "a = F / m = 100 / 50 = 2 m/s²." }
+        } }
+      ],
+      giang: [
+        ["A simulation lets us change force and mass in a few seconds.", "Mô phỏng cho phép thay đổi lực và khối lượng chỉ trong vài giây."],
+        ["Set friction to zero, then change one thing at a time.", "Đặt ma sát bằng 0, rồi mỗi lần chỉ thay đổi một đại lượng."]
+      ],
+      hoiGV: [["Why do we change only one quantity at a time?", "Vì sao mỗi lần chỉ thay đổi một đại lượng?", "To see clearly what causes the change (để thấy rõ nguyên nhân – phương pháp kiểm soát biến)."]],
+      lenh: [["Work in pairs on one computer.", "Hai bạn dùng chung một máy tính."]],
+      tu: [["friction", "/ˈfrɪkʃn/", "ma sát"], ["one at a time", "/wʌn ət ə taɪm/", "lần lượt từng cái"], ["compare", "/kəmˈpeə(r)/", "so sánh"]],
+      meo: "Theo năng lực số 5.2.NC1b của Phụ lục I/III (dùng phần mềm mô phỏng như PhET). Nên tải sẵn bản HTML5 của mô phỏng về máy phòng thực hành (trang web không nhúng được liên kết ngoài). Không có máy tính: giáo viên trình chiếu, học sinh ghi số và tính. Số liệu kiểm tra: 100/50 = 2 m/s²."
+    },
+
+    /* ===== 16. AI ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tích hợp AI · AI", en: "AI" },
+      tieu: { vi: "AI học từ dữ liệu: dự đoán gia tốc", en: "AI learns from data: predicting acceleration" },
+      khoi: [
+        { cot: [
+          [ { p: { vi: "**Quy trình phát triển một mô hình AI đơn giản [NLc]:**", en: "**How a simple AI model is developed [NLc]:**" } },
+            { ds: [
+              { vi: "① Thu thập dữ liệu: các bộ (F, m, a) từ thí nghiệm.", en: "① Collect data: sets of (F, m, a) from experiments." },
+              { vi: "② Xử lí: làm sạch, tính toán, sắp xếp trong bảng tính.", en: "② Process: clean, calculate and organise them in a spreadsheet." },
+              { vi: "③ “Huấn luyện” mô hình: tìm công thức khớp với dữ liệu.", en: "③ “Train” a model: find a formula that fits the data." },
+              { vi: "④ Đánh giá: dự đoán cho trường hợp mới rồi so với đo thật.", en: "④ Evaluate: predict a new case and compare with a real measurement." }
+            ], so: true },
+            { p: { vi: "**Cấu trúc mô phỏng [NLd]:** đầu vào (F, m) → bộ tính toán a = F/m → hiển thị gia tốc.", en: "**Structure of a simulation [NLd]:** inputs (F, m) → engine a = F/m → acceleration on screen." } } ],
+          [ { bang: {
+              dau: [{ vi: "Mô hình", en: "Model" }, { vi: "Học từ", en: "Learnt from" }, { vi: "Dự đoán F = 1 N, M + m = 0,3 kg", en: "Prediction F = 1 N, M + m = 0.3 kg" }],
+              hang: [
+                [{ vi: "A: a ≈ 1,93·F", en: "A: a ≈ 1.93·F" }, { vi: "3 điểm có M + m = 0,5 kg", en: "3 points with M + m = 0.5 kg" }, { vi: "1,93 m/s² ✘", en: "1.93 m/s² ✘" }],
+                [{ vi: "B: a = F / m", en: "B: a = F / m" }, { vi: "cả F và m", en: "both F and m" }, { vi: "1 / 0,3 ≈ 3,33 m/s² ✔", en: "1 / 0.3 ≈ 3.33 m/s² ✔" }]
+              ]
+            } },
+            { p: { vi: "Đo thật: **3,31 m/s²**. Mô hình A sai vì dữ liệu huấn luyện **thiếu biến m**; mô hình B sai lệch ≈ 0,7 %.", en: "Real measurement: **3.31 m/s²**. Model A is wrong because its training data **did not vary m**; model B is about 0.7 % off." } },
+            { hoi: {
+              cau: { vi: "Vì sao mô hình A dự đoán sai?", en: "Why does model A predict wrongly?" },
+              chon: [{ vi: "Dữ liệu huấn luyện chỉ có một giá trị khối lượng", en: "Its training data had only one value of mass" }, { vi: "Máy tính tính nhầm", en: "The computer made a calculation mistake" }, { vi: "Định luật 2 Newton sai", en: "Newton's second law is wrong" }],
+              dung: 0,
+              giai: { vi: "Mô hình chỉ “học” được điều có trong dữ liệu. Muốn dự đoán đúng phải có dữ liệu đủ đa dạng (thay đổi cả F và m).", en: "A model only learns what is in its data. To predict well, the data must vary both F and m." }
+            } } ]
+        ] }
+      ],
+      giang: [
+        ["An AI model learns patterns from data, like we learn a law from experiments.", "Mô hình AI học quy luật từ dữ liệu, giống như ta rút ra định luật từ thí nghiệm."],
+        ["Model A only saw one mass, so it fails for a new mass.", "Mô hình A chỉ thấy một giá trị khối lượng nên dự đoán sai khi khối lượng thay đổi."],
+        ["Good data and checking with real measurements are very important.", "Dữ liệu tốt và kiểm tra với số đo thật là rất quan trọng."]
+      ],
+      hoiGV: [["How can we improve model A?", "Làm thế nào để cải thiện mô hình A?", "Train it with data where the mass also changes (huấn luyện thêm dữ liệu có khối lượng thay đổi)."]],
+      lenh: [["Calculate the percentage error of model B.", "Tính sai số phần trăm của mô hình B."]],
+      tu: [["train a model", "/treɪn ə ˈmɒdl/", "huấn luyện mô hình"], ["predict", "/prɪˈdɪkt/", "dự đoán"], ["input", "/ˈɪnpʊt/", "đầu vào"], ["output", "/ˈaʊtpʊt/", "đầu ra"]],
+      meo: "Theo mục tiêu tích hợp AI (AI dùng dữ liệu đầu vào lực, khối lượng để dự đoán gia tốc, tương tự huấn luyện mô hình dự báo) và khung 3439 NLc, NLd của Phụ lục I/III. Mô hình A là giáo viên tự khớp đường thẳng qua gốc với 3 điểm (1; 1,99), (2; 4,03), (3; 5,67): hệ số = Σ(F·a)/ΣF² = 27,06/14 ≈ 1,93. Sai lệch mô hình B: (3,333… − 3,31)/3,31 ≈ 0,7 %. Có thể làm trực tiếp trong bảng tính bằng hàm SLOPE."
+    },
+
+    /* ===== 17. Mặt phẳng nghiêng ===== */
+    {
+      phut: 6,
+      hd: { vi: "Luyện tập · Practice", en: "Practice" },
+      tieu: { vi: "Bài toán động lực học: mặt phẳng ngang và mặt phẳng nghiêng", en: "Dynamics problems: horizontal surface and incline" },
+      khoi: [
+        { p: { vi: "**Các bước:** ① chọn vật, vẽ các lực; ② chọn hệ trục (Ox theo chiều chuyển động); ③ viết F⃗_hl = m·a⃗ rồi chiếu lên các trục; ④ giải, kết hợp công thức chuyển động.", en: "**Steps:** ① choose the object and draw the forces; ② choose axes (Ox along the motion); ③ write net F⃗ = m·a⃗ and take components; ④ solve, using the motion formulas." } },
+        { cot: [
+          [ { hinh: "../bai/hinh/vl10-b15-hop-luc-thung-hang.svg", w: 520, h: 430, alt: "Thùng hàng 50 kg chịu lực kéo 150 N, ma sát 50 N, trọng lực và phản lực 500 N",
+              chu: { vi: "Mặt ngang: a = (150 − 50) / 50 = 2 m/s².", en: "Horizontal: a = (150 − 50) / 50 = 2 m/s²." } } ],
+          [ { hinh: "vl10-bai15/mat-phang-nghieng.svg", w: 800, h: 380, alt: "Vật 5 kg trên mặt phẳng nghiêng 30 độ, trọng lực phân tích thành P1 dọc mặt nghiêng và P2 vuông góc mặt nghiêng",
+              chu: { vi: "Mặt nghiêng: P⃗ = P⃗₁ + P⃗₂.", en: "Incline: P⃗ = P⃗₁ + P⃗₂." } },
+            { p: { vi: "**BT.** Vật 5 kg trên mặt phẳng nghiêng góc α = 30°, bỏ qua ma sát, g = 10 m/s². Tìm lực ép của vật lên mặt nghiêng và gia tốc của vật.", en: "**Problem.** A 5 kg block is on a 30° incline with no friction; g = 10 m/s². Find the force of the block on the incline and its acceleration." } },
+            { ds: [
+              { vi: "P = mg = 50 N. P₂ = P cos α = 50 · √3/2 ≈ **43,3 N** (lực ép = N).", en: "P = mg = 50 N. P₂ = P cos α = 50 × √3/2 ≈ **43.3 N** (force on the incline = N)." },
+              { vi: "P₁ = P sin α = 50 · 0,5 = 25 N ⇒ **a = P₁ / m = 5 m/s²** (= g sin α).", en: "P₁ = P sin α = 50 × 0.5 = 25 N ⇒ **a = P₁ / m = 5 m/s²** (= g sin α)." }
+            ] } ]
+        ] }
+      ],
+      giang: [
+        ["First draw all the forces on the object.", "Trước hết vẽ tất cả các lực tác dụng lên vật."],
+        ["On the incline, split the weight into two parts: along the slope and into the slope.", "Trên mặt nghiêng, phân tích trọng lực thành hai thành phần: dọc mặt nghiêng và vuông góc mặt nghiêng."],
+        ["The part along the slope makes the block accelerate.", "Thành phần dọc mặt nghiêng làm vật có gia tốc."]
+      ],
+      hoiGV: [["Does the mass matter for the acceleration on a smooth incline?", "Trên mặt nghiêng nhẵn, gia tốc có phụ thuộc khối lượng không?", "No: a = g sin α (không, a = g sin α)."]],
+      lenh: [["Draw the forces before you calculate.", "Vẽ lực trước khi tính."]],
+      tu: [["incline", "/ˈɪnklaɪn/", "mặt phẳng nghiêng"], ["component", "/kəmˈpəʊnənt/", "thành phần"], ["smooth", "/smuːð/", "nhẵn (không ma sát)"]],
+      meo: "Theo Phụ lục I (giải bài toán động lực học trên mặt phẳng ngang, mặt phẳng nghiêng). Bài mặt nghiêng là “BT3” trong PowerPoint Bài 16 của thầy (PowerPoint ghi 43,25 N; tính lại 50 · 0,8660 = 43,30 N). Hình thùng hàng dùng lại từ trang bài học. Thiếu giờ: giải mẫu bài mặt nghiêng, bài mặt ngang giao về nhà."
+    },
+
+    /* ---- Thêm: luyện tập ---- */
+    {
+      them: true, phut: 4,
+      hd: { vi: "Luyện tập · Practice", en: "Practice" },
+      tieu: { vi: "Luyện tập: Quả bóng và cầu thủ", en: "Practice: The football and the player" },
+      khoi: [
+        { hoi: {
+          cau: { vi: "Một quả bóng khối lượng 0,5 kg đang nằm trên mặt đất. Cầu thủ đá bóng với lực 250 N; thời gian chân tác dụng vào bóng là 0,02 s. Quả bóng bay đi với tốc độ", en: "A 0.5 kg ball is at rest on the ground. A player kicks it with a force of 250 N; the foot touches the ball for 0.02 s. The ball flies off at" },
+          chon: [{ vi: "0,01 m/s", en: "0.01 m/s" }, { vi: "0,1 m/s", en: "0.1 m/s" }, { vi: "2,5 m/s", en: "2.5 m/s" }, { vi: "10 m/s", en: "10 m/s" }],
+          dung: 3,
+          giai: { vi: "a = F/m = 250 / 0,5 = 500 m/s²; v = v₀ + at = 0 + 500 · 0,02 = 10 m/s.", en: "a = F/m = 250 / 0.5 = 500 m/s²; v = v₀ + at = 0 + 500 × 0.02 = 10 m/s." }
+        } }
+      ],
+      giang: [["First find a with F = ma, then find v with v = v₀ + at.", "Tìm a bằng F = ma, rồi tìm v bằng v = v₀ + at."]],
+      hoiGV: [["What is the initial velocity of the ball?", "Vận tốc ban đầu của quả bóng là bao nhiêu?", "Zero – it is at rest (bằng 0)."]],
+      lenh: [["Work alone. You have two minutes.", "Làm cá nhân trong hai phút."]],
+      tu: [["kick", "/kɪk/", "đá"], ["contact time", "/ˈkɒntækt taɪm/", "thời gian tiếp xúc"]],
+      meo: "Phần thêm. “Câu 2” trong PowerPoint của thầy (đáp án D: 10 m/s; a = 500 m/s²) – đã tính lại."
+    },
+
+    /* ===== 19. Hộp quà bí mật ===== */
+    {
+      phut: 5,
+      hd: { vi: "Luyện tập · Practice", en: "Practice" },
+      tieu: { vi: "Trò chơi: Hộp quà bí mật", en: "Game: Mystery boxes" },
+      khoi: [
+        { troChoi: {
+          loai: "hopQua",
+          o: [
+            { cau: { vi: "Lực 4 N tác dụng lên vật 0,8 kg đang đứng yên, bỏ qua ma sát. Gia tốc của vật là", en: "A 4 N force acts on a 0.8 kg object at rest, with no friction. Its acceleration is" },
+              chon: ["32 m/s²", "0,005 m/s² / 0.005 m/s²", "3,2 m/s² / 3.2 m/s²", "5 m/s²"], dung: 3,
+              dap: { vi: "a = 4 / 0,8 = 5 m/s².", en: "a = 4 / 0.8 = 5 m/s²." } },
+            { cau: { vi: "Đại lượng đặc trưng cho mức quán tính của vật là", en: "The quantity that measures the inertia of an object is" },
+              chon: ["trọng lượng / weight", "khối lượng / mass", "vận tốc / velocity", "lực / force"], dung: 1,
+              dap: { vi: "Khối lượng.", en: "Mass." } },
+            { cau: { vi: "Đổi 1 N ra các đơn vị cơ bản của hệ SI.", en: "Write 1 N in SI base units." },
+              dap: { vi: "1 N = 1 kg·m/s².", en: "1 N = 1 kg·m/s²." } },
+            { qua: { vi: "Hộp may mắn! Đội em được +2 điểm mà không cần trả lời.", en: "Lucky box! Your team gets two points without answering." } },
+            { cau: { vi: "Giữ nguyên lực, tăng khối lượng lên 2 lần thì gia tốc", en: "Same force, mass doubled: the acceleration" },
+              chon: ["tăng 2 lần / doubles", "giảm 2 lần / halves", "không đổi / stays the same", "tăng 4 lần / is four times bigger"], dung: 1,
+              dap: { vi: "a ∼ 1/m nên gia tốc giảm 2 lần.", en: "a ∝ 1/m, so the acceleration halves." } },
+            { cau: { vi: "Tính trọng lượng của bao gạo 25 kg (g = 9,8 m/s²).", en: "Find the weight of a 25 kg bag of rice (g = 9.8 m/s²)." },
+              dap: { vi: "P = 25 · 9,8 = 245 N.", en: "P = 25 × 9.8 = 245 N." } },
+            { cau: { vi: "Ô tô 1 tấn tăng tốc từ nghỉ lên 20 m/s trong 10 s. Hợp lực tác dụng lên xe bằng bao nhiêu?", en: "A 1-tonne car speeds up from rest to 20 m/s in 10 s. What is the net force on it?" },
+              dap: { vi: "a = 20/10 = 2 m/s²; F = 1 000 · 2 = 2 000 N.", en: "a = 20/10 = 2 m/s²; F = 1 000 × 2 = 2 000 N." } },
+            { cau: { vi: "Nêu 4 bước của quy trình phát triển một mô hình AI đơn giản.", en: "Name the four steps of developing a simple AI model." },
+              dap: { vi: "Thu thập dữ liệu → xử lí → huấn luyện mô hình → đánh giá độ chính xác.", en: "Collect data → process it → train the model → evaluate its accuracy." } }
+          ]
+        } }
+      ],
+      giang: [
+        ["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."],
+        ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
+      ],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      lenh: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."], ["Can you say it in English?", "Em nói bằng tiếng Anh được không?"]],
+      tu: [["mystery box", "/ˈmɪstəri bɒks/", "hộp quà bí mật"], ["lucky", "/ˈlʌki/", "may mắn"]],
+      meo: "Hộp 1 và hộp 2 là “Câu 5”, “Câu 7” trong PowerPoint Bài 16 của thầy (phần ôn định luật 2). Các hộp khác tự soạn ôn ý chính. Đã tính lại: 4/0,8 = 5; 25 · 9,8 = 245; 20/10 = 2, 1 000 · 2 = 2 000."
+    },
+
+    /* ===== 20. Vận dụng: máy bay ===== */
+    {
+      phut: 3,
+      hd: { vi: "Vận dụng · Real life", en: "Real life" },
+      tieu: { vi: "Vì sao máy bay càng nặng thì đường băng càng phải dài?", en: "Why do heavier planes need longer runways?" },
+      khoi: [
+        { ds: [
+          { vi: "Để cất cánh, máy bay phải đạt vận tốc đủ lớn.", en: "To take off, a plane must reach a high enough speed." },
+          { vi: "a = F / m: khối lượng m lớn thì gia tốc a nhỏ (với cùng lực đẩy).", en: "a = F / m: a large mass m gives a small acceleration a (for the same thrust)." },
+          { vi: "v² − v₀² = 2as: muốn v đủ lớn mà a nhỏ thì quãng đường s phải lớn ⇒ đường băng dài.", en: "v² − v₀² = 2as: to reach a large v with a small a, the distance s must be large ⇒ a long runway." },
+          { vi: "Khi hạ cánh, đường băng dài giúp máy bay đủ quãng đường để phanh, giảm vận tốc an toàn.", en: "When landing, a long runway gives the plane enough distance to brake safely." }
+        ] },
+        { hoi: {
+          cau: { vi: "Hai máy bay cùng lực đẩy, cùng vận tốc cất cánh. Máy bay A nặng gấp đôi máy bay B. Đường chạy đà của A so với B", en: "Two planes have the same thrust and the same take-off speed. Plane A has twice the mass of plane B. A's take-off run compared with B's is" },
+          chon: [{ vi: "dài gấp đôi", en: "twice as long" }, { vi: "ngắn bằng một nửa", en: "half as long" }, { vi: "bằng nhau", en: "the same" }],
+          dung: 0,
+          giai: { vi: "a_A = a_B / 2; s = v² / (2a) ⇒ s_A = 2 s_B (bỏ qua lực cản).", en: "a_A = a_B / 2; s = v² / (2a) ⇒ s_A = 2 s_B (ignoring drag)." }
+        } }
+      ],
+      giang: [
+        ["A heavy plane has a small acceleration.", "Máy bay nặng có gia tốc nhỏ."],
+        ["So it needs a long distance to reach take-off speed.", "Nên cần quãng đường dài để đạt vận tốc cất cánh."]
+      ],
+      hoiGV: [["Why do sports cars have powerful engines and light bodies?", "Vì sao xe đua có động cơ mạnh và thân xe nhẹ?", "Big F and small m give a big acceleration (F lớn, m nhỏ → a lớn)."]],
+      lenh: [["Explain it to your partner in English.", "Giải thích cho bạn bên cạnh bằng tiếng Anh."]],
+      tu: [["runway", "/ˈrʌnweɪ/", "đường băng"], ["take off", "/teɪk ɒf/", "cất cánh"], ["thrust", "/θrʌst/", "lực đẩy (động cơ)"]],
+      meo: "Theo PowerPoint của thầy, “Câu 4. Tại sao máy bay khối lượng càng lớn thì đường băng phải càng dài?” (lời giải dùng a = F/m và v² − v₀² = 2as). Câu trắc nghiệm tự soạn, mô hình đơn giản bỏ qua lực cản."
+    },
+
+    /* ===== 21. Củng cố: ghép thẻ ===== */
+    {
+      phut: 3,
+      hd: { vi: "Củng cố · Review", en: "Review" },
+      tieu: { vi: "Củng cố: Ghép thuật ngữ Anh – Việt", en: "Review: Match the words" },
+      khoi: [
+        { p: { vi: "Chọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.", en: "Choose an English word, then choose its Vietnamese meaning." } },
+        { troChoi: {
+          loai: "ghepThe",
+          cap: [
+            ["acceleration", "gia tốc"],
+            ["mass", "khối lượng"],
+            ["weight", "trọng lượng"],
+            ["net force", "hợp lực"],
+            ["proportional", "tỉ lệ thuận"],
+            ["inversely proportional", "tỉ lệ nghịch"],
+            ["derived unit", "đơn vị dẫn xuất"],
+            ["incline", "mặt phẳng nghiêng"]
+          ]
+        } }
+      ],
+      giang: [
+        ["Let's review the new words. Come to the board and match the cards.", "Cùng ôn lại từ mới. Em lên bảng ghép các thẻ."],
+        ["Read the English word aloud before you match it.", "Đọc to từ tiếng Anh trước khi ghép."]
+      ],
+      hoiGV: [["What is the difference between mass and weight?", "Khối lượng và trọng lượng khác nhau thế nào?", "Mass (kg) measures inertia; weight (N) is the force of gravity, P = mg."]],
+      lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
+      tu: [["match", "/mætʃ/", "ghép"], ["card", "/kɑːd/", "thẻ"]],
+      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm."
+    },
+
+    /* ---- Thêm: đúng hay sai ---- */
+    {
+      them: true, phut: 4,
+      hd: { vi: "Củng cố · Review", en: "Review" },
+      tieu: { vi: "Ôn tập: Đúng hay sai?", en: "Review: True or false?" },
+      khoi: [
+        { p: { vi: "Cả lớp giơ thẻ: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.", en: "Show your card: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement." } },
+        { troChoi: {
+          loai: "dungSai", giay: 15,
+          cau: [
+            { vi: "Gia tốc của vật luôn cùng hướng với hợp lực tác dụng lên vật.", en: "An object's acceleration is always in the direction of the net force.", dung: true,
+              giai: { vi: "Đúng.", en: "True." } },
+            { vi: "Vật luôn chuyển động theo hướng của hợp lực.", en: "An object always moves in the direction of the net force.", dung: false,
+              giai: { vi: "Sai. Gia tốc (không phải vận tốc) cùng hướng hợp lực; ví dụ xe đang phanh chuyển động ngược hướng lực hãm.", en: "False. The acceleration (not the velocity) is in the direction of the net force; a braking car moves against the braking force." } },
+            { vi: "Khối lượng của vật càng lớn thì vật càng khó thay đổi vận tốc.", en: "The bigger the mass, the harder it is to change the velocity.", dung: true,
+              giai: { vi: "Đúng: khối lượng đặc trưng cho mức quán tính.", en: "True: mass measures inertia." } },
+            { vi: "Trọng lượng và khối lượng có cùng đơn vị.", en: "Weight and mass have the same unit.", dung: false,
+              giai: { vi: "Sai. Trọng lượng đo bằng N, khối lượng đo bằng kg.", en: "False. Weight is in N, mass is in kg." } },
+            { vi: "1 N = 1 kg·m/s².", en: "1 N = 1 kg·m/s².", dung: true,
+              giai: { vi: "Đúng.", en: "True." } },
+            { vi: "Mô hình AI dự đoán tốt cả những trường hợp không có trong dữ liệu huấn luyện.", en: "An AI model always predicts well for cases not in its training data.", dung: false,
+              giai: { vi: "Sai. Mô hình chỉ học được từ dữ liệu; thiếu dữ liệu đa dạng thì dự đoán có thể sai.", en: "False. A model learns from its data; without varied data it can be wrong." } }
+          ]
+        } }
+      ],
+      giang: [["Listen to the statement. Is it true or false?", "Nghe câu phát biểu. Đúng hay sai?"], ["Show me your card.", "Giơ thẻ lên nào."]],
+      hoiGV: [["Why is it false? Can you correct it?", "Vì sao sai? Em sửa lại cho đúng được không?", "Students say the correct statement (học sinh nói lại câu đúng)."]],
+      lenh: [["You have fifteen seconds.", "Các em có mười lăm giây."]],
+      tu: [["true", "/truː/", "đúng"], ["false", "/fɔːls/", "sai"]],
+      meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Câu 2 dựa trên “Câu 6” (phương án C) trong PowerPoint Bài 16 của thầy."
+    },
+
+    /* ===== 23. Tổng kết ===== */
+    {
+      phut: 2,
+      hd: { vi: "Tổng kết · Summary", en: "Summary" },
+      tieu: { vi: "Em đã học – Nhiệm vụ về nhà", en: "What we learnt – Homework" },
+      khoi: [
+        { ghiNho: [
+          { vi: "**Định luật 2 Newton:** a⃗ = F⃗ / m hay **F⃗ = m·a⃗**; a⃗ cùng hướng hợp lực F⃗; a ∼ F, a ∼ 1/m.", en: "**Newton's second law:** a⃗ = F⃗ / m or **F⃗ = m·a⃗**; a⃗ is in the direction of the net force; a ∝ F, a ∝ 1/m." },
+          { vi: "**1 N = 1 kg·m/s²** (đơn vị dẫn xuất từ kg, m, s).", en: "**1 N = 1 kg·m/s²** (a unit derived from kg, m, s)." },
+          { vi: "Khối lượng đặc trưng cho mức quán tính: vô hướng, dương, không đổi, có tính cộng.", en: "Mass measures inertia: a positive scalar, constant, additive." },
+          { vi: "**P = mg**: trọng lượng (N) tỉ lệ với khối lượng (kg).", en: "**P = mg**: weight (N) is proportional to mass (kg)." }
+        ] },
+        { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
+        { ds: [
+          { vi: "Làm sơ đồ tư duy hoặc bảng hệ thống “Trọng lượng P và khối lượng m” bằng PowerPoint/Canva (định nghĩa, đơn vị, dụng cụ đo, P = mg, ví dụ). **[3.1.NC1b]**", en: "Make a mind map or summary table “Weight P and mass m” in PowerPoint/Canva (definition, unit, measuring tool, P = mg, examples). **[3.1.NC1b]**" },
+          { vi: "Hoàn thành tệp bảng tính và đồ thị của nhóm; bài thùng hàng trên mặt ngang (slide 17) nếu chưa làm.", en: "Finish your group's spreadsheet and graphs; the crate problem on the horizontal surface (slide 17) if not done." },
+          { vi: "Ô tô 1 tấn đang chạy 72 km/h thì hãm phanh, đi thêm 500 m rồi dừng. Tính lực hãm. (Đáp số: a = −0,4 m/s²; F = −400 N, ngược chiều chuyển động)", en: "A 1-tonne car moving at 72 km/h brakes and stops after 500 m. Find the braking force. (Answer: a = −0.4 m/s²; F = −400 N, against the motion)" },
+          { vi: "Đọc trước Bài 16. Định luật 3 Newton.", en: "Read Lesson 16. Newton's third law." }
+        ] }
+      ],
+      giang: [
+        ["Let's sum up. F equals m a. Force causes acceleration.", "Cùng tổng kết. F = ma. Lực gây ra gia tốc."],
+        ["Mass measures inertia. Weight equals m g.", "Khối lượng đặc trưng cho quán tính. Trọng lượng P = mg."],
+        ["Next lesson: Newton's third law. Thank you, class!", "Bài sau: định luật 3 Newton. Cảm ơn cả lớp!"]
+      ],
+      hoiGV: [["State Newton's second law in one sentence.", "Phát biểu định luật 2 Newton trong một câu.", "The acceleration is in the direction of the net force, proportional to it and inversely proportional to the mass."]],
+      lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
+      tu: [["mind map", "/ˈmaɪnd mæp/", "sơ đồ tư duy"], ["sum up", "/sʌm ʌp/", "tổng kết"]],
+      meo: "Bài tập ô tô 1 tấn là “BT2” trong PowerPoint Bài 16 của thầy (đã tính lại: v₀ = 20 m/s; a = −400/1 000 = −0,4 m/s²; F = 1 000 · (−0,4) = −400 N). Sơ đồ tư duy P – m theo năng lực số 3.1.NC1b của Phụ lục I/III."
+    }
+  ]
+};

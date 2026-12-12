@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="330" fill="#ffffff"/>
+  <defs>
+    <marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <rect x="20" y="60" width="220" height="130" rx="12" fill="#ccfbf1" stroke="#0b7a75" stroke-width="3"/>
+  <text x="130" y="95" text-anchor="middle" font-size="20" font-weight="700" fill="#0b7a75">INPUT</text>
+  <text x="130" y="125" text-anchor="middle" font-size="18" fill="#14263a">photogate:</text>
+  <text x="130" y="150" text-anchor="middle" font-size="18" fill="#14263a">beam blocked</text>
+  <text x="130" y="175" text-anchor="middle" font-size="18" fill="#14263a">t = 0.032 s</text>
+  <rect x="290" y="60" width="220" height="130" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="400" y="95" text-anchor="middle" font-size="20" font-weight="700" fill="#1d4ed8">PROCESSING</text>
+  <text x="400" y="125" text-anchor="middle" font-size="18" fill="#14263a">algorithm:</text>
+  <text x="400" y="155" text-anchor="middle" font-size="20" fill="#14263a">v = d / t</text>
+  <text x="400" y="178" text-anchor="middle" font-size="16" fill="#14263a">d = 0.020 m</text>
+  <rect x="560" y="60" width="220" height="130" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <text x="670" y="95" text-anchor="middle" font-size="20" font-weight="700" fill="#b45309">OUTPUT</text>
+  <text x="670" y="125" text-anchor="middle" font-size="18" fill="#14263a">display:</text>
+  <text x="670" y="160" text-anchor="middle" font-size="22" font-weight="700" fill="#14263a">0.625 m/s</text>
+  <line x1="240" y1="125" x2="286" y2="125" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+  <line x1="510" y1="125" x2="556" y2="125" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+  <text x="400" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#14263a">An automatic speed-measuring system</text>
+  <text x="130" y="240" text-anchor="middle" font-size="18" fill="#0b7a75">1. collect data</text>
+  <text x="400" y="240" text-anchor="middle" font-size="18" fill="#1d4ed8">2. process data</text>
+  <text x="670" y="240" text-anchor="middle" font-size="18" fill="#b45309">3. evaluate results</text>
+  <line x1="60" y1="270" x2="740" y2="270" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="400" y="305" text-anchor="middle" font-size="18" fill="#14263a">the same steps as building an AI tool</text>
+</svg>

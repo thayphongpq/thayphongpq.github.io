@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="560" height="440" fill="#ffffff"/><defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+</defs>
+<text x="280" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">Force against extension for springs A, B, C</text>
+<line x1="130" y1="80" x2="130" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="130" y="404" text-anchor="middle" font-size="16" fill="#14263a">1</text>
+<line x1="180" y1="80" x2="180" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="180" y="404" text-anchor="middle" font-size="16" fill="#14263a">2</text>
+<line x1="230" y1="80" x2="230" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="230" y="404" text-anchor="middle" font-size="16" fill="#14263a">3</text>
+<line x1="280" y1="80" x2="280" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="404" text-anchor="middle" font-size="16" fill="#14263a">4</text>
+<line x1="330" y1="80" x2="330" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="330" y="404" text-anchor="middle" font-size="16" fill="#14263a">5</text>
+<line x1="380" y1="80" x2="380" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="380" y="404" text-anchor="middle" font-size="16" fill="#14263a">6</text>
+<line x1="430" y1="80" x2="430" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="430" y="404" text-anchor="middle" font-size="16" fill="#14263a">7</text>
+<line x1="480" y1="80" x2="480" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="480" y="404" text-anchor="middle" font-size="16" fill="#14263a">8</text>
+<line x1="80" y1="330" x2="480" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="336" text-anchor="end" font-size="16" fill="#14263a">1</text>
+<line x1="80" y1="280" x2="480" y2="280" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="286" text-anchor="end" font-size="16" fill="#14263a">2</text>
+<line x1="80" y1="230" x2="480" y2="230" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="236" text-anchor="end" font-size="16" fill="#14263a">3</text>
+<line x1="80" y1="180" x2="480" y2="180" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="186" text-anchor="end" font-size="16" fill="#14263a">4</text>
+<line x1="80" y1="130" x2="480" y2="130" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="136" text-anchor="end" font-size="16" fill="#14263a">5</text>
+<line x1="80" y1="80" x2="480" y2="80" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="86" text-anchor="end" font-size="16" fill="#14263a">6</text>
+<line x1="80" y1="380" x2="500" y2="380" stroke="#14263a" stroke-width="2" marker-end="url(#k)"/>
+<line x1="80" y1="380" x2="80" y2="60" stroke="#14263a" stroke-width="2" marker-end="url(#k)"/>
+<text x="92" y="66" font-size="18" fill="#14263a">F (N)</text>
+<text x="470" y="424" font-size="18" fill="#14263a">Δl (cm)</text>
+<text x="64" y="404" font-size="16" fill="#14263a">O</text>
+<line x1="80" y1="380" x2="280" y2="80" stroke="#b45309" stroke-width="4"/>
+<text x="288" y="94" font-size="20" font-weight="700" fill="#b45309">C</text>
+<line x1="80" y1="380" x2="380" y2="80" stroke="#1d4ed8" stroke-width="4"/>
+<text x="388" y="94" font-size="20" font-weight="700" fill="#1d4ed8">B</text>
+<polyline points="80.0,380.0 90.0,373.7 100.0,367.7 110.0,361.9 120.0,356.3 130.0,351.0 140.0,345.9 150.0,340.9 160.0,336.2 170.0,331.6 180.0,327.3 190.0,323.0 200.0,319.0 210.0,315.1 220.0,311.4 230.0,307.8 240.0,304.4 250.0,301.1 260.0,297.9 270.0,294.8 280.0,291.9 290.0,289.1 300.0,286.4 310.0,283.8 320.0,281.3 330.0,278.9 340.0,276.6 350.0,274.3 360.0,272.2 370.0,270.2 380.0,268.2 390.0,266.3 400.0,264.5 410.0,262.7 420.0,261.1 430.0,259.5 440.0,257.9 450.0,256.4 460.0,255.0 470.0,253.6 480.0,252.3" fill="none" stroke="#0b7a75" stroke-width="4"/>
+<text x="488" y="258" font-size="20" font-weight="700" fill="#0b7a75">A</text>
+</svg>

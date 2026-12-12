@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="420" fill="#ffffff"/>
+<defs><marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker><marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="400" y="32" font-size="20" fill="#14263a" text-anchor="middle" font-weight="700">AI in aerodynamic design · AI trong thiết kế khí động học</text>
+<rect x="40" y="70" width="180" height="80" rx="12" fill="#f1f5f9" stroke="#1d4ed8" stroke-width="2"/>
+<text x="130" y="105" font-size="15" fill="#14263a" text-anchor="middle" font-weight="700">1. Shape parameters</text>
+<text x="130" y="128" font-size="14" fill="#475569" text-anchor="middle">Tham số hình dạng</text>
+<rect x="240" y="70" width="180" height="80" rx="12" fill="#f1f5f9" stroke="#1d4ed8" stroke-width="2"/>
+<text x="330" y="105" font-size="15" fill="#14263a" text-anchor="middle" font-weight="700">2. CFD simulation</text>
+<text x="330" y="128" font-size="14" fill="#475569" text-anchor="middle">Mô phỏng dòng chảy</text>
+<rect x="240" y="230" width="180" height="80" rx="12" fill="#f1f5f9" stroke="#1d4ed8" stroke-width="2"/>
+<text x="330" y="265" font-size="15" fill="#14263a" text-anchor="middle" font-weight="700">3. AI predicts F_c, F_n</text>
+<text x="330" y="288" font-size="14" fill="#475569" text-anchor="middle">AI dự đoán lực cản, nâng</text>
+<rect x="40" y="230" width="180" height="80" rx="12" fill="#f1f5f9" stroke="#1d4ed8" stroke-width="2"/>
+<text x="130" y="265" font-size="15" fill="#14263a" text-anchor="middle" font-weight="700">4. Change the shape</text>
+<text x="130" y="288" font-size="14" fill="#475569" text-anchor="middle">Điều chỉnh hình dạng</text>
+<line x1="222.0" y1="110.0" x2="236.0" y2="110.0" stroke="#1d4ed8" stroke-width="3" marker-end="url(#xanh)"/>
+<line x1="330.0" y1="152.0" x2="330.0" y2="226.0" stroke="#1d4ed8" stroke-width="3" marker-end="url(#xanh)"/>
+<line x1="238.0" y1="270.0" x2="224.0" y2="270.0" stroke="#1d4ed8" stroke-width="3" marker-end="url(#xanh)"/>
+<line x1="130.0" y1="228.0" x2="130.0" y2="154.0" stroke="#1d4ed8" stroke-width="3" marker-end="url(#xanh)"/>
+<text x="230" y="345" font-size="15" fill="#0b7a75" text-anchor="middle" font-weight="700">Repeat thousands of times in a computer</text>
+<text x="230" y="367" font-size="14" fill="#0b7a75" text-anchor="middle">Lặp lại hàng nghìn lần trên máy tính</text>
+<line x1="500.0" y1="300.0" x2="760.0" y2="300.0" stroke="#14263a" stroke-width="2" marker-end="url(#den)"/>
+<line x1="500.0" y1="300.0" x2="500.0" y2="100.0" stroke="#14263a" stroke-width="2" marker-end="url(#den)"/>
+<text x="760" y="324" font-size="14" fill="#14263a" text-anchor="end">design no. · lần thử</text>
+<text x="506" y="94" font-size="14" fill="#14263a" text-anchor="start">drag · lực cản</text>
+<path d="M512.0,130.0 L529.5,143.6 L547.0,138.5 L564.5,157.2 L582.0,164.0 L599.5,160.6 L617.0,174.2 L634.5,179.3 L652.0,175.9 L669.5,184.4 L687.0,187.8 L704.5,186.1 L722.0,189.5 L739.5,191.2" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="512.0" cy="130.0" r="3.5" fill="#dc2626"/>
+<circle cx="529.5" cy="143.6" r="3.5" fill="#dc2626"/>
+<circle cx="547.0" cy="138.5" r="3.5" fill="#dc2626"/>
+<circle cx="564.5" cy="157.2" r="3.5" fill="#dc2626"/>
+<circle cx="582.0" cy="164.0" r="3.5" fill="#dc2626"/>
+<circle cx="599.5" cy="160.6" r="3.5" fill="#dc2626"/>
+<circle cx="617.0" cy="174.2" r="3.5" fill="#dc2626"/>
+<circle cx="634.5" cy="179.3" r="3.5" fill="#dc2626"/>
+<circle cx="652.0" cy="175.9" r="3.5" fill="#dc2626"/>
+<circle cx="669.5" cy="184.4" r="3.5" fill="#dc2626"/>
+<circle cx="687.0" cy="187.8" r="3.5" fill="#dc2626"/>
+<circle cx="704.5" cy="186.1" r="3.5" fill="#dc2626"/>
+<circle cx="722.0" cy="189.5" r="3.5" fill="#dc2626"/>
+<circle cx="739.5" cy="191.2" r="3.5" fill="#dc2626"/>
+<circle cx="739.5" cy="191.2" r="7" fill="#0b7a75"/>
+<text x="744" y="221" font-size="14" fill="#0b7a75" text-anchor="end" font-weight="700">best · tốt nhất</text>
+<text x="760" y="94" font-size="13" fill="#64748b" text-anchor="end">(illustrative · minh hoạ)</text>
+<text x="400" y="400" font-size="15" fill="#0b7a75" text-anchor="middle" font-weight="700" textLength="770" lengthAdjust="spacingAndGlyphs">Less drag → less fuel or electricity → less CO₂ · Giảm cản → tiết kiệm năng lượng → giảm phát thải</text>
+
+</svg>

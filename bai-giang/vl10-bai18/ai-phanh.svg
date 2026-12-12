@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="400" fill="#ffffff"/>
+<defs><marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker><marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="400" y="30" font-size="20" fill="#14263a" text-anchor="middle" font-weight="700">AI for safe braking on changing roads (NLc, NLa)</text>
+<rect x="20" y="60" width="175" height="140" rx="12" fill="#ffffff" stroke="#0b7a75" stroke-width="3"/>
+<text x="107" y="94" font-size="19" fill="#0b7a75" text-anchor="middle" font-weight="700">Road data</text>
+<text x="107" y="124" font-size="14" fill="#14263a" text-anchor="middle">humidity, rain,</text>
+<text x="107" y="146" font-size="14" fill="#14263a" text-anchor="middle">road temperature</text>
+<text x="107" y="186" font-size="14" fill="#475569" text-anchor="middle">Dữ liệu mặt đường</text>
+<rect x="215" y="60" width="175" height="140" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="302" y="94" font-size="19" fill="#1d4ed8" text-anchor="middle" font-weight="700">AI model</text>
+<text x="302" y="124" font-size="14" fill="#14263a" text-anchor="middle">predicts μ</text>
+<text x="302" y="146" font-size="14" fill="#14263a" text-anchor="middle">from past data</text>
+<text x="302" y="186" font-size="14" fill="#475569" text-anchor="middle">Mô hình AI dự báo μ</text>
+<rect x="410" y="60" width="175" height="140" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="3"/>
+<text x="497" y="94" font-size="19" fill="#b45309" text-anchor="middle" font-weight="700">Brake control</text>
+<text x="497" y="124" font-size="14" fill="#14263a" text-anchor="middle">ABS: brake, release,</text>
+<text x="497" y="146" font-size="14" fill="#14263a" text-anchor="middle">brake again</text>
+<text x="497" y="186" font-size="14" fill="#475569" text-anchor="middle">Điều khiển phanh</text>
+<rect x="605" y="60" width="175" height="140" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="692" y="94" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="700">Result</text>
+<text x="692" y="124" font-size="14" fill="#14263a" text-anchor="middle">shorter, safer stop</text>
+<text x="692" y="146" font-size="14" fill="#14263a" text-anchor="middle">no skidding</text>
+<text x="692" y="186" font-size="14" fill="#475569" text-anchor="middle">Kết quả</text>
+<line x1="195.0" y1="130.0" x2="213.0" y2="130.0" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+<line x1="390.0" y1="130.0" x2="408.0" y2="130.0" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+<line x1="585.0" y1="130.0" x2="603.0" y2="130.0" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+<text x="400" y="236" font-size="17" fill="#14263a" text-anchor="middle" font-weight="700">Sliding distance from 72 km/h (s = v² / 2μg, g = 9.8 m/s²)</text>
+<text x="210" y="284" font-size="16" fill="#14263a" text-anchor="end">dry road μ = 0.7</text>
+<rect x="220" y="262" width="67" height="28" fill="#0b7a75"/>
+<text x="295" y="283" font-size="16" fill="#0b7a75" text-anchor="start" font-weight="700">29 m</text>
+<text x="210" y="328" font-size="16" fill="#14263a" text-anchor="end">wet road μ = 0.5</text>
+<rect x="220" y="306" width="94" height="28" fill="#1d4ed8"/>
+<text x="322" y="327" font-size="16" fill="#1d4ed8" text-anchor="start" font-weight="700">41 m</text>
+<text x="210" y="372" font-size="16" fill="#14263a" text-anchor="end">ice μ = 0.1</text>
+<rect x="220" y="350" width="469" height="28" fill="#dc2626"/>
+<text x="697" y="371" font-size="16" fill="#dc2626" text-anchor="start" font-weight="700">204 m</text>
+
+</svg>

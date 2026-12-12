@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="440" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">d = area under the v–t graph · d = diện tích dưới đồ thị</text>
+<polygon points="80.0,380.0 80.0,311.1 662.4,104.4 662.4,380.0" fill="#bbf7d0"/>
+<line x1="177.1" y1="70.0" x2="177.1" y2="380.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="274.1" y1="70.0" x2="274.1" y2="380.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="371.2" y1="70.0" x2="371.2" y2="380.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="468.2" y1="70.0" x2="468.2" y2="380.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="565.3" y1="70.0" x2="565.3" y2="380.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="662.4" y1="70.0" x2="662.4" y2="380.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="345.6" x2="740.0" y2="345.6" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="311.1" x2="740.0" y2="311.1" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="276.7" x2="740.0" y2="276.7" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="242.2" x2="740.0" y2="242.2" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="207.8" x2="740.0" y2="207.8" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="173.3" x2="740.0" y2="173.3" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="138.9" x2="740.0" y2="138.9" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="104.4" x2="740.0" y2="104.4" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="70.0" x2="740.0" y2="70.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="380.0" x2="754" y2="380.0" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="766,380.0 752,374.0 752,386.0" fill="#14263a"/>
+<line x1="80" y1="380.0" x2="80" y2="56" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="80,44 74,58 86,58" fill="#14263a"/>
+<text x="90" y="58" font-size="17" font-weight="700" fill="#14263a">v (m/s)</text>
+<text x="764" y="406.0" font-size="17" font-weight="700" fill="#14263a" text-anchor="end">t (s)</text>
+<text x="72" y="351.6" font-size="16" text-anchor="end" fill="#14263a">2</text>
+<text x="72" y="317.1" font-size="16" text-anchor="end" fill="#14263a">4</text>
+<text x="72" y="282.7" font-size="16" text-anchor="end" fill="#14263a">6</text>
+<text x="72" y="248.2" font-size="16" text-anchor="end" fill="#14263a">8</text>
+<text x="72" y="213.8" font-size="16" text-anchor="end" fill="#14263a">10</text>
+<text x="72" y="179.3" font-size="16" text-anchor="end" fill="#14263a">12</text>
+<text x="72" y="144.9" font-size="16" text-anchor="end" fill="#14263a">14</text>
+<text x="72" y="110.4" font-size="16" text-anchor="end" fill="#14263a">16</text>
+<text x="72" y="76.0" font-size="16" text-anchor="end" fill="#14263a">18</text>
+<text x="72" y="400.0" font-size="16" text-anchor="end" fill="#14263a">0</text>
+<text x="177.1" y="400.0" font-size="16" text-anchor="middle" fill="#14263a">1</text>
+<text x="274.1" y="400.0" font-size="16" text-anchor="middle" fill="#14263a">2</text>
+<text x="371.2" y="400.0" font-size="16" text-anchor="middle" fill="#14263a">3</text>
+<text x="468.2" y="400.0" font-size="16" text-anchor="middle" fill="#14263a">4</text>
+<text x="565.3" y="400.0" font-size="16" text-anchor="middle" fill="#14263a">5</text>
+<text x="662.4" y="400.0" font-size="16" text-anchor="middle" fill="#14263a">6</text>
+<polyline points="80.0,311.1 662.4,104.4" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="80.0" cy="311.1" r="5" fill="#b45309"/>
+<circle cx="662.4" cy="104.4" r="5" fill="#b45309"/>
+<text x="371.2" y="311.1" font-size="20" font-weight="700" fill="#166534" text-anchor="middle">d = (4 + 16)·6 / 2 = 60 m</text>
+<text x="89.7" y="335.2" font-size="17" font-weight="700" fill="#14263a" text-anchor="start">v₀ = 4</text>
+<text x="652.6" y="88.9" font-size="17" font-weight="700" fill="#b91c1c" text-anchor="end">v = 16 m/s</text>
+</svg>

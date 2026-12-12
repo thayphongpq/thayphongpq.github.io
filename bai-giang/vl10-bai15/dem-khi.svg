@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="380" fill="#ffffff"/>
+  <defs>
+    <marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+  </defs>
+  <text x="400" y="30" text-anchor="middle" font-size="21" font-weight="700" fill="#14263a">Air track experiment · Thí nghiệm với máng đệm khí</text>
+  <!-- máng đệm khí -->
+  <rect x="60" y="190" width="600" height="22" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <line x1="90" y1="201" x2="640" y2="201" stroke="#475569" stroke-width="3" stroke-dasharray="2 18"/>
+  <rect x="100" y="212" width="16" height="70" fill="#94a3b8"/>
+  <rect x="604" y="212" width="16" height="70" fill="#94a3b8"/>
+  <text x="60" y="310" font-size="16" fill="#475569">air track · máng đệm khí (2)</text>
+  <!-- bơm khí -->
+  <rect x="10" y="150" width="44" height="40" rx="6" fill="#14263a"/>
+  <line x1="54" y1="175" x2="62" y2="195" stroke="#14263a" stroke-width="4"/>
+  <text x="8" y="140" font-size="15" fill="#14263a">pump (9)</text>
+  <!-- xe trượt + tấm chắn sáng -->
+  <rect x="140" y="160" width="90" height="30" rx="4" fill="#0b7a75"/>
+  <rect x="172" y="120" width="26" height="40" fill="#b45309"/>
+  <text x="185" y="112" text-anchor="middle" font-size="15" fill="#b45309">card 10 cm (1)</text>
+  <text x="185" y="182" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">M</text>
+  <line x1="240" y1="150" x2="320" y2="150" stroke="#1d4ed8" stroke-width="4" marker-end="url(#xanh)"/>
+  <text x="280" y="142" text-anchor="middle" font-size="17" font-weight="700" fill="#1d4ed8">a</text>
+  <!-- cổng quang -->
+  <rect x="250" y="90" width="12" height="100" fill="#1d4ed8"/>
+  <rect x="520" y="90" width="12" height="100" fill="#1d4ed8"/>
+  <text x="256" y="80" text-anchor="middle" font-size="15" fill="#1d4ed8">gate 1 (3)</text>
+  <text x="526" y="80" text-anchor="middle" font-size="15" fill="#1d4ed8">gate 2 (4)</text>
+  <line x1="256" y1="60" x2="526" y2="60" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="256" y1="52" x2="256" y2="68" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="526" y1="52" x2="526" y2="68" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="391" y="54" text-anchor="middle" font-size="16" font-weight="700" fill="#1d4ed8">s = 0.5 m</text>
+  <!-- dây và ròng rọc -->
+  <line x1="230" y1="172" x2="680" y2="172" stroke="#14263a" stroke-width="2"/>
+  <circle cx="682" cy="190" r="18" fill="#ffffff" stroke="#14263a" stroke-width="3"/>
+  <line x1="700" y1="190" x2="700" y2="280" stroke="#14263a" stroke-width="2"/>
+  <text x="730" y="160" text-anchor="middle" font-size="15" fill="#14263a">pulley (5)</text>
+  <!-- quả nặng -->
+  <rect x="684" y="280" width="32" height="18" fill="#b45309"/>
+  <rect x="684" y="300" width="32" height="18" fill="#b45309"/>
+  <text x="700" y="342" text-anchor="middle" font-size="15" fill="#b45309">masses m (6)</text>
+  <text x="700" y="362" text-anchor="middle" font-size="15" fill="#b45309">F = weight</text>
+  <!-- đồng hồ -->
+  <rect x="330" y="290" width="150" height="56" rx="6" fill="#14263a"/>
+  <rect x="345" y="302" width="120" height="30" rx="3" fill="#bbf7d0"/>
+  <text x="405" y="324" text-anchor="middle" font-size="18" font-weight="700" fill="#14263a">0.500 s</text>
+  <text x="405" y="370" text-anchor="middle" font-size="15" fill="#14263a">digital timer (7)</text>
+  <line x1="256" y1="190" x2="340" y2="290" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="526" y1="190" x2="470" y2="290" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>
+</svg>

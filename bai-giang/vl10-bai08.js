@@ -1,0 +1,674 @@
+/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 8. Chuyển động biến đổi. Gia tốc
+   Nguồn:
+   - PowerPoint của thầy Lâm Thế Phong: "Bài 8 Chuyển động biến đổi. Gia tốc.pptx" (Google Drive) – đã đọc phần chữ.
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     mọi đề bài lấy đúng chữ trong PowerPoint, mọi đáp số đã tính lại.
+   - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 7;
+     năng lực số 1.2.NC1b, 2.4.NC1a, 5.4.NC1a; mục tiêu tích hợp AI (giám sát, điều chỉnh gia tốc của phương tiện
+     giao thông thông minh); khung 3439 NLc, NLb. (Dòng Phụ lục III bị lệch cột – đã đọc theo nội dung.)
+   - Trang bài học bai/vl10-b08-gia-toc.json (tên tiếng Anh của bài, thuật ngữ, ví dụ bóng đập tường).
+   Hình: dùng lại ../bai/hinh/vl10-b08-nhanh-cham-dan.svg, ../bai/hinh/vl10-b08-bong-dap-tuong.svg;
+   hình mới tự vẽ trong thư mục vl10-bai08/: o-to-4-doan.svg (vẽ lại Hình 8.1 SGK theo số liệu trong PowerPoint),
+   do-thi-v-t-o-to.svg (vẽ lại Hình 8.2 SGK theo lời giải trong PowerPoint) – sơ đồ minh hoạ, không phải hình SGK.
+   Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
+   giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
+   tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
+   Thầy/cô nên kiểm tra lại:
+   - Phiếu số 4, Câu 1 (Hình 8.1): số liệu 5 – 29 – 49 – 30 km/h và các mốc t = 0, 1, 4, 6, 7 s suy ra từ lời giải trong
+     PowerPoint (hình gốc bị mất). PowerPoint ghi gia tốc đoạn 2 ≈ 2,28 m/s²; tính lại: (29 − 5) : 3,6 : 3 ≈ 2,22 m/s²
+     → slide ghi 2,22 m/s². Đoạn 4 PowerPoint ghi công thức chưa đúng số nhưng đáp số −5,28 m/s² là đúng.
+   - Phiếu số 1, Câu 1: PowerPoint viết "a = 12,5/8 = 1,5625" cho "độ biến thiên vận tốc sau 8 s"; ở đây tách rõ
+     Δv = 12,5 m/s và (trung bình mỗi giây) 1,56 m/s.
+   - Khởi động: PowerPoint là "Vòng quay may mắn" (9 ô, 3 ô may mắn); ở đây chuyển thành trò Hộp quà bí mật 8 hộp
+     (5 câu hỏi của PowerPoint + 3 hộp may mắn).
+   - Số liệu cảm biến (slide 11) và phanh khẩn cấp AEB (slide 12) là SỐ LIỆU MINH HOẠ do giáo viên soạn. */
+window.BAI_GIANG = {
+  ma: "vl10-bai08",
+  tieuDe: { vi: "Bài 8. Chuyển động biến đổi. Gia tốc", en: "Lesson 8. Non-uniform motion. Acceleration" },
+
+  slides: [
+    /* ===== 1. Bìa ===== */
+    {
+      bia: true,
+      hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
+      tieu: { vi: "Bài 8. Chuyển động biến đổi. Gia tốc", en: "Lesson 8. Non-uniform motion. Acceleration" },
+      khoi: [
+        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Thời lượng: 2 tiết · Tuần 7 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 7 (teaching plan)" } }
+      ],
+      giang: [
+        ["Good morning, class. Please sit down.", "Chào cả lớp. Các em ngồi xuống."],
+        ["Today we start Lesson 8: non-uniform motion and acceleration.", "Hôm nay chúng ta học Bài 8: Chuyển động biến đổi và gia tốc."],
+        ["A bus leaves the bus stop. Its velocity changes. How fast does it change? Let's find out.", "Xe buýt rời bến. Vận tốc của nó thay đổi. Thay đổi nhanh hay chậm? Cùng tìm hiểu."]
+      ],
+      lenh: [
+        ["Open your textbooks to Lesson 8, please.", "Các em mở sách đến Bài 8."],
+        ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
+      ],
+      tu: [["acceleration", "/əkˌseləˈreɪʃn/", "gia tốc"], ["non-uniform motion", "/ˌnɒn ˈjuːnɪfɔːm ˈməʊʃn/", "chuyển động biến đổi"]],
+      meo: "Bài 2 tiết (Phụ lục III: tuần 7). Tiết 1: khởi động (hộp quà ôn Bài 5), I. Chuyển động biến đổi, II. Gia tốc (Phiếu số 1, khái niệm, đơn vị, nhanh dần – chậm dần, Phiếu số 3) (slide 1–10). Tiết 2: hoạt động năng lực số (số liệu cảm biến, bảng tính nhóm), tích hợp AI (xe thông minh), luyện tập Phiếu số 4, hộp quà, vận dụng, củng cố (slide 11–20). Slide bóng đập tường và Đúng/Sai là phần thêm. Tiến trình bám theo PowerPoint của thầy (I. Chuyển động biến đổi – II. Gia tốc – III. Luyện tập, vận dụng)."
+    },
+
+    /* ===== 2. Mục tiêu ===== */
+    {
+      phut: 2,
+      hd: { vi: "Mục tiêu · Objectives", en: "Objectives" },
+      tieu: { vi: "Sau bài học này, em sẽ…", en: "After this lesson, you will…" },
+      khoi: [
+        { p: { vi: "**Kiến thức**", en: "**Knowledge**" } },
+        { ds: [
+          { vi: "Tìm được ví dụ thực tế về chuyển động nhanh dần và chậm dần.", en: "Give real-life examples of speeding up and slowing down." },
+          { vi: "Phát biểu được định nghĩa gia tốc, viết được công thức và nêu đúng đơn vị của gia tốc (m/s²).", en: "State the definition of acceleration, write its formula and give its unit (m/s²)." },
+          { vi: "Lập luận để rút ra ý nghĩa của gia tốc: đặc trưng cho độ biến thiên của vận tốc theo thời gian.", en: "Explain the meaning of acceleration: it describes how fast the velocity changes with time." },
+          { vi: "Phân biệt chuyển động nhanh dần và chậm dần dựa vào tích a·v.", en: "Tell speeding up from slowing down by the sign of a·v." }
+        ], so: true },
+        { p: { vi: "**Năng lực**: viết biểu thức gia tốc và đơn vị; dùng số liệu thí nghiệm (hoặc cho trước) để khảo sát sự thay đổi vận tốc và tính gia tốc; giải bài toán về gia tốc.", en: "**Skills**: write the acceleration formula and unit; use experimental (or given) data to study how velocity changes and calculate acceleration; solve problems about acceleration." } },
+        { p: { vi: "**Phẩm chất**: hứng thú tìm hiểu chuyển động thực tế; trung thực, khách quan khi xử lí số liệu; cẩn thận, chính xác.", en: "**Attitudes**: enjoy exploring real motion; be honest and objective with data; be careful and accurate." } }
+      ],
+      giang: [
+        ["Here are our objectives for today.", "Đây là mục tiêu của bài hôm nay."],
+        ["The key word is acceleration. It tells us how fast the velocity changes.", "Từ khoá là gia tốc. Nó cho biết vận tốc thay đổi nhanh hay chậm."],
+        ["You will also learn to tell speeding up from slowing down.", "Các em cũng sẽ học cách phân biệt nhanh dần và chậm dần."]
+      ],
+      hoiGV: [["When a car speeds up, does its velocity change?", "Khi ô tô tăng tốc, vận tốc của nó có thay đổi không?", "Yes, its velocity increases (có, vận tốc tăng)."]],
+      lenh: [["Read the objectives after me.", "Đọc mục tiêu theo thầy/cô."]],
+      tu: [["speed up", "/spiːd ʌp/", "nhanh dần, tăng tốc"], ["slow down", "/sləʊ daʊn/", "chậm dần, giảm tốc"], ["unit", "/ˈjuːnɪt/", "đơn vị"]],
+      meo: "Mục tiêu rút gọn từ “Yêu cầu cần đạt” của Phụ lục I (kiến thức – năng lực – phẩm chất), giữ đúng ý, không thêm. Đọc lướt; cuối bài quay lại kiểm tra."
+    },
+
+    /* ===== 3. Năng lực số và AI ===== */
+    {
+      phut: 2,
+      hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
+      tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Mã", en: "Code" }, { vi: "Em làm gì", en: "What you do" }],
+          hang: [
+            [{ vi: "1.2.NC1b", en: "1.2.NC1b" }, { vi: "Đánh giá dữ liệu: kiểm tra số liệu vận tốc thu từ cảm biến, xác định độ tin cậy của giá trị gia tốc tính được.", en: "Evaluate data: check velocity data from a sensor and decide how reliable the calculated acceleration is." }],
+            [{ vi: "2.4.NC1a", en: "2.4.NC1a" }, { vi: "Hợp tác qua công nghệ số: đề xuất công cụ (Google Docs, bảng tính trực tuyến) để nhóm cùng làm báo cáo về sự thay đổi vận tốc.", en: "Collaborate with digital tools: suggest tools (Google Docs, an online spreadsheet) so your group can write a report on changing velocity together." }],
+            [{ vi: "5.4.NC1a", en: "5.4.NC1a" }, { vi: "Tự đánh giá: chỉ ra kĩ năng số của bản thân cần cải thiện khi xử lí số liệu gia tốc.", en: "Self-assessment: show which digital skills you need to improve when you process acceleration data." }],
+            [{ vi: "AI", en: "AI" }, { vi: "Tìm hiểu AI giám sát và điều chỉnh gia tốc của phương tiện giao thông thông minh để bảo đảm an toàn.", en: "Learn how AI monitors and controls the acceleration of smart vehicles to keep people safe." }],
+            [{ vi: "NLc", en: "NLc" }, { vi: "Dùng công cụ lập trình hoặc mô phỏng để tính gia tốc từ dữ liệu vận tốc; hiểu quy trình huấn luyện AI nhận diện nhanh dần/chậm dần.", en: "Use a simple program or simulation to calculate acceleration from velocity data; understand how an AI is trained to recognise speeding up and slowing down." }],
+            [{ vi: "NLb", en: "NLb" }, { vi: "Đánh giá nguyên tắc đạo đức, an toàn (trách nhiệm giải trình) khi để AI quyết định thay đổi gia tốc của xe tự hành.", en: "Evaluate ethics and safety (accountability) when an AI decides to change the acceleration of a self-driving vehicle." }]
+          ]
+        } }
+      ],
+      giang: [
+        ["In this lesson, we also use a spreadsheet and learn about AI in smart cars.", "Trong bài này, chúng ta còn dùng bảng tính và tìm hiểu AI trên ô tô thông minh."],
+        ["Sensor data can have errors. We must check the data before we trust the result.", "Số liệu cảm biến có thể có lỗi. Phải kiểm tra số liệu trước khi tin kết quả."]
+      ],
+      hoiGV: [["Have you heard of cars that can brake by themselves?", "Em đã nghe về ô tô tự phanh được chưa?", "Free answer – automatic emergency braking (phanh khẩn cấp tự động)."]],
+      tu: [["sensor", "/ˈsensə(r)/", "cảm biến"], ["reliable", "/rɪˈlaɪəbl/", "đáng tin cậy"], ["accountability", "/əˌkaʊntəˈbɪləti/", "trách nhiệm giải trình"], ["self-driving", "/ˌself ˈdraɪvɪŋ/", "tự hành, tự lái"]],
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 11 (số liệu cảm biến, bảng tính nhóm, tự đánh giá) và slide 12 (AI trên xe thông minh)."
+    },
+
+    /* ===== 4. Khởi động: hộp quà (thay vòng quay may mắn) ===== */
+    {
+      phut: 7,
+      hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
+      tieu: { vi: "Trò chơi: Hộp quà may mắn – ôn Bài 5", en: "Game: Lucky boxes – review Lesson 5" },
+      khoi: [
+        { p: { vi: "Chia lớp thành 2 đội. Mỗi đội chọn một hộp và trả lời. Sai hoặc chưa đủ → đội bạn được giành quyền trả lời. Hộp may mắn: được điểm mà không cần trả lời.", en: "Two teams. Each team chooses a box and answers. If the answer is wrong or not complete, the other team can answer. A lucky box gives points with no question." } },
+        { troChoi: {
+          loai: "hopQua",
+          o: [
+            { cau: { vi: "Tốc độ trung bình là gì? Viết công thức.", en: "What is average speed? Write the formula." },
+              dap: { vi: "Đại lượng đặc trưng cho độ nhanh, chậm của chuyển động, bằng thương số giữa quãng đường đi được và thời gian đi hết quãng đường đó: v_tb = s / t.", en: "It describes how fast an object moves. It is the distance travelled divided by the time taken: v_tb = s / t." } },
+            { qua: { vi: "Chúc mừng! Hộp may mắn – đội em được điểm mà không cần trả lời.", en: "Congratulations! A lucky box – your team gets the points with no question." } },
+            { cau: { vi: "Tốc độ tức thời là gì? Ý nghĩa? Đơn vị?", en: "What is instantaneous speed? What does it tell us? What is its unit?" },
+              dap: { vi: "Tốc độ tại một thời điểm xác định, cho biết độ nhanh, chậm của chuyển động tại thời điểm đó; đơn vị m/s.", en: "The speed at a particular moment. It tells us how fast the object moves at that moment. Unit: m/s." } },
+            { cau: { vi: "Độ dịch chuyển được xác định như thế nào?", en: "How do we find displacement?" },
+              dap: { vi: "Bằng độ biến thiên toạ độ của vật: d = x₂ − x₁.", en: "It is the change in the coordinate of the object: d = x₂ − x₁." } },
+            { qua: { vi: "Chúc mừng! Hộp may mắn – đội em được điểm mà không cần trả lời.", en: "Congratulations! A lucky box – your team gets the points with no question." } },
+            { cau: { vi: "Vận tốc trung bình là gì?", en: "What is average velocity?" },
+              dap: { vi: "Đại lượng vectơ, bằng độ dịch chuyển chia cho thời gian thực hiện độ dịch chuyển đó: v⃗ = d⃗ / t.", en: "A vector quantity: the displacement divided by the time taken: v⃗ = d⃗ / t." } },
+            { cau: { vi: "Vận tốc tức thời là gì? Độ lớn vận tốc tức thời có bằng tốc độ tức thời không?", en: "What is instantaneous velocity? Is its size equal to the instantaneous speed?" },
+              dap: { vi: "Vận tốc tại một thời điểm xác định: v = Δd / Δt với Δt rất nhỏ. Độ lớn vận tốc tức thời bằng tốc độ tức thời.", en: "The velocity at a particular moment: v = Δd / Δt with a very small Δt. Its size equals the instantaneous speed." } },
+            { qua: { vi: "Chúc mừng! Hộp may mắn – đội em được điểm mà không cần trả lời.", en: "Congratulations! A lucky box – your team gets the points with no question." } }
+          ]
+        } }
+      ],
+      giang: [
+        ["Let's play a game. There are eight boxes. Three of them are lucky boxes.", "Chúng ta chơi trò chơi. Có tám hộp. Ba hộp là hộp may mắn."],
+        ["All the questions come from Lesson 5: speed and velocity.", "Tất cả câu hỏi thuộc Bài 5: tốc độ và vận tốc."],
+        ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
+      ],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""], ["Can the other team answer?", "Đội bạn trả lời được không?", ""]],
+      lenh: [["Let's divide the class into two teams.", "Cả lớp chia thành hai đội."], ["Send one student to the board.", "Cử một bạn lên bảng."]],
+      tu: [["lucky box", "/ˈlʌki bɒks/", "hộp may mắn"], ["instantaneous velocity", "/ˌɪnstənˈteɪniəs vəˈlɒsəti/", "vận tốc tức thời"]],
+      meo: "Theo PowerPoint của thầy, trò “Vòng quay may mắn” (2 nhóm, 9 ô, 3 ô “Chúc mừng em là người may mắn”; 5 câu hỏi ôn Bài 5). Ở đây chuyển thành 8 hộp quà (5 câu của PowerPoint + 3 hộp may mắn). Chuyển ý: “Vận tốc tức thời có thể thay đổi theo thời gian – vậy thay đổi nhanh hay chậm?” → vào bài."
+    },
+
+    /* ===== 5. I. Chuyển động biến đổi ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tiết 1 · I. Chuyển động biến đổi", en: "Period 1 · I. Non-uniform motion" },
+      tieu: { vi: "I. Chuyển động biến đổi", en: "I. Non-uniform motion" },
+      khoi: [
+        { ghiNho: [
+          { vi: "Chuyển động có vận tốc thay đổi được gọi là **chuyển động biến đổi**.", en: "Motion with a changing velocity is called **non-uniform motion**." }
+        ] },
+        { ds: [
+          { vi: "**Nhanh dần:** vận tốc tăng dần – ví dụ xe buýt rời bến, ô tô bắt đầu chạy.", en: "**Speeding up:** the velocity increases – for example, a bus leaves the bus stop, a car starts to move." },
+          { vi: "**Chậm dần:** vận tốc giảm dần – ví dụ xe máy hãm phanh khi gặp đèn đỏ.", en: "**Slowing down:** the velocity decreases – for example, a motorbike brakes at a red light." }
+        ] },
+        { p: { vi: "Muốn biết vận tốc thay đổi thế nào theo thời gian, phải biết vận tốc tức thời ở các thời điểm khác nhau.", en: "To see how the velocity changes with time, we need the instantaneous velocity at different times." } },
+        { hoi: {
+          cau: { vi: "Thiết bị nào trên phương tiện giao thông đo trực tiếp tốc độ tức thời?", en: "Which device on a vehicle measures the instantaneous speed directly?" },
+          chon: [{ vi: "Tốc kế", en: "The speedometer" }, { vi: "Đồng hồ đo nhiên liệu", en: "The fuel gauge" }, { vi: "Đồng hồ treo tường", en: "A wall clock" }],
+          dung: 0,
+          giai: { vi: "Tốc kế chỉ tốc độ tức thời; ghi số chỉ tốc kế ở nhiều thời điểm → thấy vận tốc thay đổi.", en: "The speedometer shows the instantaneous speed. Read it at many moments to see how the velocity changes." }
+        } }
+      ],
+      giang: [
+        ["When the velocity changes, we call it non-uniform motion.", "Khi vận tốc thay đổi, ta gọi là chuyển động biến đổi."],
+        ["There are two kinds: speeding up and slowing down.", "Có hai loại: nhanh dần và chậm dần."],
+        ["A speedometer shows the instantaneous speed at each moment.", "Tốc kế chỉ tốc độ tức thời tại mỗi thời điểm."]
+      ],
+      hoiGV: [
+        ["Give one example of speeding up and one of slowing down.", "Nêu một ví dụ nhanh dần và một ví dụ chậm dần.", "A plane taking off; a train coming into a station (máy bay cất cánh; tàu vào ga)."],
+        ["On your way to school, when does your bike speed up?", "Trên đường đến trường, khi nào xe đạp của em nhanh dần?", "When I start or go downhill (khi xuất phát hoặc xuống dốc)."]
+      ],
+      lenh: [["Talk to your partner for one minute.", "Trao đổi với bạn bên cạnh trong một phút."]],
+      tu: [["non-uniform motion", "/ˌnɒn ˈjuːnɪfɔːm ˈməʊʃn/", "chuyển động biến đổi"], ["speedometer", "/spiːˈdɒmɪtə(r)/", "tốc kế"], ["brake", "/breɪk/", "phanh, hãm phanh"]],
+      meo: "Theo PowerPoint của thầy, slide “I. Chuyển động biến đổi” (định nghĩa; hai loại nhanh dần, chậm dần; câu hỏi “Thiết bị nào dùng để đo trực tiếp vận tốc tức thời ở các phương tiện giao thông? – Tốc kế”). Yêu cầu học sinh tự tìm ví dụ thực tế (Phụ lục I)."
+    },
+
+    /* ===== 6. Phiếu số 1 ===== */
+    {
+      phut: 8,
+      hd: { vi: "Tiết 1 · II. Gia tốc", en: "Period 1 · II. Acceleration" },
+      tieu: { vi: "Phiếu số 1: Vận tốc thay đổi nhanh hay chậm?", en: "Worksheet 1: How fast does the velocity change?" },
+      khoi: [
+        { p: { vi: "Bảng ghi vận tốc tức thời của một xe đang tăng tốc (đọc trên tốc kế):", en: "The table shows the instantaneous velocity of a car that is speeding up (read on the speedometer):" } },
+        { bang: {
+          dau: [{ vi: "t (s)", en: "t (s)" }, { vi: "0", en: "0" }, { vi: "2", en: "2" }, { vi: "4", en: "4" }, { vi: "6", en: "6" }, { vi: "8", en: "8" }],
+          hang: [
+            [{ vi: "v (km/h)", en: "v (km/h)" }, { vi: "0", en: "0" }, { vi: "9", en: "9" }, { vi: "19", en: "19" }, { vi: "30", en: "30" }, { vi: "45", en: "45" }],
+            [{ vi: "v (m/s)", en: "v (m/s)" }, { vi: "0", en: "0" }, { vi: "2,50", en: "2.50" }, { vi: "5,28", en: "5.28" }, { vi: "8,33", en: "8.33" }, { vi: "12,5", en: "12.5" }]
+          ]
+        } },
+        { ds: [
+          { vi: "**Câu 1.** Độ biến thiên vận tốc sau 8 s? → Δv = 12,5 − 0 = **12,5 m/s** (trung bình mỗi giây tăng 12,5 : 8 ≈ 1,56 m/s).", en: "**Q1.** The change in velocity after 8 s? → Δv = 12.5 − 0 = **12.5 m/s** (on average 12.5 ÷ 8 ≈ 1.56 m/s more each second)." },
+          { vi: "**Câu 2.** Độ biến thiên vận tốc sau mỗi giây: 4 s đầu: 5,28 : 4 ≈ **1,32 m/s**; 4 s cuối: (12,50 − 5,28) : 4 ≈ **1,81 m/s**.", en: "**Q2.** The change in velocity each second: first 4 s: 5.28 ÷ 4 ≈ **1.32 m/s**; last 4 s: (12.50 − 5.28) ÷ 4 ≈ **1.81 m/s**." },
+          { vi: "**Câu 3.** Vận tốc của xe tăng dần, và trong 4 s sau tăng **nhanh hơn** 4 s đầu. → Cần một đại lượng đo “vận tốc thay đổi nhanh hay chậm”: **gia tốc**.", en: "**Q3.** The velocity increases, and it increases **faster** in the last 4 s than in the first 4 s. → We need a quantity for “how fast the velocity changes”: **acceleration**." }
+        ] }
+      ],
+      giang: [
+        ["Look at the table. The car is speeding up.", "Nhìn bảng. Xe đang nhanh dần."],
+        ["First, change kilometres per hour to metres per second: divide by three point six.", "Trước hết, đổi km/h ra m/s: chia cho 3,6."],
+        ["In the last four seconds, the velocity changes faster. We need a new quantity to describe this.", "Trong 4 giây cuối, vận tốc thay đổi nhanh hơn. Ta cần một đại lượng mới để mô tả điều này."]
+      ],
+      hoiGV: [
+        ["What is nineteen kilometres per hour in metres per second?", "19 km/h bằng bao nhiêu m/s?", "19 ÷ 3.6 ≈ 5.28 m/s."],
+        ["In which part does the velocity change faster?", "Ở giai đoạn nào vận tốc thay đổi nhanh hơn?", "In the last 4 s (trong 4 s cuối)."]
+      ],
+      lenh: [["Work in groups of four. You have five minutes.", "Làm việc nhóm bốn người. Các em có năm phút."], ["Group 1, show your answers, please.", "Nhóm 1 trình bày đáp án."]],
+      tu: [["change in velocity", "/tʃeɪndʒ ɪn vəˈlɒsəti/", "độ biến thiên vận tốc"], ["table", "/ˈteɪbl/", "bảng"]],
+      meo: "Theo PowerPoint của thầy, “Phiếu số 1” (bảng t = 0, 2, 4, 6, 8 s; 0 – 9 – 19 – 30 – 45 km/h; 3 câu hỏi). Đã tính lại: 9 : 3,6 = 2,50; 19 : 3,6 ≈ 5,28; 30 : 3,6 ≈ 8,33; 45 : 3,6 = 12,5 m/s; 5,278 : 4 ≈ 1,32; (12,5 − 5,278) : 4 ≈ 1,81 (PowerPoint ghi 1,805). PowerPoint viết “a = 12,5/8 = 1,5625” cho Câu 1 – ở đây tách rõ Δv = 12,5 m/s và giá trị trung bình mỗi giây để dẫn sang khái niệm gia tốc."
+    },
+
+    /* ===== 7. Khái niệm gia tốc ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · II. Gia tốc", en: "Period 1 · II. Acceleration" },
+      tieu: { vi: "1. Khái niệm gia tốc", en: "1. What is acceleration?" },
+      khoi: [
+        { p: { vi: "**Gia tốc** là đại lượng cho biết vận tốc thay đổi nhanh hay chậm. Gia tốc được tính bằng độ biến thiên vận tốc chia cho khoảng thời gian xảy ra sự biến thiên đó.", en: "**Acceleration** tells us how fast the velocity changes. It is the change in velocity divided by the time taken for the change." } },
+        { cot: [
+          [ { ghiNho: [
+            { vi: "**a⃗ = Δv⃗ / Δt = (v⃗ − v⃗₀) / (t − t₀)**", en: "**a⃗ = Δv⃗ / Δt = (v⃗ − v⃗₀) / (t − t₀)**" },
+            { vi: "Chuyển động thẳng (trục Ox): **a = (v − v₀) / (t − t₀)** (a, v có dấu).", en: "Straight-line motion (axis Ox): **a = (v − v₀) / (t − t₀)** (a and v have signs)." }
+          ] } ],
+          [ { ds: [
+            { vi: "v₀: vận tốc ở thời điểm đầu t₀; v: vận tốc ở thời điểm t.", en: "v₀: velocity at the start time t₀; v: velocity at time t." },
+            { vi: "Đơn vị SI: **m/s²** (mét trên giây bình phương), còn viết m·s⁻².", en: "SI unit: **m/s²** (metres per second squared), also written m·s⁻²." },
+            { vi: "a = 2 m/s²: mỗi giây vận tốc thay đổi 2 m/s.", en: "a = 2 m/s²: the velocity changes by 2 m/s every second." }
+          ] } ]
+        ] },
+        { hoi: {
+          cau: { vi: "Một ô tô tăng tốc từ 10 m/s lên 20 m/s trong 5 s. Gia tốc của ô tô là", en: "A car speeds up from 10 m/s to 20 m/s in 5 s. Its acceleration is" },
+          chon: [{ vi: "2 m/s²", en: "2 m/s²" }, { vi: "4 m/s²", en: "4 m/s²" }, { vi: "6 m/s²", en: "6 m/s²" }, { vi: "50 m/s²", en: "50 m/s²" }],
+          dung: 0,
+          giai: { vi: "a = (20 − 10) / 5 = 2 m/s².", en: "a = (20 − 10) ÷ 5 = 2 m/s²." }
+        } }
+      ],
+      giang: [
+        ["Acceleration is the change in velocity divided by the time.", "Gia tốc bằng độ biến thiên vận tốc chia cho thời gian."],
+        ["The unit is metres per second squared.", "Đơn vị là mét trên giây bình phương."],
+        ["Two metres per second squared means the velocity changes by two metres per second every second.", "Hai mét trên giây bình phương nghĩa là mỗi giây vận tốc thay đổi hai mét trên giây."]
+      ],
+      hoiGV: [
+        ["Why is the unit metres per second squared?", "Vì sao đơn vị là m/s²?", "(m/s) ÷ s = m/s² (đơn vị vận tốc chia đơn vị thời gian)."],
+        ["How do you read “m/s²” in English?", "Đọc “m/s²” bằng tiếng Anh thế nào?", "Metres per second squared."]
+      ],
+      lenh: [["Copy the formula into your notebook.", "Chép công thức vào vở."], ["Repeat after me: metres per second squared.", "Nhắc lại theo thầy/cô: metres per second squared."]],
+      tu: [["acceleration", "/əkˌseləˈreɪʃn/", "gia tốc"], ["metres per second squared", "/ˈmiːtəz pə ˈsekənd skweəd/", "mét trên giây bình phương"], ["initial velocity", "/ɪˈnɪʃl vəˈlɒsəti/", "vận tốc ban đầu"]],
+      meo: "Theo PowerPoint của thầy, slide “II. Gia tốc chuyển động biến đổi – 1. Khái niệm gia tốc” (gia tốc cho biết sự thay đổi nhanh hay chậm của vận tốc; đơn vị m/s² (m.s⁻²)). Công thức trong PowerPoint bị mất khi đọc, đã viết lại theo SGK KNTT. Nhấn mạnh: luôn đổi km/h ra m/s trước khi tính."
+    },
+
+    /* ===== 8. Gia tốc là vectơ – nhanh dần, chậm dần ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · II. Gia tốc", en: "Period 1 · II. Acceleration" },
+      tieu: { vi: "2. Vectơ gia tốc. Nhanh dần và chậm dần", en: "2. The acceleration vector. Speeding up and slowing down" },
+      khoi: [
+        { cot: [
+          [ { hinh: "../bai/hinh/vl10-b08-nhanh-cham-dan.svg", w: 520, h: 390, alt: "Nhanh dần: a cùng chiều v; chậm dần: a ngược chiều v",
+              chu: { vi: "Nhanh dần: a⃗ cùng chiều v⃗. Chậm dần: a⃗ ngược chiều v⃗.", en: "Speeding up: a⃗ in the same direction as v⃗. Slowing down: a⃗ opposite to v⃗." } } ],
+          [ { ds: [
+              { vi: "Gia tốc là **đại lượng vectơ**, cùng hướng với Δv⃗.", en: "Acceleration is a **vector quantity**; it has the same direction as Δv⃗." },
+              { vi: "a⃗ cùng chiều v⃗ → **nhanh dần**: **a·v > 0**.", en: "a⃗ in the same direction as v⃗ → **speeding up**: **a·v > 0**." },
+              { vi: "a⃗ ngược chiều v⃗ → **chậm dần**: **a·v < 0**.", en: "a⃗ opposite to v⃗ → **slowing down**: **a·v < 0**." }
+            ] },
+            { hoi: {
+              cau: { vi: "Trên trục Ox, một vật có v = −5 m/s và a = −2 m/s². Vật chuyển động", en: "On the axis Ox, an object has v = −5 m/s and a = −2 m/s². The object is" },
+              chon: [{ vi: "nhanh dần", en: "speeding up" }, { vi: "chậm dần", en: "slowing down" }, { vi: "đều", en: "moving at constant velocity" }],
+              dung: 0,
+              giai: { vi: "a·v = (−2)·(−5) = 10 > 0 → nhanh dần (vật chạy theo chiều âm ngày càng nhanh). Không chỉ nhìn dấu của a!", en: "a·v = (−2)·(−5) = 10 > 0 → speeding up (it moves in the negative direction faster and faster). Do not look only at the sign of a!" }
+            } } ]
+        ] }
+      ],
+      giang: [
+        ["Acceleration is a vector. It has a size and a direction.", "Gia tốc là vectơ. Nó có độ lớn và hướng."],
+        ["If acceleration and velocity point the same way, the object speeds up.", "Nếu gia tốc và vận tốc cùng chiều, vật nhanh dần."],
+        ["If they point opposite ways, the object slows down.", "Nếu chúng ngược chiều, vật chậm dần."]
+      ],
+      hoiGV: [
+        ["Does a negative acceleration always mean slowing down?", "Gia tốc âm có luôn là chậm dần không?", "No – look at a·v. If v is also negative, it speeds up (không, xét dấu a·v)."],
+        ["A car brakes. Which way does the acceleration point?", "Ô tô hãm phanh. Gia tốc hướng về phía nào?", "Opposite to the motion (ngược chiều chuyển động)."]
+      ],
+      lenh: [["Show me with your hands: velocity this way, acceleration that way.", "Dùng tay chỉ: vận tốc chiều này, gia tốc chiều kia."]],
+      tu: [["vector quantity", "/ˈvektə ˈkwɒntəti/", "đại lượng vectơ"], ["same direction", "/seɪm dəˈrekʃn/", "cùng chiều"], ["opposite direction", "/ˈɒpəzɪt dəˈrekʃn/", "ngược chiều"]],
+      meo: "Theo PowerPoint của thầy (a⃗ cùng chiều v⃗: chuyển động nhanh dần, a.v > 0; a⃗ ngược chiều v⃗: chậm dần, a.v < 0) và yêu cầu Phụ lục I “phân biệt nhanh dần, chậm dần dựa vào tích số giữa gia tốc và vận tốc”. Hình dùng lại từ trang bài học. Trò chơi tay: giáo viên nói “speeding up/slowing down”, học sinh dùng hai tay chỉ chiều v và a."
+    },
+
+    /* ---- Thêm: bóng đập tường ---- */
+    {
+      them: true, phut: 4,
+      hd: { vi: "Tiết 1 · II. Gia tốc", en: "Period 1 · II. Acceleration" },
+      tieu: { vi: "Mở rộng: Tốc độ không đổi nhưng vẫn có gia tốc?", en: "Extension: Same speed, but still accelerating?" },
+      khoi: [
+        { cot: [
+          [ { hinh: "../bai/hinh/vl10-b08-bong-dap-tuong.svg", w: 520, h: 425, alt: "Bóng 8 m/s đập vào tường, bật lại 6 m/s, gia tốc −350 m/s²",
+              chu: { vi: "Vận tốc đổi chiều: chú ý dấu.", en: "The velocity changes direction: be careful with signs." } } ],
+          [ { p: { vi: "Bóng bay vuông góc tới tường với tốc độ 8 m/s, bật ngược lại với 6 m/s; thời gian va chạm 0,04 s. Tính gia tốc trung bình.", en: "A ball hits a wall at right angles at 8 m/s and bounces back at 6 m/s. The contact time is 0.04 s. Find the average acceleration." } },
+            { ds: [
+              { vi: "Chiều dương: chiều bóng bay tới. v₀ = 8 m/s; v = −6 m/s.", en: "Positive direction: towards the wall. v₀ = 8 m/s; v = −6 m/s." },
+              { vi: "Δv = −6 − 8 = −14 m/s → a = −14 / 0,04 = **−350 m/s²** (hướng ra xa tường).", en: "Δv = −6 − 8 = −14 m/s → a = −14 ÷ 0.04 = **−350 m/s²** (away from the wall)." },
+              { vi: "Sai lầm: lấy 6 − 8 = −2 m/s → a = −50 m/s² (quên vận tốc đổi chiều).", en: "Common mistake: 6 − 8 = −2 m/s → a = −50 m/s² (forgetting that the velocity changes direction)." }
+            ] } ]
+        ] }
+      ],
+      giang: [
+        ["Velocity has a direction. When the direction changes, the velocity changes.", "Vận tốc có hướng. Khi hướng thay đổi, vận tốc thay đổi."],
+        ["So the ball has an acceleration, even if its speed stays the same.", "Vì vậy bóng có gia tốc, kể cả khi tốc độ không đổi."]
+      ],
+      hoiGV: [["If the ball bounces back at 8 m/s, does it have an acceleration?", "Nếu bóng bật lại với tốc độ 8 m/s thì có gia tốc không?", "Yes: Δv = −16 m/s, a = −400 m/s² (có)."]],
+      tu: [["bounce back", "/baʊns bæk/", "bật ngược trở lại"], ["contact time", "/ˈkɒntækt taɪm/", "thời gian va chạm"]],
+      meo: "Phần thêm (lấy từ trang bài học vl10-b08, không có trong PowerPoint) – minh hoạ gia tốc là vectơ. Có thể bỏ qua hoặc giao cho học sinh khá. Đã tính lại: −14 : 0,04 = −350; câu hỏi giáo viên: (−8 − 8) : 0,04 = −400 m/s²."
+    },
+
+    /* ===== 10. Phiếu số 3 ===== */
+    {
+      phut: 7,
+      hd: { vi: "Tiết 1 · II. Gia tốc", en: "Period 1 · II. Acceleration" },
+      tieu: { vi: "Phiếu số 3: Xe máy tăng tốc rồi chậm dần", en: "Worksheet 3: A motorbike speeds up, then slows down" },
+      khoi: [
+        { p: { vi: "Một xe máy đang chuyển động thẳng với vận tốc 10 m/s thì tăng tốc. Sau 5 s kể từ khi tăng tốc, xe đạt vận tốc 12 m/s. a) Tính gia tốc của xe. b) Sau khi đạt 12 m/s, xe chuyển động chậm dần với gia tốc có độ lớn bằng gia tốc trên. Sau bao lâu xe dừng lại?", en: "A motorbike moves in a straight line at 10 m/s and then speeds up. 5 s later, its velocity is 12 m/s. a) Find its acceleration. b) After reaching 12 m/s, it slows down with an acceleration of the same size. How long does it take to stop?" } },
+        { cot: [
+          [ { p: { vi: "**Tóm tắt:** v₀ = 10 m/s; v = 12 m/s; Δt = 5 s. b) v₀' = 12 m/s; v' = 0; a' = −0,4 m/s².", en: "**Given:** v₀ = 10 m/s; v = 12 m/s; Δt = 5 s. b) v₀' = 12 m/s; v' = 0; a' = −0.4 m/s²." } } ],
+          [ { ds: [
+            { vi: "a) a = (v − v₀) / Δt = (12 − 10) / 5 = **0,4 m/s²**.", en: "a) a = (v − v₀) ÷ Δt = (12 − 10) ÷ 5 = **0.4 m/s²**." },
+            { vi: "b) Chậm dần nên a' ngược chiều v: a' = −0,4 m/s². Δt' = (v' − v₀') / a' = (0 − 12) / (−0,4) = **30 s**.", en: "b) Slowing down, so a' is opposite to v: a' = −0.4 m/s². Δt' = (v' − v₀') ÷ a' = (0 − 12) ÷ (−0.4) = **30 s**." }
+          ] } ]
+        ] }
+      ],
+      giang: [
+        ["First, write down what you know and what you need to find.", "Trước hết, tóm tắt đề: biết gì, cần tìm gì."],
+        ["In part b, the motorbike slows down, so the acceleration is negative.", "Ở câu b, xe chậm dần nên gia tốc mang dấu âm."],
+        ["The motorbike stops after thirty seconds.", "Xe dừng lại sau ba mươi giây."]
+      ],
+      hoiGV: [
+        ["What is the final velocity when the motorbike stops?", "Khi xe dừng lại, vận tốc cuối bằng bao nhiêu?", "Zero (bằng 0)."],
+        ["Why is a' negative in part b?", "Vì sao ở câu b, a' âm?", "It is opposite to the velocity – slowing down (ngược chiều v)."]
+      ],
+      lenh: [["Write the given data first.", "Viết tóm tắt trước."], ["Check your units.", "Kiểm tra đơn vị."]],
+      tu: [["final velocity", "/ˈfaɪnl vəˈlɒsəti/", "vận tốc lúc sau"], ["stop", "/stɒp/", "dừng lại"]],
+      meo: "Theo PowerPoint của thầy, “Phiếu số 3” (đáp số: a = 0,4 m/s²; xe dừng lại sau 30 s). Đã tính lại. Gọi 2 học sinh lên bảng giải câu a, b; nhấn mạnh cách chọn chiều dương và dấu của a."
+    },
+
+    /* ===== 11. Hoạt động năng lực số: số liệu cảm biến ===== */
+    {
+      phut: 8,
+      hd: { vi: "Tiết 2 · Năng lực số · Digital skills", en: "Period 2 · Digital skills" },
+      tieu: { vi: "Hoạt động: Tính gia tốc từ số liệu cảm biến – dữ liệu có đáng tin?", en: "Activity: Acceleration from sensor data – can we trust the data?" },
+      khoi: [
+        { cot: [
+          [ { ds: [
+            { vi: "Số liệu vận tốc của một xe lăn thả trên máng nghiêng, đo bằng cảm biến (số liệu minh hoạ). Nhóm mở **một bảng tính trực tuyến chung**, mỗi bạn nhập/kiểm tra một cột. **[2.4.NC1a]**", en: "Velocity data of a trolley rolling down a ramp, measured by a sensor (illustrative data). Your group opens **one shared online spreadsheet**; each student types or checks one column. **[2.4.NC1a]**" },
+            { vi: "Tính gia tốc giữa hai lần đo liên tiếp: ô C3 `=(B3-B2)/(A3-A2)`, kéo xuống.", en: "Find the acceleration between two readings: cell C3 `=(B3-B2)/(A3-A2)`, then fill down." },
+            { vi: "Có một số liệu “lạ” làm a nhảy lên 1,84 rồi xuống −0,62 m/s² → kiểm tra lại, loại bỏ (ghi rõ lí do trong báo cáo). **[1.2.NC1b]**", en: "One strange reading makes a jump to 1.84, then −0.62 m/s² → check it, remove it and write the reason in your report. **[1.2.NC1b]**" },
+            { vi: "Sau khi loại: a ≈ 1,49 / 2,5 ≈ **0,60 m/s²**; đường xu hướng `=SLOPE(...)` ≈ 0,60 m/s² (nếu giữ số liệu lạ: 0,63 m/s²).", en: "After removing it: a ≈ 1.49 ÷ 2.5 ≈ **0.60 m/s²**; trendline `=SLOPE(...)` ≈ 0.60 m/s² (with the strange reading: 0.63 m/s²)." },
+            { vi: "Mỗi bạn ghi 1 kĩ năng số mình còn yếu (ví dụ: viết công thức, vẽ đồ thị, chia sẻ tệp) và cách cải thiện. **[5.4.NC1a]**", en: "Each student writes one digital skill to improve (for example: writing formulas, drawing charts, sharing files) and how to improve it. **[5.4.NC1a]**" }
+          ], so: true } ],
+          [ { bang: {
+              dau: [{ vi: "t (s)", en: "t (s)" }, { vi: "v (m/s)", en: "v (m/s)" }, { vi: "a (m/s²)", en: "a (m/s²)" }],
+              hang: [
+                [{ vi: "0", en: "0" }, { vi: "0", en: "0" }, { vi: "–", en: "–" }],
+                [{ vi: "0,5", en: "0.5" }, { vi: "0,31", en: "0.31" }, { vi: "0,62", en: "0.62" }],
+                [{ vi: "1,0", en: "1.0" }, { vi: "0,60", en: "0.60" }, { vi: "0,58", en: "0.58" }],
+                [{ vi: "1,5", en: "1.5" }, { vi: "**1,52 ?**", en: "**1.52 ?**" }, { vi: "1,84", en: "1.84" }],
+                [{ vi: "2,0", en: "2.0" }, { vi: "1,21", en: "1.21" }, { vi: "−0,62", en: "−0.62" }],
+                [{ vi: "2,5", en: "2.5" }, { vi: "1,49", en: "1.49" }, { vi: "0,56", en: "0.56" }]
+              ]
+            } },
+            { hoi: {
+              cau: { vi: "Vì sao số liệu v = 1,52 m/s tại t = 1,5 s đáng nghi?", en: "Why is the reading v = 1.52 m/s at t = 1.5 s suspicious?" },
+              chon: [{ vi: "Nó lớn hơn cả vận tốc lúc 2,0 s, trong khi xe đang nhanh dần", en: "It is bigger than the velocity at 2.0 s, but the trolley is speeding up" }, { vi: "Vì nó có hai chữ số thập phân", en: "Because it has two decimal places" }, { vi: "Số liệu cảm biến luôn đúng", en: "Sensor data are always correct" }],
+              dung: 0,
+              giai: { vi: "Xe nhanh dần thì v phải tăng dần; giá trị hợp lí khoảng 0,9 m/s.", en: "When speeding up, v must keep increasing; a sensible value is about 0.9 m/s." }
+            } } ]
+        ] }
+      ],
+      giang: [
+        ["Here is some data from a sensor. Let's calculate the acceleration in a spreadsheet.", "Đây là số liệu từ cảm biến. Cùng tính gia tốc bằng bảng tính."],
+        ["Look at the acceleration column. One value is very strange.", "Nhìn cột gia tốc. Có một giá trị rất lạ."],
+        ["Never change data to get a nice result. Remove a bad reading only with a clear reason.", "Không bao giờ sửa số liệu để có kết quả đẹp. Chỉ loại số liệu sai khi có lí do rõ ràng."]
+      ],
+      hoiGV: [
+        ["What could cause a wrong sensor reading?", "Điều gì có thể làm cảm biến đo sai?", "The trolley was hit, the sensor moved, a bad signal (xe bị va, cảm biến lệch, nhiễu tín hiệu)."],
+        ["Which tool will your group use to write the report together?", "Nhóm em dùng công cụ nào để cùng viết báo cáo?", "Google Docs / Google Sheets – share with edit rights (chia sẻ quyền chỉnh sửa)."]
+      ],
+      lenh: [["Share the file with your group.", "Chia sẻ tệp cho cả nhóm."], ["Write the reason why you removed a reading.", "Ghi lí do loại bỏ số liệu."]],
+      tu: [["data", "/ˈdeɪtə/", "số liệu, dữ liệu"], ["outlier", "/ˈaʊtlaɪə(r)/", "số liệu bất thường"], ["shared spreadsheet", "/ʃeəd ˈspredʃiːt/", "bảng tính dùng chung"], ["trolley", "/ˈtrɒli/", "xe lăn (thí nghiệm)"]],
+      meo: "Hoạt động theo năng lực Phụ lục I (“thực hiện thí nghiệm hoặc sử dụng số liệu cho trước để khảo sát sự thay đổi vận tốc, tính gia tốc”) và năng lực số 1.2.NC1b, 2.4.NC1a, 5.4.NC1a. SỐ LIỆU MINH HOẠ do giáo viên soạn (có cài 1 số liệu sai). Đã tính lại: các a liên tiếp 0,62; 0,58; 1,84; −0,62; 0,56; hồi quy tuyến tính: có số liệu lạ 0,633, bỏ số liệu lạ 0,597 m/s². Không có mạng: chép bảng lên bảng phụ, tính bằng máy tính cầm tay. Nếu trường có bộ cảm biến/xe lăn hoặc điện thoại có ứng dụng đo gia tốc, cho nhóm đo thật. Sản phẩm: tệp bảng tính + báo cáo ngắn (Google Docs) nộp sau tiết."
+    },
+
+    /* ===== 12. AI trên xe thông minh ===== */
+    {
+      phut: 7,
+      hd: { vi: "Tiết 2 · Tích hợp AI · AI", en: "Period 2 · AI" },
+      tieu: { vi: "AI điều chỉnh gia tốc của xe thông minh", en: "AI controls the acceleration of smart vehicles" },
+      khoi: [
+        { cot: [
+          [ { ds: [
+              { vi: "**Ga tự động thích ứng** (ACC): radar, camera đo khoảng cách và vận tốc xe phía trước → AI quyết định tăng tốc (a > 0) hay giảm tốc (a < 0).", en: "**Adaptive cruise control** (ACC): radar and cameras measure the distance and velocity of the car in front → the AI decides to speed up (a > 0) or slow down (a < 0)." },
+              { vi: "**Phanh khẩn cấp tự động** (AEB): ví dụ minh hoạ – xe 72 km/h = 20 m/s, AI phanh với a = −8 m/s² → dừng sau t = 20 / 8 = **2,5 s**.", en: "**Automatic emergency braking** (AEB): an illustrative example – a car at 72 km/h = 20 m/s; the AI brakes with a = −8 m/s² → it stops after t = 20 ÷ 8 = **2.5 s**." },
+              { vi: "**Huấn luyện AI nhận diện nhanh dần/chậm dần** **[NLc]**: thu dữ liệu (v, a) → gắn nhãn “nhanh dần/chậm dần” → huấn luyện → kiểm thử trên dữ liệu mới → sử dụng. Quy luật AI cần học: a·v > 0 là nhanh dần.", en: "**Training an AI to spot speeding up or slowing down** **[NLc]**: collect data (v, a) → label it “speeding up / slowing down” → train → test on new data → use it. The rule the AI must learn: a·v > 0 means speeding up." },
+              { vi: "**Đạo đức [NLb]:** AI phanh nhầm gây tai nạn – ai chịu trách nhiệm? Người lái vẫn phải giám sát; nhà sản xuất phải giải thích được quyết định của hệ thống.", en: "**Ethics [NLb]:** if the AI brakes wrongly and causes a crash, who is responsible? The driver must still watch the road; the maker must be able to explain the system's decisions." }
+            ] } ],
+          [ { ma: "# Tinh gia toc va nhan dien trang thai\nv0, v, dt = 20, 12, 2      # m/s, m/s, s\na = (v - v0) / dt\nif a * v > 0:\n    trang_thai = 'nhanh dan'\nelif a * v < 0:\n    trang_thai = 'cham dan'\nelse:\n    trang_thai = 'deu'\nprint(a, trang_thai)" },
+            { kq: "-4.0 cham dan" },
+            { hoi: {
+              cau: { vi: "Theo em, ai chịu trách nhiệm chính khi xe có hệ thống phanh tự động gây tai nạn?", en: "Who is mainly responsible when a car with automatic braking causes a crash?" },
+              chon: [{ vi: "Phải xem xét cả người lái và nhà sản xuất; không thể đổ hết cho “AI”", en: "Both the driver and the maker must be considered; we cannot just blame “the AI”" }, { vi: "Không ai, vì AI tự quyết định", en: "Nobody, because the AI decided" }],
+              dung: 0,
+              giai: { vi: "AI là công cụ do con người làm ra và sử dụng; con người phải chịu trách nhiệm giải trình.", en: "AI is a tool made and used by people; people must be accountable." }
+            } } ]
+        ] }
+      ],
+      giang: [
+        ["Smart cars use sensors and AI to control their acceleration.", "Ô tô thông minh dùng cảm biến và AI để điều khiển gia tốc."],
+        ["To train an AI, we give it many examples with labels: speeding up or slowing down.", "Để huấn luyện AI, ta đưa cho nó nhiều ví dụ có nhãn: nhanh dần hay chậm dần."],
+        ["AI can make mistakes. People must still be responsible.", "AI có thể sai. Con người vẫn phải chịu trách nhiệm."]
+      ],
+      hoiGV: [
+        ["In the program, v₀ = 20 and v = 12. Is the car speeding up or slowing down?", "Trong chương trình, v₀ = 20, v = 12. Xe nhanh dần hay chậm dần?", "a = −4 m/s², a·v < 0 → slowing down (chậm dần)."],
+        ["Why must we test the AI on new data, not the training data?", "Vì sao phải kiểm thử AI trên dữ liệu mới, không dùng dữ liệu huấn luyện?", "To see if it really learnt the rule (để biết AI có thật sự học được quy luật)."]
+      ],
+      lenh: [["Discuss in pairs: who is responsible?", "Thảo luận cặp đôi: ai chịu trách nhiệm?"]],
+      tu: [["adaptive cruise control", "/əˈdæptɪv kruːz kənˈtrəʊl/", "ga tự động thích ứng"], ["emergency braking", "/iˈmɜːdʒənsi ˈbreɪkɪŋ/", "phanh khẩn cấp"], ["label", "/ˈleɪbl/", "nhãn, gắn nhãn"], ["train", "/treɪn/", "huấn luyện"]],
+      meo: "Theo mục tiêu tích hợp AI và khung 3439 NLc, NLb của Phụ lục I/III. Số liệu AEB (−8 m/s²) là SỐ LIỆU MINH HOẠ; đã tính lại 72 : 3,6 = 20; 20 : 8 = 2,5 s; chương trình: (12 − 20) : 2 = −4,0, a·v = −48 < 0 → chậm dần. Có máy tính: cho học sinh sửa v0, v, dt để thử các trường hợp (kể cả v âm). Không có máy: học sinh “chạy tay” chương trình trên giấy."
+    },
+
+    /* ===== 13. Luyện tập: Phiếu 4 câu 1 ===== */
+    {
+      phut: 7,
+      hd: { vi: "Tiết 2 · III. Luyện tập", en: "Period 2 · III. Practice" },
+      tieu: { vi: "Phiếu số 4 – Câu 1: Gia tốc của ô tô trên 4 đoạn đường", en: "Worksheet 4 – Q1: The car's acceleration on 4 segments" },
+      khoi: [
+        { hinh: "vl10-bai08/o-to-4-doan.svg", w: 800, h: 330, alt: "Tốc độ ô tô: t = 0 s 0 km/h; 1 s 5 km/h; 4 s 29 km/h; 6 s 49 km/h; 7 s 30 km/h",
+          chu: { vi: "Vẽ lại theo số liệu Hình 8.1 (SGK). a) Tính gia tốc trên 4 đoạn. b) Đoạn 4 có gì đặc biệt?", en: "Redrawn from the data in Figure 8.1 (textbook). a) Find the acceleration on each segment. b) What is special about segment 4?" } },
+        { bang: {
+          dau: [{ vi: "Đoạn", en: "Segment" }, { vi: "Δv", en: "Δv" }, { vi: "Δt", en: "Δt" }, { vi: "a = Δv / Δt", en: "a = Δv / Δt" }],
+          hang: [
+            [{ vi: "1", en: "1" }, { vi: "5 km/h ≈ 1,39 m/s", en: "5 km/h ≈ 1.39 m/s" }, { vi: "1 s", en: "1 s" }, { vi: "≈ 1,39 m/s²", en: "≈ 1.39 m/s²" }],
+            [{ vi: "2", en: "2" }, { vi: "24 km/h ≈ 6,67 m/s", en: "24 km/h ≈ 6.67 m/s" }, { vi: "3 s", en: "3 s" }, { vi: "≈ 2,22 m/s²", en: "≈ 2.22 m/s²" }],
+            [{ vi: "3", en: "3" }, { vi: "20 km/h ≈ 5,56 m/s", en: "20 km/h ≈ 5.56 m/s" }, { vi: "2 s", en: "2 s" }, { vi: "≈ 2,78 m/s²", en: "≈ 2.78 m/s²" }],
+            [{ vi: "4", en: "4" }, { vi: "−19 km/h ≈ −5,28 m/s", en: "−19 km/h ≈ −5.28 m/s" }, { vi: "1 s", en: "1 s" }, { vi: "≈ −5,28 m/s²", en: "≈ −5.28 m/s²" }]
+          ]
+        } },
+        { p: { vi: "b) Đoạn 4: a < 0, trái dấu với v (a·v < 0) → ô tô **chậm dần**; ba đoạn đầu a > 0 → nhanh dần.", en: "b) Segment 4: a < 0, opposite in sign to v (a·v < 0) → the car is **slowing down**; on the first three segments a > 0 → speeding up." } }
+      ],
+      giang: [
+        ["Change every speed to metres per second first.", "Đổi mọi tốc độ ra m/s trước."],
+        ["Then divide the change in velocity by the time for each segment.", "Sau đó lấy độ biến thiên vận tốc chia cho thời gian của từng đoạn."],
+        ["On segment four, the acceleration is negative. The car slows down.", "Ở đoạn 4, gia tốc âm. Ô tô chậm dần."]
+      ],
+      hoiGV: [
+        ["On which segment does the velocity increase fastest?", "Trên đoạn nào vận tốc tăng nhanh nhất?", "Segment 3 (a ≈ 2.78 m/s²)."],
+        ["What is 49 minus 30?", "49 trừ 30 bằng bao nhiêu?", "19 km/h, so Δv = −19 km/h (vận tốc giảm)."]
+      ],
+      lenh: [["Each group does one segment.", "Mỗi nhóm làm một đoạn."], ["Round to two decimal places.", "Làm tròn đến hai chữ số thập phân."]],
+      tu: [["segment", "/ˈseɡmənt/", "đoạn (đường)"], ["round", "/raʊnd/", "làm tròn"]],
+      meo: "Theo PowerPoint của thầy, “Phiếu số 4 – Câu 1” (Hình 8.1 SGK, đổi 5 km/h = 25/18 m/s; 29 km/h = 145/18 m/s; 49 km/h = 245/18 m/s; 30 km/h = 25/3 m/s). Hình bị mất, vẽ lại theo các mốc thời gian suy từ lời giải (0 – 1 – 4 – 6 – 7 s) – thầy/cô đối chiếu Hình 8.1 SGK. Đã tính lại: đoạn 2 = (120/18) : 3 ≈ 2,22 m/s² (PowerPoint ghi 2,28 – sai số tính); đoạn 4 = (25/3 − 245/18) : 1 = −95/18 ≈ −5,28 m/s²."
+    },
+
+    /* ===== 14. Luyện tập: Phiếu 4 câu 2 – con báo ===== */
+    {
+      phut: 3,
+      hd: { vi: "Tiết 2 · III. Luyện tập", en: "Period 2 · III. Practice" },
+      tieu: { vi: "Phiếu số 4 – Câu 2: Con báo", en: "Worksheet 4 – Q2: The cheetah" },
+      khoi: [
+        { p: { vi: "Một con báo đang chạy với vận tốc 30 m/s thì chuyển động chậm dần khi tới gần một con suối. Trong 3 giây, vận tốc của nó giảm còn 9 m/s. Tính gia tốc của con báo.", en: "A cheetah is running at 30 m/s. It slows down as it comes near a stream. In 3 seconds, its velocity falls to 9 m/s. Find the cheetah's acceleration." } },
+        { cot: [
+          [ { p: { vi: "**Tóm tắt:** v₀ = 30 m/s; v = 9 m/s; Δt = 3 s; a = ?", en: "**Given:** v₀ = 30 m/s; v = 9 m/s; Δt = 3 s; a = ?" } } ],
+          [ { p: { vi: "a = (v − v₀) / Δt = (9 − 30) / 3 = **−7 m/s²**. Dấu “−”: a⃗ ngược chiều v⃗, con báo chậm dần; mỗi giây vận tốc giảm 7 m/s.", en: "a = (v − v₀) ÷ Δt = (9 − 30) ÷ 3 = **−7 m/s²**. The minus sign: a⃗ is opposite to v⃗, so the cheetah slows down; its velocity falls by 7 m/s every second." } } ]
+        ] }
+      ],
+      giang: [
+        ["The cheetah slows down, so the answer should be negative.", "Con báo chậm dần nên đáp số phải âm."],
+        ["Nine minus thirty is minus twenty-one. Divide by three: minus seven.", "9 trừ 30 bằng −21. Chia cho 3: −7."]
+      ],
+      hoiGV: [["What does minus seven metres per second squared mean?", "−7 m/s² có nghĩa là gì?", "The velocity decreases by 7 m/s every second (mỗi giây vận tốc giảm 7 m/s)."]],
+      tu: [["cheetah", "/ˈtʃiːtə/", "con báo (săn)"], ["stream", "/striːm/", "con suối"]],
+      meo: "Theo PowerPoint của thầy, “Phiếu số 4 – Câu 2” (con báo). Đã tính lại: (9 − 30) : 3 = −7 m/s²."
+    },
+
+    /* ===== 15. Luyện tập: Phiếu 4 câu 3 – đồ thị ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · III. Luyện tập", en: "Period 2 · III. Practice" },
+      tieu: { vi: "Phiếu số 4 – Câu 3: Ô tô thể thao chạy thử về phía Bắc", en: "Worksheet 4 – Q3: A sports car on a test drive to the north" },
+      khoi: [
+        { cot: [
+          [ { hinh: "vl10-bai08/do-thi-v-t-o-to.svg", w: 800, h: 400, alt: "Đồ thị v – t: 0 đến 20 m/s trong 4 s, không đổi đến 12 s, giảm về 0 lúc 20 s, đến −20 m/s lúc 28 s",
+              chu: { vi: "Vẽ lại Hình 8.2 (SGK): v – t của ô tô; chiều dương: hướng Bắc.", en: "Figure 8.2 (textbook) redrawn: v–t graph of the car; positive direction: north." } } ],
+          [ { ds: [
+              { vi: "a) 0 – 4 s: a = (20 − 0) / 4 = **5 m/s²**.", en: "a) 0 – 4 s: a = (20 − 0) ÷ 4 = **5 m/s²**." },
+              { vi: "b) 4 – 12 s: Δv = 0 → **a = 0** (chuyển động thẳng đều).", en: "b) 4 – 12 s: Δv = 0 → **a = 0** (constant velocity)." },
+              { vi: "c) 12 – 20 s: a = (0 − 20) / 8 = **−2,5 m/s²** (chậm dần).", en: "c) 12 – 20 s: a = (0 − 20) ÷ 8 = **−2.5 m/s²** (slowing down)." },
+              { vi: "d) 20 – 28 s: a = (−20 − 0) / 8 = **−2,5 m/s²**; v < 0, a < 0 → a·v > 0: xe **chạy về phía Nam, nhanh dần**.", en: "d) 20 – 28 s: a = (−20 − 0) ÷ 8 = **−2.5 m/s²**; v < 0 and a < 0 → a·v > 0: the car **moves south and speeds up**." }
+            ] } ]
+        ] }
+      ],
+      giang: [
+        ["On a v–t graph, the acceleration is the slope of the line.", "Trên đồ thị v – t, gia tốc là độ dốc của đường biểu diễn."],
+        ["A flat line means zero acceleration.", "Đường nằm ngang nghĩa là gia tốc bằng 0."],
+        ["After twenty seconds, the velocity is negative. The car goes south.", "Sau giây thứ 20, vận tốc âm. Xe chạy về phía Nam."]
+      ],
+      hoiGV: [
+        ["Parts c and d have the same acceleration. Is the motion the same?", "Câu c và d có cùng gia tốc. Chuyển động có giống nhau không?", "No – c: north, slowing down; d: south, speeding up (không)."],
+        ["When does the car stop for a moment?", "Lúc nào xe dừng lại trong chốc lát?", "At t = 20 s (v = 0)."]
+      ],
+      lenh: [["Read the graph carefully.", "Đọc đồ thị cẩn thận."]],
+      tu: [["slope", "/sləʊp/", "độ dốc"], ["graph", "/ɡrɑːf/", "đồ thị"], ["north / south", "/nɔːθ/ /saʊθ/", "phía Bắc / phía Nam"]],
+      meo: "Theo PowerPoint của thầy, “Phiếu số 4 – Câu 3” (Hình 8.2 SGK; đáp số 5; 0; −2,5; −2,5 m/s²). Hình bị mất, vẽ lại theo các giá trị trong lời giải PowerPoint. Câu d là điểm hay để luyện tiêu chí a·v (gia tốc âm nhưng nhanh dần). Đồ thị v – t sẽ học kĩ ở Bài 9."
+    },
+
+    /* ===== 16. Hộp quà luyện tập ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Luyện tập · Practice", en: "Period 2 · Practice" },
+      tieu: { vi: "Trò chơi: Hộp quà bí mật", en: "Game: Mystery boxes" },
+      khoi: [
+        { troChoi: {
+          loai: "hopQua",
+          o: [
+            { cau: { vi: "Đơn vị của gia tốc trong hệ SI là", en: "The SI unit of acceleration is" },
+              chon: ["m/s", "m/s²", "km/h", "m²/s"], dung: 1,
+              dap: { vi: "m/s² – mét trên giây bình phương.", en: "m/s² – metres per second squared." } },
+            { cau: { vi: "Xe tăng tốc từ 18 km/h lên 54 km/h trong 8 s. Gia tốc của xe là", en: "A motorbike speeds up from 18 km/h to 54 km/h in 8 s. Its acceleration is" },
+              chon: ["4,5 m/s² / 4.5 m/s²", "1,25 m/s² / 1.25 m/s²", "2,5 m/s² / 2.5 m/s²", "0,8 m/s² / 0.8 m/s²"], dung: 1,
+              dap: { vi: "5 m/s → 15 m/s: a = (15 − 5) / 8 = 1,25 m/s².", en: "5 m/s → 15 m/s: a = (15 − 5) ÷ 8 = 1.25 m/s²." } },
+            { cau: { vi: "v = 4 m/s, a = −3 m/s². Vật nhanh dần hay chậm dần?", en: "v = 4 m/s, a = −3 m/s². Is the object speeding up or slowing down?" },
+              chon: ["nhanh dần / speeding up", "chậm dần / slowing down"], dung: 1,
+              dap: { vi: "a·v = −12 < 0 → chậm dần.", en: "a·v = −12 < 0 → slowing down." } },
+            { qua: { vi: "Hộp may mắn! Đội em được +2 điểm mà không cần trả lời.", en: "Lucky box! Your team gets two points without answering." } },
+            { cau: { vi: "Đoàn tàu đang chạy 54 km/h thì hãm phanh, sau 30 s dừng hẳn. Tính gia tốc.", en: "A train at 54 km/h brakes and stops after 30 s. Find its acceleration." },
+              dap: { vi: "v₀ = 15 m/s: a = (0 − 15) / 30 = −0,5 m/s².", en: "v₀ = 15 m/s: a = (0 − 15) ÷ 30 = −0.5 m/s²." } },
+            { cau: { vi: "Xe đạp đang đi 6 m/s thì hãm phanh, chậm dần với gia tốc có độ lớn 1,5 m/s². Sau bao lâu xe dừng?", en: "A bike at 6 m/s brakes and slows down with an acceleration of size 1.5 m/s². How long does it take to stop?" },
+              dap: { vi: "t = (0 − 6) / (−1,5) = 4 s.", en: "t = (0 − 6) ÷ (−1.5) = 4 s." } },
+            { cau: { vi: "Đọc to bằng tiếng Anh: a = Δv / Δt", en: "Read aloud in English: a = Δv / Δt" },
+              dap: { vi: "“Acceleration equals the change in velocity divided by the change in time.”", en: "“Acceleration equals the change in velocity divided by the change in time.”" } },
+            { cau: { vi: "Gia tốc 3 m/s² cho biết điều gì?", en: "What does an acceleration of 3 m/s² tell us?" },
+              dap: { vi: "Mỗi giây vận tốc của vật thay đổi 3 m/s.", en: "The velocity of the object changes by 3 m/s every second." } }
+          ]
+        } }
+      ],
+      giang: [
+        ["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."],
+        ["Remember: change kilometres per hour to metres per second.", "Nhớ đổi km/h ra m/s."]
+      ],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      lenh: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."], ["Can you say it in English?", "Em nói bằng tiếng Anh được không?"]],
+      tu: [["mystery box", "/ˈmɪstəri bɒks/", "hộp quà bí mật"]],
+      meo: "Câu hộp 2, 5, 6 lấy từ ví dụ và câu tự kiểm tra của trang bài học vl10-b08. Đã tính lại: 18 : 3,6 = 5; 54 : 3,6 = 15; (15 − 5) : 8 = 1,25; (0 − 15) : 30 = −0,5; 6 : 1,5 = 4 s."
+    },
+
+    /* ===== 17. Vận dụng ===== */
+    {
+      phut: 4,
+      hd: { vi: "Tiết 2 · Vận dụng · Real life", en: "Period 2 · Real life" },
+      tieu: { vi: "Vận dụng: Chuyển động có gia tốc quanh em", en: "Real life: Accelerated motion around you" },
+      khoi: [
+        { ds: [
+          { vi: "**Ví dụ 1. Xe máy chuẩn bị dừng đèn đỏ:** người lái hãm phanh, lực ma sát ở đĩa phanh làm xe chậm dần – vận tốc giảm trong một khoảng thời gian → có gia tốc (a⃗ ngược chiều v⃗).", en: "**Example 1. A motorbike stops at a red light:** the rider brakes; friction at the brake disc makes it slow down – the velocity decreases over some time → it has an acceleration (a⃗ opposite to v⃗)." },
+          { vi: "**Ví dụ 2. Ô tô bắt đầu di chuyển:** lực kéo của động cơ làm xe tăng tốc từ 0 đến một giá trị nào đó – vận tốc thay đổi theo thời gian → có gia tốc (a⃗ cùng chiều v⃗).", en: "**Example 2. A car starts to move:** the engine's pulling force makes it speed up from 0 to some value – the velocity changes with time → it has an acceleration (a⃗ in the same direction as v⃗)." },
+          { vi: "**An toàn giao thông:** xe chạy càng nhanh thì càng cần nhiều thời gian để dừng → giữ khoảng cách an toàn, không vượt tốc độ cho phép.", en: "**Road safety:** the faster a vehicle goes, the more time it needs to stop → keep a safe distance and keep to the speed limit." }
+        ] },
+        { hoi: {
+          cau: { vi: "Hai xe hãm phanh với cùng gia tốc −5 m/s². Xe A đang chạy 10 m/s, xe B 20 m/s. Thời gian dừng của xe B so với xe A là", en: "Two cars brake with the same acceleration −5 m/s². Car A is moving at 10 m/s, car B at 20 m/s. Car B's stopping time is" },
+          chon: [{ vi: "gấp đôi", en: "twice as long" }, { vi: "bằng nhau", en: "the same" }, { vi: "một nửa", en: "half as long" }],
+          dung: 0,
+          giai: { vi: "t_A = 10 / 5 = 2 s; t_B = 20 / 5 = 4 s → gấp đôi.", en: "t_A = 10 ÷ 5 = 2 s; t_B = 20 ÷ 5 = 4 s → twice as long." }
+        } }
+      ],
+      giang: [
+        ["When a motorbike brakes at a red light, it slows down. It has an acceleration.", "Khi xe máy phanh ở đèn đỏ, nó chậm dần. Nó có gia tốc."],
+        ["When a car starts, it speeds up. It also has an acceleration.", "Khi ô tô khởi hành, nó nhanh dần. Nó cũng có gia tốc."],
+        ["A faster car needs more time to stop. Please keep a safe distance.", "Xe càng nhanh càng cần nhiều thời gian để dừng. Hãy giữ khoảng cách an toàn."]
+      ],
+      hoiGV: [["Give another example of accelerated motion in your daily life.", "Nêu thêm một ví dụ chuyển động có gia tốc trong đời sống.", "A lift starting, a ball rolling downhill (thang máy khởi động, bóng lăn xuống dốc)."]],
+      lenh: [["Tell your partner one example.", "Kể cho bạn bên cạnh một ví dụ."]],
+      tu: [["red light", "/red laɪt/", "đèn đỏ"], ["friction", "/ˈfrɪkʃn/", "ma sát"], ["safe distance", "/seɪf ˈdɪstəns/", "khoảng cách an toàn"]],
+      meo: "Theo PowerPoint của thầy, phần “Vận dụng” (Ví dụ 1: xe máy dừng đèn đỏ; Ví dụ 2: ô tô bắt đầu di chuyển). Ý an toàn giao thông và câu hỏi hai xe là phần giáo viên thêm (đã tính lại 10 : 5 = 2 s, 20 : 5 = 4 s)."
+    },
+
+    /* ===== 18. Củng cố: ghép thẻ ===== */
+    {
+      phut: 3,
+      hd: { vi: "Củng cố · Review", en: "Review" },
+      tieu: { vi: "Củng cố: Ghép thuật ngữ Anh – Việt", en: "Review: Match the words" },
+      khoi: [
+        { p: { vi: "Chọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.", en: "Choose an English word, then choose its Vietnamese meaning." } },
+        { troChoi: {
+          loai: "ghepThe",
+          cap: [
+            ["acceleration", "gia tốc"],
+            ["non-uniform motion", "chuyển động biến đổi"],
+            ["change in velocity", "độ biến thiên vận tốc"],
+            ["speeding up", "nhanh dần"],
+            ["slowing down", "chậm dần"],
+            ["metres per second squared", "mét trên giây bình phương"],
+            ["vector quantity", "đại lượng vectơ"],
+            ["speedometer", "tốc kế"]
+          ]
+        } }
+      ],
+      giang: [
+        ["Let's review the new words. Come to the board and match the cards.", "Cùng ôn lại từ mới. Em lên bảng ghép các thẻ."],
+        ["Read the English word aloud before you match it.", "Đọc to từ tiếng Anh trước khi ghép."]
+      ],
+      hoiGV: [["What is the difference between speeding up and slowing down?", "Nhanh dần và chậm dần khác nhau thế nào?", "Speeding up: a·v > 0; slowing down: a·v < 0."]],
+      lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"], ["Read it aloud, please.", "Em đọc to nhé."]],
+      tu: [["match", "/mætʃ/", "ghép"]],
+      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+    },
+
+    /* ---- Thêm: đúng hay sai ---- */
+    {
+      them: true, phut: 4,
+      hd: { vi: "Củng cố · Review", en: "Review" },
+      tieu: { vi: "Ôn tập: Đúng hay sai?", en: "Review: True or false?" },
+      khoi: [
+        { p: { vi: "Cả lớp giơ thẻ: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.", en: "Show your card: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement." } },
+        { troChoi: {
+          loai: "dungSai", giay: 15,
+          cau: [
+            { vi: "Gia tốc cho biết vận tốc thay đổi nhanh hay chậm.", en: "Acceleration tells us how fast the velocity changes.", dung: true,
+              giai: { vi: "Đúng.", en: "True." } },
+            { vi: "Đơn vị của gia tốc là m/s.", en: "The unit of acceleration is m/s.", dung: false,
+              giai: { vi: "Sai. Đơn vị là m/s².", en: "False. The unit is m/s²." } },
+            { vi: "Gia tốc âm thì vật luôn chuyển động chậm dần.", en: "A negative acceleration always means slowing down.", dung: false,
+              giai: { vi: "Sai. Nếu v cũng âm thì a·v > 0: nhanh dần.", en: "False. If v is also negative, a·v > 0: speeding up." } },
+            { vi: "Chuyển động nhanh dần khi a⃗ cùng chiều v⃗.", en: "An object speeds up when a⃗ is in the same direction as v⃗.", dung: true,
+              giai: { vi: "Đúng, khi đó a·v > 0.", en: "True, then a·v > 0." } },
+            { vi: "Vật chuyển động thẳng đều có gia tốc bằng 0.", en: "An object moving in a straight line at constant velocity has zero acceleration.", dung: true,
+              giai: { vi: "Đúng, vì Δv = 0.", en: "True, because Δv = 0." } },
+            { vi: "Gia tốc là đại lượng vô hướng.", en: "Acceleration is a scalar quantity.", dung: false,
+              giai: { vi: "Sai. Gia tốc là đại lượng vectơ.", en: "False. Acceleration is a vector quantity." } }
+          ]
+        } }
+      ],
+      giang: [["Listen to the statement. Is it true or false?", "Nghe câu phát biểu. Đúng hay sai?"], ["Show me your card.", "Giơ thẻ lên nào."]],
+      hoiGV: [["Why is it false? Can you correct it?", "Vì sao sai? Em sửa lại cho đúng được không?", "Students say the correct statement (học sinh nói lại câu đúng)."]],
+      lenh: [["You have fifteen seconds.", "Các em có mười lăm giây."], ["Time's up! Show your answers.", "Hết giờ! Giơ đáp án lên."]],
+      tu: [["true", "/truː/", "đúng"], ["false", "/fɔːls/", "sai"]],
+      meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Với câu sai, yêu cầu học sinh sửa thành câu đúng bằng tiếng Anh."
+    },
+
+    /* ===== 20. Ghi nhớ và nhiệm vụ về nhà ===== */
+    {
+      phut: 2,
+      hd: { vi: "Tổng kết · Summary", en: "Summary" },
+      tieu: { vi: "Em đã học – Nhiệm vụ về nhà", en: "What we learnt – Homework" },
+      khoi: [
+        { ghiNho: [
+          { vi: "Chuyển động biến đổi: vận tốc thay đổi (nhanh dần hoặc chậm dần).", en: "Non-uniform motion: the velocity changes (speeding up or slowing down)." },
+          { vi: "Gia tốc: **a⃗ = Δv⃗ / Δt**; trên trục Ox: **a = (v − v₀) / (t − t₀)**; đơn vị **m/s²**.", en: "Acceleration: **a⃗ = Δv⃗ / Δt**; on the axis Ox: **a = (v − v₀) / (t − t₀)**; unit **m/s²**." },
+          { vi: "Gia tốc đặc trưng cho độ biến thiên của vận tốc theo thời gian; là đại lượng vectơ.", en: "Acceleration describes how the velocity changes with time; it is a vector." },
+          { vi: "Nhanh dần: **a·v > 0** (a⃗ cùng chiều v⃗); chậm dần: **a·v < 0** (a⃗ ngược chiều v⃗).", en: "Speeding up: **a·v > 0** (a⃗ same direction as v⃗); slowing down: **a·v < 0** (a⃗ opposite to v⃗)." }
+        ] },
+        { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
+        { ds: [
+          { vi: "Hoàn thành báo cáo nhóm (bảng tính + Google Docs) về số liệu cảm biến; ghi kĩ năng số cần cải thiện (slide 11).", en: "Finish your group report (spreadsheet + Google Docs) on the sensor data; write the digital skill you need to improve (slide 11)." },
+          { vi: "Một ô tô đang chạy 36 km/h thì tăng tốc, sau 5 s đạt 72 km/h. Tính gia tốc. (Đáp số: 2 m/s²)", en: "A car at 36 km/h speeds up and reaches 72 km/h after 5 s. Find its acceleration. (Answer: 2 m/s²)" },
+          { vi: "Tìm hiểu thêm: một hệ thống hỗ trợ lái xe dùng AI điều chỉnh gia tốc; viết 3 câu về lợi ích và rủi ro.", en: "Find out about one driver-assistance system that uses AI to control acceleration; write 3 sentences on its benefits and risks." },
+          { vi: "Đọc trước Bài 9. Chuyển động thẳng biến đổi đều.", en: "Read Lesson 9. Uniformly accelerated linear motion." }
+        ] }
+      ],
+      giang: [
+        ["Let's sum up. Acceleration is the change in velocity divided by the time.", "Cùng tổng kết. Gia tốc bằng độ biến thiên vận tốc chia cho thời gian."],
+        ["If a times v is positive, the object speeds up. If it is negative, the object slows down.", "Nếu a nhân v dương, vật nhanh dần. Nếu âm, vật chậm dần."],
+        ["Thank you, class. See you next time!", "Cảm ơn cả lớp. Hẹn gặp lại!"]
+      ],
+      hoiGV: [["What is the unit of acceleration?", "Đơn vị của gia tốc là gì?", "Metres per second squared (m/s²)."]],
+      lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
+      tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
+      meo: "Tổng kết theo nội dung PowerPoint và Phụ lục I. Bài về nhà ô tô đã tính lại: (20 − 10) : 5 = 2 m/s². Trang bai/vl10-b08-gia-toc có câu tự kiểm tra để giao thêm."
+    }
+  ]
+};

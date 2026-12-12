@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="440" fill="#ffffff"/><defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+</defs>
+<line x1="400" y1="10" x2="400" y2="430" stroke="#cbd5e1" stroke-width="2"/><line x1="10" y1="220" x2="790" y2="220" stroke="#cbd5e1" stroke-width="2"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#14263a">a) Press a rubber ball on a wall</text>
+<rect x="300" y="60" width="24" height="140" fill="#cbd5e1" stroke="#14263a" stroke-width="2"/>
+<ellipse cx="262" cy="130" rx="38" ry="52" fill="#fca5a5" stroke="#b45309" stroke-width="3"/>
+<line x1="120" y1="130" x2="218" y2="130" stroke="#1d4ed8" stroke-width="5" marker-end="url(#b)"/>
+<text x="120" y="118" font-size="18" font-weight="700" fill="#1d4ed8">F (hand)</text>
+<text x="20" y="200" font-size="16" fill="#0b7a75">compression (nén)</text>
+<text x="420" y="34" font-size="18" font-weight="700" fill="#14263a">b) Push the ends of a spring</text>
+<polyline points="530.0,130.0 540.0,130.0 545.0,108.0 555.0,152.0 565.0,108.0 575.0,152.0 585.0,108.0 595.0,152.0 605.0,108.0 615.0,152.0 625.0,108.0 635.0,152.0 645.0,108.0 655.0,152.0 660.0,130.0 670.0,130.0" fill="none" stroke="#14263a" stroke-width="3"/>
+<line x1="450" y1="130" x2="524" y2="130" stroke="#1d4ed8" stroke-width="5" marker-end="url(#b)"/>
+<line x1="750" y1="130" x2="676" y2="130" stroke="#1d4ed8" stroke-width="5" marker-end="url(#b)"/>
+<text x="450" y="112" font-size="18" font-weight="700" fill="#1d4ed8">F</text><text x="738" y="112" font-size="18" font-weight="700" fill="#1d4ed8">F</text>
+<text x="420" y="200" font-size="16" fill="#0b7a75">compression: shorter (ngắn lại)</text>
+<text x="20" y="254" font-size="18" font-weight="700" fill="#14263a">c) Pull the ends of a spring</text>
+<polyline points="90.0,340.0 100.0,340.0 108.3,326.0 125.0,354.0 141.7,326.0 158.3,354.0 175.0,326.0 191.7,354.0 208.3,326.0 225.0,354.0 241.7,326.0 258.3,354.0 275.0,326.0 291.7,354.0 300.0,340.0 310.0,340.0" fill="none" stroke="#14263a" stroke-width="3"/>
+<line x1="86" y1="340" x2="24" y2="340" stroke="#1d4ed8" stroke-width="5" marker-end="url(#b)"/>
+<line x1="314" y1="340" x2="376" y2="340" stroke="#1d4ed8" stroke-width="5" marker-end="url(#b)"/>
+<text x="30" y="322" font-size="18" font-weight="700" fill="#1d4ed8">F</text><text x="360" y="322" font-size="18" font-weight="700" fill="#1d4ed8">F</text>
+<text x="20" y="420" font-size="16" fill="#b45309">tension: longer (dài thêm)</text>
+<text x="420" y="254" font-size="18" font-weight="700" fill="#14263a">d) Stretch a rubber band</text>
+<ellipse cx="600" cy="340" rx="110" ry="28" fill="none" stroke="#b45309" stroke-width="5"/>
+<line x1="488" y1="340" x2="434" y2="340" stroke="#1d4ed8" stroke-width="5" marker-end="url(#b)"/>
+<line x1="712" y1="340" x2="766" y2="340" stroke="#1d4ed8" stroke-width="5" marker-end="url(#b)"/>
+<text x="440" y="322" font-size="18" font-weight="700" fill="#1d4ed8">F</text><text x="750" y="322" font-size="18" font-weight="700" fill="#1d4ed8">F</text>
+<text x="420" y="420" font-size="16" fill="#b45309">tension: longer (dãn ra)</text>
+</svg>

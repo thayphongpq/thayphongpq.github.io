@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="380" fill="#ffffff"/>
+<defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#14263a" text-anchor="middle">Two blocks joined by a string (hệ hai vật nối bằng dây)</text>
+<line x1="30" y1="270" x2="770" y2="270" stroke="#14263a" stroke-width="3"/>
+<path d="M40 270 L20 290 M90 270 L70 290 M140 270 L120 290 M190 270 L170 290 M240 270 L220 290 M290 270 L270 290 M340 270 L320 290 M390 270 L370 290 M440 270 L420 290 M490 270 L470 290 M540 270 L520 290 M590 270 L570 290 M640 270 L620 290 M690 270 L670 290 M740 270 L720 290" stroke="#94a3b8" stroke-width="2"/>
+<rect x="90" y="160" width="150" height="110" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="165" y="222" font-size="24" font-weight="bold" fill="#14263a" text-anchor="middle">m₂</text>
+<rect x="420" y="190" width="120" height="80" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<text x="480" y="238" font-size="24" font-weight="bold" fill="#14263a" text-anchor="middle">m₁</text>
+<line x1="240" y1="215" x2="420" y2="215" stroke="#14263a" stroke-width="2"/>
+<line x1="240" y1="215" x2="320" y2="215" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
+<text x="268" y="200" font-size="24" font-weight="bold" fill="#0b7a75">T₂</text>
+<line x1="420" y1="215" x2="340" y2="215" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
+<text x="362" y="200" font-size="24" font-weight="bold" fill="#0b7a75">T₁</text>
+<line x1="540" y1="230" x2="690" y2="230" stroke="#1d4ed8" stroke-width="5" marker-end="url(#m1)"/>
+<text x="700" y="238" font-size="26" font-weight="bold" fill="#1d4ed8">F</text>
+<line x1="165" y1="266" x2="75" y2="266" stroke="#be123c" stroke-width="5" marker-end="url(#m4)"/>
+<text x="40" y="320" font-size="22" font-weight="bold" fill="#be123c">Fms2</text>
+<line x1="480" y1="266" x2="400" y2="266" stroke="#be123c" stroke-width="5" marker-end="url(#m4)"/>
+<text x="390" y="320" font-size="22" font-weight="bold" fill="#be123c">Fms1</text>
+<line x1="600" y1="110" x2="690" y2="110" stroke="#14263a" stroke-width="2.5" marker-end="url(#m5)"/>
+<text x="698" y="117" font-size="22" fill="#14263a">x</text>
+<text x="760" y="350" font-size="17" text-anchor="end" fill="#475569">(P, N of each block not drawn)</text>
+</svg>

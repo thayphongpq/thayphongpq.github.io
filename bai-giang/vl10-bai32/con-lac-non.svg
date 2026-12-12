@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" font-family="Segoe UI, Arial, sans-serif">
+<rect width="560" height="470" fill="#ffffff"/>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+</defs>
+<text x="280" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">A conical pendulum (con lắc nón)</text>
+<line x1="200" y1="60" x2="320" y2="60" stroke="#14263a" stroke-width="5"/>
+<line x1="260" y1="60" x2="260" y2="268" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="260" y1="60" x2="380" y2="268" stroke="#14263a" stroke-width="2"/>
+<text x="268" y="120" font-size="18" fill="#14263a">α</text>
+<ellipse cx="260" cy="268" rx="120" ry="26" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="260" cy="268" r="5" fill="#14263a"/>
+<text x="250" y="300" text-anchor="end" font-size="18" font-weight="700" fill="#14263a">O</text>
+<line x1="311" y1="148" x2="311" y2="268" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="380" y1="388" x2="311" y2="268" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="380" y1="268" x2="380" y2="386" stroke="#1d4ed8" stroke-width="4" marker-end="url(#b)"/>
+<text x="390" y="380" font-size="20" font-weight="700" fill="#1d4ed8">P</text>
+<line x1="380" y1="268" x2="313" y2="152" stroke="#0b7a75" stroke-width="4" marker-end="url(#g)"/>
+<text x="350" y="184" font-size="20" font-weight="700" fill="#0b7a75">T</text>
+<line x1="380" y1="268" x2="314" y2="268" stroke="#b45309" stroke-width="5" marker-end="url(#r)"/>
+<text x="318" y="256" font-size="18" font-weight="700" fill="#b45309">F<tspan font-size="13" dy="4">ht</tspan></text>
+<circle cx="380" cy="268" r="11" fill="#14263a"/>
+<text x="280" y="430" text-anchor="middle" font-size="18" fill="#14263a">F<tspan font-size="13" dy="4">ht</tspan><tspan dy="-4"> = </tspan>P + T (vector sum), horizontal, towards O</text>
+<text x="280" y="456" text-anchor="middle" font-size="18" fill="#b45309">F<tspan font-size="13" dy="4">ht</tspan><tspan dy="-4"> = </tspan>mg·tan α</text>
+</svg>

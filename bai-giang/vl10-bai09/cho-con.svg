@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="400" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">Figure 9.5 (redrawn): a puppy in a narrow lane · Chú chó con</text>
+<line x1="142.3" y1="70.0" x2="142.3" y2="340.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="204.5" y1="70.0" x2="204.5" y2="340.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="266.8" y1="70.0" x2="266.8" y2="340.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="329.1" y1="70.0" x2="329.1" y2="340.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="391.3" y1="70.0" x2="391.3" y2="340.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="453.6" y1="70.0" x2="453.6" y2="340.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="515.8" y1="70.0" x2="515.8" y2="340.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="578.1" y1="70.0" x2="578.1" y2="340.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="640.4" y1="70.0" x2="640.4" y2="340.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="702.6" y1="70.0" x2="702.6" y2="340.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="340.0" x2="740.0" y2="340.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="290.9" x2="740.0" y2="290.9" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="192.7" x2="740.0" y2="192.7" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="143.6" x2="740.0" y2="143.6" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="94.5" x2="740.0" y2="94.5" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="241.8" x2="754" y2="241.8" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="766,241.8 752,235.8 752,247.8" fill="#14263a"/>
+<line x1="80" y1="348.0" x2="80" y2="56" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="80,44 74,58 86,58" fill="#14263a"/>
+<text x="90" y="58" font-size="17" font-weight="700" fill="#14263a">v (m/s)</text>
+<text x="764" y="231.8" font-size="17" font-weight="700" fill="#14263a" text-anchor="end">t (s)</text>
+<text x="72" y="346.0" font-size="16" text-anchor="end" fill="#14263a">−2</text>
+<text x="72" y="296.9" font-size="16" text-anchor="end" fill="#14263a">−1</text>
+<text x="72" y="198.7" font-size="16" text-anchor="end" fill="#14263a">1</text>
+<text x="72" y="149.6" font-size="16" text-anchor="end" fill="#14263a">2</text>
+<text x="72" y="100.5" font-size="16" text-anchor="end" fill="#14263a">3</text>
+<text x="72" y="261.8" font-size="16" text-anchor="end" fill="#14263a">0</text>
+<text x="142.3" y="261.8" font-size="16" text-anchor="middle" fill="#14263a">1</text>
+<text x="204.5" y="261.8" font-size="16" text-anchor="middle" fill="#14263a">2</text>
+<text x="266.8" y="261.8" font-size="16" text-anchor="middle" fill="#14263a">3</text>
+<text x="329.1" y="261.8" font-size="16" text-anchor="middle" fill="#14263a">4</text>
+<text x="391.3" y="261.8" font-size="16" text-anchor="middle" fill="#14263a">5</text>
+<text x="453.6" y="261.8" font-size="16" text-anchor="middle" fill="#14263a">6</text>
+<text x="515.8" y="261.8" font-size="16" text-anchor="middle" fill="#14263a">7</text>
+<text x="578.1" y="261.8" font-size="16" text-anchor="middle" fill="#14263a">8</text>
+<text x="640.4" y="261.8" font-size="16" text-anchor="middle" fill="#14263a">9</text>
+<text x="702.6" y="261.8" font-size="16" text-anchor="middle" fill="#14263a">10</text>
+<polyline points="80.0,192.7 204.5,192.7 329.1,94.5 515.8,241.8 578.1,241.8 640.4,290.9 702.6,290.9" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="80.0" cy="192.7" r="5" fill="#b45309"/>
+<circle cx="204.5" cy="192.7" r="5" fill="#b45309"/>
+<circle cx="329.1" cy="94.5" r="5" fill="#b45309"/>
+<circle cx="515.8" cy="241.8" r="5" fill="#b45309"/>
+<circle cx="578.1" cy="241.8" r="5" fill="#b45309"/>
+<circle cx="640.4" cy="290.9" r="5" fill="#b45309"/>
+<circle cx="702.6" cy="290.9" r="5" fill="#b45309"/>
+</svg>

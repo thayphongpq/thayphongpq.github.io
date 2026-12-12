@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+    <marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+    <marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+    <marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <!-- hình bình hành (không theo tỉ lệ) -->
+  <line x1="200" y1="80" x2="300" y2="80" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="300" y1="380" x2="300" y2="80" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="200" y1="380" x2="200" y2="86" stroke="#1d4ed8" stroke-width="6" marker-end="url(#xanh)"/>
+  <line x1="200" y1="380" x2="294" y2="380" stroke="#0b7a75" stroke-width="6" marker-end="url(#luc)"/>
+  <line x1="200" y1="380" x2="297" y2="86" stroke="#b45309" stroke-width="6" marker-end="url(#cam)"/>
+  <circle cx="200" cy="380" r="7" fill="#14263a"/>
+  <!-- góc α -->
+  <path d="M200,300 Q216,300 225,304" fill="none" stroke="#14263a" stroke-width="2"/>
+  <text x="212" y="290" font-size="20" font-style="italic" fill="#14263a">α</text>
+  <!-- nhãn -->
+  <text x="186" y="250" text-anchor="end" font-size="20" font-weight="700" fill="#1d4ed8">v₁₂ = 200 m/s</text>
+  <text x="186" y="274" text-anchor="end" font-size="16" fill="#475569">plane – air</text>
+  <text x="186" y="294" text-anchor="end" font-size="16" fill="#475569">máy bay – gió</text>
+  <text x="250" y="410" text-anchor="middle" font-size="18" font-weight="700" fill="#0b7a75">v₂₃ = 20 m/s (wind · gió)</text>
+  <text x="226" y="124" font-size="20" font-weight="700" fill="#b45309">v₁₃</text>
+  <!-- la bàn -->
+  <line x1="70" y1="130" x2="70" y2="62" stroke="#14263a" stroke-width="4" marker-end="url(#den)"/>
+  <text x="70" y="50" text-anchor="middle" font-size="22" font-weight="700" fill="#14263a">N</text>
+  <line x1="40" y1="150" x2="100" y2="150" stroke="#14263a" stroke-width="2"/>
+  <text x="108" y="156" font-size="18" fill="#14263a">E</text>
+  <text x="14" y="156" font-size="18" fill="#14263a">W</text>
+  <!-- lời giải -->
+  <rect x="380" y="90" width="400" height="220" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="372" y="126" font-size="19" font-weight="700" fill="#14263a">v₁₃ = v₁₂ + v₂₃ (vectors), v₁₂ ⊥ v₂₃</text>
+  <text x="400" y="166" font-size="20" fill="#14263a">v₁₃ = √(200² + 20²) ≈ 201 m/s</text>
+  <text x="400" y="206" font-size="20" fill="#14263a">tan α = 20 / 200 = 0.1</text>
+  <text x="400" y="246" font-size="20" font-weight="700" fill="#b45309">α ≈ 5.7° east of north</text>
+  <text x="400" y="274" font-size="17" fill="#475569">lệch về phía Đông so với hướng Bắc</text>
+  <text x="400" y="298" font-size="15" fill="#475569">(not to scale · hình không theo tỉ lệ)</text>
+</svg>

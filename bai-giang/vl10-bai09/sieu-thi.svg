@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="380" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="20" textLength="770" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#14263a">Walking in a supermarket (illustration) · Đi trong siêu thị (minh hoạ)</text>
+<line x1="142.3" y1="70.0" x2="142.3" y2="320.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="204.5" y1="70.0" x2="204.5" y2="320.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="266.8" y1="70.0" x2="266.8" y2="320.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="329.1" y1="70.0" x2="329.1" y2="320.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="391.3" y1="70.0" x2="391.3" y2="320.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="453.6" y1="70.0" x2="453.6" y2="320.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="515.8" y1="70.0" x2="515.8" y2="320.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="578.1" y1="70.0" x2="578.1" y2="320.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="640.4" y1="70.0" x2="640.4" y2="320.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="702.6" y1="70.0" x2="702.6" y2="320.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="320.0" x2="740.0" y2="320.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="270.0" x2="740.0" y2="270.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="170.0" x2="740.0" y2="170.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="120.0" x2="740.0" y2="120.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="70.0" x2="740.0" y2="70.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="220.0" x2="754" y2="220.0" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="766,220.0 752,214.0 752,226.0" fill="#14263a"/>
+<line x1="80" y1="328.0" x2="80" y2="56" stroke="#14263a" stroke-width="2.5"/>
+<polygon points="80,44 74,58 86,58" fill="#14263a"/>
+<text x="90" y="58" font-size="17" font-weight="700" fill="#14263a">v (m/s)</text>
+<text x="764" y="210.0" font-size="17" font-weight="700" fill="#14263a" text-anchor="end">t (s)</text>
+<text x="72" y="326.0" font-size="16" text-anchor="end" fill="#14263a">−1</text>
+<text x="72" y="276.0" font-size="16" text-anchor="end" fill="#14263a">−0.5</text>
+<text x="72" y="176.0" font-size="16" text-anchor="end" fill="#14263a">0.5</text>
+<text x="72" y="126.0" font-size="16" text-anchor="end" fill="#14263a">1</text>
+<text x="72" y="76.0" font-size="16" text-anchor="end" fill="#14263a">1.5</text>
+<text x="72" y="240.0" font-size="16" text-anchor="end" fill="#14263a">0</text>
+<text x="142.3" y="240.0" font-size="16" text-anchor="middle" fill="#14263a">1</text>
+<text x="204.5" y="240.0" font-size="16" text-anchor="middle" fill="#14263a">2</text>
+<text x="266.8" y="240.0" font-size="16" text-anchor="middle" fill="#14263a">3</text>
+<text x="329.1" y="240.0" font-size="16" text-anchor="middle" fill="#14263a">4</text>
+<text x="391.3" y="240.0" font-size="16" text-anchor="middle" fill="#14263a">5</text>
+<text x="453.6" y="240.0" font-size="16" text-anchor="middle" fill="#14263a">6</text>
+<text x="515.8" y="240.0" font-size="16" text-anchor="middle" fill="#14263a">7</text>
+<text x="578.1" y="240.0" font-size="16" text-anchor="middle" fill="#14263a">8</text>
+<text x="640.4" y="240.0" font-size="16" text-anchor="middle" fill="#14263a">9</text>
+<text x="702.6" y="240.0" font-size="16" text-anchor="middle" fill="#14263a">10</text>
+<polyline points="80.0,120.0 329.1,120.0 453.6,220.0 515.8,220.0 578.1,270.0 640.4,270.0 702.6,220.0" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="80.0" cy="120.0" r="5" fill="#b45309"/>
+<circle cx="329.1" cy="120.0" r="5" fill="#b45309"/>
+<circle cx="453.6" cy="220.0" r="5" fill="#b45309"/>
+<circle cx="515.8" cy="220.0" r="5" fill="#b45309"/>
+<circle cx="578.1" cy="270.0" r="5" fill="#b45309"/>
+<circle cx="640.4" cy="270.0" r="5" fill="#b45309"/>
+<circle cx="702.6" cy="220.0" r="5" fill="#b45309"/>
+</svg>

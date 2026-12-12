@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+    <marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+  </defs>
+  <text x="400" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#14263a">Automatic emergency braking · Phanh khẩn cấp tự động</text>
+  <!-- người lái -->
+  <rect x="260" y="50" width="280" height="62" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="400" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#92400e">Driver · Người lái</text>
+  <text x="400" y="98" text-anchor="middle" font-size="15" fill="#92400e">watches, can take control</text>
+  <!-- ba khối -->
+  <rect x="20" y="150" width="210" height="110" rx="10" fill="#e0f2f1" stroke="#0b7a75" stroke-width="2"/>
+  <text x="125" y="178" text-anchor="middle" font-size="18" font-weight="700" fill="#0b7a75">① Sensors</text>
+  <text x="125" y="202" text-anchor="middle" font-size="15" fill="#14263a">radar, camera,</text>
+  <text x="125" y="222" text-anchor="middle" font-size="15" fill="#14263a">speed, acceleration</text>
+  <text x="125" y="246" text-anchor="middle" font-size="15" fill="#475569">cảm biến (đầu vào)</text>
+  <rect x="295" y="150" width="210" height="110" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="400" y="178" text-anchor="middle" font-size="18" font-weight="700" fill="#1d4ed8">② AI algorithm</text>
+  <text x="400" y="202" text-anchor="middle" font-size="15" fill="#14263a">finds obstacles,</text>
+  <text x="400" y="222" text-anchor="middle" font-size="15" fill="#14263a">predicts stopping distance</text>
+  <text x="400" y="246" text-anchor="middle" font-size="15" fill="#475569">thuật toán AI (xử lí)</text>
+  <rect x="570" y="150" width="210" height="110" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="675" y="178" text-anchor="middle" font-size="18" font-weight="700" fill="#b91c1c">③ Brakes</text>
+  <text x="675" y="202" text-anchor="middle" font-size="15" fill="#14263a">warning sound,</text>
+  <text x="675" y="222" text-anchor="middle" font-size="15" fill="#14263a">automatic braking</text>
+  <text x="675" y="246" text-anchor="middle" font-size="15" fill="#475569">phanh, cảnh báo (đầu ra)</text>
+  <line x1="230" y1="205" x2="292" y2="205" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+  <line x1="505" y1="205" x2="567" y2="205" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+  <line x1="540" y1="80" x2="675" y2="80" stroke="#b45309" stroke-width="3" stroke-dasharray="7 5"/>
+  <line x1="675" y1="80" x2="675" y2="147" stroke="#b45309" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#cam)"/>
+  <text x="400" y="300" text-anchor="middle" font-size="17" fill="#14263a">Inertia: a moving car cannot stop at once → it needs a braking distance.</text>
+  <text x="400" y="326" text-anchor="middle" font-size="16" fill="#475569">Quán tính: xe không dừng ngay được → cần quãng đường phanh; AI giúp phanh sớm hơn.</text>
+</svg>

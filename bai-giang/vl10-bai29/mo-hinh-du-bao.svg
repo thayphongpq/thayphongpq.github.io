@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+  </defs>
+  <text x="400" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#14263a">A simple model that predicts a collision</text>
+  <rect x="20" y="70" width="210" height="150" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="125" y="98" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">INPUT</text>
+  <text x="125" y="128" text-anchor="middle" font-size="17" fill="#14263a">m₁, v₁</text>
+  <text x="125" y="155" text-anchor="middle" font-size="17" fill="#14263a">m₂, v₂</text>
+  <text x="125" y="182" text-anchor="middle" font-size="17" fill="#14263a">type: elastic /</text>
+  <text x="125" y="205" text-anchor="middle" font-size="17" fill="#14263a">inelastic</text>
+  <line x1="232" y1="145" x2="290" y2="145" stroke="#14263a" stroke-width="3" marker-end="url(#k)"/>
+  <rect x="295" y="70" width="210" height="150" rx="10" fill="#ccfbf1" stroke="#0b7a75" stroke-width="2"/>
+  <text x="400" y="98" text-anchor="middle" font-size="19" font-weight="700" fill="#0b7a75">MODEL</text>
+  <text x="400" y="128" text-anchor="middle" font-size="16" fill="#14263a">p before = p after</text>
+  <text x="400" y="155" text-anchor="middle" font-size="16" fill="#14263a">(elastic: KE too)</text>
+  <text x="400" y="190" text-anchor="middle" font-size="16" fill="#14263a">parameter k</text>
+  <line x1="507" y1="145" x2="565" y2="145" stroke="#14263a" stroke-width="3" marker-end="url(#k)"/>
+  <rect x="570" y="70" width="210" height="150" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="675" y="98" text-anchor="middle" font-size="19" font-weight="700" fill="#b45309">OUTPUT</text>
+  <text x="675" y="140" text-anchor="middle" font-size="17" fill="#14263a">predicted</text>
+  <text x="675" y="167" text-anchor="middle" font-size="17" fill="#14263a">v₁′, v₂′</text>
+  <rect x="295" y="262" width="210" height="70" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="400" y="292" text-anchor="middle" font-size="17" font-weight="700" fill="#14263a">COMPARE</text>
+  <text x="400" y="317" text-anchor="middle" font-size="15" fill="#14263a">with measured data</text>
+  <path d="M675 222 L675 297 L510 297" fill="none" stroke="#b45309" stroke-width="3" marker-end="url(#o)"/>
+  <line x1="400" y1="260" x2="400" y2="226" stroke="#b45309" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#o)"/>
+  <text x="412" y="248" font-size="16" font-weight="700" fill="#b45309">adjust k</text>
+</svg>

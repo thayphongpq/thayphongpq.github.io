@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="320" fill="#ffffff"/>
+  <defs>
+    <marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+  </defs>
+  <text x="400" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#14263a">Representing velocity · Biểu diễn vectơ vận tốc</text>
+  <!-- mặt đường -->
+  <line x1="20" y1="200" x2="780" y2="200" stroke="#94a3b8" stroke-width="3"/>
+  <!-- xe (vật chuyển động) -->
+  <rect x="60" y="130" width="120" height="50" rx="10" fill="#0b7a75"/>
+  <rect x="85" y="108" width="70" height="30" rx="8" fill="#0b7a75"/>
+  <rect x="95" y="114" width="22" height="18" rx="3" fill="#e0f2f1"/>
+  <rect x="123" y="114" width="22" height="18" rx="3" fill="#e0f2f1"/>
+  <circle cx="90" cy="184" r="15" fill="#14263a"/>
+  <circle cx="150" cy="184" r="15" fill="#14263a"/>
+  <!-- gốc vectơ đặt trên vật -->
+  <circle cx="120" cy="155" r="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+  <!-- vectơ vận tốc 30 km/h = 3 đoạn, mỗi đoạn 10 km/h -->
+  <line x1="120" y1="155" x2="606" y2="155" stroke="#1d4ed8" stroke-width="6" marker-end="url(#xanh)"/>
+  <line x1="280" y1="143" x2="280" y2="167" stroke="#1d4ed8" stroke-width="3"/>
+  <line x1="440" y1="143" x2="440" y2="167" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="200" y="100" text-anchor="middle" font-size="16" fill="#475569">10 km/h</text>
+  <text x="360" y="100" text-anchor="middle" font-size="16" fill="#475569">10 km/h</text>
+  <text x="520" y="100" text-anchor="middle" font-size="16" fill="#475569">10 km/h</text>
+  <text x="630" y="162" font-size="24" font-weight="700" fill="#1d4ed8">v = 30 km/h</text>
+  <!-- chú thích ba yếu tố -->
+  <text x="40" y="240" font-size="18" font-weight="700" fill="#14263a">① origin: on the object</text>
+  <text x="40" y="262" font-size="16" fill="#475569">gốc: đặt trên vật</text>
+  <text x="300" y="240" font-size="18" font-weight="700" fill="#14263a">② direction of motion</text>
+  <text x="300" y="262" font-size="16" fill="#475569">hướng: hướng chuyển động</text>
+  <text x="560" y="240" font-size="18" font-weight="700" fill="#14263a">③ length ∝ magnitude</text>
+  <text x="560" y="262" font-size="16" fill="#475569">độ dài tỉ lệ độ lớn v</text>
+  <text x="400" y="300" text-anchor="middle" font-size="16" fill="#0b7a75">scale · tỉ xích: 1 segment (đoạn) ↔ 10 km/h</text>
+</svg>

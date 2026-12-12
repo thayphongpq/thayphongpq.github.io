@@ -1,0 +1,793 @@
+/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 33. Biến dạng của vật rắn
+   Nguồn:
+   - PowerPoint của thầy Lâm Thế Phong: "Bài 33 Biến dạng của vật rắn Vật lý 10 KNTT.pptx" (Google Drive) – đã đọc phần chữ.
+     Công thức (Equation), đồ thị và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     đề bài lấy đúng chữ trong PowerPoint (phiếu học tập 1–3, luyện tập, vận dụng câu 1–4), mọi đáp số đã tính lại.
+   - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 33;
+     năng lực số 1.3.NC1a, 3.1.NC1a, 5.1.NC1a; mục tiêu tích hợp AI (giám sát công trình bằng cảm biến biến dạng thông minh);
+     khung 3439 NLd, NLc.
+   - Trang bài học bai/vl10-b33-bien-dang-vat-ran.json (tên tiếng Anh của bài, thuật ngữ, số liệu thí nghiệm 50 g/1 cm, ví dụ).
+   Hình: dùng lại ../bai/hinh/vl10-b33-keo-nen.svg, ../bai/hinh/vl10-b33-do-thi-hooke.svg;
+   hình mới tự vẽ trong thư mục vl10-bai33/ (sơ đồ minh hoạ, không phải hình SGK).
+   Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
+   giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
+   tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
+   Kí hiệu: F_đh (lực đàn hồi; phần tiếng Anh viết F), k (độ cứng), l₀ (chiều dài tự nhiên), Δl = l − l₀ (độ biến dạng).
+   Thầy/cô nên kiểm tra lại:
+   - Trò chơi khởi động của PowerPoint (ôn Bài 31–32): câu 4 “chọn câu sai” có HAI phương án sai (A: gia tốc hướng tâm cùng
+     chiều vận tốc; B: gia tốc làm thay đổi độ lớn vận tốc), PowerPoint chọn B → ở đây chuyển thành trò “Đúng hay sai?”, giữ cả hai ý.
+   - Bài luyện tập đồ thị 3 lò xo A, B, C: đồ thị bị mất, phần đáp án trong PowerPoint ghi lệch thứ tự câu a/b
+     (“a. C cứng nhất; b. A mềm nhất”). Ở đây vẽ lại đồ thị F theo Δl khớp kết luận của PowerPoint: C cứng nhất, A mềm nhất,
+     A không tuân theo định luật Hooke – cần đối chiếu với hình trong SGK/PowerPoint.
+   - Phiếu học tập 2, câu 3b “cánh cung khi kéo dây cung”: PowerPoint ghi “biến dạng kéo”; ở đây ghi theo PowerPoint (dây cung bị kéo)
+     và nói thêm cánh cung bị uốn (mặt ngoài dãn, mặt trong nén).
+   - Bảng vận dụng câu 3 bị lệch khi đọc; đã dựng lại: m = 20, 40, 50, 60 g ↔ l = 22, ?, 25, ? cm → đáp số 24 cm, 26 cm.
+   - Số liệu ở hoạt động bảng tính và hệ thống cảnh báo AI là số liệu minh hoạ. */
+window.BAI_GIANG = {
+  ma: "vl10-bai33",
+  tieuDe: { vi: "Bài 33. Biến dạng của vật rắn", en: "Lesson 33. Deformation of solids" },
+
+  slides: [
+    /* ===== 1. Bìa ===== */
+    {
+      bia: true,
+      hd: { vi: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng", en: "Chapter 7. Deformation of solids. Pressure of liquids" },
+      tieu: { vi: "Bài 33. Biến dạng của vật rắn", en: "Lesson 33. Deformation of solids" },
+      khoi: [
+        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Thời lượng: 2 tiết · Tuần 33 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 33 (teaching plan)" } }
+      ],
+      giang: [
+        ["Good morning, class. Please sit down.", "Chào cả lớp. Các em ngồi xuống."],
+        ["Today we start a new chapter. Lesson 33 is about the deformation of solids.", "Hôm nay chúng ta bắt đầu chương mới. Bài 33 nói về biến dạng của vật rắn."],
+        ["Deformation means a change in shape or size.", "Biến dạng là sự thay đổi hình dạng hoặc kích thước."]
+      ],
+      lenh: [
+        ["Open your textbooks to Lesson 33, please.", "Các em mở sách đến Bài 33."],
+        ["Take out your notebooks and a ruler.", "Các em lấy vở và thước kẻ ra."]
+      ],
+      tu: [["deformation", "/ˌdiːfɔːˈmeɪʃn/", "sự biến dạng"], ["solid", "/ˈsɒlɪd/", "vật rắn"], ["shape", "/ʃeɪp/", "hình dạng"]],
+      meo: "Bài 2 tiết (Phụ lục III: tuần 33). Tiết 1: khởi động (ôn Bài 31–32, câu hỏi bungee), I. Biến dạng đàn hồi, biến dạng kéo, biến dạng nén (phiếu học tập 1, 2), lực đàn hồi (bút bi, phiếu học tập 3) (slide 1–11). Tiết 2: thí nghiệm và định luật Hooke, ví dụ, luyện tập đồ thị 3 lò xo, ứng dụng, hoạt động năng lực số/AI, vận dụng, củng cố (slide 12–24). Nếu thiếu giờ: vận dụng câu 4 (slide 20, phần thêm) và báo cáo số giao về nhà. Tiến trình bám theo PowerPoint của thầy."
+    },
+
+    /* ===== 2. Mục tiêu ===== */
+    {
+      phut: 2,
+      hd: { vi: "Mục tiêu · Objectives", en: "Objectives" },
+      tieu: { vi: "Sau bài học này, em sẽ…", en: "After this lesson, you will…" },
+      khoi: [
+        { p: { vi: "**Kiến thức**", en: "**Knowledge**" } },
+        { ds: [
+          { vi: "Mô tả được các loại biến dạng qua ví dụ thực tiễn.", en: "Describe the kinds of deformation with real-life examples." },
+          { vi: "Phát biểu được định luật Hooke và hiểu mối liên hệ giữa lực tác dụng và biến dạng.", en: "State Hooke's law and understand how force and deformation are related." }
+        ], so: true },
+        { p: { vi: "**Năng lực**: tính lực đàn hồi, độ cứng, độ biến dạng trong bài toán thực tế đơn giản; giải thích hiện tượng về tính đàn hồi của vật liệu; thiết kế phương án, tiến hành thí nghiệm tìm mối liên hệ giữa lực đàn hồi và độ biến dạng; thảo luận, thiết kế mô hình minh hoạ biến dạng.", en: "**Skills**: calculate elastic force, stiffness and deformation in simple real problems; explain elastic behaviour of materials; plan and do an experiment to link elastic force and deformation; discuss and design models of deformation." } },
+        { p: { vi: "**Phẩm chất**: tỉ mỉ, khách quan khi đo độ dãn lò xo; hứng thú liên hệ giảm xóc xe máy, đệm lò xo, kết cấu xây dựng; trung thực khi ghi số liệu, nhất là khi khảo sát giới hạn đàn hồi.", en: "**Attitudes**: be careful and objective when measuring spring extension; link physics to shock absorbers, spring mattresses and buildings; record data honestly, especially near the elastic limit." } }
+      ],
+      giang: [
+        ["Here are our objectives for today.", "Đây là mục tiêu của bài hôm nay."],
+        ["We will learn the kinds of deformation and Hooke's law.", "Chúng ta học các loại biến dạng và định luật Hooke."],
+        ["We will also do an experiment with a spring and some masses.", "Chúng ta cũng làm thí nghiệm với lò xo và các quả nặng."]
+      ],
+      hoiGV: [["Can you name something at home that has a spring in it?", "Em kể được một đồ vật trong nhà có lò xo không?", "A ballpoint pen, a mattress, a stapler… (bút bi, nệm, dập ghim…)."]],
+      lenh: [["Read the objectives after me.", "Đọc mục tiêu theo thầy/cô."]],
+      tu: [["Hooke's law", "/hʊks lɔː/", "định luật Hooke"], ["spring", "/sprɪŋ/", "lò xo"], ["experiment", "/ɪkˈsperɪmənt/", "thí nghiệm"]],
+      meo: "Mục tiêu rút gọn từ “Yêu cầu cần đạt” của Phụ lục I (kiến thức – năng lực – phẩm chất), giữ đúng ý, không thêm. Chỉ cần đọc lướt; cuối bài quay lại kiểm tra."
+    },
+
+    /* ===== 3. Năng lực số và AI ===== */
+    {
+      phut: 2,
+      hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
+      tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Mã", en: "Code" }, { vi: "Em làm gì", en: "What you do" }],
+          hang: [
+            [{ vi: "1.3.NC1a", en: "1.3.NC1a" }, { vi: "Tổ chức, lưu trữ số liệu thí nghiệm (lực đàn hồi, độ biến dạng) trên bảng tính và tính độ cứng lò xo.", en: "Organise and store experiment data (elastic force, deformation) in a spreadsheet and calculate the spring constant." }],
+            [{ vi: "3.1.NC1a", en: "3.1.NC1a" }, { vi: "Tạo nội dung số (slide, báo cáo số) trình bày mô hình minh hoạ các loại biến dạng trong thực tế.", en: "Create digital content (slides, a digital report) to present models of real deformations." }],
+            [{ vi: "5.1.NC1a", en: "5.1.NC1a" }, { vi: "Đánh giá sự cố khi dùng thiết bị đo (lực kế bị kẹt, lò xo dãn quá giới hạn) và đề xuất cách khắc phục.", en: "Spot problems with measuring tools (a stuck force meter, an over-stretched spring) and suggest fixes." }],
+            [{ vi: "AI", en: "AI" }, { vi: "Nhận thức vai trò của AI trong giám sát an toàn công trình xây dựng bằng cảm biến biến dạng thông minh.", en: "Understand how AI and smart strain sensors help to keep buildings and bridges safe." }],
+            [{ vi: "NLd", en: "NLd" }, { vi: "Đề xuất phương án đơn giản cho hệ thống AI cảnh báo khi dầm cầu, cột nhà biến dạng vượt giới hạn đàn hồi, dựa trên dữ liệu cảm biến.", en: "Suggest a simple AI system that warns when a bridge beam or a pillar deforms beyond the elastic limit, using sensor data." }],
+            [{ vi: "NLc", en: "NLc" }, { vi: "Đánh giá hiệu quả của công cụ AI dự báo tuổi thọ vật liệu dựa trên mô hình mô phỏng biến dạng.", en: "Judge how well AI tools predict the life of materials from deformation models." }]
+          ]
+        } }
+      ],
+      giang: [
+        ["In this lesson, we use a spreadsheet to find the stiffness of a spring.", "Trong bài này, chúng ta dùng bảng tính để tìm độ cứng của lò xo."],
+        ["We will also see how AI and sensors watch bridges and tall buildings.", "Chúng ta cũng xem AI và cảm biến giám sát cầu, nhà cao tầng thế nào."]
+      ],
+      hoiGV: [["Why do engineers put sensors on big bridges?", "Vì sao kĩ sư gắn cảm biến lên các cây cầu lớn?", "To see deformation early and keep people safe (phát hiện biến dạng sớm, giữ an toàn)."]],
+      tu: [["strain sensor", "/streɪn ˈsensə(r)/", "cảm biến biến dạng"], ["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["force meter", "/fɔːs ˈmiːtə(r)/", "lực kế"]],
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.3.NC1a, 3.1.NC1a, 5.1.NC1a; mục tiêu tích hợp AI; khung 3439 NLd, NLc). Các năng lực này được thực hiện ở slide 17 (bảng tính tìm độ cứng, sự cố thiết bị, báo cáo số) và slide 18 (hệ thống AI cảnh báo biến dạng công trình)."
+    },
+
+    /* ===== 4. Khởi động: đúng hay sai ===== */
+    {
+      phut: 5,
+      hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
+      tieu: { vi: "Trò chơi: Ôn Bài 31–32 – Đúng hay sai?", en: "Game: Review Lessons 31–32 – True or false?" },
+      khoi: [
+        { troChoi: {
+          loai: "dungSai", giay: 15,
+          cau: [
+            { vi: "Chuyển động của một điểm trên cánh quạt khi quạt đang chạy ổn định là chuyển động tròn đều.", en: "A point on a fan blade moves in uniform circular motion when the fan runs steadily.", dung: true,
+              giai: { vi: "Đúng: quỹ đạo tròn, tốc độ không đổi.", en: "True: a circular path at a constant speed." } },
+            { vi: "Trong chuyển động tròn đều, vectơ vận tốc có độ lớn, phương, chiều không đổi.", en: "In uniform circular motion, the velocity vector keeps the same size and direction.", dung: false,
+              giai: { vi: "Sai. Độ lớn không đổi nhưng hướng luôn thay đổi (tiếp tuyến với quỹ đạo).", en: "False. Its size stays the same, but its direction keeps changing (along the tangent)." } },
+            { vi: "Vectơ gia tốc hướng tâm luôn cùng chiều với vectơ vận tốc.", en: "The centripetal acceleration always points the same way as the velocity.", dung: false,
+              giai: { vi: "Sai. Gia tốc hướng tâm vuông góc với vận tốc, hướng vào tâm.", en: "False. It is at right angles to the velocity, towards the centre." } },
+            { vi: "Gia tốc trong chuyển động tròn đều làm thay đổi độ lớn của vận tốc.", en: "In uniform circular motion, the acceleration changes the size of the velocity.", dung: false,
+              giai: { vi: "Sai. Nó chỉ làm đổi hướng vận tốc.", en: "False. It only changes the direction of the velocity." } },
+            { vi: "Độ lớn lực hướng tâm: F_ht = m·v²/r.", en: "The size of the centripetal force is F = m·v²/r.", dung: true,
+              giai: { vi: "Đúng (hoặc m·ω²·r).", en: "True (or m·ω²·r)." } },
+            { vi: "Mặt đường ở khúc cua được làm nghiêng vào phía trong chủ yếu để dễ thoát nước.", en: "Roads are banked on bends mainly so that rain water can drain away.", dung: false,
+              giai: { vi: "Sai. Mục đích chính: tạo lực hướng tâm để xe qua cua an toàn.", en: "False. The main aim is to give a centripetal force so that cars go round safely." } }
+          ]
+        } }
+      ],
+      giang: [
+        ["Let's review the last two lessons. Listen to each statement.", "Cùng ôn hai bài trước. Nghe từng câu phát biểu."],
+        ["Is it true or false? Show me your card.", "Đúng hay sai? Giơ thẻ lên nào."]
+      ],
+      hoiGV: [["Why is it false? Can you correct it?", "Vì sao sai? Em sửa lại được không?", "Students give the correct statement (học sinh nói câu đúng)."]],
+      lenh: [["You have fifteen seconds for each statement.", "Mỗi câu các em có 15 giây."], ["Time's up! Show your answers.", "Hết giờ! Giơ đáp án lên."]],
+      tu: [["review", "/rɪˈvjuː/", "ôn tập"], ["true", "/truː/", "đúng"], ["false", "/fɔːls/", "sai"]],
+      meo: "Theo PowerPoint của thầy, trò chơi khởi động (câu 2–6 ôn Bài 31–32: cánh quạt; đặc điểm chuyển động tròn đều; câu sai về gia tốc hướng tâm; biểu thức lực hướng tâm; mặt đường nghiêng ở khúc cua). Câu 4 của PowerPoint có hai phương án sai (A và B) nên chuyển thành hai câu đúng/sai riêng. Có thể giữ cách chơi “con số may mắn” như PowerPoint."
+    },
+
+    /* ===== 5. Bungee ===== */
+    {
+      phut: 2,
+      hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
+      tieu: { vi: "Nhảy bungee dựa trên hiện tượng vật lí nào?", en: "Which physics is behind bungee jumping?" },
+      khoi: [
+        { p: { vi: "Bungee là trò chơi mạo hiểm được nhiều người yêu thích: người chơi buộc vào một sợi dây đàn hồi rồi nhảy từ trên cao xuống. Dây dãn ra, kéo người chậm lại, rồi co lại kéo người lên.", en: "Bungee jumping is a popular extreme sport. The jumper is tied to an elastic cord and jumps from a high place. The cord stretches, slows the jumper down, then pulls back and lifts the jumper up." } },
+        { hoi: {
+          cau: { vi: "Trò chơi này dựa trên hiện tượng nào?", en: "Which effect does this sport use?" },
+          chon: [
+            { vi: "Biến dạng đàn hồi của dây (dây dãn ra rồi co lại)", en: "Elastic deformation of the cord (it stretches and then goes back)" },
+            { vi: "Lực hướng tâm", en: "Centripetal force" },
+            { vi: "Áp suất chất lỏng", en: "Liquid pressure" }
+          ],
+          dung: 0,
+          giai: { vi: "Dây bị biến dạng kéo; lực đàn hồi của dây hãm và kéo người lên. Hôm nay ta học về biến dạng và lực đàn hồi.", en: "The cord is stretched; its elastic force slows the jumper and pulls them up. Today we learn about deformation and elastic force." }
+        } }
+      ],
+      giang: [
+        ["Look at bungee jumping. The cord stretches and then pulls back.", "Nhìn trò nhảy bungee. Sợi dây dãn ra rồi co lại."],
+        ["What would happen if the cord stretched too much and did not pull back?", "Nếu dây dãn quá nhiều và không co lại thì sao?"]
+      ],
+      hoiGV: [["Why must the cord be checked before every jump?", "Vì sao phải kiểm tra dây trước mỗi lần nhảy?", "It may be over-stretched or damaged – safety (dây có thể bị dãn quá giới hạn, hỏng)."]],
+      tu: [["bungee jumping", "/ˈbʌndʒi ˌdʒʌmpɪŋ/", "nhảy bungee"], ["elastic cord", "/ɪˈlæstɪk kɔːd/", "dây đàn hồi"], ["stretch", "/stretʃ/", "kéo dãn"]],
+      meo: "Theo PowerPoint của thầy, câu hỏi dẫn vào bài: “Bungee là một trò chơi mạo hiểm… dựa trên hiện tượng vật lí nào?”. Ảnh bungee trong PowerPoint không đưa lên trang; thầy/cô mô tả bằng lời hoặc vẽ nhanh trên bảng."
+    },
+
+    /* ===== 6. Thí nghiệm biến dạng ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · I. Biến dạng đàn hồi, kéo, nén", en: "Period 1 · I. Elastic, tensile and compressive deformation" },
+      tieu: { vi: "Phiếu học tập 1: Thí nghiệm về biến dạng", en: "Worksheet 1: Experiments on deformation" },
+      khoi: [
+        { cot: [
+          [ { p: { vi: "**Dụng cụ:** lò xo xoắn, quả bóng cao su, vòng dây cao su.", en: "**Equipment:** a coil spring, a rubber ball, a rubber band." } },
+            { ds: [
+              { vi: "a) Ép quả bóng cao su vào bức tường.", en: "a) Press the rubber ball against a wall." },
+              { vi: "b) Nén lò xo dọc theo trục của nó.", en: "b) Push the spring along its axis." },
+              { vi: "c) Kéo hai đầu lò xo dọc theo trục của nó.", en: "c) Pull the two ends of the spring along its axis." },
+              { vi: "d) Kéo cho vòng dây cao su dãn ra.", en: "d) Stretch the rubber band." }
+            ] },
+            { p: { vi: "**Câu 1.** Lực nào làm vật biến dạng? Biến dạng nào là biến dạng kéo, biến dạng nén? Mức độ biến dạng phụ thuộc vào yếu tố nào?", en: "**Question 1.** Which force deforms the object? Which cases are stretching, which are compression? What does the amount of deformation depend on?" } },
+            { p: { vi: "→ Lực của tay (ngoại lực). **Kéo** (vật dài thêm): c, d. **Nén** (vật ngắn lại): a, b. Mức độ biến dạng phụ thuộc **độ lớn của ngoại lực**.", en: "→ The force of your hand (an external force). **Stretching** (longer): c, d. **Compression** (shorter): a, b. The deformation depends on **the size of the external force**." } } ],
+          [ { hinh: "vl10-bai33/thi-nghiem-bien-dang.svg", w: 800, h: 440, alt: "Bốn thí nghiệm: a) ép quả bóng vào tường; b) nén lò xo; c) kéo dãn lò xo; d) kéo dãn vòng dây cao su",
+              chu: { vi: "a, b: biến dạng nén; c, d: biến dạng kéo.", en: "a, b: compression; c, d: stretching (tension)." } } ]
+        ] }
+      ],
+      giang: [
+        ["Work in groups. Press the ball, push and pull the spring, and stretch the rubber band.", "Làm theo nhóm. Ép quả bóng, nén và kéo lò xo, kéo dãn dây cao su."],
+        ["When an object gets longer, it is stretched. When it gets shorter, it is compressed.", "Khi vật dài thêm, nó bị kéo. Khi vật ngắn lại, nó bị nén."],
+        ["A bigger force gives a bigger deformation.", "Lực càng lớn thì biến dạng càng lớn."]
+      ],
+      hoiGV: [
+        ["In case a, which object deforms: the ball or the wall?", "Ở trường hợp a, vật nào bị biến dạng: quả bóng hay bức tường?", "Both, but the ball much more (cả hai, quả bóng biến dạng nhiều hơn rất nhiều)."],
+        ["Pull the spring harder. What happens?", "Kéo lò xo mạnh hơn thì sao?", "It gets longer (dài thêm nữa)."]
+      ],
+      lenh: [["Work in groups of four. Do the four experiments.", "Nhóm bốn bạn làm bốn thí nghiệm."], ["Do not pull the spring too hard.", "Đừng kéo lò xo quá mạnh."]],
+      tu: [["tension (stretching)", "/ˈtenʃn/", "biến dạng kéo"], ["compression", "/kəmˈpreʃn/", "biến dạng nén"], ["rubber band", "/ˈrʌbə bænd/", "dây chun, dây cao su"], ["external force", "/ɪkˈstɜːnl fɔːs/", "ngoại lực"]],
+      meo: "Theo PowerPoint của thầy: “Thực hiện thí nghiệm” (dụng cụ, tiến hành a–d) và đáp án Phiếu học tập số 1, câu 1 (kéo: c, d; nén: a, b; mức độ biến dạng phụ thuộc độ lớn ngoại lực). Mỗi nhóm cần 1 lò xo, 1 quả bóng, 1 dây chun."
+    },
+
+    /* ===== 7. Biến dạng đàn hồi ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tiết 1 · I. Biến dạng đàn hồi, kéo, nén", en: "Period 1 · I. Elastic, tensile and compressive deformation" },
+      tieu: { vi: "Biến dạng đàn hồi và giới hạn đàn hồi", en: "Elastic deformation and the elastic limit" },
+      khoi: [
+        { p: { vi: "**Câu 2 (PHT 1).** Nếu kéo lò xo, dây cao su bằng lực quá lớn thì khi thôi tác dụng lực, chúng có trở về hình dạng, kích thước ban đầu không? → **Không** trở về được nữa.", en: "**Question 2 (Worksheet 1).** If we pull the spring or the rubber band too hard, do they go back to their first shape and size when we let go? → **No**, they do not." } },
+        { ghiNho: [
+          { vi: "Khi có ngoại lực tác dụng, vật rắn bị biến dạng; mức độ biến dạng phụ thuộc độ lớn ngoại lực.", en: "An external force deforms a solid; the amount of deformation depends on the size of the force." },
+          { vi: "**Biến dạng đàn hồi**: thôi tác dụng lực, vật lấy lại được hình dạng và kích thước ban đầu (lò xo, dây cao su).", en: "**Elastic deformation**: when the force is removed, the object gets back its first shape and size (a spring, a rubber band)." },
+          { vi: "**Giới hạn đàn hồi**: giới hạn mà trong đó vật rắn còn giữ được tính đàn hồi. Vượt quá giới hạn → vật không trở lại như cũ (biến dạng dẻo, ví dụ đất nặn, dây đồng bị uốn).", en: "**Elastic limit**: the limit within which a solid stays elastic. Beyond it, the object does not go back (plastic deformation, e.g. modelling clay, a bent copper wire)." }
+        ] },
+        { hoi: {
+          cau: { vi: "Bóp cục đất nặn rồi thả tay, cục đất giữ nguyên hình dạng mới. Đó là", en: "You squeeze modelling clay and let go. It keeps its new shape. This is" },
+          chon: [{ vi: "biến dạng đàn hồi", en: "elastic deformation" }, { vi: "biến dạng dẻo (không đàn hồi)", en: "plastic (non-elastic) deformation" }],
+          dung: 1,
+          giai: { vi: "Vật không lấy lại hình dạng ban đầu → biến dạng không đàn hồi (dẻo).", en: "It does not get back its first shape → plastic (non-elastic) deformation." }
+        } }
+      ],
+      giang: [
+        ["If the object goes back to its first shape, the deformation is elastic.", "Nếu vật trở lại hình dạng ban đầu thì biến dạng là đàn hồi."],
+        ["Every object has an elastic limit. If you pull too hard, it never goes back.", "Mỗi vật có một giới hạn đàn hồi. Kéo quá mạnh thì nó không bao giờ trở lại."]
+      ],
+      hoiGV: [
+        ["Is a stretched hair tie (scrunchie) elastic? What happens after many years?", "Dây buộc tóc có đàn hồi không? Dùng nhiều năm thì sao?", "Yes; old ones become loose – they lose elasticity (dây cũ bị giãn, mất tính đàn hồi)."]
+      ],
+      lenh: [["Copy the two definitions into your notebook.", "Chép hai định nghĩa vào vở."]],
+      tu: [["elastic deformation", "/ɪˈlæstɪk ˌdiːfɔːˈmeɪʃn/", "biến dạng đàn hồi"], ["elastic limit", "/ɪˈlæstɪk ˈlɪmɪt/", "giới hạn đàn hồi"], ["plastic deformation", "/ˈplæstɪk ˌdiːfɔːˈmeɪʃn/", "biến dạng dẻo"], ["modelling clay", "/ˈmɒdəlɪŋ kleɪ/", "đất nặn"]],
+      meo: "Theo PowerPoint của thầy: Phiếu học tập 1 câu 2, “Nhận xét” và Phiếu học tập số 2 câu 1 (định nghĩa biến dạng đàn hồi, giới hạn đàn hồi – lấy đúng lời PowerPoint). Ý “biến dạng dẻo” theo trang bài học vl10-b33, nêu ngắn để học sinh phân biệt."
+    },
+
+    /* ===== 8. Biến dạng kéo, nén ===== */
+    {
+      phut: 4,
+      hd: { vi: "Tiết 1 · I. Biến dạng đàn hồi, kéo, nén", en: "Period 1 · I. Elastic, tensile and compressive deformation" },
+      tieu: { vi: "Đặc điểm của biến dạng kéo và biến dạng nén", en: "Stretching and compression" },
+      khoi: [
+        { cot: [
+          [ { bang: {
+              dau: [{ vi: "", en: "" }, { vi: "Biến dạng kéo", en: "Stretching (tension)" }, { vi: "Biến dạng nén", en: "Compression" }],
+              hang: [
+                [{ vi: "Cặp lực", en: "Pair of forces" }, { vi: "ngược chiều, vuông góc bề mặt, hướng **ra ngoài** vật", en: "opposite, at right angles to the surface, pointing **outwards**" }, { vi: "ngược chiều, vuông góc bề mặt, hướng **vào trong** vật", en: "opposite, at right angles to the surface, pointing **inwards**" }],
+                [{ vi: "Kích thước", en: "Length" }, { vi: "vật dài thêm: l > l₀", en: "longer: l > l₀" }, { vi: "vật ngắn lại: l < l₀", en: "shorter: l < l₀" }],
+                [{ vi: "Độ biến dạng Δl = l − l₀", en: "Deformation Δl = l − l₀" }, { vi: "Δl > 0 (độ dãn)", en: "Δl > 0 (extension)" }, { vi: "Δl < 0 (độ nén |Δl|)", en: "Δl < 0 (compression |Δl|)" }]
+              ]
+            } },
+            { hoi: {
+              cau: { vi: "Lò xo có chiều dài tự nhiên 20 cm, bị nén còn 17 cm. Độ biến dạng Δl là", en: "A spring has a natural length of 20 cm and is compressed to 17 cm. Its deformation Δl is" },
+              chon: [{ vi: "+3 cm", en: "+3 cm" }, { vi: "−3 cm", en: "−3 cm" }, { vi: "37 cm", en: "37 cm" }],
+              dung: 1,
+              giai: { vi: "Δl = l − l₀ = 17 − 20 = −3 cm (bị nén 3 cm).", en: "Δl = l − l₀ = 17 − 20 = −3 cm (compressed by 3 cm)." }
+            } } ],
+          [ { hinh: "../bai/hinh/vl10-b33-keo-nen.svg", w: 520, h: 450, alt: "Lò xo không biến dạng (chiều dài l0), bị kéo (l lớn hơn l0) và bị nén (l nhỏ hơn l0), có lực đàn hồi ngược chiều lực tác dụng",
+              chu: { vi: "Kéo: Δl > 0; nén: Δl < 0.", en: "Stretched: Δl > 0; compressed: Δl < 0." } } ]
+        ] }
+      ],
+      giang: [
+        ["In stretching, the two forces point outwards and the object gets longer.", "Khi kéo, hai lực hướng ra ngoài và vật dài thêm."],
+        ["In compression, the two forces point inwards and the object gets shorter.", "Khi nén, hai lực hướng vào trong và vật ngắn lại."],
+        ["The deformation is delta l equals l minus l nought.", "Độ biến dạng: delta l bằng l trừ l không."]
+      ],
+      hoiGV: [["What is l₀?", "l₀ là gì?", "The natural length – the length with no force (chiều dài tự nhiên)."]],
+      lenh: [["Show me stretching and compression with your hands.", "Dùng tay minh hoạ kéo và nén."]],
+      tu: [["natural length", "/ˈnætʃrəl leŋθ/", "chiều dài tự nhiên"], ["extension", "/ɪkˈstenʃn/", "độ dãn"], ["outwards", "/ˈaʊtwədz/", "ra phía ngoài"], ["inwards", "/ˈɪnwədz/", "vào phía trong"]],
+      meo: "Theo PowerPoint của thầy: Phiếu học tập số 2 câu 2 và slide “Kết luận” (biến dạng nén: cặp lực ngược chiều, vuông góc bề mặt, hướng vào trong; biến dạng kéo: hướng ra ngoài). Công thức Δl = l − l₀ theo SGK KNTT."
+    },
+
+    /* ===== 9. Ví dụ biến dạng trong đời sống ===== */
+    {
+      phut: 4,
+      hd: { vi: "Tiết 1 · I. Biến dạng đàn hồi, kéo, nén", en: "Period 1 · I. Elastic, tensile and compressive deformation" },
+      tieu: { vi: "Phiếu học tập 2, câu 3: Biến dạng quanh em", en: "Worksheet 2, Question 3: Deformation around you" },
+      khoi: [
+        { ds: [
+          { vi: "a) **Cột chịu lực trong toà nhà** → biến dạng **nén**.", en: "a) **A pillar in a building** → **compression**." },
+          { vi: "b) **Cánh cung khi kéo dây cung** → dây cung bị **kéo**; cánh cung bị uốn cong (mặt ngoài dãn, mặt trong nén).", en: "b) **A bow when you draw the string** → the string is **stretched**; the bow bends (its outer side stretches, its inner side is compressed)." }
+        ] },
+        { bang: {
+          dau: [{ vi: "c) Biến dạng nén", en: "c) Compression" }, { vi: "Biến dạng kéo", en: "Stretching (tension)" }],
+          hang: [
+            [{ vi: "Trụ cầu", en: "Bridge pillars" }, { vi: "Dây cung khi bắn cung", en: "A bowstring in archery" }],
+            [{ vi: "Tường nhà", en: "Walls of a house" }, { vi: "Dây lò xo tập thể dục", en: "An exercise spring or band" }],
+            [{ vi: "Giảm xóc xe máy", en: "Motorbike shock absorbers" }, { vi: "Dây chun buộc tóc", en: "A hair tie" }],
+            [{ vi: "Thú nhún (lò xo) ở khu vui chơi", en: "Spring riders in a playground" }, { vi: "Dây cáp cần cẩu khi nâng hàng", en: "A crane cable lifting a load" }]
+          ]
+        } },
+        { hoi: {
+          cau: { vi: "Chân bàn khi đặt chồng sách nặng lên mặt bàn bị biến dạng gì?", en: "When heavy books are on a table, its legs are under" },
+          chon: [{ vi: "Biến dạng nén", en: "compression" }, { vi: "Biến dạng kéo", en: "stretching" }],
+          dung: 0,
+          giai: { vi: "Chân bàn bị ép giữa mặt bàn và sàn nhà → ngắn lại rất ít → nén.", en: "The legs are squeezed between the table top and the floor → a tiny bit shorter → compression." }
+        } }
+      ],
+      giang: [
+        ["Pillars and walls hold up a building. They are compressed.", "Cột và tường đỡ toà nhà. Chúng bị nén."],
+        ["Cables and strings pull things. They are stretched.", "Dây cáp, dây cung kéo các vật. Chúng bị kéo."]
+      ],
+      hoiGV: [["Find one more example of compression and one of stretching in our classroom.", "Tìm thêm một ví dụ biến dạng nén và một ví dụ biến dạng kéo trong lớp mình.", "Chair legs (compression); a ceiling fan's hanging rod or a string (stretching) – free answer."]],
+      lenh: [["Work in pairs. Add two examples to each column.", "Làm theo cặp. Thêm hai ví dụ cho mỗi cột."]],
+      tu: [["pillar", "/ˈpɪlə(r)/", "cột, trụ"], ["shock absorber", "/ʃɒk əbˈzɔːbə(r)/", "bộ giảm xóc"], ["bowstring", "/ˈbəʊstrɪŋ/", "dây cung"], ["cable", "/ˈkeɪbl/", "dây cáp"]],
+      meo: "Theo PowerPoint của thầy, Phiếu học tập số 2 câu 3 (a. cột chịu lực: nén; b. cánh cung khi kéo dây cung: PowerPoint ghi “biến dạng kéo”) và 3c (nén: trụ cầu, tường nhà, giảm xóc xe máy, thú nhún; kéo: bắn cung, tập thể dục, dây chun buộc tóc). Ảnh minh hoạ trong PowerPoint thay bằng bảng. Thêm “dây cáp cần cẩu” theo trang bài học vl10-b33."
+    },
+
+    /* ===== 10. Bút bi và PHT 3 câu 1 ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tiết 1 · II. Lực đàn hồi. Định luật Hooke", en: "Period 1 · II. Elastic force. Hooke's law" },
+      tieu: { vi: "Lực nào làm ngòi bút bi rút lên?", en: "What pulls the tip of a ballpoint pen back in?" },
+      khoi: [
+        { p: { vi: "Ở cây bút bi có lò xo, khi viết ta ấn ngòi xuống; khi thôi dùng, chỉ cần bấm để ngòi rút lên. Lực nào làm ngòi rút lên? → **Lực của lò xo trong bút** – đó là **lực đàn hồi**.", en: "In a click pen, you press to push the tip out. When you finish, you click and the tip goes back in. Which force pulls it in? → **The force of the spring in the pen** – the **elastic force**." } },
+        { p: { vi: "**Phiếu học tập 3 (nhóm, 5 phút), câu 1.** Dùng hai tay kéo dãn một đoạn lò xo.", en: "**Worksheet 3 (groups, 5 minutes), Question 1.** Pull a spring with both hands." } },
+        { ds: [
+          { vi: "a) Hai tay có chịu lực của lò xo không? → **Có**: phương trùng trục lò xo, chiều ngược chiều kéo, độ lớn càng lớn khi kéo dãn càng nhiều.", en: "a) Does the spring pull your hands? → **Yes**: along the axis of the spring, opposite to your pull, and bigger when you stretch it more." },
+          { vi: "b) Vì sao lò xo chỉ dãn đến một mức rồi ngừng? → Khi **lực kéo của tay cân bằng với lực đàn hồi**.", en: "b) Why does the spring stop getting longer? → When **your pull and the elastic force balance**." },
+          { vi: "c) Thôi kéo, lực nào làm lò xo lấy lại chiều dài ban đầu? → **Lực đàn hồi** của lò xo.", en: "c) When you let go, which force brings the spring back to its first length? → The **elastic force** of the spring." }
+        ] }
+      ],
+      giang: [
+        ["Click your pen. A small spring pulls the tip back in.", "Bấm bút của em. Một lò xo nhỏ kéo ngòi bút vào."],
+        ["Now pull a spring with two hands. Can you feel it pulling back? That is the elastic force.", "Giờ kéo lò xo bằng hai tay. Em thấy nó kéo lại không? Đó là lực đàn hồi."]
+      ],
+      hoiGV: [["The more you stretch the spring, the … the force.", "Kéo lò xo càng dãn thì lực đàn hồi càng …", "bigger (lớn)."]],
+      lenh: [["Make six groups. Choose a leader and a secretary.", "Chia sáu nhóm. Chọn nhóm trưởng và thư kí."], ["You have five minutes.", "Các em có năm phút."]],
+      tu: [["elastic force", "/ɪˈlæstɪk fɔːs/", "lực đàn hồi"], ["ballpoint pen", "/ˈbɔːlpɔɪnt pen/", "bút bi"], ["balance", "/ˈbæləns/", "cân bằng"]],
+      meo: "Theo PowerPoint của thầy: câu hỏi bút bi lò xo, “Hoạt động nhóm” (6 nhóm, nhóm trưởng tổng hợp, thư kí ghi quá trình, 5 phút) và đáp án Phiếu học tập số 3 câu 1a, b, c."
+    },
+
+    /* ===== 11. Lực đàn hồi ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tiết 1 · II. Lực đàn hồi. Định luật Hooke", en: "Period 1 · II. Elastic force. Hooke's law" },
+      tieu: { vi: "1. Lực đàn hồi của lò xo", en: "1. The elastic force of a spring" },
+      khoi: [
+        { p: { vi: "**PHT 3, câu 2.** a) Lực đàn hồi xuất hiện khi nào, điểm đặt ở đâu? b) Có hướng thế nào?", en: "**Worksheet 3, Question 2.** a) When does an elastic force appear, and where does it act? b) Which way does it point?" } },
+        { ghiNho: [
+          { vi: "Lực đàn hồi xuất hiện khi vật bị **biến dạng đàn hồi**.", en: "An elastic force appears when an object has an **elastic deformation**." },
+          { vi: "**Điểm đặt**: ở hai đầu lò xo, tại chỗ tiếp xúc với vật gây lực. **Phương**: trùng trục lò xo.", en: "**Where**: at the two ends of the spring, where it touches the objects that push or pull it. **Line**: along the axis of the spring." },
+          { vi: "**Chiều**: ngược chiều với lực gây biến dạng – lực đàn hồi **chống lại nguyên nhân gây biến dạng**, có xu hướng đưa vật về hình dạng, kích thước ban đầu.", en: "**Direction**: opposite to the force that deforms it – the elastic force **opposes the cause of the deformation** and tends to bring the object back to its first shape and size." }
+        ] },
+        { hoi: {
+          cau: { vi: "Lò xo đang bị nén. Lực đàn hồi tác dụng lên vật ở đầu lò xo có chiều", en: "A spring is compressed. The elastic force on the object at its end points" },
+          chon: [{ vi: "hướng ra ngoài, đẩy vật ra xa lò xo", en: "outwards, pushing the object away from the spring" }, { vi: "hướng vào trong, kéo vật về phía lò xo", en: "inwards, pulling the object towards the spring" }, { vi: "vuông góc với trục lò xo", en: "at right angles to the axis of the spring" }],
+          dung: 0,
+          giai: { vi: "Lò xo bị nén muốn dài ra lại nên đẩy vật ra ngoài (ngược chiều lực nén).", en: "A compressed spring wants to get longer, so it pushes the object outwards (opposite to the compressing force)." }
+        } }
+      ],
+      giang: [
+        ["The elastic force always fights against the deformation.", "Lực đàn hồi luôn chống lại sự biến dạng."],
+        ["A stretched spring pulls inwards. A compressed spring pushes outwards.", "Lò xo bị kéo thì kéo vào trong. Lò xo bị nén thì đẩy ra ngoài."]
+      ],
+      hoiGV: [["You sit on a spring mattress. Which way does the elastic force on you point?", "Em ngồi trên nệm lò xo. Lực đàn hồi tác dụng lên em hướng về đâu?", "Upwards (hướng lên)."]],
+      lenh: [["Group leaders, present your answers.", "Các nhóm trưởng trình bày kết quả."]],
+      tu: [["oppose", "/əˈpəʊz/", "chống lại"], ["axis", "/ˈæksɪs/", "trục"], ["mattress", "/ˈmætrəs/", "nệm"]],
+      meo: "Theo PowerPoint của thầy: đáp án Phiếu học tập số 3 câu 2 và slide “1. Lực đàn hồi của lò xo” (lực đàn hồi chống lại nguyên nhân làm vật biến dạng, có xu hướng đưa vật về hình dạng và kích thước ban đầu). Hết tiết 1 ở slide này; giao: mỗi nhóm mang 1 lò xo (hoặc dây chun) và vài vật nặng đã biết khối lượng."
+    },
+
+    /* ===== 12. Thí nghiệm Hooke ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · II. Lực đàn hồi. Định luật Hooke", en: "Period 2 · II. Elastic force. Hooke's law" },
+      tieu: { vi: "Thí nghiệm: Lực đàn hồi và độ dãn của lò xo", en: "Experiment: Elastic force and extension of a spring" },
+      khoi: [
+        { cot: [
+          [ { ds: [
+              { vi: "Treo lò xo thẳng đứng, đo chiều dài tự nhiên l₀.", en: "Hang the spring and measure its natural length l₀." },
+              { vi: "Lần lượt treo 1, 2, 3, 4 quả nặng (mỗi quả 50 g, P = 0,5 N với g = 10 m/s²). Khi vật đứng yên: F_đh = P.", en: "Hang 1, 2, 3, then 4 masses (50 g each, weight 0.5 N with g = 10 m/s²). When the masses are still, F = P." },
+              { vi: "Đo chiều dài l, tính độ dãn Δl = l − l₀, ghi vào bảng.", en: "Measure the length l, find the extension Δl = l − l₀ and fill in the table." },
+              { vi: "Nhận xét mối liên hệ giữa F_đh và Δl.", en: "Describe how F and Δl are related." }
+            ], so: true } ],
+          [ { bang: {
+              dau: [{ vi: "Số quả nặng", en: "Masses" }, { vi: "F_đh = P (N)", en: "F = P (N)" }, { vi: "Δl (cm)", en: "Δl (cm)" }, { vi: "F_đh / Δl (N/m)", en: "F / Δl (N/m)" }],
+              hang: [
+                [{ vi: "1", en: "1" }, { vi: "0,5", en: "0.5" }, { vi: "1", en: "1" }, { vi: "50", en: "50" }],
+                [{ vi: "2", en: "2" }, { vi: "1,0", en: "1.0" }, { vi: "2", en: "2" }, { vi: "50", en: "50" }],
+                [{ vi: "3", en: "3" }, { vi: "1,5", en: "1.5" }, { vi: "3", en: "3" }, { vi: "50", en: "50" }],
+                [{ vi: "4", en: "4" }, { vi: "2,0", en: "2.0" }, { vi: "4", en: "4" }, { vi: "50", en: "50" }]
+              ]
+            } },
+            { p: { vi: "→ Lực tăng bao nhiêu lần thì độ dãn tăng bấy nhiêu lần: **F_đh tỉ lệ thuận với Δl**. (Số liệu mẫu.)", en: "→ When the force is doubled, the extension is doubled: **F is proportional to Δl**. (Sample data.)" } } ]
+        ] }
+      ],
+      giang: [
+        ["Hang one mass, then two, then three. Measure the length each time.", "Treo một, rồi hai, rồi ba quả nặng. Mỗi lần đo chiều dài."],
+        ["When the mass is still, the elastic force equals the weight.", "Khi quả nặng đứng yên, lực đàn hồi bằng trọng lượng."],
+        ["Twice the force gives twice the extension.", "Lực gấp đôi thì độ dãn gấp đôi."]
+      ],
+      hoiGV: [
+        ["Why do we wait until the mass is still before we measure?", "Vì sao phải đợi quả nặng đứng yên mới đo?", "Only then F = P (chỉ khi đó lực đàn hồi bằng trọng lượng)."],
+        ["Why do we change cm into m to find F/Δl?", "Vì sao phải đổi cm ra m khi tính F/Δl?", "To get N/m, the SI unit (để có đơn vị N/m)."]
+      ],
+      lenh: [["Read the ruler at eye level.", "Đặt mắt ngang vạch thước khi đọc."], ["Record every result honestly.", "Ghi trung thực mọi kết quả."]],
+      tu: [["mass", "/mæs/", "quả nặng; khối lượng"], ["proportional", "/prəˈpɔːʃənl/", "tỉ lệ thuận"], ["at eye level", "/æt aɪ ˈlevl/", "ngang tầm mắt"]],
+      meo: "Theo PowerPoint của thầy: “Mô phỏng thí nghiệm” (l₀, l, Δl = l − l₀; treo 1, 2, 3 quả nặng; thảo luận mối liên hệ). Số liệu mẫu theo trang bài học vl10-b33 (50 g ↔ 1 cm, k = 50 N/m). Đáp ứng yêu cầu Phụ lục I “thiết kế phương án và tiến hành thí nghiệm”: cho nhóm tự đề xuất cách đo trước khi hiện các bước. Không có bộ thí nghiệm: dùng dây chun và túi đựng đồng xu."
+    },
+
+    /* ===== 13. Định luật Hooke ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tiết 2 · II. Lực đàn hồi. Định luật Hooke", en: "Period 2 · II. Elastic force. Hooke's law" },
+      tieu: { vi: "2. Định luật Hooke", en: "2. Hooke's law" },
+      khoi: [
+        { cot: [
+          [ { ghiNho: [
+              { vi: "**Định luật Hooke**: Trong giới hạn đàn hồi, độ lớn lực đàn hồi của lò xo tỉ lệ thuận với độ biến dạng của lò xo.", en: "**Hooke's law**: Within the elastic limit, the size of the elastic force of a spring is proportional to its deformation." },
+              { vi: "**F_đh = k·|Δl|**; k là **độ cứng** của lò xo (N/m), phụ thuộc hình dạng, kích thước và vật liệu.", en: "**F = k·|Δl|**; k is the **spring constant (stiffness)** in N/m. It depends on the shape, size and material of the spring." }
+            ] },
+            { ds: [
+              { vi: "Đoạn OA (trong giới hạn đàn hồi): đồ thị là đoạn thẳng qua gốc toạ độ – F_đh phụ thuộc tuyến tính vào Δl.", en: "Part OA (within the elastic limit): a straight line through the origin – F depends linearly on Δl." },
+              { vi: "Ngoài điểm A: vượt quá giới hạn đàn hồi – lực đàn hồi không còn tỉ lệ thuận với độ biến dạng.", en: "Beyond point A: past the elastic limit – the force is no longer proportional to the deformation." },
+              { vi: "Đồ thị càng dốc thì k càng lớn (lò xo càng cứng).", en: "The steeper the line, the bigger k (the stiffer the spring)." }
+            ] },
+            { hoi: {
+              cau: { vi: "Lò xo k = 80 N/m bị kéo bởi lực 4 N. Độ dãn là", en: "A spring with k = 80 N/m is pulled by a 4 N force. Its extension is" },
+              chon: [{ vi: "5 cm", en: "5 cm" }, { vi: "20 cm", en: "20 cm" }, { vi: "3,2 m", en: "3.2 m" }],
+              dung: 0,
+              giai: { vi: "|Δl| = F/k = 4/80 = 0,05 m = 5 cm.", en: "|Δl| = F/k = 4 ÷ 80 = 0.05 m = 5 cm." }
+            } } ],
+          [ { hinh: "../bai/hinh/vl10-b33-do-thi-hooke.svg", w: 520, h: 400, alt: "Đồ thị lực đàn hồi theo độ biến dạng: hai đường thẳng k = 100 N/m và k = 50 N/m; sau giới hạn đàn hồi đường cong (biến dạng dẻo)",
+              chu: { vi: "Đồ thị F_đh – Δl: đoạn thẳng trong giới hạn đàn hồi.", en: "F–Δl graph: a straight line within the elastic limit." } } ]
+        ] }
+      ],
+      giang: [
+        ["This is Hooke's law: F equals k times delta l.", "Đây là định luật Hooke: F bằng k nhân delta l."],
+        ["k is the spring constant. A stiff spring has a big k.", "k là độ cứng. Lò xo cứng có k lớn."],
+        ["The law only works within the elastic limit.", "Định luật chỉ đúng trong giới hạn đàn hồi."]
+      ],
+      hoiGV: [
+        ["Which spring in the graph is stiffer, (1) or (2)?", "Trên đồ thị, lò xo nào cứng hơn, (1) hay (2)?", "(1), k = 100 N/m – its line is steeper (dốc hơn)."],
+        ["Read the law aloud in English.", "Đọc to định luật bằng tiếng Anh.", "Within the elastic limit, the elastic force is proportional to the deformation."]
+      ],
+      lenh: [["Say the law after me.", "Nói theo thầy/cô nội dung định luật."]],
+      tu: [["spring constant", "/sprɪŋ ˈkɒnstənt/", "độ cứng lò xo"], ["stiffness", "/ˈstɪfnəs/", "độ cứng"], ["linear", "/ˈlɪniə(r)/", "tuyến tính"], ["slope", "/sləʊp/", "độ dốc"]],
+      meo: "Theo PowerPoint của thầy: “2. Định luật Hooke – quan sát đồ thị H33.3” (đoạn OA tuyến tính; ngoài OA vượt giới hạn đàn hồi) và phát biểu định luật, biểu thức F = k|Δl|, k phụ thuộc hình dạng, kích thước, vật liệu. Lưu ý: PowerPoint ghi “ngoài OA… lực đàn hồi không còn tỉ lệ thuận với độ cứng” – đã sửa thành “với độ biến dạng”. Hình dùng lại của trang bài học (thay cho H33.3)."
+    },
+
+    /* ===== 14. Ví dụ ===== */
+    {
+      phut: 4,
+      hd: { vi: "Tiết 2 · II. Lực đàn hồi. Định luật Hooke", en: "Period 2 · II. Elastic force. Hooke's law" },
+      tieu: { vi: "Ví dụ: Vật treo cân bằng ở đầu lò xo", en: "Examples: A mass hanging still on a spring" },
+      khoi: [
+        { cot: [
+          [ { p: { vi: "**Ví dụ 1.** Lò xo có l₀ = 20 cm, k = 100 N/m treo thẳng đứng. Móc vật 200 g; g = 10 m/s². Tính độ dãn và chiều dài lò xo.", en: "**Example 1.** A spring with l₀ = 20 cm and k = 100 N/m hangs vertically. A 200 g mass hangs on it; g = 10 m/s². Find the extension and the length." } },
+            { ds: [
+              { vi: "Cân bằng: k·|Δl| = m·g = 0,2 · 10 = 2 N.", en: "Balance: k·|Δl| = m·g = 0.2 × 10 = 2 N." },
+              { vi: "|Δl| = 2 / 100 = 0,02 m = **2 cm**; l = 20 + 2 = **22 cm**.", en: "|Δl| = 2 ÷ 100 = 0.02 m = **2 cm**; l = 20 + 2 = **22 cm**." }
+            ] } ],
+          [ { p: { vi: "**Ví dụ 2.** Móc vật 100 g, lò xo dài 31 cm; móc vật 300 g, lò xo dài 35 cm; g = 10 m/s². Tính k và l₀.", en: "**Example 2.** With 100 g the spring is 31 cm long; with 300 g it is 35 cm long; g = 10 m/s². Find k and l₀." } },
+            { ds: [
+              { vi: "k·(l₂ − l₁) = (m₂ − m₁)·g → k = (0,3 − 0,1)·10 / (0,35 − 0,31) = 2 / 0,04 = **50 N/m**.", en: "k·(l₂ − l₁) = (m₂ − m₁)·g → k = (0.3 − 0.1) × 10 ÷ (0.35 − 0.31) = 2 ÷ 0.04 = **50 N/m**." },
+              { vi: "Với 100 g: Δl₁ = 1 / 50 = 0,02 m = 2 cm → l₀ = 31 − 2 = **29 cm**.", en: "With 100 g: Δl₁ = 1 ÷ 50 = 0.02 m = 2 cm → l₀ = 31 − 2 = **29 cm**." }
+            ] } ]
+        ] }
+      ],
+      giang: [
+        ["When the mass is still, the elastic force balances the weight: k delta l equals m g.", "Khi vật đứng yên, lực đàn hồi cân bằng trọng lực: k nhân delta l bằng m g."],
+        ["In example two, subtract the two equations to remove l nought.", "Ở ví dụ 2, trừ hai phương trình để khử l không."]
+      ],
+      hoiGV: [["In example 1, what is the length with a 400 g mass?", "Ở ví dụ 1, treo vật 400 g thì lò xo dài bao nhiêu?", "|Δl| = 4/100 = 4 cm → l = 24 cm."]],
+      lenh: [["Solve example 2 in pairs, then check.", "Giải ví dụ 2 theo cặp rồi đối chiếu."]],
+      tu: [["equilibrium", "/ˌiːkwɪˈlɪbriəm/", "trạng thái cân bằng"], ["subtract", "/səbˈtrækt/", "trừ"]],
+      meo: "Ví dụ 1 và 2 lấy từ trang bài học vl10-b33 (Ví dụ 1, Ví dụ 2), giúp học sinh “tính toán lực đàn hồi, độ cứng, độ biến dạng” theo Phụ lục I. Đã tính lại: 2/100 = 0,02 m; k = 2/0,04 = 50 N/m; l₀ = 29 cm; 400 g → 24 cm."
+    },
+
+    /* ===== 15. Luyện tập đồ thị 3 lò xo ===== */
+    {
+      phut: 3,
+      hd: { vi: "Luyện tập · Practice", en: "Practice" },
+      tieu: { vi: "Luyện tập: Đồ thị của ba lò xo A, B, C", en: "Practice: Graphs of three springs A, B, C" },
+      khoi: [
+        { cot: [
+          [ { hinh: "vl10-bai33/do-thi-3-lo-xo.svg", w: 560, h: 440, alt: "Đồ thị lực theo độ dãn của ba lò xo: C là đường thẳng dốc nhất, B đường thẳng dốc vừa, A là đường cong thấp nhất",
+              chu: { vi: "Đồ thị lực tác dụng vào đầu dưới lò xo theo độ dãn (vẽ lại).", en: "Force on the lower end of each spring against its extension (redrawn)." } } ],
+          [ { ds: [
+              { vi: "a) Lò xo nào có độ cứng nhỏ nhất? → **A** (đồ thị thoải nhất).", en: "a) Which spring has the smallest spring constant? → **A** (the least steep graph)." },
+              { vi: "b) Lò xo nào có độ cứng lớn nhất? → **C** (đồ thị dốc nhất).", en: "b) Which spring has the biggest spring constant? → **C** (the steepest graph)." },
+              { vi: "c) Lò xo nào không tuân theo định luật Hooke? → **A** (đồ thị không phải đường thẳng).", en: "c) Which spring does not obey Hooke's law? → **A** (its graph is not a straight line)." }
+            ], so: true },
+            { hoi: {
+              cau: { vi: "Từ đồ thị, độ cứng của lò xo B là", en: "From the graph, the spring constant of B is" },
+              chon: [{ vi: "1 N/m", en: "1 N/m" }, { vi: "100 N/m", en: "100 N/m" }, { vi: "150 N/m", en: "150 N/m" }],
+              dung: 1,
+              giai: { vi: "B: F = 6 N khi Δl = 6 cm = 0,06 m → k = 6 / 0,06 = 100 N/m (C: 6 / 0,04 = 150 N/m).", en: "B: F = 6 N at Δl = 6 cm = 0.06 m → k = 6 ÷ 0.06 = 100 N/m (C: 6 ÷ 0.04 = 150 N/m)." }
+            } } ]
+        ] }
+      ],
+      giang: [
+        ["On a force–extension graph, a steeper line means a stiffer spring.", "Trên đồ thị lực – độ dãn, đường càng dốc thì lò xo càng cứng."],
+        ["A curved graph means the spring does not obey Hooke's law.", "Đồ thị cong nghĩa là lò xo không tuân theo định luật Hooke."]
+      ],
+      hoiGV: [["If the axes were swapped (Δl up, F across), which line would be the stiffest?", "Nếu đổi trục (Δl trục đứng, F trục ngang) thì đường nào ứng với lò xo cứng nhất?", "The least steep one (đường thoải nhất) – always read the axes first."]],
+      lenh: [["Read the axes first.", "Đọc tên các trục trước."]],
+      tu: [["graph", "/ɡræf/", "đồ thị"], ["steep", "/stiːp/", "dốc"], ["obey", "/əˈbeɪ/", "tuân theo"]],
+      meo: "Theo PowerPoint của thầy, slide “Luyện tập” (đồ thị 3 lò xo A, B, C). Đồ thị bị mất khi đọc nên vẽ lại khớp kết luận PowerPoint (C cứng nhất, A mềm nhất, A không tuân theo Hooke); đáp án PowerPoint ghi lệch thứ tự a/b – ở đây đã sắp đúng câu hỏi. Thầy/cô đối chiếu với hình gốc."
+    },
+
+    /* ===== 16. Ứng dụng, vận dụng câu 1 ===== */
+    {
+      phut: 3,
+      hd: { vi: "Luyện tập · Practice", en: "Practice" },
+      tieu: { vi: "Ứng dụng lực đàn hồi của lò xo", en: "Uses of the elastic force of springs" },
+      khoi: [
+        { ds: [
+          { vi: "**Lực kế, cân đồng hồ:** độ dãn của lò xo tỉ lệ với lực cần đo.", en: "**Force meters and spring scales:** the extension is proportional to the force we measure." },
+          { vi: "**Bộ phận giảm xóc** (xe máy, ô tô): lò xo bị nén, hấp thụ va đập khi đi qua ổ gà.", en: "**Shock absorbers** (motorbikes, cars): the spring is compressed and absorbs bumps on the road." },
+          { vi: "**Kìm, kẹp, dụng cụ thể thao, cây lau nhà có lò xo**: lực đàn hồi đưa dụng cụ về vị trí cũ.", en: "**Pliers, clips, sports equipment, mops with springs**: the elastic force brings the tool back to its first position." }
+        ] },
+        { hoi: {
+          cau: { vi: "Vận dụng câu 1: Treo vật vào đầu một lực kế lò xo. Khi vật cân bằng, lực kế chỉ 2 N. Điều này có nghĩa là", en: "Question 1: An object hangs on a spring force meter. When it is still, the meter reads 2 N. This means" },
+          chon: [
+            { vi: "khối lượng của vật bằng 2 g", en: "the mass of the object is 2 g" },
+            { vi: "lực đàn hồi của lò xo bằng 2 N", en: "the elastic force of the spring is 2 N" },
+            { vi: "khối lượng của vật bằng 1 g", en: "the mass of the object is 1 g" },
+            { vi: "lực nén của lò xo bằng 2 N", en: "the spring pushes with a 2 N force" }
+          ],
+          dung: 1,
+          giai: { vi: "Lực kế chỉ độ lớn lực đàn hồi của lò xo (bằng trọng lượng vật khi cân bằng). Lò xo bị kéo, không bị nén; vật có khối lượng ≈ 0,2 kg (g = 10 m/s²), không phải 2 g.", en: "The meter shows the elastic force of the spring (equal to the weight when the object is still). The spring is stretched, not compressed; the mass is about 0.2 kg (g = 10 m/s²), not 2 g." }
+        } }
+      ],
+      giang: [
+        ["Springs are everywhere: in force meters, scales and shock absorbers.", "Lò xo ở khắp nơi: trong lực kế, cân, bộ giảm xóc."],
+        ["A force meter reads the elastic force of its spring.", "Lực kế chỉ lực đàn hồi của lò xo trong nó."]
+      ],
+      hoiGV: [["Why does a motorbike need shock absorbers?", "Vì sao xe máy cần bộ giảm xóc?", "To make the ride smooth and protect the bike (êm, bảo vệ xe và người)."]],
+      lenh: [["Name one more use of springs.", "Kể thêm một ứng dụng của lò xo."]],
+      tu: [["spring scale", "/sprɪŋ skeɪl/", "cân lò xo"], ["pliers", "/ˈplaɪəz/", "cái kìm"], ["absorb", "/əbˈzɔːb/", "hấp thụ"]],
+      meo: "Theo PowerPoint của thầy: slide “Luyện tập – ứng dụng của lực đàn hồi” (lực kế, cân đồng hồ, giảm xóc, kềm, dụng cụ thể thao, xô lau nhà) và “Vận dụng câu 1” (đáp án B: lực đàn hồi của lò xo bằng 2 N)."
+    },
+
+    /* ===== 17. Năng lực số ===== */
+    {
+      phut: 5,
+      hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
+      tieu: { vi: "Hoạt động: Tìm độ cứng lò xo bằng bảng tính", en: "Activity: Find the spring constant with a spreadsheet" },
+      khoi: [
+        { cot: [
+          [ { ds: [
+              { vi: "Nhập số liệu đo được: cột A khối lượng m (kg), cột B độ dãn Δl (m). Cột C lực F = m·g: `=A2*9.8`; cột D: `=C2/B2`. **[1.3.NC1a]**", en: "Type your data: column A mass m (kg), column B extension Δl (m). Column C force F = m·g: `=A2*9.8`; column D: `=C2/B2`. **[1.3.NC1a]**" },
+              { vi: "Vẽ biểu đồ phân tán F theo Δl, thêm đường xu hướng tuyến tính đi qua gốc; hệ số góc = k. Hoặc `=SLOPE(C2:C5,B2:B5)`.", en: "Draw a scatter chart of F against Δl and add a linear trendline through the origin; its slope is k. Or use `=SLOPE(C2:C5,B2:B5)`." },
+              { vi: "Gặp sự cố? Lực kế bị kẹt → gõ nhẹ, chỉnh vạch 0 trước khi đo; lò xo dãn quá giới hạn (không co lại như cũ) → loại số liệu đó, thay lò xo, treo vật nhẹ hơn. **[5.1.NC1a]**", en: "Problems? A stuck force meter → tap it gently and set it to zero first. An over-stretched spring (it does not go back) → remove that data, change the spring, use lighter masses. **[5.1.NC1a]**" },
+              { vi: "Nhóm làm slide/báo cáo số: ảnh thí nghiệm, bảng, đồ thị, mô hình minh hoạ các loại biến dạng (cầu, giảm xóc, nệm lò xo). **[3.1.NC1a]**", en: "Each group makes slides or a digital report: photos of the experiment, the table, the graph, and models of deformation (bridges, shock absorbers, mattresses). **[3.1.NC1a]**" }
+            ], so: true } ],
+          [ { bang: {
+              dau: [{ vi: "m (kg)", en: "m (kg)" }, { vi: "Δl (m)", en: "Δl (m)" }, { vi: "F (N)", en: "F (N)" }, { vi: "F/Δl (N/m)", en: "F/Δl (N/m)" }],
+              hang: [
+                [{ vi: "0,05", en: "0.05" }, { vi: "0,010", en: "0.010" }, { vi: "0,49", en: "0.49" }, { vi: "49", en: "49" }],
+                [{ vi: "0,10", en: "0.10" }, { vi: "0,019", en: "0.019" }, { vi: "0,98", en: "0.98" }, { vi: "51,6", en: "51.6" }],
+                [{ vi: "0,15", en: "0.15" }, { vi: "0,030", en: "0.030" }, { vi: "1,47", en: "1.47" }, { vi: "49", en: "49" }],
+                [{ vi: "0,20", en: "0.20" }, { vi: "0,040", en: "0.040" }, { vi: "1,96", en: "1.96" }, { vi: "49", en: "49" }]
+              ]
+            } },
+            { p: { vi: "Số liệu minh hoạ (g = 9,8 m/s²) → k trung bình ≈ **49,6 N/m**. Hàng 2 lệch một chút do sai số đọc thước.", en: "Sample data (g = 9.8 m/s²) → average k ≈ **49.6 N/m**. Row 2 is a little different because of reading errors." } } ]
+        ] }
+      ],
+      giang: [
+        ["Type your data into a spreadsheet. The computer finds F and F over delta l.", "Nhập số liệu vào bảng tính. Máy tính tính F và F chia delta l."],
+        ["The slope of the trendline is the spring constant.", "Hệ số góc của đường xu hướng là độ cứng lò xo."],
+        ["If a spring is over-stretched, its data is not reliable.", "Nếu lò xo bị dãn quá giới hạn, số liệu của nó không đáng tin."]
+      ],
+      hoiGV: [
+        ["Why is row 2 a little different?", "Vì sao hàng 2 hơi lệch?", "Reading errors (sai số khi đọc thước) – keep it, but note it."],
+        ["Should you change a strange result so that the table looks nice?", "Có nên sửa số liệu lạ cho bảng đẹp không?", "No – be honest; repeat the measurement (không, phải trung thực, đo lại)."]
+      ],
+      lenh: [["Save your file with your group's name.", "Lưu tệp bằng tên nhóm."]],
+      tu: [["trendline", "/ˈtrendlaɪn/", "đường xu hướng"], ["scatter chart", "/ˈskætə tʃɑːt/", "biểu đồ phân tán"], ["average", "/ˈævərɪdʒ/", "trung bình"], ["error", "/ˈerə(r)/", "sai số"]],
+      meo: "Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1a: tổ chức, lưu trữ dữ liệu, tính độ cứng trên bảng tính; 5.1.NC1a: sự cố lực kế bị kẹt, lò xo dãn quá giới hạn; 3.1.NC1a: slide/báo cáo số về mô hình biến dạng) và phẩm chất trung thực khi ghi số liệu. Số liệu minh hoạ đã tính lại: 0,49/0,010 = 49; 0,98/0,019 = 51,58; 1,47/0,030 = 49; 1,96/0,040 = 49; trung bình 49,6 N/m. Máy cài tiếng Việt dùng dấu ; và dấu phẩy thập phân trong công thức (=A2*9,8). Không có máy tính: tính bằng máy tính cầm tay, vẽ đồ thị trên giấy kẻ ô. Báo cáo số giao về nhà."
+    },
+
+    /* ===== 18. AI giám sát công trình ===== */
+    {
+      phut: 4,
+      hd: { vi: "Tích hợp AI · AI", en: "AI" },
+      tieu: { vi: "AI và cảm biến giám sát biến dạng công trình", en: "AI and sensors watch the deformation of structures" },
+      khoi: [
+        { hinh: "vl10-bai33/he-thong-canh-bao.svg", w: 800, h: 330, alt: "Sơ đồ khối: cảm biến biến dạng, dữ liệu, mô hình AI so với giới hạn đàn hồi, cảnh báo; kĩ sư kiểm tra",
+          chu: { vi: "Phương án hệ thống AI cảnh báo khi dầm cầu, cột nhà biến dạng gần giới hạn đàn hồi. **[NLd]**", en: "A plan for an AI system that warns when a bridge beam or pillar deforms close to its elastic limit. **[NLd]**" } },
+        { cot: [
+          [ { ds: [
+              { vi: "Ví dụ ngưỡng (minh hoạ): đặt mức cảnh báo vàng ở 60 %, mức đỏ ở 80 % độ biến dạng ứng với giới hạn đàn hồi của dầm.", en: "Example thresholds (illustrative): a yellow warning at 60 % and a red warning at 80 % of the deformation at the beam's elastic limit." },
+              { vi: "AI còn học từ dữ liệu nhiều năm để phát hiện dấu hiệu bất thường (biến dạng tăng dần dù tải không đổi).", en: "AI also learns from years of data to spot strange signs (deformation slowly growing while the load stays the same)." }
+            ] } ],
+          [ { hoi: {
+              cau: { vi: "Một công cụ AI dự báo “dầm cầu còn dùng được 50 năm” nhưng chỉ học từ dữ liệu mô phỏng 2 năm. Em đánh giá thế nào? **[NLc]**", en: "An AI tool says “this beam will last 50 more years”, but it learnt from only 2 years of simulated data. What do you think? **[NLc]**" },
+              chon: [
+                { vi: "Chưa đáng tin: cần kiểm chứng bằng dữ liệu đo thật, kĩ sư kiểm tra định kì", en: "Not reliable yet: check it with real measurements and regular inspections by engineers" },
+                { vi: "Tin hoàn toàn vì AI tính rất nhanh", en: "Trust it fully because AI calculates very fast" }
+              ],
+              dung: 0,
+              giai: { vi: "Dự báo dài hạn từ ít dữ liệu mô phỏng có thể sai; AI hỗ trợ, con người kiểm tra và quyết định.", en: "A long-term forecast from little simulated data can be wrong. AI helps, but people check and decide." }
+            } } ]
+        ] }
+      ],
+      giang: [
+        ["Big bridges have strain sensors. They measure tiny deformations every second.", "Cầu lớn có cảm biến biến dạng. Chúng đo những biến dạng rất nhỏ mỗi giây."],
+        ["An AI model compares the data with the elastic limit and sends a warning.", "Mô hình AI so sánh dữ liệu với giới hạn đàn hồi và gửi cảnh báo."],
+        ["But engineers must always check the warning.", "Nhưng kĩ sư luôn phải kiểm tra cảnh báo."]
+      ],
+      hoiGV: [
+        ["Why do we warn before the elastic limit, not at it?", "Vì sao cảnh báo trước khi đạt giới hạn đàn hồi, không phải đúng lúc đạt?", "To have time to act safely (để còn thời gian xử lí an toàn)."],
+        ["What could go wrong with the sensors?", "Cảm biến có thể gặp sự cố gì?", "Broken, wet, no power, wrong readings (hỏng, ướt, mất điện, đo sai)."]
+      ],
+      lenh: [["In groups, draw your own warning system in four boxes.", "Theo nhóm, vẽ hệ thống cảnh báo của nhóm em bằng bốn ô."]],
+      tu: [["strain gauge", "/streɪn ɡeɪdʒ/", "cảm biến đo biến dạng"], ["threshold", "/ˈθreʃhəʊld/", "ngưỡng"], ["warning", "/ˈwɔːnɪŋ/", "cảnh báo"], ["inspection", "/ɪnˈspekʃn/", "kiểm tra định kì"]],
+      meo: "Theo mục tiêu tích hợp AI (vai trò của AI trong giám sát an toàn công trình qua cảm biến biến dạng thông minh) và khung 3439: NLd (đề xuất phương án đơn giản hệ thống AI cảnh báo khi biến dạng vượt giới hạn đàn hồi – sơ đồ 4 khối), NLc (đánh giá hiệu quả công cụ AI dự báo tuổi thọ vật liệu). Các ngưỡng 60 %, 80 % là số liệu minh hoạ, không phải quy chuẩn. Không cần mạng."
+    },
+
+    /* ===== 19. Vận dụng câu 2, 3 ===== */
+    {
+      phut: 4,
+      hd: { vi: "Vận dụng · Apply", en: "Apply" },
+      tieu: { vi: "Vận dụng: Cân lò xo", en: "Apply: Spring scales" },
+      khoi: [
+        { cot: [
+          [ { p: { vi: "**Câu 2.** Treo vật 1 kg vào một cân lò xo thì lò xo dài 10 cm; treo vật 0,5 kg thì lò xo dài 9 cm. Treo vật 200 g thì lò xo dài bao nhiêu?", en: "**Question 2.** With a 1 kg mass, the spring of a scale is 10 cm long; with 0.5 kg it is 9 cm long. How long is it with a 200 g mass?" } },
+            { ds: [
+              { vi: "Chênh lệch: 1 − 0,5 = 0,5 kg ↔ 10 − 9 = 1 cm → cứ 0,5 kg làm lò xo dãn 1 cm.", en: "Difference: 1 − 0.5 = 0.5 kg ↔ 10 − 9 = 1 cm → each 0.5 kg stretches the spring by 1 cm." },
+              { vi: "Chiều dài tự nhiên: l₀ = 9 − 1 = 8 cm.", en: "Natural length: l₀ = 9 − 1 = 8 cm." },
+              { vi: "Độ dãn tỉ lệ với khối lượng: 200 g → Δl = 0,2 / 0,5 · 1 = 0,4 cm → l = 8 + 0,4 = **8,4 cm**.", en: "The extension is proportional to the mass: 200 g → Δl = 0.2 ÷ 0.5 × 1 = 0.4 cm → l = 8 + 0.4 = **8.4 cm**." }
+            ] } ],
+          [ { p: { vi: "**Câu 3.** Lò xo treo thẳng đứng, chiều dài tự nhiên 20 cm. Điền chiều dài l vào các ô trống:", en: "**Question 3.** A hanging spring has a natural length of 20 cm. Fill in the missing lengths:" } },
+            { bang: {
+              dau: [{ vi: "m (g)", en: "m (g)" }, { vi: "20", en: "20" }, { vi: "40", en: "40" }, { vi: "50", en: "50" }, { vi: "60", en: "60" }],
+              hang: [
+                [{ vi: "l (cm)", en: "l (cm)" }, { vi: "22", en: "22" }, { vi: "**24**", en: "**24**" }, { vi: "25", en: "25" }, { vi: "**26**", en: "**26**" }]
+              ]
+            } },
+            { p: { vi: "20 g làm lò xo dãn 22 − 20 = 2 cm → mỗi 10 g dãn 1 cm: 40 g → Δl = 4 cm, l = 24 cm; 60 g → Δl = 6 cm, l = 26 cm (kiểm tra: 50 g → 25 cm ✔).", en: "20 g stretches it 22 − 20 = 2 cm → 1 cm for every 10 g: 40 g → Δl = 4 cm, l = 24 cm; 60 g → Δl = 6 cm, l = 26 cm (check: 50 g → 25 cm ✔)." } } ]
+        ] }
+      ],
+      giang: [
+        ["The extension is proportional to the mass. Use this idea, not the total length.", "Độ dãn tỉ lệ với khối lượng. Dùng ý này, không dùng tổng chiều dài."],
+        ["First find the natural length. Then add the extension.", "Trước hết tìm chiều dài tự nhiên. Sau đó cộng độ dãn."]
+      ],
+      hoiGV: [["Is the length proportional to the mass?", "Chiều dài lò xo có tỉ lệ thuận với khối lượng không?", "No – only the extension is (không, chỉ độ dãn tỉ lệ)."]],
+      lenh: [["Do question 2 alone, then compare with your partner.", "Tự làm câu 2, rồi so với bạn."]],
+      tu: [["natural length", "/ˈnætʃrəl leŋθ/", "chiều dài tự nhiên"], ["difference", "/ˈdɪfrəns/", "hiệu, chênh lệch"]],
+      meo: "Theo PowerPoint của thầy, “Vận dụng câu 2” (lời giải PowerPoint: l₀ = 8 cm, 200 g → 8,4 cm) và “Câu 3” (bảng bị lệch khi đọc, đã dựng lại: l₀ = 20 cm; 20 g → 22 cm, 50 g → 25 cm; điền 40 g → 24 cm, 60 g → 26 cm). Đã tính lại cả hai."
+    },
+
+    /* ---- Thêm: vận dụng câu 4 ---- */
+    {
+      them: true, phut: 3,
+      hd: { vi: "Vận dụng · Apply", en: "Apply" },
+      tieu: { vi: "Vận dụng câu 4: Lò xo treo và lò xo đỡ vật", en: "Question 4: A spring holding a mass below or above" },
+      khoi: [
+        { p: { vi: "Một lò xo đặt thẳng đứng, gắn vật nặng 200 g. Khi vật treo ở dưới thì lò xo dài 17 cm; khi vật đặt ở trên thì lò xo dài 13 cm. Lấy g = 10 m/s², bỏ qua khối lượng móc treo, giá đỡ. Tìm chiều dài tự nhiên của lò xo.", en: "A vertical spring holds a 200 g mass. When the mass hangs below, the spring is 17 cm long; when the mass sits on top, it is 13 cm long. Take g = 10 m/s² and ignore the hook and the holder. Find the natural length." } },
+        { ds: [
+          { vi: "Treo ở dưới (lò xo dãn): k·(17 − l₀) = m·g = 2 N.", en: "Hanging below (stretched): k·(17 − l₀) = m·g = 2 N." },
+          { vi: "Đặt ở trên (lò xo nén): k·(l₀ − 13) = m·g = 2 N.", en: "Sitting on top (compressed): k·(l₀ − 13) = m·g = 2 N." },
+          { vi: "→ 17 − l₀ = l₀ − 13 → **l₀ = 15 cm**; k = 2 / 0,02 = 100 N/m.", en: "→ 17 − l₀ = l₀ − 13 → **l₀ = 15 cm**; k = 2 ÷ 0.02 = 100 N/m." }
+        ], so: true }
+      ],
+      giang: [
+        ["Below, the spring is stretched. On top, it is compressed. The force is the same: two newtons.", "Treo dưới, lò xo bị dãn. Đặt trên, lò xo bị nén. Lực như nhau: 2 N."],
+        ["So the extension equals the compression. The natural length is in the middle: fifteen centimetres.", "Vậy độ dãn bằng độ nén. Chiều dài tự nhiên ở giữa: 15 cm."]
+      ],
+      hoiGV: [["Why is l₀ exactly halfway between 13 cm and 17 cm?", "Vì sao l₀ nằm đúng giữa 13 cm và 17 cm?", "Same force → same |Δl| (cùng lực nên cùng độ biến dạng)."]],
+      lenh: [["Try it at home if you have not finished.", "Chưa xong thì làm tiếp ở nhà."]],
+      tu: [["below", "/bɪˈləʊ/", "ở dưới"], ["on top", "/ɒn tɒp/", "ở trên"]],
+      meo: "Theo PowerPoint của thầy, “Vận dụng câu 4” (lời giải trong PowerPoint bị mất, đã giải lại: l₀ = 15 cm, k = 100 N/m). Phần thêm – giao về nhà nếu thiếu giờ."
+    },
+
+    /* ===== 21. Hộp quà bí mật ===== */
+    {
+      phut: 5,
+      hd: { vi: "Luyện tập · Practice", en: "Practice" },
+      tieu: { vi: "Trò chơi: Hộp quà bí mật", en: "Game: Mystery boxes" },
+      khoi: [
+        { troChoi: {
+          loai: "hopQua",
+          o: [
+            { cau: { vi: "Treo vật 500 g vào lò xo thì lò xo dãn 5 cm; g = 10 m/s². Độ cứng của lò xo là", en: "A 500 g mass stretches a spring by 5 cm; g = 10 m/s². The spring constant is" },
+              chon: ["100 N/m", "10 N/m", "25 N/m", "1 000 N/m / 1000 N/m"], dung: 0,
+              dap: { vi: "k = mg/|Δl| = 5 / 0,05 = 100 N/m.", en: "k = mg/|Δl| = 5 ÷ 0.05 = 100 N/m." } },
+            { cau: { vi: "Lò xo l₀ = 20 cm, k = 100 N/m, treo vật 300 g; g = 10 m/s². Chiều dài lò xo là", en: "A spring with l₀ = 20 cm and k = 100 N/m holds a 300 g mass; g = 10 m/s². Its length is" },
+              chon: ["23 cm", "17 cm", "50 cm", "20,3 cm / 20.3 cm"], dung: 0,
+              dap: { vi: "|Δl| = 3/100 = 0,03 m = 3 cm → l = 23 cm.", en: "|Δl| = 3 ÷ 100 = 0.03 m = 3 cm → l = 23 cm." } },
+            { cau: { vi: "Vật nào bị biến dạng nén?", en: "Which one is under compression?" },
+              chon: ["dây chun buộc tóc / a hair tie", "cột nhà / a pillar", "dây cáp cần cẩu / a crane cable", "dây cung / a bowstring"], dung: 1,
+              dap: { vi: "Cột nhà đỡ tải trọng, bị ép ngắn lại.", en: "A pillar holds up a load and is squeezed shorter." } },
+            { qua: { vi: "Hộp may mắn! Đội em được +2 điểm mà không cần trả lời.", en: "Lucky box! Your team gets two points without answering." } },
+            { cau: { vi: "Đọc to bằng tiếng Anh: F = k·|Δl|", en: "Read aloud in English: F = k·|Δl|" },
+              dap: { vi: "“The elastic force equals k times the size of the deformation (delta l).”", en: "“The elastic force equals k times the size of the deformation (delta l).”" } },
+            { cau: { vi: "Hai lò xo k₁ = 100 N/m và k₂ = 50 N/m cùng bị kéo bởi lực 2 N. Lò xo nào dãn nhiều hơn, dãn bao nhiêu?", en: "Two springs, k₁ = 100 N/m and k₂ = 50 N/m, are both pulled by 2 N. Which stretches more, and by how much?" },
+              dap: { vi: "Lò xo 2: Δl₂ = 2/50 = 0,04 m = 4 cm (lò xo 1 chỉ dãn 2 cm).", en: "Spring 2: Δl₂ = 2 ÷ 50 = 0.04 m = 4 cm (spring 1 stretches only 2 cm)." } },
+            { cau: { vi: "Vì sao không nên treo vật quá nặng vào lực kế?", en: "Why should you not hang a very heavy object on a force meter?" },
+              dap: { vi: "Lực vượt giới hạn đàn hồi, lò xo không co lại như cũ, không còn tuân theo định luật Hooke → lực kế đo sai.", en: "The force goes past the elastic limit, the spring does not go back and no longer obeys Hooke's law → the meter reads wrongly." } },
+            { cau: { vi: "Lò xo đang bị kéo dãn. Lực đàn hồi lên vật ở đầu lò xo hướng thế nào?", en: "A spring is stretched. Which way does its elastic force on the object at its end point?" },
+              chon: ["ra ngoài / outwards", "vào trong, về phía lò xo / inwards, towards the spring", "vuông góc trục / at right angles to the axis"], dung: 1,
+              dap: { vi: "Ngược chiều biến dạng: lò xo bị kéo thì kéo vật vào trong.", en: "Opposite to the deformation: a stretched spring pulls the object inwards." } }
+          ]
+        } }
+      ],
+      giang: [
+        ["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."],
+        ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
+      ],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      lenh: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."], ["Can you say it in English?", "Em nói bằng tiếng Anh được không?"]],
+      tu: [["mystery box", "/ˈmɪstəri bɒks/", "hộp quà bí mật"], ["lucky", "/ˈlʌki/", "may mắn"]],
+      meo: "Các hộp lấy từ câu tự kiểm tra và Ví dụ 3 của trang bài học vl10-b33, ôn các ý chính của bài. Đã tính lại mọi đáp số. Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
+    },
+
+    /* ===== 22. Vận dụng thực tế ===== */
+    {
+      phut: 2,
+      hd: { vi: "Vận dụng · Real life", en: "Real life" },
+      tieu: { vi: "Biến dạng quanh ta: giảm xóc, đệm lò xo, công trình", en: "Deformation around us: shock absorbers, mattresses, buildings" },
+      khoi: [
+        { ds: [
+          { vi: "**Giảm xóc xe máy:** đi qua ổ gà, lò xo bị nén, lực đàn hồi đẩy xe trở lại; bộ phận giảm chấn làm dập tắt dao động → xe êm.", en: "**Motorbike shock absorbers:** over a bump, the spring is compressed and its elastic force pushes back; a damper stops the bouncing → a smooth ride." },
+          { vi: "**Đệm lò xo:** nhiều lò xo nhỏ chia đều trọng lượng cơ thể, mỗi lò xo chỉ bị nén ít.", en: "**Spring mattresses:** many small springs share your weight, so each one is compressed only a little." },
+          { vi: "**Kết cấu xây dựng:** dầm, cột phải luôn làm việc trong giới hạn đàn hồi; không chất tải quá mức cho phép lên sàn, cầu.", en: "**Buildings and bridges:** beams and pillars must always stay within the elastic limit; never overload floors or bridges." }
+        ] },
+        { hoi: {
+          cau: { vi: "Vì sao cầu có biển báo tải trọng tối đa (ví dụ 10 tấn)?", en: "Why do bridges have a maximum load sign (for example 10 tonnes)?" },
+          chon: [{ vi: "Để dầm cầu không bị biến dạng vượt giới hạn đàn hồi", en: "So that the beams do not deform past their elastic limit" }, { vi: "Để xe chạy nhanh hơn", en: "So that cars go faster" }],
+          dung: 0,
+          giai: { vi: "Quá tải → biến dạng vượt giới hạn đàn hồi → cầu hư hỏng vĩnh viễn, có thể sập.", en: "Overload → deformation past the elastic limit → permanent damage, the bridge may collapse." }
+        } }
+      ],
+      giang: [
+        ["When you ride over a bump, the shock absorber is compressed and then pushes back.", "Khi đi qua ổ gà, giảm xóc bị nén rồi đẩy trở lại."],
+        ["Bridges have load limits to stay within the elastic limit.", "Cầu có giới hạn tải trọng để luôn trong giới hạn đàn hồi."]
+      ],
+      hoiGV: [["What can happen if a truck is too heavy for a small bridge?", "Xe tải quá nặng đi qua cầu nhỏ thì có thể xảy ra gì?", "The bridge is permanently damaged or collapses (cầu hỏng, sập)."]],
+      lenh: [["Look for a load limit sign on your way home.", "Trên đường về, tìm một biển báo tải trọng."]],
+      tu: [["damper", "/ˈdæmpə(r)/", "bộ giảm chấn"], ["overload", "/ˌəʊvəˈləʊd/", "quá tải"], ["collapse", "/kəˈlæps/", "sập, đổ"]],
+      meo: "Liên hệ thực tế theo Phụ lục I (phẩm chất: “liên hệ các loại biến dạng với hoạt động của giảm xóc xe máy, đệm lò xo, các kết cấu trong xây dựng”). Câu “giải thích giảm xóc xe máy” cũng là nhiệm vụ về nhà trong PowerPoint."
+    },
+
+    /* ===== 23. Ghép thẻ ===== */
+    {
+      phut: 2,
+      hd: { vi: "Củng cố · Review", en: "Review" },
+      tieu: { vi: "Củng cố: Ghép thuật ngữ Anh – Việt", en: "Review: Match the words" },
+      khoi: [
+        { p: { vi: "Chọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.", en: "Choose an English word, then choose its Vietnamese meaning." } },
+        { troChoi: {
+          loai: "ghepThe",
+          cap: [
+            ["deformation", "sự biến dạng"],
+            ["elastic deformation", "biến dạng đàn hồi"],
+            ["elastic limit", "giới hạn đàn hồi"],
+            ["compression", "biến dạng nén"],
+            ["stretching (tension)", "biến dạng kéo"],
+            ["elastic force", "lực đàn hồi"],
+            ["spring constant", "độ cứng lò xo"],
+            ["natural length", "chiều dài tự nhiên"]
+          ]
+        } }
+      ],
+      giang: [
+        ["Let's review the new words. Come to the board and match the cards.", "Cùng ôn lại từ mới. Em lên bảng ghép các thẻ."],
+        ["Read the English word aloud before you match it.", "Đọc to từ tiếng Anh trước khi ghép."]
+      ],
+      hoiGV: [["What is the unit of the spring constant?", "Đơn vị của độ cứng là gì?", "Newtons per metre, N/m (niutơn trên mét)."]],
+      lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
+      tu: [["match", "/mætʃ/", "ghép"], ["card", "/kɑːd/", "thẻ"]],
+      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+    },
+
+    /* ===== 24. Ghi nhớ và nhiệm vụ về nhà ===== */
+    {
+      phut: 2,
+      hd: { vi: "Tổng kết · Summary", en: "Summary" },
+      tieu: { vi: "Nội dung ghi nhớ – Nhiệm vụ về nhà", en: "Key points – Homework" },
+      khoi: [
+        { ghiNho: [
+          { vi: "Biến dạng đàn hồi: thôi lực, vật trở lại hình dạng, kích thước ban đầu; giới hạn đàn hồi. Biến dạng kéo (dài thêm), biến dạng nén (ngắn lại); Δl = l − l₀.", en: "Elastic deformation: the object goes back when the force is removed; the elastic limit. Stretching (longer), compression (shorter); Δl = l − l₀." },
+          { vi: "Lực đàn hồi của lò xo chống lại nguyên nhân làm nó biến dạng, có xu hướng đưa nó về hình dạng và kích thước ban đầu.", en: "The elastic force of a spring opposes the cause of its deformation and tends to bring it back to its first shape and size." },
+          { vi: "Định luật Hooke: trong giới hạn đàn hồi, độ lớn lực đàn hồi của lò xo tỉ lệ thuận với độ biến dạng: **F_đh = k·|Δl|**. Vật treo cân bằng: k·|Δl| = m·g.", en: "Hooke's law: within the elastic limit, the elastic force is proportional to the deformation: **F = k·|Δl|**. A hanging mass at rest: k·|Δl| = m·g." }
+        ] },
+        { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
+        { ds: [
+          { vi: "Giải thích nguyên tắc hoạt động của bộ phận giảm xóc trên xe máy.", en: "Explain how a motorbike shock absorber works." },
+          { vi: "Hoàn thành bài tập trong SGK, SBT; vận dụng câu 4 (nếu chưa làm); nộp tệp bảng tính và slide/báo cáo số của nhóm (slide 17).", en: "Do the exercises in the textbook and workbook; Question 4 if not finished; hand in your group's spreadsheet and slides or digital report (slide 17)." },
+          { vi: "Nghiên cứu, xem trước Bài 34. Khối lượng riêng. Áp suất chất lỏng.", en: "Read Lesson 34. Density. Liquid pressure." }
+        ] }
+      ],
+      giang: [
+        ["Let's sum up. Within the elastic limit, F equals k times delta l.", "Cùng tổng kết. Trong giới hạn đàn hồi, F bằng k nhân delta l."],
+        ["Next lesson: density and liquid pressure. Thank you, class. See you next time!", "Bài sau: khối lượng riêng và áp suất chất lỏng. Cảm ơn cả lớp. Hẹn gặp lại!"]
+      ],
+      hoiGV: [
+        ["State Hooke's law in English.", "Phát biểu định luật Hooke bằng tiếng Anh.", "Within the elastic limit, the elastic force of a spring is proportional to its deformation."],
+        ["What does k depend on?", "k phụ thuộc vào gì?", "Shape, size and material (hình dạng, kích thước, vật liệu)."]
+      ],
+      lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
+      tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
+      meo: "Theo PowerPoint của thầy: “Nội dung ghi nhớ” (3 ý) và “Nhiệm vụ về nhà” (giải thích giảm xóc xe máy; bài tập SGK, SBT; xem trước bài Khối lượng riêng và áp suất chất lỏng). Trang bai/vl10-b33-bien-dang-vat-ran có câu tự kiểm tra để giao thêm."
+    }
+  ]
+};

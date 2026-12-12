@@ -60,3 +60,7 @@ python3 cong-cu/kiem-html.py tin-hoc/tin11-bai10.html tin-hoc/tin11-bai14.html  
 python3 cong-cu/svgcheck.py tin-hoc/hinh/tin11-h14-*.svg  # ước lượng chữ tràn khung trong hình
 cd bai-giang && node ../cong-cu/chay.js "$PWD" tin10-bai18 # dựng thử toàn bộ slide, báo lỗi nếu có
 ```
+
+## 7. Vật lí
+
+Bài giảng song ngữ Vật lí 10, 12 (tệp `bai-giang/vl10-baiNN.js`, `vl12-baiNN.js`): xem `bai-giang/HUONG-DAN-VAT-LI.md`. Kiểm tra bài giảng: `node cong-cu/kiem-bai-giang.js bai-giang/vl10-bai14.js`.

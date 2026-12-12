@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="420" fill="#ffffff"/>
+<defs><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="210" y="30" font-size="20" font-weight="700" fill="#14263a">Force – acceleration graph · Đồ thị F theo a</text>
+<line x1="240" y1="42.0" x2="240" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="240" y="354" text-anchor="middle" font-size="16" fill="#14263a">1.0</text>
+<line x1="370" y1="42.0" x2="370" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="370" y="354" text-anchor="middle" font-size="16" fill="#14263a">2.0</text>
+<line x1="500" y1="42.0" x2="500" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500" y="354" text-anchor="middle" font-size="16" fill="#14263a">3.0</text>
+<line x1="630" y1="42.0" x2="630" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="630" y="354" text-anchor="middle" font-size="16" fill="#14263a">4.0</text>
+<line x1="110" y1="240.0" x2="656.0" y2="240.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="246.0" text-anchor="end" font-size="16" fill="#14263a">0.5</text>
+<line x1="110" y1="150.0" x2="656.0" y2="150.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="156.0" text-anchor="end" font-size="16" fill="#14263a">1.0</text>
+<line x1="110" y1="60.0" x2="656.0" y2="60.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="66.0" text-anchor="end" font-size="16" fill="#14263a">1.5</text>
+<line x1="110" y1="330" x2="695.0" y2="330" stroke="#14263a" stroke-width="2" marker-end="url(#den)"/>
+<line x1="110" y1="330" x2="110" y2="15.0" stroke="#14263a" stroke-width="2" marker-end="url(#den)"/>
+<text x="700.0" y="380" text-anchor="end" font-size="18" font-weight="700" fill="#1d4ed8">a (m/s²)</text>
+<text x="120" y="19.0" font-size="18" font-weight="700" fill="#b45309">F (N)</text>
+<text x="100" y="354" text-anchor="end" font-size="16" fill="#14263a">0</text>
+<line x1="110" y1="330" x2="526.0" y2="42.0" stroke="#b91c1c" stroke-width="4"/>
+<line x1="240" y1="330" x2="240" y2="240.0" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="110" y1="240.0" x2="240" y2="240.0" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="240" cy="240.0" r="7" fill="#1d4ed8"/>
+<text x="254" y="266.0" font-size="16" fill="#1d4ed8">(1.0 ; 0.5)</text>
+<rect x="600" y="70" width="185" height="96" rx="10" fill="#e0f2f1" stroke="#0b7a75" stroke-width="2"/>
+<text x="692" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#0b7a75">m = F / a</text>
+<text x="692" y="128" text-anchor="middle" font-size="18" fill="#14263a">= 0.5 / 1.0</text>
+<text x="692" y="154" text-anchor="middle" font-size="18" font-weight="700" fill="#14263a">= 0.5 kg</text>
+</svg>

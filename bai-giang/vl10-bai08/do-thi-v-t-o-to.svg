@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <line x1="80" y1="70" x2="80" y2="330" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="177" y1="70" x2="177" y2="330" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="274" y1="70" x2="274" y2="330" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="371" y1="70" x2="371" y2="330" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="469" y1="70" x2="469" y2="330" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="566" y1="70" x2="566" y2="330" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="663" y1="70" x2="663" y2="330" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="760" y1="70" x2="760" y2="330" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="80" y1="330" x2="760" y2="330" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="80" y1="265" x2="760" y2="265" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="80" y1="135" x2="760" y2="135" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="80" y1="70" x2="760" y2="70" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="80" y1="200" x2="775" y2="200" stroke="#14263a" stroke-width="3"/>
+  <polygon points="788,200 774,193 774,207" fill="#14263a"/>
+  <line x1="80" y1="345" x2="80" y2="40" stroke="#14263a" stroke-width="3"/>
+  <polygon points="80,26 73,40 87,40" fill="#14263a"/>
+  <text x="92" y="36" font-size="18" font-weight="700" fill="#14263a">v (m/s)</text>
+  <text x="770" y="230" font-size="18" font-weight="700" fill="#14263a" text-anchor="end">t (s)</text>
+  <text x="70" y="336" font-size="17" text-anchor="end" fill="#14263a">−20</text>
+  <text x="70" y="271" font-size="17" text-anchor="end" fill="#14263a">−10</text>
+  <text x="70" y="141" font-size="17" text-anchor="end" fill="#14263a">10</text>
+  <text x="70" y="76" font-size="17" text-anchor="end" fill="#14263a">20</text>
+  <text x="70" y="206" font-size="17" text-anchor="end" fill="#14263a">0</text>
+  <text x="177" y="222" font-size="17" text-anchor="middle" fill="#14263a">4</text>
+  <text x="274" y="222" font-size="17" text-anchor="middle" fill="#14263a">8</text>
+  <text x="371" y="222" font-size="17" text-anchor="middle" fill="#14263a">12</text>
+  <text x="469" y="222" font-size="17" text-anchor="middle" fill="#14263a">16</text>
+  <text x="566" y="190" font-size="17" text-anchor="middle" fill="#14263a">20</text>
+  <text x="663" y="190" font-size="17" text-anchor="middle" fill="#14263a">24</text>
+  <text x="760" y="190" font-size="17" text-anchor="middle" fill="#14263a">28</text>
+  <polyline points="80,200 177,70 371,70 566,200 760,330" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+  <circle cx="80" cy="200" r="6" fill="#b45309"/>
+  <circle cx="177" cy="70" r="6" fill="#b45309"/>
+  <circle cx="371" cy="70" r="6" fill="#b45309"/>
+  <circle cx="566" cy="200" r="6" fill="#b45309"/>
+  <circle cx="760" cy="330" r="6" fill="#b45309"/>
+  <text x="274" y="58" font-size="18" text-anchor="middle" fill="#0b7a75" font-weight="700">North · Bắc (v &gt; 0)</text>
+  <text x="673" y="360" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="700">South · Nam (v &lt; 0)</text>
+</svg>

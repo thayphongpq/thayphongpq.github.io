@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="330" fill="#ffffff"/>
+  <defs>
+    <marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <text x="400" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">An automatic speed-measuring system · Hệ thống đo tốc độ tự động</text>
+  <!-- 1. cảm biến -->
+  <rect x="20" y="70" width="220" height="110" rx="14" fill="#e0f2f1" stroke="#0b7a75" stroke-width="3"/>
+  <text x="130" y="108" text-anchor="middle" font-size="22" font-weight="700" fill="#0b7a75">① SENSOR</text>
+  <text x="130" y="134" text-anchor="middle" font-size="17" fill="#14263a">input · đầu vào</text>
+  <text x="130" y="160" text-anchor="middle" font-size="17" fill="#475569">cảm biến</text>
+  <!-- 2. thuật toán -->
+  <rect x="290" y="70" width="220" height="110" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <text x="400" y="108" text-anchor="middle" font-size="22" font-weight="700" fill="#b45309">② ALGORITHM</text>
+  <text x="400" y="134" text-anchor="middle" font-size="17" fill="#14263a">processing · xử lí</text>
+  <text x="400" y="160" text-anchor="middle" font-size="17" fill="#475569">thuật toán</text>
+  <!-- 3. hiển thị -->
+  <rect x="560" y="70" width="220" height="110" rx="14" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="670" y="108" text-anchor="middle" font-size="22" font-weight="700" fill="#1d4ed8">③ DISPLAY</text>
+  <text x="670" y="134" text-anchor="middle" font-size="17" fill="#14263a">output · đầu ra</text>
+  <text x="670" y="160" text-anchor="middle" font-size="17" fill="#475569">hiển thị kết quả</text>
+  <line x1="242" y1="125" x2="286" y2="125" stroke="#14263a" stroke-width="4" marker-end="url(#den)"/>
+  <line x1="512" y1="125" x2="556" y2="125" stroke="#14263a" stroke-width="4" marker-end="url(#den)"/>
+  <!-- ví dụ: hai cổng quang -->
+  <text x="20" y="222" font-size="18" font-weight="700" fill="#14263a">Example · Ví dụ:</text>
+  <text x="130" y="252" text-anchor="middle" font-size="17" fill="#14263a">2 light gates</text>
+  <text x="130" y="274" text-anchor="middle" font-size="17" fill="#14263a">s = 0.50 m apart</text>
+  <text x="130" y="298" text-anchor="middle" font-size="15" fill="#475569">2 cổng quang cách nhau 0,50 m</text>
+  <text x="400" y="252" text-anchor="middle" font-size="17" fill="#14263a">timer: Δt = 0.40 s</text>
+  <text x="400" y="274" text-anchor="middle" font-size="17" fill="#14263a">v = s / Δt</text>
+  <text x="400" y="298" text-anchor="middle" font-size="15" fill="#475569">đồng hồ đo thời gian</text>
+  <text x="670" y="262" text-anchor="middle" font-size="24" font-weight="700" fill="#1d4ed8">1.25 m/s</text>
+  <text x="670" y="292" text-anchor="middle" font-size="15" fill="#475569">màn hình: 1,25 m/s</text>
+</svg>

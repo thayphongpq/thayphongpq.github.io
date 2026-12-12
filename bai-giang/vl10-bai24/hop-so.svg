@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+<defs><marker id="mF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b45309"/></marker>
+<marker id="mV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1d4ed8"/></marker></defs>
+<text x="400" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#14263a">Same engine power: P = F · v = 6 kW</text>
+<text x="30" y="95" font-size="20" font-weight="bold" fill="#0b7a75">Low gear (số nhỏ) – uphill</text>
+<rect x="40" y="115" width="90" height="40" rx="8" fill="#0b7a75"/>
+<circle cx="62" cy="159" r="10" fill="#14263a"/><circle cx="108" cy="159" r="10" fill="#14263a"/>
+<line x1="150" y1="125" x2="450.0" y2="125" stroke="#b45309" stroke-width="8" marker-end="url(#mF)"/>
+<text x="470.0" y="132" font-size="20" font-weight="bold" fill="#b45309">F = 3 000 N</text>
+<line x1="150" y1="165" x2="180.0" y2="165" stroke="#1d4ed8" stroke-width="8" marker-end="url(#mV)"/>
+<text x="200.0" y="172" font-size="20" font-weight="bold" fill="#1d4ed8">v = 2 m/s</text>
+<text x="30" y="245" font-size="20" font-weight="bold" fill="#0b7a75">High gear (số lớn) – flat road</text>
+<rect x="40" y="265" width="90" height="40" rx="8" fill="#0b7a75"/>
+<circle cx="62" cy="309" r="10" fill="#14263a"/><circle cx="108" cy="309" r="10" fill="#14263a"/>
+<line x1="150" y1="275" x2="180.0" y2="275" stroke="#b45309" stroke-width="8" marker-end="url(#mF)"/>
+<text x="200.0" y="282" font-size="20" font-weight="bold" fill="#b45309">F = 300 N</text>
+<line x1="150" y1="315" x2="450.0" y2="315" stroke="#1d4ed8" stroke-width="8" marker-end="url(#mV)"/>
+<text x="470.0" y="322" font-size="20" font-weight="bold" fill="#1d4ed8">v = 20 m/s</text>
+<text x="400" y="360" text-anchor="middle" font-size="18" fill="#14263a">Bigger force ↔ smaller speed · Lực lớn thì tốc độ nhỏ (minh hoạ)</text>
+</svg>

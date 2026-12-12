@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="430" fill="#ffffff"/>
+<defs><marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="luc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker><marker id="do" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="400" y="30" font-size="20" fill="#14263a" text-anchor="middle" font-weight="700">An AI system that warns about too much tension (NLd)</text>
+<rect x="20" y="70" width="175" height="130" rx="12" fill="#ffffff" stroke="#0b7a75" stroke-width="3"/>
+<text x="107" y="104" font-size="19" fill="#0b7a75" text-anchor="middle" font-weight="700">Sensor</text>
+<text x="107" y="132" font-size="14" fill="#14263a" text-anchor="middle">load cell on the cable</text>
+<text x="107" y="186" font-size="15" fill="#475569" text-anchor="middle">Cảm biến lực</text>
+<rect x="215" y="70" width="175" height="130" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="302" y="104" font-size="19" fill="#1d4ed8" text-anchor="middle" font-weight="700">Data</text>
+<text x="302" y="132" font-size="14" fill="#14263a" text-anchor="middle">T(t), wind, temperature</text>
+<text x="302" y="186" font-size="15" fill="#475569" text-anchor="middle">Dữ liệu</text>
+<rect x="410" y="70" width="175" height="130" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="3"/>
+<text x="497" y="104" font-size="19" fill="#b45309" text-anchor="middle" font-weight="700">AI model</text>
+<text x="497" y="132" font-size="14" fill="#14263a" text-anchor="middle">compare T with T_safe;</text>
+<text x="497" y="186" font-size="15" fill="#475569" text-anchor="middle">Mô hình AI</text>
+<rect x="605" y="70" width="175" height="130" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="692" y="104" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="700">Warning</text>
+<text x="692" y="132" font-size="14" fill="#14263a" text-anchor="middle">light, siren, message</text>
+<text x="692" y="186" font-size="15" fill="#475569" text-anchor="middle">Cảnh báo</text>
+<text x="497" y="152" font-size="14" fill="#14263a" text-anchor="middle">spot unusual patterns</text>
+<line x1="195.0" y1="135.0" x2="213.0" y2="135.0" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+<line x1="390.0" y1="135.0" x2="408.0" y2="135.0" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+<line x1="585.0" y1="135.0" x2="603.0" y2="135.0" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+<line x1="80.0" y1="400.0" x2="740.0" y2="400.0" stroke="#14263a" stroke-width="2" marker-end="url(#den)"/>
+<line x1="80.0" y1="400.0" x2="80.0" y2="230.0" stroke="#14263a" stroke-width="2" marker-end="url(#den)"/>
+<text x="745" y="420" font-size="16" fill="#14263a" text-anchor="start">t</text>
+<text x="70" y="240" font-size="16" fill="#14263a" text-anchor="end">T</text>
+<line x1="80.0" y1="270.0" x2="730.0" y2="270.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="735" y="266" font-size="15" fill="#dc2626" text-anchor="start">T_max</text>
+<line x1="80.0" y1="300.0" x2="730.0" y2="300.0" stroke="#b45309" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="735" y="304" font-size="15" fill="#b45309" text-anchor="start">T_safe</text>
+<polyline points="80,360 140,355 200,362 260,350 320,356 380,345 440,338 500,322 560,308 620,296 680,290" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="600.0" cy="300.0" r="6" fill="#b45309"/>
+<text x="600" y="326" font-size="15" fill="#b45309" text-anchor="middle">warn early</text>
+<text x="250" y="250" font-size="15" fill="#475569" text-anchor="middle">T_safe = T_max ÷ safety factor (illustration)</text>
+
+</svg>

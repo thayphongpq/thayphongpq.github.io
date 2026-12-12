@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-size="24" font-weight="bold" fill="#14263a">Physics and the four industrial revolutions</text>
+  <text x="400" y="60" text-anchor="middle" font-size="16" fill="#475569">Vật lí và bốn cuộc cách mạng công nghiệp</text>
+  <line x1="40" y1="110" x2="745" y2="110" stroke="#14263a" stroke-width="4"/>
+  <polygon points="760,110 742,100 742,120" fill="#14263a"/>
+  <g transform="translate(110,0)">
+    <circle cx="0" cy="110" r="12" fill="#b45309"/>
+    <text x="0" y="90" text-anchor="middle" font-size="16" fill="#14263a">late 18th c.</text>
+    <rect x="-85" y="140" width="170" height="210" rx="12" fill="#fff7ed" stroke="#b45309" stroke-width="2"/>
+    <text x="0" y="172" text-anchor="middle" font-size="22" font-weight="bold" fill="#b45309">1.0</text>
+    <text x="0" y="202" text-anchor="middle" font-size="18" fill="#14263a">steam engine</text>
+    <text x="0" y="226" text-anchor="middle" font-size="15" fill="#475569">máy hơi nước</text>
+    <text x="0" y="262" text-anchor="middle" font-size="16" fill="#14263a">physics: heat</text>
+    <text x="0" y="286" text-anchor="middle" font-size="15" fill="#475569">nhiệt học</text>
+    <text x="0" y="322" text-anchor="middle" font-size="15" fill="#14263a">machines replace</text>
+    <text x="0" y="340" text-anchor="middle" font-size="15" fill="#14263a">muscle power</text>
+  </g>
+  <g transform="translate(300,0)">
+    <circle cx="0" cy="110" r="12" fill="#1d4ed8"/>
+    <text x="0" y="90" text-anchor="middle" font-size="16" fill="#14263a">late 19th c.</text>
+    <rect x="-85" y="140" width="170" height="210" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="0" y="172" text-anchor="middle" font-size="22" font-weight="bold" fill="#1d4ed8">2.0</text>
+    <text x="0" y="202" text-anchor="middle" font-size="18" fill="#14263a">electricity</text>
+    <text x="0" y="226" text-anchor="middle" font-size="15" fill="#475569">điện năng</text>
+    <text x="0" y="262" text-anchor="middle" font-size="16" fill="#14263a">electromagnetic</text>
+    <text x="0" y="282" text-anchor="middle" font-size="16" fill="#14263a">induction</text>
+    <text x="0" y="304" text-anchor="middle" font-size="15" fill="#475569">cảm ứng điện từ</text>
+    <text x="0" y="336" text-anchor="middle" font-size="15" fill="#14263a">generators, motors</text>
+  </g>
+  <g transform="translate(490,0)">
+    <circle cx="0" cy="110" r="12" fill="#0b7a75"/>
+    <text x="0" y="90" text-anchor="middle" font-size="16" fill="#14263a">1970s</text>
+    <rect x="-85" y="140" width="170" height="210" rx="12" fill="#ecfdf5" stroke="#0b7a75" stroke-width="2"/>
+    <text x="0" y="172" text-anchor="middle" font-size="22" font-weight="bold" fill="#0b7a75">3.0</text>
+    <text x="0" y="202" text-anchor="middle" font-size="18" fill="#14263a">automation</text>
+    <text x="0" y="226" text-anchor="middle" font-size="15" fill="#475569">tự động hoá</text>
+    <text x="0" y="262" text-anchor="middle" font-size="16" fill="#14263a">semiconductors,</text>
+    <text x="0" y="282" text-anchor="middle" font-size="16" fill="#14263a">microchips</text>
+    <text x="0" y="304" text-anchor="middle" font-size="15" fill="#475569">bán dẫn, vi mạch</text>
+    <text x="0" y="336" text-anchor="middle" font-size="15" fill="#14263a">computers</text>
+  </g>
+  <g transform="translate(680,0)">
+    <circle cx="0" cy="110" r="12" fill="#7c3aed"/>
+    <text x="0" y="90" text-anchor="middle" font-size="16" fill="#14263a">early 21st c.</text>
+    <rect x="-85" y="140" width="170" height="210" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="0" y="172" text-anchor="middle" font-size="22" font-weight="bold" fill="#7c3aed">4.0</text>
+    <text x="0" y="202" text-anchor="middle" font-size="18" fill="#14263a">AI, robots</text>
+    <text x="0" y="226" text-anchor="middle" font-size="15" fill="#475569">trí tuệ nhân tạo</text>
+    <text x="0" y="262" text-anchor="middle" font-size="16" fill="#14263a">internet,</text>
+    <text x="0" y="282" text-anchor="middle" font-size="16" fill="#14263a">nanotechnology</text>
+    <text x="0" y="304" text-anchor="middle" font-size="15" fill="#475569">công nghệ nano</text>
+    <text x="0" y="336" text-anchor="middle" font-size="15" fill="#14263a">smart devices</text>
+  </g>
+</svg>

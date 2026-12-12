@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+  <text x="400" y="32" text-anchor="middle" font-size="24" font-weight="bold" fill="#14263a">Three kinds of model · Ba loại mô hình</text>
+  <g transform="translate(140,0)">
+    <rect x="-120" y="55" width="240" height="290" rx="14" fill="#fff7ed" stroke="#b45309" stroke-width="2"/>
+    <text x="0" y="88" text-anchor="middle" font-size="20" font-weight="bold" fill="#b45309">physical model</text>
+    <text x="0" y="110" text-anchor="middle" font-size="15" fill="#475569">mô hình vật chất</text>
+    <circle cx="0" cy="190" r="55" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+    <ellipse cx="0" cy="190" rx="55" ry="18" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+    <line x1="0" y1="135" x2="0" y2="245" stroke="#1d4ed8" stroke-width="2"/>
+    <path d="M -20 160 L 10 150 L 25 175 L 0 185 Z" fill="#0b7a75"/>
+    <path d="M -35 200 L -10 205 L -15 225 L -38 215 Z" fill="#0b7a75"/>
+    <line x1="0" y1="245" x2="0" y2="270" stroke="#14263a" stroke-width="4"/>
+    <rect x="-35" y="270" width="70" height="10" rx="4" fill="#14263a"/>
+    <text x="0" y="312" text-anchor="middle" font-size="17" fill="#14263a">a globe = a small Earth</text>
+    <text x="0" y="334" text-anchor="middle" font-size="15" fill="#475569">quả địa cầu</text>
+  </g>
+  <g transform="translate(400,0)">
+    <rect x="-120" y="55" width="240" height="290" rx="14" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="0" y="88" text-anchor="middle" font-size="20" font-weight="bold" fill="#1d4ed8">theoretical model</text>
+    <text x="0" y="110" text-anchor="middle" font-size="15" fill="#475569">mô hình lí thuyết</text>
+    <line x1="-95" y1="200" x2="85" y2="200" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 6"/>
+    <circle cx="-30" cy="200" r="9" fill="#b45309"/>
+    <text x="-30" y="178" text-anchor="middle" font-size="16" fill="#14263a">point particle</text>
+    <line x1="-95" y1="255" x2="70" y2="255" stroke="#d97706" stroke-width="4"/>
+    <polygon points="90,255 68,245 68,265" fill="#d97706"/>
+    <text x="0" y="242" text-anchor="middle" font-size="16" fill="#14263a">light ray</text>
+    <text x="0" y="312" text-anchor="middle" font-size="17" fill="#14263a">chất điểm, tia sáng</text>
+    <text x="0" y="334" text-anchor="middle" font-size="15" fill="#475569">(imagined, simple)</text>
+  </g>
+  <g transform="translate(660,0)">
+    <rect x="-120" y="55" width="240" height="290" rx="14" fill="#ecfdf5" stroke="#0b7a75" stroke-width="2"/>
+    <text x="0" y="88" text-anchor="middle" font-size="18" font-weight="bold" fill="#0b7a75">mathematical model</text>
+    <text x="0" y="110" text-anchor="middle" font-size="15" fill="#475569">mô hình toán học</text>
+    <line x1="-80" y1="270" x2="85" y2="270" stroke="#14263a" stroke-width="2"/>
+    <line x1="-80" y1="270" x2="-80" y2="135" stroke="#14263a" stroke-width="2"/>
+    <polygon points="95,270 82,264 82,276" fill="#14263a"/>
+    <polygon points="-80,125 -86,138 -74,138" fill="#14263a"/>
+    <text x="88" y="292" font-size="16" fill="#14263a">t</text>
+    <text x="-100" y="140" font-size="16" fill="#14263a">x</text>
+    <line x1="-80" y1="240" x2="70" y2="150" stroke="#0b7a75" stroke-width="4"/>
+    <text x="30" y="252" text-anchor="middle" font-size="18" font-weight="bold" fill="#0b7a75">x = x₀ + v·t</text>
+    <text x="0" y="312" text-anchor="middle" font-size="17" fill="#14263a">formula, graph, vector</text>
+    <text x="0" y="334" text-anchor="middle" font-size="15" fill="#475569">công thức, đồ thị</text>
+  </g>
+</svg>

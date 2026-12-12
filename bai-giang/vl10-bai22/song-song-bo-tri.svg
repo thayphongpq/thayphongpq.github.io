@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, Arial, sans-serif"><rect width="800" height="440" fill="#ffffff"/><defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="30" font-size="21" font-weight="bold" fill="#14263a" text-anchor="middle">Two parallel forces in the same direction</text>
+<rect x="15" y="50" width="380" height="380" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<rect x="405" y="50" width="380" height="380" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="30" y="78" font-size="20" font-weight="bold" fill="#14263a">a) masses at A and B</text>
+<text x="420" y="78" font-size="20" font-weight="bold" fill="#14263a">b) all masses at O</text>
+<rect x="65" y="92" width="40" height="18" fill="#475569"/>
+<rect x="305" y="92" width="40" height="18" fill="#475569"/>
+<polyline points="85,110 85,118 75,124 95,132 75,140 95,148 75,156 95,164 85,170 85,190" fill="none" stroke="#14263a" stroke-width="2"/>
+<polyline points="325,110 325,118 315,124 335,132 315,140 335,148 315,156 335,164 325,170 325,190" fill="none" stroke="#14263a" stroke-width="2"/>
+<line x1="35" y1="190" x2="375" y2="190" stroke="#0b7a75" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="45" y="190" width="320" height="12" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<line x1="70" y1="202" x2="70" y2="225" stroke="#14263a" stroke-width="2"/>
+<rect x="58" y="225" width="24" height="54" fill="#64748b"/>
+<text x="40" y="186" font-size="18" font-weight="bold" fill="#14263a">A</text>
+<line x1="340" y1="202" x2="340" y2="225" stroke="#14263a" stroke-width="2"/>
+<rect x="328" y="225" width="24" height="90" fill="#64748b"/>
+<text x="350" y="186" font-size="18" font-weight="bold" fill="#14263a">B</text>
+<line x1="70" y1="290" x2="70" y2="360" stroke="#1d4ed8" stroke-width="5" marker-end="url(#m1)"/>
+<text x="82" y="350" font-size="20" font-weight="bold" fill="#1d4ed8">F₁ = 1.5 N</text>
+<line x1="340" y1="325" x2="340" y2="395" stroke="#1d4ed8" stroke-width="5" marker-end="url(#m1)"/>
+<text x="210" y="390" font-size="20" font-weight="bold" fill="#1d4ed8">F₂ = 2.5 N</text>
+<text x="30" y="420" font-size="15" fill="#475569">mark the bar position on the board</text>
+<rect x="455" y="92" width="40" height="18" fill="#475569"/>
+<rect x="695" y="92" width="40" height="18" fill="#475569"/>
+<polyline points="475,110 475,118 465,124 485,132 465,140 485,148 465,156 485,164 475,170 475,190" fill="none" stroke="#14263a" stroke-width="2"/>
+<polyline points="715,110 715,118 705,124 725,132 705,140 725,148 705,156 725,164 715,170 715,190" fill="none" stroke="#14263a" stroke-width="2"/>
+<line x1="425" y1="190" x2="765" y2="190" stroke="#0b7a75" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="435" y="190" width="320" height="12" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<line x1="629" y1="202" x2="629" y2="225" stroke="#14263a" stroke-width="2"/>
+<rect x="615" y="225" width="28" height="110" fill="#64748b"/>
+<text x="430" y="186" font-size="18" font-weight="bold" fill="#14263a">A</text>
+<text x="740" y="186" font-size="18" font-weight="bold" fill="#14263a">B</text>
+<text x="622" y="182" font-size="18" font-weight="bold" fill="#14263a">O</text>
+<line x1="629" y1="340" x2="629" y2="400" stroke="#be123c" stroke-width="5" marker-end="url(#m4)"/>
+<text x="470" y="390" font-size="20" font-weight="bold" fill="#be123c">F = 4.0 N</text>
+<line x1="460" y1="214" x2="621" y2="214" stroke="#14263a" stroke-width="1.5" marker-end="url(#m5)"/>
+<text x="520" y="240" font-size="18" fill="#14263a">OA</text>
+<text x="420" y="420" font-size="15" fill="#475569">bar back on the mark → measure OA</text>
+</svg>

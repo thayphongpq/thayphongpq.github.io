@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="420" fill="#ffffff"/>
+  <defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker></defs>
+  <text x="400" y="30" text-anchor="middle" font-size="22" font-weight="bold" fill="#14263a">Resolving a pulling force</text>
+  <line x1="60" y1="340" x2="740" y2="340" stroke="#14263a" stroke-width="3"/>
+  <rect x="180" y="250" width="160" height="90" fill="#e2e8f0" stroke="#14263a" stroke-width="2.5"/>
+  <text x="260" y="302" text-anchor="middle" font-size="18" fill="#14263a">box</text>
+  <line x1="340" y1="295" x2="600" y2="145" stroke="#b45309" stroke-width="4.5" marker-end="url(#a2)"/>
+  <line x1="340" y1="295" x2="600" y2="295" stroke="#1d4ed8" stroke-width="4" marker-end="url(#a1)"/>
+  <line x1="340" y1="295" x2="340" y2="145" stroke="#0b7a75" stroke-width="4" marker-end="url(#a3)"/>
+  <line x1="600" y1="295" x2="600" y2="145" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <line x1="340" y1="145" x2="600" y2="145" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="420" y="284" font-size="20" fill="#14263a">α</text>
+  <text x="610" y="140" font-size="22" font-weight="bold" fill="#b45309">F</text>
+  <text x="470" y="325" font-size="19" font-weight="bold" fill="#1d4ed8">Fₓ = F·cos α</text>
+  <text x="200" y="160" font-size="19" font-weight="bold" fill="#0b7a75">F_y = F·sin α</text>
+  <text x="400" y="380" text-anchor="middle" font-size="17" fill="#14263a">Fₓ moves the box forward · F_y lifts it a little (ép ít hơn xuống sàn)</text>
+  <text x="400" y="406" text-anchor="middle" font-size="15" fill="#475569">Phân tích lực kéo F theo phương ngang và phương thẳng đứng</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="560" height="440" fill="#ffffff"/>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+</defs>
+<text x="280" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">A column of liquid (cột chất lỏng)</text>
+<rect x="60" y="90" width="300" height="300" fill="#bfdbfe"/>
+<polyline points="60,60 60,390 360,390 360,60" fill="none" stroke="#14263a" stroke-width="5"/>
+<line x1="60" y1="90" x2="360" y2="90" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="160" y="90" width="100" height="300" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="7 5"/>
+<ellipse cx="210" cy="390" rx="50" ry="10" fill="#fdba74" stroke="#b45309" stroke-width="2"/>
+<line x1="210" y1="200" x2="210" y2="300" stroke="#b45309" stroke-width="5" marker-end="url(#r)"/>
+<text x="220" y="260" font-size="20" font-weight="700" fill="#b45309">P</text>
+<line x1="120" y1="94" x2="120" y2="384" stroke="#14263a" stroke-width="2" marker-end="url(#k)"/>
+<line x1="120" y1="384" x2="120" y2="94" stroke="#14263a" stroke-width="2" marker-end="url(#k)"/>
+<text x="96" y="245" font-size="20" font-weight="700" fill="#14263a">h</text>
+<text x="270" y="384" font-size="18" font-weight="700" fill="#b45309">S</text>
+<text x="376" y="150" font-size="17" fill="#14263a">V = S·h</text>
+<text x="376" y="185" font-size="17" fill="#14263a">m = ρ·S·h</text>
+<text x="376" y="220" font-size="17" fill="#14263a">P = ρ·S·h·g</text>
+<text x="376" y="262" font-size="18" font-weight="700" fill="#b45309">p = P / S</text>
+<text x="376" y="296" font-size="18" font-weight="700" fill="#b45309">p = ρ·g·h</text>
+<text x="280" y="425" text-anchor="middle" font-size="16" fill="#64748b">density ρ, base area S, height h</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="440" fill="#ffffff"/>
+  <defs><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+  <!-- lưới -->
+  <line x1="210" y1="380" x2="210" y2="60" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="330" y1="380" x2="330" y2="60" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="450" y1="380" x2="450" y2="60" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="570" y1="380" x2="570" y2="60" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="690" y1="380" x2="690" y2="60" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="90" y1="300" x2="738" y2="300" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="90" y1="220" x2="738" y2="220" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="90" y1="140" x2="738" y2="140" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="90" y1="60" x2="738" y2="60" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- trục -->
+  <line x1="90" y1="380" x2="762" y2="380" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+  <line x1="90" y1="380" x2="90" y2="36" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+  <text x="762" y="410" text-anchor="end" font-size="20" font-weight="700" fill="#14263a">t (s)</text>
+  <text x="104" y="40" font-size="20" font-weight="700" fill="#14263a">d (m)</text>
+  <text x="90" y="406" text-anchor="middle" font-size="17" fill="#475569">0</text>
+  <text x="210" y="406" text-anchor="middle" font-size="17" fill="#475569">1</text>
+  <text x="330" y="406" text-anchor="middle" font-size="17" fill="#475569">2</text>
+  <text x="450" y="406" text-anchor="middle" font-size="17" fill="#475569">3</text>
+  <text x="570" y="406" text-anchor="middle" font-size="17" fill="#475569">4</text>
+  <text x="690" y="406" text-anchor="middle" font-size="17" fill="#475569">5</text>
+  <text x="80" y="306" text-anchor="end" font-size="17" fill="#475569">2</text>
+  <text x="80" y="226" text-anchor="end" font-size="17" fill="#475569">4</text>
+  <text x="80" y="146" text-anchor="end" font-size="17" fill="#475569">6</text>
+  <text x="80" y="66" text-anchor="end" font-size="17" fill="#475569">8</text>
+  <!-- đường xu hướng (trendline) -->
+  <line x1="90" y1="381.0" x2="738.0" y2="86.6" stroke="#0b7a75" stroke-width="4"/>
+  <!-- tam giác độ dốc -->
+  <polyline points="210.0,326.4 570.0,326.4 570.0,162.9" fill="none" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="390" y="354" text-anchor="middle" font-size="20" font-weight="700" fill="#b45309">Δt</text>
+  <text x="582" y="251" font-size="20" font-weight="700" fill="#b45309">Δd</text>
+  <!-- số liệu đo -->
+  <circle cx="90" cy="380" r="7" fill="#1d4ed8"/>
+  <circle cx="210" cy="328" r="7" fill="#1d4ed8"/>
+  <circle cx="330" cy="272" r="7" fill="#1d4ed8"/>
+  <circle cx="450" cy="216" r="7" fill="#1d4ed8"/>
+  <circle cx="570" cy="164" r="7" fill="#1d4ed8"/>
+  <circle cx="690" cy="108" r="7" fill="#1d4ed8"/>
+  <!-- chú thích -->
+  <rect x="150" y="48" width="390" height="92" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="168" y="80" font-size="20" font-weight="700" fill="#0b7a75">v = slope = Δd/Δt ≈ 1.36 m/s</text>
+  <text x="168" y="106" font-size="17" fill="#14263a">v = độ dốc = Δd/Δt ≈ 1,36 m/s</text>
+  <text x="168" y="128" font-size="15" fill="#475569">● measured data · số liệu đo</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="420" fill="#ffffff"/>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+</defs>
+<line x1="400" y1="10" x2="400" y2="410" stroke="#cbd5e1" stroke-width="2"/>
+<text x="200" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#14263a">a) Flat road (đường nằm ngang)</text>
+<line x1="120" y1="60" x2="40" y2="60" stroke="#64748b" stroke-width="2" marker-end="url(#k)"/>
+<text x="128" y="66" font-size="16" fill="#64748b">to the centre of the bend</text>
+<line x1="30" y1="300" x2="370" y2="300" stroke="#64748b" stroke-width="5"/>
+<rect x="150" y="240" width="100" height="44" rx="6" fill="#facc15" stroke="#14263a" stroke-width="2"/>
+<circle cx="172" cy="292" r="8" fill="#14263a"/>
+<circle cx="228" cy="292" r="8" fill="#14263a"/>
+<line x1="200" y1="262" x2="200" y2="362" stroke="#1d4ed8" stroke-width="4" marker-end="url(#b)"/>
+<text x="208" y="360" font-size="18" font-weight="700" fill="#1d4ed8">P</text>
+<line x1="200" y1="262" x2="200" y2="162" stroke="#0b7a75" stroke-width="4" marker-end="url(#g)"/>
+<text x="208" y="176" font-size="18" font-weight="700" fill="#0b7a75">N</text>
+<line x1="196" y1="308" x2="112" y2="308" stroke="#b45309" stroke-width="5" marker-end="url(#r)"/>
+<text x="70" y="336" font-size="18" font-weight="700" fill="#b45309">F<tspan font-size="13" dy="4">msn</tspan></text>
+<text x="200" y="400" text-anchor="middle" font-size="17" fill="#14263a">F<tspan font-size="13" dy="4">ht</tspan><tspan dy="-4"> = F</tspan><tspan font-size="13" dy="4">msn</tspan><tspan dy="-4"> ≤</tspan> μmg → v ≤ √(μgr)</text>
+<text x="600" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#14263a">b) Banked road (đường nghiêng)</text>
+<line x1="520" y1="60" x2="440" y2="60" stroke="#64748b" stroke-width="2" marker-end="url(#k)"/>
+<text x="528" y="66" font-size="16" fill="#64748b">to the centre of the bend</text>
+<line x1="430" y1="310" x2="770" y2="186" stroke="#64748b" stroke-width="5"/>
+<line x1="430" y1="310" x2="540" y2="310" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="500" y="302" font-size="18" fill="#14263a">α</text>
+<polygon points="553,254 638,224 624,186 540,217" fill="#facc15" stroke="#14263a" stroke-width="2"/>
+<circle cx="623" cy="231" r="8" fill="#14263a"/>
+<circle cx="570" cy="251" r="8" fill="#14263a"/>
+<line x1="541" y1="92" x2="541" y2="220" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="589" y1="350" x2="541" y2="220" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="589" y1="220" x2="589" y2="348" stroke="#1d4ed8" stroke-width="4" marker-end="url(#b)"/>
+<text x="598" y="345" font-size="18" font-weight="700" fill="#1d4ed8">P</text>
+<line x1="589" y1="220" x2="542" y2="93" stroke="#0b7a75" stroke-width="4" marker-end="url(#g)"/>
+<text x="532" y="106" text-anchor="end" font-size="18" font-weight="700" fill="#0b7a75">N</text>
+<line x1="589" y1="220" x2="543" y2="220" stroke="#b45309" stroke-width="5" marker-end="url(#r)"/>
+<text x="470" y="214" font-size="18" font-weight="700" fill="#b45309">F<tspan font-size="13" dy="4">ht</tspan></text>
+<text x="600" y="380" text-anchor="middle" font-size="17" fill="#14263a">F<tspan font-size="13" dy="4">ht</tspan><tspan dy="-4"> = </tspan>P + N (vector sum)</text>
+<text x="600" y="404" text-anchor="middle" font-size="17" fill="#14263a">no friction needed if tan α = v²/(gr)</text>
+</svg>
