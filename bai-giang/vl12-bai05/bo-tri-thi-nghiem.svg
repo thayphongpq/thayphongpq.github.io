@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="380" fill="#ffffff"/>
+  <rect x="20" y="210" width="150" height="100" rx="10" fill="#e2e8f0" stroke="#14263a" stroke-width="3"/>
+  <text x="95" y="250" text-anchor="middle" font-size="18" font-weight="700" fill="#14263a">(1) power</text>
+  <text x="95" y="272" text-anchor="middle" font-size="18" font-weight="700" fill="#14263a">supply</text>
+  <text x="95" y="296" text-anchor="middle" font-size="14" fill="#475569">biến thế nguồn</text>
+  <rect x="230" y="40" width="190" height="110" rx="10" fill="#14263a"/>
+  <rect x="250" y="58" width="150" height="44" rx="4" fill="#0b7a75"/>
+  <text x="325" y="88" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">14.2 W</text>
+  <text x="325" y="125" text-anchor="middle" font-size="16" fill="#ffffff">(2) wattmeter + timer</text>
+  <text x="325" y="170" text-anchor="middle" font-size="14" fill="#475569">oát kế có đo thời gian</text>
+  <line x1="170" y1="240" x2="200" y2="240" stroke="#14263a" stroke-width="3"/>
+  <line x1="200" y1="240" x2="200" y2="95" stroke="#14263a" stroke-width="3"/>
+  <line x1="200" y1="95" x2="230" y2="95" stroke="#14263a" stroke-width="3"/>
+  <line x1="420" y1="95" x2="505" y2="95" stroke="#14263a" stroke-width="3"/>
+  <line x1="505" y1="95" x2="505" y2="190" stroke="#14263a" stroke-width="3"/>
+  <rect x="440" y="190" width="170" height="160" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="4"/>
+  <rect x="455" y="205" width="140" height="135" rx="4" fill="#ffffff" stroke="#14263a" stroke-width="2"/>
+  <rect x="458" y="240" width="134" height="97" fill="#dbeafe"/>
+  <rect x="430" y="180" width="190" height="14" rx="4" fill="#b45309"/>
+  <!-- ice cubes -->
+  <g fill="#ffffff" stroke="#1d4ed8" stroke-width="2">
+    <rect x="463" y="246" width="24" height="22"/><rect x="520" y="250" width="22" height="22"/><rect x="465" y="300" width="24" height="22"/>
+    <rect x="547" y="286" width="22" height="24"/><rect x="490" y="318" width="22" height="18"/><rect x="548" y="318" width="22" height="18"/>
+  </g>
+  <polyline points="505,194 505,250 495,262 515,274 495,286 515,298 505,310" fill="none" stroke="#dc2626" stroke-width="4"/>
+  <line x1="575" y1="150" x2="575" y2="320" stroke="#14263a" stroke-width="3"/>
+  <line x1="562" y1="320" x2="588" y2="320" stroke="#14263a" stroke-width="3"/>
+  <line x1="540" y1="95" x2="540" y2="300" stroke="#1d4ed8" stroke-width="4"/>
+  <line x1="540" y1="95" x2="640" y2="95" stroke="#1d4ed8" stroke-width="3"/>
+  <rect x="640" y="60" width="140" height="70" rx="8" fill="#1d4ed8"/>
+  <text x="710" y="102" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">0.0 °C</text>
+  <text x="710" y="155" text-anchor="middle" font-size="16" fill="#14263a">(3) thermometer</text>
+  <text x="710" y="175" text-anchor="middle" font-size="14" fill="#475569">nhiệt kế / cảm biến</text>
+  <text x="705" y="225" font-size="16" fill="#14263a" text-anchor="middle">(4) calorimeter</text>
+  <text x="705" y="245" font-size="14" fill="#475569" text-anchor="middle">nhiệt lượng kế</text>
+  <text x="705" y="275" font-size="16" fill="#1d4ed8" text-anchor="middle">ice + cold water</text>
+  <text x="705" y="295" font-size="14" fill="#475569" text-anchor="middle">nước đá + nước lạnh</text>
+  <text x="705" y="325" font-size="16" fill="#dc2626" text-anchor="middle">heating wire</text>
+  <text x="705" y="345" font-size="14" fill="#475569" text-anchor="middle">dây điện trở</text>
+  <text x="590" y="146" font-size="14" fill="#14263a">stirrer</text>
+  <rect x="230" y="290" width="160" height="40" rx="6" fill="#e2e8f0" stroke="#14263a" stroke-width="2"/>
+  <rect x="250" y="276" width="120" height="14" fill="#94a3b8"/>
+  <text x="310" y="316" text-anchor="middle" font-size="16" fill="#14263a">0.025 kg</text>
+  <text x="310" y="352" text-anchor="middle" font-size="16" fill="#14263a">(5) balance · cân</text>
+</svg>

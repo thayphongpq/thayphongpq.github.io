@@ -1,0 +1,663 @@
+/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương II. Khí lí tưởng – Bài 11. Phương trình trạng thái của khí lí tưởng
+   NGUỒN ĐÃ ĐỐI CHIẾU
+   - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 14; yêu cầu cần đạt,
+     năng lực số 3.2.NC1a, 5.2.NC1b, 2.2.NC1a; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
+   - PowerPoint bộ KGV: "Bài 11. phuong_TT Khi li_tuong.pptx" (khởi động: Boyle, Charles chỉ liên hệ hai thông số; Hoạt động SGK tr.44 với
+     Hình 11.1; Câu hỏi tr.45; Hoạt động tr.45 – đồ thị p–V, quá trình đẳng tích; Bài tập ví dụ tr.45 (cái bơm); phiếu học tập lập phương trình
+     Clapeyron từ điều kiện tiêu chuẩn; 5 câu trắc nghiệm; Vận dụng: bóng thám không, túi khí ô tô; hướng dẫn về nhà).
+   - PowerPoint bộ PPTVL 12: "BÀI 11- PHƯƠNG TRÌNH TRẠNG THÁI KHÍ LÍ TƯỞNG_VL12 KNTT.pptx" (fileId 1JlufZ9q6PO25jgGpPa5jofmL3AR01QCS):
+     cách chuyển trạng thái khác (đẳng áp rồi đẳng nhiệt), giải thích khí thực – khí lí tưởng, R = 0,082 L·atm/(mol·K), các ứng dụng
+     (khí cầu, bình khí, đồ lặn, điều hoà, máy nén khí, dự báo thời tiết), 10 câu trắc nghiệm, 6 câu trả lời ngắn.
+   - Trang bài học bai/vl12-khi-li-tuong.json (tên tiếng Anh, thuật ngữ). Chưa có hình SVG của bài → vẽ mới trong vl12-bai11/
+     (Hình 11.1 vẽ lại thành sơ đồ ba trạng thái và đồ thị p–V).
+   ĐÃ BỎ / ĐÃ SỬA / CẦN XEM LẠI (thầy xem lại):
+   - Bóng thám không: KGV ghi bán kính lúc ở trên cao "1 m", PPTVL 12 ghi "10 m". Bài giảng dùng 10 m (r₁ ≈ 7,6 m) và ghi chú: tỉ số r₁/r₂ ≈ 0,76
+     không đổi, nếu SGK ghi 1 m thì r₁ ≈ 0,76 m. Thầy đối chiếu SGK tr.46.
+   - KGV câu 3 (cái bơm 100 cm³ giảm đi 20 cm³, 27 °C → 37 °C): tính lại p₂ ≈ 1,29·10⁵ Pa → chọn 1,3·10⁵ Pa.
+   - PPTVL 12: câu trắc nghiệm 5, 6 (đồ thị) và 6 câu trả lời ngắn mất hết số liệu khi đọc → không dùng. Câu 10 bị lỗi chữ → viết lại phương án.
+     Tiêu đề lạc "BÀI 01", "MÔ HÌNH ĐỘNG HỌC PHÂN TỬ CHẤT KHÍ", "LƯỢNG CHẤT, MOL (MỞ RỘNG)" là lỗi bố cục trong tệp gốc, đã bỏ.
+   - Túi khí ô tô (liên môn Hoá học) để thành slide phần thêm (them: true); câu b) tính thể tích N₂ theo thể tích mol 24,0 L/mol ≈ 55,4 L.
+   - Phương trình Clapeyron SGK KNTT viết pV = nRT; tên "Clapeyron – Mendeleev" (khung 3439) chỉ nhắc ở hoạt động AI.
+   QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
+   lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
+   Tiếng Việt dùng dấu phẩy thập phân (8,31), tiếng Anh dùng dấu chấm (8.31). Không có video, không liên kết ngoài trang. */
+window.BAI_GIANG = {
+  ma: "vl12-bai11",
+  tomTat: "../#/bai/bai-11-phuong-trinh-trang-thai-cua-khi-li-tuong",
+  tieuDe: { vi: "Bài 11. Phương trình trạng thái của khí lí tưởng", en: "Lesson 11. The equation of state of an ideal gas" },
+
+  slides: [
+    /* ===== 1. Bìa ===== */
+    {
+      bia: true,
+      hd: { vi: "Chương II. Khí lí tưởng", en: "Chapter II. Ideal gases" },
+      tieu: { vi: "Bài 11. Phương trình trạng thái của khí lí tưởng", en: "Lesson 11. The equation of state of an ideal gas" },
+      khoi: [
+        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Thời lượng: 2 tiết · Tuần 14 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 14 (school teaching plan)" } }
+      ],
+      giang: [
+        ["Good morning, class. Today we study Lesson 11: the equation of state of an ideal gas.", "Chào cả lớp. Hôm nay chúng ta học Bài 11: Phương trình trạng thái của khí lí tưởng."],
+        ["We already know Boyle's law and Charles's law.", "Chúng ta đã biết định luật Boyle và định luật Charles."],
+        ["Today we join them into one equation for p, V and T.", "Hôm nay ta gộp chúng thành một phương trình cho p, V và T."]
+      ],
+      lenh: [
+        ["Open your textbooks to page 44, please.", "Các em mở sách trang 44."],
+        ["Work in pairs today.", "Hôm nay các em làm việc theo cặp."]
+      ],
+      tu: [["ideal gas", "/aɪˈdiːəl ɡæs/", "khí lí tưởng"], ["equation of state", "/ɪˈkweɪʒn əv steɪt/", "phương trình trạng thái"], ["state variable", "/steɪt ˈveəriəbl/", "thông số trạng thái"]],
+      meo: "Bài 2 tiết (Phụ lục III: tuần 14, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Phương trình trạng thái (Hoạt động tr.44, Câu hỏi và Hoạt động tr.45, bài tập ví dụ) – slide 2–10. Tiết 2: II. Phương trình Clapeyron, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố – slide 11–23. Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, phiếu học tập, vận dụng) và PPTVL 12 (cách chuyển trạng thái khác, ứng dụng, câu trắc nghiệm)."
+    },
+
+    /* ===== 2. Mục tiêu ===== */
+    {
+      phut: 2,
+      hd: { vi: "Mục tiêu · Objectives", en: "Objectives" },
+      tieu: { vi: "Sau bài học này, em sẽ…", en: "After this lesson, you will…" },
+      khoi: [
+        { ds: [
+          { vi: "**Kiến thức:** Sử dụng định luật Boyle và định luật Charles rút ra được phương trình trạng thái của khí lí tưởng.", en: "**Knowledge:** Use Boyle's law and Charles's law to derive the equation of state of an ideal gas." },
+          { vi: "**Kiến thức:** Vận dụng được phương trình trạng thái để giải bài tập và giải thích hiện tượng khi cả ba thông số p, V, T cùng thay đổi.", en: "**Knowledge:** Use the equation of state to solve problems and explain events when p, V and T all change." },
+          { vi: "**Năng lực:** Vận dụng kiến thức, kĩ năng để giải quyết vấn đề; tìm hiểu tự nhiên qua mô hình toán học và mô phỏng số.", en: "**Skills:** Use knowledge to solve problems; study nature with mathematical models and computer simulations." },
+          { vi: "**Phẩm chất:** Chăm học, tự giác tìm tài liệu; có trách nhiệm trong nhóm; trung thực khi báo cáo kết quả.", en: "**Attitudes:** Study hard and find materials yourself; be responsible in your group; report results honestly." }
+        ], so: true },
+        { p: { vi: "Nội dung: I. Phương trình trạng thái của một lượng khí xác định · II. Phương trình Clapeyron", en: "Outline: I. The equation of state of a fixed mass of gas · II. The Clapeyron equation" } }
+      ],
+      giang: [
+        ["Let's read our objectives together.", "Cùng đọc mục tiêu của bài."],
+        ["First, we derive the equation of state from two gas laws.", "Thứ nhất, ta rút ra phương trình trạng thái từ hai định luật chất khí."],
+        ["Second, we use it when pressure, volume and temperature all change.", "Thứ hai, ta vận dụng nó khi áp suất, thể tích và nhiệt độ cùng thay đổi."]
+      ],
+      hoiGV: [["What are the three state variables of a gas?", "Ba thông số trạng thái của chất khí là gì?", "Pressure p, volume V, absolute temperature T (áp suất, thể tích, nhiệt độ tuyệt đối)."]],
+      lenh: [["Read after me, please.", "Các em đọc theo thầy/cô."]],
+      tu: [["derive", "/dɪˈraɪv/", "rút ra, suy ra"], ["pressure", "/ˈpreʃə(r)/", "áp suất"], ["volume", "/ˈvɒljuːm/", "thể tích"]],
+      meo: "Mục tiêu lấy đúng ý “Yêu cầu cần đạt” của Phụ lục I (kiến thức – năng lực – phẩm chất), chỉ rút gọn câu chữ."
+    },
+
+    /* ===== 3. Năng lực số & AI ===== */
+    {
+      phut: 2,
+      hd: { vi: "Năng lực số & AI trong bài", en: "Digital skills & AI in this lesson" },
+      tieu: { vi: "Năng lực số và trí tuệ nhân tạo (AI)", en: "Digital competence and artificial intelligence (AI)" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Mã", en: "Code" }, { vi: "Em sẽ làm gì?", en: "What will you do?" }],
+          hang: [
+            [{ vi: "3.2.NC1a", en: "3.2.NC1a" }, { vi: "Gộp hai mô hình Boyle và Charles vào một mô hình số (bảng tính) để tạo nội dung mới: phương trình trạng thái.", en: "Combine the Boyle and Charles models into one digital model (a spreadsheet) to make new content: the equation of state." }],
+            [{ vi: "5.2.NC1b", en: "5.2.NC1b" }, { vi: "Dùng phần mềm tính toán hoặc mô phỏng làm giải pháp công nghệ để giải bài tập vận dụng.", en: "Use calculation or simulation software as a technology solution to solve application problems." }],
+            [{ vi: "2.2.NC1a", en: "2.2.NC1a" }, { vi: "Chia sẻ cách giải và học liệu số về khí lí tưởng với bạn qua nền tảng số phù hợp (nhóm lớp).", en: "Share solutions and digital materials about ideal gases with classmates on a suitable platform (class group)." }],
+            [{ vi: "AI – NLc", en: "AI – NLc" }, { vi: "Tích hợp các mô hình định luật riêng lẻ vào một công cụ giải bài tập tổng quát; đánh giá giải pháp công nghệ trong quản lí khí hoá lỏng.", en: "Join single-law models into one general problem solver; judge technology solutions for managing liquefied gas." }],
+            [{ vi: "AI – NLd", en: "AI – NLd" }, { vi: "Kiểm thử, điều chỉnh tham số p, V, T trong mô hình để kết quả khớp phương trình Clapeyron (pV = nRT).", en: "Test and adjust p, V, T in the model so the output matches the Clapeyron equation (pV = nRT)." }]
+          ]
+        } },
+        { p: { vi: "Mục tiêu AI: hiểu cách AI tích hợp nhiều nguồn dữ liệu (nhiều thông số trạng thái) để xây dựng một mô hình toán học tổng quát.", en: "AI goal: understand how AI joins many data sources (many state variables) to build one general mathematical model." } }
+      ],
+      giang: [
+        ["In this lesson we also practise digital skills.", "Trong bài này, chúng ta cũng rèn năng lực số."],
+        ["You will build a small spreadsheet model and test it.", "Các em sẽ xây dựng một mô hình bảng tính nhỏ và kiểm thử nó."],
+        ["We will also check answers from an AI chatbot with physics.", "Ta cũng kiểm tra câu trả lời của chatbot AI bằng kiến thức vật lí."]
+      ],
+      hoiGV: [["Why do we need one model instead of two laws?", "Vì sao cần một mô hình thay cho hai định luật?", "Because in real life p, V and T often change together (vì thực tế cả ba thông số thường cùng thay đổi)."]],
+      tu: [["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["model", "/ˈmɒdl/", "mô hình"], ["parameter", "/pəˈræmɪtə(r)/", "tham số"]],
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 14–15 và nhiệm vụ về nhà."
+    },
+
+    /* ===== 4. Khởi động ===== */
+    {
+      phut: 3,
+      hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
+      tieu: { vi: "Ba thông số cùng thay đổi thì sao?", en: "What if all three variables change?" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Định luật", en: "Law" }, { vi: "Thông số không đổi", en: "Constant" }, { vi: "Hệ thức", en: "Relation" }],
+          hang: [
+            [{ vi: "Boyle (đẳng nhiệt)", en: "Boyle (isothermal)" }, { vi: "T", en: "T" }, { vi: "pV = hằng số", en: "pV = constant" }],
+            [{ vi: "Charles (đẳng áp)", en: "Charles (isobaric)" }, { vi: "p", en: "p" }, { vi: "V/T = hằng số", en: "V/T = constant" }]
+          ]
+        } },
+        { p: { vi: "Các định luật Boyle và Charles chỉ cho mối liên hệ giữa hai cặp thông số “áp suất – thể tích” và “thể tích – nhiệt độ” của một khối lượng khí xác định.", en: "Boyle's law and Charles's law only link two pairs of variables, “pressure – volume” and “volume – temperature”, for a fixed mass of gas." } },
+        { p: { vi: "**Câu hỏi:** Làm thế nào để xác định mối liên hệ của cả ba thông số p, V, T? (Ví dụ: bơm xe đạp – khí bị nén và nóng lên.)", en: "**Question:** How can we find the link between all three variables p, V and T? (Example: a bicycle pump – the air is compressed and gets warm.)" } }
+      ],
+      giang: [
+        ["Let's review. Boyle's law: at constant temperature, pV is constant.", "Ôn lại nhé. Định luật Boyle: khi nhiệt độ không đổi, pV không đổi."],
+        ["Charles's law: at constant pressure, V over T is constant.", "Định luật Charles: khi áp suất không đổi, V chia T không đổi."],
+        ["But when you pump a tyre, the air is squeezed and also gets hot. What law do we use?", "Nhưng khi bơm xe, khí bị nén và còn nóng lên. Ta dùng định luật nào?"]
+      ],
+      hoiGV: [
+        ["In Boyle's law, which variable is constant?", "Trong định luật Boyle, thông số nào không đổi?", "Temperature T (nhiệt độ)."],
+        ["When you pump a tyre quickly, does the pump get warm?", "Khi bơm xe nhanh, thân bơm có nóng lên không?", "Yes, so T changes too (có, nên T cũng thay đổi)."]
+      ],
+      lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh một phút."]],
+      tu: [["isothermal", "/ˌaɪsəˈθɜːml/", "đẳng nhiệt"], ["isobaric", "/ˌaɪsəˈbærɪk/", "đẳng áp"], ["fixed mass", "/fɪkst mæs/", "khối lượng xác định"]],
+      meo: "Theo PowerPoint KGV và PPTVL 12, slide khởi động “Các định luật Boyle và Charles chỉ xác định mối liên hệ giữa hai cặp thông số…”. Ví dụ bơm xe đạp lấy từ phần ôn tập của bộ PPTVL 12 (Bài 12)."
+    },
+
+    /* ===== 5. Khởi động: ô chữ ===== */
+    {
+      phut: 5,
+      hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
+      tieu: { vi: "Trò chơi khởi động: Ô chữ bí mật", en: "Warm-up game: Secret crossword" },
+      khoi: [
+        { troChoi: {
+          loai: "oChu",
+          tuKhoa: "STATE",
+          hang: [
+            { dap: "PRESSURE", vt: 3, goiY: { vi: "Đại lượng kí hiệu p, đơn vị Pa (8 chữ cái).", en: "The quantity with symbol p, unit Pa (8 letters)." } },
+            { dap: "TEMPERATURE", vt: 0, goiY: { vi: "Thông số trạng thái đo bằng kelvin (K).", en: "The state variable measured in kelvin (K)." } },
+            { dap: "CHARLES", vt: 2, goiY: { vi: "Tên định luật của quá trình đẳng áp.", en: "The name of the law for an isobaric process." } },
+            { dap: "ABSOLUTE", vt: 6, goiY: { vi: "Nhiệt độ … – nhiệt độ theo thang Kelvin (8 chữ cái).", en: "… temperature – temperature on the Kelvin scale (8 letters)." } },
+            { dap: "VOLUME", vt: 5, goiY: { vi: "Thông số trạng thái kí hiệu V.", en: "The state variable with symbol V." } }
+          ],
+          loiKet: { vi: "STATE – trạng thái: hôm nay ta học phương trình trạng thái (equation of state)!", en: "STATE – today we learn the equation of state!" }
+        } }
+      ],
+      giang: [
+        ["Let's play a crossword. There are five rows and one secret keyword.", "Chơi ô chữ nhé. Có năm hàng ngang và một từ khoá bí mật."],
+        ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
+      ],
+      hoiGV: [["Which row do you choose?", "Đội em chọn hàng số mấy?", ""], ["What do you think the keyword is?", "Em đoán từ khoá là gì?", "STATE (trạng thái)."]],
+      lenh: [["Team one, choose a row.", "Đội một chọn hàng."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]],
+      tu: [["keyword", "/ˈkiːwɜːd/", "từ khoá"], ["absolute temperature", "/ˈæbsəluːt ˈtemprətʃə(r)/", "nhiệt độ tuyệt đối"]],
+      meo: "Trò chơi ôn Bài 9, Bài 10 (không có trong PowerPoint). Nếu thiếu thời gian, chỉ mở 2–3 hàng rồi đoán từ khoá."
+    },
+
+    /* ===== 6. I. Hoạt động tr.44 ===== */
+    {
+      phut: 8,
+      hd: { vi: "Tiết 1 · I. Phương trình trạng thái", en: "Period 1 · I. The equation of state" },
+      tieu: { vi: "I. Lập phương trình trạng thái (Hoạt động SGK tr.44)", en: "I. Deriving the equation of state (Activity, p. 44)" },
+      khoi: [
+        { hinh: "vl12-bai11/chuyen-trang-thai.svg", alt: "Ba trạng thái (1), (1'), (2) của một lượng khí: đẳng nhiệt rồi đẳng áp", w: 800, h: 360,
+          chu: { vi: "Hình 11.1 (vẽ lại): (1) → (1') đẳng nhiệt, (1') → (2) đẳng áp.", en: "Figure 11.1 (redrawn): (1) → (1') isothermal, (1') → (2) isobaric." } },
+        { ds: [
+          { vi: "(1) → (1') đẳng nhiệt (T₁ không đổi), định luật Boyle: **p₁V₁ = p₂V₁'** (1)", en: "(1) → (1') is isothermal (T₁ constant). Boyle's law: **p₁V₁ = p₂V₁'** (1)" },
+          { vi: "(1') → (2) đẳng áp (p₂ không đổi), định luật Charles: **V₁'/T₁ = V₂/T₂** ⇒ V₁' = V₂T₁/T₂ (2)", en: "(1') → (2) is isobaric (p₂ constant). Charles's law: **V₁'/T₁ = V₂/T₂** ⇒ V₁' = V₂T₁/T₂ (2)" },
+          { vi: "Thay (2) vào (1): p₁V₁ = p₂V₂T₁/T₂ ⇒ **p₁V₁/T₁ = p₂V₂/T₂**", en: "Put (2) into (1): p₁V₁ = p₂V₂T₁/T₂ ⇒ **p₁V₁/T₁ = p₂V₂/T₂**" }
+        ], so: true }
+      ],
+      giang: [
+        ["Look at Figure 11.1. The gas goes from state 1 to state 2 through state 1 prime.", "Quan sát Hình 11.1. Khí đi từ trạng thái 1 tới trạng thái 2 qua trạng thái 1 phẩy."],
+        ["From 1 to 1 prime, the temperature is constant. We use Boyle's law.", "Từ 1 sang 1 phẩy, nhiệt độ không đổi. Ta dùng định luật Boyle."],
+        ["From 1 prime to 2, the pressure is constant. We use Charles's law.", "Từ 1 phẩy sang 2, áp suất không đổi. Ta dùng định luật Charles."],
+        ["Then we remove V1 prime and get one equation.", "Sau đó khử V1 phẩy và được một phương trình."]
+      ],
+      hoiGV: [
+        ["What are the state variables in state 1 prime?", "Các thông số của trạng thái 1 phẩy là gì?", "p₂, V₁', T₁."],
+        ["Which quantity do we remove at the end?", "Cuối cùng ta khử đại lượng nào?", "V₁' (thể tích ở trạng thái trung gian)."]
+      ],
+      lenh: [["Work in pairs. Write the two equations in your notebook.", "Làm việc theo cặp. Viết hai phương trình vào vở."], ["Show me your result.", "Cho thầy/cô xem kết quả."]],
+      tu: [["intermediate state", "/ˌɪntəˈmiːdiət steɪt/", "trạng thái trung gian"], ["substitute", "/ˈsʌbstɪtjuːt/", "thay vào"], ["eliminate", "/ɪˈlɪmɪneɪt/", "khử"]],
+      meo: "Theo PowerPoint KGV, slide “Hoạt động (SGK – tr44)” và lời giải “(1) → (1') đẳng nhiệt: p₁V₁ = p₂V₁'; (1') → (2) đẳng áp”; PPTVL 12 ghi rõ trạng thái trung gian (1') (p₂, V₁', T₁). Hình 11.1 SGK vẽ lại thành sơ đồ xi lanh. Cho học sinh tự biến đổi trên vở 3 phút rồi mới chiếu dòng 3."
+    },
+
+    /* ===== 7. Kết luận phương trình trạng thái ===== */
+    {
+      phut: 4,
+      hd: { vi: "Tiết 1 · I. Phương trình trạng thái", en: "Period 1 · I. The equation of state" },
+      tieu: { vi: "Phương trình trạng thái của khí lí tưởng", en: "The equation of state of an ideal gas" },
+      khoi: [
+        { ghiNho: [
+          { vi: "Với một khối lượng khí lí tưởng xác định: **p₁V₁/T₁ = p₂V₂/T₂** hay **pV/T = hằng số** (11.1)", en: "For a fixed mass of an ideal gas: **p₁V₁/T₁ = p₂V₂/T₂** or **pV/T = constant** (11.1)" },
+          { vi: "Độ lớn của hằng số phụ thuộc vào lượng khí ta xét.", en: "The value of the constant depends on the amount of gas." },
+          { vi: "T là nhiệt độ tuyệt đối: T (K) = t (°C) + 273.", en: "T is the absolute temperature: T (K) = t (°C) + 273." }
+        ] },
+        { hoi: {
+          cau: { vi: "Một lượng khí xác định có áp suất tăng gấp đôi và nhiệt độ tuyệt đối tăng gấp đôi. Thể tích của khí", en: "A fixed mass of gas has its pressure doubled and its absolute temperature doubled. Its volume" },
+          chon: [
+            { vi: "không đổi.", en: "does not change." },
+            { vi: "tăng gấp đôi.", en: "is doubled." },
+            { vi: "giảm một nửa.", en: "is halved." },
+            { vi: "tăng gấp bốn.", en: "is four times bigger." }
+          ],
+          dung: 0,
+          giai: { vi: "V₂ = V₁·(p₁/p₂)·(T₂/T₁) = V₁·(1/2)·2 = V₁.", en: "V₂ = V₁·(p₁/p₂)·(T₂/T₁) = V₁·(1/2)·2 = V₁." }
+        } }
+      ],
+      giang: [
+        ["This is the equation of state of an ideal gas: p V over T is constant.", "Đây là phương trình trạng thái của khí lí tưởng: pV chia T không đổi."],
+        ["It is true for a fixed mass of gas. The constant depends on the amount of gas.", "Nó đúng cho một khối lượng khí xác định. Hằng số phụ thuộc lượng khí."],
+        ["Remember: T must be in kelvin.", "Nhớ: T phải tính bằng kelvin."]
+      ],
+      hoiGV: [["Can we use degrees Celsius in this equation?", "Có dùng độ C trong phương trình này được không?", "No, T must be absolute temperature in K (không, phải dùng nhiệt độ tuyệt đối)."]],
+      tu: [["absolute temperature", "/ˈæbsəluːt ˈtemprətʃə(r)/", "nhiệt độ tuyệt đối"], ["constant", "/ˈkɒnstənt/", "hằng số"]],
+      meo: "Theo PowerPoint KGV, slide “Kết luận” (phương trình (11.1), “Độ lớn của hằng số trên phụ thuộc vào lượng khí ta xét”). Lỗi hay gặp: thay t (°C) vào T."
+    },
+
+    /* ===== 8. Câu hỏi tr.45 ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · I. Phương trình trạng thái", en: "Period 1 · I. The equation of state" },
+      tieu: { vi: "Câu hỏi (SGK tr.45) – Thảo luận cặp đôi", en: "Questions (p. 45) – Pair discussion" },
+      khoi: [
+        { p: { vi: "**Câu 1.** Lập phương trình trạng thái bằng cách chuyển trạng thái khác Hình 11.1.", en: "**Question 1.** Derive the equation of state with a different path from Figure 11.1." } },
+        { ds: [
+          { vi: "(1) → (1') đẳng áp: trạng thái (1') là (p₁, V₁', T₂) ⇒ V₁/T₁ = V₁'/T₂ ⇒ V₁' = V₁T₂/T₁.", en: "(1) → (1') isobaric: state (1') is (p₁, V₁', T₂) ⇒ V₁/T₁ = V₁'/T₂ ⇒ V₁' = V₁T₂/T₁." },
+          { vi: "(1') → (2) đẳng nhiệt: p₁V₁' = p₂V₂ ⇒ p₁V₁T₂/T₁ = p₂V₂ ⇒ **p₁V₁/T₁ = p₂V₂/T₂**.", en: "(1') → (2) isothermal: p₁V₁' = p₂V₂ ⇒ p₁V₁T₂/T₁ = p₂V₂ ⇒ **p₁V₁/T₁ = p₂V₂/T₂**." },
+          { vi: "Kết quả như cũ: chuyển trạng thái không phụ thuộc cách chuyển, chỉ phụ thuộc trạng thái đầu và trạng thái cuối.", en: "Same result: the change depends only on the initial and final states, not on the path." }
+        ] },
+        { p: { vi: "**Câu 2.** Vì sao gọi (11.1) là phương trình trạng thái của **khí lí tưởng**? – Vì nó được xây dựng từ các định luật Boyle và Charles, là các định luật chỉ đúng với khí lí tưởng. Với khí thực, (11.1) chỉ gần đúng (đúng tốt ở áp suất thấp, nhiệt độ không quá thấp).", en: "**Question 2.** Why is (11.1) called the equation of state of an **ideal gas**? – Because it comes from Boyle's and Charles's laws, which are exact only for an ideal gas. For real gases, (11.1) is only approximate (good at low pressure and not too low temperature)." } }
+      ],
+      giang: [
+        ["Now try another path: first constant pressure, then constant temperature.", "Giờ thử cách khác: đẳng áp trước, đẳng nhiệt sau."],
+        ["You get the same equation. The path does not matter.", "Em được cùng một phương trình. Cách chuyển không quan trọng."],
+        ["Real gases follow this equation only approximately.", "Khí thực chỉ tuân theo phương trình này một cách gần đúng."]
+      ],
+      hoiGV: [
+        ["What are the variables of state 1 prime in the new path?", "Trạng thái 1 phẩy theo cách mới có các thông số nào?", "p₁, V₁', T₂."],
+        ["When does a real gas behave like an ideal gas?", "Khi nào khí thực gần giống khí lí tưởng?", "At low pressure and not too low temperature (áp suất thấp, nhiệt độ không quá thấp)."]
+      ],
+      lenh: [["Talk with your partner for two minutes.", "Trao đổi với bạn hai phút."], ["Pair three, please present your answer.", "Cặp số ba trình bày câu trả lời."]],
+      tu: [["path", "/pɑːθ/", "cách chuyển, đường đi"], ["real gas", "/rɪəl ɡæs/", "khí thực"], ["approximate", "/əˈprɒksɪmət/", "gần đúng"]],
+      meo: "Theo PowerPoint KGV, slide “Câu hỏi (SGK – tr45)” và lời giải của PPTVL 12 (trạng thái 1': p₁, V₁', T₂). Phần khí thực lấy từ lời giải câu 2 của PPTVL 12, đã rút gọn."
+    },
+
+    /* ===== 9. Hoạt động tr.45: đồ thị, đẳng tích ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · I. Phương trình trạng thái", en: "Period 1 · I. The equation of state" },
+      tieu: { vi: "Hoạt động (SGK tr.45): đồ thị p–V và quá trình đẳng tích", en: "Activity (p. 45): p–V graph and the isochoric process" },
+      khoi: [
+        { hinh: "vl12-bai11/do-thi-pV.svg", alt: "Đồ thị p–V: hai đường đẳng nhiệt T1, T2; quá trình (1) → (1') theo đường T1, (1') → (2) là đoạn nằm ngang", w: 800, h: 400,
+          chu: { vi: "Câu 1: (1) → (1') đi trên đường đẳng nhiệt T₁ (hypebol); (1') → (2) là đoạn thẳng nằm ngang (p₂ không đổi) tới đường đẳng nhiệt T₂ > T₁.", en: "Question 1: (1) → (1') follows the T₁ isotherm (a hyperbola); (1') → (2) is a horizontal line (p₂ constant) to the T₂ isotherm, T₂ > T₁." } },
+        { p: { vi: "**Câu 2.** Đẳng tích: V₁ = V₂ ⇒ **p₁/T₁ = p₂/T₂** hay **p/T = hằng số**: áp suất của một lượng khí xác định có thể tích không đổi tỉ lệ thuận với nhiệt độ tuyệt đối.", en: "**Question 2.** Isochoric: V₁ = V₂ ⇒ **p₁/T₁ = p₂/T₂** or **p/T = constant**: at constant volume, the pressure of a fixed mass of gas is proportional to its absolute temperature." } }
+      ],
+      giang: [
+        ["On the p–V graph, an isothermal process is a curve called a hyperbola.", "Trên đồ thị p–V, quá trình đẳng nhiệt là một đường cong gọi là hypebol."],
+        ["An isobaric process is a horizontal line.", "Quá trình đẳng áp là một đoạn thẳng nằm ngang."],
+        ["If the volume is constant, p over T is constant. This is the isochoric process.", "Nếu thể tích không đổi, p chia T không đổi. Đó là quá trình đẳng tích."]
+      ],
+      hoiGV: [
+        ["Which isotherm is at the higher temperature?", "Đường đẳng nhiệt nào ứng với nhiệt độ cao hơn?", "The one further from the axes, T₂ (đường xa gốc toạ độ hơn)."],
+        ["What does an isochoric process look like on a p–V graph?", "Quá trình đẳng tích trên đồ thị p–V có dạng gì?", "A vertical line (đoạn thẳng song song trục p)."]
+      ],
+      tu: [["isochoric", "/ˌaɪsəˈkɒrɪk/", "đẳng tích"], ["isotherm", "/ˈaɪsəθɜːm/", "đường đẳng nhiệt"], ["hyperbola", "/haɪˈpɜːbələ/", "hypebol"]],
+      meo: "Theo PowerPoint KGV và PPTVL 12, slide “Hoạt động (SGK – tr45)” (đồ thị trong hệ toạ độ p–V; hệ thức đẳng tích). Đồ thị vẽ lại, chỉ minh hoạ định tính. Liên hệ: săm xe để ngoài nắng dễ nổ (thể tích gần như không đổi, T tăng ⇒ p tăng)."
+    },
+
+    /* ===== 10. Bài tập ví dụ SGK ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · I. Phương trình trạng thái", en: "Period 1 · I. The equation of state" },
+      tieu: { vi: "Bài tập ví dụ (SGK tr.45): cái bơm", en: "Worked example (p. 45): a pump" },
+      khoi: [
+        { p: { vi: "Một cái bơm chứa 100 cm³ không khí ở 27 °C và áp suất 10⁵ Pa. Tính áp suất của không khí trong bơm khi nó bị nén xuống còn 20 cm³ và nhiệt độ tăng lên tới 39 °C.", en: "A pump holds 100 cm³ of air at 27 °C and 10⁵ Pa. Find the air pressure when it is compressed to 20 cm³ and its temperature rises to 39 °C." } },
+        { bang: {
+          dau: [{ vi: "", en: "" }, { vi: "p", en: "p" }, { vi: "V", en: "V" }, { vi: "T", en: "T" }],
+          hang: [
+            [{ vi: "Trạng thái 1", en: "State 1" }, { vi: "10⁵ Pa", en: "10⁵ Pa" }, { vi: "100 cm³", en: "100 cm³" }, { vi: "27 + 273 = 300 K", en: "27 + 273 = 300 K" }],
+            [{ vi: "Trạng thái 2", en: "State 2" }, { vi: "p₂ = ?", en: "p₂ = ?" }, { vi: "20 cm³", en: "20 cm³" }, { vi: "39 + 273 = 312 K", en: "39 + 273 = 312 K" }]
+          ]
+        } },
+        { p: { vi: "**Giải:** p₂ = p₁·(V₁/V₂)·(T₂/T₁) = 10⁵ · (100/20) · (312/300) = **5,2·10⁵ Pa**.", en: "**Solution:** p₂ = p₁·(V₁/V₂)·(T₂/T₁) = 10⁵ · (100/20) · (312/300) = **5.2 × 10⁵ Pa**." } },
+        { p: { vi: "Lưu ý: V₁, V₂ cùng đơn vị (cm³) là được, không cần đổi ra m³; T bắt buộc đổi ra K.", en: "Note: V₁ and V₂ only need the same unit (cm³), no need for m³; T must be in K." } }
+      ],
+      giang: [
+        ["First, write the two states in a table.", "Trước hết, ghi hai trạng thái vào bảng."],
+        ["Change degrees Celsius to kelvin: add two hundred and seventy-three.", "Đổi độ C sang kelvin: cộng thêm 273."],
+        ["Then use p one V one over T one equals p two V two over T two.", "Rồi dùng p1V1/T1 = p2V2/T2."]
+      ],
+      hoiGV: [
+        ["Why does the pressure rise more than five times?", "Vì sao áp suất tăng hơn 5 lần?", "Volume is 5 times smaller and temperature also rises (thể tích giảm 5 lần và nhiệt độ còn tăng)."],
+        ["Do we need to change cm³ to m³?", "Có cần đổi cm³ ra m³ không?", "No, the same unit on both sides is enough (không, chỉ cần cùng đơn vị hai vế)."]
+      ],
+      lenh: [["Solve it in your notebook. You have three minutes.", "Giải vào vở. Các em có ba phút."], ["Swap notebooks and check your partner's answer.", "Đổi vở và kiểm tra bài của bạn."]],
+      tu: [["pump", "/pʌmp/", "cái bơm"], ["compress", "/kəmˈpres/", "nén"], ["initial state", "/ɪˈnɪʃl steɪt/", "trạng thái đầu"], ["final state", "/ˈfaɪnl steɪt/", "trạng thái cuối"]],
+      meo: "Theo PowerPoint KGV, slide “Bài tập ví dụ (SGK – tr45)”. Đã tính lại: 10⁵·5·1,04 = 5,2·10⁵ Pa. Hết tiết 1: giao về nhà đọc trước mục II (phiếu học tập)."
+    },
+
+    /* ===== 11. II. Phương trình Clapeyron ===== */
+    {
+      phut: 8,
+      hd: { vi: "Tiết 2 · II. Phương trình Clapeyron", en: "Period 2 · II. The Clapeyron equation" },
+      tieu: { vi: "II. Phương trình Clapeyron (phiếu học tập)", en: "II. The Clapeyron equation (worksheet)" },
+      khoi: [
+        { ds: [
+          { vi: "Xét n mol khí lí tưởng ở điều kiện tiêu chuẩn: p₀ = 1,013·10⁵ Pa; T₀ = 273 K; V₀ = n · 22,4 lít = n · 22,4·10⁻³ m³.", en: "Take n moles of an ideal gas at standard conditions: p₀ = 1.013 × 10⁵ Pa; T₀ = 273 K; V₀ = n × 22.4 litres = n × 22.4 × 10⁻³ m³." },
+          { vi: "Chuyển sang trạng thái (p, V, T): pV/T = p₀V₀/T₀ = n · (1,013·10⁵ · 22,4·10⁻³)/273 ≈ n · 8,31 (J/K).", en: "Change to the state (p, V, T): pV/T = p₀V₀/T₀ = n × (1.013 × 10⁵ × 22.4 × 10⁻³)/273 ≈ n × 8.31 (J/K)." }
+        ], so: true },
+        { ghiNho: [
+          { vi: "**pV = nRT** (phương trình Clapeyron), với R = 8,31 J/(mol·K) là hằng số khí lí tưởng; n = m/M là số mol khí.", en: "**pV = nRT** (the Clapeyron equation), where R = 8.31 J/(mol·K) is the ideal gas constant; n = m/M is the number of moles." },
+          { vi: "Đơn vị: p (Pa), V (m³), T (K). Nếu dùng p (atm), V (lít) thì R = 0,082 L·atm/(mol·K).", en: "Units: p (Pa), V (m³), T (K). With p in atm and V in litres, R = 0.082 L·atm/(mol·K)." }
+        ] }
+      ],
+      giang: [
+        ["At standard conditions, one mole of any gas takes about twenty-two point four litres.", "Ở điều kiện tiêu chuẩn, một mol khí bất kì chiếm khoảng 22,4 lít."],
+        ["Put these numbers into p V over T. We get n times eight point three one.", "Thay các số này vào pV/T. Ta được n nhân 8,31."],
+        ["So p V equals n R T. This is the Clapeyron equation.", "Vậy pV = nRT. Đó là phương trình Clapeyron."]
+      ],
+      hoiGV: [
+        ["What are the standard conditions?", "Điều kiện tiêu chuẩn là gì?", "0 °C (273 K) and 1 atm = 1.013 × 10⁵ Pa."],
+        ["How do we find the number of moles from the mass?", "Tính số mol từ khối lượng thế nào?", "n = m/M (khối lượng chia khối lượng mol)."]
+      ],
+      lenh: [["Fill in the worksheet in pairs.", "Điền phiếu học tập theo cặp."], ["Check the units carefully.", "Kiểm tra đơn vị cẩn thận."]],
+      tu: [["standard conditions", "/ˈstændəd kənˈdɪʃnz/", "điều kiện tiêu chuẩn"], ["mole", "/məʊl/", "mol"], ["molar mass", "/ˈməʊlə mæs/", "khối lượng mol"], ["gas constant", "/ɡæs ˈkɒnstənt/", "hằng số khí"]],
+      meo: "Theo PowerPoint KGV, “PHIẾU HỌC TẬP” lập phương trình Clapeyron từ điều kiện tiêu chuẩn; PPTVL 12 thêm R = 0,082 L·atm/(mol·K) và đơn vị. Đã tính lại 1,013·10⁵·22,4·10⁻³/273 = 8,312 ≈ 8,31. PowerPoint KGV ghi lỗi “J/mil.K” → J/(mol·K)."
+    },
+
+    /* ===== 12. Ví dụ Clapeyron ===== */
+    {
+      phut: 3,
+      hd: { vi: "Tiết 2 · II. Phương trình Clapeyron", en: "Period 2 · II. The Clapeyron equation" },
+      tieu: { vi: "Ví dụ: số mol khí trong bình", en: "Example: moles of gas in a container" },
+      khoi: [
+        { p: { vi: "Một bình kín dung tích 10 lít chứa khí ở 27 °C, áp suất 2,49·10⁵ Pa. Tính số mol khí trong bình.", en: "A closed 10-litre container holds gas at 27 °C and 2.49 × 10⁵ Pa. Find the number of moles of gas." } },
+        { p: { vi: "**Giải:** V = 10·10⁻³ m³; T = 300 K. n = pV/(RT) = (2,49·10⁵ · 10⁻²)/(8,31 · 300) ≈ **1,0 mol**.", en: "**Solution:** V = 10 × 10⁻³ m³; T = 300 K. n = pV/(RT) = (2.49 × 10⁵ × 10⁻²)/(8.31 × 300) ≈ **1.0 mol**." } },
+        { hoi: {
+          cau: { vi: "Hai bình A và B cùng chứa khí helium ở cùng nhiệt độ. Áp suất ở bình A gấp đôi bình B; dung tích bình B gấp đôi bình A. Khi đó", en: "Containers A and B both hold helium at the same temperature. The pressure in A is twice that in B; the volume of B is twice that of A. Then" },
+          chon: [
+            { vi: "số nguyên tử ở bình A nhiều hơn.", en: "A has more atoms." },
+            { vi: "số nguyên tử ở bình B nhiều hơn.", en: "B has more atoms." },
+            { vi: "số nguyên tử ở hai bình như nhau.", en: "both have the same number of atoms." },
+            { vi: "mật độ nguyên tử ở hai bình như nhau.", en: "both have the same number of atoms per unit volume." }
+          ],
+          dung: 2,
+          giai: { vi: "n = pV/(RT): p_A·V_A = 2p_B · V_B/2 = p_B·V_B, cùng T ⇒ cùng số mol, cùng số nguyên tử (mật độ ở A gấp đôi).", en: "n = pV/(RT): p_A·V_A = 2p_B × V_B/2 = p_B·V_B, same T ⇒ same moles, same number of atoms (A is twice as dense)." }
+        } }
+      ],
+      giang: [
+        ["Use p V equals n R T with SI units: pascal, cubic metre, kelvin.", "Dùng pV = nRT với đơn vị SI: pascal, mét khối, kelvin."],
+        ["Ten litres is ten times ten to the minus three cubic metres.", "Mười lít bằng 10 nhân 10 mũ trừ 3 mét khối."]
+      ],
+      hoiGV: [["What is wrong if you put V = 10 into the formula with R = 8.31?", "Sai ở đâu nếu thay V = 10 vào công thức với R = 8,31?", "V must be in m³, not litres (V phải đổi ra m³)."]],
+      tu: [["container", "/kənˈteɪnə(r)/", "bình chứa"], ["helium", "/ˈhiːliəm/", "khí helium"]],
+      meo: "Ví dụ số mol lấy từ câu hỏi tự kiểm tra của trang bài học (tính lại n = 0,999 ≈ 1,0 mol). Câu trắc nghiệm theo PowerPoint PPTVL 12, câu 9 (bình heli A, B)."
+    },
+
+    /* ===== 13. Luyện tập: trắc nghiệm ===== */
+    {
+      phut: 5,
+      hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
+      tieu: { vi: "Luyện tập: trắc nghiệm nhanh", en: "Practice: quick quiz" },
+      khoi: [
+        { hoi: {
+          cau: { vi: "Hệ thức nào sau đây **không** phù hợp với phương trình trạng thái của khí lí tưởng?", en: "Which relation does **not** fit the equation of state of an ideal gas?" },
+          chon: [
+            { vi: "pV/T = hằng số.", en: "pV/T = constant." },
+            { vi: "p₁V₁T₂ = p₂V₂T₁.", en: "p₁V₁T₂ = p₂V₂T₁." },
+            { vi: "pV tỉ lệ thuận với T.", en: "pV is proportional to T." },
+            { vi: "pT/V = hằng số.", en: "pT/V = constant." }
+          ],
+          dung: 3,
+          giai: { vi: "Phương trình trạng thái: pV/T = hằng số ⇔ p₁V₁T₂ = p₂V₂T₁ ⇔ pV ~ T. Hệ thức pT/V sai.", en: "The equation is pV/T = constant ⇔ p₁V₁T₂ = p₂V₂T₁ ⇔ pV ~ T. The relation pT/V is wrong." }
+        } },
+        { hoi: {
+          cau: { vi: "Xét 1 mol khí có áp suất p, thể tích V, nhiệt độ T. Phương trình liên hệ là", en: "For 1 mole of gas at pressure p, volume V and temperature T, the relation is" },
+          chon: [{ vi: "pV = R.", en: "pV = R." }, { vi: "pV = 1.", en: "pV = 1." }, { vi: "pV = T.", en: "pV = T." }, { vi: "pV = RT.", en: "pV = RT." }],
+          dung: 3,
+          giai: { vi: "n = 1 mol ⇒ pV = RT.", en: "n = 1 mol ⇒ pV = RT." }
+        } },
+        { hoi: {
+          cau: { vi: "Quả bóng bàn bị bẹp (không thủng) thả vào nước nóng thì phồng lên như cũ. Các thông số của khí trong bóng bị thay đổi là", en: "A dented (not punctured) table-tennis ball is put in hot water and pops back. Which variables of the air inside change?" },
+          chon: [{ vi: "nhiệt độ, thể tích.", en: "temperature and volume." }, { vi: "thể tích, nhiệt độ và áp suất.", en: "volume, temperature and pressure." }, { vi: "áp suất, thể tích.", en: "pressure and volume." }, { vi: "áp suất, nhiệt độ.", en: "pressure and temperature." }],
+          dung: 1,
+          giai: { vi: "Khí nóng lên (T tăng), áp suất tăng đẩy vỏ bóng phồng ra (V tăng): cả ba thông số thay đổi.", en: "The air warms up (T rises), its pressure rises and pushes the ball out (V rises): all three variables change." }
+        } }
+      ],
+      giang: [["Choose the correct answer. You have thirty seconds for each question.", "Chọn đáp án đúng. Mỗi câu có ba mươi giây."]],
+      hoiGV: [["Is mass a state variable?", "Khối lượng có phải thông số trạng thái không?", "No. The state variables are p, V, T (không)."]],
+      lenh: [["Show me A, B, C or D with your fingers.", "Giơ ngón tay chọn A, B, C hoặc D."]],
+      tu: [["proportional to", "/prəˈpɔːʃənl tə/", "tỉ lệ thuận với"], ["dented", "/ˈdentɪd/", "bị bẹp"]],
+      meo: "Theo PowerPoint KGV (câu 1, câu 2, câu 5 – khối lượng không phải thông số trạng thái, dùng làm câu hỏi miệng) và PPTVL 12 (câu 1, câu 3 – quả bóng bàn). Phương án câu 1 KGV bị mất công thức → dùng phương án của PPTVL 12."
+    },
+
+    /* ===== 14. Năng lực số: mô hình bảng tính ===== */
+    {
+      phut: 5,
+      hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
+      tieu: { vi: "Hoạt động: mô hình số “máy giải bài tập khí”", en: "Activity: a digital “gas problem solver”" },
+      khoi: [
+        { ds: [
+          { vi: "Mở bảng tính (Excel/Google Sheets). Hàng 1 ghi tiêu đề: A p₁, B V₁, C T₁ (K), D p₂, E V₂, F T₂ (K).", en: "Open a spreadsheet (Excel/Google Sheets). Row 1 headings: A p₁, B V₁, C T₁ (K), D p₂, E V₂, F T₂ (K)." },
+          { vi: "Ô D2 tính p₂ từ phương trình trạng thái: `=A2*B2*F2/(C2*E2)`.", en: "Cell D2 finds p₂ from the equation of state: `=A2*B2*F2/(C2*E2)`." },
+          { vi: "**Kiểm thử 1 (Boyle):** cho F2 = C2 ⇒ kết quả phải đúng p₁V₁ = p₂V₂. **Kiểm thử 2 (Charles):** chọn V₂ để p₂ = p₁ ⇒ phải có V/T không đổi.", en: "**Test 1 (Boyle):** set F2 = C2 ⇒ the result must give p₁V₁ = p₂V₂. **Test 2 (Charles):** choose V₂ so that p₂ = p₁ ⇒ V/T must stay constant." },
+          { vi: "**Kiểm thử 3:** nhập bài tập ví dụ (10⁵; 100; 300; ?; 20; 312) ⇒ phải được 520 000 Pa.", en: "**Test 3:** enter the worked example (10⁵; 100; 300; ?; 20; 312) ⇒ you must get 520 000 Pa." },
+          { vi: "Thêm cột G n = pV/(RT) (V tính bằng m³) để kiểm tra lượng khí không đổi giữa hai trạng thái. Chia sẻ tệp vào nhóm lớp kèm một bài tự ra.", en: "Add column G: n = pV/(RT) (V in m³) to check that the amount of gas stays the same. Share the file in the class group with one problem you made." }
+        ], so: true },
+        { p: { vi: "Không có máy tính: làm bảng trên giấy, dùng máy tính cầm tay cho từng hàng.", en: "No computers: make the table on paper and use a calculator for each row." } }
+      ],
+      giang: [
+        ["Let's build a small model in a spreadsheet.", "Hãy xây dựng một mô hình nhỏ trong bảng tính."],
+        ["One formula joins Boyle's law and Charles's law.", "Một công thức gộp cả định luật Boyle và định luật Charles."],
+        ["Test your model with cases you already know.", "Kiểm thử mô hình bằng những trường hợp em đã biết."]
+      ],
+      hoiGV: [
+        ["If T₂ = T₁, which law does the model become?", "Nếu T₂ = T₁, mô hình trở thành định luật nào?", "Boyle's law (định luật Boyle)."],
+        ["Why do we test the model with a known answer?", "Vì sao kiểm thử mô hình bằng bài đã biết đáp số?", "To find mistakes in the formula (để phát hiện lỗi công thức)."]
+      ],
+      lenh: [["Work in groups of four. One student types, the others check.", "Làm nhóm bốn bạn. Một bạn nhập, các bạn khác kiểm tra."]],
+      tu: [["formula", "/ˈfɔːmjələ/", "công thức"], ["test case", "/test keɪs/", "trường hợp kiểm thử"], ["share", "/ʃeə(r)/", "chia sẻ"]],
+      meo: "Hoạt động đáp ứng năng lực số 3.2.NC1a (tích hợp dữ liệu Boyle, Charles vào mô hình số), 5.2.NC1b (phần mềm làm giải pháp công nghệ), 2.2.NC1a (chia sẻ qua nhóm lớp) theo Phụ lục I/III. Không có trong PowerPoint. Có thể giao làm ở nhà nếu phòng học không có máy tính."
+    },
+
+    /* ===== 15. AI: kiểm thử mô hình ===== */
+    {
+      phut: 4,
+      hd: { vi: "AI trong bài · AI in this lesson", en: "AI in this lesson" },
+      tieu: { vi: "AI: tích hợp mô hình và kiểm thử kết quả", en: "AI: joining models and testing results" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Đầu vào (input)", en: "Input" }, { vi: "Mô hình (model)", en: "Model" }, { vi: "Đầu ra (output)", en: "Output" }],
+          hang: [[{ vi: "p, V, T, n của khí", en: "p, V, T, n of the gas" }, { vi: "pV = nRT (gộp Boyle + Charles + đẳng tích)", en: "pV = nRT (Boyle + Charles + isochoric together)" }, { vi: "thông số còn thiếu", en: "the missing variable" }]]
+        } },
+        { ds: [
+          { vi: "Hỏi một chatbot AI: “Bình 10 L chứa khí ở 27 °C, 2,49·10⁵ Pa. Có bao nhiêu mol?” So sánh với kết quả bảng tính (≈ 1,0 mol).", en: "Ask an AI chatbot: “A 10 L container holds gas at 27 °C and 2.49 × 10⁵ Pa. How many moles?” Compare with your spreadsheet (≈ 1.0 mol)." },
+          { vi: "Kiểm tra AI: có đổi °C ra K không? Có đổi lít ra m³ không? Nếu AI sai, sửa câu lệnh (prompt) rồi hỏi lại.", en: "Check the AI: did it change °C to K? Litres to m³? If it is wrong, improve the prompt and ask again." },
+          { vi: "**Khí hoá lỏng (bình gas):** trong bình có cả chất lỏng và hơi, áp suất phụ thuộc nhiệt độ chứ không theo pV = nRT. Nếu AI áp dụng máy móc pV = nRT cho bình gas là sai. Vì sao không được để bình gas gần nguồn nhiệt?", en: "**Liquefied gas (gas cylinder):** it holds liquid and vapour; its pressure depends on temperature and does not follow pV = nRT. An AI that uses pV = nRT here is wrong. Why must a gas cylinder be kept away from heat?" }
+        ] }
+      ],
+      giang: [
+        ["An AI tool joins many inputs into one model, like p V equals n R T.", "Công cụ AI gộp nhiều đầu vào thành một mô hình, giống như pV = nRT."],
+        ["But we must test the answer with physics.", "Nhưng ta phải kiểm tra câu trả lời bằng vật lí."],
+        ["A model is only true when its conditions are true.", "Một mô hình chỉ đúng khi điều kiện của nó được thoả mãn."]
+      ],
+      hoiGV: [
+        ["What mistake do AI tools often make in gas problems?", "Công cụ AI hay mắc lỗi gì trong bài tập chất khí?", "Using °C instead of K, or litres with R = 8.31 (dùng °C thay K, dùng lít với R = 8,31)."],
+        ["Why is it dangerous to heat a gas cylinder?", "Vì sao đốt nóng bình gas là nguy hiểm?", "Temperature rises, pressure rises a lot, the cylinder may explode (nhiệt độ tăng, áp suất tăng mạnh, bình có thể nổ)."]
+      ],
+      lenh: [["Write down the AI answer and your own answer side by side.", "Ghi câu trả lời của AI và của em cạnh nhau."]],
+      tu: [["prompt", "/prɒmpt/", "câu lệnh cho AI"], ["liquefied gas", "/ˈlɪkwɪfaɪd ɡæs/", "khí hoá lỏng"], ["condition", "/kənˈdɪʃn/", "điều kiện"]],
+      meo: "Đáp ứng mục tiêu AI và khung 3439 NLc (tích hợp mô hình riêng lẻ; đánh giá giải pháp quản lí khí hoá lỏng) và NLd (kiểm thử, điều chỉnh tham số để khớp phương trình Clapeyron – Mendeleev) theo Phụ lục I/III. Không bắt buộc có mạng: giáo viên có thể chiếu sẵn một câu trả lời AI (có lỗi đổi đơn vị) để học sinh tìm lỗi. Nhấn mạnh an toàn bình gas: phương trình khí lí tưởng không áp dụng cho phần chất lỏng trong bình."
+    },
+
+    /* ===== 16. Luyện tập: bài tập tính toán ===== */
+    {
+      phut: 5,
+      hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
+      tieu: { vi: "Luyện tập: bài tập tính toán", en: "Practice: calculation problems" },
+      khoi: [
+        { cot: [
+          [
+            { p: { vi: "**Bài 1.** Cái bơm chứa 100 cm³ không khí ở 27 °C, 10⁵ Pa. Nén khí để thể tích giảm đi 20 cm³ thì nhiệt độ tăng tới 37 °C. Áp suất khí lúc này?", en: "**Problem 1.** A pump holds 100 cm³ of air at 27 °C and 10⁵ Pa. The volume is reduced by 20 cm³ and the temperature rises to 37 °C. Find the new pressure." } },
+            { p: { vi: "V₂ = 80 cm³; T₂ = 310 K. p₂ = 10⁵ · (100/80) · (310/300) ≈ **1,3·10⁵ Pa** (1,29·10⁵ Pa).", en: "V₂ = 80 cm³; T₂ = 310 K. p₂ = 10⁵ × (100/80) × (310/300) ≈ **1.3 × 10⁵ Pa** (1.29 × 10⁵ Pa)." } }
+          ],
+          [
+            { p: { vi: "**Bài 2.** Bình kín thể tích không đổi chứa 1 kg khí ở 10⁷ Pa. Lấy bớt khí đến khi áp suất còn 2,5·10⁶ Pa, nhiệt độ không đổi. Khối lượng khí đã lấy ra?", en: "**Problem 2.** A rigid closed tank holds 1 kg of gas at 10⁷ Pa. Some gas is let out until the pressure is 2.5 × 10⁶ Pa, at constant temperature. What mass was let out?" } },
+            { p: { vi: "V, T không đổi ⇒ p ~ n ~ m: m₂ = 1 · (2,5·10⁶/10⁷) = 0,25 kg. Lấy ra **0,75 kg**.", en: "V, T constant ⇒ p ~ n ~ m: m₂ = 1 × (2.5 × 10⁶/10⁷) = 0.25 kg. Let out **0.75 kg**." } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Problem one: the volume is reduced BY twenty, so the new volume is eighty.", "Bài 1: thể tích giảm ĐI 20, nên thể tích mới là 80."],
+        ["Problem two: the amount of gas changes, so we use p V equals n R T.", "Bài 2: lượng khí thay đổi, nên ta dùng pV = nRT."]
+      ],
+      hoiGV: [
+        ["In problem 2, can we use p₁V₁/T₁ = p₂V₂/T₂? Why?", "Ở bài 2 có dùng p₁V₁/T₁ = p₂V₂/T₂ được không? Vì sao?", "Not directly – the mass of gas changes (không trực tiếp, vì khối lượng khí thay đổi)."]
+      ],
+      lenh: [["Group A does problem 1, group B does problem 2.", "Nhóm A làm bài 1, nhóm B làm bài 2."]],
+      tu: [["rigid", "/ˈrɪdʒɪd/", "cứng, không biến dạng"], ["let out", "/let aʊt/", "xả ra, cho thoát ra"]],
+      meo: "Theo PowerPoint KGV, câu trắc nghiệm 3 (đáp án A. 1,3·10⁵ Pa – đã tính lại 1,29·10⁵ Pa) và câu 4 (0,75 kg). Bài 2 cũng là Bài tập ví dụ 3 của Bài 13 – có thể giới thiệu trước."
+    },
+
+    /* ===== 17. Luyện tập: hộp quà ===== */
+    {
+      phut: 5,
+      hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
+      tieu: { vi: "Trò chơi: Hộp quà bí mật", en: "Game: Mystery boxes" },
+      khoi: [
+        { troChoi: {
+          loai: "hopQua",
+          o: [
+            { cau: { vi: "Hằng số khí lí tưởng R có giá trị bằng", en: "The ideal gas constant R is" },
+              chon: ["8,31 J/(mol·K) / 8.31 J/(mol·K)", "0,083 J/(mol·K) / 0.083 J/(mol·K)", "1,38 J/(mol·K) / 1.38 J/(mol·K)", "22,4 J/(mol·K) / 22.4 J/(mol·K)"], dung: 0,
+              dap: { vi: "R = 8,31 J/(mol·K) (= 0,082 L·atm/(mol·K)).", en: "R = 8.31 J/(mol·K) (= 0.082 L·atm/(mol·K))." } },
+            { cau: { vi: "Khi ấn từ từ pit-tông xuống để nén khí trong xi lanh (nhiệt độ không đổi) thì", en: "When a piston is pushed down slowly to compress the gas in a cylinder (constant temperature)," },
+              chon: ["p tăng, V tăng / p rises, V rises", "p tăng, V giảm / p rises, V falls", "p tỉ lệ thuận với V / p is proportional to V", "nhiệt độ tăng mạnh / temperature rises a lot"], dung: 1,
+              dap: { vi: "Áp suất tăng, thể tích giảm (định luật Boyle).", en: "Pressure rises, volume falls (Boyle's law)." } },
+            { qua: { vi: "Hộp may mắn! Đội em được +2 điểm mà không cần trả lời.", en: "Lucky box! Your team gets two points without answering." } },
+            { cau: { vi: "Khối khí trong bình cầu được ngăn với khí quyển bằng một giọt thuỷ ngân trong ống nằm ngang. Khi làm nóng bình, quá trình biến đổi của khí là", en: "Air in a flask is sealed from the atmosphere by a drop of mercury in a horizontal tube. When the flask is warmed, the process is" },
+              chon: ["đẳng áp / isobaric", "đẳng tích / isochoric", "đẳng nhiệt / isothermal", "bất kì / any"], dung: 0,
+              dap: { vi: "Đẳng áp: giọt thuỷ ngân dịch chuyển để áp suất khí luôn bằng áp suất khí quyển.", en: "Isobaric: the mercury drop moves so the gas pressure always equals atmospheric pressure." } },
+            { cau: { vi: "Ở điều kiện tiêu chuẩn, 1 mol khí lí tưởng chiếm thể tích khoảng", en: "At standard conditions, 1 mole of an ideal gas takes up about" },
+              chon: ["2,24 lít / 2.24 L", "22,4 lít / 22.4 L", "224 lít / 224 L", "24,0 lít / 24.0 L"], dung: 1,
+              dap: { vi: "22,4 lít (0 °C, 1,013·10⁵ Pa).", en: "22.4 litres (0 °C, 1.013 × 10⁵ Pa)." } },
+            { cau: { vi: "Hằng số R bằng tích áp suất và thể tích", en: "The gas constant R equals the product of pressure and volume" },
+              chon: ["của 1 mol khí ở 0 °C / of 1 mole at 0 °C", "của 1 mol khí ở nhiệt độ bất kì chia cho nhiệt độ tuyệt đối đó / of 1 mole at any temperature divided by that absolute temperature", "của 1 mol khí ở nhiệt độ bất kì / of 1 mole at any temperature", "chia cho số mol ở 0 °C / divided by the moles at 0 °C"], dung: 1,
+              dap: { vi: "R = pV/T với n = 1 mol, ở nhiệt độ bất kì.", en: "R = pV/T for n = 1 mole, at any temperature." } },
+            { cau: { vi: "Đọc to bằng tiếng Anh: “pV = nRT”.", en: "Read aloud in English: “pV = nRT”." },
+              dap: { vi: "“p V equals n R T.”", en: "“p V equals n R T.”" } }
+          ]
+        } }
+      ],
+      giang: [
+        ["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."],
+        ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
+      ],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""], ["Can you explain your answer?", "Em giải thích được không?", ""]],
+      lenh: [["You have ten seconds to discuss with your team.", "Các em có mười giây để bàn với đội."]],
+      tu: [["piston", "/ˈpɪstən/", "pit-tông"], ["mercury", "/ˈmɜːkjəri/", "thuỷ ngân"], ["flask", "/flɑːsk/", "bình cầu"]],
+      meo: "Theo PowerPoint PPTVL 12, các câu trắc nghiệm 2, 4, 7, 8 (đã viết lại phương án câu 7: PowerPoint ghi “0,083 at.lít/mol.K; 0,081 atm.lít/mol.K; cả 3 đều đúng” – không đúng, giá trị chính xác là 0,082 L·atm/(mol·K)). Câu 4 thiếu hình: giáo viên vẽ nhanh bình cầu – ống nằm ngang – giọt thuỷ ngân lên bảng."
+    },
+
+    /* ===== 18. Vận dụng: bóng thám không ===== */
+    {
+      phut: 5,
+      hd: { vi: "Vận dụng · Application", en: "Application" },
+      tieu: { vi: "Vận dụng 1: Bóng thám không", en: "Application 1: A weather balloon" },
+      khoi: [
+        { p: { vi: "Bóng thám không được bơm khí nhẹ hơn không khí, bay lên các tầng khí quyển để đo nhiệt độ, độ ẩm, áp suất, tốc độ gió… Muốn chế tạo bóng có bán kính tăng tới 10 m khi bay ở tầng khí quyển có áp suất 0,3·10⁵ Pa, nhiệt độ 200 K. Bóng được bơm ở áp suất 1,02·10⁵ Pa, nhiệt độ 300 K. Bán kính bóng khi vừa bơm xong?", en: "A weather balloon is filled with a gas lighter than air and rises through the atmosphere to measure temperature, humidity, pressure, wind speed… It must swell to a radius of 10 m where the pressure is 0.3 × 10⁵ Pa and the temperature is 200 K. It is filled at 1.02 × 10⁵ Pa and 300 K. Find its radius just after filling." } },
+        { p: { vi: "**Giải:** V₁ = V₂ · (p₂/p₁) · (T₁/T₂). Vì V = (4/3)πr³ nên r₁³ = r₂³ · (0,3/1,02) · (300/200) ≈ 0,441 r₂³ ⇒ r₁ ≈ 0,761 r₂ ≈ **7,6 m**.", en: "**Solution:** V₁ = V₂ × (p₂/p₁) × (T₁/T₂). Since V = (4/3)πr³, r₁³ = r₂³ × (0.3/1.02) × (300/200) ≈ 0.441 r₂³ ⇒ r₁ ≈ 0.761 r₂ ≈ **7.6 m**." } },
+        { p: { vi: "Ứng dụng khác của phương trình trạng thái: thiết kế khí cầu, bình đựng khí, trang phục lặn, máy điều hoà, máy nén khí; nghiên cứu khí quyển để dự báo thời tiết.", en: "Other uses of the equation of state: designing hot-air balloons, gas cylinders, diving suits, air conditioners and air compressors; studying the atmosphere to forecast the weather." } }
+      ],
+      giang: [
+        ["High in the sky, the pressure is much lower, so the balloon gets much bigger.", "Trên cao, áp suất thấp hơn nhiều nên bóng phồng to hơn nhiều."],
+        ["The volume of a sphere is four thirds pi r cubed.", "Thể tích hình cầu bằng bốn phần ba pi r mũ ba."],
+        ["So the ratio of the radii is the cube root of the ratio of the volumes.", "Vậy tỉ số bán kính bằng căn bậc ba của tỉ số thể tích."]
+      ],
+      hoiGV: [
+        ["Why does the balloon get bigger as it rises?", "Vì sao bóng to dần khi bay lên?", "The outside pressure decreases (áp suất bên ngoài giảm)."],
+        ["Which two variables change in the opposite way here?", "Ở đây hai yếu tố nào tác dụng ngược nhau?", "Lower pressure makes it bigger, lower temperature makes it smaller (áp suất giảm làm bóng to ra, nhiệt độ giảm làm bóng nhỏ lại)."]
+      ],
+      lenh: [["Use your calculator for the cube root.", "Dùng máy tính để tính căn bậc ba."]],
+      tu: [["weather balloon", "/ˈweðə bəˈluːn/", "bóng thám không"], ["radius", "/ˈreɪdiəs/", "bán kính"], ["atmosphere", "/ˈætməsfɪə(r)/", "khí quyển"]],
+      meo: "Theo PowerPoint KGV và PPTVL 12, phần Vận dụng 1. Hai bộ ghi khác nhau: KGV “1 m”, PPTVL 12 “10 m”; tỉ số r₁/r₂ = ∛(0,4412) ≈ 0,761 nên nếu đề là 1 m thì r₁ ≈ 0,76 m. Thầy đối chiếu SGK. Phần ứng dụng theo PPTVL 12, mục “Vận dụng”."
+    },
+
+    /* ---- Thêm: túi khí ô tô ---- */
+    {
+      them: true, phut: 5,
+      hd: { vi: "Vận dụng · Application", en: "Application" },
+      tieu: { vi: "Vận dụng 2: Túi khí ô tô", en: "Application 2: A car airbag" },
+      khoi: [
+        { p: { vi: "Túi khí chứa NaN₃. Khi xe va chạm mạnh, cảm biến kích thích NaN₃ phân huỷ tạo Na và khí N₂ làm phồng túi. Trong túi có 100 g NaN₃; thể tích túi khi phồng là 48 lít; nhiệt độ 30 °C.", en: "An airbag holds NaN₃. In a crash, a sensor makes NaN₃ break down into Na and N₂ gas, which fills the bag. The bag holds 100 g of NaN₃; the inflated bag is 48 litres; the temperature is 30 °C." } },
+        { ds: [
+          { vi: "a) 2NaN₃ → 2Na + 3N₂: 130 g NaN₃ cho 84 g N₂.", en: "a) 2NaN₃ → 2Na + 3N₂: 130 g of NaN₃ gives 84 g of N₂." },
+          { vi: "b) 100 g NaN₃ cho m = 100·84/130 ≈ 64,6 g N₂ ⇒ n = 64,6/28 ≈ 2,31 mol (với thể tích mol 24,0 L/mol: ≈ 55,4 L).", en: "b) 100 g of NaN₃ gives m = 100 × 84/130 ≈ 64.6 g of N₂ ⇒ n = 64.6/28 ≈ 2.31 mol (with a molar volume of 24.0 L/mol: ≈ 55.4 L)." },
+          { vi: "c) p = nRT/V = 2,31 · 8,31 · 303/(48·10⁻³) ≈ **1,21·10⁵ Pa**.", en: "c) p = nRT/V = 2.31 × 8.31 × 303/(48 × 10⁻³) ≈ **1.21 × 10⁵ Pa**." }
+        ] }
+      ],
+      giang: [
+        ["This problem joins chemistry and physics.", "Bài này kết hợp hoá học và vật lí."],
+        ["First find the moles of nitrogen, then use p V equals n R T.", "Trước hết tìm số mol nitrogen, rồi dùng pV = nRT."]
+      ],
+      hoiGV: [["Why must the airbag fill in a very short time?", "Vì sao túi khí phải phồng trong thời gian rất ngắn?", "To protect the driver before the head hits the wheel (để bảo vệ người lái trước khi va vào vô lăng)."]],
+      tu: [["airbag", "/ˈeəbæɡ/", "túi khí"], ["sensor", "/ˈsensə(r)/", "cảm biến"], ["nitrogen", "/ˈnaɪtrədʒən/", "khí nitrogen"]],
+      meo: "Phần thêm (liên môn Hoá học), theo PowerPoint KGV và PPTVL 12, Vận dụng 2. Đã tính lại: n = 2,308 mol; p = 1,21·10⁵ Pa (khớp KGV). Nếu thiếu thời gian giao về nhà."
+    },
+
+    /* ===== 20. Củng cố: ghép thẻ ===== */
+    {
+      phut: 3,
+      hd: { vi: "Củng cố · Review", en: "Review" },
+      tieu: { vi: "Củng cố: Ghép thuật ngữ", en: "Review: Match the words" },
+      khoi: [
+        { p: { vi: "Chọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.", en: "Choose an English word, then choose its Vietnamese meaning." } },
+        { troChoi: {
+          loai: "ghepThe",
+          cap: [
+            ["ideal gas", "khí lí tưởng"],
+            ["equation of state", "phương trình trạng thái"],
+            ["state variable", "thông số trạng thái"],
+            ["isothermal", "đẳng nhiệt"],
+            ["isobaric", "đẳng áp"],
+            ["isochoric", "đẳng tích"],
+            ["gas constant", "hằng số khí"],
+            ["absolute temperature", "nhiệt độ tuyệt đối"],
+            ["standard conditions", "điều kiện tiêu chuẩn"],
+            ["molar mass", "khối lượng mol"]
+          ]
+        } }
+      ],
+      giang: [["Let's review the new words. Come to the board and match the cards.", "Cùng ôn lại từ mới. Em lên bảng ghép các thẻ."]],
+      hoiGV: [["Which process has a constant volume?", "Quá trình nào có thể tích không đổi?", "Isochoric (đẳng tích)."]],
+      lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"], ["Read the word aloud, please.", "Em đọc to từ đó nhé."]],
+      tu: [["match", "/mætʃ/", "ghép, nối"]],
+      meo: "Mỗi đội cử 1 bạn lên ghép, đội nhanh nhất được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+    },
+
+    /* ===== 21. Tổng kết ===== */
+    {
+      phut: 2,
+      hd: { vi: "Tổng kết · Summary", en: "Summary" },
+      tieu: { vi: "Em đã học", en: "What we have learnt" },
+      khoi: [
+        { ghiNho: [
+          { vi: "Phương trình trạng thái (khối lượng khí xác định): **p₁V₁/T₁ = p₂V₂/T₂** hay pV/T = hằng số. Chuyển trạng thái chỉ phụ thuộc trạng thái đầu và cuối.", en: "Equation of state (fixed mass): **p₁V₁/T₁ = p₂V₂/T₂** or pV/T = constant. The change depends only on the initial and final states." },
+          { vi: "Trường hợp riêng: T không đổi → pV = hằng số (Boyle); p không đổi → V/T = hằng số (Charles); V không đổi → p/T = hằng số (đẳng tích).", en: "Special cases: constant T → pV = constant (Boyle); constant p → V/T = constant (Charles); constant V → p/T = constant (isochoric)." },
+          { vi: "Phương trình Clapeyron: **pV = nRT**, R = 8,31 J/(mol·K), n = m/M. Dùng khi biết hoặc cần tìm lượng khí.", en: "The Clapeyron equation: **pV = nRT**, R = 8.31 J/(mol·K), n = m/M. Use it when the amount of gas is known or needed." },
+          { vi: "Luôn dùng nhiệt độ tuyệt đối T (K); kiểm tra đơn vị trước khi tin kết quả (của em hoặc của AI).", en: "Always use absolute temperature T (K); check the units before you trust a result (yours or an AI's)." }
+        ] }
+      ],
+      giang: [
+        ["Let's sum up. p V over T is constant for a fixed mass of gas.", "Cùng tổng kết. pV/T không đổi với một lượng khí xác định."],
+        ["For n moles, p V equals n R T.", "Với n mol khí, pV = nRT."],
+        ["Now can you answer our first question about the bicycle pump?", "Bây giờ em trả lời được câu hỏi đầu giờ về bơm xe đạp chưa?"]
+      ],
+      hoiGV: [
+        ["When do we use pV = nRT instead of p₁V₁/T₁ = p₂V₂/T₂?", "Khi nào dùng pV = nRT thay cho p₁V₁/T₁ = p₂V₂/T₂?", "When the amount of gas changes or we need mass/moles (khi lượng khí thay đổi hoặc cần tìm khối lượng, số mol)."],
+        ["Is the air in a bicycle pump an example of the equation of state?", "Khí trong bơm xe đạp có tuân theo phương trình trạng thái không?", "Yes, while it is a fixed mass in the pump: p, V, T all change (có, khi là lượng khí xác định trong bơm)."]
+      ],
+      tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["special case", "/ˈspeʃl keɪs/", "trường hợp riêng"]],
+      meo: "Theo PowerPoint KGV, slide “Kết luận”; PPTVL 12, phần tổng hợp. Gọi lại câu trả lời khởi động (bơm xe đạp) để chốt."
+    },
+
+    /* ===== 22. Nhiệm vụ về nhà ===== */
+    {
+      phut: 1,
+      hd: { vi: "Về nhà · Homework", en: "Homework" },
+      tieu: { vi: "Nhiệm vụ về nhà", en: "Homework" },
+      khoi: [
+        { ds: [
+          { vi: "Xem lại kiến thức Bài 11; làm bài tập trong Sách bài tập Vật lí 12 và đề luyện tập trên trang.", en: "Review Lesson 11; do the exercises in the Physics 12 workbook and the practice test on the website." },
+          { vi: "Hoàn thành phần Vận dụng (bóng thám không, túi khí ô tô) nếu chưa xong ở lớp.", en: "Finish the applications (weather balloon, car airbag) if you did not finish them in class." },
+          { vi: "**Sản phẩm số (3.2.NC1a, 2.2.NC1a):** hoàn thiện bảng tính “máy giải bài tập khí” (có 3 trường hợp kiểm thử), tự ra 1 bài tập và lời giải, chia sẻ vào nhóm lớp. Nếu dùng AI, ghi rõ AI giúp phần nào và em đã kiểm tra lại thế nào.", en: "**Digital product (3.2.NC1a, 2.2.NC1a):** finish your “gas problem solver” spreadsheet (with 3 test cases), make one problem with its solution, and share it in the class group. If you use AI, say what it helped with and how you checked it." },
+          { vi: "Chuẩn bị Bài 12. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ.", en: "Prepare Lesson 12. Gas pressure in the kinetic molecular model. Molecular kinetic energy and temperature." }
+        ], so: true }
+      ],
+      giang: [
+        ["For homework, finish your spreadsheet model and share it with the class.", "Bài về nhà: hoàn thiện mô hình bảng tính và chia sẻ với lớp."],
+        ["If you use AI, say how it helped and how you checked it.", "Nếu dùng AI, ghi rõ AI giúp gì và em kiểm tra lại thế nào."]
+      ],
+      hoiGV: [["Which three test cases will you put in your spreadsheet?", "Em sẽ đưa ba trường hợp kiểm thử nào vào bảng tính?", "Boyle, Charles and the worked example (Boyle, Charles và bài tập ví dụ)."]],
+      lenh: [["Post your file in the class group before the next lesson.", "Đăng tệp vào nhóm lớp trước buổi học sau."]],
+      tu: [["homework", "/ˈhəʊmwɜːk/", "bài về nhà"], ["kinetic energy", "/kɪˈnetɪk ˈenədʒi/", "động năng"]],
+      meo: "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (3 ý) và PPTVL 12, “Dặn dò”. Sản phẩm bảng tính đáp ứng năng lực số 3.2.NC1a và 2.2.NC1a. Tiêu chí gợi ý: công thức đúng (4 điểm), đủ 3 kiểm thử (3 điểm), bài tự ra có lời giải đúng (2 điểm), ghi rõ việc dùng AI (1 điểm)."
+    },
+    /* ===== Kết thúc ===== */
+    {
+      tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
+      khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 12. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ.", en: "See you in Lesson 12. Gas pressure in the kinetic molecular model. Molecular kinetic energy and temperature." } }],
+      giang: [["Thank you for your attention. Goodbye, class!", "Cảm ơn các em đã chú ý lắng nghe. Chào cả lớp!"]],
+      lenh: [["Please tidy up your desks before you leave.", "Các em sắp xếp bàn ghế gọn gàng trước khi ra về."]]
+    }
+  ]
+};

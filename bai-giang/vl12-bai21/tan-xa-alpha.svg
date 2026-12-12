@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="420" fill="#ffffff"/>
+<rect x="30" y="170" width="90" height="60" fill="#64748b"/><text x="75" y="205" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="normal">α source</text>
+<text x="75" y="260" font-size="15" fill="#475569" text-anchor="middle" font-weight="normal">nguồn α</text>
+<line x1="122.0" y1="200.0" x2="314.0" y2="200.0" stroke="#b45309" stroke-width="4"/><polygon points="330.0,200.0 314.0,208.0 314.0,192.0" fill="#b45309"/>
+<text x="225" y="185" font-size="17" fill="#b45309" text-anchor="middle" font-weight="normal">α beam</text>
+<rect x="345" y="110" width="8" height="180" fill="#f59e0b"/><text x="349" y="322" font-size="17" fill="#b45309" text-anchor="middle" font-weight="normal">gold foil (lá vàng)</text>
+<circle cx="349" cy="200" r="165" fill="none" stroke="#0b7a75" stroke-width="5" stroke-dasharray="14 8"/><text x="540" y="370" font-size="16" fill="#0b7a75" text-anchor="start" font-weight="normal">screen moves around the foil</text>
+<text x="540" y="394" font-size="15" fill="#0b7a75" text-anchor="start" font-weight="normal">(màn huỳnh quang di chuyển được)</text>
+<line x1="353.0" y1="200.0" x2="544.0" y2="200.0" stroke="#1d4ed8" stroke-width="3"/><polygon points="560.0,200.0 544.0,208.0 544.0,192.0" fill="#1d4ed8"/>
+<text x="580" y="190" font-size="16" fill="#1d4ed8" text-anchor="start" font-weight="normal">most: straight</text>
+<line x1="353.0" y1="195.0" x2="525.1" y2="126.0" stroke="#1d4ed8" stroke-width="3"/><polygon points="540.0,120.0 528.1,133.4 522.2,118.5" fill="#1d4ed8"/>
+<line x1="353.0" y1="205.0" x2="525.1" y2="274.0" stroke="#1d4ed8" stroke-width="3"/><polygon points="540.0,280.0 522.2,281.5 528.1,266.6" fill="#1d4ed8"/>
+<text x="560" y="100" font-size="16" fill="#1d4ed8" text-anchor="start" font-weight="normal">a few: deflected</text>
+<line x1="349.0" y1="190.0" x2="242.8" y2="109.7" stroke="#dc2626" stroke-width="3"/><polygon points="230.0,100.0 247.6,103.3 237.9,116.0" fill="#dc2626"/>
+<text x="20" y="80" font-size="16" fill="#dc2626" text-anchor="start" font-weight="normal">very few: bounce back</text>
+<text x="540" y="40" font-size="19" fill="#14263a" text-anchor="start" font-weight="bold">Rutherford, 1911</text>
+<text x="540" y="64" font-size="16" fill="#14263a" text-anchor="start" font-weight="normal">(in a vacuum box)</text>
+</svg>

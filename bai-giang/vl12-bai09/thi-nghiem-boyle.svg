@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif">
+  <defs><marker id="ma" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b45309"/></marker></defs>
+  <rect width="800" height="400" fill="#ffffff"/>
+  <!-- stand -->
+  <rect x="120" y="360" width="260" height="16" rx="4" fill="#14263a"/>
+  <rect x="140" y="40" width="14" height="322" fill="#14263a"/>
+  <rect x="154" y="120" width="70" height="10" fill="#14263a"/>
+  <rect x="154" y="300" width="70" height="10" fill="#14263a"/>
+  <!-- syringe (vertical) -->
+  <rect x="224" y="90" width="80" height="250" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+  <rect x="227" y="180" width="74" height="157" fill="#ccfbf1"/>
+  <line x1="304" y1="120" x2="318" y2="120" stroke="#14263a" stroke-width="2"/>
+  <line x1="304" y1="160" x2="318" y2="160" stroke="#14263a" stroke-width="2"/>
+  <line x1="304" y1="200" x2="318" y2="200" stroke="#14263a" stroke-width="2"/>
+  <line x1="304" y1="240" x2="318" y2="240" stroke="#14263a" stroke-width="2"/>
+  <line x1="304" y1="280" x2="318" y2="280" stroke="#14263a" stroke-width="2"/>
+  <line x1="304" y1="320" x2="318" y2="320" stroke="#14263a" stroke-width="2"/>
+  <!-- piston -->
+  <rect x="227" y="166" width="74" height="14" fill="#b45309"/>
+  <rect x="258" y="40" width="12" height="126" fill="#b45309"/>
+  <rect x="236" y="28" width="56" height="14" rx="4" fill="#b45309"/>
+  <line x1="340" y1="60" x2="340" y2="130" stroke="#b45309" stroke-width="4" marker-end="url(#ma)"/>
+  <text x="352" y="90" font-size="16" fill="#b45309">push slowly</text>
+  <text x="352" y="110" font-size="14" fill="#475569">ấn từ từ</text>
+  <!-- tube to gauge -->
+  <line x1="264" y1="340" x2="264" y2="360" stroke="#14263a" stroke-width="5"/>
+  <polyline points="264,345 420,345 420,300" fill="none" stroke="#14263a" stroke-width="5"/>
+  <!-- gauge -->
+  <circle cx="460" cy="240" r="62" fill="#ffffff" stroke="#14263a" stroke-width="5"/>
+  <line x1="460" y1="240" x2="500" y2="205" stroke="#dc2626" stroke-width="4"/>
+  <circle cx="460" cy="240" r="6" fill="#14263a"/>
+  <text x="460" y="280" text-anchor="middle" font-size="15" fill="#14263a">10⁵ Pa</text>
+  <line x1="512" y1="66" x2="296" y2="36" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="555" y1="196" x2="515" y2="215" stroke="#94a3b8" stroke-width="2"/>
+  <!-- labels -->
+  <text x="560" y="200" font-size="18" font-weight="700" fill="#14263a">(3) pressure gauge</text>
+  <text x="560" y="222" font-size="15" fill="#475569">áp kế</text>
+  <text x="520" y="70" font-size="18" font-weight="700" fill="#14263a">(2) piston</text>
+  <text x="520" y="92" font-size="15" fill="#475569">pit-tông</text>
+  <text x="20" y="250" font-size="18" font-weight="700" fill="#1d4ed8">(1) syringe</text>
+  <text x="20" y="272" font-size="15" fill="#475569">xi lanh có vạch</text>
+  <text x="20" y="292" font-size="15" fill="#475569">chia (V)</text>
+  <text x="240" y="265" font-size="18" font-weight="700" fill="#0b7a75">air</text>
+  <text x="20" y="80" font-size="18" font-weight="700" fill="#14263a">(4) stand</text>
+  <text x="20" y="102" font-size="15" fill="#475569">giá đỡ</text>
+  <text x="560" y="330" font-size="16" fill="#14263a">fixed mass of air,</text>
+  <text x="560" y="352" font-size="16" fill="#14263a">constant temperature</text>
+  <text x="560" y="374" font-size="14" fill="#475569">lượng khí xác định, T không đổi</text>
+</svg>

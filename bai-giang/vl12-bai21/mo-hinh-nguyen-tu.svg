@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="380" fill="#ffffff"/>
+<ellipse cx="300" cy="190" rx="230" ry="90" fill="none" stroke="#94a3b8" stroke-width="2"/><ellipse cx="300" cy="190" rx="90" ry="160" fill="none" stroke="#94a3b8" stroke-width="2"/><circle cx="288" cy="178" r="15" fill="#dc2626"/><circle cx="312" cy="202" r="15" fill="#dc2626"/><circle cx="312" cy="178" r="15" fill="#64748b"/><circle cx="288" cy="202" r="15" fill="#64748b"/><circle cx="530" cy="190" r="10" fill="#1d4ed8"/><circle cx="300" cy="30" r="10" fill="#1d4ed8"/><circle cx="560" cy="80" r="14" fill="#dc2626"/><text x="585" y="86" font-size="18" fill="#dc2626" text-anchor="start" font-weight="normal">proton p (+e)</text>
+<circle cx="560" cy="140" r="14" fill="#64748b"/><text x="585" y="146" font-size="18" fill="#475569" text-anchor="start" font-weight="normal">neutron n (0)</text>
+<circle cx="560" cy="250" r="10" fill="#1d4ed8"/><text x="585" y="256" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="normal">electron e (−e)</text>
+<text x="590" y="310" font-size="18" fill="#0b7a75" text-anchor="start" font-weight="bold">nucleons = p + n</text>
+<text x="300" y="365" font-size="18" fill="#14263a" text-anchor="middle" font-weight="normal">Helium-4 atom: 2 p, 2 n, 2 e (not to scale)</text>
+</svg>

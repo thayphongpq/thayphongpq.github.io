@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <g stroke="#e2e8f0" stroke-width="1"><line x1="240" y1="90" x2="240" y2="300"/><line x1="400" y1="90" x2="400" y2="300"/><line x1="560" y1="90" x2="560" y2="300"/><line x1="720" y1="90" x2="720" y2="300"/><line x1="80" y1="250" x2="720" y2="250"/><line x1="80" y1="200" x2="720" y2="200"/><line x1="80" y1="150" x2="720" y2="150"/><line x1="80" y1="100" x2="720" y2="100"/></g>
+  <line x1="80" y1="300" x2="740" y2="300" stroke="#14263a" stroke-width="2.5"/>
+  <line x1="80" y1="350" x2="80" y2="70" stroke="#14263a" stroke-width="2.5"/>
+  <polygon points="740,294 752,300 740,306" fill="#14263a"/>
+  <polygon points="74,70 80,58 86,70" fill="#14263a"/>
+  <text x="790" y="290" text-anchor="end" font-size="18" fill="#14263a">τ (s)</text>
+  <text x="92" y="62" font-size="18" fill="#14263a">t (°C)</text>
+  <g font-size="15" fill="#475569" text-anchor="middle"><text x="80" y="325">0</text><text x="240" y="325">240</text><text x="400" y="325">480</text><text x="560" y="325">720</text><text x="720" y="325">960</text></g>
+  <g font-size="15" fill="#475569" text-anchor="end"><text x="72" y="305">0</text><text x="72" y="255">0.5</text><text x="72" y="205">1.0</text><text x="72" y="155">1.5</text><text x="72" y="105">2.0</text></g>
+  <line x1="80" y1="300" x2="487" y2="300" stroke="#0b7a75" stroke-width="5"/>
+  <polyline points="487,300 520,292 560,270 600,247 640,220 680,187 720,150" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <g fill="#1d4ed8"><circle cx="80" cy="300" r="6"/><circle cx="160" cy="300" r="6"/><circle cx="240" cy="300" r="6"/><circle cx="320" cy="300" r="6"/><circle cx="400" cy="300" r="6"/><circle cx="480" cy="300" r="6"/><circle cx="560" cy="270" r="6"/><circle cx="640" cy="220" r="6"/><circle cx="720" cy="150" r="6"/></g>
+  <circle cx="487" cy="300" r="9" fill="#b45309"/>
+  <text x="487" y="282" text-anchor="middle" font-size="20" font-weight="700" fill="#b45309">M</text>
+  <text x="477" y="352" text-anchor="middle" font-size="16" fill="#b45309">τM ≈ 610 s</text>
+  <text x="120" y="250" font-size="17" fill="#0b7a75">ice is melting: t = 0 °C</text>
+  <text x="120" y="270" font-size="14" fill="#475569">nước đá đang tan, nhiệt độ không đổi</text>
+  <text x="420" y="130" font-size="17" fill="#0b7a75">all ice melted: water warms up</text>
+  <text x="420" y="150" font-size="14" fill="#475569">đá tan hết, nước nóng lên</text>
+  <text x="420" y="385" font-size="15" fill="#475569">m = 0.025 kg ; P ≈ 14.24 W</text>
+</svg>

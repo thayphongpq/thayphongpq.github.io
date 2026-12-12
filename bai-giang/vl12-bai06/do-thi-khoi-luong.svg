@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <g stroke="#e2e8f0" stroke-width="1"><line x1="257" y1="60" x2="257" y2="330"/><line x1="434" y1="60" x2="434" y2="330"/><line x1="611" y1="60" x2="611" y2="330"/><line x1="80" y1="265" x2="720" y2="265"/><line x1="80" y1="200" x2="720" y2="200"/><line x1="80" y1="135" x2="720" y2="135"/><line x1="80" y1="70" x2="720" y2="70"/></g>
+  <line x1="80" y1="330" x2="740" y2="330" stroke="#14263a" stroke-width="2.5"/>
+  <line x1="80" y1="330" x2="80" y2="45" stroke="#14263a" stroke-width="2.5"/>
+  <polygon points="740,324 752,330 740,336" fill="#14263a"/>
+  <polygon points="74,45 80,33 86,45" fill="#14263a"/>
+  <text x="790" y="320" text-anchor="end" font-size="18" fill="#14263a">τ (s)</text>
+  <text x="92" y="38" font-size="18" fill="#14263a">m (kg)</text>
+  <g font-size="15" fill="#475569" text-anchor="middle"><text x="80" y="352">0</text><text x="257" y="352">240</text><text x="434" y="352">480</text><text x="611" y="352">720</text></g>
+  <g font-size="15" fill="#475569" text-anchor="end"><text x="72" y="335">0.21</text><text x="72" y="270">0.22</text><text x="72" y="205">0.23</text><text x="72" y="140">0.24</text><text x="72" y="75">0.25</text></g>
+  <line x1="80" y1="70" x2="700" y2="300" stroke="#0b7a75" stroke-width="3"/>
+  <g fill="#1d4ed8"><circle cx="80" cy="71" r="6"/><circle cx="169" cy="104" r="6"/><circle cx="257" cy="134" r="6"/><circle cx="346" cy="168" r="6"/><circle cx="434" cy="203" r="6"/><circle cx="523" cy="235" r="6"/><circle cx="611" cy="267" r="6"/><circle cx="700" cy="300" r="6"/></g>
+  <text x="420" y="110" font-size="17" fill="#0b7a75">best-fit line: slope ≈ −4.21×10⁻⁵ kg/s</text>
+  <text x="420" y="132" font-size="14" fill="#475569">đường thẳng khớp nhất, hệ số góc</text>
+  <text x="420" y="385" font-size="15" fill="#475569">illustrative data · số liệu minh hoạ · P ≈ 100 W</text>
+</svg>

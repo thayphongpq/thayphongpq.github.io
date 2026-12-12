@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Segoe UI, Arial, sans-serif">
+  <defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#14263a"/></marker></defs>
+  <rect width="900" height="300" fill="#ffffff"/>
+  <rect x="20" y="60" width="230" height="140" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="135" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="#1d4ed8">INPUT</text>
+  <text x="135" y="128" text-anchor="middle" font-size="17" fill="#14263a">pressure sensor</text>
+  <text x="135" y="150" text-anchor="middle" font-size="17" fill="#14263a">+ volume reading</text>
+  <text x="135" y="178" text-anchor="middle" font-size="14" fill="#475569">cảm biến áp suất, đọc V</text>
+  <line x1="252" y1="130" x2="322" y2="130" stroke="#14263a" stroke-width="3" marker-end="url(#m)"/>
+  <text x="287" y="118" text-anchor="middle" font-size="14" fill="#475569">data</text>
+  <rect x="330" y="60" width="240" height="140" rx="12" fill="#f0fdfa" stroke="#0b7a75" stroke-width="3"/>
+  <text x="450" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="#0b7a75">PROCESSING</text>
+  <text x="450" y="128" text-anchor="middle" font-size="17" fill="#14263a">algorithm: fit</text>
+  <text x="450" y="150" text-anchor="middle" font-size="17" fill="#14263a">p = k / V, check R²</text>
+  <text x="450" y="178" text-anchor="middle" font-size="14" fill="#475569">thuật toán khớp hàm</text>
+  <line x1="572" y1="130" x2="642" y2="130" stroke="#14263a" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="650" y="60" width="230" height="140" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <text x="765" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="#b45309">OUTPUT</text>
+  <text x="765" y="128" text-anchor="middle" font-size="17" fill="#14263a">p–V graph,</text>
+  <text x="765" y="150" text-anchor="middle" font-size="17" fill="#14263a">value of pV</text>
+  <text x="765" y="178" text-anchor="middle" font-size="14" fill="#475569">đồ thị trạng thái khí</text>
+  <text x="450" y="250" text-anchor="middle" font-size="17" fill="#14263a">A simple smart measuring system · Hệ thống đo lường thông minh đơn giản</text>
+</svg>

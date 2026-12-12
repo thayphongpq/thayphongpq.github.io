@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="820" height="400" fill="#ffffff"/>
+<defs><marker id="ab45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker></defs>
+<ellipse cx="210.0" cy="215.0" rx="55" ry="16.5" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<polygon points="247.9,227.2 236.4,235.7 234.0,224.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<polygon points="172.1,202.8 183.6,194.3 186.0,206.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<ellipse cx="210.0" cy="215.0" rx="95" ry="28.5" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<polygon points="270.9,237.0 259.4,245.6 256.9,233.8" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<polygon points="149.1,193.0 160.6,184.4 163.1,196.2" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<ellipse cx="210.0" cy="215.0" rx="135" ry="40.5" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<polygon points="293.8,246.8 282.3,255.4 279.8,243.6" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<polygon points="126.2,183.2 137.7,174.6 140.2,186.4" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<line x1="210.0" y1="370.0" x2="210.0" y2="45.0" stroke="#b45309" stroke-width="5" marker-end="url(#ab45309)"/>
+<text x="228.0" y="60.0" font-size="24" fill="#b45309" text-anchor="start" font-weight="700">I</text>
+<text x="350.0" y="267.0" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="700">B⃗</text>
+<text x="210.0" y="392.0" font-size="16" fill="#14263a" text-anchor="middle">Side view · nhìn nghiêng</text>
+<circle cx="610.0" cy="200.0" r="45" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<polygon points="603.5,155.0 616.5,149.0 616.5,161.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<polygon points="616.5,245.0 603.5,251.0 603.5,239.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="610.0" cy="200.0" r="90" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<polygon points="603.5,110.0 616.5,104.0 616.5,116.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<polygon points="616.5,290.0 603.5,296.0 603.5,284.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="610.0" cy="200.0" r="135" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<polygon points="603.5,65.0 616.5,59.0 616.5,71.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<polygon points="616.5,335.0 603.5,341.0 603.5,329.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="610.0" cy="200.0" r="13" fill="white" stroke="#b45309" stroke-width="2.5"/>
+<circle cx="610.0" cy="200.0" r="3.5" fill="#b45309" stroke="#b45309" stroke-width="1"/>
+<text x="632.0" y="188.0" font-size="22" fill="#b45309" text-anchor="start" font-weight="700">I</text>
+<polygon points="700.0,176.0 694.0,200.0 706.0,200.0" fill="#b91c1c" stroke="#b91c1c" stroke-width="1"/>
+<polygon points="700.0,224.0 694.0,200.0 706.0,200.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<text x="610.0" y="392.0" font-size="16" fill="#14263a" text-anchor="middle">Top view, current out of the page · nhìn từ trên</text>
+</svg>

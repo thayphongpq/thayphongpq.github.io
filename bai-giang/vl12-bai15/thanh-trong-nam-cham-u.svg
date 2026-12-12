@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Segoe UI, Arial, sans-serif">
+<rect width="760" height="360" fill="#ffffff"/>
+<defs><marker id="a1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="a0b7a75" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker></defs>
+<rect x="40" y="110" width="150" height="140" rx="0" fill="#b91c1c" stroke="#14263a" stroke-width="2" />
+<text x="115.0" y="190.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="700">N</text>
+<rect x="570" y="110" width="150" height="140" rx="0" fill="#1d4ed8" stroke="#14263a" stroke-width="2" />
+<text x="645.0" y="190.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="700">S</text>
+<line x1="195.0" y1="130.0" x2="563.0" y2="130.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<line x1="195.0" y1="165.0" x2="563.0" y2="165.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<line x1="195.0" y1="200.0" x2="563.0" y2="200.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<line x1="195.0" y1="235.0" x2="563.0" y2="235.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<text x="540.0" y="118.0" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="700">B⃗</text>
+<circle cx="380.0" cy="182.0" r="16" fill="white" stroke="#b45309" stroke-width="2.5"/>
+<circle cx="380.0" cy="182.0" r="3.5" fill="#b45309" stroke="#b45309" stroke-width="1"/>
+<rect x="398" y="197" width="150" height="46" rx="0" fill="#ffffff" stroke="none" stroke-width="2" />
+<text x="404.0" y="215.0" font-size="16" fill="#b45309" text-anchor="start">I out of page</text>
+<text x="404.0" y="236.0" font-size="16" fill="#b45309" text-anchor="start">I hướng ra ngoài</text>
+<line x1="380.0" y1="164.0" x2="380.0" y2="40.0" stroke="#0b7a75" stroke-width="5" marker-end="url(#a0b7a75)"/>
+<text x="396.0" y="55.0" font-size="18" fill="#0b7a75" text-anchor="start" font-weight="700">F⃗ (up · hướng lên)</text>
+<text x="380.0" y="300.0" font-size="16" fill="#14263a" text-anchor="middle">Rod M₁M₂ seen end-on · thanh M₁M₂ nhìn dọc theo thanh</text>
+<text x="380.0" y="330.0" font-size="16" fill="#14263a" text-anchor="middle">red pole = N, blue pole = S · cực đỏ: Bắc, cực xanh: Nam</text>
+</svg>

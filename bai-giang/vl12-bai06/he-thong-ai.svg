@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="360" fill="#ffffff"/>
+  <rect x="20" y="70" width="190" height="200" rx="12" fill="#e0f2f1" stroke="#0b7a75" stroke-width="3"/>
+  <text x="115" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#0b7a75">1. Inputs</text>
+  <text x="115" y="120" text-anchor="middle" font-size="14" fill="#475569">dữ liệu đầu vào</text>
+  <text x="40" y="155" font-size="16" fill="#14263a">mass m</text>
+  <text x="40" y="185" font-size="16" fill="#14263a">pressure p</text>
+  <text x="40" y="215" font-size="16" fill="#14263a">start temperature t₀</text>
+  <text x="40" y="245" font-size="16" fill="#14263a">substance</text>
+  <rect x="300" y="70" width="200" height="200" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="400" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#1d4ed8">2. AI model</text>
+  <text x="400" y="120" text-anchor="middle" font-size="14" fill="#475569">mô hình đã huấn luyện</text>
+  <text x="400" y="160" text-anchor="middle" font-size="15" fill="#14263a">learns from</text>
+  <text x="400" y="182" text-anchor="middle" font-size="15" fill="#14263a">measured data</text>
+  <text x="400" y="204" text-anchor="middle" font-size="14" fill="#475569">học từ số liệu đo</text>
+  <text x="400" y="240" text-anchor="middle" font-size="15" fill="#14263a">(boiling point, L, c)</text>
+  <rect x="590" y="70" width="190" height="200" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <text x="685" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">3. Output</text>
+  <text x="685" y="120" text-anchor="middle" font-size="14" fill="#475569">kết quả dự báo</text>
+  <text x="685" y="170" text-anchor="middle" font-size="16" fill="#14263a">energy needed</text>
+  <text x="685" y="195" text-anchor="middle" font-size="16" fill="#14263a">Q (J)</text>
+  <text x="685" y="230" text-anchor="middle" font-size="14" fill="#475569">năng lượng cần</text>
+  <line x1="210" y1="170" x2="288" y2="170" stroke="#14263a" stroke-width="3"/>
+  <polygon points="288,162 302,170 288,178" fill="#14263a"/>
+  <line x1="500" y1="170" x2="578" y2="170" stroke="#14263a" stroke-width="3"/>
+  <polygon points="578,162 592,170 578,178" fill="#14263a"/>
+  <!-- check loop -->
+  <polyline points="685,270 685,320 400,320 400,282" fill="none" stroke="#b45309" stroke-width="2.5"/>
+  <polygon points="392,284 400,270 408,284" fill="#b45309"/>
+  <text x="545" y="345" text-anchor="middle" font-size="16" fill="#b45309">4. Check: Q = mcΔT + Lm and the practical result</text>
+  <text x="400" y="40" text-anchor="middle" font-size="16" fill="#475569">kiểm tra lại bằng công thức vật lí và số đo thực hành</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="420" fill="#ffffff"/>
+<circle cx="40" cy="210" r="7" fill="#64748b"/><line x1="48.0" y1="210.0" x2="102.0" y2="210.0" stroke="#64748b" stroke-width="3"/><polygon points="118.0,210.0 102.0,218.0 102.0,202.0" fill="#64748b"/>
+<circle cx="145" cy="210" r="22" fill="#1d4ed8"/><text x="145" y="216" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">U</text>
+<circle cx="150" cy="165" r="11" fill="#b45309"/><circle cx="150" cy="255" r="11" fill="#b45309"/><line x1="168.0" y1="210.0" x2="282.4" y2="101.0" stroke="#64748b" stroke-width="2"/><polygon points="294.0,90.0 287.9,106.8 276.9,95.2" fill="#64748b"/>
+<circle cx="320" cy="90" r="22" fill="#1d4ed8"/><text x="320" y="96" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">U</text>
+<circle cx="325" cy="54" r="11" fill="#b45309"/><circle cx="325" cy="126" r="11" fill="#b45309"/><line x1="344.0" y1="90.0" x2="424.8" y2="63.1" stroke="#64748b" stroke-width="2"/><polygon points="440.0,58.0 427.4,70.6 422.3,55.5" fill="#64748b"/>
+<circle cx="448" cy="58" r="7" fill="#64748b"/><line x1="344.0" y1="90.0" x2="424.0" y2="90.0" stroke="#64748b" stroke-width="2"/><polygon points="440.0,90.0 424.0,98.0 424.0,82.0" fill="#64748b"/>
+<circle cx="448" cy="90" r="7" fill="#64748b"/><line x1="344.0" y1="90.0" x2="424.8" y2="116.9" stroke="#64748b" stroke-width="2"/><polygon points="440.0,122.0 422.3,124.5 427.4,109.4" fill="#64748b"/>
+<circle cx="448" cy="122" r="7" fill="#64748b"/><text x="490" y="96" font-size="22" fill="#14263a" text-anchor="middle" font-weight="normal">…</text>
+<line x1="168.0" y1="210.0" x2="278.0" y2="210.0" stroke="#64748b" stroke-width="2"/><polygon points="294.0,210.0 278.0,218.0 278.0,202.0" fill="#64748b"/>
+<circle cx="320" cy="210" r="22" fill="#1d4ed8"/><text x="320" y="216" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">U</text>
+<circle cx="325" cy="174" r="11" fill="#b45309"/><circle cx="325" cy="246" r="11" fill="#b45309"/><line x1="344.0" y1="210.0" x2="424.8" y2="183.1" stroke="#64748b" stroke-width="2"/><polygon points="440.0,178.0 427.4,190.6 422.3,175.5" fill="#64748b"/>
+<circle cx="448" cy="178" r="7" fill="#64748b"/><line x1="344.0" y1="210.0" x2="424.0" y2="210.0" stroke="#64748b" stroke-width="2"/><polygon points="440.0,210.0 424.0,218.0 424.0,202.0" fill="#64748b"/>
+<circle cx="448" cy="210" r="7" fill="#64748b"/><line x1="344.0" y1="210.0" x2="424.8" y2="236.9" stroke="#64748b" stroke-width="2"/><polygon points="440.0,242.0 422.3,244.5 427.4,229.4" fill="#64748b"/>
+<circle cx="448" cy="242" r="7" fill="#64748b"/><text x="490" y="216" font-size="22" fill="#14263a" text-anchor="middle" font-weight="normal">…</text>
+<line x1="168.0" y1="210.0" x2="282.4" y2="319.0" stroke="#64748b" stroke-width="2"/><polygon points="294.0,330.0 276.9,324.8 287.9,313.2" fill="#64748b"/>
+<circle cx="320" cy="330" r="22" fill="#1d4ed8"/><text x="320" y="336" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">U</text>
+<circle cx="325" cy="294" r="11" fill="#b45309"/><circle cx="325" cy="366" r="11" fill="#b45309"/><line x1="344.0" y1="330.0" x2="424.8" y2="303.1" stroke="#64748b" stroke-width="2"/><polygon points="440.0,298.0 427.4,310.6 422.3,295.5" fill="#64748b"/>
+<circle cx="448" cy="298" r="7" fill="#64748b"/><line x1="344.0" y1="330.0" x2="424.0" y2="330.0" stroke="#64748b" stroke-width="2"/><polygon points="440.0,330.0 424.0,338.0 424.0,322.0" fill="#64748b"/>
+<circle cx="448" cy="330" r="7" fill="#64748b"/><line x1="344.0" y1="330.0" x2="424.8" y2="356.9" stroke="#64748b" stroke-width="2"/><polygon points="440.0,362.0 422.3,364.5 427.4,349.4" fill="#64748b"/>
+<circle cx="448" cy="362" r="7" fill="#64748b"/><text x="490" y="336" font-size="22" fill="#14263a" text-anchor="middle" font-weight="normal">…</text>
+<text x="145" y="295" font-size="16" fill="#1d4ed8" text-anchor="middle" font-weight="normal">²³⁵U</text>
+<text x="40" y="190" font-size="17" fill="#475569" text-anchor="middle" font-weight="normal">n</text>
+<text x="650" y="60" font-size="16" fill="#14263a" text-anchor="middle" font-weight="normal">k: average number of neutrons</text>
+<text x="650" y="82" font-size="16" fill="#14263a" text-anchor="middle" font-weight="normal">that cause new fissions</text>
+<text x="650" y="140" font-size="17" fill="#0b7a75" text-anchor="middle" font-weight="normal">k &lt; 1: dies out</text>
+<text x="650" y="170" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="normal">k = 1: steady (reactor)</text>
+<text x="650" y="200" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="normal">k &gt; 1: grows very fast</text>
+<circle cx="610" cy="320" r="13" fill="#b45309"/><text x="630" y="326" font-size="15" fill="#b45309" text-anchor="start" font-weight="normal">fission fragment</text>
+<circle cx="610" cy="355" r="7" fill="#64748b"/><text x="630" y="361" font-size="15" fill="#475569" text-anchor="start" font-weight="normal">neutron</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#14263a"/></marker></defs>
+<rect width="800" height="400" fill="#ffffff"/>
+<line x1="80" y1="330" x2="80" y2="20" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+<line x1="80" y1="330" x2="760" y2="330" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+<text x="70" y="30" text-anchor="end" font-size="18" font-weight="700" fill="#14263a">p</text>
+<text x="70" y="52" text-anchor="end" font-size="14" fill="#475569">(10⁵ Pa)</text>
+<text x="745" y="360" font-size="18" font-weight="700" fill="#14263a">V</text>
+<text x="70" y="352" font-size="16" fill="#14263a">O</text>
+<line x1="74" y1="270.0" x2="80" y2="270.0" stroke="#14263a" stroke-width="2"/><text x="70" y="275.0" text-anchor="end" font-size="15" fill="#14263a">0,5</text>
+<line x1="74" y1="210.0" x2="80" y2="210.0" stroke="#14263a" stroke-width="2"/><text x="70" y="215.0" text-anchor="end" font-size="15" fill="#14263a">1,0</text>
+<line x1="74" y1="150.0" x2="80" y2="150.0" stroke="#14263a" stroke-width="2"/><text x="70" y="155.0" text-anchor="end" font-size="15" fill="#14263a">1,5</text>
+<line x1="74" y1="90.0" x2="80" y2="90.0" stroke="#14263a" stroke-width="2"/><text x="70" y="95.0" text-anchor="end" font-size="15" fill="#14263a">2,0</text>
+<line x1="230" y1="330" x2="230" y2="336" stroke="#14263a" stroke-width="2"/><text x="230" y="354" text-anchor="middle" font-size="15" fill="#14263a">1</text>
+<line x1="380" y1="330" x2="380" y2="336" stroke="#14263a" stroke-width="2"/><text x="380" y="354" text-anchor="middle" font-size="15" fill="#14263a">2</text>
+<line x1="530" y1="330" x2="530" y2="336" stroke="#14263a" stroke-width="2"/><text x="530" y="354" text-anchor="middle" font-size="15" fill="#14263a">3</text>
+<line x1="680" y1="330" x2="680" y2="336" stroke="#14263a" stroke-width="2"/><text x="680" y="354" text-anchor="middle" font-size="15" fill="#14263a">4</text>
+<polyline points="260.0,37.0 275.0,59.5 290.0,78.9 305.0,95.6 320.0,110.2 335.0,123.2 350.0,134.7 365.0,144.9 380.0,154.2 395.0,162.6 410.0,170.2 425.0,177.1 440.0,183.5 455.0,189.4 470.0,194.8 485.0,199.8 500.0,204.4 515.0,208.8 530.0,212.8 545.0,216.6 560.0,220.1 575.0,223.5 590.0,226.6 605.0,229.5 620.0,232.3 635.0,235.0 650.0,237.5 665.0,239.8 680.0,242.1 695.0,244.2 710.0,246.3 725.0,248.2" fill="none" stroke="#0b7a75" stroke-width="3.5"/>
+<circle cx="530.0" cy="210.0" r="7" fill="#b45309"/>
+<circle cx="455.0" cy="186.0" r="7" fill="#b45309"/>
+<circle cx="380.0" cy="150.0" r="7" fill="#b45309"/>
+<circle cx="305.0" cy="102.0" r="7" fill="#b45309"/>
+<circle cx="520" cy="60" r="7" fill="#b45309"/><text x="536" y="66" font-size="16" fill="#14263a">data (Table 9.1)</text>
+<text x="536" y="86" font-size="14" fill="#475569">số liệu Bảng 9.1</text>
+<line x1="508" y1="115" x2="532" y2="115" stroke="#0b7a75" stroke-width="3.5"/><text x="540" y="121" font-size="16" fill="#14263a">best fit p = 2.93 / V</text>
+<text x="540" y="141" font-size="14" fill="#475569">đường khớp nhất (hypebol)</text>
+<text x="430" y="285" font-size="16" fill="#0b7a75" font-weight="700">isotherm · đường đẳng nhiệt</text>
+</svg>

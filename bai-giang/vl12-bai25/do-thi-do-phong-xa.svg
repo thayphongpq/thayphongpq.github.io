@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" width="820" height="370" font-family="Segoe UI, Arial, sans-serif">
+<rect width="820" height="370" fill="#ffffff"/>
+<line x1="80.0" y1="50" x2="80.0" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="80.0" y="352" font-size="15" text-anchor="middle" fill="#14263a">0</text>
+<line x1="193.3" y1="50" x2="193.3" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="193.3" y="352" font-size="15" text-anchor="middle" fill="#14263a">60</text>
+<line x1="306.7" y1="50" x2="306.7" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="306.7" y="352" font-size="15" text-anchor="middle" fill="#14263a">120</text>
+<line x1="420.0" y1="50" x2="420.0" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="420.0" y="352" font-size="15" text-anchor="middle" fill="#14263a">180</text>
+<line x1="533.3" y1="50" x2="533.3" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="533.3" y="352" font-size="15" text-anchor="middle" fill="#14263a">240</text>
+<line x1="646.7" y1="50" x2="646.7" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="646.7" y="352" font-size="15" text-anchor="middle" fill="#14263a">300</text>
+<line x1="760.0" y1="50" x2="760.0" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<text x="760.0" y="352" font-size="15" text-anchor="middle" fill="#14263a">360</text>
+<line x1="80" y1="330.0" x2="760" y2="330.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="335.0" font-size="15" text-anchor="end" fill="#14263a">0</text>
+<line x1="80" y1="260.0" x2="760" y2="260.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="265.0" font-size="15" text-anchor="end" fill="#14263a">40</text>
+<line x1="80" y1="190.0" x2="760" y2="190.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="195.0" font-size="15" text-anchor="end" fill="#14263a">80</text>
+<line x1="80" y1="120.0" x2="760" y2="120.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="125.0" font-size="15" text-anchor="end" fill="#14263a">120</text>
+<line x1="80" y1="50.0" x2="760" y2="50.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="55.0" font-size="15" text-anchor="end" fill="#14263a">160</text>
+<line x1="80" y1="330" x2="775" y2="330" stroke="#14263a" stroke-width="2"/>
+<line x1="80" y1="330" x2="80" y2="35" stroke="#14263a" stroke-width="2"/>
+<text x="805" y="312" font-size="16" fill="#14263a" text-anchor="end" font-style="italic">t (s)</text>
+<text x="88" y="32" font-size="16" fill="#14263a" font-style="italic">H (Bq)</text>
+<polyline points="80.0,65.8 136.7,181.2 193.3,233.8 306.7,275.8 420.0,291.5 533.3,303.8 646.7,310.8 760.0,314.2" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="80.0" cy="65.8" r="5" fill="#b45309"/>
+<circle cx="136.7" cy="181.2" r="5" fill="#b45309"/>
+<circle cx="193.3" cy="233.8" r="5" fill="#b45309"/>
+<circle cx="306.7" cy="275.8" r="5" fill="#b45309"/>
+<circle cx="420.0" cy="291.5" r="5" fill="#b45309"/>
+<circle cx="533.3" cy="303.8" r="5" fill="#b45309"/>
+<circle cx="646.7" cy="310.8" r="5" fill="#b45309"/>
+<circle cx="760.0" cy="314.2" r="5" fill="#b45309"/>
+<line x1="80" y1="197.9" x2="151.8" y2="197.9" stroke="#0b7a75" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="151.8" y1="197.9" x2="151.8" y2="330" stroke="#0b7a75" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="163.8" y="189.9" font-size="16" fill="#0b7a75">H₀/2 ≈ 75 Bq</text>
+<text x="159.8" y="318" font-size="16" fill="#0b7a75">t ≈ 35–40 s</text>
+<text x="520" y="90" font-size="15" fill="#14263a">Bảng 25.1 (số liệu đo)</text>
+<text x="520" y="112" font-size="15" fill="#14263a">Table 25.1 (measured data)</text>
+</svg>

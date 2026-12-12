@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="460" fill="#ffffff"/>
+<rect x="300" y="195" width="200" height="70" rx="14" fill="#0b7a75"/><text x="400" y="225" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">Magnetic field</text>
+<text x="400" y="250" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="normal">Từ trường</text>
+<rect x="20" y="20" width="220" height="100" rx="12" fill="#f8fafc" stroke="#1d4ed8" stroke-width="3"/><text x="130" y="60" font-size="19" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Magnetic force</text>
+<text x="130" y="96" font-size="20" fill="#14263a" text-anchor="middle" font-weight="normal">F = BIL sinθ</text>
+<line x1="130" y1="120" x2="400" y2="195" stroke="#94a3b8" stroke-width="3"/><rect x="290" y="20" width="220" height="100" rx="12" fill="#f8fafc" stroke="#1d4ed8" stroke-width="3"/><text x="400" y="60" font-size="19" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Magnetic flux</text>
+<text x="400" y="96" font-size="20" fill="#14263a" text-anchor="middle" font-weight="normal">Φ = NBS cos α</text>
+<line x1="400" y1="120" x2="400" y2="195" stroke="#94a3b8" stroke-width="3"/><rect x="560" y="20" width="220" height="100" rx="12" fill="#f8fafc" stroke="#b45309" stroke-width="3"/><text x="670" y="60" font-size="19" fill="#b45309" text-anchor="middle" font-weight="bold">Faraday – Lenz</text>
+<text x="670" y="96" font-size="20" fill="#14263a" text-anchor="middle" font-weight="normal">|e| = N·|ΔΦ/Δt|</text>
+<line x1="670" y1="120" x2="400" y2="195" stroke="#94a3b8" stroke-width="3"/><rect x="20" y="340" width="220" height="100" rx="12" fill="#f8fafc" stroke="#b45309" stroke-width="3"/><text x="130" y="380" font-size="19" fill="#b45309" text-anchor="middle" font-weight="bold">AC generator</text>
+<text x="130" y="416" font-size="20" fill="#14263a" text-anchor="middle" font-weight="normal">E₀ = ωNBS, E = E₀/√2</text>
+<line x1="130" y1="340" x2="400" y2="265" stroke="#94a3b8" stroke-width="3"/><rect x="290" y="340" width="220" height="100" rx="12" fill="#f8fafc" stroke="#1d4ed8" stroke-width="3"/><text x="400" y="380" font-size="19" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Transformer</text>
+<text x="400" y="416" font-size="20" fill="#14263a" text-anchor="middle" font-weight="normal">U₁/U₂ = N₁/N₂ = I₂/I₁</text>
+<line x1="400" y1="340" x2="400" y2="265" stroke="#94a3b8" stroke-width="3"/><rect x="560" y="340" width="220" height="100" rx="12" fill="#f8fafc" stroke="#b45309" stroke-width="3"/><text x="670" y="380" font-size="19" fill="#b45309" text-anchor="middle" font-weight="bold">EM waves</text>
+<text x="670" y="416" font-size="20" fill="#14263a" text-anchor="middle" font-weight="normal">λ = c/f = cT</text>
+<line x1="670" y1="340" x2="400" y2="265" stroke="#94a3b8" stroke-width="3"/><text x="400" y="180" font-size="15" fill="#475569" text-anchor="middle" font-weight="normal">θ: B⃗ và dòng điện · α: B⃗ và n⃗</text>
+</svg>

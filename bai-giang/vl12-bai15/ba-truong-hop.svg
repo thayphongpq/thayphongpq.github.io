@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" font-family="Segoe UI, Arial, sans-serif">
+<rect width="960" height="340" fill="#ffffff"/>
+<defs><marker id="a1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ab45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker></defs>
+<line x1="20.0" y1="70.0" x2="280.0" y2="70.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<line x1="20.0" y1="120.0" x2="280.0" y2="120.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<line x1="20.0" y1="170.0" x2="280.0" y2="170.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<line x1="20.0" y1="220.0" x2="280.0" y2="220.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<text x="272.0" y="60.0" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="700">B⃗</text>
+<line x1="150.0" y1="270.0" x2="150.0" y2="30.0" stroke="#b45309" stroke-width="5" marker-end="url(#ab45309)"/>
+<text x="165.0" y="45.0" font-size="20" fill="#b45309" text-anchor="start" font-weight="700">I</text>
+<text x="150.0" y="300.0" font-size="20" fill="#14263a" text-anchor="middle" font-weight="700">(a)</text>
+<circle cx="345.0" cy="70.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="345.0" cy="70.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="345.0" cy="120.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="345.0" cy="120.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="345.0" cy="170.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="345.0" cy="170.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="345.0" cy="220.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="345.0" cy="220.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="400.0" cy="70.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="400.0" cy="70.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="400.0" cy="120.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="400.0" cy="120.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="400.0" cy="170.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="400.0" cy="170.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="400.0" cy="220.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="400.0" cy="220.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="455.0" cy="70.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="455.0" cy="70.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="455.0" cy="120.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="455.0" cy="120.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="455.0" cy="170.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="455.0" cy="170.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="455.0" cy="220.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="455.0" cy="220.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="510.0" cy="70.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="510.0" cy="70.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="510.0" cy="120.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="510.0" cy="120.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="510.0" cy="170.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="510.0" cy="170.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="510.0" cy="220.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="510.0" cy="220.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="565.0" cy="70.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="565.0" cy="70.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="565.0" cy="120.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="565.0" cy="120.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="565.0" cy="170.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="565.0" cy="170.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="565.0" cy="220.0" r="7" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="565.0" cy="220.0" r="3.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<text x="605.0" y="60.0" font-size="18" fill="#1d4ed8" text-anchor="end" font-weight="700">B⃗ ⊙</text>
+<line x1="330.0" y1="145.0" x2="630.0" y2="145.0" stroke="#b45309" stroke-width="5" marker-end="url(#ab45309)"/>
+<text x="612.0" y="135.0" font-size="20" fill="#b45309" text-anchor="middle" font-weight="700">I</text>
+<text x="480.0" y="300.0" font-size="20" fill="#14263a" text-anchor="middle" font-weight="700">(b)</text>
+<line x1="680.0" y1="70.0" x2="940.0" y2="70.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<line x1="680.0" y1="120.0" x2="940.0" y2="120.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<line x1="680.0" y1="170.0" x2="940.0" y2="170.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<line x1="680.0" y1="220.0" x2="940.0" y2="220.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
+<text x="932.0" y="60.0" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="700">B⃗</text>
+<line x1="690.0" y1="245.0" x2="930.0" y2="245.0" stroke="#b45309" stroke-width="5" marker-end="url(#ab45309)"/>
+<text x="910.0" y="268.0" font-size="20" fill="#b45309" text-anchor="middle" font-weight="700">I</text>
+<text x="810.0" y="300.0" font-size="20" fill="#14263a" text-anchor="middle" font-weight="700">(c)</text>
+<text x="480.0" y="332.0" font-size="16" fill="#14263a" text-anchor="middle">Illustration like Figure 15.4 · hình minh hoạ tương tự Hình 15.4</text>
+</svg>

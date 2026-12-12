@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="340" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <rect x="20" y="60" width="200" height="170" rx="14" fill="#e6f4f3" stroke="#0b7a75" stroke-width="3"/>
+  <text x="120" y="92" text-anchor="middle" font-size="20" font-weight="700" fill="#0b7a75">INPUT</text>
+  <text x="120" y="114" text-anchor="middle" font-size="14" fill="#475569">đầu vào</text>
+  <text x="120" y="144" text-anchor="middle" font-size="16" fill="#14263a">temperature sensors</text>
+  <text x="120" y="168" text-anchor="middle" font-size="16" fill="#14263a">humidity, wind</text>
+  <text x="120" y="192" text-anchor="middle" font-size="16" fill="#14263a">thermal camera</text>
+  <text x="120" y="216" text-anchor="middle" font-size="16" fill="#14263a">time, place</text>
+  <line x1="222" y1="145" x2="300" y2="145" stroke="#14263a" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="305" y="60" width="290" height="170" rx="14" fill="#eef2ff" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="450" y="92" text-anchor="middle" font-size="20" font-weight="700" fill="#1d4ed8">AI MODEL</text>
+  <text x="450" y="114" text-anchor="middle" font-size="14" fill="#475569">mô hình / thuật toán ra quyết định</text>
+  <text x="450" y="144" text-anchor="middle" font-size="16" fill="#14263a">learns from past data</text>
+  <text x="450" y="168" text-anchor="middle" font-size="16" fill="#14263a">t &gt; limit? rising fast?</text>
+  <text x="450" y="192" text-anchor="middle" font-size="16" fill="#14263a">→ risk level:</text>
+  <text x="450" y="216" text-anchor="middle" font-size="16" fill="#14263a">low · medium · high</text>
+  <line x1="597" y1="145" x2="675" y2="145" stroke="#14263a" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="680" y="60" width="200" height="170" rx="14" fill="#fff7ed" stroke="#b45309" stroke-width="3"/>
+  <text x="780" y="92" text-anchor="middle" font-size="20" font-weight="700" fill="#b45309">OUTPUT</text>
+  <text x="780" y="114" text-anchor="middle" font-size="14" fill="#475569">đầu ra</text>
+  <text x="780" y="144" text-anchor="middle" font-size="16" fill="#14263a">warning message</text>
+  <text x="780" y="168" text-anchor="middle" font-size="16" fill="#14263a">alarm, map</text>
+  <text x="780" y="192" text-anchor="middle" font-size="16" fill="#14263a">stop the machine</text>
+  <rect x="250" y="268" width="400" height="56" rx="12" fill="#14263a"/>
+  <text x="450" y="292" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">PEOPLE check and decide</text>
+  <text x="450" y="314" text-anchor="middle" font-size="14" fill="#e2e8f0">con người kiểm tra, quyết định · bảo vệ dữ liệu riêng tư</text>
+  <line x1="780" y1="232" x2="652" y2="290" stroke="#b45309" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="248" y1="290" x2="120" y2="232" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="450" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">An AI temperature-risk warning system (forest fire / machine overheating)</text>
+</svg>

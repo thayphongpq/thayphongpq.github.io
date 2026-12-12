@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="380" fill="#ffffff"/>
+  <rect x="25" y="25" width="550" height="320" rx="8" fill="#f8fafc" stroke="#14263a" stroke-width="2"/>
+  <polyline points="300,185 320,218 296,190 305,230 317,194 289,192 320,192 300,181 307,157 308,180 347,180 367,154 387,164 355,167 376,160 391,199 412,229 366,234 340,255 343,264 354,236 352,206 390,195 380,153 336,137 355,166 359,147 392,131 356,153 321,165 348,167 363,172 346,127 308,135 268,128 279,171 247,160 263,184 241,221 227,246 229,259" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <circle cx="300" cy="185" r="4" fill="#1d4ed8"/><circle cx="320" cy="218" r="4" fill="#1d4ed8"/><circle cx="296" cy="190" r="4" fill="#1d4ed8"/><circle cx="305" cy="230" r="4" fill="#1d4ed8"/><circle cx="317" cy="194" r="4" fill="#1d4ed8"/><circle cx="289" cy="192" r="4" fill="#1d4ed8"/><circle cx="320" cy="192" r="4" fill="#1d4ed8"/><circle cx="300" cy="181" r="4" fill="#1d4ed8"/><circle cx="307" cy="157" r="4" fill="#1d4ed8"/><circle cx="308" cy="180" r="4" fill="#1d4ed8"/><circle cx="347" cy="180" r="4" fill="#1d4ed8"/><circle cx="367" cy="154" r="4" fill="#1d4ed8"/><circle cx="387" cy="164" r="4" fill="#1d4ed8"/><circle cx="355" cy="167" r="4" fill="#1d4ed8"/><circle cx="376" cy="160" r="4" fill="#1d4ed8"/><circle cx="391" cy="199" r="4" fill="#1d4ed8"/><circle cx="412" cy="229" r="4" fill="#1d4ed8"/><circle cx="366" cy="234" r="4" fill="#1d4ed8"/><circle cx="340" cy="255" r="4" fill="#1d4ed8"/><circle cx="343" cy="264" r="4" fill="#1d4ed8"/><circle cx="354" cy="236" r="4" fill="#1d4ed8"/><circle cx="352" cy="206" r="4" fill="#1d4ed8"/><circle cx="390" cy="195" r="4" fill="#1d4ed8"/><circle cx="380" cy="153" r="4" fill="#1d4ed8"/><circle cx="336" cy="137" r="4" fill="#1d4ed8"/><circle cx="355" cy="166" r="4" fill="#1d4ed8"/><circle cx="359" cy="147" r="4" fill="#1d4ed8"/><circle cx="392" cy="131" r="4" fill="#1d4ed8"/><circle cx="356" cy="153" r="4" fill="#1d4ed8"/><circle cx="321" cy="165" r="4" fill="#1d4ed8"/><circle cx="348" cy="167" r="4" fill="#1d4ed8"/><circle cx="363" cy="172" r="4" fill="#1d4ed8"/><circle cx="346" cy="127" r="4" fill="#1d4ed8"/><circle cx="308" cy="135" r="4" fill="#1d4ed8"/><circle cx="268" cy="128" r="4" fill="#1d4ed8"/><circle cx="279" cy="171" r="4" fill="#1d4ed8"/><circle cx="247" cy="160" r="4" fill="#1d4ed8"/><circle cx="263" cy="184" r="4" fill="#1d4ed8"/><circle cx="241" cy="221" r="4" fill="#1d4ed8"/><circle cx="227" cy="246" r="4" fill="#1d4ed8"/><circle cx="229" cy="259" r="4" fill="#1d4ed8"/>
+  <circle cx="300" cy="185" r="9" fill="#b45309"/>
+  <circle cx="229" cy="259" r="9" fill="#dc2626"/>
+  <circle cx="610" cy="70" r="9" fill="#b45309"/><text x="628" y="76" font-size="17" fill="#14263a">start / đầu</text>
+  <circle cx="610" cy="105" r="9" fill="#dc2626"/><text x="628" y="111" font-size="17" fill="#14263a">end / cuối</text>
+  <circle cx="610" cy="140" r="5" fill="#1d4ed8"/><text x="628" y="146" font-size="17" fill="#14263a">position every</text>
+  <text x="628" y="168" font-size="17" fill="#14263a">few seconds</text>
+  <text x="628" y="190" font-size="14" fill="#475569">vị trí sau mỗi</text>
+  <text x="628" y="208" font-size="14" fill="#475569">khoảng thời gian</text>
+  <text x="595" y="260" font-size="17" font-weight="700" fill="#0b7a75">random, zigzag,</text>
+  <text x="595" y="282" font-size="17" font-weight="700" fill="#0b7a75">never stops</text>
+  <text x="595" y="304" font-size="14" fill="#475569">hỗn loạn, không ngừng</text>
+  <text x="400" y="370" text-anchor="middle" font-size="15" fill="#475569">Path of a smoke particle in air (drawing) · Quỹ đạo hạt khói (minh hoạ)</text>
+</svg>

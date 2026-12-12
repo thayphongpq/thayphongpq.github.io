@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="360" fill="#ffffff"/>
+<circle cx="250" cy="180" r="110" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" stroke-dasharray="6 5"/><circle cx="250" cy="180" r="9" fill="#dc2626"/><circle cx="550" cy="180" r="110" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" stroke-dasharray="6 5"/><circle cx="550" cy="180" r="9" fill="#dc2626"/><text x="250" y="320" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="normal">atom ≈ 10⁻¹⁰ m</text>
+<text x="550" y="320" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="normal">nucleus ≈ 10⁻¹⁵ – 10⁻¹⁴ m</text>
+<line x1="60.0" y1="90.0" x2="724.0" y2="90.0" stroke="#b45309" stroke-width="3"/><polygon points="740.0,90.0 724.0,98.0 724.0,82.0" fill="#b45309"/>
+<line x1="60.0" y1="150.0" x2="724.0" y2="150.0" stroke="#b45309" stroke-width="3"/><polygon points="740.0,150.0 724.0,158.0 724.0,142.0" fill="#b45309"/>
+<polyline points="60,175 220,177 240,170 250,150 262,140" fill="none" stroke="#b45309" stroke-width="3"/><line x1="262.0" y1="140.0" x2="133.1" y2="49.2" stroke="#b45309" stroke-width="3"/><polygon points="120.0,40.0 137.7,42.7 128.5,55.8" fill="#b45309"/>
+<polyline points="60,200 500,192 540,165" fill="none" stroke="#b45309" stroke-width="3"/><line x1="540.0" y1="165.0" x2="687.4" y2="49.9" stroke="#b45309" stroke-width="3"/><polygon points="700.0,40.0 692.3,56.2 682.5,43.5" fill="#b45309"/>
+<line x1="60.0" y1="260.0" x2="724.0" y2="260.0" stroke="#b45309" stroke-width="3"/><polygon points="740.0,260.0 724.0,268.0 724.0,252.0" fill="#b45309"/>
+<text x="400" y="30" font-size="18" fill="#14263a" text-anchor="middle" font-weight="bold">α particles near gold nuclei (not to scale)</text>
+</svg>

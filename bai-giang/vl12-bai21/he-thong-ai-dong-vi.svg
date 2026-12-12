@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="300" fill="#ffffff"/>
+<rect x="20" y="70" width="220" height="140" rx="14" fill="#f8fafc" stroke="#1d4ed8" stroke-width="4"/><text x="130" y="108" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="bold">INPUT</text>
+<text x="130" y="150" font-size="19" fill="#14263a" text-anchor="middle" font-weight="normal">Z, A</text>
+<text x="130" y="190" font-size="16" fill="#475569" text-anchor="middle" font-weight="normal">Đầu vào</text>
+<rect x="290" y="70" width="220" height="140" rx="14" fill="#f8fafc" stroke="#0b7a75" stroke-width="4"/><text x="400" y="108" font-size="20" fill="#0b7a75" text-anchor="middle" font-weight="bold">MODEL</text>
+<text x="400" y="150" font-size="19" fill="#14263a" text-anchor="middle" font-weight="normal">N = A − Z</text>
+<text x="400" y="190" font-size="16" fill="#475569" text-anchor="middle" font-weight="normal">Mô hình</text>
+<rect x="560" y="70" width="220" height="140" rx="14" fill="#f8fafc" stroke="#b45309" stroke-width="4"/><text x="670" y="108" font-size="20" fill="#b45309" text-anchor="middle" font-weight="bold">OUTPUT</text>
+<text x="670" y="150" font-size="19" fill="#14263a" text-anchor="middle" font-weight="normal">element, N, isotope?</text>
+<text x="670" y="190" font-size="16" fill="#475569" text-anchor="middle" font-weight="normal">Đầu ra</text>
+<line x1="242.0" y1="140.0" x2="270.0" y2="140.0" stroke="#14263a" stroke-width="4"/><polygon points="286.0,140.0 270.0,148.0 270.0,132.0" fill="#14263a"/>
+<line x1="512.0" y1="140.0" x2="540.0" y2="140.0" stroke="#14263a" stroke-width="4"/><polygon points="556.0,140.0 540.0,148.0 540.0,132.0" fill="#14263a"/>
+<text x="400" y="40" font-size="19" fill="#14263a" text-anchor="middle" font-weight="bold">A simple isotope-identification system</text>
+<text x="400" y="250" font-size="17" fill="#14263a" text-anchor="middle" font-weight="normal">same Z → same element; same Z, different A → isotopes</text>
+<text x="400" y="280" font-size="15" fill="#475569" text-anchor="middle" font-weight="normal">Z → tên nguyên tố (bảng tuần hoàn)</text>
+</svg>

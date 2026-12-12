@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" font-family="Segoe UI, Arial, sans-serif">
+<rect width="880" height="320" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="440" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">Counting radioactive decays with a Geiger–Müller counter</text>
+<rect x="30" y="130" width="70" height="60" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="65" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#14263a">(1)</text>
+<text x="65" y="214" text-anchor="middle" font-size="15" fill="#14263a">source</text>
+<text x="65" y="234" text-anchor="middle" font-size="13" fill="#475569">nguồn</text>
+<line x1="110" y1="160" x2="122" y2="160" stroke="#b45309" stroke-width="3"/>
+<line x1="128" y1="160" x2="140" y2="160" stroke="#b45309" stroke-width="3"/>
+<line x1="146" y1="160" x2="158" y2="160" stroke="#b45309" stroke-width="3"/>
+<rect x="170" y="140" width="190" height="40" rx="20" fill="#e2e8f0" stroke="#14263a" stroke-width="3"/>
+<text x="265" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#14263a">(2)</text>
+<text x="265" y="214" text-anchor="middle" font-size="15" fill="#14263a">G–M tube</text>
+<text x="265" y="234" text-anchor="middle" font-size="13" fill="#475569">ống đếm</text>
+<line x1="360" y1="160" x2="420" y2="160" stroke="#14263a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="425" y="120" width="130" height="80" rx="10" fill="#eef2ff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="490" y="156" text-anchor="middle" font-size="16" font-weight="700" fill="#14263a">(3)</text>
+<text x="490" y="178" text-anchor="middle" font-size="15" fill="#14263a">converter</text>
+<text x="490" y="234" text-anchor="middle" font-size="13" fill="#475569">bộ chuyển đổi</text>
+<line x1="555" y1="140" x2="620" y2="100" stroke="#14263a" stroke-width="3" marker-end="url(#a)"/>
+<line x1="555" y1="180" x2="620" y2="220" stroke="#14263a" stroke-width="3" marker-end="url(#a)"/>
+<polygon points="630,85 650,85 675,65 675,135 650,115 630,115" fill="#0b7a75"/>
+<text x="720" y="106" text-anchor="start" font-size="15" fill="#14263a">(4) speaker</text>
+<text x="720" y="126" text-anchor="start" font-size="13" fill="#475569">loa: “click”</text>
+<rect x="630" y="200" width="80" height="44" rx="6" fill="#14263a"/>
+<text x="670" y="230" text-anchor="middle" font-size="20" font-weight="700" fill="#facc15">0127</text>
+<text x="720" y="222" text-anchor="start" font-size="15" fill="#14263a">(5) display</text>
+<text x="720" y="242" text-anchor="start" font-size="13" fill="#475569">màn hình số đếm</text>
+<text x="440" y="295" text-anchor="middle" font-size="15" fill="#14263a">Each ray that reaches the tube → one click and the count goes up by 1.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" font-family="Segoe UI, Arial, sans-serif">
+<rect width="820" height="380" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="410" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">Rays in an electric field (tia phóng xạ trong điện trường)</text>
+<rect x="180" y="60" width="380" height="16" fill="#fecaca" stroke="#b91c1c"/>
+<text x="575" y="74" text-anchor="start" font-size="16" font-weight="700" fill="#b91c1c">+ plate</text>
+<rect x="180" y="320" width="380" height="16" fill="#bfdbfe" stroke="#1d4ed8"/>
+<text x="575" y="334" text-anchor="start" font-size="16" font-weight="700" fill="#1d4ed8">− plate</text>
+<rect x="40" y="168" width="80" height="60" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="80" y="204" text-anchor="middle" font-size="15" font-weight="700" fill="#14263a">source</text>
+<line x1="120" y1="198" x2="180" y2="198" stroke="#14263a" stroke-width="3"/>
+<polyline points="180,198 190,198 199,198 208,198 218,199 228,199 237,199 246,200 256,200 266,201 275,202 284,203 294,203 304,204 313,205 322,206 332,208 342,209 351,210 360,212 370,213 380,215 389,216 398,218 408,220 418,221 427,223 436,225 446,227 456,230 465,232 474,234 484,236 494,239 503,241 512,244 522,247 532,249 541,252 550,255 560,258" fill="none" stroke="#b45309" stroke-width="4"/>
+<text x="575" y="268" text-anchor="start" font-size="15" font-weight="700" fill="#b45309">α (+2e): bent a little to −</text>
+<polyline points="180,198 190,198 199,198 208,197 218,197 228,196 237,195 246,194 256,193 266,192 275,190 284,189 294,187 304,185 313,183 322,180 332,178 342,175 351,173 360,170 370,167 380,164 389,160 398,157 408,153 418,149 427,145 436,141 446,137 456,132 465,128 474,123 484,118 494,113 503,108 512,102 522,97 532,91 541,85 550,79 560,73" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<text x="575" y="110" text-anchor="start" font-size="15" font-weight="700" fill="#1d4ed8">β− (−e): bent a lot to +</text>
+<polyline points="180,198 190,198 199,198 208,198 218,198 228,198 237,198 246,198 256,198 266,198 275,198 284,198 294,198 304,198 313,198 322,198 332,198 342,198 351,198 360,198 370,198 380,198 389,198 398,198 408,198 418,198 427,198 436,198 446,198 456,198 465,198 474,198 484,198 494,198 503,198 512,198 522,198 532,198 541,198 550,198 560,198" fill="none" stroke="#0b7a75" stroke-width="4"/>
+<text x="575" y="203" text-anchor="start" font-size="15" font-weight="700" fill="#0b7a75">γ (no charge): straight</text>
+<text x="410" y="362" text-anchor="middle" font-size="14" fill="#475569">β+ (+e) bends towards the − plate, like α but more strongly · β+ lệch về bản âm</text>
+</svg>

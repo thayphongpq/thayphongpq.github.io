@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Segoe UI, Arial, sans-serif">
+<rect width="760" height="330" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<polygon points="190,30 340,290 40,290" fill="#facc15" stroke="#14263a" stroke-width="8" stroke-linejoin="round"/>
+<circle cx="190" cy="205" r="12" fill="#14263a"/>
+<polygon points="159.0,151.3 163.8,148.8 168.8,146.7 174.0,145.1 179.2,143.9 184.6,143.2 190.0,143.0 195.4,143.2 200.8,143.9 206.0,145.1 211.2,146.7 216.2,148.8 221.0,151.3 200.0,187.7 198.5,186.9 196.8,186.2 195.2,185.7 193.5,185.3 191.7,185.1 190.0,185.0 188.3,185.1 186.5,185.3 184.8,185.7 183.2,186.2 181.5,186.9 180.0,187.7" fill="#14263a"/>
+<polygon points="252.0,205.0 251.8,210.4 251.1,215.8 249.9,221.0 248.3,226.2 246.2,231.2 243.7,236.0 240.8,240.6 237.5,244.9 233.8,248.8 229.9,252.5 225.6,255.8 221.0,258.7 200.0,222.3 201.5,221.4 202.9,220.3 204.1,219.1 205.3,217.9 206.4,216.5 207.3,215.0 208.1,213.5 208.8,211.8 209.3,210.2 209.7,208.5 209.9,206.7 210.0,205.0" fill="#14263a"/>
+<polygon points="159.0,258.7 154.4,255.8 150.1,252.5 146.2,248.8 142.5,244.9 139.2,240.6 136.3,236.0 133.8,231.2 131.7,226.2 130.1,221.0 128.9,215.8 128.2,210.4 128.0,205.0 170.0,205.0 170.1,206.7 170.3,208.5 170.7,210.2 171.2,211.8 171.9,213.5 172.7,215.0 173.6,216.5 174.7,217.9 175.9,219.1 177.1,220.3 178.5,221.4 180.0,222.3" fill="#14263a"/>
+<text x="560" y="80" text-anchor="middle" font-size="22" font-weight="700" fill="#14263a">Radiation warning sign</text>
+<text x="560" y="108" text-anchor="middle" font-size="16" fill="#475569">biển cảnh báo phóng xạ</text>
+<text x="400" y="160" text-anchor="start" font-size="17" fill="#14263a">Black trefoil on a yellow background</text>
+<text x="400" y="190" text-anchor="start" font-size="17" fill="#14263a">Found on: sources, containers, X-ray and</text>
+<text x="400" y="220" text-anchor="start" font-size="17" fill="#14263a">CT rooms, nuclear plants, waste stores</text>
+<text x="400" y="250" text-anchor="start" font-size="17" font-weight="700" fill="#14263a">→ Keep away. Do not touch or open.</text>
+<text x="400" y="280" text-anchor="start" font-size="17" font-weight="700" fill="#14263a">→ Follow the rules of that area.</text>
+</svg>

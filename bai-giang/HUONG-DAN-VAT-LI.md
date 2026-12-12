@@ -37,47 +37,71 @@ node cong-cu/kiem-bai-giang.js bai-giang/vl10-bai14.js     # báo lỗi cấu tr
 python3 cong-cu/svgcheck.py bai-giang/vl10-bai14/*.svg       # ước lượng chữ tràn khung trong hình
 ```
 
-## Danh sách bài (cập nhật 12/12/2026)
+## Danh sách bài (cập nhật 12/12/2026, đủ Lí 10 và Lí 12)
 
 | Lớp | Bài | Tệp | Số slide |
 |---|---|---|---|
-| 10 | Bài 1. Làm quen với Vật lí | `bai-giang/vl10-bai01.js` | 22 |
-| 10 | Bài 2. Các quy tắc an toàn trong phòng thực hành Vật lí | `bai-giang/vl10-bai02.js` | 16 |
-| 10 | Bài 3. Thực hành tính sai số trong phép đo. Ghi kết quả đo | `bai-giang/vl10-bai03.js` | 19 |
-| 10 | Bài 4. Độ dịch chuyển và quãng đường đi được | `bai-giang/vl10-bai04.js` | 24 |
-| 10 | Bài 5. Tốc độ và vận tốc | `bai-giang/vl10-bai05.js` | 28 |
-| 10 | Bài 6. Thực hành: Đo tốc độ của vật chuyển động | `bai-giang/vl10-bai06.js` | 23 |
-| 10 | Bài 7. Đồ thị độ dịch chuyển – thời gian | `bai-giang/vl10-bai07.js` | 19 |
-| 10 | Bài 8. Chuyển động biến đổi. Gia tốc | `bai-giang/vl10-bai08.js` | 20 |
-| 10 | Bài 9. Chuyển động thẳng biến đổi đều | `bai-giang/vl10-bai09.js` | 21 |
-| 10 | Bài 10. Sự rơi tự do | `bai-giang/vl10-bai10.js` | 16 |
-| 10 | Bài 11. Thực hành: Đo gia tốc rơi tự do | `bai-giang/vl10-bai11.js` | 20 |
-| 10 | Bài 12. Chuyển động ném | `bai-giang/vl10-bai12.js` | 23 |
-| 10 | Bài 13. Tổng hợp và phân tích lực. Cân bằng lực | `bai-giang/vl10-bai13.js` | 19 |
-| 10 | Bài 14. Định luật 1 Newton | `bai-giang/vl10-bai14.js` | 22 |
-| 10 | Bài 15. Định luật 2 Newton | `bai-giang/vl10-bai15.js` | 23 |
-| 10 | Bài 16. Định luật 3 Newton | `bai-giang/vl10-bai16.js` | 18 |
-| 10 | Bài 17. Trọng lực và lực căng | `bai-giang/vl10-bai17.js` | 25 |
-| 10 | Bài 18. Lực ma sát | `bai-giang/vl10-bai18.js` | 23 |
-| 10 | Bài 19. Lực cản và lực nâng | `bai-giang/vl10-bai19.js` | 22 |
-| 10 | Bài 20. Một số ví dụ về cách giải các bài toán thuộc phần động lực học | `bai-giang/vl10-bai20.js` | 20 |
-| 10 | Bài 21. Moment lực. Cân bằng của vật rắn | `bai-giang/vl10-bai21.js` | 21 |
-| 10 | Bài 22. Thực hành: Tổng hợp lực | `bai-giang/vl10-bai22.js` | 20 |
-| 10 | Bài 23. Năng lượng. Công cơ học | `bai-giang/vl10-bai23.js` | 24 |
-| 10 | Bài 24. Công suất | `bai-giang/vl10-bai24.js` | 20 |
-| 10 | Bài 25. Động năng, thế năng | `bai-giang/vl10-bai25.js` | 22 |
-| 10 | Bài 26. Cơ năng và định luật bảo toàn cơ năng | `bai-giang/vl10-bai26.js` | 22 |
-| 10 | Bài 27. Hiệu suất | `bai-giang/vl10-bai27.js` | 21 |
-| 10 | Bài 28. Động lượng | `bai-giang/vl10-bai28.js` | 22 |
-| 10 | Bài 29. Định luật bảo toàn động lượng | `bai-giang/vl10-bai29.js` | 21 |
-| 10 | Bài 30. Thực hành: Xác định động lượng của vật trước và sau va chạm | `bai-giang/vl10-bai30.js` | 21 |
-| 10 | Bài 31. Động học của chuyển động tròn đều | `bai-giang/vl10-bai31.js` | 21 |
-| 10 | Bài 32. Lực hướng tâm và gia tốc hướng tâm | `bai-giang/vl10-bai32.js` | 23 |
-| 10 | Bài 33. Biến dạng của vật rắn | `bai-giang/vl10-bai33.js` | 24 |
-| 10 | Bài 34. Khối lượng riêng. Áp suất chất lỏng | `bai-giang/vl10-bai34.js` | 24 |
-| 12 | Bài 1. Cấu trúc của chất. Sự chuyển thể | `bai-giang/vl12-bai01.js` | 27 |
+| 10 | Bài 1. Làm quen với Vật lí | `bai-giang/vl10-bai01.js` | 23 |
+| 10 | Bài 2. Các quy tắc an toàn trong phòng thực hành Vật lí | `bai-giang/vl10-bai02.js` | 17 |
+| 10 | Bài 3. Thực hành tính sai số trong phép đo. Ghi kết quả đo | `bai-giang/vl10-bai03.js` | 20 |
+| 10 | Bài 4. Độ dịch chuyển và quãng đường đi được | `bai-giang/vl10-bai04.js` | 25 |
+| 10 | Bài 5. Tốc độ và vận tốc | `bai-giang/vl10-bai05.js` | 29 |
+| 10 | Bài 6. Thực hành: Đo tốc độ của vật chuyển động | `bai-giang/vl10-bai06.js` | 24 |
+| 10 | Bài 7. Đồ thị độ dịch chuyển – thời gian | `bai-giang/vl10-bai07.js` | 20 |
+| 10 | Bài 8. Chuyển động biến đổi. Gia tốc | `bai-giang/vl10-bai08.js` | 21 |
+| 10 | Bài 9. Chuyển động thẳng biến đổi đều | `bai-giang/vl10-bai09.js` | 22 |
+| 10 | Bài 10. Sự rơi tự do | `bai-giang/vl10-bai10.js` | 17 |
+| 10 | Bài 11. Thực hành: Đo gia tốc rơi tự do | `bai-giang/vl10-bai11.js` | 21 |
+| 10 | Bài 12. Chuyển động ném | `bai-giang/vl10-bai12.js` | 24 |
+| 10 | Bài 13. Tổng hợp và phân tích lực. Cân bằng lực | `bai-giang/vl10-bai13.js` | 20 |
+| 10 | Bài 14. Định luật 1 Newton | `bai-giang/vl10-bai14.js` | 23 |
+| 10 | Bài 15. Định luật 2 Newton | `bai-giang/vl10-bai15.js` | 24 |
+| 10 | Bài 16. Định luật 3 Newton | `bai-giang/vl10-bai16.js` | 19 |
+| 10 | Bài 17. Trọng lực và lực căng | `bai-giang/vl10-bai17.js` | 26 |
+| 10 | Bài 18. Lực ma sát | `bai-giang/vl10-bai18.js` | 24 |
+| 10 | Bài 19. Lực cản và lực nâng | `bai-giang/vl10-bai19.js` | 23 |
+| 10 | Bài 20. Một số ví dụ về cách giải các bài toán thuộc phần động lực học | `bai-giang/vl10-bai20.js` | 21 |
+| 10 | Bài 21. Moment lực. Cân bằng của vật rắn | `bai-giang/vl10-bai21.js` | 22 |
+| 10 | Bài 22. Thực hành: Tổng hợp lực | `bai-giang/vl10-bai22.js` | 21 |
+| 10 | Bài 23. Năng lượng. Công cơ học | `bai-giang/vl10-bai23.js` | 25 |
+| 10 | Bài 24. Công suất | `bai-giang/vl10-bai24.js` | 21 |
+| 10 | Bài 25. Động năng, thế năng | `bai-giang/vl10-bai25.js` | 23 |
+| 10 | Bài 26. Cơ năng và định luật bảo toàn cơ năng | `bai-giang/vl10-bai26.js` | 23 |
+| 10 | Bài 27. Hiệu suất | `bai-giang/vl10-bai27.js` | 22 |
+| 10 | Bài 28. Động lượng | `bai-giang/vl10-bai28.js` | 23 |
+| 10 | Bài 29. Định luật bảo toàn động lượng | `bai-giang/vl10-bai29.js` | 22 |
+| 10 | Bài 30. Thực hành: Xác định động lượng của vật trước và sau va chạm | `bai-giang/vl10-bai30.js` | 22 |
+| 10 | Bài 31. Động học của chuyển động tròn đều | `bai-giang/vl10-bai31.js` | 22 |
+| 10 | Bài 32. Lực hướng tâm và gia tốc hướng tâm | `bai-giang/vl10-bai32.js` | 24 |
+| 10 | Bài 33. Biến dạng của vật rắn | `bai-giang/vl10-bai33.js` | 25 |
+| 10 | Bài 34. Khối lượng riêng. Áp suất chất lỏng | `bai-giang/vl10-bai34.js` | 25 |
+| 12 | Bài 1. Cấu trúc của chất. Sự chuyển thể | `bai-giang/vl12-bai01.js` | 28 |
+| 12 | Bài 2. Nội năng. Định luật I của nhiệt động lực học | `bai-giang/vl12-bai02.js` | 26 |
+| 12 | Bài 3. Nhiệt độ. Thang nhiệt độ – nhiệt kế | `bai-giang/vl12-bai03.js` | 25 |
+| 12 | Bài 4. Nhiệt dung riêng | `bai-giang/vl12-bai04.js` | 23 |
+| 12 | Bài 5. Nhiệt nóng chảy riêng | `bai-giang/vl12-bai05.js` | 23 |
+| 12 | Bài 6. Nhiệt hoá hơi riêng | `bai-giang/vl12-bai06.js` | 23 |
+| 12 | Bài 7. Bài tập về vật lí nhiệt | `bai-giang/vl12-bai07.js` | 22 |
+| 12 | Bài 8. Mô hình động học phân tử chất khí | `bai-giang/vl12-bai08.js` | 21 |
+| 12 | Bài 9. Định luật Boyle | `bai-giang/vl12-bai09.js` | 25 |
+| 12 | Bài 10. Định luật Charles | `bai-giang/vl12-bai10.js` | 25 |
+| 12 | Bài 11. Phương trình trạng thái của khí lí tưởng | `bai-giang/vl12-bai11.js` | 23 |
+| 12 | Bài 12. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ | `bai-giang/vl12-bai12.js` | 26 |
+| 12 | Bài 13. Bài tập về khí lí tưởng | `bai-giang/vl12-bai13.js` | 22 |
+| 12 | Bài 14. Từ trường | `bai-giang/vl12-bai14.js` | 22 |
+| 12 | Bài 15. Lực từ tác dụng lên đoạn dây dẫn mang dòng điện. Cảm ứng từ | `bai-giang/vl12-bai15.js` | 25 |
+| 12 | Bài 16. Từ thông. Hiện tượng cảm ứng điện từ | `bai-giang/vl12-bai16.js` | 29 |
+| 12 | Bài 17. Máy phát điện xoay chiều | `bai-giang/vl12-bai17.js` | 25 |
+| 12 | Bài 18. Ứng dụng hiện tượng cảm ứng điện từ | `bai-giang/vl12-bai18.js` | 18 |
+| 12 | Bài 19. Điện từ trường. Mô hình sóng điện từ | `bai-giang/vl12-bai19.js` | 20 |
+| 12 | Bài 20. Bài tập về từ trường | `bai-giang/vl12-bai20.js` | 20 |
+| 12 | Bài 21. Cấu trúc hạt nhân | `bai-giang/vl12-bai21.js` | 18 |
+| 12 | Bài 22. Phản ứng hạt nhân và năng lượng liên kết | `bai-giang/vl12-bai22.js` | 24 |
+| 12 | Bài 23. Hiện tượng phóng xạ | `bai-giang/vl12-bai23.js` | 32 |
+| 12 | Bài 24. Công nghiệp hạt nhân | `bai-giang/vl12-bai24.js` | 22 |
+| 12 | Bài 25. Bài tập về vật lí hạt nhân | `bai-giang/vl12-bai25.js` | 24 |
 
-Vật lí 12 Bài 2–25 đang soạn tiếp. Vật lí 11 chờ thầy gửi bài giảng PowerPoint.
+Mọi bài có slide cuối “Cảm ơn các em!” và dòng `tomTat` trỏ tới trang tóm tắt (bai/*.json), như bài Tin học. Vật lí 11 chờ thầy gửi bài giảng PowerPoint.
 
 ## Bài chưa đối chiếu được đúng tệp PowerPoint trong thư mục LÝ 10
 
@@ -87,3 +111,11 @@ Các tệp quá lớn (60–140 MB) không đọc được chữ. Đã soạn th
 - Bài 12, 24: soạn theo kế hoạch bài dạy (.docx) của thầy, SGK và phụ lục.
 - Bài 19, 28: thư mục LÝ 10 không có PowerPoint. Bài 19 dùng bản "Bai 19 - Lực cản và lực nâng.pptx" tìm được ở thư mục khác; Bài 28 soạn theo SGK và phụ lục.
 - Bài 16: tệp .ppt cũ, đã chuyển định dạng để đọc.
+
+
+## Vật lí 12: bài chưa đối chiếu được PowerPoint
+
+- Bài 6 (Nhiệt hoá hơi riêng): các tệp PowerPoint đọc ra rỗng; soạn theo SGK, phụ lục và giáo án Word của thầy.
+- Bài 14 (Từ trường), Bài 21 (Cấu trúc hạt nhân): tệp quá lớn, không đọc được; soạn theo SGK, phụ lục và trang bài học.
+- Bài 16: chỉ đọc được bộ KGV; bộ PPTVL 12 đọc ra rỗng.
+- Bài 7: chỉ có bộ KGV.

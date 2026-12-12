@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+  <defs><marker id="mb" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1d4ed8"/></marker>
+  <marker id="mo" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b45309"/></marker></defs>
+  <rect width="800" height="380" fill="#ffffff"/>
+  <rect x="40" y="40" width="460" height="310" fill="#f0fdfa" stroke="#14263a" stroke-width="6"/>
+  <line x1="191" y1="221" x2="211" y2="196" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="191" cy="221" r="8" fill="#0b7a75"/><line x1="348" y1="103" x2="365" y2="73" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="348" cy="103" r="8" fill="#0b7a75"/><line x1="259" y1="304" x2="228" y2="297" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="259" cy="304" r="8" fill="#0b7a75"/><line x1="379" y1="191" x2="382" y2="222" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="379" cy="191" r="8" fill="#0b7a75"/><line x1="103" y1="225" x2="125" y2="212" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="103" cy="225" r="8" fill="#0b7a75"/><line x1="76" y1="302" x2="69" y2="337" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="76" cy="302" r="8" fill="#0b7a75"/><line x1="310" y1="208" x2="298" y2="173" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="310" cy="208" r="8" fill="#0b7a75"/><line x1="147" y1="129" x2="131" y2="159" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="147" cy="129" r="8" fill="#0b7a75"/><line x1="449" y1="73" x2="425" y2="61" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="449" cy="73" r="8" fill="#0b7a75"/><line x1="413" y1="268" x2="393" y2="238" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="413" cy="268" r="8" fill="#0b7a75"/><line x1="458" y1="315" x2="487" y2="313" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="458" cy="315" r="8" fill="#0b7a75"/><line x1="138" y1="294" x2="162" y2="317" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="138" cy="294" r="8" fill="#0b7a75"/><line x1="257" y1="94" x2="236" y2="69" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="257" cy="94" r="8" fill="#0b7a75"/><line x1="88" y1="104" x2="73" y2="126" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="88" cy="104" r="8" fill="#0b7a75"/><line x1="202" y1="317" x2="222" y2="302" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="202" cy="317" r="8" fill="#0b7a75"/><line x1="468" y1="230" x2="439" y2="244" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><circle cx="468" cy="230" r="8" fill="#0b7a75"/>
+  <circle cx="482" cy="200" r="8" fill="#0b7a75"/>
+  <line x1="482" y1="200" x2="440" y2="170" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/>
+  <line x1="505" y1="200" x2="565" y2="200" stroke="#b45309" stroke-width="5" marker-end="url(#mo)"/>
+  <text x="578" y="190" font-size="18" font-weight="700" fill="#b45309">force on the wall</text>
+  <text x="578" y="212" font-size="15" fill="#475569">lực tác dụng lên thành</text>
+  <text x="578" y="250" font-size="17" font-weight="700" fill="#14263a">many hits → pressure</text>
+  <text x="578" y="272" font-size="15" fill="#475569">nhiều va chạm → áp suất</text>
+  <circle cx="610" cy="70" r="8" fill="#0b7a75"/><text x="626" y="76" font-size="17" fill="#14263a">gas molecule</text>
+  <text x="626" y="96" font-size="14" fill="#475569">phân tử khí</text>
+  <line x1="598" y1="125" x2="630" y2="125" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#mb)"/><text x="640" y="131" font-size="17" fill="#14263a">velocity</text>
+  <text x="640" y="151" font-size="14" fill="#475569">vận tốc</text>
+  <text x="578" y="320" font-size="16" fill="#14263a">wall of container</text>
+  <text x="578" y="340" font-size="14" fill="#475569">thành bình</text>
+</svg>

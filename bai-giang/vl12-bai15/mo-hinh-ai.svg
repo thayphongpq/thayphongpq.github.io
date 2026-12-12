@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 360" font-family="Segoe UI, Arial, sans-serif">
+<rect width="940" height="360" fill="#ffffff"/>
+<defs><marker id="a14263a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<rect x="15" y="20" width="280" height="190" rx="12" fill="#ffffff" stroke="#0b7a75" stroke-width="3" />
+<text x="155.0" y="50.0" font-size="19" fill="#0b7a75" text-anchor="middle" font-weight="700">1. DATA</text>
+<text x="155.0" y="72.0" font-size="16" fill="#0b7a75" text-anchor="middle">(dữ liệu)</text>
+<text x="155.0" y="102.0" font-size="16" fill="#14263a" text-anchor="middle">inputs: I, L, θ</text>
+<text x="155.0" y="126.0" font-size="16" fill="#14263a" text-anchor="middle">measured output: F</text>
+<text x="155.0" y="150.0" font-size="16" fill="#14263a" text-anchor="middle">đầu vào I, L, θ</text>
+<text x="155.0" y="174.0" font-size="16" fill="#14263a" text-anchor="middle">đầu ra đo được: F</text>
+<rect x="330" y="20" width="280" height="190" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="3" />
+<text x="470.0" y="50.0" font-size="19" fill="#b45309" text-anchor="middle" font-weight="700">2. MODEL</text>
+<text x="470.0" y="72.0" font-size="16" fill="#b45309" text-anchor="middle">(mô hình)</text>
+<text x="470.0" y="102.0" font-size="16" fill="#14263a" text-anchor="middle">F = B·I·L·sinθ</text>
+<text x="470.0" y="126.0" font-size="16" fill="#14263a" text-anchor="middle">parameter B: unknown</text>
+<text x="470.0" y="150.0" font-size="16" fill="#14263a" text-anchor="middle">tham số B chưa biết</text>
+<text x="470.0" y="174.0" font-size="16" fill="#14263a" text-anchor="middle">dự đoán F</text>
+<rect x="645" y="20" width="280" height="190" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="3" />
+<text x="785.0" y="50.0" font-size="19" fill="#1d4ed8" text-anchor="middle" font-weight="700">3. EVALUATE</text>
+<text x="785.0" y="72.0" font-size="16" fill="#1d4ed8" text-anchor="middle">(đánh giá)</text>
+<text x="785.0" y="102.0" font-size="16" fill="#14263a" text-anchor="middle">compare predicted F</text>
+<text x="785.0" y="126.0" font-size="16" fill="#14263a" text-anchor="middle">with measured F</text>
+<text x="785.0" y="150.0" font-size="16" fill="#14263a" text-anchor="middle">so sánh F dự đoán</text>
+<text x="785.0" y="174.0" font-size="16" fill="#14263a" text-anchor="middle">với F đo → sai số</text>
+<line x1="297.0" y1="115.0" x2="325.0" y2="115.0" stroke="#14263a" stroke-width="3" marker-end="url(#a14263a)"/>
+<line x1="612.0" y1="115.0" x2="640.0" y2="115.0" stroke="#14263a" stroke-width="3" marker-end="url(#a14263a)"/>
+<rect x="250" y="260" width="440" height="70" rx="10" fill="#f1f5f9" stroke="#14263a" stroke-width="2" />
+<text x="470.0" y="288.0" font-size="16" fill="#14263a" text-anchor="middle" font-weight="700">4. ADJUST: change B (or test new θ, I) and repeat</text>
+<text x="470.0" y="314.0" font-size="16" fill="#0b7a75" text-anchor="middle">điều chỉnh tham số, lặp lại đến khi sai số nhỏ nhất</text>
+<polyline points="785.0,212.0 785.0,295.0 692.0,295.0" fill="none" stroke="#14263a" stroke-width="2" marker-end="url(#a14263a)"/>
+<line x1="470.0" y1="258.0" x2="470.0" y2="216.0" stroke="#14263a" stroke-width="2.5" marker-end="url(#a14263a)" stroke-dasharray="7 5"/>
+</svg>
