@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 400" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="540" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+  </defs>
+  <text x="270" y="30" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">Hydraulic press (máy nén thuỷ lực)</text>
+  <!-- chất lỏng: nhánh nhỏ x 100–140, nhánh lớn x 280–460, ống nối dưới y 300–340 -->
+  <g fill="#fde68a">
+    <rect x="100" y="170" width="40" height="170"/>
+    <rect x="140" y="300" width="140" height="40"/>
+    <rect x="280" y="170" width="180" height="170"/>
+  </g>
+  <!-- pít-tông -->
+  <rect x="100" y="152" width="40" height="18" fill="#64748b"/>
+  <rect x="280" y="152" width="180" height="18" fill="#64748b"/>
+  <!-- thành bình -->
+  <g stroke="#334155" stroke-width="4" fill="none" stroke-linejoin="round">
+    <path d="M100,110 L100,340 L460,340 L460,110"/>
+    <path d="M140,110 L140,300 L280,300 L280,110"/>
+  </g>
+  <!-- lực -->
+  <line x1="120" y1="70" x2="120" y2="148" stroke="#dc2626" stroke-width="4" marker-end="url(#r)"/>
+  <text x="132" y="92" font-size="18" font-weight="700" fill="#dc2626">F<tspan font-size="13" dy="4">1</tspan></text>
+  <line x1="370" y1="148" x2="370" y2="52" stroke="#16a34a" stroke-width="7" marker-end="url(#g)"/>
+  <text x="386" y="92" font-size="18" font-weight="700" fill="#16a34a">F<tspan font-size="13" dy="4">2</tspan></text>
+  <!-- diện tích -->
+  <text x="40" y="166" font-size="16" font-weight="700" fill="#334155">S<tspan font-size="12" dy="4">1</tspan></text>
+  <text x="472" y="166" font-size="16" font-weight="700" fill="#334155">S<tspan font-size="12" dy="4">2</tspan></text>
+  <text x="330" y="250" font-size="14" fill="#334155">liquid</text>
+  <text x="330" y="268" font-size="14" fill="#334155">(chất lỏng)</text>
+  <text x="40" y="378" font-size="17" font-weight="700" fill="#0f172a">F<tspan font-size="12" dy="4">1</tspan><tspan dy="-4">/S</tspan><tspan font-size="12" dy="4">1</tspan><tspan dy="-4"> = F</tspan><tspan font-size="12" dy="4">2</tspan><tspan dy="-4">/S</tspan><tspan font-size="12" dy="4">2</tspan><tspan dy="-4"> (same Δp)  →  F</tspan><tspan font-size="12" dy="4">2</tspan><tspan dy="-4"> = F</tspan><tspan font-size="12" dy="4">1</tspan><tspan dy="-4">·S</tspan><tspan font-size="12" dy="4">2</tspan><tspan dy="-4">/S</tspan><tspan font-size="12" dy="4">1</tspan></text>
+</svg>

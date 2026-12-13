@@ -6,8 +6,8 @@
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 22;
      năng lực số 1.1.NC1a, 5.3.NC1a, 4.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLa, NLc.
    - Trang bài học bai/vl10-b23-nang-luong-cong-co-hoc.json (tên tiếng Anh của bài, thuật ngữ).
-   Hình: dùng lại ../bai/hinh/vl10-b23-cong-luc-xien.svg, ../bai/hinh/vl10-b23-dau-cua-cong.svg;
-   hình mới tự vẽ trong thư mục vl10-bai23/ (nang-ta.svg – sơ đồ 4 động tác nâng tạ; cau-thang.svg – bài cầu thang),
+   Hình: cong-luc-xien.svg, dau-cua-cong.svg là bản sao song ngữ của ../bai/hinh/vl10-b23-cong-luc-xien.svg,
+   ../bai/hinh/vl10-b23-dau-cua-cong.svg; hình tự vẽ trong thư mục vl10-bai23/ (nang-ta.svg – sơ đồ 4 động tác nâng tạ; cau-thang.svg – bài cầu thang),
    là sơ đồ minh hoạ, không phải hình SGK.
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
@@ -21,12 +21,127 @@
      quang năng, động năng, năng lượng âm; ví dụ quang năng → hoá năng là quang hợp.
    - Câu 2 trắc nghiệm (rơi tự do 5 s): PowerPoint mất số liệu khối lượng và g → dựng lại m = 3 kg, g = 10 m/s²
      (khớp cả 4 phương án: 3750 J đúng; 7500 J quên ½; 150 J = mgt; 375 J sai bậc 10).
-   - Ví dụ “nhiều lực” (slide 16), “máy cơ đơn giản” (slide 17), câu trả lời AI (slide 18) là ví dụ do người soạn thêm
-     theo yêu cầu của Phụ lục I, không có trong PowerPoint. */
+   - Ví dụ “nhiều lực” (slide 17), “máy cơ đơn giản” (slide 18), câu trả lời AI (slide 19) là ví dụ do người soạn thêm
+     theo yêu cầu của Phụ lục I, không có trong PowerPoint.
+   Rà soát 13/12/2026: đã tính lại mọi phép tính (24 kJ; 1 500 J; 304 J; 200 N; 2 598 J; 462,8 J; 3 750 J; 1 000 J; 29,4 J) – đúng.
+   Kí hiệu độ dịch chuyển thống nhất là s (SGK KNTT trang 95 viết A = F.s.cosα): sửa “A = F·d·cos α” ở ví dụ cầu thang (slide 16)
+   và nhãn d → s trong cau-thang.svg (dời nhãn F = P = 500 N khỏi mũi tên). Hai hình dùng chung chuyển sang bản sao song ngữ
+   (tiêu đề, nhãn tiếng Anh; dau-cua-cong.svg thêm dòng tiếng Việt, viewBox cao 432). Tiếng Anh: “size of the force” → “magnitude”,
+   “Does he do…” → “Does the guard do…”. Thêm slide 8 thí nghiệm (PhET Energy Skate Park: Basics + video YouTube zBcqS9mDifk
+   “Bowling Ball Pendulum” – University of Wisconsin Press) → 26 slide; đã đánh số lại mọi chỗ nhắc slide. Thêm khbd (9 hoạt động).
+   Thầy cần xem lại: nội dung video (mới kiểm tra tiêu đề); thuật ngữ “motive work” (sách tiếng Anh thường nói “positive work”). */
 window.BAI_GIANG = {
   ma: "vl10-bai23",
   tomTat: "../#/bai/bai-23-nang-luong-cong-co-hoc",
   tieuDe: { vi: "Bài 23. Năng lượng. Công cơ học", en: "Lesson 23. Energy. Mechanical work" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai23.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 22 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
+        { vi: "Phiếu học tập số 1 – 5 (in theo slide 4, 6, 7, 9, 10, 13); bảng phụ vẽ ba trường hợp góc α.", en: "Worksheets 1–5 (printed from slides 4, 6, 7, 9, 10, 13); a board with the three cases of the angle α." },
+        { vi: "Dụng cụ minh hoạ: quả bóng cao su, con lắc dây (vật nặng buộc chỉ), lực kế, khúc gỗ có móc, tấm ván làm mặt phẳng nghiêng.", en: "Demo items: a rubber ball, a simple pendulum (a mass on a thread), a force meter, a wooden block with a hook, a board as a ramp." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay (để chế độ độ D).", en: "Physics 10 textbook, notebook, calculator (in degree mode)." },
+        { vi: "Đọc trước Bài 23; mỗi nhóm một điện thoại hoặc máy tính có mạng để tìm thông tin, làm áp phích số; vật liệu tái chế cho dự án xe thế năng (làm ở nhà).", en: "Read Lesson 23; one phone or computer with Internet per group for searching and the digital poster; recycled materials for the car project (at home)." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI và Phiếu học tập số 1 (nâng tạ)", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Nắm mục tiêu bài; gợi vấn đề về năng lượng và công qua động tác nâng tạ; phân biệt “công” thông thường với công cơ học.", en: "Know the objectives; raise questions about energy and work with a weightlifter; tell everyday work from mechanical work." },
+        noiDung: { vi: "Mục tiêu, năng lực số 1.1.NC1a, 5.3.NC1a, 4.4.NC1a, AI (NLa, NLc); Phiếu học tập 1: các quá trình truyền, chuyển hoá năng lượng; động tác nào thực hiện công.", en: "Objectives, digital skills and AI; Worksheet 1: energy changes and which movements do work." },
+        sanPham: { vi: "Câu trả lời Phiếu 1: hoá năng → động năng, thế năng của tạ + nhiệt năng; tạ đi lên → có công; giữ yên tạ → không có công.", en: "Worksheet 1 answers: chemical → kinetic and potential energy of the barbell + thermal energy; moving up → work; held still → no work." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu chương IV và mục tiêu (slide 1–3), hỏi nhanh “người lính gác đứng yên có thực hiện công không?”; chiếu hình nâng tạ, giao Phiếu học tập 1 theo cặp (slide 4).",
+          thucHien: "Học sinh quan sát 4 động tác, thảo luận cặp 2 phút, ghi câu trả lời vào phiếu; GV gợi ý bằng câu hỏi tiếng Anh ngắn.",
+          baoCao: "2 – 3 cặp trả lời; lớp nhận xét, bổ sung.",
+          ketLuan: "GV chưa chốt định nghĩa, chỉ nêu vấn đề: năng lượng là gì, khi nào có công cơ học – vào bài (khoảng 9 phút)."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: năng lượng, truyền và chuyển hoá năng lượng, định luật bảo toàn năng lượng", en: "Energy, energy transfer and the law of conservation of energy" }, slide: [5, 8], tiet: 1,
+        mucTieu: { vi: "Hiểu năng lượng đặc trưng cho khả năng thực hiện công; nhận biết các dạng năng lượng; nêu ba cách truyền năng lượng; phát biểu định luật bảo toàn năng lượng.", en: "Understand that energy describes the ability to do work; name forms of energy; give three ways to transfer energy; state the law of conservation of energy." },
+        noiDung: { vi: "Bảng các dạng năng lượng, đơn vị J, cal, kWh; Phiếu học tập 2 (ấm điện, xoa tay, bóng nảy, pháo hoa, ví dụ chuyển hoá); định luật bảo toàn; mô phỏng PhET và video con lắc bowling (slide thêm).", en: "Forms of energy, units; Worksheet 2; the law of conservation; the PhET simulation and the bowling ball pendulum video (extra slide)." },
+        sanPham: { vi: "Bảng ví dụ các dạng năng lượng; lời giải Phiếu 2 (bóng nảy thấp dần không trái định luật); phát biểu định luật; dự đoán được mô phỏng, video xác nhận.", en: "Examples of forms of energy; Worksheet 2 answers; the law in words; predictions checked by the simulation and video." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu năng lượng, các dạng năng lượng (slide 5); giao Phiếu học tập 2 theo nhóm 4 trong 4 phút (slide 6–7); nếu có mạng, giao dự đoán rồi chạy mô phỏng, chiếu video (slide 8).",
+          thucHien: "Học sinh xoa tay để cảm nhận; nhóm điền phiếu; quan sát cột năng lượng trong mô phỏng, quan sát quả bóng trong video.",
+          baoCao: "Đại diện nhóm trình bày câu 1 – 5; lớp đọc to định luật bằng tiếng Anh; học sinh giải thích vì sao quả bóng không đập vào mặt.",
+          ketLuan: "GV chốt: năng lượng là đại lượng vô hướng, đơn vị J; truyền bằng thực hiện công, truyền nhiệt, phát ra tia; năng lượng không tự sinh ra, không tự mất đi, chỉ chuyển hoá hoặc truyền đi."
+        } },
+      { ten: { vi: "Hình thành kiến thức II.1: thực hiện công; phân biệt công cơ học và công thông thường", en: "Doing work" }, slide: [9, 11], tiet: 1,
+        mucTieu: { vi: "Nêu được ví dụ truyền năng lượng bằng cách thực hiện công; nêu điều kiện có công cơ học; phân biệt thực hiện công với truyền nhiệt và với “công” thông thường.", en: "Give examples of transferring energy by doing work; state when mechanical work is done; tell work from heating and from everyday work." },
+        noiDung: { vi: "Phiếu học tập 3 (đẩy sách); công là số đo năng lượng truyền, chuyển hoá; 1 J = 1 N·m; Phiếu học tập 4 (động cơ, pít-tông, miếng đồng); tua bin gió, búa, lính gác.", en: "Worksheet 3 (pushing a book); work as energy transferred; 1 J = 1 N·m; Worksheet 4; wind turbines, hammers, the guard." },
+        sanPham: { vi: "Kết luận: có công cơ học khi có lực và điểm đặt của lực dịch chuyển; Phiếu 4 điền đúng (có, có, không); câu hỏi lính gác: không sinh công.", en: "Conclusion: work needs a force and a displacement of its point of application; Worksheet 4 (yes, yes, no); the guard does no work on the gun." },
+        toChuc: {
+          chuyenGiao: "GV yêu cầu học sinh đẩy nhẹ cuốn sách và mô tả (slide 9); giao Phiếu học tập 4 theo cặp (slide 10); nêu ví dụ đời sống và câu hỏi lính gác (slide 11).",
+          thucHien: "Học sinh làm thao tác, thảo luận cặp, điền cột cuối Phiếu 4, chọn đáp án câu hỏi nhanh.",
+          baoCao: "Học sinh trả lời bằng câu tiếng Anh ngắn (Yes, work is done. / No, this is heating.).",
+          ketLuan: "GV chốt khái niệm công, đơn vị jun; mệt chưa chắc đã thực hiện công cơ học."
+        } },
+      { ten: { vi: "Năng lực số: tìm, lọc thông tin về năng lượng tái tạo; áp phích số tiết kiệm điện", en: "Digital skills: renewable energy search and poster" }, slide: [12, 12], tiet: 1,
+        mucTieu: { vi: "Xác định nhu cầu, tìm kiếm và lọc thông tin về năng lượng tái tạo (1.1.NC1a); làm sản phẩm truyền thông số về tiết kiệm năng lượng (4.4.NC1a).", en: "Search for and filter information on renewable energy; make a digital poster about saving energy." },
+        noiDung: { vi: "4 bước: chọn nguồn năng lượng – tìm bằng từ khoá Anh/Việt – lọc nguồn tin cậy – làm áp phích “3 cách tiết kiệm điện ở nhà”; câu hỏi chọn nguồn đáng tin cậy.", en: "4 steps: choose a source – search – filter reliable sites – make a poster; the reliable-source question." },
+        sanPham: { vi: "Đáp án câu hỏi nguồn tin cậy; nhóm nhận nhiệm vụ, nộp áp phích số tuần sau.", en: "The answer to the reliable-source question; posters handed in next week." },
+        toChuc: {
+          chuyenGiao: "GV chia nhóm, mỗi nhóm chọn một nguồn năng lượng tái tạo, hướng dẫn 4 bước (slide 12).",
+          thucHien: "Nhóm làm câu hỏi chọn nguồn, thử tìm một từ khoá trên điện thoại nếu có mạng.",
+          baoCao: "Một nhóm nêu cách nhận biết trang web đáng tin.",
+          ketLuan: "GV nhắc ghi nguồn, không chép hình không rõ nguồn; giao phần tìm kiếm và áp phích làm ở nhà (hết tiết 1)."
+        } },
+      { ten: { vi: "Hình thành kiến thức II.2: công thức tính công, công phát động, công cản; bài tập ví dụ", en: "The formula for work, its sign, and worked examples" }, slide: [13, 17], tiet: 2,
+        mucTieu: { vi: "Viết được A = F·s·cos α, nêu đơn vị; biết công là đại lượng vô hướng có thể dương, âm, bằng 0; vận dụng tính công khi lực cùng phương, xiên góc, nhiều lực.", en: "Write A = F·s·cos α and its unit; know work is a scalar that can be positive, negative or zero; calculate work for a force along the motion, at an angle, and several forces." },
+        noiDung: { vi: "Phiếu học tập 5; bảng dấu của công theo α; ví dụ máy nâng ô tô (24 kJ), cầu thang (1 500 J), thùng hàng chịu nhiều lực (tổng công 304 J).", en: "Worksheet 5; the sign of work; the car lift (24 kJ), the stairs (1 500 J), the box with several forces (304 J)." },
+        sanPham: { vi: "Công thức trong vở; câu hỏi nhanh 200 J, công cản khi phanh; lời giải 3 ví dụ.", en: "The formula in notebooks; quick answers 200 J and resistive work; solutions to the 3 examples." },
+        toChuc: {
+          chuyenGiao: "GV giao điền Phiếu học tập 5, chiếu hình lực xiên góc (slide 13); dùng tay diễn tả ba trường hợp góc α (slide 14); giao học sinh tự giải ví dụ 1, 2 rồi so với bảng (slide 15–16), ví dụ nhiều lực theo cặp (slide 17).",
+          thucHien: "Học sinh điền phiếu, giải cá nhân bằng máy tính cầm tay (chế độ độ), so kết quả với bạn; cặp điền cột công trong bảng nhiều lực.",
+          baoCao: "Học sinh lên bảng giải; đọc to công thức bằng tiếng Anh (Work equals F times s times cos alpha).",
+          ketLuan: "GV chốt: chỉ thành phần F·cos α theo hướng dịch chuyển sinh công; 0° ≤ α < 90° công phát động, α = 90° không sinh công, 90° < α ≤ 180° công cản; tổng công = tổng đại số. Ví dụ nhiều lực có thể giao về nhà nếu thiếu giờ."
+        } },
+      { ten: { vi: "Hình thành kiến thức II.3 và tích hợp AI: máy cơ đơn giản; kiểm chứng câu trả lời AI, AI giúp tiết kiệm năng lượng", en: "Simple machines and AI" }, slide: [18, 19], tiet: 2,
+        mucTieu: { vi: "Giải thích máy cơ đơn giản lợi về lực, không lợi về công; phát hiện lỗi trong câu trả lời của AI, dùng bảng tính tính công (NLc); đề xuất giải pháp AI tiết kiệm năng lượng (NLa).", en: "Explain that simple machines reduce force but not work; find the error in an AI answer and use a spreadsheet (NLc); suggest AI ideas for saving energy (NLa)." },
+        noiDung: { vi: "So sánh nâng thẳng và đẩy lên ván nghiêng (cùng 500 J); câu trả lời AI cài lỗi radian (463 J → 2 598 J); điều hoà, lưới điện thông minh, robot.", en: "Lifting versus a ramp (both 500 J); an AI answer with a radian error (463 J → 2 598 J); smart air conditioners, smart grids, robots." },
+        sanPham: { vi: "Kết luận “không máy nào cho lợi về công”; chỉ ra lỗi radian và đáp số đúng; một ý tưởng AI tiết kiệm năng lượng cho trường.", en: "The conclusion about machines; the radian error and the correct answer; one AI idea for the school." },
+        toChuc: {
+          chuyenGiao: "GV chiếu bảng máy cơ đơn giản, yêu cầu so sánh hai hàng (slide 18); chiếu câu trả lời “AI” mẫu, giao tìm lỗi và đề xuất ý tưởng 1 phút (slide 19).",
+          thucHien: "Học sinh tính lực trên ván nghiêng; bấm lại cos 30° ở chế độ DEG và RAD để thấy lỗi; thảo luận cặp ý tưởng AI.",
+          baoCao: "Học sinh nêu đại lượng như nhau (công); chỉ ra máy tính để chế độ radian; vài cặp nêu ý tưởng (cảm biến tắt đèn, quạt khi phòng trống).",
+          ketLuan: "GV chốt định luật về công; nhắc luôn kiểm chứng câu trả lời của AI bằng kiến thức vật lí; AI hỗ trợ tối ưu năng lượng, phát triển bền vững."
+        } },
+      { ten: { vi: "Luyện tập: trắc nghiệm và trò chơi “Hộp quà bí mật”", en: "Practice" }, slide: [20, 21], tiet: 2,
+        mucTieu: { vi: "Vận dụng công thức tính công, dấu của công; củng cố từ vựng tiếng Anh.", en: "Use the work formula and the sign of work; practise the English words." },
+        noiDung: { vi: "2 câu trắc nghiệm (2 598 J; 3 750 J); 8 hộp quà ôn công thức, dấu của công, đơn vị kWh.", en: "2 multiple-choice questions (2 598 J; 3 750 J); 8 mystery boxes." },
+        sanPham: { vi: "Đáp án đúng các câu; điểm của các đội.", en: "Correct answers; team scores." },
+        toChuc: {
+          chuyenGiao: "GV giao 2 câu trắc nghiệm, 2 phút (slide 20); tổ chức trò chơi hộp quà theo 4 đội (slide 21).",
+          thucHien: "Học sinh giải, giơ ngón tay chọn phương án; các đội chọn hộp, bàn 20 giây rồi trả lời.",
+          baoCao: "Học sinh giải thích đáp án; đội trả lời tiếng Anh được 2 điểm.",
+          ketLuan: "GV sửa lỗi thường gặp: quên ½ trong s = ½gt², nhầm chế độ radian, quên đổi đơn vị."
+        } },
+      { ten: { vi: "Vận dụng: dự án STEM “Xe thế năng”", en: "Real life: STEM project" }, slide: [22, 22], tiet: 2,
+        mucTieu: { vi: "Thiết kế, chế tạo mô hình minh hoạ định luật bảo toàn năng lượng bằng công cụ số (5.3.NC1a), vật liệu tái chế.", en: "Design and build a model showing energy conservation with digital tools and recycled materials." },
+        noiDung: { vi: "Nhiệm vụ 4 bước (thiết kế – chế tạo – đo, tính mgh – quay video báo cáo); chuyển hoá thế năng → động năng + nhiệt năng.", en: "4 steps: design – build – measure and calculate mgh – film and report; energy changes." },
+        sanPham: { vi: "Nhóm, nhóm trưởng; đáp án câu hỏi “giảm ma sát ở trục”; sản phẩm nộp sau 2 tuần.", en: "Groups and leaders; the answer “reduce friction at the axles”; products in 2 weeks." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu dự án, tiêu chí đánh giá, thời hạn 2 tuần (slide 22).",
+          thucHien: "Học sinh lập nhóm 5 bạn, bầu nhóm trưởng, trả lời câu hỏi nhanh.",
+          baoCao: "Nhóm báo cáo sản phẩm sau 2 tuần (video và một slide).",
+          ketLuan: "GV nhắc an toàn khi dùng dao, keo nến; dùng vật liệu tái chế."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [23, 26], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức, từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.", en: "Sum up knowledge and vocabulary; quick check; give homework." },
+        noiDung: { vi: "Ghép thẻ Anh – Việt; đúng/sai (phần thêm); phần Ghi nhớ; bài vali 50 N, 60°, 40 m; áp phích số, dự án xe thế năng; đọc trước Bài 24.", en: "Match the cards; true or false (extra); Remember box; the suitcase problem; poster and car project; read Lesson 24." },
+        sanPham: { vi: "Kết quả trò chơi; đáp số bài vali 1 000 J; học sinh ghi nhiệm vụ về nhà.", en: "Game results; the suitcase answer 1 000 J; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 23), đúng/sai nếu còn giờ (slide 24); chiếu phần tổng kết và giao bài (slide 25); chào lớp (slide 26).",
+          thucHien: "Học sinh lên bảng ghép thẻ, đọc to từ tiếng Anh; giơ thẻ Đúng/Sai; ghi bài tập.",
+          baoCao: "Đội nhanh và đúng nhất được khen; học sinh trả lời “khi nào lực không sinh công”.",
+          ketLuan: "GV tổng kết: năng lượng – định luật bảo toàn – công A = F·s·cos α; dặn đọc trước Bài 24. Công suất."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -48,7 +163,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["energy", "/ˈenədʒi/", "năng lượng"], ["work", "/wɜːk/", "công"], ["joule", "/dʒuːl/", "jun (J)"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 22). Tiết 1: khởi động (phiếu học tập 1 – nâng tạ), I. Năng lượng (dạng năng lượng, truyền và chuyển hoá, định luật bảo toàn – phiếu học tập 2), II.1 Thực hiện công (phiếu học tập 3, 4), hoạt động năng lực số tìm dữ liệu năng lượng (slide 1–11). Tiết 2: II.2 Công thức tính công, dấu của công, bài tập ví dụ, công của nhiều lực, máy cơ đơn giản, AI, luyện tập, vận dụng (STEM xe thế năng), củng cố (slide 12–24). Nếu thiếu giờ: slide 16–17 (nhiều lực, máy cơ) và dự án STEM giao về nhà. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 22). Tiết 1: khởi động (phiếu học tập 1 – nâng tạ), I. Năng lượng (dạng năng lượng, truyền và chuyển hoá, định luật bảo toàn – phiếu học tập 2), II.1 Thực hiện công (phiếu học tập 3, 4), hoạt động năng lực số tìm dữ liệu năng lượng (slide 1–12; slide 8 là phần thêm). Tiết 2: II.2 Công thức tính công, dấu của công, bài tập ví dụ, công của nhiều lực, máy cơ đơn giản, AI, luyện tập, vận dụng (STEM xe thế năng), củng cố (slide 13–25). Nếu thiếu giờ: slide 17–18 (nhiều lực, máy cơ) và dự án STEM giao về nhà. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -72,7 +187,7 @@ window.BAI_GIANG = {
         ["First, we learn about energy. Then we learn how to calculate work.", "Trước hết, ta tìm hiểu năng lượng. Sau đó ta học cách tính công."],
         ["The key formula is A equals F times s times cos alpha.", "Công thức chính là A = F·s·cos α."]
       ],
-      hoiGV: [["A guard stands still for eight hours. Does he do mechanical work?", "Người lính gác đứng yên 8 giờ. Người đó có thực hiện công cơ học không?", "No – there is no displacement (không, vì không có độ dịch chuyển). We check it today."]],
+      hoiGV: [["A guard stands still for eight hours. Does the guard do mechanical work?", "Người lính gác đứng yên 8 giờ. Người đó có thực hiện công cơ học không?", "No – there is no displacement (không, vì không có độ dịch chuyển). We check it today."]],
       lenh: [["Read the objectives after me.", "Đọc mục tiêu theo thầy/cô."]],
       tu: [["conservation", "/ˌkɒnsəˈveɪʃn/", "sự bảo toàn"], ["displacement", "/dɪsˈpleɪsmənt/", "độ dịch chuyển"], ["scalar", "/ˈskeɪlə(r)/", "vô hướng"]],
       meo: "Mục tiêu rút gọn từ “Yêu cầu cần đạt” của Phụ lục I (kiến thức – năng lực – phẩm chất), giữ đúng ý, không thêm. Ví dụ “lính gác” lấy từ ý phụ lục: phân biệt công thông thường (lao động trí óc, đứng gác) và công cơ học."
@@ -102,7 +217,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Can you name a renewable energy source?", "Em kể tên một nguồn năng lượng tái tạo?", "Solar, wind, hydro… (mặt trời, gió, thuỷ điện…)."]],
       tu: [["renewable energy", "/rɪˈnjuːəbl ˈenədʒi/", "năng lượng tái tạo"], ["sustainable", "/səˈsteɪnəbl/", "bền vững"], ["efficiency", "/ɪˈfɪʃnsi/", "hiệu suất"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 11 (tìm dữ liệu, sản phẩm truyền thông), slide 18 (AI, bảng tính tính công) và slide 21 (dự án STEM xe thế năng)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 12 (tìm dữ liệu, sản phẩm truyền thông), slide 19 (AI, bảng tính tính công) và slide 22 (dự án STEM xe thế năng); mô phỏng PhET ở slide 8."
     },
 
     /* ===== 4. Khởi động: nâng tạ ===== */
@@ -245,7 +360,63 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Phiếu học tập số 2” câu 4–5 và slide “Kết luận”. Đáp án PowerPoint câu 4 ghi “quang năng → nhiệt năng” và câu 5d lấy ví dụ pháo hoa – đã sửa: pháo hoa là hoá năng → nhiệt, quang, động năng, âm; ví dụ quang năng → hoá năng là quang hợp. Thầy/cô xem lại."
     },
 
-    /* ===== 8. Thực hiện công: đẩy sách ===== */
+    /* ===== 8. Góc thí nghiệm: mô phỏng và video thật (thêm) ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng định luật bảo toàn năng lượng: mô phỏng và video thật", en: "Check the law of conservation of energy: a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Công viên trượt ván – năng lượng (PhET Energy Skate Park: Basics)", en: "Energy Skate Park: Basics (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/energy-skate-park-basics/latest/energy-skate-park-basics_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí", dai: "~3 phút",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Energy Skate Park: Basics”",
+              ds: [
+                { vi: "Màn Intro: bật Bar Graph (biểu đồ cột) và Speed; thả người trượt từ mép trên của máng chữ U.", en: "Intro screen: tick Bar Graph and Speed; release the skater from the top edge of the U-shaped ramp." },
+                { vi: "Dự đoán: người trượt lên tới độ cao nào ở phía bên kia? Quan sát: động năng và thế năng đổi cho nhau, cột tổng năng lượng không đổi.", en: "Predict: how high will the skater go on the other side? Observe: kinetic and potential energy change into each other; the total energy bar stays the same." },
+                { vi: "Màn Friction: tăng ma sát. Người trượt lên thấp dần, cột nhiệt năng (Thermal) tăng, tổng năng lượng vẫn không đổi – giống quả bóng nảy thấp dần (Phiếu học tập 2).", en: "Friction screen: add friction. The skater goes lower each time, the thermal energy bar grows, and the total stays the same – like the bouncing ball (Worksheet 2)." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Con lắc quả bóng bowling (thí nghiệm thật)", en: "Bowling ball pendulum (real demonstration)" },
+              yt: "zBcqS9mDifk",
+              nguon: "YouTube – University of Wisconsin Press (Physics Demonstrations by Sprott), miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Physics Demonstrations by Sprott, Chapter 1, Motion, Demo 1.10 Bowling Ball Pendulum”, tác giả “University of Wisconsin Press”",
+              ds: [
+                { vi: "Quả bóng nặng treo bằng dây được kéo sát mặt người thí nghiệm rồi thả nhẹ (không đẩy).", en: "A heavy ball on a rope is pulled up to the demonstrator's face and released gently (not pushed)." },
+                { vi: "Hỏi trước khi xem: khi quay lại, quả bóng có đập vào mặt không? Vì sao?", en: "Ask before watching: when it swings back, will the ball hit the face? Why?" },
+                { vi: "Kết luận: quả bóng không lên cao hơn điểm thả vì năng lượng không tự sinh ra; nó lên thấp hơn một chút vì một phần cơ năng thành nhiệt năng (sức cản không khí).", en: "Conclusion: the ball cannot rise above its starting point because energy is not created; it comes back a little lower because some mechanical energy becomes thermal energy (air resistance)." }
+              ],
+              ghi: { vi: "Không cho học sinh làm lại thí nghiệm này ở nhà.", en: "Students must not try this at home." }
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's check the law of conservation of energy with a simulation and a real video.", "Chúng ta kiểm chứng định luật bảo toàn năng lượng bằng một mô phỏng và một video thật."],
+        ["Watch the bar graph. Kinetic energy and potential energy change into each other, but the total stays the same.", "Quan sát biểu đồ cột. Động năng và thế năng chuyển hoá cho nhau nhưng tổng không đổi."],
+        ["With friction, some energy becomes thermal energy. The total energy is still the same.", "Khi có ma sát, một phần năng lượng thành nhiệt năng. Tổng năng lượng vẫn không đổi."],
+        ["In the video, the ball never comes back higher than where it started.", "Trong video, quả bóng không bao giờ quay lại cao hơn điểm xuất phát."]
+      ],
+      hoiGV: [
+        ["Without friction, how high does the skater go on the other side?", "Không có ma sát, người trượt lên cao bao nhiêu ở phía bên kia?", "To the same height as the start (lên đúng độ cao ban đầu)."],
+        ["Why does the bowling ball not hit the demonstrator's face?", "Vì sao quả bóng không đập vào mặt người làm thí nghiệm?", "It cannot gain energy from nothing; some energy becomes heat, so it comes back a little lower (không tự sinh năng lượng, một phần thành nhiệt)."],
+        ["What would happen if the demonstrator pushed the ball?", "Nếu người đó đẩy quả bóng thì sao?", "The push does work and gives extra energy – the ball could hit the face (lực đẩy sinh công, thêm năng lượng – nguy hiểm)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch the energy bars carefully.", "Quan sát kĩ các cột năng lượng."]
+      ],
+      tu: [["kinetic energy", "/kɪˈnetɪk ˈenədʒi/", "động năng"], ["potential energy", "/pəˈtenʃl ˈenədʒi/", "thế năng"], ["pendulum", "/ˈpendjələm/", "con lắc"], ["air resistance", "/eə rɪˈzɪstəns/", "sức cản không khí"]],
+      meo: "Slide thêm, minh hoạ định luật bảo toàn năng lượng (Phụ lục I: nhận biết các dạng năng lượng và định luật bảo toàn năng lượng; gợi ý cho dự án STEM con lắc, xe thế năng). Động năng, thế năng học kĩ ở Bài 25–27: ở đây chỉ quan sát định tính. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Video chỉ kiểm tra được tiêu đề (oEmbed): thầy/cô xem trước. Không có mạng: thả một quả bóng cao su và một con lắc dây (vật nặng buộc chỉ) ngay trên lớp.",
+      them: true
+    },
+
+    /* ===== 9. Thực hiện công: đẩy sách ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 1 · II. Công cơ học", en: "Period 1 · II. Mechanical work" },
@@ -276,7 +447,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Phiếu học tập số 3” (đẩy cuốn sách) và slide “1. Thực hiện công” (công là số đo phần năng lượng được truyền hoặc chuyển hoá; 1 J = 1 N.m). Phân biệt công thông thường – công cơ học theo yêu cầu năng lực của Phụ lục I."
     },
 
-    /* ===== 9. Phiếu học tập số 4 ===== */
+    /* ===== 10. Phiếu học tập số 4 ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 1 · II. Công cơ học", en: "Period 1 · II. Mechanical work" },
@@ -314,7 +485,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Phiếu học tập số 4” (1a động cơ điện đưa vật lên cao, 1b xăng cháy đẩy pít-tông, 2 miếng đồng trên ngọn lửa – không phải thực hiện công). Câu hỏi nhanh do người soạn thêm."
     },
 
-    /* ===== 10. Ví dụ truyền năng lượng bằng công + máy móc ===== */
+    /* ===== 11. Ví dụ truyền năng lượng bằng công + máy móc ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 1 · II. Công cơ học", en: "Period 1 · II. Mechanical work" },
@@ -341,7 +512,7 @@ window.BAI_GIANG = {
       meo: "Theo Phụ lục I: “phân biệt công trong ngôn ngữ thông thường (lao động trí óc, đứng gác…) và công trong vật lí” và “trình bày ví dụ truyền năng lượng bằng cách thực hiện công”. Ví dụ theo SGK/trang bài học. Có thể bỏ nếu thiếu giờ."
     },
 
-    /* ===== 11. Năng lực số: tìm dữ liệu năng lượng ===== */
+    /* ===== 12. Năng lực số: tìm dữ liệu năng lượng ===== */
     {
       phut: 5,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -380,7 +551,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động theo năng lực số 1.1.NC1a và 4.4.NC1a của Phụ lục I/III; phẩm chất “trách nhiệm với môi trường”. Trên lớp chỉ giao nhiệm vụ và làm câu hỏi chọn nguồn (khoảng 5 phút); tìm kiếm và làm áp phích (Canva, PowerPoint…) làm ở nhà, nộp tuần sau. Không có mạng: dùng phần “Em có biết” trong SGK và tranh vẽ tay."
     },
 
-    /* ===== 12. Công thức tính công ===== */
+    /* ===== 13. Công thức tính công ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · II. Công cơ học", en: "Period 2 · II. Mechanical work" },
@@ -393,9 +564,9 @@ window.BAI_GIANG = {
             ] },
             { ghiNho: [
               { vi: "**A = F·s·cos α**", en: "**A = F·s·cos α**" },
-              { vi: "A: công (J); F: độ lớn lực (N); s: độ dịch chuyển (m); α: góc giữa F⃗ và hướng dịch chuyển.", en: "A: work (J); F: size of the force (N); s: displacement (m); α: angle between F⃗ and the displacement." }
+              { vi: "A: công (J); F: độ lớn lực (N); s: độ dịch chuyển (m); α: góc giữa F⃗ và hướng dịch chuyển.", en: "A: work (J); F: magnitude of the force (N); s: displacement (m); α: angle between F⃗ and the displacement." }
             ] } ],
-          [ { hinh: "../bai/hinh/vl10-b23-cong-luc-xien.svg", w: 520, h: 395, alt: "Lực F = 50 N xiên góc 60° kéo vật đi 10 m; A = 250 J",
+          [ { hinh: "vl10-bai23/cong-luc-xien.svg", w: 520, h: 395, alt: "Lực F = 50 N xiên góc 60° kéo vật đi 10 m; A = 250 J",
               chu: { vi: "Ví dụ: F = 50 N, α = 60°, s = 10 m → A = 50·10·cos 60° = 250 J.", en: "Example: F = 50 N, α = 60°, s = 10 m → A = 50 × 10 × cos 60° = 250 J." } } ]
         ] },
         { hoi: {
@@ -419,14 +590,14 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Phiếu học tập số 5” (điền: A = F.s; A = F.s.cosα) và slide “2. Công thức tính công”. Công thức bị mất khi đọc, viết lại theo SGK. Kí hiệu độ dịch chuyển dùng s theo Phụ lục I và PowerPoint (SGK có chỗ dùng d). Hình dùng lại từ trang bài học (50·10·0,5 = 250 J)."
     },
 
-    /* ===== 13. Dấu của công ===== */
+    /* ===== 14. Dấu của công ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · II. Công cơ học", en: "Period 2 · II. Mechanical work" },
       tieu: { vi: "Công phát động, công cản, lực không sinh công", en: "Motive work, resistive work and zero work" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b23-dau-cua-cong.svg", w: 520, h: 410, alt: "Ba trường hợp góc α: nhỏ hơn 90 độ, bằng 90 độ, lớn hơn 90 độ",
+          [ { hinh: "vl10-bai23/dau-cua-cong.svg", w: 520, h: 432, alt: "Ba trường hợp góc α: nhỏ hơn 90 độ, bằng 90 độ, lớn hơn 90 độ",
               chu: { vi: "Dấu của công phụ thuộc góc α.", en: "The sign of the work depends on the angle α." } } ],
           [ { bang: {
               dau: [{ vi: "Góc α", en: "Angle α" }, { vi: "Công A", en: "Work A" }, { vi: "Tên gọi", en: "Name" }],
@@ -459,7 +630,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, đáp án “Phiếu học tập số 5” (0 ≤ α < 90°: công phát động; α = 90°: lực không sinh công; 90° < α ≤ 180°: công cản). Hình dùng lại từ trang bài học. Nhấn mạnh công là đại lượng vô hướng (Phụ lục I)."
     },
 
-    /* ===== 14. Bài tập ví dụ 1 ===== */
+    /* ===== 15. Bài tập ví dụ 1 ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 2 · 3. Bài tập ví dụ", en: "Period 2 · 3. Worked examples" },
@@ -484,7 +655,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Bài tập ví dụ 1” (máy nâng ô tô, h = 160 cm, m = 1,5 tấn, g = 10 m/s²). Đáp số đã tính lại: 15 000 N × 1,6 m = 24 000 J."
     },
 
-    /* ===== 15. Bài tập ví dụ 2 ===== */
+    /* ===== 16. Bài tập ví dụ 2 ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · 3. Bài tập ví dụ", en: "Period 2 · 3. Worked examples" },
@@ -495,15 +666,15 @@ window.BAI_GIANG = {
             { ds: [
               { vi: "Lực nâng tối thiểu: F = P = mg = 50·10 = 500 N, hướng thẳng đứng lên.", en: "Minimum lifting force: F = P = mg = 50 × 10 = 500 N, vertically upward." },
               { vi: "Độ cao cần lên: h = 20·0,15 = 3 m. Chiều dài bậc chỉ làm người dịch chuyển ngang, vuông góc với F⃗ nên không làm thay đổi công.", en: "Height gained: h = 20 × 0.15 = 3 m. The length of each step only moves the student sideways, at right angles to F⃗, so it does not change the work." },
-              { vi: "A = F·d·cos α = F·h = 500·3 = **1 500 J**.", en: "A = F·d·cos α = F·h = 500 × 3 = **1 500 J**." }
+              { vi: "A = F·s·cos α = F·h = 500·3 = **1 500 J**.", en: "A = F·s·cos α = F·h = 500 × 3 = **1 500 J**." }
             ], so: true } ],
-          [ { hinh: "vl10-bai23/cau-thang.svg", w: 720, h: 380, alt: "Cầu thang: độ dịch chuyển d xiên, lực F thẳng đứng, độ cao h = 3 m",
-              chu: { vi: "d·cos α = h: chỉ độ cao h mới quan trọng.", en: "d·cos α = h: only the height h matters." } } ]
+          [ { hinh: "vl10-bai23/cau-thang.svg", w: 720, h: 380, alt: "Cầu thang: độ dịch chuyển s xiên, lực F thẳng đứng, độ cao h = 3 m",
+              chu: { vi: "s·cos α = h: chỉ độ cao h mới quan trọng.", en: "s·cos α = h: only the height h matters." } } ]
         ] }
       ],
       giang: [
         ["The force is vertical, but the student moves along the stairs.", "Lực thẳng đứng nhưng học sinh dịch chuyển theo cầu thang."],
-        ["d times cos alpha is the height h. So the work is F times h.", "d·cos α chính là độ cao h. Vậy công bằng F·h."],
+        ["s times cos alpha is the height h. So the work is F times h.", "s·cos α chính là độ cao h. Vậy công bằng F·h."],
         ["The answer is one thousand five hundred joules.", "Đáp số là một nghìn năm trăm jun."]
       ],
       hoiGV: [
@@ -515,7 +686,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Bài tập ví dụ 2” (50 kg, 20 bậc, cao 15 cm, dài 20 cm). Đã tính lại: 500 N × 3 m = 1 500 J. Câu hỏi “chạy lên cầu thang” dẫn sang Bài 24 (Công suất). Hình vẽ minh hoạ 5 bậc thay cho 20 bậc."
     },
 
-    /* ===== 16. Công của nhiều lực ===== */
+    /* ===== 17. Công của nhiều lực ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · 3. Bài tập ví dụ", en: "Period 2 · 3. Worked examples" },
@@ -543,7 +714,7 @@ window.BAI_GIANG = {
       meo: "Ví dụ do người soạn thêm theo Phụ lục I (“vận dụng A = F.s.cosα … hoặc vật chịu tác dụng của nhiều lực”), không có trong PowerPoint. Đã tính lại: F_ms = 39,2 N; A_ms = −196 J; tổng 304 J. Có thể giao về nhà nếu thiếu giờ."
     },
 
-    /* ===== 17. Máy cơ đơn giản ===== */
+    /* ===== 18. Máy cơ đơn giản ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Vận dụng", en: "Period 2 · Applying the idea" },
@@ -572,7 +743,7 @@ window.BAI_GIANG = {
       meo: "Theo Phụ lục I: “giải thích được nguyên lí hoạt động của các máy cơ đơn giản dựa trên sự truyền năng lượng và thực hiện công”. Ví dụ do người soạn thêm (không có trong PowerPoint); đã tính lại: F = mgh / l = 500·1/2,5 = 200 N. Liên hệ “định luật về công” đã học ở THCS."
     },
 
-    /* ===== 18. AI ===== */
+    /* ===== 19. AI ===== */
     {
       phut: 5,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -617,7 +788,7 @@ window.BAI_GIANG = {
       meo: "Theo mục tiêu tích hợp AI (vai trò AI trong tối ưu hiệu suất, quản lí năng lượng bền vững) và khung 3439 NLa, NLc của Phụ lục I/III. Câu trả lời “AI” là mẫu do giáo viên soạn, cài lỗi radian (rất hay gặp ở học sinh) – không cần mạng. Đã tính lại: 150·20·cos 30° = 2 598,1 J; 150·20·cos(30 rad) = 462,8 J. Hàm Excel/Google Trang tính: COS nhận radian nên cần RADIANS(). Phần NLa: cho học sinh đề xuất ý tưởng 1 phút."
     },
 
-    /* ===== 19. Luyện tập: 2 câu trắc nghiệm ===== */
+    /* ===== 20. Luyện tập: 2 câu trắc nghiệm ===== */
     {
       phut: 3,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -646,7 +817,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, 2 câu trắc nghiệm cuối. Câu 2 bị mất số liệu (khối lượng, g) khi đọc PowerPoint → dựng lại m = 3 kg, g = 10 m/s² vì khớp cả 4 phương án (3 750 J đúng; 7 500 J = quên ½; 150 J = mgt; 375 J = sai bậc 10). Thầy/cô đối chiếu với PowerPoint gốc."
     },
 
-    /* ===== 20. Hộp quà bí mật ===== */
+    /* ===== 21. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -687,7 +858,7 @@ window.BAI_GIANG = {
       meo: "Ôn các ý chính của bài. Đã tính lại mọi đáp số (20·3 = 60 J; 2·9,8·1,5 = 29,4 J; 1 kWh = 3,6·10⁶ J). Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
     },
 
-    /* ===== 21. Vận dụng: tiết kiệm năng lượng ===== */
+    /* ===== 22. Vận dụng: tiết kiệm năng lượng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
@@ -724,7 +895,7 @@ window.BAI_GIANG = {
       meo: "Theo Phụ lục I (năng lực: dự án STEM “Xe thế năng” minh hoạ bảo toàn năng lượng; năng lực số 5.3.NC1a). Trên lớp chỉ giao nhiệm vụ 3 phút; sản phẩm báo cáo sau Bài 27. Thế năng học kĩ ở Bài 25 – ở đây chỉ nêu ý. Nhắc an toàn khi dùng dao, keo nến."
     },
 
-    /* ===== 22. Củng cố: ghép thẻ ===== */
+    /* ===== 23. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -789,7 +960,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Với câu sai, yêu cầu học sinh sửa thành câu đúng bằng tiếng Anh để được cộng điểm."
     },
 
-    /* ===== 24. Ghi nhớ và nhiệm vụ về nhà ===== */
+    /* ===== 25. Ghi nhớ và nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -803,8 +974,8 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành áp phích số “3 cách tiết kiệm điện ở nhà” (slide 11) và bắt đầu dự án xe thế năng (slide 21).", en: "Finish your digital poster “3 ways to save electricity at home” (slide 11) and start the gravity-powered car project (slide 21)." },
-          { vi: "Bài tập nhiều lực (slide 16) nếu chưa làm xong.", en: "Finish the several-forces problem (slide 16) if you have not done it." },
+          { vi: "Hoàn thành áp phích số “3 cách tiết kiệm điện ở nhà” (slide 12) và bắt đầu dự án xe thế năng (slide 22).", en: "Finish your digital poster “3 ways to save electricity at home” (slide 12) and start the gravity-powered car project (slide 22)." },
+          { vi: "Bài tập nhiều lực (slide 17) nếu chưa làm xong.", en: "Finish the several-forces problem (slide 17) if you have not done it." },
           { vi: "Kéo vali bằng lực 50 N, tay kéo hợp phương ngang 60°, đi 40 m. Tính công của lực kéo. (Đáp số: 1 000 J)", en: "You pull a suitcase with a 50 N force at 60° to the horizontal for 40 m. Find the work done. (Answer: 1 000 J)" },
           { vi: "Đọc trước Bài 24. Công suất.", en: "Read Lesson 24. Power." }
         ] }

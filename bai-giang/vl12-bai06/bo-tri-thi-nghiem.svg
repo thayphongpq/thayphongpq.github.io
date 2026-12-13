@@ -9,11 +9,11 @@
   <text x="295" y="78" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">100 W</text>
   <text x="295" y="115" text-anchor="middle" font-size="16" fill="#ffffff">(2) wattmeter + timer</text>
   <text x="295" y="160" text-anchor="middle" font-size="14" fill="#475569">oát kế có đo thời gian</text>
-  <line x1="170" y1="240" x2="185" y2="240" stroke="#14263a" stroke-width="3"/>
-  <line x1="185" y1="240" x2="185" y2="85" stroke="#14263a" stroke-width="3"/>
-  <line x1="185" y1="85" x2="200" y2="85" stroke="#14263a" stroke-width="3"/>
-  <line x1="390" y1="85" x2="480" y2="85" stroke="#14263a" stroke-width="3"/>
-  <line x1="480" y1="85" x2="480" y2="200" stroke="#14263a" stroke-width="3"/>
+  <!-- wires: two leads in each part of the circuit -->
+  <polyline points="170,235 182,235 182,85 200,85" fill="none" stroke="#14263a" stroke-width="3"/>
+  <polyline points="170,265 192,265 192,110 200,110" fill="none" stroke="#14263a" stroke-width="3"/>
+  <polyline points="390,85 476,85 476,200" fill="none" stroke="#14263a" stroke-width="3"/>
+  <polyline points="390,110 500,110 500,200" fill="none" stroke="#14263a" stroke-width="3"/>
   <!-- steam -->
   <path d="M 450 185 L 444 170 L 452 155 L 446 140" fill="none" stroke="#94a3b8" stroke-width="3"/>
   <path d="M 520 185 L 514 170 L 522 155 L 516 140" fill="none" stroke="#94a3b8" stroke-width="3"/>
@@ -23,7 +23,7 @@
   <rect x="420" y="195" width="170" height="125" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="4"/>
   <rect x="435" y="205" width="140" height="108" rx="4" fill="#ffffff" stroke="#14263a" stroke-width="2"/>
   <rect x="438" y="225" width="134" height="85" fill="#bfdbfe"/>
-  <polyline points="480,200 480,250 470,262 490,274 470,286 490,298 480,306" fill="none" stroke="#dc2626" stroke-width="4"/>
+  <polyline points="476,200 476,250 466,262 486,274 466,286 486,298 476,308 500,308 500,200" fill="none" stroke="#dc2626" stroke-width="4"/>
   <line x1="540" y1="75" x2="540" y2="300" stroke="#1d4ed8" stroke-width="4"/>
   <line x1="540" y1="75" x2="640" y2="75" stroke="#1d4ed8" stroke-width="3"/>
   <rect x="640" y="40" width="140" height="70" rx="8" fill="#1d4ed8"/>

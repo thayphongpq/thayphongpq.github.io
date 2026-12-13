@@ -22,15 +22,18 @@
   <text x="660" y="76" text-anchor="middle" font-size="14" fill="#475569">Nội năng · định luật I</text>
   <text x="660" y="110" text-anchor="middle" font-size="20" fill="#14263a">ΔU = A + Q</text>
   <rect x="20" y="250" width="240" height="110" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
-  <text x="140" y="282" text-anchor="middle" font-size="17" font-weight="700" fill="#1d4ed8">Specific heat capacity</text>
-  <text x="140" y="306" text-anchor="middle" font-size="14" fill="#475569">Nhiệt dung riêng</text>
-  <text x="140" y="340" text-anchor="middle" font-size="20" fill="#14263a">Q = mcΔT</text>
+  <text x="140" y="276" text-anchor="middle" font-size="16" font-weight="700" fill="#1d4ed8">Specific heat</text>
+  <text x="140" y="296" text-anchor="middle" font-size="16" font-weight="700" fill="#1d4ed8">capacity</text>
+  <text x="140" y="317" text-anchor="middle" font-size="14" fill="#475569">Nhiệt dung riêng</text>
+  <text x="140" y="347" text-anchor="middle" font-size="20" fill="#14263a">Q = mcΔT</text>
   <rect x="280" y="250" width="240" height="110" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="3"/>
-  <text x="400" y="282" text-anchor="middle" font-size="17" font-weight="700" fill="#b45309">Latent heat of fusion</text>
-  <text x="400" y="306" text-anchor="middle" font-size="14" fill="#475569">Nhiệt nóng chảy riêng</text>
-  <text x="400" y="340" text-anchor="middle" font-size="20" fill="#14263a">Q = λm</text>
+  <text x="400" y="276" text-anchor="middle" font-size="16" font-weight="700" fill="#b45309">Specific latent heat</text>
+  <text x="400" y="296" text-anchor="middle" font-size="16" font-weight="700" fill="#b45309">of fusion</text>
+  <text x="400" y="317" text-anchor="middle" font-size="14" fill="#475569">Nhiệt nóng chảy riêng</text>
+  <text x="400" y="347" text-anchor="middle" font-size="20" fill="#14263a">Q = λm</text>
   <rect x="540" y="250" width="240" height="110" rx="12" fill="#ffffff" stroke="#0b7a75" stroke-width="3"/>
-  <text x="660" y="282" text-anchor="middle" font-size="15" font-weight="700" fill="#0b7a75">Latent heat of vaporization</text>
-  <text x="660" y="306" text-anchor="middle" font-size="14" fill="#475569">Nhiệt hoá hơi riêng</text>
-  <text x="660" y="340" text-anchor="middle" font-size="20" fill="#14263a">Q = Lm</text>
+  <text x="660" y="276" text-anchor="middle" font-size="16" font-weight="700" fill="#0b7a75">Specific latent heat</text>
+  <text x="660" y="296" text-anchor="middle" font-size="16" font-weight="700" fill="#0b7a75">of vaporization</text>
+  <text x="660" y="317" text-anchor="middle" font-size="14" fill="#475569">Nhiệt hoá hơi riêng</text>
+  <text x="660" y="347" text-anchor="middle" font-size="20" fill="#14263a">Q = Lm</text>
 </svg>

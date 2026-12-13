@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+  </defs>
+  <text x="400" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">Heat follows temperature, not internal energy</text>
+  <text x="400" y="58" text-anchor="middle" font-size="15" fill="#475569">Nhiệt truyền theo chênh lệch nhiệt độ, không theo nội năng</text>
+  <!-- hot nail -->
+  <rect x="90" y="150" width="130" height="14" rx="3" fill="#f97316" stroke="#14263a" stroke-width="2"/>
+  <rect x="70" y="140" width="20" height="34" rx="3" fill="#f97316" stroke="#14263a" stroke-width="2"/>
+  <path d="M220,150 L245,157 L220,164 z" fill="#f97316" stroke="#14263a" stroke-width="2"/>
+  <text x="155" y="118" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">hot iron nail · đinh sắt nóng</text>
+  <text x="155" y="210" text-anchor="middle" font-size="17" fill="#14263a">t ≈ 300 °C (higher · cao hơn)</text>
+  <text x="155" y="234" text-anchor="middle" font-size="17" fill="#14263a">small U · nội năng nhỏ</text>
+  <!-- arrow -->
+  <line x1="275" y1="190" x2="425" y2="190" stroke="#dc2626" stroke-width="6" marker-end="url(#m)"/>
+  <text x="350" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626">heat · nhiệt</text>
+  <!-- bucket -->
+  <path d="M470,110 L740,110 L715,320 L495,320 z" fill="#e2e8f0" stroke="#14263a" stroke-width="3"/>
+  <path d="M478,140 L732,140 L712,315 L498,315 z" fill="#bfdbfe"/>
+  <text x="605" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#1d4ed8">bucket of water · xô nước</text>
+  <text x="605" y="210" text-anchor="middle" font-size="17" fill="#14263a">t ≈ 25 °C (lower · thấp hơn)</text>
+  <text x="605" y="234" text-anchor="middle" font-size="17" fill="#14263a">large U · nội năng lớn</text>
+  <text x="400" y="350" text-anchor="middle" font-size="16" fill="#14263a">Heat flows from the nail to the water, even though the water has more internal energy.</text>
+</svg>

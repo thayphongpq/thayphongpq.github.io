@@ -19,11 +19,116 @@
      góc nhưng điểm càng xa trục quay có tốc độ (dài) càng lớn (v = ωr). Slide 10 đã sửa và ghi chú.
    - Phiếu học tập số 4, câu 2: PowerPoint ghi “24 giờ = 2 073 600 s” – sai, đúng là 24 h = 86 400 s; đã tính lại
      ω ≈ 7,27·10⁻⁵ rad/s, v ≈ 465 m/s.
-   - Số liệu vệ tinh địa tĩnh (r ≈ 42 200 km, T ≈ 24 h, v ≈ 3,07 km/s) là giá trị làm tròn; bánh xe đạp, quạt là số liệu minh hoạ. */
+   - Số liệu vệ tinh địa tĩnh (r ≈ 42 200 km, T ≈ 24 h, v ≈ 3,07 km/s) là giá trị làm tròn; bánh xe đạp, quạt là số liệu minh hoạ.
+   Rà soát 13/12/2026: đã tính lại mọi phép tính (không phát hiện sai số học); “size” → “magnitude” (độ lớn vận tốc, 7 chỗ),
+   thêm từ magnitude; sửa câu “momentum is not conserved” (động lượng của một vật không “bảo toàn” mà “thay đổi”, vì bảo toàn
+   chỉ nói cho hệ kín) ở slide 4, 13; hình ve-tinh-dia-tinh.svg: bỏ kí tự v⃗ (mũi tên tổ hợp hiển thị thành ô vuông) → “v”.
+   Thêm slide 14 (thí nghiệm, them: true): mô phỏng “Uniform circular motion” (walter-fendt.de) và video YouTube
+   “Circular Motion Demonstration with Sparkler” (Alom Shaha, ID ID0R43My4Co); các tham chiếu slide 15, 16 → 16, 17.
+   Thêm khbd (8 hoạt động). Thầy xem lại: hình radian và vận tốc tiếp tuyến dùng chung của trang bài học chỉ có chữ tiếng Việt;
+   số trang bài tập SGK (tr. 122) lấy theo PowerPoint. */
 window.BAI_GIANG = {
   ma: "vl10-bai31",
   tomTat: "../#/bai/bai-31-dong-hoc-cua-chuyen-dong-tron-deu",
   tieuDe: { vi: "Bài 31. Động học của chuyển động tròn đều", en: "Lesson 31. Kinematics of uniform circular motion" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai31.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 31 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bảng phấn; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng và video.", en: "Computer, TV (or projector), speakers; board and chalk; this bilingual slideshow; Internet for the simulation and the video." },
+        { vi: "Đồng hồ treo tường có kim giây; một quạt bàn (hoặc bánh xe đạp) để minh hoạ; một quả bóng nhẹ buộc dây để minh hoạ vận tốc tiếp tuyến.", en: "A wall clock with a second hand; a desk fan (or a bicycle wheel); a light ball on a string to show the tangent velocity." },
+        { vi: "Phiếu học tập số 1, 2, 3 (A, B), 4; bảng phụ vẽ đường tròn để vẽ vectơ vận tốc.", en: "Worksheets 1, 2, 3 (A, B) and 4; a board with a circle for drawing velocity vectors." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay (biết chuyển chế độ radian), thước, compa.", en: "Physics 10 textbook, notebook, calculator (with radian mode), ruler and compasses." },
+        { vi: "Ôn chương V (động lượng); mỗi nhóm một điện thoại hoặc máy tính có bảng tính và trình duyệt (tìm dữ liệu, GeoGebra).", en: "Review Chapter 5 (momentum); one phone or computer per group with a spreadsheet and a browser (data search, GeoGebra)." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Ôn chương Động lượng; tạo tình huống: vật chuyển động tròn đều có vận tốc (và động lượng) thay đổi.", en: "Review the momentum chapter; raise the question: in uniform circular motion the velocity (and momentum) changes." },
+        noiDung: { vi: "Giới thiệu mục tiêu, năng lực số và AI; trò chơi hộp quà 6 câu ôn chương V, câu 6 làm cầu nối sang bài mới.", en: "Objectives, digital skills and AI; a 6-question mystery-box game on Chapter 5; question 6 leads into the new lesson." },
+        sanPham: { vi: "Đáp án 6 câu trắc nghiệm; câu trả lời dự đoán “vì sao động lượng của vật chuyển động tròn đều thay đổi”.", en: "Answers to the 6 questions; a first guess at why momentum changes in uniform circular motion." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu chương VI và mục tiêu bài (slide 1–3, 4 phút); chia lớp 4 đội, phổ biến luật hộp quà: mỗi câu 15 giây, trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+          thucHien: "Các đội chọn hộp, đọc câu hỏi, thảo luận 15 giây và giơ tay trả lời (slide 4, 6 phút).",
+          baoCao: "Đội trả lời và giải thích ngắn; GV mở đáp án, cộng điểm.",
+          ketLuan: "GV dùng câu 6: động lượng chỉ không đổi khi v⃗ không đổi cả độ lớn lẫn hướng; nêu câu hỏi “trong chuyển động tròn đều, vận tốc có không đổi không?” để vào bài."
+        } },
+      { ten: { vi: "Hình thành kiến thức I – II.1: Mô tả chuyển động tròn, độ dịch chuyển góc, radian, tốc độ", en: "Describing circular motion: angular displacement, the radian, speed" }, slide: [5, 9], tiet: 1,
+        mucTieu: { vi: "Nêu được ví dụ chuyển động tròn đều; định nghĩa độ dịch chuyển góc, radian, đổi độ ↔ rad; định nghĩa chuyển động tròn đều và tốc độ v = s/t.", en: "Give examples of uniform circular motion; define angular displacement and the radian; convert degrees ↔ radians; define uniform circular motion and speed v = s/t." },
+        noiDung: { vi: "Phiếu học tập số 1 (mô tô vào cua, kể tên chuyển động tròn); θ = s/r, 1 rad, 2π rad = 360°; bảng quy đổi trên bảng tính (3.1.NC1a); Phiếu học tập số 2 (kim giờ); v = s/t.", en: "Worksheet 1; θ = s/r, 1 rad, 2π rad = 360°; a conversion table in a spreadsheet (3.1.NC1a); Worksheet 2 (the hour hand); v = s/t." },
+        sanPham: { vi: "Danh sách ví dụ; bảng quy đổi độ – rad của nhóm; lời giải Phiếu 2 (2 m; π/6 rad; 7π/12 rad); đáp án câu hỏi nhanh ≈ 7,0·10⁻⁵ m/s.", en: "A list of examples; each group's degree–radian table; answers to Worksheet 2 (2 m; π/6 rad; 7π/12 rad); quick question ≈ 7.0 × 10⁻⁵ m/s." },
+        toChuc: {
+          chuyenGiao: "GV giao Phiếu học tập số 1 theo cặp (slide 5, 5 phút); giảng độ dịch chuyển góc và radian bằng hình (slide 6, 7 phút); giao nhóm lập bảng quy đổi trên bảng tính (slide 7, 5 phút); giao Phiếu học tập số 2 theo nhóm 4 (slide 8, 8 phút); giới thiệu tốc độ (slide 9, 5 phút).",
+          thucHien: "Học sinh viết ví dụ, chép công thức, dùng hàm RADIANS/DEGREES hoặc máy tính cầm tay lập bảng; nhóm giải Phiếu 2; cá nhân làm câu hỏi nhanh slide 9.",
+          baoCao: "Cặp đọc ví dụ bằng tiếng Anh; nhóm chia sẻ bảng quy đổi; nhóm 3 trình bày câu 3 Phiếu 2; lớp bấm chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: θ = s/r (rad), π rad = 180°; chuyển động tròn đều có tốc độ không đổi, v = s/t. Hết tiết 1, giao đọc trước mục II.2 và III."
+        } },
+      { ten: { vi: "Hình thành kiến thức II.2 – III: Tốc độ góc, chu kì, tần số, v = ωr; vận tốc và thí nghiệm kiểm chứng", en: "Angular speed, period, frequency, v = ωr; velocity and the experiment corner" }, slide: [10, 14], tiet: 2,
+        mucTieu: { vi: "Định nghĩa tốc độ góc, chu kì, tần số; thiết lập v = ωr; phân tích hướng và đặc điểm của vectơ vận tốc (tiếp tuyến, độ lớn không đổi, hướng luôn đổi).", en: "Define angular speed, period and frequency; derive v = ωr; describe the velocity vector (tangent, constant magnitude, changing direction)." },
+        noiDung: { vi: "Phiếu học tập số 3A (kim giây); ω = Δθ/Δt, T = 2π/ω, f = 1/T, ω = 2πf, v = ωr; Phiếu 3B (kim giờ, kim phút, rôto Hoà Bình); vận tốc tiếp tuyến; mô phỏng Walter Fendt và video que pháo bông.", en: "Worksheet 3A (second hand); ω = Δθ/Δt, T = 2π/ω, f = 1/T, ω = 2πf, v = ωr; Worksheet 3B (clock hands, Hoa Binh rotor); tangent velocity; the Walter Fendt simulation and the sparkler video." },
+        sanPham: { vi: "Kết luận Phiếu 3A; lời giải Phiếu 3B (1,45·10⁻⁴ rad/s; 1,75·10⁻³ rad/s; 13,1 rad/s); hình vẽ vectơ vận tốc tại 4 điểm; dự đoán 3,14 m/s được mô phỏng kiểm chứng.", en: "Conclusion of Worksheet 3A; answers to 3B (1.45 × 10⁻⁴ rad/s; 1.75 × 10⁻³ rad/s; 13.1 rad/s); velocity vectors at 4 points; the 3.14 m/s prediction checked." },
+        toChuc: {
+          chuyenGiao: "GV cho học sinh quan sát kim giây đồng hồ treo tường, giao Phiếu 3A (slide 10, 4 phút); giảng chu kì, tần số, v = ωr (slide 11, 4 phút); giao Phiếu 3B: nhóm A câu 1, nhóm B câu 2 (slide 12, 5 phút); quay quả bóng buộc dây, hỏi “dây đứt thì bóng bay theo hướng nào?” (slide 13, 4 phút); slide 14: yêu cầu dự đoán rồi chạy mô phỏng, chiếu video (6 phút).",
+          thucHien: "Học sinh so sánh cung đi được của hai điểm trên kim; chép công thức; nhóm giải Phiếu 3B; vẽ vectơ vận tốc tại 4 điểm; ghi dự đoán, quan sát mũi tên vận tốc và tia lửa.",
+          baoCao: "Đại diện nhóm trình bày Phiếu 3A, 3B; học sinh đọc công thức bằng tiếng Anh (“v equals omega times r”); lớp chọn đáp án câu hỏi viên đá; so sánh dự đoán với mô phỏng.",
+          ketLuan: "GV chốt: mọi điểm trên vật quay có cùng ω, điểm xa trục có v lớn hơn; vectơ vận tốc tiếp tuyến, độ lớn không đổi, hướng luôn thay đổi → động lượng của vật thay đổi; chuyển động tròn đều có gia tốc (học ở Bài 32)."
+        } },
+      { ten: { vi: "Luyện tập: Phiếu học tập số 4", en: "Practice: Worksheet 4" }, slide: [15, 15], tiet: 2,
+        mucTieu: { vi: "Giải bài toán đơn giản về chu kì, tốc độ góc, tốc độ trong tình huống thực tế (kim đồng hồ, Trái Đất tự quay).", en: "Solve simple real-life problems on period, angular speed and speed (clock hands, the spinning Earth)." },
+        noiDung: { vi: "Tỉ số chu kì, tỉ số tốc độ đầu kim phút – kim giây; tốc độ góc, tốc độ của điểm trên xích đạo; câu hỏi nhanh về điểm ở Hà Nội.", en: "Ratios of periods and tip speeds of the minute and second hands; ω and v of a point on the equator; a quick question about Hanoi." },
+        sanPham: { vi: "Lời giải: 60; 1/75; 86 400 s; 7,27·10⁻⁵ rad/s; ≈ 465 m/s.", en: "Answers: 60; 1/75; 86,400 s; 7.27 × 10⁻⁵ rad/s; ≈ 465 m/s." },
+        toChuc: {
+          chuyenGiao: "GV giao Phiếu học tập số 4: dãy trái câu 1, dãy phải câu 2 (slide 15, 6 phút).",
+          thucHien: "Học sinh giải cá nhân 3 phút, so với bạn cùng bàn; nhắc đổi km ra m, giờ ra giây.",
+          baoCao: "Hai học sinh lên bảng trình bày; lớp nhận xét; cả lớp chọn đáp án câu hỏi Hà Nội.",
+          ketLuan: "GV sửa lỗi thường gặp (đổi đơn vị thời gian, quên r khi tính v); nhấn mạnh v = ωr với r là bán kính quỹ đạo."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: tìm dữ liệu, vẽ vectơ vận tốc; AI dự báo quỹ đạo và kiểm chứng AI", en: "Digital skills and AI" }, slide: [16, 17], tiet: 2,
+        mucTieu: { vi: "Tìm, lọc dữ liệu về vật chuyển động tròn thực tế (1.1.NC1b); vẽ sơ đồ vectơ vận tốc, tuỳ chỉnh phần mềm (3.1.NC1a, 5.2.NC1c); biết AI hỗ trợ giám sát, dự báo quỹ đạo, chu kì; đánh giá câu trả lời của AI; đề xuất ý tưởng AI cho vệ tinh viễn thông (NLc, NLa).", en: "Search and filter data on real circular motion; draw velocity vectors and set up software; learn how AI predicts orbits and periods; check an AI answer; suggest an AI idea for communication satellites." },
+        noiDung: { vi: "Tìm số liệu vệ tinh địa tĩnh, quạt; lập bảng r – T – f – ω – v; GeoGebra vẽ vectơ vận tốc; câu trả lời AI mẫu có lỗi (dùng bán kính Trái Đất thay bán kính quỹ đạo).", en: "Find data on a geostationary satellite and a fan; a table r – T – f – ω – v; velocity vectors in GeoGebra; a sample AI answer with a mistake (Earth's radius instead of the orbit radius)." },
+        sanPham: { vi: "Bảng dữ liệu nhóm có ghi nguồn (vệ tinh địa tĩnh v ≈ 3,07 km/s); chỉ ra lỗi của câu trả lời AI; một ý tưởng AI cho vệ tinh phục vụ cộng đồng.", en: "Each group's data table with sources (geostationary satellite v ≈ 3.07 km/s); the mistake in the AI answer; one AI idea for satellites." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn từ khoá tìm kiếm, cách chọn nguồn tin cậy và lập bảng (slide 16, 5 phút); chiếu câu trả lời AI mẫu, giao nhóm tìm lỗi và đề xuất ý tưởng AI (slide 17, 4 phút).",
+          thucHien: "Nhóm tìm số liệu trên điện thoại, nhập bảng tính, tính v; đọc câu trả lời AI, tính lại bằng v = ωr với r ≈ 4,22·10⁷ m; thảo luận ý tưởng.",
+          baoCao: "Nhóm đọc kết quả và nguồn; chọn đáp án câu hỏi “AI sai ở đâu”; một nhóm nêu ý tưởng AI cho vệ tinh.",
+          ketLuan: "GV nhận xét độ tin cậy nguồn; nhắc luôn kiểm chứng kết quả của AI bằng công thức. Lớp không có mạng: dùng số liệu mẫu trên slide; phần vẽ GeoGebra và bảng dữ liệu giao về nhà."
+        } },
+      { ten: { vi: "Luyện tập: trò chơi hộp quà bí mật", en: "Practice: mystery boxes" }, slide: [18, 18], tiet: 2,
+        mucTieu: { vi: "Củng cố đổi độ – rad, chu kì, tốc độ góc, v = ωr, đặc điểm vectơ vận tốc; luyện đọc công thức bằng tiếng Anh.", en: "Practise degree–radian conversion, period, angular speed, v = ωr and the velocity vector; read formulas in English." },
+        noiDung: { vi: "8 hộp quà (1 hộp may mắn).", en: "8 boxes (1 lucky box)." },
+        sanPham: { vi: "Câu trả lời các hộp; điểm của các đội.", en: "Answers to the boxes; team scores." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi theo 4 đội, mỗi hộp 20 giây (slide 18, 5 phút).",
+          thucHien: "Đội chọn hộp, thảo luận, dùng máy tính cầm tay.",
+          baoCao: "Đội trả lời; trả lời bằng tiếng Anh được 2 điểm.",
+          ketLuan: "GV công bố đáp án, sửa nhanh các lỗi."
+        } },
+      { ten: { vi: "Vận dụng: chuyển động tròn trong đời sống và kĩ thuật", en: "Real life" }, slide: [19, 19], tiet: 2,
+        mucTieu: { vi: "Vận dụng kiến thức vào xe đạp, quạt bàn; nhận ra tính chu kì của chuyển động trong tự nhiên.", en: "Apply the ideas to a bicycle and a desk fan; see periodic motion in nature." },
+        noiDung: { vi: "Bánh xe đạp (6,6 m/s ≈ 24 km/h), đầu cánh quạt (≈ 25 m/s), chu kì Trái Đất, Mặt Trăng.", en: "A bicycle wheel (6.6 m/s ≈ 24 km/h), a fan blade tip (≈ 25 m/s), periods of the Earth and the Moon." },
+        sanPham: { vi: "Câu trả lời của học sinh; một ví dụ chuyển động có chu kì hằng ngày.", en: "Students' answers; one everyday periodic motion." },
+        toChuc: {
+          chuyenGiao: "GV nêu các tình huống (slide 19, 3 phút), hỏi “đạp nhanh hơn thì ω và v thay đổi thế nào?”.",
+          thucHien: "Học sinh thảo luận cặp 1 phút, kể một chuyển động có chu kì.",
+          baoCao: "Vài học sinh trả lời bằng câu tiếng Anh ngắn.",
+          ketLuan: "GV chốt và nhắc an toàn: không thò tay vào quạt đang quay."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [20, 23], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức, từ vựng; kiểm tra nhanh; giao nhiệm vụ về nhà.", en: "Sum up knowledge and vocabulary; quick check; give homework." },
+        noiDung: { vi: "Ghép thẻ Anh – Việt; đúng/sai (phần thêm); Ghi nhớ; bài tập SGK, chuẩn bị Bài 32.", en: "Match the cards; true or false (extra); Remember box; textbook exercises; prepare Lesson 32." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà.", en: "Game results; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 20, 3 phút) và đúng/sai nếu còn giờ (slide 21); chiếu tổng kết (slide 22, 2 phút).",
+          thucHien: "Học sinh lên bảng ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ Đúng/Sai.",
+          baoCao: "Đội nhanh và đúng nhất được khen.",
+          ketLuan: "GV tổng kết, giao bài tập SGK, hoàn thành bảng dữ liệu và ý tưởng AI; giới thiệu Bài 32; chào lớp (slide 23)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -45,7 +150,7 @@ window.BAI_GIANG = {
         ["Take out your calculator. Check that it can work in radians.", "Lấy máy tính cầm tay ra. Kiểm tra máy có chế độ radian."]
       ],
       tu: [["circular motion", "/ˈsɜːkjələ ˈməʊʃn/", "chuyển động tròn"], ["uniform", "/ˈjuːnɪfɔːm/", "đều"], ["kinematics", "/ˌkɪnɪˈmætɪks/", "động học"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 31). Tiết 1: khởi động (trò chơi trắc nghiệm ôn chương V), I. Mô tả chuyển động tròn (Phiếu 1), độ dịch chuyển góc, radian, bảng quy đổi, Phiếu 2, II.1 tốc độ (slide 1–9). Tiết 2: tốc độ góc (Phiếu 3), chu kì, tần số, III. Vận tốc, Phiếu 4, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 10–21). Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 31). Tiết 1: khởi động (trò chơi trắc nghiệm ôn chương V), I. Mô tả chuyển động tròn (Phiếu 1), độ dịch chuyển góc, radian, bảng quy đổi, Phiếu 2, II.1 tốc độ (slide 1–9). Tiết 2: tốc độ góc (Phiếu 3), chu kì, tần số, III. Vận tốc, Phiếu 4, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 10–22). Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -83,7 +188,7 @@ window.BAI_GIANG = {
           hang: [
             [{ vi: "1.1.NC1b", en: "1.1.NC1b" }, { vi: "Tìm kiếm, lọc dữ liệu về vật chuyển động tròn thực tế (vệ tinh địa tĩnh, cánh quạt): chu kì, tần số.", en: "Search and filter data about real circular motion (geostationary satellites, fans): period and frequency." }],
             [{ vi: "3.1.NC1a", en: "3.1.NC1a" }, { vi: "Tạo bảng quy đổi độ ↔ radian; vẽ sơ đồ vectơ vận tốc tại các điểm trên quỹ đạo tròn.", en: "Make a degree ↔ radian table; draw velocity vectors at points on a circular path." }],
-            [{ vi: "5.2.NC1c", en: "5.2.NC1c" }, { vi: "Tuỳ chỉnh phần mềm vẽ đồ thị hoặc mô phỏng 3D để thấy rõ hướng và độ lớn vận tốc.", en: "Set up graphing or 3D simulation software to see the direction and size of the velocity." }],
+            [{ vi: "5.2.NC1c", en: "5.2.NC1c" }, { vi: "Tuỳ chỉnh phần mềm vẽ đồ thị hoặc mô phỏng 3D để thấy rõ hướng và độ lớn vận tốc.", en: "Set up graphing or 3D simulation software to see the direction and magnitude of the velocity." }],
             [{ vi: "AI · NLc", en: "AI · NLc" }, { vi: "Dùng ứng dụng AI hoặc mô phỏng để trực quan hoá vectơ vận tốc, dự đoán chu kì, tần số của thiên thể.", en: "Use AI apps or simulations to show the velocity vector and predict the period and frequency of bodies in space." }],
             [{ vi: "NLa", en: "NLa" }, { vi: "Đề xuất giải pháp AI tối ưu quỹ đạo vệ tinh viễn thông, phục vụ cộng đồng và phát triển bền vững.", en: "Suggest AI ideas to optimise the orbits of communication satellites for the community and sustainable development." }]
           ]
@@ -95,7 +200,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What is a satellite used for?", "Vệ tinh dùng để làm gì?", "TV, phone, internet, weather, GPS (truyền hình, điện thoại, internet, thời tiết, định vị)."]],
       tu: [["search", "/sɜːtʃ/", "tìm kiếm"], ["communication satellite", "/kəˌmjuːnɪˈkeɪʃn ˈsætəlaɪt/", "vệ tinh viễn thông"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (Phụ lục III lệch cột, đọc theo nội dung). Thực hiện ở slide 7 (bảng quy đổi), slide 15 (tìm dữ liệu vệ tinh, vẽ vectơ) và slide 16 (AI)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (Phụ lục III lệch cột, đọc theo nội dung). Thực hiện ở slide 7 (bảng quy đổi), slide 16 (tìm dữ liệu vệ tinh, vẽ vectơ) và slide 17 (AI)."
     },
 
     /* ===== 4. Khởi động: trò chơi trắc nghiệm ===== */
@@ -124,7 +229,7 @@ window.BAI_GIANG = {
               dap: { vi: "Định luật áp dụng cho hệ kín (hệ cô lập).", en: "It applies to a closed (isolated) system." } },
             { cau: { vi: "Động lượng của vật được bảo toàn khi vật", en: "The momentum of an object is conserved when it" },
               chon: ["chuyển động thẳng đều trên mặt phẳng ngang / moves in a straight line at constant speed", "chuyển động tròn đều / moves in a circle at constant speed", "chuyển động nhanh dần đều / speeds up uniformly", "chuyển động chậm dần đều / slows down uniformly"], dung: 0,
-              dap: { vi: "Chỉ khi v⃗ không đổi cả độ lớn lẫn hướng. Chuyển động tròn đều có v⃗ đổi hướng – hôm nay ta sẽ thấy vì sao!", en: "Only when v⃗ keeps both its size and direction. In uniform circular motion v⃗ changes direction – today we see why!" } }
+              dap: { vi: "Chỉ khi v⃗ không đổi cả độ lớn lẫn hướng. Chuyển động tròn đều có v⃗ đổi hướng – hôm nay ta sẽ thấy vì sao!", en: "Only when v⃗ keeps both its magnitude and direction. In uniform circular motion v⃗ changes direction – today we see why!" } }
           ]
         } }
       ],
@@ -132,7 +237,7 @@ window.BAI_GIANG = {
         ["Let's review the last chapter. Each box has a question with a time limit.", "Cùng ôn chương trước. Mỗi hộp có một câu hỏi tính giờ."],
         ["Look at the last question carefully. It leads us to today's lesson.", "Chú ý câu cuối. Nó dẫn ta vào bài hôm nay."]
       ],
-      hoiGV: [["Why is momentum not conserved in uniform circular motion?", "Vì sao động lượng không bảo toàn trong chuyển động tròn đều?", "The direction of the velocity changes all the time (hướng vận tốc luôn thay đổi)."]],
+      hoiGV: [["Why does the momentum of an object in uniform circular motion change?", "Vì sao động lượng của vật chuyển động tròn đều luôn thay đổi?", "The direction of the velocity changes all the time (hướng vận tốc luôn thay đổi)."]],
       lenh: [["You have fifteen seconds for each question.", "Mỗi câu có mười lăm giây."]],
       tu: [["run-up", "/ˈrʌn ʌp/", "chạy lấy đà"], ["time limit", "/taɪm ˈlɪmɪt/", "giới hạn thời gian"]],
       meo: "Theo PowerPoint của thầy, slide trò chơi trắc nghiệm có đồng hồ “PLAY / HẾT GIỜ” (6 câu ôn chương Động lượng). Thứ tự phương án trong PowerPoint bị xáo khi đọc; ở đây đặt đáp án đúng ở phương án đầu, máy hiển thị theo thứ tự. Câu 6 dùng làm cầu nối sang chuyển động tròn đều."
@@ -386,7 +491,7 @@ window.BAI_GIANG = {
           [ { hinh: "../bai/hinh/vl10-b31-van-toc-tiep-tuyen.svg", w: 520, h: 480, alt: "Vectơ vận tốc tại bốn điểm trên đường tròn, tiếp tuyến với quỹ đạo, vuông góc với bán kính",
               chu: { vi: "Vectơ vận tốc tiếp tuyến với quỹ đạo.", en: "The velocity vector is tangent to the path." } } ],
           [ { ghiNho: [
-              { vi: "**Độ lớn** vận tốc không đổi (v = ωr) nhưng **hướng luôn thay đổi**.", en: "The **size** of the velocity is constant (v = ωr), but its **direction keeps changing**." },
+              { vi: "**Độ lớn** vận tốc không đổi (v = ωr) nhưng **hướng luôn thay đổi**.", en: "The **magnitude** of the velocity is constant (v = ωr), but its **direction keeps changing**." },
               { vi: "Vectơ vận tốc tức thời có phương **trùng với tiếp tuyến** của đường tròn (vuông góc với bán kính) tại điểm đó.", en: "The instantaneous velocity vector is **along the tangent** to the circle (at right angles to the radius) at that point." }
             ] },
             { hoi: {
@@ -404,15 +509,69 @@ window.BAI_GIANG = {
       giang: [
         ["In uniform circular motion, the speed is constant, but the velocity is not.", "Trong chuyển động tròn đều, tốc độ không đổi nhưng vận tốc thì thay đổi."],
         ["The velocity always points along the tangent to the circle.", "Vận tốc luôn hướng theo tiếp tuyến của đường tròn."],
-        ["That is why momentum is not conserved in uniform circular motion.", "Đó là lí do động lượng không bảo toàn trong chuyển động tròn đều."]
+        ["So the momentum of the object, p⃗ = m·v⃗, is not constant: its direction keeps changing.", "Vì vậy động lượng của vật (p⃗ = m·v⃗) không phải là hằng số: hướng của nó luôn thay đổi."]
       ],
       hoiGV: [["Look at the sparks from a grinding wheel. Which way do they fly?", "Quan sát tia lửa từ đá mài. Chúng bắn ra theo hướng nào?", "Along the tangent (theo phương tiếp tuyến)."]],
       lenh: [["Draw the velocity vector at four points of a circle.", "Vẽ vectơ vận tốc tại bốn điểm trên đường tròn."]],
-      tu: [["tangent", "/ˈtændʒənt/", "tiếp tuyến"], ["direction", "/dəˈrekʃn/", "hướng"], ["sparks", "/spɑːks/", "tia lửa"]],
+      tu: [["tangent", "/ˈtændʒənt/", "tiếp tuyến"], ["magnitude", "/ˈmæɡnɪtjuːd/", "độ lớn"], ["direction", "/dəˈrekʃn/", "hướng"], ["sparks", "/spɑːks/", "tia lửa"]],
       meo: "Theo PowerPoint của thầy, slide “III. Vận tốc trong chuyển động tròn đều” (độ lớn không đổi, hướng luôn thay đổi; phương trùng tiếp tuyến). Phụ lục I: phân tích hướng và đặc điểm của vectơ vận tốc. Nối lại câu 6 phần khởi động. Hình dùng lại của trang bài học."
     },
 
-    /* ===== 14. Phiếu học tập số 4 ===== */
+    /* ===== 14. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      them: true, phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Quan sát vectơ vận tốc trong chuyển động tròn đều: mô phỏng và video thật", en: "Watch the velocity vector in uniform circular motion: a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Chuyển động tròn đều (Walter Fendt)", en: "Uniform circular motion (Walter Fendt)" },
+              url: "https://www.walter-fendt.de/html5/phen/circularmotion_en.htm",
+              nguon: "walter-fendt.de – Walter Fendt, miễn phí", kiem: "13/12/2026: WebFetch mở được, tiêu đề “Uniform circular motion”; có ô Radius, Period, Mass, nút Start/Stop, Slow motion",
+              ds: [
+                { vi: "Đặt bán kính r = 2 m, chu kì T = 4 s; chọn hiển thị vận tốc (velocity), bấm Start.", en: "Set the radius r = 2 m and the period T = 4 s; choose to show the velocity, then press Start." },
+                { vi: "Dự đoán trước: v = 2πr / T = 2π·2 / 4 ≈ 3,14 m/s; đối chiếu với số liệu vận tốc mà ứng dụng hiển thị.", en: "Predict first: v = 2πr / T = 2π × 2 / 4 ≈ 3.14 m/s; compare with the velocity data the app shows." },
+                { vi: "Bật Slow motion: quan sát mũi tên vận tốc luôn tiếp tuyến, dài không đổi nhưng đổi hướng.", en: "Turn on Slow motion: the velocity arrow is always tangent; its length stays the same but its direction changes." },
+                { vi: "Tăng r lên gấp đôi (giữ T): v tăng gấp đôi → kiểm chứng v = ωr.", en: "Double r (keep T): v doubles → this checks v = ωr." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Que pháo bông quay tròn: tia lửa bay theo tiếp tuyến (Alom Shaha)", en: "A spinning sparkler: sparks fly off along the tangent (Alom Shaha)" },
+              yt: "ID0R43My4Co",
+              nguon: "YouTube – kênh Alom Shaha (giáo viên vật lí, Anh), miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Circular Motion Demonstration with Sparkler”, tác giả Alom Shaha",
+              ds: [
+                { vi: "Hỏi trước khi xem: tia lửa rời que pháo bông sẽ bay theo hướng nào?", en: "Ask before watching: which way will the sparks fly when they leave the sparkler?" },
+                { vi: "Quan sát: mỗi tia lửa bay thẳng theo tiếp tuyến tại điểm nó rời quỹ đạo tròn.", en: "Observe: each spark flies straight off along the tangent at the point where it leaves the circle." },
+                { vi: "Kết luận: vận tốc tức thời trong chuyển động tròn có phương tiếp tuyến với quỹ đạo.", en: "Conclude: the instantaneous velocity in circular motion is along the tangent to the path." }
+              ],
+              ghi: { vi: "An toàn: không làm lại thí nghiệm pháo bông trong lớp.", en: "Safety: do not repeat the sparkler experiment in class." }
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's check what we have learnt with a simulation and a real video.", "Hãy kiểm chứng điều vừa học bằng một mô phỏng và một video thật."],
+        ["In the simulation, the radius is two metres and the period is four seconds.", "Trong mô phỏng, bán kính là 2 m và chu kì là 4 s."],
+        ["Watch the velocity arrow. Its length stays the same, but its direction changes all the time.", "Quan sát mũi tên vận tốc. Độ dài không đổi nhưng hướng luôn thay đổi."],
+        ["In the video, the sparks fly off along the tangent, not away from the centre.", "Trong video, tia lửa bay theo tiếp tuyến, không bay ra xa theo bán kính."]
+      ],
+      hoiGV: [
+        ["With r = 2 m and T = 4 s, what is the speed?", "Với r = 2 m và T = 4 s, tốc độ bằng bao nhiêu?", "v = 2πr / T = 2π × 2 / 4 ≈ 3.14 m/s (≈ 3,14 m/s)."],
+        ["If we double the radius and keep the period, what happens to v?", "Nếu tăng bán kính gấp đôi, giữ nguyên chu kì thì v thay đổi thế nào?", "v doubles, because ω is the same and v = ωr (v tăng gấp đôi)."],
+        ["Which way do the sparks fly?", "Tia lửa bay theo hướng nào?", "Along the tangent to the circle (theo tiếp tuyến của đường tròn)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch the arrow carefully. I will turn on slow motion.", "Quan sát kĩ mũi tên. Thầy/cô sẽ bật chế độ chậm."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["slow motion", "/ˌsləʊ ˈməʊʃn/", "chuyển động chậm"], ["sparkler", "/ˈspɑːklə(r)/", "que pháo bông"]],
+      meo: "Slide thêm (rà soát 13/12/2026) để kiểm chứng đặc điểm vectơ vận tốc (Phụ lục I: phân tích hướng và đặc điểm của vectơ vận tốc; quan sát qua tài liệu đa phương tiện; năng lực số 5.2.NC1c – tuỳ chỉnh mô phỏng). Đã tính: 2π·2/4 = 3,1416 m/s. Mô phỏng Walter Fendt chỉ mở tab mới; video mở ngay trên slide. Không có mạng: dùng hình slide 13 và câu hỏi viên đá – dây đứt. Nếu thiếu giờ chỉ chiếu video (khoảng 1–2 phút)."
+    },
+
+    /* ===== 15. Phiếu học tập số 4 ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · Luyện tập · Practice", en: "Period 2 · Practice" },
@@ -451,7 +610,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “Phiếu học tập số 4” (kim phút 4 cm – kim giây 5 cm; điểm trên xích đạo R = 6 400 km). PowerPoint ghi “Đổi 24 giờ = 2 073 600 s” – sai, đúng là 24·3 600 = 86 400 s; đã tính lại ω = 7,272·10⁻⁵ rad/s, v = 465,4 m/s. Tỉ số tốc độ đã tính lại: (3600 s → ω nhỏ hơn 60 lần) · (4/5) = 1/75. Theo SGK lấy T = 24 h (chu kì tự quay thực khoảng 23 h 56 min)."
     },
 
-    /* ===== 15. Năng lực số: tìm dữ liệu, vẽ vectơ ===== */
+    /* ===== 16. Năng lực số: tìm dữ liệu, vẽ vectơ ===== */
     {
       phut: 5,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -461,7 +620,7 @@ window.BAI_GIANG = {
           [ { ds: [
               { vi: "Tìm kiếm với từ khoá cụ thể, ví dụ “geostationary orbit radius period”, “quạt bàn tốc độ vòng/phút”; chọn nguồn tin cậy (cơ quan vũ trụ, nhà sản xuất), ghi lại nguồn. **[1.1.NC1b]**", en: "Search with exact keywords, e.g. “geostationary orbit radius period”, “desk fan rpm”; choose reliable sources (space agencies, makers) and write down the source. **[1.1.NC1b]**" },
               { vi: "Lập bảng: vật – r – T – f – ω – v; tính bằng công thức bảng tính.", en: "Make a table: object – r – T – f – ω – v; calculate with spreadsheet formulas." },
-              { vi: "Dùng phần mềm vẽ hình (ví dụ GeoGebra) vẽ đường tròn, cho điểm chuyển động, bật vectơ vận tốc tiếp tuyến; thay đổi r, ω để quan sát độ lớn vectơ. **[3.1.NC1a] [5.2.NC1c]**", en: "Use drawing software (e.g. GeoGebra): draw a circle, let a point move and show its tangent velocity vector; change r and ω and watch the size of the vector. **[3.1.NC1a] [5.2.NC1c]**" }
+              { vi: "Dùng phần mềm vẽ hình (ví dụ GeoGebra) vẽ đường tròn, cho điểm chuyển động, bật vectơ vận tốc tiếp tuyến; thay đổi r, ω để quan sát độ lớn vectơ. **[3.1.NC1a] [5.2.NC1c]**", en: "Use drawing software (e.g. GeoGebra): draw a circle, let a point move and show its tangent velocity vector; change r and ω and watch the length (magnitude) of the vector. **[3.1.NC1a] [5.2.NC1c]**" }
             ], so: true } ],
           [ { hinh: "vl10-bai31/ve-tinh-dia-tinh.svg", w: 800, h: 440, alt: "Vệ tinh địa tĩnh quay quanh Trái Đất trên quỹ đạo tròn r ≈ 42 200 km, T ≈ 24 h, v ≈ 3,07 km/s, vận tốc tiếp tuyến",
               chu: { vi: "Kết quả mẫu: vệ tinh địa tĩnh, v = 2π·4,22·10⁷ / 86 400 ≈ 3,07 km/s.", en: "Sample result: geostationary satellite, v = 2π × 4.22 × 10⁷ / 86 400 ≈ 3.07 km/s." } } ]
@@ -480,7 +639,7 @@ window.BAI_GIANG = {
       meo: "Theo năng lực số Phụ lục I/III: 1.1.NC1b (tìm dữ liệu vệ tinh địa tĩnh, cánh quạt), 3.1.NC1a (vẽ sơ đồ vectơ vận tốc), 5.2.NC1c (tuỳ chỉnh phần mềm vẽ đồ thị/mô phỏng). Số liệu vệ tinh làm tròn: bán kính quỹ đạo ≈ 42 164 km tính từ tâm Trái Đất (độ cao ≈ 35 800 km); với T = 24 h: v ≈ 3,07 km/s (đã tính: 3 066 m/s). Không có mạng: giáo viên đưa sẵn số liệu, học sinh vẽ vectơ trên giấy."
     },
 
-    /* ===== 16. AI ===== */
+    /* ===== 17. AI ===== */
     {
       phut: 4,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -512,7 +671,7 @@ window.BAI_GIANG = {
       meo: "Theo mục tiêu tích hợp AI (AI giám sát, dự báo quỹ đạo và chu kì của vật thể – vệ tinh, cánh tay robot) và khung 3439 NLc (ứng dụng AI/mô phỏng 3D trực quan hoá vectơ vận tốc, dự đoán chu kì thiên thể), NLa (giải pháp AI tối ưu quỹ đạo vệ tinh viễn thông, phát triển bền vững) trong Phụ lục I/III. Câu trả lời “AI” là mẫu có cài lỗi, không cần mạng; nếu có mạng, cho học sinh hỏi trợ lí AI thật rồi đối chiếu."
     },
 
-    /* ===== 17. Hộp quà bí mật ===== */
+    /* ===== 18. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -539,7 +698,7 @@ window.BAI_GIANG = {
             { cau: { vi: "Đọc to bằng tiếng Anh: v = ω·r và T = 2π/ω.", en: "Read aloud in English: v = ω·r and T = 2π/ω." },
               dap: { vi: "“v equals omega times r.” “T equals two pi over omega.”", en: "“v equals omega times r.” “T equals two pi over omega.”" } },
             { cau: { vi: "Trong chuyển động tròn đều, vectơ vận tốc có đặc điểm gì?", en: "In uniform circular motion, what is special about the velocity vector?" },
-              dap: { vi: "Độ lớn không đổi, hướng luôn thay đổi, phương tiếp tuyến với quỹ đạo.", en: "Its size is constant, its direction keeps changing, and it is along the tangent to the path." } }
+              dap: { vi: "Độ lớn không đổi, hướng luôn thay đổi, phương tiếp tuyến với quỹ đạo.", en: "Its magnitude is constant, its direction keeps changing, and it is along the tangent to the path." } }
           ]
         } }
       ],
@@ -553,7 +712,7 @@ window.BAI_GIANG = {
       meo: "Các hộp ôn đủ các ý chính: đổi độ – rad, chu kì, tốc độ góc, v = ωr, vectơ vận tốc. Đã tính lại: 2·180/π = 114,59°; 2π/0,5 = 12,57 rad/s; 5·0,4 = 2 m/s."
     },
 
-    /* ===== 18. Vận dụng ===== */
+    /* ===== 19. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
@@ -575,7 +734,7 @@ window.BAI_GIANG = {
       meo: "Theo Phụ lục I: vận dụng giải quyết vấn đề chuyển động tròn quanh ta; nhận ra tính chu kì của chuyển động trong tự nhiên và kĩ thuật. Số liệu xe đạp, quạt là minh hoạ (đã tính: 2π·3·0,35 = 6,60 m/s = 23,8 km/h; 2π·20·0,2 = 25,1 m/s). Chu kì Mặt Trăng (tháng thiên văn) ≈ 27,3 ngày."
     },
 
-    /* ===== 19. Củng cố: ghép thẻ ===== */
+    /* ===== 20. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -617,7 +776,7 @@ window.BAI_GIANG = {
           loai: "dungSai", giay: 15,
           cau: [
             { vi: "Trong chuyển động tròn đều, vectơ vận tốc không đổi.", en: "In uniform circular motion, the velocity vector is constant.", dung: false,
-              giai: { vi: "Sai. Độ lớn không đổi nhưng hướng luôn thay đổi.", en: "False. Its size is constant, but its direction keeps changing." } },
+              giai: { vi: "Sai. Độ lớn không đổi nhưng hướng luôn thay đổi.", en: "False. Its magnitude is constant, but its direction keeps changing." } },
             { vi: "Mọi điểm trên một cánh quạt đang quay có cùng tốc độ góc.", en: "Every point on a turning fan blade has the same angular speed.", dung: true,
               giai: { vi: "Đúng.", en: "True." } },
             { vi: "1 rad ≈ 57,3°.", en: "1 rad ≈ 57.3°.", dung: true,
@@ -638,7 +797,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ."
     },
 
-    /* ===== 21. Tổng kết và nhiệm vụ về nhà ===== */
+    /* ===== 22. Tổng kết và nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -647,13 +806,13 @@ window.BAI_GIANG = {
         { ghiNho: [
           { vi: "Độ dịch chuyển góc **θ = s / r** (rad); π rad = 180°.", en: "Angular displacement **θ = s / r** (rad); π rad = 180°." },
           { vi: "Tốc độ góc **ω = Δθ / Δt** (rad/s); chu kì **T = 2π / ω**; tần số **f = 1 / T** (Hz).", en: "Angular speed **ω = Δθ / Δt** (rad/s); period **T = 2π / ω**; frequency **f = 1 / T** (Hz)." },
-          { vi: "Tốc độ **v = ω·r**; vectơ vận tốc tiếp tuyến với quỹ đạo, độ lớn không đổi, hướng luôn thay đổi.", en: "Speed **v = ω·r**; the velocity is along the tangent, constant in size, always changing in direction." }
+          { vi: "Tốc độ **v = ω·r**; vectơ vận tốc tiếp tuyến với quỹ đạo, độ lớn không đổi, hướng luôn thay đổi.", en: "Speed **v = ω·r**; the velocity is along the tangent, constant in magnitude, always changing in direction." }
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
           { vi: "Tìm hiểu thêm một số ví dụ về chuyển động tròn và chuyển động tròn đều.", en: "Find more examples of circular and uniform circular motion." },
           { vi: "Làm bài tập SGK trang 122.", en: "Do the exercises on page 122 of the textbook." },
-          { vi: "Hoàn thành bảng dữ liệu nhóm (slide 15) và ý tưởng AI cho vệ tinh (slide 16).", en: "Finish your group data table (slide 15) and your AI idea for satellites (slide 16)." },
+          { vi: "Hoàn thành bảng dữ liệu nhóm (slide 16) và ý tưởng AI cho vệ tinh (slide 17).", en: "Finish your group data table (slide 16) and your AI idea for satellites (slide 17)." },
           { vi: "Đọc trước Bài 32. Lực hướng tâm và gia tốc hướng tâm.", en: "Read Lesson 32. Centripetal force and centripetal acceleration." }
         ] }
       ],

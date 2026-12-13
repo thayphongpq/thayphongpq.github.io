@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Mặt phẳng nghiêng không ma sát: F·l = P·h (tự vẽ, minh hoạ cho Hình 25.7) -->
+  <rect width="560" height="340" fill="#ffffff"/>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <text x="280" y="30" text-anchor="middle" font-size="21" font-weight="700" fill="#14263a">A frictionless ramp: F·l = P·h</text>
+  <text x="280" y="54" text-anchor="middle" font-size="15" fill="#475569">Mặt phẳng nghiêng không ma sát · P: weight (trọng lượng)</text>
+  <polygon points="60,280 460,280 460,100" fill="#e0f2f1" stroke="#0b7a75" stroke-width="3"/>
+  <g transform="translate(255,192) rotate(-24.2)">
+    <rect x="-28" y="-40" width="56" height="40" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  </g>
+  <line x1="247" y1="174" x2="340" y2="132" stroke="#b45309" stroke-width="4" marker-end="url(#r)"/>
+  <text x="322" y="120" font-size="20" font-weight="700" fill="#b45309">F</text>
+  <line x1="247" y1="174" x2="247" y2="254" stroke="#1d4ed8" stroke-width="4" marker-end="url(#b)"/>
+  <text x="217" y="252" font-size="20" font-weight="700" fill="#1d4ed8">P</text>
+  <line x1="490" y1="104" x2="490" y2="276" stroke="#14263a" stroke-width="2" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="500" y="196" font-size="20" font-weight="700" fill="#14263a">h</text>
+  <text x="140" y="214" font-size="20" font-weight="700" fill="#14263a">l</text>
+  <text x="280" y="312" text-anchor="middle" font-size="17" fill="#14263a">l &gt; h  ⇒  F = P·h / l &lt; P</text>
+  <text x="280" y="333" text-anchor="middle" font-size="14" fill="#475569">Đường dài hơn → lực kéo nhỏ hơn trọng lượng</text>
+</svg>

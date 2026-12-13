@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="640" height="410" fill="#ffffff"/>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+  </defs>
+  <!-- hệ ở giữa -->
+  <circle cx="320" cy="185" r="62" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="320" y="180" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Hệ (vật)</text>
+  <text x="320" y="204" text-anchor="middle" font-size="16" fill="#475569">system</text>
+  <!-- Q > 0: vào, trên trái -->
+  <line x1="90" y1="70" x2="262" y2="150" stroke="#dc2626" stroke-width="3.5" marker-end="url(#r)"/>
+  <text x="60" y="40" font-size="20" font-weight="700" fill="#dc2626">Q &gt; 0</text>
+  <text x="128" y="40" font-size="14" fill="#334155">nhận nhiệt</text>
+  <text x="128" y="58" font-size="14" fill="#334155">receives heat</text>
+  <!-- Q < 0: ra, trên phải -->
+  <line x1="378" y1="150" x2="550" y2="70" stroke="#dc2626" stroke-width="3.5" marker-end="url(#r)"/>
+  <text x="580" y="40" text-anchor="end" font-size="20" font-weight="700" fill="#dc2626">Q &lt; 0</text>
+  <text x="500" y="40" text-anchor="end" font-size="14" fill="#334155">toả (truyền) nhiệt</text>
+  <text x="500" y="58" text-anchor="end" font-size="14" fill="#334155">gives out heat</text>
+  <!-- A > 0: vào, dưới trái -->
+  <line x1="90" y1="300" x2="262" y2="220" stroke="#2563eb" stroke-width="3.5" marker-end="url(#b)"/>
+  <text x="60" y="340" font-size="20" font-weight="700" fill="#2563eb">A &gt; 0</text>
+  <text x="128" y="334" font-size="14" fill="#334155">nhận công</text>
+  <text x="128" y="352" font-size="14" fill="#334155">receives work</text>
+  <!-- A < 0: ra, dưới phải -->
+  <line x1="378" y1="220" x2="550" y2="300" stroke="#2563eb" stroke-width="3.5" marker-end="url(#b)"/>
+  <text x="580" y="340" text-anchor="end" font-size="20" font-weight="700" fill="#2563eb">A &lt; 0</text>
+  <text x="500" y="334" text-anchor="end" font-size="14" fill="#334155">thực hiện (sinh) công</text>
+  <text x="500" y="352" text-anchor="end" font-size="14" fill="#334155">does work</text>
+  <!-- công thức -->
+  <rect x="245" y="364" width="150" height="40" rx="8" fill="#fff7ed" stroke="#b45309" stroke-width="2"/>
+  <text x="320" y="391" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">ΔU = A + Q</text>
+</svg>

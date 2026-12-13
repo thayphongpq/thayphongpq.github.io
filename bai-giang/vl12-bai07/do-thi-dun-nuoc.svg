@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" font-family="Segoe UI, Arial, sans-serif">
+  <defs><marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#14263a"/></marker></defs>
+  <rect width="800" height="350" fill="#ffffff"/>
+  <line x1="90" y1="228.2" x2="750" y2="228.2" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="80" y="234.2" text-anchor="end" font-size="16" fill="#14263a">20</text>
+  <line x1="90" y1="186.4" x2="750" y2="186.4" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="80" y="192.4" text-anchor="end" font-size="16" fill="#14263a">40</text>
+  <line x1="90" y1="144.5" x2="750" y2="144.5" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="80" y="150.5" text-anchor="end" font-size="16" fill="#14263a">60</text>
+  <line x1="90" y1="102.7" x2="750" y2="102.7" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="80" y="108.7" text-anchor="end" font-size="16" fill="#14263a">80</text>
+  <line x1="90" y1="60.9" x2="750" y2="60.9" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="80" y="66.9" text-anchor="end" font-size="16" fill="#14263a">100</text>
+  <line x1="252.5" y1="270" x2="252.5" y2="40" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="252.5" y="294" text-anchor="middle" font-size="16" fill="#14263a">60</text>
+  <line x1="415.0" y1="270" x2="415.0" y2="40" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="415.0" y="294" text-anchor="middle" font-size="16" fill="#14263a">120</text>
+  <line x1="577.5" y1="270" x2="577.5" y2="40" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="577.5" y="294" text-anchor="middle" font-size="16" fill="#14263a">180</text>
+  <line x1="740.0" y1="270" x2="740.0" y2="40" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="740.0" y="294" text-anchor="middle" font-size="16" fill="#14263a">240</text>
+  <text x="80" y="294" text-anchor="end" font-size="16" fill="#14263a">0</text>
+  <line x1="90" y1="270" x2="770" y2="270" stroke="#14263a" stroke-width="2.5" marker-end="url(#ma)"/>
+  <line x1="90" y1="270" x2="90" y2="22" stroke="#14263a" stroke-width="2.5" marker-end="url(#ma)"/>
+  <text x="100" y="28" font-size="17" font-weight="700" fill="#14263a">t (°C)</text>
+  <text x="770" y="340" text-anchor="end" font-size="17" font-weight="700" fill="#14263a">time · thời gian (s)</text>
+  <polyline points="90.0,228.2 363.0,60.9 688.0,60.9" fill="none" stroke="#b45309" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="363.0" y1="60.9" x2="363.0" y2="270" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="363.0" y="314" text-anchor="middle" font-size="15" fill="#64748b">≈ 101</text>
+  <text x="688.0" y="314" text-anchor="middle" font-size="15" fill="#64748b">≈ 221</text>
+  <line x1="688.0" y1="60.9" x2="688.0" y2="270" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="104" y="58" font-size="17" font-weight="700" fill="#1d4ed8">① warming · nóng lên</text>
+  <text x="104" y="82" font-size="17" fill="#1d4ed8">Q₁ = mcΔT = 100 800 J</text>
+  <text x="525.5" y="26.9" text-anchor="middle" font-size="17" font-weight="700" fill="#0b7a75">② boiling · sôi (100 °C)</text>
+  <text x="525.5" y="48.9" text-anchor="middle" font-size="17" fill="#0b7a75">Q₂ = L·m_steam = 120 000 J</text>
+</svg>

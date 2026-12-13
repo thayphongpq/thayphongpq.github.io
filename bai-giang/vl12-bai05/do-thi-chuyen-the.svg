@@ -11,19 +11,21 @@
   <g font-size="16" fill="#475569" text-anchor="end">
     <text x="72" y="305">0</text><text x="72" y="85">100</text><text x="72" y="349">−20</text>
   </g>
-  <!-- curve A(80,344) B(160,300) C(330,300) D(470,80) E(740,80) -->
-  <polyline points="80,344 160,300 330,300 470,80 740,80" fill="none" stroke="#0b7a75" stroke-width="4"/>
-  <g fill="#b45309"><circle cx="80" cy="344" r="6"/><circle cx="160" cy="300" r="6"/><circle cx="330" cy="300" r="6"/><circle cx="470" cy="80" r="6"/><circle cx="740" cy="80" r="6"/></g>
+  <!-- constant power: tau ~ heat per kg. AB 42 kJ, BC 334 kJ, CD 420 kJ (200 px), DE 2 260 kJ cut short. A(80,344) B(100,300) C(259,300) D(459,80) E(740,80) -->
+  <polyline points="80,344 100,300 259,300 459,80 740,80" fill="none" stroke="#0b7a75" stroke-width="4"/>
+  <g fill="#b45309"><circle cx="80" cy="344" r="6"/><circle cx="100" cy="300" r="6"/><circle cx="259" cy="300" r="6"/><circle cx="459" cy="80" r="6"/><circle cx="740" cy="80" r="6"/></g>
   <g font-size="20" font-weight="700" fill="#b45309">
-    <text x="92" y="366">A</text><text x="150" y="288">B</text><text x="326" y="288">C</text><text x="456" y="70">D</text><text x="730" y="70">E</text>
+    <text x="92" y="366">A</text><text x="92" y="288">B</text><text x="252" y="288">C</text><text x="446" y="70">D</text><text x="730" y="70">E</text>
   </g>
   <g font-size="16" fill="#1d4ed8">
-    <text x="180" y="330">BC: ice melts at 0 °C</text>
-    <text x="180" y="350" font-size="14" fill="#475569">nước đá nóng chảy, t không đổi</text>
+    <text x="118" y="330">BC: ice melts at 0 °C</text>
+    <text x="118" y="350" font-size="14" fill="#475569">nước đá nóng chảy, t không đổi</text>
     <text x="520" y="110">DE: water boils at 100 °C</text>
     <text x="520" y="130" font-size="14" fill="#475569">nước sôi, t không đổi</text>
-    <text x="410" y="230">CD: water warms up</text>
-    <text x="410" y="250" font-size="14" fill="#475569">nước nóng lên</text>
+    <text x="520" y="154" font-size="14" fill="#475569">(DE cut short: really ≈ 5 × CD)</text>
+    <text x="520" y="335" font-size="14" fill="#475569">constant heating power</text>
+    <text x="400" y="230">CD: water warms up</text>
+    <text x="400" y="250" font-size="14" fill="#475569">nước nóng lên</text>
     <text x="96" y="390" font-size="14" fill="#475569">AB: ice warms up · nước đá nóng lên</text>
   </g>
 </svg>

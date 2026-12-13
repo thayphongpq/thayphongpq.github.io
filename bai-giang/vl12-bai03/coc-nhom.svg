@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="380" fill="#ffffff"/>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+  </defs>
+  <!-- insulated container: double wall -->
+  <rect x="30" y="90" width="330" height="260" rx="14" fill="#f1f5f9" stroke="#14263a" stroke-width="3"/>
+  <rect x="46" y="100" width="298" height="236" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- hot water -->
+  <rect x="48" y="150" width="294" height="184" rx="6" fill="#fecaca"/>
+  <!-- aluminium cup -->
+  <rect x="140" y="120" width="120" height="200" fill="#e5e7eb" stroke="#6b7280" stroke-width="4"/>
+  <rect x="144" y="185" width="112" height="131" fill="#bfdbfe"/>
+  <!-- thermometers -->
+  <rect x="80" y="40" width="10" height="270" rx="5" fill="#ffffff" stroke="#14263a" stroke-width="2"/>
+  <rect x="82" y="120" width="6" height="185" fill="#dc2626"/>
+  <circle cx="85" cy="312" r="9" fill="#dc2626" stroke="#14263a" stroke-width="2"/>
+  <rect x="195" y="40" width="10" height="260" rx="5" fill="#ffffff" stroke="#14263a" stroke-width="2"/>
+  <rect x="197" y="200" width="6" height="95" fill="#dc2626"/>
+  <circle cx="200" cy="302" r="9" fill="#dc2626" stroke="#14263a" stroke-width="2"/>
+  <text x="85" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#14263a">t₁</text>
+  <text x="200" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#14263a">t₂</text>
+  <!-- heat arrows from hot water into cup -->
+  <line x1="320" y1="250" x2="268" y2="250" stroke="#dc2626" stroke-width="5" marker-end="url(#m)"/>
+  <line x1="96" y1="250" x2="134" y2="250" stroke="#dc2626" stroke-width="5" marker-end="url(#m)"/>
+  <!-- labels -->
+  <line x1="262" y1="140" x2="400" y2="140" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="408" y="136" font-size="18" font-weight="700" fill="#14263a">aluminium cup: ~200 mL water, ~30 °C</text>
+  <text x="408" y="158" font-size="15" fill="#475569">cốc nhôm: khoảng 200 mL nước, khoảng 30 °C</text>
+  <line x1="340" y1="300" x2="400" y2="300" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="408" y="296" font-size="18" font-weight="700" fill="#dc2626">~500 mL water, ~60 °C</text>
+  <text x="408" y="318" font-size="15" fill="#475569">khoảng 500 mL nước, khoảng 60 °C</text>
+  <line x1="360" y1="100" x2="400" y2="80" stroke="#14263a" stroke-width="1.5"/>
+  <text x="408" y="76" font-size="18" font-weight="700" fill="#14263a">insulated container</text>
+  <text x="408" y="98" font-size="15" fill="#475569">bình cách nhiệt</text>
+  <text x="408" y="216" font-size="18" font-weight="700" fill="#dc2626">heat flows into the cup</text>
+  <text x="408" y="238" font-size="15" fill="#475569">nhiệt truyền vào cốc: t₁ giảm, t₂ tăng đến khi t₁ = t₂</text>
+</svg>

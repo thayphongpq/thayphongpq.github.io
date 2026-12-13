@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif">
-  <defs><marker id="ma" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b45309"/></marker></defs>
+  <defs><marker id="ma" viewBox="0 0 10 10" markerWidth="14" markerHeight="14" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b45309"/></marker></defs>
   <rect width="800" height="400" fill="#ffffff"/>
   <!-- stand -->
   <rect x="120" y="360" width="260" height="16" rx="4" fill="#14263a"/>
@@ -20,8 +20,8 @@
   <rect x="258" y="40" width="12" height="126" fill="#b45309"/>
   <rect x="236" y="28" width="56" height="14" rx="4" fill="#b45309"/>
   <line x1="340" y1="60" x2="340" y2="130" stroke="#b45309" stroke-width="4" marker-end="url(#ma)"/>
-  <text x="352" y="90" font-size="16" fill="#b45309">push slowly</text>
-  <text x="352" y="110" font-size="14" fill="#475569">ấn từ từ</text>
+  <text x="356" y="90" font-size="16" fill="#b45309">push slowly</text>
+  <text x="356" y="110" font-size="14" fill="#475569">ấn từ từ</text>
   <!-- tube to gauge -->
   <line x1="264" y1="340" x2="264" y2="360" stroke="#14263a" stroke-width="5"/>
   <polyline points="264,345 420,345 420,300" fill="none" stroke="#14263a" stroke-width="5"/>

@@ -27,6 +27,6 @@
   <!-- check loop -->
   <polyline points="685,270 685,320 400,320 400,282" fill="none" stroke="#b45309" stroke-width="2.5"/>
   <polygon points="392,284 400,270 408,284" fill="#b45309"/>
-  <text x="545" y="345" text-anchor="middle" font-size="16" fill="#b45309">4. Check: Q = mcΔT + Lm and the practical result</text>
-  <text x="400" y="40" text-anchor="middle" font-size="16" fill="#475569">kiểm tra lại bằng công thức vật lí và số đo thực hành</text>
+  <text x="545" y="334" text-anchor="middle" font-size="16" fill="#b45309">4. Check: Q = mcΔT + Lm and the practical result</text>
+  <text x="545" y="354" text-anchor="middle" font-size="14" fill="#475569">kiểm tra lại bằng công thức vật lí và số đo thực hành</text>
 </svg>

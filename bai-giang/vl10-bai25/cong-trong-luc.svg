@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Công của trọng lực không phụ thuộc đường đi (tự vẽ, minh hoạ) -->
+  <rect width="560" height="380" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+    <marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <text x="280" y="30" text-anchor="middle" font-size="21" font-weight="700" fill="#14263a">Work done by gravity does not depend on the path</text>
+  <text x="280" y="54" text-anchor="middle" font-size="15" fill="#475569">Công của trọng lực không phụ thuộc đường đi</text>
+  <line x1="60" y1="100" x2="470" y2="100" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <line x1="60" y1="300" x2="470" y2="300" stroke="#334155" stroke-width="3"/>
+  <circle cx="110" cy="100" r="9" fill="#14263a"/>
+  <text x="80" y="92" font-size="18" font-weight="700" fill="#14263a">M</text>
+  <line x1="110" y1="110" x2="110" y2="290" stroke="#1d4ed8" stroke-width="4" marker-end="url(#a)"/>
+  <text x="120" y="210" font-size="17" font-weight="700" fill="#1d4ed8">1</text>
+  <path d="M110,100 C200,100 200,300 300,300" fill="none" stroke="#b45309" stroke-width="4" marker-end="url(#c)"/>
+  <text x="208" y="190" font-size="17" font-weight="700" fill="#b45309">2</text>
+  <polyline points="110,100 300,100 300,200 400,200 420,290" fill="none" stroke="#0b7a75" stroke-width="4" marker-end="url(#g)"/>
+  <text x="352" y="190" font-size="17" font-weight="700" fill="#0b7a75">3</text>
+  <line x1="500" y1="104" x2="500" y2="296" stroke="#14263a" stroke-width="2" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="510" y="206" font-size="18" font-weight="700" fill="#14263a">h</text>
+  <text x="280" y="336" text-anchor="middle" font-size="18" font-weight="700" fill="#14263a">Same start and end heights: A₁ = A₂ = A₃ = mgh</text>
+  <text x="280" y="362" text-anchor="middle" font-size="15" fill="#475569">Cùng độ cao đầu, cùng độ cao cuối → cùng công của trọng lực</text>
+</svg>

@@ -17,11 +17,129 @@
    - Tên chương: ghi "Chương VI. Chuyển động tròn" theo SGK KNTT (trang web đang ghi "Chuyển động tròn đều").
    - Hình 32.4 của SGK (PHT 3, câu 2) được hiểu là con lắc nón (vật treo bằng dây quay tròn trong mặt phẳng ngang) – vẽ lại.
    - Ví dụ máy giặt (1 200 vòng/phút, lồng bán kính 0,25 m), số liệu ở hoạt động bảng tính và ở hoạt động AI là số liệu minh hoạ.
-   - PowerPoint có ảnh "tai nạn khi xe đi tốc độ cao ở đoạn đường vòng" – không đưa ảnh vào trang, thay bằng thảo luận an toàn. */
+   - PowerPoint có ảnh "tai nạn khi xe đi tốc độ cao ở đoạn đường vòng" – không đưa ảnh vào trang, thay bằng thảo luận an toàn.
+   Rà soát 13/12/2026: đã tính lại mọi phép tính (vệ tinh, Mặt Trăng, kim phút, con lắc nón, xe vào cua, đường nghiêng, cầu vồng,
+   bảng tính, AI, hộp quà, máy giặt, bài về nhà) – không có sai số học. “size/Size” → “magnitude” (gia tốc, tiêu đề III); câu giải
+   “slowly falls” → vật rơi xuống do trọng lực; giải thích tay đua nghiêng xe: lực ma sát nghỉ là lực hướng tâm, nghiêng xe để giữ
+   thăng bằng (bản cũ nói “hợp lực của N, ma sát, trọng lực”). Hình: thay ../bai/hinh/vl10-b32-gia-toc-huong-tam.svg bằng bản sao
+   song ngữ vl10-bai32/gia-toc-huong-tam.svg (nhãn a_ht chạm mũi tên, dòng chú thích căn giữa có chỉ số dưới dễ bị chồng chữ);
+   con-lac-non.svg, xe-vao-cua.svg: bỏ căn giữa ở dòng có chỉ số dưới (chồng chữ), dời nhãn F_ht khỏi nét đứt.
+   Thêm slide 12 (thí nghiệm, them: true): mô phỏng “Model of a Carousel (Centripetal Force)” (walter-fendt.de) và video
+   YouTube “Demonstration of Centripetal Force - Stopper on a String” (thomaspalmerphysics, ID amVeCB7sJQI); đánh số lại
+   tham chiếu slide 17, 18, 23 → 18, 19, 24. Thêm khbd (9 hoạt động). Thầy xem lại: nội dung video chưa xem được (chỉ kiểm
+   tra tiêu đề); ô nhập của mô phỏng đu quay (chu kì…) chưa xác nhận từng ô. */
 window.BAI_GIANG = {
   ma: "vl10-bai32",
   tomTat: "../#/bai/bai-32-luc-huong-tam-va-gia-toc-huong-tam",
   tieuDe: { vi: "Bài 32. Lực hướng tâm và gia tốc hướng tâm", en: "Lesson 32. Centripetal force and centripetal acceleration" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai32.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 32 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bảng phấn; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng và video.", en: "Computer, TV (or projector), speakers; board and chalk; this bilingual slideshow; Internet for the simulation and the video." },
+        { vi: "Bộ quay cục tẩy cho mỗi nhóm: cục tẩy (hoặc nút cao su) buộc vào sợi dây nhẹ, không dãn dài khoảng 40–50 cm; một con lắc đơn để minh hoạ con lắc nón.", en: "For each group: an eraser (or a rubber stopper) tied to a light, inextensible string about 40–50 cm long; a simple pendulum to show a conical pendulum." },
+        { vi: "Phiếu học tập 1–4; bảng phụ vẽ sơ đồ lực xe vào cua (đường ngang, đường nghiêng) và xe qua cầu vồng.", en: "Worksheets 1–4; a board with force diagrams of a car on a flat bend, a banked bend and a humpback bridge." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 10 textbook, notebook, calculator, ruler." },
+        { vi: "Ôn Bài 31 (tốc độ góc, chu kì, v = ωr) và định luật II Newton; mỗi nhóm một điện thoại hoặc máy tính có bảng tính.", en: "Review Lesson 31 (angular speed, period, v = ωr) and Newton's second law; one phone or computer with a spreadsheet per group." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động “Lực nào?”", en: "Warm-up: Which force?" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Tạo hứng thú; nhận ra các vật chuyển động tròn đều chịu một lực hướng vào tâm; làm quen từ centripetal.", en: "Get interested; notice that objects in circular motion feel a force towards the centre; meet the word centripetal." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; 4 tình huống: Trái Đất – Mặt Trời, vệ tinh, ném tạ xích, đu quay dây văng.", en: "Objectives, digital skills and AI; 4 situations: the Earth and the Sun, a satellite, the hammer throw, a swing ride." },
+        sanPham: { vi: "Tên lực trong mỗi tình huống (lực hấp dẫn, lực căng, ma sát); tên chung “lực hướng tâm”.", en: "The force in each situation (gravity, tension, friction); the common name “centripetal force”." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 4 phút); chiếu 4 hình (slide 4), hỏi “Lực nào giữ vật chuyển động tròn?”.",
+          thucHien: "Học sinh thảo luận cặp 1 phút, trả lời từng tình huống bằng tiếng Anh ngắn (gravity, tension…).",
+          baoCao: "Một số cặp trả lời; GV bấm hiện dần đáp án.",
+          ketLuan: "GV chốt: các lực khác nhau nhưng đều hướng vào tâm → gọi chung là lực hướng tâm; vào bài."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Lực hướng tâm (Phiếu học tập 1)", en: "Centripetal force (Worksheet 1)" }, slide: [5, 6], tiet: 1,
+        mucTieu: { vi: "Phát biểu được định nghĩa và nêu được phương, chiều của lực hướng tâm; hiểu lực hướng tâm không phải loại lực mới.", en: "State the definition and direction of centripetal force; understand that it is not a new kind of force." },
+        noiDung: { vi: "Quay cục tẩy bằng dây: lực căng hướng vào tâm; buông tay → cục tẩy bay theo tiếp tuyến; định nghĩa lực hướng tâm.", en: "Whirling an eraser on a string: the tension points to the centre; let go → it flies off along the tangent; definition of centripetal force." },
+        sanPham: { vi: "Đáp án Phiếu học tập 1 (câu 1: lực căng dây; câu 2: văng theo tiếp tuyến); định nghĩa trong vở.", en: "Answers to Worksheet 1 (Q1: tension; Q2: along the tangent); the definition in notebooks." },
+        toChuc: {
+          chuyenGiao: "GV phát Phiếu học tập 1, mời 2–3 học sinh quay cục tẩy ở cuối lớp (slide 5, 6 phút); nêu câu 2 “buông tay thì sao?” (slide 6, 4 phút).",
+          thucHien: "Học sinh quay chậm, cảm nhận dây kéo tay; dự đoán rồi buông dây; chọn đáp án trên slide.",
+          baoCao: "Học sinh mô tả hướng bay của cục tẩy; lớp chọn đáp án câu 1, 2.",
+          ketLuan: "GV chốt định nghĩa: lực (hợp lực) tác dụng lên vật chuyển động tròn đều, hướng vào tâm; không vẽ thêm “lực hướng tâm” cạnh các lực thật. Nhắc an toàn khi quay dây."
+        } },
+      { ten: { vi: "Hình thành kiến thức II – III: Gia tốc hướng tâm, ví dụ và công thức lực hướng tâm", en: "Centripetal acceleration, examples and the formula for centripetal force" }, slide: [7, 10], tiet: 1,
+        mucTieu: { vi: "Nêu được khái niệm, phương, chiều, độ lớn của gia tốc hướng tâm a_ht = v²/r = ω²r; thiết lập F_ht = m·v²/r = m·ω²·r; tính được a_ht, F_ht trong bài toán đơn giản.", en: "Describe centripetal acceleration (direction, a_ht = v²/r = ω²r); derive F_ht = m·v²/r = m·ω²·r; calculate a_ht and F_ht in simple problems." },
+        noiDung: { vi: "Phiếu học tập 2: gia tốc hướng tâm; ví dụ vệ tinh (8,19 m/s²), Mặt Trăng (2,74·10⁻³ m/s²), kim phút (2,44·10⁻⁷ m/s²); Phiếu học tập 3, câu 1: công thức lực hướng tâm.", en: "Worksheet 2: centripetal acceleration; examples: a satellite (8.19 m/s²), the Moon (2.74 × 10⁻³ m/s²), a minute hand (2.44 × 10⁻⁷ m/s²); Worksheet 3, Q1: the formula for centripetal force." },
+        sanPham: { vi: "Công thức a_ht, F_ht và bảng đơn vị trong vở; lời giải 3 ví dụ; đáp án câu hỏi nhanh (4 lần; 4 N).", en: "Formulas for a_ht and F_ht with units; answers to the 3 examples; quick-question answers (4 times; 4 N)." },
+        toChuc: {
+          chuyenGiao: "GV giảng gia tốc hướng tâm bằng hình (slide 7, 6 phút); giao cặp giải ví dụ vệ tinh (slide 8, 5 phút); nhóm A làm bài Mặt Trăng, nhóm B làm bài kim phút (slide 9, 8 phút); giao Phiếu học tập 3, câu 1 (slide 10, 5 phút).",
+          thucHien: "Học sinh đổi đơn vị, dùng máy tính cầm tay; nhóm đổi chéo kết quả; tự viết F_ht từ F = m·a.",
+          baoCao: "Đại diện nhóm trình bày lời giải; lớp bấm chọn đáp án các câu hỏi nhanh; học sinh đọc công thức bằng tiếng Anh.",
+          ketLuan: "GV chốt: a_ht hướng vào tâm, vuông góc với v, chỉ làm đổi hướng vận tốc; F_ht = m·a_ht. Hết tiết 1, giao đọc trước mục IV (ví dụ lực hướng tâm trong thực tế)."
+        } },
+      { ten: { vi: "Hình thành kiến thức III (tiếp): Hợp lực đóng vai trò lực hướng tâm – con lắc nón và thí nghiệm kiểm chứng", en: "A resultant force as the centripetal force: the conical pendulum and the experiment corner" }, slide: [11, 12], tiet: 2,
+        mucTieu: { vi: "Xác định được lực hướng tâm là hợp lực của trọng lực và lực căng (con lắc nón); tính F_ht = mg·tan α; kiểm chứng bằng mô phỏng và video.", en: "Show that the centripetal force is the resultant of the weight and the tension (conical pendulum); find F_ht = mg·tan α; check with a simulation and a video." },
+        noiDung: { vi: "Phiếu học tập 3, câu 2 (SGK Hình 32.4); ví dụ m = 0,2 kg, α = 30° → 1,13 N; mô phỏng đu quay Walter Fendt; video quay nút cao su.", en: "Worksheet 3, Q2 (textbook Figure 32.4); example m = 0.2 kg, α = 30° → 1.13 N; the Walter Fendt carousel; the stopper video." },
+        sanPham: { vi: "Hình bình hành lực trong vở; F_ht ≈ 1,13 N; nhận xét từ mô phỏng: hợp lực nằm ngang, hướng vào trục, tăng khi quay nhanh.", en: "The force parallelogram; F_ht ≈ 1.13 N; observations: the net force is horizontal, towards the axis, and grows with faster turning." },
+        toChuc: {
+          chuyenGiao: "GV quay con lắc đơn thành con lắc nón, giao học sinh vẽ hợp lực P⃗ + T⃗ (slide 11, 5 phút); slide 12: yêu cầu dự đoán hướng hợp lực rồi chạy mô phỏng, chiếu video (6 phút).",
+          thucHien: "Học sinh dùng thước vẽ hình bình hành, tính F_ht; quan sát mũi tên đỏ trong mô phỏng khi đổi chu kì; xem video.",
+          baoCao: "Một học sinh vẽ trên bảng; lớp so sánh dự đoán với mô phỏng.",
+          ketLuan: "GV chốt: lực hướng tâm có thể là một lực hoặc hợp lực; quay càng nhanh thì cần lực hướng tâm càng lớn."
+        } },
+      { ten: { vi: "Hình thành kiến thức IV: Lực hướng tâm trong thực tế (xe vào cua, nghiêng xe, cầu vồng lên)", en: "Centripetal force in real life: bends, leaning, humpback bridges" }, slide: [13, 17], tiet: 2,
+        mucTieu: { vi: "Nhận diện lực hướng tâm trong ví dụ thực tế; phân tích bài toán xe vào cua (v ≤ √(μgr)), đường nghiêng, cầu vồng; đề xuất giải pháp an toàn ở khúc cua.", en: "Identify the centripetal force in real examples; analyse a car on a bend (v ≤ √(μgr)), banked roads and humpback bridges; suggest safety measures on bends." },
+        noiDung: { vi: "Bảng các tình huống; Phiếu học tập 4 (ô tô vào cua đường ngang); Ví dụ 4 (tốc độ an toàn 15,8 m/s); nghiêng xe, đường nghiêng (α ≈ 11,5°); Ví dụ 5 (N = 9 600 N ở đỉnh cầu).", en: "Table of situations; Worksheet 4 (a car on a flat bend); Example 4 (safe speed 15.8 m/s); leaning and banked roads (α ≈ 11.5°); Example 5 (N = 9,600 N at the top of a bridge)." },
+        sanPham: { vi: "Bảng lực đóng vai trò lực hướng tâm; Phiếu học tập 4; lời giải Ví dụ 4, 5; câu trả lời “nghiêng xe vào trong”.", en: "The completed table; Worksheet 4; answers to Examples 4 and 5; the answer “lean inwards”." },
+        toChuc: {
+          chuyenGiao: "GV cho học sinh che cột phải và đoán lực (slide 13, 3 phút); giao nhóm 4 làm Phiếu học tập 4 (slide 14, 6 phút); giao cá nhân Ví dụ 4 (slide 15, 4 phút); hỏi “vì sao tay đua nghiêng xe?” (slide 16, 3 phút); giao tự tính N ở đỉnh cầu (slide 17, 4 phút).",
+          thucHien: "Học sinh phân tích lực, vẽ sơ đồ, tính toán; dùng bàn tay minh hoạ mặt đường nghiêng.",
+          baoCao: "Đại diện nhóm trình bày Phiếu 4; học sinh lên bảng giải Ví dụ 4, 5; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: đường ngang – ma sát nghỉ; đường nghiêng – P⃗ + N⃗; đỉnh cầu – P − N; tốc độ an toàn không phụ thuộc khối lượng; luôn giảm tốc trước khúc cua."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: bảng tính lực hướng tâm; AI điều khiển xe tự hành vào cua", en: "Digital skills and AI" }, slide: [18, 19], tiet: 2,
+        mucTieu: { vi: "Tổ chức dữ liệu F_ht theo v và r trong bảng tính (1.3.NC1b); dùng công cụ số phân tích xe vào cua (5.2.NC1b); chia sẻ infographic an toàn (2.2.NC1a); tìm hiểu AI phân tích rủi ro, kiểm thử tham số, đánh giá câu trả lời AI, trách nhiệm của con người (NLd, NLb).", en: "Organise F_ht data against v and r in a spreadsheet; analyse cars on bends with digital tools; share a safety infographic; learn how AI judges risk on bends; test inputs; check an AI answer; discuss human responsibility." },
+        noiDung: { vi: "Bảng tính `=1000*A2^2/B2` và `IF`; biểu đồ F_ht – v, F_ht – r; sơ đồ cảm biến → xử lí → hành động; bảng kiểm thử μ = 0,5 / 0,25; câu trả lời AI mẫu có lỗi (v_max tỉ lệ √r).", en: "Spreadsheet `=1000*A2^2/B2` and `IF`; charts of F_ht against v and r; sensor → processing → action; tests with μ = 0.5 / 0.25; a sample AI answer with a mistake (v_max ∝ √r)." },
+        sanPham: { vi: "Tệp bảng tính và biểu đồ của nhóm; nhận xét F_ht ∝ v², ∝ 1/r; chỉ ra lỗi AI; một quy tắc an toàn cho xe tự hành; infographic (về nhà).", en: "Each group's spreadsheet and charts; F_ht ∝ v² and ∝ 1/r; the AI mistake found; one safety rule for self-driving cars; an infographic (homework)." },
+        toChuc: {
+          chuyenGiao: "GV làm mẫu bảng tính (slide 18, 4 phút); chiếu sơ đồ hệ thống AI và câu trả lời AI mẫu, giao nhóm tìm lỗi, thảo luận trách nhiệm (slide 19, 4 phút).",
+          thucHien: "Nhóm nhập 5 hàng số liệu, so sánh hàng; tính v_max khi r gấp đôi để kiểm chứng câu trả lời AI; viết quy tắc an toàn.",
+          baoCao: "Nhóm đọc nhận xét; chọn đáp án “AI đúng không?”; một nhóm đọc quy tắc an toàn.",
+          ketLuan: "GV nhận xét; nhấn mạnh con người kiểm tra và chịu trách nhiệm với AI. Không có máy: tính bằng máy tính cầm tay; infographic giao nhóm làm ở nhà, đăng lên nhóm lớp."
+        } },
+      { ten: { vi: "Luyện tập: trò chơi hộp quà bí mật", en: "Practice: mystery boxes" }, slide: [20, 20], tiet: 2,
+        mucTieu: { vi: "Củng cố tính a_ht, F_ht, tốc độ an toàn; nhận diện lực hướng tâm; đọc công thức bằng tiếng Anh.", en: "Practise a_ht, F_ht and the safe speed; identify centripetal forces; read formulas in English." },
+        noiDung: { vi: "8 hộp quà (1 hộp may mắn).", en: "8 boxes (1 lucky box)." },
+        sanPham: { vi: "Câu trả lời các hộp (8 m/s²; ×4; ma sát nghỉ; 15,8 N; 20 m/s; tiếp tuyến); điểm các đội.", en: "Answers (8 m/s²; ×4; static friction; 15.8 N; 20 m/s; tangent); team scores." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi theo 4 đội, mỗi hộp 20 giây (slide 20, 5 phút).",
+          thucHien: "Đội chọn hộp, thảo luận, tính bằng máy tính cầm tay.",
+          baoCao: "Đội trả lời; trả lời bằng tiếng Anh được 2 điểm.",
+          ketLuan: "GV công bố đáp án, sửa lỗi đổi đơn vị."
+        } },
+      { ten: { vi: "Vận dụng: hiện tượng li tâm và an toàn ở khúc cua", en: "Real life: the centrifugal effect and safety on bends" }, slide: [21, 21], tiet: 2,
+        mucTieu: { vi: "Giải thích hiện tượng li tâm (máy giặt, máy li tâm, người trên xe buýt); đề xuất biện pháp an toàn khi qua đoạn đường cong; ý thức trách nhiệm khi tham gia giao thông.", en: "Explain the centrifugal effect (washing machine, centrifuge, bus passengers); suggest safety measures on bends; be responsible on the road." },
+        noiDung: { vi: "Máy giặt vắt (≈ 3 950 m/s²), máy li tâm, an toàn giao thông ở khúc cua, câu hỏi đi xe máy vào cua lúc mưa.", en: "A washing machine on spin (≈ 3,950 m/s²), centrifuges, road safety on bends, a motorbike in the rain." },
+        sanPham: { vi: "Ba lời khuyên an toàn ở khúc cua của mỗi cặp; đáp án “giảm tốc trước khi vào cua”.", en: "Three safety tips per pair; the answer “slow down before the bend”." },
+        toChuc: {
+          chuyenGiao: "GV nêu các tình huống (slide 21, 3 phút), giao cặp thảo luận ba lời khuyên an toàn.",
+          thucHien: "Học sinh thảo luận 1 phút, liên hệ khúc cua gần trường.",
+          baoCao: "Vài cặp đọc lời khuyên bằng tiếng Anh; lớp chọn đáp án câu hỏi.",
+          ketLuan: "GV chốt: “li tâm” là do quán tính, không có lực đẩy ra ngoài; giảm tốc trước khúc cua, không vượt ở khúc cua."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [22, 25], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức, từ vựng; kiểm tra nhanh; giao nhiệm vụ về nhà.", en: "Sum up knowledge and vocabulary; quick check; give homework." },
+        noiDung: { vi: "Ghép thẻ Anh – Việt; đúng/sai (phần thêm); Ghi nhớ; bài tập về nhà, infographic, chuẩn bị Bài 33.", en: "Match the cards; true or false (extra); Remember box; homework, infographic, prepare Lesson 33." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà.", en: "Game results; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 22, 3 phút) và đúng/sai nếu còn giờ (slide 23); chiếu tổng kết (slide 24, 2 phút).",
+          thucHien: "Học sinh lên bảng ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ Đúng/Sai.",
+          baoCao: "Đội nhanh và đúng nhất được khen.",
+          ketLuan: "GV tổng kết, giao bài tập (5 m/s², 2,5 N; kim giờ 1,27·10⁻⁹ m/s²), infographic “Qua cua an toàn”; giới thiệu Bài 33; chào lớp (slide 25)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -43,7 +161,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["centripetal", "/ˌsentrɪˈpiːtl/", "hướng tâm"], ["circular motion", "/ˈsɜːkjələ ˈməʊʃn/", "chuyển động tròn"], ["centre", "/ˈsentə(r)/", "tâm"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 32). Tiết 1: khởi động “Lực nào?”, I. Lực hướng tâm (phiếu học tập 1: quay cục tẩy), II. Gia tốc hướng tâm và 3 ví dụ của PowerPoint (vệ tinh, Mặt Trăng, kim phút), III. Công thức lực hướng tâm (slide 1–10). Tiết 2: con lắc nón, IV. Ví dụ lực hướng tâm trong thực tế (phiếu học tập 4: xe vào cua, nghiêng xe, cầu vồng lên), hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 11–23). Nếu thiếu giờ: hoạt động bảng tính (slide 17) giao nhóm làm ở nhà; slide “Đúng hay sai?” là phần thêm. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 32). Tiết 1: khởi động “Lực nào?”, I. Lực hướng tâm (phiếu học tập 1: quay cục tẩy), II. Gia tốc hướng tâm và 3 ví dụ của PowerPoint (vệ tinh, Mặt Trăng, kim phút), III. Công thức lực hướng tâm (slide 1–10). Tiết 2: con lắc nón, IV. Ví dụ lực hướng tâm trong thực tế (phiếu học tập 4: xe vào cua, nghiêng xe, cầu vồng lên), hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 11–24). Nếu thiếu giờ: hoạt động bảng tính (slide 18) giao nhóm làm ở nhà; slide “Đúng hay sai?” là phần thêm. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -93,9 +211,9 @@ window.BAI_GIANG = {
         ["In this lesson, we also use a spreadsheet, a simulation and an AI system.", "Trong bài này, chúng ta còn dùng bảng tính, mô phỏng và một hệ thống AI."],
         ["A self-driving car must slow down before a bend. How does it know the safe speed? Physics tells it.", "Xe tự hành phải giảm tốc trước khúc cua. Làm sao nó biết tốc độ an toàn? Vật lí cho nó biết."]
       ],
-      hoiGV: [["Who is responsible if a self-driving car crashes on a bend?", "Nếu xe tự hành gặp tai nạn ở khúc cua thì ai chịu trách nhiệm?", "Free answer – we discuss it in slide 18 (thảo luận ở slide 18)."]],
+      hoiGV: [["Who is responsible if a self-driving car crashes on a bend?", "Nếu xe tự hành gặp tai nạn ở khúc cua thì ai chịu trách nhiệm?", "Free answer – we discuss it in slide 19 (thảo luận ở slide 19)."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["self-driving car", "/ˌself ˈdraɪvɪŋ kɑː(r)/", "xe tự hành"], ["infographic", "/ˌɪnfəʊˈɡræfɪk/", "đồ hoạ thông tin"], ["risk", "/rɪsk/", "rủi ro"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.2.NC1b, 2.2.NC1a, 1.3.NC1b; mục tiêu tích hợp AI; khung 3439 NLd, NLb). Các năng lực này được thực hiện ở slide 17 (bảng tính lực hướng tâm) và slide 18 (AI điều khiển xe tự hành vào cua); sản phẩm infographic giao về nhà (slide 23)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.2.NC1b, 2.2.NC1a, 1.3.NC1b; mục tiêu tích hợp AI; khung 3439 NLd, NLb). Các năng lực này được thực hiện ở slide 18 (bảng tính lực hướng tâm) và slide 19 (AI điều khiển xe tự hành vào cua); sản phẩm infographic giao về nhà (slide 24)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -180,7 +298,7 @@ window.BAI_GIANG = {
             { vi: "văng theo phương tiếp tuyến với quỹ đạo, theo hướng vận tốc tại điểm đó", en: "flies off along the tangent, in the direction of its velocity at that point" }
           ],
           dung: 2,
-          giai: { vi: "Mất lực căng, không còn lực hướng vào tâm; do quán tính, cục tẩy đi tiếp theo hướng vận tốc (tiếp tuyến), rồi rơi dần do trọng lực.", en: "There is no tension, so no force towards the centre. Because of inertia, the eraser keeps moving along its velocity (the tangent), and then slowly falls because of its weight." }
+          giai: { vi: "Mất lực căng, không còn lực hướng vào tâm; do quán tính, cục tẩy đi tiếp theo hướng vận tốc (tiếp tuyến), đồng thời rơi xuống do trọng lực.", en: "There is no tension, so no force towards the centre. Because of inertia, the eraser keeps moving along its velocity (the tangent) while its weight pulls it down to the floor." }
         } },
         { ghiNho: [
           { vi: "**Lực hướng tâm**: lực (hay hợp lực của các lực) tác dụng lên vật chuyển động tròn đều, **hướng vào tâm quỹ đạo**.", en: "**Centripetal force**: the force (or the resultant of the forces) on an object in uniform circular motion. It **points to the centre of the circle**." },
@@ -210,8 +328,8 @@ window.BAI_GIANG = {
         { cot: [
           [ { ds: [
               { vi: "**Khái niệm**: trong chuyển động tròn đều, lực hướng tâm gây ra cho vật một gia tốc hướng vào tâm, gọi là **gia tốc hướng tâm**, kí hiệu **a⃗_ht**.", en: "**Definition**: in uniform circular motion, the centripetal force gives the object an acceleration towards the centre. It is the **centripetal acceleration**, symbol **a⃗_ht**." },
-              { vi: "**Phương, chiều**: luôn hướng về tâm quỹ đạo, vuông góc với vận tốc. Nó chỉ làm đổi **hướng** của vận tốc, không đổi độ lớn.", en: "**Direction**: always towards the centre, at right angles to the velocity. It changes only the **direction** of the velocity, not its size." },
-              { vi: "**Độ lớn**: **a_ht = v² / r = ω²·r** (vì v = ω·r).", en: "**Size**: **a_ht = v² / r = ω²·r** (because v = ω·r)." },
+              { vi: "**Phương, chiều**: luôn hướng về tâm quỹ đạo, vuông góc với vận tốc. Nó chỉ làm đổi **hướng** của vận tốc, không đổi độ lớn.", en: "**Direction**: always towards the centre, at right angles to the velocity. It changes only the **direction** of the velocity, not its magnitude." },
+              { vi: "**Độ lớn**: **a_ht = v² / r = ω²·r** (vì v = ω·r).", en: "**Magnitude**: **a_ht = v² / r = ω²·r** (because v = ω·r)." },
               { vi: "v: tốc độ (m/s); ω: tốc độ góc (rad/s); r: bán kính quỹ đạo (m); a_ht: m/s².", en: "v: speed (m/s); ω: angular speed (rad/s); r: radius of the circle (m); a_ht: m/s²." }
             ], so: true },
             { hoi: {
@@ -220,21 +338,21 @@ window.BAI_GIANG = {
               dung: 1,
               giai: { vi: "a_ht = v²/r tỉ lệ với v²: (2v)² = 4v².", en: "a_ht = v²/r is proportional to v²: (2v)² = 4v²." }
             } } ],
-          [ { hinh: "../bai/hinh/vl10-b32-gia-toc-huong-tam.svg", w: 520, h: 440, alt: "Vật chuyển động tròn quanh O: vận tốc v tiếp tuyến, gia tốc hướng tâm hướng vào O tại ba vị trí",
+          [ { hinh: "vl10-bai32/gia-toc-huong-tam.svg", w: 520, h: 440, alt: "Vật chuyển động tròn quanh O: vận tốc v tiếp tuyến, gia tốc hướng tâm hướng vào O tại ba vị trí",
               chu: { vi: "v⃗ luôn tiếp tuyến với quỹ đạo; a⃗_ht luôn hướng vào tâm O.", en: "v⃗ is always tangent to the path; a⃗_ht always points to the centre O." } } ]
         ] }
       ],
       giang: [
         ["In uniform circular motion, the speed is constant, but the direction of the velocity changes all the time.", "Trong chuyển động tròn đều, tốc độ không đổi nhưng hướng của vận tốc thay đổi liên tục."],
         ["A change in velocity means an acceleration. This acceleration points to the centre.", "Vận tốc thay đổi nghĩa là có gia tốc. Gia tốc này hướng vào tâm."],
-        ["Its size is v squared over r, or omega squared times r.", "Độ lớn của nó bằng v bình phương chia r, hoặc ômêga bình phương nhân r."]
+        ["Its magnitude is v squared over r, or omega squared times r.", "Độ lớn của nó bằng v bình phương chia r, hoặc ômêga bình phương nhân r."]
       ],
       hoiGV: [
         ["The speed is constant. Why is there still an acceleration?", "Tốc độ không đổi, vì sao vẫn có gia tốc?", "The direction of the velocity changes (hướng của vận tốc thay đổi)."],
         ["On a sharp bend (small r), is a_ht bigger or smaller?", "Ở khúc cua gấp (r nhỏ), a_ht lớn hơn hay nhỏ hơn?", "Bigger, because a_ht = v²/r (lớn hơn)."]
       ],
       lenh: [["Say the formula aloud: a equals v squared over r.", "Đọc to công thức: a bằng v bình phương chia r."]],
-      tu: [["centripetal acceleration", "/ˌsentrɪˈpiːtl əkˌseləˈreɪʃn/", "gia tốc hướng tâm"], ["angular speed", "/ˈæŋɡjələ spiːd/", "tốc độ góc"], ["radius", "/ˈreɪdiəs/", "bán kính"], ["perpendicular", "/ˌpɜːpənˈdɪkjələ(r)/", "vuông góc"]],
+      tu: [["centripetal acceleration", "/ˌsentrɪˈpiːtl əkˌseləˈreɪʃn/", "gia tốc hướng tâm"], ["angular speed", "/ˈæŋɡjələ spiːd/", "tốc độ góc"], ["magnitude", "/ˈmæɡnɪtjuːd/", "độ lớn"], ["perpendicular", "/ˌpɜːpənˈdɪkjələ(r)/", "vuông góc"]],
       meo: "Theo PowerPoint của thầy, “II. Gia tốc hướng tâm là gì?” và Phiếu học tập số 2 (khái niệm, phương, chiều, độ lớn). Công thức trong PowerPoint bị mất khi đọc → viết lại theo SGK KNTT: a_ht = v²/r = ω²r. Nhắc lại liên hệ v = ωr, ω = 2π/T của Bài 31."
     },
 
@@ -313,7 +431,7 @@ window.BAI_GIANG = {
     /* ===== 10. Công thức lực hướng tâm ===== */
     {
       phut: 5,
-      hd: { vi: "Tiết 1 · III. Độ lớn lực hướng tâm", en: "Period 1 · III. The size of the centripetal force" },
+      hd: { vi: "Tiết 1 · III. Độ lớn lực hướng tâm", en: "Period 1 · III. The magnitude of the centripetal force" },
       tieu: { vi: "Phiếu học tập 3: Công thức lực hướng tâm", en: "Worksheet 3: The formula for centripetal force" },
       khoi: [
         { p: { vi: "Câu 1: Từ định luật II Newton (F = m·a) và biểu thức gia tốc hướng tâm, viết biểu thức lực hướng tâm.", en: "Question 1: Use Newton's second law (F = m·a) and the formula for centripetal acceleration. Write the formula for centripetal force." } },
@@ -355,7 +473,7 @@ window.BAI_GIANG = {
     /* ===== 11. Con lắc nón ===== */
     {
       phut: 5,
-      hd: { vi: "Tiết 2 · III. Độ lớn lực hướng tâm", en: "Period 2 · III. The size of the centripetal force" },
+      hd: { vi: "Tiết 2 · III. Độ lớn lực hướng tâm", en: "Period 2 · III. The magnitude of the centripetal force" },
       tieu: { vi: "Phiếu học tập 3, câu 2: Hợp lực đóng vai trò lực hướng tâm", en: "Worksheet 3, Question 2: A resultant force as the centripetal force" },
       khoi: [
         { cot: [
@@ -383,7 +501,59 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Phiếu học tập 3, câu 2: Vẽ hợp lực của lực căng dây và trọng lực, từ đó xác định lực hướng tâm trong Hình 32.4”. Hình vẽ lại dạng con lắc nón (thầy/cô đối chiếu Hình 32.4 SGK). Ví dụ số do giáo viên thêm: 0,2·9,8·tan 30° = 1,1316 N ≈ 1,13 N."
     },
 
-    /* ===== 12. Ví dụ lực hướng tâm ===== */
+    /* ===== 12. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      them: true, phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Lực hướng tâm là hợp lực: mô phỏng đu quay và video thật", en: "Centripetal force is a resultant force: a carousel simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Mô hình đu quay dây văng – lực hướng tâm (Walter Fendt)", en: "Model of a carousel – centripetal force (Walter Fendt)" },
+              url: "https://www.walter-fendt.de/html5/phen/carousel_en.htm",
+              nguon: "walter-fendt.de – Walter Fendt, miễn phí", kiem: "13/12/2026: WebFetch mở được, tiêu đề “Model of a Carousel (Centripetal Force)”; hiển thị trọng lực, lực căng dây và hợp lực (lực hướng tâm)",
+              ds: [
+                { vi: "Chọn hiển thị lực (force vectors), bấm Pause: trọng lực màu đen, lực căng dây màu xanh, hợp lực màu đỏ.", en: "Choose to show the force vectors and press Pause: the weight is black, the string force is blue, the net force is red." },
+                { vi: "Dự đoán: hợp lực hướng về đâu? → nằm ngang, hướng vào trục quay (giống con lắc nón slide 11).", en: "Predict: where does the net force point? → Horizontally, towards the axis (like the conical pendulum on slide 11)." },
+                { vi: "Đổi chu kì quay nhỏ hơn (quay nhanh hơn), nhấn Enter: dây lệch nhiều hơn, mũi tên hợp lực dài hơn.", en: "Make the period smaller (faster turning) and press Enter: the strings lean out more and the net force arrow gets longer." },
+                { vi: "Kết luận: lực hướng tâm không phải lực mới, đó là hợp lực của trọng lực và lực căng; F_ht = m·ω²·r tăng khi quay nhanh.", en: "Conclude: the centripetal force is not a new force; it is the resultant of the weight and the tension; F_ht = m·ω²·r grows when it turns faster." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Quay nút cao su bằng sợi dây (thomaspalmerphysics)", en: "A stopper whirled on a string (thomaspalmerphysics)" },
+              yt: "amVeCB7sJQI",
+              nguon: "YouTube – kênh thomaspalmerphysics, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Demonstration of Centripetal Force - Stopper on a String - Algebra Based Physics”, tác giả thomaspalmerphysics",
+              ds: [
+                { vi: "Hỏi trước khi xem: lực nào giữ nút cao su chuyển động tròn? (lực căng dây, hướng vào tâm).", en: "Ask before watching: which force keeps the stopper moving in a circle? (the tension, towards the centre)." },
+                { vi: "Quan sát: muốn nút quay nhanh hơn trên cùng bán kính thì dây phải kéo mạnh hơn (F_ht = m·v²/r).", en: "Observe: to turn the stopper faster on the same radius, the string must pull harder (F_ht = m·v²/r)." },
+                { vi: "So sánh với Phiếu học tập 1 (quay cục tẩy) và trả lời: buông dây thì nút bay theo hướng nào?", en: "Compare with Worksheet 1 (the eraser) and answer: if you let go, which way does the stopper fly?" }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's check our ideas with a simulation and a real video.", "Hãy kiểm chứng điều đã học bằng một mô phỏng và một video thật."],
+        ["In the carousel, each seat feels two forces: its weight and the tension in the string.", "Trên đu quay, mỗi ghế chịu hai lực: trọng lực và lực căng dây."],
+        ["The red arrow is their resultant. It is horizontal and points to the axis. This is the centripetal force.", "Mũi tên đỏ là hợp lực của chúng. Nó nằm ngang, hướng vào trục quay. Đó là lực hướng tâm."],
+        ["In the video, the string pulls the stopper towards the centre. Faster turning needs a bigger pull.", "Trong video, dây kéo nút cao su về phía tâm. Quay nhanh hơn cần lực kéo lớn hơn."]
+      ],
+      hoiGV: [
+        ["What colour is the net force, and where does it point?", "Hợp lực có màu gì, hướng về đâu?", "Red; horizontal, towards the axis (màu đỏ; nằm ngang, hướng vào trục quay)."],
+        ["What happens to the strings when the carousel turns faster? Why?", "Khi đu quay quay nhanh hơn, dây thay đổi thế nào? Vì sao?", "They lean out more; a bigger centripetal force is needed, F_ht = mg·tan α (dây lệch nhiều hơn vì cần lực hướng tâm lớn hơn)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Look at the red arrow. Tell your partner where it points.", "Nhìn mũi tên đỏ. Nói với bạn bên cạnh nó hướng về đâu."]
+      ],
+      tu: [["carousel", "/ˌkærəˈsel/", "đu quay"], ["net force", "/net fɔːs/", "hợp lực"], ["stopper", "/ˈstɒpə(r)/", "nút cao su"], ["axis", "/ˈæksɪs/", "trục quay"]],
+      meo: "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực hướng tâm là hợp lực (Phụ lục I: định nghĩa, đặc điểm lực hướng tâm; nhận diện lực hướng tâm khi vật quay tròn; tác phong khoa học khi xử lí số liệu mô phỏng). Mô hình đu quay Walter Fendt chỉ mở tab mới; nhập số vào ô rồi nhấn Enter. Video mở ngay trên slide. Không có mạng: dùng hình con lắc nón slide 11 và hoạt động quay cục tẩy slide 5. Nếu thiếu giờ, chỉ chạy mô phỏng 3 phút."
+    },
+
+    /* ===== 13. Ví dụ lực hướng tâm ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 2 · IV. Lực hướng tâm trong thực tế", en: "Period 2 · IV. Centripetal force in real life" },
@@ -416,7 +586,7 @@ window.BAI_GIANG = {
       meo: "Tổng hợp theo SGK KNTT và trang bài học vl10-b32 (quay vật bằng dây, xe vào cua, vệ tinh, cầu vồng lên, đường nghiêng). Phụ lục I yêu cầu “nhận diện được lực hướng tâm trong các ví dụ thực tế” – cho học sinh tự điền cột phải trước khi hiện đáp án."
     },
 
-    /* ===== 13. Phiếu học tập 4: xe vào cua ===== */
+    /* ===== 14. Phiếu học tập 4: xe vào cua ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · IV. Lực hướng tâm trong thực tế", en: "Period 2 · IV. Centripetal force in real life" },
@@ -448,7 +618,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Phiếu học tập 4” (a. phân tích lực; b. lực ma sát nghỉ đóng vai trò lực hướng tâm; c. tài xế cần giảm tốc độ) và slide “Hình ảnh tai nạn khi xe đi với tốc độ cao ở những đoạn đường vòng” (không đưa ảnh tai nạn lên trang; thầy/cô có thể kể một tin thời sự địa phương). Điều kiện v ≤ √(μgr) theo trang bài học vl10-b32."
     },
 
-    /* ===== 14. Ví dụ ô tô vào cua ===== */
+    /* ===== 15. Ví dụ ô tô vào cua ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · IV. Lực hướng tâm trong thực tế", en: "Period 2 · IV. Centripetal force in real life" },
@@ -477,14 +647,14 @@ window.BAI_GIANG = {
       meo: "Ví dụ lấy từ trang bài học vl10-b32 (Ví dụ 2), phục vụ yêu cầu “phân tích bài toán thực tế nâng cao như xe vào cua” của Phụ lục I. Đã tính lại: √250 = 15,811 m/s = 56,92 km/h; √125 = 11,180 m/s = 40,25 km/h."
     },
 
-    /* ===== 15. Nghiêng xe, đường nghiêng ===== */
+    /* ===== 16. Nghiêng xe, đường nghiêng ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 2 · IV. Lực hướng tâm trong thực tế", en: "Period 2 · IV. Centripetal force in real life" },
       tieu: { vi: "Vì sao tay đua nghiêng xe? Vì sao mặt đường ở khúc cua làm nghiêng?", en: "Why do racers lean? Why are bends banked?" },
       khoi: [
         { ds: [
-          { vi: "**Tay đua nghiêng xe về phía tâm khúc cua**: khi đó hợp lực của phản lực, ma sát và trọng lực tạo được lực hướng tâm đủ lớn, xe qua cua an toàn, không bị lật ra ngoài.", en: "**Racers lean towards the centre of the bend**: then the normal force, friction and weight together give a big enough centripetal force, and the bike goes round safely without tipping outwards." },
+          { vi: "**Tay đua nghiêng xe về phía tâm khúc cua**: lực ma sát nghỉ của mặt đường hướng vào tâm, đóng vai trò lực hướng tâm; nghiêng xe giúp xe giữ thăng bằng, qua cua an toàn, không bị lật ra ngoài.", en: "**Racers lean towards the centre of the bend**: static friction from the road points to the centre and does the job of the centripetal force; leaning keeps the bike balanced, so it goes round safely without tipping outwards." },
           { vi: "**Người và xe đều nghiêng vào trong** lòng khúc cua vì cùng cần lực hướng tâm hướng vào trong.", en: "**The rider and the bike both lean inwards**, because both need a centripetal force towards the inside of the bend." },
           { vi: "**Mặt đường nghiêng về phía tâm** (đường đua, đường cao tốc, đường sắt): hợp lực P⃗ + N⃗ nằm ngang, hướng vào tâm. Không cần ma sát khi **tan α = v² / (g·r)**.", en: "**Banked roads** (race tracks, motorways, railways): P⃗ + N⃗ is horizontal and points to the centre. No friction is needed when **tan α = v² / (g·r)**." },
           { vi: "Ví dụ: cua r = 200 m, thiết kế cho v = 72 km/h = 20 m/s, g = 9,8 m/s² → tan α = 400 / 1 960 ≈ 0,204 → α ≈ 11,5°.", en: "Example: a bend with r = 200 m, designed for v = 72 km/h = 20 m/s, g = 9.8 m/s² → tan α = 400 ÷ 1 960 ≈ 0.204 → α ≈ 11.5°." }
@@ -506,7 +676,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Vì sao các tay đua xe khi đi qua đoạn đường vòng cung luôn nghiêng xe và nghiêng về phía nào?” (đáp án: nghiêng về phía tâm cong) và “Tại sao khi vào khúc cua cả xe và người đều phải nghiêng về phía trong lòng khúc cua?”. Công thức tan α = v²/(gr) theo trang bài học vl10-b32; ví dụ số do giáo viên thêm, đã tính lại: arctan(0,2041) = 11,53°."
     },
 
-    /* ===== 16. Cầu vồng lên ===== */
+    /* ===== 17. Cầu vồng lên ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · IV. Lực hướng tâm trong thực tế", en: "Period 2 · IV. Centripetal force in real life" },
@@ -534,7 +704,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, câu hỏi “Tại sao nhiều cây cầu được thiết kế cong dần lên ở điểm giữa cầu?”. Ví dụ số và hình lấy từ trang bài học vl10-b32 (Ví dụ 3), đã tính lại: N = 1200·(10 − 2) = 9 600 N; √500 = 22,36 m/s = 80,5 km/h. Có thể nói thêm: cầu vồng còn giúp thoát nước và cho tàu thuyền qua lại."
     },
 
-    /* ===== 17. Năng lực số: bảng tính ===== */
+    /* ===== 18. Năng lực số: bảng tính ===== */
     {
       phut: 4,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -574,7 +744,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1b: sắp xếp dữ liệu lực hướng tâm theo tốc độ và bán kính; 5.2.NC1b: công cụ số phân tích xe vào cua; 2.2.NC1a: chia sẻ infographic về an toàn ở đường cong). Không có máy tính: học sinh tính 5 hàng bằng máy tính cầm tay, vẽ đồ thị trên giấy. Trên lớp làm mẫu 4 phút; infographic giao nhóm làm ở nhà. Máy cài tiếng Việt dùng dấu ; trong công thức bảng tính. Đã tính lại: 1000·v²/r cho 5 hàng."
     },
 
-    /* ===== 18. AI: xe tự hành vào cua ===== */
+    /* ===== 19. AI: xe tự hành vào cua ===== */
     {
       phut: 4,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -617,7 +787,7 @@ window.BAI_GIANG = {
       meo: "Theo mục tiêu tích hợp AI (AI phân tích rủi ro, điều khiển lực hướng tâm cho phương tiện thông minh ở khúc cua) và khung 3439: NLd (kiểm thử, điều chỉnh tham số v, r trong hệ thống mô phỏng – bảng kiểm thử), NLb (quy tắc an toàn, trách nhiệm của con người). Câu trả lời “AI” là mẫu do giáo viên soạn có cài lỗi – không cần mạng. Hệ số an toàn 0,8 là giả thiết minh hoạ. Đã tính lại: 0,8·15,81 = 12,65 m/s = 45,5 km/h; 0,8·11,18 = 8,94 m/s = 32,2 km/h; √(0,5·10·100) = 22,36 m/s."
     },
 
-    /* ===== 19. Hộp quà bí mật ===== */
+    /* ===== 20. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -659,7 +829,7 @@ window.BAI_GIANG = {
       meo: "Hộp 1, 2 và hộp 5 lấy từ câu tự kiểm tra và ví dụ của trang bài học vl10-b32; hộp 8 theo Phiếu học tập 1 của PowerPoint. Đã tính lại mọi đáp số: a = (4π)²·0,5 = 78,96 m/s², T = 0,2·78,96 = 15,79 N; √(0,4·10·100) = 20 m/s. Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
     },
 
-    /* ===== 20. Vận dụng ===== */
+    /* ===== 21. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
@@ -688,7 +858,7 @@ window.BAI_GIANG = {
       meo: "Theo Phụ lục I: “phân tích bài toán thực tế nâng cao như xe vào cua, hiện tượng li tâm” và “thảo luận, đề xuất giải pháp an toàn cho phương tiện tại các đoạn đường cong”; phẩm chất trách nhiệm khi tham gia giao thông. Máy giặt theo trang bài học vl10-b32; số liệu 1 200 vòng/phút là minh hoạ, đã tính lại: ω = 125,66 rad/s; a = 3 948 m/s² ≈ 403g."
     },
 
-    /* ===== 21. Củng cố: ghép thẻ ===== */
+    /* ===== 22. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -755,7 +925,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Với câu sai, yêu cầu học sinh sửa thành câu đúng bằng tiếng Anh để được cộng điểm."
     },
 
-    /* ===== 23. Ghi nhớ và nhiệm vụ về nhà ===== */
+    /* ===== 24. Ghi nhớ và nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -769,7 +939,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành bảng tính và infographic “Qua cua an toàn”, đăng lên nhóm lớp (slide 17).", en: "Finish your spreadsheet and the infographic “Safe on bends”, and post it on the class group (slide 17)." },
+          { vi: "Hoàn thành bảng tính và infographic “Qua cua an toàn”, đăng lên nhóm lớp (slide 18).", en: "Finish your spreadsheet and the infographic “Safe on bends”, and post it on the class group (slide 18)." },
           { vi: "Vật 0,5 kg chuyển động tròn đều trên quỹ đạo bán kính 0,8 m với tốc độ 2 m/s. Tính gia tốc hướng tâm và lực hướng tâm. (Đáp số: 5 m/s²; 2,5 N)", en: "A 0.5 kg object moves in a circle of radius 0.8 m at 2 m/s. Find the centripetal acceleration and force. (Answers: 5 m/s²; 2.5 N)" },
           { vi: "Tính gia tốc hướng tâm của đầu kim giờ dài 6 cm. (Đáp số: ≈ 1,27·10⁻⁹ m/s²)", en: "Find the centripetal acceleration of the tip of a 6 cm hour hand. (Answer: ≈ 1.27 × 10⁻⁹ m/s²)" },
           { vi: "Đọc trước Bài 33. Biến dạng của vật rắn.", en: "Read Lesson 33. Deformation of solids." }

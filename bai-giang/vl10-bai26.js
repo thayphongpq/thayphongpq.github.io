@@ -19,12 +19,119 @@
    Thầy/cô nên kiểm tra lại:
    - Tiến trình, hoạt động khởi động và bài tập: do chưa đọc được PowerPoint Bài 26 nên khởi động (ô chữ ôn Bài 25,
      tình huống tàu lượn) và các ví dụ là do người soạn chọn; nếu PowerPoint có hoạt động riêng, thay vào slide 4–5.
-   - Bảng số liệu thí nghiệm xe lăn – cổng quang (slide 14–15) là SỐ LIỆU MINH HOẠ (đã tính lại), không phải số đo thật.
-   - Tên mục I–IV theo trang bài học của trang web; số thứ tự hình/mục trong SGK có thể khác. */
+   - Bảng số liệu thí nghiệm xe lăn – cổng quang (slide 15–16) là SỐ LIỆU MINH HOẠ (đã tính lại), không phải số đo thật.
+   - Tên mục I–IV theo trang bài học của trang web; số thứ tự hình/mục trong SGK có thể khác.
+   Rà soát 13/12/2026: tính lại mọi phép tính; sửa bảng xe lăn hàng h = 0,30 m (0,02/0,0086 = 2,326 → v = 2,33 m/s,
+   W_đ = 1,357 J, tỉ số 92,3%; trước ghi 2,32 m/s, 1,346 J, 91,5%); thay 2 hình dùng chung bằng bản sao song ngữ
+   vl10-bai26/con-lac.svg, vat-roi-nang-luong.svg (chỉ có tiếng Việt, chỉ số dưới bằng tspan, chữ đè đường mốc); thêm hình
+   con-lac-do-cao.svg (slide 12, h = l(1 − cos α)) và ma-sat-may-cong.svg (slide 13); thêm slide 14 thí nghiệm (PhET
+   Pendulum Lab màn hình Energy + video con lắc quả bowling của Sprott, phần thêm), đánh số lại slide 15–24 và các chỗ
+   nhắc số slide; thêm khbd (7 hoạt động), lenh cho slide 3, 19.
+   Thầy xem lại: PowerPoint Bài 26 vẫn chưa đối chiếu được (tệp quá lớn); kí hiệu bài này W_đ, W_t / E_k, E_p, còn Bài 25
+   dùng Wđ, Wt / KE, PE – có thể thống nhất. */
 window.BAI_GIANG = {
   ma: "vl10-bai26",
   tomTat: "../#/bai/bai-26-co-nang-va-dinh-luat-bao-toan-co-nang",
   tieuDe: { vi: "Bài 26. Cơ năng và định luật bảo toàn cơ năng", en: "Lesson 26. Mechanical energy and the law of conservation of mechanical energy" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai26.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 25 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, máy chiếu (hoặc TV), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video.", en: "Computer, projector (or TV), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
+        { vi: "Con lắc đơn: quả nặng 0,5–1 kg, dây 0,5–1 m, giá treo; thước đo độ cao.", en: "A simple pendulum: a 0.5–1 kg bob, a 0.5–1 m string, a stand; a ruler to measure height." },
+        { vi: "Bộ thí nghiệm xe lăn – máng nghiêng – cổng quang – đồng hồ đo thời gian hiện số (nếu trường có), tấm chắn rộng 2,0 cm.", en: "A cart, an inclined track, a light gate and a digital timer (if the school has them), a 2.0 cm card." },
+        { vi: "Phiếu học tập (bảng chuyển hoá năng lượng, bảng số liệu); thẻ Đúng/Sai; mẫu báo cáo nhóm trên Google Docs/Padlet.", en: "Worksheets (energy-change table, data table); TRUE/FALSE cards; a group report template in Google Docs or Padlet." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "Ôn Bài 25 (động năng, thế năng, công của trọng lực); mỗi nhóm một điện thoại có bảng tính; vật liệu dự án “Xe thế năng” (giao trước).", en: "Review Lesson 25 (KE, PE, work done by gravity); one phone with a spreadsheet per group; materials for the gravity-powered car project (given earlier)." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, ô chữ ôn Bài 25 và tình huống tàu lượn", en: "Warm-up: objectives, crossword and the roller coaster" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Ôn động năng, thế năng (Bài 25); tạo hứng thú; nêu vấn đề: vì sao dốc đầu tiên của tàu lượn cao nhất.", en: "Review KE and PE (Lesson 25); get interested; raise the question: why is the first hill of a roller coaster the highest?" },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; ô chữ 6 hàng, từ khoá ENERGY; tình huống tàu lượn và câu hỏi dự đoán.", en: "Objectives, digital skills and AI; a 6-row crossword with the keyword ENERGY; the roller coaster situation and a prediction question." },
+        sanPham: { vi: "Các từ trong ô chữ, từ khoá ENERGY; dự đoán ban đầu của học sinh (chưa chốt).", en: "The crossword answers and the keyword ENERGY; students' first predictions (not yet confirmed)." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu (slide 1–3, 4 phút); chia 4 đội chơi ô chữ (slide 4, 5 phút): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm; chiếu tình huống tàu lượn (slide 5).",
+          thucHien: "Các đội chọn hàng, nghe gợi ý, đánh vần từ; thảo luận cặp 1 phút về tàu lượn, chọn đáp án dự đoán.",
+          baoCao: "Đội đúng đánh vần từ; 2–3 học sinh nêu dự đoán “tàu lên được cao bao nhiêu nếu không có ma sát”.",
+          ketLuan: "GV chốt từ khoá ENERGY, chưa chốt dự đoán: “Cuối bài ta sẽ kiểm tra” (quay lại ở slide 20)."
+        } },
+      { ten: { vi: "Hình thành kiến thức I, II: Chuyển hoá động năng – thế năng; cơ năng", en: "I–II. Energy changes and mechanical energy" }, slide: [6, 8], tiet: 1,
+        mucTieu: { vi: "Phân tích sự chuyển hoá qua lại giữa động năng và thế năng (con lắc, vật ném lên, vật trượt trên máng, vật rơi); phát biểu định nghĩa cơ năng, viết W = ½mv² + mgh.", en: "Analyse how KE and PE change into each other (pendulum, thrown object, curved track, free fall); define mechanical energy, W = ½mv² + mgh." },
+        noiDung: { vi: "Thí nghiệm con lắc đơn và hình cột năng lượng tại A, O, B; bảng chuyển hoá cho 3 chuyển động; định nghĩa, biểu thức cơ năng, sự phụ thuộc vào mốc.", en: "The pendulum demo and the energy bars at A, O, B; the energy-change table for 3 motions; the definition and formula of mechanical energy; the reference level." },
+        sanPham: { vi: "Bảng chuyển hoá năng lượng hoàn chỉnh; câu trả lời câu hỏi nhanh; W = 20 J (vật 0,2 kg).", en: "The completed energy-change table; quick-question answers; W = 20 J (the 0.2 kg object)." },
+        toChuc: {
+          chuyenGiao: "GV làm thí nghiệm con lắc thật, yêu cầu học sinh chỉ chỗ quả nặng nhanh nhất (slide 6); giao cặp điền bảng chuyển hoá (slide 7); giảng định nghĩa cơ năng, giao câu hỏi nhanh (slide 8).",
+          thucHien: "Học sinh quan sát con lắc, mô tả bằng câu tiếng Anh ngắn (“From A to O, PE changes into KE”); điền bảng; tính cơ năng vật 0,2 kg.",
+          baoCao: "Học sinh trình bày từng dòng bảng; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: độ cao giảm thì thế năng giảm, động năng tăng và ngược lại; cơ năng W = W_đ + W_t, đơn vị J, giá trị phụ thuộc mốc thế năng."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Định luật bảo toàn cơ năng và ví dụ 1", en: "III. The law of conservation of mechanical energy, Example 1" }, slide: [9, 11], tiet: 1,
+        mucTieu: { vi: "Thiết lập và phát biểu định luật bảo toàn cơ năng; nêu điều kiện áp dụng, hệ quả ΔW_đ = −ΔW_t; giải bài toán vật rơi tự do.", en: "Derive and state the law; give its condition and the result ΔKE = −ΔPE; solve a free-fall problem." },
+        noiDung: { vi: "Suy luận từ công của trọng lực và định lí động năng; phát biểu định luật, hệ quả v = √(2g(h₀ − h)); Ví dụ 1: vật 2 kg rơi từ 20 m.", en: "Deriving the law from the work done by gravity and the work–energy theorem; the law and v = √(2g(h₀ − h)); Example 1: a 2 kg object falls 20 m." },
+        sanPham: { vi: "Biểu thức ½mv₁² + mgh₁ = ½mv₂² + mgh₂ trong vở; lời giải Ví dụ 1: 400 J; 20 m/s; 10 m.", en: "The expression ½mv₁² + mgh₁ = ½mv₂² + mgh₂ in notebooks; Example 1 answers: 400 J; 20 m/s; 10 m." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn học sinh viết hai biểu thức của A_P rồi so sánh (slide 9); chiếu phát biểu định luật, hỏi điều kiện áp dụng (slide 10); giao Ví dụ 1 cá nhân (slide 11).",
+          thucHien: "Học sinh suy luận theo gợi ý; cả lớp đọc to định luật; giải Ví dụ 1 vào vở, đối chiếu với biểu đồ cột năng lượng.",
+          baoCao: "Một học sinh lên bảng trình bày suy luận; một học sinh giải Ví dụ 1; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt định luật: chỉ chịu tác dụng của trọng lực (hoặc lực khác không sinh công) thì W = hằng số; tốc độ không phụ thuộc khối lượng và hình dạng đường đi. Hết tiết 1."
+        } },
+      { ten: { vi: "Hình thành kiến thức (tiếp): ví dụ con lắc, vật ném lên; trường hợp có ma sát", en: "More examples; friction and drag" }, slide: [12, 13], tiet: 2,
+        mucTieu: { vi: "Giải bài tập bảo toàn cơ năng cho vật ném lên, con lắc; tính công của lực ma sát từ độ giảm cơ năng.", en: "Solve conservation problems for a thrown ball and a pendulum; find the work done by friction from the loss in W." },
+        noiDung: { vi: "Ví dụ 2 (ném bóng 10 m/s), Ví dụ 3 (con lắc 0,8 m, 60°, hình h = l(1 − cos α)); W₂ − W₁ = A_ms; ví dụ máng cong 1,8 m (hình cột năng lượng).", en: "Example 2 (a ball thrown at 10 m/s), Example 3 (a 0.8 m pendulum at 60°, the h = l(1 − cos α) figure); W₂ − W₁ = A_f; the 1.8 m curved track (energy bar figure)." },
+        sanPham: { vi: "h_max = 5 m; v ≈ 6,32 m/s; v ≈ 2,83 m/s; A_ms = −5,5 J; câu hỏi nhanh −36 J.", en: "h_max = 5 m; v ≈ 6.32 m/s; v ≈ 2.83 m/s; A_f = −5.5 J; quick question −36 J." },
+        toChuc: {
+          chuyenGiao: "GV giao nhóm 1, 2 làm Ví dụ 2; nhóm 3, 4 làm Ví dụ 3 (slide 12, 6 phút); giảng trường hợp có ma sát, cho học sinh xoa tay cảm nhận nhiệt, giao ví dụ máng cong (slide 13).",
+          thucHien: "Nhóm giải vào bảng phụ; dùng hình để tìm h = l(1 − cos α); cá nhân tính công ma sát.",
+          baoCao: "Đại diện nhóm trình bày; lớp nhận xét, chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt các bước giải: chọn mốc – viết cơ năng tại hai vị trí – áp dụng bảo toàn (hoặc W₂ − W₁ = A_ms khi có ma sát)."
+        } },
+      { ten: { vi: "Thí nghiệm, dự án STEM, năng lực số và tích hợp AI", en: "Experiment, STEM project, digital skills and AI" }, slide: [14, 16], tiet: 2,
+        mucTieu: { vi: "Kiểm chứng định luật bằng mô phỏng, video thật và thí nghiệm xe lăn – cổng quang; trung thực với số liệu; dựng mô hình lí tưởng trên bảng tính, viết báo cáo nhóm trực tuyến, đánh giá câu trả lời AI (3.1.NC1a, 5.3.NC1a, 2.4.NC1a, NLc, NLd).", en: "Test the law with a simulation, a real video and a cart experiment; be honest with data; build an ideal model in a spreadsheet, write an online group report, judge an AI answer." },
+        noiDung: { vi: "PhET Pendulum Lab (màn hình Energy, thay tham số, bật ma sát); video con lắc quả bowling; bảng số liệu xe lăn (tỉ số W_đ/W_t ≈ 92%); dự án “Xe thế năng”; bảng tính =SQRT(B2^2+2*9.8*A2); câu trả lời AI cài 2 lỗi.", en: "PhET Pendulum Lab (Energy screen, change parameters, add friction); the bowling ball video; the cart data (KE/PE ≈ 92%); the gravity-powered car project; =SQRT(B2^2+2*9.8*A2); an AI answer with 2 mistakes." },
+        sanPham: { vi: "Dự đoán và kết luận trong vở; bảng số liệu và nhận xét sai số; bảng tính mô hình lí tưởng; chỉ ra 2 lỗi của AI; kế hoạch dự án “Xe thế năng”.", en: "Predictions and conclusions; a data table with comments on errors; the ideal-model spreadsheet; the 2 AI mistakes; a plan for the gravity-powered car." },
+        toChuc: {
+          chuyenGiao: "GV yêu cầu dự đoán trước khi chạy mô phỏng và xem video (slide 14, phần thêm, 7 phút); làm thí nghiệm xe lăn hoặc dùng bảng số liệu mẫu (slide 15); giao nhóm dựng bảng tính, tìm lỗi AI và phân công báo cáo (slide 16).",
+          thucHien: "Học sinh ghi dự đoán, quan sát cột năng lượng, thay một tham số mỗi lần; nhóm đo/tính v = d/Δt, W_đ, W_t, tỉ số; nhập công thức bảng tính; thảo luận câu trả lời AI.",
+          baoCao: "Nhóm đọc tỉ số W_đ/W_t và giải thích phần hao hụt; chỉ ra lời khuyên “sửa số liệu” là không trung thực, tốc độ không phụ thuộc khối lượng.",
+          ketLuan: "GV chốt: mô hình lí tưởng cho W không đổi, thực tế có ma sát nên W_đ < W_t một chút; luôn ghi số liệu thật; dự án “Xe thế năng” và báo cáo số giao nhóm 1–2 tuần."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [17, 19], tiet: 2,
+        mucTieu: { vi: "Vận dụng định luật bảo toàn cơ năng cho vật rơi, vật ném; phân tích bài toán va chạm theo bảo toàn năng lượng (nâng cao).", en: "Use conservation of mechanical energy for falling and thrown objects; analyse an impact with energy (challenge)." },
+        noiDung: { vi: "Bài 1–3 (45 m; 8 m/s; 30 m); trò chơi hộp quà may mắn; bài nâng cao quả bóng nảy (phần thêm).", en: "Problems 1–3 (45 m; 8 m/s; 30 m); the lucky-box game; the bouncing-ball challenge (extra)." },
+        sanPham: { vi: "Lời giải 30 m/s; 3,2 m; 10 m, 20 m/s; điểm các đội; bài nâng cao 6 m/s, 5 m/s, ≈ 30,6%.", en: "Answers 30 m/s; 3.2 m; 10 m, 20 m/s; team scores; challenge 6 m/s, 5 m/s, ≈ 30.6%." },
+        toChuc: {
+          chuyenGiao: "GV giao bài 1–3 theo cặp (slide 17, 6 phút); tổ chức trò chơi hộp quà (slide 18); giao bài nâng cao cho học sinh khá giỏi (slide 19, có thể về nhà).",
+          thucHien: "Học sinh giải vào vở; các đội chọn hộp, trả lời trong 20 giây.",
+          baoCao: "Học sinh lên bảng trình bày; đội trả lời tiếng Anh được thưởng điểm.",
+          ketLuan: "GV sửa lỗi thường gặp: quên chọn mốc, nhầm h là độ cao còn lại với quãng đường đã rơi."
+        } },
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [20, 20], tiet: 2,
+        mucTieu: { vi: "Liên hệ định luật với tàu lượn, bập bênh, xích đu, con lắc quả cầu nặng, thuỷ điện; trả lời câu hỏi khởi động.", en: "Link the law to roller coasters, seesaws, swings, the heavy-ball pendulum and hydropower; answer the warm-up question." },
+        noiDung: { vi: "Các ví dụ thực tế; câu hỏi “vì sao dốc thứ hai thấp hơn dốc đầu”.", en: "Real-life examples; the question “why is the second hill lower?”." },
+        sanPham: { vi: "Câu trả lời: ma sát, lực cản làm cơ năng giảm.", en: "The answer: friction and drag reduce the mechanical energy." },
+        toChuc: {
+          chuyenGiao: "GV quay lại tình huống tàu lượn ở slide 5, yêu cầu học sinh giải thích bằng định luật.",
+          thucHien: "Học sinh thảo luận cặp 1 phút, chọn đáp án.",
+          baoCao: "2–3 học sinh trả lời bằng câu tiếng Anh ngắn.",
+          ketLuan: "GV chốt và so sánh với dự đoán đầu giờ."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [21, 24], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức, thuật ngữ Anh – Việt; kiểm tra nhanh; giao nhiệm vụ về nhà.", en: "Sum up knowledge and English terms; quick check; give homework." },
+        noiDung: { vi: "Trò chơi ghép thẻ, Đúng/Sai (phần thêm); phần Ghi nhớ; bài về nhà con lắc 1 m; chuẩn bị Bài 27.", en: "Match the cards, true or false (extra); the Remember box; the 1 m pendulum homework; prepare Lesson 27." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà (bảng tính, báo cáo nhóm, dự án “Xe thế năng”, bài con lắc ≈ 3,16 m/s).", en: "Game results; homework written down (spreadsheet, group report, gravity-powered car, pendulum ≈ 3.16 m/s)." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 21), đúng/sai nếu còn giờ (slide 22), chiếu tổng kết (slide 23).",
+          thucHien: "Đội cử bạn lên ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ Đúng/Sai trong 15 giây.",
+          baoCao: "Đội nhanh, đúng được khen; học sinh sửa câu sai thành câu đúng.",
+          ketLuan: "GV tổng kết W = ½mv² + mgh, điều kiện bảo toàn, trường hợp có ma sát; giao bài, dặn đọc Bài 27; chào lớp (slide 24)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -46,7 +153,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["mechanical energy", "/mɪˈkænɪkl ˈenədʒi/", "cơ năng"], ["conservation", "/ˌkɒnsəˈveɪʃn/", "sự bảo toàn"], ["law", "/lɔː/", "định luật"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 25). Tiết 1: khởi động, I. Sự chuyển hoá động năng – thế năng, II. Cơ năng, III. Định luật bảo toàn cơ năng, ví dụ 1 (slide 1–11). Tiết 2: ví dụ 2–3, IV. Trường hợp có ma sát, thí nghiệm/dự án STEM, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố (slide 12–22). Nếu thiếu giờ: dự án “Xe thế năng” và báo cáo số (slide 14–15) giao nhóm làm ở nhà; slide 18 và 21 là phần thêm. Chưa đọc được PowerPoint Bài 26 của thầy (tệp quá lớn) nên tiến trình theo SGK và phụ lục."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 25). Tiết 1: khởi động, I. Sự chuyển hoá động năng – thế năng, II. Cơ năng, III. Định luật bảo toàn cơ năng, ví dụ 1 (slide 1–11). Tiết 2: ví dụ 2–3, IV. Trường hợp có ma sát, góc thí nghiệm (mô phỏng PhET, video thật), thí nghiệm/dự án STEM, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố (slide 12–23). Nếu thiếu giờ: dự án “Xe thế năng” và báo cáo số (slide 15–16) giao nhóm làm ở nhà; slide 14, 19 và 22 là phần thêm. Chưa đọc được PowerPoint Bài 26 của thầy (tệp quá lớn) nên tiến trình theo SGK và phụ lục."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -96,8 +203,9 @@ window.BAI_GIANG = {
         ["An ideal model has no friction. The real world has friction. We compare them.", "Mô hình lí tưởng không có ma sát. Thực tế có ma sát. Chúng ta so sánh hai cái."]
       ],
       hoiGV: [["Have you ever written a report together online?", "Em đã từng cùng nhóm viết báo cáo trực tuyến chưa?", "Yes/No – Google Docs, Padlet (Google Tài liệu, Padlet)."]],
+      lenh: [["Read the codes. Which activity is a group report?", "Đọc các mã. Hoạt động nào là báo cáo nhóm?"]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["parameter", "/pəˈræmɪtə(r)/", "tham số"], ["ideal model", "/aɪˈdiːəl ˈmɒdl/", "mô hình lí tưởng"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, 5.3.NC1a, 2.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLd, NLc). Thực hiện ở slide 14 (thí nghiệm, dự án STEM) và slide 15 (bảng tính, mô hình lí tưởng, kiểm chứng AI)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, 5.3.NC1a, 2.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLd, NLc). Thực hiện ở slide 14 (mô phỏng điều chỉnh tham số), slide 15 (thí nghiệm, dự án STEM) và slide 16 (bảng tính, mô hình lí tưởng, kiểm chứng AI)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -167,7 +275,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh trong một phút."]],
       tu: [["hill", "/hɪl/", "dốc, đồi"], ["engine", "/ˈendʒɪn/", "động cơ"], ["predict", "/prɪˈdɪkt/", "dự đoán"]],
-      meo: "Tình huống tàu lượn siêu tốc theo phẩm chất “hứng thú học tập” của Phụ lục I (liên hệ bập bênh, tàu lượn). Chưa đối chiếu được với PowerPoint của thầy. Không chốt đáp án ngay; quay lại ở slide 19 (vận dụng)."
+      meo: "Tình huống tàu lượn siêu tốc theo phẩm chất “hứng thú học tập” của Phụ lục I (liên hệ bập bênh, tàu lượn). Chưa đối chiếu được với PowerPoint của thầy. Không chốt đáp án ngay; quay lại ở slide 20 (vận dụng)."
     },
 
     /* ===== 6. I.1 Con lắc ===== */
@@ -177,7 +285,7 @@ window.BAI_GIANG = {
       tieu: { vi: "1. Chuyển động của con lắc đơn", en: "1. The motion of a simple pendulum" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b26-con-lac.svg", w: 520, h: 480, alt: "Con lắc đơn: thả từ A, qua vị trí thấp nhất O, lên tới B cùng độ cao với A; cột động năng và thế năng tại A, O, B",
+          [ { hinh: "vl10-bai26/con-lac.svg", w: 520, h: 492, alt: "Con lắc đơn: thả từ A, qua vị trí thấp nhất O, lên tới B cùng độ cao với A; cột động năng và thế năng tại A, O, B",
               chu: { vi: "Mốc thế năng tại vị trí thấp nhất O.", en: "The reference level is at the lowest point O." } } ],
           [ { ds: [
               { vi: "**A → O:** độ cao giảm, tốc độ tăng: thế năng chuyển hoá thành động năng. Tại O: W_đ lớn nhất, W_t = 0.", en: "**A → O:** the height goes down, the speed goes up: potential energy changes into kinetic energy. At O: E_k is the largest, E_p = 0." },
@@ -301,7 +409,7 @@ window.BAI_GIANG = {
           { vi: "Định lí động năng: công đó bằng độ tăng động năng: **A_P = ½mv₂² − ½mv₁²**", en: "The work–energy theorem: this work equals the gain in kinetic energy: **A_P = ½mv₂² − ½mv₁²**" },
           { vi: "So sánh hai biểu thức: **½mv₁² + mgh₁ = ½mv₂² + mgh₂** → W_M = W_N.", en: "Compare them: **½mv₁² + mgh₁ = ½mv₂² + mgh₂** → W_M = W_N." }
         ], so: true },
-        { p: { vi: "→ **Độ tăng động năng = độ giảm thế năng.** Đây chính là vấn đề nghiên cứu định lượng của bài: đo ΔW_đ và ΔW_t rồi so sánh (thí nghiệm ở slide 14).", en: "→ **Gain in kinetic energy = loss in potential energy.** This is our research question: measure ΔE_k and ΔE_p and compare them (experiment on slide 14)." } },
+        { p: { vi: "→ **Độ tăng động năng = độ giảm thế năng.** Đây chính là vấn đề nghiên cứu định lượng của bài: đo ΔW_đ và ΔW_t rồi so sánh (thí nghiệm ở slide 14–15).", en: "→ **Gain in kinetic energy = loss in potential energy.** This is our research question: measure ΔE_k and ΔE_p and compare them (experiments on slides 14–15)." } },
         { hoi: {
           cau: { vi: "Vật rơi tự do, thế năng giảm 50 J. Động năng của vật", en: "A falling object loses 50 J of potential energy. Its kinetic energy" },
           chon: [{ vi: "tăng 50 J", en: "goes up by 50 J" }, { vi: "giảm 50 J", en: "goes down by 50 J" }, { vi: "không đổi", en: "stays the same" }, { vi: "tăng 100 J", en: "goes up by 100 J" }],
@@ -376,7 +484,7 @@ window.BAI_GIANG = {
               { vi: "b) Chạm đất h = 0: ½mv² = 400 → v = √(2 · 400 / 2) = **20 m/s**.", en: "b) At the ground h = 0: ½mv² = 400 → v = √(2 × 400 / 2) = **20 m/s**." },
               { vi: "c) W_đ = W_t = W/2 = 200 J → mgh = 200 → **h = 200 / (2 · 10) = 10 m**; khi đó v = √200 ≈ 14,1 m/s.", en: "c) E_k = E_p = W/2 = 200 J → mgh = 200 → **h = 200 / (2 × 10) = 10 m**; then v = √200 ≈ 14.1 m/s." }
             ] } ],
-          [ { hinh: "../bai/hinh/vl10-b26-vat-roi-nang-luong.svg", w: 520, h: 440, alt: "Biểu đồ cột: vật 2 kg rơi từ 20 m, thế năng giảm, động năng tăng, cơ năng luôn 400 J",
+          [ { hinh: "vl10-bai26/vat-roi-nang-luong.svg", w: 520, h: 440, alt: "Biểu đồ cột: vật 2 kg rơi từ 20 m, thế năng giảm, động năng tăng, cơ năng luôn 400 J",
               chu: { vi: "Động năng tăng bao nhiêu, thế năng giảm bấy nhiêu; W = 400 J không đổi.", en: "E_k goes up as much as E_p goes down; W = 400 J all the time." } } ]
         ] }
       ],
@@ -411,7 +519,9 @@ window.BAI_GIANG = {
             { ds: [
               { vi: "Độ cao ban đầu so với vị trí thấp nhất: h = l(1 − cos 60°) = 0,8 · 0,5 = 0,4 m.", en: "Starting height above the lowest point: h = l(1 − cos 60°) = 0.8 × 0.5 = 0.4 m." },
               { vi: "Lực căng không sinh công → cơ năng bảo toàn: mgh = ½mv² → **v = √(2gh) = √8 ≈ 2,83 m/s**.", en: "The tension does no work → W is conserved: mgh = ½mv² → **v = √(2gh) = √8 ≈ 2.83 m/s**." }
-            ] } ]
+            ] },
+            { hinh: "vl10-bai26/con-lac-do-cao.svg", w: 560, h: 380, alt: "Con lắc dây l lệch góc α: quả nặng ở A cao hơn vị trí thấp nhất O một đoạn h = l(1 − cos α)",
+              chu: { vi: "Quả nặng thấp hơn điểm treo l·cos α lúc đầu và l ở O → h = l − l·cos α.", en: "The bob is l·cos α below the pivot at the start and l below it at O → h = l − l·cos α." } } ]
         ] }
       ],
       giang: [
@@ -434,7 +544,8 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 2 · IV. Có lực ma sát, lực cản", en: "Period 2 · IV. With friction and drag" },
       tieu: { vi: "IV. Khi có lực ma sát, lực cản", en: "IV. When there is friction or drag" },
       khoi: [
-        { ds: [
+        { cot: [
+          [ { ds: [
           { vi: "Ma sát, lực cản sinh **công âm**, biến một phần cơ năng thành **nhiệt năng** → cơ năng giảm.", en: "Friction and drag do **negative work**. They turn part of the mechanical energy into **thermal energy** → W goes down." },
           { vi: "**W₂ − W₁ = A_ms** (A_ms < 0). Độ giảm cơ năng = |A_ms| = nhiệt năng toả ra.", en: "**W₂ − W₁ = A_f** (A_f < 0). The loss in W = |A_f| = the thermal energy produced." },
           { vi: "Năng lượng không tự mất đi, chỉ chuyển từ dạng này sang dạng khác (định luật bảo toàn năng lượng).", en: "Energy is never lost; it only changes from one form to another (the law of conservation of energy)." }
@@ -443,6 +554,9 @@ window.BAI_GIANG = {
         { ds: [
           { vi: "Mốc tại chân máng: W₁ = 1 · 10 · 1,8 = 18 J. a) ½ · 1 · v² = 18 → **v = 6 m/s**.", en: "Reference at the bottom: W₁ = 1 × 10 × 1.8 = 18 J. a) ½ × 1 × v² = 18 → **v = 6 m/s**." },
           { vi: "b) W₂ = ½ · 1 · 5² = 12,5 J → **A_ms = 12,5 − 18 = −5,5 J**: 5,5 J cơ năng đã thành nhiệt năng.", en: "b) W₂ = ½ × 1 × 5² = 12.5 J → **A_f = 12.5 − 18 = −5.5 J**: 5.5 J has become thermal energy." }
+        ] } ],
+          [ { hinh: "vl10-bai26/ma-sat-may-cong.svg", w: 560, h: 360, alt: "Vật 1 kg trượt từ đỉnh máng cong cao 1,8 m: thế năng 18 J ở đỉnh; ở chân máng động năng 12,5 J và nhiệt năng 5,5 J",
+              chu: { vi: "Ở đỉnh: W₁ = 18 J (thế năng). Ở chân: 12,5 J động năng + 5,5 J thành nhiệt năng.", en: "At the top: W₁ = 18 J (PE). At the bottom: 12.5 J of KE + 5.5 J turned into thermal energy." } } ]
         ] },
         { hoi: {
           cau: { vi: "Vật 2 kg trượt không vận tốc đầu từ đỉnh dốc cao 5 m, tới chân dốc có tốc độ 8 m/s; g = 10 m/s². Công của lực ma sát là", en: "A 2 kg object slides from rest from the top of a 5 m high slope and reaches 8 m/s at the bottom; g = 10 m/s². The work done by friction is" },
@@ -462,10 +576,67 @@ window.BAI_GIANG = {
       ],
       lenh: [["Rub your hands together quickly. What do you feel?", "Xoa nhanh hai bàn tay vào nhau. Em cảm thấy gì?"]],
       tu: [["friction", "/ˈfrɪkʃn/", "ma sát"], ["drag", "/dræɡ/", "lực cản"], ["thermal energy", "/ˈθɜːml ˈenədʒi/", "nhiệt năng"], ["negative work", "/ˈneɡətɪv wɜːk/", "công âm"]],
-      meo: "Theo SGK và trang bài học (mục có ma sát, ví dụ 3, câu tự kiểm tra 5). Đã tính lại: 18 J; 6 m/s; 12,5 J; −5,5 J; −36 J. Trong tiếng Anh viết A_f (work done by friction) để tránh chữ Việt trong chỉ số."
+      meo: "Theo SGK và trang bài học (mục có ma sát, ví dụ 3, câu tự kiểm tra 5). Đã tính lại: 18 J; 6 m/s; 12,5 J; −5,5 J; −36 J. Trong tiếng Anh viết A_f (work done by friction) để tránh chữ Việt trong chỉ số. Hình máng cong tự vẽ (minh hoạ cho ví dụ): cột năng lượng ở đỉnh và ở chân máng."
     },
 
-    /* ===== 14. Thí nghiệm / dự án STEM ===== */
+    /* ===== 14. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 7,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng định luật bảo toàn cơ năng: con lắc mô phỏng và con lắc quả bowling", en: "Test the conservation of mechanical energy: a simulated pendulum and a bowling ball pendulum" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Phòng thí nghiệm con lắc – màn hình Energy (PhET)", en: "Pendulum Lab – Energy screen (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/pendulum-lab/latest/pendulum-lab_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Pendulum Lab”",
+              ds: [
+                { vi: "Mở màn hình Energy; đặt chiều dài 0,8 m, ma sát (Friction) bằng 0. Kéo quả nặng lệch 60° rồi thả.", en: "Open the Energy screen. Set the length to 0.8 m and the friction to zero. Pull the bob to 60° and let it go." },
+                { vi: "Quan sát biểu đồ năng lượng: cột động năng và thế năng đổi chỗ cho nhau, cột tổng (Total) không đổi; quả nặng lên đúng 60° ở phía bên kia.", en: "Watch the energy graph: the kinetic and potential bars swap, but the Total bar stays the same. The bob reaches 60° on the other side." },
+                { vi: "Kiểm thử tham số [NLd]: đổi khối lượng, chiều dài, góc thả – dự đoán trước điều gì thay đổi, điều gì không.", en: "Test the parameters [NLd]: change the mass, the length and the starting angle. Predict first what changes and what does not." },
+                { vi: "Tăng ma sát: xuất hiện cột nhiệt năng (Thermal), động năng + thế năng giảm dần, biên độ nhỏ dần.", en: "Turn up the friction: a Thermal bar appears, KE + PE goes down and the swings get smaller." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Con lắc quả bowling thả sát mũi (thí nghiệm thật)", en: "The bowling ball pendulum (real demonstration)" },
+              yt: "zBcqS9mDifk",
+              nguon: "YouTube – University of Wisconsin Press (Physics Demonstrations by Sprott), miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Physics Demonstrations by Sprott, Chapter 1, Motion, Demo 1.10 Bowling Ball Pendulum”",
+              ds: [
+                { vi: "Trước khi xem: quả bowling được thả (không đẩy) từ sát mũi người làm thí nghiệm. Khi quay lại, nó có đập vào mặt không?", en: "Before watching: the bowling ball is released (not pushed) from just in front of the demonstrator's nose. Will it hit the demonstrator's face when it comes back?" },
+                { vi: "Quan sát: quả cầu quay lại gần sát nhưng không chạm mặt.", en: "Watch: the ball comes back very close, but it does not touch the face." },
+                { vi: "Giải thích: cơ năng không thể tăng (W = W_đ + W_t = hằng số khi bỏ qua lực cản); thực tế lực cản không khí làm cơ năng giảm một chút nên quả cầu dừng thấp hơn một chút.", en: "Explain: mechanical energy cannot increase (W = KE + PE = constant with no drag). In fact, air resistance takes away a little energy, so the ball stops a little lower." }
+              ],
+              ghi: { vi: "An toàn: chỉ giáo viên làm thử ở lớp, đứng tựa lưng vào tường, chỉ thả – tuyệt đối không đẩy.", en: "Safety: only the teacher tries it in class, with his or her back against a wall. Just let go – never push." }
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Now let's test the law of conservation of mechanical energy with a simulation and a real demonstration.", "Bây giờ ta kiểm chứng định luật bảo toàn cơ năng bằng một mô phỏng và một thí nghiệm thật."],
+        ["With no friction, the total energy bar does not change. Kinetic energy and potential energy just swap.", "Khi không có ma sát, cột năng lượng tổng không đổi. Động năng và thế năng chỉ đổi chỗ cho nhau."],
+        ["When we add friction, some energy becomes thermal energy, so the swings get smaller.", "Khi thêm ma sát, một phần năng lượng thành nhiệt năng nên con lắc dao động nhỏ dần."],
+        ["The bowling ball cannot come back higher than where it started.", "Quả bowling không thể quay lại cao hơn chỗ xuất phát."]
+      ],
+      hoiGV: [
+        ["If we double the mass of the bob, does the speed at the lowest point change?", "Tăng gấp đôi khối lượng quả nặng thì tốc độ ở vị trí thấp nhất có thay đổi không?", "No – v = √(2gh) does not depend on m (không đổi)."],
+        ["Why does the bowling ball not hit the demonstrator's face?", "Vì sao quả bowling không đập vào mặt người làm thí nghiệm?", "Its mechanical energy cannot increase, so it cannot go higher than its start; drag makes it stop a little lower (cơ năng không tăng)."],
+        ["What would happen if the demonstrator pushed the ball?", "Nếu người đó đẩy quả cầu thì sao?", "The push adds energy, so the ball could come back higher and hit the demonstrator – dangerous (cung cấp thêm năng lượng, nguy hiểm)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Change only one parameter at a time.", "Mỗi lần chỉ thay đổi một tham số."]
+      ],
+      tu: [["bob", "/bɒb/", "quả nặng (con lắc)"], ["parameter", "/pəˈræmɪtə(r)/", "tham số"], ["release", "/rɪˈliːs/", "thả"], ["demonstration", "/ˌdemənˈstreɪʃn/", "thí nghiệm biểu diễn"]],
+      meo: "Slide thêm, đặt sau phần định luật và trường hợp có ma sát (Phụ lục I: con lắc đơn kiểm chứng định luật; khung 3439 NLd: kiểm thử, điều chỉnh tham số trong mô phỏng; mục tiêu AI: mô hình lí tưởng không ma sát). Cần mạng: “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng dùng lại số liệu Ví dụ 3 (0,8 m, 60° → v ≈ 2,83 m/s ở vị trí thấp nhất). Không có mạng: treo quả nặng 0,5–1 kg bằng dây 1 m, giáo viên tự làm con lắc thả sát mũi (tựa lưng vào tường, không đẩy). Nếu thiếu giờ, chỉ chiếu video.",
+      them: true
+    },
+
+    /* ===== 15. Thí nghiệm / dự án STEM ===== */
     {
       phut: 7,
       hd: { vi: "Tiết 2 · Thí nghiệm, STEM · Experiment", en: "Period 2 · Experiment and STEM" },
@@ -483,7 +654,7 @@ window.BAI_GIANG = {
               hang: [
                 [{ vi: "0,10", en: "0.10" }, { vi: "0,0148", en: "0.0148" }, { vi: "1,35", en: "1.35" }, { vi: "0,49", en: "0.49" }, { vi: "0,456", en: "0.456" }, { vi: "93,0%", en: "93.0%" }],
                 [{ vi: "0,20", en: "0.20" }, { vi: "0,0105", en: "0.0105" }, { vi: "1,90", en: "1.90" }, { vi: "0,98", en: "0.98" }, { vi: "0,903", en: "0.903" }, { vi: "92,1%", en: "92.1%" }],
-                [{ vi: "0,30", en: "0.30" }, { vi: "0,0086", en: "0.0086" }, { vi: "2,32", en: "2.32" }, { vi: "1,47", en: "1.47" }, { vi: "1,346", en: "1.346" }, { vi: "91,5%", en: "91.5%" }]
+                [{ vi: "0,30", en: "0.30" }, { vi: "0,0086", en: "0.0086" }, { vi: "2,33", en: "2.33" }, { vi: "1,47", en: "1.47" }, { vi: "1,357", en: "1.357" }, { vi: "92,3%", en: "92.3%" }]
               ]
             } },
             { p: { vi: "Số liệu minh hoạ. Nhận xét: W_đ hơi nhỏ hơn W_t (≈ 92%) vì có ma sát và lực cản. **Ghi đúng số đo thật, không sửa cho “tròn” 100%.**", en: "Illustrative data. Comment: E_k is a little smaller than E_p (≈ 92%) because of friction and drag. **Record your real readings; never change them to get 100%.**" } },
@@ -501,10 +672,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in groups of four. One student releases the cart, one reads the timer, one measures h, one records.", "Nhóm 4 bạn: một bạn thả xe, một bạn đọc đồng hồ, một bạn đo h, một bạn ghi chép."], ["Do not push the cart. Just let it go.", "Không đẩy xe. Chỉ thả nhẹ."]],
       tu: [["cart", "/kɑːt/", "xe lăn"], ["light gate", "/laɪt ɡeɪt/", "cổng quang"], ["axle", "/ˈæksl/", "trục bánh xe"], ["illustrative data", "/ˈɪləstrətɪv ˈdeɪtə/", "số liệu minh hoạ"]],
-      meo: "Theo Phụ lục I: “thiết kế và thực hiện thí nghiệm hoặc mô hình STEM (Xe thế năng, con lắc đơn, xe lăn trên máng cong)” và phẩm chất trung thực. Bảng là SỐ LIỆU MINH HOẠ, đã tính lại (m = 0,50 kg; d = 0,020 m; g = 9,8 m/s²): W_t = 0,49; 0,98; 1,47 J; W_đ = 0,4556; 0,9025; 1,3456 J; tỉ số 93,0%; 92,1%; 91,5%. Không có cổng quang: dùng con lắc đơn, đo độ cao lên tới ở phía bên kia, hoặc quay video. Dự án “Xe thế năng” giao nhóm làm 1–2 tuần, báo cáo ở slide 15."
+      meo: "Theo Phụ lục I: “thiết kế và thực hiện thí nghiệm hoặc mô hình STEM (Xe thế năng, con lắc đơn, xe lăn trên máng cong)” và phẩm chất trung thực. Bảng là SỐ LIỆU MINH HOẠ, đã tính lại (m = 0,50 kg; d = 0,020 m; g = 9,8 m/s²): W_t = 0,49; 0,98; 1,47 J; v = d/Δt làm tròn 1,35; 1,90; 2,33 m/s; W_đ tính từ v đã làm tròn = 0,4556; 0,9025; 1,3572 J; tỉ số 93,0%; 92,1%; 92,3% (rà soát 13/12/2026: sửa hàng 3, trước ghi v = 2,32 m/s – sai làm tròn của 0,02/0,0086 = 2,326). Không có cổng quang: dùng con lắc đơn, đo độ cao lên tới ở phía bên kia, hoặc quay video. Dự án “Xe thế năng” giao nhóm làm 1–2 tuần, báo cáo ở slide 16."
     },
 
-    /* ===== 15. Năng lực số và AI ===== */
+    /* ===== 16. Năng lực số và AI ===== */
     {
       phut: 6,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
@@ -544,7 +715,7 @@ window.BAI_GIANG = {
       meo: "Theo năng lực số (3.1.NC1a, 5.3.NC1a, 2.4.NC1a), mục tiêu tích hợp AI (thiết lập mô hình lí tưởng không ma sát, điều chỉnh tham số) và khung 3439 NLd, NLc của Phụ lục I/III. Câu trả lời “AI” là mẫu do giáo viên soạn, cài 2 lỗi – không cần mạng. Có mạng: dùng thêm mô phỏng trượt ván (ví dụ PhET “Energy Skate Park”) thay đổi độ cao thả, khối lượng, ma sát. Máy cài tiếng Việt dùng dấu ; trong công thức bảng tính. Kiểm tra: √(2 · 9,8 · 0,2) = 1,9799 ≈ 1,98 m/s."
     },
 
-    /* ===== 16. Luyện tập ===== */
+    /* ===== 17. Luyện tập ===== */
     {
       phut: 6,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -576,7 +747,7 @@ window.BAI_GIANG = {
       meo: "Bài 1: câu tự kiểm tra 3 của trang bài học; bài 2, 3: đề luyện tập Bài 26 (câu 7, 8), thêm câu b. Đã tính lại: 30 m/s; 3,2 m; 10 m; 20 m/s."
     },
 
-    /* ===== 17. Hộp quà ===== */
+    /* ===== 18. Hộp quà ===== */
     {
       phut: 6,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -618,7 +789,7 @@ window.BAI_GIANG = {
       meo: "Hộp 1–4 và hộp nhảy sào lấy từ trò “Hộp quà may mắn” trong PowerPoint Bài 27 của thầy (phần khởi động ôn Bài 26). Lưu ý: PowerPoint ghi đáp án câu con lắc là C (cơ năng bằng không) – sai; đáp án đúng là động năng cực đại (đã sửa). Hộp 7 từ đề luyện tập Bài 26. Đã tính lại: 100 J; 5 m; 3,2 m."
     },
 
-    /* ===== 18. Nâng cao: va chạm (thêm) ===== */
+    /* ===== 19. Nâng cao: va chạm (thêm) ===== */
     {
       them: true, phut: 4,
       hd: { vi: "Nâng cao · Challenge", en: "Challenge" },
@@ -636,11 +807,12 @@ window.BAI_GIANG = {
         ["During the impact, part of the energy becomes heat and sound.", "Trong va chạm, một phần năng lượng thành nhiệt và âm thanh."]
       ],
       hoiGV: [["Can a ball bounce higher than its starting height without a push?", "Không ném, bóng có thể nảy cao hơn độ cao thả không?", "No – it would need extra energy (không, cần thêm năng lượng)."]],
+      lenh: [["Find the two speeds first, then compare the two energies.", "Tính hai tốc độ trước, rồi so sánh hai giá trị cơ năng."]],
       tu: [["bounce", "/baʊns/", "nảy"], ["impact", "/ˈɪmpækt/", "va chạm"], ["deformation", "/ˌdiːfɔːˈmeɪʃn/", "biến dạng"]],
       meo: "Phần thêm theo yêu cầu Phụ lục I “phân tích các bài toán nâng cao liên quan đến va chạm phức tạp dựa trên nguyên lí bảo toàn năng lượng”; bài do người soạn đặt. Đã tính lại: 6 m/s; 5 m/s; 0,55/1,8 = 30,56%. Có thể giao học sinh khá giỏi làm ở nhà."
     },
 
-    /* ===== 19. Vận dụng ===== */
+    /* ===== 20. Vận dụng ===== */
     {
       phut: 4,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
@@ -676,7 +848,7 @@ window.BAI_GIANG = {
       meo: "Liên hệ thực tế theo phẩm chất của Phụ lục I (bập bênh, tàu lượn siêu tốc). Trả lời câu hỏi khởi động ở slide 5. Có thể làm thử con lắc quả cầu nặng an toàn (giáo viên làm mẫu, đứng tựa lưng vào tường, chỉ thả không đẩy)."
     },
 
-    /* ===== 20. Củng cố: ghép thẻ ===== */
+    /* ===== 21. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -739,7 +911,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Với câu sai, yêu cầu học sinh sửa thành câu đúng bằng tiếng Anh để được cộng điểm."
     },
 
-    /* ===== 22. Tổng kết, về nhà ===== */
+    /* ===== 23. Tổng kết, về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -753,7 +925,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành bảng tính mô hình lí tưởng và báo cáo nhóm trên Google Docs/Padlet (slide 14–15).", en: "Finish the ideal-model spreadsheet and the group report in Google Docs or on Padlet (slides 14–15)." },
+          { vi: "Hoàn thành bảng tính mô hình lí tưởng và báo cáo nhóm trên Google Docs/Padlet (slide 15–16).", en: "Finish the ideal-model spreadsheet and the group report in Google Docs or on Padlet (slides 15–16)." },
           { vi: "Dự án “Xe thế năng”: làm slide trình bày quy trình chế tạo, số liệu và nhận xét về hao phí năng lượng.", en: "The gravity-powered car project: make slides on how you built it, your data and comments on wasted energy." },
           { vi: "Bài tập: con lắc dây 1 m, kéo lệch 60° rồi thả; g = 10 m/s². Tính tốc độ ở vị trí thấp nhất. (Đáp số: √10 ≈ 3,16 m/s)", en: "Problem: a pendulum with a 1 m string is pulled 60° from the vertical and released; g = 10 m/s². Find its speed at the lowest point. (Answer: √10 ≈ 3.16 m/s)" },
           { vi: "Đọc trước Bài 27. Hiệu suất.", en: "Read Lesson 27. Efficiency." }

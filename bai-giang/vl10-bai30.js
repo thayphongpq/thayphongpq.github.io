@@ -18,11 +18,115 @@
      Bảng 30.2 lần 2, 3: p′ = −0,004 và −0,001 (PowerPoint ghi 0,004 và 0,001, thiếu dấu trừ) – chiều dương là chiều xe 1.
    - Thí nghiệm “va chạm đàn hồi” của PowerPoint (Hình 30.3) là hai xe đứng yên bị lò xo đẩy ra hai phía (p trước = 0);
      giữ đúng tên gọi theo PowerPoint/SGK, slide 12 giải thích thêm.
-   - Công thức sai số tương đối δp = |p′ − p| / p · 100% do người soạn chọn cho bài này (cách tính theo Bài 3). */
+   - Công thức sai số tương đối δp = |p′ − p| / p · 100% do người soạn chọn cho bài này (cách tính theo Bài 3).
+   Rà soát 13/12/2026: tính lại Bảng 30.1, 30.2 từ t và d = 0,1 m, δp (1,1%; 1,5%; 2,5%), câu hỏi nhanh, hộp quà – đều đúng;
+   tiếng Anh: “size” → “magnitude” (5 chỗ, kể cả thuật ngữ và IPA ở slide 16), “twice as heavy” → “almost twice as heavy”
+   (0,41 kg so với 0,21 kg); 3 hình tự vẽ đã xem PNG, đúng số liệu, không chồng chữ – giữ nguyên; thêm slide 13 thí nghiệm
+   (them): PhET Collision Lab (Explore 1D, va chạm mềm với m₂ = 0,2; 0,3; 0,4 kg) + video YouTube “Verifying the principle
+   of conservation of momentum with an air track” (c4science); slide 13–22 cũ thành 14–23, đã sửa các chỗ nhắc số slide;
+   thêm khbd 8 hoạt động. Thầy xem lại: video c4science chỉ kiểm tra được tiêu đề – xem trước; Phụ lục III bài này lệch cột. */
 window.BAI_GIANG = {
   ma: "vl10-bai30",
   tomTat: "../#/bai/bai-30-thuc-hanh-xac-dinh-dong-luong-cua-vat-truoc-va-sau-va-cham",
   tieuDe: { vi: "Bài 30. Thực hành: Xác định động lượng của vật trước và sau va chạm", en: "Lesson 30. Practical: determining the momentum of objects before and after a collision" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai30.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 30 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Mỗi nhóm một bộ thí nghiệm theo SGK: băng đệm khí, bơm nén khí, đồng hồ đo thời gian hiện số, hai cổng quang điện, hai xe trượt, hai tấm chắn sáng (d = 0,1 m), cân điện tử, gia trọng, lò xo (hoặc thanh nhựa chữ U có dây cao su), chốt ghim, dây nối, chỉ, kéo.", en: "One set per group (textbook): air track, air pump, digital timer, two light gates, two gliders, two flags (d = 0.1 m), electronic balance, extra masses, a spring (or a U-shaped bar with an elastic band), pins, wires, thread, scissors." },
+        { vi: "Máy tính, máy chiếu (hoặc TV); bài giảng song ngữ này; mạng Internet cho mô phỏng PhET và video (slide 13).", en: "Computer, projector (or TV); this bilingual slideshow; Internet for the PhET simulation and the video (slide 13)." },
+        { vi: "Phiếu học tập thiết kế phương án (4 câu); mẫu Bảng 30.1, 30.2; mẫu báo cáo thực hành; thẻ ghép Anh – Việt, thẻ Đúng/Sai.", en: "The planning worksheet (4 questions); blank Tables 30.1 and 30.2; the report template; word cards and TRUE/FALSE cards." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn Bài 28, 29 (p = mv, hệ kín, định luật bảo toàn động lượng).", en: "Physics 10 textbook, notebook, calculator; review Lessons 28 and 29 (p = mv, closed systems, conservation of momentum)." },
+        { vi: "Mỗi nhóm một điện thoại/máy tính có ứng dụng bảng tính (Excel/Google Trang tính) để nhập số liệu, vẽ biểu đồ; giấy kẻ ô nếu không có máy.", en: "One phone or computer with a spreadsheet app per group for data and charts; graph paper if there is no device." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Ôn kiến thức Bài 28, 29 cần cho bài thực hành; tạo hứng thú.", en: "Review Lessons 28 and 29 for the practical; get interested." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; trò chơi hộp quà bí mật (công thức động lượng, hệ kín, định luật, hai kiểu va chạm, động lượng xe tải 30 000 kg·m/s).", en: "Objectives, digital skills and AI; the mystery-box game (momentum formula, closed system, the law, two kinds of collision, a lorry's momentum 30 000 kg m/s)." },
+        sanPham: { vi: "Câu trả lời của các nhóm; điểm trò chơi.", en: "Groups' answers; game scores." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, yêu cầu ngồi theo nhóm thực hành, chưa chạm dụng cụ; giới thiệu mục tiêu (slide 1–3, 4 phút); tổ chức hộp quà (slide 4, 7 phút).",
+          thucHien: "Mỗi nhóm chọn một hộp, thảo luận 20 giây, trả lời bằng tiếng Anh (2 điểm) hoặc tiếng Việt (1 điểm).",
+          baoCao: "Đại diện nhóm trả lời; nhóm khác bổ sung.",
+          ketLuan: "GV chốt các ý: p = mv, hệ kín, m₁v⃗₁ + m₂v⃗₂ = m₁v⃗₁′ + m₂v⃗₂′; nêu nhiệm vụ hôm nay: đo để kiểm chứng định luật."
+        } },
+      { ten: { vi: "Hình thành kiến thức: mục đích, cơ sở lí thuyết và dụng cụ", en: "Aim, theory and equipment" }, slide: [5, 7], tiet: 1,
+        mucTieu: { vi: "Nêu mục đích thí nghiệm; nắm cách đo vận tốc bằng cổng quang (v = d/t); nhận biết 11 dụng cụ và công dụng của đồng hồ hiện số, bơm khí, cân điện tử.", en: "State the aim; know how light gates measure velocity (v = d/t); recognise the 11 items and what the timer, pump and balance do." },
+        noiDung: { vi: "Mục đích; v = d/t, p = mv, p hệ = m₁v₁ + m₂v₂; 11 dụng cụ, sơ đồ bố trí; các nút MODE, A, B, A↔B, T, RESET.", en: "The aim; v = d/t, p = mv, system p = m₁v₁ + m₂v₂; the 11 items and the setup diagram; the MODE, A, B, A↔B, T and RESET buttons." },
+        sanPham: { vi: "Đáp án câu hỏi nhanh (0,5 m/s; chế độ đo thời gian chắn cổng A, B); học sinh kể tên, nêu công dụng dụng cụ.", en: "Quick-question answers (0.5 m/s; the blocking-time mode A, B); students name the equipment and its use." },
+        toChuc: {
+          chuyenGiao: "GV nêu mục đích và cơ sở lí thuyết (slide 5, 4 phút); yêu cầu nhóm đối chiếu bộ dụng cụ trên bàn với danh sách (slide 6, 5 phút); giới thiệu đồng hồ hiện số (slide 7, 4 phút): “Press RESET. Show me 0.000.”",
+          thucHien: "Học sinh kiểm tra đủ dụng cụ, gọi tên bằng tiếng Anh; thử bấm MODE, RESET trên đồng hồ.",
+          baoCao: "Nhóm báo cáo thiếu/đủ dụng cụ; vài học sinh nêu công dụng bơm khí, cân, đồng hồ.",
+          ketLuan: "GV chốt: đo d, t để tính v; đo m bằng cân (kể cả tấm chắn, chốt, gia trọng); chọn chế độ đo thời gian chắn cổng; RESET trước mỗi lần đo."
+        } },
+      { ten: { vi: "Hình thành kiến thức: thiết kế phương án thí nghiệm, an toàn và phân công", en: "Planning the experiment, safety and roles" }, slide: [8, 10], tiet: 1,
+        mucTieu: { vi: "Thiết kế hoặc lựa chọn được phương án đo động lượng cho va chạm mềm và cho hai xe bị lò xo đẩy ra; nêu các lưu ý an toàn; phân công nhóm.", en: "Design or choose a plan for the inelastic collision and for two carts pushed apart by a spring; know the safety rules; give roles." },
+        noiDung: { vi: "Phiếu học tập 4 câu (hệ kín, đại lượng cần đo, hai trường hợp, cách đo); phương án 1 (xe dính nhau) và phương án 2 (lò xo đẩy, p trước = 0), mỗi phương án 5 bước; an toàn điện, bơm khí, kéo; trung thực số liệu.", en: "The 4-question worksheet (closed system, what to measure, two cases, how to measure); plan 1 (carts stick) and plan 2 (spring, p before = 0), 5 steps each; safety with power, the pump and scissors; honest data." },
+        sanPham: { vi: "Phiếu học tập hoàn chỉnh; phương án nhóm chọn; băng đệm khí đã lắp, chỉnh nằm ngang; bảng phân công 4 vai trò.", en: "The completed worksheet; each group's chosen plan; an assembled, level air track; 4 roles assigned." },
+        toChuc: {
+          chuyenGiao: "GV giao Phiếu học tập, cho nhóm lắp đặt và đẩy thử xe (slide 8, 7 phút); trình bày hai phương án (slide 9, 6 phút); nêu lưu ý an toàn, yêu cầu phân công (slide 10, 4 phút).",
+          thucHien: "Nhóm lắp băng đệm khí, nối cổng quang, chỉnh vít cho băng nằm ngang (đặt xe lên khi bật bơm, xe đứng yên); thảo luận 4 câu; phân công: đẩy xe, đọc đồng hồ, ghi bảng, nhập bảng tính.",
+          baoCao: "Đại diện nhóm trả lời các câu của phiếu; GV kiểm tra nhanh việc lắp đặt từng nhóm.",
+          ketLuan: "GV chốt hai phương án và lưu ý an toàn: bật bơm trước khi đẩy xe, RESET mỗi lần đo, ghi đúng số đo. Hết tiết 1: các nhóm để nguyên bộ đã lắp (nếu được)."
+        } },
+      { ten: { vi: "Thực hành: tiến hành thí nghiệm 1 (va chạm mềm), thí nghiệm 2 (lò xo đẩy hai xe); thí nghiệm ảo, video tham khảo", en: "Doing the experiments; virtual lab and video" }, slide: [11, 13], tiet: 2,
+        mucTieu: { vi: "Tiến hành được hai thí nghiệm theo đúng các bước, đo nhanh, chính xác; ghi trung thực số liệu vào Bảng 30.1, 30.2.", en: "Carry out both experiments step by step, quickly and accurately; record honest data in Tables 30.1 and 30.2." },
+        noiDung: { vi: "Thí nghiệm va chạm mềm (8 bước, 3 lần đo với m₂ khác nhau); thí nghiệm lò xo đẩy hai xe (6 bước, 3 lần đo, v₂′ mang dấu âm); mô phỏng PhET Collision Lab và video băng đệm khí (phần thêm).", en: "The inelastic experiment (8 steps, 3 trials with different m₂); the spring experiment (6 steps, 3 trials, v₂′ negative); PhET Collision Lab and the air-track video (extra)." },
+        sanPham: { vi: "Bảng 30.1, 30.2 của nhóm với số đo t, m thật; dự đoán trên mô phỏng (0,3; 0,24; 0,2 m/s).", en: "Each group's Tables 30.1 and 30.2 with real t and m; simulation predictions (0.3, 0.24, 0.2 m/s)." },
+        toChuc: {
+          chuyenGiao: "GV chiếu các bước thí nghiệm 1 (slide 11, 8 phút) và thí nghiệm 2 (slide 12, 7 phút); để màn hình ở slide 11 hoặc 12 khi các nhóm đo (khoảng 15 phút cho cả hai thí nghiệm). Slide 13 (phần thêm, 6 phút): dùng khi thiếu bộ thí nghiệm hoặc cho nhóm làm xong sớm.",
+          thucHien: "Nhóm làm theo vai trò đã phân công: cân xe, RESET, đẩy xe/cắt dây, đọc t, ghi bảng; lặp lại 3 lần với gia trọng khác nhau; GV đi từng nhóm, nhắc dấu của v₂′, kiểm tra chế độ đo.",
+          baoCao: "Thư kí nhóm đọc số đo một lần đo bằng tiếng Anh (“zero point one seven nine seconds”); GV ghi nhanh lên bảng để so sánh giữa các nhóm.",
+          ketLuan: "GV nhắc: lần đo hỏng (xe chạm thành, cổng báo lỗi) ghi chú và đo lại, không sửa số; với thí nghiệm 2 chọn chiều dương là chiều xe 1."
+        } },
+      { ten: { vi: "Luyện tập: xử lí số liệu bằng bảng tính, so sánh với kết quả mẫu", en: "Processing the data; sample results" }, slide: [14, 16], tiet: 2,
+        mucTieu: { vi: "Tổ chức, lưu trữ số liệu số (1.3.NC1a); tính v, p, p′, δp từ số liệu, vẽ biểu đồ cột (3.2.NC1a); so sánh động lượng trước và sau để kiểm chứng định luật.", en: "Organise and save digital data; work out v, p, p′ and δp, and draw a column chart; compare momentum before and after to test the law." },
+        noiDung: { vi: "Công thức bảng tính (=$H$1/C2…); biểu đồ p – p′; Bảng 30.1 mẫu (p ≈ p′, lệch 1,1–2,5%); Bảng 30.2 mẫu (p′ ≈ 0).", en: "Spreadsheet formulas (=$H$1/C2…); the p and p′ chart; sample Table 30.1 (p ≈ p′, 1.1–2.5% apart); sample Table 30.2 (p′ ≈ 0)." },
+        sanPham: { vi: "Tệp bảng tính “Nhom_…_Bai30” có hai trang và biểu đồ; đáp án câu hỏi nhanh (p′ ≈ 0,119 kg·m/s); nhận xét so với số liệu mẫu.", en: "The file “Group_…_Lesson30” with two sheets and a chart; quick-question answer (p′ ≈ 0.119 kg m/s); comments compared with the sample data." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn nhập công thức và vẽ biểu đồ (slide 14, 5 phút); chiếu số liệu mẫu Bảng 30.1 (slide 15, 5 phút) và Bảng 30.2 (slide 16, 4 phút), yêu cầu so sánh với số liệu nhóm.",
+          thucHien: "Bạn nhập liệu gõ số đo, cả nhóm kiểm tra công thức, dấu của v₂′; vẽ biểu đồ cột p, p′; không có máy thì tính bằng máy tính cầm tay và vẽ trên giấy kẻ ô.",
+          baoCao: "Một vài nhóm chiếu biểu đồ hoặc đọc p, p′ và δp; lớp so sánh với số liệu mẫu.",
+          ketLuan: "GV chốt: trong phạm vi sai số p ≈ p′ ở cả hai thí nghiệm → định luật được kiểm chứng; lỗi hay gặp: quên cộng m₁ + m₂ khi tính p′, quên dấu âm."
+        } },
+      { ten: { vi: "Đánh giá sai số và tích hợp AI: hệ thống đo tự động như quy trình AI", en: "Errors, and automatic measurement as an AI process" }, slide: [17, 18], tiet: 2,
+        mucTieu: { vi: "Nhận ra nguyên nhân sai số (ma sát, lỗi cổng quang…) và cách khắc phục (5.1.NC1a); hiểu quy trình thu thập dữ liệu cảm biến – thuật toán – đánh giá sai số (NLc), mô tả tín hiệu ngắt cổng quang (đầu vào) → kết quả động lượng (đầu ra) (NLd).", en: "Find causes of error (friction, light-gate faults…) and fixes; understand collect sensor data – algorithm – evaluate errors, and describe light-gate signal (input) → momentum result (output)." },
+        noiDung: { vi: "Bảng nguyên nhân – cách khắc phục; câu hỏi vì sao lần 3 sai lệch lớn nhất; sơ đồ đầu vào → thuật toán → đầu ra → đánh giá; “garbage in, garbage out”.", en: "The cause–fix table; why trial 3 has the biggest difference; the input → algorithm → output → evaluate diagram; “garbage in, garbage out”." },
+        sanPham: { vi: "Hai nguyên nhân sai số và hai cách khắc phục của nhóm (ghi vào báo cáo); sơ đồ hệ thống đo tự động.", en: "Each group's two causes of error and two fixes (in the report); a diagram of the automatic measuring system." },
+        toChuc: {
+          chuyenGiao: "GV hỏi “Our results are close, but not exactly equal. Why?” (slide 17, 5 phút); giới thiệu sơ đồ quy trình dữ liệu (slide 18, 4 phút).",
+          thucHien: "Nhóm đối chiếu số liệu của mình, tìm nguyên nhân (băng chưa ngang, cổng xa chỗ va chạm, quên RESET…); ghép các bước đo với các khâu của quy trình AI.",
+          baoCao: "Đại diện nhóm nêu một nguyên nhân và cách khắc phục; học sinh trả lời câu hỏi “dữ liệu huấn luyện” bằng tiếng Anh ngắn.",
+          ketLuan: "GV chốt: sai số luôn có, phải giải thích chứ không sửa số; dữ liệu đầu vào tốt thì kết quả tốt – giống dữ liệu huấn luyện AI."
+        } },
+      { ten: { vi: "Vận dụng: viết báo cáo thực hành (giấy hoặc báo cáo số)", en: "Writing the practical report" }, slide: [19, 19], tiet: 2,
+        mucTieu: { vi: "Trình bày được kết quả thí nghiệm trong báo cáo 6 mục, kèm biểu đồ (3.2.NC1a).", en: "Present the results in a 6-part report with a chart." },
+        noiDung: { vi: "Mẫu báo cáo: thông tin, mục đích, dụng cụ – phương án, số liệu, xử lí (biểu đồ, δp), kết luận.", en: "The template: information, aim, equipment and plan, data, processing (chart, δp), conclusion." },
+        sanPham: { vi: "Khung báo cáo của nhóm (hoàn thành ở nhà).", en: "Each group's report outline (finished at home)." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu mẫu báo cáo (slide 19, 3 phút): “Your report has six parts. Use your real data.”",
+          thucHien: "Nhóm ghi khung báo cáo, phân công người viết từng mục.",
+          baoCao: "Một nhóm nêu kết luận dự kiến.",
+          ketLuan: "GV nhấn mạnh kết luận phải trả lời “p có xấp xỉ p′ không, vì sao chênh lệch”; hạn nộp buổi sau."
+        } },
+      { ten: { vi: "Củng cố, tổng kết, thu dọn và giao nhiệm vụ về nhà", en: "Review, tidy up and homework" }, slide: [20, 23], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức, thuật ngữ dụng cụ; kiểm tra nhanh; thu dọn dụng cụ đúng cách.", en: "Sum up knowledge and equipment words; quick check; tidy up the equipment properly." },
+        noiDung: { vi: "Ghép thẻ Anh – Việt (tên dụng cụ); đúng/sai (phần thêm); Ghi nhớ; nhiệm vụ về nhà; thu dọn.", en: "Match the cards (equipment); true or false (extra); Remember box; homework; tidying up." },
+        sanPham: { vi: "Kết quả trò chơi; dụng cụ được cất gọn; học sinh ghi nhiệm vụ về nhà.", en: "Game results; equipment put away; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 20, 3 phút), đúng/sai nếu còn giờ (slide 21, 4 phút); chiếu tổng kết (slide 22, 2 phút).",
+          thucHien: "Đội cử bạn lên ghép, đọc to từ tiếng Anh; cả lớp giơ thẻ Đúng/Sai; nhóm tắt bơm, đồng hồ, tháo dây, cất xe và gia trọng.",
+          baoCao: "Đội nhanh, đúng được khen; nhóm trưởng báo cáo đã thu dọn xong.",
+          ketLuan: "GV tổng kết, giao hoàn thành báo cáo, tính lại p, p′ từ số liệu nhóm; dặn đọc trước Bài 31; chào lớp (slide 23)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -44,7 +148,7 @@ window.BAI_GIANG = {
         ["Do not touch the equipment until I say so.", "Chưa chạm vào dụng cụ khi thầy/cô chưa cho phép."]
       ],
       tu: [["practical", "/ˈpræktɪkl/", "thực hành"], ["measure", "/ˈmeʒə(r)/", "đo"], ["collision", "/kəˈlɪʒn/", "va chạm"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 30). Tiết 1: khởi động (hộp quà), I. Dụng cụ, II. Thiết kế phương án, an toàn và phân công nhóm (slide 1–10). Tiết 2: III. Tiến hành hai thí nghiệm, nhập số liệu vào bảng tính, xử lí kết quả, sai số, AI, báo cáo (slide 11–21). Khi học sinh đo, để màn hình ở slide 11 hoặc 12. Thời gian ghi ở `phut` là ước lượng; nếu thiếu giờ, phần biểu đồ và báo cáo số (slide 13, 18) làm ở nhà. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 30). Tiết 1: khởi động (hộp quà), I. Dụng cụ, II. Thiết kế phương án, an toàn và phân công nhóm (slide 1–10). Tiết 2: III. Tiến hành hai thí nghiệm, nhập số liệu vào bảng tính, xử lí kết quả, sai số, AI, báo cáo (slide 11–22). Khi học sinh đo, để màn hình ở slide 11 hoặc 12. Thời gian ghi ở `phut` là ước lượng; nếu thiếu giờ, phần biểu đồ và báo cáo số (slide 14, 19) làm ở nhà; slide 13 (thí nghiệm ảo, video) và slide 21 là phần thêm. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -95,7 +199,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What is a sensor? Give an example in your phone.", "Cảm biến là gì? Kể một ví dụ trong điện thoại.", "A device that detects a change, e.g. the light sensor or the camera (thiết bị phát hiện thay đổi)."]],
       tu: [["light gate", "/laɪt ɡeɪt/", "cổng quang điện"], ["sensor", "/ˈsensə(r)/", "cảm biến"], ["digital report", "/ˈdɪdʒɪtl rɪˈpɔːt/", "báo cáo số"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III. Phụ lục III của bài này bị lệch cột (năng lực số nằm ở ô “Địa điểm”), đã đọc theo nội dung. Thực hiện ở slide 13 (bảng tính, biểu đồ), slide 16 (sai số kĩ thuật) và slide 17 (quy trình dữ liệu như AI)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III. Phụ lục III của bài này bị lệch cột (năng lực số nằm ở ô “Địa điểm”), đã đọc theo nội dung. Thực hiện ở slide 14 (bảng tính, biểu đồ), slide 17 (sai số kĩ thuật) và slide 18 (quy trình dữ liệu như AI)."
     },
 
     /* ===== 4. Khởi động: Hộp quà bí mật ===== */
@@ -296,7 +400,7 @@ window.BAI_GIANG = {
         ["In plan two, both carts are at rest. A spring pushes them apart.", "Ở phương án hai, hai xe đứng yên. Lò xo đẩy chúng ra hai phía."],
         ["Before the spring is released, the total momentum is zero.", "Trước khi lò xo bung, tổng động lượng bằng không."]
       ],
-      hoiGV: [["In plan two, which cart moves faster: the light one or the heavy one?", "Ở phương án 2, xe nhẹ hay xe nặng chạy nhanh hơn?", "The light one: m₁v₁′ = m₂v₂′ in size (xe nhẹ)."]],
+      hoiGV: [["In plan two, which cart moves faster: the light one or the heavy one?", "Ở phương án 2, xe nhẹ hay xe nặng chạy nhanh hơn?", "The light one: m₁v₁′ = m₂v₂′ in magnitude (xe nhẹ)."]],
       lenh: [["Choose your group's plan for the first experiment.", "Nhóm chọn phương án cho thí nghiệm thứ nhất."]],
       tu: [["release", "/rɪˈliːs/", "thả, giải phóng"], ["squeeze", "/skwiːz/", "nén, ép"], ["string", "/strɪŋ/", "sợi dây"]],
       meo: "Theo PowerPoint của thầy, Câu 4 của Phiếu học tập: hai phương án, mỗi phương án 5 bước (giữ đúng thứ tự). Phương án 2 là thí nghiệm mà PowerPoint gọi là “va chạm đàn hồi” (Hình 30.3)."
@@ -382,7 +486,61 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “III. Tiến hành thí nghiệm – Thí nghiệm va chạm đàn hồi” (6 bước, giữ đúng thứ tự). Tên “va chạm đàn hồi” giữ theo PowerPoint; giải thích cho học sinh: đây là tương tác đàn hồi qua lò xo, hai xe tách rời sau tương tác, tổng động lượng trước bằng 0."
     },
 
-    /* ===== 13. Hoạt động năng lực số: bảng tính ===== */
+    /* ===== 13. Thí nghiệm ảo và video thật (thêm 13/12/2026) ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Thí nghiệm ảo và video thí nghiệm thật trên băng đệm khí", en: "A virtual lab and a real air-track experiment" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Phòng thí nghiệm va chạm – màn hình Explore 1D (PhET)", en: "Collision Lab – Explore 1D screen (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/collision-lab/latest/collision-lab_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí", dai: "~4 phút",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Collision Lab”",
+              ghi: { vi: "Dùng khi thiếu bộ thí nghiệm, hoặc để các nhóm dự đoán trước khi đo thật.", en: "Use it when there is not enough equipment, or for predictions before the real measurements." },
+              ds: [
+                { vi: "Va chạm mềm (Elasticity 0%): bi 1: 0,2 kg, 0,6 m/s; bi 2: 0,2 kg đứng yên. Dự đoán v′ = 0,12 / 0,4 = 0,3 m/s, p = p′ = 0,12 kg·m/s.", en: "Inelastic (Elasticity 0%): ball 1: 0.2 kg, 0.6 m/s; ball 2: 0.2 kg, at rest. Predict v′ = 0.12 / 0.4 = 0.3 m/s, p = p′ = 0.12 kg m/s." },
+                { vi: "Đổi m₂ = 0,3 kg rồi 0,4 kg (như gắn gia trọng): dự đoán v′ = 0,24 m/s; 0,2 m/s. Bấm Play, đọc số liệu.", en: "Change m₂ to 0.3 kg, then 0.4 kg (like adding extra masses): predict v′ = 0.24 m/s, 0.2 m/s. Press Play and read the values." },
+                { vi: "So sánh với Bảng 30.1: trong mô phỏng không có ma sát nên p′ = p đúng bằng nhau; ở thí nghiệm thật p′ lệch 1–3%.", en: "Compare with Table 30.1: the simulation has no friction, so p′ = p exactly; in the real experiment p′ differs by 1–3%." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Kiểm chứng định luật bảo toàn động lượng bằng băng đệm khí", en: "Verifying the conservation of momentum with an air track" },
+              yt: "DfixfBRZXMY",
+              nguon: "YouTube – kênh c4science, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Verifying the principle of conservation of momentum with an air track”, kênh c4science",
+              ghi: { vi: "Thầy/cô xem trước; nếu video không có tiếng Việt, tắt tiếng và tự thuyết minh.", en: "Preview the video; you can mute it and explain it yourself." },
+              ds: [
+                { vi: "Quan sát cách bố trí: băng đệm khí, xe trượt có tấm chắn sáng, cổng quang – đối chiếu với sơ đồ ở slide 6.", en: "Look at the setup: the air track, gliders with flags, light gates – compare with the diagram on slide 6." },
+                { vi: "Ghi lại các bước người làm thí nghiệm thực hiện; so sánh với 8 bước ở slide 11.", en: "Write down the steps in the video and compare them with the 8 steps on slide 11." },
+                { vi: "Rút ra: động lượng trước và sau va chạm gần bằng nhau – giống kết quả mẫu Bảng 30.1, 30.2.", en: "Conclude: the momentum before and after is almost the same – like the sample results in Tables 30.1 and 30.2." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Before you measure, let's try a virtual lab.", "Trước khi đo, cùng thử một phòng thí nghiệm ảo."],
+        ["In the simulation there is no friction, so the momentum before and after is exactly the same.", "Trong mô phỏng không có ma sát nên động lượng trước và sau bằng nhau tuyệt đối."],
+        ["Now watch a real air-track experiment. Compare the steps with ours.", "Bây giờ xem một thí nghiệm thật trên băng đệm khí. So sánh các bước với bài của chúng ta."]
+      ],
+      hoiGV: [
+        ["Cart 1 (0.2 kg, 0.6 m/s) sticks to cart 2 (0.2 kg, at rest). What is the velocity after?", "Xe 1 (0,2 kg; 0,6 m/s) dính vào xe 2 (0,2 kg, đứng yên). Vận tốc sau va chạm?", "v′ = 0.2 × 0.6 / 0.4 = 0.3 m/s (0,3 m/s)."],
+        ["Why are the real results not exactly equal, while the simulation results are?", "Vì sao kết quả thật không bằng nhau tuyệt đối, còn mô phỏng thì bằng?", "The real track has some friction and measurement errors; the simulation is ideal (băng thật có ma sát, sai số đo; mô phỏng là lí tưởng)."]
+      ],
+      lenh: [
+        ["Predict first, then press Play.", "Dự đoán trước, rồi bấm Play."],
+        ["Write down the steps you see in the video.", "Ghi lại các bước em thấy trong video."]
+      ],
+      tu: [["virtual lab", "/ˈvɜːtʃuəl læb/", "phòng thí nghiệm ảo"], ["ideal", "/aɪˈdiːəl/", "lí tưởng"], ["glider", "/ˈɡlaɪdə(r)/", "xe trượt (trên đệm khí)"]],
+      meo: "Slide thêm (13/12/2026). Dùng mô phỏng để các nhóm dự đoán trước khi đo, hoặc thay thế khi trường thiếu bộ băng đệm khí; video thật giúp học sinh thấy cách thao tác. Đã tính lại: 0,2·0,6 = 0,12 kg·m/s; v′ = 0,12/0,4 = 0,3; 0,12/0,5 = 0,24; 0,12/0,6 = 0,2 m/s. Cần mạng: mô phỏng nhúng được trên slide (bản tiếng Anh); video bấm “▶ Mở ngay trên slide”. Video chỉ kiểm tra được tiêu đề – nên xem trước.",
+      them: true
+    },
+    /* ===== 14. Hoạt động năng lực số: bảng tính ===== */
     {
       phut: 5,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -409,7 +567,7 @@ window.BAI_GIANG = {
       meo: "Theo năng lực số Phụ lục I/III: 1.3.NC1a (tổ chức, lưu trữ dữ liệu đo) và 3.2.NC1a (báo cáo số kèm biểu đồ). Trong công thức, thay “p′”, “p” bằng địa chỉ ô thật (ví dụ `=ABS(H2−F2)/F2`); máy cài tiếng Việt dùng dấu ; thay cho dấu ,. Không có máy tính: tính bằng máy tính cầm tay, vẽ biểu đồ cột trên giấy kẻ ô."
     },
 
-    /* ===== 14. Kết quả: Bảng 30.1 ===== */
+    /* ===== 15. Kết quả: Bảng 30.1 ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · Kết quả · Results", en: "Period 2 · Results" },
@@ -441,7 +599,7 @@ window.BAI_GIANG = {
       meo: "Số liệu Bảng 30.1 lấy từ PowerPoint của thầy (bảng trong PowerPoint bị lệch một cột khi đọc, đã đọc lại theo nội dung). Đã tính lại từ t và d = 0,1 m: v₁ = 0,5587; 0,6369; 0,5556 m/s; v′ = 0,2825; 0,2611; 0,1835 m/s; p′ = 0,1186; 0,1358; 0,1138 kg·m/s. PowerPoint ghi p′ lần 1 = 0,118, lần 3 = 0,113 (cộng p′₁ + p′₂ đã làm tròn). δp = |p′ − p| / p."
     },
 
-    /* ===== 15. Kết quả: Bảng 30.2 ===== */
+    /* ===== 16. Kết quả: Bảng 30.2 ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Kết quả · Results", en: "Period 2 · Results" },
@@ -456,19 +614,19 @@ window.BAI_GIANG = {
             [{ vi: "3", en: "3" }, { vi: "0,21", en: "0.21" }, { vi: "0,41", en: "0.41" }, { vi: "0,175", en: "0.175" }, { vi: "0,338", en: "0.338" }, { vi: "0,571", en: "0.571" }, { vi: "−0,296", en: "−0.296" }, { vi: "0,120", en: "0.120" }, { vi: "−0,121", en: "−0.121" }, { vi: "−0,001", en: "−0.001" }]
           ]
         } },
-        { p: { vi: "→ p′ ≈ 0 = p: hai xe có động lượng **cùng độ lớn, ngược hướng**. Xe nặng hơn chạy chậm hơn.", en: "→ p′ ≈ 0 = p: the two carts have momenta of **the same size in opposite directions**. The heavier cart moves more slowly." } }
+        { p: { vi: "→ p′ ≈ 0 = p: hai xe có động lượng **cùng độ lớn, ngược hướng**. Xe nặng hơn chạy chậm hơn.", en: "→ p′ ≈ 0 = p: the two carts have momenta of **the same magnitude in opposite directions**. The heavier cart moves more slowly." } }
       ],
       giang: [
         ["Before, the total momentum is zero. After, it is almost zero too.", "Trước tương tác, tổng động lượng bằng không. Sau đó cũng gần bằng không."],
-        ["The two momenta have the same size but opposite directions.", "Hai động lượng có cùng độ lớn nhưng ngược hướng."]
+        ["The two momenta have the same magnitude but opposite directions.", "Hai động lượng có cùng độ lớn nhưng ngược hướng."]
       ],
-      hoiGV: [["In trial 3, cart 2 is twice as heavy as cart 1. Compare their speeds.", "Ở lần 3, xe 2 nặng gần gấp đôi xe 1. So sánh tốc độ hai xe.", "Cart 2 is about half as fast: 0.296 vs 0.571 m/s (xe 2 chậm khoảng một nửa)."]],
+      hoiGV: [["In trial 3, cart 2 is almost twice as heavy as cart 1. Compare their speeds.", "Ở lần 3, xe 2 nặng gần gấp đôi xe 1. So sánh tốc độ hai xe.", "Cart 2 is about half as fast: 0.296 vs 0.571 m/s (xe 2 chậm khoảng một nửa)."]],
       lenh: [["Check the signs in your table.", "Kiểm tra dấu trong bảng của em."]],
-      tu: [["negative", "/ˈneɡətɪv/", "âm"], ["same size", "/seɪm saɪz/", "cùng độ lớn"]],
+      tu: [["negative", "/ˈneɡətɪv/", "âm"], ["same magnitude", "/seɪm ˈmæɡnɪtjuːd/", "cùng độ lớn"]],
       meo: "Số liệu Bảng 30.2 lấy từ PowerPoint của thầy, đã tính lại: p₁′ = 0,1235; 0,1207; 0,1200; p₂′ = −0,1221; −0,1250; −0,1213; p′ = 0,0014; −0,0043; −0,0013 kg·m/s. PowerPoint ghi p′ lần 1 = 0,002 (từ số đã làm tròn 0,124 − 0,122), lần 2 = 0,004 và lần 3 = 0,001 (thiếu dấu trừ). Ở đây giữ 3 chữ số thập phân từ giá trị chưa làm tròn."
     },
 
-    /* ===== 16. Sai số ===== */
+    /* ===== 17. Sai số ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · Sai số · Errors", en: "Period 2 · Errors" },
@@ -498,7 +656,7 @@ window.BAI_GIANG = {
       meo: "Kết luận lấy đúng câu trả lời trong PowerPoint của thầy (“Động lượng trước và sau va chạm trong hai thí nghiệm gần bằng nhau. Nếu bỏ qua sai số của phép đo thì động lượng của 2 xe trước va chạm và sau va chạm bằng nhau.”). Bảng nguyên nhân – cách khắc phục là phần thêm theo năng lực số 5.1.NC1a (sai số do ma sát máng trượt, lỗi cổng quang) của Phụ lục I."
     },
 
-    /* ===== 17. AI: quy trình dữ liệu ===== */
+    /* ===== 18. AI: quy trình dữ liệu ===== */
     {
       phut: 4,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -525,7 +683,7 @@ window.BAI_GIANG = {
       meo: "Theo mục tiêu tích hợp AI (quy trình thu thập và xử lí dữ liệu tự động của cổng quang, cảm biến tương đương khâu huấn luyện dữ liệu trong AI) và khung 3439 NLc (thu thập dữ liệu cảm biến – thuật toán – đánh giá sai số), NLd (tín hiệu ngắt cổng quang – kết quả hiển thị) trong Phụ lục I/III. Không cần mạng."
     },
 
-    /* ===== 18. Mẫu báo cáo ===== */
+    /* ===== 19. Mẫu báo cáo ===== */
     {
       phut: 3,
       hd: { vi: "Báo cáo · Report", en: "Report" },
@@ -553,7 +711,7 @@ window.BAI_GIANG = {
       meo: "Mẫu báo cáo theo khung bài thực hành của hướng dẫn soạn; thầy/cô có thể thay bằng mẫu báo cáo in trong SGK. Báo cáo số (bảng tính + biểu đồ) thực hiện năng lực số 3.2.NC1a."
     },
 
-    /* ===== 19. Củng cố: ghép thẻ ===== */
+    /* ===== 20. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -616,7 +774,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ."
     },
 
-    /* ===== 21. Tổng kết và nhiệm vụ về nhà ===== */
+    /* ===== 22. Tổng kết và nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },

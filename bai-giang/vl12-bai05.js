@@ -21,11 +21,116 @@
    - Hoạt động AI (NLa, NLb) không nêu số liệu dự báo cụ thể nào (tránh số liệu không kiểm chứng); chỉ dùng phép tính Q = λm và thảo luận.
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân (3,34), tiếng Anh dùng dấu chấm (3.34). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (3,34), tiếng Anh dùng dấu chấm (3.34).
+   Rà soát 13/12/2026: tính lại mọi phép tính (Câu hỏi 2: 801 040 + 360 000 = 1 161 040 J, τ ≈ 116 s; Bảng 5.2: 3,475·10⁵ J/kg, 4,0%;
+   355 kJ; 7,02 °C; 125 kJ; 4,95·10⁵ J; 6,68·10⁵ J) – không có sai số học. Sửa hình do-thi-chuyen-the.svg (dùng chung với Bài 6): độ dài các
+   đoạn AB, BC, CD vẽ đúng tỉ lệ nhiệt lượng khi công suất không đổi (AB dốc gấp đôi CD vì c nước đá = c nước/2; BC ≈ 0,8 CD; DE ghi rõ bị cắt
+   ngắn, thực tế ≈ 5 lần CD). Thêm slide 14 “Góc thí nghiệm” (them: true): mô phỏng PhET States of Matter và video YouTube yuIIiLO3G-Q
+   (mrstewartphysics, “N5 Physics. Specific Latent Heat of Fusion of ice”) → các slide sau lùi 1 số, đã sửa tham chiếu; thêm khbd (8 hoạt động).
+   Thầy cần xem lại: cách đọc τM (KGV 610 s; lời giải vietjack 600 s → 3,42·10⁵ J/kg); video theo chương trình Scotland có thể đo khối lượng
+   đá tan thay cho đồ thị t – τ (xem trước, chọn đoạn); Bảng 5.1 lấy theo trang bài học, chưa đối chiếu SGK in. */
 window.BAI_GIANG = {
   ma: "vl12-bai05",
   tomTat: "../#/bai/bai-5-nhiet-nong-chay-rieng",
   tieuDe: { vi: "Bài 5. Nhiệt nóng chảy riêng", en: "Lesson 5. Specific latent heat of fusion" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai05.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 5, 6 theo kế hoạch giáo dục (Phụ lục III)",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video thí nghiệm.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
+        { vi: "Bộ thí nghiệm đo nhiệt nóng chảy riêng của nước đá (SGK tr.25–26): biến thế nguồn, oát kế có đo thời gian, nhiệt kế điện tử (hoặc cảm biến nhiệt độ), nhiệt lượng kế vỏ xốp có dây điện trở và que khuấy, cân điện tử, dây nối; nước đá viên nhỏ, nước lạnh, khăn lau.", en: "The practical set for measuring λ of ice: power supply, wattmeter with timer, electronic thermometer (or sensor), foam calorimeter with a heating wire and stirrer, electronic balance, leads; small ice cubes, cold water, a cloth." },
+        { vi: "Phiếu học tập (3 câu); mẫu bảng số liệu τ – t – P; bảng số liệu mẫu (Bảng 5.2, m = 0,025 kg) cho nhóm không làm được thí nghiệm; giấy nhớ cho hoạt động AI.", en: "The worksheet (3 questions); a τ – t – P data table; the sample data (Table 5.2, m = 0.025 kg) for groups without apparatus; sticky notes for the AI task." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay, bảng con và thẻ đáp án A–D.", en: "Physics 12 textbook, notebook, calculator, a mini whiteboard and A–D answer cards." },
+        { vi: "Ôn Bài 1 (sự chuyển thể) và Bài 4 (Q = mcΔT); mỗi nhóm một điện thoại hoặc máy tính có bảng tính trực tuyến, nhóm trò chuyện hoặc Padlet.", en: "Review Lesson 1 (changes of state) and Lesson 4 (Q = mcΔT); one phone or computer per group with an online spreadsheet, a group chat or Padlet." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Tạo tình huống có vấn đề (vì sao đúc chì, đồng); làm quen từ vựng của bài.", en: "Raise a puzzle (why lead and copper are cast); meet the new words." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); câu hỏi phương pháp đúc; ô chữ 6 hàng, từ khoá FUSION.", en: "Objectives, digital skills and AI; the casting question; a 6-row crossword with the keyword FUSION." },
+        sanPham: { vi: "Dự đoán của học sinh; các từ FURNACE, MOULD, SOLID, ICE, COPPER, TIN và từ khoá FUSION.", en: "Students' predictions; the words FURNACE, MOULD, SOLID, ICE, COPPER, TIN and the keyword FUSION." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số – AI (slide 1–3, 4 phút); nêu câu hỏi “Vì sao các vật bằng chì, đồng thường được đúc?” (slide 4, 3 phút); chia 4 đội chơi ô chữ (slide 5, 4 phút).",
+          thucHien: "Học sinh thảo luận cặp 1 phút, chọn đáp án; liên hệ chì lưới đánh cá, chuông chùa; các đội chọn hàng ô chữ, trả lời tiếng Anh được 2 điểm.",
+          baoCao: "Một vài cặp nêu dự đoán; đội trả lời đúng đánh vần từ bằng tiếng Anh; đội đoán được FUSION được thưởng điểm.",
+          ketLuan: "GV ghi nhận dự đoán; lưu ý “fusion” ở đây là sự nóng chảy (khác “nuclear fusion”); dẫn vào bài: “Cần bao nhiêu nhiệt để làm tan 1 kg nước đá?”"
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Nhiệt nóng chảy riêng (Q = λm, định nghĩa, Bảng 5.1, Câu hỏi 1–2 SGK)", en: "I. Specific latent heat of fusion: Q = λm, definition, Table 5.1, textbook questions" }, slide: [6, 9], tiet: 1,
+        mucTieu: { vi: "Nêu được định nghĩa nhiệt nóng chảy riêng, hệ thức Q = λm, đơn vị J/kg; đọc đồ thị chuyển thể; vận dụng tính nhiệt lượng và thời gian nung (kết hợp Q = mcΔT).", en: "State the definition of specific latent heat of fusion, Q = λm and the unit J/kg; read a heating curve; calculate heat and heating time (with Q = mcΔT)." },
+        noiDung: { vi: "Đồ thị chuyển thể của nước (AB, BC, CD, DE); Q = λm; định nghĩa, Bảng 5.1; phiếu học tập 3 câu; Câu hỏi 1 (đúc kim loại), Câu hỏi 2 (2 kg đồng trong lò 20 000 W, hiệu suất 50%).", en: "The heating curve of water; Q = λm; definition, Table 5.1; a 3-question worksheet; Question 1 (casting), Question 2 (2 kg of copper in a 20 000 W furnace, 50% efficiency)." },
+        sanPham: { vi: "Công thức, định nghĩa trong vở; đáp án phiếu học tập (A; B; D – 3,34·10⁴ J); lời giải Câu hỏi 2: Q₁ = 801 040 J, Q₂ = 360 000 J, τ ≈ 116 s.", en: "Formula and definition in notebooks; worksheet answers (A; B; D – 3.34×10⁴ J); Question 2: Q₁ = 801 040 J, Q₂ = 360 000 J, τ ≈ 116 s." },
+        toChuc: {
+          chuyenGiao: "GV chiếu đồ thị chuyển thể, hỏi “Trên đoạn nào nhiệt độ không đổi?” (slide 6, 6 phút); giới thiệu định nghĩa và Bảng 5.1 (slide 7, 6 phút); chia nhóm 4–6 làm phiếu học tập (slide 8, 7 phút); giao Câu hỏi 1, 2 SGK (slide 9, 7 phút). Câu lệnh: “Read section I on page 24 and answer the worksheet in your group.”",
+          thucHien: "Học sinh đọc SGK tr.24, thảo luận nhóm, giải Câu hỏi 2 trên bảng con; GV gợi ý chia hai giai đoạn (nóng lên – nóng chảy) và dùng công suất có ích 10 000 W.",
+          baoCao: "Một nhóm trình bày phiếu học tập; một học sinh giải Câu hỏi 2 trên bảng; lớp giơ bảng con so kết quả.",
+          ketLuan: "GV chốt định nghĩa λ, Q = λm, đơn vị J/kg (không có K vì nhiệt độ không đổi khi nóng chảy); phân biệt với c (J/kg.K) của Bài 4; quay lại câu hỏi khởi động."
+        } },
+      { ten: { vi: "Tích hợp AI: dự báo băng tan – tin thế nào, chia sẻ ra sao?", en: "AI: forecasts of melting ice – trust and sharing" }, slide: [10, 10], tiet: 1,
+        mucTieu: { vi: "Phân tích ảnh hưởng của hệ thống AI dự báo mực nước dâng đến quyết định của con người (NLa); đề xuất quy tắc chia sẻ dữ liệu môi trường do AI tạo ra, phân biệt dữ liệu khoa học với thông tin sai lệch (NLb).", en: "Analyse how AI sea-level forecasts affect people's decisions; suggest rules for sharing AI-made environmental data and tell evidence from misinformation." },
+        noiDung: { vi: "Phép tính 1 tấn băng cần 3,34·10⁸ J để tan; mô hình học máy dự báo có khoảng sai số; thảo luận NLa (đê, di dời, sinh kế ngư dân Phú Quốc), NLb (3 quy tắc chia sẻ); câu hỏi chọn nguồn đáng tin cậy.", en: "1 tonne of ice needs 3.34×10⁸ J to melt; machine-learning forecasts have an uncertainty range; discuss NLa (sea walls, moving homes, fishermen's jobs), NLb (3 sharing rules); choose the most reliable source." },
+        sanPham: { vi: "Giấy nhớ ghi 3 quy tắc chia sẻ dữ liệu của mỗi nhóm; câu trả lời đúng: báo cáo của cơ quan khoa học có số liệu đo, phương pháp và khoảng sai số.", en: "Each group's 3 sharing rules on sticky notes; the right answer: a scientific report with measured data, methods and an uncertainty range." },
+        toChuc: {
+          chuyenGiao: "GV nêu phép tính Q = λm cho 1 tấn băng và vai trò của mô hình AI dự báo; giao nhóm thảo luận câu hỏi NLa và viết 3 quy tắc NLb (slide 10, 8 phút). Câu lệnh: “Write your three rules on a sticky note and put it on the board.”",
+          thucHien: "Nhóm thảo luận 4 phút, viết quy tắc lên giấy nhớ hoặc Padlet; trả lời câu hỏi chọn nguồn tin.",
+          baoCao: "Các nhóm dán giấy nhớ lên bảng; 2 nhóm đọc quy tắc (3 phút); lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: dự báo AI hữu ích nhưng luôn có sai số; trước khi tin hay chia sẻ phải kiểm tra nguồn, số liệu đo, phương pháp; không cắt ghép số liệu gây hoang mang."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Thực hành đo nhiệt nóng chảy riêng của nước đá (và góc thí nghiệm)", en: "II. Practical: measuring the specific latent heat of fusion of ice (and experiment corner)" }, slide: [11, 14], tiet: 2,
+        mucTieu: { vi: "Thảo luận, lựa chọn phương án và thực hiện đo được nhiệt nóng chảy riêng của nước đá; xử lí số liệu bằng đồ thị t – τ, xác định τM; nêu nguyên nhân sai số; trung thực khi ghi số liệu.", en: "Choose a plan and measure λ of ice; use a t – τ graph to find τM; explain the errors; record data honestly." },
+        noiDung: { vi: "Mục đích, dụng cụ, phương án λ = Q/m, Q = P·τ; 5 bước, an toàn điện khi có nước; Bảng 5.2 (m = 0,025 kg, P ≈ 14,24 W), τM ≈ 610 s, λ ≈ 3,48·10⁵ J/kg, lệch ≈ 4%; mô phỏng PhET States of Matter và video thí nghiệm thật.", en: "Aim, apparatus, plan λ = Q/m, Q = P·τ; 5 steps, electrical safety near water; Table 5.2 (m = 0.025 kg, P ≈ 14.24 W), τM ≈ 610 s, λ ≈ 3.48×10⁵ J/kg, about 4% high; the PhET States of Matter simulation and a real practical video." },
+        sanPham: { vi: "Bảng số liệu τ – t – P của nhóm; đồ thị t – τ có điểm M; giá trị λ của nhóm, sai số tỉ đối và nguyên nhân.", en: "Each group's τ – t – P table; the t – τ graph with point M; their value of λ, percentage error and reasons." },
+        toChuc: {
+          chuyenGiao: "GV chia nhóm, giao kiểm tra dụng cụ và trả lời “Cần đo những đại lượng nào?” (slide 11, 5 phút); hướng dẫn 5 bước và an toàn (slide 12, 6 phút); hướng dẫn vẽ đồ thị, tìm τM, tính λ (slide 13, 7 phút). Nếu có mạng: slide 14 cho học sinh dự đoán rồi chạy mô phỏng và xem video (6 phút, phần thêm).",
+          thucHien: "Nhóm phân vai đọc – ghi – khuấy, đọc số mỗi 2 phút; nhóm thiếu dụng cụ xử lí Bảng 5.2; GV nhắc lau khô tay, giữ nước xa ổ điện.",
+          baoCao: "Đại diện nhóm đọc τM, λ và sai số; các nhóm so sánh; học sinh trả lời câu hỏi của mô phỏng và video.",
+          ketLuan: "GV chốt λ = P·τM/m; nguyên nhân sai số (khó đọc τM, hao phí làm nóng bình – dây – que khuấy, trao đổi nhiệt với không khí, đá lạnh dưới 0 °C hoặc ướt); cách khắc phục (đọc nhiệt độ dày hơn quanh lúc đá tan hết)."
+        } },
+      { ten: { vi: "Năng lực số: quản lí số liệu và cùng làm báo cáo thực hành", en: "Digital skills: manage the data and make the report together" }, slide: [15, 15], tiet: 2,
+        mucTieu: { vi: "Tổ chức, lưu trữ, truy xuất số liệu trên bảng tính (1.3.NC1a); đề xuất công cụ hợp tác (2.4.NC1a); tạo slide báo cáo số (3.1.NC1a).", en: "Organise, save and find data in a spreadsheet; suggest a tool to work together; make a digital slide report." },
+        noiDung: { vi: "Nhập bảng τ – t – P, đặt tên tệp rõ ràng, lưu thư mục chung; =AVERAGE để tính P trung bình, tính λ và sai số; chọn công cụ hợp tác; khung báo cáo 4 slide.", en: "Enter the τ – t – P table, name the file clearly, save it in the class folder; =AVERAGE for the mean power, then λ and the error; choose a tool; a 4-slide report outline." },
+        sanPham: { vi: "Tệp bảng tính đặt tên đúng quy ước, có P trung bình, λ, sai số; tệp báo cáo chung đã phân việc.", en: "A correctly named spreadsheet with the mean power, λ and the error; a shared report file with roles." },
+        toChuc: {
+          chuyenGiao: "GV giao nhập số liệu, đặt tên tệp (ví dụ Nhom2_Bai5_ThucHanh), chọn công cụ hợp tác và phân việc làm báo cáo (slide 15, 4 phút).",
+          thucHien: "Nhóm nhập số liệu trên điện thoại/máy tính; nhóm không có thiết bị làm trên giấy A3.",
+          baoCao: "Một nhóm chiếu bảng tính, nêu lí do chọn công cụ hợp tác.",
+          ketLuan: "GV nhận xét cách đặt tên, lưu tệp; giao hoàn thiện báo cáo 4 slide ở nhà."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [16, 18], tiet: 2,
+        mucTieu: { vi: "Vận dụng Q = λm, Q = mcΔT và cân bằng nhiệt vào bài tập; củng cố từ vựng.", en: "Use Q = λm, Q = mcΔT and heat balance in problems; practise vocabulary." },
+        noiDung: { vi: "4 câu trắc nghiệm; 2 câu trả lời ngắn (1 kg đá −10 °C; cục đá 30 g thả vào 200 g nước); trò chơi hộp quà 8 hộp.", en: "4 multiple-choice questions; 2 short-answer questions (1 kg of ice at −10 °C; a 30 g ice cube in 200 g of water); an 8-box mystery game." },
+        sanPham: { vi: "Đáp án trắc nghiệm C, C, A, D; trả lời ngắn 355 kJ và ≈ 7,0 °C; điểm các đội.", en: "Answers C, C, A, D; 355 kJ and about 7.0 °C; team scores." },
+        toChuc: {
+          chuyenGiao: "GV giao trắc nghiệm, học sinh giơ thẻ đáp án (slide 16, 5 phút); giao 2 câu trả lời ngắn theo cặp (slide 17, 5 phút); tổ chức hộp quà theo 4 đội (slide 18, 5 phút).",
+          thucHien: "Học sinh làm cá nhân/cặp; câu 2 phải kiểm tra trước đá có tan hết không (10 020 J < 16 800 J).",
+          baoCao: "Học sinh nêu đáp án, một em giải câu 2 trên bảng; đội trả lời bằng tiếng Anh được thưởng điểm.",
+          ketLuan: "GV sửa lỗi thường gặp: quên đổi g → kg; quên giai đoạn nóng lên; lập phương trình cân bằng nhiệt khi đá không tan hết."
+        } },
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [19, 19], tiet: 2,
+        mucTieu: { vi: "Giải thích một số vấn đề thực tế liên quan đến quá trình chuyển thể từ rắn sang lỏng.", en: "Explain real situations about changing from solid to liquid." },
+        noiDung: { vi: "Bảng ví dụ: đúc kim loại, hàn thiếc, tách kim loại – hợp kim, thùng đá ướp cá; tìm thêm một ví dụ.", en: "Examples: casting, soldering, separating metals and alloys, ice boxes for fish; find one more example." },
+        sanPham: { vi: "Ví dụ và lời giải thích 1 phút của học sinh.", en: "Each student's example and 1-minute explanation." },
+        toChuc: {
+          chuyenGiao: "GV chiếu bảng ví dụ, hỏi “Why is ice better than cold water for keeping fish cold?”; giao tìm thêm một ví dụ (3 phút).",
+          thucHien: "Học sinh thảo luận cặp, liên hệ nghề cá ở Phú Quốc.",
+          baoCao: "Hai, ba học sinh trình bày 1 phút, ưu tiên bằng tiếng Anh.",
+          ketLuan: "GV chốt: nước đá thu nhiều nhiệt khi tan mà vẫn giữ 0 °C; biết t_nc và λ để tính năng lượng và thời gian nung trong công nghiệp."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [20, 24], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức, thuật ngữ; giao báo cáo thực hành số và nhiệm vụ AI về nhà.", en: "Sum up knowledge and vocabulary; give the digital report and AI task as homework." },
+        noiDung: { vi: "Ghép thẻ 10 cặp; đúng/sai 6 câu; phần Ghi nhớ; nhiệm vụ về nhà, chuẩn bị Bài 6.", en: "A 10-pair matching game; 6 true/false statements; the Remember box; homework, prepare Lesson 6." },
+        sanPham: { vi: "Kết quả trò chơi (Đ/S: Đ – S – S – Đ – Đ – S); học sinh ghi nhiệm vụ về nhà.", en: "Game results (T – F – F – T – T – F); homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 20, 2 phút) và đúng/sai (slide 21, 2 phút); chiếu tổng kết (slide 22, 1 phút); giao nhiệm vụ về nhà (slide 23, 1 phút).",
+          thucHien: "Học sinh chơi theo đội, sửa lại các câu sai, đọc to thuật ngữ tiếng Anh.",
+          baoCao: "Học sinh nêu sự khác nhau giữa c và λ; trả lời lại câu hỏi khởi động.",
+          ketLuan: "GV tổng kết, nhắc nộp báo cáo 4 slide và bộ quy tắc AI; chào lớp (slide 24)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -44,7 +149,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 24, please.", "Các em mở sách trang 24."], ["Sit in your groups of four to six.", "Ngồi theo nhóm 4 – 6 bạn."]],
       tu: [["specific latent heat of fusion", "/spəˈsɪfɪk ˈleɪtnt hiːt əv ˈfjuːʒn/", "nhiệt nóng chảy riêng"], ["melt", "/melt/", "nóng chảy, tan"], ["ice", "/aɪs/", "nước đá"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 5, 6, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Khái niệm nhiệt nóng chảy riêng (Q = λm, Bảng 5.1, phiếu học tập, Câu hỏi 1–2 SGK), hoạt động AI về tan băng (slide 2–10). Tiết 2: II. Thực hành đo nhiệt nóng chảy riêng của nước đá, hoạt động năng lực số, luyện tập, vận dụng, củng cố, tổng kết (slide 11–22). Nếu không đủ bộ thí nghiệm: giáo viên làm biểu diễn, các nhóm xử lí bảng số liệu mẫu. Bài soạn gộp hai bộ PowerPoint: KGV (tiến trình SGK, phiếu học tập, luyện tập) và PPTVL 12 (đồ thị chuyển thể, dụng cụ, bảng số liệu, câu trả lời ngắn)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 5, 6, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Khái niệm nhiệt nóng chảy riêng (Q = λm, Bảng 5.1, phiếu học tập, Câu hỏi 1–2 SGK), hoạt động AI về tan băng (slide 2–10). Tiết 2: II. Thực hành đo nhiệt nóng chảy riêng của nước đá, hoạt động năng lực số, luyện tập, vận dụng, củng cố, tổng kết (slide 11–24; slide 14 “Góc thí nghiệm” là phần thêm, cần mạng). Nếu không đủ bộ thí nghiệm: giáo viên làm biểu diễn, các nhóm xử lí bảng số liệu mẫu. Bài soạn gộp hai bộ PowerPoint: KGV (tiến trình SGK, phiếu học tập, luyện tập) và PPTVL 12 (đồ thị chuyển thể, dụng cụ, bảng số liệu, câu trả lời ngắn)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -95,7 +200,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why is melting ice important for people on islands?", "Vì sao băng tan quan trọng với người dân trên đảo?", "Sea level may rise and flood the coast (mực nước biển có thể dâng, ngập bờ biển)."]],
       tu: [["forecast", "/ˈfɔːkɑːst/", "dự báo"], ["sea-level rise", "/ˈsiː levl raɪz/", "mực nước biển dâng"], ["misinformation", "/ˌmɪsɪnfəˈmeɪʃn/", "thông tin sai lệch"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 10 (NLa, NLb) và slide 14 (1.3, 2.4, 3.1.NC1a)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 10 (NLa, NLb) và slide 15 (1.3, 2.4, 3.1.NC1a)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -163,7 +268,7 @@ window.BAI_GIANG = {
       khoi: [
         { hinh: "vl12-bai05/do-thi-chuyen-the.svg", w: 800, h: 400,
           alt: "Đồ thị nhiệt độ của nước theo thời gian nhận nhiệt: AB nước đá nóng lên từ âm 20 độ C đến 0 độ C; BC nằm ngang ở 0 độ C khi nước đá nóng chảy; CD nước nóng lên đến 100 độ C; DE nằm ngang ở 100 độ C khi nước sôi",
-          chu: { vi: "Đồ thị minh hoạ nhiệt độ của nước theo thời gian nhận nhiệt: trên đoạn BC nước đá nóng chảy, nhiệt độ không đổi dù vẫn nhận nhiệt.", en: "The temperature of water as it takes in heat: on BC the ice melts and the temperature stays the same, although heat is still supplied." } },
+          chu: { vi: "Đồ thị minh hoạ nhiệt độ của 1 kg nước theo thời gian khi đun với công suất không đổi: trên đoạn BC nước đá nóng chảy, nhiệt độ không đổi dù vẫn nhận nhiệt (độ dài các đoạn theo đúng tỉ lệ nhiệt lượng, riêng DE bị cắt ngắn).", en: "The temperature of 1 kg of water heated at constant power: on BC the ice melts and the temperature stays the same, although heat is still supplied (lengths in proportion to the heat; DE is cut short)." } },
         { p: { vi: "Nhiệt lượng cần truyền cho vật từ khi bắt đầu nóng chảy đến khi nóng chảy hoàn toàn phụ thuộc **khối lượng** của vật và **chất làm vật**, và tỉ lệ thuận với khối lượng: **Q = λm**", en: "The heat needed from the start of melting until the object is completely melted depends on its **mass** and its **substance**, and is directly proportional to the mass: **Q = λm**" } },
         { ds: [
           { vi: "Q (J): nhiệt lượng cần truyền cho vật; m (kg): khối lượng của vật; λ (J/kg): nhiệt nóng chảy riêng của chất làm vật.", en: "Q (J): the heat supplied; m (kg): the mass of the object; λ (J/kg): the specific latent heat of fusion of the substance." }
@@ -434,10 +539,63 @@ window.BAI_GIANG = {
       ],
       lenh: [["Calculate lambda with your group's data.", "Tính lamđa với số liệu của nhóm em."]],
       tu: [["mean power", "/miːn ˈpaʊə(r)/", "công suất trung bình"], ["percentage error", "/pəˈsentɪdʒ ˈerə(r)/", "sai số tỉ đối (%)"], ["heat loss", "/hiːt lɒs/", "hao phí nhiệt"]],
-      meo: "Theo PowerPoint KGV, “5. Kết quả thí nghiệm – Hoạt động (SGK tr.26)”, gợi ý τM = 610 s, Bảng 5.2 (m = 0,025 kg), sai khác khoảng 4%; số liệu bảng lấy từ PPTVL 12 (9 lần đọc). Đã tính lại: P trung bình 14,243 W; λ ≈ 347 500 J/kg; (3,475 − 3,34)/3,34 ≈ 4,0%. SGK hướng dẫn vẽ hai đường thẳng; với bảng này, đoạn sau M hơi cong (nếu kẻ thẳng qua 3 điểm cuối thì cắt trục ở khoảng 667 s) → giáo viên có thể cho học sinh thảo luận vì sao nên đọc nhiệt độ dày hơn quanh lúc đá tan hết."
+      meo: "Theo PowerPoint KGV, “5. Kết quả thí nghiệm – Hoạt động (SGK tr.26)”, gợi ý τM = 610 s, Bảng 5.2 (m = 0,025 kg), sai khác khoảng 4%; số liệu bảng lấy từ PPTVL 12 (9 lần đọc). Đã tính lại: P trung bình 14,243 W; λ ≈ 347 500 J/kg; (3,475 − 3,34)/3,34 ≈ 4,0%. Lời giải SGK trên vietjack.com (trang 26) cũng lấy P trung bình 14,24 W từ 9 số đo nhưng dùng τM = 600 s (lần đọc cuối còn 0 °C) → λ = 14,24 · 600/0,025 ≈ 3,42·10⁵ J/kg (lệch ≈ 2,3%); trang đó ghi m = 0,25 và kết quả 34 176 là nhầm số. Có thể cho học sinh so sánh hai cách đọc τM. SGK hướng dẫn vẽ hai đường thẳng; với bảng này, đoạn sau M hơi cong (nếu kẻ thẳng qua 3 điểm cuối thì cắt trục ở khoảng 667 s) → giáo viên có thể cho học sinh thảo luận vì sao nên đọc nhiệt độ dày hơn quanh lúc đá tan hết."
     },
 
-    /* ===== 14. Năng lực số ===== */
+    /* ===== 14. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Nóng chảy nhìn từ phân tử (mô phỏng) và thí nghiệm thật đo λ của nước đá", en: "Melting at the particle level (simulation) and a real practical to measure λ of ice" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Các thể của chất (PhET) – rắn ⇄ lỏng", en: "States of Matter (PhET) – solid ⇄ liquid" },
+              url: "https://phet.colorado.edu/sims/html/states-of-matter/latest/states-of-matter_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí", kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “States of Matter”",
+              ds: [
+                { vi: "Chọn màn hình States, chất Water, bấm Solid: các phân tử dao động quanh vị trí cố định.", en: "Choose the States screen, the substance Water, and press Solid: the molecules vibrate about fixed positions." },
+                { vi: "Dự đoán: khi đun nóng, phân tử chuyển động thế nào lúc chất rắn chuyển sang lỏng?", en: "Predict: when we heat it, how do the molecules move as the solid becomes a liquid?" },
+                { vi: "Kéo cần Heat, quan sát: cấu trúc bị phá vỡ, các phân tử trượt qua nhau.", en: "Push the Heat slider and watch: the structure breaks up and the molecules slide past each other." },
+                { vi: "Kết luận: nhiệt lượng nhận vào khi nóng chảy dùng để phá vỡ liên kết của mạng tinh thể (Q = λm).", en: "Conclude: the heat taken in during melting breaks the bonds of the crystal structure (Q = λm)." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Thí nghiệm thật: đo nhiệt nóng chảy riêng của nước đá bằng dây đun", en: "A real practical: measuring the specific latent heat of fusion of ice with a heater" },
+              yt: "yuIIiLO3G-Q",
+              nguon: "YouTube – kênh mrstewartphysics, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “N5 Physics. Specific Latent Heat of Fusion of ice”, tác giả mrstewartphysics",
+              ds: [
+                { vi: "Trước khi xem: để tính λ = Q/m cần đo những đại lượng nào?", en: "Before watching: which quantities do we need to find λ = Q/m?" },
+                { vi: "Khi xem: ghi lại năng lượng điện cung cấp và khối lượng nước đá đã tan.", en: "While watching: write down the electrical energy supplied and the mass of ice that melted." },
+                { vi: "Sau khi xem: tính λ, so sánh với 3,34·10⁵ J/kg; so sánh cách làm trong video với cách làm của SGK (slide 12–13).", en: "After watching: find λ and compare it with 3.34×10⁵ J/kg; compare the method with the textbook method (slides 12–13)." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's look at melting through the eyes of the molecules.", "Hãy nhìn sự nóng chảy qua chuyển động của các phân tử."],
+        ["In a solid, the molecules only vibrate. When we heat it, they break free and slide past each other.", "Trong chất rắn, phân tử chỉ dao động. Khi đun nóng, chúng thoát khỏi liên kết và trượt qua nhau."],
+        ["Now watch a real experiment. Note the energy supplied and the mass of ice that melts.", "Bây giờ xem một thí nghiệm thật. Ghi năng lượng cung cấp và khối lượng nước đá tan."],
+        ["Lambda equals the energy divided by the mass of melted ice.", "Lamđa bằng năng lượng chia cho khối lượng nước đá đã tan."]
+      ],
+      hoiGV: [
+        ["Where does the heat go while the solid is melting?", "Khi chất rắn đang nóng chảy, nhiệt lượng đi đâu?", "It breaks the bonds between the molecules; the temperature does not rise (phá vỡ liên kết, nhiệt độ không tăng)."],
+        ["Why do we need to measure the mass of the melted ice, not the whole ice block?", "Vì sao cần đo khối lượng nước đá đã tan chứ không phải cả khối đá?", "Q = λm: only the melted mass took in the heat from the heater (chỉ phần đá tan mới nhận nhiệt lượng đó)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Copy the readings from the video into your table.", "Chép số liệu đọc được trong video vào bảng."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["molecule", "/ˈmɒlɪkjuːl/", "phân tử"], ["vibrate", "/vaɪˈbreɪt/", "dao động"], ["bond", "/bɒnd/", "liên kết"]],
+      meo: "Slide thêm (rà soát 13/12/2026), phục vụ Phụ lục I (đo được nhiệt nóng chảy riêng bằng dụng cụ thực hành) và nối với Bài 1 (cấu trúc của chất). Cần mạng: mô phỏng PhET nhúng trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 11 và đồ thị slide 13. Video (chương trình National 5, Scotland) có thể dùng phễu đựng đá, đo khối lượng nước đá tan chảy xuống cốc thay cho đồ thị t – τ của SGK – cùng nguyên tắc Q = λm; thầy nên xem trước để chọn đoạn (bd/kt) và nói rõ điểm khác với SGK.",
+      them: true
+    },
+
+    /* ===== 15. Năng lực số ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Năng lực số", en: "Period 2 · Digital skills" },
@@ -457,10 +615,10 @@ window.BAI_GIANG = {
       hoiGV: [["Why should a file name have the group, the lesson and the task?", "Vì sao tên tệp nên có tên nhóm, bài và nhiệm vụ?", "So we can find it again quickly (để tìm lại nhanh)."]],
       lenh: [["Share the file with your teacher.", "Chia sẻ tệp cho thầy/cô."]],
       tu: [["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["file name", "/faɪl neɪm/", "tên tệp"], ["collaborate", "/kəˈlæbəreɪt/", "hợp tác"]],
-      meo: "Hoạt động cho năng lực số 1.3.NC1a, 2.4.NC1a, 3.1.NC1a (Phụ lục I/III). Trên lớp chỉ nhập số liệu, giao việc; phần hoàn thiện báo cáo làm ở nhà (slide 22). Trong bảng tính tiếng Việt, dấu phân cách có thể là “;”."
+      meo: "Hoạt động cho năng lực số 1.3.NC1a, 2.4.NC1a, 3.1.NC1a (Phụ lục I/III). Trên lớp chỉ nhập số liệu, giao việc; phần hoàn thiện báo cáo làm ở nhà (slide 23). Trong bảng tính tiếng Việt, dấu phân cách có thể là “;”."
     },
 
-    /* ===== 15. Luyện tập: trắc nghiệm ===== */
+    /* ===== 16. Luyện tập: trắc nghiệm ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -518,7 +676,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, luyện tập Câu 3, 4, 7 và PPTVL 12, trắc nghiệm Câu 2 (vôn kế). Câu 2, 7 của KGV (định nghĩa) đã dùng trong phiếu học tập."
     },
 
-    /* ===== 16. Luyện tập: trả lời ngắn ===== */
+    /* ===== 17. Luyện tập: trả lời ngắn ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -553,7 +711,7 @@ window.BAI_GIANG = {
       meo: "Câu 1 theo câu hỏi tự kiểm tra của trang bài học (dạng bài SGK); Câu 2 theo PowerPoint PPTVL 12, trả lời ngắn Câu 3. Đã tính lại: 355 kJ; 6 780/966 = 7,02 °C. Câu hỏi thêm (100 g đá) giúp học sinh khá giỏi thấy phải kiểm tra trước khi lập phương trình. Câu trả lời ngắn 1, 2 của PPTVL mất số liệu khi đọc → không dùng."
     },
 
-    /* ===== 17. Luyện tập: hộp quà ===== */
+    /* ===== 18. Luyện tập: hộp quà ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -587,13 +745,13 @@ window.BAI_GIANG = {
         } }
       ],
       giang: [["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."]],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "We choose box number three, please (đội em chọn hộp số 3 – trả lời cả câu bằng tiếng Anh)."]],
       lenh: [["You have ten seconds to discuss.", "Các em có mười giây để bàn."]],
       tu: [["aluminium", "/ˌæljəˈmɪniəm/", "nhôm"], ["pressure", "/ˈpreʃə(r)/", "áp suất"]],
       meo: "Theo PowerPoint KGV (luyện tập Câu 1, 5, 6) và PPTVL 12 (Câu 3, 6, 9). PPTVL Câu 9 ghi “283 K” là sai → sửa thành 273 K. Đã tính lại: 125 kJ; 4,95·10⁵ J."
     },
 
-    /* ===== 18. Vận dụng ===== */
+    /* ===== 19. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -620,7 +778,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, “Vận dụng” (gợi ý: công nghệ tách kim loại bằng nóng chảy, dùng thiếc để hàn) và “Trắc nghiệm đúng/sai” về ứng dụng (lò nung, đúc, hợp kim, tách kim loại). Ví dụ ướp cá bằng đá gần gũi với học sinh Phú Quốc."
     },
 
-    /* ===== 19. Củng cố: ghép thẻ ===== */
+    /* ===== 20. Củng cố: ghép thẻ ===== */
     {
       phut: 2,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -649,7 +807,7 @@ window.BAI_GIANG = {
       meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 20. Củng cố: đúng/sai ===== */
+    /* ===== 21. Củng cố: đúng/sai ===== */
     {
       phut: 2,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -680,7 +838,7 @@ window.BAI_GIANG = {
       meo: "Trò chơi củng cố; câu 1 theo “Trắc nghiệm đúng/sai” của PowerPoint KGV (ứng dụng), các câu còn lại tổng hợp từ bài và hoạt động AI. Đã tính: 3,34·10⁵ · 2 = 6,68·10⁵ J."
     },
 
-    /* ===== 21. Tổng kết ===== */
+    /* ===== 22. Tổng kết ===== */
     {
       phut: 1,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -700,7 +858,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, slide “Em đã học”. Gọi lại câu hỏi khởi động."
     },
 
-    /* ===== 22. Nhiệm vụ về nhà ===== */
+    /* ===== 23. Nhiệm vụ về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

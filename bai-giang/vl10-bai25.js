@@ -22,11 +22,107 @@
      dạng), một phần thành nhiệt năng, năng lượng âm.
    - Phiếu học tập 3 câu 2a: PowerPoint ghi năng lượng của búa “có được là do việc chọn mốc tính độ cao” → sửa: do máy
      thực hiện công nâng búa lên (giá trị thế năng mới phụ thuộc mốc).
-   - Bảng khảo sát vật rơi (slide 15) là SỐ LIỆU MINH HOẠ. Độ cao 40 m ở phiếu học tập 4 lấy theo lời giải PowerPoint (Hình 25.6). */
+   - Bảng khảo sát vật rơi (slide 16) là SỐ LIỆU MINH HOẠ. Độ cao 40 m ở phiếu học tập 4 lấy theo lời giải PowerPoint (Hình 25.6).
+   Rà soát 13/12/2026: đối chiếu Phiếu học tập 4 với lời giải SGK trên vietjack.com (500 kg, 40 m, g = 9,8 → 196 000 J, khớp);
+   thay 2 hình dùng chung bằng bản sao song ngữ trong vl10-bai25/ (phanh-xe.svg, moc-the-nang.svg: chỉ số dưới bằng tspan
+   làm lệch/đè chữ, dòng cuối tràn khung, chỉ có tiếng Việt); thêm hình cong-trong-luc.svg (slide 13, công của trọng lực
+   không phụ thuộc đường đi) và mat-phang-nghieng.svg (slide 14); sửa “A_W” → “A_g”, tiếng Anh dùng P cho trọng lượng
+   cho khớp tiếng Việt; thêm slide 15 thí nghiệm (PhET Energy Skate Park: Basics + video Bruce Yeany bóng lăn đẩy cốc,
+   phần thêm), đánh số lại slide 16–24; thêm khbd (7 hoạt động), lenh cho slide 3, 10, 13; chỉnh phút tiết 1 (40 phút).
+   Thầy xem lại: câu lướt sóng (slide 7); video tiếng Anh, nên tắt tiếng và tự giảng. */
 window.BAI_GIANG = {
   ma: "vl10-bai25",
   tomTat: "../#/bai/bai-25-dong-nang-the-nang",
   tieuDe: { vi: "Bài 25. Động năng, thế năng", en: "Lesson 25. Kinetic energy and potential energy" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai25.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 24 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, máy chiếu (hoặc TV), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video.", en: "Computer, projector (or TV), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
+        { vi: "Phiếu học tập số 1–4; vòng quay may mắn (kiểm tra bài cũ); thẻ Đúng/Sai cho cả lớp.", en: "Worksheets 1–4; a lucky wheel for the review; TRUE/FALSE cards for the class." },
+        { vi: "Dụng cụ thí nghiệm nhanh: thước có rãnh làm máng nghiêng, 2 viên bi khác khối lượng, cốc giấy cắt khe, thước đo; quả bóng nhỏ để thả rơi.", en: "A quick experiment kit: a grooved ruler as a ramp, two marbles of different mass, a paper cup with a slot, a ruler; a small ball to drop." },
+        { vi: "Điện thoại quay video (60 khung hình/s) hoặc cảm biến, cổng quang nếu trường có, cho hoạt động khảo sát vật rơi.", en: "A phone that films at 60 frames per second, or a sensor and light gates if the school has them, for the falling-ball investigation." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "Ôn Bài 23 (công cơ học); mỗi nhóm một điện thoại có bảng tính (Excel/Google Trang tính).", en: "Review Lesson 23 (work); one phone with a spreadsheet app per group." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, kiểm tra bài cũ và tình huống tàu lượn", en: "Warm-up: objectives, review and the roller coaster" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Ôn công cơ học (Bài 23); tạo hứng thú; nêu vấn đề: vì sao tàu lượn ở cao thì chậm, ở thấp thì nhanh.", en: "Review work (Lesson 23); get interested; raise the question: why is a roller coaster slow when high and fast when low?" },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; vòng quay may mắn 4 câu; sơ đồ tàu lượn A – B – C.", en: "Objectives, digital skills and AI; the 4-question lucky wheel; the roller coaster diagram A – B – C." },
+        sanPham: { vi: "Đáp án vòng quay (2,1 J; 1,6·10⁸ J); câu trả lời “tàu nhanh nhất ở B”; dự đoán ban đầu về chuyển hoá năng lượng.", en: "Lucky wheel answers (2.1 J; 1.6 × 10⁸ J); the answer “fastest at B”; a first guess about energy changes." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu, năng lực số (slide 1–3, 4 phút). GV quay vòng quay may mắn, gọi học sinh trả lời 4 câu ôn Bài 23 (slide 4, 6 phút); chiếu sơ đồ tàu lượn, yêu cầu: “Describe the motion in three sentences” (slide 5).",
+          thucHien: "Học sinh trả lời cá nhân câu 1–3, câu 4 làm theo cặp với máy tính cầm tay; thảo luận cặp 1 phút về tàu lượn, chọn đáp án câu hỏi nhanh.",
+          baoCao: "Học sinh nêu đáp án, giải thích cách tính h = 1,2 + 3 = 4,2 m; 2–3 học sinh mô tả chuyển động tàu lượn bằng câu tiếng Anh ngắn.",
+          ketLuan: "GV chốt đáp án, nêu câu hỏi “Năng lượng của tàu ở A, B, C tồn tại dưới dạng nào?” để vào bài: động năng và thế năng."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Động năng (khái niệm, công thức, liên hệ với công, định lí động năng)", en: "I. Kinetic energy: definition, formula, link with work, work–energy theorem" }, slide: [6, 10], tiet: 1,
+        mucTieu: { vi: "Phát biểu định nghĩa động năng, nêu yếu tố đặc trưng (m, v); viết Wđ = ½mv²; suy ra Wđ = A khi vật bắt đầu từ nghỉ; vận dụng định lí động năng (bài toán phanh xe).", en: "Define kinetic energy and its factors (m, v); write KE = ½mv²; show KE = A for an object starting at rest; use the work–energy theorem (braking problem)." },
+        noiDung: { vi: "Phiếu học tập 1 (sóng thần, thiên thạch, lướt sóng, mũi tên); khái niệm, công thức, nhận xét; suy luận A = ½mv²; ví dụ phanh xe; Phiếu học tập 2 (bóng chạm sàn).", en: "Worksheet 1 (tsunami, meteorite, surfer, arrow); definition, formula, notes; deriving A = ½mv²; the braking example; Worksheet 2 (a ball hits the floor)." },
+        sanPham: { vi: "Phiếu học tập 1, 2 hoàn chỉnh; Wđ mũi tên = 2,4 J; xe máy 5 000 J; lực phanh 5 000 N; quãng đường phanh 160 m khi v gấp đôi.", en: "Completed Worksheets 1 and 2; arrow KE = 2.4 J; motorbike 5 000 J; braking force 5 000 N; braking distance 160 m at double speed." },
+        toChuc: {
+          chuyenGiao: "GV chia nhóm 4, giao Phiếu học tập 1 (slide 6–7, 10 phút); sau đó giảng khái niệm, công thức (slide 8), hướng dẫn suy luận A = ½mv² trên bảng và giao ví dụ phanh xe (slide 9); giao Phiếu học tập 2 cá nhân (slide 10).",
+          thucHien: "Nhóm đọc Hình 25.1, 25.2 trong SGK, trả lời phiếu; cá nhân tính động năng mũi tên, xe máy; cùng GV suy luận công thức; giải bài phanh xe theo cặp; thả bóng xuống bàn, nghe và trả lời Phiếu 2.",
+          baoCao: "Đại diện nhóm trình bày Phiếu 1; một học sinh lên bảng giải bài phanh xe; lớp chọn đáp án câu hỏi nhanh (5 000 J; 160 m; thế năng đàn hồi).",
+          ketLuan: "GV chốt: Wđ = ½mv², vô hướng, không âm, đơn vị J; Wđ tỉ lệ với v² nên chạy quá tốc độ rất nguy hiểm; định lí động năng A = Wđ₂ − Wđ₁. Học sinh chép phần ghi nhớ."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Thế năng trọng trường, mốc thế năng, công của trọng lực", en: "II. Gravitational potential energy, zero level, work done by gravity" }, slide: [11, 14], tiet: 2,
+        mucTieu: { vi: "Phát biểu định nghĩa thế năng trọng trường, viết Wt = mgh; giải thích sự phụ thuộc vào mốc thế năng; nêu công của trọng lực không phụ thuộc đường đi; vận dụng cho cần cẩu, mặt phẳng nghiêng.", en: "Define gravitational PE and write PE = mgh; explain the zero level; state that the work done by gravity does not depend on the path; apply it to a crane and a ramp." },
+        noiDung: { vi: "Phiếu học tập 3 (máy đóng cọc, sách trên giá); công thức Wt = P·h = mgh và hình ba mốc thế năng; A = Wt, A_P = Wt₁ − Wt₂ (hình ba đường đi); Phiếu học tập 4 (cần cẩu 500 kg lên 40 m, mặt phẳng nghiêng).", en: "Worksheet 3 (pile driver, book on a shelf); PE = P·h = mgh and the three-zero-level figure; A = PE, A_g = PE₁ − PE₂ (three-path figure); Worksheet 4 (a 500 kg load lifted 40 m, a ramp)." },
+        sanPham: { vi: "Phiếu học tập 3, 4; Wt = 150 J; Wt(B) = 1,96·10⁵ J; chứng minh F = P·h/l < P.", en: "Worksheets 3 and 4; PE = 150 J; PE at B = 1.96 × 10⁵ J; proof that F = P·h/l < P." },
+        toChuc: {
+          chuyenGiao: "GV giao Phiếu học tập 3 theo cặp (slide 11, 3 phút); giảng thế năng trọng trường, cho học sinh tính thế năng với 3 mốc (slide 12); chiếu hình ba đường đi, hỏi “On which path does gravity do the most work?” (slide 13); giao Phiếu học tập 4: nhóm 1, 2 câu 1; nhóm 3, 4 câu 2 (slide 14).",
+          thucHien: "Học sinh thảo luận cặp, tính Wt với mốc đất, ban công, nóc nhà; dự đoán công trên 3 đường; nhóm giải Phiếu 4 vào bảng phụ.",
+          baoCao: "Học sinh đọc kết quả 200 J, 120 J, −100 J; đại diện nhóm trình bày Phiếu 4; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: Wt = mgh, giá trị phụ thuộc mốc (có thể âm); công của trọng lực chỉ phụ thuộc hiệu độ cao; thế năng bằng công nâng đều vật lên độ cao đó."
+        } },
+      { ten: { vi: "Thí nghiệm, năng lực số và tích hợp AI: mô phỏng PhET, video thật, khảo sát bằng bảng tính, kiểm chứng AI", en: "Experiment, digital skills and AI" }, slide: [15, 17], tiet: 2,
+        mucTieu: { vi: "Quan sát sự chuyển hoá thế năng – động năng (mô phỏng, thí nghiệm thật); lập kế hoạch và xử lí số liệu khảo sát vật rơi bằng bảng tính (3.2.NC1a, 5.1.NC1b); đánh giá nội dung số và câu trả lời AI (1.2.NC1b, NLc, NLd).", en: "See PE change into KE (simulation, real experiment); plan a falling-ball investigation and process the data in a spreadsheet; judge digital content and an AI answer." },
+        noiDung: { vi: "PhET Energy Skate Park: Basics (thay độ cao, khối lượng); video bóng lăn đẩy cốc; bảng Wt, Wđ, Wt + Wđ theo h và biểu đồ đường; câu trả lời AI cài lỗi (quên căn bậc hai); sơ đồ dữ liệu vào – mô hình – hiển thị.", en: "PhET Energy Skate Park: Basics (change height and mass); the ball-and-cup video; a table and line chart of PE, KE and PE + KE against h; an AI answer with a mistake (no square root); input – model – display." },
+        sanPham: { vi: "Dự đoán và kết luận ghi trong vở; bảng tính, biểu đồ của nhóm; chỉ ra lỗi AI, v = √(2gh) ≈ 6,26 m/s.", en: "Predictions and conclusions in notebooks; each group's spreadsheet and chart; the AI mistake found, v = √(2gh) ≈ 6.26 m/s." },
+        toChuc: {
+          chuyenGiao: "GV yêu cầu dự đoán trước khi chạy mô phỏng và xem video (slide 15, phần thêm, 6 phút – lớp không có mạng thì làm thí nghiệm bi lăn – cốc giấy); giao nhóm lập kế hoạch khảo sát vật rơi, nhập bảng số liệu mẫu vào bảng tính (slide 16); giao nhiệm vụ tìm lỗi câu trả lời AI (slide 17).",
+          thucHien: "Học sinh ghi dự đoán; quan sát cột năng lượng khi đổi độ cao, khối lượng; nhóm nhập công thức =0.5*9.8*A2, =0.5*0.5*B2^2, vẽ biểu đồ; kiểm tra đơn vị của 2gh để tìm lỗi AI.",
+          baoCao: "Nhóm đọc kết luận “thế năng giảm bao nhiêu thì động năng tăng bấy nhiêu”; giơ biểu đồ; chỉ ra lỗi AI và đáp số đúng.",
+          ketLuan: "GV chốt: khi chỉ có trọng lực, lượng tăng động năng bằng lượng giảm thế năng (học kĩ ở Bài 26); số liệu thật hao hụt nhỏ do lực cản – báo cáo trung thực; luôn kiểm chứng kết quả AI bằng công thức và đơn vị."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [18, 19], tiet: 2,
+        mucTieu: { vi: "Củng cố khái niệm, công thức động năng, thế năng; vận dụng định lí động năng cho vật trượt, viên đạn.", en: "Practise the KE and PE ideas and formulas; use the work–energy theorem for a sliding block and a bullet." },
+        noiDung: { vi: "Trò chơi lật mảnh ghép (7 câu + ô may mắn); bài vật trượt dốc 0,8 m và viên đạn xuyên gỗ.", en: "The mystery-box game (7 questions + a lucky box); the 0.8 m slope and the bullet through wood." },
+        sanPham: { vi: "Điểm các đội; lời giải v = 4 m/s; F_c = 8 000 N.", en: "Team scores; answers v = 4 m/s and F_r = 8 000 N." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi lật mảnh ghép theo 4 đội (slide 18, 6 phút); giao bài 1 cá nhân, bài 2 theo cặp (slide 19).",
+          thucHien: "Các đội chọn hộp, bàn 20 giây, trả lời; học sinh giải vào vở, đối chiếu với bạn.",
+          baoCao: "Đội trả lời bằng tiếng Anh được 2 điểm; một học sinh lên bảng giải bài 1.",
+          ketLuan: "GV sửa lỗi thường gặp (quên đổi g → kg, cm → m; quên dấu âm của công cản). Bài 2 có thể giao về nhà."
+        } },
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [20, 20], tiet: 2,
+        mucTieu: { vi: "Phân tích sự thay đổi năng lượng trong đời sống (xích đu, thuỷ điện, an toàn giao thông, vật rơi từ trên cao).", en: "Analyse energy changes in everyday life (swings, hydropower, road safety, falling objects)." },
+        noiDung: { vi: "Các ví dụ thực tế; câu hỏi chậu cây 2 kg rơi từ 15 m.", en: "Real-life examples; the 2 kg flower pot falling 15 m." },
+        sanPham: { vi: "Đáp án 300 J; mỗi học sinh nêu thêm một ví dụ.", en: "The answer 300 J; one more example from each student." },
+        toChuc: {
+          chuyenGiao: "GV nêu các tình huống, yêu cầu học sinh cho thêm một ví dụ bằng tiếng Anh.",
+          thucHien: "Học sinh thảo luận cặp 1 phút, chọn đáp án câu hỏi nhanh.",
+          baoCao: "2–3 học sinh nêu ví dụ; lớp nhận xét.",
+          ketLuan: "GV chốt và giáo dục an toàn: không ném đồ từ trên cao, không chạy quá tốc độ."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [21, 24], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức, thuật ngữ Anh – Việt; kiểm tra nhanh; giao nhiệm vụ về nhà.", en: "Sum up knowledge and English terms; quick check; give homework." },
+        noiDung: { vi: "Trò chơi ghép thẻ, Đúng/Sai (phần thêm); phần Ghi nhớ; bài tập về nhà; chào lớp.", en: "Match the cards, true or false (extra); the Remember box; homework; goodbye." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà (bảng tính, bài viên đạn, bài ô tô 1,8·10⁵ J).", en: "Game results; homework written down (spreadsheet, bullet problem, car problem 1.8 × 10⁵ J)." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 21), đúng/sai nếu còn giờ (slide 22), chiếu tổng kết (slide 23).",
+          thucHien: "Đội cử bạn lên ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ Đúng/Sai trong 15 giây.",
+          baoCao: "Đội nhanh, đúng được khen; học sinh sửa lại câu sai.",
+          ketLuan: "GV tổng kết Wđ = ½mv², Wt = mgh, định lí động năng; giao bài tập, dặn đọc trước Bài 26; chào lớp (slide 24)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -48,7 +144,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["kinetic energy", "/kɪˈnetɪk ˈenədʒi/", "động năng"], ["potential energy", "/pəˈtenʃl ˈenədʒi/", "thế năng"], ["mechanical energy", "/məˈkænɪkl ˈenədʒi/", "cơ năng"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 24). Tiết 1: kiểm tra bài cũ (vòng quay may mắn), tàu lượn, I. Động năng (phiếu học tập 1, khái niệm, công thức, liên hệ động năng – công, định lí động năng), phiếu học tập 2 (slide 1–10). Tiết 2: II. Thế năng (phiếu học tập 3, công thức Wt = mgh, mốc thế năng, công của lực thế, phiếu học tập 4), khảo sát động năng – thế năng bằng bảng tính, mô phỏng và AI, trò chơi lật mảnh ghép, luyện tập, vận dụng, củng cố (slide 11–22). Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 24). Tiết 1: kiểm tra bài cũ (vòng quay may mắn), tàu lượn, I. Động năng (phiếu học tập 1, khái niệm, công thức, liên hệ động năng – công, định lí động năng), phiếu học tập 2 (slide 1–10). Tiết 2: II. Thế năng (phiếu học tập 3, công thức Wt = mgh, mốc thế năng, công của lực thế, phiếu học tập 4), góc thí nghiệm (mô phỏng PhET, video thật – phần thêm), khảo sát động năng – thế năng bằng bảng tính, mô phỏng và AI, trò chơi lật mảnh ghép, luyện tập, vận dụng, củng cố (slide 11–24). Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -98,13 +194,14 @@ window.BAI_GIANG = {
         ["A simulation is only as good as its model. We check it with physics.", "Mô phỏng chỉ tốt khi mô hình của nó đúng. Ta kiểm tra bằng vật lí."]
       ],
       hoiGV: [["Have you ever used a PhET simulation?", "Em đã dùng mô phỏng PhET bao giờ chưa?", "Yes/No – PhET is a free simulation website (trang mô phỏng miễn phí)."]],
+      lenh: [["Read the codes. Which activity uses a spreadsheet?", "Đọc các mã. Hoạt động nào dùng bảng tính?"]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["input data", "/ˈɪnpʊt ˈdeɪtə/", "dữ liệu đầu vào"], ["chart", "/tʃɑːt/", "biểu đồ"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 15 (khảo sát bằng bảng tính, xử lí lỗi cảm biến) và slide 16 (mô phỏng, AI, đánh giá video)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 15 (mô phỏng PhET, thí nghiệm thật), slide 16 (khảo sát bằng bảng tính, xử lí lỗi cảm biến) và slide 17 (mô phỏng, AI, đánh giá video)."
     },
 
     /* ===== 4. Kiểm tra bài cũ ===== */
     {
-      phut: 5,
+      phut: 6,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Vòng quay may mắn: Kiểm tra bài cũ", en: "Lucky wheel: Review of Lesson 23" },
       khoi: [
@@ -160,7 +257,7 @@ window.BAI_GIANG = {
 
     /* ===== 6. PHT1: sóng thần, thiên thạch ===== */
     {
-      phut: 5,
+      phut: 6,
       hd: { vi: "Tiết 1 · I. Động năng", en: "Period 1 · I. Kinetic energy" },
       tieu: { vi: "Phiếu học tập số 1: Sóng thần và thiên thạch", en: "Worksheet 1: Tsunamis and meteorites" },
       khoi: [
@@ -209,7 +306,7 @@ window.BAI_GIANG = {
 
     /* ===== 8. Khái niệm, công thức động năng ===== */
     {
-      phut: 5,
+      phut: 6,
       hd: { vi: "Tiết 1 · I. Động năng", en: "Period 1 · I. Kinetic energy" },
       tieu: { vi: "1. Khái niệm động năng", en: "1. Kinetic energy" },
       khoi: [
@@ -245,7 +342,7 @@ window.BAI_GIANG = {
 
     /* ===== 9. Động năng và công ===== */
     {
-      phut: 7,
+      phut: 8,
       hd: { vi: "Tiết 1 · I. Động năng", en: "Period 1 · I. Kinetic energy" },
       tieu: { vi: "2. Liên hệ giữa động năng và công của lực", en: "2. Kinetic energy and work" },
       khoi: [
@@ -257,7 +354,7 @@ window.BAI_GIANG = {
             { ghiNho: [
               { vi: "**Định lí động năng:** A = Wđ₂ − Wđ₁ = ½mv₂² − ½mv₁². Công dương → động năng tăng; công âm → động năng giảm.", en: "**Work–energy theorem:** A = KE₂ − KE₁ = ½mv₂² − ½mv₁². Positive work → KE increases; negative work → KE decreases." }
             ] } ],
-          [ { hinh: "../bai/hinh/vl10-b25-phanh-xe.svg", w: 520, h: 335, alt: "Xe 1000 kg đang chạy 20 m/s phanh dừng sau 40 m",
+          [ { hinh: "vl10-bai25/phanh-xe.svg", w: 560, h: 360, alt: "Xe 1 000 kg đang chạy 20 m/s phanh, dừng sau 40 m",
               chu: { vi: "Phanh xe: m = 1 000 kg, v₀ = 20 m/s, dừng sau 40 m.", en: "Braking: m = 1 000 kg, v₀ = 20 m/s, stops after 40 m." } },
             { p: { vi: "A_phanh = 0 − ½·1 000·20² = −200 000 J → F_phanh = 200 000 : 40 = **5 000 N**.", en: "A_brake = 0 − ½ × 1 000 × 20² = −200 000 J → F_brake = 200 000 ÷ 40 = **5 000 N**." } } ]
         ] },
@@ -279,12 +376,12 @@ window.BAI_GIANG = {
       ],
       lenh: [["Follow the steps on the board and derive the formula with me.", "Theo dõi bảng và cùng suy ra công thức."]],
       tu: [["brake", "/breɪk/", "phanh"], ["braking distance", "/ˈbreɪkɪŋ ˈdɪstəns/", "quãng đường phanh"], ["change in", "/tʃeɪndʒ ɪn/", "độ biến thiên"]],
-      meo: "Theo PowerPoint của thầy, slide “2. Liên hệ giữa động năng và công của lực” (ban đầu đứng yên: Wđ = A). Định lí biến thiên động năng bổ sung theo Phụ lục I (“sử dụng định lí biến thiên động năng để giải các bài toán về công và tốc độ”). Hình dùng lại từ trang bài học; đã tính lại: ½·1 000·400 = 200 000 J; 200 000/40 = 5 000 N."
+      meo: "Theo PowerPoint của thầy, slide “2. Liên hệ giữa động năng và công của lực” (ban đầu đứng yên: Wđ = A). Định lí biến thiên động năng bổ sung theo Phụ lục I (“sử dụng định lí biến thiên động năng để giải các bài toán về công và tốc độ”). Hình: bản sao song ngữ của hình trang bài học; đã tính lại: ½·1 000·400 = 200 000 J; 200 000/40 = 5 000 N."
     },
 
     /* ===== 10. PHT2: bóng chạm sàn ===== */
     {
-      phut: 2,
+      phut: 3,
       hd: { vi: "Tiết 1 · I. Động năng", en: "Period 1 · I. Kinetic energy" },
       tieu: { vi: "Phiếu học tập số 2: Quả bóng chạm sàn", en: "Worksheet 2: A ball hits the floor" },
       khoi: [
@@ -302,6 +399,7 @@ window.BAI_GIANG = {
         ["Next, we study potential energy.", "Tiếp theo, ta học về thế năng."]
       ],
       hoiGV: [["Why does the ball bounce back up?", "Vì sao bóng nảy lên?", "Elastic PE changes back into KE (thế năng đàn hồi chuyển lại thành động năng)."]],
+      lenh: [["Drop a ball on your desk and listen. Then discuss in pairs.", "Thả một quả bóng xuống bàn và lắng nghe. Sau đó thảo luận theo cặp."]],
       tu: [["elastic potential energy", "/ɪˈlæstɪk pəˈtenʃl ˈenədʒi/", "thế năng đàn hồi"], ["squash", "/skwɒʃ/", "nén, ép bẹp"]],
       meo: "Theo PowerPoint của thầy, “Phiếu học tập số 2” câu 1 – chuyển tiếp sang II. Thế năng. Đáp án PowerPoint ghi “động năng chuyển hoá thành thế năng” → ghi rõ là thế năng đàn hồi, kèm nhiệt năng, năng lượng âm."
     },
@@ -345,7 +443,7 @@ window.BAI_GIANG = {
               { vi: "h: độ cao so với **mốc thế năng** (thường chọn mặt đất, Wt = 0).", en: "h: the height above the **zero level** (usually the ground, where PE = 0)." },
               { vi: "Giá trị Wt phụ thuộc cách chọn mốc; vật ở dưới mốc thì Wt < 0.", en: "The value of PE depends on the zero level; below the zero level, PE < 0." }
             ] } ],
-          [ { hinh: "../bai/hinh/vl10-b25-moc-the-nang.svg", w: 520, h: 520, alt: "Vật 2 kg ở độ cao 10 m với ba mốc thế năng: mặt đất, ban công 4 m, nóc nhà 15 m",
+          [ { hinh: "vl10-bai25/moc-the-nang.svg", w: 560, h: 540, alt: "Vật 2 kg ở độ cao 10 m với ba mốc thế năng: mặt đất, ban công 4 m, nóc nhà 15 m",
               chu: { vi: "m = 2 kg ở độ cao 10 m: mốc đất Wt = 200 J; mốc ban công (4 m) 120 J; mốc nóc nhà (15 m) −100 J.", en: "m = 2 kg at 10 m: ground as zero PE = 200 J; balcony (4 m) 120 J; roof (15 m) −100 J." } } ]
         ] },
         { hoi: {
@@ -366,7 +464,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Choose the zero level first, then calculate.", "Chọn mốc trước, rồi tính."]],
       tu: [["gravitational potential energy", "/ˌɡrævɪˈteɪʃənl pəˈtenʃl ˈenədʒi/", "thế năng trọng trường"], ["height", "/haɪt/", "độ cao"], ["balcony", "/ˈbælkəni/", "ban công"]],
-      meo: "Theo PowerPoint của thầy, slide “II. 1. Khái niệm thế năng trọng trường” (Wt = P.h = mgh; lưu ý độ lớn thế năng phụ thuộc việc chọn mốc). Hình dùng lại từ trang bài học (2·10·10 = 200 J; 2·10·6 = 120 J; 2·10·(−5) = −100 J). SGK có thể viết Wt = mgz – nhắc học sinh hai cách viết."
+      meo: "Theo PowerPoint của thầy, slide “II. 1. Khái niệm thế năng trọng trường” (Wt = P.h = mgh; lưu ý độ lớn thế năng phụ thuộc việc chọn mốc). Hình: bản sao song ngữ của hình trang bài học (2·10·10 = 200 J; 2·10·6 = 120 J; 2·10·(−5) = −100 J). SGK KNTT viết Wt = P·h = mgh; một số tài liệu viết mgz (z là độ cao) – hộp quà số 6 dùng cách viết này."
     },
 
     /* ===== 13. Thế năng và công của lực thế ===== */
@@ -375,9 +473,13 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 2 · II. Thế năng", en: "Period 2 · II. Potential energy" },
       tieu: { vi: "2. Liên hệ giữa thế năng và công", en: "2. Potential energy and work" },
       khoi: [
-        { ghiNho: [
-          { vi: "Thế năng của vật ở độ cao h có độ lớn bằng công của lực dùng để **nâng đều** vật lên độ cao đó: **A = Wt = mgh**.", en: "The PE of an object at height h equals the work done to **lift it steadily** to that height: **A = PE = mgh**." },
-          { vi: "Công của trọng lực khi vật đi từ độ cao h₁ xuống h₂: **A_P = mgh₁ − mgh₂ = Wt₁ − Wt₂** – chỉ phụ thuộc vị trí đầu, cuối, **không phụ thuộc đường đi**.", en: "Work done by gravity from height h₁ to h₂: **A_W = mgh₁ − mgh₂ = PE₁ − PE₂** – it depends only on the start and end positions, **not on the path**." }
+        { cot: [
+          [ { ghiNho: [
+            { vi: "Thế năng của vật ở độ cao h có độ lớn bằng công của lực dùng để **nâng đều** vật lên độ cao đó: **A = Wt = mgh**.", en: "The PE of an object at height h equals the work done to **lift it steadily** to that height: **A = PE = mgh**." },
+            { vi: "Công của trọng lực khi vật đi từ độ cao h₁ xuống h₂: **A_P = mgh₁ − mgh₂ = Wt₁ − Wt₂** – chỉ phụ thuộc vị trí đầu, cuối, **không phụ thuộc đường đi**.", en: "Work done by gravity from height h₁ to h₂: **A_g = mgh₁ − mgh₂ = PE₁ − PE₂**. It depends only on the start and end positions, **not on the path**." }
+          ] } ],
+          [ { hinh: "vl10-bai25/cong-trong-luc.svg", w: 560, h: 380, alt: "Ba đường đi khác nhau từ cùng độ cao h xuống mặt đất: rơi thẳng, máng cong, đường gấp khúc",
+              chu: { vi: "Ba đường đi khác nhau, cùng hiệu độ cao h → công của trọng lực bằng nhau: A = mgh.", en: "Three different paths, the same drop in height h → the same work done by gravity: A = mgh." } } ]
         ] },
         { hoi: {
           cau: { vi: "Hai viên bi giống nhau từ cùng độ cao: một rơi thẳng, một lăn theo máng cong xuống đất. Công của trọng lực", en: "Two identical marbles start at the same height: one falls straight down, one rolls down a curved track to the ground. The work done by gravity is" },
@@ -390,9 +492,10 @@ window.BAI_GIANG = {
         ["To lift an object steadily, the work we do is stored as potential energy.", "Khi nâng đều một vật, công ta thực hiện được dự trữ dưới dạng thế năng."],
         ["The work done by gravity does not depend on the path. It only depends on the heights.", "Công của trọng lực không phụ thuộc đường đi, chỉ phụ thuộc độ cao."]
       ],
-      hoiGV: [["When an object falls, is the work done by gravity positive or negative?", "Khi vật rơi xuống, công của trọng lực dương hay âm?", "Positive, and PE decreases (dương, thế năng giảm)."]],
+      hoiGV: [["When an object falls, is the work done by gravity positive or negative?", "Khi vật rơi xuống, công của trọng lực dương hay âm?", "Positive, and PE decreases (dương, thế năng giảm)."], ["Look at paths 1, 2 and 3. On which path does gravity do the most work?", "Nhìn ba đường 1, 2, 3. Trên đường nào trọng lực sinh công lớn nhất?", "The same on all three: A = mgh (bằng nhau)."]],
+      lenh: [["Point to the start and the end of each path.", "Chỉ điểm đầu và điểm cuối của mỗi đường đi."]],
       tu: [["conservative force", "/kənˈsɜːvətɪv fɔːs/", "lực thế"], ["path", "/pɑːθ/", "đường đi"], ["steadily", "/ˈstedəli/", "đều"]],
-      meo: "Theo PowerPoint của thầy, slide “II. 2. Liên hệ giữa thế năng và công của lực thế” (A_thế = Wt; công của lực thế không phụ thuộc quãng đường, chỉ phụ thuộc chênh lệch độ cao)."
+      meo: "Theo PowerPoint của thầy, slide “II. 2. Liên hệ giữa thế năng và công của lực thế” (A_thế = Wt; công của lực thế không phụ thuộc quãng đường, chỉ phụ thuộc chênh lệch độ cao). Hình tự vẽ (minh hoạ): chỉ vào từng đường 1, 2, 3, hỏi lớp công nào lớn nhất trước khi chốt. Tiếng Anh: A_g = work done by gravity (tiếng Việt A_P)."
     },
 
     /* ===== 14. PHT4: cần cẩu, mặt phẳng nghiêng ===== */
@@ -408,10 +511,12 @@ window.BAI_GIANG = {
               { vi: "Wt(B) = mgh = 500·9,8·40 = **1,96·10⁵ J**.", en: "PE at B = mgh = 500 × 9.8 × 40 = **1.96 × 10⁵ J**." },
               { vi: "Công tối thiểu (nâng đều): A = Wt = **1,96·10⁵ J**.", en: "Minimum work (lifting steadily): A = PE = **1.96 × 10⁵ J**." }
             ] } ],
-          [ { p: { vi: "**Câu 2.** Chứng minh có thể dùng mặt phẳng nghiêng dài l, cao h (không ma sát) để đưa vật lên với lực nhỏ hơn trọng lượng P.", en: "**Question 2.** Show that a frictionless ramp of length l and height h lets us raise an object with a force smaller than its weight W." } },
+          [ { p: { vi: "**Câu 2.** Chứng minh có thể dùng mặt phẳng nghiêng dài l, cao h (không ma sát) để đưa vật lên với lực nhỏ hơn trọng lượng P.", en: "**Question 2.** Show that a frictionless ramp of length l and height h lets us raise an object with a force smaller than its weight P." } },
+            { hinh: "vl10-bai25/mat-phang-nghieng.svg", w: 560, h: 340, alt: "Kéo vật lên mặt phẳng nghiêng dài l, cao h bằng lực F song song mặt nghiêng",
+              chu: { vi: "Kéo đều vật lên dốc: F·l = P·h.", en: "Pulling the object steadily up the ramp: F·l = P·h." } },
             { ds: [
-              { vi: "Công của lực kéo: A_F = F·l; thế năng vật nhận được: Wt = P·h.", en: "Work of the pulling force: A_F = F·l; PE gained: PE = W·h." },
-              { vi: "F·l = P·h, mà l > h ⇒ **F < P**.", en: "F·l = W·h, and l > h ⇒ **F < W**." }
+              { vi: "Công của lực kéo: A_F = F·l; thế năng vật nhận được: Wt = P·h.", en: "Work done by the pulling force: A_F = F·l. PE gained: PE = P·h." },
+              { vi: "F·l = P·h, mà l > h ⇒ **F < P**.", en: "F·l = P·h, and l > h ⇒ **F < P**." }
             ] } ]
         ] }
       ],
@@ -422,10 +527,67 @@ window.BAI_GIANG = {
       hoiGV: [["Why do we choose the zero level at A?", "Vì sao chọn mốc thế năng tại A?", "Then PE at A is zero and the calculation is simple (Wt tại A bằng 0, dễ tính)."]],
       lenh: [["Work in groups. Group 1 and 2: Question 1. Group 3 and 4: Question 2.", "Làm nhóm. Nhóm 1, 2: câu 1. Nhóm 3, 4: câu 2."]],
       tu: [["building material", "/ˈbɪldɪŋ məˈtɪəriəl/", "vật liệu xây dựng"], ["ramp", "/ræmp/", "mặt phẳng nghiêng"], ["prove", "/pruːv/", "chứng minh"]],
-      meo: "Theo PowerPoint của thầy, “Phiếu học tập số 4” (cần cẩu 500 kg, h = 40 m, g = 9,8 → 1,96·10⁵ J – đã tính lại; mặt phẳng nghiêng Hình 25.7). Độ cao 40 m lấy theo lời giải PowerPoint (Hình 25.6 bị mất)."
+      meo: "Theo PowerPoint của thầy, “Phiếu học tập số 4” (cần cẩu 500 kg, h = 40 m, g = 9,8 → 1,96·10⁵ J – đã tính lại; mặt phẳng nghiêng Hình 25.7). Độ cao 40 m lấy theo lời giải PowerPoint (Hình 25.6 bị mất), khớp lời giải SGK trên vietjack.com (Wt = 196 000 J). Hình mặt phẳng nghiêng tự vẽ (minh hoạ cho Hình 25.7); tiếng Anh dùng P cho trọng lượng cho khớp tiếng Việt."
     },
 
-    /* ===== 15. Khảo sát Wđ tăng – Wt giảm ===== */
+    /* ===== 15. Góc thí nghiệm: mô phỏng và thí nghiệm thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Động năng, thế năng phụ thuộc vào gì? Mô phỏng và thí nghiệm thật", en: "What do KE and PE depend on? A simulation and a real experiment" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Công viên trượt ván – năng lượng (PhET)", en: "Energy Skate Park: Basics (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/energy-skate-park-basics/latest/energy-skate-park-basics_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Energy Skate Park: Basics”",
+              ds: [
+                { vi: "Mở màn hình Intro, chọn đường trượt hình chữ U, bật Bar Graph (biểu đồ cột) và Speed (tốc độ).", en: "Open the Intro screen. Choose the U-shaped track. Turn on Bar Graph and Speed." },
+                { vi: "Thả người trượt ở độ cao thấp, rồi ở độ cao gấp đôi. Dự đoán: ở đáy, động năng tăng thế nào?", en: "Release the skater from a low point, then from twice the height. Predict: how does the KE at the bottom change?" },
+                { vi: "Quan sát cột PE ở đỉnh và cột KE ở đáy: thế năng giảm bao nhiêu thì động năng tăng bấy nhiêu.", en: "Watch the PE bar at the top and the KE bar at the bottom: the PE lost equals the KE gained." },
+                { vi: "Kéo thanh Mass sang lớn hơn, thả lại ở cùng độ cao: thế năng ở đỉnh và động năng ở đáy đều lớn hơn.", en: "Move the Mass slider to a bigger mass and release from the same height: the PE at the top and the KE at the bottom are both bigger." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Bóng lăn từ máng nghiêng đẩy cốc (thí nghiệm thật)", en: "A ball rolls down a ramp and pushes a cup (real experiment)" },
+              yt: "Hqfg7eDzXt8",
+              nguon: "YouTube – kênh Homemade Science with Bruce Yeany, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Potential Kinetic Energy Investigation /// Homemade Science with Bruce Yeany”",
+              ds: [
+                { vi: "Trước khi xem: thả bóng ở vị trí cao hơn trên máng thì cốc bị đẩy xa hơn hay gần hơn?", en: "Before watching: if the ball starts higher on the ramp, will the cup move farther or less far?" },
+                { vi: "Quan sát: bóng có thế năng lớn hơn → ở chân máng có động năng lớn hơn → đẩy cốc đi xa hơn.", en: "Watch: more PE at the start → more KE at the bottom → the cup moves farther." },
+                { vi: "Giải thích bằng định lí động năng: động năng của bóng bằng công thắng ma sát khi đẩy cốc.", en: "Explain with the work–energy theorem: the ball's KE does work against friction as it pushes the cup." }
+              ],
+              ghi: { vi: "Làm lại ở lớp: thước có rãnh kê nghiêng, viên bi, cốc giấy cắt một khe; đo quãng đường cốc trượt.", en: "Repeat it in class: a grooved ruler as a ramp, a marble and a paper cup with a slot; measure how far the cup slides." }
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's see how kinetic energy and potential energy change, first in a simulation, then in a real experiment.", "Cùng xem động năng và thế năng thay đổi thế nào, trước hết bằng mô phỏng, sau đó bằng thí nghiệm thật."],
+        ["The higher the skater starts, the more potential energy he or she has.", "Người trượt xuất phát càng cao thì thế năng càng lớn."],
+        ["At the bottom, this potential energy has become kinetic energy.", "Ở đáy, thế năng này đã chuyển thành động năng."],
+        ["In the video, a ball with more energy pushes the cup farther.", "Trong video, quả bóng có năng lượng lớn hơn đẩy cốc đi xa hơn."]
+      ],
+      hoiGV: [
+        ["If we release the skater from twice the height, what happens to the KE at the bottom?", "Thả người trượt từ độ cao gấp đôi thì động năng ở đáy thế nào?", "It doubles, because the PE lost doubles: KE = mgh (tăng gấp đôi)."],
+        ["Why does a heavier skater have more KE at the bottom?", "Vì sao người trượt nặng hơn có động năng ở đáy lớn hơn?", "PE = mgh is bigger, so more PE changes into KE (thế năng ban đầu lớn hơn)."],
+        ["Why does the cup stop in the end?", "Vì sao cuối cùng cốc dừng lại?", "Friction does negative work and takes away the KE (ma sát sinh công âm)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Change only one thing at a time: the height or the mass.", "Mỗi lần chỉ thay đổi một yếu tố: độ cao hoặc khối lượng."]
+      ],
+      tu: [["bar graph", "/bɑː ɡrɑːf/", "biểu đồ cột"], ["release", "/rɪˈliːs/", "thả"], ["skater", "/ˈskeɪtə(r)/", "người trượt ván"], ["friction", "/ˈfrɪkʃn/", "ma sát"]],
+      meo: "Slide thêm (Phụ lục I: dùng hình ảnh, ví dụ thực tiễn phân biệt động năng – thế năng; lập kế hoạch tìm hiểu mối quan hệ giữa lượng tăng động năng và lượng giảm thế năng; khung 3439 NLc: dùng PhET). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video, tiếng Anh, không cần nghe hết – tắt tiếng và tự giảng). Mô phỏng ở màn hình Intro không có ma sát nên tổng năng lượng không đổi; màn hình Friction dùng cho Bài 26. Không có mạng: làm thí nghiệm bi lăn – cốc giấy ngay tại lớp, rồi chuyển sang slide 16 (khảo sát bằng bảng tính).",
+      them: true
+    },
+
+    /* ===== 16. Khảo sát Wđ tăng – Wt giảm ===== */
     {
       phut: 5,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -465,7 +627,7 @@ window.BAI_GIANG = {
       meo: "Theo Phụ lục I (năng lực: đề xuất vấn đề, lập kế hoạch tìm hiểu mối quan hệ giữa lượng tăng động năng và lượng giảm thế năng; phẩm chất trung thực, vẽ đồ thị biến thiên năng lượng) và năng lực số 3.2.NC1a, 5.1.NC1b. Bảng là số liệu minh hoạ (lí thuyết không cản: v = 3,13; 4,43; 5,42; 6,26 m/s), đã tính lại Wt = 0,5·9,8·h, Wđ = 0,25·v². Không có thiết bị: dùng bảng mẫu này vẽ đồ thị trên giấy. Bảo toàn cơ năng học kĩ ở Bài 26."
     },
 
-    /* ===== 16. Mô phỏng và AI ===== */
+    /* ===== 17. Mô phỏng và AI ===== */
     {
       phut: 5,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -495,10 +657,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Find the mistake in the AI answer.", "Tìm lỗi sai trong câu trả lời của AI."], ["Change only one variable at a time.", "Mỗi lần chỉ thay đổi một đại lượng."]],
       tu: [["square root", "/skweə ruːt/", "căn bậc hai"], ["mathematical model", "/ˌmæθəˈmætɪkl ˈmɒdl/", "mô hình toán học"], ["predict", "/prɪˈdɪkt/", "dự đoán"], ["realistic", "/ˌriːəˈlɪstɪk/", "đúng thực tế"]],
-      meo: "Theo mục tiêu tích hợp AI (mô hình mô phỏng trực quan hoá năng lượng theo tốc độ, độ cao; dự đoán kết quả va chạm), khung 3439 NLc (PhET), NLd (cấu trúc hệ mô phỏng) và năng lực số 1.2.NC1b. Phụ lục ghi “PhET tích hợp AI” – PhET là mô phỏng dựa trên mô hình vật lí; phần AI ở đây là trợ lí AI dự đoán tốc độ chạm đất, có câu trả lời mẫu cài lỗi (không cần mạng). Đã tính lại: √(2·9,8·2) = 6,26 m/s; 39,2·3,6 = 141 km/h. Lớp có máy: mở PhET Energy Skate Park (cần mạng hoặc bản tải sẵn)."
+      meo: "Theo mục tiêu tích hợp AI (mô hình mô phỏng trực quan hoá năng lượng theo tốc độ, độ cao; dự đoán kết quả va chạm), khung 3439 NLc (PhET), NLd (cấu trúc hệ mô phỏng) và năng lực số 1.2.NC1b. Phụ lục ghi “PhET tích hợp AI” – PhET là mô phỏng dựa trên mô hình vật lí; phần AI ở đây là trợ lí AI dự đoán tốc độ chạm đất, có câu trả lời mẫu cài lỗi (không cần mạng). Đã tính lại: √(2·9,8·2) = 6,26 m/s; 39,2·3,6 = 141 km/h. Lớp có máy: mở PhET Energy Skate Park ở slide 15 (cần mạng hoặc bản tải sẵn)."
     },
 
-    /* ===== 17. Lật mảnh ghép → hộp quà ===== */
+    /* ===== 18. Lật mảnh ghép → hộp quà ===== */
     {
       phut: 6,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -542,7 +704,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Trò chơi lật mảnh ghép” (10 câu; mảnh 7 là ô may mắn; bức tranh ẩn là “một ứng dụng của việc chuyển hoá động năng và thế năng”). Chọn 7 câu + ô may mắn vào hộp quà; câu 2 và câu 8 đưa vào trò Đúng/Sai. Đáp án giữ đúng PowerPoint (B, C, D, D, B, C, D) – đã kiểm tra lại."
     },
 
-    /* ===== 18. Luyện tập tự luận ===== */
+    /* ===== 19. Luyện tập tự luận ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -563,7 +725,7 @@ window.BAI_GIANG = {
       meo: "Bài tập do người soạn thêm theo Phụ lục I (vận dụng công thức cho vật rơi, trượt; định lí biến thiên động năng). Đã tính lại: √16 = 4 m/s; ½·0,01·(10 000 − 90 000) = −400 J; 400/0,05 = 8 000 N. Bài 2 có thể giao về nhà."
     },
 
-    /* ===== 19. Vận dụng ===== */
+    /* ===== 20. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
@@ -592,7 +754,7 @@ window.BAI_GIANG = {
       meo: "Liên hệ thực tế theo Phụ lục I (phân tích sự thay đổi năng lượng trong đời sống; tàu lượn, xích đu) và câu hỏi tàu lượn ở đầu bài. Đã tính lại: 2·10·15 = 300 J. Lồng ghép giáo dục an toàn: không ném vật từ trên cao."
     },
 
-    /* ===== 20. Ghép thẻ ===== */
+    /* ===== 21. Ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -655,7 +817,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Câu 1, 2 lấy từ câu hỏi số 2, số 8 của trò lật mảnh ghép trong PowerPoint; các câu còn lại do người soạn thêm."
     },
 
-    /* ===== 22. Tổng kết ===== */
+    /* ===== 23. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -669,7 +831,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành bảng tính và biểu đồ Wđ, Wt, Wđ + Wt theo h (slide 15); nhận xét sai số.", en: "Finish the spreadsheet and the chart of KE, PE and KE + PE against h (slide 15); comment on the errors." },
+          { vi: "Hoàn thành bảng tính và biểu đồ Wđ, Wt, Wđ + Wt theo h (slide 16); nhận xét sai số.", en: "Finish the spreadsheet and the chart of KE, PE and KE + PE against h (slide 16); comment on the errors." },
           { vi: "Bài 2 (viên đạn) nếu chưa làm xong.", en: "Problem 2 (the bullet) if you have not finished it." },
           { vi: "Ô tô 1,2 tấn tăng tốc từ 10 m/s lên 20 m/s. Tính công của hợp lực. (Đáp số: 1,8·10⁵ J)", en: "A 1.2-tonne car speeds up from 10 m/s to 20 m/s. Find the work done by the net force. (Answer: 1.8 × 10⁵ J)" },
           { vi: "Đọc trước Bài 26. Cơ năng và định luật bảo toàn cơ năng.", en: "Read Lesson 26. Mechanical energy and the law of conservation of mechanical energy." }

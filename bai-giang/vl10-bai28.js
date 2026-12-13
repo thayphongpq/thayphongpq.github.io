@@ -15,13 +15,119 @@
    Thầy/cô nên kiểm tra lại:
    - Cách chia mục I (Động lượng), II (Xung lượng của lực, F⃗Δt = Δp⃗), III (Ứng dụng) theo trang bài học và Phụ lục I;
      nếu SGK KNTT xếp “mối liên hệ giữa lực và tốc độ thay đổi động lượng” sang bài khác thì dời slide 10–13 cho khớp.
-   - Ví dụ quả bóng tennis (slide 14): khối lượng ≈ 58 g theo quy chuẩn bóng tennis; tốc độ và thời gian tiếp xúc
+   - Ví dụ quả bóng tennis (slide 15): khối lượng ≈ 58 g theo quy chuẩn bóng tennis; tốc độ và thời gian tiếp xúc
      (20 m/s, 30 m/s, 0,005 s) là SỐ LIỆU MINH HOẠ. Ví dụ cú sút bóng đá (25 m/s, 0,01 s) cũng là số liệu minh hoạ.
-   - Thời gian dừng có/không có túi khí (0,2 s; 0,01 s) theo trang bài học, là số liệu minh hoạ. */
+   - Thời gian dừng có/không có túi khí (0,2 s; 0,01 s) theo trang bài học, là số liệu minh hoạ.
+   Rà soát 13/12/2026: đối chiếu cấu trúc SGK (I. Động lượng; II. Xung lượng của lực, liên hệ F⃗Δt = Δp⃗, dạng tổng quát
+   định luật 2 Newton – theo tóm tắt lí thuyết KNTT trên vietjack.com) → giữ slide 10–13; tính lại mọi phép tính (đúng);
+   tiếng Anh: “size” → “magnitude” (8 chỗ, thêm từ magnitude ở slide 6); hình: sửa nhãn p_B đè nhau ở p-va-wd.svg,
+   thay 2 hình chung (chỉ tiếng Việt) bằng bản sao song ngữ vl10-bai28/bong-dap-tuong.svg, vl10-bai28/luc-va-cham.svg;
+   thêm slide 14 thí nghiệm (them): PhET Collision Lab (màn Intro, bật mũi tên Momentum) + video YouTube “Throwing an egg
+   into a bedsheet” (MillerSTEM); slide 14–23 cũ thành 15–24, đã sửa các chỗ nhắc số slide; thêm khbd 8 hoạt động.
+   Thầy xem lại: tiết 1 (slide 1–11) dự kiến 50 phút – nếu thiếu giờ chuyển ví dụ 1 sang đầu tiết 2; mục “III. Ứng dụng”
+   là cách chia của người soạn (tóm tắt lí thuyết SGK không có mục III riêng). */
 window.BAI_GIANG = {
   ma: "vl10-bai28",
   tomTat: "../#/bai/bai-28-dong-luong",
   tieuDe: { vi: "Bài 28. Động lượng", en: "Lesson 28. Momentum" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai28.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 28 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, máy chiếu (hoặc TV), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video.", en: "Computer, projector (or TV), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
+        { vi: "Thí nghiệm thả trứng: 2 quả trứng luộc, 1 chiếc gối (hoặc tấm vải căng), khay hứng; quả bóng nhẹ để làm mẫu bóng bật tường.", en: "Egg-drop demo: 2 boiled eggs, a pillow (or a stretched cloth), a tray; a light ball for the wall-bounce demo." },
+        { vi: "Phiếu học tập: bảng so sánh động lượng – động năng, bảng tiêu chí đánh giá video (slide 16); thẻ Đúng/Sai; bộ thẻ ghép Anh – Việt.", en: "Worksheets: momentum–kinetic energy table, video checklist (slide 16); TRUE/FALSE cards; English–Vietnamese word cards." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "Ôn định luật 2 Newton (F = ma) và động năng (W_đ = ½mv²); mỗi nhóm một điện thoại/máy tính bảng có mạng để tìm video và làm sơ đồ tư duy.", en: "Review Newton's second law (F = ma) and kinetic energy (½mv²); one phone or tablet with Internet per group for videos and mind maps." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Ôn định luật Newton, động năng; tạo nhu cầu tìm một đại lượng gồm cả khối lượng và vận tốc.", en: "Review Newton's laws and kinetic energy; feel the need for a quantity that combines mass and velocity." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; ô chữ 8 hàng, từ khoá MOMENTUM; tình huống bóng bàn – bi sắt, xe tải – xe đạp, quả trứng rơi.", en: "Objectives, digital skills and AI; an 8-row crossword with the keyword MOMENTUM; the table-tennis ball and iron ball, lorry and bicycle, falling egg." },
+        sanPham: { vi: "Từ khoá MOMENTUM; câu trả lời: tác dụng truyền chuyển động phụ thuộc cả m và v; dự đoán về quả trứng.", en: "The keyword MOMENTUM; the answer that the effect depends on both m and v; a guess about the egg." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài và mục tiêu (slide 1–3, 4 phút); chia lớp 4 đội, phổ biến luật ô chữ: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm (slide 4); nêu 3 tình huống (slide 5).",
+          thucHien: "Các đội chọn hàng, nghe gợi ý tiếng Anh, thảo luận 15 giây; sau ô chữ, học sinh thảo luận cặp 1 phút về 3 tình huống; GV có thể thả thật quả trứng luộc xuống gối.",
+          baoCao: "Đội trả lời đúng đánh vần từ bằng tiếng Anh; vài cặp nêu câu trả lời tình huống; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: cần đại lượng gồm cả m và v⃗ – đó là động lượng (momentum); giữ câu hỏi quả trứng để trả lời ở slide 13."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Động lượng; so sánh động lượng và động năng", en: "Momentum; momentum and kinetic energy" }, slide: [6, 8], tiet: 1,
+        mucTieu: { vi: "Phát biểu định nghĩa, viết công thức, nêu đơn vị động lượng; tính động lượng trong chuyển động thẳng; so sánh động lượng (vectơ) và động năng (vô hướng).", en: "Define momentum (formula, unit); calculate it for straight-line motion; compare momentum (vector) and kinetic energy (scalar)." },
+        noiDung: { vi: "p⃗ = m v⃗, đơn vị kg·m/s; bảng so sánh động lượng viên đạn, bóng đá, học sinh, xe tải; bảng động lượng – động năng, W_đ = p²/(2m), hình hai ô tô ngược chiều.", en: "p⃗ = m v⃗, unit kg m/s; the bullet, football, student and lorry table; the momentum–kinetic energy table, E_k = p²/(2m), two cars moving towards each other." },
+        sanPham: { vi: "Công thức trong vở; đáp án câu hỏi nhanh (3 kg·m/s; xe tải lớn hơn 2,5 lần; p tăng 2 lần, W_đ tăng 4 lần); bảng so sánh hoàn chỉnh.", en: "Formula in notebooks; quick-question answers (3 kg m/s; the lorry, 2.5 times; p doubles, E_k ×4); the completed table." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu định nghĩa (slide 6, 6 phút); giao học sinh tính cột p = mv theo cặp (slide 7, 5 phút); giao nhóm 4 hoàn thành bảng so sánh động lượng – động năng (slide 8, 6 phút).",
+          thucHien: "Học sinh tính bằng máy tính cầm tay, nhớ đổi g → kg, km/h → m/s; nhóm thảo luận cột “Loại đại lượng”, “Phụ thuộc v”; GV đi quanh lớp hỗ trợ bằng câu lệnh tiếng Anh ngắn.",
+          baoCao: "Đại diện cặp đọc kết quả bằng tiếng Anh (“five kilogram metres per second”); một nhóm trình bày bảng so sánh; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: động lượng là vectơ cùng hướng vận tốc, p = mv, đơn vị kg·m/s; động năng vô hướng, tỉ lệ v²; W_đ = p²/(2m). Học sinh chép bảng vào vở."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Xung lượng của lực; liên hệ xung lượng và độ biến thiên động lượng", en: "Impulse; impulse and change in momentum" }, slide: [9, 11], tiet: 1,
+        mucTieu: { vi: "Phát biểu định nghĩa, viết công thức, nêu đơn vị xung lượng của lực; thiết lập F⃗Δt = Δp⃗ và dạng F⃗ = Δp⃗/Δt của định luật 2 Newton; tính Δp khi vật đổi chiều.", en: "Define impulse (formula, unit); derive F⃗Δt = Δp⃗ and F⃗ = Δp⃗/Δt; find Δp when an object reverses." },
+        noiDung: { vi: "Xung lượng F⃗Δt, đơn vị N·s; từ F = ma suy ra F⃗Δt = Δp⃗; ví dụ 1 bóng đập tường (Δp = 9 kg·m/s; F = 180 N).", en: "Impulse F⃗Δt, unit N s; from F = ma to F⃗Δt = Δp⃗; Example 1, a ball bouncing off a wall (Δp = 9 kg m/s; F = 180 N)." },
+        sanPham: { vi: "Đáp án câu hỏi nhanh (10 N·s; 60 kg·m/s hướng xuống); phép biến đổi trong vở; lời giải ví dụ 1 có hình vẽ chiều dương.", en: "Quick-question answers (10 N s; 60 kg m/s downwards); the derivation in notebooks; the Example 1 solution with a positive direction drawn." },
+        toChuc: {
+          chuyenGiao: "GV nêu định nghĩa xung lượng với ví dụ đá bóng, vợt tennis (slide 9, 5 phút); hướng dẫn học sinh tự biến đổi từ F = ma (slide 10, 6 phút); giao ví dụ 1 cá nhân (slide 11, 5 phút): “Draw the arrows for p₁ and p₂ first.”",
+          thucHien: "Học sinh biến đổi từng bước vào vở; giải ví dụ 1, vẽ mũi tên p₁, p₂ và chiều dương; GV quan sát lỗi lấy 5 − 4 = 1.",
+          baoCao: "Một học sinh lên bảng trình bày phép biến đổi, một học sinh giải ví dụ 1; lớp nhận xét về dấu của p₁.",
+          ketLuan: "GV chốt: F⃗Δt = Δp⃗; 1 N·s = 1 kg·m/s; tính trên một phương phải chọn chiều dương và xét dấu. Hết tiết 1 (nếu thiếu giờ, ví dụ 1 chuyển sang đầu tiết 2)."
+        } },
+      { ten: { vi: "Hình thành kiến thức II (tiếp) và III: túi khí, ứng dụng, thí nghiệm kiểm chứng, động lượng trong thể thao", en: "Airbags, applications, experiment corner, momentum in sport" }, slide: [12, 15], tiet: 2,
+        mucTieu: { vi: "Giải thích vì sao túi khí, đệm, khuỵu gối giảm chấn thương dựa vào F = Δp/Δt; phân tích sự thay đổi động lượng trong thể thao, đề xuất vấn đề nghiên cứu.", en: "Explain why airbags, padding and bent knees reduce injuries using F = Δp/Δt; analyse momentum changes in sport and ask research questions." },
+        noiDung: { vi: "Ví dụ 2, 3 ô tô – túi khí (150 000 N; 90 000 N và 4 500 N); bảng muốn lực nhỏ / muốn lực lớn; mô phỏng PhET Collision Lab và video ném trứng vào tấm ga; bài tennis (580 N), bóng đá (1 125 N).", en: "Examples 2 and 3 (150 000 N; 90 000 N and 4 500 N); the small-force / large-force table; PhET Collision Lab and the egg-into-a-bedsheet video; tennis (580 N) and football (1 125 N)." },
+        sanPham: { vi: "Lời giải ví dụ 2, 3; câu trả lời quả trứng; dự đoán được mô phỏng và video xác nhận; lời giải tennis, bóng đá; một câu hỏi nghiên cứu của mỗi cặp.", en: "Solutions to Examples 2 and 3; the egg answer; predictions checked by the simulation and the video; tennis and football solutions; one research question per pair." },
+        toChuc: {
+          chuyenGiao: "GV chia nửa lớp làm ví dụ 2, nửa làm ví dụ 3 (slide 12, 6 phút); nêu lại câu hỏi quả trứng, cho cả lớp nhảy tại chỗ khuỵu gối / thẳng chân (slide 13, 5 phút); slide 14 (phần thêm, 5 phút): yêu cầu dự đoán trước khi chạy mô phỏng và xem video; giao bài thể thao theo cặp (slide 15, 5 phút).",
+          thucHien: "Học sinh giải, so sánh hai đồ thị F–t có diện tích bằng nhau; điền bảng ứng dụng; ghi dự đoán, quan sát mũi tên động lượng trong mô phỏng và tấm ga lõm trong video; cặp giải tennis/bóng đá rồi giảng cho nhau.",
+          baoCao: "Đại diện hai nửa lớp trình bày, so sánh F₁ và F₂ (gấp 20 lần); học sinh giải thích quả trứng bằng tiếng Anh ngắn (“The pillow makes Δt longer”); vài cặp đọc câu hỏi nghiên cứu.",
+          ketLuan: "GV chốt: cùng Δp, Δt càng dài thì lực càng nhỏ (túi khí, dây an toàn, mũ bảo hiểm); muốn lực lớn thì rút ngắn Δt (búa, đục). Thiếu giờ thì bỏ slide 14 hoặc chỉ chiếu video."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: tìm kiếm, đánh giá video túi khí, sơ đồ tư duy; AI dự báo lực va chạm", en: "Digital skills and AI" }, slide: [16, 17], tiet: 2,
+        mucTieu: { vi: "Tìm kiếm, lọc và đánh giá video về túi khí, thể thao (1.1.NC1b, 1.2.NC1b); tạo sơ đồ tư duy so sánh p⃗ và W_đ (3.1.NC1b); trình bày quy trình AI xử lí dữ liệu m, v và đánh giá độ chính xác dự báo (NLc, NLb).", en: "Search, filter and judge airbag and sport videos; make a mind map comparing p⃗ and E_k; describe how an AI processes m and v and judge its predictions." },
+        noiDung: { vi: "Từ khoá tìm kiếm, bảng tiêu chí đánh giá video; sơ đồ tư duy “Động lượng và động năng”; bảng dữ liệu vào – xử lí – kết quả; câu trả lời mẫu của AI cài 2 lỗi.", en: "Search keywords and the video checklist; the mind map “Momentum and kinetic energy”; input – processing – output table; a sample AI answer with two mistakes." },
+        sanPham: { vi: "Bảng tiêu chí đã điền cho một video; sơ đồ tư duy (hoàn thành ở nhà, đăng Padlet); hai lỗi của AI và lời giải đúng (Δp = 9 kg·m/s; F = 180 N).", en: "A completed checklist for one video; a mind map (finished at home, posted on Padlet); the two AI mistakes and the correct answer (9 kg m/s; 180 N)." },
+        toChuc: {
+          chuyenGiao: "GV chiếu một video túi khí đã chọn (slide 16, 5 phút), giao nhóm điền bảng tiêu chí; giao nhiệm vụ tìm hai lỗi trong câu trả lời mẫu của AI (slide 17, 5 phút). Lớp không có mạng: dùng video đã tải về và câu trả lời mẫu trên slide.",
+          thucHien: "Nhóm xem video, điền Có/Không từng tiêu chí; đọc câu trả lời AI, đối chiếu với ví dụ 1 (slide 11) và bảng so sánh (slide 8).",
+          baoCao: "Nhóm nêu kết luận về độ tin cậy của video; học sinh chỉ ra lỗi 1 (quên hướng) và lỗi 2 (p tỉ lệ v, W_đ tỉ lệ v²).",
+          ketLuan: "GV nhấn mạnh: luôn kiểm tra nguồn và kiến thức vật lí trước khi tin video hay AI; dự báo sai trong an toàn giao thông có thể nguy hiểm. Sơ đồ tư duy giao về nhà."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [18, 19], tiet: 2,
+        mucTieu: { vi: "Vận dụng F⃗Δt = Δp⃗ và so sánh động lượng – động năng trong bài tập; củng cố từ vựng tiếng Anh.", en: "Use F⃗Δt = Δp⃗ and compare momentum and kinetic energy in problems; practise the English words." },
+        noiDung: { vi: "Bài thủ môn bắt bóng (80 N, 400 N); bài ô tô tăng tốc (Δp = 12 000 kg·m/s, W_đ tăng 4 lần); trò chơi hộp quà bí mật.", en: "The goalkeeper problem (80 N, 400 N); the car speeding up (Δp = 12 000 kg m/s, E_k ×4); the mystery-box game." },
+        sanPham: { vi: "Lời giải hai bài tập; điểm các đội trong trò chơi.", en: "Solutions to the two problems; team scores in the game." },
+        toChuc: {
+          chuyenGiao: "GV giao bài 1 cá nhân, bài 2 theo cặp (slide 18, 6 phút); tổ chức trò chơi hộp quà theo 4 đội (slide 19, 6 phút).",
+          thucHien: "Học sinh giải vào vở; các đội chọn hộp, có 20 giây thảo luận, trả lời bằng tiếng Anh hoặc tiếng Việt.",
+          baoCao: "Hai học sinh lên bảng trình bày; đội trả lời tiếng Anh đúng được 2 điểm.",
+          ketLuan: "GV sửa lỗi thường gặp: quên đổi tấn → kg, quên dấu khi vật đổi chiều, nhầm “tăng 2 lần” của p và W_đ."
+        } },
+      { ten: { vi: "Vận dụng: động lượng và an toàn giao thông", en: "Real life: momentum and road safety" }, slide: [20, 20], tiet: 2,
+        mucTieu: { vi: "Giải thích quy tắc an toàn giao thông bằng động lượng; đề xuất vấn đề nghiên cứu, trung thực khi ghi kết quả.", en: "Explain road safety rules with momentum; ask a research question and record results honestly." },
+        noiDung: { vi: "Chạy chậm, giữ khoảng cách với xe tải nặng, đội mũ bảo hiểm, thắt dây an toàn; vấn đề nghiên cứu độ dày lớp đệm.", en: "Slowing down, keeping away from heavy lorries, helmets and seat belts; the padding-thickness research question." },
+        sanPham: { vi: "Mỗi cặp nêu một quy tắc an toàn giao thông và giải thích bằng động lượng.", en: "Each pair states one road safety rule and explains it with momentum." },
+        toChuc: {
+          chuyenGiao: "GV nêu các tình huống trên slide 20 (3 phút), yêu cầu: “Tell your partner one road safety rule and explain it with momentum.”",
+          thucHien: "Học sinh thảo luận cặp 1 phút.",
+          baoCao: "Hai, ba học sinh trả lời bằng tiếng Anh ngắn.",
+          ketLuan: "GV chốt: tốc độ và khối lượng lớn → động lượng lớn, khó dừng; mũ bảo hiểm, dây an toàn kéo dài Δt. Giao thí nghiệm thả trứng làm ở nhà theo nhóm."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [21, 24], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức, thuật ngữ; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.", en: "Sum up knowledge and vocabulary; quick check; give homework." },
+        noiDung: { vi: "Ghép thẻ Anh – Việt; đúng/sai (phần thêm); phần Ghi nhớ; bài tập về nhà (đáp số Δp = 5 kg·m/s, F = 125 N).", en: "Match the cards; true or false (extra); Remember box; homework (Δp = 5 kg m/s, F = 125 N)." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà.", en: "Game results; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 21, 3 phút) và đúng/sai nếu còn giờ (slide 22, 4 phút); chiếu phần tổng kết (slide 23, 2 phút).",
+          thucHien: "Mỗi đội cử một bạn lên ghép, đọc to từ tiếng Anh; cả lớp giơ thẻ Đúng/Sai.",
+          baoCao: "Đội nhanh và đúng nhất được khen; học sinh sửa câu sai thành câu đúng.",
+          ketLuan: "GV tổng kết, giao sơ đồ tư duy, thí nghiệm thả trứng và bài tập; dặn đọc trước Bài 29; chào lớp (slide 24)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -43,7 +149,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["momentum", "/məˈmentəm/", "động lượng"], ["impulse", "/ˈɪmpʌls/", "xung lượng"], ["collision", "/kəˈlɪʒn/", "va chạm"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 28). Tiết 1: khởi động, I. Động lượng (khái niệm, so sánh, động lượng và động năng), II. Xung lượng của lực, ví dụ bóng đập tường (slide 1–11). Tiết 2: ví dụ ô tô – túi khí, III. Ứng dụng, thể thao, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố (slide 12–22). Không có PowerPoint của thầy cho bài này: tiến trình theo SGK, Phụ lục I/III và trang bài học. Nếu thiếu giờ: sơ đồ tư duy (slide 15) giao về nhà; slide 21 là phần thêm."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 28). Tiết 1: khởi động, I. Động lượng (khái niệm, so sánh, động lượng và động năng), II. Xung lượng của lực, ví dụ bóng đập tường (slide 1–11). Tiết 2: ví dụ ô tô – túi khí, III. Ứng dụng, thể thao, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố (slide 12–23). Không có PowerPoint của thầy cho bài này: tiến trình theo SGK, Phụ lục I/III và trang bài học. Nếu thiếu giờ: sơ đồ tư duy (slide 16) giao về nhà; slide 14 (thí nghiệm) và slide 22 là phần thêm."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -95,7 +201,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Is every video on the internet reliable?", "Mọi video trên mạng có đáng tin không?", "No – we must check the source and the physics (không, phải kiểm tra nguồn và kiến thức vật lí)."]],
       tu: [["mind map", "/ˈmaɪnd mæp/", "sơ đồ tư duy"], ["prediction", "/prɪˈdɪkʃn/", "dự báo"], ["reliable", "/rɪˈlaɪəbl/", "đáng tin cậy"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 1.2.NC1b, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLb). Thực hiện ở slide 15 (tìm kiếm, đánh giá video, sơ đồ tư duy) và slide 16 (AI)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 1.2.NC1b, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLb). Thực hiện ở slide 16 (tìm kiếm, đánh giá video, sơ đồ tư duy) và slide 17 (AI)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -113,7 +219,7 @@ window.BAI_GIANG = {
             { dap: "MOTION", vt: 0, goiY: { vi: "Định luật 1 Newton: vật giữ nguyên trạng thái đứng yên hoặc … thẳng đều (chuyển động).", en: "Newton's first law: an object stays at rest or in uniform straight-line …" } },
             { dap: "KINETIC", vt: 3, goiY: { vi: "½mv² là … energy (động năng).", en: "½mv² is … energy." } },
             { dap: "NEWTON", vt: 0, goiY: { vi: "Đơn vị của lực trong hệ SI.", en: "The SI unit of force." } },
-            { dap: "VECTOR", vt: 3, goiY: { vi: "Vận tốc có độ lớn và hướng: nó là một đại lượng … (vectơ).", en: "Velocity has a size and a direction: it is a … quantity." } },
+            { dap: "VECTOR", vt: 3, goiY: { vi: "Vận tốc có độ lớn và hướng: nó là một đại lượng … (vectơ).", en: "Velocity has a magnitude and a direction: it is a … quantity." } },
             { dap: "JOULE", vt: 2, goiY: { vi: "Đơn vị của năng lượng trong hệ SI.", en: "The SI unit of energy." } },
             { dap: "IMPACT", vt: 1, goiY: { vi: "Cú va chạm mạnh trong thời gian rất ngắn (tiếng Anh, 6 chữ cái).", en: "A strong hit that lasts a very short time (6 letters)." } }
           ],
@@ -175,11 +281,11 @@ window.BAI_GIANG = {
         { ghiNho: [{ vi: "**p⃗ = m v⃗**", en: "**p⃗ = m v⃗**" }] },
         { ds: [
           { vi: "Động lượng là **đại lượng vectơ**, cùng hướng với vận tốc.", en: "Momentum is a **vector**; it has the same direction as the velocity." },
-          { vi: "Độ lớn: **p = mv**; đơn vị: **kg·m/s** (kilôgam mét trên giây).", en: "Size: **p = mv**; unit: **kg m/s** (kilogram metre per second)." },
+          { vi: "Độ lớn: **p = mv**; đơn vị: **kg·m/s** (kilôgam mét trên giây).", en: "Magnitude: **p = mv**; unit: **kg m/s** (kilogram metre per second)." },
           { vi: "Vận tốc phụ thuộc hệ quy chiếu nên động lượng cũng vậy; thường lấy vận tốc so với mặt đất.", en: "Velocity depends on the frame of reference, and so does momentum; we usually measure velocity relative to the ground." }
         ] },
         { hoi: {
-          cau: { vi: "Một quả bóng 0,5 kg bay với vận tốc 6 m/s. Độ lớn động lượng của bóng là", en: "A 0.5 kg ball flies at 6 m/s. The size of its momentum is" },
+          cau: { vi: "Một quả bóng 0,5 kg bay với vận tốc 6 m/s. Độ lớn động lượng của bóng là", en: "A 0.5 kg ball flies at 6 m/s. The magnitude of its momentum is" },
           chon: [{ vi: "3 kg·m/s", en: "3 kg m/s" }, { vi: "12 kg·m/s", en: "12 kg m/s" }, { vi: "9 kg·m/s", en: "9 kg m/s" }, { vi: "3 J", en: "3 J" }],
           dung: 0,
           giai: { vi: "p = mv = 0,5 · 6 = 3 kg·m/s (đơn vị không phải jun).", en: "p = mv = 0.5 × 6 = 3 kg m/s (the unit is not the joule)." }
@@ -192,10 +298,10 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["What is the momentum of a parked car?", "Động lượng của ô tô đang đỗ là bao nhiêu?", "Zero, because v = 0 (bằng 0)."],
-        ["Two identical balls move at the same speed in opposite directions. Is their momentum the same?", "Hai quả bóng giống nhau cùng tốc độ nhưng ngược chiều. Động lượng có bằng nhau không?", "No – same size, opposite directions (cùng độ lớn, ngược hướng nên khác nhau)."]
+        ["Two identical balls move at the same speed in opposite directions. Is their momentum the same?", "Hai quả bóng giống nhau cùng tốc độ nhưng ngược chiều. Động lượng có bằng nhau không?", "No – same magnitude, opposite directions (cùng độ lớn, ngược hướng nên khác nhau)."]
       ],
       lenh: [["Copy the formula and the unit into your notebook.", "Chép công thức và đơn vị vào vở."]],
-      tu: [["momentum", "/məˈmentəm/", "động lượng"], ["direction", "/dəˈrekʃn/", "hướng"], ["frame of reference", "/freɪm əv ˈrefrəns/", "hệ quy chiếu"]],
+      tu: [["momentum", "/məˈmentəm/", "động lượng"], ["magnitude", "/ˈmæɡnɪtjuːd/", "độ lớn"], ["direction", "/dəˈrekʃn/", "hướng"], ["frame of reference", "/freɪm əv ˈrefrəns/", "hệ quy chiếu"]],
       meo: "Theo SGK (định nghĩa động lượng) và trang bài học. Trong phần tiếng Anh, đơn vị viết “kg m/s” (cách viết thông dụng); tiếng Việt viết kg·m/s. Nhấn mạnh: động lượng là vectơ – chuẩn bị cho phần so sánh với động năng."
     },
 
@@ -293,7 +399,7 @@ window.BAI_GIANG = {
           { vi: "Ví dụ: cú đá bóng, cú vợt tennis, búa đóng đinh – lực rất lớn trong thời gian rất ngắn.", en: "Examples: kicking a ball, hitting with a tennis racket, hammering a nail – a very large force for a very short time." }
         ] },
         { hoi: {
-          cau: { vi: "Lực 50 N tác dụng lên vật trong 0,2 s. Độ lớn xung lượng của lực là", en: "A 50 N force acts on an object for 0.2 s. The size of the impulse is" },
+          cau: { vi: "Lực 50 N tác dụng lên vật trong 0,2 s. Độ lớn xung lượng của lực là", en: "A 50 N force acts on an object for 0.2 s. The magnitude of the impulse is" },
           chon: [{ vi: "10 N·s", en: "10 N s" }, { vi: "250 N·s", en: "250 N s" }, { vi: "0,004 N·s", en: "0.004 N s" }, { vi: "50 N·s", en: "50 N s" }],
           dung: 0,
           giai: { vi: "F·Δt = 50 · 0,2 = 10 N·s.", en: "F × Δt = 50 × 0.2 = 10 N s." }
@@ -361,7 +467,7 @@ window.BAI_GIANG = {
               { vi: "**F = Δp / Δt = 9 / 0,05 = 180 N**, hướng ra xa tường.", en: "**F = Δp / Δt = 9 / 0.05 = 180 N**, away from the wall." },
               { vi: "Sai thường gặp: lấy 5 − 4 = 1 kg·m/s (quên hai động lượng ngược chiều).", en: "Common mistake: 5 − 4 = 1 kg m/s (forgetting that the two momenta are opposite)." }
             ], so: true } ],
-          [ { hinh: "../bai/hinh/vl10-b28-bong-dap-tuong.svg", w: 520, h: 420, alt: "Bóng đập vào tường với 10 m/s, bật ra với 8 m/s; Δp cùng hướng lực của tường",
+          [ { hinh: "vl10-bai28/bong-dap-tuong.svg", w: 520, h: 440, alt: "Bóng đập vào tường với 10 m/s, bật ra với 8 m/s; Δp cùng hướng lực của tường",
               chu: { vi: "Δp⃗ cùng hướng với lực của tường tác dụng lên bóng.", en: "Δp⃗ has the same direction as the wall's force on the ball." } } ]
         ] }
       ],
@@ -386,14 +492,14 @@ window.BAI_GIANG = {
           [ { p: { vi: "**Ví dụ 2.** Ô tô 1 000 kg chạy 54 km/h đâm vào tường, dừng lại sau 0,1 s. Tính động lượng trước va chạm và lực trung bình tường tác dụng lên xe.", en: "**Example 2.** A 1 000 kg car at 54 km/h hits a wall and stops in 0.1 s. Find its momentum before the crash and the average force of the wall on the car." } },
             { ds: [
               { vi: "v₁ = 54 : 3,6 = 15 m/s; chiều dương là chiều chuyển động: p₁ = 15 000 kg·m/s; p₂ = 0.", en: "v₁ = 54 ÷ 3.6 = 15 m/s; positive = direction of motion: p₁ = 15 000 kg m/s; p₂ = 0." },
-              { vi: "F = (0 − 15 000) / 0,1 = **−150 000 N**: độ lớn 1,5·10⁵ N, ngược chiều chuyển động, gấp 15 lần trọng lượng xe.", en: "F = (0 − 15 000) / 0.1 = **−150 000 N**: size 1.5 × 10⁵ N, opposite to the motion, 15 times the car's weight." }
+              { vi: "F = (0 − 15 000) / 0,1 = **−150 000 N**: độ lớn 1,5·10⁵ N, ngược chiều chuyển động, gấp 15 lần trọng lượng xe.", en: "F = (0 − 15 000) / 0.1 = **−150 000 N**: magnitude 1.5 × 10⁵ N, opposite to the motion, 15 times the car's weight." }
             ] },
             { p: { vi: "**Ví dụ 3.** Người lái 60 kg trong xe trên: không có túi khí dừng trong 0,01 s; có túi khí dừng trong 0,2 s. Lực trung bình lên người lái?", en: "**Example 3.** A 60 kg driver in this car: without an airbag the driver stops in 0.01 s; with an airbag, in 0.2 s. Find the average force on the driver." } },
             { ds: [
               { vi: "|Δp| = 60 · 15 = 900 kg·m/s (như nhau).", en: "|Δp| = 60 × 15 = 900 kg m/s (the same in both cases)." },
               { vi: "Không túi khí: F₁ = 900 / 0,01 = **90 000 N**; có túi khí: F₂ = 900 / 0,2 = **4 500 N** → nhỏ hơn **20 lần**.", en: "No airbag: F₁ = 900 / 0.01 = **90 000 N**; with an airbag: F₂ = 900 / 0.2 = **4 500 N** → **20 times** smaller." }
             ] } ],
-          [ { hinh: "../bai/hinh/vl10-b28-luc-va-cham.svg", w: 520, h: 440, alt: "Biểu đồ lực theo thời gian: không túi khí 90 000 N trong 0,01 s, có túi khí 4 500 N trong 0,2 s, diện tích bằng nhau",
+          [ { hinh: "vl10-bai28/luc-va-cham.svg", w: 520, h: 450, alt: "Biểu đồ lực theo thời gian: không túi khí 90 000 N trong 0,01 s, có túi khí 4 500 N trong 0,2 s, diện tích bằng nhau",
               chu: { vi: "Cùng Δp = 900 kg·m/s: Δt dài gấp 20 lần thì lực nhỏ đi 20 lần.", en: "Same Δp = 900 kg m/s: 20 times longer Δt → 20 times smaller force." } } ]
         ] }
       ],
@@ -451,7 +557,62 @@ window.BAI_GIANG = {
       meo: "Theo trang bài học (mục III. Ứng dụng) và phẩm chất của Phụ lục I (liên hệ thể thao, an toàn giao thông). Trả lời câu hỏi quả trứng ở slide 5. Hoạt động nhảy tại chỗ: nhảy thấp, an toàn."
     },
 
-    /* ===== 14. Thể thao ===== */
+    /* ===== 14. Thí nghiệm: mô phỏng và video thật (thêm 13/12/2026) ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Quan sát động lượng và xung lượng: mô phỏng và video thật", en: "Watch momentum and impulse: a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Phòng thí nghiệm va chạm – màn hình Intro (PhET)", en: "Collision Lab – Intro screen (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/collision-lab/latest/collision-lab_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí", dai: "~3 phút",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Collision Lab”",
+              ds: [
+                { vi: "Chọn màn hình Intro, bật Velocity, Momentum và Values. Đặt bi 1: m = 0,5 kg, v = 1 m/s; bi 2: m = 1,5 kg đứng yên.", en: "Choose the Intro screen. Turn on Velocity, Momentum and Values. Set ball 1: m = 0.5 kg, v = 1 m/s; ball 2: m = 1.5 kg, at rest." },
+                { vi: "Dự đoán: p₁ = 0,5 · 1 = 0,5 kg·m/s; mũi tên động lượng cùng hướng mũi tên vận tốc. Đọc giá trị để kiểm tra.", en: "Predict: p₁ = 0.5 × 1 = 0.5 kg m/s, and the momentum arrow points the same way as the velocity arrow. Read the values to check." },
+                { vi: "Bấm Play: quan sát mũi tên động lượng của mỗi bi đổi độ lớn, đổi hướng sau va chạm (mỗi bi nhận một xung lượng).", en: "Press Play. Watch each ball's momentum arrow change size and direction after the collision (each ball gets an impulse)." },
+                { vi: "Kết luận: p⃗ = m v⃗ là vectơ; lực va chạm làm động lượng mỗi vật thay đổi: F⃗Δt = Δp⃗.", en: "Conclude: p⃗ = m v⃗ is a vector; the collision force changes each object's momentum: F⃗Δt = Δp⃗." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Ném quả trứng vào tấm ga trải giường", en: "Throwing an egg into a bedsheet" },
+              yt: "7RSUjxiZnME",
+              nguon: "YouTube – kênh MillerSTEM, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Throwing an egg into a bedsheet”, kênh MillerSTEM",
+              ds: [
+                { vi: "Hỏi trước khi xem: ném mạnh quả trứng vào tấm ga đang căng (mép dưới cong lên), trứng có vỡ không?", en: "Ask before watching: if we throw an egg hard into a hanging bedsheet (bottom edge curled up), will it break?" },
+                { vi: "Quan sát tấm ga lõm vào rồi trứng mới dừng lại.", en: "Watch the sheet stretch before the egg stops." },
+                { vi: "Giải thích: Δp như nhau, tấm ga kéo dài Δt nên F = Δp / Δt nhỏ → trứng không vỡ (như túi khí).", en: "Explain: Δp is the same, but the sheet makes Δt longer, so F = Δp / Δt is small and the egg does not break (like an airbag)." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's see momentum as an arrow in a simulation.", "Cùng xem động lượng dưới dạng một mũi tên trong mô phỏng."],
+        ["The momentum arrow always points the same way as the velocity arrow.", "Mũi tên động lượng luôn cùng hướng với mũi tên vận tốc."],
+        ["In the collision, each ball gets an impulse, so its momentum changes.", "Trong va chạm, mỗi quả bóng nhận một xung lượng nên động lượng của nó thay đổi."],
+        ["Now watch the video. The sheet makes the stopping time longer, so the force on the egg is small.", "Bây giờ xem video. Tấm ga làm thời gian dừng dài hơn nên lực lên quả trứng nhỏ."]
+      ],
+      hoiGV: [
+        ["Ball 1 has a mass of 0.5 kg and moves at 1 m/s. What is its momentum?", "Bi 1 khối lượng 0,5 kg, vận tốc 1 m/s. Động lượng của nó bằng bao nhiêu?", "p = 0.5 × 1 = 0.5 kg m/s, in the direction of the velocity (0,5 kg·m/s, cùng hướng vận tốc)."],
+        ["Why does the egg not break in the bedsheet?", "Vì sao quả trứng không vỡ khi ném vào tấm ga?", "The sheet makes Δt longer; Δp is the same, so the force is smaller (tấm ga kéo dài Δt, Δp như nhau nên lực nhỏ)."],
+        ["What would happen if we threw the egg at a wall?", "Nếu ném trứng vào tường thì sao?", "Δt is very short, so the force is very large – the egg breaks (Δt rất ngắn, lực rất lớn, trứng vỡ)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch the arrows carefully.", "Quan sát kĩ các mũi tên."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["bedsheet", "/ˈbedʃiːt/", "ga trải giường"], ["stretch", "/stretʃ/", "căng, giãn ra"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"]],
+      meo: "Slide thêm (13/12/2026) để kiểm chứng: động lượng là vectơ cùng hướng vận tốc; kéo dài Δt thì giảm lực (yêu cầu Phụ lục I về túi khí). Cần mạng: mô phỏng PhET nhúng được trên slide (bản tiếng Anh); video bấm “▶ Mở ngay trên slide”. Không có mạng: làm thật với quả trứng luộc ném vào tấm vải căng do 2 học sinh giữ (mép dưới kéo cong lên). Trong mô phỏng có thể thả bi 2 đứng yên để thấy rõ bi 2 nhận xung lượng.",
+      them: true
+    },
+    /* ===== 15. Thể thao ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · III. Ứng dụng", en: "Period 2 · III. Applications" },
@@ -484,7 +645,7 @@ window.BAI_GIANG = {
       meo: "Theo phẩm chất “hứng thú học tập: liên hệ đá bóng, đánh tennis” và yêu cầu “phân tích sự thay đổi động lượng trong các tình huống thực tế và đề xuất vấn đề nghiên cứu” của Phụ lục I. Khối lượng bóng tennis ≈ 56–59,4 g theo quy chuẩn; tốc độ và thời gian tiếp xúc là SỐ LIỆU MINH HOẠ. Đã tính lại: −1,16; 1,74; 2,9 kg·m/s; 580 N; 11,25 kg·m/s; 1 125 N; 1 125 / 4,5 = 250."
     },
 
-    /* ===== 15. Năng lực số ===== */
+    /* ===== 16. Năng lực số ===== */
     {
       phut: 5,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -518,7 +679,7 @@ window.BAI_GIANG = {
       meo: "Theo năng lực số 1.1.NC1b, 1.2.NC1b, 3.1.NC1b của Phụ lục I/III. Trên lớp: giáo viên chiếu sẵn 1 video đã chọn (tải về trước nếu lớp không có mạng) để cả lớp điền bảng tiêu chí; sơ đồ tư duy làm ở nhà. Câu hỏi gợi ý cài sẵn một giải thích sai thường gặp để luyện đánh giá nội dung số."
     },
 
-    /* ===== 16. AI ===== */
+    /* ===== 17. AI ===== */
     {
       phut: 5,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -550,14 +711,14 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["Why can an AI prediction be different from a real crash?", "Vì sao dự báo của AI có thể khác va chạm thật?", "Data errors, Δt depends on the car and the obstacle, the model is simplified (sai số dữ liệu, Δt phụ thuộc xe và vật cản, mô hình đơn giản hoá)."],
-        ["What did the AI do wrong with direction?", "AI sai gì về hướng?", "It subtracted the sizes; the momenta are opposite, so Δp = 4 − (−5) = 9 (trừ độ lớn, quên dấu)."]
+        ["What did the AI do wrong with direction?", "AI sai gì về hướng?", "It subtracted the magnitudes; the momenta are opposite, so Δp = 4 − (−5) = 9 (trừ độ lớn, quên dấu)."]
       ],
       lenh: [["Find the two mistakes in the AI answer.", "Tìm hai lỗi trong câu trả lời của AI."]],
       tu: [["input data", "/ˈɪnpʊt ˈdeɪtə/", "dữ liệu đầu vào"], ["radar", "/ˈreɪdɑː(r)/", "ra-đa"], ["assumption", "/əˈsʌmpʃn/", "giả thiết"], ["exaggerate", "/ɪɡˈzædʒəreɪt/", "phóng đại"]],
       meo: "Theo mục tiêu tích hợp AI (AI xử lí dữ liệu đầu vào khối lượng, vận tốc để dự báo lực và xung lượng trong va chạm) và khung 3439 NLc, NLb của Phụ lục I/III. Câu trả lời “AI” là mẫu do giáo viên soạn, cài 2 lỗi – không cần mạng. Bảng hệ thống AI là mô hình đơn giản hoá để minh hoạ, không mô tả một sản phẩm cụ thể."
     },
 
-    /* ===== 17. Luyện tập ===== */
+    /* ===== 18. Luyện tập ===== */
     {
       phut: 6,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -589,7 +750,7 @@ window.BAI_GIANG = {
       meo: "Bài 1: câu tự kiểm tra 5 của trang bài học; bài 2 do người soạn đặt để so sánh động lượng – động năng. Đã tính lại: 8 kg·m/s; 80 N; 400 N; 12 000 và 24 000 kg·m/s; ½ · 1 200 · 10² = 60 000 J; ½ · 1 200 · 20² = 240 000 J; 12 000 / 5 = 2 400 N."
     },
 
-    /* ===== 18. Hộp quà ===== */
+    /* ===== 19. Hộp quà ===== */
     {
       phut: 6,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -630,7 +791,7 @@ window.BAI_GIANG = {
       meo: "Câu hỏi ôn các ý chính của bài (người soạn đặt). Đã tính lại: 12 kg·m/s; 10 kg·m/s; (1/2)² = 1/4."
     },
 
-    /* ===== 19. Vận dụng ===== */
+    /* ===== 20. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
@@ -653,7 +814,7 @@ window.BAI_GIANG = {
       meo: "Theo phẩm chất của Phụ lục I (liên hệ an toàn giao thông; trung thực khi quan sát, ghi chép thí nghiệm va chạm) và yêu cầu “đề xuất vấn đề nghiên cứu về tương tác giữa các vật”. Thí nghiệm thả trứng có thể giao nhóm làm ở nhà, quay video, báo cáo ngắn."
     },
 
-    /* ===== 20. Củng cố: ghép thẻ ===== */
+    /* ===== 21. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -699,7 +860,7 @@ window.BAI_GIANG = {
               giai: { vi: "Đúng, vì 1 N = 1 kg·m/s².", en: "True, because 1 N = 1 kg m/s²." } },
             { vi: "Túi khí làm giảm độ biến thiên động lượng của người lái.", en: "An airbag reduces the driver's change in momentum.", dung: false,
               giai: { vi: "Sai. Δp như nhau; túi khí kéo dài Δt nên giảm lực.", en: "False. Δp is the same; the airbag makes Δt longer, so the force is smaller." } },
-            { vi: "Bóng đập vào tường rồi bật ngược lại thì |Δp| bằng tổng độ lớn hai động lượng.", en: "When a ball bounces straight back from a wall, |Δp| is the sum of the two momentum sizes.", dung: true,
+            { vi: "Bóng đập vào tường rồi bật ngược lại thì |Δp| bằng tổng độ lớn hai động lượng.", en: "When a ball bounces straight back from a wall, |Δp| is the sum of the magnitudes of the two momenta.", dung: true,
               giai: { vi: "Đúng, vì hai động lượng ngược chiều.", en: "True, because the two momenta are opposite." } },
             { vi: "Vật đứng yên có động lượng bằng 0.", en: "An object at rest has zero momentum.", dung: true,
               giai: { vi: "Đúng: v = 0 nên p = 0.", en: "True: v = 0, so p = 0." } }
@@ -713,7 +874,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ."
     },
 
-    /* ===== 22. Tổng kết, về nhà ===== */
+    /* ===== 23. Tổng kết, về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -727,7 +888,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành sơ đồ tư duy “Động lượng và động năng”, đăng lên Padlet (slide 15).", en: "Finish your mind map “Momentum and kinetic energy” and post it on Padlet (slide 15)." },
+          { vi: "Hoàn thành sơ đồ tư duy “Động lượng và động năng”, đăng lên Padlet (slide 16).", en: "Finish your mind map “Momentum and kinetic energy” and post it on Padlet (slide 16)." },
           { vi: "Nhóm: thí nghiệm thả trứng với các lớp đệm khác nhau, quay video, báo cáo kết quả trung thực.", en: "Groups: the egg-drop experiment with different padding; film it and report your results honestly." },
           { vi: "Bài tập: quả bóng 0,2 kg bay ngang với 15 m/s đập vào tường, bật ngược lại với 10 m/s, va chạm trong 0,04 s. Tính lực trung bình của tường. (Đáp số: Δp = 5 kg·m/s; F = 125 N)", en: "Problem: a 0.2 kg ball moving horizontally at 15 m/s hits a wall and bounces back at 10 m/s; the impact lasts 0.04 s. Find the average force of the wall. (Answer: Δp = 5 kg m/s; F = 125 N)" },
           { vi: "Đọc trước Bài 29. Định luật bảo toàn động lượng.", en: "Read Lesson 29. The law of conservation of momentum." }

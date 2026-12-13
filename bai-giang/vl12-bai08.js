@@ -18,15 +18,122 @@
    - PPTVL 12: “7 triệu người tử vong mỗi năm do hạt bụi siêu nhỏ” → không chắc số liệu và cách quy cho bụi siêu nhỏ, bài giảng chỉ viết
      “hàng triệu ca tử vong sớm mỗi năm (WHO)”. Mục lạc “Bài 28. Cấu tạo chất…” là nội dung sách cũ trong tệp gốc → bỏ.
    - Không dùng video (KGV/PPTVL 12 có thể chiếu video Brown) → thay bằng sơ đồ và hoạt động mô phỏng tự tìm theo từ khoá.
+     (Rà soát 13/12/2026: theo yêu cầu mới của thầy, đã thêm mô phỏng PhET và video thật ở slide 12 – phần thêm.)
    - Hoạt động AI dùng mô phỏng “Gas Properties” (PhET): không đưa số đo cụ thể, chỉ nêu xu hướng đúng theo lí thuyết (p tỉ lệ với số hạt
      khi V, T không đổi) để học sinh tự ghi số liệu.
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân (0,6), tiếng Anh dùng dấu chấm (0.6). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (0,6), tiếng Anh dùng dấu chấm (0.6).
+   Rà soát 13/12/2026: kiểm tra lại mọi số liệu (O₂ ở 0 °C ≈ 425 m/s; 958/0,6 ≈ 1 600; ∛1600 ≈ 12; 450 m/s; 400 m/s) – đúng; sửa lời giải
+   hộp quà 1 (“Tính chất nào không phải của phân tử?”: lời giải cũ ghi nhầm “chuyển động không ngừng”, đáp án đúng là “có lúc đứng yên,
+   có lúc chuyển động”); thêm đáp án mẫu câu hỏi hộp quà; vẽ lại mo-hinh-khi.svg (đầu mũi tên quá to che phân tử, nhãn “thành bình” không
+   chỉ vào đâu; thêm một phân tử bật ra khỏi thành phải với v, v′ và lực lên thành); thêm slide 12 góc thí nghiệm (PhET Gas Properties –
+   kiểm chứng dự đoán slide 11; video “Observing Brownian Motion with a Smoke Cell” – kênh Physics with Simon Poliakoff), đánh số lại
+   slide 12–21 → 13–22; thêm khbd (8 hoạt động). Thầy xem lại: đáp án đúng/sai câu a, d (KGV không có đáp án); ô 3 của Bảng 8.1. */
 window.BAI_GIANG = {
   ma: "vl12-bai08",
   tomTat: "../#/bai/bai-8-mo-hinh-dong-hoc-phan-tu-chat-khi",
   tieuDe: { vi: "Bài 8. Mô hình động học phân tử chất khí", en: "Lesson 8. The kinetic molecular model of gases" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai08.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 10 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET Gas Properties và video.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET Gas Properties simulation and the video." },
+        { vi: "Một lọ nước hoa (khởi động); hai xi lanh nhựa kín (một chứa không khí, một chứa nước) để so sánh độ dễ nén.", en: "A bottle of perfume (warm-up); two closed plastic syringes (one with air, one with water) to compare how easy they are to compress." },
+        { vi: "Phiếu học tập Bảng 8.1 (SGK tr.35); thẻ đáp án A, B, C, D; bảng điểm các đội.", en: "Worksheet with Table 8.1 (page 35); A/B/C/D answer cards; a team score sheet." },
+        { vi: "Bản tải về của mô phỏng Gas Properties (chạy không cần mạng) nếu lớp không có Internet.", en: "The downloaded Gas Properties simulation (works offline) for classes without Internet." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "Ôn Bài 1 (cấu trúc của chất, chuyển động Brown trong chất lỏng); mỗi cặp một điện thoại hoặc máy tính có mạng để tìm và chạy mô phỏng.", en: "Review Lesson 1 (structure of matter, Brownian motion in liquids); one phone or computer with Internet per pair." },
+        { vi: "Ứng dụng sơ đồ tư duy số (hoặc giấy A3, bút màu) cho sản phẩm 3.1.NC1b.", en: "A digital mind-map app (or A3 paper and coloured pens) for the 3.1.NC1b product." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: mở lọ nước hoa, câu hỏi lớn và ô chữ BROWN", en: "Warm-up: perfume, the big question and the BROWN crossword" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Tạo tình huống có vấn đề (vì sao ngửi thấy mùi nước hoa từ xa; vì sao mô hình đơn giản dự đoán được định luật chất khí); ôn từ vựng Chương I; nắm mục tiêu, năng lực số và AI.", en: "Raise questions (why we smell perfume from far away; why a simple model can predict the gas laws); review Chapter I words; know the objectives, digital skills and AI goals." },
+        noiDung: { vi: "Mục tiêu (Phụ lục I), năng lực số 1.1.NC1b, 3.1.NC1b, 5.2.NC1b, khung AI NLc, NLd; thí nghiệm mở lọ nước hoa, câu hỏi trắc nghiệm; câu hỏi lớn; ô chữ 5 hàng, từ khoá BROWN.", en: "Objectives, digital skills and AI goals; the perfume demo and quick question; the big question; a 5-row crossword with the keyword BROWN." },
+        sanPham: { vi: "Câu trả lời “phân tử nước hoa chuyển động hỗn loạn, khuếch tán khắp phòng”; câu hỏi lớn ghi trên góc bảng; từ khoá BROWN.", en: "The answer “perfume molecules move randomly and spread”; the big question on the board; the keyword BROWN." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu bài, mục tiêu, năng lực số – AI (slide 1–3); mở nắp lọ nước hoa ở đầu lớp, yêu cầu “Raise your hand when you can smell it” (slide 4); nêu câu hỏi lớn; tổ chức ô chữ 4 đội (slide 5).",
+          thucHien: "Học sinh giơ tay khi ngửi thấy mùi (bàn đầu trước, bàn cuối sau), chọn đáp án câu hỏi nhanh; các đội chọn hàng ô chữ, trả lời tiếng Anh.",
+          baoCao: "Học sinh giải thích ngắn bằng tiếng Anh; đội đoán đúng từ khoá BROWN được thưởng điểm.",
+          ketLuan: "GV chốt: mùi lan ra do phân tử chuyển động hỗn loạn; từ khoá BROWN dẫn vào mục I – chuyển động Brown trong chất khí. Câu hỏi lớn được giữ đến slide Tổng kết."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Chuyển động Brown trong chất khí và tương tác giữa các phân tử khí", en: "Brownian motion in gases; forces between gas molecules" }, slide: [6, 8], tiet: 1,
+        mucTieu: { vi: "Phân tích được mô hình chuyển động Brown của hạt khói, từ đó nêu được phân tử khí chuyển động hỗn loạn, không ngừng, nhiệt độ càng cao càng nhanh; nêu được lực liên kết giữa các phân tử khí rất yếu.", en: "Analyse the Brownian motion of smoke and state that gas molecules move randomly and non-stop, faster at higher temperature; state that the forces between gas molecules are very weak." },
+        noiDung: { vi: "Sơ đồ thí nghiệm Hình 8.1, quỹ đạo hạt khói Hình 8.2; Hoạt động SGK tr.34 (câu 1–3, hạt bụi trong nắng không phải chuyển động Brown); tốc độ trung bình (O₂ ở 0 °C cỡ 400 m/s); Hoạt động tr.35: khí dễ nén, lan toả; nước ≈ 958 kg/m³, hơi ≈ 0,6 kg/m³ → thể tích gấp ≈ 1 600 lần → khoảng cách gấp ≈ 12 lần.", en: "Figures 8.1, 8.2; Activities on page 34 (dust in a sunbeam is not Brownian motion); average speed (O₂ at 0 °C about 400 m/s); page 35: gases are easy to compress and spread; 958 vs 0.6 kg/m³ → ≈ 1 600 times the volume → ≈ 12 times the distance." },
+        sanPham: { vi: "Mô tả thí nghiệm bằng lời (cặp đôi); hai kết luận về chuyển động phân tử khí trong vở; phép tính ∛1600 ≈ 12; câu trả lời câu hỏi nhanh slide 8.", en: "Pairs' descriptions of the experiment; two conclusions in notebooks; ∛1600 ≈ 12; the answer to the quick question on slide 8." },
+        toChuc: {
+          chuyenGiao: "GV chiếu sơ đồ (slide 6), giao cặp đôi mô tả thí nghiệm trong 2 phút; chiếu quỹ đạo hạt khói (slide 7), hỏi “What happens when the air gets hotter?”; slide 8: cho học sinh nén thử xi lanh không khí và xi lanh nước, giao tính khoảng cách phân tử.",
+          thucHien: "Học sinh thảo luận cặp, trả lời Hoạt động 1–3; nén thử xi lanh; dùng máy tính cầm tay tính 958/0,6 và ∛1600.",
+          baoCao: "Đại diện cặp mô tả thí nghiệm bằng tiếng Việt/Anh; học sinh giải thích vì sao bụi trong nắng không phải chuyển động Brown; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: chất khí gồm phân tử chuyển động hỗn loạn, không ngừng; nhiệt độ càng cao chuyển động càng nhanh; tốc độ phân tử là tốc độ trung bình (ý nghĩa thống kê); khoảng cách lớn nên lực liên kết rất yếu."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Mô hình động học phân tử chất khí", en: "The kinetic molecular model of gases" }, slide: [9, 9], tiet: 1,
+        mucTieu: { vi: "Từ kết quả thực nghiệm và mô hình, thảo luận để nêu được ba nội dung (giả thuyết) của mô hình động học phân tử chất khí; giải thích nguyên nhân gây áp suất.", en: "From experiments and models, discuss and state the three ideas of the kinetic molecular model; explain what causes gas pressure." },
+        noiDung: { vi: "Bảng 8.1 (nội dung mô hình – thí nghiệm, hiện tượng); hình phân tử khí va chạm thành bình; ba ý kết luận.", en: "Table 8.1 (model – evidence); the figure of molecules hitting the wall; the three conclusions." },
+        sanPham: { vi: "Bảng 8.1 hoàn thành trong phiếu học tập; ba ý của mô hình trong vở.", en: "Table 8.1 completed on the worksheet; the three ideas in notebooks." },
+        toChuc: {
+          chuyenGiao: "GV phát phiếu Bảng 8.1, yêu cầu nhóm 4 điền cột “thí nghiệm, hiện tượng” trong 4 phút (slide 9): “Complete Table 8.1 in your group”.",
+          thucHien: "Nhóm thảo luận, ghép mỗi ý của mô hình với bằng chứng (chuyển động Brown, khí dễ nén, bóng bơm căng tròn đều).",
+          baoCao: "Hai nhóm trình bày; GV dùng hình mô hình chỉ va chạm của một phân tử với thành phải và lực lên thành.",
+          ketLuan: "GV chốt ba ý của mô hình; áp suất do vô số va chạm của phân tử lên thành bình. Giao trước nhiệm vụ 3.1.NC1b (sơ đồ tư duy số, slide 13)."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Khí lí tưởng; dùng mô hình dự đoán áp suất; góc thí nghiệm", en: "Ideal gases; predicting pressure with the model; experiment corner" }, slide: [10, 12], tiet: 2,
+        mucTieu: { vi: "Nêu được các giả thiết của mô hình khí lí tưởng, phân biệt khí lí tưởng – khí thực; vận dụng mô hình giải thích vì sao giảm thể tích (T không đổi) thì áp suất tăng; kiểm chứng bằng mô phỏng và video thật.", en: "State the ideal gas assumptions and compare ideal and real gases; use the model to explain why pressure rises when volume falls at constant T; check with a simulation and a real video." },
+        noiDung: { vi: "Mô hình khí lí tưởng (chất điểm, chỉ tương tác khi va chạm, va chạm hoàn toàn đàn hồi); bảng so sánh; Hoạt động SGK tr.36 (giảm V 2 lần → p tăng 2 lần); mô phỏng PhET Gas Properties; video hộp khói.", en: "The ideal gas model; the comparison table; Activity on page 36 (halve V → p doubles); PhET Gas Properties; the smoke-cell video." },
+        sanPham: { vi: "Đáp án câu hỏi nhanh slide 10; lời giải thích 3 bước của slide 11; dự đoán được mô phỏng xác nhận (p tăng ≈ 2 lần).", en: "The answer to the quick question on slide 10; the 3-step explanation on slide 11; the prediction confirmed by the simulation (p about doubles)." },
+        toChuc: {
+          chuyenGiao: "GV trình bày mô hình khí lí tưởng (slide 10), hỏi “What does perfectly elastic mean?”; giao cặp giải thích Hoạt động tr.36 theo 3 bước (slide 11); slide 12 (thêm): yêu cầu ghi dự đoán trước khi chạy mô phỏng và xem video.",
+          thucHien: "Học sinh so sánh khí lí tưởng – khí thực, trả lời câu hỏi nhanh; giải thích cho bạn; thử bịt đầu bơm xe đạp; quan sát mô phỏng (giữ T, giảm V một nửa; đun nóng ở V không đổi) và video hạt khói.",
+          baoCao: "Học sinh trình bày 3 bước (mật độ tăng 2 lần → số va chạm tăng 2 lần → lực mỗi va chạm không đổi → p tăng 2 lần); so sánh dự đoán với số đo trên mô phỏng.",
+          ketLuan: "GV chốt: khí lí tưởng là mô hình đơn giản hoá của khí thực; khí thực gần lí tưởng ở áp suất thấp; dự đoán p ~ 1/V sẽ được kiểm chứng ở Bài 9 (định luật Boyle). Thiếu giờ: bỏ slide 12 hoặc giao xem video ở nhà."
+        } },
+      { ten: { vi: "Năng lực số (1.1, 5.2, 3.1.NC1b) và tích hợp AI (NLc, NLd): tìm, dùng mô phỏng; từ vi mô đến vĩ mô", en: "Digital skills and AI: find and use a simulation; from micro to macro" }, slide: [13, 14], tiet: 2,
+        mucTieu: { vi: "Tìm kiếm, lọc nguồn mô phỏng tin cậy (1.1.NC1b); dùng phần mềm mô phỏng hình dung chuyển động phân tử (5.2.NC1b); hệ thống hoá bằng sơ đồ tư duy số (3.1.NC1b); hiểu cách máy tính/AI xử lí dữ liệu vi mô thành áp suất (NLc); kiểm thử, điều chỉnh tham số mô phỏng (NLd).", en: "Search and filter reliable simulations (1.1.NC1b); use a simulation to picture molecules (5.2.NC1b); make a digital mind map (3.1.NC1b); see how a computer or AI turns micro data into pressure (NLc); test and change simulation inputs (NLd)." },
+        noiDung: { vi: "Ba bước: tìm (từ khoá tiếng Anh, ngoặc kép, lọc nguồn) – dùng – hệ thống hoá; ví dụ trung bình 450 m/s; bảng thử đổi tham số (gấp đôi số hạt, tăng T, rất ít hạt) và câu hỏi vì sao số đo dao động.", en: "Three steps: search – use – sum up; the 450 m/s averaging example; the input-change table and why the reading jumps around." },
+        sanPham: { vi: "Danh sách nguồn mô phỏng tin cậy của mỗi cặp; bảng cột “Em quan sát được” do học sinh điền; bản nháp sơ đồ tư duy số 3 nhánh.", en: "Each pair's list of reliable sources; the “What you see” column filled in; a draft 3-branch digital mind map." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn 3 bước (slide 13): một bạn tìm, một bạn ghi nguồn; slide 14: giải thích máy tính lấy trung bình, giao điền bảng – mỗi lần chỉ đổi một tham số, dự đoán trước rồi kiểm thử.",
+          thucHien: "Cặp tìm “gas properties simulation”, chọn trang của trường đại học/tổ chức giáo dục; chạy mô phỏng, đổi số hạt, nhiệt độ; điền cột quan sát; trả lời câu hỏi trắc nghiệm slide 14.",
+          baoCao: "Một số cặp nêu nguồn đã chọn và lí do tin cậy; đọc kết quả quan sát; lớp nhận xét.",
+          ketLuan: "GV chốt: áp suất, nhiệt độ là đại lượng vĩ mô, trung bình của rất nhiều phân tử; mô phỏng PhET là thuật toán vật lí, AI có thể học từ dữ liệu như vậy để dự báo; mô phỏng phải khớp thí nghiệm thật. Sơ đồ tư duy hoàn thiện ở nhà. Không có mạng: dùng trò đóng vai phân tử."
+        } },
+      { ten: { vi: "Luyện tập: Theo dòng thời gian, đúng/sai, hộp quà bí mật", en: "Practice: timeline quiz, true or false, mystery boxes" }, slide: [15, 17], tiet: 2,
+        mucTieu: { vi: "Vận dụng mô hình động học phân tử và mô hình khí lí tưởng để trả lời câu hỏi, làm bài tập; luyện thuật ngữ tiếng Anh.", en: "Use the kinetic model and the ideal gas model in questions and exercises; practise English terms." },
+        noiDung: { vi: "3 câu trắc nghiệm; 7 câu đúng/sai (chất điểm, chuyển động thẳng đều giữa hai va chạm, bụi trong nắng…); 7 hộp quà (∛1000 = 10; giảm V 3 lần → p tăng 3 lần; v̄ = 400 m/s…).", en: "3 multiple-choice questions; 7 true/false statements; 7 mystery boxes (∛1000 = 10; V cut to 1/3 → p triples; v̄ = 400 m/s…)." },
+        sanPham: { vi: "Đáp án trên thẻ; điểm các đội.", en: "Answer cards; team scores." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trắc nghiệm giơ thẻ (slide 15), đúng/sai 20 giây/câu (slide 16), hộp quà theo 4 đội, 10 giây thảo luận (slide 17).",
+          thucHien: "Học sinh làm cá nhân, thống nhất trong đội; tính nhanh bằng máy tính cầm tay.",
+          baoCao: "Đội trả lời và giải thích bằng câu tiếng Anh ngắn; GV mở lời giải.",
+          ketLuan: "GV sửa lỗi hay gặp: nhầm đặc điểm thể rắn với thể khí; quên rằng giữa hai va chạm phân tử chuyển động thẳng đều; nhầm tỉ lệ thể tích với tỉ lệ khoảng cách."
+        } },
+      { ten: { vi: "Vận dụng: chất khí quanh em (nước hoa, ô nhiễm không khí, plasma)", en: "Application: gases around you" }, slide: [18, 18], tiet: 2,
+        mucTieu: { vi: "Giải thích hiện tượng thực tế bằng mô hình động học phân tử; nâng cao ý thức bảo vệ môi trường không khí.", en: "Explain real events with the kinetic model; care about clean air." },
+        noiDung: { vi: "Vì sao bàn cuối chưa ngửi thấy mùi và cách khắc phục; khí thải, bụi mịn lan toả; giải pháp giảm ô nhiễm; giới thiệu plasma.", en: "Why the back row cannot smell the perfume yet; how pollutants spread; ways to reduce air pollution; plasma." },
+        sanPham: { vi: "Ý kiến của mỗi nhóm (một giải pháp giảm ô nhiễm ở Phú Quốc).", en: "One idea per group to reduce air pollution in Phu Quoc." },
+        toChuc: {
+          chuyenGiao: "GV nêu câu hỏi “Why can't the back row smell the perfume at first?” và tình huống ô nhiễm không khí (slide 18).",
+          thucHien: "Nhóm thảo luận 2 phút, chọn một giải pháp.",
+          baoCao: "Đại diện nhóm chia sẻ một ý bằng tiếng Anh ngắn.",
+          ketLuan: "GV chốt: nhiệt độ cao, phân tử chuyển động nhanh hơn; chất ô nhiễm lan ra mọi hướng; mỗi người góp phần giữ không khí sạch."
+        } },
+      { ten: { vi: "Củng cố, tổng kết, trả lời câu hỏi lớn và giao nhiệm vụ về nhà", en: "Review, summary, the big question and homework" }, slide: [19, 22], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức và từ vựng; trả lời câu hỏi mở đầu; giao sản phẩm số và nhiệm vụ AI về nhà.", en: "Sum up knowledge and vocabulary; answer the big question; give the digital and AI homework." },
+        noiDung: { vi: "Ghép thẻ 10 thuật ngữ; Ghi nhớ 4 ý; trả lời câu hỏi lớn; nhiệm vụ về nhà (SBT, sơ đồ tư duy số, ghi 3 số đo áp suất khi tăng T, chuẩn bị Bài 9).", en: "Match 10 terms; 4 key points; the answer to the big question; homework (workbook, digital mind map, 3 pressure readings as T rises, prepare Lesson 9)." },
+        sanPham: { vi: "Kết quả ghép thẻ; câu trả lời câu hỏi lớn; học sinh ghi nhiệm vụ về nhà.", en: "Card-matching results; the answer to the big question; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV mời học sinh ghép thẻ (slide 19), chiếu tổng kết và hỏi lại câu hỏi lớn (slide 20), giao nhiệm vụ về nhà (slide 21).",
+          thucHien: "Học sinh ghép thẻ, đọc to thuật ngữ; thảo luận cặp trả lời câu hỏi lớn.",
+          baoCao: "Một học sinh trả lời câu hỏi lớn bằng tiếng Việt hoặc tiếng Anh; lớp bổ sung.",
+          ketLuan: "GV chốt: mô hình khí lí tưởng giữ đặc điểm chính, bỏ qua yếu tố nhỏ nên dự đoán đúng các định luật chất khí; nhắc hạn nộp sơ đồ tư duy; chuẩn bị Bài 9; chào lớp (slide 22)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -45,7 +152,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 34, please.", "Các em mở sách trang 34."], ["Sit in your groups of four.", "Các em ngồi theo nhóm bốn bạn."]],
       tu: [["ideal gas", "/aɪˈdiːəl ɡæs/", "khí lí tưởng"], ["kinetic molecular model", "/kɪˈnetɪk məˈlekjələ ˈmɒdl/", "mô hình động học phân tử"], ["gas molecule", "/ɡæs ˈmɒlɪkjuːl/", "phân tử khí"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 10, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Chuyển động và tương tác của các phân tử khí, II. Mô hình động học phân tử chất khí (slide 4–9). Tiết 2: III. Khí lí tưởng, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 10–20). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK có gợi ý trả lời, trò chơi) và PPTVL 12 (câu hỏi mở đầu, chú ý tốc độ trung bình, trắc nghiệm, ô nhiễm không khí)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 10, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Chuyển động và tương tác của các phân tử khí, II. Mô hình động học phân tử chất khí (slide 4–9). Tiết 2: III. Khí lí tưởng, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 10–21; slide 12 là góc thí nghiệm thêm). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK có gợi ý trả lời, trò chơi) và PPTVL 12 (câu hỏi mở đầu, chú ý tốc độ trung bình, trắc nghiệm, ô nhiễm không khí)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -97,7 +204,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Can we see one gas molecule with our eyes?", "Ta có nhìn thấy một phân tử khí bằng mắt không?", "No, it is far too small; we need models and simulations (không, quá nhỏ; cần mô hình, mô phỏng)."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["parameter", "/pəˈræmɪtə(r)/", "tham số"], ["mind map", "/ˈmaɪnd mæp/", "sơ đồ tư duy"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 12 (1.1, 5.2, 3.1) và slide 13 (NLc, NLd)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 13 (1.1, 5.2, 3.1) và slide 14 (NLc, NLd); góc thí nghiệm slide 12."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -300,7 +407,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Complete Table 8.1 in your group.", "Các nhóm hoàn thành Bảng 8.1."]],
       tu: [["collide", "/kəˈlaɪd/", "va chạm"], ["container wall", "/kənˈteɪnə wɔːl/", "thành bình"], ["kinetic theory", "/kɪˈnetɪk ˈθɪəri/", "thuyết động học"]],
-      meo: "Theo PowerPoint KGV, Hoạt động SGK tr.35 (Bảng 8.1, đáp án hai ô trống) và slide “Kết luận” ba ý; PPTVL 12, CH6 và câu hỏi “Vì sao chất khí gây áp suất lên thành bình?”. Ô thứ 3 của Bảng 8.1 do bài giảng điền (áp suất lên mọi phía) – thầy đối chiếu SGV. Hết tiết 1: giao 3.1.NC1b – làm sơ đồ tư duy số về ba ý của mô hình (slide 12)."
+      meo: "Theo PowerPoint KGV, Hoạt động SGK tr.35 (Bảng 8.1, đáp án hai ô trống) và slide “Kết luận” ba ý; PPTVL 12, CH6 và câu hỏi “Vì sao chất khí gây áp suất lên thành bình?”. Ô thứ 3 của Bảng 8.1 do bài giảng điền (áp suất lên mọi phía) – thầy đối chiếu SGV. Hết tiết 1: giao 3.1.NC1b – làm sơ đồ tư duy số về ba ý của mô hình (slide 13)."
     },
 
     /* ===== 10. III. Khí lí tưởng ===== */
@@ -376,7 +483,63 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, Hoạt động SGK tr.36 và phần trả lời (giảm thể tích 2 lần → mật độ, số va chạm tăng 2 lần; nhiệt độ không đổi → lực mỗi va chạm không đổi) và PPTVL 12, CH7. Đây là cầu nối sang Bài 9. Định luật Boyle."
     },
 
-    /* ===== 12. Năng lực số: tìm kiếm & mô phỏng ===== */
+    /* ===== 12. Góc thí nghiệm: mô phỏng và video thật (thêm, rà soát 13/12/2026) ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng mô hình: khí trong hộp (mô phỏng) và chuyển động Brown của hạt khói (video thật)", en: "Check the model: gas in a box (simulation) and Brownian motion of smoke (real video)" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Tính chất chất khí (PhET)", en: "Gas Properties (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Gas Properties”",
+              ds: [
+                { vi: "Chọn màn hình Ideal; bơm khoảng 100 hạt khí (kéo cần bơm). Quan sát hạt chuyển động hỗn loạn, va chạm thành hộp; đồng hồ đo chỉ áp suất.", en: "Choose the Ideal screen. Pump in about 100 gas particles. Watch them move randomly and hit the walls; the gauge shows the pressure." },
+                { vi: "Chọn giữ không đổi nhiệt độ (Hold Constant: Temperature). Dự đoán: kéo thành trái để thể tích còn một nửa thì áp suất thế nào?", en: "Choose Hold Constant: Temperature. Predict: if you move the left wall to halve the volume, what happens to the pressure?" },
+                { vi: "Quan sát: áp suất tăng khoảng 2 lần (khớp dự đoán slide 11); số đo dao động vì áp suất là giá trị trung bình.", en: "Observe: the pressure about doubles (as predicted on slide 11). The reading jumps a little because pressure is an average." },
+                { vi: "Đun nóng khí (Heat) với thể tích không đổi: hạt chạy nhanh hơn, áp suất tăng.", en: "Heat the gas at constant volume: the particles move faster and the pressure rises." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Quan sát chuyển động Brown bằng hộp khói (video thật)", en: "Observing Brownian motion with a smoke cell (real video)" },
+              yt: "2Lthk5K3z7A",
+              nguon: "YouTube – kênh Physics with Simon Poliakoff, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Observing Brownian Motion with a Smoke Cell”, kênh Physics with Simon Poliakoff",
+              ds: [
+                { vi: "Đối chiếu với sơ đồ thí nghiệm slide 6: nguồn sáng, thấu kính, hộp khói, kính hiển vi.", en: "Compare with the set-up on slide 6: light source, lens, smoke cell, microscope." },
+                { vi: "Quan sát: các chấm sáng (hạt khói) chuyển động hỗn loạn, không ngừng.", en: "Observe: the bright dots (smoke particles) move randomly and never stop." },
+                { vi: "Kết luận: phân tử không khí (không nhìn thấy) va chạm hạt khói từ mọi phía → phân tử khí chuyển động hỗn loạn.", en: "Conclude: invisible air molecules hit the smoke particles from all sides, so gas molecules move randomly." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's test our model with a simulation and a real experiment.", "Ta kiểm chứng mô hình bằng một mô phỏng và một thí nghiệm thật."],
+        ["Keep the temperature constant and halve the volume. Watch the pressure gauge.", "Giữ nhiệt độ không đổi và giảm thể tích một nửa. Quan sát đồng hồ áp suất."],
+        ["The pressure about doubles, just as the model predicts.", "Áp suất tăng khoảng gấp đôi, đúng như mô hình dự đoán."],
+        ["In the video, the bright dots are smoke particles. We cannot see the air molecules that hit them.", "Trong video, các chấm sáng là hạt khói. Ta không thấy các phân tử không khí va chạm vào chúng."]
+      ],
+      hoiGV: [
+        ["What happens to the pressure when the volume is halved at constant temperature?", "Giảm thể tích một nửa ở nhiệt độ không đổi thì áp suất thế nào?", "It about doubles (tăng khoảng 2 lần)."],
+        ["Why does the pressure reading jump around a little?", "Vì sao số đo áp suất dao động một chút?", "Pressure is an average of many hits; the number of hits changes from moment to moment (áp suất là trung bình của nhiều va chạm)."],
+        ["Are the bright dots in the video air molecules?", "Các chấm sáng trong video có phải phân tử không khí không?", "No, they are smoke particles; air molecules are far too small to see (không, đó là hạt khói)."]
+      ],
+      lenh: [
+        ["Write your prediction first.", "Ghi dự đoán trước."],
+        ["Change only one input at a time.", "Mỗi lần chỉ thay đổi một thông số."]
+      ],
+      tu: [["pressure gauge", "/ˈpreʃə ɡeɪdʒ/", "áp kế, đồng hồ đo áp suất"], ["smoke cell", "/sməʊk sel/", "hộp (buồng) khói"], ["hold constant", "/həʊld ˈkɒnstənt/", "giữ không đổi"]],
+      meo: "Slide thêm (rà soát 13/12/2026): mô phỏng kiểm chứng dự đoán slide 11 (giảm V một nửa, T không đổi → p tăng 2 lần – báo trước Bài 9) và video thật thay cho thí nghiệm Hình 8.1. Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Mô phỏng này cũng dùng cho hoạt động AI slide 14 (NLd). Không có mạng: dùng sơ đồ slide 6, 7, 9 và trò “học sinh đóng vai phân tử” (slide 13). Thiếu giờ: chỉ chạy mô phỏng.",
+      them: true
+    },
+
+    /* ===== 13. Năng lực số: tìm kiếm & mô phỏng ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · Năng lực số", en: "Period 2 · Digital skills" },
@@ -400,10 +563,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs: one searches, one writes down the sources.", "Làm theo cặp: một bạn tìm, một bạn ghi nguồn."], ["Take a screenshot for your mind map.", "Chụp màn hình để đưa vào sơ đồ tư duy."]],
       tu: [["keyword", "/ˈkiːwɜːd/", "từ khoá"], ["reliable", "/rɪˈlaɪəbl/", "đáng tin cậy"], ["screenshot", "/ˈskriːnʃɒt/", "ảnh chụp màn hình"], ["branch", "/brɑːntʃ/", "nhánh"]],
-      meo: "Hoạt động cho năng lực số 1.1.NC1b, 5.2.NC1b, 3.1.NC1b (Phụ lục I/III). Trang trình chiếu không nhúng liên kết ngoài – học sinh tự tìm theo từ khoá (chính là kĩ năng 1.1). Bước 3 có thể giao về nhà nếu thiếu thời gian (xem slide Nhiệm vụ về nhà)."
+      meo: "Hoạt động cho năng lực số 1.1.NC1b, 5.2.NC1b, 3.1.NC1b (Phụ lục I/III). Ở hoạt động này học sinh tự tìm theo từ khoá (chính là kĩ năng 1.1); liên kết PhET đã kiểm tra có ở slide 12 để giáo viên đối chiếu. Bước 3 có thể giao về nhà nếu thiếu thời gian (xem slide Nhiệm vụ về nhà)."
     },
 
-    /* ===== 13. AI: từ vi mô đến vĩ mô ===== */
+    /* ===== 14. AI: từ vi mô đến vĩ mô ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · AI – NLc, NLd", en: "Period 2 · AI – NLc, NLd" },
@@ -444,10 +607,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Fill in the last column with what you see.", "Điền cột cuối bằng kết quả em quan sát."]],
       tu: [["average", "/ˈævərɪdʒ/", "giá trị trung bình"], ["input", "/ˈɪnpʊt/", "đầu vào, tham số"], ["predict", "/prɪˈdɪkt/", "dự đoán, dự báo"], ["statistical", "/stəˈtɪstɪkl/", "thống kê"]],
-      meo: "Đáp ứng NLc, NLd (khung 3439) và mục tiêu AI (vi mô → vĩ mô) của Phụ lục I/III. Dùng mô phỏng “Gas Properties” (PhET, có bản tải về chạy không cần mạng). Cột “Em quan sát được” để học sinh tự điền – không đưa số đo cụ thể. Nói đúng mức: mô phỏng PhET là thuật toán vật lí, không phải AI; AI học từ dữ liệu như vậy để dự báo. Ví dụ tốc độ trung bình theo trang bài học (450 m/s)."
+      meo: "Đáp ứng NLc, NLd (khung 3439) và mục tiêu AI (vi mô → vĩ mô) của Phụ lục I/III. Dùng mô phỏng “Gas Properties” (PhET, liên kết ở slide 12; có bản tải về chạy không cần mạng). Cột “Em quan sát được” để học sinh tự điền – không đưa số đo cụ thể. Nói đúng mức: mô phỏng PhET là thuật toán vật lí, không phải AI; AI học từ dữ liệu như vậy để dự báo. Ví dụ tốc độ trung bình theo trang bài học (450 m/s)."
     },
 
-    /* ===== 14. Luyện tập: trắc nghiệm ===== */
+    /* ===== 15. Luyện tập: trắc nghiệm ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -484,7 +647,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, trò chơi “Theo dòng thời gian” Câu 1, 2, 5 (Câu 3, 4 đưa vào hộp quà và đúng/sai). Câu 1: tệp gốc đặt đáp án “phân tử hoặc nguyên tử” ở đầu – bài giảng chọn “phân tử” theo kết luận SGK và đổi phương án nhiễu để chỉ có một đáp án đúng."
     },
 
-    /* ===== 15. Luyện tập: đúng/sai ===== */
+    /* ===== 16. Luyện tập: đúng/sai ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -517,7 +680,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, câu đúng/sai a–d (tệp gốc không có đáp án; bài giảng chọn Đ, S, S, Đ – câu a viết lại theo SGK) và Câu 4 “Theo dòng thời gian”; PPTVL 12, câu vận dụng 4 (sắp xếp có trật tự – sai). Thầy kiểm tra lại câu a, d với SGV."
     },
 
-    /* ===== 16. Luyện tập: hộp quà ===== */
+    /* ===== 17. Luyện tập: hộp quà ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -528,7 +691,7 @@ window.BAI_GIANG = {
           o: [
             { cau: { vi: "Tính chất nào **không** phải của phân tử?", en: "Which is **not** a property of molecules?" },
               chon: ["Chuyển động không ngừng / never stop moving", "Giữa các phân tử có khoảng cách / have gaps between them", "Có lúc đứng yên, có lúc chuyển động / sometimes still, sometimes moving", "Càng nhanh thì nhiệt độ càng cao / faster means hotter"], dung: 2,
-              dap: { vi: "Phân tử chuyển động không ngừng, không có lúc đứng yên.", en: "Molecules never stop moving." } },
+              dap: { vi: "“Có lúc đứng yên, có lúc chuyển động” – không phải tính chất của phân tử, vì phân tử chuyển động không ngừng.", en: "“Sometimes still, sometimes moving” – this is not true, because molecules never stop moving." } },
             { cau: { vi: "Ở thể khí, lực tương tác giữa các phân tử", en: "In a gas, the forces between molecules are" },
               chon: ["rất mạnh / very strong", "rất yếu / very weak", "không có / zero", "mạnh hơn thể rắn / stronger than in solids"], dung: 1,
               dap: { vi: "Rất yếu.", en: "Very weak." } },
@@ -548,13 +711,13 @@ window.BAI_GIANG = {
         } }
       ],
       giang: [["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."]],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "“We choose box number four.” (Đội em chọn hộp số 4.)"], ["In box 4, why do we take the cube root of 1 000?", "Ở hộp 4, vì sao lấy căn bậc ba của 1 000?", "Volume grows as distance cubed: ∛1000 = 10 (thể tích tỉ lệ lập phương khoảng cách)."]],
       lenh: [["You have ten seconds to discuss.", "Các em có mười giây để bàn."]],
       tu: [["mystery box", "/ˈmɪstri bɒks/", "hộp quà bí mật"]],
       meo: "Theo PowerPoint PPTVL 12, câu vận dụng 1 (đáp án C), 3 (đáp án B); KGV, Hoạt động tr.35 (khoảng cách hơn 10 lần) và tr.36 (đổi thành giảm 3 lần). Đã tính lại: ∛1000 = 10; (200 + 300 + 400 + 500 + 600)/5 = 400 m/s."
     },
 
-    /* ===== 17. Vận dụng ===== */
+    /* ===== 18. Vận dụng ===== */
     {
       phut: 4,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -579,7 +742,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV (vận dụng “bạn cuối lớp” có đáp án) và PPTVL 12 (ô nhiễm không khí, mưa axit, giao thông công cộng; plasma). Tệp PPTVL 12 ghi “7 triệu người tử vong mỗi năm do hạt bụi siêu nhỏ” – bài giảng chỉ ghi “hàng triệu ca tử vong sớm” để tránh số liệu không chắc. Phần plasma chỉ giới thiệu 1 ý."
     },
 
-    /* ===== 18. Củng cố: ghép thẻ ===== */
+    /* ===== 19. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -608,7 +771,7 @@ window.BAI_GIANG = {
       meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 19. Tổng kết ===== */
+    /* ===== 20. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -628,7 +791,7 @@ window.BAI_GIANG = {
       meo: "Tổng hợp từ ghi nhớ và kết luận của hai bộ PowerPoint; trả lời câu hỏi mở đầu của PPTVL 12."
     },
 
-    /* ===== 20. Nhiệm vụ về nhà ===== */
+    /* ===== 21. Nhiệm vụ về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

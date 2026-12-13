@@ -22,11 +22,107 @@
    - KGV dùng video thí nghiệm → bỏ (không dùng video), thay bằng sơ đồ bố trí và đồ thị.
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân (4,2), tiếng Anh dùng dấu chấm (4.2). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (4,2), tiếng Anh dùng dấu chấm (4.2).
+   Rà soát 13/12/2026: đối chiếu lại toàn bộ phép tính (Hoạt động 3: 4,2·10⁶ J, 2 100 s – khớp lời giải SGK trên vietjack.com;
+   hồi quy bảng PPTVL 12: k = 0,02607 °C/s, R² ≈ 0,976, c ≈ 3 974 J/kg.K; đồng 382 J/kg.K; ấm nhôm 22,9 °C; máy nước nóng 28,6 °C) – không
+   phát hiện sai số học; sửa sơ đồ bố trí thí nghiệm (mỗi đoạn mạch vẽ đủ 2 dây nối, dây điện trở thành vòng kín); thêm hình
+   vl12-bai04/gio-bien-gio-dat.svg (gió biển ban ngày – gió đất ban đêm) cho Hoạt động 2 (slide 9); thêm slide 14 “Góc thí nghiệm”
+   (them: true): mô phỏng PhET Energy Forms and Changes (đun nước – dầu ô liu) và video YouTube ia0QATYc5jk (vt.physics, “Specific
+   Heat Capacity of Water - Physics Experiment”) → các slide sau lùi 1 số, đã sửa tham chiếu; thêm khbd (7 hoạt động, CV 5512).
+   Thầy cần xem lại: số liệu Bảng 4.1 (chưa đối chiếu được với SGK in, trang lời giải chỉ có ảnh); video dùng jun kế thay cho oát kế
+   (xem trước để chọn đoạn bd/kt); tiết 2 có 50 phút nếu dạy cả slide thí nghiệm (phần thêm) → bỏ slide 14 khi thiếu giờ. */
 window.BAI_GIANG = {
   ma: "vl12-bai04",
   tomTat: "../#/bai/bai-4-nhiet-dung-rieng",
   tieuDe: { vi: "Bài 4. Nhiệt dung riêng", en: "Lesson 4. Specific heat capacity" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai04.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 4, 5 theo kế hoạch giáo dục (Phụ lục III)",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video thí nghiệm.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
+        { vi: "Bộ thí nghiệm đo nhiệt dung riêng của nước (SGK tr.21–22): biến thế nguồn, oát kế có đo thời gian, nhiệt kế điện tử (hoặc cảm biến nhiệt độ), nhiệt lượng kế có dây điện trở và que khuấy, cân điện tử, dây nối.", en: "The practical set for measuring c of water: power supply, wattmeter with timer, electronic thermometer (or temperature sensor), calorimeter with a heating wire and stirrer, electronic balance, leads." },
+        { vi: "Phiếu học tập (4 câu); mẫu bảng số liệu τ – t – P; giấy kẻ ô hoặc tệp bảng tính mẫu có số liệu PPTVL 12.", en: "The worksheet (4 questions); a τ – t – P data table; graph paper or a spreadsheet with the PPTVL 12 data." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "Ôn Bài 2, Bài 3 (nội năng, nhiệt độ, thang Kelvin); mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính), Padlet hoặc Google Slides.", en: "Review Lessons 2 and 3 (internal energy, temperature, the Kelvin scale); one phone or computer per group with a spreadsheet, Padlet or Google Slides." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Tạo tình huống có vấn đề (dầu nóng nhanh hơn nước); ôn các đại lượng sẽ đo trong bài (công suất, khối lượng, nhiệt độ).", en: "Raise a puzzle (oil warms up faster than water); review the quantities we will measure (power, mass, temperature)." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); tình huống đun dầu ăn và nước 1 phút; ô chữ 5 hàng, từ khoá WATER.", en: "Objectives, digital skills and AI; heating oil and water for 1 minute; a 5-row crossword with the keyword WATER." },
+        sanPham: { vi: "Dự đoán của học sinh về câu hỏi khởi động; các từ WATT, MASS, TEMPERATURE, KELVIN, IRON và từ khoá WATER.", en: "Students' predictions; the words WATT, MASS, TEMPERATURE, KELVIN, IRON and the keyword WATER." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số – AI (slide 1–3, 4 phút); nêu tình huống: cùng khối lượng dầu và nước, đun như nhau 1 phút, chất nào nóng hơn? (slide 4); chia 4 đội chơi ô chữ (slide 5).",
+          thucHien: "Học sinh đoán theo cặp, chọn đáp án câu hỏi nhanh (1 phút); các đội chọn hàng ô chữ, trả lời tiếng Anh được 2 điểm (4 phút).",
+          baoCao: "Một vài cặp nêu dự đoán và lí do; đội trả lời đúng đánh vần từ bằng tiếng Anh; đội đoán được từ khoá WATER được thưởng điểm.",
+          ketLuan: "GV ghi nhận các dự đoán, chưa chốt đúng sai; dẫn vào bài: “Nhiệt lượng cần để làm nóng một vật phụ thuộc vào những gì?”"
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Nhiệt dung riêng (Q = mcΔT, định nghĩa, Hoạt động 1–3 SGK)", en: "I. Specific heat capacity: Q = mcΔT, definition, textbook activities" }, slide: [6, 10], tiet: 1,
+        mucTieu: { vi: "Nêu được các yếu tố ảnh hưởng đến nhiệt lượng, hệ thức Q = mcΔT và định nghĩa nhiệt dung riêng; vận dụng giải thích hiện tượng (tản nhiệt, gió biển – gió đất) và tính nhiệt lượng, thời gian đun.", en: "State what the heat depends on, Q = mcΔT and the definition of specific heat capacity; explain cooling and sea/land breezes; calculate heat and heating time." },
+        noiDung: { vi: "Bảng ba yếu tố; Q = mcΔT, đơn vị J/kg.K, Bảng 4.1; phiếu học tập 3 câu; Hoạt động 1 (dầu trong máy biến thế, nước trong động cơ), Hoạt động 2 (gió biển, gió đất – hình); Hoạt động 3 (thùng 20 lít nước).", en: "Three factors; Q = mcΔT, unit J/kg·K, Table 4.1; a 3-question worksheet; Activity 1 (oil in transformers, water in engines), Activity 2 (sea and land breezes – diagram); Activity 3 (a 20-litre tank)." },
+        sanPham: { vi: "Định nghĩa, công thức trong vở; đáp án phiếu học tập (D; 4 200 kJ; C); giải thích của các nhóm; lời giải Hoạt động 3: 4,2·10⁶ J; 2 100 s = 35 phút; câu miếng đồng: 37 °C.", en: "Definition and formula in notebooks; worksheet answers (D; 4 200 kJ; C); group explanations; Activity 3: 4.2×10⁶ J; 2 100 s = 35 minutes; the copper question: 37 °C." },
+        toChuc: {
+          chuyenGiao: "GV yêu cầu cặp đôi tìm ví dụ cho ba yếu tố (slide 6, 5 phút); giới thiệu Q = mcΔT, định nghĩa và Bảng 4.1 (slide 7, 6 phút); phát phiếu học tập (slide 8, 5 phút); chia nhóm 1, 2 làm Hoạt động 1, nhóm 3, 4 làm Hoạt động 2 (slide 9, 6 phút); giao Hoạt động 3 (slide 10, 7 phút). Câu lệnh: “Work in pairs and find your own examples.”",
+          thucHien: "Học sinh đọc mục I SGK tr.20–21, thảo luận cặp/nhóm, làm phiếu và bài toán bằng máy tính cầm tay; nhóm 3, 4 dùng hình gió biển – gió đất để giải thích; GV đi quanh lớp gợi ý đổi 20 lít → 20 kg, chia cho hiệu suất 0,8.",
+          baoCao: "Đại diện nhóm trình bày giải thích Hoạt động 1, 2 (mỗi nhóm 1 phút); hai học sinh lên bảng giải câu a, b Hoạt động 3; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt định nghĩa nhiệt dung riêng, Q = mcΔT, đọc đơn vị “joules per kilogram per kelvin”; nước có c rất lớn (4 200 J/kg.K) nên nóng lên và nguội đi chậm. Quay lại khởi động: dầu nóng nhanh hơn vì c nhỏ hơn."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Thực hành đo nhiệt dung riêng của nước (và góc thí nghiệm)", en: "II. Practical: measuring the specific heat capacity of water (and experiment corner)" }, slide: [11, 14], tiet: 2,
+        mucTieu: { vi: "Thảo luận, lựa chọn phương án và thực hiện đo được nhiệt dung riêng của nước bằng dụng cụ thực hành; xử lí số liệu bằng đồ thị t – τ; nêu nguyên nhân sai số; trung thực khi ghi số liệu.", en: "Choose a plan and measure c of water with practical apparatus; use a t – τ graph; explain the errors; record data honestly." },
+        noiDung: { vi: "Mục đích, dụng cụ, phương án c = Q/(mΔT), Q = P·τ; 6 bước tiến hành và an toàn điện; đồ thị t – τ, hai điểm M, N, c = P(τN − τM)/[m(tN − tM)]; kết quả tham khảo ≈ 4 440 J/kg.K; mô phỏng PhET (nước – dầu ô liu) và video thí nghiệm thật.", en: "Aim, apparatus, plan c = Q/(mΔT), Q = P·τ; 6 steps and electrical safety; the t – τ graph, points M and N; reference result ≈ 4 440 J/kg·K; PhET simulation (water and olive oil) and a real practical video." },
+        sanPham: { vi: "Bảng số liệu τ – t – P của nhóm; đồ thị t – τ; giá trị c của nhóm và sai số tỉ đối; câu trả lời về nguyên nhân c đo được lớn hơn 4 200 J/kg.K.", en: "Each group's τ – t – P table; the t – τ graph; their value of c and percentage error; why the measured c is larger than 4 200 J/kg·K." },
+        toChuc: {
+          chuyenGiao: "GV chia 6–8 nhóm, giao kiểm tra dụng cụ theo sơ đồ (slide 11, 5 phút), hướng dẫn 6 bước và an toàn: không bật nguồn khi dây chưa ngập nước (slide 12, 6 phút); hướng dẫn vẽ đồ thị và chọn M, N trên đường thẳng (slide 13, 7 phút). Nếu có mạng: slide 14 cho học sinh dự đoán rồi chạy mô phỏng và xem video (6 phút, phần thêm).",
+          thucHien: "Nhóm phân vai: một bạn đọc số, một bạn ghi, một bạn khuấy; đo mỗi phút trong 6–7 phút; vẽ đồ thị trên giấy kẻ ô hoặc bảng tính; nếu thiếu bộ thí nghiệm, GV làm biểu diễn, các nhóm xử lí số liệu.",
+          baoCao: "Đại diện nhóm đọc giá trị c và sai số; các nhóm so sánh kết quả với nhau và với 4 200 J/kg.K; học sinh trả lời câu hỏi của mô phỏng và video.",
+          ketLuan: "GV chốt cách tính c từ đồ thị; nhấn mạnh nguyên nhân sai số (hao phí nhiệt làm nóng bình, dây, que khuấy, toả ra không khí → c đo lớn hơn) và cách giảm (đậy nắp, vỏ xốp, khuấy đều, không đun quá lâu)."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: báo cáo số chung; “huấn luyện” mô hình đường thẳng để tìm c", en: "Digital skills and AI: a shared digital report; “training” a straight-line model to find c" }, slide: [15, 16], tiet: 2,
+        mucTieu: { vi: "Hợp tác trên tệp chung, tổ chức – lưu trữ số liệu, tính sai số và tạo báo cáo số (1.3.NC1a, 2.4.NC1a, 3.2.NC1a); hiểu quy trình dữ liệu → xử lí → khớp hàm (huấn luyện mô hình), kiểm thử tham số đầu vào (NLc, NLd).", en: "Work in a shared file, organise data, calculate errors and make a digital report; understand data → processing → curve fitting (training a model) and test the inputs." },
+        noiDung: { vi: "Padlet/Google Slides chung, phân việc; bảng tính số liệu PPTVL 12 (m = 0,15 kg); hàm SLOPE hoặc đường xu hướng: k ≈ 0,0261 °C/s, c ≈ 3 970 J/kg.K; so sánh với cách lấy hai điểm (≈ 4 340 J/kg.K); thảo luận vì sao kết quả nhỏ hơn 4 200 là đáng nghi.", en: "A shared Padlet/Google Slides file with roles; the PPTVL 12 data (m = 0.15 kg); SLOPE or a trendline: k ≈ 0.0261 °C/s, c ≈ 3 970 J/kg·K; compare with two points (≈ 4 340 J/kg·K); discuss why a value below 4 200 is suspicious." },
+        sanPham: { vi: "Tệp báo cáo chung đã chia việc; biểu đồ điểm có đường xu hướng; giá trị c và nhận xét về độ tin cậy của phần mềm khớp hàm.", en: "A shared report file with roles; a scatter chart with a trendline; the value of c and a comment on how far to trust curve-fitting software." },
+        toChuc: {
+          chuyenGiao: "GV giao mỗi nhóm mở tệp chung và phân việc (slide 15, 3 phút); giao nhập bảng số liệu vào bảng tính, chèn biểu đồ điểm, thêm đường xu hướng (slide 16, 6 phút). Câu lệnh: “Type the data, insert a scatter chart and add a linear trendline.”",
+          thucHien: "Nhóm làm trên điện thoại/máy tính; nhóm không có thiết bị tính hệ số góc bằng hai điểm trên đồ thị giấy; GV gợi ý dấu “;” trong hàm của bảng tính tiếng Việt.",
+          baoCao: "Một nhóm chiếu biểu đồ, đọc k và c; các nhóm so sánh kết quả khớp hàm với cách hai điểm; trả lời “Có nên tin phần mềm mà không kiểm tra?”.",
+          ketLuan: "GV chốt: máy tính tìm đường khớp nhất từ dữ liệu giống cách nhiều mô hình AI học; con người vẫn phải kiểm tra đồ thị, đơn vị, so với giá trị chuẩn. Phần hoàn thiện báo cáo giao về nhà."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [17, 19], tiet: 2,
+        mucTieu: { vi: "Vận dụng Q = mcΔT, c = Pτ/(mΔT) và hiệu suất vào bài tập; củng cố từ vựng tiếng Anh.", en: "Use Q = mcΔT, c = Pτ/(mΔT) and efficiency in problems; practise the English words." },
+        noiDung: { vi: "Hai câu trắc nghiệm (miếng đồng, ấm nhôm); đúng – sai về máy nước nóng năng lượng mặt trời; trò chơi hộp quà bí mật 7 hộp.", en: "Two multiple-choice questions (copper block, aluminium kettle); true/false about a solar water heater; a 7-box mystery game." },
+        sanPham: { vi: "Đáp án: 380 J/kg.K; 23 °C; Đ/S: S – Đ – S – Đ – Đ – S; điểm các đội.", en: "Answers: 380 J/kg·K; 23 °C; F – T – F – T – T – F; team scores." },
+        toChuc: {
+          chuyenGiao: "GV giao 2 câu trắc nghiệm cá nhân (slide 17, 3 phút), đọc từng phát biểu đúng – sai, mỗi câu 20 giây (slide 18, 3 phút), tổ chức hộp quà theo 4 đội (slide 19, 4 phút).",
+          thucHien: "Học sinh tự giải rồi so với bạn; các đội chọn hộp, thảo luận 10 giây và trả lời.",
+          baoCao: "Học sinh nêu đáp án và cách tính; đội trả lời bằng tiếng Anh được thưởng điểm.",
+          ketLuan: "GV sửa lỗi thường gặp: quên đổi g → kg, lít → kg; quên cộng nhiệt lượng của ấm; nhầm hiệu suất (nhân thay vì chia)."
+        } },
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [20, 20], tiet: 2,
+        mucTieu: { vi: "Giải thích một số hiện tượng thực tế liên quan đến nhiệt lượng và sự thay đổi nhiệt độ.", en: "Explain everyday situations about heat and temperature change." },
+        noiDung: { vi: "Bảng 4 ví dụ (làm mát động cơ, túi chườm, khí hậu ven biển, cát bãi biển); nhiệm vụ tìm thêm một ví dụ.", en: "Four examples (engine cooling, hot-water bottle, coastal climate, beach sand); find one more example." },
+        sanPham: { vi: "Ví dụ và lời giải thích 1 phút của học sinh.", en: "Each student's example and 1-minute explanation." },
+        toChuc: {
+          chuyenGiao: "GV chiếu bảng ví dụ, hỏi “Why is the sand hot at noon but cold at night?”; giao tìm thêm một ví dụ (3 phút).",
+          thucHien: "Học sinh thảo luận cặp, liên hệ bãi biển Phú Quốc.",
+          baoCao: "Hai, ba học sinh trình bày 1 phút, ưu tiên bằng tiếng Anh.",
+          ketLuan: "GV chốt: chất có c lớn nóng lên và nguội đi chậm; nước được dùng làm mát, giữ nhiệt, điều hoà khí hậu."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [21, 24], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức và thuật ngữ; giao báo cáo thực hành số và bài AI về nhà.", en: "Sum up the knowledge and vocabulary; give the digital report and AI task as homework." },
+        noiDung: { vi: "Trò chơi ghép thẻ 10 cặp; phần Ghi nhớ; nhiệm vụ về nhà (báo cáo nhóm, bỏ từng điểm đo rồi khớp lại, chuẩn bị Bài 5).", en: "A 10-pair matching game; the Remember box; homework (group report, leave out one point at a time and refit, prepare Lesson 5)." },
+        sanPham: { vi: "Kết quả ghép thẻ; học sinh ghi nhiệm vụ về nhà; báo cáo nhóm nộp trước buổi sau.", en: "Matching results; homework written down; group reports handed in before the next lesson." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 21, 2 phút), chiếu tổng kết (slide 22, 1 phút), giao nhiệm vụ về nhà (slide 23, 1 phút).",
+          thucHien: "Học sinh lên bảng ghép thẻ, đọc to thuật ngữ tiếng Anh; ghi nhiệm vụ.",
+          baoCao: "Học sinh nhắc lại định nghĩa và công thức; trả lời lại câu hỏi khởi động.",
+          ketLuan: "GV tổng kết, nhắc nộp báo cáo số trên tệp chung; chào lớp (slide 24)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -45,7 +141,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 20, please.", "Các em mở sách trang 20."], ["Sit in your practical groups.", "Ngồi theo nhóm thực hành."]],
       tu: [["specific heat capacity", "/spəˈsɪfɪk hiːt kəˈpæsəti/", "nhiệt dung riêng"], ["heat", "/hiːt/", "nhiệt lượng"], ["measure", "/ˈmeʒə(r)/", "đo"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 4, 5, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Khái niệm nhiệt dung riêng (Q = mcΔT, Bảng 4.1, Hoạt động 1–3) (slide 4–10). Tiết 2: II. Thực hành đo nhiệt dung riêng của nước, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố, tổng kết (slide 11–22). Nếu phòng thí nghiệm không đủ bộ: giáo viên làm biểu diễn, các nhóm xử lí số liệu (bảng của PPTVL 12). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, luyện tập) và PPTVL 12 (dụng cụ, bảng số liệu, bài tập trả lời ngắn)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 4, 5, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Khái niệm nhiệt dung riêng (Q = mcΔT, Bảng 4.1, Hoạt động 1–3) (slide 4–10). Tiết 2: II. Thực hành đo nhiệt dung riêng của nước, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố, tổng kết (slide 11–24; slide 14 “Góc thí nghiệm” là phần thêm, cần mạng). Nếu phòng thí nghiệm không đủ bộ: giáo viên làm biểu diễn, các nhóm xử lí số liệu (bảng của PPTVL 12). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, luyện tập) và PPTVL 12 (dụng cụ, bảng số liệu, bài tập trả lời ngắn)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -96,7 +192,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What does an AI model learn from?", "Mô hình AI học từ đâu?", "From data (từ dữ liệu)."]],
       tu: [["curve fitting", "/kɜːv ˈfɪtɪŋ/", "khớp hàm, khớp đường cong"], ["train a model", "/treɪn ə ˈmɒdl/", "huấn luyện mô hình"], ["report", "/rɪˈpɔːt/", "báo cáo"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 14 (2.4, 1.3, 3.2) và slide 15 (NLc, NLd)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 15 (2.4, 1.3, 3.2) và slide 16 (NLc, NLd)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -284,15 +380,24 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 1 · I. Nhiệt dung riêng", en: "Period 1 · I. Specific heat capacity" },
       tieu: { vi: "Hoạt động 1, 2 (SGK): giải thích hiện tượng", en: "Activities 1 and 2 (textbook): explain" },
       khoi: [
-        { p: { vi: "**Hoạt động 1:** Nhiệt dung riêng của nước lớn gấp hơn hai lần của dầu. Tại sao bộ tản nhiệt của **máy biến thế** dùng **dầu**, còn bộ tản nhiệt của **động cơ nhiệt** dùng **nước**?", en: "**Activity 1:** Water's specific heat capacity is more than twice that of oil. Why does a **transformer** use **oil** for cooling, while an **engine** uses **water**?" } },
-        { ds: [
-          { vi: "Máy biến thế có điện áp cao: dầu là **chất cách điện**, vừa giải nhiệt vừa dập hồ quang điện, chống ăn mòn kim loại.", en: "A transformer has high voltage: oil is an **electrical insulator**; it cools, stops electric arcs and protects the metal from corrosion." },
-          { vi: "Động cơ nhiệt không cần cách điện: nước có c lớn, hấp thụ nhiều nhiệt mà nhiệt độ tăng ít, lại rẻ, dễ kiếm.", en: "An engine does not need insulation: water has a large c, so it takes in a lot of heat with a small temperature rise; it is also cheap and easy to find." }
-        ] },
-        { p: { vi: "**Hoạt động 2:** Dựa vào Bảng 4.1, giải thích vì sao ban ngày có gió mát thổi từ biển vào đất liền, ban đêm có gió thổi từ đất liền ra biển.", en: "**Activity 2:** Use Table 4.1 to explain why in the daytime a cool breeze blows from the sea to the land, and at night the wind blows from the land to the sea." } },
-        { ds: [
-          { vi: "c(đất) ≈ 800 J/kg.K, nhỏ hơn c(nước) khoảng 5 lần → ban ngày đất nóng nhanh hơn biển → không khí trên đất liền nóng hơn, nhẹ hơn, bốc lên, áp suất nhỏ hơn → gió thổi từ biển vào.", en: "c(soil) ≈ 800 J/kg·K, about 5 times smaller than c(water) → in the day the land warms up faster than the sea → the air over the land is warmer, lighter and rises, with lower pressure → the wind blows in from the sea." },
-          { vi: "Ban đêm đất nguội nhanh hơn biển → ngược lại, gió thổi từ đất liền ra biển.", en: "At night the land cools faster than the sea → the opposite: the wind blows from the land to the sea." }
+        { cot: [
+          [
+            { p: { vi: "**Hoạt động 1:** Nhiệt dung riêng của nước lớn gấp hơn hai lần của dầu. Tại sao bộ tản nhiệt của **máy biến thế** dùng **dầu**, còn bộ tản nhiệt của **động cơ nhiệt** dùng **nước**?", en: "**Activity 1:** Water's specific heat capacity is more than twice that of oil. Why does a **transformer** use **oil** for cooling, while an **engine** uses **water**?" } },
+            { ds: [
+              { vi: "Máy biến thế có điện áp cao: dầu là **chất cách điện**, vừa giải nhiệt vừa dập hồ quang điện, chống ăn mòn kim loại.", en: "A transformer has high voltage: oil is an **electrical insulator**; it cools, stops electric arcs and protects the metal from corrosion." },
+              { vi: "Động cơ nhiệt không cần cách điện: nước có c lớn, hấp thụ nhiều nhiệt mà nhiệt độ tăng ít, lại rẻ, dễ kiếm.", en: "An engine does not need insulation: water has a large c, so it takes in a lot of heat with a small temperature rise; it is also cheap and easy to find." }
+            ] }
+          ],
+          [
+            { p: { vi: "**Hoạt động 2:** Dựa vào Bảng 4.1, giải thích vì sao ban ngày có gió mát thổi từ biển vào đất liền, ban đêm có gió thổi từ đất liền ra biển.", en: "**Activity 2:** Use Table 4.1 to explain why in the daytime a cool breeze blows from the sea to the land, and at night the wind blows from the land to the sea." } },
+            { hinh: "vl12-bai04/gio-bien-gio-dat.svg", w: 800, h: 360,
+              alt: "Hai hình: ban ngày đất liền nóng hơn, không khí nóng bốc lên, gió biển thổi từ biển vào đất liền; ban đêm đất liền nguội hơn, gió đất thổi từ đất liền ra biển",
+              chu: { vi: "Ban ngày: gió biển; ban đêm: gió đất (sơ đồ minh hoạ).", en: "Day: sea breeze; night: land breeze (diagram)." } },
+            { ds: [
+              { vi: "c(đất) ≈ 800 J/kg.K, nhỏ hơn c(nước) khoảng 5 lần → ban ngày đất nóng nhanh hơn biển → không khí trên đất liền nóng hơn, nhẹ hơn, bốc lên, áp suất nhỏ hơn → gió thổi từ biển vào.", en: "c(soil) ≈ 800 J/kg·K, about 5 times smaller than c(water) → in the day the land warms up faster than the sea → the air over the land is warmer, lighter and rises, with lower pressure → the wind blows in from the sea." },
+              { vi: "Ban đêm đất nguội nhanh hơn biển → ngược lại, gió thổi từ đất liền ra biển.", en: "At night the land cools faster than the sea → the opposite: the wind blows from the land to the sea." }
+            ] }
+          ]
         ] }
       ],
       giang: [
@@ -438,7 +543,60 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, “5. Kết quả thí nghiệm – Hoạt động (SGK tr.22)”: τM = 100 s, tM = 26 °C; τN = 400 s, tN = 33 °C; sai khác 240 (khoảng 5,7%). PowerPoint mất công suất P và khối lượng m của ví dụ → bài giảng không ghi P, m; học sinh thay số của nhóm mình. Đã kiểm tra: 240/4 200 ≈ 5,7%."
     },
 
-    /* ===== 14. Năng lực số: hợp tác & báo cáo ===== */
+    /* ===== 14. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Nước và dầu nóng lên khác nhau: mô phỏng và thí nghiệm thật đo c của nước", en: "Water and oil warm up differently: a simulation and a real practical to measure c of water" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Năng lượng: dạng và sự chuyển hoá (PhET) – đun nước và dầu ô liu", en: "Energy Forms and Changes (PhET) – heating water and olive oil" },
+              url: "https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí", kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Energy Forms and Changes”",
+              ds: [
+                { vi: "Chọn màn hình Intro; đặt một cốc nước và một cốc dầu ô liu lên hai bếp, gắn nhiệt kế vào mỗi cốc.", en: "Choose the Intro screen; put a beaker of water and a beaker of olive oil on the two burners and put a thermometer in each." },
+                { vi: "Dự đoán: chất nào nóng lên nhanh hơn khi đun như nhau?", en: "Predict: which liquid warms up faster with the same heating?" },
+                { vi: "Kéo hai cần đun lên cùng mức, cùng lúc; quan sát hai nhiệt kế.", en: "Push both heater sliders to the same level at the same time; watch the two thermometers." },
+                { vi: "Kết luận: dầu nóng nhanh hơn vì c của dầu nhỏ hơn c của nước (so sánh định tính).", en: "Conclude: the oil warms up faster because its c is smaller than that of water (a qualitative comparison)." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Thí nghiệm thật: đo nhiệt dung riêng của nước bằng dây đun", en: "A real practical: measuring the specific heat capacity of water with a heater" },
+              yt: "ia0QATYc5jk",
+              nguon: "YouTube – kênh vt.physics, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Specific Heat Capacity of Water - Physics Experiment”, tác giả vt.physics",
+              ds: [
+                { vi: "Trước khi xem: kể tên các đại lượng cần đo (m, nhiệt độ đầu – sau, năng lượng điện cung cấp, thời gian).", en: "Before watching: name the quantities to measure (m, start and final temperatures, electrical energy supplied, time)." },
+                { vi: "Khi xem: so sánh dụng cụ trong video với bộ dụng cụ ở slide 11 (oát kế ↔ jun kế hoặc vôn kế + ampe kế).", en: "While watching: compare the apparatus with slide 11 (wattmeter ↔ joulemeter or voltmeter + ammeter)." },
+                { vi: "Sau khi xem: tính c bằng c = Q/(mΔT) với số liệu đọc được; vì sao kết quả thường lớn hơn 4 200 J/kg.K?", en: "After watching: find c = Q/(mΔT) from the readings; why is the result usually larger than 4 200 J/kg·K?" }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["First, let's heat water and olive oil in a simulation.", "Trước hết, ta đun nước và dầu ô liu trong một mô phỏng."],
+        ["The two burners give the same heat. Watch the thermometers.", "Hai bếp cung cấp nhiệt như nhau. Quan sát các nhiệt kế."],
+        ["Then we watch a real practical. Look at how they measure the energy and the temperature.", "Sau đó xem một thí nghiệm thật. Chú ý cách đo năng lượng và nhiệt độ."],
+        ["Some energy is lost to the surroundings, so the measured value is often too big.", "Một phần năng lượng hao phí ra môi trường nên giá trị đo được thường lớn hơn."]
+      ],
+      hoiGV: [
+        ["Which liquid warms up faster in the simulation? Why?", "Trong mô phỏng chất lỏng nào nóng nhanh hơn? Vì sao?", "The olive oil: its specific heat capacity is smaller (dầu ô liu, vì c nhỏ hơn)."],
+        ["In the video, what instrument measures the energy supplied?", "Trong video, dụng cụ nào đo năng lượng cung cấp?", "A joulemeter, or a voltmeter and an ammeter with a stopwatch: E = U·I·τ (jun kế, hoặc vôn kế + ampe kế + đồng hồ: A = U·I·τ)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Copy the readings from the video into your table.", "Chép số liệu đọc được trong video vào bảng."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["olive oil", "/ˈɒlɪv ɔɪl/", "dầu ô liu"], ["joulemeter", "/ˈdʒuːlmiːtə(r)/", "jun kế (công tơ đo năng lượng)"], ["surroundings", "/səˈraʊndɪŋz/", "môi trường xung quanh"]],
+      meo: "Slide thêm (rà soát 13/12/2026) để học sinh thấy hiện tượng trước rồi đối chiếu với thực hành SGK (Phụ lục I: đo được nhiệt dung riêng bằng dụng cụ thực hành). Cần mạng: mô phỏng PhET nhúng ngay trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 11 và đồ thị slide 13. Video tiếng Anh, dùng jun kế (joulemeter) thay cho oát kế: nhắc học sinh năng lượng điện A = P·τ = U·I·τ. Thầy nên xem trước video để chọn đoạn (bd/kt) cho vừa giờ.",
+      them: true
+    },
+
+    /* ===== 15. Năng lực số: hợp tác & báo cáo ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 2 · Năng lực số", en: "Period 2 · Digital skills" },
@@ -458,10 +616,10 @@ window.BAI_GIANG = {
       hoiGV: [["Why is a shared file useful for group work?", "Tệp chung có ích gì khi làm nhóm?", "Everyone can edit at the same time and see each other's work (mọi người cùng sửa, cùng thấy)."]],
       lenh: [["Share the file with your teacher.", "Chia sẻ tệp cho thầy/cô."]],
       tu: [["shared file", "/ʃeəd faɪl/", "tệp dùng chung"], ["collaborate", "/kəˈlæbəreɪt/", "hợp tác"]],
-      meo: "Hoạt động cho năng lực số 2.4.NC1a, 1.3.NC1a, 3.2.NC1a (Phụ lục I/III). Trên lớp chỉ giao việc và mở tệp; phần hoàn thiện báo cáo làm ở nhà (slide 22)."
+      meo: "Hoạt động cho năng lực số 2.4.NC1a, 1.3.NC1a, 3.2.NC1a (Phụ lục I/III). Trên lớp chỉ giao việc và mở tệp; phần hoàn thiện báo cáo làm ở nhà (slide 23)."
     },
 
-    /* ===== 15. AI: khớp hàm ===== */
+    /* ===== 16. AI: khớp hàm ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · AI – NLc, NLd", en: "Period 2 · AI – NLc, NLd" },
@@ -507,7 +665,7 @@ window.BAI_GIANG = {
       meo: "Đáp ứng NLc, NLd (khung 3439) và mục tiêu AI (xử lí dữ liệu tự động ~ huấn luyện mô hình). Số liệu từ PowerPoint PPTVL 12; đã tính lại bằng hồi quy tuyến tính: k = 0,02607 °C/s, b = 22,83 °C, R² ≈ 0,976; P trung bình 15,54 W; c ≈ 3 974 J/kg.K; hai điểm đầu – cuối: 15,54 · 360/(0,15 · 8,6) ≈ 4 338 J/kg.K. Kết quả nhỏ hơn 4 200 là điểm đáng nghi của bảng số liệu gốc → dùng để học sinh tập đánh giá dữ liệu. Trong bảng tính tiếng Việt, dấu phân cách đối số có thể là “;” thay cho “,”."
     },
 
-    /* ===== 16. Luyện tập: trắc nghiệm ===== */
+    /* ===== 17. Luyện tập: trắc nghiệm ===== */
     {
       phut: 3,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -543,7 +701,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, luyện tập Câu 6 (đồng) và Câu 7 (ấm nhôm). Đã tính lại: 382 J/kg.K; ΔT = 57,13 °C, t₀ = 22,9 ≈ 23 °C."
     },
 
-    /* ===== 17. Luyện tập: đúng/sai ===== */
+    /* ===== 18. Luyện tập: đúng/sai ===== */
     {
       phut: 3,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -575,7 +733,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, “Trắc nghiệm đúng – sai” (máy nước nóng năng lượng mặt trời) và luyện tập Câu 4 (hai phát biểu cuối). Đã tính lại: 4 000 W; 14,4 MJ; 3,6 MJ; 28,57 °C."
     },
 
-    /* ===== 18. Luyện tập: hộp quà ===== */
+    /* ===== 19. Luyện tập: hộp quà ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -606,13 +764,13 @@ window.BAI_GIANG = {
         } }
       ],
       giang: [["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."]],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "We choose box number three, please (đội em chọn hộp số 3 – trả lời cả câu bằng tiếng Anh)."]],
       lenh: [["You have ten seconds to discuss.", "Các em có mười giây để bàn."]],
       tu: [["current", "/ˈkʌrənt/", "cường độ dòng điện"]],
       meo: "Theo PowerPoint KGV (luyện tập Câu 1, 2, 5) và PPTVL 12 (trả lời ngắn Câu 3, 4). Đã tính lại: 35 910/(1,5 · 63) = 380; 5 · 900 · 163 = 733 500 J."
     },
 
-    /* ===== 19. Vận dụng ===== */
+    /* ===== 20. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -639,7 +797,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, phần “Vận dụng” (tìm ví dụ thực tế) và PPTVL 12 (ứng dụng trong thiết kế hệ thống làm mát, sưởi ấm). Ví dụ bãi biển gần gũi với học sinh Phú Quốc."
     },
 
-    /* ===== 20. Củng cố: ghép thẻ ===== */
+    /* ===== 21. Củng cố: ghép thẻ ===== */
     {
       phut: 2,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -668,7 +826,7 @@ window.BAI_GIANG = {
       meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 21. Tổng kết ===== */
+    /* ===== 22. Tổng kết ===== */
     {
       phut: 1,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -688,7 +846,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, slide “Em đã học”. Gọi lại dự đoán ở slide khởi động."
     },
 
-    /* ===== 22. Nhiệm vụ về nhà ===== */
+    /* ===== 23. Nhiệm vụ về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

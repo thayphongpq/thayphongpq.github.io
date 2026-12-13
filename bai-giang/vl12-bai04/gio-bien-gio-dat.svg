@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#14263a"/></marker>
+    <marker id="w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b7a75"/></marker>
+  </defs>
+  <rect width="800" height="360" fill="#ffffff"/>
+  <!-- DAY -->
+  <g>
+    <rect x="5" y="5" width="385" height="350" rx="10" fill="#fffbeb" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="20" y="34" font-size="20" font-weight="700" fill="#b45309">Day · Ban ngày</text>
+    <circle cx="350" cy="40" r="20" fill="#f59e0b"/>
+    <rect x="15" y="262" width="180" height="58" fill="#60a5fa"/>
+    <rect x="195" y="250" width="185" height="70" fill="#a16207"/>
+    <text x="105" y="298" text-anchor="middle" font-size="16" fill="#ffffff">sea · biển</text>
+    <text x="288" y="292" text-anchor="middle" font-size="16" fill="#ffffff">land · đất liền</text>
+    <line x1="70" y1="232" x2="300" y2="232" stroke="#0b7a75" stroke-width="5" marker-end="url(#w)"/>
+    <text x="185" y="222" text-anchor="middle" font-size="17" font-weight="700" fill="#0b7a75">sea breeze</text>
+    <line x1="330" y1="222" x2="330" y2="105" stroke="#14263a" stroke-width="3" marker-end="url(#m)"/>
+    <line x1="300" y1="90" x2="70" y2="90" stroke="#14263a" stroke-width="3" marker-end="url(#m)"/>
+    <line x1="45" y1="105" x2="45" y2="222" stroke="#14263a" stroke-width="3" marker-end="url(#m)"/>
+    <text x="318" y="140" text-anchor="end" font-size="15" fill="#14263a">warm air rises</text>
+    <text x="58" y="170" font-size="15" fill="#14263a">cool air sinks</text>
+    <text x="197" y="340" text-anchor="middle" font-size="15" fill="#475569">land warms up faster (smaller c)</text>
+  </g>
+  <!-- NIGHT -->
+  <g transform="translate(405,0)">
+    <rect x="5" y="5" width="385" height="350" rx="10" fill="#eef2ff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="20" y="34" font-size="20" font-weight="700" fill="#1d4ed8">Night · Ban đêm</text>
+    <circle cx="350" cy="40" r="18" fill="#94a3b8"/>
+    <circle cx="358" cy="34" r="16" fill="#eef2ff"/>
+    <rect x="15" y="262" width="180" height="58" fill="#60a5fa"/>
+    <rect x="195" y="250" width="185" height="70" fill="#a16207"/>
+    <text x="105" y="298" text-anchor="middle" font-size="16" fill="#ffffff">sea · biển</text>
+    <text x="288" y="292" text-anchor="middle" font-size="16" fill="#ffffff">land · đất liền</text>
+    <line x1="300" y1="232" x2="70" y2="232" stroke="#0b7a75" stroke-width="5" marker-end="url(#w)"/>
+    <text x="185" y="222" text-anchor="middle" font-size="17" font-weight="700" fill="#0b7a75">land breeze</text>
+    <line x1="45" y1="222" x2="45" y2="105" stroke="#14263a" stroke-width="3" marker-end="url(#m)"/>
+    <line x1="70" y1="90" x2="300" y2="90" stroke="#14263a" stroke-width="3" marker-end="url(#m)"/>
+    <line x1="330" y1="105" x2="330" y2="222" stroke="#14263a" stroke-width="3" marker-end="url(#m)"/>
+    <text x="58" y="140" font-size="15" fill="#14263a">warmer air rises</text>
+    <text x="318" y="170" text-anchor="end" font-size="15" fill="#14263a">cool air sinks</text>
+    <text x="197" y="340" text-anchor="middle" font-size="15" fill="#475569">land cools down faster (smaller c)</text>
+  </g>
+</svg>

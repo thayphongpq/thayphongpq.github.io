@@ -21,11 +21,134 @@
    - Phần “cấu trúc phân tử chất lỏng so với chất rắn, chất khí” và “dự đoán quan hệ nhiệt độ – thể tích – áp suất” là yêu cầu
      trong Phụ lục I nhưng không có trong PowerPoint: soạn ngắn 1 slide (slide 7).
    - Phiếu học tập 2, câu 2a (lực của chân em bé lên sàn): ghi “lực ma sát” theo PowerPoint; chân em bé đồng thời cũng ép lên sàn.
-   - Số liệu cảm biến ở hoạt động AI là số liệu minh hoạ. */
+   - Số liệu cảm biến ở hoạt động AI là số liệu minh hoạ.
+   Rà soát 13/12/2026: đã tính lại mọi phép tính (ρ nhôm, hợp kim đồng – bạc, áp suất người, thợ lặn, khối lập phương, SBT 34.7,
+   34.8, AI 50 m và 97 m, bảng ρgh, hộp quà, kích thuỷ lực) – không có sai số học. Tiếng Anh: “size” → “magnitude” khi nói độ lớn lực
+   (5 chỗ); “the first length” → “the original length” (3 chỗ). Hình: binh-thong-nhau.svg (chép từ ../bai/hinh, sửa dòng công thức
+   bị chồng chữ, thêm nhãn tiếng Anh); ap-suat-do-sau.svg (chép, thêm nhãn tiếng Anh, độ dài mũi tên áp suất tỉ lệ với độ sâu);
+   hình mới may-nen-thuy-luc.svg ở slide 23. Thêm slide 14 (thí nghiệm, them: true): PhET “Under Pressure” (?locale=en) và video
+   YouTube uXZi5Fw3Ytk (Physics Rox by Ms Hoo); đánh số lại các tham chiếu slide; thêm khbd (10 hoạt động). */
 window.BAI_GIANG = {
   ma: "vl10-bai34",
   tomTat: "../#/bai/bai-34-khoi-luong-rieng-ap-suat-chat-long",
   tieuDe: { vi: "Bài 34. Khối lượng riêng. Áp suất chất lỏng", en: "Lesson 34. Density. Liquid pressure" },
+
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 34 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bảng phấn; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video.", en: "Computer, TV (or projector), speakers; board and chalk; this bilingual slideshow; Internet for the PhET simulation and the video." },
+        { vi: "Bình cầu có lỗ nhỏ (hoặc chai nhựa đục 3 lỗ ở 3 độ cao), chậu hứng nước; bộ thí nghiệm kiểm chứng p = ρgh: ống thuỷ tinh, đĩa nhựa, bình chia độ, lực kế, quả nặng, giá treo chỉnh được độ cao.", en: "A round flask with small holes (or a plastic bottle with 3 holes at 3 heights) and a basin; equipment to check p = ρgh: a glass tube, a plastic disc, a measuring cylinder, a force meter, a mass, an adjustable stand." },
+        { vi: "Phiếu học tập 1–5; bảng hộp quà “Đào vàng” và “Hộp quà bí mật”; thẻ từ vựng Anh – Việt.", en: "Worksheets 1–5; the “Dig for gold” and “Mystery boxes” games; English–Vietnamese word cards." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), SBT, vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, workbook, notebook, calculator." },
+        { vi: "Ôn Bài 33 (biến dạng, định luật Hooke) và kiến thức KHTN về chất rắn, lỏng, khí; mỗi nhóm một điện thoại hoặc máy tính có Internet để tìm tư liệu, làm infographic.", en: "Review Lesson 33 (deformation, Hooke's law) and lower-secondary science on solids, liquids and gases; one phone or computer with Internet per group to search and make an infographic." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, năng lực số – AI, trò chơi “Đào vàng” ôn Bài 33", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Ôn Bài 33 (định luật Hooke, độ cứng); tạo tình huống “vì sao thợ lặn đau tai khi lặn sâu?”.", en: "Review Lesson 33 (Hooke's law, stiffness); raise the question “why do divers' ears hurt deep under water?”." },
+        noiDung: { vi: "Mục tiêu bài; bảng năng lực số và AI; trò chơi “Đào vàng” 4 câu ôn Bài 33.", en: "Lesson objectives; digital skills and AI; the 4-question “Dig for gold” game on Lesson 33." },
+        sanPham: { vi: "Kết quả trò chơi (câu 1 B, câu 2 A, câu 3 D, câu 4 D); dự đoán ban đầu của học sinh về tình huống thợ lặn.", en: "Game results (1 B, 2 A, 3 D, 4 D); students' first ideas about the diver question." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, nêu tình huống thợ lặn đau tai (slide 1); giới thiệu mục tiêu, năng lực số và AI (slide 2–3, 4 phút); tổ chức trò chơi “Đào vàng”, mỗi đội 20 giây (slide 4, 5 phút).",
+          thucHien: "Các đội chọn ô, thảo luận và trả lời câu hỏi ôn Bài 33; khuyến khích trả lời bằng tiếng Anh.",
+          baoCao: "Đại diện đội trả lời; lớp nhận xét, bổ sung.",
+          ketLuan: "GV chốt đáp án, cộng điểm; dẫn vào bài: để trả lời tình huống thợ lặn, ta cần hiểu khối lượng riêng và áp suất chất lỏng."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Khối lượng riêng (Phiếu học tập 1)", en: "Density (Worksheet 1)" }, slide: [5, 6], tiet: 1,
+        mucTieu: { vi: "Nêu được khái niệm khối lượng riêng ρ = m/V, đơn vị kg/m³; đổi g/cm³ ra kg/m³; giải thích vì sao ρ phụ thuộc nhiệt độ.", en: "State the meaning of density ρ = m/V and its unit kg/m³; change g/cm³ into kg/m³; explain why ρ depends on temperature." },
+        noiDung: { vi: "Định nghĩa, công thức, bảng khối lượng riêng; câu hỏi nhanh khối nhôm; Phiếu học tập 1 (câu 1: ρ theo nhiệt độ; câu 2: hợp kim đồng – bạc).", en: "Definition, formula, density table; the aluminium block question; Worksheet 1 (Q1: ρ and temperature; Q2: the copper–silver alloy)." },
+        sanPham: { vi: "ρ nhôm = 2 700 kg/m³; câu trả lời câu 1; lời giải câu 2: m_đồng ≈ 5,76 g, m_bạc ≈ 94,24 g.", en: "ρ of aluminium = 2 700 kg/m³; the answer to Q1; the solution to Q2: copper ≈ 5.76 g, silver ≈ 94.24 g." },
+        toChuc: {
+          chuyenGiao: "GV trình bày định nghĩa, công thức, đơn vị và bảng khối lượng riêng, nêu câu hỏi khối nhôm (slide 5, 5 phút); phát Phiếu học tập 1 cho cặp (slide 6, 6 phút).",
+          thucHien: "Học sinh tính ρ nhôm; theo cặp trả lời câu 1, lập và giải hệ phương trình câu 2 bằng máy tính cầm tay.",
+          baoCao: "Một cặp trình bày lời giải câu 2 trên bảng; lớp kiểm tra bằng cách tính lại tổng thể tích.",
+          ketLuan: "GV chốt: ρ = m/V; 1 g/cm³ = 1 000 kg/m³; khối lượng riêng giảm khi nhiệt độ tăng vì thể tích tăng."
+        } },
+      { ten: { vi: "Hình thành kiến thức: Cấu trúc phân tử của chất lỏng so với chất rắn, chất khí", en: "Particles in liquids, solids and gases" }, slide: [7, 7], tiet: 1,
+        mucTieu: { vi: "Giải thích được cấu trúc sơ lược của chất lỏng theo thuyết động học phân tử; dùng khoảng cách, tương tác phân tử giải thích hình dạng, thể tích chất lỏng; dự đoán quan hệ nhiệt độ – thể tích và đề xuất cách kiểm chứng.", en: "Explain the simple particle model of liquids; use particle spacing and forces to explain the shape and volume of liquids; predict how volume changes with temperature and suggest a test." },
+        noiDung: { vi: "Hình mô hình phân tử rắn – lỏng – khí; câu hỏi rót 200 mL nước; dự đoán và phương án đun bình nước có ống nhỏ; giao infographic.", en: "The solid–liquid–gas particle diagram; the 200 mL question; a prediction and a test with a heated flask and a thin tube; the infographic task." },
+        sanPham: { vi: "Mô hình ba trạng thái vẽ trong vở; đáp án “thể tích không đổi”; phương án kiểm chứng; infographic “Rắn – lỏng – khí” của nhóm [3.1.NC1a].", en: "Three models drawn in notebooks; the answer “the volume stays the same”; a test plan; each group's “Solid – liquid – gas” infographic [3.1.NC1a]." },
+        toChuc: {
+          chuyenGiao: "GV chiếu hình mô hình phân tử, nêu câu hỏi nén nước – nén khí và câu hỏi rót nước (slide 7, 4 phút); giao nhóm làm infographic (hoàn thành ở nhà).",
+          thucHien: "Học sinh so sánh ba mô hình, vẽ vào vở, trả lời câu hỏi; nhóm thống nhất bố cục infographic.",
+          baoCao: "Học sinh giải thích vì sao chất lỏng có thể tích xác định nhưng không có hình dạng riêng.",
+          ketLuan: "GV chốt: phân tử chất lỏng ở gần nhau, lực tương tác khá mạnh nhưng trượt qua nhau được → thể tích xác định, hình dạng theo bình chứa."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Áp lực và áp suất (Phiếu học tập 2, 3)", en: "Pressing force and pressure (Worksheets 2, 3)" }, slide: [8, 10], tiet: 1,
+        mucTieu: { vi: "Nêu được khái niệm áp lực, áp suất p = F_N/S, đơn vị Pa; giải thích các cách tăng, giảm áp suất trong thực tế; tính được áp suất của người lên mặt đất.", en: "State what a pressing force and pressure p = F_N/S are, with the unit Pa; explain how pressure is increased or reduced in real life; find the pressure of a person on the ground." },
+        noiDung: { vi: "Phiếu học tập 2 (yếu tố ảnh hưởng tác dụng của áp lực; phân loại lực ở Hình 34.3); Phiếu học tập 3 (xe tăng, hai xẻng, người đứng một chân – hai chân).", en: "Worksheet 2 (what the effect of a pressing force depends on; the forces in Figure 34.3); Worksheet 3 (the tank, the two spades, a person on one or two feet)." },
+        sanPham: { vi: "Đáp án Phiếu 2, 3; p ≈ 1,67·10⁴ Pa (hai chân) và ≈ 3,33·10⁴ Pa (một chân).", en: "Answers to Worksheets 2 and 3; p ≈ 1.67 × 10⁴ Pa (two feet) and ≈ 3.33 × 10⁴ Pa (one foot)." },
+        toChuc: {
+          chuyenGiao: "GV giao cặp làm Phiếu học tập 2 (slide 8, 5 phút); trình bày p = F_N/S và giao Phiếu học tập 3 câu 1, 2 (slide 9, 5 phút); giao câu 3 tính áp suất (slide 10, 5 phút).",
+          thucHien: "Học sinh quan sát hình SGK, thảo luận cặp; ghi tóm tắt và tính áp suất câu 3.",
+          baoCao: "Đại diện cặp trả lời từng câu; một học sinh lên bảng giải câu 3.",
+          ketLuan: "GV chốt: áp suất tỉ lệ với áp lực, tỉ lệ nghịch với diện tích bị ép; 1 Pa = 1 N/m². Kết thúc tiết 1, giao làm xong infographic."
+        } },
+      { ten: { vi: "Hình thành kiến thức III.1–2: Sự tồn tại và công thức áp suất chất lỏng (Phiếu học tập 4)", en: "Liquid pressure and its formula (Worksheet 4)" }, slide: [11, 12], tiet: 2,
+        mucTieu: { vi: "Nêu được chất lỏng gây áp suất theo mọi phương; chứng minh được p = ρgh cho cột chất lỏng.", en: "State that a liquid exerts pressure in all directions; show that p = ρgh for a column of liquid." },
+        noiDung: { vi: "Thí nghiệm bình cầu có lỗ (Hình 34.7); Phiếu học tập 4 câu 1, 2; câu hỏi nhanh áp suất ở độ sâu 10 m.", en: "The flask with holes (Figure 34.7); Worksheet 4, Q1 and Q2; the 10 m depth question." },
+        sanPham: { vi: "Kết luận về áp suất chất lỏng theo mọi phương; chứng minh p = ρgh trong vở; p = 98 000 Pa ở 10 m.", en: "The conclusion that liquid pressure acts in all directions; the proof of p = ρgh; p = 98 000 Pa at 10 m." },
+        toChuc: {
+          chuyenGiao: "GV làm thí nghiệm bình cầu (hoặc chai nhựa đục lỗ), nêu Phiếu học tập 4 câu 1 (slide 11, 4 phút); giao câu 2 chứng minh p = ρgh (slide 12, 5 phút).",
+          thucHien: "Học sinh quan sát tia nước, so sánh với áp suất vật rắn; theo cặp chứng minh công thức từ V = S·h, m = ρV, P = mg.",
+          baoCao: "Một học sinh trình bày chứng minh trên bảng; lớp làm câu hỏi nhanh.",
+          ketLuan: "GV chốt: chất lỏng gây áp suất theo mọi phương; áp suất do cột chất lỏng gây ra p = ρgh, không phụ thuộc diện tích S."
+        } },
+      { ten: { vi: "Hình thành kiến thức III.3: Phương trình cơ bản của chất lưu đứng yên và thí nghiệm áp suất theo độ sâu", en: "The basic equation for a fluid at rest; the depth experiment" }, slide: [13, 14], tiet: 2,
+        mucTieu: { vi: "Viết và vận dụng được p = p_a + ρgh, Δp = ρgΔh; kiểm chứng sự tăng áp suất theo độ sâu bằng mô phỏng và thí nghiệm.", en: "Write and use p = p_a + ρgh and Δp = ρgΔh; check that pressure grows with depth with a simulation and an experiment." },
+        noiDung: { vi: "Phương trình cơ bản; ví dụ thợ lặn ở 20 m; câu hỏi Δp giữa hai điểm; mô phỏng PhET “Under Pressure” và video chai nước đục lỗ.", en: "The basic equation; the diver at 20 m; the Δp question; the PhET “Under Pressure” simulation and the bottle-with-holes video." },
+        sanPham: { vi: "p ≈ 3,03·10⁵ Pa ở 20 m nước biển; Δp = 19 600 Pa; nhận xét: mỗi mét nước áp suất tăng ≈ 9,8 kPa.", en: "p ≈ 3.03 × 10⁵ Pa at 20 m in sea water; Δp = 19 600 Pa; the finding that each metre of water adds ≈ 9.8 kPa." },
+        toChuc: {
+          chuyenGiao: "GV trình bày phương trình, ví dụ thợ lặn, câu hỏi nhanh (slide 13, 5 phút); chiếu mô phỏng và video, yêu cầu học sinh dự đoán trước (slide 14, 5 phút – phần thêm).",
+          thucHien: "Học sinh tính ví dụ, trả lời câu hỏi; ghi dự đoán rồi quan sát số chỉ áp kế trong mô phỏng và các tia nước trong video.",
+          baoCao: "Học sinh đọc số liệu mô phỏng ở 1 m, 2 m, 3 m; giải thích vì sao tia ở lỗ sâu mạnh hơn.",
+          ketLuan: "GV chốt: p = p_a + ρgh; các điểm cùng độ sâu có áp suất bằng nhau; trả lời tình huống thợ lặn đau tai."
+        } },
+      { ten: { vi: "Luyện tập – Trải nghiệm: Phiếu học tập 5, kiểm chứng p = ρgh, bình thông nhau", en: "Worksheet 5, checking p = ρgh, communicating vessels" }, slide: [15, 17], tiet: 2,
+        mucTieu: { vi: "Vận dụng p = ρgh tính áp suất và lực lên mặt dưới vật; đề xuất phương án thí nghiệm kiểm chứng; giải thích bình thông nhau.", en: "Use p = ρgh to find the pressure and force on the bottom of an object; suggest experiments to check it; explain communicating vessels." },
+        noiDung: { vi: "Phiếu học tập 5 câu 1 (khối lập phương), câu 2 (phương án 1: ống thuỷ tinh – đĩa nhựa); hoạt động trải nghiệm (lực kế ở hai độ sâu); bình thông nhau và ứng dụng.", en: "Worksheet 5 Q1 (the cube) and Q2 (plan 1: glass tube and disc); the hands-on task (a force meter at two depths); communicating vessels and their uses." },
+        sanPham: { vi: "p = 2 000 Pa, F = 180 N thẳng đứng hướng lên; phương án thí nghiệm của nhóm [đề xuất mô hình minh hoạ áp suất chất lỏng]; giải thích vòi ấm.", en: "p = 2 000 Pa, F = 180 N vertically upwards; each group's experiment plan; the explanation of the kettle spout." },
+        toChuc: {
+          chuyenGiao: "GV giao câu 1 Phiếu 5 (slide 15, 4 phút); giao nhóm chọn một phương án kiểm chứng, liệt kê dụng cụ (slide 16, 3 phút); trình bày bình thông nhau (slide 17, 2 phút).",
+          thucHien: "Cá nhân giải câu 1; nhóm thảo luận phương án, nếu có dụng cụ thì đo nhanh ở hai độ sâu; quan sát hình bình thông nhau.",
+          baoCao: "Học sinh giải câu 1 trên bảng; đại diện nhóm trình bày phương án và giải thích vì sao số chỉ lực kế không đổi.",
+          ketLuan: "GV chốt: lực do áp suất lên mặt dưới chính là lực đẩy Archimedes; áp suất không phụ thuộc hình dạng bình; mặt thoáng bình thông nhau cùng một mặt phẳng ngang. Nếu thiếu giờ, nhóm làm thí nghiệm ở nhà, báo cáo bằng ảnh."
+        } },
+      { ten: { vi: "Năng lực số và AI: tìm tư liệu, mô phỏng, AI với cảm biến áp suất ở đập thuỷ điện", en: "Digital skills and AI" }, slide: [18, 19], tiet: 2,
+        mucTieu: { vi: "Tìm kiếm, lọc tư liệu về ứng dụng áp suất [1.1.NC1b]; dùng mô phỏng khảo sát áp suất theo độ sâu và khối lượng riêng [5.2.NC1b]; trình bày quy trình AI dự báo lũ, tràn đập [NLc]; phân tích an toàn và yếu tố nhân văn khi AI điều tiết nước [NLa].", en: "Search and filter resources on uses of pressure [1.1.NC1b]; use a simulation to study pressure against depth and density [5.2.NC1b]; describe how an AI for flood forecasts is built [NLc]; discuss safety and care for people when AI helps release water [NLa]." },
+        noiDung: { vi: "Từ khoá tìm kiếm, ghi nguồn; bảng p theo h với nước và chất lỏng ρ = 1 400 kg/m³; quy trình thu thập – xử lí – dự báo; ví dụ h = Δp/(ρg) = 50 m; thảo luận tình huống xả lũ, cảm biến báo bất thường.", en: "Keywords and sources; the table of p against h for water and a liquid with ρ = 1 400 kg/m³; collect – process – forecast; h = Δp/(ρg) = 50 m; the flood-release and faulty-sensor cases." },
+        sanPham: { vi: "Danh sách tư liệu có ghi nguồn; bảng số liệu mô phỏng so với lí thuyết; sơ đồ ba bước AI của nhóm; ý kiến thảo luận NLa; tàu ngầm ở sâu ≈ 97 m.", en: "A list of resources with sources; simulation data compared with theory; each group's three-step AI diagram; the NLa discussion; the submarine at ≈ 97 m." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn kĩ thuật tìm kiếm và giao nhóm mở lại mô phỏng ở slide 14 để ghi bảng p theo h (slide 18, 4 phút); trình bày quy trình AI và nêu tình huống thảo luận (slide 19, 4 phút).",
+          thucHien: "Nhóm tìm 2–3 tư liệu, ghi nguồn; đọc số liệu mô phỏng, trừ p_a, so với ρgh; vẽ sơ đồ ba bước, thảo luận tình huống xả lũ.",
+          baoCao: "Đại diện nhóm trình bày bảng số liệu và ý kiến: ai quyết định cuối cùng, cần cảnh báo người dân thế nào.",
+          ketLuan: "GV chốt: cảm biến áp suất đo được độ sâu h = Δp/(ρg); AI hỗ trợ dự báo nhưng con người kiểm tra số liệu và quyết định cuối cùng, ưu tiên an toàn cộng đồng."
+        } },
+      { ten: { vi: "Luyện tập: bài SBT 34.7, 34.8 và trò chơi “Hộp quà bí mật”", en: "Practice" }, slide: [20, 22], tiet: 2,
+        mucTieu: { vi: "Giải được bài toán thuỷ tĩnh đơn giản; củng cố khối lượng riêng, áp suất, áp suất chất lỏng.", en: "Solve simple problems on liquids at rest; review density, pressure and liquid pressure." },
+        noiDung: { vi: "Bài 34.7 (áp suất ở đáy bình, có pít-tông), 34.8 (số chỉ lực kế trong chất lỏng) – phần thêm; trò chơi 8 hộp quà.", en: "Problem 34.7 (pressure at the bottom, with a piston) and 34.8 (a force meter reading in a liquid) – extra; the 8-box game." },
+        sanPham: { vi: "Đáp số 34.7: 1 960 Pa; 103 260 Pa; 107 180 Pa. 34.8: 105 N. Kết quả trò chơi.", en: "Answers: 34.7 – 1 960 Pa, 103 260 Pa, 107 180 Pa; 34.8 – 105 N. Game results." },
+        toChuc: {
+          chuyenGiao: "Nếu còn giờ, GV giao bài 34.7, 34.8 (slide 20–21, 7 phút – phần thêm, thiếu giờ thì giao về nhà); tổ chức trò chơi “Hộp quà bí mật” (slide 22, 5 phút).",
+          thucHien: "Học sinh đổi đơn vị ra SI, giải bài; các đội chọn hộp, thảo luận 20 giây và trả lời.",
+          baoCao: "Học sinh trình bày lời giải; đội trả lời bằng tiếng Anh được 2 điểm, tiếng Việt 1 điểm.",
+          ketLuan: "GV chốt đáp án, nhấn mạnh đổi đơn vị (cm², lít) và cách tìm thể tích vật từ lực đẩy Archimedes."
+        } },
+      { ten: { vi: "Vận dụng, củng cố và nhiệm vụ về nhà", en: "Real life, review and homework" }, slide: [23, 26], tiet: 2,
+        mucTieu: { vi: "Liên hệ áp suất chất lỏng với máy nén thuỷ lực, tàu ngầm, an toàn lao động và bảo vệ đê, kè; ghi nhớ thuật ngữ Anh – Việt.", en: "Link liquid pressure to hydraulic presses, submarines, work safety and protecting dykes; remember the English–Vietnamese terms." },
+        noiDung: { vi: "Ứng dụng áp suất chất lỏng; câu hỏi kích thuỷ lực; trò chơi ghép thẻ; tóm tắt bài; nhiệm vụ về nhà.", en: "Uses of liquid pressure; the hydraulic jack question; the word-matching game; the summary; homework." },
+        sanPham: { vi: "F₂ = 10 000 N; các cặp thẻ ghép đúng; vở ghi tóm tắt; nhiệm vụ về nhà (Em có thể – SGK tr. 135, SBT 34.7, 34.8, infographic).", en: "F₂ = 10 000 N; correctly matched cards; the summary in notebooks; homework (“You can”, textbook p. 135; workbook 34.7, 34.8; the infographic)." },
+        toChuc: {
+          chuyenGiao: "GV trình bày ứng dụng và hình máy nén thuỷ lực, nêu câu hỏi kích (slide 23, 2 phút); tổ chức ghép thẻ (slide 24, 2 phút); tóm tắt bài, giao nhiệm vụ về nhà (slide 25–26, 2 phút).",
+          thucHien: "Học sinh tính lực nâng; từng đội lên ghép thẻ và đọc to thuật ngữ; ghi nhiệm vụ về nhà.",
+          baoCao: "Học sinh nêu một ứng dụng của áp suất chất lỏng; trả lời câu hỏi “áp suất chất lỏng phụ thuộc vào gì?”.",
+          ketLuan: "GV chốt ba ý chính: ρ = m/V; p = F_N/S; p = p_a + ρgh. Nhắc ý thức bảo vệ đê, kè và an toàn khi làm việc dưới nước sâu."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -47,7 +170,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["density", "/ˈdensəti/", "khối lượng riêng"], ["pressure", "/ˈpreʃə(r)/", "áp suất"], ["liquid", "/ˈlɪkwɪd/", "chất lỏng"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 34). Tiết 1: khởi động “Đào vàng” (ôn Bài 33), I. Khối lượng riêng (phiếu học tập 1), cấu trúc phân tử chất lỏng (theo phụ lục), II. Áp lực và áp suất (phiếu học tập 2, 3) (slide 1–10). Tiết 2: III. Áp suất chất lỏng (phiếu học tập 4, 5), phương trình cơ bản của chất lưu đứng yên, kiểm chứng p = ρgh, bình thông nhau, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 11–24). Bài SBT 34.7, 34.8 là phần thêm – giao về nhà nếu thiếu giờ. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 34). Tiết 1: khởi động “Đào vàng” (ôn Bài 33), I. Khối lượng riêng (phiếu học tập 1), cấu trúc phân tử chất lỏng (theo phụ lục), II. Áp lực và áp suất (phiếu học tập 2, 3) (slide 1–10). Tiết 2: III. Áp suất chất lỏng (phiếu học tập 4, 5), phương trình cơ bản của chất lưu đứng yên, kiểm chứng p = ρgh, bình thông nhau, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 11–25). Bài SBT 34.7, 34.8 là phần thêm – giao về nhà nếu thiếu giờ. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -96,9 +219,9 @@ window.BAI_GIANG = {
         ["In this lesson, we search for videos, use a simulation and look at AI in dams.", "Trong bài này, chúng ta tìm kiếm video, dùng mô phỏng và tìm hiểu AI ở các đập nước."],
         ["A pressure sensor at the bottom of a dam can tell us how deep the water is.", "Cảm biến áp suất ở đáy đập có thể cho biết nước sâu bao nhiêu."]
       ],
-      hoiGV: [["Who should make the final decision to open the gates of a dam: AI or people?", "Ai nên quyết định cuối cùng việc mở cửa xả đập: AI hay con người?", "People, with help from AI – we discuss it in slide 18 (con người, có AI hỗ trợ)."]],
+      hoiGV: [["Who should make the final decision to open the gates of a dam: AI or people?", "Ai nên quyết định cuối cùng việc mở cửa xả đập: AI hay con người?", "People, with help from AI – we discuss it in slide 19 (con người, có AI hỗ trợ)."]],
       tu: [["pressure sensor", "/ˈpreʃə ˈsensə(r)/", "cảm biến áp suất"], ["submarine", "/ˌsʌbməˈriːn/", "tàu ngầm"], ["dam", "/dæm/", "đập nước"], ["flood", "/flʌd/", "lũ lụt"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 5.2.NC1b, 3.1.NC1a; mục tiêu tích hợp AI; khung 3439 NLc, NLa). Các năng lực này được thực hiện ở slide 7 (infographic cấu trúc phân tử), slide 17 (tìm kiếm tư liệu, mô phỏng) và slide 18 (AI với cảm biến áp suất ở đập thuỷ điện)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 5.2.NC1b, 3.1.NC1a; mục tiêu tích hợp AI; khung 3439 NLc, NLa). Các năng lực này được thực hiện ở slide 7 (infographic cấu trúc phân tử), slide 14 (thí nghiệm: mô phỏng PhET, video), slide 18 (tìm kiếm tư liệu, mô phỏng) và slide 19 (AI với cảm biến áp suất ở đập thuỷ điện)."
     },
 
     /* ===== 4. Khởi động: Đào vàng ===== */
@@ -118,12 +241,12 @@ window.BAI_GIANG = {
               chon: ["Trong giới hạn đàn hồi / within the elastic limit", "Với vật có khối lượng riêng nhỏ / for objects of low density", "Với vật hình trụ tròn / for round cylinders", "Với mọi lực / for any force"], dung: 0,
               dap: { vi: "Chỉ trong giới hạn mà vật rắn còn có tính đàn hồi.", en: "Only within the limit where the solid is still elastic." } },
             { cau: { vi: "Mức độ biến dạng của thanh rắn (bị kéo hoặc nén) phụ thuộc yếu tố nào?", en: "What does the amount of deformation of a solid bar (stretched or compressed) depend on?" },
-              chon: ["Độ lớn lực tác dụng / the size of the force", "Độ dài ban đầu / the first length", "Tiết diện ngang / the cross-section", "Độ lớn lực và tiết diện ngang / the force and the cross-section"], dung: 3,
+              chon: ["Độ lớn lực tác dụng / the magnitude of the force", "Độ dài ban đầu / the original length", "Tiết diện ngang / the cross-section", "Độ lớn lực và tiết diện ngang / the force and the cross-section"], dung: 3,
               dap: { vi: "Lực càng lớn, tiết diện càng nhỏ thì biến dạng càng nhiều.", en: "A bigger force and a smaller cross-section give more deformation." } },
             { qua: { vi: "Cục vàng 50$! Đội em được +1 điểm.", en: "A 50$ gold nugget! Your team gets one point." } },
             { cau: { vi: "Độ cứng của vật rắn hình trụ đồng chất phụ thuộc những yếu tố nào?", en: "What does the stiffness of a uniform solid cylinder depend on?" },
-              chon: ["Chất liệu / the material", "Tiết diện / the cross-section", "Độ dài ban đầu / the first length", "Cả ba yếu tố trên / all three"], dung: 3,
-              dap: { vi: "Độ cứng phụ thuộc chất liệu, tiết diện và độ dài ban đầu.", en: "Stiffness depends on the material, the cross-section and the first length." } }
+              chon: ["Chất liệu / the material", "Tiết diện / the cross-section", "Độ dài ban đầu / the original length", "Cả ba yếu tố trên / all three"], dung: 3,
+              dap: { vi: "Độ cứng phụ thuộc chất liệu, tiết diện và độ dài ban đầu.", en: "Stiffness depends on the material, the cross-section and the original length." } }
           ]
         } }
       ],
@@ -251,7 +374,7 @@ window.BAI_GIANG = {
         { ghiNho: [
           { vi: "**Áp lực** (F_N) là lực ép có phương vuông góc với mặt bị ép.", en: "A **pressing force** (F_N) is a force that pushes at right angles to a surface." }
         ] },
-        { p: { vi: "**Câu 1 (Hình 34.2 SGK).** Tác dụng của áp lực phụ thuộc yếu tố nào? → Phụ thuộc **độ lớn áp lực** (vật càng nặng, tác dụng càng mạnh) và **diện tích bị ép** (cùng áp lực, diện tích càng lớn thì tác dụng càng yếu).", en: "**Question 1 (textbook Figure 34.2).** What does the effect of a pressing force depend on? → On **the size of the force** (a heavier object has a stronger effect) and on **the area pressed** (for the same force, a bigger area gives a weaker effect)." } },
+        { p: { vi: "**Câu 1 (Hình 34.2 SGK).** Tác dụng của áp lực phụ thuộc yếu tố nào? → Phụ thuộc **độ lớn áp lực** (vật càng nặng, tác dụng càng mạnh) và **diện tích bị ép** (cùng áp lực, diện tích càng lớn thì tác dụng càng yếu).", en: "**Question 1 (textbook Figure 34.2).** What does the effect of a pressing force depend on? → On **the magnitude of the force** (a heavier object has a stronger effect) and on **the area pressed** (for the same force, a bigger area gives a weaker effect)." } },
         { p: { vi: "**Câu 2 (Hình 34.3 SGK).** Em bé kéo hộp đồ chơi trên sàn. Lực nào là lực đàn hồi, lực ma sát, áp lực?", en: "**Question 2 (textbook Figure 34.3).** A child pulls a toy box on the floor. Which force is an elastic force, a friction force, a pressing force?" } },
         { ds: [
           { vi: "a) Lực của chân em bé tác dụng lên sàn nhà → **lực ma sát**.", en: "a) The force of the child's feet on the floor → **friction**." },
@@ -412,7 +535,7 @@ window.BAI_GIANG = {
               dung: 0,
               giai: { vi: "Δp = ρgΔh = 1 000 · 9,8 · 2 = 19 600 Pa.", en: "Δp = ρgΔh = 1 000 × 9.8 × 2 = 19 600 Pa." }
             } } ],
-          [ { hinh: "../bai/hinh/vl10-b34-ap-suat-do-sau.svg", w: 520, h: 430, alt: "Bình nước: mặt thoáng chịu áp suất khí quyển pa; điểm A ở độ sâu h có p = pa + rho g h; mũi tên áp suất lên thành bình dài dần theo độ sâu",
+          [ { hinh: "vl10-bai34/ap-suat-do-sau.svg", w: 560, h: 430, alt: "Bình nước: mặt thoáng chịu áp suất khí quyển pa; điểm A ở độ sâu h có p = pa + rho g h; mũi tên áp suất lên thành bình dài dần theo độ sâu",
               chu: { vi: "Càng xuống sâu, áp suất chất lỏng càng lớn.", en: "The deeper you go, the bigger the liquid pressure." } } ]
         ] }
       ],
@@ -426,17 +549,67 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy: “III.2” (p_a là áp suất khí quyển) và “III.3. Phương trình cơ bản của chất lưu đứng yên” (công thức mất khi đọc, dựng lại theo SGK KNTT). Ví dụ thợ lặn theo trang bài học vl10-b34, đã tính lại: 1030·9,8·20 = 201 880 Pa; tổng 303 180 Pa."
     },
 
-    /* ===== 14. PHT 5 câu 1: khối lập phương ===== */
+    /* ===== 14. Thí nghiệm: áp suất theo độ sâu ===== */
+    {
+      them: true,
+      phut: 5,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Áp suất tăng theo độ sâu: mô phỏng PhET và video thí nghiệm thật", en: "Pressure grows with depth: a PhET simulation and a real experiment video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Áp suất chất lỏng – Under Pressure (PhET)", en: "Under Pressure (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/under-pressure/latest/under-pressure_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí", kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Under Pressure 1.1.38”",
+              ds: [
+                { vi: "Chọn bể nước hình hộp, bật thước đo (Ruler), dùng đơn vị Metric (kPa). Kéo áp kế đặt ngay trên mặt nước, đọc số chỉ.", en: "Choose the box-shaped pool, show the ruler and use metric units (kPa). Put the pressure gauge just above the water and read it." },
+                { vi: "Đưa áp kế xuống 1 m, 2 m, 3 m: mỗi mét áp suất tăng khoảng 9,8 kPa (ρ·g = 1 000 · 9,8 = 9 800 Pa/m).", en: "Move the gauge down to 1 m, 2 m and 3 m: each metre adds about 9.8 kPa (ρ·g = 1 000 × 9.8 = 9 800 Pa/m)." },
+                { vi: "Tắt khí quyển (Atmosphere: Off): ở mặt thoáng p = 0, số đọc chỉ còn ρgh; bật lại thì cộng thêm p_a ≈ 101 kPa → p = p_a + ρgh.", en: "Turn the atmosphere off: at the surface p = 0 and the reading is only ρgh; turn it on again and p_a ≈ 101 kPa is added → p = p_a + ρgh." },
+                { vi: "Đổi chất lỏng (hoặc kéo thanh khối lượng riêng): cùng độ sâu, chất lỏng có ρ lớn hơn cho áp suất lớn hơn.", en: "Change the liquid (or move the density slider): at the same depth, a denser liquid gives a bigger pressure." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Chai nước đục lỗ: áp suất thay đổi theo độ sâu (Physics Rox by Ms Hoo)", en: "A water bottle with holes: how water pressure changes with depth (Physics Rox by Ms Hoo)" },
+              yt: "uXZi5Fw3Ytk",
+              nguon: "YouTube – kênh Physics Rox by Ms Hoo, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “How water pressure changes with depth ~ Water bottle demonstration [PHYSICS ROX ~ MS HOO SHOWS]”, tác giả Physics Rox by Ms Hoo",
+              ds: [
+                { vi: "Dự đoán trước: tia nước ở lỗ nào phun mạnh nhất? Vì sao?", en: "Predict first: which hole gives the strongest jet? Why?" },
+                { vi: "Quan sát các tia nước ở những lỗ có độ sâu khác nhau: lỗ càng sâu dưới mặt nước, tia càng mạnh → áp suất càng lớn.", en: "Watch the jets from holes at different depths: the deeper the hole below the water surface, the stronger the jet → the bigger the pressure." },
+                { vi: "Khi mực nước hạ xuống, h giảm nên các tia yếu dần – đúng với p = p_a + ρgh (so với slide 13).", en: "As the water level falls, h gets smaller and the jets get weaker – just as p = p_a + ρgh says (compare with slide 13)." }
+              ],
+              ghi: { vi: "Video bằng tiếng Anh. Tầm xa của tia còn phụ thuộc độ cao của lỗ so với mặt bàn, nên so sánh độ mạnh của tia ngay tại lỗ. Có thể làm lại bằng chai nhựa đục lỗ (slide 11).", en: "The video is in English. How far a jet lands also depends on how high the hole is above the table, so compare how strong each jet is at the hole. You can repeat it with a plastic bottle (slide 11)." }
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's see how pressure changes with depth, first in a simulation, then in a real experiment.", "Hãy xem áp suất thay đổi theo độ sâu thế nào, trước tiên bằng mô phỏng, sau đó bằng thí nghiệm thật."],
+        ["Every metre down, the pressure in water goes up by about nine point eight kilopascals.", "Mỗi mét xuống sâu, áp suất trong nước tăng khoảng 9,8 kilôpaxcan."],
+        ["In the video, the jet from the deepest hole is the strongest.", "Trong video, tia nước ở lỗ sâu nhất phun mạnh nhất."]
+      ],
+      hoiGV: [
+        ["In the simulation, the atmosphere is off. What is the pressure at 2 m in water?", "Trong mô phỏng, tắt khí quyển. Áp suất ở độ sâu 2 m trong nước bằng bao nhiêu?", "ρgh = 1 000 × 9.8 × 2 = 19 600 Pa ≈ 19.6 kPa (19,6 kPa)."],
+        ["Why do the jets get weaker as the bottle empties?", "Vì sao các tia nước yếu dần khi chai cạn bớt?", "The depth of each hole below the surface gets smaller, so the pressure falls (độ sâu giảm nên áp suất giảm)."]
+      ],
+      lenh: [["Write your prediction before you press play.", "Ghi dự đoán trước khi bấm xem video."]],
+      tu: [["jet", "/dʒet/", "tia (nước)"], ["pressure gauge", "/ˈpreʃə ɡeɪdʒ/", "áp kế"], ["kilopascal", "/ˈkɪləʊpæskl/", "kilôpaxcan (kPa)"]],
+      meo: "Slide thêm (rà soát 13/12/2026): minh hoạ p = p_a + ρgh của slide 13 và chuẩn bị hoạt động năng lực số 5.2.NC1b ở slide 18 (học sinh mở lại mô phỏng để ghi bảng p theo h). Mô phỏng: PhET “Under Pressure” (bản HTML5, ?locale=en). Video: kênh YouTube Physics Rox by Ms Hoo (đã kiểm tra tiêu đề bằng oEmbed). Không có mạng: làm trực tiếp bằng chai nhựa đục 3 lỗ ở 3 độ cao (slide 11). Đã tính: 9 800 Pa/m; 1 000·9,8·2 = 19 600 Pa."
+    },
+
+    /* ===== 15. PHT 5 câu 1: khối lập phương ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · III. Áp suất chất lỏng", en: "Period 2 · III. Liquid pressure" },
       tieu: { vi: "Phiếu học tập 5, câu 1: Khối lập phương chìm trong nước", en: "Worksheet 5, Question 1: A cube partly under water" },
       khoi: [
-        { p: { vi: "Khối lập phương cạnh 0,30 m chìm 2/3 trong nước (ρ = 1 000 kg/m³, g = 10 m/s²). Tính áp suất của nước lên mặt dưới khối lập phương; xác định phương, chiều, độ lớn của lực do áp suất này gây ra.", en: "A cube with sides of 0.30 m floats with 2/3 of it under water (ρ = 1 000 kg/m³, g = 10 m/s²). Find the water pressure on its bottom face, and the direction and size of the force from this pressure." } },
+        { p: { vi: "Khối lập phương cạnh 0,30 m chìm 2/3 trong nước (ρ = 1 000 kg/m³, g = 10 m/s²). Tính áp suất của nước lên mặt dưới khối lập phương; xác định phương, chiều, độ lớn của lực do áp suất này gây ra.", en: "A cube with sides of 0.30 m floats with 2/3 of it under water (ρ = 1 000 kg/m³, g = 10 m/s²). Find the water pressure on its bottom face, and the direction and magnitude of the force from this pressure." } },
         { ds: [
           { vi: "Độ sâu mặt dưới: h = 2/3 · 0,30 = 0,20 m.", en: "Depth of the bottom face: h = 2/3 × 0.30 = 0.20 m." },
           { vi: "Áp suất do nước gây ra: p = ρ·g·h = 1 000 · 10 · 0,2 = **2 000 Pa**.", en: "Pressure caused by the water: p = ρ·g·h = 1 000 × 10 × 0.2 = **2 000 Pa**." },
-          { vi: "Lực: phương **thẳng đứng**, chiều **từ dưới lên**, độ lớn F = p·S = 2 000 · 0,3 · 0,3 = **180 N** – chính là lực đẩy Archimedes: F_A = ρ·g·V = 1 000 · 10 · (0,3 · 0,3 · 0,2) = 180 N.", en: "Force: **vertical**, **upwards**, size F = p·S = 2 000 × 0.3 × 0.3 = **180 N** – this is the buoyant force: F_A = ρ·g·V = 1 000 × 10 × (0.3 × 0.3 × 0.2) = 180 N." }
+          { vi: "Lực: phương **thẳng đứng**, chiều **từ dưới lên**, độ lớn F = p·S = 2 000 · 0,3 · 0,3 = **180 N** – chính là lực đẩy Archimedes: F_A = ρ·g·V = 1 000 · 10 · (0,3 · 0,3 · 0,2) = 180 N.", en: "Force: **vertical**, **upwards**, magnitude F = p·S = 2 000 × 0.3 × 0.3 = **180 N** – this is the buoyant force: F_A = ρ·g·V = 1 000 × 10 × (0.3 × 0.3 × 0.2) = 180 N." }
         ], so: true },
         { hoi: {
           cau: { vi: "Nếu khối lập phương chìm sâu hơn (3/4 cạnh) thì áp suất lên mặt dưới", en: "If the cube sinks deeper (3/4 of its side), the pressure on its bottom face" },
@@ -455,7 +628,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, Phiếu học tập số 5 câu 1 (lời giải PowerPoint: 2 000 Pa; lực đẩy Archimedes 180 N, thẳng đứng, từ dưới lên; PowerPoint dùng g = 10 m/s²). Đã tính lại; câu hỏi nhanh: 1 000·10·0,225 = 2 250 Pa."
     },
 
-    /* ===== 15. Kiểm chứng p = ρgh ===== */
+    /* ===== 16. Kiểm chứng p = ρgh ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 2 · III. Áp suất chất lỏng", en: "Period 2 · III. Liquid pressure" },
@@ -488,7 +661,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy: Phiếu học tập số 5 câu 2 (các bước kiểm chứng bằng ống thuỷ tinh và đĩa nhựa) và “Hoạt động trải nghiệm” (lực kế, quả nặng, giá treo – đo ở hai độ sâu). Đáp ứng yêu cầu Phụ lục I “đề xuất thiết kế mô hình minh hoạ áp suất chất lỏng”. Nếu thiếu giờ: chỉ thảo luận phương án, giao nhóm làm và báo cáo bằng ảnh ở nhà."
     },
 
-    /* ===== 16. Bình thông nhau ===== */
+    /* ===== 17. Bình thông nhau ===== */
     {
       phut: 2,
       hd: { vi: "Tiết 2 · III. Áp suất chất lỏng", en: "Period 2 · III. Liquid pressure" },
@@ -500,7 +673,7 @@ window.BAI_GIANG = {
               { vi: "**Bình thông nhau** chứa cùng một chất lỏng đứng yên: mặt thoáng ở các nhánh nằm trên **cùng một mặt phẳng ngang**.", en: "In **communicating vessels** with one liquid at rest, the free surfaces in all branches are at **the same horizontal level**." },
               { vi: "Ứng dụng: vòi ấm và thân ấm, ống thuỷ của thợ xây, tháp nước.", en: "Uses: a kettle and its spout, a builder's water level tube, water towers." }
             ] } ],
-          [ { hinh: "../bai/hinh/vl10-b34-binh-thong-nhau.svg", w: 520, h: 420, alt: "Bình thông nhau ba nhánh khác hình dạng; mặt thoáng cùng độ cao; ba điểm A, B, C cùng độ sâu có áp suất bằng nhau",
+          [ { hinh: "vl10-bai34/binh-thong-nhau.svg", w: 520, h: 420, alt: "Bình thông nhau ba nhánh khác hình dạng; mặt thoáng cùng độ cao; ba điểm A, B, C cùng độ sâu có áp suất bằng nhau",
               chu: { vi: "p_A = p_B = p_C: cùng độ sâu thì cùng áp suất.", en: "p_A = p_B = p_C: same depth, same pressure." } } ]
         ] }
       ],
@@ -514,7 +687,7 @@ window.BAI_GIANG = {
       meo: "Theo SGK KNTT và trang bài học vl10-b34 (mục “Áp suất chất lỏng không phụ thuộc hình dạng bình”, bình thông nhau). PowerPoint không có slide riêng; trình bày nhanh 2 phút."
     },
 
-    /* ===== 17. Năng lực số ===== */
+    /* ===== 18. Năng lực số ===== */
     {
       phut: 4,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -523,7 +696,7 @@ window.BAI_GIANG = {
         { cot: [
           [ { ds: [
               { vi: "Tìm tư liệu về máy nâng thuỷ lực, tàu ngầm: dùng từ khoá cụ thể (“hydraulic lift how it works”, “tàu ngầm áp suất độ sâu”), lọc theo loại (hình ảnh, video), ưu tiên nguồn giáo dục, khoa học; ghi lại nguồn. **[1.1.NC1b]**", en: "Search for hydraulic lifts and submarines: use exact keywords (“hydraulic lift how it works”), filter by type (images, videos), prefer educational and science sources, and write down the source. **[1.1.NC1b]**" },
-              { vi: "Mở một mô phỏng áp suất chất lỏng (ví dụ PhET “Under Pressure”): đặt áp kế ở độ sâu 1 m, 2 m, 3 m với nước, rồi đổi chất lỏng; ghi bảng p theo h. **[5.2.NC1b]**", en: "Open a liquid-pressure simulation (for example PhET “Under Pressure”): put the pressure gauge at 1 m, 2 m, 3 m in water, then change the liquid; record p against h. **[5.2.NC1b]**" },
+              { vi: "Mở lại mô phỏng PhET “Under Pressure” (slide 14): đặt áp kế ở độ sâu 1 m, 2 m, 3 m với nước, rồi đổi chất lỏng; ghi bảng p theo h. **[5.2.NC1b]**", en: "Open the PhET “Under Pressure” simulation again (slide 14): put the pressure gauge at 1 m, 2 m, 3 m in water, then change the liquid; record p against h. **[5.2.NC1b]**" },
               { vi: "So sánh Δp mỗi mét với ρ·g: nước ≈ 9 800 Pa/m. Dự đoán trước, rồi kiểm chứng bằng mô phỏng.", en: "Compare Δp per metre with ρ·g: water ≈ 9 800 Pa/m. Predict first, then check with the simulation." }
             ], so: true } ],
           [ { bang: {
@@ -548,10 +721,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Write the source under each picture you use.", "Ghi nguồn dưới mỗi hình em dùng."]],
       tu: [["keyword", "/ˈkiːwɜːd/", "từ khoá"], ["filter", "/ˈfɪltə(r)/", "lọc"], ["pressure gauge", "/ˈpreʃə ɡeɪdʒ/", "áp kế"], ["source", "/sɔːs/", "nguồn"]],
-      meo: "Hoạt động theo năng lực số của Phụ lục I/III (1.1.NC1b: tìm kiếm, lọc tư liệu máy nâng thuỷ lực, tàu ngầm; 5.2.NC1b: phần mềm mô phỏng khảo sát áp suất theo độ sâu và khối lượng riêng, kiểm chứng dự đoán). Mô phỏng PhET “Under Pressure” đã có trên trang bài học vl10-b34 (không chèn liên kết ở đây). Không có mạng: học sinh tính bảng lí thuyết và vẽ đồ thị p theo h trên giấy. Đã tính lại: 1 000·9,8·h và 1 400·9,8·h."
+      meo: "Hoạt động theo năng lực số của Phụ lục I/III (1.1.NC1b: tìm kiếm, lọc tư liệu máy nâng thuỷ lực, tàu ngầm; 5.2.NC1b: phần mềm mô phỏng khảo sát áp suất theo độ sâu và khối lượng riêng, kiểm chứng dự đoán). Liên kết mô phỏng PhET “Under Pressure” đặt ở slide 14 (thí nghiệm). Không có mạng: học sinh tính bảng lí thuyết và vẽ đồ thị p theo h trên giấy. Đã tính lại: 1 000·9,8·h và 1 400·9,8·h."
     },
 
-    /* ===== 18. AI ===== */
+    /* ===== 19. AI ===== */
     {
       phut: 4,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -637,7 +810,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, bài 34.8 (SBT Vật lí 10 KNTT, tr. 66; lời giải trong PowerPoint mất các phép tính). Đã giải lại: V = 0,006 m³; F_A′ = 45 N; số chỉ 105 N. Phần thêm – giao về nhà nếu thiếu giờ."
     },
 
-    /* ===== 21. Hộp quà bí mật ===== */
+    /* ===== 22. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -678,12 +851,14 @@ window.BAI_GIANG = {
       meo: "Các hộp ôn các ý chính của bài (khối lượng riêng, áp suất, áp suất chất lỏng, ứng dụng). Đã tính lại mọi đáp số: 60/0,2 = 300 Pa; 1 030·9,8·100 = 1 009 400 Pa. Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
     },
 
-    /* ===== 22. Vận dụng ===== */
+    /* ===== 23. Vận dụng ===== */
     {
       phut: 2,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
       tieu: { vi: "Áp suất chất lỏng trong đời sống", en: "Liquid pressure in everyday life" },
       khoi: [
+        { cot: [
+          [
         { ds: [
           { vi: "**Máy nén thuỷ lực** (kích nâng ô tô, phanh dầu): chất lỏng truyền nguyên vẹn độ tăng áp suất; pít-tông lớn có diện tích gấp nhiều lần nên lực nâng lớn gấp bấy nhiêu lần.", en: "**Hydraulic presses** (car jacks, hydraulic brakes): the liquid passes on the pressure increase unchanged; the big piston has many times the area, so it gives many times the force." },
           { vi: "**Tàu ngầm, thợ lặn:** vỏ tàu dày, áo lặn chịu áp lực; nổi lên từ từ.", en: "**Submarines and divers:** thick hulls and diving suits; come up slowly." },
@@ -695,6 +870,10 @@ window.BAI_GIANG = {
           dung: 0,
           giai: { vi: "F₂ = F₁ · S₂/S₁ = 100 · 100 = 10 000 N.", en: "F₂ = F₁ × S₂/S₁ = 100 × 100 = 10 000 N." }
         } }
+          ],
+          [ { hinh: "vl10-bai34/may-nen-thuy-luc.svg", w: 540, h: 400, alt: "Máy nén thuỷ lực: lực F1 nhỏ ấn pít-tông nhỏ diện tích S1, chất lỏng truyền áp suất sang pít-tông lớn diện tích S2, tạo lực F2 lớn hướng lên",
+              chu: { vi: "Cùng độ tăng áp suất: F₁/S₁ = F₂/S₂ → F₂ = F₁·S₂/S₁.", en: "The same pressure increase: F₁/S₁ = F₂/S₂ → F₂ = F₁·S₂/S₁." } } ]
+        ] }
       ],
       giang: [
         ["A small force on a small piston can lift a car on a big piston.", "Lực nhỏ ở pít-tông nhỏ nâng được ô tô ở pít-tông lớn."],
@@ -703,10 +882,10 @@ window.BAI_GIANG = {
       hoiGV: [["Where have you seen a hydraulic jack?", "Em đã thấy kích thuỷ lực ở đâu?", "In a car repair shop (tiệm sửa xe)."]],
       lenh: [["Tell your partner one use of liquid pressure.", "Kể cho bạn một ứng dụng của áp suất chất lỏng."]],
       tu: [["hydraulic press", "/haɪˈdrɒlɪk pres/", "máy nén thuỷ lực"], ["jack", "/dʒæk/", "cái kích"], ["dyke", "/daɪk/", "đê"]],
-      meo: "Liên hệ thực tế theo trang bài học vl10-b34 (máy nén thuỷ lực, tàu ngầm, thợ lặn) và phẩm chất trách nhiệm trong Phụ lục I (bảo vệ môi trường sông hồ, an toàn lao động). Đã tính lại: 200/2 = 100 → 10 000 N."
+      meo: "Liên hệ thực tế theo trang bài học vl10-b34 (máy nén thuỷ lực, tàu ngầm, thợ lặn) và phẩm chất trách nhiệm trong Phụ lục I (bảo vệ môi trường sông hồ, an toàn lao động). Đã tính lại: 200/2 = 100 → 10 000 N. Hình máy nén thuỷ lực là sơ đồ tự vẽ (rà soát 13/12/2026)."
     },
 
-    /* ===== 23. Ghép thẻ ===== */
+    /* ===== 24. Ghép thẻ ===== */
     {
       phut: 2,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -737,7 +916,7 @@ window.BAI_GIANG = {
       meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 24. Ghi nhớ và nhiệm vụ về nhà ===== */
+    /* ===== 25. Ghi nhớ và nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },

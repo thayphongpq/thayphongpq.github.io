@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+  <defs><marker id="m" viewBox="0 0 10 10" markerWidth="14" markerHeight="14" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#14263a"/></marker></defs>
+  <rect width="800" height="380" fill="#ffffff"/>
+  <line x1="80" y1="255" x2="760" y2="255" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="70" y="261" text-anchor="end" font-size="16" fill="#14263a">0,5</text>
+  <line x1="80" y1="190" x2="760" y2="190" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="70" y="196" text-anchor="end" font-size="16" fill="#14263a">1,0</text>
+  <line x1="80" y1="125" x2="760" y2="125" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="70" y="131" text-anchor="end" font-size="16" fill="#14263a">1,5</text>
+  <line x1="80" y1="60" x2="760" y2="60" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="70" y="66" text-anchor="end" font-size="16" fill="#14263a">2,0</text>
+  <line x1="260" y1="320" x2="260" y2="30" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="260" y="344" text-anchor="middle" font-size="16" fill="#14263a">0,2</text>
+  <line x1="440" y1="320" x2="440" y2="30" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="440" y="344" text-anchor="middle" font-size="16" fill="#14263a">0,4</text>
+  <line x1="620" y1="320" x2="620" y2="30" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="620" y="344" text-anchor="middle" font-size="16" fill="#14263a">0,6</text>
+  <line x1="80" y1="320" x2="780" y2="320" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+  <line x1="80" y1="320" x2="80" y2="18" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+  <text x="66" y="344" text-anchor="end" font-size="16" fill="#14263a">O</text>
+  <text x="92" y="26" font-size="18" font-weight="700" fill="#14263a">p (10⁵ Pa)</text>
+  <text x="780" y="368" text-anchor="end" font-size="18" font-weight="700" fill="#14263a">1/V</text>
+  <line x1="80" y1="320" x2="728" y2="46" stroke="#0b7a75" stroke-width="4"/>
+  <circle cx="380.0" cy="190.0" r="8" fill="#b45309"/>
+  <circle cx="440.0" cy="164.0" r="8" fill="#b45309"/>
+  <circle cx="530.0" cy="125.0" r="8" fill="#b45309"/>
+  <circle cx="680.0" cy="73.0" r="8" fill="#b45309"/>
+  <circle cx="130" cy="64" r="8" fill="#b45309"/><text x="146" y="70" font-size="17" fill="#14263a">data (Table 9.1)</text>
+  <text x="146" y="90" font-size="14" fill="#475569">số liệu Bảng 9.1</text>
+  <line x1="112" y1="114" x2="138" y2="114" stroke="#0b7a75" stroke-width="4"/><text x="146" y="120" font-size="17" fill="#14263a">p = 2.93 × (1/V)</text>
+  <text x="146" y="140" font-size="14" fill="#475569">đường thẳng qua gốc O</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="context-stroke"/></marker>
+    <marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b91c1c"/></marker>
+    <marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1d4ed8"/></marker>
+    <marker id="mo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker>
+    <marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#14263a"/></marker>
+  </defs>
+  <rect width="800" height="330" fill="#ffffff"/>
+  <text x="400" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#14263a">Problem 2 · Bài 2: Q = +25 J, F_ms = 20 N, s = 10 cm</text>
+  <!-- cylinder walls -->
+  <line x1="70" y1="80" x2="620" y2="80" stroke="#14263a" stroke-width="6"/>
+  <line x1="70" y1="220" x2="620" y2="220" stroke="#14263a" stroke-width="6"/>
+  <line x1="70" y1="77" x2="70" y2="223" stroke="#14263a" stroke-width="6"/>
+  <!-- gas -->
+  <rect x="73" y="83" width="390" height="134" fill="#e0f2f1"/>
+  <g fill="#0b7a75">
+    <circle cx="110" cy="110" r="5"/><circle cx="160" cy="150" r="5"/><circle cx="210" cy="105" r="5"/><circle cx="250" cy="185" r="5"/>
+    <circle cx="300" cy="125" r="5"/><circle cx="130" cy="190" r="5"/><circle cx="330" cy="170" r="5"/><circle cx="430" cy="110" r="5"/><circle cx="440" cy="195" r="5"/><circle cx="190" cy="200" r="5"/>
+  </g>
+  <text x="215" y="160" text-anchor="middle" font-size="20" font-weight="700" fill="#0b7a75">gas · khí</text>
+  <!-- old piston position (dashed) -->
+  <rect x="363" y="84" width="34" height="132" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+  <!-- new piston -->
+  <rect x="463" y="84" width="34" height="132" fill="#94a3b8" stroke="#14263a" stroke-width="2"/>
+  <rect x="497" y="143" width="200" height="14" fill="#94a3b8" stroke="#14263a" stroke-width="2"/>
+  <text x="600" y="132" text-anchor="middle" font-size="17" fill="#14263a">piston · pit-tông</text>
+  <!-- gas force on piston -->
+  <line x1="396" y1="150" x2="458" y2="150" stroke="#1d4ed8" stroke-width="4" marker-end="url(#mb)"/>
+  <text x="404" y="140" font-size="18" font-weight="700" fill="#1d4ed8">F</text>
+  <!-- friction on piston -->
+  <line x1="480" y1="66" x2="410" y2="66" stroke="#b91c1c" stroke-width="4" marker-end="url(#mr)"/>
+  <text x="490" y="60" font-size="18" font-weight="700" fill="#b91c1c">F_ms = 20 N</text>
+  <!-- displacement -->
+  <line x1="380" y1="250" x2="476" y2="250" stroke="#14263a" stroke-width="2.5" marker-start="url(#mk)" marker-end="url(#mk)"/>
+  <text x="428" y="276" text-anchor="middle" font-size="18" font-weight="700" fill="#14263a">s = 10 cm</text>
+  <!-- heat in -->
+  <line x1="215" y1="300" x2="215" y2="232" stroke="#b45309" stroke-width="5" marker-end="url(#mo)"/>
+  <text x="235" y="300" font-size="18" font-weight="700" fill="#b45309">Q = +25 J (heat in · nhận nhiệt)</text>
+  <text x="640" y="250" font-size="16" fill="#14263a">constant speed:</text>
+  <text x="640" y="272" font-size="16" fill="#14263a">F = F_ms</text>
+  <text x="640" y="300" font-size="16" fill="#1d4ed8">A = −F·s = −2 J</text>
+</svg>

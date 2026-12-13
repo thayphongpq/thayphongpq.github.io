@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="560" height="380" fill="#ffffff"/>
+  <text x="280" y="28" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Cùng độ sáng · Same amount of light</text>
+  <text x="280" y="50" text-anchor="middle" font-size="14" fill="#64748b">Mỗi giây · Every second (1 W = 1 J/s)</text>
+  <!-- Sợi đốt 60 W: 1 W = 3 px chiều cao -->
+  <text x="20" y="84" font-size="16" font-weight="700" fill="#0f172a">Bóng sợi đốt 60 W · Filament bulb</text>
+  <rect x="20" y="96" width="120" height="90" fill="#2563eb"/>
+  <text x="80" y="136" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">60 J</text>
+  <text x="80" y="156" text-anchor="middle" font-size="13" fill="#dbeafe">điện · electrical</text>
+  <!-- ánh sáng 3 J = 5 px -->
+  <polygon points="140,96 330,96 345,98.5 330,101 140,101" fill="#eab308"/>
+  <text x="352" y="104" font-size="15" font-weight="700" fill="#a16207">3 J ánh sáng · light (5%)</text>
+  <!-- nhiệt 57 J = 85 px -->
+  <polygon points="140,101 300,101 330,143.5 300,186 140,186" fill="#ea580c"/>
+  <text x="340" y="140" font-size="15" font-weight="700" fill="#c2410c">57 J nhiệt (hao phí)</text>
+  <text x="340" y="160" font-size="14" font-style="italic" fill="#c2410c">57 J heat (wasted)</text>
+  <!-- LED 8 W -->
+  <text x="20" y="232" font-size="16" font-weight="700" fill="#0f172a">Đèn LED 8 W · LED lamp</text>
+  <rect x="20" y="244" width="120" height="24" fill="#2563eb"/>
+  <text x="80" y="261" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">8 J</text>
+  <!-- ánh sáng 3,2 J ≈ 10 px ; nhiệt 4,8 J ≈ 14 px -->
+  <polygon points="140,244 330,244 342,249 330,254 140,254" fill="#eab308"/>
+  <text x="352" y="253" font-size="15" font-weight="700" fill="#a16207">3,2 J ánh sáng · light (40%)</text>
+  <polygon points="140,254 300,254 312,261 300,268 140,268" fill="#ea580c"/>
+  <text x="352" y="275" font-size="15" font-weight="700" fill="#c2410c">4,8 J nhiệt · heat</text>
+  <line x1="20" y1="300" x2="540" y2="300" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="280" y="326" text-anchor="middle" font-size="15" fill="#0f172a">60 W · 5% = 3 W ≈ 8 W · 40% = 3,2 W</text>
+  <text x="280" y="350" text-anchor="middle" font-size="14" fill="#475569">Sợi đốt tốn điện gấp khoảng 7,5 lần · uses about 7.5 times more</text>
+  <text x="280" y="370" text-anchor="middle" font-size="12" fill="#94a3b8">Hiệu suất gần đúng · approximate efficiencies</text>
+</svg>

@@ -23,11 +23,128 @@
      đúng SGK và nhắc học sinh phân biệt (slide hoạt động AI).
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân (0,6), tiếng Anh dùng dấu chấm (0.6). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (0,6), tiếng Anh dùng dấu chấm (0.6).
+   Rà soát 13/12/2026: SGK KNTT Bài 2 ở tr.10–14 (đối chiếu lời giải SGK trên loigiaihay.com, vietjack.com). PowerPoint KGV ghi
+   trang 12–16, “Hình 2.1 mài dao”, “Luyện tập 1, 2”, “Vận dụng búa đập miếng sắt” – KHÔNG khớp SGK KNTT → đổi “mở sách trang 10”,
+   gắn đúng câu hỏi KNTT: mở đầu tr.10 (nước đang sôi), câu hỏi tr.10 (U phụ thuộc T, V), Hoạt động tr.11 (ống nghiệm – nút bấc),
+   câu hỏi 1, 2 tr.11, câu hỏi tr.12 (ý nghĩa ΔU = Q, ΔU = A, ΔU = A + Q – thêm bảng ở slide 14), Hoạt động tr.13 (máy hơi nước,
+   động cơ đốt trong – slide 17), câu hỏi 1, 2 tr.14 (nóng chảy/ngưng tụ; vật trượt dốc A_ms = −94,5 J – thêm bài 3 slide 16);
+   ví dụ/bài tập không có trong KNTT bỏ chữ “SGK”. Vẽ lại hình quy ước dấu (song ngữ, nhãn không đè mũi tên): vl12-bai02/quy-uoc-dau.svg.
+   Thêm slide 11 thí nghiệm: PhET “Gas Properties” + YouTube ElRq5v8GZEg “Adiabatic Compression” (Williams College Physics).
+   Đánh số lại slide 12–27; thêm đáp án mẫu câu hỏi GV trò chơi; thêm khbd. Thầy xem lại: đáp án câu hỏi tr.12, tr.14 theo SGV. */
 window.BAI_GIANG = {
   ma: "vl12-bai02",
   tomTat: "../#/bai/bai-2-noi-nang-dinh-luat-i-cua-nhiet-dong-luc-hoc",
   tieuDe: { vi: "Bài 2. Nội năng. Định luật I của nhiệt động lực học", en: "Lesson 2. Internal energy. The first law of thermodynamics" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai02.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "3 tiết (135 phút) · tuần 2–3 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
+        { vi: "4 bộ thí nghiệm: xilanh có pit-tông, cảm biến nhiệt độ (nối máy tính nếu có), giá đỡ, cốc nước nóng 60–70 °C; nếu không có cảm biến: bơm xe đạp, nhiệt kế.", en: "4 sets: a syringe with a piston, a temperature sensor (connected to a computer if possible), a stand, a beaker of water at 60–70 °C; if there is no sensor: a bicycle pump and a thermometer." },
+        { vi: "Biểu diễn Hoạt động SGK tr.11 (nếu có): ống nghiệm, nút bấc, đèn cồn, kẹp ống nghiệm, kính bảo hộ.", en: "Demo of the textbook activity on p.11 (if possible): a test tube, a cork, a spirit lamp, a test-tube holder, safety glasses." },
+        { vi: "Phiếu học tập: bảng ghi số liệu 3 lần đo; thẻ ✔ Đúng / ✘ Sai; bảng điểm 4 đội.", en: "Worksheet: a data table for 3 trials; TRUE / FALSE cards; a score board for 4 teams." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "Ôn Bài 1 (mô hình động học phân tử) và Vật lí 10 (công A = F·d, động năng, thế năng, bảo toàn năng lượng); mỗi nhóm một điện thoại/máy tính có bảng tính (Excel/Google Trang tính).", en: "Review Lesson 1 and Physics 10 (work, kinetic and potential energy, conservation of energy); one phone or computer with a spreadsheet app per group." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Tạo hứng thú; nêu vấn đề “năng lượng vật nhận thêm liên hệ thế nào với năng lượng các phân tử”; ôn từ heat, joule, friction.", en: "Get interested; ask how the extra energy an object gets is related to the energy of its molecules; review heat, joule, friction." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; tình huống mài dao – nhúng dao vào nước nóng; câu hỏi mở đầu SGK tr.10 (nước đang sôi); ô chữ 6 hàng, từ khoá ENERGY.", en: "Objectives, digital skills and AI; sharpening a knife and putting it in hot water; the opening question on p.10 (boiling water); a 6-row crossword with the keyword ENERGY." },
+        sanPham: { vi: "Dự đoán của các cặp; từ khoá ENERGY; câu trả lời ban đầu: năng lượng nhận thêm làm tăng năng lượng của các phân tử.", en: "Each pair's guess; the keyword ENERGY; a first answer: the extra energy increases the energy of the molecules." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu (slide 1–3, 4 phút). Chiếu slide 4, nêu hai cách làm lưỡi dao nóng lên và câu hỏi mở đầu SGK tr.10; giao cặp đôi thảo luận 1 phút (“Discuss in pairs for one minute.”). Slide 5: chia 4 đội chơi ô chữ.",
+          thucHien: "Học sinh thảo luận cặp, ghi dự đoán; các đội chọn hàng, trả lời, đánh vần từ tiếng Anh.",
+          baoCao: "2–3 cặp nêu dự đoán; đội đoán được từ khoá ENERGY được thưởng điểm.",
+          ketLuan: "GV chưa chốt, ghi các dự đoán lên góc bảng; dẫn vào mục I: “Năng lượng của các phân tử gọi là gì?”."
+        } },
+      { ten: { vi: "Hình thành kiến thức I.1: Khái niệm nội năng", en: "I.1 What is internal energy?" }, slide: [6, 7], tiet: 1,
+        mucTieu: { vi: "Nêu được nội năng là tổng động năng và thế năng tương tác của các phân tử; giải thích được vì sao nội năng phụ thuộc nhiệt độ và thể tích.", en: "State that internal energy is the total kinetic and potential energy of the molecules; explain why it depends on temperature and volume." },
+        noiDung: { vi: "Sơ đồ nội năng (động năng phân tử + thế năng tương tác = U, đơn vị J); câu hỏi SGK tr.10; câu hỏi nhanh U phụ thuộc T, V.", en: "The internal energy diagram (KE of molecules + PE of interaction = U, unit J); the textbook question on p.10; the quick question on T and V." },
+        sanPham: { vi: "Định nghĩa nội năng trong vở; bảng lập luận hai cột; đáp án câu hỏi nhanh C (nhiệt độ và thể tích).", en: "The definition in notebooks; the two-column reasoning table; quick-question answer C (temperature and volume)." },
+        toChuc: {
+          chuyenGiao: "GV chiếu sơ đồ nội năng (slide 6), yêu cầu học sinh chép định nghĩa; giao cặp đôi điền bảng lập luận (slide 7, 3 phút). Câu lệnh: “Work in pairs and fill in the table.”",
+          thucHien: "Học sinh đọc SGK tr.10, thảo luận, điền bảng: động năng ↔ nhiệt độ, thế năng ↔ thể tích.",
+          baoCao: "Một cặp trình bày lập luận; lớp chọn đáp án câu hỏi nhanh; GV hỏi thêm “If a ball flies faster, does its internal energy increase?”.",
+          ketLuan: "GV chốt: U = tổng động năng và thế năng tương tác của các phân tử, đơn vị J, phụ thuộc T và V; nội năng khác cơ năng của cả vật."
+        } },
+      { ten: { vi: "Hình thành kiến thức I.2: Các cách làm biến đổi nội năng – thí nghiệm", en: "I.2 Ways to change internal energy – experiments" }, slide: [8, 11], tiet: 1,
+        mucTieu: { vi: "Thực hiện được thí nghiệm và nêu được mối liên hệ giữa nội năng với năng lượng phân tử; phân biệt thực hiện công (có chuyển hoá năng lượng) và truyền nhiệt (truyền nội năng, số đo là nhiệt lượng Q).", en: "Do the experiments and link internal energy with the energy of molecules; tell doing work (energy is converted) from heat transfer (internal energy is transferred, measured by Q)." },
+        noiDung: { vi: "Ví dụ hai cách; thí nghiệm 1 nén khí nhanh trong xilanh có cảm biến; thí nghiệm 2 đặt xilanh vào nước nóng, giữ pit-tông cố định; mô phỏng PhET Gas Properties, video ống nén đốt; Hoạt động SGK tr.11 (ống nghiệm – nút bấc).", en: "Examples of the two ways; experiment 1: fast compression with a sensor; experiment 2: the syringe in hot water with the piston fixed; the PhET simulation and the fire-syringe video; the test-tube activity on p.11." },
+        sanPham: { vi: "Bảng số liệu nhiệt độ trước/sau của mỗi nhóm; kết luận “khí nhận công/nhận nhiệt → nhiệt độ tăng → nội năng tăng”; giải thích vì sao bông bốc cháy, vì sao nút bấc bật ra.", en: "Each group's before/after temperature table; the conclusion “work or heat received → temperature rises → internal energy increases”; explanations of the burning cotton and the popping cork." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu hai cách (slide 8, 6 phút); chia 4 nhóm nhận dụng cụ, giao làm thí nghiệm 1 (slide 9, 8 phút) và thí nghiệm 2 (slide 10, 7 phút), nhắc an toàn nước nóng; slide 11 (nếu còn giờ, 6 phút): yêu cầu ghi dự đoán trước khi chạy mô phỏng, xem video; GV biểu diễn Hoạt động SGK tr.11 nếu có dụng cụ.",
+          thucHien: "Nhóm lắp dụng cụ, đọc cảm biến trước và sau, ghi vào phiếu; quan sát mô phỏng (nén nhanh, đun nóng ở thể tích không đổi) và video.",
+          baoCao: "Đại diện nhóm đọc số liệu và kết luận; lớp so sánh với mô phỏng; học sinh trả lời câu 1, 2a–2c của Hoạt động SGK tr.11.",
+          ketLuan: "GV chốt: có hai cách làm biến đổi nội năng – thực hiện công (cơ năng → nội năng) và truyền nhiệt (nội năng truyền từ vật này sang vật khác); nhiệt lượng Q là số đo phần nội năng truyền đi. Số liệu trên slide chỉ là minh hoạ, ghi số liệu thật của nhóm."
+        } },
+      { ten: { vi: "Hình thành kiến thức (tiếp) và năng lực số: câu hỏi SGK tr.11, quản lí dữ liệu thí nghiệm", en: "Textbook questions p.11; digital task with experimental data" }, slide: [12, 13], tiet: 2,
+        mucTieu: { vi: "Giải thích sự thay đổi nội năng khi nén khí, lấy ví dụ thực tế (năng lực đặc thù); tổ chức, lưu trữ dữ liệu thí nghiệm (1.3.NC1a); phát hiện, xử lí trục trặc kĩ thuật (5.1.NC1a).", en: "Explain the change in internal energy when a gas is compressed and give real examples; organise and save experimental data (1.3.NC1a); find and fix technical problems (5.1.NC1a)." },
+        noiDung: { vi: "Câu hỏi 1, 2 SGK tr.11; bảng ví dụ thực hiện công – truyền nhiệt; bảng tính 3 lần đo với công thức Δt và trung bình; danh sách kiểm tra trục trặc.", en: "Questions 1 and 2 on p.11; a table of examples; a spreadsheet of 3 trials with formulas for Δt and the mean; a checklist of technical problems." },
+        sanPham: { vi: "Hai ví dụ mỗi nhóm trên bảng; tệp bảng tính Lop12A_NhomX_NoiNang.xlsx (Δt trung bình); nhận xét trục trặc nếu có.", en: "Two examples per group on the board; the spreadsheet file with the mean Δt; notes on any problems." },
+        toChuc: {
+          chuyenGiao: "GV giao câu hỏi 1, 2 SGK tr.11 theo nhóm (slide 12, 5 phút), mỗi nhóm viết hai ví dụ lên bảng; giao hoạt động số (slide 13, 8 phút): làm lại thí nghiệm 1 ba lần, nhập bảng tính, đặt tên tệp đúng quy định.",
+          thucHien: "Nhóm thảo luận, thi đua ví dụ; một bạn nhập số liệu, một bạn kiểm tra; dùng công thức =C2-B2 và =AVERAGE(D2:D4).",
+          baoCao: "Nhóm trình bày ví dụ; 1–2 nhóm chiếu bảng tính, giải thích số liệu bất thường (nếu có).",
+          ketLuan: "GV nhận xét, nhấn mạnh tính trung thực khi ghi số liệu (không sửa số cho đẹp) và lí do làm lặp 3 lần (giảm sai số ngẫu nhiên)."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Định luật I của nhiệt động lực học và vận dụng", en: "II. The first law of thermodynamics and its use" }, slide: [14, 17], tiet: 2,
+        mucTieu: { vi: "Phát biểu và nêu được nội dung định luật I (ΔU = A + Q, quy ước dấu); vận dụng được trong một số trường hợp đơn giản.", en: "State the first law (ΔU = A + Q and the sign rules); use it in simple cases." },
+        noiDung: { vi: "Định luật I, hình quy ước dấu; câu hỏi SGK tr.12 (ý nghĩa ΔU = Q, ΔU = A, ΔU = A + Q); ví dụ 150 kJ – 95 kJ; bài luyện tập a, b; bài trả lời ngắn 1, 2, câu trắc nghiệm, bài 3 (câu hỏi SGK tr.14, vật trượt dốc); (mở rộng) động cơ nhiệt – Hoạt động SGK tr.13.", en: "The first law and sign rules; the question on p.12; the 150 kJ – 95 kJ example; practice a, b; short-answer problems, a multiple-choice question, problem 3 (p.14, the sliding object); (extension) heat engines – activity on p.13." },
+        sanPham: { vi: "Định luật và quy ước dấu trong vở; bảng 4 trường hợp; lời giải 55 kJ; 750 kJ; 150 kJ; 500 J; 0,5 J; đáp án C (toả 90 J); A_ms ≈ −94,5 J, ΔU ≈ 94,5 J.", en: "The law and sign rules in notebooks; the 4-case table; answers 55 kJ, 750 kJ, 150 kJ, 500 J, 0.5 J; answer C (gives out 90 J); friction work ≈ −94.5 J, ΔU ≈ 94.5 J." },
+        toChuc: {
+          chuyenGiao: "GV phát biểu định luật, chiếu hình quy ước dấu, giao học sinh hoàn thành bảng câu hỏi SGK tr.12 (slide 14, 8 phút); làm mẫu ví dụ theo 3 bước, gọi hai học sinh lên bảng giải câu a, b (slide 15); giao bài 1 cá nhân, bài 2, 3 theo cặp (slide 16). Slide 17 dùng cho Hoạt động SGK tr.13 nếu còn thời gian. Câu lệnh: “Write A and Q with the correct signs first.”",
+          thucHien: "Học sinh chép định luật, xác định dấu A, Q trong từng tình huống, giải bài vào vở bằng máy tính cầm tay.",
+          baoCao: "Học sinh lên bảng trình bày; lớp nhận xét dấu và đơn vị; chọn đáp án câu trắc nghiệm.",
+          ketLuan: "GV chốt: “nhận – dương, cho – âm”; luôn viết bước xác định dấu trước khi thay số; định luật I là định luật bảo toàn năng lượng áp dụng cho quá trình nhiệt. Bài 3 có thể giao về nhà."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: tính ΔU từ tập dữ liệu, kiểm chứng AI, thiết kế ý tưởng tiết kiệm năng lượng", en: "Digital skills and AI" }, slide: [18, 19], tiet: 3,
+        mucTieu: { vi: "Dùng bảng tính/công cụ AI tính ΔU từ tập dữ liệu A, Q và kiểm tra quy ước dấu (NLc); chia sẻ kết quả qua công cụ số (2.2.NC1a); đề xuất ý tưởng AI tiết kiệm năng lượng lấy con người làm trung tâm (NLa).", en: "Use a spreadsheet or AI tool to find ΔU from A and Q and check the signs; share results digitally; suggest a human-centred AI idea to save energy." },
+        noiDung: { vi: "Bảng 4 quá trình, công thức =B2+C2; so sánh câu trả lời của trợ lí AI (chú ý ΔU = Q − W trong tài liệu tiếng Anh); ý tưởng ấm đun nước thông minh: đầu vào – mô hình AI – đầu ra – vai trò con người.", en: "A 4-process table with =B2+C2; comparing an AI answer (ΔU = Q − W in English books); a smart kettle idea: input – AI model – output – the role of people." },
+        sanPham: { vi: "Bảng tính ΔU; nhận xét đúng/sai về câu trả lời của AI; bảng ý tưởng AI cho một thiết bị gia dụng của mỗi nhóm.", en: "The ΔU spreadsheet; comments on the AI answer; each group's AI idea table for a home appliance." },
+        toChuc: {
+          chuyenGiao: "GV giao nhóm 4 bạn nhập bảng và hỏi trợ lí AI câu hỏi của quá trình 3 (slide 18, 7 phút); giao mỗi nhóm chọn một thiết bị và hoàn thành bảng ý tưởng (slide 19, 6 phút). Lớp không có mạng: GV đọc một câu trả lời “AI” sai dấu cho học sinh tìm lỗi.",
+          thucHien: "Một bạn nhập, một bạn kiểm tra; nhóm thảo luận ý tưởng, chú ý quyền riêng tư và quyền điều khiển của con người.",
+          baoCao: "Nhóm chụp bảng gửi nhóm học tập của lớp; 2 nhóm trình bày ý tưởng trong 1 phút.",
+          ketLuan: "GV chốt: công thức bảng tính là mô hình toán, AI học từ dữ liệu để dự báo; luôn kiểm chứng kết quả AI bằng định luật I và quy ước dấu của SGK; con người luôn làm chủ thiết bị."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [20, 22], tiet: 3,
+        mucTieu: { vi: "Củng cố khái niệm nội năng, hai cách biến đổi nội năng và định luật I qua trắc nghiệm, đúng/sai, trò chơi; luyện từ vựng tiếng Anh.", en: "Practise internal energy, the two ways to change it and the first law with multiple-choice, true/false questions and a game." },
+        noiDung: { vi: "4 câu trắc nghiệm; 8 câu đúng/sai theo ba tình huống A, B, C; trò chơi hộp quà bí mật.", en: "4 multiple-choice questions; 8 true/false statements in three situations; the mystery-box game." },
+        sanPham: { vi: "Đáp án B, B, A, D; kết quả đúng/sai (|A| = 2 100 J; Q = 1 000 J; Q = 3 200 J; ΔU = 80 J); điểm các đội.", en: "Answers B, B, A, D; true/false results (|A| = 2 100 J; Q = 1 000 J; Q = 3 200 J; ΔU = 80 J); team scores." },
+        toChuc: {
+          chuyenGiao: "GV chiếu từng câu trắc nghiệm, 1 phút mỗi câu (slide 20); gợi ý công thức |A| = p·ΔV trước tình huống B rồi tổ chức đúng/sai, 20 giây mỗi câu (slide 21); tổ chức trò chơi hộp quà (slide 22).",
+          thucHien: "Học sinh làm cá nhân, giơ ngón tay/thẻ; các đội chọn hộp, thảo luận 10 giây.",
+          baoCao: "Học sinh giải thích đáp án, sửa câu sai; đội trả lời bằng tiếng Anh được 2 điểm.",
+          ketLuan: "GV sửa lỗi thường gặp: nhầm dấu A khi khí nhận công/sinh công, quên đổi lít ra m³, nhầm nội năng với cơ năng; công bố đội thắng."
+        } },
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [23, 23], tiet: 3,
+        mucTieu: { vi: "Giải thích các quá trình làm thay đổi nội năng trong thực tế (búa đập miếng sắt; nóng chảy, ngưng tụ – câu hỏi SGK tr.14).", en: "Explain real processes that change internal energy (hammering iron; melting and condensing – question on p.14)." },
+        noiDung: { vi: "Búa đập miếng sắt trên đe; câu hỏi nóng chảy/ngưng tụ ở nhiệt độ không đổi; Em có biết: James Prescott Joule.", en: "Hammering iron on an anvil; melting and condensing at constant temperature; Did you know: James Prescott Joule." },
+        sanPham: { vi: "Lời giải thích bằng mô hình phân tử; câu trả lời: nóng chảy U tăng, ngưng tụ U giảm.", en: "Explanations with the molecular model; answers: melting U rises, condensing U falls." },
+        toChuc: {
+          chuyenGiao: "GV nêu tình huống thợ rèn, yêu cầu giải thích bằng tiếng Việt rồi tập nói một câu tiếng Anh (“Explain it to your partner in English, if you can.”).",
+          thucHien: "Học sinh thảo luận cặp 2 phút.",
+          baoCao: "2 học sinh trình bày; lớp bổ sung.",
+          ketLuan: "GV chốt: cơ năng của búa chuyển hoá thành nội năng của sắt (thực hiện công); giới thiệu Joule và đơn vị jun."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [24, 27], tiet: 3,
+        mucTieu: { vi: "Hệ thống kiến thức và từ vựng; trả lời câu hỏi khởi động; giao sản phẩm số (1.3.NC1a, 2.2.NC1a) và ý tưởng AI (NLa).", en: "Sum up knowledge and vocabulary; answer the warm-up question; give the digital product and the AI idea task." },
+        noiDung: { vi: "Trò chơi ghép thẻ; phần Em đã học; nhiệm vụ về nhà.", en: "Match the cards; What we have learnt; homework." },
+        sanPham: { vi: "Kết quả ghép thẻ; câu trả lời câu hỏi khởi động; học sinh ghi nhiệm vụ về nhà.", en: "Matching results; the answer to the warm-up question; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 24); chiếu tổng kết và gọi lại dự đoán khởi động (slide 25); giao nhiệm vụ về nhà (slide 26).",
+          thucHien: "Học sinh ghép thẻ, đọc to từ tiếng Anh; so sánh dự đoán đầu giờ với kiến thức đã học.",
+          baoCao: "Đội ghép nhanh, đúng được cộng điểm; 1–2 học sinh nhắc lại định luật I bằng tiếng Anh.",
+          ketLuan: "GV tổng kết, dặn hoàn thiện bảng tính, ý tưởng AI, nộp trước buổi sau; chuẩn bị Bài 3; chào lớp (slide 27)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -45,11 +162,11 @@ window.BAI_GIANG = {
         ["Then we will use one simple law to calculate the change in internal energy.", "Sau đó ta dùng một định luật đơn giản để tính độ biến thiên nội năng."]
       ],
       lenh: [
-        ["Open your textbooks to page 12, please.", "Các em mở sách trang 12."],
+        ["Open your textbooks to page 10, please.", "Các em mở sách trang 10."],
         ["Work in your groups of four or five.", "Các em làm việc theo nhóm 4–5 bạn."]
       ],
       tu: [["internal energy", "/ɪnˈtɜːnl ˈenədʒi/", "nội năng"], ["thermodynamics", "/ˌθɜːməʊdaɪˈnæmɪks/", "nhiệt động lực học"], ["law", "/lɔː/", "định luật"]],
-      meo: "Bài 3 tiết (Phụ lục III: tuần 2, 3, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I.1 Khái niệm nội năng, I.2 Các cách làm biến đổi nội năng và hai thí nghiệm (slide 4–10). Tiết 2: Câu hỏi 2, Luyện tập 1, hoạt động năng lực số với dữ liệu thí nghiệm, II. Định luật I, ví dụ và bài tập (slide 11–15; slide 16 động cơ nhiệt là phần thêm). Tiết 3: hoạt động AI, luyện tập, vận dụng, củng cố, tổng kết (slide 17–25). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thí nghiệm, câu hỏi) và PPTVL 12 (ví dụ thực tế, câu hỏi trắc nghiệm, trả lời ngắn). Trang SGK ghi theo PowerPoint KGV, thầy đối chiếu lại với sách đang dùng."
+      meo: "Bài 3 tiết (Phụ lục III: tuần 2, 3, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I.1 Khái niệm nội năng, I.2 Các cách làm biến đổi nội năng và hai thí nghiệm, góc thí nghiệm mô phỏng – video (slide 4–11). Tiết 2: câu hỏi SGK tr.11, hoạt động năng lực số với dữ liệu thí nghiệm, II. Định luật I, ví dụ và bài tập (slide 12–16; slide 17 động cơ nhiệt là phần thêm). Tiết 3: hoạt động AI, luyện tập, vận dụng, củng cố, tổng kết (slide 18–26). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thí nghiệm, câu hỏi) và PPTVL 12 (ví dụ thực tế, câu hỏi trắc nghiệm, trả lời ngắn). Rà soát 13/12/2026: SGK KNTT Bài 2 ở tr.10–14 (lời giải SGK trên loigiaihay.com, vietjack.com); số trang, số câu hỏi, Hình 2.1 trong PowerPoint KGV KHÔNG khớp SGK KNTT (có thể theo bộ sách khác) → đã đổi các nhãn “SGK” cho khớp KNTT, phần không có trong KNTT ghi là bài tập/ví dụ bổ sung."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -102,7 +219,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why do we use a spreadsheet for experimental data?", "Vì sao dùng bảng tính cho số liệu thí nghiệm?", "It is fast, tidy and easy to calculate and share (nhanh, gọn, dễ tính và chia sẻ)."]],
       tu: [["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["sensor", "/ˈsensə(r)/", "cảm biến"], ["data", "/ˈdeɪtə/", "dữ liệu"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 12 (1.3, 5.1), slide 17–18 (NLc, NLa, 2.2) và nhiệm vụ về nhà."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 11 (mô phỏng), slide 13 (1.3, 5.1), slide 18–19 (NLc, NLa, 2.2) và nhiệm vụ về nhà."
     },
 
     /* ===== 4. Khởi động: mài dao ===== */
@@ -112,7 +229,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Lưỡi dao nóng lên", en: "A knife blade gets hot" },
       khoi: [
         { bang: {
-          dau: [{ vi: "Cách 1: mài dao (Hình 2.1)", en: "Way 1: sharpening a knife (Figure 2.1)" }, { vi: "Cách 2: nhúng dao vào nước nóng", en: "Way 2: putting the knife in hot water" }],
+          dau: [{ vi: "Cách 1: mài dao", en: "Way 1: sharpening a knife" }, { vi: "Cách 2: nhúng dao vào nước nóng", en: "Way 2: putting the knife in hot water" }],
           hang: [[{ vi: "Lưỡi dao sắc hơn và nóng lên.", en: "The blade gets sharper and hotter." }, { vi: "Lưỡi dao nóng lên.", en: "The blade gets hotter." }]]
         } },
         { p: { vi: "Trong cả hai trường hợp, dù theo những cách khác nhau, lưỡi dao đều **nhận thêm năng lượng**.", en: "In both cases, in different ways, the blade **gets extra energy**." } },
@@ -125,11 +242,12 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["What happens to the molecules of the blade when it gets hot?", "Các phân tử của lưỡi dao thay đổi thế nào khi dao nóng lên?", "They move faster, so their kinetic energy increases (chuyển động nhanh hơn, động năng tăng)."],
-        ["Are the two ways the same?", "Hai cách có giống nhau không?", "No: grinding is doing work, hot water is heat transfer (mài là thực hiện công, nhúng nước nóng là truyền nhiệt)."]
+        ["Are the two ways the same?", "Hai cách có giống nhau không?", "No: grinding is doing work, hot water is heat transfer (mài là thực hiện công, nhúng nước nóng là truyền nhiệt)."],
+        ["Textbook opening question (p. 10): boiling water stays at 100 °C although we keep heating it. Which energy of the water does the heat increase?", "Câu hỏi mở đầu SGK (tr.10): nước đang sôi, dù tiếp tục đun nhiệt độ vẫn không đổi. Nhiệt năng nước nhận được làm tăng dạng năng lượng nào của nước?", "It increases the energy of the water molecules (mainly their potential energy of interaction), that is the internal energy of the water (làm tăng năng lượng các phân tử nước – chủ yếu thế năng tương tác – tức là nội năng)."]
       ],
       lenh: [["Discuss in pairs for one minute.", "Thảo luận theo cặp trong một phút."]],
       tu: [["sharpen", "/ˈʃɑːpən/", "mài (cho sắc)"], ["blade", "/bleɪd/", "lưỡi dao"], ["extra energy", "/ˈekstrə ˈenədʒi/", "năng lượng nhận thêm"]],
-      meo: "Theo PowerPoint KGV, slide “Khởi động – Hình 2.1 Mài dao” và gợi ý: năng lượng nhận thêm làm phân tử chuyển động nhanh hơn → động năng phân tử tăng → năng lượng các phân tử tăng. Chưa cần chốt; quay lại ở slide tổng kết."
+      meo: "Theo PowerPoint KGV, slide “Khởi động – Mài dao” (ví dụ của PowerPoint, không phải hình SGK KNTT). Câu hỏi GV thứ 3 là câu hỏi mở đầu SGK KNTT tr.10 (nối với Bài 1: đang sôi nhiệt độ không đổi). Gợi ý: năng lượng nhận thêm làm phân tử chuyển động nhanh hơn → động năng phân tử tăng → năng lượng các phân tử tăng. Chưa cần chốt; quay lại ở slide tổng kết."
     },
 
     /* ===== 5. Khởi động: ô chữ ===== */
@@ -156,7 +274,7 @@ window.BAI_GIANG = {
         ["Let's play a crossword. There are six rows and one secret keyword.", "Chơi ô chữ nhé. Có sáu hàng ngang và một từ khoá bí mật."],
         ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
       ],
-      hoiGV: [["Which row do you choose?", "Đội em chọn hàng số mấy?", ""], ["What is the keyword?", "Từ khoá là gì?", "ENERGY (năng lượng)."]],
+      hoiGV: [["Which row do you choose?", "Đội em chọn hàng số mấy?", "Any row, e.g. “Row three, please.” → JOULE (bất kì hàng nào, nói bằng tiếng Anh)."], ["What is the keyword?", "Từ khoá là gì?", "ENERGY (năng lượng)."]],
       lenh: [["Team one, choose a row.", "Đội một chọn hàng."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]],
       tu: [["keyword", "/ˈkiːwɜːd/", "từ khoá"], ["friction", "/ˈfrɪkʃn/", "ma sát"], ["syringe", "/sɪˈrɪndʒ/", "xilanh, ống tiêm"]],
       meo: "Trò chơi khởi động theo kết cấu bài; các hàng ngang ôn Vật lí 10 (ma sát, jun) và gợi mở bài mới (xilanh, dao). Có thể rút còn 3 phút nếu lớp đoán nhanh từ khoá."
@@ -197,7 +315,7 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 1 · I. Nội năng", en: "Period 1 · I. Internal energy" },
       tieu: { vi: "Nội năng phụ thuộc vào gì?", en: "What does internal energy depend on?" },
       khoi: [
-        { p: { vi: "**Câu hỏi 1 (SGK):** Hãy lập luận để chứng tỏ nội năng của một bình khí có liên hệ với nhiệt độ và thể tích của khí trong bình.", en: "**Question 1 (textbook):** Show by reasoning that the internal energy of a gas in a container is related to its temperature and volume." } },
+        { p: { vi: "**Câu hỏi (SGK tr.10):** Tại sao nội năng của vật lại phụ thuộc vào nhiệt độ và thể tích của vật?", en: "**Question (textbook p. 10):** Why does the internal energy of an object depend on its temperature and volume?" } },
         { bang: {
           dau: [{ vi: "Thành phần", en: "Part" }, { vi: "Phụ thuộc vào", en: "Depends on" }, { vi: "Lập luận", en: "Reason" }],
           hang: [
@@ -229,7 +347,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs and fill in the table.", "Làm theo cặp và điền vào bảng."]],
       tu: [["temperature", "/ˈtemprətʃə(r)/", "nhiệt độ"], ["volume", "/ˈvɒljuːm/", "thể tích"], ["depend on", "/dɪˈpend ɒn/", "phụ thuộc vào"]],
-      meo: "Theo PowerPoint KGV, “Câu hỏi 1 (SGK tr.13)” và phần giải thích; câu trắc nghiệm theo PPTVL 12 (Câu 3), sửa phương án nhiễu cuối. Có thể nói thêm: với khí lí tưởng (học ở chương II) bỏ qua thế năng tương tác, nên nội năng chỉ phụ thuộc nhiệt độ – chỉ nêu nếu học sinh hỏi."
+      meo: "Câu hỏi SGK KNTT tr.10 (PowerPoint KGV ghi “Câu hỏi 1 tr.13”, lời tương tự) và phần giải thích; câu trắc nghiệm theo PPTVL 12 (Câu 3), sửa phương án nhiễu cuối. Có thể nói thêm: với khí lí tưởng (học ở chương II) bỏ qua thế năng tương tác, nên nội năng chỉ phụ thuộc nhiệt độ – chỉ nêu nếu học sinh hỏi."
     },
 
     /* ===== 8. I.2 Các cách làm biến đổi nội năng ===== */
@@ -280,7 +398,7 @@ window.BAI_GIANG = {
       khoi: [
         { hinh: "vl12-bai02/thi-nghiem.svg", w: 800, h: 380,
           alt: "Hình a: xilanh chứa khí gắn trên giá, có cảm biến nhiệt độ, lực F đẩy pit-tông. Hình b: xilanh đặt trong cốc nước nóng, pit-tông giữ cố định, nhiệt lượng Q truyền vào khí",
-          chu: { vi: "Sơ đồ bố trí hai thí nghiệm (vẽ lại theo SGK).", en: "The set-up of the two experiments (redrawn from the textbook)." } },
+          chu: { vi: "Sơ đồ bố trí hai thí nghiệm (vẽ lại theo PowerPoint).", en: "The set-up of the two experiments (redrawn from the PowerPoint)." } },
         { cot: [
           [
             { p: { vi: "**Dụng cụ:** (1) xilanh, (2) pit-tông, (3) cảm biến nhiệt độ, (4) giá đỡ.", en: "**Apparatus:** (1) syringe, (2) piston, (3) temperature sensor, (4) stand." } },
@@ -321,7 +439,7 @@ window.BAI_GIANG = {
       khoi: [
         { cot: [
           [
-            { p: { vi: "**Dụng cụ:** (1) xilanh có pit-tông, (2) cốc đựng nước, (3) cảm biến nhiệt độ, (4) giá đỡ (hình b ở slide trước).", en: "**Apparatus:** (1) syringe with a piston, (2) beaker, (3) temperature sensor, (4) stand (figure b on the last slide)." } },
+            { p: { vi: "**Dụng cụ:** (1) xilanh có pit-tông, (2) cốc đựng nước, (3) cảm biến nhiệt độ, (4) giá đỡ (hình b ở slide trước).", en: "**Apparatus:** (1) syringe with a piston, (2) beaker, (3) temperature sensor, (4) stand (figure b on the previous slide)." } },
             { ds: [
               { vi: "Giữ một lượng khí trong xilanh; đọc số chỉ cảm biến.", en: "Keep some air in the syringe; read the sensor." },
               { vi: "Đổ nước nóng vào cốc sao cho nước tiếp xúc với phần xilanh chứa khí. **Giữ pit-tông cố định** suốt thí nghiệm.", en: "Pour hot water into the beaker so it touches the part of the syringe with air. **Hold the piston fixed** all the time." },
@@ -362,15 +480,72 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, slide “Thí nghiệm về sự thay đổi nội năng bằng truyền nhiệt”. Số 26,0 → 45,0 °C là SỐ LIỆU MINH HOẠ (phụ thuộc nhiệt độ nước nóng). An toàn: nước nóng khoảng 60–70 °C là đủ, không dùng nước sôi."
     },
 
-    /* ===== 11. Câu hỏi 2 + Luyện tập 1 ===== */
+    /* ===== 11. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Hai cách làm thay đổi nội năng: mô phỏng và video thật", en: "Two ways to change internal energy: a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Tính chất chất khí (PhET: Gas Properties)", en: "Gas Properties (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí", dai: "~4 phút",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Gas Properties”",
+              ds: [
+                { vi: "Chọn thẻ “Ideal”, bơm khoảng 100 phân tử vào bình; ghi nhiệt độ T ban đầu.", en: "Open the “Ideal” screen and pump about 100 molecules into the box; note the starting temperature T." },
+                { vi: "Thực hiện công: để Hold Constant là Nothing, kéo nhanh tay cầm thành bên trái vào trong để nén khí → quan sát T và tốc độ phân tử.", en: "Doing work: set Hold Constant to Nothing, then quickly push the handle of the left wall in to compress the gas → watch T and the speed of the molecules." },
+                { vi: "Truyền nhiệt: giữ thể tích không đổi (chọn Volume trong mục Hold Constant), kéo cần Heat → T tăng.", en: "Heat transfer: keep the volume fixed (Hold Constant: Volume), move the Heat lever → T rises." },
+                { vi: "Kết luận: cả hai cách đều làm phân tử chuyển động nhanh hơn → nội năng tăng.", en: "Conclude: both ways make the molecules move faster → the internal energy increases." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Nén khí thật nhanh làm bông bốc cháy (ống nén đốt)", en: "Fast compression sets cotton on fire (fire syringe)" },
+              yt: "ElRq5v8GZEg",
+              nguon: "YouTube – kênh Williams College Physics, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Adiabatic Compression”, tác giả Williams College Physics",
+              ds: [
+                { vi: "Một mẩu bông nhỏ đặt ở đáy ống nhựa trong suốt có pit-tông kín.", en: "A small piece of cotton is put at the bottom of a clear tube with a tight piston." },
+                { vi: "Hỏi trước khi xem: ấn pit-tông thật nhanh thì nhiệt độ khí trong ống thay đổi thế nào? Vì sao phải ấn nhanh?", en: "Ask before watching: what happens to the temperature of the air if we push the piston very fast? Why fast?" },
+                { vi: "Kết luận: khí nhận công, gần như không kịp toả nhiệt (Q ≈ 0) → ΔU ≈ A > 0, nhiệt độ tăng đủ cao để bông bốc cháy.", en: "Conclude: the air receives work and has almost no time to lose heat (Q ≈ 0) → ΔU ≈ A > 0, hot enough to light the cotton." }
+              ]
+            } }
+          ]
+        ] },
+        { p: { vi: "**Hoạt động SGK (tr.11):** đun nóng ống nghiệm chứa không khí, đậy nút bấc → một lúc sau nút bấc bật ra. Vì sao? Nội năng của không khí tăng hay giảm?", en: "**Textbook activity (p. 11):** heat a test tube of air closed with a cork → after a while the cork pops out. Why? Does the internal energy of the air increase or decrease?" } }
+      ],
+      giang: [
+        ["Let's see the two ways to change internal energy in a simulation and a real experiment.", "Cùng xem hai cách làm thay đổi nội năng qua mô phỏng và thí nghiệm thật."],
+        ["Push the wall in quickly. The gas receives work, and its temperature goes up.", "Đẩy nhanh thành bình vào. Khí nhận công và nhiệt độ tăng lên."],
+        ["Now keep the volume fixed and heat the gas. The temperature also goes up.", "Bây giờ giữ thể tích không đổi và đun nóng khí. Nhiệt độ cũng tăng."],
+        ["In the video, a fast push makes the air so hot that the cotton catches fire.", "Trong video, ấn nhanh làm không khí nóng đến mức bông bốc cháy."]
+      ],
+      hoiGV: [
+        ["In the simulation, what happens to the molecules when we compress the gas?", "Trong mô phỏng, phân tử thay đổi thế nào khi ta nén khí?", "They move faster: the temperature and the internal energy increase (chuyển động nhanh hơn, nhiệt độ và nội năng tăng)."],
+        ["Why does the cotton catch fire?", "Vì sao bông bốc cháy?", "The air receives work very fast and has no time to lose heat, so its temperature rises a lot (khí nhận công rất nhanh, không kịp toả nhiệt)."],
+        ["Why does the cork pop out of the hot test tube?", "Vì sao nút bấc bật ra khỏi ống nghiệm bị đun nóng?", "The air gets heat, its molecules move faster and hit the cork harder; the pressure rises and pushes the cork out – the air does work (khí nhận nhiệt, phân tử chuyển động nhanh, áp suất tăng đẩy nút; khí sinh công)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch the cotton carefully.", "Quan sát kĩ mẩu bông."]
+      ],
+      tu: [["fire syringe", "/ˈfaɪə sɪˈrɪndʒ/", "ống nén đốt (xilanh tạo lửa)"], ["cotton", "/ˈkɒtn/", "bông"], ["cork", "/kɔːk/", "nút bấc"], ["test tube", "/ˈtest tjuːb/", "ống nghiệm"]],
+      meo: "Slide thêm (rà soát 13/12/2026) để kiểm chứng hai cách làm biến đổi nội năng (Phụ lục I: thực hiện được thí nghiệm, nêu mối liên hệ nội năng – năng lượng phân tử). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Hoạt động ống nghiệm – nút bấc là Hoạt động SGK KNTT tr.11 (câu 1, 2a–2c): nếu có dụng cụ, GV làm biểu diễn (đeo kính, hướng miệng ống ra chỗ trống, không đậy quá chặt). Không có mạng: dùng hai thí nghiệm slide 9, 10.",
+      them: true
+    },
+
+    /* ===== 12. Câu hỏi SGK tr.11 ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · I. Nội năng", en: "Period 2 · I. Internal energy" },
       tieu: { vi: "Giải thích và lấy ví dụ", en: "Explain and give examples" },
       khoi: [
-        { p: { vi: "**Câu hỏi 2 (SGK):** Vì sao khi nén khí trong xilanh, thế năng tương tác phân tử và nội năng của lượng khí đó thay đổi?", en: "**Question 2 (textbook):** Why do the potential energy of interaction and the internal energy of the gas change when we compress it?" } },
+        { p: { vi: "**Câu hỏi 1 (SGK tr.11):** Mô tả sự thay đổi nội năng của lượng khí trong xilanh ở Hình 2.3. **Gợi ý:** khi nén khí, vì sao thế năng tương tác phân tử và nội năng của khí thay đổi?", en: "**Question 1 (textbook p. 11):** Describe how the internal energy of the gas in the syringe in Figure 2.3 changes. **Hint:** when we compress the gas, why do the potential energy of interaction and the internal energy change?" } },
         { p: { vi: "→ Khi nén, thể tích giảm, **khoảng cách giữa các phân tử khí giảm** → thế năng tương tác thay đổi; đồng thời khí nhận công nên nhiệt độ tăng → nội năng thay đổi (tăng).", en: "→ When compressed, the volume falls and **the molecules get closer** → the potential energy changes; the gas also receives work, so its temperature rises → its internal energy changes (increases)." } },
-        { p: { vi: "**Luyện tập 1 (SGK):** Lấy ví dụ thực tế về sự thay đổi nội năng bằng thực hiện công và bằng truyền nhiệt.", en: "**Practice 1 (textbook):** Give real examples of changing internal energy by doing work and by heat transfer." } },
+        { p: { vi: "**Câu hỏi 2 (SGK tr.11):** Tìm thêm ví dụ về thực hiện công và truyền nhiệt làm thay đổi nội năng của vật.", en: "**Question 2 (textbook p. 11):** Find more examples of doing work and heat transfer that change the internal energy of an object." } },
         { bang: {
           dau: [{ vi: "Thực hiện công", en: "Doing work" }, { vi: "Truyền nhiệt", en: "Heat transfer" }],
           hang: [
@@ -389,10 +564,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Each group writes two examples on the board.", "Mỗi nhóm viết hai ví dụ lên bảng."]],
       tu: [["pump", "/pʌmp/", "cái bơm; bơm"], ["brake", "/breɪk/", "phanh"], ["stove", "/stəʊv/", "bếp"]],
-      meo: "Theo PowerPoint KGV, “Câu hỏi 2 (SGK tr.14)” và “Luyện tập 1 (SGK tr.15)” kèm gợi ý (bơm xe đạp, đun nước); thêm ví dụ phanh xe, viên đá. Cho các nhóm thi đua ví dụ nhanh."
+      meo: "Câu hỏi 1, 2 SGK KNTT tr.11 (PowerPoint KGV ghi “Câu hỏi 2 tr.14”, “Luyện tập 1 tr.15” với nội dung tương tự) kèm gợi ý (bơm xe đạp, đun nước); thêm ví dụ phanh xe, viên đá. Cho các nhóm thi đua ví dụ nhanh."
     },
 
-    /* ===== 12. Năng lực số: dữ liệu thí nghiệm ===== */
+    /* ===== 13. Năng lực số: dữ liệu thí nghiệm ===== */
     {
       phut: 8,
       hd: { vi: "Tiết 2 · Năng lực số", en: "Period 2 · Digital skills" },
@@ -428,7 +603,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động cho năng lực số 1.3.NC1a và 5.1.NC1a (Phụ lục I/III). Bảng là SỐ LIỆU MINH HOẠ. Nếu lớp có cảm biến nối máy tính (bộ thí nghiệm của trường), cho học sinh xuất dữ liệu ra bảng tính; nếu không, dùng số liệu của nhóm ghi tay. Nhấn mạnh tính trung thực: không “sửa” số liệu cho đẹp."
     },
 
-    /* ===== 13. II. Định luật I ===== */
+    /* ===== 14. II. Định luật I ===== */
     {
       phut: 8,
       hd: { vi: "Tiết 2 · II. Định luật I", en: "Period 2 · II. The first law" },
@@ -438,7 +613,7 @@ window.BAI_GIANG = {
         { p: { vi: "**ΔU = A + Q**", en: "**ΔU = A + Q**" } },
         { cot: [
           [
-            { hinh: "../bai/hinh/vl12-b02-quy-uoc-dau.svg", w: 560, h: 340,
+            { hinh: "vl12-bai02/quy-uoc-dau.svg", w: 640, h: 410,
               alt: "Quy ước dấu: Q > 0 vật nhận nhiệt, Q < 0 vật truyền nhiệt; A > 0 vật nhận công, A < 0 vật thực hiện công",
               chu: { vi: "Quy ước dấu của A và Q.", en: "Sign rules for A and Q." } }
           ],
@@ -450,7 +625,16 @@ window.BAI_GIANG = {
               { vi: "Định luật I là sự vận dụng **định luật bảo toàn năng lượng** vào các quá trình nhiệt.", en: "The first law is the **law of conservation of energy** applied to thermal processes." }
             ] }
           ]
-        ] }
+        ] },
+        { bang: {
+          dau: [{ vi: "Câu hỏi SGK tr.12: hệ thức", en: "Textbook p. 12: relation" }, { vi: "Quá trình", en: "Process" }],
+          hang: [
+            [{ vi: "ΔU = Q (Q > 0 / Q < 0)", en: "ΔU = Q (Q > 0 / Q < 0)" }, { vi: "Chỉ truyền nhiệt, thể tích không đổi: hệ nhận nhiệt, U tăng / hệ toả nhiệt, U giảm", en: "Heat transfer only, fixed volume: the system takes in heat, U rises / gives out heat, U falls" }],
+            [{ vi: "ΔU = A (A > 0 / A < 0)", en: "ΔU = A (A > 0 / A < 0)" }, { vi: "Không trao đổi nhiệt: hệ bị nén, U tăng / hệ giãn ra sinh công, U giảm", en: "No heat exchange: the system is compressed, U rises / expands and does work, U falls" }],
+            [{ vi: "ΔU = A + Q (Q > 0, A < 0)", en: "ΔU = A + Q (Q > 0, A < 0)" }, { vi: "Hệ nhận nhiệt và sinh công (như chất khí trong động cơ nhiệt)", en: "The system takes in heat and does work (like the gas in a heat engine)" }],
+            [{ vi: "ΔU = A + Q (Q < 0, A > 0)", en: "ΔU = A + Q (Q < 0, A > 0)" }, { vi: "Hệ nhận công và toả nhiệt (như khí bị nén trong máy nén của tủ lạnh)", en: "The system receives work and gives out heat (like the gas compressed in a fridge compressor)" }]
+          ]
+        } }
       ],
       giang: [
         ["The first law says: the change in internal energy equals the work plus the heat the system receives.", "Định luật I: độ biến thiên nội năng bằng công cộng nhiệt lượng mà hệ nhận được."],
@@ -463,18 +647,18 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the law and the sign rules into your notebook.", "Chép định luật và quy ước dấu vào vở."]],
       tu: [["first law of thermodynamics", "/fɜːst lɔː əv ˌθɜːməʊdaɪˈnæmɪks/", "định luật I nhiệt động lực học"], ["system", "/ˈsɪstəm/", "hệ"], ["conservation of energy", "/ˌkɒnsəˈveɪʃn əv ˈenədʒi/", "bảo toàn năng lượng"], ["sign", "/saɪn/", "dấu"]],
-      meo: "Theo PowerPoint KGV, mục “II. Định luật 1 của nhiệt động lực học” và slide “Quy ước dấu”; PPTVL 12 thêm ý “vận dụng định luật bảo toàn năng lượng”. Mẹo nhớ: “nhận – dương, cho – âm”. Lưu ý PPTVL 12 có lỗi gõ “ΔU < 0 nội năng tăng” – đúng là giảm."
+      meo: "Theo PowerPoint KGV, mục “II. Định luật 1 của nhiệt động lực học” và slide “Quy ước dấu”; bảng dưới là câu hỏi SGK KNTT tr.12 (ý nghĩa các hệ thức ΔU = Q, ΔU = A, ΔU = A + Q), đáp án soạn theo SGK – thầy đối chiếu SGV; PPTVL 12 thêm ý “vận dụng định luật bảo toàn năng lượng”. Mẹo nhớ: “nhận – dương, cho – âm”. Lưu ý PPTVL 12 có lỗi gõ “ΔU < 0 nội năng tăng” – đúng là giảm."
     },
 
-    /* ===== 14. Ví dụ + Luyện tập 2 ===== */
+    /* ===== 15. Ví dụ + Luyện tập 2 ===== */
     {
       phut: 10,
       hd: { vi: "Tiết 2 · II. Định luật I", en: "Period 2 · II. The first law" },
-      tieu: { vi: "Ví dụ và Luyện tập 2 (SGK)", en: "Worked example and Practice 2 (textbook)" },
+      tieu: { vi: "Ví dụ và luyện tập vận dụng định luật I", en: "Worked example and practice: using the first law" },
       khoi: [
         { p: { vi: "**Ví dụ:** Một lượng khí bị nén nhận công 150 kJ. Khí nóng lên và toả nhiệt lượng 95 kJ ra môi trường. Tìm độ biến thiên nội năng của khí.", en: "**Example:** A gas is compressed and receives 150 kJ of work. It gets hot and gives out 95 kJ of heat to the surroundings. Find the change in its internal energy." } },
         { p: { vi: "**Giải:** A = 150 kJ (nhận công); Q = −95 kJ (toả nhiệt) → ΔU = A + Q = 150 − 95 = **55 kJ** (nội năng tăng 55 kJ).", en: "**Solution:** A = 150 kJ (work received); Q = −95 kJ (heat given out) → ΔU = A + Q = 150 − 95 = **55 kJ** (internal energy increases by 55 kJ)." } },
-        { p: { vi: "**Luyện tập 2:** Tìm độ biến thiên nội năng của một lượng khí nếu: a) khí nhận nhiệt lượng 250 kJ do được đun nóng, đồng thời nhận công 500 kJ do bị nén; b) khí nhận nhiệt lượng 250 kJ, giãn ra và thực hiện công 100 kJ lên môi trường.", en: "**Practice 2:** Find the change in internal energy of a gas if: a) it receives 250 kJ of heat and also receives 500 kJ of work as it is compressed; b) it receives 250 kJ of heat, expands and does 100 kJ of work on the surroundings." } },
+        { p: { vi: "**Luyện tập:** Tìm độ biến thiên nội năng của một lượng khí nếu: a) khí nhận nhiệt lượng 250 kJ do được đun nóng, đồng thời nhận công 500 kJ do bị nén; b) khí nhận nhiệt lượng 250 kJ, giãn ra và thực hiện công 100 kJ lên môi trường.", en: "**Practice:** Find the change in internal energy of a gas if: a) it receives 250 kJ of heat and also receives 500 kJ of work as it is compressed; b) it receives 250 kJ of heat, expands and does 100 kJ of work on the surroundings." } },
         { bang: {
           dau: [{ vi: "", en: "" }, { vi: "Dấu", en: "Signs" }, { vi: "ΔU = A + Q", en: "ΔU = A + Q" }],
           hang: [
@@ -486,7 +670,7 @@ window.BAI_GIANG = {
       giang: [
         ["Step one: write A and Q with the correct signs.", "Bước một: viết A và Q với dấu đúng."],
         ["Step two: add them. Step three: say if internal energy goes up or down.", "Bước hai: cộng lại. Bước ba: nói nội năng tăng hay giảm."],
-        ["Now try Practice 2, parts a and b.", "Bây giờ làm Luyện tập 2, câu a và b."]
+        ["Now try the practice, parts a and b.", "Bây giờ làm bài luyện tập, câu a và b."]
       ],
       hoiGV: [
         ["In part b, why is A negative?", "Ở câu b, vì sao A âm?", "The gas expands and does work on the surroundings (khí giãn, sinh công)."],
@@ -494,10 +678,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Two students, come to the board and solve parts a and b.", "Hai em lên bảng giải câu a và b."]],
       tu: [["surroundings", "/səˈraʊndɪŋz/", "môi trường xung quanh"], ["expand", "/ɪkˈspænd/", "giãn nở"], ["give out heat", "/ɡɪv aʊt hiːt/", "toả nhiệt"]],
-      meo: "Theo PowerPoint KGV, “Ví dụ (SGK tr.16)” và “Luyện tập 2 (SGK tr.16)”, đã tính lại: 150 − 95 = 55 kJ; 250 + 500 = 750 kJ; 250 − 100 = 150 kJ. Yêu cầu học sinh luôn viết bước “xác định dấu” trước khi thay số."
+      meo: "Theo PowerPoint KGV (ghi “Ví dụ, Luyện tập 2 SGK tr.16” – không có trong SGK KNTT nên ở đây ghi là ví dụ, bài luyện tập bổ sung), đã tính lại: 150 − 95 = 55 kJ; 250 + 500 = 750 kJ; 250 − 100 = 150 kJ. Yêu cầu học sinh luôn viết bước “xác định dấu” trước khi thay số."
     },
 
-    /* ===== 15. Bài tập thêm (PPTVL 12) ===== */
+    /* ===== 16. Bài tập thêm (PPTVL 12) ===== */
     {
       phut: 10,
       hd: { vi: "Tiết 2 · II. Định luật I", en: "Period 2 · II. The first law" },
@@ -517,7 +701,9 @@ window.BAI_GIANG = {
           ],
           dung: 2,
           giai: { vi: "Q = ΔU − A = 10 − 100 = −90 J → khí toả ra 90 J.", en: "Q = ΔU − A = 10 − 100 = −90 J → the gas gives out 90 J." }
-        } }
+        } },
+        { p: { vi: "**Bài 3 (Câu hỏi SGK tr.14):** Vật 1 kg trượt không vận tốc đầu từ đỉnh mặt phẳng nghiêng dài 21 m, góc nghiêng 30°; ở chân dốc vật có vận tốc 4,1 m/s (g = 9,8 m/s²). Tính công của lực ma sát và độ biến thiên nội năng.", en: "**Problem 3 (textbook p. 14):** A 1 kg object slides from rest down a 21 m slope inclined at 30°; at the bottom its speed is 4.1 m/s (g = 9.8 m/s²). Find the work done by friction and the change in internal energy." } },
+        { p: { vi: "→ W_t = mgℓ·sin 30° = 1 · 9,8 · 21 · 0,5 = 102,9 J; W_đ = ½·1·4,1² ≈ 8,4 J → A_ms = 8,4 − 102,9 ≈ **−94,5 J**. Cơ năng mất đi chuyển thành nội năng (của vật và mặt dốc): **ΔU ≈ 94,5 J**.", en: "→ PE lost = mgℓ sin 30° = 1 × 9.8 × 21 × 0.5 = 102.9 J; KE = ½ × 1 × 4.1² ≈ 8.4 J → work of friction ≈ 8.4 − 102.9 ≈ **−94.5 J**. The lost mechanical energy becomes internal energy (of the object and the slope): **ΔU ≈ 94.5 J**." } }
       ],
       giang: [
         ["In problem 2, the piston moves at constant speed, so the forces are balanced.", "Ở bài 2, pit-tông chuyển động đều nên các lực cân bằng."],
@@ -526,14 +712,15 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["Why is the force of the gas equal to the friction force?", "Vì sao lực khí đẩy bằng lực ma sát?", "Constant speed means zero net force – Newton's first law (chuyển động đều, hợp lực bằng 0)."],
-        ["What is 5 cm in metres?", "5 cm bằng bao nhiêu mét?", "0.05 m."]
+        ["What is 5 cm in metres?", "5 cm bằng bao nhiêu mét?", "0.05 m."],
+        ["In problem 3, where does the lost mechanical energy go?", "Ở bài 3, cơ năng mất đi đã chuyển thành gì?", "Into internal energy: the object and the slope get a little warmer (chuyển thành nội năng của vật và mặt dốc)."]
       ],
       lenh: [["Solve problem 1 on your own, then check with your partner.", "Tự giải bài 1, rồi đối chiếu với bạn bên cạnh."]],
       tu: [["constant speed", "/ˈkɒnstənt spiːd/", "chuyển động đều"], ["friction force", "/ˈfrɪkʃn fɔːs/", "lực ma sát"], ["horizontal", "/ˌhɒrɪˈzɒntl/", "nằm ngang"]],
-      meo: "Theo PowerPoint PPTVL 12: câu trả lời ngắn 1, 2 và trắc nghiệm Câu 10 (đã sửa hai phương án trùng nhau). Đã tính lại: 2 000 − 1 500 = 500 J; 20 · 0,05 = 1 J, 1,5 − 1 = 0,5 J; Q = 10 − 100 = −90 J. Bài 2 nối với Vật lí 10 (A = F·d, định luật I Newton)."
+      meo: "Theo PowerPoint PPTVL 12: câu trả lời ngắn 1, 2 và trắc nghiệm Câu 10 (đã sửa hai phương án trùng nhau). Đã tính lại: 2 000 − 1 500 = 500 J; 20 · 0,05 = 1 J, 1,5 − 1 = 0,5 J; Q = 10 − 100 = −90 J. Bài 2 nối với Vật lí 10 (A = F·d, định luật I Newton). Bài 3 là câu hỏi 2 SGK KNTT tr.14 (lời giải loigiaihay.com: A_ms = −94,5 J); đã tính lại: 102,9 − 8,405 = 94,495 J. Nếu thiếu giờ, giao bài 3 về nhà."
     },
 
-    /* ---- Thêm: động cơ nhiệt ---- */
+    /* ===== 17. Thêm: động cơ nhiệt ===== */
     {
       them: true, phut: 5,
       hd: { vi: "Mở rộng · Extension", en: "Extension" },
@@ -552,10 +739,10 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Where is the cold reservoir of a motorbike engine?", "Nguồn lạnh của động cơ xe máy là gì?", "The outside air (không khí bên ngoài)."]],
       tu: [["heat engine", "/hiːt ˈendʒɪn/", "động cơ nhiệt"], ["efficiency", "/ɪˈfɪʃnsi/", "hiệu suất"], ["reservoir", "/ˈrezəvwɑː(r)/", "nguồn (nóng/lạnh)"]],
-      meo: "Phần thêm, theo PowerPoint PPTVL 12 (mục 4 “Động cơ nhiệt – hiệu suất”, chương trình cũ; không có trong yêu cầu cần đạt Bài 2). Đã sửa lời giải gốc: Q₁/Q₂ = 20/13 (gốc ghi 13/20). Dùng khi lớp khá hoặc giao đọc thêm, gắn với mục tiêu AI “tối ưu hoá hiệu suất truyền nhiệt”."
+      meo: "Phần thêm, theo PowerPoint PPTVL 12 (mục 4 “Động cơ nhiệt – hiệu suất”). SGK KNTT tr.13 có Hoạt động “dựa vào Hình 2.6b, c trình bày sơ lược cấu tạo và hoạt động của máy hơi nước và động cơ đốt trong” → nên dùng slide này cho hoạt động đó; công thức hiệu suất H = A/Q₁ là mở rộng. Đã sửa lời giải gốc: Q₁/Q₂ = 20/13 (gốc ghi 13/20). Dùng khi lớp khá hoặc giao đọc thêm, gắn với mục tiêu AI “tối ưu hoá hiệu suất truyền nhiệt”."
     },
 
-    /* ===== 17. AI – NLc ===== */
+    /* ===== 18. AI – NLc ===== */
     {
       phut: 7,
       hd: { vi: "Tiết 3 · AI – NLc", en: "Period 3 · AI – NLc" },
@@ -587,10 +774,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in groups of four. One student types, one checks.", "Làm nhóm bốn bạn. Một bạn nhập, một bạn kiểm tra."]],
       tu: [["data set", "/ˈdeɪtə set/", "tập dữ liệu"], ["AI assistant", "/ˌeɪ ˈaɪ əˈsɪstənt/", "trợ lí AI"], ["check", "/tʃek/", "kiểm tra, kiểm chứng"], ["sign rule", "/saɪn ruːl/", "quy ước dấu"]],
-      meo: "Đáp ứng NLc (khung 3439) và năng lực số 2.2.NC1a. Số liệu lấy từ các bài đã giải ở slide 14–15 (đã tính lại). Nói đúng mức: công thức bảng tính là mô hình toán học, chưa phải AI; AI (học máy) có thể học từ nhiều dữ liệu như vậy để dự báo. Không có mạng: giáo viên đọc sẵn một câu trả lời “AI” sai dấu (ví dụ ΔU = 250 + 100 = 350 kJ cho quá trình 3) để học sinh tìm lỗi."
+      meo: "Đáp ứng NLc (khung 3439) và năng lực số 2.2.NC1a. Số liệu lấy từ các bài đã giải ở slide 15–16 (đã tính lại). Nói đúng mức: công thức bảng tính là mô hình toán học, chưa phải AI; AI (học máy) có thể học từ nhiều dữ liệu như vậy để dự báo. Không có mạng: giáo viên đọc sẵn một câu trả lời “AI” sai dấu (ví dụ ΔU = 250 + 100 = 350 kJ cho quá trình 3) để học sinh tìm lỗi."
     },
 
-    /* ===== 18. AI – NLa ===== */
+    /* ===== 19. AI – NLa ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 3 · AI – NLa", en: "Period 3 · AI – NLa" },
@@ -622,7 +809,7 @@ window.BAI_GIANG = {
       meo: "Đáp ứng NLa (tư duy lấy con người làm trung tâm) và mục tiêu tích hợp AI “tối ưu hoá hiệu suất truyền nhiệt” của Phụ lục I/III. Đây là ý tưởng thiết kế ở mức mô hình lí thuyết, không cần lập trình. Sản phẩm nhóm có thể nộp kèm bài về nhà."
     },
 
-    /* ===== 19. Luyện tập: trắc nghiệm ===== */
+    /* ===== 20. Luyện tập: trắc nghiệm ===== */
     {
       phut: 6,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -683,7 +870,7 @@ window.BAI_GIANG = {
       meo: "Câu 1, 2, 3 theo PowerPoint PPTVL 12 (Câu 1, Câu 5, Câu 8; câu 2 thay phương án nhiễu cuối cho rõ); câu 4 theo PowerPoint KGV (Câu 5). Đáp án đã kiểm tra lại."
     },
 
-    /* ===== 20. Luyện tập: đúng/sai ===== */
+    /* ===== 21. Luyện tập: đúng/sai ===== */
     {
       phut: 7,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -719,7 +906,7 @@ window.BAI_GIANG = {
       meo: "Tình huống A, B theo PowerPoint KGV (trắc nghiệm đúng – sai câu 1, câu 2); tình huống C theo PowerPoint PPTVL 12 (đúng – sai câu 1). Đáp án đã tính lại. Tình huống B cần |A| = p·ΔV (áp suất không đổi; suy từ F = p·S và A = F·d) – SGK Bài 2 không nêu công thức này, giáo viên gợi ý trước khi chơi; đổi 7 lít = 7·10⁻³ m³."
     },
 
-    /* ===== 21. Luyện tập: hộp quà ===== */
+    /* ===== 22. Luyện tập: hộp quà ===== */
     {
       phut: 8,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -756,19 +943,19 @@ window.BAI_GIANG = {
         ["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."],
         ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
       ],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""], ["Can you explain your answer?", "Em giải thích được không?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "Any box, e.g. “Box three, please.” (bất kì hộp nào, nói bằng tiếng Anh)."], ["Can you explain your answer?", "Em giải thích được không?", "Write A and Q with signs, then use ΔU = A + Q (viết A, Q kèm dấu rồi dùng ΔU = A + Q)."]],
       lenh: [["You have ten seconds to discuss with your team.", "Các em có mười giây để bàn với đội."], ["Who will answer for your team?", "Ai trả lời thay cho đội?"]],
       tu: [["mystery box", "/ˈmɪstri bɒks/", "hộp quà bí mật"], ["steel", "/stiːl/", "thép"]],
       meo: "Theo PowerPoint KGV, 7 câu trắc nghiệm (Câu 1, 2, 3, 4, 6, 7) và một câu đọc to định luật bằng tiếng Anh. Đáp án đã kiểm tra lại (Câu 6: 80 J; Câu 7: 30 kJ)."
     },
 
-    /* ===== 22. Vận dụng ===== */
+    /* ===== 23. Vận dụng ===== */
     {
       phut: 4,
       hd: { vi: "Vận dụng · Application", en: "Application" },
       tieu: { vi: "Vận dụng: búa đập miếng sắt", en: "Application: hammering a piece of iron" },
       khoi: [
-        { p: { vi: "**Vận dụng (SGK):** Hãy tìm hiểu và giải thích vì sao miếng sắt trên đe có thể nóng lên khi bị đập bằng búa nhiều lần.", en: "**Application (textbook):** Find out and explain why a piece of iron on an anvil gets hot when it is hit with a hammer many times." } },
+        { p: { vi: "**Vận dụng:** Hãy tìm hiểu và giải thích vì sao miếng sắt trên đe có thể nóng lên khi bị đập bằng búa nhiều lần.", en: "**Application:** Find out and explain why a piece of iron on an anvil gets hot when it is hit with a hammer many times." } },
         { ds: [
           { vi: "Búa thực hiện công lên miếng sắt → miếng sắt biến dạng, các phân tử bị thay đổi vị trí, va chạm mạnh hơn.", en: "The hammer does work on the iron → the iron is deformed; its molecules change position and collide harder." },
           { vi: "Động năng và thế năng tương tác của các phân tử tăng → **nội năng tăng** → miếng sắt nóng lên (cơ năng của búa chuyển hoá thành nội năng).", en: "The kinetic and potential energy of the molecules increase → **internal energy increases** → the iron gets hot (the hammer's mechanical energy turns into internal energy)." }
@@ -781,14 +968,15 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["Is this doing work or heat transfer?", "Đây là thực hiện công hay truyền nhiệt?", "Doing work (thực hiện công)."],
-        ["Does the hammer also get warm? Why?", "Búa có nóng lên không? Vì sao?", "Yes, a little: it also receives work at each hit and gets heat from the hot iron (có, búa cũng nhận công khi va chạm và nhận nhiệt từ miếng sắt)."]
+        ["Does the hammer also get warm? Why?", "Búa có nóng lên không? Vì sao?", "Yes, a little: it also receives work at each hit and gets heat from the hot iron (có, búa cũng nhận công khi va chạm và nhận nhiệt từ miếng sắt)."],
+        ["Textbook question (p. 14): how does the internal energy change when ice melts, and when water vapour condenses, at constant temperature?", "Câu hỏi SGK (tr.14): nội năng thay đổi thế nào khi nước đá tan, khi hơi nước ngưng tụ ở nhiệt độ không đổi?", "Melting: U increases (the ice takes in heat, potential energy of interaction rises). Condensing: U decreases (the vapour gives out heat) (nóng chảy: U tăng; ngưng tụ: U giảm)."]
       ],
       lenh: [["Explain it to your partner in English, if you can.", "Giải thích cho bạn bên cạnh bằng tiếng Anh nếu được."]],
       tu: [["hammer", "/ˈhæmə(r)/", "búa"], ["anvil", "/ˈænvɪl/", "cái đe"], ["iron", "/ˈaɪən/", "sắt"], ["blacksmith", "/ˈblæksmɪθ/", "thợ rèn"]],
-      meo: "Theo PowerPoint KGV, slide “Vận dụng” (búa đập miếng sắt) và PowerPoint PPTVL 12 (slide mở đầu về Joule – năm sinh, năm mất đúng: 1818–1889)."
+      meo: "Theo PowerPoint KGV, slide “Vận dụng” (búa đập miếng sắt – ví dụ của PowerPoint, không phải câu SGK KNTT); câu hỏi GV thứ 3 là câu hỏi 1 SGK KNTT tr.14 (nối với Bài 1) và PowerPoint PPTVL 12 (slide mở đầu về Joule – năm sinh, năm mất đúng: 1818–1889)."
     },
 
-    /* ===== 23. Củng cố: ghép thẻ ===== */
+    /* ===== 24. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -818,7 +1006,7 @@ window.BAI_GIANG = {
       meo: "Trò chơi củng cố theo kết cấu bài. Mỗi đội cử 1 bạn lên ghép, đội ghép nhanh nhất được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 24. Tổng kết ===== */
+    /* ===== 25. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -844,7 +1032,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, slide “Tổng kết” (sơ đồ nội năng – định luật I). Gọi lại câu trả lời của các nhóm ở slide khởi động để so sánh."
     },
 
-    /* ===== 25. Nhiệm vụ về nhà ===== */
+    /* ===== 26. Nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

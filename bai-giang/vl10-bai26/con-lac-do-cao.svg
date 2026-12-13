@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Độ cao của quả nặng con lắc: h = l(1 − cos α) (tự vẽ, minh hoạ cho Ví dụ 3; l = 0,8 m vẽ 240 px, α = 60°) -->
+  <rect width="560" height="380" fill="#ffffff"/>
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+  </defs>
+  <text x="280" y="28" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">Height of the bob: h = l(1 − cos α)</text>
+  <rect x="140" y="40" width="120" height="10" fill="#94a3b8"/>
+  <circle cx="200" cy="50" r="4" fill="#14263a"/>
+  <line x1="200" y1="50" x2="200" y2="290" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <path d="M407.8,170 A240,240 0 0 1 200,290" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="200" y1="50" x2="407.8" y2="170" stroke="#14263a" stroke-width="2.5"/>
+  <path d="M200,100 A50,50 0 0 0 243.3,75" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="222" y="120" font-size="18" font-weight="700" fill="#1d4ed8">α</text>
+  <text x="318" y="98" font-size="18" font-weight="700" fill="#14263a">l</text>
+  <line x1="200" y1="170" x2="420" y2="170" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="60" y1="290" x2="500" y2="290" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <circle cx="407.8" cy="170" r="13" fill="#1d4ed8"/>
+  <circle cx="200" cy="290" r="13" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="430" y="166" font-size="18" font-weight="700" fill="#14263a">A (v = 0)</text>
+  <text x="182" y="320" text-anchor="end" font-size="18" font-weight="700" fill="#14263a">O</text>
+  <line x1="216" y1="290" x2="290" y2="290" stroke="#0b7a75" stroke-width="4" marker-end="url(#g)"/>
+  <text x="262" y="314" font-size="17" font-weight="700" fill="#0b7a75">v</text>
+  <text x="190" y="116" text-anchor="end" font-size="16" fill="#475569">l·cos α</text>
+  <line x1="470" y1="174" x2="470" y2="286" stroke="#b45309" stroke-width="2.5" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="480" y="236" font-size="18" font-weight="700" fill="#b45309">h</text>
+  <text x="280" y="346" text-anchor="middle" font-size="17" fill="#14263a">l = 0.8 m, α = 60° → h = 0.8 × (1 − 0.5) = 0.4 m</text>
+  <text x="280" y="370" text-anchor="middle" font-size="14" fill="#475569">Mốc thế năng tại O (vị trí thấp nhất) · reference level at O</text>
+</svg>

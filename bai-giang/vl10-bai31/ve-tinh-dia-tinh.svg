@@ -14,7 +14,7 @@
   <rect x="186" y="79" width="26" height="12" fill="#1d4ed8"/>
   <rect x="248" y="79" width="26" height="12" fill="#1d4ed8"/>
   <line x1="180" y1="85" x2="95" y2="85" stroke="#b45309" stroke-width="4" marker-end="url(#a)"/>
-  <text x="60" y="68" font-size="17" font-weight="700" fill="#b45309">v⃗ (tangent)</text>
+  <text x="60" y="68" font-size="17" font-weight="700" fill="#b45309">v (tangent)</text>
   <text x="470" y="100" font-size="18" fill="#14263a">Orbits above the equator,</text>
   <text x="470" y="126" font-size="18" fill="#14263a">same direction as the Earth spins</text>
   <text x="470" y="175" font-size="18" fill="#14263a">T ≈ 24 h (one turn a day)</text>

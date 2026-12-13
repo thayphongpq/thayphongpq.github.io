@@ -7,7 +7,7 @@
    - PowerPoint bộ PPTVL 12 (thư mục "PPTVL 12"): bài này được tách thành HAI tệp – "Bài 1 CẤU TRÚC CỦA CHẤT.pptx"
      (lực tương tác phân tử, bảng so sánh ba thể, phần mở rộng mol – số Avogadro, câu hỏi trắc nghiệm) và
      "BÀI 2 SỰ CHUYỂN THỂ.pptx" (chất rắn kết tinh – vô định hình, bay hơi – sôi và các yếu tố ảnh hưởng, ứng dụng, 10 câu trắc nghiệm).
-   - Trang bài học bai/vl12-b01-cau-truc-chat.json (tên tiếng Anh, thuật ngữ); hình dùng lại: ../bai/hinh/vl12-b01-chuyen-the.svg.
+   - Trang bài học bai/vl12-b01-cau-truc-chat.json (tên tiếng Anh, thuật ngữ); sơ đồ chuyển thể vẽ lại thành vl12-bai01/chuyen-the.svg (bản cũ ../bai/hinh/vl12-b01-chuyen-the.svg bị chồng chữ).
    Công cụ đọc PowerPoint chỉ trả chữ: hình SGK (1.1–1.7) được vẽ lại thành sơ đồ SVG trong thư mục vl12-bai01/.
    ĐÃ BỎ / ĐÃ SỬA so với PowerPoint (thầy xem lại):
    - Bộ PPTVL 12 có công thức Q = λm, Q = Lm: thuộc Bài 5, Bài 6 → không đưa vào bài này.
@@ -22,11 +22,116 @@
    - Trò chơi Domino của KGV được chuyển thành các câu đúng/sai và ghi nhớ (không có khung trò chơi Domino trong bộ dựng slide).
    QUY ƯỚC DỮ LIỆU (như mẫu tin10-bai12.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân (6,02), tiếng Anh dùng dấu chấm (6.02). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (6,02), tiếng Anh dùng dấu chấm (6.02).
+   Rà soát 13/12/2026: đã tính lại mọi phép tính (150 lần; 6,69·10²²; 6,69·10²⁴; 3,32·10⁻²⁴ g; 1,20·10²⁴; 2,09·10²⁵) – đúng;
+   vẽ lại sơ đồ chuyển thể (Hình 1.4) vì bản dùng chung bị chồng nhãn “Ngưng tụ”, “Thăng hoa” lên mũi tên Đông đặc;
+   bỏ ví dụ sô-cô-la ở bảng chất rắn vô định hình (không chính xác), đổi câu hỏi GV sang thuỷ tinh, nhựa đường;
+   thêm slide 11 thí nghiệm (PhET “States of Matter: Basics” + video YouTube 2Lthk5K3z7A “Observing Brownian Motion with a Smoke Cell”);
+   đánh số lại slide 12–29 và các chỗ nhắc “slide N”; bổ sung đáp án mẫu câu hỏi GV ở trò chơi; thêm khbd (kế hoạch bài dạy).
+   Thầy xem lại: video buồng khói là chuyển động Brown trong chất khí (SGK dùng hạt phấn hoa trong nước). */
 window.BAI_GIANG = {
   ma: "vl12-bai01",
   tomTat: "../#/bai/bai-1-cau-truc-cua-chat-su-chuyen-the",
   tieuDe: { vi: "Bài 1. Cấu trúc của chất. Sự chuyển thể", en: "Lesson 1. The structure of matter. Changes of state" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai01.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 1 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
+        { vi: "Phiếu học tập: bảng 5 cột so sánh cấu trúc chất rắn, lỏng, khí (slide 9) để trống cho các nhóm điền.", en: "Worksheet: a blank 5-column table comparing solids, liquids and gases (slide 9) for the groups." },
+        { vi: "Cốc nước đá; bơm tiêm nhựa không kim (bịt đầu để nén khí); lọ nhỏ nước hoặc cồn để nhỏ lên mu bàn tay.", en: "A glass of ice; a plastic syringe without a needle (block the end to compress air); a dropper with water or alcohol." },
+        { vi: "Thẻ ✔ Đúng / ✘ Sai cho mỗi học sinh (slide 23); bảng điểm 4 đội cho trò chơi.", en: "TRUE / FALSE cards for every student (slide 23); a score board for 4 teams." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "Ôn kiến thức KHTN về nguyên tử, phân tử và áp suất (Vật lí 10); mỗi nhóm một điện thoại hoặc máy tính có mạng (nếu có) để tìm và dùng mô phỏng.", en: "Review atoms, molecules and pressure; one phone or computer with Internet per group (if possible) to find and use a simulation." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Tạo hứng thú; nêu vấn đề “vì sao cùng một chất (nước) có thể ở các thể khác nhau”; làm quen từ matter, molecule, state.", en: "Get interested; raise the question of why one substance (water) can exist in different states; meet the words matter, molecule, state." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; quan sát ba thể của nước; trò chơi ô chữ 6 hàng, từ khoá MATTER.", en: "Objectives, digital skills and AI; the three states of water; a 6-row crossword with the keyword MATTER." },
+        sanPham: { vi: "Dự đoán của các nhóm (ghi lên bảng); từ khoá MATTER; học sinh biết “khói” trắng trên nồi nước sôi là các giọt nước nhỏ.", en: "Each group's guess on the board; the keyword MATTER; students know the white cloud above boiling water is tiny drops." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu chương I và mục tiêu bài (slide 1–3, 4 phút). Chiếu slide 4, hỏi: “Why can the same substance (water) exist in different states?” – giao nhóm 4–5 bạn thảo luận 1 phút. Slide 5: chia 4 đội chơi ô chữ (tiếng Anh 2 điểm, tiếng Việt 1 điểm).",
+          thucHien: "Nhóm thảo luận, ghi dự đoán; các đội chọn hàng, nghe gợi ý tiếng Anh, trả lời và đánh vần từ trong 15 giây.",
+          baoCao: "Đại diện nhóm ghi dự đoán lên góc bảng; đội trả lời đúng đánh vần từ; đội đoán được từ khoá MATTER được thưởng điểm.",
+          ketLuan: "GV chốt từ khoá MATTER (chất), giữ lại các dự đoán trên bảng để đối chiếu cuối bài; dẫn vào mục I: “Chất được cấu tạo thế nào?”."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Mô hình động học phân tử về cấu tạo chất", en: "I. The kinetic molecular model of matter" }, slide: [6, 8], tiet: 1,
+        mucTieu: { vi: "Nêu được ba nội dung của mô hình động học phân tử; giải thích thí nghiệm Brown; nêu được đặc điểm lực hút, lực đẩy giữa các phân tử.", en: "State the three ideas of the kinetic molecular model; explain Brown's experiment; describe attraction and repulsion between molecules." },
+        noiDung: { vi: "Hoạt động SGK tr.6 câu 1–3: quan điểm liên tục – gián đoạn; ba nội dung của mô hình; chuyển động Brown; lực liên kết phân tử (hai giọt nước, nén khí trong xilanh).", en: "Textbook p.6 questions 1–3: continuous or discrete; the three ideas; Brownian motion; intermolecular forces (two water drops, a syringe)." },
+        sanPham: { vi: "Câu trả lời câu 1–3 SGK tr.6; giải thích a, b thí nghiệm Brown; ví dụ về lực hút, lực đẩy; đáp án các câu hỏi nhanh (A, C).", en: "Answers to questions 1–3 on p.6; explanations a and b of Brown's experiment; examples of attraction and repulsion; quick-question answers (A, C)." },
+        toChuc: {
+          chuyenGiao: "GV giao cặp đôi đọc SGK tr.6 và trả lời câu 1 (slide 6, 3 phút); chiếu sơ đồ Brown, giao câu a, b (slide 7, 4 phút); cho học sinh bịt đầu bơm tiêm và nén khí, nêu ví dụ hai giọt nước (slide 8, 3 phút). Câu lệnh: “Work in pairs. Read page 6 and answer question 1.”",
+          thucHien: "Học sinh đọc SGK, thảo luận cặp; quan sát sơ đồ, mô tả quỹ đạo hạt phấn hoa; thử nén khí trong bơm tiêm, cảm nhận lực cản.",
+          baoCao: "Một số cặp trả lời (khuyến khích câu tiếng Anh ngắn: “Matter is made of molecules.”); cả lớp chọn đáp án câu hỏi nhanh trên slide.",
+          ketLuan: "GV chốt ba nội dung của mô hình động học phân tử; nhấn mạnh: thí nghiệm Brown chứng tỏ gián tiếp phân tử chuyển động hỗn loạn, không ngừng; khoảng cách nhỏ – lực đẩy mạnh hơn, khoảng cách lớn – lực hút mạnh hơn. Học sinh ghi vở."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Cấu trúc của chất rắn, chất lỏng, chất khí; thí nghiệm kiểm chứng", en: "II. The structure of solids, liquids and gases; experiment corner" }, slide: [9, 13], tiet: 1,
+        mucTieu: { vi: "Dùng mô hình động học phân tử nêu sơ lược cấu trúc chất rắn, lỏng, khí; giải thích đặc điểm hình dạng, thể tích, tính nén được; dùng phần mềm mô phỏng để hình dung (5.2.NC1b).", en: "Use the kinetic molecular model to describe solids, liquids and gases; explain shape, volume and compressibility; use a simulation to picture the model (5.2.NC1b)." },
+        noiDung: { vi: "Hoạt động 1, 2 SGK tr.7 (bảng 5 cột, Hình 1.3); mô phỏng PhET “States of Matter: Basics” và video chuyển động Brown trong buồng khói; ví dụ bình oxygen 40 lít; (mở rộng) mol, số Avogadro.", en: "Textbook p.7 activities 1 and 2 (5-column table, Figure 1.3); the PhET simulation and the smoke-cell video; the 40-litre oxygen cylinder; (extension) the mole and the Avogadro constant." },
+        sanPham: { vi: "Phiếu học tập bảng 5 cột hoàn chỉnh; dự đoán và kết quả quan sát mô phỏng, video; lời giải “thể tích giảm 150 lần”; (nếu dạy) N = 1,20·10²⁴ phân tử trong 36 g nước.", en: "The completed 5-column table; predictions and observations; the answer “150 times smaller”; (if taught) N = 1.20 × 10²⁴ molecules in 36 g of water." },
+        toChuc: {
+          chuyenGiao: "GV phát phiếu bảng trống, giao nhóm 4–5 bạn hoàn thành trong 4 phút dựa vào Hình 1.3 (slide 9); giao câu a, b, c Hoạt động 2 (slide 10); slide 11: yêu cầu ghi dự đoán trước khi chạy mô phỏng và xem video (6 phút); slide 12: học sinh tự tính 6 m³ : 40 L. Slide 13 (mở rộng) chỉ dạy nếu còn thời gian.",
+          thucHien: "Nhóm điền bảng; quan sát mô phỏng (bấm Solid – Liquid – Gas, kéo cần Heat/Cool) và video hạt khói; cá nhân tính bằng máy tính cầm tay.",
+          baoCao: "Một nhóm trình bày bảng, các nhóm khác nhận xét bổ sung; học sinh so sánh dự đoán với mô phỏng, giải thích vì sao hạt khói chuyển động hỗn loạn; một học sinh lên bảng trình bày ví dụ bình oxygen.",
+          ketLuan: "GV chiếu bảng đáp án, chốt: khoảng cách giữa các phân tử càng lớn thì lực liên kết càng yếu; rắn – dao động quanh vị trí cố định, lỏng – vị trí cân bằng di chuyển được, khí – hỗn loạn. Phần mol, số Avogadro giao tự học nếu thiếu giờ."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Sự chuyển thể (hoá hơi, sôi, nóng chảy)", en: "III. Changes of state: vaporization, boiling, melting" }, slide: [14, 19], tiet: 2,
+        mucTieu: { vi: "Nêu được sáu hình thức chuyển thể; giải thích sơ lược sự bay hơi, sự sôi, sự nóng chảy bằng mô hình động học phân tử; phân biệt chất rắn kết tinh và vô định hình.", en: "Name the six changes of state; explain evaporation, boiling and melting with the kinetic molecular model; tell crystalline from amorphous solids." },
+        noiDung: { vi: "Hình 1.4; bảng so sánh bay hơi – sôi; bay hơi làm lạnh; đồ thị đun sôi nước (Hình 1.5, Hoạt động 1, 2 tr.8); đồ thị nóng chảy (Hình 1.7, Hoạt động 1, 2 tr.9); bảng chất rắn kết tinh – vô định hình.", en: "Figure 1.4; evaporation vs boiling; evaporation cools; the boiling graph (Figure 1.5, p.8); the melting graph (Figure 1.7, p.9); crystalline vs amorphous solids." },
+        sanPham: { vi: "Bảng 6 quá trình trong vở; bảng so sánh bay hơi – sôi; mô tả các đoạn AB, BC, CD; đáp án câu hỏi nhanh (thăng hoa; D; không thay đổi; muối ăn, thạch anh, kim cương).", en: "The six processes in notebooks; the evaporation–boiling table; descriptions of AB, BC, CD; quick-question answers (sublimation; D; does not change; salt, quartz, diamond)." },
+        toChuc: {
+          chuyenGiao: "GV chiếu Hình 1.4, giao học sinh đọc to sáu quá trình và phân loại nhận nhiệt / toả nhiệt (slide 14); giao cặp đôi so sánh bay hơi – sôi (slide 15); cho học sinh nhỏ nước lên mu bàn tay rồi thổi (slide 16); giao nhóm mô tả đồ thị đun sôi và đồ thị nóng chảy (slide 17–18); giao xếp các vật thành hai nhóm kết tinh / vô định hình (slide 19). Câu lệnh: “Describe the graph in two sentences.”",
+          thucHien: "Học sinh đọc SGK tr.8–9, thảo luận cặp/nhóm, làm thí nghiệm nhanh trên mu bàn tay, mô tả đồ thị bằng tiếng Việt và câu tiếng Anh ngắn.",
+          baoCao: "Đại diện cặp/nhóm trình bày; lớp chọn đáp án câu hỏi nhanh; GV gọi học sinh gọi tên từng đoạn đồ thị (AB, BC, CD).",
+          ketLuan: "GV chốt: bay hơi ở mặt thoáng, mọi nhiệt độ; sôi cả trong lòng chất lỏng, ở nhiệt độ sôi; khi đang sôi hoặc chất rắn kết tinh đang nóng chảy nhiệt độ không đổi vì năng lượng nhận được dùng để thắng lực liên kết; chất rắn vô định hình không có nhiệt độ nóng chảy xác định."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: tìm, dùng và đánh giá mô phỏng phân tử", en: "Digital skills and AI" }, slide: [20, 21], tiet: 2,
+        mucTieu: { vi: "Tìm kiếm, lọc mô phỏng đáng tin cậy (1.1.NC1b); dùng phần mềm mô phỏng (5.2.NC1b); trình bày cách mô phỏng dùng vị trí, vận tốc phân tử và đánh giá hình ảnh so với mô hình (NLc); mô tả cấu trúc hệ thống mô phỏng (NLd).", en: "Search for and filter reliable simulations; use one; explain how it uses positions and velocities and judge it against the model; describe a simulation system." },
+        noiDung: { vi: "Ba bước: tìm bằng từ khoá tiếng Anh – dùng mô phỏng (đun nóng chất rắn đến thể khí) – đánh giá mô hình; sơ đồ đầu vào → thuật toán → đầu ra; câu hỏi đánh giá câu trả lời của chatbot AI.", en: "Three steps: search with English keywords, use the simulation, judge the model; input → algorithm → output; judging a chatbot answer." },
+        sanPham: { vi: "Danh sách nguồn tìm được (ghi tác giả); ảnh chụp màn hình ba thể; một điểm mô phỏng chưa giống thực tế; kể tên ba phần của hệ thống; đáp án B (chatbot sai).", en: "A list of sources with authors; screenshots of the three states; one way the simulation differs from reality; the three parts of the system; answer B (the chatbot is wrong)." },
+        toChuc: {
+          chuyenGiao: "GV giao cặp đôi: một bạn tìm, một bạn ghi nguồn (slide 20, 4 phút); chiếu sơ đồ hệ thống mô phỏng, hỏi “Who should check the output of an AI tool?” (slide 21, 3 phút). Lớp không có mạng: đóng vai “phân tử” hoặc dùng sơ đồ trong bài.",
+          thucHien: "Học sinh tìm trên điện thoại/máy tính, dùng thẻ “Phase Changes” của PhET đun nóng nước đá đến thể khí; ghi nhận xét; trả lời câu hỏi về chatbot.",
+          baoCao: "Hai cặp báo cáo nguồn tìm được và lí do tin cậy; cả lớp chọn đáp án câu hỏi chatbot; một học sinh kể ba phần của hệ thống.",
+          ketLuan: "GV phân biệt: mô phỏng động lực học phân tử là thuật toán vật lí; AI học từ dữ liệu để dự báo nhanh; kết quả của AI luôn phải kiểm chứng bằng kiến thức vật lí và nguồn tin cậy. Nếu thiếu giờ, giao bước 1–2 về nhà."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [22, 24], tiet: 2,
+        mucTieu: { vi: "Củng cố kiến thức về cấu trúc chất và sự chuyển thể qua câu hỏi trắc nghiệm, đúng/sai và trò chơi; luyện từ vựng tiếng Anh.", en: "Practise the structure of matter and changes of state with multiple-choice, true/false questions and a game; practise English words." },
+        noiDung: { vi: "Ba câu trắc nghiệm nhiều lựa chọn; tám câu đúng/sai (có câu bình oxygen); trò chơi hộp quà bí mật.", en: "Three multiple-choice questions; eight true/false statements (including the oxygen cylinder); the mystery-box game." },
+        sanPham: { vi: "Đáp án D, A, C; kết quả thẻ đúng/sai và câu sửa lại cho đúng; điểm của các đội.", en: "Answers D, A, C; true/false results with corrected statements; team scores." },
+        toChuc: {
+          chuyenGiao: "GV chiếu từng câu trắc nghiệm, mỗi câu 1 phút, học sinh giơ ngón tay chọn đáp án (slide 22); đọc từng câu đúng/sai, 15 giây mỗi câu (slide 23); tổ chức trò chơi hộp quà theo 4 đội (slide 24).",
+          thucHien: "Học sinh làm cá nhân, giơ đáp án; các đội chọn hộp, thảo luận 10 giây và cử người trả lời.",
+          baoCao: "Học sinh giơ đáp án đồng loạt; học sinh sửa câu sai thành câu đúng; đội trả lời bằng tiếng Anh được 2 điểm.",
+          ketLuan: "GV sửa lỗi thường gặp: nhầm ngưng tụ với đông đặc, nhầm bay hơi với sôi, nghĩ rằng nén mạnh là hoá lỏng được oxygen ở nhiệt độ phòng; công bố đội thắng."
+        } },
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [25, 25], tiet: 2,
+        mucTieu: { vi: "Giải thích vai trò của sự chuyển thể trong đời sống và sản xuất (nhiệm vụ “Em có thể” SGK tr.9).", en: "Explain the role of changes of state in life and industry (the “You can” task, p.9)." },
+        noiDung: { vi: "Vòng tuần hoàn của nước, đúc kim loại – ép nhựa, làm muối, chum vại giữ nước mát.", en: "The water cycle, metal casting and plastic moulding, making salt, clay jars." },
+        sanPham: { vi: "Bài trình bày 1 phút của nhóm, giải thích bằng mô hình động học phân tử.", en: "Each group's one-minute talk using the kinetic molecular model." },
+        toChuc: {
+          chuyenGiao: "GV giao mỗi nhóm chọn một ví dụ trong bảng, giải thích bằng mô hình phân tử và trình bày 1 phút. Câu lệnh: “Present your example in one minute.”",
+          thucHien: "Nhóm thảo luận 1 phút, phân công người trình bày.",
+          baoCao: "Hai nhóm trình bày; nhóm khác đặt câu hỏi.",
+          ketLuan: "GV nhận xét, chốt vai trò của sự chuyển thể; phần trình bày đầy đủ giao về nhà cùng sơ đồ tư duy."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [26, 29], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức và từ vựng; trả lời câu hỏi khởi động; giao sản phẩm số (3.1.NC1b).", en: "Sum up knowledge and vocabulary; answer the warm-up question; give the digital product task (3.1.NC1b)." },
+        noiDung: { vi: "Trò chơi ghép thẻ Anh – Việt; phần Em đã học; nhiệm vụ về nhà (sơ đồ tư duy về sự chuyển thể, ghi nguồn, ghi rõ phần AI hỗ trợ).", en: "Match the cards; What we have learnt; homework (a mind map about changes of state, with sources and AI use stated)." },
+        sanPham: { vi: "Kết quả ghép thẻ; câu trả lời cho câu hỏi khởi động; học sinh ghi nhiệm vụ về nhà và tiêu chí chấm sơ đồ tư duy.", en: "Matching results; the answer to the warm-up question; homework and mind-map criteria written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi ghép thẻ (slide 26, mỗi đội cử 1 bạn); chiếu phần tổng kết, gọi lại dự đoán khởi động (slide 27); giao nhiệm vụ về nhà (slide 28).",
+          thucHien: "Học sinh ghép thẻ, đọc to từ tiếng Anh; so sánh dự đoán đầu giờ với kiến thức vừa học.",
+          baoCao: "Đội ghép nhanh, đúng được cộng điểm; 1–2 học sinh trả lời câu hỏi “vì sao nước có ba thể”.",
+          ketLuan: "GV tổng kết bài, nêu tiêu chí chấm sơ đồ tư duy (đủ 6 quá trình 4 điểm, giải thích 3 điểm, ví dụ 2 điểm, ghi nguồn 1 điểm); dặn chuẩn bị Bài 2; chào lớp (slide 29)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -48,7 +153,7 @@ window.BAI_GIANG = {
         ["Work in the same groups of four or five today.", "Hôm nay các em làm việc theo nhóm 4–5 bạn như cũ."]
       ],
       tu: [["thermal physics", "/ˈθɜːml ˈfɪzɪks/", "vật lí nhiệt"], ["matter", "/ˈmætə(r)/", "chất, vật chất"], ["change of state", "/tʃeɪndʒ əv steɪt/", "sự chuyển thể"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 1, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Mô hình động học phân tử, II. Cấu trúc chất rắn, lỏng, khí (slide 4–12). Tiết 2: III. Sự chuyển thể, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 13–27). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, trò chơi) và PPTVL 12 (bảng so sánh, chất rắn kết tinh – vô định hình, câu hỏi trắc nghiệm)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 1, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Mô hình động học phân tử, II. Cấu trúc chất rắn, lỏng, khí (slide 4–13, gồm slide thí nghiệm 11). Tiết 2: III. Sự chuyển thể, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 14–28). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, trò chơi) và PPTVL 12 (bảng so sánh, chất rắn kết tinh – vô định hình, câu hỏi trắc nghiệm)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -101,7 +206,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Can a computer show us a real molecule?", "Máy tính có cho ta thấy phân tử thật không?", "No. It shows a model; we must check it (không, đó là mô hình, cần kiểm chứng)."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["digital competence", "/ˈdɪdʒɪtl ˈkɒmpɪtəns/", "năng lực số"], ["mind map", "/ˈmaɪnd mæp/", "sơ đồ tư duy"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 19–20 và nhiệm vụ về nhà (slide 27)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 11 (mô phỏng), 20–21 và nhiệm vụ về nhà (slide 28)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -156,7 +261,7 @@ window.BAI_GIANG = {
         ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."],
         ["The keyword is the topic of today's lesson.", "Từ khoá chính là chủ đề của bài hôm nay."]
       ],
-      hoiGV: [["Which row do you choose?", "Đội em chọn hàng số mấy?", ""], ["What do you think the keyword is?", "Em đoán từ khoá là gì?", "MATTER (chất, vật chất)."]],
+      hoiGV: [["Which row do you choose?", "Đội em chọn hàng số mấy?", "Any row, e.g. “Row two, please.” → WATER (bất kì hàng nào, nói bằng tiếng Anh)."], ["What do you think the keyword is?", "Em đoán từ khoá là gì?", "MATTER (chất, vật chất)."]],
       lenh: [["Team one, choose a row.", "Đội một chọn hàng."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]],
       tu: [["keyword", "/ˈkiːwɜːd/", "từ khoá"], ["atom", "/ˈætəm/", "nguyên tử"], ["pressure", "/ˈpreʃə(r)/", "áp suất"]],
       meo: "Phần thêm (không có trong PowerPoint), có thể bỏ qua nếu thiếu thời gian. Ôn kiến thức KHTN và Vật lí 10 (áp suất p = F/S)."
@@ -348,7 +453,63 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, Hoạt động 2 (SGK tr.7) câu a, b, c và slide “Ghi nhớ” (hai đặc điểm của phân tử). Câu trắc nghiệm lấy từ PowerPoint PPTVL 12 (câu 5)."
     },
 
-    /* ===== 11. Ví dụ: bình oxygen ===== */
+    /* ===== 11. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Quan sát mô hình phân tử ở ba thể và chuyển động Brown thật", en: "Watch molecules in three states and real Brownian motion" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Các thể của chất (PhET: States of Matter: Basics)", en: "States of Matter: Basics (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí", dai: "~3 phút",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “States of Matter: Basics”",
+              ds: [
+                { vi: "Chọn thẻ “States”, chọn nước (Water); bấm lần lượt Solid → Liquid → Gas.", en: "Open the “States” screen and choose Water; click Solid → Liquid → Gas." },
+                { vi: "Dự đoán trước: ở thể nào phân tử xa nhau nhất, chuyển động mạnh nhất?", en: "Predict first: in which state are the molecules furthest apart and moving fastest?" },
+                { vi: "Quan sát khoảng cách, độ trật tự, cách chuyển động; kéo cần Heat/Cool và xem nhiệt kế.", en: "Watch the distance, the order and the motion; move the Heat/Cool lever and read the thermometer." },
+                { vi: "Kết luận: so sánh với bảng ở slide 9 (rắn: dao động tại chỗ; lỏng: vị trí di chuyển; khí: hỗn loạn, xa nhau).", en: "Conclude: compare with the table on slide 9 (solid: vibrate in place; liquid: positions move; gas: random, far apart)." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Chuyển động Brown của hạt khói trong không khí (buồng khói)", en: "Brownian motion of smoke particles in a smoke cell" },
+              yt: "2Lthk5K3z7A",
+              nguon: "YouTube – kênh Physics with Simon Poliakoff, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Observing Brownian Motion with a Smoke Cell”, tác giả Physics with Simon Poliakoff",
+              ds: [
+                { vi: "Các chấm sáng là hạt khói (ánh sáng tán xạ qua kính hiển vi), không phải phân tử không khí.", en: "The bright dots are smoke particles seen through a microscope, not air molecules." },
+                { vi: "Hỏi trước khi xem: hạt khói sẽ đứng yên, rơi thẳng xuống hay chuyển động hỗn loạn? Vì sao?", en: "Ask before watching: will the smoke particles stay still, fall straight down or move randomly? Why?" },
+                { vi: "Kết luận: phân tử không khí (không nhìn thấy) va chạm không đều vào hạt khói → giống thí nghiệm Brown với hạt phấn hoa (slide 7).", en: "Conclude: invisible air molecules hit the smoke particles unevenly, just like Brown's pollen grains (slide 7)." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's check our model with a simulation and a real experiment.", "Cùng kiểm chứng mô hình bằng một mô phỏng và một thí nghiệm thật."],
+        ["In the simulation, click solid, liquid and gas. Watch how far apart the molecules are and how they move.", "Trong mô phỏng, bấm rắn, lỏng, khí. Quan sát các phân tử cách nhau bao xa và chuyển động thế nào."],
+        ["Now heat the water. The molecules move faster, and the temperature goes up.", "Bây giờ đun nóng nước. Các phân tử chuyển động nhanh hơn và nhiệt độ tăng."],
+        ["In the video, the bright dots are smoke particles. Air molecules are too small to see, but they push the smoke particles around.", "Trong video, các chấm sáng là hạt khói. Phân tử không khí quá nhỏ để nhìn thấy, nhưng chúng đẩy hạt khói đi khắp nơi."]
+      ],
+      hoiGV: [
+        ["In the simulation, in which state do the molecules only vibrate in place?", "Trong mô phỏng, ở thể nào phân tử chỉ dao động tại chỗ?", "In the solid state (thể rắn)."],
+        ["What happens to the molecules when we heat the substance?", "Khi đun nóng chất, các phân tử thay đổi thế nào?", "They move faster, and the solid can melt or the liquid can boil (chuyển động nhanh hơn, có thể chuyển thể)."],
+        ["Why do the smoke particles move randomly?", "Vì sao hạt khói chuyển động hỗn loạn?", "Moving air molecules hit them unevenly from all sides (phân tử khí va chạm không đều từ mọi phía)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch the bright dots carefully.", "Quan sát kĩ các chấm sáng."]
+      ],
+      tu: [["smoke cell", "/ˈsməʊk sel/", "buồng khói"], ["smoke particle", "/sməʊk ˈpɑːtɪkl/", "hạt khói"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["thermometer", "/θəˈmɒmɪtə(r)/", "nhiệt kế"]],
+      meo: "Slide thêm (rà soát 13/12/2026) để kiểm chứng mô hình động học phân tử (Phụ lục I: dùng mô hình động học phân tử nêu cấu trúc ba thể; năng lực số 5.2.NC1b – phần mềm mô phỏng). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Video buồng khói là thí nghiệm chuyển động Brown trong chất khí (SGK Hình 1.1–1.2 là hạt phấn hoa trong nước) – cùng bản chất. Không có mạng: dùng sơ đồ slide 7 và slide 9. Thẻ “Phase Changes” của cùng mô phỏng dùng lại ở slide 20.",
+      them: true
+    },
+
+    /* ===== 12. Ví dụ: bình oxygen ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 1 · II. Ví dụ thực tế", en: "Period 1 · II. Real-life example" },
@@ -425,7 +586,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm theo PowerPoint PPTVL 12 (mục III “Lượng chất, mol của chất – mở rộng” và các câu đúng/sai, trả lời ngắn). Không thuộc yêu cầu cần đạt Bài 1 trong Phụ lục I; đề luyện tập Bài 1 trên trang (de/vl12-bai01) có 2 câu trả lời ngắn dùng N_A nên có thể dạy nhanh hoặc giao tự học. Các số đã tính lại; tệp PPTVL ghi N_A bị lỗi chữ (“6,022.2023”). Không khí (22 % O₂, 78 % N₂ theo khối lượng), 1 kg: n = 220/32 + 780/28 ≈ 34,7 mol → N ≈ 2,09·10²⁵ phân tử."
     },
 
-    /* ===== 13. III. Sự chuyển thể ===== */
+    /* ===== 14. III. Sự chuyển thể ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · III. Sự chuyển thể", en: "Period 2 · III. Changes of state" },
@@ -433,7 +594,7 @@ window.BAI_GIANG = {
       khoi: [
         { cot: [
           [
-            { hinh: "../bai/hinh/vl12-b01-chuyen-the.svg", w: 560, h: 340,
+            { hinh: "vl12-bai01/chuyen-the.svg", w: 640, h: 400,
               alt: "Sơ đồ ba thể rắn, lỏng, khí với sáu mũi tên chuyển thể; mũi tên đỏ: nhận nhiệt, mũi tên xanh: toả nhiệt",
               chu: { vi: "Sơ đồ các hình thức chuyển thể (Hình 1.4 SGK).", en: "The changes of state (Figure 1.4 in the textbook)." } }
           ],
@@ -472,7 +633,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, mục III.1 và Hình 1.4; bộ PPTVL 12 có bảng các quá trình kèm điều kiện nhiệt độ (bảng đó ghi “Hoá hơi: nhiệt độ thấp hơn nhiệt độ sôi” – thực ra là sự bay hơi, nên không chép). Hình dùng lại từ trang bài học (bai/hinh)."
     },
 
-    /* ===== 14. Giải thích sự hoá hơi ===== */
+    /* ===== 15. Giải thích sự hoá hơi ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · III. Sự chuyển thể", en: "Period 2 · III. Changes of state" },
@@ -504,7 +665,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, mục III.2a (sự hoá hơi – hai hình thức) và PowerPoint PPTVL 12 (bảng so sánh bay hơi – sôi, các yếu tố ảnh hưởng, ứng dụng làm muối)."
     },
 
-    /* ===== 15. Bay hơi làm lạnh ===== */
+    /* ===== 16. Bay hơi làm lạnh ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 2 · III. Sự chuyển thể", en: "Period 2 · III. Changes of state" },
@@ -538,7 +699,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, “Câu hỏi (SGK tr.8)”; câu trắc nghiệm từ PowerPoint PPTVL 12 (câu 9 phần Sự chuyển thể). Thí nghiệm nhanh: nhỏ cồn hoặc nước lên mu bàn tay rồi thổi – học sinh tự cảm nhận."
     },
 
-    /* ===== 16. Sự sôi – đồ thị ===== */
+    /* ===== 17. Sự sôi – đồ thị ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · III. Sự chuyển thể", en: "Period 2 · III. Changes of state" },
@@ -567,7 +728,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, Hoạt động 1 và 2 (SGK tr.8). Lưu ý: KGV trả lời Hoạt động 2 là “CÓ” (năng lượng chuyển hoá thành động năng), nhưng thẻ Domino (10) của chính bộ KGV ghi “chuyển hoá thành thế năng tương tác”; slide theo cách giải thích thứ hai (nhiệt độ không đổi ⇒ động năng trung bình không đổi). Thầy đối chiếu SGV nếu cần. Nội năng (động năng + thế năng phân tử) sẽ học ở Bài 2."
     },
 
-    /* ===== 17. Nóng chảy chất rắn kết tinh ===== */
+    /* ===== 18. Nóng chảy chất rắn kết tinh ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · III. Sự chuyển thể", en: "Period 2 · III. Changes of state" },
@@ -602,7 +763,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, mục III.2b – Hoạt động 1, 2 (SGK tr.9); câu trắc nghiệm từ PowerPoint PPTVL 12 (câu 10, đã sửa câu dẫn “mềm ra và nóng chảy dần” cho đúng với chất rắn kết tinh). Kí hiệu t_c (nhiệt độ nóng chảy) theo PowerPoint KGV."
     },
 
-    /* ===== 18. Kết tinh và vô định hình ===== */
+    /* ===== 19. Kết tinh và vô định hình ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 2 · III. Sự chuyển thể", en: "Period 2 · III. Changes of state" },
@@ -613,7 +774,7 @@ window.BAI_GIANG = {
           hang: [
             [{ vi: "Cấu trúc", en: "Structure" }, { vi: "Có mạng tinh thể (sắp xếp tuần hoàn trong không gian)", en: "Has a crystal lattice (a regular, repeating pattern)" }, { vi: "Không có cấu trúc tinh thể", en: "No crystal structure" }],
             [{ vi: "Nhiệt độ nóng chảy", en: "Melting point" }, { vi: "Xác định", en: "Definite" }, { vi: "Không xác định: mềm dần rồi lỏng dần, nhiệt độ tăng liên tục", en: "Not definite: it softens slowly, and the temperature keeps rising" }],
-            [{ vi: "Ví dụ", en: "Examples" }, { vi: "Muối ăn, thạch anh, kim cương, kim loại, nước đá", en: "Salt, quartz, diamond, metals, ice" }, { vi: "Thuỷ tinh, nhựa đường, cao su, chất dẻo, sô-cô-la", en: "Glass, asphalt, rubber, plastics, chocolate" }]
+            [{ vi: "Ví dụ", en: "Examples" }, { vi: "Muối ăn, thạch anh, kim cương, kim loại, nước đá", en: "Salt, quartz, diamond, metals, ice" }, { vi: "Thuỷ tinh, nhựa đường, cao su, nhiều loại chất dẻo (nhựa)", en: "Glass, asphalt, rubber, many plastics" }]
           ]
         } },
         { hoi: {
@@ -626,15 +787,18 @@ window.BAI_GIANG = {
       giang: [
         ["There are two kinds of solids: crystalline and amorphous.", "Có hai loại chất rắn: kết tinh và vô định hình."],
         ["A crystalline solid, like salt or ice, melts at a definite temperature.", "Chất rắn kết tinh như muối, nước đá nóng chảy ở một nhiệt độ xác định."],
-        ["An amorphous solid, like glass or chocolate, gets softer and softer. It has no definite melting point.", "Chất rắn vô định hình như thuỷ tinh, sô-cô-la mềm dần. Nó không có nhiệt độ nóng chảy xác định."]
+        ["An amorphous solid, like glass or asphalt, gets softer and softer when heated. It has no definite melting point.", "Chất rắn vô định hình như thuỷ tinh, nhựa đường mềm dần khi bị đun nóng. Nó không có nhiệt độ nóng chảy xác định."]
       ],
-      hoiGV: [["Is chocolate crystalline or amorphous? How do you know?", "Sô-cô-la là chất kết tinh hay vô định hình? Vì sao em biết?", "It softens slowly when warm, so we treat it as amorphous (mềm dần khi nóng)."]],
+      hoiGV: [
+        ["Is glass crystalline or amorphous? How do you know?", "Thuỷ tinh là chất kết tinh hay vô định hình? Vì sao em biết?", "Amorphous: when heated it softens slowly, so glassblowers can shape it; it has no definite melting point (vô định hình: mềm dần khi nung, thợ thổi thuỷ tinh tạo hình được)."],
+        ["Why does asphalt on the road get soft on a very hot day?", "Vì sao ngày nắng gắt nhựa đường mềm ra?", "It is amorphous: it softens gradually as its temperature rises, with no definite melting point (vô định hình, mềm dần khi nhiệt độ tăng)."]
+      ],
       lenh: [["Sort these things into two groups.", "Xếp các vật sau thành hai nhóm."]],
       tu: [["amorphous", "/əˈmɔːfəs/", "vô định hình"], ["quartz", "/kwɔːts/", "thạch anh"], ["asphalt", "/ˈæsfælt/", "nhựa đường"], ["rubber", "/ˈrʌbə(r)/", "cao su"]],
-      meo: "Theo PowerPoint PPTVL 12 (mục “Sự nóng chảy của chất rắn kết tinh / vô định hình”, câu trắc nghiệm 2, 3, 5); KGV có video “chất rắn kết tinh và chất rắn vô định hình” → thay bằng bảng. Tệp PPTVL ghi nhầm “Ví dụ về chất rắn kết tinh: thuỷ tinh, nhựa đường…” – đã sửa thành vô định hình. Sô-cô-la thực tế có chứa bơ ca cao kết tinh; ở đây dùng theo ví dụ của PowerPoint ở mức “mềm dần khi nóng” – thầy có thể bỏ ví dụ này nếu muốn chặt chẽ."
+      meo: "Theo PowerPoint PPTVL 12 (mục “Sự nóng chảy của chất rắn kết tinh / vô định hình”, câu trắc nghiệm 2, 3, 5); KGV có video “chất rắn kết tinh và chất rắn vô định hình” → thay bằng bảng. Tệp PPTVL ghi nhầm “Ví dụ về chất rắn kết tinh: thuỷ tinh, nhựa đường…” – đã sửa thành vô định hình. Rà soát 13/12/2026: bỏ ví dụ sô-cô-la (PowerPoint xếp vào vô định hình, nhưng sô-cô-la chứa bơ ca cao kết tinh nên không chính xác); ghi “nhiều loại chất dẻo” vì có chất dẻo bán kết tinh (như PE)."
     },
 
-    /* ===== 19. Năng lực số: tìm kiếm & mô phỏng ===== */
+    /* ===== 20. Năng lực số: tìm kiếm & mô phỏng ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Năng lực số & AI", en: "Period 2 · Digital skills & AI" },
@@ -658,10 +822,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs: one searches, one writes down the sources.", "Làm theo cặp: một bạn tìm, một bạn ghi lại nguồn."], ["Take a screenshot of each state.", "Chụp màn hình mỗi thể."]],
       tu: [["keyword", "/ˈkiːwɜːd/", "từ khoá"], ["reliable", "/rɪˈlaɪəbl/", "đáng tin cậy"], ["source", "/sɔːs/", "nguồn"], ["screenshot", "/ˈskriːnʃɒt/", "ảnh chụp màn hình"]],
-      meo: "Hoạt động cho năng lực số 1.1.NC1b, 5.2.NC1b và NLc (Phụ lục I/III). Trang trình chiếu không nhúng liên kết ngoài – học sinh tự tìm theo từ khoá (đây chính là kĩ năng 1.1). Mô phỏng PhET là phần mềm tính theo định luật vật lí, không phải AI – nên nói rõ để học sinh phân biệt (xem slide sau). Nếu thiếu thời gian: làm bước 1–2 ở nhà, nộp ảnh chụp màn hình kèm nhận xét bước 3."
+      meo: "Hoạt động cho năng lực số 1.1.NC1b, 5.2.NC1b và NLc (Phụ lục I/III). Học sinh tự tìm theo từ khoá (đây chính là kĩ năng 1.1); nếu không tìm được, dùng mô phỏng PhET đã giới thiệu ở slide 11 (thẻ “Phase Changes” để đun nóng, làm lạnh). Mô phỏng PhET là phần mềm tính theo định luật vật lí, không phải AI – nên nói rõ để học sinh phân biệt (xem slide sau). Nếu thiếu thời gian: làm bước 1–2 ở nhà, nộp ảnh chụp màn hình kèm nhận xét bước 3."
     },
 
-    /* ===== 20. AI: cấu trúc hệ thống mô phỏng ===== */
+    /* ===== 21. AI: cấu trúc hệ thống mô phỏng ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 2 · Năng lực số & AI", en: "Period 2 · Digital skills & AI" },
@@ -700,7 +864,7 @@ window.BAI_GIANG = {
       meo: "Đáp ứng NLc, NLd (khung 3439) và mục tiêu tích hợp AI của Phụ lục I/III. Nói đúng mức: mô phỏng động lực học phân tử là thuật toán vật lí; AI (học máy) được dùng để học từ dữ liệu mô phỏng, dự báo nhanh trạng thái hoặc tạo hình ảnh. Câu hỏi về chatbot giúp học sinh tập đánh giá độ tin cậy của AI."
     },
 
-    /* ===== 21. Luyện tập: trắc nghiệm ===== */
+    /* ===== 22. Luyện tập: trắc nghiệm ===== */
     {
       phut: 3,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -735,7 +899,7 @@ window.BAI_GIANG = {
       meo: "Ba câu lấy từ PowerPoint PPTVL 12 (Bài 1: câu 2, câu 4; phần Sự chuyển thể: câu 8), sửa lỗi chính tả. Có thể dùng thêm đề luyện tập Bài 1 trên trang (nút “📝 Trắc nghiệm”)."
     },
 
-    /* ===== 22. Luyện tập: đúng/sai ===== */
+    /* ===== 23. Luyện tập: đúng/sai ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -771,7 +935,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, phần “Trắc nghiệm đúng sai” (câu 1 a–d, câu 2 về bình oxygen) và hai thẻ Domino. Đáp án đã kiểm tra lại: PowerPoint ghi “183oC” – thực tế nhiệt độ sôi của oxygen ở áp suất thường là khoảng −183 °C; ở nhiệt độ phòng oxygen không hoá lỏng được bằng cách chỉ nén (nhiệt độ tới hạn khoảng −118 °C). Thầy đối chiếu với đáp án gốc của bộ KGV nếu có."
     },
 
-    /* ===== 23. Luyện tập: hộp quà ===== */
+    /* ===== 24. Luyện tập: hộp quà ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -808,13 +972,13 @@ window.BAI_GIANG = {
         ["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."],
         ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
       ],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""], ["Can you explain your answer?", "Em giải thích được không?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "Any box, e.g. “Box three, please.” (bất kì hộp nào, nói bằng tiếng Anh)."], ["Can you explain your answer?", "Em giải thích được không?", "Explain with the kinetic molecular model: distance, forces and motion of molecules (giải thích bằng mô hình động học phân tử)."]],
       lenh: [["You have ten seconds to discuss with your team.", "Các em có mười giây để bàn với đội."], ["Who will answer for your team?", "Ai trả lời thay cho đội?"]],
       tu: [["molten", "/ˈməʊltən/", "nóng chảy (đang ở thể lỏng)"], ["weld", "/weld/", "hàn"], ["flame", "/fleɪm/", "ngọn lửa"]],
       meo: "Theo PowerPoint KGV, trò chơi “Về đích” (câu 2, 3, 5, 6, 7) và PowerPoint PPTVL 12 (câu 7 – thăng hoa). Đã bỏ câu “ở nhiệt độ hàng triệu độ chất tồn tại ở thể nào – plasma” vì SGK Bài 1 không dạy thể plasma; sửa phương án nhiễu khó hiểu (“Plasma”, “Gần mặt thoáng”). Câu nồi nấu thép: PowerPoint gốc gọi là chế tạo gang (thêm rơm – cacbon), giữ ý chính là nhiệt độ nóng chảy của nồi phải cao hơn."
     },
 
-    /* ===== 24. Vận dụng ===== */
+    /* ===== 25. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -875,7 +1039,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm. Mỗi đội cử 1 bạn lên ghép, đội ghép nhanh nhất được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 26. Tổng kết ===== */
+    /* ===== 27. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -902,7 +1066,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, slide “Em đã học” và kết quả trò chơi Domino. Gọi lại câu trả lời của các nhóm ở slide khởi động để so sánh."
     },
 
-    /* ===== 27. Nhiệm vụ về nhà ===== */
+    /* ===== 28. Nhiệm vụ về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },
@@ -911,7 +1075,7 @@ window.BAI_GIANG = {
         { ds: [
           { vi: "Ghi nhớ kiến thức đã học; làm bài tập trong sách bài tập và đề luyện tập Bài 1 trên trang.", en: "Review the lesson; do the exercises in the workbook and the Lesson 1 practice test on the website." },
           { vi: "**Sản phẩm số (3.1.NC1b):** làm một sơ đồ tư duy (bằng phần mềm/ứng dụng vẽ sơ đồ hoặc bài trình chiếu 3–5 trang) hệ thống hoá **sự chuyển thể**: 6 quá trình, nhận nhiệt hay toả nhiệt, giải thích bằng mô hình phân tử, một ví dụ thực tế cho mỗi quá trình. Ghi rõ nguồn hình ảnh; nếu có dùng AI thì ghi rõ AI đã giúp phần nào.", en: "**Digital product (3.1.NC1b):** make a mind map (with a mind-map app or 3–5 slides) about **changes of state**: the 6 processes, whether each takes in or gives out heat, a molecular explanation, and one real example for each. Name the sources of your pictures; if you use AI, say what it helped with." },
-          { vi: "Hoàn thành hoạt động “Em có thể” (SGK tr.9) và phần mô phỏng (slide 19) nếu chưa làm xong ở lớp.", en: "Finish the “You can” task (textbook p. 9) and the simulation task (slide 19) if you did not finish them in class." },
+          { vi: "Hoàn thành hoạt động “Em có thể” (SGK tr.9) và phần mô phỏng (slide 20) nếu chưa làm xong ở lớp.", en: "Finish the “You can” task (textbook p. 9) and the simulation task (slide 20) if you did not finish them in class." },
           { vi: "Chuẩn bị Bài 2. Nội năng. Định luật I của nhiệt động lực học.", en: "Prepare Lesson 2. Internal energy. The first law of thermodynamics." }
         ], so: true }
       ],
