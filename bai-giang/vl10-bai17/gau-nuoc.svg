@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="560" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+  </defs>
+  <text x="280" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#14263a">Bucket pulled up, speeding up · Gầu nước đi lên nhanh dần</text>
+  <!-- rope -->
+  <line x1="200" y1="50" x2="200" y2="205" stroke="#78350f" stroke-width="3"/>
+  <!-- bucket -->
+  <path d="M160,205 L240,205 L230,285 L170,285 Z" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+  <path d="M165,222 L235,222" stroke="#60a5fa" stroke-width="2"/>
+  <circle cx="200" cy="245" r="5" fill="#14263a"/>
+  <!-- T: 51.5 N (≈ 2.4 px/N → 124 px), up from the point where the rope is tied -->
+  <line x1="200" y1="205" x2="200" y2="81" stroke="#2563eb" stroke-width="6" marker-end="url(#b)"/>
+  <text x="224" y="100" font-size="20" font-weight="700" fill="#2563eb">T = 51.5 N</text>
+  <!-- P: 49 N → 118 px, down from G -->
+  <line x1="200" y1="245" x2="200" y2="363" stroke="#dc2626" stroke-width="6" marker-end="url(#r)"/>
+  <text x="224" y="352" font-size="20" font-weight="700" fill="#dc2626">P = 49 N</text>
+  <!-- acceleration -->
+  <line x1="110" y1="290" x2="110" y2="200" stroke="#0b7a75" stroke-width="4" marker-end="url(#g)"/>
+  <text x="34" y="250" font-size="18" font-weight="700" fill="#0b7a75">a =</text>
+  <text x="34" y="272" font-size="16" fill="#0b7a75">0.5 m/s²</text>
+  <text x="96" y="318" font-size="14" fill="#475569">(+) up</text>
+  <!-- working -->
+  <rect x="320" y="120" width="220" height="170" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="335" y="150" font-size="17" font-weight="700" fill="#14263a">m = 5 kg, g = 9.8 m/s²</text>
+  <text x="335" y="182" font-size="17" fill="#14263a">T − P = m·a</text>
+  <text x="335" y="212" font-size="17" fill="#14263a">T = m(g + a)</text>
+  <text x="335" y="242" font-size="17" fill="#14263a">= 5 × (9.8 + 0.5)</text>
+  <text x="335" y="272" font-size="17" font-weight="700" fill="#2563eb">= 51.5 N &gt; P</text>
+</svg>

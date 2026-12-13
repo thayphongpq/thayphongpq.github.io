@@ -6,7 +6,7 @@
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 3;
      năng lực số 1.1.NC1b, 5.2.NC1b, 5.3.NC1a; mục tiêu tích hợp AI (bản đồ số, định vị GPS); khung 3439 NLc, NLb.
    - Trang bài học bai/vl10-b04-do-dich-chuyen.json (tên tiếng Anh của bài, thuật ngữ, ví dụ).
-   Hình: dùng lại ../bai/hinh/vl10-b04-dich-chuyen-quang-duong.svg, ../bai/hinh/vl10-b04-tong-hop-vuong-goc.svg;
+   Hình: dùng lại ../bai/hinh/vl10-b04-dich-chuyen-quang-duong.svg (hình vuông góc đã chép về vl10-bai04/ và sửa);
    hình mới tự vẽ trong thư mục vl10-bai04/ (vẽ lại để minh hoạ, không phải hình SGK).
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
@@ -22,11 +22,128 @@
    - Phiếu 6 (hai người đi xe đạp): PowerPoint cho s₁ = 8 km, s₂ = d = 5,7 km → hình vẽ lại với AB = BC = 4 km, AB ⊥ BC
      (√32 ≈ 5,66 km); nếu hình SGK khác, sửa theo SGK.
    - Hình 4.4 (A, B, C, D của bạn Nhật) và hình ba đường đi (so sánh quãng đường): vẽ lại không có số đo, thứ tự quãng đường
-     2 – 1 – 3 theo PowerPoint. */
+     2 – 1 – 3 theo PowerPoint (hình ba đường đi là Hình 4.6, chuyến đi của bạn A là Hình 4.7 SGK).
+   Rà soát 13/12/2026: thêm slide 18 (thí nghiệm, them: true): mô phỏng PhET Vector Addition (6 ô Bắc + 8 ô Đông = 10)
+     và video YouTube i_2cG2mbb5Q (Google Earth, kênh STUDY BUDDY TUITION – thầy/cô xem trước); slide 18–25 cũ thành 19–26,
+     đã sửa các chỗ nhắc số slide. Hình: sửa nga-tu.svg (ô tô vẽ ở O thay vì đi qua điểm A, chuyển nhãn O khỏi mũi tên);
+     bỏ kí tự vectơ ghép (d⃗, không hiển thị ổn định trong SVG) ở ba-duong-di, bai-tap-1, cac-do-dich-chuyen; chép và sửa
+     hình vuông góc dùng chung thành vl10-bai04/tong-hop-vuong-goc.svg (nhãn d₁ bị cắt mép, nhãn chỉ tiếng Việt);
+     hình mới: toa-do-ha-noi-hai-phong.svg (slide 6, tính từ vĩ độ – kinh độ), truc-ox-do-dich-chuyen.svg (slide 9).
+     Sửa chữ: bỏ đại từ “he” với bạn Nhật; bỏ số thứ tự lặp “1. 1.” ở slide 12; “in scale with” → “drawn to scale”;
+     thêm số hình SGK (4.6, 4.7); thêm khbd (9 hoạt động, phủ slide 1–26). Thầy xem lại: số liệu Hải Phòng (SGK/lời giải
+     tham khảo ghi khác nhau: 106 km, 120 km; tính theo toạ độ ≈ 89 km); vị trí vật A lúc 8 h ở Hình 4.3. */
 window.BAI_GIANG = {
   ma: "vl10-bai04",
   tomTat: "../#/bai/bai-4-do-dich-chuyen-va-quang-duong-di-duoc",
   tieuDe: { vi: "Bài 4. Độ dịch chuyển và quãng đường đi được", en: "Lesson 4. Displacement and distance travelled" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai04.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 3 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, máy chiếu (hoặc TV), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET, video và Google Maps.", en: "Computer, projector (or TV), speakers; this bilingual slideshow; Internet for the PhET simulation, the video and Google Maps." },
+        { vi: "Phiếu học tập số 1 – 6 (in theo nhóm); bản đồ Việt Nam (SGK hoặc bản đồ treo tường); Hình 4.3 – 4.7 SGK chiếu lên màn hình.", en: "Worksheets 1–6 (one set per group); a map of Viet Nam; Figures 4.3–4.7 of the textbook on the screen." },
+        { vi: "Thước kẻ dài, phấn màu để vẽ vectơ nối đuôi; giấy kẻ ô cho phương án không có mạng.", en: "A long ruler and coloured chalk to draw vectors tip to tail; squared paper for the offline option." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, thước kẻ, máy tính cầm tay.", en: "Physics 10 textbook, notebook, ruler, calculator." },
+        { vi: "Mỗi nhóm một điện thoại có Google Maps (nếu nhà trường cho phép); thẻ Đúng/Sai cho trò chơi.", en: "One phone with Google Maps per group (if the school allows it); TRUE/FALSE cards for the game." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, khởi động và Phiếu 1 (ô tô ở ngã tư)", en: "Warm-up: giving directions and a car at a crossroads" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Tạo tình huống: muốn chỉ vị trí cần vật mốc, khoảng cách, hướng; thấy chỉ biết quãng đường thì chưa xác định được vị trí.", en: "Show that a position needs a landmark, a distance and a direction; distance alone cannot give a position." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); 3 tình huống cho 3 nhóm (slide 4); Phiếu 1: ô tô 36 km/h đi tiếp 10 s (slide 5).", en: "Objectives, digital skills and AI; three situations for three groups; Worksheet 1: a car at 36 km/h for 10 s." },
+        sanPham: { vi: "Câu trả lời của 3 nhóm (vật mốc, khoảng cách, hướng, giờ xuất phát); Phiếu 1: a) 100 m; b) chưa xác định được vì chưa biết hướng.", en: "The groups' answers; Worksheet 1: a) 100 m; b) cannot tell yet – the direction is unknown." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu chương II và mục tiêu (slide 1–3, 4 phút); chia lớp 3 nhóm, mỗi nhóm một tình huống ở slide 4 (“Work in three groups. You have two minutes.”); sau đó giao Phiếu 1 theo cặp (slide 5).",
+          thucHien: "Nhóm thảo luận 2 phút, ghi câu trả lời lên giấy; cặp đổi 36 km/h = 10 m/s, tính s = 100 m và tìm vị trí ô tô trên hình ngã tư. GV đi quanh lớp, gợi ý bằng câu hỏi “What is your reference object?”.",
+          baoCao: "Mỗi nhóm cử 1 bạn trình bày 1 phút; một cặp trả lời Phiếu 1; lớp chọn đáp án câu hỏi nhanh ở slide 4.",
+          ketLuan: "GV ghi các từ khoá vật mốc – khoảng cách – hướng – mốc thời gian lên góc bảng; chốt: chỉ biết quãng đường 100 m thì ô tô có thể ở A, B, C hoặc D → cần một đại lượng cho biết cả độ dài và hướng. Vào mục I."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Vị trí của vật, thời điểm, hệ quy chiếu (Phiếu 2)", en: "Position, time and frame of reference" }, slide: [6, 8], tiet: 1,
+        mucTieu: { vi: "Nêu được cách xác định vị trí (vật mốc, hệ toạ độ, tỉ lệ), hệ toạ độ địa lí; cách xác định thời điểm; các thành phần của hệ quy chiếu; xác định vị trí trên trục Ox.", en: "Locate an object (reference object, axes, scale); use geographic coordinates; find a time; name the parts of a frame of reference; find a position on Ox." },
+        noiDung: { vi: "Ví dụ Hà Nội – Hải Phòng (vĩ độ, kinh độ, sơ đồ ≈ 89 km); t = t₀ + Δt; hệ quy chiếu; Phiếu 2 (Hình 4.3: 11 − 8 = 3 h; 3 · 40 = 120 km).", en: "Ha Noi – Hai Phong (latitude, longitude, ≈ 89 km); t = t₀ + Δt; frame of reference; Worksheet 2 (3 h; 120 km)." },
+        sanPham: { vi: "Vị trí Hải Phòng so với Hà Nội (phía Đông, hơi lệch Nam); định nghĩa hệ quy chiếu trong vở; lời giải Phiếu 2; đáp án câu hỏi nhanh (60 km).", en: "Hai Phong's position relative to Ha Noi; the definition in notebooks; Worksheet 2 answer; quick question answer (60 km)." },
+        toChuc: {
+          chuyenGiao: "GV chiếu slide 6, giao cặp đọc vĩ độ – kinh độ trong bảng (hoặc tra Google Maps) và trả lời “Which city has a bigger longitude?”; slide 7 hỏi “7 giờ là thời điểm hay khoảng thời gian?”; slide 8 giao Phiếu 2 cá nhân.",
+          thucHien: "Học sinh so sánh kinh độ, vĩ độ, nhìn sơ đồ toạ độ để kết luận hướng và khoảng cách; chép định nghĩa hệ quy chiếu; giải Phiếu 2 (5 phút) rồi kiểm tra chéo với bạn.",
+          baoCao: "Một cặp trình bày vị trí Hải Phòng bằng tiếng Anh (“Hai Phong is east of Ha Noi, about 89 km away.”); một học sinh lên bảng giải Phiếu 2; lớp bấm chọn câu hỏi nhanh slide 7, 8.",
+          ketLuan: "GV chốt: vị trí cần vật mốc + hệ toạ độ + tỉ lệ; hệ quy chiếu = vật mốc + hệ toạ độ + mốc thời gian + đồng hồ; phân biệt thời điểm và khoảng thời gian. Lưu ý 106 km là đường bộ, 89 km là đường thẳng."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Độ dịch chuyển (Phiếu 3)", en: "Displacement" }, slide: [9, 10], tiet: 1,
+        mucTieu: { vi: "Định nghĩa được độ dịch chuyển (đại lượng vectơ, độ dài và hướng); tính d = x₂ − x₁ trên trục Ox; đọc độ dịch chuyển trên bản đồ theo toạ độ địa lí.", en: "Define displacement (a vector: length and direction); use d = x₂ − x₁ on Ox; read displacements on a map." },
+        noiDung: { vi: "Quay lại Phiếu 1 (đi về hướng Bắc → điểm B); định nghĩa, kí hiệu d⃗, cách biểu diễn; hình trục Ox (+4 m, −3 m); Phiếu 3 (Hình 4.5).", en: "Back to Worksheet 1 (north → point B); definition, symbol d⃗, drawing; the Ox figure (+4 m, −3 m); Worksheet 3 (Figure 4.5)." },
+        sanPham: { vi: "Định nghĩa trong vở; câu hỏi nhanh d = −6 m; Phiếu 3: d₁ = 200 m Bắc, d₂ = 200 m Đông Bắc, d₃ = 300 m Đông, d₄ = 100 m Tây.", en: "Definition in notebooks; quick question d = −6 m; Worksheet 3 answers." },
+        toChuc: {
+          chuyenGiao: "GV hỏi “If the car goes north, where is it after 10 s?” (slide 9), nêu định nghĩa độ dịch chuyển; giao câu hỏi nhanh; slide 10 giao cặp dùng thước đo các mũi tên so với thước tỉ lệ.",
+          thucHien: "Học sinh gạch chân từ khoá “độ dài và hướng”, tính d trên trục Ox; đo 4 mũi tên Hình 4.5, ghi độ lớn kèm hướng (5 phút).",
+          baoCao: "Học sinh đọc kết quả bằng tiếng Anh (“d one is two hundred metres north”); GV mở đáp án bảng.",
+          ketLuan: "GV chốt: độ dịch chuyển là vectơ, có thể dương, âm, bằng 0; luôn nêu cả độ lớn và hướng. Giao đọc trước mục III (hết Tiết 1)."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Phân biệt độ dịch chuyển và quãng đường đi được (Phiếu 4, 5)", en: "Displacement and distance travelled" }, slide: [11, 14], tiet: 2,
+        mucTieu: { vi: "Phân biệt được quãng đường (vô hướng, ≥ 0, phụ thuộc đường đi) và độ dịch chuyển (vectơ, chỉ phụ thuộc vị trí đầu, cuối); biết s ≥ |d|, bằng nhau khi chuyển động thẳng không đổi chiều.", en: "Tell distance (scalar, ≥ 0, depends on the path) from displacement (vector, depends only on start and end); know s ≥ |d|." },
+        noiDung: { vi: "Phiếu 4 (bạn Nhật, A – B – C – D); ba đường đi Hình 4.6; bảng so sánh; Phiếu 5 – Bảng 4.1 (Hình 4.7).", en: "Worksheet 4 (Nhat, A–B–C–D); three paths (Figure 4.6); comparison table; Worksheet 5 – Table 4.1 (Figure 4.7)." },
+        sanPham: { vi: "d₁ = AB > 0, d₂ = AD > 0, d₃ = DB < 0; thứ tự quãng đường 2 – 1 – 3; câu 3 vòng sân (1 200 m; 0); Bảng 4.1 (400; 400; 2 800; 1 200).", en: "Signs of d₁, d₂, d₃; order 2 – 1 – 3; three laps (1 200 m; 0); Table 4.1 (400; 400; 2 800; 1 200)." },
+        toChuc: {
+          chuyenGiao: "GV giao Phiếu 4 cá nhân (slide 11), câu hỏi so sánh ba đường đi theo cặp (slide 12, “Discuss with your partner for one minute.”), chiếu bảng so sánh (slide 13), giao Phiếu 5 theo nhóm 4 (slide 14).",
+          thucHien: "Học sinh vẽ ba mũi tên vào vở; thảo luận cặp; kẻ bảng so sánh; nhóm tính s và d, điền Bảng 4.1 (5 phút).",
+          baoCao: "Đại diện nhóm điền Bảng 4.1 trên bảng; lớp bấm chọn câu hỏi 3 vòng sân.",
+          ketLuan: "GV chốt bảng phân biệt và kết luận s ≥ |d|, dấu “=” khi chuyển động thẳng, không đổi chiều; học sinh chép bảng."
+        } },
+      { ten: { vi: "Hình thành kiến thức IV: Tổng hợp độ dịch chuyển (Phiếu 6, Bài tập 1) và góc thí nghiệm", en: "Adding displacements and experiment corner" }, slide: [15, 18], tiet: 2,
+        mucTieu: { vi: "Xác định được độ dịch chuyển tổng hợp bằng cách cộng các vectơ dịch chuyển thành phần (cùng hướng, ngược hướng, vuông góc); kiểm chứng bằng mô phỏng.", en: "Find the resultant displacement by adding component vectors (same, opposite, at right angles); check it with a simulation." },
+        noiDung: { vi: "d⃗ = d⃗₁ + d⃗₂, ba trường hợp; ví dụ 6 km Bắc + 8 km Đông = 10 km; Phiếu 6 (hai người đi xe đạp); Bài tập 1 (10 m Đông, 6 m Tây); mô phỏng PhET Vector Addition và video Google Earth (slide 18, phần thêm).", en: "d⃗ = d⃗₁ + d⃗₂, three cases; 6 km N + 8 km E = 10 km; Worksheet 6 (two cyclists); Problem 1; PhET Vector Addition and a Google Earth video (extra)." },
+        sanPham: { vi: "Phiếu 6: s₁ = 8 km, s₂ = d₁ = d₂ ≈ 5,7 km; Bài tập 1: a) 4 m Đông, b) 8 m Tây; dự đoán 10 được mô phỏng xác nhận.", en: "Worksheet 6: 8 km and ≈ 5.7 km; Problem 1: a) 4 m east, b) 8 m west; the prediction 10 checked by the simulation." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu quy tắc nối đuôi và bảng ba trường hợp (slide 15); giao Phiếu 6 theo nhóm (slide 16); mời 2 học sinh lên bảng làm Bài tập 1 (slide 17); nếu còn giờ, yêu cầu dự đoán rồi chạy mô phỏng PhET (slide 18).",
+          thucHien: "Học sinh vẽ vectơ nối đuôi, dùng định lí Pythagore; nhóm điền bảng Phiếu 6; một học sinh lên máy kéo vectơ trong PhET (6 ô lên, 8 ô sang phải), cả lớp đọc giá trị vectơ tổng.",
+          baoCao: "Nhóm trình bày Phiếu 6; hai học sinh trình bày Bài tập 1; lớp so sánh dự đoán với kết quả mô phỏng.",
+          ketLuan: "GV chốt: cùng hướng cộng, ngược hướng trừ (hướng theo vectơ lớn hơn), vuông góc dùng √(d₁² + d₂²); độ dịch chuyển tổng hợp không phụ thuộc thứ tự cộng. Thiếu giờ: bỏ slide 18 hoặc chỉ chạy mô phỏng 2 phút."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: đo quãng đường, độ dịch chuyển bằng bản đồ số; GPS và quyền riêng tư", en: "Digital skills and AI: digital maps, GPS and privacy" }, slide: [19, 20], tiet: 2,
+        mucTieu: { vi: "Tìm toạ độ, đo độ dịch chuyển và quãng đường bằng Google Maps, vẽ sơ đồ chuyển động (1.1.NC1b, 5.2.NC1b, 5.3.NC1a); dùng ứng dụng có AI (bản đồ số, GPS) và tôn trọng quyền riêng tư dữ liệu vị trí (NLc, NLb).", en: "Find coordinates, measure displacement and distance on Google Maps, draw a motion diagram; use AI map apps and respect location privacy." },
+        noiDung: { vi: "Quy trình 4 bước trên Google Maps (toạ độ – đo khoảng cách – chỉ đường – sơ đồ); bảng kết quả mẫu; GPS, AI gợi ý lộ trình; quy tắc quyền riêng tư; câu hỏi “3,2 km là quãng đường hay độ dịch chuyển?”.", en: "Four steps on Google Maps; sample results; GPS and AI route planning; privacy rules; the 3.2 km question." },
+        sanPham: { vi: "Kết quả đo mẫu của lớp (d, s, hướng; kiểm tra s ≥ d); câu trả lời đúng câu hỏi AI; học sinh nêu được 3 quy tắc chia sẻ vị trí an toàn.", en: "A sample measurement (d, s, direction; s ≥ d); the right answer to the AI question; three safe-sharing rules." },
+        toChuc: {
+          chuyenGiao: "GV làm mẫu trên máy chiếu 3–5 phút (slide 19): nhấp chuột phải lấy toạ độ cổng trường, “Đo khoảng cách” tới một nơi công cộng, “Chỉ đường”; slide 20 nêu câu hỏi về con số 3,2 km và quyền riêng tư.",
+          thucHien: "Nhóm 4 bạn (nếu được dùng điện thoại) lặp lại thao tác, một bạn ghi kết quả; không có mạng: đo trên bản đồ giấy bằng thước tỉ lệ. Học sinh thảo luận cặp câu hỏi AI.",
+          baoCao: "Một nhóm đọc kết quả bằng tiếng Anh; lớp bấm chọn đáp án câu hỏi slide 20.",
+          ketLuan: "GV chốt: bản đồ cho quãng đường theo lộ trình, độ dịch chuyển phải đo đoạn thẳng và nêu hướng; con người phải kiểm tra kết quả của công cụ AI; không đăng công khai vị trí nhà. Phần đo đầy đủ giao về nhà."
+        } },
+      { ten: { vi: "Luyện tập: trò chơi hộp quà bí mật", en: "Practice: mystery boxes" }, slide: [21, 21], tiet: 2,
+        mucTieu: { vi: "Vận dụng công thức d = x₂ − x₁, phép cộng vectơ vuông góc, phân biệt s và d; luyện nói tiếng Anh.", en: "Use d = x₂ − x₁, add vectors at right angles, tell s from d; practise speaking English." },
+        noiDung: { vi: "8 hộp quà: đại lượng vectơ; 11 m và 5 m; 500 m; hộp may mắn; 17 km và 13 km; hệ quy chiếu; khi nào s = d; đọc công thức.", en: "Eight boxes: vector quantity; 11 m and 5 m; 500 m; lucky box; 17 km and 13 km; frame of reference; when s = d; read the formula." },
+        sanPham: { vi: "Lời giải các hộp quà; điểm của các đội.", en: "Answers to the boxes; team scores." },
+        toChuc: {
+          chuyenGiao: "GV chia 4 đội, phổ biến luật: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm, 20 giây thảo luận (“You have twenty seconds to discuss with your team.”).",
+          thucHien: "Các đội lần lượt chọn hộp, thảo luận và tính nhanh trên máy tính cầm tay.",
+          baoCao: "Đại diện đội trả lời; GV bấm “💡 Đáp án” để kiểm tra.",
+          ketLuan: "GV sửa lỗi thường gặp: cộng thẳng 300 + 400 thay vì dùng Pythagore; quên hướng khi nêu độ dịch chuyển."
+        } },
+      { ten: { vi: "Vận dụng: độ dịch chuyển quanh em", en: "Real life: displacement around you" }, slide: [22, 22], tiet: 2,
+        mucTieu: { vi: "Liên hệ quãng đường và độ dịch chuyển với đời sống (chạy quanh sân, thang máy, tàu thuyền).", en: "Link distance and displacement to everyday life." },
+        noiDung: { vi: "Các ví dụ thực tế và câu hỏi thang máy (s = 30 m; d = 6 m hướng lên).", en: "Real-life examples and the lift question (s = 30 m; d = 6 m up)." },
+        sanPham: { vi: "Câu trả lời câu hỏi thang máy; ví dụ thực tế do học sinh nêu.", en: "The lift answer; students' own examples." },
+        toChuc: {
+          chuyenGiao: "Phần thêm: nếu còn giờ, GV nêu câu hỏi thang máy và yêu cầu mỗi cặp tìm một ví dụ (“Give me one more example from your life.”); nếu hết giờ, giao về nhà.",
+          thucHien: "Cặp tính s và d trong 1 phút.",
+          baoCao: "Lớp bấm chọn đáp án; vài học sinh nêu ví dụ bằng tiếng Anh.",
+          ketLuan: "GV chốt: độ dịch chuyển chỉ phụ thuộc tầng đầu và tầng cuối."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [23, 26], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức và thuật ngữ; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ đo đường từ nhà đến trường.", en: "Sum up knowledge and words; quick check; give the home-to-school task." },
+        noiDung: { vi: "Ghép thẻ Anh – Việt (slide 23); đúng/sai (slide 24, phần thêm); phần Ghi nhớ và nhiệm vụ về nhà (slide 25); chào lớp (slide 26).", en: "Match the cards; true or false (extra); Remember box and homework; goodbye." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà (đáp số bài 6 km – 8 km: 14 km; 10 km).", en: "Game results; homework written down (6 km – 8 km problem: 14 km; 10 km)." },
+        toChuc: {
+          chuyenGiao: "GV mời mỗi đội cử 1 bạn lên ghép thẻ (slide 23); nếu còn giờ, chơi đúng/sai bằng thẻ (slide 24); chiếu phần tổng kết (slide 25).",
+          thucHien: "Học sinh đọc to từ tiếng Anh trước khi ghép; giơ thẻ Đúng/Sai trong 15 giây; câu sai phải sửa lại bằng tiếng Anh.",
+          baoCao: "Đội nhanh và đúng nhất được khen; học sinh nhắc lại 4 ý Ghi nhớ.",
+          ketLuan: "GV tổng kết, giao nhiệm vụ: dùng bản đồ tính độ dịch chuyển và quãng đường từ nhà đến trường (không ghi địa chỉ), bài 6 km – 8 km, đọc trước Bài 5; chào lớp (slide 26)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -48,7 +165,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks, a ruler and a calculator.", "Các em lấy vở, thước kẻ và máy tính cầm tay ra."]
       ],
       tu: [["displacement", "/dɪsˈpleɪsmənt/", "độ dịch chuyển"], ["distance travelled", "/ˈdɪstəns ˈtrævld/", "quãng đường đi được"], ["kinematics", "/ˌkɪnɪˈmætɪks/", "động học"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 3). Tiết 1: khởi động (3 tình huống), Phiếu 1 (ô tô ở ngã tư), I. Vị trí của vật – thời điểm – hệ quy chiếu, Phiếu 2, II. Độ dịch chuyển, Phiếu 3 (slide 1–10). Tiết 2: III. Phân biệt độ dịch chuyển và quãng đường (Phiếu 4, 5), IV. Tổng hợp độ dịch chuyển (Phiếu 6, Bài tập 1), hoạt động bản đồ số/GPS, luyện tập, củng cố (slide 11–24). Nếu thiếu giờ: hoạt động đo bằng bản đồ số (slide 18) làm mẫu 3 phút rồi giao về nhà – đúng nhiệm vụ về nhà trong PowerPoint. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 3). Tiết 1: khởi động (3 tình huống), Phiếu 1 (ô tô ở ngã tư), I. Vị trí của vật – thời điểm – hệ quy chiếu, Phiếu 2, II. Độ dịch chuyển, Phiếu 3 (slide 1–10). Tiết 2: III. Phân biệt độ dịch chuyển và quãng đường (Phiếu 4, 5), IV. Tổng hợp độ dịch chuyển (Phiếu 6, Bài tập 1), hoạt động bản đồ số/GPS, luyện tập, củng cố (slide 11–25; slide 18 thí nghiệm là phần thêm). Nếu thiếu giờ: hoạt động đo bằng bản đồ số (slide 19) làm mẫu 3 phút rồi giao về nhà – đúng nhiệm vụ về nhà trong PowerPoint. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -100,7 +217,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Which map app do you use? What can it do?", "Em dùng ứng dụng bản đồ nào? Nó làm được gì?", "Google Maps… – find a place, show a route, measure distance (tìm địa điểm, chỉ đường, đo khoảng cách)."]],
       tu: [["coordinates", "/kəʊˈɔːdɪnəts/", "toạ độ"], ["location", "/ləʊˈkeɪʃn/", "vị trí, địa điểm"], ["privacy", "/ˈprɪvəsi/", "quyền riêng tư"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 5.2.NC1b, 5.3.NC1a; mục tiêu AI: dùng ứng dụng có yếu tố AI như bản đồ số, GPS; khung 3439 NLc, NLb). Thực hiện ở slide 6 (toạ độ địa lí), slide 18 (đo trên bản đồ số) và slide 19 (GPS, AI, quyền riêng tư)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 5.2.NC1b, 5.3.NC1a; mục tiêu AI: dùng ứng dụng có yếu tố AI như bản đồ số, GPS; khung 3439 NLc, NLb). Thực hiện ở slide 6 (toạ độ địa lí), slide 18 (mô phỏng cộng vectơ PhET), slide 19 (đo trên bản đồ số) và slide 20 (GPS, AI, quyền riêng tư)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -191,7 +308,9 @@ window.BAI_GIANG = {
                 [{ vi: "Hải Phòng", en: "Hai Phong" }, { vi: "≈ 20°51′ Bắc", en: "≈ 20°51′ N" }, { vi: "≈ 106°41′ Đông", en: "≈ 106°41′ E" }]
               ]
             } },
-            { p: { vi: "→ Hải Phòng nằm ở **phía Đông** (hơi lệch về phía Nam) so với Hà Nội, cách khoảng 89 km theo đường thẳng (đi đường bộ khoảng 106 km).", en: "→ Hai Phong is to the **east** of Ha Noi (a little to the south), about 89 km away in a straight line (about 106 km by road)." } } ]
+            { p: { vi: "→ Hải Phòng nằm ở **phía Đông** (hơi lệch về phía Nam) so với Hà Nội, cách khoảng 89 km theo đường thẳng (đi đường bộ khoảng 106 km).", en: "→ Hai Phong is to the **east** of Ha Noi (a little to the south), about 89 km away in a straight line (about 106 km by road)." } },
+            { hinh: "vl10-bai04/toa-do-ha-noi-hai-phong.svg", w: 800, h: 400, alt: "Hệ toạ độ địa lí gốc Hà Nội: Hải Phòng cách khoảng 87 km về phía Đông và 20 km về phía Nam, đường thẳng nối hai thành phố dài khoảng 89 km",
+              chu: { vi: "Gốc O ở Hà Nội: Hải Phòng ≈ 87 km về phía Đông, ≈ 20 km về phía Nam → cách ≈ 89 km (sơ đồ theo tỉ lệ, tính từ vĩ độ, kinh độ).", en: "Origin O at Ha Noi: Hai Phong is ≈ 87 km east and ≈ 20 km south → ≈ 89 km away (scale sketch from latitude and longitude)." } } ]
         ] }
       ],
       giang: [
@@ -260,7 +379,7 @@ window.BAI_GIANG = {
       hoiGV: [["What do we need to know besides the distance?", "Ngoài quãng đường, ta cần biết thêm gì?", "The starting position and the direction of motion (vị trí ban đầu và chiều chuyển động)."]],
       lenh: [["Work individually. Then check with your partner.", "Làm cá nhân, rồi kiểm tra chéo với bạn bên cạnh."]],
       tu: [["axis", "/ˈæksɪs/", "trục"], ["positive direction", "/ˈpɒzətɪv dəˈrekʃn/", "chiều dương"]],
-      meo: "Theo PowerPoint của thầy, “Phiếu học tập số 2” (lời giải: thời gian 11 − 8 = 3 h; 1 giờ đi 40 km; 3 · 40 = 120 km). PowerPoint có chữ “4 giờ vật di chuyển được” là lỗi gõ (đúng là 3 giờ). Hình 4.3 bị mất khi đọc PowerPoint: khi dạy, chiếu Hình 4.3 SGK để học sinh đọc toạ độ cụ thể."
+      meo: "Theo PowerPoint của thầy, “Phiếu học tập số 2” (lời giải: thời gian 11 − 8 = 3 h; 1 giờ đi 40 km; 3 · 40 = 120 km). PowerPoint có chữ “4 giờ vật di chuyển được” là lỗi gõ (đúng là 3 giờ). Hình 4.3 bị mất khi đọc PowerPoint: khi dạy, chiếu Hình 4.3 SGK để học sinh đọc toạ độ cụ thể (lời giải tham khảo trên vietjack.com, Vật lí 10 KNTT trang 22: “vật A nằm trên trục Ox cách gốc toạ độ O 120 km”, tức coi lúc 8 h vật ở O – đối chiếu với hình SGK)."
     },
 
     /* ===== 9. II. Độ dịch chuyển ===== */
@@ -273,8 +392,10 @@ window.BAI_GIANG = {
           [ { p: { vi: "Quay lại Phiếu 1: muốn biết ô tô ở đâu, ta phải biết thêm **hướng chuyển động**. Nếu ô tô đi về hướng **Bắc** thì sau 10 s ô tô ở **điểm B**.", en: "Back to Worksheet 1: to know where the car is, we need its **direction**. If the car goes **north**, after 10 s it is at **point B**." } },
             { ghiNho: [
               { vi: "**Độ dịch chuyển** là đại lượng **vectơ**, vừa cho biết **độ dài** vừa cho biết **hướng** của sự thay đổi vị trí của vật. Kí hiệu d⃗; đơn vị: m.", en: "**Displacement** is a **vector**. It gives both the **length** and the **direction** of the change in position. Symbol: d⃗; unit: m." },
-              { vi: "Biểu diễn bằng mũi tên nối **vị trí đầu** với **vị trí cuối**, độ dài tỉ lệ với độ lớn độ dịch chuyển.", en: "We draw it as an arrow from the **initial position** to the **final position**; its length is in scale with the size of the displacement." }
-            ] } ],
+              { vi: "Biểu diễn bằng mũi tên nối **vị trí đầu** với **vị trí cuối**, độ dài tỉ lệ với độ lớn độ dịch chuyển.", en: "We draw it as an arrow from the **initial position** to the **final position**; its length is drawn to scale (proportional to the size of the displacement)." }
+            ] },
+            { hinh: "vl10-bai04/truc-ox-do-dich-chuyen.svg", w: 800, h: 360, alt: "Trục Ox: a) từ x1 = 1 m đến x2 = 5 m, d = +4 m; b) từ x1 = 4 m đến x2 = 1 m, d = −3 m",
+              chu: { vi: "Độ dịch chuyển trên trục Ox: d = x₂ − x₁ có thể dương hoặc âm.", en: "Displacement on the Ox axis: d = x₂ − x₁ can be positive or negative." } } ],
           [ { p: { vi: "Vật chuyển động thẳng trên trục Ox:", en: "For straight-line motion along Ox:" } },
             { ghiNho: [{ vi: "**d = x₂ − x₁**", en: "**d = x₂ − x₁**" }] },
             { ds: [
@@ -300,7 +421,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Underline the key words: length and direction.", "Gạch chân từ khoá: độ dài và hướng."]],
       tu: [["vector", "/ˈvektə(r)/", "vectơ"], ["initial position", "/ɪˈnɪʃl pəˈzɪʃn/", "vị trí đầu"], ["final position", "/ˈfaɪnl pəˈzɪʃn/", "vị trí cuối"], ["negative", "/ˈneɡətɪv/", "âm"]],
-      meo: "Theo PowerPoint của thầy, slide “II. Độ dịch chuyển” (cần biết thêm hướng chuyển động; ô tô đi hướng Bắc → điểm B; độ dịch chuyển vừa cho biết độ dài vừa cho biết hướng; chú ý: là đại lượng vectơ, có thể dương, âm, bằng 0; biểu diễn bằng mũi tên). Công thức d = x₂ − x₁ bổ sung theo SGK (công thức trong PowerPoint bị mất khi đọc)."
+      meo: "Theo PowerPoint của thầy, slide “II. Độ dịch chuyển” (cần biết thêm hướng chuyển động; ô tô đi hướng Bắc → điểm B; độ dịch chuyển vừa cho biết độ dài vừa cho biết hướng; chú ý: là đại lượng vectơ, có thể dương, âm, bằng 0; biểu diễn bằng mũi tên). Công thức d = x₂ − x₁ bổ sung theo SGK (công thức trong PowerPoint bị mất khi đọc). Hình trục Ox (mới, 13/12/2026) dùng ví dụ khác câu hỏi nhanh (+4 m; −3 m) để không lộ đáp án −6 m."
     },
 
     /* ===== 10. Phiếu học tập số 3 ===== */
@@ -323,7 +444,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Is “300 m” a complete answer for d₃? What is missing?", "“300 m” đã là câu trả lời đầy đủ cho d₃ chưa? Còn thiếu gì?", "No, the direction is missing: 300 m east (chưa, thiếu hướng: 300 m hướng Đông)."]],
       lenh: [["Use your ruler to measure the arrows.", "Dùng thước đo các mũi tên."]],
-      tu: [["north-east", "/ˌnɔːθ ˈiːst/", "Đông Bắc"], ["scale bar", "/skeɪl bɑː(r)/", "thước tỉ lệ"], ["size (magnitude)", "/ˈmæɡnɪtjuːd/", "độ lớn"]],
+      tu: [["north-east", "/ˌnɔːθ ˈiːst/", "Đông Bắc"], ["scale bar", "/skeɪl bɑː(r)/", "thước tỉ lệ"], ["magnitude", "/ˈmæɡnɪtjuːd/", "độ lớn"]],
       meo: "Theo PowerPoint của thầy, “Phiếu học tập số 3” (đáp án: d₁ = 200 m Bắc, d₂ = 200 m Đông Bắc, d₃ = 300 m Đông, d₄ = 100 m Tây). Hình 4.5 bị mất khi đọc nên vẽ lại đúng theo đáp án. Hết Tiết 1: giao học sinh đọc trước mục III."
     },
 
@@ -333,7 +454,7 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 2 · III. Phân biệt độ dịch chuyển và quãng đường đi được", en: "Period 2 · III. Displacement and distance travelled" },
       tieu: { vi: "Phiếu học tập số 4: Đường đi của bạn Nhật", en: "Worksheet 4: Nhat's journeys" },
       khoi: [
-        { p: { vi: "Trên một đoạn đường thẳng có: A – nhà bạn Nhật, B – trạm xe buýt, C – nhà hàng, D – trường học (Hình 4.4). Chọn chiều dương từ A đến D. Xác định độ dịch chuyển của Nhật khi:", en: "On a straight road: A is Nhat's home, B is a bus stop, C is a restaurant and D is the school (Figure 4.4). The positive direction is from A to D. Find Nhat's displacement when he goes:" } },
+        { p: { vi: "Trên một đoạn đường thẳng có: A – nhà bạn Nhật, B – trạm xe buýt, C – nhà hàng, D – trường học (Hình 4.4). Chọn chiều dương từ A đến D. Xác định độ dịch chuyển của Nhật khi:", en: "On a straight road: A is Nhat's home, B is a bus stop, C is a restaurant and D is the school (Figure 4.4). The positive direction is from A to D. Find Nhat's displacement for each trip:" } },
         { hinh: "vl10-bai04/nhat-abcd.svg", w: 800, h: 330, alt: "Trục thẳng A, B, C, D; mũi tên d1 từ A đến B, d2 từ A đến D, d3 từ D về B",
           chu: { vi: "Quỹ đạo chuyển động của bạn Nhật (vẽ lại theo Hình 4.4).", en: "Nhat's path (redrawn from Figure 4.4)." } },
         { ds: [
@@ -360,10 +481,10 @@ window.BAI_GIANG = {
       khoi: [
         { cot: [
           [ { hinh: "vl10-bai04/ba-duong-di.svg", w: 800, h: 380, alt: "Ba đường đi từ M đến N: đường 2 thẳng, đường 1 gấp khúc thấp, đường 3 gấp khúc dài; cùng mũi tên độ dịch chuyển MN",
-              chu: { vi: "Ba chuyển động từ M đến N (hình minh hoạ).", en: "Three motions from M to N (illustration)." } } ],
+              chu: { vi: "Ba chuyển động từ M đến N (minh hoạ theo Hình 4.6 SGK).", en: "Three motions from M to N (based on Figure 4.6)." } } ],
           [ { ds: [
-            { vi: "1. So sánh: quãng đường từ ngắn đến dài: **2 – 1 – 3**; độ dịch chuyển: **bằng nhau** (cùng điểm đầu, điểm cuối).", en: "1. Compare: distance from shortest to longest: **2 – 1 – 3**; displacement: **the same** (same start and end points)." },
-            { vi: "2. Độ lớn độ dịch chuyển bằng quãng đường đi được khi vật **chuyển động thẳng, không đổi chiều** (đường 2).", en: "2. The size of the displacement equals the distance travelled when the object **moves in a straight line without turning back** (path 2)." }
+            { vi: "So sánh: quãng đường từ ngắn đến dài: **2 – 1 – 3**; độ dịch chuyển: **bằng nhau** (cùng điểm đầu, điểm cuối).", en: "Compare: distance from shortest to longest: **2 – 1 – 3**; displacement: **the same** (same start and end points)." },
+            { vi: "Độ lớn độ dịch chuyển bằng quãng đường đi được khi vật **chuyển động thẳng, không đổi chiều** (đường 2).", en: "The size of the displacement equals the distance travelled when the object **moves in a straight line without turning back** (path 2)." }
           ], so: true } ]
         ] }
       ],
@@ -374,7 +495,7 @@ window.BAI_GIANG = {
       hoiGV: [["Does displacement depend on the path?", "Độ dịch chuyển có phụ thuộc vào đường đi không?", "No, only on the initial and final positions (không, chỉ phụ thuộc vị trí đầu và cuối)."]],
       lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh trong một phút."]],
       tu: [["shortest", "/ˈʃɔːtɪst/", "ngắn nhất"], ["turn back", "/tɜːn bæk/", "đổi chiều, quay lại"]],
-      meo: "Theo PowerPoint của thầy, hai câu hỏi so sánh quãng đường và độ dịch chuyển của ba chuyển động (đáp án: quãng đường từ ngắn đến dài 2 – 1 – 3, độ dịch chuyển bằng nhau; bằng nhau khi vật chuyển động thẳng, không đổi chiều). Hình SGK bị mất nên vẽ lại minh hoạ, giữ đúng thứ tự 2 – 1 – 3."
+      meo: "Theo PowerPoint của thầy, hai câu hỏi so sánh quãng đường và độ dịch chuyển của ba chuyển động (đáp án: quãng đường từ ngắn đến dài 2 – 1 – 3, độ dịch chuyển bằng nhau; bằng nhau khi vật chuyển động thẳng, không đổi chiều). Hình 4.6 SGK bị mất nên vẽ lại minh hoạ, giữ đúng thứ tự 2 – 1 – 3 (độ dài đã kiểm tra trên hình: 620 < 700 < ~1 060 đơn vị)."
     },
 
     /* ===== 13. Bảng phân biệt ===== */
@@ -420,7 +541,7 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 2 · III. Phân biệt độ dịch chuyển và quãng đường đi được", en: "Period 2 · III. Displacement and distance travelled" },
       tieu: { vi: "Phiếu học tập số 5: Chuyến đi của bạn A", en: "Worksheet 5: A's trip" },
       khoi: [
-        { p: { vi: "Bạn A đi xe đạp từ nhà qua trạm xăng, tới siêu thị mua đồ rồi quay về nhà cất đồ, sau đó đi xe đến trường. Chọn gốc toạ độ ở nhà, trục Ox trùng đường đi từ nhà tới trường. Tính quãng đường và độ dịch chuyển: (1) từ trạm xăng tới siêu thị; (2) cả chuyến đi.", en: "A cycles from home past a petrol station to a supermarket, goes back home with the shopping, then cycles to school. The origin is at home; Ox runs from home to school. Find the distance and the displacement (1) from the petrol station to the supermarket; (2) for the whole trip." } },
+        { p: { vi: "Bạn A đi xe đạp từ nhà qua trạm xăng, tới siêu thị mua đồ rồi quay về nhà cất đồ, sau đó đi xe đến trường (Hình 4.7 SGK). Chọn gốc toạ độ ở nhà, trục Ox trùng đường đi từ nhà tới trường. Tính quãng đường và độ dịch chuyển: (1) từ trạm xăng tới siêu thị; (2) cả chuyến đi.", en: "A cycles from home past a petrol station to a supermarket, goes back home with the shopping, then cycles to school (Figure 4.7). The origin is at home; Ox runs from home to school. Find the distance and the displacement (1) from the petrol station to the supermarket; (2) for the whole trip." } },
         { hinh: "vl10-bai04/chuyen-di-ban-a.svg", w: 800, h: 340, alt: "Trục Ox: nhà 0, trạm xăng 400 m, siêu thị 800 m, trường 1200 m; ba đoạn đi 800 m, về 800 m, đi 1200 m",
           chu: { vi: "Sơ đồ chuyển động của bạn A (vẽ lại theo số liệu trong PowerPoint).", en: "Motion diagram of A's trip (redrawn from the data in the slides)." } },
         { bang: {
@@ -458,7 +579,7 @@ window.BAI_GIANG = {
                 [{ vi: "d⃗₁ ⊥ d⃗₂", en: "At right angles" }, { vi: "d = √(d₁² + d₂²)", en: "d = √(d₁² + d₂²)" }]
               ]
             } } ],
-          [ { hinh: "../bai/hinh/vl10-b04-tong-hop-vuong-goc.svg", w: 520, h: 420, alt: "Đi 6 km về hướng bắc rồi 8 km về hướng đông; độ dịch chuyển tổng hợp 10 km",
+          [ { hinh: "vl10-bai04/tong-hop-vuong-goc.svg", w: 600, h: 420, alt: "Đi 6 km về hướng bắc rồi 8 km về hướng đông; độ dịch chuyển tổng hợp 10 km",
               chu: { vi: "6 km Bắc rồi 8 km Đông: d = √(6² + 8²) = 10 km.", en: "6 km north, then 8 km east: d = √(6² + 8²) = 10 km." } } ]
         ] }
       ],
@@ -530,7 +651,64 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Bài tập 1” (đáp án: a) d = d₁ − d₂ = 4 m hướng đông; b) d = 3d₂ − d₁ = 8 m hướng tây). Đã tính lại."
     },
 
-    /* ===== 18. Hoạt động năng lực số: bản đồ số ===== */
+    /* ===== 18. Góc thí nghiệm: mô phỏng cộng vectơ và video thực tế (thêm 13/12/2026) ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng phép cộng độ dịch chuyển: mô phỏng và ví dụ thực tế", en: "Check how displacements add: a simulation and a real-life example" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Cộng vectơ (PhET Vector Addition)", en: "Vector Addition (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí", dai: "~4 phút",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Vector Addition”",
+              ds: [
+                { vi: "Chọn màn hình **Explore 2D**, bật **Values** và **Sum**. Kéo vectơ thứ nhất dài 6 ô hướng lên (Bắc), vectơ thứ hai dài 8 ô sang phải (Đông), nối đuôi nhau.", en: "Open **Explore 2D**, tick **Values** and **Sum**. Drag the first vector 6 squares up (north) and the second 8 squares to the right (east), tip to tail." },
+                { vi: "Dự đoán độ lớn vectơ tổng trước: √(6² + 8²) = 10 (không phải 14).", en: "Predict the size of the sum first: √(6² + 8²) = 10 (not 14)." },
+                { vi: "Quan sát vectơ tổng s⃗ và giá trị hiển thị; đổi thứ tự hai vectơ → vectơ tổng không đổi.", en: "Read the sum s⃗ on the screen; swap the order of the two vectors → the sum stays the same." },
+                { vi: "Kết luận: độ dịch chuyển tổng hợp là tổng vectơ, chỉ phụ thuộc điểm đầu và điểm cuối.", en: "Conclusion: the resultant displacement is a vector sum; it depends only on the start and end points." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Quãng đường và độ dịch chuyển trên Google Earth", en: "Distance and displacement in real life (Google Earth)" },
+              yt: "i_2cG2mbb5Q",
+              nguon: "YouTube – kênh STUDY BUDDY TUITION, miễn phí", dai: "video ngắn",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Distance and Displacement in Real Life #RealLifeExample #googleearth”, tác giả STUDY BUDDY TUITION",
+              ds: [
+                { vi: "Trước khi xem: lộ trình thật và đoạn thẳng nối điểm đầu – điểm cuối, cái nào dài hơn?", en: "Before watching: which is longer, the real route or the straight line from start to end?" },
+                { vi: "Khi xem: chỉ ra quãng đường s (theo đường đi) và độ dịch chuyển d (đoạn thẳng có hướng).", en: "While watching: point out the distance s (along the route) and the displacement d (a straight line with a direction)." },
+                { vi: "Sau khi xem: kiểm tra s ≥ d; nối với hoạt động bản đồ số ở slide sau.", en: "After watching: check that s ≥ d; this leads to the digital-map activity on the next slide." }
+              ],
+              ghi: { vi: "Giáo viên xem trước video; nếu không phù hợp, dùng ngay Google Maps (slide 19) để minh hoạ.", en: "Preview the video first; if it is not suitable, use Google Maps (slide 19) instead." }
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Now let's check how displacements add, with a simulation and a real-life example.", "Bây giờ chúng ta kiểm chứng cách cộng các độ dịch chuyển bằng một mô phỏng và một ví dụ thực tế."],
+        ["Put the arrows tip to tail. The sum goes from the first tail to the last tip.", "Đặt các mũi tên nối đuôi nhau. Vectơ tổng đi từ gốc mũi tên đầu đến ngọn mũi tên cuối."],
+        ["Six north plus eight east is not fourteen. It is ten.", "6 hướng Bắc cộng 8 hướng Đông không phải 14, mà là 10."],
+        ["In the video, compare the route with the straight line.", "Trong video, so sánh lộ trình với đoạn thẳng."]
+      ],
+      hoiGV: [
+        ["What is the size of the sum of 6 units north and 8 units east?", "Tổng của 6 đơn vị hướng Bắc và 8 đơn vị hướng Đông có độ lớn bao nhiêu?", "Ten units: √(6² + 8²) = 10 (10 đơn vị)."],
+        ["If we swap the order of the two vectors, does the sum change?", "Đổi thứ tự hai vectơ thì vectơ tổng có thay đổi không?", "No, the start and end points are the same (không, điểm đầu và điểm cuối không đổi)."],
+        ["Which is longer in the video, the route or the displacement?", "Trong video, lộ trình hay độ dịch chuyển dài hơn?", "The route: s ≥ d (lộ trình, s ≥ d)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Come to the computer and drag the arrow, please.", "Mời em lên máy tính và kéo mũi tên."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["sum", "/sʌm/", "tổng"], ["drag", "/dræɡ/", "kéo (chuột)"]],
+      meo: "Slide thêm (13/12/2026) để kiểm chứng phép cộng độ dịch chuyển (Phụ lục I: xác định độ dịch chuyển tổng hợp; năng lực số 5.2.NC1b – dùng phần mềm mô phỏng). Bài không có thí nghiệm SGK nên dùng mô phỏng PhET (nhúng được, bấm “Mở ngay trên slide”) và một video ví dụ thực tế trên Google Earth. Số liệu 6 – 8 – 10 trùng slide 15 để học sinh tự kiểm tra. Không có mạng: dùng giấy kẻ ô, vẽ 6 ô lên, 8 ô sang phải, đo đường chéo bằng thước (10 ô). Video là kênh luyện thi nhỏ: thầy/cô nên xem trước.",
+      them: true
+    },
+
+    /* ===== 19. Hoạt động năng lực số: bản đồ số ===== */
     {
       phut: 5,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -564,7 +742,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động theo năng lực số của Phụ lục I/III (1.1.NC1b, 5.2.NC1b, 5.3.NC1a) và yêu cầu “xác định được vị trí của một địa điểm trên bản đồ dựa trên toạ độ và hướng”, “vẽ được sơ đồ chuyển động”. Trên lớp: giáo viên làm mẫu 3–5 phút trên máy chiếu; học sinh làm đầy đủ ở nhà với lộ trình nhà – trường (đúng nhiệm vụ về nhà trong PowerPoint). Cách đo trên Google Maps máy tính: nhấp chuột phải → “Đo khoảng cách”; điện thoại: chạm giữ để thả ghim → “Đo khoảng cách”. Số liệu trong bảng là số liệu minh hoạ."
     },
 
-    /* ===== 19. GPS, AI và quyền riêng tư ===== */
+    /* ===== 20. GPS, AI và quyền riêng tư ===== */
     {
       phut: 3,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -597,7 +775,7 @@ window.BAI_GIANG = {
       meo: "Theo mục tiêu tích hợp AI của Phụ lục I/III (dùng ứng dụng có yếu tố AI như bản đồ số, định vị GPS để xác định vị trí và hướng) và khung 3439 NLc, NLb (quyền riêng tư dữ liệu vị trí). Nhấn mạnh vai trò kiểm tra của con người: công cụ đưa ra con số, học sinh phải biết đó là quãng đường hay độ dịch chuyển."
     },
 
-    /* ===== 20. Hộp quà bí mật ===== */
+    /* ===== 21. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -631,13 +809,13 @@ window.BAI_GIANG = {
         ["It's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."],
         ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
       ],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "We choose box number three, please. (Đội em chọn hộp số 3 ạ – học sinh nói số hộp bằng tiếng Anh.)"]],
       lenh: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."], ["Can you say it in English?", "Em nói bằng tiếng Anh được không?"]],
       tu: [["mystery box", "/ˈmɪstəri bɒks/", "hộp quà bí mật"], ["lucky", "/ˈlʌki/", "may mắn"]],
       meo: "Hộp 2, 3, 5 lấy từ ví dụ và câu tự kiểm tra của trang bài học bai/vl10-b04-do-dich-chuyen; các hộp khác ôn ý chính của bài. Đã tính lại mọi đáp số (11 m, 5 m; 500 m; 17 km, 13 km). Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
     },
 
-    /* ===== 21. Vận dụng (thêm) ===== */
+    /* ===== 22. Vận dụng (thêm) ===== */
     {
       them: true, phut: 3,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
@@ -665,7 +843,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, dùng khi còn giờ hoặc giao về nhà. Ví dụ thang máy là ví dụ minh hoạ, đã tính lại: s = 10 tầng · 3 m = 30 m; d = 2 tầng · 3 m = 6 m."
     },
 
-    /* ===== 22. Củng cố: ghép thẻ ===== */
+    /* ===== 23. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -696,7 +874,7 @@ window.BAI_GIANG = {
       meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm."
     },
 
-    /* ===== 23. Đúng hay sai (thêm) ===== */
+    /* ===== 24. Đúng hay sai (thêm) ===== */
     {
       them: true, phut: 4,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -728,7 +906,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Với câu sai, yêu cầu học sinh sửa thành câu đúng bằng tiếng Anh để được cộng điểm."
     },
 
-    /* ===== 24. Ghi nhớ và nhiệm vụ về nhà ===== */
+    /* ===== 25. Ghi nhớ và nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -758,7 +936,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
-      meo: "Nhiệm vụ về nhà lấy đúng theo PowerPoint của thầy (“Tính độ dịch chuyển và quãng đường từ nhà em đến trường bằng bản đồ”), gắn với hoạt động năng lực số slide 18 và lưu ý quyền riêng tư (NLb). Bài 6 km – 8 km đã tính lại: s = 14 km, d = √(6² + 8²) = 10 km (hướng Bắc lệch Đông, tan α = 6/8 so với hướng Bắc). Trang bai/vl10-b04-do-dich-chuyen có câu tự kiểm tra để giao thêm."
+      meo: "Nhiệm vụ về nhà lấy đúng theo PowerPoint của thầy (“Tính độ dịch chuyển và quãng đường từ nhà em đến trường bằng bản đồ”), gắn với hoạt động năng lực số slide 19 và lưu ý quyền riêng tư (NLb). Bài 6 km – 8 km đã tính lại: s = 14 km, d = √(6² + 8²) = 10 km (hướng Bắc lệch Đông, tan α = 6/8 so với hướng Bắc). Trang bai/vl10-b04-do-dich-chuyen có câu tự kiểm tra để giao thêm."
     },
     /* ===== Kết thúc ===== */
     {

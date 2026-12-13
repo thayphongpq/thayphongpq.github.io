@@ -10,18 +10,121 @@
      năng lực số 1.1.NC1b, 2.4.NC1a, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLa, NLb.
    - Trang bài học bai/vl10-b14-dinh-luat-1-newton.json (tên tiếng Anh của bài, ví dụ ô tô 2 000 N, quả cầu 0,5 kg).
    Hình: dùng lại ../bai/hinh/vl10-b14-thi-nghiem-galilei.svg, ../bai/hinh/vl10-b14-quan-tinh-xe-buyt.svg;
-   hình mới tự vẽ trong thư mục vl10-bai14/ (sơ đồ minh hoạ, không phải hình SGK).
+   hình mới tự vẽ trong thư mục vl10-bai14/: luc-can-bang.svg, xe-lan-vat-chan.svg, phanh-tu-dong.svg, o-to-thang-deu.svg (sơ đồ minh hoạ, không phải hình SGK).
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
    Thầy/cô nên kiểm tra lại:
    - Đối chiếu với PowerPoint 83 MB của thầy (chưa đọc được), nhất là phần khởi động và các câu hỏi luyện tập.
    - Slide AI (phanh khẩn cấp tự động): thời gian phản ứng 1 s / 0,2 s và gia tốc phanh 5 m/s² là SỐ LIỆU GIẢ ĐỊNH để minh hoạ.
-   - Khởi động Voyager: chỉ giữ các ý chắc chắn (phóng năm 1977 từ Florida, Mỹ; đã bay ra khỏi vùng gió Mặt Trời). */
+   - Khởi động Voyager: chỉ giữ các ý chắc chắn (phóng năm 1977 từ Florida, Mỹ; đã bay ra khỏi vùng gió Mặt Trời).
+   Rà soát 13/12/2026: 23 → 24 slide. Nội dung vật lí, đáp số đã soát lại (2 000 N, 500 N, 5 N, 40 m, 60 m, 44 m, 60 N): đúng;
+     định luật 1, định nghĩa quán tính khớp SGK KNTT. Sửa tiếng Anh: định nghĩa quán tính (slide 11), câu người trượt ván (slide 9).
+     Hình: luc-can-bang.svg bỏ kí tự mũi tên vectơ ghép (hiện thành ô vuông); hình mới o-to-thang-deu.svg (slide 10, ví dụ 1).
+     Thêm slide 7 thí nghiệm (them): PhET Forces and Motion: Basics (màn hình Friction) + video “Galileo Ramp and Inertia”
+     (YouTube 0xheym1tmeM). Thêm khbd (8 hoạt động). Thầy xem lại: video chỉ kiểm tra được tiêu đề; PowerPoint 83 MB vẫn chưa đối chiếu. */
 window.BAI_GIANG = {
   ma: "vl10-bai14",
   tomTat: "../#/bai/bai-14-dinh-luat-1-newton",
   tieuDe: { vi: "Bài 14. Định luật 1 Newton", en: "Lesson 14. Newton's first law" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai14.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 12, 13 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video (slide 7).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 7)." },
+        { vi: "Bộ thí nghiệm minh hoạ quán tính (SGK): tấm ván dài khoảng 1 m làm mặt phẳng nghiêng, xe lăn, vật nhỏ, vật chắn (quyển sách dày) – mỗi nhóm một bộ nếu có.", en: "The textbook inertia set: a board about 1 m long as a ramp, a cart, a small object, a stopper (a thick book) – one set per group if possible." },
+        { vi: "Cốc nhựa ít nước và tờ giấy (thí nghiệm kéo nhanh tờ giấy); Padlet hoặc Google Docs chung của lớp cho dự án nhóm.", en: "A plastic cup with a little water and a sheet of paper (the quick-pull demo); a shared class Padlet or Google Doc for the group project." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn Bài 13 (hợp lực, lực cân bằng).", en: "Physics 10 textbook, notebook, calculator; review Lesson 13 (resultant force, balanced forces)." },
+        { vi: "Mỗi nhóm một điện thoại có mạng để tìm video, đăng Padlet và làm infographic (Canva/PowerPoint) ở nhà.", en: "One phone with Internet per group to find videos, post on Padlet and make an infographic (Canva/PowerPoint) at home." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động (tàu Voyager)", en: "Warm-up: what keeps Voyager moving?" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Tạo tình huống có vấn đề: vật có cần lực để duy trì chuyển động không? Giới thiệu mục tiêu, năng lực số và AI.", en: "Pose the problem: does an object need a force to keep moving? Introduce the objectives, digital skills and AI." },
+        noiDung: { vi: "Mục tiêu (slide 2), năng lực số và AI (slide 3); câu chuyện tàu Voyager và câu hỏi trắc nghiệm (slide 4).", en: "Objectives (slide 2), digital skills and AI (slide 3); the Voyager story and question (slide 4)." },
+        sanPham: { vi: "Các ý kiến của học sinh ghi trên góc bảng; dự đoán về chuyển động của tàu Voyager.", en: "Students' ideas on the board; their guesses about Voyager's motion." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, đọc mục tiêu (slide 2–3, 4 phút); kể chuyện tàu Voyager (slide 4), hỏi: “What keeps it moving?”.",
+          thucHien: "Học sinh thảo luận cặp 1 phút (“Discuss with your partner for one minute”), bấm chọn đáp án.",
+          baoCao: "Một số học sinh nêu ý kiến; GV ghi lên góc bảng, chưa kết luận.",
+          ketLuan: "GV: “Cuối tiết 1 chúng ta sẽ quay lại câu hỏi này” – dẫn vào mục I. Lực và chuyển động (4 phút)."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Lực và chuyển động (Aristotle, thí nghiệm Galilei)", en: "Force and motion: Aristotle and Galileo" }, slide: [5, 7], tiet: 1,
+        mucTieu: { vi: "Nêu quan niệm của Aristotle và chỉ ra chỗ sai; mô tả thí nghiệm lí tưởng của Galilei, rút ra: không cần lực để duy trì chuyển động, ma sát làm vật dừng lại.", en: "Describe Aristotle's idea and its mistake; describe Galileo's ideal experiment; conclude that no force is needed to keep motion." },
+        noiDung: { vi: "Đẩy bút trên bàn; quan niệm Aristotle; thí nghiệm hai máng nghiêng; slide thêm: mô phỏng PhET (ma sát None) và video máng nghiêng thật.", en: "Pushing a pen; Aristotle's idea; the two-ramp experiment; extra: PhET with no friction and a real ramp video." },
+        sanPham: { vi: "Câu trả lời “ma sát làm sách dừng”; mô tả 3 bước thí nghiệm Galilei; dự đoán được mô phỏng xác nhận.", en: "“Friction stops the book”; the three steps of Galileo's experiment; a prediction checked by the simulation." },
+        toChuc: {
+          chuyenGiao: "GV yêu cầu học sinh đẩy bút trên bàn (“Push your pen across the desk”), đặt vào vai Aristotle (slide 5, 4 phút); chiếu hình máng Galilei, yêu cầu mô tả theo 3 bước (slide 6, 7 phút); nếu có mạng: dự đoán rồi chạy mô phỏng và chiếu video (slide 7, 6 phút).",
+          thucHien: "Học sinh làm thí nghiệm nhanh, trả lời câu hỏi trên slide; thảo luận nhóm đôi về máng 2 nằm ngang; ghi dự đoán trước khi xem mô phỏng.",
+          baoCao: "Học sinh mô tả thí nghiệm Galilei bằng câu tiếng Anh ngắn; lớp so sánh dự đoán với mô phỏng.",
+          ketLuan: "GV chốt: không cần lực để duy trì chuyển động; ma sát làm vật chuyển động chậm dần rồi dừng. Thiếu giờ thì bỏ slide 7."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Định luật 1 Newton và ý nghĩa; ví dụ vận dụng", en: "Newton's first law, its meaning and examples" }, slide: [8, 10], tiet: 1,
+        mucTieu: { vi: "Phát biểu định luật 1 Newton; nêu ý nghĩa: lực là nguyên nhân làm thay đổi vận tốc; giải thích vì sao vật chịu lực cân bằng thì đứng yên hoặc chuyển động thẳng đều.", en: "State Newton's first law; explain that a force changes velocity; explain why an object under balanced forces stays at rest or moves at constant velocity." },
+        noiDung: { vi: "Phát biểu định luật (SGK); quả cầu treo, vật trượt trên băng; ví dụ ô tô 2 000 N, quả cầu 0,5 kg; máy bay bay thẳng đều.", en: "The law (textbook wording); a hanging ball, a puck on ice; the 2 000 N car and the 0.5 kg ball; a plane at constant velocity." },
+        sanPham: { vi: "Định luật chép trong vở; F_c = 2 000 N; hợp lực 500 N; T = 5 N; trả lời được câu hỏi tàu Voyager.", en: "The law in notebooks; resistance 2 000 N; net force 500 N; T = 5 N; an answer to the Voyager question." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu Newton và cuốn Principia, yêu cầu chép, đọc to định luật (slide 8, 6 phút); giao vẽ lực lên quả cầu treo (slide 9, 6 phút); giao ví dụ theo cặp: “One does Example 1, the other does Example 2” (slide 10, 7 phút).",
+          thucHien: "Học sinh nói lại định luật bằng tiếng Anh với bạn; vẽ lực; giải ví dụ bằng máy tính cầm tay.",
+          baoCao: "Hai học sinh lên bảng trình bày ví dụ 1, 2; lớp bấm chọn đáp án câu máy bay.",
+          ketLuan: "GV chốt: hợp lực bằng 0 ⇔ vận tốc không đổi; lực không phải nguyên nhân duy trì chuyển động. Quay lại câu hỏi Voyager. Giao học thuộc định luật, đọc trước mục III."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Quán tính; thí nghiệm minh hoạ; khối lượng và mức quán tính", en: "Inertia: experiment, passengers, mass and inertia" }, slide: [11, 14], tiet: 2,
+        mucTieu: { vi: "Nêu khái niệm quán tính; làm thí nghiệm minh hoạ quán tính; giải thích hiện tượng hành khách trên xe; dùng mối liên hệ khối lượng – mức quán tính giải thích hiện tượng.", en: "Define inertia; do the inertia experiment; explain what happens to passengers; use the link between mass and inertia." },
+        noiDung: { vi: "Khái niệm quán tính, định luật quán tính; thí nghiệm kéo tờ giấy dưới cốc; thí nghiệm xe lăn – vật chắn (SGK); hành khách khi xe tăng tốc, phanh, rẽ; xe đẩy rỗng – đầy, xe tải chở cuộn thép.", en: "Inertia and the law of inertia; the paper-and-cup demo; the cart-and-stopper experiment; passengers when a car speeds up, brakes or turns; trolleys, lorries and steel coils." },
+        sanPham: { vi: "Kết quả thí nghiệm nhóm (vật nhỏ văng về phía trước, cách giữ vật); bảng hành khách a–b–c; câu trả lời “xe tải khó dừng hơn”.", en: "Group results (the object flies forwards; how to keep it on); the passenger table; “the lorry is harder to stop”." },
+        toChuc: {
+          chuyenGiao: "GV làm thí nghiệm kéo tờ giấy (slide 11, 5 phút); chia nhóm 4, phát bộ thí nghiệm xe lăn: “Work in groups of four. Do the experiment twice” (slide 12, 6 phút); chiếu tình huống hành khách (slide 13, 5 phút) và khối lượng – quán tính (slide 14, 4 phút).",
+          thucHien: "Nhóm làm thí nghiệm, thảo luận vì sao vật văng và cách giữ vật; học sinh “diễn” bằng cơ thể theo lệnh “The bus brakes!”; nêu thêm ví dụ.",
+          baoCao: "Đại diện nhóm báo cáo kết quả thí nghiệm; học sinh giải thích từng tình huống bằng một câu tiếng Anh.",
+          ketLuan: "GV chốt định nghĩa quán tính, định luật 1 = định luật quán tính; khối lượng càng lớn, mức quán tính càng lớn (Bài 15 sẽ học chính xác)."
+        } },
+      { ten: { vi: "Vận dụng: ứng dụng quán tính trong đời sống và an toàn giao thông", en: "Real life: using inertia and road safety" }, slide: [15, 16], tiet: 2,
+        mucTieu: { vi: "Giải thích các ứng dụng của quán tính; đề xuất biện pháp phòng tránh tai nạn giao thông do quán tính (thắt dây an toàn, giữ khoảng cách).", en: "Explain uses of inertia; suggest ways to prevent road accidents caused by inertia." },
+        noiDung: { vi: "Tra đầu búa, giũ bụi, chạy lấy đà; dây an toàn, khoảng cách an toàn, chằng buộc hàng, mũ bảo hiểm, tay vịn.", en: "Fixing a hammer head, shaking dust off, a run-up; seat belts, safe distance, tying down loads, helmets, handrails." },
+        sanPham: { vi: "Lựa chọn “đập cán búa” có giải thích; danh sách 3 quy tắc an toàn của nhóm.", en: "“Hit the handle” with a reason; each group's list of three safety rules." },
+        toChuc: {
+          chuyenGiao: "GV nêu câu hỏi tra đầu búa (slide 15, 3 phút): “Choose a or b and explain”; giao nhóm lập danh sách quy tắc an toàn (slide 16, 3 phút).",
+          thucHien: "Học sinh thảo luận cặp, chọn đáp án; nhóm viết 3 quy tắc vào giấy nháp.",
+          baoCao: "Học sinh giải thích bằng quán tính; một nhóm đọc danh sách quy tắc.",
+          ketLuan: "GV nhấn mạnh giáo dục an toàn giao thông: luôn thắt dây an toàn, giữ khoảng cách, không phóng nhanh, không phanh gấp."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: dự án infographic; phanh khẩn cấp tự động", en: "Digital skills and AI: infographic project; automatic emergency braking" }, slide: [17, 18], tiet: 2,
+        mucTieu: { vi: "Tìm kiếm, lọc video tin cậy (1.1.NC1b); cộng tác trên Padlet/Google Docs (2.4.NC1a); thiết kế infographic/video tuyên truyền (3.1.NC1b); phân tích vai trò và giới hạn của AI trong phanh tự động, trách nhiệm của con người (NLa, NLb).", en: "Search and filter trusted videos; collaborate on Padlet/Google Docs; design an infographic or video; analyse the role and limits of AI braking and human responsibility." },
+        noiDung: { vi: "Giao dự án nhóm và tiêu chí đánh giá; sơ đồ cảm biến → AI → phanh; tính quãng đường dừng 60 m và 44 m (số liệu giả định).", en: "The group project and checklist; sensors → AI → brakes; stopping distances 60 m and 44 m (assumed data)." },
+        sanPham: { vi: "Bài đăng Padlet và infographic/video của nhóm (nộp sau 1 tuần); lời giải 20 m, 4 m, 40 m; ý kiến về trách nhiệm của người lái.", en: "Each group's Padlet post and infographic/video (due in one week); answers 20 m, 4 m, 40 m; views on the driver's responsibility." },
+        toChuc: {
+          chuyenGiao: "GV giao nhiệm vụ dự án và tiêu chí (slide 17, 4 phút); chiếu sơ đồ phanh khẩn cấp tự động, giao tính quãng đường: “Speed times reaction time” (slide 18, 5 phút).",
+          thucHien: "Nhóm phân công tìm video, đăng Padlet; học sinh tính quãng đường phản ứng và tổng quãng đường dừng.",
+          baoCao: "Học sinh đọc kết quả; lớp chọn đáp án câu hỏi dùng điện thoại khi lái.",
+          ketLuan: "GV chốt: AI giúp phanh sớm hơn nhưng không xoá được quán tính; con người giữ quyền kiểm soát và chịu trách nhiệm. Dự án làm ở nhà."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [19, 20], tiet: 2,
+        mucTieu: { vi: "Vận dụng định luật 1 Newton và khái niệm quán tính giải câu hỏi, bài tập.", en: "Use Newton's first law and inertia in questions and problems." },
+        noiDung: { vi: "Chọn câu đúng, bài xe trượt 60 N (phần thêm); trò chơi hộp quà bí mật 8 ô.", en: "Choose the correct statement, the 60 N sledge (extra); the 8-box mystery game." },
+        sanPham: { vi: "Đáp án C và lời giải bài xe trượt; điểm các đội trong trò chơi.", en: "Answer C and the sledge solution; team scores." },
+        toChuc: {
+          chuyenGiao: "GV giao câu chọn đúng, làm cá nhân 2 phút (slide 19, nếu còn giờ); tổ chức trò chơi hộp quà 4 đội (slide 20, 5 phút).",
+          thucHien: "Học sinh làm cá nhân rồi đối chiếu với bạn; các đội chọn hộp, bàn 20 giây và trả lời.",
+          baoCao: "Đội trả lời bằng tiếng Anh được 2 điểm, tiếng Việt 1 điểm.",
+          ketLuan: "GV sửa các hiểu lầm: “vật chuyển động được là nhờ có lực”; “không có lực thì vật dừng ngay”."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [21, 24], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức và từ vựng; kiểm tra nhanh; giao nhiệm vụ về nhà.", en: "Sum up knowledge and vocabulary; quick check; give homework." },
+        noiDung: { vi: "Ghép thẻ Anh – Việt; đúng/sai (phần thêm); phần Ghi nhớ; nhiệm vụ về nhà; lời chào.", en: "Matching cards; true or false (extra); Remember box; homework; goodbye." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà.", en: "Game results; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 21, 3 phút), đúng/sai nếu còn giờ (slide 22); chiếu tổng kết (slide 23, 2 phút).",
+          thucHien: "Mỗi đội cử một bạn lên ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ đúng/sai.",
+          baoCao: "Học sinh trả lời câu hỏi “What is inertia?”.",
+          ketLuan: "GV giao hoàn thành dự án infographic, giải thích hiện tượng giũ bụi, xe tải đi chậm; đọc trước Bài 15; chào lớp (slide 24)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -43,7 +146,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks.", "Các em lấy vở ra."]
       ],
       tu: [["dynamics", "/daɪˈnæmɪks/", "động lực học"], ["law", "/lɔː/", "định luật"], ["force", "/fɔːs/", "lực"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 12, 13). Tiết 1: khởi động (tàu Voyager), I. Lực và chuyển động (Aristotle, thí nghiệm Galilei), II. Định luật 1 Newton và ý nghĩa, ví dụ lực cân bằng (slide 1–9). Tiết 2: III. Quán tính (khái niệm, thí nghiệm xe lăn, hành khách trên xe, khối lượng và mức quán tính), ứng dụng, an toàn giao thông, hoạt động năng lực số/AI, trò chơi, củng cố (slide 10–22). PowerPoint 83 MB trong danh sách chưa đọc được; tiến trình theo tệp “Bai 14 - Dinh luat I Newton.pptx” của thầy và SGK."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 12, 13). Tiết 1: khởi động (tàu Voyager), I. Lực và chuyển động (Aristotle, thí nghiệm Galilei; slide 7 thí nghiệm mô phỏng/video là phần thêm), II. Định luật 1 Newton và ý nghĩa, ví dụ lực cân bằng (slide 1–10). Tiết 2: III. Quán tính (khái niệm, thí nghiệm xe lăn, hành khách trên xe, khối lượng và mức quán tính), ứng dụng, an toàn giao thông, hoạt động năng lực số/AI, trò chơi, củng cố (slide 11–23). PowerPoint 83 MB trong danh sách chưa đọc được; tiến trình theo tệp “Bai 14 - Dinh luat I Newton.pptx” của thầy và SGK."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -95,7 +198,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Have you ever used Padlet or Google Docs to work in a group?", "Em đã từng dùng Padlet hoặc Google Docs để làm việc nhóm chưa?", "Yes/No – free answer (học sinh tự trả lời)."]],
       tu: [["infographic", "/ˌɪnfəʊˈɡræfɪk/", "đồ hoạ thông tin"], ["sensor", "/ˈsensə(r)/", "cảm biến"], ["responsibility", "/rɪˌspɒnsəˈbɪləti/", "trách nhiệm"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLb). Các năng lực này được thực hiện ở slide 16 (dự án nhóm: tìm video, Padlet/Google Docs, infographic) và slide 17 (phanh khẩn cấp tự động, trách nhiệm của con người)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLb). Các năng lực này được thực hiện ở slide 17 (dự án nhóm: tìm video, Padlet/Google Docs, infographic) và slide 18 (phanh khẩn cấp tự động, trách nhiệm của con người)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -196,7 +299,58 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “Galilei bố trí thí nghiệm như Hình” (Galilei 1564–1642; bi lên máng 2 thấp hơn độ cao ban đầu vì ma sát; máng 2 nằm ngang → lăn mãi). Hình dùng lại từ trang bài học (vẽ trường hợp lí tưởng không ma sát: bi lên đúng độ cao h) – nói rõ cho học sinh sự khác nhau giữa thực tế và lí tưởng."
     },
 
-    /* ===== 7. Định luật 1 Newton ===== */
+    /* ===== 7. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng ý tưởng của Galilei: mô phỏng và thí nghiệm thật", en: "Test Galileo's idea: a simulation and a real experiment" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Lực và chuyển động (PhET Forces and Motion: Basics) – màn hình Friction", en: "Forces and Motion: Basics (PhET) – Friction screen" },
+              url: "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_all.html?locale=en",
+              nguon: "PhET – University of Colorado Boulder, miễn phí", kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Forces and Motion: Basics”",
+              ds: [
+                { vi: "Chọn màn hình Friction, bật hiển thị Forces, Speed; kéo thanh Friction về None (không ma sát).", en: "Open the Friction screen, turn on Forces and Speed; move the Friction slider to None." },
+                { vi: "Đẩy thùng hàng một lúc (lực đẩy khoảng 100 N) rồi đưa lực đẩy về 0. Dự đoán: thùng dừng lại hay tiếp tục chuyển động?", en: "Push the crate for a while (about 100 N), then set the applied force to 0. Predict: will the crate stop or keep moving?" },
+                { vi: "Quan sát: không ma sát, hợp lực bằng 0 → tốc độ giữ nguyên. Đặt lại ma sát → thùng chậm dần rồi dừng.", en: "Observe: no friction, net force zero → the speed stays the same. Turn friction back on → the crate slows down and stops." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Thí nghiệm thật: máng nghiêng Galilei và quán tính", en: "Real experiment: Galileo's ramp and inertia" },
+              yt: "0xheym1tmeM",
+              nguon: "YouTube – kênh Bill McLay, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Galileo Ramp and Inertia”, tác giả “Bill McLay”",
+              ds: [
+                { vi: "Hỏi trước khi xem: máng thứ hai càng thoải thì bi lăn được xa hơn hay gần hơn?", en: "Ask before watching: the less steep the second ramp, does the ball roll further or less far?" },
+                { vi: "Kết luận: nếu không có ma sát và máng nằm ngang, bi sẽ lăn mãi – không cần lực để duy trì chuyển động.", en: "Conclude: with no friction and a flat ramp, the ball would roll for ever – no force is needed to keep it moving." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's test Galileo's idea with a simulation.", "Chúng ta kiểm tra ý tưởng của Galilei bằng một mô phỏng."],
+        ["First, I set the friction to none. I push the crate, then I stop pushing.", "Trước tiên, thầy/cô đặt ma sát bằng không. Thầy/cô đẩy thùng hàng, rồi ngừng đẩy."],
+        ["Look at the speed. It does not change. No force is needed to keep it moving.", "Nhìn tốc độ. Nó không thay đổi. Không cần lực để duy trì chuyển động."],
+        ["Now watch a real ramp. Compare it with Galileo's picture.", "Bây giờ xem một máng nghiêng thật. So sánh với hình của Galilei."]
+      ],
+      hoiGV: [
+        ["With no friction, what happens when we stop pushing?", "Không có ma sát, khi ngừng đẩy thì thùng thế nào?", "It keeps moving at the same speed (tiếp tục chuyển động với tốc độ không đổi)."],
+        ["With friction, why does the crate stop?", "Có ma sát, vì sao thùng dừng lại?", "Friction is the only horizontal force, so the net force is not zero (ma sát là lực duy nhất theo phương ngang, hợp lực khác 0)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch the speedometer in the simulation.", "Quan sát đồng hồ tốc độ trong mô phỏng."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["crate", "/kreɪt/", "thùng hàng"], ["applied force", "/əˈplaɪd fɔːs/", "lực tác dụng (lực đẩy)"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"]],
+      meo: "Slide thêm: kiểm chứng thí nghiệm lí tưởng của Galilei (slide 6) trước khi phát biểu định luật 1. Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET nhúng được; video tiếng Anh, không phải video SGK – thầy/cô xem trước để chọn đoạn (chỉ kiểm tra được tiêu đề). Không có mạng: bỏ qua, làm thí nghiệm đẩy bút trên mặt bàn và mặt kính.",
+      them: true
+    },
+
+    /* ===== 8. Định luật 1 Newton ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 1 · II. Định luật 1 Newton", en: "Period 1 · II. Newton's first law" },
@@ -233,7 +387,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, mục “II. Định luật I Newton” (1687, Newton 1642–1727, cuốn Principia). Câu trắc nghiệm lấy từ PowerPoint Bài 16 của thầy (phần ôn tập “Câu 1”). Lưu ý cách viết “thẳng đều” = straight line at constant speed = constant velocity."
     },
 
-    /* ===== 8. Ý nghĩa ===== */
+    /* ===== 9. Ý nghĩa ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 1 · II. Định luật 1 Newton", en: "Period 1 · II. Newton's first law" },
@@ -247,7 +401,7 @@ window.BAI_GIANG = {
             ] },
             { ds: [
               { vi: "a) Quả cầu treo đứng yên: lực căng T⃗ cân bằng trọng lực P⃗.", en: "a) The hanging ball stays at rest: the tension T⃗ balances the weight P⃗." },
-              { vi: "b) Người trượt ván (vật trượt trên băng) giữ nguyên vận tốc: trọng lực cân bằng phản lực, ma sát gần như bằng 0.", en: "b) A skateboarder (a puck on ice) keeps the same velocity: weight balances the normal force, and friction is almost zero." }
+              { vi: "b) Người trượt ván (vật trượt trên băng) giữ nguyên vận tốc: trọng lực cân bằng phản lực, ma sát gần như bằng 0.", en: "b) A skateboarder (or a puck sliding on ice) keeps the same velocity: the weight balances the normal force, and friction is almost zero." }
             ] } ]
         ] },
         { hoi: {
@@ -275,14 +429,16 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, mục “Ý nghĩa của định luật I Newton” (quả cầu treo, người trượt ván; “lực không phải là nguyên nhân gây ra chuyển động…”) và câu hỏi “vật nằm yên trên mặt bàn…”. Đây là năng lực của Phụ lục I: giải thích vật chịu lực cân bằng thì đứng yên hoặc chuyển động thẳng đều. Hình b vẽ vật trượt trên băng thay cho người trượt ván để dễ biểu diễn lực."
     },
 
-    /* ===== 9. Ví dụ lực cân bằng ===== */
+    /* ===== 10. Ví dụ lực cân bằng ===== */
     {
       phut: 7,
       hd: { vi: "Tiết 1 · II. Định luật 1 Newton", en: "Period 1 · II. Newton's first law" },
       tieu: { vi: "Ví dụ: Vận dụng định luật 1 Newton", en: "Examples: using the first law" },
       khoi: [
         { cot: [
-          [ { p: { vi: "**Ví dụ 1.** Một ô tô chạy thẳng đều trên đường nằm ngang. Lực kéo của động cơ là 2 000 N. a) Tính tổng lực cản tác dụng lên xe. b) Nếu lực kéo tăng lên 2 500 N, lực cản không đổi, xe còn chuyển động thẳng đều không?", en: "**Example 1.** A car moves at constant velocity on a flat road. The driving force is 2 000 N. a) Find the total resistive force. b) If the driving force rises to 2 500 N and the resistance stays the same, does the car still move at constant velocity?" } },
+          [ { hinh: "vl10-bai14/o-to-thang-deu.svg", w: 640, h: 300, alt: "Ô tô chạy thẳng đều: lực kéo 2 000 N cân bằng lực cản 2 000 N, phản lực cân bằng trọng lực",
+              chu: { vi: "Ví dụ 1: F_k = F_c, N = P → hợp lực bằng 0.", en: "Example 1: F_k = F_c, N = P → net force = 0." } },
+            { p: { vi: "**Ví dụ 1.** Một ô tô chạy thẳng đều trên đường nằm ngang. Lực kéo của động cơ là 2 000 N. a) Tính tổng lực cản tác dụng lên xe. b) Nếu lực kéo tăng lên 2 500 N, lực cản không đổi, xe còn chuyển động thẳng đều không?", en: "**Example 1.** A car moves at constant velocity on a flat road. The driving force is 2 000 N. a) Find the total resistive force. b) If the driving force rises to 2 500 N and the resistance stays the same, does the car still move at constant velocity?" } },
             { ds: [
               { vi: "a) Thẳng đều ⇒ hợp lực = 0 ⇒ **F_c = F_k = 2 000 N**, ngược chiều chuyển động.", en: "a) Constant velocity ⇒ net force = 0 ⇒ **resistance = 2 000 N**, opposite to the motion." },
               { vi: "b) Hợp lực = 2 500 − 2 000 = **500 N** ≠ 0, hướng về phía trước ⇒ xe **chạy nhanh dần**, không còn thẳng đều.", en: "b) Net force = 2 500 − 2 000 = **500 N** ≠ 0, forwards ⇒ the car **speeds up**; it no longer moves at constant velocity." }
@@ -314,14 +470,14 @@ window.BAI_GIANG = {
       meo: "Ví dụ 1, 2 lấy từ trang bài học vl10-b14 (đã tính lại: 2 500 − 2 000 = 500 N; 0,5 · 10 = 5 N). Kết thúc tiết 1: quay lại câu hỏi khởi động về tàu Voyager. Giao về nhà: học thuộc định luật, đọc trước mục III. Quán tính."
     },
 
-    /* ===== 10. Quán tính ===== */
+    /* ===== 11. Quán tính ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · III. Quán tính", en: "Period 2 · III. Inertia" },
       tieu: { vi: "1. Quán tính là gì?", en: "1. What is inertia?" },
       khoi: [
         { ghiNho: [
-          { vi: "**Quán tính** là tính chất của mọi vật có xu hướng **bảo toàn vận tốc** cả về hướng và độ lớn (bảo toàn trạng thái đứng yên hay chuyển động).", en: "**Inertia** is the property of every object to tend to **keep its velocity**, both its size and its direction (to keep its state of rest or motion)." },
+          { vi: "**Quán tính** là tính chất của mọi vật có xu hướng **bảo toàn vận tốc** cả về hướng và độ lớn (bảo toàn trạng thái đứng yên hay chuyển động).", en: "**Inertia** is the tendency of every object to **keep its velocity**, both in size and in direction (to stay at rest or to keep moving)." },
           { vi: "Do có quán tính, vận tốc của vật không thể thay đổi tức thời. Định luật 1 Newton còn gọi là **định luật quán tính**; chuyển động thẳng đều gọi là **chuyển động theo quán tính**.", en: "Because of inertia, an object's velocity cannot change instantly. Newton's first law is also called **the law of inertia**; uniform straight-line motion is **motion by inertia**." }
         ] },
         { ds: [
@@ -349,7 +505,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, mục “III. Quán tính – 1. Quán tính” (tính chất bảo toàn trạng thái đứng yên hay chuyển động; xu hướng bảo toàn vận tốc cả hướng và độ lớn; ví dụ tay đua va chạm). Làm nhanh thí nghiệm tờ giấy dưới cốc (dùng cốc nhựa, ít nước) thay video."
     },
 
-    /* ===== 11. Thí nghiệm minh hoạ quán tính ===== */
+    /* ===== 12. Thí nghiệm minh hoạ quán tính ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · III. Quán tính", en: "Period 2 · III. Inertia" },
@@ -379,7 +535,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “Hoạt động – Thí nghiệm minh hoạ quán tính” (ván 1 m, xe lăn, vật nhỏ, vật chắn; thảo luận: vì sao vật văng, làm thế nào để vật không văng). Hình tự vẽ minh hoạ. Liên hệ ngay: vật nhỏ ~ hành khách, dây buộc ~ dây an toàn."
     },
 
-    /* ===== 12. Hành khách trên xe ===== */
+    /* ===== 13. Hành khách trên xe ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · III. Quán tính", en: "Period 2 · III. Inertia" },
@@ -416,7 +572,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “Mô tả và giải thích điều gì xảy ra đối với một hành khách ngồi trong ô tô” (a tăng tốc, b phanh gấp, c rẽ nhanh sang trái). Cho học sinh “diễn” bằng cơ thể theo lệnh tiếng Anh để nhớ lâu. Hình dùng lại từ trang bài học."
     },
 
-    /* ===== 13. Khối lượng và mức quán tính ===== */
+    /* ===== 14. Khối lượng và mức quán tính ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · III. Quán tính", en: "Period 2 · III. Inertia" },
@@ -448,7 +604,7 @@ window.BAI_GIANG = {
       meo: "Theo Phụ lục I (sử dụng mối liên hệ khối lượng – mức quán tính, vật nặng khó thay đổi vận tốc hơn) và ví dụ “cuộn thép dồn về phía cabin” trong PowerPoint của thầy. Bài 15 sẽ nêu chính xác: khối lượng là đại lượng đặc trưng cho mức quán tính."
     },
 
-    /* ===== 14. Ứng dụng quán tính ===== */
+    /* ===== 15. Ứng dụng quán tính ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
@@ -476,7 +632,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “2. Ứng dụng quán tính trong đời sống” (câu hỏi tra đầu búa: a) đập cán búa, b) đập đầu búa → chọn a). Các ví dụ giũ bụi, chạy lấy đà lấy từ trang bài học."
     },
 
-    /* ===== 15. An toàn giao thông ===== */
+    /* ===== 16. An toàn giao thông ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
@@ -509,7 +665,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, câu hỏi “thắt dây an toàn” và câu hỏi 5 “Giải thích nguyên nhân của nhiều vụ tai nạn giao thông liên quan đến quán tính…”; đúng yêu cầu Phụ lục I: đề xuất biện pháp phòng chống tai nạn (thắt dây an toàn, giữ khoảng cách khi phanh gấp). Danh sách quy tắc của nhóm là đầu vào cho dự án năng lực số ở slide sau."
     },
 
-    /* ===== 16. Năng lực số: dự án nhóm ===== */
+    /* ===== 17. Năng lực số: dự án nhóm ===== */
     {
       phut: 4,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -540,7 +696,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động theo năng lực số của Phụ lục I/III (1.1.NC1b tìm kiếm video mô phỏng va chạm; 2.4.NC1a Padlet/Google Docs; 3.1.NC1b infographic/video tuyên truyền). Trên lớp chỉ giao nhiệm vụ và tiêu chí (4 phút); nhóm làm ở nhà, nộp trong 1 tuần. Lớp không có mạng: vẽ infographic trên giấy A3, chụp ảnh nộp sau. Nhắc học sinh: không đăng ảnh bạn bè khi chưa được đồng ý."
     },
 
-    /* ===== 17. AI: phanh khẩn cấp tự động ===== */
+    /* ===== 18. AI: phanh khẩn cấp tự động ===== */
     {
       phut: 5,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -618,7 +774,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm. Câu trắc nghiệm lấy từ PowerPoint Bài 16 của thầy (phần ôn tập “Câu 3”, đáp án c). Bài xe trượt là bài tự soạn để luyện định luật 1 (60 N = 60 N). Có thể giao về nhà."
     },
 
-    /* ===== 19. Hộp quà bí mật ===== */
+    /* ===== 20. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -660,7 +816,7 @@ window.BAI_GIANG = {
       meo: "Ôn các ý chính của bài: định luật, thí nghiệm Galilei, lực cân bằng, quán tính khi xe rẽ, khối lượng – mức quán tính, an toàn giao thông, AI. Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
     },
 
-    /* ===== 20. Củng cố: ghép thẻ ===== */
+    /* ===== 21. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -723,7 +879,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Với câu sai, yêu cầu học sinh sửa thành câu đúng bằng tiếng Anh để được cộng điểm."
     },
 
-    /* ===== 22. Tổng kết ===== */
+    /* ===== 23. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -737,7 +893,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành dự án nhóm: bài đăng Padlet và infographic/video “Quán tính và an toàn giao thông” (slide 16).", en: "Finish the group project: your Padlet post and infographic/video “Inertia and road safety” (slide 16)." },
+          { vi: "Hoàn thành dự án nhóm: bài đăng Padlet và infographic/video “Quán tính và an toàn giao thông” (slide 17).", en: "Finish the group project: your Padlet post and infographic/video “Inertia and road safety” (slide 17)." },
           { vi: "Giải thích bằng quán tính: vì sao khi giũ quần áo, bụi bay ra? Vì sao xe tải chở nặng phải đi chậm?", en: "Explain with inertia: why does dust fly off when we shake clothes? Why must heavy lorries drive slowly?" },
           { vi: "Đọc trước Bài 15. Định luật 2 Newton.", en: "Read Lesson 15. Newton's second law." }
         ] }

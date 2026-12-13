@@ -8,8 +8,8 @@
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 1 tiết, tuần 9, phòng thực hành;
      năng lực số 1.3.NC1a, 5.1.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
    - Trang bài học bai/vl10-b11-thuc-hanh-roi-tu-do.json (tên tiếng Anh, số liệu mẫu 0,200–0,800 m, ví dụ).
-   Hình: dùng lại ../bai/hinh/vl10-b11-bo-tri-thi-nghiem.svg, ../bai/hinh/vl10-b11-do-thi-s-t2.svg (nhãn tiếng Việt);
-   hình mới trong thư mục vl10-bai11/: do-thi-v-t.svg (đồ thị v – t từ số liệu minh hoạ), he-thong-do-tu-dong.svg (sơ đồ hệ thống đo tự động).
+   Hình (thư mục vl10-bai11/): bo-tri-thi-nghiem.svg, do-thi-s-t2.svg (bản song ngữ chép từ ../bai/hinh/vl10-b11-*.svg,
+   sơ đồ bộ thí nghiệm có đánh số (1)–(7) khớp danh sách dụng cụ); do-thi-v-t.svg (đồ thị v – t từ số liệu minh hoạ), he-thong-do-tu-dong.svg (sơ đồ hệ thống đo tự động).
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến (tổng các slide chính ≈ 45 phút).
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
@@ -18,11 +18,115 @@
      (1,000 và 1,200 m?) → bảng mẫu giữ 0,400; 0,600; 0,800 m, hai hàng cuối để trống cho thầy/cô điền theo chiều dài giá đỡ.
    - Số liệu đo ở slide "Xử lí số liệu" là SỐ LIỆU MINH HOẠ (khớp trang bài học và hình đồ thị s – t²), không phải số liệu SGK.
    - Sai số dụng cụ của đồng hồ hiện số lấy bằng 0,001 s (một đơn vị hiển thị), của thước lấy 0,001 m; đổi nếu tổ quy ước khác.
-   - Bước 7 của PowerPoint ("thực hiện lại các thao tác 3, 4, 5, 6 bốn lần nữa") được hiểu theo bảng số liệu: mỗi quãng đường đo 5 lần. */
+   - Bước 7 của PowerPoint ("thực hiện lại các thao tác 3, 4, 5, 6 bốn lần nữa") được hiểu theo bảng số liệu: mỗi quãng đường đo 5 lần.
+   Rà soát 13/12/2026: rà lại vật lí, sai số, đáp số (đúng: 9,80; 9,78; 9,80; 9,80 m/s²; δg ≈ 0,82%; Δg ≈ 0,08 m/s²; 9,83 m/s²),
+     tiếng Anh, IPA (đúng); bảng số liệu slide 10 điền 1,000 m và 1,200 m cho hai hàng cuối (khớp dãy 0,4 – 1,2 m của bảng lời
+     giải SGK trên vietjack.com – thầy kiểm tra lại với chiều dài máng); thêm câu hỏi SGK “có dùng bi thép thay trụ thép được
+     không?” (slide 5); hình bộ thí nghiệm và đồ thị s – t² làm bản song ngữ; thêm slide 9 thí nghiệm (2 video: Physics Online
+     esfy8_u01KA, video tiếng Việt KNTT MlOjCh3YesI); thêm khbd (1 tiết, 8 hoạt động); đánh số lại slide.
+     Thầy xem lại: nội dung video tiếng Việt (chỉ kiểm tra được tiêu đề); MODE của đồng hồ (slide dùng A ↔ B). */
 window.BAI_GIANG = {
   ma: "vl10-bai11",
   tomTat: "../#/bai/bai-11-thuc-hanh-do-gia-toc-roi-tu-do",
   tieuDe: { vi: "Bài 11. Thực hành: Đo gia tốc rơi tự do", en: "Lesson 11. Practical: measuring free-fall acceleration" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai11.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "1 tiết (45 phút) · tuần 9 theo kế hoạch giáo dục · phòng thực hành",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, máy chiếu (hoặc TV), loa; bài giảng song ngữ này; mạng Internet nếu chiếu video (slide 9).", en: "Computer, projector (or TV), speakers; this bilingual slideshow; Internet for the videos (slide 9)." },
+        { vi: "Mỗi nhóm một bộ thí nghiệm đo gia tốc rơi tự do: máng đứng có dây dọi, trụ thép, nam châm điện N, cổng quang điện E, giá đỡ có đế ba chân và vít chỉnh, đồng hồ đo thời gian hiện số (MC964), công tắc kép; hộp hoặc khăn mềm để hứng vật.", en: "One free-fall set per group: vertical frame with plumb line, steel cylinder, electromagnet N, photogate E, stand with levelling screws, digital timer (MC964), double switch; a box or soft cloth to catch the cylinder." },
+        { vi: "Mẫu báo cáo thực hành, bảng số liệu in sẵn (5 quãng đường × 5 lần đo); tệp bảng tính mẫu.", en: "Lab report forms, printed data tables (5 distances × 5 trials); a sample spreadsheet file." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), máy tính cầm tay, thước kẻ, giấy kẻ ô (vẽ đồ thị).", en: "Physics 10 textbook, calculator, ruler, graph paper." },
+        { vi: "Ôn Bài 3 (sai số phép đo) và Bài 10 (sự rơi tự do, s = ½gt²); đọc trước Bài 11; mỗi nhóm một điện thoại hoặc máy tính có bảng tính nếu được phép.", en: "Review Lesson 3 (measurement errors) and Lesson 10 (free fall, s = ½gt²); read Lesson 11; one phone or computer with a spreadsheet per group, if allowed." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: ổn định nhóm, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Ổn định nhóm thực hành; ôn kiến thức rơi tự do (Bài 10); nêu vấn đề “vật rơi rất nhanh, đo g bằng cách nào?”.", en: "Organise lab groups; review free fall; raise the question “objects fall very fast – how can we measure g?”." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; ô chữ 7 hàng ôn Bài 10, từ khoá GRAVITY.", en: "Objectives, digital skills and AI; a 7-row crossword reviewing Lesson 10, keyword GRAVITY." },
+        sanPham: { vi: "Từ khoá GRAVITY; công thức s = ½gt², v = gt nhắc lại.", en: "The keyword GRAVITY; the formulas s = ½gt² and v = gt recalled." },
+        toChuc: {
+          chuyenGiao: "GV chia nhóm 4–5 học sinh, mỗi nhóm một bộ dụng cụ, nhắc chưa chạm vào thiết bị (slide 1); giới thiệu mục tiêu và năng lực số (slide 2–3, 2 phút); tổ chức ô chữ (slide 4).",
+          thucHien: "Các nhóm chọn hàng, trả lời bằng tiếng Anh, đánh vần từ; làm nhanh 3–4 hàng rồi đoán từ khoá (khoảng 4 phút).",
+          baoCao: "Nhóm trả lời đúng đọc to từ; một học sinh viết lại công thức s = ½gt² lên bảng.",
+          ketLuan: "GV chốt: rơi tự do không vận tốc đầu có s = ½gt² → nếu đo được s và t sẽ tính được g; dẫn vào phần phương án."
+        } },
+      { ten: { vi: "Hình thành kiến thức: phương án, dụng cụ, nguyên tắc hoạt động và các bước tiến hành", en: "Planning, equipment and procedure" }, slide: [5, 9], tiet: 1,
+        mucTieu: { vi: "Phân tích, chọn phương án đo g tối ưu; hiểu tính năng, nguyên tắc hoạt động của đồng hồ hiện số và cổng quang điện; nắm các bước tiến hành và quy tắc an toàn (5.2.NC1b).", en: "Compare methods and choose the best way to measure g; understand the digital timer and the photogate; learn the procedure and safety rules." },
+        noiDung: { vi: "g = 2s/t²; bảng so sánh 3 phương án; 7 bộ phận của bộ thí nghiệm; cổng quang, MODE A ↔ B, RESET; 7 bước tiến hành; video thí nghiệm thật (slide 9, phần thêm).", en: "g = 2s/t²; comparing three methods; the 7 parts of the set; photogate, MODE A ↔ B, RESET; the 7 steps; real-experiment videos (slide 9, optional)." },
+        sanPham: { vi: "Công thức g = 2s/t²; lựa chọn phương án nam châm điện – cổng quang – đồng hồ hiện số; học sinh chỉ đúng từng bộ phận; đáp án câu hỏi nhanh slide 5, 7.", en: "The formula g = 2s/t²; the chosen method; students point to each part; answers to the quick questions on slides 5 and 7." },
+        toChuc: {
+          chuyenGiao: "GV hỏi “Can we use a hand stopwatch?” và giao nhóm so sánh 3 phương án trong 1 phút (slide 5); yêu cầu nhóm tìm và chỉ 7 bộ phận (slide 6); giải thích cổng quang, đồng hồ (slide 7); nhóm trưởng đọc 7 bước cho nhóm (slide 8); nếu có mạng chiếu video 2–3 phút (slide 9).",
+          thucHien: "Học sinh thảo luận nhóm, đối chiếu dụng cụ thật với danh sách, báo ngay nếu thiếu; quan sát mặt trước, mặt sau đồng hồ; đọc các bước, ghi lỗi thao tác cần tránh khi xem video.",
+          baoCao: "Đại diện nhóm nêu phương án chọn và lí do; lớp chọn đáp án câu hỏi nhanh; một nhóm nhắc lại thứ tự RESET → nhấn công tắc → ghi số.",
+          ketLuan: "GV chốt: dùng trụ thép nhỏ, nặng (lực cản không đáng kể); đồng hồ đếm từ tín hiệu ổ A (nhả vật) đến tín hiệu ổ B (vật chắn cổng quang); luôn chỉnh dây dọi và nhấn RESET trước mỗi lần đo; an toàn – không đứng dưới vật rơi."
+        } },
+      { ten: { vi: "Thực hành: các nhóm đo và ghi bảng số liệu", en: "Groups measure and record data" }, slide: [10, 10], tiet: 1,
+        mucTieu: { vi: "Lắp ráp, vận hành bộ dụng cụ; thu thập số liệu s, t nhanh, chính xác; ghi số liệu trung thực (1.3.NC1a, 5.1.NC1a).", en: "Set up and run the equipment; collect s and t data quickly and accurately; record honestly." },
+        noiDung: { vi: "Mỗi nhóm đo 5 quãng đường (0,400 – 1,200 m) × 5 lần; phân công 4 vai; tra bảng xử lí sự cố (slide 15) khi gặp lỗi.", en: "Each group measures 5 distances (0.400 – 1.200 m) × 5 trials; four roles; use the troubleshooting table (slide 15) if needed." },
+        sanPham: { vi: "Bảng số liệu gốc của nhóm (25 lần đo), có ghi chú lần đo lại.", en: "Each group's raw data table (25 readings) with notes on repeated trials." },
+        toChuc: {
+          chuyenGiao: "GV giao nhiệm vụ: “Measure each distance five times. Write every number you read.” (slide 10), thời gian 10 phút; phân công thả vật – đọc đồng hồ – ghi số liệu – đo s, kiểm tra dây dọi.",
+          thucHien: "Các nhóm chỉnh dây dọi, đo theo 7 bước, ghi số liệu vào bảng in sẵn hoặc bảng tính; gặp sự cố thì tra bảng slide 15 trước khi hỏi GV; GV đi quanh hỗ trợ, nhắc an toàn.",
+          baoCao: "Hết 10 phút, các nhóm dừng, tắt đồng hồ; nhóm trưởng báo số lần đo xong và sự cố đã gặp.",
+          ketLuan: "GV nhận xét tác phong làm việc, nhắc ghi đúng số liệu thật kể cả số lạ (đo lại và ghi chú); nhóm chưa xong đo tiếp 3 quãng đường đầu."
+        } },
+      { ten: { vi: "Hình thành kiến thức: xử lí số liệu, sai số và đồ thị", en: "Processing the data: errors and graphs" }, slide: [11, 13], tiet: 1,
+        mucTieu: { vi: "Phân biệt sai số hệ thống, sai số ngẫu nhiên; tính g trung bình, sai số phép đo trực tiếp (t) và gián tiếp (g); ghi kết quả đúng chữ số có nghĩa; vẽ, đọc đồ thị s – t², v – t.", en: "Tell systematic from random errors; find mean g, the errors of t and g; write the result with the right significant figures; draw and read the s–t² and v–t graphs." },
+        noiDung: { vi: "Δt = Δt̄ + Δt_dc; δg = δs + 2δt; Δg = δg·ḡ; ví dụ số liệu minh hoạ (g = 9,80 ± 0,08 m/s²); đồ thị s – t² (độ dốc g/2), v – t (độ dốc g).", en: "Δt = Δt̄ + Δt_dc; δg = δs + 2δt; Δg = δg·ḡ; the worked example (g = 9.80 ± 0.08 m/s²); the s–t² graph (slope g/2) and the v–t graph (slope g)." },
+        sanPham: { vi: "Đáp án câu hỏi nhanh (δg = 1,0%; g = 9,70 m/s²); g và Δg tính từ số liệu của nhóm.", en: "Quick-question answers (δg = 1.0%; g = 9.70 m/s²); g and Δg from each group's data." },
+        toChuc: {
+          chuyenGiao: "GV trình bày sai số và công thức (slide 11), hướng dẫn ví dụ (slide 12), giới thiệu dạng đồ thị (slide 13); giao các nhóm tính t̄, g cho 2 quãng đường của nhóm mình.",
+          thucHien: "Học sinh dùng máy tính cầm tay theo đúng các bước của ví dụ; một bạn kiểm tra chéo phép tính của bạn khác.",
+          baoCao: "Hai nhóm đọc kết quả g ± Δg; lớp chọn đáp án câu hỏi nhanh slide 11 và 13.",
+          ketLuan: "GV chốt: t có mũ 2 nên sai số tỉ đối của t tính hai lần – đo thời gian chính xác là quan trọng nhất; đồ thị s – t² là đường thẳng qua gốc → rơi tự do nhanh dần đều; g = 2 × độ dốc."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: bảng tính, xử lí sự cố, hệ thống đo tự động", en: "Digital skills and AI" }, slide: [14, 16], tiet: 1,
+        mucTieu: { vi: "Tổ chức, lưu trữ số liệu bằng bảng tính (1.3.NC1a); nhận ra và khắc phục sự cố kĩ thuật (5.1.NC1a); mô tả quy trình thu thập – xử lí – đánh giá dữ liệu như hệ thống AI, đầu vào – đầu ra của hệ thống đo tự động (NLc, NLd).", en: "Organise and store data in a spreadsheet; find and fix technical faults; describe data collection – processing – evaluation like an AI system, and the input and output of an automatic measuring system." },
+        noiDung: { vi: "Các công thức AVERAGE, AVEDEV, =2*A2/G2^2, đồ thị phân tán và đường xu hướng; bảng 4 sự cố thường gặp; sơ đồ đầu vào → xử lí → dữ liệu → đầu ra.", en: "AVERAGE, AVEDEV, =2*A2/G2^2, a scatter chart and trendline; four common faults; the input → process → data → output diagram." },
+        sanPham: { vi: "Tệp bảng tính của nhóm đặt tên đúng quy ước; câu trả lời đầu vào: tia hồng ngoại bị chắn – đầu ra: t, rồi g.", en: "Each group's spreadsheet with a clear file name; the answer input = blocked beam, output = t, then g." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn nhập công thức (slide 14), nhắc dùng bảng sự cố (slide 15), chiếu sơ đồ hệ thống đo tự động và hỏi “What is the input? What is the output?” (slide 16).",
+          thucHien: "Nhóm nhập số liệu vào bảng tính (hoặc tính trên giấy nếu không có máy), kiểm tra một hàng bằng máy tính cầm tay; thảo luận cặp về sơ đồ hệ thống.",
+          baoCao: "Một nhóm chiếu hoặc giơ bảng tính và đồ thị; học sinh trả lời đầu vào – đầu ra bằng tiếng Anh.",
+          ketLuan: "GV chốt: dữ liệu đầu vào sai (quên RESET, vật không chắn tia) → kết quả sai; hệ thống AI cũng cần dữ liệu cảm biến tốt và luôn phải đánh giá kết quả. Thiếu giờ: giao phần bảng tính về nhà."
+        } },
+      { ten: { vi: "Vận dụng: đánh giá kết quả và đề xuất cải tiến", en: "Evaluating the result" }, slide: [17, 17], tiet: 1,
+        mucTieu: { vi: "Đánh giá độ tin cậy của kết quả, chỉ ra nguyên nhân sai số và đề xuất cải tiến phương án thí nghiệm.", en: "Judge how reliable the result is, find sources of error and suggest improvements." },
+        noiDung: { vi: "Bảng nguyên nhân sai số – cải tiến; câu hỏi so sánh kết quả nhóm A (9,79 ± 0,10) và nhóm B (8,6 ± 0,1).", en: "Sources of error and improvements; comparing group A (9.79 ± 0.10) and group B (8.6 ± 0.1)." },
+        sanPham: { vi: "Nhận xét độ tin cậy kết quả của nhóm; ít nhất một đề xuất cải tiến mỗi nhóm.", en: "A comment on each group's reliability; at least one improvement per group." },
+        toChuc: {
+          chuyenGiao: "GV hỏi “Is 9.8 inside your range?” và giao mỗi nhóm nêu nguồn sai số lớn nhất và một ý cải tiến (slide 17).",
+          thucHien: "Nhóm so sánh khoảng ḡ ± Δg của mình với 9,8 m/s², thảo luận 1 phút.",
+          baoCao: "Đại diện nhóm nêu nhận xét và đề xuất; lớp chọn đáp án câu hỏi nhóm A, B.",
+          ketLuan: "GV chốt: kết quả tin cậy khi giá trị tham chiếu nằm trong khoảng sai số; kết quả lệch xa thường do sai số hệ thống (đo sai s, máng không thẳng đứng, nam châm nhả chậm) – cần kiểm tra lại và ghi trung thực vào báo cáo."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [18, 18], tiet: 1,
+        mucTieu: { vi: "Vận dụng công thức g = 2s/t², cách dùng đồng hồ, loại sai số, xử lí sự cố vào câu hỏi ngắn (phần thêm).", en: "Use g = 2s/t², the timer, types of error and troubleshooting in short questions (optional)." },
+        noiDung: { vi: "Trò chơi hộp quà 8 hộp (g = 10 m/s²; g ≈ 9,83 m/s²; MODE A ↔ B; đồ thị s – t²; sai số hệ thống; nam châm không nhả vật; đầu vào – đầu ra).", en: "An 8-box mystery game (g = 10 m/s²; g ≈ 9.83 m/s²; MODE A ↔ B; the s–t² graph; systematic error; a magnet that does not release; input and output)." },
+        sanPham: { vi: "Câu trả lời và điểm của các đội.", en: "Team answers and scores." },
+        toChuc: {
+          chuyenGiao: "Nếu còn giờ, GV tổ chức trò chơi theo nhóm thực hành (slide 18): 30 giây mỗi hộp, trả lời tiếng Anh 2 điểm.",
+          thucHien: "Các nhóm chọn hộp, tính bằng máy tính cầm tay, cử một bạn trả lời.",
+          baoCao: "Nhóm trả lời; GV mở đáp án và lời giải.",
+          ketLuan: "GV sửa lỗi thường gặp (quên bình phương t, nhầm g với độ dốc k = g/2). Hết giờ: dùng ở tiết ôn tập."
+        } },
+      { ten: { vi: "Củng cố, tổng kết, báo cáo thực hành và nhiệm vụ về nhà", en: "Review, lab report and homework" }, slide: [19, 22], tiet: 1,
+        mucTieu: { vi: "Hệ thống công thức, cách xử lí số liệu và từ vựng; giao báo cáo thực hành; dọn dẹp, bảo quản thiết bị.", en: "Sum up formulas, data processing and vocabulary; give the lab report; tidy up and look after the equipment." },
+        noiDung: { vi: "Ghép thẻ, Đúng/Sai (phần thêm); phần Ghi nhớ; mẫu báo cáo 5 mục; về nhà: hoàn thành báo cáo, tệp bảng tính, đọc Bài 12.", en: "Match the cards, true or false (optional); the Remember box; the 5-part report form; homework: finish the report and spreadsheet, read Lesson 12." },
+        sanPham: { vi: "Bảng số liệu gốc nộp cuối tiết; báo cáo hoàn chỉnh và tệp bảng tính nộp sau.", en: "Raw data tables handed in at the end; the full report and spreadsheet handed in later." },
+        toChuc: {
+          chuyenGiao: "Nếu còn giờ GV tổ chức ghép thẻ và Đúng/Sai (slide 19–20); chiếu phần tổng kết và mẫu báo cáo (slide 21).",
+          thucHien: "Học sinh đọc to thuật ngữ, ghi nhiệm vụ; các nhóm tắt đồng hồ, cất dụng cụ, kiểm tra đủ bộ phận.",
+          baoCao: "Nhóm trưởng nộp bảng số liệu gốc, báo cáo tình trạng thiết bị.",
+          ketLuan: "GV tổng kết: g = 2s/t², δg = δs + 2δt, đồ thị s – t² thẳng qua gốc; khen nhóm làm tốt; dặn nộp báo cáo, chia sẻ tệp bảng tính vào thư mục lớp, đọc trước Bài 12; chào lớp (slide 22)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -44,7 +148,7 @@ window.BAI_GIANG = {
         ["Take out your lab report sheet and a calculator.", "Lấy mẫu báo cáo thực hành và máy tính cầm tay ra."]
       ],
       tu: [["free-fall acceleration", "/ˌfriː ˈfɔːl əkˌseləˈreɪʃn/", "gia tốc rơi tự do"], ["practical", "/ˈpræktɪkl/", "bài thực hành"], ["lab", "/læb/", "phòng thí nghiệm"]],
-      meo: "Bài 1 tiết (Phụ lục III: tuần 9, phòng thực hành). Gợi ý phân bố 45 phút: mục tiêu, khởi động, phương án, dụng cụ, các bước (khoảng 15 phút, slide 2–8); các nhóm đo và ghi số liệu (10 phút, slide 9); xử lí số liệu, sai số, đồ thị, bảng tính, sự cố kĩ thuật, AI, đánh giá (khoảng 18 phút, slide 10–16); giao báo cáo (slide 20). Trò chơi slide 17–19 là phần thêm, dùng khi còn giờ hoặc ở tiết ôn tập. Nên chia nhóm và kiểm tra bộ dụng cụ trước giờ học. Tiến trình bám theo PowerPoint của thầy (Dụng cụ – Phương án – Tiến hành – Bảng số liệu – Đồ thị s theo t²)."
+      meo: "Bài 1 tiết (Phụ lục III: tuần 9, phòng thực hành). Gợi ý phân bố 45 phút: mục tiêu, khởi động, phương án, dụng cụ, các bước (khoảng 15 phút, slide 2–8; slide 9 video là phần thêm, chiếu nếu có mạng); các nhóm đo và ghi số liệu (10 phút, slide 10); xử lí số liệu, sai số, đồ thị, bảng tính, sự cố kĩ thuật, AI, đánh giá (khoảng 18 phút, slide 11–17); giao báo cáo (slide 21). Trò chơi slide 18–20 là phần thêm, dùng khi còn giờ hoặc ở tiết ôn tập. Nên chia nhóm và kiểm tra bộ dụng cụ trước giờ học. Tiến trình bám theo PowerPoint của thầy (Dụng cụ – Phương án – Tiến hành – Bảng số liệu – Đồ thị s theo t²)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -96,7 +200,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Where do you see sensors in everyday life?", "Em gặp cảm biến ở đâu trong đời sống?", "Automatic doors, phones, speed cameras… (cửa tự động, điện thoại, camera đo tốc độ…)."]],
       tu: [["sensor", "/ˈsensə(r)/", "cảm biến"], ["data", "/ˈdeɪtə/", "dữ liệu"], ["automatic", "/ˌɔːtəˈmætɪk/", "tự động"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 9 (ghi số liệu), slide 13 (bảng tính – 1.3.NC1a), slide 14 (sự cố kĩ thuật – 5.1.NC1a), slide 5 (so sánh phương án – 5.2.NC1b), slide 15 (hệ thống đo tự động và AI – NLc, NLd)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 10 (ghi số liệu), slide 14 (bảng tính – 1.3.NC1a), slide 15 (sự cố kĩ thuật – 5.1.NC1a), slide 5 (so sánh phương án – 5.2.NC1b), slide 16 (hệ thống đo tự động và AI – NLc, NLd)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -172,11 +276,12 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["Is g a direct or an indirect measurement?", "g là phép đo trực tiếp hay gián tiếp?", "Indirect – we calculate it from s and t (gián tiếp)."],
-        ["Why do we use a small, heavy steel cylinder?", "Vì sao dùng trụ thép nhỏ và nặng?", "Air resistance is very small, so it is almost free fall (lực cản không khí không đáng kể)."]
+        ["Why do we use a small, heavy steel cylinder?", "Vì sao dùng trụ thép nhỏ và nặng?", "Air resistance is very small, so it is almost free fall (lực cản không khí không đáng kể)."],
+        ["Can we use a steel ball instead of the cylinder?", "Có thể dùng viên bi thép thay cho trụ thép không?", "Yes, but the ball can fall a little off-centre and may not block the beam clearly; the cylinder falls straight and blocks the beam well (được, nhưng bi dễ rơi lệch, chắn tia không rõ; trụ thép rơi thẳng, chắn tia tốt)."]
       ],
       lenh: [["Discuss in your group for one minute.", "Thảo luận nhóm trong một phút."]],
       tu: [["indirect measurement", "/ˌɪndəˈrekt ˈmeʒəmənt/", "phép đo gián tiếp"], ["reaction time", "/riˈækʃn taɪm/", "thời gian phản xạ"], ["method", "/ˈmeθəd/", "phương án, phương pháp"]],
-      meo: "Theo PowerPoint của thầy, mục “II. Phương án thí nghiệm”: 1. Công thức xác định gia tốc rơi tự do; 2. Các đại lượng cần xác định: quãng đường rơi của trụ thép, thời gian rơi (công thức bị mất khi đọc, viết lại theo SGK: g = 2s/t²). Bảng so sánh phương án thêm vào theo yêu cầu Phụ lục I “phân tích các phương án, lựa chọn phương án tối ưu” và năng lực số 5.2.NC1b. Các thời gian 0,2 s và 0,4 s là giá trị gần đúng để so sánh."
+      meo: "Theo PowerPoint của thầy, mục “II. Phương án thí nghiệm”: 1. Công thức xác định gia tốc rơi tự do; 2. Các đại lượng cần xác định: quãng đường rơi của trụ thép, thời gian rơi (công thức bị mất khi đọc, viết lại theo SGK: g = 2s/t²). Bảng so sánh phương án thêm vào theo yêu cầu Phụ lục I “phân tích các phương án, lựa chọn phương án tối ưu” và năng lực số 5.2.NC1b. Các thời gian 0,2 s và 0,4 s là giá trị gần đúng để so sánh (√(2·0,8/9,8) ≈ 0,40 s). Câu hỏi “dùng bi thép được không?” theo hoạt động SGK trang 48; SGK mục “Em có thể” gợi ý dùng camera điện thoại và phần mềm phân tích video – ứng với hàng thứ hai của bảng."
     },
 
     /* ===== 6. Dụng cụ ===== */
@@ -186,8 +291,8 @@ window.BAI_GIANG = {
       tieu: { vi: "Bộ thí nghiệm đo gia tốc rơi tự do", en: "The free-fall apparatus" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b11-bo-tri-thi-nghiem.svg", w: 520, h: 550, alt: "Sơ đồ bố trí thí nghiệm đo gia tốc rơi tự do",
-              chu: { vi: "Sơ đồ bố trí thí nghiệm (minh hoạ).", en: "Set-up of the experiment (diagram)." } } ],
+          [ { hinh: "vl10-bai11/bo-tri-thi-nghiem.svg", w: 540, h: 560, alt: "Sơ đồ bố trí thí nghiệm đo gia tốc rơi tự do, đánh số 7 bộ phận",
+              chu: { vi: "Sơ đồ bố trí thí nghiệm (minh hoạ), số (1)–(7) như danh sách.", en: "Set-up of the experiment (diagram); numbers (1)–(7) as in the list." } } ],
           [ { ds: [
               { vi: "(1) Máng đứng có gắn dây dọi", en: "(1) A vertical frame with a plumb line" },
               { vi: "(2) Vật bằng thép hình trụ", en: "(2) A steel cylinder (the falling object)" },
@@ -210,7 +315,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Find each part in your set and point to it.", "Tìm từng bộ phận trong bộ dụng cụ của nhóm và chỉ vào nó."]],
       tu: [["electromagnet", "/ɪˈlektrəʊmæɡnət/", "nam châm điện"], ["plumb line", "/ˈplʌm laɪn/", "dây dọi"], ["steel cylinder", "/stiːl ˈsɪlɪndə(r)/", "trụ thép"], ["double switch", "/ˈdʌbl swɪtʃ/", "công tắc kép"]],
-      meo: "Theo PowerPoint của thầy, mục “I. Dụng cụ thí nghiệm” (7 dụng cụ, đánh số như PowerPoint). Hình dùng lại từ trang bài học (nhãn tiếng Việt). Cho các nhóm đối chiếu dụng cụ thật với danh sách, báo ngay nếu thiếu."
+      meo: "Theo PowerPoint của thầy, mục “I. Dụng cụ thí nghiệm” (7 dụng cụ, đánh số như PowerPoint). Hình: bản song ngữ của hình trang bài học, thêm số (1)–(7) khớp danh sách. Cho các nhóm đối chiếu dụng cụ thật với danh sách, báo ngay nếu thiếu."
     },
 
     /* ===== 7. Cổng quang và đồng hồ hiện số ===== */
@@ -243,7 +348,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What is the input signal and what is the output of this system?", "Tín hiệu đầu vào và kết quả đầu ra của hệ thống này là gì?", "Input: the beam is blocked; output: the time on the display (đầu vào: tia bị chắn; đầu ra: thời gian hiển thị)."]],
       tu: [["photogate", "/ˈfəʊtəʊɡeɪt/", "cổng quang điện"], ["infrared beam", "/ˌɪnfrəˈred biːm/", "tia hồng ngoại"], ["digital timer", "/ˈdɪdʒɪtl ˈtaɪmə(r)/", "đồng hồ đo thời gian hiện số"], ["socket", "/ˈsɒkɪt/", "ổ cắm"]],
-      meo: "Theo yêu cầu Phụ lục I: “hiểu tính năng và nguyên tắc hoạt động của đồng hồ đo thời gian hiện số và cổng quang điện”; MODE A ↔ B, nút RESET, ổ A, ổ B lấy theo các bước trong PowerPoint (đồng hồ MC964). Cho học sinh xem mặt trước, mặt sau của đồng hồ thật. Ý “đầu vào – đầu ra” chuẩn bị cho NLd ở slide 15."
+      meo: "Theo yêu cầu Phụ lục I: “hiểu tính năng và nguyên tắc hoạt động của đồng hồ đo thời gian hiện số và cổng quang điện”; MODE A ↔ B, nút RESET, ổ A, ổ B lấy theo các bước trong PowerPoint (đồng hồ MC964). Cho học sinh xem mặt trước, mặt sau của đồng hồ thật. Ý “đầu vào – đầu ra” chuẩn bị cho NLd ở slide 16."
     },
 
     /* ===== 8. Tiến hành ===== */
@@ -277,7 +382,58 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, mục “III. Tiến hành thí nghiệm” (Bước 1 → Bước 7, giữ đúng thứ tự trong PowerPoint: Bước 4 RESET trước Bước 5 nhấn công tắc). Phần an toàn – bảo quản thêm theo phẩm chất “có trách nhiệm bảo quản thiết bị” của Phụ lục I."
     },
 
-    /* ===== 9. Bảng số liệu – đo ===== */
+    /* ===== 9. Thí nghiệm: xem video trước khi đo ===== */
+    {
+      them: true,
+      phut: 5,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Xem thí nghiệm thật trước khi đo", en: "Watch a real experiment before you measure" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Đo g bằng phương pháp rơi tự do (Physics Online, tiếng Anh)", en: "Determining g using a free-fall method (Physics Online)" },
+              yt: "esfy8_u01KA",
+              nguon: "YouTube – kênh Physics Online, miễn phí",
+              ghi: { vi: "Thiết bị trong video có thể khác bộ MC964 của trường; chú ý cách đo độ cao và số lần đo lặp.", en: "The equipment may differ from our MC964 set; watch how the height is measured and how many times each drop is repeated." },
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Determining 'g' Using a Free-Fall Method - PRACTICAL - A Level Physics”, kênh Physics Online",
+              ds: [
+                { vi: "Trước khi xem: dự đoán – cần đo những đại lượng nào để tính g?", en: "Before watching, predict: which quantities do we need to measure to find g?" },
+                { vi: "Quan sát: vật được thả và thời gian được đo như thế nào; độ cao đo từ đâu đến đâu.", en: "Observe: how the object is released and timed; where the height is measured from and to." },
+                { vi: "So sánh với bộ thí nghiệm của lớp: nam châm điện, công tắc kép, cổng quang, MODE A ↔ B.", en: "Compare with our set: electromagnet, double switch, photogate, MODE A ↔ B." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Bài 11. Thực hành: Đo gia tốc rơi tự do (Vật lí 10 KNTT, tiếng Việt)", en: "Lesson 11. Practical: measuring free-fall acceleration (Vietnamese)" },
+              yt: "MlOjCh3YesI",
+              nguon: "YouTube – kênh Luyện thi cùng cô Thu, miễn phí",
+              ghi: { vi: "Video tiếng Việt theo SGK KNTT; thầy xem trước để chọn đoạn tiến hành thí nghiệm.", en: "A Vietnamese video for this textbook lesson; the teacher chooses the part that shows the procedure." },
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “BÀI 11: THỰC HÀNH ĐO GIA TỐC RƠI TỰ DO | VẬT LÝ 10 - KẾT NỐI TRI THỨC”, kênh Luyện thi cùng cô Thu",
+              ds: [
+                { vi: "Đối chiếu từng bước trong video với 7 bước ở slide 8.", en: "Match each step in the video with the 7 steps on slide 8." },
+                { vi: "Ghi lại một lỗi thao tác cần tránh khi nhóm em đo.", en: "Write down one mistake to avoid when your group measures." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Before we measure, let's watch how other students do this experiment.", "Trước khi đo, cùng xem các bạn khác làm thí nghiệm này như thế nào."],
+        ["Watch how they release the object and how they measure the height.", "Quan sát cách thả vật và cách đo độ cao."],
+        ["Then compare their equipment with ours.", "Sau đó so sánh dụng cụ của họ với dụng cụ của lớp mình."]
+      ],
+      hoiGV: [
+        ["What two quantities do they measure?", "Họ đo hai đại lượng nào?", "The falling distance (height) and the falling time (quãng đường rơi và thời gian rơi)."],
+        ["Why do they repeat each drop several times?", "Vì sao họ thả lặp lại nhiều lần?", "To reduce random errors and take the mean (giảm sai số ngẫu nhiên, lấy trung bình)."]
+      ],
+      lenh: [["Watch carefully and take notes.", "Quan sát kĩ và ghi chép."], ["Tell your group one thing you noticed.", "Kể cho nhóm một điều em nhận thấy."]],
+      tu: [["height", "/haɪt/", "độ cao"], ["repeat", "/rɪˈpiːt/", "lặp lại"], ["apparatus", "/ˌæpəˈreɪtəs/", "bộ dụng cụ"]],
+      meo: "Slide thêm, đặt ngay sau các bước tiến hành (slide 8), trước khi các nhóm đo (slide 10). Bài thực hành dùng bộ thí nghiệm thật nên không cần mô phỏng; video giúp học sinh thấy thao tác trước khi tự làm (năng lực số 5.2.NC1b – thiết bị số thay đo thủ công). Không có mạng hoặc thiếu giờ: bỏ qua, GV làm mẫu một lần đo trên bộ dụng cụ thật. Chỉ chiếu 2–3 phút mỗi video."
+    },
+
+    /* ===== 10. Bảng số liệu – đo ===== */
     {
       phut: 10,
       hd: { vi: "III. Tiến hành thí nghiệm", en: "III. Procedure" },
@@ -289,8 +445,8 @@ window.BAI_GIANG = {
             [{ vi: "0,400", en: "0.400" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }],
             [{ vi: "0,600", en: "0.600" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }],
             [{ vi: "0,800", en: "0.800" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }],
-            [{ vi: "……", en: "……" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }],
-            [{ vi: "……", en: "……" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }]
+            [{ vi: "1,000", en: "1.000" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }],
+            [{ vi: "1,200", en: "1.200" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }, { vi: "…", en: "…" }]
           ]
         } },
         { ds: [
@@ -309,10 +465,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Start measuring now. Ten minutes!", "Bắt đầu đo. Mười phút!"], ["Raise your hand if your equipment does not work.", "Giơ tay nếu dụng cụ không hoạt động."], ["Stop! Switch off the timer.", "Dừng lại! Tắt đồng hồ."]],
       tu: [["data table", "/ˈdeɪtə ˈteɪbl/", "bảng số liệu"], ["trial", "/ˈtraɪəl/", "lần đo"], ["mean value", "/miːn ˈvæljuː/", "giá trị trung bình"]],
-      meo: "Theo PowerPoint của thầy, bảng số liệu (Quãng đường – Lần đo thời gian: Lần 1 … Lần 5 – Thời gian trung bình – Gia tốc rơi tự do). PowerPoint ghi các quãng đường 0,400; 0,600; 0,800; 0,100; 0,120 m – hai số cuối có thể là lỗi gõ (1,000 và 1,200 m?), nên để trống hai hàng cuối cho thầy/cô điền theo chiều dài máng của bộ thí nghiệm. Năng lực số 1.3.NC1a: khuyến khích nhóm nhập ngay số liệu vào bảng tính trên máy tính/điện thoại (slide 13)."
+      meo: "Theo PowerPoint của thầy, bảng số liệu (Quãng đường – Lần đo thời gian: Lần 1 … Lần 5 – Thời gian trung bình – Gia tốc rơi tự do). PowerPoint ghi các quãng đường 0,400; 0,600; 0,800; 0,100; 0,120 m – hai số cuối là lỗi gõ của 1,000 và 1,200 m (rà soát 13/12/2026: dãy 0,4; 0,6; 0,8; 1,0; 1,2 m khớp bảng lời giải hoạt động SGK trang 48 trên vietjack.com) → đã điền 1,000 và 1,200 m; nếu máng của trường ngắn hơn, đổi theo chiều dài máng. Thời gian dự kiến: 1,000 m ≈ 0,45 s; 1,200 m ≈ 0,49 s. Năng lực số 1.3.NC1a: khuyến khích nhóm nhập ngay số liệu vào bảng tính trên máy tính/điện thoại (slide 14)."
     },
 
-    /* ===== 10. Sai số ===== */
+    /* ===== 11. Sai số ===== */
     {
       phut: 3,
       hd: { vi: "IV. Xử lí số liệu", en: "IV. Processing the data" },
@@ -348,7 +504,7 @@ window.BAI_GIANG = {
       meo: "Theo yêu cầu Phụ lục I: “sai số hệ thống, sai số ngẫu nhiên, cách ghi kết quả theo số chữ số có nghĩa; sai số của phép đo trực tiếp và gián tiếp” (ôn lại Bài 3). Δt_dc là sai số dụng cụ của đồng hồ (ở đây lấy 0,001 s). Kí hiệu t̄, ḡ là giá trị trung bình."
     },
 
-    /* ===== 11. Xử lí số liệu – ví dụ ===== */
+    /* ===== 12. Xử lí số liệu – ví dụ ===== */
     {
       phut: 3,
       hd: { vi: "IV. Xử lí số liệu", en: "IV. Processing the data" },
@@ -380,14 +536,14 @@ window.BAI_GIANG = {
       meo: "Số liệu minh hoạ (lấy theo trang bài học bai/vl10-b11, mở rộng thành 5 lần đo như bảng của PowerPoint); mọi số đã tính lại: g(0,200) = 0,400/0,0408 ≈ 9,80; g(0,400) = 0,800/0,0818 ≈ 9,78; g(0,600) = 1,200/0,1225 ≈ 9,80; g(0,800) = 1,600/0,1632 ≈ 9,80 m/s². Sai số dụng cụ đồng hồ lấy 0,001 s, của thước 0,001 m. Học sinh làm tương tự với số liệu của nhóm."
     },
 
-    /* ===== 12. Đồ thị ===== */
+    /* ===== 13. Đồ thị ===== */
     {
       phut: 2,
       hd: { vi: "IV. Xử lí số liệu", en: "IV. Processing the data" },
       tieu: { vi: "Dạng đồ thị: s theo t² và v theo t", en: "The shape of the graphs: s against t² and v against t" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b11-do-thi-s-t2.svg", w: 520, h: 420, alt: "Đồ thị s theo t bình phương là đường thẳng qua gốc",
+          [ { hinh: "vl10-bai11/do-thi-s-t2.svg", w: 520, h: 420, alt: "Đồ thị s theo t bình phương là đường thẳng qua gốc",
               chu: { vi: "s = (g/2)·t²: đường thẳng qua gốc, độ dốc k = g/2 → g = 2k.", en: "s = (g/2)·t²: a straight line through the origin, slope k = g/2 → g = 2k." } } ],
           [ { hinh: "vl10-bai11/do-thi-v-t.svg", w: 600, h: 460, alt: "Đồ thị v theo t là đường thẳng qua gốc, độ dốc bằng g",
               chu: { vi: "v = 2s/t tại cổng quang; v = g·t: độ dốc = g.", en: "v = 2s/t at the photogate; v = g·t: slope = g." } } ]
@@ -409,10 +565,10 @@ window.BAI_GIANG = {
         ["Why is v at the photogate equal to 2s/t?", "Vì sao vận tốc tại cổng quang bằng 2s/t?", "v = g·t and g = 2s/t², so v = 2s/t."]
       ],
       tu: [["slope", "/sləʊp/", "độ dốc"], ["origin", "/ˈɒrɪdʒɪn/", "gốc toạ độ"], ["proportional", "/prəˈpɔːʃənl/", "tỉ lệ thuận"]],
-      meo: "Theo PowerPoint của thầy, slide “Dạng của đồ thị mô tả mối quan hệ s và t²” (hình bị mất khi đọc; dùng lại hình của trang bài học). Đồ thị v – t thêm theo Phụ lục I (“vẽ được đồ thị mô tả sự thay đổi vận tốc theo thời gian t hoặc quãng đường s theo t²”), vẽ từ cùng số liệu minh hoạ: v = 2s/t̄ = 1,980; 2,797; 3,429; 3,960 m/s; độ dốc (3,960 − 1,980)/(0,404 − 0,202) ≈ 9,80 m/s². Kẻ đường thẳng đi gần các điểm, không nối gấp khúc."
+      meo: "Theo PowerPoint của thầy, slide “Dạng của đồ thị mô tả mối quan hệ s và t²” (hình bị mất khi đọc; dùng bản song ngữ của hình trang bài học). Đồ thị v – t thêm theo Phụ lục I (“vẽ được đồ thị mô tả sự thay đổi vận tốc theo thời gian t hoặc quãng đường s theo t²”), vẽ từ cùng số liệu minh hoạ: v = 2s/t̄ = 1,980; 2,797; 3,429; 3,960 m/s; độ dốc (3,960 − 1,980)/(0,404 − 0,202) ≈ 9,80 m/s². Kẻ đường thẳng đi gần các điểm, không nối gấp khúc."
     },
 
-    /* ===== 13. Năng lực số: bảng tính ===== */
+    /* ===== 14. Năng lực số: bảng tính ===== */
     {
       phut: 2,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -438,7 +594,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động năng lực số 1.3.NC1a (Phụ lục I/III): tổ chức, lưu trữ, truy xuất số liệu để tính g. Dùng Excel hoặc Google Trang tính (hàm AVERAGE, AVEDEV dùng được trong cả hai). Không có máy tính: làm bảng trên giấy và tính bằng máy tính cầm tay; giao phần bảng tính về nhà. Lưu ý với đường xu hướng qua gốc s = k·t², hệ số k = g/2."
     },
 
-    /* ===== 14. Sự cố kĩ thuật ===== */
+    /* ===== 15. Sự cố kĩ thuật ===== */
     {
       phut: 1,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -460,10 +616,10 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Your timer counts but never stops. What do you check first?", "Đồng hồ đếm nhưng không dừng. Em kiểm tra gì trước?", "The photogate in socket B and whether the object passes through the beam (cổng quang ở ổ B, vật có đi qua tia không)."]],
       tu: [["troubleshoot", "/ˈtrʌblʃuːt/", "xử lí sự cố"], ["residual magnetism", "/rɪˈzɪdjuəl ˈmæɡnətɪzəm/", "từ dư"], ["loose", "/luːs/", "lỏng"]],
-      meo: "Năng lực số 5.1.NC1a (Phụ lục I/III): “đánh giá các vấn đề kĩ thuật khi vận hành bộ thí nghiệm rơi tự do (lỗi kết nối cổng quang điện, nam châm điện không nhả vật) và tìm cách khắc phục”. Dùng trong lúc các nhóm đo (slide 9): nhóm gặp sự cố tự tra bảng trước khi hỏi giáo viên."
+      meo: "Năng lực số 5.1.NC1a (Phụ lục I/III): “đánh giá các vấn đề kĩ thuật khi vận hành bộ thí nghiệm rơi tự do (lỗi kết nối cổng quang điện, nam châm điện không nhả vật) và tìm cách khắc phục”. Dùng trong lúc các nhóm đo (slide 10): nhóm gặp sự cố tự tra bảng trước khi hỏi giáo viên."
     },
 
-    /* ===== 15. Hệ thống đo tự động và AI ===== */
+    /* ===== 16. Hệ thống đo tự động và AI ===== */
     {
       phut: 2,
       hd: { vi: "Tích hợp AI · AI link", en: "AI link" },
@@ -489,7 +645,7 @@ window.BAI_GIANG = {
       meo: "Mục tiêu tích hợp AI và khung 3439 (Phụ lục I/III): NLc – quy trình thu thập dữ liệu từ cổng quang → xử lí qua đồng hồ hiện số → đánh giá kết quả g; NLd – cấu trúc hệ thống đo tự động, mối liên hệ dữ liệu đầu vào (ngắt tín hiệu hồng ngoại) và kết quả đầu ra (thời gian, gia tốc). Hình tự vẽ (sơ đồ minh hoạ)."
     },
 
-    /* ===== 16. Đánh giá, cải tiến ===== */
+    /* ===== 17. Đánh giá, cải tiến ===== */
     {
       phut: 2,
       hd: { vi: "V. Đánh giá kết quả", en: "V. Evaluating the result" },
@@ -527,7 +683,7 @@ window.BAI_GIANG = {
       meo: "Theo Phụ lục I: “đánh giá được độ tin cậy của kết quả và đề xuất các biện pháp cải tiến phương án thí nghiệm”. Nguyên nhân sai số lấy theo trang bài học. Câu hỏi nhóm A, B: số liệu giả định để luyện cách đánh giá."
     },
 
-    /* ===== 17. Luyện tập: hộp quà ===== */
+    /* ===== 18. Luyện tập: hộp quà ===== */
     {
       them: true, phut: 7,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -567,7 +723,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm (PowerPoint không có phần luyện tập), dùng khi còn giờ hoặc ở tiết sau. Các đáp số đã tính lại: 0,90/0,09 = 10; 0,319² = 0,10176 → 1,000/0,10176 ≈ 9,83 m/s². Câu hỏi tham khảo đề luyện tập Bài 11 của thầy (de/vl10-bai11-*.txt)."
     },
 
-    /* ===== 18. Củng cố: ghép thẻ ===== */
+    /* ===== 19. Củng cố: ghép thẻ ===== */
     {
       them: true, phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -597,7 +753,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm. Mỗi đội cử 1 bạn lên ghép; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 19. Củng cố: đúng sai ===== */
+    /* ===== 20. Củng cố: đúng sai ===== */
     {
       them: true, phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -628,7 +784,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Với câu sai, yêu cầu học sinh sửa thành câu đúng bằng tiếng Anh."
     },
 
-    /* ===== 20. Tổng kết, báo cáo, về nhà ===== */
+    /* ===== 21. Tổng kết, báo cáo, về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },

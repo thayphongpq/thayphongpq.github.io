@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 600" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Bản sao song ngữ của ../bai/hinh/vl10-b05-cong-van-toc.svg (sửa: nhãn không đè mũi tên, trường hợp vuông góc vẽ theo quy tắc hình bình hành) -->
+  <rect width="560" height="600" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+  </defs>
+  <text x="280" y="30" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Adding velocities: v₁₃ = v₁₂ + v₂₃</text>
+  <text x="280" y="54" text-anchor="middle" font-size="15" fill="#475569">(1) boat · thuyền, (2) water · nước, (3) bank · bờ; v₁₂ = 10 km/h, v₂₃ = 2 km/h</text>
+  <!-- a) xuôi dòng -->
+  <text x="20" y="92" font-size="18" font-weight="700" fill="#0f172a">a) Downstream: same direction</text>
+  <text x="20" y="112" font-size="15" fill="#475569">Xuôi dòng: cùng chiều</text>
+  <line x1="40" y1="145" x2="290" y2="145" stroke="#2563eb" stroke-width="5" marker-end="url(#b)"/>
+  <line x1="292" y1="145" x2="342" y2="145" stroke="#0891b2" stroke-width="5" marker-end="url(#g)"/>
+  <line x1="40" y1="178" x2="342" y2="178" stroke="#dc2626" stroke-width="5" marker-end="url(#r)"/>
+  <text x="165" y="134" text-anchor="middle" font-size="16" fill="#2563eb">v₁₂ = 10</text>
+  <text x="317" y="134" text-anchor="middle" font-size="16" fill="#0891b2">v₂₃ = 2</text>
+  <text x="356" y="184" font-size="18" font-weight="700" fill="#dc2626">v₁₃ = 12 km/h</text>
+  <!-- b) ngược dòng -->
+  <text x="20" y="230" font-size="18" font-weight="700" fill="#0f172a">b) Upstream: opposite directions</text>
+  <text x="20" y="250" font-size="15" fill="#475569">Ngược dòng: ngược chiều</text>
+  <line x1="40" y1="283" x2="290" y2="283" stroke="#2563eb" stroke-width="5" marker-end="url(#b)"/>
+  <line x1="290" y1="308" x2="240" y2="308" stroke="#0891b2" stroke-width="5" marker-end="url(#g)"/>
+  <line x1="40" y1="338" x2="240" y2="338" stroke="#dc2626" stroke-width="5" marker-end="url(#r)"/>
+  <text x="165" y="272" text-anchor="middle" font-size="16" fill="#2563eb">v₁₂ = 10</text>
+  <text x="302" y="314" font-size="16" fill="#0891b2">v₂₃ = 2</text>
+  <text x="256" y="344" font-size="18" font-weight="700" fill="#dc2626">v₁₃ = 8 km/h</text>
+  <!-- c) vuông góc -->
+  <text x="20" y="392" font-size="18" font-weight="700" fill="#0f172a">c) Boat heading straight across: at right angles</text>
+  <text x="20" y="412" font-size="15" fill="#475569">Thuyền hướng sang bờ bên kia: vuông góc</text>
+  <line x1="60" y1="440" x2="250" y2="440" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="250" y1="570" x2="250" y2="440" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="60" y1="570" x2="60" y2="440" stroke="#2563eb" stroke-width="5" marker-end="url(#b)"/>
+  <line x1="60" y1="570" x2="250" y2="570" stroke="#0891b2" stroke-width="5" marker-end="url(#g)"/>
+  <line x1="60" y1="570" x2="250" y2="440" stroke="#dc2626" stroke-width="5" marker-end="url(#r)"/>
+  <circle cx="60" cy="570" r="5" fill="#0f172a"/>
+  <text x="50" y="510" text-anchor="end" font-size="16" fill="#2563eb">v₁₂</text>
+  <text x="155" y="592" text-anchor="middle" font-size="16" fill="#0891b2">v₂₃ (current · dòng nước)</text>
+  <text x="135" y="478" font-size="18" font-weight="700" fill="#dc2626">v₁₃</text>
+  <text x="290" y="480" font-size="18" fill="#0f172a">v₁₃ = √(v₁₂² + v₂₃²)</text>
+  <text x="290" y="508" font-size="15" fill="#0f172a">The boat drifts downstream.</text>
+  <text x="290" y="530" font-size="15" fill="#475569">Thuyền bị trôi xiên theo dòng nước.</text>
+</svg>

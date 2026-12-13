@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="330" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+  </defs>
+  <text x="20" y="32" font-size="19" font-weight="bold" fill="#14263a">a) Same direction · Cùng chiều</text>
+  <circle cx="80" cy="80" r="6" fill="#14263a"/>
+  <line x1="80" y1="72" x2="260" y2="72" stroke="#1d4ed8" stroke-width="4" marker-end="url(#b)"/>
+  <text x="170" y="62" text-anchor="middle" font-size="17" font-weight="bold" fill="#1d4ed8">F₁</text>
+  <line x1="80" y1="90" x2="200" y2="90" stroke="#15803d" stroke-width="4" marker-end="url(#g)"/>
+  <text x="140" y="112" text-anchor="middle" font-size="17" font-weight="bold" fill="#15803d">F₂</text>
+  <line x1="80" y1="135" x2="380" y2="135" stroke="#dc2626" stroke-width="5" marker-end="url(#r)"/>
+  <text x="400" y="141" font-size="18" font-weight="bold" fill="#dc2626">F = F₁ + F₂</text>
+  <line x1="20" y1="170" x2="780" y2="170" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="20" y="200" font-size="19" font-weight="bold" fill="#14263a">b) Opposite directions · Ngược chiều (SGK: ô tô / a car)</text>
+  <rect x="360" y="225" width="80" height="44" rx="8" fill="#e2e8f0" stroke="#14263a" stroke-width="2"/>
+  <text x="400" y="253" text-anchor="middle" font-size="15" fill="#14263a">car</text>
+  <line x1="440" y1="236" x2="600" y2="236" stroke="#1d4ed8" stroke-width="4" marker-end="url(#b)"/>
+  <text x="610" y="242" font-size="17" font-weight="bold" fill="#1d4ed8">F₁ = 400 N</text>
+  <line x1="360" y1="236" x2="240" y2="236" stroke="#15803d" stroke-width="4" marker-end="url(#g)"/>
+  <text x="120" y="242" font-size="17" font-weight="bold" fill="#15803d">F₂ = 300 N</text>
+  <line x1="400" y1="295" x2="440" y2="295" stroke="#dc2626" stroke-width="5" marker-end="url(#r)"/>
+  <text x="455" y="301" font-size="17" font-weight="bold" fill="#dc2626">F = |F₁ − F₂| = 100 N, forward</text><text x="455" y="322" font-size="14" fill="#dc2626">hướng về phía trước</text>
+  <text x="40" y="322" font-size="13" fill="#64748b">Arrows drawn to scale · mũi tên vẽ theo tỉ lệ</text>
+</svg>

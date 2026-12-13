@@ -10,8 +10,8 @@
    - Phụ lục I và Phụ lục III: 2 tiết, tuần 17; năng lực số 5.3.NC1a, 2.4.NC1a, 1.1.NC1b; mục tiêu tích hợp AI
      (AI thiết kế tối ưu khí động học, tiết kiệm năng lượng); khung 3439 NLd, NLa.
    - Trang bài học bai/vl10-b19-luc-can-luc-nang.json (tên tiếng Anh, thuật ngữ, ví dụ khối sắt, nhảy dù F_c = kv²).
-   Hình: dùng lại ../bai/hinh/vl10-b19-toc-do-gioi-han.svg, ../bai/hinh/vl10-b19-noi-chim.svg;
-   hình mới tự vẽ trong thư mục vl10-bai19/ (sơ đồ minh hoạ, không phải hình SGK).
+   Hình: tự vẽ trong thư mục vl10-bai19/ (sơ đồ minh hoạ, không phải hình SGK); van-toc-gioi-han.svg, noi-chim.svg
+   vẽ lại song ngữ từ hình chung ../bai/hinh/vl10-b19-*.svg.
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch; `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
@@ -20,13 +20,120 @@
      thường gặp (≈ 1,2 : 0,47 : 0,04), là số gần đúng để minh hoạ.
    - Thí nghiệm rơi tờ giấy và bảng số liệu để trống cho học sinh điền; không có số liệu mẫu.
    - Bài nhảy dù dùng giả thiết F_c = kv² (theo trang bài học), vượt mức SGK một chút – có thể giao cho học sinh khá.
-   - Hoạt động CFD có AI (NLd): trường không có phần mềm thì dùng bảng kết quả mô phỏng giả định ở slide 18 (minh hoạ).
+   - Hoạt động CFD có AI (NLd): trường không có phần mềm thì dùng bảng kết quả mô phỏng giả định ở slide 19 (minh hoạ).
    - Tàu ngầm: lặn/nổi nhờ thay đổi trọng lượng (két dằn) so với lực đẩy Ác-si-mét; khi đang chạy, bánh lái độ sâu tạo lực
-     nâng động lực học – nội dung này giải thích thêm để phân biệt hai loại lực theo yêu cầu Phụ lục I. */
+     nâng động lực học – nội dung này giải thích thêm để phân biệt hai loại lực theo yêu cầu Phụ lục I.
+   Rà soát 13/12/2026: đối chiếu SGK KNTT (tóm tắt lí thuyết, lời giải trang 77–79 trên vietjack.com):
+     đổi “tốc độ giới hạn” → “vận tốc giới hạn” (thuật ngữ SGK); định nghĩa lực nâng theo SGK (“ngoài lực cản, vật còn chịu
+     lực nâng”), thêm ý SGK coi lực đẩy Archimedes là trường hợp riêng của lực nâng khi vật đứng yên; câu máy bay 500 tấn
+     (Câu hỏi 3 SGK) ghi thêm đáp số với g = 9,8 (4,9 · 10⁶ N); sửa “drag cars” → “drag-racing cars”; bổ sung lenh/hoiGV.
+     Hình mới: luc-can-vecto.svg (slide 5); vẽ lại song ngữ van-toc-gioi-han.svg (slide 7), noi-chim.svg (slide 15).
+     Thêm slide 9 (thí nghiệm, them): PhET Projectile Motion – màn hình Drag; video BBC “Brian Cox visits the world's biggest
+     vacuum” (E43-CfukEgs). Thêm khbd (8 hoạt động). Từ slide 10 trở đi số slide tăng 1 so với bản trước.
+     Thầy xem lại: tiết 1 dài ~50 phút nếu dùng cả slide 9 (gợi ý rút gọn ở meo slide 1); các thao tác màn hình Drag của PhET. */
 window.BAI_GIANG = {
   ma: "vl10-bai19",
   tomTat: "../#/bai/bai-19-luc-can-va-luc-nang",
   tieuDe: { vi: "Bài 19. Lực cản và lực nâng", en: "Lesson 19. Drag and lift" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai19.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 17 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET và video BBC (slide 9).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the BBC video (slide 9)." },
+        { vi: "Mỗi nhóm: 4 tờ giấy A4 giống nhau, thước mét; Phiếu học tập (bảng số liệu thời gian rơi – slide 8).", en: "For each group: 4 identical A4 sheets, a metre rule; a worksheet with the falling-time table (slide 8)." },
+        { vi: "Phương án không có mạng: máy sấy tóc (gió nhẹ) và dải giấy mỏng để thấy vùng xoáy; ống nước cao và đất nặn cùng khối lượng nặn các hình dạng khác nhau.", en: "Offline options: a hair dryer (low setting) and thin paper strips to show the wake; a tall tube of water and equal lumps of modelling clay in different shapes." },
+        { vi: "Có thể chuẩn bị: lực kế, khối kim loại, cốc nước để minh hoạ lực đẩy Archimedes (slide 15, 17).", en: "Optional: a force meter, a metal block and a beaker of water to show upthrust (slides 15, 17)." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay, bảng con.", en: "Physics 10 textbook, notebook, calculator, mini-board." },
+        { vi: "Ôn Bài 10 (rơi tự do), lực đẩy Archimedes (KHTN 8); mỗi nhóm một điện thoại để bấm giờ, quay chậm và làm việc trên tài liệu dùng chung.", en: "Review Lesson 10 (free fall) and upthrust (Science 8); one phone per group for timing, slow-motion video and the shared document." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, năng lực số và khởi động (tờ giấy nào chạm đất trước)", en: "Warm-up: objectives and the falling paper" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Nắm mục tiêu bài; tạo tình huống có vấn đề: cùng trọng lượng nhưng thời gian rơi khác nhau; làm quen từ fluid, drag, lift.", en: "Know the objectives; meet a puzzle: same weight but different falling times; meet the words fluid, drag and lift." },
+        noiDung: { vi: "Giới thiệu mục tiêu theo Phụ lục I, năng lực số, AI; thả hai tờ giấy giống nhau (một tờ vo tròn, một tờ phẳng).", en: "Objectives, digital skills and AI; dropping two identical sheets (one crumpled, one flat)." },
+        sanPham: { vi: "Dự đoán và kết quả: tờ vo tròn chạm đất trước; câu hỏi “không khí tác dụng lực gì, lực đó phụ thuộc vào gì?”.", en: "Predictions and the result: the crumpled ball lands first; the question “What force does the air exert, and what does it depend on?”." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài và mục tiêu (slide 1–3, khoảng 4 phút). Slide 4: GV yêu cầu mỗi bàn lấy hai tờ giấy giống nhau, vo tròn một tờ; hỏi “Which sheet lands first?”, cho chọn đáp án trước khi thả.",
+          thucHien: "Học sinh dự đoán (giơ tay chọn đáp án), đứng lên thả theo hiệu lệnh “three, two, one, go!” của GV, quan sát (2 phút).",
+          baoCao: "Một vài học sinh nêu kết quả bằng câu tiếng Anh ngắn (“The ball lands first.”); lớp so với dự đoán.",
+          ketLuan: "GV nhắc rơi tự do (Bài 10): trong chân không hai tờ rơi như nhau; ở đây không khí đã cản tờ phẳng nhiều hơn → vào mục I. Lực cản của chất lưu."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Lực cản của chất lưu – khái niệm, hình dạng, tốc độ, vận tốc giới hạn", en: "Drag in a fluid: what it is, shape, speed, terminal velocity" }, slide: [5, 7], tiet: 1,
+        mucTieu: { vi: "Nêu được khái niệm lực cản của chất lưu; biểu diễn được vectơ lực cản; thảo luận được lực cản phụ thuộc hình dạng và tốc độ; giải thích vận tốc giới hạn.", en: "State what fluid drag is; draw drag vectors; discuss how drag depends on shape and speed; explain terminal velocity." },
+        noiDung: { vi: "Chất lưu, lực cản F⃗_c ngược chiều chuyển động; sơ đồ lực cản (ô tô, viên bi trong nước); so sánh tấm phẳng – hình cầu – giọt nước; câu hỏi hai ô tô (SGK); đồ thị v–t của người nhảy dù.", en: "Fluids; drag opposite to the motion; drag diagrams (a car, a ball in water); flat plate – sphere – teardrop; the two-car question (textbook); the skydiver's v–t graph." },
+        sanPham: { vi: "Hình vẽ vectơ lực cản trong vở; đáp án các câu hỏi nhanh (hướng nam; ô tô A); mô tả 3 giai đoạn của đồ thị, điều kiện F_c = P.", en: "Drag vectors in notebooks; answers to the quick questions (south; car A); a three-stage description of the graph and the condition F_c = P." },
+        toChuc: {
+          chuyenGiao: "GV chiếu slide 5, yêu cầu học sinh đọc ghi nhớ và vẽ vectơ lực cản cho ô tô chạy sang phải, viên bi rơi trong nước (lệnh “Draw a car moving to the right and show the drag force.”); slide 6–7: giao thảo luận cặp các câu hỏi về hình dạng và đồ thị.",
+          thucHien: "Học sinh vẽ vào vở (2 phút), thảo luận cặp, chọn đáp án câu hỏi nhanh; mô tả đồ thị theo ba giai đoạn (tăng nhanh – tăng chậm dần – không đổi).",
+          baoCao: "Hai học sinh lên bảng vẽ vectơ; một học sinh mô tả đồ thị bằng tiếng Việt, GV nói lại câu tiếng Anh, lớp đọc theo (“When drag equals weight, the skydiver falls at a constant speed.”).",
+          ketLuan: "GV chốt: mọi vật chuyển động trong chất lưu chịu lực cản, ngược chiều chuyển động; lực cản tăng theo tốc độ, phụ thuộc hình dạng (dạng thuôn cản ít); khi F_c = P vật rơi đều với vận tốc giới hạn. Học sinh chép phần ghi nhớ."
+        } },
+      { ten: { vi: "Hình thành kiến thức I (tiếp): Thí nghiệm rơi các vật hình dạng khác nhau, mô phỏng và mô phỏng dòng chảy", en: "Experiments: falling shapes, a simulation, a real video and flow patterns" }, slide: [8, 10], tiet: 1,
+        mucTieu: { vi: "Thực hiện thí nghiệm khảo sát sự rơi của các vật hình dạng khác nhau; dùng mô phỏng để rút ra vai trò của hình dạng đối với lực cản (5.3.NC1a); giải thích vì sao dạng giọt nước giảm lực cản.", en: "Do an experiment with falling objects of different shapes; use simulations to find the role of shape (5.3.NC1a); explain why a teardrop shape reduces drag." },
+        noiDung: { vi: "Thí nghiệm nhóm 4 hình dạng giấy A4, đo thời gian rơi 3 lần; mô phỏng PhET Projectile Motion (màn hình Drag), video BBC quả bóng bowling – lông vũ trong buồng chân không; sơ đồ đường dòng quanh tấm phẳng và giọt nước.", en: "Group experiment with four paper shapes, timed 3 times; PhET Projectile Motion (Drag screen); the BBC bowling ball and feathers video; streamlines around a plate and a teardrop." },
+        sanPham: { vi: "Bảng số liệu của nhóm, thứ tự các hình theo lực cản tăng dần; dự đoán và kết quả mô phỏng/video; kết luận “vùng xoáy càng rộng, lực cản càng lớn”.", en: "Each group's data table and the order of the shapes by drag; predictions and simulation/video results; the conclusion “the wider the wake, the bigger the drag”." },
+        toChuc: {
+          chuyenGiao: "GV chia nhóm 4 (một bạn thả, một bạn bấm giờ, hai bạn ghi), phát phiếu bảng số liệu, nhắc an toàn: không đứng lên bàn ghế (slide 8, 7 phút). Slide 9: yêu cầu ghi dự đoán trước khi bật lực cản trong mô phỏng và trước lần thả thứ hai trong video. Slide 10: giao quan sát đường dòng, trả lời câu hỏi “Why is the back of a teardrop long and pointed?”.",
+          thucHien: "Nhóm làm thí nghiệm, ghi số liệu, tính thời gian trung bình; quan sát GV thao tác mô phỏng (hoặc học sinh thao tác nếu có máy) và xem video; so sánh vùng xoáy sau tấm phẳng và giọt nước.",
+          baoCao: "Đại diện 2 nhóm đọc thời gian trung bình và thứ tự lực cản; lớp so sánh dự đoán với kết quả mô phỏng, video.",
+          ketLuan: "GV chốt: cùng khối lượng, hình dạng khác → lực cản khác; không có không khí thì không có lực cản (mọi vật rơi như nhau); dạng giọt nước giữ dòng chảy êm nên lực cản nhỏ. Thiếu giờ: rút slide 9 còn đoạn video hai lần thả (khoảng 3 phút)."
+        } },
+      { ten: { vi: "Luyện tập, vận dụng về lực cản: giảm – tăng lực cản trong đời sống, bài tập nhảy dù", en: "Using drag: reducing and increasing drag, the skydiver problem" }, slide: [11, 12], tiet: 1,
+        mucTieu: { vi: "Phân tích vai trò của hình dạng đối với lực cản trong đời sống; liên hệ bảo vệ môi trường; giải bài tập đơn giản về vận tốc giới hạn.", en: "Analyse how shape affects drag in real life; link to the environment; solve a simple terminal-velocity problem." },
+        noiDung: { vi: "Bảng ví dụ giảm/tăng lực cản; câu hỏi xe chạy nhanh tốn nhiên liệu; bài nhảy dù F_c = kv² (50 m/s; 5 m/s).", en: "Examples of reducing and increasing drag; the fuel question; the skydiver problem with F_c = kv² (50 m/s; 5 m/s)." },
+        sanPham: { vi: "Mỗi cột thêm một ví dụ; lời giải bài nhảy dù: v_gh = √(P/k) = 50 m/s và 5 m/s; hợp lực bằng 0 khi rơi đều.", en: "One more example in each column; the solution: v = √(P/k) = 50 m/s and 5 m/s; zero net force at terminal velocity." },
+        toChuc: {
+          chuyenGiao: "GV chiếu bảng slide 11, yêu cầu mỗi bàn thêm một ví dụ vào mỗi cột (2 phút); slide 12: giao bài nhảy dù theo cặp (“Work with your partner. You have three minutes.”).",
+          thucHien: "Học sinh thảo luận, ghi ví dụ; giải bài vào vở; học sinh khá làm phần tính, cả lớp làm câu trắc nghiệm.",
+          baoCao: "Học sinh đọc ví dụ; một học sinh lên bảng trình bày lời giải; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: giảm lực cản để tiết kiệm nhiên liệu, giảm phát thải; tăng lực cản khi cần hãm (dù). Thiếu giờ: bài nhảy dù giao về nhà. Kết thúc tiết 1."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Lực nâng của chất lưu – máy bay bay được; lực đẩy Archimedes; phân biệt hai loại lực", en: "Lift: how planes fly; upthrust; upthrust or dynamic lift?" }, slide: [13, 16], tiet: 2,
+        mucTieu: { vi: "Nêu được khái niệm lực nâng; giải thích được nguyên lí máy bay bay lên dù chịu lực cản; biểu diễn lực lên khí cầu, máy bay; phân biệt lực đẩy Archimedes (chênh lệch áp suất tĩnh) và lực nâng lên vật đang chuyển động.", en: "State what lift is; explain how a plane flies in spite of drag; draw the forces on a balloon and a plane; tell upthrust (static pressure difference) from the lift on a moving object." },
+        noiDung: { vi: "Định nghĩa lực nâng (SGK); cánh máy bay đẩy khí xuống; bốn lực lên máy bay bay ngang; Câu hỏi 3 SGK (máy bay 500 tấn); F_A = ρgV, vật chìm – lơ lửng – nổi, tàu ngầm; bảng phân biệt.", en: "The textbook definition of lift; a wing turns air down; four forces in level flight; textbook Question 3 (a 500-tonne plane); F_A = ρgV, sink – suspended – float, submarines; the comparison table." },
+        sanPham: { vi: "Hình vẽ bốn lực lên máy bay, lực lên khí cầu lơ lửng; đáp án F_n = 5 · 10⁶ N (g = 10) hoặc 4,9 · 10⁶ N (g = 9,8); bảng phân biệt trong vở.", en: "Force diagrams for the plane and the hovering balloon; F_n = 5 × 10⁶ N (g = 10) or 4.9 × 10⁶ N (g = 9.8); the comparison table in notebooks." },
+        toChuc: {
+          chuyenGiao: "GV hỏi “Why doesn't a dragonfly fall?” (slide 13), cho học sinh thử đặt bàn tay nghiêng trước quạt (nếu có); slide 14: giao câu máy bay 500 tấn, giơ bảng con; slide 15: yêu cầu vẽ lực lên khí cầu lơ lửng; slide 16: yêu cầu chép và hoàn thành bảng phân biệt.",
+          thucHien: "Học sinh vẽ bốn lực vào vở, đổi 500 tấn = 5 · 10⁵ kg, tính F_n; thảo luận cặp câu “máy bay đỗ trên đường băng có lực nâng không?”.",
+          baoCao: "Học sinh giơ bảng con đáp án; hai học sinh vẽ lên bảng; một học sinh đọc bảng phân biệt bằng tiếng Anh (“Upthrust acts even at rest. Lift needs motion.”).",
+          ketLuan: "GV chốt: vật chuyển động trong chất lưu chịu lực cản và lực nâng; bay ngang đều: F_n = P, lực đẩy = lực cản; lực đẩy Archimedes F_A = ρgV có cả khi vật đứng yên (SGK coi là trường hợp riêng của lực nâng), lực nâng của cánh cần chuyển động so với chất lưu."
+        } },
+      { ten: { vi: "Luyện tập: bài tập lực đẩy Archimedes (khối sắt treo vào lực kế)", en: "Practice: an iron block on a force meter" }, slide: [17, 17], tiet: 2,
+        mucTieu: { vi: "Vận dụng công thức F_A = ρgV, đổi đơn vị thể tích; tính số chỉ lực kế.", en: "Use F_A = ρgV, convert units of volume and find the force-meter reading." },
+        noiDung: { vi: "Khối sắt 200 cm³: P = 15,6 N; F_A = 2 N; số chỉ 13,6 N.", en: "A 200 cm³ iron block: P = 15.6 N; F_A = 2 N; reading 13.6 N." },
+        sanPham: { vi: "Lời giải trong vở: 15,6 N; 2 N; 13,6 N.", en: "Written solutions: 15.6 N; 2 N; 13.6 N." },
+        toChuc: {
+          chuyenGiao: "GV giao bài cá nhân (“Solve it in your notebook. Two minutes.”); nếu có lực kế và khối kim loại, GV làm minh hoạ trước lớp.",
+          thucHien: "Học sinh đổi 200 cm³ = 2 · 10⁻⁴ m³, tính P, F_A, số chỉ lực kế.",
+          baoCao: "Một học sinh trình bày trên bảng; lớp nhận xét.",
+          ketLuan: "GV sửa lỗi thường gặp (quên đổi cm³ ra m³, dùng nhầm ρ sắt khi tính F_A)."
+        } },
+      { ten: { vi: "Vận dụng – năng lực số và AI: dự án STEM trực tuyến, AI thiết kế phương tiện xanh", en: "Digital skills and AI: an online STEM project, AI designs green vehicles" }, slide: [18, 19], tiet: 2,
+        mucTieu: { vi: "Hợp tác trực tuyến thiết kế dự án STEM (2.4.NC1a); tìm, lọc tư liệu đa phương tiện (1.1.NC1b); kiểm thử, điều chỉnh tham số hình dạng (NLd); phân tích vai trò AI trong thiết kế phương tiện xanh (NLa).", en: "Work together online on a STEM project; search and filter media; test and adjust shape settings; analyse the role of AI in green vehicle design." },
+        noiDung: { vi: "Giao dự án máy bay giấy hoặc tàu ngầm chai nhựa; vòng lặp thiết kế có AI; bảng ba thiết kế (số liệu minh hoạ).", en: "The paper plane or bottle submarine project; the AI design loop; the three-design table (illustrative data)." },
+        sanPham: { vi: "Nhóm chọn đề tài, nhóm trưởng, phân công trong tài liệu dùng chung; lựa chọn thiết kế có giải thích.", en: "Each group's topic, leader and job list in a shared document; a design choice with reasons." },
+        toChuc: {
+          chuyenGiao: "GV nêu nhiệm vụ dự án (slide 18, 4 phút) và câu hỏi thảo luận AI (slide 19): “Which design would you choose and why?”.",
+          thucHien: "Nhóm bầu nhóm trưởng, chọn đề tài, lập tài liệu dùng chung; thảo luận cặp về bảng ba thiết kế, nguyên tắc thay đổi một tham số mỗi lần.",
+          baoCao: "Nhóm trưởng báo đề tài; vài cặp nêu lựa chọn và lí do.",
+          ketLuan: "GV chốt: AI giúp thử nhiều hình dạng nhanh nhưng kết quả phải kiểm chứng bằng thử nghiệm thật; giảm cản giúp tiết kiệm năng lượng, giảm phát thải. Dự án làm ở nhà, trình bày tuần sau."
+        } },
+      { ten: { vi: "Luyện tập, củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Games, review, summary and homework" }, slide: [20, 24], tiet: 2,
+        mucTieu: { vi: "Củng cố kiến thức lực cản, lực nâng, lực đẩy Archimedes và từ vựng tiếng Anh; giao nhiệm vụ về nhà.", en: "Review drag, lift, upthrust and the English words; give homework." },
+        noiDung: { vi: "Trò chơi hộp quà bí mật, ghép thẻ Anh – Việt, đúng/sai; phần tổng kết; bài về nhà (quả bóng 1 kg, 1,2 dm³ nổi).", en: "Mystery boxes, matching cards, true or false; the summary; homework (a 1 kg, 1.2 dm³ ball floats)." },
+        sanPham: { vi: "Điểm các đội; học sinh ghi nhiệm vụ về nhà.", en: "Team scores; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV chia 4 đội, phổ biến luật hộp quà: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm (slide 20); tổ chức ghép thẻ (slide 21), đúng/sai (slide 22, phần thêm).",
+          thucHien: "Các đội chọn hộp, thảo luận 20 giây, trả lời; mỗi đội cử một bạn lên ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ đúng/sai.",
+          baoCao: "Đội trả lời, GV mở đáp án, cộng điểm; với câu sai, học sinh sửa thành câu đúng bằng tiếng Anh.",
+          ketLuan: "GV tổng kết (slide 23): lực cản ngược chiều chuyển động, phụ thuộc hình dạng và tốc độ; lực nâng; lực đẩy Archimedes; giao dự án STEM, bài tập SGK Bài 19; chào lớp (slide 24)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -48,7 +155,7 @@ window.BAI_GIANG = {
         ["Take out two sheets of paper for an experiment.", "Các em lấy ra hai tờ giấy để làm thí nghiệm."]
       ],
       tu: [["drag", "/dræɡ/", "lực cản (của chất lưu)"], ["lift", "/lɪft/", "lực nâng"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 17). Tiết 1: khởi động (tờ giấy), I. Lực cản của chất lưu – hình dạng, tốc độ, tốc độ giới hạn; thí nghiệm rơi các vật hình dạng khác nhau; mô phỏng dòng chảy; bài tập nhảy dù (slide 1–11). Tiết 2: II. Lực nâng – cánh máy bay, lực đẩy Ác-si-mét, phân biệt hai loại lực; bài tập; dự án STEM trực tuyến; AI trong thiết kế khí động học; trò chơi; củng cố (slide 12–22). Không có PowerPoint trong thư mục LÝ 10 – tham khảo bộ “Bai 19 - Lực cản và lực nâng.pptx” trên Drive của thầy và SGK."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 17). Tiết 1: khởi động (tờ giấy), I. Lực cản của chất lưu – hình dạng, tốc độ, vận tốc giới hạn; thí nghiệm rơi các vật hình dạng khác nhau; mô phỏng dòng chảy; bài tập nhảy dù; slide thí nghiệm thêm (mô phỏng PhET, video BBC) (slide 1–12). Tiết 2: II. Lực nâng – cánh máy bay, lực đẩy Ác-si-mét, phân biệt hai loại lực; bài tập; dự án STEM trực tuyến; AI trong thiết kế khí động học; trò chơi; củng cố (slide 13–23). Nếu thiếu giờ ở tiết 1: slide 9 (thí nghiệm thêm) chỉ chiếu đoạn video, bài nhảy dù (slide 12) giao về nhà. Không có PowerPoint trong thư mục LÝ 10 – tham khảo bộ “Bai 19 - Lực cản và lực nâng.pptx” trên Drive của thầy và SGK."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -98,9 +205,10 @@ window.BAI_GIANG = {
         ["Today we use simulations, online teamwork and AI.", "Hôm nay ta dùng mô phỏng, làm việc nhóm trực tuyến và AI."],
         ["Engineers use the same tools to design cars and planes.", "Kĩ sư cũng dùng những công cụ này để thiết kế ô tô và máy bay."]
       ],
+      lenh: [["Look at the table. Which tool have you used before?", "Nhìn bảng. Em đã từng dùng công cụ nào?"]],
       hoiGV: [["Why do electric cars have smooth, rounded shapes?", "Vì sao ô tô điện thường có dáng tròn trịa, trơn láng?", "To reduce air drag and travel further on one charge (giảm lực cản, đi xa hơn)."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["CFD", "/ˌsiː ef ˈdiː/", "mô phỏng động lực học chất lưu bằng máy tính"], ["sustainable", "/səˈsteɪnəbl/", "bền vững"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (5.3.NC1a, 2.4.NC1a, 1.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLd, NLa). Thực hiện ở slide 9 (mô phỏng dòng chảy), slide 17 (dự án STEM, tìm tư liệu) và slide 18 (AI). CFD = Computational Fluid Dynamics."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (5.3.NC1a, 2.4.NC1a, 1.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLd, NLa). Thực hiện ở slide 9 (mô phỏng PhET), slide 10 (mô phỏng dòng chảy), slide 18 (dự án STEM, tìm tư liệu) và slide 19 (AI). CFD = Computational Fluid Dynamics."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -134,10 +242,14 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 1 · I. Lực cản của chất lưu", en: "Period 1 · I. Drag in a fluid" },
       tieu: { vi: "I. Lực cản của chất lưu", en: "I. Drag in a fluid" },
       khoi: [
-        { ghiNho: [
-          { vi: "Chất lỏng và chất khí gọi chung là **chất lưu**.", en: "Liquids and gases are called **fluids**." },
-          { vi: "Vật chuyển động trong chất lưu chịu **lực cản** F⃗_c của chất lưu: có tác dụng tương tự lực ma sát, làm chuyển động của vật chậm lại.", en: "An object moving through a fluid feels a **drag force** F⃗_c. It acts like friction and slows the object down." },
-          { vi: "F⃗_c ngược chiều chuyển động của vật so với chất lưu.", en: "F⃗_c is opposite to the motion of the object relative to the fluid." }
+        { cot: [
+          [ { ghiNho: [
+            { vi: "Chất lỏng và chất khí gọi chung là **chất lưu**.", en: "Liquids and gases are called **fluids**." },
+            { vi: "Mọi vật chuyển động trong chất lưu luôn chịu **lực cản** F⃗_c của chất lưu: có tác dụng tương tự lực ma sát, làm chuyển động của vật chậm lại.", en: "Every object moving through a fluid feels a **drag force** F⃗_c. It acts like friction and slows the object down." },
+            { vi: "F⃗_c ngược chiều chuyển động của vật so với chất lưu.", en: "F⃗_c is opposite to the motion of the object relative to the fluid." }
+          ] } ],
+          [ { hinh: "vl10-bai19/luc-can-vecto.svg", w: 800, h: 380, alt: "Ô tô chạy sang phải chịu lực cản hướng sang trái; viên bi rơi trong nước chịu lực cản hướng lên, trọng lực hướng xuống",
+              chu: { vi: "Lực cản luôn ngược chiều vận tốc của vật so với chất lưu.", en: "Drag always points opposite to the object's velocity relative to the fluid." } } ]
         ] },
         { ds: [
           { vi: "Tên lửa, máy bay bay trong không khí; người đi xe đạp; người nhảy dù; tàu thuỷ chạy trên nước; người bơi.", en: "Rockets and planes flying through air; a cyclist; a skydiver; a ship in water; a swimmer." },
@@ -158,9 +270,9 @@ window.BAI_GIANG = {
         ["Why is it hard to run in a swimming pool?", "Vì sao chạy trong bể bơi rất khó?", "Water drag is much bigger than air drag (lực cản của nước lớn)."],
         ["Is drag always harmful?", "Lực cản lúc nào cũng có hại sao?", "No – a parachute uses drag to land safely (dù dùng lực cản để tiếp đất an toàn)."]
       ],
-      lenh: [["Draw a car moving to the right and show the drag force.", "Vẽ ô tô chạy sang phải và biểu diễn lực cản."]],
+      lenh: [["Draw a car moving to the right and show the drag force.", "Vẽ ô tô chạy sang phải và biểu diễn lực cản."], ["Now draw a ball falling in water. Which way does the drag point?", "Giờ vẽ viên bi rơi trong nước. Lực cản hướng nào?"]],
       tu: [["drag", "/dræɡ/", "lực cản"], ["fluid", "/ˈfluːɪd/", "chất lưu"], ["rocket", "/ˈrɒkɪt/", "tên lửa"], ["skydiver", "/ˈskaɪdaɪvə(r)/", "người nhảy dù"]],
-      meo: "Theo PowerPoint tham khảo, mục “01 Lực cản của chất lưu” (tác dụng tương tự ma sát; ví dụ tên lửa, xe đạp, nhảy dù, tàu thuỷ) và SGK. Yêu cầu học sinh biểu diễn vectơ lực cản (yêu cầu năng lực Phụ lục I)."
+      meo: "Theo PowerPoint tham khảo, mục “01 Lực cản của chất lưu” (tác dụng tương tự ma sát; ví dụ tên lửa, xe đạp, nhảy dù, tàu thuỷ) và SGK. Yêu cầu học sinh biểu diễn vectơ lực cản (yêu cầu năng lực Phụ lục I); hình luc-can-vecto.svg (tự vẽ, rà soát 13/12/2026) làm mẫu: ô tô trong không khí và viên bi rơi trong nước (chưa vẽ lực đẩy Archimedes cho gọn). Câu “Mọi vật chuyển động trong chất lưu luôn chịu tác dụng bởi lực cản của chất lưu” theo SGK."
     },
 
     /* ===== 6. I.2 Hình dạng ===== */
@@ -192,15 +304,15 @@ window.BAI_GIANG = {
     {
       phut: 5,
       hd: { vi: "Tiết 1 · I. Lực cản của chất lưu", en: "Period 1 · I. Drag in a fluid" },
-      tieu: { vi: "Lực cản phụ thuộc tốc độ · Tốc độ giới hạn", en: "Drag depends on speed · Terminal velocity" },
+      tieu: { vi: "Lực cản phụ thuộc tốc độ · Vận tốc giới hạn", en: "Drag depends on speed · Terminal velocity" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b19-toc-do-gioi-han.svg", w: 520, h: 400, alt: "Đồ thị tốc độ của người nhảy dù tăng chậm dần tới tốc độ giới hạn 50 m/s",
+          [ { hinh: "vl10-bai19/van-toc-gioi-han.svg", w: 560, h: 420, alt: "Đồ thị tốc độ của người nhảy dù tăng chậm dần tới vận tốc giới hạn 50 m/s; khi F_c = P vật rơi đều",
               chu: { vi: "Người nhảy dù chưa bung dù: v tăng chậm dần tới v_gh ≈ 50 m/s.", en: "A skydiver before the parachute opens: v rises more and more slowly to a terminal velocity of about 50 m/s." } } ],
           [ { ds: [
             { vi: "Vật chuyển động càng nhanh, lực cản càng lớn (ở tốc độ lớn, tốc độ gấp đôi thì lực cản của không khí tăng khoảng 4 lần).", en: "The faster an object moves, the bigger the drag (at high speed, doubling the speed makes air drag about 4 times bigger)." },
             { vi: "Vật rơi: lúc đầu F_c nhỏ, vật rơi nhanh dần; v tăng → F_c tăng → a = (P − F_c)/m giảm.", en: "A falling object: at first F_c is small and it speeds up; as v grows, F_c grows, so a = (P − F_c)/m gets smaller." },
-            { vi: "Khi **F_c = P**: hợp lực bằng 0, vật rơi đều với **tốc độ giới hạn** v_gh.", en: "When **F_c = P**: the net force is zero and the object falls at a constant **terminal velocity**." },
+            { vi: "Khi **F_c = P**: hợp lực bằng 0, vật rơi đều với **vận tốc giới hạn** v_gh.", en: "When **F_c = P**: the net force is zero and the object falls at a constant **terminal velocity**." },
             { vi: "Bung dù: mặt cản rất rộng → F_c lớn → người giảm tốc tới v_gh mới khoảng 5 m/s, tiếp đất an toàn.", en: "The parachute opens: a huge frontal area → large drag → the skydiver slows to a new terminal velocity of about 5 m/s and lands safely." }
           ] } ]
         ] }
@@ -208,15 +320,15 @@ window.BAI_GIANG = {
       giang: [
         ["The faster you go, the bigger the drag.", "Em đi càng nhanh, lực cản càng lớn."],
         ["When drag equals weight, the skydiver stops speeding up.", "Khi lực cản bằng trọng lượng, người nhảy dù không tăng tốc nữa."],
-        ["This constant speed is called the terminal velocity.", "Tốc độ không đổi này gọi là tốc độ giới hạn."]
+        ["This constant speed is called the terminal velocity.", "Tốc độ không đổi này gọi là vận tốc giới hạn."]
       ],
       hoiGV: [
         ["Put your hand out of a moving bus window. When do you feel a bigger push?", "Đưa tay ra cửa xe buýt đang chạy (khi an toàn). Lúc nào em thấy lực đẩy lớn hơn?", "When the bus goes faster (khi xe chạy nhanh hơn)."],
-        ["Why do raindrops not hurt us, even after falling a thousand metres?", "Vì sao hạt mưa rơi từ độ cao hàng nghìn mét mà không làm ta đau?", "Air drag limits their speed to a few metres per second (tốc độ giới hạn nhỏ)."]
+        ["Why do raindrops not hurt us, even after falling a thousand metres?", "Vì sao hạt mưa rơi từ độ cao hàng nghìn mét mà không làm ta đau?", "Air drag limits their speed to a few metres per second (vận tốc giới hạn nhỏ)."]
       ],
       lenh: [["Describe the graph in three steps.", "Mô tả đồ thị theo ba giai đoạn."]],
-      tu: [["terminal velocity", "/ˈtɜːmɪnl vəˈlɒsəti/", "tốc độ giới hạn"], ["parachute", "/ˈpærəʃuːt/", "dù"], ["constant", "/ˈkɒnstənt/", "không đổi"]],
-      meo: "Theo PowerPoint tham khảo (lực cản phụ thuộc tốc độ; ví dụ nhảy dù) và trang bài học (đồ thị tốc độ giới hạn, dùng lại). Câu “tốc độ gấp đôi, lực cản khoảng gấp 4” đúng gần đúng cho vật chuyển động nhanh trong không khí (F_c ≈ kv²), nêu như “em có biết”. Không yêu cầu học sinh tính bằng công thức này nếu SGK không có."
+      tu: [["terminal velocity", "/ˈtɜːmɪnl vəˈlɒsəti/", "vận tốc giới hạn"], ["parachute", "/ˈpærəʃuːt/", "dù"], ["constant", "/ˈkɒnstənt/", "không đổi"]],
+      meo: "Theo PowerPoint tham khảo (lực cản phụ thuộc tốc độ; ví dụ nhảy dù) và trang bài học. SGK KNTT dùng thuật ngữ “vận tốc giới hạn” (rà soát 13/12/2026 đổi từ “tốc độ giới hạn” cho khớp SGK). Hình vl10-bai19/van-toc-gioi-han.svg vẽ lại song ngữ từ hình chung của trang bài học (mô hình v = 50·tanh(0,2t), F_c = kv², g = 10 m/s²). Câu “tốc độ gấp đôi, lực cản khoảng gấp 4” đúng gần đúng cho vật chuyển động nhanh trong không khí (F_c ≈ kv²), nêu như “em có biết”. Không yêu cầu học sinh tính bằng công thức này nếu SGK không có."
     },
 
     /* ===== 8. Thí nghiệm ===== */
@@ -257,7 +369,64 @@ window.BAI_GIANG = {
       meo: "Theo yêu cầu năng lực Phụ lục I: “thực hiện thí nghiệm hoặc thảo luận nhóm để khảo sát sự rơi của các vật có hình dạng khác nhau trong không khí”. Bảng để trống để học sinh điền số đo thật. Tờ phẳng có thể rơi chao đảo – đó cũng là một quan sát đáng thảo luận. Phương án khác: nặn đất nặn cùng khối lượng thành hình cầu, hình dẹt, giọt nước, thả trong ống nước cao. An toàn: không đứng lên bàn ghế."
     },
 
-    /* ===== 9. Mô phỏng dòng chảy ===== */
+    /* ===== 9. Thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng: lực cản phụ thuộc hình dạng – mô phỏng và video thật", en: "Check it: drag depends on shape – a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Chuyển động ném có lực cản (PhET – màn hình Drag)", en: "Projectile Motion with air resistance (PhET – Drag screen)" },
+              url: "https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Projectile Motion”",
+              ds: [
+                { vi: "Chọn màn hình Drag. Tắt Air Resistance, bắn vật hình cầu; ghi tầm xa.", en: "Choose the Drag screen. Turn Air Resistance off and fire a sphere; note the range." },
+                { vi: "Bật Air Resistance, bắn lại với cùng tốc độ, cùng góc. Dự đoán trước: xa hơn hay gần hơn?", en: "Turn Air Resistance on and fire again at the same speed and angle. Predict first: further or shorter?" },
+                { vi: "Giữ khối lượng, đường kính; đổi hình dạng vật (hệ số cản khác nhau). Hình nào bay xa nhất?", en: "Keep the mass and diameter; change the shape (a different drag coefficient). Which shape goes furthest?" },
+                { vi: "Kết luận: có lực cản thì tầm xa giảm; hình dạng càng thuôn, lực cản càng nhỏ.", en: "Conclusion: with drag the range is shorter; the more streamlined the shape, the smaller the drag." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Quả bóng bowling và lông vũ rơi trong không khí và trong chân không (BBC)", en: "A bowling ball and feathers falling in air and in a vacuum (BBC)" },
+              yt: "E43-CfukEgs",
+              nguon: "YouTube – kênh BBC (Human Universe, Brian Cox), miễn phí",
+              dai: "~4 phút",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Brian Cox visits the world's biggest vacuum | Human Universe - BBC”, tác giả BBC",
+              ds: [
+                { vi: "Lần 1 (có không khí): lông vũ rơi chậm hơn nhiều so với quả bóng bowling. Vì sao?", en: "Drop 1 (with air): the feathers fall much more slowly than the bowling ball. Why?" },
+                { vi: "Dự đoán trước khi xem lần 2 (hút hết không khí): vật nào chạm đất trước?", en: "Predict before drop 2 (all the air pumped out): which lands first?" },
+                { vi: "Kết luận: chênh lệch thời gian rơi là do lực cản của không khí; không có chất lưu thì không có lực cản.", en: "Conclusion: the difference comes from air drag; with no fluid there is no drag." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's check our ideas with a simulation and a real experiment.", "Cùng kiểm chứng ý tưởng của chúng ta bằng một mô phỏng và một thí nghiệm thật."],
+        ["First, turn air resistance on and off. Watch the range of the ball.", "Trước hết, bật và tắt lực cản không khí. Quan sát tầm xa của quả bóng."],
+        ["In the video, the scientists drop a bowling ball and some feathers in a huge vacuum chamber.", "Trong video, các nhà khoa học thả một quả bóng bowling và mấy chiếc lông vũ trong một buồng chân không khổng lồ."],
+        ["Without air, there is no drag, so they fall together.", "Không có không khí thì không có lực cản, nên chúng rơi cùng nhau."]
+      ],
+      hoiGV: [
+        ["Why do the feathers fall slowly the first time?", "Vì sao lần đầu lông vũ rơi chậm?", "Air drag on the feathers is large compared with their weight (lực cản của không khí lớn so với trọng lượng của lông vũ)."],
+        ["In the vacuum, which one lands first?", "Trong chân không, vật nào chạm đất trước?", "They land at the same time – free fall (chạm đất cùng lúc – rơi tự do)."],
+        ["With air resistance on, is the range longer or shorter?", "Khi bật lực cản, tầm xa dài hơn hay ngắn hơn?", "Shorter (ngắn hơn)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch carefully. I will play the second drop again.", "Quan sát kĩ. Thầy/cô sẽ chiếu lại lần thả thứ hai."]
+      ],
+      tu: [["vacuum chamber", "/ˈvækjuːm ˌtʃeɪmbə(r)/", "buồng chân không"], ["feather", "/ˈfeðə(r)/", "lông vũ"], ["air resistance", "/eə rɪˈzɪstəns/", "lực cản của không khí"], ["drag coefficient", "/dræɡ ˌkəʊɪˈfɪʃnt/", "hệ số cản"], ["range", "/reɪndʒ/", "tầm xa"]],
+      meo: "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực cản phụ thuộc hình dạng và lực cản là nguyên nhân làm vật rơi chậm (Phụ lục I: khảo sát sự rơi của các vật hình dạng khác nhau; năng lực số 5.3.NC1a – dùng mô phỏng để tạo kiến thức mới). Cần mạng: bấm “▶ Mở ngay trên slide” (PhET và video đều nhúng được) hoặc “↗ Mở tab mới”. Video BBC bằng tiếng Anh, có thể chiếu đoạn hai lần thả (có không khí, rồi chân không) nếu thiếu giờ. Không có mạng: thầy/cô làm lại thí nghiệm tờ giấy phẳng – vo tròn (SGK, Hoạt động trang 77) và nhắc Bài 10 (ống Newton). Liên hệ Bài 10: trong chân không mọi vật rơi như nhau.",
+      them: true
+    },
+
+    /* ===== 10. Mô phỏng dòng chảy ===== */
     {
       phut: 5,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -281,7 +450,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động năng lực số 5.3.NC1a (Phụ lục I/III). Hình là sơ đồ minh hoạ, không phải kết quả mô phỏng thật. Thầy/cô chọn phần mềm/ứng dụng mô phỏng dòng chảy phù hợp, kiểm tra trước trên máy của lớp. Không có máy tính: thổi máy sấy tóc (gió nhẹ) vào vật, đặt dải giấy mỏng hoặc sợi len phía sau để thấy vùng xoáy."
     },
 
-    /* ===== 10. Vận dụng ===== */
+    /* ===== 11. Vận dụng ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 1 · Vận dụng", en: "Period 1 · Applying it" },
@@ -291,7 +460,7 @@ window.BAI_GIANG = {
           dau: [{ vi: "Muốn giảm lực cản", en: "To reduce drag" }, { vi: "Muốn tăng lực cản", en: "To increase drag" }],
           hang: [
             [{ vi: "Ô tô, tàu cao tốc, máy bay có dáng thuôn", en: "Streamlined cars, fast trains, planes" }, { vi: "Dù rộng cho người nhảy dù", en: "A wide parachute for a skydiver" }],
-            [{ vi: "Vận động viên đua xe đạp cúi rạp người, đội mũ hình giọt nước", en: "Racing cyclists crouch low and wear teardrop helmets" }, { vi: "Dù hãm phanh phía sau máy bay, xe đua khi hạ cánh, về đích", en: "Brake parachutes behind landing planes and drag cars" }],
+            [{ vi: "Vận động viên đua xe đạp cúi rạp người, đội mũ hình giọt nước", en: "Racing cyclists crouch low and wear teardrop helmets" }, { vi: "Dù hãm phanh phía sau máy bay, xe đua khi hạ cánh, về đích", en: "Brake parachutes behind landing planes and drag-racing cars" }],
             [{ vi: "Thân cá, chim có dạng thuôn", en: "Fish and birds have streamlined bodies" }, { vi: "Chim xoè rộng cánh, đuôi khi sắp đậu", en: "Birds spread their wings and tail to land" }]
           ]
         } },
@@ -313,36 +482,36 @@ window.BAI_GIANG = {
       meo: "Theo yêu cầu Phụ lục I: “phân tích vai trò của hình dạng vật thể đối với lực cản không khí” và phẩm chất “ý thức bảo vệ môi trường”. Câu hỏi đường cao tốc: chỉ nói định tính."
     },
 
-    /* ===== 11. Bài tập nhảy dù ===== */
+    /* ===== 12. Bài tập nhảy dù ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 1 · Bài tập", en: "Period 1 · Problem" },
-      tieu: { vi: "Bài tập: Tốc độ giới hạn của người nhảy dù", en: "Problem: A skydiver's terminal velocity" },
+      tieu: { vi: "Bài tập: Vận tốc giới hạn của người nhảy dù", en: "Problem: A skydiver's terminal velocity" },
       khoi: [
-        { p: { vi: "Người nhảy dù cùng dụng cụ có khối lượng 80 kg. Giả sử lực cản của không khí F_c = kv²; chưa bung dù k = 0,32 kg/m; đã bung dù k = 32 kg/m; g = 10 m/s². Tính tốc độ giới hạn trong hai trường hợp.", en: "A skydiver and equipment have a mass of 80 kg. Assume the air drag is F_c = kv²; with the parachute closed k = 0.32 kg/m; open, k = 32 kg/m; g = 10 m/s². Find the terminal velocity in both cases." } },
+        { p: { vi: "Người nhảy dù cùng dụng cụ có khối lượng 80 kg. Giả sử lực cản của không khí F_c = kv²; chưa bung dù k = 0,32 kg/m; đã bung dù k = 32 kg/m; g = 10 m/s². Tính vận tốc giới hạn trong hai trường hợp.", en: "A skydiver and equipment have a mass of 80 kg. Assume the air drag is F_c = kv²; with the parachute closed k = 0.32 kg/m; open, k = 32 kg/m; g = 10 m/s². Find the terminal velocity in both cases." } },
         { ds: [
-          { vi: "P = mg = 80 · 10 = 800 N. Tốc độ giới hạn: F_c = P ⇒ kv² = P ⇒ v_gh = √(P/k).", en: "P = mg = 80 × 10 = 800 N. At terminal velocity: F_c = P, so kv² = P and v = √(P/k)." },
+          { vi: "P = mg = 80 · 10 = 800 N. Vận tốc giới hạn: F_c = P ⇒ kv² = P ⇒ v_gh = √(P/k).", en: "P = mg = 80 × 10 = 800 N. At terminal velocity: F_c = P, so kv² = P and v = √(P/k)." },
           { vi: "Chưa bung dù: v_gh = √(800/0,32) = √2 500 = **50 m/s** (180 km/h).", en: "Parachute closed: v = √(800/0.32) = √2500 = **50 m/s** (180 km/h)." },
           { vi: "Đã bung dù: v_gh = √(800/32) = √25 = **5 m/s** – an toàn để tiếp đất.", en: "Parachute open: v = √(800/32) = √25 = **5 m/s** – safe for landing." }
         ] },
         { hoi: {
-          cau: { vi: "Người nhảy dù đang rơi đều với tốc độ giới hạn. Hợp lực tác dụng lên người bằng", en: "A skydiver is falling at terminal velocity. The net force on the skydiver is" },
+          cau: { vi: "Người nhảy dù đang rơi đều với vận tốc giới hạn. Hợp lực tác dụng lên người bằng", en: "A skydiver is falling at terminal velocity. The net force on the skydiver is" },
           chon: [{ vi: "0", en: "0" }, { vi: "800 N, hướng xuống", en: "800 N, downwards" }, { vi: "800 N, hướng lên", en: "800 N, upwards" }],
           dung: 0,
           giai: { vi: "Rơi đều: a = 0 nên hợp lực bằng 0 (F_c = P).", en: "Constant speed: a = 0, so the net force is zero (F_c = P)." }
         } }
       ],
       giang: [
-        ["At terminal velocity, drag equals weight.", "Ở tốc độ giới hạn, lực cản bằng trọng lượng."],
-        ["A bigger k means a smaller terminal velocity.", "k càng lớn thì tốc độ giới hạn càng nhỏ."]
+        ["At terminal velocity, drag equals weight.", "Ở vận tốc giới hạn, lực cản bằng trọng lượng."],
+        ["A bigger k means a smaller terminal velocity.", "k càng lớn thì vận tốc giới hạn càng nhỏ."]
       ],
-      hoiGV: [["The parachute makes k one hundred times bigger. How many times smaller is the terminal velocity?", "Dù làm k tăng 100 lần. Tốc độ giới hạn giảm bao nhiêu lần?", "10 times, because v = √(P/k) (10 lần)."]],
+      hoiGV: [["The parachute makes k one hundred times bigger. How many times smaller is the terminal velocity?", "Dù làm k tăng 100 lần. Vận tốc giới hạn giảm bao nhiêu lần?", "10 times, because v = √(P/k) (10 lần)."]],
       lenh: [["Work with your partner. You have three minutes.", "Làm cùng bạn bên cạnh. Các em có ba phút."]],
       tu: [["assume", "/əˈsjuːm/", "giả sử"], ["square root", "/ˌskweə ˈruːt/", "căn bậc hai"]],
       meo: "Bài lấy từ trang bài học bai/vl10-b19 (Ví dụ 3), giả thiết F_c = kv² do đề cho. Đã tính lại: 800/0,32 = 2 500 → 50 m/s; 800/32 = 25 → 5 m/s. Câu trắc nghiệm dành cho cả lớp; phần tính dành cho học sinh khá. Kết thúc tiết 1."
     },
 
-    /* ===== 12. II. Lực nâng ===== */
+    /* ===== 13. II. Lực nâng ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · II. Lực nâng", en: "Period 2 · II. Lift" },
@@ -352,7 +521,8 @@ window.BAI_GIANG = {
           [ { hinh: "vl10-bai19/canh-may-bay.svg", w: 800, h: 410, alt: "Dòng khí qua cánh máy bay bị đẩy xuống, cánh chịu lực nâng hướng lên; máy bay bay ngang chịu bốn lực: lực nâng, trọng lực, lực đẩy, lực cản",
               chu: { vi: "Cánh đẩy dòng khí xuống, không khí đẩy cánh lên: lực nâng F_n.", en: "The wing pushes the air down; the air pushes the wing up: the lift F_n." } } ],
           [ { ghiNho: [
-            { vi: "Khi vật chuyển động trong chất lưu (hoặc chất lưu chảy qua vật), chất lưu có thể tác dụng lên vật một lực có thành phần hướng lên, gọi là **lực nâng** F⃗_n.", en: "When an object moves through a fluid (or a fluid flows past it), the fluid can push on it with a force that has an upward part, called **lift** F⃗_n." },
+            { vi: "Khi vật chuyển động trong chất lưu (nước hoặc không khí), ngoài lực cản, vật còn chịu tác dụng của **lực nâng** F⃗_n của chất lưu.", en: "When an object moves through a fluid (water or air), besides drag, it also feels **lift** F⃗_n from the fluid." },
+            { vi: "Với cánh máy bay, cánh chim: lực nâng vuông góc với hướng chuyển động, hướng lên; lực cản ngược hướng chuyển động.", en: "For a plane wing or a bird wing: lift is perpendicular to the motion and points up; drag is opposite to the motion." },
               { vi: "Lực nâng phụ thuộc hình dạng, góc nghiêng của vật và tăng khi tốc độ tăng.", en: "Lift depends on the shape and tilt of the object, and grows with speed." }
           ] },
             { ds: [
@@ -371,10 +541,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Draw the four forces on a plane in level flight.", "Vẽ bốn lực tác dụng lên máy bay bay ngang."]],
       tu: [["lift", "/lɪft/", "lực nâng"], ["wing", "/wɪŋ/", "cánh"], ["dragonfly", "/ˈdræɡənflaɪ/", "chuồn chuồn"], ["thrust", "/θrʌst/", "lực đẩy (của động cơ)"]],
-      meo: "Theo PowerPoint tham khảo, mục “02 Lực nâng của chất lưu” và “Câu 2” (chuồn chuồn bay lượn không rơi do lực nâng của không khí). Giải thích lực nâng bằng định luật III (cánh đẩy khí xuống), tránh giải thích sai kiểu “không khí ở trên và dưới phải gặp nhau cùng lúc”. Hình tự vẽ."
+      meo: "Theo PowerPoint tham khảo, mục “02 Lực nâng của chất lưu” và “Câu 2” (chuồn chuồn bay lượn không rơi do lực nâng của không khí). Định nghĩa theo SGK KNTT (“ngoài lực cản, vật còn chịu tác dụng của lực nâng”); SGK xếp lực đẩy Archimedes là trường hợp riêng của lực nâng khi vật đứng yên – xem slide 15–16. Giải thích lực nâng bằng định luật III (cánh đẩy khí xuống), tránh giải thích sai kiểu “không khí ở trên và dưới phải gặp nhau cùng lúc”. Hình tự vẽ."
     },
 
-    /* ===== 13. Máy bay bay được ===== */
+    /* ===== 14. Máy bay bay được ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · II. Lực nâng", en: "Period 2 · II. Lift" },
@@ -389,7 +559,7 @@ window.BAI_GIANG = {
           cau: { vi: "Máy bay khối lượng 500 tấn bay ngang ở độ cao ổn định với tốc độ không đổi; g = 10 m/s². Lực nâng tác dụng lên máy bay bằng", en: "A 500-tonne plane flies level at a steady height and constant speed; g = 10 m/s². The lift on the plane is" },
           chon: [{ vi: "5 · 10⁶ N", en: "5 × 10⁶ N" }, { vi: "5 · 10³ N", en: "5 × 10³ N" }, { vi: "5 · 10⁵ N", en: "5 × 10⁵ N" }, { vi: "0", en: "0" }],
           dung: 0,
-          giai: { vi: "Bay ngang đều: F_n = P = mg = 5 · 10⁵ kg · 10 m/s² = 5 · 10⁶ N.", en: "Level flight: F_n = P = mg = 5 × 10⁵ kg × 10 m/s² = 5 × 10⁶ N." }
+          giai: { vi: "Bay ngang đều: F_n = P = mg = 5 · 10⁵ kg · 10 m/s² = 5 · 10⁶ N. (Lời giải SGK lấy g = 9,8 m/s²: F_n = 4,9 · 10⁶ N.)", en: "Level flight: F_n = P = mg = 5 × 10⁵ kg × 10 m/s² = 5 × 10⁶ N. (With g = 9.8 m/s², as in the textbook answer: 4.9 × 10⁶ N.)" }
         } }
       ],
       giang: [
@@ -402,21 +572,22 @@ window.BAI_GIANG = {
       ],
       lenh: [["Show me the answer on your mini-board.", "Giơ bảng con ghi đáp án."]],
       tu: [["take off", "/teɪk ɒf/", "cất cánh"], ["runway", "/ˈrʌnweɪ/", "đường băng"], ["level flight", "/ˈlevl flaɪt/", "bay ngang"], ["tonne", "/tʌn/", "tấn"]],
-      meo: "Theo PowerPoint tham khảo, “Câu 4” (máy bay 500 tấn, bay ngang, g = 10 → F_n = 5 · 10⁶ N; đã tính lại) và yêu cầu Phụ lục I “giải thích nguyên lí giúp máy bay bay lên nhờ lực nâng dù phải chịu lực cản không khí”."
+      meo: "Theo PowerPoint tham khảo, “Câu 4” (máy bay 500 tấn, bay ngang, g = 10 → F_n = 5 · 10⁶ N; đã tính lại). Đây là Câu hỏi 3 trang 79 SGK (Hình 19.6); lời giải tham khảo trên mạng (vietjack) lấy g = 9,8 → 4,9 · 10⁶ N – nếu học sinh dùng g = 9,8 vẫn đúng và yêu cầu Phụ lục I “giải thích nguyên lí giúp máy bay bay lên nhờ lực nâng dù phải chịu lực cản không khí”."
     },
 
-    /* ===== 14. Lực đẩy Ác-si-mét ===== */
+    /* ===== 15. Lực đẩy Ác-si-mét ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · II. Lực nâng", en: "Period 2 · II. Lift" },
       tieu: { vi: "Lực đẩy Ác-si-mét – khinh khí cầu, tàu thuyền, tàu ngầm", en: "Archimedes upthrust – balloons, ships, submarines" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b19-noi-chim.svg", w: 520, h: 420, alt: "Ba bình nước: vật chìm khi P lớn hơn FA, lơ lửng khi P bằng FA, nổi khi đã nổi P bằng FA",
+          [ { hinh: "vl10-bai19/noi-chim.svg", w: 520, h: 430, alt: "Ba bình nước: vật chìm khi P lớn hơn F_A, lơ lửng khi P bằng F_A, nổi khi đã nổi P bằng F_A",
               chu: { vi: "So sánh P và F_A: chìm, lơ lửng, nổi.", en: "Compare P and F_A: sinking, suspended, floating." } } ],
           [ { ghiNho: [
             { vi: "Vật trong chất lỏng (hoặc chất khí) chịu **lực đẩy Ác-si-mét**: thẳng đứng, hướng lên, **F_A = ρgV** (ρ: khối lượng riêng của chất lưu; V: thể tích phần chất lưu bị vật chiếm chỗ).", en: "An object in a liquid (or a gas) feels the **Archimedes upthrust**: vertical, upwards, **F_A = ρgV** (ρ: density of the fluid; V: volume of fluid displaced)." },
-            { vi: "Nguyên nhân: áp suất chất lưu tăng theo độ sâu → mặt dưới bị ép mạnh hơn mặt trên.", en: "Cause: fluid pressure grows with depth, so the bottom is pushed harder than the top." }
+            { vi: "Nguyên nhân: áp suất chất lưu tăng theo độ sâu → mặt dưới bị ép mạnh hơn mặt trên.", en: "Cause: fluid pressure grows with depth, so the bottom is pushed harder than the top." },
+            { vi: "SGK viết “lực đẩy Archimedes” và coi đó là trường hợp riêng của lực nâng khi vật đứng yên trong chất lưu.", en: "The textbook treats the Archimedes upthrust as a special case of lift: the lift on an object at rest in a fluid." }
           ] },
             { ds: [
               { vi: "Khinh khí cầu lơ lửng: lực đẩy Ác-si-mét của không khí cân bằng trọng lực (F_A = P).", en: "A hovering hot-air balloon: the upthrust of the air balances its weight (F_A = P)." },
@@ -435,10 +606,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Write the formula and the meaning of each letter.", "Viết công thức và ý nghĩa từng đại lượng."]],
       tu: [["upthrust", "/ˈʌpθrʌst/", "lực đẩy Ác-si-mét (buoyant force)"], ["density", "/ˈdensəti/", "khối lượng riêng"], ["hot-air balloon", "/ˌhɒt ˈeə bəluːn/", "khinh khí cầu"], ["submarine", "/ˌsʌbməˈriːn/", "tàu ngầm"], ["ballast tank", "/ˈbæləst tæŋk/", "két dằn"]],
-      meo: "Theo PowerPoint tham khảo, mục “02 Lực nâng” (khinh khí cầu lơ lửng, tàu thuyền nổi nhờ lực đẩy Archimedes) và “Câu 3” (biểu diễn lực tác dụng lên khí cầu lơ lửng). Hình dùng lại từ trang bài học (nhãn tiếng Việt). Nhắc lại kiến thức KHTN 8, không đi sâu."
+      meo: "Theo PowerPoint tham khảo, mục “02 Lực nâng” (khinh khí cầu lơ lửng, tàu thuyền nổi nhờ lực đẩy Archimedes) và “Câu 3” (biểu diễn lực tác dụng lên khí cầu lơ lửng). Hình vl10-bai19/noi-chim.svg: vẽ lại song ngữ từ hình chung của trang bài học (rà soát 13/12/2026). Phụ lục viết “Ác-si-mét”, SGK viết “Archimedes” – hai cách viết cùng một lực. Nhắc lại kiến thức KHTN 8, không đi sâu."
     },
 
-    /* ===== 15. Phân biệt ===== */
+    /* ===== 16. Phân biệt ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · II. Lực nâng", en: "Period 2 · II. Lift" },
@@ -462,14 +633,14 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["A plane is parked on the runway. Is there lift on it? Is there upthrust?", "Máy bay đỗ trên đường băng. Có lực nâng không? Có lực đẩy Ác-si-mét không?", "No lift; a very small upthrust from the air (không có lực nâng; lực đẩy Ác-si-mét của không khí rất nhỏ)."],
-        ["Why can a hot-air balloon stay up without moving, but a plane cannot?", "Vì sao khí cầu đứng yên vẫn lơ lửng còn máy bay thì không?", "The balloon uses upthrust; the plane needs lift, which needs speed."]
+        ["Why can a hot-air balloon stay up without moving, but a plane cannot?", "Vì sao khí cầu đứng yên vẫn lơ lửng còn máy bay thì không?", "The balloon uses upthrust; the plane needs lift, which needs speed (khí cầu dùng lực đẩy Ác-si-mét; máy bay cần lực nâng, mà lực nâng cần tốc độ)."]
       ],
       lenh: [["Copy the table into your notebook.", "Chép bảng vào vở."]],
       tu: [["static pressure", "/ˈstætɪk ˈpreʃə(r)/", "áp suất tĩnh"], ["dynamic", "/daɪˈnæmɪk/", "động lực học, khi chuyển động"], ["diving plane", "/ˈdaɪvɪŋ pleɪn/", "bánh lái độ sâu (tàu ngầm)"]],
       meo: "Đúng yêu cầu Phụ lục I: “phân biệt lực đẩy Ác-si-mét (do chênh lệch áp suất tĩnh) và lực nâng do chất lưu tác dụng lên vật đang chuyển động”, ví dụ chim bay, máy bay, tàu ngầm. Hình tự vẽ (sơ đồ minh hoạ)."
     },
 
-    /* ===== 16. Bài tập ===== */
+    /* ===== 17. Bài tập ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Bài tập", en: "Period 2 · Problem" },
@@ -492,7 +663,7 @@ window.BAI_GIANG = {
       meo: "Bài lấy từ trang bài học bai/vl10-b19 (Ví dụ 1). Đã tính lại: 7 800 · 10 · 0,0002 = 15,6 N; 1 000 · 10 · 0,0002 = 2 N; 13,6 N."
     },
 
-    /* ===== 17. Dự án STEM ===== */
+    /* ===== 18. Dự án STEM ===== */
     {
       phut: 4,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -515,7 +686,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động theo năng lực số 2.4.NC1a và 1.1.NC1b (Phụ lục I/III). Trên lớp: giao nhiệm vụ (4 phút); làm ở nhà, trình bày tiết sau. Lớp dùng công cụ trực tuyến mà nhà trường cho phép (thư mục chung của lớp). Tàu ngầm chai nhựa: chai có lỗ nhỏ, ống dẫn khí để thổi/hút – nhắc an toàn, dùng nước sạch."
     },
 
-    /* ===== 18. AI ===== */
+    /* ===== 19. AI ===== */
     {
       phut: 5,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -553,7 +724,7 @@ window.BAI_GIANG = {
       meo: "Theo mục tiêu tích hợp AI và khung 3439 (NLd: kiểm thử, điều chỉnh tham số hình dạng trong phần mềm CFD tích hợp AI để giảm cản, tăng nâng; NLa: vai trò AI trong thiết kế phương tiện vận tải xanh). Bảng ba thiết kế và đồ thị là SỐ LIỆU MINH HOẠ, dùng khi lớp không có phần mềm. Nếu có phần mềm mô phỏng phù hợp, cho học sinh tự thay tham số và ghi số liệu thật."
     },
 
-    /* ===== 19. Hộp quà bí mật ===== */
+    /* ===== 20. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -578,7 +749,7 @@ window.BAI_GIANG = {
             { cau: { vi: "Vật thể tích 0,5 dm³ chìm hoàn toàn trong nước (ρ = 1 000 kg/m³, g = 10 m/s²). Lực đẩy Ác-si-mét bằng", en: "An object of volume 0.5 dm³ is fully under water (ρ = 1000 kg/m³, g = 10 m/s²). The upthrust is" },
               chon: ["5 N", "0,5 N / 0.5 N", "50 N", "5 000 N / 5000 N"], dung: 0,
               dap: { vi: "F_A = 1 000 · 10 · 0,5 · 10⁻³ = 5 N.", en: "F_A = 1000 × 10 × 0.5 × 10⁻³ = 5 N." } },
-            { cau: { vi: "Đọc to bằng tiếng Anh: Ở tốc độ giới hạn, lực cản bằng trọng lượng.", en: "Say it in English: At terminal velocity, drag equals weight." },
+            { cau: { vi: "Đọc to bằng tiếng Anh: Ở vận tốc giới hạn, lực cản bằng trọng lượng.", en: "Say it in English: At terminal velocity, drag equals weight." },
               dap: { vi: "“At terminal velocity, the drag force equals the weight.”", en: "“At terminal velocity, the drag force equals the weight.”" } }
           ]
         } }
@@ -593,7 +764,7 @@ window.BAI_GIANG = {
       meo: "Hộp 5 và 6 theo PowerPoint tham khảo (“Câu 5”: khác biệt lực cản – lực nâng) và câu tự kiểm tra của trang bài học (máy bay chạy đà; vật 0,5 dm³ → 5 N, đã tính lại)."
     },
 
-    /* ===== 20. Ghép thẻ ===== */
+    /* ===== 21. Ghép thẻ ===== */
     {
       phut: 2,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -607,7 +778,7 @@ window.BAI_GIANG = {
             ["lift", "lực nâng"],
             ["fluid", "chất lưu"],
             ["streamlined", "có dạng thuôn"],
-            ["terminal velocity", "tốc độ giới hạn"],
+            ["terminal velocity", "vận tốc giới hạn"],
             ["upthrust", "lực đẩy Ác-si-mét"],
             ["parachute", "dù"],
             ["wing", "cánh"]
@@ -638,7 +809,7 @@ window.BAI_GIANG = {
               giai: { vi: "Đúng.", en: "True." } },
             { vi: "Vật càng thuôn thì lực cản càng lớn.", en: "The more streamlined an object is, the bigger the drag.", dung: false,
               giai: { vi: "Sai. Vật càng thuôn, lực cản càng nhỏ.", en: "False. More streamlined means less drag." } },
-            { vi: "Khi đạt tốc độ giới hạn, vật rơi đều.", en: "At terminal velocity, an object falls at a constant speed.", dung: true,
+            { vi: "Khi đạt vận tốc giới hạn, vật rơi đều.", en: "At terminal velocity, an object falls at a constant speed.", dung: true,
               giai: { vi: "Đúng: F_c = P, a = 0.", en: "True: F_c = P, a = 0." } },
             { vi: "Lực nâng lên cánh máy bay vẫn có khi máy bay đứng yên trên đường băng.", en: "There is lift on the wings even when the plane is parked on the runway.", dung: false,
               giai: { vi: "Sai. Lực nâng chỉ có khi có dòng khí chảy qua cánh.", en: "False. Lift needs air flowing past the wing." } },
@@ -656,7 +827,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Với câu sai, yêu cầu học sinh sửa thành câu đúng bằng tiếng Anh."
     },
 
-    /* ===== 22. Tổng kết ===== */
+    /* ===== 23. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -664,13 +835,13 @@ window.BAI_GIANG = {
       khoi: [
         { ghiNho: [
           { vi: "Lực cản của chất lưu ngược chiều chuyển động; tăng theo tốc độ; phụ thuộc hình dạng – dạng thuôn (giọt nước) cản ít.", en: "Fluid drag is opposite to the motion; it grows with speed and depends on shape – a streamlined (teardrop) shape has little drag." },
-          { vi: "Vật rơi trong không khí: khi F_c = P, vật rơi đều với tốc độ giới hạn.", en: "Falling through air: when F_c = P, the object falls at terminal velocity." },
+          { vi: "Vật rơi trong không khí: khi F_c = P, vật rơi đều với vận tốc giới hạn.", en: "Falling through air: when F_c = P, the object falls at terminal velocity." },
           { vi: "Lực nâng: chất lưu tác dụng lên vật đang chuyển động (cánh máy bay, cánh chim); tăng theo tốc độ.", en: "Lift: a force from a fluid on a moving object (plane wings, bird wings); it grows with speed." },
           { vi: "Lực đẩy Ác-si-mét F_A = ρgV: do chênh lệch áp suất tĩnh, có cả khi vật đứng yên.", en: "Upthrust F_A = ρgV: from a static pressure difference; it acts even at rest." }
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Làm dự án STEM nhóm (slide 17), trình bày tuần sau.", en: "Do the group STEM project (slide 17) and present it next week." },
+          { vi: "Làm dự án STEM nhóm (slide 18), trình bày tuần sau.", en: "Do the group STEM project (slide 18) and present it next week." },
           { vi: "Một quả bóng đặc khối lượng 1 kg, thể tích 1,2 dm³ thả vào nước (ρ = 1 000 kg/m³, g = 10 m/s²). Bóng nổi hay chìm? (Đáp số: nổi, vì F_A khi ngập = 12 N > P = 10 N)", en: "A solid ball of mass 1 kg and volume 1.2 dm³ is put in water (ρ = 1000 kg/m³, g = 10 m/s²). Does it float or sink? (Answer: it floats, because the upthrust when fully under water is 12 N > P = 10 N)" },
           { vi: "Làm bài tập SGK Bài 19; ôn tập chương III.", en: "Do the textbook exercises for Lesson 19; revise Chapter 3." }
         ] }

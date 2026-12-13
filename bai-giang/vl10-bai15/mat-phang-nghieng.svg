@@ -15,10 +15,10 @@
 <line x1="270.2" y1="165.9" x2="322.2" y2="195.9" stroke="#b91c1c" stroke-width="4" marker-end="url(#do)"/>
 <line x1="270.2" y1="165.9" x2="218.2" y2="255.9" stroke="#1d4ed8" stroke-width="4" marker-end="url(#xanh)"/>
 <line x1="270.2" y1="165.9" x2="322.1" y2="75.9" stroke="#0b7a75" stroke-width="5" marker-end="url(#luc)"/>
-<text x="280.2" y="285.9" font-size="21" font-weight="700" fill="#b45309">P⃗</text>
-<text x="330.2" y="199.9" font-size="21" font-weight="700" fill="#b91c1c">P⃗₁</text>
-<text x="176.2" y="265.9" font-size="21" font-weight="700" fill="#1d4ed8">P⃗₂</text>
-<text x="332.1" y="81.9" font-size="21" font-weight="700" fill="#0b7a75">N⃗</text>
+<text x="280.2" y="285.9" font-size="21" font-weight="700" fill="#b45309">P</text>
+<text x="330.2" y="199.9" font-size="21" font-weight="700" fill="#b91c1c">P₁</text>
+<text x="176.2" y="265.9" font-size="21" font-weight="700" fill="#1d4ed8">P₂</text>
+<text x="332.1" y="81.9" font-size="21" font-weight="700" fill="#0b7a75">N</text>
 <circle cx="270.2" cy="165.9" r="5" fill="#14263a"/>
 <path d="M470,350 L474,330 L481,315" fill="none" stroke="#14263a" stroke-width="2"/>
 <text x="440" y="340" font-size="20" font-weight="700" fill="#14263a">α</text>

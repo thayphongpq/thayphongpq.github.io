@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 390" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Bản sao song ngữ của ../bai/hinh/vl10-b05-toc-ke.svg (sửa: số 0 và 120 không bị khuất, kim không đè số 60, chú thích không tràn khung) -->
+  <rect width="520" height="390" fill="#ffffff"/>
+  <text x="260" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">A speedometer shows the instantaneous speed</text>
+  <text x="260" y="54" text-anchor="middle" font-size="16" fill="#475569">Tốc kế chỉ tốc độ tức thời</text>
+  <g transform="translate(260,250)">
+    <path d="M-170,0 A170,170 0 0 1 170,0 Z" fill="#0f172a"/>
+    <path d="M-150,0 A150,150 0 0 1 150,0" fill="none" stroke="#334155" stroke-width="2"/>
+    <g stroke="#fff" stroke-width="3">
+      <line x1="-150" y1="0" x2="-130" y2="0"/>
+      <line x1="-129.9" y1="-75" x2="-112.6" y2="-65"/>
+      <line x1="-75" y1="-129.9" x2="-65" y2="-112.6"/>
+      <line x1="0" y1="-150" x2="0" y2="-130"/>
+      <line x1="75" y1="-129.9" x2="65" y2="-112.6"/>
+      <line x1="129.9" y1="-75" x2="112.6" y2="-65"/>
+      <line x1="150" y1="0" x2="130" y2="0"/>
+    </g>
+    <g fill="#fff" font-size="17" text-anchor="middle">
+      <text x="-108" y="-8">0</text>
+      <text x="-94" y="-48">20</text>
+      <text x="-55" y="-88">40</text>
+      <text x="0" y="-103">60</text>
+      <text x="55" y="-88">80</text>
+      <text x="92" y="-48">100</text>
+      <text x="104" y="-8">120</text>
+    </g>
+    <!-- kim chỉ 60 km/h: thẳng đứng, ngắn hơn bán kính đặt số -->
+    <line x1="0" y1="0" x2="0" y2="-82" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/>
+    <circle r="12" fill="#ef4444"/>
+    <text x="52" y="-22" text-anchor="middle" font-size="16" fill="#cbd5e1">km/h</text>
+  </g>
+  <text x="260" y="284" text-anchor="middle" font-size="17" fill="#0f172a">The needle shows 60 km/h: the speed at that moment</text>
+  <text x="260" y="307" text-anchor="middle" font-size="15" fill="#475569">Kim chỉ 60 km/h: tốc độ của xe tại thời điểm đó</text>
+  <text x="260" y="342" text-anchor="middle" font-size="16" fill="#0f172a">Average speed for the whole trip: v = s / t</text>
+  <text x="260" y="364" text-anchor="middle" font-size="15" fill="#475569">Tốc độ trung bình cả chuyến đi phải tính v = s / t</text>
+</svg>

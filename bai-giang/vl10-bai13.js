@@ -10,7 +10,7 @@
      (robot, gimbal); khung 3439 NLc, NLd.
    - Trang bài học bai/vl10-b13-tong-hop-phan-tich-luc.json (tên tiếng Anh, thuật ngữ).
    Hình: dùng lại ../bai/hinh/vl10-b13-quy-tac-hinh-binh-hanh.svg, ../bai/hinh/vl10-b13-mat-phang-nghieng.svg (nhãn tiếng Việt);
-   hình mới vl10-bai13/: den-treo.svg, keo-xien.svg, xe-sa-lay.svg (sơ đồ minh hoạ tự vẽ).
+   hình mới vl10-bai13/: den-treo.svg, keo-xien.svg, xe-sa-lay.svg, hai-luc-cung-phuong.svg, sach-can-bang.svg (sơ đồ minh hoạ tự vẽ).
    Quy ước: slide `them: true` = phần thêm (có thể bỏ qua); `phut` = phút dự kiến (tổng các slide chính ≈ 45 phút).
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
@@ -20,11 +20,116 @@
    - PHT3 trong PowerPoint (“Ta thấy 10² = 6² + 8²”; hai dây cáp, hợp lực lệch 15°, góc 90°): đề bị mất – slide 7 dùng câu
      “hai lực 6 N và 8 N có hợp lực 10 N”; phần hai dây cáp diễn đạt tổng quát (hai lực bằng nhau, góc 30° và 90°), không có số liệu SGK.
    - PHT2 (“2N” – tỉ xích) dựng lại: 1 ô ứng với 2 N.
-   - Ví dụ đèn treo, kéo xe sa lầy là ví dụ minh hoạ theo yêu cầu Phụ lục I, số liệu tự chọn. */
+   - Ví dụ đèn treo, kéo xe sa lầy là ví dụ minh hoạ theo yêu cầu Phụ lục I, số liệu tự chọn.
+   Rà soát 13/12/2026: 20 → 21 slide. Mục tiêu bổ sung ý năng lực còn thiếu so với Phụ lục I (“nhận biết, nêu được đặc điểm
+     của lực, quy tắc hình bình hành, điều kiện cân bằng”). Slide 7: ví dụ hai tàu kéo thay bằng số liệu SGK KNTT tr.57
+     (8 000 N, 30° → ≈ 15 455 N; 90° → ≈ 11 314 N; nguồn: lời giải SGK loigiaihay.com/vietjack.com). Hình mới:
+     hai-luc-cung-phuong.svg (slide 6, kèm ví dụ ô tô 400 N – 300 N của SGK tr.58), sach-can-bang.svg (slide 8, Hình 13.5 vẽ lại);
+     sửa den-treo.svg (mũi tên T₁, T₂ vẽ đúng tỉ lệ với P ở θ = 60°). Thêm slide 10 thí nghiệm (them): PhET Vector Addition
+     + video “Forces in Equilibrium Lab” (YouTube xWc0kd-MLac). Slide 9 thêm hoiGV, lenh. Thêm khbd (8 hoạt động).
+     Thầy xem lại: video “Forces in Equilibrium Lab” chỉ kiểm tra được tiêu đề, là thí nghiệm tiếng Anh, không phải thí nghiệm SGK; PHT 2, 3, 4 vẫn dựng lại theo SGK. */
 window.BAI_GIANG = {
   ma: "vl10-bai13",
   tomTat: "../#/bai/bai-13-tong-hop-va-phan-tich-luc-can-bang-luc",
   tieuDe: { vi: "Bài 13. Tổng hợp và phân tích lực. Cân bằng lực", en: "Lesson 13. Adding and resolving forces. Balanced forces" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai13.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "1 tiết (45 phút) · tuần 12 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video (slide 10, 13).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slides 10, 13)." },
+        { vi: "Phiếu học tập số 2, 3, 4; thước kẻ bảng, thước đo góc; bảng phụ có lưới ô vuông để vẽ lực theo tỉ xích.", en: "Worksheets 2, 3 and 4; a board ruler and protractor; a grid board for drawing forces to scale." },
+        { vi: "Nếu trường có: hai lực kế, một vòng nhỏ, dây chỉ và quả nặng để làm nhanh thí nghiệm ba lực cân bằng.", en: "If available: two spring balances, a small ring, string and a hanging mass for a quick three-force equilibrium demo." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, thước kẻ, thước đo góc, bút chì, máy tính cầm tay.", en: "Physics 10 textbook, notebook, ruler, protractor, pencil, calculator." },
+        { vi: "Mỗi nhóm một điện thoại hoặc máy tính bảng có GeoGebra hoặc trình duyệt (mô phỏng), tham gia nhóm lớp (Zalo/Google Classroom/Padlet).", en: "One phone or tablet per group with GeoGebra or a web browser, in the class group (Zalo/Google Classroom/Padlet)." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Giới thiệu chương Động lực học, mục tiêu bài; tạo tình huống: hai lực 100 N có luôn cho tổng 200 N không?", en: "Introduce dynamics and the objectives; pose the question: do two 100 N pulls always give 200 N?" },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); tình huống hai bạn kéo thùng hàng (slide 4).", en: "Objectives, digital skills and AI (slides 2–3); two students pulling one box (slide 4)." },
+        sanPham: { vi: "Dự đoán của học sinh; ý kiến “lực phải cộng theo hướng”.", en: "Students' guesses; the idea that forces add by direction." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu chương III và bài 13 (slide 1), đọc mục tiêu (slide 2–3, 2 phút); chiếu tình huống slide 4, hỏi: “Is the total pull always 200 N?”.",
+          thucHien: "Học sinh thảo luận cặp 30 giây (“Discuss with your partner for thirty seconds”), bấm chọn đáp án trên slide.",
+          baoCao: "2–3 học sinh nêu dự đoán bằng câu tiếng Anh ngắn; lớp xem đáp án và lời giải.",
+          ketLuan: "GV chốt: lực có hướng nên không cộng như số; dẫn vào mục I – lực là đại lượng vectơ (tổng 2 phút)."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Lực là vectơ; tổng hợp lực, hai lực cùng phương; quy tắc hình bình hành", en: "Force as a vector; adding forces; the parallelogram rule" }, slide: [5, 7], tiet: 1,
+        mucTieu: { vi: "Phát biểu định nghĩa lực, lực là vectơ; định nghĩa tổng hợp lực, hợp lực; quy tắc tổng hợp hai lực cùng phương; quy tắc hình bình hành.", en: "Define force as a vector; define adding forces and the resultant; add forces along one line; use the parallelogram rule." },
+        noiDung: { vi: "Biểu diễn lực theo tỉ xích (PHT 2); điền khuyết khái niệm tổng hợp lực; bảng hai lực cùng phương, ví dụ ô tô SGK; B1–B3 quy tắc hình bình hành, công thức F² = F₁² + F₂² + 2F₁F₂cos α; PHT 3, ví dụ hai tàu kéo SGK.", en: "Drawing forces to scale (Worksheet 2); the definition of adding forces; forces along one line, the textbook car; the parallelogram rule and F² = F₁² + F₂² + 2F₁F₂ cos α; Worksheet 3, the textbook tugboats." },
+        sanPham: { vi: "Mũi tên 3 ô (6 N); câu điền khuyết; đáp án kéo co 50 N sang trái, ô tô 100 N về trước; PHT 3: α = 90°; hai tàu kéo ≈ 15 455 N.", en: "A 3-square arrow (6 N); the completed definition; tug of war 50 N left, car 100 N forward; Worksheet 3: α = 90°; tugboats ≈ 15 455 N." },
+        toChuc: {
+          chuyenGiao: "GV giao PHT 2 cá nhân (slide 5, 3 phút); chiếu câu điền khuyết và bảng hai lực cùng phương (slide 6, 4 phút); hướng dẫn B1–B3 và giao PHT 3 theo cặp (slide 7, 5 phút).",
+          thucHien: "Học sinh vẽ mũi tên bằng thước vào vở; điền khuyết; trả lời câu hỏi kéo co; vẽ hình bình hành, dùng máy tính tính hợp lực.",
+          baoCao: "Một học sinh vẽ trên bảng phụ; đại diện cặp đọc kết quả PHT 3 (“The angle is ninety degrees”).",
+          ketLuan: "GV chốt khái niệm tổng hợp lực, hai quy tắc (cùng phương, hình bình hành) và |F₁ − F₂| ≤ F ≤ F₁ + F₂; học sinh ghi phần Ghi nhớ."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Các lực cân bằng và không cân bằng; điều kiện cân bằng; thí nghiệm kiểm chứng", en: "Balanced and unbalanced forces; the equilibrium condition; experiment" }, slide: [8, 10], tiet: 1,
+        mucTieu: { vi: "Phân biệt lực cân bằng và không cân bằng; phát biểu điều kiện cân bằng của chất điểm ΣF⃗ = 0⃗; giải thích vì sao dây treo đèn không bị đứt; kiểm chứng bằng mô phỏng, video (5.2.NC1b, NLc).", en: "Tell balanced from unbalanced forces; state ΣF⃗ = 0⃗; explain the lamp wires; check with a simulation and a video." },
+        noiDung: { vi: "PHT 4 (quyển sách, bút chì, quả bóng – Hình 13.5, 13.7 SGK); điều kiện cân bằng; ví dụ đèn treo T = P/(2cos θ); slide thêm: mô phỏng PhET Vector Addition và video thí nghiệm các lực cân bằng.", en: "Worksheet 4 (book, pencil, ball); the equilibrium condition; the lamp T = P/(2 cos θ); extra: PhET Vector Addition and an equilibrium lab video." },
+        sanPham: { vi: "Lời giải PHT 4 (P⃗ + N⃗ = 0⃗); T ≈ 11,5 N và 57,6 N; dự đoán 12,2 được mô phỏng xác nhận.", en: "Answers to Worksheet 4 (P⃗ + N⃗ = 0⃗); T ≈ 11.5 N and 57.6 N; the 12.2 prediction confirmed by the simulation." },
+        toChuc: {
+          chuyenGiao: "GV giao PHT 4 theo cặp (slide 8, 4 phút): “Work in pairs and complete Worksheet 4”; nêu câu hỏi “Why don't the lamp wires break?” (slide 9, 4 phút); nếu có thời gian và mạng, yêu cầu dự đoán rồi chạy mô phỏng, chiếu video (slide 10, 6 phút).",
+          thucHien: "Học sinh vẽ các lực lên quyển sách; viết phương trình cân bằng của đèn, tính T với θ = 30° và 80°; ghi dự đoán độ dài vectơ tổng trước khi xem mô phỏng.",
+          baoCao: "Đại diện cặp trả lời PHT 4; một học sinh lên bảng giải bài đèn treo; lớp so sánh dự đoán với kết quả mô phỏng.",
+          ketLuan: "GV chốt: hợp lực bằng 0 → vật cân bằng; khác 0 → vận tốc thay đổi; dây treo càng gần nằm ngang lực căng càng lớn. Thiếu giờ thì bỏ slide 10, chiếu video ở tiết bài tập."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Phân tích lực", en: "Resolving forces" }, slide: [11, 12], tiet: 1,
+        mucTieu: { vi: "Nêu khái niệm phân tích lực; dùng hình vẽ phân tích một lực theo hai phương vuông góc; phân tích trọng lực trên mặt phẳng nghiêng.", en: "Define resolving a force; resolve a force into two perpendicular components; resolve weight on a slope." },
+        noiDung: { vi: "Khái niệm, quy tắc, chú ý; lực kéo xiên Fₓ = F cos α, F_y = F sin α; vật trên mặt phẳng nghiêng có lò xo giữ (Hình 13.9 SGK): P sin α, P cos α.", en: "Definition, rule, note; a slanted pull Fₓ = F cos α, F_y = F sin α; an object on a slope held by a spring: P sin α, P cos α." },
+        sanPham: { vi: "Fₓ ≈ 43,3 N, F_y = 25 N; lực lò xo 5 N, N ≈ 8,7 N; hình vẽ phân tích lực trong vở.", en: "Fₓ ≈ 43.3 N, F_y = 25 N; spring force 5 N, N ≈ 8.7 N; force diagrams in notebooks." },
+        toChuc: {
+          chuyenGiao: "GV hỏi “Why do we need to resolve a force?” (slide 11, 4 phút), giao câu hỏi lực kéo 50 N; giao bài mặt phẳng nghiêng theo cặp (slide 12, 3 phút).",
+          thucHien: "Học sinh vẽ hình chữ nhật thành phần, tính bằng máy tính cầm tay; xác định thành phần kéo vật xuống dốc và thành phần ép vào mặt nghiêng.",
+          baoCao: "Học sinh bấm chọn đáp án; một cặp trình bày hình phân tích trọng lực trên bảng.",
+          ketLuan: "GV chốt: phân tích lực là phép ngược của tổng hợp lực, cũng theo quy tắc hình bình hành; chỉ phân tích theo phương mà lực có tác dụng."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: vẽ sơ đồ lực, kiểm chứng ΣF⃗ = 0⃗; AI giữ thăng bằng", en: "Digital skills and AI" }, slide: [13, 14], tiet: 1,
+        mucTieu: { vi: "Vẽ sơ đồ lực, cộng vectơ bằng phần mềm (3.1.NC1a); kiểm chứng điều kiện cân bằng bằng mô phỏng (5.2.NC1b, NLc); chia sẻ sơ đồ (2.2.NC1a); tìm hiểu AI giữ thăng bằng robot, gimbal, đề xuất hệ thống cảnh báo mất cân bằng (NLd).", en: "Draw force diagrams and add vectors with software; check equilibrium with a simulation; share diagrams; learn how AI balances robots and gimbals, design a fall-warning system." },
+        noiDung: { vi: "Bảng thành phần x, y của F₁ = 6 N, F₂ = 8 N (60°) → F ≈ 12,2 N; gimbal, robot: cảm biến → bộ điều khiển → động cơ; sơ đồ khối hệ thống cảnh báo ngã.", en: "The x, y table for 6 N and 8 N (60°) → 12.2 N; gimbals and robots: sensors → controller → motors; a block diagram of a fall-warning system." },
+        sanPham: { vi: "Ảnh chụp sơ đồ lực chia sẻ vào nhóm lớp; bảng thành phần; sơ đồ khối đầu vào → xử lí → đầu ra.", en: "Screenshots shared in the class group; the component table; an input → processing → output diagram." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn nhanh thao tác GeoGebra/mô phỏng (slide 13, 3 phút) và nêu nhiệm vụ thiết kế hệ thống AI (slide 14, 3 phút): “In groups, draw a block diagram”.",
+          thucHien: "Nhóm vẽ sơ đồ trên điện thoại hoặc hoàn thành bảng thành phần bằng tay; thảo luận dữ liệu cần cho hệ thống cảnh báo ngã.",
+          baoCao: "Một nhóm chiếu hoặc giơ sơ đồ; lớp trả lời câu hỏi vai trò của cảm biến.",
+          ketLuan: "GV chốt: máy tính cộng vectơ theo từng thành phần; AI chỉ hỗ trợ điều khiển, mục tiêu vật lí vẫn là giữ hợp lực bằng 0. Phần chia sẻ ảnh và sơ đồ khối giao về nhà nếu thiếu giờ."
+        } },
+      { ten: { vi: "Luyện tập: trò chơi “Tảng băng trôi”", en: "Practice: “The floating iceberg”" }, slide: [15, 15], tiet: 1,
+        mucTieu: { vi: "Vận dụng quy tắc hình bình hành, phân tích lực và điều kiện cân bằng giải bài tập trắc nghiệm.", en: "Use the parallelogram rule, resolving and equilibrium in multiple-choice problems." },
+        noiDung: { vi: "3 câu theo PowerPoint của thầy: hai lực vuông góc (F₂ = 16 N), hai lực hợp góc 60° (≈ 12,2 N), con nhện trong gió (≈ 0,058 N).", en: "Three questions: perpendicular forces (16 N), forces at 60° (12.2 N), the spider in the wind (0.058 N)." },
+        sanPham: { vi: "Đáp án B, B, B và lời giải câu 3 (phương trình cân bằng).", en: "Answers and the solution to question 3 (the balance equation)." },
+        toChuc: {
+          chuyenGiao: "GV phổ biến luật: trả lời đúng làm tan băng; mỗi câu 1 phút, giơ thẻ A/B/C/D (“Show your answer card”).",
+          thucHien: "Học sinh giải nhanh vào nháp theo cặp.",
+          baoCao: "Cả lớp giơ thẻ; GV gọi một học sinh giải thích câu 3 bằng phương trình cân bằng.",
+          ketLuan: "GV sửa lỗi thường gặp: cộng độ lớn khi hai lực không cùng phương; nhầm sin, cos (5 phút)."
+        } },
+      { ten: { vi: "Vận dụng: kéo xe sa lầy bằng sợi dây (phần thêm)", en: "Apply: pulling a car out of the mud (extra)" }, slide: [16, 16], tiet: 1,
+        mucTieu: { vi: "Giải thích ứng dụng thực tế dựa trên tổng hợp và phân tích lực (Phụ lục I: cách đẩy xe sa lầy).", en: "Explain a real use of adding and resolving forces." },
+        noiDung: { vi: "Điểm giữa dây cân bằng: T = F/(2 sin θ); ví dụ F = 400 N, θ = 5° → T ≈ 2 300 N.", en: "The middle of the rope is in equilibrium: T = F/(2 sin θ); 400 N at 5° → about 2 300 N." },
+        sanPham: { vi: "Lời giải thích bằng 1–2 câu tiếng Anh; sơ đồ lực chia sẻ vào nhóm lớp.", en: "A 1–2 sentence explanation in English; a force diagram shared in the class group." },
+        toChuc: {
+          chuyenGiao: "GV chiếu hình, hỏi “Why does the trick work better when the rope is tight?”; nếu hết giờ giao về nhà.",
+          thucHien: "Học sinh thảo luận cặp 1 phút, viết phương trình cân bằng cho điểm giữa dây.",
+          baoCao: "Một số học sinh trả lời; nhóm chia sẻ sơ đồ lên nhóm lớp (2.2.NC1a).",
+          ketLuan: "GV chốt: góc θ càng nhỏ thì lực căng càng lớn – cùng ý tưởng với dây treo đèn."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [17, 21], tiet: 1,
+        mucTieu: { vi: "Hệ thống kiến thức và từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.", en: "Sum up knowledge and vocabulary; quick check; give homework." },
+        noiDung: { vi: "Trò chơi hộp quà, đúng/sai, ghép thẻ (phần thêm, slide 17–19); phần Ghi nhớ; nhiệm vụ về nhà; lời chào.", en: "Mystery boxes, true or false, matching cards (extra); Remember box; homework; goodbye." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà.", en: "Game results; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV chiếu phần tổng kết (slide 20, 3 phút); các trò chơi slide 17–19 dùng ở tiết bài tập hoặc khi còn thời gian.",
+          thucHien: "Học sinh đọc to các ý chính và từ khoá tiếng Anh; ghi nhiệm vụ về nhà.",
+          baoCao: "Học sinh trả lời câu hỏi “What is the condition for equilibrium?”.",
+          ketLuan: "GV giao bài tập sách bài tập, tìm ví dụ lực cân bằng/không cân bằng trong thực tế, chia sẻ sơ đồ lực; dặn xem trước Bài 14; chào lớp (slide 21)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -43,7 +148,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 13, please.", "Các em mở sách đến Bài 13."], ["Take out a ruler and a pencil.", "Lấy thước kẻ và bút chì ra."]],
       tu: [["dynamics", "/daɪˈnæmɪks/", "động lực học"], ["force", "/fɔːs/", "lực"], ["resultant force", "/rɪˈzʌltənt fɔːs/", "hợp lực"]],
-      meo: "Bài 1 tiết (Phụ lục III: tuần 12). Phân bố 45 phút: mục tiêu, khởi động, lực là vectơ (slide 2–5, 7 phút); I. Tổng hợp lực (slide 6–7, 9 phút); II. Cân bằng lực, điều kiện cân bằng (slide 8–9, 8 phút); III. Phân tích lực (slide 10–11, 7 phút); năng lực số, AI (slide 12–13, 6 phút); trò chơi Tảng băng trôi (slide 14, 5 phút); tổng kết (slide 19, 3 phút). Slide 15–18 là phần thêm (vận dụng xe sa lầy, hộp quà, đúng sai, ghép thẻ) – dùng ở tiết bài tập hoặc giao về nhà. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 1 tiết (Phụ lục III: tuần 12). Phân bố 45 phút: mục tiêu, khởi động, lực là vectơ (slide 2–5, 7 phút); I. Tổng hợp lực (slide 6–7, 9 phút); II. Cân bằng lực, điều kiện cân bằng (slide 8–9, 8 phút); III. Phân tích lực (slide 11–12, 7 phút); năng lực số, AI (slide 13–14, 6 phút); trò chơi Tảng băng trôi (slide 15, 5 phút); tổng kết (slide 20, 3 phút). Slide 10 (thí nghiệm: mô phỏng PhET + video, 6 phút) và slide 16–19 là phần thêm (vận dụng xe sa lầy, hộp quà, đúng sai, ghép thẻ); nếu dùng slide 10 thì rút gọn phần mô phỏng ở slide 13 – dùng ở tiết bài tập hoặc giao về nhà. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -59,7 +164,7 @@ window.BAI_GIANG = {
           { vi: "Dùng hình vẽ phân tích một lực thành các lực thành phần theo các phương xác định (thường vuông góc).", en: "Use a drawing to resolve a force into components along given directions (usually at right angles)." },
           { vi: "Phát biểu điều kiện cân bằng của chất điểm: **ΣF⃗ = 0⃗**.", en: "State the condition for a particle to be in equilibrium: **ΣF⃗ = 0⃗**." }
         ], so: true },
-        { p: { vi: "**Năng lực**: giải thích ứng dụng thực tế (dây treo đèn, đẩy xe sa lầy); vẽ sơ đồ lực, giải bài tập hợp lực và cân bằng đơn giản; phân tích tình huống thực tế về tương tác và cân bằng lực.", en: "**Skills**: explain real uses (lamp wires, freeing a car from mud); draw force diagrams and solve simple problems on resultant forces and equilibrium; analyse real situations with forces." } },
+        { p: { vi: "**Năng lực**: nhận biết, nêu được đặc điểm của lực, quy tắc hình bình hành và điều kiện cân bằng; giải thích ứng dụng thực tế (dây treo đèn, đẩy xe sa lầy); vẽ sơ đồ lực, giải bài tập hợp lực và cân bằng đơn giản; phân tích tình huống thực tế về tương tác và cân bằng lực.", en: "**Skills**: recognise and state the features of a force, the parallelogram rule and the equilibrium condition; explain real uses (lamp wires, freeing a car from mud); draw force diagrams and solve simple problems on resultant forces and equilibrium; analyse real situations with forces." } },
         { p: { vi: "**Phẩm chất**: hứng thú; khách quan, trung thực khi quan sát và vẽ sơ đồ lực; tỉ mỉ khi biểu diễn vectơ và tính toán.", en: "**Attitudes**: be curious; be objective and honest when you observe and draw force diagrams; be careful with vectors and calculations." } }
       ],
       giang: [
@@ -95,7 +200,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Have you seen a self-balancing scooter or a phone gimbal?", "Em đã thấy xe tự cân bằng hay gimbal điện thoại chưa?", "Yes/No – they use sensors to stay balanced (dùng cảm biến để giữ thăng bằng)."]],
       tu: [["gimbal", "/ˈdʒɪmbl/", "thiết bị chống rung (gimbal)"], ["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["component", "/kəmˈpəʊnənt/", "thành phần"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu AI về robot và gimbal, khung 3439 NLc, NLd). Thực hiện ở slide 12 (vẽ sơ đồ, mô phỏng, chia sẻ) và slide 13 (AI giữ thăng bằng)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu AI về robot và gimbal, khung 3439 NLc, NLd). Thực hiện ở slide 13 (vẽ sơ đồ, mô phỏng, chia sẻ) và slide 14 (AI giữ thăng bằng)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -158,28 +263,33 @@ window.BAI_GIANG = {
       tieu: { vi: "Tổng hợp lực – hợp lực. Hai lực cùng phương", en: "Adding forces – the resultant. Two forces along one line" },
       khoi: [
         { ghiNho: [{ vi: "**Tổng hợp lực** là phép thay thế **các lực** tác dụng đồng thời vào cùng một vật bằng **một lực** có tác dụng giống hệt như các lực ấy. Lực thay thế gọi là **hợp lực**: F⃗ = F⃗₁ + F⃗₂ + …", en: "**Adding forces** means replacing **several forces** acting on one object at the same time with **one force** that has exactly the same effect. That force is the **resultant**: F⃗ = F⃗₁ + F⃗₂ + …" }] },
-        { bang: {
+        { cot: [
+          [ { bang: {
           dau: [{ vi: "Hai lực cùng phương", en: "Two forces along one line" }, { vi: "Phương, chiều của hợp lực", en: "Line and direction of the resultant" }, { vi: "Độ lớn", en: "Magnitude" }],
           hang: [
             [{ vi: "Cùng chiều (F⃗₁ ↑↑ F⃗₂)", en: "Same direction (F⃗₁ ↑↑ F⃗₂)" }, { vi: "Cùng phương, cùng chiều với hai lực", en: "Same line, same direction as both forces" }, { vi: "**F = F₁ + F₂**", en: "**F = F₁ + F₂**" }],
             [{ vi: "Ngược chiều (F⃗₁ ↑↓ F⃗₂)", en: "Opposite directions (F⃗₁ ↑↓ F⃗₂)" }, { vi: "Cùng phương, cùng chiều với lực có độ lớn lớn hơn", en: "Same line, in the direction of the bigger force" }, { vi: "**F = |F₁ − F₂|**", en: "**F = |F₁ − F₂|**" }]
           ]
-        } },
+        } } ],
+          [ { hinh: "vl10-bai13/hai-luc-cung-phuong.svg", w: 800, h: 330, alt: "Hợp lực của hai lực cùng phương: cùng chiều và ngược chiều (ô tô 400 N, 300 N)",
+              chu: { vi: "SGK: ô tô chịu 400 N hướng về trước, 300 N hướng về sau → hợp lực 100 N hướng về phía trước.", en: "Textbook: a car with 400 N forward and 300 N backward → resultant 100 N forward." } } ]
+        ] },
         { hoi: {
-          cau: { vi: "Hai đội kéo co: đội A kéo 500 N sang trái, đội B kéo 450 N sang phải. Hợp lực là", en: "Tug of war: team A pulls 500 N to the left, team B pulls 450 N to the right. The resultant force is" },
+          cau: { vi: "Hai đội kéo co: đội A kéo 500 N sang trái, đội B kéo 450 N sang phải. Hợp lực tác dụng lên dây là", en: "Tug of war: team A pulls 500 N to the left, team B pulls 450 N to the right. The resultant force on the rope is" },
           chon: [{ vi: "950 N sang trái", en: "950 N to the left" }, { vi: "50 N sang trái", en: "50 N to the left" }, { vi: "50 N sang phải", en: "50 N to the right" }],
           dung: 1,
-          giai: { vi: "Ngược chiều: F = 500 − 450 = 50 N, cùng chiều lực lớn hơn (sang trái).", en: "Opposite: F = 500 − 450 = 50 N, in the direction of the bigger force (to the left)." }
+          giai: { vi: "Ngược chiều: F = 500 − 450 = 50 N, cùng chiều lực lớn hơn (sang trái).", en: "Opposite directions: F = 500 − 450 = 50 N, in the direction of the bigger force (to the left)." }
         } }
       ],
       giang: [
         ["The resultant force does the same job as all the forces together.", "Hợp lực có tác dụng giống hệt tất cả các lực cộng lại."],
-        ["Same direction: add. Opposite directions: subtract.", "Cùng chiều: cộng. Ngược chiều: trừ."]
+        ["Same direction: add. Opposite directions: subtract.", "Cùng chiều: cộng. Ngược chiều: trừ."],
+        ["Look at the car: four hundred newtons forward, three hundred newtons backward. The resultant is one hundred newtons forward.", "Nhìn chiếc ô tô: 400 N về phía trước, 300 N về phía sau. Hợp lực là 100 N hướng về phía trước."]
       ],
       hoiGV: [["Fill in the blanks: Adding forces is replacing … with … . This force is called the … .", "Điền khuyết: Tổng hợp lực là phép thay thế … bằng … . Lực thay thế gọi là … .", "the forces acting at the same time on one object / one force with the same effect / resultant (các lực / một lực / hợp lực)."]],
       lenh: [["Complete the sentence in your notebook.", "Hoàn thành câu vào vở."]],
-      tu: [["resultant", "/rɪˈzʌltənt/", "hợp lực"], ["tug of war", "/ˌtʌɡ əv ˈwɔː(r)/", "kéo co"], ["opposite", "/ˈɒpəzɪt/", "ngược chiều"]],
-      meo: "Theo PowerPoint của thầy: slide điền khuyết “Tổng hợp lực là phép thay thế ……” rồi slide đáp án; “Lực tổng hợp của hai lực cùng phương” (cùng chiều F = F₁ + F₂; ngược chiều F = |F₁ − F₂|, cùng chiều với lực lớn hơn). Ví dụ kéo co thêm vào."
+      tu: [["resultant", "/rɪˈzʌltənt/", "hợp lực"], ["tug of war", "/ˌtʌɡ əv ˈwɔː(r)/", "kéo co"], ["opposite", "/ˈɒpəzɪt/", "ngược chiều"], ["forward", "/ˈfɔːwəd/", "về phía trước"]],
+      meo: "Theo PowerPoint của thầy: slide điền khuyết “Tổng hợp lực là phép thay thế ……” rồi slide đáp án; “Lực tổng hợp của hai lực cùng phương” (cùng chiều F = F₁ + F₂; ngược chiều F = |F₁ − F₂|, cùng chiều với lực lớn hơn). Hình mới: ví dụ ô tô lấy đúng SGK KNTT (Câu hỏi trang 58: F₁ = 400 N về trước, F₂ = 300 N về sau → 100 N về trước; nguồn: lời giải SGK trên loigiaihay.com). Ví dụ kéo co thêm vào."
     },
 
     /* ===== 7. Quy tắc hình bình hành ===== */
@@ -201,7 +311,7 @@ window.BAI_GIANG = {
               { vi: "α = 90°: **F = √(F₁² + F₂²)**; luôn có |F₁ − F₂| ≤ F ≤ F₁ + F₂", en: "α = 90°: **F = √(F₁² + F₂²)**; always |F₁ − F₂| ≤ F ≤ F₁ + F₂" }
             ] } ]
         ] },
-        { p: { vi: "**PHT 3:** Hai lực đồng quy 6 N và 8 N có hợp lực 10 N. Góc giữa hai lực? → Ta thấy 10² = 6² + 8² nên cos α = 0 → **α = 90°**. Hai lực bằng nhau (F₁ = F₂ = F) hợp góc α: hợp lực nằm trên phân giác, **F_hl = 2F·cos(α/2)** – ví dụ hai dây cáp hợp góc 30°: hợp lực lệch 15° so với mỗi dây; góc 90°: F_hl = F√2. Khởi động: 2 · 100 · cos 30° ≈ 173 N.", en: "**Worksheet 3:** Two concurrent forces of 6 N and 8 N have a resultant of 10 N. What is the angle between them? → 10² = 6² + 8², so cos α = 0 → **α = 90°**. Two equal forces F at an angle α: the resultant is on the bisector, **F_net = 2F cos(α/2)** – for two cables at 30°, the resultant is 15° from each cable; at 90°, F_net = F√2. Warm-up: 2 × 100 × cos 30° ≈ 173 N." } }
+        { p: { vi: "**PHT 3:** Hai lực đồng quy 6 N và 8 N có hợp lực 10 N. Góc giữa hai lực? → Ta thấy 10² = 6² + 8² nên cos α = 0 → **α = 90°**. Hai lực bằng nhau (F₁ = F₂ = F) hợp góc α: hợp lực nằm trên phân giác, **F_hl = 2F·cos(α/2)** – ví dụ SGK: hai tàu kéo, mỗi dây cáp 8 000 N, hợp góc 30° → F_hl = 2 · 8 000 · cos 15° ≈ 15 455 N, hướng về phía trước, lệch 15° so với mỗi dây; nếu góc 90°: F_hl = 8 000√2 ≈ 11 314 N. Khởi động: 2 · 100 · cos 30° ≈ 173 N.", en: "**Worksheet 3:** Two concurrent forces of 6 N and 8 N have a resultant of 10 N. What is the angle between them? → 10² = 6² + 8², so cos α = 0 → **α = 90°**. Two equal forces F at an angle α: the resultant is on the bisector, **F_net = 2F cos(α/2)** – textbook example: two tugboats, 8 000 N in each cable, cables at 30° → F_net = 2 × 8 000 × cos 15° ≈ 15 455 N, forward, 15° from each cable; at 90°: F_net = 8 000√2 ≈ 11 314 N. Warm-up: 2 × 100 × cos 30° ≈ 173 N." } }
       ],
       giang: [
         ["Put the two forces tail to tail. Complete the parallelogram.", "Đặt hai lực chung gốc. Vẽ hoàn chỉnh hình bình hành."],
@@ -214,7 +324,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Draw the parallelogram with a ruler. Measure the diagonal.", "Vẽ hình bình hành bằng thước. Đo đường chéo."]],
       tu: [["parallelogram rule", "/ˌpærəˈleləɡræm ruːl/", "quy tắc hình bình hành"], ["diagonal", "/daɪˈæɡənl/", "đường chéo"], ["adjacent", "/əˈdʒeɪsnt/", "kề nhau"], ["bisector", "/baɪˈsektə(r)/", "đường phân giác"]],
-      meo: "Theo PowerPoint của thầy: “Tổng hợp hai lực đồng quy tuân theo quy tắc hình bình hành” B1–B3; “Hoàn thành PHT3 – Ta thấy 10² = 6² + 8²”; phần hai dây cáp (hợp lực hướng về phía trước, lệch 15°; trường hợp góc 90°) – số liệu bị mất nên viết dạng tổng quát. Công thức định lí côsin theo SGK, hình dùng lại từ trang bài học (√148 ≈ 12,17 N)."
+      meo: "Theo PowerPoint của thầy: “Tổng hợp hai lực đồng quy tuân theo quy tắc hình bình hành” B1–B3; “Hoàn thành PHT3 – Ta thấy 10² = 6² + 8²”; phần hai dây cáp: số liệu lấy theo SGK KNTT trang 57 (mỗi tàu kéo 8 000 N, góc 30°; đáp số SGK ≈ 15 455 N, lệch 15°; góc 90° đã tính ≈ 11 314 N – nguồn: lời giải SGK trên loigiaihay.com, vietjack.com). Công thức định lí côsin theo SGK, hình dùng lại từ trang bài học (√148 ≈ 12,17 N)."
     },
 
     /* ===== 8. Lực cân bằng và không cân bằng ===== */
@@ -227,10 +337,14 @@ window.BAI_GIANG = {
           { vi: "Vật đứng yên dưới tác dụng của nhiều lực: hợp lực **bằng 0** → các lực là **các lực cân bằng**, vật ở **trạng thái cân bằng**.", en: "An object at rest under several forces: the resultant is **zero** → the forces are **balanced**, and the object is **in equilibrium**." },
           { vi: "Hợp lực **khác 0** → các lực **không cân bằng**; hợp lực này có thể làm **thay đổi vận tốc** của vật.", en: "The resultant is **not zero** → the forces are **unbalanced**; this resultant can **change the velocity** of the object." }
         ] },
-        { p: { vi: "**PHT 4:** a) Quyển sách nằm yên trên bàn chịu những lực nào? b) Các lực đó có cân bằng không? c) Dùng tay đẩy bút chì chuyển động nhanh dần; quả bóng vừa rơi khỏi mép bàn: vận tốc thay đổi thế nào?", en: "**Worksheet 4:** a) What forces act on a book lying still on a desk? b) Are they balanced? c) A pencil pushed so that it speeds up; a ball that has just rolled off the desk: how does the velocity change?" } },
+        { cot: [
+          [ { hinh: "vl10-bai13/sach-can-bang.svg", w: 520, h: 380, alt: "Quyển sách nằm yên trên bàn: trọng lực P hướng xuống, phản lực N hướng lên, bằng nhau",
+              chu: { vi: "Hình 13.5 (vẽ lại): N⃗ + P⃗ = 0⃗.", en: "Figure 13.5 (redrawn): N⃗ + P⃗ = 0⃗." } } ],
+          [ { p: { vi: "**PHT 4:** a) Quyển sách nằm yên trên bàn chịu những lực nào? b) Các lực đó có cân bằng không? c) Dùng tay đẩy bút chì chuyển động nhanh dần; quả bóng vừa rơi khỏi mép bàn: vận tốc thay đổi thế nào?", en: "**Worksheet 4:** a) What forces act on a book lying still on a desk? b) Are they balanced? c) A pencil pushed so that it speeds up; a ball that has just rolled off the desk: how does the velocity change?" } },
         { ds: [
           { vi: "a) Trọng lực P⃗ (hướng xuống) và phản lực N⃗ của bàn (hướng lên). b) Cân bằng, vì sách nằm yên: P⃗ + N⃗ = 0⃗.", en: "a) Weight P⃗ (down) and the normal force N⃗ of the desk (up). b) Balanced, because the book is at rest: P⃗ + N⃗ = 0⃗." },
           { vi: "c) Bút chì: độ lớn vận tốc tăng dần, hướng về phía trước (lực đẩy không cân bằng). Quả bóng: vận tốc tăng dần, thành phần thẳng đứng hướng xuống (trọng lực không cân bằng).", en: "c) Pencil: its speed increases, moving forward (the push is unbalanced). Ball: its speed increases, the vertical velocity points down (gravity is unbalanced)." }
+        ] } ]
         ] }
       ],
       giang: [
@@ -267,12 +381,66 @@ window.BAI_GIANG = {
         ["The upward parts of the two tensions hold up the weight.", "Thành phần hướng lên của hai lực căng giữ trọng lượng đèn."],
         ["Flat wires need a very large tension. That is dangerous.", "Dây căng gần nằm ngang cần lực căng rất lớn. Điều đó nguy hiểm."]
       ],
-      hoiGV: [["Can a wire holding a lamp ever be perfectly horizontal?", "Dây treo đèn có thể nằm ngang hoàn toàn không?", "No – cos 90° = 0, the tension would have to be infinite (không, lực căng phải vô cùng lớn)."]],
+      hoiGV: [
+        ["Can a wire holding a lamp ever be perfectly horizontal?", "Dây treo đèn có thể nằm ngang hoàn toàn không?", "No – cos 90° = 0, the tension would have to be infinite (không, lực căng phải vô cùng lớn)."],
+        ["θ = 60 degrees. How big is each tension compared with the weight?", "θ = 60°. Mỗi lực căng lớn bằng bao nhiêu so với trọng lượng?", "T = P / (2 cos 60°) = P: each wire pulls with 20 N (bằng trọng lượng, 20 N)."]
+      ],
+      lenh: [["Write the balance equation first, then calculate.", "Viết phương trình cân bằng trước, rồi mới tính."]],
       tu: [["tension", "/ˈtenʃn/", "lực căng"], ["particle", "/ˈpɑːtɪkl/", "chất điểm"], ["sag", "/sæɡ/", "chùng xuống"]],
-      meo: "Theo Phụ lục I: “điều kiện cân bằng của chất điểm ∑F = 0” và ví dụ “tại sao dây treo đèn không bị đứt”. Ví dụ số tự chọn, đã tính: 20/(2·cos 30°) ≈ 11,55 N; 20/(2·cos 80°) ≈ 57,6 N. Hình tự vẽ."
+      meo: "Theo Phụ lục I: “điều kiện cân bằng của chất điểm ∑F = 0” và ví dụ “tại sao dây treo đèn không bị đứt”. Ví dụ số tự chọn, đã tính: 20/(2·cos 30°) ≈ 11,55 N; 20/(2·cos 80°) ≈ 57,6 N. Hình tự vẽ (θ = 60°, các mũi tên theo tỉ lệ: T₁ = T₂ = P)."
     },
 
-    /* ===== 10. Phân tích lực ===== */
+    /* ===== 10. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng quy tắc hình bình hành và điều kiện cân bằng: mô phỏng và thí nghiệm thật", en: "Check the parallelogram rule and the equilibrium condition: a simulation and a real experiment" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Cộng vectơ (PhET Vector Addition)", en: "Vector Addition (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_all.html?locale=en",
+              nguon: "PhET – University of Colorado Boulder, miễn phí", kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Vector Addition”",
+              ds: [
+                { vi: "Màn hình Explore 2D, chọn kiểu toạ độ cực (polar): kéo vectơ a dài 6 theo hướng 0°, vectơ b dài 8 theo hướng 60°.", en: "On the Explore 2D screen, choose polar mode: drag vector a, length 6 at 0°, and vector b, length 8 at 60°." },
+                { vi: "Dự đoán độ dài vectơ tổng: √(6² + 8² + 2·6·8·cos 60°) = √148 ≈ 12,2. Bật “Sum” và đọc kết quả.", en: "Predict the length of the sum: √(6² + 8² + 2·6·8·cos 60°) = √148 ≈ 12.2. Turn on “Sum” and read the result." },
+                { vi: "Kiểm tra ΣF⃗ = 0⃗: chế độ Cartesian, đặt a = (3; 0), b = (0; 4) → tổng dài 5; thêm c = (−3; −4) → vectơ tổng bằng 0.", en: "Check ΣF⃗ = 0⃗: in Cartesian mode set a = (3, 0), b = (0, 4) → the sum is 5; add c = (−3, −4) → the sum is zero." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Thí nghiệm thật: các lực cân bằng (Forces in Equilibrium Lab)", en: "Real experiment: forces in equilibrium (lab video)" },
+              yt: "xWc0kd-MLac",
+              nguon: "YouTube – kênh Mr Bdubs Math and Physics, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Forces in Equilibrium Lab”, tác giả “Mr Bdubs Math and Physics”",
+              ds: [
+                { vi: "Quan sát: nhiều dây cùng kéo một điểm (vòng nhỏ hoặc nút dây); khi điểm đó nằm yên thì các lực cân bằng.", en: "Watch: several strings pull on one point (a small ring or a knot); when it stays still, the forces are balanced." },
+                { vi: "Kết luận: hợp lực của hai lực có độ lớn bằng lực thứ ba và ngược chiều với nó (ΣF⃗ = 0⃗).", en: "Conclude: the resultant of two forces is equal in size and opposite in direction to the third force (ΣF⃗ = 0⃗)." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Now let's test the parallelogram rule with a simulation.", "Bây giờ chúng ta kiểm tra quy tắc hình bình hành bằng một mô phỏng."],
+        ["Six and eight at sixty degrees. Predict the sum before I turn it on.", "Sáu và tám hợp góc sáu mươi độ. Hãy dự đoán vectơ tổng trước khi thầy/cô bật lên."],
+        ["Then we watch a real lab. The point stays still, so the forces are balanced.", "Sau đó ta xem một thí nghiệm thật. Điểm đó nằm yên, nên các lực cân bằng."]
+      ],
+      hoiGV: [
+        ["What length does the simulation show for the sum?", "Mô phỏng cho độ dài vectơ tổng bằng bao nhiêu?", "About 12.2, the same as the formula (khoảng 12,2 – khớp công thức)."],
+        ["In the video, how do we know the forces are balanced?", "Trong video, làm sao biết các lực cân bằng?", "The point where the strings meet stays still (điểm nối các dây nằm yên)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch carefully and tell me what you see.", "Quan sát kĩ và nói cho thầy/cô biết em thấy gì."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["equilibrium", "/ˌiːkwɪˈlɪbriəm/", "trạng thái cân bằng"], ["string", "/strɪŋ/", "sợi dây"]],
+      meo: "Slide thêm (năng lực số 5.2.NC1b, khung 3439 NLc: dùng mô phỏng kiểm chứng ΣF⃗ = 0⃗). Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET dùng đơn vị ô lưới (không phải N) – coi 1 ô ứng với 1 N. Video tiếng Anh, không phải thí nghiệm SGK KNTT; thầy/cô xem trước video để chọn đoạn chiếu (chưa xem được nội dung, chỉ kiểm tra tiêu đề). Có thể dùng thay cho phần mô phỏng ở slide 13. Không có mạng: bỏ qua, làm bảng thành phần x, y ở slide 13 bằng tay.",
+      them: true
+    },
+
+    /* ===== 11. Phân tích lực ===== */
     {
       phut: 4,
       hd: { vi: "III. Phân tích lực", en: "III. Resolving forces" },
@@ -305,7 +473,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, mục III: dẫn dắt “cần phân tích một lực thành hai thành phần vuông góc”; khái niệm; 1. Quy tắc; 2. Chú ý; ví dụ “để xác định Fms phải xác định phản lực → phân tích lực kéo thành những thành phần vuông góc”. Hình tự vẽ (PowerPoint mất hình)."
     },
 
-    /* ===== 11. Mặt phẳng nghiêng ===== */
+    /* ===== 12. Mặt phẳng nghiêng ===== */
     {
       phut: 3,
       hd: { vi: "III. Phân tích lực", en: "III. Resolving forces" },
@@ -336,7 +504,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy: bài vật trên mặt phẳng nghiêng (a. các lực: trọng lực, phản lực, lực kéo đàn hồi của lò xo; b. thành phần kéo vật xuống, thành phần “giữ vật trên mặt phẳng nghiêng” – ở đây diễn đạt chính xác hơn là “ép vật vào mặt nghiêng”). Hình dùng lại từ trang bài học. Kí hiệu Pₓ, P_y theo hệ trục gắn với mặt nghiêng."
     },
 
-    /* ===== 12. Năng lực số ===== */
+    /* ===== 13. Năng lực số ===== */
     {
       phut: 3,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -345,7 +513,7 @@ window.BAI_GIANG = {
         { ds: [
           { vi: "**3.1.NC1a:** mở phần mềm vẽ hình (ví dụ GeoGebra) hoặc mô phỏng cộng vectơ; vẽ F⃗₁ = 6 N, F⃗₂ = 8 N hợp góc 60° theo tỉ xích; dùng công cụ cộng vectơ để vẽ hợp lực, đọc độ lớn (≈ 12,2 N).", en: "**3.1.NC1a:** open drawing software (for example GeoGebra) or a vector addition simulation; draw F⃗₁ = 6 N and F⃗₂ = 8 N at 60° to scale; use the vector tool to draw the resultant and read its size (≈ 12.2 N)." },
           { vi: "**5.2.NC1b, NLc:** thêm lực F⃗₃ = −(F⃗₁ + F⃗₂) và kiểm tra tổng ba lực bằng 0⃗. Quan sát: phần mềm lưu mỗi vectơ bằng hai thành phần (x, y) và cộng từng thành phần.", en: "**5.2.NC1b, NLc:** add F⃗₃ = −(F⃗₁ + F⃗₂) and check that the sum of the three forces is 0⃗. Notice: the software stores each vector as two components (x, y) and adds them component by component." },
-          { vi: "**2.2.NC1a:** chụp màn hình sơ đồ, viết 2–3 câu giải thích (ví dụ cách kéo xe sa lầy, slide 15) và chia sẻ vào nhóm lớp (Zalo, Google Classroom, Padlet…).", en: "**2.2.NC1a:** take a screenshot of your diagram, write 2–3 sentences of explanation (for example, freeing a car from mud, slide 15) and share it with your class group (Zalo, Google Classroom, Padlet…)." }
+          { vi: "**2.2.NC1a:** chụp màn hình sơ đồ, viết 2–3 câu giải thích (ví dụ cách kéo xe sa lầy, slide 16) và chia sẻ vào nhóm lớp (Zalo, Google Classroom, Padlet…).", en: "**2.2.NC1a:** take a screenshot of your diagram, write 2–3 sentences of explanation (for example, freeing a car from mud, slide 16) and share it with your class group (Zalo, Google Classroom, Padlet…)." }
         ], so: true },
         { bang: {
           dau: [{ vi: "Lực", en: "Force" }, { vi: "Fₓ (N)", en: "Fₓ (N)" }, { vi: "F_y (N)", en: "F_y (N)" }],
@@ -367,7 +535,7 @@ window.BAI_GIANG = {
       meo: "Năng lực số 3.1.NC1a, 5.2.NC1b, 2.2.NC1a và khung 3439 NLc (Phụ lục I/III). Đã tính: 8·cos 60° = 4,00; 8·sin 60° ≈ 6,93; √(100 + 48) = √148 ≈ 12,17 N. Không có máy tính: giáo viên trình chiếu mô phỏng, học sinh làm bảng thành phần bằng tay; phần chia sẻ giao về nhà."
     },
 
-    /* ===== 13. AI và cân bằng ===== */
+    /* ===== 14. AI và cân bằng ===== */
     {
       phut: 3,
       hd: { vi: "Tích hợp AI · AI link", en: "AI link" },
@@ -395,7 +563,7 @@ window.BAI_GIANG = {
       meo: "Mục tiêu tích hợp AI (Phụ lục I/III): cách hệ thống AI điều khiển cân bằng lực trong robot, gimbal; khung 3439 NLd: đề xuất hệ thống AI nhận biết mất cân bằng từ cảm biến lực, gia tốc. Ở lớp 10 chỉ nêu ý tưởng hệ thống, không đi sâu điều khiển. Có thể giao sơ đồ khối về nhà."
     },
 
-    /* ===== 14. Trò chơi Tảng băng trôi ===== */
+    /* ===== 15. Trò chơi Tảng băng trôi ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -430,7 +598,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, trò chơi “Tảng băng trôi” 3 câu (đáp án PowerPoint: câu 1 – B, F₂ = 16 N; câu 2 – B; câu 3 – F = P·tan 30° ≈ 0,058 N, có “hướng dẫn thêm câu 3”: viết phương trình cân bằng, tổng hợp lực theo quy tắc hình bình hành). Số liệu đề bị mất khi đọc, đã dựng lại cho khớp đáp số (xem chú thích đầu tệp)."
     },
 
-    /* ===== 15. Vận dụng: xe sa lầy ===== */
+    /* ===== 16. Vận dụng: xe sa lầy ===== */
     {
       them: true, phut: 3,
       hd: { vi: "Vận dụng · Apply", en: "Apply" },
@@ -446,10 +614,10 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why does the trick work better when the rope is tight?", "Vì sao cách này hiệu quả hơn khi dây căng?", "θ is small, so sin θ is small and T is large (θ nhỏ → T lớn)."]],
       tu: [["mud", "/mʌd/", "bùn"], ["stuck", "/stʌk/", "bị mắc kẹt"], ["sideways", "/ˈsaɪdweɪz/", "sang ngang"]],
-      meo: "Phần thêm theo Phụ lục I (“giải thích ứng dụng thực tế dựa trên quy tắc tổng hợp và phân tích lực, ví dụ cách đẩy xe sa lầy”); ví dụ số tự chọn, đã tính: 400/(2·sin 5°) ≈ 2 295 N. Có thể giao về nhà kèm nhiệm vụ chia sẻ sơ đồ (2.2.NC1a, slide 12)."
+      meo: "Phần thêm theo Phụ lục I (“giải thích ứng dụng thực tế dựa trên quy tắc tổng hợp và phân tích lực, ví dụ cách đẩy xe sa lầy”); ví dụ số tự chọn, đã tính: 400/(2·sin 5°) ≈ 2 295 N. Có thể giao về nhà kèm nhiệm vụ chia sẻ sơ đồ (2.2.NC1a, slide 13)."
     },
 
-    /* ===== 16. Hộp quà ===== */
+    /* ===== 17. Hộp quà ===== */
     {
       them: true, phut: 6,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -489,7 +657,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm (tiết bài tập). Đáp số đã tính lại: 2·10·cos 60° = 10 N; 20·sin 60° ≈ 17,32 N."
     },
 
-    /* ===== 17. Đúng sai ===== */
+    /* ===== 18. Đúng sai ===== */
     {
       them: true, phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -514,7 +682,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ."
     },
 
-    /* ===== 18. Ghép thẻ ===== */
+    /* ===== 19. Ghép thẻ ===== */
     {
       them: true, phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -541,7 +709,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 19. Tổng kết ===== */
+    /* ===== 20. Tổng kết ===== */
     {
       phut: 3,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -555,7 +723,7 @@ window.BAI_GIANG = {
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
           { vi: "Ôn lại nội dung chính của bài, làm bài tập trong sách bài tập.", en: "Review the main points and do the workbook exercises." },
-          { vi: "Tìm hiểu thêm một số cặp lực cân bằng và không cân bằng trong thực tế; chia sẻ sơ đồ lực vào nhóm lớp (slide 12).", en: "Find more examples of balanced and unbalanced forces in real life; share your force diagrams in the class group (slide 12)." },
+          { vi: "Tìm hiểu thêm một số cặp lực cân bằng và không cân bằng trong thực tế; chia sẻ sơ đồ lực vào nhóm lớp (slide 13).", en: "Find more examples of balanced and unbalanced forces in real life; share your force diagrams in the class group (slide 13)." },
           { vi: "Xem trước Bài 14: Định luật 1 Newton.", en: "Read Lesson 14: Newton's first law." }
         ] }
       ],

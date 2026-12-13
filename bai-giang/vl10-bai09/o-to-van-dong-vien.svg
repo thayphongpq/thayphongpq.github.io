@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="430" fill="#ffffff"/>
+  <defs><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+  <line x1="190.0" y1="50" x2="190.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="280.0" y1="50" x2="280.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="370.0" y1="50" x2="370.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="460.0" y1="50" x2="460.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="550.0" y1="50" x2="550.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="640.0" y1="50" x2="640.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="730.0" y1="50" x2="730.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="100" y1="329.0" x2="730" y2="329.0" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="100" y1="298.0" x2="730" y2="298.0" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="100" y1="267.0" x2="730" y2="267.0" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="100" y1="236.0" x2="730" y2="236.0" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="100" y1="205.0" x2="730" y2="205.0" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="100" y1="174.0" x2="730" y2="174.0" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="100" y1="143.0" x2="730" y2="143.0" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="100" y1="112.0" x2="730" y2="112.0" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="100" y1="81.0" x2="730" y2="81.0" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="100" y1="50.0" x2="730" y2="50.0" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="100" y1="370" x2="100" y2="25" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+  <line x1="90" y1="360.0" x2="765" y2="360.0" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+  <text x="112" y="32" font-size="20" fill="#14263a">v (m/s)</text>
+  <text x="770" y="348.0" text-anchor="end" font-size="20" fill="#14263a">t (s)</text>
+  <text x="280.0" y="386.0" text-anchor="middle" font-size="17" fill="#14263a">1</text>
+  <text x="460.0" y="386.0" text-anchor="middle" font-size="17" fill="#14263a">2</text>
+  <text x="640.0" y="386.0" text-anchor="middle" font-size="17" fill="#14263a">3</text>
+  <text x="90" y="304.0" text-anchor="end" font-size="17" fill="#14263a">2</text>
+  <text x="90" y="242.0" text-anchor="end" font-size="17" fill="#14263a">4</text>
+  <text x="90" y="180.0" text-anchor="end" font-size="17" fill="#14263a">6</text>
+  <text x="90" y="118.0" text-anchor="end" font-size="17" fill="#14263a">8</text>
+  <text x="90" y="56.0" text-anchor="end" font-size="17" fill="#14263a">10</text>
+  <text x="88" y="386.0" text-anchor="end" font-size="18" font-weight="700" fill="#14263a">O</text>
+  <polyline points="100.0,360.0 280.0,273.9 460.0,187.8 640.0,101.7" fill="none" stroke="#b91c1c" stroke-width="4"/>
+  <circle cx="100.0" cy="360.0" r="6" fill="#b45309"/>
+  <circle cx="280.0" cy="273.9" r="6" fill="#b45309"/>
+  <circle cx="460.0" cy="187.8" r="6" fill="#b45309"/>
+  <circle cx="640.0" cy="101.7" r="6" fill="#b45309"/>
+  <polyline points="100.0,205.0 280.0,236.0 460.0,267.0 640.0,298.0" fill="none" stroke="#0b7a75" stroke-width="4"/>
+  <circle cx="100.0" cy="205.0" r="6" fill="#b45309"/>
+  <circle cx="280.0" cy="236.0" r="6" fill="#b45309"/>
+  <circle cx="460.0" cy="267.0" r="6" fill="#b45309"/>
+  <circle cx="640.0" cy="298.0" r="6" fill="#b45309"/>
+  <text x="630.0" y="87.7" text-anchor="end" font-size="17" font-weight="700" fill="#b91c1c">Ô tô · car: a ≈ 2,78 m/s²</text>
+  <text x="634.0" y="328.0" text-anchor="end" font-size="17" font-weight="700" fill="#0b7a75">Vận động viên · runner: a = −1 m/s²</text>
+</svg>

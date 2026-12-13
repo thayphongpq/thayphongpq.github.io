@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+  </defs>
+  <text x="320" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#14263a">Two skaters push apart · Hai bạn trên ván trượt đẩy nhau</text>
+  <!-- ground -->
+  <line x1="30" y1="320" x2="610" y2="320" stroke="#334155" stroke-width="2"/>
+  <!-- skater A (left), hand at x=320 -->
+  <g stroke="#14263a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="250" y1="160" x2="250" y2="240"/>
+    <polyline points="250,240 238,298"/>
+    <polyline points="250,240 266,298"/>
+    <polyline points="250,180 288,190 318,190"/>
+  </g>
+  <circle cx="250" cy="140" r="18" fill="#14263a"/>
+  <rect x="215" y="300" width="80" height="8" rx="3" fill="#b45309"/>
+  <circle cx="228" cy="314" r="6" fill="#334155"/><circle cx="282" cy="314" r="6" fill="#334155"/>
+  <text x="250" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#2563eb">A · 50 kg</text>
+  <!-- skater B (right) -->
+  <g stroke="#14263a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="390" y1="165" x2="390" y2="240"/>
+    <polyline points="390,240 376,298"/>
+    <polyline points="390,240 404,298"/>
+    <polyline points="390,185 352,192 322,192"/>
+  </g>
+  <circle cx="390" cy="146" r="16" fill="#14263a"/>
+  <rect x="350" y="300" width="80" height="8" rx="3" fill="#b45309"/>
+  <circle cx="363" cy="314" r="6" fill="#334155"/><circle cx="417" cy="314" r="6" fill="#334155"/>
+  <text x="390" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#dc2626">B · 40 kg</text>
+  <!-- forces at the hands: F_BA on A (left), F_AB on B (right), equal length -->
+  <line x1="317" y1="176" x2="207" y2="176" stroke="#2563eb" stroke-width="5" marker-end="url(#b)"/>
+  <line x1="323" y1="176" x2="433" y2="176" stroke="#dc2626" stroke-width="5" marker-end="url(#r)"/>
+  <text x="92" y="182" font-size="17" font-weight="700" fill="#2563eb">F_BA = 100 N</text>
+  <text x="440" y="182" font-size="17" font-weight="700" fill="#dc2626">F_AB = 100 N</text>
+  <!-- accelerations -->
+  <line x1="200" y1="100" x2="120" y2="100" stroke="#0b7a75" stroke-width="4" marker-end="url(#g)"/>
+  <text x="60" y="88" font-size="17" font-weight="700" fill="#0b7a75">a_A = 2 m/s²</text>
+  <line x1="440" y1="100" x2="540" y2="100" stroke="#0b7a75" stroke-width="4" marker-end="url(#g)"/>
+  <text x="460" y="88" font-size="17" font-weight="700" fill="#0b7a75">a_B = 2.5 m/s²</text>
+  <!-- notes -->
+  <text x="320" y="380" text-anchor="middle" font-size="15" fill="#475569">Equal forces, opposite directions · lighter skater, bigger acceleration (a = F/m)</text>
+</svg>

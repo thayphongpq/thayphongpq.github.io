@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="560" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+  </defs>
+  <text x="280" y="30" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">Dropping aid from a plane</text>
+  <text x="280" y="54" text-anchor="middle" font-size="15" fill="#475569">g = 9.8 m/s², no air resistance · máy bay thả hàng cứu trợ</text>
+  <!-- tỉ lệ 1 m = 0,4 px; điểm thả (70, 110); mặt đất y = 306; quỹ đạo y = 0,00049·x² (m) -->
+  <!-- đường bay của máy bay -->
+  <line x1="40" y1="110" x2="520" y2="110" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <!-- gói hàng luôn ở ngay dưới máy bay: các vị trí sau mỗi 2,5 s -->
+  <g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 4">
+    <line x1="170" y1="110" x2="170" y2="122.25"/>
+    <line x1="270" y1="110" x2="270" y2="159"/>
+    <line x1="370" y1="110" x2="370" y2="220.25"/>
+    <line x1="470" y1="110" x2="470" y2="306"/>
+  </g>
+  <!-- máy bay (lúc thả và lúc gói hàng chạm đất) -->
+  <g fill="#64748b" opacity="0.45">
+    <path d="M44,107 L90,106 L100,110 L90,114 L44,113 Z"/><path d="M44,108 L46,94 L54,94 L60,108 Z"/><path d="M64,112 L78,124 L84,124 L80,112 Z"/>
+  </g>
+  <g fill="#334155">
+    <path d="M444,107 L490,106 L500,110 L490,114 L444,113 Z"/><path d="M444,108 L446,94 L454,94 L460,108 Z"/><path d="M464,112 L478,124 L484,124 L480,112 Z"/>
+  </g>
+  <!-- vận tốc đầu -->
+  <line x1="70" y1="110" x2="130" y2="110" stroke="#dc2626" stroke-width="3.5" marker-end="url(#r)"/>
+  <text x="84" y="152" font-size="16" font-weight="700" fill="#dc2626">v₀ = 100 m/s</text>
+  <!-- quỹ đạo -->
+  <path d="M70,110 Q270,110 470,306" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <g fill="#b45309">
+    <rect x="65" y="105" width="10" height="10"/><rect x="165" y="117.25" width="10" height="10"/>
+    <rect x="265" y="154" width="10" height="10"/><rect x="365" y="215.25" width="10" height="10"/>
+    <rect x="465" y="296" width="10" height="10"/>
+  </g>
+  <!-- mặt đất và ngôi làng -->
+  <line x1="30" y1="306" x2="540" y2="306" stroke="#78350f" stroke-width="3"/>
+  <g fill="#0ea5e9" opacity="0.35"><rect x="420" y="306" width="110" height="10"/></g>
+  <path d="M500,306 L500,288 L510,280 L520,288 L520,306 Z" fill="#94a3b8"/>
+  <!-- độ cao H -->
+  <line x1="40" y1="113" x2="40" y2="303" stroke="#0f172a" stroke-width="2" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="48" y="215" font-size="17" font-weight="700" fill="#0f172a">H = 490 m</text>
+  <!-- tầm xa L -->
+  <line x1="72" y1="336" x2="468" y2="336" stroke="#0f172a" stroke-width="2" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="270" y="360" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">L = v₀t = 1 000 m (t = 10 s)</text>
+  <text x="280" y="388" text-anchor="middle" font-size="14" fill="#475569">Boxes: every 2.5 s – always right below the plane (luôn ở ngay dưới máy bay)</text>
+</svg>

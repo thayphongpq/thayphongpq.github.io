@@ -7,11 +7,12 @@
      (đồ thị F – a, m = 0,5 kg); III. Thí nghiệm minh hoạ (máng đệm khí, bảng kết quả, hoạt động nhóm 1+3, 2+4);
      luyện tập Câu 1–4 (hệ thức, quả bóng 0,5 kg, xe đồ chơi 20 N / 50 N, máy bay và đường băng).
    - PowerPoint Bài 16 của thầy ("Bai 16 Dinh luat III Niuton.ppt", phần ôn tập): bài “BT3” vật 5 kg trên mặt phẳng nghiêng 30°
-     được dùng ở slide 17 vì Phụ lục I yêu cầu giải bài toán trên mặt phẳng nghiêng.
+     được dùng ở slide 18 vì Phụ lục I yêu cầu giải bài toán trên mặt phẳng nghiêng.
    - Phụ lục I và Phụ lục III: 2 tiết, tuần 13, 14, địa điểm phòng thực hành; năng lực số 1.3.NC1a, 5.2.NC1b, 3.1.NC1b;
      mục tiêu tích hợp AI; khung 3439 NLc, NLd.
    - Trang bài học bai/vl10-b15-dinh-luat-2-newton.json (tên tiếng Anh của bài, thuật ngữ).
-   Hình: dùng lại ../bai/hinh/vl10-b15-a-cung-huong-F.svg, ../bai/hinh/vl10-b15-hop-luc-thung-hang.svg;
+   Hình: dùng lại ../bai/hinh/vl10-b15-a-cung-huong-F.svg; vl10-bai15/hop-luc-thung-hang.svg chép từ ../bai/hinh/ rồi sửa nhãn;
+   vl10-bai15/trong-luong-trai-dat-mat-trang.svg (slide 12), vl10-bai15/duong-bang.svg (slide 21) vẽ thêm khi rà soát;
    hình mới tự vẽ trong thư mục vl10-bai15/ (sơ đồ, đồ thị vẽ từ số liệu trong PowerPoint).
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
@@ -20,11 +21,113 @@
    - Bảng kết quả thí nghiệm giữ đúng số liệu PowerPoint. Với s = 0,5 m, a = 2s/t² = 1/t²: cột F = 2 N, t = 0,50 s cho
      a = 4,00 m/s² (PowerPoint ghi 4,03 – có thể do t đã làm tròn); các cột khác khớp (3,31; 2,44; 1,98≈1,99; 5,67).
    - Bài BT3 (mặt phẳng nghiêng) trong PowerPoint Bài 16 ghi Q = 43,25 N; tính lại 5 · 10 · √3/2 ≈ 43,3 N.
-   - Hoạt động AI (slide 16): “mô hình” a ≈ 1,93·F là giáo viên tự khớp từ 3 điểm của bảng để minh hoạ, không phải phần mềm thật. */
+   Rà soát 13/12/2026: đối chiếu Phụ lục I, sửa mục tiêu cho đủ ý (giải thích, thực hiện thí nghiệm hoặc số liệu cho trước,
+     7 đơn vị SI, thu thập số liệu, tác phong khoa học); thêm slide 14 thí nghiệm (2 video YouTube đã kiểm tra tiêu đề bằng oEmbed)
+     và gắn liên kết PhET ở slide 16; đánh số lại slide 14–25; ghi chú 1/0,71² ≈ 1,98 ở slide 15; sửa hình: chép hình thùng hàng
+     về vl10-bai15/ và sửa nhãn F_ms chồng chữ, bỏ kí tự mũi tên kết hợp (hiện thành ô vuông) ở mat-phang-nghieng.svg, thay “∝”
+     bằng “~” ở do-thi-a-F-a-1m.svg; vẽ thêm hình Trái Đất – Mặt Trăng (slide 12) và đường băng (slide 21); thêm lenh slide 3; thêm khbd (8 hoạt động, 2 tiết).
+   - Hoạt động AI (slide 17): “mô hình” a ≈ 1,93·F là giáo viên tự khớp từ 3 điểm của bảng để minh hoạ, không phải phần mềm thật. */
 window.BAI_GIANG = {
   ma: "vl10-bai15",
   tomTat: "../#/bai/bai-15-dinh-luat-2-newton",
   tieuDe: { vi: "Bài 15. Định luật 2 Newton", en: "Lesson 15. Newton's second law" },
+
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 13, 14 theo kế hoạch giáo dục · phòng thực hành",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho video thí nghiệm (slide 14) và mô phỏng PhET (slide 16).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the experiment videos (slide 14) and the PhET simulation (slide 16)." },
+        { vi: "Bộ thí nghiệm máng đệm khí: máng, xe trượt M = 200 g có tấm chắn sáng 10 cm, 10 quả nặng 50 g, 2 cổng quang, đồng hồ đo thời gian hiện số, ròng rọc, dây, bơm khí, cân điện tử.", en: "Air track set: track, 200 g glider with a 10 cm card, ten 50 g masses, two light gates, digital timer, pulley, string, air pump, electronic balance." },
+        { vi: "Máy tính phòng thực hành có bảng tính (Excel/Google Sheets) và trình duyệt mở được PhET; phiếu học tập ghi bảng số liệu.", en: "Lab computers with a spreadsheet (Excel/Google Sheets) and a browser for PhET; worksheets with the data table." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay, giấy kẻ ô li; ôn Bài 13 (tổng hợp lực) và Bài 14 (định luật 1 Newton).", en: "Physics 10 textbook, notebook, calculator, graph paper; review Lesson 13 (resultant force) and Lesson 14 (Newton's first law)." },
+        { vi: "Chia 4 nhóm; mỗi nhóm dùng chung một máy tính ở phòng thực hành.", en: "Four groups; each group shares one lab computer." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: mục tiêu, ô chữ ôn định luật 1 và hoạt động đẩy xe", en: "Warm-up: objectives, crossword and pushing a cart" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Ôn quán tính, định luật 1 Newton; tạo tình huống: gia tốc phụ thuộc lực và khối lượng thế nào?", en: "Review inertia and the first law; pose the question: how does acceleration depend on force and mass?" },
+        noiDung: { vi: "Mục tiêu (slide 2), năng lực số và AI (slide 3), ô chữ từ khoá NEWTON (slide 4), đẩy xe chở hàng (slide 5).", en: "Objectives (slide 2), digital skills and AI (slide 3), the NEWTON crossword (slide 4), pushing a cart (slide 5)." },
+        sanPham: { vi: "Ô chữ hoàn chỉnh; dự đoán: cùng lực, xe nặng hơn có gia tốc nhỏ hơn; lực lớn hơn thì gia tốc lớn hơn.", en: "The finished crossword; predictions: same force, a heavier cart has a smaller acceleration; a bigger force gives a bigger acceleration." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu mục tiêu và mã năng lực số (slide 2–3, 4 phút); tổ chức trò chơi ô chữ theo 4 đội (slide 4, 6 phút); chiếu ba hình đẩy xe, hỏi gia tốc tăng hay giảm (slide 5, 4 phút).",
+          thucHien: "Các đội giơ tay trả lời từng hàng ô chữ; học sinh thảo luận cặp về ba hình đẩy xe.",
+          baoCao: "Đại diện đội đọc từ khoá NEWTON; một số học sinh nêu dự đoán về gia tốc của xe.",
+          ketLuan: "GV ghi các dự đoán lên góc bảng, dẫn vào mục I. Định luật 2 Newton."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Định luật 2 Newton và đơn vị lực", en: "Newton's second law and the unit of force" }, slide: [6, 7], tiet: 1,
+        mucTieu: { vi: "Phát biểu định luật 2 Newton, viết a = F/m, F = ma; định nghĩa 1 N và liên hệ với các đơn vị cơ bản SI.", en: "State the second law, write a = F/m and F = ma; define 1 N and link it to the SI base units." },
+        noiDung: { vi: "Hướng của gia tốc và lực, a ~ F, a ~ 1/m, trường hợp nhiều lực; bảng đại lượng – kí hiệu – đơn vị, 1 N = 1 kg·m/s².", en: "Directions of a and F, a ∝ F, a ∝ 1/m, several forces; the quantity–symbol–unit table, 1 N = 1 kg·m/s²." },
+        sanPham: { vi: "Phát biểu và hệ thức định luật 2 trong vở; đáp án câu trắc nghiệm; bảng đơn vị hoàn chỉnh.", en: "The law and its formula in notebooks; the quiz answer; the completed unit table." },
+        toChuc: {
+          chuyenGiao: "GV chiếu hình hai vật 2 kg và 4 kg chịu cùng lực 10 N, yêu cầu so sánh gia tốc (slide 6, 7 phút); yêu cầu điền bảng đơn vị và suy ra 1 N (slide 7, 5 phút).",
+          thucHien: "Học sinh tính a = 10/2 và 10/4, rút ra nhận xét; làm câu trắc nghiệm; điền bảng đơn vị theo cặp.",
+          baoCao: "Học sinh phát biểu định luật bằng tiếng Việt và đọc câu tiếng Anh theo GV; một cặp trình bày bảng đơn vị.",
+          ketLuan: "GV chốt phát biểu, hệ thức F⃗ = ma⃗ và định nghĩa 1 N; nhấn mạnh gia tốc cùng hướng với hợp lực."
+        } },
+      { ten: { vi: "Luyện tập: bài tập ví dụ 1, 2, 3", en: "Practice: worked examples 1, 2 and 3" }, slide: [8, 9], tiet: 1,
+        mucTieu: { vi: "Vận dụng a = F/m và các công thức chuyển động biến đổi đều để giải bài tập cơ bản.", en: "Use a = F/m and the equations of uniformly accelerated motion to solve basic problems." },
+        noiDung: { vi: "VD 1: a = 0,36 m/s², t ≈ 16,67 s, F = 18 N; VD 2: a₂ = 1 m/s²; VD 3: 50 kg, 20 s, 120 m.", en: "Example 1: a = 0.36 m/s², t ≈ 16.67 s, F = 18 N; example 2: a₂ = 1 m/s²; example 3: 50 kg, 20 s, 120 m." },
+        sanPham: { vi: "Lời giải ba bài tập trong vở, có tóm tắt đề và đổi đơn vị.", en: "Solutions to the three problems in notebooks, with given data and unit conversions." },
+        toChuc: {
+          chuyenGiao: "GV chiếu đề VD 1, hướng dẫn tóm tắt (slide 8, 5 phút); giao VD 2 cho nhóm 1, 2 và VD 3 cho nhóm 3, 4 (slide 9, 6 phút).",
+          thucHien: "Học sinh làm cá nhân rồi thống nhất trong nhóm; GV đi quanh lớp hỗ trợ đổi đơn vị.",
+          baoCao: "Đại diện nhóm lên bảng trình bày; nhóm khác nhận xét.",
+          ketLuan: "GV chữa bài, chốt các bước giải bài toán động lực học: chọn chiều dương, tìm a, dùng công thức động học."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Khối lượng và quán tính", en: "Mass and inertia" }, slide: [10, 10], tiet: 1,
+        mucTieu: { vi: "Nêu được khối lượng là đại lượng đặc trưng cho mức quán tính; giải thích ví dụ thực tế.", en: "State that mass measures inertia; explain real-life examples." },
+        noiDung: { vi: "Định nghĩa, tính chất của khối lượng; ví dụ kéo xe chở bao hàng, đẩy ô tô; câu hỏi máy bay chiến đấu.", en: "Definition and properties of mass; examples of pulling a loaded cart and pushing a car; the fighter plane question." },
+        sanPham: { vi: "Câu trả lời của nhóm 1 + 2; định nghĩa trong vở.", en: "Answers from groups 1 + 2; the definition in notebooks." },
+        toChuc: {
+          chuyenGiao: "GV nêu câu hỏi: vật nào khó thay đổi vận tốc hơn? Giao nhóm 1 + 2 thảo luận ví dụ (slide 10, 5 phút).",
+          thucHien: "Nhóm thảo luận 2 phút, trả lời câu hỏi trên slide.",
+          baoCao: "Đại diện nhóm trả lời; lớp bổ sung.",
+          ketLuan: "GV chốt định nghĩa, tính chất; hết tiết 1 giao nhóm 3 + 4 chuẩn bị đọc đồ thị F – a."
+        } },
+      { ten: { vi: "Hình thành kiến thức II (tiếp): đồ thị F – a và P = mg", en: "The F–a graph and P = mg" }, slide: [11, 12], tiet: 2,
+        mucTieu: { vi: "Đọc đồ thị F – a để tìm khối lượng; xây dựng được P = mg từ định luật 2 và rơi tự do.", en: "Read the F–a graph to find the mass; derive P = mg from the second law and free fall." },
+        noiDung: { vi: "Đồ thị F – a (m = 0,5 kg); P = mg, ví dụ 50 · 9,8 = 490 N.", en: "The F–a graph (m = 0.5 kg); P = mg, e.g. 50 × 9.8 = 490 N." },
+        sanPham: { vi: "Đáp án C (0,5 kg); hệ thức P = mg và ví dụ trong vở.", en: "Answer C (0.5 kg); P = mg and the example in notebooks." },
+        toChuc: {
+          chuyenGiao: "GV chiếu đồ thị, yêu cầu nhóm 3 + 4 tìm khối lượng (slide 11, 3 phút); hỏi: vật rơi tự do có gia tốc g thì lực nào gây ra? (slide 12, 3 phút).",
+          thucHien: "Nhóm 3 + 4 đọc điểm F = 0,5 N, a = 1,0 m/s²; cả lớp suy ra P = mg.",
+          baoCao: "Đại diện nhóm 3 + 4 trình bày cách đọc đồ thị; một học sinh viết P = mg lên bảng.",
+          ketLuan: "GV chốt: độ dốc đồ thị F – a là khối lượng; P = mg; giao về nhà sơ đồ tư duy P – m (3.1.NC1b)."
+        } },
+      { ten: { vi: "Thí nghiệm minh hoạ, xử lí số liệu bằng bảng tính và kiểm chứng bằng PhET", en: "The experiment, spreadsheet data and the PhET test" }, slide: [13, 16], tiet: 2,
+        mucTieu: { vi: "Bước đầu thiết kế phương án thí nghiệm; dùng số liệu và bảng tính rút ra a ~ F, a ~ 1/m; dùng mô phỏng kiểm chứng (1.3.NC1a, 5.2.NC1b).", en: "Start to design an experiment; use data and a spreadsheet to show a ∝ F and a ∝ 1/m; test with a simulation (1.3.NC1a, 5.2.NC1b)." },
+        noiDung: { vi: "Bộ máng đệm khí, a = 2s/t²; slide thêm: video thí nghiệm thật; bảng số liệu 5 lần đo, tỉ số F/a và a(M + m); mô phỏng PhET Forces and Motion: Basics.", en: "The air track set, a = 2s/t²; extra: real experiment videos; the five-run data table, ratios F/a and a(M + m); PhET Forces and Motion: Basics." },
+        sanPham: { vi: "Tệp bảng tính và đồ thị của nhóm; kết luận a tỉ lệ thuận với F, tỉ lệ nghịch với khối lượng; số liệu đọc từ mô phỏng.", en: "Each group's spreadsheet and graphs; the conclusion a ∝ F, a ∝ 1/m; data read from the simulation." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu dụng cụ, hỏi cách giữ lực mà đổi khối lượng (slide 13, 4 phút); nếu thiếu dụng cụ hoặc còn giờ, chiếu video (slide 14, 6 phút, phần thêm); giao nhóm 1 + 3 vẽ a theo F, nhóm 2 + 4 vẽ a theo 1/(M + m) (slide 15, 7 phút); giao làm mô phỏng theo cặp (slide 16, 4 phút).",
+          thucHien: "Nhóm đo (hoặc dùng số liệu cho trước), nhập bảng tính, tính tỉ số, vẽ biểu đồ phân tán; cặp đôi chạy PhET với ma sát bằng 0, mỗi lần đổi một đại lượng.",
+          baoCao: "Đại diện nhóm chiếu đồ thị, đọc tỉ số và kết luận; một cặp báo cáo gia tốc đọc được trong mô phỏng (100/50 = 2 m/s²).",
+          ketLuan: "GV khẳng định định luật 2 được kiểm chứng; nhấn mạnh trung thực với số liệu, giải thích sai số (t đã làm tròn, ma sát nhỏ)."
+        } },
+      { ten: { vi: "Vận dụng: AI học từ dữ liệu và bài toán mặt phẳng ngang, mặt phẳng nghiêng", en: "AI learning from data; problems on a horizontal surface and an incline" }, slide: [17, 18], tiet: 2,
+        mucTieu: { vi: "Hiểu quy trình AI đơn giản: dữ liệu → mô hình → dự đoán → đánh giá (NLc, NLd); giải bài toán động lực học trên mặt ngang và mặt nghiêng.", en: "Understand a simple AI process: data → model → prediction → check (NLc, NLd); solve dynamics problems on a horizontal surface and an incline." },
+        noiDung: { vi: "Mô hình a ≈ 1,93·F khớp từ số liệu, so với a = F/m; thùng hàng 50 kg (a = 2 m/s²); vật 5 kg trên mặt nghiêng 30° (a = 5 m/s²).", en: "The fitted model a ≈ 1.93F compared with a = F/m; the 50 kg crate (a = 2 m/s²); the 5 kg block on a 30° incline (a = 5 m/s²)." },
+        sanPham: { vi: "Dự đoán của mô hình và sai số phần trăm; hình vẽ lực và lời giải hai bài toán.", en: "The model's predictions and percentage error; force diagrams and solutions to the two problems." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu hai mô hình dự đoán gia tốc, yêu cầu so sánh với số liệu (slide 17, 5 phút); giao bài mặt nghiêng (giải mẫu) và bài thùng hàng (slide 18, 6 phút).",
+          thucHien: "Học sinh tính dự đoán, sai số; vẽ lực, phân tích trọng lực thành P₁, P₂, áp dụng định luật 2.",
+          baoCao: "Một học sinh trình bày sai số mô hình; một học sinh lên bảng giải bài mặt nghiêng.",
+          ketLuan: "GV chốt: AI “học” quy luật từ dữ liệu nhưng cần đánh giá độ chính xác; các bước giải bài toán động lực học. Bài thùng hàng có thể giao về nhà."
+        } },
+      { ten: { vi: "Luyện tập, vận dụng, củng cố và giao nhiệm vụ về nhà", en: "Practice, application, review and homework" }, slide: [19, 25], tiet: 2,
+        mucTieu: { vi: "Củng cố định luật 2, khối lượng và quán tính; vận dụng giải thích thực tế (đường băng máy bay); ôn thuật ngữ Anh – Việt.", en: "Review the second law, mass and inertia; apply it to real life (runway length); review English–Vietnamese terms." },
+        noiDung: { vi: "Phần thêm: quả bóng 0,5 kg; trò chơi hộp quà bí mật; máy bay và đường băng; ghép thuật ngữ; phần thêm: đúng hay sai; tổng kết và nhiệm vụ về nhà.", en: "Extra: the 0.5 kg ball; the mystery box game; planes and runways; matching terms; extra: true or false; summary and homework." },
+        sanPham: { vi: "Đáp án trò chơi; lời giải thích về đường băng; bảng ghép thuật ngữ; nhiệm vụ về nhà ghi trong vở.", en: "Game answers; the runway explanation; matched terms; homework written in notebooks." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi hộp quà theo đội (slide 20, 5 phút); hỏi vì sao máy bay nặng cần đường băng dài (slide 21, 3 phút); cho các đội ghép thẻ (slide 22, 3 phút); slide 19 và 23 dùng khi còn giờ.",
+          thucHien: "Các đội chọn hộp, trả lời câu hỏi; học sinh dùng a = F/m và v² = 2as để giải thích; mỗi đội cử một bạn ghép thẻ.",
+          baoCao: "Đội trả lời đúng được cộng điểm; học sinh đọc to các cặp thuật ngữ đã ghép.",
+          ketLuan: "GV tổng kết bài (slide 24, 2 phút), giao nhiệm vụ: hoàn thành bảng tính, bài thùng hàng, bài ô tô 1 tấn, sơ đồ tư duy P – m; chào lớp (slide 25)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -46,7 +149,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["second law", "/ˈsekənd lɔː/", "định luật thứ hai"], ["acceleration", "/əkˌseləˈreɪʃn/", "gia tốc"], ["mass", "/mæs/", "khối lượng"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 13, 14; phòng thực hành). Tiết 1: khởi động đuổi hình bắt chữ, hoạt động đẩy xe, I. Định luật 2 Newton, đơn vị lực, bài tập VD 1–3, II. Khối lượng và quán tính (slide 1–10). Tiết 2: đồ thị F – a, P = mg, III. Thí nghiệm minh hoạ và xử lí số liệu bằng bảng tính, mô phỏng PhET, AI, bài toán mặt phẳng nghiêng, trò chơi, vận dụng, củng cố (slide 11–23). Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 13, 14; phòng thực hành). Tiết 1: khởi động đuổi hình bắt chữ, hoạt động đẩy xe, I. Định luật 2 Newton, đơn vị lực, bài tập VD 1–3, II. Khối lượng và quán tính (slide 1–10). Tiết 2: đồ thị F – a, P = mg, III. Thí nghiệm minh hoạ và xử lí số liệu bằng bảng tính, mô phỏng PhET, AI, bài toán mặt phẳng nghiêng, trò chơi, vận dụng, củng cố (slide 11–24). Slide 14 (video thí nghiệm) và các slide “Phần thêm” có thể bỏ qua nếu thiếu giờ. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -58,11 +161,11 @@ window.BAI_GIANG = {
         { p: { vi: "**Kiến thức**", en: "**Knowledge**" } },
         { ds: [
           { vi: "Phát biểu được định luật 2 Newton và viết được hệ thức F = ma (hay a = F/m).", en: "State Newton's second law and write F = ma (or a = F/m)." },
-          { vi: "Hiểu: gia tốc tỉ lệ thuận với lực, tỉ lệ nghịch với khối lượng; khối lượng đặc trưng cho mức quán tính.", en: "Understand: acceleration is proportional to force and inversely proportional to mass; mass measures inertia." },
-          { vi: "Xây dựng được P = mg; liên hệ đơn vị newton với các đơn vị cơ bản của hệ SI.", en: "Derive P = mg; link the newton to the SI base units." }
+          { vi: "Hiểu và giải thích được: gia tốc tỉ lệ thuận với lực, tỉ lệ nghịch với khối lượng; nêu được khối lượng đặc trưng cho mức quán tính.", en: "Understand and explain: acceleration is proportional to force and inversely proportional to mass; state that mass measures inertia." },
+          { vi: "Xây dựng được P = mg; vận dụng mối liên hệ giữa đơn vị newton và 7 đơn vị cơ bản của hệ SI.", en: "Derive P = mg; use the link between the newton and the seven SI base units." }
         ], so: true },
-        { p: { vi: "**Năng lực**: dùng số liệu thí nghiệm rút ra a ∼ F và a ∼ 1/m; giải bài toán động lực học cơ bản (mặt phẳng ngang, mặt phẳng nghiêng); bước đầu thiết kế phương án thí nghiệm kiểm chứng.", en: "**Skills**: use experiment data to show a ∝ F and a ∝ 1/m; solve basic dynamics problems (horizontal surface, incline); start to design an experiment to test the law." } },
-        { p: { vi: "**Phẩm chất**: hứng thú, nghiêm túc; trung thực, khách quan khi xử lí số liệu; tỉ mỉ khi tính toán vectơ.", en: "**Attitudes**: be interested and serious; be honest and objective with data; be careful with vectors." } }
+        { p: { vi: "**Năng lực**: làm thí nghiệm hoặc dùng số liệu cho trước để rút ra a ∼ F và a ∼ 1/m; giải bài toán động lực học cơ bản (mặt phẳng ngang, mặt phẳng nghiêng); bước đầu thiết kế phương án thí nghiệm kiểm chứng.", en: "**Skills**: do an experiment or use given data to show a ∝ F and a ∝ 1/m; solve basic dynamics problems (horizontal surface, incline); start to design an experiment to test the law." } },
+        { p: { vi: "**Phẩm chất**: hứng thú, nghiêm túc; trung thực, khách quan khi thu thập, xử lí số liệu; làm việc khoa học, tỉ mỉ khi tính toán vectơ.", en: "**Attitudes**: be interested and serious; be honest and objective when collecting and processing data; work scientifically and carefully with vectors." } }
       ],
       giang: [
         ["Here are our objectives for today.", "Đây là mục tiêu của bài hôm nay."],
@@ -97,8 +200,9 @@ window.BAI_GIANG = {
         ["We will also see how an AI model learns from data, like F, m and a.", "Chúng ta cũng xem một mô hình AI học từ dữ liệu như F, m và a thế nào."]
       ],
       hoiGV: [["What is a simulation?", "Mô phỏng là gì?", "A computer model of a real experiment (mô hình thí nghiệm trên máy tính)."]],
+      lenh: [["Look at the table and find the code for using PhET.", "Nhìn bảng và tìm mã năng lực ứng với việc dùng PhET."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["data set", "/ˈdeɪtə set/", "tập dữ liệu"], ["model", "/ˈmɒdl/", "mô hình"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 14 (bảng tính), 15 (PhET), 16 (AI) và nhiệm vụ về nhà (sơ đồ tư duy P – m)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 15 (bảng tính), 16 (PhET), 17 (AI) và nhiệm vụ về nhà (sơ đồ tư duy P – m)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -380,10 +484,14 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 2 · II. Khối lượng và quán tính", en: "Period 2 · II. Mass and inertia" },
       tieu: { vi: "Trọng lượng và khối lượng: P = mg", en: "Weight and mass: P = mg" },
       khoi: [
-        { ds: [
-          { vi: "Vật rơi tự do chỉ chịu trọng lực P⃗ và có gia tốc g⃗.", en: "A freely falling object has only its weight P⃗ acting on it, and its acceleration is g⃗." },
-          { vi: "Áp dụng định luật 2: F⃗ = m·a⃗ ⇒ **P⃗ = m·g⃗**; độ lớn **P = mg** (g ≈ 9,8 m/s²).", en: "By the second law: F⃗ = m·a⃗ ⇒ **P⃗ = m·g⃗**; size **P = mg** (g ≈ 9.8 m/s²)." },
-          { vi: "Khối lượng m (kg) không đổi; trọng lượng P (N) phụ thuộc g tại nơi đặt vật.", en: "Mass m (kg) does not change; weight P (N) depends on g at that place." }
+        { cot: [
+          [ { hinh: "vl10-bai15/trong-luong-trai-dat-mat-trang.svg", w: 640, h: 380, alt: "Vật 50 kg: trên Trái Đất g = 9,8 m/s², P = 490 N; trên Mặt Trăng g ≈ 1,6 m/s², P = 80 N; mũi tên vẽ theo tỉ lệ",
+              chu: { vi: "Cùng m = 50 kg: P = mg phụ thuộc g.", en: "Same m = 50 kg: P = mg depends on g." } } ],
+          [ { ds: [
+              { vi: "Vật rơi tự do chỉ chịu trọng lực P⃗ và có gia tốc g⃗.", en: "A freely falling object has only its weight P⃗ acting on it, and its acceleration is g⃗." },
+              { vi: "Áp dụng định luật 2: F⃗ = m·a⃗ ⇒ **P⃗ = m·g⃗**; độ lớn **P = mg** (g ≈ 9,8 m/s²).", en: "By the second law: F⃗ = m·a⃗ ⇒ **P⃗ = m·g⃗**; size **P = mg** (g ≈ 9.8 m/s²)." },
+              { vi: "Khối lượng m (kg) không đổi; trọng lượng P (N) phụ thuộc g tại nơi đặt vật.", en: "Mass m (kg) does not change; weight P (N) depends on g at that place." }
+            ] } ]
         ] },
         { hoi: {
           cau: { vi: "Một học sinh có khối lượng 50 kg. Lấy g = 9,8 m/s². Trọng lượng của bạn đó là", en: "A student has a mass of 50 kg. Take g = 9.8 m/s². The student's weight is" },
@@ -400,7 +508,7 @@ window.BAI_GIANG = {
       hoiGV: [["On the Moon, g is smaller. Does your mass change? Does your weight change?", "Trên Mặt Trăng g nhỏ hơn. Khối lượng của em có đổi không? Trọng lượng có đổi không?", "Mass stays the same; weight is smaller (khối lượng không đổi, trọng lượng giảm)."]],
       lenh: [["Calculate your own weight.", "Tính trọng lượng của chính em."]],
       tu: [["weight", "/weɪt/", "trọng lượng"], ["free fall", "/friː fɔːl/", "rơi tự do"], ["gravitational acceleration", "/ˌɡrævɪˈteɪʃənl əkˌseləˈreɪʃn/", "gia tốc rơi tự do"]],
-      meo: "Theo Phụ lục I (“xây dựng được mối quan hệ giữa trọng lượng P và khối lượng m: P = mg”). PowerPoint của thầy không có slide riêng cho ý này; dẫn dắt từ rơi tự do (Bài 10). Đã tính lại: 50 · 9,8 = 490 N. Năng lực số 3.1.NC1b (sơ đồ tư duy P – m) giao về nhà."
+      meo: "Theo Phụ lục I (“xây dựng được mối quan hệ giữa trọng lượng P và khối lượng m: P = mg”). PowerPoint của thầy không có slide riêng cho ý này; dẫn dắt từ rơi tự do (Bài 10). Đã tính lại: 50 · 9,8 = 490 N; hình mới (rà soát 13/12/2026): trên Mặt Trăng g ≈ 1,6 m/s² ⇒ 50 · 1,6 = 80 N, dùng cho câu hỏi GV. Năng lực số 3.1.NC1b (sơ đồ tư duy P – m) giao về nhà."
     },
 
     /* ===== 13. Thí nghiệm: dụng cụ ===== */
@@ -431,7 +539,51 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “III. Thí nghiệm minh hoạ định luật II Newton” (dụng cụ (1)–(9): tấm chắn sáng, máng đệm khí, cổng quang 1, 2, ròng rọc, quả nặng, đồng hồ hiện số, cân điện tử, bơm khí; M = 200 g; 10 quả nặng 50 g; cổng quang cách 0,5 m; chắn sáng 10 cm). Công thức a = 2s/t² lấy từ bảng của PowerPoint (xe xuất phát từ nghỉ tại cổng 1). Câu hỏi “thiết kế” theo Phụ lục I: bước đầu thiết kế phương án thí nghiệm."
     },
 
-    /* ===== 14. Xử lí số liệu bằng bảng tính ===== */
+    /* ===== 14. Thí nghiệm: xem video (thêm) ===== */
+    {
+      them: true, phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment" },
+      tieu: { vi: "Xem thí nghiệm thật với máng đệm khí và cổng quang", en: "Watch the real experiment with an air track and light gates" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Thí nghiệm định luật 2 Newton với máng đệm khí và cổng quang", en: "Newton's second law with an air track and light gates" },
+              yt: "7P5HHFYL7xo",
+              nguon: "YouTube – kênh Kit Betts-Masters, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Newton's Second Law Experiment with Air Track and Light Gates”, tác giả “Kit Betts-Masters”",
+              ds: [
+                { vi: "Quan sát: xe trượt trên máng đệm khí được quả nặng treo qua ròng rọc kéo; cổng quang đo thời gian để tính gia tốc.", en: "Watch: a glider on an air track is pulled by a hanging mass over a pulley; light gates measure times to find the acceleration." },
+                { vi: "So sánh với bộ dụng cụ ở slide 13: gọi tên từng bộ phận bằng tiếng Anh.", en: "Compare with the set-up on slide 13: name each part in English." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Đo gia tốc bằng cổng quang (bài thực hành bắt buộc GCSE)", en: "Measuring acceleration with light gates (GCSE required practical)" },
+              yt: "gqARRkgJSdM",
+              nguon: "YouTube – kênh Lascells Science, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “GCSE Physics Required Practical | Newton's Second Law - Calculating Acceleration using Light Gates”, tác giả “Lascells Science”",
+              ds: [
+                { vi: "Ghi lại: đại lượng nào được giữ không đổi, đại lượng nào được thay đổi, đại lượng nào được đo.", en: "Note down: which quantity is kept the same, which is changed and which is measured." },
+                { vi: "Dự đoán: tăng lực kéo gấp đôi (khối lượng không đổi) thì gia tốc tăng gấp đôi.", en: "Predict: if the pulling force doubles (same mass), the acceleration doubles." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's watch the experiment before we work with the data.", "Cùng xem thí nghiệm trước khi xử lí số liệu."],
+        ["Look for what is kept the same and what is changed.", "Chú ý xem đại lượng nào giữ nguyên, đại lượng nào thay đổi."]
+      ],
+      hoiGV: [
+        ["In the video, what makes the glider speed up?", "Trong video, cái gì làm xe trượt tăng tốc?", "The weight of the hanging mass, through the string (trọng lượng quả nặng treo, truyền qua dây)."],
+        ["Which variable is controlled when we test a against F?", "Khi khảo sát a theo F, biến nào được giữ không đổi?", "The total mass M + m (tổng khối lượng M + m)."]
+      ],
+      lenh: [["Watch carefully and take notes in your group.", "Quan sát kĩ và ghi chép theo nhóm."]],
+      tu: [["variable", "/ˈveəriəbl/", "biến, đại lượng thay đổi"], ["control", "/kənˈtrəʊl/", "kiểm soát, giữ không đổi"], ["measure", "/ˈmeʒə(r)/", "đo"]],
+      meo: "Phần thêm (rà soát 13/12/2026). Dùng khi phòng thực hành thiếu bộ máng đệm khí hoặc làm bổ sung sau khi học sinh tự làm. Hai video đã kiểm tra bằng YouTube oEmbed (chỉ xác nhận được tiêu đề và kênh, chưa xem hết nội dung) – thầy/cô nên xem trước và chọn đoạn 2–3 phút. Video tiếng Anh, có thể bật phụ đề."
+    },
+
+    /* ===== 15. Xử lí số liệu bằng bảng tính ===== */
     {
       phut: 7,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -466,10 +618,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Groups 1 and 3: graph a against F. Groups 2 and 4: graph a against 1/(M + m).", "Nhóm 1, 3 vẽ a theo F; nhóm 2, 4 vẽ a theo 1/(M + m)."], ["Save your file with your group's name.", "Lưu tệp bằng tên nhóm."]],
       tu: [["data", "/ˈdeɪtə/", "số liệu"], ["ratio", "/ˈreɪʃiəʊ/", "tỉ số"], ["scatter chart", "/ˈskætə tʃɑːt/", "biểu đồ phân tán"], ["error", "/ˈerə(r)/", "sai số"]],
-      meo: "Theo PowerPoint của thầy, “Bảng ghi kết quả thí nghiệm” và “Hoạt động nhóm 1+3, 2+4” (kết luận: a tỉ lệ thuận với F, tỉ lệ nghịch với khối lượng). Số liệu giữ đúng PowerPoint; đã tính lại tỉ số: 0,503; 0,496; 0,529 và 0,993; 0,976; 0,995. Lưu ý: 2 · 0,5 / 0,50² = 4,00 (PowerPoint ghi 4,03). Năng lực số 1.3.NC1a. Không có máy tính: tính bằng máy tính cầm tay, vẽ đồ thị trên giấy kẻ ô. Đề cao tính trung thực khi xử lí số liệu (phẩm chất trong Phụ lục I)."
+      meo: "Theo PowerPoint của thầy, “Bảng ghi kết quả thí nghiệm” và “Hoạt động nhóm 1+3, 2+4” (kết luận: a tỉ lệ thuận với F, tỉ lệ nghịch với khối lượng). Số liệu giữ đúng PowerPoint; đã tính lại tỉ số: 0,503; 0,496; 0,529 và 0,993; 0,976; 0,995. Lưu ý: 2 · 0,5 / 0,50² = 4,00 (PowerPoint ghi 4,03) và 2 · 0,5 / 0,71² ≈ 1,98 (PowerPoint ghi 1,99) – công thức trong bảng tính sẽ cho 1,98 và 4,00; giải thích cho học sinh là do t trong bảng đã làm tròn. Năng lực số 1.3.NC1a. Không có máy tính: tính bằng máy tính cầm tay, vẽ đồ thị trên giấy kẻ ô. Đề cao tính trung thực khi xử lí số liệu (phẩm chất trong Phụ lục I)."
     },
 
-    /* ===== 15. Mô phỏng PhET ===== */
+    /* ===== 16. Mô phỏng PhET ===== */
     {
       phut: 4,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -486,6 +638,14 @@ window.BAI_GIANG = {
           chon: [{ vi: "0,5 m/s²", en: "0.5 m/s²" }, { vi: "2 m/s²", en: "2 m/s²" }, { vi: "5 000 m/s²", en: "5 000 m/s²" }],
           dung: 1,
           giai: { vi: "a = F / m = 100 / 50 = 2 m/s².", en: "a = F / m = 100 / 50 = 2 m/s²." }
+        } },
+        { thiNghiem: {
+          ten: { vi: "Lực và chuyển động: Cơ bản (PhET Forces and Motion: Basics)", en: "Forces and Motion: Basics (PhET)" },
+          url: "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_all.html?locale=en",
+          nguon: "PhET – University of Colorado Boulder, miễn phí", kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Forces and Motion: Basics”",
+          ds: [
+            { vi: "Chọn màn hình Acceleration; đánh dấu Forces, Values, Masses, Acceleration; kéo thanh ma sát về None.", en: "Choose the Acceleration screen; tick Forces, Values, Masses and Acceleration; move the friction slider to None." }
+          ]
         } }
       ],
       giang: [
@@ -495,10 +655,10 @@ window.BAI_GIANG = {
       hoiGV: [["Why do we change only one quantity at a time?", "Vì sao mỗi lần chỉ thay đổi một đại lượng?", "To see clearly what causes the change (để thấy rõ nguyên nhân – phương pháp kiểm soát biến)."]],
       lenh: [["Work in pairs on one computer.", "Hai bạn dùng chung một máy tính."]],
       tu: [["friction", "/ˈfrɪkʃn/", "ma sát"], ["one at a time", "/wʌn ət ə taɪm/", "lần lượt từng cái"], ["compare", "/kəmˈpeə(r)/", "so sánh"]],
-      meo: "Theo năng lực số 5.2.NC1b của Phụ lục I/III (dùng phần mềm mô phỏng như PhET). Nên tải sẵn bản HTML5 của mô phỏng về máy phòng thực hành (trang web không nhúng được liên kết ngoài). Không có máy tính: giáo viên trình chiếu, học sinh ghi số và tính. Số liệu kiểm tra: 100/50 = 2 m/s²."
+      meo: "Theo năng lực số 5.2.NC1b của Phụ lục I/III (dùng phần mềm mô phỏng như PhET). Liên kết mô phỏng đã gắn trong slide (rà soát 13/12/2026); nếu phòng thực hành mạng yếu, nên tải sẵn bản HTML5 về máy. Không có máy tính: giáo viên trình chiếu, học sinh ghi số và tính. Số liệu kiểm tra: 100/50 = 2 m/s²."
     },
 
-    /* ===== 16. AI ===== */
+    /* ===== 17. AI ===== */
     {
       phut: 5,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -540,7 +700,7 @@ window.BAI_GIANG = {
       meo: "Theo mục tiêu tích hợp AI (AI dùng dữ liệu đầu vào lực, khối lượng để dự đoán gia tốc, tương tự huấn luyện mô hình dự báo) và khung 3439 NLc, NLd của Phụ lục I/III. Mô hình A là giáo viên tự khớp đường thẳng qua gốc với 3 điểm (1; 1,99), (2; 4,03), (3; 5,67): hệ số = Σ(F·a)/ΣF² = 27,06/14 ≈ 1,93. Sai lệch mô hình B: (3,333… − 3,31)/3,31 ≈ 0,7 %. Có thể làm trực tiếp trong bảng tính bằng hàm SLOPE."
     },
 
-    /* ===== 17. Mặt phẳng nghiêng ===== */
+    /* ===== 18. Mặt phẳng nghiêng ===== */
     {
       phut: 6,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -548,7 +708,7 @@ window.BAI_GIANG = {
       khoi: [
         { p: { vi: "**Các bước:** ① chọn vật, vẽ các lực; ② chọn hệ trục (Ox theo chiều chuyển động); ③ viết F⃗_hl = m·a⃗ rồi chiếu lên các trục; ④ giải, kết hợp công thức chuyển động.", en: "**Steps:** ① choose the object and draw the forces; ② choose axes (Ox along the motion); ③ write net F⃗ = m·a⃗ and take components; ④ solve, using the motion formulas." } },
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b15-hop-luc-thung-hang.svg", w: 520, h: 430, alt: "Thùng hàng 50 kg chịu lực kéo 150 N, ma sát 50 N, trọng lực và phản lực 500 N",
+          [ { hinh: "vl10-bai15/hop-luc-thung-hang.svg", w: 520, h: 430, alt: "Thùng hàng 50 kg chịu lực kéo 150 N, ma sát 50 N, trọng lực và phản lực 500 N",
               chu: { vi: "Mặt ngang: a = (150 − 50) / 50 = 2 m/s².", en: "Horizontal: a = (150 − 50) / 50 = 2 m/s²." } } ],
           [ { hinh: "vl10-bai15/mat-phang-nghieng.svg", w: 800, h: 380, alt: "Vật 5 kg trên mặt phẳng nghiêng 30 độ, trọng lực phân tích thành P1 dọc mặt nghiêng và P2 vuông góc mặt nghiêng",
               chu: { vi: "Mặt nghiêng: P⃗ = P⃗₁ + P⃗₂.", en: "Incline: P⃗ = P⃗₁ + P⃗₂." } },
@@ -567,7 +727,7 @@ window.BAI_GIANG = {
       hoiGV: [["Does the mass matter for the acceleration on a smooth incline?", "Trên mặt nghiêng nhẵn, gia tốc có phụ thuộc khối lượng không?", "No: a = g sin α (không, a = g sin α)."]],
       lenh: [["Draw the forces before you calculate.", "Vẽ lực trước khi tính."]],
       tu: [["incline", "/ˈɪnklaɪn/", "mặt phẳng nghiêng"], ["component", "/kəmˈpəʊnənt/", "thành phần"], ["smooth", "/smuːð/", "nhẵn (không ma sát)"]],
-      meo: "Theo Phụ lục I (giải bài toán động lực học trên mặt phẳng ngang, mặt phẳng nghiêng). Bài mặt nghiêng là “BT3” trong PowerPoint Bài 16 của thầy (PowerPoint ghi 43,25 N; tính lại 50 · 0,8660 = 43,30 N). Hình thùng hàng dùng lại từ trang bài học. Thiếu giờ: giải mẫu bài mặt nghiêng, bài mặt ngang giao về nhà."
+      meo: "Theo Phụ lục I (giải bài toán động lực học trên mặt phẳng ngang, mặt phẳng nghiêng). Bài mặt nghiêng là “BT3” trong PowerPoint Bài 16 của thầy (PowerPoint ghi 43,25 N; tính lại 50 · 0,8660 = 43,30 N). Hình thùng hàng chép từ trang bài học về vl10-bai15/ và sửa nhãn F_ms bị chồng chữ (rà soát 13/12/2026). Thiếu giờ: giải mẫu bài mặt nghiêng, bài mặt ngang giao về nhà."
     },
 
     /* ---- Thêm: luyện tập ---- */
@@ -590,7 +750,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm. “Câu 2” trong PowerPoint của thầy (đáp án D: 10 m/s; a = 500 m/s²) – đã tính lại."
     },
 
-    /* ===== 19. Hộp quà bí mật ===== */
+    /* ===== 20. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -630,17 +790,21 @@ window.BAI_GIANG = {
       meo: "Hộp 1 và hộp 2 là “Câu 5”, “Câu 7” trong PowerPoint Bài 16 của thầy (phần ôn định luật 2). Các hộp khác tự soạn ôn ý chính. Đã tính lại: 4/0,8 = 5; 25 · 9,8 = 245; 20/10 = 2, 1 000 · 2 = 2 000."
     },
 
-    /* ===== 20. Vận dụng: máy bay ===== */
+    /* ===== 21. Vận dụng: máy bay ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
       tieu: { vi: "Vì sao máy bay càng nặng thì đường băng càng phải dài?", en: "Why do heavier planes need longer runways?" },
       khoi: [
-        { ds: [
-          { vi: "Để cất cánh, máy bay phải đạt vận tốc đủ lớn.", en: "To take off, a plane must reach a high enough speed." },
-          { vi: "a = F / m: khối lượng m lớn thì gia tốc a nhỏ (với cùng lực đẩy).", en: "a = F / m: a large mass m gives a small acceleration a (for the same thrust)." },
-          { vi: "v² − v₀² = 2as: muốn v đủ lớn mà a nhỏ thì quãng đường s phải lớn ⇒ đường băng dài.", en: "v² − v₀² = 2as: to reach a large v with a small a, the distance s must be large ⇒ a long runway." },
-          { vi: "Khi hạ cánh, đường băng dài giúp máy bay đủ quãng đường để phanh, giảm vận tốc an toàn.", en: "When landing, a long runway gives the plane enough distance to brake safely." }
+        { cot: [
+          [ { hinh: "vl10-bai15/duong-bang.svg", w: 800, h: 320, alt: "Hai máy bay cùng lực đẩy và vận tốc cất cánh: máy bay khối lượng 2m có gia tốc bằng một nửa nên cần quãng đường chạy đà 2s",
+              chu: { vi: "Khối lượng gấp đôi ⇒ gia tốc giảm một nửa ⇒ đường chạy đà dài gấp đôi.", en: "Twice the mass ⇒ half the acceleration ⇒ twice the take-off run." } } ],
+          [ { ds: [
+              { vi: "Để cất cánh, máy bay phải đạt vận tốc đủ lớn.", en: "To take off, a plane must reach a high enough speed." },
+              { vi: "a = F / m: khối lượng m lớn thì gia tốc a nhỏ (với cùng lực đẩy).", en: "a = F / m: a large mass m gives a small acceleration a (for the same thrust)." },
+              { vi: "v² − v₀² = 2as: muốn v đủ lớn mà a nhỏ thì quãng đường s phải lớn ⇒ đường băng dài.", en: "v² − v₀² = 2as: to reach a large v with a small a, the distance s must be large ⇒ a long runway." },
+              { vi: "Khi hạ cánh, đường băng dài giúp máy bay đủ quãng đường để phanh, giảm vận tốc an toàn.", en: "When landing, a long runway gives the plane enough distance to brake safely." }
+            ] } ]
         ] },
         { hoi: {
           cau: { vi: "Hai máy bay cùng lực đẩy, cùng vận tốc cất cánh. Máy bay A nặng gấp đôi máy bay B. Đường chạy đà của A so với B", en: "Two planes have the same thrust and the same take-off speed. Plane A has twice the mass of plane B. A's take-off run compared with B's is" },
@@ -656,10 +820,10 @@ window.BAI_GIANG = {
       hoiGV: [["Why do sports cars have powerful engines and light bodies?", "Vì sao xe đua có động cơ mạnh và thân xe nhẹ?", "Big F and small m give a big acceleration (F lớn, m nhỏ → a lớn)."]],
       lenh: [["Explain it to your partner in English.", "Giải thích cho bạn bên cạnh bằng tiếng Anh."]],
       tu: [["runway", "/ˈrʌnweɪ/", "đường băng"], ["take off", "/teɪk ɒf/", "cất cánh"], ["thrust", "/θrʌst/", "lực đẩy (động cơ)"]],
-      meo: "Theo PowerPoint của thầy, “Câu 4. Tại sao máy bay khối lượng càng lớn thì đường băng phải càng dài?” (lời giải dùng a = F/m và v² − v₀² = 2as). Câu trắc nghiệm tự soạn, mô hình đơn giản bỏ qua lực cản."
+      meo: "Theo PowerPoint của thầy, “Câu 4. Tại sao máy bay khối lượng càng lớn thì đường băng phải càng dài?” (lời giải dùng a = F/m và v² − v₀² = 2as). Câu trắc nghiệm tự soạn, mô hình đơn giản bỏ qua lực cản. Hình đường băng vẽ mới (rà soát 13/12/2026) theo s = v²/(2a)."
     },
 
-    /* ===== 21. Củng cố: ghép thẻ ===== */
+    /* ===== 22. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -722,7 +886,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Câu 2 dựa trên “Câu 6” (phương án C) trong PowerPoint Bài 16 của thầy."
     },
 
-    /* ===== 23. Tổng kết ===== */
+    /* ===== 24. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -737,7 +901,7 @@ window.BAI_GIANG = {
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
           { vi: "Làm sơ đồ tư duy hoặc bảng hệ thống “Trọng lượng P và khối lượng m” bằng PowerPoint/Canva (định nghĩa, đơn vị, dụng cụ đo, P = mg, ví dụ). **[3.1.NC1b]**", en: "Make a mind map or summary table “Weight P and mass m” in PowerPoint/Canva (definition, unit, measuring tool, P = mg, examples). **[3.1.NC1b]**" },
-          { vi: "Hoàn thành tệp bảng tính và đồ thị của nhóm; bài thùng hàng trên mặt ngang (slide 17) nếu chưa làm.", en: "Finish your group's spreadsheet and graphs; the crate problem on the horizontal surface (slide 17) if not done." },
+          { vi: "Hoàn thành tệp bảng tính và đồ thị của nhóm; bài thùng hàng trên mặt ngang (slide 18) nếu chưa làm.", en: "Finish your group's spreadsheet and graphs; the crate problem on the horizontal surface (slide 18) if not done." },
           { vi: "Ô tô 1 tấn đang chạy 72 km/h thì hãm phanh, đi thêm 500 m rồi dừng. Tính lực hãm. (Đáp số: a = −0,4 m/s²; F = −400 N, ngược chiều chuyển động)", en: "A 1-tonne car moving at 72 km/h brakes and stops after 500 m. Find the braking force. (Answer: a = −0.4 m/s²; F = −400 N, against the motion)" },
           { vi: "Đọc trước Bài 16. Định luật 3 Newton.", en: "Read Lesson 16. Newton's third law." }
         ] }

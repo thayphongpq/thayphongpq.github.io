@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="560" height="460" fill="#ffffff"/>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+  </defs>
+  <text x="280" y="30" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">Action and reaction in everyday life</text>
+  <line x1="280" y1="50" x2="280" y2="350" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <!-- a) Walking -->
+  <text x="140" y="68" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">a) Walking · Đi bộ</text>
+  <rect x="25" y="330" width="235" height="20" fill="#e2e8f0"/>
+  <line x1="25" y1="330" x2="260" y2="330" stroke="#334155" stroke-width="2"/>
+  <g stroke="#0f172a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <polyline points="142,252 125,292 110,330"/>
+    <polyline points="142,252 168,282 182,300"/>
+    <line x1="142" y1="252" x2="150" y2="196"/>
+    <polyline points="149,206 128,232 120,250"/>
+    <polyline points="149,206 170,228 182,240"/>
+  </g>
+  <circle cx="153" cy="178" r="15" fill="#0f172a"/>
+  <line x1="112" y1="320" x2="170" y2="320" stroke="#dc2626" stroke-width="4" marker-end="url(#r)"/>
+  <text x="176" y="326" font-size="19" font-weight="700" fill="#dc2626">F</text>
+  <line x1="110" y1="342" x2="52" y2="342" stroke="#2563eb" stroke-width="4" marker-end="url(#b)"/>
+  <text x="66" y="372" font-size="19" font-weight="700" fill="#2563eb">F′</text>
+  <!-- b) Rocket -->
+  <text x="420" y="68" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">b) Rocket · Tên lửa</text>
+  <path d="M400,260 L380,282 L400,276 Z" fill="#64748b"/>
+  <path d="M440,260 L460,282 L440,276 Z" fill="#64748b"/>
+  <rect x="400" y="140" width="40" height="125" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <path d="M400,140 L420,98 L440,140 Z" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+  <circle cx="420" cy="175" r="9" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+  <path d="M404,266 Q420,330 436,266 Z" fill="#fdba74"/>
+  <path d="M411,266 Q420,305 429,266 Z" fill="#facc15"/>
+  <line x1="480" y1="240" x2="480" y2="130" stroke="#dc2626" stroke-width="4" marker-end="url(#r)"/>
+  <text x="490" y="140" font-size="19" font-weight="700" fill="#dc2626">F</text>
+  <line x1="420" y1="282" x2="420" y2="345" stroke="#2563eb" stroke-width="4" marker-end="url(#b)"/>
+  <text x="430" y="342" font-size="19" font-weight="700" fill="#2563eb">F′</text>
+  <!-- legend -->
+  <text x="20" y="398" font-size="15" fill="#dc2626">F: ground pushes foot forwards</text>
+  <text x="20" y="416" font-size="13" fill="#475569">(đất đẩy chân về phía trước)</text>
+  <text x="20" y="436" font-size="15" fill="#2563eb">F′: foot pushes ground backwards</text>
+  <text x="20" y="454" font-size="13" fill="#475569">(chân đạp đất về phía sau)</text>
+  <text x="295" y="398" font-size="15" fill="#dc2626">F: gas pushes rocket up</text>
+  <text x="295" y="416" font-size="13" fill="#475569">(khí đẩy tên lửa lên)</text>
+  <text x="295" y="436" font-size="15" fill="#2563eb">F′: rocket pushes gas down</text>
+  <text x="295" y="454" font-size="13" fill="#475569">(tên lửa đẩy khí xuống)</text>
+</svg>

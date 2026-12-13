@@ -30,7 +30,7 @@
   <text x="14" y="156" font-size="18" fill="#14263a">W</text>
   <!-- lời giải -->
   <rect x="380" y="90" width="400" height="220" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/>
-  <text x="392" y="126" font-size="17" font-weight="700" fill="#14263a">v₁₃ = v₁₂ + v₂₃ (vectors), v₁₂ ⊥ v₂₃</text>
+  <text x="392" y="126" font-size="17" font-weight="700" fill="#14263a">v₁₃ = v₁₂ + v₂₃ (vectors at 90°)</text>
   <text x="400" y="166" font-size="20" fill="#14263a">v₁₃ = √(200² + 20²) ≈ 201 m/s</text>
   <text x="400" y="206" font-size="20" fill="#14263a">tan α = 20 / 200 = 0.1</text>
   <text x="400" y="246" font-size="20" font-weight="700" fill="#b45309">α ≈ 5.7° east of north</text>

@@ -15,9 +15,9 @@
 <text x="362" y="200" font-size="24" font-weight="bold" fill="#0b7a75">T₁</text>
 <line x1="540" y1="230" x2="690" y2="230" stroke="#1d4ed8" stroke-width="5" marker-end="url(#m1)"/>
 <text x="700" y="238" font-size="26" font-weight="bold" fill="#1d4ed8">F</text>
-<line x1="165" y1="266" x2="75" y2="266" stroke="#be123c" stroke-width="5" marker-end="url(#m4)"/>
+<line x1="165" y1="266" x2="105" y2="266" stroke="#be123c" stroke-width="5" marker-end="url(#m4)"/>
 <text x="40" y="320" font-size="22" font-weight="bold" fill="#be123c">Fms2</text>
-<line x1="480" y1="266" x2="400" y2="266" stroke="#be123c" stroke-width="5" marker-end="url(#m4)"/>
+<line x1="480" y1="266" x2="450" y2="266" stroke="#be123c" stroke-width="5" marker-end="url(#m4)"/>
 <text x="390" y="320" font-size="22" font-weight="bold" fill="#be123c">Fms1</text>
 <line x1="600" y1="110" x2="690" y2="110" stroke="#14263a" stroke-width="2.5" marker-end="url(#m5)"/>
 <text x="698" y="117" font-size="22" fill="#14263a">x</text>

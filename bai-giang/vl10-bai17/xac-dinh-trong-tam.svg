@@ -22,7 +22,7 @@
 <text x="386" y="136" font-size="18" fill="#14263a" text-anchor="middle" font-weight="700">C</text>
 <text x="410" y="369" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="700">D</text>
 <circle cx="400.0" cy="346.9" r="5" fill="#1d4ed8"/>
-<text x="660" y="66" font-size="17" fill="#14263a" text-anchor="middle" font-weight="700">Step 3: G = AB ∩ CD</text>
+<text x="660" y="66" font-size="17" fill="#14263a" text-anchor="middle" font-weight="700">Step 3: AB and CD cross at G</text>
 <text x="660" y="88" font-size="15" fill="#475569" text-anchor="middle">Bước 3: G là giao điểm</text>
 <polygon points="573.6,195.1 723.6,175.1 763.6,255.1 693.6,335.1 613.6,315.1 553.6,255.1" fill="#fde7c8" stroke="#b45309" stroke-width="3"/>
 <line x1="573.6" y1="195.1" x2="729.4" y2="294.1" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="7 5"/>

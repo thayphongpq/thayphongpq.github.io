@@ -19,11 +19,106 @@
      ảnh, tin trong PowerPoint nếu muốn.
    - Hình đồng hồ đa năng vẽ theo kiểu thông dụng (OFF, DCV, ACV, DCA, Ω; lỗ 10A, COM, VΩmA); PowerPoint mô tả đồng
      hồ ở Hình 2.6 SGK (“vặn núm sang phải đo dòng điện, sang trái đo hiệu điện thế”) – vị trí núm có thể khác.
-   - Ampe kế ở Phiếu 5: giới hạn đo 3 A theo PowerPoint (Hình 2.5 SGK). */
+   - Ampe kế ở Phiếu 5: giới hạn đo 3 A theo PowerPoint (Hình 2.5 SGK).
+   Rà soát 13/12/2026: nội dung, đáp án, IPA đúng – giữ nguyên; sửa slide 10 “găng tay cao su” → “găng tay bảo hộ (chịu nhiệt)”
+     (khớp phần en, đúng công dụng); hai hình chung ../bai/hinh/vl10-b02-bien-bao.svg, -ki-hieu-dien.svg chép về vl10-bai02/
+     và sửa (nhãn song ngữ, biển cấm vẽ rõ ngọn lửa – bản cũ trông như giọt nước, kí hiệu DC theo chuẩn); thêm 2 hình tự vẽ:
+     vl10-bai02/den-con.svg (slide 6) và vl10-bai02/chap-mach.svg (slide 10); thêm slide 11 (them) "Thí nghiệm": mô phỏng PhET
+     Circuit Construction Kit: DC (chập mạch, cầu chì) + video DigiKey dùng đồng hồ đa năng (YouTube vL2HUHuBrs0, đã kiểm tra
+     oEmbed); các slide sau lùi 1 số (sửa meo slide 1, 3); thêm khbd (7 hoạt động). Thầy cần xem lại: video DigiKey dùng
+     đồng hồ kiểu Mĩ, vị trí núm/lỗ cắm có thể khác đồng hồ của trường; vị trí cầu chì (fuse) trong màn hình Lab của PhET. */
 window.BAI_GIANG = {
   ma: "vl10-bai02",
   tomTat: "../#/bai/bai-2-cac-quy-tac-an-toan-trong-phong-thuc-hanh-vat-li",
   tieuDe: { vi: "Bài 2. Các quy tắc an toàn trong phòng thực hành Vật lí", en: "Lesson 2. Safety rules in the physics laboratory" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai02.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "1 tiết (45 phút) · tuần 2 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
+        { vi: "Phiếu học tập số 1–7 (theo PowerPoint của thầy); hình 2.1–2.7 SGK chiếu từ PowerPoint; ảnh tin tai nạn (khởi động).", en: "Worksheets 1–7; textbook Figures 2.1–2.7; news photos of lab accidents for the warm-up." },
+        { vi: "Thiết bị thật để học sinh quan sát (không cắm điện): máy biến áp nguồn, ampe kế (giới hạn đo 3 A), đồng hồ đo điện đa năng, nhiệt kế, đèn cồn có nắp, thấu kính, kính bảo hộ, găng tay.", en: "Real equipment to look at (not plugged in): a power supply, an ammeter (3 A range), a multimeter, a thermometer, a spirit lamp with its cap, a lens, safety goggles, gloves." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi; đọc trước Bài 2.", en: "Physics 10 textbook, notebook; read Lesson 2 before class." },
+        { vi: "Nhóm 4 bạn: bút dạ, giấy A0 hoặc bảng nhóm để làm phiếu học tập.", en: "Groups of four: marker pens and a large sheet or group board for the worksheets." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Tạo tình huống: tai nạn trong phòng thí nghiệm; kể tên thiết bị thí nghiệm theo nhóm (điện, quang, nhiệt – thuỷ tinh).", en: "Start from real lab accidents; name lab equipment by type (electrical, optical, heating and glass)." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; tin học sinh bị bỏng khi làm thí nghiệm; bảng nhóm thiết bị.", en: "Objectives, digital skills and AI; news of students burnt in experiments; the equipment table." },
+        sanPham: { vi: "Danh sách 3 thiết bị của mỗi cặp; các nguyên nhân gây bỏng học sinh nêu được.", en: "Each pair's list of three pieces of equipment; causes of burns." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu bài, mục tiêu (slide 1–3, 3 phút); chiếu tin tai nạn, hỏi “Vì sao có học sinh bị bỏng?” và giao cặp đôi viết 3 thiết bị thí nghiệm trong 1 phút (slide 4).",
+          thucHien: "Học sinh thảo luận cặp, viết tên thiết bị (khuyến khích tiếng Anh: power supply, spirit lamp…).",
+          baoCao: "2–3 cặp đọc danh sách; GV ghi lên bảng theo 3 nhóm thiết bị.",
+          ketLuan: "GV chốt: phần lớn tai nạn do không tuân thủ quy tắc; vào bài: cần biết dùng thiết bị an toàn."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: An toàn khi sử dụng thiết bị thí nghiệm (Phiếu 1–3)", en: "Using lab equipment safely (Worksheets 1–3)" }, slide: [5, 7], tiet: 1,
+        mucTieu: { vi: "Nắm quy tắc an toàn khi dùng thiết bị điện, nhiệt, thuỷ tinh và quang học; đọc kí hiệu, nhãn thông số.", en: "Know the safety rules for electrical, heating, glass and optical equipment; read symbols and labels." },
+        noiDung: { vi: "Máy biến áp – bộ chuyển đổi điện áp (220 V → 110 V); nhiệt kế, bình chịu nhiệt, đèn cồn (hình dùng đèn cồn đúng – sai); màn ảnh, gương, đèn chiếu, thấu kính.", en: "Transformer and voltage converter (220 V → 110 V); thermometer, flask, spirit lamp (right and wrong use); screen, mirror, lamp, lens." },
+        sanPham: { vi: "Phiếu học tập 1, 2, 3 hoàn chỉnh của các nhóm; đáp án “đậy nắp” cho câu hỏi tắt đèn cồn.", en: "Completed Worksheets 1–3; the answer “put the cap on”." },
+        toChuc: {
+          chuyenGiao: "GV chia 6 nhóm: nhóm 1–2 Phiếu 1 (thiết bị điện), nhóm 3–4 Phiếu 2 (nhiệt, thuỷ tinh), nhóm 5–6 Phiếu 3 (quang); phát thiết bị thật cho nhóm quan sát; thời gian 4 phút.",
+          thucHien: "Nhóm quan sát thiết bị, đọc nhãn (input/output), thảo luận, ghi vào phiếu; GV đi các nhóm, hỏi bằng câu tiếng Anh ngắn.",
+          baoCao: "Mỗi phiếu một nhóm trình bày 1 phút (slide 5–7), nhóm cùng phiếu bổ sung; cả lớp chọn đáp án câu hỏi đèn cồn.",
+          ketLuan: "GV chốt theo khung Ghi nhớ slide 7: thiết bị điện – đọc kí hiệu, nhãn; nhiệt, thuỷ tinh – cháy nổ, nứt vỡ; quang – mốc, xước, bụi."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Nguy cơ mất an toàn (Phiếu 4–7) và thí nghiệm ảo chập mạch", en: "Dangers in the lab (Worksheets 4–7) and a virtual short-circuit experiment" }, slide: [8, 11], tiet: 1,
+        mucTieu: { vi: "Hiểu các nguy cơ gây nguy hiểm cho người dùng, nguy cơ hỏng thiết bị đo điện, nguy cơ cháy nổ; thấy hậu quả chập mạch và tác dụng của cầu chì.", en: "Understand dangers to users, damage to meters and fire risks; see what a short circuit does and how a fuse helps." },
+        noiDung: { vi: "Thao tác sai (Hình 2.4); giới hạn đo ampe kế 3 A, đồng hồ đa năng (chọn đại lượng, thang đo, lỗ cắm); kẹp điện chạm nhau, chất dễ cháy, tay ướt; hình chập mạch; mô phỏng PhET chập mạch – cầu chì; video dùng đồng hồ đa năng.", en: "Wrong actions (Figure 2.4); a 3 A ammeter, the multimeter; touching clips, flammable things, wet hands; the short-circuit diagram; the PhET simulation; the multimeter video." },
+        sanPham: { vi: "Bảng thao tác sai – nguy cơ; đáp án “thang đo lớn nhất”; 4 điểm không an toàn trong hình; dự đoán và kết quả mô phỏng (đèn tắt, ngọn lửa, cầu chì đứt).", en: "The wrong action–danger table; the answer “the largest range”; four unsafe things; predictions and simulation results." },
+        toChuc: {
+          chuyenGiao: "GV chiếu Hình 2.4, giao cặp đôi nêu nguy cơ từng thao tác (slide 8); cho học sinh cầm ampe kế, đồng hồ đa năng và hỏi chọn thang đo (slide 9); giao nhóm tìm 4 điểm không an toàn trong 1 phút (slide 10); slide 11 (nếu có mạng, còn giờ): yêu cầu dự đoán trước khi chập mạch trên mô phỏng.",
+          thucHien: "Học sinh quan sát, thảo luận cặp/nhóm; vặn núm đồng hồ (để OFF, không cắm điện); ghi dự đoán; quan sát mô phỏng và video.",
+          baoCao: "Học sinh nói nguy cơ bằng câu ngắn (“electric shock”, “short circuit”); nhóm chỉ các điểm không an toàn trên hình; lớp so sánh dự đoán với mô phỏng.",
+          ketLuan: "GV chốt: chọn đúng thang đo, chưa biết giá trị thì chọn thang lớn nhất; que đen cắm COM; tắt nguồn trước khi lắp, tháo mạch; chập mạch gây dòng điện rất lớn → cháy nổ; không bao giờ thử chập mạch với thiết bị thật."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Quy tắc an toàn, biển cảnh báo và thiết bị bảo hộ", en: "Lab safety rules, warning signs and protective equipment" }, slide: [12, 13], tiet: 1,
+        mucTieu: { vi: "Nắm hệ thống quy tắc an toàn chung trong phòng thực hành; hiểu ý nghĩa biển cảnh báo, kí hiệu; dùng đúng thiết bị bảo hộ; biết xử lí khi có người bị điện giật.", en: "Know the general lab rules; understand signs and symbols; use protective equipment; know what to do in an electric-shock accident." },
+        noiDung: { vi: "10 quy tắc an toàn; xử lí điện giật; 4 loại biển báo (cấm, cảnh báo, bắt buộc, chỉ dẫn), kí hiệu DC, AC, cực dương, cực âm, nối đất, điện áp cao; kính, áo, găng tay bảo hộ.", en: "Ten rules; electric-shock first steps; four kinds of sign; DC, AC, +, −, earth, high voltage; goggles, lab coat, gloves." },
+        sanPham: { vi: "Học sinh đọc được 10 quy tắc; nói đúng ý nghĩa biển báo bằng tiếng Anh; bảng ý nghĩa biển – công dụng thiết bị bảo hộ.", en: "Students read the ten rules; say the meaning of each sign in English; the sign–equipment table." },
+        toChuc: {
+          chuyenGiao: "GV mời mỗi học sinh đọc một quy tắc (slide 12); hỏi tình huống bạn bị điện giật; chiếu biển báo, kí hiệu (slide 13), giao nhóm nêu ý nghĩa từng biển và công dụng thiết bị bảo hộ.",
+          thucHien: "Học sinh đọc to quy tắc tiếng Anh – tiếng Việt; nhóm thảo luận 2 phút về biển báo; chỉ vào hình và nói nghĩa.",
+          baoCao: "Học sinh trả lời “Danger – high voltage”, “Direct current”…; nhóm khác nhận xét.",
+          ketLuan: "GV chốt màu – hình dạng biển: đỏ tròn cấm, vàng tam giác cảnh báo, xanh lam tròn bắt buộc, xanh lá chỉ dẫn; khi có người bị điện giật: ngắt nguồn trước, không dùng tay không kéo."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: an toàn với thiết bị số, dữ liệu và hệ thống tự động", en: "Digital skills and AI: digital devices, data and automatic systems" }, slide: [14, 14], tiet: 1,
+        mucTieu: { vi: "Bảo vệ thiết bị số, dữ liệu (4.1.NC1a); bảo vệ sức khoẻ khi dùng công nghệ số (4.3.NC1a); ứng xử đúng mực trên mạng (2.5.NC1a); nhận ra vi phạm an toàn/đạo đức và trách nhiệm của con người khi vận hành hệ thống tự động, AI (NLb, NLa).", en: "Protect devices and data; protect health; behave well online; spot unsafe or unethical AI use and people's responsibility (NLb, NLa)." },
+        noiDung: { vi: "Bảng 4 nội dung (thiết bị – dữ liệu, sức khoẻ, ứng xử trên mạng, hệ thống tự động – AI); tình huống máy đo có AI báo “an toàn” nhưng có mùi khét.", en: "The four-row table; the situation: an AI meter says “safe” but there is a burning smell." },
+        sanPham: { vi: "Đáp án “ngắt nguồn và báo giáo viên”; câu trả lời về sao lưu dữ liệu và đăng video tai nạn của bạn.", en: "The answer “switch off and tell the teacher”; answers about backing up data and posting accident videos." },
+        toChuc: {
+          chuyenGiao: "GV chiếu bảng (slide 14), giao nhóm đọc 1 phút và chọn đáp án tình huống AI.",
+          thucHien: "Nhóm thảo luận, bấm chọn đáp án; trả lời 2 câu hỏi về dữ liệu và quyền riêng tư.",
+          baoCao: "Đại diện nhóm giải thích lựa chọn.",
+          ketLuan: "GV chốt: máy có thể sai, con người luôn giám sát và chịu trách nhiệm; không đăng hình ảnh của bạn khi chưa được đồng ý. Thiếu giờ: giao đọc bảng ở nhà."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [15, 15], tiet: 1,
+        mucTieu: { vi: "Vận dụng quy tắc an toàn xử lí tình huống giả định; luyện nói tiếng Anh.", en: "Use the safety rules in imaginary situations; practise speaking English." },
+        noiDung: { vi: "Trò chơi hộp quà 8 hộp: biển báo, đèn cồn, ampe kế, dây hở, sạc điện thoại, câu tiếng Anh.", en: "The 8-box game: signs, spirit lamp, ammeter, bare wire, charging a phone, an English sentence." },
+        sanPham: { vi: "Câu trả lời của các đội, bảng điểm.", en: "Team answers and scores." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi theo 4 đội, mỗi hộp 20 giây; tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+          thucHien: "Các đội chọn hộp, thảo luận, trả lời.",
+          baoCao: "Đội trả lời, GV bấm đáp án; đội khác bổ sung.",
+          ketLuan: "GV nhấn mạnh cách xử lí đúng: không dùng thiết bị hỏng, báo ngay giáo viên, trung thực báo cáo sự cố."
+        } },
+      { ten: { vi: "Vận dụng (giao về nhà), tổng kết và củng cố", en: "Application (homework), summary and review" }, slide: [16, 18], tiet: 1,
+        mucTieu: { vi: "Hệ thống kiến thức; vận dụng thiết kế bảng quy tắc an toàn song ngữ; củng cố thuật ngữ.", en: "Sum up; design a bilingual safety poster; review the vocabulary." },
+        noiDung: { vi: "Phần Ghi nhớ; nhiệm vụ nhóm: áp phích quy tắc an toàn phòng thí nghiệm Vật lí (song ngữ, có biển báo), chia sẻ trong nhóm lớp trực tuyến; đọc trước Bài 3; trò ghép thẻ (phần thêm).", en: "The summary; group poster of lab safety rules (bilingual, with signs), shared in the class online group; read Lesson 3; matching cards (optional)." },
+        sanPham: { vi: "Áp phích của nhóm (nộp buổi sau); kết quả ghép thẻ.", en: "Each group's poster (due next lesson); matching results." },
+        toChuc: {
+          chuyenGiao: "GV chiếu tổng kết, giao áp phích nhóm và lưu ý ứng xử khi chia sẻ trên mạng (slide 16); nếu còn giờ tổ chức ghép thẻ (slide 17), hoặc dùng đầu tiết sau.",
+          thucHien: "Học sinh ghi nhiệm vụ, phân công trong nhóm; làm áp phích bằng phần mềm thiết kế hoặc giấy A3 ở nhà.",
+          baoCao: "Nhóm nộp, chia sẻ áp phích; góp ý lịch sự cho nhóm khác.",
+          ketLuan: "GV tổng kết “An toàn là trên hết”, nhắc mang máy tính cầm tay cho Bài 3; chào lớp (slide 18)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -41,7 +136,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 2, please.", "Các em mở sách đến Bài 2."]],
       tu: [["safety", "/ˈseɪfti/", "an toàn"], ["laboratory (lab)", "/ləˈbɒrətri/", "phòng thí nghiệm, phòng thực hành"], ["rule", "/ruːl/", "quy tắc"]],
-      meo: "Bài 1 tiết (Phụ lục III: tuần 2). Tiến trình: khởi động (2–3 phút) → I. An toàn khi sử dụng thiết bị (Phiếu 1–3) → II. Nguy cơ mất an toàn (Phiếu 4–7) → III. Quy tắc an toàn, biển báo, bảo hộ → năng lực số/AI → luyện tập → tổng kết (slide 1–15; slide 16 là phần thêm). Nếu thiếu giờ: Phiếu 2, 3 cho nhóm trình bày nhanh 1 phút/nhóm; slide 13 giao đọc ở nhà. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 1 tiết (Phụ lục III: tuần 2). Tiến trình: khởi động (2–3 phút) → I. An toàn khi sử dụng thiết bị (Phiếu 1–3) → II. Nguy cơ mất an toàn (Phiếu 4–7) → III. Quy tắc an toàn, biển báo, bảo hộ → năng lực số/AI → luyện tập → tổng kết (slide 1–16; slide 11 – thí nghiệm ảo – và slide 17 là phần thêm). Nếu thiếu giờ: Phiếu 2, 3 cho nhóm trình bày nhanh 1 phút/nhóm; slide 14 giao đọc ở nhà; slide 11 chỉ làm phần chập mạch. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -92,7 +187,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Name a digital device you might use in a physics lab.", "Kể tên một thiết bị số em có thể dùng trong phòng thực hành vật lí.", "A sensor, a digital timer, a laptop, a phone camera… (cảm biến, đồng hồ hiện số, máy tính…)."]],
       tu: [["data logger", "/ˈdeɪtə ˈlɒɡə(r)/", "bộ thu thập dữ liệu"], ["security", "/sɪˈkjʊərəti/", "bảo mật"], ["ethics", "/ˈeθɪks/", "đạo đức"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLb, NLa). Thực hiện ở slide 13 (thiết bị số, AI trong phòng thí nghiệm) và nhiệm vụ về nhà (slide 15)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLb, NLa). Thực hiện ở slide 14 (thiết bị số, AI trong phòng thí nghiệm) và nhiệm vụ về nhà (slide 16)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -178,6 +273,8 @@ window.BAI_GIANG = {
             [{ vi: "Đèn cồn", en: "Spirit lamp" }, { vi: "Bầu thuỷ tinh đựng cồn, bấc sợi bông, nắp chụp", en: "Glass bottle of alcohol, cotton wick, cap" }, { vi: "Không kéo bấc quá dài; **không thổi tắt** (lửa bùng to hơn) – **đậy nắp** để tắt", en: "Don't pull the wick too long; **never blow it out** (the flame can flare up) – **put the cap on** to put it out" }]
           ]
         } },
+        { hinh: "vl10-bai02/den-con.svg", w: 800, h: 420, alt: "Dùng đèn cồn: đúng – đậy nắp để tắt; sai – thổi tắt; sai – châm đèn từ đèn khác",
+          chu: { vi: "Đậy nắp để tắt đèn; không thổi tắt; không châm đèn cồn từ một đèn cồn khác.", en: "Put the cap on to put it out; never blow it out; never light a spirit lamp from another one." } },
         { hoi: {
           cau: { vi: "Cách tắt đèn cồn an toàn là", en: "The safe way to put out a spirit lamp is to" },
           chon: [{ vi: "Đậy nắp đèn", en: "Put the cap on" }, { vi: "Thổi mạnh", en: "Blow on it hard" }, { vi: "Đổ nước vào", en: "Pour water on it" }],
@@ -299,9 +396,11 @@ window.BAI_GIANG = {
           [ { ds: [
               { vi: "Để các kẹp điện gần nhau → **chập điện**.", en: "Crocodile clips touching each other → **short circuit**." },
               { vi: "Để chất dễ cháy gần mạch điện → tia lửa điện bén vào gây **cháy nổ**.", en: "Flammable materials near a circuit → sparks can start a **fire**." },
-              { vi: "Không đeo găng tay cao su khi làm thí nghiệm nhiệt độ cao → **bỏng**.", en: "No protective gloves in high-temperature experiments → **burns**." }
+              { vi: "Không đeo găng tay bảo hộ (chịu nhiệt) khi làm thí nghiệm nhiệt độ cao → **bỏng**.", en: "No heat-resistant gloves in high-temperature experiments → **burns**." }
             ] },
-            { ghiNho: [{ vi: "Tuân thủ quy tắc phòng cháy chữa cháy và an toàn khi dùng hoá chất, chất dễ cháy nổ.", en: "Follow the fire safety rules and the rules for chemicals and flammable materials." }] } ],
+            { ghiNho: [{ vi: "Tuân thủ quy tắc phòng cháy chữa cháy và an toàn khi dùng hoá chất, chất dễ cháy nổ.", en: "Follow the fire safety rules and the rules for chemicals and flammable materials." }] },
+            { hinh: "vl10-bai02/chap-mach.svg", w: 800, h: 420, alt: "So sánh mạch bình thường (bóng đèn sáng) và mạch bị chập (dây nối tắt hai đầu bóng đèn, dòng điện rất lớn, dây nóng, gây cháy)",
+              chu: { vi: "Chập mạch: dòng điện đi qua dây nối tắt, rất lớn → dây nóng, có thể gây cháy.", en: "Short circuit: the current takes the short wire, becomes very large → the wires get hot and can start a fire." } } ],
           [ { p: { vi: "**Thảo luận nhóm:** Chỉ ra những điểm không an toàn trong hình phòng thí nghiệm (PowerPoint):", en: "**Group discussion:** Find the unsafe actions in the laboratory picture (in the slides):" } },
             { ds: [
               { vi: "Người phụ nữ cầm dây điện sai cách → dễ bị giật khi dây hở.", en: "The woman holds the cable the wrong way → shock if the cable is bare." },
@@ -321,7 +420,63 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, Phiếu học tập 7 (Hình 2.7 SGK), “3. Nguy cơ cháy nổ trong phòng thực hành” và slide “Thảo luận nhóm: chỉ ra những điểm không an toàn…” (4 ý). Chiếu hình từ PowerPoint của thầy."
     },
 
-    /* ===== 11. III. Quy tắc an toàn ===== */
+    /* ===== 11. Thí nghiệm ảo: chập mạch, cầu chì; video dùng đồng hồ đa năng ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Thí nghiệm an toàn trên máy: chập mạch và cách dùng đồng hồ đo điện", en: "Safe experiments on screen: a short circuit and using a multimeter" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Bộ lắp mạch điện một chiều (PhET): chập mạch và cầu chì", en: "Circuit Construction Kit: DC (PhET): short circuit and fuse" },
+              url: "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Circuit Construction Kit: DC”; hướng dẫn giáo viên của PhET ghi hình ngọn lửa báo chập mạch hoặc dòng điện rất lớn (trên 15 A)",
+              ds: [
+                { vi: "Lắp mạch: pin – dây – bóng đèn – công tắc; đóng công tắc, đèn sáng bình thường.", en: "Build a circuit: battery – wires – bulb – switch. Close the switch: the bulb lights normally." },
+                { vi: "Dự đoán: nối một dây trực tiếp hai cực của pin thì sao? Thử trên máy (không thử với mạch thật!).", en: "Predict: what happens if one wire joins the two ends of the battery? Try it on screen (never with a real circuit!)." },
+                { vi: "Quan sát: đèn tắt, xuất hiện ngọn lửa → dòng điện rất lớn, nguy cơ cháy.", en: "Observe: the bulb goes out and a fire appears → a very large current, a fire risk." },
+                { vi: "Màn hình Lab: mắc thêm cầu chì (fuse) nối tiếp, chập mạch lại → cầu chì đứt, ngắt dòng điện.", en: "On the Lab screen, add a fuse in series and short the circuit again → the fuse blows and stops the current." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Cách đo hiệu điện thế, cường độ dòng điện bằng đồng hồ đa năng (DigiKey)", en: "How to measure voltage and current with a digital multimeter (DigiKey)" },
+              yt: "vL2HUHuBrs0",
+              nguon: "YouTube – kênh DigiKey (Another Teaching Moment), miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “How to Measure Voltage, Current, and More with a Digital Multimeter (DMM) - Another Teaching Moment”, tác giả DigiKey",
+              ds: [
+                { vi: "Trước khi xem: đo hiệu điện thế thì vặn núm sang đâu, cắm que đỏ vào lỗ nào?", en: "Before watching: to measure voltage, where do you turn the knob and which socket takes the red probe?" },
+                { vi: "Quan sát: đo dòng điện phải chuyển que đỏ sang lỗ đo dòng (A) và mắc đồng hồ nối tiếp; đối chiếu Phiếu 6 và hình đồng hồ ở slide 9.", en: "Watch: to measure current, the red probe moves to the current (A) socket and the meter goes in series; compare with Worksheet 6 and the meter on slide 9." }
+              ],
+              ghi: { vi: "Video tiếng Anh, bật phụ đề; dừng lại ở mỗi lần đổi núm và đổi lỗ cắm để hỏi học sinh.", en: "The video is in English; turn on subtitles. Pause each time the knob or the socket changes and ask the class." }
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["We must never make a short circuit with real equipment. So we try it on the computer.", "Không bao giờ được làm chập mạch với thiết bị thật. Vì vậy ta thử trên máy tính."],
+        ["Join the two ends of the battery with one wire. What happens to the bulb?", "Nối hai cực của pin bằng một dây. Bóng đèn thế nào?"],
+        ["The current becomes very large, so the wire gets hot and catches fire.", "Dòng điện trở nên rất lớn nên dây nóng lên và bốc cháy."],
+        ["A fuse protects the circuit. It melts and stops the current.", "Cầu chì bảo vệ mạch điện. Nó nóng chảy và ngắt dòng điện."]
+      ],
+      hoiGV: [
+        ["Why does the bulb go out in a short circuit?", "Vì sao bóng đèn tắt khi chập mạch?", "The current goes through the short wire, not through the bulb (dòng điện đi qua dây nối tắt, không qua bóng đèn)."],
+        ["What does a fuse do?", "Cầu chì có tác dụng gì?", "It melts and breaks the circuit when the current is too large (nóng chảy, ngắt mạch khi dòng điện quá lớn)."],
+        ["Which socket does the black probe always go into?", "Que đo màu đen luôn cắm vào lỗ nào?", "The COM socket (lỗ COM)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Never try this with real equipment.", "Không bao giờ thử điều này với thiết bị thật."]
+      ],
+      tu: [["fuse", "/fjuːz/", "cầu chì"], ["in series", "/ɪn ˈsɪəriːz/", "mắc nối tiếp"], ["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["socket", "/ˈsɒkɪt/", "lỗ cắm, ổ cắm"]],
+      meo: "Slide thêm (rà soát 13/12/2026). Bài an toàn không có thí nghiệm trong SGK; dùng mô phỏng để thấy hậu quả chập mạch mà không gây nguy hiểm (Phiếu 7), và video để minh hoạ Phiếu 5, 6 (chọn đại lượng, thang đo, lỗ cắm). Cần mạng: mô phỏng PhET mở trên slide hoặc tab mới; video bấm “▶ Mở ngay trên slide”. Không có mạng: dùng hình chập mạch ở slide 10 và đồng hồ đa năng thật của phòng thực hành (để ở chế độ OFF, học sinh chỉ vặn núm, cắm que). Thiếu giờ: chỉ làm bước 2–3 của mô phỏng.",
+      them: true
+    },
+
+    /* ===== 12. III. Quy tắc an toàn ===== */
     {
       phut: 4,
       hd: { vi: "III. Quy tắc an toàn trong phòng thực hành", en: "III. Safety rules in the laboratory" },
@@ -355,16 +510,16 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “III – Nêu các quy tắc an toàn trong phòng thực hành” (10 quy tắc, giữ nguyên ý). Ghi nhớ về xử lí điện giật lấy theo trang bài học."
     },
 
-    /* ===== 12. Biển báo, kí hiệu, thiết bị bảo hộ ===== */
+    /* ===== 13. Biển báo, kí hiệu, thiết bị bảo hộ ===== */
     {
       phut: 4,
       hd: { vi: "III. Quy tắc an toàn trong phòng thực hành", en: "III. Safety rules in the laboratory" },
       tieu: { vi: "Biển cảnh báo, kí hiệu và thiết bị bảo hộ", en: "Warning signs, symbols and protective equipment" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b02-bien-bao.svg", w: 520, h: 600, alt: "Bốn loại biển báo: cấm, cảnh báo, bắt buộc, chỉ dẫn",
+          [ { hinh: "vl10-bai02/bien-bao.svg", w: 520, h: 620, alt: "Bốn loại biển báo: cấm, cảnh báo, bắt buộc, chỉ dẫn",
               chu: { vi: "Biển cấm – cảnh báo – bắt buộc – chỉ dẫn.", en: "Prohibition – warning – mandatory – safe condition signs." } } ],
-          [ { hinh: "../bai/hinh/vl10-b02-ki-hieu-dien.svg", w: 520, h: 520, alt: "Kí hiệu trên thiết bị điện: cực dương, cực âm, DC, AC, nối đất, điện áp cao",
+          [ { hinh: "vl10-bai02/ki-hieu-dien.svg", w: 520, h: 520, alt: "Kí hiệu trên thiết bị điện: cực dương, cực âm, DC, AC, nối đất, điện áp cao",
               chu: { vi: "Kí hiệu trên thiết bị điện.", en: "Symbols on electrical equipment." } } ],
           [ { bang: {
               dau: [{ vi: "Biển / thiết bị", en: "Sign / equipment" }, { vi: "Ý nghĩa, công dụng", en: "Meaning, use" }],
@@ -389,10 +544,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Point to the sign and say its meaning in English.", "Chỉ vào biển và nói ý nghĩa bằng tiếng Anh."]],
       tu: [["warning sign", "/ˈwɔːnɪŋ saɪn/", "biển cảnh báo"], ["prohibition sign", "/ˌprəʊɪˈbɪʃn saɪn/", "biển cấm"], ["radioactive", "/ˌreɪdiəʊˈæktɪv/", "phóng xạ"], ["emergency exit", "/ɪˈmɜːdʒənsi ˈeksɪt/", "lối thoát hiểm"]],
-      meo: "Theo PowerPoint của thầy, slide “Thảo luận nhóm: Nêu ý nghĩa của mỗi biển cảnh báo và công dụng của mỗi trang thiết bị bảo hộ” (phóng xạ, dễ cháy, điện áp cao, chất độc, kính bảo hộ, áo bảo hộ, găng tay, chất độc môi trường, lối thoát hiểm, chất ăn mòn). Hai hình dùng lại từ trang bài học; chiếu biển báo thật trong PowerPoint của thầy."
+      meo: "Theo PowerPoint của thầy, slide “Thảo luận nhóm: Nêu ý nghĩa của mỗi biển cảnh báo và công dụng của mỗi trang thiết bị bảo hộ” (phóng xạ, dễ cháy, điện áp cao, chất độc, kính bảo hộ, áo bảo hộ, găng tay, chất độc môi trường, lối thoát hiểm, chất ăn mòn). Hai hình chép từ trang bài học về vl10-bai02/ và sửa khi rà soát 13/12/2026 (nhãn song ngữ; biển cấm vẽ rõ ngọn lửa; kí hiệu DC theo chuẩn: nét liền trên nét đứt); chiếu biển báo thật trong PowerPoint của thầy."
     },
 
-    /* ===== 13. Năng lực số và AI: thiết bị số, hệ thống tự động ===== */
+    /* ===== 14. Năng lực số và AI: thiết bị số, hệ thống tự động ===== */
     {
       phut: 3,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
@@ -431,7 +586,7 @@ window.BAI_GIANG = {
       meo: "Theo năng lực số 4.1.NC1a, 4.3.NC1a, 2.5.NC1a, mục tiêu tích hợp AI (đạo đức, an toàn khi dùng thiết bị đo thông minh có AI, bảo vệ dữ liệu) và khung 3439 NLb, NLa (Phụ lục I/III). Tình huống “AI báo an toàn” là tình huống giả định do người soạn – không cần mạng. Nếu thiếu giờ: giao học sinh đọc bảng ở nhà, làm câu hỏi trắc nghiệm trên lớp."
     },
 
-    /* ===== 14. Hộp quà bí mật ===== */
+    /* ===== 15. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -471,7 +626,7 @@ window.BAI_GIANG = {
       meo: "Hộp 1, 2, 7 lấy theo phần ôn Bài 2 ở đầu PowerPoint Bài 3 của thầy (Câu 1; Câu 2 biển báo; Câu 3 “tránh sử dụng các thiết bị điện khi đang sạc”). Các hộp khác ôn Phiếu 2, 5 và tình huống dây hở (trang bài học). Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
     },
 
-    /* ===== 15. Tổng kết và nhiệm vụ về nhà ===== */
+    /* ===== 16. Tổng kết và nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },

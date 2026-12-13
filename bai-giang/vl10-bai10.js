@@ -8,19 +8,117 @@
      năng lực số 4.1.NC1a, 1.3.NC1a, 5.3.NC1a; mục tiêu tích hợp AI (mô hình lí thuyết và thực tế có lực cản);
      khung 3439 NLc, NLb.
    - Trang bài học bai/vl10-b10-roi-tu-do.json (tên tiếng Anh của bài, thuật ngữ, ví dụ ảnh hoạt nghiệm).
-   Hình: dùng lại ../bai/hinh/vl10-b10-ong-newton.svg, ../bai/hinh/vl10-b10-hoat-nghiem.svg;
-   hình mới tự vẽ trong thư mục vl10-bai10/: bo-do-g.svg (sơ đồ bộ đo g), roi-co-can.svg (đồ thị mô hình) – sơ đồ minh hoạ.
+   Hình (thư mục vl10-bai10/): ong-newton.svg, hoat-nghiem.svg (bản song ngữ chép từ ../bai/hinh/vl10-b10-*.svg),
+   bo-do-g.svg (sơ đồ bộ đo g), roi-co-can.svg (đồ thị mô hình) – sơ đồ minh hoạ.
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
    Thầy/cô nên kiểm tra lại:
    - Toàn bộ tiến trình (chưa đối chiếu PowerPoint). Khởi động dùng ô chữ GRAVITY ôn Bài 8–9 do người soạn đặt.
-   - Bảng số liệu đo g (slide 10) và mô hình lực cản (slide 11, hệ số cản k = 0,1 m⁻¹) là SỐ LIỆU MINH HOẠ.
-   - Giá trị g ở xích đạo ≈ 9,78 m/s², ở hai cực ≈ 9,83 m/s² là giá trị phổ biến; nếu SGK in bảng khác, dùng số liệu SGK. */
+   - Bảng số liệu slide 11 lấy theo Bảng 10.1 SGK (t = 0,1 … 0,5 s; s = 0,049 … 1,227 m – đối chiếu lời giải SGK trên loigiaihay.com);
+     mô hình lực cản (slide 12, hệ số cản k = 0,1 m⁻¹) là MÔ HÌNH MINH HOẠ.
+   - Giá trị g ở xích đạo ≈ 9,78 m/s², ở hai cực ≈ 9,83 m/s² là giá trị phổ biến; nếu SGK in bảng khác, dùng số liệu SGK.
+   Rà soát 13/12/2026: rà lại vật lí, tiếng Anh, IPA, đáp số (đúng); mục tiêu bổ sung 2 ý năng lực còn thiếu so với Phụ lục I;
+     slide 11 thay số liệu minh hoạ bằng Bảng 10.1 SGK (g ≈ 9,82 ± 0,01 m/s², kèm cột Δs từng 0,1 s); về nhà thêm bài tập SGK
+     (rơi 3,1 s, g = 9,8 m/s²: 47,1 m; 30,4 m/s; 14,0 m trong 0,5 s cuối); hình ống Newton, ảnh hoạt nghiệm làm bản song ngữ
+     (dùng kí hiệu s như bài); thêm slide 7 thí nghiệm (video BBC buồng chân không E43-CfukEgs + mô phỏng PhET Projectile
+     Motion, màn hình Drag); thêm khbd (1 tiết, 7 hoạt động); khởi động 4′ → 3′ để tổng phút phần chính = 45′.
+     Thầy xem lại: mốc thời gian đoạn thả bóng trong video BBC (chưa đặt bd/kt); bộ đo g ở slide 11 là sơ đồ minh hoạ,
+     số liệu là của SGK (không nói rõ đo bằng bộ nào). */
 window.BAI_GIANG = {
   ma: "vl10-bai10",
   tomTat: "../#/bai/bai-10-su-roi-tu-do",
   tieuDe: { vi: "Bài 10. Sự rơi tự do", en: "Lesson 10. Free fall" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai10.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "1 tiết (45 phút) · tuần 9 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, máy chiếu (hoặc TV), loa; bài giảng song ngữ này; mạng Internet nếu dùng video và mô phỏng (slide 7).", en: "Computer, projector (or TV), speakers; this bilingual slideshow; Internet for the video and the simulation (slide 7)." },
+        { vi: "Dụng cụ thí nghiệm sự rơi trong không khí: giấy A4, đồng xu hoặc hòn sỏi, viên bi nhỏ, tấm bìa phẳng; dây dọi.", en: "Equipment for falling in air: A4 paper, coins or small stones, a small marble, a flat piece of card; a plumb line." },
+        { vi: "Ống Newton và bơm chân không (nếu trường có); bộ thí nghiệm đo g (nam châm điện, cổng quang, đồng hồ hiện số, hộp công tắc) để giới thiệu.", en: "Newton's tube and a vacuum pump (if available); the g-measuring set (electromagnet, light gate, digital timer, switch box) to show the class." },
+        { vi: "Phiếu học tập: Bảng 10.1 (t, s, Δs, g) để học sinh điền; thẻ Đúng/Sai; bộ thẻ từ vựng Anh – Việt.", en: "Worksheet: Table 10.1 (t, s, Δs, g) for students to complete; True/False cards; English–Vietnamese word cards." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "Mỗi cặp: hai tờ giấy giống nhau và một đồng xu (hoặc hòn sỏi); mỗi nhóm một điện thoại có bảng tính (Excel/Google Trang tính) nếu được phép.", en: "Each pair: two identical sheets of paper and a coin (or a small stone); one phone with a spreadsheet app per group, if allowed." },
+        { vi: "Ôn Bài 9 (chuyển động thẳng biến đổi đều: v = v₀ + at; d = v₀t + ½at²; v² − v₀² = 2ad).", en: "Review Lesson 9 (uniformly accelerated motion: v = v₀ + at; d = v₀t + ½at²; v² − v₀² = 2ad)." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Ôn công thức chuyển động thẳng biến đổi đều (Bài 9); tạo hứng thú; nêu vấn đề “vật nặng có luôn rơi nhanh hơn vật nhẹ?”.", en: "Review uniformly accelerated motion; get interested; raise the question “do heavy objects always fall faster?”." },
+        noiDung: { vi: "Giới thiệu mục tiêu, năng lực số và AI; ô chữ 7 hàng ôn Bài 8–9, từ khoá GRAVITY.", en: "Objectives, digital skills and AI; a 7-row crossword reviewing Lessons 8–9, keyword GRAVITY." },
+        sanPham: { vi: "Các từ của ô chữ và từ khoá GRAVITY; dự đoán của học sinh cho câu hỏi mở đầu.", en: "The crossword answers and the keyword GRAVITY; students' predictions for the opening question." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, nêu câu hỏi “Vật nặng có luôn rơi nhanh hơn vật nhẹ không?” (slide 1), giới thiệu mục tiêu và năng lực số (slide 2–3, 2 phút); chia lớp 4 đội, phổ biến luật ô chữ: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm (slide 4).",
+          thucHien: "Các đội chọn hàng, nghe gợi ý tiếng Anh, thảo luận 10–15 giây, giơ tay trả lời và đánh vần từ bằng tiếng Anh (khoảng 3 phút).",
+          baoCao: "Đội trả lời đúng đọc to từ; GV mở hàng, cộng điểm; đội đoán được từ khoá GRAVITY được thưởng điểm.",
+          ketLuan: "GV chốt: trọng lực (gravity) làm các vật rơi; ghi các dự đoán của học sinh lên góc bảng để kiểm tra ở hoạt động sau."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Sự rơi trong không khí và sự rơi tự do", en: "Falling in air and free fall" }, slide: [5, 7], tiet: 1,
+        mucTieu: { vi: "Qua thí nghiệm, nhận biết ảnh hưởng của lực cản không khí; phát biểu định nghĩa sự rơi tự do; biết khi nào sự rơi được coi là rơi tự do.", en: "Through experiments, see the effect of air resistance; define free fall; know when a fall can be treated as free fall." },
+        noiDung: { vi: "Ba thí nghiệm thả vật (tờ giấy – hòn sỏi, giấy phẳng – giấy vo tròn, viên bi – tấm bìa); ống Newton; video buồng chân không và mô phỏng có/không có lực cản (slide 7, phần thêm).", en: "Three dropping experiments; Newton's tube; a vacuum-chamber video and a simulation with and without air resistance (slide 7, optional)." },
+        sanPham: { vi: "Bảng kết quả thí nghiệm; kết luận: vật rơi nhanh chậm khác nhau do lực cản không khí; định nghĩa rơi tự do; đáp án câu hỏi nhanh (hòn sỏi rơi từ bàn).", en: "The results table; the conclusion about air resistance; the definition of free fall; the quick-question answer (a stone falling from a desk)." },
+        toChuc: {
+          chuyenGiao: "GV giao các cặp làm 3 thí nghiệm thả vật từ độ cao khoảng 1,5 m (slide 5): “Drop them at the same time. Which one lands first?”; sau đó chiếu hình ống Newton (slide 6) và hỏi “What happens without air?”.",
+          thucHien: "Học sinh làm thí nghiệm theo cặp 3 phút, ghi kết quả; quan sát hình ống Newton, mô tả bằng một câu tiếng Anh; nếu có mạng, xem video BBC và chạy mô phỏng PhET (slide 7), ghi dự đoán trước mỗi lần thả.",
+          baoCao: "Đại diện 2–3 cặp báo cáo kết quả từng thí nghiệm; lớp chọn đáp án câu hỏi nhanh slide 5, slide 6; so sánh dự đoán với video.",
+          ketLuan: "GV chốt: vật nặng không phải lúc nào cũng rơi nhanh hơn; nguyên nhân là lực cản không khí; rơi tự do là sự rơi chỉ dưới tác dụng của trọng lực; trong không khí, vật nhỏ, nặng rơi từ độ cao không lớn coi như rơi tự do. Học sinh chép định nghĩa."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Đặc điểm, công thức rơi tự do và gia tốc g", en: "Features, equations and g" }, slide: [8, 10], tiet: 1,
+        mucTieu: { vi: "Mô tả phương, chiều, tính chất của rơi tự do; viết và vận dụng v = gt, s = ½gt², v² = 2gs; nêu đặc điểm của g và sự thay đổi theo vị trí địa lí.", en: "Describe the line, direction and type of motion; write and use v = gt, s = ½gt², v² = 2gs; describe g and how it changes with place." },
+        noiDung: { vi: "Dây dọi, ảnh hoạt nghiệm (5 – 15 – 25 m); ba công thức suy ra từ Bài 9 với v₀ = 0, a = g; g theo vĩ độ, độ cao; ví dụ hòn đá rơi từ 45 m.", en: "The plumb line, the stroboscopic photo; three equations from Lesson 9 with v₀ = 0, a = g; g and latitude, height; the 45 m example." },
+        sanPham: { vi: "Ba công thức trong vở; câu hỏi nhanh 19,6 m/s; lời giải ví dụ: 3 s; 30 m/s; 25 m.", en: "The three equations in notebooks; the quick question 19.6 m/s; the example answers 3 s, 30 m/s, 25 m." },
+        toChuc: {
+          chuyenGiao: "GV cho học sinh cầm dây dọi, quan sát ảnh hoạt nghiệm (slide 8) và hỏi “Why do the gaps get bigger?”; giao nhiệm vụ: từ công thức Bài 9, thay v₀ = 0, a = g để viết công thức rơi tự do (slide 9); giao ví dụ 45 m làm cá nhân (slide 10).",
+          thucHien: "Học sinh thảo luận cặp 1 phút về ảnh hoạt nghiệm; tự suy ra ba công thức (2 phút); giải ví dụ cá nhân 3 phút rồi so với bạn bên cạnh.",
+          baoCao: "Một học sinh lên bảng viết ba công thức và đọc bằng tiếng Anh (“v equals g t…”); một học sinh trình bày lời giải ví dụ; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt đặc điểm (thẳng đứng, từ trên xuống, nhanh dần đều, cùng gia tốc g tại một nơi), ba công thức và giá trị g ≈ 9,8 m/s² (lớn nhất ở hai cực, nhỏ nhất ở xích đạo, giảm khi lên cao). Nhắc đổi đơn vị và chọn chiều dương hướng xuống."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: xử lí số liệu g; lí thuyết và thực tế", en: "Digital skills and AI" }, slide: [11, 12], tiet: 1,
+        mucTieu: { vi: "Vận hành an toàn thiết bị đo (4.1.NC1a); tổ chức bảng số liệu, tính g trung bình và sai số (1.3.NC1a); phân biệt mô hình rơi tự do với thực tế có lực cản, hiểu cách AI phân tích video, trung thực với số liệu (5.3.NC1a, NLc, NLb).", en: "Use the measuring devices safely; organise data, find mean g and its error; compare the free-fall model with reality; understand AI video analysis; be honest with data." },
+        noiDung: { vi: "Sơ đồ bộ đo g và quy tắc an toàn; Bảng 10.1 SGK: tính Δs và g = 2s/t² bằng bảng tính; đồ thị mô hình v – t có lực cản; quy trình AI phân tích video; câu hỏi về trung thực số liệu.", en: "The g-measuring set and safety rules; Table 10.1: Δs and g = 2s/t² in a spreadsheet; the v–t model with air resistance; AI video analysis; a question on honest data." },
+        sanPham: { vi: "Phiếu Bảng 10.1 đã điền: g ≈ 9,82 ± 0,01 m/s²; nhận xét Δs tăng đều ≈ 0,1 m; câu trả lời đúng “báo cáo đúng 9,1 m/s² và giải thích”.", en: "The completed Table 10.1: g ≈ 9.82 ± 0.01 m/s²; the comment that Δs grows by ≈ 0.1 m; the correct answer “report 9.1 m/s² and explain”." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu bộ đo g và quy tắc an toàn (slide 11), phát phiếu Bảng 10.1, giao nhóm 4 tính Δs và g (bằng máy tính cầm tay hoặc bảng tính) trong 3 phút; sau đó chiếu đồ thị mô hình và quy trình AI (slide 12).",
+          thucHien: "Nhóm chia nhau tính, nhập công thức `=2*B2/A2^2`, tính trung bình và sai số; quan sát hai đường trên đồ thị, trả lời “At the start, why are the two lines almost the same?”.",
+          baoCao: "Hai nhóm đọc kết quả g và sai số; cả lớp so sánh; lớp chọn đáp án câu hỏi về trung thực số liệu.",
+          ketLuan: "GV chốt: rơi tự do là nhanh dần đều (Δs tăng đều), g ≈ 9,8 m/s²; kết quả đo phải ghi kèm sai số; mô hình lí thuyết khác thực tế khi lực cản lớn; luôn báo cáo đúng số liệu và ghi rõ phần do AI tính. Lớp không có mạng/thiết bị: chỉ dùng phiếu và đồ thị trên slide."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [13, 13], tiet: 1,
+        mucTieu: { vi: "Vận dụng định nghĩa, công thức rơi tự do và đặc điểm của g vào câu hỏi ngắn; luyện nói thuật ngữ tiếng Anh.", en: "Use the definition, the equations and facts about g in short questions; practise the English terms." },
+        noiDung: { vi: "Trò chơi hộp quà bí mật 8 hộp (định nghĩa, thời gian rơi 2 s, vận tốc 10 m/s, quãng đường từng giây, g ở xích đạo và hai cực, đọc công thức).", en: "An 8-box mystery game (definition, a 2 s fall, 10 m/s, distance in each second, g at the equator and poles, reading a formula aloud)." },
+        sanPham: { vi: "Câu trả lời của các đội; điểm của các đội.", en: "Team answers and scores." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi theo 4 đội (slide 13): mỗi đội chọn một hộp, có 20 giây thảo luận; trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+          thucHien: "Các đội lần lượt chọn hộp, giải nhanh trên nháp, cử một bạn trả lời.",
+          baoCao: "Đội trả lời; GV mở đáp án và lời giải trên slide; đội khác bổ sung nếu sai.",
+          ketLuan: "GV sửa lỗi thường gặp: quên v₀ = 0, nhầm quãng đường trong giây thứ n với quãng đường sau n giây, quên căn bậc hai khi tính t. Thiếu giờ chỉ chơi 4 hộp."
+        } },
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [14, 14], tiet: 1,
+        mucTieu: { vi: "Liên hệ sự rơi tự do với đời sống: đo độ sâu giếng, nhảy dù, thí nghiệm trên Mặt Trăng, an toàn khi ở trên cao.", en: "Link free fall to real life: well depth, skydiving, the Moon experiment, safety at heights." },
+        noiDung: { vi: "Các tình huống thực tế trên slide 14 (phần thêm) và câu hỏi vì sao không thả đồ vật từ tầng cao.", en: "The real-life situations on slide 14 (optional) and why we never drop things from high floors." },
+        sanPham: { vi: "Câu trả lời của học sinh; phép tính độ sâu giếng ≈ 19,6 m và vận tốc ≈ 19,8 m/s khi rơi từ 20 m.", en: "Students' answers; the well depth ≈ 19.6 m and the speed ≈ 19.8 m/s for a 20 m fall." },
+        toChuc: {
+          chuyenGiao: "GV nêu từng tình huống, yêu cầu học sinh giải thích bằng một câu tiếng Anh ngắn (slide 14).",
+          thucHien: "Học sinh thảo luận cặp 1 phút, tính nhanh độ sâu giếng.",
+          baoCao: "Một số học sinh trả lời; GV gọi thêm học sinh nhận xét.",
+          ketLuan: "GV chốt: người nhảy dù đã bung dù không rơi tự do; trên Mặt Trăng mọi vật rơi như nhau; nhắc an toàn – không ném, thả đồ vật từ trên cao. Nếu hết giờ, giao slide này về nhà."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [15, 18], tiet: 1,
+        mucTieu: { vi: "Hệ thống kiến thức và từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà và chuẩn bị Bài 11.", en: "Sum up knowledge and vocabulary; quick check; give homework and prepare Lesson 11." },
+        noiDung: { vi: "Ghép thẻ Anh – Việt 8 cặp; Đúng/Sai 5 câu (phần thêm); phần Ghi nhớ; bài tập về nhà (bài 80 m, bài SGK 3,1 s, quay video chậm), đọc trước Bài 11.", en: "Match 8 card pairs; 5 true/false statements (optional); the Remember box; homework (80 m problem, textbook 3.1 s problem, slow-motion video); read Lesson 11." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà (đáp số: 4 s; 40 m/s; 35 m và 47,1 m; 30,4 m/s; 14,0 m).", en: "Game results; homework written down (answers: 4 s; 40 m/s; 35 m and 47.1 m; 30.4 m/s; 14.0 m)." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 15), nếu còn thời gian chơi Đúng/Sai (slide 16), sau đó chiếu phần tổng kết (slide 17).",
+          thucHien: "Mỗi đội cử một bạn lên ghép thẻ và đọc to từ tiếng Anh; cả lớp giơ thẻ Đúng/Sai.",
+          baoCao: "Đội nhanh và đúng nhất được khen; học sinh sửa lại câu sai bằng tiếng Anh.",
+          ketLuan: "GV tổng kết ba ý chính và ba công thức, giao bài tập về nhà, dặn đọc Bài 11 và chuẩn bị mẫu báo cáo thực hành; chào lớp (slide 18)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -39,7 +137,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 10, please.", "Các em mở sách đến Bài 10."], ["Take out two sheets of paper and a small stone or a coin.", "Các em lấy hai tờ giấy và một hòn sỏi nhỏ hoặc đồng xu."]],
       tu: [["free fall", "/friː fɔːl/", "sự rơi tự do"], ["fall", "/fɔːl/", "rơi"]],
-      meo: "Bài 1 tiết (Phụ lục III: tuần 9). Tiến trình: khởi động (4′) → I. Sự rơi trong không khí (5′) → II. Rơi tự do: định nghĩa, ống Newton (4′), đặc điểm (4′), công thức và g (5′), ví dụ (4′) → đo g, xử lí số liệu (5′) → AI: lí thuyết và thực tế (4′) → luyện tập hộp quà (5′) → củng cố (2′) → về nhà (2′). Slide vận dụng và Đúng/Sai là phần thêm. CHƯA ĐỐI CHIẾU ĐƯỢC PowerPoint của thầy (tệp không đọc được) – soạn theo SGK KNTT và Phụ lục I/III. Bài 11 (thực hành đo g) sẽ làm thí nghiệm thật."
+      meo: "Bài 1 tiết (Phụ lục III: tuần 9). Tiến trình (45′): mục tiêu, năng lực số (2′) → khởi động (3′) → I. Sự rơi trong không khí (5′) → II. Rơi tự do: định nghĩa, ống Newton (4′), đặc điểm (4′), công thức và g (5′), ví dụ (4′) → xử lí số liệu Bảng 10.1 (5′) → AI: lí thuyết và thực tế (4′) → luyện tập hộp quà (5′) → củng cố (2′) → về nhà (2′). Slide thí nghiệm (video, mô phỏng – slide 7), vận dụng và Đúng/Sai là phần thêm. CHƯA ĐỐI CHIẾU ĐƯỢC PowerPoint của thầy (tệp không đọc được) – soạn theo SGK KNTT và Phụ lục I/III. Bài 11 (thực hành đo g) sẽ làm thí nghiệm thật."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -55,7 +153,7 @@ window.BAI_GIANG = {
           { vi: "Viết và vận dụng: v = gt; s = ½gt²; v² = 2gs. Nêu đặc điểm của g và sự thay đổi của g theo vị trí địa lí.", en: "Write and use: v = gt; s = ½gt²; v² = 2gs. Describe g and how it changes from place to place on Earth." },
           { vi: "Nhận biết ảnh hưởng của lực cản không khí; biết khi nào sự rơi được coi là rơi tự do.", en: "Recognise the effect of air resistance; know when a fall can be treated as free fall." }
         ], so: true },
-        { p: { vi: "**Năng lực**: làm thí nghiệm đơn giản về sự rơi; giải bài tập rơi tự do; tính g và sai số từ số liệu thực nghiệm. **Phẩm chất**: hứng thú; tỉ mỉ, trung thực khi xử lí số liệu; bảo quản thiết bị.", en: "**Skills**: do simple falling experiments; solve free-fall problems; calculate g and its error from data. **Attitudes**: be curious; be careful and honest with data; take care of the equipment." } }
+        { p: { vi: "**Năng lực**: nhận biết, nêu được khái niệm và quy luật của sự rơi tự do; làm thí nghiệm đơn giản về các yếu tố ảnh hưởng đến sự rơi; giải bài tập rơi tự do, giải thích định tính sự khác nhau giữa rơi tự do và rơi có lực cản; tính g và sai số từ số liệu thực nghiệm. **Phẩm chất**: hứng thú; tỉ mỉ, khách quan, trung thực khi xử lí số liệu; bảo quản thiết bị.", en: "**Skills**: identify and state the concepts and laws of free fall; do simple experiments on what affects falling; solve free-fall problems and explain how free fall differs from falling with air resistance; calculate g and its error from data. **Attitudes**: be curious; be careful, objective and honest with data; take care of the equipment." } }
       ],
       giang: [
         ["Here are our objectives for today.", "Đây là mục tiêu của bài hôm nay."],
@@ -91,12 +189,12 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why should we never change our data?", "Vì sao không bao giờ được sửa số liệu?", "Science needs honest results; changed data hides real errors (khoa học cần kết quả trung thực)."]],
       tu: [["digital timer", "/ˈdɪdʒɪtl ˈtaɪmə(r)/", "đồng hồ đo thời gian hiện số"], ["electromagnet", "/ɪˈlektrəʊmæɡnət/", "nam châm điện"], ["slow motion", "/sləʊ ˈməʊʃn/", "quay chậm"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 10 (đo g, bảng số liệu, an toàn thiết bị) và slide 11 (mô hình lực cản, AI phân tích video)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 7 (mô phỏng, video – 5.3.NC1a), slide 11 (đo g, bảng số liệu, an toàn thiết bị) và slide 12 (mô hình lực cản, AI phân tích video)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
     {
-      phut: 4,
+      phut: 3,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Ô chữ: ôn Bài 8 – 9", en: "Crossword: review Lessons 8 – 9" },
       khoi: [
@@ -171,7 +269,7 @@ window.BAI_GIANG = {
       tieu: { vi: "1. Định nghĩa sự rơi tự do – Ống Newton", en: "1. What is free fall? – Newton's tube" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b10-ong-newton.svg", w: 520, h: 440, alt: "Ống Newton: có không khí bi rơi trước; hút hết không khí bi và lông chim rơi như nhau",
+          [ { hinh: "vl10-bai10/ong-newton.svg", w: 560, h: 470, alt: "Ống Newton: có không khí bi rơi trước; hút hết không khí bi và lông chim rơi như nhau",
               chu: { vi: "Hút hết không khí → viên bi và lông chim rơi nhanh như nhau.", en: "Remove the air → the marble and the feather fall at the same rate." } } ],
           [ { ghiNho: [
               { vi: "**Sự rơi tự do** là sự rơi chỉ dưới tác dụng của **trọng lực**.", en: "**Free fall** is falling under the force of **gravity** only." },
@@ -193,10 +291,63 @@ window.BAI_GIANG = {
       hoiGV: [["Why does the feather fall as fast as the marble in a vacuum?", "Vì sao trong chân không lông chim rơi nhanh như viên bi?", "No air resistance – only gravity acts (không còn lực cản)."]],
       lenh: [["Look at the picture and describe it in English.", "Nhìn hình và mô tả bằng tiếng Anh."]],
       tu: [["vacuum", "/ˈvækjuːm/", "chân không"], ["feather", "/ˈfeðə(r)/", "lông chim"], ["Newton's tube", "/ˈnjuːtnz tjuːb/", "ống Newton"]],
-      meo: "Theo SGK KNTT, II.1 (định nghĩa) và thí nghiệm ống Newton. Hình dùng lại từ trang bài học. Nếu trường có ống Newton và bơm chân không: làm thí nghiệm thật (phần thêm)."
+      meo: "Theo SGK KNTT, II.1 (định nghĩa) và thí nghiệm ống Newton. Hình: bản song ngữ của hình trang bài học. Nếu trường có ống Newton và bơm chân không: làm thí nghiệm thật; nếu không, chiếu video buồng chân không ở slide 7."
     },
 
-    /* ===== 7. Đặc điểm ===== */
+    /* ===== 7. Thí nghiệm: video thật và mô phỏng ===== */
+    {
+      them: true,
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Rơi trong không khí và trong chân không: video thật và mô phỏng", en: "Falling in air and in a vacuum: a real video and a simulation" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Bóng bowling và lông vũ rơi trong buồng chân không lớn nhất thế giới (BBC)", en: "A bowling ball and feathers in the world's biggest vacuum chamber (BBC)" },
+              yt: "E43-CfukEgs",
+              nguon: "YouTube – kênh BBC (Human Universe, Brian Cox), miễn phí", dai: "~5 phút",
+              ghi: { vi: "Video tiếng Anh; nếu thiếu giờ chỉ chiếu hai lần thả (có không khí, rồi chân không).", en: "The video is in English; if time is short, show only the two drops (with air, then in a vacuum)." },
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Brian Cox visits the world's biggest vacuum | Human Universe - BBC”, tác giả BBC",
+              ds: [
+                { vi: "Lần 1, buồng còn không khí: thả cùng lúc bóng bowling và chùm lông vũ. Dự đoán: vật nào chạm đất trước?", en: "Drop 1, with air in the chamber: the bowling ball and the feathers are released together. Predict: which lands first?" },
+                { vi: "Lần 2, đã hút hết không khí: dự đoán lại trước khi xem.", en: "Drop 2, after the air is pumped out: predict again before you watch." },
+                { vi: "Kết luận: trong chân không hai vật chạm đất cùng lúc → chỉ còn trọng lực → rơi tự do, cùng gia tốc g.", en: "Conclude: in a vacuum they land together → only gravity acts → free fall with the same acceleration g." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Mô phỏng: có và không có lực cản không khí (PhET, màn hình Drag)", en: "Simulation: with and without air resistance (PhET, Drag screen)" },
+              url: "https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              ghi: { vi: "Mô phỏng chuyển động ném; ở bài này chỉ dùng để so sánh mô hình lí thuyết và thực tế (Bài 12 dùng lại).", en: "A projectile simulation; here we only use it to compare the theory with reality (we use it again in Lesson 12)." },
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Projectile Motion”",
+              ds: [
+                { vi: "Chọn màn hình Drag. Tắt Air Resistance, bắn một quả đạn: đây là mô hình lí thuyết (chỉ có trọng lực).", en: "Choose the Drag screen. Turn Air Resistance off and fire a cannonball: this is the theory (gravity only)." },
+                { vi: "Bật Air Resistance, bắn lại với cùng góc và tốc độ. Dự đoán: quỹ đạo thay đổi thế nào?", en: "Turn Air Resistance on and fire again at the same angle and speed. Predict: how does the path change?" },
+                { vi: "Tăng đường kính (diameter) hoặc giảm khối lượng (mass) rồi bắn lại: lực cản ảnh hưởng càng nhiều – giống tờ giấy so với hòn sỏi.", en: "Make the diameter bigger or the mass smaller and fire again: air resistance matters more – like a sheet of paper compared with a stone." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Now let's watch a real experiment in a huge vacuum chamber.", "Bây giờ chúng ta xem một thí nghiệm thật trong một buồng chân không khổng lồ."],
+        ["First, there is air in the chamber. Then the air is pumped out.", "Lần đầu, buồng còn không khí. Sau đó không khí được hút hết."],
+        ["Predict what will happen before each drop.", "Hãy dự đoán điều sẽ xảy ra trước mỗi lần thả."],
+        ["In the simulation, we switch air resistance off and on and compare the two paths.", "Trong mô phỏng, chúng ta tắt rồi bật lực cản không khí và so sánh hai quỹ đạo."]
+      ],
+      hoiGV: [
+        ["In a vacuum, which lands first: the bowling ball or the feathers?", "Trong chân không, bóng bowling hay lông vũ chạm đất trước?", "They land at the same time; only gravity acts (chạm đất cùng lúc vì chỉ có trọng lực)."],
+        ["In the simulation, what happens to the path when air resistance is on?", "Trong mô phỏng, quỹ đạo thay đổi thế nào khi bật lực cản?", "It is lower and shorter (thấp hơn, ngắn hơn)."]
+      ],
+      lenh: [["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."], ["Watch carefully. Who can describe what happened?", "Quan sát kĩ. Ai mô tả được điều vừa xảy ra?"]],
+      tu: [["vacuum chamber", "/ˈvækjuːm ˈtʃeɪmbə(r)/", "buồng chân không"], ["pump out", "/pʌmp aʊt/", "hút ra"], ["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"]],
+      meo: "Slide thêm, đặt ngay sau phần ống Newton (SGK: sự rơi trong không khí và trong chân không; Phụ lục I: “qua thí nghiệm nhận biết ảnh hưởng của sức cản không khí”; năng lực số 5.3.NC1a – dùng mô phỏng, video). Cần mạng: bấm “▶ Mở ngay trên slide” (video) hoặc mở mô phỏng PhET. Không có mạng: dùng hình ống Newton (slide 6) và thí nghiệm tờ giấy (slide 5). Video quay tại buồng chân không của NASA (Mỹ)."
+    },
+
+    /* ===== 8. Đặc điểm ===== */
     {
       phut: 4,
       hd: { vi: "II. Sự rơi tự do", en: "II. Free fall" },
@@ -210,7 +361,7 @@ window.BAI_GIANG = {
               { vi: "**Gia tốc:** tại một nơi gần mặt đất, mọi vật rơi tự do với cùng gia tốc **g ≈ 9,8 m/s²** (tính gần đúng lấy 10 m/s²).", en: "**Acceleration:** at one place near the Earth's surface, all objects in free fall have the same acceleration **g ≈ 9.8 m/s²** (often rounded to 10 m/s²)." }
             ] },
             { p: { vi: "Ảnh hoạt nghiệm: quãng đường rơi trong các giây liên tiếp 5 m, 15 m, 25 m – hiệu luôn bằng 10 m → nhanh dần đều.", en: "Stroboscopic photo: the distances in each second are 5 m, 15 m, 25 m – they always differ by 10 m → uniform acceleration." } } ],
-          [ { hinh: "../bai/hinh/vl10-b10-hoat-nghiem.svg", w: 520, h: 545, alt: "Ảnh hoạt nghiệm vật rơi tự do tại t = 0, 1, 2, 3 s với g = 10 m/s²",
+          [ { hinh: "vl10-bai10/hoat-nghiem.svg", w: 540, h: 560, alt: "Ảnh hoạt nghiệm vật rơi tự do tại t = 0, 1, 2, 3 s với g = 10 m/s²",
               chu: { vi: "Ảnh hoạt nghiệm (g = 10 m/s²).", en: "A stroboscopic photo (g = 10 m/s²)." } } ]
         ] }
       ],
@@ -222,10 +373,10 @@ window.BAI_GIANG = {
       hoiGV: [["Why do the gaps between the balls in the photo get bigger?", "Vì sao khoảng cách giữa các vị trí trong ảnh tăng dần?", "The ball speeds up (vật rơi nhanh dần)."]],
       lenh: [["Hold a string with a weight. That is a plumb line.", "Cầm sợi dây có treo vật nặng. Đó là dây dọi."]],
       tu: [["vertical", "/ˈvɜːtɪkl/", "thẳng đứng"], ["downwards", "/ˈdaʊnwədz/", "hướng xuống"], ["plumb line", "/plʌm laɪn/", "dây dọi"], ["stroboscopic photo", "/ˌstrəʊbəˈskɒpɪk ˈfəʊtəʊ/", "ảnh hoạt nghiệm"]],
-      meo: "Theo SGK KNTT, II. Đặc điểm của chuyển động rơi tự do (phương, chiều, tính chất, gia tốc) và Phụ lục I. Hình ảnh hoạt nghiệm dùng lại từ trang bài học (g = 10 m/s²: 5 – 15 – 25 m)."
+      meo: "Theo SGK KNTT, II. Đặc điểm của chuyển động rơi tự do (phương, chiều, tính chất, gia tốc) và Phụ lục I. Hình ảnh hoạt nghiệm: bản song ngữ của hình trang bài học (g = 10 m/s²: 5 – 15 – 25 m). Số liệu thật của SGK (Bảng 10.1) dùng ở slide 11."
     },
 
-    /* ===== 8. Công thức, g ===== */
+    /* ===== 9. Công thức, g ===== */
     {
       phut: 5,
       hd: { vi: "II. Sự rơi tự do", en: "II. Free fall" },
@@ -265,7 +416,7 @@ window.BAI_GIANG = {
       meo: "Theo SGK KNTT và Phụ lục I (v = gt; s = ½gt²; v² = 2gs; đặc điểm của g và sự thay đổi theo vị trí địa lí). Phụ lục ghi v² = 2gs; một số tài liệu dùng h thay s. Giá trị g ở xích đạo, hai cực là giá trị phổ biến – nếu SGK in khác, dùng số SGK."
     },
 
-    /* ===== 9. Ví dụ ===== */
+    /* ===== 10. Ví dụ ===== */
     {
       phut: 4,
       hd: { vi: "II. Sự rơi tự do", en: "II. Free fall" },
@@ -288,11 +439,11 @@ window.BAI_GIANG = {
       meo: "Ví dụ do người soạn đặt theo dạng bài SGK (thời gian rơi, vận tốc chạm đất, quãng đường giây cuối) vì chưa đối chiếu được PowerPoint. Đã tính lại: √9 = 3 s; 30 m/s; 45 − 20 = 25 m. Nếu lấy g = 9,8 m/s²: t = √(90/9,8) ≈ 3,03 s; v ≈ 29,7 m/s."
     },
 
-    /* ===== 10. Đo g – năng lực số ===== */
+    /* ===== 11. Đo g – năng lực số ===== */
     {
       phut: 5,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
-      tieu: { vi: "Đo gia tốc rơi tự do và xử lí số liệu", en: "Measuring g and processing the data" },
+      tieu: { vi: "Đo gia tốc rơi tự do và xử lí số liệu (Bảng 10.1 SGK)", en: "Measuring g and processing the data (Table 10.1)" },
       khoi: [
         { cot: [
           [ { hinh: "vl10-bai10/bo-do-g.svg", w: 800, h: 460, alt: "Bộ đo g: nam châm điện giữ bi thép, cổng quang cách quãng s, đồng hồ hiện số, hộp công tắc",
@@ -300,33 +451,37 @@ window.BAI_GIANG = {
             { ds: [
               { vi: "**An toàn thiết bị [4.1.NC1a]:** kiểm tra điện áp nguồn, cắm đúng cổng; không để bi rơi trúng cổng quang; tắt nguồn nam châm khi không dùng.", en: "**Device safety [4.1.NC1a]:** check the supply voltage and plug into the right socket; do not let the ball hit the light gate; switch off the magnet when not in use." }
             ] } ],
-          [ { bang: {
-              dau: [{ vi: "s (m)", en: "s (m)" }, { vi: "t (s)", en: "t (s)" }, { vi: "g = 2s / t² (m/s²)", en: "g = 2s / t² (m/s²)" }],
+          [ { p: { vi: "**Bảng 10.1 (SGK):** quãng đường rơi s của một viên bi sau các khoảng thời gian t.", en: "**Table 10.1 (textbook):** the distance s fallen by a ball after time t." } },
+            { bang: {
+              dau: [{ vi: "t (s)", en: "t (s)" }, { vi: "s (m)", en: "s (m)" }, { vi: "Δs mỗi 0,1 s (m)", en: "Δs in each 0.1 s (m)" }, { vi: "g = 2s / t² (m/s²)", en: "g = 2s / t² (m/s²)" }],
               hang: [
-                [{ vi: "0,200", en: "0.200" }, { vi: "0,202", en: "0.202" }, { vi: "9,80", en: "9.80" }],
-                [{ vi: "0,400", en: "0.400" }, { vi: "0,286", en: "0.286" }, { vi: "9,78", en: "9.78" }],
-                [{ vi: "0,600", en: "0.600" }, { vi: "0,350", en: "0.350" }, { vi: "9,80", en: "9.80" }],
-                [{ vi: "0,800", en: "0.800" }, { vi: "0,405", en: "0.405" }, { vi: "9,75", en: "9.75" }]
+                [{ vi: "0,1", en: "0.1" }, { vi: "0,049", en: "0.049" }, { vi: "0,049", en: "0.049" }, { vi: "9,80", en: "9.80" }],
+                [{ vi: "0,2", en: "0.2" }, { vi: "0,197", en: "0.197" }, { vi: "0,148", en: "0.148" }, { vi: "9,85", en: "9.85" }],
+                [{ vi: "0,3", en: "0.3" }, { vi: "0,441", en: "0.441" }, { vi: "0,244", en: "0.244" }, { vi: "9,80", en: "9.80" }],
+                [{ vi: "0,4", en: "0.4" }, { vi: "0,785", en: "0.785" }, { vi: "0,344", en: "0.344" }, { vi: "9,81", en: "9.81" }],
+                [{ vi: "0,5", en: "0.5" }, { vi: "1,227", en: "1.227" }, { vi: "0,442", en: "0.442" }, { vi: "9,82", en: "9.82" }]
               ]
             } },
-            { p: { vi: "**Bảng tính [1.3.NC1a]:** C2 `=2*A2/B2^2`; trung bình `=AVERAGE(C2:C5)` ≈ **9,78 m/s²**; sai số tuyệt đối trung bình Δg ≈ 0,02 m/s² → **g = 9,78 ± 0,02 m/s²** (số liệu minh hoạ).", en: "**Spreadsheet [1.3.NC1a]:** C2 `=2*A2/B2^2`; mean `=AVERAGE(C2:C5)` ≈ **9.78 m/s²**; mean absolute error Δg ≈ 0.02 m/s² → **g = 9.78 ± 0.02 m/s²** (illustrative data)." } } ]
+            { p: { vi: "Δs tăng đều thêm khoảng 0,1 m (≈ g·τ² = 9,8·0,1² = 0,098 m) → **nhanh dần đều**. **Bảng tính [1.3.NC1a]:** D2 `=2*B2/A2^2`; trung bình `=AVERAGE(D2:D6)` ≈ **9,82 m/s²**; sai số tuyệt đối trung bình Δg ≈ 0,014 ≈ 0,01 m/s² → **g = 9,82 ± 0,01 m/s²**.", en: "Δs grows by about 0.1 m each time (≈ g·τ² = 9.8 × 0.1² = 0.098 m) → **uniformly accelerated**. **Spreadsheet [1.3.NC1a]:** D2 `=2*B2/A2^2`; mean `=AVERAGE(D2:D6)` ≈ **9.82 m/s²**; mean absolute error Δg ≈ 0.014 ≈ 0.01 m/s² → **g = 9.82 ± 0.01 m/s²**." } } ]
         ] }
       ],
       giang: [
+        ["Look at Table 10.1. In each tenth of a second, the ball falls a little further.", "Nhìn Bảng 10.1. Sau mỗi 0,1 giây, viên bi rơi được xa hơn một chút."],
         ["The ball starts from rest, so g equals two s over t squared.", "Bi bắt đầu từ nghỉ nên g = 2s/t²."],
         ["Put the data in a spreadsheet and find the mean value of g.", "Nhập số liệu vào bảng tính và tính giá trị trung bình của g."],
         ["Handle the electromagnet and the timer with care.", "Sử dụng nam châm điện và đồng hồ cẩn thận."]
       ],
       hoiGV: [
         ["Why do we measure several times and at several distances?", "Vì sao phải đo nhiều lần, ở nhiều quãng đường?", "To reduce random errors and check the result (giảm sai số ngẫu nhiên)."],
-        ["Our g is a little smaller than 9.8. What could cause this?", "g đo được nhỏ hơn 9,8 một chút. Nguyên nhân có thể là gì?", "Air resistance, the magnet releasing late, measuring s wrongly (lực cản, nam châm nhả chậm, đo s sai)."]
+        ["The values of g in the table are not all the same. Why?", "Các giá trị g trong bảng không hoàn toàn bằng nhau. Vì sao?", "Random errors in measuring s and t; also a little air resistance (sai số ngẫu nhiên khi đo s, t; lực cản nhỏ)."],
+        ["How does the Δs column show uniform acceleration?", "Cột Δs cho thấy chuyển động nhanh dần đều như thế nào?", "In equal times, Δs increases by almost the same amount, about 0.1 m (trong các khoảng thời gian bằng nhau, Δs tăng thêm gần như không đổi)."]
       ],
       lenh: [["Do not drop the ball on the light gate.", "Không để bi rơi trúng cổng quang."], ["Write your results in the shared table.", "Ghi kết quả vào bảng chung."]],
       tu: [["light gate", "/laɪt ɡeɪt/", "cổng quang"], ["mean value", "/miːn ˈvæljuː/", "giá trị trung bình"], ["absolute error", "/ˈæbsəluːt ˈerə(r)/", "sai số tuyệt đối"]],
-      meo: "Theo Phụ lục I (“tính g và xác định sai số từ số liệu thực nghiệm”) và năng lực số 4.1.NC1a, 1.3.NC1a. SỐ LIỆU MINH HOẠ (tạo quanh g = 9,8 m/s²). Đã tính lại: 2·0,2/0,202² = 9,803; 0,8/0,286² = 9,780; 1,2/0,350² = 9,796; 1,6/0,405² = 9,755; trung bình 9,783; Δg trung bình 0,016 ≈ 0,02 m/s². Bài 11 thực hành đo thật với bộ thí nghiệm của trường."
+      meo: "Theo Phụ lục I (“tính g và xác định sai số từ số liệu thực nghiệm”) và năng lực số 4.1.NC1a, 1.3.NC1a. Số liệu: Bảng 10.1 SGK KNTT (Câu hỏi 2 mục II: chứng tỏ rơi tự do nhanh dần đều, tính gia tốc) – đối chiếu lời giải SGK trên loigiaihay.com (13/12/2026). Đã tính lại: 2·0,049/0,01 = 9,80; 2·0,197/0,04 = 9,85; 2·0,441/0,09 = 9,80; 2·0,785/0,16 = 9,8125; 2·1,227/0,25 = 9,816; trung bình 9,816 ≈ 9,82; Δg trung bình (0,016 + 0,034 + 0,016 + 0,003 + 0,000)/5 ≈ 0,014 ≈ 0,01 m/s². Δs: 0,049; 0,148; 0,244; 0,344; 0,442 (hiệu 0,099; 0,096; 0,100; 0,098). Sơ đồ bộ đo g là minh hoạ thiết bị (Bài 11 thực hành đo thật). Thiếu giờ: chỉ tính g ở 2 hàng đầu (SGK) rồi giao phần bảng tính về nhà."
     },
 
-    /* ===== 11. AI: lí thuyết và thực tế ===== */
+    /* ===== 12. AI: lí thuyết và thực tế ===== */
     {
       phut: 4,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -362,7 +517,7 @@ window.BAI_GIANG = {
       meo: "Theo mục tiêu tích hợp AI (phân tích khác biệt lí thuyết – thực tế) và khung 3439 NLc, NLb; năng lực số 5.3.NC1a (Phụ lục I/III). Đồ thị là MÔ HÌNH MINH HOẠ a = g − k·v², k = 0,1 m⁻¹ (vận tốc giới hạn √(g/k) ≈ 9,9 m/s; tại 1 s: 7,5 m/s; 2 s: 9,5 m/s; 3 s: 9,85 m/s – đã tính lại). Có máy tính: dùng phần mềm phân tích video (ví dụ Tracker – có chế độ tự bám vật) với video điện thoại quay chậm; không có máy: chỉ phân tích đồ thị. Giá trị 9,1 m/s² ở câu hỏi là ví dụ."
     },
 
-    /* ===== 12. Hộp quà ===== */
+    /* ===== 13. Hộp quà ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -425,7 +580,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm. Đã tính lại: ½·9,8·4 = 19,6 m; từ 20 m: v = √(2·9,8·20) ≈ 19,8 m/s. Sự kiện búa và lông chim trên Mặt Trăng do phi hành gia David Scott thực hiện trong chuyến Apollo 15 (1971)."
     },
 
-    /* ===== 14. Củng cố: ghép thẻ ===== */
+    /* ===== 15. Củng cố: ghép thẻ ===== */
     {
       phut: 2,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -481,7 +636,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ."
     },
 
-    /* ===== 16. Tổng kết ===== */
+    /* ===== 17. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -495,6 +650,7 @@ window.BAI_GIANG = {
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
           { vi: "Thả rơi một vật từ độ cao 80 m (g = 10 m/s²). Tính thời gian rơi, vận tốc chạm đất và quãng đường rơi trong giây cuối. (Đáp số: 4 s; 40 m/s; 35 m)", en: "An object is dropped from 80 m (g = 10 m/s²). Find the time of fall, the velocity on impact and the distance in the last second. (Answers: 4 s; 40 m/s; 35 m)" },
+          { vi: "Bài tập SGK: thả một vật rơi tự do, sau 3,1 s vật chạm đất (g = 9,8 m/s²). a) Tính độ cao thả vật và vận tốc khi chạm đất. b) Tính quãng đường vật rơi trong 0,5 s cuối. (Đáp số: 47,1 m; 30,4 m/s; 14,0 m)", en: "Textbook exercise: an object falls freely and hits the ground after 3.1 s (g = 9.8 m/s²). a) Find the height and the velocity on impact. b) Find the distance it falls in the last 0.5 s. (Answers: 47.1 m; 30.4 m/s; 14.0 m)" },
           { vi: "Quay video chậm hai vật (bi và tờ giấy) rơi; viết 3 câu so sánh với mô hình rơi tự do.", en: "Film two falling objects (a marble and a sheet of paper) in slow motion; write 3 sentences comparing them with the free-fall model." },
           { vi: "Đọc trước Bài 11. Thực hành: Đo gia tốc rơi tự do; chuẩn bị mẫu báo cáo.", en: "Read Lesson 11. Practical: measuring free-fall acceleration; prepare the report form." }
         ] }
@@ -506,7 +662,7 @@ window.BAI_GIANG = {
       hoiGV: [["What are the three equations of free fall?", "Ba công thức rơi tự do là gì?", "v = gt; s = ½gt²; v² = 2gs."]],
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["on impact", "/ɒn ˈɪmpækt/", "lúc chạm đất"], ["report form", "/rɪˈpɔːt fɔːm/", "mẫu báo cáo"]],
-      meo: "Bài về nhà đã tính lại: t = √(2·80/10) = 4 s; v = 40 m/s; giây cuối: 80 − ½·10·3² = 80 − 45 = 35 m. Trang bai/vl10-b10-roi-tu-do có câu tự kiểm tra để giao thêm."
+      meo: "Bài về nhà đã tính lại: t = √(2·80/10) = 4 s; v = 40 m/s; giây cuối: 80 − ½·10·3² = 80 − 45 = 35 m. Bài SGK: s = ½·9,8·3,1² = 47,089 ≈ 47,1 m; v = 9,8·3,1 = 30,38 ≈ 30,4 m/s; 2,6 s đầu: ½·9,8·2,6² = 33,124 m → 0,5 s cuối: 47,089 − 33,124 = 13,965 ≈ 14,0 m. Trang bai/vl10-b10-roi-tu-do có câu tự kiểm tra để giao thêm."
     },
     /* ===== Kết thúc ===== */
     {

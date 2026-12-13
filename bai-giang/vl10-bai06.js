@@ -6,7 +6,7 @@
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 5;
      năng lực số 1.3.NC1a, 5.1.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
    - Trang bài học bai/vl10-b06-thuc-hanh-do-toc-do.json (tên tiếng Anh của bài, MODE, nguyên nhân sai số, an toàn).
-   Hình: dùng lại ../bai/hinh/vl10-b06-bo-tri-thi-nghiem.svg, ../bai/hinh/vl10-b06-dong-ho-hien-so.svg;
+   Hình: dùng lại ../bai/hinh/vl10-b06-dong-ho-hien-so.svg (hình bố trí đã chép về vl10-bai06/ và sửa);
    hình mới tự vẽ trong thư mục vl10-bai06/ (băng giấy đồng hồ cần rung, sơ đồ hệ thống đo tự động).
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
@@ -18,11 +18,117 @@
    - PowerPoint kết luận “tốc độ trung bình gần bằng tốc độ tức thời, viên bi gần như chuyển động đều” (0,643 và 0,625 m/s).
      Thực tế bi lăn xuống máng nghiêng là nhanh dần; slide giữ nhận xét của PowerPoint và ghi chú thêm điều này.
    - PowerPoint câu 6: “đo tốc độ tức thời: MODE B”; slide ghi “MODE A hoặc MODE B” (tuỳ cổng nối ổ A hay ổ B) theo trang bài học.
-   - Các bước “Đo tốc độ tức thời” trong PowerPoint thiếu bước 5–6 (chỉ có 1–4, 7–10) → slide đánh số lại liền mạch. */
+   - Các bước “Đo tốc độ tức thời” trong PowerPoint thiếu bước 5–6 (chỉ có 1–4, 7–10) → slide đánh số lại liền mạch.
+   Rà soát 13/12/2026: thêm slide 12 (thí nghiệm, them: true) gồm hai video thật: kKk7R-KNwKI (thí nghiệm Bài 6 KNTT,
+     kênh Học Vật Lý với thầy Khiêm) và NiaoU2UX8mg (trolley + light gates, Mr Simon Science); không dùng mô phỏng vì không có
+     mô phỏng cổng quang điện ở nguồn được phép. Slide 12–24 cũ thành 13–25, đã sửa chỗ nhắc số slide. Sửa: IPA caliper
+     /ˈkælɪpə(r)/; nhận xét Bảng 6.2 không còn khẳng định “bi chuyển động đều” (bi lăn xuống máng nhanh dần); câu trả lời
+     “photogate reacts in about a millisecond” → “tự động, đọc đến 0,001 s”; bước 2 slide 13 (tiếng Anh) khớp “phần gốc của máng”.
+     Hình: chép hình bố trí dùng chung thành vl10-bai06/bo-tri-thi-nghiem.svg (nhãn song ngữ, bỏ chữ “máng nghiêng” đè mũi tên);
+     hình mới tia-qua-tam.svg (slide 14: tia qua tâm / tia quá cao). Thêm khbd (8 hoạt động, phủ slide 1–25).
+     Thầy xem lại: nhận xét Bảng 6.2 so với PowerPoint; nội dung hai video (mới kiểm tiêu đề). */
 window.BAI_GIANG = {
   ma: "vl10-bai06",
   tomTat: "../#/bai/bai-6-thuc-hanh-do-toc-do-cua-vat-chuyen-dong",
   tieuDe: { vi: "Bài 6. Thực hành: Đo tốc độ của vật chuyển động", en: "Lesson 6. Practical: Measuring the speed of a moving object" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai06.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 5 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, máy chiếu (hoặc TV), loa; bài giảng song ngữ này; mạng Internet nếu chiếu video thí nghiệm (slide 12).", en: "Computer, projector (or TV), speakers; this bilingual slideshow; Internet for the experiment videos (slide 12)." },
+        { vi: "Mỗi nhóm một bộ thí nghiệm theo SGK: đồng hồ đo thời gian hiện số, 2 cổng quang điện, nam châm điện và hộp công tắc kép, máng nghiêng có giá đỡ và thước, viên bi thép, thước cặp, khay hứng bi.", en: "One textbook set per group: digital timer, two photogates, electromagnet with switch box, ramp on a stand with a ruler, steel ball, vernier caliper, catching tray." },
+        { vi: "Một đồng hồ cần rung và băng giấy (nếu có) để giới thiệu; phiếu học tập câu 1 – 6; mẫu báo cáo thực hành in sẵn.", en: "A ticker-tape timer and paper tape (if available); worksheet questions 1–6; printed lab report forms." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn Bài 3 (sai số) và Bài 5 (tốc độ).", en: "Physics 10 textbook, notebook, calculator; review Lesson 3 (errors) and Lesson 5 (speed)." },
+        { vi: "Mỗi nhóm một máy tính hoặc điện thoại có bảng tính (Excel/Google Trang tính) nếu nhà trường cho phép; thẻ Đúng/Sai.", en: "One computer or phone with a spreadsheet per group (if allowed); TRUE/FALSE cards." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, ô chữ ôn Bài 4 – 5 và đặt vấn đề", en: "Warm-up: crossword and the problem of measuring speed" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Ôn khái niệm tốc độ, vận tốc; thấy được tốc độ là phép đo gián tiếp (đo s và t).", en: "Review speed and velocity; see that speed is an indirect measurement (measure s and t)." },
+        noiDung: { vi: "Mục tiêu, năng lực số, AI (slide 2–3); ô chữ 5 hàng, từ khoá SPEED (slide 4); câu hỏi “không có tốc kế thì đo tốc độ thế nào?” (slide 5).", en: "Objectives, digital skills and AI; a 5-row crossword with the keyword SPEED; how to measure speed without a speedometer." },
+        sanPham: { vi: "Các từ ô chữ và từ khoá SPEED; câu trả lời: đo quãng đường và thời gian rồi tính v = s/t.", en: "The crossword answers and SPEED; the answer: measure distance and time, then v = s/t." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, ổn định theo nhóm thực hành (“Sit with your lab group, please.”), nhắc chưa chạm dụng cụ; giới thiệu mục tiêu (slide 1–3); tổ chức ô chữ (slide 4): mỗi nhóm chọn một hàng, trả lời tiếng Anh 2 điểm.",
+          thucHien: "Nhóm nghe gợi ý, đánh vần từ bằng tiếng Anh; cá nhân suy nghĩ 30 giây câu hỏi slide 5 rồi nói với bạn.",
+          baoCao: "Nhóm trả lời từng hàng; một học sinh nêu cách đo tốc độ của viên bi; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: muốn biết tốc độ phải đo quãng đường và thời gian (phép đo gián tiếp); hôm nay đo tốc độ trung bình và tốc độ tức thời của viên bi thép."
+        } },
+      { ten: { vi: "Hình thành kiến thức I – II: Cách đo tốc độ; dụng cụ đo thời gian (đồng hồ hiện số, đồng hồ cần rung)", en: "How to measure speed; time-measuring instruments" }, slide: [6, 8], tiet: 1,
+        mucTieu: { vi: "Nêu mục đích, đại lượng cần đo; nắm nguyên lí, các chế độ MODE của đồng hồ hiện số với cổng quang điện; hiểu đồng hồ cần rung (0,02 s giữa hai chấm).", en: "State the aim and what to measure; know how a digital timer with photogates works and its MODEs; understand the ticker-tape timer (0.02 s between dots)." },
+        noiDung: { vi: "Câu 1, 2 (slide 6); bảng MODE A, B, A + B, A ↔ B, T và nút RESET (slide 7); băng giấy đồng hồ cần rung, ví dụ 1,2 cm → 0,6 m/s (slide 8).", en: "Questions 1 and 2; the MODE table and RESET; the ticker tape, 1.2 cm → 0.6 m/s." },
+        sanPham: { vi: "Câu trả lời câu 1, 2; học sinh chọn đúng MODE A ↔ B; lời giải 0,6 m/s.", en: "Answers to questions 1 and 2; the right MODE (A ↔ B); the answer 0.6 m/s." },
+        toChuc: {
+          chuyenGiao: "GV giao nhóm thảo luận câu 1, 2 (slide 6, 3 phút); phát đồng hồ hiện số thật, yêu cầu tìm nút MODE, RESET và xoay núm khi GV đọc tên chế độ bằng tiếng Anh (slide 7); giới thiệu đồng hồ cần rung (slide 8).",
+          thucHien: "Học sinh thao tác trên đồng hồ thật, trả lời câu hỏi chọn MODE; tính tốc độ từ băng giấy vào vở.",
+          baoCao: "Đại diện nhóm trả lời; lớp bấm chọn đáp án câu hỏi nhanh slide 7, 8.",
+          ketLuan: "GV chốt: đồng hồ hiện số đo đến 0,001 s, đo tự động nhờ cổng quang điện; luôn bấm RESET trước mỗi lần đo; đồng hồ cần rung: hai chấm liên tiếp cách nhau 0,02 s."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Dụng cụ, thiết kế phương án, phiếu học tập câu 1 – 4 và xem trước thí nghiệm", en: "Apparatus, planning the method, worksheet and experiment preview" }, slide: [9, 12], tiet: 1,
+        mucTieu: { vi: "Nhận biết và lắp được bộ dụng cụ; đề xuất, so sánh phương án (bấm giây – cổng quang điện); nêu cách đo tốc độ trung bình (v = s/t, MODE A ↔ B) và tốc độ tức thời (v = d/t, MODE A hoặc B).", en: "Know and set up the apparatus; suggest and compare methods; explain how to find average speed (v = s/t) and instantaneous speed (v = d/t)." },
+        noiDung: { vi: "Danh mục dụng cụ, an toàn, sơ đồ bố trí (slide 9); bảng ưu – nhược điểm hai phương án (slide 10); phiếu học tập câu 1 – 4 (slide 11); hai video thí nghiệm thật (slide 12, phần thêm).", en: "Apparatus list, safety, set-up diagram; advantages and disadvantages of two methods; worksheet questions 1–4; two real experiment videos (extra)." },
+        sanPham: { vi: "Phiếu kiểm tra dụng cụ của nhóm; bảng so sánh phương án; câu trả lời câu 1 – 4; bộ thí nghiệm lắp sẵn cuối Tiết 1.", en: "Each group's apparatus checklist; the comparison table; answers 1–4; the apparatus set up at the end of Period 1." },
+        toChuc: {
+          chuyenGiao: "GV yêu cầu nhóm trưởng kiểm tra dụng cụ theo danh mục (slide 9, “Group leaders, check your equipment.”), nhắc an toàn; giao điền bảng ưu – nhược điểm (slide 10, 3 phút) và mỗi nhóm trả lời một câu trong phiếu (slide 11); nếu còn giờ chiếu video slide 12.",
+          thucHien: "Nhóm kiểm tra, lắp máng, nam châm điện, cổng quang điện theo sơ đồ; thảo luận phương án; ghi câu trả lời phiếu; quan sát video, ghi thứ tự các bước.",
+          baoCao: "Nhóm báo cáo bảng so sánh và câu trả lời; nhóm khác bổ sung.",
+          ketLuan: "GV chốt phương án 2 (đồng hồ hiện số + cổng quang điện), công thức v = s/t và v = d/t; giao các nhóm lắp sẵn bộ thí nghiệm, xem video slide 12 ở nhà nếu chưa xem."
+        } },
+      { ten: { vi: "Luyện tập (thực hành): tiến hành đo tốc độ trung bình và tốc độ tức thời", en: "Practice: doing the experiment" }, slide: [13, 14], tiet: 2,
+        mucTieu: { vi: "Thực hiện đúng các bước đo; thu thập số liệu trung thực vào Bảng 6.1, 6.2; xử lí sự cố khi vận hành thiết bị.", en: "Follow the steps; record honest data in Tables 6.1 and 6.2; fix equipment problems." },
+        noiDung: { vi: "Đo tốc độ trung bình: MODE A ↔ B, đo s = EF, 3 lần (slide 13); đo tốc độ tức thời: thước cặp đo d, MODE A hoặc B, tia qua tâm bi, 3 lần (slide 14).", en: "Average speed: MODE A ↔ B, measure s = EF, three runs; instantaneous speed: caliper for d, MODE A or B, beam through the centre, three runs." },
+        sanPham: { vi: "Bảng 6.1, 6.2 với số liệu thật của nhóm.", en: "Tables 6.1 and 6.2 with each group's real data." },
+        toChuc: {
+          chuyenGiao: "GV nêu nhiệm vụ và thời gian: “Start the experiment now. You have fifteen minutes for both parts.”; nhắc bấm RESET mỗi lần, đo khoảng cách giữa hai tia, chỉnh tia qua tâm bi.",
+          thucHien: "Nhóm phân công: 1 bạn thả bi, 1 bạn đọc đồng hồ, 1 bạn ghi bảng, 1 bạn đo s, d; GV đi quanh lớp kiểm tra thao tác, hỗ trợ sự cố.",
+          baoCao: "Mỗi nhóm đọc nhanh một kết quả t để GV ghi lên bảng chung.",
+          ketLuan: "GV nhận xét thao tác, nhắc trung thực với số liệu (không sửa số đo); số đo bất thường phải đo lại."
+        } },
+      { ten: { vi: "Luyện tập: xử lí số liệu, tính sai số, trả lời câu 5 – 6", en: "Practice: processing data and errors" }, slide: [15, 18], tiet: 2,
+        mucTieu: { vi: "Tính giá trị trung bình, sai số tuyệt đối, sai số tỉ đối, viết kết quả v = v̄ ± Δv; nêu nguyên nhân sai số và cách khắc phục sự cố.", en: "Find the mean, absolute and relative errors; write v = v̄ ± Δv; give causes of error and fixes." },
+        noiDung: { vi: "Công thức sai số (slide 15); Bảng 6.1 mẫu: v = 0,643 ± 0,003 m/s (slide 16); Bảng 6.2 mẫu: v = 0,63 ± 0,04 m/s (slide 17); câu 5 – 6 và bảng xử lí sự cố (slide 18).", en: "Error formulas; Table 6.1 sample: 0.643 ± 0.003 m/s; Table 6.2 sample: 0.63 ± 0.04 m/s; questions 5–6 and troubleshooting." },
+        sanPham: { vi: "Kết quả đo của nhóm dạng v = v̄ ± Δv; nhận xét so sánh hai tốc độ; câu trả lời câu 5, 6.", en: "Each group's result as v = v̄ ± Δv; a comment comparing the two speeds; answers 5 and 6." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu công thức (slide 15), giải mẫu Bảng 6.1 (slide 16); giao nhóm tự tính với số liệu của nhóm (“Now use your own data and calculate in the same way.”) và so sánh với Bảng 6.2 (slide 17).",
+          thucHien: "Nhóm tính bằng máy tính cầm tay; trả lời câu 5 – 6; đối chiếu bảng xử lí sự cố nếu số liệu lệch nhiều.",
+          baoCao: "Hai nhóm trình bày kết quả và nhận xét; lớp so sánh sai số tỉ đối của hai phép đo (≈ 0,5% và ≈ 6%).",
+          ketLuan: "GV chốt cách viết kết quả, giải thích vì sao sai số tỉ đối của tốc độ tức thời lớn (t rất nhỏ); lưu ý bi lăn xuống máng thực ra nhanh dần."
+        } },
+      { ten: { vi: "Vận dụng – Năng lực số và tích hợp AI: lưu, xử lí số liệu bằng bảng tính; hệ thống đo tự động", en: "Digital skills and AI: spreadsheets and automatic measurement" }, slide: [19, 20], tiet: 2,
+        mucTieu: { vi: "Tổ chức, lưu trữ, truy xuất số liệu bằng bảng tính (1.3.NC1a, 5.2.NC1b); mô tả hệ thống đo tự động đầu vào – xử lí – đầu ra và quy trình thu thập – xử lí – đánh giá như phát triển công cụ AI (NLc, NLd).", en: "Organise and store data in a spreadsheet; describe an automatic measuring system and the collect–process–evaluate steps of AI." },
+        noiDung: { vi: "Đặt tên tệp, hàm AVERAGE, ABS, công thức tính v, quản lí phiên bản (slide 19); sơ đồ khối hệ thống đo tự động, câu hỏi dữ liệu đầu vào (slide 20).", en: "File names, AVERAGE and ABS, the speed formula, versions; the block diagram and the input question." },
+        sanPham: { vi: "Tệp bảng tính của nhóm (đặt tên đúng quy ước); sơ đồ đầu vào – xử lí – đầu ra trong báo cáo.", en: "Each group's spreadsheet file; the input–processing–output diagram in the report." },
+        toChuc: {
+          chuyenGiao: "GV làm mẫu nhập số liệu và hàm trên máy chiếu (slide 19); nêu câu hỏi “In a photogate system, what is the input data?” (slide 20).",
+          thucHien: "Nhóm nhập số liệu của mình vào bảng tính (không có máy: kẻ bảng giấy, nhập ở nhà); ghi chú đầu vào, xử lí, đầu ra.",
+          baoCao: "Một nhóm chiếu tệp bảng tính; lớp chọn đáp án câu hỏi slide 20.",
+          ketLuan: "GV chốt: dữ liệu số phải được tổ chức rõ ràng, giữ số liệu gốc; máy đo nhanh và chính xác nhưng con người vẫn phải đánh giá kết quả."
+        } },
+      { ten: { vi: "Luyện tập: trò chơi hộp quà bí mật", en: "Practice: mystery boxes" }, slide: [21, 21], tiet: 2,
+        mucTieu: { vi: "Củng cố cách chọn MODE, công thức v = s/t, v = d/t, cách tính sai số; luyện nói tiếng Anh.", en: "Practise choosing the MODE, v = s/t, v = d/t and errors; practise English." },
+        noiDung: { vi: "8 hộp: MODE A; 0,80 m/s; 0,8 m/s; hộp may mắn; t̄ = 0,252 s, Δt̄ ≈ 0,001 s; đồng hồ cần rung; ưu điểm đồng hồ hiện số; vì sao bấm RESET.", en: "Eight boxes: MODE A; 0.80 m/s; 0.8 m/s; lucky box; 0.252 s and 0.001 s; ticker tape; digital timer; RESET." },
+        sanPham: { vi: "Câu trả lời các hộp; điểm của các nhóm.", en: "Answers; group scores." },
+        toChuc: {
+          chuyenGiao: "GV phổ biến luật (tiếng Anh 2 điểm, tiếng Việt 1 điểm, 20 giây thảo luận).",
+          thucHien: "Các nhóm lần lượt chọn hộp và trả lời.",
+          baoCao: "Đại diện nhóm trả lời; GV bấm xem đáp án.",
+          ketLuan: "GV sửa lỗi đổi đơn vị (cm → m) và cách làm tròn sai số."
+        } },
+      { ten: { vi: "Củng cố, tổng kết, mẫu báo cáo và thu dọn thiết bị", en: "Review, lab report and tidying up" }, slide: [22, 25], tiet: 2,
+        mucTieu: { vi: "Hệ thống thuật ngữ và kiến thức; giao báo cáo thực hành; rèn trách nhiệm bảo quản thiết bị.", en: "Sum up words and knowledge; give the lab report task; take care of the equipment." },
+        noiDung: { vi: "Ghép thẻ Anh – Việt (slide 22); đúng/sai (slide 23, phần thêm); Ghi nhớ và mẫu báo cáo 5 mục (slide 24); chào lớp (slide 25).", en: "Match the cards; true or false (extra); Remember box and the 5-part report; goodbye." },
+        sanPham: { vi: "Kết quả trò chơi; báo cáo thực hành nộp theo nhóm buổi sau; dụng cụ được tắt, cất đủ.", en: "Game results; a group lab report next lesson; equipment switched off and put away." },
+        toChuc: {
+          chuyenGiao: "GV mời mỗi nhóm cử 1 bạn ghép thẻ (slide 22); nếu còn giờ chơi đúng/sai (slide 23); chiếu mẫu báo cáo (slide 24); yêu cầu “Switch off the timer and the electromagnet.”",
+          thucHien: "Học sinh đọc to thuật ngữ khi ghép; nhóm tắt thiết bị, kiểm tra và trả dụng cụ.",
+          baoCao: "Nhóm trưởng báo cáo dụng cụ đủ, nguyên vẹn.",
+          ketLuan: "GV nhận xét tiết thực hành, giao nộp báo cáo và tệp bảng tính, đọc trước Bài 7; chào lớp (slide 25)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -44,7 +150,7 @@ window.BAI_GIANG = {
         ["Do not touch the equipment until I say so.", "Chưa chạm vào dụng cụ khi thầy/cô chưa cho phép."]
       ],
       tu: [["practical", "/ˈpræktɪkl/", "thực hành"], ["digital timer", "/ˈdɪdʒɪtl ˈtaɪmə(r)/", "đồng hồ đo thời gian hiện số"], ["photogate", "/ˈfəʊtəʊɡeɪt/", "cổng quang điện"]],
-      meo: "Bài thực hành 2 tiết (Phụ lục III: tuần 5). Tiết 1: khởi động ôn Bài 4–5, I. Cách đo tốc độ trong phòng thí nghiệm, II. Dụng cụ đo thời gian (đồng hồ hiện số, đồng hồ cần rung), III. Dụng cụ, thiết kế phương án, phiếu học tập câu 1–4 (slide 1–11). Tiết 2: tiến hành đo tốc độ trung bình và tốc độ tức thời, xử lí số liệu (Bảng 6.1, 6.2), sai số, năng lực số/AI, luyện tập, báo cáo (slide 12–23). Chuẩn bị trước: mỗi nhóm 1 bộ thí nghiệm, phiếu báo cáo in sẵn. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài thực hành 2 tiết (Phụ lục III: tuần 5). Tiết 1: khởi động ôn Bài 4–5, I. Cách đo tốc độ trong phòng thí nghiệm, II. Dụng cụ đo thời gian (đồng hồ hiện số, đồng hồ cần rung), III. Dụng cụ, thiết kế phương án, phiếu học tập câu 1–4 (slide 1–12; slide 12 xem video thí nghiệm là phần thêm). Tiết 2: tiến hành đo tốc độ trung bình và tốc độ tức thời, xử lí số liệu (Bảng 6.1, 6.2), sai số, năng lực số/AI, luyện tập, báo cáo (slide 13–24). Chuẩn bị trước: mỗi nhóm 1 bộ thí nghiệm, phiếu báo cáo in sẵn. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -67,7 +173,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Which is more accurate: a hand stopwatch or a digital timer? Make a guess.", "Cách nào chính xác hơn: bấm giây bằng tay hay đồng hồ hiện số? Em thử đoán.", "The digital timer with photogates (đồng hồ hiện số với cổng quang điện)."]],
       lenh: [["Read the objectives after me.", "Đọc mục tiêu theo thầy/cô."]],
-      tu: [["vernier caliper", "/ˈvɜːniə kəˈlɪpə(r)/", "thước cặp"], ["steel ball", "/stiːl bɔːl/", "viên bi thép"], ["error", "/ˈerə(r)/", "sai số"]],
+      tu: [["vernier caliper", "/ˈvɜːniə ˈkælɪpə(r)/", "thước cặp"], ["steel ball", "/stiːl bɔːl/", "viên bi thép"], ["error", "/ˈerə(r)/", "sai số"]],
       meo: "Mục tiêu rút gọn từ “Yêu cầu cần đạt” của Phụ lục I (kiến thức – năng lực – phẩm chất), giữ đúng ý, không thêm."
     },
 
@@ -94,7 +200,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Where do you keep your lab data so you can find it again?", "Em lưu số liệu thí nghiệm ở đâu để tìm lại được?", "In a notebook and a spreadsheet file with a clear name (vở và tệp bảng tính đặt tên rõ ràng)."]],
       tu: [["sensor", "/ˈsensə(r)/", "cảm biến"], ["data", "/ˈdeɪtə/", "dữ liệu"], ["accurate", "/ˈækjərət/", "chính xác"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 10 (so sánh phương án), slide 17 (sự cố kĩ thuật), slide 18 (lưu dữ liệu bảng tính) và slide 19 (hệ thống đo tự động, quy trình AI)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 10 (so sánh phương án), slide 12 (video thí nghiệm thật), slide 18 (sự cố kĩ thuật), slide 19 (lưu dữ liệu bảng tính) và slide 20 (hệ thống đo tự động, quy trình AI)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -265,7 +371,7 @@ window.BAI_GIANG = {
             { vi: "Thước cặp đo đường kính viên bi", en: "A vernier caliper for the ball's diameter" }
           ], so: true },
             { p: { vi: "**An toàn:** cắm điện đúng điện áp; lắp giá, máng chắc chắn; đặt khay hứng bi ở cuối máng; tắt đồng hồ và nam châm điện khi làm xong.", en: "**Safety:** use the right voltage; fix the stand and ramp firmly; put a tray at the end to catch the ball; switch off the timer and the electromagnet when you finish." } } ],
-          [ { hinh: "../bai/hinh/vl10-b06-bo-tri-thi-nghiem.svg", w: 520, h: 396, alt: "Máng nghiêng, nam châm điện giữ viên bi, hai cổng quang điện E và F cách nhau s, nối với đồng hồ hiện số MODE A↔B",
+          [ { hinh: "vl10-bai06/bo-tri-thi-nghiem.svg", w: 520, h: 396, alt: "Máng nghiêng, nam châm điện giữ viên bi, hai cổng quang điện E và F cách nhau s, nối với đồng hồ hiện số MODE A↔B",
               chu: { vi: "Bố trí thí nghiệm (theo Hình 6.6 SGK).", en: "The set-up (after Figure 6.6 in the textbook)." } } ]
         ] }
       ],
@@ -335,7 +441,63 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Phiếu học tập” câu 1 – 4 và các bước trả lời (tốc độ trung bình: đo EF, đo thời gian ít nhất 3 lần, lập bảng, v = s/t; tốc độ tức thời: đo đường kính bi, đọc thời gian ở cổng E hoặc F, v = d/t). Hết Tiết 1: các nhóm lắp sẵn bộ thí nghiệm."
     },
 
-    /* ===== 12. Tiến hành: đo tốc độ trung bình ===== */
+    /* ===== 12. Góc thí nghiệm: hai video thí nghiệm thật (thêm 13/12/2026) ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Xem trước thí nghiệm: hai video thí nghiệm thật", en: "Preview the experiment: two real videos" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Thực hành đo tốc độ của vật chuyển động – Bài 6, Vật lí 10 KNTT", en: "Measuring the speed of a moving object – Lesson 6, Physics 10 (real experiment)" },
+              yt: "kKk7R-KNwKI",
+              nguon: "YouTube – kênh Học Vật Lý với thầy Khiêm, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Thực hành đo tốc độ của vật chuyển động, bài 6, vật lí 10, kết nối tri thức với cuộc sống #gdpt2018”, tác giả Học Vật Lý với thầy Khiêm",
+              ds: [
+                { vi: "Trước khi xem: kể tên các dụng cụ và chế độ MODE cần dùng (A ↔ B; A hoặc B).", en: "Before watching: name the apparatus and the MODEs we need (A ↔ B; A or B)." },
+                { vi: "Khi xem: chú ý cách đặt bi vào nam châm điện, bấm RESET, đọc số chỉ đồng hồ.", en: "While watching: notice how the ball is held by the electromagnet, when RESET is pressed and how the timer is read." },
+                { vi: "Sau khi xem: nhóm thống nhất thứ tự các bước sẽ làm ở Tiết 2.", en: "After watching: agree on the order of the steps for Period 2." }
+              ],
+              ghi: { vi: "Video tiếng Việt: thầy/cô tắt tiếng, tự thuyết minh bằng các câu tiếng Anh ngắn ở phần lời giảng.", en: "The video is in Vietnamese: mute it and describe the steps in short English sentences." }
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Xe lăn xuống máng nghiêng qua hai cổng quang điện (tiếng Anh)", en: "Acceleration of a trolley down a ramp with light gates" },
+              yt: "NiaoU2UX8mg",
+              nguon: "YouTube – kênh Mr Simon Science, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Acceleration of a trolley down a ramp with light gates - GCSE Physics Demo”, tác giả Mr Simon Science",
+              ds: [
+                { vi: "Từ mới: light gate = cổng quang điện (tiếng Anh – Anh); card = tấm chắn sáng gắn trên xe.", en: "New words: a light gate is a photogate; the card on the trolley blocks the beam." },
+                { vi: "Dự đoán: tốc độ ở cổng thứ hai lớn hơn hay bằng tốc độ ở cổng thứ nhất?", en: "Predict: is the speed at the second gate bigger than, or equal to, the speed at the first gate?" },
+                { vi: "Quan sát số liệu trong video; tốc độ ở mỗi cổng = bề rộng tấm chắn / thời gian chắn (giống v = d / t).", en: "Watch the readings; the speed at each gate = card width ÷ blocking time (like v = d / t)." },
+                { vi: "Kết luận: vật lăn xuống máng nghiêng chuyển động nhanh dần.", en: "Conclusion: an object rolling down a ramp speeds up." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Before we do the experiment, let's watch it once.", "Trước khi làm thí nghiệm, chúng ta xem nó một lần."],
+        ["Look at the timer. When does the teacher press RESET?", "Nhìn đồng hồ. Khi nào thầy bấm RESET?"],
+        ["In the second video, the card on the trolley works like the ball's diameter.", "Trong video thứ hai, tấm chắn trên xe đóng vai trò như đường kính viên bi."],
+        ["Speed equals the card width divided by the blocking time. The trolley is faster at the second gate.", "Tốc độ bằng bề rộng tấm chắn chia cho thời gian chắn cổng. Ở cổng thứ hai xe nhanh hơn."]
+      ],
+      hoiGV: [
+        ["Which MODE do we need for the average speed in the video's experiment?", "Thí nghiệm trong video cần MODE nào để đo tốc độ trung bình?", "MODE A ↔ B (from gate E to gate F)."],
+        ["A 2.0 cm card blocks a gate for 0.040 s. What is the speed?", "Tấm chắn 2,0 cm che cổng trong 0,040 s. Tốc độ bằng bao nhiêu?", "v = 0.020 ÷ 0.040 = 0.50 m/s (0,50 m/s)."]
+      ],
+      lenh: [
+        ["Watch carefully and write down the steps.", "Quan sát kĩ và ghi lại các bước."],
+        ["Work in your lab group. Plan your experiment for next period.", "Làm theo nhóm thực hành. Lên kế hoạch thí nghiệm cho tiết sau."]
+      ],
+      tu: [["light gate", "/laɪt ɡeɪt/", "cổng quang điện (Anh – Anh)"], ["card", "/kɑːd/", "tấm chắn sáng"], ["blocking time", "/ˈblɒkɪŋ taɪm/", "thời gian chắn cổng"]],
+      meo: "Slide thêm (13/12/2026), dùng cuối Tiết 1 hoặc giao xem ở nhà trước Tiết 2. Video 1 (tiếng Việt) đúng thí nghiệm SGK: máng nghiêng, nam châm điện, cổng quang điện, đồng hồ hiện số. Video 2 (tiếng Anh, GCSE – Anh) dùng xe lăn và hai light gates: cho thấy tốc độ ở cổng sau lớn hơn → bổ sung cho nhận xét ở slide 17 (bi lăn xuống máng thực ra nhanh dần). Bài là bài thực hành nên không dùng mô phỏng (không tìm được mô phỏng cổng quang điện trong các nguồn được phép: PhET, oPhysics, GeoGebra, walter-fendt). Đã tính lại câu hỏi: 0,020 / 0,040 = 0,50 m/s.",
+      them: true
+    },
+
+    /* ===== 13. Tiến hành: đo tốc độ trung bình ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · Tiến hành thí nghiệm", en: "Period 2 · Doing the experiment" },
@@ -343,7 +505,7 @@ window.BAI_GIANG = {
       khoi: [
         { ds: [
           { vi: "Bố trí thí nghiệm như Hình 6.6.", en: "Set up the apparatus as in Figure 6.6." },
-          { vi: "Nới vít hãm, đặt cổng quang điện E cách chân phần gốc của máng nghiêng một khoảng thích hợp, vặn chặt.", en: "Loosen the screw, put gate E at a suitable distance from the top end of the ramp, and tighten it." },
+          { vi: "Nới vít hãm, đặt cổng quang điện E cách chân phần gốc của máng nghiêng một khoảng thích hợp, vặn chặt.", en: "Loosen the screw, put gate E at a suitable distance from the start of the ramp, and tighten it." },
           { vi: "Nối hai cổng E, F vào hai ổ cắm A, B ở mặt sau đồng hồ.", en: "Connect gates E and F to sockets A and B at the back of the timer." },
           { vi: "Đặt MODE ở chế độ **A ↔ B**.", en: "Set the MODE to **A ↔ B**." },
           { vi: "Dịch cổng F đến vị trí thích hợp, vặn chặt; đo quãng đường **s = EF**, ghi vào Bảng 6.1.", en: "Move gate F to a suitable place and tighten it; measure **s = EF** and write it in Table 6.1." },
@@ -361,16 +523,17 @@ window.BAI_GIANG = {
       hoiGV: [["What happens if you forget to press RESET?", "Nếu quên bấm RESET thì sao?", "The timer may add the new time to the old one, so the reading is wrong (số chỉ cộng dồn, kết quả sai)."]],
       lenh: [["Start the experiment now. You have fifteen minutes for both parts.", "Bắt đầu thí nghiệm. Các em có 15 phút cho cả hai phần."], ["Record every reading in the table.", "Ghi mọi số đo vào bảng."]],
       tu: [["screw", "/skruː/", "vít"], ["tighten", "/ˈtaɪtn/", "vặn chặt"], ["record", "/rɪˈkɔːd/", "ghi lại"]],
-      meo: "Theo PowerPoint của thầy, “Tiến hành thí nghiệm – Đo tốc độ trung bình” bước 1 – 10 (bước 10 trong PowerPoint: “dịch chuyển cổng quang điện ra xa dần nam châm điện, thực hiện lại các thao tác 6, 7, 8, 9 ba lần”). Thời gian đo thực tế ở slide 12 và 13 cộng lại khoảng 15 phút; nếu nhóm làm chậm, giảm còn 3 lần đo mỗi phần."
+      meo: "Theo PowerPoint của thầy, “Tiến hành thí nghiệm – Đo tốc độ trung bình” bước 1 – 10 (bước 10 trong PowerPoint: “dịch chuyển cổng quang điện ra xa dần nam châm điện, thực hiện lại các thao tác 6, 7, 8, 9 ba lần”). Thời gian đo thực tế ở slide 13 và 14 cộng lại khoảng 15 phút; nếu nhóm làm chậm, giảm còn 3 lần đo mỗi phần."
     },
 
-    /* ===== 13. Tiến hành: đo tốc độ tức thời ===== */
+    /* ===== 14. Tiến hành: đo tốc độ tức thời ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Tiến hành thí nghiệm", en: "Period 2 · Doing the experiment" },
       tieu: { vi: "Đo tốc độ tức thời (MODE A hoặc B)", en: "Measuring the instantaneous speed (MODE A or B)" },
       khoi: [
-        { ds: [
+        { cot: [
+          [ { ds: [
           { vi: "Nới vít cổng quang điện, dịch đến vị trí thích hợp và vặn chặt.", en: "Loosen the photogate screw, move the gate to a suitable place and tighten it." },
           { vi: "Dùng **thước cặp** đo đường kính d của viên bi, ghi vào Bảng 6.2.", en: "Measure the ball's diameter d with the **vernier caliper**; write it in Table 6.2." },
           { vi: "Bật công tắc nguồn đồng hồ, vặn MODE về **A** (cổng nối ổ A) hoặc **B** (cổng nối ổ B).", en: "Switch on the timer; set MODE to **A** (gate in socket A) or **B** (gate in socket B)." },
@@ -379,8 +542,11 @@ window.BAI_GIANG = {
           { vi: "Nhấn nút hộp công tắc kép: bi lăn xuống, đi qua cổng quang điện.", en: "Press the switch: the ball rolls down through the photogate." },
           { vi: "Ghi thời gian t bi chắn cổng hiển thị trên đồng hồ.", en: "Write down the blocking time t on the display." },
           { vi: "Lặp lại bước 4 – 7 ba lần, ghi kết quả.", en: "Repeat steps 4 – 7 three times and record the results." }
-        ], so: true },
-        { p: { vi: "**Chú ý:** điều chỉnh độ cao cổng sao cho tia hồng ngoại đi qua **tâm** viên bi, nếu không đoạn bi chắn tia ngắn hơn d.", en: "**Note:** adjust the gate height so the infrared beam passes through the **centre** of the ball; otherwise the blocked length is shorter than d." } }
+        ], so: true } ],
+          [ { p: { vi: "**Chú ý:** điều chỉnh độ cao cổng sao cho tia hồng ngoại đi qua **tâm** viên bi, nếu không đoạn bi chắn tia ngắn hơn d.", en: "**Note:** adjust the gate height so the infrared beam passes through the **centre** of the ball; otherwise the blocked length is shorter than d." } },
+            { hinh: "vl10-bai06/tia-qua-tam.svg", w: 800, h: 430, alt: "Nhìn ngang: a) tia hồng ngoại đi qua tâm bi, đoạn bi chắn tia bằng d; b) tia đặt quá cao, đoạn chắn tia ngắn hơn d nên thời gian đo ngắn, tốc độ tính ra lớn hơn",
+              chu: { vi: "Tia qua tâm: đoạn chắn tia = d. Tia quá cao: đoạn chắn < d → t nhỏ → v = d/t lớn hơn thực tế.", en: "Beam through the centre: blocked length = d. Beam too high: blocked length < d → t too short → v = d/t too big." } } ]
+        ] }
       ],
       giang: [
         ["Now we measure the instantaneous speed at one gate.", "Bây giờ ta đo tốc độ tức thời tại một cổng."],
@@ -389,10 +555,10 @@ window.BAI_GIANG = {
       hoiGV: [["The beam is too high and only cuts the top of the ball. Is the measured time too long or too short?", "Tia sáng đặt quá cao, chỉ cắt phần đỉnh viên bi. Thời gian đo được dài hơn hay ngắn hơn thực tế?", "Too short – so the calculated speed is too big (ngắn hơn, nên tốc độ tính ra lớn hơn thực tế)."]],
       lenh: [["Read the caliper carefully: main scale first, then the vernier.", "Đọc thước cặp cẩn thận: thang chính trước, du xích sau."]],
       tu: [["centre", "/ˈsentə(r)/", "tâm"], ["main scale", "/meɪn skeɪl/", "thang chính"], ["vernier scale", "/ˈvɜːniə skeɪl/", "du xích"]],
-      meo: "Theo PowerPoint của thầy, “Tiến hành thí nghiệm – Đo tốc độ tức thời” (PowerPoint có bước 1–4 và 7–10, thiếu 5–6; ở đây đánh số lại liền mạch 1–8, giữ đúng nội dung). Chú ý tia qua tâm viên bi lấy từ trang bài học (nguyên nhân sai số)."
+      meo: "Theo PowerPoint của thầy, “Tiến hành thí nghiệm – Đo tốc độ tức thời” (PowerPoint có bước 1–4 và 7–10, thiếu 5–6; ở đây đánh số lại liền mạch 1–8, giữ đúng nội dung). Chú ý tia qua tâm viên bi lấy từ trang bài học (nguyên nhân sai số); hình tia-qua-tam.svg (mới, 13/12/2026) minh hoạ câu hỏi: tia đặt cao 5/7 bán kính thì đoạn chắn ≈ 0,7d."
     },
 
-    /* ===== 14. Xử lí số liệu: công thức ===== */
+    /* ===== 15. Xử lí số liệu: công thức ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Báo cáo kết quả", en: "Period 2 · Reporting results" },
@@ -424,7 +590,7 @@ window.BAI_GIANG = {
       meo: "Công thức sai số theo Bài 3 SGK KNTT và trang bài học (PowerPoint chỉ còn số liệu, công thức bị mất). Δt_dc lấy bằng độ chia nhỏ nhất 0,001 s; Δs lấy theo PowerPoint (0,0005 m – nửa độ chia 1 mm của thước trên máng)."
     },
 
-    /* ===== 15. Bảng 6.1 ===== */
+    /* ===== 16. Bảng 6.1 ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · Báo cáo kết quả", en: "Period 2 · Reporting results" },
@@ -455,7 +621,7 @@ window.BAI_GIANG = {
       meo: "Số liệu lấy đúng PowerPoint của thầy (Bảng 6.1: s = 0,5 m; Δs = 0,0005 m; t = 0,777; 0,780; 0,776 s; trung bình 0,778 s; Δt₁ = 0,001, Δt₂ = 0,002, Δt₃ = 0,002 s; sai số 0,002 s). Đã tính lại: t̄ = 0,7777 ≈ 0,778 s; Δt̄ = 0,0017 ≈ 0,002 s; v̄ = 0,6427 m/s; δv = 0,49%; Δv = 0,0031 m/s. Nếu chỉ dùng sai số ngẫu nhiên 0,002 s (không cộng Δt_dc): δv = 0,36%, Δv ≈ 0,002 m/s."
     },
 
-    /* ===== 16. Bảng 6.2 ===== */
+    /* ===== 17. Bảng 6.2 ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Báo cáo kết quả", en: "Period 2 · Reporting results" },
@@ -472,12 +638,12 @@ window.BAI_GIANG = {
         { ds: [
           { vi: "Δt ≈ 0,001 + 0,001 = 0,002 s; v̄ = 0,020 / 0,032 = **0,625 m/s**.", en: "Δt ≈ 0.001 + 0.001 = 0.002 s; v̄ = 0.020 ÷ 0.032 = **0.625 m/s**." },
           { vi: "δv = 0,00002 / 0,020 + 0,002 / 0,032 ≈ 0,1% + 6,3% = 6,4%; Δv ≈ 0,04 m/s → **v = 0,63 ± 0,04 m/s**.", en: "δv = 0.00002 / 0.020 + 0.002 / 0.032 ≈ 0.1% + 6.3% = 6.4%; Δv ≈ 0.04 m/s → **v = 0.63 ± 0.04 m/s**." },
-          { vi: "**Nhận xét:** tốc độ trung bình (0,643 m/s) gần bằng tốc độ tức thời (0,625 m/s) → trong đoạn đo, viên bi gần như chuyển động đều.", en: "**Comment:** the average speed (0.643 m/s) is close to the instantaneous speed (0.625 m/s) → in this part of the ramp the ball moves almost uniformly." }
+          { vi: "**Nhận xét:** tốc độ trung bình (0,643 m/s) gần bằng tốc độ tức thời (0,625 m/s) → trên đoạn đo ngắn này tốc độ thay đổi không nhiều. (Thực ra bi lăn xuống máng nghiêng chuyển động nhanh dần: đặt cổng ở E rồi ở F để so sánh.)", en: "**Comment:** the average speed (0.643 m/s) is close to the instantaneous speed (0.625 m/s) → over this short part of the ramp the speed changes only a little. (A ball rolling down a ramp really speeds up: put the gate at E, then at F, and compare.)" }
         ] }
       ],
       giang: [
         ["The blocking time is very short, so its relative error is big.", "Thời gian chắn cổng rất ngắn nên sai số tỉ đối lớn."],
-        ["The two speeds are close, so the ball moves almost uniformly here.", "Hai tốc độ gần bằng nhau nên ở đoạn này bi gần như chuyển động đều."]
+        ["The two speeds are close, but the ball is really speeding up. Measure at gate F and you will see a bigger speed.", "Hai tốc độ gần bằng nhau, nhưng thực ra bi đang nhanh dần. Đo ở cổng F em sẽ thấy tốc độ lớn hơn."]
       ],
       hoiGV: [["Why is the relative error here (6.4%) much bigger than in Table 6.1 (0.49%)?", "Vì sao sai số tỉ đối ở đây (6,4%) lớn hơn nhiều so với Bảng 6.1 (0,49%)?", "t is only 0.032 s, so an error of 0.002 s is a big part of it (t rất nhỏ)."]],
       lenh: [["Compare your two speeds and write a comment.", "So sánh hai tốc độ của nhóm em và viết nhận xét."]],
@@ -485,7 +651,7 @@ window.BAI_GIANG = {
       meo: "Số liệu lấy đúng PowerPoint của thầy (Bảng 6.2: d = 0,02 m; Δd = 0,00002 m; t = 0,033; 0,032; 0,031 s; trung bình 0,032 s; Δt = 0,001; 0,000; 0,001 s; sai số 0,001 s; nhận xét “tốc độ trung bình gần bằng tốc độ tức thời, viên bi gần như chuyển động đều”). Đã tính lại: v̄ = 0,625 m/s; δv = 6,35%; Δv = 0,040 m/s. Lưu ý thêm cho giáo viên: bi lăn xuống máng nghiêng thực chất nhanh dần; nếu đặt cổng ở vị trí khác nhau (bước 10), học sinh sẽ thấy tốc độ tức thời tăng dần – dẫn sang Bài 7, 8."
     },
 
-    /* ===== 17. Sai số và chọn MODE ===== */
+    /* ===== 18. Sai số và chọn MODE ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Báo cáo kết quả", en: "Period 2 · Reporting results" },
@@ -520,7 +686,7 @@ window.BAI_GIANG = {
       meo: "Câu 5, 6 theo PowerPoint của thầy (sai số do dụng cụ đo thời gian, đo quãng đường; giảm sai số: đo nhiều lần, cẩn thận, cải tiến bộ thí nghiệm; MODE A ↔ B và MODE B – ở đây ghi “A hoặc B” vì tuỳ cổng nối ổ nào). Bảng xử lí sự cố bổ sung theo năng lực số 5.1.NC1a của Phụ lục I/III."
     },
 
-    /* ===== 18. Năng lực số: lưu dữ liệu ===== */
+    /* ===== 19. Năng lực số: lưu dữ liệu ===== */
     {
       phut: 4,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -556,7 +722,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động theo năng lực số 1.3.NC1a (tổ chức, lưu trữ, truy xuất dữ liệu từ đồng hồ hiện số) và 5.2.NC1b của Phụ lục I/III, gắn với phẩm chất trung thực khi ghi số liệu. Không có máy tính: kẻ bảng trên giấy, tính bằng máy tính cầm tay; nhập bảng tính ở nhà. Hàm AVERAGE, ABS có trong Excel và Google Trang tính; B5 là ô trung bình."
     },
 
-    /* ===== 19. AI và hệ thống đo tự động ===== */
+    /* ===== 20. AI và hệ thống đo tự động ===== */
     {
       phut: 4,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -581,13 +747,13 @@ window.BAI_GIANG = {
         ["AI tools are built in the same way: collect data, process it, then evaluate the results.", "Công cụ AI cũng được xây dựng như vậy: thu thập dữ liệu, xử lí, rồi đánh giá kết quả."],
         ["Machines are fast, but people must still check the results.", "Máy móc nhanh, nhưng con người vẫn phải kiểm tra kết quả."]
       ],
-      hoiGV: [["Why is the photogate more accurate than your hand?", "Vì sao cổng quang điện chính xác hơn tay em?", "It reacts in about a millisecond; our reaction time is about 0.1–0.3 s (phản ứng gần như tức thì)."]],
+      hoiGV: [["Why is the photogate more accurate than your hand?", "Vì sao cổng quang điện chính xác hơn tay em?", "It starts and stops the timer automatically, and the timer reads to 0.001 s; our reaction time is about 0.1–0.3 s (tự động, đọc đến 0,001 s)."]],
       lenh: [["Label the input, processing and output on your report.", "Ghi chú đầu vào, xử lí, đầu ra trong báo cáo."]],
       tu: [["input", "/ˈɪnpʊt/", "đầu vào"], ["output", "/ˈaʊtpʊt/", "đầu ra"], ["evaluate", "/ɪˈvæljueɪt/", "đánh giá"], ["millisecond", "/ˈmɪlisekənd/", "mili giây"]],
       meo: "Theo mục tiêu tích hợp AI (nhận thức sức mạnh của AI trong thu thập, xử lí dữ liệu tốc độ thời gian thực, chính xác cao so với phương pháp truyền thống) và khung 3439 NLc (quy trình thu thập – xử lí – đánh giá), NLd (thành phần hệ thống đo tự động, đầu vào ngắt cổng quang → đầu ra tốc độ hiển thị) của Phụ lục I/III. Số trên hình dùng số liệu Bảng 6.2 (0,020 / 0,032 = 0,625 m/s)."
     },
 
-    /* ===== 20. Hộp quà bí mật ===== */
+    /* ===== 21. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -621,13 +787,13 @@ window.BAI_GIANG = {
         ["It's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."],
         ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
       ],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "We choose box number three, please. (Đội em chọn hộp số 3 ạ – học sinh nói số hộp bằng tiếng Anh.)"]],
       lenh: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."]],
       tu: [["mystery box", "/ˈmɪstəri bɒks/", "hộp quà bí mật"], ["lucky", "/ˈlʌki/", "may mắn"]],
       meo: "Các hộp ôn MODE, công thức v = s/t, v = d/t, cách tính sai số và đồng hồ cần rung. Số liệu là ví dụ minh hoạ, đã tính lại (0,40/0,50 = 0,80 m/s; 0,020/0,025 = 0,8 m/s; trung bình 0,252 s, Δt̄ = 0,0013 ≈ 0,001 s)."
     },
 
-    /* ===== 21. Củng cố: ghép thẻ ===== */
+    /* ===== 22. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -658,7 +824,7 @@ window.BAI_GIANG = {
       meo: "Mỗi nhóm cử 1 bạn lên ghép; nhóm ghép nhanh và đọc đúng được cộng điểm."
     },
 
-    /* ===== 22. Đúng hay sai (thêm) ===== */
+    /* ===== 23. Đúng hay sai (thêm) ===== */
     {
       them: true, phut: 4,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -688,7 +854,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ (thường bài thực hành không đủ thời gian)."
     },
 
-    /* ===== 23. Tổng kết và mẫu báo cáo ===== */
+    /* ===== 24. Tổng kết và mẫu báo cáo ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },

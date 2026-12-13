@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="320" fill="#ffffff"/>
+<defs><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#14263a">From micro to macro · Từ vi mô đến vĩ mô</text>
+<text x="400" y="56" text-anchor="middle" font-size="15" fill="#475569">sizes (order of magnitude) · kích thước (cỡ độ lớn)</text>
+<rect x="40" y="76" width="300" height="30" rx="8" fill="#e0f2f1"/><text x="190" y="97" text-anchor="middle" font-size="16" fill="#0b7a75" font-weight="bold">micro world · thế giới vi mô</text>
+<rect x="460" y="76" width="320" height="30" rx="8" fill="#fef3c7"/><text x="620" y="97" text-anchor="middle" font-size="16" fill="#b45309" font-weight="bold">macro world · thế giới vĩ mô</text>
+<line x1="40" y1="190" x2="785" y2="190" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+<line x1="60" y1="182" x2="60" y2="198" stroke="#14263a" stroke-width="2"/>
+<circle cx="60" cy="154" r="3" fill="#0b7a75"/>
+<text x="48" y="220" text-anchor="start" font-size="16" font-weight="bold" fill="#0b7a75">10⁻¹⁵ m</text>
+<text x="48" y="242" text-anchor="start" font-size="16" fill="#14263a">nucleus</text>
+<text x="48" y="262" text-anchor="start" font-size="14" fill="#475569">hạt nhân</text>
+<line x1="157" y1="182" x2="157" y2="198" stroke="#14263a" stroke-width="2"/>
+<circle cx="157" cy="154" r="5" fill="#0b7a75"/>
+<text x="157" y="220" text-anchor="middle" font-size="16" font-weight="bold" fill="#0b7a75">10⁻¹⁰ m</text>
+<text x="157" y="242" text-anchor="middle" font-size="16" fill="#14263a">atom</text>
+<text x="157" y="262" text-anchor="middle" font-size="14" fill="#475569">nguyên tử</text>
+<line x1="249" y1="182" x2="249" y2="198" stroke="#14263a" stroke-width="2"/>
+<circle cx="249" cy="154" r="8" fill="#0b7a75"/>
+<text x="249" y="220" text-anchor="middle" font-size="16" font-weight="bold" fill="#0b7a75">10⁻⁵ m</text>
+<text x="249" y="242" text-anchor="middle" font-size="16" fill="#14263a">cell</text>
+<text x="249" y="262" text-anchor="middle" font-size="14" fill="#475569">tế bào</text>
+<line x1="352" y1="182" x2="352" y2="198" stroke="#14263a" stroke-width="2"/>
+<circle cx="352" cy="154" r="11" fill="#1d4ed8"/>
+<text x="352" y="220" text-anchor="middle" font-size="16" font-weight="bold" fill="#1d4ed8">~1 m</text>
+<text x="352" y="242" text-anchor="middle" font-size="16" fill="#14263a">human</text>
+<text x="352" y="262" text-anchor="middle" font-size="14" fill="#475569">con người</text>
+<line x1="488" y1="182" x2="488" y2="198" stroke="#14263a" stroke-width="2"/>
+<circle cx="488" cy="154" r="14" fill="#b45309"/>
+<text x="488" y="220" text-anchor="middle" font-size="16" font-weight="bold" fill="#b45309">10⁷ m</text>
+<text x="488" y="242" text-anchor="middle" font-size="16" fill="#14263a">Earth</text>
+<text x="478" y="262" text-anchor="middle" font-size="14" fill="#475569">Trái Đất</text>
+<line x1="566" y1="182" x2="566" y2="198" stroke="#14263a" stroke-width="2"/>
+<circle cx="548" cy="154" r="10" fill="#f59e0b"/><circle cx="586" cy="154" r="4" fill="#1d4ed8"/><line x1="560" y1="154" x2="580" y2="154" stroke="#94a3b8" stroke-dasharray="3 3"/>
+<text x="566" y="220" text-anchor="middle" font-size="16" font-weight="bold" fill="#b45309">10¹¹ m</text>
+<text x="566" y="242" text-anchor="middle" font-size="16" fill="#14263a">Earth–Sun</text>
+<text x="534" y="262" text-anchor="start" font-size="14" fill="#475569">Trái Đất–Mặt Trời</text>
+<line x1="760" y1="182" x2="760" y2="198" stroke="#14263a" stroke-width="2"/>
+<ellipse cx="756" cy="154" rx="22" ry="7" fill="none" stroke="#b45309" stroke-width="3"/><circle cx="756" cy="154" r="5" fill="#b45309"/>
+<text x="768" y="220" text-anchor="end" font-size="16" font-weight="bold" fill="#b45309">10²¹ m</text>
+<text x="768" y="242" text-anchor="end" font-size="16" fill="#14263a">galaxy</text>
+<text x="768" y="262" text-anchor="end" font-size="14" fill="#475569">thiên hà</text>
+<text x="400" y="306" text-anchor="middle" font-size="13" fill="#64748b">Each step on the axis = ×10 · Mỗi khoảng trên trục: gấp 10 lần (thang logarit)</text>
+</svg>

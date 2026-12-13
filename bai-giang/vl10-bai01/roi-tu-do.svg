@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+    <marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+  </defs>
+  <text x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#14263a">Does a heavier object fall faster? · Vật nặng có rơi nhanh hơn?</text>
+  <!-- left panel -->
+  <rect x="20" y="50" width="370" height="350" rx="12" fill="#fff7ed" stroke="#b45309" stroke-width="2"/>
+  <text x="205" y="80" text-anchor="middle" font-size="18" font-weight="bold" fill="#b45309">In air · Trong không khí</text>
+  <line x1="40" y1="110" x2="370" y2="110" stroke="#94a3b8" stroke-dasharray="6 5"/>
+  <text x="46" y="104" font-size="13" fill="#64748b">start · lúc thả</text>
+  <!-- paper -->
+  <rect x="85" y="180" width="90" height="8" fill="#e2e8f0" stroke="#475569"/>
+  <line x1="130" y1="175" x2="130" y2="128" stroke="#b45309" stroke-width="3" marker-end="url(#cam)"/>
+  <text x="140" y="148" font-size="14" fill="#b45309">air resistance</text>
+  <text x="140" y="165" font-size="13" fill="#b45309">lực cản không khí</text>
+  <text x="130" y="212" text-anchor="middle" font-size="15" fill="#14263a">flat paper</text>
+  <text x="130" y="230" text-anchor="middle" font-size="13" fill="#475569">tờ giấy phẳng</text>
+  <!-- marble -->
+  <circle cx="290" cy="330" r="13" fill="#14263a"/>
+  <line x1="290" y1="300" x2="290" y2="125" stroke="#94a3b8" stroke-dasharray="3 4"/>
+  <text x="290" y="366" text-anchor="middle" font-size="15" fill="#14263a">marble · hòn bi</text>
+  <text x="290" y="385" text-anchor="middle" font-size="13" fill="#475569">lands first · chạm đất trước</text>
+  <line x1="40" y1="345" x2="370" y2="345" stroke="#14263a" stroke-width="2"/>
+  <!-- right panel -->
+  <rect x="410" y="50" width="370" height="350" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="595" y="80" text-anchor="middle" font-size="18" font-weight="bold" fill="#1d4ed8">No air · Ống chân không</text>
+  <rect x="470" y="95" width="250" height="250" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="595" y="118" text-anchor="middle" font-size="13" fill="#64748b">vacuum · chân không</text>
+  <!-- ball -->
+  <circle cx="540" cy="250" r="14" fill="#14263a"/>
+  <!-- feather -->
+  <path d="M640 236 Q672 244 666 266 Q648 260 640 236 Z" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <line x1="640" y1="236" x2="670" y2="272" stroke="#b45309" stroke-width="2"/>
+  <line x1="485" y1="252" x2="705" y2="252" stroke="#0b7a75" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="540" y1="140" x2="540" y2="222" stroke="#1d4ed8" stroke-width="3" marker-end="url(#xanh)"/>
+  <line x1="655" y1="140" x2="655" y2="222" stroke="#1d4ed8" stroke-width="3" marker-end="url(#xanh)"/>
+  <text x="540" y="290" text-anchor="middle" font-size="15" fill="#14263a">ball · bi</text>
+  <text x="655" y="290" text-anchor="middle" font-size="15" fill="#14263a">feather · lông chim</text>
+  <text x="595" y="370" text-anchor="middle" font-size="16" font-weight="bold" fill="#0b7a75">fall together · rơi nhanh như nhau</text>
+  <text x="595" y="390" text-anchor="middle" font-size="13" fill="#475569">Galileo's prediction is right · dự đoán của Galilei đúng</text>
+</svg>

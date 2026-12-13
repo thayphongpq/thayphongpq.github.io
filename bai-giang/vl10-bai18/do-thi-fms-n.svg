@@ -26,6 +26,6 @@
 <circle cx="430.0" cy="200.0" r="8" fill="#b45309"/>
 <circle cx="590.0" cy="120.0" r="8" fill="#b45309"/>
 <text x="510" y="72" font-size="18" fill="#0b7a75" text-anchor="middle" font-weight="700">slope = μ = 0.25</text>
-<text x="400" y="422" font-size="16" fill="#475569" text-anchor="middle">1, 2, 3 wooden blocks · F_ms ∝ N</text>
+<text x="400" y="422" font-size="16" fill="#475569" text-anchor="middle">1, 2, 3 wooden blocks · F_ms is proportional to N</text>
 
 </svg>

@@ -9,8 +9,12 @@
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 1 tiết, tuần 2;
      năng lực số 1.3.NC1a, 5.1.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
    - Trang bài học bai/vl10-b03-sai-so-phep-do.json (tên tiếng Anh của bài, thuật ngữ).
-   Hình: dùng lại ../bai/hinh/vl10-b03-sai-so.svg (chữ tiếng Việt); hình mới vl10-bai03/hai-thuoc.svg (VD1, vẽ lại
+   Hình: vl10-bai03/sai-so.svg (vẽ lại song ngữ từ ../bai/hinh/vl10-b03-sai-so.svg), vl10-bai03/so-do-xe.svg; hình mới vl10-bai03/hai-thuoc.svg (VD1, vẽ lại
    theo ý Hình 3.3, bút chì dài 7,3 cm là số liệu minh hoạ), vl10-bai03/du-lieu-dau-ra.svg (sơ đồ NLd).
+   Rà soát 13/12/2026: kiểm lại toàn bộ số liệu (không thấy sai); hình sai số slide 9 vẽ lại song ngữ thành
+   vl10-bai03/sai-so.svg (thay ../bai/hinh/vl10-b03-sai-so.svg: dấu gạch trên chữ t hiển thị lỗi, thiếu phần tách sai số);
+   thêm hình vl10-bai03/so-do-xe.svg (slide 12); thêm slide 14 thí nghiệm (PhET Pendulum Lab + video lỗi thị sai);
+   đánh lại số slide trong mẹo; thêm khbd.
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch; `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học.
@@ -29,6 +33,102 @@ window.BAI_GIANG = {
   tomTat: "../#/bai/bai-3-thuc-hanh-tinh-sai-so-trong-phep-do-ghi-ket-qua-do",
   tieuDe: { vi: "Bài 3. Thực hành tính sai số trong phép đo. Ghi kết quả đo", en: "Lesson 3. Practical: calculating measurement errors and recording results" },
 
+  khbd: {
+    thoiLuong: "1 tiết (45 phút) · tuần 2 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu); bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video; tệp bảng tính mẫu (Excel hoặc Google Trang tính).", en: "Computer, TV (or projector); this bilingual slideshow; Internet for the PhET simulation and the video; a sample spreadsheet (Excel or Google Sheets)." },
+        { vi: "Phiếu học tập số 1–3 (theo PowerPoint của thầy); hình 3.1–3.4 SGK; hai thước (chia 1 cm và 1 mm), bút chì, cân, bình chia độ để minh hoạ.", en: "Worksheets 1–3; textbook Figures 3.1–3.4; two rulers (1 cm and 1 mm divisions), a pencil, a balance and a measuring cylinder to show." },
+        { vi: "Mỗi nhóm: xe đồ chơi chạy pin, thước có độ chia nhỏ nhất 1 mm, đồng hồ đo thời gian (hoặc đồng hồ bấm giây) có độ chia nhỏ nhất 0,01 s, băng dính đánh dấu A, B.", en: "For each group: a battery toy car, a ruler with 1 mm divisions, a timer (or stopwatch) with 0.01 s divisions, tape to mark A and B." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay; đọc trước Bài 3.", en: "Physics 10 textbook, notebook, calculator; read Lesson 3 before class." },
+        { vi: "Nhóm 4 bạn: bảng nhóm, bút dạ; một máy tính hoặc điện thoại có bảng tính (nếu nhà trường cho phép).", en: "Groups of four: a group board and markers; one computer or phone with a spreadsheet app (if the school allows)." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Tạo nhu cầu học: vì sao nhiều lần đo cùng một đại lượng cho kết quả khác nhau và phải ghi kết quả thế nào.", en: "Raise the question: why repeated measurements differ and how to write the result." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI trong bài; tình huống ba bạn đo quyển sách được 24,1 cm; 24,3 cm; 24,2 cm.", en: "Objectives, digital skills and AI; three students measure a book: 24.1 cm, 24.3 cm, 24.2 cm." },
+        sanPham: { vi: "Dự đoán của học sinh về nguyên nhân sai khác; lựa chọn cách ghi 24,2 ± 0,1 cm.", en: "Students' guesses about the causes; the choice 24.2 ± 0.1 cm." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 3 phút); chiếu tình huống ba bạn đo quyển sách, hỏi vì sao kết quả khác nhau và nên ghi thế nào (slide 4).",
+          thucHien: "Học sinh suy nghĩ cá nhân, trao đổi cặp, chọn một đáp án.",
+          baoCao: "2–3 học sinh nêu lí do lựa chọn; lớp biểu quyết đáp án.",
+          ketLuan: "GV chốt: phép đo nào cũng có sai số; kết quả ghi bằng giá trị trung bình kèm sai số; vào bài."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Phép đo trực tiếp, gián tiếp và dụng cụ đo (Phiếu 1)", en: "Direct and indirect measurements; measuring instruments (Worksheet 1)" }, slide: [5, 6], tiet: 1,
+        mucTieu: { vi: "Phân biệt phép đo trực tiếp và gián tiếp; biết giới hạn đo, độ chia nhỏ nhất và sai số dụng cụ của một số dụng cụ đo cơ bản.", en: "Tell direct from indirect measurements; know the range, smallest division and instrument error of basic instruments." },
+        noiDung: { vi: "Bảng so sánh trực tiếp – gián tiếp (D = m/V, v = s/t); Phiếu 1 – Câu 2 (đo tốc độ xe đồ chơi); bảng dụng cụ đo độ dài, lực, thời gian, nhiệt độ, khối lượng.", en: "The direct–indirect table (D = m/V, v = s/t); Worksheet 1, Question 2 (speed of a toy car); the instrument table." },
+        sanPham: { vi: "Phiếu học tập 1 hoàn chỉnh; câu trả lời “sai số dụng cụ nhiệt kế chia 1 °C là 0,5 °C”.", en: "Completed Worksheet 1; the answer “0.5 °C” for a thermometer with 1 °C divisions." },
+        toChuc: {
+          chuyenGiao: "GV chiếu bảng so sánh (slide 5), giao cặp đôi làm Phiếu 1 trong 2 phút; cho học sinh quan sát dụng cụ thật và tìm độ chia nhỏ nhất (slide 6).",
+          thucHien: "Học sinh thảo luận cặp, phân loại ví dụ trực tiếp – gián tiếp; đọc độ chia nhỏ nhất trên dụng cụ.",
+          baoCao: "Đại diện cặp trình bày Câu 2 (các bước đo tốc độ xe); học sinh trả lời câu hỏi về sai số dụng cụ.",
+          ketLuan: "GV chốt định nghĩa phép đo trực tiếp, gián tiếp; sai số dụng cụ thường lấy bằng nửa độ chia nhỏ nhất (dụng cụ hiện số: theo nhà sản xuất)."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Sai số phép đo, cách tính và ghi kết quả (Phiếu 2–3)", en: "Measurement errors: types, calculation and recording results (Worksheets 2–3)" }, slide: [7, 11], tiet: 1,
+        mucTieu: { vi: "Phân biệt sai số hệ thống và sai số ngẫu nhiên, nêu cách khắc phục; tính được sai số tuyệt đối, sai số tỉ đối của phép đo trực tiếp và gián tiếp; ghi đúng kết quả đo.", en: "Tell systematic from random errors and how to reduce them; calculate absolute and relative errors of direct and indirect measurements; write results correctly." },
+        noiDung: { vi: "VD1 hai thước (Hình 3.3); VD2, VD3 nguyên nhân sai số (Hình 3.2, 3.4); công thức Ā, ΔAᵢ, ΔĀ, ΔA_dc, ΔA; δA; quy tắc làm tròn; sai số của tổng, hiệu, tích, thương; các bước giải bài toán sai số.", en: "Example 1 with two rulers; Examples 2–3 on causes of errors; formulas for Ā, ΔAᵢ, ΔĀ, ΔA_dc, ΔA and δA; rounding rules; errors of sums, differences, products and quotients; the solving steps." },
+        sanPham: { vi: "Phiếu học tập 2, 3; vở ghi công thức; câu trả lời chọn thước b (VD1) và ghi kết quả 25,36 ± 0,12.", en: "Worksheets 2–3; formulas in notebooks; answers: ruler b (Example 1) and the result 25.36 ± 0.12." },
+        toChuc: {
+          chuyenGiao: "GV chiếu VD1, VD2, VD3 (slide 7–8), giao nhóm chỉ ra nguyên nhân và loại sai số; phát Phiếu 2 (slide 9–10) và Phiếu 3 (slide 11), mỗi phiếu 3 phút.",
+          thucHien: "Nhóm quan sát hình, thảo luận; học sinh chép công thức, tính ví dụ bằng máy tính cầm tay; GV hỗ trợ nhóm chậm.",
+          baoCao: "Nhóm trình bày phân loại sai số; học sinh lên bảng tính ví dụ 0,400 ± 0,002 s và ghi kết quả có làm tròn; nhóm khác nhận xét.",
+          ketLuan: "GV chốt: ΔA = ΔĀ + ΔA_dc; δA = ΔA / Ā · 100%; ghi A = Ā ± ΔA; tổng, hiệu cộng sai số tuyệt đối; tích, thương cộng sai số tỉ đối."
+        } },
+      { ten: { vi: "Luyện tập – thực hành: đo thời gian xe đồ chơi, xử lí số liệu (Câu 3) và thí nghiệm ảo", en: "Practical: timing a toy car, processing the data (Question 3) and a virtual experiment" }, slide: [12, 14], tiet: 1,
+        mucTieu: { vi: "Thực hiện được phép đo trực tiếp s, t và phép đo gián tiếp v; xử lí số liệu, tính sai số, ghi kết quả; rèn tính trung thực khi ghi số liệu.", en: "Carry out direct measurements of s and t and an indirect measurement of v; process data, find errors and write results honestly." },
+        noiDung: { vi: "Sơ đồ đo xe đồ chơi; Bảng 3.1 (5 lần đo s, t); xử lí a–f: Δs = 0,00218 m, Δt = 0,0218 s, v̄ ≈ 0,1854 m/s, δv ≈ 0,96%, v = 0,1854 ± 0,0018 m/s; slide 14 (thêm): con lắc PhET đo 10 dao động 5 lần, video lỗi thị sai.", en: "The toy-car diagram; Table 3.1; steps a–f: Δs = 0.00218 m, Δt = 0.0218 s, v̄ ≈ 0.1854 m/s, δv ≈ 0.96%, v = 0.1854 ± 0.0018 m/s; slide 14 (extra): PhET pendulum, parallax-error video." },
+        sanPham: { vi: "Bảng số liệu của nhóm; bài xử lí số liệu Câu 3; (nếu làm slide 14) bảng 5 lần đo 10 dao động và chu kì T kèm sai số.", en: "Each group's data table; the worked Question 3; (if slide 14 is used) the pendulum table and T with its error." },
+        toChuc: {
+          chuyenGiao: "GV phát dụng cụ, chia vai trong nhóm (thả xe, bấm giờ, ghi chép), nhắc an toàn (slide 12); giao nhóm xử lí số liệu theo các ý a–f (slide 13); slide 14 (nếu có mạng, còn giờ hoặc lớp không có xe): đo chu kì con lắc ảo, xem video.",
+          thucHien: "Nhóm đo s một lần cẩn thận, đo t 5 lần, ghi trung thực; tính bằng máy tính cầm tay; GV quan sát thao tác bấm giờ, đặt mắt.",
+          baoCao: "1–2 nhóm treo bảng số liệu và kết quả v; lớp so sánh với bảng mẫu 3.1, nhận xét nguyên nhân sai số.",
+          ketLuan: "GV chốt các bước xử lí số liệu, cách làm tròn sai số; thời gian đo kém chính xác hơn quãng đường (δt > δs); đo nhiều dao động rồi chia giúp giảm sai số do phản xạ."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: tính sai số bằng bảng tính, chất lượng dữ liệu", en: "Digital skills and AI: errors in a spreadsheet; data quality" }, slide: [15, 16], tiet: 1,
+        mucTieu: { vi: "Dùng bảng tính tính giá trị trung bình và sai số, lưu tệp (1.3.NC1a, 5.2.NC1b); xử lí sự cố thường gặp (5.1.NC1a); hiểu chất lượng dữ liệu đầu vào quyết định độ tin cậy của kết quả và của mô hình AI (NLc, NLd).", en: "Use a spreadsheet for means and errors and save the file; fix common problems; understand that input data quality decides how reliable results and AI models are (NLc, NLd)." },
+        noiDung: { vi: "Hàm AVERAGE, ABS, AVEDEV; dấu $ cố định ô; sự cố dấu phẩy – dấu chấm, chế độ Fix; tình huống ghi nhầm 0,605 m → Δs ≈ 0,013 m (gấp khoảng 6 lần); sơ đồ mục tiêu – dữ liệu – xử lí – đầu ra.", en: "AVERAGE, ABS, AVEDEV; the $ sign; decimal comma problems and Fix mode; a wrong reading 0.605 m → Δs ≈ 0.013 m (about 6 times larger); the goal–data–processing–output diagram." },
+        sanPham: { vi: "Tệp bảng tính của nhóm (đặt tên theo nhóm); câu trả lời về cách phát hiện số liệu sai và vì sao không được tự ý xoá số liệu.", en: "Each group's spreadsheet file; answers on spotting a wrong reading and why we must not just delete data." },
+        toChuc: {
+          chuyenGiao: "GV làm mẫu nhập cột s và công thức (slide 15), giao nhóm làm tiếp; chiếu tình huống ghi nhầm số liệu (slide 16), giao cặp đôi chỉ ra mục tiêu, dữ liệu, đầu ra.",
+          thucHien: "Nhóm nhập số liệu, gõ công thức, so sánh với kết quả máy tính cầm tay; cặp đôi thảo luận về chất lượng dữ liệu.",
+          baoCao: "Một nhóm chiếu bảng tính, giải thích công thức; học sinh nêu cách phát hiện số liệu sai.",
+          ketLuan: "GV chốt: máy tính nhanh nhưng không tự biết dữ liệu sai; với AI, thu thập và làm sạch dữ liệu rất quan trọng; chỉ loại số liệu khi có bằng chứng ghi nhầm."
+        } },
+      { ten: { vi: "Luyện tập: Câu 1 và Câu 2", en: "Practice: Questions 1 and 2" }, slide: [17, 17], tiet: 1,
+        mucTieu: { vi: "Vận dụng quy tắc làm tròn và sai số của phép đo gián tiếp.", en: "Apply the rounding rules and the errors of indirect measurements." },
+        noiDung: { vi: "Câu 1: t̄ = 2,2458 s, Δt = 0,00256 s; Câu 2: a = 51 ± 1 cm, b = 49 ± 1 cm.", en: "Question 1: t̄ = 2.2458 s, Δt = 0.00256 s; Question 2: a = 51 ± 1 cm, b = 49 ± 1 cm." },
+        sanPham: { vi: "Đáp án Câu 1: 2,246 ± 0,003 s; 2,2458 ± 0,0026 s. Câu 2: B (a − b, 100%).", en: "Answers: Question 1 – 2.246 ± 0.003 s and 2.2458 ± 0.0026 s; Question 2 – B (a − b, 100%)." },
+        toChuc: {
+          chuyenGiao: "GV chiếu Câu 1, Câu 2 (slide 17), giao làm cá nhân 2 phút.",
+          thucHien: "Học sinh làm cá nhân rồi kiểm tra chéo với bạn bên cạnh.",
+          baoCao: "Học sinh giơ tay chọn đáp án Câu 2; một học sinh trình bày Câu 1 trên bảng.",
+          ketLuan: "GV chốt: làm tròn sai số trước rồi làm tròn giá trị trung bình; hiệu của hai số gần nhau có sai số tỉ đối rất lớn."
+        } },
+      { ten: { vi: "Vận dụng, tổng kết và giao nhiệm vụ về nhà", en: "Summary and homework" }, slide: [18, 18], tiet: 1,
+        mucTieu: { vi: "Hệ thống kiến thức; vận dụng đo và tính sai số với tình huống thực tế ở nhà.", en: "Sum up the lesson; apply measuring and error calculation at home." },
+        noiDung: { vi: "Khung ghi nhớ: phép đo, loại sai số, công thức, cách ghi kết quả; nhiệm vụ: báo cáo thực hành, đo 5 lần thời gian đi bộ 10 m, đọc trước Bài 4.", en: "Key points; homework: the practical report, timing a 10 m walk five times, reading Lesson 4." },
+        sanPham: { vi: "Báo cáo thực hành của nhóm (kèm tệp bảng tính); bài đo thời gian đi bộ 10 m của cá nhân (nộp buổi sau).", en: "Each group's practical report with its spreadsheet; each student's 10 m walk results (next lesson)." },
+        toChuc: {
+          chuyenGiao: "GV mời học sinh nhắc lại công thức sai số; giao nhiệm vụ về nhà và mẫu báo cáo (slide 18).",
+          thucHien: "Học sinh tóm tắt bằng lời, ghi nhiệm vụ; ở nhà làm báo cáo, đo thời gian đi bộ 10 m.",
+          baoCao: "Buổi sau nhóm nộp báo cáo; GV gọi 2–3 học sinh trình bày kết quả đi bộ 10 m.",
+          ketLuan: "GV nhận xét, đánh giá báo cáo theo mục đích, số liệu, xử lí, nhận xét nguyên nhân sai số."
+        } },
+      { ten: { vi: "Củng cố (phần thêm): trò chơi hộp quà, ghép thuật ngữ Anh – Việt", en: "Extra review: mystery boxes and English–Vietnamese matching" }, slide: [19, 21], tiet: 1,
+        mucTieu: { vi: "Củng cố kiến thức sai số và thuật ngữ tiếng Anh của bài khi còn thời gian.", en: "Review the errors and the English terms if there is time." },
+        noiDung: { vi: "Các hộp câu hỏi về sai số; ghép thẻ thuật ngữ (absolute error, relative error, mean value…).", en: "Question boxes on errors; matching cards (absolute error, relative error, mean value…)." },
+        sanPham: { vi: "Câu trả lời của các đội; bảng ghép thuật ngữ đúng.", en: "The teams' answers; the correct matching." },
+        toChuc: {
+          chuyenGiao: "GV chia lớp thành 2–4 đội, nêu luật chơi (slide 19); chiếu thẻ ghép thuật ngữ (slide 20).",
+          thucHien: "Các đội chọn hộp, trả lời; học sinh ghép thẻ Anh – Việt.",
+          baoCao: "Đội trả lời to; GV mở đáp án trên slide.",
+          ketLuan: "GV tổng kết điểm các đội, sửa phát âm thuật ngữ; chào lớp (slide 21)."
+        } }
+    ]
+  },
   slides: [
     /* ===== 1. Bìa ===== */
     {
@@ -45,7 +145,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 3, please.", "Các em mở sách đến Bài 3."], ["Take out your calculators.", "Các em lấy máy tính cầm tay ra."]],
       tu: [["measurement", "/ˈmeʒəmənt/", "phép đo"], ["error", "/ˈerə(r)/", "sai số"], ["result", "/rɪˈzʌlt/", "kết quả"]],
-      meo: "Bài 1 tiết (Phụ lục III: tuần 2). Tiến trình: khởi động → I. Phép đo trực tiếp, gián tiếp → II.1 Sai số hệ thống, ngẫu nhiên → II.2 Cách tính sai số, ghi kết quả → II.3 Sai số gián tiếp → thực hành, xử lí số liệu Câu 3 → năng lực số (bảng tính), AI (chất lượng dữ liệu) → luyện tập → tổng kết (slide 1–17; slide 18–19 là phần thêm). Nếu thiếu giờ: slide 14 (bảng tính) làm mẫu 2 phút, giao nhóm hoàn thành ở nhà; slide 6 (dụng cụ đo) cho học sinh tự đọc. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 1 tiết (Phụ lục III: tuần 2). Tiến trình: khởi động → I. Phép đo trực tiếp, gián tiếp → II.1 Sai số hệ thống, ngẫu nhiên → II.2 Cách tính sai số, ghi kết quả → II.3 Sai số gián tiếp → thực hành, xử lí số liệu Câu 3 → năng lực số (bảng tính), AI (chất lượng dữ liệu) → luyện tập → tổng kết (slide 1–18; slide 14 – thí nghiệm ảo – và slide 19–20 là phần thêm). Nếu thiếu giờ: bỏ slide 14 hoặc giao về nhà; slide 15 (bảng tính) làm mẫu 2 phút, giao nhóm hoàn thành ở nhà; slide 6 (dụng cụ đo) cho học sinh tự đọc. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -95,7 +195,7 @@ window.BAI_GIANG = {
         ["Good data gives good results. This is also true for AI.", "Dữ liệu tốt cho kết quả tốt. Điều này cũng đúng với AI."]
       ],
       tu: [["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["data", "/ˈdeɪtə/", "dữ liệu, số liệu"], ["output", "/ˈaʊtpʊt/", "đầu ra"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 14 (bảng tính, sự cố máy tính) và slide 15 (chất lượng dữ liệu, sơ đồ mục tiêu – dữ liệu – đầu ra)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 15 (bảng tính, sự cố máy tính) và slide 16 (chất lượng dữ liệu, sơ đồ mục tiêu – dữ liệu – đầu ra)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -253,8 +353,8 @@ window.BAI_GIANG = {
               { vi: "Sai số dụng cụ **ΔA_dc** ≈ ½ độ chia nhỏ nhất (thước kẻ, cân, bình chia độ…).", en: "Instrument error **ΔA_dc** ≈ ½ of the smallest division (ruler, scale, measuring cylinder…)." },
               { vi: "Sai số tuyệt đối của phép đo: **ΔA = ΔĀ + ΔA_dc**", en: "Absolute error of the measurement: **ΔA = ΔĀ + ΔA_dc**" }
             ], so: true } ],
-          [ { hinh: "../bai/hinh/vl10-b03-sai-so.svg", w: 520, h: 420, alt: "Năm lần đo thời gian nằm quanh giá trị trung bình 0,400 s, kết quả 0,400 ± 0,002 s",
-              chu: { vi: "Ví dụ: 5 lần đo t nằm quanh t̄ = 0,400 s; kết quả t = 0,400 ± 0,002 s.", en: "Example: 5 readings of t scatter around t̄ = 0.400 s; result t = 0.400 ± 0.002 s." } } ]
+          [ { hinh: "vl10-bai03/sai-so.svg", w: 800, h: 470, alt: "Năm lần đo thời gian nằm quanh giá trị trung bình 0,400 s; sai số ngẫu nhiên 0,0012 s cộng sai số dụng cụ 0,001 s, kết quả 0,400 ± 0,002 s",
+              chu: { vi: "Ví dụ: 5 lần đo t nằm quanh t̄ = 0,400 s; Δt = 0,0012 + 0,001 ≈ 0,002 s → t = 0,400 ± 0,002 s.", en: "Example: 5 readings of t scatter around t̄ = 0.400 s; Δt = 0.0012 + 0.001 ≈ 0.002 s → t = 0.400 ± 0.002 s." } } ]
         ] }
       ],
       giang: [
@@ -268,7 +368,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the formulas into your notebook.", "Chép các công thức vào vở."]],
       tu: [["absolute error", "/ˈæbsəluːt ˈerə(r)/", "sai số tuyệt đối"], ["mean value", "/miːn ˈvæljuː/", "giá trị trung bình"], ["reading", "/ˈriːdɪŋ/", "số đo, số chỉ"]],
-      meo: "Theo PowerPoint của thầy, Phiếu học tập số 2 (giá trị trung bình, sai số tuyệt đối mỗi lần đo, sai số tuyệt đối trung bình, sai số dụng cụ bằng nửa độ chia nhỏ nhất, sai số tuyệt đối = sai số ngẫu nhiên + sai số dụng cụ). Công thức bị mất khi đọc → viết lại theo SGK. Hình dùng lại từ trang bài học (ví dụ đồng hồ hiện số)."
+      meo: "Theo PowerPoint của thầy, Phiếu học tập số 2 (giá trị trung bình, sai số tuyệt đối mỗi lần đo, sai số tuyệt đối trung bình, sai số dụng cụ bằng nửa độ chia nhỏ nhất, sai số tuyệt đối = sai số ngẫu nhiên + sai số dụng cụ). Công thức bị mất khi đọc → viết lại theo SGK. Hình vl10-bai03/sai-so.svg vẽ lại song ngữ từ hình của trang bài học (ví dụ đồng hồ hiện số, độ chia 0,001 s; với dụng cụ hiện số, sai số dụng cụ thường lấy bằng một đơn vị của chữ số cuối → Δt_dc = 0,001 s; số đo 0,401; 0,399; 0,402; 0,398; 0,400 → Δt̄ = 0,0012 s)."
     },
 
     /* ===== 10. Sai số tỉ đối, cách ghi kết quả ===== */
@@ -377,7 +477,9 @@ window.BAI_GIANG = {
                 [{ vi: "**Trung bình**", en: "**Mean**" }, { vi: "**s̄ = 0,6514**", en: "**s̄ = 0.6514**" }, { vi: "**Δs̄ = 0,00168**", en: "**Δs̄ = 0.00168**" }, { vi: "**t̄ = 3,514**", en: "**t̄ = 3.514**" }, { vi: "**Δt̄ = 0,0168**", en: "**Δt̄ = 0.0168**" }]
               ]
             } } ]
-        ] }
+        ] },
+        { hinh: "vl10-bai03/so-do-xe.svg", w: 800, h: 280, alt: "Sơ đồ đo: xe đồ chơi xuất phát tại A, đi đến B; quãng đường s = AB đo bằng thước 1 mm; thời gian đo bằng đồng hồ 0,01 s, 5 lần",
+          chu: { vi: "Đo s = AB bằng thước (1 mm); đo t từ A đến B bằng đồng hồ (0,01 s), lặp lại 5 lần.", en: "Measure s = AB with the ruler (1 mm); time the car from A to B (0.01 s timer), 5 trials." } }
       ],
       giang: [
         ["Now it's your turn to measure. Work in groups of four.", "Bây giờ đến lượt các em đo. Làm việc nhóm bốn người."],
@@ -420,7 +522,62 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, Câu 3 các ý a–f. PowerPoint ghi “0,6514 ± 0,00218 (m)”, “3,514 ± 0,0218 (s)” (chưa làm tròn sai số); ở đây làm tròn theo quy tắc ghi kết quả. Tính lại bằng máy: v̄ = 0,185373 m/s; δs = 0,3347%; δt = 0,6204%; δv = 0,9550%; Δv = 0,00177 m/s."
     },
 
-    /* ===== 14. Năng lực số: bảng tính ===== */
+    /* ===== 14. Thí nghiệm: đo chu kì con lắc (mô phỏng) + lỗi thị sai (video) ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Đo nhiều lần, tính sai số: con lắc ảo và lỗi đặt mắt", en: "Repeat, then find the error: a virtual pendulum and parallax error" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Phòng thí nghiệm con lắc (PhET): đo thời gian 10 dao động", en: "Pendulum Lab (PhET): time 10 swings" },
+              url: "https://phet.colorado.edu/sims/html/pendulum-lab/latest/pendulum-lab_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Pendulum Lab”",
+              ds: [
+                { vi: "Chọn màn hình **Lab**, đặt chiều dài dây **1,00 m**, kéo con lắc lệch góc nhỏ (khoảng 10°) rồi thả.", en: "Choose the **Lab** screen, set the length to **1.00 m**, pull the bob to a small angle (about 10°) and let go." },
+                { vi: "Bật **đồng hồ bấm giây** (Stopwatch), một bạn bấm giờ **10 dao động**; lặp lại **5 lần**, ghi vào bảng.", en: "Turn on the **Stopwatch**; one student times **10 swings**; repeat **5 times** and record the readings." },
+                { vi: "Tính t̄, Δt̄, Δt (cộng sai số dụng cụ 0,005 s như slide 13); suy ra chu kì **T = t / 10** (phép đo gián tiếp, ΔT = Δt / 10).", en: "Find t̄, Δt̄ and Δt (add the 0.005 s instrument error, as on slide 13); then **T = t / 10** (an indirect measurement, ΔT = Δt / 10)." },
+                { vi: "So sánh với **đồng hồ đo chu kì** (Period Timer) của mô phỏng: T ≈ 2,0 s. Vì sao bấm tay lệch nhiều hơn?", en: "Compare with the sim's **Period Timer**: T ≈ 2.0 s. Why do hand timings vary more?" }
+              ],
+              ghi: { vi: "Đo 10 dao động rồi chia 10 giúp giảm sai số do phản xạ bấm giờ đi khoảng 10 lần.", en: "Timing 10 swings and dividing by 10 makes the reaction-time error about 10 times smaller." }
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Lỗi thị sai khi đọc thước (video tiếng Anh)", en: "Parallax error when reading a scale (video)" },
+              yt: "C-vSdlJ-Fa8",
+              nguon: "YouTube – kênh Physics Online, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “A Level Practical Endorsement - Parallax Error”, tác giả Physics Online",
+              ds: [
+                { vi: "Quan sát: đặt mắt lệch so với vạch chia thì số đọc sai lệch thế nào?", en: "Watch: what happens to the reading when your eye is not level with the mark?" },
+                { vi: "Liên hệ VD2 (slide 8): hướng mắt chưa đúng là một nguyên nhân gây sai số → khắc phục: mắt nhìn **vuông góc** với vạch chia.", en: "Link to Example 2 (slide 8): a wrong eye position causes errors → fix: look **at right angles** to the scale." }
+              ],
+              ghi: { vi: "Video trình độ A-level (Anh), có thể bật phụ đề; thầy/cô xem trước, chỉ chiếu đoạn minh hoạ cách đặt mắt.", en: "An A-level (UK) video; turn on subtitles. Preview it and show only the part about eye position." }
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's practise with a virtual pendulum. We time ten swings, five times.", "Hãy luyện tập với con lắc ảo. Ta đo thời gian mười dao động, năm lần."],
+        ["Then we divide by ten to get the period. This is an indirect measurement.", "Sau đó chia cho mười để được chu kì. Đây là phép đo gián tiếp."],
+        ["In the video, watch where the eye should be when we read a scale.", "Trong video, hãy chú ý mắt phải đặt ở đâu khi đọc vạch chia."]
+      ],
+      hoiGV: [
+        ["Why do we time ten swings instead of one?", "Vì sao ta đo thời gian mười dao động thay vì một?", "The reaction-time error is shared by ten swings, so the error in T is smaller (sai số do phản xạ chia cho 10 dao động nên sai số của T nhỏ hơn)."],
+        ["Is the reading error in the video a random or a systematic error?", "Sai số khi đọc trong video là sai số ngẫu nhiên hay hệ thống?", "If the eye position changes each time, it is random; if it is always too high, it is systematic (nếu mỗi lần đặt mắt một khác là ngẫu nhiên; nếu luôn lệch một phía là hệ thống)."]
+      ],
+      lenh: [
+        ["One student times, one student records. Swap roles after each trial.", "Một bạn bấm giờ, một bạn ghi. Đổi vai sau mỗi lần đo."],
+        ["Write down your five readings before you calculate.", "Ghi đủ năm số đo trước khi tính."]
+      ],
+      tu: [["pendulum", "/ˈpendjələm/", "con lắc"], ["swing", "/swɪŋ/", "dao động (một lần đi về)"], ["period", "/ˈpɪəriəd/", "chu kì"], ["parallax error", "/ˈpærəlæks ˈerə(r)/", "sai số thị sai"]],
+      meo: "Slide thêm (rà soát 13/12/2026) – luyện cách tính sai số phép đo trực tiếp (t) và gián tiếp (T = t/10) khi lớp không có xe đồ chơi hoặc muốn đo thêm. Với L = 1,00 m, g = 9,81 m/s²: T = 2π√(L/g) ≈ 2,01 s, 10 dao động ≈ 20,1 s (học sinh chưa học công thức này, chỉ dùng để thầy/cô đối chiếu). Cần mạng: mô phỏng mở trên slide hoặc tab mới; video bấm “▶ Mở ngay trên slide”. Không có mạng: treo vật nặng bằng sợi chỉ dài khoảng 1 m, đo 10 dao động bằng đồng hồ điện thoại.",
+      them: true
+    },
+
+    /* ===== 15. Năng lực số: bảng tính ===== */
     {
       phut: 3,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -454,7 +611,7 @@ window.BAI_GIANG = {
       meo: "Theo năng lực số 1.3.NC1a, 5.1.NC1a, 5.2.NC1b (Phụ lục I/III). Hàm AVERAGE, ABS, AVEDEV có trong Excel và Google Trang tính; AVEDEV trả về trung bình độ lệch tuyệt đối so với giá trị trung bình, đúng bằng ΔĀ. Không có máy tính: làm bằng máy tính cầm tay (chế độ thống kê nếu máy có), giáo viên chiếu bảng tính mẫu. Thiếu giờ: làm mẫu cột s, giao nhóm làm cột t ở nhà."
     },
 
-    /* ===== 15. AI: chất lượng dữ liệu ===== */
+    /* ===== 16. AI: chất lượng dữ liệu ===== */
     {
       phut: 3,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -485,7 +642,7 @@ window.BAI_GIANG = {
       meo: "Theo mục tiêu tích hợp AI (chất lượng dữ liệu đầu vào quyết định độ tin cậy của mô hình dự đoán) và khung 3439 NLc, NLd (Phụ lục I/III). Số liệu tính lại: 6 số liệu (thêm 0,605) → s̄ = 0,64367 m, Δs̄ = 0,01289 m, Δs = 0,01339 m ≈ 0,013 m. Nhấn mạnh phẩm chất trung thực: chỉ loại số liệu khi có bằng chứng ghi nhầm, ghi rõ lí do."
     },
 
-    /* ===== 16. Luyện tập: Câu 1, Câu 2 ===== */
+    /* ===== 17. Luyện tập: Câu 1, Câu 2 ===== */
     {
       phut: 3,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -510,7 +667,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Luyện tập – Củng cố” Câu 1 (đáp án a. 2,246 ± 0,003 s; b. 2,2458 ± 0,0026 s – khớp với tính lại) và Câu 2 (a = 51 ± 1 cm, b = 49 ± 1 cm; PowerPoint không ghi đáp án → đã tính: đáp án B, δ(a − b) = 100%)."
     },
 
-    /* ===== 17. Tổng kết và nhiệm vụ về nhà ===== */
+    /* ===== 18. Tổng kết và nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },

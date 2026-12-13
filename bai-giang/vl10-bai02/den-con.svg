@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="420" fill="#ffffff"/>
+<defs><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="400" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#14263a">Using a spirit lamp safely · Dùng đèn cồn an toàn</text>
+<rect x="20" y="50" width="240" height="355" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+<circle cx="48" cy="78" r="17" fill="#16a34a"/><path d="M40 78 L46 85 L57 71" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="280" y="50" width="240" height="355" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="308" cy="78" r="17" fill="#dc2626"/><path d="M301 71 L315 85 M315 71 L301 85" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<rect x="540" y="50" width="240" height="355" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="568" cy="78" r="17" fill="#dc2626"/><path d="M561 71 L575 85 M575 71 L561 85" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="140" cy="300" rx="62" ry="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<path d="M78 300 Q140 316 202 300" fill="none" stroke="#93c5fd" stroke-width="2"/>
+<text x="140" y="318" text-anchor="middle" font-size="13" fill="#1d4ed8">alcohol · cồn</text>
+<rect x="124" y="236" width="32" height="26" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="136" y="218" width="8" height="20" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<path d="M140 170 C156 196 158 196 150 210 C144 220 136 220 130 210 C122 196 126 176 140 170 Z" fill="#f59e0b"/>
+<path d="M140 182 C147 194 147 204 143 210 C140 214 137 214 135 210 C132 204 134 194 140 182 Z" fill="#1d4ed8" opacity="0.7"/>
+<path d="M112 150 L112 120 Q140 100 168 120 L168 150 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<line x1="186" y1="110" x2="186" y2="150" stroke="#14263a" stroke-width="2.5" marker-end="url(#den)"/>
+<text x="196" y="135" font-size="13" fill="#475569">cap</text>
+<ellipse cx="400" cy="300" rx="62" ry="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<path d="M338 300 Q400 316 462 300" fill="none" stroke="#93c5fd" stroke-width="2"/>
+<text x="400" y="318" text-anchor="middle" font-size="13" fill="#1d4ed8">alcohol · cồn</text>
+<rect x="384" y="236" width="32" height="26" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="396" y="218" width="8" height="20" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<path d="M400 150 C416 176 418 196 410 210 C404 220 396 220 390 210 C382 196 386 176 400 150 Z" fill="#f59e0b"/>
+<path d="M400 182 C407 194 407 204 403 210 C400 214 397 214 395 210 C392 204 394 194 400 182 Z" fill="#1d4ed8" opacity="0.7"/>
+<circle cx="318" cy="160" r="20" fill="#fde68a" stroke="#b45309" stroke-width="2"/><ellipse cx="336" cy="164" rx="4" ry="3" fill="#b45309"/>
+<line x1="344" y1="156" x2="374" y2="166.0" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3"/>
+<line x1="344" y1="164" x2="374" y2="170.0" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3"/>
+<line x1="344" y1="172" x2="374" y2="174.0" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3"/>
+<line x1="340" y1="110" x2="460" y2="230" stroke="#dc2626" stroke-width="5" opacity="0.8"/><line x1="460" y1="110" x2="340" y2="230" stroke="#dc2626" stroke-width="5" opacity="0.8"/>
+<ellipse cx="700" cy="300" rx="62" ry="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<path d="M638 300 Q700 316 762 300" fill="none" stroke="#93c5fd" stroke-width="2"/>
+<text x="700" y="318" text-anchor="middle" font-size="13" fill="#1d4ed8">alcohol · cồn</text>
+<rect x="684" y="236" width="32" height="26" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="696" y="218" width="8" height="20" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<path d="M700 150 C716 176 718 196 710 210 C704 220 696 220 690 210 C682 196 686 176 700 150 Z" fill="#f59e0b"/>
+<path d="M700 182 C707 194 707 204 703 210 C700 214 697 214 695 210 C692 204 694 194 700 182 Z" fill="#1d4ed8" opacity="0.7"/>
+<g transform="translate(645,215) scale(0.65) rotate(40) translate(-600,-300)"><ellipse cx="600" cy="300" rx="62" ry="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<path d="M538 300 Q600 316 662 300" fill="none" stroke="#93c5fd" stroke-width="2"/>
+<text x="600" y="318" text-anchor="middle" font-size="13" fill="#1d4ed8">alcohol · cồn</text>
+<rect x="584" y="236" width="32" height="26" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="596" y="218" width="8" height="20" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/></g>
+<line x1="600" y1="120" x2="720" y2="230" stroke="#dc2626" stroke-width="5" opacity="0.8"/><line x1="720" y1="120" x2="600" y2="230" stroke="#dc2626" stroke-width="5" opacity="0.8"/>
+<text x="140" y="372" text-anchor="middle" font-size="16" font-weight="bold" fill="#16a34a">Put the cap on</text>
+<text x="140" y="393" text-anchor="middle" font-size="14" fill="#475569">đậy nắp để tắt đèn</text>
+<text x="400" y="372" text-anchor="middle" font-size="16" font-weight="bold" fill="#dc2626">Never blow it out</text>
+<text x="400" y="393" text-anchor="middle" font-size="14" fill="#475569">không thổi tắt đèn</text>
+<text x="660" y="356" text-anchor="middle" font-size="16" font-weight="bold" fill="#dc2626">Never light it from</text><text x="660" y="375" text-anchor="middle" font-size="16" font-weight="bold" fill="#dc2626">another lamp</text>
+<text x="660" y="395" text-anchor="middle" font-size="14" fill="#475569">không châm đèn từ đèn khác</text>
+</svg>

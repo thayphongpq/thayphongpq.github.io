@@ -21,11 +21,126 @@
      "tiến trình 5 bước"); nếu SGK in tên bước khác, sửa theo SGK.
    - Mốc giai đoạn tiền vật lí ghi "khoảng 350 TCN – thế kỉ XVI" theo trang bài học; James Watt: PowerPoint ghi
      "sáng chế năm 1765", ở đây viết "cải tiến máy hơi nước (1765)" cho chính xác hơn.
-   - Ví dụ mô hình toán học: phương trình x = x₀ + v·t (PowerPoint mất công thức). */
+   - Ví dụ mô hình toán học: phương trình x = x₀ + v·t (PowerPoint mất công thức).
+   Rà soát 13/12/2026: đối chiếu lại nội dung với SGK KNTT và Phụ lục I/III – không phát hiện sai kiến thức, năm,
+     IPA (giữ nguyên); thêm 2 hình tự vẽ: vl10-bai01/tu-vi-mo-den-vi-mo.svg (slide 6, trục kích thước theo cỡ độ lớn)
+     và vl10-bai01/roi-tu-do.svg (slide 14, rơi trong không khí – trong chân không); thêm slide 19 (them) "Thí nghiệm":
+     mô phỏng PhET Projectile Motion (tắt/bật sức cản không khí) + video BBC "Brian Cox visits the world's biggest vacuum"
+     (YouTube E43-CfukEgs, đã kiểm tra oEmbed); các slide sau lùi 1 số (sửa tham chiếu ở meo slide 1, 3); thêm khbd
+     (9 hoạt động theo CV 5512). Thầy cần xem lại: đoạn thả trong chân không của video BBC (tua đúng đoạn trước giờ dạy);
+     tên các bước "tiến trình tìm hiểu thế giới tự nhiên" (slide 18) so với SGK. */
 window.BAI_GIANG = {
   ma: "vl10-bai01",
   tomTat: "../#/bai/bai-1-lam-quen-voi-vat-li",
   tieuDe: { vi: "Bài 1. Làm quen với Vật lí", en: "Lesson 1. Getting to know Physics" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai01.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 1 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video BBC.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the BBC video." },
+        { vi: "Ảnh chân dung Galilei, Newton, Einstein (từ PowerPoint của thầy); 5 thẻ “việc làm” in sẵn cho slide 18; 3 phiếu “nguồn tin” in sẵn (đoạn SGK, bài báo khoa học phổ thông, bài đăng mạng xã hội không tác giả) dùng khi không có mạng.", en: "Portraits of Galileo, Newton and Einstein; 5 printed action cards for slide 18; 3 printed source cards for a class without Internet." },
+        { vi: "Dụng cụ thí nghiệm nhanh: 2 tờ giấy A4 giống nhau, 1 hòn bi (hoặc viên phấn).", en: "Quick experiment: two identical A4 sheets and a marble (or a piece of chalk)." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi; thẻ ✔/✘ cho trò chơi đúng/sai.", en: "Physics 10 textbook, notebook; TRUE/FALSE cards." },
+        { vi: "Mỗi nhóm một điện thoại hoặc máy tính có mạng (nếu được phép) để tìm kiếm và làm báo cáo số trên tệp trình chiếu dùng chung.", en: "One phone or computer per group (if allowed) for searching and for the shared digital report." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Tạo hứng thú; nhận biết ba nhà vật lí tiêu biểu; nhớ lại các lĩnh vực vật lí đã học ở THCS và thuật ngữ tiếng Anh.", en: "Get interested; recognise three great physicists; recall the branches of physics learnt before and their English names." },
+        noiDung: { vi: "Giới thiệu mục tiêu, năng lực số và AI; ghép nhà vật lí – thành tựu (Galilei, Newton, Einstein); ô chữ 7 hàng, từ khoá PHYSICS.", en: "Objectives, digital skills and AI; match the physicists with their achievements; a 7-row crossword with the keyword PHYSICS." },
+        sanPham: { vi: "Bảng ghép đúng; câu trả lời “Galileo”; các hàng ô chữ và từ khoá PHYSICS.", en: "The correct matches; the answer “Galileo”; the crossword answers and the keyword PHYSICS." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số – AI (slide 1–3, 4 phút); chiếu ảnh 3 nhà vật lí, giao học sinh ghép theo cặp (slide 4); chia lớp 4 đội, phổ biến luật ô chữ: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm (slide 5).",
+          thucHien: "Học sinh ghép cặp trong 2 phút, bấm chọn đáp án câu hỏi nhanh; các đội chọn hàng ô chữ, thảo luận 15 giây, giơ tay và đánh vần từ bằng tiếng Anh.",
+          baoCao: "Đại diện cặp đọc kết quả ghép (“Newton – the law of universal gravitation”); đội trả lời đúng được mở hàng, cộng điểm; đội đoán được từ khoá PHYSICS được thưởng.",
+          ketLuan: "GV chốt: ba nhà vật lí tiêu biểu cho các giai đoạn phát triển; từ khoá PHYSICS; nêu câu hỏi “Vật lí nghiên cứu gì?” để vào bài."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Đối tượng nghiên cứu và mục tiêu của môn Vật lí", en: "What physics studies and the aims of the subject" }, slide: [6, 7], tiet: 1,
+        mucTieu: { vi: "Nêu được đối tượng nghiên cứu của Vật lí (các dạng vận động của vật chất và năng lượng) và mục tiêu của môn Vật lí.", en: "State what physics studies (forms of motion of matter and energy) and the aims of the Physics subject." },
+        noiDung: { vi: "Vật chất (chất, trường), năng lượng; các lĩnh vực; từ vi mô đến vĩ mô (hình trục kích thước); ba biểu hiện của năng lực vật lí; ví dụ đòn bẩy, nam châm gom đinh, chọn nghề.", en: "Matter (substances, fields) and energy; branches; micro to macro (size scale); three aims; examples: a lever, a magnet picking up nails, choosing a job." },
+        sanPham: { vi: "Câu ghi nhớ về đối tượng nghiên cứu trong vở; đáp án câu hỏi nhanh; ví dụ nghề nghiệp có dùng kiến thức vật lí.", en: "The key sentence in notebooks; the quick-question answer; examples of jobs that use physics." },
+        toChuc: {
+          chuyenGiao: "GV hỏi “Vật lí nghiên cứu gì?”, chiếu slide 6 và hình trục kích thước, yêu cầu học sinh nêu một vật vi mô, một vật vĩ mô; chiếu slide 7, giao thảo luận cặp 1 phút: kể một nghề dùng kiến thức vật lí.",
+          thucHien: "Học sinh đọc SGK mục I, quan sát hình, trả lời câu hỏi nhanh; thảo luận cặp về đòn bẩy, nam châm, nghề nghiệp.",
+          baoCao: "Một số học sinh trả lời bằng tiếng Anh ngắn (“An electron – the Sun”, “an electrician”); lớp bấm chọn đáp án câu hỏi trên slide 6.",
+          ketLuan: "GV chốt định nghĩa đối tượng nghiên cứu (vật chất gồm chất và trường) và ba mục tiêu của môn Vật lí; học sinh chép câu ghi nhớ."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Quá trình phát triển của Vật lí; năng lực số tìm kiếm – kiểm chứng nguồn", en: "The development of physics; searching and checking sources" }, slide: [8, 9], tiet: 1,
+        mucTieu: { vi: "Nắm được sơ lược ba giai đoạn phát triển của Vật lí; tìm kiếm, đánh giá độ tin cậy của nguồn tin số về lịch sử Vật lí (1.1.NC1a, 1.2.NC1a).", en: "Outline the three stages of physics; search for and judge digital sources about its history (1.1.NC1a, 1.2.NC1a)." },
+        noiDung: { vi: "Tiền vật lí – vật lí cổ điển – vật lí hiện đại (mốc thời gian, đặc điểm, nhà khoa học); quy trình tìm kiếm 4 bước; phát hiện lỗi trong câu trả lời mẫu của chatbot.", en: "Pre-physics, classical and modern physics; a 4-step search routine; spotting the mistake in a sample chatbot answer." },
+        sanPham: { vi: "Bảng tóm tắt ba giai đoạn của nhóm; bảng dùng chung (nguồn, năm tìm được, mức tin cậy); câu trả lời “Newton, không phải Galilei”.", en: "Each group's summary of the three stages; the shared table of sources; the answer “Newton, not Galileo”." },
+        toChuc: {
+          chuyenGiao: "GV chia nhóm theo kĩ thuật mảnh ghép: 3 nhóm chuyên gia, mỗi nhóm đọc một giai đoạn (slide 8, 5 phút); sau đó giao nhiệm vụ tìm kiếm – kiểm chứng (slide 9): tìm năm Newton công bố các định luật chuyển động, năm Faraday phát hiện cảm ứng điện từ; tìm lỗi trong câu trả lời của chatbot.",
+          thucHien: "Nhóm chuyên gia đọc SGK, ghi đặc điểm; ghép nhóm trình bày cho nhau; mỗi nhóm dùng một thiết bị tìm ít nhất 3 nguồn, ghi tên nguồn và đánh giá độ tin cậy. Không có mạng: xếp 3 phiếu nguồn in sẵn theo mức tin cậy.",
+          baoCao: "Mỗi nhóm nói một giai đoạn bằng 1–2 câu tiếng Anh; đại diện nhóm đọc kết quả tìm kiếm, nêu nguồn đáng tin nhất; lớp chọn đáp án câu hỏi về lỗi của chatbot.",
+          ketLuan: "GV chốt ba giai đoạn (dấu mốc: phương pháp thực nghiệm của Galilei mở đầu vật lí cổ điển; thuyết lượng tử, thuyết tương đối mở đầu vật lí hiện đại); nhấn mạnh: luôn đối chiếu nhiều nguồn và SGK, kể cả câu trả lời của AI. Thiếu giờ: giao phần tìm kiếm về nhà."
+        } },
+      { ten: { vi: "Hình thành kiến thức III.1: Vật lí là cơ sở của khoa học tự nhiên", en: "Physics is the basis of natural sciences" }, slide: [10, 10], tiet: 1,
+        mucTieu: { vi: "Phân tích được vai trò của Vật lí đối với các ngành khoa học tự nhiên qua ví dụ.", en: "Analyse the role of physics in the natural sciences through examples." },
+        noiDung: { vi: "Các lĩnh vực liên môn (vật lí sinh học, vật lí thiên văn, hoá lí…); ví dụ tắc kè bám tường (lực Van der Waals), chim di trú định hướng nhờ từ trường Trái Đất.", en: "Interdisciplinary fields; the gecko (van der Waals forces); migratory birds and the Earth's magnetic field." },
+        sanPham: { vi: "Câu trả lời thảo luận về chim di trú; tên một lĩnh vực liên môn.", en: "Answers about migratory birds; the name of an interdisciplinary field." },
+        toChuc: {
+          chuyenGiao: "GV chiếu ví dụ tắc kè, nêu câu hỏi thảo luận cặp 1 phút về chim di trú (slide 10).",
+          thucHien: "Học sinh thảo luận cặp, bấm chọn đáp án.",
+          baoCao: "Một cặp giải thích; học sinh khác bổ sung.",
+          ketLuan: "GV chốt: khái niệm, định luật vật lí được dùng trong mọi ngành khoa học tự nhiên. Giao đọc trước mục III.2–3 cho tiết 2."
+        } },
+      { ten: { vi: "Hình thành kiến thức III.2–3: Vật lí với công nghệ, đời sống; AI và nghề nghiệp", en: "Physics, technology and everyday life; AI and jobs" }, slide: [11, 13], tiet: 2,
+        mucTieu: { vi: "Phân tích được ảnh hưởng của Vật lí đối với đời sống, công nghệ, kĩ thuật; nêu ví dụ nghề nghiệp dùng kiến thức vật lí; nhận thức vai trò của AI trong nghiên cứu và ảnh hưởng đến nghề nghiệp (NLa).", en: "Analyse how physics affects life and technology; give examples of jobs; see the role of AI in research and its effect on jobs (NLa)." },
+        noiDung: { vi: "Bốn cuộc cách mạng công nghiệp (trục thời gian); ảnh hưởng đến giao thông, thông tin liên lạc, năng lượng, y tế, du hành vũ trụ; mặt trái khi dùng sai mục đích; AI hỗ trợ nhà vật lí, con người chịu trách nhiệm.", en: "Four industrial revolutions; effects on transport, communication, energy, medicine, space travel; misuse; AI helps physicists, people are responsible." },
+        sanPham: { vi: "Phần trình bày 1 phút của mỗi nhóm về một lĩnh vực; bảng nghề – AI thay đổi gì; đáp án tình huống “hành tinh mới”.", en: "Each group's one-minute talk; the jobs–AI table; the answer to the “new planet” situation." },
+        toChuc: {
+          chuyenGiao: "GV chiếu trục thời gian CMCN (slide 11), hỏi phát hiện nào của vật lí đứng sau mỗi cuộc cách mạng; chia 4 nhóm, mỗi nhóm một lĩnh vực (slide 12); giao suy nghĩ – cặp đôi – chia sẻ về AI và nghề nghiệp (slide 13).",
+          thucHien: "Học sinh đọc trục thời gian, trả lời nhanh; nhóm thảo luận 2 phút rồi trình bày 1 phút; cá nhân chọn một nghề và nêu AI thay đổi nghề đó thế nào.",
+          baoCao: "Đại diện nhóm trình bày (khuyến khích câu tiếng Anh mẫu “Physics helps … by …”); lớp chọn đáp án tình huống AI.",
+          ketLuan: "GV chốt: không có thành tựu vật lí thì không có công nghệ; ứng dụng sai mục đích gây hại môi trường; AI là công cụ, con người đặt câu hỏi, kiểm chứng và chịu trách nhiệm."
+        } },
+      { ten: { vi: "Hình thành kiến thức IV: Phương pháp nghiên cứu vật lí (thực nghiệm, mô hình), tiến trình tìm hiểu tự nhiên và thí nghiệm kiểm chứng", en: "Research methods: the experimental method, the model method, investigating nature, experiment corner" }, slide: [14, 19], tiet: 2,
+        mucTieu: { vi: "Nêu ví dụ về phương pháp thực nghiệm và phương pháp mô hình; mô tả các bước của tiến trình tìm hiểu thế giới tự nhiên dưới góc độ vật lí (5 bước); các bước xây dựng mô hình.", en: "Give examples of the experimental and model methods; describe the 5 steps of investigating nature; the steps for building a model." },
+        noiDung: { vi: "Aristotle – Galilei (thí nghiệm nhanh tờ giấy – hòn bi); 5 bước phương pháp thực nghiệm; 3 loại mô hình, 4 bước xây dựng mô hình, phạm vi đúng của mô hình; xếp thẻ tiến trình 5 bước; mô phỏng PhET và video buồng chân không của BBC.", en: "Aristotle and Galileo (paper and marble demo); the 5 steps; three kinds of model, 4 steps, limits of a model; ordering the action cards; the PhET simulation and the BBC vacuum-chamber video." },
+        sanPham: { vi: "Kết quả thí nghiệm nhanh; sơ đồ 5 bước trong vở; ví dụ mỗi loại mô hình; bảng thẻ xếp đúng thứ tự; dự đoán được mô phỏng và video xác nhận (khi không có không khí, mọi vật rơi nhanh như nhau).", en: "Demo results; the 5-step diagram; examples of each model; the cards in order; a prediction confirmed by the simulation and the video." },
+        toChuc: {
+          chuyenGiao: "GV kể quan niệm của Aristotle, làm thí nghiệm nhanh: thả tờ giấy phẳng và hòn bi, rồi vo tròn tờ giấy (slide 14); giới thiệu 5 bước (slide 15); giao nhóm nêu ví dụ cho 3 loại mô hình (slide 16–17); phát 5 thẻ việc làm xáo trộn cho nhóm xếp (slide 18); slide 19: yêu cầu ghi dự đoán trước khi chạy mô phỏng và xem video.",
+          thucHien: "Học sinh quan sát, dự đoán, giải thích vai trò sức cản không khí; đọc 5 bước theo GV; nhóm thảo luận ví dụ mô hình, xếp thẻ trong 2 phút; ghi dự đoán, quan sát mô phỏng (tắt/bật sức cản) và video.",
+          baoCao: "Học sinh trả lời câu hỏi nhanh trên các slide; nhóm giơ bảng thẻ đã xếp; cả lớp so sánh dự đoán với kết quả mô phỏng, video.",
+          ketLuan: "GV chốt: phương pháp thực nghiệm (5 bước) và phương pháp mô hình (3 loại, 4 bước) hỗ trợ nhau; mỗi mô hình chỉ đúng trong phạm vi nhất định; thí nghiệm là tiêu chuẩn kiểm tra dự đoán."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [20, 20], tiet: 2,
+        mucTieu: { vi: "Củng cố kiến thức 4 mục và phần AI; luyện nói thuật ngữ tiếng Anh.", en: "Practise the four parts and the AI part; practise the English terms." },
+        noiDung: { vi: "Trò chơi hộp quà bí mật 8 hộp.", en: "The 8-box mystery game." },
+        sanPham: { vi: "Câu trả lời của các đội, bảng điểm.", en: "Team answers and scores." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi hộp quà theo 4 đội, mỗi hộp 20 giây suy nghĩ; trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+          thucHien: "Các đội lần lượt chọn hộp, thảo luận và trả lời.",
+          baoCao: "Đội trả lời; GV bấm đáp án trên slide; đội khác bổ sung nếu sai.",
+          ketLuan: "GV sửa các nhầm lẫn thường gặp (Galilei – Newton, mô hình vật chất – lí thuyết)."
+        } },
+      { ten: { vi: "Củng cố", en: "Review" }, slide: [21, 22], tiet: 2,
+        mucTieu: { vi: "Hệ thống thuật ngữ; kiểm tra nhanh mức độ hiểu bài.", en: "Review the vocabulary; quick check of understanding." },
+        noiDung: { vi: "Trò chơi ghép thẻ Anh – Việt (8 cặp); trò chơi đúng/sai (6 câu, phần thêm).", en: "Matching cards (8 pairs); true or false (6 statements, optional)." },
+        sanPham: { vi: "Kết quả ghép thẻ, đáp án đúng/sai và câu sửa lại bằng tiếng Anh.", en: "Matching results, true/false answers and corrected statements." },
+        toChuc: {
+          chuyenGiao: "GV mời mỗi đội cử một bạn lên ghép thẻ (slide 21); nếu còn giờ, đọc từng câu đúng/sai (slide 22).",
+          thucHien: "Học sinh đọc to từ tiếng Anh trước khi ghép; cả lớp giơ thẻ ✔/✘ trong 15 giây.",
+          baoCao: "Học sinh giải thích câu sai và sửa lại bằng tiếng Anh.",
+          ketLuan: "GV khen đội làm tốt, nhấn mạnh các ý: vật chất gồm chất và trường; mô hình có giới hạn; kết quả AI phải được kiểm chứng."
+        } },
+      { ten: { vi: "Vận dụng (giao về nhà), tổng kết", en: "Application (homework) and summary" }, slide: [23, 24], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức; vận dụng hiểu biết về Vật lí và AI để tìm hiểu một nghề, tạo báo cáo số theo nhóm (3.1.NC1a, 2.4.NC1a, NLc); nhận ra ngành nghề phù hợp với bản thân.", en: "Sum up; research a job and make a group digital report (3.1.NC1a, 2.4.NC1a, NLc); find jobs that suit you." },
+        noiDung: { vi: "Phần Ghi nhớ; nhiệm vụ: báo cáo số 4–6 slide “Một nghề liên quan đến Vật lí và AI thay đổi nghề đó thế nào”, ghi nguồn và phần AI hỗ trợ; đọc trước Bài 2.", en: "The summary; homework: a 4–6 slide report on a physics-related job and AI, with sources and notes on AI help; read Lesson 2." },
+        sanPham: { vi: "Báo cáo số của nhóm trên tệp trình chiếu dùng chung (nộp buổi sau) theo tiêu chí chấm trên slide 23.", en: "Each group's shared digital report (due next lesson), marked with the criteria on slide 23." },
+        toChuc: {
+          chuyenGiao: "GV chiếu phần tổng kết, giao sản phẩm nhóm và tiêu chí chấm (slide 23): nội dung đúng 4 điểm, nguồn tin cậy 2, ghi rõ phần AI hỗ trợ và cách kiểm chứng 2, trình bày song ngữ 2.",
+          thucHien: "Học sinh ghi nhiệm vụ; nhóm phân công ngay trên lớp (người tìm nguồn, người viết, người kiểm chứng, người trình bày). Ở nhà làm trên Google Trang trình bày/PowerPoint trực tuyến hoặc áp phích A3.",
+          baoCao: "Nhóm nộp đường liên kết tệp hoặc áp phích ở buổi sau; trình bày 2 phút đầu Bài 2 (nếu có thời gian).",
+          ketLuan: "GV tổng kết bài, nhắc đọc trước Bài 2 (quy tắc an toàn), chào lớp (slide 24)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -47,7 +162,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks.", "Các em lấy vở ra."]
       ],
       tu: [["physics", "/ˈfɪzɪks/", "vật lí"], ["physicist", "/ˈfɪzɪsɪst/", "nhà vật lí"], ["introduction", "/ˌɪntrəˈdʌkʃn/", "mở đầu"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 1). Tiết 1: khởi động (3 nhà vật lí, ô chữ các lĩnh vực), I. Đối tượng nghiên cứu và mục tiêu của môn Vật lí, II. Quá trình phát triển, hoạt động năng lực số tìm kiếm – đánh giá nguồn, III.1 Vật lí là cơ sở của KHTN (slide 1–10). Tiết 2: III.2–3 Vai trò đối với công nghệ, đời sống; AI và nghề nghiệp, IV. Phương pháp nghiên cứu (thực nghiệm, mô hình), tiến trình tìm hiểu tự nhiên, luyện tập, củng cố (slide 11–22). Nếu thiếu giờ: slide 9 giao nhóm làm ở nhà; slide 21 (đúng/sai) bỏ qua. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 1). Tiết 1: khởi động (3 nhà vật lí, ô chữ các lĩnh vực), I. Đối tượng nghiên cứu và mục tiêu của môn Vật lí, II. Quá trình phát triển, hoạt động năng lực số tìm kiếm – đánh giá nguồn, III.1 Vật lí là cơ sở của KHTN (slide 1–10). Tiết 2: III.2–3 Vai trò đối với công nghệ, đời sống; AI và nghề nghiệp, IV. Phương pháp nghiên cứu (thực nghiệm, mô hình), tiến trình tìm hiểu tự nhiên, thí nghiệm kiểm chứng (mô phỏng + video), luyện tập, củng cố (slide 11–23). Nếu thiếu giờ: slide 9 giao nhóm làm ở nhà; slide 19 (thí nghiệm) chỉ chiếu đoạn video thả trong chân không; slide 22 (đúng/sai) bỏ qua. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -100,7 +215,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Where do you usually look for information about science?", "Em thường tìm thông tin khoa học ở đâu?", "Textbooks, websites, videos, AI chatbots… (sách, trang web, video, AI…)."]],
       tu: [["search engine", "/ˈsɜːtʃ ˌendʒɪn/", "công cụ tìm kiếm"], ["source", "/sɔːs/", "nguồn (tin)"], ["reliable", "/rɪˈlaɪəbl/", "đáng tin cậy"], ["artificial intelligence (AI)", "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/", "trí tuệ nhân tạo"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 9 (tìm kiếm, đánh giá nguồn), slide 13 (AI và nghề nghiệp) và sản phẩm nhóm ở nhà (slide 22: báo cáo số trên slide dùng chung)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 9 (tìm kiếm, đánh giá nguồn), slide 13 (AI và nghề nghiệp) và sản phẩm nhóm ở nhà (slide 23: báo cáo số trên slide dùng chung)."
     },
 
     /* ===== 4. Khởi động: ba nhà vật lí ===== */
@@ -185,9 +300,10 @@ window.BAI_GIANG = {
           { vi: "Từ “vật lí” (physics) có gốc từ tiếng Hy Lạp, nghĩa là “kiến thức về tự nhiên”.", en: "The word “physics” comes from Greek and means “knowledge of nature”." }
         ] },
         { cot: [
-          [ { p: { vi: "**Các lĩnh vực:** cơ học, nhiệt học, điện học, điện từ học, quang học, âm học, nhiệt động lực học, vật lí nguyên tử và hạt nhân, vật lí lượng tử, thuyết tương đối…", en: "**Branches:** mechanics, heat, electricity, electromagnetism, optics, acoustics, thermodynamics, atomic and nuclear physics, quantum physics, relativity…" } } ],
-          [ { p: { vi: "**Từ vi mô đến vĩ mô:** từ các hạt bên trong nguyên tử đến hành tinh, ngôi sao, thiên hà và cả vũ trụ.", en: "**From micro to macro:** from particles inside atoms to planets, stars, galaxies and the whole universe." } },
-            { p: { vi: "Năm 1905, Einstein đưa ra hệ thức liên hệ năng lượng và khối lượng: **E = mc²**.", en: "In 1905, Einstein gave the relation between energy and mass: **E = mc²**." } } ]
+          [ { p: { vi: "**Các lĩnh vực:** cơ học, nhiệt học, điện học, điện từ học, quang học, âm học, nhiệt động lực học, vật lí nguyên tử và hạt nhân, vật lí lượng tử, thuyết tương đối…", en: "**Branches:** mechanics, heat, electricity, electromagnetism, optics, acoustics, thermodynamics, atomic and nuclear physics, quantum physics, relativity…" } },
+            { p: { vi: "Năm 1905, Einstein đưa ra hệ thức liên hệ năng lượng và khối lượng: **E = mc²**.", en: "In 1905, Einstein gave the relation between energy and mass: **E = mc²**." } } ],
+          [ { hinh: "vl10-bai01/tu-vi-mo-den-vi-mo.svg", w: 800, h: 320, alt: "Trục kích thước từ hạt nhân 10⁻¹⁵ m, nguyên tử 10⁻¹⁰ m, tế bào, con người, Trái Đất, khoảng cách Trái Đất – Mặt Trời đến thiên hà 10²¹ m",
+              chu: { vi: "**Từ vi mô đến vĩ mô:** từ các hạt bên trong nguyên tử đến hành tinh, ngôi sao, thiên hà và cả vũ trụ (kích thước ghi theo cỡ độ lớn).", en: "**From micro to macro:** from particles inside atoms to planets, stars, galaxies and the whole universe (sizes as orders of magnitude)." } } ]
         ] },
         { hoi: {
           cau: { vi: "Đối tượng nghiên cứu của Vật lí là gì?", en: "What does physics study?" },
@@ -481,6 +597,8 @@ window.BAI_GIANG = {
           [ { p: { vi: "**Galilei** (1564 – 1642) – dùng thí nghiệm:", en: "**Galileo** (1564 – 1642) – used experiments:" } },
             { p: { vi: "Tại tháp nghiêng Pisa (theo câu chuyện thường kể), ông thả hai vật cùng hình dạng, khối lượng khác nhau: hai vật chạm đất **cùng lúc** → bác bỏ quan niệm của Aristotle.", en: "At the Leaning Tower of Pisa (as the story is usually told), he dropped two objects with the same shape but different masses. They hit the ground **at the same time** → Aristotle's idea was wrong." } } ]
         ] },
+        { hinh: "vl10-bai01/roi-tu-do.svg", w: 800, h: 420, alt: "Trái: trong không khí, tờ giấy phẳng chịu lực cản lớn, hòn bi chạm đất trước. Phải: trong ống chân không, hòn bi và lông chim rơi ngang nhau",
+          chu: { vi: "Trong không khí, lực cản làm tờ giấy rơi chậm; trong chân không, mọi vật rơi nhanh như nhau.", en: "In air, air resistance slows the paper down; in a vacuum, all objects fall equally fast." } },
         { ghiNho: [{ vi: "Phương pháp thực nghiệm dùng **thí nghiệm** để phát hiện kết quả mới, kiểm chứng, hoàn thiện, bổ sung hay bác bỏ giả thuyết. Đây là phương pháp quan trọng của Vật lí.", en: "The experimental method uses **experiments** to discover new results and to confirm, improve, extend or reject a hypothesis. It is a key method of physics." }] },
         { hoi: {
           cau: { vi: "Thả một tờ giấy phẳng và một hòn bi cùng lúc, hòn bi chạm đất trước. Nguyên nhân chính là gì?", en: "You drop a flat sheet of paper and a marble at the same time. The marble lands first. What is the main reason?" },
@@ -503,7 +621,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Let's do a quick experiment. Watch carefully.", "Cùng làm một thí nghiệm nhanh. Quan sát kĩ nhé."]],
       tu: [["experiment", "/ɪkˈsperɪmənt/", "thí nghiệm"], ["hypothesis", "/haɪˈpɒθəsɪs/", "giả thuyết"], ["air resistance", "/eə rɪˈzɪstəns/", "sức cản không khí"]],
-      meo: "Theo PowerPoint của thầy, 2 slide “IV. Phương pháp thực nghiệm” (Aristotle: vật nặng rơi nhanh hơn, lập luận bốn hòn đá – bốn con ngựa; Galilei ở tháp nghiêng Pisa). PowerPoint ghi Aristotle “sống vào những năm 300 TCN”; ở đây ghi “khoảng thế kỉ IV TCN”. Làm thí nghiệm nhanh: tờ giấy phẳng – hòn bi, rồi vo tròn tờ giấy."
+      meo: "Theo PowerPoint của thầy, 2 slide “IV. Phương pháp thực nghiệm” (Aristotle: vật nặng rơi nhanh hơn, lập luận bốn hòn đá – bốn con ngựa; Galilei ở tháp nghiêng Pisa). PowerPoint ghi Aristotle “sống vào những năm 300 TCN”; ở đây ghi “khoảng thế kỉ IV TCN”. Làm thí nghiệm nhanh: tờ giấy phẳng – hòn bi, rồi vo tròn tờ giấy. Hình roi-tu-do.svg (vẽ thêm khi rà soát 13/12/2026) tóm tắt hai trường hợp; kiểm chứng bằng mô phỏng và video ở slide 19."
     },
 
     /* ===== 15. Các bước của phương pháp thực nghiệm ===== */
@@ -632,7 +750,63 @@ window.BAI_GIANG = {
       meo: "Theo Phụ lục I (“Mô tả được các bước trong tiến trình tìm hiểu thế giới tự nhiên dưới góc độ vật lí”; “Trình bày được tiến trình 5 bước để khám phá các hiện tượng tự nhiên”). Ví dụ lấy theo trang bài học. Cách dạy: in 5 thẻ “việc làm” xáo trộn, nhóm xếp lại đúng thứ tự rồi mới chiếu bảng. Thầy/cô đối chiếu tên bước với SGK."
     },
 
-    /* ===== 19. Hộp quà bí mật ===== */
+    /* ===== 19. Thí nghiệm: vật nặng có rơi nhanh hơn? (mô phỏng + video thật) ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Kiểm tra dự đoán của Galilei: mô phỏng và video thật", en: "Test Galileo's prediction: a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Chuyển động ném (PhET): bật/tắt sức cản không khí", en: "Projectile Motion (PhET): air resistance on and off" },
+              url: "https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Projectile Motion”",
+              ds: [
+                { vi: "Mở màn hình **Lab**, tắt **Air Resistance**. Đặt nòng nằm ngang (0°) ở cùng độ cao, cùng tốc độ.", en: "Open the **Lab** screen and turn **Air Resistance** off. Point the cannon horizontally (0°); keep the same height and speed." },
+                { vi: "Dự đoán: bắn vật khối lượng lớn rồi vật khối lượng nhỏ – vật nào chạm đất trước?", en: "Predict: fire a heavy object, then a light one. Which one lands first?" },
+                { vi: "Dùng công cụ đo (dấu ngắm) đọc thời gian bay: hai vật như nhau → khối lượng không ảnh hưởng.", en: "Read the flight time with the measuring tool: it is the same → mass does not matter." },
+                { vi: "Bật **Air Resistance**, bắn lại: thời gian bay và tầm xa thay đổi – do sức cản không khí.", en: "Turn **Air Resistance** on and fire again: the flight time and range change because of air resistance." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Bóng bowling và lông chim rơi trong buồng chân không (BBC, Brian Cox)", en: "A bowling ball and feathers in a vacuum chamber (BBC, Brian Cox)" },
+              yt: "E43-CfukEgs",
+              nguon: "YouTube – kênh BBC (Human Universe), miễn phí", dai: "~5 phút",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Brian Cox visits the world's biggest vacuum | Human Universe - BBC”, tác giả BBC",
+              ds: [
+                { vi: "Lần 1 (có không khí): dự đoán vật nào chạm đất trước; quan sát lông chim bay chậm.", en: "Drop 1 (with air): predict which lands first; watch the feathers float down slowly." },
+                { vi: "Lần 2 (hút hết không khí): quả bóng và lông chim rơi **cùng lúc** → dự đoán ở slide 18 đúng.", en: "Drop 2 (no air): the ball and the feathers fall **together** → the prediction on slide 18 is right." }
+              ],
+              ghi: { vi: "Video tiếng Anh, có thể bật phụ đề; nếu thiếu giờ chỉ chiếu đoạn thả lần 2 trong chân không.", en: "The video is in English; turn on subtitles. If time is short, show only the second drop in the vacuum." }
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Now let's test Galileo's prediction with a simulation and a real video.", "Bây giờ chúng ta kiểm tra dự đoán của Galilei bằng một mô phỏng và một video thật."],
+        ["First, we turn air resistance off. Then we fire a heavy object and a light object.", "Trước hết, ta tắt sức cản không khí. Sau đó bắn một vật nặng và một vật nhẹ."],
+        ["Look at the flight time. Is it the same?", "Nhìn thời gian bay. Có bằng nhau không?"],
+        ["In the video, scientists remove all the air from a huge room. Watch the feathers.", "Trong video, các nhà khoa học hút hết không khí khỏi một căn phòng rất lớn. Hãy quan sát lông chim."]
+      ],
+      hoiGV: [
+        ["Without air resistance, does a heavy object fall faster than a light one?", "Khi không có sức cản không khí, vật nặng có rơi nhanh hơn vật nhẹ không?", "No. They fall equally fast (không, chúng rơi nhanh như nhau)."],
+        ["Why do the feathers fall slowly in the first drop?", "Vì sao ở lần thả thứ nhất lông chim rơi chậm?", "Because air resistance on the feathers is large compared with their weight (vì lực cản không khí lớn so với trọng lượng của lông chim)."],
+        ["Which step of the experimental method is this video?", "Video này ứng với bước nào của phương pháp thực nghiệm?", "Step 4: test the prediction with an experiment (bước 4: thí nghiệm kiểm tra dự đoán)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch carefully. Don't talk during the video.", "Quan sát kĩ. Không nói chuyện trong khi xem video."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["vacuum chamber", "/ˈvækjuːm ˌtʃeɪmbə(r)/", "buồng chân không"], ["air resistance", "/eə rɪˈzɪstəns/", "sức cản không khí"], ["flight time", "/flaɪt taɪm/", "thời gian bay"]],
+      meo: "Slide thêm (rà soát 13/12/2026) – minh hoạ bước 4 “Thí nghiệm kiểm tra dự đoán” của slide 18 và thí nghiệm Galilei (slide 14). Cần mạng: video bấm “▶ Mở ngay trên slide”; mô phỏng PhET mở trên slide hoặc tab mới. Không có mạng: làm thí nghiệm tờ giấy phẳng – tờ giấy vo tròn – hòn bi ngay tại lớp. Trong video BBC, lần thả có không khí ở đầu, lần thả trong chân không ở nửa sau – thầy/cô xem trước để tua đúng đoạn.",
+      them: true
+    },
+
+    /* ===== 20. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -672,7 +846,7 @@ window.BAI_GIANG = {
       meo: "Các hộp ôn đủ 4 mục I–IV và phần AI. Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
     },
 
-    /* ===== 20. Củng cố: ghép thẻ ===== */
+    /* ===== 21. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -735,7 +909,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ. Với câu sai, yêu cầu học sinh sửa thành câu đúng bằng tiếng Anh để được cộng điểm."
     },
 
-    /* ===== 22. Tổng kết và nhiệm vụ về nhà ===== */
+    /* ===== 23. Tổng kết và nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },

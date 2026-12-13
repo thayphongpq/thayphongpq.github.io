@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="260" fill="#ffffff"/>
+  <defs><marker id="den" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker><marker id="xanh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="cam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker></defs>
+  <line x1="50" y1="150" x2="770" y2="150" stroke="#14263a" stroke-width="3" marker-end="url(#den)"/>
+  <text x="770.0" y="135.0" text-anchor="end" font-size="18" fill="#14263a">x (m)</text>
+  <circle cx="80.0" cy="150" r="8" fill="#b45309"/>
+  <text x="80.0" y="182.0" text-anchor="middle" font-size="17" fill="#14263a">0</text>
+  <text x="80.0" y="212.0" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">Nhà</text>
+  <text x="80.0" y="236.0" text-anchor="middle" font-size="16" fill="#64748b">Home</text>
+  <circle cx="560.0" cy="150" r="8" fill="#b45309"/>
+  <text x="560.0" y="182.0" text-anchor="middle" font-size="17" fill="#14263a">800</text>
+  <text x="560.0" y="212.0" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">Siêu thị</text>
+  <text x="560.0" y="236.0" text-anchor="middle" font-size="16" fill="#64748b">Supermarket</text>
+  <circle cx="680.0" cy="150" r="8" fill="#b45309"/>
+  <text x="680.0" y="182.0" text-anchor="middle" font-size="17" fill="#14263a">1 000</text>
+  <text x="680.0" y="212.0" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">Trường</text>
+  <text x="680.0" y="236.0" text-anchor="middle" font-size="16" fill="#64748b">School</text>
+  <line x1="80.0" y1="60" x2="680.0" y2="60" stroke="#1d4ed8" stroke-width="4" marker-end="url(#xanh)"/>
+  <text x="380.0" y="48.0" text-anchor="middle" font-size="18" font-weight="700" fill="#1d4ed8">(1) d = +1 000 m · t = 250 s</text>
+  <line x1="680.0" y1="105" x2="560.0" y2="105" stroke="#c2410c" stroke-width="4" marker-end="url(#cam)"/>
+  <text x="548.0" y="111.0" text-anchor="end" font-size="18" font-weight="700" fill="#c2410c">(2) d = −200 m · t = 50 s</text>
+</svg>

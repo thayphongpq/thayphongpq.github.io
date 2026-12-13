@@ -22,11 +22,118 @@
      đứng yên). PowerPoint có câu “từ giây 4 đến giây 10 chuyển động ngược lại” và “từ giây 9 đến 10 dừng lại” – slide ghi
      4–9 s chuyển động ngược chiều dương, 9–10 s đứng yên.
    - Khởi động: PowerPoint dùng trò “Vòng quay may mắn” (9 ô, câu hỏi ôn Bài 4–5) → chuyển thành ô chữ tiếng Anh SLOPE
-     cùng nội dung ôn tập. */
+     cùng nội dung ôn tập.
+   Rà soát 13/12/2026: đối chiếu lời giải SGK KNTT (vietjack.com): Hình 7.1 (trường 1 000 m, siêu thị cách nhà 800 m), Bảng 7.1,
+     Hình 7.2 (người bơi, bể dài 50 m), Hoạt động 1, 2 trang 36 – mọi đáp số khớp, không phải sửa số liệu. Sửa: “size of velocity”
+     → “magnitude of velocity” (3 chỗ); câu AI ghi d ≈ (800/300)·350 ≈ 933 m (trước ghi 2,67·350, lệch 934,5); ghi chú “bể 50 m” là của SGK.
+     Hình mới: vl10-bai07/nha-truong-sieu-thi.svg (slide 5, trục Ox nhà – siêu thị – trường), vl10-bai07/tam-giac-do-doc.svg
+     (slide 12, tam giác độ dốc OA, BC); câu hỏi nhanh slide 12 đổi sang độ dốc đoạn 250 – 300 s của bạn A (−4 m/s) vì hình đã
+     cho đáp số BC. Thêm slide 13 (thí nghiệm, them): mô phỏng oPhysics k4 (đặt a = 0) + video Flipping Physics Mjnu5ePzXDM;
+     slide sau lùi 1 số (tổng 21 slide). Thêm khbd 8 hoạt động. Thầy xem lại: độ dài video Flipping Physics (chưa đo, chỉ
+     chiếu đoạn đi bộ); thứ tự câu người bơi theo PowerPoint (câu 6 = giây 45 – 60, câu 7 = cả quá trình) khác thứ tự SGK. */
 window.BAI_GIANG = {
   ma: "vl10-bai07",
   tomTat: "../#/bai/bai-7-do-thi-do-dich-chuyen-thoi-gian",
   tieuDe: { vi: "Bài 7. Đồ thị độ dịch chuyển – thời gian", en: "Lesson 7. Displacement–time graphs" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai07.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 6 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa, bảng phấn; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng oPhysics và video (slide 13).", en: "Computer, TV (or projector), speakers, chalkboard; this bilingual slideshow; Internet for the oPhysics simulation and the video (slide 13)." },
+        { vi: "Bảng phụ hoặc giấy kẻ ô khổ lớn vẽ sẵn hệ trục d – t; thước dài; phấn màu để vẽ tam giác độ dốc.", en: "A large sheet of graph paper with d–t axes; a long ruler; coloured chalk for gradient triangles." },
+        { vi: "Máy tính có bảng tính (Excel/Google Trang tính) để làm mẫu vẽ đồ thị và hàm SLOPE; nhóm lớp trực tuyến hoặc thư mục chung để học sinh nộp ảnh/tệp.", en: "A computer with a spreadsheet (Excel/Google Sheets) to demonstrate the graph and the SLOPE function; an online class group or shared folder for students' files." },
+        { vi: "Thẻ ✔/✘ cho trò chơi Đúng hay sai; câu trả lời mẫu của “AI” (in sẵn hoặc chiếu ở slide 16).", en: "✔/✘ cards for True or false; the sample “AI” answer (printed or on slide 16)." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, giấy kẻ ô, thước, bút chì, máy tính cầm tay.", en: "Physics 10 textbook, notebook, graph paper, ruler, pencil, calculator." },
+        { vi: "Ôn Bài 4, Bài 5 (độ dịch chuyển, quãng đường, tốc độ, vận tốc); mỗi nhóm một điện thoại hoặc máy tính có bảng tính (nếu có).", en: "Review Lessons 4 and 5 (displacement, distance, speed, velocity); one phone or computer with a spreadsheet per group (if available)." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Ôn tốc độ, vận tốc, độ dịch chuyển (Bài 4, 5); tạo hứng thú; làm quen với từ gradient/slope.", en: "Review speed, velocity and displacement; get interested; meet the words gradient and slope." },
+        noiDung: { vi: "Mục tiêu bài học, năng lực số và AI; ô chữ 5 hàng, từ khoá SLOPE.", en: "Objectives, digital skills and AI; a 5-row crossword with the keyword SLOPE." },
+        sanPham: { vi: "Các đáp án SPEED, VELOCITY, COORDINATE, DISPLACEMENT, VECTOR; từ khoá SLOPE; dự đoán “đường nằm ngang = đứng yên”.", en: "The answers SPEED, VELOCITY, COORDINATE, DISPLACEMENT, VECTOR; the keyword SLOPE; a guess that a flat line means at rest." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số (slide 1–3, 4 phút); chia lớp 2 đội, phổ biến luật ô chữ (slide 4): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+          thucHien: "Các đội lần lượt chọn hàng, nghe gợi ý, thảo luận 15 giây, giơ tay trả lời và đánh vần bằng tiếng Anh (“Spell the word, please.”).",
+          baoCao: "Đội trả lời đúng đánh vần từ; GV mở hàng, cộng điểm; đội đoán được từ khoá SLOPE được thưởng điểm. GV hỏi thêm hai câu ở phần hỏi học sinh (vận tốc tức thời, ví dụ chuyển động thẳng).",
+          ketLuan: "GV chốt từ khoá SLOPE (độ dốc) và đặt vấn đề: “Độ dốc của đồ thị cho ta biết gì về chuyển động?” để vào bài (7 phút)."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Chuyển động thẳng (bạn A đi học và đi siêu thị)", en: "Straight-line motion" }, slide: [5, 6], tiet: 1,
+        mucTieu: { vi: "Tính quãng đường, độ dịch chuyển, tốc độ, vận tốc trong chuyển động thẳng một chiều và có đổi chiều; nêu được khi nào s = d, tốc độ = độ lớn vận tốc.", en: "Find distance, displacement, speed and velocity with and without turning back; say when s = d and speed = magnitude of velocity." },
+        noiDung: { vi: "Câu hỏi SGK trang 34 (Hình 7.1): nhà → trường, trường → siêu thị; khái niệm chuyển động thẳng; nhận xét s – d, tốc độ – vận tốc.", en: "Textbook question p. 34 (Figure 7.1); straight-line motion; distance vs displacement, speed vs velocity." },
+        sanPham: { vi: "Bảng kết quả: 1 000 m; 1 000 m; 250 s; 4 m/s; 4 m/s và 200 m; −200 m; 50 s; 4 m/s; −4 m/s; câu trả lời nhanh s = 400 m, d = 200 m.", en: "The table: 1 000 m; 1 000 m; 250 s; 4 m/s; 4 m/s and 200 m; −200 m; 50 s; 4 m/s; −4 m/s; quick question s = 400 m, d = 200 m." },
+        toChuc: {
+          chuyenGiao: "GV chiếu Hình 7.1 vẽ trên trục Ox (slide 5), giao học sinh làm theo cặp điền bảng trong 4 phút (“Work in pairs. Fill in the table.”).",
+          thucHien: "Học sinh dùng máy tính cầm tay tính thời gian, tốc độ, vận tốc; GV đi quanh lớp nhắc chọn chiều dương từ nhà đến trường.",
+          baoCao: "Hai cặp lên bảng điền hai cột; lớp nhận xét dấu của d và v ở đoạn trường → siêu thị; cả lớp chọn đáp án câu hỏi nhanh (slide 6).",
+          ketLuan: "GV chốt khái niệm chuyển động thẳng và nhận xét: chỉ khi chuyển động thẳng không đổi chiều thì s = d và tốc độ bằng độ lớn vận tốc; học sinh chép ghi nhớ (13 phút)."
+        } },
+      { ten: { vi: "Hình thành kiến thức II.1: Cách vẽ đồ thị d – t, đọc hình dạng đồ thị; vẽ đồ thị bằng bảng tính (năng lực số)", en: "Drawing d–t graphs; reading their shape; spreadsheet graphs" }, slide: [7, 9], tiet: 1,
+        mucTieu: { vi: "Vẽ được đồ thị d – t từ bảng số liệu; nhận biết đồ thị chuyển động thẳng đều là đoạn thẳng; mô tả chuyển động từ hình dạng đồ thị; dùng bảng tính vẽ đồ thị, tính độ dốc và chia sẻ (3.1.NC1a, 3.2.NC1a, 2.2.NC1a).", en: "Draw a d–t graph from data; recognise that uniform motion gives a straight line; describe motion from the shape; use a spreadsheet to plot, find the slope and share." },
+        noiDung: { vi: "d = v·t giống y = a·x; Bảng 7.1 (bạn A), tỉ lệ 1 cm ↔ 200 m, 1 cm ↔ 50 s; ba dạng đoạn đồ thị: đi lên, nằm ngang, đi xuống; bảng tính: biểu đồ phân tán, hàm SLOPE.", en: "d = v·t like y = a·x; Table 7.1; scales; three shapes: up, flat, down; spreadsheet scatter chart and SLOPE." },
+        sanPham: { vi: "Đồ thị d – t của bạn A trên giấy kẻ ô; bảng “hình dạng – chuyển động”; tệp/ảnh đồ thị bảng tính với v = 4 m/s và −4 m/s gửi vào nhóm lớp.", en: "A's d–t graph on graph paper; the shape–motion table; a spreadsheet graph with v = 4 m/s and −4 m/s shared in the class group." },
+        toChuc: {
+          chuyenGiao: "GV hỏi “d = v·t giống hàm số nào trong Toán?”, giao học sinh vẽ đồ thị bạn A theo tỉ lệ (slide 7, 8 phút); chiếu đồ thị nhiều đoạn, yêu cầu điền bảng hình dạng – chuyển động (slide 8); làm mẫu bảng tính 3 phút và giao nhiệm vụ nhóm (slide 9).",
+          thucHien: "Học sinh vẽ tay cá nhân; cả lớp dùng tay diễn tả đi lên – nằm ngang – đi xuống; nhóm có máy nhập số liệu, chèn biểu đồ, dùng SLOPE; nhóm không có máy vẽ trên giấy và chụp ảnh.",
+          baoCao: "Một học sinh vẽ trên bảng phụ; GV chiếu đồ thị chuẩn để so; một nhóm chiếu kết quả bảng tính, đọc v = 4 m/s và −4 m/s; các nhóm đăng ảnh/tệp vào nhóm lớp và góp ý một nhóm khác.",
+          ketLuan: "GV chốt: đồ thị d – t của chuyển động thẳng đều là đoạn thẳng; đi lên v > 0, nằm ngang v = 0, đi xuống v < 0; càng dốc càng nhanh. Hết tiết 1; phần bảng tính chưa xong làm ở nhà (21 phút)."
+        } },
+      { ten: { vi: "Hình thành kiến thức II.2 và III: Sử dụng đồ thị (người bơi); độ dốc là vận tốc; góc thí nghiệm", en: "Using a d–t graph; the gradient is the velocity; experiment corner" }, slide: [10, 13], tiet: 2,
+        mucTieu: { vi: "Đọc số liệu từ đồ thị, tính quãng đường, độ dịch chuyển, tốc độ, vận tốc trong các khoảng thời gian; hiểu độ dốc của đồ thị d – t là vận tốc; kiểm chứng bằng mô phỏng và video thật.", en: "Read data from a graph and find distance, displacement, speed and velocity; understand that the gradient of a d–t graph is the velocity; check with a simulation and a real video." },
+        noiDung: { vi: "Hình 7.2 (người bơi trong bể dài 50 m): các câu 1 – 7; câu 8 và kết luận v = Δd/Δt = độ dốc; tam giác độ dốc; mô phỏng oPhysics (a = 0) và video đi bộ trước cảm biến chuyển động.", en: "Figure 7.2 (a swimmer in a 50 m pool): questions 1 – 7; question 8 and v = Δd/Δt = gradient; gradient triangles; the oPhysics simulation (a = 0) and a motion-sensor video." },
+        sanPham: { vi: "Lời giải: 2 m/s; nghỉ 25 – 35 s; bơi ngược chiều dương; −1 m/s; Δd = −25 m, −1 m/s; giây 45 – 60: 1 m/s và −1 m/s; cả quá trình d = 25 m, v ≈ 0,42 m/s, tốc độ trung bình 1,25 m/s; độ dốc OA = 2 m/s, đoạn 250 – 300 s của bạn A = −4 m/s; dự đoán d = 10 m được mô phỏng xác nhận.", en: "Answers: 2 m/s; rest 25 – 35 s; negative direction; −1 m/s; −25 m and −1 m/s; 45 – 60 s: 1 m/s and −1 m/s; whole swim 25 m, ≈ 0.42 m/s, average speed 1.25 m/s; gradient of OA 2 m/s; A's last part −4 m/s; the 10 m prediction checked." },
+        toChuc: {
+          chuyenGiao: "GV chiếu Hình 7.2, yêu cầu “Tell the story of the graph” (slide 10); chia 4 nhóm, mỗi nhóm giải một câu 4 – 7 (slide 11, 6 phút); giao câu 8: tính độ dốc OA (slide 12); slide 13: yêu cầu ghi dự đoán trước khi chạy mô phỏng và xem video.",
+          thucHien: "Học sinh kể chuyển động theo cặp bằng tiếng Anh; nhóm đọc toạ độ hai điểm, tính Δd, Δt; vẽ tam giác độ dốc vào vở; quan sát mô phỏng (đổi v = 2; −1; 0 m/s) và video, dùng tay diễn tả đồ thị.",
+          baoCao: "Đại diện nhóm trình bày câu được giao; lớp chọn đáp án câu hỏi tốc độ trung bình (1,25 m/s) và độ dốc (−4 m/s); học sinh so dự đoán với kết quả mô phỏng.",
+          ketLuan: "GV chốt: độ dốc của đồ thị d – t trong chuyển động thẳng cho biết vận tốc, v = Δd/Δt = (d₂ − d₁)/(t₂ − t₁); có đổi chiều thì tốc độ trung bình khác độ lớn vận tốc trung bình. Thiếu giờ thì bỏ slide 13 (phần thêm) hoặc chỉ chiếu video (18 phút, chưa tính slide 13)."
+        } },
+      { ten: { vi: "Luyện tập: vẽ và đọc đồ thị (Hoạt động 1, 2 SGK trang 36)", en: "Practice: draw and read graphs" }, slide: [14, 15], tiet: 2,
+        mucTieu: { vi: "Vẽ đồ thị từ bảng số liệu xe đồ chơi; mô tả chuyển động, xác định vị trí, tốc độ, vận tốc, quãng đường, độ dịch chuyển từ đồ thị có đổi chiều.", en: "Plot a toy car's data; describe the motion and find positions, speeds, velocities, distance and displacement from a graph with turning back." },
+        noiDung: { vi: "Câu 1: bảng d – t (1, 3, 5, 7, 7, 7 m); Câu 2: đồ thị xe điều khiển từ xa (Hình 7.4).", en: "Question 1: the d–t table; Question 2: the remote-control car graph (Figure 7.4)." },
+        sanPham: { vi: "Đồ thị câu 1; v = 6/3 = 2 m/s; câu 2: vị trí 4 m, 4 m, 0, −1 m; tốc độ/vận tốc 2 m/s, 0, 1 m/s và −1 m/s; s = 9 m, d = −1 m.", en: "Question 1 graph; v = 6/3 = 2 m/s; Question 2: positions 4 m, 4 m, 0, −1 m; 2 m/s, 0, 1 m/s and −1 m/s; s = 9 m, d = −1 m." },
+        toChuc: {
+          chuyenGiao: "GV giao câu 1 cá nhân (slide 14, 5 phút), câu 2 theo nhóm 4 bạn, mỗi bạn một ý (slide 15, 7 phút).",
+          thucHien: "Học sinh vẽ đồ thị vào giấy kẻ ô, tính vận tốc; nhóm thảo luận các ý a – d; GV nhắc lỗi lấy d = 7 m thay vì 7 − 1 = 6 m.",
+          baoCao: "Một học sinh lên bảng trình bày câu 1; đại diện nhóm trình bày câu 2; lớp nhận xét.",
+          ketLuan: "GV chốt cách đọc đồ thị: độ dịch chuyển = hiệu hai tung độ; quãng đường = cộng độ dài từng đoạn khi có đổi chiều (12 phút)."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: AI đọc đồ thị, con người kiểm chứng", en: "Digital skills and AI: AI reads a graph, people check it" }, slide: [16, 16], tiet: 2,
+        mucTieu: { vi: "Nhận diện khả năng nhận diện mẫu, dự báo xu hướng của AI từ dữ liệu đồ thị; đánh giá việc khớp hàm của AI (NLc); xác định vai trò con người trong kiểm soát, xác thực kết luận AI (NLa).", en: "See how AI finds patterns and predicts from graph data; judge its curve fitting (NLc); see the human role in checking AI conclusions (NLa)." },
+        noiDung: { vi: "Câu trả lời mẫu của “AI” cho bảng số liệu bạn A (khớp một đường thẳng, v ≈ 2,67 m/s, dự báo 933 m); tìm 3 lỗi.", en: "A sample “AI” answer for A's data (one straight line, v ≈ 2.67 m/s, a 933 m prediction); find three errors." },
+        sanPham: { vi: "Ba lỗi được chỉ ra: khớp một đường cho hai đoạn (đúng là 4 m/s và −4 m/s); 800/300 là vận tốc trung bình; dự báo ngoài vùng dữ liệu thiếu bối cảnh.", en: "Three errors: one line for two parts (really 4 m/s and −4 m/s); 800/300 is the average velocity; a prediction outside the data without context." },
+        toChuc: {
+          chuyenGiao: "GV chiếu câu hỏi và câu trả lời mẫu của AI (slide 16), giao nhóm đôi tìm lỗi trong 3 phút (“Find the mistakes in the AI answer.”). Lớp có mạng có thể hỏi một trợ lí AI thật.",
+          thucHien: "Học sinh đối chiếu với đồ thị và độ dốc đã tính ở slide 9, ghi lỗi vào vở.",
+          baoCao: "Ba cặp, mỗi cặp nêu một lỗi; lớp bổ sung.",
+          ketLuan: "GV chốt: AI giỏi nhận diện mẫu nhưng có thể chọn sai mô hình; con người chịu trách nhiệm kiểm chứng bằng kiến thức vật lí và bối cảnh (5 phút)."
+        } },
+      { ten: { vi: "Luyện tập, củng cố qua trò chơi", en: "Practice and review games" }, slide: [17, 19], tiet: 2,
+        mucTieu: { vi: "Củng cố hình dạng đồ thị, công thức v = Δd/Δt và từ vựng tiếng Anh của bài.", en: "Review graph shapes, v = Δd/Δt and the English words of the lesson." },
+        noiDung: { vi: "Hộp quà bí mật (7 hộp); ghép thẻ Anh – Việt; Đúng hay sai (phần thêm).", en: "Mystery boxes; match the cards; True or false (extra)." },
+        sanPham: { vi: "Điểm các đội; các đáp án 2 m/s, −2 m/s, “A nhanh hơn”; cặp thẻ ghép đúng.", en: "Team scores; answers 2 m/s, −2 m/s, “A is faster”; correctly matched cards." },
+        toChuc: {
+          chuyenGiao: "GV chia 2 đội, tổ chức hộp quà bí mật (slide 17, 5 phút) và ghép thẻ (slide 18, 3 phút); còn giờ thì chơi Đúng hay sai (slide 19, 4 phút).",
+          thucHien: "Các đội chọn hộp, thảo luận 20 giây, trả lời; mỗi đội cử một bạn lên ghép thẻ và đọc to từ tiếng Anh; cả lớp giơ thẻ ✔/✘.",
+          baoCao: "Đội trả lời; GV mở đáp án, cộng điểm (tiếng Anh 2 điểm, tiếng Việt 1 điểm).",
+          ketLuan: "GV sửa lỗi thường gặp: nhầm đoạn nằm ngang là chuyển động nhanh, nhầm quãng đường với tung độ điểm cuối (8 phút)."
+        } },
+      { ten: { vi: "Vận dụng, tổng kết và giao nhiệm vụ về nhà", en: "Real-life task, summary and homework" }, slide: [20, 21], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức; vận dụng vẽ và mô tả đồ thị vận tốc – thời gian để chuẩn bị Bài 8.", en: "Sum up; draw and describe a velocity–time graph to prepare for Lesson 8." },
+        noiDung: { vi: "Ghi nhớ của bài; nhiệm vụ vận dụng: bảng v – t (0, 5, 10, 15, 20, 25 m/s), vẽ đồ thị, mô tả chuyển động, so sánh độ biến đổi vận tốc.", en: "Key points; the v–t table task: draw, describe and compare the change in velocity." },
+        sanPham: { vi: "Học sinh ghi nhiệm vụ; sản phẩm nộp tiết sau: đồ thị v – t (đường thẳng đi lên), nhận xét vận tốc tăng đều 5 m/s mỗi giây.", en: "Homework written down; next lesson: the v–t graph (a rising straight line), velocity rises 5 m/s every second." },
+        toChuc: {
+          chuyenGiao: "GV chiếu phần tổng kết (slide 20), gọi học sinh đọc to ba ý ghi nhớ bằng tiếng Anh; giao nhiệm vụ vận dụng và bài tập SGK.",
+          thucHien: "Học sinh chép ghi nhớ, nhiệm vụ về nhà; trả lời nhanh câu hỏi “mỗi giây v thay đổi bao nhiêu?”.",
+          baoCao: "Học sinh nộp đồ thị v – t và tệp bảng tính (nếu có) qua nhóm lớp trước tiết sau.",
+          ketLuan: "GV nhận xét tiết học, dặn xem trước Bài 8. Chuyển động biến đổi. Gia tốc; chào lớp (slide 21, 2 phút)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -47,7 +154,7 @@ window.BAI_GIANG = {
         ["Take out a ruler, a pencil and graph paper.", "Các em lấy thước, bút chì và giấy kẻ ô ra."]
       ],
       tu: [["graph", "/ɡrɑːf/", "đồ thị"], ["displacement–time graph", "/dɪsˈpleɪsmənt taɪm ɡrɑːf/", "đồ thị độ dịch chuyển – thời gian"], ["straight-line motion", "/streɪt laɪn ˈməʊʃn/", "chuyển động thẳng"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 6). Tiết 1: khởi động (ô chữ ôn Bài 4–5), I. Chuyển động thẳng (Câu 1 – bạn A), II.1 Cách vẽ đồ thị d – t, dạng đồ thị, hoạt động vẽ đồ thị bằng bảng tính (slide 1–9). Tiết 2: II.2 Sử dụng đồ thị (người bơi – 8 câu hỏi), III. Vận tốc và độ dốc, luyện tập câu 1–2, hoạt động AI, trò chơi, củng cố, nhiệm vụ về nhà (slide 10–19). Tiến trình bám theo PowerPoint của thầy (mục I, II, III)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 6). Tiết 1: khởi động (ô chữ ôn Bài 4–5), I. Chuyển động thẳng (Câu 1 – bạn A), II.1 Cách vẽ đồ thị d – t, dạng đồ thị, hoạt động vẽ đồ thị bằng bảng tính (slide 1–9). Tiết 2: II.2 Sử dụng đồ thị (người bơi – 8 câu hỏi), III. Vận tốc và độ dốc, góc thí nghiệm (mô phỏng + video, slide 13, thêm), luyện tập câu 1–2, hoạt động AI, trò chơi, củng cố, nhiệm vụ về nhà (slide 10–20). Tiến trình bám theo PowerPoint của thầy (mục I, II, III)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -99,7 +206,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Can a computer make a mistake when it draws a trendline?", "Máy tính có thể sai khi vẽ đường xu hướng không?", "Yes, if the data or the chosen model is wrong (có, nếu dữ liệu hoặc mô hình chọn sai)."]],
       tu: [["pattern", "/ˈpætn/", "mẫu, quy luật"], ["predict", "/prɪˈdɪkt/", "dự báo"], ["curve fitting", "/kɜːv ˈfɪtɪŋ/", "khớp hàm (đường cong)"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, 3.2.NC1a, 2.2.NC1a; mục tiêu AI: nhận diện mẫu và dự báo xu hướng từ dữ liệu đồ thị; khung 3439 NLc, NLa). Thực hiện ở slide 9 (vẽ đồ thị bằng bảng tính, chia sẻ) và slide 15 (kiểm chứng kết luận của AI)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, 3.2.NC1a, 2.2.NC1a; mục tiêu AI: nhận diện mẫu và dự báo xu hướng từ dữ liệu đồ thị; khung 3439 NLc, NLa). Thực hiện ở slide 9 (vẽ đồ thị bằng bảng tính, chia sẻ) và slide 16 (kiểm chứng kết luận của AI)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -126,7 +233,7 @@ window.BAI_GIANG = {
         ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
       ],
       hoiGV: [
-        ["Is the size of the instantaneous velocity equal to the instantaneous speed?", "Độ lớn vận tốc tức thời có bằng tốc độ tức thời không?", "Yes (có, bằng nhau)."],
+        ["Is the magnitude of the instantaneous velocity equal to the instantaneous speed?", "Độ lớn vận tốc tức thời có bằng tốc độ tức thời không?", "Yes (có, bằng nhau)."],
         ["Give an example of straight-line motion.", "Nêu một ví dụ về chuyển động thẳng.", "A car on a straight road, a ball rolling on a straight track (xe trên đường thẳng, viên bi lăn trên máng thẳng)."]
       ],
       lenh: [["Divide into two teams.", "Chia lớp thành hai đội."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]],
@@ -141,6 +248,8 @@ window.BAI_GIANG = {
       tieu: { vi: "Bạn A đi học và đi siêu thị", en: "A goes to school and to the supermarket" },
       khoi: [
         { p: { vi: "Tính quãng đường, độ dịch chuyển, tốc độ, vận tốc của bạn A khi đi từ nhà đến trường và từ trường đến siêu thị (Hình 7.1: trường cách nhà 1 000 m, siêu thị nằm giữa, cách nhà 800 m). Coi chuyển động là đều, cứ 100 m bạn A đi hết 25 s. Chọn chiều dương từ nhà đến trường.", en: "Find A's distance, displacement, speed and velocity from home to school and from school to the supermarket (Figure 7.1: school is 1 000 m from home; the supermarket is between them, 800 m from home). The motion is uniform: A walks 100 m every 25 s. The positive direction is from home to school." } },
+        { hinh: "vl10-bai07/nha-truong-sieu-thi.svg", w: 800, h: 260, alt: "Trục Ox: nhà ở 0 m, siêu thị ở 800 m, trường ở 1 000 m; mũi tên (1) nhà → trường d = +1 000 m, mũi tên (2) trường → siêu thị d = −200 m",
+          chu: { vi: "Vị trí nhà, siêu thị, trường trên trục Ox (vẽ lại theo Hình 7.1, chiều dương từ nhà đến trường).", en: "Home, supermarket and school on the Ox axis (redrawn from Figure 7.1; positive direction from home to school)." } },
         { bang: {
           dau: [{ vi: "", en: "" }, { vi: "Nhà → trường", en: "Home → school" }, { vi: "Trường → siêu thị", en: "School → supermarket" }],
           hang: [
@@ -172,7 +281,7 @@ window.BAI_GIANG = {
         { ds: [
           { vi: "Vật chuyển động thẳng theo **một chiều không đổi** (chiều dương): **d = s**, vận tốc **v = v_tb** (bằng tốc độ).", en: "Moving in a straight line **in one direction** (the positive one): **d = s** and the velocity equals the speed." },
           { vi: "Vật **đổi chiều** (chuyển động ngược chiều dương): trong khoảng thời gian đó s > 0, tốc độ > 0 nhưng **d < 0**, **v = −v_tb < 0**.", en: "If the object **turns back** (moves in the negative direction): in that time s > 0 and speed > 0, but **d < 0** and **v = −speed < 0**." },
-          { vi: "Tốc độ bằng độ lớn vận tốc, quãng đường bằng độ lớn độ dịch chuyển **chỉ khi** vật chuyển động thẳng, không đổi chiều.", en: "Speed = size of velocity and distance = size of displacement **only when** the object moves in a straight line without turning back." }
+          { vi: "Tốc độ bằng độ lớn vận tốc, quãng đường bằng độ lớn độ dịch chuyển **chỉ khi** vật chuyển động thẳng, không đổi chiều.", en: "Speed = magnitude of velocity and distance = magnitude of displacement **only when** the object moves in a straight line without turning back." }
         ] },
         { hoi: {
           cau: { vi: "Xe đi thẳng 300 m theo chiều dương rồi quay lại 100 m. Nhận xét nào đúng cho cả chuyến?", en: "A car goes 300 m in the positive direction, then turns back 100 m. Which is true for the whole trip?" },
@@ -322,7 +431,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Tell the story of the graph to your partner in English.", "Kể câu chuyện của đồ thị cho bạn bên cạnh bằng tiếng Anh."]],
       tu: [["swimmer", "/ˈswɪmə(r)/", "người bơi"], ["rest", "/rest/", "nghỉ"], ["pool", "/puːl/", "bể bơi"]],
-      meo: "Theo PowerPoint của thầy, mục “II.2 Sử dụng đồ thị độ dịch chuyển – thời gian” câu 1 – 3 (O – A: 50 m trong 25 s; A → B không bơi từ giây 25 đến 35; từ giây 35 đến 60 bơi ngược chiều dương). Hình 7.2 vẽ lại theo toạ độ dùng trong lời giải PowerPoint. Chi tiết “bể dài 50 m” là giả thiết minh hoạ cho câu hỏi học sinh."
+      meo: "Theo PowerPoint của thầy, mục “II.2 Sử dụng đồ thị độ dịch chuyển – thời gian” câu 1 – 3 (O – A: 50 m trong 25 s; A → B không bơi từ giây 25 đến 35; từ giây 35 đến 60 bơi ngược chiều dương). Hình 7.2 vẽ lại theo toạ độ dùng trong lời giải PowerPoint. Chi tiết “bể bơi dài 50 m” có trong đề SGK (Hình 7.2 – người bơi trong bể bơi dài 50 m). Lời giải SGK (6 câu + câu hỏi giây 45 – 60) khớp các đáp số trên: 2 m/s; −1 m/s; −25 m, −1 m/s; 25 m, ≈ 0,417 m/s (đối chiếu lời giải SGK trên vietjack.com, 13/12/2026)."
     },
 
     /* ===== 11. Người bơi: câu 4–7 ===== */
@@ -360,30 +469,90 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 2 · III. Vận tốc và đồ thị độ dịch chuyển – thời gian", en: "Period 2 · III. Velocity and the d–t graph" },
       tieu: { vi: "Độ dốc của đồ thị d – t là vận tốc", en: "The gradient of a d–t graph is the velocity" },
       khoi: [
-        { p: { vi: "**Câu 8.** Tính hệ số góc (độ dốc) của đường biểu diễn OA ở Hình 7.2, so sánh với vận tốc trong khoảng thời gian này.", en: "**Question 8.** Find the gradient of OA in Figure 7.2 and compare it with the velocity in this time." } },
+        { cot: [
+          [ { p: { vi: "**Câu 8.** Tính hệ số góc (độ dốc) của đường biểu diễn OA ở Hình 7.2, so sánh với vận tốc trong khoảng thời gian này.", en: "**Question 8.** Find the gradient of OA in Figure 7.2 and compare it with the velocity in this time." } },
         { p: { vi: "Độ dốc OA = Δd / Δt = (50 − 0) / (25 − 0) = **2 m/s** = vận tốc ở câu 1 → **độ dốc = v**.", en: "Gradient of OA = Δd / Δt = (50 − 0) / (25 − 0) = **2 m/s** = the velocity in question 1 → **gradient = v**." } },
         { ghiNho: [
           { vi: "**v = Δd / Δt = (d₂ − d₁) / (t₂ − t₁)** = độ dốc của đồ thị d – t.", en: "**v = Δd / Δt = (d₂ − d₁) / (t₂ − t₁)** = the gradient of the d–t graph." },
           { vi: "**Kết luận:** Độ dốc của đồ thị độ dịch chuyển – thời gian trong chuyển động thẳng cho biết **vận tốc** của vật.", en: "**Conclusion:** The gradient of the displacement–time graph of straight-line motion gives the **velocity** of the object." }
-        ] },
-        { hoi: {
-          cau: { vi: "Độ dốc của đoạn BC (Hình 7.2) bằng", en: "The gradient of BC (Figure 7.2) is" },
-          chon: [{ vi: "−1 m/s", en: "−1 m/s" }, { vi: "1 m/s", en: "1 m/s" }, { vi: "0", en: "0" }, { vi: "2 m/s", en: "2 m/s" }],
-          dung: 0,
-          giai: { vi: "(25 − 50) / (60 − 35) = −25 / 25 = −1 m/s – đúng bằng vận tốc ở câu 5.", en: "(25 − 50) / (60 − 35) = −25 / 25 = −1 m/s – the same as the velocity in question 5." }
-        } }
+          ] },
+          { hoi: {
+            cau: { vi: "Đồ thị của bạn A (slide 7): độ dốc của đoạn từ 250 s đến 300 s bằng", en: "A's graph (slide 7): the gradient of the part from 250 s to 300 s is" },
+            chon: [{ vi: "−4 m/s", en: "−4 m/s" }, { vi: "4 m/s", en: "4 m/s" }, { vi: "0", en: "0" }, { vi: "−200 m/s", en: "−200 m/s" }],
+            dung: 0,
+            giai: { vi: "(800 − 1 000) / (300 − 250) = −200 / 50 = −4 m/s – đúng bằng vận tốc từ trường đến siêu thị (slide 5).", en: "(800 − 1 000) / (300 − 250) = −200 / 50 = −4 m/s – the same as the velocity from school to the supermarket (slide 5)." }
+          } } ],
+          [ { hinh: "vl10-bai07/tam-giac-do-doc.svg", w: 800, h: 430, alt: "Đồ thị người bơi với tam giác độ dốc: OA có Δt = 25 s, Δd = 50 m, v = 2 m/s; AB nằm ngang v = 0; BC có Δt = 25 s, Δd = −25 m, v = −1 m/s",
+              chu: { vi: "Tam giác độ dốc trên Hình 7.2: độ dốc = Δd / Δt = v.", en: "Gradient triangles on Figure 7.2: gradient = Δd / Δt = v." } } ]
+        ] }
       ],
       giang: [
         ["The gradient is rise over run: delta d over delta t.", "Độ dốc là độ tăng theo chiều đứng chia độ tăng theo chiều ngang: Δd chia Δt."],
-        ["For a d–t graph, the gradient is the velocity.", "Với đồ thị d – t, độ dốc chính là vận tốc."]
+        ["For a d–t graph, the gradient is the velocity.", "Với đồ thị d – t, độ dốc chính là vận tốc."],
+        ["A line going down has a negative gradient, so the velocity is negative.", "Đường đi xuống có độ dốc âm, nên vận tốc âm."]
       ],
-      hoiGV: [["What is the gradient of AB? What does it mean?", "Độ dốc của AB bằng bao nhiêu? Ý nghĩa?", "0 – the swimmer is at rest (bằng 0, người đó đứng yên)."]],
+      hoiGV: [["What is the gradient of BC? Compare it with question 5.", "Độ dốc của BC bằng bao nhiêu? So sánh với câu 5.", "(25 − 50) / (60 − 35) = −1 m/s, the same as the velocity in question 5 (−1 m/s, bằng vận tốc ở câu 5)."], ["What is the gradient of AB? What does it mean?", "Độ dốc của AB bằng bao nhiêu? Ý nghĩa?", "0 – the swimmer is at rest (bằng 0, người đó đứng yên)."]],
       lenh: [["Draw a gradient triangle on OA.", "Vẽ tam giác độ dốc trên đoạn OA."]],
       tu: [["rise over run", "/raɪz ˈəʊvə rʌn/", "độ tăng đứng / độ tăng ngang"], ["gradient triangle", "/ˈɡreɪdiənt ˈtraɪæŋɡl/", "tam giác độ dốc"]],
       meo: "Theo PowerPoint của thầy, câu 8 và slide “III. Vận tốc và đồ thị độ dịch chuyển – thời gian – KẾT LUẬN: Độ dốc của đồ thị d – t trong chuyển động thẳng cho biết vận tốc chuyển động của vật”. Công thức độ dốc dựng lại theo SGK."
     },
 
-    /* ===== 13. Luyện tập câu 1 ===== */
+    /* ===== 13. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Đồ thị d – t của chuyển động thẳng đều: mô phỏng và video thật", en: "The d–t graph of uniform motion: a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Đồ thị chuyển động thẳng (oPhysics), đặt gia tốc a = 0", en: "Motion graphs (oPhysics) with acceleration a = 0" },
+              url: "https://ophysics.com/k4.html",
+              nguon: "oPhysics – Tom Walsh, miễn phí", kiem: "13/12/2026: WebFetch mở được, mô phỏng “Uniform Acceleration in One Dimension: Motion Graphs” (thanh trượt vị trí đầu, vận tốc đầu, gia tốc; đồ thị x – t, v – t, a – t)",
+              ds: [
+                { vi: "Đặt vị trí đầu 0 m, gia tốc 0, vận tốc đầu 2 m/s (như người bơi đoạn OA).", en: "Set the initial position to 0 m, the acceleration to 0 and the initial velocity to 2 m/s (like the swimmer on OA)." },
+                { vi: "Dự đoán: đồ thị vị trí – thời gian có dạng gì? Sau 5 s vật ở đâu? (d = v·t = 10 m).", en: "Predict: what shape is the position–time graph? Where is the object after 5 s? (d = v·t = 10 m)." },
+                { vi: "Chạy, quan sát đường thẳng; đổi vận tốc đầu thành −1 m/s và 0 → đường đi xuống, đường nằm ngang.", en: "Run it and see a straight line; change the initial velocity to −1 m/s and to 0 → a line going down, a flat line." },
+                { vi: "Kết luận: độ dốc đồ thị x – t bằng vận tốc đã đặt.", en: "Conclude: the gradient of the x–t graph equals the velocity you set." }
+              ],
+              ghi: { vi: "Trong mô phỏng, vị trí kí hiệu x (gốc toạ độ tại vị trí đầu thì x = d).", en: "The simulation uses x for position (with the origin at the start, x = d)." }
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Đi bộ trước cảm biến chuyển động để vẽ đồ thị vị trí – thời gian (Flipping Physics)", en: "Walking in front of a motion sensor to make position–time graphs (Flipping Physics)" },
+              yt: "Mjnu5ePzXDM",
+              nguon: "YouTube – kênh Flipping Physics, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Understanding and Walking Position as a function of Time Graphs”, tác giả Flipping Physics",
+              ds: [
+                { vi: "Trước khi xem: người đi xa dần cảm biến đều, đứng yên, đi lại gần thì đồ thị có dạng gì?", en: "Before watching: what does the graph look like when the person walks away steadily, stands still, walks back?" },
+                { vi: "Xem video, so sánh với dự đoán: đi lên – nằm ngang – đi xuống; đi nhanh hơn thì đồ thị dốc hơn.", en: "Watch and compare with your prediction: up – flat – down; walking faster gives a steeper line." }
+              ],
+              ghi: { vi: "Video tiếng Anh: dừng ở mỗi đồ thị để học sinh nói “walking away / standing still / walking back”.", en: "The video is in English: pause at each graph so students can say “walking away / standing still / walking back”." }
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Now let's see real d–t graphs from a simulation and from a motion sensor.", "Bây giờ ta xem đồ thị d – t thật từ một mô phỏng và từ một cảm biến chuyển động."],
+        ["Set the acceleration to zero. Then the velocity stays the same, so the motion is uniform.", "Đặt gia tốc bằng không. Khi đó vận tốc không đổi, chuyển động là thẳng đều."],
+        ["Predict the shape of the graph before we press Play.", "Hãy dự đoán dạng đồ thị trước khi bấm chạy."],
+        ["In the video, a person walks in front of a sensor. The computer draws the graph at the same time.", "Trong video, một người đi bộ trước cảm biến. Máy tính vẽ đồ thị cùng lúc."]
+      ],
+      hoiGV: [
+        ["With v = 2 m/s, where is the object after 5 s?", "Với v = 2 m/s, sau 5 s vật ở đâu?", "d = v·t = 2 × 5 = 10 m (cách vị trí đầu 10 m theo chiều dương)."],
+        ["How should the person walk to make a flat line? A steeper line?", "Người đó phải đi thế nào để đồ thị nằm ngang? Dốc hơn?", "Stand still; walk faster (đứng yên; đi nhanh hơn)."],
+        ["What does a line going down mean in the video?", "Trong video, đường đi xuống nghĩa là gì?", "The person walks back towards the sensor – negative velocity (người đi lại gần cảm biến – vận tốc âm)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Use your arm to show the graph while you watch.", "Vừa xem vừa dùng tay diễn tả đồ thị."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["motion sensor", "/ˈməʊʃn ˈsensə(r)/", "cảm biến chuyển động"], ["initial velocity", "/ɪˈnɪʃl vəˈlɒsəti/", "vận tốc đầu"], ["walk away", "/wɔːk əˈweɪ/", "đi ra xa"]],
+      meo: "Slide thêm (sau mục III) để học sinh thấy đồ thị d – t “thật” (Phụ lục I: nhận biết hình dạng đồ thị, mô tả chuyển động đều/đứng yên/chiều dương – âm; vẽ đồ thị từ số liệu đo). Cần mạng: mô phỏng oPhysics mở ở tab mới; video bấm “▶ Mở ngay trên slide”. Mô phỏng có thêm đồ thị v – t và a – t: chỉ cho học sinh để ý đồ thị vị trí, giữ a = 0 (gia tốc học ở Bài 8). Đã tính: 2 m/s · 5 s = 10 m. Video Flipping Physics khá dài, chỉ chiếu đoạn đi bộ vẽ đồ thị. Không có mạng: cho một học sinh đi bộ trước lớp (đi đều – dừng – quay lại), cả lớp vẽ phác đồ thị d – t.",
+      them: true
+    },
+
+    /* ===== 14. Luyện tập câu 1 ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -412,7 +581,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Luyện tập – Câu 1” (bảng d: 1, 3, 5, 7, 7, 7 m; t: 0 – 5 s; đáp án: 0 – 3 s chuyển động thẳng, 3 – 5 s đứng yên; d = 7 − 1 = 6 m). Đã tính lại v = 2 m/s."
     },
 
-    /* ===== 14. Luyện tập câu 2 ===== */
+    /* ===== 15. Luyện tập câu 2 ===== */
     {
       phut: 7,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -439,14 +608,14 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Luyện tập – Câu 2” (đáp án a, b, d giữ đúng; câu c PowerPoint mất công thức, đã tính lại: 2 m/s; 0; 1 m/s và −1 m/s). Đồ thị SGK bị mất khi đọc nên vẽ lại sao cho khớp mọi đáp án của PowerPoint (đoạn 4 – 9 s có v = −1 m/s). PowerPoint ghi “từ giây 4 đến giây 10 chuyển động ngược lại” và “từ giây 9 đến 10 dừng lại” – slide tách rõ 4 – 9 s và 9 – 10 s."
     },
 
-    /* ===== 15. AI: nhận diện mẫu và kiểm chứng ===== */
+    /* ===== 16. AI: nhận diện mẫu và kiểm chứng ===== */
     {
       phut: 5,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
       tieu: { vi: "AI đọc đồ thị: con người kiểm chứng", en: "AI reads a graph: people check it" },
       khoi: [
         { p: { vi: "Đưa bảng số liệu của bạn A (slide 7) cho một trợ lí AI và hỏi: “Mô tả chuyển động và dự báo d tại t = 350 s.” Câu trả lời mẫu (giáo viên soạn để luyện tập):", en: "Give A's data table (slide 7) to an AI assistant and ask: “Describe the motion and predict d at t = 350 s.” A sample answer (written by the teacher for practice):" } },
-        { p: { vi: "“Đường xu hướng tuyến tính khớp tốt các điểm, vậy bạn A chuyển động thẳng đều với v ≈ 800 / 300 ≈ 2,67 m/s. Tại t = 350 s: d ≈ 2,67 · 350 ≈ 933 m.”", en: "“A linear trendline fits the points well, so A moves uniformly with v ≈ 800 / 300 ≈ 2.67 m/s. At t = 350 s: d ≈ 2.67 × 350 ≈ 933 m.”" } },
+        { p: { vi: "“Đường xu hướng tuyến tính khớp tốt các điểm, vậy bạn A chuyển động thẳng đều với v ≈ 800 / 300 ≈ 2,67 m/s. Tại t = 350 s: d ≈ (800 / 300) · 350 ≈ 933 m.”", en: "“A linear trendline fits the points well, so A moves uniformly with v ≈ 800 / 300 ≈ 2.67 m/s. At t = 350 s: d ≈ (800 / 300) × 350 ≈ 933 m.”" } },
         { ds: [
           { vi: "Lỗi 1: khớp **một** đường thẳng cho cả hai đoạn. Thực tế có hai đoạn: v = 4 m/s (0 – 250 s) và v = −4 m/s (250 – 300 s). **[NLc]**", en: "Error 1: it fits **one** line to two parts. There are two parts: v = 4 m/s (0 – 250 s) and v = −4 m/s (250 – 300 s). **[NLc]**" },
           { vi: "Lỗi 2: 800 / 300 là vận tốc trung bình cả quá trình, không phải vận tốc của chuyển động đều.", en: "Error 2: 800 / 300 is the average velocity of the whole trip, not the velocity of a uniform motion." },
@@ -464,10 +633,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Find the mistakes in the AI answer.", "Tìm lỗi sai trong câu trả lời của AI."]],
       tu: [["trendline", "/ˈtrendlaɪn/", "đường xu hướng"], ["prediction", "/prɪˈdɪkʃn/", "dự báo"], ["context", "/ˈkɒntekst/", "bối cảnh"]],
-      meo: "Theo mục tiêu tích hợp AI của Phụ lục I/III (nhận diện mẫu, dự báo xu hướng chuyển động từ dữ liệu đồ thị) và khung 3439 NLc (đánh giá hiệu quả của AI khi vẽ, khớp hàm), NLa (vai trò của con người xác thực kết luận AI). Câu trả lời “AI” là mẫu do giáo viên soạn có cài lỗi – không cần mạng. Nếu có mạng: cho học sinh hỏi một trợ lí AI thật và đối chiếu với độ dốc tính được ở slide 9. Đã tính: 800/300 = 2,667; 2,67 · 350 = 934,5 ≈ 933 m (dùng 800/300 · 350 = 933,3)."
+      meo: "Theo mục tiêu tích hợp AI của Phụ lục I/III (nhận diện mẫu, dự báo xu hướng chuyển động từ dữ liệu đồ thị) và khung 3439 NLc (đánh giá hiệu quả của AI khi vẽ, khớp hàm), NLa (vai trò của con người xác thực kết luận AI). Câu trả lời “AI” là mẫu do giáo viên soạn có cài lỗi – không cần mạng. Nếu có mạng: cho học sinh hỏi một trợ lí AI thật và đối chiếu với độ dốc tính được ở slide 9. Đã tính: 800/300 = 2,667; (800/300) · 350 = 933,3 ≈ 933 m."
     },
 
-    /* ===== 16. Hộp quà bí mật ===== */
+    /* ===== 17. Hộp quà bí mật ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -505,7 +674,7 @@ window.BAI_GIANG = {
       meo: "Có hộp may mắn giống ô may mắn của “Vòng quay may mắn” trong PowerPoint. Số liệu là ví dụ minh hoạ, đã tính lại (8/4 = 2 m/s; −40/20 = −2 m/s)."
     },
 
-    /* ===== 17. Củng cố: ghép thẻ ===== */
+    /* ===== 18. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -536,7 +705,7 @@ window.BAI_GIANG = {
       meo: "Mỗi đội cử 1 bạn lên ghép; đội ghép nhanh và đọc đúng được cộng điểm."
     },
 
-    /* ===== 18. Đúng hay sai (thêm) ===== */
+    /* ===== 19. Đúng hay sai (thêm) ===== */
     {
       them: true, phut: 4,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -566,14 +735,14 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ."
     },
 
-    /* ===== 19. Tổng kết và nhiệm vụ về nhà ===== */
+    /* ===== 20. Tổng kết và nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
       tieu: { vi: "Em đã học – Nhiệm vụ về nhà", en: "What we learnt – Homework" },
       khoi: [
         { ghiNho: [
-          { vi: "Chuyển động thẳng là chuyển động có quỹ đạo là đường thẳng; tốc độ = độ lớn vận tốc, s = |d| chỉ khi không đổi chiều.", en: "Straight-line motion has a straight path; speed = size of velocity and s = |d| only without turning back." },
+          { vi: "Chuyển động thẳng là chuyển động có quỹ đạo là đường thẳng; tốc độ = độ lớn vận tốc, s = |d| chỉ khi không đổi chiều.", en: "Straight-line motion has a straight path; speed = magnitude of velocity and s = |d| only without turning back." },
           { vi: "Đồ thị d – t trong chuyển động thẳng đều có dạng **đoạn thẳng**: đi lên v > 0, nằm ngang v = 0, đi xuống v < 0.", en: "The d–t graph of uniform motion is a **straight line**: up v > 0, flat v = 0, down v < 0." },
           { vi: "**Độ dốc của đồ thị d – t = vận tốc**: v = Δd / Δt.", en: "**Gradient of the d–t graph = velocity**: v = Δd / Δt." }
         ] },
@@ -584,7 +753,7 @@ window.BAI_GIANG = {
         } },
         { ds: [
           { vi: "a) Vẽ đồ thị vận tốc – thời gian. b) Mô tả chuyển động (nhanh dần/chậm dần; đều/không đều). c) So sánh độ biến đổi vận tốc trong 1 s bất kì, trong 3 s đầu, trong 5 s.", en: "a) Draw the velocity–time graph. b) Describe the motion (speeding up or slowing down; steady or not). c) Compare the change in velocity in any 1 s, in the first 3 s and in 5 s." },
-          { vi: "Học bài, làm bài tập SGK; xem trước Bài 8. Chuyển động biến đổi.", en: "Revise, do the textbook exercises and read Lesson 8 (changing motion)." }
+          { vi: "Học bài, làm bài tập SGK; xem trước Bài 8. Chuyển động biến đổi.", en: "Revise, do the textbook exercises and read Lesson 8 (non-uniform motion and acceleration)." }
         ] }
       ],
       giang: [

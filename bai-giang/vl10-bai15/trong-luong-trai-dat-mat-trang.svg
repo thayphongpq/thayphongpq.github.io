@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <marker id="mP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+    <marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+  </defs>
+  <rect width="640" height="380" fill="#ffffff"/>
+  <text x="320" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Same mass, different weight · Cùng khối lượng, khác trọng lượng</text>
+  <!-- Earth panel -->
+  <rect x="20" y="50" width="290" height="310" rx="14" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="165" y="80" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">Earth · Trái Đất</text>
+  <text x="165" y="104" text-anchor="middle" font-size="16" fill="#334155">g = 9.8 m/s²</text>
+  <circle cx="110" cy="150" r="26" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <text x="110" y="156" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">50 kg</text>
+  <line x1="110" y1="176" x2="110" y2="322" stroke="#b45309" stroke-width="5" marker-end="url(#mP)"/>
+  <text x="126" y="270" font-size="17" font-weight="700" fill="#b45309">P = 490 N</text>
+  <line x1="230" y1="135" x2="230" y2="233" stroke="#2563eb" stroke-width="3" marker-end="url(#mg)"/>
+  <text x="244" y="190" font-size="17" font-weight="700" fill="#2563eb">g</text>
+  <text x="165" y="350" text-anchor="middle" font-size="16" fill="#0f172a">P = 50 × 9.8 = 490 N</text>
+  <!-- Moon panel -->
+  <rect x="330" y="50" width="290" height="310" rx="14" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="475" y="80" text-anchor="middle" font-size="19" font-weight="700" fill="#475569">Moon · Mặt Trăng</text>
+  <text x="475" y="104" text-anchor="middle" font-size="16" fill="#334155">g ≈ 1.6 m/s²</text>
+  <circle cx="420" cy="150" r="26" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <text x="420" y="156" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">50 kg</text>
+  <line x1="420" y1="176" x2="420" y2="202" stroke="#b45309" stroke-width="5" marker-end="url(#mP)"/>
+  <text x="446" y="200" font-size="17" font-weight="700" fill="#b45309">P = 80 N</text>
+  <line x1="560" y1="135" x2="560" y2="151" stroke="#2563eb" stroke-width="3" marker-end="url(#mg)"/>
+  <text x="576" y="148" font-size="17" font-weight="700" fill="#2563eb">g</text>
+  <text x="475" y="350" text-anchor="middle" font-size="16" fill="#0f172a">P = 50 × 1.6 = 80 N</text>
+  <text x="475" y="300" text-anchor="middle" font-size="14" fill="#64748b">(arrows drawn to scale · vẽ theo tỉ lệ)</text>
+</svg>

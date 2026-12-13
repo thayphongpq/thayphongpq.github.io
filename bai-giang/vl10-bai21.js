@@ -9,7 +9,7 @@
      năng lực số 1.2.NC1b, 2.4.NC1a, 3.1.NC1a; mục tiêu tích hợp AI (AI điều khiển cân bằng robot, máy bay không người lái);
      khung 3439 NLd, NLa.
    - Trang bài học bai/vl10-b21-moment-luc.json (tên tiếng Anh của bài, thuật ngữ).
-   Hình: dùng lại ../bai/hinh/vl10-b21-co-le.svg, ../bai/hinh/vl10-b21-thanh-can-bang.svg;
+   Hình: dùng lại ../bai/hinh/vl10-b21-thanh-can-bang.svg (hình cờ lê đã chép về vl10-bai21/co-le.svg);
    hình mới tự vẽ trong thư mục vl10-bai21/ (sơ đồ minh hoạ, không phải hình SGK).
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
@@ -19,12 +19,110 @@
      hướng lực ở hình b là phỏng đoán sao cho cánh tay đòn đúng bằng 0,5·cos 20° m – đối chiếu với hình SGK.
    - Bảng thí nghiệm đĩa moment lấy đúng số liệu PowerPoint (2 lần đo); hình đĩa vẽ lại minh hoạ.
    - Năm sinh – mất của Archimedes (khoảng 287 – 212 TCN) theo PowerPoint (thường ghi là “khoảng”).
-   - Ví dụ xà ngang (slide 15) và ví dụ vô lăng (slide 13) là ví dụ bổ sung theo Phụ lục I, số liệu tự đặt, đã tính lại.
-   - Slide cuối PowerPoint có thông tin liên hệ của người soạn khác – không đưa vào bài. */
+   - Ví dụ xà ngang (slide 16) và ví dụ vô lăng (slide 14) là ví dụ bổ sung theo Phụ lục I, số liệu tự đặt, đã tính lại.
+   - Slide cuối PowerPoint có thông tin liên hệ của người soạn khác – không đưa vào bài.
+   Rà soát 13/12/2026: đối chiếu SGK KNTT (Hình 21.2: 2 N·m và ≈ 0,94 N·m) và tính lại toàn bộ – đúng; vẽ lại theo tỉ lệ độ dài vectơ ở hình đĩa moment, thước OA, thanh tựa tường, xà ngang; hình cờ lê chép về vl10-bai21/co-le.svg (cắt khoảng trống, thêm nhãn Anh); thêm slide 10 thí nghiệm (PhET Balancing Act + video YouTube R8A-R-fm7iY), đánh số lại tham chiếu slide; thêm lenh slide 3, 20; thêm khbd 8 hoạt động. */
 window.BAI_GIANG = {
   ma: "vl10-bai21",
   tomTat: "../#/bai/bai-21-moment-luc-can-bang-cua-vat-ran",
   tieuDe: { vi: "Bài 21. Moment lực. Cân bằng của vật rắn", en: "Lesson 21. Moment of a force. Equilibrium of a rigid body" },
+
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 20 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET và video (slide 10) và hoạt động năng lực số, AI (slide 17–18).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 10) and the digital-skills and AI tasks (slides 17–18)." },
+        { vi: "Bộ thí nghiệm đĩa moment (nếu có) hoặc thước dài, giá đỡ, quả cân; phiếu học tập (thước OA, ngẫu lực số 4, cân bằng tổng quát số 5); bảng phụ cho 4 nhóm.", en: "A moment-disc kit (if available) or a long ruler, a stand and masses; worksheets (ruler OA, couple No. 4, general equilibrium No. 5); boards for four groups." },
+        { vi: "Thẻ Đúng/Sai cho học sinh; cờ lê, tua vít hoặc ảnh vô lăng để minh hoạ.", en: "True/False cards; a spanner, a screwdriver or a photo of a steering wheel for demonstration." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, thước, bút chì, máy tính cầm tay (chế độ độ – D).", en: "Physics 10 textbook, notebook, ruler, pencil, calculator (in degree mode)." },
+        { vi: "Ôn tổng hợp lực, cân bằng lực, trọng lực (Bài 13, 17); mỗi nhóm một điện thoại hoặc máy tính có Google Docs/Padlet (nếu được phép).", en: "Review adding forces, balanced forces and weight (Lessons 13 and 17); one phone or computer with Google Docs/Padlet per group (if allowed)." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI và tình huống Archimedes", en: "Warm-up: objectives, digital skills and AI, and Archimedes' lever" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Nắm mục tiêu bài; tạo nhu cầu tìm hiểu vì sao lực đặt xa điểm tựa thì làm quay dễ hơn.", en: "Know the objectives; want to find out why a force far from the pivot turns things more easily." },
+        noiDung: { vi: "Mục tiêu theo Phụ lục I; bảng năng lực số 1.2.NC1b, 2.4.NC1a, 3.1.NC1a, mục tiêu AI, NLd, NLa; câu nói của Archimedes và câu hỏi đặt tay ở đâu trên gậy bẩy.", en: "Objectives from Appendix I; digital skills 1.2.NC1b, 2.4.NC1a, 3.1.NC1a, the AI goal, NLd and NLa; Archimedes' saying and the question of where to push on a lever." },
+        sanPham: { vi: "Giả thuyết của học sinh: đặt tay ở đầu gậy xa điểm tựa nhất thì cần lực nhỏ nhất.", en: "Students' hypothesis: pushing at the far end of the stick needs the smallest force." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và nhiệm vụ năng lực số – AI (slide 1–3); chiếu câu nói của Archimedes và câu hỏi đặt tay ở đâu (slide 4).",
+          thucHien: "Học sinh thảo luận cặp đôi 1 phút, chọn đáp án và nêu lí do.",
+          baoCao: "Một vài cặp trả lời; GV ghi các giả thuyết lên góc bảng, chưa kết luận.",
+          ketLuan: "GV nêu vấn đề: đại lượng nào cho biết tác dụng làm quay của lực? Hôm nay ta tìm hiểu moment lực."
+        } },
+      { ten: { vi: "Hình thành kiến thức 1: Moment lực và cánh tay đòn", en: "Moment of a force and the moment arm" }, slide: [5, 7], tiet: 1,
+        mucTieu: { vi: "Xác định được cánh tay đòn (khoảng cách từ trục quay đến giá của lực); phát biểu định nghĩa và viết M = F·d; tính được moment lực, xác định chiều quay.", en: "Find the moment arm (the distance from the axis to the line of action); define the moment and write M = F·d; calculate moments and turning directions." },
+        noiDung: { vi: "Cờ lê F = 50 N, OA = 20 cm, góc 30° → d = 10 cm, M = 5 N·m; búa nhổ đinh; thước OA: a) 2 N·m cùng chiều kim đồng hồ, b) 2·0,5·cos 20° ≈ 0,94 N·m ngược chiều.", en: "A spanner F = 50 N, OA = 20 cm at 30° → d = 10 cm, M = 5 N·m; a claw hammer; ruler OA: a) 2 N·m clockwise, b) 2 × 0.5 × cos 20° ≈ 0.94 N·m anticlockwise." },
+        sanPham: { vi: "Hình vẽ cánh tay đòn trong vở; định nghĩa moment lực, đơn vị N·m; lời giải phiếu học tập thước OA.", en: "A moment-arm drawing in notebooks; the definition of moment and its unit N·m; answers to the ruler OA worksheet." },
+        toChuc: {
+          chuyenGiao: "GV chiếu hình cờ lê (slide 5), yêu cầu học sinh tìm khoảng cách từ O đến giá của lực; giới thiệu định nghĩa M = F·d (slide 6); giao phiếu học tập thước OA theo cặp (slide 7).",
+          thucHien: "Học sinh vẽ giá của lực, kẻ đường vuông góc từ trục quay, tính moment; GV đi quanh lớp, nhắc phân biệt điểm đặt và giá của lực.",
+          baoCao: "Hai học sinh trình bày câu a, b trên bảng; lớp nhận xét chiều quay.",
+          ketLuan: "GV chốt: moment lực đặc trưng cho tác dụng làm quay, M = F·d; lực có giá đi qua trục quay có M = 0."
+        } },
+      { ten: { vi: "Hình thành kiến thức 2: Thí nghiệm đĩa moment và quy tắc moment lực", en: "The moment-disc experiment and the principle of moments" }, slide: [8, 10], tiet: 1,
+        mucTieu: { vi: "Thiết lập giả thuyết, làm (hoặc quan sát) thí nghiệm kiểm chứng; phát biểu quy tắc moment lực; trung thực khi ghi số liệu.", en: "Make a hypothesis and test it by experiment (or watch one); state the principle of moments; record data honestly." },
+        noiDung: { vi: "Đĩa moment: bỏ F₁, bỏ F₂, dịch lực dọc giá; bảng 2 lần đo (0,4 = 0,4; 0,5 = 0,5); quy tắc moment, ΣM = 0; thanh 30 N · 0,4 m = 20 N · 0,6 m; mô phỏng PhET “Cân bằng” và video thí nghiệm thật (phần thêm).", en: "The moment disc: remove F₁, remove F₂, move a force along its line; two trials (0.4 = 0.4; 0.5 = 0.5); the principle of moments, ΣM = 0; 30 N × 0.4 m = 20 N × 0.6 m; the PhET Balancing Act simulation and a real experiment video (extra)." },
+        sanPham: { vi: "Bảng số liệu nhóm; phát biểu quy tắc moment lực; kết quả kiểm tra dự đoán trên mô phỏng (m₁d₁ = m₂d₂).", en: "Group data tables; the principle of moments in words; the result of testing predictions in the simulation (m₁d₁ = m₂d₂)." },
+        toChuc: {
+          chuyenGiao: "GV yêu cầu các nhóm nêu giả thuyết, làm thí nghiệm đĩa moment hoặc quan sát bảng số liệu và điền tích F·d (slide 8); nếu còn thời gian, giao nhóm dự đoán vị trí vật trên mô phỏng PhET rồi gỡ giá đỡ kiểm tra (slide 10).",
+          thucHien: "Nhóm đo, ghi số liệu, tính F₁d₁ và F₂d₂; trên mô phỏng, ghi dự đoán vào vở trước khi gỡ giá đỡ; xem đoạn video thí nghiệm thật.",
+          baoCao: "Đại diện nhóm đọc kết quả; lớp trả lời câu hỏi điền từ (slide 9) và giải thích vì sao số đo thật có sai số.",
+          ketLuan: "GV chốt quy tắc moment lực (slide 9): tổng moment cùng chiều kim đồng hồ bằng tổng moment ngược chiều kim đồng hồ, ΣM = 0; quay lại giải thích câu nói của Archimedes."
+        } },
+      { ten: { vi: "Luyện tập 1: Bập bênh và ôn nhanh cuối tiết 1", en: "Practice 1: the seesaw and a quick review" }, slide: [11, 12], tiet: 1,
+        mucTieu: { vi: "Vận dụng quy tắc moment giải bài toán bập bênh; củng cố khái niệm cánh tay đòn, moment lực.", en: "Use the principle of moments for a seesaw problem; consolidate the moment arm and the moment." },
+        noiDung: { vi: "Bập bênh P₁ = 200 N, P₂ = 300 N, d₂ = 1 m → d₁ = 1,5 m; câu hỏi 10 N·m, 20 cm → 50 N; trò Đúng/Sai 4 câu (phần thêm).", en: "A seesaw: P₁ = 200 N, P₂ = 300 N, d₂ = 1 m → d₁ = 1.5 m; 10 N·m at 20 cm → 50 N; a four-statement True/False game (extra)." },
+        sanPham: { vi: "Lời giải d₁ = 1,5 m; đáp án 50 N; câu trả lời Đúng/Sai có sửa câu sai.", en: "d₁ = 1.5 m; 50 N; True/False answers with the false statements corrected." },
+        toChuc: {
+          chuyenGiao: "GV giao câu a, b bài bập bênh cho cá nhân (slide 11); tổ chức trò Đúng/Sai bằng thẻ (slide 12) nếu còn giờ.",
+          thucHien: "Học sinh tự giải 3 phút, so với bạn bên cạnh; giơ thẻ Đúng/Sai trong 15 giây mỗi câu.",
+          baoCao: "Một học sinh trình bày lời giải; học sinh sửa các câu sai bằng tiếng Anh.",
+          ketLuan: "GV chốt: người nhẹ hơn phải ngồi xa trục hơn; giao chuẩn bị tiết 2 (ngẫu lực, điều kiện cân bằng)."
+        } },
+      { ten: { vi: "Hình thành kiến thức 3: Ngẫu lực và moment ngẫu lực", en: "Couples and the moment of a couple" }, slide: [13, 14], tiet: 2,
+        mucTieu: { vi: "Nêu định nghĩa ngẫu lực; hiểu ngẫu lực chỉ làm vật quay, không tịnh tiến; tính moment ngẫu lực M = F·d.", en: "Define a couple; understand that a couple only turns an object; calculate the moment of a couple M = F·d." },
+        noiDung: { vi: "Ví dụ vô lăng, vòi nước, tua vít; phiếu học tập số 4: M = F(d₁ + d₂) = F·d, không phụ thuộc trục quay; vô lăng 15 N, d = 0,4 m → 6 N·m.", en: "Steering wheels, taps and screwdrivers; worksheet No. 4: M = F(d₁ + d₂) = F·d, independent of the axis; a steering wheel 15 N, d = 0.4 m → 6 N·m." },
+        sanPham: { vi: "Định nghĩa ngẫu lực, công thức moment ngẫu lực; đáp số 6 N·m; ví dụ ngẫu lực trong đời sống.", en: "The definition of a couple and its moment; 6 N·m; real-life examples of couples." },
+        toChuc: {
+          chuyenGiao: "GV cho học sinh quan sát ảnh vô lăng, tua vít, nêu đặc điểm hai lực (slide 13); giao phiếu học tập số 4 theo nhóm (slide 14).",
+          thucHien: "Nhóm chứng minh M = F·d với trục quay bất kì, tính moment vô lăng.",
+          baoCao: "Đại diện nhóm trình bày; lớp trả lời vì sao vô lăng to dễ quay hơn.",
+          ketLuan: "GV chốt định nghĩa ngẫu lực và M = F·d (d là khoảng cách giữa hai giá)."
+        } },
+      { ten: { vi: "Hình thành kiến thức 4: Điều kiện cân bằng tổng quát của vật rắn; bài toán xà ngang", en: "General conditions of equilibrium; the beam problem" }, slide: [15, 16], tiet: 2,
+        mucTieu: { vi: "Thảo luận, rút ra hai điều kiện cân bằng của vật rắn; giải bài toán xà ngang trên hai giá đỡ.", en: "Discuss and find the two conditions of equilibrium; solve the beam-on-two-supports problem." },
+        noiDung: { vi: "Phiếu học tập số 5: nâng thước (F = 1 N), thanh tựa tường nhẵn (P·d/2 = N_B·h); ΣF⃗ = 0⃗ và ΣM = 0; xà 4 m, P = 200 N, P₁ = 600 N → N_B = 250 N, N_A = 550 N.", en: "Worksheet No. 5: lifting a ruler (F = 1 N), a rod against a smooth wall (P·d/2 = N_B·h); ΣF⃗ = 0⃗ and ΣM = 0; a 4 m beam, P = 200 N, P₁ = 600 N → N_B = 250 N, N_A = 550 N." },
+        sanPham: { vi: "Hai điều kiện cân bằng trong vở; lời giải N_A = 550 N, N_B = 250 N và bước kiểm tra bằng moment đối với B.", en: "The two conditions in notebooks; N_A = 550 N, N_B = 250 N and the check with moments about B." },
+        toChuc: {
+          chuyenGiao: "GV giao phiếu học tập số 5 cho nhóm (slide 15); sau đó giao bài xà ngang theo cặp (slide 16).",
+          thucHien: "Nhóm thảo luận, chọn trục quay tại điểm có lực chưa biết; cặp đôi giải bài xà ngang, kiểm tra bằng moment đối với B.",
+          baoCao: "Đại diện nhóm nêu hai điều kiện; một cặp trình bày lời giải xà ngang.",
+          ketLuan: "GV chốt: vật rắn cân bằng khi ΣF⃗ = 0⃗ và ΣM = 0 đối với điểm bất kì; mẹo chọn trục qua điểm có lực chưa biết."
+        } },
+      { ten: { vi: "Hoạt động năng lực số và tích hợp AI: báo cáo số, hệ AI giữ cân bằng", en: "Digital skills and AI: a digital report and an AI balancing system" }, slide: [17, 18], tiet: 2,
+        mucTieu: { vi: "Đánh giá nội dung số bằng kiến thức vật lí (1.2.NC1b); cộng tác trực tuyến (2.4.NC1a); vẽ sơ đồ số (3.1.NC1a); đề xuất phương án gimbal (NLd) và phân tích an toàn của hệ AI cân bằng (NLa).", en: "Judge digital content with physics (1.2.NC1b); collaborate online (2.4.NC1a); make digital diagrams (3.1.NC1a); suggest a gimbal design (NLd) and discuss the safety of AI balancing systems (NLa)." },
+        noiDung: { vi: "Báo cáo nhóm “Moment lực và ngẫu lực quanh em” trên Google Docs/Padlet; câu hỏi video mở cửa sát bản lề; sơ đồ khối hệ tự cân bằng; gimbal 2 N lệch 2 cm → 0,04 N·m; chọn phương án A hay B; an toàn.", en: "A group report “Moments and couples around us” on Google Docs/Padlet; the door-near-the-hinge video question; a self-balancing block diagram; a 2 N phone 2 cm off-axis → 0.04 N·m; design A or B; safety." },
+        sanPham: { vi: "Kế hoạch báo cáo nhóm (hoàn thành ở nhà trong 1 tuần); câu trả lời đánh giá video; lựa chọn phương án A kèm lí do; ý kiến về an toàn.", en: "A group report plan (finished at home within a week); the video judgement; design A with reasons; ideas about safety." },
+        toChuc: {
+          chuyenGiao: "GV giao nhiệm vụ báo cáo số và làm mẫu 4 phút (slide 17); chiếu sơ đồ hệ AI giữ cân bằng, giao câu hỏi thiết kế gimbal và an toàn (slide 18).",
+          thucHien: "Nhóm phân công trên tài liệu chung; cặp đôi tính moment 0,04 N·m, thảo luận chọn phương án.",
+          baoCao: "Một vài cặp nêu phương án và lí do; lớp thảo luận vì sao không tin hoàn toàn vào hệ AI.",
+          ketLuan: "GV chốt: dùng vật lí để kiểm tra nội dung số; hệ AI giữ cân bằng thực hiện ΣM = 0 liên tục nhưng cần kiểm tra, dự phòng và con người giám sát."
+        } },
+      { ten: { vi: "Luyện tập – vận dụng: Fishing game, moment lực quanh em, ghép thẻ, tổng kết", en: "Practice and application: Fishing game, moments around us, matching cards, summary" }, slide: [19, 23], tiet: 2,
+        mucTieu: { vi: "Củng cố moment lực, quy tắc moment, ngẫu lực, điều kiện cân bằng; liên hệ thực tế; giao nhiệm vụ về nhà.", en: "Consolidate moments, the principle of moments, couples and equilibrium; link to real life; set homework." },
+        noiDung: { vi: "Trò Fishing game 8 câu + ô may mắn (đáp án C, A, D, A, B, A, C, A); tay nắm cửa, cờ lê, kìm cắt dây; ghép thẻ thuật ngữ (phần thêm); sơ đồ tổng kết; bài về nhà bập bênh (1 m).", en: "Fishing game: 8 questions + a lucky box (C, A, D, A, B, A, C, A); door handles, spanners, pliers; term-matching cards (extra); the summary; seesaw homework (1 m)." },
+        sanPham: { vi: "Điểm của các đội; giải thích ví dụ thực tế bằng M = F·d; bài tập về nhà ghi trong vở.", en: "Team scores; real-life examples explained with M = F·d; homework in notebooks." },
+        toChuc: {
+          chuyenGiao: "GV chia 4 đội chơi Fishing game (slide 19); chiếu ví dụ thực tế và câu hỏi kìm cắt dây (slide 20); ghép thẻ nếu còn giờ (slide 21); tổng kết, giao bài về nhà (slide 22–23).",
+          thucHien: "Các đội chọn ô, trả lời trong thời gian quy định; học sinh nêu thêm ví dụ ở nhà; ghép thuật ngữ Anh – Việt.",
+          baoCao: "Đội trả lời, GV mở đáp án và hỏi lại bằng tiếng Anh; học sinh nhắc lại hai điều kiện cân bằng.",
+          ketLuan: "GV tổng kết bốn mục I–IV, nhận xét tiết học; giao hoàn thành báo cáo nhóm, bài bập bênh và chuẩn bị Bài 22. Thực hành: Tổng hợp lực."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -45,7 +143,7 @@ window.BAI_GIANG = {
         ["Take out a ruler and a calculator.", "Các em lấy thước kẻ và máy tính cầm tay ra."]
       ],
       tu: [["moment of a force", "/ˈməʊmənt əv ə fɔːs/", "moment lực"], ["equilibrium", "/ˌiːkwɪˈlɪbriəm/", "trạng thái cân bằng"], ["rigid body", "/ˈrɪdʒɪd ˈbɒdi/", "vật rắn"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 20). Tiết 1: khởi động Archimedes, I. Moment lực (cánh tay đòn, búa nhổ đinh, M = F·d, thước OA), II. Quy tắc moment lực (thí nghiệm đĩa moment, bập bênh) (slide 1–11). Tiết 2: III. Ngẫu lực, IV. Điều kiện cân bằng tổng quát, xà ngang, hoạt động năng lực số và AI, trò chơi Fishing game, vận dụng, tổng kết (slide 12–21; slide 11 và 20 là phần thêm). Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 20). Tiết 1: khởi động Archimedes, I. Moment lực (cánh tay đòn, búa nhổ đinh, M = F·d, thước OA), II. Quy tắc moment lực (thí nghiệm đĩa moment, mô phỏng PhET và video, bập bênh) (slide 1–12). Tiết 2: III. Ngẫu lực, IV. Điều kiện cân bằng tổng quát, xà ngang, hoạt động năng lực số và AI, trò chơi Fishing game, vận dụng, tổng kết (slide 13–22; slide 10, 12 và 21 là phần thêm). Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -96,8 +194,9 @@ window.BAI_GIANG = {
         ["We will also see how AI keeps robots and drones balanced.", "Chúng ta cũng xem AI giữ cân bằng cho robot và máy bay không người lái thế nào."]
       ],
       hoiGV: [["Have you seen a phone gimbal or a self-balancing scooter?", "Em đã thấy tay cầm chống rung điện thoại hay xe tự cân bằng chưa?", "Free answer (học sinh tự trả lời)."]],
+      lenh: [["Look at the table. Which task sounds fun to you?", "Nhìn bảng. Nhiệm vụ nào em thấy thú vị?"]],
       tu: [["drone", "/drəʊn/", "máy bay không người lái"], ["gimbal", "/ˈdʒɪmbl/", "tay cầm chống rung (gimbal)"], ["sensor", "/ˈsensə(r)/", "cảm biến"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 16 (đánh giá video, vẽ sơ đồ, báo cáo nhóm) và slide 17 (hệ AI giữ cân bằng)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 17 (đánh giá video, vẽ sơ đồ, báo cáo nhóm) và slide 18 (hệ AI giữ cân bằng)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -136,7 +235,7 @@ window.BAI_GIANG = {
       tieu: { vi: "1. Tác dụng làm quay của lực – cánh tay đòn", en: "1. The turning effect of a force – the moment arm" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b21-co-le.svg", w: 520, h: 520, alt: "Cờ lê quay quanh trục O, lực F = 50 N tại A hợp với cán góc 30 độ, cánh tay đòn d = 10 cm là khoảng cách từ O đến giá của lực",
+          [ { hinh: "vl10-bai21/co-le.svg", w: 520, h: 330, alt: "Cờ lê quay quanh trục O, lực F = 50 N tại A hợp với cán góc 30 độ, cánh tay đòn d = 10 cm là khoảng cách từ O đến giá của lực",
               chu: { vi: "Cánh tay đòn d: khoảng cách từ trục quay O đến giá của lực.", en: "Moment arm d: the distance from the axis O to the line of action of the force." } } ],
           [ { ghiNho: [
             { vi: "**Cánh tay đòn (tay đòn) d** của lực: khoảng cách từ trục quay tới giá của lực; đơn vị: mét (m).", en: "**Moment arm d**: the distance from the axis of rotation to the line of action of the force; unit: metre (m)." }
@@ -288,7 +387,58 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “2. Quy tắc moment lực (hay điều kiện cân bằng của một vật có trục quay cố định)” và ΣM = 0. Câu hỏi điền từ lấy từ trò Fishing game. Hình thanh cân bằng dùng lại từ trang bài học (g = 10 m/s²: 3 kg → 30 N)."
     },
 
-    /* ===== 10. Bập bênh ===== */
+    /* ===== 10. Thí nghiệm: mô phỏng và video thật ===== */
+    {
+      them: true, phut: 7,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng quy tắc moment lực – mô phỏng và thí nghiệm thật", en: "Test the principle of moments – a simulation and a real experiment" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Cân bằng (PhET – màn hình Balance Lab)", en: "Balancing Act (PhET – Balance Lab screen)" },
+              url: "https://phet.colorado.edu/sims/html/balancing-act/latest/balancing-act_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề “Balancing Act” (trang tiếng Việt: “Cân bằng”), bản HTML5",
+              ds: [
+                { vi: "Mở màn hình Balance Lab; bật thước đo (Rulers) và nhãn khối lượng. Ván đang được giá đỡ giữ.", en: "Open the Balance Lab screen; turn on the rulers and the mass labels. The plank is held by supports." },
+                { vi: "Lập giả thuyết: đặt vật m₁ cách trục d₁ bên trái; vật m₂ = 2m₁ phải đặt cách trục d₂ = d₁/2 bên phải (m₁d₁ = m₂d₂).", en: "Make a hypothesis: put mass m₁ at d₁ on the left; mass m₂ = 2m₁ must go at d₂ = d₁/2 on the right (m₁d₁ = m₂d₂)." },
+                { vi: "Đặt vật theo dự đoán, gỡ giá đỡ: ván có nằm ngang không? Thử thêm 2 cặp vật khác, ghi m·d mỗi bên vào bảng.", en: "Place the masses as predicted and remove the supports: does the plank stay level? Try 2 more pairs and record m·d on each side." },
+                { vi: "Kết luận: ván cân bằng khi tổng moment hai bên bằng nhau (P₁d₁ = P₂d₂).", en: "Conclusion: the plank balances when the moments on the two sides are equal (P₁d₁ = P₂d₂)." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Quy tắc moment lực: định nghĩa và thí nghiệm (thí nghiệm thật, kênh Wedgwood Tutors)", en: "Principle of Moments Physics Definition & Experiment (Wedgwood Tutors)" },
+              yt: "R8A-R-fm7iY",
+              nguon: "YouTube – kênh Wedgwood Tutors, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Principle of Moments Physics Definition & Experiment”, tác giả Wedgwood Tutors",
+              ghi: { vi: "Video tiếng Anh; thầy/cô xem trước và chọn đoạn làm thí nghiệm.", en: "The video is in English; preview it and choose the experiment part." },
+              ds: [
+                { vi: "Quan sát: treo vật nặng lên thước cân bằng quanh điểm tựa, đo khoảng cách từ vật đến điểm tựa.", en: "Watch: masses hang on a ruler balanced on a pivot; measure each distance to the pivot." },
+                { vi: "Tính moment theo chiều kim đồng hồ và ngược chiều kim đồng hồ rồi so sánh.", en: "Work out the clockwise and anticlockwise moments and compare them." },
+                { vi: "Câu hỏi: vì sao hai kết quả đo thật không bằng nhau tuyệt đối? (sai số đo, ma sát ở điểm tựa).", en: "Question: why are real results not exactly equal? (measurement errors, friction at the pivot)." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's test the principle of moments ourselves.", "Hãy tự kiểm chứng quy tắc moment lực."],
+        ["First predict, then remove the supports and watch the plank.", "Dự đoán trước, rồi gỡ giá đỡ và quan sát tấm ván."],
+        ["Real measurements always have small errors. Be honest with your data.", "Số đo thật luôn có sai số nhỏ. Hãy trung thực với số liệu."]
+      ],
+      hoiGV: [
+        ["A 10 kg box is 1 m from the pivot. Where must a 20 kg box go?", "Vật 10 kg cách trục 1 m. Vật 20 kg phải đặt ở đâu?", "0.5 m on the other side: 10 × 1 = 20 × 0.5 (cách trục 0,5 m ở phía bên kia)."],
+        ["Why do we remove the supports only after placing the masses?", "Vì sao chỉ gỡ giá đỡ sau khi đã đặt vật?", "To test the prediction: only then do the moments alone decide the balance (để kiểm tra dự đoán)."]
+      ],
+      lenh: [["Predict first. Write your prediction down.", "Dự đoán trước. Ghi dự đoán vào vở."], ["Remove the supports and check.", "Gỡ giá đỡ và kiểm tra."]],
+      tu: [["plank", "/plæŋk/", "tấm ván"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["support", "/səˈpɔːt/", "giá đỡ"]],
+      meo: "Phần thêm, phục vụ yêu cầu “thiết lập giả thuyết và thực hiện thí nghiệm kiểm chứng quy tắc moment lực” (Phụ lục I). Mô phỏng PhET chạy trên trình duyệt; nút “Mở ngay trên slide” nhúng được PhET và YouTube, nút “Mở tab mới” dùng khi mạng chậm. Không có mạng: dùng thước, bút chì làm điểm tựa và các đồng xu giống nhau (số đồng xu thay cho khối lượng). Video là nguồn tham khảo bên ngoài – thầy/cô xem trước toàn bộ."
+    },
+
+    /* ===== 11. Bập bênh ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 1 · II. Quy tắc moment lực", en: "Period 1 · II. Principle of moments" },
@@ -316,7 +466,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “Câu 2: bập bênh” (P₁ = 200 N, P₂ = 300 N, d₂ = 1 m → d₁ = 1,5 m), đã tính lại. Câu hỏi nhanh lấy từ trò Fishing game (10 N·m, 20 cm → 50 N). Hết tiết 1."
     },
 
-    /* ===== 11. Ôn nhanh cuối tiết 1 (thêm) ===== */
+    /* ===== 12. Ôn nhanh cuối tiết 1 (thêm) ===== */
     {
       them: true, phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -343,7 +493,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm: dùng cuối tiết 1 nếu còn giờ, hoặc kiểm tra bài cũ đầu tiết 2."
     },
 
-    /* ===== 12. III. Ngẫu lực ===== */
+    /* ===== 13. III. Ngẫu lực ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · III. Ngẫu lực", en: "Period 2 · III. Couples" },
@@ -374,7 +524,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “III. Ngẫu lực – 1. Ngẫu lực là gì?” và Phiếu học tập số 4 (Câu 1: vặn vòi nước, quay bánh đà; định nghĩa; chỉ quay không tịnh tiến; ví dụ tua vít, tay lái xe đạp, nắm vặn cửa; Câu 2: ngẫu lực không có hợp lực)."
     },
 
-    /* ===== 13. Moment ngẫu lực ===== */
+    /* ===== 14. Moment ngẫu lực ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · III. Ngẫu lực", en: "Period 2 · III. Couples" },
@@ -408,7 +558,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “2. Mômen của ngẫu lực” và Phiếu học tập số 4 Câu 3 (M = F₁d₁ + F₂d₂ = F(d₁ + d₂) = F·d, không phụ thuộc trục quay). Ví dụ vô lăng là số liệu minh hoạ (đã tính: 15 · 0,4 = 6 N·m). Câu hỏi lấy từ trò Fishing game."
     },
 
-    /* ===== 14. IV. Điều kiện cân bằng tổng quát ===== */
+    /* ===== 15. IV. Điều kiện cân bằng tổng quát ===== */
     {
       phut: 7,
       hd: { vi: "Tiết 2 · IV. Cân bằng của vật rắn", en: "Period 2 · IV. Equilibrium of a rigid body" },
@@ -438,7 +588,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “IV. Điều kiện cân bằng tổng quát của vật rắn” và Phiếu học tập số 5 (Câu 1: nâng thước, trục quay qua A, P·d₁ = F·d₂; Câu 2: thanh tựa tường nhẵn, đầu dưới trên bàn nhám, M_P = M_N(B): P·d/2 = N_B·h; Câu 3: hai điều kiện; Câu 4: M_G + M_B = 0 khi chọn chiều kim đồng hồ là dương). Ví dụ thước 2 N là số liệu minh hoạ."
     },
 
-    /* ===== 15. Xà ngang ===== */
+    /* ===== 16. Xà ngang ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · IV. Cân bằng của vật rắn", en: "Period 2 · IV. Equilibrium of a rigid body" },
@@ -466,7 +616,7 @@ window.BAI_GIANG = {
       meo: "Ví dụ bổ sung theo Phụ lục I (“giải các bài toán thực tế về cân bằng vật rắn, như bài toán xà ngang chịu lực”); PowerPoint không có, số liệu tự đặt, đã tính lại (N_B = 250 N, N_A = 550 N)."
     },
 
-    /* ===== 16. Năng lực số ===== */
+    /* ===== 17. Năng lực số ===== */
     {
       phut: 4,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -497,7 +647,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động theo năng lực số của Phụ lục I/III (1.2.NC1b, 2.4.NC1a, 3.1.NC1a). Trên lớp chỉ giao nhiệm vụ và làm mẫu 4 phút; nhóm hoàn thành báo cáo ở nhà (hạn 1 tuần). Không có mạng: học sinh vẽ sơ đồ trên giấy, chụp ảnh, nộp qua nhóm lớp; giáo viên tự chọn video để cả lớp đánh giá."
     },
 
-    /* ===== 17. AI giữ cân bằng ===== */
+    /* ===== 18. AI giữ cân bằng ===== */
     {
       phut: 5,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -527,7 +677,7 @@ window.BAI_GIANG = {
       meo: "Theo mục tiêu tích hợp AI của Phụ lục I/III (ứng dụng AI điều khiển cân bằng robot, máy bay không người lái) và khung 3439 NLd (phương án thiết kế hệ AI giữ cân bằng như gimbal từ dữ liệu cảm biến moment và trọng tâm), NLa (an toàn con người trong hạ tầng, giao thông thông minh). Số liệu gimbal là minh hoạ (2 N · 0,02 m = 0,04 N·m). Sơ đồ là mô hình đơn giản hoá, không mô tả một sản phẩm cụ thể."
     },
 
-    /* ===== 18. Fishing game ===== */
+    /* ===== 19. Fishing game ===== */
     {
       phut: 6,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -571,10 +721,10 @@ window.BAI_GIANG = {
       hoiGV: [["Which fish do you choose?", "Đội em chọn con cá số mấy?", ""]],
       lenh: [["You have twenty seconds for each question.", "Mỗi câu có hai mươi giây."]],
       tu: [["fishing", "/ˈfɪʃɪŋ/", "câu cá"], ["catch", "/kætʃ/", "bắt được"]],
-      meo: "Theo PowerPoint của thầy, trò “Fishing game” (10 câu; ở đây dùng 8 câu trắc nghiệm + 1 ô may mắn; câu điền từ “moment lực” và câu “phát biểu không đúng về ngẫu lực” đã đặt ở slide 9 và slide 13). Đáp án đối chiếu PowerPoint: C, A, D, A, B, A, C, A – đã kiểm tra lại."
+      meo: "Theo PowerPoint của thầy, trò “Fishing game” (10 câu; ở đây dùng 8 câu trắc nghiệm + 1 ô may mắn; câu điền từ “moment lực” và câu “phát biểu không đúng về ngẫu lực” đã đặt ở slide 9 và slide 14). Đáp án đối chiếu PowerPoint: C, A, D, A, B, A, C, A – đã kiểm tra lại."
     },
 
-    /* ===== 19. Vận dụng ===== */
+    /* ===== 20. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
@@ -601,11 +751,12 @@ window.BAI_GIANG = {
         ["A long moment arm helps us use a small force.", "Cánh tay đòn dài giúp ta dùng lực nhỏ."]
       ],
       hoiGV: [["Why are door handles never put next to the hinges?", "Vì sao tay nắm cửa không bao giờ đặt sát bản lề?", "d would be too small; we would need a very large force."]],
+      lenh: [["Give one more example from your home.", "Nêu thêm một ví dụ ở nhà em."]],
       tu: [["spanner (wrench)", "/ˈspænə(r)/", "cờ lê"], ["pliers", "/ˈplaɪəz/", "cái kìm"], ["wheelbarrow", "/ˈwiːlbærəʊ/", "xe cút kít"]],
       meo: "Liên hệ thực tế theo Phụ lục I (ví dụ tuốc nơ vít, van khoá vòi nước, đòn bẩy) và PowerPoint (búa nhổ đinh, bập bênh, ví dụ ngẫu lực)."
     },
 
-    /* ===== 20. Ghép thẻ (thêm) ===== */
+    /* ===== 21. Ghép thẻ (thêm) ===== */
     {
       them: true, phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -633,7 +784,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, dùng khi còn giờ. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 21. Tổng kết ===== */
+    /* ===== 22. Tổng kết ===== */
     {
       phut: 3,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -647,7 +798,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành báo cáo nhóm trên Google Docs/Padlet: 2 video đã đánh giá, ví dụ ngẫu lực, sơ đồ cánh tay đòn (slide 16).", en: "Finish the group report on Google Docs/Padlet: 2 judged videos, examples of couples, a moment-arm diagram (slide 16)." },
+          { vi: "Hoàn thành báo cáo nhóm trên Google Docs/Padlet: 2 video đã đánh giá, ví dụ ngẫu lực, sơ đồ cánh tay đòn (slide 17).", en: "Finish the group report on Google Docs/Padlet: 2 judged videos, examples of couples, a moment-arm diagram (slide 17)." },
           { vi: "Bập bênh: người 250 N ngồi cách trục 1,2 m. Người 300 N phải ngồi cách trục bao xa để cân bằng? (Đáp số: 1 m)", en: "Seesaw: a 250 N person sits 1.2 m from the pivot. How far must a 300 N person sit to balance? (Answer: 1 m)" },
           { vi: "Chuẩn bị Bài 22. Thực hành: Tổng hợp lực – đọc mục đích, dụng cụ, các bước tiến hành.", en: "Prepare Lesson 22. Practical: Adding forces – read the aims, equipment and steps." }
         ] }

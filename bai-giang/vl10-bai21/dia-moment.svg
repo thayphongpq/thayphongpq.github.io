@@ -6,8 +6,8 @@
 <text x="290" y="185" font-size="20" font-weight="bold" fill="#14263a">O</text>
 <circle cx="420" cy="200" r="5" fill="#14263a"/>
 <circle cx="240" cy="200" r="5" fill="#14263a"/>
-<line x1="420" y1="200" x2="420" y2="320" stroke="#1d4ed8" stroke-width="5" marker-end="url(#m1)"/>
-<text x="432" y="300" font-size="22" font-weight="bold" fill="#1d4ed8">F₁</text>
+<line x1="420" y1="200" x2="420" y2="270" stroke="#1d4ed8" stroke-width="5" marker-end="url(#m1)"/>
+<text x="432" y="268" font-size="22" font-weight="bold" fill="#1d4ed8">F₁</text>
 <line x1="240" y1="200" x2="240" y2="340" stroke="#b45309" stroke-width="5" marker-end="url(#m2)"/>
 <text x="196" y="320" font-size="22" font-weight="bold" fill="#b45309">F₂</text>
 <line x1="300" y1="230" x2="420" y2="230" stroke="#14263a" stroke-width="2"/>
@@ -19,4 +19,5 @@
 <text x="500" y="210" font-size="19" fill="#b45309">F₂ turns it anticlockwise</text>
 <text x="500" y="236" font-size="17" fill="#475569">(ngược chiều KĐH)</text>
 <text x="500" y="300" font-size="20" font-weight="bold" fill="#14263a">Balance: F₁d₁ = F₂d₂</text>
+<text x="500" y="328" font-size="16" fill="#475569">d₁ = 2d₂ → F₂ = 2F₁ (drawn to scale)</text>
 </svg>

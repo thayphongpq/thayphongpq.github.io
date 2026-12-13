@@ -10,16 +10,17 @@
 <text x="572" y="112" font-size="20" font-weight="bold" fill="#14263a">B</text>
 <line x1="425" y1="250" x2="425" y2="350" stroke="#b45309" stroke-width="5" marker-end="url(#m2)"/>
 <text x="434" y="346" font-size="22" font-weight="bold" fill="#b45309">P</text>
-<line x1="600" y1="120" x2="490" y2="120" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
-<text x="470" y="110" font-size="22" font-weight="bold" fill="#0b7a75">NB</text>
-<line x1="250" y1="380" x2="250" y2="270" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
-<text x="196" y="292" font-size="22" font-weight="bold" fill="#0b7a75">NA</text>
-<line x1="250" y1="376" x2="340" y2="376" stroke="#be123c" stroke-width="5" marker-end="url(#m4)"/>
-<text x="300" y="366" font-size="20" font-weight="bold" fill="#be123c">Fms</text>
-<line x1="680" y1="380" x2="680" y2="128" stroke="#14263a" stroke-width="2" marker-end="url(#m5)"/>
+<line x1="600" y1="120" x2="533" y2="120" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
+<text x="525" y="128" font-size="22" font-weight="bold" fill="#0b7a75" text-anchor="end">NB</text>
+<line x1="250" y1="380" x2="250" y2="280" stroke="#0b7a75" stroke-width="5" marker-end="url(#m3)"/>
+<text x="196" y="302" font-size="22" font-weight="bold" fill="#0b7a75">NA</text>
+<line x1="250" y1="376" x2="317" y2="376" stroke="#be123c" stroke-width="5" marker-end="url(#m4)"/>
+<text x="324" y="372" font-size="20" font-weight="bold" fill="#be123c">Fms</text>
+<line x1="680" y1="238" x2="680" y2="128" stroke="#14263a" stroke-width="2" marker-end="url(#m5)"/><line x1="680" y1="270" x2="680" y2="372" stroke="#14263a" stroke-width="2" marker-end="url(#m5)"/>
 <text x="690" y="260" font-size="22" fill="#14263a">h</text>
-<line x1="250" y1="420" x2="592" y2="420" stroke="#14263a" stroke-width="2" marker-end="url(#m5)"/>
-<text x="410" y="414" font-size="20" fill="#14263a">d</text>
-<text x="60" y="80" font-size="18" fill="#475569">smooth wall: NB ⊥ wall</text>
+<line x1="405" y1="420" x2="258" y2="420" stroke="#14263a" stroke-width="2" marker-end="url(#m5)"/><line x1="432" y1="420" x2="592" y2="420" stroke="#14263a" stroke-width="2" marker-end="url(#m5)"/>
+<text x="418" y="426" font-size="20" fill="#14263a" text-anchor="middle">d</text>
+<text x="60" y="80" font-size="18" fill="#475569">smooth wall: NB is horizontal</text>
 <text x="60" y="106" font-size="18" fill="#475569">rough table: friction at A</text>
+<text x="60" y="132" font-size="16" fill="#475569">to scale: NA = P, Fms = NB</text>
 </svg>

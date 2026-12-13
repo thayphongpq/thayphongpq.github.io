@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="600" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7a75"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker>
+  </defs>
+  <text x="300" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#14263a">Adding two displacements at right angles</text>
+  <g transform="translate(530,100)" font-size="16" text-anchor="middle" fill="#14263a">
+    <line x1="0" y1="-32" x2="0" y2="32" stroke="#64748b" stroke-width="2"/><line x1="-32" y1="0" x2="32" y2="0" stroke="#64748b" stroke-width="2"/>
+    <text x="0" y="-38" font-weight="700">N</text><text x="0" y="50" font-weight="700">S</text><text x="44" y="6" font-weight="700">E</text><text x="-44" y="6" font-weight="700">W</text>
+  </g>
+  <!-- 1 km = 30 px; O (150,360) -->
+  <line x1="150" y1="360" x2="150" y2="184" stroke="#1d4ed8" stroke-width="5" marker-end="url(#b)"/>
+  <line x1="150" y1="180" x2="386" y2="180" stroke="#0b7a75" stroke-width="5" marker-end="url(#g)"/>
+  <line x1="150" y1="360" x2="387" y2="182" stroke="#c2410c" stroke-width="5" marker-end="url(#r)"/>
+  <path d="M150,200 L170,200 L170,180" fill="none" stroke="#14263a" stroke-width="2"/>
+  <circle cx="150" cy="360" r="6" fill="#14263a"/>
+  <text x="140" y="388" font-size="18" font-weight="700" fill="#14263a">O</text>
+  <text x="138" y="275" text-anchor="end" font-size="19" font-weight="700" fill="#1d4ed8">d₁ = 6 km</text>
+  <text x="138" y="298" text-anchor="end" font-size="16" fill="#1d4ed8">north (Bắc)</text>
+  <text x="268" y="166" text-anchor="middle" font-size="19" font-weight="700" fill="#0b7a75">d₂ = 8 km, east (Đông)</text>
+  <text x="300" y="300" font-size="19" font-weight="700" fill="#c2410c">d = 10 km</text>
+  <text x="196" y="342" font-size="17" fill="#c2410c">α</text>
+  <path d="M150,320 A40,40 0 0 1 182,336" fill="none" stroke="#c2410c" stroke-width="2"/>
+  <text x="300" y="410" text-anchor="middle" font-size="18" fill="#14263a">d = √(6² + 8²) = 10 km;  tan α = 8/6 (α from north)</text>
+</svg>

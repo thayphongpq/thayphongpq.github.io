@@ -6,19 +6,23 @@
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 4;
      năng lực số 1.3.NC1b, 3.2.NC1a, 5.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
    - Trang bài học bai/vl10-b05-toc-do-van-toc.json (tên tiếng Anh của bài, thuật ngữ).
-   Hình: dùng lại ../bai/hinh/vl10-b05-toc-ke.svg, ../bai/hinh/vl10-b05-cong-van-toc.svg;
-   hình mới tự vẽ trong thư mục vl10-bai05/ (sơ đồ minh hoạ, không phải hình SGK).
+   Hình: tự vẽ trong thư mục vl10-bai05/ (sơ đồ minh hoạ, không phải hình SGK); toc-ke.svg và cong-van-toc.svg là bản sao
+   song ngữ, đã sửa lỗi bố cục của ../bai/hinh/vl10-b05-toc-ke.svg và ../bai/hinh/vl10-b05-cong-van-toc.svg.
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
    Thầy/cô nên kiểm tra lại:
-   - Bảng 5.1 (kỉ lục chạy 100 m, 200 m, 400 m) và Bảng 5.2 (thành tích nữ vận động viên) của SGK: PowerPoint chỉ còn
-     chữ, mất số liệu → slide dùng SỐ LIỆU MINH HOẠ (ghi rõ), kết luận "nhanh nhất ở cự li 200 m" theo PowerPoint.
+   - Bảng 5.1 (100 m 9,98 s; 200 m 19,94 s; 400 m 43,45 s) và Bảng 5.2 (100 m nữ: 11,64 s; 11,56 s; 11,54 s) lấy theo
+     lời giải SGK trên vietjack.com và loigiaihay.com (PowerPoint mất số liệu) → đối chiếu lại với SGK in.
    - Hình 5.1 (ngã tư) và Hình 5.2 (lộ trình ABC) của SGK được vẽ lại; nhãn điểm ở hình ngã tư có thể khác SGK
      (ở đây điểm E nằm phía Bắc, cách ngã tư 1,5 km – khớp đáp án "E" của PowerPoint).
    - Ô chữ khởi động: PowerPoint là ô chữ tiếng Việt 6 câu ôn Bài 4; ở đây chuyển sang tiếng Anh, thêm 2 hàng
      (DISTANCE, SYSTEM) để đủ 8 chữ của từ khoá VELOCITY.
-   - Kí hiệu v_tb (tốc độ trung bình), v_t (vận tốc tức thời) theo cách viết thông dụng; nếu SGK in khác, sửa theo SGK. */
+   - Kí hiệu v_tb (tốc độ trung bình), v_t (vận tốc tức thời) theo cách viết thông dụng; nếu SGK in khác, sửa theo SGK.
+   Rà soát 13/12/2026: thay số liệu minh hoạ ở slide 5, 7 bằng số liệu Bảng 5.1, 5.2 SGK (tính lại mọi phép tính);
+   thay 2 hình dùng chung bằng bản sao song ngữ đã sửa (tốc kế: số 0/120 bị khuất, kim đè số 60, chú thích tràn khung;
+   cộng vận tốc: nhãn đè mũi tên, trường hợp vuông góc vẽ theo quy tắc hình bình hành); bỏ kí tự ∝, ⊥ không hiển thị
+   trong 2 hình; "size" → "magnitude"; thêm đáp án mẫu cho câu hỏi hộp quà; làm rõ câu hỏi trung bình cộng ở slide 23. */
 window.BAI_GIANG = {
   ma: "vl10-bai05",
   tomTat: "../#/bai/bai-5-toc-do-va-van-toc",
@@ -208,7 +212,7 @@ window.BAI_GIANG = {
           tuKhoa: "VELOCITY",
           hang: [
             { dap: "VECTOR", vt: 0, goiY: { vi: "Để tổng hợp các độ dịch chuyển, ta dùng phép cộng … (6 chữ cái).", en: "To add displacements, we use … addition (6 letters)." } },
-            { dap: "EQUAL", vt: 0, goiY: { vi: "Vật chuyển động thẳng, không đổi chiều: độ lớn độ dịch chuyển và quãng đường đi được … nhau.", en: "Moving in a straight line without turning back: the size of the displacement and the distance travelled are …" } },
+            { dap: "EQUAL", vt: 0, goiY: { vi: "Vật chuyển động thẳng, không đổi chiều: độ lớn độ dịch chuyển và quãng đường đi được … nhau.", en: "Moving in a straight line without turning back: the magnitude of the displacement and the distance travelled are …" } },
             { dap: "DISPLACEMENT", vt: 4, goiY: { vi: "Đại lượng cho biết cả độ dài và hướng của sự thay đổi vị trí.", en: "The quantity that gives both the length and the direction of a change in position." } },
             { dap: "POSITION", vt: 1, goiY: { vi: "Chuyển động là sự thay đổi … của vật này so với vật khác.", en: "Motion is a change in the … of an object relative to another object." } },
             { dap: "REFERENCE", vt: 7, goiY: { vi: "Cột cây số ghi “Đồng Nai 790 km” đóng vai trò là vật mốc: … object.", en: "A kilometre post that says “Dong Nai 790 km” is a … object." } },
@@ -244,13 +248,13 @@ window.BAI_GIANG = {
           { vi: "**Cách 1:** So sánh quãng đường đi được trong cùng một khoảng thời gian (ví dụ trong 1 s).", en: "**Way 1:** Compare the distances travelled in the same time (for example, in 1 s)." },
           { vi: "**Cách 2:** So sánh thời gian để đi cùng một quãng đường (ví dụ 100 m).", en: "**Way 2:** Compare the times taken to travel the same distance (for example, 100 m)." }
         ] },
-        { p: { vi: "Hoạt động (SGK, Bảng 5.1): một vận động viên chạy ba cự li. Dùng hai cách trên để tìm cự li vận động viên chạy nhanh nhất. Số liệu dưới đây là số liệu minh hoạ.", en: "Activity (textbook, Table 5.1): one athlete runs three distances. Use both ways to find the distance where the athlete runs fastest. The data below are for illustration." } },
+        { p: { vi: "Hoạt động (SGK, Bảng 5.1): một vận động viên chạy ba cự li. Dùng hai cách trên để tìm cự li vận động viên chạy nhanh nhất. Số liệu theo Bảng 5.1 SGK.", en: "Activity (textbook, Table 5.1): one athlete runs three distances. Use both ways to find the distance where the athlete runs fastest. The data are from Table 5.1 in the textbook." } },
         { bang: {
           dau: [{ vi: "Cự li", en: "Distance" }, { vi: "Thời gian", en: "Time" }, { vi: "Cách 1: quãng đường trong 1 s", en: "Way 1: distance in 1 s" }, { vi: "Cách 2: thời gian chạy 100 m", en: "Way 2: time for 100 m" }],
           hang: [
-            [{ vi: "100 m", en: "100 m" }, { vi: "10,00 s", en: "10.00 s" }, { vi: "100 : 10,00 = 10,00 m", en: "100 ÷ 10.00 = 10.00 m" }, { vi: "10,00 s", en: "10.00 s" }],
-            [{ vi: "200 m", en: "200 m" }, { vi: "19,80 s", en: "19.80 s" }, { vi: "200 : 19,80 ≈ 10,10 m", en: "200 ÷ 19.80 ≈ 10.10 m" }, { vi: "19,80 : 2 = 9,90 s", en: "19.80 ÷ 2 = 9.90 s" }],
-            [{ vi: "400 m", en: "400 m" }, { vi: "44,00 s", en: "44.00 s" }, { vi: "400 : 44,00 ≈ 9,09 m", en: "400 ÷ 44.00 ≈ 9.09 m" }, { vi: "44,00 : 4 = 11,00 s", en: "44.00 ÷ 4 = 11.00 s" }]
+            [{ vi: "100 m", en: "100 m" }, { vi: "9,98 s", en: "9.98 s" }, { vi: "100 : 9,98 ≈ 10,02 m", en: "100 ÷ 9.98 ≈ 10.02 m" }, { vi: "9,98 s", en: "9.98 s" }],
+            [{ vi: "200 m", en: "200 m" }, { vi: "19,94 s", en: "19.94 s" }, { vi: "200 : 19,94 ≈ 10,03 m", en: "200 ÷ 19.94 ≈ 10.03 m" }, { vi: "19,94 : 2 = 9,97 s", en: "19.94 ÷ 2 = 9.97 s" }],
+            [{ vi: "400 m", en: "400 m" }, { vi: "43,45 s", en: "43.45 s" }, { vi: "400 : 43,45 ≈ 9,21 m", en: "400 ÷ 43.45 ≈ 9.21 m" }, { vi: "43,45 : 4 ≈ 10,86 s", en: "43.45 ÷ 4 ≈ 10.86 s" }]
           ]
         } },
         { p: { vi: "→ Vận động viên chạy nhanh nhất ở cự li **200 m** (đi được xa nhất trong 1 s, cần ít thời gian nhất cho 100 m).", en: "→ The athlete runs fastest over **200 m** (the longest distance in 1 s, the shortest time for 100 m)." } }
@@ -258,7 +262,7 @@ window.BAI_GIANG = {
       giang: [
         ["How do we know who is faster? There are two ways.", "Làm sao biết ai nhanh hơn? Có hai cách."],
         ["Way one: compare the distance in one second. Way two: compare the time for the same distance.", "Cách một: so sánh quãng đường trong một giây. Cách hai: so sánh thời gian đi cùng một quãng đường."],
-        ["Both ways give the same answer: the athlete is fastest in the 200-metre race.", "Cả hai cách cho cùng kết quả: vận động viên chạy nhanh nhất ở cự li 200 mét."]
+        ["Both ways give the same answer: the athlete is fastest in the 200-metre race, but only just faster than in the 100-metre race.", "Cả hai cách cho cùng kết quả: vận động viên chạy nhanh nhất ở cự li 200 mét, chỉ nhỉnh hơn cự li 100 mét một chút."]
       ],
       hoiGV: [
         ["In way one, what do we divide?", "Ở cách 1, ta chia cái gì cho cái gì?", "Distance divided by time (quãng đường chia thời gian)."],
@@ -266,7 +270,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs. Use your calculators.", "Làm theo cặp. Dùng máy tính cầm tay."], ["Fill in the last two columns.", "Điền hai cột cuối."]],
       tu: [["athlete", "/ˈæθliːt/", "vận động viên"], ["distance", "/ˈdɪstəns/", "quãng đường, cự li"], ["compare", "/kəmˈpeə(r)/", "so sánh"]],
-      meo: "Theo PowerPoint của thầy, slide “Xác định độ nhanh chậm của chuyển động” và hoạt động Bảng 5.1 (vận động viên Nam Phi, kết luận: nhanh nhất ở cự li 200 m). PowerPoint không còn số liệu nên bảng dùng số liệu minh hoạ; khi dạy, cho học sinh dùng đúng số liệu Bảng 5.1 trong SGK (kết luận vẫn là 200 m theo PowerPoint). Cách 1 dẫn tới khái niệm tốc độ = quãng đường / thời gian."
+      meo: "Theo PowerPoint của thầy, slide “Xác định độ nhanh chậm của chuyển động” và hoạt động Bảng 5.1 (vận động viên Nam Phi, kết luận: nhanh nhất ở cự li 200 m). PowerPoint không còn số liệu; rà soát 13/12/2026 đã thay số liệu minh hoạ bằng số liệu Bảng 5.1 SGK (100 m: 9,98 s; 200 m: 19,94 s; 400 m: 43,45 s – theo lời giải SGK trên vietjack.com và loigiaihay.com, hai nguồn trùng nhau; thầy/cô đối chiếu lại với SGK in). Đã tính lại: 10,02 – 10,03 – 9,21 m/s; 9,98 – 9,97 – 10,86 s cho 100 m (vietjack in nhầm 10,68 s). Hai cự li 100 m và 200 m chênh nhau rất ít: kết luận 200 m nhanh nhất chỉ hơn 0,01 m/s, nên nhắc học sinh giữ 2 chữ số thập phân. Cách 1 dẫn tới khái niệm tốc độ = quãng đường / thời gian."
     },
 
     /* ===== 6. Tốc độ trung bình ===== */
@@ -316,27 +320,28 @@ window.BAI_GIANG = {
       khoi: [
         { p: { vi: "**Câu 1.** Tại sao tốc độ trong công thức (5.1b) được gọi là tốc độ trung bình?", en: "**Question 1.** Why is the speed in formula (5.1b) called the average speed?" } },
         { p: { vi: "→ Vì nó được tính cho cả một khoảng thời gian Δt: trong khoảng đó vật có lúc nhanh, lúc chậm; v_tb chỉ cho biết “trung bình” mỗi giây vật đi được bao nhiêu mét.", en: "→ Because we calculate it for a whole time interval Δt. In that time the object can be faster or slower; v_tb only tells us how many metres it travels in each second “on average”." } },
-        { p: { vi: "**Câu 2.** Tính tốc độ trung bình ra m/s và km/h (số liệu minh hoạ; khi dạy dùng Bảng 5.2 SGK):", en: "**Question 2.** Find the average speed in m/s and km/h (illustrative data; in class use Table 5.2 in the textbook):" } },
+        { p: { vi: "**Câu 2.** Bảng 5.2 SGK: thành tích chạy 100 m của một nữ vận động viên Việt Nam. Tính tốc độ trung bình ra m/s và km/h:", en: "**Question 2.** Table 5.2 in the textbook: a Vietnamese woman athlete's times in the 100 m race. Find the average speed in m/s and km/h:" } },
         { bang: {
-          dau: [{ vi: "Cự li", en: "Distance" }, { vi: "Thời gian", en: "Time" }, { vi: "v_tb (m/s)", en: "v_tb (m/s)" }, { vi: "v_tb (km/h)", en: "v_tb (km/h)" }],
+          dau: [{ vi: "Giải đấu (100 m)", en: "Competition (100 m)" }, { vi: "Thời gian", en: "Time" }, { vi: "v_tb (m/s)", en: "v_tb (m/s)" }, { vi: "v_tb (km/h)", en: "v_tb (km/h)" }],
           hang: [
-            [{ vi: "1 500 m", en: "1 500 m" }, { vi: "4 phút 10 giây = 250 s", en: "4 min 10 s = 250 s" }, { vi: "1 500 : 250 = 6,00", en: "1 500 ÷ 250 = 6.00" }, { vi: "6,00 × 3,6 = 21,6", en: "6.00 × 3.6 = 21.6" }],
-            [{ vi: "5 000 m", en: "5 000 m" }, { vi: "16 phút 40 giây = 1 000 s", en: "16 min 40 s = 1 000 s" }, { vi: "5 000 : 1 000 = 5,00", en: "5 000 ÷ 1 000 = 5.00" }, { vi: "5,00 × 3,6 = 18,0", en: "5.00 × 3.6 = 18.0" }]
+            [{ vi: "Giải điền kinh quốc gia 2016", en: "National athletics championships 2016" }, { vi: "11,64 s", en: "11.64 s" }, { vi: "100 : 11,64 ≈ 8,59", en: "100 ÷ 11.64 ≈ 8.59" }, { vi: "8,59 × 3,6 ≈ 30,9", en: "8.59 × 3.6 ≈ 30.9" }],
+            [{ vi: "SEA Games 29 (2017)", en: "SEA Games 29 (2017)" }, { vi: "11,56 s", en: "11.56 s" }, { vi: "100 : 11,56 ≈ 8,65", en: "100 ÷ 11.56 ≈ 8.65" }, { vi: "8,65 × 3,6 ≈ 31,1", en: "8.65 × 3.6 ≈ 31.1" }],
+            [{ vi: "SEA Games 30 (2019)", en: "SEA Games 30 (2019)" }, { vi: "11,54 s", en: "11.54 s" }, { vi: "100 : 11,54 ≈ 8,67", en: "100 ÷ 11.54 ≈ 8.67" }, { vi: "8,67 × 3,6 ≈ 31,2", en: "8.67 × 3.6 ≈ 31.2" }]
           ]
         } }
       ],
       giang: [
         ["Work in groups of four. You have four minutes.", "Làm việc nhóm bốn người. Các em có bốn phút."],
-        ["First, change the time to seconds. Then divide the distance by the time.", "Trước hết đổi thời gian ra giây. Sau đó chia quãng đường cho thời gian."],
+        ["Divide the distance, one hundred metres, by the time in seconds.", "Chia quãng đường 100 mét cho thời gian tính bằng giây."],
         ["Multiply by three point six to get kilometres per hour.", "Nhân với 3,6 để được km/h."]
       ],
       hoiGV: [
-        ["How many seconds are there in four minutes and ten seconds?", "4 phút 10 giây bằng bao nhiêu giây?", "4 × 60 + 10 = 250 s."],
+        ["In which competition did she run fastest? How do you know?", "Ở giải nào chị ấy chạy nhanh nhất? Vì sao em biết?", "SEA Games 30 (2019): the shortest time, 11.54 s, gives the highest average speed, about 8.67 m/s (thời gian ngắn nhất, tốc độ lớn nhất)."],
         ["Is the runner's speed the same at every moment?", "Tốc độ của người chạy có như nhau ở mọi thời điểm không?", "No – that is why it is an average (không, nên gọi là trung bình)."]
       ],
       lenh: [["Work in groups of four.", "Làm việc nhóm bốn người."], ["Time's up! Group 2, show your answers.", "Hết giờ! Nhóm 2 trình bày đáp án."]],
       tu: [["worksheet", "/ˈwɜːkʃiːt/", "phiếu học tập"], ["convert", "/kənˈvɜːt/", "đổi (đơn vị)"]],
-      meo: "Theo PowerPoint của thầy, slide “Phiếu học tập số 1” (Câu 1 và Câu 2 – Bảng 5.2). PowerPoint không còn số liệu Bảng 5.2 nên bảng dùng số liệu minh hoạ (không phải thành tích thật); thầy/cô thay bằng số liệu SGK khi dạy. Công thức (5.1b) là v_tb = Δs/Δt."
+      meo: "Theo PowerPoint của thầy, slide “Phiếu học tập số 1” (Câu 1 và Câu 2 – Bảng 5.2). PowerPoint không còn số liệu Bảng 5.2; rà soát 13/12/2026 đã thay số liệu minh hoạ bằng số liệu Bảng 5.2 SGK (100 m nữ: 11,64 s – giải quốc gia 2016; 11,56 s – SEA Games 29 năm 2017; 11,54 s – SEA Games 30 năm 2019; theo lời giải SGK trên vietjack.com và loigiaihay.com, thầy/cô đối chiếu lại với SGK in). Đã tính lại: 360/11,64 ≈ 30,93; 360/11,56 ≈ 31,14; 360/11,54 ≈ 31,20 km/h (làm tròn 1 chữ số thập phân). Công thức (5.1b) là v_tb = Δs/Δt (câu hỏi SGK nhắc đúng số hiệu này)."
     },
 
     /* ===== 8. Tốc độ tức thời ===== */
@@ -346,7 +351,7 @@ window.BAI_GIANG = {
       tieu: { vi: "2. Tốc độ tức thời", en: "2. Instantaneous speed" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b05-toc-ke.svg", w: 520, h: 360, alt: "Tốc kế của xe chỉ tốc độ tức thời",
+          [ { hinh: "vl10-bai05/toc-ke.svg", w: 520, h: 390, alt: "Tốc kế của xe chỉ tốc độ tức thời",
               chu: { vi: "Tốc kế chỉ tốc độ tức thời của xe.", en: "A speedometer shows the instantaneous speed of a vehicle." } } ],
           [ { p: { vi: "Số chỉ của tốc kế cho biết tốc độ của xe **vào thời điểm** người lái đọc số chỉ.", en: "The reading on a speedometer tells us the speed of the vehicle **at the moment** the driver reads it." } },
             { ghiNho: [
@@ -476,7 +481,7 @@ window.BAI_GIANG = {
           { vi: "Tốc độ và vận tốc có độ lớn bằng nhau khi vật chuyển động thẳng và không đổi chiều.", en: "Speed and velocity have the same magnitude when the object moves in a straight line and does not turn back." }
         ] },
         { hoi: {
-          cau: { vi: "Khi nào độ lớn vận tốc trung bình bằng tốc độ trung bình?", en: "When is the size of the average velocity equal to the average speed?" },
+          cau: { vi: "Khi nào độ lớn vận tốc trung bình bằng tốc độ trung bình?", en: "When is the magnitude of the average velocity equal to the average speed?" },
           chon: [
             { vi: "Khi vật chuyển động thẳng và không đổi chiều", en: "When the object moves in a straight line and does not turn back" },
             { vi: "Khi vật chuyển động tròn", en: "When the object moves in a circle" },
@@ -484,13 +489,13 @@ window.BAI_GIANG = {
             { vi: "Không bao giờ", en: "Never" }
           ],
           dung: 0,
-          giai: { vi: "Khi đó quãng đường đi được bằng độ lớn độ dịch chuyển (s = d).", en: "Then the distance travelled equals the size of the displacement (s = d)." }
+          giai: { vi: "Khi đó quãng đường đi được bằng độ lớn độ dịch chuyển (s = d).", en: "Then the distance travelled equals the magnitude of the displacement (s = d)." }
         } }
       ],
       giang: [
         ["Instantaneous velocity is the velocity at one moment.", "Vận tốc tức thời là vận tốc tại một thời điểm."],
         ["We find it with a very, very short time interval.", "Ta tìm nó bằng một khoảng thời gian rất, rất ngắn."],
-        ["Its size is the instantaneous speed, and its direction is the direction of motion.", "Độ lớn của nó là tốc độ tức thời, còn hướng là hướng chuyển động."]
+        ["Its magnitude is the instantaneous speed, and its direction is the direction of motion.", "Độ lớn của nó là tốc độ tức thời, còn hướng là hướng chuyển động."]
       ],
       hoiGV: [["A car goes around a bend at a constant speed. Does its velocity change?", "Ô tô chạy qua khúc cua với tốc độ không đổi. Vận tốc có thay đổi không?", "Yes – the direction changes (có, vì hướng thay đổi)."]],
       lenh: [["Discuss with your partner for thirty seconds.", "Thảo luận với bạn bên cạnh 30 giây."]],
@@ -507,7 +512,7 @@ window.BAI_GIANG = {
         { bang: {
           dau: [{ vi: "Tiêu chí", en: "Feature" }, { vi: "Tốc độ", en: "Speed" }, { vi: "Vận tốc", en: "Velocity" }],
           hang: [
-            [{ vi: "Loại đại lượng", en: "Type of quantity" }, { vi: "Vô hướng (chỉ có độ lớn)", en: "Scalar (size only)" }, { vi: "Vectơ (độ lớn và hướng)", en: "Vector (size and direction)" }],
+            [{ vi: "Loại đại lượng", en: "Type of quantity" }, { vi: "Vô hướng (chỉ có độ lớn)", en: "Scalar (magnitude only)" }, { vi: "Vectơ (độ lớn và hướng)", en: "Vector (magnitude and direction)" }],
             [{ vi: "Tính theo", en: "Based on" }, { vi: "Quãng đường đi được s", en: "Distance travelled s" }, { vi: "Độ dịch chuyển d", en: "Displacement d" }],
             [{ vi: "Công thức trung bình", en: "Average" }, { vi: "v_tb = s / t", en: "v_tb = s / t" }, { vi: "v⃗ = d⃗ / t", en: "v⃗ = d⃗ / t" }],
             [{ vi: "Dấu", en: "Sign" }, { vi: "Luôn ≥ 0", en: "Always ≥ 0" }, { vi: "Trên trục Ox: có thể dương, âm hoặc bằng 0", en: "Along Ox: positive, negative or zero" }],
@@ -556,7 +561,7 @@ window.BAI_GIANG = {
       ],
       giang: [
         ["The distance is seven hundred metres, but the displacement is only five hundred metres.", "Quãng đường là 700 m, nhưng độ dịch chuyển chỉ là 500 m."],
-        ["So the average speed is bigger than the size of the average velocity.", "Vì vậy tốc độ trung bình lớn hơn độ lớn vận tốc trung bình."],
+        ["So the average speed is bigger than the magnitude of the average velocity.", "Vì vậy tốc độ trung bình lớn hơn độ lớn vận tốc trung bình."],
         ["Remember to change minutes into seconds.", "Nhớ đổi phút ra giây."]
       ],
       hoiGV: [
@@ -623,7 +628,7 @@ window.BAI_GIANG = {
                 [{ vi: "Vuông góc", en: "At right angles" }, { vi: "v₁₃ = √(v₁₂² + v₂₃²)", en: "v₁₃ = √(v₁₂² + v₂₃²)" }]
               ]
             } } ],
-          [ { hinh: "../bai/hinh/vl10-b05-cong-van-toc.svg", w: 520, h: 560, alt: "Ba trường hợp cộng vận tốc của thuyền: xuôi dòng, ngược dòng, vuông góc",
+          [ { hinh: "vl10-bai05/cong-van-toc.svg", w: 560, h: 600, alt: "Ba trường hợp cộng vận tốc của thuyền: xuôi dòng, ngược dòng, vuông góc",
               chu: { vi: "Thuyền (1), nước (2), bờ (3): xuôi dòng, ngược dòng, hướng sang bờ bên kia.", en: "Boat (1), water (2), bank (3): downstream, upstream, heading across." } } ]
         ] },
         { hoi: {
@@ -897,7 +902,7 @@ window.BAI_GIANG = {
         ["On the way back, the swimmer's velocity is negative because the swimmer moves in the negative direction.", "Ở lượt về, vận tốc của người bơi âm vì người đó bơi theo chiều âm."]
       ],
       hoiGV: [
-        ["Is the average speed for the whole swim the mean of 1.25 and 1.19?", "Tốc độ trung bình cả đi và về có bằng trung bình cộng của 1,25 và 1,19 không?", "No: we must divide the total distance by the total time, 100 / 82 ≈ 1.22 m/s (không; lấy tổng quãng đường chia tổng thời gian)."],
+        ["Is the average speed for the whole swim the mean of 1.25 and 1.19?", "Tốc độ trung bình cả đi và về có bằng trung bình cộng của 1,25 và 1,19 không?", "Not in general: we must divide the total distance by the total time, 100 / 82 ≈ 1.2195 m/s. Here the mean (1.25 + 1.1905) / 2 ≈ 1.2202 m/s is very close only because 40 s and 42 s are almost equal; compare Problem 5, where the two give 54.5 and 52.5 km/h (không phải luôn đúng; phải lấy tổng quãng đường chia tổng thời gian, ở đây hai số gần bằng nhau vì hai thời gian gần bằng nhau)."],
         ["Why is the average velocity zero for the whole swim?", "Vì sao vận tốc trung bình cả đi và về bằng 0?", "The swimmer comes back to the start (về chỗ xuất phát)."]
       ],
       lenh: [["Half of the class does problem 3, the other half does problem 4.", "Một nửa lớp làm bài 3, nửa còn lại làm bài 4."]],
@@ -952,7 +957,7 @@ window.BAI_GIANG = {
               dap: { vi: "72 : 3,6 = 20 m/s.", en: "72 ÷ 3.6 = 20 m/s." } },
             { cau: { vi: "Đại lượng nào là đại lượng vectơ?", en: "Which quantity is a vector?" },
               chon: ["tốc độ / speed", "vận tốc / velocity", "quãng đường / distance", "thời gian / time"], dung: 1,
-              dap: { vi: "Vận tốc có độ lớn và hướng.", en: "Velocity has a size and a direction." } },
+              dap: { vi: "Vận tốc có độ lớn và hướng.", en: "Velocity has a magnitude and a direction." } },
             { cau: { vi: "Chạy đúng một vòng sân 400 m hết 80 s. Tính tốc độ trung bình và vận tốc trung bình.", en: "You run exactly one 400 m lap in 80 s. Find your average speed and average velocity." },
               dap: { vi: "v_tb = 400 / 80 = 5 m/s; về chỗ xuất phát nên vận tốc trung bình bằng 0.", en: "v_tb = 400 / 80 = 5 m/s; you finish at the start, so the average velocity is 0." } },
             { qua: { vi: "Hộp may mắn! Đội em được +2 điểm mà không cần trả lời.", en: "Lucky box! Your team gets two points without answering." } },
@@ -974,7 +979,7 @@ window.BAI_GIANG = {
         ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."],
         ["One box is a lucky box. Good luck!", "Có một hộp may mắn. Chúc các em may mắn!"]
       ],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "Free choice – any box from 1 to 8 (tuỳ đội chọn); open the box and read the question aloud."]],
       lenh: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."], ["Can you say it in English?", "Em nói bằng tiếng Anh được không?"]],
       tu: [["mystery box", "/ˈmɪstəri bɒks/", "hộp quà bí mật"], ["lucky", "/ˈlʌki/", "may mắn"]],
       meo: "Hộp 5 (12 km/h và 6 km/h → 8 km/h) lấy từ ví dụ của trang bài học; các hộp khác ôn các ý chính của bài. Đã tính lại mọi đáp số. Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
@@ -1068,7 +1073,7 @@ window.BAI_GIANG = {
               giai: { vi: "Đúng, vì độ dịch chuyển bằng 0.", en: "True, because the displacement is zero." } },
             { vi: "Đi hai nửa quãng đường với hai tốc độ thì tốc độ trung bình luôn bằng trung bình cộng hai tốc độ đó.", en: "If you travel two halves of a distance at two speeds, the average speed is always the mean of the two speeds.", dung: false,
               giai: { vi: "Sai. Ví dụ 12 km/h và 6 km/h cho v_tb = 8 km/h, không phải 9 km/h.", en: "False. For example, 12 km/h and 6 km/h give v_tb = 8 km/h, not 9 km/h." } },
-            { vi: "Vật chuyển động thẳng, không đổi chiều thì tốc độ trung bình bằng độ lớn vận tốc trung bình.", en: "For straight-line motion without turning back, the average speed equals the size of the average velocity.", dung: true,
+            { vi: "Vật chuyển động thẳng, không đổi chiều thì tốc độ trung bình bằng độ lớn vận tốc trung bình.", en: "For straight-line motion without turning back, the average speed equals the magnitude of the average velocity.", dung: true,
               giai: { vi: "Đúng, vì khi đó s = d.", en: "True, because then s = d." } },
             { vi: "1 m/s = 3,6 km/h.", en: "1 m/s = 3.6 km/h.", dung: true,
               giai: { vi: "Đúng: 1 m/s = 3 600 m/h = 3,6 km/h.", en: "True: 1 m/s = 3 600 m/h = 3.6 km/h." } },

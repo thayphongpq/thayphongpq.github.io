@@ -28,7 +28,7 @@
   <text x="40" y="262" font-size="16" fill="#475569">gốc: đặt trên vật</text>
   <text x="300" y="240" font-size="18" font-weight="700" fill="#14263a">② direction of motion</text>
   <text x="300" y="262" font-size="16" fill="#475569">hướng: hướng chuyển động</text>
-  <text x="560" y="240" font-size="18" font-weight="700" fill="#14263a">③ length ∝ magnitude</text>
+  <text x="560" y="240" font-size="18" font-weight="700" fill="#14263a">③ length ↔ magnitude</text>
   <text x="560" y="262" font-size="16" fill="#475569">độ dài tỉ lệ độ lớn v</text>
   <text x="400" y="300" text-anchor="middle" font-size="16" fill="#0b7a75">scale · tỉ xích: 1 segment (đoạn) ↔ 10 km/h</text>
 </svg>

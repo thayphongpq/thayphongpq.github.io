@@ -11,8 +11,15 @@
    - Phụ lục I và Phụ lục III: 1 tiết, tuần 14; năng lực số 1.2.NC1b, 2.4.NC1a, 3.1.NC1a; mục tiêu tích hợp AI;
      khung 3439 NLc, NLb.
    - Trang bài học bai/vl10-b16-dinh-luat-3-newton.json (tên tiếng Anh của bài, ví dụ quả táo – Trái Đất, hai bạn trượt ván).
-   Hình: dùng lại ../bai/hinh/vl10-b16-luc-phan-luc.svg, ../bai/hinh/vl10-b16-nguoi-buoc-di.svg;
-   hình mới tự vẽ trong thư mục vl10-bai16/ (sơ đồ minh hoạ).
+   Hình (đều trong thư mục vl10-bai16/): luc-phan-luc.svg, nguoi-buoc-di.svg (bản song ngữ sao từ ../bai/hinh/vl10-b16-*.svg),
+   sach-tren-ban.svg, truot-van.svg (sơ đồ minh hoạ tự vẽ).
+   Rà soát 13/12/2026: kiểm lại kiến thức, công thức, mọi phép tính (đúng); sửa nghĩa tiếng Anh một phương án ở slide 9
+   (“the boat has little inertia…” cho khớp tiếng Việt); hình sach-tren-ban: thay kí tự mũi tên vectơ (dễ lỗi phông) bằng
+   mũi tên vẽ; hai hình dùng chung chuyển thành bản song ngữ trong vl10-bai16/ (sửa phụ đề công thức bị lệch, chữ tràn);
+   hình mới truot-van.svg cho ví dụ hai bạn trên ván trượt (slide 10); thêm slide 11 thí nghiệm (phần thêm): mô phỏng PhET
+   “Gravity Force Lab: Basics” và video NASA Johnson “STEMonstrations: Newton's Third Law of Motion” (YouTube dCF--YOjiOw);
+   đánh số lại slide 12–20; thêm khbd (7 hoạt động, 1 tiết). Thầy xem lại: biểu thức vectơ SGK có thể in dạng
+   F⃗_AB = −F⃗_BA (tương đương); tên ô “Force Values” trong mô phỏng PhET có thể khác tuỳ phiên bản.
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
@@ -27,6 +34,94 @@ window.BAI_GIANG = {
   ma: "vl10-bai16",
   tomTat: "../#/bai/bai-16-dinh-luat-3-newton",
   tieuDe: { vi: "Bài 16. Định luật 3 Newton", en: "Lesson 16. Newton's third law" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl10-bai16.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "1 tiết (45 phút) · tuần 14 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video NASA.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the NASA video." },
+        { vi: "Hai lực kế lò xo (0–5 N) móc vào nhau; hai xe lăn hoặc hai ván trượt nhỏ để minh hoạ hai vật đẩy nhau.", en: "Two spring balances (0–5 N) hooked together; two trolleys or small skateboards to show two objects pushing apart." },
+        { vi: "Phiếu học tập so sánh F⃗_AB và F⃗_BA (bảng 5 dòng ở slide 6); bảng phụ vẽ quyển sách trên bàn.", en: "A worksheet comparing F⃗_AB and F⃗_BA (the 5-row table on slide 6); a board with the book-on-a-table diagram." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "Ôn định luật 1, định luật 2 Newton (Bài 14, 15); mỗi nhóm một điện thoại để đăng bài lên Padlet (làm ở nhà nếu lớp không có mạng).", en: "Review Newton's first and second laws (Lessons 14, 15); one phone per group to post on Padlet (at home if there is no Internet in class)." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động “Sự tương tác”", en: "Warm-up: interactions" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Tạo tình huống: khi A tác dụng lên B thì B có tác dụng lại A không; làm quen với các từ action, reaction, interaction.", en: "Ask whether B acts back on A when A acts on B; meet the words action, reaction, interaction." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; ví dụ va chạm ô tô, đá bóng, bi-a; hoạt động đẩy lòng bàn tay với bạn; câu hỏi nhanh.", en: "Objectives, digital skills and AI; car crash, football and billiards; pushing palms with a partner; a quick question." },
+        sanPham: { vi: "Học sinh trả lời “Có, luôn luôn”, nêu được cảm nhận khi đẩy tay bạn (bạn cũng đẩy lại mình).", en: "Students answer “Yes, always” and describe the palm push (the partner pushes back)." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài và mục tiêu (slide 1–3, 2 phút). Slide 4: chiếu các tình huống va chạm, yêu cầu từng cặp áp lòng bàn tay vào nhau và đẩy nhẹ: “Push your palm against your partner's palm.”",
+          thucHien: "Học sinh làm theo cặp 30 giây, nói cảm nhận; chọn đáp án câu hỏi nhanh trên slide.",
+          baoCao: "2–3 học sinh trả lời bằng câu tiếng Anh ngắn (“My partner pushes me back.”); lớp giơ tay chọn đáp án.",
+          ketLuan: "GV chốt: tác dụng giữa các vật luôn là tác dụng hai chiều; dẫn vào câu hỏi “hai lực đó có đặc điểm gì?”."
+        } },
+      { ten: { vi: "Hình thành kiến thức I–II: Tương tác giữa các vật; định luật 3 Newton", en: "Interactions; Newton's third law" }, slide: [5, 6], tiet: 1,
+        mucTieu: { vi: "Phát biểu được định luật 3 Newton; viết được biểu thức vectơ F⃗_BA = −F⃗_AB.", en: "State Newton's third law; write the vector form F⃗_BA = −F⃗_AB." },
+        noiDung: { vi: "Các ví dụ tương tác (đá vật cứng, hai bạn trên ván trượt, nam châm – sắt); phát biểu định luật; phiếu học tập so sánh hai lực (thời điểm, điểm đặt, phương, chiều, độ lớn).", en: "Examples of interactions; the statement of the law; a worksheet comparing the two forces (time, point of action, line, direction, size)." },
+        sanPham: { vi: "Phiếu học tập đã điền: xuất hiện đồng thời; điểm đặt tại B / tại A; cùng giá; ngược chiều; bằng nhau. Định luật và công thức trong vở.", en: "The completed worksheet; the law and the formula in notebooks." },
+        toChuc: {
+          chuyenGiao: "GV nêu ví dụ (slide 5), hỏi câu trắc nghiệm hai bạn trên ván trượt. Slide 6: phát phiếu học tập trống, giao: “Fill in the worksheet in pairs. You have three minutes.” Nếu có lực kế, cho hai học sinh móc hai lực kế vào nhau rồi kéo, cả lớp đọc số chỉ.",
+          thucHien: "Học sinh quan sát hình hai vật A, B và số chỉ hai lực kế, thảo luận cặp, điền phiếu.",
+          baoCao: "Đại diện 2 cặp đọc kết quả từng dòng; học sinh đọc công thức bằng tiếng Anh “F B A equals minus F A B”.",
+          ketLuan: "GV hiện bảng đáp án, chốt định luật 3 và biểu thức vectơ; nhấn mạnh hai lực đặt vào hai vật khác nhau."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Lực và phản lực; phân biệt với hai lực cân bằng; giải thích hiện tượng; kết hợp định luật 2; thí nghiệm kiểm chứng", en: "Action and reaction; balanced forces; everyday events; using the second law; experiment corner" }, slide: [7, 11], tiet: 1,
+        mucTieu: { vi: "Nêu đặc điểm của lực và phản lực; chỉ ra điểm đặt; phân biệt cặp lực – phản lực với cặp lực cân bằng; giải thích đi bộ, bước từ thuyền lên bờ, súng giật, tàu phản lực; kết hợp định luật 3 và 2 giải bài toán hai vật tương tác.", en: "Give the features of action and reaction; show the points of action; tell them from balanced forces; explain walking, stepping out of a boat, recoil and jet engines; use the third and second laws together." },
+        noiDung: { vi: "Bốn đặc điểm của lực và phản lực; quyển sách trên bàn (N⃗, N⃗′, P⃗) và bảng so sánh; giải thích hiện tượng theo nhóm; ví dụ hai bạn trên ván trượt, Trái Đất – quả táo, xe tải – xe máy; mô phỏng PhET và video NASA (phần thêm).", en: "Four features; the book on a table (N⃗, N⃗′, P⃗) and the comparison table; group explanations; skaters, the Earth and an apple, a lorry and a motorbike; the PhET simulation and the NASA video (extra)." },
+        sanPham: { vi: "Đáp án câu hỏi nhanh (D; F₁ = F₂); chỉ đúng hai lực đặt vào quyển sách; lời giải thích của các nhóm; lời giải a_A = 2 m/s², a_B = 2,5 m/s², v_A = 1 m/s, v_B = 1,25 m/s.", en: "Quick-question answers (D; F₁ = F₂); the two forces on the book; group explanations; a_A = 2 m/s², a_B = 2.5 m/s², v_A = 1 m/s, v_B = 1.25 m/s." },
+        toChuc: {
+          chuyenGiao: "GV giao học sinh đọc và nói lại bốn đặc điểm (slide 7); chiếu hình quyển sách trên bàn, hỏi “Is the weight P the reaction to N?” (slide 8); chia 4 nhóm giải thích hiện tượng (slide 9): nhóm 1, 2 đi bộ, nhóm 3, 4 súng giật; giao ví dụ ván trượt và câu xe tải – xe máy (slide 10). Slide 11 (nếu còn thời gian): yêu cầu dự đoán trước khi chạy mô phỏng hoặc xem đoạn video hai phi hành gia đẩy nhau.",
+          thucHien: "Học sinh thảo luận cặp/nhóm 2 phút, vẽ sơ đồ lực vào vở, tính gia tốc bằng máy tính; ghi dự đoán rồi quan sát mô phỏng/video.",
+          baoCao: "Học sinh lên bảng chỉ điểm đặt các lực trên hình; đại diện nhóm trình bày bằng tiếng Anh ngắn (“The ground pushes my foot forwards.”); một học sinh giải ví dụ ván trượt.",
+          ketLuan: "GV chốt: lực và phản lực trực đối, cùng loại, đặt vào hai vật khác nhau nên không cân bằng; lực bằng nhau nhưng gia tốc tỉ lệ nghịch với khối lượng. Thiếu giờ thì bỏ slide 11, giao xem video ở nhà."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: video quay chậm, theo dõi tự động, crash test, Padlet", en: "Digital skills and AI" }, slide: [12, 12], tiet: 1,
+        mucTieu: { vi: "Đánh giá video/mô phỏng va chạm (1.2.NC1b); hợp tác trên Padlet (2.4.NC1a); vẽ sơ đồ lực bằng công cụ số (3.1.NC1a); đánh giá kết quả của công cụ AI theo dõi chuyển động và AI trong crash test (NLc, NLb).", en: "Judge collision videos and simulations; work together on Padlet; draw force diagrams digitally; judge AI tracking results and AI in crash tests." },
+        noiDung: { vi: "Bốn nhiệm vụ trên slide 12; câu hỏi đánh giá kết quả AI “50 N và 30 N”.", en: "The four tasks on slide 12; the question on the AI result “50 N and 30 N”." },
+        sanPham: { vi: "Câu trả lời: kết quả AI không đáng tin vì trái định luật 3; bài đăng Padlet của nhóm (làm ở nhà).", en: "The answer: the AI result breaks the third law, so it is not reliable; each group's Padlet post (homework)." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu nhanh bốn nhiệm vụ (3 phút), nêu câu hỏi đánh giá kết quả của phần mềm AI.",
+          thucHien: "Học sinh suy nghĩ cá nhân 30 giây, chọn đáp án và nêu lí do có thể gây sai (hình mờ, vật bị che, sai khối lượng).",
+          baoCao: "2 học sinh giải thích lựa chọn; lớp bổ sung nguyên nhân sai.",
+          ketLuan: "GV nhấn mạnh: luôn kiểm chứng kết quả của AI bằng định luật vật lí; giao nhiệm vụ Padlet và phân tích video (Tracker) về nhà theo nhóm."
+        } },
+      { ten: { vi: "Vận dụng: bàn đạp xuất phát và chèo thuyền", en: "Real life: starting blocks and rowing" }, slide: [13, 13], tiet: 1,
+        mucTieu: { vi: "Vận dụng định luật 3 giải thích tác dụng của bàn đạp xuất phát và cách chèo thuyền tiến, lùi.", en: "Use the third law to explain starting blocks and how to row forwards or backwards." },
+        noiDung: { vi: "Câu 1, Câu 2 (theo PowerPoint của thầy); câu hỏi nhanh về hướng gạt nước.", en: "Questions 1 and 2 (from the teacher's PowerPoint); a quick question about the paddle." },
+        sanPham: { vi: "Lời giải thích của học sinh; đáp án “gạt nước về phía sau”.", en: "Students' explanations; the answer “push the water backwards”." },
+        toChuc: {
+          chuyenGiao: "GV nêu hai câu hỏi, yêu cầu học sinh diễn tả động tác chèo bằng tay: “Show the paddle movement with your arms.”",
+          thucHien: "Học sinh thảo luận cặp 1 phút.",
+          baoCao: "Một số học sinh trả lời; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: muốn tiến về phía trước phải đẩy vật khác (đất, bàn đạp, nước) về phía sau."
+        } },
+      { ten: { vi: "Luyện tập: ôn tập ba định luật, trò chơi hộp quà bí mật", en: "Practice: review problems and mystery boxes" }, slide: [14, 15], tiet: 1,
+        mucTieu: { vi: "Củng cố định luật 3 và ôn định luật 1, 2 qua bài tập, câu hỏi; luyện từ vựng tiếng Anh.", en: "Practise the third law and review the first and second laws; practise English words." },
+        noiDung: { vi: "BT1, BT2 và câu trắc nghiệm ôn tập (phần thêm, slide 14); trò chơi hộp quà 7 hộp (slide 15).", en: "Problems 1, 2 and a review question (extra, slide 14); the 7-box game (slide 15)." },
+        sanPham: { vi: "Lời giải 10 m/s; −400 N; điểm của các đội.", en: "Answers 10 m/s and −400 N; team scores." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi hộp quà theo 4 đội: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm. Slide 14 giao về nhà nếu thiếu giờ.",
+          thucHien: "Các đội chọn hộp, bàn 20 giây rồi trả lời; tính gia tốc bằng máy tính.",
+          baoCao: "Đội trả lời; GV mở đáp án, cộng điểm.",
+          ketLuan: "GV sửa lỗi thường gặp: nghĩ lực của vật nặng lớn hơn; cộng lực và phản lực như hai lực cân bằng."
+        } },
+      { ten: { vi: "Củng cố, hệ thống hoá ba định luật Newton và giao nhiệm vụ về nhà", en: "Review, the three laws and homework" }, slide: [16, 20], tiet: 1,
+        mucTieu: { vi: "Hệ thống từ vựng và kiến thức; hệ thống hoá ba định luật Newton làm khung sơ đồ tư duy; giao nhiệm vụ về nhà.", en: "Sum up words and ideas; put the three laws together as a mind-map frame; give homework." },
+        noiDung: { vi: "Ghép thẻ Anh – Việt; đúng/sai (phần thêm); bảng ba định luật; Ghi nhớ; nhiệm vụ về nhà.", en: "Match the cards; true or false (extra); the three-laws table; Remember box; homework." },
+        sanPham: { vi: "Kết quả trò chơi; bảng ba định luật trong vở; nhiệm vụ về nhà ghi lại.", en: "Game results; the three-laws table in notebooks; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV mời mỗi đội một bạn lên ghép thẻ (slide 16); chiếu bảng ba định luật (slide 18) và tổng kết (slide 19).",
+          thucHien: "Học sinh ghép thẻ, đọc to thuật ngữ tiếng Anh; chép bảng vào vở.",
+          baoCao: "Đội ghép nhanh, đúng được khen; 1 học sinh phát biểu định luật 3 bằng một câu tiếng Anh.",
+          ketLuan: "GV giao: vẽ sơ đồ tư duy ba định luật; đăng Padlet giải thích súng giật/đi bộ kèm sơ đồ lực; làm bài slide 14; đọc trước Bài 17. Chào lớp (slide 20)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -45,7 +140,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 16, please.", "Các em mở sách đến Bài 16."]],
       tu: [["third law", "/θɜːd lɔː/", "định luật thứ ba"], ["interaction", "/ˌɪntərˈækʃn/", "sự tương tác"], ["laws of motion", "/lɔːz əv ˈməʊʃn/", "các định luật chuyển động"]],
-      meo: "Bài 1 tiết (Phụ lục III: tuần 14). Tiến trình: khởi động “Sự tương tác” (slide 4), I. Nhận xét (5), II. Định luật 3 – phiếu học tập (6), III. Lực và phản lực, phân biệt với lực cân bằng (7–8), giải thích hiện tượng, kết hợp định luật 2 (9–10), năng lực số/AI (11), vận dụng (12), trò chơi, củng cố, hệ thống hoá ba định luật, tổng kết (14–15, 17–18). Slide 13 và 16 là phần thêm (ôn tập ba định luật – theo phần ôn tập trong PowerPoint của thầy). PowerPoint .ppt cũ đã đọc được sau khi chuyển định dạng."
+      meo: "Bài 1 tiết (Phụ lục III: tuần 14). Tiến trình: khởi động “Sự tương tác” (slide 4), I. Nhận xét (5), II. Định luật 3 – phiếu học tập (6), III. Lực và phản lực, phân biệt với lực cân bằng (7–8), giải thích hiện tượng, kết hợp định luật 2 (9–10), năng lực số/AI (12), vận dụng (13), trò chơi, củng cố, hệ thống hoá ba định luật, tổng kết (15–16, 18–19). Slide 11 (thí nghiệm: mô phỏng PhET và video NASA), 14 và 17 là phần thêm (ôn tập ba định luật – theo phần ôn tập trong PowerPoint của thầy). PowerPoint .ppt cũ đã đọc được sau khi chuyển định dạng."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -95,7 +190,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What is a crash test?", "Thử nghiệm va chạm là gì?", "Crashing a car on purpose with dummies to test safety (cho xe va chạm có chủ đích để kiểm tra an toàn)."]],
       tu: [["slow motion", "/sləʊ ˈməʊʃn/", "quay chậm"], ["tracking", "/ˈtrækɪŋ/", "theo dõi tự động"], ["crash test", "/kræʃ test/", "thử nghiệm va chạm"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.2.NC1b, 2.4.NC1a, 3.1.NC1a; mục tiêu AI; khung 3439 NLc, NLb). Thực hiện ở slide 11; sơ đồ lực vẽ bằng công cụ số giao về nhà."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.2.NC1b, 2.4.NC1a, 3.1.NC1a; mục tiêu AI; khung 3439 NLc, NLb). Thực hiện ở slide 12 (thí nghiệm kiểm chứng ở slide 11); sơ đồ lực vẽ bằng công cụ số giao về nhà."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -165,7 +260,7 @@ window.BAI_GIANG = {
       tieu: { vi: "2. Định luật 3 Newton", en: "2. Newton's third law" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b16-luc-phan-luc.svg", w: 520, h: 380, alt: "Hai vật A và B đẩy nhau: lực do B tác dụng lên A và lực do A tác dụng lên B cùng giá, cùng độ lớn, ngược chiều",
+          [ { hinh: "vl10-bai16/luc-phan-luc.svg", w: 560, h: 440, alt: "Hai vật A và B đẩy nhau: lực do B tác dụng lên A và lực do A tác dụng lên B cùng giá, cùng độ lớn, ngược chiều",
               chu: { vi: "F⃗_AB đặt vào B, F⃗_BA đặt vào A.", en: "F⃗_AB acts on B; F⃗_BA acts on A." } } ],
           [ { ghiNho: [
               { vi: "**Định luật 3 Newton:** Trong mọi trường hợp, khi vật A tác dụng lên vật B một lực thì vật B cũng tác dụng lại vật A một lực. Hai lực này có cùng giá, cùng độ lớn nhưng ngược chiều.", en: "**Newton's third law:** Whenever object A exerts a force on object B, object B exerts a force on object A. The two forces have the same line of action and the same size but opposite directions." },
@@ -274,7 +369,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Giải thích hiện tượng thực tế", en: "Explaining everyday events" },
       khoi: [
         { cot: [
-          [ { hinh: "../bai/hinh/vl10-b16-nguoi-buoc-di.svg", w: 520, h: 430, alt: "Người bước đi: chân đạp đất về phía sau, đất đẩy người về phía trước; tên lửa đẩy khí xuống, khí đẩy tên lửa lên",
+          [ { hinh: "vl10-bai16/nguoi-buoc-di.svg", w: 560, h: 460, alt: "Người bước đi: chân đạp đất về phía sau, đất đẩy người về phía trước; tên lửa đẩy khí xuống, khí đẩy tên lửa lên",
               chu: { vi: "Người bước đi và tên lửa bay lên.", en: "Walking and a rocket taking off." } } ],
           [ { ds: [
               { vi: "**Đi bộ:** chân đẩy mặt đất về phía sau, mặt đất đẩy chân về phía trước (lực ma sát nghỉ) → người tiến lên.", en: "**Walking:** your foot pushes the ground backwards; the ground pushes your foot forwards (static friction) → you move forwards." },
@@ -284,7 +379,7 @@ window.BAI_GIANG = {
             ] },
             { hoi: {
               cau: { vi: "Khi bước từ thuyền nhỏ lên bờ, vì sao thuyền bị đẩy lùi ra xa bờ?", en: "When you step from a small boat onto the bank, why does the boat move away?" },
-              chon: [{ vi: "Vì chân người đẩy thuyền về phía sau (phản lực của lực thuyền đẩy người)", en: "Because your foot pushes the boat backwards (the reaction to the boat pushing you)" }, { vi: "Vì nước đẩy thuyền", en: "Because the water pushes the boat" }, { vi: "Vì thuyền có quán tính nhỏ nên tự lùi", en: "Because the boat moves back by itself" }],
+              chon: [{ vi: "Vì chân người đẩy thuyền về phía sau (phản lực của lực thuyền đẩy người)", en: "Because your foot pushes the boat backwards (the reaction to the boat pushing you)" }, { vi: "Vì nước đẩy thuyền", en: "Because the water pushes the boat" }, { vi: "Vì thuyền có quán tính nhỏ nên tự lùi", en: "Because the boat has little inertia, so it moves back by itself" }],
               dung: 0,
               giai: { vi: "Người đẩy thuyền về sau; thuyền đẩy người về trước. Thuyền nhẹ nên có gia tốc đáng kể và lùi ra.", en: "You push the boat back; the boat pushes you forwards. The boat is light, so it accelerates backwards." }
             } } ]
@@ -298,7 +393,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why is it hard to walk on ice?", "Vì sao đi trên băng rất khó?", "Very little friction: we cannot push the ground backwards well (ma sát rất nhỏ, khó đẩy mặt đất)."]],
       lenh: [["Groups 1 and 2: explain walking. Groups 3 and 4: explain gun recoil.", "Nhóm 1, 2 giải thích việc đi bộ; nhóm 3, 4 giải thích súng giật."]],
       tu: [["recoil", "/rɪˈkɔɪl/", "giật lùi"], ["jet engine", "/dʒet ˈendʒɪn/", "động cơ phản lực"], ["bank", "/bæŋk/", "bờ sông"], ["static friction", "/ˈstætɪk ˈfrɪkʃn/", "ma sát nghỉ"]],
-      meo: "Theo Phụ lục I (giải thích: bước từ thuyền lên bờ, súng giật, tàu phản lực, đi bộ). Hình dùng lại từ trang bài học. Hoạt động nhóm này là đầu vào cho bài đăng Padlet ở slide 11 (2.4.NC1a)."
+      meo: "Theo Phụ lục I (giải thích: bước từ thuyền lên bờ, súng giật, tàu phản lực, đi bộ). Hình: bản song ngữ (sao từ hình của trang bài học, thêm nhãn tiếng Anh). Hoạt động nhóm này là đầu vào cho bài đăng Padlet ở slide 12 (2.4.NC1a)."
     },
 
     /* ===== 10. Định luật 3 + định luật 2 ===== */
@@ -308,13 +403,15 @@ window.BAI_GIANG = {
       tieu: { vi: "Kết hợp định luật 3 và định luật 2", en: "Using the third and second laws together" },
       khoi: [
         { cot: [
-          [ { p: { vi: "**Ví dụ (số liệu minh hoạ).** Bạn A (50 kg) và bạn B (40 kg) đứng yên trên hai ván trượt. A đẩy B một lực 100 N trong 0,5 s. Bỏ qua ma sát, khối lượng ván. Tính gia tốc và vận tốc của mỗi bạn sau khi đẩy.", en: "**Example (illustrative data).** A (50 kg) and B (40 kg) stand still on skateboards. A pushes B with 100 N for 0.5 s. Ignore friction and the skateboards' mass. Find each person's acceleration and velocity after the push." } },
-            { ds: [
+          [ { hinh: "vl10-bai16/truot-van.svg", w: 640, h: 400, alt: "Hai bạn A 50 kg và B 40 kg trên ván trượt đẩy nhau: hai lực 100 N ngược chiều, gia tốc 2 m/s² và 2,5 m/s²",
+              chu: { vi: "Hai lực bằng nhau, ngược chiều; bạn nhẹ hơn có gia tốc lớn hơn.", en: "Equal and opposite forces; the lighter skater gets the bigger acceleration." } },
+            { p: { vi: "**Ví dụ (số liệu minh hoạ).** Bạn A (50 kg) và bạn B (40 kg) đứng yên trên hai ván trượt. A đẩy B một lực 100 N trong 0,5 s. Bỏ qua ma sát, khối lượng ván. Tính gia tốc và vận tốc của mỗi bạn sau khi đẩy.", en: "**Example (illustrative data).** A (50 kg) and B (40 kg) stand still on skateboards. A pushes B with 100 N for 0.5 s. Ignore friction and the skateboards' mass. Find each person's acceleration and velocity after the push." } } ],
+          [ { ds: [
               { vi: "Định luật 3: B đẩy lại A một lực **100 N** ngược chiều.", en: "Third law: B pushes A back with **100 N** in the opposite direction." },
               { vi: "Định luật 2: a_A = 100 / 50 = **2 m/s²**; a_B = 100 / 40 = **2,5 m/s²**.", en: "Second law: a_A = 100 / 50 = **2 m/s²**; a_B = 100 / 40 = **2.5 m/s²**." },
               { vi: "v = at: v_A = 2 · 0,5 = **1 m/s**; v_B = 2,5 · 0,5 = **1,25 m/s**, ngược chiều nhau.", en: "v = at: v_A = 2 × 0.5 = **1 m/s**; v_B = 2.5 × 0.5 = **1.25 m/s**, in opposite directions." }
-            ] } ],
-          [ { p: { vi: "**Trái Đất và quả táo:** quả táo 0,1 kg bị Trái Đất hút với lực P = 0,1 · 9,8 = 0,98 N; quả táo cũng hút Trái Đất 0,98 N. Khối lượng Trái Đất ≈ 6 · 10²⁴ kg ⇒ gia tốc của Trái Đất ≈ 0,98 / (6 · 10²⁴) ≈ 1,6 · 10⁻²⁵ m/s² – quá nhỏ để nhận ra.", en: "**The Earth and an apple:** the Earth pulls a 0.1 kg apple with P = 0.1 × 9.8 = 0.98 N; the apple also pulls the Earth with 0.98 N. The Earth's mass ≈ 6 × 10²⁴ kg ⇒ the Earth's acceleration ≈ 0.98 / (6 × 10²⁴) ≈ 1.6 × 10⁻²⁵ m/s² – far too small to notice." } },
+            ] },
+            { p: { vi: "**Trái Đất và quả táo:** quả táo 0,1 kg bị Trái Đất hút với lực P = 0,1 · 9,8 = 0,98 N; quả táo cũng hút Trái Đất 0,98 N. Khối lượng Trái Đất ≈ 6 · 10²⁴ kg ⇒ gia tốc của Trái Đất ≈ 0,98 / (6 · 10²⁴) ≈ 1,6 · 10⁻²⁵ m/s² – quá nhỏ để nhận ra.", en: "**The Earth and an apple:** the Earth pulls a 0.1 kg apple with P = 0.1 × 9.8 = 0.98 N; the apple also pulls the Earth with 0.98 N. The Earth's mass ≈ 6 × 10²⁴ kg ⇒ the Earth's acceleration ≈ 0.98 / (6 × 10²⁴) ≈ 1.6 × 10⁻²⁵ m/s² – far too small to notice." } },
             { hoi: {
               cau: { vi: "Xe tải va chạm với xe máy. So sánh lực xe tải tác dụng lên xe máy (F₁) và lực xe máy tác dụng lên xe tải (F₂).", en: "A lorry hits a motorbike. Compare the force of the lorry on the motorbike (F₁) with the force of the motorbike on the lorry (F₂)." },
               chon: [{ vi: "F₁ = F₂", en: "F₁ = F₂" }, { vi: "F₁ > F₂", en: "F₁ > F₂" }, { vi: "F₁ < F₂", en: "F₁ < F₂" }],
@@ -334,7 +431,62 @@ window.BAI_GIANG = {
       meo: "Theo Phụ lục I (vận dụng định luật 3 kết hợp định luật 2 giải bài toán hệ vật tương tác). Số liệu minh hoạ, đã tính lại: 100/50 = 2; 100/40 = 2,5; 1 m/s; 1,25 m/s; 0,98/(6 · 10²⁴) ≈ 1,63 · 10⁻²⁵ m/s². Ví dụ quả táo theo trang bài học."
     },
 
-    /* ===== 11. Năng lực số và AI ===== */
+    /* ===== 11. Thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng định luật 3: mô phỏng và video thật", en: "Check the third law: a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Lực hấp dẫn giữa hai vật (PhET)", en: "Gravity Force Lab: Basics (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/gravity-force-lab-basics/latest/gravity-force-lab-basics_all.html?locale=en",
+              nguon: "PhET – Đại học Colorado Boulder, miễn phí", kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Gravity Force Lab: Basics”",
+              ds: [
+                { vi: "Bật hiển thị giá trị lực (Force Values). Đặt khối lượng hai vật khác nhau (ví dụ vật này gấp 4 lần vật kia).", en: "Turn on Force Values. Make the two masses different (for example, one is four times the other)." },
+                { vi: "Dự đoán: vật nặng hơn hút vật nhẹ mạnh hơn hay hai lực bằng nhau?", en: "Predict: does the heavier mass pull harder, or are the two forces equal?" },
+                { vi: "Quan sát hai mũi tên lực: luôn cùng độ lớn, ngược chiều, đặt vào hai vật khác nhau – kể cả khi đổi khối lượng hoặc khoảng cách.", en: "Watch the two force arrows: always the same size, opposite directions, on two different objects – even when you change the masses or the distance." },
+                { vi: "Kết luận: lực hấp dẫn giữa hai vật là một cặp lực – phản lực (F⃗_BA = −F⃗_AB).", en: "Conclude: the gravitational forces between two objects are an action–reaction pair (F⃗_BA = −F⃗_AB)." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Định luật 3 Newton trên Trạm Vũ trụ Quốc tế (NASA)", en: "STEMonstrations: Newton's third law of motion (NASA)" },
+              yt: "dCF--YOjiOw",
+              nguon: "YouTube – kênh NASA Johnson, miễn phí", dai: "~4 phút",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “STEMonstrations: Newton's Third Law of Motion”, tác giả NASA Johnson",
+              ds: [
+                { vi: "Trước khi xem: hai phi hành gia lơ lửng đẩy tay vào nhau. Ai bị đẩy đi? Ai đi nhanh hơn?", en: "Before watching: two floating astronauts push on each other. Who moves? Who moves faster?" },
+                { vi: "Quan sát: cả hai cùng chuyển động ra xa nhau, theo hai chiều ngược nhau.", en: "Observe: both astronauts move apart, in opposite directions." },
+                { vi: "Kết luận: hai lực bằng nhau; người có khối lượng nhỏ hơn có gia tốc lớn hơn (a = F/m) – giống ví dụ ván trượt ở slide 10.", en: "Conclude: the two forces are equal; the person with the smaller mass gets the bigger acceleration (a = F/m) – like the skateboard example on slide 10." }
+              ],
+              ghi: { vi: "Video tiếng Anh, có phụ đề; có thể bật tốc độ 0,75.", en: "The video is in English with captions; you can play it at 0.75 speed." }
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's check Newton's third law with a simulation and a real video.", "Chúng ta kiểm chứng định luật 3 Newton bằng một mô phỏng và một video thật."],
+        ["In the simulation, the two masses are different. Look at the two force arrows.", "Trong mô phỏng, hai vật có khối lượng khác nhau. Hãy nhìn hai mũi tên lực."],
+        ["The arrows always have the same length. The forces are equal and opposite.", "Hai mũi tên luôn dài bằng nhau. Hai lực bằng nhau và ngược chiều."],
+        ["In space, two astronauts push on each other. Both of them move apart.", "Trong không gian, hai phi hành gia đẩy nhau. Cả hai cùng chuyển động ra xa nhau."]
+      ],
+      hoiGV: [
+        ["One mass is four times the other. Which force is bigger?", "Vật này nặng gấp 4 lần vật kia. Lực nào lớn hơn?", "Neither – the two forces are equal (hai lực bằng nhau)."],
+        ["Which astronaut moves faster after the push?", "Sau khi đẩy, phi hành gia nào chuyển động nhanh hơn?", "The lighter one, because a = F/m and the forces are equal (người nhẹ hơn)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch carefully. I will play it again.", "Quan sát kĩ. Thầy/cô sẽ chiếu lại."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["astronaut", "/ˈæstrənɔːt/", "phi hành gia"], ["float", "/fləʊt/", "lơ lửng"]],
+      meo: "Slide thêm để kiểm chứng định luật 3 (Phụ lục I: năng lực số 1.2.NC1b – đánh giá video, mô phỏng số về tương tác). Cần mạng: bấm “↗ Mở tab mới” hoặc mở ngay trên slide (mô phỏng PhET) và “▶ Mở ngay trên slide” (video). Bài 1 tiết nên chỉ chọn một: chiếu đoạn hai phi hành gia đẩy nhau (khoảng 1 phút) hoặc chạy mô phỏng 2 phút; phần còn lại giao về nhà. Không có mạng: cho hai học sinh móc hai lực kế vào nhau rồi kéo – hai lực kế luôn chỉ cùng số.",
+      them: true
+    },
+
+    /* ===== 12. Năng lực số và AI ===== */
     {
       phut: 3,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
@@ -363,7 +515,7 @@ window.BAI_GIANG = {
       meo: "Theo năng lực số (1.2.NC1b, 2.4.NC1a, 3.1.NC1a), mục tiêu AI và khung 3439 NLc, NLb của Phụ lục I/III. Bài 1 tiết nên trên lớp chỉ giới thiệu (3 phút) và làm câu đánh giá AI; phân tích video và Padlet giao về nhà. Không có mạng: giáo viên chiếu video tải sẵn, học sinh vẽ sơ đồ lực trên giấy. Câu trả lời “AI” trong câu hỏi là ví dụ do giáo viên soạn."
     },
 
-    /* ===== 12. Vận dụng ===== */
+    /* ===== 13. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
@@ -426,7 +578,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm – theo phần ôn tập chủ đề “Ba định luật Niu-tơn” trong PowerPoint của thầy (BT1, BT2 có lời giải; “Câu 6” – PowerPoint ghi phương án D “Nếu có lực tác dụng lên vật thì vận tốc của vật bị thay đổi”; ở đây sửa thành “hợp lực khác 0” cho chặt chẽ vì vật chịu các lực cân bằng thì vận tốc không đổi). Đã tính lại: 500 m/s², 10 m/s; −0,4 m/s², −400 N."
     },
 
-    /* ===== 14. Hộp quà bí mật ===== */
+    /* ===== 15. Hộp quà bí mật ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -464,7 +616,7 @@ window.BAI_GIANG = {
       meo: "Hộp cuối là “Câu 7” trong phần ôn tập PowerPoint của thầy. Đã tính lại: 60/60 = 1; 60/30 = 2. Nếu còn ít thời gian, chỉ chơi 4 hộp."
     },
 
-    /* ===== 15. Củng cố: ghép thẻ ===== */
+    /* ===== 16. Củng cố: ghép thẻ ===== */
     {
       phut: 2,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -520,7 +672,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, có thể bỏ qua nếu hết giờ."
     },
 
-    /* ===== 17. Hệ thống hoá ba định luật ===== */
+    /* ===== 18. Hệ thống hoá ba định luật ===== */
     {
       phut: 2,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -546,7 +698,7 @@ window.BAI_GIANG = {
       meo: "Bài 16 là bài cuối của nhóm ba định luật Newton (PowerPoint của thầy có phần ôn tập chủ đề “Ba định luật Niu-tơn”). Bảng là khung cho sơ đồ tư duy về nhà theo phẩm chất “chăm chỉ” của Phụ lục I."
     },
 
-    /* ===== 18. Tổng kết ===== */
+    /* ===== 19. Tổng kết ===== */
     {
       phut: 1,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -561,7 +713,7 @@ window.BAI_GIANG = {
         { ds: [
           { vi: "Vẽ sơ đồ tư duy “Ba định luật Newton” (phát biểu, công thức, ví dụ, ứng dụng).", en: "Draw a mind map “Newton's three laws” (statements, formulas, examples, uses)." },
           { vi: "Đăng lên Padlet của nhóm: giải thích súng giật hoặc cơ chế đi bộ, kèm sơ đồ lực vẽ bằng công cụ số.", en: "Post on your group's Padlet: explain gun recoil or walking, with a force diagram drawn with a digital tool." },
-          { vi: "Làm các bài ôn tập ở slide 13 nếu chưa làm; đọc trước Bài 17. Trọng lực và lực căng.", en: "Do the review problems on slide 13 if not done; read Lesson 17. Weight and tension." }
+          { vi: "Làm các bài ôn tập ở slide 14 nếu chưa làm; đọc trước Bài 17. Trọng lực và lực căng.", en: "Do the review problems on slide 14 if not done; read Lesson 17. Weight and tension." }
         ] }
       ],
       giang: [
