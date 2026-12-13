@@ -14,7 +14,7 @@
   document.getElementById("in").addEventListener("click", function () { window.print(); });
   document.getElementById("chi-anh").addEventListener("change", function (e) { document.body.classList.toggle("chi-anh", e.target.checked); });
   var sc = document.createElement("script");
-  sc.src = ma + ".js?t=" + new Date().toISOString().slice(0, 10);
+  sc.src = ma + ".js?v=4&t=" + new Date().toISOString().slice(0, 10);
   sc.onload = function () { if (window.BAI_GIANG) dung(window.BAI_GIANG); else main.textContent = "Không đọc được bài giảng."; };
   sc.onerror = function () { main.textContent = "Không tải được bài " + ma + "."; };
   document.head.appendChild(sc);
