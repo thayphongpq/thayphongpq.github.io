@@ -19,10 +19,13 @@
    - Ô chữ khởi động: PowerPoint là ô chữ tiếng Việt 6 câu ôn Bài 4; ở đây chuyển sang tiếng Anh, thêm 2 hàng
      (DISTANCE, SYSTEM) để đủ 8 chữ của từ khoá VELOCITY.
    - Kí hiệu v_tb (tốc độ trung bình), v_t (vận tốc tức thời) theo cách viết thông dụng; nếu SGK in khác, sửa theo SGK.
-   Rà soát 13/12/2026: thay số liệu minh hoạ ở slide 5, 7 bằng số liệu Bảng 5.1, 5.2 SGK (tính lại mọi phép tính);
+   Rà soát 13/12/2026: thay số liệu minh hoạ ở slide 6, 8 bằng số liệu Bảng 5.1, 5.2 SGK (tính lại mọi phép tính);
    thay 2 hình dùng chung bằng bản sao song ngữ đã sửa (tốc kế: số 0/120 bị khuất, kim đè số 60, chú thích tràn khung;
    cộng vận tốc: nhãn đè mũi tên, trường hợp vuông góc vẽ theo quy tắc hình bình hành); bỏ kí tự ∝, ⊥ không hiển thị
-   trong 2 hình; "size" → "magnitude"; thêm đáp án mẫu cho câu hỏi hộp quà; làm rõ câu hỏi trung bình cộng ở slide 23. */
+   trong 2 hình; "size" → "magnitude"; thêm đáp án mẫu cho câu hỏi hộp quà; làm rõ câu hỏi trung bình cộng ở slide 24.
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
+     Chỉnh phút: Tiết 1 – slide 2 (2→1), 3 (2→1), 5 ô chữ (5→3); Tiết 2 đang 66 phút → 45 phút: slide 20 (Bài 2 máy bay), 24 (con kiến – người bơi),
+     25 (xe A–B–C), 27 (vận dụng) chuyển thành phần thêm (them: true), slide 26 hộp quà (6→4). */
 window.BAI_GIANG = {
   ma: "vl10-bai05",
   tomTat: "../#/bai/bai-5-toc-do-va-van-toc",
@@ -42,86 +45,236 @@ window.BAI_GIANG = {
         { vi: "Ôn Bài 4 (độ dịch chuyển, quãng đường đi được); mỗi nhóm một điện thoại có bảng tính (Excel/Google Trang tính).", en: "Review Lesson 4 (displacement, distance travelled); one phone with a spreadsheet app per group." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 2) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương Động học – Động lực học (Project 1: Master of Motion – The Physics of Road Safety). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project (Project 1: Master of Motion – The Physics of Road Safety). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 2, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "average speed", am: "/ˈævərɪdʒ spiːd/", nghia: "tốc độ trung bình", cau: "A car travels 180 km in 3 hours, so its average speed is 60 km/h." },
+        { tu: "instantaneous speed", am: "/ˌɪnstənˈteɪniəs spiːd/", nghia: "tốc độ tức thời", cau: "Traffic police use a radar gun to check a vehicle's instantaneous speed." },
+        { tu: "velocity", am: "/vəˈlɒsəti/", nghia: "vận tốc", cau: "An aircraft can have a speed of 200 m/s and a velocity of 200 m/s due north." },
+        { tu: "average velocity", am: "/ˈævərɪdʒ vəˈlɒsəti/", nghia: "vận tốc trung bình", cau: "An object completing one full circuit of a circular track has zero average velocity because its displacement is zero." },
+        { tu: "instantaneous velocity", am: "/ˌɪnstənˈteɪniəs vəˈlɒsəti/", nghia: "vận tốc tức thời", cau: "At a particular instant, a car is travelling east at 20 m/s, so its instantaneous velocity is 20 m/s east." },
+        { tu: "vector addition", am: "/ˈvektər əˈdɪʃn/", nghia: "phép cộng vectơ", cau: "Vector addition is used to combine two velocities that act in different directions into a single resultant velocity." },
+        { tu: "vector addition of velocities", am: "/ˈvektər əˈdɪʃn əv vəˈlɒsətiz/", nghia: "tổng hợp vận tốc", cau: "When a boat moves across a flowing river, vector addition of velocities is used to determine its velocity relative to the riverbank." },
+        { tu: "relative to", am: "/ˈrelətɪv tə/", nghia: "tương đối so với / so với", cau: "A passenger's velocity relative to the train is different from their velocity relative to the ground." },
+        { tu: "speedometer", am: "/spiːˈdɒmɪtə(r)/", nghia: "đồng hồ tốc độ (tốc kế)", cau: "A speedometer shows the instantaneous speed of a moving car." },
+        { tu: "same direction / opposite direction", am: "/seɪm dəˈrekʃn/ · /ˈɒpəzɪt dəˈrekʃn/", nghia: "cùng chiều / ngược chiều", cau: "Two velocities in the same direction can be added directly, whereas velocities in opposite directions are combined by subtraction." },
+        { tu: "convert … from (unit) to (unit)", am: "/kənˈvɜːt frəm … tə …/", nghia: "đổi … từ (đơn vị) sang (đơn vị)", cau: "Convert the speed from kilometres per hour to metres per second before using the formula." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Định nghĩa đại lượng", en: "Defining a quantity" }, mau: ["Average speed is the total distance travelled divided by the total time taken.", "Average velocity is the displacement divided by the time taken."] },
+          { chucNang: { vi: "Đổi đơn vị, tính toán, nêu kết quả", en: "Converting units, calculating and giving a result" }, mau: ["First, convert 72 kilometres per hour to metres per second: it is 20 metres per second.", "The average speed of the swimmer is about 1.8 metres per second."] },
+          { chucNang: { vi: "Mô tả chuyển động tương đối", en: "Describing relative motion" }, mau: ["The velocity of the passenger relative to the train is 2 metres per second.", "Relative to the ground, the passenger moves at 22 metres per second in the direction of the train."] },
+          { chucNang: { vi: "So sánh, đánh giá một nhận định", en: "Comparing and evaluating a claim" }, mau: ["Speed is a scalar, whereas velocity is a vector.", "The claim is not necessarily correct because the displacement is smaller than the distance."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi đánh vần từ trong ô chữ, đọc kết quả có đơn vị (“minus eighty kilometres per hour”), trình bày bài cộng vận tốc, đọc to công thức v⃗₁₃ = v⃗₁₂ + v⃗₂₃ trong trò chơi hộp quà và chỉ ra lỗi trong câu trả lời của AI.", en: "Ss produce English when they spell the crossword words, read results with units (“minus eighty kilometres per hour”), present velocity addition problems, read v⃗₁₃ = v⃗₁₂ + v⃗₂₃ aloud in the mystery-box game and point out the mistakes in the AI answer." }
+      },
+      c4: {
+        content: { vi: "Tốc độ trung bình v = s/t, tốc độ tức thời (tốc kế); vận tốc trung bình v⃗ = d⃗/t, vận tốc tức thời; tốc độ là đại lượng vô hướng, vận tốc là đại lượng vectơ; công thức cộng vận tốc v⃗₁₃ = v⃗₁₂ + v⃗₂₃ (cùng phương, vuông góc).", en: "Average speed v = s/t and instantaneous speed (speedometer); average velocity v⃗ = d⃗/t and instantaneous velocity; speed is a scalar, velocity is a vector; velocity addition v⃗₁₃ = v⃗₁₂ + v⃗₂₃ (along one line, at right angles)." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để định nghĩa, đổi đơn vị, nêu kết quả có đơn vị và hướng, mô tả vận tốc “so với” một vật mốc.", en: "Use the key words and the sentence frames in b) to define, convert units, give results with units and directions, and describe a velocity “relative to” a reference object." },
+        cognition: { vi: "Phân biệt tốc độ – vận tốc; chọn vật (1), (2), (3) và lập luận bằng giản đồ vectơ; xử lí số liệu đo bằng bảng tính; đánh giá một nhận định và một câu trả lời của AI.", en: "Tell speed from velocity; choose objects (1), (2), (3) and reason with vector diagrams; process measured data in a spreadsheet; evaluate a claim and an AI answer." },
+        culture: { vi: "An toàn giao thông: biển báo tốc độ, tốc kế, máy bắn tốc độ của cảnh sát giao thông; đò, phà qua sông ở Việt Nam; dùng AI có kiểm chứng.", en: "Road safety: speed limit signs, speedometers and police radar guns; boats and ferries crossing rivers in Viet Nam; using AI with checking." }
+      },
+      phieu: {
+        tomTat: [
+          "Average speed (v = s/t) is a scalar quantity equal to the total distance travelled divided by the total time taken. Instantaneous speed is the speed of an object at a particular instant. 1 m/s = 3.6 km/h.",
+          "Average velocity (v⃗ = d⃗/t) is a vector quantity equal to the displacement of an object divided by the time taken. Instantaneous velocity is the velocity of an object at a particular instant.",
+          "Velocity addition formula: v⃗₁₃ = v⃗₁₂ + v⃗₂₃, where v⃗₁₂ is the velocity of object (1) relative to object (2), v⃗₂₃ is the velocity of object (2) relative to object (3), and v⃗₁₃ is the velocity of object (1) relative to object (3)."
+        ],
+        viDu: {
+          de: "A train travels at a constant velocity of 72 km/h relative to the ground. A passenger walks toward the front of the train at a velocity of 2.0 m/s relative to the train. Find the passenger's velocity relative to the ground.",
+          buoc: [
+            "Step 1 – Identify the known values: object (1) is the passenger, object (2) the train, object (3) the ground. Convert the train's velocity from km/h to m/s: v₂₃ = 72 km/h = 72 ÷ 3.6 = 20 m/s; v₁₂ = 2.0 m/s. Both velocities act in the same direction.",
+            "Step 2 – Write the formula: v⃗₁₃ = v⃗₁₂ + v⃗₂₃; in the same direction, v₁₃ = v₁₂ + v₂₃.",
+            "Step 3 – Substitute and conclude: v₁₃ = 2.0 + 20 = 22 m/s. The passenger's velocity relative to the ground is 22 m/s in the direction of the moving train."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "A student walks 1.2 km to school in 20 minutes. What is the student's average speed?", chon: ["0.06 m/s", "1.0 m/s", "3.6 m/s", "60 m/s"], dung: 1, dap: "B. Convert to SI units: s = 1200 m, t = 20 × 60 = 1200 s, so v = s/t = 1200/1200 = 1.0 m/s." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["average velocity", "vận tốc trung bình"], ["instantaneous speed", "tốc độ tức thời"], ["relative to", "so với"], ["speedometer", "đồng hồ tốc độ (tốc kế)"]], dap: "1 – vận tốc trung bình; 2 – tốc độ tức thời; 3 – so với; 4 – đồng hồ tốc độ (tốc kế)." },
+          { loai: "dien", de: "Fill in the blanks: To convert a speed from km/h to m/s, divide by ______. So 54 km/h = ______ m/s. Two velocities in the ______ direction can be added directly.", dap: "3.6; 54 ÷ 3.6 = 15 m/s; same." },
+          { loai: "dungSai", de: "An aircraft is flying due north with a velocity of 250 m/s relative to the air. A uniform wind is blowing from north to south (a headwind) at 50 m/s.", y: [
+            { en: "The resultant velocity of the aircraft relative to the ground is 200 m/s due north.", dung: true },
+            { en: "If the aircraft turns around and flies due south, its speed relative to the ground will be 300 m/s.", dung: true },
+            { en: "The wind velocity and the aircraft's initial velocity act in the same direction.", dung: false }
+          ], dap: "a True: opposite directions, so v = 250 − 50 = 200 m/s due north. b True: flying south, the wind is in the same direction: v = 250 + 50 = 300 m/s. c False: the wind blows south, the aircraft flies north – opposite directions." },
+          { loai: "tinh", de: "A motorboat moves at 6.0 m/s relative to the water. The river current flows east at 8.0 m/s. The boat is steered directly north, perpendicular to the current. Determine the boat's velocity relative to the riverbank.", dap: "(1) boat, (2) water, (3) bank: v₁₂ = 6.0 m/s north, v₂₃ = 8.0 m/s east, at right angles. v₁₃ = √(6.0² + 8.0²) = 10 m/s; tan θ = 8.0/6.0, θ ≈ 53° east of north." },
+          { loai: "tinh", de: "A swimmer swims from one end of a 50 m long pool to the other end in 25 s, then immediately turns around and swims back to the starting point in 30 s. (a) Calculate the swimmer's average speed for the whole journey. (b) State the average velocity for the whole journey. Explain your reasoning.", dap: "(a) s = 50 + 50 = 100 m, t = 25 + 30 = 55 s, v = 100/55 ≈ 1.8 m/s. (b) Zero: the swimmer finishes at the starting point, so the displacement is zero and v⃗ = d⃗/t = 0." },
+          { loai: "giaiThich", de: "On sports day, a 100 m sprint is run along a straight track and a 200 m race is run around a curved track. A student claims: “If the 200 m runner has a greater average speed than the 100 m sprinter, the 200 m runner must also have a greater average velocity.” Evaluate the claim using the ideas of distance and displacement. (Example data: 100 m in 12.5 s; 200 m in 24.0 s, with the finish line 120 m in a straight line from the start.)", dap: "The claim is not necessarily correct. Average speed uses the distance, average velocity uses the displacement. The sprinter runs straight without turning back, so displacement = distance: v = 100/12.5 = 8.0 m/s for both. On the curved track the displacement (120 m) is much smaller than the distance (200 m): average speed = 200/24.0 ≈ 8.3 m/s, but average velocity = 120/24.0 = 5.0 m/s, which is smaller than 8.0 m/s." },
+          { loai: "tinh", de: "A ferry must cross a river that is 200 m wide. The river flows at a constant velocity of 1.5 m/s. The ferry travels at 4.0 m/s relative to the water. The operator wants the ferry to land directly opposite the starting point. (a) Explain why steering the ferry directly across the river will cause it to miss the target. (b) Calculate the angle to the bank at which the ferry must be steered. (c) How long does the crossing take?", dap: "(a) The current carries the ferry downstream: its velocity relative to the bank is v⃗₁₃ = v⃗₁₂ + v⃗₂₃, which is not perpendicular to the bank, so it lands downstream. (b) The upstream component must cancel the current: 4.0 cos θ = 1.5, cos θ = 0.375, θ ≈ 68° to the bank, pointing upstream. (c) Speed across the river: √(4.0² − 1.5²) ≈ 3.7 m/s, so t = 200/3.7 ≈ 54 s." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 2, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã chỉnh câu 4 của tài liệu (người chạy 200 m về đích trong thời gian ngắn hơn người chạy 100 m là không sát thực tế) thành so sánh tốc độ trung bình, có số liệu minh hoạ; dùng “the swimmer” thay đại từ; thêm câu trắc nghiệm, nối cột, điền khuyết và ý (c) thời gian qua sông. Đã kiểm tra lại mọi đáp số."
+      },
+      docCongThuc: [
+        ["v = s/t", "v equals s over t", "Average speed equals the distance travelled divided by the time taken."],
+        ["v⃗ = d⃗/t", "vector v equals vector d over t", "Average velocity equals the displacement divided by the time taken."],
+        ["v⃗₁₃ = v⃗₁₂ + v⃗₂₃", "vector v one three equals vector v one two plus vector v two three", "The velocity of object 1 relative to object 3 equals the velocity of 1 relative to 2 plus the velocity of 2 relative to 3."],
+        ["v₁₃ = √(v₁₂² + v₂₃²)", "v one three equals the square root of v one two squared plus v two three squared", "The magnitude of the resultant of two perpendicular velocities."],
+        ["1 m/s = 3.6 km/h", "one metre per second equals three point six kilometres per hour", "Divide by 3.6 to convert km/h to m/s; multiply by 3.6 to convert m/s to km/h."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Tính đúng tốc độ trung bình, vận tốc trung bình; đổi km/h – m/s đúng.", en: "Calculates average speed and average velocity correctly and converts between km/h and m/s correctly." },
+          { vi: "Phân biệt tốc độ (vô hướng) và vận tốc (vectơ); biết vận tốc trung bình bằng 0 khi vật về chỗ cũ.", en: "Tells speed (a scalar) from velocity (a vector); knows that the average velocity is zero when an object returns to its start." },
+          { vi: "Vận dụng v⃗₁₃ = v⃗₁₂ + v⃗₂₃ cho hai vận tốc cùng phương và vuông góc, gọi đúng vật (1), (2), (3).", en: "Uses v⃗₁₃ = v⃗₁₂ + v⃗₂₃ for two velocities along one line and at right angles, naming objects (1), (2), (3) correctly." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: average speed, velocity, relative to, speedometer, convert.", en: "Uses the key words correctly: average speed, velocity, relative to, speedometer, convert." },
+          { vi: "Đọc đúng đơn vị và công thức (“metres per second”, “v one three equals …”).", en: "Reads units and formulas correctly (“metres per second”, “v one three equals …”)." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Đổi 90 km/h ra m/s và đọc kết quả bằng tiếng Anh.", en: "Convert 90 km/h to m/s and say the result in English." },
+          { vi: "Chạy đúng một vòng sân 400 m hết 80 s: tính tốc độ trung bình và vận tốc trung bình.", en: "You run exactly one 400 m lap in 80 s: find your average speed and your average velocity." },
+          { vi: "Viết nghĩa tiếng Việt của 3 từ: velocity, relative to, instantaneous speed.", en: "Write the Vietnamese meaning of 3 words: velocity, relative to, instantaneous speed." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Ôn lại độ dịch chuyển, quãng đường (Bài 4); tạo hứng thú; làm quen với các từ speed, velocity.", en: "Review displacement and distance; get interested; meet the words speed and velocity." },
-        noiDung: { vi: "Giới thiệu mục tiêu, năng lực số và AI; trò chơi ô chữ 8 hàng, từ khoá VELOCITY.", en: "Objectives, digital skills and AI; an 8-row crossword with the keyword VELOCITY." },
+        noiDung: { vi: "Giới thiệu mục tiêu, năng lực số và AI; bảng từ vựng (slide 4); trò chơi ô chữ 8 hàng, từ khoá VELOCITY.", en: "Objectives, digital skills and AI; the vocabulary list; an 8-row crossword with the keyword VELOCITY." },
         sanPham: { vi: "Các từ khoá ô chữ, từ khoá VELOCITY; học sinh đoán được speed hay velocity là đại lượng vectơ.", en: "The crossword answers and the keyword VELOCITY; a guess about which word is a vector." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu bài và mục tiêu (slide 1–3); chia lớp 4 đội, phổ biến luật ô chữ: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
-          thucHien: "Các đội chọn hàng, nghe gợi ý tiếng Anh (máy đọc), thảo luận 15 giây và giơ tay trả lời; đánh vần từ bằng tiếng Anh.",
-          baoCao: "Đội trả lời đúng đánh vần từ; GV mở hàng, cộng điểm; đội đoán được từ khoá VELOCITY được thưởng điểm.",
-          ketLuan: "GV chốt: từ khoá VELOCITY (vận tốc); nêu câu hỏi “speed và velocity khác nhau thế nào?” để vào bài."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu bài và mục tiêu (slide 1–3); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4); chia lớp 4 đội, phổ biến luật ô chữ (slide 5): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+            en: "T greets the class and introduces the lesson and the objectives (slides 1–3); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4); T divides the class into 4 teams and explains the crossword rules (slide 5): an answer in English scores 2 points, in Vietnamese 1 point.",
+            noi: [["Good morning, class. Today we learn Lesson 5: speed and velocity.", "Chào cả lớp. Hôm nay chúng ta học Bài 5: Tốc độ và vận tốc."], ["First, here is the vocabulary list. Take two minutes to read the third column.", "Trước tiên, đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Let's play a crossword. Answer in English to get two points.", "Chúng ta chơi ô chữ. Trả lời bằng tiếng Anh được hai điểm."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; các đội chọn hàng, nghe gợi ý tiếng Anh (máy đọc), thảo luận 15 giây và giơ tay trả lời; đánh vần từ bằng tiếng Anh. Ô chữ còn 3 phút: mở khoảng 4 hàng rồi cho đoán từ khoá.",
+            en: "Ss read the vocabulary list and repeat the words after T; the teams choose a row, listen to the English clue (read by the computer), discuss for 15 seconds and raise their hands; they spell the word in English. The crossword now takes 3 minutes: open about 4 rows, then let Ss guess the keyword.",
+            noi: [["Listen and repeat: velocity, instantaneous velocity, speedometer.", "Nghe và nhắc lại: velocity, instantaneous velocity, speedometer."], ["Which row do you choose? Can you spell the word?", "Đội em chọn hàng nào? Em đánh vần từ đó được không?"]] },
+          baoCao: { vi: "Đội trả lời đúng đánh vần từ; GV mở hàng, cộng điểm; đội đoán được từ khoá VELOCITY được thưởng điểm.",
+            en: "The team with the right answer spells the word; T opens the row and gives points; the team that guesses the keyword VELOCITY gets bonus points.",
+            noi: [["What is the keyword?", "Từ khoá là gì?"]] },
+          ketLuan: { vi: "GV chốt: từ khoá VELOCITY (vận tốc); nêu câu hỏi “speed và velocity khác nhau thế nào?” để vào bài.",
+            en: "T concludes: the keyword is VELOCITY; T asks “How are speed and velocity different?” to lead into the lesson.",
+            noi: [["In physics, speed and velocity are different. Let's find out why.", "Trong vật lí, tốc độ và vận tốc khác nhau. Cùng tìm hiểu vì sao."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Tốc độ (tốc độ trung bình, tốc độ tức thời)", en: "Speed: average speed and instantaneous speed" }, slide: [5, 9], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Tốc độ (tốc độ trung bình, tốc độ tức thời)", en: "Speed: average speed and instantaneous speed" }, slide: [6, 10], tiet: 1,
         mucTieu: { vi: "Nêu được hai cách so sánh độ nhanh chậm; định nghĩa, công thức, đơn vị tốc độ trung bình; khái niệm tốc độ tức thời.", en: "Give two ways to compare how fast objects move; define average speed (formula, unit) and instantaneous speed." },
         noiDung: { vi: "Hoạt động Bảng 5.1; công thức v_tb = s/t = Δs/Δt; đổi km/h – m/s; tốc kế; Phiếu học tập 1 và 2.", en: "Table 5.1 activity; v_tb = s/t = Δs/Δt; converting km/h and m/s; the speedometer; Worksheets 1 and 2." },
         sanPham: { vi: "Bảng tính hai cột cách 1, cách 2; công thức trong vở; lời giải Phiếu học tập 1, 2 (30 km/h; 45 km/h; 0).", en: "The completed table; the formula in notebooks; answers to Worksheets 1 and 2 (30 km/h; 45 km/h; 0)." },
         toChuc: {
-          chuyenGiao: "GV nêu câu hỏi “Làm sao biết ai nhanh hơn?”, giao học sinh làm theo cặp hoạt động Bảng 5.1 (slide 5), sau đó Phiếu học tập 1 theo nhóm 4 (slide 7) và Phiếu học tập 2 cá nhân (slide 9).",
-          thucHien: "Học sinh dùng máy tính cầm tay điền bảng, đổi đơn vị; GV đi quanh lớp hỗ trợ bằng các câu lệnh tiếng Anh ngắn.",
-          baoCao: "Đại diện cặp/nhóm trình bày kết quả; học sinh khác nhận xét; một học sinh lên bảng giải Phiếu 2.",
-          ketLuan: "GV chốt định nghĩa và công thức tốc độ trung bình, 1 m/s = 3,6 km/h; tốc kế chỉ tốc độ tức thời; học sinh chép phần Ghi nhớ."
+          chuyenGiao: { vi: "GV nêu câu hỏi “Làm sao biết ai nhanh hơn?”, giao học sinh làm theo cặp hoạt động Bảng 5.1 (slide 6), sau đó Phiếu học tập 1 theo nhóm 4 (slide 8) và Phiếu học tập 2 cá nhân (slide 10).",
+            en: "T asks “How do we know who is faster?” and asks Ss to work in pairs on the Table 5.1 activity (slide 6), then on Worksheet 1 in groups of four (slide 8) and Worksheet 2 individually (slide 10).",
+            noi: [["How do we know who is faster?", "Làm sao biết ai nhanh hơn?"], ["Work in pairs and complete the table.", "Làm theo cặp và hoàn thành bảng."]] },
+          thucHien: { vi: "Học sinh dùng máy tính cầm tay điền bảng, đổi đơn vị; GV đi quanh lớp hỗ trợ bằng các câu lệnh tiếng Anh ngắn.",
+            en: "Ss use their calculators to complete the table and convert units; T walks around and helps with short English instructions.",
+            noi: [["Convert the speed from kilometres per hour to metres per second.", "Đổi tốc độ từ ki-lô-mét trên giờ sang mét trên giây."]] },
+          baoCao: { vi: "Đại diện cặp/nhóm trình bày kết quả; học sinh khác nhận xét; một học sinh lên bảng giải Phiếu 2.",
+            en: "A representative of each pair or group presents the results; other Ss comment; one student solves Worksheet 2 on the board.",
+            noi: [["Who would like to present your answer?", "Em nào muốn trình bày kết quả?"], ["Do you agree with your friend?", "Em có đồng ý với bạn không?"]] },
+          ketLuan: { vi: "GV chốt định nghĩa và công thức tốc độ trung bình, 1 m/s = 3,6 km/h; tốc kế chỉ tốc độ tức thời; học sinh chép phần Ghi nhớ.",
+            en: "T finalises the definition and the formula of average speed, 1 m/s = 3.6 km/h; a speedometer shows the instantaneous speed; Ss copy the summary box.",
+            noi: [["Average speed equals the distance travelled divided by the time taken.", "Tốc độ trung bình bằng quãng đường đi được chia cho thời gian."], ["A speedometer shows the instantaneous speed.", "Tốc kế chỉ tốc độ tức thời."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II.1–2: Vận tốc trung bình, vận tốc tức thời; phân biệt tốc độ và vận tốc", en: "Average velocity, instantaneous velocity; speed or velocity?" }, slide: [10, 13], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức II.1–2: Vận tốc trung bình, vận tốc tức thời; phân biệt tốc độ và vận tốc", en: "Average velocity, instantaneous velocity; speed or velocity?" }, slide: [11, 14], tiet: 1,
         mucTieu: { vi: "Thấy được cần hướng chuyển động để xác định vị trí; định nghĩa vận tốc trung bình, tức thời; phân biệt tốc độ (vô hướng) và vận tốc (vectơ).", en: "See why we need direction; define average and instantaneous velocity; tell speed (scalar) from velocity (vector)." },
         noiDung: { vi: "Bài toán ngã tư (Hình 5.1); v⃗ = d⃗/t, v = Δd/Δt trên trục Ox; biểu diễn vectơ vận tốc; bảng so sánh tốc độ – vận tốc.", en: "The crossroads problem (Figure 5.1); v⃗ = d⃗/t and v = Δd/Δt on Ox; drawing a velocity vector; the speed–velocity table." },
         sanPham: { vi: "Câu trả lời “đến điểm E”; vectơ vận tốc vẽ theo tỉ xích; câu hỏi nhanh −80 km/h; câu dùng đúng từ velocity.", en: "The answer “point E”; a velocity vector drawn to scale; the quick question answer −80 km/h; correct use of velocity." },
         toChuc: {
-          chuyenGiao: "GV chiếu bài toán ngã tư (slide 10), hỏi “Sau 3 phút xe ở đâu?”; giao học sinh vẽ vectơ vận tốc (slide 11) và hoàn thành bảng so sánh (slide 13).",
-          thucHien: "Học sinh thảo luận cặp 30 giây, tính s = 1,5 km, tìm vị trí khi biết hướng Bắc; vẽ vectơ vào vở; trả lời câu hỏi nhanh trên slide.",
-          baoCao: "Học sinh trả lời bằng tiếng Anh ngắn (“At point E”, “minus eighty kilometres per hour”); lớp bấm chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt: vận tốc là đại lượng vectơ (độ lớn và hướng), tốc độ là đại lượng vô hướng; độ lớn bằng nhau khi vật chuyển động thẳng, không đổi chiều. Giao đọc trước mục II.3."
+          chuyenGiao: { vi: "GV chiếu bài toán ngã tư (slide 11), hỏi “Sau 3 phút xe ở đâu?”; giao học sinh vẽ vectơ vận tốc (slide 12) và hoàn thành bảng so sánh (slide 14).",
+            en: "T shows the crossroads problem (slide 11) and asks “Where is the motorbike after 3 minutes?”; T asks Ss to draw a velocity vector (slide 12) and complete the comparison table (slide 14).",
+            noi: [["Where is the motorbike after three minutes?", "Sau ba phút xe ở đâu?"], ["Draw the velocity vector to scale.", "Vẽ vectơ vận tốc theo tỉ xích."]] },
+          thucHien: { vi: "Học sinh thảo luận cặp 30 giây, tính s = 1,5 km, tìm vị trí khi biết hướng Bắc; vẽ vectơ vào vở; trả lời câu hỏi nhanh trên slide.",
+            en: "Ss discuss in pairs for 30 seconds, calculate s = 1.5 km and find the position when the direction is north; they draw the vector in their notebooks and answer the quick question on the slide.",
+            noi: [["Discuss with your partner for thirty seconds.", "Thảo luận với bạn trong ba mươi giây."]] },
+          baoCao: { vi: "Học sinh trả lời bằng tiếng Anh ngắn (“At point E”, “minus eighty kilometres per hour”); lớp bấm chọn đáp án câu hỏi nhanh.",
+            en: "Ss answer in short English phrases (“At point E”, “minus eighty kilometres per hour”); the class chooses the answer to the quick question.",
+            noi: [["Say the answer with the unit, please.", "Em nói đáp án kèm đơn vị nhé."]] },
+          ketLuan: { vi: "GV chốt: vận tốc là đại lượng vectơ (độ lớn và hướng), tốc độ là đại lượng vô hướng; độ lớn bằng nhau khi vật chuyển động thẳng, không đổi chiều. Giao đọc trước mục II.3.",
+            en: "T concludes: velocity is a vector quantity (magnitude and direction), speed is a scalar quantity; their magnitudes are equal when an object moves in a straight line without changing direction. Ss read Part II.3 before the next period.",
+            noi: [["Speed is a scalar. Velocity is a vector: it has a magnitude and a direction.", "Tốc độ là đại lượng vô hướng. Vận tốc là đại lượng vectơ: có độ lớn và hướng."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II (tiếp): ví dụ lộ trình ABC, vận tốc từ đồ thị d–t, tổng hợp vận tốc và thí nghiệm kiểm chứng", en: "Worked example, velocity from a d–t graph, adding velocities, experiment corner" }, slide: [14, 20], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II (tiếp): ví dụ lộ trình ABC, vận tốc từ đồ thị d–t, tổng hợp vận tốc và thí nghiệm kiểm chứng", en: "Worked example, velocity from a d–t graph, adding velocities, experiment corner" }, slide: [15, 21], tiet: 2,
         mucTieu: { vi: "Tính tốc độ trung bình và vận tốc trung bình trên đường gấp khúc; tính vận tốc từ độ dốc đồ thị d–t; vận dụng công thức cộng vận tốc cho hai vận tốc cùng phương và vuông góc.", en: "Find average speed and velocity on a bent path; find velocity from the slope of a d–t graph; add two velocities along one line and at right angles." },
-        noiDung: { vi: "Ví dụ Hình 5.2; đồ thị d–t; công thức v⃗₁₃ = v⃗₁₂ + v⃗₂₃; bài tàu – ca nô, máy bay gặp gió; mô phỏng thuyền qua sông và video bóng bắn từ xe tải.", en: "Figure 5.2 example; the d–t graph; v⃗₁₃ = v⃗₁₂ + v⃗₂₃; train, boat and plane problems; boat simulation and truck video." },
+        noiDung: { vi: "Ví dụ Hình 5.2; đồ thị d–t; công thức v⃗₁₃ = v⃗₁₂ + v⃗₂₃; bài tàu – ca nô, phương pháp giải và Bài 1; (phần thêm) máy bay gặp gió, mô phỏng thuyền qua sông và video bóng bắn từ xe tải.", en: "Figure 5.2 example; the d–t graph; v⃗₁₃ = v⃗₁₂ + v⃗₂₃; train and boat problems, the method and Problem 1; (extra) the plane problem, the boat simulation and the truck video." },
         sanPham: { vi: "Lời giải 1,17 m/s và 0,83 m/s; vận tốc 2,5 m/s từ đồ thị; lời giải các bài cộng vận tốc; dự đoán 5 m/s được mô phỏng xác nhận.", en: "Answers 1.17 m/s and 0.83 m/s; 2.5 m/s from the graph; answers to the addition problems; the 5 m/s prediction checked by the simulation." },
         toChuc: {
-          chuyenGiao: "GV giao học sinh tự giải ví dụ lộ trình ABC (slide 14), đọc độ dốc đồ thị (slide 15); giới thiệu công thức cộng vận tốc (slide 16) và giao bài theo nhóm (slide 17–19); slide 20: yêu cầu dự đoán trước khi chạy mô phỏng và xem video.",
-          thucHien: "Học sinh giải cá nhân rồi so với bạn; nhóm vẽ giản đồ vectơ; ghi dự đoán; quan sát mô phỏng (thay đổi hướng thuyền) và video.",
-          baoCao: "Đại diện nhóm trình bày lời giải trên bảng; cả lớp so sánh dự đoán với kết quả mô phỏng và video.",
-          ketLuan: "GV chốt các bước giải bài toán cộng vận tốc: chọn vật (1), (2), (3) – viết công thức vectơ – xét cùng phương / vuông góc; nhấn mạnh tốc độ trung bình ≥ độ lớn vận tốc trung bình."
+          chuyenGiao: { vi: "GV giao học sinh tự giải ví dụ lộ trình ABC (slide 15), đọc độ dốc đồ thị (slide 16); giới thiệu công thức cộng vận tốc (slide 17) và giao bài theo nhóm (slide 18–19); Bài 2 máy bay gặp gió ngang (slide 20) và góc thí nghiệm (slide 21) là phần thêm: nếu còn giờ, yêu cầu dự đoán trước khi chạy mô phỏng và xem video.",
+            en: "T asks Ss to solve the ABC route example on their own (slide 15) and to read the slope of the graph (slide 16); T introduces the velocity addition formula (slide 17) and gives problems to groups (slides 18–19); Problem 2 with a crosswind (slide 20) and the experiment corner (slide 21) are extra: if there is time, Ss predict before T runs the simulation and the video.",
+            noi: [["Name the objects first: one is the moving object, two is the moving frame, three is the ground.", "Gọi tên các vật trước: một là vật chuyển động, hai là hệ quy chiếu chuyển động, ba là mặt đất."], ["Work in groups and draw the vector diagram.", "Làm theo nhóm và vẽ giản đồ vectơ."]] },
+          thucHien: { vi: "Học sinh giải cá nhân rồi so với bạn; nhóm vẽ giản đồ vectơ; (phần thêm) ghi dự đoán, quan sát mô phỏng (thay đổi hướng thuyền) và video.",
+            en: "Ss solve the problems individually and compare with a partner; the groups draw vector diagrams; (extra) Ss write their predictions and watch the simulation (changing the direction of the boat) and the video.",
+            noi: [["Compare your answer with your partner.", "So sánh đáp án với bạn bên cạnh."]] },
+          baoCao: { vi: "Đại diện nhóm trình bày lời giải trên bảng; nếu dùng góc thí nghiệm, cả lớp so sánh dự đoán với kết quả mô phỏng và video.",
+            en: "Group representatives present their solutions on the board; if the experiment corner is used, the class compares the predictions with the simulation and the video.",
+            noi: [["The velocity of the passenger relative to the ground is … metres per second.", "Vận tốc của hành khách so với mặt đất là … mét trên giây."]] },
+          ketLuan: { vi: "GV chốt các bước giải bài toán cộng vận tốc: chọn vật (1), (2), (3) – viết công thức vectơ – xét cùng phương / vuông góc; nhấn mạnh tốc độ trung bình ≥ độ lớn vận tốc trung bình.",
+            en: "T sums up the steps for velocity addition problems: choose objects (1), (2), (3) – write the vector formula – consider the same line or right angles; T stresses that the average speed is greater than or equal to the magnitude of the average velocity.",
+            noi: [["Same direction: add. Opposite directions: subtract. At right angles: use the Pythagorean theorem.", "Cùng chiều: cộng. Ngược chiều: trừ. Vuông góc: dùng định lí Pythagore."]] }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: đo tốc độ đi bộ bằng video, bảng tính; đánh giá AI", en: "Digital skills and AI" }, slide: [21, 22], tiet: 2,
+      { ten: { vi: "Năng lực số và tích hợp AI: đo tốc độ đi bộ bằng video, bảng tính; đánh giá AI", en: "Digital skills and AI" }, slide: [22, 23], tiet: 2,
         mucTieu: { vi: "Tổ chức số liệu đo vào bảng tính, vẽ đồ thị d–t, tìm vận tốc (1.3.NC1b, 3.2.NC1a, 5.1.NC1b); đánh giá độ chính xác câu trả lời của AI, mô tả hệ thống đo tốc độ tự động (NLc, NLd).", en: "Put data in a spreadsheet, draw a d–t graph, find velocity; judge an AI answer; describe an automatic speed-measuring system." },
         noiDung: { vi: "Đo thời gian đi bộ qua các mốc 2 m; nhập bảng tính, vẽ đồ thị, đường xu hướng; so sánh với câu trả lời của trợ lí AI; sơ đồ cảm biến → thuật toán → hiển thị.", en: "Time a walk past 2 m marks; enter data, draw the graph and trend line; compare with an AI answer; sensor → algorithm → display." },
         sanPham: { vi: "Bảng tính và đồ thị d–t của nhóm; nhận xét đúng/sai về câu trả lời của AI; sơ đồ hệ thống đo tự động.", en: "Each group's spreadsheet and d–t graph; comments on the AI answer; a diagram of an automatic speed-measuring system." },
         toChuc: {
-          chuyenGiao: "GV hướng dẫn quy trình đo (slide 21) và nhiệm vụ đánh giá AI (slide 22); lớp không có mạng thì dùng số liệu mẫu trên slide.",
-          thucHien: "Nhóm đo, nhập số liệu, vẽ đồ thị trên điện thoại; hỏi AI cùng một câu và đối chiếu bằng công thức v = Δd/Δt.",
-          baoCao: "Nhóm chiếu hoặc giơ đồ thị, đọc vận tốc tìm được; chỉ ra chỗ AI đúng/sai.",
-          ketLuan: "GV nhận xét sai số, nhắc: luôn kiểm chứng kết quả của AI bằng kiến thức vật lí. Nếu thiếu giờ giao phần đo làm ở nhà theo nhóm."
+          chuyenGiao: { vi: "GV hướng dẫn quy trình đo (slide 22) và nhiệm vụ đánh giá AI (slide 23); lớp không có mạng thì dùng số liệu mẫu trên slide.",
+            en: "T explains the measuring procedure (slide 22) and the task of checking an AI answer (slide 23); classes without Internet use the sample data on the slide.",
+            noi: [["Walk past the marks and record the time at each mark.", "Đi qua các vạch và ghi thời gian tại mỗi vạch."], ["Read the AI answer. Is it correct? Check it with the formula.", "Đọc câu trả lời của AI. Có đúng không? Kiểm tra bằng công thức."]] },
+          thucHien: { vi: "Nhóm đo, nhập số liệu, vẽ đồ thị trên điện thoại; hỏi AI cùng một câu và đối chiếu bằng công thức v = Δd/Δt.",
+            en: "The groups measure, enter the data and draw a graph on a phone; they ask an AI the same question and check the answer with v = Δd/Δt.",
+            noi: [["Enter your data in the spreadsheet and draw the graph.", "Nhập số liệu vào bảng tính và vẽ đồ thị."]] },
+          baoCao: { vi: "Nhóm chiếu hoặc giơ đồ thị, đọc vận tốc tìm được; chỉ ra chỗ AI đúng/sai.",
+            en: "The groups show their graphs and read out the velocity they found; they point out where the AI is right or wrong.",
+            noi: [["What is your walking speed?", "Tốc độ đi bộ của nhóm em là bao nhiêu?"], ["Which part of the AI answer is wrong?", "Phần nào trong câu trả lời của AI bị sai?"]] },
+          ketLuan: { vi: "GV nhận xét sai số, nhắc: luôn kiểm chứng kết quả của AI bằng kiến thức vật lí. Nếu thiếu giờ giao phần đo làm ở nhà theo nhóm.",
+            en: "T comments on the errors and reminds Ss to always check AI results with physics. If time is short, the measurement is done at home in groups.",
+            noi: [["Always check the answer of an AI with physics.", "Luôn kiểm chứng câu trả lời của AI bằng kiến thức vật lí."]] }
         } },
-      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [23, 25], tiet: 2,
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [24, 26], tiet: 2,
         mucTieu: { vi: "Vận dụng công thức tốc độ, vận tốc, cộng vận tốc vào bài tập; củng cố từ vựng tiếng Anh.", en: "Use the speed, velocity and addition formulas in problems; practise the English words." },
-        noiDung: { vi: "Bài con kiến – người bơi; bài xe A–B–C dưới mưa; trò chơi hộp quà bí mật.", en: "The ant and the swimmer; a car in the rain; the mystery-box game." },
+        noiDung: { vi: "Trò chơi hộp quà bí mật; bài con kiến – người bơi, bài xe A–B–C dưới mưa (phần thêm).", en: "The mystery-box game; the ant and the swimmer, a car in the rain (extra)." },
         sanPham: { vi: "Lời giải các bài tập; điểm của các đội trong trò chơi.", en: "Answers to the problems; team scores in the game." },
         toChuc: {
-          chuyenGiao: "GV giao bài slide 23–24 theo cặp; tổ chức trò chơi hộp quà (slide 25) theo 4 đội.",
-          thucHien: "Học sinh giải vào vở; các đội chọn hộp, trả lời câu hỏi trong thời gian quy định.",
-          baoCao: "Học sinh lên bảng trình bày; đội trả lời bằng tiếng Anh được điểm thưởng.",
-          ketLuan: "GV sửa lỗi thường gặp (quên đổi đơn vị, nhầm quãng đường với độ dịch chuyển). Bài xe A–B–C có thể giao về nhà."
+          chuyenGiao: { vi: "GV tổ chức trò chơi hộp quà (slide 26) theo 4 đội, 4 phút; bài con kiến – người bơi và bài xe A–B–C (slide 24–25) là phần thêm: làm theo cặp nếu còn giờ, nếu không thì giao về nhà.",
+            en: "T runs the mystery-box game (slide 26) with 4 teams for 4 minutes; the ant-and-swimmer problem and the car A–B–C problem (slides 24–25) are extra: pairs do them if there is time, otherwise they are homework.",
+            noi: [["Choose a box. You have twenty seconds to discuss.", "Chọn một hộp. Các em có hai mươi giây thảo luận."]] },
+          thucHien: { vi: "Các đội chọn hộp, trả lời câu hỏi trong thời gian quy định; (phần thêm) học sinh giải bài slide 24–25 vào vở.",
+            en: "The teams choose boxes and answer within the time limit; (extra) Ss solve the problems on slides 24–25 in their notebooks." },
+          baoCao: { vi: "Đội trả lời bằng tiếng Anh được điểm thưởng; học sinh lên bảng trình bày bài tập (nếu làm).",
+            en: "Teams answering in English get bonus points; Ss present the problems on the board (if done).",
+            noi: [["Can you read the formula aloud in English?", "Em đọc to công thức bằng tiếng Anh được không?"]] },
+          ketLuan: { vi: "GV sửa lỗi thường gặp (quên đổi đơn vị, nhầm quãng đường với độ dịch chuyển). Bài slide 24–25 giao về nhà nếu chưa làm.",
+            en: "T corrects common mistakes (forgetting to convert units, mixing up distance and displacement). The problems on slides 24–25 are homework if not done in class.",
+            noi: [["Don't forget to convert the units.", "Đừng quên đổi đơn vị."]] }
         } },
-      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [26, 26], tiet: 2,
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [27, 27], tiet: 2,
         mucTieu: { vi: "Liên hệ tốc độ, vận tốc với đời sống (biển báo, tốc kế, dự báo thời gian đi đường).", en: "Link speed and velocity to everyday life." },
-        noiDung: { vi: "Các tình huống thực tế trên slide 26 và câu hỏi nhanh.", en: "The real-life situations and quick question on slide 26." },
+        noiDung: { vi: "Các tình huống thực tế trên slide 27 và câu hỏi nhanh (phần thêm).", en: "The real-life situations and quick question on slide 27 (extra)." },
         sanPham: { vi: "Câu trả lời của học sinh cho các tình huống.", en: "Students' answers to the situations." },
         toChuc: {
-          chuyenGiao: "GV nêu các tình huống thực tế, yêu cầu học sinh trả lời bằng một câu tiếng Anh ngắn.",
-          thucHien: "Học sinh thảo luận cặp 1 phút.",
-          baoCao: "Một số học sinh trả lời; lớp chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt cách dùng đúng từ speed/velocity trong đời sống."
+          chuyenGiao: { vi: "Phần thêm: nếu còn giờ, GV nêu các tình huống thực tế (slide 27), yêu cầu học sinh trả lời bằng một câu tiếng Anh ngắn; nếu hết giờ, giao về nhà.",
+            en: "Extra part: if there is time, T presents the real-life situations (slide 27) and asks Ss to answer in one short English sentence; otherwise they are set as homework.",
+            noi: [["Answer in one short English sentence.", "Trả lời bằng một câu tiếng Anh ngắn."]] },
+          thucHien: { vi: "Học sinh thảo luận cặp 1 phút.",
+            en: "Ss discuss in pairs for 1 minute." },
+          baoCao: { vi: "Một số học sinh trả lời; lớp chọn đáp án câu hỏi nhanh.",
+            en: "Some Ss answer; the class chooses the answer to the quick question.",
+            noi: [["Is it speed or velocity?", "Đó là tốc độ hay vận tốc?"]] },
+          ketLuan: { vi: "GV chốt cách dùng đúng từ speed/velocity trong đời sống.",
+            en: "T sums up how to use the words speed and velocity correctly in everyday life.",
+            noi: [["A speed limit sign gives a speed, not a velocity.", "Biển báo tốc độ cho biết tốc độ, không phải vận tốc."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [27, 30], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [28, 31], tiet: 2,
         mucTieu: { vi: "Hệ thống kiến thức, từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.", en: "Sum up knowledge and vocabulary; quick check; give homework." },
         noiDung: { vi: "Trò chơi ghép thẻ Anh – Việt, đúng/sai; phần Ghi nhớ; nhiệm vụ về nhà.", en: "Match the cards, true or false; Remember box; homework." },
         sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà.", en: "Game results; homework written down." },
         toChuc: {
-          chuyenGiao: "GV tổ chức trò chơi ghép thẻ và đúng/sai (slide 27–28), sau đó chiếu phần tổng kết (slide 29).",
-          thucHien: "Học sinh chơi theo đội; đọc to các từ khoá tiếng Anh.",
-          baoCao: "Đội nhanh và đúng nhất được khen.",
-          ketLuan: "GV tổng kết bài, giao bài tập SGK và sản phẩm nhóm (bảng tính, đồ thị d–t); chào lớp (slide 30)."
+          chuyenGiao: { vi: "GV tổ chức trò chơi ghép thẻ (slide 28) – kiểm tra nhanh các từ khoá của bảng từ vựng – và đúng/sai nếu còn giờ (slide 29, phần thêm), sau đó chiếu phần tổng kết (slide 30).",
+            en: "T runs the card-matching game (slide 28) – a quick check of the key words in the vocabulary list – and true or false if there is time (slide 29, extra), then shows the summary (slide 30).",
+            noi: [["Let's review the key words. Come to the board and match the cards.", "Cùng ôn từ khoá. Em lên bảng ghép thẻ."]] },
+          thucHien: { vi: "Học sinh chơi theo đội; đọc to các từ khoá tiếng Anh.",
+            en: "Ss play in teams and read the English key words aloud.",
+            noi: [["Read the word aloud before you match it.", "Đọc to từ trước khi ghép."]] },
+          baoCao: { vi: "Đội nhanh và đúng nhất được khen.",
+            en: "The fastest correct team is praised.",
+            noi: [["Well done, team two!", "Đội hai làm tốt lắm!"]] },
+          ketLuan: { vi: "GV tổng kết bài, giao bài tập SGK và sản phẩm nhóm (bảng tính, đồ thị d–t); chào lớp (slide 31).",
+            en: "T sums up the lesson and gives homework: textbook exercises and the group product (spreadsheet, d–t graph); T says goodbye (slide 31).",
+            noi: [["To sum up, speed is a scalar and velocity is a vector.", "Tóm lại, tốc độ là đại lượng vô hướng, vận tốc là đại lượng vectơ."], ["For homework, finish your spreadsheet and your graph. See you next time.", "Về nhà, hoàn thành bảng tính và đồ thị. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -146,12 +299,12 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["speed", "/spiːd/", "tốc độ"], ["velocity", "/vəˈlɒsəti/", "vận tốc"], ["kinematics", "/ˌkɪnɪˈmætɪks/", "động học"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 4). Tiết 1: khởi động (ô chữ ôn Bài 4), I. Tốc độ (trung bình, tức thời), II.1–2 Vận tốc trung bình, vận tốc tức thời, phân biệt tốc độ – vận tốc (slide 1–13). Tiết 2: ví dụ lộ trình ABC, tốc độ từ đồ thị d–t, II.3 Tổng hợp vận tốc, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 14–29). Nếu thiếu giờ: hoạt động đo tốc độ (slide 21–22) giao làm ở nhà theo nhóm, bài xe A–B–C (slide 24) giao về nhà. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 4). Tiết 1: từ vựng (slide 4), khởi động (ô chữ ôn Bài 4), I. Tốc độ (trung bình, tức thời), II.1–2 Vận tốc trung bình, vận tốc tức thời, phân biệt tốc độ – vận tốc (slide 1–14). Tiết 2: ví dụ lộ trình ABC, tốc độ từ đồ thị d–t, II.3 Tổng hợp vận tốc, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 15–30; slide 20, 21, 24, 25, 27, 29 là phần thêm). Nếu thiếu giờ: hoạt động đo tốc độ (slide 22–23) giao làm ở nhà theo nhóm; bài con kiến – người bơi, xe A–B–C (slide 24–25, phần thêm) giao về nhà. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Mục tiêu · Objectives", en: "Objectives" },
       tieu: { vi: "Sau bài học này, em sẽ…", en: "After this lesson, you will…" },
       khoi: [
@@ -177,7 +330,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số và AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
       tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
       khoi: [
@@ -198,12 +351,51 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Have you ever used a spreadsheet to draw a graph?", "Em đã từng dùng bảng tính để vẽ đồ thị chưa?", "Yes/No – Excel or Google Sheets (Excel hoặc Google Trang tính)."]],
       tu: [["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["sensor", "/ˈsensə(r)/", "cảm biến"], ["algorithm", "/ˈælɡərɪðəm/", "thuật toán"], ["accuracy", "/ˈækjərəsi/", "độ chính xác"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Các năng lực này được thực hiện ở slide 15 (đồ thị d–t), slide 21 (đo tốc độ bằng video/bảng tính) và slide 22 (đánh giá AI, hệ thống đo tự động)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Các năng lực này được thực hiện ở slide 16 (đồ thị d–t), slide 22 (đo tốc độ bằng video/bảng tính) và slide 23 (đánh giá AI, hệ thống đo tự động)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["average speed", "tốc độ trung bình", "A car travels 180 km in 3 hours, so its average speed is 60 km/h."],
+            ["instantaneous speed", "tốc độ tức thời", "Traffic police use a radar gun to check a vehicle's instantaneous speed."],
+            ["velocity", "vận tốc", "An aircraft can have a speed of 200 m/s and a velocity of 200 m/s due north."],
+            ["average velocity", "vận tốc trung bình", "An object completing one full circuit of a circular track has zero average velocity because its displacement is zero."],
+            ["instantaneous velocity", "vận tốc tức thời", "At a particular instant, a car is travelling east at 20 m/s, so its instantaneous velocity is 20 m/s east."],
+            ["vector addition", "phép cộng vectơ", "Vector addition is used to combine two velocities that act in different directions into a single resultant velocity."],
+            ["vector addition of velocities", "tổng hợp vận tốc", "When a boat moves across a flowing river, vector addition of velocities is used to determine its velocity relative to the riverbank."],
+            ["relative to", "tương đối so với / so với", "A passenger's velocity relative to the train is different from their velocity relative to the ground."],
+            ["speedometer", "đồng hồ tốc độ (tốc kế)", "A speedometer shows the instantaneous speed of a moving car."],
+            ["same direction / opposite direction", "cùng chiều / ngược chiều", "Two velocities in the same direction can be added directly, whereas velocities in opposite directions are combined by subtraction."],
+            ["convert … from (unit) to (unit)", "đổi … từ (đơn vị) sang (đơn vị)", "Convert the speed from kilometres per hour to metres per second before using the formula."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Tốc độ trung bình bằng quãng đường đi được chia cho thời gian.”", en: "Useful language: “The average speed equals the distance travelled divided by the time taken.”" },
+          { vi: "Mẫu câu: “Vận tốc của hành khách so với mặt đất là … mét trên giây, theo chiều chuyển động của tàu.”", en: "Useful language: “The velocity of the passenger relative to the ground is … metres per second in the direction of the train.”" },
+          { vi: "Mẫu câu: “Trước hết, đổi tốc độ từ ki-lô-mét trên giờ sang mét trên giây.”", en: "Useful language: “First, convert the speed from kilometres per hour to metres per second.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: velocity, instantaneous velocity, speedometer.", "Nghe và nhắc lại: velocity, instantaneous velocity, speedometer."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “vận tốc”?", "Từ nào có nghĩa là “vận tốc”?", "Velocity."], ["What does a speedometer show: average speed or instantaneous speed?", "Tốc kế chỉ tốc độ trung bình hay tốc độ tức thời?", "Instantaneous speed (tốc độ tức thời)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["velocity", "/vəˈlɒsəti/", "vận tốc"], ["instantaneous", "/ˌɪnstənˈteɪniəs/", "tức thời"], ["speedometer", "/spiːˈdɒmɪtə(r)/", "đồng hồ tốc độ (tốc kế)"], ["relative to", "/ˈrelətɪv tə/", "so với"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (velocity, instantaneous, speedometer); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 28: average speed, instantaneous speed, average velocity, speedometer). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 2 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
     {
-      phut: 5,
+      phut: 3,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi ô chữ: ôn Bài 4", en: "Crossword: review Lesson 4" },
       khoi: [
@@ -235,7 +427,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Let's divide the class into four teams.", "Cả lớp chia thành bốn đội."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]],
       tu: [["crossword", "/ˈkrɒswɜːd/", "ô chữ"], ["keyword", "/ˈkiːwɜːd/", "từ khoá"], ["reference object", "/ˈrefrəns ˈɒbdʒɪkt/", "vật mốc"]],
-      meo: "Theo PowerPoint của thầy, slide “Trò chơi ô chữ” (6 câu hỏi ôn Bài 4: cộng vectơ, vật mốc, bằng nhau, vị trí, độ dịch chuyển, khác nhau). Ở đây chuyển sang tiếng Anh, thêm 2 hàng (DISTANCE, SYSTEM) để đủ 8 chữ VELOCITY. Bấm số hàng → máy đọc gợi ý tiếng Anh; đội đúng bấm “✓ Mở hàng” và cộng điểm."
+      meo: "Theo PowerPoint của thầy, slide “Trò chơi ô chữ” (6 câu hỏi ôn Bài 4: cộng vectơ, vật mốc, bằng nhau, vị trí, độ dịch chuyển, khác nhau). Ở đây chuyển sang tiếng Anh, thêm 2 hàng (DISTANCE, SYSTEM) để đủ 8 chữ VELOCITY. Bấm số hàng → máy đọc gợi ý tiếng Anh; đội đúng bấm “✓ Mở hàng” và cộng điểm. Rà soát theo tài liệu tập huấn (13/12/2026): ô chữ còn 3 phút (mở khoảng 4 hàng rồi cho đoán từ khoá VELOCITY), mục tiêu và năng lực số mỗi slide 1 phút, để dành 4 phút cho slide từ vựng (slide 4), Tiết 1 đúng 45 phút; Tiết 2 trước đây 66 phút, nay 45 phút: slide 20, 24, 25, 27 chuyển thành phần thêm, hộp quà (slide 26) còn 4 phút."
     },
 
     /* ===== 5. Nhanh hay chậm? ===== */
@@ -603,7 +795,7 @@ window.BAI_GIANG = {
       hoiGV: [["Two students walk. One graph is steeper. Who is faster?", "Hai bạn đi bộ. Đồ thị của một bạn dốc hơn. Ai nhanh hơn?", "The student with the steeper graph (bạn có đồ thị dốc hơn)."]],
       lenh: [["Read the values of delta t and delta d on the graph.", "Đọc giá trị Δt và Δd trên đồ thị."]],
       tu: [["slope", "/sləʊp/", "độ dốc, hệ số góc"], ["graph", "/ɡrɑːf/", "đồ thị"], ["steep", "/stiːp/", "dốc"]],
-      meo: "Phụ lục I yêu cầu “Nắm vững cách tính tốc độ dựa vào độ dốc của đồ thị độ dịch chuyển – thời gian” (PowerPoint không có slide này; nội dung đầy đủ ở Bài 7). Ở đây chỉ giới thiệu ngắn để chuẩn bị cho hoạt động năng lực số (slide 21). Số liệu trên hình là số liệu minh hoạ: đường xu hướng có độ dốc ≈ 1,36 m/s."
+      meo: "Phụ lục I yêu cầu “Nắm vững cách tính tốc độ dựa vào độ dốc của đồ thị độ dịch chuyển – thời gian” (PowerPoint không có slide này; nội dung đầy đủ ở Bài 7). Ở đây chỉ giới thiệu ngắn để chuẩn bị cho hoạt động năng lực số (slide 22). Số liệu trên hình là số liệu minh hoạ: đường xu hướng có độ dốc ≈ 1,36 m/s."
     },
 
     /* ===== 16. Tổng hợp vận tốc ===== */
@@ -721,7 +913,7 @@ window.BAI_GIANG = {
 
     /* ===== 19. Bài 2: máy bay gặp gió ===== */
     {
-      phut: 4,
+      them: true, phut: 4,
       hd: { vi: "Tiết 2 · II. Vận tốc", en: "Period 2 · II. Velocity" },
       tieu: { vi: "Bài 2. Máy bay gặp gió ngang", en: "Problem 2. A plane in a crosswind" },
       khoi: [
@@ -741,7 +933,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Draw the vectors in your notebook.", "Vẽ các vectơ vào vở."]],
       tu: [["crosswind", "/ˈkrɒswɪnd/", "gió ngang"], ["east of north", "/iːst əv nɔːθ/", "lệch về phía Đông so với hướng Bắc"], ["pilot", "/ˈpaɪlət/", "phi công"]],
-      meo: "Theo PowerPoint của thầy, slide “Bài 2” (máy bay 200 m/s hướng Bắc, gió từ hướng Tây 20 m/s; PowerPoint mất công thức). Đã tính lại: √40 400 ≈ 200,998 ≈ 201 m/s; α = arctan 0,1 ≈ 5,7°. Hình không theo tỉ lệ (để nhìn rõ v₂₃)."
+      meo: "Theo PowerPoint của thầy, slide “Bài 2” (máy bay 200 m/s hướng Bắc, gió từ hướng Tây 20 m/s; PowerPoint mất công thức). Đã tính lại: √40 400 ≈ 200,998 ≈ 201 m/s; α = arctan 0,1 ≈ 5,7°. Hình không theo tỉ lệ (để nhìn rõ v₂₃). Rà soát 13/12/2026: chuyển thành phần thêm để Tiết 2 không quá 45 phút (trường hợp vuông góc đã có ở bài ca nô slide 18)."
     },
 
     /* ===== 20. Góc thí nghiệm: mô phỏng và video thật ===== */
@@ -791,7 +983,7 @@ window.BAI_GIANG = {
         ["Watch carefully. I will play it again in slow motion.", "Quan sát kĩ. Thầy/cô sẽ chiếu lại chậm."]
       ],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["relative to", "/ˈrelətɪv tə/", "so với"], ["upstream", "/ˌʌpˈstriːm/", "ngược dòng"]],
-      meo: "Slide thêm để kiểm chứng công thức cộng vận tốc (Phụ lục I: tổng hợp hai vận tốc cùng phương và vuông góc). Cần mạng: bấm “▶ Mở ngay trên slide” (video) hoặc “↗ Mở tab mới” (mô phỏng oPhysics). Không có mạng: dùng Bài 2 slide 19 và cho học sinh vẽ vectơ. Đoạn video MythBusters ngắn; nếu thiếu giờ chỉ chiếu đoạn bóng rơi.",
+      meo: "Slide thêm để kiểm chứng công thức cộng vận tốc (Phụ lục I: tổng hợp hai vận tốc cùng phương và vuông góc). Cần mạng: bấm “▶ Mở ngay trên slide” (video) hoặc “↗ Mở tab mới” (mô phỏng oPhysics). Không có mạng: dùng Bài 2 slide 20 và cho học sinh vẽ vectơ. Đoạn video MythBusters ngắn; nếu thiếu giờ chỉ chiếu đoạn bóng rơi.",
       them: true
     },
 
@@ -877,7 +1069,7 @@ window.BAI_GIANG = {
 
     /* ===== 22. Luyện tập: con kiến, bể bơi ===== */
     {
-      phut: 6,
+      them: true, phut: 6,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
       tieu: { vi: "Luyện tập: Con kiến và người bơi", en: "Practice: The ant and the swimmer" },
       khoi: [
@@ -907,12 +1099,12 @@ window.BAI_GIANG = {
       ],
       lenh: [["Half of the class does problem 3, the other half does problem 4.", "Một nửa lớp làm bài 3, nửa còn lại làm bài 4."]],
       tu: [["circumference", "/səˈkʌmfərəns/", "chu vi đường tròn"], ["radius", "/ˈreɪdiəs/", "bán kính"], ["swimming pool", "/ˈswɪmɪŋ puːl/", "bể bơi"], ["round trip", "/raʊnd trɪp/", "đi và về"]],
-      meo: "Theo PowerPoint của thầy, bài “02 – con kiến” và “03/04 – người bơi” (PowerPoint đánh số không thống nhất: bài bơi là 04 ở trang đề, 03 ở trang hướng dẫn). Đã tính lại: 6π ≈ 18,85 cm; 2π ≈ 6,28 cm/s; 1,25 m/s; 50/42 ≈ 1,19 m/s; 100/82 ≈ 1,22 m/s."
+      meo: "Theo PowerPoint của thầy, bài “02 – con kiến” và “03/04 – người bơi” (PowerPoint đánh số không thống nhất: bài bơi là 04 ở trang đề, 03 ở trang hướng dẫn). Đã tính lại: 6π ≈ 18,85 cm; 2π ≈ 6,28 cm/s; 1,25 m/s; 50/42 ≈ 1,19 m/s; 100/82 ≈ 1,22 m/s. Rà soát 13/12/2026: chuyển thành phần thêm (làm nếu còn giờ hoặc giao về nhà) để Tiết 2 không quá 45 phút."
     },
 
     /* ===== 23. Luyện tập: xe A – B – C ===== */
     {
-      phut: 5,
+      them: true, phut: 5,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
       tieu: { vi: "Luyện tập: Xe gặp mưa trên đường về", en: "Practice: A car in the rain" },
       khoi: [
@@ -940,12 +1132,12 @@ window.BAI_GIANG = {
       ],
       lenh: [["Draw the axis and mark A, B and C first.", "Vẽ trục toạ độ và đánh dấu A, B, C trước."]],
       tu: [["landslide", "/ˈlændslaɪd/", "sạt lở đất"], ["turn back", "/tɜːn bæk/", "quay lại"], ["origin", "/ˈɒrɪdʒɪn/", "gốc toạ độ"]],
-      meo: "Theo PowerPoint của thầy, bài “04/03 – người lái xe từ A đến B rồi quay về, dừng ở C” (hướng dẫn trong PowerPoint: chọn Ox trùng AB, gốc tại A; mất các con số). Đã tính lại: t₁ = 1,05 h; t₂ = 0,6 h; v_tb = 54,545… ≈ 54,5 km/h; v = 21,818… ≈ 21,8 km/h. Có thể giao về nhà nếu thiếu giờ."
+      meo: "Theo PowerPoint của thầy, bài “04/03 – người lái xe từ A đến B rồi quay về, dừng ở C” (hướng dẫn trong PowerPoint: chọn Ox trùng AB, gốc tại A; mất các con số). Đã tính lại: t₁ = 1,05 h; t₂ = 0,6 h; v_tb = 54,545… ≈ 54,5 km/h; v = 21,818… ≈ 21,8 km/h. Rà soát 13/12/2026: chuyển thành phần thêm, giao về nhà nếu thiếu giờ."
     },
 
     /* ===== 24. Hộp quà bí mật ===== */
     {
-      phut: 6,
+      phut: 4,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
       tieu: { vi: "Trò chơi: Hộp quà bí mật", en: "Game: Mystery boxes" },
       khoi: [
@@ -982,12 +1174,12 @@ window.BAI_GIANG = {
       hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "Free choice – any box from 1 to 8 (tuỳ đội chọn); open the box and read the question aloud."]],
       lenh: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."], ["Can you say it in English?", "Em nói bằng tiếng Anh được không?"]],
       tu: [["mystery box", "/ˈmɪstəri bɒks/", "hộp quà bí mật"], ["lucky", "/ˈlʌki/", "may mắn"]],
-      meo: "Hộp 5 (12 km/h và 6 km/h → 8 km/h) lấy từ ví dụ của trang bài học; các hộp khác ôn các ý chính của bài. Đã tính lại mọi đáp số. Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
+      meo: "Hộp 5 (12 km/h và 6 km/h → 8 km/h) lấy từ ví dụ của trang bài học; các hộp khác ôn các ý chính của bài. Đã tính lại mọi đáp số. Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”. Rà soát 13/12/2026: còn 4 phút – mở khoảng 5 hộp (nên có hộp 6 đọc công thức cộng vận tốc)."
     },
 
     /* ===== 25. Vận dụng ===== */
     {
-      phut: 4,
+      them: true, phut: 4,
       hd: { vi: "Vận dụng · Real life", en: "Real life" },
       tieu: { vi: "Vận dụng: Tốc độ và vận tốc quanh em", en: "Speed and velocity around you" },
       khoi: [
@@ -1019,7 +1211,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Tell your partner your speed to school.", "Nói cho bạn bên cạnh biết tốc độ đi học của em."]],
       tu: [["speed limit", "/spiːd ˈlɪmɪt/", "giới hạn tốc độ"], ["tailwind", "/ˈteɪlwɪnd/", "gió xuôi"], ["headwind", "/ˈhedwɪnd/", "gió ngược"]],
-      meo: "Liên hệ thực tế theo Phụ lục I (sử dụng đúng thuật ngữ trong đời sống, tự xác định tốc độ của bản thân) và phần “Tổng hợp vận tốc” trong PowerPoint. Số liệu đi học là ví dụ minh hoạ (3 / 0,2 = 15 km/h, 15 : 3,6 ≈ 4,17 m/s)."
+      meo: "Liên hệ thực tế theo Phụ lục I (sử dụng đúng thuật ngữ trong đời sống, tự xác định tốc độ của bản thân) và phần “Tổng hợp vận tốc” trong PowerPoint. Số liệu đi học là ví dụ minh hoạ (3 / 0,2 = 15 km/h, 15 : 3,6 ≈ 4,17 m/s). Rà soát 13/12/2026: chuyển thành phần thêm để Tiết 2 không quá 45 phút."
     },
 
     /* ===== 26. Củng cố: ghép thẻ ===== */
@@ -1103,8 +1295,8 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành sản phẩm nhóm: bảng tính + đồ thị d – t đo tốc độ đi bộ, nhận xét câu trả lời của AI (slide 21–22).", en: "Finish your group product: a spreadsheet and a d–t graph of your walking speed, with comments on the AI answer (slides 21–22)." },
-          { vi: "Bài 5 (xe A – B – C) nếu chưa làm xong; tính tốc độ trung bình của em từ nhà đến trường.", en: "Problem 5 (the car A – B – C) if you have not finished it; find your own average speed from home to school." },
+          { vi: "Hoàn thành sản phẩm nhóm: bảng tính + đồ thị d – t đo tốc độ đi bộ, nhận xét câu trả lời của AI (slide 22–23).", en: "Finish your group product: a spreadsheet and a d–t graph of your walking speed, with comments on the AI answer (slides 22–23)." },
+          { vi: "Bài con kiến – người bơi và bài xe A – B – C (slide 24–25) nếu chưa làm trên lớp; tính tốc độ trung bình của em từ nhà đến trường.", en: "The ant-and-swimmer problem and the car A – B – C problem (slides 24–25) if you have not done them in class; find your own average speed from home to school." },
           { vi: "Ô tô chạy 2 h đầu với tốc độ 50 km/h, 3 h sau với 40 km/h. Tính tốc độ trung bình cả chuyến. (Đáp số: 44 km/h)", en: "A car travels for 2 h at 50 km/h and then for 3 h at 40 km/h. Find the average speed. (Answer: 44 km/h)" },
           { vi: "Đọc trước Bài 6. Thực hành: Đo tốc độ của vật chuyển động.", en: "Read Lesson 6. Practical: Measuring the speed of a moving object." }
         ] }

@@ -23,12 +23,13 @@
    - Câu hỏi "bao nhiêu % động năng thành điện năng ở nhà máy thuỷ điện": PowerPoint ghi 60–70%; tài liệu kĩ thuật thường nêu
      tuabin – máy phát thuỷ điện hiện đại đạt khoảng 80–90% → slide không chốt con số, để thầy quyết định.
    - Câu 1 SGK tr. 108 (động cơ đốt trong): PowerPoint còn số liệu lẻ (5%, 24%, 35%) không rõ ngữ cảnh hình SGK → slide
-     phân tích định tính; khi dạy, dùng đúng số liệu hình trong SGK. Giá điện 2 000 đ/kWh ở slide 15 là số liệu minh hoạ.
-   Rà soát 13/12/2026: 22 → 23 slide; thêm slide 12 “Góc thí nghiệm” (PhET Energy Forms and Changes + video đo hiệu suất động cơ,
+     phân tích định tính; khi dạy, dùng đúng số liệu hình trong SGK. Giá điện 2 000 đ/kWh ở slide 16 là số liệu minh hoạ.
+   Rà soát 13/12/2026: 22 → 23 slide; thêm slide 13 “Góc thí nghiệm” (PhET Energy Forms and Changes + video đo hiệu suất động cơ,
    phần thêm); hai hình chung lỗi chỉ số dưới/chỉ có tiếng Việt → bản copy song ngữ vl10-bai27/dong-nang-luong.svg,
-   vl10-bai27/hieu-suat-thiet-bi.svg; hình mới vl10-bai27/den-soi-dot-led.svg (slide 15), vl10-bai27/xe-dap.svg (slide 19);
-   sửa nhãn F_ms trong cau-truot.svg; câu hỏi nhanh slide 19 đổi sang tủ lạnh; thêm lenh slide 3, 6, 8, 10; thêm khbd (9 hoạt động);
-   đánh lại số slide. Thầy xem lại: đèn LED ~40% (biểu đồ) khác lời giải “Em có thể” trên mạng (LED 80%); số liệu Hình 27.3. */
+   vl10-bai27/hieu-suat-thiet-bi.svg; hình mới vl10-bai27/den-soi-dot-led.svg (slide 16), vl10-bai27/xe-dap.svg (slide 20);
+   sửa nhãn F_ms trong cau-truot.svg; câu hỏi nhanh slide 20 đổi sang tủ lạnh; thêm lenh slide 3, 7, 9, 11; thêm khbd (9 hoạt động);
+   đánh lại số slide. Thầy xem lại: đèn LED ~40% (biểu đồ) khác lời giải “Em có thể” trên mạng (LED 80%); số liệu Hình 27.3.
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl10-bai27",
   tomTat: "../#/bai/bai-27-hieu-suat",
@@ -48,96 +49,257 @@ window.BAI_GIANG = {
         { vi: "Ôn Bài 25, 26 (động năng, thế năng, cơ năng); mỗi nhóm một điện thoại có ứng dụng bảng tính; hoá đơn tiền điện của gia đình (nếu có).", en: "Review Lessons 25 and 26 (KE, PE, mechanical energy); one phone with a spreadsheet app per group; a family electricity bill (if possible)." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 20) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương (Project 2 – The Water Rocket Challenge, chương Năng lượng – Công – Công suất). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project (Project 2 – The Water Rocket Challenge, chapter on energy, work and power). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 20, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "efficiency", am: "/ɪˈfɪʃnsi/", nghia: "hiệu suất", cau: "The efficiency of a machine is the ratio of its useful energy output to its total energy input." },
+        { tu: "useful energy (output)", am: "/ˈjuːsfl ˈenədʒi ˈaʊtpʊt/", nghia: "năng lượng có ích", cau: "The useful energy output of a machine is the part of the input energy that actually does the intended job." },
+        { tu: "total energy input", am: "/ˈtəʊtl ˈenədʒi ˈɪnpʊt/", nghia: "năng lượng toàn phần", cau: "The total energy input is all of the energy supplied to a machine, whether or not it is used usefully." },
+        { tu: "wasted energy (energy loss)", am: "/ˈweɪstɪd ˈenədʒi/ · /ˈenədʒi lɒs/", nghia: "năng lượng hao phí", cau: "Wasted energy is the part of the input energy that does not appear as useful output, usually because it is dissipated as heat." },
+        { tu: "to dissipate (energy)", am: "/ˈdɪsɪpeɪt/", nghia: "tiêu tán, hao phí (năng lượng)", cau: "In every real machine, some energy is dissipated as thermal energy because of friction." },
+        { tu: "friction", am: "/ˈfrɪkʃn/", nghia: "ma sát", cau: "Friction between moving parts is one of the main reasons a machine cannot be 100% efficient." },
+        { tu: "thermal energy (heat)", am: "/ˈθɜːml ˈenədʒi/ · /hiːt/", nghia: "nhiệt năng", cau: "Most of the wasted energy in a machine is converted into thermal energy, which warms the machine and its surroundings." },
+        { tu: "ideal machine", am: "/aɪˈdiːəl məˈʃiːn/", nghia: "máy lí tưởng", cau: "An ideal machine would have an efficiency of 100%, with no energy dissipated as heat; no real machine achieves this." },
+        { tu: "percentage", am: "/pəˈsentɪdʒ/", nghia: "phần trăm", cau: "Efficiency is usually expressed as a percentage rather than as a decimal fraction." },
+        { tu: "to convert (energy) into another form", am: "/kənˈvɜːt ˈɪntu əˈnʌðə fɔːm/", nghia: "biến đổi (năng lượng) sang dạng khác", cau: "As energy passes through a machine, part of it is converted into a useful form and part of it is converted into heat." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Định nghĩa đại lượng", en: "Defining a quantity" }, mau: ["Efficiency is the ratio of the useful energy output to the total energy input.", "Wasted energy is the part of the input energy that is not useful."] },
+          { chucNang: { vi: "Mô tả sự chuyển hoá năng lượng trong thiết bị", en: "Describing energy changes in a device" }, mau: ["An electric motor converts electrical energy into mechanical energy; part of it is dissipated as heat.", "The useful energy is … and the wasted energy is …"] },
+          { chucNang: { vi: "Tính toán, nêu kết quả bằng phần trăm", en: "Calculating and giving a result as a percentage" }, mau: ["The efficiency of the machine is … percent.", "The wasted energy is the total energy minus the useful energy, so it is … joules."] },
+          { chucNang: { vi: "So sánh và đề xuất cách nâng cao hiệu suất", en: "Comparing and suggesting improvements" }, mau: ["An LED is more efficient than a filament bulb because less energy is dissipated as heat.", "We can improve the efficiency by reducing friction, for example by oiling the chain."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi điền bảng năng lượng có ích – hao phí của 6 thiết bị, giải thích vì sao không thể có H = 120%, báo cáo bảng tính chi phí điện, chỉ ra lỗi trong câu trả lời AI và nêu mẹo tiết kiệm năng lượng.", en: "Ss produce English sentences when they complete the useful–wasted energy table for 6 devices, explain why H = 120% is impossible, report their electricity cost spreadsheet, point out the mistakes in the AI answer and suggest energy-saving tips." }
+      },
+      c4: {
+        content: { vi: "Năng lượng có ích, năng lượng hao phí, W_tp = W_ci + W_hp; hiệu suất H = W_ci/W_tp · 100% = P_ci/P_tp · 100%, động cơ nhiệt H = A/Q; H < 100%; cách nâng cao hiệu suất.", en: "Useful and wasted energy, E_total = E_useful + E_wasted; efficiency H = E_useful/E_total × 100% = P_useful/P_total × 100%, heat engine H = A/Q; H < 100%; ways to improve efficiency." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để mô tả chuyển hoá năng lượng trong thiết bị, nêu hiệu suất bằng phần trăm, so sánh thiết bị và đề xuất giải pháp.", en: "Use the key words and the sentence frames in b) to describe energy changes in devices, give efficiencies as percentages, compare devices and suggest solutions." },
+        cognition: { vi: "Phân loại năng lượng có ích – hao phí theo mục đích sử dụng; tính hiệu suất từ năng lượng hoặc công suất; đánh giá chi phí điện và câu trả lời của AI.", en: "Classify useful and wasted energy according to the purpose; calculate efficiency from energy or power; evaluate electricity costs and an AI answer." },
+        culture: { vi: "Tiết kiệm điện trong gia đình (đèn LED, nhãn năng lượng 1–5 sao của Việt Nam), nhà máy thuỷ điện, pin mặt trời; bảo vệ môi trường và ứng phó biến đổi khí hậu.", en: "Saving electricity at home (LED bulbs, Vietnam's 1–5 star energy labels), hydropower plants and solar panels; protecting the environment and responding to climate change." }
+      },
+      phieu: {
+        tomTat: [
+          "Efficiency (H) is the ratio of the useful energy output (or useful power) to the total energy input (or total power), usually expressed as a percentage: H = E_useful/E_total × 100% = P_useful/P_total × 100%.",
+          "Total energy input equals useful energy output plus wasted energy: E_total = E_useful + E_wasted.",
+          "No machine is 100% efficient: some of the input energy is always dissipated, usually as thermal energy (heat) due to friction and other resistive forces."
+        ],
+        viDu: {
+          de: "A student uses a machine to lift a load. The machine receives 250 J of energy input and does 200 J of useful work in lifting the load. Calculate (a) the efficiency of the machine, (b) the energy that is wasted as heat.",
+          buoc: [
+            "Step 1 – Identify the known values: total energy input E_total = 250 J, useful energy output E_useful = 200 J.",
+            "Step 2 – Write the formulas: H = E_useful/E_total × 100% and E_total = E_useful + E_wasted, so E_wasted = E_total − E_useful.",
+            "Step 3 – Substitute and conclude: (a) H = 200/250 × 100% = 80%. (b) E_wasted = 250 − 200 = 50 J. The machine is 80% efficient and wastes 50 J as heat."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "The efficiency of a machine is defined as:", chon: ["the total energy input divided by the useful energy output", "the useful energy output divided by the total energy input", "the useful energy output multiplied by the total energy input", "the wasted energy divided by the useful energy output"], dung: 1, dap: "B. H = E_useful/E_total (usually × 100%)." },
+          { loai: "dien", de: "Fill in the blanks (word bank: useful, total, percentage, dissipated): The efficiency of a machine is the ratio of the ______ energy output to the ______ energy input, usually expressed as a ______. In any real machine, part of the input energy is always ______ as heat because of friction.", dap: "useful; total; percentage; dissipated." },
+          { loai: "ghep", de: "Match each quantity with its description.", cap: [["useful energy output", "the part of the input energy that does the intended job"], ["wasted energy", "the part of the input energy that is dissipated, mostly as heat"], ["total energy input", "all of the energy supplied to the machine"], ["efficiency", "the useful energy output divided by the total energy input"]], dap: "1 – the intended job; 2 – dissipated as heat; 3 – all the energy supplied; 4 – useful output divided by total input." },
+          { loai: "dungSai", de: "An electric motor takes in 600 J of electrical energy and gives out 450 J of useful mechanical energy.", y: [
+            { en: "The efficiency of the motor is 75%.", dung: true },
+            { en: "The wasted energy is 150 J.", dung: true },
+            { en: "An ideal machine would have an efficiency greater than 100%.", dung: false },
+            { en: "Most of the wasted energy is dissipated as thermal energy.", dung: true }
+          ], dap: "a True: H = 450/600 × 100% = 75%. b True: 600 − 450 = 150 J. c False: an ideal machine has exactly 100%; no machine can exceed 100%. d True: friction and electrical resistance turn it into heat." },
+          { loai: "chon", de: "A solar panel absorbs 200 J of energy from the Sun and 176 J of this energy is lost. What is the efficiency of the solar panel?", chon: ["88%", "12%", "13.7%", "46.8%"], dung: 1, dap: "B. E_useful = 200 − 176 = 24 J; H = 24/200 × 100% = 12%." },
+          { loai: "tinh", de: "A block-and-tackle pulley system is used to lift a 500 N load through a vertical distance of 0.7 m. To do this, a man pulls 8 m of rope with a force of 50 N. Calculate (a) the energy input by the man, (b) the useful energy gained by the load, (c) the efficiency of the pulley system.", dap: "(a) E_total = F·s = 50 × 8 = 400 J. (b) E_useful = P·h = 500 × 0.7 = 350 J. (c) H = 350/400 × 100% = 87.5%." },
+          { loai: "chon", de: "A crane has a total input power of 8 kW and an efficiency of 80%. It lifts a 1 000 kg load at a constant speed. What is the speed of the load? Take g = 10 m/s².", chon: ["0.64 m/s", "0.8 m/s", "1.0 m/s", "0.16 m/s"], dung: 0, dap: "A. P_useful = 0.8 × 8 000 = 6 400 W. At constant speed P_useful = mgv, so v = 6 400/(1 000 × 10) = 0.64 m/s." },
+          { loai: "giaiThich", de: "Explain why no real machine can be 100% efficient. Suggest two ways to improve the efficiency of a bicycle.", dap: "Moving parts always rub together, so friction (and air resistance) dissipates part of the input energy as thermal energy; the useful output is always less than the input. Ways: oil the chain and bearings to reduce friction; pump the tyres to the correct pressure to reduce rolling resistance (also: sit lower to reduce air resistance)." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 20, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã chỉnh câu cần cẩu: vật 100 kg được nâng với tốc độ 6,4 m/s là không thực tế, đổi thành 1 000 kg (đáp án 0,64 m/s); thêm câu nối cột, câu Đúng/Sai và câu giải thích. Đã kiểm tra lại mọi đáp số."
+      },
+      docCongThuc: [
+        ["H = E_useful/E_total × 100%", "H equals E useful over E total, times one hundred percent", "Efficiency equals the useful energy output divided by the total energy input, as a percentage."],
+        ["H = P_useful/P_total × 100%", "H equals P useful over P total, times one hundred percent", "Efficiency can also be found from the useful power and the total power."],
+        ["E_total = E_useful + E_wasted", "E total equals E useful plus E wasted", "The total energy input equals the useful energy output plus the wasted energy."],
+        ["H = A/Q", "H equals A over Q", "The efficiency of a heat engine equals the work it does divided by the heat it receives from the fuel."],
+        ["87.5%", "eighty-seven point five percent", "Efficiency is a percentage (or a decimal fraction) and has no unit."],
+        ["kW·h", "kilowatt hours", "The unit of electrical energy on an electricity bill; 1 kW·h = 3.6 × 10⁶ J (three point six times ten to the six joules)."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Xác định đúng năng lượng toàn phần, có ích, hao phí trong một thiết bị theo mục đích sử dụng.", en: "Identifies the total, useful and wasted energy of a device correctly according to its purpose." },
+          { vi: "Tính đúng hiệu suất từ năng lượng hoặc công suất, nêu kết quả bằng phần trăm, biết H < 100%.", en: "Calculates efficiency correctly from energy or power, gives the result as a percentage and knows that H < 100%." },
+          { vi: "Đề xuất được biện pháp nâng cao hiệu suất, tính được chi phí điện tiết kiệm khi dùng thiết bị hiệu suất cao.", en: "Suggests ways to improve efficiency and calculates the money saved by using more efficient devices." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: efficiency, useful energy, total energy input, wasted energy, dissipate.", en: "Uses the key words correctly: efficiency, useful energy, total energy input, wasted energy, dissipate." },
+          { vi: "Đọc đúng “H equals E useful over E total, times one hundred percent”, nêu kết quả “… percent”.", en: "Reads “H equals E useful over E total, times one hundred percent” correctly and gives results as “… percent”." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức hiệu suất và đọc bằng tiếng Anh.", en: "Write the formula for efficiency and read it aloud in English." },
+          { vi: "Một bóng đèn nhận 100 J điện năng, phát ra 20 J năng lượng ánh sáng. Tính hiệu suất và năng lượng hao phí.", en: "A lamp receives 100 J of electrical energy and gives out 20 J of light energy. Calculate its efficiency and the wasted energy." },
+          { vi: "Viết nghĩa tiếng Việt của 3 từ: efficiency, wasted energy, dissipate.", en: "Write the Vietnamese meaning of 3 words: efficiency, wasted energy, dissipate." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: mục tiêu, hộp quà may mắn ôn Bài 26, câu hỏi nhà máy thuỷ điện", en: "Warm-up: objectives, lucky boxes and the hydroelectric plant" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: mục tiêu, hộp quà may mắn ôn Bài 26, câu hỏi nhà máy thuỷ điện", en: "Warm-up: objectives, lucky boxes and the hydroelectric plant" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Ôn động năng, thế năng, cơ năng (Bài 26); tạo hứng thú; nêu vấn đề: năng lượng của nước có biến hết thành điện năng không.", en: "Review KE, PE and mechanical energy (Lesson 26); get interested; raise the question: does all the water's energy become electrical energy?" },
-        noiDung: { vi: "Mục tiêu bài học, năng lực số và AI; trò chơi hộp quà may mắn; câu hỏi dự đoán về nhà máy thuỷ điện.", en: "Objectives, digital skills and AI; the lucky boxes game; a prediction question about a hydroelectric plant." },
+        noiDung: { vi: "Mục tiêu bài học, năng lực số và AI; bảng từ vựng 10 từ khoá; trò chơi hộp quà may mắn; câu hỏi dự đoán về nhà máy thuỷ điện.", en: "Objectives, digital skills and AI; the 10-word vocabulary list; the lucky boxes game; a prediction question about a hydroelectric plant." },
         sanPham: { vi: "Câu trả lời trò chơi; dự đoán ban đầu của học sinh về phần năng lượng có ích (chưa chốt).", en: "Game answers; students' first guesses about the useful part of the energy (not yet confirmed)." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 4 phút); chia 4 đội chơi hộp quà may mắn (slide 4); chiếu câu hỏi thuỷ điện (slide 5).",
-          thucHien: "Các đội chọn hộp, trả lời câu hỏi ôn Bài 26; cá nhân đoán và ghi con số phần trăm năng lượng của nước thành điện năng.",
-          baoCao: "Đại diện đội trả lời; 2–3 học sinh nêu dự đoán và lí do năng lượng bị hao phí.",
-          ketLuan: "GV cộng điểm, chưa chốt con số: “Không có máy nào biến toàn bộ năng lượng thành năng lượng có ích – hôm nay ta học cách đo điều đó.”"
+          chuyenGiao: { vi: "GV giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 4 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); chia 4 đội chơi hộp quà may mắn (slide 5, 4 phút); chiếu câu hỏi thuỷ điện (slide 6).",
+            en: "T introduces the lesson, the objectives, digital skills and AI (slides 1–3, 4 minutes); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T divides the class into 4 teams for the lucky-box game (slide 5, 4 minutes); T shows the hydroelectric plant question (slide 6).",
+            noi: [["Good morning, class. Today we learn Lesson 27: efficiency.", "Chào cả lớp. Hôm nay chúng ta học Bài 27: Hiệu suất."], ["Here is the vocabulary list. Take two minutes to read the third column.", "Đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Now let's play a game. Choose a box and answer the question.", "Bây giờ chơi trò chơi. Chọn một hộp và trả lời câu hỏi."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; các đội chọn hộp, trả lời câu hỏi ôn Bài 26; cá nhân đoán và ghi con số phần trăm năng lượng của nước thành điện năng.",
+            en: "Ss read the vocabulary list and repeat the words after T; the teams choose a box and answer the review questions on Lesson 26; individual Ss guess and write down what percentage of the water's energy becomes electrical energy.",
+            noi: [["Listen and repeat: efficiency, dissipate, percentage.", "Nghe và nhắc lại: efficiency, dissipate, percentage."], ["Make a guess. Write down a percentage.", "Hãy đoán. Ghi ra một con số phần trăm."]] },
+          baoCao: { vi: "Đại diện đội trả lời; 2–3 học sinh nêu dự đoán và lí do năng lượng bị hao phí.",
+            en: "A representative of each team answers; 2–3 Ss give their guesses and reasons why energy is wasted.",
+            noi: [["What is your guess? Why do you think so?", "Em đoán bao nhiêu? Vì sao em nghĩ vậy?"]] },
+          ketLuan: { vi: "GV cộng điểm, chưa chốt con số: “Không có máy nào biến toàn bộ năng lượng thành năng lượng có ích – hôm nay ta học cách đo điều đó.”",
+            en: "T gives points but does not confirm the number yet: “No machine converts all its energy into useful energy – today we learn how to measure that.”",
+            noi: [["No machine is 100% efficient. Today we learn how to measure efficiency.", "Không có máy nào có hiệu suất 100%. Hôm nay ta học cách đo hiệu suất."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Năng lượng có ích và năng lượng hao phí", en: "I. Useful energy and wasted energy" }, slide: [6, 8], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Năng lượng có ích và năng lượng hao phí", en: "I. Useful energy and wasted energy" }, slide: [7, 9], tiet: 1,
         mucTieu: { vi: "Nêu được năng lượng có ích, năng lượng hao phí; viết W_tp = W_ci + W_hp; phân tích sự chuyển hoá năng lượng trong thiết bị; hiểu tính tương đối của có ích – hao phí.", en: "Describe useful and wasted energy; write E_total = E_useful + E_wasted; analyse energy changes in devices; understand that useful or wasted is relative." },
         noiDung: { vi: "Hình dòng năng lượng qua động cơ điện (100 J → 80 J + 20 J); bảng thảo luận 6 thiết bị; ví dụ chơi thể thao; câu hỏi bàn là.", en: "The energy flow in an electric motor (100 J → 80 J + 20 J); the 6-device discussion table; the sport example; the iron question." },
         sanPham: { vi: "Phiếu học tập bảng chuyển hoá năng lượng hoàn chỉnh; ghi nhớ “luôn có một phần năng lượng bị hao phí”; đáp án câu hỏi bàn là (nhiệt năng).", en: "The completed energy-change worksheet; the key idea “part of the energy is always wasted”; the iron answer (thermal energy)." },
         toChuc: {
-          chuyenGiao: "GV giảng khái niệm qua hình động cơ điện (slide 6); giao nhóm 4 bạn điền bảng 6 thiết bị trong 4 phút (slide 7); nêu ví dụ chơi thể thao và câu hỏi nhanh (slide 8).",
-          thucHien: "Học sinh đọc hình, chỉ ra W_ci, W_hp; nhóm điền phiếu học tập; thảo luận cặp về ví dụ thời tiết lạnh.",
-          baoCao: "Mỗi nhóm trình bày hai thiết bị; lớp nhận xét, chọn đáp án câu hỏi bàn là.",
-          ketLuan: "GV chốt W_tp = W_ci + W_hp; hao phí chủ yếu thành nhiệt (ma sát, dây dẫn nóng); năng lượng có ích hay hao phí tuỳ mục đích sử dụng."
+          chuyenGiao: { vi: "GV giảng khái niệm qua hình động cơ điện (slide 7); giao nhóm 4 bạn điền bảng 6 thiết bị trong 4 phút (slide 8); nêu ví dụ chơi thể thao và câu hỏi nhanh (slide 9).",
+            en: "T explains the concepts with the electric motor diagram (slide 7); T asks groups of four to complete the table of 6 devices in 4 minutes (slide 8); T gives the sports example and a quick question (slide 9).",
+            noi: [["Look at the electric motor. Which part of the energy is useful? Which part is wasted?", "Nhìn động cơ điện. Phần năng lượng nào có ích? Phần nào hao phí?"], ["Work in groups of four. You have four minutes to complete the table.", "Làm việc nhóm bốn. Các em có bốn phút để điền bảng."]] },
+          thucHien: { vi: "Học sinh đọc hình, chỉ ra W_ci, W_hp; nhóm điền phiếu học tập; thảo luận cặp về ví dụ thời tiết lạnh.",
+            en: "Ss read the diagram and identify the useful and the wasted energy; groups complete the worksheet; pairs discuss the cold-weather example.",
+            noi: [["Use this sentence: “The useful energy is … and the wasted energy is …”.", "Dùng mẫu câu: “Năng lượng có ích là … và năng lượng hao phí là …”."]] },
+          baoCao: { vi: "Mỗi nhóm trình bày hai thiết bị; lớp nhận xét, chọn đáp án câu hỏi bàn là.",
+            en: "Each group presents two devices; the class comments and chooses the answer to the electric iron question.",
+            noi: [["Group one, please present the first two devices.", "Nhóm 1 trình bày hai thiết bị đầu tiên nhé."]] },
+          ketLuan: { vi: "GV chốt W_tp = W_ci + W_hp; hao phí chủ yếu thành nhiệt (ma sát, dây dẫn nóng); năng lượng có ích hay hao phí tuỳ mục đích sử dụng.",
+            en: "T concludes: E_total = E_useful + E_wasted; most wasted energy becomes heat (friction, hot wires); whether energy is useful or wasted depends on the purpose.",
+            noi: [["The total energy input equals the useful energy output plus the wasted energy.", "Năng lượng toàn phần bằng năng lượng có ích cộng năng lượng hao phí."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: Hiệu suất – khái niệm, biểu thức, hiệu suất thiết bị", en: "II. Efficiency: definition, formula and devices" }, slide: [9, 10], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức II: Hiệu suất – khái niệm, biểu thức, hiệu suất thiết bị", en: "II. Efficiency: definition, formula and devices" }, slide: [10, 11], tiet: 1,
         mucTieu: { vi: "Nêu được định nghĩa hiệu suất; viết H = W_ci / W_tp = P_ci / P_tp, động cơ nhiệt H = A / Q; giải thích vì sao H < 100%; so sánh hiệu suất một số thiết bị, đọc nhãn năng lượng.", en: "Define efficiency; write H = E_useful / E_total = P_useful / P_total and H = A / Q for a heat engine; explain why H < 100%; compare devices and read energy labels." },
         noiDung: { vi: "Khái niệm, biểu thức hiệu suất; câu hỏi nhanh động cơ 500 J → 400 J; biểu đồ hiệu suất gần đúng (động cơ điện ~90%, LED ~40%, sợi đốt ~5%); nhãn năng lượng 1–5 sao.", en: "The definition and formulas; the quick question 500 J → 400 J; the approximate efficiency chart (motor ~90%, LED ~40%, filament ~5%); 1–5 star energy labels." },
         sanPham: { vi: "Công thức trong vở; đáp án H = 80%; thứ tự thiết bị theo hiệu suất; lựa chọn đèn LED.", en: "Formulas in notebooks; the answer H = 80%; the devices ranked by efficiency; choosing the LED." },
         toChuc: {
-          chuyenGiao: "GV giảng khái niệm, biểu thức, động cơ nhiệt (slide 9); giao câu hỏi nhanh; chiếu biểu đồ, yêu cầu xếp thiết bị theo hiệu suất (slide 10).",
-          thucHien: "Học sinh chép công thức, tính H; đọc biểu đồ, thảo luận vì sao động cơ nhiệt và bóng sợi đốt có hiệu suất thấp.",
-          baoCao: "Học sinh trả lời câu hỏi nhanh, giải thích vì sao không thể có H = 120%; đọc nhãn năng lượng mẫu.",
-          ketLuan: "GV chốt H luôn < 100%, không có đơn vị; H càng lớn càng tiết kiệm; chọn thiết bị có nhãn nhiều sao. Hết tiết 1."
+          chuyenGiao: { vi: "GV giảng khái niệm, biểu thức, động cơ nhiệt (slide 10); giao câu hỏi nhanh; chiếu biểu đồ, yêu cầu xếp thiết bị theo hiệu suất (slide 11).",
+            en: "T explains the definition, the formula and the heat engine (slide 10); T gives a quick question; T shows the chart and asks Ss to rank the devices by efficiency (slide 11).",
+            noi: [["Efficiency is the useful energy output divided by the total energy input.", "Hiệu suất bằng năng lượng có ích chia cho năng lượng toàn phần."], ["Rank these devices from the most efficient to the least efficient.", "Xếp các thiết bị từ hiệu suất cao nhất đến thấp nhất."]] },
+          thucHien: { vi: "Học sinh chép công thức, tính H; đọc biểu đồ, thảo luận vì sao động cơ nhiệt và bóng sợi đốt có hiệu suất thấp.",
+            en: "Ss copy the formula and calculate H; they read the chart and discuss why heat engines and filament bulbs have low efficiency.",
+            noi: [["Copy the formula into your notebook.", "Chép công thức vào vở."]] },
+          baoCao: { vi: "Học sinh trả lời câu hỏi nhanh, giải thích vì sao không thể có H = 120%; đọc nhãn năng lượng mẫu.",
+            en: "Ss answer the quick question and explain why H = 120% is impossible; they read a sample energy label.",
+            noi: [["Can a machine have an efficiency of 120%? Why not?", "Máy có thể có hiệu suất 120% không? Vì sao không?"]] },
+          ketLuan: { vi: "GV chốt H luôn < 100%, không có đơn vị; H càng lớn càng tiết kiệm; chọn thiết bị có nhãn nhiều sao. Hết tiết 1.",
+            en: "T finalises: H is always less than 100% and has no unit; the higher H, the more energy we save; choose devices with more stars on the label. End of period 1.",
+            noi: [["Efficiency is always less than 100 percent. It has no unit.", "Hiệu suất luôn nhỏ hơn 100 phần trăm. Nó không có đơn vị."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức (tiếp): ví dụ cần cẩu, máy bơm; góc thí nghiệm", en: "Examples (crane, pump) and the experiment corner" }, slide: [11, 12], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức (tiếp): ví dụ cần cẩu, máy bơm; góc thí nghiệm", en: "Examples (crane, pump) and the experiment corner" }, slide: [12, 13], tiet: 2,
         mucTieu: { vi: "Tính hiệu suất của thiết bị điện và hệ thống cơ học; dùng mô phỏng và thí nghiệm thật để thấy năng lượng hao phí ở mỗi bước chuyển hoá, biết cách đo hiệu suất động cơ (khung 3439 NLc).", en: "Calculate the efficiency of electrical devices and machines; use a simulation and a real experiment to see the energy wasted at each step, and learn how to measure a motor's efficiency." },
         noiDung: { vi: "Ví dụ 1 cần cẩu (H = 75%), Ví dụ 2 máy bơm (P_ci = 300 W, P_tp = 500 W); PhET Energy Forms and Changes (so sánh bóng sợi đốt – huỳnh quang); video đo hiệu suất động cơ nâng vật (W_tp = UIt, W_ci = mgh).", en: "Example 1 crane (H = 75%), Example 2 pump (P_useful = 300 W, P_total = 500 W); PhET Energy Forms and Changes (incandescent vs fluorescent); the video on measuring a motor's efficiency (E_total = VIt, E_useful = mgh)." },
         sanPham: { vi: "Lời giải Ví dụ 1, 2; số gói năng lượng thành ánh sáng/nhiệt của hai bóng; hiệu suất tính từ số đo trong video.", en: "Solutions to Examples 1 and 2; chunk counts for the two bulbs; the efficiency worked out from the video readings." },
         toChuc: {
-          chuyenGiao: "GV cùng lớp giải Ví dụ 1, giao cặp giải Ví dụ 2 (slide 11); mở mô phỏng PhET và video, giao nhiệm vụ đếm gói năng lượng, ghi số đo (slide 12 – phần thêm, 7 phút).",
-          thucHien: "Học sinh giải ví dụ; quan sát mô phỏng, đếm gói năng lượng; xem video, ghi số đo, tính H.",
-          baoCao: "Đại diện cặp trình bày Ví dụ 2; nhóm nêu bóng đèn nào hiệu suất cao hơn và giá trị H của động cơ.",
-          ketLuan: "GV chốt cách tính: xác định W_ci, W_tp rồi lập tỉ số; ở mỗi bước chuyển hoá đều có hao phí, chủ yếu thành nhiệt."
+          chuyenGiao: { vi: "GV cùng lớp giải Ví dụ 1, giao cặp giải Ví dụ 2 (slide 12); mở mô phỏng PhET và video, giao nhiệm vụ đếm gói năng lượng, ghi số đo (slide 13 – phần thêm, 7 phút).",
+            en: "T solves Example 1 with the class and asks pairs to solve Example 2 (slide 12); T opens the PhET simulation and the video and asks Ss to count the energy chunks and record the readings (slide 13 – extra, 7 minutes).",
+            noi: [["Let's look at a worked example together.", "Cùng xem một ví dụ mẫu."], ["Count the energy chunks. How many become light? How many become heat?", "Đếm các gói năng lượng. Bao nhiêu gói thành ánh sáng? Bao nhiêu thành nhiệt?"]] },
+          thucHien: { vi: "Học sinh giải ví dụ; quan sát mô phỏng, đếm gói năng lượng; xem video, ghi số đo, tính H.",
+            en: "Ss solve the examples; they watch the simulation and count the energy chunks; they watch the video, record the readings and calculate H.",
+            noi: [["Record your readings in the table.", "Ghi số đo vào bảng."]] },
+          baoCao: { vi: "Đại diện cặp trình bày Ví dụ 2; nhóm nêu bóng đèn nào hiệu suất cao hơn và giá trị H của động cơ.",
+            en: "A pair presents Example 2; groups say which bulb is more efficient and give the efficiency of the motor.",
+            noi: [["Which bulb is more efficient? How do you know?", "Bóng nào có hiệu suất cao hơn? Sao em biết?"]] },
+          ketLuan: { vi: "GV chốt cách tính: xác định W_ci, W_tp rồi lập tỉ số; ở mỗi bước chuyển hoá đều có hao phí, chủ yếu thành nhiệt.",
+            en: "T sums up the method: identify the useful energy and the total energy, then take the ratio; at every energy conversion some energy is wasted, mostly as heat.",
+            noi: [["First find the useful energy and the total energy. Then divide.", "Trước hết tìm năng lượng có ích và năng lượng toàn phần. Rồi lập tỉ số."]] }
         } },
-      { ten: { vi: "Luyện tập: bài em bé chơi cầu trượt, câu 1, 2 SGK trang 108", en: "Practice: the child on a slide; textbook questions 1 and 2" }, slide: [13, 14], tiet: 2,
+      { ten: { vi: "Luyện tập: bài em bé chơi cầu trượt, câu 1, 2 SGK trang 108", en: "Practice: the child on a slide; textbook questions 1 and 2" }, slide: [14, 15], tiet: 2,
         mucTieu: { vi: "Vận dụng bảo toàn năng lượng và công thức hiệu suất cho chuyển động có ma sát; phân tích tiêu hao năng lượng ở động cơ đốt trong; đánh giá điện mặt trời ngoài tiêu chí hiệu suất.", en: "Apply energy conservation and the efficiency formula with friction; analyse energy losses in a car engine; judge solar power beyond efficiency." },
         noiDung: { vi: "Em bé 20 kg, cầu trượt 4 m, 40°, v = 3,2 m/s: W_t ≈ 514,2 J, W_đ = 102,4 J, F_ms ≈ 103 N, H ≈ 20%; câu 1 (động cơ ô tô), câu 2 (điện mặt trời) SGK.", en: "A 20 kg child, a 4 m slide at 40°, v = 3.2 m/s: E_p ≈ 514.2 J, E_k = 102.4 J, F_f ≈ 103 N, H ≈ 20%; textbook questions 1 (car engine) and 2 (solar power)." },
         sanPham: { vi: "Lời giải bài cầu trượt; câu trả lời nhóm cho câu 1, 2; đáp án câu hỏi nhanh (nguồn sạch, vô hạn).", en: "The slide solution; group answers to questions 1 and 2; the quick-question answer (clean, unlimited source)." },
         toChuc: {
-          chuyenGiao: "GV giao nhóm giải bài cầu trượt, nhắc chuyển máy tính sang độ (slide 13); nhóm 1, 2 làm câu 1, nhóm 3, 4 làm câu 2 (slide 14).",
-          thucHien: "Nhóm giải vào bảng phụ, xác định năng lượng toàn phần – có ích – hao phí; thảo luận câu hỏi SGK.",
-          baoCao: "Đại diện nhóm trình bày; lớp nhận xét, chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt: thế năng ban đầu là toàn phần, động năng cuối là có ích, phần chênh lệch là công thắng ma sát; hiệu suất không phải tiêu chí duy nhất khi chọn nguồn năng lượng."
+          chuyenGiao: { vi: "GV giao nhóm giải bài cầu trượt, nhắc chuyển máy tính sang độ (slide 14); nhóm 1, 2 làm câu 1, nhóm 3, 4 làm câu 2 (slide 15).",
+            en: "T asks groups to solve the playground slide problem and reminds them to set their calculators to degrees (slide 14); groups 1 and 2 do question 1, groups 3 and 4 do question 2 (slide 15).",
+            noi: [["Set your calculator to degrees, please.", "Các em chuyển máy tính sang chế độ độ."], ["Groups one and two, do question 1. Groups three and four, do question 2.", "Nhóm 1, 2 làm câu 1. Nhóm 3, 4 làm câu 2."]] },
+          thucHien: { vi: "Nhóm giải vào bảng phụ, xác định năng lượng toàn phần – có ích – hao phí; thảo luận câu hỏi SGK.",
+            en: "Groups solve the problem on a mini-board, identifying the total, useful and wasted energy; they discuss the textbook questions.",
+            noi: [["Which energy is the total energy input here?", "Ở đây năng lượng toàn phần là năng lượng nào?"]] },
+          baoCao: { vi: "Đại diện nhóm trình bày; lớp nhận xét, chọn đáp án câu hỏi nhanh.",
+            en: "A representative of each group presents; the class comments and chooses the answer to the quick question.",
+            noi: [["Do you agree with this group? Why or why not?", "Các em có đồng ý với nhóm này không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt: thế năng ban đầu là toàn phần, động năng cuối là có ích, phần chênh lệch là công thắng ma sát; hiệu suất không phải tiêu chí duy nhất khi chọn nguồn năng lượng.",
+            en: "T concludes: the initial potential energy is the total energy, the final kinetic energy is the useful energy, and the difference is the work done against friction; efficiency is not the only criterion when we choose an energy source.",
+            noi: [["The difference between the total energy and the useful energy is the energy lost to friction.", "Phần chênh lệch giữa năng lượng toàn phần và năng lượng có ích là năng lượng mất do ma sát."]] }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: chi phí điện, tìm kiếm thông tin, AI giảm hao phí", en: "Digital skills and AI: electricity costs, searching, AI and waste" }, slide: [15, 17], tiet: 2,
+      { ten: { vi: "Năng lực số và tích hợp AI: chi phí điện, tìm kiếm thông tin, AI giảm hao phí", en: "Digital skills and AI: electricity costs, searching, AI and waste" }, slide: [16, 18], tiet: 2,
         mucTieu: { vi: "Tính chi phí năng lượng bằng bảng tính (5.2.NC1b); tìm kiếm thông tin tin cậy, làm sản phẩm số tuyên truyền (1.1.NC1b, 4.4.NC1a); hiểu AI giúp phát hiện hao phí và đánh giá câu trả lời AI (NLa, NLc).", en: "Work out energy costs in a spreadsheet; search reliable sources and make a digital campaign product; see how AI finds waste and judge an AI answer." },
         noiDung: { vi: "Bảng tính sợi đốt 60 W – LED 8 W (9 kWh – 1,2 kWh; tiết kiệm 15 600 đ/tháng, giá minh hoạ); hình so sánh dòng năng lượng hai loại đèn; cách tìm kiếm thông minh; mô hình AI cho máy bơm; câu trả lời AI cài 2 lỗi.", en: "The 60 W filament vs 8 W LED spreadsheet (9 kWh vs 1.2 kWh; 15 600 VND saved per month, sample price); the energy flow figure for the two lamps; smart searching; an AI model for a water pump; an AI answer with 2 mistakes." },
         sanPham: { vi: "Bảng tính của nhóm; kế hoạch sản phẩm tuyên truyền (nộp Padlet ở nhà); ý tưởng giải pháp AI theo 3 bước; 2 lỗi của câu trả lời AI.", en: "Group spreadsheets; a plan for the campaign product (posted on Padlet at home); a 3-step AI idea; the 2 AI mistakes." },
         toChuc: {
-          chuyenGiao: "GV hướng dẫn gõ công thức bảng tính (slide 15); hướng dẫn tìm kiếm, giao sản phẩm tuyên truyền làm ở nhà (slide 16, 4 phút); giới thiệu mô hình AI, giao nhóm đề xuất giải pháp và tìm lỗi câu trả lời AI (slide 17).",
-          thucHien: "Nhóm gõ bảng tính trên điện thoại, đổi giá điện theo hoá đơn; thử từ khoá tìm kiếm; thảo luận giải pháp AI, tìm 2 lỗi.",
-          baoCao: "Nhóm báo cáo số tiền tiết kiệm một năm với 10 bóng LED; nêu giải pháp AI và các lỗi tìm được.",
-          ketLuan: "GV chốt: hiệu suất cao giúp tiết kiệm tiền và bảo vệ môi trường; số liệu phải có nguồn tin cậy; AI chỉ giảm hao phí, không tạo ra năng lượng và bản thân cũng tiêu tốn điện."
+          chuyenGiao: { vi: "GV hướng dẫn gõ công thức bảng tính (slide 16); hướng dẫn tìm kiếm, giao sản phẩm tuyên truyền làm ở nhà (slide 17, 4 phút); giới thiệu mô hình AI, giao nhóm đề xuất giải pháp và tìm lỗi câu trả lời AI (slide 18).",
+            en: "T shows how to type the spreadsheet formula (slide 16); T guides the online search and gives the energy-saving campaign product as homework (slide 17, 4 minutes); T introduces the AI model and asks groups to suggest solutions and find the mistakes in the AI answer (slide 18).",
+            noi: [["Type the formulas into cells C2 and D2, then copy them down.", "Gõ công thức vào ô C2 và D2 rồi sao chép xuống."], ["Read the AI answer carefully. Find two mistakes.", "Đọc kĩ câu trả lời của AI. Tìm hai lỗi."]] },
+          thucHien: { vi: "Nhóm gõ bảng tính trên điện thoại, đổi giá điện theo hoá đơn; thử từ khoá tìm kiếm; thảo luận giải pháp AI, tìm 2 lỗi.",
+            en: "Groups build the spreadsheet on a phone and change the electricity price to match their bill; they try search keywords; they discuss the AI solutions and find 2 mistakes.",
+            noi: [["Discuss with your group, then share with the class.", "Thảo luận trong nhóm rồi chia sẻ với cả lớp."]] },
+          baoCao: { vi: "Nhóm báo cáo số tiền tiết kiệm một năm với 10 bóng LED; nêu giải pháp AI và các lỗi tìm được.",
+            en: "Groups report how much money 10 LED bulbs save in a year; they present the AI solutions and the mistakes they found.",
+            noi: [["How much money can we save in one year?", "Một năm chúng ta tiết kiệm được bao nhiêu tiền?"]] },
+          ketLuan: { vi: "GV chốt: hiệu suất cao giúp tiết kiệm tiền và bảo vệ môi trường; số liệu phải có nguồn tin cậy; AI chỉ giảm hao phí, không tạo ra năng lượng và bản thân cũng tiêu tốn điện.",
+            en: "T concludes: high efficiency saves money and protects the environment; data must come from reliable sources; AI can only reduce waste – it does not create energy and it uses electricity itself.",
+            noi: [["AI can help us reduce wasted energy, but it cannot create energy.", "AI giúp giảm năng lượng hao phí nhưng không tạo ra năng lượng."]] }
         } },
-      { ten: { vi: "Luyện tập: trò chơi hộp quà bí mật", en: "Practice: the mystery boxes game" }, slide: [18, 18], tiet: 2,
+      { ten: { vi: "Luyện tập: trò chơi hộp quà bí mật", en: "Practice: the mystery boxes game" }, slide: [19, 19], tiet: 2,
         mucTieu: { vi: "Củng cố công thức hiệu suất, cách tính W_ci, W_tp, hiệu suất động cơ nhiệt; luyện đọc công thức bằng tiếng Anh.", en: "Practise the efficiency formulas, E_useful, E_total and heat engine efficiency; read a formula aloud in English." },
         noiDung: { vi: "8 hộp: khái niệm hiệu suất, 1 600 J, 500 J, nguyên nhân hao phí, H = 30%, việc làm ở nhà, đọc công thức tiếng Anh, hộp may mắn.", en: "8 boxes: the definition, 1 600 J, 500 J, causes of waste, H = 30%, actions at home, reading the formula in English, a lucky box." },
         sanPham: { vi: "Câu trả lời của các đội; bảng điểm.", en: "Team answers; the score board." },
         toChuc: {
-          chuyenGiao: "GV nêu luật chơi: mỗi đội chọn một hộp, trả lời trong 30 giây (slide 18).",
-          thucHien: "Các đội chọn hộp, thảo luận nhanh và trả lời.",
-          baoCao: "Đại diện đội trả lời; đội khác bổ sung nếu sai.",
-          ketLuan: "GV chốt đáp án từng hộp, cộng điểm, nhắc lại W_tp = W_ci / H."
+          chuyenGiao: { vi: "GV nêu luật chơi: mỗi đội chọn một hộp, trả lời trong 20 giây (slide 19, 4 phút).",
+            en: "T explains the rules: each team chooses a box and answers within 20 seconds (slide 19, 4 minutes).",
+            noi: [["Each team chooses a box. You have twenty seconds to answer.", "Mỗi đội chọn một hộp. Các em có 20 giây để trả lời."]] },
+          thucHien: { vi: "Các đội chọn hộp, thảo luận nhanh và trả lời.",
+            en: "The teams choose a box, discuss quickly and answer.",
+            noi: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."]] },
+          baoCao: { vi: "Đại diện đội trả lời; đội khác bổ sung nếu sai.",
+            en: "A representative of the team answers; another team corrects a wrong answer.",
+            noi: [["Is that right? Can another team help?", "Đúng chưa? Đội khác giúp được không?"]] },
+          ketLuan: { vi: "GV chốt đáp án từng hộp, cộng điểm, nhắc lại W_tp = W_ci / H.",
+            en: "T confirms the answer to each box, gives points and recalls E_total = E_useful / H.",
+            noi: [["Remember: the total energy equals the useful energy divided by the efficiency.", "Nhớ rằng: năng lượng toàn phần bằng năng lượng có ích chia cho hiệu suất."]] }
         } },
-      { ten: { vi: "Vận dụng: nâng cao hiệu suất trong đời sống", en: "Real life: improving efficiency" }, slide: [19, 19], tiet: 2,
+      { ten: { vi: "Vận dụng: nâng cao hiệu suất trong đời sống", en: "Real life: improving efficiency" }, slide: [20, 20], tiet: 2,
         mucTieu: { vi: "Đề xuất biện pháp cụ thể nâng cao hiệu suất thiết bị dùng hằng ngày; có ý thức tiết kiệm năng lượng.", en: "Suggest practical ways to make everyday devices more efficient; save energy." },
         noiDung: { vi: "Giảm ma sát, giảm toả nhiệt vô ích, chọn thiết bị hiệu suất cao, dùng đúng cách; hình xe đạp; câu hỏi nhanh tủ lạnh.", en: "Less friction, less useless heating, efficient devices, good habits; the bike figure; the fridge question." },
         sanPham: { vi: "Mẹo tiết kiệm năng lượng của từng cặp; đáp án câu hỏi tủ lạnh.", en: "An energy-saving tip from each pair; the fridge answer." },
         toChuc: {
-          chuyenGiao: "GV chiếu các biện pháp và hình xe đạp, giao câu hỏi tủ lạnh và yêu cầu mỗi cặp nêu một mẹo (slide 19).",
-          thucHien: "Học sinh thảo luận cặp, liên hệ thiết bị ở nhà.",
-          baoCao: "2–3 cặp nêu mẹo; lớp chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt các biện pháp; giao câu 3 và mục “Em có thể” trang 108 SGK làm ở nhà."
+          chuyenGiao: { vi: "GV chiếu các biện pháp và hình xe đạp, giao câu hỏi tủ lạnh và yêu cầu mỗi cặp nêu một mẹo (slide 20).",
+            en: "T shows the ways to improve efficiency and the bicycle diagram, gives the refrigerator question and asks each pair to suggest one tip (slide 20).",
+            noi: [["How can we make a bicycle more efficient?", "Làm sao để xe đạp có hiệu suất cao hơn?"], ["Work in pairs. Suggest one energy-saving tip for your home.", "Làm theo cặp. Đề xuất một mẹo tiết kiệm năng lượng cho gia đình."]] },
+          thucHien: { vi: "Học sinh thảo luận cặp, liên hệ thiết bị ở nhà.",
+            en: "Ss discuss in pairs and think about the devices at home.",
+            noi: [["Think about the devices in your house.", "Nghĩ về các thiết bị trong nhà em."]] },
+          baoCao: { vi: "2–3 cặp nêu mẹo; lớp chọn đáp án câu hỏi nhanh.",
+            en: "2–3 pairs share their tips; the class chooses the answer to the quick question.",
+            noi: [["Use this sentence: “We can reduce wasted energy by …”.", "Dùng mẫu câu: “Chúng ta có thể giảm năng lượng hao phí bằng cách …”."]] },
+          ketLuan: { vi: "GV chốt các biện pháp; giao câu 3 và mục “Em có thể” trang 108 SGK làm ở nhà.",
+            en: "T sums up the ways to improve efficiency; T gives question 3 and the “You can” task on page 108 of the textbook as homework.",
+            noi: [["To improve efficiency, we reduce wasted energy, for example by reducing friction.", "Để nâng cao hiệu suất, ta giảm hao phí, ví dụ giảm ma sát."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [20, 23], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [21, 24], tiet: 2,
         mucTieu: { vi: "Hệ thống thuật ngữ Anh – Việt và kiến thức chính của bài; giao nhiệm vụ về nhà.", en: "Review the English–Vietnamese terms and the key ideas; set homework." },
         noiDung: { vi: "Ghép thẻ 8 thuật ngữ; đúng/sai 6 câu (phần thêm); ghi nhớ W_tp = W_ci + W_hp, H = W_ci / W_tp, H = A / Q; bài tập tấm ván (H = 75%); đọc trước Bài 28.", en: "Matching 8 terms; 6 true/false statements (extra); the key formulas; the plank problem (H = 75%); read Lesson 28." },
         sanPham: { vi: "Kết quả ghép thẻ, thẻ Đúng/Sai; nhiệm vụ về nhà ghi trong vở.", en: "Matching results, TRUE/FALSE cards; homework in notebooks." },
         toChuc: {
-          chuyenGiao: "GV tổ chức ghép thẻ (slide 20), đúng/sai nếu còn giờ (slide 21 – phần thêm); chiếu tổng kết và nhiệm vụ về nhà (slide 22–23).",
-          thucHien: "Mỗi đội cử một bạn ghép thẻ; cả lớp giơ thẻ Đúng/Sai; học sinh ghi nhiệm vụ.",
-          baoCao: "Học sinh đọc to thuật ngữ, sửa câu sai; trả lời hai câu hỏi tổng kết.",
-          ketLuan: "GV chốt: hiệu suất luôn nhỏ hơn 100%, nâng cao hiệu suất bằng cách giảm hao phí; nhắc hoàn thành bảng tính chi phí điện và sản phẩm tuyên truyền (slide 15–16)."
+          chuyenGiao: { vi: "GV tổ chức ghép thẻ để kiểm tra nhanh từ khoá của bảng từ vựng (slide 21), đúng/sai nếu còn giờ (slide 22 – phần thêm); chiếu tổng kết và nhiệm vụ về nhà (slide 23–24).",
+            en: "T runs the card-matching game as a quick check of the key words from the vocabulary list (slide 21), the true-or-false game if there is time (slide 22 – extra), and shows the summary and homework (slides 23–24).",
+            noi: [["Let's check the new words. Come to the board and match the cards.", "Cùng kiểm tra từ mới. Em lên bảng ghép các thẻ."]] },
+          thucHien: { vi: "Mỗi đội cử một bạn ghép thẻ; cả lớp giơ thẻ Đúng/Sai; học sinh ghi nhiệm vụ.",
+            en: "Each team sends a student to match the cards; the class shows TRUE/FALSE cards; Ss write down the homework.",
+            noi: [["Read the English word aloud before you match it.", "Đọc to từ tiếng Anh trước khi ghép."]] },
+          baoCao: { vi: "Học sinh đọc to thuật ngữ, sửa câu sai; trả lời hai câu hỏi tổng kết.",
+            en: "Ss read the terms aloud and correct the false statements; they answer the two summary questions.",
+            noi: [["Why is it false? Can you correct it?", "Vì sao sai? Em sửa lại cho đúng được không?"]] },
+          ketLuan: { vi: "GV chốt: hiệu suất luôn nhỏ hơn 100%, nâng cao hiệu suất bằng cách giảm hao phí; nhắc hoàn thành bảng tính chi phí điện và sản phẩm tuyên truyền (slide 16–17).",
+            en: "T concludes: efficiency is always less than 100%, and we improve it by reducing wasted energy; T reminds Ss to finish the electricity cost spreadsheet and the campaign product (slides 16–17).",
+            noi: [["To sum up, efficiency tells us how much of the input energy is useful.", "Tóm lại, hiệu suất cho biết bao nhiêu phần năng lượng toàn phần là có ích."], ["For homework, finish your spreadsheet and your poster. See you next time.", "Về nhà hoàn thành bảng tính và áp phích. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -162,7 +324,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["efficiency", "/ɪˈfɪʃnsi/", "hiệu suất"], ["useful energy", "/ˈjuːsfl ˈenədʒi/", "năng lượng có ích"], ["wasted energy", "/ˈweɪstɪd ˈenədʒi/", "năng lượng hao phí"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 26). Tiết 1: khởi động hộp quà ôn Bài 26, câu hỏi thuỷ điện, I. Năng lượng có ích và hao phí, II. Hiệu suất, bảng hiệu suất thiết bị (slide 1–10). Tiết 2: ví dụ cần cẩu – máy bơm, góc thí nghiệm (mô phỏng PhET, video động cơ nâng vật), bài em bé chơi cầu trượt, câu 1–2 SGK, chi phí năng lượng, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố (slide 11–22). Nếu thiếu giờ: sản phẩm tuyên truyền (slide 16) giao về nhà; slide 12 (thí nghiệm) và slide 21 là phần thêm. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 26). Tiết 1: từ vựng, khởi động hộp quà ôn Bài 26, câu hỏi thuỷ điện, I. Năng lượng có ích và hao phí, II. Hiệu suất, bảng hiệu suất thiết bị (slide 1–11). Tiết 2: ví dụ cần cẩu – máy bơm, góc thí nghiệm (mô phỏng PhET, video động cơ nâng vật), bài em bé chơi cầu trượt, câu 1–2 SGK, chi phí năng lượng, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố (slide 12–23). Nếu thiếu giờ: sản phẩm tuyên truyền (slide 17) giao về nhà; slide 13 (thí nghiệm) và slide 22 là phần thêm. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -214,12 +376,50 @@ window.BAI_GIANG = {
       hoiGV: [["Have you seen an energy label on a fridge or an air conditioner?", "Em đã thấy nhãn năng lượng trên tủ lạnh hay máy điều hoà chưa?", "Yes – the label with stars (nhãn có các ngôi sao)."]],
       lenh: [["Each group, prepare one phone with a spreadsheet app.", "Mỗi nhóm chuẩn bị một điện thoại có ứng dụng bảng tính."]],
       tu: [["energy label", "/ˈenədʒi ˈleɪbl/", "nhãn năng lượng"], ["sustainable", "/səˈsteɪnəbl/", "bền vững"], ["infographic", "/ˌɪnfəʊˈɡræfɪk/", "đồ hoạ thông tin"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 4.4.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLa, NLc). Thực hiện ở slide 15 (bảng tính chi phí), slide 16 (tìm kiếm, sản phẩm tuyên truyền), slide 17 (AI)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 4.4.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLa, NLc). Thực hiện ở slide 16 (bảng tính chi phí), slide 17 (tìm kiếm, sản phẩm tuyên truyền), slide 18 (AI)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["efficiency", "hiệu suất", "The efficiency of a machine is the ratio of its useful energy output to its total energy input."],
+            ["useful energy (output)", "năng lượng có ích", "The useful energy output of a machine is the part of the input energy that actually does the intended job."],
+            ["total energy input", "năng lượng toàn phần", "The total energy input is all of the energy supplied to a machine, whether or not it is used usefully."],
+            ["wasted energy (energy loss)", "năng lượng hao phí", "Wasted energy is the part of the input energy that does not appear as useful output, usually because it is dissipated as heat."],
+            ["to dissipate (energy)", "tiêu tán, hao phí (năng lượng)", "In every real machine, some energy is dissipated as thermal energy because of friction."],
+            ["friction", "ma sát", "Friction between moving parts is one of the main reasons a machine cannot be 100% efficient."],
+            ["thermal energy (heat)", "nhiệt năng", "Most of the wasted energy in a machine is converted into thermal energy, which warms the machine and its surroundings."],
+            ["ideal machine", "máy lí tưởng", "An ideal machine would have an efficiency of 100%, with no energy dissipated as heat; no real machine achieves this."],
+            ["percentage", "phần trăm", "Efficiency is usually expressed as a percentage rather than as a decimal fraction."],
+            ["to convert (energy) into another form", "biến đổi (năng lượng) sang dạng khác", "As energy passes through a machine, part of it is converted into a useful form and part of it is converted into heat."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Hiệu suất của động cơ là 80 phần trăm.”", en: "Useful language: “The efficiency of the motor is 80 percent.”" },
+          { vi: "Mẫu câu: “Năng lượng toàn phần bằng năng lượng có ích cộng năng lượng hao phí.”", en: "Useful language: “The total energy input equals the useful energy output plus the wasted energy.”" },
+          { vi: "Mẫu câu: “Phần lớn năng lượng hao phí bị tiêu tán thành nhiệt do ma sát.”", en: "Useful language: “Most of the wasted energy is dissipated as heat because of friction.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: efficiency, dissipate, percentage.", "Nghe và nhắc lại: efficiency, dissipate, percentage."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “hiệu suất”?", "Từ nào có nghĩa là “hiệu suất”?", "Efficiency."], ["Can a real machine be 100% efficient?", "Máy thật có đạt hiệu suất 100% được không?", "No, only an ideal machine (không, chỉ máy lí tưởng)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["efficiency", "/ɪˈfɪʃnsi/", "hiệu suất"], ["dissipate", "/ˈdɪsɪpeɪt/", "tiêu tán, hao phí"], ["percentage", "/pəˈsentɪdʒ/", "phần trăm"], ["thermal energy", "/ˈθɜːml ˈenədʒi/", "nhiệt năng"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (efficiency, dissipate, percentage); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: efficiency, useful energy, wasted energy, total energy input, friction). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 20 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất."
     },
 
     /* ===== 4. Khởi động: hộp quà ===== */
     {
-      phut: 6,
+      phut: 4,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi: Hộp quà may mắn (ôn Bài 26)", en: "Game: Lucky boxes (review Lesson 26)" },
       khoi: [
@@ -251,7 +451,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which box do you choose?", "Em chọn hộp số mấy?", ""]],
       lenh: [["Raise your hand to choose a box.", "Giơ tay để chọn hộp."]],
       tu: [["lucky box", "/ˈlʌki bɒks/", "hộp quà may mắn"], ["equilibrium position", "/ˌiːkwɪˈlɪbriəm pəˈzɪʃn/", "vị trí cân bằng"]],
-      meo: "Theo PowerPoint của thầy, trò “Hộp quà may mắn” (5 câu ôn Bài 26; phần quà: cộng 1 điểm, tràng pháo tay, 9 điểm, chúc may mắn lần sau, cộng 2 điểm). Đã sửa đáp án câu 2: PowerPoint ghi C (cơ năng bằng không) – sai, đúng là động năng cực đại. Đã tính lại: 100 J; 5 m."
+      meo: "Theo PowerPoint của thầy, trò “Hộp quà may mắn” (5 câu ôn Bài 26; phần quà: cộng 1 điểm, tràng pháo tay, 9 điểm, chúc may mắn lần sau, cộng 2 điểm). Đã sửa đáp án câu 2: PowerPoint ghi C (cơ năng bằng không) – sai, đúng là động năng cực đại. Đã tính lại: 100 J; 5 m. Rà soát theo tài liệu tập huấn (13/12/2026): hộp quà giảm 6 → 4 phút (mở khoảng 4 hộp) để dành 4 phút cho slide từ vựng (slide 4); hộp quà bí mật ở tiết 2 giảm 5 → 4 phút để tiết 2 không quá 45 phút."
     },
 
     /* ===== 5. Câu hỏi mở đầu ===== */
@@ -533,7 +733,7 @@ window.BAI_GIANG = {
         ["Pause the video when the readings appear.", "Dừng video khi số đo hiện ra."]
       ],
       tu: [["chunk", "/tʃʌŋk/", "gói, phần"], ["incandescent bulb", "/ˌɪnkænˈdesnt bʌlb/", "bóng đèn sợi đốt"], ["fluorescent bulb", "/flɔːˈresnt bʌlb/", "bóng đèn huỳnh quang"], ["voltage", "/ˈvəʊltɪdʒ/", "hiệu điện thế"], ["current", "/ˈkʌrənt/", "cường độ dòng điện"]],
-      meo: "Slide thêm (Phụ lục I: tính hiệu suất của thiết bị điện và hệ thống cơ học; khung 3439 NLc: dùng mô phỏng PhET). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video tiếng Anh – có thể tắt tiếng và tự giảng). Điện năng W = U · I · t học sinh đã biết từ THCS; nhắc lại nhanh. Trong video số đo cụ thể chưa được kiểm tra khi rà soát – thầy/cô xem trước, ghi lại U, I, t, m, h để cả lớp cùng tính. Không có mạng: chỉ dùng phần nhận xét định tính và bảng hiệu suất ở slide 10.",
+      meo: "Slide thêm (Phụ lục I: tính hiệu suất của thiết bị điện và hệ thống cơ học; khung 3439 NLc: dùng mô phỏng PhET). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video tiếng Anh – có thể tắt tiếng và tự giảng). Điện năng W = U · I · t học sinh đã biết từ THCS; nhắc lại nhanh. Trong video số đo cụ thể chưa được kiểm tra khi rà soát – thầy/cô xem trước, ghi lại U, I, t, m, h để cả lớp cùng tính. Không có mạng: chỉ dùng phần nhận xét định tính và bảng hiệu suất ở slide 11.",
       them: true
     },
 
@@ -646,7 +846,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open a spreadsheet and type the formulas.", "Mở bảng tính và gõ công thức."], ["Change the price to the price on your family's electricity bill.", "Đổi giá điện theo hoá đơn tiền điện của gia đình em."]],
       tu: [["kilowatt-hour", "/ˈkɪləwɒt ˈaʊə(r)/", "ki-lô-oát giờ"], ["electricity bill", "/ɪˌlekˈtrɪsəti bɪl/", "hoá đơn tiền điện"], ["cost", "/kɒst/", "chi phí"]],
-      meo: "Theo năng lực số 5.2.NC1b (tính hiệu suất, tối ưu chi phí năng lượng từ số liệu thực tế) và yêu cầu “giải các bài toán thực tế… tính toán chi phí năng lượng dựa trên hiệu suất” của Phụ lục I. Giá 2 000 đ/kWh là SỐ LIỆU MINH HOẠ (giá điện sinh hoạt thực tế theo bậc thang) – cho học sinh dùng giá trên hoá đơn nhà mình. “60 W sợi đốt ≈ 8 W LED” là so sánh gần đúng; hình mới vl10-bai27/den-soi-dot-led.svg giải thích bằng hiệu suất gần đúng của slide 10 (60 · 5% = 3 W; 8 · 40% = 3,2 W ánh sáng). Đã tính lại: 9 kWh, 18 000 đ; 1,2 kWh, 2 400 đ; tiết kiệm 15 600 đ/tháng. Không có máy tính: tính bằng máy tính cầm tay."
+      meo: "Theo năng lực số 5.2.NC1b (tính hiệu suất, tối ưu chi phí năng lượng từ số liệu thực tế) và yêu cầu “giải các bài toán thực tế… tính toán chi phí năng lượng dựa trên hiệu suất” của Phụ lục I. Giá 2 000 đ/kWh là SỐ LIỆU MINH HOẠ (giá điện sinh hoạt thực tế theo bậc thang) – cho học sinh dùng giá trên hoá đơn nhà mình. “60 W sợi đốt ≈ 8 W LED” là so sánh gần đúng; hình mới vl10-bai27/den-soi-dot-led.svg giải thích bằng hiệu suất gần đúng của slide 11 (60 · 5% = 3 W; 8 · 40% = 3,2 W ánh sáng). Đã tính lại: 9 kWh, 18 000 đ; 1,2 kWh, 2 400 đ; tiết kiệm 15 600 đ/tháng. Không có máy tính: tính bằng máy tính cầm tay."
     },
 
     /* ===== 16. Tìm kiếm – sản phẩm tuyên truyền ===== */
@@ -720,7 +920,7 @@ window.BAI_GIANG = {
 
     /* ===== 18. Hộp quà luyện tập ===== */
     {
-      phut: 5,
+      phut: 4,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
       tieu: { vi: "Trò chơi: Hộp quà bí mật", en: "Game: Mystery boxes" },
       khoi: [
@@ -756,7 +956,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
       lenh: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."]],
       tu: [["standby", "/ˈstændbaɪ/", "chế độ chờ"], ["mystery box", "/ˈmɪstəri bɒks/", "hộp quà bí mật"]],
-      meo: "Câu hỏi ôn các ý chính của bài (người soạn đặt). Đã tính lại: 1 600 J; 500 J; 30%."
+      meo: "Câu hỏi ôn các ý chính của bài (người soạn đặt). Đã tính lại: 1 600 J; 500 J; 30%. Rà soát theo tài liệu tập huấn (13/12/2026): còn 4 phút – mở khoảng 5–6 hộp, 20 giây mỗi hộp."
     },
 
     /* ===== 19. Vận dụng: nâng cao hiệu suất ===== */
@@ -793,7 +993,7 @@ window.BAI_GIANG = {
       hoiGV: [["Name one device at home that you can use more efficiently. How?", "Nêu một thiết bị ở nhà em có thể dùng hiệu quả hơn. Bằng cách nào?", "Free answer – e.g. the fridge: don't open the door too often (học sinh tự trả lời)."]],
       lenh: [["Tell your partner one energy-saving tip.", "Nói với bạn bên cạnh một mẹo tiết kiệm năng lượng."]],
       tu: [["insulate", "/ˈɪnsjuleɪt/", "cách nhiệt"], ["grease", "/ɡriːs/", "mỡ bôi trơn"], ["rolling resistance", "/ˈrəʊlɪŋ rɪˈzɪstəns/", "lực cản lăn"], ["compressor", "/kəmˈpresə(r)/", "máy nén"]],
-      meo: "Theo yêu cầu Phụ lục I “đề xuất các biện pháp cụ thể để cải thiện hiệu suất… thiết bị sử dụng hằng ngày” và trang bài học (mục nâng cao hiệu suất). PowerPoint của thầy giao phần Vận dụng làm ở nhà (câu 3 và mục “Em có thể” trang 108 SGK) – xem slide 22. Rà soát 13/12/2026: câu hỏi nhanh đổi từ xe đạp sang tủ lạnh vì hình xe đạp mới đã nêu sẵn đáp án câu cũ."
+      meo: "Theo yêu cầu Phụ lục I “đề xuất các biện pháp cụ thể để cải thiện hiệu suất… thiết bị sử dụng hằng ngày” và trang bài học (mục nâng cao hiệu suất). PowerPoint của thầy giao phần Vận dụng làm ở nhà (câu 3 và mục “Em có thể” trang 108 SGK) – xem slide 23. Rà soát 13/12/2026: câu hỏi nhanh đổi từ xe đạp sang tủ lạnh vì hình xe đạp mới đã nêu sẵn đáp án câu cũ."
     },
 
     /* ===== 20. Củng cố: ghép thẻ ===== */
@@ -821,7 +1021,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is efficiency?", "Hiệu suất là gì?", "Useful energy divided by total energy (tỉ số năng lượng có ích và toàn phần)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép"]],
-      meo: "Thuật ngữ theo trang bài học. Mỗi đội cử 1 bạn lên ghép; đội ghép nhanh và đọc đúng được cộng điểm."
+      meo: "Thuật ngữ theo trang bài học; rà soát 13/12/2026: 5 cặp (efficiency, useful energy, wasted energy, total energy input, friction) là từ khoá của bảng từ vựng (slide 4) – dùng để kiểm tra nhanh từ vựng cuối bài. Mỗi đội cử 1 bạn lên ghép; đội ghép nhanh và đọc đúng được cộng điểm."
     },
 
     /* ---- Thêm: đúng hay sai ---- */
@@ -872,7 +1072,7 @@ window.BAI_GIANG = {
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
           { vi: "Câu 3 và mục “Em có thể” trang 108 SGK.", en: "Question 3 and “You can” on page 108 of the textbook." },
-          { vi: "Hoàn thành bảng tính chi phí điện của gia đình (slide 15) và sản phẩm tuyên truyền nộp lên Padlet (slide 16).", en: "Finish your family's electricity cost spreadsheet (slide 15) and post your campaign product on Padlet (slide 16)." },
+          { vi: "Hoàn thành bảng tính chi phí điện của gia đình (slide 16) và sản phẩm tuyên truyền nộp lên Padlet (slide 17).", en: "Finish your family's electricity cost spreadsheet (slide 16) and post your campaign product on Padlet (slide 17)." },
           { vi: "Bài tập: kéo thùng hàng 50 kg lên sàn xe cao 1,5 m theo tấm ván dài 5 m bằng lực 200 N song song mặt ván; g = 10 m/s². Tính hiệu suất. (Đáp số: H = 750 / 1 000 = 75%)", en: "Problem: a 50 kg box is pulled up a 5 m plank onto a truck 1.5 m high with a 200 N force along the plank; g = 10 m/s². Find the efficiency. (Answer: H = 750 / 1 000 = 75%)" },
           { vi: "Đọc trước Bài 28. Động lượng.", en: "Read Lesson 28. Momentum." }
         ] }

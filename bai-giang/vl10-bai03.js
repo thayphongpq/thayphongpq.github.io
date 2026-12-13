@@ -11,9 +11,9 @@
    - Trang bài học bai/vl10-b03-sai-so-phep-do.json (tên tiếng Anh của bài, thuật ngữ).
    Hình: vl10-bai03/sai-so.svg (vẽ lại song ngữ từ ../bai/hinh/vl10-b03-sai-so.svg), vl10-bai03/so-do-xe.svg; hình mới vl10-bai03/hai-thuoc.svg (VD1, vẽ lại
    theo ý Hình 3.3, bút chì dài 7,3 cm là số liệu minh hoạ), vl10-bai03/du-lieu-dau-ra.svg (sơ đồ NLd).
-   Rà soát 13/12/2026: kiểm lại toàn bộ số liệu (không thấy sai); hình sai số slide 9 vẽ lại song ngữ thành
+   Rà soát 13/12/2026: kiểm lại toàn bộ số liệu (không thấy sai); hình sai số slide 10 vẽ lại song ngữ thành
    vl10-bai03/sai-so.svg (thay ../bai/hinh/vl10-b03-sai-so.svg: dấu gạch trên chữ t hiển thị lỗi, thiếu phần tách sai số);
-   thêm hình vl10-bai03/so-do-xe.svg (slide 12); thêm slide 14 thí nghiệm (PhET Pendulum Lab + video lỗi thị sai);
+   thêm hình vl10-bai03/so-do-xe.svg (slide 13); thêm slide 15 thí nghiệm (PhET Pendulum Lab + video lỗi thị sai);
    đánh lại số slide trong mẹo; thêm khbd.
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch; `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
@@ -26,8 +26,9 @@
      (0,0005 m; 0,005 s) như PowerPoint.
    - PowerPoint có một dòng "a. = 0,25 cm; b. = 0,05 cm" sau Phiếu 2 (không rõ ví dụ) – không đưa vào; VD1 dùng
      0,5 cm và 0,05 cm theo slide VD1 của PowerPoint.
-   - Bảng dụng cụ đo (slide 6): độ chia nhỏ nhất là giá trị thường gặp ở phòng thí nghiệm, thầy/cô đối chiếu thiết bị
-     của trường. */
+   - Bảng dụng cụ đo (slide 7): độ chia nhỏ nhất là giá trị thường gặp ở phòng thí nghiệm, thầy/cô đối chiếu thiết bị
+     của trường.
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl10-bai03",
   tomTat: "../#/bai/bai-3-thuc-hanh-tinh-sai-so-trong-phep-do-ghi-ket-qua-do",
@@ -46,86 +47,235 @@ window.BAI_GIANG = {
         { vi: "Nhóm 4 bạn: bảng nhóm, bút dạ; một máy tính hoặc điện thoại có bảng tính (nếu nhà trường cho phép).", en: "Groups of four: a group board and markers; one computer or phone with a spreadsheet app (if the school allows)." }
       ]
     },
+    /* Theo mẫu tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10; tài liệu không có bài tương ứng) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ, tên dụng cụ đo và cách đọc kết quả “A = Ā ± ΔA” bằng tiếng Anh. Lớp khá: Mức 3 – các nhóm trình bày báo cáo thực hành đo tốc độ xe đồ chơi bằng tiếng Anh (chương Mở đầu không có dự án cuối chương trong tài liệu). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list, the names of the instruments and how to read “A = Ā ± ΔA” aloud in English. Stronger classes: Level 3 – groups present their practical report on the speed of a toy car in English (the guide has no end-of-chapter project for the Introduction chapter). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá do tổ biên soạn theo mẫu bảng từ vựng trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng).",
+      tuVung: [
+        { tu: "measurement", am: "/ˈmeʒəmənt/", nghia: "phép đo", cau: "A measurement compares a quantity with a unit of the same kind." },
+        { tu: "direct measurement", am: "/dəˈrekt ˈmeʒəmənt/", nghia: "phép đo trực tiếp", cau: "Measuring the length of a book with a ruler is a direct measurement." },
+        { tu: "indirect measurement", am: "/ˌɪndəˈrekt ˈmeʒəmənt/", nghia: "phép đo gián tiếp", cau: "Finding the speed v = s / t from s and t is an indirect measurement." },
+        { tu: "range / smallest division", am: "/reɪndʒ/ · /ˈsmɔːlɪst dɪˈvɪʒn/", nghia: "giới hạn đo / độ chia nhỏ nhất", cau: "This ruler has a range of 30 cm and a smallest division of 1 mm." },
+        { tu: "instrument error", am: "/ˈɪnstrəmənt ˈerə(r)/", nghia: "sai số dụng cụ", cau: "The instrument error is usually half of the smallest division." },
+        { tu: "set to zero", am: "/set tə ˈzɪərəʊ/", nghia: "hiệu chỉnh về số 0", cau: "Set the newton meter to zero before you hang the weight on it." },
+        { tu: "systematic error", am: "/ˌsɪstəˈmætɪk ˈerə(r)/", nghia: "sai số hệ thống", cau: "A balance that is not set to zero gives a systematic error." },
+        { tu: "random error", am: "/ˈrændəm ˈerə(r)/", nghia: "sai số ngẫu nhiên", cau: "We measure many times and take the mean to reduce random error." },
+        { tu: "mean value", am: "/miːn ˈvæljuː/", nghia: "giá trị trung bình", cau: "The mean value of 24.1 cm, 24.3 cm and 24.2 cm is 24.2 cm." },
+        { tu: "absolute error", am: "/ˈæbsəluːt ˈerə(r)/", nghia: "sai số tuyệt đối", cau: "The absolute error ΔA has the same unit as the quantity A." },
+        { tu: "relative error", am: "/ˈrelətɪv ˈerə(r)/", nghia: "sai số tỉ đối", cau: "A smaller relative error means a more accurate measurement." },
+        { tu: "significant figure", am: "/sɪɡˈnɪfɪkənt ˈfɪɡə(r)/", nghia: "chữ số có nghĩa", cau: "The number 0.0260 has three significant figures." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Mô tả cách đo", en: "Describing how to measure" }, mau: ["First, we set the stopwatch to zero. Then we measure the time five times.", "We measure the distance directly with a tape measure."] },
+          { chucNang: { vi: "Phân loại, so sánh sai số", en: "Classifying and comparing errors" }, mau: ["This is a systematic error because it is repeated in every measurement.", "The relative error of t is larger than the relative error of s."] },
+          { chucNang: { vi: "Đọc và ghi kết quả đo", en: "Reading and recording results" }, mau: ["The mean value of t is 3.514 seconds.", "The speed is 0.185 plus or minus 0.002 metres per second."] },
+          { chucNang: { vi: "Giải thích nguyên nhân, đề xuất cách khắc phục", en: "Explaining causes and suggesting improvements" }, mau: ["The results are different because of our reaction time.", "To reduce random error, we should measure many times and take the mean."] }
+        ],
+        through: { vi: "Học sinh nói và viết tiếng Anh khi gọi tên dụng cụ và đọc độ chia nhỏ nhất, phân loại sai số theo mẫu “This is a … error because …”, đọc to kết quả “A equals A bar plus or minus delta A”, trình bày bảng số liệu của nhóm, trả lời hộp quà và viết phiếu ra lớp.", en: "Ss produce English when they name the instruments and read the smallest division, classify errors with “This is a … error because …”, read results aloud (“A equals A bar plus or minus delta A”), present their group's data table, answer the mystery boxes and write the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Phép đo trực tiếp, gián tiếp; dụng cụ đo cơ bản (giới hạn đo, độ chia nhỏ nhất); sai số hệ thống, sai số ngẫu nhiên; sai số tuyệt đối, sai số tỉ đối; chữ số có nghĩa, cách ghi kết quả; sai số của phép đo gián tiếp; thực hành đo tốc độ xe đồ chơi.", en: "Direct and indirect measurements; basic instruments (range, smallest division); systematic and random errors; absolute and relative errors; significant figures and how to write results; errors of indirect measurements; a practical on the speed of a toy car." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để mô tả cách đo, phân loại sai số, đọc kết quả và giải thích nguyên nhân sai số.", en: "Use the key words and the sentence frames in b) to describe measuring, classify errors, read results and explain the causes of errors." },
+        cognition: { vi: "Phân loại phép đo, loại sai số; tính giá trị trung bình, sai số tuyệt đối, tỉ đối; so sánh độ chính xác của các phép đo; đánh giá số liệu nghi ngờ ghi nhầm (liên hệ dữ liệu cho AI).", en: "Classify measurements and errors; calculate mean values, absolute and relative errors; compare how accurate measurements are; judge a reading that may be a mistake (link to data for AI)." },
+        culture: { vi: "Trung thực, khách quan khi ghi số liệu; làm việc nhóm có phân vai; liên hệ đo đạc trong đời sống (cân hàng ở chợ chưa chỉnh về số 0, bấm giờ thi chạy ở trường).", en: "Honesty and objectivity with data; group work with clear roles; measuring in daily life (a market scale not set to zero, timing a school running race)." }
+      },
+      phieu: {
+        tomTat: [
+          "A measurement compares a quantity with a unit. In a direct measurement we read the value on an instrument; in an indirect measurement we calculate it with a formula.",
+          "Before measuring, check the range and the smallest division, and set the instrument to zero. The instrument error is usually half of the smallest division.",
+          "A systematic error is repeated in every measurement; a random error makes the results scatter around the mean value. To reduce random error, measure many times and take the mean.",
+          "Mean value: Ā = (A₁ + A₂ + … + Aₙ)/n. Absolute error: ΔA = ΔĀ + ΔA_dc. Relative error: δA = ΔA/Ā · 100%. Write the result as A = Ā ± ΔA.",
+          "Round the absolute error to one or two significant figures, then round the mean value to the same decimal place. For a sum or difference, add the absolute errors; for a product or quotient, add the relative errors."
+        ],
+        viDu: {
+          de: "A student times a ball rolling down a slope five times with a stopwatch whose smallest division is 0.01 s: 2.03 s, 2.05 s, 2.01 s, 2.03 s, 2.03 s. Find the mean time, the absolute error and the relative error, and write the result.",
+          buoc: [
+            "Step 1 – Find the mean value: t̄ = (2.03 + 2.05 + 2.01 + 2.03 + 2.03) / 5 = 10.15 / 5 = 2.03 s.",
+            "Step 2 – Find the absolute error: Δt₁…Δt₅ = 0; 0.02; 0.02; 0; 0 s, so Δt̄ = 0.04 / 5 = 0.008 s. The instrument error is 0.01 / 2 = 0.005 s, so Δt = 0.008 + 0.005 = 0.013 s.",
+            "Step 3 – Find the relative error and write the result: δt = 0.013 / 2.03 · 100% ≈ 0.64%. Rounding Δt to one significant figure: t = 2.03 ± 0.01 s."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "Which of the following is an indirect measurement?", chon: ["Measuring the mass of a bag with a balance.", "Measuring the length of a desk with a tape measure.", "Finding the density of a stone from its mass and its volume.", "Measuring the time of a race with a stopwatch."], dung: 2, dap: "C. The density D = m/V is calculated with a formula from m and V, which are measured directly." },
+          { loai: "ghep", de: "Match each term with its meaning.", cap: [["systematic error", "an error that follows a pattern and is repeated in every measurement"], ["random error", "an error that makes the results scatter around the mean value"], ["absolute error", "the error with the same unit as the quantity, written after the ± sign"], ["relative error", "the absolute error divided by the mean value, as a percentage"]], dap: "1 – repeated in every measurement; 2 – results scatter around the mean; 3 – same unit, written after ±; 4 – absolute error divided by the mean value, as a percentage." },
+          { loai: "dien", de: "Fill in the blanks: To reduce random error, we measure ______ times and take the ______ value. The instrument error is usually ______ of the smallest division. Before measuring, we set the instrument to ______.", dap: "many; mean; half; zero." },
+          { loai: "dungSai", de: "Decide whether each statement is true or false.", y: [
+            { en: "The relative error shows how accurate a measurement is.", dung: true },
+            { en: "Measuring many times removes a systematic error.", dung: false },
+            { en: "The absolute error has the same unit as the measured quantity.", dung: true },
+            { en: "The number 0.0050 has four significant figures.", dung: false }
+          ], dap: "a True. b False: measuring many times reduces random error; a systematic error needs setting to zero or a better instrument. c True. d False: the zeros at the front are not significant, so 0.0050 has two significant figures (5 and the last 0)." },
+          { loai: "chon", de: "The mean time is 2.031 s and the absolute error is 0.013 s. Which result is written correctly with the error rounded to one significant figure?", chon: ["t = 2.031 ± 0.013 s", "t = 2.031 ± 0.01 s", "t = 2.03 ± 0.01 s", "t = 2.0 ± 0.01 s"], dung: 2, dap: "C. Round the error first: 0.013 s ≈ 0.01 s (two decimal places), then round the mean to two decimal places: 2.03 s." },
+          { loai: "tinh", de: "The mass of an object is measured four times with an electronic balance whose smallest division is 0.1 g: 25.3 g, 25.5 g, 25.4 g, 25.4 g. Find the mean mass, the absolute error and the relative error, and write the result.", dap: "m̄ = (25.3 + 25.5 + 25.4 + 25.4) / 4 = 25.4 g. Δm₁…Δm₄ = 0.1; 0.1; 0; 0 g → Δm̄ = 0.2 / 4 = 0.05 g. Instrument error = 0.05 g → Δm = 0.05 + 0.05 = 0.10 g. δm = 0.10 / 25.4 · 100% ≈ 0.39%. Result: m = 25.4 ± 0.1 g." },
+          { loai: "tinh", de: "A toy car travels s = 1.20 ± 0.01 m in t = 2.40 ± 0.02 s. Calculate its speed v = s/t, the relative error and the absolute error of v, and write the result.", dap: "v̄ = 1.20 / 2.40 = 0.500 m/s. δv = δs + δt = 0.01/1.20 + 0.02/2.40 ≈ 0.83% + 0.83% ≈ 1.7%. Δv = 0.500 × 0.0167 ≈ 0.008 m/s. Result: v = 0.500 ± 0.008 m/s." },
+          { loai: "giaiThich", de: "To find the period of a pendulum, a student times 10 oscillations and divides by 10 instead of timing just one oscillation. Explain why this is better.", dap: "The main error comes from the reaction time when we start and stop the stopwatch, and it is about the same for one oscillation or for ten. When we divide the time of 10 oscillations by 10, this error is also divided by 10, so the absolute and relative errors of the period are about 10 times smaller." }
+        ],
+        nguon: "Phiếu do tổ biên soạn theo mẫu Worksheet (Summary – Worked example – Questions) trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng); nội dung theo SGK KNTT Bài 3 và các slide của bài giảng; số liệu ví dụ và câu tính do tổ đặt, đã tự kiểm tra mọi đáp số."
+      },
+      docCongThuc: [
+        ["Ā = (A₁ + A₂ + … + Aₙ)/n", "A bar equals A one plus A two plus … plus A n, all over n", "The mean value of n measurements."],
+        ["ΔAᵢ = |Ā − Aᵢ|", "delta A i equals the absolute value of A bar minus A i", "The absolute error of each measurement."],
+        ["ΔA = ΔĀ + ΔA_dc", "delta A equals delta A bar plus the instrument error", "The absolute error of the measurement: the mean absolute error plus the instrument error."],
+        ["δA = ΔA/Ā · 100%", "small delta A equals delta A over A bar, times one hundred per cent", "The relative error: it shows how accurate the measurement is."],
+        ["A = Ā ± ΔA", "A equals A bar plus or minus delta A", "How to write the result of a measurement."],
+        ["v = s/t → δv = δs + δt", "v equals s over t, so small delta v equals small delta s plus small delta t", "For a quotient (or a product), add the relative errors."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Phân biệt phép đo trực tiếp, gián tiếp; sai số hệ thống, sai số ngẫu nhiên và nêu cách khắc phục.", en: "Tells direct from indirect measurements and systematic from random errors, and says how to reduce them." },
+          { vi: "Tính đúng giá trị trung bình, sai số tuyệt đối (cộng sai số dụng cụ), sai số tỉ đối; tính sai số của phép đo gián tiếp.", en: "Calculates the mean value, the absolute error (with the instrument error) and the relative error correctly; finds the error of an indirect measurement." },
+          { vi: "Ghi kết quả đúng dạng A = Ā ± ΔA, làm tròn đúng chữ số có nghĩa; ghi số liệu trung thực.", en: "Writes results as A = Ā ± ΔA with correct rounding and significant figures; records data honestly." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: direct / indirect measurement, systematic error, random error, absolute error, relative error, mean value.", en: "Uses the key words correctly: direct / indirect measurement, systematic error, random error, absolute error, relative error, mean value." },
+          { vi: "Đọc to được kết quả đo (“… plus or minus …”) và phân loại sai số theo mẫu “This is a … error because …”.", en: "Reads results aloud (“… plus or minus …”) and classifies errors with “This is a … error because …”." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết kết quả bằng tiếng Anh rồi đọc to: t̄ = 1,52 s; Δt = 0,02 s.", en: "Write the result in English and read it aloud: t̄ = 1.52 s; Δt = 0.02 s." },
+          { vi: "Một cái cân chưa chỉnh về số 0. Đây là sai số gì? Khắc phục thế nào?", en: "A balance is not set to zero. What kind of error is this? How can you fix it?" },
+          { vi: "Ghép từ với nghĩa: systematic error, random error, absolute error, relative error – sai số ngẫu nhiên, sai số tỉ đối, sai số hệ thống, sai số tuyệt đối.", en: "Match the words with their meanings: systematic error, random error, absolute error, relative error." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Tạo nhu cầu học: vì sao nhiều lần đo cùng một đại lượng cho kết quả khác nhau và phải ghi kết quả thế nào.", en: "Raise the question: why repeated measurements differ and how to write the result." },
         noiDung: { vi: "Mục tiêu, năng lực số và AI trong bài; tình huống ba bạn đo quyển sách được 24,1 cm; 24,3 cm; 24,2 cm.", en: "Objectives, digital skills and AI; three students measure a book: 24.1 cm, 24.3 cm, 24.2 cm." },
         sanPham: { vi: "Dự đoán của học sinh về nguyên nhân sai khác; lựa chọn cách ghi 24,2 ± 0,1 cm.", en: "Students' guesses about the causes; the choice 24.2 ± 0.1 cm." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 3 phút); chiếu tình huống ba bạn đo quyển sách, hỏi vì sao kết quả khác nhau và nên ghi thế nào (slide 4).",
-          thucHien: "Học sinh suy nghĩ cá nhân, trao đổi cặp, chọn một đáp án.",
-          baoCao: "2–3 học sinh nêu lí do lựa chọn; lớp biểu quyết đáp án.",
-          ketLuan: "GV chốt: phép đo nào cũng có sai số; kết quả ghi bằng giá trị trung bình kèm sai số; vào bài."
+          chuyenGiao: { vi: "GV giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 2 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); chiếu tình huống ba bạn đo quyển sách, hỏi vì sao kết quả khác nhau và nên ghi thế nào (slide 5, 1 phút).",
+            en: "T introduces the lesson, the objectives, digital skills and AI (slides 1–3, 2 minutes); T hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T shows three students' results for one book and asks why they differ and how to write the length (slide 5, 1 minute).",
+            noi: [["Good morning, class. Today we learn Lesson 3: measurement errors.", "Chào cả lớp. Hôm nay chúng ta học Bài 3: sai số trong phép đo."], ["Here is the vocabulary list. Take two minutes to read the third column.", "Đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Three students measure one book. Why are the results different?", "Ba bạn đo một quyển sách. Vì sao kết quả khác nhau?"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; suy nghĩ cá nhân, chọn một cách ghi kết quả.",
+            en: "Ss read the vocabulary list and repeat the words after T; Ss think alone and choose one way to write the result.",
+            noi: [["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Guess first, then we will check.", "Đoán trước đã, rồi chúng ta kiểm tra."]] },
+          baoCao: { vi: "Cả lớp giơ tay bình chọn đáp án; 1–2 học sinh nêu lí do (khuyến khích dùng mẫu câu “The mean value is …”).",
+            en: "The class votes by raising hands; 1–2 Ss give a reason (encourage the frame “The mean value is …”).",
+            noi: [["Hands up for answer A.", "Ai chọn A giơ tay."], ["Why do you choose it?", "Vì sao em chọn đáp án đó?"]] },
+          ketLuan: { vi: "GV chốt: phép đo nào cũng có sai số; kết quả ghi bằng giá trị trung bình kèm sai số; vào bài.",
+            en: "T concludes: every measurement has an error; we write the mean value with its error; T moves on to the lesson.",
+            noi: [["Nobody is cheating. Every measurement has an error.", "Không ai gian lận cả. Phép đo nào cũng có sai số."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Phép đo trực tiếp, gián tiếp và dụng cụ đo (Phiếu 1)", en: "Direct and indirect measurements; measuring instruments (Worksheet 1)" }, slide: [5, 6], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Phép đo trực tiếp, gián tiếp và dụng cụ đo (Phiếu 1)", en: "Direct and indirect measurements; measuring instruments (Worksheet 1)" }, slide: [6, 7], tiet: 1,
         mucTieu: { vi: "Phân biệt phép đo trực tiếp và gián tiếp; biết giới hạn đo, độ chia nhỏ nhất và sai số dụng cụ của một số dụng cụ đo cơ bản.", en: "Tell direct from indirect measurements; know the range, smallest division and instrument error of basic instruments." },
         noiDung: { vi: "Bảng so sánh trực tiếp – gián tiếp (D = m/V, v = s/t); Phiếu 1 – Câu 2 (đo tốc độ xe đồ chơi); bảng dụng cụ đo độ dài, lực, thời gian, nhiệt độ, khối lượng.", en: "The direct–indirect table (D = m/V, v = s/t); Worksheet 1, Question 2 (speed of a toy car); the instrument table." },
         sanPham: { vi: "Phiếu học tập 1 hoàn chỉnh; câu trả lời “sai số dụng cụ nhiệt kế chia 1 °C là 0,5 °C”.", en: "Completed Worksheet 1; the answer “0.5 °C” for a thermometer with 1 °C divisions." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng so sánh (slide 5), giao cặp đôi làm Phiếu 1 trong 2 phút; cho học sinh quan sát dụng cụ thật và tìm độ chia nhỏ nhất (slide 6).",
-          thucHien: "Học sinh thảo luận cặp, phân loại ví dụ trực tiếp – gián tiếp; đọc độ chia nhỏ nhất trên dụng cụ.",
-          baoCao: "Đại diện cặp trình bày Câu 2 (các bước đo tốc độ xe); học sinh trả lời câu hỏi về sai số dụng cụ.",
-          ketLuan: "GV chốt định nghĩa phép đo trực tiếp, gián tiếp; sai số dụng cụ thường lấy bằng nửa độ chia nhỏ nhất (dụng cụ hiện số: theo nhà sản xuất)."
+          chuyenGiao: { vi: "GV chiếu bảng so sánh (slide 6), giao cặp đôi làm Phiếu 1 trong 2 phút; cho học sinh tự đọc bảng dụng cụ đo, quan sát dụng cụ trên bàn và tìm độ chia nhỏ nhất (slide 7, 1 phút).",
+            en: "T shows the comparison table (slide 6) and gives pairs 2 minutes for Worksheet 1; Ss read the instrument table by themselves, look at the instrument on their desk and find its smallest division (slide 7, 1 minute).",
+            noi: [["Work in pairs. Is it a direct or an indirect measurement?", "Làm theo cặp. Đây là phép đo trực tiếp hay gián tiếp?"], ["Look at the instrument on your desk. Find its smallest division.", "Quan sát dụng cụ trên bàn. Tìm độ chia nhỏ nhất của nó."]] },
+          thucHien: { vi: "Học sinh thảo luận cặp, phân loại ví dụ trực tiếp – gián tiếp; đọc độ chia nhỏ nhất trên dụng cụ.",
+            en: "Ss discuss in pairs and sort the examples into direct and indirect measurements; Ss read the smallest division on the instrument." },
+          baoCao: { vi: "Đại diện cặp trình bày Câu 2 (các bước đo tốc độ xe); học sinh trả lời câu hỏi về sai số dụng cụ của nhiệt kế.",
+            en: "A pair presents Question 2 (the steps to measure the speed of the car); Ss answer the question on the instrument error of a thermometer.",
+            noi: [["A thermometer has a smallest division of 1 °C. What is its instrument error?", "Nhiệt kế có độ chia nhỏ nhất 1 °C. Sai số dụng cụ là bao nhiêu?"]] },
+          ketLuan: { vi: "GV chốt định nghĩa phép đo trực tiếp, gián tiếp; sai số dụng cụ thường lấy bằng nửa độ chia nhỏ nhất (dụng cụ hiện số: theo nhà sản xuất).",
+            en: "T concludes with the definitions of direct and indirect measurements; the instrument error is usually half of the smallest division (for digital instruments: as given by the maker).",
+            noi: [["The instrument error is usually half of the smallest division.", "Sai số dụng cụ thường bằng một nửa độ chia nhỏ nhất."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: Sai số phép đo, cách tính và ghi kết quả (Phiếu 2–3)", en: "Measurement errors: types, calculation and recording results (Worksheets 2–3)" }, slide: [7, 11], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức II: Sai số phép đo, cách tính và ghi kết quả (Phiếu 2–3)", en: "Measurement errors: types, calculation and recording results (Worksheets 2–3)" }, slide: [8, 12], tiet: 1,
         mucTieu: { vi: "Phân biệt sai số hệ thống và sai số ngẫu nhiên, nêu cách khắc phục; tính được sai số tuyệt đối, sai số tỉ đối của phép đo trực tiếp và gián tiếp; ghi đúng kết quả đo.", en: "Tell systematic from random errors and how to reduce them; calculate absolute and relative errors of direct and indirect measurements; write results correctly." },
         noiDung: { vi: "VD1 hai thước (Hình 3.3); VD2, VD3 nguyên nhân sai số (Hình 3.2, 3.4); công thức Ā, ΔAᵢ, ΔĀ, ΔA_dc, ΔA; δA; quy tắc làm tròn; sai số của tổng, hiệu, tích, thương; các bước giải bài toán sai số.", en: "Example 1 with two rulers; Examples 2–3 on causes of errors; formulas for Ā, ΔAᵢ, ΔĀ, ΔA_dc, ΔA and δA; rounding rules; errors of sums, differences, products and quotients; the solving steps." },
         sanPham: { vi: "Phiếu học tập 2, 3; vở ghi công thức; câu trả lời chọn thước b (VD1) và ghi kết quả 25,36 ± 0,12.", en: "Worksheets 2–3; formulas in notebooks; answers: ruler b (Example 1) and the result 25.36 ± 0.12." },
         toChuc: {
-          chuyenGiao: "GV chiếu VD1, VD2, VD3 (slide 7–8), giao nhóm chỉ ra nguyên nhân và loại sai số; phát Phiếu 2 (slide 9–10) và Phiếu 3 (slide 11), mỗi phiếu 3 phút.",
-          thucHien: "Nhóm quan sát hình, thảo luận; học sinh chép công thức, tính ví dụ bằng máy tính cầm tay; GV hỗ trợ nhóm chậm.",
-          baoCao: "Nhóm trình bày phân loại sai số; học sinh lên bảng tính ví dụ 0,400 ± 0,002 s và ghi kết quả có làm tròn; nhóm khác nhận xét.",
-          ketLuan: "GV chốt: ΔA = ΔĀ + ΔA_dc; δA = ΔA / Ā · 100%; ghi A = Ā ± ΔA; tổng, hiệu cộng sai số tuyệt đối; tích, thương cộng sai số tỉ đối."
+          chuyenGiao: { vi: "GV chiếu VD1, VD2, VD3 (slide 8–9), giao nhóm chỉ ra nguyên nhân và loại sai số; phát Phiếu 2 (slide 10–11) và Phiếu 3 (slide 12), mỗi phiếu 3 phút.",
+            en: "T shows Examples 1, 2 and 3 (slides 8–9) and asks groups to find the cause and the kind of each error; T hands out Worksheet 2 (slides 10–11) and Worksheet 3 (slide 12), 3 minutes for each.",
+            noi: [["Look at the picture. What causes this error?", "Quan sát hình. Điều gì gây ra sai số này?"], ["Is it a systematic error or a random error?", "Đây là sai số hệ thống hay sai số ngẫu nhiên?"]] },
+          thucHien: { vi: "Nhóm quan sát hình, thảo luận; học sinh chép công thức, tính ví dụ bằng máy tính cầm tay; GV hỗ trợ nhóm chậm.",
+            en: "Groups look at the pictures and discuss; Ss copy the formulas and work out the examples with a calculator; T helps slower groups.",
+            noi: [["Use your calculator. Find the mean value first.", "Dùng máy tính cầm tay. Tính giá trị trung bình trước."]] },
+          baoCao: { vi: "Nhóm trình bày phân loại sai số (mẫu câu “This is a systematic error because …”); học sinh lên bảng tính ví dụ 0,400 ± 0,002 s và ghi kết quả có làm tròn; nhóm khác nhận xét.",
+            en: "Groups present how they sorted the errors (frame: “This is a systematic error because …”); a student works out the example 0.400 ± 0.002 s on the board and rounds the result; other groups comment.",
+            noi: [["Can you read the result aloud?", "Em đọc to kết quả được không?"]] },
+          ketLuan: { vi: "GV chốt: ΔA = ΔĀ + ΔA_dc; δA = ΔA / Ā · 100%; ghi A = Ā ± ΔA; tổng, hiệu cộng sai số tuyệt đối; tích, thương cộng sai số tỉ đối.",
+            en: "T concludes: ΔA = ΔĀ + ΔA_dc; δA = ΔA / Ā · 100%; write A = Ā ± ΔA; for a sum or difference add the absolute errors; for a product or quotient add the relative errors.",
+            noi: [["A equals A bar plus or minus delta A.", "A bằng A trung bình cộng trừ đenta A."]] }
         } },
-      { ten: { vi: "Luyện tập – thực hành: đo thời gian xe đồ chơi, xử lí số liệu (Câu 3) và thí nghiệm ảo", en: "Practical: timing a toy car, processing the data (Question 3) and a virtual experiment" }, slide: [12, 14], tiet: 1,
+      { ten: { vi: "Luyện tập – thực hành: đo thời gian xe đồ chơi, xử lí số liệu (Câu 3) và thí nghiệm ảo", en: "Practical: timing a toy car, processing the data (Question 3) and a virtual experiment" }, slide: [13, 15], tiet: 1,
         mucTieu: { vi: "Thực hiện được phép đo trực tiếp s, t và phép đo gián tiếp v; xử lí số liệu, tính sai số, ghi kết quả; rèn tính trung thực khi ghi số liệu.", en: "Carry out direct measurements of s and t and an indirect measurement of v; process data, find errors and write results honestly." },
-        noiDung: { vi: "Sơ đồ đo xe đồ chơi; Bảng 3.1 (5 lần đo s, t); xử lí a–f: Δs = 0,00218 m, Δt = 0,0218 s, v̄ ≈ 0,1854 m/s, δv ≈ 0,96%, v = 0,1854 ± 0,0018 m/s; slide 14 (thêm): con lắc PhET đo 10 dao động 5 lần, video lỗi thị sai.", en: "The toy-car diagram; Table 3.1; steps a–f: Δs = 0.00218 m, Δt = 0.0218 s, v̄ ≈ 0.1854 m/s, δv ≈ 0.96%, v = 0.1854 ± 0.0018 m/s; slide 14 (extra): PhET pendulum, parallax-error video." },
-        sanPham: { vi: "Bảng số liệu của nhóm; bài xử lí số liệu Câu 3; (nếu làm slide 14) bảng 5 lần đo 10 dao động và chu kì T kèm sai số.", en: "Each group's data table; the worked Question 3; (if slide 14 is used) the pendulum table and T with its error." },
+        noiDung: { vi: "Sơ đồ đo xe đồ chơi; Bảng 3.1 (5 lần đo s, t); xử lí a–f: Δs = 0,00218 m, Δt = 0,0218 s, v̄ ≈ 0,1854 m/s, δv ≈ 0,96%, v = 0,1854 ± 0,0018 m/s; slide 15 (thêm): con lắc PhET đo 10 dao động 5 lần, video lỗi thị sai.", en: "The toy-car diagram; Table 3.1; steps a–f: Δs = 0.00218 m, Δt = 0.0218 s, v̄ ≈ 0.1854 m/s, δv ≈ 0.96%, v = 0.1854 ± 0.0018 m/s; slide 15 (extra): PhET pendulum, parallax-error video." },
+        sanPham: { vi: "Bảng số liệu của nhóm; bài xử lí số liệu Câu 3; (nếu làm slide 15) bảng 5 lần đo 10 dao động và chu kì T kèm sai số.", en: "Each group's data table; the worked Question 3; (if slide 15 is used) the pendulum table and T with its error." },
         toChuc: {
-          chuyenGiao: "GV phát dụng cụ, chia vai trong nhóm (thả xe, bấm giờ, ghi chép), nhắc an toàn (slide 12); giao nhóm xử lí số liệu theo các ý a–f (slide 13); slide 14 (nếu có mạng, còn giờ hoặc lớp không có xe): đo chu kì con lắc ảo, xem video.",
-          thucHien: "Nhóm đo s một lần cẩn thận, đo t 5 lần, ghi trung thực; tính bằng máy tính cầm tay; GV quan sát thao tác bấm giờ, đặt mắt.",
-          baoCao: "1–2 nhóm treo bảng số liệu và kết quả v; lớp so sánh với bảng mẫu 3.1, nhận xét nguyên nhân sai số.",
-          ketLuan: "GV chốt các bước xử lí số liệu, cách làm tròn sai số; thời gian đo kém chính xác hơn quãng đường (δt > δs); đo nhiều dao động rồi chia giúp giảm sai số do phản xạ."
+          chuyenGiao: { vi: "GV phát dụng cụ, chia vai trong nhóm (thả xe, bấm giờ, ghi chép), nhắc an toàn (slide 13); giao nhóm xử lí số liệu theo các ý a–f (slide 14); slide 15 (nếu có mạng, còn giờ hoặc lớp không có xe): đo chu kì con lắc ảo, xem video.",
+            en: "T hands out the equipment, gives roles in each group (release the car, use the stopwatch, record the data) and reminds Ss about safety (slide 13); groups process the data in steps a–f (slide 14); slide 15 (if there is internet, time, or no toy car): time a virtual pendulum and watch the video.",
+            noi: [["Who releases the car? Who uses the stopwatch? Who writes the data?", "Ai thả xe? Ai bấm giờ? Ai ghi số liệu?"], ["Measure the time five times and write down every result.", "Đo thời gian năm lần và ghi lại mọi kết quả."]] },
+          thucHien: { vi: "Nhóm đo s một lần cẩn thận, đo t 5 lần, ghi trung thực; tính bằng máy tính cầm tay; GV quan sát thao tác bấm giờ, đặt mắt.",
+            en: "Groups measure s once carefully and t five times, and record honestly; Ss calculate with a calculator; T watches how Ss use the stopwatch and where they put their eyes.",
+            noi: [["Put your eye level with the mark.", "Đặt mắt ngang vạch chia."]] },
+          baoCao: { vi: "1–2 nhóm treo bảng số liệu và kết quả v; lớp so sánh với bảng mẫu 3.1, nhận xét nguyên nhân sai số.",
+            en: "1–2 groups put up their data table and their result for v; the class compares it with Table 3.1 and comments on the causes of errors.",
+            noi: [["The speed is … plus or minus … metres per second.", "Tốc độ là … cộng trừ … mét trên giây."]] },
+          ketLuan: { vi: "GV chốt các bước xử lí số liệu, cách làm tròn sai số; thời gian đo kém chính xác hơn quãng đường (δt > δs); đo nhiều dao động rồi chia giúp giảm sai số do phản xạ.",
+            en: "T sums up the steps of data processing and how to round the error; the time is less accurate than the distance (δt > δs); timing many oscillations and dividing reduces the reaction-time error." }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: tính sai số bằng bảng tính, chất lượng dữ liệu", en: "Digital skills and AI: errors in a spreadsheet; data quality" }, slide: [15, 16], tiet: 1,
+      { ten: { vi: "Năng lực số và tích hợp AI: tính sai số bằng bảng tính, chất lượng dữ liệu", en: "Digital skills and AI: errors in a spreadsheet; data quality" }, slide: [16, 17], tiet: 1,
         mucTieu: { vi: "Dùng bảng tính tính giá trị trung bình và sai số, lưu tệp (1.3.NC1a, 5.2.NC1b); xử lí sự cố thường gặp (5.1.NC1a); hiểu chất lượng dữ liệu đầu vào quyết định độ tin cậy của kết quả và của mô hình AI (NLc, NLd).", en: "Use a spreadsheet for means and errors and save the file; fix common problems; understand that input data quality decides how reliable results and AI models are (NLc, NLd)." },
         noiDung: { vi: "Hàm AVERAGE, ABS, AVEDEV; dấu $ cố định ô; sự cố dấu phẩy – dấu chấm, chế độ Fix; tình huống ghi nhầm 0,605 m → Δs ≈ 0,013 m (gấp khoảng 6 lần); sơ đồ mục tiêu – dữ liệu – xử lí – đầu ra.", en: "AVERAGE, ABS, AVEDEV; the $ sign; decimal comma problems and Fix mode; a wrong reading 0.605 m → Δs ≈ 0.013 m (about 6 times larger); the goal–data–processing–output diagram." },
         sanPham: { vi: "Tệp bảng tính của nhóm (đặt tên theo nhóm); câu trả lời về cách phát hiện số liệu sai và vì sao không được tự ý xoá số liệu.", en: "Each group's spreadsheet file; answers on spotting a wrong reading and why we must not just delete data." },
         toChuc: {
-          chuyenGiao: "GV làm mẫu nhập cột s và công thức (slide 15), giao nhóm làm tiếp; chiếu tình huống ghi nhầm số liệu (slide 16), giao cặp đôi chỉ ra mục tiêu, dữ liệu, đầu ra.",
-          thucHien: "Nhóm nhập số liệu, gõ công thức, so sánh với kết quả máy tính cầm tay; cặp đôi thảo luận về chất lượng dữ liệu.",
-          baoCao: "Một nhóm chiếu bảng tính, giải thích công thức; học sinh nêu cách phát hiện số liệu sai.",
-          ketLuan: "GV chốt: máy tính nhanh nhưng không tự biết dữ liệu sai; với AI, thu thập và làm sạch dữ liệu rất quan trọng; chỉ loại số liệu khi có bằng chứng ghi nhầm."
+          chuyenGiao: { vi: "GV làm mẫu nhập cột s và công thức (slide 16), giao nhóm làm tiếp; chiếu tình huống ghi nhầm số liệu (slide 17), giao cặp đôi chỉ ra mục tiêu, dữ liệu, đầu ra.",
+            en: "T demonstrates how to enter the s column and the formulas (slide 16), then groups continue; T shows the case of a wrong reading (slide 17) and asks pairs to name the goal, the data and the output.",
+            noi: [["Type the formula, then press Enter.", "Gõ công thức, rồi nhấn Enter."], ["Which reading looks wrong? How do you know?", "Số liệu nào có vẻ sai? Làm sao em biết?"]] },
+          thucHien: { vi: "Nhóm nhập số liệu, gõ công thức, so sánh với kết quả máy tính cầm tay; cặp đôi thảo luận về chất lượng dữ liệu.",
+            en: "Groups enter the data, type the formulas and compare with their calculator results; pairs discuss data quality." },
+          baoCao: { vi: "Một nhóm chiếu bảng tính, giải thích công thức; học sinh nêu cách phát hiện số liệu sai.",
+            en: "One group shows its spreadsheet and explains the formulas; Ss say how to spot a wrong reading.",
+            noi: [["Please explain your formula to the class.", "Em giải thích công thức cho cả lớp."]] },
+          ketLuan: { vi: "GV chốt: máy tính nhanh nhưng không tự biết dữ liệu sai; với AI, thu thập và làm sạch dữ liệu rất quan trọng; chỉ loại số liệu khi có bằng chứng ghi nhầm.",
+            en: "T concludes: a computer is fast but cannot tell that data is wrong; for AI, collecting and cleaning data is very important; remove a reading only when there is evidence of a mistake.",
+            noi: [["Good data gives good results. This is also true for AI.", "Dữ liệu tốt cho kết quả tốt. Điều này cũng đúng với AI."]] }
         } },
-      { ten: { vi: "Luyện tập: Câu 1 và Câu 2", en: "Practice: Questions 1 and 2" }, slide: [17, 17], tiet: 1,
+      { ten: { vi: "Luyện tập: Câu 1 và Câu 2", en: "Practice: Questions 1 and 2" }, slide: [18, 18], tiet: 1,
         mucTieu: { vi: "Vận dụng quy tắc làm tròn và sai số của phép đo gián tiếp.", en: "Apply the rounding rules and the errors of indirect measurements." },
         noiDung: { vi: "Câu 1: t̄ = 2,2458 s, Δt = 0,00256 s; Câu 2: a = 51 ± 1 cm, b = 49 ± 1 cm.", en: "Question 1: t̄ = 2.2458 s, Δt = 0.00256 s; Question 2: a = 51 ± 1 cm, b = 49 ± 1 cm." },
         sanPham: { vi: "Đáp án Câu 1: 2,246 ± 0,003 s; 2,2458 ± 0,0026 s. Câu 2: B (a − b, 100%).", en: "Answers: Question 1 – 2.246 ± 0.003 s and 2.2458 ± 0.0026 s; Question 2 – B (a − b, 100%)." },
         toChuc: {
-          chuyenGiao: "GV chiếu Câu 1, Câu 2 (slide 17), giao làm cá nhân 2 phút.",
-          thucHien: "Học sinh làm cá nhân rồi kiểm tra chéo với bạn bên cạnh.",
-          baoCao: "Học sinh giơ tay chọn đáp án Câu 2; một học sinh trình bày Câu 1 trên bảng.",
-          ketLuan: "GV chốt: làm tròn sai số trước rồi làm tròn giá trị trung bình; hiệu của hai số gần nhau có sai số tỉ đối rất lớn."
+          chuyenGiao: { vi: "GV chiếu Câu 1, Câu 2 (slide 18), giao làm cá nhân 2 phút.",
+            en: "T shows Questions 1 and 2 (slide 18); Ss work alone for 2 minutes.",
+            noi: [["Work alone for two minutes, then check with your partner.", "Làm cá nhân hai phút, rồi kiểm tra với bạn bên cạnh."]] },
+          thucHien: { vi: "Học sinh làm cá nhân rồi kiểm tra chéo với bạn bên cạnh.",
+            en: "Ss work alone, then check each other's answers in pairs." },
+          baoCao: { vi: "Học sinh giơ tay chọn đáp án Câu 2; một học sinh trình bày Câu 1 trên bảng.",
+            en: "Ss raise their hands to choose the answer to Question 2; one student presents Question 1 on the board.",
+            noi: [["Which quantity has the largest relative error?", "Đại lượng nào có sai số tỉ đối lớn nhất?"]] },
+          ketLuan: { vi: "GV chốt: làm tròn sai số trước rồi làm tròn giá trị trung bình; hiệu của hai số gần nhau có sai số tỉ đối rất lớn.",
+            en: "T concludes: round the error first, then round the mean value; the difference of two close numbers has a very large relative error." }
         } },
-      { ten: { vi: "Vận dụng, tổng kết và giao nhiệm vụ về nhà", en: "Summary and homework" }, slide: [18, 18], tiet: 1,
+      { ten: { vi: "Vận dụng, tổng kết và giao nhiệm vụ về nhà", en: "Summary and homework" }, slide: [19, 19], tiet: 1,
         mucTieu: { vi: "Hệ thống kiến thức; vận dụng đo và tính sai số với tình huống thực tế ở nhà.", en: "Sum up the lesson; apply measuring and error calculation at home." },
         noiDung: { vi: "Khung ghi nhớ: phép đo, loại sai số, công thức, cách ghi kết quả; nhiệm vụ: báo cáo thực hành, đo 5 lần thời gian đi bộ 10 m, đọc trước Bài 4.", en: "Key points; homework: the practical report, timing a 10 m walk five times, reading Lesson 4." },
         sanPham: { vi: "Báo cáo thực hành của nhóm (kèm tệp bảng tính); bài đo thời gian đi bộ 10 m của cá nhân (nộp buổi sau).", en: "Each group's practical report with its spreadsheet; each student's 10 m walk results (next lesson)." },
         toChuc: {
-          chuyenGiao: "GV mời học sinh nhắc lại công thức sai số; giao nhiệm vụ về nhà và mẫu báo cáo (slide 18).",
-          thucHien: "Học sinh tóm tắt bằng lời, ghi nhiệm vụ; ở nhà làm báo cáo, đo thời gian đi bộ 10 m.",
-          baoCao: "Buổi sau nhóm nộp báo cáo; GV gọi 2–3 học sinh trình bày kết quả đi bộ 10 m.",
-          ketLuan: "GV nhận xét, đánh giá báo cáo theo mục đích, số liệu, xử lí, nhận xét nguyên nhân sai số."
+          chuyenGiao: { vi: "GV mời học sinh nhắc lại công thức sai số; giao nhiệm vụ về nhà và mẫu báo cáo (slide 19); phát phiếu ra lớp (3 câu, có câu ghép từ khoá).",
+            en: "T asks Ss to say the error formulas again; T gives the homework and the report template (slide 19); T hands out the exit ticket (3 items, one on key words).",
+            noi: [["What is the difference between absolute and relative error?", "Sai số tuyệt đối và sai số tỉ đối khác nhau thế nào?"], ["Write down your homework.", "Ghi bài tập về nhà."]] },
+          thucHien: { vi: "Học sinh tóm tắt bằng lời, ghi nhiệm vụ, làm phiếu ra lớp; ở nhà làm báo cáo, đo thời gian đi bộ 10 m.",
+            en: "Ss sum up in their own words, write down the homework and do the exit ticket; at home they write the report and time a 10 m walk." },
+          baoCao: { vi: "Học sinh nộp phiếu ra lớp; buổi sau nhóm nộp báo cáo, GV gọi 2–3 học sinh trình bày kết quả đi bộ 10 m.",
+            en: "Ss hand in the exit ticket; next lesson groups hand in the report and T asks 2–3 Ss to present their 10 m walk results." },
+          ketLuan: { vi: "GV nhận xét, đánh giá báo cáo theo mục đích, số liệu, xử lí, nhận xét nguyên nhân sai số.",
+            en: "T gives feedback and assesses the report by its aim, data, processing and comments on the causes of errors.",
+            noi: [["Thank you, class. See you next time!", "Cảm ơn cả lớp. Hẹn gặp lại!"]] }
         } },
-      { ten: { vi: "Củng cố (phần thêm): trò chơi hộp quà, ghép thuật ngữ Anh – Việt", en: "Extra review: mystery boxes and English–Vietnamese matching" }, slide: [19, 21], tiet: 1,
+      { ten: { vi: "Củng cố (phần thêm): trò chơi hộp quà, ghép thuật ngữ Anh – Việt", en: "Extra review: mystery boxes and English–Vietnamese matching" }, slide: [20, 22], tiet: 1,
         mucTieu: { vi: "Củng cố kiến thức sai số và thuật ngữ tiếng Anh của bài khi còn thời gian.", en: "Review the errors and the English terms if there is time." },
         noiDung: { vi: "Các hộp câu hỏi về sai số; ghép thẻ thuật ngữ (absolute error, relative error, mean value…).", en: "Question boxes on errors; matching cards (absolute error, relative error, mean value…)." },
         sanPham: { vi: "Câu trả lời của các đội; bảng ghép thuật ngữ đúng.", en: "The teams' answers; the correct matching." },
         toChuc: {
-          chuyenGiao: "GV chia lớp thành 2–4 đội, nêu luật chơi (slide 19); chiếu thẻ ghép thuật ngữ (slide 20).",
-          thucHien: "Các đội chọn hộp, trả lời; học sinh ghép thẻ Anh – Việt.",
-          baoCao: "Đội trả lời to; GV mở đáp án trên slide.",
-          ketLuan: "GV tổng kết điểm các đội, sửa phát âm thuật ngữ; chào lớp (slide 21)."
+          chuyenGiao: { vi: "GV chia lớp thành 2–4 đội, nêu luật chơi (slide 20); chiếu thẻ ghép thuật ngữ (slide 21).",
+            en: "T divides the class into 2–4 teams and explains the rules (slide 20); T shows the word-matching cards (slide 21).",
+            noi: [["Each team chooses a box.", "Mỗi đội chọn một hộp."], ["Answer in English to get two points.", "Trả lời bằng tiếng Anh được hai điểm."]] },
+          thucHien: { vi: "Các đội chọn hộp, trả lời; học sinh ghép thẻ Anh – Việt.",
+            en: "Teams choose boxes and answer; Ss match the English and Vietnamese cards.",
+            noi: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."]] },
+          baoCao: { vi: "Đội trả lời to; GV mở đáp án trên slide.",
+            en: "Teams answer aloud; T opens the answers on the slide." },
+          ketLuan: { vi: "GV tổng kết điểm các đội, sửa phát âm thuật ngữ; chào lớp (slide 22).",
+            en: "T adds up the teams' points, corrects the pronunciation of the terms and says goodbye (slide 22).",
+            noi: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]] }
         } }
     ]
   },
@@ -145,12 +295,12 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 3, please.", "Các em mở sách đến Bài 3."], ["Take out your calculators.", "Các em lấy máy tính cầm tay ra."]],
       tu: [["measurement", "/ˈmeʒəmənt/", "phép đo"], ["error", "/ˈerə(r)/", "sai số"], ["result", "/rɪˈzʌlt/", "kết quả"]],
-      meo: "Bài 1 tiết (Phụ lục III: tuần 2). Tiến trình: khởi động → I. Phép đo trực tiếp, gián tiếp → II.1 Sai số hệ thống, ngẫu nhiên → II.2 Cách tính sai số, ghi kết quả → II.3 Sai số gián tiếp → thực hành, xử lí số liệu Câu 3 → năng lực số (bảng tính), AI (chất lượng dữ liệu) → luyện tập → tổng kết (slide 1–18; slide 14 – thí nghiệm ảo – và slide 19–20 là phần thêm). Nếu thiếu giờ: bỏ slide 14 hoặc giao về nhà; slide 15 (bảng tính) làm mẫu 2 phút, giao nhóm hoàn thành ở nhà; slide 6 (dụng cụ đo) cho học sinh tự đọc. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 1 tiết (Phụ lục III: tuần 2). Tiến trình: từ vựng (slide 4, 4 phút) → khởi động (1 phút) → I. Phép đo trực tiếp, gián tiếp → II.1 Sai số hệ thống, ngẫu nhiên → II.2 Cách tính sai số, ghi kết quả → II.3 Sai số gián tiếp → thực hành, xử lí số liệu Câu 3 → năng lực số (bảng tính), AI (chất lượng dữ liệu) → luyện tập → tổng kết (slide 1–19; slide 15 – thí nghiệm ảo – và slide 20–21 là phần thêm). Nếu thiếu giờ: bỏ slide 15 hoặc giao về nhà; slide 16 (bảng tính) làm mẫu 2 phút, giao nhóm hoàn thành ở nhà; slide 7 (dụng cụ đo) cho học sinh tự đọc. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Mục tiêu · Objectives", en: "Objectives" },
       tieu: { vi: "Sau bài học này, em sẽ…", en: "After this lesson, you will…" },
       khoi: [
@@ -195,12 +345,52 @@ window.BAI_GIANG = {
         ["Good data gives good results. This is also true for AI.", "Dữ liệu tốt cho kết quả tốt. Điều này cũng đúng với AI."]
       ],
       tu: [["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["data", "/ˈdeɪtə/", "dữ liệu, số liệu"], ["output", "/ˈaʊtpʊt/", "đầu ra"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 15 (bảng tính, sự cố máy tính) và slide 16 (chất lượng dữ liệu, sơ đồ mục tiêu – dữ liệu – đầu ra)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 16 (bảng tính, sự cố máy tính) và slide 17 (chất lượng dữ liệu, sơ đồ mục tiêu – dữ liệu – đầu ra)."
     },
 
-    /* ===== 4. Khởi động ===== */
+    /* ===== 4. Từ vựng của bài (theo mẫu bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
     {
-      phut: 2,
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["measurement", "phép đo", "A measurement compares a quantity with a unit of the same kind."],
+            ["direct measurement", "phép đo trực tiếp", "Measuring the length of a book with a ruler is a direct measurement."],
+            ["indirect measurement", "phép đo gián tiếp", "Finding the speed v = s / t from s and t is an indirect measurement."],
+            ["range / smallest division", "giới hạn đo / độ chia nhỏ nhất", "This ruler has a range of 30 cm and a smallest division of 1 mm."],
+            ["instrument error", "sai số dụng cụ", "The instrument error is usually half of the smallest division."],
+            ["set to zero", "hiệu chỉnh về số 0", "Set the newton meter to zero before you hang the weight on it."],
+            ["systematic error", "sai số hệ thống", "A balance that is not set to zero gives a systematic error."],
+            ["random error", "sai số ngẫu nhiên", "We measure many times and take the mean to reduce random error."],
+            ["mean value", "giá trị trung bình", "The mean value of 24.1 cm, 24.3 cm and 24.2 cm is 24.2 cm."],
+            ["absolute error", "sai số tuyệt đối", "The absolute error ΔA has the same unit as the quantity A."],
+            ["relative error", "sai số tỉ đối", "A smaller relative error means a more accurate measurement."],
+            ["significant figure", "chữ số có nghĩa", "The number 0.0260 has three significant figures."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Giá trị trung bình của t là … giây.”", en: "Useful language: “The mean value of t is … seconds.”" },
+          { vi: "Mẫu câu: “Kết quả được ghi là … cộng trừ …”", en: "Useful language: “The result is written as … plus or minus …”" },
+          { vi: "Mẫu câu: “Đây là sai số hệ thống vì …”", en: "Useful language: “This is a systematic error because …”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: systematic error, absolute error, relative error, significant figure.", "Nghe và nhắc lại: systematic error, absolute error, relative error, significant figure."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “sai số tỉ đối”?", "Từ nào có nghĩa là “sai số tỉ đối”?", "Relative error."], ["How many significant figures does 0.0260 have?", "Số 0,0260 có mấy chữ số có nghĩa?", "Three (ba chữ số: 2, 6, 0)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["systematic error", "/ˌsɪstəˈmætɪk ˈerə(r)/", "sai số hệ thống"], ["absolute error", "/ˈæbsəluːt ˈerə(r)/", "sai số tuyệt đối"], ["relative error", "/ˈrelətɪv ˈerə(r)/", "sai số tỉ đối"], ["significant figure", "/sɪɡˈnɪfɪkənt ˈfɪɡə(r)/", "chữ số có nghĩa"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (systematic, absolute, relative, significant); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng phiếu ra lớp (câu 3 của danhGia.exit: ghép systematic error, random error, absolute error, relative error với nghĩa); còn giờ hoặc đầu tiết sau dùng trò ghép thẻ (slide 21, phần thêm – 8 cặp đều là từ khoá của bảng). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Tài liệu của Bộ không có bài tương ứng (Bài 3 thuộc chương Mở đầu) nên tổ tự soạn bảng từ theo đúng mẫu, dùng thuật ngữ SGK Vật lí 10 Kết nối tri thức."
+    },
+
+    /* ===== 5. Khởi động ===== */
+    {
+      phut: 1,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Ba bạn đo, ba kết quả – ai đúng?", en: "Three students, three results – who is right?" },
       khoi: [
@@ -219,10 +409,10 @@ window.BAI_GIANG = {
       hoiGV: [["Why are the three results different?", "Vì sao ba kết quả khác nhau?", "The ruler, the eyes, the way we put the ruler… (dụng cụ, mắt nhìn, cách đặt thước…)."]],
       lenh: [["Guess first, then we will check.", "Đoán trước đã, rồi chúng ta kiểm tra."]],
       tu: [["mean", "/miːn/", "giá trị trung bình"], ["guess", "/ɡes/", "đoán"]],
-      meo: "Tình huống khởi động do người soạn đặt (số liệu minh hoạ); trung bình (24,1 + 24,3 + 24,2) : 3 = 24,2 cm; sai số ngẫu nhiên trung bình (0,1 + 0,1 + 0) : 3 ≈ 0,07 cm, cộng sai số dụng cụ 0,05 cm (thước chia mm) ≈ 0,1 cm."
+      meo: "Tình huống khởi động do người soạn đặt (số liệu minh hoạ); trung bình (24,1 + 24,3 + 24,2) : 3 = 24,2 cm; sai số ngẫu nhiên trung bình (0,1 + 0,1 + 0) : 3 ≈ 0,07 cm, cộng sai số dụng cụ 0,05 cm (thước chia mm) ≈ 0,1 cm. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide Từ vựng (slide 4, 4 phút); để tiết vẫn 45 phút, mục tiêu (slide 2) và khởi động (slide 5) giảm còn 1 phút mỗi slide (khởi động: chỉ cho cả lớp bình chọn đáp án, chưa giải thích), slide 7 (dụng cụ đo) còn 1 phút – học sinh tự đọc bảng, GV hỏi một câu."
     },
 
-    /* ===== 5. I. Phép đo trực tiếp và gián tiếp ===== */
+    /* ===== 6. I. Phép đo trực tiếp và gián tiếp ===== */
     {
       phut: 3,
       hd: { vi: "I. Phép đo trực tiếp và gián tiếp", en: "I. Direct and indirect measurements" },
@@ -252,9 +442,9 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “I. Phép đo trực tiếp và phép đo gián tiếp” (bình chia độ, cân; Câu 1; khối lượng riêng) và Phiếu học tập số 1 – Câu 2 (phương án đo tốc độ xe ô tô đồ chơi, a–d). Công thức trong PowerPoint bị mất → D = m/V, v = s/t."
     },
 
-    /* ===== 6. Dụng cụ đo cơ bản ===== */
+    /* ===== 7. Dụng cụ đo cơ bản ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "I. Phép đo trực tiếp và gián tiếp", en: "I. Direct and indirect measurements" },
       tieu: { vi: "Một số dụng cụ đo cơ bản", en: "Some basic measuring instruments" },
       khoi: [
@@ -277,10 +467,10 @@ window.BAI_GIANG = {
       hoiGV: [["A thermometer has a smallest division of 1 °C. What is its instrument error?", "Nhiệt kế có độ chia nhỏ nhất 1 °C. Sai số dụng cụ là bao nhiêu?", "0.5 °C."]],
       lenh: [["Look at the instrument on your desk. Find its smallest division.", "Quan sát dụng cụ trên bàn. Tìm độ chia nhỏ nhất của nó."]],
       tu: [["smallest division", "/ˈsmɔːlɪst dɪˈvɪʒn/", "độ chia nhỏ nhất"], ["newton meter", "/ˈnjuːtn ˈmiːtə(r)/", "lực kế"], ["stopwatch", "/ˈstɒpwɒtʃ/", "đồng hồ bấm giây"]],
-      meo: "Theo Phụ lục I (“Sử dụng được một số dụng cụ thí nghiệm cơ bản để đo độ dài, lực, thời gian, nhiệt độ, khối lượng”). Độ chia nhỏ nhất là giá trị thường gặp (số liệu minh hoạ) – cho học sinh xem dụng cụ thật của trường và ghi lại. Với dụng cụ hiện số, sai số dụng cụ lấy theo nhà sản xuất (thường là một đơn vị của chữ số cuối)."
+      meo: "Theo Phụ lục I (“Sử dụng được một số dụng cụ thí nghiệm cơ bản để đo độ dài, lực, thời gian, nhiệt độ, khối lượng”). Độ chia nhỏ nhất là giá trị thường gặp (số liệu minh hoạ) – cho học sinh xem dụng cụ thật của trường và ghi lại. Với dụng cụ hiện số, sai số dụng cụ lấy theo nhà sản xuất (thường là một đơn vị của chữ số cuối). Rà soát (13/12/2026): slide còn 1 phút – học sinh tự đọc bảng, GV chỉ hỏi câu về nhiệt kế; xem dụng cụ thật để ở slide thực hành."
     },
 
-    /* ===== 7. Sai số hệ thống ===== */
+    /* ===== 8. Sai số hệ thống ===== */
     {
       phut: 3,
       hd: { vi: "II. Sai số phép đo", en: "II. Measurement errors" },
@@ -313,7 +503,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “1. Phân loại sai số – a. Sai số hệ thống” và VD1 (Hình 3.3: sai số dụng cụ thước a 0,5 cm, thước b 0,05 cm → dùng thước b). Hình hai thước vẽ lại, chiều dài bút chì 7,3 cm là số liệu minh hoạ."
     },
 
-    /* ===== 8. Sai số ngẫu nhiên ===== */
+    /* ===== 9. Sai số ngẫu nhiên ===== */
     {
       phut: 2,
       hd: { vi: "II. Sai số phép đo", en: "II. Measurement errors" },
@@ -339,7 +529,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “b. Sai số ngẫu nhiên”, VD2 (Hình 3.2: chưa đặt đầu bút đúng vạch 0; hướng mắt chưa đúng; chưa hiệu chỉnh cân) và VD3 (Hình 3.4: cân túi trái cây – hiệu chỉnh về 0, đặt đĩa cân thăng bằng, mắt nhìn trực diện kim). PowerPoint xếp VD2a, VD2c, VD3 vào nguyên nhân gây sai số nói chung (có ý thuộc sai số hệ thống như cân chưa chỉnh 0)."
     },
 
-    /* ===== 9. Cách tính sai số phép đo trực tiếp ===== */
+    /* ===== 10. Cách tính sai số phép đo trực tiếp ===== */
     {
       phut: 4,
       hd: { vi: "II. Sai số phép đo", en: "II. Measurement errors" },
@@ -371,7 +561,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, Phiếu học tập số 2 (giá trị trung bình, sai số tuyệt đối mỗi lần đo, sai số tuyệt đối trung bình, sai số dụng cụ bằng nửa độ chia nhỏ nhất, sai số tuyệt đối = sai số ngẫu nhiên + sai số dụng cụ). Công thức bị mất khi đọc → viết lại theo SGK. Hình vl10-bai03/sai-so.svg vẽ lại song ngữ từ hình của trang bài học (ví dụ đồng hồ hiện số, độ chia 0,001 s; với dụng cụ hiện số, sai số dụng cụ thường lấy bằng một đơn vị của chữ số cuối → Δt_dc = 0,001 s; số đo 0,401; 0,399; 0,402; 0,398; 0,400 → Δt̄ = 0,0012 s)."
     },
 
-    /* ===== 10. Sai số tỉ đối, cách ghi kết quả ===== */
+    /* ===== 11. Sai số tỉ đối, cách ghi kết quả ===== */
     {
       phut: 3,
       hd: { vi: "II. Sai số phép đo", en: "II. Measurement errors" },
@@ -412,7 +602,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide “Nêu cách xác định sai số tỉ đối… cách ghi giá trị A” và “4. Cách ghi kết quả đo” (quy tắc làm tròn: 4,134 → 4,13 hoặc 4,1; 4,168 → 4,17 hoặc 4,2). Câu 25,36 ± 0,12 lấy theo trang bài học."
     },
 
-    /* ===== 11. Sai số phép đo gián tiếp ===== */
+    /* ===== 12. Sai số phép đo gián tiếp ===== */
     {
       phut: 3,
       hd: { vi: "II. Sai số phép đo", en: "II. Measurement errors" },
@@ -451,7 +641,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, Phiếu học tập số 3 (sai số tuyệt đối của tổng, hiệu; sai số tỉ đối của tích, thương) và slide “Các bước làm bài toán tính sai số” (trực tiếp B1–B4, gián tiếp B1–B3). Công thức bị mất → viết lại theo SGK. Câu δS lấy theo trang bài học."
     },
 
-    /* ===== 12. Thực hành: bảng số liệu Câu 3 ===== */
+    /* ===== 13. Thực hành: bảng số liệu Câu 3 ===== */
     {
       phut: 4,
       hd: { vi: "Thực hành · Practical", en: "Practical" },
@@ -492,7 +682,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Luyện tập – Củng cố Câu 3” (Bảng 3.1, Hình 3.1: thước độ chia nhỏ nhất 1 mm, đồng hồ 0,01 s, 5 lần đo; số liệu s, t lấy đúng PowerPoint). Đã tính lại: s̄ = 3,257 : 5 = 0,6514 m; tổng Δsᵢ = 0,0084 → Δs̄ = 0,00168 m; t̄ = 17,57 : 5 = 3,514 s; tổng Δtᵢ = 0,084 → Δt̄ = 0,0168 s. Nếu lớp có xe đồ chơi: cho nhóm đo thật, dùng bảng này làm mẫu."
     },
 
-    /* ===== 13. Xử lí số liệu Câu 3 ===== */
+    /* ===== 14. Xử lí số liệu Câu 3 ===== */
     {
       phut: 4,
       hd: { vi: "Thực hành · Practical", en: "Practical" },
@@ -522,7 +712,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, Câu 3 các ý a–f. PowerPoint ghi “0,6514 ± 0,00218 (m)”, “3,514 ± 0,0218 (s)” (chưa làm tròn sai số); ở đây làm tròn theo quy tắc ghi kết quả. Tính lại bằng máy: v̄ = 0,185373 m/s; δs = 0,3347%; δt = 0,6204%; δv = 0,9550%; Δv = 0,00177 m/s."
     },
 
-    /* ===== 14. Thí nghiệm: đo chu kì con lắc (mô phỏng) + lỗi thị sai (video) ===== */
+    /* ===== 15. Thí nghiệm: đo chu kì con lắc (mô phỏng) + lỗi thị sai (video) ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
@@ -538,7 +728,7 @@ window.BAI_GIANG = {
               ds: [
                 { vi: "Chọn màn hình **Lab**, đặt chiều dài dây **1,00 m**, kéo con lắc lệch góc nhỏ (khoảng 10°) rồi thả.", en: "Choose the **Lab** screen, set the length to **1.00 m**, pull the bob to a small angle (about 10°) and let go." },
                 { vi: "Bật **đồng hồ bấm giây** (Stopwatch), một bạn bấm giờ **10 dao động**; lặp lại **5 lần**, ghi vào bảng.", en: "Turn on the **Stopwatch**; one student times **10 swings**; repeat **5 times** and record the readings." },
-                { vi: "Tính t̄, Δt̄, Δt (cộng sai số dụng cụ 0,005 s như slide 13); suy ra chu kì **T = t / 10** (phép đo gián tiếp, ΔT = Δt / 10).", en: "Find t̄, Δt̄ and Δt (add the 0.005 s instrument error, as on slide 13); then **T = t / 10** (an indirect measurement, ΔT = Δt / 10)." },
+                { vi: "Tính t̄, Δt̄, Δt (cộng sai số dụng cụ 0,005 s như slide 14); suy ra chu kì **T = t / 10** (phép đo gián tiếp, ΔT = Δt / 10).", en: "Find t̄, Δt̄ and Δt (add the 0.005 s instrument error, as on slide 14); then **T = t / 10** (an indirect measurement, ΔT = Δt / 10)." },
                 { vi: "So sánh với **đồng hồ đo chu kì** (Period Timer) của mô phỏng: T ≈ 2,0 s. Vì sao bấm tay lệch nhiều hơn?", en: "Compare with the sim's **Period Timer**: T ≈ 2.0 s. Why do hand timings vary more?" }
               ],
               ghi: { vi: "Đo 10 dao động rồi chia 10 giúp giảm sai số do phản xạ bấm giờ đi khoảng 10 lần.", en: "Timing 10 swings and dividing by 10 makes the reaction-time error about 10 times smaller." }
@@ -552,7 +742,7 @@ window.BAI_GIANG = {
               kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “A Level Practical Endorsement - Parallax Error”, tác giả Physics Online",
               ds: [
                 { vi: "Quan sát: đặt mắt lệch so với vạch chia thì số đọc sai lệch thế nào?", en: "Watch: what happens to the reading when your eye is not level with the mark?" },
-                { vi: "Liên hệ VD2 (slide 8): hướng mắt chưa đúng là một nguyên nhân gây sai số → khắc phục: mắt nhìn **vuông góc** với vạch chia.", en: "Link to Example 2 (slide 8): a wrong eye position causes errors → fix: look **at right angles** to the scale." }
+                { vi: "Liên hệ VD2 (slide 9): hướng mắt chưa đúng là một nguyên nhân gây sai số → khắc phục: mắt nhìn **vuông góc** với vạch chia.", en: "Link to Example 2 (slide 9): a wrong eye position causes errors → fix: look **at right angles** to the scale." }
               ],
               ghi: { vi: "Video trình độ A-level (Anh), có thể bật phụ đề; thầy/cô xem trước, chỉ chiếu đoạn minh hoạ cách đặt mắt.", en: "An A-level (UK) video; turn on subtitles. Preview it and show only the part about eye position." }
             } }
@@ -577,7 +767,7 @@ window.BAI_GIANG = {
       them: true
     },
 
-    /* ===== 15. Năng lực số: bảng tính ===== */
+    /* ===== 16. Năng lực số: bảng tính ===== */
     {
       phut: 3,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -611,7 +801,7 @@ window.BAI_GIANG = {
       meo: "Theo năng lực số 1.3.NC1a, 5.1.NC1a, 5.2.NC1b (Phụ lục I/III). Hàm AVERAGE, ABS, AVEDEV có trong Excel và Google Trang tính; AVEDEV trả về trung bình độ lệch tuyệt đối so với giá trị trung bình, đúng bằng ΔĀ. Không có máy tính: làm bằng máy tính cầm tay (chế độ thống kê nếu máy có), giáo viên chiếu bảng tính mẫu. Thiếu giờ: làm mẫu cột s, giao nhóm làm cột t ở nhà."
     },
 
-    /* ===== 16. AI: chất lượng dữ liệu ===== */
+    /* ===== 17. AI: chất lượng dữ liệu ===== */
     {
       phut: 3,
       hd: { vi: "Tích hợp AI · AI", en: "AI" },
@@ -642,7 +832,7 @@ window.BAI_GIANG = {
       meo: "Theo mục tiêu tích hợp AI (chất lượng dữ liệu đầu vào quyết định độ tin cậy của mô hình dự đoán) và khung 3439 NLc, NLd (Phụ lục I/III). Số liệu tính lại: 6 số liệu (thêm 0,605) → s̄ = 0,64367 m, Δs̄ = 0,01289 m, Δs = 0,01339 m ≈ 0,013 m. Nhấn mạnh phẩm chất trung thực: chỉ loại số liệu khi có bằng chứng ghi nhầm, ghi rõ lí do."
     },
 
-    /* ===== 17. Luyện tập: Câu 1, Câu 2 ===== */
+    /* ===== 18. Luyện tập: Câu 1, Câu 2 ===== */
     {
       phut: 3,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -667,7 +857,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, “Luyện tập – Củng cố” Câu 1 (đáp án a. 2,246 ± 0,003 s; b. 2,2458 ± 0,0026 s – khớp với tính lại) và Câu 2 (a = 51 ± 1 cm, b = 49 ± 1 cm; PowerPoint không ghi đáp án → đã tính: đáp án B, δ(a − b) = 100%)."
     },
 
-    /* ===== 18. Tổng kết và nhiệm vụ về nhà ===== */
+    /* ===== 19. Tổng kết và nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -696,7 +886,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."], ["See you next lesson!", "Hẹn gặp lại buổi sau!"]],
       tu: [["practical report", "/ˈpræktɪkl rɪˈpɔːt/", "báo cáo thực hành"], ["homework", "/ˈhəʊmwɜːk/", "bài tập về nhà"]],
-      meo: "Tổng kết theo các bước làm bài toán sai số trong PowerPoint của thầy. Mẫu báo cáo: mục đích; dụng cụ; bảng số liệu (như slide 12); xử lí số liệu (như slide 13); nhận xét nguyên nhân sai số và cách khắc phục. Trang bai/vl10-b03-sai-so-phep-do có thêm ví dụ, câu tự kiểm tra để giao thêm."
+      meo: "Tổng kết theo các bước làm bài toán sai số trong PowerPoint của thầy. Mẫu báo cáo: mục đích; dụng cụ; bảng số liệu (như slide 13); xử lí số liệu (như slide 14); nhận xét nguyên nhân sai số và cách khắc phục. Trang bai/vl10-b03-sai-so-phep-do có thêm ví dụ, câu tự kiểm tra để giao thêm."
     },
 
     /* ---- Thêm: hộp quà ---- */

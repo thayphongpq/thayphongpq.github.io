@@ -18,11 +18,12 @@
    Thầy/cô nên kiểm tra lại:
    - Toàn bộ tiến trình chưa đối chiếu được với PowerPoint (chỉ đối chiếu KHBD) – nếu PowerPoint có ví dụ, hình khác, nên bổ sung.
    - Kí hiệu theo SGK: độ cao ném ngang H, tầm xa L, tầm cao H (ném xiên); số thứ tự công thức (12.1), (12.2) lấy theo KHBD.
-   - Bảng số liệu phân tích video (slide 18) và số liệu ném tạ 13 m/s – 2 m (slide 16) là SỐ LIỆU MINH HOẠ.
+   - Bảng số liệu phân tích video (slide 19) và số liệu ném tạ 13 m/s – 2 m (slide 17) là SỐ LIỆU MINH HOẠ.
    - Đáp án câu trắc nghiệm KHBD số 3 (“hai chuyển động thành phần hợp với nhau góc …”): KHBD mất kí hiệu góc; ở đây lấy 90°.
    Rà soát 13/12/2026: đã tính lại mọi số liệu (đúng); thay hai hình tiếng Việt bằng bản song ngữ trong vl10-bai12/; thêm hình
-   máy bay thả hàng (slide 17); thêm slide 9 “Thí nghiệm” (phần thêm: video bộ thí nghiệm rơi – ném ngang + mô phỏng PhET
-   Projectile Motion); đánh số lại các tham chiếu slide; thêm kế hoạch bài dạy (khbd, 8 hoạt động, 2 tiết). */
+   máy bay thả hàng (slide 18); thêm slide 10 “Thí nghiệm” (phần thêm: video bộ thí nghiệm rơi – ném ngang + mô phỏng PhET
+   Projectile Motion); đánh số lại các tham chiếu slide; thêm kế hoạch bài dạy (khbd, 8 hoạt động, 2 tiết).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl10-bai12",
   tomTat: "../#/bai/bai-12-chuyen-dong-nem",
@@ -33,7 +34,7 @@ window.BAI_GIANG = {
     thoiLuong: "2 tiết (90 phút) · tuần 10 theo kế hoạch giáo dục · lớp học",
     thietBi: {
       gv: [
-        { vi: "Máy tính, máy chiếu (hoặc TV), loa; bài giảng song ngữ này; mạng Internet nếu chiếu video và mô phỏng PhET (slide 9) hoặc dùng công cụ AI (slide 19).", en: "Computer, projector (or TV), speakers; this bilingual slideshow; Internet for the video and the PhET simulation (slide 9) or the AI tool (slide 19)." },
+        { vi: "Máy tính, máy chiếu (hoặc TV), loa; bài giảng song ngữ này; mạng Internet nếu chiếu video và mô phỏng PhET (slide 10) hoặc dùng công cụ AI (slide 20).", en: "Computer, projector (or TV), speakers; this bilingual slideshow; Internet for the video and the PhET simulation (slide 10) or the AI tool (slide 20)." },
         { vi: "Dụng cụ thí nghiệm nhanh: viên phấn, máy bay giấy (khởi động); cục tẩy, nắp chai, khay cát; ba viên bi cùng cỡ (sắt, thuỷ tinh, gỗ), tấm kính, thước (HĐ 1, HĐ 2 trang 51); bộ thí nghiệm ném ngang của trường nếu có.", en: "Quick demo kit: chalk, a paper plane (warm-up); an eraser, a bottle cap, a sand tray; three balls of the same size (steel, glass, wood), a glass plate, a ruler (Activities 1 and 2, p. 51); the school's projectile set if available." },
         { vi: "Phiếu học tập (bảng hai chuyển động thành phần, bài tập máy bay thả hàng); bảng số liệu phân tích video in sẵn.", en: "Worksheets (the two component motions, the aid-drop problem); a printed video-analysis data table." }
       ],
@@ -42,86 +43,239 @@ window.BAI_GIANG = {
         { vi: "Ôn Bài 10 (rơi tự do), Bài 8–9 (chuyển động biến đổi, gia tốc); đọc trước Bài 12; mỗi nhóm một điện thoại quay video nếu được phép (phần năng lực số, dự án).", en: "Review Lesson 10 (free fall) and Lessons 8–9 (acceleration); read Lesson 12; one phone per group to film, if allowed (digital skills, project)." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 7) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – làm dự án “Ném xa nhất, cao nhất” (slide 23) và trình bày bằng tiếng Anh, hoặc dự án cuối chương của tài liệu (Project 2, có ôn chuyển động ném). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – do the project “The farthest and the highest throw” (slide 23) and present it in English, or the end-of-chapter project of the guide (Project 2, which reviews projectile motion). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 7, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "projectile motion", am: "/prəˈdʒektaɪl ˈməʊʃn/", nghia: "chuyển động ném", cau: "Projectile motion is the motion of an object moving under gravity after being projected into the air." },
+        { tu: "horizontal projectile motion", am: "/ˌhɒrɪˈzɒntl prəˈdʒektaɪl ˈməʊʃn/", nghia: "chuyển động ném ngang", cau: "In horizontal projectile motion, the object is projected with an initial velocity that is entirely horizontal." },
+        { tu: "oblique projectile motion", am: "/əˈbliːk prəˈdʒektaɪl ˈməʊʃn/", nghia: "chuyển động ném xiên", cau: "In oblique projectile motion, the object is projected with an initial velocity at an angle to the horizontal." },
+        { tu: "parabola (parabolic path)", am: "/pəˈræbələ/ · /ˌpærəˈbɒlɪk pɑːθ/", nghia: "đường parabol", cau: "The ball follows a parabolic path after it is projected into the air." },
+        { tu: "trajectory", am: "/trəˈdʒektəri/", nghia: "quỹ đạo", cau: "The trajectory of a projectile is a parabolic path when air resistance is negligible." },
+        { tu: "time of flight", am: "/taɪm əv flaɪt/", nghia: "thời gian bay", cau: "The projectile remains in the air for its time of flight." },
+        { tu: "maximum height", am: "/ˈmæksɪməm haɪt/", nghia: "độ cao cực đại", cau: "The projectile reaches its maximum height when the vertical component of its velocity becomes zero." },
+        { tu: "range (horizontal range)", am: "/reɪndʒ/ · /ˌhɒrɪˈzɒntl reɪndʒ/", nghia: "tầm xa (tầm xa theo phương ngang)", cau: "The horizontal range of a projectile depends on its initial speed and angle of projection." },
+        { tu: "angle of projection", am: "/ˈæŋɡl əv prəˈdʒekʃn/", nghia: "góc ném", cau: "The angle of projection is measured between the initial velocity and the horizontal." },
+        { tu: "initial speed (speed of projection)", am: "/ɪˈnɪʃl spiːd/", nghia: "tốc độ ban đầu (tốc độ ném)", cau: "Increasing the initial speed, for a fixed angle, increases both the time of flight and the range." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Mô tả hai chuyển động thành phần", en: "Describing the two component motions" }, mau: ["Horizontally, the object moves with constant velocity.", "Vertically, the object is in free fall."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The time of flight is … seconds.", "The horizontal range of the stone is … metres."] },
+          { chucNang: { vi: "Giải thích sự phụ thuộc", en: "Explaining what a quantity depends on" }, mau: ["The time of flight depends only on the height, not on the initial speed.", "The range depends on the initial speed and the angle of projection."] },
+          { chucNang: { vi: "Dự đoán, so sánh", en: "Predicting and comparing" }, mau: ["I predict that both balls land at the same time because they fall from the same height.", "A 45° angle gives a longer range than a 30° angle."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi nêu dự đoán nhảy xa, báo cáo bảng Ox – Oy, trình bày lời giải, nhận xét câu trả lời của AI và trả lời phiếu ra lớp.", en: "Ss produce English sentences when they give their long-jump predictions, report the Ox–Oy table, present solutions, comment on the AI's answer and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Ném ngang: t = √(2H/g), L = v₀√(2H/g); ném xiên: v₀ₓ = v₀cos α, v₀ᵧ = v₀sin α, H = v₀²sin²α/(2g), L = v₀²sin 2α/g; 45° cho tầm xa lớn nhất.", en: "Horizontal projection: t = √(2H/g), L = v₀√(2H/g); oblique projection: v₀ₓ = v₀cos α, v₀ᵧ = v₀sin α, H = v₀²sin²α/(2g), L = v₀²sin 2α/g; 45° gives the longest range." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để mô tả hai chuyển động thành phần, nêu kết quả có đơn vị, giải thích tầm xa phụ thuộc vào gì.", en: "Use the key words and the sentence frames in b) to describe the two component motions, give results with units and explain what the range depends on." },
+        cognition: { vi: "Phân tích chuyển động phức tạp thành hai chuyển động đơn giản, thiết kế thí nghiệm kiểm tra kết luận, tính toán, kiểm chứng câu trả lời của AI.", en: "Split a complex motion into two simple motions, design a test of the conclusions, calculate and check an AI answer." },
+        culture: { vi: "Thể thao (nhảy xa, ném tạ, bóng rổ, cầu mây); thả hàng cứu trợ vùng lũ, vòi chữa cháy.", en: "Sport (long jump, shot put, basketball, sepak takraw); dropping aid to flooded areas, fire hoses." }
+      },
+      phieu: {
+        tomTat: [
+          "Horizontal projectile motion: the vertical component is free fall (initial vertical velocity = 0), while the horizontal component moves with constant velocity v₀. Time of flight t = √(2H/g); range L = v₀t.",
+          "Oblique projectile motion: v₀ₓ = v₀cos α (constant) and v₀ᵧ = v₀sin α; vertically the object slows down, stops for a moment at the maximum height, then falls.",
+          "Maximum height H = v₀²sin²α/(2g); range (landing at the launch height) L = v₀²sin 2α/g, largest when the angle of projection is 45°."
+        ],
+        viDu: {
+          de: "A stone is projected horizontally from the edge of a cliff with an initial speed of 12 m/s. The cliff is 40 m above sea level. Ignore air resistance and take g = 9.8 m/s². (a) Calculate the time of flight of the stone. (b) Calculate the horizontal range of the stone.",
+          buoc: [
+            "Step 1 – Identify the known values: v₀ = 12 m/s, H = 40 m, g = 9.8 m/s².",
+            "Step 2 – Write the formulas: the vertical motion is free fall, so t = √(2H/g); the horizontal velocity is constant, so L = v₀t.",
+            "Step 3 – Substitute and conclude: (a) t = √(2 × 40/9.8) = √8.16 ≈ 2.86 s. (b) L = 12 × 2.86 ≈ 34.3 m. The stone lands about 34.3 m from the foot of the cliff."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "Two balls are thrown horizontally from the same height at the same time, one faster than the other. Which ball lands first (ignoring air resistance)?", chon: ["The faster ball.", "The slower ball.", "They land at the same time.", "It depends on their mass."], dung: 2, dap: "C. The time of flight t = √(2H/g) depends only on the height, not on the horizontal speed or the mass." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["trajectory", "quỹ đạo"], ["time of flight", "thời gian bay"], ["angle of projection", "góc ném"], ["maximum height", "độ cao cực đại"]], dap: "1 – quỹ đạo; 2 – thời gian bay; 3 – góc ném; 4 – độ cao cực đại." },
+          { loai: "dien", de: "Fill in the blanks: At the maximum height of an oblique projectile, the ______ component of the velocity is zero. For the same initial speed, the range is largest when the angle of projection is ______.", dap: "vertical; 45°." },
+          { loai: "dungSai", de: "A ball is launched obliquely at an initial speed of 20 m/s at an angle of 45° above the horizontal. Air resistance is negligible.", y: [
+            { en: "At the highest point of the trajectory, the ball's vertical component of velocity is zero.", dung: true },
+            { en: "At the highest point of the trajectory, the ball's velocity is exactly zero.", dung: false },
+            { en: "For the same initial speed, the horizontal range is greater when the launch angle is 45° than when it is 20° or 70°.", dung: true },
+            { en: "Increasing the horizontal component of the initial velocity increases the time of flight.", dung: false }
+          ], dap: "a True: v_y = 0 at the top. b False: v = v₀cos 45° ≈ 14.1 m/s at the top. c True: sin 90° = 1 is larger than sin 40° = sin 140° ≈ 0.64. d False: the time of flight depends only on the vertical component, T = 2v₀sin α/g." },
+          { loai: "tinh", de: "An aircraft is flying horizontally at an altitude of 490 m with a speed of 100 m/s when it releases a relief package. Ignore air resistance and take g = 9.8 m/s². (a) Calculate the time taken for the package to reach the ground. (b) Calculate the horizontal range of the package. (c) Calculate the speed of the package when it reaches the ground.", dap: "(a) t = √(2H/g) = √(2 × 490/9.8) = √100 = 10 s. (b) L = v₀t = 100 × 10 = 1 000 m. (c) vₓ = 100 m/s, v_y = gt = 98 m/s, v = √(100² + 98²) ≈ 140 m/s." },
+          { loai: "tinh", de: "A long jumper takes off with an initial speed of 7.5 m/s at an angle of 30° above the horizontal. Ignore air resistance, assume that the landing point is at the same level as the take-off point and take g = 9.8 m/s². (a) Calculate the horizontal and vertical components of the initial velocity. (b) Calculate the maximum height H reached by the jumper. (c) Calculate the horizontal range L of the jump.", dap: "(a) v₀ₓ = 7.5 cos 30° ≈ 6.50 m/s; v₀ᵧ = 7.5 sin 30° = 3.75 m/s. (b) H = v₀ᵧ²/(2g) = 3.75²/19.6 ≈ 0.72 m. (c) L = v₀²sin 60°/g = 56.25 × 0.866/9.8 ≈ 4.97 m." },
+          { loai: "giaiThich", de: "A firefighter needs to direct a jet of water to reach a window that is both high above the ground and some distance away. Explain which two quantities the firefighter can adjust to change the path of the water. Explain why increasing the water pressure alone may not always be the best way to reach the window.", dap: "The firefighter can change the angle of projection (the angle of the nozzle) and the initial speed of the water (by changing the pressure). Both decide the shape of the parabola. With more pressure but the same angle, the jet goes higher and farther at the same time, so it may pass above or beyond the window; the angle must also be chosen so that the parabola passes through the window." },
+          { loai: "giaiThich", de: "In basketball, a player can score with different combinations of launch angle and initial speed. Using the concept of projectile motion, explain why a shot launched at a steeper angle (for example 50°) with a lower initial speed can reach the same horizontal distance as a shot launched at a flatter angle (for example 30°) with a higher initial speed. Then explain one practical advantage of the steeper shot when the ball must pass through a hoop rather than hit a flat target.", dap: "The range depends on both v₀ and the angle: L = v₀²sin 2α/g (taking the hoop at the release height). sin 100° ≈ 0.98 is larger than sin 60° ≈ 0.87, so for the same L the 50° shot needs a smaller v₀ (about 6% smaller). The steeper shot comes down more steeply, so the opening of the hoop looks wider to the ball and small errors in speed or angle still let it go in." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 7, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); câu bóng rổ đã thêm góc cụ thể (50° và 30°) vì nhận định “góc dốc hơn cần tốc độ nhỏ hơn” chỉ đúng khi góc dốc gần 45° hơn góc thoải; thêm câu nối cột và điền khuyết. Câu máy bay thả hàng trùng bài tập slide 18 – có thể dùng để học sinh tự kiểm tra."
+      },
+      docCongThuc: [
+        ["t = √(2H/g)", "t equals the square root of two H over g", "The time of flight of a horizontal projectile depends only on the height."],
+        ["L = v₀·√(2H/g)", "L equals v nought times the square root of two H over g", "The range equals the initial speed times the time of flight."],
+        ["v₀ₓ = v₀cos α; v₀ᵧ = v₀sin α", "v nought x equals v nought cos alpha; v nought y equals v nought sine alpha", "The horizontal and vertical components of the initial velocity."],
+        ["H = v₀²sin²α/(2g)", "H equals v nought squared sine squared alpha over two g", "The maximum height of an oblique projectile."],
+        ["L = v₀²sin 2α/g", "L equals v nought squared sine two alpha over g", "The range when the launch and landing points are at the same height; it is largest at forty-five degrees."],
+        ["v = √(v₀² + 2gH)", "v equals the square root of v nought squared plus two g H", "The landing speed of a horizontal projectile."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Phân tích đúng hai chuyển động thành phần (thẳng đều theo Ox, rơi tự do hoặc ném lên theo Oy).", en: "Splits the motion correctly into two components (uniform along Ox, free fall or a vertical throw along Oy)." },
+          { vi: "Tính đúng thời gian bay, tầm xa, độ cao cực đại, có đơn vị.", en: "Calculates the time of flight, the range and the maximum height correctly, with units." },
+          { vi: "Giải thích được thời gian bay không phụ thuộc v₀ (ném ngang) và góc 45° cho tầm xa lớn nhất.", en: "Explains why the time of flight does not depend on v₀ (horizontal projection) and why 45° gives the longest range." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: projectile motion, trajectory, time of flight, range, angle of projection.", en: "Uses the key words correctly: projectile motion, trajectory, time of flight, range, angle of projection." },
+          { vi: "Đọc đúng công thức (“t equals the square root of two H over g”), nói được câu giải thích theo mẫu.", en: "Reads the formulas correctly (“t equals the square root of two H over g”) and gives an explanation using a sentence frame." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức thời gian bay và tầm xa của vật ném ngang, đọc bằng tiếng Anh.", en: "Write the formulas for the time of flight and the range of a horizontal projectile, and say them in English." },
+          { vi: "Hai bi ném ngang cùng độ cao với tốc độ khác nhau. Bi nào chạm đất trước? Vì sao?", en: "Two balls are thrown horizontally from the same height at different speeds. Which one lands first? Why?" },
+          { vi: "Viết nghĩa tiếng Việt của 3 từ: trajectory, time of flight, angle of projection.", en: "Write the Vietnamese meaning of three words: trajectory, time of flight, angle of projection." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: mục tiêu và khởi động “nhảy xa”", en: "Warm-up: the long jump" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: mục tiêu và khởi động “nhảy xa”", en: "Warm-up: the long jump" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Tạo hứng thú; nêu vấn đề: những yếu tố nào quyết định thành tích nhảy xa (vận tốc đầu, góc ném).", en: "Spark interest; raise the question: what decides how far a long jumper goes (initial speed, launch angle)." },
         noiDung: { vi: "Mục tiêu bài học, năng lực số và AI; viên phấn rơi khỏi mép bàn, máy bay giấy; câu hỏi mở đầu SGK về nhảy xa.", en: "Objectives, digital skills and AI; chalk falling off a desk, a paper plane; the textbook's long-jump question." },
         sanPham: { vi: "Dự đoán của học sinh (tốc độ chạy đà, góc giậm nhảy) ghi ở góc bảng.", en: "Students' predictions (run-up speed, take-off angle) written in a corner of the board." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu bài, mục tiêu và năng lực số (slide 1–3, khoảng 4 phút); đẩy viên phấn khỏi mép bàn, ném máy bay giấy, nêu câu hỏi nhảy xa (slide 4).",
-          thucHien: "Học sinh quan sát đường đi của vật, thảo luận cặp đôi 1 phút, chọn đáp án dự đoán.",
-          baoCao: "Hai, ba học sinh nêu dự đoán; GV ghi lên góc bảng.",
-          ketLuan: "GV chưa chốt đúng sai, nêu: bài học sẽ cho công cụ để trả lời; cuối bài (slide 22) quay lại kiểm chứng."
+          chuyenGiao: { vi: "GV giới thiệu bài, mục tiêu và năng lực số (slide 1–3, khoảng 2 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); đẩy viên phấn khỏi mép bàn (hoặc ném máy bay giấy), nêu câu hỏi nhảy xa (slide 5).",
+            en: "T introduces the lesson, the objectives and digital skills (slides 1–3, about 2 minutes); T hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T pushes a piece of chalk off the edge of the desk (or throws a paper plane) and asks the long-jump question (slide 5).",
+            noi: [["Good morning, class. Today we start Lesson 12: projectile motion.", "Chào cả lớp. Hôm nay chúng ta học Bài 12: Chuyển động ném."], ["Here is the vocabulary list. Take two minutes to read the third column.", "Đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Watch the chalk. What decides how far a long jumper goes?", "Nhìn viên phấn. Điều gì quyết định vận động viên nhảy xa được bao xa?"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; quan sát đường đi của vật, thảo luận cặp đôi 1 phút, chọn đáp án dự đoán.",
+            en: "Ss read the vocabulary list and repeat the words after T; they watch the path of the object, discuss in pairs for 1 minute and choose a prediction.",
+            noi: [["Listen and repeat: projectile, trajectory, parabola.", "Nghe và nhắc lại: projectile, trajectory, parabola."], ["Discuss with your partner for one minute. Make a prediction.", "Thảo luận với bạn bên cạnh một phút. Hãy dự đoán."]] },
+          baoCao: { vi: "Hai, ba học sinh nêu dự đoán; GV ghi lên góc bảng.",
+            en: "Two or three Ss give their predictions; T writes them in a corner of the board.",
+            noi: [["I think … because …", "Em nghĩ … vì …"]] },
+          ketLuan: { vi: "GV chưa chốt đúng sai, nêu: bài học sẽ cho công cụ để trả lời; cuối bài (slide 23) quay lại kiểm chứng.",
+            en: "T does not say which answer is right yet: the lesson will give us the tools to answer; we will check at the end (slide 23).",
+            noi: [["Keep your answer. We will check it at the end of the lesson.", "Giữ câu trả lời. Cuối bài ta sẽ kiểm tra lại."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: chuyển động ném ngang", en: "Horizontal projectile motion" }, slide: [5, 9], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: chuyển động ném ngang", en: "Horizontal projectile motion" }, slide: [6, 10], tiet: 1,
         mucTieu: { vi: "Mô tả được chuyển động ném ngang; phân tích thành hai chuyển động thành phần độc lập; rút ra t = √(2H/g), L = v₀√(2H/g), v khi chạm đất; đề xuất và thực hiện phương án kiểm tra kết luận.", en: "Describe horizontal projection; split it into two independent motions; derive t = √(2H/g), L = v₀√(2H/g) and the landing velocity; plan and carry out tests of the conclusions." },
-        noiDung: { vi: "Thí nghiệm hai viên bi (Hình 12.1, 12.2); bảng hai chuyển động thành phần theo Ox, Oy; công thức (12.1), (12.2); kết luận 1, 2; HĐ 1, HĐ 2 trang 51; video và mô phỏng PhET (slide 9, phần thêm).", en: "The two-ball experiment (Figures 12.1, 12.2); the table of the two motions along Ox and Oy; formulas (12.1), (12.2); conclusions 1 and 2; Activities 1 and 2 on p. 51; the video and PhET simulation (slide 9, optional)." },
+        noiDung: { vi: "Thí nghiệm hai viên bi (Hình 12.1, 12.2); bảng hai chuyển động thành phần theo Ox, Oy; công thức (12.1), (12.2); kết luận 1, 2; HĐ 1, HĐ 2 trang 51; video và mô phỏng PhET (slide 10, phần thêm).", en: "The two-ball experiment (Figures 12.1, 12.2); the table of the two motions along Ox and Oy; formulas (12.1), (12.2); conclusions 1 and 2; Activities 1 and 2 on p. 51; the video and PhET simulation (slide 10, optional)." },
         sanPham: { vi: "Phiếu học tập hoàn chỉnh bảng Ox – Oy; công thức t, L, v; phương án thí nghiệm 3 bước của nhóm; nhận xét: tầm xa không phụ thuộc khối lượng.", en: "The completed Ox–Oy table; the formulas for t, L and v; each group's three-step plan; the finding that the range does not depend on mass." },
         toChuc: {
-          chuyenGiao: "GV làm (hoặc mô tả) thí nghiệm hai viên bi, hỏi câu 1, 2 trang 49 (slide 5); giao phiếu học tập phân tích hai chuyển động thành phần (slide 6); hướng dẫn rút ra công thức (slide 7); giao nhóm 4 người đề xuất phương án kiểm tra kết luận 1, 2 (slide 8); nếu có mạng, chiếu video và mô phỏng PhET (slide 9).",
-          thucHien: "Học sinh lắng nghe tiếng chạm đất, quan sát ảnh hoạt nghiệm; hoàn thành bảng theo cặp; nhóm viết phương án 3 bước; dự đoán tầm xa rồi kiểm tra bằng thí nghiệm trên bàn GV hoặc mô phỏng.",
-          baoCao: "Đại diện cặp đọc kết quả bảng Ox – Oy; hai nhóm trình bày phương án; lớp chọn đáp án câu hỏi về ba viên bi.",
-          ketLuan: "GV chốt: ném ngang = thẳng đều theo phương ngang + rơi tự do theo phương thẳng đứng; t chỉ phụ thuộc H; L = v₀√(2H/g) tăng theo v₀ và H, không phụ thuộc khối lượng; quỹ đạo là nửa parabol."
+          chuyenGiao: { vi: "GV làm (hoặc mô tả) thí nghiệm hai viên bi, hỏi câu 1, 2 trang 49 (slide 6); giao phiếu học tập phân tích hai chuyển động thành phần (slide 7); hướng dẫn rút ra công thức (slide 8); giao nhóm 4 người đề xuất phương án kiểm tra kết luận 1, 2 (slide 9); nếu có mạng, chiếu video và mô phỏng PhET (slide 10).",
+            en: "T does (or describes) the two-ball experiment and asks questions 1 and 2 on p. 49 (slide 6); T gives the worksheet on the two component motions (slide 7); T guides Ss to derive the formulas (slide 8); groups of four plan a test of conclusions 1 and 2 (slide 9); with Internet, T plays the video and runs the PhET simulation (slide 10).",
+            noi: [["One ball is dropped, the other is thrown horizontally. Which one lands first?", "Một bi được thả rơi, bi kia được ném ngang. Viên nào chạm đất trước?"], ["Work in pairs. Complete the table for the horizontal and the vertical motion.", "Làm theo cặp. Hoàn thành bảng cho chuyển động theo phương ngang và phương thẳng đứng."], ["Work in groups of four. Write your plan in three steps.", "Làm việc nhóm bốn người. Viết phương án thành ba bước."]] },
+          thucHien: { vi: "Học sinh lắng nghe tiếng chạm đất, quan sát ảnh hoạt nghiệm; hoàn thành bảng theo cặp; nhóm viết phương án 3 bước; dự đoán tầm xa rồi kiểm tra bằng thí nghiệm trên bàn GV hoặc mô phỏng.",
+            en: "Ss listen to the landing sound and look at the multi-flash photo; they complete the table in pairs; groups write a three-step plan; they predict the range and check it with a demonstration on T's desk or the simulation.",
+            noi: [["Listen carefully: one sound or two?", "Lắng nghe kĩ: một tiếng hay hai tiếng?"], ["Predict first, then check.", "Dự đoán trước, rồi kiểm tra."]] },
+          baoCao: { vi: "Đại diện cặp đọc kết quả bảng Ox – Oy; hai nhóm trình bày phương án; lớp chọn đáp án câu hỏi về ba viên bi.",
+            en: "A pair reads out the Ox–Oy table; two groups present their plans; the class answers the question about the three balls.",
+            noi: [["Horizontally, the ball moves with constant velocity. Vertically, it is in free fall.", "Theo phương ngang, bi chuyển động thẳng đều. Theo phương thẳng đứng, bi rơi tự do."]] },
+          ketLuan: { vi: "GV chốt: ném ngang = thẳng đều theo phương ngang + rơi tự do theo phương thẳng đứng; t chỉ phụ thuộc H; L = v₀√(2H/g) tăng theo v₀ và H, không phụ thuộc khối lượng; quỹ đạo là nửa parabol.",
+            en: "T concludes: horizontal projectile motion = uniform motion horizontally + free fall vertically; the time of flight depends only on H; the range L = v₀√(2H/g) increases with v₀ and H and does not depend on mass; the trajectory is half a parabola.",
+            noi: [["The time of flight depends only on the height, not on the initial speed.", "Thời gian bay chỉ phụ thuộc độ cao, không phụ thuộc tốc độ ban đầu."]] }
         } },
-      { ten: { vi: "Luyện tập: bài tập ném ngang", en: "Practice: horizontal projection" }, slide: [10, 11], tiet: 1,
+      { ten: { vi: "Luyện tập: bài tập ném ngang", en: "Practice: horizontal projection" }, slide: [11, 12], tiet: 1,
         mucTieu: { vi: "Vận dụng công thức tính thời gian rơi, tầm xa, vận tốc khi chạm đất của vật ném ngang.", en: "Use the formulas for the time of flight, range and landing velocity." },
         noiDung: { vi: "Ví dụ ném ngang từ độ cao 45 m với v₀ = 20 m/s; câu hỏi nhanh về ném ngang.", en: "Example: a horizontal throw from 45 m at 20 m/s; quick questions." },
         sanPham: { vi: "Lời giải ví dụ trong vở (t = 3 s, L = 60 m…); đáp án câu hỏi nhanh.", en: "The worked example in notebooks (t = 3 s, L = 60 m…); answers to the quick questions." },
         toChuc: {
-          chuyenGiao: "GV giao ví dụ (slide 10), yêu cầu học sinh tự giải 3 phút trước khi xem lời giải; tổ chức câu hỏi nhanh (slide 11).",
-          thucHien: "Học sinh làm cá nhân, so kết quả với bạn bên cạnh; chọn đáp án câu hỏi nhanh.",
-          baoCao: "Một học sinh lên bảng trình bày; lớp giơ tay chọn đáp án.",
-          ketLuan: "GV chốt các bước giải: chọn hệ trục → tính t từ H → tính L, vₓ, v_y → v; nhắc đơn vị và làm tròn; giao đọc trước phần ném xiên."
+          chuyenGiao: { vi: "GV giao ví dụ (slide 11), yêu cầu học sinh tự giải 3 phút trước khi xem lời giải; tổ chức câu hỏi nhanh (slide 12).",
+            en: "T gives the example (slide 11) and asks Ss to solve it on their own for 3 minutes before showing the solution; T runs the quick questions (slide 12).",
+            noi: [["Try it yourself first. You have three minutes.", "Tự làm trước. Các em có ba phút."]] },
+          thucHien: { vi: "Học sinh làm cá nhân, so kết quả với bạn bên cạnh; chọn đáp án câu hỏi nhanh.",
+            en: "Ss work individually and compare their answers with a partner; they answer the quick questions.",
+            noi: [["Compare your answer with your partner.", "So sánh kết quả với bạn bên cạnh."]] },
+          baoCao: { vi: "Một học sinh lên bảng trình bày; lớp giơ tay chọn đáp án.",
+            en: "One S presents the solution on the board; the class shows their choices with their hands.",
+            noi: [["Come to the board and show your solution, please.", "Em lên bảng trình bày lời giải nhé."], ["Show me A, B, C or D with your fingers.", "Giơ ngón tay chọn A, B, C hoặc D."]] },
+          ketLuan: { vi: "GV chốt các bước giải: chọn hệ trục → tính t từ H → tính L, vₓ, v_y → v; nhắc đơn vị và làm tròn; giao đọc trước phần ném xiên.",
+            en: "T sums up the steps: choose the axes → find t from H → find L, vₓ and v_y → v; T reminds Ss about units and rounding and asks them to read the part on oblique projection.",
+            noi: [["First find the time from the height, then the range.", "Trước hết tìm thời gian từ độ cao, rồi tìm tầm xa."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II–III: chuyển động ném xiên và ứng dụng", en: "Oblique projectile motion and applications" }, slide: [12, 16], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II–III: chuyển động ném xiên và ứng dụng", en: "Oblique projectile motion and applications" }, slide: [13, 17], tiet: 2,
         mucTieu: { vi: "Mô tả được chuyển động ném xiên; phân tích thành hai chuyển động thành phần; rút ra công thức tầm cao H, tầm xa L; nhận ra góc 45° cho tầm xa lớn nhất (cùng độ cao ném và rơi); nêu ứng dụng trong thể thao, cứu hộ, kĩ thuật.", en: "Describe oblique projection; split it into two motions; derive the maximum height H and range L; see that 45° gives the longest range (same launch and landing height); give applications in sport, rescue work and engineering." },
         noiDung: { vi: "Ví dụ ném xiên; phân tích v₀ₓ = v₀cos α, v₀y = v₀sin α; H = v₀²sin²α/(2g), L = v₀²sin 2α/g; ba quỹ đạo 30°, 45°, 60°; bài tập SGK trang 53 (viên bi 4 m/s, 45°); ứng dụng và ví dụ ném tạ.", en: "Examples; v₀ₓ = v₀cos α, v₀y = v₀sin α; H = v₀²sin²α/(2g), L = v₀²sin 2α/g; trajectories at 30°, 45°, 60°; the textbook problem on p. 53 (a marble at 4 m/s, 45°); applications and the shot-put example." },
         sanPham: { vi: "Bảng hai chuyển động thành phần của ném xiên; công thức H, L; lời giải bài tập trang 53; nhận xét về góc ném tối ưu.", en: "The table of the two motions; the formulas for H and L; the solution to the p. 53 problem; a conclusion on the best launch angle." },
         toChuc: {
-          chuyenGiao: "GV nêu ví dụ ném xiên, hỏi trắc nghiệm nhanh (slide 12); giao nhóm phân tích hai chuyển động thành phần theo gợi ý tương tự ném ngang (slide 13); hướng dẫn rút ra H, L và so sánh ba góc ném (slide 14); giao bài tập trang 53 (slide 15); giới thiệu ứng dụng (slide 16).",
-          thucHien: "Học sinh thảo luận nhóm, hoàn thành bảng; tính H, L cho ba góc ném rồi so với hình; giải bài tập trang 53 theo cặp.",
-          baoCao: "Đại diện nhóm trình bày bảng phân tích; một học sinh trình bày lời giải bài tập; lớp nhận xét.",
-          ketLuan: "GV chốt: ném xiên = thẳng đều theo phương ngang + ném lên (gia tốc −g) theo phương thẳng đứng; tại đỉnh v = v₀cos α ≠ 0; cùng v₀, góc 45° cho L lớn nhất, hai góc phụ nhau cho cùng L; thực tế có sức cản và điểm ném cao hơn nên góc tốt nhất thường nhỏ hơn 45°."
+          chuyenGiao: { vi: "GV nêu ví dụ ném xiên, hỏi trắc nghiệm nhanh (slide 13); giao nhóm phân tích hai chuyển động thành phần theo gợi ý tương tự ném ngang (slide 14); hướng dẫn rút ra H, L và so sánh ba góc ném (slide 15); giao bài tập trang 53 (slide 16); giới thiệu ứng dụng (slide 17).",
+            en: "T gives examples of oblique projection and asks a quick question (slide 13); groups split the motion into two components, as for horizontal projection (slide 14); T guides Ss to derive H and L and compare three angles of projection (slide 15); T sets the problem on p. 53 (slide 16); T introduces applications (slide 17).",
+            noi: [["Now the ball is thrown at an angle. Split the initial velocity into two components.", "Bây giờ quả bóng được ném chếch một góc. Tách vận tốc đầu thành hai thành phần."], ["Which angle of projection gives the longest range?", "Góc ném nào cho tầm xa lớn nhất?"]] },
+          thucHien: { vi: "Học sinh thảo luận nhóm, hoàn thành bảng; tính H, L cho ba góc ném rồi so với hình; giải bài tập trang 53 theo cặp.",
+            en: "Ss discuss in groups and complete the table; they calculate H and L for three angles and compare with the figure; they solve the p. 53 problem in pairs.",
+            noi: [["Group 1 does questions 1 and 2; group 2 does questions 3 and 4.", "Nhóm 1 làm câu 1, 2; nhóm 2 làm câu 3, 4."]] },
+          baoCao: { vi: "Đại diện nhóm trình bày bảng phân tích; một học sinh trình bày lời giải bài tập; lớp nhận xét.",
+            en: "A group representative presents the table; one S presents the solution to the problem; the class comments.",
+            noi: [["Do you agree with his or her answer? Why or why not?", "Em có đồng ý với câu trả lời của bạn không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt: ném xiên = thẳng đều theo phương ngang + ném lên (gia tốc −g) theo phương thẳng đứng; tại đỉnh v = v₀cos α ≠ 0; cùng v₀, góc 45° cho L lớn nhất, hai góc phụ nhau cho cùng L; thực tế có sức cản và điểm ném cao hơn nên góc tốt nhất thường nhỏ hơn 45°.",
+            en: "T concludes: oblique projectile motion = uniform motion horizontally + a vertical throw upwards (acceleration −g); at the top v = v₀cos α ≠ 0; for the same v₀, 45° gives the longest range and two complementary angles give the same range; in real life, air resistance and a higher launch point make the best angle usually less than 45°.",
+            noi: [["At the maximum height, the vertical component of the velocity is zero, but the speed is not zero.", "Ở độ cao cực đại, thành phần thẳng đứng của vận tốc bằng không, nhưng tốc độ khác không."]] }
         } },
-      { ten: { vi: "Luyện tập: máy bay thả hàng cứu trợ", en: "Practice: dropping aid from a plane" }, slide: [17, 17], tiet: 2,
+      { ten: { vi: "Luyện tập: máy bay thả hàng cứu trợ", en: "Practice: dropping aid from a plane" }, slide: [18, 18], tiet: 2,
         mucTieu: { vi: "Vận dụng công thức ném ngang vào bài toán thực tế; biết cần thả hàng trước khi tới mục tiêu.", en: "Apply the horizontal-projection formulas to a real problem; see why the aid must be released before the target." },
         noiDung: { vi: "Bài tập 1 (KHBD): máy bay bay ngang ở độ cao 490 m, 100 m/s thả gói hàng: t = 10 s, L = 1 000 m, v ≈ 140 m/s.", en: "Problem 1: a plane at 490 m and 100 m/s drops a package: t = 10 s, L = 1 000 m, v ≈ 140 m/s." },
         sanPham: { vi: "Lời giải trong vở; câu trả lời “gói hàng luôn ở ngay dưới máy bay”.", en: "Solutions in notebooks; the answer “the package stays right below the plane”." },
         toChuc: {
-          chuyenGiao: "GV chiếu đề bài và hình máy bay thả hàng (slide 17), giao giải cá nhân trong 4 phút.",
-          thucHien: "Học sinh giải vào vở; GV đi quanh hỗ trợ học sinh yếu.",
-          baoCao: "Ba học sinh lần lượt trình bày ý a, b, c.",
-          ketLuan: "GV chốt đáp số, nhấn mạnh: gói hàng có vận tốc ngang bằng máy bay nên phải thả trước làng một đoạn bằng tầm xa L."
+          chuyenGiao: { vi: "GV chiếu đề bài và hình máy bay thả hàng (slide 18), giao giải cá nhân trong 4 phút.",
+            en: "T shows the problem and the figure of the plane dropping aid (slide 18) and asks Ss to solve it individually in 4 minutes.",
+            noi: [["Solve it in your notebook. You have four minutes.", "Giải vào vở. Các em có bốn phút."]] },
+          thucHien: { vi: "Học sinh giải vào vở; GV đi quanh hỗ trợ học sinh yếu.",
+            en: "Ss solve the problem in their notebooks; T walks around and helps weaker Ss.",
+            noi: [["Show the formula, the substitution, the answer and the unit.", "Viết công thức, thay số, đáp số và đơn vị."]] },
+          baoCao: { vi: "Ba học sinh lần lượt trình bày ý a, b, c.",
+            en: "Three Ss present parts a, b and c in turn.",
+            noi: [["The time of flight is ten seconds, so the range is one thousand metres.", "Thời gian bay là mười giây, nên tầm xa là một nghìn mét."]] },
+          ketLuan: { vi: "GV chốt đáp số, nhấn mạnh: gói hàng có vận tốc ngang bằng máy bay nên phải thả trước làng một đoạn bằng tầm xa L.",
+            en: "T confirms the answers and stresses: the package has the same horizontal velocity as the plane, so it must be dropped one range L before the village.",
+            noi: [["The pilot must drop the package one kilometre before the village.", "Phi công phải thả gói hàng trước khi tới làng một ki-lô-mét."]] }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: phân tích video, AI và góc ném tối ưu", en: "Digital skills and AI" }, slide: [18, 19], tiet: 2,
+      { ten: { vi: "Năng lực số và tích hợp AI: phân tích video, AI và góc ném tối ưu", en: "Digital skills and AI" }, slide: [19, 20], tiet: 2,
         mucTieu: { vi: "Biết dùng phần mềm phân tích video theo dõi vật và khớp số liệu với mô hình (3.2.NC1a, NLc); dùng công cụ AI hỗ trợ chọn góc ném, tìm kiếm, lọc và kiểm chứng thông tin (NLa, 1.1.NC1b).", en: "Use video-analysis software to track an object and fit the data with a model; use an AI tool to help choose the launch angle, and search, filter and check information." },
         noiDung: { vi: "Các bước quay video, đặt tỉ lệ, theo dõi tự động, xuất bảng x(t), y(t) (số liệu minh hoạ v₀ = 2,0 m/s, g = 9,8 m/s²); hỏi AI về góc ném tối ưu và kiểm chứng bằng công thức (≈ 42° khi điểm ném cao 2 m).", en: "Filming, setting the scale, auto-tracking, exporting x(t) and y(t) (illustrative data v₀ = 2.0 m/s, g = 9.8 m/s²); asking AI about the best launch angle and checking it with the formula (≈ 42° from a height of 2 m)." },
         sanPham: { vi: "Kết quả v₀, g tính từ bảng số liệu; nhận xét của nhóm về câu trả lời của AI (đúng ở điều kiện nào, cần kiểm chứng gì).", en: "v₀ and g from the data table; each group's comments on the AI's answer (when it is right, what to check)." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu quy trình phân tích video và bảng số liệu (slide 18); giao nhóm đặt câu hỏi cho công cụ AI (hoặc đọc câu trả lời mẫu) rồi kiểm chứng (slide 19).",
-          thucHien: "Học sinh tính v₀ từ Δx, g từ y/t²; nhóm so sánh câu trả lời của AI với công thức và nguồn tin cậy.",
-          baoCao: "Hai nhóm báo cáo kết quả tính và nhận xét về câu trả lời của AI.",
-          ketLuan: "GV chốt: phần mềm và AI là công cụ hỗ trợ; kết quả phải được kiểm chứng bằng mô hình vật lí và số liệu đo; giao quay video ném ở nhà."
+          chuyenGiao: { vi: "GV giới thiệu quy trình phân tích video và bảng số liệu (slide 19); giao nhóm đặt câu hỏi cho công cụ AI (hoặc đọc câu trả lời mẫu) rồi kiểm chứng (slide 20).",
+            en: "T introduces the video-analysis steps and the data table (slide 19); groups ask an AI tool a question (or read a sample answer) and then check it (slide 20).",
+            noi: [["Look at the table. Is the horizontal motion uniform?", "Xem bảng. Chuyển động theo phương ngang có đều không?"], ["Ask the AI, then check its answer with physics.", "Hỏi AI, rồi kiểm chứng câu trả lời bằng vật lí."]] },
+          thucHien: { vi: "Học sinh tính v₀ từ Δx, g từ y/t²; nhóm so sánh câu trả lời của AI với công thức và nguồn tin cậy.",
+            en: "Ss find v₀ from Δx and g from y/t²; groups compare the AI's answer with the formula and reliable sources.",
+            noi: [["What assumption does the formula use?", "Công thức dùng giả thiết gì?"]] },
+          baoCao: { vi: "Hai nhóm báo cáo kết quả tính và nhận xét về câu trả lời của AI.",
+            en: "Two groups report their results and their comments on the AI's answer.",
+            noi: [["The AI answer is not quite right because …", "Câu trả lời của AI chưa hoàn toàn đúng vì …"]] },
+          ketLuan: { vi: "GV chốt: phần mềm và AI là công cụ hỗ trợ; kết quả phải được kiểm chứng bằng mô hình vật lí và số liệu đo; giao quay video ném ở nhà.",
+            en: "T concludes: software and AI are helpful tools, but results must be checked with a physics model and measured data; Ss film a throw at home.",
+            noi: [["AI can help, but we always check the result.", "AI có thể giúp, nhưng ta luôn kiểm chứng kết quả."]] }
         } },
-      { ten: { vi: "Củng cố (phần thêm): trắc nghiệm và trò chơi hộp quà", en: "Review (optional): quiz and mystery boxes" }, slide: [20, 21], tiet: 2,
+      { ten: { vi: "Củng cố (phần thêm): trắc nghiệm và trò chơi hộp quà", en: "Review (optional): quiz and mystery boxes" }, slide: [21, 22], tiet: 2,
         mucTieu: { vi: "Củng cố khái niệm, công thức ném ngang, ném xiên; rèn tính toán nhanh.", en: "Consolidate the ideas and formulas of horizontal and oblique projection; practise quick calculations." },
         noiDung: { vi: "5 câu trắc nghiệm theo KHBD; trò chơi hộp quà bí mật với các câu hỏi tính nhanh.", en: "Five quiz questions; the mystery-box game with quick calculations." },
         sanPham: { vi: "Đáp án đúng của học sinh; điểm thưởng của các nhóm.", en: "Students' answers; points for each group." },
         toChuc: {
-          chuyenGiao: "Nếu còn thời gian, GV tổ chức trắc nghiệm (slide 20) và trò chơi hộp quà (slide 21); thiếu giờ thì giao về nhà.",
-          thucHien: "Học sinh trả lời cá nhân hoặc theo nhóm, giơ thẻ đáp án.",
-          baoCao: "Nhóm chọn hộp, trả lời; lớp nhận xét.",
-          ketLuan: "GV chữa câu sai nhiều, nhắc lại công thức tương ứng."
+          chuyenGiao: { vi: "Nếu còn thời gian, GV tổ chức trắc nghiệm (slide 21) và trò chơi hộp quà (slide 22); thiếu giờ thì giao về nhà.",
+            en: "If there is time, T runs the quiz (slide 21) and the mystery-box game (slide 22); otherwise they become homework.",
+            noi: [["Let's play the mystery boxes. Each team chooses a box.", "Chơi trò hộp quà bí mật. Mỗi đội chọn một hộp."]] },
+          thucHien: { vi: "Học sinh trả lời cá nhân hoặc theo nhóm, giơ thẻ đáp án.",
+            en: "Ss answer individually or in groups and hold up answer cards.",
+            noi: [["You have thirty seconds for each box.", "Mỗi hộp có ba mươi giây."]] },
+          baoCao: { vi: "Nhóm chọn hộp, trả lời; lớp nhận xét.",
+            en: "A group chooses a box and answers; the class comments.",
+            noi: [["Explain your choice in English.", "Giải thích lựa chọn bằng tiếng Anh."]] },
+          ketLuan: { vi: "GV chữa câu sai nhiều, nhắc lại công thức tương ứng.",
+            en: "T corrects the most common wrong answers and recalls the formulas.",
+            noi: [["Almost right – check your units.", "Gần đúng rồi – kiểm tra lại đơn vị."]] }
         } },
-      { ten: { vi: "Vận dụng: dự án “Ném xa nhất, cao nhất”, tổng kết và nhiệm vụ về nhà", en: "Applying: project, summary and homework" }, slide: [22, 25], tiet: 2,
+      { ten: { vi: "Vận dụng: dự án “Ném xa nhất, cao nhất”, tổng kết và nhiệm vụ về nhà", en: "Applying: project, summary and homework" }, slide: [23, 26], tiet: 2,
         mucTieu: { vi: "Trả lời câu hỏi mở đầu về nhảy xa; vận dụng kiến thức vào dự án tìm điều kiện ném vật đạt độ cao, tầm xa lớn nhất; tổng kết bài; dùng thuật ngữ tiếng Anh.", en: "Answer the opening long-jump question; plan a project to find how to throw highest and farthest; sum up the lesson; use the English terms." },
-        noiDung: { vi: "Quay lại dự đoán ở slide 4; giao dự án nhóm (dụng cụ tự tạo, quay video, poster điện tử – 3.1.NC1a); ghép thẻ thuật ngữ (phần thêm); tổng kết và bài tập về nhà.", en: "Back to the predictions on slide 4; the group project (home-made launcher, video, digital poster); matching the terms (optional); summary and homework." },
+        noiDung: { vi: "Quay lại dự đoán ở slide 5; giao dự án nhóm (dụng cụ tự tạo, quay video, poster điện tử – 3.1.NC1a); ghép thẻ thuật ngữ (phần thêm); tổng kết và bài tập về nhà.", en: "Back to the predictions on slide 5; the group project (home-made launcher, video, digital poster); matching the terms (optional); summary and homework." },
         sanPham: { vi: "Kế hoạch dự án của nhóm, hạn nộp báo cáo; sơ đồ tổng kết; bài tập về nhà.", en: "Each group's project plan and deadline; the summary; homework." },
         toChuc: {
-          chuyenGiao: "GV nhắc lại dự đoán ở góc bảng, hỏi lại câu nhảy xa và giao dự án (slide 22); nếu còn thời gian cho ghép thẻ (slide 23); tổng kết và giao nhiệm vụ về nhà (slide 24–25).",
-          thucHien: "Học sinh đối chiếu dự đoán với kết luận đã học; tự chọn nhóm, phân công nhiệm vụ dự án; ghi nhiệm vụ về nhà.",
-          baoCao: "Một học sinh trả lời lại câu hỏi nhảy xa (vận tốc chạy đà và góc giậm nhảy); nhóm trưởng báo phân công.",
-          ketLuan: "GV xác nhận đáp án mở đầu, nêu tiêu chí đánh giá dự án và hạn nộp; nhận xét tiết học."
+          chuyenGiao: { vi: "GV nhắc lại dự đoán ở góc bảng, hỏi lại câu nhảy xa và giao dự án (slide 23); nếu còn thời gian cho ghép thẻ để kiểm tra nhanh từ vựng (slide 24); tổng kết, phiếu ra lớp và giao nhiệm vụ về nhà (slide 25–26).",
+            en: "T recalls the predictions on the board, asks the long-jump question again and sets the project (slide 23); if there is time, the card-matching game as a quick vocabulary check (slide 24); T sums up, gives the exit ticket and the homework (slides 25–26).",
+            noi: [["Remember the long jump question? Now you can answer it with a formula.", "Nhớ câu hỏi nhảy xa chứ? Bây giờ các em trả lời được bằng công thức."], ["Let's check the key words. Match the English words with their meanings.", "Cùng kiểm tra từ khoá. Ghép từ tiếng Anh với nghĩa."]] },
+          thucHien: { vi: "Học sinh đối chiếu dự đoán với kết luận đã học; tự chọn nhóm, phân công nhiệm vụ dự án; viết phiếu ra lớp, ghi nhiệm vụ về nhà.",
+            en: "Ss compare their predictions with what they have learnt; they form groups and share the project tasks; they write the exit ticket and note the homework.",
+            noi: [["Choose your group and your sport today.", "Hôm nay chọn nhóm và môn thể thao."]] },
+          baoCao: { vi: "Một học sinh trả lời lại câu hỏi nhảy xa (vận tốc chạy đà và góc giậm nhảy); nhóm trưởng báo phân công; học sinh nộp phiếu ra lớp.",
+            en: "One S answers the long-jump question again (run-up speed and take-off angle); group leaders report how they share the tasks; Ss hand in the exit ticket.",
+            noi: [["The range depends on the initial speed and the angle of projection.", "Tầm xa phụ thuộc tốc độ ban đầu và góc ném."]] },
+          ketLuan: { vi: "GV xác nhận đáp án mở đầu, nêu tiêu chí đánh giá dự án và hạn nộp; nhận xét tiết học.",
+            en: "T confirms the answer to the opening question, explains the project criteria and the deadline, and comments on the lesson.",
+            noi: [["To sum up, we split projectile motion into two simple motions. See you next time.", "Tóm lại, ta tách chuyển động ném thành hai chuyển động đơn giản. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -143,12 +297,12 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 12, please.", "Các em mở sách đến Bài 12."], ["Take out a calculator.", "Các em lấy máy tính cầm tay ra."]],
       tu: [["projectile motion", "/prəˈdʒektaɪl ˈməʊʃn/", "chuyển động ném"], ["projectile", "/prəˈdʒektaɪl/", "vật bị ném"], ["trajectory", "/trəˈdʒektəri/", "quỹ đạo"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 10). Tiết 1: khởi động (nhảy xa), I. Chuyển động ném ngang: thí nghiệm, phân tích, thời gian rơi, tầm xa, thí nghiệm kiểm tra, thí nghiệm ảo và video (slide 9, phần thêm), ví dụ, câu hỏi nhanh (slide 1–11). Tiết 2: II. Chuyển động ném xiên: phân tích, tầm cao, tầm xa, ví dụ SGK trang 53, ứng dụng, hoạt động phân tích video và AI, luyện tập, vận dụng (slide 12–25). Thiếu giờ: thí nghiệm (slide 9), trắc nghiệm (slide 20), hộp quà (slide 21) và ghép thẻ (slide 23) bỏ qua; dự án (slide 22) giao về nhà. Tiến trình bám theo KHBD Bài 12 của thầy (PowerPoint chưa đọc được)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 10). Tiết 1: từ vựng (slide 4), khởi động (nhảy xa), I. Chuyển động ném ngang: thí nghiệm, phân tích, thời gian rơi, tầm xa, thí nghiệm kiểm tra, thí nghiệm ảo và video (slide 10, phần thêm), ví dụ, câu hỏi nhanh (slide 1–12). Tiết 2: II. Chuyển động ném xiên: phân tích, tầm cao, tầm xa, ví dụ SGK trang 53, ứng dụng, hoạt động phân tích video và AI, luyện tập, vận dụng (slide 13–26). Thiếu giờ: thí nghiệm (slide 10), trắc nghiệm (slide 21), hộp quà (slide 22) và ghép thẻ (slide 24) bỏ qua; dự án (slide 23) giao về nhà. Tiến trình bám theo KHBD Bài 12 của thầy (PowerPoint chưa đọc được)."
     },
 
     /* ===== 2. Mục tiêu ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Mục tiêu · Objectives", en: "Objectives" },
       tieu: { vi: "Sau bài học này, em sẽ…", en: "After this lesson, you will…" },
       khoi: [
@@ -174,7 +328,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số và AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
       tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
       khoi: [
@@ -195,12 +349,50 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Have you seen ball-tracking lines on TV in football or tennis?", "Em đã thấy đường theo dõi bóng trên TV trong bóng đá hay quần vợt chưa?", "Yes – computers track the ball from cameras (có – máy tính theo dõi bóng từ camera)."]],
       tu: [["video analysis", "/ˈvɪdiəʊ əˈnæləsɪs/", "phân tích video"], ["tracking", "/ˈtrækɪŋ/", "theo dõi (bám vật)"], ["model", "/ˈmɒdl/", "mô hình"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu AI, khung 3439 NLc, NLa). Thực hiện ở slide 18 (phân tích video – 3.2.NC1a, NLc), slide 19 (AI và góc ném tối ưu – NLa, 1.1.NC1b) và slide 22 (dự án, poster – 3.1.NC1a)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu AI, khung 3439 NLc, NLa). Thực hiện ở slide 19 (phân tích video – 3.2.NC1a, NLc), slide 20 (AI và góc ném tối ưu – NLa, 1.1.NC1b) và slide 23 (dự án, poster – 3.1.NC1a)."
     },
 
-    /* ===== 4. Khởi động ===== */
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
     {
-      phut: 5,
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["projectile motion", "chuyển động ném", "Projectile motion is the motion of an object moving under gravity after being projected into the air."],
+            ["horizontal projectile motion", "chuyển động ném ngang", "In horizontal projectile motion, the object is projected with an initial velocity that is entirely horizontal."],
+            ["oblique projectile motion", "chuyển động ném xiên", "In oblique projectile motion, the object is projected with an initial velocity at an angle to the horizontal."],
+            ["parabola (parabolic path)", "đường parabol", "The ball follows a parabolic path after it is projected into the air."],
+            ["trajectory", "quỹ đạo", "The trajectory of a projectile is a parabolic path when air resistance is negligible."],
+            ["time of flight", "thời gian bay", "The projectile remains in the air for its time of flight."],
+            ["maximum height", "độ cao cực đại", "The projectile reaches its maximum height when the vertical component of its velocity becomes zero."],
+            ["range (horizontal range)", "tầm xa (tầm xa theo phương ngang)", "The horizontal range of a projectile depends on its initial speed and angle of projection."],
+            ["angle of projection", "góc ném", "The angle of projection is measured between the initial velocity and the horizontal."],
+            ["initial speed (speed of projection)", "tốc độ ban đầu (tốc độ ném)", "Increasing the initial speed, for a fixed angle, increases both the time of flight and the range."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Theo phương ngang, vật chuyển động thẳng đều; theo phương thẳng đứng, vật rơi tự do.”", en: "Useful language: “Horizontally, the object moves with constant velocity; vertically, it is in free fall.”" },
+          { vi: "Mẫu câu: “Thời gian bay chỉ phụ thuộc độ cao, không phụ thuộc tốc độ ban đầu.”", en: "Useful language: “The time of flight depends only on the height, not on the initial speed.”" },
+          { vi: "Mẫu câu: “Tầm xa của vật là … mét.”", en: "Useful language: “The horizontal range of the object is … metres.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: projectile, trajectory, parabola, oblique.", "Nghe và nhắc lại: projectile, trajectory, parabola, oblique."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for both periods.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt hai tiết học."]
+      ],
+      hoiGV: [["Which word means “quỹ đạo”?", "Từ nào có nghĩa là “quỹ đạo”?", "Trajectory."], ["Is a basketball shot horizontal or oblique projectile motion?", "Cú ném bóng rổ là ném ngang hay ném xiên?", "Oblique projectile motion (ném xiên)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["projectile", "/prəˈdʒektaɪl/", "vật bị ném"], ["trajectory", "/trəˈdʒektəri/", "quỹ đạo"], ["parabola", "/pəˈræbələ/", "đường parabol"], ["oblique", "/əˈbliːk/", "xiên"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (projectile, trajectory, oblique); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt hai tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 24, nếu còn giờ) hoặc câu hỏi từ khoá trong phiếu ra lớp (mục Đánh giá của KHBD). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 7 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất; SGK gọi H của ném xiên là “tầm cao” – chính là “độ cao cực đại” trong bảng."
+    },
+
+    /* ===== 5. Khởi động ===== */
+    {
+      phut: 3,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Nhảy xa: điều gì quyết định thành tích?", en: "Long jump: what decides how far you jump?" },
       khoi: [
@@ -230,10 +422,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Watch carefully.", "Quan sát kĩ."], ["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh một phút."]],
       tu: [["long jump", "/ˈlɒŋ dʒʌmp/", "nhảy xa"], ["run-up", "/ˈrʌn ʌp/", "chạy đà"], ["take-off angle", "/ˈteɪk ɒf ˈæŋɡl/", "góc giậm nhảy"]],
-      meo: "Theo KHBD của thầy, hoạt động khởi động: đẩy viên phấn rơi khỏi bàn, ném máy bay giấy; câu hỏi mở đầu về nhảy xa; dự kiến trả lời: tốc độ chạy đà và góc giậm nhảy. Video AI khởi động trong KHBD được thay bằng thao tác thật (trang không dùng video). Ghi các dự đoán lên góc bảng để slide 22 quay lại xác nhận."
+      meo: "Theo KHBD của thầy, hoạt động khởi động: đẩy viên phấn rơi khỏi bàn, ném máy bay giấy; câu hỏi mở đầu về nhảy xa; dự kiến trả lời: tốc độ chạy đà và góc giậm nhảy. Video AI khởi động trong KHBD được thay bằng thao tác thật (trang không dùng video). Ghi các dự đoán lên góc bảng để slide 23 quay lại xác nhận. Rà soát theo tài liệu tập huấn (13/12/2026): giảm khởi động từ 5 xuống 3 phút (một thao tác viên phấn hoặc máy bay giấy rồi hỏi ngay câu nhảy xa), mục tiêu và năng lực số mỗi slide còn 1 phút, để dành 4 phút cho slide từ vựng (slide 4); tiết 1 vẫn 45 phút."
     },
 
-    /* ===== 5. Ném ngang: khái niệm, thí nghiệm ===== */
+    /* ===== 6. Ném ngang: khái niệm, thí nghiệm ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 1 · I. Chuyển động ném ngang", en: "Period 1 · I. Horizontal projectile motion" },
@@ -261,7 +453,7 @@ window.BAI_GIANG = {
       meo: "Theo KHBD, Nhiệm vụ 1: khái niệm ném ngang, video thí nghiệm hai viên bi, câu hỏi 1 và 2 trang 49 SGK, nhận xét từ ảnh hoạt nghiệm Hình 12.1, 12.2. Không dùng video: làm thí nghiệm thật (thước kẻ gạt hai viên bi ở mép bàn, hoặc bộ thí nghiệm ném ngang của trường) và cho học sinh nghe tiếng chạm đất."
     },
 
-    /* ===== 6. Phân tích ném ngang ===== */
+    /* ===== 7. Phân tích ném ngang ===== */
     {
       phut: 7,
       hd: { vi: "Tiết 1 · I. Chuyển động ném ngang", en: "Period 1 · I. Horizontal projectile motion" },
@@ -298,7 +490,7 @@ window.BAI_GIANG = {
       meo: "Theo KHBD, Nhiệm vụ 2: lí do phân tích thành 2 chuyển động thành phần; (1) thành phần thẳng đứng – rơi tự do (CH1 nhắc lại đặc điểm rơi tự do); (2) thành phần nằm ngang (Hình 12.3, 12.4) – thẳng đều. Bảng lực – gia tốc – vận tốc – toạ độ theo yêu cầu Phụ lục I “viết được các phương trình thành phần của lực, gia tốc, vận tốc và phương trình toạ độ”. Hình dùng lại từ trang bài học (nhãn tiếng Việt; ở đó độ cao kí hiệu h)."
     },
 
-    /* ===== 7. Thời gian rơi, tầm xa ===== */
+    /* ===== 8. Thời gian rơi, tầm xa ===== */
     {
       phut: 7,
       hd: { vi: "Tiết 1 · I. Chuyển động ném ngang", en: "Period 1 · I. Horizontal projectile motion" },
@@ -333,7 +525,7 @@ window.BAI_GIANG = {
       meo: "Theo KHBD, Nhiệm vụ 2: câu hỏi 3 (sự phụ thuộc của thời gian rơi; ném các vật từ cùng độ cao), công thức (12.1), (12.2), CH4 nhận xét về tầm xa; Kết luận 1, 2 (HD1 trang 51). Công thức bị mất trong KHBD → viết lại theo SGK."
     },
 
-    /* ===== 8. Thí nghiệm kiểm tra ===== */
+    /* ===== 9. Thí nghiệm kiểm tra ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 1 · I. Chuyển động ném ngang", en: "Period 1 · I. Horizontal projectile motion" },
@@ -363,7 +555,7 @@ window.BAI_GIANG = {
       meo: "Theo KHBD: HD1 trang 51 (đề xuất phương án kiểm tra kết luận 1, 2 – cục tẩy, nắp chai, hố cát) và HD2 trang 51 (ba viên bi sắt, thuỷ tinh, gỗ; dự kiến: tầm xa như nhau). Phương án kiểm tra kết luận 2 diễn đạt lại cho gọn. Có thể làm nhanh trên bàn giáo viên."
     },
 
-    /* ===== 9. Thí nghiệm (phần thêm) ===== */
+    /* ===== 10. Thí nghiệm (phần thêm) ===== */
     {
       them: true, phut: 6,
       hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment" },
@@ -408,10 +600,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Predict first, then run the simulation.", "Dự đoán trước, rồi mới chạy mô phỏng."], ["Write your results in a table.", "Ghi kết quả vào bảng."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["cannon", "/ˈkænən/", "khẩu pháo, nòng bắn"], ["tape measure", "/ˈteɪp ˌmeʒə(r)/", "thước dây"]],
-      meo: "Phần thêm (6 phút), dùng khi có mạng, đặt sau phần đề xuất thí nghiệm (slide 8). Video: bộ thí nghiệm rơi – ném ngang (tương ứng thí nghiệm hai viên bi ở slide 5); đã kiểm tra tiêu đề qua oEmbed, chưa xem được nội dung và thời lượng – nên xem trước. Mô phỏng PhET Projectile Motion: số dự đoán đã tính với g = 9,81 m/s² (t = √(2H/g): H = 10 m → 1,428 s; H = 5 m → 1,010 s; L = v₀t: 14,28; 21,42; 28,56; 15,14 m). Tên nút và vị trí điều khiển trong mô phỏng (Intro/Lab, thước dây, đổi khối lượng) nên mở thử trước khi dạy. Không có mạng: làm thí nghiệm HĐ 1, HĐ 2 trên bàn giáo viên như slide 8."
+      meo: "Phần thêm (6 phút), dùng khi có mạng, đặt sau phần đề xuất thí nghiệm (slide 9). Video: bộ thí nghiệm rơi – ném ngang (tương ứng thí nghiệm hai viên bi ở slide 6); đã kiểm tra tiêu đề qua oEmbed, chưa xem được nội dung và thời lượng – nên xem trước. Mô phỏng PhET Projectile Motion: số dự đoán đã tính với g = 9,81 m/s² (t = √(2H/g): H = 10 m → 1,428 s; H = 5 m → 1,010 s; L = v₀t: 14,28; 21,42; 28,56; 15,14 m). Tên nút và vị trí điều khiển trong mô phỏng (Intro/Lab, thước dây, đổi khối lượng) nên mở thử trước khi dạy. Không có mạng: làm thí nghiệm HĐ 1, HĐ 2 trên bàn giáo viên như slide 9."
     },
 
-    /* ===== 10. Ví dụ ném ngang ===== */
+    /* ===== 11. Ví dụ ném ngang ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 1 · I. Chuyển động ném ngang", en: "Period 1 · I. Horizontal projectile motion" },
@@ -436,7 +628,7 @@ window.BAI_GIANG = {
       meo: "KHBD dành 3 phút cho học sinh tìm hiểu ví dụ SGK; ví dụ ở đây lấy theo trang bài học (Ví dụ 1), đã tính lại: √1300 ≈ 36,06 m/s; arctan 1,5 ≈ 56,3°. Có thể thay bằng ví dụ trong SGK."
     },
 
-    /* ===== 11. Câu hỏi nhanh tiết 1 ===== */
+    /* ===== 12. Câu hỏi nhanh tiết 1 ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 1 · Luyện tập nhanh", en: "Period 1 · Quick check" },
@@ -465,7 +657,7 @@ window.BAI_GIANG = {
       meo: "Câu 1 và câu 4 trong phần luyện tập của KHBD (đáp án 1 – C, 4 – B). KHBD tổ chức bằng Quizizz hoặc PowerPoint tương tác; ở đây dùng câu hỏi bấm chọn trên slide. Có thể giao câu 5 KHBD (bi X ném ngang, bi Y thả rơi – chạm sàn cùng lúc) làm bài về nhà."
     },
 
-    /* ===== 12. Ném xiên: khái niệm ===== */
+    /* ===== 13. Ném xiên: khái niệm ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · II. Chuyển động ném xiên", en: "Period 2 · II. Oblique projectile motion" },
@@ -494,7 +686,7 @@ window.BAI_GIANG = {
       meo: "Theo KHBD, Nhiệm vụ 3: máy bay giấy đầu bài là ném xiên; khái niệm ném xiên; câu hỏi trang 51 “tìm thêm ví dụ” (dự kiến: bóng chuyền, bóng rổ, cầu mây). Hình dùng lại từ trang bài học."
     },
 
-    /* ===== 13. Phân tích ném xiên ===== */
+    /* ===== 14. Phân tích ném xiên ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · II. Chuyển động ném xiên", en: "Period 2 · II. Oblique projectile motion" },
@@ -530,7 +722,7 @@ window.BAI_GIANG = {
       meo: "Theo KHBD, Nhiệm vụ 4a: phân tích ném xiên thành hai chuyển động thành phần (tương tự ném ngang). Chú ý đổi chiều trục Oy (hướng lên) so với ném ngang (hướng xuống) – học sinh hay nhầm dấu."
     },
 
-    /* ===== 14. Tầm cao, tầm xa ===== */
+    /* ===== 15. Tầm cao, tầm xa ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · II. Chuyển động ném xiên", en: "Period 2 · II. Oblique projectile motion" },
@@ -565,7 +757,7 @@ window.BAI_GIANG = {
       meo: "Theo KHBD, Nhiệm vụ 4b: công thức tầm cao, tầm xa dựa vào Hình 12.7 (công thức bị mất trong KHBD, viết lại theo SGK). Hình ba góc ném tự vẽ, số liệu đã tính: H = 5,10; 10,20; 15,31 m; L = 35,35; 40,82; 35,35 m. Công thức tầm xa chỉ dùng khi điểm ném và điểm rơi cùng độ cao."
     },
 
-    /* ===== 15. Ví dụ SGK tr. 53 ===== */
+    /* ===== 16. Ví dụ SGK tr. 53 ===== */
     {
       phut: 8,
       hd: { vi: "Tiết 2 · II. Chuyển động ném xiên", en: "Period 2 · II. Oblique projectile motion" },
@@ -598,7 +790,7 @@ window.BAI_GIANG = {
       meo: "Theo KHBD, Nhiệm vụ 4: câu hỏi trang 53 SGK (viên bi 4 m/s, 45°), 5 phút đọc ví dụ, thảo luận nhóm đôi, 2 nhóm lên bảng; đáp số KHBD t = 0,289 s khớp. Đã tính lại: vₓ = v₀ᵧ = 2,828 m/s; v_y(0,1) = 1,848; v_y(0,2) = 0,868 m/s; H = 0,408 m; T = 0,577 s; L = 1,633 m (lấy g = 9,8 m/s²)."
     },
 
-    /* ===== 16. Ứng dụng ===== */
+    /* ===== 17. Ứng dụng ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 2 · III. Ứng dụng", en: "Period 2 · III. Applications" },
@@ -620,7 +812,7 @@ window.BAI_GIANG = {
       meo: "Ứng dụng theo SGK và trang bài học; Phụ lục I yêu cầu “ứng dụng kiến thức vào các tình huống thực tế đời sống và kĩ thuật”. Ví dụ ném tạ là số liệu minh hoạ, đã tính bằng công thức tầm xa khi điểm ném cao h: góc tối ưu tan θ = v₀/√(v₀² + 2gh) → θ ≈ 42,0°. Không đưa số liệu kỉ lục để tránh sai."
     },
 
-    /* ===== 17. Luyện tập: máy bay thả hàng ===== */
+    /* ===== 18. Luyện tập: máy bay thả hàng ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · Luyện tập", en: "Period 2 · Practice" },
@@ -648,7 +840,7 @@ window.BAI_GIANG = {
       meo: "Bài tập 1 trong phần luyện tập của KHBD (đáp số KHBD: t = 10 s, L = 1 000 m). Phần c KHBD mất công thức; đã tính: √(100² + 98²) = √19 604 ≈ 140,0 m/s; arctan 0,98 ≈ 44,4°. Hình vl10-bai12/tha-hang.svg vẽ đúng tỉ lệ (1 m = 0,4 px), các vị trí gói hàng sau mỗi 2,5 s: x = 250; 500; 750; 1 000 m, y = 30,6; 122,5; 275,6; 490 m."
     },
 
-    /* ===== 18. Năng lực số: phân tích video ===== */
+    /* ===== 19. Năng lực số: phân tích video ===== */
     {
       phut: 5,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -683,7 +875,7 @@ window.BAI_GIANG = {
       meo: "Năng lực số 3.2.NC1a và khung 3439 NLc (Phụ lục I/III): phần mềm phân tích video (Coach, Analise) theo dõi vật và tích hợp dữ liệu vào mô hình toán học. Có thể dùng phần mềm miễn phí tương tự. Bảng là SỐ LIỆU MINH HOẠ (x = 2,0t; y = 4,9t²), dùng khi lớp không có máy tính. Video quay làm ở nhà, nộp vào thư mục lớp."
     },
 
-    /* ===== 19. AI và góc ném tối ưu ===== */
+    /* ===== 20. AI và góc ném tối ưu ===== */
     {
       phut: 4,
       hd: { vi: "Tích hợp AI · AI link", en: "AI link" },
@@ -712,10 +904,10 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What assumption does the formula L = v₀² sin 2α / g use?", "Công thức L = v₀² sin 2α / g dùng giả thiết gì?", "No air resistance; launch and landing at the same height (bỏ qua sức cản; điểm ném, điểm rơi cùng độ cao)."]],
       tu: [["assumption", "/əˈsʌmpʃn/", "giả thiết"], ["optimal", "/ˈɒptɪməl/", "tối ưu"], ["reliable source", "/rɪˈlaɪəbl sɔːs/", "nguồn tin cậy"]],
-      meo: "Mục tiêu tích hợp AI và khung 3439 NLa (Phụ lục I/III): sự hỗ trợ của công cụ AI giúp quyết định góc ném, vận tốc đầu tối ưu; năng lực số 1.1.NC1b: tìm kiếm, lọc thông tin. Không có mạng: giáo viên đọc sẵn một câu trả lời mẫu “45°” để học sinh phản biện. Số liệu ≈ 42° đã tính (xem slide 16)."
+      meo: "Mục tiêu tích hợp AI và khung 3439 NLa (Phụ lục I/III): sự hỗ trợ của công cụ AI giúp quyết định góc ném, vận tốc đầu tối ưu; năng lực số 1.1.NC1b: tìm kiếm, lọc thông tin. Không có mạng: giáo viên đọc sẵn một câu trả lời mẫu “45°” để học sinh phản biện. Số liệu ≈ 42° đã tính (xem slide 17)."
     },
 
-    /* ===== 20. Câu hỏi trắc nghiệm ===== */
+    /* ===== 21. Câu hỏi trắc nghiệm ===== */
     {
       them: true, phut: 4,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -747,7 +939,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm: câu 2, 3, 5 trắc nghiệm trong KHBD (đáp án KHBD: 2 – C, 3 – B, 5 – D; thứ tự phương án ở đây đã đổi). Câu 2 và câu 3 KHBD bị mất công thức, kí hiệu góc → dựng lại theo SGK (câu 3 lấy 90°). Dùng cho tiết ôn tập hoặc giao Quizizz về nhà."
     },
 
-    /* ===== 21. Hộp quà ===== */
+    /* ===== 22. Hộp quà ===== */
     {
       them: true, phut: 7,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
@@ -788,7 +980,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm, dùng khi còn giờ hoặc tiết ôn tập. Đáp số đã tính lại với g = 10 m/s²."
     },
 
-    /* ===== 22. Vận dụng – dự án ===== */
+    /* ===== 23. Vận dụng – dự án ===== */
     {
       phut: 2,
       hd: { vi: "Vận dụng · Project", en: "Apply · Project" },
@@ -813,7 +1005,7 @@ window.BAI_GIANG = {
       meo: "Theo KHBD, hoạt động vận dụng: xác nhận lại đáp án phần mở đầu (thành tích nhảy xa phụ thuộc góc nhảy), giao hoạt động trải nghiệm cuối bài SGK, học sinh tự chọn nhóm, nộp báo cáo. Nội dung dự án theo Phụ lục I (năng lực: dự án tìm điều kiện ném vật đạt độ cao, tầm xa lớn nhất) và năng lực số 1.1.NC1b, 3.1.NC1a, 3.2.NC1a. KHBD dùng dụng cụ tự tạo để bắn vật theo phương ngang, phương xiên."
     },
 
-    /* ===== 23. Ghép thẻ ===== */
+    /* ===== 24. Ghép thẻ ===== */
     {
       them: true, phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -823,13 +1015,13 @@ window.BAI_GIANG = {
           loai: "ghepThe",
           cap: [
             ["projectile motion", "chuyển động ném"],
-            ["horizontal projection", "ném ngang"],
-            ["oblique projection", "ném xiên"],
+            ["horizontal projectile motion", "chuyển động ném ngang"],
+            ["oblique projectile motion", "chuyển động ném xiên"],
             ["trajectory", "quỹ đạo"],
+            ["time of flight", "thời gian bay"],
             ["range", "tầm xa"],
-            ["maximum height", "tầm cao"],
-            ["launch angle", "góc ném"],
-            ["initial velocity", "vận tốc đầu"]
+            ["maximum height", "độ cao cực đại (tầm cao)"],
+            ["angle of projection", "góc ném"]
           ]
         } }
       ],
@@ -837,10 +1029,10 @@ window.BAI_GIANG = {
       hoiGV: [["What shape is the trajectory of a projectile?", "Quỹ đạo của vật bị ném có dạng gì?", "A parabola (parabol)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép"], ["card", "/kɑːd/", "thẻ"]],
-      meo: "Phần thêm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Phần thêm. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Đây là phần kiểm tra nhanh từ vựng cuối bài theo tài liệu tập huấn: 8 cặp lấy đúng từ khoá, nghĩa của bảng từ vựng (slide 4); hết giờ thì dùng câu từ khoá của phiếu ra lớp."
     },
 
-    /* ===== 24. Tổng kết ===== */
+    /* ===== 25. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -853,7 +1045,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Ôn lại Bài 12; làm bài tập SGK; hoàn thành dự án nhóm và video phân tích (slide 18, 22).", en: "Review Lesson 12; do the textbook exercises; finish the group project and the video analysis (slides 18, 22)." },
+          { vi: "Ôn lại Bài 12; làm bài tập SGK; hoàn thành dự án nhóm và video phân tích (slide 19, 23).", en: "Review Lesson 12; do the textbook exercises; finish the group project and the video analysis (slides 19, 23)." },
           { vi: "Một hòn đá được ném ngang từ độ cao 80 m với v₀ = 15 m/s (g = 10 m/s²). Tính thời gian rơi và tầm xa. (Đáp số: 4 s; 60 m)", en: "A stone is thrown horizontally from 80 m at v₀ = 15 m/s (g = 10 m/s²). Find the time of flight and the range. (Answer: 4 s; 60 m)" },
           { vi: "Đọc trước Bài 13. Tổng hợp và phân tích lực. Cân bằng lực.", en: "Read Lesson 13. Adding and resolving forces. Balanced forces." }
         ] }

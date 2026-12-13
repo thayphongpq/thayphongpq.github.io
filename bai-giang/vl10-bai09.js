@@ -22,16 +22,17 @@
    - Hình 9.5 (chó con): mô tả trong PowerPoint có chỗ gõ nhầm ("từ giây 4 đến giây 8 dừng lại", "a = (0−3)/(7−4) = 2/2");
      slide sửa theo đồ thị: 7–8 s đứng yên, a = −1 m/s².
    - Trò khởi động: PowerPoint là trò "Đào vàng"; ở đây chuyển thành Hộp quà 6 hộp (4 câu của PowerPoint + 2 hộp vàng).
-   - Số liệu đo vị trí xe trong hoạt động AI dự báo (slide 17) là SỐ LIỆU MINH HOẠ.
+   - Số liệu đo vị trí xe trong hoạt động AI dự báo (slide 18) là SỐ LIỆU MINH HOẠ.
    Rà soát 13/12/2026: đối chiếu lời giải SGK KNTT (vietjack.com): Hình 9.3b (4 → 16 m/s trong 6 s, 60 m), Hình 9.4 (8 → 0 → −4 m/s;
      16 m, −4 m, −12 m; −2 m/s²), Hình 9.5 chó con (2; 6; 10,5 m; sau 10 s s = 12 m, d = 9 m), Bài 2 trang 43 (−2,5 m/s²; 4 s; 5 m/s)
      – khớp slide. Sửa: “size” → “magnitude” (3 chỗ); nhiệm vụ về nhà ghi nhầm “bài tập trang 43 SGK (bảng vận động viên xe đạp,
-     đồ thị xe máy)” – trang 43 chỉ có Bài 1 chó con, Bài 2 xe đạp qua vạch đích → sửa lại; meo slide 13 ghi đã đối chiếu SGK.
-     Hình: rút gọn tiêu đề sieu-thi.svg (tràn khung); thêm vl10-bai09/o-to-van-dong-vien.svg (slide 5, v – t ô tô và vận động viên).
-     Thêm slide 14 (thí nghiệm, them): mô phỏng Walter Fendt “Motion with constant acceleration” + video Bruce Yeany kjx0vECLxgg
-     (máng lăn có chuông của Galilei); slide sau lùi 1 số (tổng 23 slide). Chỉnh phut slide 4 (6→7), 19 (3→4) để mỗi tiết đủ 45 phút.
+     đồ thị xe máy)” – trang 43 chỉ có Bài 1 chó con, Bài 2 xe đạp qua vạch đích → sửa lại; meo slide 14 ghi đã đối chiếu SGK.
+     Hình: rút gọn tiêu đề sieu-thi.svg (tràn khung); thêm vl10-bai09/o-to-van-dong-vien.svg (slide 6, v – t ô tô và vận động viên).
+     Thêm slide 15 (thí nghiệm, them): mô phỏng Walter Fendt “Motion with constant acceleration” + video Bruce Yeany kjx0vECLxgg
+     (máng lăn có chuông của Galilei); slide sau lùi 1 số (tổng 23 slide). Chỉnh phut slide 5 (6→7), 20 (3→4) để mỗi tiết đủ 45 phút.
      Thêm khbd 8 hoạt động. Thầy xem lại: số liệu PHT số 1 (ô tô, vận động viên) và Hình 9.2 (siêu thị) vẫn là minh hoạ – hình SGK
-     không có số trong lời giải trên mạng; bảng vận tốc xe đạp ở slide 19 theo PowerPoint (không phải bài tập SGK trang 43). */
+     không có số trong lời giải trên mạng; bảng vận tốc xe đạp ở slide 20 theo PowerPoint (không phải bài tập SGK trang 43).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl10-bai09",
   tomTat: "../#/bai/bai-9-chuyen-dong-thang-bien-doi-deu",
@@ -42,96 +43,250 @@ window.BAI_GIANG = {
     thoiLuong: "2 tiết (90 phút) · tuần 8 theo kế hoạch giáo dục",
     thietBi: {
       gv: [
-        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho phần tìm kiếm, mô phỏng Walter Fendt và video máng lăn Galilei (slide 10, 14).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the search task, the Walter Fendt simulation and the Galileo ramp video (slides 10, 14)." },
-        { vi: "Phiếu học tập số 1 – 6 (in theo slide 5, 7, 8, 9, 11, 12, 13); bảng phụ vẽ sẵn lưới ô vuông để vẽ đồ thị v – t.", en: "Worksheets 1 – 6 (from slides 5, 7, 8, 9, 11, 12, 13); a squared board for v–t graphs." },
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho phần tìm kiếm, mô phỏng Walter Fendt và video máng lăn Galilei (slide 11, 15).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the search task, the Walter Fendt simulation and the Galileo ramp video (slides 11, 15)." },
+        { vi: "Phiếu học tập số 1 – 6 (in theo slide 6, 8, 9, 10, 12, 13, 14); bảng phụ vẽ sẵn lưới ô vuông để vẽ đồ thị v – t.", en: "Worksheets 1 – 6 (from slides 6, 8, 9, 10, 12, 13, 14); a squared board for v–t graphs." },
         { vi: "Nếu trường có: máng nghiêng, viên bi, thước, đồng hồ bấm giây (bộ thí nghiệm Vật lí 10) để làm lại thí nghiệm Galilei.", en: "If available: a ramp, a marble, a ruler and a stopwatch (Physics 10 kit) to repeat Galileo's experiment." },
-        { vi: "Tệp bảng tính mẫu cho hoạt động mô hình dự báo (slide 17); thẻ ✔/✘.", en: "A template spreadsheet for the prediction model (slide 17); ✔/✘ cards." }
+        { vi: "Tệp bảng tính mẫu cho hoạt động mô hình dự báo (slide 18); thẻ ✔/✘.", en: "A template spreadsheet for the prediction model (slide 18); ✔/✘ cards." }
       ],
       hs: [
         { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, giấy kẻ ô, thước, máy tính cầm tay.", en: "Physics 10 textbook, notebook, graph paper, ruler, calculator." },
         { vi: "Ôn Bài 8 (gia tốc, a·v, đổi đơn vị); mỗi nhóm một điện thoại hoặc máy tính có mạng (tìm kiếm, bảng tính, sơ đồ tư duy số) nếu có.", en: "Review Lesson 8 (acceleration, a·v, units); one phone or computer with Internet per group (search, spreadsheet, digital mind map) if available." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 5) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương “Master of Motion – The Physics of Road Safety” (Project 1: quãng đường dừng xe, đồ thị v – t, các công thức của chuyển động). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project “Master of Motion – The Physics of Road Safety” (Project 1: stopping distance, v–t graphs, equations of motion). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 5, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "uniformly accelerated motion", am: "/ˈjuːnɪfɔːmli əkˈseləreɪtɪd ˈməʊʃn/", nghia: "chuyển động thẳng biến đổi đều", cau: "In uniformly accelerated motion, the magnitude of the velocity increases or decreases uniformly with time." },
+        { tu: "initial velocity", am: "/ɪˈnɪʃl vəˈlɒsəti/", nghia: "vận tốc ban đầu", cau: "The initial velocity of the ball as it leaves the thrower's hand is 10 m/s." },
+        { tu: "equations of motion", am: "/ɪˈkweɪʒnz əv ˈməʊʃn/", nghia: "các công thức của chuyển động", cau: "The equations of motion allow us to solve problems involving objects moving with constant acceleration." },
+        { tu: "velocity–time graph (v–t graph)", am: "/vəˈlɒsəti taɪm ɡrɑːf/", nghia: "đồ thị vận tốc – thời gian", cau: "Plot the velocity–time graph for the cart's motion." },
+        { tu: "segment (of a graph)", am: "/ˈseɡmənt/", nghia: "đoạn (trên đồ thị)", cau: "Describe the motion represented by each segment of the graph." },
+        { tu: "area under the graph", am: "/ˈeəriə ˈʌndə ðə ɡrɑːf/", nghia: "diện tích dưới đồ thị", cau: "The area under the graph of velocity against time represents the displacement of the object." },
+        { tu: "trapezium", am: "/trəˈpiːziəm/", nghia: "hình thang", cau: "The area of the trapezium under the velocity–time graph gives the displacement during that time interval." },
+        { tu: "derive (a formula)", am: "/dɪˈraɪv/", nghia: "suy ra / chứng minh (công thức)", cau: "Derive an expression for the object's final velocity." },
+        { tu: "rearrange (an equation)", am: "/ˌriːəˈreɪndʒ/", nghia: "biến đổi (phương trình)", cau: "Rearrange the equation so that acceleration is the subject." },
+        { tu: "come to rest / stop", am: "/kʌm tə rest/ · /stɒp/", nghia: "dừng lại", cau: "Calculate the time taken for the car to come to rest after the brakes are applied." },
+        { tu: "time interval", am: "/taɪm ˈɪntəvl/", nghia: "khoảng thời gian", cau: "The velocity is measured at equal time intervals." },
+        { tu: "constant acceleration", am: "/ˈkɒnstənt əkˌseləˈreɪʃn/", nghia: "gia tốc không đổi", cau: "An object moving with constant acceleration has equal changes in velocity in equal time intervals." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Mô tả chuyển động từ đồ thị v – t", en: "Describing motion from a v–t graph" }, mau: ["From 0 to 2 s, the toy car speeds up uniformly from rest.", "From 4 s to 7 s, the toy car slows down uniformly until it comes to rest."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The acceleration is … metres per second squared.", "The displacement equals the area of the trapezium, which is … metres."] },
+          { chucNang: { vi: "Chọn và giải thích công thức", en: "Choosing an equation and explaining why" }, mau: ["We use v squared minus v nought squared equals two a d because we do not know the time.", "We rearrange the equation so that a is the subject."] },
+          { chucNang: { vi: "So sánh, lập luận", en: "Comparing and reasoning" }, mau: ["If the speed is doubled, the braking distance is four times as long.", "The aircraft with a greater acceleration needs a shorter runway because d = v²/(2a)."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi mô tả từng đoạn của đồ thị v – t (PHT số 4), trình bày phần chứng minh công thức, nêu tham số của mô hình dự báo, mô tả đồ thị xe đạp và trả lời phiếu ra lớp.", en: "Ss produce English sentences when they describe each segment of a v–t graph (Worksheet 4), present the derivation of the equations, report the parameters of the prediction model, describe the cyclist's graph and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Chuyển động thẳng biến đổi đều: a không đổi; v = v₀ + at; đồ thị v – t là đường thẳng, độ dốc = a; d = v₀t + ½at² = diện tích dưới đồ thị v – t; v² − v₀² = 2ad; x = x₀ + v₀t + ½at².", en: "Uniformly accelerated linear motion: constant a; v = v₀ + at; the v–t graph is a straight line with gradient a; d = v₀t + ½at² = the area under the v–t graph; v² − v₀² = 2ad; x = x₀ + v₀t + ½at²." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để mô tả từng đoạn đồ thị, nêu kết quả có đơn vị, giải thích vì sao chọn công thức.", en: "Use the key words and the sentence frames in b) to describe each segment of a graph, give results with units and explain the choice of an equation." },
+        cognition: { vi: "Đọc và vẽ đồ thị v – t, tính diện tích hình thang, suy ra và biến đổi công thức, chọn công thức phù hợp, kiểm thử mô hình dự báo với số liệu.", en: "Read and plot v–t graphs, calculate the area of a trapezium, derive and rearrange equations, choose a suitable equation and test a prediction model against data." },
+        culture: { vi: "An toàn giao thông (quãng đường dừng xe tăng nhanh theo tốc độ); đường băng sân bay; thí nghiệm máng nghiêng của Galilei.", en: "Road safety (stopping distance grows quickly with speed); airport runways; Galileo's inclined-plane experiment." }
+      },
+      phieu: {
+        tomTat: [
+          "Uniformly accelerated motion is motion in a straight line with constant acceleration.",
+          "The velocity–time graph for uniformly accelerated motion is a straight line. The gradient of a v–t graph gives the acceleration. The area under a v–t graph gives the displacement.",
+          "Equations of motion: v = v₀ + at; d = v₀t + ½at²; v² − v₀² = 2ad."
+        ],
+        viDu: {
+          de: "The velocity–time graph of a toy car travelling in a straight line joins these points with straight lines: (0 s, 0 m/s), (2 s, 4 m/s), (4 s, 4 m/s), (7 s, 0 m/s). (a) Describe the motion of the toy car during each section. (b) Calculate the acceleration during the first section (0–2 s) and the last section (4–7 s).",
+          buoc: [
+            "Step 1 – Identify the known values and describe the motion: 0–2 s: the car speeds up uniformly from rest, v₀ = 0, v = 4 m/s, Δt = 2 s; 2–4 s: constant velocity of 4 m/s; 4–7 s: the car slows down uniformly until it comes to rest, v₀ = 4 m/s, v = 0, Δt = 3 s.",
+            "Step 2 – Write the formula: a = (v − v₀)/Δt.",
+            "Step 3 – Substitute and conclude: 0–2 s: a = (4 − 0)/2 = 2.0 m/s²; 4–7 s: a = (0 − 4)/3 ≈ −1.33 m/s² (negative: opposite to the velocity, so the car slows down)."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "Which quantity is given by the area under a velocity–time graph?", chon: ["Acceleration", "Displacement", "Velocity", "Time"], dung: 1, dap: "B. The area under a v–t graph gives the displacement; the gradient gives the acceleration." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["trapezium", "hình thang"], ["initial velocity", "vận tốc ban đầu"], ["come to rest", "dừng lại"], ["time interval", "khoảng thời gian"]], dap: "1 – hình thang; 2 – vận tốc ban đầu; 3 – dừng lại; 4 – khoảng thời gian." },
+          { loai: "dien", de: "Fill in the blanks: The ______ of a velocity–time graph gives the acceleration. The area of the ______ under the velocity–time graph gives the displacement during that time interval.", dap: "gradient (slope); trapezium." },
+          { loai: "dungSai", de: "A car starts from rest and accelerates uniformly at 2 m/s² for 5 s along a straight road.", y: [
+            { en: "The velocity of the car after 5 s is 10 m/s.", dung: true },
+            { en: "The displacement of the car in 5 s is 50 m.", dung: false },
+            { en: "The velocity–time graph of the car is a straight line through the origin.", dung: true },
+            { en: "The car travels 2 m in every second.", dung: false }
+          ], dap: "a True: v = 0 + 2 × 5 = 10 m/s. b False: d = ½ × 2 × 5² = 25 m. c True: v = 2t, a straight line through the origin. d False: the velocity increases by 2 m/s every second; the distance travelled in each second increases (1 m, 3 m, 5 m, …)." },
+          { loai: "tinh", de: "A cyclist crosses the finish line at 10 m/s and then slows down uniformly, travelling a further 20 m before coming to rest. (a) Calculate the cyclist's acceleration. (b) Calculate the time taken for the cyclist to come to rest. (c) Calculate the cyclist's average velocity while slowing down.", dap: "(a) v² − v₀² = 2ad → a = (0 − 10²)/(2 × 20) = −2.5 m/s². (b) t = (v − v₀)/a = (0 − 10)/(−2.5) = 4 s. (c) v_avg = d/t = 20/4 = 5 m/s (= (10 + 0)/2)." },
+          { loai: "tinh", de: "The velocity–time graph of a remote-controlled racing car moving in a straight line joins these points with straight lines: (0 s, 0 m/s), (4 s, 6 m/s), (12 s, 6 m/s), (28 s, −2 m/s). (a) Describe the motion during each section. (b) Calculate the acceleration during the intervals 0–4 s and 12–28 s. (c) Explain what the negative velocity between 24 s and 28 s indicates about the motion.", dap: "(a) 0–4 s: speeds up uniformly from rest; 4–12 s: constant velocity of 6 m/s; 12–24 s: slows down uniformly and comes to rest at 24 s; 24–28 s: speeds up uniformly in the opposite direction. (b) a = (6 − 0)/4 = 1.5 m/s²; a = (−2 − 6)/(28 − 12) = −0.5 m/s². (c) The car has changed direction: it moves backwards (in the negative direction), and its speed increases from 0 to 2 m/s." },
+          { loai: "giaiThich", de: "An airport is redesigning a runway for a new type of aircraft. The aircraft starts from rest and must reach the same take-off speed before leaving the ground. Explain why an aircraft with a greater constant acceleration requires a shorter runway than one with a smaller constant acceleration.", dap: "From v² − v₀² = 2ad with v₀ = 0: d = v²/(2a). The take-off speed v is the same, so d is inversely proportional to a: a greater acceleration reaches the take-off speed in a shorter distance, so the runway can be shorter." },
+          { loai: "giaiThich", de: "A driving instructor explains that a car's stopping distance has two parts: the thinking distance (travelled at constant speed during the driver's reaction time) and the braking distance (travelled while slowing down uniformly to rest). If the car's initial speed is doubled, explain how each part is affected and which part increases by the greater factor.", dap: "Thinking distance = v × reaction time, so it doubles. Braking distance = v²/(2|a|) (from v² − v₀² = 2ad with the same deceleration), so it becomes 2² = 4 times as long. The braking distance increases by the greater factor." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 5, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); Hình 5.1 và 5.2 không có trong bản chữ nên ghi toạ độ các điểm ngay trong đề; số liệu Hình 5.2 do tổ chọn (xe đua điều khiển từ xa, tốc độ thực tế: 6 m/s, lùi 2 m/s, v = 0 đúng lúc 24 s như đề hỏi); thêm câu trắc nghiệm, nối cột, điền khuyết và Đúng/Sai. Câu xe đạp qua vạch đích trùng Bài 2 trang 43 SGK (đáp số −2,5 m/s²; 4 s; 5 m/s)."
+      },
+      docCongThuc: [
+        ["v = v₀ + at", "v equals v nought plus a t", "The final velocity equals the initial velocity plus the acceleration times the time."],
+        ["d = v₀t + ½at²", "d equals v nought t plus a half a t squared", "The displacement equals the initial velocity times the time plus half the acceleration times the time squared."],
+        ["v² − v₀² = 2ad", "v squared minus v nought squared equals two a d", "An equation of motion without time: use it when t is unknown."],
+        ["x = x₀ + v₀t + ½at²", "x equals x nought plus v nought t plus a half a t squared", "The position at time t: the initial position plus the displacement."],
+        ["a = (v − v₀)/t", "a equals v minus v nought, all over t", "The acceleration equals the change in velocity divided by the time; it is the gradient of the v–t graph."],
+        ["m/s²", "metres per second squared", "The SI unit of acceleration."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Mô tả đúng chuyển động từng đoạn của đồ thị v – t; tính gia tốc bằng độ dốc, có dấu và đơn vị m/s².", en: "Describes the motion in each segment of a v–t graph correctly; calculates the acceleration as the gradient with the correct sign and the unit m/s²." },
+          { vi: "Tính độ dịch chuyển bằng diện tích dưới đồ thị v – t và bằng công thức; hai cách cho cùng kết quả.", en: "Finds the displacement from the area under a v–t graph and from the equations, with the same result." },
+          { vi: "Chọn đúng công thức theo dữ kiện (không biết t → v² − v₀² = 2ad), biến đổi công thức chính xác.", en: "Chooses the right equation from the given data (t unknown → v² − v₀² = 2ad) and rearranges it correctly." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: uniformly accelerated motion, initial velocity, area under the graph, trapezium, come to rest.", en: "Uses the key words correctly: uniformly accelerated motion, initial velocity, area under the graph, trapezium, come to rest." },
+          { vi: "Đọc đúng các công thức (“v equals v nought plus a t”), mô tả đoạn đồ thị theo mẫu câu.", en: "Reads the equations aloud correctly (“v equals v nought plus a t”) and describes a segment using a sentence frame." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Một xe buýt bắt đầu chuyển động từ trạng thái nghỉ, sau 20 s đạt 10 m/s. Tính gia tốc và quãng đường đi được (đáp số: 0,5 m/s²; 100 m).", en: "A bus starts from rest and reaches 10 m/s after 20 s. Calculate its acceleration and the distance travelled (answer: 0.5 m/s²; 100 m)." },
+          { vi: "Viết một câu tiếng Anh giải thích khi nào dùng công thức v² − v₀² = 2ad.", en: "Write one English sentence explaining when to use v² − v₀² = 2ad." },
+          { vi: "Viết nghĩa tiếng Việt của: trapezium, initial velocity, come to rest.", en: "Write the Vietnamese meaning of: trapezium, initial velocity, come to rest." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Ôn gia tốc, nhanh dần – chậm dần (Bài 8); tạo hứng thú; đặt vấn đề về chuyển động có gia tốc không đổi.", en: "Review acceleration, speeding up and slowing down; get interested; raise the question of motion with constant acceleration." },
-        noiDung: { vi: "Mục tiêu bài học, năng lực số và AI; trò chơi hộp quà (thay trò Đào vàng của PowerPoint) ôn Bài 8.", en: "Objectives, digital skills and AI; the box game (instead of the PowerPoint's gold-digging game) reviewing Lesson 8." },
+        noiDung: { vi: "Mục tiêu bài học, năng lực số và AI; bảng từ vựng của bài (12 từ khoá theo tài liệu tập huấn); trò chơi hộp quà (thay trò Đào vàng của PowerPoint) ôn Bài 8.", en: "Objectives, digital skills and AI; the vocabulary list (12 key words from the MOET guide); the box game (instead of the PowerPoint's gold-digging game) reviewing Lesson 8." },
         sanPham: { vi: "Câu trả lời ôn tập về gia tốc, đơn vị m/s², dấu a·v; điểm các đội.", en: "Review answers on acceleration, m/s² and the sign of a·v; team scores." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 4 phút); chia 2 đội, phổ biến luật (slide 4): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
-          thucHien: "Các đội lần lượt chọn hộp, thảo luận nhanh, trả lời; GV đọc câu hỏi tiếng Anh, hộp có cục vàng được +2 điểm.",
-          baoCao: "Đội trả lời; GV mở đáp án, cộng điểm.",
-          ketLuan: "GV chốt kiến thức Bài 8 và đặt vấn đề: “Nếu vận tốc tăng (giảm) đều theo thời gian thì chuyển động có gì đặc biệt?” (7 phút)."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4); chia 2 đội, phổ biến luật hộp quà (slide 5): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+            en: "T greets the class and introduces the lesson, the objectives, digital skills and AI (slides 1–3); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4); T divides the class into 2 teams and explains the box-game rules (slide 5): an answer in English scores 2 points, in Vietnamese 1 point.",
+            noi: [["Good morning, class. Today we learn Lesson 9: uniformly accelerated linear motion.", "Chào cả lớp. Hôm nay chúng ta học Bài 9: Chuyển động thẳng biến đổi đều."], ["Here is the vocabulary list. Take two minutes to read the third column.", "Đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Let's dig for gold! Two teams. Choose a box and answer the question.", "Cùng đào vàng! Hai đội. Chọn một hộp và trả lời câu hỏi."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; các đội lần lượt chọn hộp, thảo luận nhanh, trả lời; GV đọc câu hỏi tiếng Anh, hộp có cục vàng được +2 điểm.",
+            en: "Ss read the vocabulary list silently and repeat the words after T; the teams take turns to choose a box, discuss quickly and answer; T reads the questions in English; a box with a gold nugget gives 2 points.",
+            noi: [["Listen and repeat: trapezium, derive, rearrange.", "Nghe và nhắc lại: trapezium, derive, rearrange."], ["You have fifteen seconds. Discuss with your team.", "Các em có mười lăm giây. Thảo luận với đội."]] },
+          baoCao: { vi: "Đội trả lời; GV mở đáp án, cộng điểm.",
+            en: "A team answers; T shows the answer and gives points.",
+            noi: [["Is that right? Can the other team add anything?", "Đúng chưa? Đội bạn có bổ sung gì không?"]] },
+          ketLuan: { vi: "GV chốt kiến thức Bài 8 và đặt vấn đề: “Nếu vận tốc tăng (giảm) đều theo thời gian thì chuyển động có gì đặc biệt?”.",
+            en: "T reviews Lesson 8 and asks: “If the velocity increases (or decreases) uniformly with time, what is special about the motion?”.",
+            noi: [["What if the velocity changes by the same amount every second? Let's find out.", "Nếu vận tốc thay đổi một lượng như nhau mỗi giây thì sao? Cùng tìm hiểu."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I – II: Gia tốc và vận tốc tức thời của chuyển động thẳng biến đổi đều", en: "Acceleration and instantaneous velocity in uniformly accelerated motion" }, slide: [5, 7], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I – II: Gia tốc và vận tốc tức thời của chuyển động thẳng biến đổi đều", en: "Acceleration and instantaneous velocity in uniformly accelerated motion" }, slide: [6, 8], tiet: 1,
         mucTieu: { vi: "Rút ra a = Δv/Δt không đổi; nêu đặc điểm vectơ gia tốc trong nhanh dần đều, chậm dần đều; nêu định nghĩa vận tốc tức thời, công thức v = v₀ + at; lấy ví dụ thực tế.", en: "Derive constant a = Δv/Δt; describe the acceleration vector when speeding up or slowing down uniformly; define instantaneous velocity and v = v₀ + at; give real examples." },
         noiDung: { vi: "PHT số 1 (ô tô và vận động viên, số liệu minh hoạ, đồ thị v – t); định nghĩa chuyển động thẳng biến đổi đều, chiều của a⃗ so với v⃗; PHT số 2: v = v₀ + at, v = at.", en: "Worksheet 1 (car and runner, illustrative data, v–t graph); definition and the direction of a⃗; Worksheet 2: v = v₀ + at, v = at." },
         sanPham: { vi: "a ≈ 2,78 m/s² (ô tô), a = −1 m/s² (vận động viên); câu hỏi nhanh: gia tốc hướng Tây; v = 0,5·20 = 10 m/s.", en: "a ≈ 2.78 m/s² (car), a = −1 m/s² (runner); quick questions: west; v = 0.5 × 20 = 10 m/s." },
         toChuc: {
-          chuyenGiao: "GV giao PHT số 1 theo cặp (slide 5, 5 phút); hỏi “Gia tốc có thay đổi không?”, dẫn tới định nghĩa (slide 6); giao PHT số 2: từ a = (v − v₀)/(t − t₀) rút ra v (slide 7).",
-          thucHien: "Học sinh đổi 10 km/h = 25/9 m/s, tính a mỗi giây, nhìn đồ thị thấy hai đường thẳng; dùng tay chỉ chiều v và a; biến đổi công thức vào vở.",
-          baoCao: "Cặp trình bày PHT 1; cả lớp chọn đáp án hai câu hỏi nhanh; một học sinh lên bảng biến đổi ra v = v₀ + at.",
-          ketLuan: "GV chốt: chuyển động thẳng biến đổi đều có a không đổi; nhanh dần đều a⃗ cùng chiều v⃗, chậm dần đều a⃗ ngược chiều v⃗; v = v₀ + at (17 phút)."
+          chuyenGiao: { vi: "GV giao PHT số 1 theo cặp (slide 6, 5 phút); hỏi “Gia tốc có thay đổi không?”, dẫn tới định nghĩa (slide 7); giao PHT số 2: từ a = (v − v₀)/(t − t₀) rút ra v (slide 8).",
+            en: "T gives Worksheet 1 to pairs (slide 6, 5 minutes); T asks “Does the acceleration change?” and leads to the definition (slide 7); T gives Worksheet 2: rearrange a = (v − v₀)/(t − t₀) to find v (slide 8).",
+            noi: [["Work in pairs. Calculate the acceleration of the car every second.", "Làm theo cặp. Tính gia tốc của ô tô sau mỗi giây."], ["Rearrange the equation so that v is the subject.", "Biến đổi phương trình để rút ra v."]] },
+          thucHien: { vi: "Học sinh đổi 10 km/h = 25/9 m/s, tính a mỗi giây, nhìn đồ thị thấy hai đường thẳng; dùng tay chỉ chiều v và a; biến đổi công thức vào vở.",
+            en: "Ss convert 10 km/h = 25/9 m/s, calculate a for each second and see two straight lines on the graph; they use their hands to show the directions of v and a; they rearrange the formula in their notebooks.",
+            noi: [["Convert kilometres per hour into metres per second first.", "Đổi kilômét trên giờ ra mét trên giây trước."], ["Show me the direction of the velocity and the acceleration with your hands.", "Dùng tay chỉ chiều của vận tốc và gia tốc."]] },
+          baoCao: { vi: "Cặp trình bày PHT 1; cả lớp chọn đáp án hai câu hỏi nhanh; một học sinh lên bảng biến đổi ra v = v₀ + at.",
+            en: "A pair presents Worksheet 1; the class chooses the answers to two quick questions; one S rearranges the formula on the board to get v = v₀ + at.",
+            noi: [["Does the acceleration change with time?", "Gia tốc có thay đổi theo thời gian không?"], ["Come to the board and derive the formula for v, please.", "Em lên bảng suy ra công thức tính v nhé."]] },
+          ketLuan: { vi: "GV chốt: chuyển động thẳng biến đổi đều có a không đổi; nhanh dần đều a⃗ cùng chiều v⃗, chậm dần đều a⃗ ngược chiều v⃗; v = v₀ + at.",
+            en: "T concludes: uniformly accelerated linear motion has a constant acceleration; when speeding up uniformly, a⃗ is in the same direction as v⃗; when slowing down uniformly, a⃗ is opposite to v⃗; v = v₀ + at.",
+            noi: [["An object moving with constant acceleration has equal changes in velocity in equal time intervals.", "Vật có gia tốc không đổi thì vận tốc thay đổi những lượng bằng nhau trong những khoảng thời gian bằng nhau."], ["v equals v nought plus a t.", "v bằng v không cộng a nhân t."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức III: Đồ thị vận tốc – thời gian; năng lực số (tìm kiếm, mô phỏng)", en: "Velocity–time graphs; digital skills (search, simulation)" }, slide: [8, 10], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức III: Đồ thị vận tốc – thời gian; năng lực số (tìm kiếm, mô phỏng)", en: "Velocity–time graphs; digital skills (search, simulation)" }, slide: [9, 11], tiet: 1,
         mucTieu: { vi: "Vẽ và nhận dạng đồ thị v – t của chuyển động biến đổi đều; mô tả chuyển động từ đồ thị; tìm kiếm ví dụ thực tế (1.1.NC1b); chọn phần mềm mô phỏng nhận dạng vectơ gia tốc (5.2.NC1b).", en: "Draw and recognise v–t graphs; describe motion from a graph; search for real examples (1.1.NC1b); choose a simulation to see the acceleration vector (5.2.NC1b)." },
         noiDung: { vi: "Hình 9.1 (ba dạng đồ thị), độ dốc = a; PHT số 4 (Hình 9.2, bạn đi trong siêu thị); tìm kiếm có chọn lọc, mô phỏng đặt v₀ > 0 với a > 0 và a < 0.", en: "Figure 9.1, slope = a; Worksheet 4 (Figure 9.2, the supermarket); careful searching; a simulation with a > 0 and a < 0." },
         sanPham: { vi: "Nhận dạng ba đồ thị; bảng mô tả 6 giai đoạn ở siêu thị; bảng ghi kết quả mô phỏng; danh sách ví dụ có nguồn tin cậy.", en: "The three graphs identified; the 6-stage supermarket table; a table of simulation results; examples with reliable sources." },
         toChuc: {
-          chuyenGiao: "GV hỏi “v = v₀ + at là hàm số gì của t?”, giao PHT số 3 nhận dạng đồ thị (slide 8), PHT số 4 mô tả chuyển động (slide 9); hướng dẫn nhiệm vụ tìm kiếm và mô phỏng (slide 10).",
-          thucHien: "Học sinh làm cặp, điền bảng mô tả; nhóm có mạng tìm ví dụ máy bay cất cánh, xe tăng tốc và ghi nguồn; quan sát mũi tên v, a trong mô phỏng (hoặc dùng mũi tên tay).",
-          baoCao: "Đại diện cặp mô tả từng giai đoạn bằng tiếng Anh ngắn; nhóm nêu một ví dụ và nguồn; lớp chọn đáp án câu hỏi nhanh (v = 5 − 1·5 = 0).",
-          ketLuan: "GV chốt: đồ thị v – t là đường thẳng, độ dốc là gia tốc; đọc v₀ ở giao điểm với trục v; nguồn thông tin phải đáng tin. Phần tìm kiếm có thể giao về nhà. Hết tiết 1 (17 phút)."
+          chuyenGiao: { vi: "GV hỏi “v = v₀ + at là hàm số gì của t?”, giao PHT số 3 nhận dạng đồ thị (slide 9), PHT số 4 mô tả chuyển động (slide 10); hướng dẫn nhiệm vụ tìm kiếm và mô phỏng (slide 11).",
+            en: "T asks “What kind of function of t is v = v₀ + at?”, gives Worksheet 3 to identify the graphs (slide 9) and Worksheet 4 to describe the motion (slide 10); T explains the search and simulation task (slide 11).",
+            noi: [["v equals v nought plus a t. What kind of function of t is it?", "v = v₀ + at là hàm số gì của t?"], ["Describe the motion represented by each segment of the graph.", "Mô tả chuyển động ứng với từng đoạn của đồ thị."]] },
+          thucHien: { vi: "Học sinh làm cặp, điền bảng mô tả; nhóm có mạng tìm ví dụ máy bay cất cánh, xe tăng tốc và ghi nguồn; quan sát mũi tên v, a trong mô phỏng (hoặc dùng mũi tên tay).",
+            en: "Ss work in pairs and complete the description table; groups with Internet search for examples (a plane taking off, a car speeding up) and note the source; they watch the v and a arrows in the simulation (or use hand arrows).",
+            noi: [["Search for one real example and write down the source.", "Tìm một ví dụ thực tế và ghi lại nguồn."]] },
+          baoCao: { vi: "Đại diện cặp mô tả từng giai đoạn bằng tiếng Anh ngắn; nhóm nêu một ví dụ và nguồn; lớp chọn đáp án câu hỏi nhanh (v = 5 − 1·5 = 0).",
+            en: "Pair representatives describe each stage in short English sentences; groups give one example and its source; the class answers the quick question (v = 5 − 1 × 5 = 0).",
+            noi: [["What happens from 2 s to 4 s? Use “speeds up uniformly” or “slows down uniformly”.", "Từ giây 2 đến giây 4 thì sao? Dùng “nhanh dần đều” hoặc “chậm dần đều”."], ["Is your source reliable? How do you know?", "Nguồn của em có đáng tin không? Vì sao em biết?"]] },
+          ketLuan: { vi: "GV chốt: đồ thị v – t là đường thẳng, độ dốc là gia tốc; đọc v₀ ở giao điểm với trục v; nguồn thông tin phải đáng tin. Phần tìm kiếm có thể giao về nhà. Hết tiết 1.",
+            en: "T concludes: the v–t graph is a straight line and its slope is the acceleration; read v₀ where the line meets the v-axis; information sources must be reliable. The search task may be done at home. End of period 1.",
+            noi: [["The gradient of a velocity–time graph gives the acceleration.", "Độ dốc của đồ thị vận tốc – thời gian cho biết gia tốc."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức IV: Độ dịch chuyển (đồ thị, công thức, phương trình chuyển động); góc thí nghiệm", en: "Displacement: from the graph and the equations; the equation of motion; experiment corner" }, slide: [11, 14], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức IV: Độ dịch chuyển (đồ thị, công thức, phương trình chuyển động); góc thí nghiệm", en: "Displacement: from the graph and the equations; the equation of motion; experiment corner" }, slide: [12, 15], tiet: 2,
         mucTieu: { vi: "Tính độ dịch chuyển bằng diện tích dưới đồ thị v – t; chứng minh d = v₀t + ½at², v² − v₀² = 2ad; viết x = x₀ + v₀t + ½at²; kiểm chứng bằng mô phỏng và thí nghiệm Galilei.", en: "Find displacement as the area under a v–t graph; prove d = v₀t + ½at² and v² − v₀² = 2ad; write x = x₀ + v₀t + ½at²; check with a simulation and Galileo's experiment." },
         noiDung: { vi: "PHT số 5 (Hình 9.3b, 60 m, 2 m/s²); PHT số 6 (chứng minh công thức); Hình 9.4 (mô tả, d₁, d₂, d₃, a); mô phỏng Walter Fendt và video máng lăn có chuông.", en: "Worksheet 5 (Figure 9.3b); Worksheet 6 (proofs); Figure 9.4; the Walter Fendt simulation and the bell-ramp video." },
         sanPham: { vi: "d = 60 m, a = 2 m/s²; hai chứng minh trong vở; câu hỏi nhanh 50 m; Hình 9.4: 16 m, −4 m, −12 m, a = −2 m/s²; dự đoán t = 4 s, v = 6 m/s được mô phỏng xác nhận; tỉ lệ 1 : 4 : 9 : 16.", en: "60 m and 2 m/s²; the two proofs; quick question 50 m; Figure 9.4: 16 m, −4 m, −12 m, −2 m/s²; the 4 s and 6 m/s prediction checked; the ratio 1 : 4 : 9 : 16." },
         toChuc: {
-          chuyenGiao: "GV hỏi “Chuyển động đều thì d bằng diện tích hình gì?”, giao PHT số 5 (slide 11, 7 phút), PHT số 6 theo nhóm (slide 12, 6 phút), Câu 4 Hình 9.4 (slide 13, 6 phút); slide 14 (thêm): ghi dự đoán rồi chạy mô phỏng, xem video.",
-          thucHien: "Học sinh đếm ô, tính diện tích hình thang; nhóm thay (2) vào (1) để chứng minh; đọc đồ thị Hình 9.4, chú ý diện tích dưới trục t mang dấu âm; giải phương trình t² + 4t − 32 = 0, nghe nhịp chuông.",
-          baoCao: "Đại diện nhóm trình bày chứng minh trên bảng; lớp chọn đáp án câu hỏi nhanh; so dự đoán với kết quả mô phỏng.",
-          ketLuan: "GV chốt hệ thống công thức: v = v₀ + at; d = v₀t + ½at² (= diện tích dưới đồ thị v – t); v² − v₀² = 2ad; x = x₀ + v₀t + ½at² (19 phút, chưa tính slide 14)."
+          chuyenGiao: { vi: "GV hỏi “Chuyển động đều thì d bằng diện tích hình gì?”, giao PHT số 5 (slide 12, 7 phút), PHT số 6 theo nhóm (slide 13, 6 phút), Câu 4 Hình 9.4 (slide 14, 6 phút); slide 15 (thêm): ghi dự đoán rồi chạy mô phỏng, xem video.",
+            en: "T asks “In uniform motion, d equals the area of which shape?” and gives Worksheet 5 (slide 12, 7 minutes), Worksheet 6 to groups (slide 13, 6 minutes) and question 4 with Figure 9.4 (slide 14, 6 minutes); slide 15 (extra): Ss write a prediction, then T runs the simulation and plays the video.",
+            noi: [["In uniform motion, the displacement equals the area of which shape?", "Trong chuyển động đều, độ dịch chuyển bằng diện tích hình gì?"], ["Work in groups. Derive the equation for the displacement.", "Làm việc nhóm. Chứng minh công thức tính độ dịch chuyển."]] },
+          thucHien: { vi: "Học sinh đếm ô, tính diện tích hình thang; nhóm thay (2) vào (1) để chứng minh; đọc đồ thị Hình 9.4, chú ý diện tích dưới trục t mang dấu âm; giải phương trình t² + 4t − 32 = 0, nghe nhịp chuông.",
+            en: "Ss count the squares and calculate the area of the trapezium; groups substitute (2) into (1) to derive the equation; they read Figure 9.4, noting that the area below the t-axis is negative; they solve t² + 4t − 32 = 0 and listen to the rhythm of the bells.",
+            noi: [["Calculate the area of the trapezium under the graph.", "Tính diện tích hình thang dưới đồ thị."], ["Remember: the area below the time axis is negative.", "Nhớ: diện tích phía dưới trục thời gian mang dấu âm."]] },
+          baoCao: { vi: "Đại diện nhóm trình bày chứng minh trên bảng; lớp chọn đáp án câu hỏi nhanh; so dự đoán với kết quả mô phỏng.",
+            en: "Group representatives present the derivation on the board; the class answers the quick question; Ss compare their predictions with the simulation.",
+            noi: [["Group 3, please show us your derivation.", "Nhóm 3, trình bày phần chứng minh của nhóm nhé."], ["Was your prediction correct?", "Dự đoán của em có đúng không?"]] },
+          ketLuan: { vi: "GV chốt hệ thống công thức: v = v₀ + at; d = v₀t + ½at² (= diện tích dưới đồ thị v – t); v² − v₀² = 2ad; x = x₀ + v₀t + ½at². Thiếu giờ thì bỏ slide 15 (phần thêm).",
+            en: "T sums up the equations of motion: v = v₀ + at; d = v₀t + ½at² (= the area under the v–t graph); v² − v₀² = 2ad; x = x₀ + v₀t + ½at². If time is short, skip slide 15 (extra).",
+            noi: [["The area under a velocity–time graph gives the displacement.", "Diện tích dưới đồ thị vận tốc – thời gian cho biết độ dịch chuyển."], ["d equals v nought t plus a half a t squared.", "d bằng v không nhân t cộng một phần hai a t bình phương."]] }
         } },
-      { ten: { vi: "Luyện tập: Bài 1, Bài 2 trang 43 SGK", en: "Practice: textbook problems 1 and 2, page 43" }, slide: [15, 16], tiet: 2,
+      { ten: { vi: "Luyện tập: Bài 1, Bài 2 trang 43 SGK", en: "Practice: textbook problems 1 and 2, page 43" }, slide: [16, 17], tiet: 2,
         mucTieu: { vi: "Giải bài toán chuyển động thẳng biến đổi đều; chọn công thức phù hợp; tính quãng đường, độ dịch chuyển từ đồ thị và công thức.", en: "Solve problems on uniform acceleration; choose the right equation; find distance and displacement from a graph and from equations." },
         noiDung: { vi: "Bài 1: chú chó con (Hình 9.5); Bài 2: vận động viên xe đạp qua vạch đích (10 m/s, 20 m).", en: "Problem 1: the puppy (Figure 9.5); Problem 2: the cyclist at the finish line (10 m/s, 20 m)." },
         sanPham: { vi: "Bài 1: s = d = 2; 6; 10,5 m; sau 10 s: s = 12 m, d = 9 m; Bài 2: a = −2,5 m/s², t = 4 s, v_tb = 5 m/s.", en: "Problem 1: 2; 6; 10.5 m; after 10 s: s = 12 m, d = 9 m; Problem 2: −2.5 m/s², 4 s, 5 m/s." },
         toChuc: {
-          chuyenGiao: "GV giao Bài 1 theo nhóm 4 (mỗi nhóm một mốc thời gian, slide 15, 6 phút), Bài 2 cá nhân (slide 16, 4 phút).",
-          thucHien: "Học sinh tính diện tích từng đoạn, kiểm tra bằng công thức; Bài 2 chọn v² − v₀² = 2ad vì chưa biết t.",
-          baoCao: "Đại diện nhóm điền bảng Bài 1; một học sinh trình bày Bài 2 và kiểm tra câu c bằng (v₀ + v)/2.",
-          ketLuan: "GV chốt cách chọn công thức: không biết t → v² − v₀² = 2ad; có đổi chiều → s ≠ |d| (10 phút)."
+          chuyenGiao: { vi: "GV giao Bài 1 theo nhóm 4 (mỗi nhóm một mốc thời gian, slide 16, 6 phút), Bài 2 cá nhân (slide 17, 4 phút).",
+            en: "T gives problem 1 to groups of four (each group one time point, slide 16, 6 minutes) and problem 2 to individual Ss (slide 17, 4 minutes).",
+            noi: [["Each group works on one time point. You have six minutes.", "Mỗi nhóm làm một mốc thời gian. Các em có sáu phút."]] },
+          thucHien: { vi: "Học sinh tính diện tích từng đoạn, kiểm tra bằng công thức; Bài 2 chọn v² − v₀² = 2ad vì chưa biết t.",
+            en: "Ss calculate the area of each segment and check it with the equations; in problem 2 they choose v² − v₀² = 2ad because t is unknown.",
+            noi: [["Which equation do you need if you don't know the time?", "Chưa biết thời gian thì dùng công thức nào?"]] },
+          baoCao: { vi: "Đại diện nhóm điền bảng Bài 1; một học sinh trình bày Bài 2 và kiểm tra câu c bằng (v₀ + v)/2.",
+            en: "Group representatives fill in the table for problem 1; one S presents problem 2 and checks part c with (v₀ + v)/2.",
+            noi: [["Come to the board and write your answer, please.", "Em lên bảng viết câu trả lời nhé."], ["Almost right – check your units.", "Gần đúng rồi – kiểm tra lại đơn vị."]] },
+          ketLuan: { vi: "GV chốt cách chọn công thức: không biết t → v² − v₀² = 2ad; có đổi chiều → s ≠ |d|.",
+            en: "T explains how to choose an equation: if t is unknown, use v² − v₀² = 2ad; if the object changes direction, s ≠ |d|.",
+            noi: [["If you don't know the time, use v squared minus v nought squared equals two a d.", "Nếu chưa biết thời gian, dùng v² − v₀² = 2ad."]] }
         } },
-      { ten: { vi: "Tích hợp AI: mô hình dự báo vị trí, vận tốc; trò chơi luyện tập (thêm)", en: "AI: a prediction model for position and velocity; practice game (extra)" }, slide: [17, 18], tiet: 2,
+      { ten: { vi: "Tích hợp AI: mô hình dự báo vị trí, vận tốc; trò chơi luyện tập (thêm)", en: "AI: a prediction model for position and velocity; practice game (extra)" }, slide: [18, 19], tiet: 2,
         mucTieu: { vi: "Dùng mô hình dự báo dựa trên quy luật biến đổi đều để xác định vị trí, vận tốc tương lai; tuỳ chỉnh mô hình, kiểm chứng bằng AI (NLc); kiểm thử, điều chỉnh v₀, a cho khớp thực tế (NLd).", en: "Use a model based on uniform acceleration to predict future position and velocity; adjust it and check with AI (NLc); test and tune v₀ and a to match data (NLd)." },
         noiDung: { vi: "Bảng vị trí đo (minh hoạ), mô hình x = v₀t + ½at² trong bảng tính; thử 1 (a = 1), thử 2 (a = 1,2); dự báo t = 8 s; hộp quà bí mật (thêm).", en: "Measured positions (illustrative), the model in a spreadsheet; try 1 (a = 1), try 2 (a = 1.2); prediction at 8 s; mystery boxes (extra)." },
         sanPham: { vi: "Tham số chọn v₀ = 2 m/s, a = 1,2 m/s²; dự báo x = 54,4 m, v = 11,6 m/s; nhận xét về giới hạn của dự báo; (thêm) đáp án hộp quà 11 m/s, 100 m, 2 m/s², 50 m…", en: "Chosen v₀ = 2 m/s, a = 1.2 m/s²; prediction 54.4 m and 11.6 m/s; comments on the limits; (extra) box answers." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng số liệu, giao nhóm nhập công thức =$F$1*A2+0.5*$F$2*A2^2, thử và chỉnh a (slide 17, 7 phút); còn giờ thì chơi hộp quà (slide 18).",
-          thucHien: "Nhóm so sánh cột mô hình với cột đo, đổi tham số đến khi lệch ≤ 0,1 m; tính dự báo t = 8 s; hỏi trợ lí AI cùng câu hỏi và đối chiếu (nếu có mạng).",
-          baoCao: "Nhóm nêu tham số đã chọn và dự báo; chỉ ra chỗ AI đúng/sai; lớp chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt: số liệu thật là chuẩn, điều chỉnh mô hình chứ không sửa số liệu; dự báo chỉ đúng khi a không đổi."
+          chuyenGiao: { vi: "GV chiếu bảng số liệu, giao nhóm nhập công thức =$F$1*A2+0.5*$F$2*A2^2, thử và chỉnh a (slide 18, 7 phút); còn giờ thì chơi hộp quà (slide 19).",
+            en: "T shows the data table and asks groups to type the formula =$F$1*A2+0.5*$F$2*A2^2, then test and adjust a (slide 18, 7 minutes); if there is time, the mystery-box game (slide 19).",
+            noi: [["Type the formula and compare the model with the measured data.", "Nhập công thức và so sánh mô hình với số liệu đo."]] },
+          thucHien: { vi: "Nhóm so sánh cột mô hình với cột đo, đổi tham số đến khi lệch ≤ 0,1 m; tính dự báo t = 8 s; hỏi trợ lí AI cùng câu hỏi và đối chiếu (nếu có mạng).",
+            en: "Groups compare the model column with the measured column and change the parameters until the difference is ≤ 0.1 m; they predict the position at t = 8 s; they ask an AI assistant the same question and compare (if there is Internet).",
+            noi: [["Change the acceleration until the model fits the data.", "Đổi gia tốc đến khi mô hình khớp với số liệu."]] },
+          baoCao: { vi: "Nhóm nêu tham số đã chọn và dự báo; chỉ ra chỗ AI đúng/sai; lớp chọn đáp án câu hỏi nhanh.",
+            en: "Groups report the chosen parameters and their prediction; they point out where the AI is right or wrong; the class answers the quick question.",
+            noi: [["What values of v nought and a did you choose? Where will the car be after 8 seconds?", "Nhóm chọn v₀ và a bằng bao nhiêu? Sau 8 giây xe ở đâu?"]] },
+          ketLuan: { vi: "GV chốt: số liệu thật là chuẩn, điều chỉnh mô hình chứ không sửa số liệu; dự báo chỉ đúng khi a không đổi.",
+            en: "T concludes: real data are the standard – adjust the model, never change the data; the prediction is only valid if a stays constant.",
+            noi: [["We change the model, not the data.", "Ta chỉnh mô hình, không sửa số liệu."]] }
         } },
-      { ten: { vi: "Vận dụng: vận động viên xe đạp trên đường thẳng; sơ đồ tư duy số", en: "Real life: a cyclist on a straight road; a digital mind map" }, slide: [19, 19], tiet: 2,
+      { ten: { vi: "Vận dụng: vận động viên xe đạp trên đường thẳng; sơ đồ tư duy số", en: "Real life: a cyclist on a straight road; a digital mind map" }, slide: [20, 20], tiet: 2,
         mucTieu: { vi: "Vẽ đồ thị v – t từ bảng số liệu thực tế, mô tả chuyển động; thể hiện hiểu biết bằng sơ đồ tư duy số hoặc slide (3.1.NC1b).", en: "Draw a v–t graph from real data and describe the motion; show understanding in a digital mind map or slides (3.1.NC1b)." },
         noiDung: { vi: "Bảng vận tốc vận động viên xe đạp 0 – 50 s; sơ đồ tư duy số 4 công thức và 3 dạng đồ thị v – t.", en: "The cyclist's velocity table 0 – 50 s; a mind map of 4 equations and 3 kinds of v–t graphs." },
         sanPham: { vi: "Đồ thị v – t và mô tả các giai đoạn (a = 0,6; 0,2; 0,4 m/s²); sơ đồ tư duy số nộp qua nhóm lớp.", en: "The v–t graph and description (a = 0.6; 0.2; 0.4 m/s²); the digital mind map shared in the class group." },
         toChuc: {
-          chuyenGiao: "GV giao bảng số liệu (slide 19), yêu cầu phác đồ thị và mô tả 2 giai đoạn đầu trên lớp, phần còn lại và sơ đồ tư duy số làm ở nhà.",
-          thucHien: "Học sinh chấm điểm, nối đoạn thẳng, tính a từng đoạn.",
-          baoCao: "Hai học sinh mô tả bằng tiếng Anh: “From 30 s to 45 s, the cyclist speeds up uniformly.”",
-          ketLuan: "GV chốt: mỗi đoạn thẳng đi lên trên đồ thị v – t là một giai đoạn nhanh dần đều; đoạn nằm ngang là chuyển động đều (4 phút)."
+          chuyenGiao: { vi: "GV giao bảng số liệu (slide 20), yêu cầu phác đồ thị và mô tả 2 giai đoạn đầu trên lớp, phần còn lại và sơ đồ tư duy số làm ở nhà.",
+            en: "T gives the data table (slide 20) and asks Ss to sketch the graph and describe the first 2 stages in class; the rest and the digital mind map are done at home.",
+            noi: [["Plot the velocity–time graph and describe the first two stages.", "Vẽ đồ thị vận tốc – thời gian và mô tả hai giai đoạn đầu."]] },
+          thucHien: { vi: "Học sinh chấm điểm, nối đoạn thẳng, tính a từng đoạn.",
+            en: "Ss plot the points, join them with straight lines and calculate a for each segment." },
+          baoCao: { vi: "Hai học sinh mô tả bằng tiếng Anh theo mẫu “From 30 s to 45 s, the cyclist speeds up uniformly.”",
+            en: "Two Ss describe the motion in English, following the frame “From 30 s to 45 s, the cyclist speeds up uniformly.”",
+            noi: [["Describe the first segment in English, please.", "Em mô tả đoạn đầu tiên bằng tiếng Anh nhé."]] },
+          ketLuan: { vi: "GV chốt: mỗi đoạn thẳng đi lên trên đồ thị v – t là một giai đoạn nhanh dần đều; đoạn nằm ngang là chuyển động đều.",
+            en: "T concludes: each rising straight segment on a v–t graph is a stage of uniform speeding up; a horizontal segment is uniform motion.",
+            noi: [["A horizontal segment on a v–t graph means constant velocity.", "Đoạn nằm ngang trên đồ thị v – t nghĩa là vận tốc không đổi."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [20, 23], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [21, 24], tiet: 2,
         mucTieu: { vi: "Hệ thống công thức, từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.", en: "Sum up the equations and vocabulary; quick check; give homework." },
         noiDung: { vi: "Ghép thẻ Anh – Việt; Đúng hay sai (thêm); nội dung cần nắm; bài tập, sơ đồ tư duy, bảng tính dự báo; xem trước Bài 10.", en: "Matching cards; True or false (extra); key points; homework; read Lesson 10." },
         sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà.", en: "Game results; homework written down." },
         toChuc: {
-          chuyenGiao: "GV tổ chức ghép thẻ (slide 20, 3 phút); còn giờ thì chơi Đúng hay sai (slide 21); chiếu nội dung cần nắm (slide 22).",
-          thucHien: "Mỗi đội cử một bạn lên ghép, đọc to từ tiếng Anh; cả lớp giơ thẻ ✔/✘.",
-          baoCao: "Đội nhanh, đúng được khen; học sinh đọc to bốn công thức bằng tiếng Anh (“v equals v nought plus a t”).",
-          ketLuan: "GV tổng kết, giao bài về nhà, dặn xem trước Bài 10. Sự rơi tự do; chào lớp (slide 23, 2 phút)."
+          chuyenGiao: { vi: "GV tổ chức ghép thẻ để kiểm tra nhanh từ vựng (slide 21, 3 phút); còn giờ thì chơi Đúng hay sai (slide 22); chiếu nội dung cần nắm và phiếu ra lớp (slide 23).",
+            en: "T runs the card-matching game as a quick vocabulary check (slide 21, 3 minutes); if there is time, the True-or-false game (slide 22); T shows the key points and the exit ticket (slide 23).",
+            noi: [["Let's check the key words. Match the English words with their meanings.", "Cùng kiểm tra từ khoá. Ghép từ tiếng Anh với nghĩa."]] },
+          thucHien: { vi: "Mỗi đội cử một bạn lên ghép, đọc to từ tiếng Anh; cả lớp giơ thẻ ✔/✘; học sinh viết phiếu ra lớp.",
+            en: "Each team sends one S to match the cards and read the English words aloud; the class holds up ✔/✘ cards; Ss write the exit ticket.",
+            noi: [["Read it aloud, please.", "Em đọc to nhé."], ["Thumbs up if you agree, thumbs down if you don't.", "Giơ ngón cái lên nếu đồng ý, chúc xuống nếu không."]] },
+          baoCao: { vi: "Đội nhanh, đúng được khen; học sinh đọc to bốn công thức bằng tiếng Anh (“v equals v nought plus a t”); nộp phiếu ra lớp.",
+            en: "The fastest correct team is praised; Ss read the four equations aloud in English (“v equals v nought plus a t”) and hand in the exit ticket.",
+            noi: [["Read the four equations of motion aloud.", "Đọc to bốn công thức của chuyển động."]] },
+          ketLuan: { vi: "GV tổng kết, giao bài về nhà, dặn xem trước Bài 10. Sự rơi tự do; chào lớp (slide 24).",
+            en: "T sums up, gives homework and asks Ss to read Lesson 10 (free fall) before the next lesson; T says goodbye (slide 24).",
+            noi: [["To sum up, in uniformly accelerated motion the acceleration is constant.", "Tóm lại, trong chuyển động thẳng biến đổi đều, gia tốc không đổi."], ["That's all for today. See you next time.", "Hôm nay đến đây thôi. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -156,7 +311,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks, a ruler and a calculator.", "Các em lấy vở, thước và máy tính cầm tay ra."]
       ],
       tu: [["uniformly accelerated motion", "/ˈjuːnɪfɔːmli əkˈseləreɪtɪd ˈməʊʃn/", "chuyển động biến đổi đều"], ["linear", "/ˈlɪniə(r)/", "thẳng"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 8). Tiết 1: khởi động (Đào vàng → hộp quà), PHT số 1, I. Gia tốc của chuyển động thẳng biến đổi đều, II. Vận tốc tức thời, III. Đồ thị v – t, PHT số 4 (siêu thị), hoạt động năng lực số (slide 1–10). Tiết 2: IV. Độ dịch chuyển (đồ thị, công thức, phương trình chuyển động), PHT số 2 Câu 4, góc thí nghiệm (slide 14, thêm), luyện tập (chó con, vận động viên xe đạp), AI dự báo, vận dụng, củng cố (slide 11–22). Hộp quà luyện tập và Đúng/Sai là phần thêm. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 8). Tiết 1: khởi động (Đào vàng → hộp quà), PHT số 1, I. Gia tốc của chuyển động thẳng biến đổi đều, II. Vận tốc tức thời, III. Đồ thị v – t, PHT số 4 (siêu thị), hoạt động năng lực số (slide 1–11). Tiết 2: IV. Độ dịch chuyển (đồ thị, công thức, phương trình chuyển động), PHT số 2 Câu 4, góc thí nghiệm (slide 15, thêm), luyện tập (chó con, vận động viên xe đạp), AI dự báo, vận dụng, củng cố (slide 12–23). Hộp quà luyện tập và Đúng/Sai là phần thêm. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -187,7 +342,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số và AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
       tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
       khoi: [
@@ -209,12 +364,52 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["How can a map app predict when you will arrive?", "Ứng dụng bản đồ dự đoán giờ em đến nơi bằng cách nào?", "It uses your speed and the distance – a model (dùng tốc độ và quãng đường – một mô hình)."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["predict", "/prɪˈdɪkt/", "dự đoán, dự báo"], ["parameter", "/pəˈræmɪtə(r)/", "tham số"], ["mind map", "/maɪnd mæp/", "sơ đồ tư duy"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 10 (tìm kiếm, mô phỏng), slide 17 (mô hình dự báo), slide 19 (sơ đồ tư duy số – giao về nhà); mô phỏng ở slide 14."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 11 (tìm kiếm, mô phỏng), slide 18 (mô hình dự báo), slide 20 (sơ đồ tư duy số – giao về nhà); mô phỏng ở slide 15."
     },
 
-    /* ===== 4. Khởi động: Đào vàng → hộp quà ===== */
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
     {
-      phut: 7,
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["uniformly accelerated motion", "chuyển động thẳng biến đổi đều", "In uniformly accelerated motion, the magnitude of the velocity increases or decreases uniformly with time."],
+            ["initial velocity", "vận tốc ban đầu", "The initial velocity of the ball as it leaves the thrower's hand is 10 m/s."],
+            ["equations of motion", "các công thức của chuyển động", "The equations of motion allow us to solve problems involving objects moving with constant acceleration."],
+            ["velocity–time graph (v–t graph)", "đồ thị vận tốc – thời gian", "Plot the velocity–time graph for the cart's motion."],
+            ["segment (of a graph)", "đoạn (trên đồ thị)", "Describe the motion represented by each segment of the graph."],
+            ["area under the graph", "diện tích dưới đồ thị", "The area under the graph of velocity against time represents the displacement of the object."],
+            ["trapezium", "hình thang", "The area of the trapezium under the velocity–time graph gives the displacement during that time interval."],
+            ["derive (a formula)", "suy ra / chứng minh (công thức)", "Derive an expression for the object's final velocity."],
+            ["rearrange (an equation)", "biến đổi (phương trình)", "Rearrange the equation so that acceleration is the subject."],
+            ["come to rest / stop", "dừng lại", "Calculate the time taken for the car to come to rest after the brakes are applied."],
+            ["time interval", "khoảng thời gian", "The velocity is measured at equal time intervals."],
+            ["constant acceleration", "gia tốc không đổi", "An object moving with constant acceleration has equal changes in velocity in equal time intervals."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Xe nhanh dần đều vì vận tốc tăng thêm 2 m/s sau mỗi giây.”", en: "Useful language: “The car speeds up uniformly because its velocity increases by 2 m/s every second.”" },
+          { vi: "Mẫu câu: “Độ dịch chuyển bằng diện tích dưới đồ thị v – t.”", en: "Useful language: “The displacement equals the area under the v–t graph.”" },
+          { vi: "Mẫu câu: “Ta dùng v² − v₀² = 2ad vì chưa biết thời gian.”", en: "Useful language: “We use v squared minus v nought squared equals two a d because we do not know the time.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: uniformly accelerated motion, trapezium, derive, rearrange.", "Nghe và nhắc lại: uniformly accelerated motion, trapezium, derive, rearrange."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “hình thang”?", "Từ nào có nghĩa là “hình thang”?", "Trapezium."], ["What does the area under a v–t graph represent?", "Diện tích dưới đồ thị v – t biểu diễn đại lượng nào?", "The displacement (độ dịch chuyển)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["uniformly accelerated", "/ˈjuːnɪfɔːmli əkˈseləreɪtɪd/", "biến đổi đều"], ["trapezium", "/trəˈpiːziəm/", "hình thang"], ["derive", "/dɪˈraɪv/", "suy ra, chứng minh"], ["rearrange", "/ˌriːəˈreɪndʒ/", "biến đổi (phương trình)"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (uniformly accelerated, trapezium, derive); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: uniformly accelerated motion, initial velocity, velocity–time graph, area under the graph, constant acceleration). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 5 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất."
+    },
+
+    /* ===== 5. Khởi động: Đào vàng → hộp quà ===== */
+    {
+      phut: 4,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi: Đào vàng – ôn Bài 8", en: "Game: Gold digging – review Lesson 8" },
       khoi: [
@@ -241,7 +436,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
       lenh: [["Let's divide the class into two teams.", "Cả lớp chia thành hai đội."]],
       tu: [["gold", "/ɡəʊld/", "vàng"], ["dig", "/dɪɡ/", "đào"]],
-      meo: "Theo PowerPoint của thầy, trò “Đào vàng” (các ô 20$, 50$, 100$, 150$; câu hỏi ôn Bài 8 và câu “hình ô tô, người… giống, khác nhau”). Ở đây chuyển thành 6 hộp (4 câu của PowerPoint + 2 hộp vàng); câu hình ô tô – người dùng số liệu minh hoạ vì hình bị mất. Hộp 6 dẫn vào bài."
+      meo: "Theo PowerPoint của thầy, trò “Đào vàng” (các ô 20$, 50$, 100$, 150$; câu hỏi ôn Bài 8 và câu “hình ô tô, người… giống, khác nhau”). Ở đây chuyển thành 6 hộp (4 câu của PowerPoint + 2 hộp vàng); câu hình ô tô – người dùng số liệu minh hoạ vì hình bị mất. Hộp 6 dẫn vào bài. Rà soát theo tài liệu tập huấn (13/12/2026): giảm còn 4 phút (slide 3 còn 1 phút) để dành 4 phút cho slide từ vựng (slide 4) – mở khoảng 3 hộp, luôn mở hộp 6 cuối cùng để dẫn vào bài."
     },
 
     /* ===== 5. PHT số 1 ===== */
@@ -441,7 +636,7 @@ window.BAI_GIANG = {
       hoiGV: [["How do you know a website is reliable?", "Làm sao biết một trang web đáng tin cậy?", "Known author or organisation, date, sources, no adverts pretending to be facts (tác giả rõ, có nguồn)."]],
       lenh: [["Work in groups. One student searches, one runs the simulation, one writes.", "Làm nhóm: một bạn tìm kiếm, một bạn chạy mô phỏng, một bạn ghi chép."]],
       tu: [["keyword", "/ˈkiːwɜːd/", "từ khoá"], ["source", "/sɔːs/", "nguồn"], ["arrow", "/ˈærəʊ/", "mũi tên"]],
-      meo: "Theo năng lực số 1.1.NC1b và 5.2.NC1b của Phụ lục I/III. Không có mạng: giáo viên chuẩn bị sẵn 2–3 hình/đoạn mô tả máy bay cất cánh, xe tăng tốc; thay mô phỏng bằng trò “mũi tên tay” (học sinh giơ tay chỉ chiều v và a). Có thể giao phần tìm kiếm về nhà, nộp kèm sơ đồ tư duy (slide 19). Mô phỏng Walter Fendt ở slide 14 dùng được cho phần 5.2.NC1b. Đã tính lại: 5 + (−1)·5 = 0."
+      meo: "Theo năng lực số 1.1.NC1b và 5.2.NC1b của Phụ lục I/III. Không có mạng: giáo viên chuẩn bị sẵn 2–3 hình/đoạn mô tả máy bay cất cánh, xe tăng tốc; thay mô phỏng bằng trò “mũi tên tay” (học sinh giơ tay chỉ chiều v và a). Có thể giao phần tìm kiếm về nhà, nộp kèm sơ đồ tư duy (slide 20). Mô phỏng Walter Fendt ở slide 15 dùng được cho phần 5.2.NC1b. Đã tính lại: 5 + (−1)·5 = 0."
     },
 
     /* ===== 11. IV.1 Độ dịch chuyển bằng đồ thị ===== */
@@ -759,7 +954,7 @@ window.BAI_GIANG = {
       hoiGV: [["From 30 s to 45 s, is the acceleration constant? How do you know?", "Từ 30 s đến 45 s gia tốc có không đổi không? Vì sao?", "Yes – v increases by 2 m/s every 5 s (mỗi 5 s tăng 2 m/s)."]],
       lenh: [["Do this at home and send me your file.", "Làm ở nhà và gửi tệp cho thầy/cô."]],
       tu: [["stage", "/steɪdʒ/", "giai đoạn"], ["digital product", "/ˈdɪdʒɪtl ˈprɒdʌkt/", "sản phẩm số"]],
-      meo: "Theo PowerPoint của thầy, phần “Vận dụng” (Bài 1: bảng vận tốc vận động viên xe đạp – vẽ đồ thị v – t, mô tả; Bài 2: xe máy theo đồ thị). Lưu ý: trang 43 SGK KNTT chỉ có Bài 1 (chó con) và Bài 2 (vận động viên xe đạp qua vạch đích, 10 m/s, 20 m) – đã dùng ở slide 15, 16; bảng vận tốc xe đạp ở đây theo PowerPoint, không phải bài tập trang 43 (đối chiếu lời giải SGK trên vietjack.com, 13/12/2026). Gợi ý đã tính lại: (8 − 5)/5 = 0,6; (10 − 8)/10 = 0,2; (16 − 10)/15 = 0,4 m/s². Ghi chú: 10–20 s vận tốc tăng 1 m/s mỗi 5 s (đoạn 5–10 s tăng 3 m/s) nên 5–20 s không phải một đoạn biến đổi đều. Sơ đồ tư duy số theo năng lực 3.1.NC1b."
+      meo: "Theo PowerPoint của thầy, phần “Vận dụng” (Bài 1: bảng vận tốc vận động viên xe đạp – vẽ đồ thị v – t, mô tả; Bài 2: xe máy theo đồ thị). Lưu ý: trang 43 SGK KNTT chỉ có Bài 1 (chó con) và Bài 2 (vận động viên xe đạp qua vạch đích, 10 m/s, 20 m) – đã dùng ở slide 16, 17; bảng vận tốc xe đạp ở đây theo PowerPoint, không phải bài tập trang 43 (đối chiếu lời giải SGK trên vietjack.com, 13/12/2026). Gợi ý đã tính lại: (8 − 5)/5 = 0,6; (10 − 8)/10 = 0,2; (16 − 10)/15 = 0,4 m/s². Ghi chú: 10–20 s vận tốc tăng 1 m/s mỗi 5 s (đoạn 5–10 s tăng 3 m/s) nên 5–20 s không phải một đoạn biến đổi đều. Sơ đồ tư duy số theo năng lực 3.1.NC1b."
     },
 
     /* ===== 20. Củng cố: ghép thẻ ===== */
@@ -772,13 +967,13 @@ window.BAI_GIANG = {
         { troChoi: {
           loai: "ghepThe",
           cap: [
-            ["uniformly accelerated motion", "chuyển động biến đổi đều"],
-            ["instantaneous velocity", "vận tốc tức thời"],
+            ["uniformly accelerated motion", "chuyển động thẳng biến đổi đều"],
             ["initial velocity", "vận tốc ban đầu"],
             ["velocity–time graph", "đồ thị vận tốc – thời gian"],
             ["area under the graph", "diện tích dưới đồ thị"],
+            ["constant acceleration", "gia tốc không đổi"],
+            ["instantaneous velocity", "vận tốc tức thời"],
             ["slope", "độ dốc"],
-            ["from rest", "từ trạng thái nghỉ"],
             ["stopping distance", "quãng đường dừng xe"]
           ]
         } }
@@ -787,7 +982,7 @@ window.BAI_GIANG = {
       hoiGV: [["What does the slope of a v–t graph tell us?", "Độ dốc của đồ thị v – t cho biết gì?", "The acceleration (gia tốc)."]],
       lenh: [["Read it aloud, please.", "Em đọc to nhé."]],
       tu: [["match", "/mætʃ/", "ghép"]],
-      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm."
+      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Theo tài liệu tập huấn: đây là bước kiểm tra nhanh từ vựng cuối bài – 5 cặp đầu là từ khoá của bảng từ vựng (slide 4): uniformly accelerated motion, initial velocity, velocity–time graph, area under the graph, constant acceleration."
     },
 
     /* ---- Thêm: đúng hay sai ---- */
@@ -835,8 +1030,8 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Học bài, hoàn thành bài tập trang 43 SGK (Bài 1 chú chó con, Bài 2 vận động viên xe đạp qua vạch đích – đã chữa ở slide 15, 16) và bài vận dụng (slide 19).", en: "Revise the lesson and finish the exercises on page 43 of the textbook (Problem 1: the puppy; Problem 2: the cyclist at the finish line – done on slides 15 and 16) and the real-life task (slide 19)." },
-          { vi: "Hoàn thành sơ đồ tư duy số về các công thức (slide 19) và bảng tính mô hình dự báo (slide 17).", en: "Finish your digital mind map of the equations (slide 19) and the prediction spreadsheet (slide 17)." },
+          { vi: "Học bài, hoàn thành bài tập trang 43 SGK (Bài 1 chú chó con, Bài 2 vận động viên xe đạp qua vạch đích – đã chữa ở slide 16, 17) và bài vận dụng (slide 20).", en: "Revise the lesson and finish the exercises on page 43 of the textbook (Problem 1: the puppy; Problem 2: the cyclist at the finish line – done on slides 16 and 17) and the real-life task (slide 20)." },
+          { vi: "Hoàn thành sơ đồ tư duy số về các công thức (slide 20) và bảng tính mô hình dự báo (slide 18).", en: "Finish your digital mind map of the equations (slide 20) and the prediction spreadsheet (slide 18)." },
           { vi: "Xem trước Bài 10. Sự rơi tự do.", en: "Read Lesson 10. Free fall." }
         ] }
       ],

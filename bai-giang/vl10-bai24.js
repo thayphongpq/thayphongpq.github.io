@@ -16,15 +16,16 @@
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
    Kí hiệu: công suất viết P (SGK dùng chữ P viết hoa kiểu khác); trọng lượng trong bài này viết mg để khỏi nhầm.
    Thầy/cô nên kiểm tra lại:
-   - Bảng hai công nhân (slide 5): số liệu suy ra từ lời giải trong kế hoạch bài dạy (20 kg, 10 m, 10 s; 21 kg, 11 m, 20 s).
-   - Câu trái tim (slide 7): kế hoạch bài dạy ghi “22 075,2 s = 6 132 h = 255,5 ngày” – sai; đúng là 22 075,2 s ≈ 6,13 h.
-   - Câu ô tô lên dốc (slide 12): mất góc dốc → dựng lại α = 2,3° (khớp kết quả 734,38 N và 11 015,7 W của kế hoạch bài dạy).
-   - Bảng đo leo cầu thang (slide 15) là SỐ LIỆU MINH HOẠ; tên Hà, Lan lấy theo phiếu học tập của kế hoạch bài dạy.
+   - Bảng hai công nhân (slide 6): số liệu suy ra từ lời giải trong kế hoạch bài dạy (20 kg, 10 m, 10 s; 21 kg, 11 m, 20 s).
+   - Câu trái tim (slide 8): kế hoạch bài dạy ghi “22 075,2 s = 6 132 h = 255,5 ngày” – sai; đúng là 22 075,2 s ≈ 6,13 h.
+   - Câu ô tô lên dốc (slide 13): mất góc dốc → dựng lại α = 2,3° (khớp kết quả 734,38 N và 11 015,7 W của kế hoạch bài dạy).
+   - Bảng đo leo cầu thang (slide 16) là SỐ LIỆU MINH HOẠ; tên Hà, Lan lấy theo phiếu học tập của kế hoạch bài dạy.
    - Slide hiệu suất (13) do người soạn thêm theo Phụ lục I (học kĩ ở Bài 26).
    Rà soát 13/12/2026: tính lại toàn bộ đáp số (đúng); sửa tiếng Anh (“size of the forces” → “magnitudes”, câu hỏi lực kéo
-   so với lực cản); chép hai hình dùng chung về vl10-bai24/ và chuyển sang song ngữ, sửa đầu mũi tên hop-so.svg; thêm slide 8
+   so với lực cản); chép hai hình dùng chung về vl10-bai24/ và chuyển sang song ngữ, sửa đầu mũi tên hop-so.svg; thêm slide 9
    “Góc thí nghiệm” (PhET Energy Forms and Changes + video Beat Physics đo công suất leo cầu thang); đánh lại số slide;
-   thêm khbd (8 hoạt động). */
+   thêm khbd (8 hoạt động).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl10-bai24",
   tomTat: "../#/bai/bai-24-cong-suat",
@@ -35,7 +36,7 @@ window.BAI_GIANG = {
     thietBi: {
       gv: [
         { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
-        { vi: "Phiếu học tập số 1 – hai công nhân kéo xô vữa (in theo slide 5); phiếu bài tập luyện tập (slide 14).", en: "Worksheet 1 – two workers lifting buckets (printed from slide 5); a practice worksheet (slide 14)." },
+        { vi: "Phiếu học tập số 1 – hai công nhân kéo xô vữa (in theo slide 6); phiếu bài tập luyện tập (slide 15).", en: "Worksheet 1 – two workers lifting buckets (printed from slide 6); a practice worksheet (slide 15)." },
         { vi: "Dụng cụ cho hoạt động “Ai có công suất lớn nhất?”: thước dây, đồng hồ bấm giây (điện thoại), cân điện tử; một xe đạp thể thao hoặc hình ảnh líp nhiều tầng.", en: "For “Who is the most powerful?”: a tape measure, a stopwatch (phone), bathroom scales; a sports bike or a picture of its gears." }
       ],
       hs: [
@@ -43,86 +44,237 @@ window.BAI_GIANG = {
         { vi: "Đọc trước Bài 24; mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Sheets) để xử lí số liệu, lập bảng điện năng và sơ đồ tư duy số.", en: "Read Lesson 24; one phone or computer with a spreadsheet (Excel/Google Sheets) per group for the data, the energy table and the digital mind map." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 17) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương “The Water Rocket Challenge” (Project 2 của tài liệu, chương Năng lượng – Công – Công suất). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project “The Water Rocket Challenge” (Project 2 in the guide, chapter Energy – Work – Power). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 17, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "power", am: "/ˈpaʊə(r)/", nghia: "công suất", cau: "Power is the quantity that characterises the rate of doing work: P = A/t." },
+        { tu: "watt (W)", am: "/wɒt/", nghia: "oát (đơn vị công suất)", cau: "One watt of power is expended when one joule of work is done in one second." },
+        { tu: "kilowatt (kW)", am: "/ˈkɪləwɒt/", nghia: "ki-lô-oát", cau: "A crane rated at 10 kilowatts can do 10 000 joules of work every second." },
+        { tu: "average power", am: "/ˈævərɪdʒ ˈpaʊə(r)/", nghia: "công suất trung bình", cau: "Average power is calculated as the work done divided by the time taken: P = A/t = F·s/t = F·v." },
+        { tu: "instantaneous power", am: "/ˌɪnstənˈteɪniəs ˈpaʊə(r)/", nghia: "công suất tức thời", cau: "The instantaneous power of a constant force equals the product of the force and the instantaneous velocity: Pₜ = F·vₜ." },
+        { tu: "instantaneous velocity", am: "/ˌɪnstənˈteɪniəs vəˈlɒsəti/", nghia: "vận tốc tức thời", cau: "In the formula for instantaneous power, vₜ stands for the instantaneous velocity of the object at time t." },
+        { tu: "rate", am: "/reɪt/", nghia: "tốc độ (thực hiện công)", cau: "Power describes the rate at which a force does work, not simply the total amount of work done." },
+        { tu: "to develop / to deliver (power)", am: "/dɪˈveləp/ · /dɪˈlɪvə(r)/", nghia: "sinh ra / phát ra (công suất)", cau: "An engine that develops twice the power of another can do twice the work in the same time." },
+        { tu: "engine", am: "/ˈendʒɪn/", nghia: "động cơ", cau: "A more powerful engine can bring a car up to a given speed in less time than a less powerful engine." },
+        { tu: "horsepower (hp)", am: "/ˈhɔːspaʊə(r)/", nghia: "mã lực", cau: "Engines are sometimes rated in horsepower instead of kilowatts; 1 horsepower is about 746 watts." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Định nghĩa đại lượng", en: "Defining a quantity" }, mau: ["Power is the rate of doing work.", "Power equals the work done divided by the time taken."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The power of the motor is … watts.", "P equals F times v, so P equals … kilowatts."] },
+          { chucNang: { vi: "So sánh", en: "Comparing" }, mau: ["Machine A is more powerful than machine B because it does the same work in a shorter time.", "Crane B develops twice the power of crane A."] },
+          { chucNang: { vi: "Giải thích bằng công thức", en: "Explaining with a formula" }, mau: ["At the same power, a larger force means a lower speed, so the driver uses a low gear uphill."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi trình bày Phiếu học tập 1, giải thích hộp số bằng P = F·v, nêu ai có công suất lớn nhất trong hoạt động cầu thang, chỉ ra lỗi kW – kWh trong câu trả lời của AI và trả lời phiếu ra lớp.", en: "Ss produce English sentences when they present Worksheet 1, explain gearboxes with P = F·v, say who is the most powerful in the stairs activity, point out the kW–kWh error in the AI answer and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Công suất P = A/t, đơn vị W (1 W = 1 J/s), kW, HP; công suất trung bình và tức thời P = F·v; hộp số; hiệu suất H = P_ci/P_tp; kWh là đơn vị công.", en: "Power P = A/t, units W (1 W = 1 J/s), kW, hp; average and instantaneous power P = F·v; gearboxes; efficiency H = P_ci/P_tp; the kWh is a unit of work." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để định nghĩa công suất, nêu kết quả có đơn vị, so sánh hai máy, giải thích tác dụng của hộp số.", en: "Use the key words and the sentence frames in b) to define power, give results with units, compare two machines and explain what a gearbox does." },
+        cognition: { vi: "Phân biệt công (“bao nhiêu”) và công suất (“nhanh hay chậm”); suy ra P = F·v; đo, tính và so sánh công suất; phát hiện lỗi nhầm kW với kWh.", en: "Tell work (“how much”) from power (“how fast”); derive P = F·v; measure, calculate and compare power; spot the confusion between kW and kWh." },
+        culture: { vi: "Chọn thiết bị có công suất phù hợp, hiệu suất cao để tiết kiệm điện; AI điều chỉnh công suất trong điều hoà, lưới điện thông minh.", en: "Choosing devices with a suitable power rating and high efficiency to save electricity; AI that adjusts power in air conditioners and smart grids." }
+      },
+      phieu: {
+        tomTat: [
+          "Power is the quantity that characterises the rate of doing work. Power equals the work done per second: P = A/t. Its SI unit is the watt (W); 1 W = 1 J/s.",
+          "Relationship between power, force and velocity: P = A/t = F·s/t = F·v (average power when v is the average speed).",
+          "Instantaneous power: Pₜ = F·vₜ, where vₜ is the instantaneous velocity of the object.",
+          "Other units: 1 kW = 1 000 W; 1 hp ≈ 746 W. The kilowatt hour (kWh) is a unit of work (energy), not of power."
+        ],
+        viDu: {
+          de: "A ball of mass 1 kg falls freely from rest. Ignoring air resistance and taking g = 9.8 m/s², calculate the instantaneous power developed by gravity at the moment t = 2 s (the ball has not yet reached the ground).",
+          buoc: [
+            "Step 1 – Identify the known values: m = 1 kg, initial velocity v₀ = 0, t = 2 s, g = 9.8 m/s².",
+            "Step 2 – Write the formulas: vₜ = g·t; the force is gravity F = mg, so Pₜ = F·vₜ = mg·vₜ.",
+            "Step 3 – Substitute and conclude: vₜ = 9.8 × 2 = 19.6 m/s; Pₜ = 1 × 9.8 × 19.6 ≈ 192 W. At t = 2 s, gravity develops a power of about 192 W."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "The SI unit of power is the:", chon: ["joule", "newton", "watt", "newton metre"], dung: 2, dap: "C. The watt (W); 1 W = 1 J/s." },
+          { loai: "dien", de: "Fill in the blanks: Power is the ______ of doing work. Its SI unit is the ______, and 1 W = 1 ______ per second.", dap: "rate; watt; joule." },
+          { loai: "ghep", de: "Match each quantity or formula with its correct description.", cap: [["P = A/t", "definition of average power"], ["P = F·v", "power in terms of force and velocity"], ["Pₜ = F·vₜ", "instantaneous power"], ["1 watt", "power when 1 joule of work is done in 1 second"]], dap: "P = A/t – definition of average power; P = F·v – power in terms of force and velocity; Pₜ = F·vₜ – instantaneous power; 1 watt – 1 J of work done in 1 s." },
+          { loai: "dungSai", de: "Decide whether each statement is true or false.", y: [
+            { en: "1 kW = 1 000 W.", dung: true },
+            { en: "The kilowatt hour (kWh) is a unit of power.", dung: false },
+            { en: "1 horsepower is about 746 watts.", dung: true },
+            { en: "An engine that develops twice the power of another can do twice the work in the same time.", dung: true }
+          ], dap: "a True. b False: 1 kWh = 1 000 W × 3 600 s = 3.6 × 10⁶ J is a unit of work (energy). c True. d True: A = P·t, so at the same t, doubling P doubles A." },
+          { loai: "tinh", de: "An elevator motor lifts a total load (cabin and passengers) of weight 8 000 N through a height of 15 m in 12 s, moving at constant velocity. Calculate the average power developed by the motor.", dap: "At constant velocity the motor's force equals the weight: A = F·s = 8 000 × 15 = 120 000 J; P = A/t = 120 000/12 = 10 000 W = 10 kW. (Or v = 15/12 = 1.25 m/s, P = F·v = 8 000 × 1.25 = 10 000 W.)" },
+          { loai: "giaiThich", de: "Crane A lifts a load of mass m to a height h in a time t. Crane B lifts the SAME load to a height 2h in the SAME time t. Compare the work done and the power developed by the two cranes. Which crane develops the greater power, and why?", dap: "A_A = mgh and A_B = mg·2h = 2A_A. Both take the same time, so P_B = A_B/t = 2P_A. Crane B develops twice the power because it does twice the work in the same time." },
+          { loai: "tinh", de: "An object of mass 2 kg moves in a straight line under a constant force of 15 N, starting from rest. Its velocity is: t = 0 s, v = 0; t = 2 s, v = 15 m/s; t = 4 s, v = 30 m/s. Read the velocity at t = 4 s, then calculate the instantaneous power developed by the force at that moment.", dap: "At t = 4 s, v = 30 m/s (check: a = F/m = 15/2 = 7.5 m/s², v = 7.5 × 4 = 30 m/s). Pₜ = F·vₜ = 15 × 30 = 450 W." },
+          { loai: "tinh", de: "An object of mass 1 kg moves on a horizontal surface under a constant horizontal force F. The coefficient of friction between the surface and the object is μ = 0.5. Starting from rest, after 6 s the object reaches a velocity of 3 m/s. Taking g = 10 m/s², calculate the instantaneous power of the force F at t = 5 s.", dap: "a = (3 − 0)/6 = 0.5 m/s². Friction F_ms = μmg = 0.5 × 1 × 10 = 5 N. Newton's second law: F − F_ms = ma, so F = 1 × 0.5 + 5 = 5.5 N. At t = 5 s: v = a·t = 0.5 × 5 = 2.5 m/s. Pₜ = F·vₜ = 5.5 × 2.5 ≈ 13.8 W." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 17, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã chỉnh: câu 5 của tài liệu (đồ thị v – t, hình bị mất) viết lại bằng bảng số liệu khớp với F = 15 N, m = 2 kg (v = 30 m/s ở t = 4 s, P = 450 W); thêm câu điền khuyết và đúng/sai; mọi đáp số đã tính lại (192 W; 10 kW; 450 W; 13,75 W)."
+      },
+      docCongThuc: [
+        ["P = A/t", "P equals A over t", "Power equals the work done divided by the time taken."],
+        ["1 W = 1 J/s", "one watt equals one joule per second", "The SI unit of power."],
+        ["P = F·v", "P equals F v", "Power equals force times velocity."],
+        ["1 hp ≈ 746 W", "one horsepower is approximately equal to seven hundred and forty-six watts", "Horsepower is an older unit of power, still used for engines."],
+        ["1 kWh = 3.6 × 10⁶ J", "one kilowatt hour equals three point six times ten to the six joules", "The kilowatt hour is a unit of work (energy), not of power."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Phát biểu đúng định nghĩa công suất, viết P = A/t, nêu đơn vị W; phân biệt kW với kWh.", en: "States the definition of power, writes P = A/t and gives the unit W; tells kW from kWh." },
+          { vi: "Suy ra và vận dụng P = F·v, giải thích tác dụng của hộp số.", en: "Derives and uses P = F·v and explains what a gearbox does." },
+          { vi: "Đo, tính và so sánh được công suất khi lên cầu thang; tính điện năng tiêu thụ từ công suất định mức.", en: "Measures, calculates and compares power on the stairs; calculates energy use from a power rating." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: power, watt, average power, instantaneous power, horsepower.", en: "Uses the key words correctly: power, watt, average power, instantaneous power, horsepower." },
+          { vi: "Đọc đúng “P equals A over t”, “one watt equals one joule per second”; so sánh hai máy theo mẫu câu.", en: "Says “P equals A over t” and “one watt equals one joule per second” correctly; compares two machines using a sentence frame." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức tính công suất và đơn vị của công suất (đọc bằng tiếng Anh).", en: "Write the formula for power and its unit, and say them in English." },
+          { vi: "Một động cơ nâng vật 500 N lên cao 6 m trong 10 s. Tính công suất của động cơ.", en: "A motor lifts a 500 N load 6 m in 10 s. Calculate the power of the motor." },
+          { vi: "Viết một câu tiếng Anh dùng từ “power”.", en: "Write one English sentence with the word “power”." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI và tình huống “dùng máy để làm gì?”", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI và tình huống “dùng máy để làm gì?”", en: "Warm-up" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Nắm mục tiêu bài; nhận ra máy cơ đơn giản, động cơ không cho lợi về công nhưng giúp làm việc nhanh hơn; nảy sinh nhu cầu so sánh “tốc độ sinh công”.", en: "Know the objectives; see that machines do not save work but can do it faster; feel the need to compare how fast work is done." },
         noiDung: { vi: "Mục tiêu, năng lực số 1.3.NC1a, 3.1.NC1b, 5.2.NC1b và AI (NLa, NLc); câu hỏi khởi động về động cơ điện, ròng rọc; câu trắc nghiệm “làm thế nào biết ai thực hiện công nhanh hơn”.", en: "Objectives, digital skills and AI; the warm-up question about motors and pulleys; the quiz “how do we know who works faster?”." },
         sanPham: { vi: "Câu trả lời: máy giúp đổi hướng lực, giảm lực, tiết kiệm thời gian; muốn so sánh thì xét công thực hiện trong cùng 1 s.", en: "Answers: machines change the direction of a force, reduce the force and save time; compare the work done in the same 1 s." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu mục tiêu và năng lực số – AI (slide 1–3); nêu câu hỏi “vì sao vẫn dùng động cơ, ròng rọc dù không lợi về công?” và câu trắc nghiệm (slide 4).",
-          thucHien: "Học sinh suy nghĩ cá nhân 1 phút, trao đổi cặp; chọn đáp án trắc nghiệm.",
-          baoCao: "2 – 3 học sinh trả lời; lớp nhận xét, bổ sung.",
-          ketLuan: "GV chưa chốt định nghĩa, nêu vấn đề: cần một đại lượng cho biết thực hiện công nhanh hay chậm – vào bài (khoảng 8 phút)."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu mục tiêu và năng lực số – AI (slide 1–3); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4); nêu câu hỏi “vì sao vẫn dùng động cơ, ròng rọc dù không lợi về công?” và câu trắc nghiệm (slide 5).",
+            en: "T greets the class and introduces the objectives, digital skills and AI (slides 1–3); T hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4); T asks “Why do we still use motors and pulleys if they do not save work?” and gives the multiple-choice question (slide 5).",
+            noi: [["Good morning, class. Today we learn Lesson 24: power.", "Chào cả lớp. Hôm nay chúng ta học Bài 24: Công suất."], ["First, I will hand out a vocabulary list. Take two minutes to read the third column.", "Trước tiên, thầy/cô phát bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["A pulley does not save work. So why do we use it?", "Ròng rọc không cho lợi về công. Vậy tại sao ta vẫn dùng nó?"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; suy nghĩ cá nhân 1 phút, trao đổi cặp; chọn đáp án trắc nghiệm.",
+            en: "Ss read the vocabulary list and repeat the words after T; they think individually for 1 minute, then discuss in pairs and choose the answer to the multiple-choice question.",
+            noi: [["Listen and repeat: instantaneous power, horsepower, engine.", "Nghe và nhắc lại: instantaneous power, horsepower, engine."], ["Think for one minute, then discuss with your partner.", "Suy nghĩ một phút, rồi thảo luận với bạn bên cạnh."]] },
+          baoCao: { vi: "2 – 3 học sinh trả lời; lớp nhận xét, bổ sung.",
+            en: "2–3 Ss answer; the class comments and adds ideas.",
+            noi: [["Which answer did you choose? Why?", "Em chọn đáp án nào? Vì sao?"]] },
+          ketLuan: { vi: "GV chưa chốt định nghĩa, nêu vấn đề: cần một đại lượng cho biết thực hiện công nhanh hay chậm – vào bài (khoảng 11 phút).",
+            en: "T does not give the definition yet but raises the problem: we need a quantity that tells how fast work is done – into the lesson (about 11 minutes).",
+            noi: [["We need a quantity that tells us how fast work is done. Let's find out.", "Ta cần một đại lượng cho biết thực hiện công nhanh hay chậm. Cùng tìm hiểu nhé."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: khái niệm, công thức và đơn vị công suất", en: "The concept, formula and unit of power" }, slide: [5, 8], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: khái niệm, công thức và đơn vị công suất", en: "The concept, formula and unit of power" }, slide: [6, 9], tiet: 1,
         mucTieu: { vi: "Nêu được công suất là đại lượng đặc trưng cho tốc độ sinh công; viết được P = A/t; biết đơn vị W, kW, MW, HP; phân biệt kWh (đơn vị công) với kW (đơn vị công suất); vận dụng A = P·t.", en: "State that power is the rate of doing work; write P = A/t; know the units W, kW, MW, HP; tell kWh (energy) from kW (power); use A = P·t." },
         noiDung: { vi: "Phiếu học tập 1 (hai công nhân: 200 J/s và 115,5 J/s); định nghĩa, công thức, đơn vị; so sánh hai máy (500 W, 400 W); câu hỏi trái tim 3 W và ô tô tải 3·10⁵ W; mô phỏng PhET và video đo công suất leo cầu thang (slide thêm).", en: "Worksheet 1 (two workers: 200 J/s and 115.5 J/s); definition, formula, units; two machines (500 W, 400 W); the heart (3 W) and the truck (3 × 10⁵ W); the PhET simulation and the staircase power video (extra slide)." },
         sanPham: { vi: "Phiếu 1 điền đúng: công nhân 1 thực hiện công nhanh hơn; định nghĩa và công thức P = A/t; lời giải câu trái tim: 259 200 J/ngày; 6 622 560 000 J; 22 075,2 s ≈ 6,1 giờ.", en: "Worksheet 1: worker 1 works faster; the definition and P = A/t; the heart: 259 200 J a day; 6 622 560 000 J; 22 075.2 s ≈ 6.1 hours." },
         toChuc: {
-          chuyenGiao: "GV giao Phiếu học tập 1 theo nhóm 4 trong 4 phút (slide 5); hướng dẫn học sinh đọc SGK rút ra định nghĩa, công thức, đơn vị (slide 6); giao câu hỏi trái tim (slide 7); nếu có mạng, giao dự đoán rồi chạy mô phỏng, chiếu video (slide 8).",
-          thucHien: "Nhóm tính công và công trong 1 s; cá nhân dùng máy tính cầm tay giải câu trái tim; quan sát đèn sáng hơn khi tăng lưu lượng nước và cách đo m, h, t trong video.",
-          baoCao: "Đại diện nhóm trình bày phiếu; 1 học sinh lên bảng giải câu trái tim; học sinh nêu ba đại lượng cần đo để tính công suất khi leo cầu thang.",
-          ketLuan: "GV chốt: công suất là công thực hiện trong một đơn vị thời gian, P = A/t, đơn vị oát (1 W = 1 J/s), 1 HP ≈ 746 W; kWh là đơn vị công; công là “bao nhiêu”, công suất là “nhanh hay chậm”."
+          chuyenGiao: { vi: "GV giao Phiếu học tập 1 theo nhóm 4 trong 4 phút (slide 6); hướng dẫn học sinh đọc SGK rút ra định nghĩa, công thức, đơn vị (slide 7); giao câu hỏi trái tim (slide 8); nếu có mạng, giao dự đoán rồi chạy mô phỏng, chiếu video (slide 9).",
+            en: "T gives Worksheet 1 to groups of four for 4 minutes (slide 6); T guides Ss to read the textbook and work out the definition, formula and unit (slide 7); T gives the heart question (slide 8); with Internet, T asks Ss to predict, then runs the simulation and shows the video (slide 9).",
+            noi: [["Work in groups of four. Which worker does work faster?", "Làm việc nhóm bốn. Công nhân nào thực hiện công nhanh hơn?"], ["Read the textbook and find the definition and the unit of power.", "Đọc SGK và tìm định nghĩa, đơn vị của công suất."]] },
+          thucHien: { vi: "Nhóm tính công và công trong 1 s; cá nhân dùng máy tính cầm tay giải câu trái tim; quan sát đèn sáng hơn khi tăng lưu lượng nước và cách đo m, h, t trong video.",
+            en: "The groups calculate the work and the work done in 1 s; Ss solve the heart question individually with a calculator; they see the bulb get brighter when the water flow increases and how m, h and t are measured in the video.",
+            noi: [["Calculate the work done in one second for each worker.", "Tính công thực hiện trong một giây của mỗi công nhân."]] },
+          baoCao: { vi: "Đại diện nhóm trình bày phiếu; 1 học sinh lên bảng giải câu trái tim; học sinh nêu ba đại lượng cần đo để tính công suất khi leo cầu thang.",
+            en: "Group representatives present the worksheet; one S solves the heart question on the board; Ss name the three quantities needed to calculate the power when climbing stairs.",
+            noi: [["What three quantities do we need to measure?", "Ta cần đo ba đại lượng nào?"]] },
+          ketLuan: { vi: "GV chốt: công suất là công thực hiện trong một đơn vị thời gian, P = A/t, đơn vị oát (1 W = 1 J/s), 1 HP ≈ 746 W; kWh là đơn vị công; công là “bao nhiêu”, công suất là “nhanh hay chậm”.",
+            en: "T concludes: power is the work done per unit time, P = A/t, measured in watts (1 W = 1 J/s), 1 hp ≈ 746 W; the kWh is a unit of work (energy); work tells “how much”, power tells “how fast”.",
+            noi: [["Power is the rate of doing work. P equals A over t.", "Công suất là tốc độ thực hiện công. P bằng A chia t."], ["One watt equals one joule per second.", "Một oát bằng một jun trên giây."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: liên hệ giữa công suất với lực và tốc độ", en: "Power, force and speed" }, slide: [9, 11], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức II: liên hệ giữa công suất với lực và tốc độ", en: "Power, force and speed" }, slide: [10, 12], tiet: 1,
         mucTieu: { vi: "Từ P = A/t và A = F·s suy ra P = F·v; giải thích được tác dụng của hộp số, líp nhiều tầng; vận dụng tính công suất của động cơ thang máy.", en: "Derive P = F·v from P = A/t and A = F·s; explain gearboxes and bike gears; work out the power of a lift motor." },
         noiDung: { vi: "Công suất trung bình và tức thời P = F·v; xe chạy đều 20 m/s, 40 kW → F = 2 000 N; câu hỏi líp xe đạp, hộp số xe máy; câu hỏi 3: thang máy 20 000 N, 18 m, 10 s → 36 kW.", en: "Average and instantaneous power P = F·v; a car at 20 m/s and 40 kW → F = 2 000 N; bike gears and gearboxes; Question 3: a lift, 20 000 N, 18 m, 10 s → 36 kW." },
         sanPham: { vi: "Biến đổi P = F·s/t = F·v; lời giải: cùng công suất, lực lớn thì tốc độ nhỏ → lên dốc về số nhỏ; đáp án câu 3: 36 kW.", en: "The derivation P = F·s/t = F·v; same power, bigger force means lower speed → low gear uphill; Question 3: 36 kW." },
         toChuc: {
-          chuyenGiao: "GV yêu cầu học sinh tự biến đổi P = A/t với A = F·s (slide 9); nêu câu hỏi líp xe đạp, hộp số (slide 10); giao câu hỏi thang máy (slide 11).",
-          thucHien: "Học sinh làm cá nhân phần biến đổi; thảo luận cặp câu hỏi hộp số (quan sát xe đạp hoặc sơ đồ); giải câu 3 bằng hai cách.",
-          baoCao: "1 học sinh lên bảng biến đổi; 2 – 3 cặp giải thích hộp số; lớp chọn đáp án câu 3 và nêu cách giải.",
-          ketLuan: "GV chốt: P = F·v; với công suất gần như không đổi, muốn lực kéo lớn phải giảm tốc độ; giao làm sơ đồ tư duy số “Vì sao xe cần hộp số?” ở nhà."
+          chuyenGiao: { vi: "GV yêu cầu học sinh tự biến đổi P = A/t với A = F·s (slide 10); nêu câu hỏi líp xe đạp, hộp số (slide 11); giao câu hỏi thang máy (slide 12).",
+            en: "T asks Ss to derive a new formula from P = A/t and A = F·s (slide 10); T asks the questions about bike gears and gearboxes (slide 11); T gives the lift question (slide 12).",
+            noi: [["Start from P equals A over t, and A equals F s. What do you get?", "Bắt đầu từ P = A/t và A = F·s. Em được công thức gì?"], ["Why do cyclists change gear when they ride uphill?", "Vì sao người đi xe đạp chuyển líp khi lên dốc?"]] },
+          thucHien: { vi: "Học sinh làm cá nhân phần biến đổi; thảo luận cặp câu hỏi hộp số (quan sát xe đạp hoặc sơ đồ); giải câu 3 bằng hai cách.",
+            en: "Ss do the derivation individually; they discuss the gearbox question in pairs (looking at a bike or the diagram); they solve Question 3 in two ways.",
+            noi: [["Solve Question 3 in two ways: with P equals A over t and with P equals F v.", "Giải câu 3 bằng hai cách: dùng P = A/t và P = F·v."]] },
+          baoCao: { vi: "1 học sinh lên bảng biến đổi; 2 – 3 cặp giải thích hộp số; lớp chọn đáp án câu 3 và nêu cách giải.",
+            en: "One S shows the derivation on the board; 2–3 pairs explain the gearbox; the class chooses the answer to Question 3 and explains the method.",
+            noi: [["Can you explain using the formula P equals F v?", "Em giải thích bằng công thức P = F·v được không?"]] },
+          ketLuan: { vi: "GV chốt: P = F·v; với công suất gần như không đổi, muốn lực kéo lớn phải giảm tốc độ; giao làm sơ đồ tư duy số “Vì sao xe cần hộp số?” ở nhà.",
+            en: "T concludes: P = F·v; when the power is almost constant, a larger driving force needs a lower speed; the digital mind map “Why do vehicles need a gearbox?” is homework.",
+            noi: [["At the same power, a bigger force means a lower speed.", "Cùng công suất, lực lớn hơn thì tốc độ nhỏ hơn."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II (tiếp) và mở rộng: ô tô lên dốc, hiệu suất", en: "A car going uphill; efficiency" }, slide: [12, 13], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II (tiếp) và mở rộng: ô tô lên dốc, hiệu suất", en: "A car going uphill; efficiency" }, slide: [13, 14], tiet: 2,
         mucTieu: { vi: "Vận dụng P = F·v và điều kiện chuyển động đều cho bài ô tô lên dốc; biết công suất có ích, công suất toàn phần, hiệu suất H = P_ci/P_tp.", en: "Use P = F·v and uniform motion for a car going uphill; know useful power, input power and efficiency H = P_ci/P_tp." },
         noiDung: { vi: "Câu hỏi 4: ô tô 1 tấn, 5 kW, 54 km/h, dốc 2,3° → F₂ ≈ 734,4 N, P₂ ≈ 11 kW; hiệu suất: tời điện 1,5 kW kéo 120 kg đi lên đều 1 m/s → H = 80%.", en: "Question 4: a 1-tonne car, 5 kW, 54 km/h, a 2.3° slope → F₂ ≈ 734.4 N, P₂ ≈ 11 kW; efficiency: a 1.5 kW winch lifts 120 kg at 1 m/s → H = 80%." },
         sanPham: { vi: "Lời giải câu 4 theo các bước (đổi đơn vị, tìm μ, tìm F₂, tìm P₂); công thức hiệu suất và đáp số 80%.", en: "Step-by-step answer to Question 4; the efficiency formula and 80%." },
         toChuc: {
-          chuyenGiao: "GV kiểm tra bài cũ bằng câu hỏi nhanh về P = A/t và P = F·v; giao câu hỏi 4 theo nhóm 4 trong 5 phút (slide 12); giới thiệu hiệu suất và ví dụ tời điện (slide 13).",
-          thucHien: "Nhóm phân tích lực trên đường ngang và trên dốc, tính bằng máy tính cầm tay; cá nhân giải ví dụ hiệu suất.",
-          baoCao: "Đại diện 1 nhóm trình bày câu 4, nhóm khác so sánh kết quả; học sinh trả lời câu trắc nghiệm ròng rọc có ma sát.",
-          ketLuan: "GV chốt: lên dốc cần lực kéo lớn hơn nên cần công suất lớn hơn để giữ tốc độ; H < 100% vì có hao phí (học kĩ ở Bài 26)."
+          chuyenGiao: { vi: "GV kiểm tra bài cũ bằng câu hỏi nhanh về P = A/t và P = F·v; giao câu hỏi 4 theo nhóm 4 trong 5 phút (slide 13); giới thiệu hiệu suất và ví dụ tời điện (slide 14).",
+            en: "T checks the previous period with quick questions on P = A/t and P = F·v; T gives Question 4 to groups of four for 5 minutes (slide 13); T introduces efficiency and the electric winch example (slide 14).",
+            noi: [["What is the formula for power? Can you read it aloud?", "Công thức tính công suất là gì? Em đọc to được không?"], ["Work in groups of four. You have five minutes for Question 4.", "Làm việc nhóm bốn. Các em có năm phút cho câu 4."]] },
+          thucHien: { vi: "Nhóm phân tích lực trên đường ngang và trên dốc, tính bằng máy tính cầm tay; cá nhân giải ví dụ hiệu suất.",
+            en: "The groups analyse the forces on the level road and on the slope and calculate with a calculator; Ss solve the efficiency example individually.",
+            noi: [["Draw the forces on the car first.", "Vẽ các lực tác dụng lên ô tô trước."]] },
+          baoCao: { vi: "Đại diện 1 nhóm trình bày câu 4, nhóm khác so sánh kết quả; học sinh trả lời câu trắc nghiệm ròng rọc có ma sát.",
+            en: "One group presents Question 4 and the other groups compare their results; Ss answer the multiple-choice question about a pulley with friction.",
+            noi: [["Do you agree with their answer? Compare your results.", "Các em có đồng ý không? So sánh kết quả."]] },
+          ketLuan: { vi: "GV chốt: lên dốc cần lực kéo lớn hơn nên cần công suất lớn hơn để giữ tốc độ; H < 100% vì có hao phí (học kĩ ở Bài 26).",
+            en: "T concludes: going uphill needs a larger driving force, so more power is needed to keep the same speed; H < 100% because some energy is wasted (studied in detail in Lesson 26).",
+            noi: [["Going uphill, the engine must develop more power to keep the same speed.", "Khi lên dốc, động cơ phải sinh công suất lớn hơn để giữ tốc độ."]] }
         } },
-      { ten: { vi: "Luyện tập: bài tập công suất và hoạt động “Ai có công suất lớn nhất?”", en: "Practice" }, slide: [14, 15], tiet: 2,
+      { ten: { vi: "Luyện tập: bài tập công suất và hoạt động “Ai có công suất lớn nhất?”", en: "Practice" }, slide: [15, 16], tiet: 2,
         mucTieu: { vi: "Củng cố công thức P = A/t, A = mgh; đo và tính được công suất của bản thân; dùng bảng tính xử lí số liệu.", en: "Practise P = A/t and A = mgh; measure and work out your own power; use a spreadsheet for the data." },
         noiDung: { vi: "Bài 1 (rơ moóc: 4,9 W), bài 2 (kWh không phải đơn vị công suất), bài 3 (cần cẩu: 3 000 W); đo m, h, t khi lên cầu thang, tính A, P trong bảng tính, vẽ biểu đồ cột [1.3.NC1a].", en: "Exercise 1 (4.9 W), Exercise 2 (kWh is not a unit of power), Exercise 3 (3 000 W); measure m, h, t on the stairs, work out A and P in a spreadsheet, draw a bar chart." },
         sanPham: { vi: "Đáp án bài 1 – 3; bảng số liệu và biểu đồ công suất của các bạn trong nhóm (bảng mẫu: 337,5 W; 275 W; 200 W).", en: "Answers to Exercises 1–3; each group's data table and power chart (sample: 337.5 W, 275 W, 200 W)." },
         toChuc: {
-          chuyenGiao: "GV giao 3 bài trắc nghiệm làm cá nhân (slide 14); giao nhiệm vụ đo công suất khi lên cầu thang theo nhóm, nhắc an toàn (slide 15).",
-          thucHien: "Học sinh làm bài cá nhân; nhóm đo khối lượng, độ cao, thời gian, nhập bảng tính với công thức =B2*10*C2 và =E2/D2.",
-          baoCao: "Học sinh giơ thẻ đáp án; các nhóm chiếu bảng tính, nêu ai có công suất lớn nhất và vì sao.",
-          ketLuan: "GV chốt: công suất phụ thuộc cả công (m, h) và thời gian; bạn nặng hơn chưa chắc có công suất lớn hơn. Nếu thiếu thời gian, giao phần đo về nhà."
+          chuyenGiao: { vi: "GV giao 3 bài trắc nghiệm làm cá nhân (slide 15); giao nhiệm vụ đo công suất khi lên cầu thang theo nhóm, nhắc an toàn (slide 16).",
+            en: "T gives 3 multiple-choice exercises to do individually (slide 15); T gives the group task of measuring their power on the stairs and reminds Ss about safety (slide 16).",
+            noi: [["Do these three exercises on your own.", "Tự làm ba bài này."], ["Walk up the stairs safely. Do not run.", "Lên cầu thang an toàn. Không chạy."]] },
+          thucHien: { vi: "Học sinh làm bài cá nhân; nhóm đo khối lượng, độ cao, thời gian, nhập bảng tính với công thức =B2*10*C2 và =E2/D2.",
+            en: "Ss do the exercises individually; the groups measure mass, height and time and enter them in a spreadsheet with the formulas =B2*10*C2 and =E2/D2.",
+            noi: [["Measure the height of the stairs and the time.", "Đo độ cao cầu thang và thời gian."]] },
+          baoCao: { vi: "Học sinh giơ thẻ đáp án; các nhóm chiếu bảng tính, nêu ai có công suất lớn nhất và vì sao.",
+            en: "Ss show their answer cards; the groups show their spreadsheets and say who is the most powerful and why.",
+            noi: [["Who is the most powerful in your group? Why?", "Ai có công suất lớn nhất nhóm em? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt: công suất phụ thuộc cả công (m, h) và thời gian; bạn nặng hơn chưa chắc có công suất lớn hơn. Nếu thiếu thời gian, giao phần đo về nhà.",
+            en: "T concludes: power depends on both the work (m, h) and the time; a heavier student does not always have more power. If time is short, the measurement is done at home.",
+            noi: [["Power depends on the work done and on the time taken.", "Công suất phụ thuộc vào công thực hiện và thời gian."]] }
         } },
-      { ten: { vi: "Vận dụng: năng lực số – chọn thiết bị tiết kiệm điện; AI tối ưu công suất", en: "Digital skills and AI" }, slide: [16, 17], tiet: 2,
+      { ten: { vi: "Vận dụng: năng lực số – chọn thiết bị tiết kiệm điện; AI tối ưu công suất", en: "Digital skills and AI" }, slide: [17, 18], tiet: 2,
         mucTieu: { vi: "Tính điện năng tiêu thụ từ công suất định mức; chọn thiết bị cùng chức năng có công suất nhỏ, hiệu suất cao [1.3.NC1a, 5.2.NC1b]; hiểu cách AI điều chỉnh công suất và kiểm chứng câu trả lời của AI [NLa, NLc].", en: "Work out energy use from the power rating; choose devices with lower power and higher efficiency; understand how AI adjusts power and check an AI answer." },
         noiDung: { vi: "Bảng điện năng: đèn sợi đốt 60 W (9 kWh/tháng) và đèn LED 9 W (1,35 kWh/tháng); sơ đồ tư duy số về hộp số [3.1.NC1b]; AI trong điều hoà biến tần, lưới điện thông minh; câu trả lời mẫu sai “8 kW” → đúng 8 kWh = 2,88·10⁷ J.", en: "Energy table: a 60 W bulb (9 kWh a month) and a 9 W LED (1.35 kWh a month); a digital mind map about gearboxes; AI in inverter air conditioners and smart grids; the wrong sample answer “8 kW” → 8 kWh = 2.88 × 10⁷ J." },
         sanPham: { vi: "Bảng tính điện năng các thiết bị trong nhà (làm tiếp ở nhà); câu trả lời của AI đã được sửa đơn vị và giải thích.", en: "A spreadsheet of home devices (finished at home); the AI answer corrected and explained." },
         toChuc: {
-          chuyenGiao: "GV hướng dẫn lập bảng tính điện năng, cách đọc nhãn năng lượng (slide 16); giới thiệu AI điều chỉnh công suất và đưa câu trả lời mẫu của AI để học sinh kiểm chứng (slide 17).",
-          thucHien: "Nhóm tính kWh/tháng cho hai loại đèn, bổ sung thiết bị trong nhà; cá nhân tìm lỗi trong câu trả lời của AI.",
-          baoCao: "1 – 2 nhóm trình bày bảng tính; học sinh chỉ ra lỗi nhầm kW với kWh.",
-          ketLuan: "GV chốt: điện năng = công suất × thời gian; chọn thiết bị hiệu suất cao để tiết kiệm; luôn kiểm tra đơn vị và cách tính trong câu trả lời của AI."
+          chuyenGiao: { vi: "GV hướng dẫn lập bảng tính điện năng, cách đọc nhãn năng lượng (slide 17); giới thiệu AI điều chỉnh công suất và đưa câu trả lời mẫu của AI để học sinh kiểm chứng (slide 18).",
+            en: "T shows how to make an energy-use spreadsheet and how to read an energy label (slide 17); T introduces how AI adjusts power and gives a sample AI answer for Ss to check (slide 18).",
+            noi: [["Look at the power rating on the label. How many kilowatt hours does the bulb use in a month?", "Nhìn công suất định mức trên nhãn. Bóng đèn tiêu thụ bao nhiêu kWh trong một tháng?"], ["Here is an answer from an AI chatbot. Is the unit correct?", "Đây là câu trả lời của một trợ lí AI. Đơn vị có đúng không?"]] },
+          thucHien: { vi: "Nhóm tính kWh/tháng cho hai loại đèn, bổ sung thiết bị trong nhà; cá nhân tìm lỗi trong câu trả lời của AI.",
+            en: "The groups calculate the kWh per month for the two bulbs and add devices from their homes; Ss find the error in the AI answer individually." },
+          baoCao: { vi: "1 – 2 nhóm trình bày bảng tính; học sinh chỉ ra lỗi nhầm kW với kWh.",
+            en: "1–2 groups present their spreadsheets; Ss point out the confusion between kW and kWh.",
+            noi: [["What is the difference between a kilowatt and a kilowatt hour?", "Kilôoát và kilôoát giờ khác nhau thế nào?"]] },
+          ketLuan: { vi: "GV chốt: điện năng = công suất × thời gian; chọn thiết bị hiệu suất cao để tiết kiệm; luôn kiểm tra đơn vị và cách tính trong câu trả lời của AI.",
+            en: "T concludes: energy used = power × time; choose efficient devices to save energy; always check the units and the method in an AI answer.",
+            noi: [["Energy equals power times time. Always check the units.", "Năng lượng bằng công suất nhân thời gian. Luôn kiểm tra đơn vị."]] }
         } },
-      { ten: { vi: "Củng cố: trò chơi hộp quà, ghép thuật ngữ Anh – Việt, đúng hay sai", en: "Games and review" }, slide: [18, 20], tiet: 2,
+      { ten: { vi: "Củng cố: trò chơi hộp quà, ghép thuật ngữ Anh – Việt, đúng hay sai", en: "Games and review" }, slide: [19, 21], tiet: 2,
         mucTieu: { vi: "Ôn tập kiến thức và thuật ngữ tiếng Anh của bài qua trò chơi.", en: "Review the lesson and its English terms through games." },
         noiDung: { vi: "Hộp quà bí mật (đơn vị W, P = A/t, P = F·v, hộp số); ghép thẻ power, watt, horsepower, gearbox, driving force, useful power, efficiency, power rating; câu đúng/sai (slide thêm).", en: "Mystery boxes; matching cards (power, watt, horsepower, gearbox, driving force, useful power, efficiency, power rating); true or false (extra slide)." },
         sanPham: { vi: "Điểm của các đội; các cặp thẻ ghép đúng; đáp án đúng/sai có giải thích.", en: "Team scores; correct matching pairs; true/false answers with reasons." },
         toChuc: {
-          chuyenGiao: "GV chia lớp thành 4 đội, phổ biến luật hộp quà (slide 18); mời học sinh ghép thẻ (slide 19); nếu còn thời gian, chiếu câu đúng/sai (slide 20).",
-          thucHien: "Các đội chọn hộp, thảo luận 20 giây rồi trả lời; học sinh lên bảng ghép thẻ, đọc to thuật ngữ tiếng Anh.",
-          baoCao: "Đội trả lời, lớp nhận xét; GV ghi điểm.",
-          ketLuan: "GV sửa lỗi phát âm, nhấn mạnh các chỗ hay nhầm (kWh là đơn vị công; lên dốc về số nhỏ)."
+          chuyenGiao: { vi: "GV chia lớp thành 4 đội, phổ biến luật hộp quà (slide 19); mời học sinh ghép thẻ (slide 20) – kiểm tra nhanh các từ khoá power, watt, horsepower của bảng từ vựng; nếu còn thời gian, chiếu câu đúng/sai (slide 21).",
+            en: "T divides the class into 4 teams and explains the mystery-box rules (slide 19); T invites Ss to match the cards (slide 20) – a quick check of the key words power, watt and horsepower from the vocabulary list; if there is time, T shows the true-or-false statements (slide 21).",
+            noi: [["Now, the mystery boxes! Each team chooses a box.", "Bây giờ là hộp quà bí mật! Mỗi đội chọn một hộp."], ["Come to the board and match the cards.", "Lên bảng ghép thẻ."]] },
+          thucHien: { vi: "Các đội chọn hộp, thảo luận 20 giây rồi trả lời; học sinh lên bảng ghép thẻ, đọc to thuật ngữ tiếng Anh.",
+            en: "The teams choose boxes, discuss for 20 seconds and answer; Ss come to the board to match the cards and read the English terms aloud.",
+            noi: [["You have twenty seconds. Read the word aloud before you match it.", "Các em có hai mươi giây. Đọc to từ trước khi ghép."]] },
+          baoCao: { vi: "Đội trả lời, lớp nhận xét; GV ghi điểm.",
+            en: "A team answers and the class comments; T records the scores.",
+            noi: [["Is that right? Team B, can you add anything?", "Đúng chưa? Đội B có bổ sung gì không?"]] },
+          ketLuan: { vi: "GV sửa lỗi phát âm, nhấn mạnh các chỗ hay nhầm (kWh là đơn vị công; lên dốc về số nhỏ).",
+            en: "T corrects pronunciation and stresses common mistakes (the kWh is a unit of work; use a low gear uphill).",
+            noi: [["Remember: the kilowatt hour is a unit of energy, not power.", "Nhớ: kilôoát giờ là đơn vị năng lượng, không phải công suất."]] }
         } },
-      { ten: { vi: "Tổng kết và giao nhiệm vụ về nhà", en: "Summary and homework" }, slide: [21, 22], tiet: 2,
+      { ten: { vi: "Tổng kết và giao nhiệm vụ về nhà", en: "Summary and homework" }, slide: [22, 23], tiet: 2,
         mucTieu: { vi: "Hệ thống hoá kiến thức; nhận nhiệm vụ học tập ở nhà.", en: "Summarise the lesson; get the homework." },
         noiDung: { vi: "P = A/t, đơn vị W; P = F·v; H = P_ci/P_tp; nhiệm vụ: bảng tính điện năng, sơ đồ tư duy số, đo công suất leo cầu thang ở nhà, bài máy bơm (500 W), đọc trước Bài 25.", en: "P = A/t, the watt; P = F·v; H = P_ci/P_tp; homework: the energy spreadsheet, the mind map, measuring your power at home, the pump problem (500 W), reading Lesson 25." },
         sanPham: { vi: "Vở ghi phần tổng kết; sản phẩm nộp ở buổi sau (bảng tính, sơ đồ tư duy, bảng số liệu, lời giải bài máy bơm).", en: "Summary notes; products to hand in next lesson." },
         toChuc: {
-          chuyenGiao: "GV mời học sinh tóm tắt bài bằng 3 ý, chiếu phần tổng kết và nhiệm vụ về nhà (slide 21).",
-          thucHien: "Học sinh nêu ý chính, chép nhiệm vụ.",
-          baoCao: "1 – 2 học sinh đọc to tổng kết bằng tiếng Anh.",
-          ketLuan: "GV nhận xét tiết học, nhắc hạn nộp sản phẩm, chào lớp (slide 22)."
+          chuyenGiao: { vi: "GV mời học sinh tóm tắt bài bằng 3 ý, chiếu phần tổng kết và nhiệm vụ về nhà (slide 22).",
+            en: "T asks Ss to sum up the lesson in 3 points and shows the summary and the homework (slide 22).",
+            noi: [["What are the three key ideas of today's lesson?", "Ba ý chính của bài hôm nay là gì?"]] },
+          thucHien: { vi: "Học sinh nêu ý chính, chép nhiệm vụ.",
+            en: "Ss state the key ideas and write down the homework." },
+          baoCao: { vi: "1 – 2 học sinh đọc to tổng kết bằng tiếng Anh.",
+            en: "1–2 Ss read the summary aloud in English.",
+            noi: [["Can you read the summary aloud in English?", "Em đọc to phần tổng kết bằng tiếng Anh được không?"]] },
+          ketLuan: { vi: "GV nhận xét tiết học, nhắc hạn nộp sản phẩm, chào lớp (slide 23).",
+            en: "T comments on the lesson, reminds Ss of the deadline for their products and says goodbye (slide 23).",
+            noi: [["Please hand in your spreadsheet next lesson. See you next time.", "Buổi sau nộp bảng tính nhé. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -147,7 +299,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["power", "/ˈpaʊə(r)/", "công suất"], ["watt", "/wɒt/", "oát (W)"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 23). Tiết 1: khởi động, I. Khái niệm công suất (phiếu hai công nhân), công thức P = A/t, đơn vị, câu hỏi trái tim, II. Liên hệ P = F·v, hộp số và líp xe đạp, bài thang máy, góc thí nghiệm (slide 1–11). Tiết 2: bài ô tô lên dốc, hiệu suất, luyện tập, hoạt động “Ai có công suất lớn nhất”, năng lực số chọn thiết bị tiết kiệm điện, AI, hộp quà, củng cố (slide 12–21). PowerPoint của thầy không đọc được (tệp rỗng khi đọc) – tiến trình theo kế hoạch bài dạy “Bài 24. Công suất.docx” của thầy và SGK."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 23). Tiết 1: khởi động, I. Khái niệm công suất (phiếu hai công nhân), công thức P = A/t, đơn vị, câu hỏi trái tim, II. Liên hệ P = F·v, hộp số và líp xe đạp, bài thang máy, góc thí nghiệm (slide 1–12). Tiết 2: bài ô tô lên dốc, hiệu suất, luyện tập, hoạt động “Ai có công suất lớn nhất”, năng lực số chọn thiết bị tiết kiệm điện, AI, hộp quà, củng cố (slide 13–22). PowerPoint của thầy không đọc được (tệp rỗng khi đọc) – tiến trình theo kế hoạch bài dạy “Bài 24. Công suất.docx” của thầy và SGK."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -176,7 +328,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số và AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
       tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
       khoi: [
@@ -198,7 +350,45 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Have you seen the label on an air conditioner? What numbers are on it?", "Em đã thấy nhãn trên máy điều hoà chưa? Trên đó có những số nào?", "Power in W or kW, voltage, energy label (công suất, điện áp, nhãn năng lượng)."]],
       tu: [["power rating", "/ˈpaʊə ˈreɪtɪŋ/", "công suất định mức"], ["appliance", "/əˈplaɪəns/", "đồ điện gia dụng"], ["smart grid", "/smɑːt ɡrɪd/", "lưới điện thông minh"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLa). Thực hiện ở slide 10 (sơ đồ tư duy hộp số), slide 15–16 (bảng tính, chọn thiết bị) và slide 17 (AI)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLa). Thực hiện ở slide 11 (sơ đồ tư duy hộp số), slide 16–17 (bảng tính, chọn thiết bị) và slide 18 (AI)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["power", "công suất", "Power is the quantity that characterises the rate of doing work: P = A/t."],
+            ["watt (W)", "oát (đơn vị công suất)", "One watt of power is expended when one joule of work is done in one second."],
+            ["kilowatt (kW)", "ki-lô-oát", "A crane rated at 10 kilowatts can do 10 000 joules of work every second."],
+            ["average power", "công suất trung bình", "Average power is calculated as the work done divided by the time taken: P = A/t = F·s/t = F·v."],
+            ["instantaneous power", "công suất tức thời", "The instantaneous power of a constant force equals the product of the force and the instantaneous velocity: Pₜ = F·vₜ."],
+            ["instantaneous velocity", "vận tốc tức thời", "In the formula for instantaneous power, vₜ stands for the instantaneous velocity of the object at time t."],
+            ["rate", "tốc độ (thực hiện công)", "Power describes the rate at which a force does work, not simply the total amount of work done."],
+            ["to develop / to deliver (power)", "sinh ra / phát ra (công suất)", "An engine that develops twice the power of another can do twice the work in the same time."],
+            ["engine", "động cơ", "A more powerful engine can bring a car up to a given speed in less time than a less powerful engine."],
+            ["horsepower (hp)", "mã lực", "Engines are sometimes rated in horsepower instead of kilowatts; 1 horsepower is about 746 watts."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Công suất bằng công thực hiện chia cho thời gian.”", en: "Useful language: “Power equals the work done divided by the time taken.”" },
+          { vi: "Mẫu câu: “Công suất của động cơ là … oát.”", en: "Useful language: “The power of the motor is … watts.”" },
+          { vi: "Mẫu câu: “Máy A có công suất lớn hơn máy B vì nó thực hiện cùng một công trong thời gian ngắn hơn.”", en: "Useful language: “Machine A is more powerful than machine B because it does the same work in a shorter time.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: power, instantaneous power, horsepower, engine.", "Nghe và nhắc lại: power, instantaneous power, horsepower, engine."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “mã lực”?", "Từ nào có nghĩa là “mã lực”?", "Horsepower (hp)."], ["How many joules of work does a 10 kW crane do every second?", "Cần cẩu 10 kW thực hiện bao nhiêu jun công mỗi giây?", "10 000 joules (10 000 J)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["power", "/ˈpaʊə(r)/", "công suất"], ["instantaneous", "/ˌɪnstənˈteɪniəs/", "tức thời"], ["horsepower", "/ˈhɔːspaʊə(r)/", "mã lực"], ["engine", "/ˈendʒɪn/", "động cơ"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (instantaneous, horsepower, engine); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3 từ khoá (power, watt, horsepower) bằng trò chơi ghép thẻ (slide 20) và từ “power” trong phiếu ra lớp. Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 17 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất. Kí hiệu Pₜ, vₜ trong bảng từ là công suất, vận tốc tức thời (theo tài liệu); trong bài vẫn viết P = F·v."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -234,7 +424,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh trong một phút."]],
       tu: [["crane", "/kreɪn/", "cần cẩu"], ["save time", "/seɪv taɪm/", "tiết kiệm thời gian"], ["rate", "/reɪt/", "tốc độ, mức"]],
-      meo: "Theo kế hoạch bài dạy của thầy (hoạt động khởi động: “tại sao dùng máy đơn giản mặc dù không được lợi gì về công?” và câu hỏi mở đầu SGK). Kế hoạch bài dạy dùng video do AI tạo để khởi động – trang này không dùng video; thầy/cô có thể chiếu video riêng nếu muốn."
+      meo: "Theo kế hoạch bài dạy của thầy (hoạt động khởi động: “tại sao dùng máy đơn giản mặc dù không được lợi gì về công?” và câu hỏi mở đầu SGK). Kế hoạch bài dạy dùng video do AI tạo để khởi động – trang này không dùng video; thầy/cô có thể chiếu video riêng nếu muốn. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide 4 Từ vựng (4 phút) trong tiết 1; slide 3 giảm 2 → 1 phút; tiết 1 từ 40 lên 43 phút (không quá 45 phút), tiết 2 giữ 44 phút."
     },
 
     /* ===== 5. Phiếu học tập: hai công nhân ===== */
@@ -352,7 +542,7 @@ window.BAI_GIANG = {
               ds: [
                 { vi: "Màn Systems: chọn vòi nước → máy phát điện → bóng đèn sợi đốt; bật Energy Symbols để thấy các “gói” năng lượng.", en: "Systems screen: choose the faucet → generator → incandescent light bulb; tick Energy Symbols to see the energy chunks." },
                 { vi: "Tăng lưu lượng nước: mỗi giây có nhiều gói năng lượng hơn đi qua, đèn sáng hơn → công suất lớn hơn (P = A/t).", en: "Increase the water flow: more energy chunks pass each second and the bulb glows brighter → more power (P = A/t)." },
-                { vi: "Đổi sang bóng đèn huỳnh quang: phần lớn năng lượng thành ánh sáng, ít thành nhiệt hơn → hiệu suất cao hơn (slide 13).", en: "Swap to the fluorescent bulb: more of the energy becomes light and less becomes heat → higher efficiency (slide 13)." }
+                { vi: "Đổi sang bóng đèn huỳnh quang: phần lớn năng lượng thành ánh sáng, ít thành nhiệt hơn → hiệu suất cao hơn (slide 14).", en: "Swap to the fluorescent bulb: more of the energy becomes light and less becomes heat → higher efficiency (slide 14)." }
               ],
               ghi: { vi: "Có thể thay vòi nước bằng người đạp xe: đạp nhanh hơn thì công suất lớn hơn.", en: "You can use the cyclist instead of the faucet: pedalling faster gives more power." }
             } }
@@ -366,7 +556,7 @@ window.BAI_GIANG = {
               ds: [
                 { vi: "Đo khối lượng m (cân), độ cao h của cầu thang (số bậc × chiều cao một bậc) và thời gian t (đồng hồ bấm giây).", en: "Measure the mass m (scales), the height h of the stairs (number of steps × height of one step) and the time t (stopwatch)." },
                 { vi: "Tính A = mgh và P = A/t = mgh/t; so sánh đi bộ và chạy lên cùng cầu thang.", en: "Work out A = mgh and P = A/t = mgh/t; compare walking and running up the same stairs." },
-                { vi: "Dùng cách đo này cho hoạt động “Ai có công suất lớn nhất?” (slide 15).", en: "Use this method in the activity “Who is the most powerful?” (slide 15)." }
+                { vi: "Dùng cách đo này cho hoạt động “Ai có công suất lớn nhất?” (slide 16).", en: "Use this method in the activity “Who is the most powerful?” (slide 16)." }
               ],
               ghi: { vi: "Đi cầu thang an toàn, không xô đẩy; không bắt buộc phải chạy.", en: "Use the stairs safely, with no pushing; running is not required." }
             } }
@@ -389,7 +579,7 @@ window.BAI_GIANG = {
         ["Write down the three quantities you must measure.", "Ghi ba đại lượng cần đo."]
       ],
       tu: [["energy transfer", "/ˈenədʒi ˈtrænsfɜː(r)/", "sự chuyển hoá năng lượng"], ["generator", "/ˈdʒenəreɪtə(r)/", "máy phát điện"], ["light bulb", "/ˈlaɪt bʌlb/", "bóng đèn"], ["stopwatch", "/ˈstɒpwɒtʃ/", "đồng hồ bấm giây"]],
-      meo: "Slide thêm, nối khái niệm công suất (công/năng lượng trong một đơn vị thời gian) với thí nghiệm. Mô phỏng: quan sát định tính, chưa đo số; tên nút theo giao diện PhET hiện tại, thầy/cô mở thử trước. Video chỉ kiểm tra được tiêu đề (oEmbed): thầy/cô xem trước. Video tiếng Anh: có thể tắt tiếng và tự thuyết minh. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Không có mạng: bỏ qua, dùng luôn hoạt động đo leo cầu thang ở slide 15.",
+      meo: "Slide thêm, nối khái niệm công suất (công/năng lượng trong một đơn vị thời gian) với thí nghiệm. Mô phỏng: quan sát định tính, chưa đo số; tên nút theo giao diện PhET hiện tại, thầy/cô mở thử trước. Video chỉ kiểm tra được tiêu đề (oEmbed): thầy/cô xem trước. Video tiếng Anh: có thể tắt tiếng và tự thuyết minh. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Không có mạng: bỏ qua, dùng luôn hoạt động đo leo cầu thang ở slide 16.",
       them: true
     },
 
@@ -624,7 +814,7 @@ window.BAI_GIANG = {
         } },
         { ds: [
           { vi: "Dùng trang so sánh sản phẩm hoặc nhãn năng lượng để chọn thiết bị cùng chức năng nhưng công suất nhỏ hơn, hiệu suất cao hơn. **[5.2.NC1b]**", en: "Use product comparison websites or energy labels to choose devices that do the same job with less power and higher efficiency. **[5.2.NC1b]**" },
-          { vi: "Làm sơ đồ tư duy số “Vì sao xe cần hộp số?” (slide 10). **[3.1.NC1b]**", en: "Make a digital mind map “Why do vehicles need a gearbox?” (slide 10). **[3.1.NC1b]**" }
+          { vi: "Làm sơ đồ tư duy số “Vì sao xe cần hộp số?” (slide 11). **[3.1.NC1b]**", en: "Make a digital mind map “Why do vehicles need a gearbox?” (slide 11). **[3.1.NC1b]**" }
         ] }
       ],
       giang: [
@@ -751,7 +941,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the difference between work and power?", "Công và công suất khác nhau thế nào?", "Work is energy transferred (J); power is how fast it is transferred (W)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"], ["Read it aloud, please.", "Em đọc to nhé."]],
       tu: [["match", "/mætʃ/", "ghép"], ["card", "/kɑːd/", "thẻ"]],
-      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Theo tài liệu tập huấn: 3 cặp thẻ power, watt, horsepower là từ khoá của bảng từ vựng (slide 4) – dùng làm phần kiểm tra nhanh từ vựng cuối bài."
     },
 
     /* ---- Thêm: đúng hay sai ---- */
@@ -800,8 +990,8 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Bảng tính công suất – điện năng các thiết bị trong nhà; sơ đồ tư duy số về hộp số (slide 10, 16).", en: "A spreadsheet of the power and energy use of your home devices; a digital mind map about gearboxes (slides 10, 16)." },
-          { vi: "Đo công suất của em khi lên cầu thang ở nhà (slide 15), nộp bảng số liệu.", en: "Measure your power on the stairs at home (slide 15) and hand in your data." },
+          { vi: "Bảng tính công suất – điện năng các thiết bị trong nhà; sơ đồ tư duy số về hộp số (slide 11, 17).", en: "A spreadsheet of the power and energy use of your home devices; a digital mind map about gearboxes (slides 11, 17)." },
+          { vi: "Đo công suất của em khi lên cầu thang ở nhà (slide 16), nộp bảng số liệu.", en: "Measure your power on the stairs at home (slide 16) and hand in your data." },
           { vi: "Máy bơm đưa 1 500 kg nước lên bể cao 10 m trong 5 phút (g = 10 m/s²). Tính công suất có ích. (Đáp số: 500 W)", en: "A pump lifts 1 500 kg of water to a tank 10 m high in 5 minutes (g = 10 m/s²). Find the useful power. (Answer: 500 W)" },
           { vi: "Đọc trước Bài 25. Động năng, thế năng.", en: "Read Lesson 25. Kinetic energy and potential energy." }
         ] }

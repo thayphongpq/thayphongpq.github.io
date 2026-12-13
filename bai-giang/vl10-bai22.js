@@ -25,10 +25,11 @@
    (Bảng 22.1, 22.2 là bảng trống cho học sinh, lời giải vietjack.com chỉ có bảng mẫu) nên giữ số liệu minh hoạ. Hình: sửa dong-quy-bo-tri.svg
    (kí tự ≡ không hiển thị; hợp lực F₁ + F₂ không cùng phương dây cao su → vẽ lại F₂ cho hợp lực thẳng đứng, thêm hình bình hành nét đứt,
    F_tn cùng độ dài hợp lực, viết chỉ số dưới), song-song-bo-tri.svg (nhãn F₁, F₂ đè mũi tên), do-tu-dong.svg (F_lt, F_tn có chỉ số dưới);
-   hai hình dùng chung chuyển sang bản sao song ngữ (nhãn tiếng Anh, dấu chấm thập phân). Thêm slide 8 thí nghiệm (PhET Vector Addition +
+   hai hình dùng chung chuyển sang bản sao song ngữ (nhãn tiếng Anh, dấu chấm thập phân). Thêm slide 9 thí nghiệm (PhET Vector Addition +
    video YouTube H9katVGy29o “Vật Lí 10 Bài 22- Thực hành Tổng hợp lực”) → 22 slide, đã đánh số lại các chỗ nhắc slide. Tiếng Anh:
    “sizes/size” → “magnitudes/magnitude”, “What would happen if … is” → “What happens if … is”. Thêm khbd (7 hoạt động).
-   Thầy cần xem lại: nội dung video (mới kiểm tra tiêu đề); các thao tác trong mô phỏng PhET (màn Explore 2D, lưới toạ độ cực). */
+   Thầy cần xem lại: nội dung video (mới kiểm tra tiêu đề); các thao tác trong mô phỏng PhET (màn Explore 2D, lưới toạ độ cực).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl10-bai22",
   tomTat: "../#/bai/bai-22-thuc-hanh-tong-hop-luc",
@@ -49,76 +50,219 @@ window.BAI_GIANG = {
         { vi: "Đọc trước Bài 22, ôn Bài 13 (tổng hợp lực) và Bài 21 (moment lực); mỗi nhóm một điện thoại để chụp ảnh và nhập số liệu vào trang tính.", en: "Read Lesson 22; review Lesson 13 (adding forces) and Lesson 21 (moments); one phone per group for photos and the spreadsheet." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10; tài liệu không có bài tương ứng với Bài 22, tổ soạn theo mẫu) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng, câu lệnh thực hành song ngữ; báo cáo kết quả theo mẫu câu tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ, tên dụng cụ và vài câu lệnh tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương (Project 1 “Master of Motion – The Physics of Road Safety”, Bài 22 là bài cuối chương Động lực học; nhóm dùng cách đo và tính sai số của bài này cho phần đo đạc của dự án). Lớp chuyên sâu: Mức 4 – dạy và viết báo cáo thực hành toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk and lab instructions; Ss report their results with English sentence frames. New classes: Level 1 – only the vocabulary list, the names of the equipment and a few English instructions. Stronger classes: Level 3 – add the end-of-chapter project (Project 1 “Master of Motion – The Physics of Road Safety”; Lesson 22 is the last lesson of the Dynamics chapter, and groups use the measuring and error methods of this practical for the measurements in the project). Advanced classes: Level 4 – teach the lesson and write the lab report entirely in English, following the English column of this plan." },
+      nguonTu: "Từ khoá do tổ biên soạn theo mẫu bảng từ vựng trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng).",
+      tuVung: [
+        { tu: "resultant force", am: "/rɪˈzʌltənt fɔːs/", nghia: "hợp lực", cau: "The resultant force has the same effect as the two forces acting together." },
+        { tu: "concurrent forces", am: "/kənˈkʌrənt ˈfɔːsɪz/", nghia: "các lực đồng quy", cau: "Two concurrent forces act at the same point, here the knot where the threads meet." },
+        { tu: "parallelogram rule", am: "/ˌpærəˈleləɡræm ruːl/", nghia: "quy tắc hình bình hành", cau: "By the parallelogram rule, the diagonal drawn from the common point represents the resultant force." },
+        { tu: "parallel forces", am: "/ˈpærəlel ˈfɔːsɪz/", nghia: "các lực song song", cau: "The resultant of two parallel forces in the same direction equals the sum of their magnitudes." },
+        { tu: "force meter", am: "/fɔːs ˈmiːtə(r)/", nghia: "lực kế", cau: "Set the force meter to zero and read it with your eyes level with the scale." },
+        { tu: "protractor", am: "/prəˈtræktə(r)/", nghia: "thước đo góc", cau: "Put the centre of the protractor exactly at the knot to measure the angle between the two forces." },
+        { tu: "plumb line", am: "/ˈplʌm laɪn/", nghia: "dây rọi", cau: "Use a plumb line to check that the strings holding the bar hang vertically." },
+        { tu: "theoretical value / experimental value", am: "/ˌθɪəˈretɪkl ˈvæljuː/ · /ɪkˌsperɪˈmentl ˈvæljuː/", nghia: "giá trị lí thuyết / giá trị thực nghiệm", cau: "We compare the experimental value of the resultant with the theoretical value calculated from the formula." },
+        { tu: "relative error", am: "/ˈrelətɪv ˈerə(r)/", nghia: "sai số tỉ đối", cau: "The relative error between the two values is only about 3 percent, so the rule is confirmed." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Mô tả cách tiến hành", en: "Describing the method" }, mau: ["First, we set the force meters to zero. Then we pull the knot to point A₁.", "We measure the angle between the two threads with the protractor."] },
+          { chucNang: { vi: "Báo cáo số đo có đơn vị", en: "Reporting measurements with units" }, mau: ["The first force is 2.0 newtons and the angle between the forces is 60 degrees.", "The experimental value of the resultant is … newtons."] },
+          { chucNang: { vi: "So sánh lí thuyết và thực nghiệm", en: "Comparing theory and experiment" }, mau: ["The experimental value is close to the theoretical value.", "The relative error is about … percent, so the result agrees with the parallelogram rule."] },
+          { chucNang: { vi: "Giải thích nguyên nhân sai số", en: "Explaining causes of error" }, mau: ["One cause of error is that the force meter was not set to zero.", "To reduce the error, we read the scale at eye level and repeat the measurement three times."] }
+        ],
+        through: { vi: "Học sinh dùng tiếng Anh khi gọi tên dụng cụ, nghe và làm theo câu lệnh thực hành, đọc số liệu lên trang tính chung, nêu nguyên nhân sai số, sửa câu Đúng hay sai và viết kết luận báo cáo thực hành.", en: "Ss use English when they name the equipment, follow the lab instructions, read out their data for the shared spreadsheet, give causes of error, correct the true-or-false statements and write the conclusion of the lab report." }
+      },
+      c4: {
+        content: { vi: "Kiểm chứng quy tắc hình bình hành: F = √(F₁² + F₂² + 2F₁F₂cos α); kiểm chứng quy tắc hợp lực song song cùng chiều: F = F₁ + F₂, F₁·OA = F₂·OB; giá trị lí thuyết, giá trị thực nghiệm và sai số tỉ đối.", en: "Testing the parallelogram rule: F = √(F₁² + F₂² + 2F₁F₂cos α); testing the rule for parallel forces in the same direction: F = F₁ + F₂, F₁·OA = F₂·OB; theoretical value, experimental value and relative error." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để mô tả cách làm, báo cáo số đo có đơn vị, so sánh lí thuyết – thực nghiệm và giải thích sai số; làm việc nhóm bằng câu lệnh tiếng Anh ngắn.", en: "Use the key words and the sentence frames in b) to describe the method, report measurements with units, compare theory and experiment and explain errors; work in groups with short English instructions." },
+        cognition: { vi: "Lập giả thuyết (O gần A hay B), thiết kế và tiến hành thí nghiệm, xử lí số liệu bằng bảng tính, đánh giá độ tin cậy của kết quả, đề xuất phương án khác.", en: "Make a hypothesis (is O closer to A or B?), plan and carry out the experiment, process data in a spreadsheet, judge how reliable the results are and suggest another method." },
+        culture: { vi: "Trung thực với số liệu thật (không chép số liệu mẫu); an toàn và giữ gìn dụng cụ; dữ liệu thực nghiệm như dữ liệu “huấn luyện” AI – dữ liệu sai cho kết quả sai.", en: "Honesty with real data (never copy sample data); safety and care of the equipment; experimental data as AI “training” data – wrong data gives wrong results." }
+      },
+      phieu: {
+        tomTat: [
+          "The resultant of two concurrent forces F₁ and F₂ at an angle α is found with the parallelogram rule: F = √(F₁² + F₂² + 2F₁F₂cos α). The larger the angle α, the smaller the resultant; it lies between |F₁ − F₂| and F₁ + F₂.",
+          "The resultant of two parallel forces in the same direction has the same direction, a magnitude F = F₁ + F₂, and acts at a point O between A and B such that F₁·OA = F₂·OB, closer to the bigger force.",
+          "In a practical we compare the experimental value with the theoretical value. The relative error is δ = |F_tn − F_lt| / F_lt × 100%."
+        ],
+        viDu: {
+          de: "Two concurrent forces F₁ = 3.0 N and F₂ = 4.0 N act at right angles (α = 90°). A group measures the resultant with one force meter and reads 4.8 N. Find the theoretical value of the resultant and the relative error.",
+          buoc: [
+            "Step 1 – Identify the known values: F₁ = 3.0 N, F₂ = 4.0 N, α = 90°, so cos α = 0; experimental value F_tn = 4.8 N.",
+            "Step 2 – Write the formula and calculate the theoretical value: F_lt = √(F₁² + F₂² + 2F₁F₂cos α) = √(9.0 + 16 + 0) = √25 = 5.0 N.",
+            "Step 3 – Calculate the relative error and conclude: δ = |4.8 − 5.0| / 5.0 × 100% = 4%. The experimental value is close to the theoretical value, so the result agrees with the parallelogram rule."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "Two concurrent forces have magnitudes of 6 N and 8 N. Which value CANNOT be the magnitude of their resultant?", chon: ["2 N", "10 N", "14 N", "16 N"], dung: 3, dap: "D. The resultant lies between |8 − 6| = 2 N and 8 + 6 = 14 N, so 16 N is impossible." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["resultant force", "hợp lực"], ["concurrent forces", "các lực đồng quy"], ["plumb line", "dây rọi"], ["relative error", "sai số tỉ đối"]], dap: "1 – hợp lực; 2 – các lực đồng quy; 3 – dây rọi; 4 – sai số tỉ đối." },
+          { loai: "dien", de: "Fill in the blanks: When the angle between two concurrent forces increases, the magnitude of their resultant ______. The resultant of two parallel forces in the same direction acts at a point ______ to the bigger force.", dap: "decreases; closer." },
+          { loai: "dungSai", de: "Two concurrent forces F₁ = 3 N and F₂ = 4 N act on the same point. Decide whether each statement is true or false.", y: [
+            { en: "When the angle between the forces is 0°, the resultant is 7 N.", dung: true },
+            { en: "When the angle between the forces is 90°, the resultant is 5 N.", dung: true },
+            { en: "When the angle between the forces is 180°, the resultant is 7 N.", dung: false },
+            { en: "The resultant is always larger than each of the two forces.", dung: false }
+          ], dap: "a True: F = 3 + 4 = 7 N. b True: F = √(9 + 16) = 5 N. c False: the forces are opposite, F = 4 − 3 = 1 N. d False: e.g. at 180° the resultant (1 N) is smaller than both forces." },
+          { loai: "tinh", de: "In experiment I a group sets F₁ = 2.0 N, F₂ = 2.5 N and α = 60°. With one force meter they measure the resultant as 3.80 N. Calculate the theoretical value of the resultant and the relative error.", dap: "F_lt = √(2.0² + 2.5² + 2 × 2.0 × 2.5 × cos 60°) = √(4.0 + 6.25 + 5.0) = √15.25 ≈ 3.905 N ≈ 3.91 N. δ = |3.80 − 3.905| / 3.905 × 100% ≈ 2.7% (as in Table 22.1)." },
+          { loai: "tinh", de: "A light bar AB is 0.50 m long. Two parallel downward forces act on it: F₁ = 2.0 N at A and F₂ = 3.0 N at B. Find the magnitude of the resultant and the distance from A to the point O where it acts.", dap: "F = F₁ + F₂ = 2.0 + 3.0 = 5.0 N, downward. F₁·OA = F₂·OB → OA = AB·F₂ / (F₁ + F₂) = 0.50 × 3.0 / 5.0 = 0.30 m from A (OB = 0.20 m, so O is closer to the bigger force at B)." },
+          { loai: "giaiThich", de: "Give two causes of error in experiment I (concurrent forces) and explain how to reduce each one.", dap: "Possible answers: the force meters were not set to zero – set them to zero before measuring; the scale was not read at eye level – read it at eye level; the threads were not parallel to the board, so there was friction – keep the threads parallel to the board; the centre of the protractor was not at the knot – put the centre exactly at the knot. Repeating the measurement and taking the mean also reduces random errors." },
+          { loai: "giaiThich", de: "In experiment I, after removing the two force meters, we pull the knot back to the same point A₁ with only one force meter. Explain why the knot must return to the same point.", dap: "The rubber band is then stretched by the same amount in the same direction, so the single force has the same effect as the two forces acting together. Only a force with the same effect is the resultant, so the reading of that force meter is the experimental value of the resultant." }
+        ],
+        nguon: "Phiếu do tổ biên soạn theo mẫu Worksheet (Summary – Worked example – câu hỏi nhiều dạng) trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng với Bài 22); số liệu câu 5 lấy theo Bảng 22.1 của bài giảng (F_lt tính lại 3,91 N), các số liệu khác tự đặt; mọi đáp số đã tính lại."
+      },
+      docCongThuc: [
+        ["F = √(F₁² + F₂² + 2F₁F₂cos α)", "F equals the square root of F one squared plus F two squared plus two F one F two cos alpha", "The magnitude of the resultant of two concurrent forces (parallelogram rule)."],
+        ["F = F₁ + F₂", "F equals F one plus F two", "The resultant of two parallel forces in the same direction."],
+        ["F₁·OA = F₂·OB", "F one times O A equals F two times O B", "The point of action O of the resultant divides AB in the inverse ratio of the forces."],
+        ["OA = AB·F₂ / (F₁ + F₂)", "O A equals A B times F two over F one plus F two", "The theoretical distance from A to the point of action of the resultant."],
+        ["δ = |F_tn − F_lt| / F_lt × 100%", "delta equals the absolute value of F experimental minus F theoretical, over F theoretical, times one hundred percent", "The relative error between the experimental value and the theoretical value."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Lắp đúng dụng cụ, chỉnh lực kế về 0, đọc số đo đúng cách; ghi số liệu thật, trung thực.", en: "Sets up the equipment correctly, sets the force meters to zero and reads them correctly; records real data honestly." },
+          { vi: "Tính đúng F_lt theo quy tắc hình bình hành và OA_lt theo quy tắc hợp lực song song; tính sai số tỉ đối.", en: "Calculates the theoretical resultant with the parallelogram rule and the theoretical OA with the rule for parallel forces; calculates the relative error." },
+          { vi: "Rút ra kết luận kiểm chứng quy tắc, nêu được nguyên nhân sai số và cách khắc phục.", en: "Draws a conclusion about the rule, gives causes of error and ways to reduce them." }
+        ],
+        ngonNgu: [
+          { vi: "Gọi đúng tên dụng cụ và dùng đúng từ khoá: resultant force, concurrent forces, parallelogram rule, relative error.", en: "Names the equipment and uses the key words correctly: resultant force, concurrent forces, parallelogram rule, relative error." },
+          { vi: "Báo cáo số đo có đơn vị và so sánh theo mẫu “The experimental value is close to the theoretical value …”.", en: "Reports measurements with units and compares them with the frame “The experimental value is close to the theoretical value …”." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức hợp lực của hai lực đồng quy và đọc bằng tiếng Anh.", en: "Write the formula for the resultant of two concurrent forces and say it in English." },
+          { vi: "Hai lực 6 N và 8 N vuông góc với nhau. Tính hợp lực. (Đáp số: 10 N)", en: "Two forces of 6 N and 8 N act at right angles. Calculate the resultant. (Answer: 10 N)" },
+          { vi: "Viết nghĩa của các từ: force meter, protractor, plumb line, relative error.", en: "Write the meanings of: force meter, protractor, plumb line, relative error." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI và trò chơi “Đào vàng”", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI và trò chơi “Đào vàng”", en: "Warm-up" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Nắm mục tiêu bài thực hành; ôn quy tắc hình bình hành, moment lực, quy tắc moment; nêu được vấn đề: xác định hợp lực bằng dụng cụ thí nghiệm.", en: "Know the aims of the practical; review the parallelogram rule, moments and the principle of moments; raise the question of finding a resultant with lab equipment." },
         noiDung: { vi: "Giới thiệu mục tiêu, năng lực số 1.3.NC1a, 3.2.NC1a, 5.1.NC1a và AI (NLc, NLd); trò chơi “Đào vàng” 6 câu + 1 ô may mắn.", en: "Objectives, digital skills and AI; the Gold digging game with 6 questions and a lucky box." },
         sanPham: { vi: "Câu trả lời các ô; câu hỏi cuối dẫn vào bài: thay hai lực kế bằng một lực kế sao cho dây cao su dãn như cũ.", en: "The answers; the last answer leads in: replace two force meters by one so the rubber band stretches the same." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, cho các nhóm về vị trí thực hành (slide 1), giới thiệu mục tiêu và năng lực số – AI (slide 2–3); phổ biến luật “Đào vàng” (slide 4): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm; nhắc không động vào dụng cụ khi chưa cho phép.",
-          thucHien: "Các nhóm lần lượt chọn ô, thảo luận 15 giây, giơ tay trả lời; GV đọc câu hỏi tiếng Anh, gợi ý từ khoá (parallelogram, moment, resultant).",
-          baoCao: "Đại diện nhóm trả lời; nhóm khác bổ sung; GV mở ô, cộng điểm.",
-          ketLuan: "GV chốt quy tắc hình bình hành và quy tắc moment; từ câu 6 nêu nhiệm vụ: kiểm chứng bằng thí nghiệm hai quy tắc tổng hợp lực (khoảng 9 phút)."
+          chuyenGiao: { vi: "GV chào lớp, cho các nhóm về vị trí thực hành (slide 1), giới thiệu mục tiêu và năng lực số – AI (slide 2–3); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4); phổ biến luật “Đào vàng” (slide 5): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm; nhắc không động vào dụng cụ khi chưa cho phép.",
+            en: "T greets the class, sends the lab groups to their places (slide 1) and introduces the objectives and the digital-skills and AI tasks (slides 2–3); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4); T explains the Gold digging rules (slide 5): an answer in English scores 2 points, in Vietnamese 1 point; T reminds Ss not to touch the equipment until told to.",
+            noi: [["Good morning, class. Today is a practical lesson: adding forces. Please go to your lab groups.", "Chào cả lớp. Hôm nay là bài thực hành: tổng hợp lực. Các em về nhóm thực hành."], ["First, I will hand out a vocabulary list. Take two minutes to read the third column.", "Trước tiên, thầy/cô phát bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Do not touch the equipment until I say so.", "Không động vào dụng cụ khi thầy/cô chưa cho phép."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; các nhóm lần lượt chọn ô, thảo luận 15 giây, giơ tay trả lời; GV đọc câu hỏi tiếng Anh, gợi ý từ khoá (parallelogram, moment, resultant).",
+            en: "Ss read the vocabulary list and repeat the words after T; groups take turns to choose a box, discuss for 15 seconds and raise their hands to answer; T reads the questions in English and gives key-word hints (parallelogram, moment, resultant).",
+            noi: [["Listen and repeat: concurrent forces, parallelogram, protractor.", "Nghe và nhắc lại: concurrent forces, parallelogram, protractor."], ["Let's dig for gold! Each team chooses a spot.", "Cùng đào vàng! Mỗi đội chọn một vị trí."]] },
+          baoCao: { vi: "Đại diện nhóm trả lời; nhóm khác bổ sung; GV mở ô, cộng điểm.",
+            en: "A group representative answers; other groups add to the answer; T opens the box and gives points.",
+            noi: [["Can another group add anything?", "Nhóm khác có bổ sung gì không?"]] },
+          ketLuan: { vi: "GV chốt quy tắc hình bình hành và quy tắc moment; từ câu 6 nêu nhiệm vụ: kiểm chứng bằng thí nghiệm hai quy tắc tổng hợp lực (khoảng 10 phút, gồm cả slide từ vựng).",
+            en: "T finalises the parallelogram rule and the principle of moments; from question 6, T sets today's task: test the two rules for adding forces by experiment (about 10 minutes, including the vocabulary slide).",
+            noi: [["Today we will check two rules by experiment: the parallelogram rule and the rule for parallel forces.", "Hôm nay chúng ta kiểm chứng bằng thí nghiệm hai quy tắc: quy tắc hình bình hành và quy tắc hợp lực song song."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: cơ sở lí thuyết, dụng cụ và phương án tổng hợp hai lực đồng quy", en: "Theory, equipment and method for two concurrent forces" }, slide: [5, 8], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: cơ sở lí thuyết, dụng cụ và phương án tổng hợp hai lực đồng quy", en: "Theory, equipment and method for two concurrent forces" }, slide: [6, 9], tiet: 1,
         mucTieu: { vi: "Viết được công thức hợp lực hai lực đồng quy, phân tích lực thành hai thành phần vuông góc, quy tắc hợp lực song song; nêu được dụng cụ và các bước đo F_tn; dự đoán F_lt.", en: "Write the formulas for adding concurrent and parallel forces and resolving a force; name the equipment and the steps to measure F_tn; predict F_lt." },
         noiDung: { vi: "F = √(F₁² + F₂² + 2F₁F₂·cos α); F_x = F·cos θ, F_y = F·sin θ; F₁·OA = F₂·OB; dụng cụ phần I; thảo luận 3 câu; 7 bước tiến hành; mô phỏng PhET và video thí nghiệm thật (slide thêm).", en: "The formulas; the part I equipment; 3 discussion questions; 7 steps; the PhET simulation and a real practical video (extra slide)." },
         sanPham: { vi: "Công thức trong báo cáo; câu trả lời thảo luận nhóm; dự đoán 7 N; 5,83 N; 4,36 N được mô phỏng xác nhận.", en: "The formulas in the report; answers to the discussion; predictions 7 N, 5.83 N, 4.36 N checked by the simulation." },
         toChuc: {
-          chuyenGiao: "GV chiếu công thức (slide 5), giao câu hỏi nhanh 3 N – 4 N; giới thiệu dụng cụ và giao 3 câu thảo luận (slide 6); chiếu các bước (slide 7); nếu có mạng, giao dự đoán trước khi chạy mô phỏng và chiếu đoạn video (slide 8).",
-          thucHien: "Học sinh chép công thức, trả lời câu hỏi nhanh; nhóm gọi tên dụng cụ bằng tiếng Anh, thảo luận 2 phút; ghi dự đoán F rồi quan sát mô phỏng, video.",
-          baoCao: "Đại diện nhóm trả lời 3 câu thảo luận; học sinh đọc kết quả mô phỏng và nêu bước “đưa nút dây về A₁”.",
-          ketLuan: "GV chốt: muốn xác định hợp lực bằng thí nghiệm phải thay hai lực bằng một lực có cùng tác dụng (dây cao su dãn đến cùng điểm A₁); góc α càng lớn hợp lực càng nhỏ; nhắc an toàn, chỉnh lực kế về 0."
+          chuyenGiao: { vi: "GV chiếu công thức (slide 6), giao câu hỏi nhanh 3 N – 4 N; giới thiệu dụng cụ và giao 3 câu thảo luận (slide 7); chiếu các bước (slide 8); nếu có mạng, giao dự đoán trước khi chạy mô phỏng và chiếu đoạn video (slide 9).",
+            en: "T shows the formulas (slide 6) and asks the quick 3 N – 4 N question; T introduces the equipment and gives 3 discussion questions (slide 7); T shows the method (slide 8); if the Internet is available, Ss make a prediction before T runs the simulation and plays the video (slide 9).",
+            noi: [["Copy the two formulas into your report.", "Chép hai công thức vào báo cáo."], ["Look at the equipment. Name each item in English.", "Quan sát dụng cụ. Gọi tên từng dụng cụ bằng tiếng Anh."]] },
+          thucHien: { vi: "Học sinh chép công thức, trả lời câu hỏi nhanh; nhóm gọi tên dụng cụ bằng tiếng Anh, thảo luận 2 phút; ghi dự đoán F rồi quan sát mô phỏng, video.",
+            en: "Ss copy the formulas and answer the quick question; groups name the equipment in English and discuss for 2 minutes; Ss write down a prediction of F, then watch the simulation and the video.",
+            noi: [["Discuss the three questions in your group. You have two minutes.", "Thảo luận ba câu hỏi trong nhóm. Các em có hai phút."], ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."]] },
+          baoCao: { vi: "Đại diện nhóm trả lời 3 câu thảo luận; học sinh đọc kết quả mô phỏng và nêu bước “đưa nút dây về A₁”.",
+            en: "A group representative answers the 3 discussion questions; Ss read out the simulation result and explain the step of bringing the knot back to point A₁.",
+            noi: [["How do we replace the two forces by one force?", "Làm thế nào thay hai lực bằng một lực?"], ["Why must the threads be parallel to the board?", "Vì sao dây chỉ phải song song với mặt bảng?"]] },
+          ketLuan: { vi: "GV chốt: muốn xác định hợp lực bằng thí nghiệm phải thay hai lực bằng một lực có cùng tác dụng (dây cao su dãn đến cùng điểm A₁); góc α càng lớn hợp lực càng nhỏ; nhắc an toàn, chỉnh lực kế về 0.",
+            en: "T concludes: to find the resultant by experiment, we replace the two forces by one force with the same effect (the rubber band stretches to the same point A₁); the larger the angle α, the smaller the resultant; T reminds Ss about safety and setting the force meters to zero.",
+            noi: [["One force must do the same job as the two forces: the rubber band stretches to the same point.", "Một lực phải có tác dụng như hai lực: dây cao su dãn đến cùng một điểm."], ["Set the force meters to zero first.", "Chỉnh lực kế về vạch 0 trước."]] }
         } },
-      { ten: { vi: "Thực hành I: đo, xử lí số liệu hai lực đồng quy (Bảng 22.1, bảng tính) và nhận xét", en: "Practical I: measure and process concurrent forces" }, slide: [9, 11], tiet: 1,
+      { ten: { vi: "Thực hành I: đo, xử lí số liệu hai lực đồng quy (Bảng 22.1, bảng tính) và nhận xét", en: "Practical I: measure and process concurrent forces" }, slide: [10, 12], tiet: 1,
         mucTieu: { vi: "Đo được F₁, F₂, α, F_tn; tính F_lt, sai số; dùng bảng tính tổ chức và so sánh số liệu (1.3.NC1a); nhận xét, chỉ ra nguyên nhân sai số và phương án khác.", en: "Measure F₁, F₂, α and F_tn; calculate F_lt and the error; use a spreadsheet (1.3.NC1a); evaluate, find causes of error, suggest another method." },
         noiDung: { vi: "Đo với ba góc khoảng 60°, 90°, 120°; điền Bảng 22.1; công thức bảng tính =SQRT(…COS(RADIANS(…))); nhận xét; phương án ròng rọc – quả cân.", en: "Measure at about 60°, 90°, 120°; fill in Table 22.1; spreadsheet formulas; evaluation; the pulley method." },
         sanPham: { vi: "Bảng 22.1 của nhóm (số liệu thật), độ lệch δ (%); số liệu trên trang tính chung; câu trả lời câu hỏi lỗi RADIANS và phương án ròng rọc.", en: "Each group's Table 22.1 with real data and δ (%); data in the shared sheet; answers about the RADIANS error and the pulley method." },
         toChuc: {
-          chuyenGiao: "GV giao nhóm làm thí nghiệm 10 phút theo các bước, ghi số liệu thật (slide 9); hướng dẫn nhập số liệu và công thức vào trang tính chung (slide 10); giao câu hỏi nhận xét (slide 11).",
-          thucHien: "Nhóm phân công: 2 bạn giữ lực kế, 1 bạn đọc góc, 1 bạn ghi số liệu; tính F_lt bằng máy tính cầm tay hoặc bảng tính; GV đi các nhóm hỗ trợ bằng câu lệnh tiếng Anh ngắn (Read at eye level. Set the meter to zero.).",
-          baoCao: "Các nhóm nhập số liệu lên trang tính chung, GV chiếu cho cả lớp so sánh; mỗi nhóm nêu một nguyên nhân sai số.",
-          ketLuan: "GV chốt: F_tn ≈ F_lt (lệch vài %) → quy tắc hình bình hành được kiểm chứng; nhấn mạnh trung thực, không chép số liệu mẫu. Nhóm thu dọn, nộp bảng số liệu (hết tiết 1)."
+          chuyenGiao: { vi: "GV giao nhóm làm thí nghiệm 10 phút theo các bước, ghi số liệu thật (slide 10); hướng dẫn nhập số liệu và công thức vào trang tính chung (slide 11); giao câu hỏi nhận xét (slide 12).",
+            en: "T asks groups to do the experiment for 10 minutes following the steps and to record their real data (slide 10); T shows how to enter the data and formulas in the shared spreadsheet (slide 11); T gives the evaluation questions (slide 12).",
+            noi: [["Get into your groups. You have ten minutes. Record what you really measure.", "Về nhóm. Các em có mười phút. Ghi đúng những gì đo được."]] },
+          thucHien: { vi: "Nhóm phân công: 2 bạn giữ lực kế, 1 bạn đọc góc, 1 bạn ghi số liệu; tính F_lt bằng máy tính cầm tay hoặc bảng tính; GV đi các nhóm hỗ trợ bằng câu lệnh tiếng Anh ngắn (Read at eye level. Set the meter to zero.).",
+            en: "Groups share the roles: 2 Ss hold the force meters, 1 S reads the angle, 1 S records the data; they calculate the theoretical resultant with a calculator or the spreadsheet; T visits the groups and helps with short English instructions.",
+            noi: [["Read the scale at eye level.", "Đọc vạch chia với mắt nhìn ngang."], ["Set the meter to zero before you measure.", "Chỉnh lực kế về 0 trước khi đo."]] },
+          baoCao: { vi: "Các nhóm nhập số liệu lên trang tính chung, GV chiếu cho cả lớp so sánh; mỗi nhóm nêu một nguyên nhân sai số.",
+            en: "Groups enter their data in the shared spreadsheet and T shows it so the class can compare; each group gives one cause of error.",
+            noi: [["What is your relative error?", "Sai số tỉ đối của nhóm em là bao nhiêu?"], ["Give one cause of error. Use: “One cause of error is …”.", "Nêu một nguyên nhân sai số. Dùng mẫu: “Một nguyên nhân gây sai số là …”."]] },
+          ketLuan: { vi: "GV chốt: F_tn ≈ F_lt (lệch vài %) → quy tắc hình bình hành được kiểm chứng; nhấn mạnh trung thực, không chép số liệu mẫu. Nhóm thu dọn, nộp bảng số liệu (hết tiết 1).",
+            en: "T concludes: the experimental value is close to the theoretical value (a few percent apart), so the parallelogram rule is confirmed; T stresses honesty – never copy sample data. Groups tidy up and hand in their data tables (end of period 1).",
+            noi: [["The experimental value is close to the theoretical value, so the parallelogram rule is confirmed.", "Giá trị thực nghiệm gần với giá trị lí thuyết, vậy quy tắc hình bình hành được kiểm chứng."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II và thực hành: tổng hợp hai lực song song cùng chiều", en: "Practical II: two parallel forces in the same direction" }, slide: [12, 15], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II và thực hành: tổng hợp hai lực song song cùng chiều", en: "Practical II: two parallel forces in the same direction" }, slide: [13, 16], tiet: 2,
         mucTieu: { vi: "Nêu được dụng cụ, phương án; đo được F, OA_tn; tính OA_lt = AB·F₂/(F₁ + F₂); so sánh và kết luận về quy tắc hợp lực song song cùng chiều.", en: "Name the equipment and method; measure F and OA_tn; calculate OA_lt; compare and conclude about the rule for parallel forces." },
         noiDung: { vi: "Dụng cụ phần II, thảo luận 3 câu, 9 bước; Bảng 22.2; kiểm tra F₁·OA = F₂·OB; phương án khác dùng lực kế treo thước.", en: "Part II equipment, 3 questions, 9 steps; Table 22.2; check F₁·OA = F₂·OB; another method with a force meter holding the bar." },
         sanPham: { vi: "Giả thuyết “O gần lực lớn hơn”; Bảng 22.2 của nhóm; OA_tn ≈ OA_lt; câu trả lời câu hỏi về hình hai lực kế (2,45 N; 1,47 N).", en: "The hypothesis; each group's Table 22.2; OA_tn ≈ OA_lt; answers about the two-meter picture (2.45 N; 1.47 N)." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu dụng cụ, yêu cầu nêu giả thuyết O gần A hay B (slide 12); chiếu các bước (slide 13); giao làm thí nghiệm 10 phút, điền Bảng 22.2 (slide 14); giao câu hỏi nhận xét, phương án khác (slide 15).",
-          thucHien: "Nhóm lắp dụng cụ, dùng dây rọi kiểm tra dây treo thẳng đứng, đánh dấu vị trí thanh, đo 3 lần, tính OA_lt; trả lời câu hỏi kiểm tra quy tắc.",
-          baoCao: "Đại diện nhóm đọc OA_tn, OA_lt và độ lệch; lớp đối chiếu với giả thuyết ban đầu.",
-          ketLuan: "GV chốt: F = F₁ + F₂, điểm đặt O chia trong AB theo F₁·OA = F₂·OB, gần lực lớn hơn; kết quả thực nghiệm khớp lí thuyết. Nhóm thu dọn dụng cụ."
+          chuyenGiao: { vi: "GV giới thiệu dụng cụ, yêu cầu nêu giả thuyết O gần A hay B (slide 13); chiếu các bước (slide 14); giao làm thí nghiệm 10 phút, điền Bảng 22.2 (slide 15); giao câu hỏi nhận xét, phương án khác (slide 16).",
+            en: "T introduces the equipment and asks Ss for a hypothesis: is O closer to A or to B? (slide 13); T shows the method (slide 14); groups do the experiment for 10 minutes and fill in Table 22.2 (slide 15); T gives the evaluation questions and asks for another method (slide 16).",
+            noi: [["Where is the point O: closer to A or closer to B? Make a hypothesis.", "Điểm O gần A hay gần B? Nêu giả thuyết."], ["You have ten minutes. Fill in Table 22.2.", "Các em có mười phút. Điền Bảng 22.2."]] },
+          thucHien: { vi: "Nhóm lắp dụng cụ, dùng dây rọi kiểm tra dây treo thẳng đứng, đánh dấu vị trí thanh, đo 3 lần, tính OA_lt; trả lời câu hỏi kiểm tra quy tắc.",
+            en: "Groups set up the equipment, use a plumb line to check that the strings hang vertically, mark the position of the bar, measure 3 times and calculate the theoretical value of OA; they answer the question that checks the rule.",
+            noi: [["Use the plumb line to check that the strings are vertical.", "Dùng dây rọi kiểm tra dây treo thẳng đứng."]] },
+          baoCao: { vi: "Đại diện nhóm đọc OA_tn, OA_lt và độ lệch; lớp đối chiếu với giả thuyết ban đầu.",
+            en: "A group representative reads out the experimental and theoretical values of OA and the difference; the class compares them with the first hypothesis.",
+            noi: [["Was your hypothesis right? Is O closer to the bigger force?", "Giả thuyết của nhóm có đúng không? O có gần lực lớn hơn không?"]] },
+          ketLuan: { vi: "GV chốt: F = F₁ + F₂, điểm đặt O chia trong AB theo F₁·OA = F₂·OB, gần lực lớn hơn; kết quả thực nghiệm khớp lí thuyết. Nhóm thu dọn dụng cụ.",
+            en: "T concludes: F = F₁ + F₂, and the point O divides AB so that F₁·OA = F₂·OB, closer to the bigger force; the experimental result agrees with the theory. Groups tidy up the equipment.",
+            noi: [["The resultant of two parallel forces is closer to the bigger force.", "Hợp lực của hai lực song song nằm gần lực lớn hơn."]] }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: khắc phục sự cố thiết bị, vẽ lại hình bình hành từ ảnh, hệ đo tự động", en: "Digital skills and AI" }, slide: [16, 17], tiet: 2,
+      { ten: { vi: "Năng lực số và tích hợp AI: khắc phục sự cố thiết bị, vẽ lại hình bình hành từ ảnh, hệ đo tự động", en: "Digital skills and AI" }, slide: [17, 18], tiet: 2,
         mucTieu: { vi: "Đánh giá và khắc phục sự cố khi đo (5.1.NC1a); đưa ảnh thí nghiệm vào phần mềm vẽ lại hình bình hành (3.2.NC1a); mô tả hệ đo tự động, liên hệ quy trình “huấn luyện” AI (NLc, NLd).", en: "Find and fix measuring problems; redraw the parallelogram from a photo; describe an automatic measuring system and link it to AI training." },
         noiDung: { vi: "Bảng sự cố – cách khắc phục (lệch số 0, bảng nghiêng, dây cọ bảng, lò xo dãn quá); ảnh → GeoGebra; sơ đồ đầu vào → xử lí → đầu ra; dữ liệu trung thực.", en: "The problem–fix table; photo → GeoGebra; input → processing → output; honest data." },
         sanPham: { vi: "Lời giải câu hỏi lệch số 0 (3,8 N); ảnh hình bình hành vẽ lại (có thể làm ở nhà); câu trả lời đầu vào, đầu ra của hệ đo.", en: "The zero-error answer (3.8 N); a redrawn parallelogram (may be homework); the input and output of the system." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng sự cố, yêu cầu nhóm kiểm tra vạch 0 lực kế, nêu sự cố đã gặp (slide 16); chiếu sơ đồ hệ đo tự động, giao câu hỏi thảo luận cặp 1 phút (slide 17).",
-          thucHien: "Nhóm đối chiếu sự cố với bảng, tính lực thật khi lực kế lệch 0,1 N; thảo luận đầu vào, đầu ra và vì sao dữ liệu sửa làm AI học sai.",
-          baoCao: "Một số học sinh trả lời bằng câu tiếng Anh ngắn (Input: F₁, F₂, α. Output: the resultant and the error.).",
-          ketLuan: "GV chốt: kiểm tra thiết bị trước khi đo; máy tính, cảm biến xử lí dữ liệu nhanh nhưng dữ liệu sai cho kết quả sai (garbage in, garbage out); giao phần vẽ GeoGebra kèm báo cáo."
+          chuyenGiao: { vi: "GV chiếu bảng sự cố, yêu cầu nhóm kiểm tra vạch 0 lực kế, nêu sự cố đã gặp (slide 17); chiếu sơ đồ hệ đo tự động, giao câu hỏi thảo luận cặp 1 phút (slide 18).",
+            en: "T shows the problem–fix table and asks groups to check the zero of their force meters and describe any problems they had (slide 17); T shows the diagram of an automatic measuring system and gives a 1-minute pair discussion (slide 18).",
+            noi: [["Check the zero of your force meter. What problems did your group have?", "Kiểm tra vạch 0 của lực kế. Nhóm em đã gặp sự cố gì?"]] },
+          thucHien: { vi: "Nhóm đối chiếu sự cố với bảng, tính lực thật khi lực kế lệch 0,1 N; thảo luận đầu vào, đầu ra và vì sao dữ liệu sửa làm AI học sai.",
+            en: "Groups compare their problems with the table and calculate the true force when the meter has a 0.1 N zero error; they discuss the inputs and outputs and why changed data makes an AI learn wrongly.",
+            noi: [["Discuss with your partner: what are the inputs and the outputs?", "Thảo luận với bạn: đầu vào và đầu ra là gì?"]] },
+          baoCao: { vi: "Một số học sinh trả lời bằng câu tiếng Anh ngắn (Input: F₁, F₂, α. Output: the resultant and the error.).",
+            en: "Some Ss answer in short English sentences (Input: F₁, F₂, α. Output: the resultant and the error.).",
+            noi: [["What are the inputs? What is the output?", "Đầu vào là gì? Đầu ra là gì?"]] },
+          ketLuan: { vi: "GV chốt: kiểm tra thiết bị trước khi đo; máy tính, cảm biến xử lí dữ liệu nhanh nhưng dữ liệu sai cho kết quả sai (garbage in, garbage out); giao phần vẽ GeoGebra kèm báo cáo.",
+            en: "T concludes: check the equipment before measuring; computers and sensors process data quickly, but wrong data gives wrong results (garbage in, garbage out); the GeoGebra drawing is handed in with the report.",
+            noi: [["Garbage in, garbage out: wrong data gives wrong results.", "Dữ liệu sai thì kết quả sai."]] }
         } },
-      { ten: { vi: "Luyện tập: lập báo cáo thực hành, ôn thuật ngữ và kiến thức", en: "Practice: lab report and review games" }, slide: [18, 20], tiet: 2,
+      { ten: { vi: "Luyện tập: lập báo cáo thực hành, ôn thuật ngữ và kiến thức", en: "Practice: lab report and review games" }, slide: [19, 21], tiet: 2,
         mucTieu: { vi: "Biết cấu trúc bản báo cáo thực hành hoàn chỉnh; củng cố thuật ngữ tiếng Anh và kiến thức về hai quy tắc tổng hợp lực.", en: "Know the parts of a full lab report; practise the English terms and the two rules." },
         noiDung: { vi: "Mẫu báo cáo 7 mục; trò chơi ghép thẻ Anh – Việt; trò chơi đúng/sai (phần thêm).", en: "The 7-part report template; the matching game; true or false (extra)." },
         sanPham: { vi: "Khung báo cáo của nhóm (mục 1–5 điền tại lớp); kết quả trò chơi.", en: "Each group's report outline (sections 1–5 in class); game results." },
         toChuc: {
-          chuyenGiao: "GV chiếu mẫu báo cáo, giao nhóm điền ngay mục 1–5 (slide 18); tổ chức trò chơi ghép thẻ (slide 19) và đúng/sai nếu còn giờ (slide 20).",
-          thucHien: "Nhóm phân công viết báo cáo; học sinh lên bảng ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ Đúng/Sai trong 15 giây.",
-          baoCao: "Nhóm nêu kết luận mục 7; học sinh sửa câu sai bằng tiếng Anh.",
-          ketLuan: "GV nhận xét, nhắc báo cáo dùng số liệu thật của nhóm, nộp đúng hạn."
+          chuyenGiao: { vi: "GV chiếu mẫu báo cáo, giao nhóm điền ngay mục 1–5 (slide 19); tổ chức trò chơi ghép thẻ (slide 20 – kiểm tra nhanh 5 từ khoá của bảng từ vựng) và đúng/sai nếu còn giờ (slide 21).",
+            en: "T shows the lab report template and asks groups to complete sections 1–5 at once (slide 19); T runs the card-matching game (slide 20 – a quick check of 5 key words from the vocabulary list) and, if there is time, true or false (slide 21).",
+            noi: [["Fill in sections one to five of your lab report now.", "Điền ngay mục 1 đến 5 của báo cáo thực hành."], ["Come to the board and match the cards. Read the English word aloud.", "Lên bảng ghép thẻ. Đọc to từ tiếng Anh."]] },
+          thucHien: { vi: "Nhóm phân công viết báo cáo; học sinh lên bảng ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ Đúng/Sai trong 15 giây.",
+            en: "Groups share out the writing of the report; Ss come to the board to match the cards and read the English words aloud; the class shows True/False cards within 15 seconds.",
+            noi: [["Show me your card: true or false?", "Giơ thẻ: đúng hay sai?"]] },
+          baoCao: { vi: "Nhóm nêu kết luận mục 7; học sinh sửa câu sai bằng tiếng Anh.",
+            en: "Groups read out their conclusion (section 7); Ss correct the false statements in English.",
+            noi: [["What is your conclusion? Does the experiment confirm the rule?", "Kết luận của nhóm là gì? Thí nghiệm có kiểm chứng được quy tắc không?"]] },
+          ketLuan: { vi: "GV nhận xét, nhắc báo cáo dùng số liệu thật của nhóm, nộp đúng hạn.",
+            en: "T gives feedback and reminds Ss that the report must use their own real data and be handed in on time.",
+            noi: [["Use your own real data in the report and hand it in on time.", "Dùng số liệu thật của nhóm trong báo cáo và nộp đúng hạn."]] }
         } },
-      { ten: { vi: "Vận dụng, tổng kết và giao nhiệm vụ về nhà", en: "Real life, summary and homework" }, slide: [21, 22], tiet: 2,
+      { ten: { vi: "Vận dụng, tổng kết và giao nhiệm vụ về nhà", en: "Real life, summary and homework" }, slide: [22, 23], tiet: 2,
         mucTieu: { vi: "Hệ thống hai quy tắc và cách kiểm chứng; vận dụng công thức vào bài tập mới; hoàn thiện báo cáo, đề xuất phương án đo khác.", en: "Sum up the two rules and how we tested them; use the formula in a new problem; finish the report and suggest another method." },
         noiDung: { vi: "Phần Ghi nhớ; bài tập 3 N và 5 N hợp góc 60°; hoàn thiện báo cáo, tệp bảng tính, ảnh hình bình hành vẽ lại; đọc trước Bài 23.", en: "The Remember box; the 3 N and 5 N at 60° problem; finish the report, spreadsheet and redrawn parallelogram; read Lesson 23." },
         sanPham: { vi: "Đáp số bài tập: F = √49 = 7 N; bản báo cáo thực hành nộp buổi sau.", en: "Answer: F = √49 = 7 N; the lab report handed in next lesson." },
         toChuc: {
-          chuyenGiao: "GV chiếu phần tổng kết, giao bài tập và nhiệm vụ về nhà (slide 21); chào lớp (slide 22).",
-          thucHien: "Học sinh ghi nhiệm vụ, giải nhanh bài tập 3 N – 5 N tại lớp nếu còn thời gian; nhóm cất dụng cụ vào hộp.",
-          baoCao: "Một học sinh nêu đáp số 7 N và cách tính; học sinh trả lời câu hỏi “ta giữ cái gì không đổi khi thay hai lực bằng một lực?”.",
-          ketLuan: "GV tổng kết: số liệu trung thực quan trọng hơn số liệu đẹp; hạn nộp báo cáo; dặn đọc trước Bài 23. Năng lượng. Công cơ học."
+          chuyenGiao: { vi: "GV chiếu phần tổng kết, giao bài tập và nhiệm vụ về nhà (slide 22); chào lớp (slide 23).",
+            en: "T shows the summary and gives the exercise and homework (slide 22); T says goodbye (slide 23).",
+            noi: [["Let's sum up the two rules and how we tested them.", "Cùng tổng kết hai quy tắc và cách ta kiểm chứng."]] },
+          thucHien: { vi: "Học sinh ghi nhiệm vụ, giải nhanh bài tập 3 N – 5 N tại lớp nếu còn thời gian; nhóm cất dụng cụ vào hộp.",
+            en: "Ss write down the homework and quickly solve the 3 N – 5 N exercise in class if there is time; groups put the equipment back in the boxes.",
+            noi: [["Please put the equipment back in the box.", "Các em cất dụng cụ vào hộp."]] },
+          baoCao: { vi: "Một học sinh nêu đáp số 7 N và cách tính; học sinh trả lời câu hỏi “ta giữ cái gì không đổi khi thay hai lực bằng một lực?”.",
+            en: "One S gives the answer 7 N and explains the calculation; Ss answer the question “What do we keep the same when we replace two forces by one?”.",
+            noi: [["What do we keep the same when we replace two forces by one force?", "Ta giữ cái gì không đổi khi thay hai lực bằng một lực?"]] },
+          ketLuan: { vi: "GV tổng kết: số liệu trung thực quan trọng hơn số liệu đẹp; hạn nộp báo cáo; dặn đọc trước Bài 23. Năng lượng. Công cơ học.",
+            en: "T sums up: honest data matters more than nice-looking data; T gives the deadline for the report and asks Ss to read Lesson 23, Energy and mechanical work.",
+            noi: [["Honest data is more important than nice data. See you next lesson!", "Số liệu trung thực quan trọng hơn số liệu đẹp. Hẹn gặp lại buổi sau!"]] }
         } }
     ]
   },
@@ -142,12 +286,12 @@ window.BAI_GIANG = {
         ["Do not touch the equipment until I say so.", "Không động vào dụng cụ khi thầy/cô chưa cho phép."]
       ],
       tu: [["practical", "/ˈpræktɪkl/", "thực hành"], ["resultant force", "/rɪˈzʌltənt fɔːs/", "hợp lực"], ["experiment", "/ɪkˈsperɪmənt/", "thí nghiệm"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 21). Tiết 1: khởi động “Đào vàng”, cơ sở lí thuyết, I. Tổng hợp hai lực đồng quy (dụng cụ, thảo luận, các bước, đo, xử lí, nhận xét) (slide 1–11; slide 8 là phần thêm). Tiết 2: II. Tổng hợp hai lực song song cùng chiều, sự cố kĩ thuật và năng lực số, hệ đo tự động và AI, mẫu báo cáo, củng cố (slide 12–22). Chia lớp thành 4–6 nhóm, mỗi nhóm một bộ dụng cụ; nếu thiếu dụng cụ, nhóm làm phần I và nhóm làm phần II đổi nhau giữa hai tiết. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 21). Tiết 1: từ vựng (slide 4), khởi động “Đào vàng”, cơ sở lí thuyết, I. Tổng hợp hai lực đồng quy (dụng cụ, thảo luận, các bước, đo, xử lí, nhận xét) (slide 1–12; slide 9 là phần thêm). Tiết 2: II. Tổng hợp hai lực song song cùng chiều, sự cố kĩ thuật và năng lực số, hệ đo tự động và AI, mẫu báo cáo, củng cố (slide 13–23). Chia lớp thành 4–6 nhóm, mỗi nhóm một bộ dụng cụ; nếu thiếu dụng cụ, nhóm làm phần I và nhóm làm phần II đổi nhau giữa hai tiết. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Mục tiêu · Objectives", en: "Objectives" },
       tieu: { vi: "Sau bài học này, em sẽ…", en: "After this lesson, you will…" },
       khoi: [
@@ -194,12 +338,49 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why do we repeat each measurement three times?", "Vì sao mỗi phép đo lặp lại ba lần?", "To reduce random errors and find the mean (giảm sai số ngẫu nhiên, lấy giá trị trung bình)."]],
       tu: [["data", "/ˈdeɪtə/", "số liệu, dữ liệu"], ["error", "/ˈerə(r)/", "sai số"], ["mean", "/miːn/", "giá trị trung bình"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 10 (bảng tính), slide 16 (sự cố kĩ thuật, ảnh → phần mềm), slide 17 (hệ đo tự động, AI) và slide 18 (báo cáo); mô phỏng ở slide 8."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 11 (bảng tính), slide 17 (sự cố kĩ thuật, ảnh → phần mềm), slide 18 (hệ đo tự động, AI) và slide 19 (báo cáo); mô phỏng ở slide 9."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo mẫu bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["resultant force", "hợp lực", "The resultant force has the same effect as the two forces acting together."],
+            ["concurrent forces", "các lực đồng quy", "Two concurrent forces act at the same point, here the knot where the threads meet."],
+            ["parallelogram rule", "quy tắc hình bình hành", "By the parallelogram rule, the diagonal drawn from the common point represents the resultant force."],
+            ["parallel forces", "các lực song song", "The resultant of two parallel forces in the same direction equals the sum of their magnitudes."],
+            ["force meter", "lực kế", "Set the force meter to zero and read it with your eyes level with the scale."],
+            ["protractor", "thước đo góc", "Put the centre of the protractor exactly at the knot to measure the angle between the two forces."],
+            ["plumb line", "dây rọi", "Use a plumb line to check that the strings holding the bar hang vertically."],
+            ["theoretical value / experimental value", "giá trị lí thuyết / giá trị thực nghiệm", "We compare the experimental value of the resultant with the theoretical value calculated from the formula."],
+            ["relative error", "sai số tỉ đối", "The relative error between the two values is only about 3 percent, so the rule is confirmed."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Giá trị thực nghiệm của hợp lực là … niutơn, giá trị lí thuyết là … niutơn.”", en: "Useful language: “The experimental value of the resultant is … newtons and the theoretical value is … newtons.”" },
+          { vi: "Mẫu câu: “Sai số tỉ đối khoảng … phần trăm, nên kết quả phù hợp với quy tắc hình bình hành.”", en: "Useful language: “The relative error is about … percent, so the result agrees with the parallelogram rule.”" },
+          { vi: "Mẫu câu: “Một nguyên nhân gây sai số là …”", en: "Useful language: “One cause of error is …”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: concurrent forces, parallelogram, protractor, theoretical.", "Nghe và nhắc lại: concurrent forces, parallelogram, protractor, theoretical."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “thước đo góc”?", "Từ nào có nghĩa là “thước đo góc”?", "Protractor."], ["Which value do we measure: the theoretical value or the experimental value?", "Giá trị nào ta đo được: giá trị lí thuyết hay thực nghiệm?", "The experimental value (giá trị thực nghiệm)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk during the practical.", "Để bảng từ này trên bàn suốt buổi thực hành."]],
+      tu: [["concurrent", "/kənˈkʌrənt/", "đồng quy"], ["parallelogram", "/ˌpærəˈleləɡræm/", "hình bình hành"], ["protractor", "/prəˈtræktə(r)/", "thước đo góc"], ["theoretical", "/ˌθɪəˈretɪkl/", "lí thuyết"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (concurrent, parallelogram, theoretical); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt buổi thực hành; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 20). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Tài liệu của Bộ không có bài tương ứng với Bài 22 nên bảng từ do tổ soạn theo đúng mẫu, gồm cả tên dụng cụ để học sinh dùng ngay khi gọi tên dụng cụ (slide 7) và khi viết báo cáo."
     },
 
     /* ===== 4. Khởi động: Đào vàng ===== */
     {
-      phut: 5,
+      phut: 3,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi: Đào vàng", en: "Game: Gold digging" },
       khoi: [
@@ -230,7 +411,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which box do you choose?", "Đội em chọn ô số mấy?", ""]],
       lenh: [["Answer in English to get two points.", "Trả lời bằng tiếng Anh được hai điểm."]],
       tu: [["parallelogram", "/ˌpærəˈleləɡræm/", "hình bình hành"], ["concurrent forces", "/kənˈkʌrənt ˈfɔːsɪz/", "các lực đồng quy"], ["diagonal", "/daɪˈæɡənl/", "đường chéo"]],
-      meo: "Theo PowerPoint của thầy, trò “Đào vàng” (6 câu: tổng hợp lực là gì; quy tắc nào; phát biểu quy tắc hình bình hành; moment lực; quy tắc moment; xác định hợp lực bằng dụng cụ – câu cuối dẫn vào bài). Thêm 1 ô may mắn. Điểm của PowerPoint (7, 8, 9 điểm) có thể dùng thay cho +1/+2."
+      meo: "Theo PowerPoint của thầy, trò “Đào vàng” (6 câu: tổng hợp lực là gì; quy tắc nào; phát biểu quy tắc hình bình hành; moment lực; quy tắc moment; xác định hợp lực bằng dụng cụ – câu cuối dẫn vào bài). Thêm 1 ô may mắn. Điểm của PowerPoint (7, 8, 9 điểm) có thể dùng thay cho +1/+2. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide từ vựng 4 phút (slide 4) nên tiết 1 chỉnh: khởi động 5 → 3 phút (mở khoảng 4 ô, giữ câu cuối dẫn vào bài; câu còn lại dùng khi còn giờ), mục tiêu 2 → 1 phút (đọc lướt), dụng cụ 5 → 4 phút (tên dụng cụ đã có trong bảng từ vựng) – tiết 1 vẫn 45 phút."
     },
 
     /* ===== 5. Cơ sở lí thuyết ===== */
@@ -271,7 +452,7 @@ window.BAI_GIANG = {
 
     /* ===== 6. I. Dụng cụ và thảo luận ===== */
     {
-      phut: 5,
+      phut: 4,
       hd: { vi: "Tiết 1 · I. Hai lực đồng quy", en: "Period 1 · I. Concurrent forces" },
       tieu: { vi: "I. Tổng hợp hai lực đồng quy – Dụng cụ và phương án", en: "I. Adding two concurrent forces – Equipment and method" },
       khoi: [
@@ -385,7 +566,7 @@ window.BAI_GIANG = {
         ["Watch carefully and note the steps.", "Quan sát kĩ và ghi lại các bước."]
       ],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["magnitude", "/ˈmæɡnɪtjuːd/", "độ lớn"], ["vector sum", "/ˈvektə sʌm/", "tổng vectơ"]],
-      meo: "Slide thêm. Mô phỏng PhET kiểm chứng công thức F = √(F₁² + F₂² + 2F₁F₂·cos α) trước khi nhóm đo thật (ở màn Explore 2D, lưới toạ độ cực, vectơ khớp độ lớn nguyên và góc bước 5°, nên dùng 3 và 5 đơn vị thay cho 2,0 N và 2,5 N). Đã tính: 60° → √49 = 7; 90° → √34 ≈ 5,83; 120° → √19 ≈ 4,36. Video chỉ kiểm tra được tiêu đề (oEmbed), chưa xem nội dung: thầy/cô xem trước; video dự phòng cùng chủ đề: “Chuẩn bị dụng cụ thí nghiệm cho bài thực hành tổng hợp lực Vật lí 10 Kết nối tri thức” (kênh VẬT LÍ VÀ LẬP TRÌNH, mã vXtVqD5t89E). Không có mạng: bỏ slide, dùng Bài tập về nhà ở slide 21 (3 N, 5 N, 60°).",
+      meo: "Slide thêm. Mô phỏng PhET kiểm chứng công thức F = √(F₁² + F₂² + 2F₁F₂·cos α) trước khi nhóm đo thật (ở màn Explore 2D, lưới toạ độ cực, vectơ khớp độ lớn nguyên và góc bước 5°, nên dùng 3 và 5 đơn vị thay cho 2,0 N và 2,5 N). Đã tính: 60° → √49 = 7; 90° → √34 ≈ 5,83; 120° → √19 ≈ 4,36. Video chỉ kiểm tra được tiêu đề (oEmbed), chưa xem nội dung: thầy/cô xem trước; video dự phòng cùng chủ đề: “Chuẩn bị dụng cụ thí nghiệm cho bài thực hành tổng hợp lực Vật lí 10 Kết nối tri thức” (kênh VẬT LÍ VÀ LẬP TRÌNH, mã vXtVqD5t89E). Không có mạng: bỏ slide, dùng Bài tập về nhà ở slide 22 (3 N, 5 N, 60°).",
       them: true
     },
 
@@ -666,7 +847,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh một phút."]],
       tu: [["force sensor", "/fɔːs ˈsensə(r)/", "cảm biến lực"], ["training", "/ˈtreɪnɪŋ/", "huấn luyện"], ["input", "/ˈɪnpʊt/", "đầu vào"], ["output", "/ˈaʊtpʊt/", "đầu ra"]],
-      meo: "Theo mục tiêu tích hợp AI của Phụ lục I/III (nhận thức quy trình thu thập, xử lí dữ liệu thực nghiệm tự động, tương tự khâu “huấn luyện” AI) và khung 3439 NLc (thu thập dữ liệu lực – xử lí vectơ số hoá – đánh giá sai số; dùng công cụ tính toán số làm báo cáo), NLd (cấu trúc hệ đo tự động: lực thành phần → hợp lực trên môi trường số). Không cần cảm biến thật: dùng trang tính chung của lớp (slide 10) như “hệ đo” đơn giản."
+      meo: "Theo mục tiêu tích hợp AI của Phụ lục I/III (nhận thức quy trình thu thập, xử lí dữ liệu thực nghiệm tự động, tương tự khâu “huấn luyện” AI) và khung 3439 NLc (thu thập dữ liệu lực – xử lí vectơ số hoá – đánh giá sai số; dùng công cụ tính toán số làm báo cáo), NLd (cấu trúc hệ đo tự động: lực thành phần → hợp lực trên môi trường số). Không cần cảm biến thật: dùng trang tính chung của lớp (slide 11) như “hệ đo” đơn giản."
     },
 
     /* ===== 18. Mẫu báo cáo ===== */
@@ -712,8 +893,8 @@ window.BAI_GIANG = {
             ["concurrent forces", "các lực đồng quy"],
             ["parallelogram rule", "quy tắc hình bình hành"],
             ["parallel forces", "các lực song song"],
-            ["force meter", "lực kế"],
-            ["protractor", "thước đo góc"],
+            ["rubber band", "dây cao su"],
+            ["thread", "dây chỉ"],
             ["relative error", "sai số tỉ đối"],
             ["zero error", "sai số do lệch vạch số 0"]
           ]
@@ -723,7 +904,7 @@ window.BAI_GIANG = {
       hoiGV: [["What does a protractor measure?", "Thước đo góc dùng để đo gì?", "Angles (góc)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép"]],
-      meo: "Thuật ngữ lấy từ trang bài học. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Thuật ngữ lấy từ trang bài học. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): đây là bước kiểm tra nhanh từ vựng cuối bài – 5 cặp lấy đúng từ khoá và nghĩa của bảng từ vựng slide 4 (resultant force, concurrent forces, parallelogram rule, parallel forces, relative error); hai cặp “force meter”, “protractor” đổi thành “rubber band”, “thread” để giữ 5 từ khoá (lực kế, thước đo góc được hỏi lại ở phiếu ra lớp)."
     },
 
     /* ---- Thêm: đúng hay sai ---- */
@@ -768,7 +949,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành báo cáo thực hành theo mẫu (slide 18), nộp kèm tệp bảng tính và ảnh hình bình hành vẽ lại.", en: "Finish the lab report (slide 18) with the spreadsheet file and the photo of the redrawn parallelogram." },
+          { vi: "Hoàn thành báo cáo thực hành theo mẫu (slide 19), nộp kèm tệp bảng tính và ảnh hình bình hành vẽ lại.", en: "Finish the lab report (slide 19) with the spreadsheet file and the photo of the redrawn parallelogram." },
           { vi: "Tính hợp lực của hai lực 3 N và 5 N hợp góc 60°. (Đáp số: √49 = 7 N)", en: "Find the resultant of 3 N and 5 N at 60°. (Answer: √49 = 7 N)" },
           { vi: "Đọc trước Bài 23. Năng lượng. Công cơ học.", en: "Read Lesson 23. Energy. Mechanical work." }
         ] }

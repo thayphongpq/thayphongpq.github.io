@@ -6,7 +6,7 @@
      I.1 Hệ kín (Phiếu học tập số 1) → I.2 Định luật bảo toàn động lượng (Phiếu học tập số 2) →
      II. Các loại va chạm (Phiếu học tập số 3, 4+5: h.1 va chạm đàn hồi, h.2 va chạm mềm) → Luyện tập (giải thích thuyền lùi).
    - Phụ lục I và Phụ lục III: 2 tiết, tuần 29; năng lực số 5.2.NC1b, 5.3.NC1a, 2.4.NC1a; mục tiêu tích hợp AI;
-     khung 3439 NLd, NLa. Phụ lục yêu cầu thêm: chuyển động bằng phản lực (súng giật, tên lửa) → slide 15 (theo SGK và trang bài học).
+     khung 3439 NLd, NLa. Phụ lục yêu cầu thêm: chuyển động bằng phản lực (súng giật, tên lửa) → slide 16 (theo SGK và trang bài học).
    - Trang bài học bai/vl10-b29-bao-toan-dong-luong.json (tên tiếng Anh của bài, thuật ngữ, ví dụ súng, bao cát).
    Hình: dùng lại ../bai/hinh/vl10-b29-va-cham-mem.svg, ../bai/hinh/vl10-b29-phan-luc.svg;
    hình mới tự vẽ trong thư mục vl10-bai29/ (hai-loai-va-cham.svg, mo-hinh-du-bao.svg – sơ đồ minh hoạ, không phải hình SGK).
@@ -22,10 +22,12 @@
    - Ví dụ người nhảy từ thuyền (50 kg, 2 m/s; thuyền 100 kg) và số liệu thí nghiệm ở slide AI là số liệu minh hoạ.
    Rà soát 13/12/2026: tính lại mọi phép tính (ví dụ thuyền, hai xe, Phiếu 3, va chạm đàn hồi 1 kg – 2 kg, đạn – bao cát,
    súng giật, mô hình k ≈ 0,466, hộp quà, bài về nhà) – đều đúng; tiếng Anh: “size” → “magnitude” (3 chỗ); hình: thay 2 hình
-   chung chỉ có tiếng Việt bằng bản sao song ngữ vl10-bai29/va-cham-mem.svg, vl10-bai29/phan-luc.svg; thêm slide 14 thí
+   chung chỉ có tiếng Việt bằng bản sao song ngữ vl10-bai29/va-cham-mem.svg, vl10-bai29/phan-luc.svg; thêm slide 15 thí
    nghiệm (them): PhET Collision Lab (Explore 1D, Elasticity 100% / 0%) + video YouTube “Collisions Demo: Two Carts”
-   (Physics Demos); slide 14–22 cũ thành 15–23, đã sửa các chỗ nhắc số slide; thêm khbd 8 hoạt động.
-   Thầy xem lại: video hai xe lăn cần xem trước để chọn đoạn; tiết 2 (slide 11–22) dự kiến 55 phút kể cả 2 slide thêm (9 phút). */
+   (Physics Demos); các slide sau lùi 1 số, đã sửa các chỗ nhắc số slide; thêm khbd 8 hoạt động (số slide trong ghi chú này
+   đã theo cách đánh số mới, sau khi thêm slide Từ vựng).
+   Thầy xem lại: video hai xe lăn cần xem trước để chọn đoạn; tiết 2 (slide 12–23) dự kiến 54 phút kể cả 2 slide thêm (9 phút).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl10-bai29",
   tomTat: "../#/bai/bai-29-dinh-luat-bao-toan-dong-luong",
@@ -45,86 +47,242 @@ window.BAI_GIANG = {
         { vi: "Ôn Bài 28 (p⃗ = m v⃗, F⃗Δt = Δp⃗) và định luật III Newton; mỗi nhóm một điện thoại/máy tính bảng có mạng để mở mô phỏng và bảng tính chung.", en: "Review Lesson 28 (p⃗ = m v⃗, F⃗Δt = Δp⃗) and Newton's third law; one phone or tablet with Internet per group for the simulation and the shared spreadsheet." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 22) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương (Project 2 “The Water Rocket Challenge” của tài liệu: định luật III Newton, động lượng, năng lượng; báo cáo bằng tiếng Anh). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project (Project 2 “The Water Rocket Challenge” in the guide: Newton's third law, momentum, energy; presented in English). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 22, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "closed system (isolated system)", am: "/kləʊzd ˈsɪstəm/ · /ˈaɪsəleɪtɪd ˈsɪstəm/", nghia: "hệ kín (hệ cô lập)", cau: "A closed system is a group of interacting objects on which no external force acts, or on which the external forces balance out." },
+        { tu: "internal force", am: "/ɪnˈtɜːnl fɔːs/", nghia: "nội lực", cau: "Within a closed system, only internal forces act between the objects, and these obey Newton's third law in action–reaction pairs." },
+        { tu: "law of conservation of momentum", am: "/lɔː əv ˌkɒnsəˈveɪʃn əv məˈmentəm/", nghia: "định luật bảo toàn động lượng", cau: "The law of conservation of momentum states that the total momentum of a closed system is conserved." },
+        { tu: "total momentum", am: "/ˈtəʊtl məˈmentəm/", nghia: "động lượng toàn phần", cau: "The total momentum of a system is the vector sum of the momenta of all the objects in the system." },
+        { tu: "elastic collision", am: "/ɪˈlæstɪk kəˈlɪʒn/", nghia: "va chạm đàn hồi", cau: "In an elastic collision, the colliding objects separate afterwards and the total kinetic energy of the system is conserved." },
+        { tu: "(perfectly) inelastic collision / soft collision", am: "/ˌɪnɪˈlæstɪk kəˈlɪʒn/ · /sɒft kəˈlɪʒn/", nghia: "va chạm mềm (va chạm không đàn hồi)", cau: "In a perfectly inelastic collision, the two objects stick together and move with a common velocity afterwards; the kinetic energy of the system decreases." },
+        { tu: "recoil", am: "/rɪˈkɔɪl/", nghia: "giật lùi, bật ngược", cau: "When a gun fires a bullet, the gun recoils backwards so that the total momentum of the gun–bullet system remains unchanged." },
+        { tu: "stick together", am: "/stɪk təˈɡeðə(r)/", nghia: "dính vào nhau", cau: "In a perfectly inelastic collision, the colliding objects stick together and move with the same velocity afterwards." },
+        { tu: "common velocity", am: "/ˈkɒmən vəˈlɒsəti/", nghia: "vận tốc chung", cau: "After a perfectly inelastic collision, both objects move with a common velocity V." },
+        { tu: "air track (frictionless track)", am: "/eə træk/ · /ˈfrɪkʃnləs træk/", nghia: "đệm khí (đường ray không ma sát)", cau: "An air track provides a nearly frictionless surface, so gliders can be used to test the conservation of momentum in collisions." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Nhận diện và lập luận về hệ kín", en: "Identifying a closed system" }, mau: ["We can treat … as a closed system because the external forces balance out.", "During the collision, the internal forces are much larger than the external forces, so …"] },
+          { chucNang: { vi: "Phát biểu định luật, viết phương trình bảo toàn", en: "Stating the law and writing the conservation equation" }, mau: ["The total momentum before the collision equals the total momentum after the collision.", "We take … as the positive direction, so …"] },
+          { chucNang: { vi: "Phân loại và so sánh va chạm", en: "Classifying and comparing collisions" }, mau: ["This is an elastic collision because the objects separate and the kinetic energy is conserved.", "In an inelastic collision the objects stick together, whereas in an elastic collision they bounce apart."] },
+          { chucNang: { vi: "Giải thích hiện tượng phản lực", en: "Explaining recoil" }, mau: ["The gun recoils because the total momentum of the gun–bullet system must stay zero.", "The minus sign means that the gun moves in the opposite direction to the bullet."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi báo cáo Phiếu học tập số 1–3, đọc to phương trình bảo toàn, giải thích độ lệch số liệu trên bảng tính chung, trả lời câu hỏi tên lửa và phiếu ra lớp.", en: "Ss produce English sentences when they present Worksheets 1–3, read the conservation equation aloud, explain the difference in the shared spreadsheet data, answer the rocket question and complete the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Hệ kín; định luật bảo toàn động lượng m₁v⃗₁ + m₂v⃗₂ = m₁v⃗₁′ + m₂v⃗₂′; va chạm đàn hồi (p và W_đ bảo toàn), va chạm mềm (p bảo toàn, W_đ giảm); chuyển động bằng phản lực V⃗ = −(m/M)v⃗.", en: "Closed systems; the law of conservation of momentum m₁v⃗₁ + m₂v⃗₂ = m₁v⃗₁′ + m₂v⃗₂′; elastic collisions (p and KE conserved) and inelastic collisions (p conserved, KE decreases); jet propulsion V⃗ = −(m/M)v⃗." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để nhận diện hệ kín, phát biểu định luật, phân loại va chạm, giải thích súng giật và tên lửa.", en: "Use the key words and the sentence frames in b) to identify closed systems, state the law, classify collisions and explain gun recoil and rockets." },
+        cognition: { vi: "Suy luận từ định luật III, II Newton đến định luật bảo toàn; tính và so sánh p, W_đ trước – sau; phân tích bài toán hai chiều (vật nổ); đánh giá mô hình dự báo lệch lí thuyết.", en: "Reason from Newton's third and second laws to the conservation law; calculate and compare p and KE before and after; analyse a two-dimensional explosion problem; evaluate a prediction model that disagrees with the theory." },
+        culture: { vi: "An toàn giao thông Việt Nam: xe tải chở quá tải, va chạm xe container với ô tô nhỏ; buộc thuyền trước khi lên bờ; vòi cứu hoả; AI trong phanh khẩn cấp và trách nhiệm của con người.", en: "Road safety in Vietnam: overloaded lorries, a container truck hitting a small car; tying a boat before stepping ashore; fire hoses; AI in emergency braking and human responsibility." }
+      },
+      phieu: {
+        tomTat: [
+          "A closed system (isolated system) is a group of interacting objects on which no external force acts, or on which the external forces balance out; within the system, only internal forces act.",
+          "Law of conservation of momentum: the total momentum of a closed system is conserved: m₁v⃗₁ + m₂v⃗₂ = m₁v⃗₁′ + m₂v⃗₂′.",
+          "In an elastic collision the objects separate and the total kinetic energy is conserved. In a perfectly inelastic collision the objects stick together, move with a common velocity V = (m₁v₁ + m₂v₂)/(m₁ + m₂), and the kinetic energy of the system decreases.",
+          "When a system at rest splits into two parts (a gun and a bullet, a rocket and its exhaust gas), the parts move in opposite directions: V⃗ = −(m/M)v⃗."
+        ],
+        viDu: {
+          de: "A 2 kg cart moving at 6 m/s collides with, and sticks to, a stationary 4 kg cart. Calculate (a) the common velocity of the two carts immediately after the collision, (b) the kinetic energy lost in the collision.",
+          buoc: [
+            "Step 1 – Identify the known values: m = 2 kg, v = 6 m/s, M = 4 kg (at rest). The two carts form a closed system and stick together.",
+            "Step 2 – Write the formulas: mv = (m + M)V, so V = mv/(m + M); KE = ½mv².",
+            "Step 3 – Substitute and conclude: (a) V = (2 × 6)/(2 + 4) = 2 m/s, in the direction of the first cart. (b) KE before = ½ × 2 × 6² = 36 J; KE after = ½ × 6 × 2² = 12 J; KE lost = 36 − 12 = 24 J (converted into heat, sound and deformation)."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "In an elastic collision, besides the total momentum, which other quantity is conserved?", chon: ["The total kinetic energy of the system.", "The velocity of each individual object.", "The mass of each individual object only.", "Nothing else is conserved in an elastic collision."], dung: 0, dap: "A. In an elastic collision, both the total momentum and the total kinetic energy of the system are conserved." },
+          { loai: "dungSai", de: "A fully loaded container truck and a small car (a KIA Morning) have a head-on collision. Decide whether each statement is true or false.", y: [
+            { en: "The force acting on the container truck is smaller than the force acting on the car.", dung: false },
+            { en: "The collision time for the container truck is equal to the collision time for the car.", dung: true },
+            { en: "The magnitude of the change in momentum of the container truck is equal to the magnitude of the change in momentum of the car.", dung: true },
+            { en: "Immediately after the collision, the acceleration of the container truck is equal to the acceleration of the car.", dung: false }
+          ], dap: "a False: by Newton's third law the two forces have equal magnitudes. b True: the two vehicles touch for the same time. c True: Δp = FΔt with equal F and Δt, so the changes in momentum are equal in magnitude (and opposite in direction). d False: a = F/m; the truck has a much larger mass, so its acceleration is much smaller." },
+          { loai: "ghep", de: "Match each situation with the correct description.", cap: [
+            ["Two billiard balls collide and bounce apart.", "An example of an (almost) elastic collision"],
+            ["Two train carriages collide and couple together.", "A perfectly inelastic collision, since the two objects move together afterwards"],
+            ["A firecracker explodes into several pieces in mid-air.", "A closed system in which internal forces (the explosion) redistribute momentum among the pieces"],
+            ["A bullet embeds itself in a block of wood.", "A perfectly inelastic collision in which a lot of kinetic energy is lost to deformation and heat"]
+          ], dap: "Billiard balls – an (almost) elastic collision; train carriages – a perfectly inelastic collision, they move together; firecracker – a closed system, internal forces redistribute momentum; bullet in wood – a perfectly inelastic collision with a large loss of kinetic energy." },
+          { loai: "dien", de: "Fill in the blanks with words from the vocabulary list: In a perfectly inelastic collision, the two objects ______ and move with a ______ velocity. In an ______ collision, the total kinetic energy of the system is conserved. When a gun fires, it ______ backwards.", dap: "stick together; common; elastic; recoils." },
+          { loai: "tinh", de: "A 50 kg student stands at rest on a skateboard and throws a 2 kg ball horizontally forwards at 10 m/s. Ignoring friction, find the velocity of the student just after the throw.", dap: "Take forwards as positive. Total momentum before = 0, so 0 = 2 × 10 + 50 × V → V = −0.4 m/s. The student moves backwards at 0.4 m/s." },
+          { loai: "tinh", de: "A 0.2 kg ball moving at 3 m/s hits a 0.4 kg ball at rest. After the collision, the first ball moves back at 1 m/s. (a) Find the velocity of the second ball. (b) Is the collision elastic? Show your working.", dap: "(a) 0.2 × 3 = 0.2 × (−1) + 0.4 × v₂′ → 0.6 = −0.2 + 0.4 v₂′ → v₂′ = 2 m/s, in the original direction. (b) KE before = ½ × 0.2 × 3² = 0.9 J; KE after = ½ × 0.2 × 1² + ½ × 0.4 × 2² = 0.1 + 0.8 = 0.9 J. The kinetic energy is conserved, so the collision is elastic." },
+          { loai: "tinh", de: "A 1 kg projectile is flying horizontally at 20 m/s at a height of 20 m when it breaks into two fragments of 0.5 kg each. Just after the explosion, fragment 1 moves straight downwards and it hits the ground at 20√5 m/s (about 44.7 m/s). Find the magnitude and direction of the velocity of fragment 2 just after the explosion. Neglect air resistance; g = 10 m/s².", dap: "Fragment 1 just after the explosion: v₁² = (20√5)² − 2gH = 2000 − 400 = 1600 → v₁ = 40 m/s downwards. Momentum is conserved during the explosion. Horizontal: 1 × 20 = 0.5 × v₂ₓ → v₂ₓ = 40 m/s. Vertical: 0 = 0.5 × (−40) + 0.5 × v₂ᵧ → v₂ᵧ = 40 m/s upwards. v₂ = √(40² + 40²) = 40√2 ≈ 56.6 m/s, directed forwards at 45° above the horizontal." },
+          { loai: "giaiThich", de: "Experiment 1: drop a volleyball from a height H and watch how high it bounces. Experiment 2: place a tennis ball on top of the volleyball and drop them together from the same height H. Compare how high the volleyball bounces in the two experiments, and explain why.", dap: "In Experiment 2 the volleyball bounces much lower (and the tennis ball flies up very high). After the volleyball bounces off the ground, it moves up and collides with the tennis ball, which is still moving down. In this collision the volleyball passes momentum and kinetic energy to the light tennis ball, so the volleyball is left with a smaller upward velocity." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 22, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã chỉnh: câu Đúng/Sai ý c ghi rõ “độ lớn” của độ biến thiên động lượng (hai vectơ ngược chiều nên nếu không nói độ lớn thì ý này sai); câu vật nổ dùng 20√5 m/s theo bản PDF (bản Word ghi 20 m/s là sai – khi đó mảnh 1 có vận tốc ban đầu bằng 0, mâu thuẫn đề) và ghi rõ mảnh 2 nặng 0,5 kg; thêm câu điền khuyết, câu ván trượt và câu kiểm tra va chạm đàn hồi; hai câu thiết kế thí nghiệm (Practical experiment 1, bóng tennis – bóng chuyền) rút gọn thành câu giải thích, phần thí nghiệm dùng ở Bài 30."
+      },
+      docCongThuc: [
+        ["m₁v⃗₁ + m₂v⃗₂ = m₁v⃗₁′ + m₂v⃗₂′", "m one v one plus m two v two equals m one v one prime plus m two v two prime", "The total momentum before the interaction equals the total momentum after it."],
+        ["Δp⃗₁ + Δp⃗₂ = 0", "delta p one plus delta p two equals zero", "In a closed system, what one object gains in momentum, the other loses."],
+        ["V = (m₁v₁ + m₂v₂)/(m₁ + m₂)", "V equals m one v one plus m two v two, all over m one plus m two", "The common velocity of two objects after a perfectly inelastic collision."],
+        ["V⃗ = −(m/M)·v⃗", "vector V equals minus m over M times vector v", "The recoil velocity of a gun of mass M firing a bullet of mass m; the minus sign means the opposite direction."],
+        ["kg·m/s", "kilogram metres per second", "The SI unit of momentum."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Nhận diện đúng hệ kín (hoặc coi gần đúng là hệ kín) và nêu được lí do.", en: "Identifies a closed system (or one that can be treated as closed) correctly and gives the reason." },
+          { vi: "Viết đúng phương trình bảo toàn động lượng, chọn chiều dương, chú ý dấu, đổi đơn vị g → kg, km/h → m/s.", en: "Writes the conservation equation correctly, chooses a positive direction, uses the signs and converts g to kg and km/h to m/s." },
+          { vi: "Phân biệt va chạm đàn hồi và va chạm mềm bằng động năng; giải thích được súng giật, tên lửa.", en: "Tells elastic from inelastic collisions using the kinetic energy and explains gun recoil and rockets." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: closed system, total momentum, elastic collision, inelastic collision, recoil.", en: "Uses the key words correctly: closed system, total momentum, elastic collision, inelastic collision, recoil." },
+          { vi: "Đọc đúng phương trình bảo toàn bằng tiếng Anh, nói được câu giải thích theo mẫu “… because …”.", en: "Reads the conservation equation aloud in English and gives an explanation with the frame “… because …”." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Phát biểu định luật bảo toàn động lượng bằng một câu tiếng Anh.", en: "State the law of conservation of momentum in one English sentence." },
+          { vi: "Xe 1 kg chạy 4 m/s va chạm mềm với xe 1 kg đứng yên. Tính vận tốc chung. (Đáp số: 2 m/s)", en: "A 1 kg cart at 4 m/s sticks to a 1 kg cart at rest. Find their common velocity. (Answer: 2 m/s)" },
+          { vi: "Nối từ với nghĩa: elastic collision, recoil, closed system, common velocity.", en: "Match the words with their meanings: elastic collision, recoil, closed system, common velocity." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, khởi động và đặt vấn đề", en: "Warm-up and problem" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, khởi động và đặt vấn đề", en: "Warm-up and problem" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Ôn kiến thức Bài 28; tạo tình huống có vấn đề “vì sao thuyền lùi khi người bước lên bờ”.", en: "Review Lesson 28; raise the question “why does the boat move back when a person steps onto the shore?”." },
         noiDung: { vi: "Mục tiêu, năng lực số và AI; ô chữ 8 hàng ôn Bài 28, từ khoá MOMENTUM; tình huống người bước từ thuyền lên bờ.", en: "Objectives, digital skills and AI; an 8-row crossword reviewing Lesson 28 (keyword MOMENTUM); the boat problem." },
         sanPham: { vi: "Từ khoá MOMENTUM; dự đoán của học sinh về chuyển động của thuyền (ghi ở góc bảng).", en: "The keyword MOMENTUM; students' predictions about the boat (on a corner of the board)." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu (slide 1–3, 4 phút); chia 4 đội chơi ô chữ (slide 4, 6 phút): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm; nêu tình huống thuyền (slide 5, 3 phút).",
-          thucHien: "Các đội chọn hàng, thảo luận 15 giây, đánh vần đáp án bằng tiếng Anh; sau đó thảo luận cặp 1 phút về chiếc thuyền.",
-          baoCao: "Đội đúng mở hàng, cộng điểm; vài cặp nêu dự đoán, lớp chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV ghi dự đoán lên góc bảng, chưa kết luận; dẫn dắt: cần biết động lượng của hệ thay đổi thế nào khi các vật tương tác."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 3 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); chia 4 đội chơi ô chữ (slide 5, 4 phút): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm; nêu tình huống thuyền (slide 6, 3 phút).",
+            en: "T greets the class and introduces the lesson, the objectives, digital skills and AI (slides 1–3, 3 minutes); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T divides the class into 4 teams for the crossword (slide 5, 4 minutes): an answer in English scores 2 points, in Vietnamese 1 point; T presents the boat problem (slide 6, 3 minutes).",
+            noi: [["Good morning, class. Today we learn Lesson 29: the law of conservation of momentum.", "Chào cả lớp. Hôm nay chúng ta học Bài 29: Định luật bảo toàn động lượng."], ["Here is the vocabulary list. Take two minutes to read the third column.", "Đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Let's play a crossword. Choose a row and answer in English.", "Cùng chơi ô chữ. Chọn một hàng và trả lời bằng tiếng Anh."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; các đội chọn hàng, thảo luận 15 giây, đánh vần đáp án bằng tiếng Anh; sau đó thảo luận cặp 1 phút về chiếc thuyền.",
+            en: "Ss read the vocabulary list and repeat the words after T; the teams choose a row, discuss for 15 seconds and spell the answer in English; then Ss discuss the boat problem in pairs for 1 minute.",
+            noi: [["Listen and repeat: conservation, inelastic collision, recoil.", "Nghe và nhắc lại: conservation, inelastic collision, recoil."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]] },
+          baoCao: { vi: "Đội đúng mở hàng, cộng điểm; vài cặp nêu dự đoán, lớp chọn đáp án câu hỏi nhanh.",
+            en: "The team with the right answer opens the row and scores; a few pairs give their predictions and the class chooses the answer to the quick question.",
+            noi: [["What do you think will happen to the boat?", "Các em nghĩ chiếc thuyền sẽ thế nào?"]] },
+          ketLuan: { vi: "GV ghi dự đoán lên góc bảng, chưa kết luận; dẫn dắt: cần biết động lượng của hệ thay đổi thế nào khi các vật tương tác.",
+            en: "T writes the predictions on a corner of the board without concluding; T leads in: we need to know how the momentum of a system changes when the objects interact.",
+            noi: [["Let's keep your predictions here. We will check them later.", "Giữ các dự đoán ở đây. Lát nữa ta kiểm tra."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Hệ kín; định luật bảo toàn động lượng; ví dụ vận dụng", en: "Closed systems; the law of conservation of momentum; examples" }, slide: [6, 10], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Hệ kín; định luật bảo toàn động lượng; ví dụ vận dụng", en: "Closed systems; the law of conservation of momentum; examples" }, slide: [7, 11], tiet: 1,
         mucTieu: { vi: "Nêu được thế nào là hệ kín, nhận diện hệ kín gần đúng trong thực tế; thiết lập và phát biểu định luật bảo toàn động lượng, liên hệ định luật II Newton (F⃗ = Δp⃗/Δt); vận dụng giải bài toán đơn giản.", en: "Say what a closed system is and recognise one in real life; derive and state the law, linked to Newton's second law (F⃗ = Δp⃗/Δt); use it in simple problems." },
         noiDung: { vi: "Phiếu học tập số 1 (3 câu về hệ kín); hai trường hợp coi gần đúng là hệ kín; Phiếu học tập số 2 (từ định luật III, II Newton đến Δp⃗ = 0⃗); m₁v⃗₁ + m₂v⃗₂ = m₁v⃗₁′ + m₂v⃗₂′, 4 bước giải; ví dụ thuyền lùi (−1 m/s) và hai xe dính nhau (1 m/s).", en: "Worksheet 1 (closed systems); two cases treated as closed; Worksheet 2 (from Newton's third and second laws to Δp⃗ = 0⃗); the law and 4 steps; the boat (−1 m/s) and two carts sticking together (1 m/s)." },
         sanPham: { vi: "Phiếu học tập số 1, 2 hoàn chỉnh; định luật và 4 bước giải trong vở; lời giải hai ví dụ; câu trả lời cho tình huống thuyền.", en: "Completed Worksheets 1 and 2; the law and 4 steps in notebooks; solutions to the two examples; the answer to the boat problem." },
         toChuc: {
-          chuyenGiao: "GV giao Phiếu học tập số 1 theo cặp (slide 6, 6 phút), giảng hệ kín gần đúng (slide 7, 4 phút); giao Phiếu học tập số 2 theo nhóm 4 (slide 8, 7 phút); phát biểu định luật (slide 9, 5 phút); giao ví dụ 1, 2 (slide 10, 8 phút).",
-          thucHien: "Học sinh đọc SGK mục I, trả lời phiếu; nhóm biến đổi từng bước từ F⃗₁₂ = −F⃗₂₁ đến Δp⃗₁ + Δp⃗₂ = 0⃗; cá nhân giải ví dụ 2 trước khi xem bảng.",
-          baoCao: "Đại diện cặp/nhóm trình bày phiếu; một học sinh đọc to công thức bằng tiếng Anh (“m one v one plus…”); một học sinh giải ví dụ 2 trên bảng.",
-          ketLuan: "GV chốt định luật và 4 bước giải (xác định hệ kín – chọn chiều dương – p trước = p sau – kết luận chiều); trả lời tình huống thuyền: V⃗ = −(m/M)v⃗, thuyền lùi xa bờ. Hết tiết 1."
+          chuyenGiao: { vi: "GV giao Phiếu học tập số 1 theo cặp (slide 7, 6 phút), giảng hệ kín gần đúng (slide 8, 4 phút); giao Phiếu học tập số 2 theo nhóm 4 (slide 9, 7 phút); phát biểu định luật (slide 10, 5 phút); giao ví dụ 1, 2 (slide 11, 8 phút).",
+            en: "T gives Worksheet 1 to pairs (slide 7, 6 minutes) and explains systems that can be treated as closed (slide 8, 4 minutes); T gives Worksheet 2 to groups of four (slide 9, 7 minutes); T states the law (slide 10, 5 minutes); T gives examples 1 and 2 (slide 11, 8 minutes).",
+            noi: [["Work in pairs. Read Part I and complete Worksheet 1.", "Làm việc theo cặp. Đọc mục I và hoàn thành Phiếu học tập số 1."], ["Now work in groups of four. Use Newton's third law and second law to complete Worksheet 2.", "Bây giờ làm nhóm bốn. Dùng định luật III và II Newton để hoàn thành Phiếu học tập số 2."]] },
+          thucHien: { vi: "Học sinh đọc SGK mục I, trả lời phiếu; nhóm biến đổi từng bước từ F⃗₁₂ = −F⃗₂₁ đến Δp⃗₁ + Δp⃗₂ = 0⃗; cá nhân giải ví dụ 2 trước khi xem bảng.",
+            en: "Ss read Part I of the textbook and answer the worksheet; groups work step by step from F⃗₁₂ = −F⃗₂₁ to Δp⃗₁ + Δp⃗₂ = 0⃗; each student solves example 2 before looking at the board.",
+            noi: [["Start from F one two equals minus F two one.", "Bắt đầu từ F một hai bằng trừ F hai một."], ["You have seven minutes. Please start now.", "Các em có bảy phút. Bắt đầu nào."]] },
+          baoCao: { vi: "Đại diện cặp/nhóm trình bày phiếu; một học sinh đọc to công thức bằng tiếng Anh (“m one v one plus…”); một học sinh giải ví dụ 2 trên bảng.",
+            en: "A representative of each pair or group presents the worksheet; one student reads the formula aloud in English (“m one v one plus…”); one student solves example 2 on the board.",
+            noi: [["Can you read the law aloud in English?", "Em đọc to định luật bằng tiếng Anh được không?"], ["Do you agree with her answer? Why or why not?", "Em có đồng ý với câu trả lời của bạn không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt định luật và 4 bước giải (xác định hệ kín – chọn chiều dương – p trước = p sau – kết luận chiều); trả lời tình huống thuyền: V⃗ = −(m/M)v⃗, thuyền lùi xa bờ. Hết tiết 1.",
+            en: "T finalises the law and the 4 steps (identify the closed system – choose the positive direction – total momentum before = total momentum after – state the direction); T answers the boat problem: V⃗ = −(m/M)v⃗, so the boat moves away from the shore. End of period 1.",
+            noi: [["The total momentum of a closed system is conserved.", "Động lượng toàn phần của một hệ kín được bảo toàn."], ["The minus sign means the boat moves in the opposite direction to the person.", "Dấu trừ nghĩa là thuyền chuyển động ngược chiều với người."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: Va chạm đàn hồi và va chạm mềm; thí nghiệm kiểm chứng", en: "Elastic and inelastic collisions; experiment corner" }, slide: [11, 14], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II: Va chạm đàn hồi và va chạm mềm; thí nghiệm kiểm chứng", en: "Elastic and inelastic collisions; experiment corner" }, slide: [12, 15], tiet: 2,
         mucTieu: { vi: "Phân biệt va chạm đàn hồi và va chạm mềm qua động lượng, động năng; giải bài toán va chạm (cơ bản và kết hợp cơ năng); kiểm chứng định luật bằng mô phỏng và video.", en: "Tell elastic from inelastic collisions using momentum and kinetic energy; solve collision problems (basic and combined with mechanical energy); test the law with a simulation and a video." },
         noiDung: { vi: "Phiếu học tập số 3 (h.1, h.2: p và W_đ trước, sau); định nghĩa hai loại va chạm, v = (m₁v₁ + m₂v₂)/(m₁ + m₂); bài va chạm đàn hồi (v₂′ = 2 m/s); đạn găm bao cát (2 m/s; 0,2 m); PhET Collision Lab và video hai xe lăn.", en: "Worksheet 3 (h.1, h.2: p and KE before and after); the two kinds of collision, v = (m₁v₁ + m₂v₂)/(m₁ + m₂); an elastic problem (v₂′ = 2 m/s); the bullet and sandbag (2 m/s; 0.2 m); PhET Collision Lab and the two-cart video." },
         sanPham: { vi: "Bảng số liệu Phiếu học tập số 3; bảng so sánh hai loại va chạm; lời giải bài đạn – bao cát; dự đoán được mô phỏng xác nhận (−1 m/s, 2 m/s; 1 m/s, mất 3 J).", en: "The Worksheet 3 table; the comparison of the two collisions; the sandbag solution; predictions confirmed by the simulation (−1 m/s, 2 m/s; 1 m/s, 3 J lost)." },
         toChuc: {
-          chuyenGiao: "GV chia nhóm 1, 2 làm hình h.1, nhóm 3, 4 làm hình h.2 (slide 11, 6 phút); chốt định nghĩa và giao bài va chạm đàn hồi (slide 12, 6 phút); giao bài đạn – bao cát (slide 13, 5 phút); slide 14 (phần thêm, 5 phút): yêu cầu dự đoán trước khi chạy mô phỏng và xem video.",
-          thucHien: "Nhóm tính p, W_đ trước và sau, ghi lên bảng phụ; cá nhân giải bài đạn – bao cát (đổi 10 g = 0,01 kg); học sinh ghi dự đoán, quan sát số liệu trên mô phỏng khi đổi Elasticity 100% → 0%.",
-          baoCao: "Đại diện nhóm 1 và nhóm 3 trình bày, lớp so sánh hai cột; một học sinh giải bài bao cát; cả lớp đọc to số liệu mô phỏng bằng tiếng Anh.",
-          ketLuan: "GV chốt: động lượng của hệ kín luôn bảo toàn; va chạm đàn hồi bảo toàn cả động năng, va chạm mềm động năng giảm (chuyển thành nhiệt, biến dạng). Thiếu giờ thì bỏ slide 14 hoặc chỉ chạy mô phỏng."
+          chuyenGiao: { vi: "GV chia nhóm 1, 2 làm hình h.1, nhóm 3, 4 làm hình h.2 (slide 12, 6 phút); chốt định nghĩa và giao bài va chạm đàn hồi (slide 13, 6 phút); giao bài đạn – bao cát (slide 14, 5 phút); slide 15 (phần thêm, 5 phút): yêu cầu dự đoán trước khi chạy mô phỏng và xem video.",
+            en: "T asks groups 1 and 2 to work on picture h.1 and groups 3 and 4 on picture h.2 (slide 12, 6 minutes); T finalises the definitions and gives the elastic collision problem (slide 13, 6 minutes); T gives the bullet-and-sandbag problem (slide 14, 5 minutes); slide 15 (extra, 5 minutes): T asks Ss to predict before running the simulation and playing the video.",
+            noi: [["Groups 1 and 2, look at picture h.1. Groups 3 and 4, look at picture h.2.", "Nhóm 1, 2 xem hình h.1. Nhóm 3, 4 xem hình h.2."], ["Calculate the total momentum and the kinetic energy before and after the collision.", "Tính động lượng toàn phần và động năng trước và sau va chạm."]] },
+          thucHien: { vi: "Nhóm tính p, W_đ trước và sau, ghi lên bảng phụ; cá nhân giải bài đạn – bao cát (đổi 10 g = 0,01 kg); học sinh ghi dự đoán, quan sát số liệu trên mô phỏng khi đổi Elasticity 100% → 0%.",
+            en: "Groups calculate p and the kinetic energy before and after and write them on a mini-board; each student solves the bullet-and-sandbag problem (convert 10 g = 0.01 kg); Ss write a prediction and watch the data in the simulation when Elasticity changes from 100% to 0%.",
+            noi: [["Remember to convert grams into kilograms.", "Nhớ đổi gam ra kilôgam."], ["Let's make a prediction before we run the simulation.", "Hãy dự đoán trước khi chạy mô phỏng."]] },
+          baoCao: { vi: "Đại diện nhóm 1 và nhóm 3 trình bày, lớp so sánh hai cột; một học sinh giải bài bao cát; cả lớp đọc to số liệu mô phỏng bằng tiếng Anh.",
+            en: "Representatives of groups 1 and 3 present and the class compares the two columns; one student solves the sandbag problem; the class reads the simulation data aloud in English.",
+            noi: [["Is the kinetic energy the same before and after? What about the momentum?", "Động năng trước và sau có bằng nhau không? Còn động lượng thì sao?"]] },
+          ketLuan: { vi: "GV chốt: động lượng của hệ kín luôn bảo toàn; va chạm đàn hồi bảo toàn cả động năng, va chạm mềm động năng giảm (chuyển thành nhiệt, biến dạng). Thiếu giờ thì bỏ slide 15 hoặc chỉ chạy mô phỏng.",
+            en: "T concludes: the momentum of a closed system is always conserved; in an elastic collision the kinetic energy is also conserved, in an inelastic collision the kinetic energy decreases (it becomes heat and deformation). If time is short, T skips slide 15 or only runs the simulation.",
+            noi: [["In an elastic collision, both momentum and kinetic energy are conserved.", "Trong va chạm đàn hồi, cả động lượng và động năng đều được bảo toàn."], ["In an inelastic collision, the objects stick together and the kinetic energy decreases.", "Trong va chạm mềm, các vật dính vào nhau và động năng giảm."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức III: Chuyển động bằng phản lực – súng giật, tên lửa", en: "Jet propulsion: gun recoil and rockets" }, slide: [15, 15], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức III: Chuyển động bằng phản lực – súng giật, tên lửa", en: "Jet propulsion: gun recoil and rockets" }, slide: [16, 16], tiet: 2,
         mucTieu: { vi: "Giải thích nguyên lí chuyển động của tên lửa, súng bị giật khi bắn bằng định luật bảo toàn động lượng.", en: "Explain gun recoil and rocket motion with the law of conservation of momentum." },
         noiDung: { vi: "m·v⃗ + M·V⃗ = 0⃗ → V⃗ = −(m/M)v⃗; súng 4 kg bắn đạn 20 g, 600 m/s → giật lùi 3 m/s; tên lửa bay trong chân không; thả bóng bay.", en: "m·v⃗ + M·V⃗ = 0⃗ → V⃗ = −(m/M)v⃗; a 4 kg gun fires a 20 g bullet at 600 m/s and recoils at 3 m/s; rockets in space; the balloon demo." },
         sanPham: { vi: "Lời giải bài súng giật (động lượng đạn 12 kg·m/s, súng −12 kg·m/s); giải thích vì sao tì chặt báng súng, vì sao tên lửa không cần không khí.", en: "The recoil solution (bullet 12 kg m/s, gun −12 kg m/s); explanations of holding the gun tightly and why rockets need no air." },
         toChuc: {
-          chuyenGiao: "GV thả một quả bóng bay đã thổi căng, hỏi “Why does it fly forwards?”; giao bài súng giật lùi theo cặp (slide 15, 6 phút).",
-          thucHien: "Học sinh quan sát bóng bay, giải bài súng giật, trả lời câu hỏi nhanh về tì báng súng.",
-          baoCao: "Một cặp trình bày lời giải; học sinh trả lời câu hỏi tên lửa bằng tiếng Anh ngắn (“It pushes the gas backwards”).",
-          ketLuan: "GV chốt: hệ ban đầu đứng yên tách thành hai phần thì hai phần chuyển động ngược chiều, V = mv/M; tên lửa bay được trong vũ trụ."
+          chuyenGiao: { vi: "GV thả một quả bóng bay đã thổi căng, hỏi “Why does it fly forwards?”; giao bài súng giật lùi theo cặp (slide 16, 5 phút).",
+            en: "T releases a blown-up balloon and asks “Why does it fly forwards?”; T gives the gun recoil problem to pairs (slide 16, 5 minutes).",
+            noi: [["Look at this balloon. Why does it fly forwards?", "Nhìn quả bóng bay này. Vì sao nó bay về phía trước?"], ["Work in pairs. Calculate the recoil velocity of the gun.", "Làm việc theo cặp. Tính vận tốc giật lùi của súng."]] },
+          thucHien: { vi: "Học sinh quan sát bóng bay, giải bài súng giật, trả lời câu hỏi nhanh về tì báng súng.",
+            en: "Ss watch the balloon, solve the recoil problem and answer the quick question about holding the gun tightly against the shoulder.",
+            noi: [["Before the shot, the total momentum is zero.", "Trước khi bắn, động lượng toàn phần bằng không."]] },
+          baoCao: { vi: "Một cặp trình bày lời giải; học sinh trả lời câu hỏi tên lửa bằng tiếng Anh ngắn (“It pushes the gas backwards”).",
+            en: "One pair presents the solution; Ss answer the rocket question in short English sentences (“It pushes the gas backwards”).",
+            noi: [["How does a rocket move in space?", "Tên lửa chuyển động trong vũ trụ thế nào?"]] },
+          ketLuan: { vi: "GV chốt: hệ ban đầu đứng yên tách thành hai phần thì hai phần chuyển động ngược chiều, V = mv/M; tên lửa bay được trong vũ trụ.",
+            en: "T concludes: when a system at rest splits into two parts, the parts move in opposite directions, V = mv/M; a rocket can fly in space.",
+            noi: [["The gun recoils because the total momentum must stay zero.", "Súng giật lùi vì động lượng toàn phần phải luôn bằng không."]] }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: khảo sát va chạm bằng mô phỏng, bảng tính chung; mô hình dự báo và hệ thống an toàn", en: "Digital skills and AI" }, slide: [16, 17], tiet: 2,
+      { ten: { vi: "Năng lực số và tích hợp AI: khảo sát va chạm bằng mô phỏng, bảng tính chung; mô hình dự báo và hệ thống an toàn", en: "Digital skills and AI" }, slide: [17, 18], tiet: 2,
         mucTieu: { vi: "Dùng mô phỏng PhET khảo sát va chạm, nhận diện điều kiện hệ kín (5.2.NC1b); thu thập, xử lí số liệu phản lực (5.3.NC1a); cộng tác qua bảng tính trực tuyến (2.4.NC1a); chỉnh tham số mô hình dự báo cho khớp lí thuyết (NLd); phân tích vai trò hệ thống AI an toàn (NLa).", en: "Use PhET to study collisions; collect and process jet-propulsion data; work together in an online spreadsheet; adjust a prediction model's parameter; discuss AI safety systems." },
         noiDung: { vi: "Nhiệm vụ 4 bước với PhET và bảng tính chung; thí nghiệm hai xe đồ chơi đẩy nhau (m₁s₁ ≈ m₂s₂); mô hình v′ = k·v₁ (k đo ≈ 0,47; lí thuyết 0,5); phanh khẩn cấp tự động, điều khiển quỹ đạo tên lửa.", en: "The 4-step PhET and spreadsheet task; two toy carts pushed apart (m₁s₁ ≈ m₂s₂); the model v′ = k·v₁ (measured k ≈ 0.47, theory 0.5); automatic emergency braking and rocket guidance." },
         sanPham: { vi: "Trang tính của từng nhóm (p trước, p sau, W_đ); nhận xét vì sao k đo nhỏ hơn 0,5; ý kiến nhóm về trách nhiệm của người lái khi có hệ thống AI.", en: "Each group's sheet (p before, p after, KE); a comment on why the measured k is below 0.5; the group's view on drivers' responsibility with AI systems." },
         toChuc: {
-          chuyenGiao: "GV giao nhiệm vụ PhET + bảng tính (slide 16, 5 phút; mỗi nhóm một trang tính) và nhiệm vụ mô hình dự báo (slide 17, 5 phút). Lớp không có mạng: GV chiếu mô phỏng, dùng số liệu slide 11–12 và bảng giấy.",
-          thucHien: "Nhóm đặt Elasticity 100% và 0%, ghi số liệu, tính trên bảng tính; đọc sơ đồ mô hình, giải thích độ lệch 7%; thảo luận câu hỏi “should we trust a model that disagrees with the law?”.",
-          baoCao: "Nhóm chiếu trang tính hoặc đọc kết quả; đại diện nêu nguyên nhân sai lệch (ma sát) và ý kiến về phanh tự động.",
-          ketLuan: "GV nhấn mạnh trung thực với số liệu: không sửa số cho khớp lí thuyết mà giải thích sai lệch; AI hỗ trợ nhưng con người chịu trách nhiệm. Thiếu giờ: giao phần bảng tính về nhà."
+          chuyenGiao: { vi: "GV giao nhiệm vụ PhET + bảng tính (slide 17, 5 phút; mỗi nhóm một trang tính) và nhiệm vụ mô hình dự báo (slide 18, 5 phút). Lớp không có mạng: GV chiếu mô phỏng, dùng số liệu slide 12–13 và bảng giấy.",
+            en: "T gives the PhET and spreadsheet task (slide 17, 5 minutes; one sheet per group) and the prediction model task (slide 18, 5 minutes). Classes without Internet: T shows the simulation and Ss use the data on slides 12–13 and a paper table.",
+            noi: [["Open the simulation. Set the elasticity to one hundred percent, then to zero percent.", "Mở mô phỏng. Đặt độ đàn hồi 100%, rồi 0%."], ["Type your data into your group's sheet.", "Nhập số liệu vào trang tính của nhóm."]] },
+          thucHien: { vi: "Nhóm đặt Elasticity 100% và 0%, ghi số liệu, tính trên bảng tính; đọc sơ đồ mô hình, giải thích độ lệch 7%; thảo luận câu hỏi “should we trust a model that disagrees with the law?”.",
+            en: "Groups set Elasticity to 100% and 0%, record the data and calculate in the spreadsheet; they read the model diagram and explain the 7% difference; they discuss the question “should we trust a model that disagrees with the law?”.",
+            noi: [["Why is the measured k smaller than nought point five?", "Vì sao k đo được nhỏ hơn 0,5?"]] },
+          baoCao: { vi: "Nhóm chiếu trang tính hoặc đọc kết quả; đại diện nêu nguyên nhân sai lệch (ma sát) và ý kiến về phanh tự động.",
+            en: "Groups show their sheet or read their results; a representative gives the cause of the difference (friction) and the group's view on automatic braking.",
+            noi: [["I think the difference is because of friction.", "Em nghĩ sai lệch là do ma sát."]] },
+          ketLuan: { vi: "GV nhấn mạnh trung thực với số liệu: không sửa số cho khớp lí thuyết mà giải thích sai lệch; AI hỗ trợ nhưng con người chịu trách nhiệm. Thiếu giờ: giao phần bảng tính về nhà.",
+            en: "T stresses honesty with data: do not change the numbers to fit the theory, explain the difference instead; AI helps, but people are responsible. If time is short, the spreadsheet part becomes homework.",
+            noi: [["Never change your data to fit the theory. Explain the difference.", "Không bao giờ sửa số liệu cho khớp lí thuyết. Hãy giải thích sai lệch."]] }
         } },
-      { ten: { vi: "Luyện tập: trò chơi hộp quà bí mật", en: "Practice: mystery boxes" }, slide: [18, 18], tiet: 2,
+      { ten: { vi: "Luyện tập: trò chơi hộp quà bí mật", en: "Practice: mystery boxes" }, slide: [19, 19], tiet: 2,
         mucTieu: { vi: "Vận dụng định luật vào bài toán va chạm, giật lùi; củng cố từ vựng tiếng Anh.", en: "Use the law in collision and recoil problems; practise the English words." },
         noiDung: { vi: "8 hộp: động lượng hòn đá (100 kg·m/s), hệ kín, va chạm mềm (1 m/s; 8 J → 2 J), trao đổi vận tốc, súng giật (1 m/s), đọc công thức, tên lửa.", en: "8 boxes: the stone (100 kg m/s), closed system, an inelastic collision (1 m/s; 8 J → 2 J), swapping velocities, recoil (1 m/s), reading the formula, rockets." },
         sanPham: { vi: "Đáp án các hộp; điểm các đội.", en: "Box answers; team scores." },
         toChuc: {
-          chuyenGiao: "GV tổ chức trò chơi 4 đội (slide 18, 5 phút): mỗi đội chọn hộp, có 20 giây thảo luận.",
-          thucHien: "Đội giải nhanh trên giấy nháp, trả lời bằng tiếng Anh hoặc tiếng Việt.",
-          baoCao: "Đội trả lời; trả lời tiếng Anh đúng được 2 điểm.",
-          ketLuan: "GV sửa lỗi thường gặp: quên đổi km/h, g; quên dấu khi hai vật ngược chiều; dùng bảo toàn động năng cho va chạm mềm."
+          chuyenGiao: { vi: "GV tổ chức trò chơi 4 đội (slide 19, 5 phút): mỗi đội chọn hộp, có 20 giây thảo luận.",
+            en: "T organises the game for 4 teams (slide 19, 5 minutes): each team chooses a box and has 20 seconds to discuss.",
+            noi: [["Choose a box. You have twenty seconds to discuss with your team.", "Chọn một hộp. Các em có hai mươi giây để bàn với đội."]] },
+          thucHien: { vi: "Đội giải nhanh trên giấy nháp, trả lời bằng tiếng Anh hoặc tiếng Việt.",
+            en: "Teams solve quickly on scrap paper and answer in English or Vietnamese." },
+          baoCao: { vi: "Đội trả lời; trả lời tiếng Anh đúng được 2 điểm.",
+            en: "A team answers; a correct answer in English scores 2 points.",
+            noi: [["Can you say it in English?", "Em nói bằng tiếng Anh được không?"]] },
+          ketLuan: { vi: "GV sửa lỗi thường gặp: quên đổi km/h, g; quên dấu khi hai vật ngược chiều; dùng bảo toàn động năng cho va chạm mềm.",
+            en: "T corrects common mistakes: forgetting to convert km/h and grams; forgetting the signs when two objects move in opposite directions; using conservation of kinetic energy for an inelastic collision.",
+            noi: [["Almost right – check your units.", "Gần đúng rồi – kiểm tra lại đơn vị."]] }
         } },
-      { ten: { vi: "Vận dụng: động lượng trong giao thông và thể thao", en: "Real life: momentum on the road and in sport" }, slide: [19, 19], tiet: 2,
+      { ten: { vi: "Vận dụng: động lượng trong giao thông và thể thao", en: "Real life: momentum on the road and in sport" }, slide: [20, 20], tiet: 2,
         mucTieu: { vi: "Giải thích hiện tượng trong an toàn giao thông, thể thao bằng định luật; ý thức trách nhiệm khi tham gia giao thông.", en: "Explain road safety and sport with the law; be responsible on the road." },
         noiDung: { vi: "Xe chở quá tải, bi-a/bowling, buộc thuyền trước khi lên bờ, vòi cứu hoả.", en: "Overloaded lorries, snooker and bowling, tying a boat before stepping off, fire hoses." },
         sanPham: { vi: "Mỗi học sinh nêu một ví dụ động lượng trong đời sống; đáp án câu hỏi buộc thuyền.", en: "Each student gives one real-life example; the answer about tying the boat." },
         toChuc: {
-          chuyenGiao: "GV chiếu các ví dụ (slide 19, 3 phút), yêu cầu: “Tell your partner one example of momentum in your life.”",
-          thucHien: "Học sinh thảo luận cặp 1 phút, chọn đáp án câu hỏi nhanh.",
-          baoCao: "Hai, ba học sinh trả lời bằng tiếng Anh ngắn.",
-          ketLuan: "GV chốt: không chở quá tải, đi đúng tốc độ; liên hệ trách nhiệm khi tham gia giao thông."
+          chuyenGiao: { vi: "GV chiếu các ví dụ (slide 20, 3 phút), yêu cầu: “Tell your partner one example of momentum in your life.”",
+            en: "T shows the examples (slide 20, 3 minutes) and asks: “Tell your partner one example of momentum in your life.”",
+            noi: [["Tell your partner one example of momentum in your life.", "Kể cho bạn bên cạnh một ví dụ về động lượng trong đời sống."]] },
+          thucHien: { vi: "Học sinh thảo luận cặp 1 phút, chọn đáp án câu hỏi nhanh.",
+            en: "Ss discuss in pairs for 1 minute and choose the answer to the quick question." },
+          baoCao: { vi: "Hai, ba học sinh trả lời bằng tiếng Anh ngắn.",
+            en: "Two or three Ss answer in short English sentences.",
+            noi: [["Why should you tie a boat before you step onto the shore?", "Vì sao nên buộc thuyền trước khi bước lên bờ?"]] },
+          ketLuan: { vi: "GV chốt: không chở quá tải, đi đúng tốc độ; liên hệ trách nhiệm khi tham gia giao thông.",
+            en: "T concludes: do not overload vehicles and keep to the speed limit; T links this to our responsibility on the road.",
+            noi: [["A heavy, fast vehicle has a large momentum. Be careful on the road.", "Xe nặng, chạy nhanh có động lượng lớn. Hãy cẩn thận khi tham gia giao thông."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [20, 23], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [21, 24], tiet: 2,
         mucTieu: { vi: "Hệ thống kiến thức, thuật ngữ; kiểm tra nhanh; giao dự án nhóm và bài tập.", en: "Sum up knowledge and vocabulary; quick check; give the group project and homework." },
         noiDung: { vi: "Ghép thẻ Anh – Việt; đúng/sai (phần thêm); Ghi nhớ; dự án nhóm trên tài liệu trực tuyến; bài tập về nhà (đáp số 1 m/s theo chiều xe 3 kg).", en: "Match the cards; true or false (extra); Remember box; a group project on a shared online document; homework (1 m/s, in the 3 kg cart's direction)." },
         sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà.", en: "Game results; homework written down." },
         toChuc: {
-          chuyenGiao: "GV tổ chức ghép thẻ (slide 20, 3 phút), đúng/sai nếu còn giờ (slide 21, 4 phút); chiếu tổng kết (slide 22, 2 phút).",
-          thucHien: "Mỗi đội cử một bạn lên ghép, đọc to từ tiếng Anh; cả lớp giơ thẻ Đúng/Sai, sửa câu sai.",
-          baoCao: "Đội nhanh, đúng được khen.",
-          ketLuan: "GV tổng kết, giao dự án nhóm (2.4.NC1a), hoàn thành bảng tính, bài tập; dặn đọc trước Bài 30 (thực hành); chào lớp (slide 23)."
+          chuyenGiao: { vi: "GV tổ chức ghép thẻ (slide 21, 3 phút) – kiểm tra nhanh từ khoá của bảng từ vựng; đúng/sai nếu còn giờ (slide 22, 4 phút); chiếu tổng kết (slide 23, 2 phút).",
+            en: "T organises the card-matching game (slide 21, 3 minutes) as a quick check of the key words in the vocabulary list; true or false if there is time (slide 22, 4 minutes); T shows the summary (slide 23, 2 minutes).",
+            noi: [["Let's check the key words. Come to the board and match the cards.", "Cùng kiểm tra từ khoá. Em lên bảng ghép các thẻ."]] },
+          thucHien: { vi: "Mỗi đội cử một bạn lên ghép, đọc to từ tiếng Anh; cả lớp giơ thẻ Đúng/Sai, sửa câu sai.",
+            en: "Each team sends one student to match the cards and read the English word aloud; the class shows TRUE/FALSE cards and corrects the false statements.",
+            noi: [["Read the English word aloud before you match it.", "Đọc to từ tiếng Anh trước khi ghép."]] },
+          baoCao: { vi: "Đội nhanh, đúng được khen.",
+            en: "The fastest team with correct answers is praised.",
+            noi: [["Well done! That's exactly right.", "Giỏi lắm! Hoàn toàn chính xác."]] },
+          ketLuan: { vi: "GV tổng kết, giao dự án nhóm (2.4.NC1a), hoàn thành bảng tính, bài tập; dặn đọc trước Bài 30 (thực hành); chào lớp (slide 24).",
+            en: "T sums up and gives the group project (2.4.NC1a), the spreadsheet to finish and the homework problem; T asks Ss to read Lesson 30 (practical) before the next lesson; T says goodbye (slide 24).",
+            noi: [["To sum up, the total momentum of a closed system is conserved.", "Tóm lại, động lượng toàn phần của hệ kín được bảo toàn."], ["For homework, please do the problem on the slide. See you next time.", "Về nhà làm bài tập trên slide. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -149,7 +307,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["momentum", "/məˈmentəm/", "động lượng"], ["conservation", "/ˌkɒnsəˈveɪʃn/", "sự bảo toàn"], ["law", "/lɔː/", "định luật"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 29). Tiết 1: khởi động (ô chữ ôn Bài 28), đặt vấn đề, I.1 Hệ kín, I.2 Định luật bảo toàn động lượng, ví dụ (slide 1–10). Tiết 2: II. Va chạm đàn hồi và va chạm mềm, chuyển động bằng phản lực, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 11–22). Nếu thiếu giờ: hoạt động PhET (slide 16) giao nhóm làm ở nhà, nộp bảng tính chung; slide 14 (thí nghiệm) và slide 21 là phần thêm. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 29). Tiết 1: từ vựng (slide 4), khởi động (ô chữ ôn Bài 28), đặt vấn đề, I.1 Hệ kín, I.2 Định luật bảo toàn động lượng, ví dụ (slide 1–11). Tiết 2: II. Va chạm đàn hồi và va chạm mềm, chuyển động bằng phản lực, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 12–23). Nếu thiếu giờ: hoạt động PhET (slide 17) giao nhóm làm ở nhà, nộp bảng tính chung; slide 15 (thí nghiệm) và slide 22 là phần thêm. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -176,12 +334,12 @@ window.BAI_GIANG = {
       hoiGV: [["Can you guess: does a rocket need air to push on?", "Em thử đoán: tên lửa có cần không khí để đẩy vào không?", "No – we will see why today (không, hôm nay sẽ rõ)."]],
       lenh: [["Read the objectives after me.", "Đọc mục tiêu theo thầy/cô."]],
       tu: [["closed system", "/kləʊzd ˈsɪstəm/", "hệ kín"], ["collision", "/kəˈlɪʒn/", "va chạm"], ["recoil", "/rɪˈkɔɪl/", "giật lùi"]],
-      meo: "Mục tiêu rút gọn từ “Yêu cầu cần đạt” của Phụ lục I, giữ đúng ý. Ý “thiết kế phương án thí nghiệm xác định động lượng trước và sau va chạm” sẽ làm kĩ ở Bài 30 (thực hành); ở bài này chỉ giới thiệu qua mô phỏng (slide 14, 16) – theo phụ lục."
+      meo: "Mục tiêu rút gọn từ “Yêu cầu cần đạt” của Phụ lục I, giữ đúng ý. Ý “thiết kế phương án thí nghiệm xác định động lượng trước và sau va chạm” sẽ làm kĩ ở Bài 30 (thực hành); ở bài này chỉ giới thiệu qua mô phỏng (slide 15, 17) – theo phụ lục."
     },
 
     /* ===== 3. Năng lực số và AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
       tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
       khoi: [
@@ -202,12 +360,50 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Have you ever used a PhET simulation?", "Em đã từng dùng mô phỏng PhET chưa?", "Yes/No – free simulations for physics (mô phỏng miễn phí)."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "sự dự báo"], ["parameter", "/pəˈræmɪtə(r)/", "tham số"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.2.NC1b, 5.3.NC1a, 2.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLd, NLa). Thực hiện ở slide 15 (phản lực), slide 16 (PhET + bảng tính chung) và slide 17 (mô hình dự báo, hệ thống an toàn)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.2.NC1b, 5.3.NC1a, 2.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLd, NLa). Thực hiện ở slide 16 (phản lực), slide 17 (PhET + bảng tính chung) và slide 18 (mô hình dự báo, hệ thống an toàn)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["closed system (isolated system)", "hệ kín (hệ cô lập)", "A closed system is a group of interacting objects on which no external force acts, or on which the external forces balance out."],
+            ["internal force", "nội lực", "Within a closed system, only internal forces act between the objects, and these obey Newton's third law in action–reaction pairs."],
+            ["law of conservation of momentum", "định luật bảo toàn động lượng", "The law of conservation of momentum states that the total momentum of a closed system is conserved."],
+            ["total momentum", "động lượng toàn phần", "The total momentum of a system is the vector sum of the momenta of all the objects in the system."],
+            ["elastic collision", "va chạm đàn hồi", "In an elastic collision, the colliding objects separate afterwards and the total kinetic energy of the system is conserved."],
+            ["(perfectly) inelastic collision / soft collision", "va chạm mềm (va chạm không đàn hồi)", "In a perfectly inelastic collision, the two objects stick together and move with a common velocity afterwards; the kinetic energy of the system decreases."],
+            ["recoil", "giật lùi, bật ngược", "When a gun fires a bullet, the gun recoils backwards so that the total momentum of the gun–bullet system remains unchanged."],
+            ["stick together", "dính vào nhau", "In a perfectly inelastic collision, the colliding objects stick together and move with the same velocity afterwards."],
+            ["common velocity", "vận tốc chung", "After a perfectly inelastic collision, both objects move with a common velocity V."],
+            ["air track (frictionless track)", "đệm khí (đường ray không ma sát)", "An air track provides a nearly frictionless surface, so gliders can be used to test the conservation of momentum in collisions."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Ta coi hai xe là một hệ kín vì ngoại lực cân bằng nhau.”", en: "Useful language: “We treat the two carts as a closed system because the external forces balance out.”" },
+          { vi: "Mẫu câu: “Động lượng toàn phần trước va chạm bằng động lượng toàn phần sau va chạm.”", en: "Useful language: “The total momentum before the collision equals the total momentum after the collision.”" },
+          { vi: "Mẫu câu: “Đây là va chạm mềm vì hai vật dính vào nhau và chuyển động với vận tốc chung.”", en: "Useful language: “This is an inelastic collision because the two objects stick together and move with a common velocity.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: conservation, inelastic collision, recoil.", "Nghe và nhắc lại: conservation, inelastic collision, recoil."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “hệ kín”?", "Từ nào có nghĩa là “hệ kín”?", "Closed system (isolated system)."], ["Two carts hit and stick together. Is it an elastic or an inelastic collision?", "Hai xe va chạm rồi dính vào nhau. Đó là va chạm đàn hồi hay va chạm mềm?", "An inelastic (soft) collision – va chạm mềm."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["conservation", "/ˌkɒnsəˈveɪʃn/", "sự bảo toàn"], ["inelastic collision", "/ˌɪnɪˈlæstɪk kəˈlɪʒn/", "va chạm mềm"], ["recoil", "/rɪˈkɔɪl/", "giật lùi"], ["internal force", "/ɪnˈtɜːnl fɔːs/", "nội lực"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (conservation, inelastic, recoil); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: closed system, internal force, law of conservation of momentum, elastic collision, inelastic collision, recoil). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 22 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
     {
-      phut: 6,
+      phut: 4,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi ô chữ: ôn Bài 28 – Động lượng", en: "Crossword: review Lesson 28 – Momentum" },
       khoi: [
@@ -238,7 +434,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Let's divide the class into four teams.", "Cả lớp chia thành bốn đội."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]],
       tu: [["impulse", "/ˈɪmpʌls/", "xung lượng"], ["net force", "/net fɔːs/", "lực tổng hợp"]],
-      meo: "PowerPoint của thầy khởi động bằng “Vòng quay may mắn” (6 câu ôn Bài 28: định nghĩa động lượng, đơn vị kg·m/s, vectơ cùng hướng vận tốc, công thức p = mv, tính động lượng hòn đá). Ở đây chuyển các ý đó thành ô chữ tiếng Anh 8 hàng, từ khoá MOMENTUM; câu tính động lượng hòn đá đưa vào Hộp quà (slide 18). Nếu muốn giữ đúng trò vòng quay, thầy/cô dùng PowerPoint gốc."
+      meo: "PowerPoint của thầy khởi động bằng “Vòng quay may mắn” (6 câu ôn Bài 28: định nghĩa động lượng, đơn vị kg·m/s, vectơ cùng hướng vận tốc, công thức p = mv, tính động lượng hòn đá). Ở đây chuyển các ý đó thành ô chữ tiếng Anh 8 hàng, từ khoá MOMENTUM; câu tính động lượng hòn đá đưa vào Hộp quà (slide 19). Nếu muốn giữ đúng trò vòng quay, thầy/cô dùng PowerPoint gốc. Rà soát theo tài liệu tập huấn (13/12/2026): ô chữ giảm 6 → 4 phút (mở khoảng 5 hàng, các hàng còn lại GV đọc nhanh đáp án) và slide 3 giảm 2 → 1 phút để dành 4 phút cho slide Từ vựng (slide 4); tiết 2 giảm slide 16 (phản lực) 6 → 5 phút để tiết 2 đủ 45 phút."
     },
 
     /* ===== 5. Đặt vấn đề ===== */
@@ -257,7 +453,7 @@ window.BAI_GIANG = {
             { vi: "Vẫn đứng yên", en: "It stays at rest" }
           ],
           dung: 0,
-          giai: { vi: "Ta sẽ chứng minh bằng định luật bảo toàn động lượng ở slide 10.", en: "We will prove it with the law of conservation of momentum on slide 10." }
+          giai: { vi: "Ta sẽ chứng minh bằng định luật bảo toàn động lượng ở slide 11.", en: "We will prove it with the law of conservation of momentum on slide 11." }
         } }
       ],
       giang: [
@@ -271,7 +467,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh một phút."]],
       tu: [["shore", "/ʃɔː(r)/", "bờ"], ["at rest", "/ət rest/", "đứng yên"]],
-      meo: "Theo PowerPoint của thầy, slide “ĐẶT VẤN ĐỀ”. Chưa giải thích, ghi dự đoán của học sinh lên góc bảng; trả lời ở slide 10 (PowerPoint: phần Luyện tập)."
+      meo: "Theo PowerPoint của thầy, slide “ĐẶT VẤN ĐỀ”. Chưa giải thích, ghi dự đoán của học sinh lên góc bảng; trả lời ở slide 11 (PowerPoint: phần Luyện tập)."
     },
 
     /* ===== 6. Hệ kín: Phiếu học tập số 1 ===== */
@@ -402,7 +598,7 @@ window.BAI_GIANG = {
       hoiGV: [["Read the formula aloud in English.", "Đọc to công thức bằng tiếng Anh.", "m one v one plus m two v two equals m one v one prime plus m two v two prime."]],
       lenh: [["Copy the law and the formula into your notebook.", "Chép định luật và công thức vào vở."]],
       tu: [["conserved", "/kənˈsɜːvd/", "được bảo toàn"], ["positive direction", "/ˈpɒzətɪv dəˈrekʃn/", "chiều dương"], ["prime", "/praɪm/", "dấu phẩy trên (′)"]],
-      meo: "Theo PowerPoint của thầy, slide “2. Định luật bảo toàn động lượng”: “Xét hệ cô lập gồm hai vật m1 và m2 … Động lượng toàn phần của hệ kín là một đại lượng bảo toàn.” Biểu thức dựng lại theo SGK. Nhấn mạnh 4 bước giải để dùng ở slide 10."
+      meo: "Theo PowerPoint của thầy, slide “2. Định luật bảo toàn động lượng”: “Xét hệ cô lập gồm hai vật m1 và m2 … Động lượng toàn phần của hệ kín là một đại lượng bảo toàn.” Biểu thức dựng lại theo SGK. Nhấn mạnh 4 bước giải để dùng ở slide 11."
     },
 
     /* ===== 10. Ví dụ ===== */
@@ -541,7 +737,7 @@ window.BAI_GIANG = {
               nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí", dai: "~4 phút",
               kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Collision Lab”",
               ds: [
-                { vi: "Chọn Explore 1D, bật Momentum, Values và Kinetic Energy. Bi 1: 1 kg, 3 m/s; bi 2: 2 kg, đứng yên (như bài toán slide 12).", en: "Choose Explore 1D. Turn on Momentum, Values and Kinetic Energy. Ball 1: 1 kg, 3 m/s; ball 2: 2 kg, at rest (as in the problem on slide 12)." },
+                { vi: "Chọn Explore 1D, bật Momentum, Values và Kinetic Energy. Bi 1: 1 kg, 3 m/s; bi 2: 2 kg, đứng yên (như bài toán slide 13).", en: "Choose Explore 1D. Turn on Momentum, Values and Kinetic Energy. Ball 1: 1 kg, 3 m/s; ball 2: 2 kg, at rest (as in the problem on slide 13)." },
                 { vi: "Elasticity 100%: dự đoán v₁′ = −1 m/s, v₂′ = 2 m/s; tổng p = 3 kg·m/s, W_đ = 4,5 J không đổi. Bấm Play, đọc số liệu.", en: "Elasticity 100%: predict v₁′ = −1 m/s, v₂′ = 2 m/s; total p = 3 kg m/s and KE = 4.5 J stay the same. Press Play and read the values." },
                 { vi: "Bấm Restart, đặt Elasticity 0% (Stick): dự đoán v = 3/3 = 1 m/s; W_đ: 4,5 J → 1,5 J.", en: "Press Restart and set Elasticity to 0% (Stick): predict v = 3/3 = 1 m/s; KE: 4.5 J → 1.5 J." },
                 { vi: "Kết luận: tổng động lượng luôn bảo toàn; động năng chỉ bảo toàn khi va chạm đàn hồi.", en: "Conclude: total momentum is always conserved; kinetic energy is conserved only in an elastic collision." }
@@ -580,12 +776,12 @@ window.BAI_GIANG = {
         ["Read the numbers on the screen aloud.", "Đọc to các số trên màn hình."]
       ],
       tu: [["elasticity", "/ˌiːlæˈstɪsəti/", "độ đàn hồi"], ["restart", "/ˌriːˈstɑːt/", "chạy lại từ đầu"], ["swap", "/swɒp/", "trao đổi"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"]],
-      meo: "Slide thêm (13/12/2026), GV làm mẫu trên máy chiếu; nhóm học sinh tự khảo sát và nhập số liệu ở slide 16 (năng lực số 5.2.NC1b). Đã tính lại: đàn hồi 1·3 = 1·(−1) + 2·2 = 3; W_đ 4,5 = 0,5 + 4; mềm v = 3/3 = 1 m/s, W_đ sau ½·3·1² = 1,5 J. Cần mạng: mô phỏng PhET nhúng được trên slide (bản tiếng Anh); video bấm “▶ Mở ngay trên slide”. Không có mạng: dùng bảng ở slide 11–12. Bản PhET có thể làm tròn số hiển thị đến 0,01.",
+      meo: "Slide thêm (13/12/2026), GV làm mẫu trên máy chiếu; nhóm học sinh tự khảo sát và nhập số liệu ở slide 17 (năng lực số 5.2.NC1b). Đã tính lại: đàn hồi 1·3 = 1·(−1) + 2·2 = 3; W_đ 4,5 = 0,5 + 4; mềm v = 3/3 = 1 m/s, W_đ sau ½·3·1² = 1,5 J. Cần mạng: mô phỏng PhET nhúng được trên slide (bản tiếng Anh); video bấm “▶ Mở ngay trên slide”. Không có mạng: dùng bảng ở slide 12–13. Bản PhET có thể làm tròn số hiển thị đến 0,01.",
       them: true
     },
     /* ===== 15. Chuyển động bằng phản lực ===== */
     {
-      phut: 6,
+      phut: 5,
       hd: { vi: "Tiết 2 · III. Chuyển động bằng phản lực", en: "Period 2 · III. Jet propulsion" },
       tieu: { vi: "Súng giật lùi và tên lửa", en: "Gun recoil and rockets" },
       khoi: [
@@ -659,7 +855,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Each group uses one sheet. Do not change other groups' data.", "Mỗi nhóm dùng một trang tính. Không sửa số liệu của nhóm khác."], ["Write your group name on your sheet.", "Ghi tên nhóm lên trang tính."]],
       tu: [["shared spreadsheet", "/ʃeəd ˈspredʃiːt/", "bảng tính chung"], ["elasticity", "/ˌiːlæˈstɪsəti/", "độ đàn hồi"], ["slow motion", "/sləʊ ˈməʊʃn/", "quay chậm"]],
-      meo: "Hoạt động theo năng lực số của Phụ lục I/III (5.2.NC1b mô phỏng PhET; 5.3.NC1a thu thập số liệu phản lực; 2.4.NC1a cộng tác trực tuyến). Trang bài học Bài 29 đã nhúng mô phỏng collision-lab. Không có mạng: giáo viên trình chiếu mô phỏng tải sẵn hoặc dùng số liệu ở slide 11 và bảng giấy; thí nghiệm xe đồ chơi dùng thước và đồng hồ bấm giây. Nếu thiếu giờ: giao làm ở nhà, nộp đường dẫn bảng tính nhóm. Thí nghiệm đo động lượng thật làm ở Bài 30."
+      meo: "Hoạt động theo năng lực số của Phụ lục I/III (5.2.NC1b mô phỏng PhET; 5.3.NC1a thu thập số liệu phản lực; 2.4.NC1a cộng tác trực tuyến). Trang bài học Bài 29 đã nhúng mô phỏng collision-lab. Không có mạng: giáo viên trình chiếu mô phỏng tải sẵn hoặc dùng số liệu ở slide 12 và bảng giấy; thí nghiệm xe đồ chơi dùng thước và đồng hồ bấm giây. Nếu thiếu giờ: giao làm ở nhà, nộp đường dẫn bảng tính nhóm. Thí nghiệm đo động lượng thật làm ở Bài 30."
     },
 
     /* ===== 17. AI: mô hình dự báo và hệ thống an toàn ===== */
@@ -691,7 +887,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss in groups: should we trust a model that disagrees with the law?", "Thảo luận nhóm: có nên tin một mô hình không khớp với định luật?"]],
       tu: [["input", "/ˈɪnpʊt/", "đầu vào"], ["output", "/ˈaʊtpʊt/", "đầu ra"], ["automatic emergency braking", "/ˌɔːtəˈmætɪk ɪˈmɜːdʒənsi ˈbreɪkɪŋ/", "phanh khẩn cấp tự động"]],
-      meo: "Theo mục tiêu tích hợp AI và khung 3439 trong Phụ lục I/III: NLd (mô hình mô phỏng va chạm từ dữ liệu đầu vào, chỉnh tham số cho khớp lí thuyết bảo toàn), NLa (hệ thống phanh tự động, điều khiển quỹ đạo tên lửa và an toàn con người). Số liệu đo là minh hoạ; k tính bằng bình phương tối thiểu qua gốc toạ độ: Σv₁v′/Σv₁² = 0,54/1,16 ≈ 0,466, lệch (0,5 − 0,466)/0,5 ≈ 7%. Có thể làm trên bảng tính ở slide 16 (thêm cột v′/v₁). Liên hệ phẩm chất trung thực: không “sửa” số liệu cho khớp lí thuyết mà giải thích sai lệch."
+      meo: "Theo mục tiêu tích hợp AI và khung 3439 trong Phụ lục I/III: NLd (mô hình mô phỏng va chạm từ dữ liệu đầu vào, chỉnh tham số cho khớp lí thuyết bảo toàn), NLa (hệ thống phanh tự động, điều khiển quỹ đạo tên lửa và an toàn con người). Số liệu đo là minh hoạ; k tính bằng bình phương tối thiểu qua gốc toạ độ: Σv₁v′/Σv₁² = 0,54/1,16 ≈ 0,466, lệch (0,5 − 0,466)/0,5 ≈ 7%. Có thể làm trên bảng tính ở slide 17 (thêm cột v′/v₁). Liên hệ phẩm chất trung thực: không “sửa” số liệu cho khớp lí thuyết mà giải thích sai lệch."
     },
 
     /* ===== 18. Hộp quà bí mật ===== */
@@ -781,10 +977,10 @@ window.BAI_GIANG = {
             ["closed system", "hệ kín"],
             ["internal force", "nội lực"],
             ["external force", "ngoại lực"],
-            ["conservation of momentum", "bảo toàn động lượng"],
+            ["law of conservation of momentum", "định luật bảo toàn động lượng"],
             ["elastic collision", "va chạm đàn hồi"],
             ["inelastic collision", "va chạm mềm"],
-            ["recoil", "sự giật lùi"],
+            ["recoil", "giật lùi, bật ngược"],
             ["jet propulsion", "chuyển động bằng phản lực"]
           ]
         } }
@@ -796,7 +992,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the difference between an elastic and an inelastic collision?", "Va chạm đàn hồi và va chạm mềm khác nhau thế nào?", "Elastic: they separate, KE conserved; inelastic: they stick together, KE decreases."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"], ["Read it aloud, please.", "Em đọc to nhé."]],
       tu: [["match", "/mætʃ/", "ghép"], ["card", "/kɑːd/", "thẻ"]],
-      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Thuật ngữ lấy từ trang bài học Bài 29."
+      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Thuật ngữ lấy từ trang bài học Bài 29. Đây cũng là bước kiểm tra nhanh từ vựng cuối bài theo tài liệu tập huấn: 6 cặp là từ khoá của bảng từ vựng (slide 4) – closed system, internal force, law of conservation of momentum, elastic collision, inelastic collision, recoil – nghĩa ghi đúng theo bảng."
     },
 
     /* ---- Thêm: đúng hay sai ---- */
@@ -847,7 +1043,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành bảng tính nhóm (slide 16) và nhận xét mô hình dự báo (slide 17).", en: "Finish your group spreadsheet (slide 16) and your comments on the prediction model (slide 17)." },
+          { vi: "Hoàn thành bảng tính nhóm (slide 17) và nhận xét mô hình dự báo (slide 18).", en: "Finish your group spreadsheet (slide 17) and your comments on the prediction model (slide 18)." },
           { vi: "Dự án nhóm (làm chung trên tài liệu trực tuyến): một ứng dụng của định luật bảo toàn động lượng trong kĩ thuật hoặc đời sống.", en: "Group project (on a shared online document): one use of momentum conservation in technology or daily life." },
           { vi: "Bài tập: Xe 3 kg chạy 2 m/s va chạm mềm với xe 1 kg chạy ngược chiều 2 m/s. Tìm vận tốc sau va chạm. (Đáp số: 1 m/s, theo chiều xe 3 kg)", en: "Problem: a 3 kg cart at 2 m/s hits a 1 kg cart moving the other way at 2 m/s; they stick. Find their velocity. (Answer: 1 m/s, in the 3 kg cart's direction)" },
           { vi: "Đọc trước Bài 30. Thực hành: Xác định động lượng của vật trước và sau va chạm.", en: "Read Lesson 30. Practical: Determining the momentum of objects before and after a collision." }

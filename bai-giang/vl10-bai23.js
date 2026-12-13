@@ -21,15 +21,16 @@
      quang năng, động năng, năng lượng âm; ví dụ quang năng → hoá năng là quang hợp.
    - Câu 2 trắc nghiệm (rơi tự do 5 s): PowerPoint mất số liệu khối lượng và g → dựng lại m = 3 kg, g = 10 m/s²
      (khớp cả 4 phương án: 3750 J đúng; 7500 J quên ½; 150 J = mgt; 375 J sai bậc 10).
-   - Ví dụ “nhiều lực” (slide 17), “máy cơ đơn giản” (slide 18), câu trả lời AI (slide 19) là ví dụ do người soạn thêm
+   - Ví dụ “nhiều lực” (slide 18), “máy cơ đơn giản” (slide 19), câu trả lời AI (slide 20) là ví dụ do người soạn thêm
      theo yêu cầu của Phụ lục I, không có trong PowerPoint.
    Rà soát 13/12/2026: đã tính lại mọi phép tính (24 kJ; 1 500 J; 304 J; 200 N; 2 598 J; 462,8 J; 3 750 J; 1 000 J; 29,4 J) – đúng.
-   Kí hiệu độ dịch chuyển thống nhất là s (SGK KNTT trang 95 viết A = F.s.cosα): sửa “A = F·d·cos α” ở ví dụ cầu thang (slide 16)
+   Kí hiệu độ dịch chuyển thống nhất là s (SGK KNTT trang 95 viết A = F.s.cosα): sửa “A = F·d·cos α” ở ví dụ cầu thang (slide 17)
    và nhãn d → s trong cau-thang.svg (dời nhãn F = P = 500 N khỏi mũi tên). Hai hình dùng chung chuyển sang bản sao song ngữ
    (tiêu đề, nhãn tiếng Anh; dau-cua-cong.svg thêm dòng tiếng Việt, viewBox cao 432). Tiếng Anh: “size of the force” → “magnitude”,
-   “Does he do…” → “Does the guard do…”. Thêm slide 8 thí nghiệm (PhET Energy Skate Park: Basics + video YouTube zBcqS9mDifk
+   “Does he do…” → “Does the guard do…”. Thêm slide 9 thí nghiệm (PhET Energy Skate Park: Basics + video YouTube zBcqS9mDifk
    “Bowling Ball Pendulum” – University of Wisconsin Press) → 26 slide; đã đánh số lại mọi chỗ nhắc slide. Thêm khbd (9 hoạt động).
-   Thầy cần xem lại: nội dung video (mới kiểm tra tiêu đề); thuật ngữ “motive work” (sách tiếng Anh thường nói “positive work”). */
+   Thầy cần xem lại: nội dung video (mới kiểm tra tiêu đề); thuật ngữ “motive work” (sách tiếng Anh thường nói “positive work”).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ; “motive work” đổi thành “driving work” theo bảng từ vựng Lesson 16. */
 window.BAI_GIANG = {
   ma: "vl10-bai23",
   tomTat: "../#/bai/bai-23-nang-luong-cong-co-hoc",
@@ -41,7 +42,7 @@ window.BAI_GIANG = {
     thietBi: {
       gv: [
         { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
-        { vi: "Phiếu học tập số 1 – 5 (in theo slide 4, 6, 7, 9, 10, 13); bảng phụ vẽ ba trường hợp góc α.", en: "Worksheets 1–5 (printed from slides 4, 6, 7, 9, 10, 13); a board with the three cases of the angle α." },
+        { vi: "Phiếu học tập số 1 – 5 (in theo slide 5, 7, 8, 10, 11, 14); bảng phụ vẽ ba trường hợp góc α.", en: "Worksheets 1–5 (printed from slides 5, 7, 8, 10, 11, 14); a board with the three cases of the angle α." },
         { vi: "Dụng cụ minh hoạ: quả bóng cao su, con lắc dây (vật nặng buộc chỉ), lực kế, khúc gỗ có móc, tấm ván làm mặt phẳng nghiêng.", en: "Demo items: a rubber ball, a simple pendulum (a mass on a thread), a force meter, a wooden block with a hook, a board as a ramp." }
       ],
       hs: [
@@ -49,96 +50,255 @@ window.BAI_GIANG = {
         { vi: "Đọc trước Bài 23; mỗi nhóm một điện thoại hoặc máy tính có mạng để tìm thông tin, làm áp phích số; vật liệu tái chế cho dự án xe thế năng (làm ở nhà).", en: "Read Lesson 23; one phone or computer with Internet per group for searching and the digital poster; recycled materials for the car project (at home)." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 16) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương “The Water Rocket Challenge” (Project 2 của tài liệu, chương Năng lượng – Công – Công suất). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project “The Water Rocket Challenge” (Project 2 in the guide, chapter Energy – Work – Power). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 16, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "energy", am: "/ˈenədʒi/", nghia: "năng lượng", cau: "Energy is present everywhere: in people, animals, plants and many other objects and phenomena around us." },
+        { tu: "to transform (energy)", am: "/trænsˈfɔːm/", nghia: "chuyển hoá (năng lượng)", cau: "Energy can be transformed from one form into another, such as when electrical energy is transformed into heat in an electric kettle." },
+        { tu: "to transfer (energy)", am: "/trænsˈfɜː(r)/", nghia: "truyền (năng lượng)", cau: "Energy can also be transferred from one object to another, for example from a moving hammer to a nail." },
+        { tu: "law of conservation of energy", am: "/lɔː əv ˌkɒnsəˈveɪʃn əv ˈenədʒi/", nghia: "định luật bảo toàn năng lượng", cau: "The law of conservation of energy states that energy is never created or destroyed; it is only transformed from one form into another or transferred from one object to another." },
+        { tu: "mechanical work (work)", am: "/məˈkænɪkl wɜːk/", nghia: "công cơ học", cau: "Work is a measure of the amount of energy that is transferred or transformed while the work is being done." },
+        { tu: "joule (J)", am: "/dʒuːl/", nghia: "jun (đơn vị của công, năng lượng)", cau: "The unit of work is the joule (J): 1 J = 1 N × 1 m." },
+        { tu: "driving work (positive work)", am: "/ˈdraɪvɪŋ wɜːk/", nghia: "công phát động (công dương)", cau: "When the force and the displacement point in the same direction, the work done is positive and is called driving work." },
+        { tu: "resistive work (negative work)", am: "/rɪˈzɪstɪv wɜːk/", nghia: "công cản (công âm)", cau: "Friction usually does negative work on a moving object because it opposes the direction of motion; this is called resistive work." },
+        { tu: "angle between the force and the displacement", am: "/ˈæŋɡl bɪˈtwiːn ðə fɔːs ənd ðə dɪsˈpleɪsmənt/", nghia: "góc hợp bởi lực và hướng dịch chuyển", cau: "In the formula A = F·s·cos α, α is the angle between the force and the direction of the displacement." },
+        { tu: "component of a force", am: "/kəmˈpəʊnənt əv ə fɔːs/", nghia: "thành phần của lực", cau: "Only the component of the force along the direction of motion contributes to the work done on the object." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Mô tả sự chuyển hoá, truyền năng lượng", en: "Describing energy transformations and transfers" }, mau: ["In an electric kettle, electrical energy is transformed into thermal energy.", "Energy is transferred from the hammer to the nail."] },
+          { chucNang: { vi: "Phát biểu định luật", en: "Stating a law" }, mau: ["The law of conservation of energy states that energy is never created or destroyed."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The work done by the force is … joules.", "A equals F times s times cos alpha, so A equals … joules."] },
+          { chucNang: { vi: "Giải thích dấu của công", en: "Explaining the sign of work" }, mau: ["The force does driving work because the angle α is less than 90 degrees.", "The force does no work because it is perpendicular to the displacement."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi trả lời Phiếu học tập 1, 2, 4 (“Yes, work is done. / No, this is heating.”), đọc to định luật bảo toàn năng lượng và công thức tính công, giải thích đáp án trắc nghiệm, trò chơi hộp quà và trả lời phiếu ra lớp.", en: "Ss produce English sentences when they answer Worksheets 1, 2 and 4 (“Yes, work is done. / No, this is heating.”), read aloud the law of conservation of energy and the formula for work, explain their multiple-choice and mystery-box answers and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Năng lượng và các dạng năng lượng; truyền, chuyển hoá năng lượng; định luật bảo toàn năng lượng; công cơ học A = F·s·cos α, đơn vị J; công phát động, công cản, lực không sinh công.", en: "Energy and its forms; energy transfer and transformation; the law of conservation of energy; mechanical work A = F·s·cos α, unit J; driving work, resistive work and forces that do no work." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để mô tả chuyển hoá năng lượng, phát biểu định luật, nêu kết quả có đơn vị, giải thích dấu của công.", en: "Use the key words and the sentence frames in b) to describe energy changes, state the law, give results with units and explain the sign of work." },
+        cognition: { vi: "Phân biệt công cơ học với “công việc” thông thường và với truyền nhiệt; phân tích lực thành thành phần; suy luận dấu của công từ góc α; phát hiện lỗi chế độ radian trong câu trả lời của AI.", en: "Tell mechanical work from everyday “work” and from heating; resolve a force into components; reason about the sign of work from the angle α; spot the radian-mode error in an AI answer." },
+        culture: { vi: "Tiết kiệm năng lượng ở nhà và ở trường; năng lượng tái tạo; dùng AI và nguồn tin số có trách nhiệm.", en: "Saving energy at home and at school; renewable energy; using AI and online sources responsibly." }
+      },
+      phieu: {
+        tomTat: [
+          "Energy can be transformed from one form into another, or transferred from one object to another, and it is always conserved (law of conservation of energy).",
+          "Work is a measure of the amount of energy that is transferred or transformed while the work is being done. The unit of work is the joule (J): 1 J = 1 N × 1 m.",
+          "Formula for work: A = F·s·cos α, where F is the magnitude of the force (N), s is the displacement (m) and α is the angle between the force and the displacement.",
+          "Work is a scalar quantity. It can be positive (driving work, A > 0), negative (resistive work, A < 0) or zero (A = 0, when α = 90° or s = 0)."
+        ],
+        viDu: {
+          de: "A ball of mass 1 kg falls freely from rest. Ignoring air resistance and taking g = 9.8 m/s², calculate the work done by gravity on the ball during the first 1 second of the fall (the ball has not yet reached the ground).",
+          buoc: [
+            "Step 1 – Identify the known values: m = 1 kg, initial velocity v₀ = 0, t = 1 s, g = 9.8 m/s².",
+            "Step 2 – Write the formulas: the distance fallen is s = ½gt²; the work done by gravity is A = P·s·cos α with P = mg.",
+            "Step 3 – Substitute and conclude: s = ½ × 9.8 × 1² = 4.9 m. Gravity acts vertically downwards, in the same direction as the displacement, so α = 0° and cos α = 1. A = 1 × 9.8 × 4.9 × 1 ≈ 48 J. Gravity does about 48 J of driving work."
+          ]
+        },
+        cau: [
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["driving work", "công phát động"], ["resistive work", "công cản"], ["to transform (energy)", "chuyển hoá (năng lượng)"], ["component of a force", "thành phần của lực"]], dap: "1 – công phát động; 2 – công cản; 3 – chuyển hoá (năng lượng); 4 – thành phần của lực." },
+          { loai: "dien", de: "Fill in the blanks: Mechanical work can be ______, ______ or ______, depending on the ______ between the force and the displacement.", dap: "positive (driving work); negative (resistive work); zero; angle." },
+          { loai: "chon", de: "A man holds a 200 N suitcase stationary in his hand for 10 minutes without moving it. The mechanical work done by his hand on the suitcase during this time is:", chon: ["2000 J", "200 J", "0 J", "Cannot be determined without knowing the time."], dung: 2, dap: "C. The suitcase does not move (s = 0), so A = F·s·cos α = 0 J, however long he holds it." },
+          { loai: "dungSai", de: "A worker pushes a 2 kg box 3 m across a horizontal floor with a horizontal force of 10 N. The friction force on the box is 4 N.", y: [
+            { en: "The work done by the pushing force is 30 J.", dung: true },
+            { en: "The work done by friction is +12 J.", dung: false },
+            { en: "Gravity does no work on the box.", dung: true },
+            { en: "The total work done on the box is 18 J.", dung: true }
+          ], dap: "a True: A = 10 × 3 × cos 0° = 30 J. b False: friction is opposite to the motion (α = 180°), so A = 4 × 3 × cos 180° = −12 J (resistive work). c True: gravity is perpendicular to the displacement (α = 90°). d True: 30 + (−12) + 0 + 0 = 18 J (the normal force also does no work)." },
+          { loai: "tinh", de: "A worker pulls a heavy suitcase by its handle with a force of 50 N directed at 30° above the horizontal floor. Calculate the work done by this force when the suitcase is pulled a distance of 6 m across the floor.", dap: "A = F·s·cos α = 50 × 6 × cos 30° = 300 × 0.866 ≈ 260 J." },
+          { loai: "tinh", de: "A 2 kg stone falls freely from rest. Taking g = 9.8 m/s² and ignoring air resistance, calculate the work done by gravity during the first 2 s of the fall.", dap: "s = ½gt² = ½ × 9.8 × 2² = 19.6 m; A = mg·s·cos 0° = 2 × 9.8 × 19.6 ≈ 384 J." },
+          { loai: "tinh", de: "A force F acts on an object in the direction of motion as it moves 14 m along segments AB, BC and CD: on AB (from s = 0 to s = 4 m) F = 15 N; on BC (from s = 4 m to s = 10 m) F = 20 N; on CD (from s = 10 m to s = 14 m) F = 10 N. (a) Compare the work done on the three segments: A. A_AB = A_BC = A_CD; B. A_AB < A_BC < A_CD; C. A_AB < A_BC > A_CD; D. A_AB < A_CD < A_BC. (b) Calculate the total work done from A to D.", dap: "(a) A_AB = 15 × 4 = 60 J; A_BC = 20 × 6 = 120 J; A_CD = 10 × 4 = 40 J, so A_AB < A_BC > A_CD – answer C. (b) A = 60 + 120 + 40 = 220 J." },
+          { loai: "giaiThich", de: "Student A pulls a suitcase 6 m along a horizontal floor with a 50 N force parallel to the floor. Student B pulls an identical suitcase the same distance with a 50 N force at 30° above the horizontal. Which pulling force does more work? Explain using the component of the force.", dap: "Student A: A = 50 × 6 = 300 J. Student B: only the horizontal component F·cos 30° ≈ 43.3 N acts along the displacement, so A ≈ 43.3 × 6 ≈ 260 J. Student A's force does more work because all of it is along the direction of motion; the vertical component of B's force does no work." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 16, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã chỉnh: kí hiệu độ dịch chuyển d → s và công thức A = F·s·cos α theo SGK KNTT; câu 4 của tài liệu (đồ thị F – s, hình bị mất) viết lại bằng số liệu từng đoạn (60 J, 120 J, 40 J; tổng 220 J); thêm câu nối cột, đúng/sai, câu rơi tự do 2 s và câu giải thích."
+      },
+      docCongThuc: [
+        ["A = F·s·cos α", "A equals F s cos alpha", "Work equals the magnitude of the force times the displacement times the cosine of the angle between them."],
+        ["1 J = 1 N·m", "one joule equals one newton metre", "One joule is the work done by a force of one newton moving its point of application one metre along its direction."],
+        ["α = 90° ⇒ A = 0", "alpha equals ninety degrees, so A equals zero", "A force perpendicular to the displacement does no work."],
+        ["A > 0 · A < 0", "A is greater than zero · A is less than zero", "Positive work is driving work; negative work is resistive work."],
+        ["1 kWh = 3.6 × 10⁶ J", "one kilowatt hour equals three point six times ten to the six joules", "The kilowatt hour is a practical unit of energy."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Nêu được ví dụ về chuyển hoá, truyền năng lượng; phát biểu đúng định luật bảo toàn năng lượng.", en: "Gives examples of energy transformations and transfers; states the law of conservation of energy correctly." },
+          { vi: "Tính đúng công A = F·s·cos α, có đơn vị J, máy tính để chế độ độ.", en: "Calculates work A = F·s·cos α correctly with the unit J, with the calculator in degree mode." },
+          { vi: "Xác định đúng công phát động, công cản, lực không sinh công theo góc α.", en: "Identifies driving work, resistive work and forces that do no work from the angle α." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: energy, transform, transfer, driving work, resistive work.", en: "Uses the key words correctly: energy, transform, transfer, driving work, resistive work." },
+          { vi: "Đọc đúng công thức “A equals F s cos alpha” và nói được câu giải thích theo mẫu.", en: "Reads the formula “A equals F s cos alpha” correctly and gives an explanation using a sentence frame." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức tính công và đơn vị của công (đọc bằng tiếng Anh).", en: "Write the formula for work and its unit, and say them in English." },
+          { vi: "Kéo vật bằng lực 20 N hợp với phương ngang 60°, vật đi 5 m. Tính công của lực kéo.", en: "A 20 N force at 60° to the horizontal pulls an object 5 m. Calculate the work done by the force." },
+          { vi: "Viết một câu tiếng Anh dùng từ “resistive work” hoặc “driving work”.", en: "Write one English sentence with the words “resistive work” or “driving work”." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI và Phiếu học tập số 1 (nâng tạ)", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI và Phiếu học tập số 1 (nâng tạ)", en: "Warm-up" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Nắm mục tiêu bài; gợi vấn đề về năng lượng và công qua động tác nâng tạ; phân biệt “công” thông thường với công cơ học.", en: "Know the objectives; raise questions about energy and work with a weightlifter; tell everyday work from mechanical work." },
         noiDung: { vi: "Mục tiêu, năng lực số 1.1.NC1a, 5.3.NC1a, 4.4.NC1a, AI (NLa, NLc); Phiếu học tập 1: các quá trình truyền, chuyển hoá năng lượng; động tác nào thực hiện công.", en: "Objectives, digital skills and AI; Worksheet 1: energy changes and which movements do work." },
         sanPham: { vi: "Câu trả lời Phiếu 1: hoá năng → động năng, thế năng của tạ + nhiệt năng; tạ đi lên → có công; giữ yên tạ → không có công.", en: "Worksheet 1 answers: chemical → kinetic and potential energy of the barbell + thermal energy; moving up → work; held still → no work." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu chương IV và mục tiêu (slide 1–3), hỏi nhanh “người lính gác đứng yên có thực hiện công không?”; chiếu hình nâng tạ, giao Phiếu học tập 1 theo cặp (slide 4).",
-          thucHien: "Học sinh quan sát 4 động tác, thảo luận cặp 2 phút, ghi câu trả lời vào phiếu; GV gợi ý bằng câu hỏi tiếng Anh ngắn.",
-          baoCao: "2 – 3 cặp trả lời; lớp nhận xét, bổ sung.",
-          ketLuan: "GV chưa chốt định nghĩa, chỉ nêu vấn đề: năng lượng là gì, khi nào có công cơ học – vào bài (khoảng 9 phút)."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu chương IV và mục tiêu (slide 1–3), hỏi nhanh “người lính gác đứng yên có thực hiện công không?”; phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4); chiếu hình nâng tạ, giao Phiếu học tập 1 theo cặp (slide 5).",
+            en: "T greets the class and introduces Chapter 4 and the objectives (slides 1–3), asking quickly “Does a guard standing still do any work?”; T hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4); T shows the weightlifter picture and gives Worksheet 1 to pairs (slide 5).",
+            noi: [["Good morning, class. Today we start Chapter 4: energy, work and power.", "Chào cả lớp. Hôm nay chúng ta bắt đầu chương IV: năng lượng, công, công suất."], ["First, I will hand out a vocabulary list. Take two minutes to read the third column.", "Trước tiên, thầy/cô phát bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Look at the weightlifter and discuss the two questions with your partner.", "Quan sát vận động viên cử tạ và thảo luận hai câu hỏi với bạn bên cạnh."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; quan sát 4 động tác, thảo luận cặp 2 phút, ghi câu trả lời vào phiếu; GV gợi ý bằng câu hỏi tiếng Anh ngắn.",
+            en: "Ss read the vocabulary list and repeat the words after T; they look at the 4 movements, discuss in pairs for 2 minutes and write their answers on the worksheet; T gives hints with short English questions.",
+            noi: [["Listen and repeat: transform, conservation, resistive work.", "Nghe và nhắc lại: transform, conservation, resistive work."], ["You have two minutes. Does the barbell move in this position?", "Các em có hai phút. Ở vị trí này quả tạ có dịch chuyển không?"]] },
+          baoCao: { vi: "2 – 3 cặp trả lời; lớp nhận xét, bổ sung.",
+            en: "2–3 pairs answer; the class comments and adds ideas.",
+            noi: [["Which pair would like to answer? Do you agree with them?", "Cặp nào muốn trả lời? Các em có đồng ý với bạn không?"]] },
+          ketLuan: { vi: "GV chưa chốt định nghĩa, chỉ nêu vấn đề: năng lượng là gì, khi nào có công cơ học – vào bài (khoảng 10 phút).",
+            en: "T does not give the definitions yet but raises the questions: what is energy, and when is mechanical work done? – into the lesson (about 10 minutes).",
+            noi: [["So what is energy, and when is work done? Let's find out.", "Vậy năng lượng là gì, khi nào có công? Cùng tìm hiểu nhé."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: năng lượng, truyền và chuyển hoá năng lượng, định luật bảo toàn năng lượng", en: "Energy, energy transfer and the law of conservation of energy" }, slide: [5, 8], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: năng lượng, truyền và chuyển hoá năng lượng, định luật bảo toàn năng lượng", en: "Energy, energy transfer and the law of conservation of energy" }, slide: [6, 9], tiet: 1,
         mucTieu: { vi: "Hiểu năng lượng đặc trưng cho khả năng thực hiện công; nhận biết các dạng năng lượng; nêu ba cách truyền năng lượng; phát biểu định luật bảo toàn năng lượng.", en: "Understand that energy describes the ability to do work; name forms of energy; give three ways to transfer energy; state the law of conservation of energy." },
         noiDung: { vi: "Bảng các dạng năng lượng, đơn vị J, cal, kWh; Phiếu học tập 2 (ấm điện, xoa tay, bóng nảy, pháo hoa, ví dụ chuyển hoá); định luật bảo toàn; mô phỏng PhET và video con lắc bowling (slide thêm).", en: "Forms of energy, units; Worksheet 2; the law of conservation; the PhET simulation and the bowling ball pendulum video (extra slide)." },
         sanPham: { vi: "Bảng ví dụ các dạng năng lượng; lời giải Phiếu 2 (bóng nảy thấp dần không trái định luật); phát biểu định luật; dự đoán được mô phỏng, video xác nhận.", en: "Examples of forms of energy; Worksheet 2 answers; the law in words; predictions checked by the simulation and video." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu năng lượng, các dạng năng lượng (slide 5); giao Phiếu học tập 2 theo nhóm 4 trong 4 phút (slide 6–7); nếu có mạng, giao dự đoán rồi chạy mô phỏng, chiếu video (slide 8).",
-          thucHien: "Học sinh xoa tay để cảm nhận; nhóm điền phiếu; quan sát cột năng lượng trong mô phỏng, quan sát quả bóng trong video.",
-          baoCao: "Đại diện nhóm trình bày câu 1 – 5; lớp đọc to định luật bằng tiếng Anh; học sinh giải thích vì sao quả bóng không đập vào mặt.",
-          ketLuan: "GV chốt: năng lượng là đại lượng vô hướng, đơn vị J; truyền bằng thực hiện công, truyền nhiệt, phát ra tia; năng lượng không tự sinh ra, không tự mất đi, chỉ chuyển hoá hoặc truyền đi."
+          chuyenGiao: { vi: "GV giới thiệu năng lượng, các dạng năng lượng (slide 6); giao Phiếu học tập 2 theo nhóm 4 trong 4 phút (slide 7–8); nếu có mạng, giao dự đoán rồi chạy mô phỏng, chiếu video (slide 9).",
+            en: "T introduces energy and its forms (slide 6); T gives Worksheet 2 to groups of four for 4 minutes (slides 7–8); with Internet, T asks Ss to predict, then runs the simulation and shows the video (slide 9).",
+            noi: [["Energy is everywhere. Can you name some forms of energy?", "Năng lượng có ở khắp nơi. Em kể tên vài dạng năng lượng?"], ["Work in groups of four. You have four minutes for Worksheet 2.", "Làm việc nhóm bốn. Các em có bốn phút cho Phiếu học tập 2."]] },
+          thucHien: { vi: "Học sinh xoa tay để cảm nhận; nhóm điền phiếu; quan sát cột năng lượng trong mô phỏng, quan sát quả bóng trong video.",
+            en: "Ss rub their hands to feel the warmth; the groups complete the worksheet; they watch the energy bars in the simulation and the ball in the video.",
+            noi: [["Rub your hands together. What do you feel?", "Xoa hai tay vào nhau. Em cảm thấy gì?"], ["Watch the energy bars. Does the total energy change?", "Quan sát các cột năng lượng. Tổng năng lượng có thay đổi không?"]] },
+          baoCao: { vi: "Đại diện nhóm trình bày câu 1 – 5; lớp đọc to định luật bằng tiếng Anh; học sinh giải thích vì sao quả bóng không đập vào mặt.",
+            en: "Group representatives present questions 1–5; the class reads the law aloud in English; Ss explain why the ball does not hit the face.",
+            noi: [["Let's read the law together: energy is never created or destroyed.", "Cùng đọc định luật: năng lượng không tự sinh ra, không tự mất đi."]] },
+          ketLuan: { vi: "GV chốt: năng lượng là đại lượng vô hướng, đơn vị J; truyền bằng thực hiện công, truyền nhiệt, phát ra tia; năng lượng không tự sinh ra, không tự mất đi, chỉ chuyển hoá hoặc truyền đi.",
+            en: "T concludes: energy is a scalar quantity measured in joules; it is transferred by doing work, by heating and by giving out rays; energy is never created or destroyed, it is only transformed or transferred.",
+            noi: [["Energy is only transformed from one form into another or transferred from one object to another.", "Năng lượng chỉ chuyển hoá từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II.1: thực hiện công; phân biệt công cơ học và công thông thường", en: "Doing work" }, slide: [9, 11], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức II.1: thực hiện công; phân biệt công cơ học và công thông thường", en: "Doing work" }, slide: [10, 12], tiet: 1,
         mucTieu: { vi: "Nêu được ví dụ truyền năng lượng bằng cách thực hiện công; nêu điều kiện có công cơ học; phân biệt thực hiện công với truyền nhiệt và với “công” thông thường.", en: "Give examples of transferring energy by doing work; state when mechanical work is done; tell work from heating and from everyday work." },
         noiDung: { vi: "Phiếu học tập 3 (đẩy sách); công là số đo năng lượng truyền, chuyển hoá; 1 J = 1 N·m; Phiếu học tập 4 (động cơ, pít-tông, miếng đồng); tua bin gió, búa, lính gác.", en: "Worksheet 3 (pushing a book); work as energy transferred; 1 J = 1 N·m; Worksheet 4; wind turbines, hammers, the guard." },
         sanPham: { vi: "Kết luận: có công cơ học khi có lực và điểm đặt của lực dịch chuyển; Phiếu 4 điền đúng (có, có, không); câu hỏi lính gác: không sinh công.", en: "Conclusion: work needs a force and a displacement of its point of application; Worksheet 4 (yes, yes, no); the guard does no work on the gun." },
         toChuc: {
-          chuyenGiao: "GV yêu cầu học sinh đẩy nhẹ cuốn sách và mô tả (slide 9); giao Phiếu học tập 4 theo cặp (slide 10); nêu ví dụ đời sống và câu hỏi lính gác (slide 11).",
-          thucHien: "Học sinh làm thao tác, thảo luận cặp, điền cột cuối Phiếu 4, chọn đáp án câu hỏi nhanh.",
-          baoCao: "Học sinh trả lời bằng câu tiếng Anh ngắn (Yes, work is done. / No, this is heating.).",
-          ketLuan: "GV chốt khái niệm công, đơn vị jun; mệt chưa chắc đã thực hiện công cơ học."
+          chuyenGiao: { vi: "GV yêu cầu học sinh đẩy nhẹ cuốn sách và mô tả (slide 10); giao Phiếu học tập 4 theo cặp (slide 11); nêu ví dụ đời sống và câu hỏi lính gác (slide 12).",
+            en: "T asks Ss to push a book gently and describe what happens (slide 10); T gives Worksheet 4 to pairs (slide 11); T gives everyday examples and asks the guard question (slide 12).",
+            noi: [["Push your book gently across the desk. What happens to it?", "Đẩy nhẹ cuốn sách trên mặt bàn. Cuốn sách thế nào?"], ["Work in pairs and fill in the last column.", "Làm việc theo cặp và điền cột cuối."]] },
+          thucHien: { vi: "Học sinh làm thao tác, thảo luận cặp, điền cột cuối Phiếu 4, chọn đáp án câu hỏi nhanh.",
+            en: "Ss do the action, discuss in pairs, fill in the last column of Worksheet 4 and choose the answer to the quick question." },
+          baoCao: { vi: "Học sinh trả lời bằng câu tiếng Anh ngắn (Yes, work is done. / No, this is heating.).",
+            en: "Ss answer in short English sentences (Yes, work is done. / No, this is heating.).",
+            noi: [["Is work done here? Answer with “Yes, work is done” or “No, this is heating”.", "Ở đây có thực hiện công không? Trả lời “Yes, work is done” hoặc “No, this is heating”."]] },
+          ketLuan: { vi: "GV chốt khái niệm công, đơn vị jun; mệt chưa chắc đã thực hiện công cơ học.",
+            en: "T finalises the concept of work and its unit, the joule; feeling tired does not always mean doing mechanical work.",
+            noi: [["Work is done when a force moves its point of application.", "Có công khi lực làm điểm đặt của nó dịch chuyển."]] }
         } },
-      { ten: { vi: "Năng lực số: tìm, lọc thông tin về năng lượng tái tạo; áp phích số tiết kiệm điện", en: "Digital skills: renewable energy search and poster" }, slide: [12, 12], tiet: 1,
+      { ten: { vi: "Năng lực số: tìm, lọc thông tin về năng lượng tái tạo; áp phích số tiết kiệm điện", en: "Digital skills: renewable energy search and poster" }, slide: [13, 13], tiet: 1,
         mucTieu: { vi: "Xác định nhu cầu, tìm kiếm và lọc thông tin về năng lượng tái tạo (1.1.NC1a); làm sản phẩm truyền thông số về tiết kiệm năng lượng (4.4.NC1a).", en: "Search for and filter information on renewable energy; make a digital poster about saving energy." },
         noiDung: { vi: "4 bước: chọn nguồn năng lượng – tìm bằng từ khoá Anh/Việt – lọc nguồn tin cậy – làm áp phích “3 cách tiết kiệm điện ở nhà”; câu hỏi chọn nguồn đáng tin cậy.", en: "4 steps: choose a source – search – filter reliable sites – make a poster; the reliable-source question." },
         sanPham: { vi: "Đáp án câu hỏi nguồn tin cậy; nhóm nhận nhiệm vụ, nộp áp phích số tuần sau.", en: "The answer to the reliable-source question; posters handed in next week." },
         toChuc: {
-          chuyenGiao: "GV chia nhóm, mỗi nhóm chọn một nguồn năng lượng tái tạo, hướng dẫn 4 bước (slide 12).",
-          thucHien: "Nhóm làm câu hỏi chọn nguồn, thử tìm một từ khoá trên điện thoại nếu có mạng.",
-          baoCao: "Một nhóm nêu cách nhận biết trang web đáng tin.",
-          ketLuan: "GV nhắc ghi nguồn, không chép hình không rõ nguồn; giao phần tìm kiếm và áp phích làm ở nhà (hết tiết 1)."
+          chuyenGiao: { vi: "GV chia nhóm, mỗi nhóm chọn một nguồn năng lượng tái tạo, hướng dẫn 4 bước (slide 13).",
+            en: "T divides the class into groups; each group chooses one renewable energy source, and T explains the 4 steps (slide 13).",
+            noi: [["Each group chooses one renewable energy source: solar, wind or hydro.", "Mỗi nhóm chọn một nguồn năng lượng tái tạo: mặt trời, gió hoặc thuỷ điện."]] },
+          thucHien: { vi: "Nhóm làm câu hỏi chọn nguồn, thử tìm một từ khoá trên điện thoại nếu có mạng.",
+            en: "The groups answer the reliable-source question and try one keyword search on a phone if there is Internet.",
+            noi: [["Try a keyword in English and in Vietnamese.", "Thử một từ khoá bằng tiếng Anh và tiếng Việt."]] },
+          baoCao: { vi: "Một nhóm nêu cách nhận biết trang web đáng tin.",
+            en: "One group explains how to recognise a reliable website.",
+            noi: [["How do you know this website is reliable?", "Làm sao em biết trang web này đáng tin cậy?"]] },
+          ketLuan: { vi: "GV nhắc ghi nguồn, không chép hình không rõ nguồn; giao phần tìm kiếm và áp phích làm ở nhà (hết tiết 1).",
+            en: "T reminds Ss to cite their sources and not to copy pictures without a source; the search and the poster are homework (end of period 1).",
+            noi: [["Always write down your sources. Finish the poster at home.", "Luôn ghi nguồn. Hoàn thành áp phích ở nhà."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II.2: công thức tính công, công phát động, công cản; bài tập ví dụ", en: "The formula for work, its sign, and worked examples" }, slide: [13, 17], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II.2: công thức tính công, công phát động, công cản; bài tập ví dụ", en: "The formula for work, its sign, and worked examples" }, slide: [14, 18], tiet: 2,
         mucTieu: { vi: "Viết được A = F·s·cos α, nêu đơn vị; biết công là đại lượng vô hướng có thể dương, âm, bằng 0; vận dụng tính công khi lực cùng phương, xiên góc, nhiều lực.", en: "Write A = F·s·cos α and its unit; know work is a scalar that can be positive, negative or zero; calculate work for a force along the motion, at an angle, and several forces." },
         noiDung: { vi: "Phiếu học tập 5; bảng dấu của công theo α; ví dụ máy nâng ô tô (24 kJ), cầu thang (1 500 J), thùng hàng chịu nhiều lực (tổng công 304 J).", en: "Worksheet 5; the sign of work; the car lift (24 kJ), the stairs (1 500 J), the box with several forces (304 J)." },
         sanPham: { vi: "Công thức trong vở; câu hỏi nhanh 200 J, công cản khi phanh; lời giải 3 ví dụ.", en: "The formula in notebooks; quick answers 200 J and resistive work; solutions to the 3 examples." },
         toChuc: {
-          chuyenGiao: "GV giao điền Phiếu học tập 5, chiếu hình lực xiên góc (slide 13); dùng tay diễn tả ba trường hợp góc α (slide 14); giao học sinh tự giải ví dụ 1, 2 rồi so với bảng (slide 15–16), ví dụ nhiều lực theo cặp (slide 17).",
-          thucHien: "Học sinh điền phiếu, giải cá nhân bằng máy tính cầm tay (chế độ độ), so kết quả với bạn; cặp điền cột công trong bảng nhiều lực.",
-          baoCao: "Học sinh lên bảng giải; đọc to công thức bằng tiếng Anh (Work equals F times s times cos alpha).",
-          ketLuan: "GV chốt: chỉ thành phần F·cos α theo hướng dịch chuyển sinh công; 0° ≤ α < 90° công phát động, α = 90° không sinh công, 90° < α ≤ 180° công cản; tổng công = tổng đại số. Ví dụ nhiều lực có thể giao về nhà nếu thiếu giờ."
+          chuyenGiao: { vi: "GV giao điền Phiếu học tập 5, chiếu hình lực xiên góc (slide 14); dùng tay diễn tả ba trường hợp góc α (slide 15); giao học sinh tự giải ví dụ 1, 2 rồi so với bảng (slide 16–17), ví dụ nhiều lực theo cặp (slide 18).",
+            en: "T asks Ss to complete Worksheet 5 and shows the picture of a force at an angle (slide 14); T uses hand gestures to show the three cases of the angle α (slide 15); Ss solve examples 1 and 2 on their own and compare with the board (slides 16–17), then the several-forces example in pairs (slide 18).",
+            noi: [["Look at the force at an angle. Which part of the force moves the box?", "Nhìn lực xiên góc. Thành phần nào của lực làm thùng dịch chuyển?"], ["Solve example 1 on your own, then compare with your partner.", "Tự giải ví dụ 1, rồi so với bạn bên cạnh."]] },
+          thucHien: { vi: "Học sinh điền phiếu, giải cá nhân bằng máy tính cầm tay (chế độ độ), so kết quả với bạn; cặp điền cột công trong bảng nhiều lực.",
+            en: "Ss complete the worksheet, solve the examples individually with a calculator in degree mode and compare results with a partner; pairs fill in the work column of the several-forces table.",
+            noi: [["Check that your calculator is in degree mode.", "Kiểm tra máy tính đang ở chế độ độ (D)."]] },
+          baoCao: { vi: "Học sinh lên bảng giải; đọc to công thức bằng tiếng Anh (Work equals F times s times cos alpha).",
+            en: "Ss solve the problems on the board and read the formula aloud in English (Work equals F times s times cos alpha).",
+            noi: [["Read the formula aloud, please: A equals F s cos alpha.", "Đọc to công thức nhé: A bằng F nhân s nhân cos α."]] },
+          ketLuan: { vi: "GV chốt: chỉ thành phần F·cos α theo hướng dịch chuyển sinh công; 0° ≤ α < 90° công phát động, α = 90° không sinh công, 90° < α ≤ 180° công cản; tổng công = tổng đại số. Ví dụ nhiều lực có thể giao về nhà nếu thiếu giờ.",
+            en: "T concludes: only the component F·cos α along the displacement does work; 0° ≤ α < 90°: driving work, α = 90°: no work, 90° < α ≤ 180°: resistive work; the total work is the algebraic sum. The several-forces example may be set as homework if time is short.",
+            noi: [["If alpha is less than ninety degrees, the force does driving work.", "Nếu α nhỏ hơn 90°, lực sinh công phát động."], ["If alpha is greater than ninety degrees, the force does resistive work.", "Nếu α lớn hơn 90°, lực sinh công cản."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II.3 và tích hợp AI: máy cơ đơn giản; kiểm chứng câu trả lời AI, AI giúp tiết kiệm năng lượng", en: "Simple machines and AI" }, slide: [18, 19], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II.3 và tích hợp AI: máy cơ đơn giản; kiểm chứng câu trả lời AI, AI giúp tiết kiệm năng lượng", en: "Simple machines and AI" }, slide: [19, 20], tiet: 2,
         mucTieu: { vi: "Giải thích máy cơ đơn giản lợi về lực, không lợi về công; phát hiện lỗi trong câu trả lời của AI, dùng bảng tính tính công (NLc); đề xuất giải pháp AI tiết kiệm năng lượng (NLa).", en: "Explain that simple machines reduce force but not work; find the error in an AI answer and use a spreadsheet (NLc); suggest AI ideas for saving energy (NLa)." },
         noiDung: { vi: "So sánh nâng thẳng và đẩy lên ván nghiêng (cùng 500 J); câu trả lời AI cài lỗi radian (463 J → 2 598 J); điều hoà, lưới điện thông minh, robot.", en: "Lifting versus a ramp (both 500 J); an AI answer with a radian error (463 J → 2 598 J); smart air conditioners, smart grids, robots." },
         sanPham: { vi: "Kết luận “không máy nào cho lợi về công”; chỉ ra lỗi radian và đáp số đúng; một ý tưởng AI tiết kiệm năng lượng cho trường.", en: "The conclusion about machines; the radian error and the correct answer; one AI idea for the school." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng máy cơ đơn giản, yêu cầu so sánh hai hàng (slide 18); chiếu câu trả lời “AI” mẫu, giao tìm lỗi và đề xuất ý tưởng 1 phút (slide 19).",
-          thucHien: "Học sinh tính lực trên ván nghiêng; bấm lại cos 30° ở chế độ DEG và RAD để thấy lỗi; thảo luận cặp ý tưởng AI.",
-          baoCao: "Học sinh nêu đại lượng như nhau (công); chỉ ra máy tính để chế độ radian; vài cặp nêu ý tưởng (cảm biến tắt đèn, quạt khi phòng trống).",
-          ketLuan: "GV chốt định luật về công; nhắc luôn kiểm chứng câu trả lời của AI bằng kiến thức vật lí; AI hỗ trợ tối ưu năng lượng, phát triển bền vững."
+          chuyenGiao: { vi: "GV chiếu bảng máy cơ đơn giản, yêu cầu so sánh hai hàng (slide 19); chiếu câu trả lời “AI” mẫu, giao tìm lỗi và đề xuất ý tưởng 1 phút (slide 20).",
+            en: "T shows the simple-machine table and asks Ss to compare the two rows (slide 19); T shows a sample “AI” answer and asks Ss to find the error and suggest an idea in 1 minute (slide 20).",
+            noi: [["Compare the two rows. Which quantity is the same?", "So sánh hai hàng. Đại lượng nào như nhau?"], ["This is an answer from an AI chatbot. Can you find the mistake?", "Đây là câu trả lời của một trợ lí AI. Em tìm được lỗi sai không?"]] },
+          thucHien: { vi: "Học sinh tính lực trên ván nghiêng; bấm lại cos 30° ở chế độ DEG và RAD để thấy lỗi; thảo luận cặp ý tưởng AI.",
+            en: "Ss calculate the force on the ramp; they work out cos 30° in DEG and RAD modes to see the error; pairs discuss an AI idea.",
+            noi: [["Press cos 30 in degree mode, then in radian mode. What do you notice?", "Bấm cos 30 ở chế độ độ, rồi ở chế độ radian. Em thấy gì?"]] },
+          baoCao: { vi: "Học sinh nêu đại lượng như nhau (công); chỉ ra máy tính để chế độ radian; vài cặp nêu ý tưởng (cảm biến tắt đèn, quạt khi phòng trống).",
+            en: "Ss state the quantity that is the same (the work); they point out that the calculator was in radian mode; a few pairs share ideas (sensors that switch off lights and fans in empty rooms).",
+            noi: [["What is your idea? How can AI help our school save energy?", "Ý tưởng của em là gì? AI giúp trường mình tiết kiệm năng lượng thế nào?"]] },
+          ketLuan: { vi: "GV chốt định luật về công; nhắc luôn kiểm chứng câu trả lời của AI bằng kiến thức vật lí; AI hỗ trợ tối ưu năng lượng, phát triển bền vững.",
+            en: "T states the principle of work (no machine reduces the work); T reminds Ss to always check AI answers with physics; AI helps optimise energy use for sustainable development.",
+            noi: [["No simple machine saves work. And always check an AI answer.", "Không máy cơ đơn giản nào cho lợi về công. Và luôn kiểm chứng câu trả lời của AI."]] }
         } },
-      { ten: { vi: "Luyện tập: trắc nghiệm và trò chơi “Hộp quà bí mật”", en: "Practice" }, slide: [20, 21], tiet: 2,
+      { ten: { vi: "Luyện tập: trắc nghiệm và trò chơi “Hộp quà bí mật”", en: "Practice" }, slide: [21, 22], tiet: 2,
         mucTieu: { vi: "Vận dụng công thức tính công, dấu của công; củng cố từ vựng tiếng Anh.", en: "Use the work formula and the sign of work; practise the English words." },
         noiDung: { vi: "2 câu trắc nghiệm (2 598 J; 3 750 J); 8 hộp quà ôn công thức, dấu của công, đơn vị kWh.", en: "2 multiple-choice questions (2 598 J; 3 750 J); 8 mystery boxes." },
         sanPham: { vi: "Đáp án đúng các câu; điểm của các đội.", en: "Correct answers; team scores." },
         toChuc: {
-          chuyenGiao: "GV giao 2 câu trắc nghiệm, 2 phút (slide 20); tổ chức trò chơi hộp quà theo 4 đội (slide 21).",
-          thucHien: "Học sinh giải, giơ ngón tay chọn phương án; các đội chọn hộp, bàn 20 giây rồi trả lời.",
-          baoCao: "Học sinh giải thích đáp án; đội trả lời tiếng Anh được 2 điểm.",
-          ketLuan: "GV sửa lỗi thường gặp: quên ½ trong s = ½gt², nhầm chế độ radian, quên đổi đơn vị."
+          chuyenGiao: { vi: "GV giao 2 câu trắc nghiệm, 2 phút (slide 21); tổ chức trò chơi hộp quà theo 4 đội (slide 22), mở khoảng 5 hộp.",
+            en: "T gives 2 multiple-choice questions, 2 minutes (slide 21); T runs the mystery-box game with 4 teams (slide 22), opening about 5 boxes.",
+            noi: [["You have two minutes for these two questions.", "Các em có hai phút cho hai câu này."], ["Now, the mystery boxes! Each team chooses a box.", "Bây giờ là hộp quà bí mật! Mỗi đội chọn một hộp."]] },
+          thucHien: { vi: "Học sinh giải, giơ ngón tay chọn phương án; các đội chọn hộp, bàn 20 giây rồi trả lời.",
+            en: "Ss solve the questions and show their choice with their fingers; the teams choose boxes, discuss for 20 seconds and answer.",
+            noi: [["Show me your answer with your fingers: one, two, three or four.", "Giơ ngón tay chọn đáp án: một, hai, ba hoặc bốn."]] },
+          baoCao: { vi: "Học sinh giải thích đáp án; đội trả lời tiếng Anh được 2 điểm.",
+            en: "Ss explain their answers; a team answering in English gets 2 points.",
+            noi: [["Why is C correct? Can you explain in English?", "Vì sao C đúng? Em giải thích bằng tiếng Anh được không?"]] },
+          ketLuan: { vi: "GV sửa lỗi thường gặp: quên ½ trong s = ½gt², nhầm chế độ radian, quên đổi đơn vị.",
+            en: "T corrects common mistakes: forgetting the ½ in s = ½gt², using radian mode, forgetting to convert units.",
+            noi: [["Be careful: a half g t squared, degree mode, and the right units.", "Cẩn thận: một nửa g t bình phương, chế độ độ và đúng đơn vị."]] }
         } },
-      { ten: { vi: "Vận dụng: dự án STEM “Xe thế năng”", en: "Real life: STEM project" }, slide: [22, 22], tiet: 2,
+      { ten: { vi: "Vận dụng: dự án STEM “Xe thế năng”", en: "Real life: STEM project" }, slide: [23, 23], tiet: 2,
         mucTieu: { vi: "Thiết kế, chế tạo mô hình minh hoạ định luật bảo toàn năng lượng bằng công cụ số (5.3.NC1a), vật liệu tái chế.", en: "Design and build a model showing energy conservation with digital tools and recycled materials." },
         noiDung: { vi: "Nhiệm vụ 4 bước (thiết kế – chế tạo – đo, tính mgh – quay video báo cáo); chuyển hoá thế năng → động năng + nhiệt năng.", en: "4 steps: design – build – measure and calculate mgh – film and report; energy changes." },
         sanPham: { vi: "Nhóm, nhóm trưởng; đáp án câu hỏi “giảm ma sát ở trục”; sản phẩm nộp sau 2 tuần.", en: "Groups and leaders; the answer “reduce friction at the axles”; products in 2 weeks." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu dự án, tiêu chí đánh giá, thời hạn 2 tuần (slide 22).",
-          thucHien: "Học sinh lập nhóm 5 bạn, bầu nhóm trưởng, trả lời câu hỏi nhanh.",
-          baoCao: "Nhóm báo cáo sản phẩm sau 2 tuần (video và một slide).",
-          ketLuan: "GV nhắc an toàn khi dùng dao, keo nến; dùng vật liệu tái chế."
+          chuyenGiao: { vi: "GV giới thiệu dự án, tiêu chí đánh giá, thời hạn 2 tuần (slide 23).",
+            en: "T introduces the project, the assessment criteria and the 2-week deadline (slide 23).",
+            noi: [["Your project is a gravity-powered car. You have two weeks.", "Dự án của các em là xe thế năng. Các em có hai tuần."]] },
+          thucHien: { vi: "Học sinh lập nhóm 5 bạn, bầu nhóm trưởng, trả lời câu hỏi nhanh.",
+            en: "Ss form groups of five, choose a group leader and answer the quick question.",
+            noi: [["Make groups of five and choose a group leader.", "Lập nhóm năm bạn và bầu nhóm trưởng."]] },
+          baoCao: { vi: "Nhóm báo cáo sản phẩm sau 2 tuần (video và một slide).",
+            en: "The groups report on their products after 2 weeks (a video and one slide)." },
+          ketLuan: { vi: "GV nhắc an toàn khi dùng dao, keo nến; dùng vật liệu tái chế.",
+            en: "T reminds Ss to be careful with knives and hot glue and to use recycled materials.",
+            noi: [["Be careful with knives and hot glue. Use recycled materials.", "Cẩn thận khi dùng dao và keo nến. Dùng vật liệu tái chế."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [23, 26], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [24, 27], tiet: 2,
         mucTieu: { vi: "Hệ thống kiến thức, từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.", en: "Sum up knowledge and vocabulary; quick check; give homework." },
         noiDung: { vi: "Ghép thẻ Anh – Việt; đúng/sai (phần thêm); phần Ghi nhớ; bài vali 50 N, 60°, 40 m; áp phích số, dự án xe thế năng; đọc trước Bài 24.", en: "Match the cards; true or false (extra); Remember box; the suitcase problem; poster and car project; read Lesson 24." },
         sanPham: { vi: "Kết quả trò chơi; đáp số bài vali 1 000 J; học sinh ghi nhiệm vụ về nhà.", en: "Game results; the suitcase answer 1 000 J; homework written down." },
         toChuc: {
-          chuyenGiao: "GV tổ chức ghép thẻ (slide 23), đúng/sai nếu còn giờ (slide 24); chiếu phần tổng kết và giao bài (slide 25); chào lớp (slide 26).",
-          thucHien: "Học sinh lên bảng ghép thẻ, đọc to từ tiếng Anh; giơ thẻ Đúng/Sai; ghi bài tập.",
-          baoCao: "Đội nhanh và đúng nhất được khen; học sinh trả lời “khi nào lực không sinh công”.",
-          ketLuan: "GV tổng kết: năng lượng – định luật bảo toàn – công A = F·s·cos α; dặn đọc trước Bài 24. Công suất."
+          chuyenGiao: { vi: "GV tổ chức ghép thẻ (slide 24) – kiểm tra nhanh 5 từ khoá của bảng từ vựng, đúng/sai nếu còn giờ (slide 25); chiếu phần tổng kết và giao bài (slide 26); chào lớp (slide 27).",
+            en: "T runs the card-matching game (slide 24) – a quick check of 5 key words from the vocabulary list – and True or false if there is time (slide 25); T shows the summary and gives homework (slide 26); T says goodbye (slide 27).",
+            noi: [["Let's review the key words. Come to the board and match the cards.", "Cùng ôn từ khoá. Em lên bảng ghép thẻ."]] },
+          thucHien: { vi: "Học sinh lên bảng ghép thẻ, đọc to từ tiếng Anh; giơ thẻ Đúng/Sai; ghi bài tập.",
+            en: "Ss come to the board to match the cards and read the English words aloud; they show True/False cards; they write down the homework.",
+            noi: [["Read the English word aloud before you match it.", "Đọc to từ tiếng Anh trước khi ghép."]] },
+          baoCao: { vi: "Đội nhanh và đúng nhất được khen; học sinh trả lời “khi nào lực không sinh công”.",
+            en: "The fastest team with correct answers is praised; Ss answer “When does a force do no work?”.",
+            noi: [["When does a force do no work?", "Khi nào lực không sinh công?"]] },
+          ketLuan: { vi: "GV tổng kết: năng lượng – định luật bảo toàn – công A = F·s·cos α; dặn đọc trước Bài 24. Công suất.",
+            en: "T sums up: energy – the law of conservation of energy – work A = F·s·cos α; T asks Ss to read Lesson 24 (power) before the next lesson.",
+            noi: [["To sum up, work equals F times s times cos alpha.", "Tóm lại, công bằng F nhân s nhân cos α."], ["Please read Lesson 24 before the next lesson. See you next time.", "Đọc trước Bài 24 nhé. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -163,7 +323,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["energy", "/ˈenədʒi/", "năng lượng"], ["work", "/wɜːk/", "công"], ["joule", "/dʒuːl/", "jun (J)"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 22). Tiết 1: khởi động (phiếu học tập 1 – nâng tạ), I. Năng lượng (dạng năng lượng, truyền và chuyển hoá, định luật bảo toàn – phiếu học tập 2), II.1 Thực hiện công (phiếu học tập 3, 4), hoạt động năng lực số tìm dữ liệu năng lượng (slide 1–12; slide 8 là phần thêm). Tiết 2: II.2 Công thức tính công, dấu của công, bài tập ví dụ, công của nhiều lực, máy cơ đơn giản, AI, luyện tập, vận dụng (STEM xe thế năng), củng cố (slide 13–25). Nếu thiếu giờ: slide 17–18 (nhiều lực, máy cơ) và dự án STEM giao về nhà. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 22). Tiết 1: khởi động (phiếu học tập 1 – nâng tạ), I. Năng lượng (dạng năng lượng, truyền và chuyển hoá, định luật bảo toàn – phiếu học tập 2), II.1 Thực hiện công (phiếu học tập 3, 4), hoạt động năng lực số tìm dữ liệu năng lượng (slide 1–13; slide 9 là phần thêm). Tiết 2: II.2 Công thức tính công, dấu của công, bài tập ví dụ, công của nhiều lực, máy cơ đơn giản, AI, luyện tập, vận dụng (STEM xe thế năng), củng cố (slide 14–26). Nếu thiếu giờ: slide 18–19 (nhiều lực, máy cơ) và dự án STEM giao về nhà. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -177,7 +337,7 @@ window.BAI_GIANG = {
           { vi: "Hiểu năng lượng là đại lượng đặc trưng cho khả năng thực hiện công; nhận biết các dạng năng lượng và định luật bảo toàn năng lượng.", en: "Understand that energy describes the ability to do work; name forms of energy and state the law of conservation of energy." },
           { vi: "Nêu ví dụ về truyền năng lượng từ vật này sang vật khác bằng cách thực hiện công.", en: "Give examples of transferring energy from one object to another by doing work." },
           { vi: "Công gắn với lực F và độ dịch chuyển s của điểm đặt lực: **A = F·s·cos α**; đơn vị jun, 1 J = 1 N·m.", en: "Work depends on the force F and the displacement s of its point of application: **A = F·s·cos α**; unit: joule, 1 J = 1 N·m." },
-          { vi: "Công là đại lượng vô hướng: A > 0 (công phát động), A < 0 (công cản) hoặc A = 0, tuỳ góc α.", en: "Work is a scalar: A > 0 (motive work), A < 0 (resistive work) or A = 0, depending on the angle α." }
+          { vi: "Công là đại lượng vô hướng: A > 0 (công phát động), A < 0 (công cản) hoặc A = 0, tuỳ góc α.", en: "Work is a scalar: A > 0 (driving work), A < 0 (resistive work) or A = 0, depending on the angle α." }
         ], so: true },
         { p: { vi: "**Năng lực**: phân biệt “công” thông thường và công cơ học; biết khi nào lực sinh công; tính công trong tình huống thực tế (lực cùng phương, xiên góc, nhiều lực); giải thích máy cơ đơn giản; làm mô hình STEM minh hoạ bảo toàn năng lượng.", en: "**Skills**: tell everyday “work” from mechanical work; know when a force does work; calculate work in real situations (force along the motion, at an angle, several forces); explain simple machines; build a STEM model about energy conservation." } },
         { p: { vi: "**Phẩm chất**: hứng thú tìm hiểu; tỉ mỉ, khách quan khi đo và tính; sử dụng năng lượng tiết kiệm, hiệu quả.", en: "**Attitudes**: be curious; be careful and objective when you measure and calculate; use energy wisely and save it." } }
@@ -195,7 +355,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số và AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
       tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
       khoi: [
@@ -217,12 +377,51 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Can you name a renewable energy source?", "Em kể tên một nguồn năng lượng tái tạo?", "Solar, wind, hydro… (mặt trời, gió, thuỷ điện…)."]],
       tu: [["renewable energy", "/rɪˈnjuːəbl ˈenədʒi/", "năng lượng tái tạo"], ["sustainable", "/səˈsteɪnəbl/", "bền vững"], ["efficiency", "/ɪˈfɪʃnsi/", "hiệu suất"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 12 (tìm dữ liệu, sản phẩm truyền thông), slide 19 (AI, bảng tính tính công) và slide 22 (dự án STEM xe thế năng); mô phỏng PhET ở slide 8."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 13 (tìm dữ liệu, sản phẩm truyền thông), slide 20 (AI, bảng tính tính công) và slide 23 (dự án STEM xe thế năng); mô phỏng PhET ở slide 9."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["energy", "năng lượng", "Energy is present everywhere: in people, animals, plants and many other objects and phenomena around us."],
+            ["to transform (energy)", "chuyển hoá (năng lượng)", "Energy can be transformed from one form into another, such as when electrical energy is transformed into heat in an electric kettle."],
+            ["to transfer (energy)", "truyền (năng lượng)", "Energy can also be transferred from one object to another, for example from a moving hammer to a nail."],
+            ["law of conservation of energy", "định luật bảo toàn năng lượng", "The law of conservation of energy states that energy is never created or destroyed; it is only transformed from one form into another or transferred from one object to another."],
+            ["mechanical work (work)", "công cơ học", "Work is a measure of the amount of energy that is transferred or transformed while the work is being done."],
+            ["joule (J)", "jun (đơn vị của công, năng lượng)", "The unit of work is the joule (J): 1 J = 1 N × 1 m."],
+            ["driving work (positive work)", "công phát động (công dương)", "When the force and the displacement point in the same direction, the work done is positive and is called driving work."],
+            ["resistive work (negative work)", "công cản (công âm)", "Friction usually does negative work on a moving object because it opposes the direction of motion; this is called resistive work."],
+            ["angle between the force and the displacement", "góc hợp bởi lực và hướng dịch chuyển", "In the formula A = F·s·cos α, α is the angle between the force and the direction of the displacement."],
+            ["component of a force", "thành phần của lực", "Only the component of the force along the direction of motion contributes to the work done on the object."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Trong ấm điện, điện năng được chuyển hoá thành nhiệt năng.”", en: "Useful language: “In an electric kettle, electrical energy is transformed into thermal energy.”" },
+          { vi: "Mẫu câu: “Công của lực là … jun.”", en: "Useful language: “The work done by the force is … joules.”" },
+          { vi: "Mẫu câu: “Lực không sinh công vì nó vuông góc với hướng dịch chuyển.”", en: "Useful language: “The force does no work because it is perpendicular to the displacement.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: transform, conservation, resistive work, displacement.", "Nghe và nhắc lại: transform, conservation, resistive work, displacement."],
+        ["In physics, “work” is not a job. It is a measure of the energy that is transferred or transformed.", "Trong vật lí, “work” không phải là công việc. Đó là số đo phần năng lượng được truyền hoặc chuyển hoá."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “công cản”?", "Từ nào có nghĩa là “công cản”?", "Resistive work (negative work)."], ["In an electric kettle, is energy transformed or transferred?", "Trong ấm điện, năng lượng được chuyển hoá hay truyền đi?", "Transformed – electrical energy into thermal energy (chuyển hoá)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["transform", "/trænsˈfɔːm/", "chuyển hoá"], ["conservation", "/ˌkɒnsəˈveɪʃn/", "sự bảo toàn"], ["resistive work", "/rɪˈzɪstɪv wɜːk/", "công cản"], ["displacement", "/dɪsˈpleɪsmənt/", "độ dịch chuyển"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (transform, conservation, resistive); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 5 từ (energy, mechanical work, driving work, resistive work, law of conservation of energy) bằng trò chơi ghép thẻ (slide 24). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 16 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất; vì vậy bài dùng “driving work” (công phát động) thay cho “driving work”."
     },
 
     /* ===== 4. Khởi động: nâng tạ ===== */
     {
-      phut: 5,
+      phut: 3,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Phiếu học tập số 1: Vận động viên nâng tạ", en: "Worksheet 1: A weightlifter" },
       khoi: [
@@ -245,7 +444,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Look at the picture and discuss with your partner.", "Nhìn hình và thảo luận với bạn bên cạnh."]],
       tu: [["weightlifter", "/ˈweɪtlɪftə(r)/", "vận động viên cử tạ"], ["barbell", "/ˈbɑːbel/", "quả tạ (đòn)"], ["chemical energy", "/ˈkemɪkl ˈenədʒi/", "hoá năng"]],
-      meo: "Theo PowerPoint của thầy, slide “Khởi động – Phiếu học tập số 1” (nâng tạ từ vị trí 1 → 4). Hình SGK bị mất, vẽ lại dạng sơ đồ. Đáp án PowerPoint ghi “động tác đứng lên không thực hiện công”; ở đây sửa: khi đứng lên, tạ vẫn đi lên cùng người nên lực của người vẫn sinh công lên tạ; chỉ khi giữ yên tạ mới không sinh công – thầy/cô xem lại. Chưa cần định nghĩa công; chỉ gợi để dẫn vào bài."
+      meo: "Theo PowerPoint của thầy, slide “Khởi động – Phiếu học tập số 1” (nâng tạ từ vị trí 1 → 4). Hình SGK bị mất, vẽ lại dạng sơ đồ. Đáp án PowerPoint ghi “động tác đứng lên không thực hiện công”; ở đây sửa: khi đứng lên, tạ vẫn đi lên cùng người nên lực của người vẫn sinh công lên tạ; chỉ khi giữ yên tạ mới không sinh công – thầy/cô xem lại. Chưa cần định nghĩa công; chỉ gợi để dẫn vào bài. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide 4 Từ vựng (4 phút); phiếu nâng tạ giảm 5 → 3 phút (thảo luận cặp 2 phút, 1 phút cho 2 cặp trả lời), slide 3 giảm 2 → 1 phút để tiết 1 còn 44 phút; trò chơi hộp quà (slide 22) giảm 5 → 3 phút để tiết 2 còn 45 phút."
     },
 
     /* ===== 5. Năng lượng và các dạng năng lượng ===== */
@@ -594,7 +793,7 @@ window.BAI_GIANG = {
     {
       phut: 5,
       hd: { vi: "Tiết 2 · II. Công cơ học", en: "Period 2 · II. Mechanical work" },
-      tieu: { vi: "Công phát động, công cản, lực không sinh công", en: "Motive work, resistive work and zero work" },
+      tieu: { vi: "Công phát động, công cản, lực không sinh công", en: "Driving work, resistive work and zero work" },
       khoi: [
         { cot: [
           [ { hinh: "vl10-bai23/dau-cua-cong.svg", w: 520, h: 432, alt: "Ba trường hợp góc α: nhỏ hơn 90 độ, bằng 90 độ, lớn hơn 90 độ",
@@ -602,7 +801,7 @@ window.BAI_GIANG = {
           [ { bang: {
               dau: [{ vi: "Góc α", en: "Angle α" }, { vi: "Công A", en: "Work A" }, { vi: "Tên gọi", en: "Name" }],
               hang: [
-                [{ vi: "0° ≤ α < 90°", en: "0° ≤ α < 90°" }, { vi: "A > 0", en: "A > 0" }, { vi: "Công phát động", en: "Motive work" }],
+                [{ vi: "0° ≤ α < 90°", en: "0° ≤ α < 90°" }, { vi: "A > 0", en: "A > 0" }, { vi: "Công phát động", en: "Driving work" }],
                 [{ vi: "α = 90°", en: "α = 90°" }, { vi: "A = 0", en: "A = 0" }, { vi: "Lực không sinh công", en: "No work done" }],
                 [{ vi: "90° < α ≤ 180°", en: "90° < α ≤ 180°" }, { vi: "A < 0", en: "A < 0" }, { vi: "Công cản", en: "Resistive work" }]
               ]
@@ -611,13 +810,13 @@ window.BAI_GIANG = {
         ] },
         { hoi: {
           cau: { vi: "Xe đang chạy, người lái phanh. Lực ma sát của mặt đường lên bánh xe sinh công gì?", en: "A car brakes. What kind of work does the friction from the road do?" },
-          chon: [{ vi: "Công cản (A < 0)", en: "Resistive work (A < 0)" }, { vi: "Công phát động (A > 0)", en: "Motive work (A > 0)" }, { vi: "Không sinh công", en: "No work" }],
+          chon: [{ vi: "Công cản (A < 0)", en: "Resistive work (A < 0)" }, { vi: "Công phát động (A > 0)", en: "Driving work (A > 0)" }, { vi: "Không sinh công", en: "No work" }],
           dung: 0,
           giai: { vi: "Lực ma sát ngược hướng chuyển động: α = 180°, cos α = −1 → A < 0.", en: "Friction is opposite to the motion: α = 180°, cos α = −1 → A < 0." }
         } }
       ],
       giang: [
-        ["When alpha is less than ninety degrees, the work is positive. We call it motive work.", "Khi α nhỏ hơn 90°, công dương. Ta gọi là công phát động."],
+        ["When alpha is less than ninety degrees, the work is positive. We call it driving work.", "Khi α nhỏ hơn 90°, công dương. Ta gọi là công phát động."],
         ["When alpha is ninety degrees, the force does no work.", "Khi α bằng 90°, lực không sinh công."],
         ["When alpha is more than ninety degrees, the work is negative. Friction usually does resistive work.", "Khi α lớn hơn 90°, công âm. Lực ma sát thường sinh công cản."]
       ],
@@ -626,7 +825,7 @@ window.BAI_GIANG = {
         ["Does negative work mean less than nothing?", "Công âm có nghĩa là “ít hơn không có gì” không?", "No – it means the force takes energy away from the object (lực lấy bớt năng lượng của vật)."]
       ],
       lenh: [["Show me with your arm: alpha less than ninety, equal to ninety, more than ninety.", "Dùng tay diễn tả: α nhỏ hơn 90°, bằng 90°, lớn hơn 90°."]],
-      tu: [["motive work", "/ˈməʊtɪv wɜːk/", "công phát động"], ["resistive work", "/rɪˈzɪstɪv wɜːk/", "công cản"], ["friction", "/ˈfrɪkʃn/", "lực ma sát"], ["normal force", "/ˈnɔːml fɔːs/", "phản lực vuông góc"]],
+      tu: [["driving work", "/ˈdraɪvɪŋ wɜːk/", "công phát động"], ["resistive work", "/rɪˈzɪstɪv wɜːk/", "công cản"], ["friction", "/ˈfrɪkʃn/", "lực ma sát"], ["normal force", "/ˈnɔːml fɔːs/", "phản lực vuông góc"]],
       meo: "Theo PowerPoint của thầy, đáp án “Phiếu học tập số 5” (0 ≤ α < 90°: công phát động; α = 90°: lực không sinh công; 90° < α ≤ 180°: công cản). Hình dùng lại từ trang bài học. Nhấn mạnh công là đại lượng vô hướng (Phụ lục I)."
     },
 
@@ -706,7 +905,7 @@ window.BAI_GIANG = {
       ],
       giang: [
         ["Several forces act on the box. We find the work of each force.", "Nhiều lực tác dụng lên thùng. Ta tìm công của từng lực."],
-        ["Then we add them with their signs: plus for motive work, minus for resistive work.", "Rồi cộng lại có kể dấu: cộng công phát động, trừ công cản."]
+        ["Then we add them with their signs: plus for driving work, minus for resistive work.", "Rồi cộng lại có kể dấu: cộng công phát động, trừ công cản."]
       ],
       hoiGV: [["Where does the energy from the negative work of friction go?", "Năng lượng ứng với công cản của ma sát đi đâu?", "It becomes thermal energy – the floor and box get warm (thành nhiệt năng)."]],
       lenh: [["Work in pairs. Fill in the work column.", "Làm theo cặp. Điền cột công."]],
@@ -819,7 +1018,7 @@ window.BAI_GIANG = {
 
     /* ===== 21. Hộp quà bí mật ===== */
     {
-      phut: 5,
+      phut: 3,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
       tieu: { vi: "Trò chơi: Hộp quà bí mật", en: "Game: Mystery boxes" },
       khoi: [
@@ -832,7 +1031,7 @@ window.BAI_GIANG = {
             { cau: { vi: "Lực vuông góc với hướng dịch chuyển thì công của lực bằng bao nhiêu?", en: "A force is at right angles to the displacement. How much work does it do?" },
               dap: { vi: "A = 0 vì cos 90° = 0.", en: "A = 0 because cos 90° = 0." } },
             { cau: { vi: "Lực ma sát trượt thường sinh công gì?", en: "What kind of work does sliding friction usually do?" },
-              chon: ["công cản / resistive work", "công phát động / motive work", "không sinh công / no work"], dung: 0,
+              chon: ["công cản / resistive work", "công phát động / driving work", "không sinh công / no work"], dung: 0,
               dap: { vi: "Ma sát ngược hướng chuyển động, α = 180° → A < 0.", en: "Friction is opposite to the motion, α = 180° → A < 0." } },
             { qua: { vi: "Hộp may mắn! Đội em được +2 điểm mà không cần trả lời.", en: "Lucky box! Your team gets two points without answering." } },
             { cau: { vi: "1 kWh bằng bao nhiêu jun?", en: "How many joules are there in 1 kWh?" },
@@ -855,7 +1054,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
       lenh: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."], ["Can you say it in English?", "Em nói bằng tiếng Anh được không?"]],
       tu: [["mystery box", "/ˈmɪstəri bɒks/", "hộp quà bí mật"], ["lucky", "/ˈlʌki/", "may mắn"]],
-      meo: "Ôn các ý chính của bài. Đã tính lại mọi đáp số (20·3 = 60 J; 2·9,8·1,5 = 29,4 J; 1 kWh = 3,6·10⁶ J). Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
+      meo: "Ôn các ý chính của bài. Đã tính lại mọi đáp số (20·3 = 60 J; 2·9,8·1,5 = 29,4 J; 1 kWh = 3,6·10⁶ J). Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”. Trò chơi 3 phút: mở khoảng 5 hộp (mỗi đội ít nhất 1 hộp); hộp chưa mở dùng ôn đầu tiết sau."
     },
 
     /* ===== 22. Vận dụng: tiết kiệm năng lượng ===== */
@@ -907,11 +1106,11 @@ window.BAI_GIANG = {
           cap: [
             ["energy", "năng lượng"],
             ["mechanical work", "công cơ học"],
-            ["motive work", "công phát động"],
+            ["driving work", "công phát động"],
             ["resistive work", "công cản"],
             ["chemical energy", "hoá năng"],
             ["thermal energy", "nhiệt năng"],
-            ["conservation of energy", "bảo toàn năng lượng"],
+            ["law of conservation of energy", "định luật bảo toàn năng lượng"],
             ["point of application", "điểm đặt của lực"]
           ]
         } }
@@ -920,10 +1119,10 @@ window.BAI_GIANG = {
         ["Let's review the new words. Come to the board and match the cards.", "Cùng ôn lại từ mới. Em lên bảng ghép các thẻ."],
         ["Read the English word aloud before you match it.", "Đọc to từ tiếng Anh trước khi ghép."]
       ],
-      hoiGV: [["What is the difference between motive work and resistive work?", "Công phát động và công cản khác nhau thế nào?", "Motive work is positive (α < 90°); resistive work is negative (α > 90°)."]],
+      hoiGV: [["What is the difference between driving work and resistive work?", "Công phát động và công cản khác nhau thế nào?", "Driving work is positive (α < 90°); resistive work is negative (α > 90°)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"], ["Read it aloud, please.", "Em đọc to nhé."]],
       tu: [["match", "/mætʃ/", "ghép"], ["card", "/kɑːd/", "thẻ"]],
-      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Theo tài liệu tập huấn: 5 cặp thẻ là từ khoá của bảng từ vựng (slide 4) – energy, mechanical work, driving work, resistive work, law of conservation of energy – dùng làm phần kiểm tra nhanh từ vựng cuối bài."
     },
 
     /* ---- Thêm: đúng hay sai ---- */
@@ -970,12 +1169,12 @@ window.BAI_GIANG = {
           { vi: "Năng lượng: khả năng thực hiện công; nhiều dạng; đơn vị J. Năng lượng không tự sinh ra, không tự mất đi, chỉ chuyển hoá hoặc truyền đi.", en: "Energy: the ability to do work; many forms; unit J. Energy cannot be created or destroyed; it only changes form or moves." },
           { vi: "Truyền năng lượng: thực hiện công, truyền nhiệt, phát ra tia mang năng lượng.", en: "Energy transfer: doing work, heating, giving out rays." },
           { vi: "Công: **A = F·s·cos α** (J); 1 J = 1 N·m.", en: "Work: **A = F·s·cos α** (J); 1 J = 1 N·m." },
-          { vi: "α < 90°: công phát động; α = 90°: không sinh công; α > 90°: công cản.", en: "α < 90°: motive work; α = 90°: no work; α > 90°: resistive work." }
+          { vi: "α < 90°: công phát động; α = 90°: không sinh công; α > 90°: công cản.", en: "α < 90°: driving work; α = 90°: no work; α > 90°: resistive work." }
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành áp phích số “3 cách tiết kiệm điện ở nhà” (slide 12) và bắt đầu dự án xe thế năng (slide 22).", en: "Finish your digital poster “3 ways to save electricity at home” (slide 12) and start the gravity-powered car project (slide 22)." },
-          { vi: "Bài tập nhiều lực (slide 17) nếu chưa làm xong.", en: "Finish the several-forces problem (slide 17) if you have not done it." },
+          { vi: "Hoàn thành áp phích số “3 cách tiết kiệm điện ở nhà” (slide 13) và bắt đầu dự án xe thế năng (slide 23).", en: "Finish your digital poster “3 ways to save electricity at home” (slide 13) and start the gravity-powered car project (slide 23)." },
+          { vi: "Bài tập nhiều lực (slide 18) nếu chưa làm xong.", en: "Finish the several-forces problem (slide 18) if you have not done it." },
           { vi: "Kéo vali bằng lực 50 N, tay kéo hợp phương ngang 60°, đi 40 m. Tính công của lực kéo. (Đáp số: 1 000 J)", en: "You pull a suitcase with a 50 N force at 60° to the horizontal for 40 m. Find the work done. (Answer: 1 000 J)" },
           { vi: "Đọc trước Bài 24. Công suất.", en: "Read Lesson 24. Power." }
         ] }

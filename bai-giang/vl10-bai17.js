@@ -13,10 +13,12 @@
    Rà soát 13/12/2026: kiểm lại kiến thức, kí hiệu và mọi phép tính (đều đúng: 1,02 kg; 9,78 N; 96 N; 4,9 N; 52 N – 30 N;
    30 N; 51,5 N; 19,6 – 21,6 – 17,6 N; 1,96 N). Hình: trong-luc, luc-cang chuyển sang bản song ngữ; luc-cang phần một dây
    đổi số liệu cho khớp Bài 1 (bóng đèn 0,5 kg, T = 4,9 N, trước ghi 2 kg – 20 N gây lệch với đề); sửa nhãn T₁, T₂;
-   xac-dinh-trong-tam: thay kí hiệu ∩ (lỗi phông) bằng chữ; hình mới gau-nuoc.svg (sơ đồ lực gầu nước có gia tốc, slide 19).
-   Thêm slide 11 thí nghiệm (phần thêm): mô phỏng PhET “Masses and Springs” (Trái Đất → Mặt Trăng: khối lượng không đổi,
+   xac-dinh-trong-tam: thay kí hiệu ∩ (lỗi phông) bằng chữ; hình mới gau-nuoc.svg (sơ đồ lực gầu nước có gia tốc, slide 20).
+   Thêm slide 12 thí nghiệm (phần thêm): mô phỏng PhET “Masses and Springs” (Trái Đất → Mặt Trăng: khối lượng không đổi,
    trọng lượng giảm) và video YouTube vDqcEIdhJ_8 (vt.physics, “Centre of Mass and Gravity GCSE Physics Required Practical”);
-   đánh số lại slide 12–27; thêm khbd (10 hoạt động, 2 tiết). Thầy xem lại: nội dung video (mới kiểm tra tiêu đề và mô tả).
+   đánh số lại slide 13–28; thêm khbd (10 hoạt động, 2 tiết). Thầy xem lại: nội dung video (mới kiểm tra tiêu đề và mô tả).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
+     Chỉnh phut: slide 3 (2→1), 5 Cướp vàng (7→4), 23 Hộp quà bí mật (5→4) để mỗi tiết 45 phút; ghép thẻ (slide 25) dùng 5 từ khoá của bảng từ vựng.
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch (thầy/cô có thể bỏ qua); `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
@@ -48,106 +50,274 @@ window.BAI_GIANG = {
         { vi: "Ôn ba định luật Newton (Bài 13–16); mỗi nhóm một điện thoại để chụp ảnh tấm bìa và tìm thông tin về g (làm ở nhà nếu lớp không có mạng).", en: "Review Newton's three laws (Lessons 13–16); one phone per group to photograph the card and search for g (at home if there is no Internet in class)." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 12) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương Động học – Động lực học “Master of Motion – The Physics of Road Safety” (Project 1 của tài liệu). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project “Master of Motion – The Physics of Road Safety” (Project 1 of the guide). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 12, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "gravity / gravitational force", am: "/ˈɡrævəti/ · /ˌɡrævɪˈteɪʃənl fɔːs/", nghia: "trọng lực, lực hấp dẫn", cau: "Gravity pulls every object towards the centre of the Earth." },
+        { tu: "weight", am: "/weɪt/", nghia: "trọng lượng", cau: "Weight is the magnitude of the gravitational force acting on an object." },
+        { tu: "centre of gravity", am: "/ˈsentər əv ˈɡrævəti/", nghia: "trọng tâm", cau: "The gravitational force on an object may be considered to act at its centre of gravity." },
+        { tu: "tension", am: "/ˈtenʃn/", nghia: "lực căng dây", cau: "The tension in the rope supports the hanging lamp." },
+        { tu: "string / rope / cable", am: "/strɪŋ/ · /rəʊp/ · /ˈkeɪbl/", nghia: "dây, sợi dây, cáp", cau: "The bucket hangs from a strong rope." },
+        { tu: "spring balance", am: "/ˌsprɪŋ ˈbæləns/", nghia: "lực kế lò xo", cau: "A spring balance can be used to measure the weight of an object directly." },
+        { tu: "hang", am: "/hæŋ/", nghia: "treo", cau: "The picture hangs from a nail on the wall." },
+        { tu: "pulley", am: "/ˈpʊli/", nghia: "ròng rọc", cau: "A pulley changes the direction of the tension in the rope." },
+        { tu: "suspended", am: "/səˈspendɪd/", nghia: "được treo", cau: "A suspended object experiences both weight and tension." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Định nghĩa một lực", en: "Defining a force" }, mau: ["Weight is the magnitude of the gravitational force acting on an object.", "Tension is the force that a taut string exerts on the objects attached to its ends."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The weight of the object is … newtons.", "The mass of the object is … kilograms."] },
+          { chucNang: { vi: "Giải thích trạng thái cân bằng", en: "Explaining equilibrium" }, mau: ["The lamp is at rest because the tension balances its weight.", "The tension is greater than the weight because the acceleration points upwards."] },
+          { chucNang: { vi: "So sánh trọng lượng và khối lượng", en: "Comparing weight and mass" }, mau: ["Mass does not change, whereas weight changes with g."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu giải thích bằng tiếng Anh khi báo cáo Phiếu 1, giải thích “T and P are on the same vertical line” ở thí nghiệm dây dọi, trình bày sơ đồ hệ thống cảnh báo lực căng, chữa câu đúng/sai và trả lời phiếu ra lớp.", en: "Ss produce English explanations when they present Worksheet 1, explain “T and P are on the same vertical line” in the plumb-line experiment, present their tension warning system, correct the true-or-false statements and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Trọng lực P⃗ = m·g⃗ (thẳng đứng, hướng xuống, đặt tại trọng tâm); trọng lượng P = mg, đơn vị N; phân biệt trọng lượng và khối lượng; trọng tâm; lực căng T⃗ dọc dây, hướng vào phần giữa dây; đứng yên T = P, có gia tốc hướng lên T = m(g + a).", en: "The gravitational force P⃗ = m·g⃗ (vertical, downwards, acting at the centre of gravity); weight P = mg in newtons; weight versus mass; the centre of gravity; tension T⃗ along the string, towards its middle; at rest T = P, accelerating upwards T = m(g + a)." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để định nghĩa, nêu kết quả có đơn vị, giải thích vì sao vật cân bằng; trình bày sơ đồ nhóm bằng tiếng Anh.", en: "Use the key words and the sentence frames in b) to define, give results with units and explain why an object is in equilibrium; present group diagrams in English." },
+        cognition: { vi: "Từ vẽ vectơ lực, đọc lực kế, tính P và m đến phân tích hệ hai dây treo, vật có gia tốc; đánh giá độ tin cậy của nguồn về g; thiết kế hệ thống cảnh báo có ngưỡng an toàn.", en: "From drawing force vectors, reading a spring balance and calculating P and m to analysing two-string systems and accelerating objects; judging how reliable sources about g are; designing a warning system with a safe threshold." },
+        culture: { vi: "An toàn với vật treo và dây cáp: cáp thang máy, cáp treo ở các khu du lịch (ví dụ cáp treo Hòn Thơm, Phú Quốc), xe chở hàng cao dễ lật; thợ xây dùng dây dọi; AI giám sát công trình và trách nhiệm của con người.", en: "Safety with hanging loads and cables: lift cables, cable cars at tourist sites (for example the Hon Thom cable car in Phu Quoc), high loads that make lorries tip over; builders' plumb lines; AI monitoring of structures and human responsibility." }
+      },
+      phieu: {
+        tomTat: [
+          "The gravitational force (P⃗) is the force exerted by the Earth on an object, which causes the free-fall acceleration g. It acts vertically downwards and is applied at the object's centre of gravity: P⃗ = m·g⃗.",
+          "Weight is the magnitude of the gravitational force acting on an object: P = mg, measured in newtons (N). Mass (kg) does not change from place to place; weight changes with g.",
+          "Tension (T⃗) is the force transmitted through a taut string, rope or cable. It acts along the string and pulls on the objects attached to its ends. For an object hanging at rest, T = P."
+        ],
+        viDu: {
+          de: "A decorative ceiling lamp of mass 3.0 kg hangs in equilibrium from a vertical string. The string has a maximum safe tension of 50 N. Calculate the tension in the string and determine whether the string can safely support the lamp. (Take g = 9.8 m/s².)",
+          buoc: [
+            "Step 1 – Identify the known values and find the weight: m = 3.0 kg, g = 9.8 m/s², maximum safe tension 50 N; P = mg = 3.0 × 9.8 = 29.4 N.",
+            "Step 2 – Write the condition for equilibrium: the resultant force is zero, so the upward tension balances the weight: T = P.",
+            "Step 3 – Substitute and conclude: T = 29.4 N < 50 N. The string can safely support the lamp."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "Which statement about the weight of an object is correct?", chon: ["It is the amount of matter in the object.", "It is the magnitude of the gravitational force acting on the object.", "It is the same everywhere in the Universe.", "It is measured in kilograms."], dung: 1, dap: "B. Weight is the magnitude of the gravitational force, P = mg, measured in newtons; it changes with g. The amount of matter is the mass (kg)." },
+          { loai: "dungSai", de: "An astronaut has a mass of 70 kg on Earth. On the Moon, the free-fall acceleration is about one sixth of that on Earth.", y: [
+            { en: "The astronaut's mass remains 70 kg on the Moon.", dung: true },
+            { en: "The astronaut's weight on the Moon is about one sixth of the weight on Earth.", dung: true },
+            { en: "The astronaut's weight becomes zero on the Moon because gravity is weaker there.", dung: false },
+            { en: "The astronaut's mass on the Moon is about one sixth of the mass on Earth.", dung: false }
+          ], dap: "a True: mass does not change. b True: P = mg and g is about six times smaller (686 N on Earth, about 114 N on the Moon with g = 9.8 m/s²). c False: gravity on the Moon is weaker but not zero, so the weight is not zero. d False: the mass stays 70 kg." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["centre of gravity", "trọng tâm"], ["tension", "lực căng dây"], ["spring balance", "lực kế lò xo"], ["pulley", "ròng rọc"], ["suspended", "được treo"]], dap: "1 – trọng tâm; 2 – lực căng dây; 3 – lực kế lò xo; 4 – ròng rọc; 5 – được treo." },
+          { loai: "dien", de: "Fill in the blanks: The gravitational force acts vertically ______ and is applied at the object's centre of ______. The tension in a string acts ______ the string and can only pull.", dap: "downwards; gravity; along." },
+          { loai: "tinh", de: "A camera has a weight of 19.6 N in Ho Chi Minh City, where the free-fall acceleration is 9.783 m/s². It is then taken to Helsinki, Finland, where the free-fall acceleration is 9.819 m/s². Determine the mass and the new weight of the camera.", dap: "m = P/g = 19.6/9.783 ≈ 2.00 kg (the mass does not change). P′ = mg′ = 2.0035 × 9.819 ≈ 19.7 N. The weight increases slightly because g is greater in Helsinki." },
+          { loai: "giaiThich", de: "Lift cables must be strong enough to support a lift when it accelerates upwards. Explain, using the ideas of weight and tension, why the tension in the cable must be greater than the total weight of the lift and its passengers during upward acceleration.", dap: "Only two forces act on the lift: the tension T upwards and the total weight P downwards. When the lift accelerates upwards, the resultant force must point upwards (Newton's second law): T − P = ma, so T = m(g + a) > mg = P. For example, a 1000 kg lift with a = 1.0 m/s² needs T = 1000 × (9.8 + 1.0) = 10 800 N, more than its weight of 9800 N." },
+          { loai: "tinh", de: "A large decorative lantern is suspended above a public square by two steel cables. One cable has a tension of 410 N and makes an angle of 60° with the horizontal. The other cable has a tension of 208 N and makes an angle of 10° with the horizontal. The lantern is stationary. Calculate the mass of the lantern. (Take g = 9.8 m/s².)", dap: "Horizontal check: 410 × cos 60° = 205 N and 208 × cos 10° ≈ 205 N, so the horizontal components balance. Vertical: the upward components balance the weight: P = 410 × sin 60° + 208 × sin 10° ≈ 355.1 + 36.1 = 391.2 N. m = P/g = 391.2/9.8 ≈ 40 kg." },
+          { loai: "giaiThich", de: "Engineers are designing the cable for a cable car (gondola). Explain why they need to know the weight of the fully loaded gondola and the maximum safe tension of the cable.", dap: "The cable must hold the gondola: at rest the tension equals the weight of the fully loaded gondola, and it becomes even greater when the gondola speeds up, slows down or is pushed by wind. If the tension is greater than the maximum safe tension, the cable may break. So engineers compare the largest expected tension with the maximum safe tension and choose a cable with a safety margin." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 12, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); dùng kí hiệu P cho trọng lực theo SGK KNTT (tài liệu dùng W ở ví dụ mẫu); đã chỉnh câu chiếc đèn lồng: lực căng dây thứ hai 210 N → 208 N để thành phần nằm ngang của hai dây cân bằng (210 · cos 10° ≈ 206,8 N ≠ 205 N), đáp số vẫn ≈ 40 kg; thêm câu trắc nghiệm, nối cột và điền khuyết."
+      },
+      docCongThuc: [
+        ["P⃗ = m·g⃗", "vector P equals m times vector g", "The gravitational force equals the mass times the free-fall acceleration; both point vertically downwards."],
+        ["P = mg", "P equals m g", "Weight equals mass times the free-fall acceleration."],
+        ["g ≈ 9.8 m/s²", "g is approximately nine point eight metres per second squared", "The free-fall acceleration near the Earth's surface."],
+        ["T = P", "T equals P", "For an object hanging at rest, the tension equals the weight."],
+        ["T = m(g + a)", "T equals m times the sum of g and a / T equals m, open bracket, g plus a, close bracket", "The tension when the object accelerates upwards (upward direction taken as positive)."],
+        ["N", "newton", "The SI unit of force, so also of weight and tension."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Biểu diễn đúng vectơ trọng lực và lực căng (điểm đặt, phương, chiều).", en: "Draws the gravitational force and the tension correctly (point of application, line, direction)." },
+          { vi: "Tính đúng P = mg, m = P/g và lực căng khi vật đứng yên hoặc có gia tốc, có đơn vị.", en: "Calculates P = mg, m = P/g and the tension for an object at rest or accelerating, with units." },
+          { vi: "Phân biệt trọng lượng và khối lượng; tìm được trọng tâm vật phẳng bằng dây dọi.", en: "Tells weight from mass; finds the centre of gravity of a flat plate with a plumb line." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: gravitational force, weight, centre of gravity, tension, spring balance.", en: "Uses the key words correctly: gravitational force, weight, centre of gravity, tension, spring balance." },
+          { vi: "Đọc đúng “P equals m g”, nói được câu giải thích theo mẫu “… because the tension balances the weight.”", en: "Says “P equals m g” correctly and gives an explanation with the frame “… because the tension balances the weight.”" },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức tính trọng lượng và đọc bằng tiếng Anh.", en: "Write the formula for weight and say it in English." },
+          { vi: "Vật 0,5 kg treo đứng yên bằng một sợi dây (g = 9,8 m/s²). Tính lực căng dây.", en: "A 0.5 kg object hangs at rest on a string (g = 9.8 m/s²). Calculate the tension." },
+          { vi: "Viết nghĩa tiếng Việt của: weight, centre of gravity, tension.", en: "Write the Vietnamese meanings of: weight, centre of gravity, tension." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: mục tiêu, trò chơi “Cướp vàng” và Phiếu học tập 1", en: "Warm-up: Gold rush and Worksheet 1" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: mục tiêu, trò chơi “Cướp vàng” và Phiếu học tập 1", en: "Warm-up: Gold rush and Worksheet 1" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Ôn ba định luật Newton; nhận ra trọng lực và lực căng trong các tình huống quen thuộc; tạo nhu cầu tìm hiểu hai lực này.", en: "Review Newton's laws; spot the gravitational force and tension in familiar situations; want to learn about them." },
-        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); trò chơi 8 rương kho báu; 4 tình huống quả táo, đèn treo, gầu nước, kéo co.", en: "Objectives, digital skills and AI; an 8-box treasure game; four situations: an apple, a lamp, a bucket, tug of war." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); bảng từ vựng theo tài liệu tập huấn (slide 4); trò chơi 8 rương kho báu; 4 tình huống quả táo, đèn treo, gầu nước, kéo co.", en: "Objectives, digital skills and AI; the vocabulary list (slide 4); an 8-box treasure game; four situations: an apple, a lamp, a bucket, tug of war." },
         sanPham: { vi: "Điểm các đội; câu trả lời Phiếu 1: đèn treo chịu trọng lực và lực căng của dây.", en: "Team scores; Worksheet 1 answer: the lamp has a weight and a tension." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu bài, mục tiêu (slide 1–3, 4 phút). Chia lớp 4 đội chơi “Cướp vàng” (slide 4, 7 phút): “You have fifteen seconds for each question.” Slide 5: giao Phiếu 1 theo cặp, 2 phút.",
-          thucHien: "Các đội chọn rương, trả lời; học sinh thảo luận cặp về 4 tình huống, kể thêm ví dụ.",
-          baoCao: "Đội trả lời bằng tiếng Anh được 2 điểm; 2–3 cặp nêu lực trong từng tình huống.",
-          ketLuan: "GV chốt: quả táo rơi do trọng lực; đèn đứng yên vì lực căng cân bằng trọng lực → vào mục I."
+          chuyenGiao: { vi: "GV giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 3 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút). Chia lớp 4 đội chơi “Cướp vàng” (slide 5, 4 phút): “You have fifteen seconds for each question.” Slide 6: giao Phiếu 1 theo cặp, 2 phút.",
+            en: "T introduces the lesson, the objectives, digital skills and AI (slides 1–3, 3 minutes); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes). T divides the class into 4 teams for “Gold rush” (slide 5, 4 minutes): “You have fifteen seconds for each question.” Slide 6: T gives Worksheet 1 to pairs, 2 minutes.",
+            noi: [["Good morning, class. Today we start Lesson 17: weight and tension.", "Chào cả lớp. Hôm nay chúng ta học Bài 17: Trọng lực và lực căng."], ["First, here is a vocabulary list. Take two minutes to read the third column.", "Trước tiên, đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Now let's play Gold rush. Four teams. Choose a treasure box.", "Bây giờ chơi Cướp vàng. Bốn đội. Chọn một rương kho báu."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; các đội chọn rương, trả lời; học sinh thảo luận cặp về 4 tình huống, kể thêm ví dụ.",
+            en: "Ss read the vocabulary list silently and repeat the words after T; the teams choose boxes and answer; Ss discuss the four situations in pairs and give more examples.",
+            noi: [["Listen and repeat: gravitational force, centre of gravity, suspended.", "Nghe và nhắc lại: gravitational force, centre of gravity, suspended."], ["Discuss with your partner for two minutes.", "Thảo luận với bạn bên cạnh trong hai phút."]] },
+          baoCao: { vi: "Đội trả lời bằng tiếng Anh được 2 điểm; 2–3 cặp nêu lực trong từng tình huống.",
+            en: "A team answering in English scores 2 points; 2–3 pairs name the forces in each situation.",
+            noi: [["Which forces act on the hanging lamp?", "Những lực nào tác dụng lên chiếc đèn treo?"]] },
+          ketLuan: { vi: "GV chốt: quả táo rơi do trọng lực; đèn đứng yên vì lực căng cân bằng trọng lực → vào mục I.",
+            en: "T concludes: the apple falls because of the gravitational force; the lamp stays at rest because the tension balances the weight → Part I.",
+            noi: [["The lamp does not fall because the tension in the string balances its weight.", "Chiếc đèn không rơi vì lực căng của dây cân bằng với trọng lực."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I.1–3: Trọng lực, trọng lượng; phân biệt trọng lượng và khối lượng", en: "The gravitational force, weight; weight and mass" }, slide: [6, 8], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I.1–3: Trọng lực, trọng lượng; phân biệt trọng lượng và khối lượng", en: "The gravitational force, weight; weight and mass" }, slide: [7, 9], tiet: 1,
         mucTieu: { vi: "Biểu diễn vectơ trọng lực (phương, chiều, điểm đặt); viết P = mg; nêu sự khác nhau giữa trọng lượng (lực) và khối lượng (lượng chất, đặc trưng cho mức quán tính).", en: "Draw the gravitational force (line, direction, point); write P = mg; tell weight (a force) from mass (amount of matter, a measure of inertia)." },
         noiDung: { vi: "Đặc điểm trọng lực; P⃗ = m·g⃗; Phiếu 3 (lực kế chỉ 10 N); Phiếu 4 (g = 9,80 → 9,78 m/s²); bảng so sánh; câu hỏi nhà du hành trên Mặt Trăng.", en: "Features of the gravitational force; P⃗ = m·g⃗; Worksheet 3 (a 10 N reading); Worksheet 4 (g from 9.80 to 9.78 m/s²); the comparison table; the astronaut on the Moon." },
         sanPham: { vi: "Vectơ P⃗ vẽ trong vở; lời giải P = 10 N, m ≈ 1,02 kg; m = 1,00 kg, P' = 9,78 N; 60 kg – 96 N; bảng so sánh trong vở.", en: "P⃗ drawn in notebooks; P = 10 N, m ≈ 1.02 kg; m = 1.00 kg, P′ = 9.78 N; 60 kg and 96 N; the comparison table." },
         toChuc: {
-          chuyenGiao: "GV thả rơi một vật, hỏi “Why does everything fall?” (slide 6); dùng lực kế treo quả nặng, giao Phiếu 3 theo cặp (slide 7); giao Phiếu 4 và câu hỏi Mặt Trăng (slide 8).",
-          thucHien: "Học sinh vẽ P⃗ tại G, đọc số chỉ lực kế, tính m = P/g, P' = mg'; điền bảng so sánh.",
-          baoCao: "Một học sinh lên bảng vẽ lực; 2 cặp trình bày Phiếu 3, 4; lớp chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt: trọng lực đặt tại G, thẳng đứng, hướng xuống; trọng lượng P = mg (N) thay đổi theo g; khối lượng (kg) không đổi. Nói “I weigh 50 kilos” trong vật lí là khối lượng 50 kg."
+          chuyenGiao: { vi: "GV thả rơi một vật, hỏi “Why does everything fall?” (slide 7); dùng lực kế treo quả nặng, giao Phiếu 3 theo cặp (slide 8); giao Phiếu 4 và câu hỏi Mặt Trăng (slide 9).",
+            en: "T drops an object and asks “Why does everything fall?” (slide 7); hangs a mass on a spring balance and gives Worksheet 3 to pairs (slide 8); gives Worksheet 4 and the Moon question (slide 9).",
+            noi: [["Why does everything fall when we let it go?", "Vì sao mọi vật đều rơi khi ta buông tay?"], ["Read the spring balance. What is the weight of the mass?", "Đọc số chỉ của lực kế. Trọng lượng của quả nặng là bao nhiêu?"]] },
+          thucHien: { vi: "Học sinh vẽ P⃗ tại G, đọc số chỉ lực kế, tính m = P/g, P' = mg'; điền bảng so sánh.",
+            en: "Ss draw P⃗ at G, read the spring balance, calculate m = P/g and P′ = mg′, and complete the comparison table.",
+            noi: [["Divide the weight by g to find the mass.", "Lấy trọng lượng chia cho g để tìm khối lượng."]] },
+          baoCao: { vi: "Một học sinh lên bảng vẽ lực; 2 cặp trình bày Phiếu 3, 4; lớp chọn đáp án câu hỏi nhanh.",
+            en: "One S draws the force on the board; 2 pairs present Worksheets 3 and 4; the class chooses the answer to the quick question.",
+            noi: [["Come to the board and draw the gravitational force, please.", "Em lên bảng vẽ trọng lực nhé."], ["Do you agree with this answer? Why or why not?", "Em có đồng ý với câu trả lời này không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt: trọng lực đặt tại G, thẳng đứng, hướng xuống; trọng lượng P = mg (N) thay đổi theo g; khối lượng (kg) không đổi. Nói “I weigh 50 kilos” trong vật lí là khối lượng 50 kg.",
+            en: "T finalises: the gravitational force acts at G, vertically downwards; the weight P = mg (in newtons) changes with g; the mass (in kilograms) does not change. In physics, “I weigh 50 kilos” means a mass of 50 kg.",
+            noi: [["Weight is a force measured in newtons. Mass is measured in kilograms.", "Trọng lượng là lực, đo bằng niutơn. Khối lượng đo bằng kilôgam."], ["Your mass is the same on the Moon, but your weight is smaller.", "Trên Mặt Trăng khối lượng của em không đổi nhưng trọng lượng nhỏ hơn."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I.4: Trọng tâm; thí nghiệm xác định trọng tâm bằng dây dọi; thí nghiệm mô phỏng", en: "Centre of gravity; the plumb-line experiment; experiment corner" }, slide: [9, 11], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I.4: Trọng tâm; thí nghiệm xác định trọng tâm bằng dây dọi; thí nghiệm mô phỏng", en: "Centre of gravity; the plumb-line experiment; experiment corner" }, slide: [10, 12], tiet: 1,
         mucTieu: { vi: "Giải thích vị trí trọng tâm vật đối xứng; làm thí nghiệm tìm trọng tâm vật mỏng, phẳng bằng dây dọi; trung thực khi ghi kết quả, cẩn trọng với đinh ghim, móc treo.", en: "Explain G of symmetrical objects; find G of a thin flat plate with a plumb line; record results honestly; handle pins and hooks safely." },
         noiDung: { vi: "Con lật đật; Phiếu 5 (trọng tâm hình tròn, vuông, chữ nhật, tam giác); Phiếu 6: 3 bước treo tại A, tại C, tìm giao điểm; mô phỏng PhET Masses and Springs và video thí nghiệm dây dọi (phần thêm).", en: "The roly-poly toy; Worksheet 5; Worksheet 6: hang at A, at C, find the intersection; the PhET simulation and the plumb-line video (extra)." },
         sanPham: { vi: "Tấm bìa của mỗi nhóm có hai đường AB, CD và điểm G; kiểm tra bằng điểm treo thứ ba hoặc đặt trên đầu ngón tay.", en: "Each group's card with lines AB, CD and point G, checked with a third point or a fingertip." },
         toChuc: {
-          chuyenGiao: "GV hỏi vì sao con lật đật không đổ, giao Phiếu 5 (slide 9, 4 phút); phát dụng cụ, giao nhóm 4 làm Phiếu 6 theo 3 bước (slide 10, 6 phút): “Be careful with the pins and the hooks.” Slide 11 (nếu còn giờ): chạy mô phỏng Trái Đất → Mặt Trăng, yêu cầu dự đoán trước.",
-          thucHien: "Nhóm treo bìa, kẻ đường theo dây dọi, tìm G, kiểm tra; quan sát mô phỏng, ghi dự đoán và kết quả.",
-          baoCao: "Nhóm giơ tấm bìa, giữ thăng bằng tại G trên đầu bút; giải thích bằng câu “T and P are on the same vertical line.”",
-          ketLuan: "GV chốt: vật phẳng đồng chất, đối xứng có G ở tâm đối xứng (tam giác: giao ba trung tuyến); vật bất kì: treo ở hai điểm. Nhắc ghi trung thực nếu điểm thứ ba lệch G."
+          chuyenGiao: { vi: "GV hỏi vì sao con lật đật không đổ, giao Phiếu 5 (slide 10, 4 phút); phát dụng cụ, giao nhóm 4 làm Phiếu 6 theo 3 bước (slide 11, 6 phút): “Be careful with the pins and the hooks.” Slide 12 (nếu còn giờ): chạy mô phỏng Trái Đất → Mặt Trăng, yêu cầu dự đoán trước.",
+            en: "T asks why a roly-poly toy does not fall over and gives Worksheet 5 (slide 10, 4 minutes); hands out the equipment and asks groups of four to do Worksheet 6 in 3 steps (slide 11, 6 minutes): “Be careful with the pins and the hooks.” Slide 12 (if there is time): T runs the Earth → Moon simulation and asks Ss to predict first.",
+            noi: [["Why doesn't a roly-poly toy fall over?", "Vì sao con lật đật không bị đổ?"], ["Work in groups of four. Be careful with the pins and the hooks.", "Làm việc nhóm bốn. Cẩn thận với đinh ghim và móc treo."]] },
+          thucHien: { vi: "Nhóm treo bìa, kẻ đường theo dây dọi, tìm G, kiểm tra; quan sát mô phỏng, ghi dự đoán và kết quả.",
+            en: "Groups hang the card, draw lines along the plumb line, find G and check it; they watch the simulation and write down their predictions and results.",
+            noi: [["Hang the card from point A and draw a line along the thread.", "Treo tấm bìa ở điểm A và kẻ một đường theo sợi chỉ."]] },
+          baoCao: { vi: "Nhóm giơ tấm bìa, giữ thăng bằng tại G trên đầu bút; giải thích bằng câu “T and P are on the same vertical line.”",
+            en: "Groups hold up their cards and balance them at G on a pen tip; they explain with the sentence “T and P are on the same vertical line.”",
+            noi: [["Can you balance your card on the tip of a pen?", "Nhóm em giữ thăng bằng tấm bìa trên đầu bút được không?"], ["Explain why, please. Use the sentence on the slide.", "Hãy giải thích vì sao. Dùng mẫu câu trên slide."]] },
+          ketLuan: { vi: "GV chốt: vật phẳng đồng chất, đối xứng có G ở tâm đối xứng (tam giác: giao ba trung tuyến); vật bất kì: treo ở hai điểm. Nhắc ghi trung thực nếu điểm thứ ba lệch G.",
+            en: "T finalises: for a uniform symmetrical flat plate, G is at the centre of symmetry (for a triangle, where the three medians meet); for any shape, hang it from two points. T reminds Ss to record honestly if the third point is not at G.",
+            noi: [["For a uniform symmetrical plate, the centre of gravity is at its centre of symmetry.", "Với tấm phẳng đồng chất, đối xứng, trọng tâm ở tâm đối xứng."]] }
         } },
-      { ten: { vi: "Năng lực số: tìm thông tin về g theo vị trí; tìm trọng tâm vật không đối xứng trên ảnh", en: "Digital skills: g around the world; G of an irregular plate on a photo" }, slide: [12, 12], tiet: 1,
+      { ten: { vi: "Năng lực số: tìm thông tin về g theo vị trí; tìm trọng tâm vật không đối xứng trên ảnh", en: "Digital skills: g around the world; G of an irregular plate on a photo" }, slide: [13, 13], tiet: 1,
         mucTieu: { vi: "Tìm kiếm, lọc thông tin về g ở các vị trí trên Trái Đất (1.1.NC1b); tích hợp ảnh thí nghiệm vào phần mềm vẽ để tìm trọng tâm (3.2.NC1a).", en: "Search and filter information about g at different places (1.1.NC1b); put experiment photos into a drawing app to find G (3.2.NC1a)." },
         noiDung: { vi: "Từ khoá, lọc nguồn, bảng g (xích đạo ≈ 9,78; cực ≈ 9,83; Mặt Trăng ≈ 1,6 m/s²); chụp ảnh bìa treo tại A, C, kẻ đường trên GeoGebra/PowerPoint.", en: "Keywords, checking sources, a table of g; photos of the card hung at A and C, lines drawn in GeoGebra or PowerPoint." },
         sanPham: { vi: "Bảng g có ghi nguồn và trọng lượng của em ở mỗi nơi; tệp ảnh có điểm G (nộp tiết sau).", en: "A table of g with sources and your weight at each place; a photo file with G marked (handed in next lesson)." },
         toChuc: {
-          chuyenGiao: "GV hướng dẫn hai nhiệm vụ A, B (5 phút); lớp không có mạng thì phát bảng g in sẵn.",
-          thucHien: "Nhóm tìm kiếm, ghi nguồn; chụp ảnh tấm bìa vừa làm; phần dựng hình làm ở nhà.",
-          baoCao: "Một nhóm đọc bảng g và nguồn; lớp nhận xét độ tin cậy của nguồn.",
-          ketLuan: "GV chốt: g ở cực lớn hơn ở xích đạo; luôn ghi nguồn và đối chiếu SGK. Giao hoàn thành sản phẩm ở nhà."
+          chuyenGiao: { vi: "GV hướng dẫn hai nhiệm vụ A, B (slide 13, 5 phút); lớp không có mạng thì phát bảng g in sẵn.",
+            en: "T explains tasks A and B (slide 13, 5 minutes); classes without Internet get a printed table of g.",
+            noi: [["Search for the value of g at the equator and at the poles. Write down your source.", "Tìm giá trị g ở xích đạo và ở hai cực. Ghi lại nguồn."]] },
+          thucHien: { vi: "Nhóm tìm kiếm, ghi nguồn; chụp ảnh tấm bìa vừa làm; phần dựng hình làm ở nhà.",
+            en: "Groups search and record their sources; they photograph the card they have just made; the drawing part is done at home.",
+            noi: [["Take a photo of your card with the two lines.", "Chụp ảnh tấm bìa có hai đường kẻ."]] },
+          baoCao: { vi: "Một nhóm đọc bảng g và nguồn; lớp nhận xét độ tin cậy của nguồn.",
+            en: "One group reads out its table of g and its sources; the class comments on how reliable the sources are.",
+            noi: [["Is this source reliable? How do you know?", "Nguồn này có đáng tin không? Vì sao em biết?"]] },
+          ketLuan: { vi: "GV chốt: g ở cực lớn hơn ở xích đạo; luôn ghi nguồn và đối chiếu SGK. Giao hoàn thành sản phẩm ở nhà.",
+            en: "T concludes: g is greater at the poles than at the equator; always give the source and compare with the textbook. Ss finish the products at home.",
+            noi: [["g at the poles is greater than g at the equator, so your weight is a little greater there.", "g ở hai cực lớn hơn ở xích đạo nên trọng lượng của em ở đó lớn hơn một chút."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: Lực căng dây", en: "Tension in a string" }, slide: [13, 15], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II: Lực căng dây", en: "Tension in a string" }, slide: [14, 16], tiet: 2,
         mucTieu: { vi: "Mô tả bằng ví dụ và biểu diễn vectơ lực căng (điểm đặt, phương, chiều); nêu lực căng là lực đàn hồi, dây nhẹ có lực căng hai đầu bằng nhau; nắm các bước giải bài toán lực căng.", en: "Describe and draw tension (point, line, direction); tension is an elastic force; a light string has equal tension at both ends; learn the steps for tension problems." },
         noiDung: { vi: "Kéo dây cao su; định nghĩa và đặc điểm lực căng; Phiếu 7–8 (hai người kéo dây, người kéo thùng); lưu ý và 4 bước giải.", en: "Stretching a rubber band; the definition and features; Worksheets 7–8; notes and four steps." },
         sanPham: { vi: "Mũi tên lực căng vẽ đúng ở hai đầu dây trong vở; câu trả lời “dây chỉ kéo, không đẩy”; 4 bước giải chép vào vở.", en: "Tension arrows at both ends drawn correctly; the answer “a string only pulls”; the four steps in notebooks." },
         toChuc: {
-          chuyenGiao: "GV phát dây cao su: “Take a rubber band and stretch it.” (slide 13); giao nhóm vẽ mũi tên lực căng Phiếu 7–8 (slide 14); chiếu lưu ý và 4 bước (slide 15).",
-          thucHien: "Học sinh kéo dây, cảm nhận lực; nhóm vẽ lực trên phiếu; chép 4 bước.",
-          baoCao: "Đại diện nhóm vẽ lên bảng; lớp nhận xét chiều mũi tên.",
-          ketLuan: "GV chốt: lực căng dọc dây, hướng vào phần giữa dây, đặt tại chỗ tiếp xúc; độ lớn tìm bằng định luật II Newton."
+          chuyenGiao: { vi: "GV phát dây cao su: “Take a rubber band and stretch it.” (slide 14); giao nhóm vẽ mũi tên lực căng Phiếu 7–8 (slide 15); chiếu lưu ý và 4 bước (slide 16).",
+            en: "T hands out rubber bands: “Take a rubber band and stretch it.” (slide 14); asks groups to draw the tension arrows for Worksheets 7–8 (slide 15); shows the notes and the four steps (slide 16).",
+            noi: [["Take a rubber band and stretch it. What do you feel?", "Lấy một sợi dây cao su và kéo dãn. Em cảm thấy gì?"], ["Draw the tension at both ends of the string.", "Vẽ lực căng ở hai đầu dây."]] },
+          thucHien: { vi: "Học sinh kéo dây, cảm nhận lực; nhóm vẽ lực trên phiếu; chép 4 bước.",
+            en: "Ss stretch the band and feel the force; groups draw the forces on the worksheet; Ss copy the four steps.",
+            noi: [["Work in groups. You have four minutes.", "Làm việc nhóm. Các em có bốn phút."]] },
+          baoCao: { vi: "Đại diện nhóm vẽ lên bảng; lớp nhận xét chiều mũi tên.",
+            en: "A representative of each group draws on the board; the class comments on the direction of the arrows.",
+            noi: [["Is this arrow in the right direction?", "Mũi tên này đúng chiều chưa?"]] },
+          ketLuan: { vi: "GV chốt: lực căng dọc dây, hướng vào phần giữa dây, đặt tại chỗ tiếp xúc; độ lớn tìm bằng định luật II Newton.",
+            en: "T finalises: tension acts along the string, towards the middle of the string, at the point of contact; its magnitude is found with Newton's second law.",
+            noi: [["A string can only pull. It cannot push.", "Sợi dây chỉ kéo, không đẩy được."]] }
         } },
-      { ten: { vi: "Luyện tập: bóng đèn treo, con khỉ trên dây, hai dây đối xứng, vật chuyển động có gia tốc", en: "Practice: a lamp, a monkey, two strings, accelerating objects" }, slide: [16, 19], tiet: 2,
+      { ten: { vi: "Luyện tập: bóng đèn treo, con khỉ trên dây, hai dây đối xứng, vật chuyển động có gia tốc", en: "Practice: a lamp, a monkey, two strings, accelerating objects" }, slide: [17, 20], tiet: 2,
         mucTieu: { vi: "Xác định lực căng trong hệ dây treo vật đứng yên và có gia tốc; giải bài toán kết hợp trọng lực, lực căng và các định luật Newton.", en: "Find the tension for objects at rest and accelerating; solve problems with weight, tension and Newton's laws." },
         noiDung: { vi: "Bài 1 (500 g, dây chịu 5,5 N); Bài 2 (con khỉ, 60° – 30°); mở rộng hai dây đối xứng (phần thêm); Bài 3 (gầu nước 5 kg, a = 0,5 m/s²) và bảng thang máy.", en: "Problem 1 (500 g, a 5.5 N string); Problem 2 (the monkey, 60° and 30°); two symmetrical strings (extra); Problem 3 (a 5 kg bucket, a = 0.5 m/s²) and the lift table." },
         sanPham: { vi: "T = 4,9 N, dây không đứt; T₁ ≈ 52 N > T₂ = 30 N; T = 30 N; T = 51,5 N; 19,6 N – 21,6 N – 17,6 N.", en: "T = 4.9 N, the string holds; T₁ ≈ 52 N > T₂ = 30 N; T = 30 N; T = 51.5 N; 19.6, 21.6 and 17.6 N." },
         toChuc: {
-          chuyenGiao: "GV giao Bài 1 cá nhân (slide 16), Bài 2 theo cặp (slide 17), Bài 3 theo nhóm (slide 19); slide 18 dành cho lớp khá hoặc giao về nhà. Nhắc: “Choose a positive direction before you write the equation.”",
-          thucHien: "Học sinh vẽ lực, chọn chiều dương, viết định luật II, tính bằng máy tính.",
-          baoCao: "Ba học sinh lên bảng trình bày ba bài; lớp so sánh đáp số.",
-          ketLuan: "GV chốt: đứng yên T = P; có gia tốc T = m(g + a) với chiều dương hướng lên; đoạn dây dốc hơn căng hơn; luôn so với lực căng giới hạn."
+          chuyenGiao: { vi: "GV giao Bài 1 cá nhân (slide 17), Bài 2 theo cặp (slide 18), Bài 3 theo nhóm (slide 20); slide 19 dành cho lớp khá hoặc giao về nhà. Nhắc: “Choose a positive direction before you write the equation.”",
+            en: "T gives Problem 1 to individual Ss (slide 17), Problem 2 to pairs (slide 18) and Problem 3 to groups (slide 20); slide 19 is for stronger classes or for homework. T reminds Ss: “Choose a positive direction before you write the equation.”",
+            noi: [["Work on Problem 1 on your own.", "Các em tự làm Bài 1."], ["Choose a positive direction before you write the equation.", "Chọn chiều dương trước khi viết phương trình."]] },
+          thucHien: { vi: "Học sinh vẽ lực, chọn chiều dương, viết định luật II, tính bằng máy tính.",
+            en: "Ss draw the forces, choose a positive direction, write Newton's second law and calculate.",
+            noi: [["First, draw all the forces on the object.", "Trước hết, vẽ tất cả các lực tác dụng lên vật."]] },
+          baoCao: { vi: "Ba học sinh lên bảng trình bày ba bài; lớp so sánh đáp số.",
+            en: "Three Ss present the three problems on the board; the class compares the answers.",
+            noi: [["Swap worksheets with your partner and check the answers.", "Đổi phiếu với bạn và kiểm tra đáp án."]] },
+          ketLuan: { vi: "GV chốt: đứng yên T = P; có gia tốc T = m(g + a) với chiều dương hướng lên; đoạn dây dốc hơn căng hơn; luôn so với lực căng giới hạn.",
+            en: "T finalises: at rest, T = P; when accelerating, T = m(g + a) with the upward direction positive; the steeper part of the string has the greater tension; always compare with the maximum safe tension.",
+            noi: [["The tension is 4.9 newtons, which is less than 5.5 newtons, so the string does not break.", "Lực căng là 4,9 N, nhỏ hơn 5,5 N nên dây không đứt."]] }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: chọn công cụ đo lực căng; AI cảnh báo lực căng vượt ngưỡng", en: "Digital skills and AI: measuring tension; an AI tension warning system" }, slide: [20, 21], tiet: 2,
+      { ten: { vi: "Năng lực số và tích hợp AI: chọn công cụ đo lực căng; AI cảnh báo lực căng vượt ngưỡng", en: "Digital skills and AI: measuring tension; an AI tension warning system" }, slide: [21, 22], tiet: 2,
         mucTieu: { vi: "Lựa chọn công cụ đo (lực kế, cảm biến lực, ứng dụng điện thoại) để xác định lực căng (5.2.NC1b); đề xuất hệ thống AI cảnh báo lực căng vượt ngưỡng (NLd); phân tích ảnh hưởng của giám sát tự động tới an toàn con người, quyết định bảo trì (NLa).", en: "Choose a tool to measure tension (5.2.NC1b); design an AI warning system (NLd); discuss how automatic monitoring affects safety and repair decisions (NLa)." },
         noiDung: { vi: "Bảng so sánh công cụ đo; đo T của quả nặng 200 g (≈ 1,96 N) khi đứng yên và khi kéo nhanh; sơ đồ cảm biến – dữ liệu – mô hình AI – cảnh báo; câu hỏi báo động giả.", en: "The tool table; measuring T for a 200 g mass (≈ 1.96 N) at rest and when pulled quickly; sensor – data – AI model – warning; the false-alarm question." },
         sanPham: { vi: "Số liệu/đồ thị T theo thời gian (hoặc số liệu mẫu của GV); sơ đồ khối hệ thống cảnh báo của nhóm, có ngưỡng và người ra quyết định cuối cùng.", en: "Tension data or graphs (or the teacher's sample data); each group's block diagram with a threshold and a person who decides." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu công cụ, làm mẫu với lực kế/cảm biến (slide 20); giao nhóm thiết kế hệ thống cảnh báo cho tuyến cáp treo (slide 21): “In groups, design your own warning system for a cable car.”",
-          thucHien: "Nhóm đo, quan sát số chỉ tăng khi kéo nhanh; vẽ sơ đồ khối trên giấy A4.",
-          baoCao: "Hai nhóm trình bày sơ đồ; lớp trả lời câu hỏi báo động giả.",
-          ketLuan: "GV chốt: T tăng khi gia tốc hướng lên; AI giúp cảnh báo sớm nhưng con người kiểm tra và quyết định; ngưỡng an toàn thấp hơn lực căng giới hạn."
+          chuyenGiao: { vi: "GV giới thiệu công cụ, làm mẫu với lực kế/cảm biến (slide 21); giao nhóm thiết kế hệ thống cảnh báo cho tuyến cáp treo (slide 22): “In groups, design your own warning system for a cable car.”",
+            en: "T introduces the measuring tools and demonstrates with a spring balance or a force sensor (slide 21); asks groups to design a warning system for a cable car line (slide 22): “In groups, design your own warning system for a cable car.”",
+            noi: [["Which tool would you choose to measure the tension? Why?", "Em chọn công cụ nào để đo lực căng? Vì sao?"], ["In groups, design your own warning system for a cable car.", "Theo nhóm, thiết kế hệ thống cảnh báo cho tuyến cáp treo."]] },
+          thucHien: { vi: "Nhóm đo, quan sát số chỉ tăng khi kéo nhanh; vẽ sơ đồ khối trên giấy A4.",
+            en: "Groups measure and see the reading increase when the mass is pulled up quickly; they draw a block diagram on A4 paper.",
+            noi: [["Watch the reading when I pull the mass up quickly.", "Quan sát số chỉ khi thầy/cô kéo nhanh quả nặng lên."]] },
+          baoCao: { vi: "Hai nhóm trình bày sơ đồ; lớp trả lời câu hỏi báo động giả.",
+            en: "Two groups present their diagrams; the class answers the false-alarm question.",
+            noi: [["What should people do if the system gives a false alarm?", "Nếu hệ thống báo động giả thì con người nên làm gì?"]] },
+          ketLuan: { vi: "GV chốt: T tăng khi gia tốc hướng lên; AI giúp cảnh báo sớm nhưng con người kiểm tra và quyết định; ngưỡng an toàn thấp hơn lực căng giới hạn.",
+            en: "T concludes: T increases when the acceleration points upwards; AI helps to give early warnings, but people check and decide; the safe threshold is lower than the maximum tension the cable can hold.",
+            noi: [["AI can warn us early, but a person makes the final decision.", "AI có thể cảnh báo sớm, nhưng con người ra quyết định cuối cùng."]] }
         } },
-      { ten: { vi: "Luyện tập: trò chơi hộp quà bí mật", en: "Practice: mystery boxes" }, slide: [22, 22], tiet: 2,
+      { ten: { vi: "Luyện tập: trò chơi hộp quà bí mật", en: "Practice: mystery boxes" }, slide: [23, 23], tiet: 2,
         mucTieu: { vi: "Củng cố trọng lượng, khối lượng, lực căng, trọng tâm; luyện nói tiếng Anh.", en: "Practise weight, mass, tension and centre of gravity; practise speaking English." },
         noiDung: { vi: "8 hộp: 490 N; 2 kg; khối lượng không đổi; 19,6 N; cách tìm trọng tâm; chiều lực căng; đọc P = mg.", en: "8 boxes: 490 N; 2 kg; mass does not change; 19.6 N; finding G; the direction of tension; reading P = mg." },
         sanPham: { vi: "Điểm các đội; câu trả lời bằng tiếng Anh.", en: "Team scores; answers in English." },
         toChuc: {
-          chuyenGiao: "GV tổ chức 4 đội chọn hộp: “You have twenty seconds to discuss with your team.”",
-          thucHien: "Đội thảo luận, trả lời.",
-          baoCao: "GV mở đáp án, cộng điểm (tiếng Anh 2 điểm, tiếng Việt 1 điểm).",
-          ketLuan: "GV sửa lỗi hay gặp: quên đổi g ra kg, nhầm trọng lượng với khối lượng."
+          chuyenGiao: { vi: "GV tổ chức 4 đội chọn hộp (slide 23, 4 phút): “You have twenty seconds to discuss with your team.”",
+            en: "T organises 4 teams to choose boxes (slide 23, 4 minutes): “You have twenty seconds to discuss with your team.”",
+            noi: [["You have twenty seconds to discuss with your team.", "Các em có hai mươi giây để bàn với đội."]] },
+          thucHien: { vi: "Đội thảo luận, trả lời.",
+            en: "The teams discuss and answer.",
+            noi: [["Can you say it in English?", "Em nói bằng tiếng Anh được không?"]] },
+          baoCao: { vi: "GV mở đáp án, cộng điểm (tiếng Anh 2 điểm, tiếng Việt 1 điểm).",
+            en: "T shows the answer and gives points (2 points in English, 1 point in Vietnamese).",
+            noi: [["Well done! That's exactly right.", "Giỏi lắm! Hoàn toàn chính xác."]] },
+          ketLuan: { vi: "GV sửa lỗi hay gặp: quên đổi g ra kg, nhầm trọng lượng với khối lượng.",
+            en: "T corrects common mistakes: forgetting to change grams into kilograms and confusing weight with mass.",
+            noi: [["Remember: 500 grams is nought point five kilograms.", "Nhớ: 500 gam là 0,5 kilôgam."]] }
         } },
-      { ten: { vi: "Vận dụng: trọng lực và lực căng quanh em", en: "Real life: weight and tension around you" }, slide: [23, 23], tiet: 2,
+      { ten: { vi: "Vận dụng: trọng lực và lực căng quanh em", en: "Real life: weight and tension around you" }, slide: [24, 24], tiet: 2,
         mucTieu: { vi: "Liên hệ thực tế: vệ tinh rơi về Trái Đất, xe chở hàng cao, cáp thang máy, dây dọi của thợ xây; ý thức an toàn.", en: "Link to real life: satellites, high loads, lift cables, builders' plumb lines; think about safety." },
         noiDung: { vi: "Bốn tình huống; câu hỏi xếp hàng trên xe tải.", en: "Four situations; the question about loading a lorry." },
         sanPham: { vi: "Câu trả lời: hạ thấp trọng tâm để xe khó lật.", en: "The answer: keep the centre of gravity low." },
         toChuc: {
-          chuyenGiao: "GV nêu tình huống: “Tell your partner one example of tension at home.”",
-          thucHien: "Học sinh thảo luận cặp 1 phút.",
-          baoCao: "Một số học sinh trả lời; lớp chọn đáp án.",
-          ketLuan: "GV chốt vai trò của trọng tâm và lực căng giới hạn đối với an toàn."
+          chuyenGiao: { vi: "GV nêu tình huống (slide 24): “Tell your partner one example of tension at home.”",
+            en: "T presents the situations (slide 24): “Tell your partner one example of tension at home.”",
+            noi: [["Tell your partner one example of tension at home.", "Kể cho bạn bên cạnh một ví dụ về lực căng ở nhà."]] },
+          thucHien: { vi: "Học sinh thảo luận cặp 1 phút.",
+            en: "Ss discuss in pairs for 1 minute.",
+            noi: [["You have one minute. Please start now.", "Các em có một phút. Bắt đầu nào."]] },
+          baoCao: { vi: "Một số học sinh trả lời; lớp chọn đáp án.",
+            en: "Some Ss answer; the class chooses the answer.",
+            noi: [["Why does a lorry carry heavy goods at the bottom?", "Vì sao xe tải xếp hàng nặng ở dưới?"]] },
+          ketLuan: { vi: "GV chốt vai trò của trọng tâm và lực căng giới hạn đối với an toàn.",
+            en: "T concludes on the role of the centre of gravity and of the maximum safe tension in safety.",
+            noi: [["A low centre of gravity makes a vehicle more stable.", "Trọng tâm thấp giúp xe vững hơn."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [24, 27], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [25, 28], tiet: 2,
         mucTieu: { vi: "Hệ thống từ vựng, kiến thức; giao nhiệm vụ về nhà, sản phẩm nhóm.", en: "Sum up words and ideas; give homework and group products." },
         noiDung: { vi: "Ghép thẻ Anh – Việt; đúng/sai (phần thêm); Ghi nhớ; nhiệm vụ về nhà (trọng tâm vật đối xứng, vệ tinh, sản phẩm nhóm, sơ đồ tư duy các loại lực, đọc Bài 18).", en: "Match the cards; true or false (extra); Remember box; homework (G of symmetrical plates, satellites, group products, a mind map of forces, read Lesson 18)." },
         sanPham: { vi: "Kết quả trò chơi; nhiệm vụ về nhà ghi vào vở.", en: "Game results; homework written down." },
         toChuc: {
-          chuyenGiao: "GV mời mỗi đội một bạn ghép thẻ (slide 24); chơi đúng/sai nếu còn giờ (slide 25); chiếu Ghi nhớ (slide 26).",
-          thucHien: "Học sinh ghép thẻ, đọc to từ tiếng Anh; giơ thẻ đúng/sai.",
-          baoCao: "Đội nhanh, đúng được khen; học sinh nêu lại sự khác nhau giữa trọng lượng và khối lượng.",
-          ketLuan: "GV tổng kết, giao nhiệm vụ về nhà và sản phẩm nhóm (slide 12, 21); chào lớp (slide 27)."
+          chuyenGiao: { vi: "GV mời mỗi đội một bạn ghép thẻ – kiểm tra nhanh 5 từ khoá của bảng từ vựng (slide 25); chơi đúng/sai nếu còn giờ (slide 26); chiếu Ghi nhớ (slide 27).",
+            en: "T invites one S from each team to match the cards – a quick check of 5 key words from the vocabulary list (slide 25); plays true or false if there is time (slide 26); shows the summary (slide 27).",
+            noi: [["Let's check the key words. Come to the board and match the cards.", "Cùng kiểm tra từ khoá. Em lên bảng ghép thẻ."], ["Read the English word aloud before you match it.", "Đọc to từ tiếng Anh trước khi ghép."]] },
+          thucHien: { vi: "Học sinh ghép thẻ, đọc to từ tiếng Anh; giơ thẻ đúng/sai.",
+            en: "Ss match the cards and read the English words aloud; they hold up true/false cards.",
+            noi: [["Show me your card.", "Giơ thẻ lên nào."]] },
+          baoCao: { vi: "Đội nhanh, đúng được khen; học sinh nêu lại sự khác nhau giữa trọng lượng và khối lượng.",
+            en: "The fastest correct team is praised; Ss restate the difference between weight and mass.",
+            noi: [["What is the difference between weight and mass?", "Trọng lượng và khối lượng khác nhau thế nào?"]] },
+          ketLuan: { vi: "GV tổng kết, giao nhiệm vụ về nhà và sản phẩm nhóm (slide 13, 22); chào lớp (slide 28).",
+            en: "T sums up and gives the homework and the group products (slides 13, 22); T says goodbye (slide 28).",
+            noi: [["To sum up, weight is a force, and tension acts along the string and always pulls.", "Tóm lại, trọng lượng là lực; lực căng dọc theo dây và luôn kéo."], ["For homework, please finish your group products. See you next time.", "Về nhà hoàn thành sản phẩm nhóm. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -172,7 +342,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks, a ruler and a calculator.", "Các em lấy vở, thước kẻ và máy tính cầm tay ra."]
       ],
       tu: [["weight", "/weɪt/", "trọng lượng"], ["tension", "/ˈtenʃn/", "lực căng"], ["dynamics", "/daɪˈnæmɪks/", "động lực học"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 15). Tiết 1: khởi động (trò “Cướp vàng” ôn Bài 13–16), tình huống mở đầu, I. Trọng lực – trọng lượng – phân biệt với khối lượng – trọng tâm, thí nghiệm dây dọi, thí nghiệm mô phỏng/video (slide 11, phần thêm), hoạt động năng lực số về g và trọng tâm (slide 1–12). Tiết 2: II. Lực căng, phiếu học tập 7–8, luyện tập (bóng đèn, con khỉ), vật chuyển động có gia tốc, hoạt động đo lực căng, AI cảnh báo lực căng, trò chơi, vận dụng, củng cố (slide 13–26). Nếu thiếu giờ: slide 11 (thí nghiệm), 18 (hai dây đối xứng) và 25 (đúng/sai) là phần thêm; hoạt động ở slide 12 giao nhóm làm ở nhà. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 15). Tiết 1: từ vựng (slide 4, theo tài liệu tập huấn), khởi động (trò “Cướp vàng” ôn Bài 13–16), tình huống mở đầu, I. Trọng lực – trọng lượng – phân biệt với khối lượng – trọng tâm, thí nghiệm dây dọi, thí nghiệm mô phỏng/video (slide 12, phần thêm), hoạt động năng lực số về g và trọng tâm (slide 1–13). Tiết 2: II. Lực căng, phiếu học tập 7–8, luyện tập (bóng đèn, con khỉ), vật chuyển động có gia tốc, hoạt động đo lực căng, AI cảnh báo lực căng, trò chơi, vận dụng, củng cố (slide 14–27). Nếu thiếu giờ: slide 12 (thí nghiệm), 19 (hai dây đối xứng) và 26 (đúng/sai) là phần thêm; hoạt động ở slide 13 giao nhóm làm ở nhà. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -203,7 +373,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số và AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
       tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
       khoi: [
@@ -224,12 +394,49 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Have you ever seen a cable car or a cable-stayed bridge?", "Em đã từng thấy cáp treo hay cầu dây văng chưa?", "Yes – free answer (cầu dây văng, cáp treo ở các khu du lịch)."]],
       tu: [["search engine", "/ˈsɜːtʃ ˌendʒɪn/", "công cụ tìm kiếm"], ["force sensor", "/fɔːs ˈsensə(r)/", "cảm biến lực"], ["monitor", "/ˈmɒnɪtə(r)/", "giám sát"], ["threshold", "/ˈθreʃhəʊld/", "ngưỡng"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 3.2.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLd, NLa). Thực hiện ở slide 12 (g theo vị trí, trọng tâm vật không đối xứng), slide 20 (đo lực căng) và slide 21 (AI cảnh báo lực căng)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 3.2.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLd, NLa). Thực hiện ở slide 13 (g theo vị trí, trọng tâm vật không đối xứng), slide 21 (đo lực căng) và slide 22 (AI cảnh báo lực căng)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["gravity / gravitational force", "trọng lực, lực hấp dẫn", "Gravity pulls every object towards the centre of the Earth."],
+            ["weight", "trọng lượng", "Weight is the magnitude of the gravitational force acting on an object."],
+            ["centre of gravity", "trọng tâm", "The gravitational force on an object may be considered to act at its centre of gravity."],
+            ["tension", "lực căng dây", "The tension in the rope supports the hanging lamp."],
+            ["string / rope / cable", "dây, sợi dây, cáp", "The bucket hangs from a strong rope."],
+            ["spring balance", "lực kế lò xo", "A spring balance can be used to measure the weight of an object directly."],
+            ["hang", "treo", "The picture hangs from a nail on the wall."],
+            ["pulley", "ròng rọc", "A pulley changes the direction of the tension in the rope."],
+            ["suspended", "được treo", "A suspended object experiences both weight and tension."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Trọng lượng của vật là … niutơn.”", en: "Useful language: “The weight of the object is … newtons.”" },
+          { vi: "Mẫu câu: “Lực căng hướng dọc theo dây và kéo vật.”", en: "Useful language: “The tension acts along the string and pulls on the object.”" },
+          { vi: "Mẫu câu: “Vật đứng yên vì lực căng cân bằng với trọng lực.”", en: "Useful language: “The object is at rest because the tension balances the weight.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: gravitational force, centre of gravity, suspended.", "Nghe và nhắc lại: gravitational force, centre of gravity, suspended."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “trọng tâm”?", "Từ nào có nghĩa là “trọng tâm”?", "Centre of gravity."], ["What can we use to measure the weight of an object directly?", "Dùng gì để đo trực tiếp trọng lượng của vật?", "A spring balance (lực kế lò xo)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["gravitational", "/ˌɡrævɪˈteɪʃənl/", "(thuộc) hấp dẫn"], ["centre of gravity", "/ˈsentər əv ˈɡrævəti/", "trọng tâm"], ["suspended", "/səˈspendɪd/", "được treo"], ["pulley", "/ˈpʊli/", "ròng rọc"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (gravitational, suspended, pulley); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 25: gravitational force, weight, centre of gravity, tension, spring balance). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Trong bài, “trọng lực” dùng “gravitational force”, “trọng lượng” dùng “weight” (độ lớn của trọng lực). Từ khoá lấy đúng bảng từ vựng Lesson 12 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất."
     },
 
     /* ===== 4. Khởi động: Cướp vàng ===== */
     {
-      phut: 7,
+      phut: 4,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi “Cướp vàng”: ôn các định luật Newton", en: "Gold rush: review Newton's laws" },
       khoi: [
@@ -272,7 +479,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Let's divide the class into four teams.", "Cả lớp chia thành bốn đội."], ["You have fifteen seconds for each question.", "Mỗi câu các em có mười lăm giây."]],
       tu: [["treasure", "/ˈtreʒə(r)/", "kho báu"], ["passenger", "/ˈpæsɪndʒə(r)/", "hành khách"], ["balanced forces", "/ˈbælənst ˈfɔːsɪz/", "lực cân bằng"]],
-      meo: "Theo PowerPoint của thầy, trò “CƯỚP VÀNG” (10 câu ôn Bài 13–16, chọn rương kho báu +20, +50, ×2, hoán đổi…). Ở đây chọn 7 câu (câu 1, 2, 3, 5, 7, 9, 10) + 1 rương may mắn. Câu 1: phương án C của PowerPoint “gia tốc không thay đổi” được sửa thành “vận tốc không thay đổi” cho chặt chẽ. Đã tính lại câu 7: v = F·t/m = 250 · 0,02 / 0,5 = 10 m/s. Có thể chơi bằng Blooket như gợi ý trong PowerPoint nếu lớp có mạng."
+      meo: "Theo PowerPoint của thầy, trò “CƯỚP VÀNG” (10 câu ôn Bài 13–16, chọn rương kho báu +20, +50, ×2, hoán đổi…). Ở đây chọn 7 câu (câu 1, 2, 3, 5, 7, 9, 10) + 1 rương may mắn. Câu 1: phương án C của PowerPoint “gia tốc không thay đổi” được sửa thành “vận tốc không thay đổi” cho chặt chẽ. Đã tính lại câu 7: v = F·t/m = 250 · 0,02 / 0,5 = 10 m/s. Có thể chơi bằng Blooket như gợi ý trong PowerPoint nếu lớp có mạng. Rà soát theo tài liệu tập huấn (13/12/2026): giảm trò chơi từ 7 còn 4 phút và slide Năng lực số và AI từ 2 còn 1 phút để dành 4 phút cho slide từ vựng (slide 4) – mở khoảng 5 rương (4 câu hỏi và rương vàng) rồi chuyển ý; tiết 2 vốn 46 phút nên trò Hộp quà bí mật (slide 23) giảm từ 5 còn 4 phút để mỗi tiết đúng 45 phút."
     },
 
     /* ===== 5. Tình huống mở đầu ===== */
@@ -508,7 +715,7 @@ window.BAI_GIANG = {
               ds: [
                 { vi: "Trước khi xem: nhắc lại vì sao trọng tâm G nằm trên đường thẳng đứng đi qua điểm treo.", en: "Before watching: say why G is on the vertical line through the hanging point." },
                 { vi: "Quan sát cách treo tấm bìa, dùng dây dọi kẻ đường thẳng đứng, treo ở điểm thứ hai và tìm giao điểm.", en: "Watch how the card is hung, how the plumb line gives a vertical line, and how a second hanging point gives the intersection." },
-                { vi: "So sánh với các bước B1–B3 ở slide 10 và với kết quả nhóm em.", en: "Compare with Steps 1–3 on slide 10 and with your group's result." }
+                { vi: "So sánh với các bước B1–B3 ở slide 11 và với kết quả nhóm em.", en: "Compare with Steps 1–3 on slide 11 and with your group's result." }
               ],
               ghi: { vi: "Video tiếng Anh; có thể tắt tiếng và để học sinh tự thuyết minh bằng tiếng Anh.", en: "The video is in English; you can mute it and let students describe each step in English." }
             } }
@@ -529,7 +736,7 @@ window.BAI_GIANG = {
         ["Describe each step in English.", "Mô tả từng bước bằng tiếng Anh."]
       ],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["spring", "/sprɪŋ/", "lò xo"], ["retort stand", "/rɪˈtɔːt stænd/", "giá thí nghiệm"]],
-      meo: "Slide thêm: mô phỏng kiểm chứng ý “trọng lượng thay đổi theo g, khối lượng không đổi” (slide 8) và video thí nghiệm thật bằng dây dọi (Phụ lục I: thí nghiệm xác định trọng tâm vật mỏng, phẳng bằng dây dọi – slide 10). Cần mạng: “↗ Mở tab mới” hoặc mở ngay trên slide (mô phỏng), “▶ Mở ngay trên slide” (video). Lớp đã làm thí nghiệm thật ở slide 10 thì chỉ chạy mô phỏng (3 phút); video giao xem ở nhà. Không có mạng: bỏ qua, dùng kết quả nhóm.",
+      meo: "Slide thêm: mô phỏng kiểm chứng ý “trọng lượng thay đổi theo g, khối lượng không đổi” (slide 9) và video thí nghiệm thật bằng dây dọi (Phụ lục I: thí nghiệm xác định trọng tâm vật mỏng, phẳng bằng dây dọi – slide 11). Cần mạng: “↗ Mở tab mới” hoặc mở ngay trên slide (mô phỏng), “▶ Mở ngay trên slide” (video). Lớp đã làm thí nghiệm thật ở slide 11 thì chỉ chạy mô phỏng (3 phút); video giao xem ở nhà. Không có mạng: bỏ qua, dùng kết quả nhóm.",
       them: true
     },
 
@@ -855,7 +1062,7 @@ window.BAI_GIANG = {
 
     /* ===== 22. Hộp quà bí mật ===== */
     {
-      phut: 5,
+      phut: 4,
       hd: { vi: "Luyện tập · Practice", en: "Practice" },
       tieu: { vi: "Trò chơi: Hộp quà bí mật", en: "Game: Mystery boxes" },
       khoi: [
@@ -892,7 +1099,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
       lenh: [["You have twenty seconds to discuss with your team.", "Các em có 20 giây để bàn với đội."], ["Can you say it in English?", "Em nói bằng tiếng Anh được không?"]],
       tu: [["mystery box", "/ˈmɪstəri bɒks/", "hộp quà bí mật"], ["lucky", "/ˈlʌki/", "may mắn"]],
-      meo: "Các hộp ôn các ý chính của bài (trọng lượng, khối lượng, lực căng, trọng tâm). Đã tính lại: 490 N; 2 kg; 19,6 N. Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”."
+      meo: "Các hộp ôn các ý chính của bài (trọng lượng, khối lượng, lực căng, trọng tâm). Đã tính lại: 490 N; 2 kg; 19,6 N. Câu trắc nghiệm: bấm phương án học sinh chọn; câu tự luận: bấm “💡 Đáp án”. Rà soát theo tài liệu tập huấn (13/12/2026): giảm từ 5 còn 4 phút (tiết 2 đúng 45 phút) – mở khoảng 6 hộp, ưu tiên hộp có câu tiếng Anh."
     },
 
     /* ===== 23. Vận dụng ===== */
@@ -940,7 +1147,7 @@ window.BAI_GIANG = {
             ["centre of gravity", "trọng tâm"],
             ["tension", "lực căng"],
             ["plumb line", "dây dọi"],
-            ["spring balance", "lực kế"],
+            ["spring balance", "lực kế lò xo"],
             ["equilibrium", "trạng thái cân bằng"]
           ]
         } }
@@ -952,7 +1159,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the difference between weight and mass?", "Trọng lượng và khối lượng khác nhau thế nào?", "Weight is a force in N and changes with g; mass is in kg and does not change."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép"], ["card", "/kɑːd/", "thẻ"]],
-      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Theo tài liệu tập huấn: đây là bước kiểm tra nhanh từ vựng cuối bài – 5 cặp gravitational force, weight, centre of gravity, tension, spring balance lấy đúng nghĩa trong bảng từ vựng (slide 4)."
     },
 
     /* ---- Thêm: đúng hay sai ---- */
@@ -1005,7 +1212,7 @@ window.BAI_GIANG = {
         { ds: [
           { vi: "Giải thích vì sao trọng tâm vật phẳng, đồng chất, có dạng hình học đối xứng nằm ở tâm đối xứng.", en: "Explain why the centre of gravity of a uniform symmetrical flat plate is at its centre of symmetry." },
           { vi: "Giải thích vì sao các vệ tinh nhân tạo của Trái Đất cuối cùng đều rơi xuống Trái Đất.", en: "Explain why artificial satellites finally fall back to the Earth." },
-          { vi: "Hoàn thành sản phẩm nhóm: bảng g + ảnh tìm trọng tâm (slide 12); sơ đồ hệ thống AI cảnh báo (slide 21); sơ đồ tư duy các loại lực.", en: "Finish your group products: the table of g and the photo of G (slide 12); the AI warning system diagram (slide 21); a mind map of forces." },
+          { vi: "Hoàn thành sản phẩm nhóm: bảng g + ảnh tìm trọng tâm (slide 13); sơ đồ hệ thống AI cảnh báo (slide 22); sơ đồ tư duy các loại lực.", en: "Finish your group products: the table of g and the photo of G (slide 13); the AI warning system diagram (slide 22); a mind map of forces." },
           { vi: "Ôn bài, làm bài tập SGK; xem trước Bài 18. Lực ma sát.", en: "Review the lesson and do the textbook exercises; read Lesson 18. Friction." }
         ] }
       ],

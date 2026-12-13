@@ -13,10 +13,12 @@
    hình khác tự vẽ trong thư mục vl10-bai18/ (sơ đồ minh hoạ, không phải hình SGK).
    Rà soát 13/12/2026: kiểm lại kiến thức, tiếng Anh và mọi phép tính (đều đúng: −4 m/s², 344 N, μ = 0,4; 295 N < 300 N;
    N = 75 N, 18,75 N, 2,46 m/s²; 16,97 N, 3,39 N, 3,20 m/s²; 29 – 41 – 204 m; μ = 0,3; 40 m). Sửa: lời chào slide cuối
-   “Drag and lift.”; slide cái tủ “bốn lực” → “năm lực” (F₁, F₂, F_msn, N, P), thêm hình mới tu-ao.svg; ghi chú slide 5 trước ghi
-   “slide 15 (ma sát lăn)” → slide 17. Hình: do-thi-ma-sat, keo-xien chép về thư mục bài, song ngữ, bỏ chỉ số tspan bị lệch
-   khi kết xuất; do-thi-fms-n bỏ kí hiệu ∝ (lỗi phông). Thêm slide 12 (them) thí nghiệm: PhET Forces and Motion: Basics,
-   video Flipping Physics; đánh số lại slide 13–25 và các tham chiếu; thêm khbd (9 hoạt động).
+   “Drag and lift.”; slide cái tủ “bốn lực” → “năm lực” (F₁, F₂, F_msn, N, P), thêm hình mới tu-ao.svg; ghi chú slide 6 trước ghi
+   “slide 15 (ma sát lăn)” → slide 18. Hình: do-thi-ma-sat, keo-xien chép về thư mục bài, song ngữ, bỏ chỉ số tspan bị lệch
+   khi kết xuất; do-thi-fms-n bỏ kí hiệu ∝ (lỗi phông). Thêm slide 13 (them) thí nghiệm: PhET Forces and Motion: Basics,
+   video Flipping Physics; đánh số lại slide 14–26 và các tham chiếu; thêm khbd (9 hoạt động).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
+     Chỉnh phut: slide 3 (2→1), 5 ô chữ (6→5) để tiết 1 đủ 45 phút; ghép thẻ (slide 23): “normal force” = “lực pháp tuyến” theo bảng từ.
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch; `phut` = phút dự kiến.
    giang: [câu tiếng Anh, nghĩa]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời]; lenh: câu lệnh lớp học;
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
@@ -47,96 +49,259 @@ window.BAI_GIANG = {
         { vi: "Ôn định luật 1, 2, 3 Newton, trọng lực và lực căng (Bài 14–17); mỗi nhóm một điện thoại để tìm thông tin và làm infographic (làm ở nhà nếu lớp không có mạng).", en: "Review Newton's laws, weight and tension (Lessons 14–17); one phone per group to search and make the infographic (at home if there is no Internet in class)." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 13) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương Động học – Động lực học “Master of Motion – The Physics of Road Safety” (Project 1 của tài liệu, có nhiệm vụ đường ướt: μ từ 0,8 xuống 0,4). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project “Master of Motion – The Physics of Road Safety” (Project 1 of the guide, which includes the wet-road task: μ falls from 0.8 to 0.4). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 13, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "friction / frictional force", am: "/ˈfrɪkʃn/ · /ˈfrɪkʃənl fɔːs/", nghia: "lực ma sát", cau: "Friction is the force that opposes relative motion or the tendency of motion between two surfaces in contact." },
+        { tu: "contact force", am: "/ˈkɒntækt fɔːs/", nghia: "lực tiếp xúc", cau: "Friction is a contact force that acts only when two surfaces are in contact." },
+        { tu: "static friction", am: "/ˌstætɪk ˈfrɪkʃn/", nghia: "ma sát nghỉ", cau: "Static friction acts on an object before it starts to slide." },
+        { tu: "kinetic / sliding friction", am: "/kɪˈnetɪk/ · /ˈslaɪdɪŋ ˈfrɪkʃn/", nghia: "ma sát trượt", cau: "Sliding (kinetic) friction acts when one surface slides over another." },
+        { tu: "coefficient of friction", am: "/ˌkəʊɪˈfɪʃnt əv ˈfrɪkʃn/", nghia: "hệ số ma sát", cau: "The coefficient of friction depends on the nature of the surfaces in contact, not on the contact area." },
+        { tu: "normal force", am: "/ˈnɔːml fɔːs/", nghia: "lực pháp tuyến", cau: "The normal force is the supporting force exerted by a surface on an object in contact with it." },
+        { tu: "rough surface", am: "/ˌrʌf ˈsɜːfɪs/", nghia: "bề mặt nhám", cau: "A rough surface usually provides more friction than a smooth surface." },
+        { tu: "smooth surface", am: "/ˌsmuːð ˈsɜːfɪs/", nghia: "bề mặt nhẵn", cau: "A smooth surface usually has less friction than a rough surface." },
+        { tu: "surfaces in contact", am: "/ˈsɜːfɪsɪz ɪn ˈkɒntækt/", nghia: "các bề mặt tiếp xúc", cau: "Friction acts between two surfaces in contact." },
+        { tu: "tendency to slide", am: "/ˈtendənsi tə slaɪd/", nghia: "xu hướng trượt", cau: "Static friction acts when an object has a tendency to slide but remains at rest." },
+        { tu: "resist relative motion", am: "/rɪˈzɪst ˈrelətɪv ˈməʊʃn/", nghia: "cản trở chuyển động tương đối", cau: "Friction acts to resist relative motion between two surfaces in contact." },
+        { tu: "lubricant", am: "/ˈluːbrɪkənt/", nghia: "chất bôi trơn", cau: "A lubricant such as oil reduces friction between moving surfaces." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Định nghĩa, phân loại ma sát", en: "Defining and classifying friction" }, mau: ["Static friction acts when an object has a tendency to slide but remains at rest.", "Sliding friction acts when one surface slides over another."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The friction force is … newtons.", "The coefficient of friction is …; it has no unit."] },
+          { chucNang: { vi: "Nêu sự phụ thuộc, giải thích", en: "Describing what friction depends on and explaining" }, mau: ["Friction depends on the surfaces in contact and the normal force, not on the contact area.", "The car stops in a shorter distance because the friction is greater."] },
+          { chucNang: { vi: "So sánh, đề xuất cách tăng/giảm ma sát", en: "Comparing and suggesting ways to change friction" }, mau: ["Rolling friction is much smaller than sliding friction.", "We can reduce friction by using a lubricant or wheels."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi nêu dự đoán về cái tủ, báo cáo kết quả Thí nghiệm 2 (hệ số góc là μ), kiểm chứng câu trả lời của AI, trình bày ví dụ ma sát có ích – có hại và trả lời phiếu ra lớp.", en: "Ss produce English sentences when they predict why the wardrobe does not move, report Experiment 2 (the gradient is μ), check the AI answer, give examples of useful and harmful friction and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Ma sát nghỉ (cân bằng lực đẩy, có giá trị cực đại), ma sát trượt F_mst = μN (μ không đơn vị, phụ thuộc vật liệu và tình trạng bề mặt, không phụ thuộc diện tích), ma sát lăn; nguyên nhân gây ma sát; vai trò có ích, có hại.", en: "Static friction (balances the push, has a maximum value), sliding friction F = μN (μ has no unit, depends on the materials and the state of the surfaces, not on the contact area), rolling friction; the cause of friction; useful and harmful effects." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để phân loại ma sát, nêu kết quả có đơn vị, giải thích sự phụ thuộc; báo cáo thí nghiệm và trình bày infographic bằng tiếng Anh.", en: "Use the key words and the sentence frames in b) to classify friction, give results with units and explain what friction depends on; report the experiment and present the infographic in English." },
+        cognition: { vi: "Đọc đồ thị lực ma sát theo lực đẩy, xử lí số liệu thí nghiệm bằng bảng tính, suy ra μ từ hệ số góc; giải bài toán có ma sát trên mặt ngang, mặt nghiêng; đánh giá câu trả lời của AI.", en: "Read a graph of friction against the push, process experimental data in a spreadsheet and find μ from the gradient; solve friction problems on level ground and on a slope; evaluate an AI answer." },
+        culture: { vi: "An toàn giao thông mùa mưa: lốp xe có rãnh, phanh ABS, giảm tốc trên đường ướt, cát sỏi; ổ bi, dầu mỡ trong máy móc; AI và xe tự hành.", en: "Road safety in the rainy season: tyre tread, ABS brakes, slowing down on wet roads, sand and gravel; ball bearings and oil in machines; AI and self-driving cars." }
+      },
+      phieu: {
+        tomTat: [
+          "Static friction and kinetic (sliding) friction are contact forces between surfaces in contact.",
+          "The magnitude of static friction increases with the applied force until it reaches a maximum value. If the applied force becomes greater than this maximum value, the object begins to slide, and static friction is replaced by sliding (kinetic) friction.",
+          "The magnitude of sliding friction is proportional to the normal force: F = μN, where μ is the coefficient of friction (no unit). It depends on the surfaces in contact, not on the contact area."
+        ],
+        viDu: {
+          de: "A cyclist and bicycle have a combined mass of 80 kg and are travelling along a level road at a speed of 6.0 m/s. The cyclist applies the brakes so that the tyres skid on the road, and the bicycle slides to rest over 4.5 m. Take g = 9.8 m/s². Calculate (a) the acceleration of the bicycle, (b) the frictional force acting on the bicycle, and (c) the coefficient of sliding friction between the tyres and the road.",
+          buoc: [
+            "Step 1 – Identify the known values: m = 80 kg, v₀ = 6.0 m/s, v = 0, s = 4.5 m, g = 9.8 m/s². Take the direction of motion as positive.",
+            "Step 2 – Write the formulas: v² − v₀² = 2as; F = ma (friction is the only horizontal force); F = μN with N = mg on a level road.",
+            "Step 3 – Substitute and conclude: (a) a = (0 − 6.0²)/(2 × 4.5) = −4.0 m/s². (b) F = 80 × (−4.0) = −320 N: the friction is 320 N, opposite to the motion. (c) N = 80 × 9.8 = 784 N, so μ = 320/784 ≈ 0.41."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "Which change would most increase the coefficient of friction between two surfaces?", chon: ["Adding a lubricant such as oil.", "Polishing both surfaces very smooth.", "Making the surfaces rougher.", "Increasing the normal force pressing the surfaces together."], dung: 2, dap: "C. μ depends on the nature of the surfaces, so rougher surfaces give a larger μ. A and B reduce μ. D increases the friction force F = μN, but not μ itself." },
+          { loai: "dungSai", de: "A crate is initially at rest on a rough floor. A person gradually increases the horizontal push on the crate, but it does not move until the push exceeds 50 N.", y: [
+            { en: "Before the crate starts moving, the static friction force adjusts to be equal in magnitude to the applied push, up to a maximum value.", dung: true },
+            { en: "The maximum static friction force is approximately 50 N.", dung: true },
+            { en: "Once the crate starts sliding, the frictional force acting on it is always greater than the maximum static friction force.", dung: false },
+            { en: "If the floor were replaced by a much smoother surface, a smaller push would be needed to start the crate moving.", dung: true }
+          ], dap: "a True: the crate stays at rest, so static friction balances the push. b True: the crate starts to move when the push just exceeds 50 N. c False: sliding friction is usually smaller than the maximum static friction. d True: a smoother surface has a smaller coefficient of friction, so the maximum static friction is smaller." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["static friction", "ma sát nghỉ"], ["kinetic / sliding friction", "ma sát trượt"], ["coefficient of friction", "hệ số ma sát"], ["lubricant", "chất bôi trơn"], ["rough surface", "bề mặt nhám"]], dap: "1 – ma sát nghỉ; 2 – ma sát trượt; 3 – hệ số ma sát; 4 – chất bôi trơn; 5 – bề mặt nhám." },
+          { loai: "dien", de: "Fill in the blanks: Friction acts to ______ relative motion between two surfaces in ______. The magnitude of sliding friction is ______ to the normal force.", dap: "resist; contact; proportional." },
+          { loai: "tinh", de: "A 20 kg suitcase is pulled across a horizontal floor at constant speed by a horizontal force of 40 N. Calculate the coefficient of sliding friction between the suitcase and the floor. (Take g = 9.8 m/s².)", dap: "Constant speed, so the friction balances the pull: F = 40 N. N = mg = 20 × 9.8 = 196 N. μ = F/N = 40/196 ≈ 0.20." },
+          { loai: "tinh", de: "A warehouse worker pushes a pallet loaded with boxes. The pallet and its load have a total mass of 120 kg. A horizontal force of 420 N is required to keep the pallet moving at a constant speed across the floor. (a) Calculate the frictional force acting on the pallet. (b) Explain why the worker must keep pushing to keep the pallet moving at a constant speed. (c) Suggest two ways to reduce the frictional force without changing the mass of the pallet and its load.", dap: "(a) Constant speed means zero resultant force, so the friction is 420 N, opposite to the motion. (b) Sliding friction acts as long as the pallet slides; without the push, the friction would be the resultant force and the pallet would slow down and stop. (c) For example: put the pallet on wheels or rollers (rolling friction is much smaller), use a lubricant, or make the floor smoother. (Extra: μ = 420/(120 × 9.8) ≈ 0.36.)" },
+          { loai: "giaiThich", de: "Car tyres have tread patterns with grooves rather than being completely smooth. Explain why tyre tread is especially important for safe braking on wet roads.", dap: "On a wet road, a layer of water between the tyre and the road acts like a lubricant and reduces friction. The grooves push the water away, so the rubber stays in contact with the road and the coefficient of friction stays high. More friction gives a larger deceleration and a shorter braking distance, and the car is less likely to skid." },
+          { loai: "giaiThich", de: "An airport is designing a baggage conveyor belt. Explain why the friction between the conveyor belt and the suitcases should be neither too low nor too high.", dap: "Too low: static friction cannot hold the suitcases, so they slide on the belt, especially when it starts, stops or goes up a slope. Too high: suitcases are hard to move off the belt or to push onto another belt, and the belt and the bags wear out faster. A moderate friction moves the bags with the belt but still lets them be removed easily." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 13, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã kiểm tra lại mọi đáp số (a = −4,0 m/s², 320 N, μ ≈ 0,41; μ ≈ 0,20; 420 N) – không phải chỉnh số liệu; thêm câu nối cột và điền khuyết. Ở SGK KNTT, N trong F_mst = μN là độ lớn áp lực, bằng độ lớn lực pháp tuyến (normal force)."
+      },
+      docCongThuc: [
+        ["F_mst = μN", "F equals mu N", "Sliding friction equals the coefficient of friction times the normal force."],
+        ["μ = F_mst/N", "mu equals F over N", "The coefficient of friction is the friction divided by the normal force; it has no unit."],
+        ["N = mg", "N equals m g", "On a level surface with no other vertical force, the normal force equals the weight."],
+        ["v² − v₀² = 2as", "v squared minus v nought squared equals two a s", "Used to find the deceleration from the speed and the stopping distance."],
+        ["s = v₀²/(2μg)", "s equals v nought squared over two mu g", "The sliding distance of a vehicle that skids to rest on a level road."],
+        ["μ", "mu /mjuː/", "The Greek letter used for the coefficient of friction."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Phân biệt ma sát nghỉ, ma sát trượt, ma sát lăn; biết ma sát nghỉ cực đại lớn hơn ma sát trượt.", en: "Tells static, sliding and rolling friction apart; knows that the maximum static friction is greater than the sliding friction." },
+          { vi: "Tính đúng F_mst = μN, μ (không đơn vị) và gia tốc khi có ma sát; xác định đúng N trên mặt ngang, mặt nghiêng.", en: "Calculates F = μN, μ (no unit) and the acceleration with friction correctly; finds N correctly on level ground and on a slope." },
+          { vi: "Vẽ đúng vectơ ma sát; nêu được cách làm tăng, giảm ma sát trong thực tế.", en: "Draws the friction vector correctly; gives real ways to increase or reduce friction." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: static friction, sliding friction, coefficient of friction, normal force, lubricant.", en: "Uses the key words correctly: static friction, sliding friction, coefficient of friction, normal force, lubricant." },
+          { vi: "Đọc đúng “F equals mu N”, nói được câu giải thích theo mẫu “… because …”.", en: "Says “F equals mu N” correctly and gives an explanation with “… because …”." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức lực ma sát trượt và đọc bằng tiếng Anh.", en: "Write the formula for sliding friction and say it in English." },
+          { vi: "Hộp 5 kg được kéo đều trên sàn ngang bằng lực 10 N (g = 9,8 m/s²). Tính hệ số ma sát trượt.", en: "A 5 kg box is pulled at constant speed across a level floor with a force of 10 N (g = 9.8 m/s²). Find the coefficient of sliding friction." },
+          { vi: "Viết nghĩa tiếng Việt của: static friction, coefficient of friction, lubricant.", en: "Write the Vietnamese meanings of: static friction, coefficient of friction, lubricant." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: mục tiêu, ô chữ FRICTION và tình huống cái tủ", en: "Warm-up: the FRICTION crossword and the wardrobe" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: mục tiêu, ô chữ FRICTION và tình huống cái tủ", en: "Warm-up: the FRICTION crossword and the wardrobe" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Ôn kiến thức Bài 16–17; nêu được vấn đề: vì sao đẩy mà tủ không chuyển động; tạo hứng thú vào bài.", en: "Review Lessons 16–17; raise the question of why a pushed wardrobe does not move; get students interested." },
-        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); trò chơi ô chữ, từ khoá FRICTION (slide 4); ba câu hỏi về cái tủ (slide 5).", en: "Objectives, digital skills and AI; the crossword with the keyword FRICTION; three questions about the wardrobe." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); bảng từ vựng theo tài liệu tập huấn (slide 4); trò chơi ô chữ, từ khoá FRICTION (slide 5); ba câu hỏi về cái tủ (slide 6).", en: "Objectives, digital skills and AI; the vocabulary list (slide 4); the crossword with the keyword FRICTION; three questions about the wardrobe." },
         sanPham: { vi: "Ô chữ được giải, từ khoá FRICTION; dự đoán ban đầu của học sinh về cái tủ (ghi góc bảng).", en: "The solved crossword and the keyword FRICTION; students' first ideas about the wardrobe (on the board)." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu bài, mục tiêu (slide 1–3, 4 phút). Chia lớp 4 đội giải ô chữ (slide 4, 6 phút): “Choose a row number.” Slide 5: nêu tình huống cái tủ, hỏi “Why won't the wardrobe move?”.",
-          thucHien: "Các đội chọn hàng, trả lời; học sinh thảo luận cặp về ba câu hỏi cái tủ, ghi dự đoán.",
-          baoCao: "Đội đoán được từ khoá FRICTION được thưởng điểm; 2–3 cặp nêu dự đoán.",
-          ketLuan: "GV ghi các dự đoán lên góc bảng, chưa chốt; dẫn vào mục I: lực cản tủ là lực ma sát nghỉ."
+          chuyenGiao: { vi: "GV giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 3 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút). Chia lớp 4 đội giải ô chữ (slide 5, 5 phút): “Choose a row number.” Slide 6: nêu tình huống cái tủ, hỏi “Why won't the wardrobe move?”.",
+            en: "T introduces the lesson, the objectives, digital skills and AI (slides 1–3, 3 minutes); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes). T divides the class into 4 teams to solve the crossword (slide 5, 5 minutes): “Choose a row number.” Slide 6: T presents the wardrobe situation and asks “Why won't the wardrobe move?”.",
+            noi: [["Good morning, class. Today we start Lesson 18: friction.", "Chào cả lớp. Hôm nay chúng ta học Bài 18: Lực ma sát."], ["First, here is a vocabulary list. Take two minutes to read the third column.", "Trước tiên, đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Now let's play a crossword. Choose a row number.", "Bây giờ chơi ô chữ. Chọn một hàng ngang."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; các đội chọn hàng, trả lời; học sinh thảo luận cặp về ba câu hỏi cái tủ, ghi dự đoán.",
+            en: "Ss read the vocabulary list silently and repeat the words after T; the teams choose rows and answer; Ss discuss the three wardrobe questions in pairs and write down their predictions.",
+            noi: [["Listen and repeat: friction, coefficient of friction, lubricant.", "Nghe và nhắc lại: friction, coefficient of friction, lubricant."], ["Discuss with your partner. What do you think?", "Thảo luận với bạn bên cạnh. Em nghĩ thế nào?"]] },
+          baoCao: { vi: "Đội đoán được từ khoá FRICTION được thưởng điểm; 2–3 cặp nêu dự đoán.",
+            en: "The team that guesses the keyword FRICTION gets bonus points; 2–3 pairs share their predictions.",
+            noi: [["What is the keyword? Spell it, please.", "Từ khoá là gì? Em đánh vần nhé."], ["I think the wardrobe doesn't move because …", "Em nghĩ cái tủ không chuyển động vì …"]] },
+          ketLuan: { vi: "GV ghi các dự đoán lên góc bảng, chưa chốt; dẫn vào mục I: lực cản tủ là lực ma sát nghỉ.",
+            en: "T writes the predictions in a corner of the board without concluding yet; leads in to Part I: the force that stops the wardrobe is static friction.",
+            noi: [["Let's find out which force stops the wardrobe.", "Cùng tìm hiểu lực nào giữ cái tủ lại."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Lực ma sát nghỉ; từ ma sát nghỉ đến ma sát trượt", en: "Static friction; from static to sliding friction" }, slide: [6, 7], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Lực ma sát nghỉ; từ ma sát nghỉ đến ma sát trượt", en: "Static friction; from static to sliding friction" }, slide: [7, 8], tiet: 1,
         mucTieu: { vi: "Nêu được điều kiện xuất hiện, phương, chiều, độ lớn của ma sát nghỉ; biết ma sát nghỉ có giá trị cực đại và lớn hơn ma sát trượt.", en: "State when static friction appears, its line, direction and size; know it has a maximum that is bigger than sliding friction." },
         noiDung: { vi: "Ghi nhớ đặc điểm ma sát nghỉ, câu hỏi “điều nào không đúng”; hoạt động tăng dần lực đẩy (a)–(b)–(c), đồ thị hộp 5 kg (cực đại 12 N, trượt 10 N); câu hỏi xoa tay, vali trên băng chuyền.", en: "Features of static friction and a quiz; the push-harder activity (a)–(b)–(c) with the 5 kg box graph (maximum 12 N, sliding 10 N); rubbing hands and a suitcase on a belt." },
         sanPham: { vi: "Ghi nhớ trong vở; đáp án câu hỏi (C); nhận xét: ma sát trượt nhỏ hơn ma sát nghỉ cực đại.", en: "Notes in notebooks; the quiz answer (C); the idea that sliding friction is less than maximum static friction." },
         toChuc: {
-          chuyenGiao: "GV đặt hộp trên bàn, đẩy nhẹ rồi mạnh dần, hỏi “Why doesn't it move?” (slide 6). Slide 7: giao cặp đôi đọc đồ thị và trả lời (a)–(b)–(c).",
-          thucHien: "Học sinh quan sát, đọc đồ thị, chỉ ra đoạn ma sát nghỉ và đoạn ma sát trượt; làm câu hỏi nhanh.",
-          baoCao: "Một học sinh chỉ trên đồ thị điểm 12 N và đoạn 10 N; lớp chọn đáp án.",
-          ketLuan: "GV chốt đặc điểm ma sát nghỉ; quay lại cái tủ: tủ đứng yên vì lực đẩy chưa vượt ma sát nghỉ cực đại."
+          chuyenGiao: { vi: "GV đặt hộp trên bàn, đẩy nhẹ rồi mạnh dần, hỏi “Why doesn't it move?” (slide 7). Slide 8: giao cặp đôi đọc đồ thị và trả lời (a)–(b)–(c).",
+            en: "T puts a box on the desk, pushes it gently and then harder, and asks “Why doesn't it move?” (slide 7). Slide 8: T asks pairs to read the graph and answer (a)–(b)–(c).",
+            noi: [["I push the box, but it doesn't move. Why?", "Thầy/cô đẩy cái hộp nhưng nó không chuyển động. Vì sao?"], ["Work in pairs. Read the graph and answer questions a, b and c.", "Làm việc theo cặp. Đọc đồ thị và trả lời câu a, b, c."]] },
+          thucHien: { vi: "Học sinh quan sát, đọc đồ thị, chỉ ra đoạn ma sát nghỉ và đoạn ma sát trượt; làm câu hỏi nhanh.",
+            en: "Ss observe, read the graph and point out the static friction part and the sliding friction part; they answer the quick question.",
+            noi: [["Where on the graph does the box start to slide?", "Trên đồ thị, hộp bắt đầu trượt ở đâu?"]] },
+          baoCao: { vi: "Một học sinh chỉ trên đồ thị điểm 12 N và đoạn 10 N; lớp chọn đáp án.",
+            en: "One S points to the 12 N point and the 10 N part on the graph; the class chooses the answer.",
+            noi: [["Come to the board and show us the maximum static friction.", "Em lên bảng chỉ ma sát nghỉ cực đại."]] },
+          ketLuan: { vi: "GV chốt đặc điểm ma sát nghỉ; quay lại cái tủ: tủ đứng yên vì lực đẩy chưa vượt ma sát nghỉ cực đại.",
+            en: "T finalises the features of static friction; back to the wardrobe: it stays at rest because the push has not exceeded the maximum static friction.",
+            noi: [["Static friction acts when an object has a tendency to slide but remains at rest.", "Ma sát nghỉ xuất hiện khi vật có xu hướng trượt nhưng vẫn đứng yên."], ["The maximum static friction is greater than the sliding friction.", "Ma sát nghỉ cực đại lớn hơn ma sát trượt."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: Lực ma sát trượt – Thí nghiệm 1, 2 và công thức F_mst = μN", en: "Sliding friction – Experiments 1 and 2 and F = μN" }, slide: [8, 10], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức II: Lực ma sát trượt – Thí nghiệm 1, 2 và công thức F_mst = μN", en: "Sliding friction – Experiments 1 and 2 and F = μN" }, slide: [9, 11], tiet: 1,
         mucTieu: { vi: "Làm thí nghiệm, rút ra các yếu tố ảnh hưởng đến ma sát trượt; xử lí số liệu bằng bảng tính [1.3.NC1a]; viết được F_mst = μN; trung thực khi ghi số liệu.", en: "Do the experiments and find what sliding friction depends on; process data in a spreadsheet [1.3.NC1a]; write F = μN; record data honestly." },
         noiDung: { vi: "TN 1: kéo mặt tiếp xúc dưới khối gỗ, đổi vật liệu và diện tích (Bảng 18.1); TN 2: 1, 2, 3 khối gỗ, đồ thị F_mst theo N, hệ số góc = μ (Bảng 18.2); công thức, bảng hệ số ma sát.", en: "Experiment 1: change the material and the contact area (Table 18.1); Experiment 2: 1, 2 and 3 blocks, a graph of friction against N, slope = μ (Table 18.2); the formula and the table of μ." },
         sanPham: { vi: "Bảng 18.1, 18.2 có số đo của nhóm; tệp bảng tính có biểu đồ và đường xu hướng; kết luận: F_mst phụ thuộc vật liệu, tình trạng bề mặt, áp lực, không phụ thuộc diện tích.", en: "Tables 18.1 and 18.2 with group data; a spreadsheet with a chart and trendline; the conclusion about what friction depends on." },
         toChuc: {
-          chuyenGiao: "GV phát dụng cụ, giao nhóm 4 làm TN 1 (slide 8, 6 phút): “Pull the surface slowly and steadily.” Slide 9: làm TN 2, nhập số liệu vào bảng tính, vẽ đồ thị (6 phút). Slide 10: giao học sinh rút ra công thức từ hệ số góc.",
-          thucHien: "Nhóm đo 3 lần, ghi bảng; một bạn nhập bảng tính, dùng =AVERAGE, vẽ biểu đồ phân tán; cả nhóm tính μ.",
-          baoCao: "Hai nhóm chiếu bảng tính, so sánh μ các nhóm; nhóm khác nhận xét sai số.",
-          ketLuan: "GV chốt: F_mst = μN, μ không có đơn vị, phụ thuộc cặp vật liệu; đọc bảng μ (cao su – bê tông khô 0,7; trên băng 0,1)."
+          chuyenGiao: { vi: "GV phát dụng cụ, giao nhóm 4 làm TN 1 (slide 9, 6 phút): “Pull the surface slowly and steadily.” Slide 10: làm TN 2, nhập số liệu vào bảng tính, vẽ đồ thị (6 phút). Slide 11: giao học sinh rút ra công thức từ hệ số góc.",
+            en: "T hands out the equipment and asks groups of four to do Experiment 1 (slide 9, 6 minutes): “Pull the surface slowly and steadily.” Slide 10: Ss do Experiment 2, enter the data in a spreadsheet and plot a graph (6 minutes). Slide 11: T asks Ss to find the formula from the gradient.",
+            noi: [["Work in groups of four. Pull the surface slowly and steadily.", "Làm việc nhóm bốn. Kéo mặt tiếp xúc chậm và đều."], ["Repeat the measurement three times and take the average.", "Đo ba lần và lấy giá trị trung bình."]] },
+          thucHien: { vi: "Nhóm đo 3 lần, ghi bảng; một bạn nhập bảng tính, dùng =AVERAGE, vẽ biểu đồ phân tán; cả nhóm tính μ.",
+            en: "Groups measure three times and record the readings; one S enters them in the spreadsheet, uses =AVERAGE and plots a scatter graph; the whole group calculates μ.",
+            noi: [["Record your readings in the table.", "Ghi số đo vào bảng."], ["Plot friction against the normal force and draw the line of best fit.", "Vẽ đồ thị lực ma sát theo áp lực và kẻ đường phù hợp nhất."]] },
+          baoCao: { vi: "Hai nhóm chiếu bảng tính, so sánh μ các nhóm; nhóm khác nhận xét sai số.",
+            en: "Two groups show their spreadsheets and compare the values of μ; other groups comment on the errors.",
+            noi: [["What is the gradient of your graph? What does it tell us?", "Hệ số góc đồ thị của nhóm em là bao nhiêu? Nó cho biết gì?"]] },
+          ketLuan: { vi: "GV chốt: F_mst = μN, μ không có đơn vị, phụ thuộc cặp vật liệu; đọc bảng μ (cao su – bê tông khô 0,7; trên băng 0,1).",
+            en: "T finalises: F = μN; μ has no unit and depends on the pair of materials; T reads the table of μ (rubber on dry concrete 0.7; on ice 0.1).",
+            noi: [["The sliding friction equals mu times N.", "Lực ma sát trượt bằng muy nhân N."], ["Friction does not depend on the contact area.", "Ma sát không phụ thuộc diện tích tiếp xúc."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức: nguyên nhân gây ma sát, biểu diễn vectơ; góc thí nghiệm mô phỏng – video (phần thêm)", en: "What causes friction and drawing it; experiment corner (extra)" }, slide: [11, 12], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức: nguyên nhân gây ma sát, biểu diễn vectơ; góc thí nghiệm mô phỏng – video (phần thêm)", en: "What causes friction and drawing it; experiment corner (extra)" }, slide: [12, 13], tiet: 1,
         mucTieu: { vi: "Giải thích nguyên nhân gây ma sát dựa vào bề mặt tiếp xúc; vẽ được vectơ lực ma sát trượt; kiểm chứng kết luận bằng mô phỏng và video.", en: "Explain the cause of friction from the surfaces; draw the friction vector; check the conclusions with a simulation and a video." },
         noiDung: { vi: "Hình bề mặt phóng to; quy tắc vẽ F⃗_mst; mô phỏng PhET “Forces and Motion: Basics” (màn hình Ma sát) và video Flipping Physics vẽ đồ thị lực ma sát theo N.", en: "The magnified surfaces; how to draw the friction vector; the PhET Friction screen and the Flipping Physics friction-graph video." },
         sanPham: { vi: "Hình vẽ vectơ ma sát trong vở; dự đoán và kết quả quan sát mô phỏng, video.", en: "Friction vectors drawn in notebooks; predictions and observations from the simulation and the video." },
         toChuc: {
-          chuyenGiao: "GV chiếu hình bề mặt phóng to, hỏi “What causes friction?” (slide 11); giao mỗi học sinh vẽ vectơ ma sát cho một vật trượt sang phải. Slide 12 (nếu còn giờ, hoặc giao về nhà): yêu cầu dự đoán trước rồi mới chạy mô phỏng, chiếu video.",
-          thucHien: "Học sinh vẽ vectơ; quan sát mô phỏng, ghi lực đẩy lúc thùng bắt đầu trượt và lực ma sát khi trượt.",
-          baoCao: "Một học sinh lên bảng vẽ; lớp so sánh kết quả mô phỏng với đồ thị slide 7.",
-          ketLuan: "GV chốt đặc điểm vectơ ma sát trượt (điểm đặt, phương, chiều) và nguyên nhân (lồi lõm, bám dính); giao chuẩn bị bài tập cho tiết 2."
+          chuyenGiao: { vi: "GV chiếu hình bề mặt phóng to, hỏi “What causes friction?” (slide 12); giao mỗi học sinh vẽ vectơ ma sát cho một vật trượt sang phải. Slide 13 (nếu còn giờ, hoặc giao về nhà): yêu cầu dự đoán trước rồi mới chạy mô phỏng, chiếu video.",
+            en: "T shows the magnified surfaces and asks “What causes friction?” (slide 12); asks each S to draw the friction vector on an object sliding to the right. Slide 13 (if there is time, or as homework): Ss predict first, then T runs the simulation and shows the video.",
+            noi: [["Look at the surfaces under a microscope. What causes friction?", "Nhìn bề mặt dưới kính hiển vi. Nguyên nhân gây ra ma sát là gì?"], ["Draw the friction on a box sliding to the right.", "Vẽ lực ma sát tác dụng lên hộp đang trượt sang phải."]] },
+          thucHien: { vi: "Học sinh vẽ vectơ; quan sát mô phỏng, ghi lực đẩy lúc thùng bắt đầu trượt và lực ma sát khi trượt.",
+            en: "Ss draw the vector; they watch the simulation and record the push when the crate starts to slide and the friction while it slides.",
+            noi: [["Let's make a prediction before we run the simulation.", "Hãy dự đoán trước khi chạy mô phỏng."]] },
+          baoCao: { vi: "Một học sinh lên bảng vẽ; lớp so sánh kết quả mô phỏng với đồ thị slide 8.",
+            en: "One S draws on the board; the class compares the simulation results with the graph on slide 8.",
+            noi: [["Which way does the friction point? Why?", "Lực ma sát hướng về phía nào? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt đặc điểm vectơ ma sát trượt (điểm đặt, phương, chiều) và nguyên nhân (lồi lõm, bám dính); giao chuẩn bị bài tập cho tiết 2.",
+            en: "T finalises the features of the sliding friction vector (point of application, line, direction) and its causes (bumps and sticking between the surfaces); Ss prepare the problems for period 2.",
+            noi: [["Sliding friction acts opposite to the motion of the object.", "Ma sát trượt ngược chiều chuyển động của vật."]] }
         } },
-      { ten: { vi: "Luyện tập III: Bài tập ví dụ – xe đạp hãm phanh, cái tủ, kéo xiên, mặt phẳng nghiêng", en: "Worked examples: braking bike, wardrobe, angled pull, slope" }, slide: [13, 16], tiet: 2,
+      { ten: { vi: "Luyện tập III: Bài tập ví dụ – xe đạp hãm phanh, cái tủ, kéo xiên, mặt phẳng nghiêng", en: "Worked examples: braking bike, wardrobe, angled pull, slope" }, slide: [14, 17], tiet: 2,
         mucTieu: { vi: "Vận dụng F_mst = μN và định luật 2 Newton giải bài toán vật chuyển động có ma sát trên mặt ngang và mặt phẳng nghiêng; vẽ sơ đồ lực tỉ mỉ.", en: "Use F = μN and Newton's second law for motion with friction on level ground and on a slope; draw force diagrams carefully." },
         noiDung: { vi: "Xe đạp 86 kg (a = −4 m/s², F_mst = 344 N, μ = 0,4); cái tủ 295 N < 300 N, không dịch chuyển; kéo xiên 10 kg (N = 75 N, F_mst = 18,75 N, a ≈ 2,46 m/s²); mặt phẳng nghiêng 30°, μ = 0,2 (a ≈ 3,20 m/s²).", en: "The 86 kg bike (a = −4 m/s², 344 N, μ = 0.4); the wardrobe (295 N < 300 N); the angled pull (N = 75 N, 18.75 N, a ≈ 2.46 m/s²); the 30° slope, μ = 0.2 (a ≈ 3.20 m/s²)." },
         sanPham: { vi: "Lời giải trong vở có sơ đồ lực và đáp số đúng; hình năm lực tác dụng lên tủ.", en: "Solutions with force diagrams and correct answers; the five forces on the wardrobe." },
         toChuc: {
-          chuyenGiao: "GV hướng dẫn ví dụ xe đạp theo các bước (slide 13). Giao cặp đôi bài cái tủ (slide 14, 4 phút), nhóm 4 bài kéo xiên và mặt phẳng nghiêng (slide 15–16, mỗi bài 5 phút): “Draw the forces first.”",
-          thucHien: "Học sinh vẽ sơ đồ lực, chọn hệ trục, viết định luật 2 Newton, tính N, F_mst, a.",
-          baoCao: "Đại diện nhóm lên bảng trình bày; nhóm khác nhận xét, so đáp số.",
-          ketLuan: "GV chốt các bước giải: vẽ lực – chọn trục – chiếu – tính N – tính F_mst = μN – tính a. Lưu ý N khác P khi có lực xiên hoặc mặt nghiêng."
+          chuyenGiao: { vi: "GV hướng dẫn ví dụ xe đạp theo các bước (slide 14). Giao cặp đôi bài cái tủ (slide 15, 4 phút), nhóm 4 bài kéo xiên và mặt phẳng nghiêng (slide 16–17, mỗi bài 5 phút): “Draw the forces first.”",
+            en: "T guides Ss through the bicycle example step by step (slide 14). T gives the wardrobe problem to pairs (slide 15, 4 minutes) and the angled pull and the slope problems to groups of four (slides 16–17, 5 minutes each): “Draw the forces first.”",
+            noi: [["Let's look at a worked example: a cyclist brakes.", "Cùng xem bài ví dụ: người đi xe đạp hãm phanh."], ["Draw the forces first.", "Vẽ các lực trước."]] },
+          thucHien: { vi: "Học sinh vẽ sơ đồ lực, chọn hệ trục, viết định luật 2 Newton, tính N, F_mst, a.",
+            en: "Ss draw the force diagram, choose the axes, write Newton's second law and calculate N, the friction force and a.",
+            noi: [["First find the normal force, then the friction.", "Trước hết tìm áp lực, rồi tính lực ma sát."]] },
+          baoCao: { vi: "Đại diện nhóm lên bảng trình bày; nhóm khác nhận xét, so đáp số.",
+            en: "Group representatives present on the board; other groups comment and compare answers.",
+            noi: [["Do you agree with this answer? Why or why not?", "Em có đồng ý với đáp án này không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt các bước giải: vẽ lực – chọn trục – chiếu – tính N – tính F_mst = μN – tính a. Lưu ý N khác P khi có lực xiên hoặc mặt nghiêng.",
+            en: "T finalises the steps: draw the forces – choose the axes – resolve – find N – find the friction F = μN – find a. Note that N is not equal to P when there is an angled force or a slope.",
+            noi: [["On a slope, the normal force is not equal to the weight.", "Trên mặt phẳng nghiêng, áp lực không bằng trọng lượng."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức: Ma sát lăn; IV. Lực ma sát trong đời sống", en: "Rolling friction; friction in daily life" }, slide: [17, 18], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức: Ma sát lăn; IV. Lực ma sát trong đời sống", en: "Rolling friction; friction in daily life" }, slide: [18, 19], tiet: 2,
         mucTieu: { vi: "Nhận diện ma sát lăn; nêu vai trò có ích, có hại của ma sát và cách làm tăng, giảm ma sát trong giao thông, máy móc.", en: "Recognise rolling friction; give useful and harmful effects of friction and ways to increase or reduce it in traffic and machines." },
         noiDung: { vi: "Ma sát lăn nhỏ hơn nhiều ma sát trượt (ổ bi, bánh xe, con lăn); trả lời câu hỏi cái tủ; bảng có ích – có hại; câu hỏi ô tô phanh trên đường ướt.", en: "Rolling friction is much smaller (bearings, wheels, rollers); back to the wardrobe; the useful–harmful table; braking on a wet road." },
         sanPham: { vi: "Bảng có ích – có hại trong vở với ví dụ của học sinh; đáp án các câu hỏi nhanh.", en: "The useful–harmful table with students' own examples; quiz answers." },
         toChuc: {
-          chuyenGiao: "GV cho học sinh cầm ổ bi, đẩy hộp trên bút chì tròn (slide 17); giao nhóm điền bảng có ích – có hại (slide 18, 4 phút).",
-          thucHien: "Học sinh so sánh đẩy hộp trực tiếp và đẩy trên con lăn; nhóm kể ví dụ, đề xuất cách làm tăng, giảm ma sát.",
-          baoCao: "Mỗi nhóm nêu một ví dụ có ích, một ví dụ có hại; lớp chọn đáp án câu hỏi đường ướt.",
-          ketLuan: "GV chốt: lắp bánh xe cho tủ để thay ma sát trượt bằng ma sát lăn; ma sát vừa có ích vừa có hại, tuỳ mục đích mà tăng hay giảm."
+          chuyenGiao: { vi: "GV cho học sinh cầm ổ bi, đẩy hộp trên bút chì tròn (slide 18); giao nhóm điền bảng có ích – có hại (slide 19, 4 phút).",
+            en: "T lets Ss hold a ball bearing and push a box on round pencils (slide 18); asks groups to complete the useful–harmful table (slide 19, 4 minutes).",
+            noi: [["Push the box on the pencils. Is it easier?", "Đẩy hộp trên những cây bút chì. Có dễ hơn không?"], ["In groups, give examples of useful and harmful friction.", "Theo nhóm, nêu ví dụ ma sát có ích và có hại."]] },
+          thucHien: { vi: "Học sinh so sánh đẩy hộp trực tiếp và đẩy trên con lăn; nhóm kể ví dụ, đề xuất cách làm tăng, giảm ma sát.",
+            en: "Ss compare pushing the box directly and on rollers; groups give examples and suggest ways to increase or reduce friction.",
+            noi: [["How can we reduce friction? Use a lubricant or wheels.", "Làm thế nào để giảm ma sát? Dùng chất bôi trơn hoặc bánh xe."]] },
+          baoCao: { vi: "Mỗi nhóm nêu một ví dụ có ích, một ví dụ có hại; lớp chọn đáp án câu hỏi đường ướt.",
+            en: "Each group gives one useful and one harmful example; the class chooses the answer to the wet-road question.",
+            noi: [["Give me one example of useful friction.", "Cho một ví dụ về ma sát có ích."]] },
+          ketLuan: { vi: "GV chốt: lắp bánh xe cho tủ để thay ma sát trượt bằng ma sát lăn; ma sát vừa có ích vừa có hại, tuỳ mục đích mà tăng hay giảm.",
+            en: "T concludes: put wheels on the wardrobe to replace sliding friction with rolling friction; friction can be useful or harmful, so we increase or reduce it depending on the purpose.",
+            noi: [["Rolling friction is much smaller than sliding friction.", "Ma sát lăn nhỏ hơn nhiều so với ma sát trượt."]] }
         } },
-      { ten: { vi: "Vận dụng: Infographic “Ma sát – bạn hay thù?” và AI trong phanh ABS", en: "Application: the friction infographic and AI in ABS brakes" }, slide: [19, 20], tiet: 2,
+      { ten: { vi: "Vận dụng: Infographic “Ma sát – bạn hay thù?” và AI trong phanh ABS", en: "Application: the friction infographic and AI in ABS brakes" }, slide: [20, 21], tiet: 2,
         mucTieu: { vi: "Tìm kiếm, lọc thông tin về vật liệu ma sát thấp hoặc biện pháp tăng ma sát [1.1.NC1a]; thiết kế infographic [3.1.NC1b]; kiểm chứng câu trả lời của AI bằng công thức [NLc, NLa].", en: "Search and filter information on low-friction materials or ways to increase friction [1.1.NC1a]; design an infographic [3.1.NC1b]; check an AI answer with a formula [NLc, NLa]." },
         noiDung: { vi: "Nhiệm vụ và tiêu chí infographic; sơ đồ AI dự báo μ và ABS; quãng đường trượt từ 72 km/h: 29 m, 41 m, 204 m; câu trả lời AI sai (“gấp 2 lần”) và cách kiểm chứng (gấp 7 lần).", en: "The infographic task and criteria; AI predicting μ and ABS; sliding distances from 72 km/h: 29 m, 41 m, 204 m; the wrong AI answer (“twice”) and the check (seven times)." },
         sanPham: { vi: "Phác thảo infographic của nhóm (hoàn thiện ở nhà); phép tính kiểm chứng s_băng / s_khô = 7.", en: "Each group's infographic draft (finished at home); the check s_ice / s_dry = 7." },
         toChuc: {
-          chuyenGiao: "GV giao nhiệm vụ infographic và tiêu chí chấm (slide 19, 4 phút). Slide 20: chiếu câu trả lời của trợ lí AI, hỏi “Is the AI right? Check it.”",
-          thucHien: "Nhóm phân công tìm kiếm, phác thảo bố cục; cá nhân tính quãng đường trượt theo s = v²/(2μg).",
-          baoCao: "Hai học sinh trình bày phép kiểm chứng; nhóm nêu nguồn tin dự định dùng.",
-          ketLuan: "GV chốt: luôn kiểm chứng câu trả lời của AI bằng kiến thức vật lí; ABS giữ bánh xe lăn để tận dụng ma sát nghỉ, xe dừng ngắn và không bị trượt."
+          chuyenGiao: { vi: "GV giao nhiệm vụ infographic và tiêu chí chấm (slide 20, 4 phút). Slide 21: chiếu câu trả lời của trợ lí AI, hỏi “Is the AI right? Check it.”",
+            en: "T gives the infographic task and the scoring criteria (slide 20, 4 minutes). Slide 21: T shows an AI assistant's answer and asks “Is the AI right? Check it.”",
+            noi: [["Your group will make an infographic: “Friction – friend or enemy?”.", "Nhóm em sẽ làm infographic “Ma sát – bạn hay thù?”."], ["Is the AI right? Check it with the formula.", "AI nói đúng không? Kiểm chứng bằng công thức."]] },
+          thucHien: { vi: "Nhóm phân công tìm kiếm, phác thảo bố cục; cá nhân tính quãng đường trượt theo s = v²/(2μg).",
+            en: "Groups share out the searching and sketch the layout; each S calculates the sliding distance with s = v²/(2μg).",
+            noi: [["Write down your sources.", "Ghi lại nguồn tin."]] },
+          baoCao: { vi: "Hai học sinh trình bày phép kiểm chứng; nhóm nêu nguồn tin dự định dùng.",
+            en: "Two Ss present their check; groups say which sources they plan to use.",
+            noi: [["How many times longer is the sliding distance on ice?", "Quãng đường trượt trên băng dài gấp mấy lần?"]] },
+          ketLuan: { vi: "GV chốt: luôn kiểm chứng câu trả lời của AI bằng kiến thức vật lí; ABS giữ bánh xe lăn để tận dụng ma sát nghỉ, xe dừng ngắn và không bị trượt.",
+            en: "T concludes: always check an AI answer with physics; ABS keeps the wheels rolling to use static friction, so the car stops in a shorter distance without skidding.",
+            noi: [["Always check the AI's answer with physics.", "Luôn kiểm chứng câu trả lời của AI bằng kiến thức vật lí."]] }
         } },
-      { ten: { vi: "Luyện tập, củng cố: Hộp quà bí mật, ghép thuật ngữ, đúng hay sai", en: "Practice and review: mystery boxes, word matching, true or false" }, slide: [21, 23], tiet: 2,
+      { ten: { vi: "Luyện tập, củng cố: Hộp quà bí mật, ghép thuật ngữ, đúng hay sai", en: "Practice and review: mystery boxes, word matching, true or false" }, slide: [22, 24], tiet: 2,
         mucTieu: { vi: "Củng cố kiến thức và thuật ngữ tiếng Anh về lực ma sát; luyện tính nhanh μ, F_mst.", en: "Consolidate knowledge and English terms on friction; practise quick calculations of μ and friction." },
         noiDung: { vi: "Trò chơi hộp quà (vật 4 kg kéo đều 12 N → μ = 0,3; ma sát không phụ thuộc diện tích; tủ 80 N…); ghép thẻ Anh – Việt; đúng hay sai (phần thêm).", en: "The mystery-box game (4 kg pulled steadily with 12 N → μ = 0.3; contact area; the 80 N push…); English–Vietnamese matching; true or false (extra)." },
         sanPham: { vi: "Điểm các đội; các cặp thẻ ghép đúng.", en: "Team scores; correctly matched cards." },
         toChuc: {
-          chuyenGiao: "GV chia đội chơi hộp quà (slide 21, 5 phút): “Pick a box.” Slide 22: ghép thẻ theo cặp (2 phút). Slide 23 (nếu còn giờ): đúng hay sai.",
-          thucHien: "Các đội chọn hộp, giải nhanh; cặp đôi ghép thuật ngữ.",
-          baoCao: "Đội trả lời đúng mở quà; GV gọi ngẫu nhiên học sinh đọc thuật ngữ.",
-          ketLuan: "GV sửa nhanh câu sai, nhấn mạnh lỗi hay gặp: nhầm N với P, nghĩ ma sát phụ thuộc diện tích."
+          chuyenGiao: { vi: "GV chia đội chơi hộp quà (slide 22, 5 phút): “Pick a box.” Slide 23: ghép thẻ theo cặp – kiểm tra nhanh 5 từ khoá của bảng từ vựng (2 phút). Slide 24 (nếu còn giờ): đúng hay sai.",
+            en: "T divides the class into teams for the mystery boxes (slide 22, 5 minutes): “Pick a box.” Slide 23: pairs match the cards – a quick check of 5 key words from the vocabulary list (2 minutes). Slide 24 (if there is time): true or false.",
+            noi: [["Pick a box, please.", "Mời đội chọn một hộp."], ["Let's check the key words. Match the English words with their meanings.", "Cùng kiểm tra từ khoá. Ghép từ tiếng Anh với nghĩa của nó."]] },
+          thucHien: { vi: "Các đội chọn hộp, giải nhanh; cặp đôi ghép thuật ngữ.",
+            en: "Teams choose boxes and solve quickly; pairs match the terms.",
+            noi: [["Read the English word aloud before you match it.", "Đọc to từ tiếng Anh trước khi ghép."]] },
+          baoCao: { vi: "Đội trả lời đúng mở quà; GV gọi ngẫu nhiên học sinh đọc thuật ngữ.",
+            en: "A team with a correct answer opens its prize; T calls on random Ss to read the terms.",
+            noi: [["Can you say “coefficient of friction”?", "Em đọc “coefficient of friction” được không?"]] },
+          ketLuan: { vi: "GV sửa nhanh câu sai, nhấn mạnh lỗi hay gặp: nhầm N với P, nghĩ ma sát phụ thuộc diện tích.",
+            en: "T quickly corrects wrong answers and highlights common mistakes: confusing N with P and thinking that friction depends on the contact area.",
+            noi: [["Remember: N is not always equal to P.", "Nhớ: N không phải lúc nào cũng bằng P."]] }
         } },
-      { ten: { vi: "Tổng kết và giao nhiệm vụ về nhà", en: "Summary and homework" }, slide: [24, 25], tiet: 2,
+      { ten: { vi: "Tổng kết và giao nhiệm vụ về nhà", en: "Summary and homework" }, slide: [25, 26], tiet: 2,
         mucTieu: { vi: "Hệ thống lại kiến thức bài; biết nhiệm vụ về nhà.", en: "Sum up the lesson; know the homework." },
         noiDung: { vi: "Ba loại ma sát, công thức F_mst = μN, cách tăng, giảm ma sát; hoàn thành infographic, tệp bảng tính TN 2, bài kéo xiên, bài tập SGK; chuẩn bị Bài 19.", en: "Three kinds of friction, F = μN, how to increase or reduce friction; finish the infographic, the Experiment 2 spreadsheet, the angled-pull problem and textbook exercises; prepare Lesson 19." },
         sanPham: { vi: "Sơ đồ tóm tắt trong vở; nhiệm vụ về nhà được ghi lại.", en: "A summary map in notebooks; homework written down." },
         toChuc: {
-          chuyenGiao: "GV chiếu slide tổng kết, yêu cầu học sinh nêu ba điều đã học: “Tell me three things you learnt today.”",
-          thucHien: "Học sinh nêu ý, ghi nhiệm vụ về nhà.",
-          baoCao: "2–3 học sinh tóm tắt bằng tiếng Việt hoặc tiếng Anh.",
-          ketLuan: "GV nhận xét tiết học, nhắc hạn nộp infographic và giới thiệu Bài 19 (lực cản và lực nâng)."
+          chuyenGiao: { vi: "GV chiếu slide tổng kết (slide 25), yêu cầu học sinh nêu ba điều đã học: “Tell me three things you learnt today.”",
+            en: "T shows the summary slide (slide 25) and asks Ss to say three things they have learnt: “Tell me three things you learnt today.”",
+            noi: [["Tell me three things you learnt today.", "Hãy nói ba điều em đã học hôm nay."]] },
+          thucHien: { vi: "Học sinh nêu ý, ghi nhiệm vụ về nhà.",
+            en: "Ss give their ideas and write down the homework.",
+            noi: [["Write down your homework, please.", "Các em ghi bài tập về nhà."]] },
+          baoCao: { vi: "2–3 học sinh tóm tắt bằng tiếng Việt hoặc tiếng Anh.",
+            en: "2–3 Ss sum up in Vietnamese or English.",
+            noi: [["You can say it in Vietnamese first, then we'll try in English.", "Em có thể nói bằng tiếng Việt trước, rồi ta thử bằng tiếng Anh."]] },
+          ketLuan: { vi: "GV nhận xét tiết học, nhắc hạn nộp infographic và giới thiệu Bài 19 (lực cản và lực nâng); chào lớp (slide 26).",
+            en: "T comments on the lesson, reminds Ss of the infographic deadline and introduces Lesson 19 (drag and lift); T says goodbye (slide 26).",
+            noi: [["To sum up, there are three kinds of friction: static, sliding and rolling.", "Tóm lại, có ba loại ma sát: nghỉ, trượt và lăn."], ["Next lesson: drag and lift. See you next time.", "Bài sau: lực cản và lực nâng. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -161,7 +326,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["friction", "/ˈfrɪkʃn/", "lực ma sát"], ["surface", "/ˈsɜːfɪs/", "bề mặt"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 16). Tiết 1: khởi động (ô chữ FRICTION, cái tủ), I. Ma sát nghỉ, II. Ma sát trượt – thí nghiệm 1, 2 (xử lí số liệu bằng bảng tính), công thức F_ms = μN, nguyên nhân gây ma sát, góc thí nghiệm mô phỏng – video (slide 12, thêm) (slide 1–12). Tiết 2: III. Bài tập ví dụ (xe đạp, cái tủ, kéo xiên, mặt phẳng nghiêng), ma sát lăn, IV. Ma sát trong đời sống, hoạt động năng lực số (infographic), AI và phanh ABS, trò chơi, củng cố (slide 13–24). Nếu thiếu giờ: slide 15 (kéo xiên) giao về nhà; infographic (slide 19) làm ở nhà theo nhóm. PowerPoint “Bai 18 Ma sat.pptx” trong LÝ 10 không đọc được – tiến trình theo bộ “Bai 18 - Luc ma sat.pptx” và SGK."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 16). Tiết 1: từ vựng (slide 4, theo tài liệu tập huấn), khởi động (ô chữ FRICTION, cái tủ), I. Ma sát nghỉ, II. Ma sát trượt – thí nghiệm 1, 2 (xử lí số liệu bằng bảng tính), công thức F_ms = μN, nguyên nhân gây ma sát, góc thí nghiệm mô phỏng – video (slide 13, thêm) (slide 1–13). Tiết 2: III. Bài tập ví dụ (xe đạp, cái tủ, kéo xiên, mặt phẳng nghiêng), ma sát lăn, IV. Ma sát trong đời sống, hoạt động năng lực số (infographic), AI và phanh ABS, trò chơi, củng cố (slide 14–25). Nếu thiếu giờ: slide 16 (kéo xiên) giao về nhà; infographic (slide 20) làm ở nhà theo nhóm. PowerPoint “Bai 18 Ma sat.pptx” trong LÝ 10 không đọc được – tiến trình theo bộ “Bai 18 - Luc ma sat.pptx” và SGK."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -193,7 +358,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số và AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
       tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
       khoi: [
@@ -214,12 +379,52 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Have you heard of ABS brakes on motorbikes or cars?", "Em đã nghe về phanh ABS trên xe máy, ô tô chưa?", "Free answer – anti-lock braking system (hệ thống chống bó cứng phanh)."]],
       tu: [["infographic", "/ˌɪnfəʊˈɡræfɪk/", "đồ hoạ thông tin"], ["self-driving", "/ˌself ˈdraɪvɪŋ/", "tự hành, tự lái"], ["ABS", "/ˌeɪ biː ˈes/", "phanh chống bó cứng"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (1.1.NC1a, 1.3.NC1a, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLa). Thực hiện ở slide 8–9 (bảng số liệu, đồ thị), slide 19 (tìm kiếm, infographic) và slide 20 (AI, ABS)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (1.1.NC1a, 1.3.NC1a, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLa). Thực hiện ở slide 9–10 (bảng số liệu, đồ thị), slide 20 (tìm kiếm, infographic) và slide 21 (AI, ABS)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["friction / frictional force", "lực ma sát", "Friction is the force that opposes relative motion or the tendency of motion between two surfaces in contact."],
+            ["contact force", "lực tiếp xúc", "Friction is a contact force that acts only when two surfaces are in contact."],
+            ["static friction", "ma sát nghỉ", "Static friction acts on an object before it starts to slide."],
+            ["kinetic / sliding friction", "ma sát trượt", "Sliding (kinetic) friction acts when one surface slides over another."],
+            ["coefficient of friction", "hệ số ma sát", "The coefficient of friction depends on the nature of the surfaces in contact, not on the contact area."],
+            ["normal force", "lực pháp tuyến", "The normal force is the supporting force exerted by a surface on an object in contact with it."],
+            ["rough surface", "bề mặt nhám", "A rough surface usually provides more friction than a smooth surface."],
+            ["smooth surface", "bề mặt nhẵn", "A smooth surface usually has less friction than a rough surface."],
+            ["surfaces in contact", "các bề mặt tiếp xúc", "Friction acts between two surfaces in contact."],
+            ["tendency to slide", "xu hướng trượt", "Static friction acts when an object has a tendency to slide but remains at rest."],
+            ["resist relative motion", "cản trở chuyển động tương đối", "Friction acts to resist relative motion between two surfaces in contact."],
+            ["lubricant", "chất bôi trơn", "A lubricant such as oil reduces friction between moving surfaces."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Ma sát nghỉ xuất hiện vì vật có xu hướng trượt nhưng vẫn đứng yên.”", en: "Useful language: “Static friction acts because the object has a tendency to slide but remains at rest.”" },
+          { vi: "Mẫu câu: “Lực ma sát trượt bằng hệ số ma sát nhân với áp lực: … niutơn.”", en: "Useful language: “The sliding friction equals the coefficient of friction times the normal force: … newtons.”" },
+          { vi: "Mẫu câu: “Ma sát phụ thuộc vào các bề mặt tiếp xúc và áp lực, không phụ thuộc diện tích tiếp xúc.”", en: "Useful language: “Friction depends on the surfaces in contact and the normal force, not on the contact area.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: friction, coefficient of friction, lubricant.", "Nghe và nhắc lại: friction, coefficient of friction, lubricant."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “ma sát nghỉ”?", "Từ nào có nghĩa là “ma sát nghỉ”?", "Static friction."], ["Does a rough surface or a smooth surface usually give more friction?", "Bề mặt nhám hay bề mặt nhẵn thường cho ma sát lớn hơn?", "A rough surface (bề mặt nhám)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["friction", "/ˈfrɪkʃn/", "ma sát"], ["coefficient", "/ˌkəʊɪˈfɪʃnt/", "hệ số"], ["kinetic", "/kɪˈnetɪk/", "(thuộc) chuyển động"], ["lubricant", "/ˈluːbrɪkənt/", "chất bôi trơn"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (coefficient, lubricant, kinetic); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 23: friction, static friction, sliding friction, coefficient of friction, lubricant). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Lưu ý thuật ngữ: bảng từ của tài liệu dịch “normal force” là “lực pháp tuyến” (phản lực vuông góc của mặt tiếp xúc); SGK KNTT viết F_mst = μN với N là độ lớn áp lực – hai lực này bằng nhau về độ lớn (định luật III Newton) nên dùng chung kí hiệu N. Bài giảng dùng “sliding friction”, tài liệu ghi cả “kinetic friction” (cùng nghĩa). Từ khoá lấy đúng bảng từ vựng Lesson 13 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
     {
-      phut: 6,
+      phut: 5,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi ô chữ: ôn Bài 16–17", en: "Crossword: review Lessons 16–17" },
       khoi: [
@@ -247,7 +452,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the keyword?", "Từ khoá là gì?", "FRICTION (lực ma sát)."]],
       lenh: [["Let's divide the class into four teams.", "Cả lớp chia thành bốn đội."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]],
       tu: [["crossword", "/ˈkrɒswɜːd/", "ô chữ"], ["normal force", "/ˈnɔːml fɔːs/", "phản lực vuông góc, áp lực"]],
-      meo: "Ô chữ tiếng Anh ôn Bài 16–17, từ khoá FRICTION dẫn vào bài (PowerPoint tham khảo khởi động bằng tình huống cái tủ – ở slide sau). Có thể bỏ ô chữ nếu thiếu giờ, chỉ dùng tình huống cái tủ."
+      meo: "Ô chữ tiếng Anh ôn Bài 16–17, từ khoá FRICTION dẫn vào bài (PowerPoint tham khảo khởi động bằng tình huống cái tủ – ở slide sau). Có thể bỏ ô chữ nếu thiếu giờ, chỉ dùng tình huống cái tủ. Rà soát theo tài liệu tập huấn (13/12/2026): giảm ô chữ từ 6 còn 5 phút và slide Năng lực số và AI từ 2 còn 1 phút để dành 4 phút cho slide từ vựng (slide 4); tiết 1 thành 45 phút (trước 43) – nếu lớp giải chậm, gợi ý thêm chữ cái hoặc mở luôn từ khoá FRICTION sau 6 hàng."
     },
 
     /* ===== 5. Tình huống cái tủ ===== */
@@ -276,7 +481,7 @@ window.BAI_GIANG = {
       hoiGV: [["Have you ever moved furniture at home? How did you do it?", "Em đã từng chuyển đồ đạc ở nhà chưa? Em làm thế nào?", "Free answer – take things out, use wheels, two people (tự trả lời)."]],
       lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh trong một phút."]],
       tu: [["wardrobe", "/ˈwɔːdrəʊb/", "tủ quần áo"], ["push", "/pʊʃ/", "đẩy"], ["roller", "/ˈrəʊlə(r)/", "con lăn"]],
-      meo: "Theo PowerPoint tham khảo, slide “Khởi động” (ba câu hỏi về cái tủ). Chưa cần trả lời đầy đủ; quay lại ở slide 7 (ma sát nghỉ) và slide 17 (ma sát lăn)."
+      meo: "Theo PowerPoint tham khảo, slide “Khởi động” (ba câu hỏi về cái tủ). Chưa cần trả lời đầy đủ; quay lại ở slide 8 (ma sát nghỉ) và slide 18 (ma sát lăn)."
     },
 
     /* ===== 6. I. Ma sát nghỉ ===== */
@@ -510,7 +715,7 @@ window.BAI_GIANG = {
               ds: [
                 { vi: "Chọn màn hình Ma sát (Friction). Bật hiển thị lực (Forces) và giá trị (Values).", en: "Open the Friction screen. Turn on Forces and Values." },
                 { vi: "Tăng lực đẩy từ từ: khi thùng còn đứng yên, lực ma sát nghỉ luôn bằng lực đẩy và ngược chiều.", en: "Push a little harder each time: while the crate stays still, static friction always equals the push and points the other way." },
-                { vi: "Ghi lại lực đẩy lúc thùng bắt đầu trượt (ma sát nghỉ cực đại), rồi số chỉ ma sát khi thùng đang trượt. So sánh với đồ thị ở slide 7.", en: "Note the push when the crate starts to slide (maximum static friction), then the friction while it slides. Compare with the graph on slide 7." },
+                { vi: "Ghi lại lực đẩy lúc thùng bắt đầu trượt (ma sát nghỉ cực đại), rồi số chỉ ma sát khi thùng đang trượt. So sánh với đồ thị ở slide 8.", en: "Note the push when the crate starts to slide (maximum static friction), then the friction while it slides. Compare with the graph on slide 8." },
                 { vi: "Chồng thêm một vật lên thùng (N tăng) hoặc kéo thanh ma sát: lực ma sát trượt thay đổi thế nào?", en: "Stack another object on the crate (bigger N) or move the friction slider: how does sliding friction change?" }
               ]
             } }
@@ -524,7 +729,7 @@ window.BAI_GIANG = {
               ds: [
                 { vi: "Trước khi xem: nếu tăng gấp đôi áp lực N thì lực ma sát trượt thay đổi thế nào? Ghi dự đoán.", en: "Before watching: if the normal force N doubles, what happens to sliding friction? Write your prediction." },
                 { vi: "Quan sát cách đo lực ma sát với các áp lực khác nhau và cách vẽ đồ thị lực ma sát theo N.", en: "Watch how friction is measured for different normal forces and how friction is graphed against N." },
-                { vi: "Kết luận: các điểm gần một đường thẳng qua gốc, hệ số góc là μ – giống đồ thị Thí nghiệm 2 ở slide 9.", en: "Conclude: the points lie close to a straight line through the origin, and its slope is μ – like the Experiment 2 graph on slide 9." }
+                { vi: "Kết luận: các điểm gần một đường thẳng qua gốc, hệ số góc là μ – giống đồ thị Thí nghiệm 2 ở slide 10.", en: "Conclude: the points lie close to a straight line through the origin, and its slope is μ – like the Experiment 2 graph on slide 10." }
               ],
               ghi: { vi: "Video tiếng Anh, có phụ đề; thầy/cô xem trước để chọn đoạn chiếu.", en: "The video is in English with captions; preview it and pick the part to show." }
             } }
@@ -547,7 +752,7 @@ window.BAI_GIANG = {
         ["Watch carefully. I will play it again.", "Quan sát kĩ. Thầy/cô sẽ chiếu lại."]
       ],
       tu: [["crate", "/kreɪt/", "thùng hàng"], ["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"]],
-      meo: "Slide thêm (5–6 phút), dùng khi còn giờ cuối tiết 1 hoặc giao học sinh làm ở nhà. Mô phỏng PhET chạy trên trình duyệt, không cần cài; nên mở sẵn màn hình Ma sát. Mô phỏng cho thấy ma sát nghỉ cực đại lớn hơn ma sát trượt, khớp đồ thị slide 7. Video Flipping Physics chỉ kiểm tra được tiêu đề và kênh; thầy/cô nên xem trước và chọn đoạn đo, vẽ đồ thị."
+      meo: "Slide thêm (5–6 phút), dùng khi còn giờ cuối tiết 1 hoặc giao học sinh làm ở nhà. Mô phỏng PhET chạy trên trình duyệt, không cần cài; nên mở sẵn màn hình Ma sát. Mô phỏng cho thấy ma sát nghỉ cực đại lớn hơn ma sát trượt, khớp đồ thị slide 8. Video Flipping Physics chỉ kiểm tra được tiêu đề và kênh; thầy/cô nên xem trước và chọn đoạn đo, vẽ đồ thị."
     },
 
     /* ===== 13. Ví dụ xe đạp ===== */
@@ -838,7 +1043,7 @@ window.BAI_GIANG = {
             ["sliding friction", "ma sát trượt"],
             ["rolling friction", "ma sát lăn"],
             ["coefficient of friction", "hệ số ma sát"],
-            ["normal force", "áp lực, phản lực vuông góc"],
+            ["normal force", "lực pháp tuyến, phản lực vuông góc"],
             ["ball bearing", "ổ bi"],
             ["lubricant", "chất bôi trơn"]
           ]
@@ -851,7 +1056,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which kind of friction is the smallest?", "Loại ma sát nào nhỏ nhất?", "Rolling friction (ma sát lăn)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép"]],
-      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Theo tài liệu tập huấn: đây là bước kiểm tra nhanh từ vựng cuối bài – 5 cặp friction, static friction, sliding friction, coefficient of friction, lubricant lấy đúng nghĩa trong bảng từ vựng (slide 4); “normal force” ghi “lực pháp tuyến” theo bảng từ."
     },
 
     /* ---- Thêm: đúng hay sai ---- */
@@ -902,8 +1107,8 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành infographic nhóm (slide 19) và tệp bảng tính thí nghiệm 2 (slide 9).", en: "Finish your group infographic (slide 19) and the spreadsheet for Experiment 2 (slide 9)." },
-          { vi: "Bài kéo xiên (slide 15) nếu chưa làm; làm bài tập SGK Bài 18.", en: "The angled pull problem (slide 15) if not finished; do the textbook exercises for Lesson 18." },
+          { vi: "Hoàn thành infographic nhóm (slide 20) và tệp bảng tính thí nghiệm 2 (slide 10).", en: "Finish your group infographic (slide 20) and the spreadsheet for Experiment 2 (slide 10)." },
+          { vi: "Bài kéo xiên (slide 16) nếu chưa làm; làm bài tập SGK Bài 18.", en: "The angled pull problem (slide 16) if not finished; do the textbook exercises for Lesson 18." },
           { vi: "Vật 5 kg trượt trên sàn ngang, μ = 0,2, g = 10 m/s², bị đẩy bằng lực ngang 15 N. Tính gia tốc. (Đáp số: 1 m/s²)", en: "A 5 kg box slides on a flat floor, μ = 0.2, g = 10 m/s², pushed by a horizontal force of 15 N. Find the acceleration. (Answer: 1 m/s²)" },
           { vi: "Đọc trước Bài 19. Lực cản và lực nâng.", en: "Read Lesson 19. Drag and lift." }
         ] }

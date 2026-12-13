@@ -19,9 +19,10 @@
      hướng lực ở hình b là phỏng đoán sao cho cánh tay đòn đúng bằng 0,5·cos 20° m – đối chiếu với hình SGK.
    - Bảng thí nghiệm đĩa moment lấy đúng số liệu PowerPoint (2 lần đo); hình đĩa vẽ lại minh hoạ.
    - Năm sinh – mất của Archimedes (khoảng 287 – 212 TCN) theo PowerPoint (thường ghi là “khoảng”).
-   - Ví dụ xà ngang (slide 16) và ví dụ vô lăng (slide 14) là ví dụ bổ sung theo Phụ lục I, số liệu tự đặt, đã tính lại.
+   - Ví dụ xà ngang (slide 17) và ví dụ vô lăng (slide 15) là ví dụ bổ sung theo Phụ lục I, số liệu tự đặt, đã tính lại.
    - Slide cuối PowerPoint có thông tin liên hệ của người soạn khác – không đưa vào bài.
-   Rà soát 13/12/2026: đối chiếu SGK KNTT (Hình 21.2: 2 N·m và ≈ 0,94 N·m) và tính lại toàn bộ – đúng; vẽ lại theo tỉ lệ độ dài vectơ ở hình đĩa moment, thước OA, thanh tựa tường, xà ngang; hình cờ lê chép về vl10-bai21/co-le.svg (cắt khoảng trống, thêm nhãn Anh); thêm slide 10 thí nghiệm (PhET Balancing Act + video YouTube R8A-R-fm7iY), đánh số lại tham chiếu slide; thêm lenh slide 3, 20; thêm khbd 8 hoạt động. */
+   Rà soát 13/12/2026: đối chiếu SGK KNTT (Hình 21.2: 2 N·m và ≈ 0,94 N·m) và tính lại toàn bộ – đúng; vẽ lại theo tỉ lệ độ dài vectơ ở hình đĩa moment, thước OA, thanh tựa tường, xà ngang; hình cờ lê chép về vl10-bai21/co-le.svg (cắt khoảng trống, thêm nhãn Anh); thêm slide 11 thí nghiệm (PhET Balancing Act + video YouTube R8A-R-fm7iY), đánh số lại tham chiếu slide; thêm lenh slide 3, 21; thêm khbd 8 hoạt động.
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl10-bai21",
   tomTat: "../#/bai/bai-21-moment-luc-can-bang-cua-vat-ran",
@@ -31,7 +32,7 @@ window.BAI_GIANG = {
     thoiLuong: "2 tiết (90 phút) · tuần 20 theo kế hoạch giáo dục",
     thietBi: {
       gv: [
-        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET và video (slide 10) và hoạt động năng lực số, AI (slide 17–18).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 10) and the digital-skills and AI tasks (slides 17–18)." },
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET và video (slide 11) và hoạt động năng lực số, AI (slide 18–19).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 11) and the digital-skills and AI tasks (slides 18–19)." },
         { vi: "Bộ thí nghiệm đĩa moment (nếu có) hoặc thước dài, giá đỡ, quả cân; phiếu học tập (thước OA, ngẫu lực số 4, cân bằng tổng quát số 5); bảng phụ cho 4 nhóm.", en: "A moment-disc kit (if available) or a long ruler, a stand and masses; worksheets (ruler OA, couple No. 4, general equilibrium No. 5); boards for four groups." },
         { vi: "Thẻ Đúng/Sai cho học sinh; cờ lê, tua vít hoặc ảnh vô lăng để minh hoạ.", en: "True/False cards; a spanner, a screwdriver or a photo of a steering wheel for demonstration." }
       ],
@@ -40,86 +41,236 @@ window.BAI_GIANG = {
         { vi: "Ôn tổng hợp lực, cân bằng lực, trọng lực (Bài 13, 17); mỗi nhóm một điện thoại hoặc máy tính có Google Docs/Padlet (nếu được phép).", en: "Review adding forces, balanced forces and weight (Lessons 13 and 17); one phone or computer with Google Docs/Padlet per group (if allowed)." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 15) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương (Project 1 “Master of Motion – The Physics of Road Safety”, ôn chương Động lực học). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project (Project 1 “Master of Motion – The Physics of Road Safety”, reviewing the Dynamics chapter). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 15, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "moment of a force", am: "/ˈməʊmənt əv ə fɔːs/", nghia: "moment lực", cau: "The moment of a force measures its turning effect about a pivot." },
+        { tu: "lever arm / moment arm", am: "/ˈliːvər ɑːm/ · /ˈməʊmənt ɑːm/", nghia: "cánh tay đòn", cau: "The lever arm is the perpendicular distance from the pivot to the line of action of the force." },
+        { tu: "axis of rotation", am: "/ˈæksɪs əv rəʊˈteɪʃn/", nghia: "trục quay", cau: "A seesaw turns about a fixed axis of rotation." },
+        { tu: "turning effect", am: "/ˈtɜːnɪŋ ɪˈfekt/", nghia: "tác dụng làm quay", cau: "A moment produces a turning effect on the object it acts on." },
+        { tu: "clockwise", am: "/ˈklɒkwaɪz/", nghia: "theo chiều kim đồng hồ", cau: "Turning a steering wheel to the right produces a clockwise moment." },
+        { tu: "anticlockwise", am: "/ˌæntiˈklɒkwaɪz/", nghia: "ngược chiều kim đồng hồ", cau: "Turning a steering wheel to the left produces an anticlockwise moment." },
+        { tu: "principle of moments", am: "/ˈprɪnsəpl əv ˈməʊmənts/", nghia: "quy tắc moment lực", cau: "The principle of moments states that, at equilibrium, the sum of the clockwise moments equals the sum of the anticlockwise moments." },
+        { tu: "couple", am: "/ˈkʌpl/", nghia: "ngẫu lực", cau: "A couple consists of two equal, opposite, parallel forces that produce rotation only, with no resultant force." },
+        { tu: "rigid body", am: "/ˈrɪdʒɪd ˈbɒdi/", nghia: "vật rắn", cau: "A rigid body keeps its shape and does not deform under the forces applied to it." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Định nghĩa đại lượng", en: "Defining a quantity" }, mau: ["The moment of a force is the force multiplied by the lever arm.", "The lever arm is the perpendicular distance from the axis of rotation to the line of action of the force."] },
+          { chucNang: { vi: "Mô tả chiều quay", en: "Describing the direction of turning" }, mau: ["This force produces a clockwise moment about the pivot.", "The weight of the load produces an anticlockwise moment."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The moment of the force is … newton metres.", "The second child must sit … metres from the pivot."] },
+          { chucNang: { vi: "Giải thích bằng quy tắc moment", en: "Explaining with the principle of moments" }, mau: ["The seesaw is balanced because the clockwise moment equals the anticlockwise moment.", "A door is easier to open at the handle because the lever arm is longer, so a smaller force gives the same moment."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu giải thích bằng tiếng Anh khi báo cáo thí nghiệm đĩa moment, chữa câu Đúng hay sai, giải thích ví dụ quanh em (tay nắm cửa, kìm, gimbal) và trả lời phiếu ra lớp.", en: "Ss produce English explanations when they report the moment-disc experiment, correct the true-or-false statements, explain everyday examples (door handles, pliers, a gimbal) and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Moment lực M = F·d (N·m), cánh tay đòn; quy tắc moment lực ΣM = 0; ngẫu lực và moment ngẫu lực M = F·d; hai điều kiện cân bằng của vật rắn ΣF⃗ = 0⃗ và ΣM = 0.", en: "Moment of a force M = F·d (N·m) and the lever arm; the principle of moments ΣM = 0; couples and the moment of a couple M = F·d; the two conditions of equilibrium of a rigid body, ΣF⃗ = 0⃗ and ΣM = 0." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để định nghĩa, mô tả chiều quay, nêu kết quả có đơn vị và giải thích bằng quy tắc moment.", en: "Use the key words and the sentence frames in b) to define, describe the direction of turning, give results with units and explain with the principle of moments." },
+        cognition: { vi: "Xác định cánh tay đòn trên hình, lập giả thuyết và kiểm chứng bằng thí nghiệm, chọn trục quay thuận lợi, đánh giá nội dung số bằng M = F·d.", en: "Find lever arms on diagrams, make and test a hypothesis by experiment, choose a convenient axis and judge digital content with M = F·d." },
+        culture: { vi: "Đòn bẩy của Archimedes; dụng cụ quanh em (tay nắm cửa, cờ lê, kìm, vô lăng); an toàn khi dùng hệ AI giữ cân bằng (xe tự cân bằng, máy bay không người lái).", en: "Archimedes' lever; tools around us (door handles, spanners, pliers, steering wheels); safety when using AI balancing systems (self-balancing scooters, drones)." }
+      },
+      phieu: {
+        tomTat: [
+          "The moment of a force measures its turning effect about an axis of rotation and is given by M = F·d, where d is the perpendicular distance from the axis of rotation to the line of action of the force. The SI unit of moment is the newton metre (N·m).",
+          "A couple consists of two equal, opposite, parallel forces acting along different lines of action. A couple produces rotation only.",
+          "A rigid body is in equilibrium when both the resultant force and the resultant moment acting on it are zero."
+        ],
+        viDu: {
+          de: "A uniform seesaw is pivoted at its centre. A child of weight 300 N sits 1.5 m from the pivot on the left side. Where should a second child of weight 250 N sit on the right side for the seesaw to balance?",
+          buoc: [
+            "Step 1 – Identify the known values and the condition: F₁ = 300 N, d₁ = 1.5 m, F₂ = 250 N. For the seesaw to balance, the clockwise moment must equal the anticlockwise moment about the pivot.",
+            "Step 2 – Write the formula: the anticlockwise moment is M_left = F₁·d₁ = 300 × 1.5 = 450 N·m, so the clockwise moment must also be 450 N·m: F₂·d₂ = 450 N·m.",
+            "Step 3 – Substitute and conclude: 250 × d₂ = 450 → d₂ = 450/250 = 1.8 m. The second child must sit 1.8 m from the pivot on the right side."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "If the lever arm is doubled while the force remains the same, what happens to the moment of the force?", chon: ["It remains the same.", "It doubles.", "It is halved.", "It becomes zero."], dung: 1, dap: "B. M = F·d, so doubling d doubles M." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["moment of a force", "moment lực"], ["axis of rotation", "trục quay"], ["anticlockwise", "ngược chiều kim đồng hồ"], ["rigid body", "vật rắn"]], dap: "1 – moment lực; 2 – trục quay; 3 – ngược chiều kim đồng hồ; 4 – vật rắn." },
+          { loai: "dien", de: "Fill in the blanks: The moment of a force equals the force multiplied by the ______ arm. The SI unit of moment is the newton ______.", dap: "lever (or moment); metre." },
+          { loai: "dungSai", de: "A driver turns a steering wheel by applying two equal and opposite forces of 15 N at opposite sides of the wheel. The perpendicular distance between the two lines of action of the forces is 0.40 m. Decide whether each statement is true or false.", y: [
+            { en: "This pair of forces forms a couple because the forces are equal, opposite in direction, parallel, and act along different lines of action.", dung: true },
+            { en: "A couple causes an object to translate without rotating.", dung: false },
+            { en: "The moment of the couple is 15 × 0.40 = 6.0 N·m.", dung: true },
+            { en: "The moment of the couple is calculated using the sum of the two forces multiplied by the perpendicular distance between their lines of action.", dung: false }
+          ], dap: "a True: this is the definition of a couple. b False: a couple produces rotation only, with no resultant force. c True: M = F·d = 15 × 0.40 = 6.0 N·m. d False: M = F·d uses one force, not the sum (the sum would give 12 N·m)." },
+          { loai: "tinh", de: "A uniform seesaw is pivoted at its centre. A child of weight 400 N sits 1.2 m from the pivot on the left side. At what distance from the pivot should a child of weight 300 N sit on the right side to balance the seesaw?", dap: "Anticlockwise moment: 400 × 1.2 = 480 N·m. Clockwise moment: 300 × d = 480 → d = 1.6 m from the pivot on the right side." },
+          { loai: "giaiThich", de: "A door is much easier to open by pushing at the handle than by pushing close to the hinges. Explain this observation using the ideas of moment of a force and lever arm.", dap: "To open the door we need a certain moment M = F·d about the hinges. At the handle the lever arm d is large, so a small force gives enough moment; close to the hinges d is very small, so a much larger force is needed for the same moment." },
+          { loai: "giaiThich", de: "A crane lifts a heavy load some distance from its base. A counterweight is placed on the opposite side of the pivot. Using the principle of moments, explain how the counterweight helps keep the crane in equilibrium.", dap: "The load produces a moment about the pivot on one side (e.g. clockwise). The counterweight produces a moment in the opposite direction (anticlockwise). When the two moments are equal, the resultant moment is zero, so the crane does not tip over." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 15, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); thêm câu nối cột và điền khuyết; đã tính lại mọi đáp số của tài liệu (1,8 m; 6,0 N·m; 1,6 m) – đúng, không phải sửa."
+      },
+      docCongThuc: [
+        ["M = F·d", "M equals F d", "The moment of a force equals the force times the lever arm."],
+        ["N·m", "newton metres", "The SI unit of moment."],
+        ["F₁d₁ = F₂d₂", "F one d one equals F two d two", "The clockwise moment equals the anticlockwise moment (principle of moments)."],
+        ["ΣM = 0", "sigma M equals zero / the sum of the moments equals zero", "Second condition of equilibrium: the resultant moment about any point is zero."],
+        ["ΣF⃗ = 0⃗", "sigma F vector equals zero / the sum of the forces equals zero", "First condition of equilibrium: the resultant force is zero."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Xác định đúng cánh tay đòn (khoảng cách vuông góc từ trục quay đến giá của lực), tính M = F·d có đơn vị N·m.", en: "Finds the lever arm correctly (the perpendicular distance from the axis to the line of action) and calculates M = F·d with the unit N·m." },
+          { vi: "Áp dụng đúng quy tắc moment, xác định đúng chiều quay của từng moment.", en: "Uses the principle of moments correctly and decides the turning direction of each moment." },
+          { vi: "Nêu được hai điều kiện cân bằng của vật rắn và vận dụng vào bài toán xà ngang, ví dụ thực tế.", en: "States the two conditions of equilibrium of a rigid body and uses them for the beam problem and real examples." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: moment of a force, lever arm, clockwise, anticlockwise, couple.", en: "Uses the key words correctly: moment of a force, lever arm, clockwise, anticlockwise, couple." },
+          { vi: "Đọc đúng “newton metres”, nói được câu giải thích theo mẫu “… is balanced because …”.", en: "Says “newton metres” correctly and gives an explanation with the frame “… is balanced because …”." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức moment lực và đơn vị (đọc bằng tiếng Anh).", en: "Write the formula for the moment of a force and its unit, and say them in English." },
+          { vi: "Lực 20 N vuông góc với cờ lê tại điểm cách trục 0,25 m. Tính moment lực. (Đáp số: 5 N·m)", en: "A 20 N force acts at right angles to a spanner, 0.25 m from the axis. Calculate the moment. (Answer: 5 N·m)" },
+          { vi: "Viết nghĩa của các từ: lever arm, anticlockwise, couple, principle of moments.", en: "Write the meanings of: lever arm, anticlockwise, couple, principle of moments." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI và tình huống Archimedes", en: "Warm-up: objectives, digital skills and AI, and Archimedes' lever" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI và tình huống Archimedes", en: "Warm-up: objectives, digital skills and AI, and Archimedes' lever" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Nắm mục tiêu bài; tạo nhu cầu tìm hiểu vì sao lực đặt xa điểm tựa thì làm quay dễ hơn.", en: "Know the objectives; want to find out why a force far from the pivot turns things more easily." },
         noiDung: { vi: "Mục tiêu theo Phụ lục I; bảng năng lực số 1.2.NC1b, 2.4.NC1a, 3.1.NC1a, mục tiêu AI, NLd, NLa; câu nói của Archimedes và câu hỏi đặt tay ở đâu trên gậy bẩy.", en: "Objectives from Appendix I; digital skills 1.2.NC1b, 2.4.NC1a, 3.1.NC1a, the AI goal, NLd and NLa; Archimedes' saying and the question of where to push on a lever." },
         sanPham: { vi: "Giả thuyết của học sinh: đặt tay ở đầu gậy xa điểm tựa nhất thì cần lực nhỏ nhất.", en: "Students' hypothesis: pushing at the far end of the stick needs the smallest force." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và nhiệm vụ năng lực số – AI (slide 1–3); chiếu câu nói của Archimedes và câu hỏi đặt tay ở đâu (slide 4).",
-          thucHien: "Học sinh thảo luận cặp đôi 1 phút, chọn đáp án và nêu lí do.",
-          baoCao: "Một vài cặp trả lời; GV ghi các giả thuyết lên góc bảng, chưa kết luận.",
-          ketLuan: "GV nêu vấn đề: đại lượng nào cho biết tác dụng làm quay của lực? Hôm nay ta tìm hiểu moment lực."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu bài, mục tiêu và nhiệm vụ năng lực số – AI (slide 1–3); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4); chiếu câu nói của Archimedes và câu hỏi đặt tay ở đâu (slide 5).",
+            en: "T greets the class and introduces the lesson, the objectives and the digital-skills and AI tasks (slides 1–3); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4); T shows Archimedes' saying and asks where to push on the lever (slide 5).",
+            noi: [["Good morning, class. Today we start Lesson 21: moment of a force and equilibrium of a rigid body.", "Chào cả lớp. Hôm nay chúng ta học Bài 21: Moment lực. Cân bằng của vật rắn."], ["First, I will hand out a vocabulary list. Take two minutes to read the third column.", "Trước tiên, thầy/cô phát bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Archimedes said: give me a place to stand and I will move the Earth. Where should you push on the stick?", "Archimedes nói: hãy cho tôi một điểm tựa, tôi sẽ nhấc bổng Trái Đất. Em nên đặt tay ở đâu trên gậy?"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; thảo luận cặp đôi 1 phút, chọn đáp án và nêu lí do.",
+            en: "Ss read the vocabulary list and repeat the words after T; they discuss in pairs for 1 minute, choose an answer and give a reason.",
+            noi: [["Listen and repeat: moment, anticlockwise, axis of rotation, couple.", "Nghe và nhắc lại: moment, anticlockwise, axis of rotation, couple."], ["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh một phút."]] },
+          baoCao: { vi: "Một vài cặp trả lời; GV ghi các giả thuyết lên góc bảng, chưa kết luận.",
+            en: "A few pairs answer; T writes their hypotheses in a corner of the board without concluding yet.",
+            noi: [["What do you think? Why?", "Các em nghĩ sao? Vì sao?"]] },
+          ketLuan: { vi: "GV nêu vấn đề: đại lượng nào cho biết tác dụng làm quay của lực? Hôm nay ta tìm hiểu moment lực.",
+            en: "T raises the question: which quantity tells us the turning effect of a force? Today we learn about the moment of a force.",
+            noi: [["Which quantity measures the turning effect of a force? Let's find out.", "Đại lượng nào đặc trưng cho tác dụng làm quay của lực? Cùng tìm hiểu."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức 1: Moment lực và cánh tay đòn", en: "Moment of a force and the moment arm" }, slide: [5, 7], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức 1: Moment lực và cánh tay đòn", en: "Moment of a force and the moment arm" }, slide: [6, 8], tiet: 1,
         mucTieu: { vi: "Xác định được cánh tay đòn (khoảng cách từ trục quay đến giá của lực); phát biểu định nghĩa và viết M = F·d; tính được moment lực, xác định chiều quay.", en: "Find the moment arm (the distance from the axis to the line of action); define the moment and write M = F·d; calculate moments and turning directions." },
         noiDung: { vi: "Cờ lê F = 50 N, OA = 20 cm, góc 30° → d = 10 cm, M = 5 N·m; búa nhổ đinh; thước OA: a) 2 N·m cùng chiều kim đồng hồ, b) 2·0,5·cos 20° ≈ 0,94 N·m ngược chiều.", en: "A spanner F = 50 N, OA = 20 cm at 30° → d = 10 cm, M = 5 N·m; a claw hammer; ruler OA: a) 2 N·m clockwise, b) 2 × 0.5 × cos 20° ≈ 0.94 N·m anticlockwise." },
         sanPham: { vi: "Hình vẽ cánh tay đòn trong vở; định nghĩa moment lực, đơn vị N·m; lời giải phiếu học tập thước OA.", en: "A moment-arm drawing in notebooks; the definition of moment and its unit N·m; answers to the ruler OA worksheet." },
         toChuc: {
-          chuyenGiao: "GV chiếu hình cờ lê (slide 5), yêu cầu học sinh tìm khoảng cách từ O đến giá của lực; giới thiệu định nghĩa M = F·d (slide 6); giao phiếu học tập thước OA theo cặp (slide 7).",
-          thucHien: "Học sinh vẽ giá của lực, kẻ đường vuông góc từ trục quay, tính moment; GV đi quanh lớp, nhắc phân biệt điểm đặt và giá của lực.",
-          baoCao: "Hai học sinh trình bày câu a, b trên bảng; lớp nhận xét chiều quay.",
-          ketLuan: "GV chốt: moment lực đặc trưng cho tác dụng làm quay, M = F·d; lực có giá đi qua trục quay có M = 0."
+          chuyenGiao: { vi: "GV chiếu hình cờ lê (slide 6), yêu cầu học sinh tìm khoảng cách từ O đến giá của lực; giới thiệu định nghĩa M = F·d (slide 7); giao phiếu học tập thước OA theo cặp (slide 8).",
+            en: "T shows the spanner picture (slide 6) and asks Ss to find the distance from O to the line of action of the force; T introduces the definition M = F·d (slide 7); T gives the ruler OA worksheet to pairs (slide 8).",
+            noi: [["Look at the picture and find the lever arm.", "Nhìn hình và chỉ ra cánh tay đòn."], ["The lever arm is the perpendicular distance from the axis of rotation to the line of action.", "Cánh tay đòn là khoảng cách vuông góc từ trục quay đến giá của lực."]] },
+          thucHien: { vi: "Học sinh vẽ giá của lực, kẻ đường vuông góc từ trục quay, tính moment; GV đi quanh lớp, nhắc phân biệt điểm đặt và giá của lực.",
+            en: "Ss draw the line of action, draw a perpendicular from the axis of rotation and calculate the moment; T walks around and reminds Ss to tell the point of application from the line of action.",
+            noi: [["Draw the line of action first. Then draw a perpendicular from O.", "Vẽ giá của lực trước. Sau đó kẻ đường vuông góc từ O."]] },
+          baoCao: { vi: "Hai học sinh trình bày câu a, b trên bảng; lớp nhận xét chiều quay.",
+            en: "Two Ss present parts a and b on the board; the class comments on the turning directions.",
+            noi: [["Is this moment clockwise or anticlockwise?", "Moment này theo chiều kim đồng hồ hay ngược chiều?"], ["What is the moment? Don't forget the unit: newton metres.", "Moment bằng bao nhiêu? Đừng quên đơn vị: niutơn mét."]] },
+          ketLuan: { vi: "GV chốt: moment lực đặc trưng cho tác dụng làm quay, M = F·d; lực có giá đi qua trục quay có M = 0.",
+            en: "T concludes: the moment of a force measures its turning effect, M = F·d; a force whose line of action passes through the axis has M = 0.",
+            noi: [["The moment of a force equals the force times the lever arm. Its unit is the newton metre.", "Moment lực bằng lực nhân cánh tay đòn. Đơn vị là niutơn mét."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức 2: Thí nghiệm đĩa moment và quy tắc moment lực", en: "The moment-disc experiment and the principle of moments" }, slide: [8, 10], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức 2: Thí nghiệm đĩa moment và quy tắc moment lực", en: "The moment-disc experiment and the principle of moments" }, slide: [9, 11], tiet: 1,
         mucTieu: { vi: "Thiết lập giả thuyết, làm (hoặc quan sát) thí nghiệm kiểm chứng; phát biểu quy tắc moment lực; trung thực khi ghi số liệu.", en: "Make a hypothesis and test it by experiment (or watch one); state the principle of moments; record data honestly." },
         noiDung: { vi: "Đĩa moment: bỏ F₁, bỏ F₂, dịch lực dọc giá; bảng 2 lần đo (0,4 = 0,4; 0,5 = 0,5); quy tắc moment, ΣM = 0; thanh 30 N · 0,4 m = 20 N · 0,6 m; mô phỏng PhET “Cân bằng” và video thí nghiệm thật (phần thêm).", en: "The moment disc: remove F₁, remove F₂, move a force along its line; two trials (0.4 = 0.4; 0.5 = 0.5); the principle of moments, ΣM = 0; 30 N × 0.4 m = 20 N × 0.6 m; the PhET Balancing Act simulation and a real experiment video (extra)." },
         sanPham: { vi: "Bảng số liệu nhóm; phát biểu quy tắc moment lực; kết quả kiểm tra dự đoán trên mô phỏng (m₁d₁ = m₂d₂).", en: "Group data tables; the principle of moments in words; the result of testing predictions in the simulation (m₁d₁ = m₂d₂)." },
         toChuc: {
-          chuyenGiao: "GV yêu cầu các nhóm nêu giả thuyết, làm thí nghiệm đĩa moment hoặc quan sát bảng số liệu và điền tích F·d (slide 8); nếu còn thời gian, giao nhóm dự đoán vị trí vật trên mô phỏng PhET rồi gỡ giá đỡ kiểm tra (slide 10).",
-          thucHien: "Nhóm đo, ghi số liệu, tính F₁d₁ và F₂d₂; trên mô phỏng, ghi dự đoán vào vở trước khi gỡ giá đỡ; xem đoạn video thí nghiệm thật.",
-          baoCao: "Đại diện nhóm đọc kết quả; lớp trả lời câu hỏi điền từ (slide 9) và giải thích vì sao số đo thật có sai số.",
-          ketLuan: "GV chốt quy tắc moment lực (slide 9): tổng moment cùng chiều kim đồng hồ bằng tổng moment ngược chiều kim đồng hồ, ΣM = 0; quay lại giải thích câu nói của Archimedes."
+          chuyenGiao: { vi: "GV yêu cầu các nhóm nêu giả thuyết, làm thí nghiệm đĩa moment hoặc quan sát bảng số liệu và điền tích F·d (slide 9); nếu còn thời gian, giao nhóm dự đoán vị trí vật trên mô phỏng PhET rồi gỡ giá đỡ kiểm tra (slide 11).",
+            en: "T asks groups to state a hypothesis, then do the moment-disc experiment or study the data table and fill in the products F·d (slide 9); if there is time, groups predict where to put the masses in the PhET simulation, then remove the supports to check (slide 11).",
+            noi: [["What is your hypothesis? Write it down before you start.", "Giả thuyết của nhóm là gì? Ghi lại trước khi làm."], ["Calculate F one d one and F two d two. Compare them.", "Tính F₁d₁ và F₂d₂. So sánh hai tích."]] },
+          thucHien: { vi: "Nhóm đo, ghi số liệu, tính F₁d₁ và F₂d₂; trên mô phỏng, ghi dự đoán vào vở trước khi gỡ giá đỡ; xem đoạn video thí nghiệm thật.",
+            en: "Groups measure, record the data and calculate F₁d₁ and F₂d₂; in the simulation, they write their prediction before removing the supports; they watch a video of a real experiment.",
+            noi: [["Record your data honestly, even if the numbers are not equal.", "Ghi số liệu trung thực, kể cả khi hai số không bằng nhau."]] },
+          baoCao: { vi: "Đại diện nhóm đọc kết quả; lớp trả lời câu hỏi điền từ (slide 10) và giải thích vì sao số đo thật có sai số.",
+            en: "A group representative reads out the results; the class answers the fill-in question (slide 10) and explains why real measurements have errors.",
+            noi: [["Group 2, what are your products? Are they equal?", "Nhóm 2, các tích của nhóm em là bao nhiêu? Có bằng nhau không?"], ["Why are the two values not exactly the same?", "Vì sao hai giá trị không hoàn toàn bằng nhau?"]] },
+          ketLuan: { vi: "GV chốt quy tắc moment lực (slide 10): tổng moment cùng chiều kim đồng hồ bằng tổng moment ngược chiều kim đồng hồ, ΣM = 0; quay lại giải thích câu nói của Archimedes.",
+            en: "T finalises the principle of moments (slide 10): the sum of the clockwise moments equals the sum of the anticlockwise moments, ΣM = 0; T goes back to explain Archimedes' saying.",
+            noi: [["At equilibrium, the sum of the clockwise moments equals the sum of the anticlockwise moments.", "Khi cân bằng, tổng moment theo chiều kim đồng hồ bằng tổng moment ngược chiều kim đồng hồ."]] }
         } },
-      { ten: { vi: "Luyện tập 1: Bập bênh và ôn nhanh cuối tiết 1", en: "Practice 1: the seesaw and a quick review" }, slide: [11, 12], tiet: 1,
+      { ten: { vi: "Luyện tập 1: Bập bênh và ôn nhanh cuối tiết 1", en: "Practice 1: the seesaw and a quick review" }, slide: [12, 13], tiet: 1,
         mucTieu: { vi: "Vận dụng quy tắc moment giải bài toán bập bênh; củng cố khái niệm cánh tay đòn, moment lực.", en: "Use the principle of moments for a seesaw problem; consolidate the moment arm and the moment." },
         noiDung: { vi: "Bập bênh P₁ = 200 N, P₂ = 300 N, d₂ = 1 m → d₁ = 1,5 m; câu hỏi 10 N·m, 20 cm → 50 N; trò Đúng/Sai 4 câu (phần thêm).", en: "A seesaw: P₁ = 200 N, P₂ = 300 N, d₂ = 1 m → d₁ = 1.5 m; 10 N·m at 20 cm → 50 N; a four-statement True/False game (extra)." },
         sanPham: { vi: "Lời giải d₁ = 1,5 m; đáp án 50 N; câu trả lời Đúng/Sai có sửa câu sai.", en: "d₁ = 1.5 m; 50 N; True/False answers with the false statements corrected." },
         toChuc: {
-          chuyenGiao: "GV giao câu a, b bài bập bênh cho cá nhân (slide 11); tổ chức trò Đúng/Sai bằng thẻ (slide 12) nếu còn giờ.",
-          thucHien: "Học sinh tự giải 3 phút, so với bạn bên cạnh; giơ thẻ Đúng/Sai trong 15 giây mỗi câu.",
-          baoCao: "Một học sinh trình bày lời giải; học sinh sửa các câu sai bằng tiếng Anh.",
-          ketLuan: "GV chốt: người nhẹ hơn phải ngồi xa trục hơn; giao chuẩn bị tiết 2 (ngẫu lực, điều kiện cân bằng)."
+          chuyenGiao: { vi: "GV giao câu a, b bài bập bênh cho cá nhân (slide 12); tổ chức trò Đúng/Sai bằng thẻ (slide 13) nếu còn giờ.",
+            en: "T gives parts a and b of the seesaw problem to individual Ss (slide 12); if there is time, T runs the True/False card game (slide 13).",
+            noi: [["Solve the seesaw problem on your own. You have three minutes.", "Tự giải bài bập bênh. Các em có ba phút."]] },
+          thucHien: { vi: "Học sinh tự giải 3 phút, so với bạn bên cạnh; giơ thẻ Đúng/Sai trong 15 giây mỗi câu.",
+            en: "Ss work individually for 3 minutes and compare with a partner; they show True/False cards, 15 seconds for each statement.",
+            noi: [["Compare your answer with your partner.", "So đáp số với bạn bên cạnh."], ["Show me your card: true or false?", "Giơ thẻ: đúng hay sai?"]] },
+          baoCao: { vi: "Một học sinh trình bày lời giải; học sinh sửa các câu sai bằng tiếng Anh.",
+            en: "One S presents the solution; Ss correct the false statements in English.",
+            noi: [["Why is it false? Can you correct it?", "Vì sao sai? Em sửa lại được không?"]] },
+          ketLuan: { vi: "GV chốt: người nhẹ hơn phải ngồi xa trục hơn; giao chuẩn bị tiết 2 (ngẫu lực, điều kiện cân bằng).",
+            en: "T concludes: the lighter person must sit farther from the pivot; T asks Ss to prepare for period 2 (couples, conditions of equilibrium).",
+            noi: [["The lighter child must sit farther from the pivot.", "Bạn nhẹ hơn phải ngồi xa điểm tựa hơn."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức 3: Ngẫu lực và moment ngẫu lực", en: "Couples and the moment of a couple" }, slide: [13, 14], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức 3: Ngẫu lực và moment ngẫu lực", en: "Couples and the moment of a couple" }, slide: [14, 15], tiet: 2,
         mucTieu: { vi: "Nêu định nghĩa ngẫu lực; hiểu ngẫu lực chỉ làm vật quay, không tịnh tiến; tính moment ngẫu lực M = F·d.", en: "Define a couple; understand that a couple only turns an object; calculate the moment of a couple M = F·d." },
         noiDung: { vi: "Ví dụ vô lăng, vòi nước, tua vít; phiếu học tập số 4: M = F(d₁ + d₂) = F·d, không phụ thuộc trục quay; vô lăng 15 N, d = 0,4 m → 6 N·m.", en: "Steering wheels, taps and screwdrivers; worksheet No. 4: M = F(d₁ + d₂) = F·d, independent of the axis; a steering wheel 15 N, d = 0.4 m → 6 N·m." },
         sanPham: { vi: "Định nghĩa ngẫu lực, công thức moment ngẫu lực; đáp số 6 N·m; ví dụ ngẫu lực trong đời sống.", en: "The definition of a couple and its moment; 6 N·m; real-life examples of couples." },
         toChuc: {
-          chuyenGiao: "GV cho học sinh quan sát ảnh vô lăng, tua vít, nêu đặc điểm hai lực (slide 13); giao phiếu học tập số 4 theo nhóm (slide 14).",
-          thucHien: "Nhóm chứng minh M = F·d với trục quay bất kì, tính moment vô lăng.",
-          baoCao: "Đại diện nhóm trình bày; lớp trả lời vì sao vô lăng to dễ quay hơn.",
-          ketLuan: "GV chốt định nghĩa ngẫu lực và M = F·d (d là khoảng cách giữa hai giá)."
+          chuyenGiao: { vi: "GV cho học sinh quan sát ảnh vô lăng, tua vít, nêu đặc điểm hai lực (slide 14); giao phiếu học tập số 4 theo nhóm (slide 15).",
+            en: "T shows pictures of a steering wheel and a screwdriver and asks Ss to describe the two forces (slide 14); T gives Worksheet 4 to groups (slide 15).",
+            noi: [["Look at the two forces on the steering wheel. What do you notice?", "Nhìn hai lực trên vô lăng. Em nhận thấy gì?"], ["Try it: turn your pen with two fingers.", "Thử xem: xoay cây bút bằng hai ngón tay."]] },
+          thucHien: { vi: "Nhóm chứng minh M = F·d với trục quay bất kì, tính moment vô lăng.",
+            en: "Groups show that M = F·d about any axis and calculate the moment on the steering wheel.",
+            noi: [["Add the two moments about the axis. What do you get?", "Cộng hai moment đối với trục quay. Em được gì?"]] },
+          baoCao: { vi: "Đại diện nhóm trình bày; lớp trả lời vì sao vô lăng to dễ quay hơn.",
+            en: "A group representative presents; the class explains why a big steering wheel is easier to turn.",
+            noi: [["Why is a big steering wheel easier to turn?", "Vì sao vô lăng to dễ quay hơn?"]] },
+          ketLuan: { vi: "GV chốt định nghĩa ngẫu lực và M = F·d (d là khoảng cách giữa hai giá).",
+            en: "T finalises the definition of a couple and M = F·d, where d is the distance between the two lines of action.",
+            noi: [["A couple consists of two equal, opposite, parallel forces. It produces rotation only.", "Ngẫu lực gồm hai lực song song, ngược chiều, bằng nhau. Nó chỉ làm vật quay."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức 4: Điều kiện cân bằng tổng quát của vật rắn; bài toán xà ngang", en: "General conditions of equilibrium; the beam problem" }, slide: [15, 16], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức 4: Điều kiện cân bằng tổng quát của vật rắn; bài toán xà ngang", en: "General conditions of equilibrium; the beam problem" }, slide: [16, 17], tiet: 2,
         mucTieu: { vi: "Thảo luận, rút ra hai điều kiện cân bằng của vật rắn; giải bài toán xà ngang trên hai giá đỡ.", en: "Discuss and find the two conditions of equilibrium; solve the beam-on-two-supports problem." },
         noiDung: { vi: "Phiếu học tập số 5: nâng thước (F = 1 N), thanh tựa tường nhẵn (P·d/2 = N_B·h); ΣF⃗ = 0⃗ và ΣM = 0; xà 4 m, P = 200 N, P₁ = 600 N → N_B = 250 N, N_A = 550 N.", en: "Worksheet No. 5: lifting a ruler (F = 1 N), a rod against a smooth wall (P·d/2 = N_B·h); ΣF⃗ = 0⃗ and ΣM = 0; a 4 m beam, P = 200 N, P₁ = 600 N → N_B = 250 N, N_A = 550 N." },
         sanPham: { vi: "Hai điều kiện cân bằng trong vở; lời giải N_A = 550 N, N_B = 250 N và bước kiểm tra bằng moment đối với B.", en: "The two conditions in notebooks; N_A = 550 N, N_B = 250 N and the check with moments about B." },
         toChuc: {
-          chuyenGiao: "GV giao phiếu học tập số 5 cho nhóm (slide 15); sau đó giao bài xà ngang theo cặp (slide 16).",
-          thucHien: "Nhóm thảo luận, chọn trục quay tại điểm có lực chưa biết; cặp đôi giải bài xà ngang, kiểm tra bằng moment đối với B.",
-          baoCao: "Đại diện nhóm nêu hai điều kiện; một cặp trình bày lời giải xà ngang.",
-          ketLuan: "GV chốt: vật rắn cân bằng khi ΣF⃗ = 0⃗ và ΣM = 0 đối với điểm bất kì; mẹo chọn trục qua điểm có lực chưa biết."
+          chuyenGiao: { vi: "GV giao phiếu học tập số 5 cho nhóm (slide 16); sau đó giao bài xà ngang theo cặp (slide 17).",
+            en: "T gives Worksheet 5 to groups (slide 16), then gives the beam problem to pairs (slide 17).",
+            noi: [["Discuss Worksheet 5 in your group.", "Thảo luận Phiếu học tập số 5 theo nhóm."], ["Solve the beam problem in pairs. Take moments about A.", "Giải bài xà ngang theo cặp. Lấy moment đối với A."]] },
+          thucHien: { vi: "Nhóm thảo luận, chọn trục quay tại điểm có lực chưa biết; cặp đôi giải bài xà ngang, kiểm tra bằng moment đối với B.",
+            en: "Groups discuss and choose the axis at the point where an unknown force acts; pairs solve the beam problem and check it with moments about B.",
+            noi: [["Choose the point where the unknown force acts. Its moment is zero.", "Chọn điểm có lực chưa biết. Moment của nó bằng không."]] },
+          baoCao: { vi: "Đại diện nhóm nêu hai điều kiện; một cặp trình bày lời giải xà ngang.",
+            en: "A group representative states the two conditions; one pair presents the beam solution.",
+            noi: [["What are the two conditions of equilibrium of a rigid body?", "Hai điều kiện cân bằng của vật rắn là gì?"]] },
+          ketLuan: { vi: "GV chốt: vật rắn cân bằng khi ΣF⃗ = 0⃗ và ΣM = 0 đối với điểm bất kì; mẹo chọn trục qua điểm có lực chưa biết.",
+            en: "T concludes: a rigid body is in equilibrium when ΣF⃗ = 0⃗ and ΣM = 0 about any point; tip: take moments about the point where an unknown force acts.",
+            noi: [["A rigid body is in equilibrium when both the resultant force and the resultant moment are zero.", "Vật rắn cân bằng khi cả hợp lực và tổng moment đều bằng không."]] }
         } },
-      { ten: { vi: "Hoạt động năng lực số và tích hợp AI: báo cáo số, hệ AI giữ cân bằng", en: "Digital skills and AI: a digital report and an AI balancing system" }, slide: [17, 18], tiet: 2,
+      { ten: { vi: "Hoạt động năng lực số và tích hợp AI: báo cáo số, hệ AI giữ cân bằng", en: "Digital skills and AI: a digital report and an AI balancing system" }, slide: [18, 19], tiet: 2,
         mucTieu: { vi: "Đánh giá nội dung số bằng kiến thức vật lí (1.2.NC1b); cộng tác trực tuyến (2.4.NC1a); vẽ sơ đồ số (3.1.NC1a); đề xuất phương án gimbal (NLd) và phân tích an toàn của hệ AI cân bằng (NLa).", en: "Judge digital content with physics (1.2.NC1b); collaborate online (2.4.NC1a); make digital diagrams (3.1.NC1a); suggest a gimbal design (NLd) and discuss the safety of AI balancing systems (NLa)." },
         noiDung: { vi: "Báo cáo nhóm “Moment lực và ngẫu lực quanh em” trên Google Docs/Padlet; câu hỏi video mở cửa sát bản lề; sơ đồ khối hệ tự cân bằng; gimbal 2 N lệch 2 cm → 0,04 N·m; chọn phương án A hay B; an toàn.", en: "A group report “Moments and couples around us” on Google Docs/Padlet; the door-near-the-hinge video question; a self-balancing block diagram; a 2 N phone 2 cm off-axis → 0.04 N·m; design A or B; safety." },
         sanPham: { vi: "Kế hoạch báo cáo nhóm (hoàn thành ở nhà trong 1 tuần); câu trả lời đánh giá video; lựa chọn phương án A kèm lí do; ý kiến về an toàn.", en: "A group report plan (finished at home within a week); the video judgement; design A with reasons; ideas about safety." },
         toChuc: {
-          chuyenGiao: "GV giao nhiệm vụ báo cáo số và làm mẫu 4 phút (slide 17); chiếu sơ đồ hệ AI giữ cân bằng, giao câu hỏi thiết kế gimbal và an toàn (slide 18).",
-          thucHien: "Nhóm phân công trên tài liệu chung; cặp đôi tính moment 0,04 N·m, thảo luận chọn phương án.",
-          baoCao: "Một vài cặp nêu phương án và lí do; lớp thảo luận vì sao không tin hoàn toàn vào hệ AI.",
-          ketLuan: "GV chốt: dùng vật lí để kiểm tra nội dung số; hệ AI giữ cân bằng thực hiện ΣM = 0 liên tục nhưng cần kiểm tra, dự phòng và con người giám sát."
+          chuyenGiao: { vi: "GV giao nhiệm vụ báo cáo số và làm mẫu 4 phút (slide 18); chiếu sơ đồ hệ AI giữ cân bằng, giao câu hỏi thiết kế gimbal và an toàn (slide 19).",
+            en: "T sets the digital report task and models it for 4 minutes (slide 18); T shows the diagram of an AI balancing system and asks the gimbal design and safety questions (slide 19).",
+            noi: [["Not every video on the internet is correct. Use physics to check it.", "Không phải video nào trên mạng cũng đúng. Hãy dùng vật lí để kiểm tra."], ["Discuss in pairs: design A or design B?", "Thảo luận theo cặp: chọn phương án A hay B?"]] },
+          thucHien: { vi: "Nhóm phân công trên tài liệu chung; cặp đôi tính moment 0,04 N·m, thảo luận chọn phương án.",
+            en: "Groups share out the work in a shared document; pairs calculate the moment of 0.04 N·m and discuss which design to choose.",
+            noi: [["Share the document with your group and your teacher.", "Chia sẻ tài liệu với nhóm và giáo viên."]] },
+          baoCao: { vi: "Một vài cặp nêu phương án và lí do; lớp thảo luận vì sao không tin hoàn toàn vào hệ AI.",
+            en: "A few pairs give their choice and reasons; the class discusses why we should not trust an AI system completely.",
+            noi: [["Which design do you choose? Why?", "Em chọn phương án nào? Vì sao?"], ["Should we trust an AI balancing system completely?", "Có nên tin hoàn toàn hệ AI giữ cân bằng không?"]] },
+          ketLuan: { vi: "GV chốt: dùng vật lí để kiểm tra nội dung số; hệ AI giữ cân bằng thực hiện ΣM = 0 liên tục nhưng cần kiểm tra, dự phòng và con người giám sát.",
+            en: "T concludes: use physics to check digital content; an AI balancing system keeps ΣM = 0 all the time, but it needs testing, a backup and human supervision.",
+            noi: [["The goal of the gimbal is simple: the sum of the moments is zero.", "Mục tiêu của gimbal rất đơn giản: tổng moment bằng không."]] }
         } },
-      { ten: { vi: "Luyện tập – vận dụng: Fishing game, moment lực quanh em, ghép thẻ, tổng kết", en: "Practice and application: Fishing game, moments around us, matching cards, summary" }, slide: [19, 23], tiet: 2,
+      { ten: { vi: "Luyện tập – vận dụng: Fishing game, moment lực quanh em, ghép thẻ, tổng kết", en: "Practice and application: Fishing game, moments around us, matching cards, summary" }, slide: [20, 24], tiet: 2,
         mucTieu: { vi: "Củng cố moment lực, quy tắc moment, ngẫu lực, điều kiện cân bằng; liên hệ thực tế; giao nhiệm vụ về nhà.", en: "Consolidate moments, the principle of moments, couples and equilibrium; link to real life; set homework." },
         noiDung: { vi: "Trò Fishing game 8 câu + ô may mắn (đáp án C, A, D, A, B, A, C, A); tay nắm cửa, cờ lê, kìm cắt dây; ghép thẻ thuật ngữ (phần thêm); sơ đồ tổng kết; bài về nhà bập bênh (1 m).", en: "Fishing game: 8 questions + a lucky box (C, A, D, A, B, A, C, A); door handles, spanners, pliers; term-matching cards (extra); the summary; seesaw homework (1 m)." },
         sanPham: { vi: "Điểm của các đội; giải thích ví dụ thực tế bằng M = F·d; bài tập về nhà ghi trong vở.", en: "Team scores; real-life examples explained with M = F·d; homework in notebooks." },
         toChuc: {
-          chuyenGiao: "GV chia 4 đội chơi Fishing game (slide 19); chiếu ví dụ thực tế và câu hỏi kìm cắt dây (slide 20); ghép thẻ nếu còn giờ (slide 21); tổng kết, giao bài về nhà (slide 22–23).",
-          thucHien: "Các đội chọn ô, trả lời trong thời gian quy định; học sinh nêu thêm ví dụ ở nhà; ghép thuật ngữ Anh – Việt.",
-          baoCao: "Đội trả lời, GV mở đáp án và hỏi lại bằng tiếng Anh; học sinh nhắc lại hai điều kiện cân bằng.",
-          ketLuan: "GV tổng kết bốn mục I–IV, nhận xét tiết học; giao hoàn thành báo cáo nhóm, bài bập bênh và chuẩn bị Bài 22. Thực hành: Tổng hợp lực."
+          chuyenGiao: { vi: "GV chia 4 đội chơi Fishing game (slide 20); chiếu ví dụ thực tế và câu hỏi kìm cắt dây (slide 21); ghép thẻ nếu còn giờ (slide 22 – kiểm tra nhanh 5 từ khoá của bảng từ vựng; hết giờ thì dùng phiếu ra lớp); tổng kết, giao bài về nhà (slide 23–24).",
+            en: "T divides the class into 4 teams for the Fishing game (slide 20); T shows real-life examples and the pliers question (slide 21); if there is time, T runs the card-matching game (slide 22 – a quick check of 5 key words from the vocabulary list; otherwise the exit ticket checks them); T summarises and gives homework (slides 23–24).",
+            noi: [["Let's go fishing! Each team catches a fish and answers the question.", "Cùng câu cá nào! Mỗi đội câu một con cá và trả lời câu hỏi."], ["Match each English word with its Vietnamese meaning.", "Ghép mỗi từ tiếng Anh với nghĩa tiếng Việt."]] },
+          thucHien: { vi: "Các đội chọn ô, trả lời trong thời gian quy định; học sinh nêu thêm ví dụ ở nhà; ghép thuật ngữ Anh – Việt.",
+            en: "Teams choose a box and answer within the time limit; Ss give more examples from home; they match the English terms with the Vietnamese ones.",
+            noi: [["You have twenty seconds for each question.", "Mỗi câu có hai mươi giây."], ["Give one more example from your home.", "Nêu thêm một ví dụ ở nhà em."]] },
+          baoCao: { vi: "Đội trả lời, GV mở đáp án và hỏi lại bằng tiếng Anh; học sinh nhắc lại hai điều kiện cân bằng.",
+            en: "A team answers; T shows the answer and asks again in English; Ss repeat the two conditions of equilibrium.",
+            noi: [["Why should you put the wire close to the pivot of the pliers?", "Vì sao nên đặt sợi dây sát chốt kìm?"]] },
+          ketLuan: { vi: "GV tổng kết bốn mục I–IV, nhận xét tiết học; giao hoàn thành báo cáo nhóm, bài bập bênh và chuẩn bị Bài 22. Thực hành: Tổng hợp lực.",
+            en: "T summarises Parts I–IV and gives feedback on the lesson; T asks Ss to finish the group report and the seesaw homework and to prepare for Lesson 22, Practical: Adding forces.",
+            noi: [["Let's sum up: moment, principle of moments, couple and the two conditions of equilibrium.", "Cùng tổng kết: moment lực, quy tắc moment, ngẫu lực và hai điều kiện cân bằng."], ["Write down your homework. See you next lesson!", "Ghi bài tập về nhà. Hẹn gặp lại buổi sau!"]] }
         } }
     ]
   },
@@ -143,7 +294,7 @@ window.BAI_GIANG = {
         ["Take out a ruler and a calculator.", "Các em lấy thước kẻ và máy tính cầm tay ra."]
       ],
       tu: [["moment of a force", "/ˈməʊmənt əv ə fɔːs/", "moment lực"], ["equilibrium", "/ˌiːkwɪˈlɪbriəm/", "trạng thái cân bằng"], ["rigid body", "/ˈrɪdʒɪd ˈbɒdi/", "vật rắn"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 20). Tiết 1: khởi động Archimedes, I. Moment lực (cánh tay đòn, búa nhổ đinh, M = F·d, thước OA), II. Quy tắc moment lực (thí nghiệm đĩa moment, mô phỏng PhET và video, bập bênh) (slide 1–12). Tiết 2: III. Ngẫu lực, IV. Điều kiện cân bằng tổng quát, xà ngang, hoạt động năng lực số và AI, trò chơi Fishing game, vận dụng, tổng kết (slide 13–22; slide 10, 12 và 21 là phần thêm). Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 20). Tiết 1: từ vựng (slide 4), khởi động Archimedes, I. Moment lực (cánh tay đòn, búa nhổ đinh, M = F·d, thước OA), II. Quy tắc moment lực (thí nghiệm đĩa moment, mô phỏng PhET và video, bập bênh) (slide 1–13). Tiết 2: III. Ngẫu lực, IV. Điều kiện cân bằng tổng quát, xà ngang, hoạt động năng lực số và AI, trò chơi Fishing game, vận dụng, tổng kết (slide 14–23; slide 11, 13 và 22 là phần thêm). Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -196,12 +347,49 @@ window.BAI_GIANG = {
       hoiGV: [["Have you seen a phone gimbal or a self-balancing scooter?", "Em đã thấy tay cầm chống rung điện thoại hay xe tự cân bằng chưa?", "Free answer (học sinh tự trả lời)."]],
       lenh: [["Look at the table. Which task sounds fun to you?", "Nhìn bảng. Nhiệm vụ nào em thấy thú vị?"]],
       tu: [["drone", "/drəʊn/", "máy bay không người lái"], ["gimbal", "/ˈdʒɪmbl/", "tay cầm chống rung (gimbal)"], ["sensor", "/ˈsensə(r)/", "cảm biến"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 17 (đánh giá video, vẽ sơ đồ, báo cáo nhóm) và slide 18 (hệ AI giữ cân bằng)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 18 (đánh giá video, vẽ sơ đồ, báo cáo nhóm) và slide 19 (hệ AI giữ cân bằng)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["moment of a force", "moment lực", "The moment of a force measures its turning effect about a pivot."],
+            ["lever arm / moment arm", "cánh tay đòn", "The lever arm is the perpendicular distance from the pivot to the line of action of the force."],
+            ["axis of rotation", "trục quay", "A seesaw turns about a fixed axis of rotation."],
+            ["turning effect", "tác dụng làm quay", "A moment produces a turning effect on the object it acts on."],
+            ["clockwise", "theo chiều kim đồng hồ", "Turning a steering wheel to the right produces a clockwise moment."],
+            ["anticlockwise", "ngược chiều kim đồng hồ", "Turning a steering wheel to the left produces an anticlockwise moment."],
+            ["principle of moments", "quy tắc moment lực", "The principle of moments states that, at equilibrium, the sum of the clockwise moments equals the sum of the anticlockwise moments."],
+            ["couple", "ngẫu lực", "A couple consists of two equal, opposite, parallel forces that produce rotation only, with no resultant force."],
+            ["rigid body", "vật rắn", "A rigid body keeps its shape and does not deform under the forces applied to it."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Moment của lực bằng độ lớn của lực nhân với cánh tay đòn.”", en: "Useful language: “The moment of the force equals the force times the lever arm.”" },
+          { vi: "Mẫu câu: “Lực này tạo moment theo chiều kim đồng hồ / ngược chiều kim đồng hồ đối với trục quay.”", en: "Useful language: “This force produces a clockwise / an anticlockwise moment about the pivot.”" },
+          { vi: "Mẫu câu: “Thanh cân bằng vì tổng moment theo chiều kim đồng hồ bằng tổng moment ngược chiều kim đồng hồ.”", en: "Useful language: “The bar is balanced because the sum of the clockwise moments equals the sum of the anticlockwise moments.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: moment, anticlockwise, axis of rotation, couple.", "Nghe và nhắc lại: moment, anticlockwise, axis of rotation, couple."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “cánh tay đòn”?", "Từ nào có nghĩa là “cánh tay đòn”?", "Lever arm (or moment arm)."], ["Do the hands of a clock turn clockwise or anticlockwise?", "Kim đồng hồ quay theo chiều kim đồng hồ hay ngược chiều?", "Clockwise (theo chiều kim đồng hồ)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["moment", "/ˈməʊmənt/", "moment"], ["anticlockwise", "/ˌæntiˈklɒkwaɪz/", "ngược chiều kim đồng hồ"], ["axis of rotation", "/ˈæksɪs əv rəʊˈteɪʃn/", "trục quay"], ["couple", "/ˈkʌpl/", "ngẫu lực"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (moment /ˈməʊmənt/, anticlockwise, axis); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 22, phần thêm – nếu hết giờ thì dùng câu hỏi từ vựng của phiếu ra lớp, mục IV của KHBD). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 15 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất; bài giảng dùng “moment arm”, tài liệu ghi “lever arm / moment arm” – hai cách gọi như nhau."
     },
 
     /* ===== 4. Khởi động ===== */
     {
-      phut: 4,
+      phut: 3,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "“Hãy cho tôi một điểm tựa, tôi sẽ nhấc bổng Trái Đất”", en: "“Give me a place to stand, and I will move the Earth”" },
       khoi: [
@@ -225,7 +413,7 @@ window.BAI_GIANG = {
       hoiGV: [["Where do you hold a long-handled spanner to undo a tight nut?", "Muốn mở ốc chặt, em cầm cờ lê ở đâu?", "At the end of the handle (ở cuối cán)."]],
       lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh một phút."]],
       tu: [["lever", "/ˈliːvə(r)/", "đòn bẩy"], ["pivot", "/ˈpɪvət/", "điểm tựa"]],
-      meo: "Theo PowerPoint của thầy, slide mở đầu “Archimedes (287 – 212 TCN) … Hãy cho tôi một điểm tựa, tôi sẽ nhấc bổng Trái Đất”. Câu tiếng Anh là cách dịch thông dụng của câu nói này. Chưa giải thích – để học sinh nêu giả thuyết."
+      meo: "Theo PowerPoint của thầy, slide mở đầu “Archimedes (287 – 212 TCN) … Hãy cho tôi một điểm tựa, tôi sẽ nhấc bổng Trái Đất”. Câu tiếng Anh là cách dịch thông dụng của câu nói này. Chưa giải thích – để học sinh nêu giả thuyết. Rà soát theo tài liệu tập huấn (13/12/2026): giảm từ 4 còn 3 phút (thảo luận cặp 1 phút, gọi 2 cặp trả lời) để dành 4 phút cho slide từ vựng (slide 4) mà tiết 1 vẫn không quá 45 phút."
     },
 
     /* ===== 5. I.1 Tác dụng làm quay – cánh tay đòn ===== */
@@ -721,7 +909,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which fish do you choose?", "Đội em chọn con cá số mấy?", ""]],
       lenh: [["You have twenty seconds for each question.", "Mỗi câu có hai mươi giây."]],
       tu: [["fishing", "/ˈfɪʃɪŋ/", "câu cá"], ["catch", "/kætʃ/", "bắt được"]],
-      meo: "Theo PowerPoint của thầy, trò “Fishing game” (10 câu; ở đây dùng 8 câu trắc nghiệm + 1 ô may mắn; câu điền từ “moment lực” và câu “phát biểu không đúng về ngẫu lực” đã đặt ở slide 9 và slide 14). Đáp án đối chiếu PowerPoint: C, A, D, A, B, A, C, A – đã kiểm tra lại."
+      meo: "Theo PowerPoint của thầy, trò “Fishing game” (10 câu; ở đây dùng 8 câu trắc nghiệm + 1 ô may mắn; câu điền từ “moment lực” và câu “phát biểu không đúng về ngẫu lực” đã đặt ở slide 10 và slide 15). Đáp án đối chiếu PowerPoint: C, A, D, A, B, A, C, A – đã kiểm tra lại."
     },
 
     /* ===== 20. Vận dụng ===== */
@@ -767,12 +955,12 @@ window.BAI_GIANG = {
           loai: "ghepThe",
           cap: [
             ["moment of a force", "moment lực"],
-            ["moment arm", "cánh tay đòn"],
+            ["lever arm / moment arm", "cánh tay đòn"],
             ["line of action", "giá của lực"],
             ["axis of rotation", "trục quay"],
             ["couple", "ngẫu lực"],
             ["principle of moments", "quy tắc moment lực"],
-            ["rigid body", "vật rắn"],
+            ["pivot", "điểm tựa"],
             ["equilibrium", "trạng thái cân bằng"]
           ]
         } }
@@ -781,7 +969,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the difference between a moment arm and the length of a handle?", "Cánh tay đòn khác chiều dài cán thế nào?", "The moment arm is measured to the line of action, at right angles (đo vuông góc đến giá lực)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép"]],
-      meo: "Phần thêm, dùng khi còn giờ. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Phần thêm, dùng khi còn giờ. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): đây là bước kiểm tra nhanh từ vựng cuối bài – 5 cặp lấy đúng từ khoá và nghĩa của bảng từ vựng slide 4 (moment of a force, lever arm / moment arm, axis of rotation, principle of moments, couple); thay cặp “rigid body” bằng “pivot” để giữ 5 từ khoá. Hết giờ thì kiểm tra từ vựng bằng phiếu ra lớp."
     },
 
     /* ===== 22. Tổng kết ===== */
@@ -798,7 +986,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành báo cáo nhóm trên Google Docs/Padlet: 2 video đã đánh giá, ví dụ ngẫu lực, sơ đồ cánh tay đòn (slide 17).", en: "Finish the group report on Google Docs/Padlet: 2 judged videos, examples of couples, a moment-arm diagram (slide 17)." },
+          { vi: "Hoàn thành báo cáo nhóm trên Google Docs/Padlet: 2 video đã đánh giá, ví dụ ngẫu lực, sơ đồ cánh tay đòn (slide 18).", en: "Finish the group report on Google Docs/Padlet: 2 judged videos, examples of couples, a moment-arm diagram (slide 18)." },
           { vi: "Bập bênh: người 250 N ngồi cách trục 1,2 m. Người 300 N phải ngồi cách trục bao xa để cân bằng? (Đáp số: 1 m)", en: "Seesaw: a 250 N person sits 1.2 m from the pivot. How far must a 300 N person sit to balance? (Answer: 1 m)" },
           { vi: "Chuẩn bị Bài 22. Thực hành: Tổng hợp lực – đọc mục đích, dụng cụ, các bước tiến hành.", en: "Prepare Lesson 22. Practical: Adding forces – read the aims, equipment and steps." }
         ] }

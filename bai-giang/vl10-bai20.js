@@ -17,16 +17,17 @@
    - Ví dụ 2 (hộp trượt trên tấm gỗ dài 2 m): PowerPoint mất phần tính thời gian; đã tính lại a ≈ 3,20 m/s², t = √(2L/a) ≈ 1,12 s.
    - PowerPoint xếp Ví dụ 2 dưới mục “2. Bài toán xác định lực khi biết gia tốc”, nhưng thực chất là bài toán biết lực, tìm chuyển động;
      slide ghi đúng dạng và giữ thứ tự của PowerPoint.
-   - Ví dụ hệ vật qua ròng rọc (slide 14) là ví dụ bổ sung theo yêu cầu cần đạt của Phụ lục I (số liệu tự đặt, đã tính lại), không có trong PowerPoint.
+   - Ví dụ hệ vật qua ròng rọc (slide 15) là ví dụ bổ sung theo yêu cầu cần đạt của Phụ lục I (số liệu tự đặt, đã tính lại), không có trong PowerPoint.
    - Slide thang máy (thêm) lấy ví dụ của trang bài học (g = 10 m/s²), không có trong PowerPoint.
    Rà soát 13/12/2026: đối chiếu đề và đáp số Bài tập 1–4 trang 82 SGK (lời giải vietjack.com): khớp (0,57 m/s²; 2,35 m/s², 4,7 m;
      20,3 N; 1,04 m/s², 30 N); tính lại mọi phép tính khác: đúng. Sửa hình: keo-chech.svg (F_ms dài bằng F cos α vì trượt đều),
      hai-vat.svg (F_ms2 = 2·F_ms1, ngắn hơn T), rong-roc.svg (T < P₂, F_ms < T, hai lực căng bằng nhau; viewBox cao 460);
-     mat-phang-nghieng.svg (bản sao bỏ số liệu ví dụ khác, tiêu đề song ngữ). Thêm slide 15 (thí nghiệm, them): PhET
+     mat-phang-nghieng.svg (bản sao bỏ số liệu ví dụ khác, tiêu đề song ngữ). Thêm slide 16 (thí nghiệm, them): PhET
      “Forces and Motion: Basics” và video Dot Physics “Three Physics Methods to Measure the Coefficient of Friction”
-     (rKUv8me-pKo); slide 16 bước 5 trỏ về slide 15. Thêm lenh slide 3, 18; thêm khbd (7 hoạt động).
-     Từ slide 16 trở đi số slide tăng 1 so với bản trước. Thầy xem lại: nội dung chi tiết video Dot Physics (mới kiểm tra tiêu đề);
-     thao tác màn hình Acceleration của PhET. */
+     (rKUv8me-pKo); slide 17 bước 5 trỏ về slide 16. Thêm lenh slide 3, 19; thêm khbd (7 hoạt động).
+     Từ slide 17 trở đi số slide tăng 1 so với bản trước. Thầy xem lại: nội dung chi tiết video Dot Physics (mới kiểm tra tiêu đề);
+     thao tác màn hình Acceleration của PhET.
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl10-bai20",
   tomTat: "../#/bai/bai-20-mot-so-vi-du-ve-cach-giai-cac-bai-toan-thuoc-phan-dong-luc-hoc",
@@ -37,7 +38,7 @@ window.BAI_GIANG = {
     thoiLuong: "2 tiết (90 phút) · tuần 19 theo kế hoạch giáo dục",
     thietBi: {
       gv: [
-        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET và video (slide 15) và hoạt động AI (slide 17).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 15) and the AI activity (slide 17)." },
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET và video (slide 16) và hoạt động AI (slide 18).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 16) and the AI activity (slide 18)." },
         { vi: "Bảng phụ hoặc giấy A0 cho 4 nhóm; phiếu học tập Bài tập 1–4 trang 82 SGK; thước, phấn màu để vẽ vectơ lực.", en: "Four group boards or A0 sheets; a worksheet with Problems 1–4 (textbook page 82); a ruler and coloured chalk for force vectors." },
         { vi: "Có thể chuẩn bị: lực kế, khối gỗ, tấm gỗ làm mặt phẳng nghiêng để minh hoạ cách đo hệ số ma sát.", en: "Optional: a force meter, a wooden block and a board as a slope to show how to measure the coefficient of friction." }
       ],
@@ -46,76 +47,221 @@ window.BAI_GIANG = {
         { vi: "Ôn ba định luật Newton, trọng lực, lực ma sát, lực căng (Bài 13–18); mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính).", en: "Review Newton's three laws, weight, friction and tension (Lessons 13–18); one phone or computer with a spreadsheet per group." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10; tài liệu không có bài tương ứng với Bài 20, tổ soạn theo mẫu) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương (Project 1 “Master of Motion – The Physics of Road Safety”, ví dụ tình huống đường ướt: hệ số ma sát giảm từ 0,8 xuống 0,4). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project (Project 1 “Master of Motion – The Physics of Road Safety”, e.g. the wet road: the coefficient of friction falls from 0.8 to 0.4). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá do tổ biên soạn theo mẫu bảng từ vựng trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng).",
+      tuVung: [
+        { tu: "free-body diagram", am: "/ˌfriː ˈbɒdi ˈdaɪəɡræm/", nghia: "sơ đồ lực (hình biểu diễn các lực tác dụng lên vật)", cau: "Before writing any equation, draw a free-body diagram showing all the forces acting on the crate." },
+        { tu: "resultant force / net force", am: "/rɪˈzʌltənt fɔːs/ · /net fɔːs/", nghia: "hợp lực", cau: "The resultant force acting on an object equals its mass times its acceleration." },
+        { tu: "resolve (a force)", am: "/rɪˈzɒlv/", nghia: "phân tích (lực)", cau: "On a slope, we resolve the weight into a component along the slope and a component perpendicular to it." },
+        { tu: "component of a force", am: "/kəmˈpəʊnənt əv ə fɔːs/", nghia: "thành phần của lực", cau: "The component of the weight along the slope is mg sin α." },
+        { tu: "normal force", am: "/ˈnɔːml fɔːs/", nghia: "lực pháp tuyến (phản lực)", cau: "When a crate is pushed horizontally on a level floor, the normal force on it equals its weight." },
+        { tu: "coefficient of friction", am: "/ˌkəʊɪˈfɪʃnt əv ˈfrɪkʃn/", nghia: "hệ số ma sát", cau: "The sliding friction force equals the coefficient of friction times the normal force." },
+        { tu: "inclined plane", am: "/ɪnˈklaɪnd pleɪn/", nghia: "mặt phẳng nghiêng", cau: "A box released from rest on a rough inclined plane slides down with a constant acceleration." },
+        { tu: "tension", am: "/ˈtenʃn/", nghia: "lực căng dây", cau: "The tension in a light inextensible string is the same at both ends." },
+        { tu: "connected objects", am: "/kəˈnektɪd ˈɒbdʒɪkts/", nghia: "hệ vật (các vật liên kết)", cau: "Two blocks joined by a taut string are connected objects, so they move with the same acceleration." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Mô tả các lực tác dụng lên vật", en: "Describing the forces on an object" }, mau: ["There are four forces acting on the crate: the weight, the normal force, the push and friction.", "The normal force acts perpendicular to the surface."] },
+          { chucNang: { vi: "Viết phương trình trên từng trục", en: "Writing the equations on each axis" }, mau: ["Projecting onto the x-axis, we get F minus the friction force equals m times a.", "On the y-axis, the normal force balances the weight, so N equals m g."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The acceleration of the box is … metres per second squared.", "The pulling force must be … newtons."] },
+          { chucNang: { vi: "Giải thích, lập luận", en: "Explaining and justifying" }, mau: ["The acceleration does not depend on the mass because both the driving force and friction are proportional to m.", "The answer must be wrong because it is greater than g sin α."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi trình bày bài tập nhóm, chữa câu Đúng hay sai, chỉ ra lỗi trong câu trả lời của AI và trả lời phiếu ra lớp.", en: "Ss produce English sentences when they present their group problems, correct the true-or-false statements, point out the mistakes in the AI answer and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Ba bước giải bài toán động lực học; ΣF⃗ = m·a⃗ chiếu lên Ox, Oy; hai dạng bài toán (biết lực tìm chuyển động, biết chuyển động tìm lực); mặt ngang, kéo chếch (N = mg − F sin α), mặt phẳng nghiêng a = g(sin α − μ cos α), hệ vật nối bằng dây.", en: "The three steps for a dynamics problem; ΣF⃗ = m·a⃗ projected onto Ox and Oy; the two types of problem (from forces to motion, from motion to forces); a horizontal surface, an angled pull (N = mg − F sin α), an inclined plane a = g(sin α − μ cos α), connected objects." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để mô tả lực, phát biểu phương trình trên từng trục, nêu kết quả có đơn vị và giải thích.", en: "Use the key words and the sentence frames in b) to describe forces, state the equation on each axis, give results with units and explain." },
+        cognition: { vi: "Nhận dạng dạng bài, vẽ sơ đồ lực, chọn trục, phân tích lực, giải hệ phương trình; kiểm tra tính hợp lí của kết quả (giới hạn a ≤ g sin α, lời giải của AI).", en: "Recognise the type of problem, draw free-body diagrams, choose axes, resolve forces and solve simultaneous equations; check whether results are reasonable (the limit a ≤ g sin α, the AI solution)." },
+        culture: { vi: "Đời sống: đẩy, kéo thùng hàng, dốc trượt, thang máy; trung thực khi đối chiếu kết quả với thí nghiệm; tỉnh táo, có trách nhiệm khi dùng ứng dụng giải toán AI.", en: "Everyday life: pushing and pulling boxes, slides and slopes, lifts; honesty when comparing results with experiments; careful and responsible use of AI maths solvers." }
+      },
+      phieu: {
+        tomTat: [
+          "To solve a dynamics problem: (1) choose the object and draw a free-body diagram with all the forces acting on it; (2) choose perpendicular axes Ox and Oy, write Newton's second law ΣF⃗ = m·a⃗ and project it onto each axis; (3) solve the equations for the acceleration or the force.",
+          "Type 1: from the forces, find the acceleration, then the velocity, distance or time. Type 2: from the motion, find the acceleration, then the force.",
+          "On a horizontal surface with a horizontal pull, N = mg and the sliding friction is F = μN = μmg. On a rough inclined plane, the weight is resolved into mg sin α along the slope and mg cos α perpendicular to it, so a = g(sin α − μ cos α).",
+          "Objects joined by a light inextensible string have the same acceleration, and the tension is the same at both ends of the string."
+        ],
+        viDu: {
+          de: "A 20 kg box at rest on a horizontal floor is pulled by a horizontal force of 80 N. The coefficient of sliding friction between the box and the floor is 0.3. Take g = 10 m/s². (a) Calculate the acceleration of the box. (b) Calculate its velocity after 3 s.",
+          buoc: [
+            "Step 1 – Identify the known values and draw the forces: m = 20 kg, F = 80 N, μ = 0.3, g = 10 m/s², v₀ = 0, t = 3 s. Four forces act on the box: weight P, normal force N, pull F and friction F_ms.",
+            "Step 2 – Write the equations: Oy: N − mg = 0, so N = mg; Ox: F − μN = ma, so a = (F − μmg)/m; then v = v₀ + at.",
+            "Step 3 – Substitute and conclude: N = 20 × 10 = 200 N; F_ms = 0.3 × 200 = 60 N; a = (80 − 60)/20 = 1 m/s². v = 0 + 1 × 3 = 3 m/s. The box accelerates at 1 m/s² and reaches 3 m/s after 3 s."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "A person pushes a box horizontally across a rough horizontal floor. How many forces act on the box?", chon: ["2", "3", "4", "5"], dung: 2, dap: "C. Four forces: the weight, the normal force, the push and friction." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["free-body diagram", "sơ đồ lực"], ["resultant force", "hợp lực"], ["inclined plane", "mặt phẳng nghiêng"], ["tension", "lực căng dây"]], dap: "1 – sơ đồ lực; 2 – hợp lực; 3 – mặt phẳng nghiêng; 4 – lực căng dây." },
+          { loai: "dien", de: "Fill in the blanks: On an inclined plane at angle α, the component of the weight along the slope is mg ______ α, and the normal force is N = mg ______ α.", dap: "sin; cos." },
+          { loai: "dungSai", de: "A 10 kg box is pulled across a horizontal floor by a rope at 30° above the horizontal with a force of 50 N. The coefficient of friction is 0.2. Take g = 10 m/s².", y: [
+            { en: "The normal force on the box is 100 N.", dung: false },
+            { en: "The friction force on the box is 15 N.", dung: true },
+            { en: "The horizontal component of the pull is about 43.3 N.", dung: true },
+            { en: "The box moves at a constant velocity.", dung: false }
+          ], dap: "a False: N = mg − F sin 30° = 100 − 25 = 75 N. b True: F_ms = μN = 0.2 × 75 = 15 N. c True: F cos 30° = 50 × 0.866 ≈ 43.3 N. d False: the resultant force is 43.3 − 15 ≈ 28.3 N, so a ≈ 2.83 m/s² – the box speeds up." },
+          { loai: "tinh", de: "A 1 200 kg car starts from rest on a level road and speeds up uniformly to 20 m/s in 10 s. The total resistive force on the car is 600 N. Calculate the driving force of the engine.", dap: "a = (20 − 0)/10 = 2 m/s². Ox: F − 600 = ma → F = 600 + 1 200 × 2 = 3 000 N." },
+          { loai: "tinh", de: "A sledge is released from rest at the top of a snowy slope 20 m long, inclined at 37° to the horizontal (sin 37° ≈ 0.6, cos 37° ≈ 0.8). The coefficient of friction is 0.1. Take g = 10 m/s². Calculate (a) the acceleration of the sledge, (b) the time it takes to reach the bottom.", dap: "(a) a = g(sin α − μ cos α) = 10 × (0.6 − 0.1 × 0.8) = 5.2 m/s². (b) L = ½at² → t = √(2L/a) = √(40/5.2) ≈ 2.77 s." },
+          { loai: "tinh", de: "Block A (3 kg) lies on a smooth horizontal table. A light inextensible string over a frictionless pulley at the edge of the table joins it to block B (2 kg), which hangs vertically. Take g = 10 m/s². Calculate the acceleration of the blocks and the tension in the string.", dap: "A: T = m_A·a; B: m_B·g − T = m_B·a. Adding: a = m_B·g/(m_A + m_B) = 20/5 = 4 m/s². T = 3 × 4 = 12 N (check with B: 20 − 12 = 8 = 2 × 4 ✓)." },
+          { loai: "giaiThich", de: "A student says: “On the same rough slope, a heavier box always slides down faster because its weight is larger.” Is the student right? Explain using Newton's second law.", dap: "No. The component of the weight along the slope (mg sin α) and the friction force (μmg cos α) are both proportional to m, so a = g(sin α − μ cos α) does not depend on the mass (for the same μ). Both boxes have the same acceleration." }
+        ],
+        nguon: "Phiếu do tổ biên soạn theo mẫu Worksheet (Summary – Worked example – câu hỏi nhiều dạng) trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng với Bài 20); số liệu tự đặt, mọi đáp số đã tính lại."
+      },
+      docCongThuc: [
+        ["ΣF⃗ = m·a⃗", "sigma F vector equals m a vector", "The resultant force equals mass times acceleration (Newton's second law)."],
+        ["F_x = m·a_x", "F x equals m a x", "On the x-axis, the sum of the force components equals mass times the acceleration component."],
+        ["F_ms = μN", "F m s equals mu N", "The sliding friction force equals the coefficient of friction times the normal force."],
+        ["N = mg − F sin α", "N equals m g minus F sine alpha", "With a pull at angle α above the horizontal, the normal force is less than the weight."],
+        ["a = g(sin α − μ cos α)", "a equals g times, sine alpha minus mu cos alpha", "The acceleration of an object sliding down a rough inclined plane."],
+        ["s = ½at²", "s equals a half a t squared", "The distance travelled from rest with constant acceleration."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Vẽ đủ các lực tác dụng LÊN vật khảo sát, không vẽ lực vật tác dụng lên vật khác.", en: "Draws all the forces acting ON the object and none that the object exerts on other objects." },
+          { vi: "Chiếu đúng phương trình lên Ox, Oy; biết khi nào N = mg, khi nào N = mg − F sin α hoặc N = mg cos α.", en: "Projects the equation onto Ox and Oy correctly; knows when N = mg and when N = mg − F sin α or N = mg cos α." },
+          { vi: "Giải đúng, có đơn vị và kiểm tra tính hợp lí của kết quả.", en: "Solves correctly with units and checks whether the result is reasonable." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: free-body diagram, resultant force, normal force, coefficient of friction.", en: "Uses the key words correctly: free-body diagram, resultant force, normal force, coefficient of friction." },
+          { vi: "Đọc đúng công thức (ví dụ “a equals g times, sine alpha minus mu cos alpha”), nói được câu mô tả lực theo mẫu.", en: "Reads formulas aloud correctly (e.g. “a equals g times, sine alpha minus mu cos alpha”) and describes forces using a sentence frame." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết ba bước giải bài toán động lực học bằng tiếng Anh.", en: "Write the three steps for solving a dynamics problem in English." },
+          { vi: "Thùng 2 kg được đẩy bằng lực ngang 10 N trên sàn ngang, μ = 0,2, g = 10 m/s². Tính gia tốc. (Đáp số: 3 m/s²)", en: "A 2 kg box is pushed by a horizontal force of 10 N on a level floor, μ = 0.2, g = 10 m/s². Find its acceleration. (Answer: 3 m/s²)" },
+          { vi: "Viết nghĩa của các từ: free-body diagram, resultant force, normal force, tension.", en: "Write the meanings of: free-body diagram, resultant force, normal force, tension." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và trò chơi “Vòng quay may mắn”", en: "Warm-up: objectives and the lucky wheel" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và trò chơi “Vòng quay may mắn”", en: "Warm-up: objectives and the lucky wheel" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Nắm mục tiêu bài; ôn ba định luật Newton, lực ma sát, khối lượng – quán tính để chuẩn bị giải bài toán động lực học.", en: "Know the objectives; review Newton's laws, friction, mass and inertia before solving dynamics problems." },
         noiDung: { vi: "Mục tiêu theo Phụ lục I, năng lực số, AI; 9 câu hỏi ôn tập trong trò chơi (theo PowerPoint của thầy).", en: "Objectives, digital skills and AI; nine review questions in the game (from the teacher's PowerPoint)." },
         sanPham: { vi: "Câu trả lời 9 câu: F_ms = μmg; μ không đổi; P = mg; đặc điểm lực – phản lực; F tăng thì a tăng; quán tính; khối lượng đặc trưng cho mức quán tính; 10 m/s²; 90 N.", en: "Answers to the nine questions: F_ms = μmg; μ does not change; P = mg; action–reaction features; larger F, larger a; inertia; mass measures inertia; 10 m/s²; 90 N." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu bài và mục tiêu (slide 1–3, khoảng 4 phút); chia lớp 4 đội, phổ biến luật chơi: chọn số, trả lời trong 15 giây, tiếng Anh 2 điểm, tiếng Việt 1 điểm (slide 4).",
-          thucHien: "Các đội lần lượt chọn hộp/số, thảo luận nhanh và trả lời; học sinh dùng máy tính cầm tay cho câu 8, 9.",
-          baoCao: "Đội trả lời; GV mở đáp án, hỏi thêm “Which law explains this?” để học sinh gọi tên định luật Newton.",
-          ketLuan: "GV chốt: gia tốc là cầu nối giữa lực và chuyển động; hôm nay dùng các định luật Newton để giải bài toán theo từng bước."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu bài và mục tiêu, năng lực số và AI (slide 1–3); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4); chia lớp 4 đội, phổ biến luật chơi: chọn số, trả lời trong 15 giây, tiếng Anh 2 điểm, tiếng Việt 1 điểm (slide 5).",
+            en: "T greets the class and introduces the lesson, the objectives, digital skills and AI (slides 1–3); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4); T divides the class into 4 teams and explains the rules (slide 5): choose a number, answer within 15 seconds; an answer in English scores 2 points, in Vietnamese 1 point.",
+            noi: [["Good morning, class. Today we learn how to solve dynamics problems step by step.", "Chào cả lớp. Hôm nay chúng ta học cách giải bài toán động lực học theo từng bước."], ["First, I will hand out a vocabulary list. Take two minutes to read the third column.", "Trước tiên, thầy/cô phát bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Now let's play the lucky wheel. Four teams. Choose a number and answer the question.", "Bây giờ chơi vòng quay may mắn. Bốn đội. Chọn một số và trả lời câu hỏi."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; các đội lần lượt chọn số, thảo luận nhanh và trả lời; học sinh dùng máy tính cầm tay cho câu tính toán.",
+            en: "Ss read the vocabulary list and repeat the words after T; the teams take turns to choose a number, discuss quickly and answer; Ss use calculators for the calculation questions.",
+            noi: [["Listen and repeat: free-body diagram, resultant force, coefficient of friction.", "Nghe và nhắc lại: free-body diagram, resultant force, coefficient of friction."], ["You have fifteen seconds. Discuss with your team.", "Các em có mười lăm giây. Thảo luận với đội."]] },
+          baoCao: { vi: "Đội trả lời; GV mở đáp án, hỏi thêm “Which law explains this?” để học sinh gọi tên định luật Newton.",
+            en: "A team answers; T shows the answer and asks “Which law explains this?” so that Ss name the law.",
+            noi: [["Which law explains this: Newton's first, second or third law?", "Định luật Newton nào giải thích điều này: I, II hay III?"]] },
+          ketLuan: { vi: "GV chốt: gia tốc là cầu nối giữa lực và chuyển động; hôm nay dùng các định luật Newton để giải bài toán theo từng bước.",
+            en: "T concludes: acceleration links forces and motion; today we use Newton's laws to solve problems step by step.",
+            noi: [["Acceleration is the link between forces and motion. Let's use Newton's laws step by step.", "Gia tốc là cầu nối giữa lực và chuyển động. Cùng dùng các định luật Newton theo từng bước."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức 1: Các bước giải bài toán động lực học; dạng 1 – biết lực, tìm gia tốc", en: "The steps for a dynamics problem; type 1 – from forces to acceleration" }, slide: [5, 6], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức 1: Các bước giải bài toán động lực học; dạng 1 – biết lực, tìm gia tốc", en: "The steps for a dynamics problem; type 1 – from forces to acceleration" }, slide: [6, 7], tiet: 1,
         mucTieu: { vi: "Nêu được ba bước giải; vẽ được sơ đồ lực; chuyển phương trình vectơ thành phương trình đại số bằng cách chiếu lên Ox, Oy; giải bài toán biết lực tìm gia tốc.", en: "State the three steps; draw force diagrams; turn the vector equation into algebraic equations on Ox and Oy; find the acceleration from the forces." },
         noiDung: { vi: "Ba bước giải; quy tắc dấu hình chiếu; ví dụ thùng hàng 50 kg, lực đẩy 180 N, μ = 0,25, g = 9,8 m/s².", en: "The three steps; sign rules for components; the 50 kg crate, a 180 N push, μ = 0.25, g = 9.8 m/s²." },
         sanPham: { vi: "Ba bước trong vở; sơ đồ 4 lực; lời giải N = 490 N, F_ms = 122,5 N, a = 1,15 m/s².", en: "The three steps in notebooks; a four-force diagram; N = 490 N, F_ms = 122.5 N, a = 1.15 m/s²." },
         toChuc: {
-          chuyenGiao: "GV trình bày ba bước (slide 5), yêu cầu học sinh chép (“Copy the three steps into your notebook.”); slide 6: giao học sinh vẽ lực trước (“Draw the forces in your notebook first.”), sau đó viết phương trình trên Ox, Oy.",
-          thucHien: "Học sinh làm cá nhân 4 phút, so đáp số với bạn bên cạnh; GV đi quanh lớp kiểm tra sơ đồ lực (chỉ vẽ lực tác dụng LÊN vật).",
-          baoCao: "Một học sinh vẽ sơ đồ lực trên bảng, một học sinh trình bày lời giải; lớp trả lời câu hỏi nhanh về hình chiếu của lực vuông góc với trục.",
-          ketLuan: "GV chốt ba bước và dạng 1: biết lực → tính a → tìm v, s, t; nhấn mạnh N = mg chỉ đúng khi không có lực khác theo phương thẳng đứng."
+          chuyenGiao: { vi: "GV trình bày ba bước (slide 6), yêu cầu học sinh chép (“Copy the three steps into your notebook.”); slide 7: giao học sinh vẽ sơ đồ lực trước (“Draw the forces in your notebook first.”), sau đó viết phương trình trên Ox, Oy.",
+            en: "T presents the three steps (slide 6) and asks Ss to copy them into their notebooks; on slide 7, T asks Ss to draw the free-body diagram first, then write the equations on Ox and Oy.",
+            noi: [["Copy the three steps into your notebook.", "Chép ba bước vào vở."], ["Draw the free-body diagram of the crate first. Then write Newton's second law on each axis.", "Vẽ sơ đồ lực của thùng hàng trước. Sau đó viết định luật II Newton trên từng trục."]] },
+          thucHien: { vi: "Học sinh làm cá nhân 4 phút, so đáp số với bạn bên cạnh; GV đi quanh lớp kiểm tra sơ đồ lực (chỉ vẽ lực tác dụng LÊN vật).",
+            en: "Ss work individually for 4 minutes and check their answers with a partner; T walks around and checks the free-body diagrams (only forces acting ON the object).",
+            noi: [["You have four minutes. Then check your answer with your partner.", "Các em có bốn phút. Sau đó so đáp số với bạn bên cạnh."], ["Only draw the forces acting on the crate.", "Chỉ vẽ các lực tác dụng lên thùng hàng."]] },
+          baoCao: { vi: "Một học sinh vẽ sơ đồ lực trên bảng, một học sinh trình bày lời giải; lớp trả lời câu hỏi nhanh về hình chiếu của lực vuông góc với trục.",
+            en: "One S draws the free-body diagram on the board and another presents the solution; the class answers the quick question about the component of a force perpendicular to an axis.",
+            noi: [["How many forces act on the crate? Name them.", "Có bao nhiêu lực tác dụng lên thùng? Kể tên."], ["What is the component of a force perpendicular to the x-axis?", "Hình chiếu lên Ox của lực vuông góc với trục Ox bằng bao nhiêu?"]] },
+          ketLuan: { vi: "GV chốt ba bước và dạng 1: biết lực → tính a → tìm v, s, t; nhấn mạnh N = mg chỉ đúng khi không có lực khác theo phương thẳng đứng.",
+            en: "T finalises the three steps and type 1: know the forces → find a → find v, s, t; T stresses that N = mg only when no other force acts vertically.",
+            noi: [["Type one: we know the forces, so we find the acceleration first.", "Dạng một: biết các lực, ta tìm gia tốc trước."], ["N equals m g only when no other force acts in the vertical direction.", "N bằng mg chỉ khi không có lực nào khác theo phương thẳng đứng."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức 2: Dạng 2 – biết gia tốc, tìm lực; vật trượt trên mặt phẳng nghiêng", en: "Type 2 – from acceleration to force; an object on an inclined plane" }, slide: [7, 8], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức 2: Dạng 2 – biết gia tốc, tìm lực; vật trượt trên mặt phẳng nghiêng", en: "Type 2 – from acceleration to force; an object on an inclined plane" }, slide: [8, 9], tiet: 1,
         mucTieu: { vi: "Giải bài toán biết chuyển động tìm lực; chọn trục dọc mặt nghiêng, phân tích trọng lực thành P sin α, P cos α; tìm gia tốc và thời gian trượt.", en: "Find a force from the motion; choose axes along a slope, resolve the weight into P sin α and P cos α; find the acceleration and the time." },
         noiDung: { vi: "Thùng gỗ 35 kg, μ = 0,3 (a = 0,2 m/s² và trượt đều); hộp trượt trên tấm gỗ dài 2 m nghiêng 30°, μ = 0,2.", en: "A 35 kg box, μ = 0.3 (a = 0.2 m/s² and constant velocity); a box on a 2 m board at 30°, μ = 0.2." },
         sanPham: { vi: "F = 109,9 N và 102,9 N; a = g(sin α − μ cos α) ≈ 3,2 m/s²; t ≈ 1,12 s.", en: "F = 109.9 N and 102.9 N; a = g(sin α − μ cos α) ≈ 3.2 m/s²; t ≈ 1.12 s." },
         toChuc: {
-          chuyenGiao: "GV giao Ví dụ 1 dạng 2 theo cặp (“Work in pairs. You have three minutes.” – slide 7); slide 8: GV hướng dẫn chọn trục Ox dọc mặt nghiêng hướng xuống, yêu cầu học sinh tự phân tích trọng lực và giải.",
-          thucHien: "Học sinh giải theo cặp; để máy tính ở chế độ độ; tính a rồi dùng L = ½at² tìm t.",
-          baoCao: "Đại diện cặp trình bày; lớp trả lời câu hỏi nhanh “gia tốc có phụ thuộc khối lượng không?”.",
-          ketLuan: "GV chốt dạng 2 và công thức a = g(sin α − μ cos α) (không phụ thuộc m); trượt đều thì hợp lực bằng 0. Hết tiết 1."
+          chuyenGiao: { vi: "GV giao Ví dụ 1 dạng 2 theo cặp (“Work in pairs. You have three minutes.” – slide 8); slide 9: GV hướng dẫn chọn trục Ox dọc mặt nghiêng hướng xuống, yêu cầu học sinh tự phân tích trọng lực và giải.",
+            en: "T gives Example 1 of type 2 to pairs (slide 8, three minutes); on slide 9, T shows how to choose the x-axis along the inclined plane, pointing down, and asks Ss to resolve the weight and solve the problem themselves.",
+            noi: [["Work in pairs. You have three minutes.", "Làm theo cặp. Các em có ba phút."], ["On a slope, choose the x-axis along the slope, pointing down. Resolve the weight into two components.", "Trên mặt nghiêng, chọn trục Ox dọc mặt nghiêng, hướng xuống. Phân tích trọng lực thành hai thành phần."]] },
+          thucHien: { vi: "Học sinh giải theo cặp; để máy tính ở chế độ độ; tính a rồi dùng L = ½at² tìm t.",
+            en: "Ss solve the problems in pairs with their calculators in degree mode; they find a, then use L = ½at² to find t.",
+            noi: [["Use your calculator in degree mode.", "Để máy tính ở chế độ độ."]] },
+          baoCao: { vi: "Đại diện cặp trình bày; lớp trả lời câu hỏi nhanh “gia tốc có phụ thuộc khối lượng không?”.",
+            en: "A pair presents its solution; the class answers the quick question “Does the acceleration depend on the mass?”.",
+            noi: [["Which component of the weight pulls the box down the slope?", "Thành phần nào của trọng lực kéo hộp trượt xuống?"], ["Does the acceleration depend on the mass of the box?", "Gia tốc có phụ thuộc khối lượng của hộp không?"]] },
+          ketLuan: { vi: "GV chốt dạng 2 và công thức a = g(sin α − μ cos α) (không phụ thuộc m); trượt đều thì hợp lực bằng 0. Hết tiết 1.",
+            en: "T concludes type 2 and the formula a = g(sin α − μ cos α), which does not depend on m; at constant velocity the resultant force is zero. End of period 1.",
+            noi: [["On a rough slope, a equals g times, sine alpha minus mu cos alpha. There is no m in the formula.", "Trên mặt nghiêng có ma sát, a bằng g nhân (sin α trừ μ cos α). Công thức không có m."]] }
         } },
-      { ten: { vi: "Luyện tập: thảo luận nhóm Bài tập 1–4 trang 82 SGK (mặt ngang, mặt nghiêng, kéo chếch, hệ hai vật)", en: "Practice: group work on textbook Problems 1–4, page 82" }, slide: [9, 13], tiet: 2,
+      { ten: { vi: "Luyện tập: thảo luận nhóm Bài tập 1–4 trang 82 SGK (mặt ngang, mặt nghiêng, kéo chếch, hệ hai vật)", en: "Practice: group work on textbook Problems 1–4, page 82" }, slide: [10, 14], tiet: 2,
         mucTieu: { vi: "Nhận dạng dạng bài; vận dụng ba bước cho mặt ngang, mặt nghiêng, lực kéo chếch và hệ vật nối bằng dây; nhận ra cặp lực tương tác (định luật III).", en: "Recognise problem types; use the three steps on a flat surface, a slope, an angled pull and two connected blocks; spot action–reaction pairs." },
         noiDung: { vi: "Bài 1: 55 kg, 220 N, μ = 0,35; Bài 2: sách trên bàn nghiêng 30°, μ = 0,3; Bài 3: kéo thùng sách 10 kg dây chếch 30°, μ = 0,2; Bài 4: m₁ = 5 kg, m₂ = 10 kg, F = 45 N, μ = 0,2; trò chơi hộp quà (thêm).", en: "Problem 1: 55 kg, 220 N, μ = 0.35; Problem 2: a book on a 30° desk, μ = 0.3; Problem 3: a 10 kg box pulled at 30°, μ = 0.2; Problem 4: 5 kg and 10 kg blocks, F = 45 N, μ = 0.2; mystery boxes (extra)." },
         sanPham: { vi: "Bảng phụ của 4 nhóm: 0,57 m/s²; 2,35 m/s² và 4,7 m; 20,3 N; 1,04 m/s² và T = 30 N.", en: "Four group boards: 0.57 m/s²; 2.35 m/s² and 4.7 m; 20.3 N; 1.04 m/s² and T = 30 N." },
         toChuc: {
-          chuyenGiao: "GV chia 4 nhóm, mỗi nhóm một bài (slide 9): vẽ lực → viết phương trình Ox, Oy → giải → cử đại diện; thời gian 8 phút (“Get into your groups, please. You have eight minutes.”).",
-          thucHien: "Nhóm làm trên bảng phụ (hoặc vẽ sơ đồ lực trên máy – 3.1.NC1a); nhóm xong sớm giải thêm bài của nhóm bên cạnh; GV hỗ trợ nhóm 3, 4 (bài khó).",
-          baoCao: "Lần lượt từng nhóm trình bày 2 phút; GV chiếu lời giải slide 10–12 để đối chiếu; nếu còn giờ chơi hộp quà (slide 13).",
-          ketLuan: "GV nhận xét, sửa lỗi thường gặp: quên N = mg − F sin α khi kéo chếch; vẽ lực tác dụng lên vật khác; chọn chiều dương khác nhau cho hai vật trong hệ."
+          chuyenGiao: { vi: "GV chia 4 nhóm, mỗi nhóm một bài (slide 10): vẽ sơ đồ lực → viết phương trình Ox, Oy → giải → cử đại diện; thời gian 8 phút (“Get into your groups, please. You have eight minutes.”).",
+            en: "T divides the class into 4 groups, one problem per group (slide 10): draw the free-body diagram → write the equations on Ox and Oy → solve → choose a presenter; time: 8 minutes.",
+            noi: [["Get into your groups, please. Each group solves one problem.", "Các em về nhóm. Mỗi nhóm giải một bài."], ["Follow the three steps. You have eight minutes.", "Làm theo ba bước. Các em có tám phút."]] },
+          thucHien: { vi: "Nhóm làm trên bảng phụ (hoặc vẽ sơ đồ lực trên máy – 3.1.NC1a); nhóm xong sớm giải thêm bài của nhóm bên cạnh; GV hỗ trợ nhóm 3, 4 (bài khó).",
+            en: "Groups work on boards (or draw the free-body diagrams on a computer – 3.1.NC1a); groups that finish early solve the next group's problem; T supports groups 3 and 4 (harder problems).",
+            noi: [["Which forces act on the box? Is N equal to m g here?", "Những lực nào tác dụng lên thùng? Ở đây N có bằng mg không?"]] },
+          baoCao: { vi: "Lần lượt từng nhóm trình bày 2 phút; GV chiếu lời giải slide 11–13 để đối chiếu; nếu còn giờ chơi hộp quà (slide 14).",
+            en: "Each group presents for 2 minutes; T shows the solutions on slides 11–13 for comparison; if there is time, the class plays the mystery boxes (slide 14).",
+            noi: [["Group 1, please present your answer.", "Mời nhóm 1 trình bày."], ["Do you agree with their answer? Why or why not?", "Các em có đồng ý với đáp số của nhóm bạn không? Vì sao?"]] },
+          ketLuan: { vi: "GV nhận xét, sửa lỗi thường gặp: quên N = mg − F sin α khi kéo chếch; vẽ lực tác dụng lên vật khác; chọn chiều dương khác nhau cho hai vật trong hệ.",
+            en: "T gives feedback and corrects common mistakes: forgetting N = mg − F sin α for an angled pull; drawing forces that act on other objects; choosing inconsistent positive directions for two connected objects.",
+            noi: [["When you pull at an angle, the normal force is m g minus F sine alpha.", "Khi kéo chếch, lực pháp tuyến bằng mg trừ F sin α."]] }
         } },
-      { ten: { vi: "Vận dụng: hệ vật liên kết qua ròng rọc; kiểm chứng lời giải bằng mô phỏng và thí nghiệm thật", en: "Objects joined over a pulley; checking answers with a simulation and a real experiment" }, slide: [14, 15], tiet: 2,
+      { ten: { vi: "Vận dụng: hệ vật liên kết qua ròng rọc; kiểm chứng lời giải bằng mô phỏng và thí nghiệm thật", en: "Objects joined over a pulley; checking answers with a simulation and a real experiment" }, slide: [15, 16], tiet: 2,
         mucTieu: { vi: "Giải bài toán hệ vật qua ròng rọc; dùng phần mềm mô phỏng kiểm chứng kết quả (5.2.NC1b); trung thực khi đối chiếu kết quả với thực nghiệm.", en: "Solve a pulley problem; check results with a simulation (5.2.NC1b); compare results with experiments honestly." },
         noiDung: { vi: "m₁ = 4 kg trên bàn (μ = 0,1), m₂ = 1 kg treo; mô phỏng PhET “Forces and Motion: Basics”; video đo hệ số ma sát (Dot Physics).", en: "m₁ = 4 kg on a table (μ = 0.1), m₂ = 1 kg hanging; PhET “Forces and Motion: Basics”; a video measuring the coefficient of friction (Dot Physics)." },
         sanPham: { vi: "a ≈ 1,18 m/s², T ≈ 8,62 N < P₂; dự đoán a = 2 m/s² được mô phỏng xác nhận; giải thích μ = tan α khi vật trượt đều.", en: "a ≈ 1.18 m/s², T ≈ 8.62 N < P₂; the 2 m/s² prediction confirmed by the simulation; why μ = tan α at constant velocity." },
         toChuc: {
-          chuyenGiao: "GV giao ví dụ ròng rọc (slide 14): vẽ lực cho từng vật riêng; slide 15: yêu cầu ghi dự đoán gia tốc trước khi chạy mô phỏng.",
-          thucHien: "Học sinh giải cá nhân; quan sát GV thao tác mô phỏng (hoặc nhóm tự thao tác nếu có máy); xem đoạn video đo ma sát bằng mặt nghiêng.",
-          baoCao: "Một học sinh trình bày lời giải ròng rọc; lớp so dự đoán với số chỉ của mô phỏng; trả lời “Why are there errors?”.",
-          ketLuan: "GV chốt: ròng rọc chỉ đổi hướng dây, lực căng triệt tiêu khi cộng phương trình; mô phỏng và thí nghiệm giúp kiểm chứng lời giải, số liệu thật luôn có sai số. Thiếu giờ: ví dụ ròng rọc giao về nhà, slide 15 bỏ qua."
+          chuyenGiao: { vi: "GV giao ví dụ ròng rọc (slide 15): vẽ sơ đồ lực cho từng vật riêng; slide 16: yêu cầu ghi dự đoán gia tốc trước khi chạy mô phỏng.",
+            en: "T gives the pulley example (slide 15): draw a separate free-body diagram for each block; on slide 16, T asks Ss to write down a prediction of the acceleration before running the simulation.",
+            noi: [["Draw the forces on each block separately.", "Vẽ lực cho từng vật riêng."], ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."]] },
+          thucHien: { vi: "Học sinh giải cá nhân; quan sát GV thao tác mô phỏng (hoặc nhóm tự thao tác nếu có máy); xem đoạn video đo ma sát bằng mặt nghiêng.",
+            en: "Ss solve the problem individually; they watch T run the simulation (or groups run it themselves if computers are available); they watch the video clip that measures friction with an inclined plane.",
+            noi: [["Read the value on the screen aloud.", "Đọc to giá trị trên màn hình."]] },
+          baoCao: { vi: "Một học sinh trình bày lời giải ròng rọc; lớp so dự đoán với số chỉ của mô phỏng; trả lời “Why are there errors?”.",
+            en: "One S presents the pulley solution; the class compares the prediction with the simulation reading and answers “Why are there errors?”.",
+            noi: [["Is the tension greater or less than the weight of the hanging block?", "Lực căng lớn hơn hay nhỏ hơn trọng lượng vật treo?"], ["Why are there errors in real measurements?", "Vì sao phép đo thật có sai số?"]] },
+          ketLuan: { vi: "GV chốt: ròng rọc chỉ đổi hướng dây, lực căng triệt tiêu khi cộng phương trình; mô phỏng và thí nghiệm giúp kiểm chứng lời giải, số liệu thật luôn có sai số. Thiếu giờ: ví dụ ròng rọc giao về nhà, slide 16 bỏ qua.",
+            en: "T concludes: the pulley only changes the direction of the string, and the tension cancels when we add the equations; simulations and experiments help check solutions, and real data always has errors. If time is short, the pulley example becomes homework and slide 16 is skipped.",
+            noi: [["The pulley only changes the direction of the string.", "Ròng rọc chỉ đổi hướng của dây."]] }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: bảng tính dự đoán gia tốc; bài toán động lực học như một mô hình dự báo", en: "Digital skills and AI: a spreadsheet model; a dynamics problem as a prediction model" }, slide: [16, 17], tiet: 2,
+      { ten: { vi: "Năng lực số và tích hợp AI: bảng tính dự đoán gia tốc; bài toán động lực học như một mô hình dự báo", en: "Digital skills and AI: a spreadsheet model; a dynamics problem as a prediction model" }, slide: [17, 18], tiet: 2,
         mucTieu: { vi: "Tổ chức và tính toán dữ liệu số trên bảng tính (1.3.NC1a); vẽ sơ đồ lực bằng phần mềm (3.1.NC1a); mô tả quy trình dữ liệu – thuật toán – đánh giá (NLc); điều chỉnh tham số μ, α (NLd); đánh giá lời giải của AI.", en: "Organise and calculate data in a spreadsheet; draw force diagrams with software; describe data – algorithm – evaluation; adjust μ and α; judge an AI solution." },
         noiDung: { vi: "Bảng tính α – μ – a với công thức =$E$1*(SIN(RADIANS(A2))-B2*COS(RADIANS(A2))); sơ đồ mô hình dự báo; câu trả lời “AI” mẫu có 2 lỗi.", en: "The α – μ – a spreadsheet; the prediction-model diagram; a sample “AI” answer with two mistakes." },
         sanPham: { vi: "Tệp bảng tính của nhóm (3,20; 2,35 m/s²…); nhận xét: α = 10° cho a âm → vật đứng yên; chỉ ra 2 lỗi của AI (đổi sin – cos; a không phụ thuộc m).", en: "Each group's spreadsheet (3.20; 2.35 m/s²…); the note that a negative a at 10° means the object stays at rest; the two AI mistakes (sine and cosine swapped; a does not depend on m)." },
         toChuc: {
-          chuyenGiao: "GV hướng dẫn lập bảng tính (slide 16, nhóm 4 bạn, 6 phút; “Save your file with your group's name.”) và giao nhiệm vụ tìm lỗi trong câu trả lời AI (slide 17: “Find the mistakes in the AI answer.”).",
-          thucHien: "Nhóm nhập công thức, kéo xuống, đối chiếu với Ví dụ 2, Bài 2; thay đổi α, μ quan sát a; đọc câu trả lời AI, kiểm tra nhanh bằng giới hạn a ≤ g sin α.",
-          baoCao: "Nhóm đọc kết quả bảng tính; học sinh nêu hai lỗi của AI và cách phát hiện.",
-          ketLuan: "GV chốt: bài toán động lực học là một mô hình dự báo (đầu vào – định luật II Newton – đầu ra); luôn kiểm chứng kết quả của AI bằng vật lí. Thiếu giờ: bảng tính làm ở nhà, nộp tệp."
+          chuyenGiao: { vi: "GV hướng dẫn lập bảng tính (slide 17, nhóm 4 bạn, 6 phút; “Save your file with your group's name.”) và giao nhiệm vụ tìm lỗi trong câu trả lời AI (slide 18: “Find the mistakes in the AI answer.”).",
+            en: "T shows how to build the spreadsheet (slide 17, groups of four, 6 minutes) and asks Ss to find the mistakes in the AI answer (slide 18).",
+            noi: [["Work in groups of four. Save your file with your group's name.", "Nhóm bốn bạn. Lưu tệp bằng tên nhóm."], ["Find the mistakes in the AI answer.", "Tìm lỗi sai trong câu trả lời của AI."]] },
+          thucHien: { vi: "Nhóm nhập công thức, kéo xuống, đối chiếu với Ví dụ 2, Bài 2; thay đổi α, μ quan sát a; đọc câu trả lời AI, kiểm tra nhanh bằng giới hạn a ≤ g sin α.",
+            en: "Groups type the formula, fill it down and compare with Example 2 and Problem 2; they change α and μ and watch a; they read the AI answer and check it quickly with the limit a ≤ g sin α.",
+            noi: [["Change the angle and watch the acceleration.", "Thay đổi góc và quan sát gia tốc."]] },
+          baoCao: { vi: "Nhóm đọc kết quả bảng tính; học sinh nêu hai lỗi của AI và cách phát hiện.",
+            en: "Groups read out their spreadsheet results; Ss state the two mistakes in the AI answer and how they found them.",
+            noi: [["What happens to the acceleration when the angle increases?", "Gia tốc thay đổi thế nào khi góc tăng?"], ["How did you know the AI answer was wrong?", "Làm sao em biết câu trả lời của AI sai?"]] },
+          ketLuan: { vi: "GV chốt: bài toán động lực học là một mô hình dự báo (đầu vào – định luật II Newton – đầu ra); luôn kiểm chứng kết quả của AI bằng vật lí. Thiếu giờ: bảng tính làm ở nhà, nộp tệp.",
+            en: "T concludes: a dynamics problem is a prediction model (inputs – Newton's second law – outputs); always check AI results with physics. If time is short, the spreadsheet is done at home and the file is submitted.",
+            noi: [["An AI solver can be fast, but we must check its answer with physics.", "Ứng dụng AI có thể nhanh, nhưng ta phải kiểm tra bằng vật lí."]] }
         } },
-      { ten: { vi: "Vận dụng thực tế (thang máy), củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Real life (a lift), review, summary and homework" }, slide: [18, 22], tiet: 2,
+      { ten: { vi: "Vận dụng thực tế (thang máy), củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Real life (a lift), review, summary and homework" }, slide: [19, 23], tiet: 2,
         mucTieu: { vi: "Vận dụng định luật II, III Newton giải thích số chỉ của cân trong thang máy; củng cố từ vựng và các công thức chính; giao nhiệm vụ về nhà.", en: "Use Newton's second and third laws to explain the scale reading in a lift; review the words and key formulas; give homework." },
         noiDung: { vi: "Thang máy: N = m(g + a) (720 N, 600 N, 480 N); trò chơi ghép thẻ, đúng/sai; phần ghi nhớ; bài về nhà (a = 4 m/s², t = 2 s).", en: "The lift: N = m(g + a) (720 N, 600 N, 480 N); matching cards, true or false; the summary; homework (a = 4 m/s², t = 2 s)." },
         sanPham: { vi: "Câu trả lời tình huống thang máy; kết quả trò chơi; học sinh ghi nhiệm vụ về nhà.", en: "Answers about the lift; game results; homework written down." },
         toChuc: {
-          chuyenGiao: "Nếu còn giờ, GV nêu tình huống thang máy (slide 18, phần thêm); tổ chức ghép thẻ (slide 19) và đúng/sai (slide 20, phần thêm); chiếu tổng kết (slide 21).",
-          thucHien: "Học sinh thảo luận cặp về thang máy; mỗi đội cử một bạn lên ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ đúng/sai.",
-          baoCao: "Học sinh trả lời; với câu sai, sửa thành câu đúng bằng tiếng Anh.",
-          ketLuan: "GV tổng kết ba bước và các công thức mặt ngang, kéo chếch, mặt nghiêng, hệ vật; giao bài về nhà và đọc trước Bài 21; chào lớp (slide 22)."
+          chuyenGiao: { vi: "Nếu còn giờ, GV nêu tình huống thang máy (slide 19, phần thêm); tổ chức ghép thẻ (slide 20 – kiểm tra nhanh 5 từ khoá của bảng từ vựng) và đúng/sai (slide 21, phần thêm); chiếu tổng kết (slide 22).",
+            en: "If there is time, T presents the lift situation (slide 19, extra); T runs the card-matching game (slide 20 – a quick check of 5 key words from the vocabulary list) and true or false (slide 21, extra); T shows the summary (slide 22).",
+            noi: [["Let's review the new words. Come to the board and match the cards.", "Cùng ôn lại từ mới. Em lên bảng ghép các thẻ."]] },
+          thucHien: { vi: "Học sinh thảo luận cặp về thang máy; mỗi đội cử một bạn lên ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ đúng/sai.",
+            en: "Ss discuss the lift in pairs; each team sends one S to match the cards and read the English word aloud; the class shows true-or-false cards.",
+            noi: [["Read the English word aloud before you match it.", "Đọc to từ tiếng Anh trước khi ghép."], ["Show me your card.", "Giơ thẻ lên nào."]] },
+          baoCao: { vi: "Học sinh trả lời; với câu sai, sửa thành câu đúng bằng tiếng Anh.",
+            en: "Ss answer; for each false statement, they correct it in English.",
+            noi: [["Why is it false? Can you correct it?", "Vì sao sai? Em sửa lại cho đúng được không?"]] },
+          ketLuan: { vi: "GV tổng kết ba bước và các công thức mặt ngang, kéo chếch, mặt nghiêng, hệ vật; giao bài về nhà và đọc trước Bài 21; chào lớp (slide 23).",
+            en: "T summarises the three steps and the formulas for a horizontal surface, an angled pull, an inclined plane and connected objects; T gives homework and asks Ss to read Lesson 21; T says goodbye (slide 23).",
+            noi: [["Let's sum up. Always draw the free-body diagram first.", "Cùng tổng kết. Luôn vẽ sơ đồ lực trước tiên."], ["Write down your homework. See you next lesson!", "Ghi bài tập về nhà. Hẹn gặp lại buổi sau!"]] }
         } }
     ]
   },
@@ -140,7 +286,7 @@ window.BAI_GIANG = {
         ["Take out a ruler, a pencil and a calculator.", "Các em lấy thước, bút chì và máy tính cầm tay ra."]
       ],
       tu: [["dynamics", "/daɪˈnæmɪks/", "động lực học"], ["worked example", "/wɜːkt ɪɡˈzɑːmpl/", "ví dụ có lời giải"], ["step by step", "/step baɪ step/", "từng bước"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 19). Tiết 1: khởi động “Vòng quay may mắn”, I. Các bước giải chính, ví dụ biết lực tìm gia tốc (thùng 50 kg), ví dụ biết gia tốc tìm lực (thùng 35 kg), ví dụ hộp trượt trên mặt nghiêng (slide 1–8). Tiết 2: thảo luận nhóm Bài tập 1–4 trang 82, ví dụ hệ vật qua ròng rọc, hoạt động năng lực số và AI, củng cố, về nhà (slide 9–22). Slide đánh dấu “thêm” (hộp quà, thí nghiệm kiểm chứng, thang máy, đúng/sai) dùng khi còn giờ hoặc giao về nhà. Tiến trình bám theo PowerPoint của thầy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 19). Tiết 1: từ vựng (slide 4), khởi động “Vòng quay may mắn”, I. Các bước giải chính, ví dụ biết lực tìm gia tốc (thùng 50 kg), ví dụ biết gia tốc tìm lực (thùng 35 kg), ví dụ hộp trượt trên mặt nghiêng (slide 1–9). Tiết 2: thảo luận nhóm Bài tập 1–4 trang 82, ví dụ hệ vật qua ròng rọc, hoạt động năng lực số và AI, củng cố, về nhà (slide 10–23). Slide đánh dấu “thêm” (hộp quà, thí nghiệm kiểm chứng, thang máy, đúng/sai) dùng khi còn giờ hoặc giao về nhà. Tiến trình bám theo PowerPoint của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -194,12 +340,49 @@ window.BAI_GIANG = {
       lenh: [["Look at the table. Which tool will you use today?", "Nhìn bảng. Hôm nay em sẽ dùng công cụ nào?"]],
       hoiGV: [["What are the inputs when we calculate the acceleration of a box?", "Khi tính gia tốc của thùng hàng, dữ liệu đầu vào là gì?", "The forces, the mass, the coefficient of friction, g (lực, khối lượng, hệ số ma sát, g)."]],
       tu: [["prediction", "/prɪˈdɪkʃn/", "dự báo, dự đoán"], ["parameter", "/pəˈræmɪtə(r)/", "tham số"], ["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Các năng lực này được thực hiện ở slide 15 (mô phỏng PhET kiểm chứng), slide 16 (bảng tính, vẽ sơ đồ lực, mô phỏng) và slide 17 (mô hình dự báo, đánh giá lời giải AI)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Các năng lực này được thực hiện ở slide 16 (mô phỏng PhET kiểm chứng), slide 17 (bảng tính, vẽ sơ đồ lực, mô phỏng) và slide 18 (mô hình dự báo, đánh giá lời giải AI)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo mẫu bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["free-body diagram", "sơ đồ lực (hình biểu diễn các lực tác dụng lên vật)", "Before writing any equation, draw a free-body diagram showing all the forces acting on the crate."],
+            ["resultant force / net force", "hợp lực", "The resultant force acting on an object equals its mass times its acceleration."],
+            ["resolve (a force)", "phân tích (lực)", "On a slope, we resolve the weight into a component along the slope and a component perpendicular to it."],
+            ["component of a force", "thành phần của lực", "The component of the weight along the slope is mg sin α."],
+            ["normal force", "lực pháp tuyến (phản lực)", "When a crate is pushed horizontally on a level floor, the normal force on it equals its weight."],
+            ["coefficient of friction", "hệ số ma sát", "The sliding friction force equals the coefficient of friction times the normal force."],
+            ["inclined plane", "mặt phẳng nghiêng", "A box released from rest on a rough inclined plane slides down with a constant acceleration."],
+            ["tension", "lực căng dây", "The tension in a light inextensible string is the same at both ends."],
+            ["connected objects", "hệ vật (các vật liên kết)", "Two blocks joined by a taut string are connected objects, so they move with the same acceleration."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Có bốn lực tác dụng lên thùng: trọng lực, lực pháp tuyến, lực đẩy và lực ma sát.”", en: "Useful language: “There are four forces acting on the crate: the weight, the normal force, the push and friction.”" },
+          { vi: "Mẫu câu: “Chiếu lên trục Ox, ta được F trừ F_ms bằng m nhân a.”", en: "Useful language: “Projecting onto the x-axis, we get F minus the friction force equals m times a.”" },
+          { vi: "Mẫu câu: “Gia tốc của thùng là … mét trên giây bình phương, cùng chiều với lực đẩy.”", en: "Useful language: “The acceleration of the crate is … metres per second squared, in the direction of the push.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: free-body diagram, resultant force, coefficient of friction.", "Nghe và nhắc lại: free-body diagram, resultant force, coefficient of friction."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “hợp lực”?", "Từ nào có nghĩa là “hợp lực”?", "Resultant force (or net force)."], ["What do we call the drawing of all the forces on one object?", "Hình vẽ tất cả các lực tác dụng lên một vật gọi là gì?", "A free-body diagram (sơ đồ lực)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["free-body diagram", "/ˌfriː ˈbɒdi ˈdaɪəɡræm/", "sơ đồ lực"], ["resultant", "/rɪˈzʌltənt/", "tổng hợp (hợp lực)"], ["coefficient", "/ˌkəʊɪˈfɪʃnt/", "hệ số"], ["inclined", "/ɪnˈklaɪnd/", "nghiêng"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (free-body diagram, resultant, coefficient); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 20). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Tài liệu của Bộ không có bài tương ứng với Bài 20 nên bảng từ do tổ soạn theo đúng mẫu; nghĩa của normal force, coefficient of friction, tension, component of a force lấy theo bảng từ Lesson 11, 12, 13, 16 của tài liệu (Tập 1 – Lớp 10) để cả tổ dùng thống nhất."
     },
 
     /* ===== 4. Khởi động: Vòng quay may mắn ===== */
     {
-      phut: 7,
+      phut: 4,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi: Vòng quay may mắn – ôn định luật Newton và lực ma sát", en: "Game: Lucky wheel – review Newton's laws and friction" },
       khoi: [
@@ -247,7 +430,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Let's divide the class into four teams.", "Cả lớp chia thành bốn đội."], ["You have fifteen seconds to answer.", "Các em có mười lăm giây để trả lời."]],
       tu: [["inertia", "/ɪˈnɜːʃə/", "quán tính"], ["coefficient of friction", "/ˌkəʊɪˈfɪʃnt əv ˈfrɪkʃn/", "hệ số ma sát"], ["action–reaction pair", "/ˈækʃn riˈækʃn peə(r)/", "cặp lực – phản lực"]],
-      meo: "Theo PowerPoint của thầy, trò “Vòng quay may mắn” 9 câu (ma sát trượt, hệ số ma sát, trọng lượng, định luật III, định luật II, quán tính, khối lượng, hai bài tính F = ma). Trên web dùng 9 hộp thay cho vòng quay; thầy/cô vẫn có thể dùng vòng quay trong PowerPoint rồi mở hộp tương ứng để xem đáp án. Câu 9: PowerPoint ghi phương án D là “120”, ở đây thêm đơn vị N."
+      meo: "Theo PowerPoint của thầy, trò “Vòng quay may mắn” 9 câu (ma sát trượt, hệ số ma sát, trọng lượng, định luật III, định luật II, quán tính, khối lượng, hai bài tính F = ma). Trên web dùng 9 hộp thay cho vòng quay; thầy/cô vẫn có thể dùng vòng quay trong PowerPoint rồi mở hộp tương ứng để xem đáp án. Câu 9: PowerPoint ghi phương án D là “120”, ở đây thêm đơn vị N. Rà soát theo tài liệu tập huấn (13/12/2026): giảm từ 7 còn 4 phút để dành 4 phút cho slide từ vựng (slide 4) – chọn khoảng 4 câu (ví dụ câu 1, 4, 6, 9: ma sát trượt, định luật III, quán tính, F = ma), các câu còn lại dùng ôn đầu tiết 2 hoặc giao về nhà."
     },
 
     /* ===== 5. I. Các bước giải chính ===== */
@@ -428,7 +611,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which problem is a type 2 problem?", "Bài nào thuộc dạng 2 (biết chuyển động, tìm lực)?", "Problem 3 – constant velocity, find the pulling force."]],
       lenh: [["Get into your groups, please.", "Các em về nhóm."], ["You have eight minutes.", "Các em có tám phút."], ["Group 1, please present your answer.", "Mời nhóm 1 trình bày."]],
       tu: [["group work", "/ɡruːp wɜːk/", "làm việc nhóm"], ["present", "/prɪˈzent/", "trình bày"]],
-      meo: "Theo PowerPoint của thầy, slide “Vận dụng – Thảo luận nhóm” (Bài tập 1/82 – 4/82). Cho nhóm làm 8 phút trên bảng phụ hoặc vẽ sơ đồ lực trên máy (năng lực số 3.1.NC1a), sau đó chiếu lần lượt lời giải ở các slide 10–12. Nhóm làm xong sớm giải thêm bài của nhóm bên cạnh."
+      meo: "Theo PowerPoint của thầy, slide “Vận dụng – Thảo luận nhóm” (Bài tập 1/82 – 4/82). Cho nhóm làm 8 phút trên bảng phụ hoặc vẽ sơ đồ lực trên máy (năng lực số 3.1.NC1a), sau đó chiếu lần lượt lời giải ở các slide 11–13. Nhóm làm xong sớm giải thêm bài của nhóm bên cạnh."
     },
 
     /* ===== 10. Bài 1 và Bài 2 ===== */
@@ -677,7 +860,7 @@ window.BAI_GIANG = {
             { vi: "Cột C – gia tốc: `=$E$1*(SIN(RADIANS(A2))-B2*COS(RADIANS(A2)))` rồi kéo xuống.", en: "Column C – acceleration: `=$E$1*(SIN(RADIANS(A2))-B2*COS(RADIANS(A2)))`, then fill down." },
             { vi: "Kiểm tra với Ví dụ 2 (30°, μ = 0,2 → 3,20 m/s²) và Bài 2 (30°, μ = 0,3 → 2,35 m/s²).", en: "Check with Example 2 (30°, μ = 0.2 → 3.20 m/s²) and Problem 2 (30°, μ = 0.3 → 2.35 m/s²)." },
             { vi: "Vẽ sơ đồ lực của Bài 3 bằng phần mềm trình chiếu (hình khối, mũi tên, nhãn F⃗, P⃗, N⃗, F⃗_ms). **[3.1.NC1a]**", en: "Draw the forces for Problem 3 with presentation software (shapes, arrows, labels F⃗, P⃗, N⃗, F⃗_ms). **[3.1.NC1a]**" },
-            { vi: "Kiểm chứng bằng phần mềm mô phỏng lực và chuyển động (PhET “Forces and Motion: Basics”, slide 15): đặt lực, khối lượng, đọc lực ma sát, so sánh gia tốc với công thức. **[5.2.NC1b]**", en: "Check with a forces-and-motion simulation (PhET “Forces and Motion: Basics”, slide 15): set the force and mass, read the friction force and compare the acceleration with the formula. **[5.2.NC1b]**" }
+            { vi: "Kiểm chứng bằng phần mềm mô phỏng lực và chuyển động (PhET “Forces and Motion: Basics”, slide 16): đặt lực, khối lượng, đọc lực ma sát, so sánh gia tốc với công thức. **[5.2.NC1b]**", en: "Check with a forces-and-motion simulation (PhET “Forces and Motion: Basics”, slide 16): set the force and mass, read the friction force and compare the acceleration with the formula. **[5.2.NC1b]**" }
           ], so: true } ],
           [ { bang: {
               dau: [{ vi: "α (°)", en: "α (°)" }, { vi: "μ", en: "μ" }, { vi: "a (m/s²)", en: "a (m/s²)" }],
@@ -703,7 +886,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in groups of four. Save your file with your group's name.", "Nhóm bốn bạn. Lưu tệp bằng tên nhóm."]],
       tu: [["cell", "/sel/", "ô (bảng tính)"], ["fill down", "/fɪl daʊn/", "kéo công thức xuống"], ["static friction", "/ˈstætɪk ˈfrɪkʃn/", "ma sát nghỉ"]],
-      meo: "Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1a, 3.1.NC1a, 5.2.NC1b). Số liệu bảng đã tính lại (g = 9,8): 10° → −0,228; 20° → 1,510; 30° → 3,203; 40° → 4,798; 30°, μ = 0,3 → 2,354. Máy cài tiếng Việt dùng dấu ; trong công thức. Không có máy tính/mạng: học sinh tính 2–3 dòng bằng máy tính cầm tay, vẽ sơ đồ lực trên giấy; mô phỏng PhET đã kiểm tra liên kết ngày 13/12/2026 (slide 15). Nếu thiếu giờ: giao nhóm làm ở nhà, nộp tệp bảng tính và ảnh sơ đồ lực."
+      meo: "Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1a, 3.1.NC1a, 5.2.NC1b). Số liệu bảng đã tính lại (g = 9,8): 10° → −0,228; 20° → 1,510; 30° → 3,203; 40° → 4,798; 30°, μ = 0,3 → 2,354. Máy cài tiếng Việt dùng dấu ; trong công thức. Không có máy tính/mạng: học sinh tính 2–3 dòng bằng máy tính cầm tay, vẽ sơ đồ lực trên giấy; mô phỏng PhET đã kiểm tra liên kết ngày 13/12/2026 (slide 16). Nếu thiếu giờ: giao nhóm làm ở nhà, nộp tệp bảng tính và ảnh sơ đồ lực."
     },
 
     /* ===== 17. AI: mô hình dự báo ===== */
@@ -735,7 +918,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Find the mistakes in the AI answer.", "Tìm lỗi sai trong câu trả lời của AI."]],
       tu: [["input", "/ˈɪnpʊt/", "đầu vào"], ["output", "/ˈaʊtpʊt/", "đầu ra"], ["AI solver", "/ˌeɪ ˈaɪ ˈsɒlvə(r)/", "ứng dụng giải toán AI"]],
-      meo: "Theo mục tiêu tích hợp AI (nhận thức logic vận hành của mô hình dự báo nhiều tham số) và khung 3439 NLc (dữ liệu F, m – thuật toán định luật Newton – đánh giá kết quả a; đánh giá phần mềm giải toán AI), NLd (điều chỉnh μ, α). Câu trả lời “AI” là mẫu do giáo viên soạn có cài 2 lỗi; đã tính lại: g(cos 30° − 0,2 sin 30°) = 7,507 m/s² (sai), đúng 3,203 m/s². Có mạng: cho học sinh hỏi một ứng dụng AI thật rồi đối chiếu với bảng tính slide 16."
+      meo: "Theo mục tiêu tích hợp AI (nhận thức logic vận hành của mô hình dự báo nhiều tham số) và khung 3439 NLc (dữ liệu F, m – thuật toán định luật Newton – đánh giá kết quả a; đánh giá phần mềm giải toán AI), NLd (điều chỉnh μ, α). Câu trả lời “AI” là mẫu do giáo viên soạn có cài 2 lỗi; đã tính lại: g(cos 30° − 0,2 sin 30°) = 7,507 m/s² (sai), đúng 3,203 m/s². Có mạng: cho học sinh hỏi một ứng dụng AI thật rồi đối chiếu với bảng tính slide 17."
     },
 
     /* ===== 18. Vận dụng: thang máy (thêm) ===== */
@@ -783,13 +966,13 @@ window.BAI_GIANG = {
           loai: "ghepThe",
           cap: [
             ["dynamics", "động lực học"],
-            ["normal force", "phản lực"],
+            ["normal force", "lực pháp tuyến (phản lực)"],
             ["sliding friction", "ma sát trượt"],
             ["coefficient of friction", "hệ số ma sát"],
             ["inclined plane", "mặt phẳng nghiêng"],
-            ["tension", "lực căng"],
+            ["tension", "lực căng dây"],
             ["pulley", "ròng rọc"],
-            ["component", "thành phần (hình chiếu)"]
+            ["component of a force", "thành phần của lực"]
           ]
         } }
       ],
@@ -800,7 +983,7 @@ window.BAI_GIANG = {
       hoiGV: [["What are the forces on a box sliding on a floor?", "Thùng trượt trên sàn chịu những lực nào?", "Weight, normal force, friction (and the push or pull)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép"], ["card", "/kɑːd/", "thẻ"]],
-      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): đây là bước kiểm tra nhanh từ vựng cuối bài – 5 cặp lấy đúng từ khoá và nghĩa của bảng từ vựng slide 4 (normal force, coefficient of friction, inclined plane, tension, component of a force)."
     },
 
     /* ---- Thêm: đúng hay sai ---- */
@@ -849,8 +1032,8 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành bảng tính α – μ – a và sơ đồ lực Bài 3 (slide 16); ghi nhận xét về câu trả lời của AI (slide 17).", en: "Finish the α – μ – a spreadsheet and the force diagram for Problem 3 (slide 16); write comments on the AI answer (slide 17)." },
-          { vi: "Ví dụ hệ vật qua ròng rọc (slide 14) nếu chưa làm xong.", en: "The pulley example (slide 14) if you have not finished it." },
+          { vi: "Hoàn thành bảng tính α – μ – a và sơ đồ lực Bài 3 (slide 17); ghi nhận xét về câu trả lời của AI (slide 18).", en: "Finish the α – μ – a spreadsheet and the force diagram for Problem 3 (slide 17); write comments on the AI answer (slide 18)." },
+          { vi: "Ví dụ hệ vật qua ròng rọc (slide 15) nếu chưa làm xong.", en: "The pulley example (slide 15) if you have not finished it." },
           { vi: "Vật 2 kg trượt không vận tốc đầu trên mặt nghiêng dài 8 m, sin α = 0,6, μ = 0,25, g = 10 m/s². Tính a, thời gian trượt hết dốc. (Đáp số: 4 m/s²; 2 s)", en: "A 2 kg object slides from rest down an 8 m slope, sin α = 0.6, μ = 0.25, g = 10 m/s². Find a and the time to the bottom. (Answers: 4 m/s²; 2 s)" },
           { vi: "Đọc trước Bài 21. Moment lực. Cân bằng của vật rắn.", en: "Read Lesson 21. Moment of a force. Equilibrium of a rigid body." }
         ] }

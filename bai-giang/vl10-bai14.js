@@ -19,10 +19,11 @@
    - Slide AI (phanh khẩn cấp tự động): thời gian phản ứng 1 s / 0,2 s và gia tốc phanh 5 m/s² là SỐ LIỆU GIẢ ĐỊNH để minh hoạ.
    - Khởi động Voyager: chỉ giữ các ý chắc chắn (phóng năm 1977 từ Florida, Mỹ; đã bay ra khỏi vùng gió Mặt Trời).
    Rà soát 13/12/2026: 23 → 24 slide. Nội dung vật lí, đáp số đã soát lại (2 000 N, 500 N, 5 N, 40 m, 60 m, 44 m, 60 N): đúng;
-     định luật 1, định nghĩa quán tính khớp SGK KNTT. Sửa tiếng Anh: định nghĩa quán tính (slide 11), câu người trượt ván (slide 9).
-     Hình: luc-can-bang.svg bỏ kí tự mũi tên vectơ ghép (hiện thành ô vuông); hình mới o-to-thang-deu.svg (slide 10, ví dụ 1).
-     Thêm slide 7 thí nghiệm (them): PhET Forces and Motion: Basics (màn hình Friction) + video “Galileo Ramp and Inertia”
-     (YouTube 0xheym1tmeM). Thêm khbd (8 hoạt động). Thầy xem lại: video chỉ kiểm tra được tiêu đề; PowerPoint 83 MB vẫn chưa đối chiếu. */
+     định luật 1, định nghĩa quán tính khớp SGK KNTT. Sửa tiếng Anh: định nghĩa quán tính (slide 12), câu người trượt ván (slide 10).
+     Hình: luc-can-bang.svg bỏ kí tự mũi tên vectơ ghép (hiện thành ô vuông); hình mới o-to-thang-deu.svg (slide 11, ví dụ 1).
+     Thêm slide 8 thí nghiệm (them): PhET Forces and Motion: Basics (màn hình Friction) + video “Galileo Ramp and Inertia”
+     (YouTube 0xheym1tmeM). Thêm khbd (8 hoạt động). Thầy xem lại: video chỉ kiểm tra được tiêu đề; PowerPoint 83 MB vẫn chưa đối chiếu.
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl10-bai14",
   tomTat: "../#/bai/bai-14-dinh-luat-1-newton",
@@ -33,7 +34,7 @@ window.BAI_GIANG = {
     thoiLuong: "2 tiết (90 phút) · tuần 12, 13 theo kế hoạch giáo dục",
     thietBi: {
       gv: [
-        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video (slide 7).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 7)." },
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video (slide 8).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 8)." },
         { vi: "Bộ thí nghiệm minh hoạ quán tính (SGK): tấm ván dài khoảng 1 m làm mặt phẳng nghiêng, xe lăn, vật nhỏ, vật chắn (quyển sách dày) – mỗi nhóm một bộ nếu có.", en: "The textbook inertia set: a board about 1 m long as a ramp, a cart, a small object, a stopper (a thick book) – one set per group if possible." },
         { vi: "Cốc nhựa ít nước và tờ giấy (thí nghiệm kéo nhanh tờ giấy); Padlet hoặc Google Docs chung của lớp cho dự án nhóm.", en: "A plastic cup with a little water and a sheet of paper (the quick-pull demo); a shared class Padlet or Google Doc for the group project." }
       ],
@@ -42,86 +43,234 @@ window.BAI_GIANG = {
         { vi: "Mỗi nhóm một điện thoại có mạng để tìm video, đăng Padlet và làm infographic (Canva/PowerPoint) ở nhà.", en: "One phone with Internet per group to find videos, post on Padlet and make an infographic (Canva/PowerPoint) at home." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 9) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương (Chương III. Động lực học) và trình bày dự án infographic bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project (Chapter 3. Dynamics) and present the infographic project in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 9, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "Newton's first law", am: "/ˈnjuːtənz fɜːst lɔː/", nghia: "Định luật 1 Newton", cau: "According to Newton's first law, an object remains at rest or continues to move with constant velocity unless acted upon by a resultant force." },
+        { tu: "inertia", am: "/ɪˈnɜːʃə/", nghia: "quán tính", cau: "Because of inertia, the passengers move forwards when the bus stops suddenly." },
+        { tu: "state of rest", am: "/steɪt əv rest/", nghia: "trạng thái đứng yên", cau: "A book on a table remains in a state of rest because the resultant force acting on it is zero." },
+        { tu: "tendency", am: "/ˈtendənsi/", nghia: "xu hướng", cau: "The natural tendency of objects to resist a change in their state of rest or of uniform motion is called inertia." },
+        { tu: "law of inertia", am: "/lɔː əv ɪˈnɜːʃə/", nghia: "định luật quán tính", cau: "Newton's first law is often called the law of inertia because it describes an object's resistance to changes in its motion." },
+        { tu: "resist", am: "/rɪˈzɪst/", nghia: "chống lại", cau: "An object with a larger mass resists changes in its motion more strongly than an object with a smaller mass." },
+        { tu: "to maintain motion", am: "/meɪnˈteɪn ˈməʊʃn/", nghia: "duy trì chuyển động", cau: "No force is needed to maintain motion at constant velocity; a force is only needed to change the velocity of an object." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Phát biểu định luật", en: "Stating a law" }, mau: ["Newton's first law states that if the resultant force on an object is zero, it remains at rest or moves in a straight line at constant velocity.", "Newton's first law is also called the law of inertia."] },
+          { chucNang: { vi: "Giải thích hiện tượng bằng quán tính", en: "Explaining with inertia" }, mau: ["Because of inertia, the passenger tends to keep moving forwards when the bus brakes.", "The coin falls into the glass because it tends to remain in its state of rest."] },
+          { chucNang: { vi: "Mô tả thí nghiệm theo trình tự", en: "Describing an experiment in sequence" }, mau: ["First, the ball rolls down the first ramp. Then, … Finally, …"] },
+          { chucNang: { vi: "So sánh mức quán tính", en: "Comparing inertia" }, mau: ["A loaded lorry has more inertia than an empty car because its mass is larger.", "An object with a larger mass resists changes in its motion more strongly."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi mô tả thí nghiệm Galilei, nói lại định luật cho bạn, giải thích các tình huống hành khách bằng mẫu “Because of inertia, …”, đọc quy tắc an toàn của nhóm và trả lời phiếu ra lớp.", en: "Ss produce English when they describe Galileo's experiment, say the law to a partner, explain the passenger situations with “Because of inertia, …”, read out their group's safety rules and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Định luật 1 Newton: hợp lực bằng 0 thì vật đứng yên tiếp tục đứng yên, vật chuyển động tiếp tục chuyển động thẳng đều; lực là nguyên nhân làm thay đổi vận tốc, không phải nguyên nhân duy trì chuyển động; quán tính, khối lượng càng lớn quán tính càng lớn.", en: "Newton's first law: if the resultant force is zero, an object at rest stays at rest and a moving object keeps moving in a straight line at constant velocity; a force changes velocity, it does not maintain motion; inertia, and more mass means more inertia." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để phát biểu định luật, mô tả thí nghiệm theo trình tự, giải thích hiện tượng bằng quán tính.", en: "Use the key words and the sentence frames in b) to state the law, describe an experiment in sequence and explain everyday situations with inertia." },
+        cognition: { vi: "Phản biện quan niệm của Aristotle bằng thí nghiệm lí tưởng; suy luận hợp lực từ trạng thái chuyển động (thẳng đều ⇒ lực cân bằng); dự đoán và giải thích hiện tượng quán tính.", en: "Challenge Aristotle's idea with an ideal experiment; infer the resultant force from the motion (constant velocity ⇒ balanced forces); predict and explain inertia effects." },
+        culture: { vi: "Lịch sử khoa học (Aristotle – Galilei – Newton); an toàn giao thông: thắt dây an toàn, tựa đầu, giữ khoảng cách; AI phanh tự động và trách nhiệm của con người.", en: "History of science (Aristotle – Galileo – Newton); road safety: seat belts, headrests, safe distance; AI braking and human responsibility." }
+      },
+      phieu: {
+        tomTat: [
+          "Newton's first law: if the resultant force acting on an object is zero (the forces acting on it are balanced), an object at rest remains at rest, and an object in motion continues to move in a straight line at constant velocity.",
+          "No force is needed to maintain motion; a force is needed to change the velocity of an object.",
+          "Inertia is the tendency of an object to resist changes in its state of rest or motion. The larger the mass, the greater the inertia."
+        ],
+        viDu: {
+          de: "A passenger is standing on a bus that is moving at constant velocity. Explain what happens to the passenger when the driver suddenly applies the brakes.",
+          buoc: [
+            "Step 1 – Identify the situation: before braking, the bus and the passenger move forwards at the same constant velocity. When the brakes are applied, a resultant force acts on the bus through the wheels, so the bus slows down.",
+            "Step 2 – Apply Newton's first law: at first no horizontal resultant force acts on the passenger, so because of inertia the passenger tends to keep moving forwards at the original velocity.",
+            "Step 3 – Conclude: the bus slows down but the passenger does not, so the passenger lurches forwards relative to the bus, unless a force from a handrail or a seat belt acts on the passenger."
+          ]
+        },
+        cau: [
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["inertia", "quán tính"], ["state of rest", "trạng thái đứng yên"], ["tendency", "xu hướng"], ["to maintain motion", "duy trì chuyển động"]], dap: "1 – quán tính; 2 – trạng thái đứng yên; 3 – xu hướng; 4 – duy trì chuyển động." },
+          { loai: "chon", de: "A bus is moving at constant velocity along a straight road. Which statement is correct?", chon: ["A forward force is needed to keep the bus moving.", "The resultant force acting on the bus is zero.", "The bus has no forces acting on it.", "The weight of the bus is greater than the upward force from the road."], dung: 1, dap: "B. Constant velocity means the forces are balanced, so the resultant force is zero (A is Aristotle's idea; C is wrong – weight, normal force, driving force and resistance all act; D would make the bus accelerate downwards)." },
+          { loai: "dien", de: "Fill in the blanks: (1) Newton's first law is often called the law of ______. (2) A ball is thrown through the air. Ignoring air resistance, no horizontal force acts on it, so its horizontal velocity ______.", dap: "(1) inertia; (2) stays constant (does not change)." },
+          { loai: "dungSai", de: "A magician quickly pulls a tablecloth out from under dishes placed on a table. The dishes barely move. Decide whether each statement is true or false.", y: [
+            { en: "The dishes tend to remain at rest because of inertia.", dung: true },
+            { en: "The dishes move with the cloth because inertia pulls them along.", dung: false },
+            { en: "The dishes remain in place because the tablecloth exerts a large forward force on them.", dung: false },
+            { en: "Pulling the cloth quickly reduces the time during which the dishes experience a horizontal force.", dung: true }
+          ], dap: "a True: the dishes tend to keep their state of rest. b False: inertia is not a force and does not pull anything. c False: the cloth exerts only a small friction force on the dishes. d True: the friction force acts for a very short time, so the dishes hardly change their velocity." },
+          { loai: "tinh", de: "A car moves at a constant velocity of 20 m/s on a straight horizontal road. The driving force from the engine is 600 N. (a) What is the resultant force on the car? (b) What is the total resistive force (friction and air resistance)? (c) The driver reduces the driving force to 400 N while the resistive force stays the same. Describe the motion of the car.", dap: "(a) Constant velocity, so by Newton's first law the resultant force is 0 N. (b) The forces are balanced: total resistive force = 600 N, opposite to the motion. (c) Resultant force = 600 − 400 = 200 N, backwards (opposite to the velocity), so the car slows down." },
+          { loai: "giaiThich", de: "A hockey puck slides across very smooth ice after being struck. Explain why it continues moving for a long distance before eventually coming to rest.", dap: "On very smooth ice the friction force is very small, so the resultant force on the puck is almost zero. By Newton's first law (inertia) the puck keeps moving at almost constant velocity. The small friction and air resistance slowly reduce its velocity until it stops." },
+          { loai: "giaiThich", de: "A coin is placed on a piece of thick paper resting on top of a glass tumbler. The paper is pushed quickly sideways. (a) State what happens to the coin. (b) Explain why. (c) What would happen if the paper were pulled slowly instead? Explain.", dap: "(a) The coin drops straight into the glass. (b) The friction force from the paper acts for a very short time, so because of inertia the coin stays almost in its state of rest; when the paper is gone, nothing supports it and its weight makes it fall into the glass. (c) Pulled slowly, the friction force acts for a long time, so the coin moves sideways with the paper and does not fall into the glass." },
+          { loai: "giaiThich", de: "Every car seat is fitted with a headrest. Using Newton's first law, explain why a headrest helps reduce the risk of whiplash injuries during a rear-end collision.", dap: "In a rear-end collision the car and the seat are suddenly pushed forwards, and the seat back pushes the body forwards. Without a headrest, no force acts on the head at first, so because of inertia it tends to stay where it was: relative to the body it snaps backwards and the neck is strained. The headrest pushes the head forwards together with the body, so the head and the body change velocity together." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 9, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); giữ ví dụ mẫu và câu 1, 2, 4, 5, 6 của tài liệu (câu đồng xu viết lại bằng lời vì không có hình), câu 3 (quả bóng ném) chuyển thành câu điền khuyết; thêm câu nối cột và câu tính hợp lực ô tô 600 N (tự soạn, đã kiểm tra)."
+      },
+      docCongThuc: [
+        ["F_net = 0", "F net equals zero", "The resultant force on the object is zero: the forces acting on it are balanced."],
+        ["F_net = 0 ⇒ v = constant", "F net equals zero implies v is constant", "If the resultant force is zero, the velocity does not change: the object stays at rest or moves in a straight line at constant speed."],
+        ["F₁ = F₂", "F one equals F two", "Two balanced forces have equal magnitudes and opposite directions, e.g. driving force equals resistive force."],
+        ["1 N = 1 kg·m/s²", "one newton equals one kilogram metre per second squared", "The SI unit of force is the newton."],
+        ["v₀ = 0 ⇒ v = 0", "v nought equals zero implies v equals zero", "With zero resultant force, an object at rest remains in a state of rest."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Phát biểu đúng định luật 1 Newton; nêu được lực làm thay đổi vận tốc, không phải duy trì chuyển động.", en: "States Newton's first law correctly and says that a force changes velocity rather than maintains motion." },
+          { vi: "Suy ra hợp lực bằng 0 và tìm lực cân bằng khi vật đứng yên hoặc chuyển động thẳng đều.", en: "Infers a zero resultant force and finds the balancing force when an object is at rest or moves at constant velocity." },
+          { vi: "Giải thích đúng các hiện tượng quán tính (hành khách, đồng xu, tựa đầu) và liên hệ khối lượng – mức quán tính.", en: "Explains inertia effects correctly (passengers, the coin, the headrest) and links mass with inertia." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: inertia, state of rest, tendency, resist, law of inertia.", en: "Uses the key words correctly: inertia, state of rest, tendency, resist, law of inertia." },
+          { vi: "Nói được câu giải thích theo mẫu “Because of inertia, …” và mô tả thí nghiệm bằng First – Then – Finally.", en: "Gives explanations with “Because of inertia, …” and describes an experiment with First – Then – Finally." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Phát biểu định luật 1 Newton bằng tiếng Anh (có thể nhìn bảng từ).", en: "State Newton's first law in English (you may look at the vocabulary list)." },
+          { vi: "Ô tô chạy thẳng đều, lực kéo của động cơ 1 500 N. Lực cản tổng cộng bằng bao nhiêu? Vì sao?", en: "A car moves at constant velocity with a driving force of 1 500 N. What is the total resistive force? Why?" },
+          { vi: "Viết một câu tiếng Anh dùng từ “inertia” hoặc “tendency”.", en: "Write one English sentence with the word “inertia” or “tendency”." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động (tàu Voyager)", en: "Warm-up: what keeps Voyager moving?" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động (tàu Voyager)", en: "Warm-up: what keeps Voyager moving?" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Tạo tình huống có vấn đề: vật có cần lực để duy trì chuyển động không? Giới thiệu mục tiêu, năng lực số và AI.", en: "Pose the problem: does an object need a force to keep moving? Introduce the objectives, digital skills and AI." },
-        noiDung: { vi: "Mục tiêu (slide 2), năng lực số và AI (slide 3); câu chuyện tàu Voyager và câu hỏi trắc nghiệm (slide 4).", en: "Objectives (slide 2), digital skills and AI (slide 3); the Voyager story and question (slide 4)." },
+        noiDung: { vi: "Mục tiêu (slide 2), năng lực số và AI (slide 3); bảng từ vựng Lesson 9 (slide 4); câu chuyện tàu Voyager và câu hỏi trắc nghiệm (slide 5).", en: "Objectives (slide 2), digital skills and AI (slide 3); the Lesson 9 vocabulary list (slide 4); the Voyager story and question (slide 5)." },
         sanPham: { vi: "Các ý kiến của học sinh ghi trên góc bảng; dự đoán về chuyển động của tàu Voyager.", en: "Students' ideas on the board; their guesses about Voyager's motion." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, đọc mục tiêu (slide 2–3, 4 phút); kể chuyện tàu Voyager (slide 4), hỏi: “What keeps it moving?”.",
-          thucHien: "Học sinh thảo luận cặp 1 phút (“Discuss with your partner for one minute”), bấm chọn đáp án.",
-          baoCao: "Một số học sinh nêu ý kiến; GV ghi lên góc bảng, chưa kết luận.",
-          ketLuan: "GV: “Cuối tiết 1 chúng ta sẽ quay lại câu hỏi này” – dẫn vào mục I. Lực và chuyển động (4 phút)."
+          chuyenGiao: { vi: "GV chào lớp, đọc mục tiêu, năng lực số và AI (slide 1–3, 4 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); kể chuyện tàu Voyager (slide 5), hỏi: “What keeps it moving?”.",
+            en: "T greets the class and reads the objectives, digital skills and AI (slides 1–3, 4 minutes); T hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T tells the story of the Voyager probes (slide 5) and asks: “What keeps it moving?”.",
+            noi: [["Good morning, class. Today we start Lesson 14: Newton's first law.", "Chào cả lớp. Hôm nay chúng ta học Bài 14: Định luật 1 Newton."], ["Here is the vocabulary list. Take two minutes to read the third column silently.", "Đây là bảng từ vựng. Các em đọc thầm cột thứ ba trong hai phút."], ["Voyager's engines do not push it all the time. What keeps it moving?", "Động cơ tàu Voyager không đẩy liên tục. Điều gì giữ cho tàu chuyển động?"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; thảo luận cặp 1 phút (“Discuss with your partner for one minute”), bấm chọn đáp án.",
+            en: "Ss read the vocabulary list and repeat the words after T; they discuss in pairs for 1 minute and choose an answer.",
+            noi: [["Listen and repeat: inertia, tendency, resist.", "Nghe và nhắc lại: inertia, tendency, resist."], ["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh trong một phút."]] },
+          baoCao: { vi: "Một số học sinh nêu ý kiến; GV ghi lên góc bảng, chưa kết luận.",
+            en: "Some Ss share their ideas; T writes them in a corner of the board without concluding yet.",
+            noi: [["What do you think? Any other ideas?", "Các em nghĩ sao? Còn ý kiến nào khác không?"]] },
+          ketLuan: { vi: "GV: “Cuối tiết 1 chúng ta sẽ quay lại câu hỏi này” – dẫn vào mục I. Lực và chuyển động.",
+            en: "T says: “We will come back to this question at the end of period 1” – and leads in to Part I. Force and motion.",
+            noi: [["We will come back to this question at the end of the period.", "Cuối tiết chúng ta sẽ quay lại câu hỏi này."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Lực và chuyển động (Aristotle, thí nghiệm Galilei)", en: "Force and motion: Aristotle and Galileo" }, slide: [5, 7], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Lực và chuyển động (Aristotle, thí nghiệm Galilei)", en: "Force and motion: Aristotle and Galileo" }, slide: [6, 8], tiet: 1,
         mucTieu: { vi: "Nêu quan niệm của Aristotle và chỉ ra chỗ sai; mô tả thí nghiệm lí tưởng của Galilei, rút ra: không cần lực để duy trì chuyển động, ma sát làm vật dừng lại.", en: "Describe Aristotle's idea and its mistake; describe Galileo's ideal experiment; conclude that no force is needed to keep motion." },
         noiDung: { vi: "Đẩy bút trên bàn; quan niệm Aristotle; thí nghiệm hai máng nghiêng; slide thêm: mô phỏng PhET (ma sát None) và video máng nghiêng thật.", en: "Pushing a pen; Aristotle's idea; the two-ramp experiment; extra: PhET with no friction and a real ramp video." },
         sanPham: { vi: "Câu trả lời “ma sát làm sách dừng”; mô tả 3 bước thí nghiệm Galilei; dự đoán được mô phỏng xác nhận.", en: "“Friction stops the book”; the three steps of Galileo's experiment; a prediction checked by the simulation." },
         toChuc: {
-          chuyenGiao: "GV yêu cầu học sinh đẩy bút trên bàn (“Push your pen across the desk”), đặt vào vai Aristotle (slide 5, 4 phút); chiếu hình máng Galilei, yêu cầu mô tả theo 3 bước (slide 6, 7 phút); nếu có mạng: dự đoán rồi chạy mô phỏng và chiếu video (slide 7, 6 phút).",
-          thucHien: "Học sinh làm thí nghiệm nhanh, trả lời câu hỏi trên slide; thảo luận nhóm đôi về máng 2 nằm ngang; ghi dự đoán trước khi xem mô phỏng.",
-          baoCao: "Học sinh mô tả thí nghiệm Galilei bằng câu tiếng Anh ngắn; lớp so sánh dự đoán với mô phỏng.",
-          ketLuan: "GV chốt: không cần lực để duy trì chuyển động; ma sát làm vật chuyển động chậm dần rồi dừng. Thiếu giờ thì bỏ slide 7."
+          chuyenGiao: { vi: "GV yêu cầu học sinh đẩy bút trên bàn (“Push your pen across the desk”), đặt vào vai Aristotle (slide 6, 4 phút); chiếu hình máng Galilei, yêu cầu mô tả theo 3 bước (slide 7, 7 phút); nếu có mạng: dự đoán rồi chạy mô phỏng và chiếu video (slide 8, 6 phút, phần thêm).",
+            en: "T asks Ss to push their pens across the desk and imagine they are Aristotle (slide 6, 4 minutes); T shows Galileo's two ramps and asks Ss to describe the experiment in 3 steps (slide 7, 7 minutes); with Internet, Ss make a prediction, then T runs the simulation and plays the video (slide 8, 6 minutes, extra).",
+            noi: [["Push your pen across the desk and watch it. Why does it stop?", "Đẩy chiếc bút trượt trên bàn và quan sát. Vì sao nó dừng lại?"], ["Imagine you are Aristotle. Do we need a force to keep it moving?", "Hãy tưởng tượng em là Aristotle. Có cần lực để giữ cho nó chuyển động không?"]] },
+          thucHien: { vi: "Học sinh làm thí nghiệm nhanh, trả lời câu hỏi trên slide; thảo luận nhóm đôi về máng 2 nằm ngang; ghi dự đoán trước khi xem mô phỏng.",
+            en: "Ss do the quick experiment and answer the question on the slide; they discuss in pairs what happens when the second ramp is horizontal; they write a prediction before watching the simulation.",
+            noi: [["What happens if the second ramp is horizontal and there is no friction?", "Điều gì xảy ra nếu máng 2 nằm ngang và không có ma sát?"]] },
+          baoCao: { vi: "Học sinh mô tả thí nghiệm Galilei bằng câu tiếng Anh ngắn; lớp so sánh dự đoán với mô phỏng.",
+            en: "Ss describe Galileo's experiment in short English sentences; the class compares their predictions with the simulation.",
+            noi: [["Can you describe the experiment in three steps? First, … Then, … Finally, …", "Em mô tả thí nghiệm theo ba bước nhé: Đầu tiên… Sau đó… Cuối cùng…"]] },
+          ketLuan: { vi: "GV chốt: không cần lực để duy trì chuyển động; ma sát làm vật chuyển động chậm dần rồi dừng. Thiếu giờ thì bỏ slide 8.",
+            en: "T concludes: no force is needed to maintain motion; friction makes an object slow down and stop. If time is short, skip slide 8.",
+            noi: [["No force is needed to maintain motion. Friction makes things stop.", "Không cần lực để duy trì chuyển động. Ma sát làm vật dừng lại."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: Định luật 1 Newton và ý nghĩa; ví dụ vận dụng", en: "Newton's first law, its meaning and examples" }, slide: [8, 10], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức II: Định luật 1 Newton và ý nghĩa; ví dụ vận dụng", en: "Newton's first law, its meaning and examples" }, slide: [9, 11], tiet: 1,
         mucTieu: { vi: "Phát biểu định luật 1 Newton; nêu ý nghĩa: lực là nguyên nhân làm thay đổi vận tốc; giải thích vì sao vật chịu lực cân bằng thì đứng yên hoặc chuyển động thẳng đều.", en: "State Newton's first law; explain that a force changes velocity; explain why an object under balanced forces stays at rest or moves at constant velocity." },
         noiDung: { vi: "Phát biểu định luật (SGK); quả cầu treo, vật trượt trên băng; ví dụ ô tô 2 000 N, quả cầu 0,5 kg; máy bay bay thẳng đều.", en: "The law (textbook wording); a hanging ball, a puck on ice; the 2 000 N car and the 0.5 kg ball; a plane at constant velocity." },
         sanPham: { vi: "Định luật chép trong vở; F_c = 2 000 N; hợp lực 500 N; T = 5 N; trả lời được câu hỏi tàu Voyager.", en: "The law in notebooks; resistance 2 000 N; net force 500 N; T = 5 N; an answer to the Voyager question." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu Newton và cuốn Principia, yêu cầu chép, đọc to định luật (slide 8, 6 phút); giao vẽ lực lên quả cầu treo (slide 9, 6 phút); giao ví dụ theo cặp: “One does Example 1, the other does Example 2” (slide 10, 7 phút).",
-          thucHien: "Học sinh nói lại định luật bằng tiếng Anh với bạn; vẽ lực; giải ví dụ bằng máy tính cầm tay.",
-          baoCao: "Hai học sinh lên bảng trình bày ví dụ 1, 2; lớp bấm chọn đáp án câu máy bay.",
-          ketLuan: "GV chốt: hợp lực bằng 0 ⇔ vận tốc không đổi; lực không phải nguyên nhân duy trì chuyển động. Quay lại câu hỏi Voyager. Giao học thuộc định luật, đọc trước mục III."
+          chuyenGiao: { vi: "GV giới thiệu Newton và cuốn Principia, yêu cầu chép, đọc to định luật (slide 9, 6 phút); giao vẽ lực lên quả cầu treo (slide 10, 6 phút); giao ví dụ theo cặp: “One does Example 1, the other does Example 2” (slide 11, 7 phút).",
+            en: "T introduces Newton and the Principia and asks Ss to copy the law and read it aloud (slide 9, 6 minutes); T asks Ss to draw the forces on a hanging ball (slide 10, 6 minutes); T gives the examples to pairs: one does Example 1, the other does Example 2 (slide 11, 7 minutes).",
+            noi: [["Copy the law into your notebook and read it aloud.", "Chép định luật vào vở và đọc to."], ["Work in pairs. One does Example 1, the other does Example 2.", "Làm theo cặp. Một bạn làm Ví dụ 1, bạn kia làm Ví dụ 2."]] },
+          thucHien: { vi: "Học sinh nói lại định luật bằng tiếng Anh với bạn; vẽ lực; giải ví dụ bằng máy tính cầm tay.",
+            en: "Ss say the law in English to their partner; they draw the forces; they solve the examples with a calculator.",
+            noi: [["Say Newton's first law to your partner in English.", "Nói định luật 1 Newton cho bạn nghe bằng tiếng Anh."]] },
+          baoCao: { vi: "Hai học sinh lên bảng trình bày ví dụ 1, 2; lớp bấm chọn đáp án câu máy bay.",
+            en: "Two Ss present Examples 1 and 2 on the board; the class chooses the answer to the plane question.",
+            noi: [["Come to the board and show your solution, please.", "Em lên bảng trình bày lời giải nhé."], ["Do you agree? Why or why not?", "Các em có đồng ý không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt: hợp lực bằng 0 ⇔ vận tốc không đổi; lực không phải nguyên nhân duy trì chuyển động. Quay lại câu hỏi Voyager. Giao học thuộc định luật, đọc trước mục III.",
+            en: "T concludes: zero resultant force ⇔ constant velocity; a force is not needed to maintain motion. T comes back to the Voyager question. Homework: learn the law by heart and read Part III.",
+            noi: [["If the resultant force is zero, the velocity does not change.", "Nếu hợp lực bằng 0 thì vận tốc không thay đổi."], ["So what keeps Voyager moving? Nothing – it just keeps its velocity.", "Vậy điều gì giữ cho tàu Voyager chuyển động? Không gì cả – tàu chỉ giữ nguyên vận tốc."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức III: Quán tính; thí nghiệm minh hoạ; khối lượng và mức quán tính", en: "Inertia: experiment, passengers, mass and inertia" }, slide: [11, 14], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức III: Quán tính; thí nghiệm minh hoạ; khối lượng và mức quán tính", en: "Inertia: experiment, passengers, mass and inertia" }, slide: [12, 15], tiet: 2,
         mucTieu: { vi: "Nêu khái niệm quán tính; làm thí nghiệm minh hoạ quán tính; giải thích hiện tượng hành khách trên xe; dùng mối liên hệ khối lượng – mức quán tính giải thích hiện tượng.", en: "Define inertia; do the inertia experiment; explain what happens to passengers; use the link between mass and inertia." },
         noiDung: { vi: "Khái niệm quán tính, định luật quán tính; thí nghiệm kéo tờ giấy dưới cốc; thí nghiệm xe lăn – vật chắn (SGK); hành khách khi xe tăng tốc, phanh, rẽ; xe đẩy rỗng – đầy, xe tải chở cuộn thép.", en: "Inertia and the law of inertia; the paper-and-cup demo; the cart-and-stopper experiment; passengers when a car speeds up, brakes or turns; trolleys, lorries and steel coils." },
         sanPham: { vi: "Kết quả thí nghiệm nhóm (vật nhỏ văng về phía trước, cách giữ vật); bảng hành khách a–b–c; câu trả lời “xe tải khó dừng hơn”.", en: "Group results (the object flies forwards; how to keep it on); the passenger table; “the lorry is harder to stop”." },
         toChuc: {
-          chuyenGiao: "GV làm thí nghiệm kéo tờ giấy (slide 11, 5 phút); chia nhóm 4, phát bộ thí nghiệm xe lăn: “Work in groups of four. Do the experiment twice” (slide 12, 6 phút); chiếu tình huống hành khách (slide 13, 5 phút) và khối lượng – quán tính (slide 14, 4 phút).",
-          thucHien: "Nhóm làm thí nghiệm, thảo luận vì sao vật văng và cách giữ vật; học sinh “diễn” bằng cơ thể theo lệnh “The bus brakes!”; nêu thêm ví dụ.",
-          baoCao: "Đại diện nhóm báo cáo kết quả thí nghiệm; học sinh giải thích từng tình huống bằng một câu tiếng Anh.",
-          ketLuan: "GV chốt định nghĩa quán tính, định luật 1 = định luật quán tính; khối lượng càng lớn, mức quán tính càng lớn (Bài 15 sẽ học chính xác)."
+          chuyenGiao: { vi: "GV làm thí nghiệm kéo tờ giấy (slide 12, 5 phút); chia nhóm 4, phát bộ thí nghiệm xe lăn: “Work in groups of four. Do the experiment twice” (slide 13, 6 phút); chiếu tình huống hành khách (slide 14, 5 phút) và khối lượng – quán tính (slide 15, 4 phút).",
+            en: "T does the quick paper-pull demo (slide 12, 5 minutes); T divides Ss into groups of four and hands out the cart sets: “Work in groups of four. Do the experiment twice” (slide 13, 6 minutes); T shows the passenger situations (slide 14, 5 minutes) and mass and inertia (slide 15, 4 minutes).",
+            noi: [["Watch carefully. What happens to the cup when I pull the paper quickly?", "Quan sát kĩ. Cái cốc thế nào khi thầy/cô kéo nhanh tờ giấy?"], ["Work in groups of four. Do the experiment twice.", "Làm việc nhóm bốn. Làm thí nghiệm hai lần."]] },
+          thucHien: { vi: "Nhóm làm thí nghiệm, thảo luận vì sao vật văng và cách giữ vật; học sinh “diễn” bằng cơ thể theo lệnh “The bus brakes!”; nêu thêm ví dụ.",
+            en: "Groups do the experiment and discuss why the small object flies off and how to keep it on the cart; Ss act out the situations with their bodies when T says “The bus brakes!”; they give more examples.",
+            noi: [["The bus brakes! Which way do you move?", "Xe buýt phanh! Các em ngả về phía nào?"]] },
+          baoCao: { vi: "Đại diện nhóm báo cáo kết quả thí nghiệm; học sinh giải thích từng tình huống bằng một câu tiếng Anh.",
+            en: "Group representatives report their results; Ss explain each situation in one English sentence.",
+            noi: [["Use this sentence: “Because of inertia, …”.", "Dùng mẫu câu: “Do quán tính, …”."]] },
+          ketLuan: { vi: "GV chốt định nghĩa quán tính, định luật 1 = định luật quán tính; khối lượng càng lớn, mức quán tính càng lớn (Bài 15 sẽ học chính xác).",
+            en: "T finalises the definition of inertia; Newton's first law is the law of inertia; the larger the mass, the greater the inertia (Lesson 15 makes this precise).",
+            noi: [["Inertia is the tendency of an object to resist changes in its motion.", "Quán tính là xu hướng của vật chống lại sự thay đổi chuyển động."], ["An object with a larger mass has more inertia.", "Vật có khối lượng lớn hơn thì có quán tính lớn hơn."]] }
         } },
-      { ten: { vi: "Vận dụng: ứng dụng quán tính trong đời sống và an toàn giao thông", en: "Real life: using inertia and road safety" }, slide: [15, 16], tiet: 2,
+      { ten: { vi: "Vận dụng: ứng dụng quán tính trong đời sống và an toàn giao thông", en: "Real life: using inertia and road safety" }, slide: [16, 17], tiet: 2,
         mucTieu: { vi: "Giải thích các ứng dụng của quán tính; đề xuất biện pháp phòng tránh tai nạn giao thông do quán tính (thắt dây an toàn, giữ khoảng cách).", en: "Explain uses of inertia; suggest ways to prevent road accidents caused by inertia." },
         noiDung: { vi: "Tra đầu búa, giũ bụi, chạy lấy đà; dây an toàn, khoảng cách an toàn, chằng buộc hàng, mũ bảo hiểm, tay vịn.", en: "Fixing a hammer head, shaking dust off, a run-up; seat belts, safe distance, tying down loads, helmets, handrails." },
         sanPham: { vi: "Lựa chọn “đập cán búa” có giải thích; danh sách 3 quy tắc an toàn của nhóm.", en: "“Hit the handle” with a reason; each group's list of three safety rules." },
         toChuc: {
-          chuyenGiao: "GV nêu câu hỏi tra đầu búa (slide 15, 3 phút): “Choose a or b and explain”; giao nhóm lập danh sách quy tắc an toàn (slide 16, 3 phút).",
-          thucHien: "Học sinh thảo luận cặp, chọn đáp án; nhóm viết 3 quy tắc vào giấy nháp.",
-          baoCao: "Học sinh giải thích bằng quán tính; một nhóm đọc danh sách quy tắc.",
-          ketLuan: "GV nhấn mạnh giáo dục an toàn giao thông: luôn thắt dây an toàn, giữ khoảng cách, không phóng nhanh, không phanh gấp."
+          chuyenGiao: { vi: "GV nêu câu hỏi tra đầu búa (slide 16, 3 phút): “Choose a or b and explain”; giao nhóm lập danh sách quy tắc an toàn (slide 17, 3 phút).",
+            en: "T asks the hammer-head question (slide 16, 3 minutes): “Choose a or b and explain”; T asks groups to write a list of safety rules (slide 17, 3 minutes).",
+            noi: [["Choose a or b and explain your choice.", "Chọn a hoặc b và giải thích."]] },
+          thucHien: { vi: "Học sinh thảo luận cặp, chọn đáp án; nhóm viết 3 quy tắc vào giấy nháp.",
+            en: "Ss discuss in pairs and choose an answer; groups write 3 rules on scrap paper.",
+            noi: [["Write three safety rules. You have three minutes.", "Viết ba quy tắc an toàn. Các em có ba phút."]] },
+          baoCao: { vi: "Học sinh giải thích bằng quán tính; một nhóm đọc danh sách quy tắc.",
+            en: "Ss explain using inertia; one group reads out its list of rules.",
+            noi: [["Can you read your rules to the class?", "Nhóm em đọc các quy tắc cho cả lớp nghe nhé?"]] },
+          ketLuan: { vi: "GV nhấn mạnh giáo dục an toàn giao thông: luôn thắt dây an toàn, giữ khoảng cách, không phóng nhanh, không phanh gấp.",
+            en: "T stresses road safety: always wear a seat belt, keep a safe distance, do not speed and do not brake suddenly.",
+            noi: [["Always wear your seat belt and keep a safe distance.", "Luôn thắt dây an toàn và giữ khoảng cách an toàn."]] }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: dự án infographic; phanh khẩn cấp tự động", en: "Digital skills and AI: infographic project; automatic emergency braking" }, slide: [17, 18], tiet: 2,
+      { ten: { vi: "Năng lực số và tích hợp AI: dự án infographic; phanh khẩn cấp tự động", en: "Digital skills and AI: infographic project; automatic emergency braking" }, slide: [18, 19], tiet: 2,
         mucTieu: { vi: "Tìm kiếm, lọc video tin cậy (1.1.NC1b); cộng tác trên Padlet/Google Docs (2.4.NC1a); thiết kế infographic/video tuyên truyền (3.1.NC1b); phân tích vai trò và giới hạn của AI trong phanh tự động, trách nhiệm của con người (NLa, NLb).", en: "Search and filter trusted videos; collaborate on Padlet/Google Docs; design an infographic or video; analyse the role and limits of AI braking and human responsibility." },
         noiDung: { vi: "Giao dự án nhóm và tiêu chí đánh giá; sơ đồ cảm biến → AI → phanh; tính quãng đường dừng 60 m và 44 m (số liệu giả định).", en: "The group project and checklist; sensors → AI → brakes; stopping distances 60 m and 44 m (assumed data)." },
         sanPham: { vi: "Bài đăng Padlet và infographic/video của nhóm (nộp sau 1 tuần); lời giải 20 m, 4 m, 40 m; ý kiến về trách nhiệm của người lái.", en: "Each group's Padlet post and infographic/video (due in one week); answers 20 m, 4 m, 40 m; views on the driver's responsibility." },
         toChuc: {
-          chuyenGiao: "GV giao nhiệm vụ dự án và tiêu chí (slide 17, 4 phút); chiếu sơ đồ phanh khẩn cấp tự động, giao tính quãng đường: “Speed times reaction time” (slide 18, 5 phút).",
-          thucHien: "Nhóm phân công tìm video, đăng Padlet; học sinh tính quãng đường phản ứng và tổng quãng đường dừng.",
-          baoCao: "Học sinh đọc kết quả; lớp chọn đáp án câu hỏi dùng điện thoại khi lái.",
-          ketLuan: "GV chốt: AI giúp phanh sớm hơn nhưng không xoá được quán tính; con người giữ quyền kiểm soát và chịu trách nhiệm. Dự án làm ở nhà."
+          chuyenGiao: { vi: "GV giao nhiệm vụ dự án và tiêu chí (slide 18, 4 phút); chiếu sơ đồ phanh khẩn cấp tự động, giao tính quãng đường: “Speed times reaction time” (slide 19, 5 phút).",
+            en: "T gives the project task and the checklist (slide 18, 4 minutes); T shows the diagram of automatic emergency braking and asks Ss to calculate the distances: “Speed times reaction time” (slide 19, 5 minutes).",
+            noi: [["Your group will make an infographic about inertia and road safety.", "Nhóm em sẽ làm một infographic về quán tính và an toàn giao thông."], ["Reaction distance equals speed times reaction time.", "Quãng đường phản ứng bằng tốc độ nhân thời gian phản ứng."]] },
+          thucHien: { vi: "Nhóm phân công tìm video, đăng Padlet; học sinh tính quãng đường phản ứng và tổng quãng đường dừng.",
+            en: "Groups share out the tasks of finding videos and posting on Padlet; Ss calculate the reaction distance and the total stopping distance." },
+          baoCao: { vi: "Học sinh đọc kết quả; lớp chọn đáp án câu hỏi dùng điện thoại khi lái.",
+            en: "Ss read out their results; the class chooses the answer to the question about using a phone while driving.",
+            noi: [["What is the stopping distance with AI? And without AI?", "Quãng đường dừng khi có AI là bao nhiêu? Khi không có AI?"]] },
+          ketLuan: { vi: "GV chốt: AI giúp phanh sớm hơn nhưng không xoá được quán tính; con người giữ quyền kiểm soát và chịu trách nhiệm. Dự án làm ở nhà.",
+            en: "T concludes: AI helps a car brake earlier but cannot remove its inertia; people stay in control and remain responsible. The project is done at home.",
+            noi: [["AI can help, but it cannot remove inertia. People are still responsible.", "AI có thể giúp, nhưng không xoá được quán tính. Con người vẫn phải chịu trách nhiệm."]] }
         } },
-      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [19, 20], tiet: 2,
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [20, 21], tiet: 2,
         mucTieu: { vi: "Vận dụng định luật 1 Newton và khái niệm quán tính giải câu hỏi, bài tập.", en: "Use Newton's first law and inertia in questions and problems." },
         noiDung: { vi: "Chọn câu đúng, bài xe trượt 60 N (phần thêm); trò chơi hộp quà bí mật 8 ô.", en: "Choose the correct statement, the 60 N sledge (extra); the 8-box mystery game." },
         sanPham: { vi: "Đáp án C và lời giải bài xe trượt; điểm các đội trong trò chơi.", en: "Answer C and the sledge solution; team scores." },
         toChuc: {
-          chuyenGiao: "GV giao câu chọn đúng, làm cá nhân 2 phút (slide 19, nếu còn giờ); tổ chức trò chơi hộp quà 4 đội (slide 20, 5 phút).",
-          thucHien: "Học sinh làm cá nhân rồi đối chiếu với bạn; các đội chọn hộp, bàn 20 giây và trả lời.",
-          baoCao: "Đội trả lời bằng tiếng Anh được 2 điểm, tiếng Việt 1 điểm.",
-          ketLuan: "GV sửa các hiểu lầm: “vật chuyển động được là nhờ có lực”; “không có lực thì vật dừng ngay”."
+          chuyenGiao: { vi: "GV giao câu chọn đúng, làm cá nhân 2 phút (slide 20, nếu còn giờ); tổ chức trò chơi hộp quà 4 đội (slide 21, 5 phút).",
+            en: "T gives the multiple-choice question for individual work, 2 minutes (slide 20, if there is time); T runs the mystery-box game for 4 teams (slide 21, 5 minutes).",
+            noi: [["Work alone for two minutes, then check with your partner.", "Làm cá nhân hai phút rồi đối chiếu với bạn."], ["Each team chooses a box. Answer in English to get two points.", "Mỗi đội chọn một hộp. Trả lời bằng tiếng Anh được hai điểm."]] },
+          thucHien: { vi: "Học sinh làm cá nhân rồi đối chiếu với bạn; các đội chọn hộp, bàn 20 giây và trả lời.",
+            en: "Ss work alone and then check with a partner; the teams choose a box, discuss for 20 seconds and answer.",
+            noi: [["You have twenty seconds to discuss with your team.", "Các em có hai mươi giây để bàn với đội."]] },
+          baoCao: { vi: "Đội trả lời bằng tiếng Anh được 2 điểm, tiếng Việt 1 điểm.",
+            en: "An answer in English scores 2 points, in Vietnamese 1 point.",
+            noi: [["Can you say it in English?", "Em nói bằng tiếng Anh được không?"]] },
+          ketLuan: { vi: "GV sửa các hiểu lầm: “vật chuyển động được là nhờ có lực”; “không có lực thì vật dừng ngay”.",
+            en: "T corrects the common misconceptions: “an object moves only because a force acts on it” and “with no force, an object stops at once”.",
+            noi: [["Be careful: an object does not need a force to keep moving.", "Cẩn thận: vật không cần lực để tiếp tục chuyển động."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [21, 24], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [22, 25], tiet: 2,
         mucTieu: { vi: "Hệ thống kiến thức và từ vựng; kiểm tra nhanh; giao nhiệm vụ về nhà.", en: "Sum up knowledge and vocabulary; quick check; give homework." },
         noiDung: { vi: "Ghép thẻ Anh – Việt; đúng/sai (phần thêm); phần Ghi nhớ; nhiệm vụ về nhà; lời chào.", en: "Matching cards; true or false (extra); Remember box; homework; goodbye." },
         sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà.", en: "Game results; homework written down." },
         toChuc: {
-          chuyenGiao: "GV tổ chức ghép thẻ (slide 21, 3 phút), đúng/sai nếu còn giờ (slide 22); chiếu tổng kết (slide 23, 2 phút).",
-          thucHien: "Mỗi đội cử một bạn lên ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ đúng/sai.",
-          baoCao: "Học sinh trả lời câu hỏi “What is inertia?”.",
-          ketLuan: "GV giao hoàn thành dự án infographic, giải thích hiện tượng giũ bụi, xe tải đi chậm; đọc trước Bài 15; chào lớp (slide 24)."
+          chuyenGiao: { vi: "GV tổ chức ghép thẻ để kiểm tra nhanh từ vựng (slide 22, 3 phút); đúng/sai nếu còn giờ (slide 23); chiếu tổng kết và phiếu ra lớp (slide 24, 2 phút).",
+            en: "T runs the card-matching game as a quick vocabulary check (slide 22, 3 minutes); the true-or-false game if there is time (slide 23); T shows the summary and the exit ticket (slide 24, 2 minutes).",
+            noi: [["Let's check the key words. Match the English words with their meanings.", "Cùng kiểm tra từ khoá. Ghép từ tiếng Anh với nghĩa của nó."]] },
+          thucHien: { vi: "Mỗi đội cử một bạn lên ghép thẻ, đọc to từ tiếng Anh; cả lớp giơ thẻ đúng/sai; học sinh viết phiếu ra lớp.",
+            en: "Each team sends one S to match the cards and read the English words aloud; the class holds up true/false cards; Ss write the exit ticket.",
+            noi: [["Read the English word aloud before you match it.", "Đọc to từ tiếng Anh trước khi ghép."]] },
+          baoCao: { vi: "Học sinh trả lời câu hỏi “What is inertia?”; nộp phiếu ra lớp.",
+            en: "Ss answer the question “What is inertia?” and hand in the exit ticket.",
+            noi: [["What is inertia? Use the word “tendency”.", "Quán tính là gì? Dùng từ “tendency”."]] },
+          ketLuan: { vi: "GV giao hoàn thành dự án infographic, giải thích hiện tượng giũ bụi, xe tải đi chậm; đọc trước Bài 15; chào lớp (slide 25).",
+            en: "T asks Ss to finish the infographic project and to explain why dust flies off when we shake clothes and why heavy lorries drive slowly; Ss read Lesson 15 before the next lesson; T says goodbye (slide 25).",
+            noi: [["Finish your infographic and read Lesson 15. Goodbye, class!", "Hoàn thành infographic và đọc trước Bài 15. Chào cả lớp!"]] }
         } }
     ]
   },
@@ -146,7 +295,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks.", "Các em lấy vở ra."]
       ],
       tu: [["dynamics", "/daɪˈnæmɪks/", "động lực học"], ["law", "/lɔː/", "định luật"], ["force", "/fɔːs/", "lực"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 12, 13). Tiết 1: khởi động (tàu Voyager), I. Lực và chuyển động (Aristotle, thí nghiệm Galilei; slide 7 thí nghiệm mô phỏng/video là phần thêm), II. Định luật 1 Newton và ý nghĩa, ví dụ lực cân bằng (slide 1–10). Tiết 2: III. Quán tính (khái niệm, thí nghiệm xe lăn, hành khách trên xe, khối lượng và mức quán tính), ứng dụng, an toàn giao thông, hoạt động năng lực số/AI, trò chơi, củng cố (slide 11–23). PowerPoint 83 MB trong danh sách chưa đọc được; tiến trình theo tệp “Bai 14 - Dinh luat I Newton.pptx” của thầy và SGK."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 12, 13). Tiết 1: từ vựng (slide 4, bảng từ Lesson 9 của tài liệu Bộ GD&ĐT), khởi động (tàu Voyager), I. Lực và chuyển động (Aristotle, thí nghiệm Galilei; slide 8 thí nghiệm mô phỏng/video là phần thêm), II. Định luật 1 Newton và ý nghĩa, ví dụ lực cân bằng (slide 1–11). Tiết 2: III. Quán tính (khái niệm, thí nghiệm xe lăn, hành khách trên xe, khối lượng và mức quán tính), ứng dụng, an toàn giao thông, hoạt động năng lực số/AI, trò chơi, củng cố (slide 12–24). PowerPoint 83 MB trong danh sách chưa đọc được; tiến trình theo tệp “Bai 14 - Dinh luat I Newton.pptx” của thầy và SGK."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -198,7 +347,42 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Have you ever used Padlet or Google Docs to work in a group?", "Em đã từng dùng Padlet hoặc Google Docs để làm việc nhóm chưa?", "Yes/No – free answer (học sinh tự trả lời)."]],
       tu: [["infographic", "/ˌɪnfəʊˈɡræfɪk/", "đồ hoạ thông tin"], ["sensor", "/ˈsensə(r)/", "cảm biến"], ["responsibility", "/rɪˌspɒnsəˈbɪləti/", "trách nhiệm"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLb). Các năng lực này được thực hiện ở slide 17 (dự án nhóm: tìm video, Padlet/Google Docs, infographic) và slide 18 (phanh khẩn cấp tự động, trách nhiệm của con người)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLb). Các năng lực này được thực hiện ở slide 18 (dự án nhóm: tìm video, Padlet/Google Docs, infographic) và slide 19 (phanh khẩn cấp tự động, trách nhiệm của con người)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["Newton's first law", "Định luật 1 Newton", "According to Newton's first law, an object remains at rest or continues to move with constant velocity unless acted upon by a resultant force."],
+            ["inertia", "quán tính", "Because of inertia, the passengers move forwards when the bus stops suddenly."],
+            ["state of rest", "trạng thái đứng yên", "A book on a table remains in a state of rest because the resultant force acting on it is zero."],
+            ["tendency", "xu hướng", "The natural tendency of objects to resist a change in their state of rest or of uniform motion is called inertia."],
+            ["law of inertia", "định luật quán tính", "Newton's first law is often called the law of inertia because it describes an object's resistance to changes in its motion."],
+            ["resist", "chống lại", "An object with a larger mass resists changes in its motion more strongly than an object with a smaller mass."],
+            ["to maintain motion", "duy trì chuyển động", "No force is needed to maintain motion at constant velocity; a force is only needed to change the velocity of an object."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Do quán tính, hành khách có xu hướng tiếp tục chuyển động về phía trước.”", en: "Useful language: “Because of inertia, the passenger tends to keep moving forwards.”" },
+          { vi: "Mẫu câu: “Nếu hợp lực tác dụng lên vật bằng 0 thì vật tiếp tục đứng yên hoặc chuyển động thẳng đều.”", en: "Useful language: “If the resultant force on an object is zero, it remains at rest or moves at constant velocity.”" },
+          { vi: "Mẫu câu: “Vật có khối lượng lớn hơn chống lại sự thay đổi chuyển động mạnh hơn.”", en: "Useful language: “An object with a larger mass resists changes in its motion more strongly.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: inertia, tendency, resist.", "Nghe và nhắc lại: inertia, tendency, resist."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “quán tính”?", "Từ nào có nghĩa là “quán tính”?", "Inertia."], ["A book is lying on a table. Is it in a state of rest or in motion?", "Quyển sách nằm trên bàn đang ở trạng thái đứng yên hay chuyển động?", "It is in a state of rest (trạng thái đứng yên)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["inertia", "/ɪˈnɜːʃə/", "quán tính"], ["tendency", "/ˈtendənsi/", "xu hướng"], ["resist", "/rɪˈzɪst/", "chống lại"], ["maintain", "/meɪnˈteɪn/", "duy trì"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (inertia, tendency, resist); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết (cả tiết 2); cuối bài kiểm tra nhanh 5 từ (inertia, state of rest, law of inertia, tendency, resist) bằng trò chơi ghép thẻ (slide 22). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Tài liệu dùng “resultant force”, bài giảng dùng “net force” – cùng nghĩa là hợp lực, nên nói cho học sinh biết. Từ khoá lấy đúng bảng từ vựng Lesson 9 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -230,7 +414,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh trong một phút."]],
       tu: [["space probe", "/speɪs prəʊb/", "tàu thăm dò vũ trụ"], ["launch", "/lɔːntʃ/", "phóng (tàu)"], ["drag", "/dræɡ/", "lực cản"]],
-      meo: "Theo PowerPoint của thầy (tệp “Bai 14 - Dinh luat I Newton.pptx”), slide “Khởi động” về tàu Voyager. Không cần đáp án đúng ngay; ghi các ý kiến lên bảng, cuối tiết 1 quay lại giải thích bằng định luật 1 Newton. Lưu ý: ở xa, lực hút của Mặt Trời rất nhỏ nhưng vẫn có; câu hỏi chỉ nhằm gợi ý “không cần lực để duy trì chuyển động”."
+      meo: "Theo PowerPoint của thầy (tệp “Bai 14 - Dinh luat I Newton.pptx”), slide “Khởi động” về tàu Voyager. Không cần đáp án đúng ngay; ghi các ý kiến lên bảng, cuối tiết 1 quay lại giải thích bằng định luật 1 Newton. Lưu ý: ở xa, lực hút của Mặt Trời rất nhỏ nhưng vẫn có; câu hỏi chỉ nhằm gợi ý “không cần lực để duy trì chuyển động”. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide 4 Từ vựng (4 phút) ngay trước khởi động; tiết 1 từ 38 lên 42 phút (vẫn ≤ 45) nên không phải rút phút slide nào."
     },
 
     /* ===== 5. Lực và chuyển động: Aristotle ===== */
@@ -346,7 +530,7 @@ window.BAI_GIANG = {
         ["Watch the speedometer in the simulation.", "Quan sát đồng hồ tốc độ trong mô phỏng."]
       ],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["crate", "/kreɪt/", "thùng hàng"], ["applied force", "/əˈplaɪd fɔːs/", "lực tác dụng (lực đẩy)"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"]],
-      meo: "Slide thêm: kiểm chứng thí nghiệm lí tưởng của Galilei (slide 6) trước khi phát biểu định luật 1. Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET nhúng được; video tiếng Anh, không phải video SGK – thầy/cô xem trước để chọn đoạn (chỉ kiểm tra được tiêu đề). Không có mạng: bỏ qua, làm thí nghiệm đẩy bút trên mặt bàn và mặt kính.",
+      meo: "Slide thêm: kiểm chứng thí nghiệm lí tưởng của Galilei (slide 7) trước khi phát biểu định luật 1. Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET nhúng được; video tiếng Anh, không phải video SGK – thầy/cô xem trước để chọn đoạn (chỉ kiểm tra được tiêu đề). Không có mạng: bỏ qua, làm thí nghiệm đẩy bút trên mặt bàn và mặt kính.",
       them: true
     },
 
@@ -827,13 +1011,13 @@ window.BAI_GIANG = {
           loai: "ghepThe",
           cap: [
             ["inertia", "quán tính"],
+            ["state of rest", "trạng thái đứng yên"],
+            ["law of inertia", "định luật quán tính"],
+            ["tendency", "xu hướng"],
+            ["resist", "chống lại"],
             ["net force", "hợp lực"],
-            ["balanced forces", "các lực cân bằng"],
             ["friction", "ma sát"],
-            ["at rest", "đứng yên"],
-            ["constant velocity", "vận tốc không đổi"],
-            ["seat belt", "dây an toàn"],
-            ["braking distance", "quãng đường phanh"]
+            ["seat belt", "dây an toàn"]
           ]
         } }
       ],
@@ -844,7 +1028,7 @@ window.BAI_GIANG = {
       hoiGV: [["Use “inertia” in a sentence.", "Đặt một câu có từ “inertia”.", "Because of inertia, passengers lean forwards when the bus brakes."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"], ["Read it aloud, please.", "Em đọc to nhé."]],
       tu: [["match", "/mætʃ/", "ghép"], ["card", "/kɑːd/", "thẻ"]],
-      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Mỗi đội cử 1 bạn lên ghép lần lượt; đội ghép nhanh và đọc đúng được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): 5 cặp đầu (inertia, state of rest, law of inertia, tendency, resist) là từ khoá của bảng từ vựng slide 4 – đây là bước kiểm tra nhanh từ vựng cuối bài."
     },
 
     /* ---- Thêm: đúng hay sai ---- */
@@ -893,7 +1077,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành dự án nhóm: bài đăng Padlet và infographic/video “Quán tính và an toàn giao thông” (slide 17).", en: "Finish the group project: your Padlet post and infographic/video “Inertia and road safety” (slide 17)." },
+          { vi: "Hoàn thành dự án nhóm: bài đăng Padlet và infographic/video “Quán tính và an toàn giao thông” (slide 18).", en: "Finish the group project: your Padlet post and infographic/video “Inertia and road safety” (slide 18)." },
           { vi: "Giải thích bằng quán tính: vì sao khi giũ quần áo, bụi bay ra? Vì sao xe tải chở nặng phải đi chậm?", en: "Explain with inertia: why does dust fly off when we shake clothes? Why must heavy lorries drive slowly?" },
           { vi: "Đọc trước Bài 15. Định luật 2 Newton.", en: "Read Lesson 15. Newton's second law." }
         ] }
