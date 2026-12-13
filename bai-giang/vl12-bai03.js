@@ -26,11 +26,13 @@
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (273,15), tiếng Anh dùng dấu chấm (273.15). Không có video, không liên kết ngoài trang (trừ slide góc thí nghiệm).
    Rà soát 13/12/2026: 25 → 26 slide. Đối chiếu SGK KNTT tr.15–19: PowerPoint KGV theo bộ sách khác (Bảng 3.1, Hình 3.1, Hình 3.3,
-     “Vận dụng tr.20” không có trong KNTT) → slide 6 thay bằng Hoạt động cốc nhôm SGK tr.15, thực hành hai cốc chuyển thành thực hành
-     bổ sung (slide 7), thêm Câu hỏi tr.16 (slide 8), Hoạt động tr.17 câu 1–4 và Câu hỏi 1–3 tr.18 (slide 12–14), bảng Luyện tập 2 – Hình 3.3
-     thay bằng Câu hỏi 1, 2 tr.18 (tính lại với 273,15). Thêm slide 9 (thêm) góc thí nghiệm: PhET Energy Forms and Changes + video YouTube
+     “Vận dụng tr.20” không có trong KNTT) → slide 7 thay bằng Hoạt động cốc nhôm SGK tr.15, thực hành hai cốc chuyển thành thực hành
+     bổ sung (slide 8), thêm Câu hỏi tr.16 (slide 9), Hoạt động tr.17 câu 1–4 và Câu hỏi 1–3 tr.18 (slide 13–15), bảng Luyện tập 2 – Hình 3.3
+     thay bằng Câu hỏi 1, 2 tr.18 (tính lại với 273,15). Thêm slide 10 (thêm) góc thí nghiệm: PhET Energy Forms and Changes + video YouTube
      xcyU8oXBn6k. Hình mới: vl12-bai03/coc-nhom.svg, vl12-bai03/nhiet-do-noi-nang.svg; sửa hai-coc.svg (mũi tên đè nhiệt kế t₁, chữ tràn).
-     Điền gợi ý trả lời câu hỏi GV ở trò hộp quà; thêm khbd. */
+     Điền gợi ý trả lời câu hỏi GV ở trò hộp quà; thêm khbd.
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
+     Thời lượng: tiết 1 42 → 44 phút (slide 3: 2 → 1, ô chữ slide 6: 4 → 3 phút); tiết 2 46 → 45 phút (hộp quà slide 22: 5 → 4 phút). */
 window.BAI_GIANG = {
   ma: "vl12-bai03",
   tomTat: "../#/bai/bai-3-nhiet-do-thang-nhiet-do-nhiet-ke",
@@ -40,106 +42,266 @@ window.BAI_GIANG = {
     thoiLuong: "2 tiết (90 phút) · tuần 3–4 theo kế hoạch giáo dục",
     thietBi: {
       gv: [
-        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video (slide 9).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 9)." },
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video (slide 10).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 10)." },
         { vi: "Mỗi nhóm: bình cách nhiệt, cốc nhôm, 2 nhiệt kế, nước nóng khoảng 60 °C và nước khoảng 30 °C (Hoạt động SGK tr.15); nếu có: cốc kim loại, cốc thuỷ tinh cho thực hành bổ sung.", en: "Each group: an insulated container, an aluminium cup, 2 thermometers, hot water (about 60 °C) and water at about 30 °C (textbook activity p. 15); if possible a metal cup and a glass cup for the extra practical." },
-        { vi: "Phiếu học tập 4 câu về thang Celsius, Kelvin, nhiệt độ không tuyệt đối và công thức chuyển đổi; bảng tính mẫu (slide 10, 16).", en: "A 4-question worksheet on the Celsius and Kelvin scales, absolute zero and the conversion formula; a sample spreadsheet (slides 10, 16)." },
-        { vi: "Thẻ ✔ Đúng / ✘ Sai cho mỗi học sinh (slide 20); bảng điểm 4 đội cho trò chơi.", en: "TRUE / FALSE cards for every student (slide 20); a score board for 4 teams." }
+        { vi: "Phiếu học tập 4 câu về thang Celsius, Kelvin, nhiệt độ không tuyệt đối và công thức chuyển đổi; bảng tính mẫu (slide 11, 17).", en: "A 4-question worksheet on the Celsius and Kelvin scales, absolute zero and the conversion formula; a sample spreadsheet (slides 11, 17)." },
+        { vi: "Thẻ ✔ Đúng / ✘ Sai cho mỗi học sinh (slide 21); bảng điểm 4 đội cho trò chơi.", en: "TRUE / FALSE cards for every student (slide 21); a score board for 4 teams." }
       ],
       hs: [
         { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có bảng tính và mạng (nếu có) để tra cứu, làm bộ chuyển đổi °C ↔ K.", en: "One phone or computer per group with a spreadsheet and Internet (if possible) to search and build a °C ↔ K converter." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 3 – Lớp 12, Lesson 12.3) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương (Project 5 “Keeping Cool in Vietnam – A Thermal Energy Audit” của tài liệu, ôn chương Vật lí nhiệt; đo nhiệt độ bằng nhiệt kế, báo cáo bằng tiếng Anh). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project (Project 5 “Keeping Cool in Vietnam – A Thermal Energy Audit”, reviewing the thermal physics chapter; Ss measure temperatures with thermometers and present in English). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 12.3, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "temperature", am: "/ˈtemprətʃə(r)/", nghia: "nhiệt độ", cau: "Temperature determines the direction of net thermal energy transfer between two objects in thermal contact." },
+        { tu: "thermal equilibrium", am: "/ˈθɜːml ˌiːkwɪˈlɪbriəm/", nghia: "trạng thái cân bằng nhiệt", cau: "Two objects are in thermal equilibrium when they are at the same temperature, so there is no net transfer of thermal energy between them." },
+        { tu: "temperature scale", am: "/ˈtemprətʃə skeɪl/", nghia: "thang nhiệt độ", cau: "The Celsius scale and the Kelvin scale are two widely used temperature scales in scientific measurements." },
+        { tu: "absolute zero", am: "/ˈæbsəluːt ˈzɪərəʊ/", nghia: "độ không tuyệt đối", cau: "The lowest possible temperature is zero kelvin on the thermodynamic temperature scale, and this is known as absolute zero." },
+        { tu: "Celsius scale", am: "/ˈselsiəs skeɪl/", nghia: "thang nhiệt độ Celsius", cau: "The Celsius scale was originally defined by the freezing and boiling points of pure water at standard pressure." },
+        { tu: "Kelvin scale", am: "/ˈkelvɪn skeɪl/", nghia: "thang nhiệt độ Kelvin", cau: "The Kelvin scale is the standard temperature scale used in thermodynamics; its unit is the kelvin (K)." },
+        { tu: "triple point", am: "/ˈtrɪpl pɔɪnt/", nghia: "điểm ba", cau: "The triple point of water is a specific condition where all three phases of water exist simultaneously in equilibrium." },
+        { tu: "thermometer", am: "/θəˈmɒmɪtə(r)/", nghia: "nhiệt kế", cau: "A thermometer is a device designed to measure temperature accurately." },
+        { tu: "thermal expansion", am: "/ˈθɜːml ɪkˈspænʃn/", nghia: "sự nở vì nhiệt", cau: "Many conventional thermometers use the thermal expansion of a liquid to indicate temperature changes." },
+        { tu: "thermocouple", am: "/ˈθɜːməʊkʌpl/", nghia: "cặp nhiệt điện", cau: "The e.m.f. of a thermocouple depends on the temperature difference between its two junctions." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Mô tả chiều truyền năng lượng nhiệt", en: "Describing the direction of heat transfer" }, mau: ["Thermal energy is transferred from block A to block B because A is at a higher temperature.", "The transfer stops when the two objects reach the same temperature."] },
+          { chucNang: { vi: "Đọc và chuyển đổi nhiệt độ", en: "Reading and converting temperatures" }, mau: ["Minus five degrees Celsius is two hundred and sixty-eight point one five kelvin.", "To convert to kelvin, we add 273.15 to the Celsius temperature."] },
+          { chucNang: { vi: "Định nghĩa", en: "Defining" }, mau: ["Absolute zero is the lowest possible temperature, zero kelvin.", "A thermometer is a device that measures temperature using a property that changes with temperature."] },
+          { chucNang: { vi: "So sánh, chọn thiết bị", en: "Comparing and choosing a device" }, mau: ["A thermocouple is better for a furnace because it can measure very high temperatures.", "A change of one kelvin is equal to a change of one degree Celsius."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi báo cáo số đo hoạt động cốc nhôm, đọc nhiệt độ (“minus five degrees Celsius”, “kelvin”), trình bày bộ chuyển đổi nhiệt độ, giải thích lựa chọn nhiệt kế, trình bày sơ đồ hệ thống AI cảnh báo nhiệt độ và trả lời phiếu ra lớp.", en: "Ss produce English sentences when they report the readings of the aluminium-cup activity, read temperatures aloud (“minus five degrees Celsius”, “kelvin”), present their temperature converter, explain their choice of thermometer, present the AI temperature-alert system and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Năng lượng nhiệt tự truyền từ vật nhiệt độ cao sang vật nhiệt độ thấp; cân bằng nhiệt; thang Celsius (0 °C, 100 °C), thang Kelvin (0 K, điểm ba 273,16 K); nhiệt độ không tuyệt đối; T = t + 273,15, ΔT = Δt; các loại nhiệt kế.", en: "Thermal energy flows by itself from a higher to a lower temperature; thermal equilibrium; the Celsius scale (0 °C, 100 °C) and the Kelvin scale (0 K, triple point 273.16 K); absolute zero; T = t + 273.15, ΔT = Δt; types of thermometer." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để mô tả chiều truyền nhiệt, đọc và đổi nhiệt độ, định nghĩa, chọn nhiệt kế phù hợp.", en: "Use the key words and the sentence frames in b) to describe the direction of heat transfer, read and convert temperatures, define terms and choose a suitable thermometer." },
+        cognition: { vi: "Đo và ghi số liệu theo thời gian, vẽ đồ thị trong bảng tính; tính và kiểm tra chuyển đổi; giải thích bằng động năng phân tử; thiết kế hệ thống cảnh báo và cân nhắc đạo đức.", en: "Measure and record data over time and plot a graph in a spreadsheet; calculate and check conversions; explain with molecular kinetic energy; design an alert system and consider ethics." },
+        culture: { vi: "Nhiệt kế hồng ngoại ở cổng trường; cảnh báo cháy rừng tràm (U Minh, Phú Quốc); Anders Celsius và Lord Kelvin; thang Fahrenheit trong tài liệu tiếng Anh, ứng dụng thời tiết.", en: "Infrared thermometers at the school gate; fire alerts for melaleuca forests (U Minh, Phu Quoc); Anders Celsius and Lord Kelvin; the Fahrenheit scale in English materials and weather apps." }
+      },
+      phieu: {
+        tomTat: [
+          "Thermal equilibrium: when two objects at different temperatures are in contact, thermal energy is transferred from the object at the higher temperature to the object at the lower temperature. The transfer stops when they reach the same temperature; they are then in thermal equilibrium.",
+          "The Kelvin scale starts at absolute zero (0 K = −273.15 °C), the lowest possible temperature. The kelvin (K) is the SI unit of temperature; we write it without a degree sign.",
+          "Conversion formula: T = t + 273.15, where T is in kelvin and t is in degrees Celsius. A change of 1 K equals a change of 1 °C: ΔT = Δt."
+        ],
+        viDu: {
+          de: "The boiling point of liquid nitrogen is about −195.8 °C. Calculate this temperature on the Kelvin (thermodynamic) scale.",
+          buoc: [
+            "Step 1 – Identify the known value: t = −195.8 °C.",
+            "Step 2 – Write the formula: T = t + 273.15.",
+            "Step 3 – Substitute and conclude: T = −195.8 + 273.15 = 77.35 K ≈ 77.4 K."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "What is absolute zero on the Celsius scale?", chon: ["0 °C", "−100 °C", "−273.15 °C", "273.15 °C"], dung: 2, dap: "C. 0 K = 0 − 273.15 = −273.15 °C." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["triple point", "điểm ba"], ["thermocouple", "cặp nhiệt điện"], ["thermal expansion", "sự nở vì nhiệt"], ["temperature scale", "thang nhiệt độ"]], dap: "1 – điểm ba; 2 – cặp nhiệt điện; 3 – sự nở vì nhiệt; 4 – thang nhiệt độ." },
+          { loai: "dien", de: "Fill in the blanks: The SI unit of temperature is the ______ (K), and we write it without a degree sign. Two objects at the same temperature are in thermal ______.", dap: "kelvin; equilibrium." },
+          { loai: "dungSai", de: "The temperature of a classroom is 25 °C.", y: [
+            { en: "On the Kelvin scale, the temperature is 298.15 K.", dung: true },
+            { en: "If the temperature rises by 5 °C, it rises by 5 K.", dung: true },
+            { en: "0 K is the same as 0 °C.", dung: false },
+            { en: "A temperature of −10 K is possible.", dung: false }
+          ], dap: "a True: 25 + 273.15 = 298.15 K. b True: ΔT = Δt. c False: 0 K = −273.15 °C. d False: 0 K is the lowest possible temperature, so negative kelvin temperatures do not exist." },
+          { loai: "tinh", de: "The temperature of a gas in a metal cylinder is increased from 20 °C to 120 °C. (a) Find the initial and final temperatures in kelvin. (b) Calculate the change in temperature ΔT in kelvin. (c) Is the size of the change different on the Celsius scale?", dap: "(a) T₁ = 20 + 273.15 = 293.15 K; T₂ = 120 + 273.15 = 393.15 K. (b) ΔT = 393.15 − 293.15 = 100 K. (c) No: Δt = 120 − 20 = 100 °C, the same size, because one kelvin is the same size as one degree Celsius." },
+          { loai: "giaiThich", de: "Two metal blocks, A at 80 °C and B at 25 °C, are put in contact inside an insulated container. State the direction of the net thermal energy transfer and the condition for this transfer to stop.", dap: "Thermal energy is transferred from block A (higher temperature) to block B (lower temperature). It stops when A and B reach the same temperature, that is, when they are in thermal equilibrium." },
+          { loai: "giaiThich", de: "Explain the meaning of absolute zero in terms of the kinetic energy of the particles, and state its value on the Celsius scale.", dap: "At absolute zero the particles would have their lowest possible energy: the kinetic energy of their thermal motion would be zero and their potential energy would be at a minimum. No lower temperature is possible. Absolute zero is 0 K = −273.15 °C." },
+          { loai: "giaiThich", de: "A physical property that changes with temperature can be used to measure temperature. Name two such properties and give one example of a thermometer that uses each.", dap: "For example: (1) the thermal expansion of a liquid – a liquid-in-glass (alcohol or mercury) thermometer; (2) the electrical resistance of a metal – a resistance thermometer; also the e.m.f. of a thermocouple – a thermocouple thermometer, or infrared radiation – an infrared thermometer." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet 3, Lesson 12.3, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12): giữ tóm tắt, ví dụ mẫu (nitrogen lỏng, ghi đủ 77,35 K ≈ 77,4 K) và 4 câu hỏi; thêm câu trắc nghiệm, nối cột, điền khuyết và đúng/sai. Câu độ không tuyệt đối trả lời theo SGK KNTT (động năng chuyển động nhiệt bằng 0, thế năng tối thiểu)."
+      },
+      docCongThuc: [
+        ["T = t + 273.15", "T equals t plus two hundred and seventy-three point one five", "The temperature in kelvin equals the temperature in degrees Celsius plus 273.15."],
+        ["ΔT = Δt", "delta T equals delta t", "A change of one kelvin is the same as a change of one degree Celsius."],
+        ["0 K = −273.15 °C", "zero kelvin equals minus two hundred and seventy-three point one five degrees Celsius", "Absolute zero, the lowest possible temperature."],
+        ["273.16 K", "two hundred and seventy-three point one six kelvin", "The temperature of the triple point of water (say “kelvin”, not “degrees kelvin”)."],
+        ["−5 °C", "minus five degrees Celsius", "A temperature below the freezing point of water."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Nêu đúng chiều truyền năng lượng nhiệt và điều kiện cân bằng nhiệt.", en: "States the direction of heat transfer and the condition for thermal equilibrium correctly." },
+          { vi: "Nêu được mốc của thang Celsius, thang Kelvin; ý nghĩa nhiệt độ không tuyệt đối.", en: "States the fixed points of the Celsius and Kelvin scales and the meaning of absolute zero." },
+          { vi: "Đổi đúng T = t + 273,15; biết ΔT = Δt; chọn được nhiệt kế phù hợp với khoảng nhiệt độ cần đo.", en: "Converts correctly with T = t + 273.15; knows that ΔT = Δt; chooses a suitable thermometer for the temperature range." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: thermal equilibrium, absolute zero, Kelvin scale, thermometer.", en: "Uses the key words correctly: thermal equilibrium, absolute zero, Kelvin scale, thermometer." },
+          { vi: "Đọc đúng nhiệt độ: “minus five degrees Celsius”, “two hundred and seventy-three kelvin” (không nói “degrees kelvin”).", en: "Reads temperatures correctly: “minus five degrees Celsius”, “two hundred and seventy-three kelvin” (not “degrees kelvin”)." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Đổi 37 °C sang kelvin và đọc to kết quả bằng tiếng Anh.", en: "Convert 37 °C to kelvin and read the answer aloud in English." },
+          { vi: "Hai vật 80 °C và 25 °C tiếp xúc nhau: năng lượng nhiệt truyền theo chiều nào, khi nào dừng?", en: "Two objects at 80 °C and 25 °C are in contact: which way does thermal energy flow, and when does it stop?" },
+          { vi: "Viết nghĩa tiếng Việt của 3 từ: absolute zero, triple point, thermocouple; đặt một câu tiếng Anh với một từ.", en: "Write the Vietnamese meaning of 3 words: absolute zero, triple point, thermocouple; write one English sentence with one of them." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Tạo hứng thú; nêu vấn đề “làm thế nào nhận biết sự truyền nhiệt năng giữa các vật”; làm quen từ temperature, thermometer, kelvin.", en: "Get interested; raise the question of how we can tell that heat passes between objects; meet the words temperature, thermometer, kelvin." },
         noiDung: { vi: "Mục tiêu, năng lực số và AI; tình huống rửa tay nước nóng – lạnh; câu hỏi mở đầu SGK tr.15; trò chơi ô chữ 6 hàng, từ khoá KELVIN.", en: "Objectives, digital skills and AI; washing hands in hot and cold water; the opening question on p. 15; a 6-row crossword with the keyword KELVIN." },
         sanPham: { vi: "Bảng chiều truyền nhiệt (tay → nước, nước → tay) của các cặp; câu trả lời dự đoán cho câu hỏi mở đầu; từ khoá KELVIN.", en: "Each pair's heat-flow table (hand → water, water → hand); predicted answers to the opening question; the keyword KELVIN." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu mục tiêu bài (slide 1–3, 4 phút). Slide 4: giao cặp đôi điền mũi tên chiều truyền nhiệt khi rửa tay nước lạnh, nước nóng (1 phút), nêu câu hỏi mở đầu SGK tr.15. Slide 5: chia 4 đội chơi ô chữ (tiếng Anh 2 điểm, tiếng Việt 1 điểm).",
-          thucHien: "Học sinh thảo luận cặp, điền bảng; các đội chọn hàng, nghe gợi ý tiếng Anh, trả lời và đánh vần từ.",
-          baoCao: "Một số cặp trình bày bảng; đội đoán được từ khoá KELVIN được thưởng điểm.",
-          ketLuan: "GV ghi nhận các dự đoán, chưa chốt; dẫn vào mục I: “Năng lượng nhiệt truyền theo chiều nào?”."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu mục tiêu bài (slide 1–3, 3 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, GV đọc mẫu 2–3 từ khó (slide 4, 4 phút). Slide 5: giao cặp đôi điền mũi tên chiều truyền nhiệt khi rửa tay nước lạnh, nước nóng (1 phút), nêu câu hỏi mở đầu SGK tr.15. Slide 6: chia 4 đội chơi ô chữ (3 phút; tiếng Anh 2 điểm, tiếng Việt 1 điểm).",
+            en: "T greets the class and introduces the lesson objectives (slides 1–3, 3 minutes); T hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes). Slide 5: T asks pairs to draw arrows showing the direction of heat transfer when we wash our hands in cold and in hot water (1 minute) and asks the opening question on p.15 of the textbook. Slide 6: T divides the class into 4 teams for the crossword (3 minutes; an answer in English scores 2 points, in Vietnamese 1 point).",
+            noi: [["Good morning, class. Today we start Lesson 3: temperature, temperature scales and thermometers.", "Chào cả lớp. Hôm nay chúng ta học Bài 3: Nhiệt độ. Thang nhiệt độ – nhiệt kế."], ["Here is the vocabulary list. Take two minutes to read the third column silently.", "Đây là bảng từ vựng. Các em đọc thầm cột thứ ba trong hai phút."], ["When you wash your hands in cold water, which way does thermal energy flow?", "Khi rửa tay bằng nước lạnh, năng lượng nhiệt truyền theo chiều nào?"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; thảo luận cặp, điền bảng; các đội chọn hàng, nghe gợi ý tiếng Anh, trả lời và đánh vần từ.",
+            en: "Ss read the vocabulary list silently and repeat the words after T; they discuss in pairs and complete the table; the teams choose a row, listen to the English clue, answer and spell the word.",
+            noi: [["Listen and repeat: thermometer, thermocouple, Celsius.", "Nghe và nhắc lại: thermometer, thermocouple, Celsius."], ["Draw an arrow: from your hand to the water, or from the water to your hand?", "Vẽ mũi tên: từ tay sang nước hay từ nước sang tay?"]] },
+          baoCao: { vi: "Một số cặp trình bày bảng; đội đoán được từ khoá KELVIN được thưởng điểm.",
+            en: "Some pairs present their tables; the team that guesses the keyword KELVIN gets bonus points.",
+            noi: [["Which pair would like to show us the table?", "Cặp nào muốn trình bày bảng?"]] },
+          ketLuan: { vi: "GV ghi nhận các dự đoán, chưa chốt; dẫn vào mục I: “Năng lượng nhiệt truyền theo chiều nào?”.",
+            en: "T notes the guesses without giving the answer yet and leads into Part I: “Which way does thermal energy flow?”.",
+            noi: [["Which way does thermal energy flow? Let's find out with an experiment.", "Năng lượng nhiệt truyền theo chiều nào? Cùng tìm hiểu bằng thí nghiệm."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Sự truyền năng lượng nhiệt; thí nghiệm kiểm chứng", en: "I. Heat transfer; experiment corner" }, slide: [6, 9], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Sự truyền năng lượng nhiệt; thí nghiệm kiểm chứng", en: "I. Heat transfer; experiment corner" }, slide: [7, 10], tiet: 1,
         mucTieu: { vi: "Thực hiện thí nghiệm đơn giản và thảo luận để rút ra: chênh lệch nhiệt độ cho biết chiều truyền năng lượng nhiệt; ở cùng nhiệt độ không có sự truyền nhiệt (cân bằng nhiệt).", en: "Do a simple experiment and discuss it to conclude: the temperature difference shows the direction of heat flow; at the same temperature no heat flows (thermal equilibrium)." },
         noiDung: { vi: "Hoạt động SGK tr.15 (cốc nhôm trong bình cách nhiệt, câu 1, 2); thực hành bổ sung hai cốc nước (số liệu tham khảo); kết luận; Câu hỏi SGK tr.16 (nội năng và chiều truyền nhiệt); mô phỏng PhET “Energy Forms and Changes” và video trộn nước nóng – lạnh qua camera hồng ngoại (phần thêm).", en: "Textbook activity p. 15 (aluminium cup in an insulated container, questions 1 and 2); the extra two-cup practical (sample data); conclusion; question p. 16 (internal energy and heat flow); the PhET simulation and the infrared video (extension)." },
         sanPham: { vi: "Bảng số đo t₁, t₂ theo thời gian của nhóm; câu trả lời câu 1, 2 tr.15 và câu hỏi tr.16 (ví dụ đinh sắt – xô nước); kết luận ghi vở.", en: "Each group's table of t₁ and t₂ over time; answers to questions 1 and 2 on p. 15 and the question on p. 16 (the nail and the bucket); the conclusion in notebooks." },
         toChuc: {
-          chuyenGiao: "GV phát dụng cụ, giao nhóm 4–5 bạn làm Hoạt động SGK tr.15, ghi t₁, t₂ mỗi phút (slide 6, 7 phút); chiếu kết quả tham khảo hai cốc, giao câu a, b và câu trắc nghiệm (slide 7); slide 8: giao Câu hỏi SGK tr.16. Slide 9 (phần thêm, có mạng): yêu cầu dự đoán trước khi chạy mô phỏng và xem video. Câu lệnh: “Be careful with hot water.”",
-          thucHien: "Nhóm đo và ghi nhiệt độ, thảo luận câu hỏi; quan sát hình đinh sắt – xô nước; quan sát nhiệt kế trong mô phỏng và màu trên camera hồng ngoại.",
-          baoCao: "Đại diện 1–2 nhóm báo cáo số đo và trả lời câu 1, 2; cả lớp chọn đáp án câu trắc nghiệm; học sinh hô khi hai nhiệt kế mô phỏng bằng nhau.",
-          ketLuan: "GV chốt: năng lượng nhiệt tự truyền từ vật nhiệt độ cao sang vật nhiệt độ thấp; cùng nhiệt độ thì cân bằng nhiệt, không truyền nhiệt; chiều truyền nhiệt do nhiệt độ quyết định, không do nội năng. Sửa quan niệm “truyền lạnh”."
+          chuyenGiao: { vi: "GV phát dụng cụ, giao nhóm 4–5 bạn làm Hoạt động SGK tr.15, ghi t₁, t₂ mỗi phút (slide 7, 7 phút); chiếu kết quả tham khảo hai cốc, giao câu a, b và câu trắc nghiệm (slide 8); slide 9: giao Câu hỏi SGK tr.16. Slide 10 (phần thêm, có mạng): yêu cầu dự đoán trước khi chạy mô phỏng và xem video. Câu lệnh: “Be careful with hot water.”",
+            en: "T hands out the equipment and asks groups of 4–5 to do the activity on p.15, recording t₁ and t₂ every minute (slide 7, 7 minutes); T shows the reference results for the two cups and gives questions a and b and the multiple-choice question (slide 8); slide 9: T gives the question on p.16. Slide 10 (optional, with Internet): Ss make a prediction before T runs the simulation and plays the video. Instruction: “Be careful with hot water.”",
+            noi: [["Work in groups. Record the two temperatures every minute.", "Làm việc nhóm. Ghi hai nhiệt độ sau mỗi phút."], ["Be careful with hot water.", "Cẩn thận với nước nóng."]] },
+          thucHien: { vi: "Nhóm đo và ghi nhiệt độ, thảo luận câu hỏi; quan sát hình đinh sắt – xô nước; quan sát nhiệt kế trong mô phỏng và màu trên camera hồng ngoại.",
+            en: "Groups measure and record the temperatures and discuss the questions; Ss look at the picture of the iron nail and the bucket of water; they watch the thermometers in the simulation and the colours on the infrared camera.",
+            noi: [["What happens to the two temperatures over time?", "Theo thời gian, hai nhiệt độ thay đổi thế nào?"]] },
+          baoCao: { vi: "Đại diện 1–2 nhóm báo cáo số đo và trả lời câu 1, 2; cả lớp chọn đáp án câu trắc nghiệm; học sinh hô khi hai nhiệt kế mô phỏng bằng nhau.",
+            en: "Representatives of 1–2 groups report their readings and answer questions 1 and 2; the whole class chooses the answer to the multiple-choice question; Ss call out when the two thermometers in the simulation show the same reading.",
+            noi: [["Tell me when the two thermometers show the same temperature.", "Khi hai nhiệt kế chỉ cùng một nhiệt độ thì các em báo nhé."]] },
+          ketLuan: { vi: "GV chốt: năng lượng nhiệt tự truyền từ vật nhiệt độ cao sang vật nhiệt độ thấp; cùng nhiệt độ thì cân bằng nhiệt, không truyền nhiệt; chiều truyền nhiệt do nhiệt độ quyết định, không do nội năng. Sửa quan niệm “truyền lạnh”.",
+            en: "T concludes: thermal energy flows by itself from the object at the higher temperature to the object at the lower temperature; at the same temperature the objects are in thermal equilibrium and there is no heat transfer; the direction of heat transfer depends on temperature, not on internal energy. T corrects the idea that “cold is transferred”.",
+            noi: [["Thermal energy flows from a higher temperature to a lower temperature.", "Năng lượng nhiệt truyền từ nơi nhiệt độ cao sang nơi nhiệt độ thấp."], ["We never say “cold is transferred”.", "Không nói “truyền lạnh”."]] }
         } },
-      { ten: { vi: "Năng lực số 1.3.NC1b: tổ chức dữ liệu truyền nhiệt trong bảng tính", en: "Digital task: heat-transfer data in a spreadsheet" }, slide: [10, 10], tiet: 1,
+      { ten: { vi: "Năng lực số 1.3.NC1b: tổ chức dữ liệu truyền nhiệt trong bảng tính", en: "Digital task: heat-transfer data in a spreadsheet" }, slide: [11, 11], tiet: 1,
         mucTieu: { vi: "Tổ chức dữ liệu truyền nhiệt giữa hai vật vào bảng tính có cấu trúc, vẽ biểu đồ để phân tích quy luật cân bằng nhiệt (1.3.NC1b).", en: "Organise heat-transfer data in a structured spreadsheet and draw a chart to study thermal equilibrium (1.3.NC1b)." },
         noiDung: { vi: "Nhập bảng thời gian – nhiệt độ (số đo của nhóm hoặc số liệu minh hoạ), cột chênh lệch =B2-C2, biểu đồ đường.", en: "Enter a time–temperature table (group readings or sample data), a difference column =B2-C2, a line chart." },
         sanPham: { vi: "Tệp bảng tính có tên cột, đơn vị, biểu đồ; nhận xét: chênh lệch giảm dần về 0.", en: "A spreadsheet with column names, units and a chart; the comment that the difference falls towards 0." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng mẫu, giao nhóm nhập số đo vào bảng tính và chèn biểu đồ đường (6 phút).",
-          thucHien: "Nhóm nhập dữ liệu, gõ công thức, chèn biểu đồ; nhóm không có máy vẽ trên giấy kẻ ô.",
-          baoCao: "Một nhóm chiếu hoặc giơ biểu đồ, trả lời: “What will the difference be at thermal equilibrium?”.",
-          ketLuan: "GV chốt: hai đường tiến lại gần nhau, chênh lệch nhiệt độ giảm dần → hệ tiến tới cân bằng nhiệt; nhiệt độ thay đổi nhanh khi chênh lệch lớn. Bước 2 có thể giao về nhà."
+          chuyenGiao: { vi: "GV chiếu bảng mẫu, giao nhóm nhập số đo vào bảng tính và chèn biểu đồ đường (slide 11, 6 phút).",
+            en: "T shows the sample table and asks groups to enter their readings in a spreadsheet and insert a line chart (slide 11, 6 minutes).",
+            noi: [["Enter your readings in the spreadsheet and insert a line chart.", "Nhập số đo vào bảng tính và chèn biểu đồ đường."]] },
+          thucHien: { vi: "Nhóm nhập dữ liệu, gõ công thức, chèn biểu đồ; nhóm không có máy vẽ trên giấy kẻ ô.",
+            en: "Groups enter the data, type the formulas and insert the chart; groups without a device draw the graph on squared paper.",
+            noi: [["Type the formula for the temperature difference.", "Gõ công thức tính chênh lệch nhiệt độ."]] },
+          baoCao: { vi: "Một nhóm chiếu hoặc giơ biểu đồ, trả lời: “What will the difference be at thermal equilibrium?”.",
+            en: "One group shows its chart and answers: “What will the difference be at thermal equilibrium?”.",
+            noi: [["What will the difference be at thermal equilibrium?", "Khi cân bằng nhiệt, chênh lệch nhiệt độ sẽ bằng bao nhiêu?"]] },
+          ketLuan: { vi: "GV chốt: hai đường tiến lại gần nhau, chênh lệch nhiệt độ giảm dần → hệ tiến tới cân bằng nhiệt; nhiệt độ thay đổi nhanh khi chênh lệch lớn. Bước 2 có thể giao về nhà.",
+            en: "T concludes: the two lines get closer and the temperature difference decreases → the system approaches thermal equilibrium; the temperature changes quickly when the difference is large. Step 2 can be given as homework.",
+            noi: [["The two lines get closer. The system is approaching thermal equilibrium.", "Hai đường tiến lại gần nhau. Hệ đang tiến tới cân bằng nhiệt."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II.1–2: Thang Celsius và thang Kelvin", en: "II. The Celsius and Kelvin scales" }, slide: [11, 12], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức II.1–2: Thang Celsius và thang Kelvin", en: "II. The Celsius and Kelvin scales" }, slide: [12, 13], tiet: 1,
         mucTieu: { vi: "Định nghĩa được độ chia 1 °C và 1 K dựa trên các điểm chuẩn; nêu được 1 K có độ lớn bằng 1 °C.", en: "Define 1 °C and 1 K from the fixed points; state that 1 K is the same size as 1 °C." },
         noiDung: { vi: "Thang Celsius: 0 °C, 100 °C, 100 khoảng; thang Kelvin: 0 K, điểm ba của nước 273,16 K, 1 K = 1/273,16 khoảng cách hai mốc; Hoạt động SGK tr.17 câu 1.", en: "Celsius: 0 °C, 100 °C, 100 parts; Kelvin: 0 K, the triple point of water 273.16 K, 1 K = 1/273.16 of the interval; activity p. 17, question 1." },
         sanPham: { vi: "Câu 1 phiếu học tập; câu trả lời Hoạt động tr.17 câu 1 (thang Kelvin, 0 K = −273,15 °C).", en: "Worksheet question 1; the answer to activity p. 17, question 1 (Kelvin, 0 K = −273.15 °C)." },
         toChuc: {
-          chuyenGiao: "GV giao cặp đôi đọc SGK, hoàn thành câu 1 phiếu học tập cho thang Celsius (slide 11) và thang Kelvin (slide 12), mỗi phần 4 phút.",
-          thucHien: "Học sinh đọc SGK, thảo luận cặp, điền phiếu; luyện đọc “minus five degrees Celsius”, “kelvin”.",
-          baoCao: "Hai cặp trình bày hai mốc và cách chia độ của mỗi thang.",
-          ketLuan: "GV chốt định nghĩa 1 °C, 1 K; nhấn mạnh điểm ba của nước 273,16 K không ở áp suất tiêu chuẩn, viết K không có dấu độ. Học sinh ghi vở."
+          chuyenGiao: { vi: "GV giao cặp đôi đọc SGK, hoàn thành câu 1 phiếu học tập cho thang Celsius (slide 12) và thang Kelvin (slide 13), mỗi phần 4 phút.",
+            en: "T asks pairs to read the textbook and complete question 1 of the worksheet for the Celsius scale (slide 12) and the Kelvin scale (slide 13), 4 minutes for each part.",
+            noi: [["Work in pairs. What are the two fixed points of the Celsius scale?", "Làm việc theo cặp. Hai mốc của thang Celsius là gì?"]] },
+          thucHien: { vi: "Học sinh đọc SGK, thảo luận cặp, điền phiếu; luyện đọc “minus five degrees Celsius”, “kelvin”.",
+            en: "Ss read the textbook, discuss in pairs and complete the worksheet; they practise saying “minus five degrees Celsius” and “kelvin”.",
+            noi: [["Say it after me: minus five degrees Celsius; two hundred and seventy-three kelvin.", "Nói theo thầy/cô: âm năm độ C; hai trăm bảy mươi ba kelvin."]] },
+          baoCao: { vi: "Hai cặp trình bày hai mốc và cách chia độ của mỗi thang.",
+            en: "Two pairs present the fixed points and the divisions of each scale.",
+            noi: [["How is one degree Celsius defined?", "Một độ C được định nghĩa thế nào?"]] },
+          ketLuan: { vi: "GV chốt định nghĩa 1 °C, 1 K; nhấn mạnh điểm ba của nước 273,16 K không ở áp suất tiêu chuẩn, viết K không có dấu độ. Học sinh ghi vở.",
+            en: "T finalises the definitions of 1 °C and 1 K and stresses that the triple point of water, 273.16 K, is not at standard pressure, and that K is written without a degree sign. Ss take notes.",
+            noi: [["We write K without a degree sign, and we say “kelvin”, not “degrees kelvin”.", "Viết K không có dấu độ, đọc “kelvin” chứ không đọc “degrees kelvin”."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II.3: Nhiệt độ không tuyệt đối, chuyển đổi nhiệt độ; năng lực số 1.1, 5.2", en: "Absolute zero, converting temperatures; digital tasks" }, slide: [13, 16], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II.3: Nhiệt độ không tuyệt đối, chuyển đổi nhiệt độ; năng lực số 1.1, 5.2", en: "Absolute zero, converting temperatures; digital tasks" }, slide: [14, 17], tiet: 2,
         mucTieu: { vi: "Nêu được khái niệm nhiệt độ không tuyệt đối; chuyển đổi thành thạo giữa thang Celsius và Kelvin; tra cứu thông tin và dùng công cụ số để chuyển đổi (1.1.NC1b, 5.2.NC1b).", en: "Describe absolute zero; convert fluently between Celsius and Kelvin; search for information and use a digital tool to convert (1.1.NC1b, 5.2.NC1b)." },
         noiDung: { vi: "Nhiệt độ không tuyệt đối (Hoạt động tr.17 câu 2); công thức T = t + 273,15, ΔT = Δt (Hoạt động tr.17 câu 3, 4); Câu hỏi 1–3 SGK tr.18; (thêm) thang Fahrenheit; tra cứu từ khoá và bộ chuyển đổi bảng tính.", en: "Absolute zero (activity p. 17, question 2); T = t + 273.15 and ΔT = Δt (questions 3, 4); questions 1–3 on p. 18; (extension) the Fahrenheit scale; keyword search and a spreadsheet converter." },
         sanPham: { vi: "Câu 2–4 phiếu học tập; lời giải Câu hỏi 1, 2 tr.18 (543,15 K; 3,15 K; 773,15 K; −273,15 °C; 226,85 °C; 726,85 °C; giảm 100 K); bộ chuyển đổi °C ↔ K và hai nguồn tra cứu.", en: "Worksheet questions 2–4; answers to questions 1 and 2 on p. 18; a °C ↔ K converter and two sources." },
         toChuc: {
-          chuyenGiao: "GV giao câu 2, 3 phiếu học tập và câu trắc nghiệm (slide 13); giao Hoạt động tr.17 câu 3, 4 và Câu hỏi 1, 2 tr.18 (slide 14, 6 phút); slide 15 chỉ dạy nếu còn thời gian; slide 16: cặp đôi một bạn tra cứu, một bạn làm bảng tính (5 phút).",
-          thucHien: "Học sinh tính bằng máy tính cầm tay, đối chiếu bảng; tra cứu với từ khoá có ngoặc kép, gõ công thức =A2+273.15 và kéo xuống.",
-          baoCao: "Học sinh lên bảng giải Câu hỏi 1; các cặp đọc kết quả bộ chuyển đổi và nêu hai nguồn đã dùng.",
-          ketLuan: "GV chốt: ở 0 K động năng chuyển động nhiệt bằng 0, thế năng tối thiểu; T (K) = t (°C) + 273,15; ΔT = Δt; ưu điểm thang Kelvin (không âm, đơn vị SI)."
+          chuyenGiao: { vi: "GV giao câu 2, 3 phiếu học tập và câu trắc nghiệm (slide 14); giao Hoạt động tr.17 câu 3, 4 và Câu hỏi 1, 2 tr.18 (slide 15, 6 phút); slide 16 (phần thêm) chỉ dạy nếu còn thời gian; slide 17: cặp đôi một bạn tra cứu, một bạn làm bảng tính (5 phút).",
+            en: "T gives questions 2 and 3 of the worksheet and the multiple-choice question (slide 14); T gives questions 3 and 4 of the activity on p.17 and questions 1 and 2 on p.18 (slide 15, 6 minutes); slide 16 (optional) is taught only if there is time; slide 17: in pairs, one student searches and the other builds the spreadsheet (5 minutes).",
+            noi: [["To convert degrees Celsius to kelvin, add two hundred and seventy-three point one five.", "Muốn đổi độ C sang kelvin, cộng thêm 273,15."], ["One of you searches, the other builds the converter in the spreadsheet.", "Một bạn tra cứu, một bạn làm bộ chuyển đổi trong bảng tính."]] },
+          thucHien: { vi: "Học sinh tính bằng máy tính cầm tay, đối chiếu bảng; tra cứu với từ khoá có ngoặc kép, gõ công thức =A2+273.15 và kéo xuống.",
+            en: "Ss calculate with a calculator and check against the table; they search with keywords in quotation marks, type the formula =A2+273.15 and fill it down.",
+            noi: [["Type the formula and drag it down.", "Gõ công thức rồi kéo xuống."]] },
+          baoCao: { vi: "Học sinh lên bảng giải Câu hỏi 1; các cặp đọc kết quả bộ chuyển đổi và nêu hai nguồn đã dùng.",
+            en: "A student solves question 1 on the board; pairs read out the results of their converter and name the two sources they used.",
+            noi: [["Read your answer aloud in English, please.", "Em đọc to đáp số bằng tiếng Anh nhé."]] },
+          ketLuan: { vi: "GV chốt: ở 0 K động năng chuyển động nhiệt bằng 0, thế năng tối thiểu; T (K) = t (°C) + 273,15; ΔT = Δt; ưu điểm thang Kelvin (không âm, đơn vị SI).",
+            en: "T concludes: at 0 K the kinetic energy of thermal motion is zero and the potential energy is at a minimum; T (K) = t (°C) + 273.15; ΔT = Δt; the advantages of the Kelvin scale (no negative values, the SI unit).",
+            noi: [["Absolute zero, zero kelvin, is the lowest possible temperature.", "Độ không tuyệt đối, không kelvin, là nhiệt độ thấp nhất có thể."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức III: Nhiệt kế; tích hợp AI (NLd, NLb)", en: "III. Thermometers; AI design and ethics" }, slide: [17, 18], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức III: Nhiệt kế; tích hợp AI (NLd, NLb)", en: "III. Thermometers; AI design and ethics" }, slide: [18, 19], tiet: 2,
         mucTieu: { vi: "Nêu được nguyên tắc đo nhiệt độ của một số loại nhiệt kế; đề xuất thiết kế đơn giản hệ thống AI cảnh báo rủi ro nhiệt độ (NLd); đánh giá vấn đề quyền riêng tư khi dùng camera nhiệt AI (NLb).", en: "State how some thermometers work; suggest a simple AI temperature-warning system (NLd); judge privacy issues of AI thermal cameras (NLb)." },
         noiDung: { vi: "Bảng các loại nhiệt kế và tính chất dùng để đo; an toàn khi vỡ nhiệt kế thuỷ ngân; sơ đồ ba khối đầu vào – mô hình AI – đầu ra, con người kiểm tra; tình huống camera nhiệt ở sân bay, bệnh viện.", en: "A table of thermometers and the property each uses; safety with mercury; a three-box diagram input – AI model – output with human checking; thermal cameras at airports and hospitals." },
         sanPham: { vi: "Tên một loại nhiệt kế ở nhà và nguyên tắc của nó; sơ đồ ba khối của nhóm; ý kiến về quyền riêng tư dữ liệu.", en: "A thermometer at home and how it works; each group's three-box diagram; views on data privacy." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng nhiệt kế (slide 17, 5 phút), hỏi về nhiệt kế hồng ngoại ở cổng trường; slide 18: giao nhóm chọn tình huống cháy rừng tràm hoặc máy bơm quá nhiệt, vẽ sơ đồ ba khối (6 phút).",
-          thucHien: "Học sinh kể tên nhiệt kế; nhóm thảo luận cảm biến, ngưỡng cảnh báo, người nhận cảnh báo; thảo luận câu hỏi đạo đức.",
-          baoCao: "Một nhóm trình bày sơ đồ; lớp nhận xét, bổ sung quy tắc bảo vệ dữ liệu.",
-          ketLuan: "GV chốt: nhiệt kế đo nhiệt độ qua đại lượng thay đổi theo nhiệt độ; hệ thống AI chỉ hỗ trợ, con người kiểm tra và quyết định; dữ liệu sức khoẻ cần được bảo vệ."
+          chuyenGiao: { vi: "GV chiếu bảng nhiệt kế (slide 18, 5 phút), hỏi về nhiệt kế hồng ngoại ở cổng trường; slide 19: giao nhóm chọn tình huống cháy rừng tràm hoặc máy bơm quá nhiệt, vẽ sơ đồ ba khối (6 phút).",
+            en: "T shows the table of thermometers (slide 18, 5 minutes) and asks about the infrared thermometer at the school gate; slide 19: groups choose the melaleuca forest fire or the overheating pump situation and draw a three-block diagram (6 minutes).",
+            noi: [["What kind of thermometer is used at the school gate?", "Ở cổng trường người ta dùng loại nhiệt kế nào?"], ["Draw your system in three boxes: input, AI model, output.", "Vẽ hệ thống thành ba khối: đầu vào, mô hình AI, đầu ra."]] },
+          thucHien: { vi: "Học sinh kể tên nhiệt kế; nhóm thảo luận cảm biến, ngưỡng cảnh báo, người nhận cảnh báo; thảo luận câu hỏi đạo đức.",
+            en: "Ss name types of thermometer; groups discuss the sensor, the alert threshold and who receives the alert; they discuss the ethics question.",
+            noi: [["Who should receive the alert? Who makes the final decision?", "Ai nhận cảnh báo? Ai là người quyết định cuối cùng?"]] },
+          baoCao: { vi: "Một nhóm trình bày sơ đồ; lớp nhận xét, bổ sung quy tắc bảo vệ dữ liệu.",
+            en: "One group presents its diagram; the class comments and adds rules for data protection.",
+            noi: [["Can you add one rule to protect the data?", "Em bổ sung một quy tắc bảo vệ dữ liệu được không?"]] },
+          ketLuan: { vi: "GV chốt: nhiệt kế đo nhiệt độ qua đại lượng thay đổi theo nhiệt độ; hệ thống AI chỉ hỗ trợ, con người kiểm tra và quyết định; dữ liệu sức khoẻ cần được bảo vệ.",
+            en: "T concludes: a thermometer measures temperature through a quantity that changes with temperature; an AI system only supports people, who check and decide; health data must be protected.",
+            noi: [["A thermometer uses a property that changes with temperature.", "Nhiệt kế dùng một tính chất thay đổi theo nhiệt độ."]] }
         } },
-      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [19, 21], tiet: 2,
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [20, 22], tiet: 2,
         mucTieu: { vi: "Củng cố chiều truyền nhiệt, cân bằng nhiệt, thang Kelvin, chuyển đổi nhiệt độ và cách chọn nhiệt kế.", en: "Practise heat flow, thermal equilibrium, the Kelvin scale, converting temperatures and choosing a thermometer." },
         noiDung: { vi: "4 câu trắc nghiệm; 6 câu đúng/sai với bảng thang đo nhiệt kế; trò chơi hộp quà bí mật 6 hộp.", en: "4 multiple-choice questions; 6 true/false statements with a thermometer-range table; a 6-box mystery game." },
         sanPham: { vi: "Đáp án: trắc nghiệm A, A, D, B; đúng/sai Đ, S, S, Đ, S, S; lời giải các hộp quà.", en: "Answers: A, A, D, B; T, F, F, T, F, F; the mystery-box answers." },
         toChuc: {
-          chuyenGiao: "GV chiếu từng câu (slide 19, 4 phút); phát thẻ Đúng/Sai (slide 20, 15 giây mỗi câu); chia đội chơi hộp quà (slide 21, 5 phút).",
-          thucHien: "Học sinh suy nghĩ cá nhân, giơ ngón tay hoặc giơ thẻ; các đội bàn 10 giây rồi trả lời.",
-          baoCao: "Học sinh giải thích đáp án; đội trả lời bằng tiếng Anh được 2 điểm.",
-          ketLuan: "GV chữa các lỗi thường gặp: nhầm 1,8t + 32 là công thức đổi sang K; quên ΔT = Δt; chọn nhiệt kế ngoài thang đo."
+          chuyenGiao: { vi: "GV chiếu từng câu (slide 20, 4 phút); phát thẻ Đúng/Sai (slide 21, 15 giây mỗi câu); chia đội chơi hộp quà (slide 22, 4 phút, mở khoảng 4 hộp).",
+            en: "T shows the questions one by one (slide 20, 4 minutes); T hands out TRUE/FALSE cards (slide 21, 15 seconds per statement); T divides the class into teams for the mystery-box game (slide 22, 4 minutes, about 4 boxes).",
+            noi: [["Read the question and show me your answer with your fingers.", "Đọc câu hỏi và giơ ngón tay chọn đáp án."], ["Each team chooses a box. Answer in English for two points.", "Mỗi đội chọn một hộp. Trả lời bằng tiếng Anh được hai điểm."]] },
+          thucHien: { vi: "Học sinh suy nghĩ cá nhân, giơ ngón tay hoặc giơ thẻ; các đội bàn 10 giây rồi trả lời.",
+            en: "Ss think individually and show their fingers or cards; the teams discuss for 10 seconds and then answer.",
+            noi: [["You have ten seconds to discuss with your team.", "Các em có mười giây để bàn với đội."]] },
+          baoCao: { vi: "Học sinh giải thích đáp án; đội trả lời bằng tiếng Anh được 2 điểm.",
+            en: "Ss explain their answers; a team answering in English gets 2 points.",
+            noi: [["Can you explain your answer?", "Em giải thích đáp án được không?"]] },
+          ketLuan: { vi: "GV chữa các lỗi thường gặp: nhầm 1,8t + 32 là công thức đổi sang K; quên ΔT = Δt; chọn nhiệt kế ngoài thang đo.",
+            en: "T corrects common mistakes: thinking that 1.8t + 32 converts to kelvin; forgetting that ΔT = Δt; choosing a thermometer outside its measuring range.",
+            noi: [["Remember: a change of one kelvin equals a change of one degree Celsius.", "Nhớ nhé: thay đổi một kelvin bằng thay đổi một độ C."]] }
         } },
-      { ten: { vi: "Vận dụng", en: "Application" }, slide: [22, 22], tiet: 2,
+      { ten: { vi: "Vận dụng", en: "Application" }, slide: [23, 23], tiet: 2,
         mucTieu: { vi: "Vận dụng ΔT = Δt vào tình huống thực tế (bản tin thời tiết, biến đổi nhiệt độ đột ngột).", en: "Apply ΔT = Δt to real situations (a weather report, a sudden temperature change)." },
         noiDung: { vi: "Vận dụng 1: chênh lệch ngày – đêm 7 °C = 7 K; Vận dụng 2: Spearfish 1943, tốc độ tăng nhiệt độ khoảng 0,23 K/s (bài vận dụng bổ sung).", en: "Application 1: a day–night difference of 7 °C = 7 K; application 2: Spearfish 1943, about 0.23 K/s (extra problems)." },
         sanPham: { vi: "Lời giải hai bài trong vở: 7 K; 27,2/120 ≈ 0,23 K/s.", en: "Both solutions in notebooks: 7 K; 27.2/120 ≈ 0.23 K/s." },
         toChuc: {
-          chuyenGiao: "GV giao cá nhân giải hai bài (slide 22, 4 phút).",
-          thucHien: "Học sinh giải vào vở, so sánh với bạn bên cạnh.",
-          baoCao: "Hai học sinh lên bảng trình bày.",
-          ketLuan: "GV chốt: tính chênh lệch nhiệt độ không cần cộng 273; phân biệt Δt (độ biến thiên nhiệt độ) với thời gian."
+          chuyenGiao: { vi: "GV giao cá nhân giải hai bài (slide 23, 4 phút).",
+            en: "T asks Ss to solve the two problems individually (slide 23, 4 minutes).",
+            noi: [["Solve the two problems on your own. You have four minutes.", "Tự giải hai bài. Các em có bốn phút."]] },
+          thucHien: { vi: "Học sinh giải vào vở, so sánh với bạn bên cạnh.",
+            en: "Ss solve the problems in their notebooks and compare with a partner.",
+            noi: [["Compare your answer with your partner.", "So sánh đáp số với bạn bên cạnh."]] },
+          baoCao: { vi: "Hai học sinh lên bảng trình bày.",
+            en: "Two Ss present their solutions on the board.",
+            noi: [["Who would like to come to the board?", "Em nào muốn lên bảng?"]] },
+          ketLuan: { vi: "GV chốt: tính chênh lệch nhiệt độ không cần cộng 273; phân biệt Δt (độ biến thiên nhiệt độ) với thời gian.",
+            en: "T concludes: to find a temperature difference we do not need to add 273; T distinguishes Δt (change in temperature) from time.",
+            noi: [["For a temperature difference, kelvin and degrees Celsius give the same number.", "Với chênh lệch nhiệt độ, kelvin và độ C cho cùng một số."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [23, 26], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [24, 27], tiet: 2,
         mucTieu: { vi: "Hệ thống thuật ngữ và kiến thức của bài; giao sản phẩm số và sản phẩm AI về nhà.", en: "Review the key words and ideas; set the digital and AI products for homework." },
         noiDung: { vi: "Trò chơi ghép 10 thẻ thuật ngữ; 4 ý ghi nhớ; quay lại tình huống rửa tay; nhiệm vụ về nhà; chuẩn bị Bài 4. Nhiệt dung riêng.", en: "A 10-card matching game; 4 key points; back to the warm-up; homework; prepare Lesson 4. Specific heat capacity." },
         sanPham: { vi: "Các cặp thẻ ghép đúng; tóm tắt trong vở; bảng tính, bộ chuyển đổi, sơ đồ hệ thống AI hoàn chỉnh nộp buổi sau.", en: "Correct card pairs; a summary in notebooks; the finished spreadsheet, converter and AI diagram for next lesson." },
         toChuc: {
-          chuyenGiao: "GV tổ chức trò ghép thẻ (slide 23), chiếu tổng kết (slide 24), giao nhiệm vụ về nhà (slide 25).",
-          thucHien: "Mỗi đội cử một bạn lên ghép thẻ; cả lớp đọc lại ý ghi nhớ.",
-          baoCao: "Học sinh trả lời lại câu hỏi khởi động và câu hỏi mở đầu SGK tr.15.",
-          ketLuan: "GV nhận xét tiết học, khen đội thắng, nhắc nộp tệp trước buổi sau."
+          chuyenGiao: { vi: "GV tổ chức trò ghép thẻ để kiểm tra nhanh từ vựng (slide 24; 6 cặp temperature, thermal equilibrium, absolute zero, triple point, thermometer, thermocouple là từ khoá của bảng từ vựng slide 4), chiếu tổng kết (slide 25), giao nhiệm vụ về nhà (slide 26).",
+            en: "T runs the card-matching game as a quick vocabulary check (slide 24; the 6 pairs temperature, thermal equilibrium, absolute zero, triple point, thermometer and thermocouple are key words from the vocabulary list on slide 4), shows the summary (slide 25) and gives the homework (slide 26).",
+            noi: [["Let's check the new words. Come to the board and match the cards.", "Cùng kiểm tra từ mới. Em lên bảng ghép các thẻ."]] },
+          thucHien: { vi: "Mỗi đội cử một bạn lên ghép thẻ; cả lớp đọc lại ý ghi nhớ.",
+            en: "Each team sends one student to match the cards; the whole class reads the key points again.",
+            noi: [["Read the word aloud, please.", "Em đọc to từ đó nhé."]] },
+          baoCao: { vi: "Học sinh trả lời lại câu hỏi khởi động và câu hỏi mở đầu SGK tr.15.",
+            en: "Ss answer the warm-up question and the opening question on p.15 again.",
+            noi: [["Now can you answer our first question?", "Bây giờ em trả lời được câu hỏi đầu giờ chưa?"]] },
+          ketLuan: { vi: "GV nhận xét tiết học, khen đội thắng, nhắc nộp tệp trước buổi sau.",
+            en: "T gives feedback on the lesson, praises the winning team and reminds Ss to hand in their files before the next lesson.",
+            noi: [["Well done, everyone. Please send me your files before the next lesson.", "Cả lớp làm tốt lắm. Gửi tệp cho thầy/cô trước buổi sau nhé."]] }
         } }
     ]
   },
@@ -160,7 +322,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 15, please.", "Các em mở sách trang 15."], ["Work in your groups of four or five.", "Làm việc theo nhóm 4–5 bạn."]],
       tu: [["temperature", "/ˈtemprətʃə(r)/", "nhiệt độ"], ["temperature scale", "/ˈtemprətʃə skeɪl/", "thang nhiệt độ"], ["thermometer", "/θəˈmɒmɪtə(r)/", "nhiệt kế"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 3, 4, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Sự truyền năng lượng nhiệt (hoạt động cốc nhôm SGK tr.15, thực hành hai cốc nước), góc thí nghiệm mô phỏng – video (slide 9, phần thêm), hoạt động dữ liệu 1.3.NC1b, II.1 Thang Celsius, II.2 Thang Kelvin (slide 4–12). Tiết 2: nhiệt độ không tuyệt đối, chuyển đổi nhiệt độ, hoạt động số 1.1/5.2, III. Nhiệt kế, hoạt động AI, luyện tập, vận dụng, củng cố, tổng kết (slide 13–25; slide 15 là phần thêm). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, luyện tập, vận dụng) và PPTVL 12 (phần nhiệt kế, câu hỏi trắc nghiệm, đúng/sai). Rà soát 13/12/2026: SGK KNTT Bài 3 ở tr.15–19; số trang, Bảng 3.1, Hình 3.1, Hình 3.3, “Vận dụng tr.20” trong PowerPoint KGV KHÔNG khớp SGK KNTT (có thể theo bộ sách khác) → đã đổi nhãn “SGK” cho khớp KNTT; phần không có trong KNTT ghi là thực hành/bài tập bổ sung."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 3, 4, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Sự truyền năng lượng nhiệt (hoạt động cốc nhôm SGK tr.15, thực hành hai cốc nước), góc thí nghiệm mô phỏng – video (slide 10, phần thêm), hoạt động dữ liệu 1.3.NC1b, II.1 Thang Celsius, II.2 Thang Kelvin (slide 4–13, gồm slide Từ vựng 4). Tiết 2: nhiệt độ không tuyệt đối, chuyển đổi nhiệt độ, hoạt động số 1.1/5.2, III. Nhiệt kế, hoạt động AI, luyện tập, vận dụng, củng cố, tổng kết (slide 14–26; slide 16 là phần thêm). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, luyện tập, vận dụng) và PPTVL 12 (phần nhiệt kế, câu hỏi trắc nghiệm, đúng/sai). Rà soát 13/12/2026: SGK KNTT Bài 3 ở tr.15–19; số trang, Bảng 3.1, Hình 3.1, Hình 3.3, “Vận dụng tr.20” trong PowerPoint KGV KHÔNG khớp SGK KNTT (có thể theo bộ sách khác) → đã đổi nhãn “SGK” cho khớp KNTT; phần không có trong KNTT ghi là thực hành/bài tập bổ sung."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -191,7 +353,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số & AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số & AI trong bài", en: "Digital skills & AI in this lesson" },
       tieu: { vi: "Năng lực số và trí tuệ nhân tạo (AI)", en: "Digital competence and artificial intelligence (AI)" },
       khoi: [
@@ -214,7 +376,48 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Where do we see AI and temperature together in real life?", "Trong thực tế, ở đâu có AI gắn với nhiệt độ?", "Smart air conditioners, fire warnings, thermal cameras (điều hoà thông minh, cảnh báo cháy, camera nhiệt)."]],
       tu: [["warning system", "/ˈwɔːnɪŋ ˈsɪstəm/", "hệ thống cảnh báo"], ["privacy", "/ˈprɪvəsi/", "quyền riêng tư"], ["thermal camera", "/ˈθɜːml ˈkæmərə/", "camera cảm biến nhiệt"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 9 (mô phỏng), slide 10 (1.3.NC1b), slide 16 (1.1.NC1b, 5.2.NC1b), slide 18 (NLd, NLb)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 10 (mô phỏng), slide 11 (1.3.NC1b), slide 17 (1.1.NC1b, 5.2.NC1b), slide 19 (NLd, NLb)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["temperature", "nhiệt độ", "Temperature determines the direction of net thermal energy transfer between two objects in thermal contact."],
+            ["thermal equilibrium", "trạng thái cân bằng nhiệt", "Two objects are in thermal equilibrium when they are at the same temperature, so there is no net transfer of thermal energy between them."],
+            ["temperature scale", "thang nhiệt độ", "The Celsius scale and the Kelvin scale are two widely used temperature scales in scientific measurements."],
+            ["absolute zero", "độ không tuyệt đối", "The lowest possible temperature is zero kelvin on the thermodynamic temperature scale, and this is known as absolute zero."],
+            ["Celsius scale", "thang nhiệt độ Celsius", "The Celsius scale was originally defined by the freezing and boiling points of pure water at standard pressure."],
+            ["Kelvin scale", "thang nhiệt độ Kelvin", "The Kelvin scale is the standard temperature scale used in thermodynamics; its unit is the kelvin (K)."],
+            ["triple point", "điểm ba", "The triple point of water is a specific condition where all three phases of water exist simultaneously in equilibrium."],
+            ["thermometer", "nhiệt kế", "A thermometer is a device designed to measure temperature accurately."],
+            ["thermal expansion", "sự nở vì nhiệt", "Many conventional thermometers use the thermal expansion of a liquid to indicate temperature changes."],
+            ["thermocouple", "cặp nhiệt điện", "The e.m.f. of a thermocouple depends on the temperature difference between its two junctions."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Năng lượng nhiệt truyền từ vật nóng hơn sang vật lạnh hơn cho đến khi hai vật cân bằng nhiệt.”", en: "Useful language: “Thermal energy is transferred from the hotter object to the colder object until they reach thermal equilibrium.”" },
+          { vi: "Mẫu câu: “Muốn đổi độ C sang kelvin, ta cộng thêm 273,15: T = t + 273,15.”", en: "Useful language: “To convert degrees Celsius to kelvin, we add 273.15: T equals t plus 273.15.”" },
+          { vi: "Mẫu câu: “Nhiệt độ phòng khoảng hai mươi lăm độ C, tức khoảng hai trăm chín mươi tám kelvin.”", en: "Useful language: “Room temperature is about twenty-five degrees Celsius, or about two hundred and ninety-eight kelvin.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: thermometer, thermocouple, Celsius, equilibrium.", "Nghe và nhắc lại: thermometer, thermocouple, Celsius, equilibrium."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [
+        ["Which word means “điểm ba”?", "Từ nào có nghĩa là “điểm ba”?", "Triple point."],
+        ["Do we say “degrees kelvin”?", "Ta có nói “degrees kelvin” không?", "No. We say “kelvin” without “degrees” (không dùng “độ” với kelvin)."]
+      ],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["thermometer", "/θəˈmɒmɪtə(r)/", "nhiệt kế"], ["thermocouple", "/ˈθɜːməʊkʌpl/", "cặp nhiệt điện"], ["Celsius", "/ˈselsiəs/", "Celsius (độ C)"], ["equilibrium", "/ˌiːkwɪˈlɪbriəm/", "cân bằng"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (thermometer, thermocouple, Celsius); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết (cả tiết 2); cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 24). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.3 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý: tài liệu dịch “absolute zero” là “độ không tuyệt đối”, SGK và các slide của bài dùng “nhiệt độ không tuyệt đối” – hai cách gọi đều dùng được. Câu ví dụ thang Celsius thêm “at standard pressure” cho chính xác; “e.m.f.” (suất điện động) của cặp nhiệt điện chỉ cần hiểu là “điện áp sinh ra”."
     },
 
     /* ===== 4. Khởi động: rửa tay ===== */
@@ -242,12 +445,12 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss in pairs for one minute.", "Thảo luận theo cặp trong một phút."]],
       tu: [["tap", "/tæp/", "vòi nước"], ["heat flow", "/hiːt fləʊ/", "dòng nhiệt, chiều truyền nhiệt"], ["warm", "/wɔːm/", "ấm"]],
-      meo: "Theo PowerPoint KGV, slide “Khởi động – rửa tay” (ví dụ của PowerPoint, không phải hình SGK KNTT); câu hỏi GV thứ 3 là câu hỏi mở đầu SGK KNTT tr.15. Gợi ý: nước lạnh → nhiệt từ tay sang nước; nước nóng → nhiệt từ nước sang tay. Học sinh điền mũi tên vào bảng (tay → nước, nước → tay)."
+      meo: "Theo PowerPoint KGV, slide “Khởi động – rửa tay” (ví dụ của PowerPoint, không phải hình SGK KNTT); câu hỏi GV thứ 3 là câu hỏi mở đầu SGK KNTT tr.15. Gợi ý: nước lạnh → nhiệt từ tay sang nước; nước nóng → nhiệt từ nước sang tay. Học sinh điền mũi tên vào bảng (tay → nước, nước → tay). Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide Từ vựng (slide 4, 4 phút) trong tiết 1; bù bằng slide Năng lực số & AI (slide 3) 2 → 1 phút và ô chữ (slide 6) 4 → 3 phút – tiết 1 còn 44 phút. Tiết 2 trước đây 46 phút: trò hộp quà (slide 22) 5 → 4 phút, nay 45 phút."
     },
 
     /* ===== 5. Khởi động: ô chữ ===== */
     {
-      phut: 4,
+      phut: 3,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi khởi động: Ô chữ bí mật", en: "Warm-up game: Secret crossword" },
       khoi: [
@@ -272,7 +475,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the keyword?", "Từ khoá là gì?", "KELVIN – the SI unit of temperature (đơn vị nhiệt độ SI)."]],
       lenh: [["Team two, choose a row.", "Đội hai chọn hàng."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]],
       tu: [["kelvin", "/ˈkelvɪn/", "ken-vin (K)"], ["fever", "/ˈfiːvə(r)/", "sốt"], ["sensor", "/ˈsensə(r)/", "cảm biến"]],
-      meo: "Trò chơi khởi động theo kết cấu bài. Hàng VOLUME, KINETIC ôn Bài 2; từ khoá dẫn vào thang Kelvin."
+      meo: "Trò chơi khởi động theo kết cấu bài. Hàng VOLUME, KINETIC ôn Bài 2; từ khoá dẫn vào thang Kelvin. Rà soát theo tài liệu tập huấn (13/12/2026): giảm 4 → 3 phút – làm 3–4 hàng rồi mở từ khoá."
     },
 
     /* ===== 6. I. Hoạt động SGK tr.15 ===== */
@@ -308,7 +511,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Group leaders, collect the cups and thermometers.", "Nhóm trưởng nhận cốc và nhiệt kế."], ["Be careful with hot water.", "Cẩn thận với nước nóng."]],
       tu: [["aluminium cup", "/ˌæljəˈmɪniəm kʌp/", "cốc nhôm"], ["insulated container", "/ˈɪnsjuleɪtɪd kənˈteɪnə(r)/", "bình cách nhiệt"], ["in contact", "/ɪn ˈkɒntækt/", "tiếp xúc"]],
-      meo: "Hoạt động SGK KNTT tr.15 (cốc nhôm khoảng 200 mL nước khoảng 30 °C trong bình cách nhiệt chứa khoảng 500 mL nước khoảng 60 °C; 2 câu hỏi). Hình vẽ minh hoạ, thầy đối chiếu hình SGK. An toàn: nước nóng khoảng 60 °C, không dùng nước sôi. Nếu không đủ nhiệt kế, giáo viên làm biểu diễn và đọc số cho cả lớp; có thể ghi số đo mỗi phút để dùng ở hoạt động bảng tính (slide 10)."
+      meo: "Hoạt động SGK KNTT tr.15 (cốc nhôm khoảng 200 mL nước khoảng 30 °C trong bình cách nhiệt chứa khoảng 500 mL nước khoảng 60 °C; 2 câu hỏi). Hình vẽ minh hoạ, thầy đối chiếu hình SGK. An toàn: nước nóng khoảng 60 °C, không dùng nước sôi. Nếu không đủ nhiệt kế, giáo viên làm biểu diễn và đọc số cho cả lớp; có thể ghi số đo mỗi phút để dùng ở hoạt động bảng tính (slide 11)."
     },
 
     /* ===== 7. Thực hành hai cốc (bổ sung) ===== */
@@ -439,7 +642,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Predict first, then watch.", "Dự đoán trước, rồi quan sát."], ["Call out when the two thermometers show the same value.", "Hô to khi hai nhiệt kế chỉ cùng giá trị."]],
       tu: [["energy chunk", "/ˈenədʒi tʃʌŋk/", "khối (gói) năng lượng – cách biểu diễn trong mô phỏng"], ["infrared camera", "/ˌɪnfrəˈred ˈkæmərə/", "camera hồng ngoại"], ["burner", "/ˈbɜːnə(r)/", "bếp, đèn đun"]],
-      meo: "Phần thêm (5–8 phút), dùng khi có mạng. Mô phỏng PhET chạy trên trình duyệt, không cần cài đặt; nếu không có mạng, bỏ slide này – hoạt động cốc nhôm (slide 6) đã đủ yêu cầu cần đạt. Video không lời (khoảng 1 phút), giáo viên tự dẫn. Có thể nối với slide 8: nhiệt truyền theo nhiệt độ, không theo nội năng."
+      meo: "Phần thêm (5–8 phút), dùng khi có mạng. Mô phỏng PhET chạy trên trình duyệt, không cần cài đặt; nếu không có mạng, bỏ slide này – hoạt động cốc nhôm (slide 7) đã đủ yêu cầu cần đạt. Video không lời (khoảng 1 phút), giáo viên tự dẫn. Có thể nối với slide 9: nhiệt truyền theo nhiệt độ, không theo nội năng."
     },
 
     /* ===== 10. Năng lực số 1.3.NC1b ===== */
@@ -462,7 +665,7 @@ window.BAI_GIANG = {
           { vi: "**Bước 1 (1.3.NC1b):** nhập bảng; cột “Chênh lệch” dùng công thức `=B2-C2`; đặt tên cột rõ ràng, có đơn vị.", en: "**Step 1 (1.3.NC1b):** enter the table; in the “Difference” column use `=B2-C2`; give every column a clear name with its unit." },
           { vi: "**Bước 2:** chọn ba cột đầu, chèn biểu đồ đường (nhiệt độ – thời gian). Nhận xét: hai đường tiến lại gần nhau; chênh lệch nhiệt độ giảm dần → hệ tiến tới cân bằng nhiệt.", en: "**Step 2:** select the first three columns and insert a line chart (temperature – time). Comment: the two lines get closer; the difference gets smaller → the system approaches thermal equilibrium." }
         ], so: true },
-        { p: { vi: "Số liệu minh hoạ (đầu và cuối khớp bảng kết quả hai cốc ở slide 7). Có thể dùng số đo của nhóm ở hoạt động cốc nhôm (slide 6), đo mỗi 30 giây.", en: "Sample data (the first and last rows match the two-cup results on slide 7). You can use your group's own readings from the aluminium-cup activity (slide 6), every 30 seconds." } }
+        { p: { vi: "Số liệu minh hoạ (đầu và cuối khớp bảng kết quả hai cốc ở slide 8). Có thể dùng số đo của nhóm ở hoạt động cốc nhôm (slide 7), đo mỗi 30 giây.", en: "Sample data (the first and last rows match the two-cup results on slide 8). You can use your group's own readings from the aluminium-cup activity (slide 7), every 30 seconds." } }
       ],
       giang: [
         ["Let's put the readings in a spreadsheet and draw a line chart.", "Nhập số đo vào bảng tính và vẽ biểu đồ đường."],
@@ -474,7 +677,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Insert a line chart and give it a title.", "Chèn biểu đồ đường và đặt tiêu đề."]],
       tu: [["line chart", "/laɪn tʃɑːt/", "biểu đồ đường"], ["column", "/ˈkɒləm/", "cột"], ["difference", "/ˈdɪfrəns/", "hiệu, chênh lệch"]],
-      meo: "Hoạt động cho năng lực số 1.3.NC1b (Phụ lục I/III). Bảng là SỐ LIỆU MINH HOẠ (chỉ số đầu và cuối lấy từ bảng kết quả hai cốc, slide 7). Không có máy tính: học sinh vẽ đồ thị trên giấy kẻ ô; có thể giao bước 2 về nhà."
+      meo: "Hoạt động cho năng lực số 1.3.NC1b (Phụ lục I/III). Bảng là SỐ LIỆU MINH HOẠ (chỉ số đầu và cuối lấy từ bảng kết quả hai cốc, slide 8). Không có máy tính: học sinh vẽ đồ thị trên giấy kẻ ô; có thể giao bước 2 về nhà."
     },
 
     /* ===== 11. II.1 Thang Celsius ===== */
@@ -820,7 +1023,7 @@ window.BAI_GIANG = {
 
     /* ===== 21. Luyện tập: hộp quà ===== */
     {
-      phut: 5,
+      phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
       tieu: { vi: "Trò chơi: Hộp quà bí mật", en: "Game: Mystery boxes" },
       khoi: [
@@ -852,7 +1055,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "Box number three, please (đội chọn một hộp, nói bằng tiếng Anh: “Box number …”)."]],
       lenh: [["You have ten seconds to discuss.", "Các em có mười giây để bàn."]],
       tu: [["furnace", "/ˈfɜːnɪs/", "lò nung, lò luyện"], ["range", "/reɪndʒ/", "phạm vi đo"]],
-      meo: "Theo PowerPoint KGV (Câu 5, 6, 7) và PPTVL 12 (Câu 9, 10). Đáp án đã kiểm tra lại."
+      meo: "Theo PowerPoint KGV (Câu 5, 6, 7) và PPTVL 12 (Câu 9, 10). Đáp án đã kiểm tra lại. Rà soát theo tài liệu tập huấn (13/12/2026): 5 → 4 phút để tiết 2 không quá 45 phút – mở khoảng 4–5 hộp, còn giờ mới mở tiếp."
     },
 
     /* ===== 22. Vận dụng ===== */
@@ -886,8 +1089,8 @@ window.BAI_GIANG = {
           loai: "ghepThe",
           cap: [
             ["temperature", "nhiệt độ"],
-            ["thermal equilibrium", "cân bằng nhiệt"],
-            ["absolute zero", "nhiệt độ không tuyệt đối"],
+            ["thermal equilibrium", "trạng thái cân bằng nhiệt"],
+            ["absolute zero", "độ không tuyệt đối"],
             ["triple point", "điểm ba"],
             ["kelvin", "ken-vin (K)"],
             ["degree Celsius", "độ C"],
@@ -902,7 +1105,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the SI unit of temperature?", "Đơn vị SI của nhiệt độ là gì?", "The kelvin, K."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép, nối"]],
-      meo: "Trò chơi củng cố theo kết cấu bài. Mỗi đội cử 1 bạn lên ghép; bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Trò chơi củng cố theo kết cấu bài. Mỗi đội cử 1 bạn lên ghép; bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): đây là phần kiểm tra nhanh từ vựng cuối bài theo tài liệu Bộ GD&ĐT – 6 cặp temperature, thermal equilibrium, absolute zero, triple point, thermometer, thermocouple là từ khoá của bảng từ vựng Lesson 12.3 (slide 4); nghĩa “trạng thái cân bằng nhiệt”, “độ không tuyệt đối” ghi đúng như bảng (SGK nói “nhiệt độ không tuyệt đối” – đều được)."
     },
 
     /* ===== 24. Tổng kết ===== */

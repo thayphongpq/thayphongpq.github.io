@@ -25,14 +25,15 @@
      với hình SGK. Hình nang-luong-lien-ket-rieng.svg vẽ lại bằng số liệu gần đúng (Fe-56 ≈ 8,8 MeV/nucleon).
    - Năng suất toả nhiệt của than đá 27·10⁶ J/kg (số liệu SGK Vật lí THCS) dùng để so sánh ở phần vận dụng.
    Rà soát 13/12/2026: đối chiếu SGK KNTT (lời giải SGK trên loigiaihay.com, vietjack.com): khởi động tr.96; HĐ1, HĐ2 tr.97 (đã dựng lại
-     bài U-235 + n → ²³⁶X → Mo-99 + 3n + Y: X = ²³⁶U, Y = ¹³⁴Sn ở slide 7); Hình 22.3 tr.98; câu hỏi O-16 tr.99 (SGK cho 15,99492 amu ≈ khối lượng
-     nguyên tử → slide 12 ghi thêm đáp số theo SGK Δm ≈ 0,1326 amu); He-4 và 931,5 MeV tr.100; phân hạch tr.101; tổng hợp tr.103. Tính lại mọi
+     bài U-235 + n → ²³⁶X → Mo-99 + 3n + Y: X = ²³⁶U, Y = ¹³⁴Sn ở slide 8); Hình 22.3 tr.98; câu hỏi O-16 tr.99 (SGK cho 15,99492 amu ≈ khối lượng
+     nguyên tử → slide 13 ghi thêm đáp số theo SGK Δm ≈ 0,1326 amu); He-4 và 931,5 MeV tr.100; phân hạch tr.101; tổng hợp tr.103. Tính lại mọi
      phép tính (28,3 MeV; 7,07; 127,6 MeV; 7,98; 1,6963 amu; 17,60 MeV; 2,56·10²⁴; 8,197·10¹³ J; 3,04·10⁶ kg; g ≈ 81; 931,5/934 MeV) – đúng.
      Hình: sửa đồ thị năng lượng liên kết riêng (mũi tên “fusion/fission” trước chỉ sai hướng → nay chỉ về phía đỉnh Fe); thêm 3 hình mới
-     thi-nghiem-rutherford.svg (slide 5), do-hut-khoi.svg (slide 10), tong-hop-hat-nhan.svg (slide 18). Thí nghiệm: thêm slide 8 (PhET Build a
-     Nucleus – dựng hạt nhân, phân rã β⁻, α, kiểm tra bảo toàn A, Z) và slide 16 (video Harvard “Mousetrap Fission”, YouTube vjqIJW_Qr3c);
+     thi-nghiem-rutherford.svg (slide 6), do-hut-khoi.svg (slide 11), tong-hop-hat-nhan.svg (slide 19). Thí nghiệm: thêm slide 9 (PhET Build a
+     Nucleus – dựng hạt nhân, phân rã β⁻, α, kiểm tra bảo toàn A, Z) và slide 17 (video Harvard “Mousetrap Fission”, YouTube vjqIJW_Qr3c);
      số slide 24 → 26, đã đánh số lại các chỗ nhắc “slide N”. Thêm khbd (3 tiết, 11 hoạt động). Thầy xem lại: năm 1909 (SGK tr.96) hay 1919;
      số O-16 của SGK; Tiết 3 dài ≈ 44 phút + 8 phút phần thêm.
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Kí hiệu: năng lượng liên kết E_lk, năng lượng liên kết riêng E_lkr (en: binding energy, binding energy per nucleon); hạt nhân ᴬ_Z X viết
@@ -47,7 +48,7 @@ window.BAI_GIANG = {
     thoiLuong: "3 tiết (135 phút) · tuần 29–30 theo kế hoạch giáo dục",
     thietBi: {
       gv: [
-        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET “Build a Nucleus” (slide 8) và video bẫy chuột (slide 16).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation “Build a Nucleus” (slide 8) and the mousetrap video (slide 16)." },
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET “Build a Nucleus” (slide 9) và video bẫy chuột (slide 17).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation “Build a Nucleus” (slide 9) and the mousetrap video (slide 17)." },
         { vi: "Phiếu học tập số 1–8 (theo PowerPoint của thầy); bảng tuần hoàn các nguyên tố; Hình 22.2, 22.3 SGK.", en: "Worksheets 1–8; a periodic table; Figures 22.2 and 22.3 in the textbook." },
         { vi: "Tệp bảng tính mẫu (khối lượng hạt nhân, công thức Δm, E_lkr; mô hình N_g = N₀·kᵍ) để dự phòng khi học sinh không có máy.", en: "A sample spreadsheet (nuclear masses, Δm and E_lkr formulas; the model N_g = N₀·kᵍ) as a backup." }
       ],
@@ -56,116 +57,293 @@ window.BAI_GIANG = {
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) và tài liệu chung trực tuyến cho báo cáo nhóm.", en: "One phone or computer with a spreadsheet app per group, and a shared online document for the group report." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 3 – Lớp 12, Lesson 12.22) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương của tài liệu (Project 6 “Nuclear Power for Vietnam – A Structured Debate”, tranh biện có cấu trúc về điện hạt nhân ở Việt Nam). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the guide's end-of-chapter project (Project 6 “Nuclear Power for Vietnam – A Structured Debate”). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 12.22, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "nuclear reaction", am: "/ˈnjuːkliə riˈækʃn/", nghia: "phản ứng hạt nhân", cau: "A nuclear reaction is a process in which a nucleus interacts with another nucleus or particle to form new nuclei." },
+        { tu: "mass defect", am: "/mæs ˈdiːfekt/", nghia: "độ hụt khối", cau: "The mass defect is the difference between the total mass of the individual nucleons and the actual mass of the nucleus." },
+        { tu: "binding energy", am: "/ˈbaɪndɪŋ ˈenədʒi/", nghia: "năng lượng liên kết", cau: "The binding energy is the energy required to completely separate a nucleus into its constituent nucleons." },
+        { tu: "binding energy per nucleon", am: "/ˈbaɪndɪŋ ˈenədʒi pə ˈnjuːkliɒn/", nghia: "năng lượng liên kết riêng", cau: "We can sketch how the binding energy per nucleon varies with nucleon number to compare the stability of nuclei." },
+        { tu: "nuclear fission", am: "/ˈnjuːkliə ˈfɪʃn/", nghia: "phản ứng phân hạch", cau: "Nuclear fission is the splitting of a heavy nucleus into two lighter, more stable nuclei." },
+        { tu: "nuclear fusion", am: "/ˈnjuːkliə ˈfjuːʒn/", nghia: "phản ứng tổng hợp hạt nhân / nhiệt hạch", cau: "Nuclear fusion is the joining of two light nuclei to form a heavier nucleus." },
+        { tu: "unified atomic mass unit", am: "/ˈjuːnɪfaɪd əˈtɒmɪk mæs ˈjuːnɪt/", nghia: "đơn vị khối lượng nguyên tử thống nhất", cau: "The masses of nuclei and subatomic particles are often measured in the unified atomic mass unit, denoted as u." },
+        { tu: "spontaneous", am: "/spɒnˈteɪniəs/", nghia: "tự phát", cau: "Radioactive decay is a spontaneous and random nuclear process." },
+        { tu: "chain reaction", am: "/tʃeɪn riˈækʃn/", nghia: "phản ứng dây chuyền", cau: "A fission chain reaction can occur if the neutrons produced trigger further fissions." },
+        { tu: "stable / stability", am: "/ˈsteɪbl/ · /stəˈbɪləti/", nghia: "bền vững / độ bền vững", cau: "Nuclei with a higher binding energy per nucleon are generally more stable." },
+        { tu: "equivalence", am: "/ɪˈkwɪvələns/", nghia: "sự tương đương", cau: "Einstein proposed the equivalence between energy and mass, as represented by the equation E = mc²." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Định nghĩa đại lượng, khái niệm", en: "Defining a quantity or a process" }, mau: ["The mass defect is the difference between the total mass of the nucleons and the mass of the nucleus.", "Nuclear fission is the splitting of a heavy nucleus into two lighter nuclei."] },
+          { chucNang: { vi: "Kiểm tra bảo toàn trong phương trình phản ứng", en: "Checking conservation in a nuclear equation" }, mau: ["The total nucleon number is … on both sides, so it is conserved.", "The total charge on the left is … and on the right is …"] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The mass defect of the nucleus is … u.", "The binding energy is … joules, or about … mega-electronvolts."] },
+          { chucNang: { vi: "So sánh độ bền vững, giải thích năng lượng toả ra", en: "Comparing stability and explaining energy release" }, mau: ["Nucleus X is more stable than nucleus Y because its binding energy per nucleon is greater.", "Energy is released because the products have a greater binding energy per nucleon than the reactants."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi báo cáo phiếu về bảo toàn A, Z, đọc to phép tính E = Δm·c², giải thích hạt nhân nào bền hơn trên đồ thị, nhận xét kết quả AI, sửa câu sai trong trò Đúng hay sai và trả lời phiếu ra lớp.", en: "Ss produce English when they report on the conservation of A and Z, read the calculation E = Δm·c² aloud, explain which nucleus is more stable on the graph, comment on the AI results, correct the false statements in the true-or-false game and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Phản ứng hạt nhân (tự phát, kích thích), bảo toàn số nucleon và điện tích; độ hụt khối Δm, hệ thức E = mc², năng lượng liên kết E_lk = Δm·c², năng lượng liên kết riêng và độ bền vững; phân hạch, phản ứng dây chuyền, tổng hợp hạt nhân.", en: "Nuclear reactions (spontaneous and induced), conservation of nucleon number and charge; mass defect Δm, E = mc², binding energy E_lk = Δm·c², binding energy per nucleon and stability; fission, chain reactions and fusion." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để định nghĩa, đọc phương trình và công thức, nêu kết quả có đơn vị, so sánh độ bền vững.", en: "Use the key words and the sentence frames in b) to define, read equations and formulas aloud, give results with units and compare stability." },
+        cognition: { vi: "Cân bằng phương trình phản ứng, tính Δm và năng lượng liên kết theo các bước, đọc đồ thị năng lượng liên kết riêng, lập luận vì sao phân hạch và tổng hợp đều toả năng lượng, đánh giá kết quả của AI.", en: "Balance nuclear equations, calculate Δm and binding energy step by step, read the binding-energy-per-nucleon graph, reason why both fission and fusion release energy and judge AI results." },
+        culture: { vi: "Điện hạt nhân và năng lượng sạch cho Việt Nam, lò phản ứng nghiên cứu Đà Lạt; an toàn hạt nhân và xử lí chất thải phóng xạ; Einstein, Rutherford và tinh thần khoa học.", en: "Nuclear power and clean energy for Vietnam, the Da Lat research reactor; nuclear safety and radioactive waste; Einstein, Rutherford and the scientific spirit." }
+      },
+      phieu: {
+        tomTat: [
+          "In any nuclear reaction, both the nucleon number and the total charge are conserved. The rest mass is not conserved.",
+          "Mass defect (Δm) is the difference between the sum of the masses of the individual nucleons and the actual mass of the nucleus: Δm = Z·m_p + (A − Z)·m_n − m_X.",
+          "There is a direct equivalence between energy and mass: E = mc². The binding energy is the energy equivalent of the mass defect: E_lk = Δm·c². The binding energy per nucleon is E_lk/A; the larger it is, the more stable the nucleus.",
+          "Nuclear fission and nuclear fusion both release energy because the binding energy per nucleon of the products is greater than that of the reactants."
+        ],
+        viDu: {
+          de: "The mass of a helium-4 (⁴₂He) nucleus is 4.0015 u. Calculate the mass defect and the binding energy of the nucleus. (Given: m_p = 1.0073 u, m_n = 1.0087 u, 1 u = 1.66 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m/s.)",
+          buoc: [
+            "Step 1 – Identify the known values: a helium-4 nucleus has Z = 2 protons and A − Z = 2 neutrons; m_X = 4.0015 u, m_p = 1.0073 u, m_n = 1.0087 u.",
+            "Step 2 – Write the formulas: Δm = Z·m_p + (A − Z)·m_n − m_X; E_lk = Δm·c² (with Δm in kilograms).",
+            "Step 3 – Substitute and conclude: Δm = (2 × 1.0073 + 2 × 1.0087) − 4.0015 = 4.0320 − 4.0015 = 0.0305 u = 0.0305 × 1.66 × 10⁻²⁷ ≈ 5.06 × 10⁻²⁹ kg. E_lk = 5.06 × 10⁻²⁹ × (3.00 × 10⁸)² ≈ 4.56 × 10⁻¹² J (about 28.5 MeV)."
+          ]
+        },
+        cau: [
+          { loai: "ghep", de: "Match each term with its meaning.", cap: [["mass defect", "the total mass of the separate nucleons minus the mass of the nucleus"], ["binding energy", "the energy needed to separate a nucleus completely into its nucleons"], ["nuclear fission", "the splitting of a heavy nucleus into two lighter nuclei"], ["nuclear fusion", "the joining of two light nuclei to form a heavier nucleus"]], dap: "mass defect – the total mass of the separate nucleons minus the mass of the nucleus; binding energy – the energy needed to separate the nucleus into its nucleons; nuclear fission – splitting a heavy nucleus; nuclear fusion – joining two light nuclei." },
+          { loai: "chon", de: "Which quantity is NOT conserved in a nuclear reaction?", chon: ["The nucleon number", "The total charge", "The total rest mass", "The total energy"], dung: 2, dap: "C. The nucleon number, the charge and the total energy are conserved; the rest mass is not – the difference in rest mass corresponds to the energy released or absorbed." },
+          { loai: "dien", de: "Complete the reaction ²⁷₁₃Al + ⁴₂He → ³⁰₁₅P + X. The nucleon number of X is ______, its charge number is ______, so X is a ______.", dap: "A = 27 + 4 − 30 = 1; Z = 13 + 2 − 15 = 0; X is a neutron (¹₀n)." },
+          { loai: "dungSai", de: "Decide whether each statement is true or false.", y: [
+            { en: "The mass of a helium-4 nucleus is smaller than the total mass of 2 separate protons and 2 separate neutrons.", dung: true },
+            { en: "The total rest mass is conserved in a nuclear reaction.", dung: false },
+            { en: "Of two nuclei, the one with the greater binding energy per nucleon is more stable.", dung: true },
+            { en: "The fusion of two light nuclei absorbs energy because the product is heavier.", dung: false }
+          ], dap: "a True: this mass difference is the mass defect. b False: the rest mass changes; only nucleon number, charge and total energy are conserved. c True: stability depends on the binding energy per nucleon, not on the total binding energy. d False: fusion of light nuclei releases energy because the product has a greater binding energy per nucleon." },
+          { loai: "tinh", de: "An oxygen-16 (¹⁶₈O) nucleus has an actual mass of 15.9905 u. Using m_p = 1.0073 u and m_n = 1.0087 u, calculate the mass defect of this nucleus.", dap: "Z = 8, A − Z = 8. Δm = 8 × 1.0073 + 8 × 1.0087 − 15.9905 = 8.0584 + 8.0696 − 15.9905 = 0.1375 u." },
+          { loai: "tinh", de: "Calculate the binding energy of the oxygen-16 nucleus in the previous question. Express your answer in joules. (Given 1 u = 1.66 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m/s.)", dap: "Δm = 0.1375 × 1.66 × 10⁻²⁷ ≈ 2.28 × 10⁻²⁸ kg. E_lk = Δm·c² = 2.2825 × 10⁻²⁸ × (3.00 × 10⁸)² ≈ 2.05 × 10⁻¹¹ J (about 128 MeV)." },
+          { loai: "tinh", de: "Calculate the binding energy per nucleon of the oxygen-16 nucleus. Compare it with that of helium-4 in the worked example (4.56 × 10⁻¹² J for 4 nucleons). Which nucleus is more stable?", dap: "Oxygen-16: E_lk/A = 2.05 × 10⁻¹¹ / 16 ≈ 1.28 × 10⁻¹² J per nucleon (about 8.0 MeV). Helium-4: 4.56 × 10⁻¹² / 4 ≈ 1.14 × 10⁻¹² J per nucleon (about 7.1 MeV). Oxygen-16 has the greater binding energy per nucleon, so it is more stable." },
+          { loai: "giaiThich", de: "Explain the relevance of binding energy per nucleon to nuclear reactions. Use the graph of binding energy per nucleon against nucleon number to explain why energy is released both in the fission of uranium-235 and in the fusion of hydrogen nuclei.", dap: "The binding energy per nucleon shows how tightly the nucleons are held; the graph has a peak near A ≈ 56 (iron). In fission, a heavy nucleus (about 7.6 MeV per nucleon) splits into two medium nuclei closer to the peak (about 8.5 MeV per nucleon); in fusion, light nuclei join to form a nucleus with a much greater binding energy per nucleon. In both cases the products are more tightly bound than the reactants, their total mass is smaller, and the mass difference is released as energy (E = Δm·c²)." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet 22, Lesson 12.22, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); đã kiểm tra lại mọi phép tính (He-4: 0,0305 u, 4,56·10⁻¹² J; O-16: 0,1375 u, 2,05·10⁻¹¹ J, 1,28·10⁻¹² J/nucleon) – số liệu của tài liệu đúng. Thêm câu nối cột, trắc nghiệm, điền khuyết (phản ứng Al + α), đúng/sai và phần so sánh độ bền vững với He-4. Lưu ý: tài liệu làm tròn khối lượng proton, neutron đến 4 chữ số nên He-4 cho 0,0305 u ≈ 28,5 MeV, còn slide 13 dùng khối lượng chính xác hơn (0,03038 amu ≈ 28,3 MeV); “u” trong tài liệu chính là “amu” trong SGK."
+      },
+      docCongThuc: [
+        ["Δm = Z·m_p + (A − Z)·m_n − m_X", "delta m equals Z m p, plus A minus Z times m n, minus m X", "The mass defect equals the total mass of the protons and neutrons minus the mass of the nucleus."],
+        ["E = mc²", "E equals m c squared", "Energy equals mass times the speed of light squared: mass and energy are equivalent."],
+        ["E_lk = Δm·c²", "E l k equals delta m c squared", "The binding energy equals the mass defect times the speed of light squared."],
+        ["E_lkr = E_lk/A", "E l k r equals E l k over A", "The binding energy per nucleon equals the binding energy divided by the nucleon number."],
+        ["1 u = 1.66 × 10⁻²⁷ kg", "one u equals one point six six times ten to the minus twenty-seven kilograms", "One unified atomic mass unit (amu) in kilograms."],
+        ["1 amu·c² ≈ 931.5 MeV", "one amu times c squared is approximately nine hundred and thirty-one point five mega-electronvolts", "The energy equivalent of one atomic mass unit."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Viết đúng phương trình phản ứng hạt nhân, kiểm tra bảo toàn số nucleon và điện tích.", en: "Writes nuclear equations correctly and checks the conservation of nucleon number and charge." },
+          { vi: "Tính đúng Δm, E_lk, E_lkr theo các bước, có đơn vị (u, kg, J, MeV), dùng khối lượng hạt nhân chứ không phải khối lượng nguyên tử.", en: "Calculates Δm, the binding energy and the binding energy per nucleon step by step with units (u, kg, J, MeV), using nuclear masses, not atomic masses." },
+          { vi: "Giải thích được độ bền vững bằng năng lượng liên kết riêng và vì sao phân hạch, tổng hợp hạt nhân toả năng lượng.", en: "Explains stability with the binding energy per nucleon and why fission and fusion release energy." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: mass defect, binding energy, binding energy per nucleon, nuclear fission, nuclear fusion.", en: "Uses the key words correctly: mass defect, binding energy, binding energy per nucleon, nuclear fission, nuclear fusion." },
+          { vi: "Đọc đúng công thức “E equals m c squared”, đơn vị “mega-electronvolts” và nói được câu so sánh độ bền vững theo mẫu.", en: "Reads “E equals m c squared” and the unit “mega-electronvolts” correctly and compares stability using a sentence frame." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức độ hụt khối và năng lượng liên kết; đọc chúng bằng tiếng Anh.", en: "Write the formulas for the mass defect and the binding energy, and read them aloud in English." },
+          { vi: "Hạt nhân A có 7,1 MeV/nucleon, hạt nhân B có 8,0 MeV/nucleon. Hạt nhân nào bền hơn? Vì sao?", en: "Nucleus A has 7.1 MeV per nucleon and nucleus B has 8.0 MeV per nucleon. Which is more stable? Why?" },
+          { vi: "Nêu nghĩa tiếng Việt của nuclear fission, nuclear fusion, chain reaction và viết một câu tiếng Anh dùng một trong ba từ.", en: "Give the Vietnamese meaning of nuclear fission, nuclear fusion and chain reaction, and write one English sentence with one of them." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI, khởi động ô chữ ENERGY", en: "Warm-up: objectives, digital skills and AI, the ENERGY crossword" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI, khởi động ô chữ ENERGY", en: "Warm-up: objectives, digital skills and AI, the ENERGY crossword" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Nắm mục tiêu bài; ôn kiến thức Bài 21; tạo tình huống “hạt nhân có biến đổi được không?” (SGK tr.96).", en: "Know the objectives; review Lesson 21; raise the question “Can a nucleus change?” (textbook p.96)." },
         noiDung: { vi: "Giới thiệu mục tiêu theo Phụ lục I, bảng năng lực số – AI; con tem in hình Rutherford; ô chữ 6 hàng, từ khoá ENERGY.", en: "Objectives, the digital skills and AI table; the Rutherford stamp; a 6-row crossword with the keyword ENERGY." },
         sanPham: { vi: "Các từ ô chữ (ELECTRON, NEUTRON, NUCLEUS, URANIUM, GOLD, HYDROGEN), từ khoá ENERGY; dự đoán ban đầu của học sinh.", en: "The crossword answers, the keyword ENERGY; students' first predictions." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, chiếu slide 1–3, đọc mục tiêu (2 phút) và giới thiệu các hoạt động số; chiếu con tem (slide 4), nêu câu hỏi “Can a nucleus change into another nucleus?”; chia lớp 4 đội, phổ biến luật ô chữ: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
-          thucHien: "Các đội chọn hàng, nghe gợi ý tiếng Anh, thảo luận 15 giây, đánh vần đáp án bằng tiếng Anh (5 phút).",
-          baoCao: "Đội trả lời đúng đánh vần từ; GV mở hàng và cộng điểm; đội đoán được từ khoá ENERGY được thưởng điểm.",
-          ketLuan: "GV chốt từ khoá ENERGY; ghi câu hỏi “Hạt nhân biến đổi thế nào và năng lượng hạt nhân từ đâu ra?” lên góc bảng để trả lời dần trong bài."
+          chuyenGiao: { vi: "GV chào lớp, chiếu slide 1–3, đọc mục tiêu (2 phút) và giới thiệu các hoạt động số; phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4); chiếu con tem (slide 5), nêu câu hỏi “Can a nucleus change into another nucleus?”; chia lớp 4 đội, phổ biến luật ô chữ: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+            en: "T greets the class, shows slides 1–3, reads the objectives (2 minutes) and introduces the digital activities; T hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4); T shows the stamp (slide 5) and asks “Can a nucleus change into another nucleus?”; T divides the class into 4 teams and explains the crossword rules: an answer in English scores 2 points, in Vietnamese 1 point.",
+            noi: [["Good morning, class. Today we start Lesson 22: nuclear reactions and binding energy.", "Chào cả lớp. Hôm nay chúng ta học Bài 22: Phản ứng hạt nhân và năng lượng liên kết."], ["Here is the vocabulary list. Take two minutes to read the third column.", "Đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Look at this stamp. Can a nucleus change into another nucleus?", "Nhìn con tem này. Một hạt nhân có thể biến thành hạt nhân khác không?"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; các đội chọn hàng, nghe gợi ý tiếng Anh, thảo luận 15 giây, đánh vần đáp án bằng tiếng Anh (3 phút, mở khoảng 3–4 hàng rồi đoán từ khoá).",
+            en: "Ss read the vocabulary list and repeat the words after T; the teams choose a row, listen to the English clue, discuss for 15 seconds and spell the answer in English (3 minutes: open about 3–4 rows, then guess the keyword).",
+            noi: [["Listen and repeat: spontaneous, equivalence, binding energy per nucleon.", "Nghe và nhắc lại: spontaneous, equivalence, binding energy per nucleon."], ["Team one, choose a row. You have fifteen seconds.", "Đội một chọn hàng. Các em có mười lăm giây."]] },
+          baoCao: { vi: "Đội trả lời đúng đánh vần từ; GV mở hàng và cộng điểm; đội đoán được từ khoá ENERGY được thưởng điểm.",
+            en: "The team with the correct answer spells the word; T opens the row and gives points; the team that guesses the keyword ENERGY gets bonus points.",
+            noi: [["Spell the word, please.", "Em đánh vần từ đó nhé."], ["Does any team know the keyword?", "Đội nào đoán được từ khoá?"]] },
+          ketLuan: { vi: "GV chốt từ khoá ENERGY; ghi câu hỏi “Hạt nhân biến đổi thế nào và năng lượng hạt nhân từ đâu ra?” lên góc bảng để trả lời dần trong bài.",
+            en: "T confirms the keyword ENERGY and writes the question “How do nuclei change, and where does nuclear energy come from?” in the corner of the board, to be answered step by step during the lesson.",
+            noi: [["The keyword is ENERGY. How do nuclei change, and where does nuclear energy come from? Let's find out.", "Từ khoá là ENERGY. Hạt nhân biến đổi thế nào và năng lượng hạt nhân từ đâu ra? Cùng tìm hiểu."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Phản ứng hạt nhân – thí nghiệm, phân loại, định luật bảo toàn (có mô phỏng)", en: "Nuclear reactions: discovery, types, conservation laws (with a simulation)" }, slide: [5, 8], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Phản ứng hạt nhân – thí nghiệm, phân loại, định luật bảo toàn (có mô phỏng)", en: "Nuclear reactions: discovery, types, conservation laws (with a simulation)" }, slide: [6, 9], tiet: 1,
         mucTieu: { vi: "Mô tả thí nghiệm Rutherford – Blackett; nêu định nghĩa, hai loại phản ứng hạt nhân; phân biệt với phản ứng hoá học; vận dụng bảo toàn số nucleon và điện tích để viết đúng phương trình phân rã, phản ứng hạt nhân đơn giản.", en: "Describe the Rutherford–Blackett experiment; define nuclear reactions and their two types; compare with chemical reactions; use the conservation of nucleon number and charge to write simple decay and reaction equations." },
         noiDung: { vi: "Hình 22.2, Hoạt động 1 SGK tr.97; phản ứng tự phát – kích thích; bảng so sánh với phản ứng hoá học; A₁ + A₂ = A₃ + A₄, Z₁ + Z₂ = Z₃ + Z₄; Hoạt động 2 SGK tr.97 (X = ²³⁶U, Y = ¹³⁴Sn); mô phỏng PhET dựng hạt nhân và cho phân rã.", en: "Fig. 22.2 and Activity 1 (p.97); spontaneous and induced reactions; the comparison with chemical reactions; the two conservation laws; Activity 2 (p.97); the PhET Build a Nucleus simulation." },
         sanPham: { vi: "Phiếu học tập 1–4 hoàn thành (tổng Z = 9, tổng A = 18; ³⁰₁₅P; ²³⁶U, ¹³⁴Sn; ⁸⁹₃₆Kr); phương trình ¹⁴₆C → ¹⁴₇N + ⁰₋₁e và ⁸₄Be → 2 ⁴₂He được mô phỏng xác nhận.", en: "Completed worksheets 1–4 (Z = 9, A = 18; ³⁰₁₅P; ²³⁶U, ¹³⁴Sn; ⁸⁹₃₆Kr); decay equations checked by the simulation." },
         toChuc: {
-          chuyenGiao: "GV chiếu sơ đồ thí nghiệm (slide 5), giao nhóm 1, 3 làm Phiếu số 1; nhóm 2, 4 làm Phiếu số 2 về phân loại và so sánh (slide 6) – 7 phút; sau đó cả lớp làm theo cặp Phiếu số 3, 4 (slide 7) – 9 phút; slide 8: yêu cầu viết dự đoán phương trình phân rã trước khi GV bấm nút trong mô phỏng.",
-          thucHien: "Học sinh đọc SGK tr.96–97, cộng số A, số Z hai vế, tra bảng tuần hoàn để gọi tên hạt nhân; dùng câu tiếng Anh ngắn “The total A is 18 on both sides.”; quan sát mô phỏng, đếm proton – neutron.",
-          baoCao: "Đại diện nhóm trình bày phiếu; một học sinh lên bảng giải Hoạt động 2 SGK; cả lớp bấm chọn đáp án câu hỏi nhanh (Kr-89) và so sánh dự đoán với mô phỏng.",
-          ketLuan: "GV chốt: phản ứng hạt nhân bảo toàn số nucleon và điện tích, không bảo toàn khối lượng nghỉ; phân biệt tự phát (phóng xạ) – kích thích. Nếu thiếu giờ, slide 8 làm đầu tiết 2 hoặc giao về nhà."
+          chuyenGiao: { vi: "GV chiếu sơ đồ thí nghiệm (slide 6), giao nhóm 1, 3 làm Phiếu số 1; nhóm 2, 4 làm Phiếu số 2 về phân loại và so sánh (slide 7) – 7 phút; sau đó cả lớp làm theo cặp Phiếu số 3, 4 (slide 8) – 9 phút; slide 9: yêu cầu viết dự đoán phương trình phân rã trước khi GV bấm nút trong mô phỏng.",
+            en: "T shows the diagram of the experiment (slide 6); groups 1 and 3 do Worksheet 1, groups 2 and 4 do Worksheet 2 on the types of reactions and the comparison with chemical reactions (slide 7) – 7 minutes; then all Ss work in pairs on Worksheets 3 and 4 (slide 8) – 9 minutes; slide 9: Ss write their predicted decay equation before T presses the button in the simulation.",
+            noi: [["Groups one and three, do Worksheet 1. Groups two and four, do Worksheet 2. You have seven minutes.", "Nhóm một và ba làm Phiếu số 1. Nhóm hai và bốn làm Phiếu số 2. Các em có bảy phút."], ["Before I press the button, write your prediction: what will the nucleus decay into?", "Trước khi thầy/cô bấm nút, hãy viết dự đoán: hạt nhân sẽ phân rã thành gì?"]] },
+          thucHien: { vi: "Học sinh đọc SGK tr.96–97, cộng số A, số Z hai vế, tra bảng tuần hoàn để gọi tên hạt nhân; dùng câu tiếng Anh ngắn “The total A is 18 on both sides.”; quan sát mô phỏng, đếm proton – neutron.",
+            en: "Ss read textbook pages 96–97, add up A and Z on both sides and use the periodic table to name the nuclei; they use short English sentences such as “The total A is 18 on both sides.”; they watch the simulation and count the protons and neutrons.",
+            noi: [["Add up the nucleon numbers on each side. Are they equal?", "Cộng số nucleon mỗi vế. Có bằng nhau không?"], ["Use the periodic table to name the new nucleus.", "Dùng bảng tuần hoàn để gọi tên hạt nhân mới."]] },
+          baoCao: { vi: "Đại diện nhóm trình bày phiếu; một học sinh lên bảng giải Hoạt động 2 SGK; cả lớp bấm chọn đáp án câu hỏi nhanh (Kr-89) và so sánh dự đoán với mô phỏng.",
+            en: "A representative of each group presents the worksheet; one S solves Activity 2 of the textbook on the board; the class chooses the answer to the quick question (Kr-89) and compares their predictions with the simulation.",
+            noi: [["Group two, please present your answers.", "Nhóm hai trình bày đáp án nhé."], ["Was your prediction correct?", "Dự đoán của em có đúng không?"]] },
+          ketLuan: { vi: "GV chốt: phản ứng hạt nhân bảo toàn số nucleon và điện tích, không bảo toàn khối lượng nghỉ; phân biệt tự phát (phóng xạ) – kích thích. Nếu thiếu giờ, slide 9 làm đầu tiết 2 hoặc giao về nhà.",
+            en: "T concludes: nuclear reactions conserve the nucleon number and the charge, but not the rest mass; T distinguishes spontaneous reactions (radioactive decay) from induced reactions. If time is short, slide 9 is done at the start of period 2 or for homework.",
+            noi: [["In a nuclear reaction, the nucleon number and the charge are conserved.", "Trong phản ứng hạt nhân, số nucleon và điện tích được bảo toàn."], ["Radioactive decay is a spontaneous nuclear reaction.", "Phóng xạ là phản ứng hạt nhân tự phát."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II.1: Lực hạt nhân, năng lượng liên kết riêng và độ bền vững", en: "The nuclear force, binding energy per nucleon and stability" }, slide: [9, 9], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức II.1: Lực hạt nhân, năng lượng liên kết riêng và độ bền vững", en: "The nuclear force, binding energy per nucleon and stability" }, slide: [10, 10], tiet: 1,
         mucTieu: { vi: "Nêu đặc điểm lực hạt nhân; định nghĩa năng lượng liên kết, năng lượng liên kết riêng; nêu được: E_lkr càng lớn thì hạt nhân càng bền vững.", en: "State the features of the nuclear force; define binding energy and binding energy per nucleon; state that a larger E_lkr means a more stable nucleus." },
         noiDung: { vi: "Lực hạt nhân; E_lk, E_lkr = E_lk/A; đồ thị E_lkr theo A (Hình 22.3, Hoạt động SGK tr.98).", en: "The nuclear force; E_lk and E_lkr = E_lk/A; the graph of E_lkr against A (Fig. 22.3, Activity on p.98)." },
         sanPham: { vi: "Phiếu học tập số 5: hai hạt nhân bền nhất (Fe, As ≈ 8,7; 8,6 MeV/nucleon); các hạt nhân nhẹ, nặng có E_lkr < 8,2 MeV; đáp án câu hỏi nhanh.", en: "Worksheet 5: the two most stable nuclei (Fe, As); light and heavy nuclei with E_lkr < 8.2 MeV; the quick question answer." },
         toChuc: {
-          chuyenGiao: "GV hỏi “Why do protons in a nucleus not fly apart?”, giới thiệu lực hạt nhân; chiếu đồ thị (slide 9), giao nhóm thảo luận Phiếu số 5 (8 phút).",
-          thucHien: "Nhóm đọc đồ thị Hình 22.3 SGK, ghi giá trị ước lượng; trả lời câu hỏi nhanh trên slide.",
-          baoCao: "Đại diện 2 nhóm báo cáo; nhóm khác bổ sung; lớp chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt: độ bền vững xét theo E_lkr; hạt nhân có A khoảng 50–80 bền nhất; phân hạch và tổng hợp đều đưa hạt nhân về phía đỉnh đồ thị. Giao đọc trước mục II.2, II.3."
+          chuyenGiao: { vi: "GV hỏi “Why do protons in a nucleus not fly apart?”, giới thiệu lực hạt nhân; chiếu đồ thị (slide 10), giao nhóm thảo luận Phiếu số 5 (8 phút).",
+            en: "T asks “Why do protons in a nucleus not fly apart?” and introduces the nuclear force; T shows the graph (slide 10) and asks the groups to discuss Worksheet 5 (8 minutes).",
+            noi: [["Protons repel each other. Why does the nucleus not fly apart?", "Các proton đẩy nhau. Vì sao hạt nhân không bị tách ra?"], ["Look at the graph and discuss Worksheet 5 in your group.", "Nhìn đồ thị và thảo luận Phiếu số 5 trong nhóm."]] },
+          thucHien: { vi: "Nhóm đọc đồ thị Hình 22.3 SGK, ghi giá trị ước lượng; trả lời câu hỏi nhanh trên slide.",
+            en: "The groups read Figure 22.3 in the textbook and write down estimated values; they answer the quick question on the slide.",
+            noi: [["Which nucleus has the largest binding energy per nucleon?", "Hạt nhân nào có năng lượng liên kết riêng lớn nhất?"]] },
+          baoCao: { vi: "Đại diện 2 nhóm báo cáo; nhóm khác bổ sung; lớp chọn đáp án câu hỏi nhanh.",
+            en: "Representatives of 2 groups report; the other groups add to their answers; the class chooses the answer to the quick question.",
+            noi: [["Use this sentence: “… is more stable than … because its binding energy per nucleon is greater.”", "Dùng mẫu câu: “… bền vững hơn … vì năng lượng liên kết riêng của nó lớn hơn.”"]] },
+          ketLuan: { vi: "GV chốt: độ bền vững xét theo E_lkr; hạt nhân có A khoảng 50–80 bền nhất; phân hạch và tổng hợp đều đưa hạt nhân về phía đỉnh đồ thị. Giao đọc trước mục II.2, II.3.",
+            en: "T concludes: stability depends on the binding energy per nucleon; nuclei with A of about 50–80 are the most stable; both fission and fusion move nuclei towards the peak of the graph. T asks Ss to read sections II.2 and II.3 before the next period.",
+            noi: [["The larger the binding energy per nucleon, the more stable the nucleus.", "Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền vững."], ["Please read sections II.2 and II.3 for the next lesson.", "Các em đọc trước mục II.2 và II.3 cho buổi sau."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II.2–II.3: Độ hụt khối, hệ thức E = mc², năng lượng liên kết và năng lượng phản ứng", en: "Mass defect, E = mc², binding energy and reaction energy" }, slide: [10, 13], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II.2–II.3: Độ hụt khối, hệ thức E = mc², năng lượng liên kết và năng lượng phản ứng", en: "Mass defect, E = mc², binding energy and reaction energy" }, slide: [11, 14], tiet: 2,
         mucTieu: { vi: "Viết công thức độ hụt khối; thảo luận hệ thức E = mc², nêu mối liên hệ giữa khối lượng và năng lượng; tính Δm, E_lk, E_lkr và năng lượng toả ra/thu vào của phản ứng hạt nhân.", en: "Write the mass-defect formula; discuss E = mc² and the link between mass and energy; calculate Δm, E_lk, E_lkr and the energy released or absorbed in a reaction." },
         noiDung: { vi: "Δm = Z·m_p + (A − Z)·m_n − m_X; E₀ = m₀c²; E_lk = Δm·c²; 1 amu·c² ≈ 931,5 MeV (Hoạt động SGK tr.100); ví dụ He-4, O-16 (câu hỏi SGK tr.99); ΔE = (m_t − m_s)c², ví dụ D + T.", en: "The mass-defect formula; E₀ = m₀c²; E_lk = Δm·c²; 1 amu·c² ≈ 931.5 MeV (p.100); He-4 and O-16 examples (p.99); ΔE = (m_t − m_s)c² and the D + T example." },
         sanPham: { vi: "Lời giải Phiếu số 6: He-4 Δm = 0,03038 amu, E_lk ≈ 28,3 MeV, E_lkr ≈ 7,07 MeV/nucleon; O-16 Δm ≈ 0,1370 amu (theo số SGK: 0,1326 amu); 9·10¹³ J cho 1 g; D + T toả 17,6 MeV.", en: "Worksheet 6 answers: He-4 0.03038 amu, 28.3 MeV, 7.07 MeV/nucleon; O-16 0.1370 amu (0.1326 amu with the textbook value); 9 × 10¹³ J for 1 g; D + T releases 17.6 MeV." },
         toChuc: {
-          chuyenGiao: "GV nêu tình huống “hạt nhân nhẹ hơn các nucleon tạo thành nó” bằng hình He-4 (slide 10); giới thiệu E = mc² (slide 11); giao Phiếu số 6: câu a cá nhân, câu b theo cặp (slide 12, 10 phút); slide 13: giao tính năng lượng phản ứng D + T.",
-          thucHien: "Học sinh dùng máy tính cầm tay, làm theo 3 bước: Δm (amu) → ×931,5 (MeV) → ÷A; đọc to phép tính bằng tiếng Anh (“E equals m c squared”).",
-          baoCao: "Hai học sinh lên bảng giải He-4 và O-16; lớp đối chiếu đáp số với SGK; chọn đáp án các câu hỏi nhanh.",
-          ketLuan: "GV chốt: dùng khối lượng hạt nhân (không phải nguyên tử); m_t > m_s thì toả, m_t < m_s thì thu năng lượng; nêu rõ số 15,99492 amu trong SGK tr.99 gần bằng khối lượng nguyên tử."
+          chuyenGiao: { vi: "GV nêu tình huống “hạt nhân nhẹ hơn các nucleon tạo thành nó” bằng hình He-4 (slide 11); giới thiệu E = mc² (slide 12); giao Phiếu số 6: câu a cá nhân, câu b theo cặp (slide 13, 10 phút); slide 14: giao tính năng lượng phản ứng D + T.",
+            en: "T presents the puzzle “a nucleus is lighter than the nucleons that make it up” with the helium-4 picture (slide 11); T introduces E = mc² (slide 12); T gives Worksheet 6: question a individually, question b in pairs (slide 13, 10 minutes); slide 14: Ss calculate the energy of the D + T reaction.",
+            noi: [["Add the masses of two protons and two neutrons. Compare with the mass of the helium nucleus. What do you notice?", "Cộng khối lượng hai proton và hai neutron. So với khối lượng hạt nhân helium. Em thấy gì?"], ["Do question a on your own, then question b with your partner.", "Làm câu a một mình, rồi làm câu b với bạn bên cạnh."]] },
+          thucHien: { vi: "Học sinh dùng máy tính cầm tay, làm theo 3 bước: Δm (amu) → ×931,5 (MeV) → ÷A; đọc to phép tính bằng tiếng Anh (“E equals m c squared”).",
+            en: "Ss use calculators and follow 3 steps: Δm (in amu) → × 931.5 (in MeV) → ÷ A; they read the calculation aloud in English (“E equals m c squared”).",
+            noi: [["Step one: find the mass defect. Step two: multiply by 931.5. Step three: divide by A.", "Bước một: tính độ hụt khối. Bước hai: nhân với 931,5. Bước ba: chia cho A."], ["Read it aloud: E equals delta m c squared.", "Đọc to: E bằng delta m nhân c bình phương."]] },
+          baoCao: { vi: "Hai học sinh lên bảng giải He-4 và O-16; lớp đối chiếu đáp số với SGK; chọn đáp án các câu hỏi nhanh.",
+            en: "Two Ss solve the helium-4 and oxygen-16 problems on the board; the class checks the answers against the textbook and chooses the answers to the quick questions.",
+            noi: [["What is the binding energy of helium-4? Give the unit.", "Năng lượng liên kết của helium-4 là bao nhiêu? Nêu đơn vị."]] },
+          ketLuan: { vi: "GV chốt: dùng khối lượng hạt nhân (không phải nguyên tử); m_t > m_s thì toả, m_t < m_s thì thu năng lượng; nêu rõ số 15,99492 amu trong SGK tr.99 gần bằng khối lượng nguyên tử.",
+            en: "T concludes: use the mass of the nucleus, not of the atom; if m_t > m_s the reaction releases energy, if m_t < m_s it absorbs energy; T points out that the value 15.99492 amu on textbook page 99 is close to the mass of the atom.",
+            noi: [["If the total mass before is greater than the total mass after, the reaction releases energy.", "Nếu tổng khối lượng trước lớn hơn tổng khối lượng sau thì phản ứng toả năng lượng."]] }
         } },
-      { ten: { vi: "Năng lực số và AI (1): bảng tính độ hụt khối, năng lượng liên kết riêng; đánh giá kết quả AI", en: "Digital skills and AI (1): a spreadsheet of mass defects; judging AI results" }, slide: [14, 14], tiet: 2,
+      { ten: { vi: "Năng lực số và AI (1): bảng tính độ hụt khối, năng lượng liên kết riêng; đánh giá kết quả AI", en: "Digital skills and AI (1): a spreadsheet of mass defects; judging AI results" }, slide: [15, 15], tiet: 2,
         mucTieu: { vi: "Tổ chức, lưu trữ dữ liệu khối lượng hạt nhân để tính Δm, E_lkr (1.3.NC1a); dùng AI hỗ trợ tính và đánh giá độ chính xác (NLc).", en: "Organise and store nuclear mass data to calculate Δm and E_lkr (1.3.NC1a); use AI to help and judge its accuracy (NLc)." },
         noiDung: { vi: "Bảng 5 hạt nhân; công thức ô E2, F2; biểu đồ điểm E_lkr theo A; so sánh với câu trả lời của chatbot AI.", en: "A table of 5 nuclei; formulas in E2 and F2; a scatter chart of E_lkr against A; comparing with an AI chatbot's answer." },
         sanPham: { vi: "Tệp bảng tính của nhóm (đặt tên rõ ràng) và biểu đồ; nhận xét chỗ AI đúng/sai (ví dụ 7,72 MeV/nucleon khi dùng khối lượng nguyên tử O-16).", en: "Each group's spreadsheet and chart; comments on where the AI was right or wrong." },
         toChuc: {
-          chuyenGiao: "GV hướng dẫn nhập 4 cột, công thức ô E2, F2 (slide 14); giao nhóm hỏi AI cùng bảng số liệu (10 phút). Lớp không có máy: dùng tệp mẫu của GV.",
-          thucHien: "Nhóm nhập dữ liệu, kéo công thức, chèn biểu đồ; hỏi AI và ghi lại kết quả; so sánh từng dòng.",
-          baoCao: "Nhóm chiếu hoặc giơ biểu đồ; đọc E_lkr của Fe-56 (8,79 MeV/nucleon); chỉ ra chỗ AI sai và nguyên nhân.",
-          ketLuan: "GV chốt: Fe-56 bền nhất trong bảng; luôn kiểm chứng kết quả AI bằng công thức và nguồn dữ liệu; giao lưu tệp vào thư mục nhóm để dùng cho báo cáo về nhà."
+          chuyenGiao: { vi: "GV hướng dẫn nhập 4 cột, công thức ô E2, F2 (slide 15); giao nhóm hỏi AI cùng bảng số liệu (10 phút). Lớp không có máy: dùng tệp mẫu của GV.",
+            en: "T shows how to enter the 4 columns and the formulas in cells E2 and F2 (slide 15); T asks the groups to give the same data table to an AI chatbot (10 minutes). Classes without devices use T's sample file.",
+            noi: [["Type the data into four columns. Then write the formula in cell E2.", "Nhập dữ liệu vào bốn cột. Rồi viết công thức ở ô E2."], ["Ask an AI chatbot the same question and compare its answer with your spreadsheet.", "Hỏi chatbot AI cùng câu hỏi và so sánh với bảng tính của em."]] },
+          thucHien: { vi: "Nhóm nhập dữ liệu, kéo công thức, chèn biểu đồ; hỏi AI và ghi lại kết quả; so sánh từng dòng.",
+            en: "The groups enter the data, fill the formulas down and insert a chart; they ask the AI, record its results and compare them row by row.",
+            noi: [["Drag the formula down to fill the other rows.", "Kéo công thức xuống các dòng còn lại."]] },
+          baoCao: { vi: "Nhóm chiếu hoặc giơ biểu đồ; đọc E_lkr của Fe-56 (8,79 MeV/nucleon); chỉ ra chỗ AI sai và nguyên nhân.",
+            en: "The groups show their charts; they read the binding energy per nucleon of iron-56 (8.79 MeV per nucleon) and point out where the AI was wrong and why.",
+            noi: [["Which nucleus is the most stable in your table?", "Hạt nhân nào bền nhất trong bảng của em?"], ["Where did the AI make a mistake? Why?", "AI sai ở đâu? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt: Fe-56 bền nhất trong bảng; luôn kiểm chứng kết quả AI bằng công thức và nguồn dữ liệu; giao lưu tệp vào thư mục nhóm để dùng cho báo cáo về nhà.",
+            en: "T concludes: iron-56 is the most stable nucleus in the table; always check AI results with the formula and the data source; T asks the groups to save the file in the group folder for the homework report.",
+            noi: [["Always check the numbers from an AI with a formula and a reliable source.", "Luôn kiểm tra con số của AI bằng công thức và nguồn tin cậy."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức III: Phản ứng phân hạch, phản ứng dây chuyền (có video thí nghiệm mô hình)", en: "Nuclear fission and chain reactions (with a real demo video)" }, slide: [15, 17], tiet: 3,
+      { ten: { vi: "Hình thành kiến thức III: Phản ứng phân hạch, phản ứng dây chuyền (có video thí nghiệm mô hình)", en: "Nuclear fission and chain reactions (with a real demo video)" }, slide: [16, 18], tiet: 3,
         mucTieu: { vi: "Nêu khái niệm phân hạch, đặc điểm phân hạch của ²³⁵U, phản ứng dây chuyền và điều kiện k ≥ 1; tính năng lượng phân hạch 1 kg ²³⁵U.", en: "State what fission is, the features of ²³⁵U fission, chain reactions and the condition k ≥ 1; calculate the energy from 1 kg of ²³⁵U." },
         noiDung: { vi: "Phương trình n + ²³⁵U → ²³⁶U* → ⁹⁵Y + ¹³⁸I + 3n; sơ đồ dây chuyền, hệ số k; video bẫy chuột (Harvard); Câu hỏi 2 SGK tr.101 (1 kg ²³⁵U).", en: "The fission equation; the chain-reaction diagram and k; the Harvard mousetrap video; Question 2 on p.101 (1 kg of ²³⁵U)." },
         sanPham: { vi: "Phiếu số 7: N ≈ 2,56·10²⁴ hạt nhân; W ≈ 5,12·10²⁶ MeV ≈ 8,2·10¹³ J ≈ năng lượng đốt 3 000 tấn than; câu trả lời k < 1 tắt dần.", en: "Worksheet 7: N ≈ 2.56 × 10²⁴; W ≈ 8.2 × 10¹³ J ≈ burning 3 000 tonnes of coal; the answer k < 1 dies out." },
         toChuc: {
-          chuyenGiao: "GV chiếu slide 15, giao cặp làm Phiếu số 7 câu 1 (8 phút); slide 16: yêu cầu dự đoán điều xảy ra khi thả một quả bóng rồi mới chiếu video; slide 17: giao Phiếu số 7 câu 2 theo cặp (6 phút).",
-          thucHien: "Học sinh kiểm tra bảo toàn A, Z trong phương trình phân hạch; ghi dự đoán; xem video, đếm bẫy sập; tính số mol, số hạt nhân, năng lượng.",
-          baoCao: "Học sinh nêu “k is bigger than one”; một học sinh lên bảng tính 8,2·10¹³ J; lớp so với đáp số SGK.",
-          ketLuan: "GV chốt: phân hạch toả ≈ 200 MeV; dây chuyền tự duy trì khi k ≥ 1, lò phản ứng giữ k = 1 bằng thanh điều khiển. Video có thể bỏ nếu thiếu giờ."
+          chuyenGiao: { vi: "GV chiếu slide 16, giao cặp làm Phiếu số 7 câu 1 (8 phút); slide 17: yêu cầu dự đoán điều xảy ra khi thả một quả bóng rồi mới chiếu video; slide 18: giao Phiếu số 7 câu 2 theo cặp (6 phút).",
+            en: "T shows slide 16 and asks Ss to do Worksheet 7, question 1, in pairs (8 minutes); slide 17: Ss predict what happens when one ball is dropped before T plays the video; slide 18: Ss do Worksheet 7, question 2, in pairs (6 minutes).",
+            noi: [["Work in pairs on question 1. Check that A and Z are conserved.", "Làm việc theo cặp câu 1. Kiểm tra A và Z có bảo toàn không."], ["What will happen when I drop one ball? Make a prediction.", "Điều gì xảy ra khi thầy/cô thả một quả bóng? Hãy dự đoán."]] },
+          thucHien: { vi: "Học sinh kiểm tra bảo toàn A, Z trong phương trình phân hạch; ghi dự đoán; xem video, đếm bẫy sập; tính số mol, số hạt nhân, năng lượng.",
+            en: "Ss check the conservation of A and Z in the fission equation, write their predictions, watch the video and count the mousetraps that snap; they calculate the number of moles, the number of nuclei and the energy.",
+            noi: [["How many neutrons are released in each fission?", "Mỗi phân hạch giải phóng mấy neutron?"]] },
+          baoCao: { vi: "Học sinh nêu “k is bigger than one”; một học sinh lên bảng tính 8,2·10¹³ J; lớp so với đáp số SGK.",
+            en: "Ss say “k is bigger than one”; one S calculates 8.2 × 10¹³ J on the board; the class compares it with the textbook answer.",
+            noi: [["Is k bigger than one, equal to one or smaller than one?", "k lớn hơn một, bằng một hay nhỏ hơn một?"]] },
+          ketLuan: { vi: "GV chốt: phân hạch toả ≈ 200 MeV; dây chuyền tự duy trì khi k ≥ 1, lò phản ứng giữ k = 1 bằng thanh điều khiển. Video có thể bỏ nếu thiếu giờ.",
+            en: "T concludes: each fission releases about 200 MeV; a chain reaction is self-sustaining when k ≥ 1, and a reactor keeps k = 1 with control rods. The video can be skipped if time is short.",
+            noi: [["A chain reaction keeps going when k is greater than or equal to one.", "Phản ứng dây chuyền tự duy trì khi k lớn hơn hoặc bằng một."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức IV: Phản ứng tổng hợp hạt nhân (nhiệt hạch)", en: "Nuclear fusion" }, slide: [18, 18], tiet: 3,
+      { ten: { vi: "Hình thành kiến thức IV: Phản ứng tổng hợp hạt nhân (nhiệt hạch)", en: "Nuclear fusion" }, slide: [19, 19], tiet: 3,
         mucTieu: { vi: "Nêu khái niệm tổng hợp hạt nhân, điều kiện xảy ra; so sánh định tính với phân hạch về nhiên liệu và điều kiện.", en: "State what fusion is and its conditions; compare it with fission (fuel and conditions)." },
         noiDung: { vi: "Phản ứng D + T toả 17,6 MeV; nhiệt độ 10⁷ – 10⁸ K, mật độ, thời gian (điều kiện Lawson); bảng so sánh (Câu hỏi SGK tr.103).", en: "D + T releases 17.6 MeV; 10⁷ – 10⁸ K, density and time (Lawson criterion); the comparison table (p.103)." },
         sanPham: { vi: "Phiếu học tập số 8 hoàn thành; câu trả lời vì sao cần nhiệt độ rất cao.", en: "Completed worksheet 8; an explanation of why fusion needs a very high temperature." },
         toChuc: {
-          chuyenGiao: "GV chiếu hình D + T (slide 18), hỏi “Why does fusion need a very high temperature?”; giao Phiếu số 8 cá nhân (7 phút).",
-          thucHien: "Học sinh đọc SGK mục IV (câu hỏi tr.103), điền bảng so sánh nhiên liệu – điều kiện.",
-          baoCao: "Hai học sinh đọc bảng so sánh bằng tiếng Anh; lớp nhận xét.",
-          ketLuan: "GV chốt: tổng hợp cần nhiệt độ rất cao để thắng lực đẩy giữa các hạt nhân; Mặt Trời phát sáng nhờ nhiệt hạch."
+          chuyenGiao: { vi: "GV chiếu hình D + T (slide 19), hỏi “Why does fusion need a very high temperature?”; giao Phiếu số 8 cá nhân (7 phút).",
+            en: "T shows the D + T picture (slide 19) and asks “Why does fusion need a very high temperature?”; T gives Worksheet 8 to individual Ss (7 minutes).",
+            noi: [["Why does fusion need a very high temperature?", "Vì sao phản ứng tổng hợp hạt nhân cần nhiệt độ rất cao?"], ["Complete Worksheet 8 on your own. You have seven minutes.", "Tự làm Phiếu số 8. Các em có bảy phút."]] },
+          thucHien: { vi: "Học sinh đọc SGK mục IV (câu hỏi tr.103), điền bảng so sánh nhiên liệu – điều kiện.",
+            en: "Ss read section IV of the textbook (questions on page 103) and fill in the table comparing the fuel and the conditions." },
+          baoCao: { vi: "Hai học sinh đọc bảng so sánh bằng tiếng Anh; lớp nhận xét.",
+            en: "Two Ss read their comparison tables in English; the class comments.",
+            noi: [["Fission splits a heavy nucleus. Fusion joins two light nuclei.", "Phân hạch tách một hạt nhân nặng. Tổng hợp kết hợp hai hạt nhân nhẹ."]] },
+          ketLuan: { vi: "GV chốt: tổng hợp cần nhiệt độ rất cao để thắng lực đẩy giữa các hạt nhân; Mặt Trời phát sáng nhờ nhiệt hạch.",
+            en: "T concludes: fusion needs a very high temperature so that the nuclei can overcome their electric repulsion; the Sun shines because of fusion.",
+            noi: [["The Sun shines because of nuclear fusion.", "Mặt Trời phát sáng nhờ phản ứng nhiệt hạch."]] }
         } },
-      { ten: { vi: "Năng lực số và AI (2): kiểm thử tham số k và khối lượng nhiên liệu trong mô hình phân hạch", en: "Digital skills and AI (2): testing k and fuel mass in a fission model" }, slide: [19, 19], tiet: 3,
+      { ten: { vi: "Năng lực số và AI (2): kiểm thử tham số k và khối lượng nhiên liệu trong mô hình phân hạch", en: "Digital skills and AI (2): testing k and fuel mass in a fission model" }, slide: [20, 20], tiet: 3,
         mucTieu: { vi: "Dùng bảng tính làm giải pháp công nghệ giải bài toán năng lượng phản ứng (5.2.NC1b); kiểm thử, điều chỉnh tham số trong mô hình để thấy năng lượng thay đổi theo khối lượng nhiên liệu (NLd); vận dụng tư duy AI về mô hình dự báo.", en: "Use a spreadsheet to solve reaction-energy problems (5.2.NC1b); test and change model inputs to see how energy depends on fuel mass (NLd); use AI thinking about prediction models." },
         noiDung: { vi: "Mô hình N_g = N₀·kᵍ; kiểm thử k = 0,9; 1; 2; năng lượng tối đa tỉ lệ khối lượng nhiên liệu; vai trò thanh điều khiển; AI điều khiển plasma.", en: "The model N_g = N₀·kᵍ; testing k = 0.9, 1, 2; maximum energy proportional to fuel mass; control rods; AI controlling plasma." },
         sanPham: { vi: "Bảng tính và đồ thị ba trường hợp k; câu trả lời 2¹⁰ = 1 024; nhận xét về an toàn.", en: "A spreadsheet and graphs for three values of k; the answer 2¹⁰ = 1 024; comments on safety." },
         toChuc: {
-          chuyenGiao: "GV hướng dẫn tạo cột thế hệ, ô E1 chứa k (slide 19); giao nhóm thử 3 giá trị k và 2 khối lượng nhiên liệu (7 phút). Không có máy: lập bảng 6 thế hệ trên giấy.",
-          thucHien: "Nhóm thay giá trị ô E1, quan sát đồ thị, ghi nhận xét “dies out / steady / grows very fast”.",
-          baoCao: "Đại diện nhóm mô tả kết quả bằng câu tiếng Anh ngắn; trả lời câu hỏi về thanh điều khiển.",
-          ketLuan: "GV chốt: mô hình = quy tắc + tham số, cần kiểm thử nhiều giá trị; mô hình đơn giản, chưa xét hao hụt neutron; an toàn là trên hết."
+          chuyenGiao: { vi: "GV hướng dẫn tạo cột thế hệ, ô E1 chứa k (slide 20); giao nhóm thử 3 giá trị k và 2 khối lượng nhiên liệu (7 phút). Không có máy: lập bảng 6 thế hệ trên giấy.",
+            en: "T shows how to make a column of generations with k in cell E1 (slide 20); the groups test 3 values of k and 2 fuel masses (7 minutes). Without devices: Ss make a table of 6 generations on paper.",
+            noi: [["Put k in cell E1. Try k equals 0.9, 1 and 2.", "Đặt k ở ô E1. Thử k bằng 0,9; 1 và 2."]] },
+          thucHien: { vi: "Nhóm thay giá trị ô E1, quan sát đồ thị, ghi nhận xét “dies out / steady / grows very fast”.",
+            en: "The groups change the value in cell E1, watch the graph and write a comment: “dies out / steady / grows very fast”.",
+            noi: [["What happens to the number of neutrons when k is less than one?", "Số neutron thay đổi thế nào khi k nhỏ hơn một?"]] },
+          baoCao: { vi: "Đại diện nhóm mô tả kết quả bằng câu tiếng Anh ngắn; trả lời câu hỏi về thanh điều khiển.",
+            en: "A representative of each group describes the results in short English sentences and answers the question about control rods.",
+            noi: [["When k is less than one, the chain reaction dies out.", "Khi k nhỏ hơn một, phản ứng dây chuyền tắt dần."]] },
+          ketLuan: { vi: "GV chốt: mô hình = quy tắc + tham số, cần kiểm thử nhiều giá trị; mô hình đơn giản, chưa xét hao hụt neutron; an toàn là trên hết.",
+            en: "T concludes: a model is a rule plus parameters, and we must test many values; this simple model ignores lost neutrons; safety comes first.",
+            noi: [["A model is only as good as its rules and parameters. Always test it.", "Mô hình chỉ tốt khi quy tắc và tham số đúng. Luôn kiểm thử nó."]] }
         } },
-      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [20, 21], tiet: 3,
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [21, 22], tiet: 3,
         mucTieu: { vi: "Vận dụng kiến thức giải câu hỏi trắc nghiệm về lực hạt nhân, phương trình phản ứng, năng lượng phân hạch; củng cố từ vựng.", en: "Use the lesson to answer multiple-choice questions; practise the vocabulary." },
-        noiDung: { vi: "3 câu trắc nghiệm (slide 20); trò chơi hộp quà 8 hộp (slide 21).", en: "3 multiple-choice questions; the 8-box mystery game." },
+        noiDung: { vi: "3 câu trắc nghiệm (slide 21); trò chơi hộp quà 8 hộp (slide 22).", en: "3 multiple-choice questions; the 8-box mystery game." },
         sanPham: { vi: "Đáp án: C; hạt α; 8,2·10¹⁰ J; điểm các đội.", en: "Answers: C; an alpha particle; 8.2 × 10¹⁰ J; team scores." },
         toChuc: {
-          chuyenGiao: "GV giao 3 câu trắc nghiệm làm cá nhân trong 4 phút; tổ chức trò hộp quà theo 4 đội (4 phút).",
-          thucHien: "Học sinh làm cá nhân rồi đối chiếu với bạn; các đội chọn hộp, bàn 10 giây và trả lời.",
-          baoCao: "Học sinh giải thích đáp án bằng tiếng Anh; đội trả lời tiếng Anh được 2 điểm.",
-          ketLuan: "GV sửa lỗi thường gặp: quên neutron khi cân bằng phương trình, dùng khối lượng nguyên tử, nhầm E_lk với E_lkr."
+          chuyenGiao: { vi: "GV giao 3 câu trắc nghiệm làm cá nhân trong 4 phút; tổ chức trò hộp quà theo 4 đội (4 phút).",
+            en: "T gives 3 multiple-choice questions to individual Ss (4 minutes), then runs the mystery-box game with 4 teams (4 minutes).",
+            noi: [["Answer the three questions on your own. You have four minutes.", "Tự làm ba câu hỏi. Các em có bốn phút."]] },
+          thucHien: { vi: "Học sinh làm cá nhân rồi đối chiếu với bạn; các đội chọn hộp, bàn 10 giây và trả lời.",
+            en: "Ss work individually, then check with a partner; the teams choose a box, discuss for 10 seconds and answer.",
+            noi: [["Check your answers with your partner.", "Đối chiếu đáp án với bạn bên cạnh."]] },
+          baoCao: { vi: "Học sinh giải thích đáp án bằng tiếng Anh; đội trả lời tiếng Anh được 2 điểm.",
+            en: "Ss explain their answers in English; a team answering in English scores 2 points.",
+            noi: [["Can you explain your answer in English?", "Em giải thích đáp án bằng tiếng Anh được không?"]] },
+          ketLuan: { vi: "GV sửa lỗi thường gặp: quên neutron khi cân bằng phương trình, dùng khối lượng nguyên tử, nhầm E_lk với E_lkr.",
+            en: "T corrects common mistakes: forgetting neutrons when balancing an equation, using the mass of the atom, and mixing up binding energy with binding energy per nucleon.",
+            noi: [["Don't forget the neutrons when you balance the equation.", "Đừng quên các neutron khi cân bằng phương trình."]] }
         } },
-      { ten: { vi: "Vận dụng: năng lượng hạt nhân quanh ta", en: "Real life: nuclear energy around us" }, slide: [22, 22], tiet: 3,
+      { ten: { vi: "Vận dụng: năng lượng hạt nhân quanh ta", en: "Real life: nuclear energy around us" }, slide: [23, 23], tiet: 3,
         mucTieu: { vi: "Liên hệ phân hạch, nhiệt hạch với nhà máy điện hạt nhân, Mặt Trời, lò phản ứng Đà Lạt; thảo luận ưu điểm, thách thức của điện hạt nhân.", en: "Link fission and fusion to power plants, the Sun and the Da Lat reactor; discuss nuclear power." },
         noiDung: { vi: "Bảng ứng dụng; câu hỏi thảo luận ưu điểm – thách thức.", en: "The applications table; the discussion question." },
         sanPham: { vi: "Mỗi nhóm nêu một ưu điểm và một thách thức của điện hạt nhân.", en: "Each group gives one advantage and one challenge." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng ứng dụng, giao nhóm thảo luận 2 phút.",
-          thucHien: "Nhóm thảo luận, chọn một ý để chia sẻ bằng tiếng Anh.",
-          baoCao: "Mỗi nhóm chia sẻ một câu; lớp bổ sung.",
-          ketLuan: "GV chốt: năng lượng hạt nhân rất lớn, cần an toàn và xử lí chất thải phóng xạ; nối tiếp Bài 24."
+          chuyenGiao: { vi: "GV chiếu bảng ứng dụng, giao nhóm thảo luận 2 phút.",
+            en: "T shows the table of applications and asks the groups to discuss for 2 minutes.",
+            noi: [["Discuss with your group for two minutes, then share one idea.", "Thảo luận nhóm hai phút rồi chia sẻ một ý."]] },
+          thucHien: { vi: "Nhóm thảo luận, chọn một ý để chia sẻ bằng tiếng Anh.",
+            en: "The groups discuss and choose one idea to share in English." },
+          baoCao: { vi: "Mỗi nhóm chia sẻ một câu; lớp bổ sung.",
+            en: "Each group shares one sentence; the class adds more ideas.",
+            noi: [["One advantage of nuclear power is … One challenge is …", "Một ưu điểm của điện hạt nhân là … Một thách thức là …"]] },
+          ketLuan: { vi: "GV chốt: năng lượng hạt nhân rất lớn, cần an toàn và xử lí chất thải phóng xạ; nối tiếp Bài 24.",
+            en: "T concludes: nuclear energy is huge, so safety and the treatment of radioactive waste are essential; this links to Lesson 24.",
+            noi: [["Nuclear energy is powerful, so safety is very important.", "Năng lượng hạt nhân rất mạnh, nên an toàn là vô cùng quan trọng."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [23, 26], tiet: 3,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [24, 27], tiet: 3,
         mucTieu: { vi: "Hệ thống kiến thức, từ vựng; giao báo cáo nhóm trực tuyến (2.4.NC1a) và bài tập.", en: "Sum up the knowledge and vocabulary; set the online group report (2.4.NC1a) and exercises." },
         noiDung: { vi: "Trò đúng/sai 8 câu; ghép thẻ Anh – Việt (phần thêm); Ghi nhớ; nhiệm vụ về nhà.", en: "An 8-statement true/false game; matching cards (extra); Remember box; homework." },
         sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ: báo cáo nhóm “Năng lượng liên kết riêng và độ bền của hạt nhân”, bài tập SBT Bài 22.", en: "Game results; homework written down: the group report and workbook exercises." },
         toChuc: {
-          chuyenGiao: "GV tổ chức trò đúng/sai (slide 23, 3 phút) và ghép thẻ nếu còn giờ (slide 24); chiếu tổng kết (slide 25).",
-          thucHien: "Học sinh giơ thẻ Đúng/Sai, sửa câu sai bằng tiếng Anh; đọc to thuật ngữ.",
-          baoCao: "Đội đúng nhiều nhất được khen; học sinh đọc lại phần Ghi nhớ.",
-          ketLuan: "GV tổng kết, giao báo cáo nhóm trong tài liệu chung (tiêu chí 4–3–2–1 điểm), bài tập SBT, chuẩn bị Bài 23; chào lớp (slide 26). Ghép thẻ có thể giao về nhà."
+          chuyenGiao: { vi: "GV tổ chức trò đúng/sai (slide 24, 3 phút) và ghép thẻ từ vựng nếu còn giờ (slide 25 – kiểm tra nhanh các từ khoá của bảng từ vựng); chiếu tổng kết (slide 26).",
+            en: "T runs the true-or-false game (slide 24, 3 minutes) and the word-matching cards if there is time (slide 25 – a quick check of the key words on the vocabulary list); T shows the summary (slide 26).",
+            noi: [["Listen to the statement. Is it true or false? Show me your card.", "Nghe câu phát biểu. Đúng hay sai? Giơ thẻ lên."], ["Now match the key words with their meanings.", "Bây giờ ghép các từ khoá với nghĩa của chúng."]] },
+          thucHien: { vi: "Học sinh giơ thẻ Đúng/Sai, sửa câu sai bằng tiếng Anh; ghép thẻ, đọc to thuật ngữ.",
+            en: "Ss show TRUE/FALSE cards and correct the false statements in English; they match the cards and read the terms aloud.",
+            noi: [["Why is it false? Can you correct it?", "Vì sao sai? Em sửa lại được không?"]] },
+          baoCao: { vi: "Đội đúng nhiều nhất được khen; học sinh đọc lại phần Ghi nhớ.",
+            en: "The team with the most correct answers is praised; Ss read the Remember box again.",
+            noi: [["Well done, team three! Let's read the key points together.", "Đội ba giỏi lắm! Cùng đọc lại các ý chính."]] },
+          ketLuan: { vi: "GV tổng kết, giao báo cáo nhóm trong tài liệu chung (tiêu chí 4–3–2–1 điểm), bài tập SBT, chuẩn bị Bài 23; chào lớp (slide 27). Nếu không kịp ghép thẻ, kiểm tra từ khoá bằng phiếu ra lớp hoặc giao ghép thẻ về nhà.",
+            en: "T sums up and sets the group report in a shared document (criteria 4–3–2–1 points), the workbook exercises and the preparation of Lesson 23; T says goodbye (slide 27). If there is no time for the matching cards, T checks the key words with the exit ticket or sets the matching for homework.",
+            noi: [["To sum up, a larger binding energy per nucleon means a more stable nucleus.", "Tóm lại, năng lượng liên kết riêng càng lớn thì hạt nhân càng bền vững."], ["For homework, write your group report in a shared document. See you next time.", "Về nhà viết báo cáo nhóm trong tài liệu chung. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -187,7 +365,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 22, please.", "Các em mở sách đến Bài 22."], ["Work in groups of four.", "Làm việc theo nhóm 4 bạn."]],
       tu: [["nuclear reaction", "/ˈnjuːkliə riˈækʃn/", "phản ứng hạt nhân"], ["binding energy", "/ˈbaɪndɪŋ ˈenədʒi/", "năng lượng liên kết"]],
-      meo: "Bài 3 tiết (Phụ lục III: tuần 29, 30; dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Phản ứng hạt nhân (thí nghiệm, phân loại, định luật bảo toàn), II.1 Lực hạt nhân – năng lượng liên kết riêng, mô phỏng dựng hạt nhân – phần thêm (slide 4–9). Tiết 2: II.2 Độ hụt khối, II.3 E = mc², ví dụ, năng lượng phản ứng, hoạt động bảng tính (slide 10–14). Tiết 3: III. Phân hạch, IV. Tổng hợp hạt nhân, hoạt động mô phỏng/AI, luyện tập, vận dụng, củng cố, tổng kết; video phản ứng dây chuyền – phần thêm ở slide 16 (slide 15–26). Hai bộ PowerPoint (KGV, PPTVL 12) của bài này là cùng một tệp → dùng phiếu học tập, trò chơi của tệp đó."
+      meo: "Bài 3 tiết (Phụ lục III: tuần 29, 30; dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Phản ứng hạt nhân (thí nghiệm, phân loại, định luật bảo toàn), II.1 Lực hạt nhân – năng lượng liên kết riêng, mô phỏng dựng hạt nhân – phần thêm (slide 1–10; slide 4 là bảng từ vựng theo tài liệu tập huấn). Tiết 2: II.2 Độ hụt khối, II.3 E = mc², ví dụ, năng lượng phản ứng, hoạt động bảng tính (slide 11–15). Tiết 3: III. Phân hạch, IV. Tổng hợp hạt nhân, hoạt động mô phỏng/AI, luyện tập, vận dụng, củng cố, tổng kết; video phản ứng dây chuyền – phần thêm ở slide 17 (slide 16–27). Hai bộ PowerPoint (KGV, PPTVL 12) của bài này là cùng một tệp → dùng phiếu học tập, trò chơi của tệp đó."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -219,7 +397,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số & AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số & AI trong bài", en: "Digital skills & AI in this lesson" },
       tieu: { vi: "Năng lực số và trí tuệ nhân tạo (AI)", en: "Digital competence and artificial intelligence (AI)" },
       khoi: [
@@ -242,12 +420,54 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why is a spreadsheet useful for many nuclei?", "Vì sao bảng tính có ích khi làm với nhiều hạt nhân?", "One formula calculates every row quickly and correctly (một công thức tính nhanh mọi dòng)."]],
       tu: [["data set", "/ˈdeɪtə set/", "tập dữ liệu"], ["parameter", "/pəˈræmɪtə(r)/", "tham số"], ["shared report", "/ʃeəd rɪˈpɔːt/", "báo cáo chung"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 14 (bảng tính Δm, E_lkr – 1.3.NC1a, NLc), slide 19 (mô hình phân hạch – 5.2.NC1b, NLd), nhiệm vụ về nhà (báo cáo nhóm – 2.4.NC1a, slide 25)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 15 (bảng tính Δm, E_lkr – 1.3.NC1a, NLc), slide 20 (mô hình phân hạch – 5.2.NC1b, NLd), nhiệm vụ về nhà (báo cáo nhóm – 2.4.NC1a, slide 26)."
+    },
+
+    /* ===== Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT, Lesson 12.22) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["nuclear reaction", "phản ứng hạt nhân", "A nuclear reaction is a process in which a nucleus interacts with another nucleus or particle to form new nuclei."],
+            ["mass defect", "độ hụt khối", "The mass defect is the difference between the total mass of the individual nucleons and the actual mass of the nucleus."],
+            ["binding energy", "năng lượng liên kết", "The binding energy is the energy required to completely separate a nucleus into its constituent nucleons."],
+            ["binding energy per nucleon", "năng lượng liên kết riêng", "We can sketch how the binding energy per nucleon varies with nucleon number to compare the stability of nuclei."],
+            ["nuclear fission", "phản ứng phân hạch", "Nuclear fission is the splitting of a heavy nucleus into two lighter, more stable nuclei."],
+            ["nuclear fusion", "phản ứng tổng hợp hạt nhân / nhiệt hạch", "Nuclear fusion is the joining of two light nuclei to form a heavier nucleus."],
+            ["unified atomic mass unit", "đơn vị khối lượng nguyên tử thống nhất", "The masses of nuclei and subatomic particles are often measured in the unified atomic mass unit, denoted as u."],
+            ["spontaneous", "tự phát", "Radioactive decay is a spontaneous and random nuclear process."],
+            ["chain reaction", "phản ứng dây chuyền", "A fission chain reaction can occur if the neutrons produced trigger further fissions."],
+            ["stable / stability", "bền vững / độ bền vững", "Nuclei with a higher binding energy per nucleon are generally more stable."],
+            ["equivalence", "sự tương đương", "Einstein proposed the equivalence between energy and mass, as represented by the equation E = mc²."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Độ hụt khối bằng tổng khối lượng các nucleon trừ khối lượng hạt nhân.”", en: "Useful language: “The mass defect equals the total mass of the nucleons minus the mass of the nucleus.”" },
+          { vi: "Mẫu câu: “Năng lượng liên kết của hạt nhân helium-4 là khoảng 28,3 mega-electron-vôn.”", en: "Useful language: “The binding energy of the helium-4 nucleus is about 28.3 mega-electronvolts.”" },
+          { vi: "Mẫu câu: “Hạt nhân X bền vững hơn hạt nhân Y vì năng lượng liên kết riêng của nó lớn hơn.”", en: "Useful language: “Nucleus X is more stable than nucleus Y because its binding energy per nucleon is greater.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: spontaneous, equivalence, binding energy per nucleon.", "Nghe và nhắc lại: spontaneous, equivalence, binding energy per nucleon."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt bài học."]
+      ],
+      hoiGV: [
+        ["Which word means “độ hụt khối”?", "Từ nào có nghĩa là “độ hụt khối”?", "Mass defect."],
+        ["Fission or fusion: which one joins two light nuclei?", "Phân hạch hay tổng hợp: phản ứng nào kết hợp hai hạt nhân nhẹ?", "Fusion (tổng hợp hạt nhân)."]
+      ],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["spontaneous", "/spɒnˈteɪniəs/", "tự phát"], ["equivalence", "/ɪˈkwɪvələns/", "sự tương đương"], ["binding energy per nucleon", "/ˈbaɪndɪŋ ˈenədʒi pə ˈnjuːkliɒn/", "năng lượng liên kết riêng"], ["unified atomic mass unit", "/ˈjuːnɪfaɪd əˈtɒmɪk mæs ˈjuːnɪt/", "đơn vị khối lượng nguyên tử thống nhất"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (spontaneous, equivalence, nucleon); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt 3 tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò ghép thẻ (slide 25, các cặp nuclear reaction, mass defect, binding energy per nucleon, nuclear fission, chain reaction là từ khoá); nếu tiết 3 hết giờ (slide 25 là phần thêm) thì dùng câu hỏi từ khoá trong phiếu ra lớp (mục IV. Đánh giá của KHBD). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.22 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý: tài liệu viết đơn vị khối lượng nguyên tử là “u” (unified atomic mass unit), SGK KNTT và các slide của bài dùng “amu” – hai cách viết cùng một đơn vị, 1 u = 1 amu ≈ 1,66·10⁻²⁷ kg."
     },
 
     /* ===== 4. Khởi động ===== */
     {
-      phut: 5,
+      phut: 3,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Khởi động: Hạt nhân có biến đổi được không?", en: "Warm-up: Can a nucleus change?" },
       khoi: [
@@ -274,7 +494,7 @@ window.BAI_GIANG = {
       hoiGV: [["What do you think: can we change nitrogen into oxygen?", "Em nghĩ sao: có thể biến nitrogen thành oxygen không?", "Yes, with a nuclear reaction (có, bằng phản ứng hạt nhân) – check on the next slide."], ["What is the keyword?", "Từ khoá là gì?", "ENERGY (năng lượng)."]],
       lenh: [["Team four, choose a row.", "Đội bốn chọn hàng."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]],
       tu: [["stamp", "/stæmp/", "con tem"], ["equation", "/ɪˈkweɪʒn/", "phương trình"], ["energy", "/ˈenədʒi/", "năng lượng"]],
-      meo: "Theo PowerPoint (KGV = PPTVL 12), slide “Khởi động: chiếc tem thư in hình Rutherford và phương trình phản ứng hạt nhân”; PowerPoint ghi năm 1909 – phản ứng α + ¹⁴N được Rutherford phát hiện năm 1919 nên không đọc năm 1909. Câu hỏi mở đầu SGK tr.96 (con tem in hình Rutherford). Ô chữ ôn Bài 21 thay cho 5 câu kiểm tra bài cũ của PowerPoint (5 câu đó đã dùng ở bài giảng Bài 21)."
+      meo: "Theo PowerPoint (KGV = PPTVL 12), slide “Khởi động: chiếc tem thư in hình Rutherford và phương trình phản ứng hạt nhân”; PowerPoint ghi năm 1909 – phản ứng α + ¹⁴N được Rutherford phát hiện năm 1919 nên không đọc năm 1909. Câu hỏi mở đầu SGK tr.96 (con tem in hình Rutherford). Ô chữ ôn Bài 21 thay cho 5 câu kiểm tra bài cũ của PowerPoint (5 câu đó đã dùng ở bài giảng Bài 21). Rà soát theo tài liệu tập huấn (13/12/2026): giảm khởi động 5 → 3 phút và slide 3 (năng lực số – AI) 2 → 1 phút để dành 4 phút cho slide từ vựng (slide 4) – mở khoảng 3–4 hàng ô chữ rồi cho các đội đoán từ khoá ENERGY; tiết 1 còn 41 phút."
     },
 
     /* ===== 5. I.1 Thí nghiệm ===== */
@@ -388,7 +608,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs. Balance the equations.", "Làm theo cặp. Cân bằng các phương trình."]],
       tu: [["conservation", "/ˌkɒnsəˈveɪʃn/", "sự bảo toàn"], ["balance", "/ˈbæləns/", "cân bằng"], ["antineutrino", "/ˌæntinjuːˈtriːnəʊ/", "phản neutrino"]],
-      meo: "Theo PowerPoint, Phiếu học tập số 3 (định luật bảo toàn số nucleon, điện tích) và số 4 = SGK tr.97, Hoạt động 2 (U-235 + n → X → Mo-99 + 3n + Y; đáp án X = U-236, Y = Sn-134 – rà soát 13/12/2026 đã dựng lại theo SGK, thay ví dụ U-238 vì U-238 đã có ở slide 6). Ví dụ 1 theo trang bài học; ví dụ 3 (và U-238 ở slide 6) đáp ứng yêu cầu “viết phương trình phân rã hạt nhân đơn giản” (Phụ lục I); phóng xạ chi tiết học ở Bài 23. Thực hành viết phương trình phân rã bằng mô phỏng: slide 8."
+      meo: "Theo PowerPoint, Phiếu học tập số 3 (định luật bảo toàn số nucleon, điện tích) và số 4 = SGK tr.97, Hoạt động 2 (U-235 + n → X → Mo-99 + 3n + Y; đáp án X = U-236, Y = Sn-134 – rà soát 13/12/2026 đã dựng lại theo SGK, thay ví dụ U-238 vì U-238 đã có ở slide 7). Ví dụ 1 theo trang bài học; ví dụ 3 (và U-238 ở slide 7) đáp ứng yêu cầu “viết phương trình phân rã hạt nhân đơn giản” (Phụ lục I); phóng xạ chi tiết học ở Bài 23. Thực hành viết phương trình phân rã bằng mô phỏng: slide 9."
     },
 
     /* ===== Thí nghiệm mô phỏng: dựng hạt nhân, phân rã (thêm 13/12/2026) ===== */
@@ -424,7 +644,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Write your prediction first. Then I will press the button.", "Viết dự đoán trước. Sau đó thầy/cô bấm nút."], ["Count the protons and neutrons again.", "Đếm lại số proton và neutron."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["unstable", "/ʌnˈsteɪbl/", "không bền"], ["beta-minus decay", "/ˈbiːtə ˈmaɪnəs dɪˈkeɪ/", "phân rã beta trừ"]],
-      meo: "Slide thêm (rà soát 13/12/2026) để HS tự kiểm chứng định luật bảo toàn số nucleon và điện tích, luyện viết phương trình phân rã đơn giản (Phụ lục I) và thấy hạt nhân bền/không bền (dẫn vào II.1). Cần mạng: bấm “▶ Mở ngay trên slide”. Tiết 1 đã đủ 40 phút: nếu thiếu giờ, dùng slide này đầu tiết 2 hoặc giao HS làm ở nhà trên điện thoại. Không có mạng: HS viết phương trình trên giấy theo slide 7."
+      meo: "Slide thêm (rà soát 13/12/2026) để HS tự kiểm chứng định luật bảo toàn số nucleon và điện tích, luyện viết phương trình phân rã đơn giản (Phụ lục I) và thấy hạt nhân bền/không bền (dẫn vào II.1). Cần mạng: bấm “▶ Mở ngay trên slide”. Tiết 1 đã đủ 41 phút: nếu thiếu giờ, dùng slide này đầu tiết 2 hoặc giao HS làm ở nhà trên điện thoại. Không có mạng: HS viết phương trình trên giấy theo slide 8."
     },
 
     /* ===== 8. II.1 Lực hạt nhân, Elk, Elkr ===== */
@@ -666,7 +886,7 @@ window.BAI_GIANG = {
         { ds: [
           { vi: "**1.3.NC1a:** nhập 4 cột đầu; ô E2: `=B2*1.00728+(C2-B2)*1.00866-D2`; ô F2: `=E2*931.5/C2`; kéo xuống. Lưu tệp, đặt tên rõ ràng.", en: "**1.3.NC1a:** type the first 4 columns; cell E2: `=B2*1.00728+(C2-B2)*1.00866-D2`; cell F2: `=E2*931.5/C2`; fill down. Save the file with a clear name." },
           { vi: "**AI – NLc:** nhờ chatbot AI tính cùng bảng (hoặc thêm 10 hạt nhân). So sánh với bảng tính: AI có dùng nhầm khối lượng nguyên tử không? Có làm tròn quá sớm không?", en: "**AI – NLc:** ask an AI chatbot to work out the same table (or 10 more nuclei). Compare with the spreadsheet: did the AI use atomic masses by mistake? Did it round too early?" },
-          { vi: "Chèn biểu đồ điểm E_lkr theo A → so với đồ thị slide 9: hạt nhân nào bền nhất?", en: "Insert a scatter chart of E_lkr against A → compare with the graph on slide 9: which nucleus is the most stable?" }
+          { vi: "Chèn biểu đồ điểm E_lkr theo A → so với đồ thị slide 10: hạt nhân nào bền nhất?", en: "Insert a scatter chart of E_lkr against A → compare with the graph on slide 10: which nucleus is the most stable?" }
         ] }
       ],
       giang: [
@@ -759,7 +979,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."], ["Watch carefully. I will play it again.", "Quan sát kĩ. Thầy/cô sẽ chiếu lại."]],
       tu: [["mousetrap", "/ˈmaʊstræp/", "bẫy chuột"], ["ping-pong ball", "/ˈpɪŋ pɒŋ bɔːl/", "quả bóng bàn"], ["model", "/ˈmɒdl/", "mô hình"]],
-      meo: "Slide thêm (rà soát 13/12/2026) minh hoạ phản ứng dây chuyền (SGK tr.101) bằng video thí nghiệm mô hình của Harvard; video ngắn, cần mạng (bấm “▶ Mở ngay trên slide”). PhET không có mô phỏng phân hạch chạy trên trình duyệt (bản “Nuclear Fission” là Java) nên dùng video và mô hình bảng tính ở slide 19. Tiết 3 đã khoảng 44 phút: nếu thiếu giờ, chỉ chiếu đoạn bẫy sập và giao trò chơi ghép thẻ về nhà. Không có mạng: dùng hình phản ứng dây chuyền ở slide 15."
+      meo: "Slide thêm (rà soát 13/12/2026) minh hoạ phản ứng dây chuyền (SGK tr.101) bằng video thí nghiệm mô hình của Harvard; video ngắn, cần mạng (bấm “▶ Mở ngay trên slide”). PhET không có mô phỏng phân hạch chạy trên trình duyệt (bản “Nuclear Fission” là Java) nên dùng video và mô hình bảng tính ở slide 20. Tiết 3 đã khoảng 44 phút: nếu thiếu giờ, chỉ chiếu đoạn bẫy sập và giao trò chơi ghép thẻ về nhà. Không có mạng: dùng hình phản ứng dây chuyền ở slide 16."
     },
 
     /* ===== 15. PHT7: năng lượng 1 kg U ===== */
@@ -823,7 +1043,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Complete worksheet eight on your own.", "Hoàn thành phiếu học tập số 8 cá nhân."]],
       tu: [["thermonuclear", "/ˌθɜːməʊˈnjuːkliə(r)/", "nhiệt hạch"], ["plentiful", "/ˈplentɪfl/", "dồi dào"], ["Lawson criterion", "/ˈlɔːsn kraɪˈtɪəriən/", "điều kiện Lawson"]],
-      meo: "Theo PowerPoint, mục IV và Phiếu học tập số 8 (định nghĩa, điều kiện 10⁷ – 10⁸ K, điều kiện Lawson n·Δt > 10¹⁴ s/cm³, bảng so sánh nhiên liệu – điều kiện) = SGK tr.103, Câu hỏi 1, 2. Phản ứng D + T 17,6 MeV đã tính ở slide 13. Hình D + T vẽ mới (rà soát 13/12/2026)."
+      meo: "Theo PowerPoint, mục IV và Phiếu học tập số 8 (định nghĩa, điều kiện 10⁷ – 10⁸ K, điều kiện Lawson n·Δt > 10¹⁴ s/cm³, bảng so sánh nhiên liệu – điều kiện) = SGK tr.103, Câu hỏi 1, 2. Phản ứng D + T 17,6 MeV đã tính ở slide 14. Hình D + T vẽ mới (rà soát 13/12/2026)."
     },
 
     /* ===== 17. AI NLd: mô hình phân hạch ===== */
@@ -1064,7 +1284,7 @@ window.BAI_GIANG = {
           { vi: "Phân hạch: hạt nhân nặng + n → hai hạt nhân trung bình + vài n (≈ 200 MeV); dây chuyền tự duy trì khi k ≥ 1. Tổng hợp: hạt nhân nhẹ → hạt nhân nặng hơn, cần 10⁷ – 10⁸ K.", en: "Fission: heavy nucleus + n → two medium nuclei + a few n (≈ 200 MeV); self-sustaining when k ≥ 1. Fusion: light nuclei → a heavier nucleus; needs 10⁷ – 10⁸ K." }
         ] },
         { ds: [
-          { vi: "**Báo cáo nhóm (2.4.NC1a):** dùng một tài liệu chung trực tuyến (hoặc bảng cộng tác) để cùng viết báo cáo 1 trang: “Năng lượng liên kết riêng và độ bền của hạt nhân” – có bảng tính và biểu đồ ở slide 14, ghi rõ ai làm phần nào.", en: "**Group report (2.4.NC1a):** use a shared online document (or a collaborative board) to write a 1-page report: “Binding energy per nucleon and nuclear stability” – include the spreadsheet and chart from slide 14, and say who did each part." },
+          { vi: "**Báo cáo nhóm (2.4.NC1a):** dùng một tài liệu chung trực tuyến (hoặc bảng cộng tác) để cùng viết báo cáo 1 trang: “Năng lượng liên kết riêng và độ bền của hạt nhân” – có bảng tính và biểu đồ ở slide 15, ghi rõ ai làm phần nào.", en: "**Group report (2.4.NC1a):** use a shared online document (or a collaborative board) to write a 1-page report: “Binding energy per nucleon and nuclear stability” – include the spreadsheet and chart from slide 15, and say who did each part." },
           { vi: "Làm bài tập Bài 22 trong sách bài tập; làm đề luyện tập Bài 22 trên trang.", en: "Do the Lesson 22 exercises in the workbook; do the Lesson 22 practice test on the website." },
           { vi: "Chuẩn bị Bài 23. Hiện tượng phóng xạ.", en: "Prepare Lesson 23. Radioactivity." }
         ], so: true }

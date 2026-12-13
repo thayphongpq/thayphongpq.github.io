@@ -22,14 +22,15 @@
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (8,31), tiếng Anh dùng dấu chấm (8.31).
    Rà soát 13/12/2026: đối chiếu trang SGK KNTT (vietjack.com, loigiaihay.com): Khởi động, Hoạt động, Câu hỏi 1–2, Hoạt động 1–2 đều ở tr.45
-   (KGV ghi tr.44 – lệch trang) → sửa slide 1 (trang 44 → 45), slide 6 (tr.44 → tr.45); Bài tập ví dụ bỏ số trang (chưa xác minh, có thể tr.46);
+   (KGV ghi tr.44 – lệch trang) → sửa slide 1 (trang 44 → 45), slide 7 (tr.44 → tr.45); Bài tập ví dụ bỏ số trang (chưa xác minh, có thể tr.46);
    Vận dụng (bóng thám không, túi khí) ở tr.47 – lời giải SGK ghi bán kính 10 m, đáp số ≈ 7,6 m, túi khí 100 g NaN₃, 48 L, 30 °C → khớp bài giảng.
    Tính lại mọi phép tính (5,2·10⁵ Pa; R = 8,312; n = 0,999 mol; 1,29·10⁵ Pa; 0,75 kg; r₁ = 7,61 m; 64,6 g – 2,31 mol – 55,4 L – 1,21·10⁵ Pa) – đúng.
-   Sửa do-thi-pV.svg (đầu mũi tên trên đường đẳng nhiệt che điểm (1') → rút ngắn); thêm hình bong-tham-khong.svg (slide 19, vẽ đúng tỉ lệ).
-   Thêm slide 10 góc thí nghiệm (PhET Gas Properties – màn hình Ideal; video “Experiment to Investigate the Gas Pressure Law” – A Level Physics HQ),
-   đánh số lại 10–23 → 11–24 (túi khí là slide 20); thời lượng: ô chữ 5 → 3, slide 6: 8 → 7, trắc nghiệm 5 → 4, hộp quà 5 → 4 phút (tiết 1, tiết 2
+   Sửa do-thi-pV.svg (đầu mũi tên trên đường đẳng nhiệt che điểm (1') → rút ngắn); thêm hình bong-tham-khong.svg (slide 20, vẽ đúng tỉ lệ).
+   Thêm góc thí nghiệm (nay là slide 11) (PhET Gas Properties – màn hình Ideal; video “Experiment to Investigate the Gas Pressure Law” – A Level Physics HQ),
+   đánh số lại 10–23 → 11–24 (túi khí khi đó là slide 20, nay là slide 21); thời lượng: ô chữ 5 → 3, slide 7: 8 → 7, trắc nghiệm 5 → 4, hộp quà 5 → 4 phút (tiết 1, tiết 2
    đều 44 phút, chưa tính slide thêm túi khí); thêm đáp án mẫu cho hoiGV ô chữ, hộp quà; thêm khbd (9 hoạt động).
-   Thầy xem lại: trang của Bài tập ví dụ (cái bơm) trong SGK in. */
+   Thầy xem lại: trang của Bài tập ví dụ (cái bơm) trong SGK in.
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. Tiết 1: 39 → 43 phút (không cắt phút); thẻ ghép (slide 22) đổi “state variable”, “gas constant” → “state parameter”, “molar gas constant”. */
 window.BAI_GIANG = {
   ma: "vl12-bai11",
   tomTat: "../#/bai/bai-11-phuong-trinh-trang-thai-cua-khi-li-tuong",
@@ -40,105 +41,263 @@ window.BAI_GIANG = {
     thoiLuong: "2 tiết (90 phút) · tuần 14 theo kế hoạch giáo dục",
     thietBi: {
       gv: [
-        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET Gas Properties và video (slide 10).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET Gas Properties simulation and the video (slide 10)." },
-        { vi: "Một xi lanh nhựa có pit-tông (hoặc bơm xe đạp) để minh hoạ khí bị nén và nóng lên; phiếu học tập lập phương trình Clapeyron (slide 12).", en: "A plastic syringe (or a bicycle pump) to show a gas being compressed and warming up; the Clapeyron worksheet (slide 12)." },
-        { vi: "Tệp bảng tính mẫu “máy giải bài tập khí” (slide 15); một câu trả lời AI mẫu có lỗi đổi đơn vị (slide 16); thẻ đáp án A, B, C, D.", en: "A sample “gas problem solver” spreadsheet (slide 15); a sample AI answer with a unit mistake (slide 16); answer cards A, B, C, D." }
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET Gas Properties và video (slide 11).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET Gas Properties simulation and the video (slide 11)." },
+        { vi: "Một xi lanh nhựa có pit-tông (hoặc bơm xe đạp) để minh hoạ khí bị nén và nóng lên; phiếu học tập lập phương trình Clapeyron (slide 13).", en: "A plastic syringe (or a bicycle pump) to show a gas being compressed and warming up; the Clapeyron worksheet (slide 13)." },
+        { vi: "Tệp bảng tính mẫu “máy giải bài tập khí” (slide 16); một câu trả lời AI mẫu có lỗi đổi đơn vị (slide 17); thẻ đáp án A, B, C, D.", en: "A sample “gas problem solver” spreadsheet (slide 16); a sample AI answer with a unit mistake (slide 17); answer cards A, B, C, D." }
       ],
       hs: [
         { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay (có căn bậc ba).", en: "Physics 12 textbook, notebook, calculator (with cube root)." },
         { vi: "Ôn Bài 9, Bài 10 (định luật Boyle, Charles, đổi °C sang K); mỗi nhóm 4 bạn một điện thoại hoặc máy tính có bảng tính và tài khoản nhóm lớp để chia sẻ sản phẩm.", en: "Review Lessons 9 and 10 (Boyle's and Charles's laws, °C to K); one phone or computer with a spreadsheet per group of four, and access to the class group to share work." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 3 – Lớp 12, Lesson 12.11) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – tài liệu không có dự án cho chương Khí lí tưởng; thay bằng một bài trình bày ngắn bằng tiếng Anh (3–4 phút) về một ứng dụng của phương trình trạng thái: bóng thám không, bình khí lặn hoặc túi khí ô tô, có một phép tính minh hoạ. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – the guide has no project for the ideal gas chapter, so Ss give a short English presentation (3–4 minutes) on one application of the equation of state – a weather balloon, a diving tank or a car airbag – with one worked calculation. Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 12.11, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "ideal gas", am: "/aɪˈdiːəl ɡæs/", nghia: "khí lí tưởng", cau: "A gas obeying the equation of state pV = nRT is known as an ideal gas." },
+        { tu: "equation of state", am: "/ɪˈkweɪʒn əv steɪt/", nghia: "phương trình trạng thái", cau: "We can use the equation of state to find the relationship between the pressure, volume and temperature of a fixed mass of gas." },
+        { tu: "amount of substance", am: "/əˈmaʊnt əv ˈsʌbstəns/", nghia: "lượng chất / số mol", cau: "The amount of substance is an SI base quantity measured in moles." },
+        { tu: "mole", am: "/məʊl/", nghia: "mol", cau: "One mole of any substance contains a number of particles equal to the Avogadro constant." },
+        { tu: "molar mass", am: "/ˈməʊlə mæs/", nghia: "khối lượng mol", cau: "The molar mass of nitrogen gas (N₂) is 28 g/mol." },
+        { tu: "molar gas constant", am: "/ˈməʊlə ɡæs ˈkɒnstənt/", nghia: "hằng số khí lí tưởng", cau: "The molar gas constant, denoted by R, has a value of 8.31 J/(mol·K)." },
+        { tu: "state parameter", am: "/steɪt pəˈræmɪtə/", nghia: "thông số trạng thái", cau: "Pressure, volume and absolute temperature are the three state parameters of a fixed mass of gas." },
+        { tu: "intermediate state", am: "/ˌɪntəˈmiːdiət steɪt/", nghia: "trạng thái trung gian", cau: "The change from the initial state to the final state can be modelled through an intermediate state." },
+        { tu: "weather balloon", am: "/ˈweðə bəˈluːn/", nghia: "bóng thám không", cau: "A weather balloon is filled with a light gas to collect atmospheric data at high altitudes." },
+        { tu: "compress", am: "/kəmˈpres/", nghia: "nén", cau: "When you compress the air inside a bicycle pump, its temperature usually increases." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Trình bày các bước suy luận (lập phương trình)", en: "Describing the steps of a derivation" }, mau: ["First, the gas changes from state 1 to the intermediate state 1′ at constant temperature, so we use Boyle's law.", "Then we eliminate V₁′ and get p₁V₁/T₁ = p₂V₂/T₂."] },
+          { chucNang: { vi: "Liệt kê thông số trạng thái, tính toán và nêu kết quả có đơn vị", en: "Listing state parameters, calculating and giving a result with a unit" }, mau: ["In the initial state, p one is ten to the five pascals, V one is 100 cubic centimetres and T one is 300 kelvins.", "The final pressure of the air is 5.2 times ten to the five pascals."] },
+          { chucNang: { vi: "Chọn phương trình phù hợp và giải thích", en: "Choosing the right equation and explaining why" }, mau: ["We use p V equals n R T because the amount of gas is given.", "We cannot use the equation of state for a fixed mass because some gas has been let out."] },
+          { chucNang: { vi: "Giải thích hiện tượng", en: "Explaining a phenomenon" }, mau: ["As the weather balloon rises, the pressure falls more than the temperature, so the balloon expands."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi trình bày cách lập phương trình trạng thái, đổi vở kiểm tra bài ví dụ, chỉ ra lỗi trong câu trả lời của AI, giải thích bóng thám không và trả lời phiếu ra lớp.", en: "Ss produce English sentences when they present the derivation of the equation of state, check a partner's worked example, point out the mistakes in an AI answer, explain the weather balloon and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Phương trình trạng thái p₁V₁/T₁ = p₂V₂/T₂ (pV/T = hằng số) suy ra từ định luật Boyle và Charles qua trạng thái trung gian; ba trường hợp riêng; phương trình Clapeyron pV = nRT, n = m/M, R = 8,31 J/(mol·K).", en: "The equation of state p₁V₁/T₁ = p₂V₂/T₂ (pV/T = constant) derived from Boyle's and Charles's laws through an intermediate state; the three special cases; the Clapeyron equation pV = nRT, n = m/M, R = 8.31 J/(mol·K)." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để trình bày các bước suy luận, liệt kê thông số trạng thái, nêu kết quả có đơn vị và giải thích hiện tượng.", en: "Use the key words and the sentence frames in b) to describe the steps of a derivation, list state parameters, give results with units and explain phenomena." },
+        cognition: { vi: "Suy luận kết hợp hai định luật; chọn phương trình phù hợp (khối lượng khí không đổi hay lượng khí thay đổi); đổi đơn vị; kiểm thử mô hình bảng tính và đánh giá câu trả lời của AI.", en: "Combine two laws in a derivation; choose the right equation (fixed mass or changing amount of gas); convert units; test a spreadsheet model and judge an AI answer." },
+        culture: { vi: "Bóng thám không và dự báo thời tiết; an toàn với bình gas, túi khí ô tô; trách nhiệm kiểm tra kết quả do AI đưa ra.", en: "Weather balloons and weather forecasting; safety with gas cylinders and car airbags; responsibility for checking results given by AI." }
+      },
+      phieu: {
+        tomTat: [
+          "Equation of state for a fixed mass of gas: the pressure p, volume V and temperature T of a fixed amount of ideal gas are related by p₁V₁/T₁ = p₂V₂/T₂ (pV/T = constant).",
+          "The Clapeyron equation (ideal gas law): pV = nRT, where n is the amount of substance (number of moles) and R is the molar gas constant, R = 8.31 J/(mol·K).",
+          "Temperatures must be in kelvins (T = t + 273); in pV = nRT, p is in Pa and V in m³."
+        ],
+        viDu: {
+          de: "An air pump contains 100 cm³ of air at a temperature of 27 °C and a pressure of 10⁵ Pa. Calculate the pressure of the air inside the pump when it is compressed to a volume of 20 cm³ and its temperature increases to 39 °C.",
+          buoc: [
+            "Step 1 – Identify the known values: a fixed mass of gas with all three state parameters changing. Initial state: p₁ = 10⁵ Pa, V₁ = 100 cm³, T₁ = 27 + 273 = 300 K. Final state: p₂ = ?, V₂ = 20 cm³, T₂ = 39 + 273 = 312 K.",
+            "Step 2 – Write the equation of state: p₁V₁/T₁ = p₂V₂/T₂, so p₂ = p₁V₁T₂/(V₂T₁).",
+            "Step 3 – Substitute and conclude: p₂ = (10⁵ × 100 × 312)/(20 × 300) = 5.2 × 10⁵ Pa. The final pressure of the air is 5.2 × 10⁵ Pa."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "Which of the following is NOT a state parameter of a fixed mass of gas?", chon: ["Pressure", "Volume", "Absolute temperature", "Mass"], dung: 3, dap: "D. The three state parameters are pressure, volume and absolute temperature; the mass of the gas is fixed." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["ideal gas", "khí lí tưởng"], ["molar gas constant", "hằng số khí lí tưởng"], ["intermediate state", "trạng thái trung gian"], ["compress", "nén"]], dap: "1 – khí lí tưởng; 2 – hằng số khí lí tưởng; 3 – trạng thái trung gian; 4 – nén." },
+          { loai: "dien", de: "Fill in the blanks: In the Clapeyron equation pV = nRT, n is the ______ of substance measured in ______, and R is the ______ gas constant, 8.31 J/(mol·K).", dap: "amount; moles; molar." },
+          { loai: "tinh", de: "Calculate the volume of 1.00 mol of an ideal gas at 0 °C and 1.013 × 10⁵ Pa.", dap: "V = nRT/p = 1.00 × 8.31 × 273/(1.013 × 10⁵) ≈ 0.0224 m³ = 22.4 L (the molar volume at standard conditions)." },
+          { loai: "dungSai", de: "A cylinder fitted with a movable piston contains oxygen at a pressure of 1.2 × 10⁵ Pa, a volume of 5.0 L and a temperature of 300 K. The cylinder is heated so that the volume expands to 6.0 L and the temperature rises to 350 K.", y: [
+            { en: "All three state parameters of the gas change.", dung: true },
+            { en: "The new pressure can be found from p₂ = p₁V₁T₂/(V₂T₁).", dung: true },
+            { en: "The new pressure is about 1.17 × 10⁵ Pa.", dung: true },
+            { en: "The pressure increases because the temperature increases.", dung: false }
+          ], dap: "a True. b True: from p₁V₁/T₁ = p₂V₂/T₂. c True: p₂ = 1.2 × 10⁵ × 5.0 × 350/(6.0 × 300) ≈ 1.17 × 10⁵ Pa. d False: the volume increases by a factor of 6/5 while T increases only by 7/6, so the pressure decreases slightly (×35/36)." },
+          { loai: "tinh", de: "A researcher places a 50.0 g sample of an unknown gas in a rigid 15.0 L container. At 25 °C, the pressure gauge reads 1.50 × 10⁵ Pa. Determine the molar mass of the gas.", dap: "n = pV/(RT) = 1.50 × 10⁵ × 15.0 × 10⁻³/(8.31 × 298) ≈ 0.909 mol. M = m/n = 50.0/0.909 ≈ 55.0 g/mol." },
+          { loai: "tinh", de: "A weather balloon is filled on the ground with helium at 1.02 × 10⁵ Pa and 300 K. High in the atmosphere, the surrounding pressure drops to 0.30 × 10⁵ Pa and the temperature to 200 K. The balloon must then be a sphere of radius 10 m. Assuming the helium pressure equals the surrounding pressure, what must its volume be when it is filled on the ground?", dap: "V₂ = (4/3)π × 10³ ≈ 4 189 m³. V₁ = V₂ × (p₂/p₁) × (T₁/T₂) = 4 189 × (0.30/1.02) × (300/200) ≈ 1.85 × 10³ m³ (a sphere of radius ≈ 7.6 m, as in the textbook)." },
+          { loai: "giaiThich", de: "A gas tank is kept at constant temperature. Half of the gas is let out. A student uses p₁V₁/T₁ = p₂V₂/T₂ and concludes that the pressure does not change. Explain the mistake and find the new pressure.", dap: "The equation of state p₁V₁/T₁ = p₂V₂/T₂ is only for a fixed mass of gas, but here the amount of gas changes. Use pV = nRT: V and T are constant, so p is proportional to n. When n is halved, the pressure is halved." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet 11, Lesson 12.11, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); giữ số liệu bài mẫu và 3 câu hỏi (đã tính lại: 5,2·10⁵ Pa; ≈ 1,17·10⁵ Pa; ≈ 1,85·10³ m³, ứng với bán kính ≈ 7,6 m như lời giải SGK tr.47; ≈ 55 g/mol – đều đúng); câu 1 chuyển thành đúng/sai; câu bóng thám không đổi “stratosphere” thành “high in the atmosphere” (0,3·10⁵ Pa ứng với độ cao khoảng 9 km, chưa tới tầng bình lưu) và ghi rõ áp suất khí trong bóng bằng áp suất bên ngoài; thêm câu trắc nghiệm, nối cột, điền khuyết, thể tích mol và câu giải thích."
+      },
+      docCongThuc: [
+        ["p₁V₁/T₁ = p₂V₂/T₂", "p one V one over T one equals p two V two over T two", "The equation of state for a fixed mass of gas in two states."],
+        ["pV/T = constant", "p V over T equals a constant", "For a fixed mass of gas, pressure times volume divided by temperature stays the same."],
+        ["pV = nRT", "p V equals n R T", "The Clapeyron equation; n is the amount of substance (number of moles), not the number of molecules."],
+        ["n = m/M", "n equals m over capital M", "The amount of substance equals the mass divided by the molar mass."],
+        ["R = 8.31 J/(mol·K)", "R equals eight point three one joules per mole per kelvin", "The molar gas constant."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Lập được phương trình trạng thái từ định luật Boyle và Charles qua trạng thái trung gian; nêu ba trường hợp riêng.", en: "Derives the equation of state from Boyle's and Charles's laws through an intermediate state and names the three special cases." },
+          { vi: "Giải đúng bài tập bằng p₁V₁/T₁ = p₂V₂/T₂ và pV = nRT, đổi đúng °C sang K, lít sang m³, có đơn vị.", en: "Solves problems correctly with p₁V₁/T₁ = p₂V₂/T₂ and pV = nRT, converting °C to K and litres to m³, with units." },
+          { vi: "Chọn đúng phương trình khi lượng khí không đổi hoặc thay đổi; giải thích được hiện tượng thực tế (bóng thám không, bơm xe).", en: "Chooses the right equation for a fixed or changing amount of gas and explains real situations (weather balloon, bicycle pump)." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: equation of state, state parameter, amount of substance, molar gas constant.", en: "Uses the key words correctly: equation of state, state parameter, amount of substance, molar gas constant." },
+          { vi: "Đọc đúng “p V equals n R T”, “joules per mole per kelvin”; trình bày các bước theo mẫu câu First…, Then….", en: "Says “p V equals n R T” and “joules per mole per kelvin” correctly and describes steps with First…, Then…." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết phương trình Clapeyron và gọi tên từng kí hiệu bằng tiếng Anh.", en: "Write the Clapeyron equation and name each symbol in English." },
+          { vi: "0,10 mol khí ở 300 K trong bình 2,0 lít. Tính áp suất của khí.", en: "0.10 mol of gas is at 300 K in a 2.0 L container. Calculate its pressure." },
+          { vi: "Viết một câu tiếng Anh dùng từ “state parameter” hoặc “molar gas constant”.", en: "Write one English sentence with “state parameter” or “molar gas constant”." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu; khởi động ba thông số cùng thay đổi, ô chữ STATE", en: "Warm-up: when all three variables change, the STATE crossword" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu; khởi động ba thông số cùng thay đổi, ô chữ STATE", en: "Warm-up: when all three variables change, the STATE crossword" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Nắm mục tiêu, năng lực số và AI; ôn định luật Boyle, Charles; nhận ra cần một phương trình liên hệ cả ba thông số p, V, T (câu hỏi khởi động SGK tr.45).", en: "Know the objectives, digital skills and AI goals; review Boyle's and Charles's laws; see the need for one equation linking p, V and T (warm-up question, p.45)." },
         noiDung: { vi: "Mục tiêu theo Phụ lục I; bảng năng lực số, AI; bảng ôn hai định luật; tình huống bơm xe đạp (khí bị nén và nóng lên); ô chữ 5 hàng, từ khoá STATE.", en: "Objectives; digital skills and AI table; a review table of the two laws; the bicycle pump (air compressed and warmed); a 5-row crossword with the keyword STATE." },
         sanPham: { vi: "Câu trả lời: định luật Boyle giữ T, Charles giữ p; khi bơm xe cả p, V, T cùng thay đổi; từ khoá STATE.", en: "Answers: Boyle keeps T constant, Charles keeps p constant; in a bicycle pump p, V and T all change; the keyword STATE." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 4 phút); chiếu bảng ôn tập và tình huống bơm xe (slide 4, 3 phút): “When you pump a tyre quickly, does the pump get warm?”; tổ chức ô chữ theo 4 đội (slide 5, 3 phút), chỉ mở 2–3 hàng nếu thiếu giờ.",
-          thucHien: "Học sinh thảo luận cặp 1 phút; có thể bóp nhanh xi lanh/bơm để cảm nhận thân bơm nóng lên; các đội chọn hàng ô chữ và trả lời.",
-          baoCao: "Đại diện cặp trả lời bằng tiếng Anh ngắn; đội đoán đúng từ khoá STATE được thưởng điểm.",
-          ketLuan: "GV chốt: hai định luật chỉ liên hệ từng cặp thông số; cần một phương trình cho cả p, V, T – phương trình trạng thái; chuyển sang mục I."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 4 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); chiếu bảng ôn tập và tình huống bơm xe (slide 5, 3 phút): “When you pump a tyre quickly, does the pump get warm?”; tổ chức ô chữ theo 4 đội (slide 6, 3 phút), chỉ mở 2–3 hàng nếu thiếu giờ.",
+            en: "T greets the class and introduces the lesson, the objectives, digital skills and AI (slides 1–3, 4 minutes); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T shows the review table and the bicycle pump situation (slide 5, 3 minutes): “When you pump a tyre quickly, does the pump get warm?”; T runs the crossword for 4 teams (slide 6, 3 minutes), opening only 2–3 rows if time is short.",
+            noi: [["Good morning, class. Today we study Lesson 11: the equation of state of an ideal gas.", "Chào cả lớp. Hôm nay chúng ta học Bài 11: Phương trình trạng thái của khí lí tưởng."], ["Here is the vocabulary list. Read the third column silently for two minutes.", "Đây là bảng từ vựng. Các em đọc thầm cột thứ ba trong hai phút."], ["When you pump a tyre quickly, does the pump get warm?", "Khi bơm xe nhanh, thân bơm có nóng lên không?"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; thảo luận cặp 1 phút; có thể bóp nhanh xi lanh/bơm để cảm nhận thân bơm nóng lên; các đội chọn hàng ô chữ và trả lời.",
+            en: "Ss read the vocabulary list and repeat the words after T; they discuss in pairs for 1 minute and may compress a syringe or a pump quickly to feel it warm up; the teams choose crossword rows and answer.",
+            noi: [["Listen and repeat: intermediate state, state parameter, molar gas constant.", "Nghe và nhắc lại: intermediate state, state parameter, molar gas constant."], ["Compress the syringe quickly. What do you feel?", "Nén nhanh xi lanh. Em cảm thấy gì?"]] },
+          baoCao: { vi: "Đại diện cặp trả lời bằng tiếng Anh ngắn; đội đoán đúng từ khoá STATE được thưởng điểm.",
+            en: "Pair representatives answer in short English sentences; the team that guesses the keyword STATE gets bonus points.",
+            noi: [["Which variable is constant in Boyle's law? And in Charles's law?", "Trong định luật Boyle thông số nào không đổi? Còn định luật Charles?"]] },
+          ketLuan: { vi: "GV chốt: hai định luật chỉ liên hệ từng cặp thông số; cần một phương trình cho cả p, V, T – phương trình trạng thái; chuyển sang mục I.",
+            en: "T concludes: each of the two laws links only one pair of state parameters; we need one equation for p, V and T together – the equation of state → Part I.",
+            noi: [["When p, V and T all change, we need the equation of state.", "Khi p, V, T cùng thay đổi, ta cần phương trình trạng thái."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Lập phương trình trạng thái, câu hỏi và hoạt động SGK tr.45", en: "Deriving the equation of state; questions and activities (p.45)" }, slide: [6, 9], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Lập phương trình trạng thái, câu hỏi và hoạt động SGK tr.45", en: "Deriving the equation of state; questions and activities (p.45)" }, slide: [7, 10], tiet: 1,
         mucTieu: { vi: "Sử dụng định luật Boyle và Charles rút ra phương trình p₁V₁/T₁ = p₂V₂/T₂; thấy kết quả không phụ thuộc cách chuyển trạng thái; giải thích tên gọi “khí lí tưởng”; biểu diễn quá trình trên đồ thị p–V, rút ra hệ thức đẳng tích p/T = hằng số.", en: "Use Boyle's and Charles's laws to derive p₁V₁/T₁ = p₂V₂/T₂; see that the result does not depend on the path; explain the name “ideal gas”; draw the processes on a p–V graph and derive the isochoric relation p/T = constant." },
         noiDung: { vi: "Hình 11.1 (vẽ lại): (1) → (1') đẳng nhiệt, (1') → (2) đẳng áp; phương trình (11.1); Câu hỏi 1, 2 tr.45 (cách chuyển khác, khí thực); Hoạt động 1, 2 tr.45 (đồ thị p–V, đẳng tích).", en: "Figure 11.1 (redrawn): (1) → (1') isothermal, (1') → (2) isobaric; equation (11.1); Questions 1 and 2 (another path, real gases); Activities 1 and 2 (p–V graph, isochoric)." },
         sanPham: { vi: "Các bước biến đổi trong vở; phương trình pV/T = hằng số; lời giải cách chuyển đẳng áp trước – đẳng nhiệt sau; đồ thị p–V hai đường đẳng nhiệt; hệ thức p₁/T₁ = p₂/T₂; đáp án câu hỏi nhanh (thể tích không đổi).", en: "The steps in notebooks; pV/T = constant; the isobaric-then-isothermal derivation; the p–V graph with two isotherms; p₁/T₁ = p₂/T₂; the quick question (the volume does not change)." },
         toChuc: {
-          chuyenGiao: "GV chiếu Hình 11.1 (slide 6, 7 phút), giao cặp đôi: “Work in pairs. Write the two equations in your notebook.”; chốt phương trình (slide 7, 4 phút); giao Câu hỏi tr.45 (slide 8, 6 phút) và Hoạt động đồ thị p–V, đẳng tích (slide 9, 6 phút).",
-          thucHien: "Học sinh viết định luật Boyle cho (1) → (1'), định luật Charles cho (1') → (2), khử V₁'; tự làm cách chuyển khác; vẽ phác đồ thị p–V; suy ra hệ thức khi V₁ = V₂. GV gợi ý bằng câu hỏi “Which quantity do we remove at the end?”.",
-          baoCao: "Cặp được gọi trình bày lên bảng (“Pair three, please present your answer.”); lớp chọn đáp án câu hỏi nhanh; học sinh nhận xét.",
-          ketLuan: "GV chốt: p₁V₁/T₁ = p₂V₂/T₂, hằng số phụ thuộc lượng khí, T tính bằng K; ba trường hợp riêng (đẳng nhiệt, đẳng áp, đẳng tích); khí thực chỉ tuân theo gần đúng."
+          chuyenGiao: { vi: "GV chiếu Hình 11.1 (slide 7, 7 phút), giao cặp đôi: “Work in pairs. Write the two equations in your notebook.”; chốt phương trình (slide 8, 4 phút); giao Câu hỏi tr.45 (slide 9, 6 phút) và Hoạt động đồ thị p–V, đẳng tích (slide 10, 6 phút).",
+            en: "T shows Figure 11.1 (slide 7, 7 minutes) and asks Ss to work in pairs: “Work in pairs. Write the two equations in your notebook.”; T finalises the equation (slide 8, 4 minutes); T gives the questions on p.45 (slide 9, 6 minutes) and the activity on the p–V graph and the isochoric process (slide 10, 6 minutes).",
+            noi: [["The gas goes from state 1 to state 2 through an intermediate state 1 prime.", "Khí chuyển từ trạng thái 1 sang trạng thái 2 qua trạng thái trung gian 1'."], ["Work in pairs. Write the two equations in your notebook.", "Làm việc theo cặp. Viết hai phương trình vào vở."]] },
+          thucHien: { vi: "Học sinh viết định luật Boyle cho (1) → (1'), định luật Charles cho (1') → (2), khử V₁'; tự làm cách chuyển khác; vẽ phác đồ thị p–V; suy ra hệ thức khi V₁ = V₂. GV gợi ý bằng câu hỏi “Which quantity do we remove at the end?”.",
+            en: "Ss write Boyle's law for (1) → (1') and Charles's law for (1') → (2), then eliminate V₁'; they try the other path themselves; they sketch the p–V graph and derive the relation when V₁ = V₂. T gives hints with questions such as “Which quantity do we remove at the end?”.",
+            noi: [["Which quantity do we remove at the end?", "Cuối cùng ta khử đại lượng nào?"]] },
+          baoCao: { vi: "Cặp được gọi trình bày lên bảng (“Pair three, please present your answer.”); lớp chọn đáp án câu hỏi nhanh; học sinh nhận xét.",
+            en: "A chosen pair presents on the board (“Pair three, please present your answer.”); the class chooses the answer to the quick question; other Ss comment.",
+            noi: [["Pair three, please present your answer.", "Cặp số ba trình bày câu trả lời nhé."]] },
+          ketLuan: { vi: "GV chốt: p₁V₁/T₁ = p₂V₂/T₂, hằng số phụ thuộc lượng khí, T tính bằng K; ba trường hợp riêng (đẳng nhiệt, đẳng áp, đẳng tích); khí thực chỉ tuân theo gần đúng.",
+            en: "T finalises: p₁V₁/T₁ = p₂V₂/T₂; the constant depends on the amount of gas and T is in kelvins; there are three special cases (isothermal, isobaric, isochoric); real gases obey it only approximately.",
+            noi: [["p one V one over T one equals p two V two over T two.", "p₁V₁/T₁ = p₂V₂/T₂."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I (tiếp): Kiểm chứng bằng mô phỏng, video; bài tập ví dụ", en: "Checking with a simulation and a video; worked example" }, slide: [10, 11], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I (tiếp): Kiểm chứng bằng mô phỏng, video; bài tập ví dụ", en: "Checking with a simulation and a video; worked example" }, slide: [11, 12], tiet: 1,
         mucTieu: { vi: "Kiểm thử phương trình trạng thái bằng mô phỏng (NLd: điều chỉnh p, V, T để kết quả khớp phương trình); quan sát quá trình đẳng tích thật; vận dụng phương trình giải bài tập ví dụ.", en: "Test the equation of state with a simulation (NLd: adjust p, V, T so the output matches); watch a real isochoric process; use the equation in the worked example." },
         noiDung: { vi: "PhET Gas Properties (màn hình Ideal, không giữ thông số nào; giữ thể tích); video áp suất – nhiệt độ ở thể tích không đổi; bài tập cái bơm 100 cm³, 27 °C, 10⁵ Pa → 20 cm³, 39 °C.", en: "PhET Gas Properties (Ideal screen, nothing held constant; volume held constant); a video of pressure and temperature at constant volume; the pump: 100 cm³, 27 °C, 10⁵ Pa → 20 cm³, 39 °C." },
         sanPham: { vi: "Hai giá trị p·w/T gần bằng nhau; dự đoán áp suất tăng khi đun nóng ở V không đổi; lời giải p₂ = 5,2·10⁵ Pa.", en: "Two nearly equal values of p·w/T; the prediction that p rises when heated at constant V; the answer p₂ = 5.2 × 10⁵ Pa." },
         toChuc: {
-          chuyenGiao: "GV mở mô phỏng (slide 10, 5 phút), yêu cầu ghi dự đoán; giao một học sinh lên điều khiển, cả lớp ghi số liệu; chiếu video; sau đó giao bài tập ví dụ (slide 11, 6 phút): “Solve it in your notebook. You have three minutes.”",
-          thucHien: "Học sinh ghi p, bề rộng, T ở hai trạng thái, tính p·w/T bằng máy tính cầm tay; quan sát áp kế trong video; lập bảng hai trạng thái và giải bài tập.",
-          baoCao: "Hai học sinh đọc kết quả p·w/T; học sinh đổi vở kiểm tra bài của bạn (“Swap notebooks and check your partner's answer.”).",
-          ketLuan: "GV chốt: mô phỏng xác nhận pV/T không đổi; khi giải chỉ cần V cùng đơn vị hai vế nhưng T bắt buộc tính bằng K. Hết tiết 1; giao đọc trước mục II."
+          chuyenGiao: { vi: "GV mở mô phỏng (slide 11, phần thêm, 5 phút), yêu cầu ghi dự đoán; giao một học sinh lên điều khiển, cả lớp ghi số liệu; chiếu video; sau đó giao bài tập ví dụ (slide 12, 6 phút): “Solve it in your notebook. You have three minutes.”",
+            en: "T opens the simulation (slide 11, extra, 5 minutes) and asks Ss to write down a prediction; one S controls the simulation while the class records the data; T shows the video; then T gives the worked example (slide 12, 6 minutes): “Solve it in your notebook. You have three minutes.”",
+            noi: [["Predict first: what happens to the pressure when we heat the gas at constant volume?", "Dự đoán trước: áp suất thay đổi thế nào khi đun nóng khí ở thể tích không đổi?"], ["Solve it in your notebook. You have three minutes.", "Giải vào vở. Các em có ba phút."]] },
+          thucHien: { vi: "Học sinh ghi p, bề rộng, T ở hai trạng thái, tính p·w/T bằng máy tính cầm tay; quan sát áp kế trong video; lập bảng hai trạng thái và giải bài tập.",
+            en: "Ss record p, the width and T for two states and calculate p·w/T with a calculator; they watch the pressure gauge in the video; they make a table of the two states and solve the problem.",
+            noi: [["Write the initial state and the final state in a table.", "Ghi trạng thái đầu và trạng thái sau vào một bảng."]] },
+          baoCao: { vi: "Hai học sinh đọc kết quả p·w/T; học sinh đổi vở kiểm tra bài của bạn (“Swap notebooks and check your partner's answer.”).",
+            en: "Two Ss read out their values of p·w/T; Ss swap notebooks and check each other's answers (“Swap notebooks and check your partner's answer.”).",
+            noi: [["Swap notebooks and check your partner's answer.", "Đổi vở và kiểm tra bài của bạn."]] },
+          ketLuan: { vi: "GV chốt: mô phỏng xác nhận pV/T không đổi; khi giải chỉ cần V cùng đơn vị hai vế nhưng T bắt buộc tính bằng K. Hết tiết 1; giao đọc trước mục II.",
+            en: "T concludes: the simulation confirms that pV/T is constant; in problems V only needs the same unit on both sides, but T must be in kelvins. End of period 1; Ss read Part II before the next period.",
+            noi: [["V can be in cubic centimetres on both sides, but T must always be in kelvins.", "V có thể dùng cm³ ở cả hai vế, nhưng T luôn phải tính bằng kelvin."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: Phương trình Clapeyron", en: "The Clapeyron equation" }, slide: [12, 13], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II: Phương trình Clapeyron", en: "The Clapeyron equation" }, slide: [13, 14], tiet: 2,
         mucTieu: { vi: "Lập phương trình pV = nRT từ điều kiện tiêu chuẩn; biết giá trị và đơn vị của R; vận dụng tính số mol khí.", en: "Derive pV = nRT from standard conditions; know the value and unit of R; use it to find the number of moles." },
         noiDung: { vi: "Phiếu học tập: n mol khí ở điều kiện tiêu chuẩn (1,013·10⁵ Pa; 273 K; 22,4 lít/mol) → R ≈ 8,31 J/(mol·K); ví dụ bình 10 lít, 27 °C, 2,49·10⁵ Pa; câu hỏi hai bình helium A, B.", en: "Worksheet: n moles at standard conditions (1.013 × 10⁵ Pa; 273 K; 22.4 L/mol) → R ≈ 8.31 J/(mol·K); a 10 L container at 27 °C and 2.49 × 10⁵ Pa; the helium containers A and B." },
         sanPham: { vi: "Phiếu học tập hoàn chỉnh; phương trình pV = nRT, n = m/M; lời giải n ≈ 1,0 mol; đáp án: số nguyên tử hai bình như nhau.", en: "The completed worksheet; pV = nRT, n = m/M; the answer n ≈ 1.0 mol; the two containers hold the same number of atoms." },
         toChuc: {
-          chuyenGiao: "GV phát phiếu học tập (slide 12, 8 phút): “Fill in the worksheet in pairs. Check the units carefully.”; chiếu ví dụ và câu hỏi nhanh (slide 13, 3 phút).",
-          thucHien: "Học sinh làm cặp: thay số điều kiện tiêu chuẩn vào pV/T, tính được n·8,31; giải ví dụ với V đổi ra m³.",
-          baoCao: "Một cặp trình bày phiếu học tập; lớp chọn đáp án câu hỏi hai bình helium.",
-          ketLuan: "GV chốt: pV = nRT, R = 8,31 J/(mol·K) với p (Pa), V (m³), T (K); nếu dùng atm và lít thì R = 0,082 L·atm/(mol·K); dùng pV = nRT khi biết hoặc cần tìm lượng khí."
+          chuyenGiao: { vi: "GV phát phiếu học tập (slide 13, 8 phút): “Fill in the worksheet in pairs. Check the units carefully.”; chiếu ví dụ và câu hỏi nhanh (slide 14, 3 phút).",
+            en: "T hands out the worksheet (slide 13, 8 minutes): “Fill in the worksheet in pairs. Check the units carefully.”; then shows the example and the quick question (slide 14, 3 minutes).",
+            noi: [["Fill in the worksheet in pairs. Check the units carefully.", "Làm phiếu học tập theo cặp. Kiểm tra đơn vị cẩn thận."]] },
+          thucHien: { vi: "Học sinh làm cặp: thay số điều kiện tiêu chuẩn vào pV/T, tính được n·8,31; giải ví dụ với V đổi ra m³.",
+            en: "Ss work in pairs: they substitute the standard conditions into pV/T and get n × 8.31; they solve the example with V converted to cubic metres.",
+            noi: [["Convert litres to cubic metres: one litre is ten to the minus three cubic metres.", "Đổi lít sang m³: một lít bằng 10⁻³ m³."]] },
+          baoCao: { vi: "Một cặp trình bày phiếu học tập; lớp chọn đáp án câu hỏi hai bình helium.",
+            en: "One pair presents the worksheet; the class chooses the answer to the question about the two helium containers.",
+            noi: [["Which container has more atoms? Explain with p V equals n R T.", "Bình nào có nhiều nguyên tử hơn? Giải thích bằng pV = nRT."]] },
+          ketLuan: { vi: "GV chốt: pV = nRT, R = 8,31 J/(mol·K) với p (Pa), V (m³), T (K); nếu dùng atm và lít thì R = 0,082 L·atm/(mol·K); dùng pV = nRT khi biết hoặc cần tìm lượng khí.",
+            en: "T finalises: pV = nRT, with R = 8.31 J/(mol·K) when p is in Pa, V in m³ and T in K; with atm and litres, R = 0.082 L·atm/(mol·K); use pV = nRT when the amount of gas is given or asked for.",
+            noi: [["n is the amount of substance in moles, and R is the molar gas constant, eight point three one joules per mole per kelvin.", "n là lượng chất (số mol), R là hằng số khí lí tưởng, 8,31 J/(mol·K)."]] }
         } },
-      { ten: { vi: "Luyện tập 1: Trắc nghiệm nhanh", en: "Practice 1: quick quiz" }, slide: [14, 14], tiet: 2,
+      { ten: { vi: "Luyện tập 1: Trắc nghiệm nhanh", en: "Practice 1: quick quiz" }, slide: [15, 15], tiet: 2,
         mucTieu: { vi: "Củng cố dạng của phương trình trạng thái và phương trình Clapeyron; giải thích hiện tượng quả bóng bàn.", en: "Check the forms of the two equations; explain the table-tennis ball." },
         noiDung: { vi: "3 câu trắc nghiệm (hệ thức sai pT/V; pV = RT với 1 mol; quả bóng bàn bẹp thả vào nước nóng).", en: "3 multiple-choice questions (the wrong relation pT/V; pV = RT for 1 mole; a dented table-tennis ball in hot water)." },
         sanPham: { vi: "Đáp án D, D, B; câu trả lời miệng: khối lượng không phải thông số trạng thái.", en: "Answers D, D, B; the oral answer: mass is not a state variable." },
         toChuc: {
-          chuyenGiao: "GV chiếu lần lượt 3 câu (slide 14, 4 phút), mỗi câu 30 giây: “Show me A, B, C or D with your fingers.”",
-          thucHien: "Học sinh làm cá nhân, giơ ngón tay chọn đáp án.",
-          baoCao: "GV gọi học sinh chọn sai giải thích lựa chọn; học sinh khác sửa.",
-          ketLuan: "GV chốt các dạng tương đương của pV/T = hằng số và giải thích quả bóng bàn (cả ba thông số thay đổi)."
+          chuyenGiao: { vi: "GV chiếu lần lượt 3 câu (slide 15, 4 phút), mỗi câu 30 giây: “Show me A, B, C or D with your fingers.”",
+            en: "T shows the 3 questions one by one (slide 15, 4 minutes), 30 seconds each: “Show me A, B, C or D with your fingers.”",
+            noi: [["Show me A, B, C or D with your fingers.", "Giơ ngón tay chọn A, B, C hoặc D."]] },
+          thucHien: { vi: "Học sinh làm cá nhân, giơ ngón tay chọn đáp án.",
+            en: "Ss work individually and show their answers with their fingers." },
+          baoCao: { vi: "GV gọi học sinh chọn sai giải thích lựa chọn; học sinh khác sửa.",
+            en: "T asks Ss with a wrong answer to explain their choice; other Ss correct it.",
+            noi: [["Why did you choose B? Who can correct it?", "Vì sao em chọn B? Em nào sửa giúp bạn?"]] },
+          ketLuan: { vi: "GV chốt các dạng tương đương của pV/T = hằng số và giải thích quả bóng bàn (cả ba thông số thay đổi).",
+            en: "T sums up the equivalent forms of pV/T = constant and explains the table-tennis ball (all three state parameters change).",
+            noi: [["Mass is not a state parameter. The three state parameters are p, V and T.", "Khối lượng không phải thông số trạng thái. Ba thông số trạng thái là p, V và T."]] }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: mô hình số “máy giải bài tập khí”, kiểm thử câu trả lời của AI", en: "Digital skills and AI: a spreadsheet gas solver; testing AI answers" }, slide: [15, 16], tiet: 2,
+      { ten: { vi: "Năng lực số và tích hợp AI: mô hình số “máy giải bài tập khí”, kiểm thử câu trả lời của AI", en: "Digital skills and AI: a spreadsheet gas solver; testing AI answers" }, slide: [16, 17], tiet: 2,
         mucTieu: { vi: "Tích hợp định luật Boyle, Charles vào một mô hình số (3.2.NC1a), dùng phần mềm làm giải pháp công nghệ (5.2.NC1b), chia sẻ học liệu số (2.2.NC1a); hiểu cách tích hợp nhiều thông số thành một mô hình, kiểm thử – điều chỉnh tham số, đánh giá giải pháp quản lí khí hoá lỏng (NLc, NLd).", en: "Join Boyle's and Charles's laws in one digital model, use software as a technology solution, share digital materials; see how many variables join in one model, test and adjust parameters, judge solutions for liquefied gas (NLc, NLd)." },
         noiDung: { vi: "Bảng tính với công thức =A2*B2*F2/(C2*E2) và 3 trường hợp kiểm thử (Boyle, Charles, bài tập ví dụ → 520 000 Pa); sơ đồ đầu vào – mô hình – đầu ra; hỏi chatbot AI bài số mol, tìm lỗi đổi đơn vị; bình gas hoá lỏng không theo pV = nRT.", en: "A spreadsheet with =A2*B2*F2/(C2*E2) and 3 test cases (Boyle, Charles, the worked example → 520 000 Pa); input – model – output; ask a chatbot the moles problem and find unit mistakes; liquefied gas cylinders do not follow pV = nRT." },
         sanPham: { vi: "Bảng tính của nhóm vượt qua 3 kiểm thử; bảng so sánh câu trả lời AI và câu trả lời của em; giải thích vì sao không để bình gas gần nguồn nhiệt.", en: "Each group's spreadsheet passing 3 tests; a side-by-side table of the AI answer and the student's answer; why gas cylinders must be kept away from heat." },
         toChuc: {
-          chuyenGiao: "GV hướng dẫn tạo bảng tính (slide 15, 5 phút): “Work in groups of four. One student types, the others check.”; giao nhiệm vụ AI (slide 16, 4 phút). Lớp không có máy: làm bảng trên giấy, GV chiếu sẵn một câu trả lời AI có lỗi.",
-          thucHien: "Nhóm nhập công thức, chạy 3 kiểm thử, sửa công thức khi sai; hỏi AI (hoặc đọc câu trả lời mẫu), ghi câu trả lời AI và câu trả lời của mình cạnh nhau.",
-          baoCao: "Nhóm báo cáo kết quả kiểm thử; chỉ ra lỗi của AI (dùng °C, dùng lít với R = 8,31).",
-          ketLuan: "GV chốt: mô hình chỉ đúng khi thoả điều kiện; luôn kiểm thử bằng trường hợp đã biết; kết quả AI phải kiểm tra bằng vật lí; an toàn bình gas. Giao hoàn thiện và chia sẻ bảng tính ở nhà."
+          chuyenGiao: { vi: "GV hướng dẫn tạo bảng tính (slide 16, 5 phút): “Work in groups of four. One student types, the others check.”; giao nhiệm vụ AI (slide 17, 4 phút). Lớp không có máy: làm bảng trên giấy, GV chiếu sẵn một câu trả lời AI có lỗi.",
+            en: "T shows how to build the spreadsheet (slide 16, 5 minutes): “Work in groups of four. One student types, the others check.”; T gives the AI task (slide 17, 4 minutes). Classes without computers make the table on paper, and T shows a prepared AI answer with a mistake.",
+            noi: [["Work in groups of four. One student types, the others check.", "Làm nhóm bốn. Một bạn nhập, các bạn khác kiểm tra."]] },
+          thucHien: { vi: "Nhóm nhập công thức, chạy 3 kiểm thử, sửa công thức khi sai; hỏi AI (hoặc đọc câu trả lời mẫu), ghi câu trả lời AI và câu trả lời của mình cạnh nhau.",
+            en: "The groups enter the formula, run 3 tests and fix the formula if it fails; they ask an AI chatbot (or read the sample answer) and write the AI's answer and their own answer side by side.",
+            noi: [["Test your model with a case you already know.", "Kiểm thử mô hình bằng một trường hợp em đã biết đáp số."]] },
+          baoCao: { vi: "Nhóm báo cáo kết quả kiểm thử; chỉ ra lỗi của AI (dùng °C, dùng lít với R = 8,31).",
+            en: "The groups report their test results and point out the AI's mistakes (using °C, using litres with R = 8.31).",
+            noi: [["What mistake did the AI make?", "AI đã mắc lỗi gì?"]] },
+          ketLuan: { vi: "GV chốt: mô hình chỉ đúng khi thoả điều kiện; luôn kiểm thử bằng trường hợp đã biết; kết quả AI phải kiểm tra bằng vật lí; an toàn bình gas. Giao hoàn thiện và chia sẻ bảng tính ở nhà.",
+            en: "T concludes: a model is valid only under its conditions; always test it with known cases; AI answers must be checked with physics; T reminds Ss about gas cylinder safety. Ss finish and share their spreadsheets at home.",
+            noi: [["Always check an AI answer with physics and units.", "Luôn kiểm tra câu trả lời của AI bằng vật lí và đơn vị."]] }
         } },
-      { ten: { vi: "Luyện tập 2: Bài tập tính toán, trò chơi hộp quà bí mật", en: "Practice 2: calculation problems, mystery boxes" }, slide: [17, 18], tiet: 2,
+      { ten: { vi: "Luyện tập 2: Bài tập tính toán, trò chơi hộp quà bí mật", en: "Practice 2: calculation problems, mystery boxes" }, slide: [18, 19], tiet: 2,
         mucTieu: { vi: "Vận dụng phương trình trạng thái và phương trình Clapeyron vào bài tập; luyện từ vựng tiếng Anh.", en: "Use both equations in problems; practise English words." },
         noiDung: { vi: "Bài 1: cái bơm 100 cm³ giảm đi 20 cm³, 27 °C → 37 °C; Bài 2: bình 1 kg khí 10⁷ Pa xả còn 2,5·10⁶ Pa; 6 hộp quà (R, nén đẳng nhiệt, giọt thuỷ ngân, 22,4 lít, R = pV/T, đọc pV = nRT).", en: "Problem 1: a 100 cm³ pump reduced by 20 cm³, 27 °C → 37 °C; Problem 2: a tank of 1 kg of gas at 10⁷ Pa let down to 2.5 × 10⁶ Pa; 6 mystery boxes." },
         sanPham: { vi: "Lời giải p₂ ≈ 1,3·10⁵ Pa; khối lượng khí lấy ra 0,75 kg; điểm các đội.", en: "Answers p₂ ≈ 1.3 × 10⁵ Pa; 0.75 kg let out; team scores." },
         toChuc: {
-          chuyenGiao: "GV giao nhóm A bài 1, nhóm B bài 2 (slide 17, 5 phút); tổ chức hộp quà theo 4 đội (slide 18, 4 phút).",
-          thucHien: "Học sinh giải theo nhóm; các đội chọn hộp, bàn 10 giây rồi trả lời.",
-          baoCao: "Đại diện hai nhóm trình bày lên bảng; đội trả lời tiếng Anh được 2 điểm.",
-          ketLuan: "GV sửa lỗi: “giảm đi 20 cm³” nên V₂ = 80 cm³; bài 2 lượng khí thay đổi nên không dùng trực tiếp p₁V₁/T₁ = p₂V₂/T₂ mà dùng pV = nRT."
+          chuyenGiao: { vi: "GV giao nhóm A bài 1, nhóm B bài 2 (slide 18, 5 phút); tổ chức hộp quà theo 4 đội (slide 19, 4 phút).",
+            en: "T gives problem 1 to group A and problem 2 to group B (slide 18, 5 minutes), then runs the mystery-box game for 4 teams (slide 19, 4 minutes).",
+            noi: [["Group A, problem one. Group B, problem two.", "Nhóm A làm bài 1. Nhóm B làm bài 2."]] },
+          thucHien: { vi: "Học sinh giải theo nhóm; các đội chọn hộp, bàn 10 giây rồi trả lời.",
+            en: "Ss solve the problems in groups; the teams choose a box, discuss for 10 seconds and answer.",
+            noi: [["Discuss with your team for ten seconds.", "Thảo luận với đội mười giây."]] },
+          baoCao: { vi: "Đại diện hai nhóm trình bày lên bảng; đội trả lời tiếng Anh được 2 điểm.",
+            en: "Representatives of the two groups present on the board; teams answering in English get 2 points.",
+            noi: [["Come to the board and show your solution, please.", "Em lên bảng trình bày lời giải nhé."]] },
+          ketLuan: { vi: "GV sửa lỗi: “giảm đi 20 cm³” nên V₂ = 80 cm³; bài 2 lượng khí thay đổi nên không dùng trực tiếp p₁V₁/T₁ = p₂V₂/T₂ mà dùng pV = nRT.",
+            en: "T corrects mistakes: “reduced by 20 cm³” means V₂ = 80 cm³; in problem 2 the amount of gas changes, so we cannot use p₁V₁/T₁ = p₂V₂/T₂ directly; we use pV = nRT.",
+            noi: [["The amount of gas changes, so we use p V equals n R T.", "Lượng khí thay đổi nên ta dùng pV = nRT."]] }
         } },
-      { ten: { vi: "Vận dụng (SGK tr.47): Bóng thám không, túi khí ô tô", en: "Application (p.47): weather balloon, car airbag" }, slide: [19, 20], tiet: 2,
+      { ten: { vi: "Vận dụng (SGK tr.47): Bóng thám không, túi khí ô tô", en: "Application (p.47): weather balloon, car airbag" }, slide: [20, 21], tiet: 2,
         mucTieu: { vi: "Vận dụng phương trình trạng thái và phương trình Clapeyron giải thích, tính toán hiện tượng thực tế khi cả ba thông số thay đổi.", en: "Use the equations to explain and calculate real situations where all three variables change." },
         noiDung: { vi: "Bóng thám không: bán kính 10 m ở 0,3·10⁵ Pa, 200 K; bơm ở 1,02·10⁵ Pa, 300 K (hình vẽ đúng tỉ lệ); túi khí NaN₃ (phần thêm, liên môn Hoá học); các ứng dụng khác.", en: "Weather balloon: radius 10 m at 0.3 × 10⁵ Pa and 200 K; filled at 1.02 × 10⁵ Pa and 300 K (scale drawing); the NaN₃ airbag (extra, with chemistry); other uses." },
         sanPham: { vi: "Lời giải r₁ ≈ 7,6 m; túi khí: 2,31 mol N₂, ≈ 55,4 lít, p ≈ 1,21·10⁵ Pa.", en: "Answers r₁ ≈ 7.6 m; airbag: 2.31 mol of N₂, ≈ 55.4 L, p ≈ 1.21 × 10⁵ Pa." },
         toChuc: {
-          chuyenGiao: "GV chiếu bài bóng thám không và hình (slide 19, 5 phút): “Use your calculator for the cube root.”; bài túi khí (slide 20) giao nhóm khá hoặc về nhà nếu thiếu giờ.",
-          thucHien: "Học sinh viết V₁/V₂ = (p₂/p₁)(T₁/T₂), suy ra tỉ số bán kính bằng căn bậc ba; thảo luận vì sao bóng to dần khi bay lên.",
-          baoCao: "Một học sinh trình bày lời giải; học sinh khác nêu hai yếu tố tác dụng ngược nhau (p giảm, T giảm).",
-          ketLuan: "GV chốt: áp suất giảm mạnh hơn nhiệt độ nên bóng to ra; nêu ứng dụng của phương trình trạng thái (khí cầu, bình khí, đồ lặn, dự báo thời tiết)."
+          chuyenGiao: { vi: "GV chiếu bài bóng thám không và hình (slide 20, 5 phút): “Use your calculator for the cube root.”; bài túi khí (slide 21, phần thêm) giao nhóm khá hoặc về nhà nếu thiếu giờ.",
+            en: "T shows the weather balloon problem and the figure (slide 20, 5 minutes): “Use your calculator for the cube root.”; the airbag problem (slide 21, extra) is for stronger groups or for homework if time is short.",
+            noi: [["A weather balloon rises. What happens to the pressure and the temperature around it?", "Bóng thám không bay lên. Áp suất và nhiệt độ xung quanh thay đổi thế nào?"], ["Use your calculator for the cube root.", "Dùng máy tính để lấy căn bậc ba."]] },
+          thucHien: { vi: "Học sinh viết V₁/V₂ = (p₂/p₁)(T₁/T₂), suy ra tỉ số bán kính bằng căn bậc ba; thảo luận vì sao bóng to dần khi bay lên.",
+            en: "Ss write V₁/V₂ = (p₂/p₁)(T₁/T₂) and find the ratio of the radii with a cube root; they discuss why the balloon gets bigger as it rises." },
+          baoCao: { vi: "Một học sinh trình bày lời giải; học sinh khác nêu hai yếu tố tác dụng ngược nhau (p giảm, T giảm).",
+            en: "One S presents the solution; other Ss name the two opposite effects (p decreases, T decreases).",
+            noi: [["Which effect is stronger, the drop in pressure or the drop in temperature?", "Yếu tố nào mạnh hơn, áp suất giảm hay nhiệt độ giảm?"]] },
+          ketLuan: { vi: "GV chốt: áp suất giảm mạnh hơn nhiệt độ nên bóng to ra; nêu ứng dụng của phương trình trạng thái (khí cầu, bình khí, đồ lặn, dự báo thời tiết).",
+            en: "T concludes: the pressure falls more than the temperature, so the balloon expands; T names applications of the equation of state (balloons, gas tanks, diving equipment, weather forecasting).",
+            noi: [["The pressure falls more than the temperature, so the balloon gets bigger.", "Áp suất giảm mạnh hơn nhiệt độ nên bóng to ra."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [21, 24], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [22, 25], tiet: 2,
         mucTieu: { vi: "Hệ thống kiến thức, từ vựng; trả lời câu hỏi khởi động; giao sản phẩm số và chuẩn bị Bài 12.", en: "Sum up knowledge and vocabulary; answer the warm-up question; give the digital product and prepare Lesson 12." },
         noiDung: { vi: "Ghép thẻ 10 cặp thuật ngữ; phần Em đã học; nhiệm vụ về nhà (bảng tính 3 kiểm thử, bài tự ra, ghi rõ việc dùng AI).", en: "Match 10 term cards; What we have learnt; homework (spreadsheet with 3 tests, a self-made problem, how AI was used)." },
         sanPham: { vi: "Kết quả ghép thẻ; câu trả lời “khi nào dùng pV = nRT”; học sinh ghi nhiệm vụ về nhà.", en: "Matching results; the answer to “when do we use pV = nRT?”; homework written down." },
         toChuc: {
-          chuyenGiao: "GV tổ chức ghép thẻ (slide 21, 3 phút), chiếu tổng kết (slide 22, 2 phút) và nhiệm vụ về nhà (slide 23, 1 phút).",
-          thucHien: "Mỗi đội cử 1 bạn lên ghép thẻ, đọc to thuật ngữ; cả lớp trả lời lại câu hỏi bơm xe đạp.",
-          baoCao: "Đội nhanh và đúng nhất được khen; học sinh nêu ba trường hợp riêng của phương trình trạng thái.",
-          ketLuan: "GV tổng kết, nhắc tiêu chí chấm sản phẩm bảng tính, đăng vào nhóm lớp trước buổi sau; chào lớp (slide 24)."
+          chuyenGiao: { vi: "GV tổ chức ghép thẻ để kiểm tra nhanh từ vựng (slide 22, 3 phút), chiếu tổng kết (slide 23, 2 phút) và nhiệm vụ về nhà (slide 24, 1 phút); giao phiếu ra lớp.",
+            en: "T runs the card-matching game as a quick vocabulary check (slide 22, 3 minutes), shows the summary (slide 23, 2 minutes) and the homework (slide 24, 1 minute), and gives out the exit ticket.",
+            noi: [["Let's check the key words. Match the English words with their meanings.", "Cùng kiểm tra từ khoá. Ghép từ tiếng Anh với nghĩa."]] },
+          thucHien: { vi: "Mỗi đội cử 1 bạn lên ghép thẻ, đọc to thuật ngữ; cả lớp trả lời lại câu hỏi bơm xe đạp; học sinh viết phiếu ra lớp.",
+            en: "Each team sends one S to match the cards and read the terms aloud; the class answers the bicycle pump question again; Ss write the exit ticket.",
+            noi: [["Read the word aloud, please.", "Em đọc to từ đó nhé."]] },
+          baoCao: { vi: "Đội nhanh và đúng nhất được khen; học sinh nêu ba trường hợp riêng của phương trình trạng thái; nộp phiếu ra lớp.",
+            en: "The fastest correct team is praised; Ss name the three special cases of the equation of state and hand in the exit ticket.",
+            noi: [["What are the three special cases of the equation of state?", "Ba trường hợp riêng của phương trình trạng thái là gì?"]] },
+          ketLuan: { vi: "GV tổng kết, nhắc tiêu chí chấm sản phẩm bảng tính, đăng vào nhóm lớp trước buổi sau; chào lớp (slide 25).",
+            en: "T sums up, reminds Ss of the criteria for the spreadsheet product, which they post in the class group before the next lesson, and says goodbye (slide 25).",
+            noi: [["To sum up: p V over T is constant for a fixed mass of gas, and p V equals n R T.", "Tóm lại: với khối lượng khí xác định pV/T không đổi, và pV = nRT."], ["Post your spreadsheet in the class group. See you next time.", "Đăng bảng tính vào nhóm lớp. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -163,7 +322,7 @@ window.BAI_GIANG = {
         ["Work in pairs today.", "Hôm nay các em làm việc theo cặp."]
       ],
       tu: [["ideal gas", "/aɪˈdiːəl ɡæs/", "khí lí tưởng"], ["equation of state", "/ɪˈkweɪʒn əv steɪt/", "phương trình trạng thái"], ["state variable", "/steɪt ˈveəriəbl/", "thông số trạng thái"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 14, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Phương trình trạng thái (Hoạt động, Câu hỏi, Hoạt động 1–2 đều ở SGK tr.45; góc thí nghiệm mô phỏng – video; bài tập ví dụ) – slide 2–11. Tiết 2: II. Phương trình Clapeyron, hoạt động năng lực số/AI, luyện tập, vận dụng (SGK tr.47), củng cố – slide 12–24. Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, phiếu học tập, vận dụng) và PPTVL 12 (cách chuyển trạng thái khác, ứng dụng, câu trắc nghiệm)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 14, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Phương trình trạng thái (Hoạt động, Câu hỏi, Hoạt động 1–2 đều ở SGK tr.45; góc thí nghiệm mô phỏng – video; bài tập ví dụ) – slide 2–12. Tiết 2: II. Phương trình Clapeyron, hoạt động năng lực số/AI, luyện tập, vận dụng (SGK tr.47), củng cố – slide 13–25. Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, phiếu học tập, vận dụng) và PPTVL 12 (cách chuyển trạng thái khác, ứng dụng, câu trắc nghiệm)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -216,7 +375,45 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why do we need one model instead of two laws?", "Vì sao cần một mô hình thay cho hai định luật?", "Because in real life p, V and T often change together (vì thực tế cả ba thông số thường cùng thay đổi)."]],
       tu: [["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["model", "/ˈmɒdl/", "mô hình"], ["parameter", "/pəˈræmɪtə(r)/", "tham số"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 15–16, mô phỏng PhET ở slide 10 (kiểm thử p, V, T – NLd) và nhiệm vụ về nhà."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 16–17, mô phỏng PhET ở slide 11 (kiểm thử p, V, T – NLd) và nhiệm vụ về nhà."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["ideal gas", "khí lí tưởng", "A gas obeying the equation of state pV = nRT is known as an ideal gas."],
+            ["equation of state", "phương trình trạng thái", "We can use the equation of state to find the relationship between the pressure, volume and temperature of a fixed mass of gas."],
+            ["amount of substance", "lượng chất / số mol", "The amount of substance is an SI base quantity measured in moles."],
+            ["mole", "mol", "One mole of any substance contains a number of particles equal to the Avogadro constant."],
+            ["molar mass", "khối lượng mol", "The molar mass of nitrogen gas (N₂) is 28 g/mol."],
+            ["molar gas constant", "hằng số khí lí tưởng", "The molar gas constant, denoted by R, has a value of 8.31 J/(mol·K)."],
+            ["state parameter", "thông số trạng thái", "Pressure, volume and absolute temperature are the three state parameters of a fixed mass of gas."],
+            ["intermediate state", "trạng thái trung gian", "The change from the initial state to the final state can be modelled through an intermediate state."],
+            ["weather balloon", "bóng thám không", "A weather balloon is filled with a light gas to collect atmospheric data at high altitudes."],
+            ["compress", "nén", "When you compress the air inside a bicycle pump, its temperature usually increases."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “p₁V₁ chia T₁ bằng p₂V₂ chia T₂.”", en: "Useful language: “p one V one over T one equals p two V two over T two.”" },
+          { vi: "Mẫu câu: “Trước hết, ta ghi các thông số trạng thái lúc đầu và lúc sau, đổi nhiệt độ sang kelvin.”", en: "Useful language: “First, we write down the initial and final state parameters and convert the temperatures to kelvins.”" },
+          { vi: "Mẫu câu: “Số mol bằng khối lượng chia cho khối lượng mol: n = m/M.”", en: "Useful language: “The amount of substance equals the mass divided by the molar mass: n equals m over M.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: intermediate state, state parameter, molar gas constant.", "Nghe và nhắc lại: intermediate state, state parameter, molar gas constant."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “trạng thái trung gian”?", "Từ nào có nghĩa là “trạng thái trung gian”?", "Intermediate state."], ["What are the three state parameters of a gas?", "Ba thông số trạng thái của chất khí là gì?", "Pressure, volume and absolute temperature (áp suất, thể tích, nhiệt độ tuyệt đối)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["intermediate", "/ˌɪntəˈmiːdiət/", "trung gian"], ["parameter", "/pəˈræmɪtə/", "thông số"], ["molar", "/ˈməʊlə/", "(thuộc) mol"], ["substance", "/ˈsʌbstəns/", "chất"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (intermediate, parameter, molar); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 22: ideal gas, equation of state, state parameter, molar gas constant, molar mass). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Tài liệu dùng “state parameter” và “molar gas constant”; các slide của bài dùng “state variable” và “gas constant” – cùng nghĩa, nói cho học sinh biết cả hai cách gọi. Từ khoá lấy đúng bảng từ vựng Lesson 12.11 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -275,7 +472,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which row do you choose?", "Đội em chọn hàng số mấy?", "Any row. Answers: PRESSURE, TEMPERATURE, CHARLES, ABSOLUTE, VOLUME (đáp án các hàng)."], ["What do you think the keyword is?", "Em đoán từ khoá là gì?", "STATE (trạng thái)."]],
       lenh: [["Team one, choose a row.", "Đội một chọn hàng."], ["Spell the word, please.", "Em đánh vần từ đó nhé."]],
       tu: [["keyword", "/ˈkiːwɜːd/", "từ khoá"], ["absolute temperature", "/ˈæbsəluːt ˈtemprətʃə(r)/", "nhiệt độ tuyệt đối"]],
-      meo: "Trò chơi ôn Bài 9, Bài 10 (không có trong PowerPoint). Nếu thiếu thời gian, chỉ mở 2–3 hàng rồi đoán từ khoá."
+      meo: "Trò chơi ôn Bài 9, Bài 10 (không có trong PowerPoint). Nếu thiếu thời gian, chỉ mở 2–3 hàng rồi đoán từ khoá. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide từ vựng (slide 4, 4 phút) trong tiết 1; tiết 1 tăng từ 39 lên 43 phút (chưa tính góc thí nghiệm slide 11 – phần thêm) nên không phải cắt phút trò chơi."
     },
 
     /* ===== 6. I. Hoạt động tr.45 ===== */
@@ -443,7 +640,7 @@ window.BAI_GIANG = {
         ["Watch carefully. I will play it again.", "Quan sát kĩ. Thầy/cô sẽ chiếu lại."]
       ],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["pressure gauge", "/ˈpreʃə ɡeɪdʒ/", "áp kế"], ["hold constant", "/həʊld ˈkɒnstənt/", "giữ không đổi"], ["width", "/wɪdθ/", "bề rộng"]],
-      meo: "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật; phục vụ NLd (kiểm thử, điều chỉnh p, V, T để kết quả khớp phương trình). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng có dao động số liệu nên p·w/T chỉ gần bằng nhau; nên đợi số chỉ áp kế ổn định rồi mới đọc. Thầy thử trước thao tác kéo thành hộp và Hold Constant. Video (mới kiểm tra tiêu đề, kênh qua oEmbed) minh hoạ Hoạt động 2 tr.45 – quá trình đẳng tích; thầy xem trước để chọn đoạn chiếu. Không có mạng: bỏ slide này, dùng đồ thị slide 9.",
+      meo: "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật; phục vụ NLd (kiểm thử, điều chỉnh p, V, T để kết quả khớp phương trình). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng có dao động số liệu nên p·w/T chỉ gần bằng nhau; nên đợi số chỉ áp kế ổn định rồi mới đọc. Thầy thử trước thao tác kéo thành hộp và Hold Constant. Video (mới kiểm tra tiêu đề, kênh qua oEmbed) minh hoạ Hoạt động 2 tr.45 – quá trình đẳng tích; thầy xem trước để chọn đoạn chiếu. Không có mạng: bỏ slide này, dùng đồ thị slide 10.",
       them: true
     },
 
@@ -762,11 +959,11 @@ window.BAI_GIANG = {
           cap: [
             ["ideal gas", "khí lí tưởng"],
             ["equation of state", "phương trình trạng thái"],
-            ["state variable", "thông số trạng thái"],
+            ["state parameter", "thông số trạng thái"],
             ["isothermal", "đẳng nhiệt"],
             ["isobaric", "đẳng áp"],
             ["isochoric", "đẳng tích"],
-            ["gas constant", "hằng số khí"],
+            ["molar gas constant", "hằng số khí lí tưởng"],
             ["absolute temperature", "nhiệt độ tuyệt đối"],
             ["standard conditions", "điều kiện tiêu chuẩn"],
             ["molar mass", "khối lượng mol"]
@@ -777,7 +974,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which process has a constant volume?", "Quá trình nào có thể tích không đổi?", "Isochoric (đẳng tích)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"], ["Read the word aloud, please.", "Em đọc to từ đó nhé."]],
       tu: [["match", "/mætʃ/", "ghép, nối"]],
-      meo: "Mỗi đội cử 1 bạn lên ghép, đội nhanh nhất được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Mỗi đội cử 1 bạn lên ghép, đội nhanh nhất được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): trò chơi này là bước kiểm tra nhanh từ vựng cuối bài – 5 cặp lấy từ bảng từ vựng Lesson 12.11 (ideal gas, equation of state, state parameter, molar gas constant, molar mass); đổi “state variable”, “gas constant” thành cách gọi của tài liệu."
     },
 
     /* ===== 22. Tổng kết ===== */

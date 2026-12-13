@@ -34,10 +34,11 @@
    ra 1 523 năm (các trang lời giải 1 507 năm do làm tròn 1,2). Kí hiệu W_lk, E_b → E_lk, E_lkr (thống nhất Bài 22). Thay câu hộp quà động
    năng tương đối tính (ngoài chương trình 2018) bằng câu đếm neutron; sửa đáp án câu “tính chất không có”; thêm đáp án hoiGV hộp quà; thêm
    lenh cho 10 slide. Hình: vẽ lại đường cong trơn trong do-thi-do-phong-xa.svg (trước là đường gấp khúc trong khi lời giảng nói “đường cong
-   trơn”), cắt H₀/2 tại ≈ 37 s; thêm nang-luong-lien-ket-rieng.svg (slide 10), phan-hach-nhiet-hach.svg (slide 12). Thêm slide 14 thí nghiệm
+   trơn”), cắt H₀/2 tại ≈ 37 s; thêm nang-luong-lien-ket-rieng.svg (slide 11), phan-hach-nhiet-hach.svg (slide 13). Thêm slide 15 thí nghiệm
    (them): mô phỏng Walter Fendt “Law of radioactive decay” và video A Level Physics HQ đo T của ²³⁴ᵐPa (AulNVCMwLsk). Thêm khbd 9 hoạt động;
    chỉnh thời lượng còn 90 phút (tiết 1: 43, tiết 2: 47). Đã tính lại mọi phép tính (bảng E_lkr, 2,67 MeV, 17,6 MeV, 6,66 tháng, 1,5 tấn,
-   4,1·10⁹ kg, 206 phút, 1,46 lần, 4,886 MeV). */
+   4,1·10⁹ kg, 206 phút, 1,46 lần, 4,886 MeV).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl12-bai25",
   tomTat: "../#/bai/bai-25-bai-tap-ve-vat-li-hat-nhan",
@@ -48,7 +49,7 @@ window.BAI_GIANG = {
     thoiLuong: "2 tiết (90 phút) · tuần 33, 34 theo kế hoạch giáo dục",
     thietBi: {
       gv: [
-        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng Walter Fendt và video ở slide 14.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the Walter Fendt simulation and the video on slide 14." },
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng Walter Fendt và video ở slide 15.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the Walter Fendt simulation and the video on slide 15." },
         { vi: "Phiếu học tập 1–3 (6 bài tập SGK tr.121–122); bộ 16 thẻ khái niệm – định nghĩa cho trò chơi khởi động; thẻ A–D, thẻ xanh/đỏ (đúng/sai).", en: "Worksheets 1–3 (six textbook problems, pp. 121–122); 16 term/definition cards for the warm-up; A–D cards, green/red cards (true/false)." },
         { vi: "Tệp bảng tính mẫu (khối lượng hạt nhân – độ hụt khối; mô phỏng phân rã N, H theo t) để chiếu khi lớp không có máy.", en: "A sample spreadsheet (nuclear masses and mass defects; a decay simulation of N and H against t) to show if students have no devices." }
       ],
@@ -57,96 +58,258 @@ window.BAI_GIANG = {
         { vi: "Mỗi cặp một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) nếu nhà trường cho phép; tài khoản Padlet của lớp cho sơ đồ tư duy.", en: "One phone or computer with a spreadsheet per pair (if the school allows); the class Padlet for the mind map." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 3 – Lớp 12, Lesson 12.25) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ, học sinh đọc công thức và trình bày lời giải theo mẫu câu tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương Project 6 “Nuclear Power for Vietnam – A Structured Debate” (dùng số liệu nhiên liệu từ Bài 4 và câu 8 phiếu bài tập làm dữ kiện). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk; Ss read formulas aloud and present solutions with English sentence frames. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter Project 6 “Nuclear Power for Vietnam – A Structured Debate” (use the fuel figures from Problem 4 and worksheet question 8 as evidence). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 12.25, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "ionization", am: "/ˌaɪənaɪˈzeɪʃn/", nghia: "sự ion hóa", cau: "Alpha radiation causes intense ionization of the air molecules surrounding the radioactive source." },
+        { tu: "nuclear fission", am: "/ˈnjuːkliə ˈfɪʃn/", nghia: "phản ứng phân hạch", cau: "In a nuclear reactor, the nuclear fission of uranium-235 is triggered by the absorption of a slow neutron." },
+        { tu: "radioactive decay", am: "/ˌreɪdiəʊˈæktɪv dɪˈkeɪ/", nghia: "sự phân rã phóng xạ", cau: "Radioactive decay is a spontaneous process in which an unstable nucleus loses energy by emitting radiation." },
+        { tu: "radiotherapy", am: "/ˌreɪdiəʊˈθerəpi/", nghia: "xạ trị", cau: "Cobalt-60 is frequently used in hospitals as a radiation source for cancer radiotherapy." },
+        { tu: "half-life", am: "/ˈhɑːf laɪf/", nghia: "chu kì bán rã", cau: "The half-life of a radioactive isotope is the time required for half of its unstable nuclei to decay." },
+        { tu: "activity", am: "/ækˈtɪvəti/", nghia: "độ phóng xạ", cau: "The activity of the medical tracer decreases exponentially over time according to its decay constant." },
+        { tu: "isotope", am: "/ˈaɪsətəʊp/", nghia: "đồng vị", cau: "Carbon-14 is an isotope of carbon used in dating ancient organic materials." },
+        { tu: "nucleon number", am: "/ˈnjuːkliɒn ˈnʌmbə(r)/", nghia: "số nucleon (số khối)", cau: "In any nuclear reaction, the total nucleon number remains conserved before and after the interaction." },
+        { tu: "electrostatic repulsion", am: "/ɪˌlektrəʊˈstætɪk rɪˈpʌlʃn/", nghia: "lực đẩy tĩnh điện", cau: "An alpha particle fired at a gold foil experiences strong electrostatic repulsion from the gold nucleus." },
+        { tu: "radiocarbon dating", am: "/ˌreɪdiəʊˈkɑːbən ˈdeɪtɪŋ/", nghia: "xác định niên đại bằng carbon-14 (C-14)", cau: "Radiocarbon dating helps archaeologists estimate the age of ancient wooden artefacts." },
+        { tu: "nuclear reactor", am: "/ˈnjuːkliə riˈæktə(r)/", nghia: "lò phản ứng hạt nhân", cau: "A modern nuclear reactor converts the energy released from fission into electrical power." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Viết và giải thích phương trình phản ứng hạt nhân", en: "Writing and explaining a nuclear equation" }, mau: ["The total nucleon number is conserved: 235 + 1 = 144 + 89 + 3.", "The charge is conserved, so 92 = 56 + 36."] },
+          { chucNang: { vi: "Trình bày lời giải theo bước, nêu kết quả có đơn vị", en: "Presenting a solution step by step with a unit" }, mau: ["First, we change the half-life into seconds. Then we use H = λN.", "The age of the sample is about … years."] },
+          { chucNang: { vi: "Mô tả sự giảm theo thời gian", en: "Describing a decrease with time" }, mau: ["After two half-lives, the activity falls to a quarter of its initial value.", "The activity decreases exponentially with time."] },
+          { chucNang: { vi: "Giải thích nguyên nhân", en: "Explaining a cause" }, mau: ["The leaf falls because the alpha particles ionise the air, so the charge leaks away.", "The alpha particle is deflected because of the electrostatic repulsion from the nucleus."] }
+        ],
+        through: { vi: "Học sinh nói và viết tiếng Anh khi trình bày lời giải ví dụ trên bảng con, đọc chu kì bán rã từ đồ thị, nêu nhận xét khi đổi tham số trong bảng tính, giải thích câu đúng/sai và trả lời phiếu ra lớp.", en: "Ss produce English when they present the worked examples on mini-boards, read the half-life from a graph, describe what happens when they change a spreadsheet parameter, explain the true/false statements and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Bảo toàn số nucleon và điện tích trong phản ứng hạt nhân; độ hụt khối, năng lượng liên kết riêng, năng lượng phản ứng; định luật phóng xạ N = N₀·2^(−t/T), H = λN, T = ln 2/λ; ion hoá, lực đẩy tĩnh điện; ứng dụng: xạ trị ⁶⁰Co, xác định niên đại bằng C-14, nhiên liệu nhà máy điện.", en: "Conservation of nucleon number and charge in nuclear reactions; mass defect, binding energy per nucleon, reaction energy; the decay law N = N₀·2^(−t/T), H = λN, T = ln 2/λ; ionization, electrostatic repulsion; uses: ⁶⁰Co radiotherapy, radiocarbon dating, power plant fuel." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để trình bày lời giải theo bước, đọc công thức và giải thích nguyên nhân.", en: "Use the key words and the sentence frames in b) to present step-by-step solutions, read formulas aloud and explain causes." },
+        cognition: { vi: "Lập mô hình vật lí cho tình huống thực tiễn, chọn định luật, đổi đơn vị, kiểm tra độ hợp lí; ước lượng T từ số liệu ngẫu nhiên; kiểm chứng kết quả của bảng tính và chatbot.", en: "Build a physics model for a real situation, choose the law, change units and check that the answer is sensible; estimate T from random data; check spreadsheet and chatbot results." },
+        culture: { vi: "Lịch bảo dưỡng máy xạ trị ở bệnh viện; xác định tuổi cổ vật trong khảo cổ học; so sánh nhiên liệu urani với than đá khi bàn về năng lượng cho Việt Nam.", en: "Service schedules for hospital radiotherapy machines; dating ancient objects in archaeology; comparing uranium fuel with coal when discussing energy for Vietnam." }
+      },
+      phieu: {
+        tomTat: [
+          "The radioactive decay law: the activity H of a sample at time t is H = H₀·e^(−λt) = H₀·2^(−t/T), where H₀ is the initial activity and λ is the decay constant.",
+          "The half-life T of a radioactive nuclide is related to its decay constant by T = ln 2/λ ≈ 0.693/λ. The activity is H = λN.",
+          "In every nuclear reaction, the total nucleon number and the total charge are conserved."
+        ],
+        viDu: {
+          de: "A hospital radiotherapy machine uses a cobalt-60 source with a half-life of 5.3 years. To keep the doses precise, the beam must be recalibrated when the activity of the source has decreased by 7% from its initial value. Find the time in months from installing a new source to its first recalibration.",
+          buoc: [
+            "Step 1 – Identify the known values: T = 5.3 years; the activity decreases by 7%, so H/H₀ = 0.93.",
+            "Step 2 – Write the formula: H = H₀·2^(−t/T), so 0.93 = 2^(−t/5.3) and t = −T·log₂(0.93) = T·log₂(1/0.93).",
+            "Step 3 – Substitute and conclude: t = 5.3 × log₂(1/0.93) ≈ 5.3 × 0.105 ≈ 0.555 years ≈ 6.7 months. The first recalibration is needed about 6.7 months after installation."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "In any nuclear reaction, which quantity is always conserved?", chon: ["The number of protons", "The number of neutrons", "The total nucleon number", "The total mass"], dung: 2, dap: "C. The total nucleon number (and the total charge) is conserved. The numbers of protons and neutrons can change (β decay), and the total mass changes because energy is released or absorbed." },
+          { loai: "dungSai", de: "Iodine-131, used in nuclear medicine, has a half-life of 8.0 days. A sample contains N₀ nuclei of iodine-131.", y: [
+            { en: "After 16 days, a quarter of the original nuclei remain.", dung: true },
+            { en: "The activity of the sample stays constant because the half-life is constant.", dung: false },
+            { en: "The decay constant is λ = ln 2/T ≈ 0.087 per day.", dung: true },
+            { en: "After 24 days, only 12.5% of the nuclei have decayed.", dung: false }
+          ], dap: "a True: 16 days = 2T, N = N₀/4. b False: the activity H = λN decreases as N decreases. c True: λ = 0.693/8.0 ≈ 0.087 day⁻¹. d False: after 3T, 12.5% REMAIN, so 87.5% have decayed." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["ionization", "sự ion hóa"], ["half-life", "chu kì bán rã"], ["isotope", "đồng vị"], ["electrostatic repulsion", "lực đẩy tĩnh điện"]], dap: "1 – sự ion hóa; 2 – chu kì bán rã; 3 – đồng vị; 4 – lực đẩy tĩnh điện." },
+          { loai: "dien", de: "Fill in the blanks: The half-life of a radioactive nuclide is related to its decay constant by T = ______/λ. The activity of a sample decreases ______ with time. In a nuclear reaction, the total ______ number and the total charge are conserved.", dap: "ln 2; exponentially; nucleon." },
+          { loai: "tinh", de: "Radiocarbon dating: the carbon-14 activity per gram of a wooden artefact is 25% of that of living wood. The half-life of carbon-14 is 5,730 years. Estimate the age of the artefact.", dap: "H/H₀ = 0.25 = 2⁻², so t = 2T = 2 × 5,730 = 11,460 years ≈ 1.15 × 10⁴ years." },
+          { loai: "tinh", de: "A uranium-235 nucleus absorbs a neutron and undergoes fission, producing barium-144 (Z = 56), krypton-89 (Z = 36) and several free neutrons. Write the complete nuclear equation and find the number of free neutrons.", dap: "²³⁵₉₂U + ¹₀n → ¹⁴⁴₅₆Ba + ⁸⁹₃₆Kr + x ¹₀n. Nucleon number: 235 + 1 = 144 + 89 + x ⇒ x = 3. Charge: 92 + 0 = 56 + 36 ✓. Three free neutrons are emitted." },
+          { loai: "giaiThich", de: "A positively charged electroscope is placed near a strong alpha source. Explain why the gold leaf slowly falls back, although the source never touches the electroscope.", dap: "Alpha particles strongly ionise the air molecules near the source, producing positive ions and free electrons (negative ions). The positive electroscope attracts the negative charges, which land on it and neutralise its charge, and it repels the positive ions. As the charge on the electroscope decreases, the electrostatic repulsion between the leaf and the rod decreases, so the leaf falls." },
+          { loai: "tinh", de: "A nuclear power plant has an electrical output of 1,200 MW and an overall efficiency of 35%. It uses uranium-235 as fuel, and each fission releases 200 MeV. (a) Calculate the thermal power of the reactor. (b) Find the mass of uranium-235 used in one year (365 days). (1 eV = 1.60 × 10⁻¹⁹ J, N_A = 6.02 × 10²³ mol⁻¹, M = 235 g/mol.)", dap: "(a) P_th = 1,200/0.35 ≈ 3.43 × 10³ MW. (b) Energy in one year: E = 3.43 × 10⁹ W × 365 × 86,400 s ≈ 1.08 × 10¹⁷ J. Energy per fission: 200 × 10⁶ × 1.60 × 10⁻¹⁹ = 3.20 × 10⁻¹¹ J. Number of fissions: N = 1.08 × 10¹⁷/3.20 × 10⁻¹¹ ≈ 3.38 × 10²⁷. Mass: m = (N/N_A)·M ≈ (3.38 × 10²⁷/6.02 × 10²³) × 235 g ≈ 1.32 × 10⁶ g ≈ 1.32 × 10³ kg (about 1.3 tonnes)." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet 25 (Lesson 12.25), tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); giữ ví dụ mẫu ⁶⁰Co và 3 câu hỏi (đã kiểm tra: ví dụ ≈ 0,555 năm ≈ 6,7 tháng – bản gốc lặp “Step 1” hai lần, đã sắp lại 3 bước; câu phân hạch x = 3; câu nhà máy P_nhiệt ≈ 3,43·10³ MW, ≈ 1,32·10³ kg ²³⁵U/năm – số liệu hợp lí, không phải sửa); đổi kí hiệu độ phóng xạ A → H cho thống nhất SGK KNTT; ghi Z của Ba, Kr vào đề; thêm câu chọn đáp án, đúng/sai (¹³¹I), nối cột, điền khuyết và câu tính tuổi bằng C-14."
+      },
+      docCongThuc: [
+        ["N = N₀·2^(−t/T)", "N equals N nought times two to the minus t over T", "The number of nuclei left after a time t."],
+        ["H = H₀·e^(−λt)", "H equals H nought times e to the minus lambda t", "The activity decreases exponentially with time."],
+        ["T = ln 2/λ", "T equals l n two over lambda", "The half-life equals the natural log of two divided by the decay constant."],
+        ["H = λN", "H equals lambda N", "The activity equals the decay constant times the number of nuclei."],
+        ["t = T·log₂(N₀/N)", "t equals T times log base two of N nought over N", "The age of a sample from the fraction of nuclei left."],
+        ["1 MeV = 1.6 × 10⁻¹³ J", "one mega-electronvolt equals one point six times ten to the minus thirteen joules", "Changing nuclear energies into joules."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Viết đúng phương trình phản ứng hạt nhân bằng bảo toàn số nucleon và điện tích.", en: "Writes nuclear equations correctly using conservation of nucleon number and charge." },
+          { vi: "Vận dụng đúng định luật phóng xạ, T = ln 2/λ, H = λN; đổi đơn vị đúng; kết quả có đơn vị và hợp lí.", en: "Uses the decay law, T = ln 2/λ and H = λN correctly; changes units correctly; gives sensible results with units." },
+          { vi: "Giải thích hiện tượng (ion hoá không khí, lực đẩy tĩnh điện) và giải bài toán thực tiễn (xạ trị, niên đại, nhiên liệu).", en: "Explains phenomena (ionization of air, electrostatic repulsion) and solves real-life problems (radiotherapy, dating, fuel)." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: half-life, activity, isotope, nucleon number, ionization.", en: "Uses the key words correctly: half-life, activity, isotope, nucleon number, ionization." },
+          { vi: "Đọc đúng công thức (“T equals l n two over lambda”) và trình bày lời giải theo bước bằng mẫu câu.", en: "Reads formulas correctly (“T equals l n two over lambda”) and presents solutions step by step with the sentence frames." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết hệ thức giữa chu kì bán rã và hằng số phóng xạ, đọc to bằng tiếng Anh.", en: "Write the relationship between the half-life and the decay constant, and read it aloud in English." },
+          { vi: "Sau 3 chu kì bán rã, độ phóng xạ của mẫu còn bao nhiêu phần trăm?", en: "After 3 half-lives, what percentage of the initial activity is left?" },
+          { vi: "Viết nghĩa tiếng Việt của: activity, ionization, radiocarbon dating.", en: "Write the Vietnamese meaning of: activity, ionization, radiocarbon dating." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, năng lực số – AI và khởi động “Nhanh tay tinh mắt”", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, năng lực số – AI và khởi động “Nhanh tay tinh mắt”", en: "Warm-up" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Gợi lại các khái niệm của chương (phản ứng hạt nhân, lực hạt nhân, độ hụt khối, năng lượng liên kết, phân hạch, nhiệt hạch, phóng xạ, chu kì bán rã); trả lời câu hỏi mở đầu SGK tr.119.", en: "Recall the key terms of the chapter; answer the opening question on p. 119." },
-        noiDung: { vi: "Mục tiêu theo Phụ lục I; bảng năng lực số và AI; trò chơi ghép 8 cặp thẻ Anh – Việt.", en: "Objectives; digital skills and AI table; an 8-pair English–Vietnamese matching game." },
+        noiDung: { vi: "Mục tiêu theo Phụ lục I; bảng năng lực số và AI; bảng từ vựng 11 từ khoá (slide 4); trò chơi ghép 8 cặp thẻ Anh – Việt.", en: "Objectives; digital skills and AI table; the 11-word vocabulary list (slide 4); an 8-pair English–Vietnamese matching game." },
         sanPham: { vi: "8 cặp thẻ ghép đúng; câu trả lời “cần những kiến thức nào để giải bài tập hạt nhân”.", en: "Eight correct pairs; answers to “what do we need to solve nuclear physics problems?”." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu mục tiêu, năng lực số – AI (slide 1–3, 4 phút); chia 4 đội chơi ghép thẻ (slide 4): mỗi bạn lên một lần, lật hai thẻ.",
-          thucHien: "Học sinh lần lượt lên bảng ghép thẻ, đọc to thuật ngữ tiếng Anh.",
-          baoCao: "Đội ghép nhanh và đúng nhất được khen; học sinh trả lời câu hỏi “What is the difference between fission and fusion?”.",
-          ketLuan: "GV chốt 4 mảng kiến thức của chương (cấu trúc hạt nhân, phản ứng hạt nhân, năng lượng liên kết, phóng xạ) – đúng câu hỏi Mở đầu SGK."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu mục tiêu, năng lực số – AI (slide 1–3, 4 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); chia 4 đội chơi ghép thẻ nhanh (slide 5, 2 phút): mỗi đội ghép 2 cặp.",
+            en: "T greets the class and introduces the objectives and the digital skills and AI goals (slides 1–3, 4 minutes); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T divides the class into 4 teams for a quick card-matching game (slide 5, 2 minutes): each team matches 2 pairs.",
+            noi: [["Good morning, class. Today we solve problems on nuclear physics – the last lesson of the chapter.", "Chào cả lớp. Hôm nay chúng ta giải bài tập vật lí hạt nhân – bài cuối của chương."], ["Here is the vocabulary list. Take two minutes to read the third column.", "Đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Now, four teams. Each team matches two pairs of cards. Be quick!", "Bây giờ, bốn đội. Mỗi đội ghép hai cặp thẻ. Nhanh lên nhé!"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; đại diện các đội lần lượt lên bảng ghép thẻ, đọc to thuật ngữ tiếng Anh.",
+            en: "Ss read the vocabulary list and repeat the words after T; team representatives take turns to come to the board, match the cards and read the English terms aloud.",
+            noi: [["Listen and repeat: ionization, electrostatic repulsion, radiocarbon dating.", "Nghe và nhắc lại: ionization, electrostatic repulsion, radiocarbon dating."], ["Read the word aloud when you match it.", "Đọc to từ khi em ghép thẻ."]] },
+          baoCao: { vi: "Đội ghép nhanh và đúng nhất được khen; học sinh trả lời câu hỏi “What is the difference between fission and fusion?”.",
+            en: "The fastest team with all pairs correct is praised; Ss answer the question “What is the difference between fission and fusion?”.",
+            noi: [["What is the difference between fission and fusion?", "Phân hạch và nhiệt hạch khác nhau thế nào?"]] },
+          ketLuan: { vi: "GV chốt 4 mảng kiến thức của chương (cấu trúc hạt nhân, phản ứng hạt nhân, năng lượng liên kết, phóng xạ) – đúng câu hỏi Mở đầu SGK.",
+            en: "T sums up the four areas of the chapter (nuclear structure, nuclear reactions, binding energy, radioactivity), which answers the opening question in the textbook.",
+            noi: [["To solve nuclear problems, we need four areas: structure, reactions, binding energy and radioactivity.", "Để giải bài tập hạt nhân, ta cần bốn mảng: cấu trúc, phản ứng, năng lượng liên kết và phóng xạ."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức: hệ thống hoá công thức và một số lưu ý khi giải bài tập", en: "Key formulas and problem-solving tips" }, slide: [5, 6], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức: hệ thống hoá công thức và một số lưu ý khi giải bài tập", en: "Key formulas and problem-solving tips" }, slide: [6, 7], tiet: 1,
         mucTieu: { vi: "Hệ thống hoá công thức về cấu trúc hạt nhân, năng lượng liên kết, phản ứng hạt nhân, phóng xạ; phân biệt bài tập định tính, định lượng, thực tiễn và các bước giải.", en: "Organise the formulas of the chapter; tell qualitative, quantitative and real-life problems apart; learn the solving steps." },
         noiDung: { vi: "Bảng công thức (Δm, E_lk, E_lkr, E phản ứng, N = N₀·2^(−t/T), H = λN); đổi đơn vị MeV – J, Ci – Bq, năm – giây; mục I SGK tr.119.", en: "The formula table; unit conversions; section I on p. 119." },
         sanPham: { vi: "Bảng công thức trong vở (khung sơ đồ tư duy); câu trả lời “sau 3T còn 12,5%”.", en: "The formula table in notebooks; the answer “12.5% after 3T”." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng công thức (slide 5), yêu cầu “Copy this table into your notebook.”; giao học sinh tự đọc mục I SGK tr.119 rồi nêu ba loại bài tập (slide 6).",
-          thucHien: "Học sinh chép bảng, trả lời câu hỏi nhanh; đọc SGK 2 phút, thảo luận cặp.",
-          baoCao: "Học sinh nêu ba loại bài tập và các bước giải; lớp bổ sung.",
-          ketLuan: "GV chốt các bước: đọc kĩ – tóm tắt, đổi đơn vị – chọn công thức – tính – kiểm tra đơn vị và độ hợp lí."
+          chuyenGiao: { vi: "GV chiếu bảng công thức (slide 6), yêu cầu “Copy this table into your notebook.”; giao học sinh tự đọc mục I SGK tr.119 rồi nêu ba loại bài tập (slide 7).",
+            en: "T shows the formula table (slide 6) and says “Copy this table into your notebook.”; T asks Ss to read section I on textbook p. 119 and name the three types of problems (slide 7).",
+            noi: [["Copy this table into your notebook.", "Chép bảng này vào vở."], ["Read section one on page 119. What are the three types of problems?", "Đọc mục I trang 119. Ba loại bài tập là gì?"]] },
+          thucHien: { vi: "Học sinh chép bảng, trả lời câu hỏi nhanh; đọc SGK 2 phút, thảo luận cặp.",
+            en: "Ss copy the table and answer the quick questions; they read the textbook for 2 minutes and discuss in pairs.",
+            noi: [["After three half-lives, what fraction is left?", "Sau ba chu kì bán rã còn lại bao nhiêu phần?"]] },
+          baoCao: { vi: "Học sinh nêu ba loại bài tập và các bước giải; lớp bổ sung.",
+            en: "Ss name the three types of problems and the solving steps; the class adds to the answers.",
+            noi: [["Who can name the three types?", "Em nào nêu được ba loại?"]] },
+          ketLuan: { vi: "GV chốt các bước: đọc kĩ – tóm tắt, đổi đơn vị – chọn công thức – tính – kiểm tra đơn vị và độ hợp lí.",
+            en: "T finalises the steps: read carefully – list the data and change units – choose the formula – calculate – check the units and whether the answer is sensible.",
+            noi: [["Always check the unit and ask: is my answer sensible?", "Luôn kiểm tra đơn vị và tự hỏi: kết quả có hợp lí không?"]] }
         } },
-      { ten: { vi: "Luyện tập 1: ba bài tập ví dụ (định tính, phương trình phân hạch, thực tiễn ⁶⁰Co)", en: "Worked examples" }, slide: [7, 9], tiet: 1,
+      { ten: { vi: "Luyện tập 1: ba bài tập ví dụ (định tính, phương trình phân hạch, thực tiễn ⁶⁰Co)", en: "Worked examples" }, slide: [8, 10], tiet: 1,
         mucTieu: { vi: "Giải thích hiện tượng tĩnh điện kế mất điện tích; viết phương trình phân hạch bằng định luật bảo toàn số khối, điện tích; lập lịch bảo dưỡng máy xạ trị bằng định luật phóng xạ.", en: "Explain the electroscope; write a fission equation; make a service schedule with the decay law." },
         noiDung: { vi: "Ví dụ 1, 2, 3 SGK (tr.119–120): ion hoá không khí; x = 2, y = 6; t_bd ≈ 6,7 tháng, thay nguồn sau 5,3 năm.", en: "Examples 1–3: ionised air; x = 2, y = 6; service ≈ 6.7 months, replace after 5.3 years." },
         sanPham: { vi: "Lời giải 3 ví dụ của các nhóm; đáp án câu hỏi nhanh 25%.", en: "Group solutions to the three examples; the quick answer 25%." },
         toChuc: {
-          chuyenGiao: "GV chia 6 nhóm: nhóm 1, 2 – Ví dụ 1; nhóm 3, 4 – Ví dụ 2; nhóm 5, 6 – Ví dụ 3; giải 4 phút, không xem lời giải SGK.",
-          thucHien: "Nhóm thảo luận, viết lời giải lên bảng con; GV hỗ trợ bằng câu hỏi gợi mở tiếng Anh ngắn.",
-          baoCao: "Mỗi ví dụ một nhóm trình bày (slide 7–9), nhóm cùng ví dụ nhận xét; lớp giơ thẻ chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt phương pháp: loại trừ giả thuyết (Ví dụ 1); hai ẩn – hai định luật bảo toàn (Ví dụ 2); làm tròn xuống để an toàn (Ví dụ 3)."
+          chuyenGiao: { vi: "GV chia 6 nhóm: nhóm 1, 2 – Ví dụ 1; nhóm 3, 4 – Ví dụ 2; nhóm 5, 6 – Ví dụ 3; giải 4 phút, không xem lời giải SGK.",
+            en: "T divides the class into 6 groups: groups 1 and 2 – Example 1; groups 3 and 4 – Example 2; groups 5 and 6 – Example 3; they have 4 minutes and must not look at the textbook solutions.",
+            noi: [["Groups one and two, Example 1; groups three and four, Example 2; groups five and six, Example 3.", "Nhóm một, hai làm Ví dụ 1; nhóm ba, bốn làm Ví dụ 2; nhóm năm, sáu làm Ví dụ 3."], ["You have four minutes. Don't look at the solutions in the book.", "Các em có bốn phút. Không xem lời giải trong sách."]] },
+          thucHien: { vi: "Nhóm thảo luận, viết lời giải lên bảng con; GV hỗ trợ bằng câu hỏi gợi mở tiếng Anh ngắn.",
+            en: "Groups discuss and write their solutions on mini-boards; T helps with short English guiding questions.",
+            noi: [["What is conserved in this reaction?", "Trong phản ứng này, đại lượng nào được bảo toàn?"], ["What fraction of the activity is left?", "Độ phóng xạ còn lại bao nhiêu phần?"]] },
+          baoCao: { vi: "Mỗi ví dụ một nhóm trình bày (slide 8–10), nhóm cùng ví dụ nhận xét; lớp giơ thẻ chọn đáp án câu hỏi nhanh.",
+            en: "One group presents each example (slides 8–10) and the other group with the same example comments; the class holds up cards to answer the quick question.",
+            noi: [["Group two, do you agree with group one?", "Nhóm hai có đồng ý với nhóm một không?"]] },
+          ketLuan: { vi: "GV chốt phương pháp: loại trừ giả thuyết (Ví dụ 1); hai ẩn – hai định luật bảo toàn (Ví dụ 2); làm tròn xuống để an toàn (Ví dụ 3).",
+            en: "T sums up the methods: rule out hypotheses (Example 1); two unknowns – two conservation laws (Example 2); round down to be safe (Example 3).",
+            noi: [["Two unknowns need two equations: conserve the nucleon number and the charge.", "Hai ẩn cần hai phương trình: bảo toàn số nucleon và điện tích."]] }
         } },
-      { ten: { vi: "Luyện tập 2: năng lượng liên kết, năng lượng phản ứng; bảng phân hạch – nhiệt hạch dạng số (1.3.NC1a, 3.1.NC1a)", en: "Binding energy, reaction energy, fission and fusion" }, slide: [10, 12], tiet: 1,
+      { ten: { vi: "Luyện tập 2: năng lượng liên kết, năng lượng phản ứng; bảng phân hạch – nhiệt hạch dạng số (1.3.NC1a, 3.1.NC1a)", en: "Binding energy, reaction energy, fission and fusion" }, slide: [11, 13], tiet: 1,
         mucTieu: { vi: "Tính độ hụt khối, năng lượng liên kết riêng và so sánh độ bền bằng bảng tính (1.3.NC1a, NLc); xác định phản ứng toả hay thu năng lượng; xây dựng bảng so sánh phân hạch – nhiệt hạch dạng số (3.1.NC1a).", en: "Calculate mass defects and binding energy per nucleon in a spreadsheet; decide whether energy is released or absorbed; build a digital fission–fusion table." },
         noiDung: { vi: "Bảng ⁴He, ¹²C, ⁵⁶Fe, ²³⁵U; đồ thị E_lkr theo A; phản ứng α + ²⁷Al (thu 2,67 MeV), ²H + ³H (toả 17,6 MeV); sơ đồ và bảng phân hạch – nhiệt hạch.", en: "The table for ⁴He, ¹²C, ⁵⁶Fe, ²³⁵U; the E_lkr–A graph; α + ²⁷Al (absorbs 2.67 MeV), ²H + ³H (releases 17.6 MeV); the fission–fusion diagram and table." },
         sanPham: { vi: "Bảng tính của nhóm (Δm, E_lk, E_lkr); kết luận ⁵⁶Fe bền nhất; đáp án 17,6 MeV; tệp bảng so sánh dùng chung.", en: "Each group's spreadsheet; the conclusion that ⁵⁶Fe is the most stable; the answer 17.6 MeV; the shared comparison table." },
         toChuc: {
-          chuyenGiao: "GV giao: “Each group types the table into a spreadsheet and checks one row by hand.” (slide 10); giao 2 bài năng lượng phản ứng theo cặp (slide 11); chiếu sơ đồ, bảng phân hạch – nhiệt hạch và giao nhiệm vụ số (slide 12).",
-          thucHien: "Nhóm nhập công thức, kéo xuống, tự tính tay một dòng; cặp tính m_trước − m_sau; nhóm tạo bảng trong Google Docs/Sheets.",
-          baoCao: "Nhóm đọc E_lkr và chỉ hạt nhân bền nhất trên đồ thị; lớp chọn đáp án câu 17,6 MeV.",
-          ketLuan: "GV chốt: E_lkr càng lớn càng bền; m_trước > m_sau thì toả năng lượng; nhiệt hạch toả nhiều năng lượng trên mỗi nucleon hơn phân hạch. Hết tiết 1; phần dòng thêm của bảng làm ở nhà."
+          chuyenGiao: { vi: "GV giao: “Each group types the table into a spreadsheet and checks one row by hand.” (slide 11); giao 2 bài năng lượng phản ứng theo cặp (slide 12); chiếu sơ đồ, bảng phân hạch – nhiệt hạch và giao nhiệm vụ số (slide 13).",
+            en: "T gives the task: “Each group types the table into a spreadsheet and checks one row by hand.” (slide 11); gives two reaction-energy problems to pairs (slide 12); shows the fission–fusion diagram and table and gives the digital task (slide 13).",
+            noi: [["Each group types the table into a spreadsheet and checks one row by hand.", "Mỗi nhóm nhập bảng vào bảng tính và tự tính tay một dòng để kiểm tra."]] },
+          thucHien: { vi: "Nhóm nhập công thức, kéo xuống, tự tính tay một dòng; cặp tính m_trước − m_sau; nhóm tạo bảng trong Google Docs/Sheets.",
+            en: "Groups enter the formulas, fill them down and check one row by hand; pairs calculate m_before − m_after; groups make the table in Google Docs/Sheets.",
+            noi: [["Is the mass before greater than the mass after?", "Khối lượng trước có lớn hơn khối lượng sau không?"]] },
+          baoCao: { vi: "Nhóm đọc E_lkr và chỉ hạt nhân bền nhất trên đồ thị; lớp chọn đáp án câu 17,6 MeV.",
+            en: "Groups read out E_lkr and point to the most stable nucleus on the graph; the class chooses the answer 17.6 MeV.",
+            noi: [["Which nucleus is the most stable? Point to it on the graph.", "Hạt nhân nào bền nhất? Chỉ trên đồ thị."]] },
+          ketLuan: { vi: "GV chốt: E_lkr càng lớn càng bền; m_trước > m_sau thì toả năng lượng; nhiệt hạch toả nhiều năng lượng trên mỗi nucleon hơn phân hạch. Hết tiết 1; phần dòng thêm của bảng làm ở nhà.",
+            en: "T concludes: the larger E_lkr, the more stable the nucleus; if m_before > m_after, energy is released; fusion releases more energy per nucleon than fission. End of period 1; the extra rows of the table are done at home.",
+            noi: [["The larger the binding energy per nucleon, the more stable the nucleus.", "Năng lượng liên kết riêng càng lớn, hạt nhân càng bền."]] }
         } },
-      { ten: { vi: "Luyện tập 3: Phiếu học tập 1 (Bài 1, 2) và thí nghiệm định luật phóng xạ", en: "Worksheet 1 and the decay-law experiment" }, slide: [13, 14], tiet: 2,
+      { ten: { vi: "Luyện tập 3: Phiếu học tập 1 (Bài 1, 2) và thí nghiệm định luật phóng xạ", en: "Worksheet 1 and the decay-law experiment" }, slide: [14, 15], tiet: 2,
         mucTieu: { vi: "Giải thích sự lệch hướng hạt α bằng lực đẩy tĩnh điện; vẽ đồ thị H theo t và ước lượng chu kì bán rã từ Bảng 25.1; thấy tính ngẫu nhiên của phân rã qua mô phỏng và thí nghiệm thật (5.2.NC1b, NLd).", en: "Explain alpha scattering; plot H against t and estimate the half-life; see the randomness of decay in a simulation and a real experiment." },
         noiDung: { vi: "Bài 1, 2 SGK tr.121; đồ thị Bảng 25.1 (T ≈ 35–40 s); mô phỏng 1 000 hạt nhân (T = 20 s); video đo chu kì bán rã ²³⁴ᵐPa.", en: "Problems 1–2 on p. 121; the Table 25.1 graph (T ≈ 35–40 s); the 1,000-nucleus simulation; the ²³⁴ᵐPa video." },
         sanPham: { vi: "Đáp án C (Bài 1); đồ thị trên giấy kẻ ô và T ước lượng; số hạt còn lại ở 20 s, 40 s, 60 s so với dự đoán 500, 250, 125.", en: "Answer C; the graph and the estimated T; the numbers left at 20, 40, 60 s compared with 500, 250, 125." },
         toChuc: {
-          chuyenGiao: "GV phát Phiếu học tập 1, yêu cầu “Draw the graph on graph paper in two minutes.” (slide 13); slide 14: yêu cầu dự đoán số hạt còn lại trước khi chạy mô phỏng.",
-          thucHien: "Học sinh làm cá nhân Bài 1, vẽ đồ thị Bài 2; một học sinh lên máy bấm Pause ở 20 s, 40 s, 60 s; cả lớp ghi số liệu; xem video.",
-          baoCao: "Học sinh đọc T ước lượng từ đồ thị; so sánh số liệu mô phỏng với dự đoán.",
-          ketLuan: "GV chốt: phân rã có tính ngẫu nhiên nên số liệu đo lệch khỏi đường lí thuyết → chỉ ước lượng được T; khi đo thật phải trừ phông nền."
+          chuyenGiao: { vi: "GV phát Phiếu học tập 1, yêu cầu “Draw the graph on graph paper in two minutes.” (slide 14); slide 15: yêu cầu dự đoán số hạt còn lại trước khi chạy mô phỏng.",
+            en: "T hands out Worksheet 1 and says “Draw the graph on graph paper in two minutes.” (slide 14); on slide 15, T asks Ss to predict the number of nuclei left before running the simulation.",
+            noi: [["Draw the graph on graph paper in two minutes.", "Vẽ đồ thị trên giấy kẻ ô trong hai phút."], ["Predict: how many nuclei are left after twenty, forty and sixty seconds?", "Dự đoán: còn bao nhiêu hạt nhân sau hai mươi, bốn mươi và sáu mươi giây?"]] },
+          thucHien: { vi: "Học sinh làm cá nhân Bài 1, vẽ đồ thị Bài 2; một học sinh lên máy bấm Pause ở 20 s, 40 s, 60 s; cả lớp ghi số liệu; xem video.",
+            en: "Ss do Problem 1 individually and plot the graph for Problem 2; one S presses Pause at 20 s, 40 s and 60 s; the class records the data and watches the video.",
+            noi: [["Press pause now. Read the number of nuclei left.", "Bấm tạm dừng. Đọc số hạt nhân còn lại."]] },
+          baoCao: { vi: "Học sinh đọc T ước lượng từ đồ thị; so sánh số liệu mô phỏng với dự đoán.",
+            en: "Ss read the estimated T from their graphs and compare the simulation data with their predictions.",
+            noi: [["From your graph, what is the half-life?", "Theo đồ thị của em, chu kì bán rã là bao nhiêu?"]] },
+          ketLuan: { vi: "GV chốt: phân rã có tính ngẫu nhiên nên số liệu đo lệch khỏi đường lí thuyết → chỉ ước lượng được T; khi đo thật phải trừ phông nền.",
+            en: "T concludes: radioactive decay is random, so measured data scatter around the theoretical curve → we can only estimate T; in real measurements we must subtract the background count.",
+            noi: [["Radioactive decay is random, so we can only estimate the half-life.", "Phân rã phóng xạ có tính ngẫu nhiên nên ta chỉ ước lượng được chu kì bán rã."]] }
         } },
-      { ten: { vi: "Luyện tập 4: Phiếu học tập 2, 3 (Bài 3–6: tuổi gỗ cổ, nhiên liệu nhà máy, chiếu xạ, FDG)", en: "Worksheets 2 and 3" }, slide: [15, 18], tiet: 2,
+      { ten: { vi: "Luyện tập 4: Phiếu học tập 2, 3 (Bài 3–6: tuổi gỗ cổ, nhiên liệu nhà máy, chiếu xạ, FDG)", en: "Worksheets 2 and 3" }, slide: [16, 19], tiet: 2,
         mucTieu: { vi: "Vận dụng định luật phóng xạ xác định tuổi cổ vật; tính khối lượng nhiên liệu, lượng than tương đương; giải bài toán thực tiễn chiếu xạ và dược chất phóng xạ.", en: "Use the decay law to date old wood; calculate fuel and coal masses; solve real-life irradiation and radioactive drug problems." },
         noiDung: { vi: "Bài 3–6 SGK tr.121–122: t ≈ 1,52·10³ năm; 1,5 tấn ²³⁵U, 4,1·10⁹ kg than; 206 phút; proton, nhiều hơn 46%.", en: "Problems 3–6: about 1,520 years; 1.5 t of ²³⁵U, 4.1 × 10⁹ kg of coal; 206 minutes; a proton, 46% more." },
         sanPham: { vi: "Lời giải Phiếu học tập 2, 3 của các nhóm; đáp án câu trắc nghiệm FDG.", en: "Group solutions to Worksheets 2 and 3; the FDG quiz answer." },
         toChuc: {
-          chuyenGiao: "GV chia lớp: nửa lớp Phiếu 2 (Bài 3, 4), nửa lớp Phiếu 3 (Bài 5, 6); thời gian 10 phút; nhắc đổi đơn vị (phút → giây, năm → giây) và chia cho hiệu suất.",
-          thucHien: "Nhóm giải vào phiếu, dùng máy tính cầm tay; GV đi quanh lớp, nhắc lỗi đếm tháng (29 tháng) và chiều tỉ lệ (nguồn yếu → chiếu lâu hơn).",
-          baoCao: "Mỗi bài một nhóm trình bày (slide 15–18); nhóm khác đối chiếu kết quả.",
-          ketLuan: "GV chốt đáp số, nhấn mạnh kiểm tra độ hợp lí (tuổi gỗ ≈ 1 500 năm; 1,5 tấn urani thay 4 triệu tấn than; người tiêm sau cần nhiều thuốc hơn)."
+          chuyenGiao: { vi: "GV chia lớp: nửa lớp Phiếu 2 (Bài 3, 4), nửa lớp Phiếu 3 (Bài 5, 6); thời gian 10 phút; nhắc đổi đơn vị (phút → giây, năm → giây) và chia cho hiệu suất.",
+            en: "T divides the class: half the class does Worksheet 2 (Problems 3 and 4), the other half Worksheet 3 (Problems 5 and 6); they have 10 minutes; T reminds Ss to change units (minutes → seconds, years → seconds) and to divide by the efficiency.",
+            noi: [["This half does Worksheet 2, that half does Worksheet 3. You have ten minutes.", "Nửa lớp này làm Phiếu 2, nửa lớp kia làm Phiếu 3. Các em có mười phút."], ["Remember to change years into seconds and to divide by the efficiency.", "Nhớ đổi năm ra giây và chia cho hiệu suất."]] },
+          thucHien: { vi: "Nhóm giải vào phiếu, dùng máy tính cầm tay; GV đi quanh lớp, nhắc lỗi đếm tháng (29 tháng) và chiều tỉ lệ (nguồn yếu → chiếu lâu hơn).",
+            en: "Groups solve the problems on the worksheets with calculators; T walks around and points out mistakes in counting months (29 months) and in the direction of the ratio (a weaker source → a longer exposure).",
+            noi: [["Count the months again. Is it 29 or 30?", "Đếm lại số tháng. Là 29 hay 30?"]] },
+          baoCao: { vi: "Mỗi bài một nhóm trình bày (slide 16–19); nhóm khác đối chiếu kết quả.",
+            en: "One group presents each problem (slides 16–19); the other groups compare their results.",
+            noi: [["Compare your answer with this group. Are they the same?", "So sánh đáp số của em với nhóm này. Có giống nhau không?"]] },
+          ketLuan: { vi: "GV chốt đáp số, nhấn mạnh kiểm tra độ hợp lí (tuổi gỗ ≈ 1 500 năm; 1,5 tấn urani thay 4 triệu tấn than; người tiêm sau cần nhiều thuốc hơn).",
+            en: "T confirms the answers and stresses checking whether they are sensible (the wood is about 1,500 years old; 1.5 t of uranium replaces 4 million tonnes of coal; the patient injected later needs more of the drug).",
+            noi: [["Is your answer sensible? 1.5 tonnes of uranium replaces about 4 million tonnes of coal.", "Đáp số có hợp lí không? 1,5 tấn urani thay cho khoảng 4 triệu tấn than."]] }
         } },
-      { ten: { vi: "Luyện tập 5: trắc nghiệm “Hộp quà hạt nhân” và bài nâng cao", en: "Mystery boxes and an extra challenge" }, slide: [19, 20], tiet: 2,
+      { ten: { vi: "Luyện tập 5: trắc nghiệm “Hộp quà hạt nhân” và bài nâng cao", en: "Mystery boxes and an extra challenge" }, slide: [20, 21], tiet: 2,
         mucTieu: { vi: "Củng cố kiến thức cả chương ở mức nhận biết, thông hiểu; vận dụng bảo toàn động lượng trong phân rã α (nâng cao).", en: "Practise the whole chapter; use momentum conservation in alpha decay (extra)." },
         noiDung: { vi: "7 câu trắc nghiệm trong hộp quà; bài phân rã α của ²²⁶Ra (4,89 MeV).", en: "Seven quiz questions; the alpha decay of ²²⁶Ra (4.89 MeV)." },
         sanPham: { vi: "Điểm các đội; lời giải bài nâng cao.", en: "Team scores; the solution of the extra problem." },
         toChuc: {
-          chuyenGiao: "GV tổ chức trò chơi 4 đội (slide 19), mỗi câu 15 giây; slide 20 dành cho học sinh khá giỏi hoặc giao về nhà.",
-          thucHien: "Đội chọn hộp, thảo luận, trả lời; học sinh khá giỏi làm bài nâng cao.",
-          baoCao: "Đội trả lời tiếng Anh được 2 điểm; một học sinh trình bày bài nâng cao.",
-          ketLuan: "GV sửa lỗi hay gặp: nhầm đồng vị (cùng Z, khác số neutron); chọn 0,0865 MeV (chỉ là động năng hạt nhân con)."
+          chuyenGiao: { vi: "GV tổ chức trò chơi 4 đội (slide 20), mỗi câu 15 giây; slide 21 dành cho học sinh khá giỏi hoặc giao về nhà.",
+            en: "T runs the game with 4 teams (slide 20), 15 seconds per question; slide 21 is for stronger Ss or for homework.",
+            noi: [["Choose a box. You have fifteen seconds for each question.", "Chọn một hộp. Mỗi câu các em có mười lăm giây."]] },
+          thucHien: { vi: "Đội chọn hộp, thảo luận, trả lời; học sinh khá giỏi làm bài nâng cao.",
+            en: "Teams choose a box, discuss and answer; stronger Ss do the extra problem.",
+            noi: [["Discuss with your team, then give one answer.", "Thảo luận với đội, rồi đưa ra một đáp án."]] },
+          baoCao: { vi: "Đội trả lời tiếng Anh được 2 điểm; một học sinh trình bày bài nâng cao.",
+            en: "A team answering in English scores 2 points; one S presents the extra problem.",
+            noi: [["Answer in English to get two points.", "Trả lời bằng tiếng Anh được hai điểm."]] },
+          ketLuan: { vi: "GV sửa lỗi hay gặp: nhầm đồng vị (cùng Z, khác số neutron); chọn 0,0865 MeV (chỉ là động năng hạt nhân con).",
+            en: "T corrects common mistakes: confusing isotopes (same Z, different numbers of neutrons); choosing 0.0865 MeV (which is only the kinetic energy of the daughter nucleus).",
+            noi: [["Isotopes have the same proton number but different neutron numbers.", "Đồng vị có cùng số proton nhưng khác số neutron."]] }
         } },
-      { ten: { vi: "Vận dụng: mô phỏng phân rã bằng bảng tính và kiểm chứng tuổi cổ vật bằng chatbot (5.2.NC1b, AI – NLc, NLd)", en: "Application: decay simulation and checking an age with a chatbot" }, slide: [21, 21], tiet: 2,
+      { ten: { vi: "Vận dụng: mô phỏng phân rã bằng bảng tính và kiểm chứng tuổi cổ vật bằng chatbot (5.2.NC1b, AI – NLc, NLd)", en: "Application: decay simulation and checking an age with a chatbot" }, slide: [22, 22], tiet: 2,
         mucTieu: { vi: "Dùng bảng tính mô phỏng N, H theo t và kiểm thử tham số N₀, λ (NLd); dùng công cụ tính số để xác định tuổi (5.2.NC1b); trình bày quy trình dữ liệu của AI và kiểm chứng kết quả của chatbot (NLc).", en: "Simulate N and H against t in a spreadsheet and test N₀ and λ; find an age with a digital tool; describe how AI handles data and check a chatbot's answer." },
         noiDung: { vi: "Công thức `=$F$1*EXP(-$F$2*A2)`, đồ thị H theo t; tăng gấp đôi N₀, λ; `=5730*LOG(N0/N,2)`; so sánh lời giải chatbot với Bài 3.", en: "The EXP formula and graph; doubling N₀ and λ; the LOG formula; comparing a chatbot's answer with Problem 3." },
         sanPham: { vi: "Bảng tính và nhận xét khi đổi tham số; kết quả kiểm chứng (đúng/sai, nguyên nhân).", en: "The spreadsheet and notes on changing parameters; the checking result (right or wrong, and why)." },
         toChuc: {
-          chuyenGiao: "GV hướng dẫn 4 bước (slide 21), yêu cầu “Work in pairs on one computer or phone.”; lớp không có máy thì GV chiếu bảng tính mẫu.",
-          thucHien: "Cặp nhập công thức, đổi N₀ rồi λ, ghi nhận xét; nếu có điều kiện, hỏi chatbot Bài 3 và đối chiếu.",
-          baoCao: "Cặp đọc nhận xét: “λ gấp đôi thì T giảm một nửa”; chỉ ra chỗ chatbot làm tròn khác.",
-          ketLuan: "GV chốt: AI và bảng tính hỗ trợ tính toán, nhưng dữ liệu vào sai thì kết quả sai – luôn kiểm chứng bằng kiến thức vật lí. Phần chatbot có thể làm ở nhà."
+          chuyenGiao: { vi: "GV hướng dẫn 4 bước (slide 22), yêu cầu “Work in pairs on one computer or phone.”; lớp không có máy thì GV chiếu bảng tính mẫu.",
+            en: "T explains the 4 steps (slide 22) and says “Work in pairs on one computer or phone.”; in classes without devices, T shows the sample spreadsheet.",
+            noi: [["Work in pairs on one computer or phone.", "Làm theo cặp trên một máy tính hoặc điện thoại."], ["Change one parameter at a time and watch the graph.", "Thay đổi từng tham số một và quan sát đồ thị."]] },
+          thucHien: { vi: "Cặp nhập công thức, đổi N₀ rồi λ, ghi nhận xét; nếu có điều kiện, hỏi chatbot Bài 3 và đối chiếu.",
+            en: "Pairs enter the formulas, change N₀ and then λ, and write down what they see; if possible, they ask a chatbot to solve Problem 3 and compare.",
+            noi: [["What happens to the graph when you double lambda?", "Đồ thị thay đổi thế nào khi em tăng gấp đôi lambda?"]] },
+          baoCao: { vi: "Cặp đọc nhận xét: “λ gấp đôi thì T giảm một nửa”; chỉ ra chỗ chatbot làm tròn khác.",
+            en: "Pairs read out their notes, e.g. “If λ doubles, T halves”; they point out where the chatbot rounded differently.",
+            noi: [["If lambda doubles, the half-life halves.", "Nếu lambda tăng gấp đôi, chu kì bán rã giảm một nửa."]] },
+          ketLuan: { vi: "GV chốt: AI và bảng tính hỗ trợ tính toán, nhưng dữ liệu vào sai thì kết quả sai – luôn kiểm chứng bằng kiến thức vật lí. Phần chatbot có thể làm ở nhà.",
+            en: "T concludes: AI and spreadsheets help with calculations, but wrong input data give wrong results – always check with physics. The chatbot part can be done at home.",
+            noi: [["A chatbot can explain the steps, but you must check every number.", "Chatbot có thể giải thích các bước, nhưng các em phải kiểm tra từng con số."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [22, 25], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [23, 26], tiet: 2,
         mucTieu: { vi: "Kiểm tra nhanh mức độ hiểu bài; hệ thống công thức; giao nhiệm vụ ôn tập cuối năm.", en: "Quick check; sum up the formulas; give end-of-year review tasks." },
-        noiDung: { vi: "6 câu đúng/sai (chiếu xạ trái cây bằng ⁶⁰Co và kiến thức chương); phần Ghi nhớ; nhiệm vụ về nhà (sơ đồ tư duy Chương IV nộp Padlet, bảng số, tìm hiểu ảnh hưởng của bom nguyên tử).", en: "Six true/false statements; the Remember box; homework." },
+        noiDung: { vi: "8 câu đúng/sai (chiếu xạ trái cây bằng ⁶⁰Co, kiến thức chương và 2 câu từ khoá); phần Ghi nhớ; nhiệm vụ về nhà (sơ đồ tư duy Chương IV nộp Padlet, bảng số, tìm hiểu ảnh hưởng của bom nguyên tử).", en: "Eight true/false statements (including 2 on key words); the Remember box; homework." },
         sanPham: { vi: "Kết quả giơ thẻ đúng/sai; phần tổng kết trong vở; học sinh ghi nhiệm vụ về nhà.", en: "True/false results; the summary in notebooks; homework written down." },
         toChuc: {
-          chuyenGiao: "GV đọc từng câu đúng/sai (slide 22): “Hold up green for true, red for false.”; chiếu tổng kết (slide 23) và nhiệm vụ về nhà (slide 24).",
-          thucHien: "Học sinh giơ thẻ, giải thích câu sai; chép tổng kết.",
-          baoCao: "Học sinh giải thích vì sao 12,5% ứng với 3T ≈ 16 năm, vì sao trái cây chiếu xạ không trở thành chất phóng xạ.",
-          ketLuan: "GV tổng kết chương, nhắc ôn tập cuối năm; chào lớp (slide 25)."
+          chuyenGiao: { vi: "GV đọc từng câu đúng/sai (slide 23, có 2 câu kiểm tra từ khoá của bảng từ vựng): “Hold up green for true, red for false.”; chiếu tổng kết (slide 24) và nhiệm vụ về nhà (slide 25).",
+            en: "T reads out each true/false statement (slide 23, including 2 statements that check key words from the vocabulary list): “Hold up green for true, red for false.”; T shows the summary (slide 24) and the homework (slide 25).",
+            noi: [["Hold up green for true, red for false.", "Giơ thẻ xanh nếu đúng, thẻ đỏ nếu sai."]] },
+          thucHien: { vi: "Học sinh giơ thẻ, giải thích câu sai; chép tổng kết.",
+            en: "Ss hold up their cards and explain the false statements; they copy the summary.",
+            noi: [["Why is this statement false?", "Vì sao câu này sai?"]] },
+          baoCao: { vi: "Học sinh giải thích vì sao 12,5% ứng với 3T ≈ 16 năm, vì sao trái cây chiếu xạ không trở thành chất phóng xạ.",
+            en: "Ss explain why 12.5% corresponds to 3T ≈ 16 years and why irradiated fruit does not become radioactive.",
+            noi: [["How many half-lives make 12.5 percent?", "Bao nhiêu chu kì bán rã thì còn 12,5 phần trăm?"]] },
+          ketLuan: { vi: "GV tổng kết chương, nhắc ôn tập cuối năm; chào lớp (slide 26).",
+            en: "T sums up the chapter, reminds Ss about the end-of-year review and says goodbye (slide 26).",
+            noi: [["Please review the whole course for the end-of-year review. Goodbye, class!", "Các em ôn toàn bộ chương trình để chuẩn bị ôn tập cuối năm. Chào cả lớp!"]] }
         } }
     ]
   },
@@ -167,7 +330,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Take out your calculators and your notebooks.", "Các em lấy máy tính cầm tay và vở ra."], ["Sit in your groups, please.", "Các em ngồi theo nhóm."]],
       tu: [["problem", "/ˈprɒbləm/", "bài toán, bài tập"], ["nuclear physics", "/ˈnjuːkliə ˈfɪzɪks/", "vật lí hạt nhân"], ["review", "/rɪˈvjuː/", "ôn tập"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 33–34, tại lớp học; ti vi, máy tính, bảng phấn). Tiết 1 (slide 1–12): khởi động, hệ thống hoá, lưu ý, 3 bài tập ví dụ, dạng độ hụt khối – năng lượng liên kết – năng lượng phản ứng, bảng phân hạch/nhiệt hạch. Tiết 2 (slide 13–25): Phiếu học tập 1–3 (6 bài vận dụng SGK tr.121–122), thí nghiệm mô phỏng/video (slide 14), trắc nghiệm, vận dụng số và AI, củng cố, tổng kết. Slide 14 và 20 là phần thêm. SGK Vật lí 12 KNTT Bài 25 tr.119–122."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 33–34, tại lớp học; ti vi, máy tính, bảng phấn). Tiết 1 (slide 1–13): khởi động, hệ thống hoá, lưu ý, 3 bài tập ví dụ, dạng độ hụt khối – năng lượng liên kết – năng lượng phản ứng, bảng phân hạch/nhiệt hạch. Tiết 2 (slide 14–26): Phiếu học tập 1–3 (6 bài vận dụng SGK tr.121–122), thí nghiệm mô phỏng/video (slide 15), trắc nghiệm, vận dụng số và AI, củng cố, tổng kết. Slide 15 và 21 là phần thêm. SGK Vật lí 12 KNTT Bài 25 tr.119–122."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -202,9 +365,9 @@ window.BAI_GIANG = {
         { bang: {
           dau: [{ vi: "Mã", en: "Code" }, { vi: "Em sẽ làm gì?", en: "What will you do?" }],
           hang: [
-            [{ vi: "1.3.NC1a", en: "1.3.NC1a" }, { vi: "Tổ chức bảng dữ liệu số về khối lượng hạt nhân, độ hụt khối để tính năng lượng một cách hệ thống (slide 10).", en: "Organise a digital data table of nuclear masses and mass defects to calculate energies step by step (slide 10)." }],
-            [{ vi: "3.1.NC1a", en: "3.1.NC1a" }, { vi: "Tạo, chỉnh sửa bảng hệ thống hoá phân hạch – nhiệt hạch dạng số (slide 12).", en: "Create and edit a digital summary table of fission and fusion (slide 12)." }],
-            [{ vi: "5.2.NC1b", en: "5.2.NC1b" }, { vi: "Dùng công cụ tính số hoặc mô phỏng để xác định tuổi cổ vật, thạch học (slide 14, 21).", en: "Use a digital calculator or a simulation to find the age of old objects and rocks (slides 14, 21)." }],
+            [{ vi: "1.3.NC1a", en: "1.3.NC1a" }, { vi: "Tổ chức bảng dữ liệu số về khối lượng hạt nhân, độ hụt khối để tính năng lượng một cách hệ thống (slide 11).", en: "Organise a digital data table of nuclear masses and mass defects to calculate energies step by step (slide 11)." }],
+            [{ vi: "3.1.NC1a", en: "3.1.NC1a" }, { vi: "Tạo, chỉnh sửa bảng hệ thống hoá phân hạch – nhiệt hạch dạng số (slide 13).", en: "Create and edit a digital summary table of fission and fusion (slide 13)." }],
+            [{ vi: "5.2.NC1b", en: "5.2.NC1b" }, { vi: "Dùng công cụ tính số hoặc mô phỏng để xác định tuổi cổ vật, thạch học (slide 15, 22).", en: "Use a digital calculator or a simulation to find the age of old objects and rocks (slides 15, 22)." }],
             [{ vi: "AI – NLc", en: "AI – NLc" }, { vi: "Trình bày quy trình xử lí dữ liệu của AI: dữ liệu khối lượng hạt → thuật toán tính năng lượng liên kết → đánh giá độ bền vững; dùng chatbot để kiểm chứng kết quả tính tuổi.", en: "Explain how AI handles data: particle masses → an algorithm for binding energy → judging stability; use a chatbot to check an age result." }],
             [{ vi: "AI – NLd", en: "AI – NLd" }, { vi: "Thay đổi tham số N₀, λ trong mô phỏng để quan sát độ phóng xạ thay đổi theo thời gian.", en: "Change N₀ and λ in a simulation to see how the activity changes with time." }]
           ]
@@ -221,9 +384,48 @@ window.BAI_GIANG = {
       meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III."
     },
 
-    /* ===== 4. Khởi động: ghép thẻ ===== */
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
     {
       phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["ionization", "sự ion hóa", "Alpha radiation causes intense ionization of the air molecules surrounding the radioactive source."],
+            ["nuclear fission", "phản ứng phân hạch", "In a nuclear reactor, the nuclear fission of uranium-235 is triggered by the absorption of a slow neutron."],
+            ["radioactive decay", "sự phân rã phóng xạ", "Radioactive decay is a spontaneous process in which an unstable nucleus loses energy by emitting radiation."],
+            ["radiotherapy", "xạ trị", "Cobalt-60 is frequently used in hospitals as a radiation source for cancer radiotherapy."],
+            ["half-life", "chu kì bán rã", "The half-life of a radioactive isotope is the time required for half of its unstable nuclei to decay."],
+            ["activity", "độ phóng xạ", "The activity of the medical tracer decreases exponentially over time according to its decay constant."],
+            ["isotope", "đồng vị", "Carbon-14 is an isotope of carbon used in dating ancient organic materials."],
+            ["nucleon number", "số nucleon (số khối)", "In any nuclear reaction, the total nucleon number remains conserved before and after the interaction."],
+            ["electrostatic repulsion", "lực đẩy tĩnh điện", "An alpha particle fired at a gold foil experiences strong electrostatic repulsion from the gold nucleus."],
+            ["radiocarbon dating", "xác định niên đại bằng carbon-14 (C-14)", "Radiocarbon dating helps archaeologists estimate the age of ancient wooden artefacts."],
+            ["nuclear reactor", "lò phản ứng hạt nhân", "A modern nuclear reactor converts the energy released from fission into electrical power."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Chu kì bán rã là thời gian để một nửa số hạt nhân phóng xạ bị phân rã.”", en: "Useful language: “The half-life is the time taken for half of the radioactive nuclei to decay.”" },
+          { vi: "Mẫu câu: “Sau … chu kì bán rã, độ phóng xạ còn … giá trị ban đầu.”", en: "Useful language: “After … half-lives, the activity falls to … of its initial value.”" },
+          { vi: "Mẫu câu: “Tổng số nucleon được bảo toàn: 235 + 1 = … + … + …”", en: "Useful language: “The total nucleon number is conserved: 235 + 1 = … + … + …”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: ionization, electrostatic repulsion, radiocarbon dating.", "Nghe và nhắc lại: ionization, electrostatic repulsion, radiocarbon dating."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “chu kì bán rã”?", "Từ nào có nghĩa là “chu kì bán rã”?", "Half-life."], ["What is conserved in any nuclear reaction?", "Đại lượng nào được bảo toàn trong mọi phản ứng hạt nhân?", "The total nucleon number (and the charge) – tổng số nucleon (và điện tích)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["ionization", "/ˌaɪənaɪˈzeɪʃn/", "sự ion hoá"], ["electrostatic repulsion", "/ɪˌlektrəʊˈstætɪk rɪˈpʌlʃn/", "lực đẩy tĩnh điện"], ["radiocarbon dating", "/ˌreɪdiəʊˈkɑːbən ˈdeɪtɪŋ/", "xác định niên đại bằng carbon-14"], ["isotope", "/ˈaɪsətəʊp/", "đồng vị"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (ionization, electrostatic repulsion, radiocarbon dating); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết (các từ này dùng ngay trong Ví dụ 1 – tĩnh điện kế, Ví dụ 2 – phân hạch, Ví dụ 3 – ⁶⁰Co, Bài 1 – lực đẩy tĩnh điện, Bài 3 – C-14); cuối bài kiểm tra nhanh 5 từ: trò Đúng hay sai ở slide 23 có 2 câu về half-life, isotope – nucleon number, và phiếu ra lớp hỏi nghĩa activity, ionization, radiocarbon dating. Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.25 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý thuật ngữ: các slide sau còn dùng “mass number” (số khối), “ionising” – dùng song song với “nucleon number”, “ionization” của bảng từ, nghĩa như nhau."
+    },
+
+    /* ===== 4. Khởi động: ghép thẻ ===== */
+    {
+      phut: 2,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Nhanh tay tinh mắt: ghép khái niệm với định nghĩa", en: "Quick eyes, quick hands: match each term with its meaning" },
       khoi: [
@@ -248,7 +450,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the difference between fission and fusion?", "Phân hạch và nhiệt hạch khác nhau thế nào?", "Fission splits a heavy nucleus; fusion joins light nuclei (phân hạch tách hạt nặng; nhiệt hạch kết hợp hạt nhẹ)."]],
       lenh: [["Team one, come to the board.", "Đội một lên bảng."]],
       tu: [["fusion", "/ˈfjuːʒn/", "nhiệt hạch (tổng hợp hạt nhân)"], ["half-life", "/ˈhɑːf laɪf/", "chu kì bán rã"], ["nuclear force", "/ˈnjuːkliə fɔːs/", "lực hạt nhân"]],
-      meo: "Theo PowerPoint bộ KGV, trò chơi lật thẻ “nhanh tay tinh mắt” (8 cặp khái niệm – định nghĩa) → chuyển thành ghép thẻ Anh – Việt. Bộ PPTVL 12 khởi động bằng sơ đồ tư duy nộp Padlet → chuyển thành nhiệm vụ về nhà."
+      meo: "Theo PowerPoint bộ KGV, trò chơi lật thẻ “nhanh tay tinh mắt” (8 cặp khái niệm – định nghĩa) → chuyển thành ghép thẻ Anh – Việt. Bộ PPTVL 12 khởi động bằng sơ đồ tư duy nộp Padlet → chuyển thành nhiệm vụ về nhà. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide 4 Từ vựng (4 phút) trong tiết 1; trò ghép thẻ này giảm 4 → 2 phút (4 đội, mỗi đội ghép nhanh 2 cặp, học sinh được nhìn bảng từ vựng) để tiết 1 từ 47 về 45 phút; trò Đúng hay sai (slide 23) thêm 2 câu từ khoá, 3 → 4 phút (tiết 2: 40 phút)."
     },
 
     /* ===== 5. Hệ thống hoá ===== */
@@ -549,7 +751,7 @@ window.BAI_GIANG = {
         ["Press Pause when the timer shows twenty seconds.", "Bấm Pause khi đồng hồ chỉ hai mươi giây."]
       ],
       tu: [["random", "/ˈrændəm/", "ngẫu nhiên"], ["Geiger counter", "/ˈɡaɪɡə ˈkaʊntə(r)/", "ống đếm Geiger"], ["background count", "/ˈbækɡraʊnd kaʊnt/", "số đếm phông nền"], ["count rate", "/kaʊnt reɪt/", "tốc độ đếm"]],
-      meo: "Slide thêm (13/12/2026) cho năng lực số 5.2.NC1b và khung 3439 NLd (Phụ lục I/III: dùng phần mềm mô phỏng để quan sát quy luật phân rã), nối với Bài 2 (Bảng 25.1). Mô phỏng Walter Fendt: “↗ Mở tab mới”; T cố định 20 s, không đổi được N₀, λ → phần thay đổi tham số làm bằng bảng tính ở slide 21. Video: “▶ Mở ngay trên slide”; chỉ chiếu đoạn đếm và vẽ đồ thị nếu thiếu giờ. Giá trị T(²³⁴ᵐPa) ≈ 1,17 phút là số liệu tra cứu (không có trong SGK).",
+      meo: "Slide thêm (13/12/2026) cho năng lực số 5.2.NC1b và khung 3439 NLd (Phụ lục I/III: dùng phần mềm mô phỏng để quan sát quy luật phân rã), nối với Bài 2 (Bảng 25.1). Mô phỏng Walter Fendt: “↗ Mở tab mới”; T cố định 20 s, không đổi được N₀, λ → phần thay đổi tham số làm bằng bảng tính ở slide 22. Video: “▶ Mở ngay trên slide”; chỉ chiếu đoạn đếm và vẽ đồ thị nếu thiếu giờ. Giá trị T(²³⁴ᵐPa) ≈ 1,17 phút là số liệu tra cứu (không có trong SGK).",
       them: true
     },
 
@@ -741,12 +943,12 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs on one computer or phone.", "Làm theo cặp trên một máy tính hoặc điện thoại."]],
       tu: [["test", "/test/", "kiểm thử"], ["input data", "/ˈɪnpʊt ˈdeɪtə/", "dữ liệu đầu vào"], ["verify", "/ˈverɪfaɪ/", "kiểm chứng"]],
-      meo: "Năng lực số 5.2.NC1b và khung 3439 NLc, NLd theo Phụ lục I/III; không có trong PowerPoint. Không có máy tính trong lớp: chiếu bảng tính mẫu, HS dùng máy tính cầm tay; phần chatbot làm ở nhà (không bắt buộc tài khoản; có thể dùng chung máy của thầy). Bảng tính dùng dấu phẩy thập phân thì thay dấu , trong LOG bằng ;. Mô phỏng Walter Fendt ở slide 14 có T cố định nên phần đổi N₀, λ (NLd) làm bằng bảng tính ở slide này."
+      meo: "Năng lực số 5.2.NC1b và khung 3439 NLc, NLd theo Phụ lục I/III; không có trong PowerPoint. Không có máy tính trong lớp: chiếu bảng tính mẫu, HS dùng máy tính cầm tay; phần chatbot làm ở nhà (không bắt buộc tài khoản; có thể dùng chung máy của thầy). Bảng tính dùng dấu phẩy thập phân thì thay dấu , trong LOG bằng ;. Mô phỏng Walter Fendt ở slide 15 có T cố định nên phần đổi N₀, λ (NLd) làm bằng bảng tính ở slide này."
     },
 
     /* ===== 22. Củng cố: đúng/sai ===== */
     {
-      phut: 3,
+      phut: 4,
       hd: { vi: "Củng cố · Review", en: "Review" },
       tieu: { vi: "Đúng hay sai? Chiếu xạ trái cây và kiến thức của chương", en: "True or false? Irradiating fruit and the chapter" },
       khoi: [
@@ -760,7 +962,9 @@ window.BAI_GIANG = {
             { vi: "Trái cây sau khi chiếu xạ trở thành chất phóng xạ.", en: "Irradiated fruit becomes radioactive.", dung: false, giai: { vi: "Tia γ ở liều cho phép không làm hạt nhân trong trái cây biến đổi; trái cây không phát xạ.", en: "γ rays at the allowed dose do not change the nuclei in the fruit; the fruit does not give out radiation." } },
             { vi: "Nếu nguồn dùng được đến khi độ phóng xạ còn 12,5% thì sau 30 năm mới phải thay nguồn.", en: "If the source can be used until its activity falls to 12.5%, it must be replaced after 30 years.", dung: false, giai: { vi: "12,5% = 1/8 = 2⁻³ ⇒ t = 3T ≈ 16 năm.", en: "12.5% = 1/8 = 2⁻³ ⇒ t = 3T ≈ 16 years." } },
             { vi: "Hạt nhân có năng lượng liên kết riêng càng lớn thì càng bền vững.", en: "The larger the binding energy per nucleon, the more stable the nucleus.", dung: true, giai: { vi: "Đúng; ⁵⁶Fe có E_lkr lớn nhất (≈ 8,8 MeV/nucleon).", en: "True; ⁵⁶Fe has the largest E_lkr (≈ 8.8 MeV/nucleon)." } },
-            { vi: "Tính trên mỗi nucleon, phản ứng nhiệt hạch toả năng lượng ít hơn phản ứng phân hạch.", en: "Per nucleon, fusion releases less energy than fission.", dung: false, giai: { vi: "Nhiệt hạch ≈ 3,5 MeV/nucleon, phân hạch ≈ 0,85 MeV/nucleon.", en: "Fusion ≈ 3.5 MeV per nucleon, fission ≈ 0.85 MeV per nucleon." } }
+            { vi: "Tính trên mỗi nucleon, phản ứng nhiệt hạch toả năng lượng ít hơn phản ứng phân hạch.", en: "Per nucleon, fusion releases less energy than fission.", dung: false, giai: { vi: "Nhiệt hạch ≈ 3,5 MeV/nucleon, phân hạch ≈ 0,85 MeV/nucleon.", en: "Fusion ≈ 3.5 MeV per nucleon, fission ≈ 0.85 MeV per nucleon." } },
+            { vi: "“Half-life” (chu kì bán rã) là thời gian để một nửa số hạt nhân phóng xạ trong mẫu bị phân rã.", en: "“Half-life” is the time taken for half of the radioactive nuclei in a sample to decay.", dung: true, giai: { vi: "Đúng – định nghĩa trong bảng từ vựng (slide 4).", en: "True – the definition in the vocabulary list (slide 4)." } },
+            { vi: "“Isotopes” (đồng vị) là các hạt nhân có cùng “nucleon number” (số nucleon) nhưng khác số proton.", en: "“Isotopes” are nuclei with the same nucleon number but different proton numbers.", dung: false, giai: { vi: "Đồng vị cùng số proton, khác số neutron nên khác số nucleon (¹²C và ¹⁴C).", en: "Isotopes have the same proton number but different neutron numbers, so different nucleon numbers (¹²C and ¹⁴C)." } }
           ]
         } }
       ],
@@ -768,7 +972,7 @@ window.BAI_GIANG = {
       hoiGV: [["How many half-lives make 12.5%?", "Bao nhiêu chu kì bán rã thì còn 12,5%?", "Three (ba)."]],
       lenh: [["Hold up green for true, red for false.", "Giơ thẻ xanh nếu đúng, thẻ đỏ nếu sai."]],
       tu: [["antineutrino", "/ˌæntinjuːˈtriːnəʊ/", "phản neutrino"], ["irradiator", "/ɪˈreɪdieɪtə(r)/", "máy chiếu xạ"], ["shelf life", "/ʃelf laɪf/", "thời hạn sử dụng"]],
-      meo: "Ý 1, 2, 4 từ câu đúng/sai của bộ PPTVL 12 (bỏ ý c vì đồ thị bị mất; ý d dùng T = 5,3 năm thay cho 5,72 năm ghi trong PowerPoint – kết luận Sai không đổi). Ý 3, 5, 6 do người soạn thêm để củng cố cả chương."
+      meo: "Ý 1, 2, 4 từ câu đúng/sai của bộ PPTVL 12 (bỏ ý c vì đồ thị bị mất; ý d dùng T = 5,3 năm thay cho 5,72 năm ghi trong PowerPoint – kết luận Sai không đổi). Ý 3, 5, 6 do người soạn thêm để củng cố cả chương. Rà soát theo tài liệu tập huấn (13/12/2026): thêm ý 7, 8 kiểm tra từ khoá của bảng từ vựng slide 4 (half-life, isotope, nucleon number); 8 ý × 20 giây kèm giải thích → tăng 3 → 4 phút (tiết 2 từ 39 lên 40 phút)."
     },
 
     /* ===== 23. Tổng kết ===== */

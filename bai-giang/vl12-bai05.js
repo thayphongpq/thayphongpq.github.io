@@ -25,8 +25,9 @@
    Rà soát 13/12/2026: tính lại mọi phép tính (Câu hỏi 2: 801 040 + 360 000 = 1 161 040 J, τ ≈ 116 s; Bảng 5.2: 3,475·10⁵ J/kg, 4,0%;
    355 kJ; 7,02 °C; 125 kJ; 4,95·10⁵ J; 6,68·10⁵ J) – không có sai số học. Sửa hình do-thi-chuyen-the.svg (dùng chung với Bài 6): độ dài các
    đoạn AB, BC, CD vẽ đúng tỉ lệ nhiệt lượng khi công suất không đổi (AB dốc gấp đôi CD vì c nước đá = c nước/2; BC ≈ 0,8 CD; DE ghi rõ bị cắt
-   ngắn, thực tế ≈ 5 lần CD). Thêm slide 14 “Góc thí nghiệm” (them: true): mô phỏng PhET States of Matter và video YouTube yuIIiLO3G-Q
+   ngắn, thực tế ≈ 5 lần CD). Thêm slide 15 “Góc thí nghiệm” (them: true): mô phỏng PhET States of Matter và video YouTube yuIIiLO3G-Q
    (mrstewartphysics, “N5 Physics. Specific Latent Heat of Fusion of ice”) → các slide sau lùi 1 số, đã sửa tham chiếu; thêm khbd (8 hoạt động).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
    Thầy cần xem lại: cách đọc τM (KGV 610 s; lời giải vietjack 600 s → 3,42·10⁵ J/kg); video theo chương trình Scotland có thể đo khối lượng
    đá tan thay cho đồ thị t – τ (xem trước, chọn đoạn); Bảng 5.1 lấy theo trang bài học, chưa đối chiếu SGK in. */
 window.BAI_GIANG = {
@@ -48,86 +49,239 @@ window.BAI_GIANG = {
         { vi: "Ôn Bài 1 (sự chuyển thể) và Bài 4 (Q = mcΔT); mỗi nhóm một điện thoại hoặc máy tính có bảng tính trực tuyến, nhóm trò chuyện hoặc Padlet.", en: "Review Lesson 1 (changes of state) and Lesson 4 (Q = mcΔT); one phone or computer per group with an online spreadsheet, a group chat or Padlet." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 3 – Lớp 12, Lesson 12.5) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ, câu lệnh thực hành bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương “Keeping Cool in Vietnam – A Thermal Energy Audit” (Project 5 của tài liệu, chương Vật lí nhiệt; nước đá giữ lạnh là một nội dung kiểm toán). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk and practical instructions in English. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project “Keeping Cool in Vietnam – A Thermal Energy Audit” (Project 5 of the guide, thermal physics chapter; keeping things cold with ice can be part of the audit). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 12.5, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "specific latent heat of fusion", am: "/spəˈsɪfɪk ˈleɪtnt hiːt əv ˈfjuːʒn/", nghia: "nhiệt nóng chảy riêng", cau: "The specific latent heat of fusion of ice is approximately 3.34 × 10⁵ J/kg." },
+        { tu: "thermal energy", am: "/ˈθɜːml ˈenədʒi/", nghia: "nhiệt lượng", cau: "The electrical heater must keep supplying thermal energy to the object until it melts completely." },
+        { tu: "melting point", am: "/ˈmeltɪŋ pɔɪnt/", nghia: "nhiệt độ nóng chảy", cau: "Iron has a much higher melting point than lead." },
+        { tu: "electrical heater", am: "/ɪˈlektrɪkl ˈhiːtə(r)/", nghia: "bộ đun điện / dây điện trở (tỏa nhiệt)", cau: "Make sure the electrical heater is fully submerged in the mixture of water and ice." },
+        { tu: "wattmeter", am: "/ˈwɒtmiːtə(r)/", nghia: "oát kế", cau: "The student connected a wattmeter to measure the electrical power supplied to the circuit." },
+        { tu: "electric furnace", am: "/ɪˈlektrɪk ˈfɜːnɪs/", nghia: "lò nung điện", cau: "We calculate the time needed to completely melt 2 kg of copper in an electric furnace with a power of 20 000 W." },
+        { tu: "alloy", am: "/ˈælɔɪ/", nghia: "hợp kim", cau: "Knowledge of specific latent heat is important when we choose materials to make a new alloy." },
+        { tu: "casting", am: "/ˈkɑːstɪŋ/", nghia: "phương pháp đúc", cau: "Metals like lead and copper are often shaped into useful objects by casting." },
+        { tu: "substance", am: "/ˈsʌbstəns/", nghia: "chất", cau: "Different substances have different values of specific latent heat of fusion." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Định nghĩa đại lượng", en: "Defining a quantity" }, mau: ["Specific latent heat of fusion is the thermal energy needed to melt 1 kg of a substance completely at its melting point.", "The thermal energy needed equals the mass times the specific latent heat of fusion."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The thermal energy needed is … joules.", "Our measured specific latent heat of fusion of ice is … joules per kilogram."] },
+          { chucNang: { vi: "Mô tả đồ thị chuyển thể", en: "Describing a heating curve" }, mau: ["From A to B the ice warms up; from B to C the temperature stays constant because the ice is melting.", "The graph levels off at 0 °C while the ice is melting."] },
+          { chucNang: { vi: "So sánh, giải thích", en: "Comparing and explaining" }, mau: ["Specific heat capacity has the unit J/(kg·K), whereas specific latent heat of fusion has the unit J/kg.", "Ice keeps fish colder than cold water because it takes in a lot of thermal energy when it melts."] }
+        ],
+        through: { vi: "Học sinh nói và viết bằng tiếng Anh khi mô tả đồ thị chuyển thể, viết quy tắc chia sẻ dữ liệu AI, đọc kết quả đo λ và sai số của nhóm, giải thích ví dụ ướp cá và trả lời phiếu ra lớp.", en: "Ss speak and write in English when they describe the heating curve, write rules for sharing AI data, read out their group's value of λ and its uncertainty, explain the fish-and-ice example and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Nhiệt nóng chảy riêng λ: định nghĩa, Q = λm, đơn vị J/kg, Bảng 5.1; đồ thị chuyển thể của nước; thực hành đo λ của nước đá: λ = P·τM/m; nguyên nhân sai số.", en: "Specific latent heat of fusion λ: definition, Q = λm, unit J/kg, Table 5.1; the heating curve of water; measuring λ of ice: λ = P·τM/m; sources of uncertainty." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để định nghĩa, mô tả đồ thị, nêu kết quả có đơn vị, so sánh c với λ; thảo luận và trình bày quy tắc chia sẻ dữ liệu AI bằng tiếng Anh.", en: "Use the key words and the sentence frames in b) to define, describe a graph, give results with units and compare c with λ; discuss and present rules for sharing AI data in English." },
+        cognition: { vi: "Đọc đồ thị chuyển thể; tính nhiệt lượng hai giai đoạn (nóng lên rồi nóng chảy) có hiệu suất; xác định τM từ đồ thị; đánh giá độ tin cậy của dự báo AI và của kết quả đo.", en: "Read a heating curve; calculate the heat for two stages (warming up, then melting) with efficiency; find τM from a graph; judge how reliable an AI forecast and a measured value are." },
+        culture: { vi: "Đúc chì lưới đánh cá, chuông chùa; ướp cá bằng nước đá trên tàu cá Phú Quốc; băng tan, nước biển dâng và trách nhiệm khi chia sẻ thông tin môi trường.", en: "Casting lead weights for fishing nets and temple bells; keeping fish cold with ice on Phu Quoc fishing boats; melting ice, rising sea levels and sharing environmental information responsibly." }
+      },
+      phieu: {
+        tomTat: [
+          "Specific latent heat of fusion (λ) is the amount of thermal energy needed to change 1 kg of a substance from solid to liquid without any change in temperature.",
+          "The thermal energy needed to melt a substance completely at its melting point is Q = λm, where m is the mass. The SI unit of λ is J/kg.",
+          "While a crystalline solid is melting, its temperature stays at the melting point.",
+          "In the practical, an electrical heater of power P melts ice of mass m in a time τM, so λ = P·τM/m."
+        ],
+        viDu: {
+          de: "A solid 2.0 kg block of copper is at its melting point. Calculate the time needed to melt the copper completely in an electric furnace with a power of 20 000 W. Only 50% of the energy used by the furnace is transferred to melt the copper. (Specific latent heat of fusion of copper = 1.80 × 10⁵ J/kg.)",
+          buoc: [
+            "Step 1 – Identify the known values: m = 2.0 kg, λ = 1.80 × 10⁵ J/kg, P = 20 000 W, efficiency 50% = 0.50; the copper is already at its melting point, so no warming-up stage is needed.",
+            "Step 2 – Write the formulas: Q = λm is the thermal energy needed; the useful energy from the furnace is Q = 0.50 × P × τ, so τ = λm/(0.50 × P).",
+            "Step 3 – Substitute and conclude: Q = 2.0 × 1.80 × 10⁵ = 3.60 × 10⁵ J; τ = 3.60 × 10⁵/(0.50 × 20 000) = 3.60 × 10⁵/10 000 = 36 s. The copper melts completely in 36 seconds."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "What is the SI unit of specific latent heat of fusion?", chon: ["J", "J/kg", "J/(kg·K)", "W"], dung: 1, dap: "B. λ = Q/m, so its unit is joules per kilogram. J/(kg·K) is the unit of specific heat capacity." },
+          { loai: "dungSai", de: "Use Table 5.1: ice melts at 0 °C, λ = 3.34 × 10⁵ J/kg; iron melts at 1 535 °C; lead melts at 327 °C.", y: [
+            { en: "While ice is melting, the temperature of the ice–water mixture stays at 0 °C.", dung: true },
+            { en: "The thermal energy needed to melt ice at 0 °C is directly proportional to its mass.", dung: true },
+            { en: "1 kg of ice at 0 °C needs 3.34 × 10⁵ J to become water at 0 °C.", dung: true },
+            { en: "Iron has a lower melting point than lead.", dung: false }
+          ], dap: "a True: the energy breaks the crystal structure, so the temperature does not change. b True: Q = λm. c True: this is the meaning of λ = 3.34 × 10⁵ J/kg. d False: iron melts at 1 535 °C, lead at 327 °C." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["wattmeter", "oát kế"], ["electric furnace", "lò nung điện"], ["alloy", "hợp kim"], ["casting", "phương pháp đúc"]], dap: "1 – oát kế; 2 – lò nung điện; 3 – hợp kim; 4 – phương pháp đúc." },
+          { loai: "dien", de: "Fill in the blanks: The SI unit of specific latent heat of fusion is joules per ______. While a solid melts at its ______ ______, its temperature does not change.", dap: "kilogram; melting point." },
+          { loai: "tinh", de: "0.50 kg of ice melts completely into water at a constant temperature of 0 °C. Calculate the thermal energy needed. (λ of ice = 3.34 × 10⁵ J/kg.)", dap: "Q = λm = 3.34 × 10⁵ × 0.50 = 1.67 × 10⁵ J." },
+          { loai: "tinh", de: "An electrical heater delivers 50.0 W to a well-insulated calorimeter containing a mixture of ice and water at 0 °C. Calculate the mass of ice that melts in exactly 5.0 minutes. Assume all the thermal energy goes to the ice. (λ of ice = 3.34 × 10⁵ J/kg.)", dap: "τ = 5.0 min = 300 s; Q = P·τ = 50.0 × 300 = 15 000 J; m = Q/λ = 15 000/(3.34 × 10⁵) ≈ 0.045 kg = 45 g." },
+          { loai: "tinh", de: "In a laboratory experiment, 6 250 J of electrical energy is needed to melt 250 g of an unknown metal at its melting point. Find the specific latent heat of fusion of this metal in J/kg. Could the metal be lead? (λ of lead = 0.25 × 10⁵ J/kg.)", dap: "m = 0.250 kg; λ = Q/m = 6 250/0.250 = 25 000 J/kg = 0.25 × 10⁵ J/kg. This equals the value for lead, so the metal is probably lead (its melting point, 327 °C, could be checked too)." },
+          { loai: "giaiThich", de: "Using the data of Table 5.2, a group finds λ(ice) = 3.48 × 10⁵ J/kg. Calculate the percentage difference from 3.34 × 10⁵ J/kg and give two reasons why the measured value is too large.", dap: "(3.48 − 3.34)/3.34 × 100% ≈ 4%. Reasons: part of the energy P·τ warms the calorimeter, the heater and the stirrer instead of melting the ice; the ice may start below 0 °C, so extra energy is needed to warm it to 0 °C; τM may be read too late because the readings are 2 minutes apart." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet 5, Lesson 12.5, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); đã kiểm tra lại đáp số (lò nung 36 s; 1,67·10⁵ J; 45 g; 25 000 J/kg – khớp chì), không có số sai; đổi kí hiệu L của tài liệu thành λ theo SGK KNTT; thêm câu chọn, đúng/sai, nối cột, điền khuyết và câu giải thích sai số (số liệu Bảng 5.2 của bài giảng)."
+      },
+      docCongThuc: [
+        ["Q = λm", "Q equals lambda m", "The thermal energy needed to melt a solid completely equals the specific latent heat of fusion times the mass."],
+        ["λ = Q/m", "lambda equals Q over m", "Specific latent heat of fusion equals the thermal energy supplied divided by the mass that melts."],
+        ["λ = P·τM/m", "lambda equals P tau M over m", "In the practical: power times the time for all the ice to melt, divided by the mass of the ice."],
+        ["Q = mcΔT + λm", "Q equals m c delta T plus lambda m", "Warm the solid up to its melting point, then melt it: the total thermal energy is the sum of the two parts."],
+        ["J/kg", "joules per kilogram", "The SI unit of specific latent heat of fusion."],
+        ["3.34 × 10⁵ J/kg", "three point three four times ten to the five joules per kilogram", "The specific latent heat of fusion of ice."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Phát biểu đúng định nghĩa nhiệt nóng chảy riêng; viết đúng Q = λm, đơn vị J/kg; phân biệt với c (J/kg.K).", en: "States the definition of specific latent heat of fusion and writes Q = λm with the unit J/kg; tells it apart from c (J/kg·K)." },
+          { vi: "Tính đúng nhiệt lượng hai giai đoạn (nóng lên – nóng chảy), có hiệu suất; đổi g → kg, phút → s đúng.", en: "Calculates the heat for two stages (warming up, then melting) with efficiency; converts g to kg and minutes to seconds correctly." },
+          { vi: "Xác định τM từ đồ thị, tính λ và sai số; nêu đúng nguyên nhân sai số.", en: "Finds τM from the graph, calculates λ and its percentage error and gives correct sources of uncertainty." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: specific latent heat of fusion, melting point, electric furnace, alloy, casting.", en: "Uses the key words correctly: specific latent heat of fusion, melting point, electric furnace, alloy, casting." },
+          { vi: "Đọc đúng “joules per kilogram”, “Q equals lambda m”; mô tả được đồ thị bằng câu “The temperature stays constant while …”.", en: "Says “joules per kilogram” and “Q equals lambda m” correctly; describes the graph with “The temperature stays constant while …”." },
+          { vi: "Mạnh dạn trình bày ý kiến về dự báo AI và kết quả thực hành; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Gives opinions on AI forecasts and practical results with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức Q = λm và đơn vị của λ (đọc bằng tiếng Anh).", en: "Write Q = λm and the unit of λ, and say them in English." },
+          { vi: "Cần bao nhiêu nhiệt lượng để làm tan hoàn toàn 0,2 kg nước đá ở 0 °C? (λ = 3,34·10⁵ J/kg)", en: "How much thermal energy is needed to melt 0.2 kg of ice at 0 °C completely? (λ = 3.34 × 10⁵ J/kg)" },
+          { vi: "Viết một câu tiếng Anh dùng từ “melting point” hoặc “specific latent heat of fusion”.", en: "Write one English sentence with the words “melting point” or “specific latent heat of fusion”." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Tạo tình huống có vấn đề (vì sao đúc chì, đồng); làm quen từ vựng của bài.", en: "Raise a puzzle (why lead and copper are cast); meet the new words." },
-        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); câu hỏi phương pháp đúc; ô chữ 6 hàng, từ khoá FUSION.", en: "Objectives, digital skills and AI; the casting question; a 6-row crossword with the keyword FUSION." },
-        sanPham: { vi: "Dự đoán của học sinh; các từ FURNACE, MOULD, SOLID, ICE, COPPER, TIN và từ khoá FUSION.", en: "Students' predictions; the words FURNACE, MOULD, SOLID, ICE, COPPER, TIN and the keyword FUSION." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); bảng từ vựng 9 từ khoá theo tài liệu Bộ GD&ĐT (slide 4); câu hỏi phương pháp đúc; (thêm) ô chữ 6 hàng, từ khoá FUSION.", en: "Objectives, digital skills and AI; the 9-word vocabulary list from the MOET guide (slide 4); the casting question; (extra) a 6-row crossword with the keyword FUSION." },
+        sanPham: { vi: "Học sinh đọc đúng các từ khoá; dự đoán của học sinh; (nếu chơi ô chữ) các từ FURNACE, MOULD, SOLID, ICE, COPPER, TIN và từ khoá FUSION.", en: "Ss say the key words correctly; students' predictions; (if the crossword is played) the words FURNACE, MOULD, SOLID, ICE, COPPER, TIN and the keyword FUSION." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số – AI (slide 1–3, 4 phút); nêu câu hỏi “Vì sao các vật bằng chì, đồng thường được đúc?” (slide 4, 3 phút); chia 4 đội chơi ô chữ (slide 5, 4 phút).",
-          thucHien: "Học sinh thảo luận cặp 1 phút, chọn đáp án; liên hệ chì lưới đánh cá, chuông chùa; các đội chọn hàng ô chữ, trả lời tiếng Anh được 2 điểm.",
-          baoCao: "Một vài cặp nêu dự đoán; đội trả lời đúng đánh vần từ bằng tiếng Anh; đội đoán được FUSION được thưởng điểm.",
-          ketLuan: "GV ghi nhận dự đoán; lưu ý “fusion” ở đây là sự nóng chảy (khác “nuclear fusion”); dẫn vào bài: “Cần bao nhiêu nhiệt để làm tan 1 kg nước đá?”"
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số – AI (slide 1–3, 4 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); nêu câu hỏi “Vì sao các vật bằng chì, đồng thường được đúc?” (slide 5, 3 phút); nếu còn giờ, chia 4 đội chơi ô chữ (slide 6, 4 phút, phần thêm).",
+            en: "T greets the class and introduces the lesson, the objectives, digital skills and AI (slides 1–3, 4 minutes); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T asks “Why are objects made of lead or copper usually cast?” (slide 5, 3 minutes); if there is time, T divides the class into 4 teams for the crossword (slide 6, 4 minutes, extra).",
+            noi: [["Good morning, class. Today we study Lesson 5: specific latent heat of fusion.", "Chào cả lớp. Hôm nay chúng ta học Bài 5: Nhiệt nóng chảy riêng."], ["Here is the vocabulary list. Take two minutes to read the third column.", "Đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Why are lead and copper objects usually made by casting?", "Vì sao các vật bằng chì, đồng thường được làm bằng phương pháp đúc?"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; thảo luận cặp 1 phút, chọn đáp án; liên hệ chì lưới đánh cá, chuông chùa; (nếu chơi ô chữ) các đội chọn hàng, trả lời tiếng Anh được 2 điểm.",
+            en: "Ss read the vocabulary list silently and repeat the words after T; they discuss in pairs for 1 minute and choose an answer, thinking of lead weights on fishing nets and temple bells; (if the crossword is played) the teams choose rows and an answer in English scores 2 points.",
+            noi: [["Listen and repeat: specific latent heat of fusion, electric furnace, alloy.", "Nghe và nhắc lại: specific latent heat of fusion, electric furnace, alloy."], ["Discuss with your partner for one minute.", "Thảo luận với bạn trong một phút."]] },
+          baoCao: { vi: "Một vài cặp nêu dự đoán; (nếu chơi ô chữ) đội trả lời đúng đánh vần từ bằng tiếng Anh, đội đoán được FUSION được thưởng điểm.",
+            en: "Some pairs give their predictions; (if the crossword is played) a team with a correct answer spells the word in English and the team that finds FUSION gets bonus points.",
+            noi: [["I think … because …", "Em nghĩ … vì …"]] },
+          ketLuan: { vi: "GV ghi nhận dự đoán; lưu ý “fusion” ở đây là sự nóng chảy (khác “nuclear fusion”); dẫn vào bài: “Cần bao nhiêu nhiệt để làm tan 1 kg nước đá?”",
+            en: "T accepts the predictions and points out that “fusion” here means melting (not “nuclear fusion”); T leads in: “How much heat does it take to melt 1 kg of ice?”",
+            noi: [["Here, fusion means melting. How much heat does it take to melt one kilogram of ice?", "Ở đây fusion nghĩa là sự nóng chảy. Cần bao nhiêu nhiệt để làm tan 1 kg nước đá?"]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Nhiệt nóng chảy riêng (Q = λm, định nghĩa, Bảng 5.1, Câu hỏi 1–2 SGK)", en: "I. Specific latent heat of fusion: Q = λm, definition, Table 5.1, textbook questions" }, slide: [6, 9], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Nhiệt nóng chảy riêng (Q = λm, định nghĩa, Bảng 5.1, Câu hỏi 1–2 SGK)", en: "I. Specific latent heat of fusion: Q = λm, definition, Table 5.1, textbook questions" }, slide: [7, 10], tiet: 1,
         mucTieu: { vi: "Nêu được định nghĩa nhiệt nóng chảy riêng, hệ thức Q = λm, đơn vị J/kg; đọc đồ thị chuyển thể; vận dụng tính nhiệt lượng và thời gian nung (kết hợp Q = mcΔT).", en: "State the definition of specific latent heat of fusion, Q = λm and the unit J/kg; read a heating curve; calculate heat and heating time (with Q = mcΔT)." },
         noiDung: { vi: "Đồ thị chuyển thể của nước (AB, BC, CD, DE); Q = λm; định nghĩa, Bảng 5.1; phiếu học tập 3 câu; Câu hỏi 1 (đúc kim loại), Câu hỏi 2 (2 kg đồng trong lò 20 000 W, hiệu suất 50%).", en: "The heating curve of water; Q = λm; definition, Table 5.1; a 3-question worksheet; Question 1 (casting), Question 2 (2 kg of copper in a 20 000 W furnace, 50% efficiency)." },
         sanPham: { vi: "Công thức, định nghĩa trong vở; đáp án phiếu học tập (A; B; D – 3,34·10⁴ J); lời giải Câu hỏi 2: Q₁ = 801 040 J, Q₂ = 360 000 J, τ ≈ 116 s.", en: "Formula and definition in notebooks; worksheet answers (A; B; D – 3.34×10⁴ J); Question 2: Q₁ = 801 040 J, Q₂ = 360 000 J, τ ≈ 116 s." },
         toChuc: {
-          chuyenGiao: "GV chiếu đồ thị chuyển thể, hỏi “Trên đoạn nào nhiệt độ không đổi?” (slide 6, 6 phút); giới thiệu định nghĩa và Bảng 5.1 (slide 7, 6 phút); chia nhóm 4–6 làm phiếu học tập (slide 8, 7 phút); giao Câu hỏi 1, 2 SGK (slide 9, 7 phút). Câu lệnh: “Read section I on page 24 and answer the worksheet in your group.”",
-          thucHien: "Học sinh đọc SGK tr.24, thảo luận nhóm, giải Câu hỏi 2 trên bảng con; GV gợi ý chia hai giai đoạn (nóng lên – nóng chảy) và dùng công suất có ích 10 000 W.",
-          baoCao: "Một nhóm trình bày phiếu học tập; một học sinh giải Câu hỏi 2 trên bảng; lớp giơ bảng con so kết quả.",
-          ketLuan: "GV chốt định nghĩa λ, Q = λm, đơn vị J/kg (không có K vì nhiệt độ không đổi khi nóng chảy); phân biệt với c (J/kg.K) của Bài 4; quay lại câu hỏi khởi động."
+          chuyenGiao: { vi: "GV chiếu đồ thị chuyển thể, hỏi “Trên đoạn nào nhiệt độ không đổi?” (slide 7, 6 phút); giới thiệu định nghĩa và Bảng 5.1 (slide 8, 6 phút); chia nhóm 4–6 làm phiếu học tập (slide 9, 7 phút); giao Câu hỏi 1, 2 SGK (slide 10, 7 phút). Câu lệnh: “Read section I on page 24 and answer the worksheet in your group.”",
+            en: "T shows the heating curve and asks “On which part does the temperature stay constant?” (slide 7, 6 minutes); introduces the definition and Table 5.1 (slide 8, 6 minutes); asks groups of 4–6 to do the worksheet (slide 9, 7 minutes); sets textbook Questions 1 and 2 (slide 10, 7 minutes). Instruction: “Read section I on page 24 and answer the worksheet in your group.”",
+            noi: [["Look at the graph. On which part does the temperature stay constant?", "Nhìn đồ thị. Trên đoạn nào nhiệt độ không đổi?"], ["Read section I on page 24 and answer the worksheet in your group.", "Đọc mục I trang 24 và làm phiếu học tập theo nhóm."]] },
+          thucHien: { vi: "Học sinh đọc SGK tr.24, thảo luận nhóm, giải Câu hỏi 2 trên bảng con; GV gợi ý chia hai giai đoạn (nóng lên – nóng chảy) và dùng công suất có ích 10 000 W.",
+            en: "Ss read page 24 of the textbook, discuss in groups and solve Question 2 on mini whiteboards; T suggests splitting the process into two stages (warming up, then melting) and using the useful power of 10 000 W.",
+            noi: [["First the copper warms up to its melting point, then it melts.", "Trước hết đồng nóng lên đến nhiệt độ nóng chảy, sau đó mới nóng chảy."], ["Only half of the power is useful, so use ten thousand watts.", "Chỉ một nửa công suất là có ích, nên dùng mười nghìn oát."]] },
+          baoCao: { vi: "Một nhóm trình bày phiếu học tập; một học sinh giải Câu hỏi 2 trên bảng; lớp giơ bảng con so kết quả.",
+            en: "One group presents the worksheet; one student solves Question 2 on the board; the class holds up mini whiteboards to compare answers.",
+            noi: [["Hold up your whiteboards, please.", "Các em giơ bảng con lên."], ["Do you agree with her answer? Why or why not?", "Em có đồng ý với đáp án của bạn không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt định nghĩa λ, Q = λm, đơn vị J/kg (không có K vì nhiệt độ không đổi khi nóng chảy); phân biệt với c (J/kg.K) của Bài 4; quay lại câu hỏi khởi động.",
+            en: "T finalises the definition of λ, Q = λm and the unit J/kg (no K, because the temperature does not change during melting); T contrasts it with c (J/kg·K) from Lesson 4 and returns to the warm-up question.",
+            noi: [["Q equals lambda m. The unit is joules per kilogram.", "Q bằng lambda nhân m. Đơn vị là jun trên kilôgam."], ["There is no kelvin in the unit because the temperature does not change.", "Đơn vị không có kelvin vì nhiệt độ không thay đổi."]] }
         } },
-      { ten: { vi: "Tích hợp AI: dự báo băng tan – tin thế nào, chia sẻ ra sao?", en: "AI: forecasts of melting ice – trust and sharing" }, slide: [10, 10], tiet: 1,
+      { ten: { vi: "Tích hợp AI: dự báo băng tan – tin thế nào, chia sẻ ra sao?", en: "AI: forecasts of melting ice – trust and sharing" }, slide: [11, 11], tiet: 1,
         mucTieu: { vi: "Phân tích ảnh hưởng của hệ thống AI dự báo mực nước dâng đến quyết định của con người (NLa); đề xuất quy tắc chia sẻ dữ liệu môi trường do AI tạo ra, phân biệt dữ liệu khoa học với thông tin sai lệch (NLb).", en: "Analyse how AI sea-level forecasts affect people's decisions; suggest rules for sharing AI-made environmental data and tell evidence from misinformation." },
         noiDung: { vi: "Phép tính 1 tấn băng cần 3,34·10⁸ J để tan; mô hình học máy dự báo có khoảng sai số; thảo luận NLa (đê, di dời, sinh kế ngư dân Phú Quốc), NLb (3 quy tắc chia sẻ); câu hỏi chọn nguồn đáng tin cậy.", en: "1 tonne of ice needs 3.34×10⁸ J to melt; machine-learning forecasts have an uncertainty range; discuss NLa (sea walls, moving homes, fishermen's jobs), NLb (3 sharing rules); choose the most reliable source." },
         sanPham: { vi: "Giấy nhớ ghi 3 quy tắc chia sẻ dữ liệu của mỗi nhóm; câu trả lời đúng: báo cáo của cơ quan khoa học có số liệu đo, phương pháp và khoảng sai số.", en: "Each group's 3 sharing rules on sticky notes; the right answer: a scientific report with measured data, methods and an uncertainty range." },
         toChuc: {
-          chuyenGiao: "GV nêu phép tính Q = λm cho 1 tấn băng và vai trò của mô hình AI dự báo; giao nhóm thảo luận câu hỏi NLa và viết 3 quy tắc NLb (slide 10, 8 phút). Câu lệnh: “Write your three rules on a sticky note and put it on the board.”",
-          thucHien: "Nhóm thảo luận 4 phút, viết quy tắc lên giấy nhớ hoặc Padlet; trả lời câu hỏi chọn nguồn tin.",
-          baoCao: "Các nhóm dán giấy nhớ lên bảng; 2 nhóm đọc quy tắc (3 phút); lớp chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt: dự báo AI hữu ích nhưng luôn có sai số; trước khi tin hay chia sẻ phải kiểm tra nguồn, số liệu đo, phương pháp; không cắt ghép số liệu gây hoang mang."
+          chuyenGiao: { vi: "GV nêu phép tính Q = λm cho 1 tấn băng và vai trò của mô hình AI dự báo; giao nhóm thảo luận câu hỏi NLa và viết 3 quy tắc NLb (slide 11, 8 phút). Câu lệnh: “Write your three rules on a sticky note and put it on the board.”",
+            en: "T shows the calculation Q = λm for 1 tonne of ice and explains the role of AI forecasting models; T asks groups to discuss the NLa question and write 3 NLb rules (slide 11, 8 minutes). Instruction: “Write your three rules on a sticky note and put it on the board.”",
+            noi: [["How much energy does it take to melt one tonne of ice?", "Cần bao nhiêu năng lượng để làm tan một tấn băng?"], ["Write your three rules on a sticky note and put it on the board.", "Viết ba quy tắc lên giấy nhớ và dán lên bảng."]] },
+          thucHien: { vi: "Nhóm thảo luận 4 phút, viết quy tắc lên giấy nhớ hoặc Padlet; trả lời câu hỏi chọn nguồn tin.",
+            en: "Groups discuss for 4 minutes, write their rules on sticky notes or Padlet and answer the question about choosing a source.",
+            noi: [["You have four minutes. Please start now.", "Các em có bốn phút. Bắt đầu nào."]] },
+          baoCao: { vi: "Các nhóm dán giấy nhớ lên bảng; 2 nhóm đọc quy tắc (3 phút); lớp chọn đáp án câu hỏi nhanh.",
+            en: "Groups put their sticky notes on the board; 2 groups read out their rules (3 minutes); the class chooses the answer to the quick question.",
+            noi: [["Which source is the most reliable? Raise your hand if you think option C is correct.", "Nguồn nào đáng tin nhất? Giơ tay nếu em nghĩ phương án C đúng."]] },
+          ketLuan: { vi: "GV chốt: dự báo AI hữu ích nhưng luôn có sai số; trước khi tin hay chia sẻ phải kiểm tra nguồn, số liệu đo, phương pháp; không cắt ghép số liệu gây hoang mang.",
+            en: "T concludes: AI forecasts are useful but always have an uncertainty; before we trust or share them we must check the source, the measured data and the method, and we must not cut and change data to frighten people.",
+            noi: [["Before you share a forecast, check the source and the uncertainty.", "Trước khi chia sẻ một dự báo, hãy kiểm tra nguồn và sai số."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: Thực hành đo nhiệt nóng chảy riêng của nước đá (và góc thí nghiệm)", en: "II. Practical: measuring the specific latent heat of fusion of ice (and experiment corner)" }, slide: [11, 14], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II: Thực hành đo nhiệt nóng chảy riêng của nước đá (và góc thí nghiệm)", en: "II. Practical: measuring the specific latent heat of fusion of ice (and experiment corner)" }, slide: [12, 15], tiet: 2,
         mucTieu: { vi: "Thảo luận, lựa chọn phương án và thực hiện đo được nhiệt nóng chảy riêng của nước đá; xử lí số liệu bằng đồ thị t – τ, xác định τM; nêu nguyên nhân sai số; trung thực khi ghi số liệu.", en: "Choose a plan and measure λ of ice; use a t – τ graph to find τM; explain the errors; record data honestly." },
         noiDung: { vi: "Mục đích, dụng cụ, phương án λ = Q/m, Q = P·τ; 5 bước, an toàn điện khi có nước; Bảng 5.2 (m = 0,025 kg, P ≈ 14,24 W), τM ≈ 610 s, λ ≈ 3,48·10⁵ J/kg, lệch ≈ 4%; mô phỏng PhET States of Matter và video thí nghiệm thật.", en: "Aim, apparatus, plan λ = Q/m, Q = P·τ; 5 steps, electrical safety near water; Table 5.2 (m = 0.025 kg, P ≈ 14.24 W), τM ≈ 610 s, λ ≈ 3.48×10⁵ J/kg, about 4% high; the PhET States of Matter simulation and a real practical video." },
         sanPham: { vi: "Bảng số liệu τ – t – P của nhóm; đồ thị t – τ có điểm M; giá trị λ của nhóm, sai số tỉ đối và nguyên nhân.", en: "Each group's τ – t – P table; the t – τ graph with point M; their value of λ, percentage error and reasons." },
         toChuc: {
-          chuyenGiao: "GV chia nhóm, giao kiểm tra dụng cụ và trả lời “Cần đo những đại lượng nào?” (slide 11, 5 phút); hướng dẫn 5 bước và an toàn (slide 12, 6 phút); hướng dẫn vẽ đồ thị, tìm τM, tính λ (slide 13, 7 phút). Nếu có mạng: slide 14 cho học sinh dự đoán rồi chạy mô phỏng và xem video (6 phút, phần thêm).",
-          thucHien: "Nhóm phân vai đọc – ghi – khuấy, đọc số mỗi 2 phút; nhóm thiếu dụng cụ xử lí Bảng 5.2; GV nhắc lau khô tay, giữ nước xa ổ điện.",
-          baoCao: "Đại diện nhóm đọc τM, λ và sai số; các nhóm so sánh; học sinh trả lời câu hỏi của mô phỏng và video.",
-          ketLuan: "GV chốt λ = P·τM/m; nguyên nhân sai số (khó đọc τM, hao phí làm nóng bình – dây – que khuấy, trao đổi nhiệt với không khí, đá lạnh dưới 0 °C hoặc ướt); cách khắc phục (đọc nhiệt độ dày hơn quanh lúc đá tan hết)."
+          chuyenGiao: { vi: "GV chia nhóm, giao kiểm tra dụng cụ và trả lời “Cần đo những đại lượng nào?” (slide 12, 5 phút); hướng dẫn 5 bước và an toàn (slide 13, 6 phút); hướng dẫn vẽ đồ thị, tìm τM, tính λ (slide 14, 7 phút). Nếu có mạng: slide 15 cho học sinh dự đoán rồi chạy mô phỏng và xem video (6 phút, phần thêm).",
+            en: "T divides the class into groups and asks them to check the apparatus and answer “Which quantities must we measure?” (slide 12, 5 minutes); explains the 5 steps and safety (slide 13, 6 minutes); shows how to plot the graph, find τM and calculate λ (slide 14, 7 minutes). With Internet: on slide 15 Ss predict, then T runs the simulation and plays the video (6 minutes, extra).",
+            noi: [["Which quantities must we measure?", "Cần đo những đại lượng nào?"], ["Make sure the electrical heater is fully submerged in the mixture of water and ice.", "Đảm bảo dây điện trở ngập hoàn toàn trong hỗn hợp nước và nước đá."]] },
+          thucHien: { vi: "Nhóm phân vai đọc – ghi – khuấy, đọc số mỗi 2 phút; nhóm thiếu dụng cụ xử lí Bảng 5.2; GV nhắc lau khô tay, giữ nước xa ổ điện.",
+            en: "Each group shares the roles of reading, recording and stirring and takes a reading every 2 minutes; groups without apparatus process Table 5.2; T reminds Ss to dry their hands and keep water away from sockets.",
+            noi: [["Record your readings every two minutes.", "Ghi số đo sau mỗi hai phút."], ["Be careful! Dry your hands and keep water away from the sockets.", "Cẩn thận! Lau khô tay và giữ nước xa ổ điện."]] },
+          baoCao: { vi: "Đại diện nhóm đọc τM, λ và sai số; các nhóm so sánh; học sinh trả lời câu hỏi của mô phỏng và video.",
+            en: "Group representatives read out τM, λ and the error; the groups compare results; Ss answer the questions about the simulation and the video.",
+            noi: [["What is your value of lambda? How far is it from 3.34 times ten to the five?", "Giá trị lambda của nhóm em là bao nhiêu? Lệch bao nhiêu so với 3,34 nhân mười mũ năm?"]] },
+          ketLuan: { vi: "GV chốt λ = P·τM/m; nguyên nhân sai số (khó đọc τM, hao phí làm nóng bình – dây – que khuấy, trao đổi nhiệt với không khí, đá lạnh dưới 0 °C hoặc ướt); cách khắc phục (đọc nhiệt độ dày hơn quanh lúc đá tan hết).",
+            en: "T sums up λ = P·τM/m and the sources of uncertainty (τM is hard to read; heat warms the calorimeter, the wire and the stirrer; heat exchange with the air; ice colder than 0 °C or wet ice) and how to reduce them (take readings more often around the moment all the ice has melted).",
+            noi: [["Lambda equals P tau M over m.", "Lambda bằng P nhân tau M chia m."]] }
         } },
-      { ten: { vi: "Năng lực số: quản lí số liệu và cùng làm báo cáo thực hành", en: "Digital skills: manage the data and make the report together" }, slide: [15, 15], tiet: 2,
+      { ten: { vi: "Năng lực số: quản lí số liệu và cùng làm báo cáo thực hành", en: "Digital skills: manage the data and make the report together" }, slide: [16, 16], tiet: 2,
         mucTieu: { vi: "Tổ chức, lưu trữ, truy xuất số liệu trên bảng tính (1.3.NC1a); đề xuất công cụ hợp tác (2.4.NC1a); tạo slide báo cáo số (3.1.NC1a).", en: "Organise, save and find data in a spreadsheet; suggest a tool to work together; make a digital slide report." },
         noiDung: { vi: "Nhập bảng τ – t – P, đặt tên tệp rõ ràng, lưu thư mục chung; =AVERAGE để tính P trung bình, tính λ và sai số; chọn công cụ hợp tác; khung báo cáo 4 slide.", en: "Enter the τ – t – P table, name the file clearly, save it in the class folder; =AVERAGE for the mean power, then λ and the error; choose a tool; a 4-slide report outline." },
         sanPham: { vi: "Tệp bảng tính đặt tên đúng quy ước, có P trung bình, λ, sai số; tệp báo cáo chung đã phân việc.", en: "A correctly named spreadsheet with the mean power, λ and the error; a shared report file with roles." },
         toChuc: {
-          chuyenGiao: "GV giao nhập số liệu, đặt tên tệp (ví dụ Nhom2_Bai5_ThucHanh), chọn công cụ hợp tác và phân việc làm báo cáo (slide 15, 4 phút).",
-          thucHien: "Nhóm nhập số liệu trên điện thoại/máy tính; nhóm không có thiết bị làm trên giấy A3.",
-          baoCao: "Một nhóm chiếu bảng tính, nêu lí do chọn công cụ hợp tác.",
-          ketLuan: "GV nhận xét cách đặt tên, lưu tệp; giao hoàn thiện báo cáo 4 slide ở nhà."
+          chuyenGiao: { vi: "GV giao nhập số liệu, đặt tên tệp (ví dụ Nhom2_Bai5_ThucHanh), chọn công cụ hợp tác và phân việc làm báo cáo (slide 16, 4 phút).",
+            en: "T asks groups to enter the data, name the file (for example Nhom2_Bai5_ThucHanh), choose a collaboration tool and share out the report tasks (slide 16, 4 minutes).",
+            noi: [["Type your data and give the file a clear name.", "Nhập số liệu và đặt tên tệp rõ ràng."]] },
+          thucHien: { vi: "Nhóm nhập số liệu trên điện thoại/máy tính; nhóm không có thiết bị làm trên giấy A3.",
+            en: "Groups type the data on phones or computers; groups without a device work on A3 paper.",
+            noi: [["Use AVERAGE to find the mean power.", "Dùng hàm AVERAGE để tính công suất trung bình."]] },
+          baoCao: { vi: "Một nhóm chiếu bảng tính, nêu lí do chọn công cụ hợp tác.",
+            en: "One group shows its spreadsheet and explains why it chose its collaboration tool.",
+            noi: [["Why did you choose this tool?", "Vì sao nhóm em chọn công cụ này?"]] },
+          ketLuan: { vi: "GV nhận xét cách đặt tên, lưu tệp; giao hoàn thiện báo cáo 4 slide ở nhà.",
+            en: "T comments on how the files are named and saved and asks Ss to finish the 4-slide report at home.",
+            noi: [["Finish your four-slide report at home.", "Hoàn thiện báo cáo bốn slide ở nhà."]] }
         } },
-      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [16, 18], tiet: 2,
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [17, 19], tiet: 2,
         mucTieu: { vi: "Vận dụng Q = λm, Q = mcΔT và cân bằng nhiệt vào bài tập; củng cố từ vựng.", en: "Use Q = λm, Q = mcΔT and heat balance in problems; practise vocabulary." },
         noiDung: { vi: "4 câu trắc nghiệm; 2 câu trả lời ngắn (1 kg đá −10 °C; cục đá 30 g thả vào 200 g nước); trò chơi hộp quà 8 hộp.", en: "4 multiple-choice questions; 2 short-answer questions (1 kg of ice at −10 °C; a 30 g ice cube in 200 g of water); an 8-box mystery game." },
         sanPham: { vi: "Đáp án trắc nghiệm C, C, A, D; trả lời ngắn 355 kJ và ≈ 7,0 °C; điểm các đội.", en: "Answers C, C, A, D; 355 kJ and about 7.0 °C; team scores." },
         toChuc: {
-          chuyenGiao: "GV giao trắc nghiệm, học sinh giơ thẻ đáp án (slide 16, 5 phút); giao 2 câu trả lời ngắn theo cặp (slide 17, 5 phút); tổ chức hộp quà theo 4 đội (slide 18, 5 phút).",
-          thucHien: "Học sinh làm cá nhân/cặp; câu 2 phải kiểm tra trước đá có tan hết không (10 020 J < 16 800 J).",
-          baoCao: "Học sinh nêu đáp án, một em giải câu 2 trên bảng; đội trả lời bằng tiếng Anh được thưởng điểm.",
-          ketLuan: "GV sửa lỗi thường gặp: quên đổi g → kg; quên giai đoạn nóng lên; lập phương trình cân bằng nhiệt khi đá không tan hết."
+          chuyenGiao: { vi: "GV giao trắc nghiệm, học sinh giơ thẻ đáp án (slide 17, 5 phút); giao 2 câu trả lời ngắn theo cặp (slide 18, 5 phút); tổ chức hộp quà theo 4 đội (slide 19, 5 phút).",
+            en: "T gives the multiple-choice questions and Ss hold up answer cards (slide 17, 5 minutes); sets 2 short-answer questions for pairs (slide 18, 5 minutes); runs the mystery-box game for 4 teams (slide 19, 5 minutes).",
+            noi: [["Hold up your answer card: A, B, C or D.", "Giơ thẻ đáp án: A, B, C hoặc D."], ["Work in pairs on the two short-answer questions.", "Làm theo cặp hai câu trả lời ngắn."]] },
+          thucHien: { vi: "Học sinh làm cá nhân/cặp; câu 2 phải kiểm tra trước đá có tan hết không (10 020 J < 16 800 J).",
+            en: "Ss work individually or in pairs; in question 2 they must first check whether all the ice melts (10 020 J < 16 800 J).",
+            noi: [["First check: does all the ice melt?", "Trước hết kiểm tra: nước đá có tan hết không?"]] },
+          baoCao: { vi: "Học sinh nêu đáp án, một em giải câu 2 trên bảng; đội trả lời bằng tiếng Anh được thưởng điểm.",
+            en: "Ss give their answers and one student solves question 2 on the board; a team that answers in English gets bonus points.",
+            noi: [["Come to the board and show your working, please.", "Em lên bảng trình bày cách giải nhé."]] },
+          ketLuan: { vi: "GV sửa lỗi thường gặp: quên đổi g → kg; quên giai đoạn nóng lên; lập phương trình cân bằng nhiệt khi đá không tan hết.",
+            en: "T corrects common mistakes: forgetting to change g to kg, forgetting the warming-up stage, and writing a heat balance equation when not all the ice melts.",
+            noi: [["Almost right – check your units. Change grams to kilograms.", "Gần đúng rồi – kiểm tra đơn vị. Đổi gam ra kilôgam."]] }
         } },
-      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [19, 19], tiet: 2,
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [20, 20], tiet: 2,
         mucTieu: { vi: "Giải thích một số vấn đề thực tế liên quan đến quá trình chuyển thể từ rắn sang lỏng.", en: "Explain real situations about changing from solid to liquid." },
         noiDung: { vi: "Bảng ví dụ: đúc kim loại, hàn thiếc, tách kim loại – hợp kim, thùng đá ướp cá; tìm thêm một ví dụ.", en: "Examples: casting, soldering, separating metals and alloys, ice boxes for fish; find one more example." },
         sanPham: { vi: "Ví dụ và lời giải thích 1 phút của học sinh.", en: "Each student's example and 1-minute explanation." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng ví dụ, hỏi “Why is ice better than cold water for keeping fish cold?”; giao tìm thêm một ví dụ (3 phút).",
-          thucHien: "Học sinh thảo luận cặp, liên hệ nghề cá ở Phú Quốc.",
-          baoCao: "Hai, ba học sinh trình bày 1 phút, ưu tiên bằng tiếng Anh.",
-          ketLuan: "GV chốt: nước đá thu nhiều nhiệt khi tan mà vẫn giữ 0 °C; biết t_nc và λ để tính năng lượng và thời gian nung trong công nghiệp."
+          chuyenGiao: { vi: "GV chiếu bảng ví dụ, hỏi “Why is ice better than cold water for keeping fish cold?”; giao tìm thêm một ví dụ (slide 20, 3 phút).",
+            en: "T shows the table of examples, asks “Why is ice better than cold water for keeping fish cold?” and asks Ss to find one more example (slide 20, 3 minutes).",
+            noi: [["Why is ice better than cold water for keeping fish cold?", "Vì sao nước đá giữ lạnh cá tốt hơn nước lạnh?"]] },
+          thucHien: { vi: "Học sinh thảo luận cặp, liên hệ nghề cá ở Phú Quốc.",
+            en: "Ss discuss in pairs and link the ideas to fishing on Phu Quoc.",
+            noi: [["Think about the fishing boats in Phu Quoc.", "Hãy nghĩ đến các tàu cá ở Phú Quốc."]] },
+          baoCao: { vi: "Hai, ba học sinh trình bày 1 phút, ưu tiên bằng tiếng Anh.",
+            en: "Two or three Ss present for 1 minute each, in English if possible.",
+            noi: [["You can say it in Vietnamese first, then we'll try in English.", "Em có thể nói bằng tiếng Việt trước, rồi ta thử nói bằng tiếng Anh."]] },
+          ketLuan: { vi: "GV chốt: nước đá thu nhiều nhiệt khi tan mà vẫn giữ 0 °C; biết t_nc và λ để tính năng lượng và thời gian nung trong công nghiệp.",
+            en: "T concludes: melting ice takes in a lot of heat while staying at 0 °C; knowing the melting point and λ lets industry calculate the energy and time needed in a furnace.",
+            noi: [["Melting ice takes in a lot of energy but stays at zero degrees Celsius.", "Nước đá tan thu nhiều năng lượng nhưng vẫn giữ ở 0 °C."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [20, 24], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [21, 25], tiet: 2,
         mucTieu: { vi: "Hệ thống kiến thức, thuật ngữ; giao báo cáo thực hành số và nhiệm vụ AI về nhà.", en: "Sum up knowledge and vocabulary; give the digital report and AI task as homework." },
-        noiDung: { vi: "Ghép thẻ 10 cặp; đúng/sai 6 câu; phần Ghi nhớ; nhiệm vụ về nhà, chuẩn bị Bài 6.", en: "A 10-pair matching game; 6 true/false statements; the Remember box; homework, prepare Lesson 6." },
-        sanPham: { vi: "Kết quả trò chơi (Đ/S: Đ – S – S – Đ – Đ – S); học sinh ghi nhiệm vụ về nhà.", en: "Game results (T – F – F – T – T – F); homework written down." },
+        noiDung: { vi: "Ghép thẻ 10 cặp (kiểm tra nhanh từ vựng); (thêm) đúng/sai 6 câu; phần Ghi nhớ; nhiệm vụ về nhà, chuẩn bị Bài 6.", en: "A 10-pair matching game (quick vocabulary check); (extra) 6 true/false statements; the Remember box; homework, prepare Lesson 6." },
+        sanPham: { vi: "Kết quả ghép thẻ; (nếu chơi) đúng/sai: Đ – S – S – Đ – Đ – S; học sinh ghi nhiệm vụ về nhà.", en: "Matching results; (if played) true/false: T – F – F – T – T – F; homework written down." },
         toChuc: {
-          chuyenGiao: "GV tổ chức ghép thẻ (slide 20, 2 phút) và đúng/sai (slide 21, 2 phút); chiếu tổng kết (slide 22, 1 phút); giao nhiệm vụ về nhà (slide 23, 1 phút).",
-          thucHien: "Học sinh chơi theo đội, sửa lại các câu sai, đọc to thuật ngữ tiếng Anh.",
-          baoCao: "Học sinh nêu sự khác nhau giữa c và λ; trả lời lại câu hỏi khởi động.",
-          ketLuan: "GV tổng kết, nhắc nộp báo cáo 4 slide và bộ quy tắc AI; chào lớp (slide 24)."
+          chuyenGiao: { vi: "GV tổ chức ghép thẻ để kiểm tra nhanh từ vựng (slide 21, 2 phút); nếu còn giờ, chơi đúng/sai (slide 22, 2 phút, phần thêm); chiếu tổng kết (slide 23, 1 phút); giao nhiệm vụ về nhà (slide 24, 1 phút).",
+            en: "T runs the card-matching game as a quick vocabulary check (slide 21, 2 minutes); if there is time, the true-or-false game (slide 22, 2 minutes, extra); T shows the summary (slide 23, 1 minute) and gives the homework (slide 24, 1 minute).",
+            noi: [["Let's review the new words. Match the cards.", "Cùng ôn từ mới. Ghép các thẻ."], ["True or false? Thumbs up if you agree, thumbs down if you don't.", "Đúng hay sai? Giơ ngón cái lên nếu đồng ý, chĩa xuống nếu không."]] },
+          thucHien: { vi: "Học sinh chơi theo đội, sửa lại các câu sai, đọc to thuật ngữ tiếng Anh.",
+            en: "Ss play in teams, correct the false statements and read the English terms aloud.",
+            noi: [["Read the word aloud when you match it.", "Đọc to từ khi ghép thẻ."]] },
+          baoCao: { vi: "Học sinh nêu sự khác nhau giữa c và λ; trả lời lại câu hỏi khởi động.",
+            en: "Ss explain the difference between c and λ and answer the warm-up question again.",
+            noi: [["What is the difference between specific heat capacity and specific latent heat of fusion?", "Nhiệt dung riêng và nhiệt nóng chảy riêng khác nhau thế nào?"]] },
+          ketLuan: { vi: "GV tổng kết, nhắc nộp báo cáo 4 slide và bộ quy tắc AI; chào lớp (slide 25).",
+            en: "T sums up, reminds Ss to hand in the 4-slide report and the AI rules and says goodbye (slide 25).",
+            noi: [["To sum up, today we have learnt that Q equals lambda m.", "Tóm lại, hôm nay ta đã học Q = λm."], ["That's all for today. See you next time.", "Hôm nay đến đây. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -149,7 +303,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 24, please.", "Các em mở sách trang 24."], ["Sit in your groups of four to six.", "Ngồi theo nhóm 4 – 6 bạn."]],
       tu: [["specific latent heat of fusion", "/spəˈsɪfɪk ˈleɪtnt hiːt əv ˈfjuːʒn/", "nhiệt nóng chảy riêng"], ["melt", "/melt/", "nóng chảy, tan"], ["ice", "/aɪs/", "nước đá"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 5, 6, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Khái niệm nhiệt nóng chảy riêng (Q = λm, Bảng 5.1, phiếu học tập, Câu hỏi 1–2 SGK), hoạt động AI về tan băng (slide 2–10). Tiết 2: II. Thực hành đo nhiệt nóng chảy riêng của nước đá, hoạt động năng lực số, luyện tập, vận dụng, củng cố, tổng kết (slide 11–24; slide 14 “Góc thí nghiệm” là phần thêm, cần mạng). Nếu không đủ bộ thí nghiệm: giáo viên làm biểu diễn, các nhóm xử lí bảng số liệu mẫu. Bài soạn gộp hai bộ PowerPoint: KGV (tiến trình SGK, phiếu học tập, luyện tập) và PPTVL 12 (đồ thị chuyển thể, dụng cụ, bảng số liệu, câu trả lời ngắn)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 5, 6, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Khái niệm nhiệt nóng chảy riêng (Q = λm, Bảng 5.1, phiếu học tập, Câu hỏi 1–2 SGK), hoạt động AI về tan băng (slide 2–11; slide 6 ô chữ là phần thêm). Tiết 2: II. Thực hành đo nhiệt nóng chảy riêng của nước đá, hoạt động năng lực số, luyện tập, vận dụng, củng cố, tổng kết (slide 12–25; slide 15 “Góc thí nghiệm” và slide 22 “Đúng hay sai?” là phần thêm). Nếu không đủ bộ thí nghiệm: giáo viên làm biểu diễn, các nhóm xử lí bảng số liệu mẫu. Bài soạn gộp hai bộ PowerPoint: KGV (tiến trình SGK, phiếu học tập, luyện tập) và PPTVL 12 (đồ thị chuyển thể, dụng cụ, bảng số liệu, câu trả lời ngắn)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -200,7 +354,44 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why is melting ice important for people on islands?", "Vì sao băng tan quan trọng với người dân trên đảo?", "Sea level may rise and flood the coast (mực nước biển có thể dâng, ngập bờ biển)."]],
       tu: [["forecast", "/ˈfɔːkɑːst/", "dự báo"], ["sea-level rise", "/ˈsiː levl raɪz/", "mực nước biển dâng"], ["misinformation", "/ˌmɪsɪnfəˈmeɪʃn/", "thông tin sai lệch"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 10 (NLa, NLb) và slide 15 (1.3, 2.4, 3.1.NC1a)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 11 (NLa, NLb) và slide 16 (1.3, 2.4, 3.1.NC1a)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT, Lesson 12.5) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["specific latent heat of fusion", "nhiệt nóng chảy riêng", "The specific latent heat of fusion of ice is approximately 3.34 × 10⁵ J/kg."],
+            ["thermal energy", "nhiệt lượng", "The electrical heater must keep supplying thermal energy to the object until it melts completely."],
+            ["melting point", "nhiệt độ nóng chảy", "Iron has a much higher melting point than lead."],
+            ["electrical heater", "bộ đun điện / dây điện trở (tỏa nhiệt)", "Make sure the electrical heater is fully submerged in the mixture of water and ice."],
+            ["wattmeter", "oát kế", "The student connected a wattmeter to measure the electrical power supplied to the circuit."],
+            ["electric furnace", "lò nung điện", "We calculate the time needed to completely melt 2 kg of copper in an electric furnace with a power of 20 000 W."],
+            ["alloy", "hợp kim", "Knowledge of specific latent heat is important when we choose materials to make a new alloy."],
+            ["casting", "phương pháp đúc", "Metals like lead and copper are often shaped into useful objects by casting."],
+            ["substance", "chất", "Different substances have different values of specific latent heat of fusion."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Nhiệt lượng cần để làm nóng chảy hoàn toàn vật bằng khối lượng nhân nhiệt nóng chảy riêng.”", en: "Useful language: “The thermal energy needed to melt the object completely equals its mass times the specific latent heat of fusion.”" },
+          { vi: "Mẫu câu: “Trong khi nước đá tan, nhiệt độ giữ ở 0 °C vì nhiệt lượng dùng để phá vỡ cấu trúc tinh thể.”", en: "Useful language: “While the ice is melting, the temperature stays at 0 °C because the energy breaks the crystal structure.”" },
+          { vi: "Mẫu câu: “Nhiệt nóng chảy riêng của nước đá đo được là … jun trên kilôgam.”", en: "Useful language: “Our measured specific latent heat of fusion of ice is … joules per kilogram.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: specific latent heat of fusion, wattmeter, electric furnace, alloy.", "Nghe và nhắc lại: specific latent heat of fusion, wattmeter, electric furnace, alloy."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “nhiệt độ nóng chảy”?", "Từ nào có nghĩa là “nhiệt độ nóng chảy”?", "Melting point."], ["Which has a higher melting point, iron or lead?", "Sắt hay chì có nhiệt độ nóng chảy cao hơn?", "Iron (sắt)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["latent", "/ˈleɪtnt/", "ẩn (nhiệt ẩn)"], ["fusion", "/ˈfjuːʒn/", "sự nóng chảy"], ["furnace", "/ˈfɜːnɪs/", "lò nung"], ["alloy", "/ˈælɔɪ/", "hợp kim"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (latent, fusion, furnace); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt bài (cả tiết thực hành); cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: specific latent heat of fusion, melting point, casting, electric furnace, alloy). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.5 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý: tài liệu kí hiệu nhiệt nóng chảy riêng là L (Q = mL), SGK và bài giảng dùng λ (Q = λm); tài liệu nói “thermal energy”, “electrical heater”, bài giảng còn dùng “heat”, “heating wire” – cả hai cách đều đúng. Bảng từ thay vai trò “làm quen từ vựng” của ô chữ (slide 6, nay là phần thêm)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -230,12 +421,12 @@ window.BAI_GIANG = {
       hoiGV: [["Where can you see cast metal objects in Phú Quốc?", "Ở Phú Quốc em thấy vật đúc bằng kim loại ở đâu?", "Lead weights on fishing nets, bells in pagodas (chì lưới đánh cá, chuông chùa)."]],
       lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh trong một phút."]],
       tu: [["casting", "/ˈkɑːstɪŋ/", "phương pháp đúc"], ["mould", "/məʊld/", "khuôn đúc"], ["lead", "/led/", "chì"], ["copper", "/ˈkɒpə(r)/", "đồng"]],
-      meo: "Theo PowerPoint KGV, slide “Khởi động” (Tại sao khi chế tạo các vật phẩm bằng chì, đồng người ta dùng phương pháp đúc?) và phần “Giải thích”. Ví dụ chì lưới đánh cá gần gũi với học sinh Phú Quốc. Câu này trở lại ở Câu hỏi 1 SGK (slide 9)."
+      meo: "Theo PowerPoint KGV, slide “Khởi động” (Tại sao khi chế tạo các vật phẩm bằng chì, đồng người ta dùng phương pháp đúc?) và phần “Giải thích”. Ví dụ chì lưới đánh cá gần gũi với học sinh Phú Quốc. Câu này trở lại ở Câu hỏi 1 SGK (slide 10). Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide 4 Từ vựng (4 phút); để bù, ô chữ (slide 6) chuyển thành phần thêm vì bảng từ đã thay vai trò làm quen từ mới – tiết 1 giữ 45 phút; tiết 2 vốn 46 phút, chuyển trò Đúng hay sai (slide 22) thành phần thêm → 44 phút."
     },
 
     /* ===== 5. Khởi động: ô chữ ===== */
     {
-      phut: 4,
+      them: true, phut: 4,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi khởi động: Ô chữ bí mật", en: "Warm-up game: Secret crossword" },
       khoi: [
@@ -257,7 +448,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the keyword?", "Từ khoá là gì?", "FUSION (sự nóng chảy)."]],
       lenh: [["Team two, choose a row.", "Đội hai chọn hàng."]],
       tu: [["furnace", "/ˈfɜːnɪs/", "lò nung"], ["solid", "/ˈsɒlɪd/", "thể rắn, chất rắn"], ["tin", "/tɪn/", "thiếc"]],
-      meo: "Trò chơi khởi động theo kết cấu bài. Các hàng là từ vựng của bài (lò nung, khuôn đúc, thể rắn, nước đá, đồng, thiếc)."
+      meo: "Trò chơi khởi động theo kết cấu bài. Các hàng là từ vựng của bài (lò nung, khuôn đúc, thể rắn, nước đá, đồng, thiếc). Từ rà soát 13/12/2026 là phần thêm (them): chỉ chơi khi tiết 1 còn giờ, vì bảng từ vựng slide 4 đã giới thiệu từ mới."
     },
 
     /* ===== 6. I.1 Q = λm ===== */
@@ -375,7 +566,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why do we write “unit mass” in the definition?", "Vì sao định nghĩa ghi “một đơn vị khối lượng”?", "So λ does not depend on the size of the object (để λ không phụ thuộc kích thước vật)."]],
       lenh: [["You have four minutes. Then one group presents.", "Các em có bốn phút. Sau đó một nhóm trình bày."]],
       tu: [["worksheet", "/ˈwɜːkʃiːt/", "phiếu học tập"], ["unit mass", "/ˈjuːnɪt mæs/", "một đơn vị khối lượng"]],
-      meo: "Theo PowerPoint KGV, “Phiếu học tập” Câu 1–3 (chia lớp nhóm 4–6 học sinh). Câu 4 của phiếu (lò nung 20 kW, 2 kg đồng) chính là Câu hỏi 2 SGK → giải ở slide 9. Đã tính lại Câu 3: 3,34·10⁴ J."
+      meo: "Theo PowerPoint KGV, “Phiếu học tập” Câu 1–3 (chia lớp nhóm 4–6 học sinh). Câu 4 của phiếu (lò nung 20 kW, 2 kg đồng) chính là Câu hỏi 2 SGK → giải ở slide 10. Đã tính lại Câu 3: 3,34·10⁴ J."
     },
 
     /* ===== 9. Câu hỏi SGK tr.24 ===== */
@@ -570,7 +761,7 @@ window.BAI_GIANG = {
               ds: [
                 { vi: "Trước khi xem: để tính λ = Q/m cần đo những đại lượng nào?", en: "Before watching: which quantities do we need to find λ = Q/m?" },
                 { vi: "Khi xem: ghi lại năng lượng điện cung cấp và khối lượng nước đá đã tan.", en: "While watching: write down the electrical energy supplied and the mass of ice that melted." },
-                { vi: "Sau khi xem: tính λ, so sánh với 3,34·10⁵ J/kg; so sánh cách làm trong video với cách làm của SGK (slide 12–13).", en: "After watching: find λ and compare it with 3.34×10⁵ J/kg; compare the method with the textbook method (slides 12–13)." }
+                { vi: "Sau khi xem: tính λ, so sánh với 3,34·10⁵ J/kg; so sánh cách làm trong video với cách làm của SGK (slide 13–14).", en: "After watching: find λ and compare it with 3.34×10⁵ J/kg; compare the method with the textbook method (slides 13–14)." }
               ]
             } }
           ]
@@ -591,7 +782,7 @@ window.BAI_GIANG = {
         ["Copy the readings from the video into your table.", "Chép số liệu đọc được trong video vào bảng."]
       ],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["molecule", "/ˈmɒlɪkjuːl/", "phân tử"], ["vibrate", "/vaɪˈbreɪt/", "dao động"], ["bond", "/bɒnd/", "liên kết"]],
-      meo: "Slide thêm (rà soát 13/12/2026), phục vụ Phụ lục I (đo được nhiệt nóng chảy riêng bằng dụng cụ thực hành) và nối với Bài 1 (cấu trúc của chất). Cần mạng: mô phỏng PhET nhúng trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 11 và đồ thị slide 13. Video (chương trình National 5, Scotland) có thể dùng phễu đựng đá, đo khối lượng nước đá tan chảy xuống cốc thay cho đồ thị t – τ của SGK – cùng nguyên tắc Q = λm; thầy nên xem trước để chọn đoạn (bd/kt) và nói rõ điểm khác với SGK.",
+      meo: "Slide thêm (rà soát 13/12/2026), phục vụ Phụ lục I (đo được nhiệt nóng chảy riêng bằng dụng cụ thực hành) và nối với Bài 1 (cấu trúc của chất). Cần mạng: mô phỏng PhET nhúng trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 12 và đồ thị slide 14. Video (chương trình National 5, Scotland) có thể dùng phễu đựng đá, đo khối lượng nước đá tan chảy xuống cốc thay cho đồ thị t – τ của SGK – cùng nguyên tắc Q = λm; thầy nên xem trước để chọn đoạn (bd/kt) và nói rõ điểm khác với SGK.",
       them: true
     },
 
@@ -615,7 +806,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why should a file name have the group, the lesson and the task?", "Vì sao tên tệp nên có tên nhóm, bài và nhiệm vụ?", "So we can find it again quickly (để tìm lại nhanh)."]],
       lenh: [["Share the file with your teacher.", "Chia sẻ tệp cho thầy/cô."]],
       tu: [["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["file name", "/faɪl neɪm/", "tên tệp"], ["collaborate", "/kəˈlæbəreɪt/", "hợp tác"]],
-      meo: "Hoạt động cho năng lực số 1.3.NC1a, 2.4.NC1a, 3.1.NC1a (Phụ lục I/III). Trên lớp chỉ nhập số liệu, giao việc; phần hoàn thiện báo cáo làm ở nhà (slide 23). Trong bảng tính tiếng Việt, dấu phân cách có thể là “;”."
+      meo: "Hoạt động cho năng lực số 1.3.NC1a, 2.4.NC1a, 3.1.NC1a (Phụ lục I/III). Trên lớp chỉ nhập số liệu, giao việc; phần hoàn thiện báo cáo làm ở nhà (slide 24). Trong bảng tính tiếng Việt, dấu phân cách có thể là “;”."
     },
 
     /* ===== 16. Luyện tập: trắc nghiệm ===== */
@@ -792,7 +983,7 @@ window.BAI_GIANG = {
             ["crystalline solid", "chất rắn kết tinh"],
             ["casting", "phương pháp đúc"],
             ["mould", "khuôn đúc"],
-            ["furnace", "lò nung"],
+            ["electric furnace", "lò nung điện"],
             ["alloy", "hợp kim"],
             ["solder", "thiếc hàn"],
             ["calorimeter", "nhiệt lượng kế"],
@@ -804,12 +995,12 @@ window.BAI_GIANG = {
       hoiGV: [["What is the melting point of ice in kelvin?", "Nhiệt độ nóng chảy của nước đá tính theo kelvin là bao nhiêu?", "273 K."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép, nối"]],
-      meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): đây là phần kiểm tra nhanh từ vựng cuối bài – 5 cặp theo bảng từ vựng Lesson 12.5 (specific latent heat of fusion, melting point, casting, electric furnace, alloy; “furnace” đổi thành “electric furnace – lò nung điện” cho khớp tài liệu)."
     },
 
     /* ===== 21. Củng cố: đúng/sai ===== */
     {
-      phut: 2,
+      them: true, phut: 2,
       hd: { vi: "Củng cố · Review", en: "Review" },
       tieu: { vi: "Củng cố: Đúng hay sai?", en: "Review: True or false?" },
       khoi: [
@@ -835,7 +1026,7 @@ window.BAI_GIANG = {
       hoiGV: [["Correct the false statements.", "Sửa lại các câu sai.", "See the explanations (xem phần giải thích)."]],
       lenh: [["You have fifteen seconds for each statement.", "Mỗi câu có mười lăm giây."]],
       tu: [["statement", "/ˈsteɪtmənt/", "phát biểu"]],
-      meo: "Trò chơi củng cố; câu 1 theo “Trắc nghiệm đúng/sai” của PowerPoint KGV (ứng dụng), các câu còn lại tổng hợp từ bài và hoạt động AI. Đã tính: 3,34·10⁵ · 2 = 6,68·10⁵ J."
+      meo: "Trò chơi củng cố; câu 1 theo “Trắc nghiệm đúng/sai” của PowerPoint KGV (ứng dụng), các câu còn lại tổng hợp từ bài và hoạt động AI. Đã tính: 3,34·10⁵ · 2 = 6,68·10⁵ J. Từ rà soát 13/12/2026 là phần thêm (them) để tiết 2 không quá 45 phút; dùng khi còn giờ."
     },
 
     /* ===== 22. Tổng kết ===== */

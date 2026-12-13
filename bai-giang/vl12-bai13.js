@@ -28,10 +28,11 @@
    ở slide 1); đề Vận dụng 3 đúng là oxygen 3,96 kg, ρ₀ = 1,43 kg/m³ ⇒ T ≈ 236,6 K ≈ −36,4 °C (vietjack: 236,5 K) – giữ nguyên; các trang
    lời giải ghi sai đáp số Vận dụng 4 (20 atm, 30 atm) – bài giảng giữ 19 atm (đã tính lại). Tính lại mọi phép tính: đều đúng.
    Hình: sửa nap-binh.svg (mg vẽ lệch ra ngoài nắp, có nét nối thừa → đặt mg tại tâm nắp, màu riêng); vẽ mới nua-khi-thoat.svg
-   (slide 15, chọn phần khí ở lại). Thêm slide 17 thí nghiệm (phần thêm): PhET Gas Properties kiểm chứng Vận dụng 4 và video
+   (slide 16, chọn phần khí ở lại). Thêm slide 18 thí nghiệm (phần thêm): PhET Gas Properties kiểm chứng Vận dụng 4 và video
    YouTube B1UmK90s1fA "Balloon inside a bell jar being evacuated" (Physics with Simon Poliakoff) liên hệ bóng thám không;
-   slide 17–22 cũ → 18–23. Thêm đáp án mẫu hoiGV hộp quà; thêm khbd (7 hoạt động, 2 tiết). Thầy xem lại: Ví dụ 1 (nắp bình) lấy từ
-   PowerPoint PPTVL 12 – chưa chắc trùng Ví dụ 1 SGK; Hình 13.4 vẽ lại theo lời giải; slide 17 cần mạng, thầy thử trước giao diện PhET. */
+   slide 17–22 cũ → 18–23 (nay là 19–24 sau khi thêm slide Từ vựng). Thêm đáp án mẫu hoiGV hộp quà; thêm khbd (7 hoạt động, 2 tiết). Thầy xem lại: Ví dụ 1 (nắp bình) lấy từ
+   PowerPoint PPTVL 12 – chưa chắc trùng Ví dụ 1 SGK; Hình 13.4 vẽ lại theo lời giải; slide 18 cần mạng, thầy thử trước giao diện PhET.
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl12-bai13",
   tomTat: "../#/bai/bai-13-bai-tap-ve-khi-li-tuong",
@@ -42,7 +43,7 @@ window.BAI_GIANG = {
     thoiLuong: "2 tiết (90 phút) · tuần 16–17 theo kế hoạch giáo dục",
     thietBi: {
       gv: [
-        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video (slide 17).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 17)." },
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video (slide 18).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 18)." },
         { vi: "Phiếu học tập số 1 (bảng ba đẳng quá trình để trống); bộ thẻ ✔/✘ cho trò chơi đúng – sai; bảng phụ ghi ba bước giải bài tập.", en: "Worksheet 1 (a blank table of the three processes); ✔/✘ cards for the true–false game; a board with the three solving steps." },
         { vi: "Tệp bảng tính mẫu (Excel/Google Trang tính) có các cột p, V, T, lượng khí, pV/T; một lời giải AI có lỗi chuẩn bị sẵn (quên nửa lượng khí thoát ra, ra 38 atm).", en: "A sample spreadsheet with columns p, V, T, amount of gas, pV/T; a prepared AI solution with a mistake (it forgets the half that escapes and gets 38 atm)." }
       ],
@@ -51,76 +52,221 @@ window.BAI_GIANG = {
         { vi: "Ôn Bài 8–12 (mô hình động học phân tử, định luật Boyle, Charles, phương trình trạng thái); mỗi nhóm một điện thoại hoặc máy tính có bảng tính.", en: "Review Lessons 8–12; one phone or laptop with a spreadsheet app per group." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 3 – Lớp 12, Lesson 12.13) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – tài liệu không có dự án cho chương Khí lí tưởng; thay bằng bài thuyết trình ngắn bằng tiếng Anh (2–3 phút) giải thích một ứng dụng (lốp xe, bình gas, bóng thám không) bằng các định luật chất khí. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – the guide has no project for the ideal gas chapter, so Ss give a short English presentation (2–3 minutes) explaining one application (tyres, gas cylinders, weather balloons) with the gas laws. Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 12.13, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "ideal gas", am: "/aɪˈdiːəl ɡæs/", nghia: "khí lí tưởng", cau: "The equation of state for an ideal gas can be expressed as pV = nRT." },
+        { tu: "thermodynamic temperature", am: "/ˌθɜːməʊdaɪˈnæmɪk ˈtemprətʃə(r)/", nghia: "nhiệt độ nhiệt động lực học", cau: "The thermodynamic temperature must be measured in kelvins rather than degrees Celsius." },
+        { tu: "amount of substance", am: "/əˈmaʊnt əv ˈsʌbstəns/", nghia: "lượng chất (số mol)", cau: "The amount of substance is an SI base quantity with the base unit mol." },
+        { tu: "molar mass", am: "/ˈməʊlə mæs/", nghia: "khối lượng mol", cau: "The mass of the gas can be determined if both the amount of substance and the molar mass are known." },
+        { tu: "pressure", am: "/ˈpreʃə(r)/", nghia: "áp suất", cau: "Explain how molecular movement causes the pressure exerted by a gas." },
+        { tu: "volume", am: "/ˈvɒljuːm/", nghia: "thể tích", cau: "The volume of the rigid container remains constant during the isochoric cooling process." },
+        { tu: "mass", am: "/mæs/", nghia: "khối lượng", cau: "A fixed mass of gas undergoes an expansion at a constant temperature." },
+        { tu: "isochoric", am: "/ˌaɪsəˈkɒrɪk/", nghia: "đẳng tích", cau: "Because the container's volume is fixed, the cooling process is isochoric." },
+        { tu: "isobaric", am: "/ˌaɪsəˈbærɪk/", nghia: "đẳng áp", cau: "In an isobaric process, the volume of a fixed mass of gas is directly proportional to its thermodynamic temperature." },
+        { tu: "isothermal", am: "/ˌaɪsəˈθɜːml/", nghia: "đẳng nhiệt", cau: "The air in the syringe is compressed isothermally when the piston is pushed in slowly." },
+        { tu: "atmospheric pressure", am: "/ˌætməsˈferɪk ˈpreʃə(r)/", nghia: "áp suất khí quyển", cau: "Atmospheric pressure pushes down uniformly on the lid of the cylindrical container." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Nhận biết quá trình và nêu lí do", en: "Identifying a process and giving a reason" }, mau: ["The process is isochoric because the volume of the container is fixed.", "The gas is compressed isothermally, so pV stays constant."] },
+          { chucNang: { vi: "Mô tả các bước giải", en: "Describing the steps of a solution" }, mau: ["First, I convert the temperature to kelvins. Then I use p₁/T₁ = p₂/T₂.", "The amount of gas does not change, so I can use p₁V₁/T₁ = p₂V₂/T₂."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The new pressure of the gas is … pascals.", "The amount of substance is … moles, so the mass is … kilograms."] },
+          { chucNang: { vi: "Giải thích bằng mô hình phân tử", en: "Explaining with the molecular model" }, mau: ["When the gas cools, the molecules move more slowly, so they hit the walls less often and less hard and the pressure decreases."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu tiếng Anh khi sửa câu sai trong trò chơi đúng – sai, trình bày bước giải ví dụ trên bảng, chỉ ra lỗi trong lời giải AI và trả lời phiếu ra lớp.", en: "Ss produce English sentences when they correct the false statements in the true–false game, present the steps of a worked example on the board, point out the mistake in the AI solution and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Phương trình trạng thái p₁V₁/T₁ = p₂V₂/T₂, các quá trình đẳng nhiệt, đẳng tích, đẳng áp; phương trình Clapeyron pV = nRT với n = m/M; ba bước giải bài tập; T đo bằng kelvin.", en: "The equation of state p₁V₁/T₁ = p₂V₂/T₂; isothermal, isochoric and isobaric processes; pV = nRT with n = m/M; the three solving steps; T in kelvins." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để gọi tên quá trình, trình bày các bước giải, nêu kết quả có đơn vị.", en: "Use the key words and the sentence frames in b) to name the process, describe the solving steps and give results with units." },
+        cognition: { vi: "Xác định lượng khí có đổi không, trạng thái đầu – cuối, chọn hệ thức; phân tích lực lên nắp bình; đọc đồ thị p–V, p–T; kiểm chứng lời giải AI.", en: "Decide whether the amount of gas changes, identify the initial and final states and choose a relation; analyse the forces on a lid; read p–V and p–T graphs; check an AI solution." },
+        culture: { vi: "An toàn khi nạp, cất giữ bình khí, bình gas; vì sao lọ thức ăn nguội khó mở; dùng AI trung thực trong học tập.", en: "Safety when filling and storing gas tanks and cylinders; why a cooled food jar is hard to open; using AI honestly in learning." }
+      },
+      phieu: {
+        tomTat: [
+          "An ideal gas obeys the equation of state pV = nRT, where p is the pressure, V is the volume, n is the amount of substance (number of moles), R = 8.31 J/(mol·K) is the molar gas constant and T is the thermodynamic temperature.",
+          "The amount of substance n is related to the mass of the gas m and its molar mass M by n = m/M.",
+          "For a fixed mass of gas: p₁V₁/T₁ = p₂V₂/T₂. Isothermal (T constant): p₁V₁ = p₂V₂. Isochoric (V constant): p₁/T₁ = p₂/T₂. Isobaric (p constant): V₁/T₁ = V₂/T₂. Always use T in kelvins: T = t + 273."
+        ],
+        viDu: {
+          de: "A vertical cylindrical container with a capacity of 8.0 L is sealed with a lid of mass 2.0 kg and diameter 20 cm. Initially, the gas inside is at 100 °C and at a pressure equal to the atmospheric pressure of 1.0 × 10⁵ Pa. The temperature of the gas then decreases to 20 °C. (a) Determine the new pressure of the gas inside the container. (b) Calculate the minimum upward force needed to open the lid. (Take g = 9.8 m/s².)",
+          buoc: [
+            "Step 1 – Identify the known values: T₁ = 100 + 273 = 373 K, T₂ = 20 + 273 = 293 K, p₁ = 1.0 × 10⁵ Pa, V constant (isochoric); m = 2.0 kg, d = 0.20 m, so S = πd²/4 ≈ 0.0314 m².",
+            "Step 2 – Write the formulas: isochoric process p₁/T₁ = p₂/T₂ ⇒ p₂ = p₁T₂/T₁. To open the lid: F + p₂S = mg + p₁S ⇒ F = mg + (p₁ − p₂)S.",
+            "Step 3 – Substitute and conclude: (a) p₂ = (1.0 × 10⁵)(293)/373 ≈ 7.86 × 10⁴ Pa. (b) F = 2.0 × 9.8 + (1.0 × 10⁵ − 7.86 × 10⁴) × 0.0314 ≈ 19.6 + 674 ≈ 6.9 × 10² N."
+          ]
+        },
+        cau: [
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["isothermal", "đẳng nhiệt"], ["isochoric", "đẳng tích"], ["isobaric", "đẳng áp"], ["molar mass", "khối lượng mol"], ["amount of substance", "lượng chất (số mol)"]], dap: "1 – đẳng nhiệt; 2 – đẳng tích; 3 – đẳng áp; 4 – khối lượng mol; 5 – lượng chất (số mol)." },
+          { loai: "dien", de: "Fill in the blanks: In the equation pV = nRT, the temperature must be measured in ______. The amount of substance equals the mass of the gas divided by its ______ ______.", dap: "kelvins; molar mass." },
+          { loai: "chon", de: "A sealed rigid bottle of air is put into a refrigerator. Which relation describes the air in the bottle?", chon: ["p₁V₁ = p₂V₂", "p₁/T₁ = p₂/T₂", "V₁/T₁ = V₂/T₂", "p₁T₁ = p₂T₂"], dung: 1, dap: "B. The bottle is rigid and sealed, so the volume and the mass of the air are constant: the process is isochoric and p₁/T₁ = p₂/T₂." },
+          { loai: "dungSai", de: "The container in the worked example (rigid, sealed) cools from 100 °C to 20 °C.", y: [
+            { en: "The cooling process is isochoric.", dung: true },
+            { en: "The pressure of the gas falls to 20/100 of its initial value.", dung: false },
+            { en: "After cooling, the atmospheric pressure force on the lid is greater than the force of the gas inside.", dung: true },
+            { en: "If the gas were heated back to 100 °C, the lid would be easier to open.", dung: true }
+          ], dap: "a True: the volume is fixed. b False: temperatures must be in kelvins, p₂/p₁ = 293/373 ≈ 0.79. c True: p₂ ≈ 7.86 × 10⁴ Pa < p₁ = 1.0 × 10⁵ Pa. d True: the inside pressure returns to the atmospheric pressure, so only the weight of the lid (19.6 N) must be overcome." },
+          { loai: "tinh", de: "A quantity of gas at 1.0 × 10⁵ Pa and 273 K occupies 2.0 m³. It is compressed isothermally until its pressure reaches 5.0 × 10⁵ Pa. Determine the new volume of the gas.", dap: "Isothermal: p₁V₁ = p₂V₂ ⇒ V₂ = p₁V₁/p₂ = (1.0 × 10⁵ × 2.0)/(5.0 × 10⁵) = 0.40 m³." },
+          { loai: "tinh", de: "A rigid tank of volume 0.020 m³ contains oxygen (M = 32 g/mol) at 27 °C and 1.5 × 10⁶ Pa. Calculate the amount of substance and the mass of oxygen in the tank. (R = 8.31 J/(mol·K))", dap: "T = 27 + 273 = 300 K. n = pV/(RT) = (1.5 × 10⁶ × 0.020)/(8.31 × 300) ≈ 12.0 mol. m = nM ≈ 12.0 × 32 ≈ 385 g ≈ 0.39 kg." },
+          { loai: "tinh", de: "A sealed rigid container holds 1.00 kg of an ideal gas at a pressure of 1.0 × 10⁷ Pa. A valve is opened for a short time and some gas escapes until the pressure drops to 2.5 × 10⁶ Pa. The temperature stays constant. Calculate the mass of gas that escaped.", dap: "V and T are constant, so pV = (m/M)RT gives p ∝ m: m₂ = m₁p₂/p₁ = 1.00 × (2.5 × 10⁶)/(1.0 × 10⁷) = 0.25 kg. The mass that escaped is 1.00 − 0.25 = 0.75 kg." },
+          { loai: "giaiThich", de: "An ideal gas undergoes an isobaric expansion from state A to state B, then an isochoric pressure decrease from state B to state C. Describe the shape of each step on a p–V graph and state whether the thermodynamic temperature increases, decreases or stays the same from A to B and from B to C. Explain.", dap: "A → B: a horizontal line to the right (p constant, V increases). B → C: a vertical line downwards (V constant, p decreases). From A to B, V/T is constant, so T increases with V. From B to C, p/T is constant, so T decreases with p." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet 13 (Lesson 12.13), tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); đã tính lại ví dụ mẫu và câu 1–3 của tài liệu (đúng: 7,86·10⁴ Pa, ≈ 6,9·10² N, 0,75 kg, 0,40 m³); câu 3 (vẽ đồ thị p–V) chuyển thành câu giải thích có mô tả đồ thị; viết lại câu ví dụ “isobaric” cho chính xác (thể tích tỉ lệ thuận với nhiệt độ nhiệt động); thêm câu nối cột, điền khuyết, trắc nghiệm, đúng/sai và câu tính số mol."
+      },
+      docCongThuc: [
+        ["pV = nRT", "p V equals n R T", "Pressure times volume equals the amount of substance times the molar gas constant times the thermodynamic temperature."],
+        ["n = m/M", "n equals m over M", "The amount of substance equals the mass of the gas divided by its molar mass."],
+        ["p₁V₁/T₁ = p₂V₂/T₂", "p one V one over T one equals p two V two over T two", "For a fixed mass of gas, pV/T stays constant."],
+        ["p₁/T₁ = p₂/T₂", "p one over T one equals p two over T two", "In an isochoric process, the pressure is directly proportional to the thermodynamic temperature."],
+        ["T = t + 273", "T equals t plus two hundred and seventy-three", "The thermodynamic temperature in kelvins equals the Celsius temperature plus 273."],
+        ["J/(mol·K)", "joules per mole per kelvin", "The unit of the molar gas constant R = 8.31 J/(mol·K)."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Xác định đúng lượng khí có đổi không, trạng thái đầu – cuối và chọn đúng hệ thức.", en: "Decides correctly whether the amount of gas changes, identifies the initial and final states and chooses the right relation." },
+          { vi: "Luôn đổi nhiệt độ sang kelvin; dùng đơn vị SI trong pV = nRT; kết quả có đơn vị đúng.", en: "Always converts temperatures to kelvins, uses SI units in pV = nRT and gives results with correct units." },
+          { vi: "Phân tích đúng lực tác dụng lên nắp bình và đọc được quá trình trên đồ thị p–V, p–T.", en: "Analyses the forces on a lid correctly and reads processes on p–V and p–T graphs." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: isothermal, isochoric, isobaric, amount of substance, molar mass.", en: "Uses the key words correctly: isothermal, isochoric, isobaric, amount of substance, molar mass." },
+          { vi: "Đọc đúng công thức “p V equals n R T”, nói được các bước giải theo mẫu “First, … Then, …”.", en: "Reads “p V equals n R T” correctly and describes the solving steps with “First, … Then, …”." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết phương trình pV = nRT và đọc bằng tiếng Anh; nêu đơn vị của T.", en: "Write pV = nRT, say it in English and give the unit of T." },
+          { vi: "Bình kín cứng chứa khí ở 27 °C, 2,0·10⁵ Pa được nung tới 127 °C. Tính áp suất mới. (Đáp số: ≈ 2,67·10⁵ Pa)", en: "A sealed rigid tank holds gas at 27 °C and 2.0 × 10⁵ Pa. It is heated to 127 °C. Find the new pressure. (Answer: ≈ 2.67 × 10⁵ Pa)" },
+          { vi: "Ghép đúng nghĩa: isothermal, isochoric, isobaric; viết một câu tiếng Anh dùng từ “isochoric”.", en: "Give the meanings of isothermal, isochoric and isobaric; write one English sentence with the word “isochoric”." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động (Phiếu học tập 1, trò chơi đúng – sai)", en: "Warm-up: Worksheet 1 and the true–false game" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động (Phiếu học tập 1, trò chơi đúng – sai)", en: "Warm-up: Worksheet 1 and the true–false game" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Nhắc lại các hệ thức đẳng nhiệt, đẳng tích, đẳng áp, phương trình trạng thái và phương trình Clapeyron; tạo hứng thú vào bài tập.", en: "Recall the isothermal, isochoric and isobaric relations, the equation of state and the Clapeyron equation; get ready for problem solving." },
         noiDung: { vi: "Mục tiêu, năng lực số và AI; Phiếu học tập số 1 (bảng ba quá trình); trò chơi “Câu cá đúng – sai” 7 câu.", en: "Objectives, digital skills and AI; Worksheet 1 (three processes); the 7-statement true–false game." },
         sanPham: { vi: "Phiếu học tập 1 hoàn chỉnh: T – pV = hằng số; V – p/T = hằng số; p – V/T = hằng số; điểm các nhóm trong trò chơi.", en: "Completed Worksheet 1: T – pV = constant; V – p/T = constant; p – V/T = constant; team scores." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số/AI (slide 1–3, 4 phút); phát Phiếu học tập 1, giao cặp đôi hoàn thành trong 2 phút (slide 4); phổ biến luật trò chơi đúng – sai: đúng +20, sai −10, 15 giây mỗi câu (slide 5).",
-          thucHien: "HS làm phiếu theo cặp; ba HS lên bảng điền ba cột. Các nhóm nghe câu tiếng Anh, thảo luận 15 giây, giơ thẻ ✔/✘.",
-          baoCao: "Đại diện nhóm giơ thẻ, nhóm trả lời sai phải sửa lại câu sai bằng tiếng Anh hoặc tiếng Việt (ví dụ R = 8,31 J/(mol·K), V tỉ lệ thuận với T).",
-          ketLuan: "GV chốt: mọi hệ thức suy ra từ p₁V₁/T₁ = p₂V₂/T₂ khi khối lượng khí không đổi; pV = nRT khi cần số mol hoặc lượng khí thay đổi. Chuyển sang mục I."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số/AI (slide 1–3, 3 phút); phát phiếu từ vựng, cho HS đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); phát Phiếu học tập 1, giao cặp đôi hoàn thành trong 2 phút (slide 5); phổ biến luật trò chơi đúng – sai: đúng +20, sai −10, 15 giây mỗi câu, chơi 4 câu (slide 6).",
+            en: "T greets the class and introduces the lesson, the objectives and the digital skills and AI (slides 1–3, 3 minutes); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T hands out Worksheet 1 and asks Ss to complete it in pairs in 2 minutes (slide 5); T explains the true–false game: right +20, wrong −10, 15 seconds per statement, 4 statements (slide 6).",
+            noi: [["Good morning, class. Today we will solve problems on ideal gases.", "Chào cả lớp. Hôm nay chúng ta giải bài tập về khí lí tưởng."], ["Here is the vocabulary list. Take two minutes to read the third column silently.", "Đây là bảng từ vựng. Các em đọc thầm cột thứ ba trong hai phút."], ["Work in pairs and complete the table. You have two minutes.", "Làm theo cặp và hoàn thành bảng. Các em có hai phút."]] },
+          thucHien: { vi: "HS đọc thầm bảng từ, nhắc lại từ khó theo GV; làm phiếu theo cặp; ba HS lên bảng điền ba cột. Các nhóm nghe câu tiếng Anh, thảo luận 15 giây, giơ thẻ ✔/✘.",
+            en: "Ss read the vocabulary list silently and repeat the difficult words after T; they complete the worksheet in pairs and three Ss fill in the three columns on the board. The groups listen to each English statement, discuss for 15 seconds and show a ✔ or ✘ card.",
+            noi: [["Listen and repeat: thermodynamic temperature, isochoric, isothermal.", "Nghe và nhắc lại: thermodynamic temperature, isochoric, isothermal."], ["You have fifteen seconds. Show your cards.", "Các em có mười lăm giây. Giơ thẻ lên."]] },
+          baoCao: { vi: "Đại diện nhóm giơ thẻ, nhóm trả lời sai phải sửa lại câu sai bằng tiếng Anh hoặc tiếng Việt (ví dụ R = 8,31 J/(mol·K), V tỉ lệ thuận với T).",
+            en: "Group representatives show their cards; a group with a wrong answer must correct the false statement in English or Vietnamese (e.g. R = 8.31 J/(mol·K); V is directly proportional to T).",
+            noi: [["Why is it false? Can you correct it?", "Vì sao sai? Em sửa lại được không?"]] },
+          ketLuan: { vi: "GV chốt: mọi hệ thức suy ra từ p₁V₁/T₁ = p₂V₂/T₂ khi khối lượng khí không đổi; pV = nRT khi cần số mol hoặc lượng khí thay đổi. Chuyển sang mục I.",
+            en: "T concludes: all the relations come from p₁V₁/T₁ = p₂V₂/T₂ when the mass of gas is fixed; we use pV = nRT when we need the number of moles or when the amount of gas changes. → Part I.",
+            noi: [["All these relations come from one equation of state.", "Mọi hệ thức này đều suy ra từ một phương trình trạng thái."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức (hệ thống hoá): I. Một số lưu ý khi giải bài tập về khí lí tưởng", en: "Tips for solving ideal gas problems" }, slide: [6, 7], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức (hệ thống hoá): I. Một số lưu ý khi giải bài tập về khí lí tưởng", en: "Tips for solving ideal gas problems" }, slide: [7, 8], tiet: 1,
         mucTieu: { vi: "Phân biệt bài tập định tính, định lượng, thí nghiệm; nắm ba bước giải bài tập định lượng; chọn đúng hệ thức và đơn vị.", en: "Tell qualitative, quantitative and experimental problems apart; learn the three steps; choose the right relation and units." },
         noiDung: { vi: "Ba loại bài tập; ba bước: (1) lượng khí có đổi không, (2) trạng thái đầu – cuối, quá trình, (3) thông số từng trạng thái; bảng chọn hệ thức; lưu ý T (K) và đơn vị trong pV = nRT.", en: "Three kinds of problems; three steps; the table for choosing a relation; T in kelvin and SI units in pV = nRT." },
         sanPham: { vi: "Ba bước giải chép trong vở; câu trả lời: dùng được lít trong p₁V₁ = p₂V₂, không dùng được lít trong pV = nRT với R = 8,31 J/(mol·K).", en: "The three steps in notebooks; answers: litres are fine in p₁V₁ = p₂V₂ but not in pV = nRT with R = 8.31 J/(mol·K)." },
         toChuc: {
-          chuyenGiao: "GV nêu câu hỏi “Giải bài tập chất khí bắt đầu từ đâu?”, chiếu slide 6, yêu cầu HS chép ba bước; chiếu bảng chọn hệ thức (slide 7) và hỏi hai câu về đơn vị.",
-          thucHien: "HS đọc theo GV các từ qualitative, quantitative; thảo luận cặp 1 phút về câu hỏi đơn vị.",
-          baoCao: "Hai HS trả lời câu hỏi đơn vị; lớp nhận xét.",
-          ketLuan: "GV chốt ba bước và lưu ý đơn vị (11 phút cho hai slide); treo bảng phụ ba bước để dùng suốt bài."
+          chuyenGiao: { vi: "GV nêu câu hỏi “Giải bài tập chất khí bắt đầu từ đâu?”, chiếu slide 7, yêu cầu HS chép ba bước; chiếu bảng chọn hệ thức (slide 8) và hỏi hai câu về đơn vị.",
+            en: "T asks “Where do we start when we solve a gas problem?”, shows slide 7 and asks Ss to copy the three steps; T shows the table for choosing a relation (slide 8) and asks two questions about units.",
+            noi: [["Where do we start when we solve a gas problem?", "Giải bài tập chất khí bắt đầu từ đâu?"], ["Copy the three steps into your notebooks.", "Chép ba bước vào vở."]] },
+          thucHien: { vi: "HS đọc theo GV các từ qualitative, quantitative; thảo luận cặp 1 phút về câu hỏi đơn vị.",
+            en: "Ss repeat the words qualitative and quantitative after T and discuss the unit questions in pairs for 1 minute.",
+            noi: [["Can we use litres in pV = nRT? Discuss with your partner.", "Có dùng được lít trong pV = nRT không? Thảo luận với bạn."]] },
+          baoCao: { vi: "Hai HS trả lời câu hỏi đơn vị; lớp nhận xét.",
+            en: "Two Ss answer the unit questions; the class comments.",
+            noi: [["Do you agree with this answer? Why?", "Em có đồng ý với câu trả lời của bạn không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt ba bước và lưu ý đơn vị (11 phút cho hai slide); treo bảng phụ ba bước để dùng suốt bài.",
+            en: "T finalises the three steps and the notes on units (11 minutes for the two slides) and puts up the board with the three steps for the whole lesson.",
+            noi: [["Remember: temperature is always in kelvins.", "Nhớ: nhiệt độ luôn tính bằng kelvin."]] }
         } },
-      { ten: { vi: "Luyện tập 1: Bài tập ví dụ 1–3 và Hoạt động SGK tr.54", en: "Practice 1: worked examples 1–3 and the Activity" }, slide: [8, 10], tiet: 1,
+      { ten: { vi: "Luyện tập 1: Bài tập ví dụ 1–3 và Hoạt động SGK tr.54", en: "Practice 1: worked examples 1–3 and the Activity" }, slide: [9, 11], tiet: 1,
         mucTieu: { vi: "Vận dụng ba bước giải bài toán đẳng tích có lực (nắp bình), so sánh nhiệt độ hai đường đẳng nhiệt, bài toán lượng khí thay đổi.", en: "Use the three steps for an isochoric problem with forces, comparing two isotherms, and a problem where the amount of gas changes." },
         noiDung: { vi: "Ví dụ 1: nắp bình (p₂ ≈ 7,86·10⁴ Pa; F ≈ 693 N); Ví dụ 2 và Hoạt động câu 1: đường đẳng áp, đường đẳng tích ⇒ T₁ < T₂; Ví dụ 3 và Hoạt động câu 2: lấy ra 0,75 kg khí.", en: "Example 1: the lid (p₂ ≈ 7.86 × 10⁴ Pa; F ≈ 693 N); Example 2 and Activity 1: T₁ < T₂; Example 3 and Activity 2: 0.75 kg let out." },
-        sanPham: { vi: "Hình vẽ 4 lực tác dụng lên nắp; lời giải ba ví dụ trong vở; câu trả lời trắc nghiệm ở slide 10 (A).", en: "A force diagram of the lid; solutions of the three examples; the quick-quiz answer on slide 10 (A)." },
+        sanPham: { vi: "Hình vẽ 4 lực tác dụng lên nắp; lời giải ba ví dụ trong vở; câu trả lời trắc nghiệm ở slide 11 (A).", en: "A force diagram of the lid; solutions of the three examples; the quick-quiz answer on slide 11 (A)." },
         toChuc: {
-          chuyenGiao: "GV chiếu Ví dụ 1 (slide 8, 8 phút), yêu cầu HS vẽ lực lên nắp rồi tính; Ví dụ 2 (slide 9, 6 phút) yêu cầu HS kẻ thêm đường đẳng tích; Ví dụ 3 (slide 10, 7 phút): nửa lớp làm cách 1, nửa lớp làm cách 2.",
-          thucHien: "HS làm cá nhân rồi so với bạn cùng bàn; GV đi quanh lớp, nhắc đổi °C sang K và tính diện tích S = π(d/2)².",
-          baoCao: "Mỗi ví dụ một HS lên bảng trình bày; hai nhóm báo cáo hai cách giải Ví dụ 3; lớp chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt: khí lạnh đi ở thể tích không đổi thì áp suất giảm (liên hệ lọ thức ăn khó mở); đường đẳng nhiệt xa gốc toạ độ có nhiệt độ cao hơn; khi lượng khí thay đổi dùng pV = (m/M)RT hoặc theo dõi một lượng khí xác định. Hết tiết 1."
+          chuyenGiao: { vi: "GV chiếu Ví dụ 1 (slide 9, 8 phút), yêu cầu HS vẽ lực lên nắp rồi tính; Ví dụ 2 (slide 10, 6 phút) yêu cầu HS kẻ thêm đường đẳng tích; Ví dụ 3 (slide 11, 7 phút): nửa lớp làm cách 1, nửa lớp làm cách 2.",
+            en: "T shows Example 1 (slide 9, 8 minutes) and asks Ss to draw the forces on the lid and then calculate; Example 2 (slide 10, 6 minutes): Ss draw an extra isochoric line; Example 3 (slide 11, 7 minutes): half of the class uses method 1 and the other half uses method 2.",
+            noi: [["Draw all the forces acting on the lid first.", "Trước hết vẽ tất cả các lực tác dụng lên nắp."], ["This half of the class uses method one, that half uses method two.", "Nửa lớp này làm cách một, nửa lớp kia làm cách hai."]] },
+          thucHien: { vi: "HS làm cá nhân rồi so với bạn cùng bàn; GV đi quanh lớp, nhắc đổi °C sang K và tính diện tích S = π(d/2)².",
+            en: "Ss work individually and then compare with a partner; T walks around, reminding Ss to convert °C to K and to calculate the area S = π(d/2)².",
+            noi: [["Don't forget to convert degrees Celsius to kelvins.", "Đừng quên đổi độ C sang kelvin."]] },
+          baoCao: { vi: "Mỗi ví dụ một HS lên bảng trình bày; hai nhóm báo cáo hai cách giải Ví dụ 3; lớp chọn đáp án câu hỏi nhanh.",
+            en: "For each example one S presents the solution on the board; two groups report the two methods for Example 3; the class chooses the answer to the quick question.",
+            noi: [["Can you explain your steps? First, … Then, …", "Em giải thích các bước nhé: Trước hết, … Sau đó, …"]] },
+          ketLuan: { vi: "GV chốt: khí lạnh đi ở thể tích không đổi thì áp suất giảm (liên hệ lọ thức ăn khó mở); đường đẳng nhiệt xa gốc toạ độ có nhiệt độ cao hơn; khi lượng khí thay đổi dùng pV = (m/M)RT hoặc theo dõi một lượng khí xác định. Hết tiết 1.",
+            en: "T concludes: when a gas cools at constant volume, its pressure decreases (that is why a cooled food jar is hard to open); the isotherm further from the origin has the higher temperature; when the amount of gas changes, use pV = (m/M)RT or follow a fixed amount of gas. End of period 1.",
+            noi: [["When the gas cools at constant volume, the pressure decreases.", "Khi khí lạnh đi ở thể tích không đổi, áp suất giảm."]] }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: bảng hệ thống số liệu p, V, T; AI – trợ lí cá nhân có trách nhiệm", en: "Digital skills and AI" }, slide: [11, 12], tiet: 2,
+      { ten: { vi: "Năng lực số và tích hợp AI: bảng hệ thống số liệu p, V, T; AI – trợ lí cá nhân có trách nhiệm", en: "Digital skills and AI" }, slide: [12, 13], tiet: 2,
         mucTieu: { vi: "Tổ chức số liệu p, V, T vào bảng tính và dùng công thức bảng tính (1.3.NC1b, 5.2.NC1b); cải tiến prompt, kiểm chứng lời giải AI, đề xuất quy tắc dùng AI liêm chính, đánh giá giải pháp kĩ thuật theo lợi ích cộng đồng (NLc, NLb, NLa).", en: "Organise p, V, T data in a spreadsheet; improve prompts, check AI solutions, write rules for honest AI use, judge technical ideas by community benefit." },
         noiDung: { vi: "Bảng tính mẫu cho bài bình khí 40 atm (cột pV/T kiểm tra lời giải); so sánh hai câu lệnh cho AI; tìm lỗi trong lời giải AI (38 atm); thảo luận vỏ bình gas mỏng hơn, điều hoà chạy lạnh sâu hơn.", en: "A sample spreadsheet for the 40 atm tank (pV/T column checks the answer); two prompts compared; find the mistake in an AI solution (38 atm); discuss thinner gas cylinders and colder air conditioning." },
         sanPham: { vi: "Bảng tính của nhóm cho một bài vận dụng; câu lệnh đã cải tiến; ba quy tắc dùng AI có trách nhiệm của nhóm.", en: "Each group's spreadsheet for one practice problem; an improved prompt; three group rules for using AI responsibly." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng mẫu (slide 11, 6 phút), giao mỗi nhóm lập bảng tính cho một bài ở slide 13–16; chiếu hai câu lệnh và lời giải AI có lỗi (slide 12, 6 phút), giao nhóm tìm lỗi và viết ba quy tắc.",
-          thucHien: "Nhóm nhập số liệu, dùng công thức bảng tính tính pV/T; đọc lời giải AI, đối chiếu ba bước giải; thảo luận câu hỏi nhân văn (NLa). Lớp không có mạng: kẻ bảng trên giấy, dùng lời giải AI GV in sẵn.",
-          baoCao: "Một nhóm chiếu bảng tính; một nhóm chỉ ra lỗi “quên một nửa khí thoát ra”; các nhóm đọc quy tắc dùng AI.",
-          ketLuan: "GV chốt: AI là trợ lí, người học phải tự giải trước, kiểm chứng bằng vật lí và lẽ thường, ghi rõ phần AI hỗ trợ; giải pháp kĩ thuật phải an toàn và vì lợi ích cộng đồng."
+          chuyenGiao: { vi: "GV chiếu bảng mẫu (slide 12, 6 phút), giao mỗi nhóm lập bảng tính cho một bài ở slide 14–17; chiếu hai câu lệnh và lời giải AI có lỗi (slide 13, 6 phút), giao nhóm tìm lỗi và viết ba quy tắc.",
+            en: "T shows the sample spreadsheet (slide 12, 6 minutes) and asks each group to build a spreadsheet for one problem on slides 14–17; T shows two prompts and an AI solution with a mistake (slide 13, 6 minutes) and asks the groups to find the mistake and write three rules.",
+            noi: [["Each group makes a spreadsheet for one problem.", "Mỗi nhóm lập bảng tính cho một bài."], ["Read the AI solution. Can you find the mistake?", "Đọc lời giải của AI. Các em tìm được lỗi không?"]] },
+          thucHien: { vi: "Nhóm nhập số liệu, dùng công thức bảng tính tính pV/T; đọc lời giải AI, đối chiếu ba bước giải; thảo luận câu hỏi nhân văn (NLa). Lớp không có mạng: kẻ bảng trên giấy, dùng lời giải AI GV in sẵn.",
+            en: "Groups enter the data and use a spreadsheet formula to calculate pV/T; they read the AI solution and check it against the three steps; they discuss the question on community benefit (NLa). Classes without Internet draw the table on paper and use the AI solution printed by T.",
+            noi: [["Type the formula for pV over T in the last column.", "Gõ công thức pV/T vào cột cuối."]] },
+          baoCao: { vi: "Một nhóm chiếu bảng tính; một nhóm chỉ ra lỗi “quên một nửa khí thoát ra”; các nhóm đọc quy tắc dùng AI.",
+            en: "One group shows its spreadsheet; one group points out the mistake “it forgets that half of the gas escapes”; the groups read their rules for using AI.",
+            noi: [["What is wrong with the AI solution?", "Lời giải của AI sai ở đâu?"]] },
+          ketLuan: { vi: "GV chốt: AI là trợ lí, người học phải tự giải trước, kiểm chứng bằng vật lí và lẽ thường, ghi rõ phần AI hỗ trợ; giải pháp kĩ thuật phải an toàn và vì lợi ích cộng đồng.",
+            en: "T concludes: AI is an assistant; learners must solve the problem themselves first, check the answer with physics and common sense and say clearly what AI helped with; technical solutions must be safe and benefit the community.",
+            noi: [["AI is your assistant, but you are the one who checks.", "AI là trợ lí, nhưng chính em là người kiểm tra."]] }
         } },
-      { ten: { vi: "Luyện tập 2: Bài tập vận dụng 1–5 (SGK tr.54)", en: "Practice 2: practice problems 1–5" }, slide: [13, 16], tiet: 2,
+      { ten: { vi: "Luyện tập 2: Bài tập vận dụng 1–5 (SGK tr.54)", en: "Practice 2: practice problems 1–5" }, slide: [14, 17], tiet: 2,
         mucTieu: { vi: "Giải bài tập tính toán và giải thích thực tiễn: nén đẳng nhiệt, bóng thám không, bình khí bị vỡ, lượng khí thoát ra, nhận biết quá trình trên đồ thị p–T.", en: "Solve calculation problems and explain real-life facts: isothermal compression, the weather balloon, a tank that may burst, gas escaping, processes on a p–T graph." },
         noiDung: { vi: "Câu 1 (≈ 0,4 m³, đáp án C); Câu 2 (bóng thám không); Câu 3 (≈ 236,6 K ≈ −36,4 °C, ý nghĩa an toàn); Câu 4 (19 atm, chọn phần khí ở lại); Câu 5 (chỉ 1 → 2 đẳng tích).", en: "Question 1 (≈ 0.4 m³, C); Question 2 (weather balloon); Question 3 (≈ 236.6 K ≈ −36.4 °C, safety); Question 4 (19 atm, follow the gas that stays); Question 5 (only 1 → 2 is isochoric)." },
         sanPham: { vi: "Lời giải năm câu trong vở; câu giải thích bóng thám không; nhận xét an toàn về bình khí.", en: "Solutions of the five questions; the weather balloon explanation; a safety comment on the gas tank." },
         toChuc: {
-          chuyenGiao: "GV giao câu 1–2 cả lớp (slide 13, 5 phút), câu 3 và câu 4 theo nhóm (slide 14–15, 9 phút), câu 5 cá nhân (slide 16, 4 phút); nhóm nào đã lập bảng tính ở slide 11 thì dùng cột pV/T để kiểm tra.",
-          thucHien: "HS giơ ngón tay chọn đáp án câu 1; thảo luận cặp câu 2; nhóm giải câu 3, 4 trên bảng phụ; cá nhân phân tích đồ thị câu 5.",
-          baoCao: "Đại diện nhóm trình bày câu 3, 4; HS khác chất vấn bằng câu hỏi gợi ý (Để bình ở 30 °C có an toàn không? Vì sao chọn phần khí ở lại?).",
-          ketLuan: "GV chốt cách chọn lượng khí xác định khi khí thoát ra; đường đẳng tích trên đồ thị p–T đi qua gốc O; nhấn mạnh an toàn khi nạp, cất giữ bình khí."
+          chuyenGiao: { vi: "GV giao câu 1–2 cả lớp (slide 14, 5 phút), câu 3 và câu 4 theo nhóm (slide 15–16, 9 phút), câu 5 cá nhân (slide 17, 4 phút); nhóm nào đã lập bảng tính ở slide 12 thì dùng cột pV/T để kiểm tra.",
+            en: "T sets Questions 1–2 for the whole class (slide 14, 5 minutes), Questions 3 and 4 for groups (slides 15–16, 9 minutes) and Question 5 for individual work (slide 17, 4 minutes); groups that built a spreadsheet on slide 12 use the pV/T column to check.",
+            noi: [["Questions three and four: work in groups.", "Câu ba và câu bốn: làm theo nhóm."]] },
+          thucHien: { vi: "HS giơ ngón tay chọn đáp án câu 1; thảo luận cặp câu 2; nhóm giải câu 3, 4 trên bảng phụ; cá nhân phân tích đồ thị câu 5.",
+            en: "Ss show the answer to Question 1 with their fingers; they discuss Question 2 in pairs; groups solve Questions 3 and 4 on a mini-board; each S analyses the graph in Question 5.",
+            noi: [["Show me your answer with your fingers: one, two, three or four.", "Giơ ngón tay chọn đáp án: một, hai, ba hay bốn."]] },
+          baoCao: { vi: "Đại diện nhóm trình bày câu 3, 4; HS khác chất vấn bằng câu hỏi gợi ý (Để bình ở 30 °C có an toàn không? Vì sao chọn phần khí ở lại?).",
+            en: "Group representatives present Questions 3 and 4; other Ss challenge them with the prompt questions (Is it safe to keep the tank at 30 °C? Why do we follow the gas that stays?).",
+            noi: [["Is it safe to keep the tank at thirty degrees Celsius?", "Để bình ở 30 °C có an toàn không?"], ["Why do we follow the gas that stays in the tank?", "Vì sao ta xét phần khí ở lại trong bình?"]] },
+          ketLuan: { vi: "GV chốt cách chọn lượng khí xác định khi khí thoát ra; đường đẳng tích trên đồ thị p–T đi qua gốc O; nhấn mạnh an toàn khi nạp, cất giữ bình khí.",
+            en: "T finalises how to choose a fixed amount of gas when some gas escapes; an isochoric line on a p–T graph passes through the origin O; T stresses safety when filling and storing gas tanks.",
+            noi: [["On a p–T graph, an isochoric line passes through the origin.", "Trên đồ thị p–T, đường đẳng tích đi qua gốc toạ độ."]] }
         } },
-      { ten: { vi: "Vận dụng (phần thêm): kiểm chứng bằng mô phỏng, video thật và bài đúng/sai khí cầu thám không", en: "Real life (extra): simulation, real video, weather balloon" }, slide: [17, 18], tiet: 2,
+      { ten: { vi: "Vận dụng (phần thêm): kiểm chứng bằng mô phỏng, video thật và bài đúng/sai khí cầu thám không", en: "Real life (extra): simulation, real video, weather balloon" }, slide: [18, 19], tiet: 2,
         mucTieu: { vi: "Kiểm chứng lời giải Vận dụng 4 bằng mô phỏng; giải thích hiện tượng quả bóng giãn nở khi áp suất ngoài giảm; vận dụng phương trình Clapeyron cho khí cầu thám không.", en: "Check Practice 4 with a simulation; explain why a balloon expands when the outside pressure falls; use the Clapeyron equation for a weather balloon." },
         noiDung: { vi: "PhET Gas Properties: giữ V, bớt nửa số hạt, làm lạnh 5% ⇒ p₂ ≈ 0,48·p₁; video quả bóng trong chuông hút chân không; bảng đúng/sai khí cầu 34 m³ (Đ, S, Đ, S).", en: "PhET Gas Properties: constant V, half the particles, 5% cooler ⇒ p₂ ≈ 0.48 p₁; the bell-jar balloon video; the 34 m³ balloon true–false table (T, F, T, F)." },
         sanPham: { vi: "Dự đoán và kết quả đọc trên áp kế mô phỏng; câu giải thích quả bóng to ra; bảng đúng/sai có lời giải.", en: "Predictions and gauge readings; an explanation of the growing balloon; the solved true–false table." },
         toChuc: {
-          chuyenGiao: "Nếu còn thời gian (hoặc tiết tăng cường): GV yêu cầu HS ghi dự đoán trước khi chạy mô phỏng và chiếu video (slide 17, 6 phút); giao bài đúng/sai (slide 18, 6 phút) theo nhóm.",
-          thucHien: "HS dự đoán, quan sát GV thao tác PhET (hoặc một HS lên thao tác), xem video; nhóm tính từng ý đúng/sai.",
-          baoCao: "HS so sánh số đọc được với dự đoán; đại diện nhóm báo cáo từng ý a–d kèm phép tính.",
-          ketLuan: "GV chốt: mô phỏng và thí nghiệm thật xác nhận lời giải; quy tắc “12 m giảm 1 mmHg” chỉ đúng gần mặt đất. Không đủ giờ thì giao slide 18 về nhà."
+          chuyenGiao: { vi: "Nếu còn thời gian (hoặc tiết tăng cường): GV yêu cầu HS ghi dự đoán trước khi chạy mô phỏng và chiếu video (slide 18, 6 phút); giao bài đúng/sai (slide 19, 6 phút) theo nhóm.",
+            en: "If there is time (or in an extra period): T asks Ss to write down a prediction before running the simulation and showing the video (slide 18, 6 minutes); T sets the true–false task (slide 19, 6 minutes) for groups.",
+            noi: [["Write down your prediction before we run the simulation.", "Ghi dự đoán trước khi chạy mô phỏng."]] },
+          thucHien: { vi: "HS dự đoán, quan sát GV thao tác PhET (hoặc một HS lên thao tác), xem video; nhóm tính từng ý đúng/sai.",
+            en: "Ss make predictions, watch T use PhET (or one S operates it) and watch the video; groups calculate each true–false statement.",
+            noi: [["Watch the pressure gauge carefully.", "Quan sát kĩ áp kế."]] },
+          baoCao: { vi: "HS so sánh số đọc được với dự đoán; đại diện nhóm báo cáo từng ý a–d kèm phép tính.",
+            en: "Ss compare the readings with their predictions; group representatives report each statement a–d with their calculations.",
+            noi: [["Was your prediction right?", "Dự đoán của em có đúng không?"]] },
+          ketLuan: { vi: "GV chốt: mô phỏng và thí nghiệm thật xác nhận lời giải; quy tắc “12 m giảm 1 mmHg” chỉ đúng gần mặt đất. Không đủ giờ thì giao slide 19 về nhà.",
+            en: "T concludes: the simulation and the real experiment confirm the solution; the rule “1 mmHg less for every 12 m” is only true near the ground. If there is no time, slide 19 is set as homework." }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà (trò chơi hộp quà, ghép thẻ)", en: "Review, summary and homework" }, slide: [19, 23], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà (trò chơi hộp quà, ghép thẻ)", en: "Review, summary and homework" }, slide: [20, 24], tiet: 2,
         mucTieu: { vi: "Củng cố kĩ năng giải nhanh các dạng bài tập, từ vựng Anh – Việt; giao sản phẩm số (3.1.NC1b) và quy tắc dùng AI (NLb).", en: "Practise quick problem solving and vocabulary; set the digital product and the AI rules for homework." },
         noiDung: { vi: "Trò chơi “Triệu phú kiến thức – Hộp quà bí mật” 7 hộp; ghép thẻ 10 thuật ngữ; phần Ghi nhớ; nhiệm vụ về nhà; chào lớp.", en: "The 7-box mystery game; matching 10 terms; Remember box; homework; goodbye." },
         sanPham: { vi: "Đáp số các hộp quà (2,78 atm; 192 kPa; 0,069 kg; 372,5 K; 2 atm); kết quả ghép thẻ; HS ghi nhiệm vụ về nhà.", en: "Box answers (2.78 atm; 192 kPa; 0.069 kg; 372.5 K; 2 atm); matching results; homework written down." },
         toChuc: {
-          chuyenGiao: "GV tổ chức trò chơi hộp quà theo 4 đội, 30 giây mỗi hộp (slide 19, 7 phút); trò chơi ghép thẻ (slide 20, 3 phút); chiếu tổng kết (slide 21, 3 phút) và nhiệm vụ về nhà (slide 22, 2 phút).",
-          thucHien: "Các đội chọn hộp, dùng máy tính cầm tay, nêu hệ thức đã dùng; mỗi đội cử một bạn lên ghép thẻ; cả lớp đọc to phần Ghi nhớ.",
-          baoCao: "Đội trả lời đúng và nêu đúng hệ thức được điểm; đội ghép nhanh nhất được thưởng.",
-          ketLuan: "GV tổng kết ba bước giải, nhắc luôn dùng kelvin; giao sản phẩm số (sơ đồ tư duy hoặc 3–5 slide chương Khí lí tưởng) và 3 quy tắc dùng AI, nộp vào nhóm lớp; chuẩn bị Bài 14. Từ trường; chào lớp (slide 23)."
+          chuyenGiao: { vi: "GV tổ chức trò chơi hộp quà theo 4 đội, 30 giây mỗi hộp (slide 20, 7 phút); trò chơi ghép thẻ (slide 21, 3 phút) – kiểm tra nhanh 4 từ khoá của bảng từ vựng; chiếu tổng kết (slide 22, 3 phút) và nhiệm vụ về nhà (slide 23, 2 phút).",
+            en: "T organises the mystery-box game for 4 teams, 30 seconds per box (slide 20, 7 minutes); the card-matching game (slide 21, 3 minutes) is the quick check of 4 key words from the vocabulary list; T shows the summary (slide 22, 3 minutes) and the homework (slide 23, 2 minutes).",
+            noi: [["Now it's time for the mystery boxes. Each team chooses a box.", "Đến trò hộp quà bí mật. Mỗi đội chọn một hộp."], ["Come to the board and match the words with their meanings.", "Lên bảng ghép từ với nghĩa của nó."]] },
+          thucHien: { vi: "Các đội chọn hộp, dùng máy tính cầm tay, nêu hệ thức đã dùng; mỗi đội cử một bạn lên ghép thẻ; cả lớp đọc to phần Ghi nhớ.",
+            en: "Teams choose a box, use their calculators and say which relation they used; each team sends one S to match the cards; the whole class reads the Remember box aloud.",
+            noi: [["Which relation did you use?", "Em đã dùng hệ thức nào?"]] },
+          baoCao: { vi: "Đội trả lời đúng và nêu đúng hệ thức được điểm; đội ghép nhanh nhất được thưởng.",
+            en: "A team scores when it gives the right answer and the right relation; the fastest matching team gets a bonus.",
+            noi: [["Well done! Your team gets two points.", "Giỏi lắm! Đội em được hai điểm."]] },
+          ketLuan: { vi: "GV tổng kết ba bước giải, nhắc luôn dùng kelvin; giao sản phẩm số (sơ đồ tư duy hoặc 3–5 slide chương Khí lí tưởng) và 3 quy tắc dùng AI, nộp vào nhóm lớp; chuẩn bị Bài 14. Từ trường; chào lớp (slide 24).",
+            en: "T sums up the three solving steps and reminds Ss to always use kelvins; T sets the digital product (a mind map or 3–5 slides on the ideal gas chapter) and 3 rules for using AI, to be sent to the class group; Ss prepare Lesson 14. Magnetic fields; T says goodbye (slide 24).",
+            noi: [["To sum up: find the states, choose the relation and always use kelvins.", "Tóm lại: xác định các trạng thái, chọn hệ thức và luôn dùng kelvin."], ["Next time we start a new chapter: magnetic fields. Goodbye, class.", "Buổi sau ta bắt đầu chương mới: từ trường. Chào cả lớp."]] }
         } }
     ]
   },
@@ -145,7 +291,7 @@ window.BAI_GIANG = {
         ["Get your calculators ready.", "Chuẩn bị máy tính cầm tay."]
       ],
       tu: [["problem", "/ˈprɒbləm/", "bài tập, bài toán"], ["method", "/ˈmeθəd/", "phương pháp"], ["ideal gas", "/aɪˈdiːəl ɡæs/", "khí lí tưởng"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 16–17, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Lưu ý khi giải bài tập, II. Bài tập ví dụ 1–3 và Hoạt động tr.54 (slide 2–10). Tiết 2: hoạt động năng lực số/AI, bài tập vận dụng 1–5, trò chơi, củng cố, thí nghiệm kiểm chứng (slide 17, phần thêm), tổng kết (slide 11–22). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập, trắc nghiệm, đúng/sai, vận dụng) và PPTVL 12 (trò chơi khởi động, bảng công thức, lời giải, trò chơi “Triệu phú kiến thức”). Trang SGK: Bài 13 ở tr.52–54 (Hoạt động và bài tập Vận dụng 1–5 ở tr.54) – đã đối chiếu với trang lời giải SGK KNTT (vietjack.com, loigiaihay.com)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 16–17, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Lưu ý khi giải bài tập, II. Bài tập ví dụ 1–3 và Hoạt động tr.54 (slide 2–11). Tiết 2: hoạt động năng lực số/AI, bài tập vận dụng 1–5, trò chơi, củng cố, thí nghiệm kiểm chứng (slide 18, phần thêm), tổng kết (slide 12–23). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập, trắc nghiệm, đúng/sai, vận dụng) và PPTVL 12 (trò chơi khởi động, bảng công thức, lời giải, trò chơi “Triệu phú kiến thức”). Trang SGK: Bài 13 ở tr.52–54 (Hoạt động và bài tập Vận dụng 1–5 ở tr.54) – đã đối chiếu với trang lời giải SGK KNTT (vietjack.com, loigiaihay.com)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -174,7 +320,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số & AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số & AI trong bài", en: "Digital skills & AI in this lesson" },
       tieu: { vi: "Năng lực số và trí tuệ nhân tạo (AI)", en: "Digital competence and artificial intelligence (AI)" },
       khoi: [
@@ -197,12 +343,54 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Is it honest to copy an AI solution as your homework?", "Chép nguyên lời giải AI làm bài về nhà có trung thực không?", "No; we must solve it ourselves and say how we used AI (không; phải tự giải và ghi rõ cách dùng AI)."]],
       tu: [["academic honesty", "/ˌækəˈdemɪk ˈɒnəsti/", "liêm chính học thuật"], ["assistant", "/əˈsɪstənt/", "trợ lí"], ["critical thinking", "/ˈkrɪtɪkl ˈθɪŋkɪŋ/", "tư duy phản biện"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 11–12 và nhiệm vụ về nhà."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 12–13 và nhiệm vụ về nhà."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["ideal gas", "khí lí tưởng", "The equation of state for an ideal gas can be expressed as pV = nRT."],
+            ["thermodynamic temperature", "nhiệt độ nhiệt động lực học", "The thermodynamic temperature must be measured in kelvins rather than degrees Celsius."],
+            ["amount of substance", "lượng chất (số mol)", "The amount of substance is an SI base quantity with the base unit mol."],
+            ["molar mass", "khối lượng mol", "The mass of the gas can be determined if both the amount of substance and the molar mass are known."],
+            ["pressure", "áp suất", "Explain how molecular movement causes the pressure exerted by a gas."],
+            ["volume", "thể tích", "The volume of the rigid container remains constant during the isochoric cooling process."],
+            ["mass", "khối lượng", "A fixed mass of gas undergoes an expansion at a constant temperature."],
+            ["isochoric", "đẳng tích", "Because the container's volume is fixed, the cooling process is isochoric."],
+            ["isobaric", "đẳng áp", "In an isobaric process, the volume of a fixed mass of gas is directly proportional to its thermodynamic temperature."],
+            ["isothermal", "đẳng nhiệt", "The air in the syringe is compressed isothermally when the piston is pushed in slowly."],
+            ["atmospheric pressure", "áp suất khí quyển", "Atmospheric pressure pushes down uniformly on the lid of the cylindrical container."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Quá trình là đẳng tích vì thể tích bình không đổi.”", en: "Useful language: “The process is isochoric because the volume of the container is fixed.”" },
+          { vi: "Mẫu câu: “Trước hết, em đổi nhiệt độ sang kelvin: T = t + 273.”", en: "Useful language: “First, I convert the temperature to kelvins: T = t + 273.”" },
+          { vi: "Mẫu câu: “Lượng chất bằng khối lượng khí chia cho khối lượng mol.”", en: "Useful language: “The amount of substance equals the mass of the gas divided by its molar mass.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: thermodynamic temperature, isochoric, isothermal, molar mass.", "Nghe và nhắc lại: thermodynamic temperature, isochoric, isothermal, molar mass."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [
+        ["Which word means “đẳng tích”?", "Từ nào có nghĩa là “đẳng tích”?", "Isochoric."],
+        ["In which unit must we measure the thermodynamic temperature?", "Nhiệt độ nhiệt động lực học phải đo bằng đơn vị nào?", "In kelvins (K), not in degrees Celsius."]
+      ],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["thermodynamic temperature", "/ˌθɜːməʊdaɪˈnæmɪk ˈtemprətʃə(r)/", "nhiệt độ nhiệt động lực học"], ["isochoric", "/ˌaɪsəˈkɒrɪk/", "đẳng tích"], ["isothermal", "/ˌaɪsəˈθɜːml/", "đẳng nhiệt"], ["molar mass", "/ˈməʊlə mæs/", "khối lượng mol"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (thermodynamic, isochoric, isothermal); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: isothermal, isobaric, isochoric, amount of substance). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.13 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý thuật ngữ: bài giảng có chỗ dùng “absolute temperature” (nhiệt độ tuyệt đối) và “amount of gas” (lượng khí) – cùng nghĩa với “thermodynamic temperature”, “amount of substance” trong bảng từ; SGK KNTT gọi pV = nRT là phương trình Clapeyron, tài liệu tiếng Anh gọi là “equation of state for an ideal gas” – cả hai cách gọi đều dùng được."
     },
 
     /* ===== 4. Khởi động: phiếu học tập 1 ===== */
     {
-      phut: 4,
+      phut: 3,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Phiếu học tập số 1: hoàn thành bảng", en: "Worksheet 1: complete the table" },
       khoi: [
@@ -231,7 +419,7 @@ window.BAI_GIANG = {
 
     /* ===== 5. Khởi động: đúng/sai ===== */
     {
-      phut: 5,
+      phut: 3,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi khởi động: Câu cá đúng – sai", en: "Warm-up game: True or false fishing" },
       khoi: [
@@ -260,7 +448,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why is it false? Correct it, please.", "Vì sao sai? Em sửa lại nhé.", "Students give the correct statement (học sinh nói câu đúng)."]],
       lenh: [["You have fifteen seconds.", "Các em có mười lăm giây."], ["Time's up! Show your answers.", "Hết giờ! Giơ đáp án lên."]],
       tu: [["true", "/truː/", "đúng"], ["false", "/fɔːls/", "sai"], ["interact", "/ˌɪntərˈækt/", "tương tác"]],
-      meo: "Theo PowerPoint PPTVL 12, trò chơi khởi động “Câu cá” (7 câu đúng/sai, luật +20/−10 điểm). Đã chỉnh câu 4 (PowerPoint gọi pV = nRT là “phương trình trạng thái”; SGK KNTT gọi là phương trình Clapeyron)."
+      meo: "Theo PowerPoint PPTVL 12, trò chơi khởi động “Câu cá” (7 câu đúng/sai, luật +20/−10 điểm). Đã chỉnh câu 4 (PowerPoint gọi pV = nRT là “phương trình trạng thái”; SGK KNTT gọi là phương trình Clapeyron). Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide Từ vựng (slide 4, 4 phút) nên tiết 1 trả 4 phút ở phần mở đầu – slide 3 (năng lực số & AI) 2 → 1 phút, Phiếu học tập 1 (slide 5) 4 → 3 phút, trò chơi này 5 → 3 phút: chơi 4 câu (câu 2, 3, 4, 5), các câu còn lại dùng nếu còn giờ."
     },
 
     /* ===== 6. I. Lưu ý khi giải bài tập ===== */
@@ -440,7 +628,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which two rows describe the same amount of gas?", "Hai hàng nào mô tả cùng một lượng khí?", "Rows 1' and 2 (hàng 1' và hàng 2)."]],
       lenh: [["Each group builds the table for one problem on the next slides.", "Mỗi nhóm lập bảng cho một bài ở các slide sau."]],
       tu: [["row", "/rəʊ/", "hàng"], ["column", "/ˈkɒləm/", "cột"], ["pattern", "/ˈpætn/", "quy luật"]],
-      meo: "Đáp ứng năng lực số 1.3.NC1b (tổ chức dữ liệu p, V, T trong bảng hệ thống) và 5.2.NC1b (Phụ lục I/III). Bảng mẫu dùng số liệu Vận dụng 4 (slide 15) – đã tính lại p₂ = 40 · 0,5 · 285/300 = 19 atm. Không có máy tính: kẻ bảng trên giấy."
+      meo: "Đáp ứng năng lực số 1.3.NC1b (tổ chức dữ liệu p, V, T trong bảng hệ thống) và 5.2.NC1b (Phụ lục I/III). Bảng mẫu dùng số liệu Vận dụng 4 (slide 16) – đã tính lại p₂ = 40 · 0,5 · 285/300 = 19 atm. Không có máy tính: kẻ bảng trên giấy."
     },
 
     /* ===== 12. AI: trợ lí có trách nhiệm ===== */
@@ -557,7 +745,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why do we choose the gas that stays, not all the gas?", "Vì sao chọn phần khí ở lại mà không chọn toàn bộ khí?", "So that the mass is fixed and we can use the equation of state (để khối lượng khí xác định)."]],
       tu: [["escape", "/ɪˈskeɪp/", "thoát ra"], ["compressed gas", "/kəmˈprest ɡæs/", "khí nén"]],
-      meo: "Theo PowerPoint KGV và PPTVL 12, Vận dụng câu 4 (lời giải: trạng thái 1 V₁ = V/2, T₁ = 300 K; trạng thái 2 V₂ = V, T₂ = 285 K). Đã tính lại: 19 atm. Đây cũng là bài mẫu cho hoạt động bảng số liệu (slide 11) và AI (slide 12). Hình nua-khi-thoat.svg (vẽ mới 13/12/2026) giúp học sinh thấy “phần khí ở lại” là lượng khí xác định. Lưu ý: vietjack.com và loigiaihay.com ghi đáp số 30 atm, 20 atm là sai (quên một nửa lượng khí thoát ra); đáp số đúng 19 atm."
+      meo: "Theo PowerPoint KGV và PPTVL 12, Vận dụng câu 4 (lời giải: trạng thái 1 V₁ = V/2, T₁ = 300 K; trạng thái 2 V₂ = V, T₂ = 285 K). Đã tính lại: 19 atm. Đây cũng là bài mẫu cho hoạt động bảng số liệu (slide 12) và AI (slide 13). Hình nua-khi-thoat.svg (vẽ mới 13/12/2026) giúp học sinh thấy “phần khí ở lại” là lượng khí xác định. Lưu ý: vietjack.com và loigiaihay.com ghi đáp số 30 atm, 20 atm là sai (quên một nửa lượng khí thoát ra); đáp số đúng 19 atm."
     },
 
     /* ===== 16. Vận dụng 5: đồ thị p–T ===== */
@@ -633,7 +821,7 @@ window.BAI_GIANG = {
         ["Watch carefully and compare with your prediction.", "Quan sát kĩ và so sánh với dự đoán."]
       ],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["bell jar", "/ˈbel dʒɑː(r)/", "chuông thuỷ tinh"], ["pressure gauge", "/ˈpreʃə ɡeɪdʒ/", "áp kế"]],
-      meo: "Slide thêm (13/12/2026) để kiểm chứng Vận dụng 4 (slide 15) và Vận dụng 2 (slide 13). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Trong PhET, nhiệt độ thay đổi theo nút Heat/Cool nên chỉ cần T₂ gần 0,95·T₁ (ví dụ 300 K → 285 K); số hạt đặt ở bảng Particles; áp suất dao động – đọc giá trị trung bình. Thầy thử trước giao diện. Không có mạng: bỏ qua, dùng hình nua-khi-thoat.svg ở slide 15."
+      meo: "Slide thêm (13/12/2026) để kiểm chứng Vận dụng 4 (slide 16) và Vận dụng 2 (slide 14). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Trong PhET, nhiệt độ thay đổi theo nút Heat/Cool nên chỉ cần T₂ gần 0,95·T₁ (ví dụ 300 K → 285 K); số hạt đặt ở bảng Particles; áp suất dao động – đọc giá trị trung bình. Thầy thử trước giao diện. Không có mạng: bỏ qua, dùng hình nua-khi-thoat.svg ở slide 16."
     },
 
     /* ---- 18. Thêm: đúng/sai khí cầu thám không ---- */
@@ -712,11 +900,11 @@ window.BAI_GIANG = {
           cap: [
             ["initial state", "trạng thái đầu"],
             ["final state", "trạng thái cuối"],
-            ["isothermal process", "quá trình đẳng nhiệt"],
-            ["isobaric process", "quá trình đẳng áp"],
-            ["isochoric process", "quá trình đẳng tích"],
+            ["isothermal", "đẳng nhiệt"],
+            ["isobaric", "đẳng áp"],
+            ["isochoric", "đẳng tích"],
             ["equation of state", "phương trình trạng thái"],
-            ["amount of gas", "lượng khí"],
+            ["amount of substance", "lượng chất (số mol)"],
             ["qualitative problem", "bài tập định tính"],
             ["quantitative problem", "bài tập định lượng"],
             ["academic honesty", "liêm chính học thuật"]
@@ -727,7 +915,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the first step in solving a gas problem?", "Bước đầu tiên khi giải bài tập chất khí là gì?", "Decide whether the amount of gas changes (xem lượng khí có thay đổi không)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép, nối"]],
-      meo: "Mỗi đội cử 1 bạn lên ghép, đội nhanh nhất được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Mỗi đội cử 1 bạn lên ghép, đội nhanh nhất được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): 4 cặp isothermal, isobaric, isochoric, amount of substance lấy đúng từ khoá và nghĩa trong bảng từ vựng Lesson 12.13 (slide 4) – đây là phần kiểm tra nhanh từ vựng cuối bài."
     },
 
     /* ===== 21. Tổng kết ===== */

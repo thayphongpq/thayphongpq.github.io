@@ -17,11 +17,12 @@
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (4,2), tiếng Anh dùng dấu chấm (4.2).
    Rà soát 13/12/2026: đối chiếu đề và đáp số Bài 3, 4, 5 SGK tr.32 với lời giải trên vietjack.com (100,8 s; còn 247 g; 777,3 J/s – khớp);
-   sửa sơ đồ chương (nhãn “Latent heat of …” → “Specific latent heat of …”, khớp “nhiệt … riêng”); thêm hình xi-lanh – lực ma sát (slide 7)
-   và đồ thị nhiệt độ – thời gian khi đun nước (slide 15); ghi rõ “bỏ qua áp suất khí quyển” ở Bài 2 và câu đúng/sai slide 13; τ → t;
-   thêm đáp án mẫu cho câu hỏi hộp quà; thêm slide 17 góc thí nghiệm (PhET Energy Forms and Changes; video ISLE Physics “Teabags in hot
-   and cold water”), đánh số lại slide 17–22 → 18–23; thêm khbd (8 hoạt động). Thầy xem lại: cách hiểu đề Bài 5 (777 J/s hay 583 J/s, xem
-   ghi chú slide 16); mô phỏng và video cần mạng (slide 17 là phần thêm). */
+   sửa sơ đồ chương (nhãn “Latent heat of …” → “Specific latent heat of …”, khớp “nhiệt … riêng”); thêm hình xi-lanh – lực ma sát (slide 8)
+   và đồ thị nhiệt độ – thời gian khi đun nước (slide 16); ghi rõ “bỏ qua áp suất khí quyển” ở Bài 2 và câu đúng/sai slide 14; τ → t;
+   thêm đáp án mẫu cho câu hỏi hộp quà; thêm slide 18 góc thí nghiệm (PhET Energy Forms and Changes; video ISLE Physics “Teabags in hot
+   and cold water”), đánh số lại các slide sau (lúc đó 17–22 → 18–23); thêm khbd (8 hoạt động). Thầy xem lại: cách hiểu đề Bài 5 (777 J/s hay 583 J/s, xem
+   ghi chú slide 17); mô phỏng và video cần mạng (slide 18 là phần thêm).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl12-bai07",
   tomTat: "../#/bai/bai-7-bai-tap-ve-vat-li-nhiet",
@@ -43,86 +44,238 @@ window.BAI_GIANG = {
         { vi: "Giấy A3, bút màu để vẽ sơ đồ chương (hoặc ứng dụng sơ đồ tư duy số).", en: "A3 paper and coloured pens for the chapter map (or a digital mind-map app)." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 3 – Lớp 12, Lesson 12.7) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương của tài liệu, Project 5 “Keeping Cool in Vietnam – A Thermal Energy Audit” (chương Vật lí nhiệt, Bài 1–7); bài này là bài cuối chương nên rất hợp để giao dự án. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the guide's end-of-chapter project, Project 5 “Keeping Cool in Vietnam – A Thermal Energy Audit” (thermal physics chapter, Lessons 1–7); this is the last lesson of the chapter, so it is a good time to set the project. Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 12.7, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "internal energy", am: "/ɪnˈtɜːnl ˈenədʒi/", nghia: "nội năng", cau: "The internal energy is determined by the state of the system and can be expressed as the sum of the kinetic and potential energies of its molecules." },
+        { tu: "thermal energy", am: "/ˈθɜːml ˈenədʒi/", nghia: "nhiệt lượng", cau: "Thermal energy is transferred from a region of higher temperature to a region of lower temperature." },
+        { tu: "first law of thermodynamics", am: "/fɜːst lɔː əv ˌθɜːməʊdaɪˈnæmɪks/", nghia: "định luật I nhiệt động lực học", cau: "The first law of thermodynamics links the increase in internal energy, the heating of the system and the work done on the system." },
+        { tu: "work done", am: "/wɜːk dʌn/", nghia: "công thực hiện", cau: "The work done by the gas when it expands against friction causes a change in its internal energy." },
+        { tu: "specific heat capacity", am: "/spəˈsɪfɪk hiːt kəˈpæsəti/", nghia: "nhiệt dung riêng", cau: "Specific heat capacity is used to calculate the energy required to raise the temperature of a given mass." },
+        { tu: "specific latent heat of fusion", am: "/spəˈsɪfɪk ˈleɪtnt hiːt əv ˈfjuːʒn/", nghia: "nhiệt nóng chảy riêng", cau: "The specific latent heat of fusion of ice is the energy needed to turn 1 kg of ice into water without changing its temperature." },
+        { tu: "specific latent heat of vaporization", am: "/spəˈsɪfɪk ˈleɪtnt hiːt əv ˌveɪpəraɪˈzeɪʃn/", nghia: "nhiệt hoá hơi riêng", cau: "Vaporizing a liquid at its boiling point requires supplying its specific latent heat of vaporization." },
+        { tu: "thermal equilibrium", am: "/ˈθɜːml ˌiːkwɪˈlɪbriəm/", nghia: "cân bằng nhiệt", cau: "Two objects in contact transfer heat until they reach the same temperature and are in thermal equilibrium." },
+        { tu: "temperature change", am: "/ˈtemprətʃə(r) tʃeɪndʒ/", nghia: "độ biến thiên nhiệt độ", cau: "When there is no change of state, a positive temperature change of an object means an increase in its internal energy." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Mô tả sự truyền năng lượng", en: "Describing energy transfer" }, mau: ["Thermal energy is transferred from … to … because … is hotter.", "The gas gains … joules of thermal energy and does … joules of work."] },
+          { chucNang: { vi: "Giải thích quy ước dấu", en: "Explaining sign rules" }, mau: ["The work done on the gas is negative because the gas expands and does work.", "Q is positive because the system receives thermal energy."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The thermal energy needed is … joules.", "The final temperature is about … degrees Celsius."] },
+          { chucNang: { vi: "Đánh giá kết quả", en: "Evaluating a result" }, mau: ["The answer is reasonable because the final temperature is between … and ….", "In real life it takes longer because some energy is lost to the surroundings."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu giải thích bằng tiếng Anh khi giải thích dấu của A, Q trong trò gieo xúc xắc, giải thích đáp án hộp quà, viết câu lệnh 3 và nhận xét lời giải của chatbot, trả lời phiếu ra lớp.", en: "Ss produce English explanations when they justify the signs of A and Q in the dice game, explain the mystery-box answers, write prompt 3 and judge the chatbot's solution, and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Định luật I nhiệt động lực học ΔU = A + Q và quy ước dấu; nhiệt lượng Q = mcΔT, Q = λm, Q = Lm; cân bằng nhiệt; bài toán nhiều giai đoạn, hiệu suất.", en: "The first law of thermodynamics ΔU = A + Q and its sign rules; thermal energy Q = mcΔT, Q = λm, Q = Lm; thermal equilibrium; multi-stage problems and efficiency." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để giải thích dấu, nêu kết quả có đơn vị và đánh giá kết quả trong trò chơi, hoạt động nhóm và hoạt động AI.", en: "Use the key words and the sentence frames in b) to explain signs, give results with units and evaluate results in the games, group work and the AI activity." },
+        cognition: { vi: "Từ nhớ lại (sơ đồ chương) đến vận dụng (bài nhiều giai đoạn, hiệu suất) và đánh giá (phản biện lời giải của chatbot, so sánh kết quả lí tưởng với thực tế).", en: "From remembering (the chapter map) to applying (multi-stage problems, efficiency) and evaluating (judging a chatbot's solution, comparing ideal and real results)." },
+        culture: { vi: "Tiết kiệm năng lượng khi đun nấu trong gia đình Việt Nam (ấm điện, bếp điện, pha trà); dự án “Keeping Cool in Vietnam” về làm mát nhà ở.", en: "Saving energy when cooking in Vietnamese homes (electric kettles, electric stoves, making tea); the project “Keeping Cool in Vietnam” on cooling homes." }
+      },
+      phieu: {
+        tomTat: [
+          "The first law of thermodynamics: the increase in internal energy of a system equals the work done on the system plus the thermal energy transferred to it: ΔU = A + Q (many English books write ΔU = q + W). A and Q are positive when the system receives work or heat, and negative when it gives them out.",
+          "Temperature change: the thermal energy needed to change the temperature of an object without changing its state is Q = mcΔT, where c is the specific heat capacity.",
+          "Change of state: the thermal energy needed to change the state of a substance at constant temperature is Q = λm (melting) or Q = Lm (vaporization), where λ and L are the specific latent heats.",
+          "Thermal equilibrium: objects that exchange heat only with each other end at the same temperature, and |Q given out| = |Q taken in|."
+        ],
+        viDu: {
+          de: "A fixed mass of gas in a horizontal cylinder is supplied with 25 J of thermal energy. The gas expands, pushing the piston a distance of 10 cm. The friction force between the piston and the cylinder has a constant magnitude of 20 N. The piston moves slowly at constant speed and the effect of atmospheric pressure is negligible. Determine the change in internal energy of the gas.",
+          buoc: [
+            "Step 1 – Identify the known values: Q = +25 J (thermal energy is supplied), F = 20 N, s = 10 cm = 0.10 m. The work done by the gas against friction is F·s = 20 × 0.10 = 2 J.",
+            "Step 2 – Write the formula: ΔU = A + Q. The gas expands and does work on its surroundings, so the work done on the gas is negative: A = −2 J.",
+            "Step 3 – Substitute and conclude: ΔU = −2 + 25 = 23 J. The internal energy of the gas increases by 23 J."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "Which quantity tells us the energy needed to turn 1 kg of a liquid at its boiling point into vapour without changing its temperature?", chon: ["specific heat capacity", "specific latent heat of fusion", "specific latent heat of vaporization", "internal energy"], dung: 2, dap: "C. The specific latent heat of vaporization (nhiệt hoá hơi riêng): Q = Lm at constant temperature." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["internal energy", "nội năng"], ["thermal equilibrium", "cân bằng nhiệt"], ["work done", "công thực hiện"], ["temperature change", "độ biến thiên nhiệt độ"]], dap: "1 – nội năng; 2 – cân bằng nhiệt; 3 – công thực hiện; 4 – độ biến thiên nhiệt độ." },
+          { loai: "dien", de: "Fill in the blanks: When a gas expands and does work on its surroundings, the work done on the gas is ______. Two objects in contact stop exchanging heat when they reach thermal ______.", dap: "negative; equilibrium." },
+          { loai: "dungSai", de: "A gas in a cylinder receives 500 J of thermal energy and at the same time does 200 J of work pushing the piston.", y: [
+            { en: "The thermal energy transferred to the gas is Q = +500 J.", dung: true },
+            { en: "The work done on the gas is A = +200 J.", dung: false },
+            { en: "The change in internal energy of the gas is 300 J.", dung: true },
+            { en: "The internal energy of the gas decreases.", dung: false }
+          ], dap: "a True: the gas receives heat, so Q > 0. b False: the gas does work, so A = −200 J. c True: ΔU = A + Q = −200 + 500 = 300 J. d False: ΔU = +300 J > 0, so the internal energy increases." },
+          { loai: "tinh", de: "A 200 g block of aluminium at 100 °C is placed in a well-insulated calorimeter containing 400 g of water at 20 °C. No heat is transferred to the calorimeter or the air. Find the final temperature at thermal equilibrium. (c of aluminium = 900 J/(kg·K); c of water = 4 200 J/(kg·K))", dap: "Heat given out by aluminium = heat taken in by water: 0.2 × 900 × (100 − t) = 0.4 × 4 200 × (t − 20) → 180(100 − t) = 1 680(t − 20) → 1 860t = 51 600 → t ≈ 27.7 °C." },
+          { loai: "tinh", de: "An electric kettle has a power of 1 200 W. It heats 0.5 kg of water from 20 °C to its boiling point of 100 °C at standard atmospheric pressure. Calculate the minimum time needed. (c of water = 4 200 J/(kg·K))", dap: "Q = mcΔT = 0.5 × 4 200 × 80 = 168 000 J. With no energy losses, t = Q/P = 168 000/1 200 = 140 s." },
+          { loai: "tinh", de: "When the water in the kettle above reaches 100 °C, the kettle keeps supplying heat for another 3 minutes. Calculate the mass of water turned into steam in this time. (Specific latent heat of vaporization of water L = 2.26 × 10⁶ J/kg)", dap: "Q = Pt = 1 200 × 180 = 216 000 J. m = Q/L = 216 000/(2.26 × 10⁶) ≈ 0.096 kg ≈ 96 g (assuming all the energy goes into vaporizing the water)." },
+          { loai: "giaiThich", de: "A student says: “In real life, the kettle above needs exactly 140 s to boil the water.” Do you agree? Explain.", dap: "No. 140 s is the minimum time, assuming all the electrical energy heats the water. In reality some energy heats the kettle itself and is lost to the air, so it takes longer than 140 s." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet 7, Lesson 12.7, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12): giữ ví dụ mẫu và 3 bài tính của tài liệu (đã kiểm tra: 27,7 °C; 140 s; khoảng 96 g – số liệu đúng, không phải sửa); viết định luật I theo kí hiệu SGK ΔU = A + Q (tài liệu: ΔU = q + W); thêm câu chọn, nối cột, điền khuyết, đúng/sai và câu giải thích."
+      },
+      docCongThuc: [
+        ["ΔU = A + Q", "delta U equals A plus Q", "The change in internal energy equals the work done on the system plus the thermal energy transferred to it."],
+        ["Q = mcΔT", "Q equals m c delta T", "Thermal energy equals mass times specific heat capacity times temperature change."],
+        ["Q = λm", "Q equals lambda m", "The thermal energy needed to melt a solid equals the specific latent heat of fusion times the mass."],
+        ["Q = Lm", "Q equals L m", "The thermal energy needed to vaporize a liquid equals the specific latent heat of vaporization times the mass."],
+        ["J/(kg·K)", "joules per kilogram per kelvin", "The unit of specific heat capacity."],
+        ["|Q given out| = |Q taken in|", "the magnitude of Q given out equals the magnitude of Q taken in", "At thermal equilibrium, the heat lost by the hot objects equals the heat gained by the cold objects."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Chọn đúng công thức (ΔU = A + Q; Q = mcΔT; Q = λm; Q = Lm) và dùng đúng quy ước dấu của A, Q.", en: "Chooses the right formula (ΔU = A + Q; Q = mcΔT; Q = λm; Q = Lm) and uses the sign rules for A and Q correctly." },
+          { vi: "Lập và giải đúng phương trình cân bằng nhiệt, bài toán nhiều giai đoạn, có đổi đơn vị (g → kg, cm → m, phút → s).", en: "Sets up and solves heat-balance and multi-stage problems correctly, converting units (g → kg, cm → m, minutes → s)." },
+          { vi: "Đánh giá được kết quả: so sánh với thực tế, nhận ra lời giải sai của chatbot.", en: "Evaluates results: compares them with real life and spots a chatbot's wrong solution." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: internal energy, thermal energy, work done, thermal equilibrium, specific heat capacity.", en: "Uses the key words correctly: internal energy, thermal energy, work done, thermal equilibrium, specific heat capacity." },
+          { vi: "Đọc đúng công thức và đơn vị (“delta U equals A plus Q”, “joules per kilogram per kelvin”), giải thích dấu theo mẫu câu.", en: "Reads formulas and units correctly (“delta U equals A plus Q”, “joules per kilogram per kelvin”) and explains a sign using a sentence frame." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết định luật I nhiệt động lực học và đọc nó bằng tiếng Anh.", en: "Write the first law of thermodynamics and say it in English." },
+          { vi: "Khí nhận 300 J nhiệt lượng và thực hiện công 100 J. Tính ΔU. (Đáp số: 200 J)", en: "A gas receives 300 J of thermal energy and does 100 J of work. Find ΔU. (Answer: 200 J)" },
+          { vi: "Viết nghĩa tiếng Việt của: thermal equilibrium, work done, specific latent heat of vaporization.", en: "Write the Vietnamese meaning of: thermal equilibrium, work done, specific latent heat of vaporization." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, sơ đồ kiến thức Chương I và ô chữ", en: "Warm-up: objectives, chapter map and crossword" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, sơ đồ kiến thức Chương I và ô chữ", en: "Warm-up: objectives, chapter map and crossword" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Nhớ lại hệ thống kiến thức Chương I (cấu trúc chất, nhiệt độ, nội năng, định luật I, c, λ, L); tạo hứng thú; nắm mục tiêu, năng lực số và AI của bài.", en: "Recall the main ideas of Chapter I; get interested; know the objectives, digital skills and AI goals." },
         noiDung: { vi: "Mục tiêu, năng lực số 1.3.NC1b, 5.2.NC1b, 3.1.NC1b, khung AI NLc, NLa; nhóm vẽ sơ đồ tư duy chương; ô chữ 6 hàng, từ khoá ENERGY.", en: "Objectives, digital skills and AI goals; groups draw a chapter mind map; a 6-row crossword with the keyword ENERGY." },
         sanPham: { vi: "Sơ đồ tư duy Chương I của 6 nhóm; các từ trong ô chữ và từ khoá ENERGY.", en: "Six groups' chapter maps; the crossword answers and the keyword ENERGY." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, chia 6 nhóm, giới thiệu mục tiêu và năng lực số – AI (slide 1–3). Giao nhiệm vụ: “Draw a mind map of Chapter I with your group” trong 3 phút (slide 4); sau đó tổ chức ô chữ (slide 5): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
-          thucHien: "Nhóm vẽ sơ đồ trên giấy A3 (đặt Thermal physics ở giữa, 6 nhánh, mỗi nhánh có công thức); các đội chọn hàng ô chữ, thảo luận 15 giây, đánh vần từ bằng tiếng Anh.",
-          baoCao: "Hai nhóm treo sơ đồ, các nhóm khác so sánh với sơ đồ gợi ý trên slide 4; đội trả lời đúng mở hàng ô chữ, đội đoán được từ khoá được thưởng điểm.",
-          ketLuan: "GV chốt mối liên hệ: nội năng thay đổi bằng thực hiện công hoặc truyền nhiệt (ΔU = A + Q); truyền nhiệt làm đổi nhiệt độ (Q = mcΔT) hoặc chuyển thể (Q = λm, Q = Lm); từ khoá ENERGY – dẫn vào phần lưu ý khi giải bài tập."
+          chuyenGiao: { vi: "GV chào lớp, chia 6 nhóm, giới thiệu mục tiêu và năng lực số – AI (slide 1–3); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút). Giao nhiệm vụ: “Draw a mind map of Chapter I with your group” trong 2 phút (slide 5); sau đó tổ chức ô chữ (slide 6, 2 phút): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+            en: "T greets the class, divides it into 6 groups and introduces the objectives, digital skills and AI goals (slides 1–3); T hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes). T sets the task “Draw a mind map of Chapter I with your group” in 2 minutes (slide 5), then runs the crossword (slide 6, 2 minutes): an answer in English scores 2 points, in Vietnamese 1 point.",
+            noi: [["Good morning, class. Today we solve problems on the whole of Chapter I.", "Chào cả lớp. Hôm nay chúng ta giải bài tập cả Chương I."], ["Here is the vocabulary list. Take two minutes to read the third column silently.", "Đây là bảng từ vựng. Các em đọc thầm cột thứ ba trong hai phút."], ["Now draw a mind map of Chapter I with your group. You have two minutes.", "Bây giờ cùng nhóm vẽ sơ đồ tư duy Chương I. Các em có hai phút."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; nhóm vẽ sơ đồ trên giấy A3 (đặt Thermal physics ở giữa, 6 nhánh, mỗi nhánh có công thức); các đội chọn hàng ô chữ, thảo luận 15 giây, đánh vần từ bằng tiếng Anh.",
+            en: "Ss read the vocabulary list silently and repeat the words after T; groups draw the map on A3 paper (thermal physics in the middle, 6 branches, a formula on each branch); teams choose a crossword row, discuss for 15 seconds and spell the word in English.",
+            noi: [["Listen and repeat: thermodynamics, thermal equilibrium.", "Nghe và nhắc lại: thermodynamics, thermal equilibrium."], ["Choose a row. You have fifteen seconds. Spell the word in English.", "Chọn một hàng. Các em có mười lăm giây. Đánh vần từ bằng tiếng Anh."]] },
+          baoCao: { vi: "Hai nhóm treo sơ đồ, các nhóm khác so sánh với sơ đồ gợi ý trên slide 5; đội trả lời đúng mở hàng ô chữ, đội đoán được từ khoá được thưởng điểm.",
+            en: "Two groups put up their maps and the others compare them with the suggested map on slide 5; a team that answers correctly opens the row, and the team that guesses the keyword gets bonus points.",
+            noi: [["Compare your map with this one. What is missing?", "So sánh sơ đồ của nhóm với sơ đồ này. Còn thiếu gì?"]] },
+          ketLuan: { vi: "GV chốt mối liên hệ: nội năng thay đổi bằng thực hiện công hoặc truyền nhiệt (ΔU = A + Q); truyền nhiệt làm đổi nhiệt độ (Q = mcΔT) hoặc chuyển thể (Q = λm, Q = Lm); từ khoá ENERGY – dẫn vào phần lưu ý khi giải bài tập.",
+            en: "T sums up the links: internal energy changes by doing work or by heat transfer (ΔU = A + Q); heat transfer changes the temperature (Q = mcΔT) or the state (Q = λm, Q = Lm); the keyword ENERGY leads into the tips for solving problems.",
+            noi: [["Every problem today is an energy problem.", "Mọi bài tập hôm nay đều là bài toán năng lượng."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức: hệ thống hoá công thức, quy ước dấu và phương pháp giải bài tập vật lí nhiệt", en: "Tips and formulas for thermal physics problems" }, slide: [6, 6], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức: hệ thống hoá công thức, quy ước dấu và phương pháp giải bài tập vật lí nhiệt", en: "Tips and formulas for thermal physics problems" }, slide: [7, 7], tiet: 1,
         mucTieu: { vi: "Hệ thống hoá được các cách làm biến đổi nội năng và công thức tương ứng; nắm quy ước dấu của A, Q; tổ chức bảng hệ thống hoá số (1.3.NC1b).", en: "Organise the ways internal energy changes and the matching formulas; know the sign rules for A and Q; build a digital summary table (1.3.NC1b)." },
         noiDung: { vi: "Bảng: chỉ truyền nhiệt (Q = mcΔT; Q = λm, Q = Lm), cân bằng nhiệt |Q_toả| = |Q_thu|, cả công và nhiệt (ΔU = A + Q); quy ước dấu; tệp bảng tính “Ôn tập Chương I”.", en: "The table: heat only (Q = mcΔT; Q = λm, Q = Lm), heat balance, heat and work (ΔU = A + Q); sign rules; the “Chapter I review” spreadsheet." },
         sanPham: { vi: "Bảng hệ thống hoá trong vở hoặc tệp bảng tính có thêm cột ví dụ, đơn vị; câu trả lời “A âm khi khí nở ra”.", en: "The summary table in notebooks or a spreadsheet with example and unit columns; the answer “A is negative when the gas expands”." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng (slide 6), hỏi “How does the internal energy change? By work, by heat or by both?”; giao mỗi học sinh chép bảng vào vở hoặc tệp bảng tính “Ôn tập Chương I” (2 phút).",
-          thucHien: "Học sinh trả lời hai câu hỏi nhanh (khí nở ra đẩy pit-tông: A > 0 hay A < 0; nhiệt nóng chảy và nhiệt đông đặc của 1 kg nước đá có bằng nhau không), chép bảng, thêm cột ví dụ.",
-          baoCao: "Một số học sinh trả lời bằng câu tiếng Anh ngắn (“Negative, the gas does work”); lớp nhận xét.",
-          ketLuan: "GV chốt quy trình 3 bước: xác định cách nội năng thay đổi → chọn công thức → dùng đúng quy ước dấu (vật nhận công, nhận nhiệt thì A, Q dương)."
+          chuyenGiao: { vi: "GV chiếu bảng (slide 7), hỏi “How does the internal energy change? By work, by heat or by both?”; giao mỗi học sinh chép bảng vào vở hoặc tệp bảng tính “Ôn tập Chương I” (2 phút).",
+            en: "T shows the table (slide 7) and asks “How does the internal energy change? By work, by heat or by both?”; T asks each student to copy the table into their notebook or into the “Chapter I review” spreadsheet (2 minutes).",
+            noi: [["How does the internal energy change? By work, by heat or by both?", "Nội năng thay đổi bằng cách nào? Bằng công, bằng truyền nhiệt hay cả hai?"]] },
+          thucHien: { vi: "Học sinh trả lời hai câu hỏi nhanh (khí nở ra đẩy pit-tông: A > 0 hay A < 0; nhiệt nóng chảy và nhiệt đông đặc của 1 kg nước đá có bằng nhau không), chép bảng, thêm cột ví dụ.",
+            en: "Ss answer two quick questions (a gas expands and pushes a piston: is A positive or negative? Is the heat needed to melt 1 kg of ice equal to the heat given out when it freezes?), copy the table and add an example column.",
+            noi: [["A gas expands and pushes the piston. Is A positive or negative?", "Khí nở ra đẩy pit-tông. A dương hay âm?"]] },
+          baoCao: { vi: "Một số học sinh trả lời bằng câu tiếng Anh ngắn (“A is negative because the gas does work”); lớp nhận xét.",
+            en: "Some Ss answer in short English sentences (“A is negative because the gas does work”); the class comments.",
+            noi: [["Do you agree with him or her? Why or why not?", "Em có đồng ý với bạn không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt quy trình 3 bước: xác định cách nội năng thay đổi → chọn công thức → dùng đúng quy ước dấu (vật nhận công, nhận nhiệt thì A, Q dương).",
+            en: "T concludes with three steps: decide how the internal energy changes → choose the formula → use the sign rules correctly (A and Q are positive when the object receives work or heat).",
+            noi: [["Energy in is positive. Energy out is negative.", "Năng lượng vào mang dấu dương, năng lượng ra mang dấu âm."]] }
         } },
-      { ten: { vi: "Luyện tập 1: phiếu học tập 5 bài (trò gieo xúc xắc)", en: "Practice 1: the 5-problem worksheet (dice game)" }, slide: [7, 9], tiet: 1,
+      { ten: { vi: "Luyện tập 1: phiếu học tập 5 bài (trò gieo xúc xắc)", en: "Practice 1: the 5-problem worksheet (dice game)" }, slide: [8, 10], tiet: 1,
         mucTieu: { vi: "Vận dụng định luật I, cân bằng nhiệt, nhiệt dung riêng để giải bài tập; làm việc nhóm trung thực, có trách nhiệm.", en: "Use the first law, heat balance and specific heat capacity in problems; work honestly and responsibly in groups." },
         noiDung: { vi: "Bài 1 (ΔU = 110 kJ), Bài 2 (A = −2 J, ΔU = 23 J – hình xi-lanh), Bài 3 (10 lít nước sôi + 20 lít nước 10 °C), Bài 4 (quy ước dấu), Bài 5 (Q₁ = 2,10Q₂).", en: "Problem 1 (110 kJ), Problem 2 (−2 J, 23 J – cylinder figure), Problem 3 (10 L + 20 L), Problem 4 (sign rules), Problem 5 (Q₁ = 2.10Q₂)." },
         sanPham: { vi: "Lời giải 5 bài trong phiếu; bảng điểm xúc xắc của từng nhóm.", en: "Solutions to the 5 problems; each group's dice scores." },
         toChuc: {
-          chuyenGiao: "GV phát phiếu, phổ biến luật (slide 7): làm đúng một bài (nhóm trưởng kiểm tra) mới được gieo xúc xắc, điểm = số chấm × hệ số bài; mốc 18 điểm. Thời gian 20 phút.",
-          thucHien: "Học sinh giải cá nhân, nhóm trưởng kiểm tra đáp án (GV đưa đáp án cho nhóm trưởng); GV đi quanh lớp, nhắc bằng câu lệnh tiếng Anh (“Check your signs”, “Write the two equations”).",
-          baoCao: "Đại diện 3 nhóm trình bày Bài 2, 3, 5 trên bảng; GV dùng hình xi-lanh (slide 7) giải thích vì sao A = −F·s; hỏi bẫy ở Bài 5 (quên khối lượng riêng → 1,68).",
-          ketLuan: "GV chốt lỗi thường gặp: sai dấu A, quên đổi cm → m, nhầm thể tích bằng nhau với khối lượng bằng nhau; khen nhóm đạt mốc 18 điểm."
+          chuyenGiao: { vi: "GV phát phiếu, phổ biến luật (slide 8): làm đúng một bài (nhóm trưởng kiểm tra) mới được gieo xúc xắc, điểm = số chấm × hệ số bài; mốc 18 điểm. Thời gian 21 phút (slide 8–10).",
+            en: "T hands out the worksheet and explains the rules (slide 8): only after solving a problem correctly (checked by the group leader) can a student roll the dice; points = dots × the problem's multiplier; the target is 18 points. Time: 21 minutes (slides 8–10).",
+            noi: [["Solve a problem first, then roll the dice.", "Giải đúng một bài trước rồi mới gieo xúc xắc."], ["Group leaders, check your members' answers.", "Nhóm trưởng kiểm tra bài của các bạn."]] },
+          thucHien: { vi: "Học sinh giải cá nhân, nhóm trưởng kiểm tra đáp án (GV đưa đáp án cho nhóm trưởng); GV đi quanh lớp, nhắc bằng câu lệnh tiếng Anh (“Check your signs”, “Write the two equations”).",
+            en: "Ss work individually and the group leader checks the answers (T gives the answer key to the leaders); T moves around the class and prompts in English (“Check your signs”, “Write the two equations”).",
+            noi: [["Check your signs.", "Kiểm tra dấu."], ["Write the two equations, then solve them.", "Viết hai phương trình rồi giải."]] },
+          baoCao: { vi: "Đại diện 3 nhóm trình bày Bài 2, 3, 5 trên bảng; GV dùng hình xi-lanh (slide 8) giải thích vì sao A = −F·s; hỏi bẫy ở Bài 5 (quên khối lượng riêng → 1,68).",
+            en: "Three groups present Problems 2, 3 and 5 on the board; T uses the cylinder diagram (slide 8) to explain why A = −F·s; T asks the trap question in Problem 5 (forgetting the densities gives 1.68).",
+            noi: [["Why is the work done on the gas negative?", "Vì sao công khí nhận được mang dấu âm?"], ["What answer do you get if you forget the densities?", "Nếu quên khối lượng riêng thì ra đáp án nào?"]] },
+          ketLuan: { vi: "GV chốt lỗi thường gặp: sai dấu A, quên đổi cm → m, nhầm thể tích bằng nhau với khối lượng bằng nhau; khen nhóm đạt mốc 18 điểm.",
+            en: "T points out common mistakes: a wrong sign for A, forgetting to convert cm to m, mixing up equal volumes and equal masses; T praises the groups that reach 18 points.",
+            noi: [["Well done! Remember to convert centimetres to metres.", "Tốt lắm! Nhớ đổi xăng-ti-mét ra mét."]] }
         } },
-      { ten: { vi: "Năng lực số 5.2.NC1b: giải bài toán nhiệt nhiều giai đoạn bằng bảng tính", en: "Digital skills 5.2.NC1b: heat problems in a spreadsheet" }, slide: [10, 10], tiet: 1,
+      { ten: { vi: "Năng lực số 5.2.NC1b: giải bài toán nhiệt nhiều giai đoạn bằng bảng tính", en: "Digital skills 5.2.NC1b: heat problems in a spreadsheet" }, slide: [11, 11], tiet: 1,
         mucTieu: { vi: "Dùng bảng tính (phần mềm) để tính nhiệt lượng trong bài toán nhiều giai đoạn và thử “nếu… thì…” (5.2.NC1b).", en: "Use a spreadsheet to calculate heat in multi-stage problems and try “what if” (5.2.NC1b)." },
         noiDung: { vi: "Bảng 5 cột (giai đoạn, m, c/λ/L, ΔT, Q) với công thức =B2*C2*D2, =B3*C3, =SUM(E2:E3); thử thay m₁ ở Bài 3 đến khi Q₁ = Q₂.", en: "A 5-column table with =B2*C2*D2, =B3*C3, =SUM(E2:E3); change m₁ in Problem 3 until Q₁ = Q₂." },
         sanPham: { vi: "Tệp bảng tính của nhóm tính đúng Bài 3 (m₁ = 10 kg) và dùng lại được cho Bài 4, 5 SGK.", en: "Each group's spreadsheet that gives m₁ = 10 kg and can be reused for Problems 4 and 5." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng mẫu (slide 10), hướng dẫn gõ công thức bắt đầu bằng dấu “=”; giao nhóm lập bảng trên điện thoại/máy tính trong 5 phút. Lớp không có thiết bị: dùng chế độ SOLVE của máy tính cầm tay.",
-          thucHien: "Nhóm nhập số liệu Bài 3, thay m₁ (hoặc dùng Goal Seek) đến khi Q₁ = Q₂; trả lời “Why is the ΔT cell empty for a change of state?”.",
-          baoCao: "Một nhóm chiếu hoặc giơ màn hình bảng tính; lớp đối chiếu với lời giải tay.",
-          ketLuan: "GV chốt: bảng tính giúp tính lặp nhanh, giảm sai số học; nhưng phải hiểu công thức vật lí. Giao lưu tệp vào thư mục “Ôn tập Chương I”."
+          chuyenGiao: { vi: "GV chiếu bảng mẫu (slide 11), hướng dẫn gõ công thức bắt đầu bằng dấu “=”; giao nhóm lập bảng trên điện thoại/máy tính trong 5 phút. Lớp không có thiết bị: dùng chế độ SOLVE của máy tính cầm tay.",
+            en: "T shows the sample table (slide 11) and shows how to type a formula starting with “=”; groups build the table on a phone or computer in 5 minutes. Classes without devices use the SOLVE mode of the calculator.",
+            noi: [["Every formula in a spreadsheet starts with an equals sign.", "Mọi công thức trong bảng tính bắt đầu bằng dấu bằng."]] },
+          thucHien: { vi: "Nhóm nhập số liệu Bài 3, thay m₁ (hoặc dùng Goal Seek) đến khi Q₁ = Q₂; trả lời “Why is the ΔT cell empty for a change of state?”.",
+            en: "Groups enter the data of Problem 3 and change m₁ (or use Goal Seek) until Q₁ = Q₂; they answer “Why is the ΔT cell empty for a change of state?”.",
+            noi: [["Change m one until Q one equals Q two.", "Thay m₁ đến khi Q₁ bằng Q₂."], ["Why is the delta T cell empty for a change of state?", "Vì sao ô ΔT để trống khi chuyển thể?"]] },
+          baoCao: { vi: "Một nhóm chiếu hoặc giơ màn hình bảng tính; lớp đối chiếu với lời giải tay.",
+            en: "One group shows its spreadsheet on the screen or holds up its device; the class compares it with the hand solution.",
+            noi: [["Does your spreadsheet give the same answer as the hand solution?", "Bảng tính có cho kết quả giống lời giải tay không?"]] },
+          ketLuan: { vi: "GV chốt: bảng tính giúp tính lặp nhanh, giảm sai số học; nhưng phải hiểu công thức vật lí. Giao lưu tệp vào thư mục “Ôn tập Chương I”. Hết tiết 1.",
+            en: "T concludes: a spreadsheet makes repeated calculations quick and reduces arithmetic mistakes, but we must understand the physics formulas. Ss save the file in the “Chapter I review” folder. End of period 1.",
+            noi: [["A spreadsheet calculates quickly, but you must understand the formula.", "Bảng tính tính nhanh, nhưng em phải hiểu công thức."]] }
         } },
-      { ten: { vi: "Luyện tập 2: trắc nghiệm, hộp quà bí mật, đúng/sai", en: "Practice 2: multiple choice, mystery boxes, true or false" }, slide: [11, 13], tiet: 2,
+      { ten: { vi: "Luyện tập 2: trắc nghiệm, hộp quà bí mật, đúng/sai", en: "Practice 2: multiple choice, mystery boxes, true or false" }, slide: [12, 14], tiet: 2,
         mucTieu: { vi: "Củng cố kiến thức cả chương qua câu hỏi trắc nghiệm, tính toán nhanh; luyện đọc đề tiếng Anh.", en: "Review the whole chapter with multiple-choice and quick calculations; practise reading problems in English." },
         noiDung: { vi: "4 câu trắc nghiệm (khoảng cách phân tử, thể lỏng, hoá hơi, ΔT = 50 K); hộp quà (2 J, ≈ 113 K, 8,57·10⁵ J, ≈ 6,06 J…); đúng/sai (1,2 J; 0,3 J; 2·10⁵ Pa; 6 mL; cọ xát là thực hiện công).", en: "4 multiple-choice questions; mystery boxes (2 J, ≈ 113 K, 8.57×10⁵ J, ≈ 6.06 J…); true or false (1.2 J; 0.3 J; 2×10⁵ Pa; 6 mL; rubbing is doing work)." },
         sanPham: { vi: "Đáp án của học sinh (thẻ A, B, C, D); điểm các đội trong trò chơi.", en: "Students' answer cards; team scores in the games." },
         toChuc: {
-          chuyenGiao: "GV chiếu từng câu trắc nghiệm (slide 11), học sinh giơ thẻ khi đếm “one, two, three”; tổ chức hộp quà theo 4 đội (slide 12, 30 giây/hộp tính toán); đúng/sai 25 giây/câu (slide 13).",
-          thucHien: "Học sinh làm cá nhân rồi thống nhất trong đội; dùng máy tính cầm tay cho các hộp tính toán.",
-          baoCao: "Đội trả lời và giải thích ngắn bằng tiếng Anh; GV mở lời giải trên slide.",
-          ketLuan: "GV sửa lỗi: độ chênh 1 °C bằng độ chênh 1 K; 1 lít = 10⁻³ m³; cọ xát làm thay đổi nội năng bằng thực hiện công."
+          chuyenGiao: { vi: "GV chiếu từng câu trắc nghiệm (slide 12), học sinh giơ thẻ khi đếm “one, two, three”; tổ chức hộp quà theo 4 đội (slide 13, 30 giây/hộp tính toán); đúng/sai 25 giây/câu (slide 14).",
+            en: "T shows each multiple-choice question (slide 12) and Ss hold up their cards on “one, two, three”; T runs the mystery boxes with 4 teams (slide 13, 30 seconds for a calculation box); true or false, 25 seconds per statement (slide 14).",
+            noi: [["Hold up your card on three. One, two, three!", "Giơ thẻ khi thầy/cô đếm đến ba. Một, hai, ba!"]] },
+          thucHien: { vi: "Học sinh làm cá nhân rồi thống nhất trong đội; dùng máy tính cầm tay cho các hộp tính toán.",
+            en: "Ss work individually, then agree within their team; they use calculators for the calculation boxes.",
+            noi: [["You have thirty seconds. Use your calculators.", "Các em có ba mươi giây. Dùng máy tính cầm tay."]] },
+          baoCao: { vi: "Đội trả lời và giải thích ngắn bằng tiếng Anh; GV mở lời giải trên slide.",
+            en: "A team answers and explains briefly in English; T shows the solution on the slide.",
+            noi: [["Can you explain your answer in English?", "Em giải thích đáp án bằng tiếng Anh được không?"]] },
+          ketLuan: { vi: "GV sửa lỗi: độ chênh 1 °C bằng độ chênh 1 K; 1 lít = 10⁻³ m³; cọ xát làm thay đổi nội năng bằng thực hiện công.",
+            en: "T corrects common mistakes: a temperature change of 1 °C equals a change of 1 K; 1 litre = 10⁻³ m³; rubbing changes internal energy by doing work.",
+            noi: [["A change of one degree Celsius is the same as a change of one kelvin.", "Độ chênh một độ C bằng độ chênh một kelvin."]] }
         } },
-      { ten: { vi: "Vận dụng: Bài 3, 4, 5 SGK tr.32 và góc thí nghiệm (mô phỏng PhET, video túi trà)", en: "Application: Problems 3–5 (page 32) and the experiment corner" }, slide: [14, 17], tiet: 2,
+      { ten: { vi: "Vận dụng: Bài 3, 4, 5 SGK tr.32 và góc thí nghiệm (mô phỏng PhET, video túi trà)", en: "Application: Problems 3–5 (page 32) and the experiment corner" }, slide: [15, 18], tiet: 2,
         mucTieu: { vi: "Vận dụng mô hình động học phân tử giải thích hiện tượng; giải bài toán nhiệt nhiều giai đoạn có hiệu suất; kiểm chứng bằng mô phỏng và video thật.", en: "Explain a real event with the kinetic model; solve multi-stage heat problems with efficiency; check with a simulation and a real video." },
         noiDung: { vi: "Bài 3 (túi trà: nước nóng lan nhanh hơn); Bài 4 (100,8 s; còn 247 g – đồ thị nhiệt độ – thời gian); Bài 5 (1 224 240 J; 777 J/s); mô phỏng Energy Forms and Changes; video ISLE Physics.", en: "Problem 3 (tea bags); Problem 4 (100.8 s; 247 g left – temperature–time graph); Problem 5 (1 224 240 J; 777 J/s); the Energy Forms and Changes simulation; the ISLE Physics video." },
         sanPham: { vi: "Lời giải thích Bài 3 (hai câu tiếng Anh); lời giải Bài 4, 5; dự đoán và kết luận ở góc thí nghiệm.", en: "Two-sentence explanations for Problem 3; solutions to Problems 4 and 5; predictions and conclusions in the experiment corner." },
         toChuc: {
-          chuyenGiao: "GV làm nhanh Bài 3 với hai cốc nước thật (slide 14); giao Bài 4 cá nhân (slide 15), Bài 5 theo nhóm, mỗi bạn tính một giai đoạn (slide 16); slide 17 (thêm): yêu cầu ghi dự đoán trước khi chạy mô phỏng và xem video.",
-          thucHien: "Học sinh quan sát cốc trà, giải thích với bạn; giải Bài 4, 5, đọc đồ thị; quan sát nhiệt kế trong mô phỏng (nước dừng ở 100 °C khi sôi, dầu nóng nhanh hơn) và video.",
-          baoCao: "Học sinh trình bày lời giải trên bảng; trả lời “Why is the line flat after 101 s?”; so sánh dự đoán với mô phỏng, video.",
-          ketLuan: "GV chốt: bài nhiều giai đoạn thì cộng nhiệt lượng từng giai đoạn; có hiệu suất H thì Q_toàn phần = Q_có ích/H; kết quả chỉ gần đúng vì bỏ qua hao phí. Thiếu giờ: bỏ slide 17 hoặc giao xem video ở nhà."
+          chuyenGiao: { vi: "GV làm nhanh Bài 3 với hai cốc nước thật (slide 15); giao Bài 4 cá nhân (slide 16), Bài 5 theo nhóm, mỗi bạn tính một giai đoạn (slide 17); slide 18 (thêm): yêu cầu ghi dự đoán trước khi chạy mô phỏng và xem video.",
+            en: "T quickly demonstrates Problem 3 with two real glasses of water (slide 15); T gives Problem 4 to individuals (slide 16) and Problem 5 to groups, with each member calculating one stage (slide 17); slide 18 (extra): Ss write a prediction before T runs the simulation and plays the video.",
+            noi: [["Look at the two glasses. In which glass does the colour spread faster?", "Nhìn hai cốc. Màu lan nhanh hơn ở cốc nào?"], ["Each of you calculates one stage, then add them up.", "Mỗi bạn tính một giai đoạn rồi cộng lại."]] },
+          thucHien: { vi: "Học sinh quan sát cốc trà, giải thích với bạn; giải Bài 4, 5, đọc đồ thị; quan sát nhiệt kế trong mô phỏng (nước dừng ở 100 °C khi sôi, dầu nóng nhanh hơn) và video.",
+            en: "Ss watch the tea glasses and explain to a partner; they solve Problems 4 and 5 and read the graph; they watch the thermometer in the simulation (water stays at 100 °C while boiling, oil heats up faster) and the video.",
+            noi: [["Explain to your partner using “because”.", "Giải thích cho bạn bên cạnh, dùng từ “because”."]] },
+          baoCao: { vi: "Học sinh trình bày lời giải trên bảng; trả lời “Why is the line flat after 101 s?”; so sánh dự đoán với mô phỏng, video.",
+            en: "Ss present their solutions on the board; they answer “Why is the line flat after 101 s?”; they compare their predictions with the simulation and the video.",
+            noi: [["Why is the line flat after one hundred and one seconds?", "Vì sao đồ thị nằm ngang sau 101 giây?"]] },
+          ketLuan: { vi: "GV chốt: bài nhiều giai đoạn thì cộng nhiệt lượng từng giai đoạn; có hiệu suất H thì Q_toàn phần = Q_có ích/H; kết quả chỉ gần đúng vì bỏ qua hao phí. Thiếu giờ: bỏ slide 18 hoặc giao xem video ở nhà.",
+            en: "T concludes: in a multi-stage problem, add the thermal energy of each stage; with efficiency H, Q_total = Q_useful/H; the result is only approximate because some losses are ignored. Short of time: skip slide 18 or set the video as homework.",
+            noi: [["For several stages, add up the thermal energy of each stage.", "Bài nhiều giai đoạn thì cộng nhiệt lượng của từng giai đoạn."]] }
         } },
-      { ten: { vi: "Tích hợp AI (NLc, NLa) và năng lực số 3.1.NC1b: cải tiến câu lệnh, AI và tiết kiệm năng lượng", en: "AI (NLc, NLa) and digital skills 3.1.NC1b" }, slide: [18, 19], tiet: 2,
+      { ten: { vi: "Tích hợp AI (NLc, NLa) và năng lực số 3.1.NC1b: cải tiến câu lệnh, AI và tiết kiệm năng lượng", en: "AI (NLc, NLa) and digital skills 3.1.NC1b" }, slide: [19, 20], tiet: 2,
         mucTieu: { vi: "Cải tiến câu lệnh để chatbot giải thích, kiểm chứng bài toán nhiệt; phản biện kết quả AI; phân tích ảnh hưởng của AI trong tối ưu hiệu suất nhiệt, tiết kiệm năng lượng; khởi tạo infographic (3.1.NC1b).", en: "Improve prompts so a chatbot explains and checks heat problems; judge AI results; analyse AI in saving energy; start an infographic (3.1.NC1b)." },
         noiDung: { vi: "So sánh câu lệnh 1 (sơ sài) và câu lệnh 2 (đủ dữ kiện, yêu cầu từng bước, tự kiểm tra); bảng 3 kết quả sai giả định (583; 750; 46 640 J/s); hao phí 408 080 J; lợi ích – rủi ro của AI; infographic “5 cách tiết kiệm năng lượng khi đun nấu”.", en: "Prompt 1 vs prompt 2; three wrong results to explain; 408 080 J wasted; benefits and risks of AI; the infographic “5 ways to save energy when cooking”." },
         sanPham: { vi: "Câu lệnh 3 do từng cặp viết; chỉ ra đúng lỗi của từng kết quả sai; bản nháp infographic của nhóm.", en: "Each pair's prompt 3; the mistake behind each wrong result; each group's draft infographic." },
         toChuc: {
-          chuyenGiao: "GV chiếu hai câu lệnh (slide 18), hỏi “What makes prompt 2 better?”; giao cặp tìm lỗi của 3 kết quả sai và viết câu lệnh 3; slide 19: nêu câu hỏi thảo luận về AI điều khiển lò hơi và giao làm infographic.",
-          thucHien: "Cặp so sánh với lời giải 777 J/s, chỉ ra lỗi; nếu có mạng, thử câu lệnh với một chatbot và đối chiếu; nhóm phác thảo infographic, mỗi cách tiết kiệm kèm một công thức Chương I.",
-          baoCao: "Một số cặp đọc câu lệnh 3 bằng tiếng Việt hoặc tiếng Anh; nhóm nêu một lợi ích, một rủi ro khi để AI điều khiển thiết bị nhiệt.",
-          ketLuan: "GV chốt: câu lệnh tốt cần đủ dữ kiện có đơn vị, yêu cầu từng bước, tự kiểm tra; học sinh chịu trách nhiệm về đáp án cuối; AI hỗ trợ tiết kiệm năng lượng nhưng con người phải giám sát. Infographic hoàn thiện ở nhà."
+          chuyenGiao: { vi: "GV chiếu hai câu lệnh (slide 19), hỏi “What makes prompt 2 better?”; giao cặp tìm lỗi của 3 kết quả sai và viết câu lệnh 3; slide 20: nêu câu hỏi thảo luận về AI điều khiển lò hơi và giao làm infographic.",
+            en: "T shows the two prompts (slide 19) and asks “What makes prompt 2 better?”; pairs find the mistakes behind the 3 wrong results and write prompt 3; slide 20: T asks a discussion question about AI controlling a boiler and sets the infographic task.",
+            noi: [["What makes prompt 2 better?", "Câu lệnh 2 tốt hơn ở điểm nào?"], ["Work in pairs. Find the mistake in each wrong answer.", "Làm việc theo cặp. Tìm lỗi trong từng câu trả lời sai."]] },
+          thucHien: { vi: "Cặp so sánh với lời giải 777 J/s, chỉ ra lỗi; nếu có mạng, thử câu lệnh với một chatbot và đối chiếu; nhóm phác thảo infographic, mỗi cách tiết kiệm kèm một công thức Chương I.",
+            en: "Pairs compare the results with the solution 777 J/s and point out the mistakes; with Internet, they try their prompt with a chatbot and check its answer; groups sketch an infographic, with a Chapter I formula for each way of saving energy.",
+            noi: [["Check the chatbot's answer with your own solution.", "Đối chiếu câu trả lời của chatbot với lời giải của em."]] },
+          baoCao: { vi: "Một số cặp đọc câu lệnh 3 bằng tiếng Việt hoặc tiếng Anh; nhóm nêu một lợi ích, một rủi ro khi để AI điều khiển thiết bị nhiệt.",
+            en: "Some pairs read their prompt 3 in Vietnamese or English; groups state one benefit and one risk of letting AI control heating devices.",
+            noi: [["Tell us one benefit and one risk.", "Hãy nêu một lợi ích và một rủi ro."]] },
+          ketLuan: { vi: "GV chốt: câu lệnh tốt cần đủ dữ kiện có đơn vị, yêu cầu từng bước, tự kiểm tra; học sinh chịu trách nhiệm về đáp án cuối; AI hỗ trợ tiết kiệm năng lượng nhưng con người phải giám sát. Infographic hoàn thiện ở nhà.",
+            en: "T concludes: a good prompt gives all the data with units, asks for steps and asks the AI to check itself; Ss are responsible for the final answer; AI helps to save energy but people must supervise it. Ss finish the infographic at home.",
+            noi: [["AI is an assistant. You are still the judge.", "AI là trợ lí. Em vẫn là người đánh giá."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [20, 23], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [21, 24], tiet: 2,
         mucTieu: { vi: "Hệ thống lại từ vựng và phương pháp giải cả chương; giao nhiệm vụ về nhà.", en: "Sum up the vocabulary and problem-solving steps of the chapter; give homework." },
         noiDung: { vi: "Trò chơi ghép thẻ Anh – Việt 10 thuật ngữ; phần Ghi nhớ; nhiệm vụ về nhà (bảng tính ôn tập, infographic, câu lệnh kiểm tra Bài 4, chuẩn bị Bài 8).", en: "Match 10 English–Vietnamese cards; the Remember box; homework (review spreadsheet, infographic, a prompt to check Problem 4, prepare Lesson 8)." },
         sanPham: { vi: "Kết quả ghép thẻ; học sinh ghi nhiệm vụ về nhà.", en: "Card-matching results; homework written down." },
         toChuc: {
-          chuyenGiao: "GV mời học sinh xung phong ghép thẻ (slide 20), chiếu tổng kết (slide 21) và nhiệm vụ về nhà (slide 22).",
-          thucHien: "Học sinh ghép thẻ, đọc to thuật ngữ tiếng Anh; trả lời “What is the first question to ask in any thermal problem?”.",
-          baoCao: "Học sinh đọc phần Ghi nhớ; lớp nhận xét phần ghép thẻ.",
-          ketLuan: "GV tổng kết chương, nhắc hạn nộp bảng tính và infographic lên thư mục lớp; chuẩn bị Bài 8; chào lớp (slide 23)."
+          chuyenGiao: { vi: "GV mời học sinh xung phong ghép thẻ (slide 21) – kiểm tra nhanh các từ khoá của slide Từ vựng; chiếu tổng kết (slide 22) và nhiệm vụ về nhà (slide 23).",
+            en: "T invites volunteers to match the cards (slide 21) as a quick check of the key words from the vocabulary slide; T shows the summary (slide 22) and the homework (slide 23).",
+            noi: [["Who wants to come to the board and match the cards?", "Em nào xung phong lên bảng ghép thẻ?"]] },
+          thucHien: { vi: "Học sinh ghép thẻ, đọc to thuật ngữ tiếng Anh; trả lời “What is the first question to ask in any thermal problem?”.",
+            en: "Ss match the cards and read the English terms aloud; they answer “What is the first question to ask in any thermal problem?”.",
+            noi: [["Read the word aloud, please.", "Em đọc to từ đó lên."], ["What is the first question to ask in any thermal problem?", "Câu hỏi đầu tiên cần đặt ra trong mọi bài nhiệt là gì?"]] },
+          baoCao: { vi: "Học sinh đọc phần Ghi nhớ; lớp nhận xét phần ghép thẻ.",
+            en: "Ss read the summary box; the class comments on the card matching." },
+          ketLuan: { vi: "GV tổng kết chương, nhắc hạn nộp bảng tính và infographic lên thư mục lớp; chuẩn bị Bài 8; chào lớp (slide 24).",
+            en: "T sums up the chapter and reminds Ss of the deadline for uploading the spreadsheet and the infographic to the class folder; Ss prepare Lesson 8; T says goodbye (slide 24).",
+            noi: [["To sum up, every thermal problem starts with: how does the internal energy change?", "Tóm lại, mọi bài nhiệt bắt đầu bằng câu hỏi: nội năng thay đổi bằng cách nào?"], ["That's all for today. See you next time.", "Hôm nay đến đây thôi. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -144,7 +297,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Sit in six groups, please.", "Các em ngồi thành sáu nhóm."], ["Take out your calculators.", "Lấy máy tính cầm tay ra."]],
       tu: [["problem", "/ˈprɒbləm/", "bài tập, bài toán"], ["thermal physics", "/ˈθɜːml ˈfɪzɪks/", "vật lí nhiệt"], ["calculator", "/ˈkælkjuleɪtə(r)/", "máy tính cầm tay"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 7, 8, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động (sơ đồ chương), các lưu ý và bảng hệ thống công thức, phiếu học tập 5 bài (trò gieo xúc xắc), giải bằng bảng tính (slide 2–10). Tiết 2: luyện tập, vận dụng (Bài 3, 4, 5 SGK tr.32), góc thí nghiệm (slide 17, thêm), hoạt động AI, củng cố, tổng kết (slide 11–23). Theo PowerPoint KGV; chuẩn bị 6 con xúc xắc."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 7, 8, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng (slide 4), khởi động (sơ đồ chương), các lưu ý và bảng hệ thống công thức, phiếu học tập 5 bài (trò gieo xúc xắc), giải bằng bảng tính (slide 2–11). Tiết 2: luyện tập, vận dụng (Bài 3, 4, 5 SGK tr.32), góc thí nghiệm (slide 18, thêm), hoạt động AI, củng cố, tổng kết (slide 12–24). Theo PowerPoint KGV; chuẩn bị 6 con xúc xắc."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -173,7 +326,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số & AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số & AI trong bài", en: "Digital skills & AI in this lesson" },
       tieu: { vi: "Năng lực số và trí tuệ nhân tạo (AI)", en: "Digital competence and artificial intelligence (AI)" },
       khoi: [
@@ -195,18 +348,55 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What is a prompt?", "Câu lệnh (prompt) là gì?", "The question or instruction we type for an AI (câu hỏi, yêu cầu ta gõ cho AI)."]],
       tu: [["prompt", "/prɒmpt/", "câu lệnh cho AI"], ["infographic", "/ˌɪnfəʊˈɡræfɪk/", "đồ hoạ thông tin"], ["mind map", "/maɪnd mæp/", "sơ đồ tư duy"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 6 (1.3.NC1b), slide 10 (5.2.NC1b), slide 18 (NLc), slide 19 (NLa, 3.1.NC1b); góc thí nghiệm slide 17."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 7 (1.3.NC1b), slide 11 (5.2.NC1b), slide 19 (NLc), slide 20 (NLa, 3.1.NC1b); góc thí nghiệm slide 18."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT, Lesson 12.7) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["internal energy", "nội năng", "The internal energy is determined by the state of the system and can be expressed as the sum of the kinetic and potential energies of its molecules."],
+            ["thermal energy", "nhiệt lượng", "Thermal energy is transferred from a region of higher temperature to a region of lower temperature."],
+            ["first law of thermodynamics", "định luật I nhiệt động lực học", "The first law of thermodynamics links the increase in internal energy, the heating of the system and the work done on the system."],
+            ["work done", "công thực hiện", "The work done by the gas when it expands against friction causes a change in its internal energy."],
+            ["specific heat capacity", "nhiệt dung riêng", "Specific heat capacity is used to calculate the energy required to raise the temperature of a given mass."],
+            ["specific latent heat of fusion", "nhiệt nóng chảy riêng", "The specific latent heat of fusion of ice is the energy needed to turn 1 kg of ice into water without changing its temperature."],
+            ["specific latent heat of vaporization", "nhiệt hoá hơi riêng", "Vaporizing a liquid at its boiling point requires supplying its specific latent heat of vaporization."],
+            ["thermal equilibrium", "cân bằng nhiệt", "Two objects in contact transfer heat until they reach the same temperature and are in thermal equilibrium."],
+            ["temperature change", "độ biến thiên nhiệt độ", "When there is no change of state, a positive temperature change of an object means an increase in its internal energy."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Nội năng của khí tăng … jun vì khí nhận nhiệt lượng … và thực hiện công …”", en: "Useful language: “The internal energy of the gas increases by … joules because it gains … of thermal energy and does … of work.”" },
+          { vi: "Mẫu câu: “Công khí nhận được mang dấu âm vì khí nở ra và thực hiện công.”", en: "Useful language: “The work done on the gas is negative because the gas expands and does work.”" },
+          { vi: "Mẫu câu: “Nhiệt lượng cần để … là Q = mcΔT = … jun.”", en: "Useful language: “The thermal energy needed to … is Q = m c delta T = … joules.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: thermodynamics, thermal equilibrium, specific latent heat of vaporization.", "Nghe và nhắc lại: thermodynamics, thermal equilibrium, specific latent heat of vaporization."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “cân bằng nhiệt”?", "Từ nào có nghĩa là “cân bằng nhiệt”?", "Thermal equilibrium."], ["Which quantity do we use to calculate the energy needed to melt ice?", "Đại lượng nào dùng để tính năng lượng cần làm nóng chảy nước đá?", "The specific latent heat of fusion (nhiệt nóng chảy riêng)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["thermodynamics", "/ˌθɜːməʊdaɪˈnæmɪks/", "nhiệt động lực học"], ["equilibrium", "/ˌiːkwɪˈlɪbriəm/", "(sự) cân bằng"], ["latent", "/ˈleɪtnt/", "ẩn (nhiệt ẩn)"], ["vaporization", "/ˌveɪpəraɪˈzeɪʃn/", "sự hoá hơi"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (thermodynamics, equilibrium, vaporization); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.7 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý: tài liệu dùng “thermal energy” (nhiệt lượng) và “thermal equilibrium” (cân bằng nhiệt); các slide sau còn dùng “heat” và “heat balance” – cả hai cách đều đúng, nên nói cho học sinh biết. Tài liệu viết định luật I là ΔU = q + W (W là công hệ nhận); bài giảng giữ kí hiệu SGK ΔU = A + Q."
     },
 
     /* ===== 4. Khởi động: sơ đồ chương ===== */
     {
-      phut: 4,
+      phut: 3,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Vẽ sơ đồ kiến thức Chương I", en: "Draw a map of Chapter I" },
       khoi: [
         { hinh: "vl12-bai07/so-do-chuong-1.svg", w: 800, h: 380,
           alt: "Sơ đồ tư duy: ở giữa là Vật lí nhiệt; sáu nhánh: cấu trúc của chất (mô hình động học), nhiệt độ T = t + 273, nội năng và định luật I ΔU = A + Q, nhiệt dung riêng Q = mcΔT, nhiệt nóng chảy riêng Q = λm, nhiệt hoá hơi riêng Q = Lm",
-          chu: { vi: "Các nhóm vẽ sơ đồ của mình trước (3 phút), rồi so sánh với sơ đồ gợi ý.", en: "Groups draw their own map first (3 minutes), then compare with this one." } },
+          chu: { vi: "Các nhóm vẽ sơ đồ của mình trước (2 phút), rồi so sánh với sơ đồ gợi ý.", en: "Groups draw their own map first (2 minutes), then compare with this one." } },
         { ds: [
           { vi: "Nội năng thay đổi bằng **thực hiện công** (ΔU = A) hoặc **truyền nhiệt** (ΔU = Q), hay cả hai: ΔU = A + Q.", en: "Internal energy changes by **doing work** (ΔU = A) or by **heat transfer** (ΔU = Q), or both: ΔU = A + Q." },
           { vi: "Truyền nhiệt làm vật thay đổi nhiệt độ (Q = mcΔT) hoặc chuyển thể ở nhiệt độ không đổi (Q = λm, Q = Lm).", en: "Heat transfer changes an object's temperature (Q = mcΔT) or its state at constant temperature (Q = λm, Q = Lm)." }
@@ -217,14 +407,14 @@ window.BAI_GIANG = {
         ["Put thermal physics in the middle and add the six main ideas.", "Đặt vật lí nhiệt ở giữa và thêm sáu ý chính."]
       ],
       hoiGV: [["Which formula links work, heat and internal energy?", "Công thức nào liên hệ công, nhiệt lượng và nội năng?", "ΔU = A + Q."]],
-      lenh: [["You have three minutes. Use colours for different branches.", "Các em có ba phút. Dùng màu khác nhau cho các nhánh."]],
+      lenh: [["You have two minutes. Use colours for different branches.", "Các em có hai phút. Dùng màu khác nhau cho các nhánh."]],
       tu: [["branch", "/brɑːntʃ/", "nhánh"], ["internal energy", "/ɪnˈtɜːnl ˈenədʒi/", "nội năng"], ["first law of thermodynamics", "/fɜːst lɔː əv ˌθɜːməʊdaɪˈnæmɪks/", "định luật I nhiệt động lực học"]],
-      meo: "Theo PowerPoint KGV, slide “Khởi động: Vẽ sơ đồ thể hiện mối quan hệ giữa các nội dung kiến thức trong chương I” (sơ đồ gồm nhiệt độ – thang nhiệt độ, cấu trúc của chất, nội năng, định luật I, nhiệt dung riêng, nóng chảy, hoá hơi). Sơ đồ vẽ lại song ngữ."
+      meo: "Theo PowerPoint KGV, slide “Khởi động: Vẽ sơ đồ thể hiện mối quan hệ giữa các nội dung kiến thức trong chương I” (sơ đồ gồm nhiệt độ – thang nhiệt độ, cấu trúc của chất, nội năng, định luật I, nhiệt dung riêng, nóng chảy, hoá hơi). Sơ đồ vẽ lại song ngữ. Rà soát theo tài liệu tập huấn (13/12/2026): dành 4 phút cho slide Từ vựng (slide 4) trong tiết 1 – slide Năng lực số còn 1 phút, vẽ sơ đồ còn 3 phút (nhóm vẽ 2 phút rồi so sánh), ô chữ còn 2 phút (mở 3–4 hàng rồi cho đoán từ khoá ENERGY); hàng nào chưa mở GV đọc nhanh đáp án."
     },
 
     /* ===== 5. Khởi động: ô chữ ===== */
     {
-      phut: 4,
+      phut: 2,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi khởi động: Ô chữ bí mật", en: "Warm-up game: Secret crossword" },
       khoi: [
@@ -246,7 +436,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the keyword?", "Từ khoá là gì?", "ENERGY (năng lượng)."]],
       lenh: [["Team four, choose a row.", "Đội bốn chọn hàng."]],
       tu: [["friction", "/ˈfrɪkʃn/", "ma sát"], ["energy", "/ˈenədʒi/", "năng lượng"]],
-      meo: "Trò chơi khởi động theo kết cấu bài; các hàng ôn từ vựng của cả chương."
+      meo: "Trò chơi khởi động theo kết cấu bài; các hàng ôn từ vựng của cả chương. Rà soát theo tài liệu tập huấn (13/12/2026): còn 2 phút – mở 3–4 hàng, cho đoán từ khoá sớm."
     },
 
     /* ===== 6. Lưu ý + bảng hệ thống (1.3.NC1b) ===== */
@@ -605,7 +795,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Each member calculates one stage. Then add your results together.", "Mỗi bạn tính một giai đoạn. Rồi cộng kết quả lại."]],
       tu: [["hob", "/hɒb/", "bếp (điện)"], ["aluminium", "/ˌæljəˈmɪniəm/", "nhôm"], ["stage", "/steɪdʒ/", "giai đoạn"], ["wasted", "/ˈweɪstɪd/", "bị hao phí"]],
-      meo: "Theo PowerPoint KGV, “Bài 5 (SGK tr.32)”; KGV mất công thức → đã viết lại và tính lại: 42 240 + 504 000 + 678 000 = 1 224 240 J; /0,75 = 1 632 320 J; /2 100 s = 777,3 J/s. Đáp số 777,3 J/s khớp lời giải SGK trên vietjack.com. Lưu ý: đề SGK ghi “nhiệt lượng bếp cung cấp cho ấm nước mỗi giây, biết chỉ 75% nhiệt lượng bếp toả ra dùng để đun”; lời giải phổ biến hiểu là nhiệt lượng bếp toả ra mỗi giây (777 J/s); nếu hiểu là phần ấm nước nhận được thì là 583 J/s – thầy chọn cách hiểu thống nhất với lớp. Bài này dùng tiếp cho hoạt động AI (slide 18, 19)."
+      meo: "Theo PowerPoint KGV, “Bài 5 (SGK tr.32)”; KGV mất công thức → đã viết lại và tính lại: 42 240 + 504 000 + 678 000 = 1 224 240 J; /0,75 = 1 632 320 J; /2 100 s = 777,3 J/s. Đáp số 777,3 J/s khớp lời giải SGK trên vietjack.com. Lưu ý: đề SGK ghi “nhiệt lượng bếp cung cấp cho ấm nước mỗi giây, biết chỉ 75% nhiệt lượng bếp toả ra dùng để đun”; lời giải phổ biến hiểu là nhiệt lượng bếp toả ra mỗi giây (777 J/s); nếu hiểu là phần ấm nước nhận được thì là 583 J/s – thầy chọn cách hiểu thống nhất với lớp. Bài này dùng tiếp cho hoạt động AI (slide 19, 20)."
     },
 
     /* ===== 17. Góc thí nghiệm: mô phỏng và video thật (thêm, rà soát 13/12/2026) ===== */
@@ -624,7 +814,7 @@ window.BAI_GIANG = {
               ds: [
                 { vi: "Chọn màn hình Intro; đặt cốc nước lên bếp, kéo một nhiệt kế vào cốc, bật “Energy Symbols”.", en: "Choose the Intro screen. Put the beaker of water on a burner, drag a thermometer into it and tick Energy Symbols." },
                 { vi: "Dự đoán: kéo cần bếp lên “Heat”, nhiệt độ nước thay đổi thế nào? Đến 100 °C thì sao?", en: "Predict: when you move the burner to Heat, how does the water temperature change? What happens at 100 °C?" },
-                { vi: "Quan sát: nhiệt độ tăng dần rồi dừng ở 100 °C, nước sôi và có hơi nước bay lên (khớp đồ thị slide 15).", en: "Observe: the temperature rises, then stays at 100 °C while the water boils and steam rises (like the graph on slide 15)." },
+                { vi: "Quan sát: nhiệt độ tăng dần rồi dừng ở 100 °C, nước sôi và có hơi nước bay lên (khớp đồ thị slide 16).", en: "Observe: the temperature rises, then stays at 100 °C while the water boils and steam rises (like the graph on slide 16)." },
                 { vi: "So sánh: đun cùng lượng dầu ô liu – dầu nóng nhanh hơn vì nhiệt dung riêng nhỏ hơn.", en: "Compare: heat the olive oil – it warms up faster because its specific heat capacity is smaller." }
               ]
             } }
@@ -660,7 +850,7 @@ window.BAI_GIANG = {
         ["Watch the thermometer, not the flame.", "Nhìn nhiệt kế, đừng chỉ nhìn ngọn lửa."]
       ],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["beaker", "/ˈbiːkə(r)/", "cốc thí nghiệm"], ["burner", "/ˈbɜːnə(r)/", "bếp, đèn đốt"], ["diffusion", "/dɪˈfjuːʒn/", "sự khuếch tán"]],
-      meo: "Slide thêm (rà soát 13/12/2026) để kiểm chứng Bài 3, 4 SGK tr.32. Cần mạng: mô phỏng PhET bấm “↗ Mở tab mới” hoặc mở ngay trên slide; video bấm “▶ Mở ngay trên slide”. Không có mạng: làm thật Bài 3 với hai cốc nước nóng, nguội và hai túi trà (rất dễ) và dùng đồ thị slide 15. Mô phỏng chỉ định tính (không đo được Q chính xác). Thiếu giờ: chỉ chiếu đoạn đầu video.",
+      meo: "Slide thêm (rà soát 13/12/2026) để kiểm chứng Bài 3, 4 SGK tr.32. Cần mạng: mô phỏng PhET bấm “↗ Mở tab mới” hoặc mở ngay trên slide; video bấm “▶ Mở ngay trên slide”. Không có mạng: làm thật Bài 3 với hai cốc nước nóng, nguội và hai túi trà (rất dễ) và dùng đồ thị slide 16. Mô phỏng chỉ định tính (không đo được Q chính xác). Thiếu giờ: chỉ chiếu đoạn đầu video.",
       them: true
     },
 
@@ -738,11 +928,11 @@ window.BAI_GIANG = {
             ["internal energy", "nội năng"],
             ["first law of thermodynamics", "định luật I nhiệt động lực học"],
             ["work", "công"],
-            ["heat", "nhiệt lượng"],
+            ["thermal energy", "nhiệt lượng"],
             ["specific heat capacity", "nhiệt dung riêng"],
             ["specific latent heat of fusion", "nhiệt nóng chảy riêng"],
             ["specific latent heat of vaporization", "nhiệt hoá hơi riêng"],
-            ["heat balance", "cân bằng nhiệt"],
+            ["thermal equilibrium", "cân bằng nhiệt"],
             ["efficiency", "hiệu suất"],
             ["prompt", "câu lệnh cho AI"]
           ]
@@ -752,7 +942,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which three quantities are called “specific”?", "Ba đại lượng nào được gọi là “riêng”?", "c, λ, L."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép, nối"]],
-      meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): đây là phần kiểm tra nhanh từ vựng cuối bài – các cặp internal energy, thermal energy, first law of thermodynamics, specific heat capacity, thermal equilibrium lấy đúng bảng từ vựng slide 4 (thay “heat”, “heat balance” bằng từ của tài liệu)."
     },
 
     /* ===== 21. Tổng kết ===== */

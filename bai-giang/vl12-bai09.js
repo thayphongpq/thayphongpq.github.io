@@ -23,17 +23,18 @@
    - PPTVL 12: câu trả lời ngắn 3, 4 mất đơn vị thể tích (“16 …”, “24 … đến 16 …”) → coi là lít (chỉ tỉ số quan trọng); trắc nghiệm Câu 2, 5, 6, 7 mất
      công thức → chỉ dựng lại ý “đường đẳng nhiệt trong (p,T) vuông góc với trục OT” (có trong chính tệp). Đáp án “Đơn vị nhiệt độ: độ C” của PPTVL 12
      sai với hệ SI → dùng K. Các nhãn lạc “NHIỆT HOÁ HƠI RIÊNG”, “SỰ RƠI TỰ DO”… là lỗi bố cục tệp gốc, đã bỏ.
-   - Không dùng video; thí nghiệm mô tả bằng sơ đồ, có phương án mô phỏng. (Rà soát 13/12/2026: theo yêu cầu mới của thầy, đã thêm mô phỏng và video thật ở slide 12 – phần thêm.)
+   - Không dùng video; thí nghiệm mô tả bằng sơ đồ, có phương án mô phỏng. (Rà soát 13/12/2026: theo yêu cầu mới của thầy, đã thêm mô phỏng và video thật ở slide 13 – phần thêm.)
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (1,25), tiếng Anh dùng dấu chấm (1.25).
    Rà soát 13/12/2026: tính lại mọi phép tính (pV, sai số 1,9%, k = 2,931, R² = 0,988, b = −0,929; 8 L; 3,2175 kg; 192 kPa; 1,58 lần;
    300 L; 0,5 atm; 12 L; 60 kPa; 4·10⁵ Pa) – đúng. Đối chiếu Bảng 9.1 với loigiaihay.com: các tích 3,0·1,0; 2,5·1,2; 2,0·1,5; 1,5·1,9 khớp
    (trang đó cũng không ghi đơn vị thể tích); bài bọt khí loigiaihay ghi 1,57 lần do tính nhầm p₁ = 1,592·10⁵ Pa – tính đúng là ≈ 1,58 lần.
-   Sửa lời giải câu hỏi slide 10 (“lệch nửa vạch chia” sai: 1,9 → 1,95 là 1 vạch; viết lại: p = 2,0 thì pV = 3,0, lệch 2 vạch); thu nhỏ đầu
-   mũi tên quá to trong 3 hình (che chữ “ấn từ từ”); thêm hình do-thi-p-1v.svg (slide 14, số liệu Bảng 9.1 theo 1/V); thêm đáp án mẫu hộp
-   quà; thêm slide 12 góc thí nghiệm (PhET Gases Intro – màn hình Laws, giữ T; video “Demonstrating Boyle’s law (EGA001)” – UnitedScientific),
-   đánh số lại slide 12–25 → 13–26; thêm khbd (9 hoạt động). Thầy xem lại: đơn vị thể tích Bảng 9.1 (đối chiếu SGK in). */
+   Sửa lời giải câu hỏi slide 11 (“lệch nửa vạch chia” sai: 1,9 → 1,95 là 1 vạch; viết lại: p = 2,0 thì pV = 3,0, lệch 2 vạch); thu nhỏ đầu
+   mũi tên quá to trong 3 hình (che chữ “ấn từ từ”); thêm hình do-thi-p-1v.svg (slide 15, số liệu Bảng 9.1 theo 1/V); thêm đáp án mẫu hộp
+   quà; thêm slide 13 góc thí nghiệm (PhET Gases Intro – màn hình Laws, giữ T; video “Demonstrating Boyle’s law (EGA001)” – UnitedScientific),
+   đánh số lại các slide sau (lúc đó 12–25 → 13–26); thêm khbd (9 hoạt động). Thầy xem lại: đơn vị thể tích Bảng 9.1 (đối chiếu SGK in).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl12-bai09",
   tomTat: "../#/bai/bai-9-dinh-luat-boyle",
@@ -55,96 +56,257 @@ window.BAI_GIANG = {
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) và tài khoản cộng tác (Google Docs/Padlet) nếu có.", en: "One phone or computer per group with a spreadsheet app and a shared document (Google Docs/Padlet) if possible." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 3 – Lớp 12, Lesson 12.9) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – tài liệu không có dự án cho chương Khí lí tưởng; thay bằng báo cáo thí nghiệm ngắn bằng tiếng Anh của nhóm (Aim – Method – Results – Graph – Conclusion “pV is constant”) trên tài liệu chung ở tiết 3, hoặc trình bày 3 phút bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – the guide has no project for the ideal gas chapter; instead, each group writes a short English lab report (Aim – Method – Results – Graph – Conclusion “pV is constant”) in the shared document in period 3, or gives a 3-minute English presentation. Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 12.9, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "Boyle's law", am: "/ˈbɔɪlz lɔː/", nghia: "định luật Boyle", cau: "Boyle's law states that for a fixed mass of gas at constant temperature, pressure is inversely proportional to volume." },
+        { tu: "isothermal process", am: "/ˌaɪsəˈθɜːml ˈprəʊses/", nghia: "quá trình đẳng nhiệt", cau: "An isothermal process is a change of state in which the thermodynamic temperature of the system remains constant." },
+        { tu: "state variable", am: "/steɪt ˈveəriəbl/", nghia: "thông số trạng thái", cau: "The macroscopic state of an ideal gas is defined by state variables such as pressure, volume and temperature." },
+        { tu: "fixed mass", am: "/fɪkst mæs/", nghia: "khối lượng xác định", cau: "In this experiment, we investigate the relationship between pressure and volume for a fixed mass of gas." },
+        { tu: "equilibrium state", am: "/ˌiːkwɪˈlɪbriəm steɪt/", nghia: "trạng thái cân bằng", cau: "Once the gas settles, it reaches an equilibrium state in which its state variables are uniform throughout." },
+        { tu: "inversely proportional", am: "/ˌɪnˈvɜːsli prəˈpɔːʃənl/", nghia: "tỉ lệ nghịch", cau: "According to Boyle's law, the pressure of a gas is inversely proportional to its volume." },
+        { tu: "isotherm", am: "/ˈaɪsəθɜːm/", nghia: "đường đẳng nhiệt", cau: "An isotherm is a curve on a pressure–volume graph representing a process at constant temperature." },
+        { tu: "syringe", am: "/sɪˈrɪndʒ/", nghia: "xi lanh", cau: "A sealed syringe is often used in laboratories to demonstrate changes in gas volume." },
+        { tu: "piston", am: "/ˈpɪstən/", nghia: "pit-tông", cau: "Pushing the piston inwards decreases the volume of the trapped air." },
+        { tu: "pressure gauge", am: "/ˈpreʃə ɡeɪdʒ/", nghia: "áp kế", cau: "A pressure gauge is attached to the apparatus to monitor the pressure of the gas inside." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Phát biểu định luật", en: "Stating a law" }, mau: ["Boyle's law states that for a fixed mass of gas at constant temperature, pressure is inversely proportional to volume.", "p one V one equals p two V two."] },
+          { chucNang: { vi: "Mô tả cách tiến hành thí nghiệm", en: "Describing an experimental procedure" }, mau: ["First, we push the piston slowly. Next, we wait until the needle stops. Then, we read the pressure gauge.", "We repeat the measurement for five different volumes."] },
+          { chucNang: { vi: "Mô tả số liệu, đồ thị", en: "Describing data and graphs" }, mau: ["As the volume decreases, the pressure increases.", "The product pV is almost constant, so the isotherm is a hyperbola."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The new volume is … litres.", "The pressure increases to … kilopascals."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu bằng tiếng Anh khi phân công và đọc số liệu thí nghiệm, phát biểu quy luật từ số liệu, đọc phương trình khớp hàm và R², trình bày bài bọt khí, nói 1 phút về ví dụ đẳng nhiệt và trả lời phiếu ra lớp.", en: "Ss speak and write English when they share roles and read out their data, state the rule from their data, read the fitted equation and R², present the air-bubble problem, give a 1-minute talk on an isothermal example and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Thông số trạng thái (p, V, T); quá trình đẳng nhiệt; thí nghiệm khảo sát p theo V; định luật Boyle pV = hằng số, p₁V₁ = p₂V₂; đường đẳng nhiệt (hypebol trên đồ thị p – V).", en: "State variables (p, V, T); the isothermal process; the experiment on p and V; Boyle's law pV = constant, p₁V₁ = p₂V₂; isotherms (hyperbolas on a p–V graph)." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để mô tả thí nghiệm, đọc số liệu, đồ thị và phát biểu định luật trong làm việc nhóm, báo cáo và trò chơi.", en: "Use the key words and the sentence frames in b) to describe the experiment, read data and graphs and state the law in group work, reports and games." },
+        cognition: { vi: "Từ dự đoán, thiết kế phương án, đo và xử lí số liệu (tính pV, sai số) đến khái quát thành định luật; khớp hàm và đánh giá kết quả (vì sao số mũ ≈ −0,93); vận dụng vào bài toán nhiều bước (bọt khí).", en: "From predicting, planning, measuring and processing data (pV, errors) to generalising a law; curve fitting and evaluating the result (why the exponent is about −0.93); applying it to multi-step problems (the air bubble)." },
+        culture: { vi: "Bơm xe đạp, bình xịt khử trùng; an toàn khi lặn biển ở Phú Quốc (thở ra đều khi nổi lên); nhà khoa học Robert Boyle (1627–1691).", en: "Bicycle pumps and disinfectant sprayers; safety when scuba diving in Phu Quoc (breathe out steadily when rising); the scientist Robert Boyle (1627–1691)." }
+      },
+      phieu: {
+        tomTat: [
+          "An isothermal process is a process in which the temperature of a fixed mass of gas remains constant.",
+          "Boyle's law: the pressure of a fixed mass of ideal gas is inversely proportional to its volume, provided its temperature remains constant: pV = constant.",
+          "For an isothermal change from state 1 to state 2: p₁V₁ = p₂V₂. On a p–V graph, an isotherm is a hyperbola; isotherms at higher temperatures lie further from the axes."
+        ],
+        viDu: {
+          de: "A fixed mass of gas has a volume of 10 L at a pressure of 100 000 Pa. Calculate its new volume when the pressure is increased to 125 000 Pa at constant temperature.",
+          buoc: [
+            "Step 1 – Identify the process and the known values: the temperature is constant, so this is an isothermal process. State 1: p₁ = 100 000 Pa, V₁ = 10 L. State 2: p₂ = 125 000 Pa, V₂ = ?",
+            "Step 2 – Write the formula: Boyle's law p₁V₁ = p₂V₂, so V₂ = p₁V₁/p₂.",
+            "Step 3 – Substitute and conclude: V₂ = (100 000 × 10)/125 000 = 8 L. The volume decreases to 8 L (both sides use the same units, so there is no need to convert litres to m³)."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "Which of the following describes an isotherm of a fixed mass of gas on a p–V graph?", chon: ["A straight line through the origin.", "A hyperbola.", "A horizontal line.", "A vertical line."], dung: 1, dap: "B. pV = constant, so p = constant/V: the graph of p against V is a hyperbola." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["isothermal process", "quá trình đẳng nhiệt"], ["isotherm", "đường đẳng nhiệt"], ["pressure gauge", "áp kế"], ["state variable", "thông số trạng thái"]], dap: "1 – quá trình đẳng nhiệt; 2 – đường đẳng nhiệt; 3 – áp kế; 4 – thông số trạng thái." },
+          { loai: "dien", de: "Fill in the blanks: Boyle's law states that for a ______ mass of gas at constant temperature, pressure is ______ proportional to volume.", dap: "fixed; inversely." },
+          { loai: "dungSai", de: "A fixed mass of gas at constant temperature has a pressure of 2.0 × 10⁵ Pa and a volume of 3.0 L.", y: [
+            { en: "If the volume is reduced to 1.5 L, the pressure becomes 4.0 × 10⁵ Pa.", dung: true },
+            { en: "The product pV stays equal to 6.0 × 10⁵ Pa·L during the process.", dung: true },
+            { en: "If the volume increases to 6.0 L, the pressure increases to 4.0 × 10⁵ Pa.", dung: false },
+            { en: "On a p–V graph, this process is a straight line through the origin.", dung: false }
+          ], dap: "a True: p₂ = (2.0 × 10⁵ × 3.0)/1.5 = 4.0 × 10⁵ Pa. b True: pV = 2.0 × 10⁵ × 3.0 = 6.0 × 10⁵ Pa·L. c False: p₂ = (2.0 × 10⁵ × 3.0)/6.0 = 1.0 × 10⁵ Pa – the pressure decreases. d False: the isotherm is a hyperbola." },
+          { loai: "tinh", de: "A balloon contains 0.04 m³ of air at a pressure of 120 kPa. Calculate the pressure of the air inside when its volume is reduced to 0.025 m³ at constant temperature.", dap: "p₁V₁ = p₂V₂ → p₂ = (120 × 0.04)/0.025 = 192 kPa." },
+          { loai: "tinh", de: "A fixed mass of ideal gas expands isothermally until its volume is doubled. (a) If the initial pressure is p, what is the final pressure in terms of p? (b) Describe the p–V graph of this expansion, showing the initial and final states.", dap: "(a) p₁V₁ = p₂V₂ → p₂ = p·V/(2V) = p/2. (b) The graph is part of a hyperbola falling from the initial state (V, p) to the final state (2V, p/2); as V increases, p decreases, and pV is the same at every point." },
+          { loai: "tinh", de: "The pressure of a fixed mass of gas at constant temperature is increased by 25%. By what percentage does its volume decrease? Show your working.", dap: "p₂ = 1.25p₁. V₂ = p₁V₁/p₂ = V₁/1.25 = 0.80V₁. The volume decreases by 20% (not 25%)." },
+          { loai: "giaiThich", de: "In the Boyle's law experiment, why must the piston be moved slowly, and why should you wait a few seconds before reading the pressure gauge?", dap: "Pushing the piston quickly does work on the gas and warms it, so the temperature would not stay constant (the process would not be isothermal). Waiting lets the gas reach an equilibrium state, with the same temperature as the room and a steady gauge reading." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet 9, Lesson 12.9, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12): giữ ví dụ mẫu và 3 câu hỏi của tài liệu (đã kiểm tra: 8 L; 192 kPa; p/2; thể tích giảm 20%); câu phác đồ thị p – V viết thành câu mô tả để làm trên phiếu in; thêm câu chọn, nối cột, điền khuyết, đúng/sai và câu giải thích. Tài liệu không có số liệu sai cần sửa."
+      },
+      docCongThuc: [
+        ["pV = constant", "p V equals a constant", "For a fixed mass of gas at constant temperature, pressure times volume stays the same."],
+        ["p₁V₁ = p₂V₂", "p one V one equals p two V two", "The product of pressure and volume in state 1 equals that in state 2."],
+        ["p ∝ 1/V", "p is inversely proportional to V", "When the volume is halved, the pressure doubles."],
+        ["1 atm ≈ 1.013 × 10⁵ Pa", "one atmosphere is approximately one point oh one three times ten to the five pascals", "Standard atmospheric pressure in SI units."],
+        ["1 L = 10⁻³ m³", "one litre equals ten to the minus three cubic metres", "Converting litres to cubic metres (not needed in p₁V₁ = p₂V₂ if both sides use litres)."],
+        ["p = p₀ + ρgh", "p equals p nought plus rho g h", "The pressure at depth h in a liquid equals the atmospheric pressure plus rho g h."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Nêu được thông số trạng thái, quá trình đẳng nhiệt; phát biểu đúng định luật Boyle với hai điều kiện.", en: "States the state variables and the isothermal process; states Boyle's law correctly with its two conditions." },
+          { vi: "Tiến hành thí nghiệm đúng cách (dịch pit-tông từ từ, đợi kim đứng yên), xử lí số liệu, nhận xét pV gần như không đổi.", en: "Does the experiment correctly (moves the piston slowly, waits for the needle to stop), processes the data and notices that pV is almost constant." },
+          { vi: "Vận dụng p₁V₁ = p₂V₂ giải bài tập, có đơn vị; nhận dạng đường đẳng nhiệt.", en: "Uses p₁V₁ = p₂V₂ to solve problems with units; recognises an isotherm." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: isothermal process, isotherm, inversely proportional, state variable, pressure gauge.", en: "Uses the key words correctly: isothermal process, isotherm, inversely proportional, state variable, pressure gauge." },
+          { vi: "Phát biểu định luật Boyle và đọc công thức “p one V one equals p two V two” bằng tiếng Anh; mô tả các bước thí nghiệm bằng First, Next, Then.", en: "States Boyle's law and reads “p one V one equals p two V two” in English; describes the experiment with First, Next, Then." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Phát biểu định luật Boyle bằng tiếng Anh.", en: "State Boyle's law in English." },
+          { vi: "Một lượng khí 6 L ở 1 atm bị nén đẳng nhiệt còn 2 L. Áp suất lúc sau bằng bao nhiêu? (Đáp số: 3 atm)", en: "6 L of gas at 1 atm is compressed isothermally to 2 L. What is the new pressure? (Answer: 3 atm)" },
+          { vi: "Phân biệt isothermal process và isotherm; viết nghĩa của pressure gauge.", en: "Explain the difference between an isothermal process and an isotherm; give the meaning of pressure gauge." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: nén khí trong xi lanh, ô chữ BOYLE", en: "Warm-up: squeeze a syringe, the BOYLE crossword" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: nén khí trong xi lanh, ô chữ BOYLE", en: "Warm-up: squeeze a syringe, the BOYLE crossword" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Nêu được dự đoán định tính: giảm thể tích thì áp suất tăng; ôn Bài 8 và từ vựng; nắm mục tiêu, năng lực số và AI của bài.", en: "Predict that pressure rises when volume falls; review Lesson 8 and key words; know the objectives, digital skills and AI goals." },
         noiDung: { vi: "Mục tiêu (Phụ lục I); năng lực số 1.3.NC1a, 5.1.NC1a, 2.4.NC1a, khung AI NLc, NLd; câu hỏi khởi động SGK tr.37, bịt đầu xi lanh ấn – kéo pit-tông; Robert Boyle; ô chữ 5 hàng, từ khoá BOYLE.", en: "Objectives; digital skills and AI goals; the warm-up question on page 37 with a blocked syringe; Robert Boyle; a 5-row crossword with the keyword BOYLE." },
         sanPham: { vi: "Dự đoán “ấn pit-tông thì áp suất tăng, kéo ra thì áp suất giảm”; câu hỏi “tăng bao nhiêu?”; từ khoá BOYLE.", en: "The prediction “push in: pressure rises; pull out: pressure falls”; the question “how much?”; the keyword BOYLE." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu bài, mục tiêu, năng lực số – AI (slide 1–3); phát xi lanh, yêu cầu “Block the end of the syringe and push the piston” (slide 4); tổ chức ô chữ 4 đội (slide 5).",
-          thucHien: "Học sinh thử theo cặp, cảm nhận lực đẩy của khí, chọn đáp án dự đoán; các đội giải ô chữ bằng tiếng Anh.",
-          baoCao: "Một số học sinh mô tả cảm nhận bằng tiếng Anh ngắn (“The air pushes back”); đội đoán đúng từ khoá được thưởng điểm.",
-          ketLuan: "GV chốt: V giảm thì p tăng (giải thích bằng mô hình Bài 8), nhưng tăng bao nhiêu thì phải đo – dẫn vào bài, từ khoá BOYLE."
+          chuyenGiao: { vi: "GV giới thiệu bài, mục tiêu, năng lực số – AI (slide 1–3); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); phát xi lanh, yêu cầu “Block the end of the syringe and push the piston” (slide 5); tổ chức ô chữ 4 đội (slide 6).",
+            en: "T introduces the lesson, the objectives, digital skills and AI goals (slides 1–3); T hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T hands out syringes and says “Block the end of the syringe and push the piston” (slide 5); T runs the crossword with 4 teams (slide 6).",
+            noi: [["Good morning, class. Today we start Lesson 9: Boyle's law.", "Chào cả lớp. Hôm nay chúng ta học Bài 9: Định luật Boyle."], ["Here is the vocabulary list. Take two minutes to read the third column silently.", "Đây là bảng từ vựng. Các em đọc thầm cột thứ ba trong hai phút."], ["Block the end of the syringe and push the piston. What do you feel?", "Bịt đầu xi lanh và ấn pit-tông. Em cảm thấy gì?"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; thử xi lanh theo cặp, cảm nhận lực đẩy của khí, chọn đáp án dự đoán; các đội giải ô chữ bằng tiếng Anh.",
+            en: "Ss read the vocabulary list silently and repeat the words after T; they try the syringe in pairs, feel the air pushing back and choose a prediction; teams solve the crossword in English.",
+            noi: [["Listen and repeat: isothermal, isotherm, pressure gauge.", "Nghe và nhắc lại: isothermal, isotherm, pressure gauge."]] },
+          baoCao: { vi: "Một số học sinh mô tả cảm nhận bằng tiếng Anh ngắn (“The air pushes back”); đội đoán đúng từ khoá được thưởng điểm.",
+            en: "Some Ss describe what they feel in short English sentences (“The air pushes back”); the team that guesses the keyword gets bonus points.",
+            noi: [["What happens to the pressure when the volume gets smaller?", "Áp suất thay đổi thế nào khi thể tích nhỏ đi?"]] },
+          ketLuan: { vi: "GV chốt: V giảm thì p tăng (giải thích bằng mô hình Bài 8), nhưng tăng bao nhiêu thì phải đo – dẫn vào bài, từ khoá BOYLE.",
+            en: "T concludes: when V decreases, p increases (explained by the model in Lesson 8), but to know by how much we must measure – this leads into the lesson and the keyword BOYLE.",
+            noi: [["The pressure increases. But by how much? Let's measure it.", "Áp suất tăng. Nhưng tăng bao nhiêu? Cùng đo nhé."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Các thông số trạng thái, quá trình biến đổi trạng thái, đẳng quá trình", en: "State variables, changes of state, constant-variable processes" }, slide: [6, 7], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Các thông số trạng thái, quá trình biến đổi trạng thái, đẳng quá trình", en: "State variables, changes of state, constant-variable processes" }, slide: [7, 8], tiet: 1,
         mucTieu: { vi: "Nêu được các thông số trạng thái p, V, T, dụng cụ đo và đơn vị SI; đổi đơn vị áp suất, thể tích; nêu được thế nào là quá trình, đẳng quá trình.", en: "Name the state variables p, V, T, their instruments and SI units; convert units; say what a process and a constant-variable process are." },
         noiDung: { vi: "Bảng thông số – kí hiệu – dụng cụ – đơn vị; đổi đơn vị (1 atm = 1,013·10⁵ Pa = 760 mmHg; 1 m³ = 1 000 lít…); áp suất trung bình; câu hỏi SGK tr.37 về bóng bay trong bóng mát – ngoài nắng.", en: "The table of variables, symbols, instruments, units; conversions; average pressure; the balloon in the shade and in the sun (page 37)." },
         sanPham: { vi: "Bảng trong vở; bảng so sánh T₁ < T₂, V₁ < V₂, p₁ < p₂; đáp án câu hỏi nhanh.", en: "The table in notebooks; the comparison T₁ < T₂, V₁ < V₂, p₁ < p₂; the quick-question answer." },
         toChuc: {
-          chuyenGiao: "GV hỏi “Which quantities describe a gas? How do we measure them?” (slide 6), giao chép bảng và đổi đơn vị; slide 7: giao cặp điền bảng so sánh bóng bay.",
-          thucHien: "Học sinh đọc SGK tr.37, trả lời về dụng cụ đo, đơn vị; làm phép đổi đơn vị bằng máy tính cầm tay; thảo luận cặp về bóng bay.",
-          baoCao: "Học sinh trả lời nhanh bằng tiếng Anh (“one atmosphere is about one point zero one three times ten to the five pascals”); một cặp trình bày bảng so sánh.",
-          ketLuan: "GV chốt: V, p, T là thông số trạng thái; khi cả ba cùng đổi thì khó nghiên cứu → giữ một thông số không đổi (đẳng quá trình)."
+          chuyenGiao: { vi: "GV hỏi “Which quantities describe a gas? How do we measure them?” (slide 7), giao chép bảng và đổi đơn vị; slide 8: giao cặp điền bảng so sánh bóng bay.",
+            en: "T asks “Which quantities describe a gas? How do we measure them?” (slide 7) and asks Ss to copy the table and convert the units; slide 8: pairs fill in the balloon comparison table.",
+            noi: [["Which quantities describe a gas? How do we measure them?", "Những đại lượng nào mô tả một lượng khí? Đo chúng bằng gì?"]] },
+          thucHien: { vi: "Học sinh đọc SGK tr.37, trả lời về dụng cụ đo, đơn vị; làm phép đổi đơn vị bằng máy tính cầm tay; thảo luận cặp về bóng bay.",
+            en: "Ss read page 37 of the textbook and answer questions about measuring instruments and units; they convert units with calculators; they discuss the balloons in pairs.",
+            noi: [["Convert one atmosphere into pascals.", "Đổi một atmôtphe ra pascal."]] },
+          baoCao: { vi: "Học sinh trả lời nhanh bằng tiếng Anh (“one atmosphere is about one point oh one three times ten to the five pascals”); một cặp trình bày bảng so sánh.",
+            en: "Ss answer quickly in English (“one atmosphere is about one point oh one three times ten to the five pascals”); one pair presents the comparison table.",
+            noi: [["Pressure, volume and temperature are state variables.", "Áp suất, thể tích và nhiệt độ là các thông số trạng thái."]] },
+          ketLuan: { vi: "GV chốt: V, p, T là thông số trạng thái; khi cả ba cùng đổi thì khó nghiên cứu → giữ một thông số không đổi (đẳng quá trình).",
+            en: "T concludes: V, p and T are state variables; when all three change it is hard to study, so we keep one of them constant (a constant-variable process).",
+            noi: [["To make it simple, we keep one state variable constant.", "Để đơn giản, ta giữ một thông số trạng thái không đổi."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II.1–2: Quá trình đẳng nhiệt; thiết kế phương án, dụng cụ và cách tiến hành thí nghiệm", en: "The isothermal process; planning the experiment" }, slide: [8, 9], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức II.1–2: Quá trình đẳng nhiệt; thiết kế phương án, dụng cụ và cách tiến hành thí nghiệm", en: "The isothermal process; planning the experiment" }, slide: [9, 10], tiet: 1,
         mucTieu: { vi: "Nêu được định nghĩa quá trình đẳng nhiệt; thiết kế phương án, lựa chọn dụng cụ và nêu các bước thí nghiệm thu thập số liệu p – V.", en: "Define an isothermal process; plan the experiment, choose apparatus and list the steps to collect p–V data." },
         noiDung: { vi: "Định nghĩa đẳng nhiệt; vì sao phải nén chậm; Hình 9.4: xi lanh (ĐCNN 0,5 cm³), pit-tông, áp kế (ĐCNN 0,05·10⁵ Pa), giá đỡ; 3 bước tiến hành; an toàn – chính xác.", en: "The isothermal definition; why we compress slowly; Figure 9.4; 3 steps; safety and accuracy." },
         sanPham: { vi: "Định nghĩa trong vở; phương án thí nghiệm của nhóm (dụng cụ, các bước, phân công).", en: "The definition in notebooks; each group's plan (apparatus, steps, roles)." },
         toChuc: {
-          chuyenGiao: "GV nêu định nghĩa và câu hỏi nhanh (slide 8); chiếu Hình 9.4 (slide 9), giao nhóm đề xuất các bước, phân công “one moves the piston, one reads, one records”.",
-          thucHien: "Học sinh trả lời vì sao bơm xe đạp nóng khi bơm nhanh; nhóm thảo luận phương án, kiểm tra bộ dụng cụ thật.",
-          baoCao: "Đại diện nhóm trình bày các bước; lớp bổ sung lưu ý (đợi kim đứng yên, không nắm chặt xi lanh, kiểm tra ống nối).",
-          ketLuan: "GV chốt phương án và lưu ý an toàn; giao đọc trước phiếu học tập (slide 11) cho tiết 2."
+          chuyenGiao: { vi: "GV nêu định nghĩa và câu hỏi nhanh (slide 9); chiếu Hình 9.4 (slide 10), giao nhóm đề xuất các bước, phân công “one moves the piston, one reads, one records”.",
+            en: "T gives the definition and a quick question (slide 9); T shows Figure 9.4 (slide 10) and asks groups to suggest the steps and share the roles: “one moves the piston, one reads, one records”.",
+            noi: [["An isothermal process is a process at constant temperature.", "Quá trình đẳng nhiệt là quá trình nhiệt độ không đổi."], ["One moves the piston, one reads the gauge, one records.", "Một bạn dịch pit-tông, một bạn đọc áp kế, một bạn ghi số liệu."]] },
+          thucHien: { vi: "Học sinh trả lời vì sao bơm xe đạp nóng khi bơm nhanh; nhóm thảo luận phương án, kiểm tra bộ dụng cụ thật.",
+            en: "Ss answer why a bicycle pump gets warm when you pump fast; groups discuss the plan and check the real apparatus.",
+            noi: [["Why does a bicycle pump get warm when you pump fast?", "Vì sao bơm xe đạp nóng lên khi bơm nhanh?"]] },
+          baoCao: { vi: "Đại diện nhóm trình bày các bước; lớp bổ sung lưu ý (đợi kim đứng yên, không nắm chặt xi lanh, kiểm tra ống nối).",
+            en: "A group member presents the steps; the class adds precautions (wait until the needle stops, do not hold the syringe tightly, check the connecting tube).",
+            noi: [["First, … Next, … Then, … Finally, …", "Đầu tiên, … Tiếp theo, … Sau đó, … Cuối cùng, …"]] },
+          ketLuan: { vi: "GV chốt phương án và lưu ý an toàn; giao đọc trước phiếu học tập (slide 12) cho tiết 2. Hết tiết 1.",
+            en: "T finalises the plan and the safety notes; Ss read the worksheet (slide 12) before period 2. End of period 1.",
+            noi: [["Move the piston slowly so that the temperature stays constant.", "Dịch pit-tông từ từ để nhiệt độ không đổi."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II.2 (tiếp): Xử lí Bảng 9.1, thực hành theo nhóm, thí nghiệm ảo và video", en: "Table 9.1, group practical, virtual lab and video" }, slide: [10, 12], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II.2 (tiếp): Xử lí Bảng 9.1, thực hành theo nhóm, thí nghiệm ảo và video", en: "Table 9.1, group practical, virtual lab and video" }, slide: [11, 13], tiet: 2,
         mucTieu: { vi: "Thực hiện thí nghiệm, thu thập và xử lí số liệu p – V; rút ra pV không đổi; đánh giá sai số; trung thực khi ghi số liệu.", en: "Do the experiment, collect and process p–V data; find that pV is constant; judge the errors; record data honestly." },
         noiDung: { vi: "Bảng 9.1: pV = 3,0; 3,0; 3,0; 2,85; (pV)tb = 2,96; sai số tỉ đối ≈ 1,9%; phiếu học tập 5 lần đo; mô phỏng PhET Gases Intro (Laws, giữ T); video thí nghiệm với xi lanh – áp kế.", en: "Table 9.1: pV = 3.0, 3.0, 3.0, 2.85; mean 2.96; error ≈ 1.9%; the 5-reading worksheet; PhET Gases Intro (Laws, constant T); the syringe–gauge video." },
         sanPham: { vi: "Bảng tính pV của Bảng 9.1; phiếu học tập có 5 cặp p, V của nhóm, hàng p/V và pV; kết luận “pV gần như không đổi”.", en: "pV for Table 9.1; each group's worksheet with 5 pairs of p and V; the conclusion “pV is almost constant”." },
         toChuc: {
-          chuyenGiao: "GV giao tính pV cho Bảng 9.1 (slide 10, 8 phút); sau đó các nhóm làm thí nghiệm theo phiếu (slide 11, 15 phút). Nhóm thiếu dụng cụ dùng thí nghiệm ảo hoặc video (slide 12, thêm).",
-          thucHien: "Nhóm tính pV, trả lời câu hỏi lần 4; làm thí nghiệm, dịch pit-tông từ từ, ghi 5 cặp số; GV đi quanh lớp kiểm tra ống nối, cách đọc áp kế.",
-          baoCao: "Đại diện nhóm đọc số liệu và cho biết hàng nào gần như không đổi (pV); nhóm dùng mô phỏng báo cáo tích p × bề rộng.",
-          ketLuan: "GV chốt: trong quá trình đẳng nhiệt, tích pV không đổi; sai lệch nhỏ do sai số đọc và rò khí. Giao nhập số liệu vào bảng tính chung."
+          chuyenGiao: { vi: "GV giao tính pV cho Bảng 9.1 (slide 11, 8 phút); sau đó các nhóm làm thí nghiệm theo phiếu (slide 12, 15 phút). Nhóm thiếu dụng cụ dùng thí nghiệm ảo hoặc video (slide 13, thêm).",
+            en: "T asks Ss to calculate pV for Table 9.1 (slide 11, 8 minutes); then the groups do the experiment following the worksheet (slide 12, 15 minutes). Groups without apparatus use the virtual lab or the video (slide 13, extra).",
+            noi: [["Calculate p times V for each row. What do you notice?", "Tính tích p nhân V ở mỗi hàng. Em nhận thấy gì?"]] },
+          thucHien: { vi: "Nhóm tính pV, trả lời câu hỏi lần 4; làm thí nghiệm, dịch pit-tông từ từ, ghi 5 cặp số; GV đi quanh lớp kiểm tra ống nối, cách đọc áp kế.",
+            en: "Groups calculate pV and answer the question about reading 4; they do the experiment, move the piston slowly and record 5 pairs of readings; T moves around checking the connecting tubes and how Ss read the gauge.",
+            noi: [["Wait until the needle stops, then read the gauge.", "Đợi kim đứng yên rồi mới đọc áp kế."], ["Record your readings in the table.", "Ghi số đo vào bảng."]] },
+          baoCao: { vi: "Đại diện nhóm đọc số liệu và cho biết hàng nào gần như không đổi (pV); nhóm dùng mô phỏng báo cáo tích p × bề rộng.",
+            en: "Groups read out their data and say which row stays almost constant (pV); groups using the simulation report the product p × width.",
+            noi: [["Which row stays almost the same?", "Hàng nào gần như không đổi?"]] },
+          ketLuan: { vi: "GV chốt: trong quá trình đẳng nhiệt, tích pV không đổi; sai lệch nhỏ do sai số đọc và rò khí. Giao nhập số liệu vào bảng tính chung.",
+            en: "T concludes: in an isothermal process the product pV is constant; small differences come from reading errors and air leaks. Ss enter their data into the shared spreadsheet.",
+            noi: [["The product pV is almost constant. The small differences are measurement errors.", "Tích pV gần như không đổi. Chênh lệch nhỏ là do sai số đo."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II.3: Định luật Boyle, đường đẳng nhiệt, bài tập ví dụ", en: "Boyle's law, isotherms, worked example" }, slide: [13, 15], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II.3: Định luật Boyle, đường đẳng nhiệt, bài tập ví dụ", en: "Boyle's law, isotherms, worked example" }, slide: [14, 16], tiet: 2,
         mucTieu: { vi: "Nêu được nội dung và biểu thức định luật Boyle; giải thích bằng mô hình động học phân tử; mô tả đường đẳng nhiệt trong các hệ toạ độ; vận dụng p₁V₁ = p₂V₂.", en: "State Boyle's law and its formula; explain it with the kinetic model; describe isotherms on different axes; use p₁V₁ = p₂V₂." },
         noiDung: { vi: "pV = hằng số, p₁V₁ = p₂V₂; giải thích phân tử; đường đẳng nhiệt (p, V) là hypebol, (p, 1/V) là đường thẳng qua O (đồ thị số liệu Bảng 9.1), (p, T) vuông góc trục OT; ví dụ SGK tr.39: V₂ = 8 L.", en: "pV = constant, p₁V₁ = p₂V₂; the molecular explanation; isotherms on (p, V), (p, 1/V) with Table 9.1 data, and (p, T); the example on page 39: V₂ = 8 L." },
         sanPham: { vi: "Định luật và biểu thức trong vở; phác hoạ 3 đồ thị; lời giải ví dụ 3 bước (8 L); đáp án các câu hỏi nhanh.", en: "The law and formula in notebooks; sketches of the 3 graphs; the 3-step solution (8 L); quick-question answers." },
         toChuc: {
-          chuyenGiao: "GV yêu cầu học sinh phát biểu quy luật từ số liệu, chuẩn hoá thành định luật (slide 13); chiếu đường đẳng nhiệt và đồ thị p – 1/V (slide 14); giao giải ví dụ (slide 15).",
-          thucHien: "Học sinh đọc to định luật, phác hoạ đồ thị; giải ví dụ cá nhân rồi so với bạn.",
-          baoCao: "Học sinh trả lời “What two things must stay constant?”; một học sinh lên bảng giải ví dụ.",
-          ketLuan: "GV chốt định luật Boyle, hai điều kiện (khối lượng khí xác định, T không đổi), 3 bước giải bài; không bắt buộc đổi ra SI nếu hai vế cùng đơn vị."
+          chuyenGiao: { vi: "GV yêu cầu học sinh phát biểu quy luật từ số liệu, chuẩn hoá thành định luật (slide 14); chiếu đường đẳng nhiệt và đồ thị p – 1/V (slide 15); giao giải ví dụ (slide 16).",
+            en: "T asks Ss to state the rule from their data and then gives the standard statement of the law (slide 14); T shows the isotherms and the p–1/V graph (slide 15); T asks Ss to solve the worked example (slide 16).",
+            noi: [["Can you state the rule in your own words?", "Em hãy phát biểu quy luật bằng lời của mình."]] },
+          thucHien: { vi: "Học sinh đọc to định luật, phác hoạ đồ thị; giải ví dụ cá nhân rồi so với bạn.",
+            en: "Ss read the law aloud and sketch the graphs; they solve the example individually and compare with a partner.",
+            noi: [["Sketch the graph of p against V. Label both axes.", "Phác hoạ đồ thị p theo V. Ghi tên hai trục."]] },
+          baoCao: { vi: "Học sinh trả lời “What two things must stay constant?”; một học sinh lên bảng giải ví dụ.",
+            en: "Ss answer “What two things must stay constant?”; one student solves the example on the board.",
+            noi: [["What two things must stay constant?", "Hai điều gì phải giữ không đổi?"], ["Come to the board and write your answer, please.", "Em lên bảng viết lời giải nhé."]] },
+          ketLuan: { vi: "GV chốt định luật Boyle, hai điều kiện (khối lượng khí xác định, T không đổi), 3 bước giải bài; không bắt buộc đổi ra SI nếu hai vế cùng đơn vị.",
+            en: "T finalises Boyle's law, its two conditions (a fixed mass of gas, constant T) and the 3 steps for solving problems; it is not necessary to convert to SI units if both sides use the same units.",
+            noi: [["p one V one equals p two V two, for a fixed mass of gas at constant temperature.", "p₁V₁ = p₂V₂ với một lượng khí xác định ở nhiệt độ không đổi."]] }
         } },
-      { ten: { vi: "Năng lực số (1.3, 5.1, 2.4.NC1a) và tích hợp AI (NLc, NLd): bảng tính, xử lí sự cố, khớp hàm, hệ thống đo thông minh", en: "Digital skills and AI: spreadsheet, troubleshooting, curve fitting, a smart measuring system" }, slide: [16, 17], tiet: 3,
+      { ten: { vi: "Năng lực số (1.3, 5.1, 2.4.NC1a) và tích hợp AI (NLc, NLd): bảng tính, xử lí sự cố, khớp hàm, hệ thống đo thông minh", en: "Digital skills and AI: spreadsheet, troubleshooting, curve fitting, a smart measuring system" }, slide: [17, 18], tiet: 3,
         mucTieu: { vi: "Tổ chức, lưu số liệu trên bảng tính để vẽ đồ thị (1.3.NC1a); xử lí sự cố kĩ thuật khi đo (5.1.NC1a); cộng tác viết báo cáo trực tuyến (2.4.NC1a); trình bày quy trình khớp hàm của AI và mô tả hệ thống đo thông minh (NLc, NLd).", en: "Organise data in a spreadsheet (1.3.NC1a); fix measuring problems (5.1.NC1a); write a shared report (2.4.NC1a); explain AI curve fitting and describe a smart measuring system (NLc, NLd)." },
         noiDung: { vi: "Cột V, p, pV, 1/V; bảng sự cố – cách xử lí; tài liệu chung; khớp hàm số liệu Bảng 9.1: p = 2,93/V, R² ≈ 0,99, luỹ thừa b ≈ −0,93; sơ đồ khối cảm biến → xử lí → hiển thị.", en: "V, p, pV, 1/V columns; problems and fixes; a shared document; fitting Table 9.1: p = 2.93/V, R² ≈ 0.99, power b ≈ −0.93; block diagram sensor → processing → display." },
         sanPham: { vi: "Tệp bảng tính của nhóm có đồ thị và đường xu hướng; tài liệu báo cáo chung đã chia sẻ; sơ đồ khối hệ thống đo.", en: "Each group's spreadsheet with a graph and trendline; the shared report; the block diagram." },
         toChuc: {
-          chuyenGiao: "GV hướng dẫn tổ chức dữ liệu và đặt tên tệp (slide 16), nêu các tình huống sự cố; slide 17: thao tác chèn biểu đồ điểm, đường xu hướng luỹ thừa, hiện phương trình và R².",
-          thucHien: "Nhóm nhập số liệu của mình (hoặc Bảng 9.1), vẽ đồ thị, khớp hàm; phân công viết báo cáo trên tài liệu chung; trả lời vì sao số mũ ≈ −0,93 mà không đúng −1.",
-          baoCao: "Một nhóm chiếu đồ thị, đọc phương trình, R²; nhóm khác nêu một sự cố đã gặp và cách xử lí.",
-          ketLuan: "GV chốt: khớp hàm là kĩ thuật cơ bản AI dùng để tìm quy luật từ dữ liệu; kết quả phải kiểm chứng bằng vật lí; nhiều dữ liệu hơn thì khớp tốt hơn. Không có máy tính: vẽ trên giấy ô li."
+          chuyenGiao: { vi: "GV hướng dẫn tổ chức dữ liệu và đặt tên tệp (slide 17), nêu các tình huống sự cố; slide 18: thao tác chèn biểu đồ điểm, đường xu hướng luỹ thừa, hiện phương trình và R².",
+            en: "T shows how to organise the data and name the file (slide 17) and describes possible problems; slide 18: T shows how to insert a scatter chart and a power trendline and display the equation and R².",
+            noi: [["Insert a scatter chart, then add a power trendline.", "Chèn biểu đồ điểm rồi thêm đường xu hướng luỹ thừa."]] },
+          thucHien: { vi: "Nhóm nhập số liệu của mình (hoặc Bảng 9.1), vẽ đồ thị, khớp hàm; phân công viết báo cáo trên tài liệu chung; trả lời vì sao số mũ ≈ −0,93 mà không đúng −1.",
+            en: "Groups enter their own data (or Table 9.1), plot the graph and fit a curve; they share the work of writing the report in a shared document; they answer why the exponent is about −0.93 rather than exactly −1.",
+            noi: [["Why is the exponent not exactly minus one?", "Vì sao số mũ không đúng bằng trừ một?"]] },
+          baoCao: { vi: "Một nhóm chiếu đồ thị, đọc phương trình, R²; nhóm khác nêu một sự cố đã gặp và cách xử lí.",
+            en: "One group shows its graph and reads the equation and R²; another group describes a problem they had and how they solved it.",
+            noi: [["Read your equation and the R squared value.", "Đọc phương trình và giá trị R bình phương của nhóm em."]] },
+          ketLuan: { vi: "GV chốt: khớp hàm là kĩ thuật cơ bản AI dùng để tìm quy luật từ dữ liệu; kết quả phải kiểm chứng bằng vật lí; nhiều dữ liệu hơn thì khớp tốt hơn. Không có máy tính: vẽ trên giấy ô li.",
+            en: "T concludes: curve fitting is a basic technique AI uses to find patterns in data; the result must be checked with physics; more data gives a better fit. Without computers: plot on graph paper.",
+            noi: [["The computer finds a pattern, but physics tells us if it makes sense.", "Máy tính tìm ra quy luật, nhưng vật lí cho biết nó có hợp lí không."]] }
         } },
-      { ten: { vi: "Luyện tập: trắc nghiệm, bài tập SGK tr.40, hộp quà (trả lời ngắn), đúng/sai", en: "Practice: multiple choice, problems on page 40, mystery boxes, true or false" }, slide: [18, 21], tiet: 3,
+      { ten: { vi: "Luyện tập: trắc nghiệm, bài tập SGK tr.40, hộp quà (trả lời ngắn), đúng/sai", en: "Practice: multiple choice, problems on page 40, mystery boxes, true or false" }, slide: [19, 22], tiet: 3,
         mucTieu: { vi: "Vận dụng định luật Boyle giải bài tập; luyện đọc đề và trả lời bằng tiếng Anh.", en: "Use Boyle's law in problems; practise reading and answering in English." },
         noiDung: { vi: "3 câu trắc nghiệm (oxygen 3,22 kg); bóng 0,04 m³ → 192 kPa; bọt khí giếng 6 m → ≈ 1,58 lần; hộp quà (300 L; 0,5 atm; 12 L; 60 kPa; giảm 4·10⁵ Pa); 6 câu đúng/sai.", en: "3 multiple-choice questions (oxygen 3.22 kg); the ball → 192 kPa; the bubble → ≈ 1.58 times; mystery boxes (300 L; 0.5 atm; 12 L; 60 kPa; falls by 4×10⁵ Pa); 6 true/false statements." },
         sanPham: { vi: "Lời giải bài tập SGK tr.40; đáp án trên thẻ, bảng con; điểm các đội.", en: "Solutions to the page 40 problems; answer cards and mini whiteboards; team scores." },
         toChuc: {
-          chuyenGiao: "GV tổ chức trắc nghiệm giơ thẻ (slide 18); giao bài 1 cá nhân, bài 2 theo cặp (slide 19); hộp quà viết đáp số lên bảng con (slide 20); đúng/sai 20 giây/câu (slide 21).",
-          thucHien: "Học sinh giải vào vở, dùng máy tính cầm tay; các đội chọn hộp, thảo luận và viết đáp số.",
-          baoCao: "Học sinh lên bảng trình bày bài bọt khí (p₁ = p₀ + ρgh); đội trả lời bằng tiếng Anh được điểm thưởng.",
-          ketLuan: "GV sửa lỗi hay gặp: quên cộng áp suất khí quyển; nhầm tỉ lệ thuận – nghịch; hai vế khác đơn vị."
+          chuyenGiao: { vi: "GV tổ chức trắc nghiệm giơ thẻ (slide 19); giao bài 1 cá nhân, bài 2 theo cặp (slide 20); hộp quà viết đáp số lên bảng con (slide 21); đúng/sai 20 giây/câu (slide 22).",
+            en: "T runs the multiple-choice quiz with answer cards (slide 19); Ss do problem 1 individually and problem 2 in pairs (slide 20); for the mystery boxes, teams write their answers on mini whiteboards (slide 21); true or false, 20 seconds per statement (slide 22).",
+            noi: [["Hold up your card on three. One, two, three!", "Giơ thẻ khi thầy/cô đếm đến ba. Một, hai, ba!"]] },
+          thucHien: { vi: "Học sinh giải vào vở, dùng máy tính cầm tay; các đội chọn hộp, thảo luận và viết đáp số.",
+            en: "Ss solve the problems in their notebooks using calculators; teams choose boxes, discuss and write their answers.",
+            noi: [["Write your answer on the board with the unit.", "Viết đáp số kèm đơn vị lên bảng con."]] },
+          baoCao: { vi: "Học sinh lên bảng trình bày bài bọt khí (p₁ = p₀ + ρgh); đội trả lời bằng tiếng Anh được điểm thưởng.",
+            en: "A student presents the air-bubble problem on the board (p₁ = p₀ + ρgh); teams that answer in English get bonus points.",
+            noi: [["At the bottom of the well, the pressure is the atmospheric pressure plus rho g h.", "Ở đáy giếng, áp suất bằng áp suất khí quyển cộng ρgh."]] },
+          ketLuan: { vi: "GV sửa lỗi hay gặp: quên cộng áp suất khí quyển; nhầm tỉ lệ thuận – nghịch; hai vế khác đơn vị.",
+            en: "T corrects common mistakes: forgetting to add the atmospheric pressure; mixing up direct and inverse proportion; using different units on the two sides.",
+            noi: [["Almost right – check your units.", "Gần đúng rồi – kiểm tra lại đơn vị."]] }
         } },
-      { ten: { vi: "Vận dụng: quá trình đẳng nhiệt quanh em", en: "Application: isothermal processes around you" }, slide: [22, 22], tiet: 3,
+      { ten: { vi: "Vận dụng: quá trình đẳng nhiệt quanh em", en: "Application: isothermal processes around you" }, slide: [23, 23], tiet: 3,
         mucTieu: { vi: "Giải thích hiện tượng thực tế liên quan đến quá trình đẳng nhiệt bằng định luật Boyle.", en: "Explain real isothermal processes with Boyle's law." },
         noiDung: { vi: "Bơm xe đạp (bơm chậm), bình xịt khử trùng, lặn biển ở Phú Quốc (phải thở ra khi nổi lên); nhiệm vụ tìm thêm một ví dụ.", en: "A bicycle pump, a disinfectant sprayer, scuba diving in Phu Quoc; find one more example." },
         sanPham: { vi: "Bài trình bày 1 phút của học sinh về một ví dụ.", en: "Students' 1-minute talks about one example." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng ví dụ (slide 22), hỏi “Why must a diver not hold their breath while rising?”; giao tìm thêm ví dụ.",
-          thucHien: "Học sinh thảo luận cặp 2 phút, chuẩn bị nói 1 phút.",
-          baoCao: "Hai học sinh trình bày ví dụ; lớp nhận xét đúng/sai về điều kiện đẳng nhiệt.",
-          ketLuan: "GV chốt: chỉ áp dụng định luật Boyle khi khối lượng khí xác định và nhiệt độ gần như không đổi; nhấn mạnh an toàn khi lặn."
+          chuyenGiao: { vi: "GV chiếu bảng ví dụ (slide 23), hỏi “Why must a diver not hold their breath while rising?”; giao tìm thêm ví dụ.",
+            en: "T shows the table of examples (slide 23), asks “Why must a diver not hold their breath while rising?” and asks Ss to find more examples.",
+            noi: [["Why must a diver not hold their breath while rising?", "Vì sao thợ lặn không được nín thở khi nổi lên?"]] },
+          thucHien: { vi: "Học sinh thảo luận cặp 2 phút, chuẩn bị nói 1 phút.",
+            en: "Ss discuss in pairs for 2 minutes and prepare a 1-minute talk.",
+            noi: [["Discuss with your partner, then share with the class.", "Thảo luận với bạn rồi chia sẻ với cả lớp."]] },
+          baoCao: { vi: "Hai học sinh trình bày ví dụ; lớp nhận xét đúng/sai về điều kiện đẳng nhiệt.",
+            en: "Two Ss present their examples; the class says whether the isothermal condition is met.",
+            noi: [["Is the temperature really constant here? Why or why not?", "Ở đây nhiệt độ có thật sự không đổi không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt: chỉ áp dụng định luật Boyle khi khối lượng khí xác định và nhiệt độ gần như không đổi; nhấn mạnh an toàn khi lặn.",
+            en: "T concludes: Boyle's law applies only to a fixed mass of gas at almost constant temperature; T stresses safety when diving.",
+            noi: [["As the diver rises, the pressure falls, so the air in the lungs expands.", "Khi thợ lặn nổi lên, áp suất giảm nên không khí trong phổi nở ra."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [23, 26], tiet: 3,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [24, 27], tiet: 3,
         mucTieu: { vi: "Hệ thống kiến thức và từ vựng; giao báo cáo thực hành số và nhiệm vụ AI.", en: "Sum up knowledge and vocabulary; give the digital practical report and the AI task." },
         noiDung: { vi: "Ghép thẻ 10 thuật ngữ; Ghi nhớ 4 ý; trả lời câu hỏi khởi động; nhiệm vụ về nhà (SBT, báo cáo thực hành số, khớp hàm số liệu nhóm, chuẩn bị Bài 10).", en: "Match 10 terms; 4 key points; back to the warm-up; homework (workbook, digital report, fit the group's data, prepare Lesson 10)." },
         sanPham: { vi: "Kết quả ghép thẻ; học sinh ghi nhiệm vụ về nhà.", en: "Card-matching results; homework written down." },
         toChuc: {
-          chuyenGiao: "GV mời học sinh ghép thẻ (slide 23), chiếu tổng kết (slide 24), giao nhiệm vụ về nhà (slide 25).",
-          thucHien: "Học sinh ghép thẻ, đọc to thuật ngữ; trả lời “The volume is cut to one quarter. What happens to p?”.",
-          baoCao: "Học sinh đọc phần Ghi nhớ và định luật Boyle bằng tiếng Anh.",
-          ketLuan: "GV tổng kết, nhắc hạn nộp báo cáo nhóm trên tài liệu chung; chuẩn bị Bài 10. Định luật Charles; chào lớp (slide 26)."
+          chuyenGiao: { vi: "GV mời học sinh ghép thẻ (slide 24) – kiểm tra nhanh các từ khoá của slide Từ vựng; chiếu tổng kết (slide 25), giao nhiệm vụ về nhà (slide 26).",
+            en: "T invites Ss to match the cards (slide 24) as a quick check of the key words from the vocabulary slide; T shows the summary (slide 25) and gives the homework (slide 26).",
+            noi: [["Who wants to come to the board and match the cards?", "Em nào xung phong lên bảng ghép thẻ?"]] },
+          thucHien: { vi: "Học sinh ghép thẻ, đọc to thuật ngữ; trả lời “The volume is cut to one quarter. What happens to p?”.",
+            en: "Ss match the cards and read the terms aloud; they answer “The volume is cut to one quarter. What happens to p?”.",
+            noi: [["The volume is cut to one quarter. What happens to p?", "Thể tích giảm còn một phần tư. Áp suất thay đổi thế nào?"]] },
+          baoCao: { vi: "Học sinh đọc phần Ghi nhớ và định luật Boyle bằng tiếng Anh.",
+            en: "Ss read the summary box and state Boyle's law in English.",
+            noi: [["Can you state Boyle's law in English?", "Em phát biểu định luật Boyle bằng tiếng Anh được không?"]] },
+          ketLuan: { vi: "GV tổng kết, nhắc hạn nộp báo cáo nhóm trên tài liệu chung; chuẩn bị Bài 10. Định luật Charles; chào lớp (slide 27).",
+            en: "T sums up and reminds Ss of the deadline for the group report in the shared document; Ss prepare Lesson 10 (Charles's law); T says goodbye (slide 27).",
+            noi: [["To sum up, at constant temperature, p V is constant.", "Tóm lại, ở nhiệt độ không đổi, tích pV không đổi."], ["That's all for today. See you next time.", "Hôm nay đến đây thôi. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -166,7 +328,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 37, please.", "Các em mở sách trang 37."], ["Sit in your practical groups.", "Các em ngồi theo nhóm thực hành."]],
       tu: [["Boyle's law", "/ˈbɔɪlz lɔː/", "định luật Boyle"], ["pressure gauge", "/ˈpreʃə ɡeɪdʒ/", "áp kế"], ["syringe", "/sɪˈrɪndʒ/", "xi lanh, ống tiêm"]],
-      meo: "Bài 3 tiết (Phụ lục III: tuần 11–12, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Thông số trạng thái, II.1 Quá trình đẳng nhiệt, II.2 dụng cụ và cách tiến hành thí nghiệm (slide 4–9). Tiết 2: xử lí Bảng 9.1, các nhóm làm thí nghiệm theo phiếu học tập, II.3 Định luật Boyle, đường đẳng nhiệt, ví dụ (slide 10–15, trong đó slide 12 là góc thí nghiệm thêm). Tiết 3: năng lực số/AI, luyện tập, vận dụng, củng cố (slide 16–25). Bài soạn gộp hai bộ PowerPoint: KGV (câu hỏi SGK có trả lời, phiếu học tập, bài tập SGK) và PPTVL 12 (bảng đơn vị, Bảng 9.1 có số liệu, trắc nghiệm, trả lời ngắn)."
+      meo: "Bài 3 tiết (Phụ lục III: tuần 11–12, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Thông số trạng thái, II.1 Quá trình đẳng nhiệt, II.2 dụng cụ và cách tiến hành thí nghiệm (slide 4–10). Tiết 2: xử lí Bảng 9.1, các nhóm làm thí nghiệm theo phiếu học tập, II.3 Định luật Boyle, đường đẳng nhiệt, ví dụ (slide 11–16, trong đó slide 13 là góc thí nghiệm thêm). Tiết 3: năng lực số/AI, luyện tập, vận dụng, củng cố (slide 17–26). Bài soạn gộp hai bộ PowerPoint: KGV (câu hỏi SGK có trả lời, phiếu học tập, bài tập SGK) và PPTVL 12 (bảng đơn vị, Bảng 9.1 có số liệu, trắc nghiệm, trả lời ngắn)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -218,7 +380,45 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Can a computer find a law of physics by itself?", "Máy tính có tự tìm ra định luật vật lí không?", "It can find a good formula from data, but people must check it (nó tìm được công thức khớp dữ liệu, nhưng con người phải kiểm chứng)."]],
       tu: [["curve fitting", "/kɜːv ˈfɪtɪŋ/", "khớp hàm"], ["sensor", "/ˈsensə(r)/", "cảm biến"], ["spreadsheet", "/ˈspredʃiːt/", "bảng tính"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 16 (1.3, 5.1, 2.4) và slide 17 (NLc, NLd); góc thí nghiệm slide 12."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 17 (1.3, 5.1, 2.4) và slide 18 (NLc, NLd); góc thí nghiệm slide 13."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT, Lesson 12.9) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["Boyle's law", "định luật Boyle", "Boyle's law states that for a fixed mass of gas at constant temperature, pressure is inversely proportional to volume."],
+            ["isothermal process", "quá trình đẳng nhiệt", "An isothermal process is a change of state in which the thermodynamic temperature of the system remains constant."],
+            ["state variable", "thông số trạng thái", "The macroscopic state of an ideal gas is defined by state variables such as pressure, volume and temperature."],
+            ["fixed mass", "khối lượng xác định", "In this experiment, we investigate the relationship between pressure and volume for a fixed mass of gas."],
+            ["equilibrium state", "trạng thái cân bằng", "Once the gas settles, it reaches an equilibrium state in which its state variables are uniform throughout."],
+            ["inversely proportional", "tỉ lệ nghịch", "According to Boyle's law, the pressure of a gas is inversely proportional to its volume."],
+            ["isotherm", "đường đẳng nhiệt", "An isotherm is a curve on a pressure–volume graph representing a process at constant temperature."],
+            ["syringe", "xi lanh", "A sealed syringe is often used in laboratories to demonstrate changes in gas volume."],
+            ["piston", "pit-tông", "Pushing the piston inwards decreases the volume of the trapped air."],
+            ["pressure gauge", "áp kế", "A pressure gauge is attached to the apparatus to monitor the pressure of the gas inside."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Khi nhiệt độ không đổi, áp suất của một lượng khí xác định tỉ lệ nghịch với thể tích.”", en: "Useful language: “At constant temperature, the pressure of a fixed mass of gas is inversely proportional to its volume.”" },
+          { vi: "Mẫu câu: “Khi thể tích giảm một nửa thì áp suất tăng gấp đôi.”", en: "Useful language: “When the volume is halved, the pressure doubles.”" },
+          { vi: "Mẫu câu: “Tích pV gần như không đổi, nên số liệu phù hợp với định luật Boyle.”", en: "Useful language: “The product pV is almost constant, so the data agree with Boyle's law.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: isothermal, isotherm, equilibrium, inversely proportional.", "Nghe và nhắc lại: isothermal, isotherm, equilibrium, inversely proportional."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “áp kế”?", "Từ nào có nghĩa là “áp kế”?", "Pressure gauge."], ["What is the difference between “isothermal process” and “isotherm”?", "“Isothermal process” và “isotherm” khác nhau thế nào?", "An isothermal process is a change at constant temperature (quá trình); an isotherm is its curve on a graph (đường)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["isothermal", "/ˌaɪsəˈθɜːml/", "đẳng nhiệt"], ["isotherm", "/ˈaɪsəθɜːm/", "đường đẳng nhiệt"], ["equilibrium", "/ˌiːkwɪˈlɪbriəm/", "(sự) cân bằng"], ["inversely proportional", "/ˌɪnˈvɜːsli prəˈpɔːʃənl/", "tỉ lệ nghịch"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (isothermal /ˌaɪsəˈθɜːml/, isotherm, equilibrium); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt bài (cả 3 tiết); cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 24). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.9 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý phân biệt isothermal process (quá trình đẳng nhiệt) với isotherm (đường đẳng nhiệt)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -245,7 +445,7 @@ window.BAI_GIANG = {
       hoiGV: [["If you pull the piston out, what happens to the pressure?", "Nếu kéo pit-tông ra, áp suất thế nào?", "It falls; the finger is sucked in (giảm; ngón tay bị hút vào)."]],
       lenh: [["Try it with your partner, please.", "Thử cùng bạn bên cạnh nhé."]],
       tu: [["piston", "/ˈpɪstən/", "pit-tông"], ["push in", "/pʊʃ ɪn/", "ấn vào"], ["pull out", "/pʊl aʊt/", "kéo ra"]],
-      meo: "Theo PowerPoint KGV và PPTVL 12, câu hỏi “Khởi động (SGK tr.37)”; giới thiệu Robert Boyle theo PPTVL 12 (1627–1691). Nếu có xi lanh nhựa 50 mL, cho học sinh thử trực tiếp."
+      meo: "Theo PowerPoint KGV và PPTVL 12, câu hỏi “Khởi động (SGK tr.37)”; giới thiệu Robert Boyle theo PPTVL 12 (1627–1691). Nếu có xi lanh nhựa 50 mL, cho học sinh thử trực tiếp. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide Từ vựng (slide 4, 4 phút) trước khởi động; tiết 1 từ 41 lên 45 phút nên không phải cắt bớt hoạt động nào."
     },
 
     /* ===== 5. Khởi động: ô chữ ===== */
@@ -412,7 +612,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Each group: one student moves the piston, one reads, one records.", "Mỗi nhóm: một bạn dịch pit-tông, một bạn đọc, một bạn ghi."]],
       tu: [["apparatus", "/ˌæpəˈreɪtəs/", "dụng cụ thí nghiệm"], ["scale division", "/skeɪl dɪˈvɪʒn/", "độ chia nhỏ nhất"], ["stand", "/stænd/", "giá đỡ"], ["leak", "/liːk/", "rò, hở"]],
-      meo: "Theo PowerPoint PPTVL 12 (dụng cụ có ĐCNN, các bước) và KGV (Hoạt động SGK tr.38, phiếu học tập phần 1 – mô tả dụng cụ). Hình vẽ lại theo Hình 9.4. Nếu trường không có bộ thí nghiệm: dùng mô phỏng “Gas Properties” (PhET) chế độ giữ nhiệt độ không đổi, hoặc dùng số liệu Bảng 9.1 (slide sau). Hết tiết 1: các nhóm đọc trước phiếu học tập (slide 11)."
+      meo: "Theo PowerPoint PPTVL 12 (dụng cụ có ĐCNN, các bước) và KGV (Hoạt động SGK tr.38, phiếu học tập phần 1 – mô tả dụng cụ). Hình vẽ lại theo Hình 9.4. Nếu trường không có bộ thí nghiệm: dùng mô phỏng “Gas Properties” (PhET) chế độ giữ nhiệt độ không đổi, hoặc dùng số liệu Bảng 9.1 (slide sau). Hết tiết 1: các nhóm đọc trước phiếu học tập (slide 12)."
     },
 
     /* ===== 10. Kết quả: Bảng 9.1 ===== */
@@ -436,7 +636,7 @@ window.BAI_GIANG = {
           [
             { ds: [
               { vi: "**1.** Tích pV gần như không đổi (≈ 3,0).", en: "**1.** The product pV is almost constant (≈ 3.0)." },
-              { vi: "**2.** Đồ thị p theo V: một đường cong, V tăng thì p giảm (hypebol – slide 14).", en: "**2.** The graph of p against V is a curve: as V increases, p decreases (a hyperbola – slide 14)." },
+              { vi: "**2.** Đồ thị p theo V: một đường cong, V tăng thì p giảm (hypebol – slide 15).", en: "**2.** The graph of p against V is a curve: as V increases, p decreases (a hyperbola – slide 15)." },
               { vi: "**3.** Trong quá trình đẳng nhiệt của một lượng khí xác định, tích của áp suất và thể tích không đổi.", en: "**3.** In an isothermal process of a fixed mass of gas, the product of pressure and volume stays constant." },
               { vi: "**Sai số:** (pV)tb = 2,96; sai lệch trung bình 0,056 → sai số tỉ đối ≈ 1,9%.", en: "**Error:** mean pV = 2.96; mean deviation 0.056 → percentage error ≈ 1.9%." }
             ] }
@@ -496,7 +696,7 @@ window.BAI_GIANG = {
       hoiGV: [["Your p/V changes a lot but pV stays almost the same. What does it tell you?", "p/V thay đổi nhiều nhưng pV gần như không đổi. Điều đó cho biết gì?", "p is inversely proportional to V (p tỉ lệ nghịch với V)."]],
       lenh: [["Record your data honestly, even if it looks strange.", "Ghi số liệu trung thực, kể cả khi trông lạ."], ["Type your data into the shared spreadsheet.", "Nhập số liệu vào bảng tính chung."]],
       tu: [["worksheet", "/ˈwɜːkʃiːt/", "phiếu học tập"], ["reading", "/ˈriːdɪŋ/", "số đọc"], ["record", "/rɪˈkɔːd/", "ghi lại"]],
-      meo: "Theo PowerPoint KGV, “Phiếu học tập” (bảng 5 lần đo với hàng p/V, pV và yêu cầu vẽ đồ thị). Nhóm không có dụng cụ: lấy số liệu từ mô phỏng. Bảng điền này dùng tiếp cho hoạt động năng lực số (slide 16) – trung thực khi ghi số liệu (phẩm chất theo Phụ lục I)."
+      meo: "Theo PowerPoint KGV, “Phiếu học tập” (bảng 5 lần đo với hàng p/V, pV và yêu cầu vẽ đồ thị). Nhóm không có dụng cụ: lấy số liệu từ mô phỏng. Bảng điền này dùng tiếp cho hoạt động năng lực số (slide 17) – trung thực khi ghi số liệu (phẩm chất theo Phụ lục I)."
     },
 
     /* ===== 12. Góc thí nghiệm: mô phỏng và video thật (thêm, rà soát 13/12/2026) ===== */
@@ -527,7 +727,7 @@ window.BAI_GIANG = {
               nguon: "YouTube – kênh UnitedScientific (nhà sản xuất thiết bị thí nghiệm), miễn phí",
               kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Demonstrating Boyle’s law (EGA001)”, kênh UnitedScientific",
               ds: [
-                { vi: "Đối chiếu dụng cụ với Hình 9.4 (slide 9): xi lanh có vạch chia, pit-tông, áp kế.", en: "Compare the apparatus with Figure 9.4 (slide 9): a syringe with a scale, a piston, a pressure gauge." },
+                { vi: "Đối chiếu dụng cụ với Hình 9.4 (slide 10): xi lanh có vạch chia, pit-tông, áp kế.", en: "Compare the apparatus with Figure 9.4 (slide 10): a syringe with a scale, a piston, a pressure gauge." },
                 { vi: "Dừng video ở mỗi lần đọc; học sinh ghi V và p, tính pV.", en: "Pause the video at each reading. Students record V and p and work out pV." },
                 { vi: "Nhận xét: V giảm thì p tăng, pV gần như không đổi.", en: "Notice: as V decreases, p increases, and pV stays almost constant." }
               ]
@@ -551,7 +751,7 @@ window.BAI_GIANG = {
         ["Record five pairs of values.", "Ghi năm cặp giá trị."]
       ],
       tu: [["virtual lab", "/ˈvɜːtʃuəl læb/", "phòng thí nghiệm ảo"], ["width", "/wɪdθ/", "bề rộng"], ["handle", "/ˈhændl/", "tay cầm"], ["pause", "/pɔːz/", "tạm dừng"]],
-      meo: "Slide thêm (rà soát 13/12/2026): phương án thay thế khi trường không đủ bộ thí nghiệm (Phụ lục I: thiết kế phương án, thu thập số liệu p – V) và gắn với năng lực số 5.1.NC1a (môi trường thí nghiệm ảo). Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Số liệu từ mô phỏng dùng tiếp cho bảng tính slide 16 và khớp hàm slide 17. Thiếu giờ: chỉ xem video, ghi 3 cặp số.",
+      meo: "Slide thêm (rà soát 13/12/2026): phương án thay thế khi trường không đủ bộ thí nghiệm (Phụ lục I: thiết kế phương án, thu thập số liệu p – V) và gắn với năng lực số 5.1.NC1a (môi trường thí nghiệm ảo). Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Số liệu từ mô phỏng dùng tiếp cho bảng tính slide 17 và khớp hàm slide 18. Thiếu giờ: chỉ xem video, ghi 3 cặp số.",
       them: true
     },
 
@@ -901,7 +1101,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the shape of an isotherm on a p–V graph?", "Đường đẳng nhiệt trên đồ thị p–V có dạng gì?", "A hyperbola (hypebol)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép, nối"]],
-      meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): đây là phần kiểm tra nhanh từ vựng cuối bài – các cặp state variable, isothermal process, isotherm, inversely proportional, pressure gauge (và syringe, piston) lấy đúng bảng từ vựng slide 4."
     },
 
     /* ===== 24. Tổng kết ===== */

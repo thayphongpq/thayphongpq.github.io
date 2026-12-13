@@ -26,11 +26,12 @@
    Rà soát 13/12/2026: đối chiếu lại toàn bộ phép tính (Hoạt động 3: 4,2·10⁶ J, 2 100 s – khớp lời giải SGK trên vietjack.com;
    hồi quy bảng PPTVL 12: k = 0,02607 °C/s, R² ≈ 0,976, c ≈ 3 974 J/kg.K; đồng 382 J/kg.K; ấm nhôm 22,9 °C; máy nước nóng 28,6 °C) – không
    phát hiện sai số học; sửa sơ đồ bố trí thí nghiệm (mỗi đoạn mạch vẽ đủ 2 dây nối, dây điện trở thành vòng kín); thêm hình
-   vl12-bai04/gio-bien-gio-dat.svg (gió biển ban ngày – gió đất ban đêm) cho Hoạt động 2 (slide 9); thêm slide 14 “Góc thí nghiệm”
+   vl12-bai04/gio-bien-gio-dat.svg (gió biển ban ngày – gió đất ban đêm) cho Hoạt động 2 (slide 10); thêm slide 15 “Góc thí nghiệm”
    (them: true): mô phỏng PhET Energy Forms and Changes (đun nước – dầu ô liu) và video YouTube ia0QATYc5jk (vt.physics, “Specific
    Heat Capacity of Water - Physics Experiment”) → các slide sau lùi 1 số, đã sửa tham chiếu; thêm khbd (7 hoạt động, CV 5512).
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
    Thầy cần xem lại: số liệu Bảng 4.1 (chưa đối chiếu được với SGK in, trang lời giải chỉ có ảnh); video dùng jun kế thay cho oát kế
-   (xem trước để chọn đoạn bd/kt); tiết 2 có 50 phút nếu dạy cả slide thí nghiệm (phần thêm) → bỏ slide 14 khi thiếu giờ. */
+   (xem trước để chọn đoạn bd/kt); tiết 2 có 50 phút nếu dạy cả slide thí nghiệm (phần thêm) → bỏ slide 15 khi thiếu giờ. */
 window.BAI_GIANG = {
   ma: "vl12-bai04",
   tomTat: "../#/bai/bai-4-nhiet-dung-rieng",
@@ -50,76 +51,221 @@ window.BAI_GIANG = {
         { vi: "Ôn Bài 2, Bài 3 (nội năng, nhiệt độ, thang Kelvin); mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính), Padlet hoặc Google Slides.", en: "Review Lessons 2 and 3 (internal energy, temperature, the Kelvin scale); one phone or computer per group with a spreadsheet, Padlet or Google Slides." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 3 – Lớp 12, Lesson 12.4) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ, câu lệnh thực hành bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương “Keeping Cool in Vietnam – A Thermal Energy Audit” (Project 5 của tài liệu, chương Vật lí nhiệt). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk and practical instructions in English. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project “Keeping Cool in Vietnam – A Thermal Energy Audit” (Project 5 of the guide, thermal physics chapter). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 12.4, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "specific heat capacity", am: "/spəˈsɪfɪk hiːt kəˈpæsəti/", nghia: "nhiệt dung riêng", cau: "The specific heat capacity of water is about 4 200 J/(kg·K)." },
+        { tu: "mass", am: "/mæs/", nghia: "khối lượng", cau: "The mass of the water in the calorimeter is measured with an electronic balance." },
+        { tu: "initial temperature", am: "/ɪˈnɪʃl ˈtemprətʃə(r)/", nghia: "nhiệt độ ban đầu", cau: "We record the initial temperature of the water before we switch on the heater." },
+        { tu: "power", am: "/ˈpaʊə(r)/", nghia: "công suất", cau: "The electrical heater has a constant power of 15 W." },
+        { tu: "calorimeter", am: "/ˌkæləˈrɪmɪtə(r)/", nghia: "bình nhiệt lượng kế", cau: "A polystyrene lid is used on the calorimeter to reduce heat loss to the surroundings." },
+        { tu: "proportional", am: "/prəˈpɔːʃənl/", nghia: "tỉ lệ thuận", cau: "The temperature rise of the object is directly proportional to the thermal energy supplied." },
+        { tu: "constant", am: "/ˈkɒnstənt/", nghia: "hằng số", cau: "For a given substance, the ratio of the heat supplied to the product of mass and temperature change is a constant." },
+        { tu: "graph", am: "/ɡræf/", nghia: "đồ thị", cau: "The student plotted a graph of temperature against time to analyse the heating process." },
+        { tu: "gradient", am: "/ˈɡreɪdiənt/", nghia: "độ dốc / hệ số góc", cau: "The specific heat capacity can be found from the gradient of the temperature–time graph." },
+        { tu: "uncertainty", am: "/ʌnˈsɜːtnti/", nghia: "sai số", cau: "Random fluctuations during the experiment add to the overall uncertainty of the measurement." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Định nghĩa đại lượng", en: "Defining a quantity" }, mau: ["Specific heat capacity is the heat needed to raise the temperature of 1 kg of a substance by 1 K.", "The heat needed equals the mass times the specific heat capacity times the temperature rise."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The heat needed is … joules.", "Our measured specific heat capacity of water is … joules per kilogram per kelvin."] },
+          { chucNang: { vi: "So sánh, giải thích hiện tượng", en: "Comparing and explaining" }, mau: ["Water heats up more slowly than oil because its specific heat capacity is larger.", "In the daytime the land warms up faster than the sea, so the breeze blows from the sea to the land."] },
+          { chucNang: { vi: "Mô tả đồ thị và sai số thực hành", en: "Describing a graph and practical uncertainty" }, mau: ["The temperature increases steadily with time, so the graph is a straight line.", "Heat loss to the surroundings makes our value larger than 4 200 J/(kg·K)."] }
+        ],
+        through: { vi: "Học sinh nói và viết bằng tiếng Anh khi giải thích Hoạt động 1, 2, đọc kết quả đo c và sai số của nhóm, nhận xét kết quả khớp đường thẳng trong bảng tính và trả lời phiếu ra lớp.", en: "Ss speak and write in English when they explain Activities 1 and 2, read out their group's value of c and its uncertainty, comment on the trendline result in the spreadsheet and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Nhiệt lượng Q = mcΔT; định nghĩa nhiệt dung riêng, đơn vị J/(kg·K); thực hành đo c của nước: Q = P·τ, c tính từ hệ số góc của đồ thị nhiệt độ – thời gian; nguyên nhân sai số.", en: "Heat Q = mcΔT; the definition of specific heat capacity, unit J/(kg·K); measuring c of water: Q = P·τ and c from the gradient of the temperature–time graph; sources of uncertainty." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để định nghĩa, nêu kết quả có đơn vị, giải thích hiện tượng và báo cáo kết quả thực hành; câu lệnh an toàn thí nghiệm bằng tiếng Anh.", en: "Use the key words and the sentence frames in b) to define, give results with units, explain everyday situations and report practical results; follow safety instructions in English." },
+        cognition: { vi: "Từ ví dụ đời sống rút ra ba yếu tố; tính nhiệt lượng, thời gian đun có hiệu suất; xử lí số liệu bằng đồ thị và khớp đường thẳng; đánh giá vì sao kết quả đo lớn hơn hay nhỏ hơn giá trị chuẩn.", en: "Infer the three factors from everyday examples; calculate heat and heating time with efficiency; process data with a graph and a fitted line; evaluate why a measured value is above or below the accepted value." },
+        culture: { vi: "Gió biển – gió đất ở Phú Quốc; làm mát động cơ, máy biến thế; máy nước nóng năng lượng mặt trời và tiết kiệm điện khi đun nước trong gia đình Việt Nam.", en: "Sea and land breezes on Phu Quoc island; cooling engines and transformers; solar water heaters and saving electricity when boiling water in Vietnamese homes." }
+      },
+      phieu: {
+        tomTat: [
+          "Specific heat capacity (c) of a substance is the amount of thermal energy needed to raise the temperature of 1 kg of the substance by 1 K (or 1 °C).",
+          "Its SI unit is J/(kg·K), which is numerically equal to J/(kg·°C).",
+          "The thermal energy transferred is Q = mcΔT, where m is the mass and ΔT is the change in temperature.",
+          "In the practical, an electric heater of power P supplies Q = P·τ in a time τ; c can be found from the gradient of the temperature–time graph."
+        ],
+        viDu: {
+          de: "An electric kettle contains 0.50 kg of water at an initial temperature of 20 °C. The heating element has a power of 2.0 kW. Only 80% of the electrical energy is transferred as thermal energy to the water. Calculate the time taken to heat the water to 100 °C. (Specific heat capacity of water = 4 200 J/(kg·K).)",
+          buoc: [
+            "Step 1 – Identify the known values: m = 0.50 kg, ΔT = 100 °C − 20 °C = 80 K, c = 4 200 J/(kg·K), P = 2.0 kW = 2 000 W, efficiency 80% = 0.80.",
+            "Step 2 – Write the formulas: Q = mcΔT is the heat the water needs; the useful heat from the kettle is Q = 0.80 × P × τ, so τ = mcΔT/(0.80 × P).",
+            "Step 3 – Substitute and conclude: Q = 0.50 × 4 200 × 80 = 168 000 J; τ = 168 000/(0.80 × 2 000) = 168 000/1 600 = 105 s. The water reaches 100 °C after 105 seconds."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "The specific heat capacity of a substance is the thermal energy needed to raise the temperature of … of the substance by 1 K.", chon: ["1 g", "1 kg", "1 m³", "the whole object"], dung: 1, dap: "B. By definition, c refers to 1 kg of the substance and a temperature rise of 1 K (1 °C)." },
+          { loai: "dungSai", de: "Use Table 4.1: c(water) = 4 200 J/(kg·K), c(copper) = 380 J/(kg·K).", y: [
+            { en: "Raising the temperature of 2 kg of water by 1 K needs 8 400 J.", dung: true },
+            { en: "Equal masses of water and copper receive the same heat. The temperature rise of the copper is larger.", dung: true },
+            { en: "The unit J/(kg·K) is numerically equal to J/(kg·°C).", dung: true },
+            { en: "If we double the mass of the water, its specific heat capacity doubles.", dung: false }
+          ], dap: "a True: Q = 2 × 4 200 × 1 = 8 400 J. b True: ΔT = Q/(mc), and c(copper) is smaller, so ΔT is larger (about 11 times). c True: a change of 1 K equals a change of 1 °C. d False: c depends only on the substance; doubling the mass doubles the heat needed, not c." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["calorimeter", "bình nhiệt lượng kế"], ["gradient", "độ dốc / hệ số góc"], ["uncertainty", "sai số"], ["initial temperature", "nhiệt độ ban đầu"]], dap: "1 – bình nhiệt lượng kế; 2 – độ dốc / hệ số góc; 3 – sai số; 4 – nhiệt độ ban đầu." },
+          { loai: "dien", de: "Fill in the blanks: For a given mass of a substance, the temperature rise is directly ______ to the thermal energy supplied. The SI unit of specific heat capacity is joules per kilogram per ______.", dap: "proportional; kelvin." },
+          { loai: "tinh", de: "A solid block of iron needs 11 000 J of thermal energy to raise its temperature from 25 °C to 75 °C. The mass of the block is 0.50 kg. Calculate the specific heat capacity of iron in J/(kg·K).", dap: "ΔT = 75 − 25 = 50 K; c = Q/(mΔT) = 11 000/(0.50 × 50) = 440 J/(kg·K) – the same as Table 4.1." },
+          { loai: "tinh", de: "In a practical to measure the specific heat capacity of water, a student plots temperature on the y-axis against time on the x-axis. The gradient of the straight part of the graph is 0.050 °C/s. The mass of the water is 0.15 kg and the heater has a constant power of 35 W. (a) Derive an expression for c in terms of the power P, the mass m and the gradient k. (b) Calculate c. (c) Compare your answer with 4 200 J/(kg·K).", dap: "(a) In a time τ: P·τ = mcΔT, so ΔT/τ = P/(mc). The gradient is k = ΔT/τ, so c = P/(mk). (b) c = 35/(0.15 × 0.050) ≈ 4 700 J/(kg·K) (4 667). (c) About 11% larger than 4 200 J/(kg·K): some of the heat warms the calorimeter, the heater and the air, so the temperature rises more slowly and the calculated c is too large." },
+          { loai: "giaiThich", de: "Group A measures c(water) = 4 440 J/(kg·K) and group B measures c(water) = 3 970 J/(kg·K) with the same apparatus. Which result is more believable? Explain using heat loss, and suggest two ways to reduce the uncertainty.", dap: "Group A. Heat loss means not all of P·τ warms the water, so ΔT is smaller and c = Pτ/(mΔT) comes out larger than 4 200. A value below 4 200 suggests a measurement mistake (for example the power read too low, the mass too large or the thermometer too slow). To reduce the uncertainty: use a lid and an insulating jacket, stir well, take readings for a short time only and use the gradient of a best-fit line instead of two points." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet 4, Lesson 12.4, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); đã kiểm tra lại đáp số (ví dụ ấm điện 105 s; sắt 440 J/(kg·K); câu đồ thị c ≈ 4 700 J/(kg·K), lớn hơn 4 200 khoảng 11% – hợp lí do hao phí nhiệt, thêm ý (c) yêu cầu so sánh); thêm câu chọn, đúng/sai, nối cột, điền khuyết và câu giải thích về sai số (số liệu 4 440 và 3 970 J/(kg·K) lấy từ bài giảng)."
+      },
+      docCongThuc: [
+        ["Q = mcΔT", "Q equals m c delta T", "Heat equals mass times specific heat capacity times temperature change."],
+        ["c = Q/(mΔT)", "c equals Q over m delta T", "Specific heat capacity equals the heat supplied divided by the mass times the temperature change."],
+        ["Q = P·τ", "Q equals P tau", "The heat supplied by the heater equals its power times the heating time."],
+        ["c = P/(m·k)", "c equals P over m k", "Specific heat capacity equals the power divided by the mass times the gradient k of the temperature–time graph."],
+        ["J/(kg·K)", "joules per kilogram per kelvin / joules per kilogram kelvin", "The SI unit of specific heat capacity."],
+        ["4 200 J/(kg·K)", "four thousand two hundred joules per kilogram per kelvin", "The specific heat capacity of water."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Phát biểu đúng định nghĩa nhiệt dung riêng; viết đúng Q = mcΔT với đơn vị J/(kg·K).", en: "States the definition of specific heat capacity correctly and writes Q = mcΔT with the unit J/(kg·K)." },
+          { vi: "Tính đúng nhiệt lượng, thời gian đun có hiệu suất; đổi lít → kg, g → kg, kW → W đúng.", en: "Calculates heat and heating time with efficiency correctly; converts litres to kg, g to kg and kW to W correctly." },
+          { vi: "Tính được c từ đồ thị (hệ số góc), nêu đúng nguyên nhân sai số và cách giảm.", en: "Finds c from the gradient of the graph and gives correct sources of uncertainty and ways to reduce them." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: specific heat capacity, calorimeter, gradient, uncertainty.", en: "Uses the key words correctly: specific heat capacity, calorimeter, gradient, uncertainty." },
+          { vi: "Đọc đúng đơn vị “joules per kilogram per kelvin”, nói được câu giải thích theo mẫu “… because …”.", en: "Says “joules per kilogram per kelvin” correctly and gives an explanation with the frame “… because …”." },
+          { vi: "Mạnh dạn trình bày kết quả thực hành bằng tiếng Anh; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Presents practical results in English with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức Q = mcΔT và đơn vị của nhiệt dung riêng (đọc bằng tiếng Anh).", en: "Write Q = mcΔT and the unit of specific heat capacity, and say them in English." },
+          { vi: "Cần bao nhiêu nhiệt lượng để 2 kg nước nóng thêm 10 K? (c = 4 200 J/(kg·K))", en: "How much heat is needed to warm 2 kg of water by 10 K? (c = 4 200 J/(kg·K))" },
+          { vi: "Viết một câu tiếng Anh dùng từ “specific heat capacity” hoặc “calorimeter”.", en: "Write one English sentence with the words “specific heat capacity” or “calorimeter”." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Tạo tình huống có vấn đề (dầu nóng nhanh hơn nước); ôn các đại lượng sẽ đo trong bài (công suất, khối lượng, nhiệt độ).", en: "Raise a puzzle (oil warms up faster than water); review the quantities we will measure (power, mass, temperature)." },
-        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); tình huống đun dầu ăn và nước 1 phút; ô chữ 5 hàng, từ khoá WATER.", en: "Objectives, digital skills and AI; heating oil and water for 1 minute; a 5-row crossword with the keyword WATER." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); bảng từ vựng 10 từ khoá theo tài liệu Bộ GD&ĐT (slide 4); tình huống đun dầu ăn và nước 1 phút; ô chữ 5 hàng, từ khoá WATER.", en: "Objectives, digital skills and AI; the 10-word vocabulary list from the MOET guide (slide 4); heating oil and water for 1 minute; a 5-row crossword with the keyword WATER." },
         sanPham: { vi: "Dự đoán của học sinh về câu hỏi khởi động; các từ WATT, MASS, TEMPERATURE, KELVIN, IRON và từ khoá WATER.", en: "Students' predictions; the words WATT, MASS, TEMPERATURE, KELVIN, IRON and the keyword WATER." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số – AI (slide 1–3, 4 phút); nêu tình huống: cùng khối lượng dầu và nước, đun như nhau 1 phút, chất nào nóng hơn? (slide 4); chia 4 đội chơi ô chữ (slide 5).",
-          thucHien: "Học sinh đoán theo cặp, chọn đáp án câu hỏi nhanh (1 phút); các đội chọn hàng ô chữ, trả lời tiếng Anh được 2 điểm (4 phút).",
-          baoCao: "Một vài cặp nêu dự đoán và lí do; đội trả lời đúng đánh vần từ bằng tiếng Anh; đội đoán được từ khoá WATER được thưởng điểm.",
-          ketLuan: "GV ghi nhận các dự đoán, chưa chốt đúng sai; dẫn vào bài: “Nhiệt lượng cần để làm nóng một vật phụ thuộc vào những gì?”"
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số – AI (slide 1–3, 4 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); nêu tình huống: cùng khối lượng dầu và nước, đun như nhau 1 phút, chất nào nóng hơn? (slide 5); chia 4 đội chơi ô chữ (slide 6).",
+            en: "T greets the class and introduces the lesson, the objectives, digital skills and AI (slides 1–3, 4 minutes); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T presents the puzzle: the same mass of oil and water is heated in the same way for 1 minute – which one gets hotter? (slide 5); T divides the class into 4 teams for the crossword (slide 6).",
+            noi: [["Good morning, class. Today we study Lesson 4: specific heat capacity.", "Chào cả lớp. Hôm nay chúng ta học Bài 4: Nhiệt dung riêng."], ["Here is the vocabulary list. Take two minutes to read the third column.", "Đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Oil or water: which one gets hotter in one minute? Make a guess with your partner.", "Dầu hay nước: chất nào nóng hơn sau một phút? Đoán cùng bạn bên cạnh."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; học sinh đoán theo cặp, chọn đáp án câu hỏi nhanh (1 phút); các đội chọn hàng ô chữ, trả lời tiếng Anh được 2 điểm (4 phút).",
+            en: "Ss read the vocabulary list silently and repeat the words after T; Ss guess in pairs and choose an answer to the quick question (1 minute); the teams choose crossword rows; an answer in English scores 2 points (4 minutes).",
+            noi: [["Listen and repeat: specific heat capacity, calorimeter, gradient.", "Nghe và nhắc lại: specific heat capacity, calorimeter, gradient."], ["Team three, choose a row. Answer in English to get two points.", "Đội ba chọn hàng. Trả lời bằng tiếng Anh được hai điểm."]] },
+          baoCao: { vi: "Một vài cặp nêu dự đoán và lí do; đội trả lời đúng đánh vần từ bằng tiếng Anh; đội đoán được từ khoá WATER được thưởng điểm.",
+            en: "Some pairs give their predictions and reasons; a team with a correct answer spells the word in English; the team that finds the keyword WATER gets bonus points.",
+            noi: [["What do you think? Why?", "Em nghĩ sao? Vì sao?"], ["Can you spell it, please?", "Em đánh vần từ đó nhé."]] },
+          ketLuan: { vi: "GV ghi nhận các dự đoán, chưa chốt đúng sai; dẫn vào bài: “Nhiệt lượng cần để làm nóng một vật phụ thuộc vào những gì?”",
+            en: "T accepts all predictions without saying which is right yet and leads in: “What does the heat needed to warm an object depend on?”",
+            noi: [["Let's find out what the heat needed depends on.", "Cùng tìm hiểu nhiệt lượng cần cung cấp phụ thuộc vào gì."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Nhiệt dung riêng (Q = mcΔT, định nghĩa, Hoạt động 1–3 SGK)", en: "I. Specific heat capacity: Q = mcΔT, definition, textbook activities" }, slide: [6, 10], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Nhiệt dung riêng (Q = mcΔT, định nghĩa, Hoạt động 1–3 SGK)", en: "I. Specific heat capacity: Q = mcΔT, definition, textbook activities" }, slide: [7, 11], tiet: 1,
         mucTieu: { vi: "Nêu được các yếu tố ảnh hưởng đến nhiệt lượng, hệ thức Q = mcΔT và định nghĩa nhiệt dung riêng; vận dụng giải thích hiện tượng (tản nhiệt, gió biển – gió đất) và tính nhiệt lượng, thời gian đun.", en: "State what the heat depends on, Q = mcΔT and the definition of specific heat capacity; explain cooling and sea/land breezes; calculate heat and heating time." },
         noiDung: { vi: "Bảng ba yếu tố; Q = mcΔT, đơn vị J/kg.K, Bảng 4.1; phiếu học tập 3 câu; Hoạt động 1 (dầu trong máy biến thế, nước trong động cơ), Hoạt động 2 (gió biển, gió đất – hình); Hoạt động 3 (thùng 20 lít nước).", en: "Three factors; Q = mcΔT, unit J/kg·K, Table 4.1; a 3-question worksheet; Activity 1 (oil in transformers, water in engines), Activity 2 (sea and land breezes – diagram); Activity 3 (a 20-litre tank)." },
         sanPham: { vi: "Định nghĩa, công thức trong vở; đáp án phiếu học tập (D; 4 200 kJ; C); giải thích của các nhóm; lời giải Hoạt động 3: 4,2·10⁶ J; 2 100 s = 35 phút; câu miếng đồng: 37 °C.", en: "Definition and formula in notebooks; worksheet answers (D; 4 200 kJ; C); group explanations; Activity 3: 4.2×10⁶ J; 2 100 s = 35 minutes; the copper question: 37 °C." },
         toChuc: {
-          chuyenGiao: "GV yêu cầu cặp đôi tìm ví dụ cho ba yếu tố (slide 6, 5 phút); giới thiệu Q = mcΔT, định nghĩa và Bảng 4.1 (slide 7, 6 phút); phát phiếu học tập (slide 8, 5 phút); chia nhóm 1, 2 làm Hoạt động 1, nhóm 3, 4 làm Hoạt động 2 (slide 9, 6 phút); giao Hoạt động 3 (slide 10, 7 phút). Câu lệnh: “Work in pairs and find your own examples.”",
-          thucHien: "Học sinh đọc mục I SGK tr.20–21, thảo luận cặp/nhóm, làm phiếu và bài toán bằng máy tính cầm tay; nhóm 3, 4 dùng hình gió biển – gió đất để giải thích; GV đi quanh lớp gợi ý đổi 20 lít → 20 kg, chia cho hiệu suất 0,8.",
-          baoCao: "Đại diện nhóm trình bày giải thích Hoạt động 1, 2 (mỗi nhóm 1 phút); hai học sinh lên bảng giải câu a, b Hoạt động 3; lớp chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt định nghĩa nhiệt dung riêng, Q = mcΔT, đọc đơn vị “joules per kilogram per kelvin”; nước có c rất lớn (4 200 J/kg.K) nên nóng lên và nguội đi chậm. Quay lại khởi động: dầu nóng nhanh hơn vì c nhỏ hơn."
+          chuyenGiao: { vi: "GV yêu cầu cặp đôi tìm ví dụ cho ba yếu tố (slide 7, 5 phút); giới thiệu Q = mcΔT, định nghĩa và Bảng 4.1 (slide 8, 6 phút); phát phiếu học tập (slide 9, 5 phút); chia nhóm 1, 2 làm Hoạt động 1, nhóm 3, 4 làm Hoạt động 2 (slide 10, 6 phút); giao Hoạt động 3 (slide 11, 7 phút). Câu lệnh: “Work in pairs and find your own examples.”",
+            en: "T asks Ss to work in pairs and find examples for the three factors (slide 7, 5 minutes); introduces Q = mcΔT, the definition and Table 4.1 (slide 8, 6 minutes); hands out the worksheet (slide 9, 5 minutes); groups 1 and 2 do Activity 1, groups 3 and 4 do Activity 2 (slide 10, 6 minutes); T sets Activity 3 (slide 11, 7 minutes). Instruction: “Work in pairs and find your own examples.”",
+            noi: [["Work in pairs and find your own examples for each factor.", "Làm theo cặp và tìm ví dụ cho từng yếu tố."], ["Groups 1 and 2 explain Activity 1; groups 3 and 4 explain Activity 2.", "Nhóm 1, 2 giải thích Hoạt động 1; nhóm 3, 4 giải thích Hoạt động 2."]] },
+          thucHien: { vi: "Học sinh đọc mục I SGK tr.20–21, thảo luận cặp/nhóm, làm phiếu và bài toán bằng máy tính cầm tay; nhóm 3, 4 dùng hình gió biển – gió đất để giải thích; GV đi quanh lớp gợi ý đổi 20 lít → 20 kg, chia cho hiệu suất 0,8.",
+            en: "Ss read Part I of the textbook (pages 20–21), discuss in pairs or groups and do the worksheet and the problem with a calculator; groups 3 and 4 use the sea-breeze and land-breeze diagram to explain; T walks around and reminds Ss to change 20 litres to 20 kg and to divide by the efficiency 0.8.",
+            noi: [["Remember: 20 litres of water has a mass of 20 kilograms.", "Nhớ nhé: 20 lít nước có khối lượng 20 kg."], ["Only 80 per cent of the energy heats the water, so divide by 0.8.", "Chỉ 80% năng lượng làm nóng nước, nên chia cho 0,8."]] },
+          baoCao: { vi: "Đại diện nhóm trình bày giải thích Hoạt động 1, 2 (mỗi nhóm 1 phút); hai học sinh lên bảng giải câu a, b Hoạt động 3; lớp chọn đáp án câu hỏi nhanh.",
+            en: "Group representatives present their explanations for Activities 1 and 2 (1 minute per group); two Ss solve parts a and b of Activity 3 on the board; the class chooses the answer to the quick question.",
+            noi: [["Come to the board and write your answer, please.", "Em lên bảng viết lời giải nhé."], ["Use this frame: “… heats up more slowly because its specific heat capacity is larger.”", "Dùng mẫu câu: “… nóng lên chậm hơn vì nhiệt dung riêng lớn hơn.”"]] },
+          ketLuan: { vi: "GV chốt định nghĩa nhiệt dung riêng, Q = mcΔT, đọc đơn vị “joules per kilogram per kelvin”; nước có c rất lớn (4 200 J/kg.K) nên nóng lên và nguội đi chậm. Quay lại khởi động: dầu nóng nhanh hơn vì c nhỏ hơn.",
+            en: "T finalises the definition of specific heat capacity and Q = mcΔT and reads the unit aloud: “joules per kilogram per kelvin”; water has a very large c (4 200 J/kg·K), so it heats up and cools down slowly. Back to the warm-up: the oil gets hotter faster because its c is smaller.",
+            noi: [["Q equals m c delta T.", "Q bằng m nhân c nhân delta T."], ["The unit of specific heat capacity is joules per kilogram per kelvin.", "Đơn vị của nhiệt dung riêng là jun trên kilôgam trên kelvin."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: Thực hành đo nhiệt dung riêng của nước (và góc thí nghiệm)", en: "II. Practical: measuring the specific heat capacity of water (and experiment corner)" }, slide: [11, 14], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II: Thực hành đo nhiệt dung riêng của nước (và góc thí nghiệm)", en: "II. Practical: measuring the specific heat capacity of water (and experiment corner)" }, slide: [12, 15], tiet: 2,
         mucTieu: { vi: "Thảo luận, lựa chọn phương án và thực hiện đo được nhiệt dung riêng của nước bằng dụng cụ thực hành; xử lí số liệu bằng đồ thị t – τ; nêu nguyên nhân sai số; trung thực khi ghi số liệu.", en: "Choose a plan and measure c of water with practical apparatus; use a t – τ graph; explain the errors; record data honestly." },
         noiDung: { vi: "Mục đích, dụng cụ, phương án c = Q/(mΔT), Q = P·τ; 6 bước tiến hành và an toàn điện; đồ thị t – τ, hai điểm M, N, c = P(τN − τM)/[m(tN − tM)]; kết quả tham khảo ≈ 4 440 J/kg.K; mô phỏng PhET (nước – dầu ô liu) và video thí nghiệm thật.", en: "Aim, apparatus, plan c = Q/(mΔT), Q = P·τ; 6 steps and electrical safety; the t – τ graph, points M and N; reference result ≈ 4 440 J/kg·K; PhET simulation (water and olive oil) and a real practical video." },
         sanPham: { vi: "Bảng số liệu τ – t – P của nhóm; đồ thị t – τ; giá trị c của nhóm và sai số tỉ đối; câu trả lời về nguyên nhân c đo được lớn hơn 4 200 J/kg.K.", en: "Each group's τ – t – P table; the t – τ graph; their value of c and percentage error; why the measured c is larger than 4 200 J/kg·K." },
         toChuc: {
-          chuyenGiao: "GV chia 6–8 nhóm, giao kiểm tra dụng cụ theo sơ đồ (slide 11, 5 phút), hướng dẫn 6 bước và an toàn: không bật nguồn khi dây chưa ngập nước (slide 12, 6 phút); hướng dẫn vẽ đồ thị và chọn M, N trên đường thẳng (slide 13, 7 phút). Nếu có mạng: slide 14 cho học sinh dự đoán rồi chạy mô phỏng và xem video (6 phút, phần thêm).",
-          thucHien: "Nhóm phân vai: một bạn đọc số, một bạn ghi, một bạn khuấy; đo mỗi phút trong 6–7 phút; vẽ đồ thị trên giấy kẻ ô hoặc bảng tính; nếu thiếu bộ thí nghiệm, GV làm biểu diễn, các nhóm xử lí số liệu.",
-          baoCao: "Đại diện nhóm đọc giá trị c và sai số; các nhóm so sánh kết quả với nhau và với 4 200 J/kg.K; học sinh trả lời câu hỏi của mô phỏng và video.",
-          ketLuan: "GV chốt cách tính c từ đồ thị; nhấn mạnh nguyên nhân sai số (hao phí nhiệt làm nóng bình, dây, que khuấy, toả ra không khí → c đo lớn hơn) và cách giảm (đậy nắp, vỏ xốp, khuấy đều, không đun quá lâu)."
+          chuyenGiao: { vi: "GV chia 6–8 nhóm, giao kiểm tra dụng cụ theo sơ đồ (slide 12, 5 phút), hướng dẫn 6 bước và an toàn: không bật nguồn khi dây chưa ngập nước (slide 13, 6 phút); hướng dẫn vẽ đồ thị và chọn M, N trên đường thẳng (slide 14, 7 phút). Nếu có mạng: slide 15 cho học sinh dự đoán rồi chạy mô phỏng và xem video (6 phút, phần thêm).",
+            en: "T divides the class into 6–8 groups and asks them to check the apparatus against the diagram (slide 12, 5 minutes); explains the 6 steps and the safety rule: do not switch on the power supply before the heating wire is under water (slide 13, 6 minutes); shows how to plot the graph and choose points M and N on the straight line (slide 14, 7 minutes). With Internet: on slide 15 Ss predict, then T runs the simulation and plays the video (6 minutes, extra).",
+            noi: [["Set up the apparatus as shown in the diagram.", "Lắp dụng cụ theo sơ đồ."], ["Be careful! Don't switch on the power supply before the wire is under water.", "Cẩn thận! Không bật nguồn khi dây điện trở chưa ngập nước."]] },
+          thucHien: { vi: "Nhóm phân vai: một bạn đọc số, một bạn ghi, một bạn khuấy; đo mỗi phút trong 6–7 phút; vẽ đồ thị trên giấy kẻ ô hoặc bảng tính; nếu thiếu bộ thí nghiệm, GV làm biểu diễn, các nhóm xử lí số liệu.",
+            en: "Each group shares roles: one student reads the instruments, one records and one stirs; they take a reading every minute for 6–7 minutes and plot the graph on graph paper or in a spreadsheet; if there are not enough sets, T gives a demonstration and the groups process the data.",
+            noi: [["Record your readings in the table every minute.", "Ghi số đo vào bảng mỗi phút."], ["Plot a graph of temperature against time and draw the line of best fit.", "Vẽ đồ thị nhiệt độ theo thời gian và kẻ đường thẳng khớp nhất."]] },
+          baoCao: { vi: "Đại diện nhóm đọc giá trị c và sai số; các nhóm so sánh kết quả với nhau và với 4 200 J/kg.K; học sinh trả lời câu hỏi của mô phỏng và video.",
+            en: "Group representatives read out their value of c and its error; the groups compare their results with each other and with 4 200 J/kg·K; Ss answer the questions about the simulation and the video.",
+            noi: [["What is your value of c? What is the percentage error?", "Giá trị c của nhóm em là bao nhiêu? Sai số tỉ đối là bao nhiêu?"]] },
+          ketLuan: { vi: "GV chốt cách tính c từ đồ thị; nhấn mạnh nguyên nhân sai số (hao phí nhiệt làm nóng bình, dây, que khuấy, toả ra không khí → c đo lớn hơn) và cách giảm (đậy nắp, vỏ xốp, khuấy đều, không đun quá lâu).",
+            en: "T sums up how to find c from the graph and stresses the sources of uncertainty (heat loss to the calorimeter, the wire, the stirrer and the air → the measured c is larger) and how to reduce them (a lid, a foam jacket, stirring well, not heating for too long).",
+            noi: [["The gradient of the graph gives the rate of temperature rise.", "Hệ số góc của đồ thị cho biết tốc độ tăng nhiệt độ."], ["Heat loss makes our measured value larger than 4 200.", "Hao phí nhiệt làm giá trị đo được lớn hơn 4 200."]] }
         } },
-      { ten: { vi: "Năng lực số và tích hợp AI: báo cáo số chung; “huấn luyện” mô hình đường thẳng để tìm c", en: "Digital skills and AI: a shared digital report; “training” a straight-line model to find c" }, slide: [15, 16], tiet: 2,
+      { ten: { vi: "Năng lực số và tích hợp AI: báo cáo số chung; “huấn luyện” mô hình đường thẳng để tìm c", en: "Digital skills and AI: a shared digital report; “training” a straight-line model to find c" }, slide: [16, 17], tiet: 2,
         mucTieu: { vi: "Hợp tác trên tệp chung, tổ chức – lưu trữ số liệu, tính sai số và tạo báo cáo số (1.3.NC1a, 2.4.NC1a, 3.2.NC1a); hiểu quy trình dữ liệu → xử lí → khớp hàm (huấn luyện mô hình), kiểm thử tham số đầu vào (NLc, NLd).", en: "Work in a shared file, organise data, calculate errors and make a digital report; understand data → processing → curve fitting (training a model) and test the inputs." },
         noiDung: { vi: "Padlet/Google Slides chung, phân việc; bảng tính số liệu PPTVL 12 (m = 0,15 kg); hàm SLOPE hoặc đường xu hướng: k ≈ 0,0261 °C/s, c ≈ 3 970 J/kg.K; so sánh với cách lấy hai điểm (≈ 4 340 J/kg.K); thảo luận vì sao kết quả nhỏ hơn 4 200 là đáng nghi.", en: "A shared Padlet/Google Slides file with roles; the PPTVL 12 data (m = 0.15 kg); SLOPE or a trendline: k ≈ 0.0261 °C/s, c ≈ 3 970 J/kg·K; compare with two points (≈ 4 340 J/kg·K); discuss why a value below 4 200 is suspicious." },
         sanPham: { vi: "Tệp báo cáo chung đã chia việc; biểu đồ điểm có đường xu hướng; giá trị c và nhận xét về độ tin cậy của phần mềm khớp hàm.", en: "A shared report file with roles; a scatter chart with a trendline; the value of c and a comment on how far to trust curve-fitting software." },
         toChuc: {
-          chuyenGiao: "GV giao mỗi nhóm mở tệp chung và phân việc (slide 15, 3 phút); giao nhập bảng số liệu vào bảng tính, chèn biểu đồ điểm, thêm đường xu hướng (slide 16, 6 phút). Câu lệnh: “Type the data, insert a scatter chart and add a linear trendline.”",
-          thucHien: "Nhóm làm trên điện thoại/máy tính; nhóm không có thiết bị tính hệ số góc bằng hai điểm trên đồ thị giấy; GV gợi ý dấu “;” trong hàm của bảng tính tiếng Việt.",
-          baoCao: "Một nhóm chiếu biểu đồ, đọc k và c; các nhóm so sánh kết quả khớp hàm với cách hai điểm; trả lời “Có nên tin phần mềm mà không kiểm tra?”.",
-          ketLuan: "GV chốt: máy tính tìm đường khớp nhất từ dữ liệu giống cách nhiều mô hình AI học; con người vẫn phải kiểm tra đồ thị, đơn vị, so với giá trị chuẩn. Phần hoàn thiện báo cáo giao về nhà."
+          chuyenGiao: { vi: "GV giao mỗi nhóm mở tệp chung và phân việc (slide 16, 3 phút); giao nhập bảng số liệu vào bảng tính, chèn biểu đồ điểm, thêm đường xu hướng (slide 17, 6 phút). Câu lệnh: “Type the data, insert a scatter chart and add a linear trendline.”",
+            en: "T asks each group to open the shared file and share out the tasks (slide 16, 3 minutes); then to type the data into a spreadsheet, insert a scatter chart and add a trendline (slide 17, 6 minutes). Instruction: “Type the data, insert a scatter chart and add a linear trendline.”",
+            noi: [["Open the shared file and decide who does what.", "Mở tệp chung và phân công ai làm gì."], ["Type the data, insert a scatter chart and add a linear trendline.", "Nhập số liệu, chèn biểu đồ điểm và thêm đường xu hướng tuyến tính."]] },
+          thucHien: { vi: "Nhóm làm trên điện thoại/máy tính; nhóm không có thiết bị tính hệ số góc bằng hai điểm trên đồ thị giấy; GV gợi ý dấu “;” trong hàm của bảng tính tiếng Việt.",
+            en: "Groups work on phones or computers; groups without a device find the gradient from two points on a paper graph; T reminds Ss to use “;” in spreadsheet functions with Vietnamese settings.",
+            noi: [["If you have no device, find the gradient from two points on your graph.", "Nhóm không có thiết bị thì tính hệ số góc bằng hai điểm trên đồ thị."]] },
+          baoCao: { vi: "Một nhóm chiếu biểu đồ, đọc k và c; các nhóm so sánh kết quả khớp hàm với cách hai điểm; trả lời “Có nên tin phần mềm mà không kiểm tra?”.",
+            en: "One group shows its chart and reads out k and c; the groups compare the fitted result with the two-point method and answer “Should we trust the software without checking?”.",
+            noi: [["Should we trust the software without checking? Why or why not?", "Có nên tin phần mềm mà không kiểm tra không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt: máy tính tìm đường khớp nhất từ dữ liệu giống cách nhiều mô hình AI học; con người vẫn phải kiểm tra đồ thị, đơn vị, so với giá trị chuẩn. Phần hoàn thiện báo cáo giao về nhà.",
+            en: "T concludes: the computer finds the best-fit line from data, in the same way as many AI models learn; people still have to check the graph and the units and compare with the accepted value. Ss finish the report at home.",
+            noi: [["The computer learns from data, but we must check the result.", "Máy tính học từ dữ liệu, nhưng ta phải kiểm tra kết quả."]] }
         } },
-      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [17, 19], tiet: 2,
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [18, 20], tiet: 2,
         mucTieu: { vi: "Vận dụng Q = mcΔT, c = Pτ/(mΔT) và hiệu suất vào bài tập; củng cố từ vựng tiếng Anh.", en: "Use Q = mcΔT, c = Pτ/(mΔT) and efficiency in problems; practise the English words." },
         noiDung: { vi: "Hai câu trắc nghiệm (miếng đồng, ấm nhôm); đúng – sai về máy nước nóng năng lượng mặt trời; trò chơi hộp quà bí mật 7 hộp.", en: "Two multiple-choice questions (copper block, aluminium kettle); true/false about a solar water heater; a 7-box mystery game." },
         sanPham: { vi: "Đáp án: 380 J/kg.K; 23 °C; Đ/S: S – Đ – S – Đ – Đ – S; điểm các đội.", en: "Answers: 380 J/kg·K; 23 °C; F – T – F – T – T – F; team scores." },
         toChuc: {
-          chuyenGiao: "GV giao 2 câu trắc nghiệm cá nhân (slide 17, 3 phút), đọc từng phát biểu đúng – sai, mỗi câu 20 giây (slide 18, 3 phút), tổ chức hộp quà theo 4 đội (slide 19, 4 phút).",
-          thucHien: "Học sinh tự giải rồi so với bạn; các đội chọn hộp, thảo luận 10 giây và trả lời.",
-          baoCao: "Học sinh nêu đáp án và cách tính; đội trả lời bằng tiếng Anh được thưởng điểm.",
-          ketLuan: "GV sửa lỗi thường gặp: quên đổi g → kg, lít → kg; quên cộng nhiệt lượng của ấm; nhầm hiệu suất (nhân thay vì chia)."
+          chuyenGiao: { vi: "GV giao 2 câu trắc nghiệm cá nhân (slide 18, 3 phút), đọc từng phát biểu đúng – sai, mỗi câu 20 giây (slide 19, 3 phút), tổ chức hộp quà theo 4 đội (slide 20, 4 phút).",
+            en: "T gives 2 multiple-choice questions to individual Ss (slide 18, 3 minutes), reads each true-or-false statement with 20 seconds for each (slide 19, 3 minutes) and runs the mystery-box game for 4 teams (slide 20, 4 minutes).",
+            noi: [["Work on your own first, then check with your partner.", "Tự làm trước, sau đó so với bạn."], ["True or false? You have twenty seconds.", "Đúng hay sai? Các em có hai mươi giây."]] },
+          thucHien: { vi: "Học sinh tự giải rồi so với bạn; các đội chọn hộp, thảo luận 10 giây và trả lời.",
+            en: "Ss solve the questions on their own and then compare with a partner; the teams choose a box, discuss for 10 seconds and answer.",
+            noi: [["Choose a box. You have ten seconds to discuss.", "Chọn một hộp. Các em có mười giây thảo luận."]] },
+          baoCao: { vi: "Học sinh nêu đáp án và cách tính; đội trả lời bằng tiếng Anh được thưởng điểm.",
+            en: "Ss give their answers and their working; a team that answers in English gets bonus points.",
+            noi: [["How did you get your answer? Show your working.", "Em tính ra đáp án thế nào? Trình bày cách tính."]] },
+          ketLuan: { vi: "GV sửa lỗi thường gặp: quên đổi g → kg, lít → kg; quên cộng nhiệt lượng của ấm; nhầm hiệu suất (nhân thay vì chia).",
+            en: "T corrects common mistakes: forgetting to change g to kg or litres to kg, forgetting the heat taken in by the kettle, and multiplying by the efficiency instead of dividing.",
+            noi: [["Almost right – check your units. Change grams to kilograms.", "Gần đúng rồi – kiểm tra đơn vị. Đổi gam ra kilôgam."]] }
         } },
-      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [20, 20], tiet: 2,
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [21, 21], tiet: 2,
         mucTieu: { vi: "Giải thích một số hiện tượng thực tế liên quan đến nhiệt lượng và sự thay đổi nhiệt độ.", en: "Explain everyday situations about heat and temperature change." },
         noiDung: { vi: "Bảng 4 ví dụ (làm mát động cơ, túi chườm, khí hậu ven biển, cát bãi biển); nhiệm vụ tìm thêm một ví dụ.", en: "Four examples (engine cooling, hot-water bottle, coastal climate, beach sand); find one more example." },
         sanPham: { vi: "Ví dụ và lời giải thích 1 phút của học sinh.", en: "Each student's example and 1-minute explanation." },
         toChuc: {
-          chuyenGiao: "GV chiếu bảng ví dụ, hỏi “Why is the sand hot at noon but cold at night?”; giao tìm thêm một ví dụ (3 phút).",
-          thucHien: "Học sinh thảo luận cặp, liên hệ bãi biển Phú Quốc.",
-          baoCao: "Hai, ba học sinh trình bày 1 phút, ưu tiên bằng tiếng Anh.",
-          ketLuan: "GV chốt: chất có c lớn nóng lên và nguội đi chậm; nước được dùng làm mát, giữ nhiệt, điều hoà khí hậu."
+          chuyenGiao: { vi: "GV chiếu bảng ví dụ, hỏi “Why is the sand hot at noon but cold at night?”; giao tìm thêm một ví dụ (slide 21, 3 phút).",
+            en: "T shows the table of examples, asks “Why is the sand hot at noon but cold at night?” and asks Ss to find one more example (slide 21, 3 minutes).",
+            noi: [["Why is the sand hot at noon but cold at night?", "Vì sao cát nóng vào buổi trưa nhưng lạnh vào ban đêm?"], ["Find one more example from your daily life.", "Tìm thêm một ví dụ trong đời sống."]] },
+          thucHien: { vi: "Học sinh thảo luận cặp, liên hệ bãi biển Phú Quốc.",
+            en: "Ss discuss in pairs and link the ideas to the beaches of Phu Quoc.",
+            noi: [["Discuss with your partner for one minute.", "Thảo luận với bạn trong một phút."]] },
+          baoCao: { vi: "Hai, ba học sinh trình bày 1 phút, ưu tiên bằng tiếng Anh.",
+            en: "Two or three Ss present for 1 minute each, in English if possible.",
+            noi: [["You can say it in Vietnamese first, then we'll try in English.", "Em có thể nói bằng tiếng Việt trước, rồi ta thử nói bằng tiếng Anh."]] },
+          ketLuan: { vi: "GV chốt: chất có c lớn nóng lên và nguội đi chậm; nước được dùng làm mát, giữ nhiệt, điều hoà khí hậu.",
+            en: "T concludes: a substance with a large c heats up and cools down slowly; water is used for cooling, for keeping things warm and it moderates the climate.",
+            noi: [["A substance with a large specific heat capacity heats up and cools down slowly.", "Chất có nhiệt dung riêng lớn nóng lên và nguội đi chậm."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [21, 24], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [22, 25], tiet: 2,
         mucTieu: { vi: "Hệ thống kiến thức và thuật ngữ; giao báo cáo thực hành số và bài AI về nhà.", en: "Sum up the knowledge and vocabulary; give the digital report and AI task as homework." },
         noiDung: { vi: "Trò chơi ghép thẻ 10 cặp; phần Ghi nhớ; nhiệm vụ về nhà (báo cáo nhóm, bỏ từng điểm đo rồi khớp lại, chuẩn bị Bài 5).", en: "A 10-pair matching game; the Remember box; homework (group report, leave out one point at a time and refit, prepare Lesson 5)." },
         sanPham: { vi: "Kết quả ghép thẻ; học sinh ghi nhiệm vụ về nhà; báo cáo nhóm nộp trước buổi sau.", en: "Matching results; homework written down; group reports handed in before the next lesson." },
         toChuc: {
-          chuyenGiao: "GV tổ chức ghép thẻ (slide 21, 2 phút), chiếu tổng kết (slide 22, 1 phút), giao nhiệm vụ về nhà (slide 23, 1 phút).",
-          thucHien: "Học sinh lên bảng ghép thẻ, đọc to thuật ngữ tiếng Anh; ghi nhiệm vụ.",
-          baoCao: "Học sinh nhắc lại định nghĩa và công thức; trả lời lại câu hỏi khởi động.",
-          ketLuan: "GV tổng kết, nhắc nộp báo cáo số trên tệp chung; chào lớp (slide 24)."
+          chuyenGiao: { vi: "GV tổ chức ghép thẻ để kiểm tra nhanh từ vựng (slide 22, 2 phút), chiếu tổng kết (slide 23, 1 phút), giao nhiệm vụ về nhà (slide 24, 1 phút).",
+            en: "T runs the card-matching game as a quick vocabulary check (slide 22, 2 minutes), shows the summary (slide 23, 1 minute) and gives the homework (slide 24, 1 minute).",
+            noi: [["Let's review the new words. Match the cards.", "Cùng ôn từ mới. Ghép các thẻ."]] },
+          thucHien: { vi: "Học sinh lên bảng ghép thẻ, đọc to thuật ngữ tiếng Anh; ghi nhiệm vụ.",
+            en: "Ss come to the board to match the cards and read the English terms aloud; they write down the homework.",
+            noi: [["Read the word aloud when you match it.", "Đọc to từ khi ghép thẻ."]] },
+          baoCao: { vi: "Học sinh nhắc lại định nghĩa và công thức; trả lời lại câu hỏi khởi động.",
+            en: "Ss restate the definition and the formula and answer the warm-up question again.",
+            noi: [["What is specific heat capacity? Can you explain it in your own words?", "Nhiệt dung riêng là gì? Em giải thích bằng lời của mình được không?"]] },
+          ketLuan: { vi: "GV tổng kết, nhắc nộp báo cáo số trên tệp chung; chào lớp (slide 25).",
+            en: "T sums up, reminds Ss to hand in the digital report in the shared file and says goodbye (slide 25).",
+            noi: [["To sum up, today we have learnt that Q equals m c delta T.", "Tóm lại, hôm nay ta đã học Q = mcΔT."], ["That's all for today. See you next time.", "Hôm nay đến đây. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -141,7 +287,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 20, please.", "Các em mở sách trang 20."], ["Sit in your practical groups.", "Ngồi theo nhóm thực hành."]],
       tu: [["specific heat capacity", "/spəˈsɪfɪk hiːt kəˈpæsəti/", "nhiệt dung riêng"], ["heat", "/hiːt/", "nhiệt lượng"], ["measure", "/ˈmeʒə(r)/", "đo"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 4, 5, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Khái niệm nhiệt dung riêng (Q = mcΔT, Bảng 4.1, Hoạt động 1–3) (slide 4–10). Tiết 2: II. Thực hành đo nhiệt dung riêng của nước, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố, tổng kết (slide 11–24; slide 14 “Góc thí nghiệm” là phần thêm, cần mạng). Nếu phòng thí nghiệm không đủ bộ: giáo viên làm biểu diễn, các nhóm xử lí số liệu (bảng của PPTVL 12). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, luyện tập) và PPTVL 12 (dụng cụ, bảng số liệu, bài tập trả lời ngắn)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 4, 5, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Khái niệm nhiệt dung riêng (Q = mcΔT, Bảng 4.1, Hoạt động 1–3) (slide 4–11). Tiết 2: II. Thực hành đo nhiệt dung riêng của nước, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố, tổng kết (slide 12–25; slide 15 “Góc thí nghiệm” là phần thêm, cần mạng). Nếu phòng thí nghiệm không đủ bộ: giáo viên làm biểu diễn, các nhóm xử lí số liệu (bảng của PPTVL 12). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, luyện tập) và PPTVL 12 (dụng cụ, bảng số liệu, bài tập trả lời ngắn)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -192,7 +338,45 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What does an AI model learn from?", "Mô hình AI học từ đâu?", "From data (từ dữ liệu)."]],
       tu: [["curve fitting", "/kɜːv ˈfɪtɪŋ/", "khớp hàm, khớp đường cong"], ["train a model", "/treɪn ə ˈmɒdl/", "huấn luyện mô hình"], ["report", "/rɪˈpɔːt/", "báo cáo"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 15 (2.4, 1.3, 3.2) và slide 16 (NLc, NLd)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 16 (2.4, 1.3, 3.2) và slide 17 (NLc, NLd)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT, Lesson 12.4) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["specific heat capacity", "nhiệt dung riêng", "The specific heat capacity of water is about 4 200 J/(kg·K)."],
+            ["mass", "khối lượng", "The mass of the water in the calorimeter is measured with an electronic balance."],
+            ["initial temperature", "nhiệt độ ban đầu", "We record the initial temperature of the water before we switch on the heater."],
+            ["power", "công suất", "The electrical heater has a constant power of 15 W."],
+            ["calorimeter", "bình nhiệt lượng kế", "A polystyrene lid is used on the calorimeter to reduce heat loss to the surroundings."],
+            ["proportional", "tỉ lệ thuận", "The temperature rise of the object is directly proportional to the thermal energy supplied."],
+            ["constant", "hằng số", "For a given substance, the ratio of the heat supplied to the product of mass and temperature change is a constant."],
+            ["graph", "đồ thị", "The student plotted a graph of temperature against time to analyse the heating process."],
+            ["gradient", "độ dốc / hệ số góc", "The specific heat capacity can be found from the gradient of the temperature–time graph."],
+            ["uncertainty", "sai số", "Random fluctuations during the experiment add to the overall uncertainty of the measurement."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Nhiệt lượng bằng khối lượng nhân nhiệt dung riêng nhân độ tăng nhiệt độ.”", en: "Useful language: “The heat needed equals the mass times the specific heat capacity times the temperature rise.”" },
+          { vi: "Mẫu câu: “Nước nóng lên chậm hơn dầu vì nhiệt dung riêng của nước lớn hơn.”", en: "Useful language: “Water heats up more slowly than oil because its specific heat capacity is larger.”" },
+          { vi: "Mẫu câu: “Nhiệt dung riêng của nước đo được là … jun trên kilôgam trên kelvin.”", en: "Useful language: “Our measured specific heat capacity of water is … joules per kilogram per kelvin.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: specific heat capacity, calorimeter, gradient, uncertainty.", "Nghe và nhắc lại: specific heat capacity, calorimeter, gradient, uncertainty."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “nhiệt dung riêng”?", "Từ nào có nghĩa là “nhiệt dung riêng”?", "Specific heat capacity."], ["What do we use to keep the water warm in the practical?", "Trong bài thực hành, ta dùng gì để giữ nhiệt cho nước?", "A calorimeter (bình nhiệt lượng kế)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["calorimeter", "/ˌkæləˈrɪmɪtə(r)/", "bình nhiệt lượng kế"], ["proportional", "/prəˈpɔːʃənl/", "tỉ lệ thuận"], ["gradient", "/ˈɡreɪdiənt/", "độ dốc, hệ số góc"], ["uncertainty", "/ʌnˈsɜːtnti/", "sai số"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (calorimeter, gradient, uncertainty); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt bài (cả tiết thực hành); cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 22: specific heat capacity, calorimeter, gradient, uncertainty). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.4 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất; tài liệu dùng “gradient”, “uncertainty”, trong bài giảng còn gặp “slope” (hệ số góc, hàm SLOPE) và “percentage error” (sai số tỉ đối) – cả hai cách đều dùng được."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -222,7 +406,7 @@ window.BAI_GIANG = {
       hoiGV: [["In the kitchen, which heats up faster in a pan: oil or water?", "Trong bếp, chảo dầu hay nồi nước nóng nhanh hơn?", "Oil (dầu)."]],
       lenh: [["Make a guess with your partner.", "Đoán cùng bạn bên cạnh."]],
       tu: [["cooking oil", "/ˈkʊkɪŋ ɔɪl/", "dầu ăn"], ["spirit lamp", "/ˈspɪrɪt læmp/", "đèn cồn"], ["identical", "/aɪˈdentɪkl/", "giống hệt nhau"]],
-      meo: "Theo PowerPoint KGV, slide “Khởi động” (đun dầu ăn và nước 1 phút) và phần “Nhận xét – Giải thích”. Không dùng video: có thể làm nhanh với hai cốc nhỏ và hai đèn cồn nếu có, hoặc mô tả bằng lời."
+      meo: "Theo PowerPoint KGV, slide “Khởi động” (đun dầu ăn và nước 1 phút) và phần “Nhận xét – Giải thích”. Không dùng video: có thể làm nhanh với hai cốc nhỏ và hai đèn cồn nếu có, hoặc mô tả bằng lời. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide 4 Từ vựng (4 phút) trước phần khởi động; tiết 1 trước đó còn dư thời gian nên không phải cắt phút khởi động – tiết 1 từ 40 lên 44 phút, tiết 2 giữ 44 phút (slide 15 vẫn là phần thêm)."
     },
 
     /* ===== 5. Khởi động: ô chữ ===== */
@@ -371,7 +555,7 @@ window.BAI_GIANG = {
       hoiGV: [["In question 2, why is the mass 20 kg?", "Câu 2, vì sao khối lượng là 20 kg?", "20 L = 0.02 m³; m = 1 000 × 0.02 = 20 kg."]],
       lenh: [["You have three minutes.", "Các em có ba phút."]],
       tu: [["worksheet", "/ˈwɜːkʃiːt/", "phiếu học tập"], ["density", "/ˈdensəti/", "khối lượng riêng"], ["inversely proportional", "/ˌɪnvɜːsli prəˈpɔːʃənl/", "tỉ lệ nghịch"]],
-      meo: "Theo PowerPoint KGV, “Phiếu học tập” (đọc mục I SGK tr.20), câu 1, 3, 4; câu 2 của phiếu (chọn hệ thức) bị mất công thức khi đọc → đã thay bằng slide 7. Đáp án đã kiểm tra lại."
+      meo: "Theo PowerPoint KGV, “Phiếu học tập” (đọc mục I SGK tr.20), câu 1, 3, 4; câu 2 của phiếu (chọn hệ thức) bị mất công thức khi đọc → đã thay bằng slide 8. Đáp án đã kiểm tra lại."
     },
 
     /* ===== 9. Hoạt động 1, 2 ===== */
@@ -570,7 +754,7 @@ window.BAI_GIANG = {
               nguon: "YouTube – kênh vt.physics, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Specific Heat Capacity of Water - Physics Experiment”, tác giả vt.physics",
               ds: [
                 { vi: "Trước khi xem: kể tên các đại lượng cần đo (m, nhiệt độ đầu – sau, năng lượng điện cung cấp, thời gian).", en: "Before watching: name the quantities to measure (m, start and final temperatures, electrical energy supplied, time)." },
-                { vi: "Khi xem: so sánh dụng cụ trong video với bộ dụng cụ ở slide 11 (oát kế ↔ jun kế hoặc vôn kế + ampe kế).", en: "While watching: compare the apparatus with slide 11 (wattmeter ↔ joulemeter or voltmeter + ammeter)." },
+                { vi: "Khi xem: so sánh dụng cụ trong video với bộ dụng cụ ở slide 12 (oát kế ↔ jun kế hoặc vôn kế + ampe kế).", en: "While watching: compare the apparatus with slide 12 (wattmeter ↔ joulemeter or voltmeter + ammeter)." },
                 { vi: "Sau khi xem: tính c bằng c = Q/(mΔT) với số liệu đọc được; vì sao kết quả thường lớn hơn 4 200 J/kg.K?", en: "After watching: find c = Q/(mΔT) from the readings; why is the result usually larger than 4 200 J/kg·K?" }
               ]
             } }
@@ -592,7 +776,7 @@ window.BAI_GIANG = {
         ["Copy the readings from the video into your table.", "Chép số liệu đọc được trong video vào bảng."]
       ],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["olive oil", "/ˈɒlɪv ɔɪl/", "dầu ô liu"], ["joulemeter", "/ˈdʒuːlmiːtə(r)/", "jun kế (công tơ đo năng lượng)"], ["surroundings", "/səˈraʊndɪŋz/", "môi trường xung quanh"]],
-      meo: "Slide thêm (rà soát 13/12/2026) để học sinh thấy hiện tượng trước rồi đối chiếu với thực hành SGK (Phụ lục I: đo được nhiệt dung riêng bằng dụng cụ thực hành). Cần mạng: mô phỏng PhET nhúng ngay trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 11 và đồ thị slide 13. Video tiếng Anh, dùng jun kế (joulemeter) thay cho oát kế: nhắc học sinh năng lượng điện A = P·τ = U·I·τ. Thầy nên xem trước video để chọn đoạn (bd/kt) cho vừa giờ.",
+      meo: "Slide thêm (rà soát 13/12/2026) để học sinh thấy hiện tượng trước rồi đối chiếu với thực hành SGK (Phụ lục I: đo được nhiệt dung riêng bằng dụng cụ thực hành). Cần mạng: mô phỏng PhET nhúng ngay trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 12 và đồ thị slide 14. Video tiếng Anh, dùng jun kế (joulemeter) thay cho oát kế: nhắc học sinh năng lượng điện A = P·τ = U·I·τ. Thầy nên xem trước video để chọn đoạn (bd/kt) cho vừa giờ.",
       them: true
     },
 
@@ -616,7 +800,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why is a shared file useful for group work?", "Tệp chung có ích gì khi làm nhóm?", "Everyone can edit at the same time and see each other's work (mọi người cùng sửa, cùng thấy)."]],
       lenh: [["Share the file with your teacher.", "Chia sẻ tệp cho thầy/cô."]],
       tu: [["shared file", "/ʃeəd faɪl/", "tệp dùng chung"], ["collaborate", "/kəˈlæbəreɪt/", "hợp tác"]],
-      meo: "Hoạt động cho năng lực số 2.4.NC1a, 1.3.NC1a, 3.2.NC1a (Phụ lục I/III). Trên lớp chỉ giao việc và mở tệp; phần hoàn thiện báo cáo làm ở nhà (slide 23)."
+      meo: "Hoạt động cho năng lực số 2.4.NC1a, 1.3.NC1a, 3.2.NC1a (Phụ lục I/III). Trên lớp chỉ giao việc và mở tệp; phần hoàn thiện báo cáo làm ở nhà (slide 24)."
     },
 
     /* ===== 16. AI: khớp hàm ===== */
@@ -809,12 +993,12 @@ window.BAI_GIANG = {
             ["specific heat capacity", "nhiệt dung riêng"],
             ["heat", "nhiệt lượng"],
             ["temperature rise", "độ tăng nhiệt độ"],
-            ["calorimeter", "nhiệt lượng kế"],
+            ["calorimeter", "bình nhiệt lượng kế"],
             ["wattmeter", "oát kế"],
             ["heating wire", "dây điện trở"],
-            ["best-fit line", "đường thẳng khớp nhất"],
+            ["gradient", "độ dốc / hệ số góc"],
             ["heat loss", "hao phí nhiệt"],
-            ["percentage error", "sai số tỉ đối"],
+            ["uncertainty", "sai số"],
             ["coolant", "chất làm mát"]
           ]
         } }
@@ -823,7 +1007,7 @@ window.BAI_GIANG = {
       hoiGV: [["What does a calorimeter do?", "Nhiệt lượng kế dùng để làm gì?", "It holds the water and reduces heat loss (đựng nước, giảm hao phí nhiệt)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép, nối"]],
-      meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): đây là phần kiểm tra nhanh từ vựng cuối bài – 4 cặp lấy từ bảng từ vựng Lesson 12.4 (specific heat capacity, calorimeter, gradient, uncertainty; thay “best-fit line”, “percentage error”)."
     },
 
     /* ===== 22. Tổng kết ===== */

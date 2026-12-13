@@ -47,6 +47,17 @@ python3 cong-cu/svgcheck.py bai-giang/vl10-bai14/*.svg       # ước lượng c
 - Sau khi sửa tệp bài `.js`, tăng số `?v=` của tệp đó trong `<mã bài>.html` để trình duyệt tải bản mới.
 - Nhật kí rà soát và các điểm cần thầy xem lại ghi ở chú thích đầu mỗi tệp `.js` (dòng "Rà soát 13/12/2026").
 
+## Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (thêm tối 13/12/2026)
+
+Cả 59 bài đã được rà theo tài liệu của Bộ GD&ĐT (Tập 1 – Lớp 10, Tập 3 – Lớp 12) và mẫu kế hoạch bài dạy minh hoạ trong tài liệu:
+
+- **Slide Từ vựng · Vocabulary** (thường là slide 4): bảng từ khoá lấy đúng bảng từ vựng của Bộ (cột Key word(s) / Meaning / Word in context) để cả tổ dùng thống nhất. Đầu bài học sinh đọc thầm, GV đọc mẫu 2–3 từ khó; cuối bài kiểm tra 3–5 từ bằng trò chơi ghép thẻ hoặc phiếu ra lớp. Bài Lí 10 Bài 1, 2, 3, 6, 11, 20, 22, 30 tài liệu không có, tổ tự soạn theo mẫu.
+- **khbd.clil** trong tệp bài: mucDo (gợi ý mức 1–4), tuVung (từ, phiên âm, nghĩa, câu), ngonNgu (mục tiêu ngôn ngữ, mẫu câu), c4 (4C), phieu (Summary, Worked example 3 bước, câu hỏi nhiều dạng có đáp án), docCongThuc (cách đọc công thức), danhGia (vật lí và tiếng Anh chấm riêng, phiếu ra lớp).
+- **khbd.hoatDong[].toChuc**: mỗi bước có vi, en và noi (câu GV nói trên lớp kèm nghĩa).
+- **Trang kế hoạch bài dạy** `ke-hoach.html?b=<mã bài>`: theo mẫu của Bộ (I Objectives, II Equipment, III Procedures có bảng phân bổ thời gian và bảng 2 cột Step 1–4, IV Assessment, Phụ lục 1–5). Nút **📝 Phiếu cho học sinh** (`&hs=1`) in phiếu từ vựng và phiếu bài tập không có đáp án.
+- **Tệp Word**: `khbd/<mã bài>.docx` (kế hoạch bài dạy) và `khbd/<mã bài>-phieu-hoc-sinh.docx` (phiếu học sinh). Tạo lại sau khi sửa: `python3 cong-cu/tao-khbd.py bai-giang/<mã bài>.js`.
+- Kiểm tra: `node cong-cu/kiem-bai-giang.js bai-giang/<mã bài>.js` (đã kiểm cả các trường mới).
+
 ## Danh sách bài (cập nhật 13/12/2026 sau đợt rà soát, đủ Lí 10 và Lí 12)
 
 | Lớp | Bài | Tệp | Số slide |

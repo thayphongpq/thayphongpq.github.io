@@ -17,14 +17,15 @@
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (2,26), tiếng Anh dùng dấu chấm (2.26).
    Rà soát 13/12/2026: tính lại mọi phép tính (Ví dụ 1: 2,575·10⁷ J; Ví dụ 2: 2 524,6 J, gấp 9,54 lần; AI: 5,108·10⁶ J; số liệu minh hoạ:
-   hồi quy −4,211·10⁻⁵ kg/s → 2,376·10⁶ J/kg; 0,1327 kg; 204 320 J; 0,1991 kg) – không có sai số học. Slide 13 thêm ô “Đối chiếu SGK”:
+   hồi quy −4,211·10⁻⁵ kg/s → 2,376·10⁶ J/kg; 0,1327 kg; 204 320 J; 0,1991 kg) – không có sai số học. Slide 14 thêm ô “Đối chiếu SGK”:
    Hoạt động tr.29 theo lời giải vietjack.com (P = 15,20 W; P(200 s; 0,1187 kg), Q(700 s; 0,1153 kg) → L ≈ 2,24·10⁶ J/kg), vẫn giữ bảng minh hoạ
    vì bảng khối lượng của SGK chỉ có dạng ảnh. Sửa hình: sơ đồ bố trí vẽ đủ 2 dây nối mỗi đoạn mạch, dây điện trở thành vòng kín; sơ đồ hệ
    thống AI chuyển dòng chú thích tiếng Việt đang lơ lửng ở đầu hình xuống dưới nhãn “4. Check”; đồ thị chuyển thể (dùng chung ở vl12-bai05/)
-   vẽ lại đúng tỉ lệ. Thêm slide 14 “Góc thí nghiệm” (them: true): PhET States of Matter: Basics và video YouTube w5n8i5p4M7U (Physics with
+   vẽ lại đúng tỉ lệ. Thêm slide 15 “Góc thí nghiệm” (them: true): PhET States of Matter: Basics và video YouTube w5n8i5p4M7U (Physics with
    Simon Poliakoff, “Measuring specific latent heat of vaporisation using a kettle on a balance”) → các slide sau lùi 1 số, đã sửa tham chiếu;
    thêm khbd (9 hoạt động). Thầy cần xem lại: vẫn chưa đọc được PowerPoint KGV; Bảng 6.1 (rượu 0,857·10⁶; thuỷ ngân 0,285·10⁶; ete 0,40·10⁶)
-   lấy theo trang bài học, chưa đối chiếu SGK in; thuật ngữ “vaporization” (Mĩ) giữ như tên bài trên trang, sách Anh viết “vaporisation”. */
+   lấy theo trang bài học, chưa đối chiếu SGK in; thuật ngữ “vaporization” (Mĩ) giữ như tên bài trên trang, sách Anh viết “vaporisation”.
+   Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl12-bai06",
   tomTat: "../#/bai/bai-6-nhiet-hoa-hoi-rieng",
@@ -44,96 +45,256 @@ window.BAI_GIANG = {
         { vi: "Ôn Bài 4, Bài 5 (Q = mcΔT, Q = λm); mỗi nhóm một điện thoại hoặc máy tính để tìm kiếm thông tin, dùng bảng tính và làm báo cáo số.", en: "Review Lessons 4 and 5 (Q = mcΔT, Q = λm); one phone or computer per group to search, use a spreadsheet and make a digital report." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 3 – Lớp 12, Lesson 12.6) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ, câu lệnh thực hành bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương “Keeping Cool in Vietnam – A Thermal Energy Audit” (Project 5 của tài liệu, chương Vật lí nhiệt; làm mát bằng bay hơi là một nội dung kiểm toán). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk and practical instructions in English. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project “Keeping Cool in Vietnam – A Thermal Energy Audit” (Project 5 of the guide, thermal physics chapter; evaporative cooling can be part of the audit). Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 12.6, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "specific latent heat of vaporization", am: "/spəˈsɪfɪk ˈleɪtnt hiːt əv ˌveɪpəraɪˈzeɪʃn/", nghia: "nhiệt hoá hơi riêng", cau: "The specific latent heat of vaporization of a liquid is the thermal energy needed to change 1 kg of the liquid completely into vapor at a constant temperature." },
+        { tu: "specific latent heat of fusion", am: "/spəˈsɪfɪk ˈleɪtnt hiːt əv ˈfjuːʒn/", nghia: "nhiệt nóng chảy riêng", cau: "We must distinguish between specific latent heat of fusion and specific latent heat of vaporization." },
+        { tu: "constant temperature", am: "/ˈkɒnstənt ˈtemprətʃə(r)/", nghia: "nhiệt độ không đổi", cau: "During the change from liquid to gas, the substance stays at a constant temperature." },
+        { tu: "boiling point", am: "/ˈbɔɪlɪŋ pɔɪnt/", nghia: "nhiệt độ sôi", cau: "The specific latent heat is usually measured when the liquid is at its boiling point." },
+        { tu: "vaporization", am: "/ˌveɪpəraɪˈzeɪʃn/", nghia: "sự hoá hơi", cau: "Vaporization is the change of a substance from a liquid to a gas." },
+        { tu: "vapor", am: "/ˈveɪpə(r)/", nghia: "hơi / chất khí", cau: "The heat supplied changes the liquid water completely into water vapor." },
+        { tu: "standard pressure", am: "/ˈstændəd ˈpreʃə(r)/", nghia: "áp suất tiêu chuẩn", cau: "Boiling points and specific latent heat values are often recorded at standard pressure." },
+        { tu: "balance", am: "/ˈbæləns/", nghia: "cái cân", cau: "A digital balance is used to measure the mass of the water as it boils away over time." },
+        { tu: "latent heat", am: "/ˈleɪtnt hiːt/", nghia: "ẩn nhiệt", cau: "We say “latent heat” because the energy changes the state of the substance, not its temperature." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Định nghĩa đại lượng", en: "Defining a quantity" }, mau: ["Specific latent heat of vaporization is the thermal energy needed to change 1 kg of a liquid completely into vapor at a constant temperature.", "The thermal energy needed equals the specific latent heat of vaporization times the mass."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The thermal energy needed is … joules.", "Our measured specific latent heat of vaporization of water is … joules per kilogram."] },
+          { chucNang: { vi: "Giải thích hiện tượng", en: "Explaining" }, mau: ["A steam burn is worse because the steam gives out extra heat when it condenses on the skin.", "Sweating cools us down because evaporation takes in heat from the skin."] },
+          { chucNang: { vi: "So sánh c, λ và L", en: "Comparing c, λ and L" }, mau: ["Specific heat capacity has the unit J/(kg·K), whereas specific latent heat has the unit J/kg.", "The specific latent heat of vaporization of water is about 6.8 times larger than the specific latent heat of fusion of ice."] }
+        ],
+        through: { vi: "Học sinh nói và viết bằng tiếng Anh khi giải thích bỏng hơi nước, ghi nguồn thông tin tìm kiếm, kiểm chứng dự báo của hệ thống AI, đọc kết quả đo L và sai số của nhóm và trả lời phiếu ra lớp.", en: "Ss speak and write in English when they explain steam burns, record the sources of their search, check the AI system's forecast, read out their group's value of L and its uncertainty and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Nhiệt hoá hơi riêng L: định nghĩa, Q = Lm, đơn vị J/kg, Bảng 6.1; L phụ thuộc nhiệt độ; thực hành đo L của nước bằng đồ thị m – τ: L = P(τQ − τP)/(mP − mQ); nguyên nhân sai số.", en: "Specific latent heat of vaporization L: definition, Q = Lm, unit J/kg, Table 6.1; L depends on temperature; measuring L of water with an m – τ graph: L = P(τQ − τP)/(mP − mQ); sources of uncertainty." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để định nghĩa, nêu kết quả có đơn vị, giải thích hiện tượng, so sánh c – λ – L; ghi nguồn và nhận xét độ tin cậy của thông tin bằng tiếng Anh.", en: "Use the key words and the sentence frames in b) to define, give results with units, explain everyday situations and compare c, λ and L; record sources and comment on how reliable information is in English." },
+        cognition: { vi: "Đọc đoạn DE của đồ thị chuyển thể; tính nhiệt lượng hai giai đoạn; xác định L từ hệ số góc đồ thị m – τ; kiểm chứng kết quả của hệ thống AI bằng công thức vật lí.", en: "Read part DE of the heating curve; calculate the heat for two stages; find L from the gradient of an m – τ graph; check an AI system's result with physics formulas." },
+        culture: { vi: "An toàn khi mở nắp nồi cơm điện; nồi hấp tiệt trùng ở trạm y tế; ruộng muối, tắm biển và làm mát cơ thể bằng mồ hôi ở Phú Quốc nắng nóng.", en: "Safety when opening a rice cooker; autoclaves in health centres; salt fields, swimming in the sea and cooling the body by sweating in hot Phu Quoc weather." }
+      },
+      phieu: {
+        tomTat: [
+          "Specific latent heat of vaporization (L) is the thermal energy needed to change 1 kg of a liquid completely into a gas at a constant temperature.",
+          "The thermal energy transferred during vaporization at a constant temperature is Q = Lm, where m is the mass of the liquid. The SI unit of L is J/kg.",
+          "When vapor condenses, it gives out the same amount of thermal energy, Q = Lm.",
+          "In the practical, a heater of power P boils water on a balance; from two points on the m – τ graph, L = P(τQ − τP)/(mP − mQ)."
+        ],
+        viDu: {
+          de: "Calculate the thermal energy needed to change 10 kg of water at 100 °C completely into steam at 100 °C. The specific latent heat of vaporization of water at 100 °C is 2.26 × 10⁶ J/kg.",
+          buoc: [
+            "Step 1 – Identify the known values: m = 10 kg, L = 2.26 × 10⁶ J/kg; the water is already at its boiling point, so no warming-up stage is needed.",
+            "Step 2 – Write the formula: Q = Lm.",
+            "Step 3 – Substitute and conclude: Q = 2.26 × 10⁶ × 10 = 2.26 × 10⁷ J. The water needs 2.26 × 10⁷ joules to change completely into steam."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "Water is boiling at standard pressure. Which quantity stays constant while the water is changing into vapor?", chon: ["the mass of the liquid", "the temperature", "the internal energy", "the volume of the water"], dung: 1, dap: "B. During vaporization at the boiling point, the energy changes the state, not the temperature (latent heat)." },
+          { loai: "dungSai", de: "Use Table 6.1: L(water, 100 °C) = 2.26 × 10⁶ J/kg; λ(ice) = 3.34 × 10⁵ J/kg.", y: [
+            { en: "1 kg of water at 100 °C needs 2.26 × 10⁶ J to change completely into vapor at 100 °C.", dung: true },
+            { en: "The boiling point of water does not depend on the pressure.", dung: false },
+            { en: "The specific latent heat of vaporization of water is larger than the specific latent heat of fusion of ice.", dung: true },
+            { en: "When 1 kg of steam condenses at 100 °C, it gives out 2.26 × 10⁶ J.", dung: true }
+          ], dap: "a True: this is the meaning of L. b False: at a higher pressure water boils at a higher temperature (an autoclave works at about 121 °C). c True: 2.26 × 10⁶ ≈ 6.8 × 3.34 × 10⁵. d True: condensation gives out Q = Lm." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["vaporization", "sự hoá hơi"], ["vapor", "hơi / chất khí"], ["standard pressure", "áp suất tiêu chuẩn"], ["latent heat", "ẩn nhiệt"]], dap: "1 – sự hoá hơi; 2 – hơi / chất khí; 3 – áp suất tiêu chuẩn; 4 – ẩn nhiệt." },
+          { loai: "dien", de: "Fill in the blanks: The SI unit of specific latent heat of vaporization is joules per ______. During vaporization at its boiling point, a substance stays at a constant ______.", dap: "kilogram; temperature." },
+          { loai: "tinh", de: "An electric kettle is used to boil 0.50 kg of water that is already at its boiling point of 100 °C. Calculate the thermal energy needed to turn all of this water into steam. (L = 2.26 × 10⁶ J/kg.)", dap: "Q = Lm = 2.26 × 10⁶ × 0.50 = 1.13 × 10⁶ J." },
+          { loai: "tinh", de: "In a practical to measure L of water, a student plots the mass of the water on a balance against time. Two points on the line of best fit are: τ = 200 s, m = 0.1187 kg; τ = 700 s, m = 0.1153 kg. The average power of the heater is 15.2 W. Calculate the experimental value of L and compare it with 2.26 × 10⁶ J/kg.", dap: "Q = P(τQ − τP) = 15.2 × (700 − 200) = 7 600 J; Δm = 0.1187 − 0.1153 = 0.0034 kg; L = Q/Δm = 7 600/0.0034 ≈ 2.24 × 10⁶ J/kg, about 1% smaller than 2.26 × 10⁶ J/kg." },
+          { loai: "tinh", de: "A pot contains 0.25 kg of water at 37 °C. Calculate the total thermal energy needed to heat the water to its boiling point (100 °C) and then vaporize it completely. (c = 4 200 J/(kg·K); L = 2.26 × 10⁶ J/kg.)", dap: "Q₁ = mcΔT = 0.25 × 4 200 × (100 − 37) = 66 150 J; Q₂ = Lm = 2.26 × 10⁶ × 0.25 = 565 000 J; Q = Q₁ + Q₂ = 631 150 J ≈ 6.3 × 10⁵ J. Most of the energy is needed for vaporization." },
+          { loai: "giaiThich", de: "A marathon runner on a hot day loses 0.25 kg of sweat (mostly water) by evaporation from the skin at about 35 °C. (a) Explain why sweating cools the runner. (b) Estimate the thermal energy taken from the body, using L ≈ 2.4 × 10⁶ J/kg at skin temperature (L is a little larger at lower temperatures, see Table 6.1: 2.39 × 10⁶ J/kg at 50 °C).", dap: "(a) To evaporate, the sweat needs latent heat; it takes this energy from the skin, so the body temperature falls. (b) Q = Lm ≈ 2.4 × 10⁶ × 0.25 = 6.0 × 10⁵ J. The sweat does not need to be heated to 100 °C: it evaporates at skin temperature." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet 6, Lesson 12.6, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); đã chỉnh: câu đồ thị m – τ của tài liệu (0,119 kg → 0,116 kg trong 400 s) cho L ≈ 2,03·10⁶ J/kg, thấp bất hợp lí và Δm chỉ còn 1 chữ số có nghĩa → thay bằng số liệu Hoạt động SGK tr.29 (200 s – 0,1187 kg; 700 s – 0,1153 kg; 15,2 W) → L ≈ 2,24·10⁶ J/kg; câu mồ hôi vận động viên (đun 0,25 kg nước từ 37 °C đến 100 °C rồi hoá hơi) không đúng thực tế vì mồ hôi bay hơi ở nhiệt độ da → giữ phép tính với “nồi nước”, thêm câu giải thích mồ hôi bay hơi ở khoảng 35 °C; thêm câu chọn, đúng/sai, nối cột, điền khuyết. Đã kiểm tra lại mọi đáp số (2,26·10⁷ J; 1,13·10⁶ J; 631 150 J; 6,0·10⁵ J)."
+      },
+      docCongThuc: [
+        ["Q = Lm", "Q equals L m", "The thermal energy needed to vaporize a liquid completely equals the specific latent heat of vaporization times the mass."],
+        ["L = Q/m", "L equals Q over m", "Specific latent heat of vaporization equals the thermal energy supplied divided by the mass that vaporizes."],
+        ["L = P(τQ − τP)/(mP − mQ)", "L equals P times tau Q minus tau P, all over m P minus m Q", "In the practical: power times the time interval, divided by the mass of water that boils away."],
+        ["Q = mcΔT + Lm", "Q equals m c delta T plus L m", "Heat the liquid to its boiling point, then vaporize it: the total thermal energy is the sum of the two parts."],
+        ["J/kg", "joules per kilogram", "The SI unit of specific latent heat of vaporization."],
+        ["2.26 × 10⁶ J/kg", "two point two six times ten to the six joules per kilogram", "The specific latent heat of vaporization of water at 100 °C."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Phát biểu đúng định nghĩa nhiệt hoá hơi riêng; viết đúng Q = Lm, đơn vị J/kg; phân biệt c, λ, L.", en: "States the definition of specific latent heat of vaporization and writes Q = Lm with the unit J/kg; tells c, λ and L apart." },
+          { vi: "Tính đúng nhiệt lượng hai giai đoạn (nóng lên – hoá hơi, ngưng tụ – nguội đi), có hiệu suất; đổi g → kg, phút → s đúng.", en: "Calculates the heat for two stages (warming up and vaporizing, condensing and cooling down) with efficiency; converts g to kg and minutes to seconds correctly." },
+          { vi: "Tính được L từ hai điểm trên đồ thị m – τ, nêu đúng nguyên nhân sai số; kiểm chứng được kết quả của hệ thống AI.", en: "Finds L from two points on the m – τ graph, gives correct sources of uncertainty and checks the AI system's result." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: specific latent heat of vaporization, boiling point, vapor, latent heat, balance.", en: "Uses the key words correctly: specific latent heat of vaporization, boiling point, vapor, latent heat, balance." },
+          { vi: "Đọc đúng “joules per kilogram”, “Q equals L m”; giải thích bỏng hơi nước bằng câu “… because …”.", en: "Says “joules per kilogram” and “Q equals L m” correctly; explains steam burns with the frame “… because …”." },
+          { vi: "Mạnh dạn trình bày kết quả tìm kiếm và thực hành bằng tiếng Anh; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Presents search results and practical results in English with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức Q = Lm và đơn vị của L (đọc bằng tiếng Anh).", en: "Write Q = Lm and the unit of L, and say them in English." },
+          { vi: "Cần bao nhiêu nhiệt lượng để 0,1 kg nước ở 100 °C hoá hơi hoàn toàn? (L = 2,26·10⁶ J/kg)", en: "How much thermal energy is needed to vaporize 0.1 kg of water at 100 °C completely? (L = 2.26 × 10⁶ J/kg)" },
+          { vi: "Viết một câu tiếng Anh dùng từ “boiling point” hoặc “latent heat”.", en: "Write one English sentence with the words “boiling point” or “latent heat”." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 6], tiet: 1,
         mucTieu: { vi: "Tạo tình huống có vấn đề (bỏng hơi nước nặng hơn bỏng nước sôi); làm quen từ vựng của bài.", en: "Raise a puzzle (steam burns are worse than boiling-water burns); meet the new words." },
-        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); câu hỏi bỏng hơi nước; ô chữ 5 hàng, từ khoá STEAM.", en: "Objectives, digital skills and AI; the steam-burn question; a 5-row crossword with the keyword STEAM." },
-        sanPham: { vi: "Dự đoán của học sinh; các từ SWEAT, KETTLE, EVAPORATION, BALANCE, MERCURY và từ khoá STEAM.", en: "Students' predictions; the words SWEAT, KETTLE, EVAPORATION, BALANCE, MERCURY and the keyword STEAM." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI (slide 2–3); bảng từ vựng 9 từ khoá theo tài liệu Bộ GD&ĐT (slide 4); câu hỏi bỏng hơi nước; (thêm) ô chữ 5 hàng, từ khoá STEAM.", en: "Objectives, digital skills and AI; the 9-word vocabulary list from the MOET guide (slide 4); the steam-burn question; (extra) a 5-row crossword with the keyword STEAM." },
+        sanPham: { vi: "Học sinh đọc đúng các từ khoá; dự đoán của học sinh; (nếu chơi ô chữ) các từ SWEAT, KETTLE, EVAPORATION, BALANCE, MERCURY và từ khoá STEAM.", en: "Ss say the key words correctly; students' predictions; (if the crossword is played) the words SWEAT, KETTLE, EVAPORATION, BALANCE, MERCURY and the keyword STEAM." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số – AI (slide 1–3, 4 phút); nêu tình huống mở nắp nồi cơm điện, hỏi “Vì sao bỏng hơi nước nặng hơn?” (slide 4, 3 phút); chia 4 đội chơi ô chữ (slide 5, 4 phút).",
-          thucHien: "Học sinh dự đoán theo cặp, chọn đáp án; các đội chọn hàng ô chữ, trả lời tiếng Anh được 2 điểm.",
-          baoCao: "Một vài cặp nêu dự đoán; đội trả lời đúng đánh vần từ bằng tiếng Anh; đội đoán được STEAM được thưởng điểm.",
-          ketLuan: "GV ghi nhận dự đoán, hẹn kiểm chứng bằng phép tính ở slide 8; dẫn vào bài: “Cần bao nhiêu nhiệt để 1 kg nước hoá hơi hết?”"
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số – AI (slide 1–3, 4 phút); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4, 4 phút); nêu tình huống mở nắp nồi cơm điện, hỏi “Vì sao bỏng hơi nước nặng hơn?” (slide 5, 3 phút); nếu còn giờ, chia 4 đội chơi ô chữ (slide 6, 4 phút, phần thêm).",
+            en: "T greets the class and introduces the lesson, the objectives, digital skills and AI (slides 1–3, 4 minutes); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4, 4 minutes); T describes opening the lid of a rice cooker and asks “Why is a steam burn worse?” (slide 5, 3 minutes); if there is time, T divides the class into 4 teams for the crossword (slide 6, 4 minutes, extra).",
+            noi: [["Good morning, class. Today we study Lesson 6: specific latent heat of vaporization.", "Chào cả lớp. Hôm nay chúng ta học Bài 6: Nhiệt hoá hơi riêng."], ["Here is the vocabulary list. Take two minutes to read the third column.", "Đây là bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Which is worse: a burn from steam or a burn from boiling water?", "Bỏng hơi nước hay bỏng nước sôi nặng hơn?"]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; dự đoán theo cặp, chọn đáp án; (nếu chơi ô chữ) các đội chọn hàng, trả lời tiếng Anh được 2 điểm.",
+            en: "Ss read the vocabulary list silently and repeat the words after T; they make a prediction in pairs and choose an answer; (if the crossword is played) the teams choose rows and an answer in English scores 2 points.",
+            noi: [["Listen and repeat: vaporization, vapor, latent heat.", "Nghe và nhắc lại: vaporization, vapor, latent heat."], ["Make a prediction with your partner.", "Dự đoán cùng bạn bên cạnh."]] },
+          baoCao: { vi: "Một vài cặp nêu dự đoán; (nếu chơi ô chữ) đội trả lời đúng đánh vần từ bằng tiếng Anh, đội đoán được STEAM được thưởng điểm.",
+            en: "Some pairs give their predictions; (if the crossword is played) a team with a correct answer spells the word in English and the team that finds STEAM gets bonus points.",
+            noi: [["I think a steam burn is worse because …", "Em nghĩ bỏng hơi nước nặng hơn vì …"]] },
+          ketLuan: { vi: "GV ghi nhận dự đoán, hẹn kiểm chứng bằng phép tính ở slide 9; dẫn vào bài: “Cần bao nhiêu nhiệt để 1 kg nước hoá hơi hết?”",
+            en: "T accepts the predictions and promises to check them with a calculation on slide 9; T leads in: “How much heat does it take to vaporize 1 kg of water completely?”",
+            noi: [["We will check your predictions with a calculation. Let's find out.", "Ta sẽ kiểm chứng dự đoán bằng phép tính. Cùng tìm hiểu."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Nhiệt hoá hơi riêng (Q = Lm, định nghĩa, Bảng 6.1, ví dụ)", en: "I. Specific latent heat of vaporization: Q = Lm, definition, Table 6.1, examples" }, slide: [6, 8], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Nhiệt hoá hơi riêng (Q = Lm, định nghĩa, Bảng 6.1, ví dụ)", en: "I. Specific latent heat of vaporization: Q = Lm, definition, Table 6.1, examples" }, slide: [7, 9], tiet: 1,
         mucTieu: { vi: "Nêu được định nghĩa nhiệt hoá hơi riêng, hệ thức Q = Lm, đơn vị J/kg; vận dụng tính nhiệt lượng (kết hợp Q = mcΔT) và giải thích bỏng hơi nước.", en: "State the definition of specific latent heat of vaporization, Q = Lm and the unit J/kg; calculate heat (with Q = mcΔT) and explain steam burns." },
         noiDung: { vi: "Đoạn DE của đồ thị chuyển thể; Q = Lm; định nghĩa, Bảng 6.1, L của nước ở 100 °C và 50 °C; Ví dụ 1 (10 kg nước 25 °C → hơi 100 °C); Ví dụ 2 (1 g hơi nước và 1 g nước sôi chạm da).", en: "Section DE of the heating curve; Q = Lm; definition, Table 6.1, L of water at 100 °C and 50 °C; Example 1 (10 kg of water at 25 °C → steam at 100 °C); Example 2 (1 g of steam and 1 g of boiling water on the skin)." },
         sanPham: { vi: "Công thức, định nghĩa trong vở; lời giải Ví dụ 1: 2,58·10⁷ J; Ví dụ 2: 2 525 J so với 265 J (gấp ≈ 9,5 lần).", en: "Formula and definition in notebooks; Example 1: 2.58×10⁷ J; Example 2: 2 525 J compared with 265 J (about 9.5 times)." },
         toChuc: {
-          chuyenGiao: "GV chiếu đồ thị chuyển thể, hỏi “Trên đoạn DE nhiệt lượng đi đâu?” (slide 6, 6 phút); giới thiệu định nghĩa và Bảng 6.1 (slide 7, 6 phút); giao học sinh tự giải Ví dụ 1 trước khi xem đáp án, nhóm giải Ví dụ 2 (slide 8, 6 phút).",
-          thucHien: "Học sinh đọc SGK mục I, ghi định nghĩa; giải ví dụ vào vở; GV gợi ý chia hai giai đoạn (nóng lên – hoá hơi; ngưng tụ – nguội đi).",
-          baoCao: "Hai học sinh lên bảng giải hai ví dụ; lớp so sánh với dự đoán ở slide 4.",
-          ketLuan: "GV chốt định nghĩa L, Q = Lm, đơn vị J/kg; L của nước rất lớn (≈ 6,8 lần λ của nước đá); bỏng hơi nước nặng vì hơi ngưng tụ toả thêm nhiệt Lm; nhắc an toàn khi mở nắp nồi."
+          chuyenGiao: { vi: "GV chiếu đồ thị chuyển thể, hỏi “Trên đoạn DE nhiệt lượng đi đâu?” (slide 7, 6 phút); giới thiệu định nghĩa và Bảng 6.1 (slide 8, 6 phút); giao học sinh tự giải Ví dụ 1 trước khi xem đáp án, nhóm giải Ví dụ 2 (slide 9, 6 phút).",
+            en: "T shows the heating curve and asks “Where does the heat go on part DE?” (slide 7, 6 minutes); introduces the definition and Table 6.1 (slide 8, 6 minutes); asks Ss to solve Example 1 on their own before showing the answer, and groups to solve Example 2 (slide 9, 6 minutes).",
+            noi: [["Look at part DE. The temperature does not change. Where does the heat go?", "Nhìn đoạn DE. Nhiệt độ không đổi. Nhiệt lượng đi đâu?"], ["Try Example 1 on your own first.", "Tự giải Ví dụ 1 trước nhé."]] },
+          thucHien: { vi: "Học sinh đọc SGK mục I, ghi định nghĩa; giải ví dụ vào vở; GV gợi ý chia hai giai đoạn (nóng lên – hoá hơi; ngưng tụ – nguội đi).",
+            en: "Ss read Part I of the textbook and write down the definition; they solve the examples in their notebooks; T suggests splitting each process into two stages (warming up, then vaporizing; condensing, then cooling down).",
+            noi: [["Split it into two stages: first condensing, then cooling down.", "Chia làm hai giai đoạn: ngưng tụ trước, rồi nguội đi."]] },
+          baoCao: { vi: "Hai học sinh lên bảng giải hai ví dụ; lớp so sánh với dự đoán ở slide 5.",
+            en: "Two Ss solve the two examples on the board; the class compares the results with the predictions on slide 5.",
+            noi: [["Come to the board and write your answer, please.", "Em lên bảng viết lời giải nhé."], ["Was your prediction right? How do you know?", "Dự đoán của em đúng không? Vì sao em biết?"]] },
+          ketLuan: { vi: "GV chốt định nghĩa L, Q = Lm, đơn vị J/kg; L của nước rất lớn (≈ 6,8 lần λ của nước đá); bỏng hơi nước nặng vì hơi ngưng tụ toả thêm nhiệt Lm; nhắc an toàn khi mở nắp nồi.",
+            en: "T finalises the definition of L, Q = Lm and the unit J/kg; L of water is very large (about 6.8 times λ of ice); a steam burn is worse because the condensing steam gives out an extra Lm of heat; T reminds Ss to be careful when opening a pot lid.",
+            noi: [["Q equals L m. The unit is joules per kilogram.", "Q bằng L nhân m. Đơn vị là jun trên kilôgam."], ["Steam gives out a lot of heat when it condenses on your skin.", "Hơi nước toả rất nhiều nhiệt khi ngưng tụ trên da."]] }
         } },
-      { ten: { vi: "Ứng dụng và năng lực số 1.1.NC1b: tìm kiếm thông tin về nồi hấp tiệt trùng", en: "Uses and digital skill 1.1.NC1b: searching for information about autoclaves" }, slide: [9, 9], tiet: 1,
+      { ten: { vi: "Ứng dụng và năng lực số 1.1.NC1b: tìm kiếm thông tin về nồi hấp tiệt trùng", en: "Uses and digital skill 1.1.NC1b: searching for information about autoclaves" }, slide: [10, 10], tiet: 1,
         mucTieu: { vi: "Biết các ứng dụng của sự hoá hơi; áp dụng kĩ thuật tìm kiếm, lọc thông tin, hình ảnh trên môi trường số và ghi nguồn (1.1.NC1b).", en: "Know some uses of vaporization; use search and filtering techniques to find facts and pictures, and give sources." },
         noiDung: { vi: "Bảng ứng dụng (nồi hấp tiệt trùng, điều hoà – tủ lạnh, làm muối, đổ mồ hôi); nhiệm vụ tìm 1 hình và 3 thông tin về nồi hấp (nhiệt độ, áp suất, thời gian) bằng từ khoá chính xác, dấu ngoặc kép, lọc hình ảnh.", en: "Uses (autoclave, air conditioner and fridge, salt making, sweating); find 1 picture and 3 facts about autoclaves with exact keywords, quotation marks and the image filter." },
         sanPham: { vi: "Mỗi nhóm 1 hình và 3 thông tin có ghi nguồn đáng tin cậy (trang bệnh viện, trường đại học).", en: "Each group's picture and 3 facts with reliable sources." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu bảng ứng dụng, giao nhiệm vụ tìm kiếm 4 phút (slide 9, 6 phút). Câu lệnh: “You have four minutes to search. Write the source of each fact.”",
-          thucHien: "Nhóm tìm trên điện thoại; lớp không có mạng đọc 3 phiếu thông tin in và chọn thông tin đáng tin.",
-          baoCao: "Hai nhóm nêu thông tin và nguồn; lớp nhận xét độ tin cậy của nguồn.",
-          ketLuan: "GV chốt: hơi nước áp suất cao (khoảng 121 °C) ngưng tụ, toả nhiệt lớn để diệt khuẩn; luôn ghi và kiểm tra nguồn thông tin."
+          chuyenGiao: { vi: "GV giới thiệu bảng ứng dụng, giao nhiệm vụ tìm kiếm 4 phút (slide 10, 6 phút). Câu lệnh: “You have four minutes to search. Write the source of each fact.”",
+            en: "T introduces the table of applications and sets a 4-minute search task (slide 10, 6 minutes). Instruction: “You have four minutes to search. Write the source of each fact.”",
+            noi: [["You have four minutes to search. Write the source of each fact.", "Các em có bốn phút để tìm kiếm. Ghi nguồn của mỗi thông tin."]] },
+          thucHien: { vi: "Nhóm tìm trên điện thoại; lớp không có mạng đọc 3 phiếu thông tin in và chọn thông tin đáng tin.",
+            en: "Groups search on their phones; classes without Internet read 3 printed information cards and choose the reliable information.",
+            noi: [["Which website is reliable? Why?", "Trang web nào đáng tin? Vì sao?"]] },
+          baoCao: { vi: "Hai nhóm nêu thông tin và nguồn; lớp nhận xét độ tin cậy của nguồn.",
+            en: "Two groups present their facts and sources; the class comments on how reliable the sources are.",
+            noi: [["Where did you find this information?", "Em tìm thông tin này ở đâu?"]] },
+          ketLuan: { vi: "GV chốt: hơi nước áp suất cao (khoảng 121 °C) ngưng tụ, toả nhiệt lớn để diệt khuẩn; luôn ghi và kiểm tra nguồn thông tin.",
+            en: "T concludes: high-pressure steam (about 121 °C) condenses and gives out a lot of heat, which kills bacteria; always record and check the source of information.",
+            noi: [["Always check and write down your sources.", "Luôn kiểm tra và ghi lại nguồn thông tin."]] }
         } },
-      { ten: { vi: "Tích hợp AI: hệ thống dự báo năng lượng hoá hơi và cách kiểm chứng", en: "AI: a system that predicts the energy for vaporization, and how to check it" }, slide: [10, 10], tiet: 1,
+      { ten: { vi: "Tích hợp AI: hệ thống dự báo năng lượng hoá hơi và cách kiểm chứng", en: "AI: a system that predicts the energy for vaporization, and how to check it" }, slide: [11, 11], tiet: 1,
         mucTieu: { vi: "Hiểu sơ lược cách AI dùng dữ liệu thực nghiệm để mô phỏng, đánh giá mô hình so với kết quả đo (NLc); mô tả cấu trúc đơn giản của hệ thống AI dự báo năng lượng hoá hơi (NLd).", en: "Understand roughly how AI uses experimental data, and judge a model against measurements; describe a simple AI system that predicts the energy for vaporization." },
         noiDung: { vi: "Sơ đồ khối đầu vào – mô hình – đầu ra – kiểm tra; tình huống “AI dự báo 5,1·10⁶ J” và kiểm chứng bằng Q = mcΔT + Lm = 5,108·10⁶ J; vai trò của áp suất.", en: "The block diagram inputs – model – output – check; the “AI predicts 5.1×10⁶ J” case checked with Q = mcΔT + Lm = 5.108×10⁶ J; the role of pressure." },
         sanPham: { vi: "Phép kiểm chứng của học sinh; sơ đồ khối của nhóm cho một máy điều hoà.", en: "Students' checks; each group's block diagram for an air conditioner." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu sơ đồ khối, nêu tình huống dự báo của “hệ thống AI”, giao học sinh tính lại; giao nhóm vẽ sơ đồ khối cho máy điều hoà (slide 10, 9 phút).",
-          thucHien: "Học sinh tính Q bằng máy tính cầm tay; nhóm vẽ sơ đồ khối trên giấy; nhóm khá có thể hỏi chatbot rồi so sánh.",
-          baoCao: "Học sinh nêu kết quả kiểm chứng; 1–2 nhóm trình bày sơ đồ khối.",
-          ketLuan: "GV chốt: hệ thống AI gồm đầu vào – mô hình học từ dữ liệu – đầu ra; luôn kiểm tra kết quả bằng công thức vật lí và số đo thực hành; áp suất phải là một đầu vào vì nó làm thay đổi nhiệt độ sôi."
+          chuyenGiao: { vi: "GV giới thiệu sơ đồ khối, nêu tình huống dự báo của “hệ thống AI”, giao học sinh tính lại; giao nhóm vẽ sơ đồ khối cho máy điều hoà (slide 11, 9 phút).",
+            en: "T introduces the block diagram, presents the forecast of an “AI system” and asks Ss to check it by calculation; groups draw a block diagram for an air conditioner (slide 11, 9 minutes).",
+            noi: [["The AI system gives a forecast. Let's check it with Q equals L m.", "Hệ thống AI đưa ra dự báo. Ta kiểm tra lại bằng Q = Lm."], ["Draw a block diagram: input, model, output.", "Vẽ sơ đồ khối: đầu vào, mô hình, đầu ra."]] },
+          thucHien: { vi: "Học sinh tính Q bằng máy tính cầm tay; nhóm vẽ sơ đồ khối trên giấy; nhóm khá có thể hỏi chatbot rồi so sánh.",
+            en: "Ss calculate Q with a calculator; groups draw the block diagram on paper; stronger groups may ask a chatbot and compare the answers.",
+            noi: [["Use your calculator and show your working.", "Dùng máy tính cầm tay và trình bày cách tính."]] },
+          baoCao: { vi: "Học sinh nêu kết quả kiểm chứng; 1–2 nhóm trình bày sơ đồ khối.",
+            en: "Ss report the results of their check; 1–2 groups present their block diagrams.",
+            noi: [["Is the AI forecast correct? How do you know?", "Dự báo của AI có đúng không? Vì sao em biết?"]] },
+          ketLuan: { vi: "GV chốt: hệ thống AI gồm đầu vào – mô hình học từ dữ liệu – đầu ra; luôn kiểm tra kết quả bằng công thức vật lí và số đo thực hành; áp suất phải là một đầu vào vì nó làm thay đổi nhiệt độ sôi.",
+            en: "T concludes: an AI system has inputs, a model that learns from data and outputs; we always check the result with physics formulas and measurements; pressure must be an input because it changes the boiling point.",
+            noi: [["Pressure must be an input because it changes the boiling point.", "Áp suất phải là một đầu vào vì nó làm thay đổi nhiệt độ sôi."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: Thực hành đo nhiệt hoá hơi riêng của nước (và góc thí nghiệm)", en: "II. Practical: measuring the specific latent heat of vaporization of water (and experiment corner)" }, slide: [11, 14], tiet: 2,
+      { ten: { vi: "Hình thành kiến thức II: Thực hành đo nhiệt hoá hơi riêng của nước (và góc thí nghiệm)", en: "II. Practical: measuring the specific latent heat of vaporization of water (and experiment corner)" }, slide: [12, 15], tiet: 2,
         mucTieu: { vi: "Thảo luận, lựa chọn phương án và thực hiện đo được nhiệt hoá hơi riêng của nước; xử lí số liệu bằng đồ thị m – τ; nêu nguyên nhân sai số; trung thực khi thu thập số liệu.", en: "Choose a plan and measure L of water; use an m – τ graph; explain the errors; collect data honestly." },
         noiDung: { vi: "Mục đích, dụng cụ, phương án L = Q/m, Q = P·τ, m là độ giảm số chỉ của cân; 7 bước, an toàn với nước sôi và hơi nước; đồ thị m – τ (số liệu minh hoạ, L ≈ 2,38·10⁶ J/kg) và đối chiếu SGK (L ≈ 2,24·10⁶ J/kg); mô phỏng PhET và video ấm điện trên cân.", en: "Aim, apparatus, plan L = Q/m, Q = P·τ, m from the drop in the balance reading; 7 steps, safety with boiling water and steam; the m – τ graph (illustrative data, L ≈ 2.38×10⁶ J/kg) and the textbook result (L ≈ 2.24×10⁶ J/kg); the PhET simulation and the kettle video." },
         sanPham: { vi: "Bảng số liệu τ – P – m của nhóm; đồ thị m – τ; giá trị L của nhóm, sai số tỉ đối và nguyên nhân.", en: "Each group's τ – P – m table; the m – τ graph; their value of L, percentage error and reasons." },
         toChuc: {
-          chuyenGiao: "GV chia nhóm, giao kiểm tra dụng cụ, hỏi “Vì sao phải mở nắp?” (slide 11, 5 phút); hướng dẫn 7 bước và an toàn (slide 12, 6 phút); hướng dẫn vẽ đồ thị m – τ, chọn hai điểm trên đường thẳng, tính L (slide 13, 7 phút). Nếu có mạng: slide 14 cho học sinh dự đoán rồi chạy mô phỏng và xem video (6 phút, phần thêm).",
-          thucHien: "Nhóm phân vai đọc oát kế – đọc cân – ghi; bắt đầu ghi khi nước đã sôi, đọc mỗi 2 phút; đeo găng tay, không cúi mặt trên miệng bình; nhóm thiếu dụng cụ xử lí số liệu mẫu.",
-          baoCao: "Đại diện nhóm đọc L và sai số; so sánh với kết quả SGK (2,24·10⁶ J/kg) và 2,26·10⁶ J/kg.",
-          ketLuan: "GV chốt L = P(τQ − τP)/(mP − mQ); nguyên nhân sai số (hao phí nhiệt ra không khí, làm nóng bình; dây nối tì lên cân; nước bắn ra ngoài) và cách giảm."
+          chuyenGiao: { vi: "GV chia nhóm, giao kiểm tra dụng cụ, hỏi “Vì sao phải mở nắp?” (slide 12, 5 phút); hướng dẫn 7 bước và an toàn (slide 13, 6 phút); hướng dẫn vẽ đồ thị m – τ, chọn hai điểm trên đường thẳng, tính L (slide 14, 7 phút). Nếu có mạng: slide 15 cho học sinh dự đoán rồi chạy mô phỏng và xem video (6 phút, phần thêm).",
+            en: "T divides the class into groups, asks them to check the apparatus and asks “Why must the lid be open?” (slide 12, 5 minutes); explains the 7 steps and safety (slide 13, 6 minutes); shows how to plot the m – τ graph, choose two points on the straight line and calculate L (slide 14, 7 minutes). With Internet: on slide 15 Ss predict, then T runs the simulation and plays the video (6 minutes, extra).",
+            noi: [["Why must the lid be open?", "Vì sao phải mở nắp?"], ["Be careful! Wear gloves and don't put your face over the steam.", "Cẩn thận! Đeo găng tay và không cúi mặt trên hơi nước."]] },
+          thucHien: { vi: "Nhóm phân vai đọc oát kế – đọc cân – ghi; bắt đầu ghi khi nước đã sôi, đọc mỗi 2 phút; đeo găng tay, không cúi mặt trên miệng bình; nhóm thiếu dụng cụ xử lí số liệu mẫu.",
+            en: "Each group shares the roles of reading the wattmeter, reading the balance and recording; they start recording when the water is boiling and take readings every 2 minutes; they wear gloves and do not lean over the container; groups without apparatus process the sample data.",
+            noi: [["Start recording when the water is boiling. Read the balance every two minutes.", "Bắt đầu ghi khi nước đã sôi. Đọc cân sau mỗi hai phút."]] },
+          baoCao: { vi: "Đại diện nhóm đọc L và sai số; so sánh với kết quả SGK (2,24·10⁶ J/kg) và 2,26·10⁶ J/kg.",
+            en: "Group representatives read out L and the error; they compare it with the textbook result (2.24×10⁶ J/kg) and with 2.26×10⁶ J/kg.",
+            noi: [["What is your value of L? Compare it with 2.26 times ten to the six.", "Giá trị L của nhóm em là bao nhiêu? So sánh với 2,26 nhân mười mũ sáu."]] },
+          ketLuan: { vi: "GV chốt L = P(τQ − τP)/(mP − mQ); nguyên nhân sai số (hao phí nhiệt ra không khí, làm nóng bình; dây nối tì lên cân; nước bắn ra ngoài) và cách giảm.",
+            en: "T sums up L = P(τQ − τP)/(mP − mQ), the sources of uncertainty (heat lost to the air and to the container, leads pressing on the balance, water splashing out) and how to reduce them.",
+            noi: [["L equals P times the time interval, divided by the mass of water that boils away.", "L bằng P nhân khoảng thời gian, chia cho khối lượng nước hoá hơi."]] }
         } },
-      { ten: { vi: "Năng lực số 5.2.NC1b, 3.2.NC1a: thí nghiệm ảo và báo cáo số", en: "Digital skills: virtual lab and digital report" }, slide: [15, 15], tiet: 2,
+      { ten: { vi: "Năng lực số 5.2.NC1b, 3.2.NC1a: thí nghiệm ảo và báo cáo số", en: "Digital skills: virtual lab and digital report" }, slide: [16, 16], tiet: 2,
         mucTieu: { vi: "Dùng phần mềm thí nghiệm ảo để hình dung quá trình lỏng → hơi (5.2.NC1b); tích hợp số liệu đo vào báo cáo số có minh chứng (3.2.NC1a); so sánh mô phỏng với thí nghiệm thật (NLc).", en: "Use virtual lab software to picture liquid → vapour; combine measured data into a digital report with evidence; compare the simulation with the real practical." },
         noiDung: { vi: "PhET States of Matter: Basics; bảng tính vẽ đồ thị m – τ và đường xu hướng; khung báo cáo 4–5 trang chiếu (số liệu, đồ thị, L, sai số, ảnh mô phỏng, thông tin nồi hấp có nguồn).", en: "PhET States of Matter: Basics; a spreadsheet m – τ graph with a trendline; a 4–5 slide report (data, graph, L, error, simulation screenshot, autoclave facts with sources)." },
         sanPham: { vi: "Ảnh chụp mô phỏng; bảng tính có đồ thị; câu trả lời “Mô phỏng có thay được thí nghiệm thật không?”.", en: "A simulation screenshot; a spreadsheet with a graph; an answer to “Can a simulation replace a real experiment?”." },
         toChuc: {
-          chuyenGiao: "GV giao mở mô phỏng (bản tải sẵn nếu không có mạng), chụp màn hình, nhập số liệu và phân việc làm báo cáo (slide 15, 4 phút).",
-          thucHien: "Nhóm làm trên máy; lớp không có máy tính xem GV trình chiếu và làm báo cáo trên giấy A3.",
-          baoCao: "Một nhóm nêu điều mô phỏng cho thấy mà thí nghiệm không thấy, và ngược lại.",
-          ketLuan: "GV chốt: mô phỏng giúp hình dung, số liệu thật để kiểm chứng; giao hoàn thiện báo cáo ở nhà."
+          chuyenGiao: { vi: "GV giao mở mô phỏng (bản tải sẵn nếu không có mạng), chụp màn hình, nhập số liệu và phân việc làm báo cáo (slide 16, 4 phút).",
+            en: "T asks groups to open the simulation (a downloaded copy if there is no Internet), take a screenshot, enter the data and share out the report tasks (slide 16, 4 minutes).",
+            noi: [["Open the simulation and take a screenshot.", "Mở mô phỏng và chụp màn hình."]] },
+          thucHien: { vi: "Nhóm làm trên máy; lớp không có máy tính xem GV trình chiếu và làm báo cáo trên giấy A3.",
+            en: "Groups work on computers; classes without computers watch T's demonstration and make the report on A3 paper." },
+          baoCao: { vi: "Một nhóm nêu điều mô phỏng cho thấy mà thí nghiệm không thấy, và ngược lại.",
+            en: "One group says what the simulation shows that the experiment cannot show, and the other way round.",
+            noi: [["What can the simulation show that the experiment cannot?", "Mô phỏng cho thấy điều gì mà thí nghiệm không thấy?"]] },
+          ketLuan: { vi: "GV chốt: mô phỏng giúp hình dung, số liệu thật để kiểm chứng; giao hoàn thiện báo cáo ở nhà.",
+            en: "T concludes: a simulation helps us imagine, real data lets us check; Ss finish the report at home.",
+            noi: [["A simulation helps us imagine; real data helps us check.", "Mô phỏng giúp ta hình dung; số liệu thật giúp ta kiểm chứng."]] }
         } },
-      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [16, 18], tiet: 2,
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [17, 19], tiet: 2,
         mucTieu: { vi: "Vận dụng Q = Lm, Q = mcΔT, hiệu suất vào bài tập; củng cố từ vựng.", en: "Use Q = Lm, Q = mcΔT and efficiency in problems; practise vocabulary." },
         noiDung: { vi: "4 câu trắc nghiệm; 3 câu trả lời ngắn (ấm điện 1 000 W; 0,08 kg hơi nước ngưng tụ; đun 0,5 kg nước hiệu suất 75%); trò chơi hộp quà 8 hộp.", en: "4 multiple-choice questions; 3 short-answer questions (a 1 000 W kettle; 0.08 kg of steam condensing; 0.5 kg of water at 75% efficiency); an 8-box mystery game." },
         sanPham: { vi: "Đáp án trắc nghiệm D, B, C, B; trả lời ngắn 0,13 kg; 204,3 kJ; 0,199 kg; điểm các đội.", en: "Answers D, B, C, B; 0.13 kg; 204.3 kJ; 0.199 kg; team scores." },
         toChuc: {
-          chuyenGiao: "GV giao trắc nghiệm, học sinh giơ thẻ (slide 16, 5 phút); giao trả lời ngắn theo cặp (slide 17, 5 phút); tổ chức hộp quà theo 4 đội (slide 18, 5 phút).",
-          thucHien: "Học sinh làm cá nhân/cặp; câu 3 phải kiểm tra trước năng lượng có ích có đủ đun sôi không (607 500 J > 157 500 J).",
-          baoCao: "Học sinh nêu đáp án, một em giải câu 3 trên bảng; đội trả lời bằng tiếng Anh được thưởng điểm.",
-          ketLuan: "GV sửa lỗi thường gặp: quên đổi phút → giây; quên phần mcΔT; nhân thay vì chia hiệu suất."
+          chuyenGiao: { vi: "GV giao trắc nghiệm, học sinh giơ thẻ (slide 17, 5 phút); giao trả lời ngắn theo cặp (slide 18, 5 phút); tổ chức hộp quà theo 4 đội (slide 19, 5 phút).",
+            en: "T gives the multiple-choice questions and Ss hold up answer cards (slide 17, 5 minutes); sets the short-answer questions for pairs (slide 18, 5 minutes); runs the mystery-box game for 4 teams (slide 19, 5 minutes).",
+            noi: [["Hold up your answer card: A, B, C or D.", "Giơ thẻ đáp án: A, B, C hoặc D."]] },
+          thucHien: { vi: "Học sinh làm cá nhân/cặp; câu 3 phải kiểm tra trước năng lượng có ích có đủ đun sôi không (607 500 J > 157 500 J).",
+            en: "Ss work individually or in pairs; in question 3 they first check whether the useful energy is enough to bring the water to the boil (607 500 J > 157 500 J).",
+            noi: [["First check: is the energy enough to bring the water to the boil?", "Trước hết kiểm tra: năng lượng có đủ đun sôi nước không?"]] },
+          baoCao: { vi: "Học sinh nêu đáp án, một em giải câu 3 trên bảng; đội trả lời bằng tiếng Anh được thưởng điểm.",
+            en: "Ss give their answers and one student solves question 3 on the board; a team that answers in English gets bonus points.",
+            noi: [["Come to the board and show your working, please.", "Em lên bảng trình bày cách giải nhé."]] },
+          ketLuan: { vi: "GV sửa lỗi thường gặp: quên đổi phút → giây; quên phần mcΔT; nhân thay vì chia hiệu suất.",
+            en: "T corrects common mistakes: forgetting to change minutes to seconds, forgetting the mcΔT part and multiplying by the efficiency instead of dividing.",
+            noi: [["Almost right – remember to change minutes to seconds.", "Gần đúng rồi – nhớ đổi phút ra giây."]] }
         } },
-      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [19, 19], tiet: 2,
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [20, 20], tiet: 2,
         mucTieu: { vi: "Giải thích các hiện tượng thực tế liên quan đến sự hoá hơi (bay hơi của nước biển, nồi hấp tiệt trùng).", en: "Explain real situations about vaporization (sea water evaporating, autoclaves)." },
         noiDung: { vi: "3 câu hỏi: làm muối ngày nắng gió; lạnh khi đứng trước gió sau khi tắm biển; nồi hấp dùng hơi nước áp suất cao; gợi ý trả lời.", en: "3 questions: salt making on sunny, windy days; feeling cold in the wind after swimming; autoclaves using high-pressure steam; hints." },
         sanPham: { vi: "Câu trả lời của các nhóm; thêm một ví dụ về sự hoá hơi ở nhà.", en: "Group answers; one more example of vaporization at home." },
         toChuc: {
-          chuyenGiao: "GV giao mỗi nhóm một câu hỏi (slide 19, 3 phút).",
-          thucHien: "Nhóm thảo luận, liên hệ ruộng muối, tắm biển ở Phú Quốc.",
-          baoCao: "Mỗi nhóm trình bày một câu, ưu tiên bằng tiếng Anh.",
-          ketLuan: "GV chốt: sự bay hơi thu nhiệt (Q = Lm), nhanh hơn khi nhiệt độ cao, có gió, mặt thoáng rộng; hơi nước áp suất cao nóng hơn 100 °C và toả nhiệt khi ngưng tụ."
+          chuyenGiao: { vi: "GV giao mỗi nhóm một câu hỏi (slide 20, 3 phút).",
+            en: "T gives each group one question (slide 20, 3 minutes).",
+            noi: [["Each group has one question. Discuss and explain.", "Mỗi nhóm một câu hỏi. Thảo luận và giải thích."]] },
+          thucHien: { vi: "Nhóm thảo luận, liên hệ ruộng muối, tắm biển ở Phú Quốc.",
+            en: "Groups discuss and link the ideas to salt fields and swimming in the sea on Phu Quoc.",
+            noi: [["Why do you feel cold when you come out of the sea?", "Vì sao em thấy lạnh khi vừa tắm biển lên?"]] },
+          baoCao: { vi: "Mỗi nhóm trình bày một câu, ưu tiên bằng tiếng Anh.",
+            en: "Each group presents one answer, in English if possible.",
+            noi: [["You can say it in Vietnamese first, then we'll try in English.", "Em có thể nói bằng tiếng Việt trước, rồi ta thử nói bằng tiếng Anh."]] },
+          ketLuan: { vi: "GV chốt: sự bay hơi thu nhiệt (Q = Lm), nhanh hơn khi nhiệt độ cao, có gió, mặt thoáng rộng; hơi nước áp suất cao nóng hơn 100 °C và toả nhiệt khi ngưng tụ.",
+            en: "T concludes: evaporation takes in heat (Q = Lm) and is faster at a higher temperature, in wind and with a larger surface area; high-pressure steam is hotter than 100 °C and gives out heat when it condenses.",
+            noi: [["Evaporation takes in heat, so it cools us down.", "Sự bay hơi thu nhiệt nên làm ta mát đi."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [20, 24], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [21, 25], tiet: 2,
         mucTieu: { vi: "Hệ thống kiến thức, thuật ngữ của bài và của ba đại lượng c, λ, L; giao báo cáo số và nhiệm vụ AI về nhà.", en: "Sum up the lesson and the three quantities c, λ, L; give the digital report and AI task as homework." },
-        noiDung: { vi: "Ghép thẻ 10 cặp; đúng/sai 6 câu; phần Ghi nhớ; nhiệm vụ về nhà, chuẩn bị Bài 7 (bảng hệ thống công thức).", en: "A 10-pair matching game; 6 true/false statements; the Remember box; homework, prepare Lesson 7 (a table of formulas)." },
-        sanPham: { vi: "Kết quả trò chơi (Đ/S: S – Đ – S – Đ – Đ – S); học sinh ghi nhiệm vụ về nhà.", en: "Game results (F – T – F – T – T – F); homework written down." },
+        noiDung: { vi: "Ghép thẻ 10 cặp (kiểm tra nhanh từ vựng); (thêm) đúng/sai 6 câu; phần Ghi nhớ; nhiệm vụ về nhà, chuẩn bị Bài 7 (bảng hệ thống công thức).", en: "A 10-pair matching game (quick vocabulary check); (extra) 6 true/false statements; the Remember box; homework, prepare Lesson 7 (a table of formulas)." },
+        sanPham: { vi: "Kết quả ghép thẻ; (nếu chơi) đúng/sai: S – Đ – S – Đ – Đ – S; học sinh ghi nhiệm vụ về nhà.", en: "Matching results; (if played) true/false: F – T – F – T – T – F; homework written down." },
         toChuc: {
-          chuyenGiao: "GV tổ chức ghép thẻ (slide 20, 2 phút) và đúng/sai (slide 21, 2 phút); chiếu tổng kết (slide 22, 1 phút); giao nhiệm vụ về nhà (slide 23, 1 phút).",
-          thucHien: "Học sinh chơi theo đội, sửa các câu sai, đọc to thuật ngữ tiếng Anh.",
-          baoCao: "Học sinh kể tên ba đại lượng “riêng” c, λ, L và đơn vị; trả lời lại câu hỏi khởi động.",
-          ketLuan: "GV tổng kết, nhắc nộp báo cáo số và sơ đồ khối AI; chào lớp (slide 24)."
+          chuyenGiao: { vi: "GV tổ chức ghép thẻ để kiểm tra nhanh từ vựng (slide 21, 2 phút); nếu còn giờ, chơi đúng/sai (slide 22, 2 phút, phần thêm); chiếu tổng kết (slide 23, 1 phút); giao nhiệm vụ về nhà (slide 24, 1 phút).",
+            en: "T runs the card-matching game as a quick vocabulary check (slide 21, 2 minutes); if there is time, the true-or-false game (slide 22, 2 minutes, extra); T shows the summary (slide 23, 1 minute) and gives the homework (slide 24, 1 minute).",
+            noi: [["Let's review the new words. Match the cards.", "Cùng ôn từ mới. Ghép các thẻ."]] },
+          thucHien: { vi: "Học sinh chơi theo đội, sửa các câu sai, đọc to thuật ngữ tiếng Anh.",
+            en: "Ss play in teams, correct the false statements and read the English terms aloud.",
+            noi: [["Read the word aloud when you match it.", "Đọc to từ khi ghép thẻ."]] },
+          baoCao: { vi: "Học sinh kể tên ba đại lượng “riêng” c, λ, L và đơn vị; trả lời lại câu hỏi khởi động.",
+            en: "Ss name the three “specific” quantities c, λ and L with their units and answer the warm-up question again.",
+            noi: [["What are the units of c, lambda and L?", "Đơn vị của c, lambda và L là gì?"]] },
+          ketLuan: { vi: "GV tổng kết, nhắc nộp báo cáo số và sơ đồ khối AI; chào lớp (slide 25).",
+            en: "T sums up, reminds Ss to hand in the digital report and the AI block diagram and says goodbye (slide 25).",
+            noi: [["To sum up, today we have learnt that Q equals L m.", "Tóm lại, hôm nay ta đã học Q = Lm."], ["That's all for today. See you next time.", "Hôm nay đến đây. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -155,7 +316,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 6, please.", "Các em mở sách đến Bài 6."], ["Sit in your practical groups.", "Ngồi theo nhóm thực hành."]],
       tu: [["specific latent heat of vaporization", "/spəˈsɪfɪk ˈleɪtnt hiːt əv ˌveɪpəraɪˈzeɪʃn/", "nhiệt hoá hơi riêng"], ["vaporization", "/ˌveɪpəraɪˈzeɪʃn/", "sự hoá hơi"], ["steam", "/stiːm/", "hơi nước"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 6, 7, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Khái niệm nhiệt hoá hơi riêng (Q = Lm, Bảng 6.1, ví dụ), ứng dụng và tìm kiếm thông tin số, hoạt động AI (slide 2–10). Tiết 2: II. Thực hành đo nhiệt hoá hơi riêng của nước, thí nghiệm ảo, luyện tập, vận dụng, củng cố, tổng kết (slide 11–24; slide 14 “Góc thí nghiệm” là phần thêm, cần mạng). Chưa đối chiếu được PowerPoint KGV (tệp quá lớn, đọc ra rỗng) → soạn theo SGK và phụ lục; thầy nên lồng thêm hình ảnh từ PowerPoint của mình khi dạy."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 6, 7, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Khái niệm nhiệt hoá hơi riêng (Q = Lm, Bảng 6.1, ví dụ), ứng dụng và tìm kiếm thông tin số, hoạt động AI (slide 2–11; slide 6 ô chữ là phần thêm). Tiết 2: II. Thực hành đo nhiệt hoá hơi riêng của nước, thí nghiệm ảo, luyện tập, vận dụng, củng cố, tổng kết (slide 12–25; slide 15 “Góc thí nghiệm” và slide 22 “Đúng hay sai?” là phần thêm). Chưa đối chiếu được PowerPoint KGV (tệp quá lớn, đọc ra rỗng) → soạn theo SGK và phụ lục; thầy nên lồng thêm hình ảnh từ PowerPoint của mình khi dạy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -206,7 +367,44 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Can an AI prediction be wrong? How do we check it?", "Dự báo của AI có thể sai không? Kiểm tra bằng cách nào?", "Yes; compare with a formula and with measurements (có; so với công thức và số đo)."]],
       tu: [["virtual lab", "/ˈvɜːtʃuəl læb/", "phòng thí nghiệm ảo"], ["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["predict", "/prɪˈdɪkt/", "dự báo"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 9 (1.1.NC1b), slide 10 (NLc, NLd), slide 15 (5.2.NC1b, 3.2.NC1a); mô phỏng, video ở slide 14."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 10 (1.1.NC1b), slide 11 (NLc, NLd), slide 16 (5.2.NC1b, 3.2.NC1a); mô phỏng, video ở slide 15."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT, Lesson 12.6) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["specific latent heat of vaporization", "nhiệt hoá hơi riêng", "The specific latent heat of vaporization of a liquid is the thermal energy needed to change 1 kg of the liquid completely into vapor at a constant temperature."],
+            ["specific latent heat of fusion", "nhiệt nóng chảy riêng", "We must distinguish between specific latent heat of fusion and specific latent heat of vaporization."],
+            ["constant temperature", "nhiệt độ không đổi", "During the change from liquid to gas, the substance stays at a constant temperature."],
+            ["boiling point", "nhiệt độ sôi", "The specific latent heat is usually measured when the liquid is at its boiling point."],
+            ["vaporization", "sự hoá hơi", "Vaporization is the change of a substance from a liquid to a gas."],
+            ["vapor", "hơi / chất khí", "The heat supplied changes the liquid water completely into water vapor."],
+            ["standard pressure", "áp suất tiêu chuẩn", "Boiling points and specific latent heat values are often recorded at standard pressure."],
+            ["balance", "cái cân", "A digital balance is used to measure the mass of the water as it boils away over time."],
+            ["latent heat", "ẩn nhiệt", "We say “latent heat” because the energy changes the state of the substance, not its temperature."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Nhiệt lượng cần để hoá hơi hoàn toàn chất lỏng bằng nhiệt hoá hơi riêng nhân khối lượng.”", en: "Useful language: “The thermal energy needed to vaporize the liquid completely equals the specific latent heat of vaporization times the mass.”" },
+          { vi: "Mẫu câu: “Bỏng hơi nước nặng hơn vì hơi nước toả thêm nhiệt khi ngưng tụ trên da.”", en: "Useful language: “A steam burn is worse because the steam gives out extra heat when it condenses on the skin.”" },
+          { vi: "Mẫu câu: “Nhiệt hoá hơi riêng của nước đo được là … jun trên kilôgam.”", en: "Useful language: “Our measured specific latent heat of vaporization of water is … joules per kilogram.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: specific latent heat of vaporization, vapor, latent heat, standard pressure.", "Nghe và nhắc lại: specific latent heat of vaporization, vapor, latent heat, standard pressure."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “nhiệt độ sôi”?", "Từ nào có nghĩa là “nhiệt độ sôi”?", "Boiling point."], ["Why do we call it “latent” heat?", "Vì sao gọi là nhiệt “ẩn”?", "The energy changes the state, not the temperature (năng lượng làm đổi thể, không làm đổi nhiệt độ)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["vaporization", "/ˌveɪpəraɪˈzeɪʃn/", "sự hoá hơi"], ["vapor (vapour)", "/ˈveɪpə(r)/", "hơi"], ["latent", "/ˈleɪtnt/", "ẩn"], ["standard pressure", "/ˈstændəd ˈpreʃə(r)/", "áp suất tiêu chuẩn"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (vaporization, vapor, latent); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt bài (cả tiết thực hành); cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: specific latent heat of vaporization, boiling point, balance, latent heat). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.6 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý: tài liệu viết kiểu Mĩ “vapor, vaporization”, trong bài giảng còn gặp kiểu Anh “vapour, vaporisation” – cả hai đều đúng; tài liệu và SGK cùng kí hiệu L (Q = Lm). Bảng từ thay vai trò làm quen từ mới của ô chữ (slide 6, nay là phần thêm)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -225,7 +423,7 @@ window.BAI_GIANG = {
             { vi: "Hơi nước có khối lượng lớn hơn.", en: "Steam has a larger mass." }
           ],
           dung: 1,
-          giai: { vi: "Hơi nước ngưng tụ trên da toả ra nhiệt hoá hơi (rất lớn), rồi nước ngưng mới nguội đi. Ta sẽ tính ở slide 8.", en: "Steam condensing on the skin gives out the (very large) latent heat, and then the water cools down. We calculate it on slide 8." }
+          giai: { vi: "Hơi nước ngưng tụ trên da toả ra nhiệt hoá hơi (rất lớn), rồi nước ngưng mới nguội đi. Ta sẽ tính ở slide 9.", en: "Steam condensing on the skin gives out the (very large) latent heat, and then the water cools down. We calculate it on slide 9." }
         } }
       ],
       giang: [
@@ -235,12 +433,12 @@ window.BAI_GIANG = {
       hoiGV: [["What happens to steam when it touches a cold surface?", "Hơi nước gặp bề mặt lạnh thì sao?", "It condenses into water drops (ngưng tụ thành giọt nước)."]],
       lenh: [["Make a guess with your partner.", "Đoán cùng bạn bên cạnh."]],
       tu: [["burn", "/bɜːn/", "vết bỏng; làm bỏng"], ["condense", "/kənˈdens/", "ngưng tụ"], ["rice cooker", "/raɪs ˈkʊkə(r)/", "nồi cơm điện"]],
-      meo: "Tình huống khởi động soạn theo câu hỏi trong SGK/trang bài học (vì sao bỏng hơi nước nặng hơn bỏng nước sôi) do chưa đọc được PowerPoint KGV. Chỉ cho học sinh dự đoán; kết luận và số liệu ở slide 8."
+      meo: "Tình huống khởi động soạn theo câu hỏi trong SGK/trang bài học (vì sao bỏng hơi nước nặng hơn bỏng nước sôi) do chưa đọc được PowerPoint KGV. Chỉ cho học sinh dự đoán; kết luận và số liệu ở slide 9. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide 4 Từ vựng (4 phút); để bù, ô chữ (slide 6) chuyển thành phần thêm vì bảng từ đã thay vai trò làm quen từ mới – tiết 1 từ 44 lên 48 rồi về 44 phút; tiết 2 vốn 46 phút, chuyển trò Đúng hay sai (slide 22) thành phần thêm → 44 phút."
     },
 
     /* ===== 5. Khởi động: ô chữ ===== */
     {
-      phut: 4,
+      them: true, phut: 4,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi khởi động: Ô chữ bí mật", en: "Warm-up game: Secret crossword" },
       khoi: [
@@ -261,7 +459,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the keyword?", "Từ khoá là gì?", "STEAM (hơi nước)."]],
       lenh: [["Team one, choose a row.", "Đội một chọn hàng."]],
       tu: [["sweat", "/swet/", "mồ hôi"], ["kettle", "/ˈketl/", "ấm đun nước"], ["evaporation", "/ɪˌvæpəˈreɪʃn/", "sự bay hơi"]],
-      meo: "Trò chơi khởi động theo kết cấu bài. Các hàng gắn với sự hoá hơi (mồ hôi, ấm đun, bay hơi) và dụng cụ thực hành (cân)."
+      meo: "Trò chơi khởi động theo kết cấu bài. Các hàng gắn với sự hoá hơi (mồ hôi, ấm đun, bay hơi) và dụng cụ thực hành (cân). Từ rà soát 13/12/2026 là phần thêm (them): chỉ chơi khi tiết 1 còn giờ, vì bảng từ vựng slide 4 đã giới thiệu từ mới."
     },
 
     /* ===== 6. I.1 Q = Lm ===== */
@@ -566,7 +764,7 @@ window.BAI_GIANG = {
               ds: [
                 { vi: "Trước khi xem: vì sao phải đặt ấm trên cân? (đo khối lượng nước đã hoá hơi).", en: "Before watching: why is the kettle on a balance? (to measure the mass of water that boils away)." },
                 { vi: "Khi xem: ghi công suất ấm, thời gian đun khi nước đã sôi và độ giảm số chỉ của cân.", en: "While watching: write down the kettle's power, the time of steady boiling and the drop in the balance reading." },
-                { vi: "Sau khi xem: tính L = P·τ/m, so sánh với 2,26·10⁶ J/kg; so sánh với cách làm của SGK (slide 11–13).", en: "After watching: find L = P·τ/m and compare it with 2.26×10⁶ J/kg; compare with the textbook method (slides 11–13)." }
+                { vi: "Sau khi xem: tính L = P·τ/m, so sánh với 2,26·10⁶ J/kg; so sánh với cách làm của SGK (slide 12–14).", en: "After watching: find L = P·τ/m and compare it with 2.26×10⁶ J/kg; compare with the textbook method (slides 12–14)." }
               ]
             } }
           ]
@@ -587,7 +785,7 @@ window.BAI_GIANG = {
         ["Copy the readings from the video into your table.", "Chép số liệu đọc được trong video vào bảng."]
       ],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["escape", "/ɪˈskeɪp/", "thoát ra"], ["kettle", "/ˈketl/", "ấm đun nước"], ["boil away", "/bɔɪl əˈweɪ/", "sôi cạn dần"]],
-      meo: "Slide thêm (rà soát 13/12/2026), phục vụ Phụ lục I (đo được nhiệt hoá hơi riêng của nước bằng dụng cụ thực hành) và năng lực số 5.2.NC1b (phần mềm thí nghiệm ảo, slide 15). Cần mạng: mô phỏng PhET nhúng trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: dùng bản PhET tải sẵn (slide 15), sơ đồ slide 11 và đồ thị slide 13. Video dùng ấm điện đặt trên cân – cùng nguyên tắc với SGK (khối lượng giảm trên cân, Q = P·τ); thầy nên xem trước để chọn đoạn (bd/kt).",
+      meo: "Slide thêm (rà soát 13/12/2026), phục vụ Phụ lục I (đo được nhiệt hoá hơi riêng của nước bằng dụng cụ thực hành) và năng lực số 5.2.NC1b (phần mềm thí nghiệm ảo, slide 16). Cần mạng: mô phỏng PhET nhúng trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: dùng bản PhET tải sẵn (slide 16), sơ đồ slide 12 và đồ thị slide 14. Video dùng ấm điện đặt trên cân – cùng nguyên tắc với SGK (khối lượng giảm trên cân, Q = P·τ); thầy nên xem trước để chọn đoạn (bd/kt).",
       them: true
     },
 
@@ -599,7 +797,7 @@ window.BAI_GIANG = {
       khoi: [
         { ds: [
           { vi: "**5.2.NC1b – Thí nghiệm ảo:** mở mô phỏng PhET “States of Matter: Basics” (cài sẵn bản ngoại tuyến), chọn nước, tăng nhiệt: quan sát các phân tử rời mặt thoáng khi chuyển sang thể khí, nhiệt độ dừng ở nhiệt độ sôi.", en: "**5.2.NC1b – Virtual lab:** open the PhET simulation “States of Matter: Basics” (offline copy), choose water and add heat: watch molecules leave the surface as it becomes a gas, and the temperature stop at the boiling point." },
-          { vi: "**3.2.NC1a – Báo cáo số:** nhập bảng τ – P – m vào bảng tính, vẽ đồ thị m – τ và đường xu hướng; tích hợp kết quả L, sai số, ảnh chụp mô phỏng và thông tin nồi hấp (slide 9) thành báo cáo 4–5 trang chiếu có minh chứng.", en: "**3.2.NC1a – Digital report:** type the τ – P – m table into a spreadsheet, plot m – τ with a trendline; combine L, the error, a screenshot of the simulation and the autoclave facts (slide 9) into a 4–5 slide report with evidence." }
+          { vi: "**3.2.NC1a – Báo cáo số:** nhập bảng τ – P – m vào bảng tính, vẽ đồ thị m – τ và đường xu hướng; tích hợp kết quả L, sai số, ảnh chụp mô phỏng và thông tin nồi hấp (slide 10) thành báo cáo 4–5 trang chiếu có minh chứng.", en: "**3.2.NC1a – Digital report:** type the τ – P – m table into a spreadsheet, plot m – τ with a trendline; combine L, the error, a screenshot of the simulation and the autoclave facts (slide 10) into a 4–5 slide report with evidence." }
         ], so: true },
         { p: { vi: "**AI – NLc:** so sánh mô phỏng với thí nghiệm thật: mô phỏng cho thấy điều gì mà thí nghiệm không thấy được? Thí nghiệm cho số liệu nào mà mô phỏng không cho?", en: "**AI – NLc:** compare the simulation with the real practical: what does the simulation show that the practical cannot? What numbers does the practical give that the simulation does not?" } },
         { p: { vi: "Không có máy tính: giáo viên trình chiếu mô phỏng; báo cáo làm trên giấy A3.", en: "No computers? The teacher shows the simulation; groups make the report on A3 paper." } }
@@ -611,7 +809,7 @@ window.BAI_GIANG = {
       hoiGV: [["Can a simulation replace a real experiment? Why?", "Mô phỏng có thay được thí nghiệm thật không? Vì sao?", "No; it helps us imagine, but real data are needed to check it (không; nó giúp hình dung, nhưng cần số liệu thật để kiểm chứng)."]],
       lenh: [["Take a screenshot of the simulation for your report.", "Chụp màn hình mô phỏng cho báo cáo."]],
       tu: [["screenshot", "/ˈskriːnʃɒt/", "ảnh chụp màn hình"], ["trendline", "/ˈtrendlaɪn/", "đường xu hướng"], ["evidence", "/ˈevɪdəns/", "minh chứng"]],
-      meo: "Hoạt động cho năng lực số 5.2.NC1b, 3.2.NC1a và một phần NLc (Phụ lục I/III). Mô phỏng PhET có thể tải về máy trước (bản HTML ngoại tuyến) để lớp không có mạng vẫn dùng được. Báo cáo hoàn thiện ở nhà (slide 23). Mô phỏng này có thể mở trực tiếp ở slide 14 nếu có mạng."
+      meo: "Hoạt động cho năng lực số 5.2.NC1b, 3.2.NC1a và một phần NLc (Phụ lục I/III). Mô phỏng PhET có thể tải về máy trước (bản HTML ngoại tuyến) để lớp không có mạng vẫn dùng được. Báo cáo hoàn thiện ở nhà (slide 24). Mô phỏng này có thể mở trực tiếp ở slide 15 nếu có mạng."
     },
 
     /* ===== 16. Luyện tập: trắc nghiệm ===== */
@@ -784,9 +982,9 @@ window.BAI_GIANG = {
             ["steam", "hơi nước"],
             ["autoclave", "nồi hấp tiệt trùng"],
             ["air conditioner", "máy điều hoà nhiệt độ"],
-            ["electronic balance", "cân điện tử"],
+            ["balance", "cái cân"],
             ["virtual lab", "phòng thí nghiệm ảo"],
-            ["input", "đầu vào"]
+            ["latent heat", "ẩn nhiệt"]
           ]
         } }
       ],
@@ -794,12 +992,12 @@ window.BAI_GIANG = {
       hoiGV: [["Is evaporation the same as boiling?", "Bay hơi có giống sôi không?", "No; both are vaporization, but boiling happens at the boiling point inside the liquid (không; đều là hoá hơi, nhưng sôi xảy ra ở nhiệt độ sôi, trong lòng chất lỏng)."]],
       lenh: [["Who wants to come to the board?", "Em nào xung phong lên bảng?"]],
       tu: [["match", "/mætʃ/", "ghép, nối"]],
-      meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
+      meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Rà soát theo tài liệu tập huấn (13/12/2026): đây là phần kiểm tra nhanh từ vựng cuối bài – 4 cặp theo bảng từ vựng Lesson 12.6 (specific latent heat of vaporization, boiling point, balance, latent heat; thay “electronic balance”, “input”)."
     },
 
     /* ===== 21. Củng cố: đúng/sai ===== */
     {
-      phut: 2,
+      them: true, phut: 2,
       hd: { vi: "Củng cố · Review", en: "Review" },
       tieu: { vi: "Củng cố: Đúng hay sai?", en: "Review: True or false?" },
       khoi: [
@@ -825,7 +1023,7 @@ window.BAI_GIANG = {
       hoiGV: [["Correct the false statements.", "Sửa lại các câu sai.", "See the explanations (xem phần giải thích)."]],
       lenh: [["You have fifteen seconds for each statement.", "Mỗi câu có mười lăm giây."]],
       tu: [["random error", "/ˈrændəm ˈerə(r)/", "sai số ngẫu nhiên"]],
-      meo: "Trò chơi củng cố; câu 3 và câu 5 theo phần đúng/sai của tệp Word đề ôn tập Bài 6 (Đề 01, Câu 3c, 4a); các câu còn lại tổng hợp từ bài."
+      meo: "Trò chơi củng cố; câu 3 và câu 5 theo phần đúng/sai của tệp Word đề ôn tập Bài 6 (Đề 01, Câu 3c, 4a); các câu còn lại tổng hợp từ bài. Từ rà soát 13/12/2026 là phần thêm (them) để tiết 2 không quá 45 phút; dùng khi còn giờ."
     },
 
     /* ===== 22. Tổng kết ===== */
