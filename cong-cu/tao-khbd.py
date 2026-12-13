@@ -108,34 +108,126 @@ def noi_dung(doc, k):
     for cot in k.get('cot', []) or []:
         for x in cot: noi_dung(doc, x)
 
-def tao(f):
-    B = json.loads(subprocess.check_output(['node', os.path.join(GOC, 'cong-cu', 'xuat-bai-giang.js'), f]))
-    K = B.get('khbd') or {}; S = B['slides']; ma = B['ma']; lop = ma[2:4]
-    if not K.get('hoatDong'):
-        print('bỏ qua (chưa có khbd):', ma); return
-    doc = Document()
+LOAI = {'chon': 'Multiple choice – Trắc nghiệm', 'dungSai': 'True or false – Đúng/Sai', 'ghep': 'Matching – Nối cột', 'dien': 'Fill in the blanks – Điền khuyết', 'giaiThich': 'Explain – Giải thích', 'tinh': 'Calculate – Tính toán'}
+
+def tieu_de(doc, en, vi, level):
+    p = doc.add_heading(level=level); chu(p, en); 
+    if vi: chu(p, ' – ' + vi)
+    return p
+
+def buoc_tc(cell, v):
+    """Một bước tổ chức: chuỗi (cũ) hoặc {vi, en, noi:[[en, vi]]}."""
+    if isinstance(v, str):
+        chu(cell.add_paragraph(), v, co=11); return
+    v = v or {}
+    if v.get('en'): chu(cell.add_paragraph(), v['en'], XANH, co=11)
+    if v.get('vi'): chu(cell.add_paragraph(), v['vi'], co=11, nghieng=True)
+    for e, t in v.get('noi', []) or []:
+        p = cell.add_paragraph(); p.paragraph_format.left_indent = Cm(0.4); chu(p, '» ' + e, XANH, co=11, dam=True)
+        if t: p.add_run('\n'); chu(p, t, co=10, nghieng=True)
+
+def phieu_tu(doc, C, hs=False):
+    hang = [[str(i + 1) + '.', t['tu'], t.get('am', ''), t.get('nghia', ''), t.get('cau', '')] for i, t in enumerate(C.get('tuVung', []))]
+    bang(doc, ['No.', 'Key word(s)', 'IPA', 'Meaning', 'Word in context'], hang, mau_cot0=False)
+
+def phieu_bt(doc, C, hs=False):
+    P = C.get('phieu') or {}
+    if P.get('tomTat'):
+        t = doc.add_table(rows=1, cols=1); t.style = 'Table Grid'; c = t.rows[0].cells[0]; nen(c, 'FFF8E1')
+        chu(c.paragraphs[0], 'Summary', dam=True)
+        for x in P['tomTat']: chu(c.add_paragraph(style='List Bullet'), x, co=11)
+        doc.add_paragraph()
+    if P.get('viDu'):
+        p = doc.add_paragraph(); chu(p, 'Worked example: ', dam=True); chu(p, P['viDu']['de'])
+        for b in P['viDu'].get('buoc', []):
+            q = doc.add_paragraph(); q.paragraph_format.left_indent = Cm(0.8); chu(q, b, co=12)
+    chu(doc.add_paragraph(), 'Questions', dam=True)
+    for n, c in enumerate(P.get('cau', []), 1):
+        p = doc.add_paragraph(); chu(p, '%d. ' % n, dam=True)
+        if not hs: chu(p, '[' + LOAI.get(c['loai'], c['loai']) + '] ', nghieng=True, co=10)
+        chu(p, c['de'])
+        for i, x in enumerate(c.get('chon') or []):
+            q = doc.add_paragraph(); q.paragraph_format.left_indent = Cm(1); chu(q, 'ABCDEFGH'[i] + '. ' + x)
+            if not hs and i == c.get('dung'): chu(q, '  ✔', dam=True)
+        if c.get('y'):
+            rows = [['abcdefgh'[i], y['en'], '' if hs else ('✔' if y['dung'] else ''), '' if hs else ('' if y['dung'] else '✔')] for i, y in enumerate(c['y'])]
+            bang(doc, ['', 'Statement', 'True', 'False'], rows, mau_cot0=False)
+        if c.get('cap'):
+            phai = sorted(x[1] for x in c['cap']) if hs else [x[1] for x in c['cap']]
+            bang(doc, ['', ''], [['%d. %s' % (i + 1, x[0]), '%s. %s' % ('abcdefghij'[i], phai[i])] for i, x in enumerate(c['cap'])], mau_cot0=False)
+        if hs and c['loai'] in ('giaiThich', 'tinh'):
+            for _ in range(4): chu(doc.add_paragraph(), '.' * 110, co=10)
+    if not hs:
+        chu(doc.add_paragraph(), 'Answer key – Đáp án', dam=True)
+        for n, c in enumerate(P.get('cau', []), 1): chu(doc.add_paragraph(), '%d. %s' % (n, c.get('dap', '')), co=12)
+        if P.get('nguon'): chu(doc.add_paragraph(), P['nguon'], nghieng=True, co=10)
+
+def trang(doc):
     st = doc.styles['Normal']; st.font.name = 'Times New Roman'; st.font.size = Pt(13)
     st.element.rPr.rFonts.set(qn('w:eastAsia'), 'Times New Roman')
     for s in doc.sections:
         s.page_width, s.page_height = Cm(21), Cm(29.7)
         s.left_margin, s.right_margin, s.top_margin, s.bottom_margin = Cm(2.5), Cm(1.5), Cm(1.8), Cm(1.8)
+
+def phut_hd(S, h):
+    return sum((S[i].get('phut') or 0) for i in range(h['slide'][0] - 1, h['slide'][1]) if not S[i].get('them'))
+
+def ban_hoc_sinh(B, C, thu):
+    doc = Document(); trang(doc)
+    t = doc.add_table(rows=1, cols=3)
+    for i, x in enumerate(['Name: ....................................', 'Class: ..........', 'Date: ..... /..... /..........']): t.cell(0, i).text = x
+    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, B['tieuDe']['en'], dam=True, co=15); p.add_run('\n'); chu(p, B['tieuDe']['vi'], nghieng=True)
+    tieu_de(doc, 'Vocabulary', 'Từ vựng', 2); phieu_tu(doc, C, True)
+    F = (C.get('ngonNgu') or {}).get('for') or []
+    if F:
+        tieu_de(doc, 'Useful language', 'Mẫu câu', 2)
+        for x in F:
+            for m in x.get('mau', []): chu(doc.add_paragraph(style='List Bullet'), m)
+    tieu_de(doc, 'Worksheet', 'Phiếu bài tập', 2); phieu_bt(doc, C, True)
+    ra = os.path.join(thu, B['ma'] + '-phieu-hoc-sinh.docx'); doc.save(ra)
+    print('đã tạo', os.path.relpath(ra, GOC), '%.0f KB' % (os.path.getsize(ra) / 1024))
+
+def tao(f):
+    B = json.loads(subprocess.check_output(['node', os.path.join(GOC, 'cong-cu', 'xuat-bai-giang.js'), f]))
+    K = B.get('khbd') or {}; S = B['slides']; ma = B['ma']; lop = ma[2:4]; C = K.get('clil') or {}
+    if not K.get('hoatDong'):
+        print('bỏ qua (chưa có khbd):', ma); return
+    doc = Document(); trang(doc)
     t = doc.add_table(rows=2, cols=2)
     for i, x in enumerate(['Trường: ........................................', 'Họ và tên giáo viên: ........................................', 'Tổ: ........................................', 'Ngày soạn: ..... /..... /..........']):
         t.cell(i // 2, i % 2).text = x
-    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, 'KẾ HOẠCH BÀI DẠY SONG NGỮ', dam=True, co=15)
-    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, 'Bilingual lesson plan · Vật lí %s (Kết nối tri thức với cuộc sống)' % lop, nghieng=True)
-    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, B['tieuDe']['vi'].upper(), dam=True); p.add_run('\n'); chu(p, B['tieuDe']['en'], XANH, dam=True)
+    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, 'KẾ HOẠCH BÀI DẠY SONG NGỮ · BILINGUAL LESSON PLAN (CLIL)', dam=True, co=15)
+    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, 'Vật lí %s (Kết nối tri thức với cuộc sống) · theo mẫu kế hoạch bài dạy minh hoạ trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT' % lop, nghieng=True, co=11)
+    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, B['tieuDe']['en'].upper(), XANH, dam=True); p.add_run('\n'); chu(p, B['tieuDe']['vi'].upper(), dam=True)
     if K.get('thoiLuong'):
-        p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, 'Thời lượng: ' + K['thoiLuong'])
-    doc.add_heading('I. MỤC TIÊU (OBJECTIVES)', level=2)
+        p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, 'Duration – Thời lượng: ' + K['thoiLuong'])
+    chu(doc.add_paragraph(), 'T = Teacher (giáo viên) · S / Ss = Student / Students (học sinh) · » câu giáo viên nói trên lớp (classroom English), dòng dưới là nghĩa tiếng Việt.', nghieng=True, co=11)
+    if C.get('mucDo'):
+        p = doc.add_paragraph(); chu(p, 'Suggested level – Mức độ dạy bằng tiếng Anh gợi ý: ', dam=True); sn(p, C['mucDo'])
+
+    tieu_de(doc, 'I. OBJECTIVES', 'MỤC TIÊU', 2)
     for s in S:
         if re.match(r'^(Mục tiêu|Năng lực số và AI)', (s.get('hd') or {}).get('vi', ''), re.I):
             for k in s.get('khoi', []): noi_dung(doc, k)
     if K.get('phamChat'):
-        chu(doc.add_paragraph(), 'Phẩm chất', dam=True); ds(doc, K['phamChat'])
-    doc.add_heading('II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU (TEACHING AIDS)', level=2)
-    for key, ten in (('gv', '1. Giáo viên (Teacher)'), ('hs', '2. Học sinh (Students)')):
+        chu(doc.add_paragraph(), 'Phẩm chất (Personal qualities)', dam=True); ds(doc, K['phamChat'])
+    NN = C.get('ngonNgu')
+    if NN:
+        chu(doc.add_paragraph(), 'Language objectives – Mục tiêu ngôn ngữ', dam=True)
+        p = doc.add_paragraph(); chu(p, 'a) Language of learning (thuật ngữ bắt buộc): ', dam=True); chu(p, ', '.join(x['tu'] for x in C.get('tuVung', [])), XANH); chu(p, ' (Appendix 2)', co=11)
+        chu(doc.add_paragraph(), 'b) Language for learning (chức năng ngôn ngữ và mẫu câu):', dam=True)
+        bang(doc, ['Function – Chức năng', 'Sentence frames – Mẫu câu'], [[x['chucNang']['en'] + ' – ' + x['chucNang']['vi'], '\n'.join(x.get('mau', []))] for x in NN.get('for', [])], mau_cot0=False)
+        if NN.get('through'):
+            p = doc.add_paragraph(); chu(p, 'c) Language through learning (ngôn ngữ học sinh tạo ra): ', dam=True); sn(p, NN['through'])
+    if C.get('c4'):
+        chu(doc.add_paragraph(), 'The 4Cs of this lesson – 4C trong bài', dam=True)
+        bang(doc, ['C', 'In this lesson – Trong bài'], [[n, (C['c4'].get(k) or {}).get('en', '') + '\n' + (C['c4'].get(k) or {}).get('vi', '')] for n, k in (('Content', 'content'), ('Communication', 'communication'), ('Cognition', 'cognition'), ('Culture / Community', 'culture'))])
+
+    tieu_de(doc, 'II. TEACHING EQUIPMENT AND LEARNING MATERIALS', 'THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU', 2)
+    for key, ten in (('gv', '1. Teacher – Giáo viên'), ('hs', '2. Students – Học sinh')):
         chu(doc.add_paragraph(), ten, dam=True); ds(doc, (K.get('thietBi') or {}).get(key, []))
+        if key == 'gv' and C.get('phieu'):
+            ds(doc, [{'en': 'Vocabulary handout and practice worksheet (Appendices 2 and 3; student copy: ' + ma + '-phieu-hoc-sinh.docx).', 'vi': 'Phiếu từ vựng và phiếu bài tập (Phụ lục 2, 3; bản in cho học sinh: ' + ma + '-phieu-hoc-sinh.docx).'}])
     tns = []
     def tim(ks):
         for k in ks:
@@ -144,51 +236,86 @@ def tao(f):
             for c in k.get('cot', []) or []: tim(c)
     for s in S: tim(s.get('khoi', []))
     if tns:
-        chu(doc.add_paragraph(), '3. Mô phỏng và video thí nghiệm miễn phí (cần mạng)', dam=True)
+        chu(doc.add_paragraph(), '3. Free simulations and real-experiment videos – Mô phỏng và video thí nghiệm (cần mạng)', dam=True)
         for tn in tns: noi_dung(doc, {'thiNghiem': {k: v for k, v in tn.items() if k != 'ds'}})
-    doc.add_heading('III. TIẾN TRÌNH DẠY HỌC (LESSON PROCEDURE)', level=2)
+
+    tieu_de(doc, 'III. PROCEDURES', 'TIẾN TRÌNH DẠY HỌC', 2)
+    chu(doc.add_paragraph(), 'Suggested time allocation – Phân bổ thời gian gợi ý', dam=True)
+    bang(doc, ['Period – Tiết', 'Activity – Hoạt động', 'Slides', 'Time'], [[str(h.get('tiet') or ''), 'Activity %d. %s\n%s' % (n, h['ten']['en'], h['ten']['vi']), '%d–%d' % tuple(h['slide']), '%d min' % phut_hd(S, h)] for n, h in enumerate(K['hoatDong'], 1)], mau_cot0=False)
     for n, h in enumerate(K['hoatDong'], 1):
-        a, b = h['slide'][0] - 1, h['slide'][1] - 1
-        phut = sum((S[i].get('phut') or 0) for i in range(a, b + 1))
-        p = doc.add_heading(level=3); chu(p, 'Hoạt động %d. %s ' % (n, h['ten']['vi'])); chu(p, '(' + h['ten']['en'] + ')', XANH)
-        chu(doc.add_paragraph(), ('Tiết %d · ' % h['tiet'] if h.get('tiet') else '') + 'Slide %d–%d' % (a + 1, b + 1) + (' · khoảng %d phút' % phut if phut else ''), nghieng=True, co=11)
-        for nhan, x in (('a) Mục tiêu: ', h['mucTieu']), ('b) Nội dung: ', h['noiDung']), ('c) Sản phẩm: ', h['sanPham'])):
+        p = doc.add_heading(level=3); chu(p, 'Activity %d. %s' % (n, h['ten']['en']), XANH); chu(p, ' – ' + h['ten']['vi'])
+        chu(doc.add_paragraph(), ('Period %d · ' % h['tiet'] if h.get('tiet') else '') + 'Slides %d–%d · about %d min (kịch bản từng slide: Appendix 1)' % (h['slide'][0], h['slide'][1], phut_hd(S, h)), nghieng=True, co=11)
+        for nhan, x in (('a. Objectives – Mục tiêu: ', h['mucTieu']), ('b. Content – Nội dung: ', h['noiDung'])):
             p = doc.add_paragraph(); chu(p, nhan, dam=True); sn(p, x)
-        chu(doc.add_paragraph(), 'd) Tổ chức thực hiện:', dam=True)
+        chu(doc.add_paragraph(), 'c. Implementation – Tổ chức thực hiện:', dam=True)
+        t = doc.add_table(rows=2, cols=2); t.style = 'Table Grid'
+        for i, d in enumerate(['Teacher and student activities – Hoạt động của GV và HS', 'Expected student outputs – Sản phẩm dự kiến']):
+            c = t.rows[0].cells[i]; c.text = ''; chu(c.paragraphs[0], d, dam=True, co=11); nen(c, 'EEF4F3')
+        c1, c2 = t.rows[1].cells; c1.text = ''; c2.text = ''
         tc = h.get('toChuc') or {}
-        for nhan, k in (('Bước 1. Giao nhiệm vụ học tập: ', 'chuyenGiao'), ('Bước 2. Thực hiện nhiệm vụ: ', 'thucHien'), ('Bước 3. Báo cáo, thảo luận: ', 'baoCao'), ('Bước 4. Kết luận, nhận định: ', 'ketLuan')):
-            p = doc.add_paragraph(style='List Bullet'); chu(p, nhan, dam=True); chu(p, tc.get(k, ''))
-        chu(doc.add_paragraph(), 'Kịch bản dạy song ngữ từng slide (Bilingual script):', nghieng=True)
-        for i in range(a, b + 1):
-            s = S[i]
-            p = doc.add_paragraph(); p.paragraph_format.space_before = Pt(8)
-            chu(p, 'Slide %d%s: ' % (i + 1, (' (%d phút)' % s['phut']) if s.get('phut') else ''), dam=True)
-            if s.get('them'): chu(p, '[phần thêm, có thể bỏ qua] ', nghieng=True)
-            if s.get('tieu'): chu(p, s['tieu']['en'], XANH, dam=True); p.add_run(' — '); chu(p, s['tieu']['vi'], dam=True)
-            for k in s.get('khoi', []): noi_dung(doc, k)
-            if s.get('giang'):
-                chu(doc.add_paragraph(), 'Lời giảng (Teacher talk)', dam=True, nghieng=True); bang(doc, ['Giáo viên nói (English)', 'Nghĩa tiếng Việt'], s['giang'])
-            if s.get('hoiGV'):
-                chu(doc.add_paragraph(), 'Câu hỏi cho học sinh và gợi ý trả lời', dam=True, nghieng=True)
-                bang(doc, ['Câu hỏi (English)', 'Nghĩa', 'Gợi ý trả lời'], [[q[0], q[1], q[2] if len(q) > 2 else ''] for q in s['hoiGV']])
-            if s.get('lenh'):
-                chu(doc.add_paragraph(), 'Câu lệnh lớp học (Classroom language)', dam=True, nghieng=True); bang(doc, ['English', 'Tiếng Việt'], s['lenh'])
-            if s.get('tu'):
-                chu(doc.add_paragraph(), 'Từ vựng (Vocabulary)', dam=True, nghieng=True); bang(doc, ['Từ (word)', 'Phiên âm (IPA)', 'Nghĩa'], s['tu'])
-            if s.get('meo'):
-                p = doc.add_paragraph(); chu(p, 'Lưu ý cho giáo viên: ', dam=True, co=11); chu(p, s['meo'], co=11, nghieng=True)
-    doc.add_heading('IV. PHỤ LỤC: TỪ VỰNG VÀ CÂU LỆNH LỚP HỌC CỦA CẢ BÀI', level=2)
+        for nhan, k in (('Step 1: Task assignment – Giao nhiệm vụ', 'chuyenGiao'), ('Step 2: Task execution – Thực hiện nhiệm vụ', 'thucHien'), ('Step 3: Reporting and discussion – Báo cáo, thảo luận', 'baoCao'), ('Step 4: Evaluation and conclusion – Kết luận, nhận định', 'ketLuan')):
+            chu(c1.add_paragraph(), nhan, dam=True, co=11); buoc_tc(c1, tc.get(k, ''))
+        sp = hai(h['sanPham']); chu(c2.paragraphs[0], sp['en'], XANH, co=11)
+        if sp['vi'] != sp['en']: chu(c2.add_paragraph(), sp['vi'], co=11, nghieng=True)
+        t.columns[0].width = Cm(11.5)
+        for r in t.rows: r.cells[0].width = Cm(11.5); r.cells[1].width = Cm(5.5)
+        doc.add_paragraph()
+
+    DG = C.get('danhGia')
+    if DG:
+        tieu_de(doc, 'IV. ASSESSMENT', 'ĐÁNH GIÁ', 2)
+        chu(doc.add_paragraph(), 'Hai tiêu chí tách riêng: đúng về vật lí và rõ ràng về tiếng Anh – học sinh không bị trừ điểm vật lí vì lỗi ngữ pháp (Physics and English are assessed separately).', co=12)
+        n = max(len(DG.get('vatLi', [])), len(DG.get('ngonNgu', [])))
+        rows = []
+        for i in range(n):
+            a = DG['vatLi'][i] if i < len(DG.get('vatLi', [])) else {'en': '', 'vi': ''}
+            b = DG['ngonNgu'][i] if i < len(DG.get('ngonNgu', [])) else {'en': '', 'vi': ''}
+            rows.append([(a['en'] + '\n' + a['vi']).strip(), (b['en'] + '\n' + b['vi']).strip()])
+        bang(doc, ['Physics content – Nội dung vật lí', 'Use of English – Ngôn ngữ (không trừ điểm vật lí)'], rows, mau_cot0=False)
+        if DG.get('exit'):
+            chu(doc.add_paragraph(), 'Exit ticket (3 min) – Phiếu ra lớp', dam=True); ds(doc, DG['exit'], True)
+
+    tieu_de(doc, 'APPENDICES', 'PHỤ LỤC', 2)
+    tieu_de(doc, 'Appendix 1. Slide-by-slide bilingual script', 'Kịch bản dạy song ngữ từng slide', 3)
+    for i, s in enumerate(S):
+        p = doc.add_paragraph(); p.paragraph_format.space_before = Pt(8)
+        chu(p, 'Slide %d%s: ' % (i + 1, (' (%d phút)' % s['phut']) if s.get('phut') else ''), dam=True)
+        if s.get('them'): chu(p, '[phần thêm, có thể bỏ qua] ', nghieng=True)
+        if s.get('tieu'): chu(p, s['tieu']['en'], XANH, dam=True); p.add_run(' — '); chu(p, s['tieu']['vi'], dam=True)
+        for k in s.get('khoi', []): noi_dung(doc, k)
+        if s.get('giang'):
+            chu(doc.add_paragraph(), 'Teacher talk – Lời giảng', dam=True, nghieng=True); bang(doc, ['English', 'Tiếng Việt'], s['giang'])
+        if s.get('hoiGV'):
+            chu(doc.add_paragraph(), 'Questions for students – Câu hỏi và gợi ý trả lời', dam=True, nghieng=True)
+            bang(doc, ['Question', 'Nghĩa', 'Expected answer'], [[q[0], q[1], q[2] if len(q) > 2 else ''] for q in s['hoiGV']])
+        if s.get('lenh'):
+            chu(doc.add_paragraph(), 'Classroom language – Câu lệnh lớp học', dam=True, nghieng=True); bang(doc, ['English', 'Tiếng Việt'], s['lenh'])
+        if s.get('tu'):
+            chu(doc.add_paragraph(), 'Vocabulary – Từ vựng', dam=True, nghieng=True); bang(doc, ['Word', 'IPA', 'Nghĩa'], s['tu'])
+        if s.get('meo'):
+            p = doc.add_paragraph(); chu(p, 'Lưu ý cho giáo viên: ', dam=True, co=11); chu(p, s['meo'], co=11, nghieng=True)
+    if C.get('tuVung'):
+        tieu_de(doc, 'Appendix 2. Vocabulary handout', 'Phiếu từ vựng', 3)
+        chu(doc.add_paragraph(), 'Phát đầu bài (5–7 phút), học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó; chiếu suốt tiết; cuối bài kiểm tra nhanh 3–5 từ. Lớp đã quen: che cột Meaning cho học sinh đoán nghĩa. ' + C.get('nguonTu', ''), nghieng=True, co=11)
+        phieu_tu(doc, C)
+    if C.get('phieu'):
+        tieu_de(doc, 'Appendix 3. Practice worksheet', 'Phiếu bài tập', 3); phieu_bt(doc, C)
+    if C.get('docCongThuc'):
+        tieu_de(doc, 'Appendix 4. Reading the formulas aloud', 'Cách đọc công thức', 3)
+        bang(doc, ['Formula', 'How to read it', 'Meaning in words'], [(r + ['', ''])[:3] for r in C['docCongThuc']])
+    tieu_de(doc, 'Appendix %d. Classroom language and glossary' % (5 if C else 2), 'Câu lệnh lớp học và từ vựng của cả bài', 3)
     tu, lenh = {}, {}
     for s in S:
         for x in s.get('tu', []): tu.setdefault(x[0].lower(), x)
         for x in s.get('lenh', []): lenh.setdefault(x[0], x)
-    chu(doc.add_paragraph(), '1. Bảng từ vựng (Glossary)', dam=True); bang(doc, ['Từ (word)', 'Phiên âm (IPA)', 'Nghĩa'], [tu[k] for k in sorted(tu)])
-    chu(doc.add_paragraph(), '2. Câu lệnh lớp học (Classroom language)', dam=True); bang(doc, ['English', 'Tiếng Việt'], list(lenh.values()))
+    bang(doc, ['Word', 'IPA', 'Nghĩa'], [tu[k] for k in sorted(tu)])
+    bang(doc, ['English', 'Tiếng Việt'], list(lenh.values()))
     if K.get('ghiChu'):
-        chu(doc.add_paragraph(), '3. Ghi chú', dam=True); sn(doc.add_paragraph(), K['ghiChu'])
-    ra = os.path.join(os.path.dirname(os.path.abspath(f)), 'khbd', ma + '.docx')
-    os.makedirs(os.path.dirname(ra), exist_ok=True); doc.save(ra)
+        chu(doc.add_paragraph(), 'Ghi chú', dam=True); sn(doc.add_paragraph(), K['ghiChu'])
+    thu = os.path.join(os.path.dirname(os.path.abspath(f)), 'khbd'); os.makedirs(thu, exist_ok=True)
+    ra = os.path.join(thu, ma + '.docx'); doc.save(ra)
     print('đã tạo', os.path.relpath(ra, GOC), '%.0f KB' % (os.path.getsize(ra) / 1024))
+    if C.get('phieu'): ban_hoc_sinh(B, C, thu)
 
 for f in sys.argv[1:]:
     tao(f)

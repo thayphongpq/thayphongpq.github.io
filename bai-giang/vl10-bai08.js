@@ -24,11 +24,11 @@
    Rà soát 13/12/2026: đối chiếu lời giải SGK KNTT (vietjack.com): Bảng 8.1 (Phiếu số 1: 5,28 m/s; 12,5 m/s; 1,32 và 1,805 m/s²),
      Hình 8.1 (0 – 1 – 4 – 6 – 7 s; 5 – 29 – 49 – 30 km/h; a = 1,39; 2,22; 2,78; −5,28 m/s²), Hình 8.2 (5; 0; −2,5; −2,5 m/s²) – khớp
      slide, không phải sửa số liệu. Sửa tiếng Anh: “size” → “magnitude” (5 chỗ); hộp quà 2: “Xe” → “Xe máy” cho khớp bản tiếng Anh.
-     Hình: sửa nhãn “20” chồng điểm trên do-thi-v-t-o-to.svg; thêm vl10-bai08/do-thi-phieu-1.svg (slide 6, đồ thị v – t Phiếu số 1).
-     Thêm slide 11 (thí nghiệm, them): mô phỏng oPhysics k4 + video Mr Simon Science NiaoU2UX8mg (xe lăn, cổng quang); slide sau lùi
-     1 số (tổng 22 slide). Chỉnh phut slide 5 (5→6), 7 (6→7), 17 (6→5) để mỗi tiết đủ 45 phút. Thêm khbd 8 hoạt động.
+     Hình: sửa nhãn “20” chồng điểm trên do-thi-v-t-o-to.svg; thêm vl10-bai08/do-thi-phieu-1.svg (slide 7, đồ thị v – t Phiếu số 1).
+     Thêm slide 12 (thí nghiệm, them): mô phỏng oPhysics k4 + video Mr Simon Science NiaoU2UX8mg (xe lăn, cổng quang); slide sau lùi
+     1 số (tổng 22 slide). Chỉnh phut slide 6 (5→6), 7 (6→7), 17 (6→5) để mỗi tiết đủ 45 phút. Thêm khbd 8 hoạt động.
      Thầy xem lại: số liệu đo trong video cổng quang (chưa xem được nội dung video, giáo viên xem trước để có đáp số).
-   - Số liệu cảm biến (slide 12) và phanh khẩn cấp AEB (slide 13) là SỐ LIỆU MINH HOẠ do giáo viên soạn. */
+   - Số liệu cảm biến (slide 13) và phanh khẩn cấp AEB (slide 14) là SỐ LIỆU MINH HOẠ do giáo viên soạn. */
 window.BAI_GIANG = {
   ma: "vl10-bai08",
   tomTat: "../#/bai/bai-8-chuyen-dong-bien-doi-gia-toc",
@@ -39,8 +39,8 @@ window.BAI_GIANG = {
     thoiLuong: "2 tiết (90 phút) · tuần 7 theo kế hoạch giáo dục",
     thietBi: {
       gv: [
-        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng oPhysics, video xe lăn – cổng quang (slide 11) và bảng tính trực tuyến (slide 12).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the oPhysics simulation, the light-gate video (slide 11) and the online spreadsheet (slide 12)." },
-        { vi: "Phiếu học tập số 1, số 3, số 4 (in theo slide 6, 10, 14–16); bảng phụ chép bảng số liệu cảm biến cho lớp không có mạng.", en: "Worksheets 1, 3 and 4 (from slides 6, 10, 14–16); a board with the sensor data table for classes without Internet." },
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng oPhysics, video xe lăn – cổng quang (slide 12) và bảng tính trực tuyến (slide 13).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the oPhysics simulation, the light-gate video (slide 12) and the online spreadsheet (slide 13)." },
+        { vi: "Phiếu học tập số 1, số 3, số 4 (in theo slide 7, 11, 15–17); bảng phụ chép bảng số liệu cảm biến cho lớp không có mạng.", en: "Worksheets 1, 3 and 4 (from slides 7, 11, 15–17); a board with the sensor data table for classes without Internet." },
         { vi: "Nếu trường có: máng nghiêng, xe lăn hoặc viên bi, đồng hồ đo thời gian hiện số với cổng quang (bộ thí nghiệm Vật lí 10) để đo gia tốc thật.", en: "If available: a ramp, a trolley or a ball, a digital timer with light gates (Physics 10 kit) to measure a real acceleration." },
         { vi: "Thẻ ✔/✘ cho trò chơi Đúng hay sai; tệp Google Trang tính mẫu chia sẻ cho các nhóm.", en: "✔/✘ cards for True or false; a template Google Sheet shared with the groups." }
       ],
@@ -49,86 +49,234 @@ window.BAI_GIANG = {
         { vi: "Ôn Bài 5 (tốc độ, vận tốc, đổi km/h ra m/s); mỗi nhóm một điện thoại hoặc máy tính có tài khoản để mở bảng tính, Google Docs dùng chung (nếu có).", en: "Review Lesson 5 (speed, velocity, km/h to m/s); one phone or computer per group to open a shared spreadsheet and Google Docs (if available)." }
       ]
     },
+    /* Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT, Tập 1 – Lớp 10, Lesson 4) – rà soát 13/12/2026 */
+    clil: {
+      mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4, Phụ lục 2) và một phần phiếu bài tập bằng tiếng Anh (Phụ lục 3); lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – thêm dự án cuối chương. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+        en: "Level 2: the vocabulary list (slide 4, Appendix 2) and part of the English practice worksheet (Appendix 3), with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – add the end-of-chapter project. Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan." },
+      nguonTu: "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 4, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10), để cả tổ dùng thống nhất.",
+      tuVung: [
+        { tu: "non-uniform motion", am: "/ˌnɒn ˈjuːnɪfɔːm ˈməʊʃn/", nghia: "chuyển động biến đổi", cau: "Motion in which the velocity changes over time is called non-uniform motion." },
+        { tu: "uniform motion", am: "/ˈjuːnɪfɔːm ˈməʊʃn/", nghia: "chuyển động thẳng đều", cau: "In uniform motion, an object's velocity remains constant in both magnitude and direction." },
+        { tu: "acceleration", am: "/əkˌseləˈreɪʃn/", nghia: "gia tốc", cau: "A cyclist increases his velocity from 5 m/s to 15 m/s in 4 s, so his acceleration is 2.5 m/s²." },
+        { tu: "speed up", am: "/spiːd ʌp/", nghia: "chuyển động nhanh dần", cau: "The car is speeding up as it pulls away from the traffic light." },
+        { tu: "slow down", am: "/sləʊ daʊn/", nghia: "chuyển động chậm dần", cau: "The cart is slowing down as it approaches the wall at the end of the track." },
+        { tu: "change in velocity", am: "/tʃeɪndʒ ɪn vəˈlɒsəti/", nghia: "độ biến thiên vận tốc", cau: "The change in velocity is the final velocity minus the initial velocity." },
+        { tu: "in the same direction as / opposite to", am: "/seɪm dəˈrekʃn/ · /ˈɒpəzɪt tə/", nghia: "cùng chiều với / ngược chiều với", cau: "When the acceleration points in the same direction as the velocity, the object speeds up." },
+        { tu: "average acceleration", am: "/ˈævərɪdʒ əkˌseləˈreɪʃn/", nghia: "gia tốc trung bình", cau: "Average acceleration is the change in velocity divided by the total time taken for that change." },
+        { tu: "instantaneous acceleration", am: "/ˌɪnstənˈteɪniəs əkˌseləˈreɪʃn/", nghia: "gia tốc tức thời", cau: "Instantaneous acceleration is the acceleration of an object at a particular instant." }
+      ],
+      ngonNgu: {
+        for: [
+          { chucNang: { vi: "Định nghĩa đại lượng", en: "Defining a quantity" }, mau: ["Acceleration is the change in velocity divided by the time taken.", "Non-uniform motion is motion in which the velocity changes with time."] },
+          { chucNang: { vi: "Tính toán, nêu kết quả có đơn vị", en: "Calculating and giving a result with a unit" }, mau: ["The change in velocity is … metres per second.", "The acceleration of the car is … metres per second squared."] },
+          { chucNang: { vi: "Giải thích nhanh dần, chậm dần", en: "Explaining speeding up and slowing down" }, mau: ["The object speeds up because the acceleration is in the same direction as the velocity.", "The object slows down because the acceleration is opposite to the velocity."] },
+          { chucNang: { vi: "So sánh", en: "Comparing" }, mau: ["Car X has a greater acceleration than car Y because it stops in a shorter time."] }
+        ],
+        through: { vi: "Học sinh nói và viết câu giải thích bằng tiếng Anh khi báo cáo Phiếu 1, chữa câu Đúng hay sai, viết lí do loại số liệu trong bảng tính và trả lời phiếu ra lớp.", en: "Ss produce English explanations when they present Worksheet 1, correct the true-or-false statements, write why they remove a data point in the spreadsheet and answer the exit ticket." }
+      },
+      c4: {
+        content: { vi: "Chuyển động biến đổi; gia tốc a = Δv/Δt, đơn vị m/s², là đại lượng vectơ; nhanh dần khi a·v > 0, chậm dần khi a·v < 0.", en: "Non-uniform motion; acceleration a = Δv/Δt, unit m/s², a vector quantity; speeding up when a·v > 0, slowing down when a·v < 0." },
+        communication: { vi: "Dùng từ khoá và mẫu câu ở mục b để định nghĩa, nêu kết quả có đơn vị, giải thích chiều của gia tốc.", en: "Use the key words and the sentence frames in b) to define, give results with units and explain the direction of acceleration." },
+        cognition: { vi: "Tính toán từ bảng số liệu, đọc đồ thị v – t, phát hiện số liệu đáng nghi, lập luận bằng dấu của a và v.", en: "Calculate from a data table, read a v–t graph, spot a suspicious value and reason with the signs of a and v." },
+        culture: { vi: "An toàn giao thông: xe càng nhanh càng cần nhiều thời gian để dừng; AI trong ô tô và trách nhiệm của con người.", en: "Road safety: the faster a vehicle moves, the longer it takes to stop; AI in cars and human responsibility." }
+      },
+      phieu: {
+        tomTat: [
+          "Non-uniform motion is motion in which an object's velocity changes with time.",
+          "Acceleration is the rate of change of velocity with time: a = Δv/Δt. It is a vector quantity. The SI unit of acceleration is metres per second squared (m/s²).",
+          "If the acceleration is in the same direction as the velocity, the object speeds up. If it is opposite to the velocity, the object slows down."
+        ],
+        viDu: {
+          de: "A motorcycle is travelling in a straight line at 10 m/s when it begins to accelerate. Five seconds later, its velocity is 12 m/s. (a) Calculate its acceleration. (b) The motorcycle then slows down with an acceleration of the same magnitude until it stops. Calculate the time it takes to stop.",
+          buoc: [
+            "Step 1 – Identify the known values: (a) v₀ = 10 m/s, v = 12 m/s, Δt = 5 s. (b) v₀ = 12 m/s, v = 0, a = −0.4 m/s² (slowing down, so a is opposite to v).",
+            "Step 2 – Write the formula: a = Δv/Δt = (v − v₀)/Δt, so Δt = (v − v₀)/a.",
+            "Step 3 – Substitute and conclude: (a) a = (12 − 10)/5 = 0.4 m/s². (b) Δt = (0 − 12)/(−0.4) = 30 s. The motorcycle stops after 30 s."
+          ]
+        },
+        cau: [
+          { loai: "chon", de: "An object is moving with a velocity of −5 m/s and has an acceleration of +2 m/s². What is happening to the object?", chon: ["It is speeding up in the negative direction.", "It is slowing down.", "It is moving at a constant speed.", "It is instantly reversing its direction."], dung: 1, dap: "B. The acceleration is opposite to the velocity (a·v < 0), so the object is slowing down." },
+          { loai: "dungSai", de: "A car is travelling at 20 m/s. The driver brakes and the car slows down uniformly until it stops 5 s later. Take the direction of motion as positive.", y: [
+            { en: "The car's acceleration during braking is negative.", dung: true },
+            { en: "The magnitude of the car's acceleration is 4 m/s².", dung: true },
+            { en: "Since the car is slowing down, its acceleration is in the same direction as its velocity.", dung: false }
+          ], dap: "a True: a = (0 − 20)/5 = −4 m/s². b True: |a| = 4 m/s². c False: when slowing down, the acceleration is opposite to the velocity." },
+          { loai: "ghep", de: "Match each word with its meaning.", cap: [["acceleration", "gia tốc"], ["change in velocity", "độ biến thiên vận tốc"], ["slow down", "chuyển động chậm dần"], ["instantaneous acceleration", "gia tốc tức thời"]], dap: "1 – gia tốc; 2 – độ biến thiên vận tốc; 3 – chuyển động chậm dần; 4 – gia tốc tức thời." },
+          { loai: "dien", de: "Fill in the blanks: The SI unit of acceleration is metres per second ______. When the acceleration points in the ______ direction as the velocity, the object speeds up.", dap: "squared; same." },
+          { loai: "tinh", de: "A cheetah running at 30 m/s slows down as it approaches a stream. In 3 s, its velocity decreases to 9 m/s. Calculate its acceleration and state whether it is speeding up or slowing down.", dap: "a = (9 − 30)/3 = −7 m/s². The acceleration is opposite to the velocity, so the cheetah is slowing down." },
+          { loai: "tinh", de: "An ambulance pulls away from traffic lights. Its velocity is: t = 0 s, v = 5 m/s; t = 1 s, v = 8 m/s; t = 4 s, v = 14 m/s; t = 7 s, v = 10 m/s. (a) Calculate the average acceleration in each time interval. (b) Which interval is different? Explain using the sign of the acceleration.", dap: "(a) 0–1 s: a = 3 m/s²; 1–4 s: a = 2 m/s²; 4–7 s: a ≈ −1.33 m/s². (b) In 4–7 s the acceleration is negative, opposite to the velocity, so the ambulance slows down; in the first two intervals it speeds up." },
+          { loai: "giaiThich", de: "Car X and car Y both slow down from the same speed to rest, but car X stops in a shorter time. Which car has the greater magnitude of acceleration? Which car probably needs a shorter braking distance on the same road? Explain.", dap: "Car X: the same change in velocity happens in a shorter time, so |a| = |Δv|/Δt is greater. Car X loses speed faster, so it probably travels a shorter distance before stopping." }
+        ],
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 4, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); số liệu câu xe cứu thương đã được chỉnh cho sát thực tế, thêm câu nối cột và điền khuyết."
+      },
+      docCongThuc: [
+        ["a = Δv/Δt", "a equals delta v over delta t", "Acceleration equals the change in velocity divided by the time taken."],
+        ["a = (v − v₀)/(t − t₀)", "a equals v minus v nought, over t minus t nought", "Acceleration equals the final velocity minus the initial velocity, divided by the time interval."],
+        ["m/s²", "metres per second squared", "The SI unit of acceleration."],
+        ["a·v > 0", "a times v is greater than zero", "a and v have the same sign: the object speeds up."],
+        ["a·v < 0", "a times v is less than zero", "a and v have opposite signs: the object slows down."]
+      ],
+      danhGia: {
+        vatLi: [
+          { vi: "Tính đúng Δv và a, có đơn vị m/s², đổi km/h ra m/s đúng.", en: "Calculates Δv and a correctly with the unit m/s² and converts km/h to m/s correctly." },
+          { vi: "Xác định nhanh dần hay chậm dần bằng dấu của a·v, không chỉ dựa vào dấu của a.", en: "Decides speeding up or slowing down from the sign of a·v, not only the sign of a." },
+          { vi: "Đọc được đồ thị v – t, phát hiện và giải thích số liệu đáng nghi.", en: "Reads a v–t graph and spots and explains a suspicious value." }
+        ],
+        ngonNgu: [
+          { vi: "Dùng đúng từ khoá: acceleration, change in velocity, speed up, slow down.", en: "Uses the key words correctly: acceleration, change in velocity, speed up, slow down." },
+          { vi: "Đọc đúng đơn vị “metres per second squared”, nói được câu giải thích theo mẫu.", en: "Says “metres per second squared” correctly and gives an explanation using a sentence frame." },
+          { vi: "Mạnh dạn trình bày; lỗi ngữ pháp chỉ được góp ý, không trừ điểm vật lí.", en: "Speaks with confidence; grammar mistakes get feedback but no physics marks are lost." }
+        ],
+        exit: [
+          { vi: "Viết công thức tính gia tốc và đơn vị của gia tốc (đọc bằng tiếng Anh).", en: "Write the formula for acceleration and its unit, and say them in English." },
+          { vi: "Một xe có v = −5 m/s, a = +2 m/s². Xe nhanh dần hay chậm dần? Vì sao?", en: "A car has v = −5 m/s and a = +2 m/s². Is it speeding up or slowing down? Why?" },
+          { vi: "Viết một câu tiếng Anh dùng từ “acceleration”.", en: "Write one English sentence with the word “acceleration”." }
+        ]
+      }
+    },
     hoatDong: [
-      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 4], tiet: 1,
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
         mucTieu: { vi: "Ôn tốc độ, vận tốc (Bài 5); tạo hứng thú; đặt vấn đề “vận tốc thay đổi nhanh hay chậm?”.", en: "Review speed and velocity; get interested; ask “how fast does the velocity change?”." },
         noiDung: { vi: "Mục tiêu bài học, năng lực số và AI; trò chơi Hộp quà may mắn 8 hộp (5 câu ôn Bài 5, 3 hộp may mắn).", en: "Objectives, digital skills and AI; the 8-box lucky-box game (5 questions on Lesson 5, 3 lucky boxes)." },
         sanPham: { vi: "Câu trả lời về tốc độ trung bình, tốc độ tức thời, độ dịch chuyển, vận tốc trung bình, vận tốc tức thời; điểm các đội.", en: "Answers about average and instantaneous speed, displacement, average and instantaneous velocity; team scores." },
         toChuc: {
-          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 4 phút); chia lớp 2 đội, phổ biến luật hộp quà (slide 4): trả lời sai thì đội bạn giành quyền; tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
-          thucHien: "Các đội lần lượt chọn hộp, thảo luận 15 giây và trả lời; GV đọc câu hỏi tiếng Anh, học sinh có thể trả lời song ngữ.",
-          baoCao: "Đội trả lời; GV mở đáp án, cộng điểm; đội bạn bổ sung nếu chưa đủ.",
-          ketLuan: "GV chốt: vận tốc tức thời có thể thay đổi theo thời gian – vậy thay đổi nhanh hay chậm? → vào Bài 8 (7 phút)."
+          chuyenGiao: { vi: "GV chào lớp, giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3); phát phiếu từ vựng, cho học sinh đọc thầm cột “Dùng trong câu”, đọc mẫu 2–3 từ khó (slide 4); chia lớp 2 đội, phổ biến luật hộp quà (slide 5): trả lời sai thì đội bạn giành quyền; tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+            en: "T greets the class and introduces the lesson, the objectives, digital skills and AI (slides 1–3); hands out the vocabulary list, Ss read the “Word in context” column silently and T models 2–3 difficult words (slide 4); T divides the class into 2 teams and explains the lucky-box rules (slide 5): a wrong answer passes the turn to the other team; an answer in English scores 2 points, in Vietnamese 1 point.",
+            noi: [["Good morning, class. Today we start Lesson 8: non-uniform motion and acceleration.", "Chào cả lớp. Hôm nay chúng ta học Bài 8: Chuyển động biến đổi và gia tốc."], ["First, I will hand out a vocabulary list. Take two minutes to read the third column.", "Trước tiên, thầy/cô phát bảng từ vựng. Các em đọc cột thứ ba trong hai phút."], ["Now let's play a game. Two teams. Choose a box and answer the question.", "Bây giờ chơi trò chơi. Hai đội. Chọn một hộp và trả lời câu hỏi."]] },
+          thucHien: { vi: "Học sinh đọc thầm bảng từ, nhắc lại từ theo GV; các đội lần lượt chọn hộp, thảo luận 15 giây và trả lời; GV đọc câu hỏi tiếng Anh, học sinh có thể trả lời song ngữ.",
+            en: "Ss read the vocabulary list and repeat the words after T; the teams take turns to choose a box, discuss for 15 seconds and answer; T reads the questions in English and Ss may answer in English or Vietnamese.",
+            noi: [["Listen and repeat: acceleration, instantaneous acceleration.", "Nghe và nhắc lại: acceleration, instantaneous acceleration."], ["You have fifteen seconds. Discuss with your team.", "Các em có mười lăm giây. Thảo luận với đội."]] },
+          baoCao: { vi: "Đội trả lời; GV mở đáp án, cộng điểm; đội bạn bổ sung nếu chưa đủ.",
+            en: "A team answers; T shows the answer and gives points; the other team adds to an incomplete answer.",
+            noi: [["Is that right? Team B, can you add anything?", "Đúng chưa? Đội B có bổ sung gì không?"]] },
+          ketLuan: { vi: "GV chốt: vận tốc tức thời có thể thay đổi theo thời gian – vậy thay đổi nhanh hay chậm? → vào phần I.",
+            en: "T concludes: the instantaneous velocity can change with time – but how fast does it change? → Part I.",
+            noi: [["Velocity can change with time. How fast does it change? Let's find out.", "Vận tốc có thể thay đổi theo thời gian. Thay đổi nhanh hay chậm? Cùng tìm hiểu."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức I: Chuyển động biến đổi", en: "Non-uniform motion" }, slide: [5, 5], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức I: Chuyển động biến đổi", en: "Non-uniform motion" }, slide: [6, 6], tiet: 1,
         mucTieu: { vi: "Nêu được chuyển động biến đổi; tìm được ví dụ thực tế về chuyển động nhanh dần, chậm dần.", en: "Say what non-uniform motion is; give real examples of speeding up and slowing down." },
         noiDung: { vi: "Định nghĩa chuyển động biến đổi; hai loại nhanh dần, chậm dần; tốc kế đo tốc độ tức thời.", en: "Definition; speeding up and slowing down; the speedometer shows instantaneous speed." },
         sanPham: { vi: "Ví dụ của học sinh (xe buýt rời bến, xe phanh khi gặp đèn đỏ, máy bay cất cánh…); đáp án câu hỏi nhanh: tốc kế.", en: "Students' examples (a bus leaving, braking at a red light, a plane taking off…); quick question answer: the speedometer." },
         toChuc: {
-          chuyenGiao: "GV hỏi “Khi xe buýt rời bến, vận tốc thay đổi thế nào?”, giao học sinh trao đổi cặp 1 phút tìm một ví dụ nhanh dần, một ví dụ chậm dần (slide 5).",
-          thucHien: "Học sinh thảo luận cặp, ghi ví dụ vào vở; trả lời câu hỏi nhanh trên slide.",
-          baoCao: "3–4 học sinh nêu ví dụ bằng câu tiếng Anh ngắn (“A bus speeds up when it leaves the bus stop.”).",
-          ketLuan: "GV chốt định nghĩa chuyển động biến đổi; muốn biết vận tốc thay đổi thế nào phải biết vận tốc tức thời ở các thời điểm (6 phút)."
+          chuyenGiao: { vi: "GV hỏi “Khi xe buýt rời bến, vận tốc thay đổi thế nào?”, giao học sinh trao đổi cặp 1 phút tìm một ví dụ nhanh dần, một ví dụ chậm dần (slide 6).",
+            en: "T asks “How does the velocity of a bus change when it leaves the bus stop?” and asks Ss to work in pairs for 1 minute to find one example of speeding up and one of slowing down (slide 6).",
+            noi: [["When a bus leaves the bus stop, how does its velocity change?", "Khi xe buýt rời bến, vận tốc của nó thay đổi thế nào?"], ["Work in pairs. Find one example of speeding up and one example of slowing down.", "Làm việc theo cặp. Tìm một ví dụ nhanh dần và một ví dụ chậm dần."]] },
+          thucHien: { vi: "Học sinh thảo luận cặp, ghi ví dụ vào vở; trả lời câu hỏi nhanh trên slide.",
+            en: "Ss discuss in pairs and write the examples in their notebooks; they answer the quick question on the slide.",
+            noi: [["You have one minute. Please start now.", "Các em có một phút. Bắt đầu nào."]] },
+          baoCao: { vi: "3–4 học sinh nêu ví dụ bằng câu tiếng Anh ngắn theo mẫu “A bus speeds up when it leaves the bus stop.”.",
+            en: "3–4 Ss give their examples in short English sentences, following the frame “A bus speeds up when it leaves the bus stop.”.",
+            noi: [["Can you give me an example of non-uniform motion?", "Em hãy cho một ví dụ về chuyển động biến đổi."], ["Use this sentence: “… speeds up when …” or “… slows down when …”.", "Dùng mẫu câu: “… nhanh dần khi …” hoặc “… chậm dần khi …”."]] },
+          ketLuan: { vi: "GV chốt định nghĩa chuyển động biến đổi; muốn biết vận tốc thay đổi thế nào phải biết vận tốc tức thời ở các thời điểm.",
+            en: "T finalises the definition of non-uniform motion; to know how the velocity changes, we need the instantaneous velocity at different instants.",
+            noi: [["Motion in which the velocity changes is called non-uniform motion.", "Chuyển động có vận tốc thay đổi gọi là chuyển động biến đổi."]] }
         } },
-      { ten: { vi: "Hình thành kiến thức II: Gia tốc (khái niệm, công thức, đơn vị; vectơ gia tốc; nhanh dần – chậm dần)", en: "Acceleration: definition, formula, unit; the acceleration vector; speeding up and slowing down" }, slide: [6, 10], tiet: 1,
+      { ten: { vi: "Hình thành kiến thức II: Gia tốc (khái niệm, công thức, đơn vị; vectơ gia tốc; nhanh dần – chậm dần)", en: "Acceleration: definition, formula, unit; the acceleration vector; speeding up and slowing down" }, slide: [7, 11], tiet: 1,
         mucTieu: { vi: "Lập luận từ sự biến đổi vận tốc để rút ra ý nghĩa của gia tốc; phát biểu định nghĩa, viết công thức, nêu đơn vị m/s²; phân biệt nhanh dần, chậm dần bằng dấu của a·v; giải bài toán gia tốc đơn giản.", en: "Reason from changing velocity to the meaning of acceleration; state its definition, formula and unit m/s²; tell speeding up from slowing down by a·v; solve simple problems." },
         noiDung: { vi: "Phiếu số 1 (Bảng 8.1: 0 – 9 – 19 – 30 – 45 km/h); a = Δv/Δt = (v − v₀)/(t − t₀); vectơ gia tốc, a·v > 0 nhanh dần, a·v < 0 chậm dần; mở rộng bóng đập tường (thêm); Phiếu số 3 (xe máy).", en: "Worksheet 1 (Table 8.1); a = Δv/Δt; the acceleration vector and the sign of a·v; the ball and the wall (extra); Worksheet 3 (motorbike)." },
         sanPham: { vi: "Lời giải Phiếu 1: Δv = 12,5 m/s; 1,32 và 1,81 m/s mỗi giây; câu hỏi nhanh 2 m/s², “nhanh dần” (v = −5, a = −2); Phiếu 3: 0,4 m/s² và 30 s; (thêm) −350 m/s².", en: "Worksheet 1: 12.5 m/s; 1.32 and 1.81 m/s per second; quick questions 2 m/s² and “speeding up”; Worksheet 3: 0.4 m/s² and 30 s; (extra) −350 m/s²." },
         toChuc: {
-          chuyenGiao: "GV giao Phiếu số 1 theo nhóm 4 (slide 6, 5 phút); từ kết quả, giới thiệu khái niệm gia tốc (slide 7) và vectơ gia tốc (slide 8); giao Phiếu số 3 cá nhân (slide 10); học sinh khá làm bài bóng đập tường (slide 9) nếu còn giờ.",
-          thucHien: "Nhóm đổi km/h ra m/s, tính Δv, so sánh hai giai đoạn trên bảng và đồ thị; học sinh chép công thức, đọc to “metres per second squared”; dùng hai tay chỉ chiều v và a; hai học sinh lên bảng giải Phiếu 3.",
-          baoCao: "Đại diện nhóm trình bày Phiếu 1; cả lớp chọn đáp án hai câu hỏi nhanh; lớp nhận xét bài giải Phiếu 3 trên bảng.",
-          ketLuan: "GV chốt: gia tốc đặc trưng cho độ biến thiên của vận tốc theo thời gian, a = Δv/Δt, đơn vị m/s², là đại lượng vectơ; nhanh dần a·v > 0, chậm dần a·v < 0 – không chỉ nhìn dấu của a. Hết tiết 1 (28 phút, chưa tính slide 9)."
+          chuyenGiao: { vi: "GV giao Phiếu số 1 theo nhóm 4 (slide 7, 5 phút); từ kết quả, giới thiệu khái niệm gia tốc (slide 8) và vectơ gia tốc (slide 9); giao Phiếu số 3 cá nhân (slide 11); học sinh khá làm bài bóng đập tường (slide 10) nếu còn giờ.",
+            en: "T gives Worksheet 1 to groups of four (slide 7, 5 minutes); from the results, T introduces the concept of acceleration (slide 8) and the acceleration vector (slide 9); T gives Worksheet 3 to individual Ss (slide 11); stronger Ss do the ball-and-wall problem (slide 10) if there is time.",
+            noi: [["Work in groups of four. Look at Table 8.1 and calculate the change in velocity.", "Làm việc nhóm bốn. Xem Bảng 8.1 và tính độ biến thiên vận tốc."], ["Convert kilometres per hour into metres per second first.", "Đổi kilômét trên giờ ra mét trên giây trước."]] },
+          thucHien: { vi: "Nhóm đổi km/h ra m/s, tính Δv, so sánh hai giai đoạn trên bảng và đồ thị; học sinh chép công thức, đọc to “metres per second squared”; dùng hai tay chỉ chiều v và a; hai học sinh lên bảng giải Phiếu 3.",
+            en: "Groups convert km/h to m/s, calculate Δv and compare the two stages using the table and the graph; Ss copy the formula and say “metres per second squared” aloud; they use two hands to show the directions of v and a; two Ss solve Worksheet 3 on the board.",
+            noi: [["Read the formula aloud: a equals delta v over delta t.", "Đọc to công thức: a bằng delta v chia delta t."], ["Show me the direction of the velocity with your right hand and the acceleration with your left hand.", "Tay phải chỉ chiều vận tốc, tay trái chỉ chiều gia tốc."]] },
+          baoCao: { vi: "Đại diện nhóm trình bày Phiếu 1; cả lớp chọn đáp án hai câu hỏi nhanh; lớp nhận xét bài giải Phiếu 3 trên bảng.",
+            en: "A group representative presents Worksheet 1; the class chooses the answers to two quick questions; the class comments on the Worksheet 3 solutions on the board.",
+            noi: [["Group 1, what is the change in velocity in the first stage?", "Nhóm 1, độ biến thiên vận tốc ở giai đoạn đầu là bao nhiêu?"], ["Do you agree with his answer? Why or why not?", "Em có đồng ý với câu trả lời của bạn không? Vì sao?"]] },
+          ketLuan: { vi: "GV chốt: gia tốc đặc trưng cho độ biến thiên của vận tốc theo thời gian, a = Δv/Δt, đơn vị m/s², là đại lượng vectơ; nhanh dần a·v > 0, chậm dần a·v < 0 – không chỉ nhìn dấu của a. Hết tiết 1.",
+            en: "T concludes: acceleration describes how fast the velocity changes with time, a = Δv/Δt, unit m/s², and it is a vector quantity; speeding up when a·v > 0, slowing down when a·v < 0 – not just the sign of a. End of period 1.",
+            noi: [["Acceleration is defined as the change in velocity divided by the time taken.", "Gia tốc bằng độ biến thiên vận tốc chia cho thời gian."], ["Remember: in accelerated motion, a and v have the same sign; in decelerated motion, they have opposite signs.", "Nhớ: nhanh dần thì a và v cùng dấu; chậm dần thì a và v trái dấu."]] }
         } },
-      { ten: { vi: "Thí nghiệm và năng lực số: quan sát gia tốc, tính gia tốc từ số liệu cảm biến", en: "Experiment and digital skills: seeing acceleration; acceleration from sensor data" }, slide: [11, 12], tiet: 2,
+      { ten: { vi: "Thí nghiệm và năng lực số: quan sát gia tốc, tính gia tốc từ số liệu cảm biến", en: "Experiment and digital skills: seeing acceleration; acceleration from sensor data" }, slide: [12, 13], tiet: 2,
         mucTieu: { vi: "Dùng mô phỏng, thí nghiệm (hoặc số liệu cho trước) để khảo sát sự thay đổi vận tốc và tính gia tốc; đánh giá độ tin cậy của số liệu cảm biến (1.2.NC1b); hợp tác qua bảng tính, Google Docs (2.4.NC1a); tự đánh giá kĩ năng số (5.4.NC1a).", en: "Use a simulation, an experiment or given data to study changing velocity and find acceleration; judge sensor data (1.2.NC1b); work together online (2.4.NC1a); assess your digital skills (5.4.NC1a)." },
         noiDung: { vi: "Mô phỏng oPhysics (v₀ = 10 m/s, a = −2 m/s²; v₀ = −5 m/s, a = −2 m/s²); video xe lăn xuống máng nghiêng với cổng quang; bảng số liệu cảm biến có một số liệu bất thường, hàm SLOPE.", en: "The oPhysics simulation; the light-gate video; the sensor table with one outlier and the SLOPE function." },
         sanPham: { vi: "Dự đoán t = 5 s được mô phỏng xác nhận; gia tốc tính từ số liệu video; bảng tính nhóm: a ≈ 0,60 m/s² sau khi loại số liệu lạ (có lí do); mỗi học sinh ghi một kĩ năng số cần cải thiện.", en: "The 5 s prediction checked; an acceleration from the video data; group spreadsheet a ≈ 0.60 m/s² after removing the outlier (with a reason); one digital skill to improve per student." },
         toChuc: {
-          chuyenGiao: "GV yêu cầu ghi dự đoán rồi chạy mô phỏng và chiếu video (slide 11, phần thêm); chia nhóm, chia sẻ tệp bảng tính mẫu, giao nhiệm vụ tính gia tốc và tìm số liệu đáng nghi (slide 12, 8 phút).",
-          thucHien: "Học sinh quan sát đồ thị v – t, giải thích bằng dấu a·v; ghi số liệu từ video; nhóm nhập công thức =(B3-B2)/(A3-A2), phát hiện số liệu 1,52 m/s, dùng SLOPE; viết lí do loại số liệu vào Google Docs.",
-          baoCao: "Nhóm báo cáo gia tốc tìm được (có và không có số liệu lạ); chọn đáp án câu hỏi nhanh; học sinh đọc kĩ năng số mình cần cải thiện.",
-          ketLuan: "GV chốt: chỉ loại số liệu khi có lí do rõ ràng, không sửa số liệu để có kết quả đẹp; gia tốc là độ dốc của đồ thị v – t (học kĩ ở Bài 9). Báo cáo nhóm hoàn thành ở nhà. Không có mạng: chép bảng lên bảng phụ, tính bằng máy tính cầm tay."
+          chuyenGiao: { vi: "GV yêu cầu ghi dự đoán rồi chạy mô phỏng và chiếu video (slide 12, phần thêm); chia nhóm, chia sẻ tệp bảng tính mẫu, giao nhiệm vụ tính gia tốc và tìm số liệu đáng nghi (slide 13, 8 phút).",
+            en: "T asks Ss to write a prediction, then runs the simulation and plays the video (slide 12, extra); T divides Ss into groups, shares the template spreadsheet and asks them to calculate the acceleration and find the suspicious data point (slide 13, 8 minutes).",
+            noi: [["Let's make a prediction before we run the simulation.", "Hãy dự đoán trước khi chạy mô phỏng."], ["Open the shared spreadsheet. Calculate the acceleration and find the strange value.", "Mở bảng tính dùng chung. Tính gia tốc và tìm số liệu lạ."]] },
+          thucHien: { vi: "Học sinh quan sát đồ thị v – t, giải thích bằng dấu a·v; ghi số liệu từ video; nhóm nhập công thức =(B3-B2)/(A3-A2), phát hiện số liệu 1,52 m/s, dùng SLOPE; viết lí do loại số liệu vào Google Docs.",
+            en: "Ss watch the v–t graph and explain it with the sign of a·v; they record data from the video; groups type the formula =(B3-B2)/(A3-A2), spot the value 1.52 m/s and use SLOPE; they write the reason for removing that value in Google Docs.",
+            noi: [["Is your group doing okay? Do you need any help with the spreadsheet?", "Nhóm em làm ổn chứ? Có cần giúp gì với bảng tính không?"]] },
+          baoCao: { vi: "Nhóm báo cáo gia tốc tìm được (có và không có số liệu lạ); chọn đáp án câu hỏi nhanh; học sinh đọc kĩ năng số mình cần cải thiện.",
+            en: "Groups report the acceleration with and without the strange value; they answer the quick question; Ss read out one digital skill they need to improve.",
+            noi: [["What acceleration did you get? Why did you remove that value?", "Các em tìm được gia tốc bao nhiêu? Vì sao loại số liệu đó?"]] },
+          ketLuan: { vi: "GV chốt: chỉ loại số liệu khi có lí do rõ ràng, không sửa số liệu để có kết quả đẹp; gia tốc là độ dốc của đồ thị v – t (học kĩ ở Bài 9). Báo cáo nhóm hoàn thành ở nhà. Không có mạng: chép bảng lên bảng phụ, tính bằng máy tính cầm tay.",
+            en: "T concludes: remove a data point only with a clear reason, never change data to get a nice result; acceleration is the gradient of the v–t graph (Lesson 9). Groups finish the report at home. Without Internet: copy the table on the board and use calculators.",
+            noi: [["We only remove a value when we have a clear reason. Be honest with your data.", "Chỉ loại số liệu khi có lí do rõ ràng. Hãy trung thực với số liệu."]] }
         } },
-      { ten: { vi: "Tích hợp AI: AI điều chỉnh gia tốc của xe thông minh", en: "AI controls the acceleration of smart vehicles" }, slide: [13, 13], tiet: 2,
+      { ten: { vi: "Tích hợp AI: AI điều chỉnh gia tốc của xe thông minh", en: "AI controls the acceleration of smart vehicles" }, slide: [14, 14], tiet: 2,
         mucTieu: { vi: "Tìm hiểu ứng dụng AI giám sát, điều chỉnh gia tốc của phương tiện giao thông thông minh; hiểu quy trình huấn luyện AI nhận diện nhanh dần/chậm dần (NLc); đánh giá trách nhiệm giải trình khi AI quyết định (NLb).", en: "Learn how AI monitors and controls vehicle acceleration; understand how an AI is trained to recognise speeding up and slowing down (NLc); discuss accountability (NLb)." },
         noiDung: { vi: "Ga tự động thích ứng (ACC), phanh khẩn cấp tự động (AEB, ví dụ 20 m/s, −8 m/s² → 2,5 s); quy trình thu dữ liệu – gắn nhãn – huấn luyện – kiểm thử; đoạn chương trình Python tính a và nhận diện trạng thái.", en: "ACC, AEB (20 m/s, −8 m/s² → 2.5 s); collect – label – train – test; a short Python program." },
         sanPham: { vi: "Kết quả chương trình −4.0 “cham dan”; câu trả lời thảo luận về trách nhiệm khi xe tự phanh gây tai nạn.", en: "The program output −4.0 “cham dan”; the class discussion on responsibility." },
         toChuc: {
-          chuyenGiao: "GV giới thiệu ACC, AEB và quy trình huấn luyện AI (slide 13); giao học sinh “chạy tay” chương trình và thảo luận cặp câu hỏi “Ai chịu trách nhiệm?”.",
-          thucHien: "Học sinh tính a = (12 − 20)/2, xét dấu a·v; lớp có máy tính thử đổi v0, v, dt (kể cả v âm); thảo luận cặp 2 phút.",
-          baoCao: "Một học sinh đọc kết quả chương trình; 2–3 cặp nêu ý kiến, lớp chọn đáp án câu hỏi nhanh.",
-          ketLuan: "GV chốt: AI giúp điều chỉnh gia tốc an toàn hơn nhưng có thể sai; người lái và nhà sản xuất phải chịu trách nhiệm giải trình (7 phút)."
+          chuyenGiao: { vi: "GV giới thiệu ACC, AEB và quy trình huấn luyện AI (slide 14); giao học sinh “chạy tay” chương trình và thảo luận cặp câu hỏi “Ai chịu trách nhiệm?”.",
+            en: "T introduces ACC, AEB and how an AI is trained (slide 14); Ss run the program by hand and discuss in pairs “Who is responsible?”.",
+            noi: [["Read the program and work out the output by hand.", "Đọc chương trình và tự tính kết quả in ra."], ["Discuss in pairs: if a self-driving car brakes and causes an accident, who is responsible?", "Thảo luận cặp: nếu xe tự lái phanh gây tai nạn thì ai chịu trách nhiệm?"]] },
+          thucHien: { vi: "Học sinh tính a = (12 − 20)/2, xét dấu a·v; lớp có máy tính thử đổi v0, v, dt (kể cả v âm); thảo luận cặp 2 phút.",
+            en: "Ss calculate a = (12 − 20)/2 and check the sign of a·v; classes with computers try other values of v0, v and dt (including negative v); pairs discuss for 2 minutes." },
+          baoCao: { vi: "Một học sinh đọc kết quả chương trình; 2–3 cặp nêu ý kiến, lớp chọn đáp án câu hỏi nhanh.",
+            en: "One S reads the output of the program; 2–3 pairs share their opinions; the class answers the quick question.",
+            noi: [["What does the program print? Is the car speeding up or slowing down?", "Chương trình in ra gì? Xe đang nhanh dần hay chậm dần?"]] },
+          ketLuan: { vi: "GV chốt: AI giúp điều chỉnh gia tốc an toàn hơn nhưng có thể sai; người lái và nhà sản xuất phải chịu trách nhiệm giải trình.",
+            en: "T concludes: AI helps control acceleration more safely, but it can make mistakes; drivers and manufacturers remain accountable.",
+            noi: [["AI can help, but people are still responsible.", "AI có thể giúp, nhưng con người vẫn phải chịu trách nhiệm."]] }
         } },
-      { ten: { vi: "Luyện tập: Phiếu số 4 và trò chơi hộp quà", en: "Practice: Worksheet 4 and mystery boxes" }, slide: [14, 17], tiet: 2,
+      { ten: { vi: "Luyện tập: Phiếu số 4 và trò chơi hộp quà", en: "Practice: Worksheet 4 and mystery boxes" }, slide: [15, 18], tiet: 2,
         mucTieu: { vi: "Giải bài toán gia tốc trong các tình huống chuyển động thẳng biến đổi; tính gia tốc từ đồ thị v – t; củng cố tiêu chí a·v.", en: "Solve acceleration problems; find acceleration from a v–t graph; practise the a·v rule." },
         noiDung: { vi: "Câu 1: ô tô trên 4 đoạn (Hình 8.1); Câu 2: con báo; Câu 3: ô tô thể thao (Hình 8.2); hộp quà 8 hộp.", en: "Q1: the car on 4 segments (Figure 8.1); Q2: the cheetah; Q3: the sports car (Figure 8.2); 8 mystery boxes." },
         sanPham: { vi: "Câu 1: 1,39; 2,22; 2,78; −5,28 m/s²; Câu 2: −7 m/s²; Câu 3: 5; 0; −2,5; −2,5 m/s² (đoạn cuối chạy về phía Nam, nhanh dần); điểm các đội.", en: "Q1: 1.39; 2.22; 2.78; −5.28 m/s²; Q2: −7 m/s²; Q3: 5; 0; −2.5; −2.5 m/s² (last part: south, speeding up); team scores." },
         toChuc: {
-          chuyenGiao: "GV phát Phiếu số 4: câu 1 mỗi nhóm một đoạn (slide 14, 7 phút), câu 2 cá nhân (slide 15, 3 phút), câu 3 theo cặp (slide 16, 6 phút); tổ chức hộp quà 2 đội (slide 17, 5 phút).",
-          thucHien: "Học sinh đổi km/h ra m/s, tính a, làm tròn hai chữ số thập phân; đọc đồ thị v – t; các đội chọn hộp, bàn 20 giây và trả lời.",
-          baoCao: "Đại diện nhóm điền bảng câu 1 trên bảng; một học sinh trình bày câu 3d; đội trả lời hộp quà bằng tiếng Anh được thêm điểm.",
-          ketLuan: "GV sửa lỗi thường gặp: quên đổi đơn vị, quên dấu “−” khi chậm dần, kết luận chậm dần chỉ vì a < 0 (21 phút)."
+          chuyenGiao: { vi: "GV phát Phiếu số 4: câu 1 mỗi nhóm một đoạn (slide 15, 7 phút), câu 2 cá nhân (slide 16, 3 phút), câu 3 theo cặp (slide 17, 6 phút); tổ chức hộp quà 2 đội (slide 18, 5 phút).",
+            en: "T gives out Worksheet 4: question 1, one segment per group (slide 15, 7 minutes); question 2, individually (slide 16, 3 minutes); question 3, in pairs (slide 17, 6 minutes); then the mystery-box game for 2 teams (slide 18, 5 minutes).",
+            noi: [["Take out Worksheet 4 and look at question 1. Each group does one segment.", "Lấy Phiếu số 4, xem câu 1. Mỗi nhóm làm một đoạn."], ["Show the formula, the substitution, the answer and the unit.", "Viết công thức, thay số, đáp số và đơn vị."]] },
+          thucHien: { vi: "Học sinh đổi km/h ra m/s, tính a, làm tròn hai chữ số thập phân; đọc đồ thị v – t; các đội chọn hộp, bàn 20 giây và trả lời.",
+            en: "Ss convert km/h to m/s, calculate a and round to two decimal places; they read the v–t graph; the teams choose a box, discuss for 20 seconds and answer.",
+            noi: [["One minute left.", "Còn một phút."]] },
+          baoCao: { vi: "Đại diện nhóm điền bảng câu 1 trên bảng; một học sinh trình bày câu 3d; đội trả lời hộp quà bằng tiếng Anh được thêm điểm.",
+            en: "Group representatives fill in the table for question 1 on the board; one S presents question 3d; teams answering the box questions in English get extra points.",
+            noi: [["Come to the board and write your answer, please.", "Em lên bảng viết câu trả lời nhé."], ["Almost right – check your units.", "Gần đúng rồi – kiểm tra lại đơn vị."]] },
+          ketLuan: { vi: "GV sửa lỗi thường gặp: quên đổi đơn vị, quên dấu “−” khi chậm dần, kết luận chậm dần chỉ vì a < 0.",
+            en: "T corrects common mistakes: forgetting to convert units, forgetting the minus sign when slowing down, and deciding “slowing down” only because a < 0.",
+            noi: [["Be careful: a negative acceleration does not always mean slowing down.", "Cẩn thận: gia tốc âm không phải lúc nào cũng là chậm dần."]] }
         } },
-      { ten: { vi: "Vận dụng: chuyển động có gia tốc quanh em, an toàn giao thông", en: "Real life: accelerated motion and road safety" }, slide: [18, 18], tiet: 2,
+      { ten: { vi: "Vận dụng: chuyển động có gia tốc quanh em, an toàn giao thông", en: "Real life: accelerated motion and road safety" }, slide: [19, 19], tiet: 2,
         mucTieu: { vi: "Giải thích hiện tượng thực tế bằng khái niệm gia tốc; ý thức an toàn giao thông.", en: "Explain real situations with acceleration; think about road safety." },
         noiDung: { vi: "Xe máy dừng đèn đỏ, ô tô bắt đầu di chuyển; thời gian dừng xe phụ thuộc vận tốc; câu hỏi hai xe hãm phanh.", en: "A motorbike at a red light, a car starting; stopping time and speed; the two braking cars." },
         sanPham: { vi: "Câu trả lời “gấp đôi” (2 s và 4 s); ví dụ thực tế của học sinh.", en: "The answer “twice as long” (2 s and 4 s); students' examples." },
         toChuc: {
-          chuyenGiao: "GV nêu hai ví dụ, yêu cầu học sinh giải thích chiều của a⃗ so với v⃗ và trả lời câu hỏi hai xe (slide 18).",
-          thucHien: "Học sinh thảo luận cặp 1 phút, kể cho bạn một ví dụ bằng tiếng Anh.",
-          baoCao: "Một số học sinh trả lời; lớp chọn đáp án.",
-          ketLuan: "GV chốt: xe càng nhanh càng cần nhiều thời gian để dừng – giữ khoảng cách an toàn, không chạy quá tốc độ (4 phút)."
+          chuyenGiao: { vi: "GV nêu hai ví dụ, yêu cầu học sinh giải thích chiều của a⃗ so với v⃗ và trả lời câu hỏi hai xe (slide 19).",
+            en: "T gives two examples and asks Ss to explain the direction of a⃗ compared with v⃗ and to answer the two-car question (slide 19).",
+            noi: [["A motorbike stops at a red light. Is the acceleration in the same direction as the velocity?", "Xe máy dừng ở đèn đỏ. Gia tốc có cùng chiều với vận tốc không?"]] },
+          thucHien: { vi: "Học sinh thảo luận cặp 1 phút, kể cho bạn một ví dụ bằng tiếng Anh.",
+            en: "Ss discuss in pairs for 1 minute and tell their partner one example in English.",
+            noi: [["Tell your partner one example in English.", "Kể cho bạn bên cạnh một ví dụ bằng tiếng Anh."]] },
+          baoCao: { vi: "Một số học sinh trả lời; lớp chọn đáp án.",
+            en: "Some Ss answer; the class chooses the answer.",
+            noi: [["Which car needs more time to stop? How do you know?", "Xe nào cần nhiều thời gian hơn để dừng? Vì sao em biết?"]] },
+          ketLuan: { vi: "GV chốt: xe càng nhanh càng cần nhiều thời gian để dừng – giữ khoảng cách an toàn, không chạy quá tốc độ.",
+            en: "T concludes: the faster a vehicle moves, the longer it takes to stop – keep a safe distance and do not speed.",
+            noi: [["Keep a safe distance and never drive too fast.", "Giữ khoảng cách an toàn và không chạy quá nhanh."]] }
         } },
-      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [19, 22], tiet: 2,
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [20, 23], tiet: 2,
         mucTieu: { vi: "Hệ thống kiến thức, từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.", en: "Sum up knowledge and vocabulary; quick check; give homework." },
         noiDung: { vi: "Ghép thẻ Anh – Việt; Đúng hay sai (thêm); ghi nhớ; bài về nhà (ô tô 36 → 72 km/h trong 5 s), báo cáo nhóm, tìm hiểu hệ thống AI hỗ trợ lái xe.", en: "Matching cards; True or false (extra); key points; homework (36 → 72 km/h in 5 s), group report, an AI driver-assistance system." },
         sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ; tiết sau nộp báo cáo nhóm và đáp số 2 m/s².", en: "Game results; homework written down; next lesson: the group report and the answer 2 m/s²." },
         toChuc: {
-          chuyenGiao: "GV tổ chức ghép thẻ (slide 19, 3 phút); còn giờ thì chơi Đúng hay sai (slide 20); chiếu phần tổng kết (slide 21).",
-          thucHien: "Mỗi đội cử một bạn lên ghép và đọc to từ tiếng Anh; cả lớp giơ thẻ ✔/✘ và sửa câu sai bằng tiếng Anh.",
-          baoCao: "Đội nhanh, đúng được khen; học sinh đọc to các ý ghi nhớ.",
-          ketLuan: "GV tổng kết, giao bài về nhà, dặn đọc trước Bài 9. Chuyển động thẳng biến đổi đều; chào lớp (slide 22, 2 phút)."
+          chuyenGiao: { vi: "GV tổ chức ghép thẻ để kiểm tra nhanh từ vựng (slide 20, 3 phút); còn giờ thì chơi Đúng hay sai (slide 21); chiếu phần tổng kết và phiếu ra lớp (slide 22).",
+            en: "T runs the card-matching game as a quick vocabulary check (slide 20, 3 minutes); if there is time, the True-or-false game (slide 21); T shows the summary and the exit ticket (slide 22).",
+            noi: [["Let's check the key words. Match the English words with their meanings.", "Cùng kiểm tra từ khoá. Ghép từ tiếng Anh với nghĩa."]] },
+          thucHien: { vi: "Mỗi đội cử một bạn lên ghép và đọc to từ tiếng Anh; cả lớp giơ thẻ ✔/✘ và sửa câu sai bằng tiếng Anh; học sinh viết phiếu ra lớp.",
+            en: "Each team sends one S to match the cards and read the English words aloud; the class holds up ✔/✘ cards and corrects the false statements in English; Ss write the exit ticket.",
+            noi: [["Thumbs up if you agree, thumbs down if you don't.", "Giơ ngón cái lên nếu đồng ý, chúc xuống nếu không."]] },
+          baoCao: { vi: "Đội nhanh, đúng được khen; học sinh đọc to các ý ghi nhớ; nộp phiếu ra lớp.",
+            en: "The fastest correct team is praised; Ss read the key points aloud and hand in the exit ticket.",
+            noi: [["What are the three key ideas of today's lesson?", "Ba ý chính của bài hôm nay là gì?"]] },
+          ketLuan: { vi: "GV tổng kết, giao bài về nhà, dặn đọc trước Bài 9. Chuyển động thẳng biến đổi đều; chào lớp (slide 23).",
+            en: "T sums up, gives homework and asks Ss to read Lesson 9 (uniformly accelerated motion) before the next lesson; T says goodbye (slide 23).",
+            noi: [["To sum up, acceleration tells us how fast the velocity changes.", "Tóm lại, gia tốc cho biết vận tốc thay đổi nhanh hay chậm."], ["For homework, please do the exercise on the slide. See you next time.", "Về nhà làm bài tập trên slide. Hẹn gặp lại."]] }
         } }
     ]
   },
@@ -153,7 +301,7 @@ window.BAI_GIANG = {
         ["Take out your notebooks and a calculator.", "Các em lấy vở và máy tính cầm tay ra."]
       ],
       tu: [["acceleration", "/əkˌseləˈreɪʃn/", "gia tốc"], ["non-uniform motion", "/ˌnɒn ˈjuːnɪfɔːm ˈməʊʃn/", "chuyển động biến đổi"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 7). Tiết 1: khởi động (hộp quà ôn Bài 5), I. Chuyển động biến đổi, II. Gia tốc (Phiếu số 1, khái niệm, đơn vị, nhanh dần – chậm dần, Phiếu số 3) (slide 1–10). Tiết 2: hoạt động năng lực số (số liệu cảm biến, bảng tính nhóm), tích hợp AI (xe thông minh), luyện tập Phiếu số 4, hộp quà, vận dụng, củng cố (slide 11–21; slide 11 là góc thí nghiệm, phần thêm). Slide bóng đập tường và Đúng/Sai là phần thêm. Tiến trình bám theo PowerPoint của thầy (I. Chuyển động biến đổi – II. Gia tốc – III. Luyện tập, vận dụng)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 7). Tiết 1: khởi động (hộp quà ôn Bài 5), I. Chuyển động biến đổi, II. Gia tốc (Phiếu số 1, khái niệm, đơn vị, nhanh dần – chậm dần, Phiếu số 3) (slide 1–11). Tiết 2: hoạt động năng lực số (số liệu cảm biến, bảng tính nhóm), tích hợp AI (xe thông minh), luyện tập Phiếu số 4, hộp quà, vận dụng, củng cố (slide 12–22; slide 12 là góc thí nghiệm, phần thêm). Slide bóng đập tường và Đúng/Sai là phần thêm. Tiến trình bám theo PowerPoint của thầy (I. Chuyển động biến đổi – II. Gia tốc – III. Luyện tập, vận dụng)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -185,7 +333,7 @@ window.BAI_GIANG = {
 
     /* ===== 3. Năng lực số và AI ===== */
     {
-      phut: 2,
+      phut: 1,
       hd: { vi: "Năng lực số và AI · Digital skills and AI", en: "Digital skills and AI" },
       tieu: { vi: "Năng lực số và AI trong bài", en: "Digital skills and AI in this lesson" },
       khoi: [
@@ -207,12 +355,49 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Have you heard of cars that can brake by themselves?", "Em đã nghe về ô tô tự phanh được chưa?", "Free answer – automatic emergency braking (phanh khẩn cấp tự động)."]],
       tu: [["sensor", "/ˈsensə(r)/", "cảm biến"], ["reliable", "/rɪˈlaɪəbl/", "đáng tin cậy"], ["accountability", "/əˌkaʊntəˈbɪləti/", "trách nhiệm giải trình"], ["self-driving", "/ˌself ˈdraɪvɪŋ/", "tự hành, tự lái"]],
-      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 12 (số liệu cảm biến, bảng tính nhóm, tự đánh giá) và slide 13 (AI trên xe thông minh)."
+      meo: "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 13 (số liệu cảm biến, bảng tính nhóm, tự đánh giá) và slide 14 (AI trên xe thông minh)."
+    },
+
+    /* ===== 4. Từ vựng của bài (theo bảng từ vựng tài liệu Bộ GD&ĐT) ===== */
+    {
+      phut: 4,
+      hd: { vi: "Từ vựng · Vocabulary", en: "Vocabulary" },
+      tieu: { vi: "Từ vựng của bài – đọc thầm cột “Dùng trong câu”", en: "Key words of the lesson – read the “Word in context” column" },
+      khoi: [
+        { bang: {
+          dau: [{ vi: "Từ khoá", en: "Key word(s)" }, { vi: "Nghĩa", en: "Meaning" }, { vi: "Dùng trong câu", en: "Word in context" }],
+          hang: [
+            ["non-uniform motion", "chuyển động biến đổi", "Motion in which the velocity changes over time is called non-uniform motion."],
+            ["uniform motion", "chuyển động thẳng đều", "In uniform motion, an object's velocity remains constant in both magnitude and direction."],
+            ["acceleration", "gia tốc", "A cyclist increases his velocity from 5 m/s to 15 m/s in 4 s, so his acceleration is 2.5 m/s²."],
+            ["speed up", "chuyển động nhanh dần", "The car is speeding up as it pulls away from the traffic light."],
+            ["slow down", "chuyển động chậm dần", "The cart is slowing down as it approaches the wall at the end of the track."],
+            ["change in velocity", "độ biến thiên vận tốc", "The change in velocity is the final velocity minus the initial velocity."],
+            ["in the same direction as / opposite to", "cùng chiều với / ngược chiều với", "When the acceleration points in the same direction as the velocity, the object speeds up."],
+            ["average acceleration", "gia tốc trung bình", "Average acceleration is the change in velocity divided by the total time taken for that change."],
+            ["instantaneous acceleration", "gia tốc tức thời", "Instantaneous acceleration is the acceleration of an object at a particular instant."]
+          ]
+        } },
+        { ghiNho: [
+          { vi: "Mẫu câu: “Vật chuyển động nhanh dần vì gia tốc cùng chiều với vận tốc.”", en: "Useful language: “The object speeds up because the acceleration is in the same direction as the velocity.”" },
+          { vi: "Mẫu câu: “Gia tốc bằng độ biến thiên vận tốc chia cho thời gian.”", en: "Useful language: “The acceleration equals the change in velocity divided by the time taken.”" },
+          { vi: "Mẫu câu: “Gia tốc của xe là … mét trên giây bình phương.”", en: "Useful language: “The acceleration of the car is … metres per second squared.”" }
+        ] }
+      ],
+      giang: [
+        ["Here is the vocabulary list for today. Take two minutes to read the “Word in context” column silently.", "Đây là bảng từ vựng của bài hôm nay. Các em đọc thầm cột “Dùng trong câu” trong hai phút."],
+        ["Listen and repeat: acceleration, instantaneous acceleration, non-uniform motion.", "Nghe và nhắc lại: acceleration, instantaneous acceleration, non-uniform motion."],
+        ["You don't have to learn them by heart now. The list stays on the screen and on your desk for the whole lesson.", "Các em chưa cần học thuộc. Bảng từ sẽ ở trên màn hình và trên bàn suốt tiết học."]
+      ],
+      hoiGV: [["Which word means “gia tốc”?", "Từ nào có nghĩa là “gia tốc”?", "Acceleration."], ["Is a car leaving a traffic light speeding up or slowing down?", "Ô tô rời đèn giao thông đang nhanh dần hay chậm dần?", "It is speeding up (nhanh dần)."]],
+      lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
+      tu: [["acceleration", "/əkˌseləˈreɪʃn/", "gia tốc"], ["instantaneous", "/ˌɪnstənˈteɪniəs/", "tức thời"], ["non-uniform motion", "/ˌnɒn ˈjuːnɪfɔːm ˈməʊʃn/", "chuyển động biến đổi"], ["opposite to", "/ˈɒpəzɪt tə/", "ngược chiều với"]],
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (acceleration, instantaneous); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 20). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 4 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất."
     },
 
     /* ===== 4. Khởi động: hộp quà (thay vòng quay may mắn) ===== */
     {
-      phut: 7,
+      phut: 4,
       hd: { vi: "Khởi động · Warm-up", en: "Warm-up" },
       tieu: { vi: "Trò chơi: Hộp quà may mắn – ôn Bài 5", en: "Game: Lucky boxes – review Lesson 5" },
       khoi: [
@@ -244,7 +429,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""], ["Can the other team answer?", "Đội bạn trả lời được không?", ""]],
       lenh: [["Let's divide the class into two teams.", "Cả lớp chia thành hai đội."], ["Send one student to the board.", "Cử một bạn lên bảng."]],
       tu: [["lucky box", "/ˈlʌki bɒks/", "hộp may mắn"], ["instantaneous velocity", "/ˌɪnstənˈteɪniəs vəˈlɒsəti/", "vận tốc tức thời"]],
-      meo: "Theo PowerPoint của thầy, trò “Vòng quay may mắn” (2 nhóm, 9 ô, 3 ô “Chúc mừng em là người may mắn”; 5 câu hỏi ôn Bài 5). Ở đây chuyển thành 8 hộp quà (5 câu của PowerPoint + 3 hộp may mắn). Chuyển ý: “Vận tốc tức thời có thể thay đổi theo thời gian – vậy thay đổi nhanh hay chậm?” → vào bài."
+      meo: "Theo PowerPoint của thầy, trò “Vòng quay may mắn” (2 nhóm, 9 ô, 3 ô “Chúc mừng em là người may mắn”; 5 câu hỏi ôn Bài 5). Ở đây chuyển thành 8 hộp quà (5 câu của PowerPoint + 3 hộp may mắn). Chuyển ý: “Vận tốc tức thời có thể thay đổi theo thời gian – vậy thay đổi nhanh hay chậm?” → vào bài. Rà soát theo tài liệu tập huấn (13/12/2026): giảm còn 4 phút để dành 4 phút cho slide từ vựng – mở khoảng 5 hộp (3 câu hỏi, 2 hộp may mắn) rồi chuyển ý."
     },
 
     /* ===== 5. I. Chuyển động biến đổi ===== */
@@ -499,7 +684,7 @@ window.BAI_GIANG = {
         ["Write down the two velocities and the time from the video.", "Ghi hai vận tốc và thời gian từ video."]
       ],
       tu: [["light gate", "/laɪt ɡeɪt/", "cổng quang (điện)"], ["ramp", "/ræmp/", "máng nghiêng"], ["trolley", "/ˈtrɒli/", "xe lăn (thí nghiệm)"], ["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"]],
-      meo: "Slide thêm (đầu tiết 2) để học sinh thấy gia tốc “thật” và kiểm chứng tiêu chí a·v (Phụ lục I: phân biệt nhanh dần, chậm dần dựa vào tích a·v; thực hiện thí nghiệm hoặc dùng số liệu để tính gia tốc). Video xe lăn và cổng quang dẫn sang hoạt động số liệu cảm biến (slide 12). Đã tính: (0 − 10) : (−2) = 5 s. Cần mạng: mô phỏng mở tab mới, video bấm “▶ Mở ngay trên slide”. Không có mạng: thả viên bi lăn trên máng nghiêng, bấm giờ qua hai mốc. Số trên video do thiết bị đo hiển thị – học sinh tự đọc và tính, giáo viên xem trước video để có đáp số.",
+      meo: "Slide thêm (đầu tiết 2) để học sinh thấy gia tốc “thật” và kiểm chứng tiêu chí a·v (Phụ lục I: phân biệt nhanh dần, chậm dần dựa vào tích a·v; thực hiện thí nghiệm hoặc dùng số liệu để tính gia tốc). Video xe lăn và cổng quang dẫn sang hoạt động số liệu cảm biến (slide 13). Đã tính: (0 − 10) : (−2) = 5 s. Cần mạng: mô phỏng mở tab mới, video bấm “▶ Mở ngay trên slide”. Không có mạng: thả viên bi lăn trên máng nghiêng, bấm giờ qua hai mốc. Số trên video do thiết bị đo hiển thị – học sinh tự đọc và tính, giáo viên xem trước video để có đáp số.",
       them: true
     },
 
@@ -818,7 +1003,7 @@ window.BAI_GIANG = {
         ] },
         { p: { vi: "**Về nhà:**", en: "**Homework:**" } },
         { ds: [
-          { vi: "Hoàn thành báo cáo nhóm (bảng tính + Google Docs) về số liệu cảm biến; ghi kĩ năng số cần cải thiện (slide 12).", en: "Finish your group report (spreadsheet + Google Docs) on the sensor data; write the digital skill you need to improve (slide 11)." },
+          { vi: "Hoàn thành báo cáo nhóm (bảng tính + Google Docs) về số liệu cảm biến; ghi kĩ năng số cần cải thiện (slide 13).", en: "Finish your group report (spreadsheet + Google Docs) on the sensor data; write the digital skill you need to improve (slide 12)." },
           { vi: "Một ô tô đang chạy 36 km/h thì tăng tốc, sau 5 s đạt 72 km/h. Tính gia tốc. (Đáp số: 2 m/s²)", en: "A car at 36 km/h speeds up and reaches 72 km/h after 5 s. Find its acceleration. (Answer: 2 m/s²)" },
           { vi: "Tìm hiểu thêm: một hệ thống hỗ trợ lái xe dùng AI điều chỉnh gia tốc; viết 3 câu về lợi ích và rủi ro.", en: "Find out about one driver-assistance system that uses AI to control acceleration; write 3 sentences on its benefits and risks." },
           { vi: "Đọc trước Bài 9. Chuyển động thẳng biến đổi đều.", en: "Read Lesson 9. Uniformly accelerated linear motion." }

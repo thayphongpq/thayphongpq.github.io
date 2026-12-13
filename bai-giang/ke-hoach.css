@@ -39,3 +39,21 @@ body.chi-anh td.vi:hover { color: #14263a; }
   .en { color: #1d3c9e; }
   body.chi-anh td.vi { color: #14263a; }
 }
+.giua { text-align: center; }
+.ten-bai { font-weight: 700; font-size: 16px; margin: 4px 0; }
+.muc-do { background: #eef6ff; border-left: 3px solid #1d4ed8; padding: 4px 10px; margin: 8px 0; font-size: 14px; }
+table.to-chuc td { width: 50%; }
+.ten-buoc { font-weight: 700; color: #0b5e5a; margin-top: 6px; }
+.noi { margin: 2px 0 2px 10px; font-style: italic; }
+.tom-tat { border: 1.5px solid #14263a; padding: 4px 10px; margin: 6px 0; }
+.vi-du { margin: 6px 0; }
+.buoc-giai { margin: 2px 0 2px 14px; }
+.cau-hoi > li { margin: 6px 0; }
+.loai { font-size: 12px; color: #5b6877; }
+ol.abcd { list-style: upper-alpha; }
+.cho-viet { border-bottom: 1px dotted #9aa7b4; height: 3.2em; margin: 2px 0 6px; }
+table.tu-vung td:nth-child(1) { width: 32px; }
+body.ban-hs .loa { display: none; }
+body.chi-anh div.vi, body.chi-anh .noi .vi { color: transparent; }
+body.chi-anh div.vi:hover { color: #14263a; }
+@media print { body.chi-anh div.vi { color: #14263a; } }

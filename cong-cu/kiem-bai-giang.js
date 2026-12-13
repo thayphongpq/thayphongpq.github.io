@@ -96,9 +96,46 @@ for (const f of process.argv.slice(2)) {
       ["ten","mucTieu","noiDung","sanPham"].forEach(x => cap(h[x], nn + "." + x, true));
       if (!Array.isArray(h.slide) || h.slide.length !== 2 || !(h.slide[0] >= 1 && h.slide[1] >= h.slide[0] && h.slide[1] <= ns)) loi.push(nn + ".slide cần [từ, đến] trong 1.." + ns);
       else { if (h.slide[0] !== truoc + 1 && i > 0) canh.push(nn + ": slide không nối tiếp hoạt động trước (" + truoc + " → " + h.slide[0] + ")"); truoc = h.slide[1]; }
-      if (!h.toChuc || ["chuyenGiao","thucHien","baoCao","ketLuan"].some(x => typeof h.toChuc[x] !== "string" || !h.toChuc[x].trim())) loi.push(nn + ".toChuc cần đủ chuyenGiao, thucHien, baoCao, ketLuan");
+      if (!h.toChuc) loi.push(nn + ".toChuc thiếu");
+      else ["chuyenGiao","thucHien","baoCao","ketLuan"].forEach(x => {
+        const v = h.toChuc[x], q = nn + ".toChuc." + x;
+        if (typeof v === "string") { if (!v.trim()) loi.push(q + ": rỗng"); else if (K.clil) canh.push(q + ": chưa có bản tiếng Anh (en)"); return; }
+        cap(v, q, true);
+        if (v && v.noi) { if (!Array.isArray(v.noi)) loi.push(q + ".noi cần mảng"); else v.noi.forEach((c, j) => { if (!Array.isArray(c) || c.length !== 2 || !c[0] || !c[1]) loi.push(q + ".noi[" + j + "] cần [en, vi]"); }); }
+      });
       if (h.tiet != null && !Number.isInteger(h.tiet)) loi.push(nn + ".tiet phải là số nguyên");
     });
+    // Theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT): bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá tách vật lí / tiếng Anh
+    const C = K.clil;
+    if (!C) canh.push("khbd chưa có clil (bảng từ vựng, phiếu bài tập theo tài liệu tập huấn)");
+    else {
+      cap(C.mucDo, "clil.mucDo", true);
+      if (!Array.isArray(C.tuVung) || C.tuVung.length < 5) loi.push("clil.tuVung cần ≥ 5 từ");
+      else C.tuVung.forEach((t, i) => { ["tu","nghia","cau"].forEach(x => { if (typeof t[x] !== "string" || !t[x].trim()) loi.push("clil.tuVung[" + i + "]." + x + " thiếu"); }); if (!t.am) canh.push("clil.tuVung[" + i + "] chưa có phiên âm"); });
+      const NN = C.ngonNgu || {};
+      if (!Array.isArray(NN.for) || NN.for.length < 2) loi.push("clil.ngonNgu.for cần ≥ 2 chức năng ngôn ngữ");
+      else NN.for.forEach((x, i) => { cap(x.chucNang, "clil.ngonNgu.for[" + i + "].chucNang", true); if (!Array.isArray(x.mau) || !x.mau.length) loi.push("clil.ngonNgu.for[" + i + "].mau cần mẫu câu"); });
+      cap(NN.through, "clil.ngonNgu.through", true);
+      ["content","communication","cognition","culture"].forEach(x => cap((C.c4 || {})[x], "clil.c4." + x, true));
+      const P = C.phieu || {};
+      if (!Array.isArray(P.tomTat) || !P.tomTat.length) loi.push("clil.phieu.tomTat thiếu");
+      if (!P.viDu || !P.viDu.de || !Array.isArray(P.viDu.buoc) || P.viDu.buoc.length < 2) loi.push("clil.phieu.viDu cần de và các bước giải");
+      const loaiOK = ["chon","dungSai","ghep","dien","giaiThich","tinh"];
+      if (!Array.isArray(P.cau) || P.cau.length < 4) loi.push("clil.phieu.cau cần ≥ 4 câu");
+      else P.cau.forEach((c, i) => {
+        const q = "clil.phieu.cau[" + i + "]";
+        if (!loaiOK.includes(c.loai)) loi.push(q + ": loai lạ " + c.loai);
+        if (!c.de || !c.dap) loi.push(q + " cần de và dap");
+        if (c.loai === "chon" && (!Array.isArray(c.chon) || c.chon.length < 3 || !(c.dung >= 0 && c.dung < c.chon.length))) loi.push(q + ": trắc nghiệm cần chon và dung");
+        if (c.loai === "dungSai" && (!Array.isArray(c.y) || c.y.some(y => !y.en || typeof y.dung !== "boolean"))) loi.push(q + ": đúng/sai cần y[{en,dung}]");
+        if (c.loai === "ghep" && (!Array.isArray(c.cap) || c.cap.some(x => !Array.isArray(x) || x.length !== 2))) loi.push(q + ": nối cột cần cap[[trái, phải]]");
+      });
+      if (P.cau && new Set(P.cau.map(c => c.loai)).size < 3) canh.push("clil.phieu: nên có ≥ 3 dạng câu hỏi");
+      (C.docCongThuc || []).forEach((r, i) => { if (!Array.isArray(r) || r.length < 2) loi.push("clil.docCongThuc[" + i + "] cần [công thức, cách đọc, ý nghĩa]"); });
+      const DG = C.danhGia || {};
+      ["vatLi","ngonNgu","exit"].forEach(x => { if (!Array.isArray(DG[x]) || !DG[x].length) loi.push("clil.danhGia." + x + " thiếu"); else DG[x].forEach((t, i) => cap(t, "clil.danhGia." + x + "[" + i + "]", true)); });
+      if (!(BG.slides || []).some(s => s.hd && /Từ vựng/.test(s.hd.vi || ""))) canh.push("chưa có slide Từ vựng · Vocabulary");
+    }
   } else canh.push("chưa có khbd (kế hoạch bài dạy)");
   if (!soTN) canh.push("chưa có khối thiNghiem (mô phỏng / video)");
   // tiếng Việt lọt vào phần en?

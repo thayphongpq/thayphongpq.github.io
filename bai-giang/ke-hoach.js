@@ -2,7 +2,7 @@
    Mở: ke-hoach.html?b=vl10-bai05 . Tệp Word cùng nội dung: khbd/<ma>.docx (tạo bằng cong-cu/tao-khbd.py). */
 (function () {
   "use strict";
-  var ma = (new URLSearchParams(location.search).get("b") || "").trim();
+  var qs = new URLSearchParams(location.search), ma = (qs.get("b") || "").trim(), hs = qs.get("hs") === "1";
   var main = document.getElementById("kh");
   if (!/^vl1[0-2]-bai\d\d$/.test(ma)) { main.textContent = "Thiếu hoặc sai mã bài (ví dụ: ke-hoach.html?b=vl10-bai05)."; return; }
   var lop = ma.slice(2, 4);
@@ -10,10 +10,11 @@
   document.getElementById("day").href = ma + ".html";
   document.getElementById("word").href = "khbd/" + ma + ".docx";
   document.getElementById("word").setAttribute("download", "KHBD-song-ngu-" + ma + ".docx");
+  document.getElementById("phieu").href = "ke-hoach.html?b=" + ma + "&hs=1";
   document.getElementById("in").addEventListener("click", function () { window.print(); });
   document.getElementById("chi-anh").addEventListener("change", function (e) { document.body.classList.toggle("chi-anh", e.target.checked); });
   var sc = document.createElement("script");
-  sc.src = ma + ".js";
+  sc.src = ma + ".js?t=" + new Date().toISOString().slice(0, 10);
   sc.onload = function () { if (window.BAI_GIANG) dung(window.BAI_GIANG); else main.textContent = "Không đọc được bài giảng."; };
   sc.onerror = function () { main.textContent = "Không tải được bài " + ma + "."; };
   document.head.appendChild(sc);
@@ -108,61 +109,171 @@
     cha.appendChild(o);
   }
 
+  // Ô hai ngôn ngữ dạng khối: dòng EN trên, dòng VI dưới
+  function khoi2(t, lop) {
+    var d = tao("div", lop || "");
+    if (typeof t === "string") { chuGiau(t, d); return d; }
+    var a = tao("div", "en"); chuGiau(t.en, a); d.appendChild(a);
+    if (t.vi && t.vi !== t.en) { var b = tao("div", "vi"); chuGiau(t.vi, b); d.appendChild(b); }
+    return d;
+  }
+  function h(the, en, vi) { var e = tao(the); e.appendChild(chuGiau(en, tao("span", "en"))); if (vi) { e.appendChild(document.createTextNode(" – ")); e.appendChild(chuGiau(vi, tao("span", "vi"))); } return e; }
+  function phutHD(S, hd) { var p = 0; for (var i = hd.slide[0] - 1; i <= hd.slide[1] - 1; i++) p += S[i] && !S[i].them && S[i].phut || 0; return p; }
+  var LOAI = { chon: "Multiple choice – Trắc nghiệm", dungSai: "True or false – Đúng/Sai", ghep: "Matching – Nối cột", dien: "Fill in the blanks – Điền khuyết", giaiThich: "Explain – Giải thích", tinh: "Calculate – Tính toán" };
+
+  // Phụ lục 2: phiếu từ vựng; Phụ lục 3: phiếu bài tập (dùng chung cho bản GV và bản HS)
+  function phieuTuVung(C, cha, hs) {
+    var tb = tao("table", "tu-vung"), tr = tao("tr");
+    ["No.", "Key word(s)", "IPA", "Meaning", "Word in context"].forEach(function (d) { tr.appendChild(tao("th", "", d)); }); tb.appendChild(tr);
+    (C.tuVung || []).forEach(function (t, i) {
+      var r = tao("tr"); r.appendChild(tao("td", "", (i + 1) + "."));
+      var a = tao("td", "en"); a.appendChild(tao("b", "", t.tu)); if (!hs) a.appendChild(loa(t.tu)); r.appendChild(a);
+      r.appendChild(tao("td", "chu-nho", t.am || ""));
+      r.appendChild(tao("td", "vi", t.nghia || ""));
+      var c = tao("td", "en"); chuGiau(t.cau || "", c); if (!hs && t.cau) c.appendChild(loa(t.cau)); r.appendChild(c);
+      tb.appendChild(r);
+    });
+    cha.appendChild(tb);
+  }
+  function phieuBaiTap(C, cha, hs) {
+    var P = C.phieu || {};
+    if (P.tomTat && P.tomTat.length) { var bx = tao("div", "tom-tat"); bx.appendChild(tao("b", "", "Summary")); var ul = tao("ul"); P.tomTat.forEach(function (t) { var li = tao("li"); chuGiau(t, li); ul.appendChild(li); }); bx.appendChild(ul); cha.appendChild(bx); }
+    if (P.viDu) {
+      var v = tao("div", "vi-du"); var p = tao("p"); p.appendChild(tao("b", "", "Worked example: ")); chuGiau(P.viDu.de, p); v.appendChild(p);
+      (P.viDu.buoc || []).forEach(function (s) { var q = tao("p", "buoc-giai"); chuGiau(s, q); v.appendChild(q); });
+      cha.appendChild(v);
+    }
+    cha.appendChild(tao("p", "", "Questions"));
+    var ol = tao("ol", "cau-hoi");
+    (P.cau || []).forEach(function (c) {
+      var li = tao("li"); var nhan = tao("span", "loai", "[" + (LOAI[c.loai] || c.loai) + "] "); if (!hs) li.appendChild(nhan);
+      chuGiau(c.de, li);
+      if (c.chon) { var o = tao("ol", "abcd"); c.chon.forEach(function (x, i) { var oi = tao("li"); chuGiau(x, oi); if (!hs && i === c.dung) oi.appendChild(tao("b", "", "  ✔")); o.appendChild(oi); }); li.appendChild(o); }
+      if (c.y) { var tb = tao("table"), tr = tao("tr"); ["", "Statement", "True", "False"].forEach(function (d) { tr.appendChild(tao("th", "", d)); }); tb.appendChild(tr);
+        c.y.forEach(function (y, i) { var r = tao("tr"); r.appendChild(tao("td", "", "abcdefgh"[i])); var td = tao("td"); chuGiau(y.en, td); r.appendChild(td); r.appendChild(tao("td", "", !hs && y.dung ? "✔" : "")); r.appendChild(tao("td", "", !hs && !y.dung ? "✔" : "")); tb.appendChild(r); });
+        li.appendChild(tb); }
+      if (c.cap) { var tb2 = tao("table"); var hang = c.cap.map(function (x) { return x; }); var phai = hs ? hang.map(function (x) { return x[1]; }).sort() : null;
+        hang.forEach(function (x, i) { var r = tao("tr"); var a = tao("td"); chuGiau((i + 1) + ". " + x[0], a); r.appendChild(a); var b = tao("td"); chuGiau("abcdefghij"[i] + ". " + (hs ? phai[i] : x[1]), b); r.appendChild(b); tb2.appendChild(r); });
+        li.appendChild(tb2); }
+      if (hs && (c.loai === "giaiThich" || c.loai === "tinh")) li.appendChild(tao("div", "cho-viet"));
+      ol.appendChild(li);
+    });
+    cha.appendChild(ol);
+    if (!hs) {
+      cha.appendChild(tao("h4", "", "Answer key – Đáp án"));
+      var ol2 = tao("ol"); (P.cau || []).forEach(function (c) { var li = tao("li"); chuGiau(c.dap || "", li); ol2.appendChild(li); }); cha.appendChild(ol2);
+    }
+    if (P.nguon && !hs) cha.appendChild(tao("p", "chu-nho", P.nguon));
+  }
+
+  function banHocSinh(B) {
+    var C = (B.khbd || {}).clil || {};
+    document.title = "Phiếu học tập – " + B.tieuDe.en;
+    document.body.classList.add("ban-hs");
+    main.textContent = "";
+    var dt = tao("div", "dau-trang"); ["Name: ..............................................", "Class: ............", "Date: ..... /..... /.........."].forEach(function (x) { dt.appendChild(tao("div", "", x)); }); main.appendChild(dt);
+    main.appendChild(tao("h1", "", B.tieuDe.en)); main.appendChild(tao("p", "phu", B.tieuDe.vi));
+    main.appendChild(tao("h2", "", "Vocabulary – Từ vựng")); phieuTuVung(C, main, true);
+    var F = (C.ngonNgu || {}).for || [];
+    if (F.length) { main.appendChild(tao("h2", "", "Useful language – Mẫu câu")); var ul = tao("ul"); F.forEach(function (f) { (f.mau || []).forEach(function (m) { var li = tao("li"); chuGiau(m, li); ul.appendChild(li); }); }); main.appendChild(ul); }
+    main.appendChild(tao("h2", "", "Worksheet – Phiếu bài tập")); phieuBaiTap(C, main, true);
+  }
+
   function dung(B) {
-    var K = B.khbd || {}, S = B.slides || [];
+    var K = B.khbd || {}, S = B.slides || [], C = K.clil || {};
     if (!B.khbd) { main.textContent = "Bài này đang được soạn kế hoạch bài dạy, thầy/cô vui lòng quay lại sau."; return; }
+    if (hs) { if (C.phieu) return banHocSinh(B); main.textContent = "Bài này chưa có phiếu học tập."; return; }
     document.title = "KHBD song ngữ – " + B.tieuDe.vi + " – Vật lí " + lop;
     main.textContent = "";
     var dt = tao("div", "dau-trang");
     ["Trường: ..............................................", "Họ và tên giáo viên: ...........................................", "Tổ: ..............................................", "Ngày soạn: ..... /..... /.........."].forEach(function (x) { dt.appendChild(tao("div", "", x)); });
     main.appendChild(dt);
-    main.appendChild(tao("h1", "", "Kế hoạch bài dạy song ngữ"));
-    main.appendChild(tao("p", "phu", "Bilingual lesson plan · Vật lí " + lop + " (Kết nối tri thức với cuộc sống)"));
-    var tb = tao("div"); tb.appendChild(sn(B.tieuDe, "h2"));
-    if (K.thoiLuong) tb.appendChild(tao("p", "", "Thời lượng: " + K.thoiLuong));
+    main.appendChild(tao("h1", "", "Kế hoạch bài dạy song ngữ · Bilingual lesson plan (CLIL)"));
+    main.appendChild(tao("p", "phu", "Vật lí " + lop + " (Kết nối tri thức với cuộc sống) · theo mẫu kế hoạch bài dạy minh hoạ trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT"));
+    var tb = tao("div", "giua"); tb.appendChild(khoi2({ en: B.tieuDe.en.toUpperCase(), vi: B.tieuDe.vi.toUpperCase() }, "ten-bai"));
+    if (K.thoiLuong) tb.appendChild(tao("p", "", "Duration – Thời lượng: " + K.thoiLuong));
     main.appendChild(tb);
+    main.appendChild(tao("p", "chu-nho", "T = Teacher (giáo viên) · S / Ss = Student / Students (học sinh) · » câu giáo viên nói trên lớp (classroom English), dòng dưới là nghĩa tiếng Việt."));
+    if (C.mucDo) { var md = tao("div", "muc-do"); md.appendChild(tao("b", "", "Mức độ dạy bằng tiếng Anh gợi ý – Suggested level")); md.appendChild(khoi2(C.mucDo)); main.appendChild(md); }
 
-    main.appendChild(tao("h2", "", "I. Mục tiêu (Objectives)"));
+    main.appendChild(h("h2", "I. Objectives", "Mục tiêu"));
     S.forEach(function (s) {
       var hd = (s.hd && s.hd.vi) || "";
       if (/^Mục tiêu|^Năng lực số và AI/i.test(hd)) { var d = tao("div"); s.khoi.forEach(function (k) { noiDung(k, d); }); main.appendChild(d); }
     });
     if (K.phamChat) { main.appendChild(tao("h4", "", "Phẩm chất")); var ulp = tao("ul"); K.phamChat.forEach(function (t) { ulp.appendChild(sn(t, "li")); }); main.appendChild(ulp); }
+    var NN = C.ngonNgu;
+    if (NN) {
+      main.appendChild(h("h4", "Language objectives", "Mục tiêu ngôn ngữ"));
+      var p1 = tao("div", "buoc"); p1.appendChild(tao("b", "", "a) Language of learning (thuật ngữ bắt buộc): ")); p1.appendChild(tao("span", "en", (C.tuVung || []).map(function (t) { return t.tu; }).join(", "))); p1.appendChild(tao("span", "chu-nho", " (xem Phụ lục 2)")); main.appendChild(p1);
+      var p2 = tao("div", "buoc"); p2.appendChild(tao("b", "", "b) Language for learning (chức năng ngôn ngữ và mẫu câu):")); main.appendChild(p2);
+      var t2 = tao("table"), r0 = tao("tr"); ["Function – Chức năng", "Sentence frames – Mẫu câu"].forEach(function (d) { r0.appendChild(tao("th", "", d)); }); t2.appendChild(r0);
+      (NN.for || []).forEach(function (f) { var r = tao("tr"); var a = tao("td"); a.appendChild(khoi2(f.chucNang)); r.appendChild(a); var b = tao("td", "en"); (f.mau || []).forEach(function (m) { var x = tao("div"); chuGiau(m, x); x.appendChild(loa(m)); b.appendChild(x); }); r.appendChild(b); t2.appendChild(r); });
+      main.appendChild(t2);
+      if (NN.through) { var p3 = tao("div", "buoc"); p3.appendChild(tao("b", "", "c) Language through learning (ngôn ngữ học sinh tạo ra): ")); p3.appendChild(khoi2(NN.through)); main.appendChild(p3); }
+    }
+    if (C.c4) {
+      main.appendChild(h("h4", "The 4Cs of this lesson", "4C trong bài"));
+      var t4 = tao("table"); [["Content – Nội dung", "content"], ["Communication – Giao tiếp", "communication"], ["Cognition – Tư duy", "cognition"], ["Culture / Community – Văn hoá, cộng đồng", "culture"]].forEach(function (x) { var r = tao("tr"); r.appendChild(tao("th", "", x[0])); var td = tao("td"); if (C.c4[x[1]]) td.appendChild(khoi2(C.c4[x[1]])); r.appendChild(td); t4.appendChild(r); });
+      main.appendChild(t4);
+    }
 
-    main.appendChild(tao("h2", "", "II. Thiết bị dạy học và học liệu (Teaching aids)"));
-    [["gv", "1. Giáo viên (Teacher)"], ["hs", "2. Học sinh (Students)"]].forEach(function (x) {
-      main.appendChild(tao("h4", "", x[1])); var ul = tao("ul"); ((K.thietBi || {})[x[0]] || []).forEach(function (t) { ul.appendChild(sn(t, "li")); }); main.appendChild(ul);
+    main.appendChild(h("h2", "II. Teaching equipment and learning materials", "Thiết bị dạy học và học liệu"));
+    [["gv", "1. Teacher – Giáo viên"], ["hs", "2. Students – Học sinh"]].forEach(function (x) {
+      main.appendChild(tao("h4", "", x[1])); var ul = tao("ul"); ((K.thietBi || {})[x[0]] || []).forEach(function (t) { ul.appendChild(sn(t, "li")); });
+      if (x[0] === "gv" && C.phieu) ul.appendChild(sn({ en: "Vocabulary handout and practice worksheet (Appendices 2 and 3; print the student copy with the “Phiếu cho học sinh” button).", vi: "Phiếu từ vựng và phiếu bài tập (Phụ lục 2, 3; in bản cho học sinh bằng nút “Phiếu cho học sinh”)." }, "li"));
+      main.appendChild(ul);
     });
     var tnAll = []; (function tim(ds) { ds.forEach(function (k) { if (!k) return; if (k.thiNghiem) tnAll.push(k.thiNghiem); if (k.cot) k.cot.forEach(tim); }); })([].concat.apply([], S.map(function (s) { return s.khoi || []; })));
     if (tnAll.length) {
-      main.appendChild(tao("h4", "", "3. Mô phỏng và video thí nghiệm miễn phí (cần mạng)"));
+      main.appendChild(tao("h4", "", "3. Free simulations and real-experiment videos – Mô phỏng và video thí nghiệm (cần mạng)"));
       var ul2 = tao("ul"); tnAll.forEach(function (tn) { var li = tao("li"); noiDung({ thiNghiem: { ten: tn.ten, yt: tn.yt, bd: tn.bd, url: tn.url, nguon: tn.nguon, dai: tn.dai } }, li); ul2.appendChild(li); }); main.appendChild(ul2);
     }
 
-    main.appendChild(tao("h2", "", "III. Tiến trình dạy học (Lesson procedure)"));
-    (K.hoatDong || []).forEach(function (h, n) {
-      var a = h.slide[0] - 1, b = h.slide[1] - 1, phut = 0;
-      for (var i = a; i <= b; i++) phut += S[i] && S[i].phut || 0;
-      var tt = tao("h3"); tt.appendChild(document.createTextNode("Hoạt động " + (n + 1) + ". ")); tt.appendChild(chuGiau(h.ten.vi, tao("span", "vi"))); tt.appendChild(document.createTextNode(" (")); tt.appendChild(chuGiau(h.ten.en, tao("span", "en"))); tt.appendChild(document.createTextNode(")"));
+    main.appendChild(h("h2", "III. Procedures", "Tiến trình dạy học"));
+    main.appendChild(h("h4", "Suggested time allocation", "Phân bổ thời gian gợi ý"));
+    var tg = tao("table"), rg = tao("tr"); ["Period – Tiết", "Activity – Hoạt động", "Slides", "Time – Thời gian"].forEach(function (d) { rg.appendChild(tao("th", "", d)); }); tg.appendChild(rg);
+    (K.hoatDong || []).forEach(function (hd, n) { var r = tao("tr"); r.appendChild(tao("td", "", hd.tiet || "")); var a = tao("td"); a.appendChild(khoi2({ en: "Activity " + (n + 1) + ". " + hd.ten.en, vi: hd.ten.vi })); r.appendChild(a); r.appendChild(tao("td", "", hd.slide[0] + "–" + hd.slide[1])); r.appendChild(tao("td", "", phutHD(S, hd) + " min")); tg.appendChild(r); });
+    main.appendChild(tg);
+    (K.hoatDong || []).forEach(function (hd, n) {
+      var tt = tao("h3"); tt.appendChild(document.createTextNode((n + 1) + ". Activity " + (n + 1) + ". ")); tt.appendChild(chuGiau(hd.ten.en, tao("span", "en"))); tt.appendChild(document.createTextNode(" – ")); tt.appendChild(chuGiau(hd.ten.vi, tao("span", "vi")));
       main.appendChild(tt);
-      main.appendChild(tao("p", "chu-nho", (h.tiet ? "Tiết " + h.tiet + " · " : "") + "Slide " + h.slide[0] + "–" + h.slide[1] + (phut ? " · khoảng " + phut + " phút" : "")));
-      [["a) Mục tiêu", h.mucTieu], ["b) Nội dung", h.noiDung], ["c) Sản phẩm", h.sanPham]].forEach(function (x) { var p = tao("div", "buoc"); p.appendChild(tao("b", "", x[0] + ": ")); p.appendChild(sn(x[1], "span")); main.appendChild(p); });
-      var d = tao("div", "buoc"); d.appendChild(tao("b", "", "d) Tổ chức thực hiện:")); main.appendChild(d);
-      var tc = h.toChuc || {}, ul = tao("ul");
-      [["Bước 1. Giao nhiệm vụ học tập", tc.chuyenGiao], ["Bước 2. Thực hiện nhiệm vụ", tc.thucHien], ["Bước 3. Báo cáo, thảo luận", tc.baoCao], ["Bước 4. Kết luận, nhận định", tc.ketLuan]].forEach(function (x) { var li = tao("li"); li.appendChild(tao("b", "", x[0] + ": ")); chuGiau(x[1] || "", li); ul.appendChild(li); });
-      main.appendChild(ul);
-      main.appendChild(tao("p", "chu-nho", "Kịch bản dạy song ngữ từng slide (Bilingual script):"));
-      for (var j = a; j <= b; j++) if (S[j]) kichBan(S[j], j, main);
+      main.appendChild(tao("p", "chu-nho", (hd.tiet ? "Period " + hd.tiet + " · " : "") + "Slides " + hd.slide[0] + "–" + hd.slide[1] + " · about " + phutHD(S, hd) + " min (kịch bản từng slide: Phụ lục 1)"));
+      [["a. Objectives – Mục tiêu", hd.mucTieu], ["b. Content – Nội dung", hd.noiDung]].forEach(function (x) { var p = tao("div", "buoc"); p.appendChild(tao("b", "", x[0] + ": ")); p.appendChild(khoi2(x[1])); main.appendChild(p); });
+      var p = tao("div", "buoc"); p.appendChild(tao("b", "", "c. Implementation – Tổ chức thực hiện:")); main.appendChild(p);
+      var t = tao("table", "to-chuc"), r1 = tao("tr"); ["Teacher and student activities – Hoạt động của GV và HS", "Expected student outputs – Sản phẩm dự kiến"].forEach(function (d) { r1.appendChild(tao("th", "", d)); }); t.appendChild(r1);
+      var r2 = tao("tr"), c1 = tao("td"), c2 = tao("td"), tc = hd.toChuc || {};
+      [["Step 1: Task assignment – Giao nhiệm vụ", tc.chuyenGiao], ["Step 2: Task execution – Thực hiện nhiệm vụ", tc.thucHien], ["Step 3: Reporting and discussion – Báo cáo, thảo luận", tc.baoCao], ["Step 4: Evaluation and conclusion – Kết luận, nhận định", tc.ketLuan]].forEach(function (x) {
+        c1.appendChild(tao("div", "ten-buoc", x[0]));
+        var v = x[1] || ""; c1.appendChild(khoi2(typeof v === "string" ? v : { en: v.en, vi: v.vi }));
+        (v.noi || []).forEach(function (l) { var q = tao("div", "noi"); var e = tao("div", "en"); e.appendChild(document.createTextNode("» ")); chuGiau(l[0], e); e.appendChild(loa(l[0])); q.appendChild(e); if (l[1]) { var vv = tao("div", "vi"); chuGiau(l[1], vv); q.appendChild(vv); } c1.appendChild(q); });
+      });
+      c2.appendChild(khoi2(hd.sanPham));
+      r2.appendChild(c1); r2.appendChild(c2); t.appendChild(r2); main.appendChild(t);
     });
 
-    // Phụ lục: từ vựng và câu lệnh cả bài
+    var DG = C.danhGia;
+    if (DG) {
+      main.appendChild(h("h2", "IV. Assessment", "Đánh giá"));
+      main.appendChild(tao("p", "", "Hai tiêu chí tách riêng: đúng về vật lí và rõ ràng về tiếng Anh – học sinh không bị trừ điểm vật lí vì lỗi ngữ pháp (Physics and English are assessed separately)."));
+      var td2 = tao("table"), rr = tao("tr"); ["Physics content – Nội dung vật lí", "Use of English – Ngôn ngữ (động viên, không trừ điểm vật lí)"].forEach(function (d) { rr.appendChild(tao("th", "", d)); }); td2.appendChild(rr);
+      var rb = tao("tr"), x1 = tao("td"), x2 = tao("td"); var u1 = tao("ul"), u2 = tao("ul");
+      (DG.vatLi || []).forEach(function (t) { var li = tao("li"); li.appendChild(khoi2(t)); u1.appendChild(li); }); (DG.ngonNgu || []).forEach(function (t) { var li = tao("li"); li.appendChild(khoi2(t)); u2.appendChild(li); });
+      x1.appendChild(u1); x2.appendChild(u2); rb.appendChild(x1); rb.appendChild(x2); td2.appendChild(rb); main.appendChild(td2);
+      if (DG.exit && DG.exit.length) { main.appendChild(h("h4", "Exit ticket (3 min)", "Phiếu ra lớp")); var ol = tao("ol"); DG.exit.forEach(function (t) { var li = tao("li"); li.appendChild(khoi2(t)); ol.appendChild(li); }); main.appendChild(ol); }
+    }
+
+    main.appendChild(h("h2", "Appendices", "Phụ lục"));
+    main.appendChild(h("h3", "Appendix 1. Slide-by-slide bilingual script", "Kịch bản dạy song ngữ từng slide"));
+    S.forEach(function (s, j) { kichBan(s, j, main); });
+    if (C.tuVung) { main.appendChild(h("h3", "Appendix 2. Vocabulary handout", "Phiếu từ vựng")); main.appendChild(tao("p", "chu-nho", "Phát đầu bài (5–7 phút), học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó; chiếu suốt tiết; cuối bài kiểm tra nhanh 3–5 từ. Lớp đã quen: che cột Meaning cho học sinh đoán nghĩa." + (C.nguonTu ? " " + C.nguonTu : ""))); phieuTuVung(C, main, false); }
+    if (C.phieu) { main.appendChild(h("h3", "Appendix 3. Practice worksheet", "Phiếu bài tập")); phieuBaiTap(C, main, false); }
+    if (C.docCongThuc && C.docCongThuc.length) { main.appendChild(h("h3", "Appendix 4. Reading the formulas aloud", "Cách đọc công thức")); main.appendChild(tao("p", "chu-nho", "Đọc kí hiệu trước, rồi đọc lại bằng tên đại lượng để học sinh hiểu ý nghĩa.")); var tf = tao("table"), rf = tao("tr"); ["Formula", "How to read it", "Meaning in words"].forEach(function (d) { rf.appendChild(tao("th", "", d)); }); tf.appendChild(rf); C.docCongThuc.forEach(function (f) { var r = tao("tr"); r.appendChild(tao("td", "", f[0])); var a = tao("td", "en"); chuGiau(f[1], a); a.appendChild(loa(f[1])); r.appendChild(a); var b = tao("td", "en"); chuGiau(f[2] || "", b); if (f[2]) b.appendChild(loa(f[2])); r.appendChild(b); tf.appendChild(r); }); main.appendChild(tf); }
     var tu = {}, lenh = {};
     S.forEach(function (s) { (s.tu || []).forEach(function (t) { var k = t[0].toLowerCase(); if (!tu[k]) tu[k] = t; }); (s.lenh || []).forEach(function (l) { if (!lenh[l[0]]) lenh[l[0]] = l; }); });
-    main.appendChild(tao("h2", "", "IV. Phụ lục: Từ vựng và câu lệnh lớp học của cả bài"));
-    main.appendChild(tao("h4", "", "1. Bảng từ vựng (Glossary)"));
-    main.appendChild(bangCau(["Từ (word)", "Phiên âm (IPA)", "Nghĩa"], Object.keys(tu).sort().map(function (k) { return tu[k]; }), true));
-    main.appendChild(tao("h4", "", "2. Câu lệnh lớp học (Classroom language)"));
+    main.appendChild(h("h3", "Appendix 5. Classroom language and glossary of the whole lesson", "Câu lệnh lớp học và từ vựng cả bài"));
     main.appendChild(bangCau(["English", "Tiếng Việt"], Object.keys(lenh).map(function (k) { return lenh[k]; }), true));
-    if (K.ghiChu) { main.appendChild(tao("h4", "", "3. Ghi chú")); main.appendChild(sn(K.ghiChu, "p")); }
+    main.appendChild(bangCau(["Từ (word)", "Phiên âm (IPA)", "Nghĩa"], Object.keys(tu).sort().map(function (k) { return tu[k]; }), true));
+    if (K.ghiChu) { main.appendChild(tao("h4", "", "Ghi chú")); main.appendChild(sn(K.ghiChu, "p")); }
   }
 })();
