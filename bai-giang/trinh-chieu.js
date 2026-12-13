@@ -171,6 +171,7 @@
       if (k.chu) f.appendChild(cap(k.chu, "figcaption"));
       cha.appendChild(f);
     }
+    if (k.thiNghiem) dungThiNghiem(k.thiNghiem, cha);
     if (k.py != null) {
       var py = tao("div", "py");
       if (k.vao) py.setAttribute("data-vao", k.vao);
@@ -205,6 +206,41 @@
       k.cot.forEach(function (ds) { var o = tao("div"); ds.forEach(function (x) { dungKhoi(x, o); }); c.appendChild(o); });
       cha.appendChild(c);
     }
+  }
+  /* Thí nghiệm mô phỏng / video thí nghiệm thật: chỉ nhúng từ các trang miễn phí trong danh sách (CSP frame-src khớp). */
+  var NHUNG_OK = /^https:\/\/(phet\.colorado\.edu|www\.youtube-nocookie\.com|www\.geogebra\.org)\//;
+  function dungThiNghiem(t, cha) {
+    var video = !!t.yt, o = tao("div", "thi-nghiem" + (video ? " tn-video" : " tn-mo-phong"));
+    var dau = tao("div", "tn-dau");
+    dau.appendChild(tao("span", "tn-loai", video ? "🎬 Video thí nghiệm · Real experiment" : "🧪 Mô phỏng · Simulation"));
+    dau.appendChild(cap(t.ten, "b"));
+    o.appendChild(dau);
+    if (t.ds) { var ol = tao("ol", "tn-buoc"); t.ds.forEach(function (x) { ol.appendChild(cap(x, "li")); }); o.appendChild(ol); }
+    var nhung = "", mo = "";
+    if (video) {
+      var id = String(t.yt).replace(/[^A-Za-z0-9_-]/g, ""), q = [];
+      if (t.bd) q.push("start=" + (t.bd | 0)); if (t.kt) q.push("end=" + (t.kt | 0)); q.push("rel=0");
+      nhung = "https://www.youtube-nocookie.com/embed/" + id + "?" + q.join("&");
+      mo = "https://www.youtube.com/watch?v=" + id + (t.bd ? "&t=" + (t.bd | 0) + "s" : "");
+    } else { mo = t.url; nhung = t.url; }
+    var hang = tao("div", "tn-nut");
+    if (NHUNG_OK.test(nhung)) {
+      var b = nut("▶ Mở ngay trên slide", "Nhúng vào slide (cần mạng)");
+      b.addEventListener("click", function () {
+        var cu = o.querySelector("iframe");
+        if (cu) { cu.remove(); b.textContent = "▶ Mở ngay trên slide"; return; }
+        var f = tao("iframe"); f.src = nhung; f.loading = "lazy"; f.title = boDau(chuEn(t.ten));
+        f.setAttribute("allow", "fullscreen; autoplay; encrypted-media; picture-in-picture"); f.setAttribute("allowfullscreen", "");
+        f.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+        o.appendChild(f); b.textContent = "✖ Đóng";
+      });
+      hang.appendChild(b);
+    }
+    if (/^https:\/\//.test(mo)) { var a = tao("a", "tn-tab", "↗ Mở tab mới"); a.href = mo; a.target = "_blank"; a.rel = "noopener"; hang.appendChild(a); }
+    if (t.nguon) hang.appendChild(tao("span", "tn-nguon", t.nguon + (t.dai ? " · " + t.dai : "")));
+    o.appendChild(hang);
+    if (t.ghi) o.appendChild(cap(t.ghi, "div")).classList.add("tn-ghi");
+    cha.appendChild(o);
   }
   function dungHoi(h, cha) {
     var o = tao("div", "hoi");
@@ -307,7 +343,8 @@
   var mVl = /^vl(\d+)-bai\d+$/.exec(BG.ma || "");
   if (mVl && !mayChieu) { /* Vật lí: Tóm tắt là trang bài học #/bai/<slug>, ghi trong BG.tomTat */
     [/^\.\.\/#\/bai\/[a-z0-9-]+$/.test(BG.tomTat || "") ? ["📄 Tóm tắt", BG.tomTat, "Tóm tắt bài học (tab mới)"] : null,
-     ["📝 Trắc nghiệm", "../#/vat-ly/" + mVl[1], "Đề trắc nghiệm, trò chơi Leo tháp của các bài (tab mới)"]].forEach(function (x) {
+     ["📝 Trắc nghiệm", "../#/vat-ly/" + mVl[1], "Đề trắc nghiệm, trò chơi Leo tháp của các bài (tab mới)"],
+     BG.khbd ? ["📘 Kế hoạch bài dạy", "ke-hoach.html?b=" + BG.ma, "Kế hoạch bài dạy song ngữ chi tiết cho giáo viên: in được, tải Word (tab mới)"] : null].forEach(function (x) {
       if (!x) return;
       var a = tao("a", "lien-ket", x[0]);
       a.href = x[1]; a.target = "_blank"; a.rel = "noopener"; a.title = x[2];

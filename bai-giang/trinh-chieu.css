@@ -322,3 +322,19 @@ body.may-chieu .slide { max-width: none; min-height: 100vh; border-radius: 0; bo
   .thanh, .duoi, .giang, .lop-phu { display: none !important; }
   .slide { display: block !important; page-break-after: always; box-shadow: none; min-height: 0; }
 }
+
+/* ===== Thí nghiệm mô phỏng / video ===== */
+.thi-nghiem { background: #f2faf9; border: 2px solid #9fd8d3; border-radius: 12px; padding: .5em .9em; margin: .5em 0; }
+.tn-video { background: #fdf3f3; border-color: #f3b4b4; }
+.tn-dau { display: flex; flex-wrap: wrap; gap: .2em .6em; align-items: baseline; }
+.tn-loai { font-size: .62em; font-weight: 700; color: var(--chinh); text-transform: uppercase; letter-spacing: .03em; }
+.tn-video .tn-loai { color: var(--do); }
+.tn-buoc { margin: .3em 0; font-size: .86em; }
+.tn-nut { display: flex; flex-wrap: wrap; gap: .4em; align-items: center; margin-top: .3em; }
+.tn-nut button { background: var(--chinh); color: #fff; font-size: .7em; }
+.tn-video .tn-nut button { background: var(--do); }
+.tn-nut a.tn-tab { font-size: .7em; color: var(--xanh); font-weight: 600; }
+.tn-nguon { font-size: .58em; color: var(--mo); }
+.tn-ghi { font-size: .66em; color: var(--mo); margin-top: .2em; }
+.thi-nghiem iframe { display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 60vh; border: 0; border-radius: 8px; margin-top: .5em; background: #000; }
+.tn-mo-phong iframe { background: #fff; aspect-ratio: 4 / 3; }

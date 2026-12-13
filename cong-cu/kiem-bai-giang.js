@@ -21,7 +21,7 @@ for (const f of process.argv.slice(2)) {
   cap(BG.tieuDe, "tieuDe", true);
   if (!Array.isArray(BG.slides) || BG.slides.length < 8) loi.push("slides quá ít");
   const dir = path.dirname(f);
-  const khoiHopLe = ["p","ds","so","bang","ma","kq","hinh","alt","w","h","chu","py","vao","de","ghiNho","hoi","troChoi","cot"];
+  const khoiHopLe = ["p","ds","so","bang","ma","kq","hinh","alt","w","h","chu","py","vao","de","ghiNho","hoi","troChoi","cot","thiNghiem"];
   function ktKhoi(k, noi) {
     if (!k || typeof k !== "object") { loi.push(noi + ": khối rỗng"); return; }
     Object.keys(k).forEach(x => { if (!khoiHopLe.includes(x)) loi.push(noi + ": khoá lạ '" + x + "'"); });
@@ -58,7 +58,20 @@ for (const f of process.argv.slice(2)) {
       } else loi.push(noi + ".troChoi loai lạ: " + t.loai);
     }
     if (k.cot) k.cot.forEach((ds, i) => ds.forEach((x, j) => ktKhoi(x, noi + ".cot[" + i + "][" + j + "]")));
+    if (k.thiNghiem) {
+      const t = k.thiNghiem, nn = noi + ".thiNghiem";
+      Object.keys(t).forEach(x => { if (!["ten","url","yt","bd","kt","ds","nguon","dai","ghi","kiem"].includes(x)) loi.push(nn + ": khoá lạ '" + x + "'"); });
+      cap(t.ten, nn + ".ten", true);
+      if (t.yt) { if (!/^[A-Za-z0-9_-]{11}$/.test(t.yt)) loi.push(nn + ".yt phải là mã video YouTube 11 kí tự"); }
+      else if (!/^https:\/\/(phet\.colorado\.edu|ophysics\.com|www\.geogebra\.org|www\.walter-fendt\.de)\//.test(t.url || "")) loi.push(nn + ".url phải là https của phet.colorado.edu / ophysics.com / www.geogebra.org / www.walter-fendt.de");
+      if (!t.nguon) loi.push(nn + ": thiếu nguon (tên nguồn)");
+      if (!t.kiem) loi.push(nn + ": thiếu kiem (ngày + cách đã kiểm tra liên kết)");
+      (t.ds || []).forEach((x, i) => cap(x, nn + ".ds[" + i + "]", true));
+      if (t.ghi) cap(t.ghi, nn + ".ghi", true);
+      soTN++;
+    }
   }
+  let soTN = 0;
   const slideHopLe = ["bia","them","phut","hd","tieu","khoi","giang","hoiGV","lenh","tu","meo","ppt"];
   (BG.slides || []).forEach((s, i) => {
     const n = "slide " + (i + 1);
@@ -72,6 +85,22 @@ for (const f of process.argv.slice(2)) {
     if (!s.bia && !(s.giang && s.giang.length)) canh.push(n + ": không có lời giảng");
     if (s.ppt) loi.push(n + ": không dùng ppt (không có tệp PowerPoint giải nén)");
   });
+  // Kế hoạch bài dạy (BG.khbd) – dùng cho ke-hoach.html và tệp Word
+  if (BG.khbd) {
+    const K = BG.khbd, ns = (BG.slides || []).length;
+    ["gv","hs"].forEach(x => { if (!K.thietBi || !Array.isArray(K.thietBi[x]) || !K.thietBi[x].length) loi.push("khbd.thietBi." + x + " cần danh sách"); else K.thietBi[x].forEach((t,i)=>cap(t,"khbd.thietBi."+x+"["+i+"]",true)); });
+    if (!Array.isArray(K.hoatDong) || K.hoatDong.length < 4) loi.push("khbd.hoatDong cần ≥ 4 hoạt động");
+    let truoc = 0;
+    (K.hoatDong || []).forEach((h, i) => {
+      const nn = "khbd.hoatDong[" + i + "]";
+      ["ten","mucTieu","noiDung","sanPham"].forEach(x => cap(h[x], nn + "." + x, true));
+      if (!Array.isArray(h.slide) || h.slide.length !== 2 || !(h.slide[0] >= 1 && h.slide[1] >= h.slide[0] && h.slide[1] <= ns)) loi.push(nn + ".slide cần [từ, đến] trong 1.." + ns);
+      else { if (h.slide[0] !== truoc + 1 && i > 0) canh.push(nn + ": slide không nối tiếp hoạt động trước (" + truoc + " → " + h.slide[0] + ")"); truoc = h.slide[1]; }
+      if (!h.toChuc || ["chuyenGiao","thucHien","baoCao","ketLuan"].some(x => typeof h.toChuc[x] !== "string" || !h.toChuc[x].trim())) loi.push(nn + ".toChuc cần đủ chuyenGiao, thucHien, baoCao, ketLuan");
+      if (h.tiet != null && !Number.isInteger(h.tiet)) loi.push(nn + ".tiet phải là số nguyên");
+    });
+  } else canh.push("chưa có khbd (kế hoạch bài dạy)");
+  if (!soTN) canh.push("chưa có khối thiNghiem (mô phỏng / video)");
   // tiếng Việt lọt vào phần en?
   const vnRe = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
   JSON.stringify(BG, (k, v) => { if (k === "en" && typeof v === "string" && vnRe.test(v)) canh.push("chữ Việt trong en: " + v.slice(0, 60)); return v; });
