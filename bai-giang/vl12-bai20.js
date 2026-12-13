@@ -27,11 +27,116 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (0,25), tiếng Anh dùng dấu chấm (0.25). Suất điện động cảm ứng viết e_c (SGK: e c chỉ số dưới).
-   Không có video, không liên kết ngoài trang. */
+   Liên kết ngoài chỉ ở slide thí nghiệm (phần thêm).
+   Rà soát 13/12/2026: đối chiếu SGK tr.88 (vietjack.com): Bảng 20.1 và B̄ = 0,250 T khớp; Bài tập 1 (C – nén khung), 3 (2·10⁻⁴ Wb)
+   khớp; đổi tên “Vận dụng câu …” thành “Bài tập … SGK tr.88”, ghi đáp án Bài tập 2 (B → A → D → C) vào meo. Tính lại mọi phép tính
+   (đều đúng). Thêm slide 13 (thí nghiệm, phần thêm): PhET “Faraday's Electromagnetic Lab” (màn hình Pickup Coil) và video YouTube
+   X31bjQpjb9s “Motor Effect F=BIL - Physics A-level Practical” (Malmesbury Education); slide 13–20 cũ thành 14–21, đã sửa các chỗ
+   nhắc “slide N”. Hình: bỏ kí tự mũi tên vectơ hiện thành ô vuông trong 4 hình; sửa nhãn “B of the induced current” bị tràn khung
+   (lenz-vong-day.svg). Thêm khbd 8 hoạt động. Thầy xem lại: xem trước video để chọn đoạn; chiều dòng điện trên hình vòng dây
+   (lenz-vong-day.svg) chỉ minh hoạ, lời giải ghi “ngược chiều kim đồng hồ khi nhìn từ phía nam châm”. */
 window.BAI_GIANG = {
   ma: "vl12-bai20",
   tomTat: "../#/bai/bai-20-bai-tap-ve-tu-truong",
   tieuDe: { vi: "Bài 20. Bài tập về từ trường", en: "Lesson 20. Problems on magnetic fields" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai20.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 25–26 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET, video thí nghiệm và hoạt động AI.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation, the video and the AI task." },
+        { vi: "Phiếu học tập số 1 (định luật Lenz), số 2 (lực từ và góc), số 3 (biểu thức từ thông, suất điện động); bảng phụ sơ đồ tư duy Chương III.", en: "Worksheet 1 (Lenz's law), Worksheet 2 (force and angle), Worksheet 3 (flux and e.m.f. equations); a board with the Chapter III mind map." },
+        { vi: "Nếu có: nam châm thẳng, vòng nhôm treo bằng chỉ (minh hoạ Ví dụ 1); một lời giải AI in sẵn có lỗi (cho lớp không có mạng).", en: "If available: a bar magnet and an aluminium ring on a thread (Example 1); a printed AI solution with a mistake (for classes without Internet)." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay (chế độ độ – D), giấy A3 và bút màu vẽ sơ đồ tư duy.", en: "Physics 12 textbook, notebook, calculator (degree mode), A3 paper and coloured pens for the mind map." },
+        { vi: "Ôn Bài 14–19 (Chương III); mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) và trợ lí AI nếu được phép.", en: "Review Lessons 14–19 (Chapter III); one phone or computer per group with a spreadsheet and an AI assistant, if allowed." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và ô chữ FARADAY", en: "Warm-up: objectives and the FARADAY crossword" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Ôn nhanh thuật ngữ Chương III bằng tiếng Anh; nắm mục tiêu, năng lực số và AI của tiết bài tập.", en: "Quickly review the Chapter III words in English; know the objectives, digital skills and AI goals." },
+        noiDung: { vi: "Mục tiêu (theo Phụ lục I), bảng năng lực số – AI; ô chữ 7 hàng (FLUX, TRANSFORMER, GENERATOR, WAVE, INDUCED, TESLA, FREQUENCY), từ khoá FARADAY.", en: "Objectives, digital skills and AI; a 7-row crossword with the keyword FARADAY." },
+        sanPham: { vi: "Các từ của ô chữ và từ khoá FARADAY; học sinh nêu được công thức lực từ F = BIL sinθ.", en: "The crossword answers and the keyword FARADAY; students recall F = BIL sinθ." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu bài và mục tiêu (slide 1–3, 4 phút); chia lớp 4 đội, phổ biến luật ô chữ: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm (slide 4, 5 phút).",
+          thucHien: "Các đội chọn hàng, nghe gợi ý tiếng Anh, thảo luận 15 giây và đánh vần đáp án.",
+          baoCao: "Đội trả lời đúng được mở hàng; đội đoán được từ khoá FARADAY được thưởng điểm.",
+          ketLuan: "GV chốt từ khoá FARADAY (định luật cảm ứng điện từ) và dẫn vào phần hệ thống kiến thức."
+        } },
+      { ten: { vi: "Hình thành kiến thức: hệ thống hoá kiến thức Chương III và lưu ý khi giải bài tập", en: "Key ideas of Chapter III and tips for solving problems" }, slide: [5, 6], tiet: 1,
+        mucTieu: { vi: "Hệ thống hoá các công thức trọng tâm (lực từ, từ thông, Faraday – Lenz, máy phát, máy biến áp, sóng điện từ); phân biệt góc θ và α; nắm các loại bài tập và bốn bước giải.", en: "Sum up the key formulas; tell θ from α; know the types of problems and the four solving steps." },
+        noiDung: { vi: "Sơ đồ tư duy 6 nhánh; đơn vị T, Wb, N, V; quy tắc bàn tay trái, định luật Lenz; bảng ba loại bài tập (định tính, định lượng, thí nghiệm – đồ thị); bốn bước giải.", en: "A 6-branch mind map; units; the left-hand rule and Lenz's law; three types of problems; four solving steps." },
+        sanPham: { vi: "Sơ đồ tư duy trên giấy A3 của mỗi nhóm; bốn bước giải ghi trong vở.", en: "Each group's A3 mind map; the four steps in notebooks." },
+        toChuc: {
+          chuyenGiao: "GV giao nhóm 2–3 học sinh vẽ sơ đồ tư duy Chương III trong 5 phút (slide 5), sau đó chiếu sơ đồ mẫu để so sánh; giới thiệu bảng lưu ý (slide 6, 3 phút).",
+          thucHien: "Nhóm vẽ sơ đồ, ghi công thức và đơn vị; đối chiếu với sơ đồ trên màn hình, bổ sung chỗ thiếu.",
+          baoCao: "Hai nhóm treo sơ đồ, trình bày ngắn; lớp nhận xét chỗ nhầm góc θ – α, đơn vị.",
+          ketLuan: "GV chốt các công thức và bốn bước giải: tóm tắt, đổi SI → vẽ hình, xác định góc → chọn công thức → tính, kiểm tra đơn vị."
+        } },
+      { ten: { vi: "Luyện tập 1: Dạng 1 (chiều dòng điện cảm ứng) và Dạng 2 (lực từ)", en: "Practice 1: direction of the induced current; magnetic force" }, slide: [7, 9], tiet: 1,
+        mucTieu: { vi: "Vận dụng định luật Lenz xác định chiều dòng điện cảm ứng; vận dụng F = BIL sinθ và điều kiện cân bằng lực để giải bài toán lực từ.", en: "Use Lenz's law to find the induced current; use F = BIL sinθ and force balance to solve force problems." },
+        noiDung: { vi: "Ví dụ 1 (PHT 1): nam châm lại gần vòng dây; Ví dụ 2 (PHT 2): F = 0,05 N, θ ≈ 60°; Ví dụ 3: thanh đồng treo, I = 10√3 A, T = 2 N.", en: "Example 1 (Worksheet 1): a magnet and a ring; Example 2 (Worksheet 2): F = 0.05 N, θ ≈ 60°; Example 3: a hanging rod, I = 10√3 A, T = 2 N." },
+        sanPham: { vi: "Phiếu học tập 1, 2 hoàn chỉnh; hình vẽ ba lực tác dụng lên thanh đồng; đáp án câu hỏi nhanh (vòng bị hút; B = 0,1 T).", en: "Completed Worksheets 1 and 2; the three-force diagram; quick-question answers (the ring is attracted; B = 0.1 T)." },
+        toChuc: {
+          chuyenGiao: "GV giao nhóm làm PHT 1 (slide 7, 8 phút), PHT 2 (slide 8, 7 phút); Ví dụ 3 giải theo cặp (slide 9, 8 phút), nhắc vẽ đủ ba lực.",
+          thucHien: "Học sinh dùng quy tắc nắm tay phải, bàn tay trái; tính bằng máy tính cầm tay (chế độ độ); GV đi quanh lớp gợi ý bằng câu lệnh tiếng Anh ngắn.",
+          baoCao: "Đại diện nhóm trình bày trên bảng; lớp chọn đáp án câu hỏi nhanh; học sinh khác nhận xét.",
+          ketLuan: "GV chốt mẹo “lại gần thì đẩy, ra xa thì hút”; lỗi thường gặp: quên đổi cm → m, quên có hai sợi dây (T = 2 N mỗi dây). Hết tiết 1."
+        } },
+      { ten: { vi: "Luyện tập 2: Dạng 3 (từ thông, suất điện động), Dạng 4 (máy phát, máy biến áp, sóng điện từ), bài tập thí nghiệm", en: "Practice 2: flux and e.m.f.; generators, transformers, EM waves; the experiment problem" }, slide: [10, 13], tiet: 2,
+        mucTieu: { vi: "Viết biểu thức từ thông, suất điện động của khung dây quay; vận dụng công thức máy biến áp, máy phát, λ = c/f; xử lí số liệu Bảng 20.1 tính B và sai số.", en: "Write the flux and e.m.f. of a rotating coil; use the transformer, generator and λ = c/f formulas; process Table 20.1 to find B and its error." },
+        noiDung: { vi: "Ví dụ 4 (PHT 3): Φ = 0,02cos(100πt) Wb, e = 6,28cos(100πt − π/2) V; Ví dụ 5 a–c (380 vòng, 0,08 A; T ≈ 0,01 s; 10 m); Ví dụ 6 – Bài tập 4 SGK tr.88 (B = 0,250 ± 0,006 T); mô phỏng PhET và video F = BIL (phần thêm).", en: "Example 4 (Worksheet 3); Example 5 a–c; Example 6 – Exercise 4, p.88 (B = 0.250 ± 0.006 T); the PhET simulation and the F = BIL video (extra)." },
+        sanPham: { vi: "PHT 3 hoàn chỉnh; lời giải ba bài ngắn của các nhóm; bảng tính B từng lần đo, B̄ và ΔB̄.", en: "Completed Worksheet 3; each group's solution to one short problem; the table of B, its mean and error." },
+        toChuc: {
+          chuyenGiao: "GV giao PHT 3 (slide 10, 8 phút); chia nhóm, mỗi nhóm một câu a, b, c của Ví dụ 5 (slide 11, 6 phút); mỗi học sinh tính B cho một cột Bảng 20.1 (slide 12, 7 phút); slide 13: yêu cầu dự đoán trước khi chạy mô phỏng, xem video.",
+          thucHien: "Học sinh đổi đơn vị, tính ω = 2πn, E₀ = ωNBS; nhóm giải và trình bày; cá nhân tính B rồi ghép kết quả cả lớp; quan sát mô phỏng (đưa nam châm vào – ra cuộn dây) và video.",
+          baoCao: "Học sinh viết biểu thức lên bảng; đại diện nhóm trình bày câu được giao; lớp tính B̄ và nhận xét lần đo kém tin cậy.",
+          ketLuan: "GV chốt: E₀ = ωNBS, e trễ pha π/2 so với Φ; máy biến áp lí tưởng U₁/U₂ = N₁/N₂ = I₂/I₁; cách tính giá trị trung bình và sai số. Thiếu giờ thì bỏ slide 13 (phần thêm)."
+        } },
+      { ten: { vi: "Năng lực số và AI: bảng tính và trợ lí AI – tin nhưng phải kiểm chứng", en: "Digital skills and AI: a spreadsheet and an AI assistant" }, slide: [14, 14], tiet: 2,
+        mucTieu: { vi: "Tổ chức dữ liệu bài toán vào bảng tính (1.3.NC1b), dùng công cụ số tính nhanh (5.2.NC1b); cải tiến prompt cho chatbot (NLc); đánh giá độ tin cậy của lời giải AI, liêm chính học thuật (NLb).", en: "Organise data in a spreadsheet; calculate with digital tools; improve prompts; judge AI solutions and act with integrity." },
+        noiDung: { vi: "Nhập Bảng 20.1, công thức =C2/(A2*B2/100), AVERAGE, ABS; prompt sơ sài và prompt tốt cho Ví dụ 3; kiểm tra lỗi “quên hai dây”, “dùng sin thay tan”.", en: "Enter Table 20.1 and formulas; a poor and a good prompt for Example 3; check for “forgot the two threads” and “sin instead of tan”." },
+        sanPham: { vi: "Bảng tính của nhóm (B̄ ≈ 0,250 T); hai prompt và nhận xét đúng/sai về lời giải AI; ghi chú phần AI hỗ trợ.", en: "Each group's spreadsheet (mean B ≈ 0.250 T); two prompts and comments on the AI solution; a note on AI use." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn hai nhiệm vụ (slide 14, 7 phút): nửa lớp làm bảng tính, nửa lớp viết prompt và kiểm chứng AI; lớp không có mạng thì GV chiếu lời giải AI có lỗi in sẵn.",
+          thucHien: "Nhóm nhập số liệu, kéo công thức; nhóm khác viết prompt, so sánh câu trả lời AI với lời giải của lớp (I = 10√3 A, T = 2 N).",
+          baoCao: "Nhóm bảng tính đọc B̄; nhóm AI chỉ ra lỗi của AI và cách sửa prompt.",
+          ketLuan: "GV nhấn mạnh: AI chỉ là trợ lí, học sinh chịu trách nhiệm với bài làm; luôn ghi rõ phần có AI hỗ trợ và cách đã kiểm tra."
+        } },
+      { ten: { vi: "Luyện tập 3: trắc nghiệm và trò chơi hộp quà", en: "Practice 3: multiple choice and mystery boxes" }, slide: [15, 16], tiet: 2,
+        mucTieu: { vi: "Củng cố kĩ năng tính L, N, nhiệt lượng; ôn định tính về máy biến áp, máy phát, điện trường xoáy, sóng điện từ.", en: "Practise finding L, N and heat; review transformers, generators, induced electric fields and EM waves." },
+        noiDung: { vi: "3 câu trắc nghiệm (77 cm; 40 vòng; 1 480 J); 6 hộp quà (tải; phần cảm – phần ứng; điện trường xoáy; dây thép; E = 0,5E₀; F_NP = 0,2√3 N, 150°).", en: "3 multiple-choice questions; 6 mystery boxes." },
+        sanPham: { vi: "Đáp án D, B, D của 3 câu trắc nghiệm; điểm của các đội.", en: "Answers D, B, D; team scores." },
+        toChuc: {
+          chuyenGiao: "GV giao 3 câu trắc nghiệm làm cá nhân (slide 15, 4 phút); tổ chức hộp quà theo 4 đội (slide 16, 4 phút).",
+          thucHien: "Học sinh làm vào vở, so với bạn; các đội chọn hộp, thảo luận 15 giây.",
+          baoCao: "Học sinh giải thích đáp án; đội trả lời tiếng Anh được 2 điểm.",
+          ketLuan: "GV chốt: nhiệt lượng tính theo giá trị hiệu dụng; E, B đồng pha; lực từ tỉ lệ với chiều dài đoạn dây."
+        } },
+      { ten: { vi: "Vận dụng: lực từ lên khung dây, từ thông, ứng dụng thực tế (Bài tập 1, 3 SGK tr.88)", en: "Application: force on a loop, flux, real uses (Exercises 1 and 3, p.88)" }, slide: [17, 17], tiet: 2,
+        mucTieu: { vi: "Giải thích lực từ nén (hoặc làm dãn) khung dây; tính từ thông khi biết góc với mặt phẳng khung; giải thích phanh điện từ, bếp từ, sạc không dây.", en: "Explain why the forces squeeze (or stretch) a loop; find flux from the angle with the plane; explain magnetic brakes, induction cookers and wireless chargers." },
+        noiDung: { vi: "Bài tập 1 (Hình 20.4): đáp án C – nén khung; Bài tập 3: Φ = 2·10⁻⁴ Wb (α = 60°); tìm tòi mở rộng.", en: "Exercise 1 (Fig. 20.4): C – squeezes the loop; Exercise 3: Φ = 2 × 10⁻⁴ Wb (α = 60°); exploring real devices." },
+        sanPham: { vi: "Lời giải Bài tập 1, 3; câu giải thích một thiết bị của mỗi cặp.", en: "Answers to Exercises 1 and 3; each pair's explanation of one device." },
+        toChuc: {
+          chuyenGiao: "GV chiếu Bài tập 1 và 3 (slide 17, 4 phút), nhấn mạnh góc 30° là góc với mặt phẳng; giao cặp giải thích một thiết bị.",
+          thucHien: "Học sinh dùng quy tắc bàn tay trái vẽ lực trên bốn cạnh; tính Φ; giải thích thiết bị cho bạn trong 1 phút.",
+          baoCao: "Hai học sinh trình bày; lớp nhận xét.",
+          ketLuan: "GV chốt: mặt khung vuông góc với B⃗ thì lực từ chỉ nén hoặc dãn khung, không làm quay; Bài tập 2 (Hình 20.5) giao về nhà."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [18, 21], tiet: 2,
+        mucTieu: { vi: "Củng cố kiến thức và thuật ngữ Chương III; giao sản phẩm số sơ đồ tư duy (3.1.NC1b).", en: "Review Chapter III ideas and words; give the digital mind-map task (3.1.NC1b)." },
+        noiDung: { vi: "Trò chơi đúng/sai 8 câu; ghép thẻ Anh – Việt (phần thêm); Ghi nhớ công thức; nhiệm vụ về nhà.", en: "An 8-statement true/false game; matching cards (extra); the Remember box; homework." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ: sơ đồ tư duy số, Bài tập 2 SGK, SBT, chuẩn bị Bài 21.", en: "Game results; homework: digital mind map, Exercise 2, workbook, prepare Lesson 21." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò đúng/sai (slide 18, 3 phút); nếu còn giờ chơi ghép thẻ (slide 19); chiếu tổng kết và nhiệm vụ về nhà (slide 20, 2 phút).",
+          thucHien: "Học sinh giơ thẻ Đúng/Sai, sửa câu sai bằng tiếng Anh; đọc to thuật ngữ.",
+          baoCao: "Học sinh nói lại câu đúng; đội ghép thẻ nhanh nhất được khen.",
+          ketLuan: "GV tổng kết bốn dạng bài tập, nêu tiêu chí chấm sơ đồ tư duy số; dặn chuẩn bị Chương IV – Bài 21; chào lớp (slide 21)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -53,7 +158,7 @@ window.BAI_GIANG = {
         ["Work in groups of two or three.", "Làm việc theo nhóm 2–3 bạn."]
       ],
       tu: [["magnetic field", "/mæɡˈnetɪk fiːld/", "từ trường"], ["problem", "/ˈprɒbləm/", "bài tập, bài toán"], ["calculator", "/ˈkælkjuleɪtə(r)/", "máy tính cầm tay"]],
-      meo: "Bài tập 2 tiết (Phụ lục III: tuần 25, 26; dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, hệ thống kiến thức, lưu ý giải bài tập, Dạng 1 (chiều dòng điện cảm ứng), Dạng 2 (lực từ) – slide 4–9. Tiết 2: Dạng 3 (từ thông, suất điện động), Dạng 4 (máy phát, máy biến áp, sóng điện từ), bài tập thí nghiệm, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố, tổng kết – slide 10–19. Bài soạn gộp hai bộ PowerPoint: KGV (lưu ý giải bài tập, 30 câu trắc nghiệm, Vận dụng) và PPTVL 12 (sơ đồ ôn tập, 3 phiếu học tập, trò chơi “Ong non”, tìm tòi mở rộng)."
+      meo: "Bài tập 2 tiết (Phụ lục III: tuần 25, 26; dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, hệ thống kiến thức, lưu ý giải bài tập, Dạng 1 (chiều dòng điện cảm ứng), Dạng 2 (lực từ) – slide 4–9. Tiết 2: Dạng 3 (từ thông, suất điện động), Dạng 4 (máy phát, máy biến áp, sóng điện từ), bài tập thí nghiệm, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố, tổng kết – slide 10–20 (slide 13 thí nghiệm và slide 19 ghép thẻ là phần thêm). Bài soạn gộp hai bộ PowerPoint: KGV (lưu ý giải bài tập, 30 câu trắc nghiệm, Vận dụng) và PPTVL 12 (sơ đồ ôn tập, 3 phiếu học tập, trò chơi “Ong non”, tìm tòi mở rộng)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -106,7 +211,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Can we copy an AI answer without checking?", "Có thể chép lời giải của AI mà không kiểm tra không?", "No. We must check the steps, units and numbers (không, phải kiểm tra các bước, đơn vị, con số)."]],
       tu: [["prompt", "/prɒmpt/", "câu lệnh (cho AI)"], ["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["academic integrity", "/ˌækəˈdemɪk ɪnˈteɡrəti/", "liêm chính học thuật"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 12–13 (xử lí số liệu, bảng tính, AI) và nhiệm vụ về nhà (sơ đồ tư duy số, slide 19)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 12 và 14 (xử lí số liệu, bảng tính, AI) và nhiệm vụ về nhà (sơ đồ tư duy số, slide 20)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -315,7 +420,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Draw the three forces on your diagram.", "Vẽ ba lực lên hình của em."]],
       tu: [["tension", "/ˈtenʃn/", "lực căng"], ["weight", "/weɪt/", "trọng lượng"], ["equilibrium", "/ˌiːkwɪˈlɪbriəm/", "cân bằng"], ["rod", "/rɒd/", "thanh"]],
-      meo: "Theo PowerPoint KGV, câu 30 (đáp án C: 10√3 A và 2 N) – tính lại đầy đủ. Bài kết hợp kiến thức cân bằng lực (Vật lí 10). Hình vẽ chọn dòng điện đi vào trang giấy để F⃗ hướng sang phải (quy tắc bàn tay trái). Bài này dùng tiếp cho hoạt động AI (slide 13)."
+      meo: "Theo PowerPoint KGV, câu 30 (đáp án C: 10√3 A và 2 N) – tính lại đầy đủ. Bài kết hợp kiến thức cân bằng lực (Vật lí 10). Hình vẽ chọn dòng điện đi vào trang giấy để F⃗ hướng sang phải (quy tắc bàn tay trái). Bài này dùng tiếp cho hoạt động AI (slide 14)."
     },
 
     /* ===== 10. Dạng 3: từ thông, suất điện động ===== */
@@ -405,7 +510,7 @@ window.BAI_GIANG = {
     {
       phut: 7,
       hd: { vi: "Tiết 2 · Bài tập thí nghiệm", en: "Period 2 · Experiment problem" },
-      tieu: { vi: "Ví dụ 6: Đo cảm ứng từ của nam châm bằng cân điện tử (Bảng 20.1)", en: "Example 6: Measuring B of a magnet with an electronic balance (Table 20.1)" },
+      tieu: { vi: "Ví dụ 6 (Bài tập 4, SGK tr.88): Đo cảm ứng từ bằng cân điện tử (Bảng 20.1)", en: "Example 6 (Exercise 4, p.88): Measuring B with an electronic balance (Table 20.1)" },
       khoi: [
         { p: { vi: "Đoạn dây nằm ngang, vuông góc với B⃗ của nam châm đặt trên cân (dây không chạm nam châm). a) Vì sao cân điện tử đo được lực từ? b) Tính B.", en: "A horizontal wire is perpendicular to B⃗ of a magnet that sits on a balance (the wire does not touch it). a) Why can the balance measure the magnetic force? b) Find B." } },
         { bang: {
@@ -432,10 +537,66 @@ window.BAI_GIANG = {
       ],
       lenh: [["Calculate B for one column each, then share your results.", "Mỗi bạn tính B cho một cột rồi chia sẻ kết quả."]],
       tu: [["electronic balance", "/ɪˌlekˈtrɒnɪk ˈbæləns/", "cân điện tử"], ["mean value", "/miːn ˈvæljuː/", "giá trị trung bình"], ["absolute error", "/ˈæbsəluːt ˈerə(r)/", "sai số tuyệt đối"]],
-      meo: "Theo PowerPoint KGV, Vận dụng câu 4 (Bảng 20.1 và bảng lời giải B, ΔB) và PowerPoint PPTVL 12 (Bảng 20.1 với L = 0,7 cm ở hai cột cuối). Tính lại: B lần lượt 0,2667; 0,2451; 0,2475; 0,2475; 0,2521; 0,2405 T; trung bình 0,2499 T; sai số trung bình 0,0063 T. Bổ sung ý “định luật III Newton” cho câu a (KGV chỉ nêu lực từ thẳng đứng)."
+      meo: "SGK tr.88, Bài tập 4 (Hình 20.6, Bảng 20.1 – đã đối chiếu số liệu và đáp án B̄ = 0,250 T với lời giải SGK trên vietjack.com). Theo PowerPoint KGV, Vận dụng câu 4 (Bảng 20.1 và bảng lời giải B, ΔB) và PowerPoint PPTVL 12 (Bảng 20.1 với L = 0,7 cm ở hai cột cuối). Tính lại: B lần lượt 0,2667; 0,2451; 0,2475; 0,2475; 0,2521; 0,2405 T; trung bình 0,2499 T; sai số trung bình 0,0063 T. Bổ sung ý “định luật III Newton” cho câu a (KGV chỉ nêu lực từ thẳng đứng)."
     },
 
-    /* ===== 13. Hoạt động năng lực số / AI ===== */
+    /* ===== 13. Thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment" },
+      tieu: { vi: "Kiểm chứng bằng thí nghiệm: định luật Lenz và F = BIL", en: "Check with experiments: Lenz's law and F = BIL" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Phòng thí nghiệm điện từ Faraday (PhET)", en: "Faraday's Electromagnetic Lab (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Faraday's Electromagnetic Lab”",
+              ds: [
+                { vi: "Chọn màn hình Pickup Coil (cuộn dây thu nối bóng đèn); bật hiển thị đường sức (field).", en: "Choose the Pickup Coil screen (a coil with a light bulb); show the field lines." },
+                { vi: "Dự đoán (Ví dụ 1): đưa cực N lại gần cuộn dây rồi kéo ra xa, đèn sáng lúc nào? Dòng điện có đổi chiều không?", en: "Predict (Example 1): move the N pole towards the coil, then away. When does the bulb light? Does the current change direction?" },
+                { vi: "Quan sát: đèn chỉ sáng khi nam châm chuyển động; chuyển động nhanh hơn → sáng hơn (|e_c| = N|ΔΦ/Δt|); đổi sang vôn kế để thấy dòng đổi chiều.", en: "Observe: the bulb lights only while the magnet moves; faster → brighter (|e| = N|ΔΦ/Δt|); switch to the voltmeter to see the current reverse." },
+                { vi: "Kết luận: từ thông biến thiên mới có dòng điện cảm ứng; chiều dòng điện chống lại sự biến thiên (Lenz).", en: "Conclude: only a changing flux gives an induced current; its direction opposes the change (Lenz)." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Đo lực từ F = BIL bằng cân điện tử (thí nghiệm thật)", en: "Motor effect F = BIL with a top-pan balance (real practical)" },
+              yt: "X31bjQpjb9s",
+              nguon: "YouTube – kênh Malmesbury Education, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Motor Effect F=BIL - Physics A-level Practical”, tác giả Malmesbury Education",
+              ghi: { vi: "Cách bố trí tương tự Hình 20.6 (Bài tập 4); thầy/cô xem trước để chọn đoạn chiếu.", en: "The set-up is like Figure 20.6 (Exercise 4); preview the video to choose the part to show." },
+              ds: [
+                { vi: "Hỏi trước khi xem: tăng I gấp đôi thì số chỉ của cân thay đổi thế nào? (F ∝ I → độ thay đổi gấp đôi).", en: "Ask before watching: if I doubles, how does the balance reading change? (F ∝ I → the change doubles)." },
+                { vi: "Quan sát cách đặt dây cố định, nam châm trên cân, cách ghi I và số chỉ của cân.", en: "Watch how the wire is fixed, the magnets sit on the balance, and how I and the reading are recorded." },
+                { vi: "Kết luận: F = Δm·g tỉ lệ với I; độ dốc đồ thị F – I bằng BL → tính được B (như Bảng 20.1).", en: "Conclude: F = Δm·g is proportional to I; the slope of the F–I graph is BL → we can find B (as in Table 20.1)." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's check our answers with a simulation and a real experiment.", "Cùng kiểm chứng đáp án bằng một mô phỏng và một thí nghiệm thật."],
+        ["Move the north pole towards the coil. The bulb lights only while the magnet moves.", "Đưa cực Bắc lại gần cuộn dây. Đèn chỉ sáng khi nam châm đang chuyển động."],
+        ["In the video, the magnets sit on a balance and the wire is fixed above them.", "Trong video, nam châm đặt trên cân, dây dẫn được giữ cố định phía trên."],
+        ["When the current flows, the balance reading changes by the magnetic force.", "Khi có dòng điện, số chỉ của cân thay đổi đúng bằng lực từ."]
+      ],
+      hoiGV: [
+        ["Why does the bulb go out when the magnet stops?", "Vì sao đèn tắt khi nam châm dừng lại?", "The flux no longer changes, so there is no induced e.m.f. (từ thông không biến thiên nên không có suất điện động cảm ứng)."],
+        ["The reading changes by 1.5 g. What is the magnetic force? (g = 10 m/s²)", "Số chỉ của cân thay đổi 1,5 g. Lực từ bằng bao nhiêu? (g = 10 m/s²)", "F = 0.0015 × 10 = 0.015 N (F = 0,0015 · 10 = 0,015 N)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch the balance reading carefully.", "Quan sát kĩ số chỉ của cân."]
+      ],
+      tu: [["pickup coil", "/ˈpɪkʌp kɔɪl/", "cuộn dây thu"], ["top-pan balance", "/ˌtɒp pæn ˈbæləns/", "cân đĩa (cân điện tử)"], ["reading", "/ˈriːdɪŋ/", "số chỉ"], ["motor effect", "/ˈməʊtə ɪˈfekt/", "tác dụng lực từ lên dòng điện"]],
+      meo: "Slide thêm, kiểm chứng Ví dụ 1 (định luật Lenz) và Ví dụ 6 (Bài tập 4, đo B bằng cân điện tử). Cần mạng: mô phỏng PhET mở ngay trên slide, video mở ngay trên slide. Không có mạng: làm thí nghiệm nam châm – ống dây – điện kế của Bài 16 nếu phòng thí nghiệm có. Câu hỏi 1,5 g ứng với cột thứ hai của Bảng 20.1 (F = 0,015 N). Video là bài thực hành chương trình A-level (Anh), dùng đơn vị SI; thầy/cô xem trước để chọn đoạn.",
+      them: true
+    },
+
+    /* ===== 14. Hoạt động năng lực số / AI ===== */
     {
       phut: 7,
       hd: { vi: "Tiết 2 · Năng lực số & AI", en: "Period 2 · Digital skills & AI" },
@@ -448,7 +609,7 @@ window.BAI_GIANG = {
               { vi: "Nhập Bảng 20.1 theo cột: A = I (A), B = L (cm), C = F (N).", en: "Type Table 20.1 in columns: A = I (A), B = L (cm), C = F (N)." },
               { vi: "Ô D2: `=C2/(A2*B2/100)` rồi kéo xuống → B từng lần đo.", en: "Cell D2: `=C2/(A2*B2/100)`, then fill down → B for each reading." },
               { vi: "`=AVERAGE(D2:D7)` → B̄; cột E: `=ABS(D2-$D$8)` → ΔB.", en: "`=AVERAGE(D2:D7)` → mean B; column E: `=ABS(D2-$D$8)` → ΔB." },
-              { vi: "So với kết quả tính tay ở slide trước.", en: "Compare with your hand calculation on the last slide." }
+              { vi: "So với kết quả tính tay ở slide 12.", en: "Compare with your hand calculation on slide 12." }
             ], so: true }
           ],
           [
@@ -476,7 +637,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động cho năng lực số 1.3.NC1b, 5.2.NC1b và khung 3439 NLc, NLb (Phụ lục I/III). Bảng tính tiếng Việt có thể dùng “;” thay “,” trong hàm. Gợi ý lỗi thường gặp của AI với Ví dụ 3: dùng F = P sin 60°, quên hai dây, đổi g = 9,8 trong khi đề cho g = 10. Phụ lục nhắc “lực Lorentz” – SGK KNTT dùng lực từ F = BIL sinθ và định luật Faraday nên hoạt động bám hai nội dung này."
     },
 
-    /* ===== 14. Luyện tập: trắc nghiệm ===== */
+    /* ===== 15. Luyện tập: trắc nghiệm ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -511,7 +672,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, câu 18, 22, 27. Câu 18 đã sửa số liệu: đề gốc I = 0,1 A cho L ≈ 77 m, không có trong phương án → đổi I = 10 A để đáp án 77 cm đúng. Câu 27 tính lại: Q ≈ 1 480,4 J. Còn thời gian: dùng đề luyện tập Bài 20 trên trang."
     },
 
-    /* ===== 15. Luyện tập: hộp quà ===== */
+    /* ===== 16. Luyện tập: hộp quà ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -554,7 +715,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, câu 1, 3, 5, 6, 20 và trò chơi “Ong non” của PowerPoint PPTVL 12 (câu 4 – khung tam giác: phương án đúng trong tệp gốc bị mất chữ; tính lại F_NP = 0,2√3 N ≈ 0,346 N, góc giữa hai lực 150°)."
     },
 
-    /* ===== 16. Vận dụng ===== */
+    /* ===== 17. Vận dụng ===== */
     {
       phut: 4,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -564,10 +725,10 @@ window.BAI_GIANG = {
           [
             { hinh: "vl12-bai20/khung-nen.svg", w: 800, h: 380,
               alt: "Khung dây hình chữ nhật có dòng điện ngược chiều kim đồng hồ, đặt trong từ trường hướng vào trong mặt phẳng; lực từ trên bốn cạnh đều hướng vào trong.",
-              chu: { vi: "Câu 1 (Hình 20.4): mặt khung vuông góc với B⃗ → các lực từ cùng nằm trong mặt khung, hướng vào trong → **nén khung**, khung không quay.", en: "Question 1 (Fig. 20.4): the loop is perpendicular to B⃗ → all forces lie in its plane and point inwards → they **squeeze the loop**; it does not rotate." } }
+              chu: { vi: "Bài tập 1 SGK tr.88 (Hình 20.4): mặt khung vuông góc với B⃗ → các lực từ cùng nằm trong mặt khung, hướng vào trong → **nén khung**, khung không quay.", en: "Exercise 1, p.88 (Fig. 20.4): the loop is perpendicular to B⃗ → all forces lie in its plane and point inwards → they **squeeze the loop**; it does not rotate." } }
           ],
           [
-            { p: { vi: "**Câu 3:** S = 40 cm², B = 0,1 T, mặt vòng dây hợp với B⃗ góc 30° → góc giữa n⃗ và B⃗ là α = 60°.", en: "**Question 3:** S = 40 cm², B = 0.1 T, the plane makes 30° with B⃗ → the angle between n⃗ and B⃗ is α = 60°." } },
+            { p: { vi: "**Bài tập 3 (tr.88):** S = 40 cm², B = 0,1 T, mặt vòng dây hợp với B⃗ góc 30° → góc giữa n⃗ và B⃗ là α = 60°.", en: "**Exercise 3 (p.88):** S = 40 cm², B = 0.1 T, the plane makes 30° with B⃗ → the angle between n⃗ and B⃗ is α = 60°." } },
             { p: { vi: "Φ = BS cos α = 0,1 · 40·10⁻⁴ · cos 60° = **2·10⁻⁴ Wb**.", en: "Φ = BS cos α = 0.1 × 40 × 10⁻⁴ × cos 60° = **2 × 10⁻⁴ Wb**." } },
             { p: { vi: "**Tìm tòi mở rộng:** giải thích phanh điện từ, bếp từ, sạc điện thoại không dây bằng hiện tượng cảm ứng điện từ (từ trường biến thiên → dòng điện cảm ứng).", en: "**Explore:** explain electromagnetic brakes, induction cookers and wireless phone chargers with electromagnetic induction (changing field → induced current)." } }
           ]
@@ -584,10 +745,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Explain one of these devices to your partner in one minute.", "Giải thích một thiết bị cho bạn bên cạnh trong một phút."]],
       tu: [["squeeze", "/skwiːz/", "nén, ép"], ["induction cooker", "/ɪnˈdʌkʃn ˈkʊkə(r)/", "bếp từ"], ["wireless charger", "/ˈwaɪələs ˈtʃɑːdʒə(r)/", "sạc không dây"], ["electromagnetic brake", "/ɪˌlektrəʊmæɡˈnetɪk breɪk/", "phanh điện từ"]],
-      meo: "Theo PowerPoint KGV và PPTVL 12, phần “Vận dụng” (SGK câu 1, 3) và “Tìm tòi mở rộng” của PPTVL 12. Câu 3: lời giải KGV ghi cos 30° → 3,5·10⁻⁴ Wb là nhầm góc; đúng là 2·10⁻⁴ Wb. Hình 20.4 SGK không đọc được: hình vẽ chọn chiều dòng điện để lực nén khung (như đáp án C của KGV). Câu 2 (Hình 20.5) giao về nhà."
+      meo: "SGK tr.88, Bài tập 1 và 3 (đáp án SGK: C – nén khung; Φ = 2·10⁻⁴ Wb, đã đối chiếu vietjack.com). Theo PowerPoint KGV và PPTVL 12, phần “Vận dụng” (SGK câu 1, 3) và “Tìm tòi mở rộng” của PPTVL 12. Câu 3: lời giải KGV ghi cos 30° → 3,5·10⁻⁴ Wb là nhầm góc; đúng là 2·10⁻⁴ Wb. Hình 20.4 SGK không đọc được: hình vẽ chọn chiều dòng điện để lực nén khung (như đáp án C của KGV). Bài tập 2 (Hình 20.5) giao về nhà – đáp án SGK: dòng điện cảm ứng chạy theo thứ tự B → A → D → C."
     },
 
-    /* ===== 17. Củng cố: đúng/sai ===== */
+    /* ===== 18. Củng cố: đúng/sai ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -653,7 +814,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm. Mỗi đội cử 1 bạn lên ghép, đội ghép nhanh nhất được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ. Hết giờ thì giao về nhà ôn từ vựng."
     },
 
-    /* ===== 18. Tổng kết + về nhà ===== */
+    /* ===== 19. Tổng kết + về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -666,7 +827,7 @@ window.BAI_GIANG = {
         ] },
         { ds: [
           { vi: "**Sản phẩm số (3.1.NC1b):** thiết kế sơ đồ tư duy số (phần mềm vẽ sơ đồ hoặc 3–5 trang chiếu) tổng hợp mọi công thức trọng tâm của chương Từ trường, mỗi công thức một ví dụ có số. Ghi rõ phần nào có AI hỗ trợ.", en: "**Digital product (3.1.NC1b):** design a digital mind map (a mind-map app or 3–5 slides) with all the key formulas of the Magnetic fields chapter, each with one worked example. Say which part AI helped with." },
-          { vi: "Làm Vận dụng câu 2 (Hình 20.5 SGK) và bài tập Chương III trong sách bài tập; làm đề luyện tập Bài 20 trên trang.", en: "Do Application question 2 (Fig. 20.5 in the textbook) and the Chapter III exercises in the workbook; do the Lesson 20 practice test on the website." },
+          { vi: "Làm Bài tập 2 SGK tr.88 (Hình 20.5) và bài tập Chương III trong sách bài tập; làm đề luyện tập Bài 20 trên trang.", en: "Do Exercise 2 on p.88 of the textbook (Fig. 20.5) and the Chapter III exercises in the workbook; do the Lesson 20 practice test on the website." },
           { vi: "Chuẩn bị Chương IV. Vật lí hạt nhân – Bài 21. Cấu trúc hạt nhân.", en: "Prepare Chapter IV. Nuclear physics – Lesson 21. The structure of the nucleus." }
         ], so: true }
       ],

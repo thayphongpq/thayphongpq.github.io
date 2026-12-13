@@ -25,11 +25,118 @@
    - Hoạt động năng lực số dùng 5 tốc độ minh hoạ (300…700 m/s) – số liệu minh hoạ, đã tính lại: ⟨v²⟩ = 2,7·10⁵ m²/s², T ≈ 303 K.
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân (1,38), tiếng Anh dùng dấu chấm (1.38). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (1,38), tiếng Anh dùng dấu chấm (1.38).
+   Rà soát 13/12/2026: đối chiếu SGK KNTT (Bài 12 tr.48–50; câu hỏi mục I tr.49, mục II tr.50 – qua lời giải loigiaihay.com), tính lại mọi
+   phép tính (đều đúng); thêm 4 hình vào slide 7 (va chạm – động lượng), 8 (N/3 mỗi phương), 10 (đồ thị Ēđ – T, hình mới), 11 (Ēđ và √⟨v²⟩ của
+   N₂, O₂, CO₂); hình bình lập phương (slide 6) đã sửa trước đó, đã xem lại; thêm slide 13 thí nghiệm (PhET Gas Properties ?locale=en + video
+   “Astro Academy: Principia - Kinetic Theory of Gases”, kênh National Space Academy) → các slide sau lùi 1 số; thống nhất kí hiệu Ēk trong
+   tiếng Anh; "size" → "magnitude"; phương án trắc nghiệm "becomes 4 times bigger" → "is multiplied by 4"/"doubles"; bổ sung đáp án hoiGV slide 22;
+   thêm khbd. Thầy xem lại: tiết 2 dài 52 phút nếu dạy cả slide 13 (thêm) – có thể chuyển slide 18 (đúng/sai) sang tiết 3; nội dung video (tiếng
+   Anh, quay trên trạm vũ trụ) nên xem trước để chọn đoạn. */
 window.BAI_GIANG = {
   ma: "vl12-bai12",
   tomTat: "../#/bai/bai-12-ap-suat-khi-theo-mo-hinh-dong-hoc-phan-tu-quan-he-giua-dong-nang-phan-tu-va-nhiet-do",
   tieuDe: { vi: "Bài 12. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ", en: "Lesson 12. Gas pressure in the kinetic molecular model. Molecular kinetic energy and temperature" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai12.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "3 tiết (135 phút) · tuần 15–16 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video." },
+        { vi: "Phiếu học tập số 1 (áp suất do một phân tử) và số 2 (rút ra Ēđ = (3/2)kT); thẻ đáp án A/B/C/D và thẻ Đúng/Sai.", en: "Worksheet 1 (pressure from one molecule) and Worksheet 2 (deriving Ēk = (3/2)kT); A/B/C/D cards and True/False cards." },
+        { vi: "Mô hình hộp lập phương (hộp giấy) có đánh dấu các mặt ABCD, EFOH; một quả bóng nhỏ để minh hoạ va chạm với tường.", en: "A cube model (a paper box) with faces ABCD and EFOH marked; a small ball to show a collision with a wall." },
+        { vi: "Tệp bảng tính mẫu 5 tốc độ (slide 19); 1–2 hình phân tử do AI tạo (có một hình sai) cho hoạt động AI.", en: "A sample spreadsheet with 5 speeds (slide 19); 1–2 AI-made pictures of molecules (one of them wrong) for the AI activity." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "Ôn: động lượng, định lí biến thiên động lượng (Vật lí 10); phương trình Clapeyron pV = nRT (Bài 11).", en: "Review momentum and the impulse–momentum theorem (Physics 10) and the Clapeyron equation pV = nRT (Lesson 11)." },
+        { vi: "Mỗi nhóm một điện thoại/máy tính có bảng tính (Excel/Google Trang tính) và ứng dụng thiết kế để làm infographic.", en: "One phone or computer per group with a spreadsheet app and a design app for the infographic." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Nêu mục tiêu, năng lực số và AI của bài; khơi gợi dự đoán áp suất khí phụ thuộc những đại lượng nào của phân tử; ôn từ vựng và kiến thức cũ.", en: "Share the objectives, digital skills and AI goals; guess what molecular quantities gas pressure depends on; review old words and ideas." },
+        noiDung: { vi: "Câu hỏi mở đầu SGK tr.48 (khối lượng, tốc độ, mật độ phân tử, lực liên kết); ôn phương trình Clapeyron; ô chữ 7 hàng, từ khoá KINETIC.", en: "The opening question (mass, speed, number density, intermolecular forces); the Clapeyron equation; a 7-row crossword with the keyword KINETIC." },
+        sanPham: { vi: "Dự đoán của các nhóm ghi trên bảng phụ; đáp án ô chữ và từ khoá KINETIC.", en: "Each group's guess on the board; the crossword answers and the keyword KINETIC." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu, năng lực số và AI (slide 1–3, 4 phút); nêu câu hỏi mở đầu (slide 4) và giao nhóm 4 bạn thảo luận 2 phút; phổ biến luật ô chữ (slide 5): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+          thucHien: "Nhóm thảo luận, ghi dự đoán (tăng/giảm theo từng đại lượng) lên bảng phụ; các đội chọn hàng ô chữ, nghe gợi ý tiếng Anh, trả lời trong 15 giây.",
+          baoCao: "Đại diện 1–2 nhóm đọc dự đoán; đội trả lời đúng đánh vần từ bằng tiếng Anh; đội đoán được từ khoá KINETIC được thưởng điểm.",
+          ketLuan: "GV giữ lại các dự đoán để đối chiếu ở slide 9; chốt từ khoá KINETIC (chuyển động) và dẫn vào bài: dùng chuyển động của phân tử để tính áp suất."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Áp suất khí theo mô hình động học phân tử", en: "Gas pressure in the kinetic molecular model" }, slide: [6, 9], tiet: 1,
+        mucTieu: { vi: "Giải thích được chuyển động của phân tử gây ra áp suất lên thành bình; từ mô hình va chạm một chiều mở rộng ra ba chiều, rút ra p = (1/3)μm⟨v²⟩ = (2/3)μĒđ.", en: "Explain how moving molecules cause pressure on the walls; go from a one-dimensional collision to three dimensions and derive p = (1/3)μm⟨v²⟩ = (2/3)μĒk." },
+        noiDung: { vi: "Bình lập phương cạnh ℓ; Hoạt động 1 (vì sao coi là thẳng đều); Phiếu học tập 1: Δp = −2mv, Δt = 2ℓ/v, F = mv²/ℓ, p₁ = mv²/V; N/3 phân tử mỗi phương, ⟨v²⟩; công thức (12.1), (12.2); câu hỏi SGK tr.49 (định luật Boyle; vai trò của μ và Ēđ).", en: "A cube of side ℓ; Activity 1; Worksheet 1: Δp = −2mv, Δt = 2ℓ/v, F = mv²/ℓ, p₁ = mv²/V; N/3 molecules per axis, ⟨v²⟩; formulas (12.1), (12.2); textbook questions on page 49." },
+        sanPham: { vi: "Phiếu học tập 1 hoàn chỉnh; công thức (12.1), (12.2) trong vở; câu trả lời: pV = (2/3)NĒđ = hằng số khi T không đổi; câu hỏi nhanh: μ tăng 2 lần thì p tăng 2 lần.", en: "The completed Worksheet 1; formulas (12.1) and (12.2) in notebooks; the answer pV = (2/3)NĒk = constant at constant T; the quick question: double μ, double p." },
+        toChuc: {
+          chuyenGiao: "GV chiếu mô hình bình lập phương (slide 6), hỏi Hoạt động 1; phát Phiếu học tập 1 (slide 7), yêu cầu nhóm hoàn thành 7 bước trong 6 phút (bảng trống trước, hình va chạm bên cạnh); slide 8: giao câu hỏi “vì sao chia N cho 3?”; slide 9: giao 2 câu hỏi SGK tr.49 và câu hỏi nhanh.",
+          thucHien: "Học sinh dùng định lí biến thiên động lượng (Vật lí 10) tính Δp, Δt, F, p theo nhóm; thảo luận cặp 1 phút về N/3 và ⟨v²⟩; trả lời câu hỏi nhanh bằng thẻ đáp án.",
+          baoCao: "Nhóm 1 trình bày bước 4–5, nhóm 2 trình bày bước 6–7 trên bảng; học sinh khác nhận xét; một học sinh chứng minh pV = hằng số (định luật Boyle).",
+          ketLuan: "GV chốt: áp suất khí do phân tử va chạm vào thành bình; p = (1/3)μm⟨v²⟩ = (2/3)μĒđ với μ = N/V; đối chiếu với dự đoán ở slide 4. Học sinh chép (12.1), (12.2)."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Quan hệ giữa động năng phân tử và nhiệt độ; thí nghiệm kiểm chứng", en: "Molecular kinetic energy and temperature; experiment corner" }, slide: [10, 13], tiet: 2,
+        mucTieu: { vi: "Nêu được k = R/N_A; so sánh (12.2) với pV = nRT rút ra Ēđ = (3/2)kT, tức động năng tịnh tiến trung bình tỉ lệ thuận với T; nêu các hệ quả; kiểm chứng bằng mô phỏng và video (1.2.NC1b).", en: "State k = R/N_A; compare (12.2) with pV = nRT to get Ēk = (3/2)kT, so the average translational kinetic energy is proportional to T; state the consequences; check them with a simulation and a video." },
+        noiDung: { vi: "Phiếu học tập 2; đồ thị Ēđ – T; ba hệ quả (cùng T thì cùng Ēđ; nhiệt độ là số đo Ēđ); câu hỏi SGK tr.50 (đẳng tích p ~ T; so sánh N₂, O₂, CO₂); mô phỏng PhET Gas Properties và video Astro Academy: Principia.", en: "Worksheet 2; the Ēk–T graph; three consequences; textbook questions on page 50 (p ~ T at constant V; N₂, O₂, CO₂); the PhET Gas Properties simulation and the Astro Academy: Principia video." },
+        sanPham: { vi: "Phiếu học tập 2: Ēđ = (3/2)kT, k ≈ 1,38·10⁻²³ J/K; bảng N₂, O₂, CO₂ (Ēđ = 6,21·10⁻²¹ J; 517, 483, 412 m/s); dự đoán và kết quả quan sát mô phỏng (p tăng khi T tăng; tăng gấp đôi số hạt thì p tăng khoảng 2 lần).", en: "Worksheet 2: Ēk = (3/2)kT, k ≈ 1.38 × 10⁻²³ J/K; the N₂, O₂, CO₂ table (6.21 × 10⁻²¹ J; 517, 483, 412 m/s); predictions and simulation results." },
+        toChuc: {
+          chuyenGiao: "GV giao Phiếu học tập 2 theo cặp (slide 10, 8 phút): viết pV theo (12.2), viết pV = nRT với N = n·N_A, so sánh; slide 11: hỏi “ở cùng nhiệt độ, phân tử nhẹ hay nặng nhanh hơn?”; slide 12: mỗi nhóm tính một khí (N₂, O₂ hoặc CO₂); slide 13 (nếu có mạng): yêu cầu ghi dự đoán trước khi đun nóng khí trong mô phỏng và xem video.",
+          thucHien: "Học sinh biến đổi, dùng máy tính cầm tay tính k = 8,31/6,02·10²³; nhóm tính m = M/N_A và √(3kT/m); quan sát mô phỏng (giữ V không đổi, đun nóng; tăng gấp đôi số hạt; màn hình Energy) và video bi chuyển động trên trạm vũ trụ.",
+          baoCao: "Một học sinh lên bảng trình bày Phiếu 2; ba nhóm điền kết quả vào bảng slide 12; cả lớp so sánh dự đoán với số chỉ áp kế, nhiệt kế trong mô phỏng.",
+          ketLuan: "GV chốt: Ēđ = (3/2)kT, k = R/N_A ≈ 1,38·10⁻²³ J/K; nhiệt độ tuyệt đối là số đo động năng trung bình của phân tử; cùng T thì Ēđ như nhau, √⟨v²⟩ tỉ lệ nghịch với √m; đẳng tích thì p ~ T. Không có mạng thì bỏ slide 13, dùng hình slide 11."
+        } },
+      { ten: { vi: "Luyện tập 1: ví dụ và bài tập", en: "Practice 1: worked examples and problems" }, slide: [14, 18], tiet: 2,
+        mucTieu: { vi: "Vận dụng Ēđ = (3/2)kT, √⟨v²⟩ = √(3kT/m), p = μkT, pV = (m/M)RT giải bài tập; củng cố kiến thức bằng trắc nghiệm, đúng/sai.", en: "Use Ēk = (3/2)kT, √⟨v²⟩ = √(3kT/m), p = μkT and pV = (m/M)RT in problems; check understanding with multiple choice and true/false." },
+        noiDung: { vi: "Ví dụ Ēđ ở 27 °C và √⟨v²⟩ của O₂; p = μkT và μ ở điều kiện tiêu chuẩn; bài bóng thám không H₂; 3 câu trắc nghiệm; 8 câu đúng/sai.", en: "Ēk at 27 °C and √⟨v²⟩ of O₂; p = μkT and μ at standard conditions; the H₂ weather balloon; 3 multiple-choice questions; 8 true/false statements." },
+        sanPham: { vi: "Lời giải: 6,21·10⁻²¹ J; 483 m/s; 2,69·10²⁵ phân tử/m³; 16 g và 32 g; đáp án trắc nghiệm, đúng/sai.", en: "Answers: 6.21 × 10⁻²¹ J; 483 m/s; 2.69 × 10²⁵ molecules/m³; 16 g and 32 g; quiz answers." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn ví dụ slide 14 (nhấn mạnh đổi °C sang K, M sang kg/mol); giao bài slide 15–16 theo cặp (mỗi bài 2–3 phút); tổ chức trắc nghiệm (slide 17) và đúng/sai (slide 18) bằng thẻ.",
+          thucHien: "Học sinh giải vào vở bằng máy tính cầm tay, so kết quả với bạn bên cạnh; cả lớp giơ thẻ đáp án sau 15 giây mỗi câu.",
+          baoCao: "Học sinh lên bảng trình bày bài 15–16; học sinh chọn sai giải thích lại câu sai bằng công thức.",
+          ketLuan: "GV sửa lỗi thường gặp: quên đổi sang kelvin, dùng M theo g/mol khi tính tốc độ, nhầm √⟨v²⟩ ~ √T với ~ T, dùng p₁V₁/T₁ = p₂V₂/T₂ khi lượng khí thay đổi. Hết giờ thì chuyển slide 18 sang đầu tiết 3."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: dữ liệu mô phỏng, hệ thống mô phỏng, infographic", en: "Digital skills and AI" }, slide: [19, 21], tiet: 3,
+        mucTieu: { vi: "Đánh giá dữ liệu từ mô phỏng va chạm phân tử (1.2.NC1b); dùng bảng tính/mô phỏng kiểm chứng hệ thức áp suất và quan hệ với T (5.3.NC1a); thiết kế infographic (3.1.NC1a); hiểu cách AI đi từ dữ liệu từng hạt đến đại lượng thống kê, phân tích hệ thống đầu vào – mô hình – đầu ra (NLc, NLd).", en: "Evaluate simulation data; use a spreadsheet to check the pressure formula and its link with T; design an infographic; understand how AI goes from particle data to statistics; analyse input – model – output." },
+        noiDung: { vi: "Bảng tính 5 tốc độ N₂ (500 m/s; ⟨v²⟩ = 2,7·10⁵ m²/s²; Ēđ ≈ 6,28·10⁻²¹ J; T ≈ 303 K; p ≈ 1,05·10⁵ Pa); thử nhân tốc độ với √2; bảng đầu vào – mô hình – đầu ra; kiểm tra hình 3D do AI tạo; dàn ý infographic “Vì sao chất khí có áp suất?”.", en: "A 5-speed spreadsheet for N₂; multiply the speeds by √2; the input – model – output table; checking an AI 3D picture; planning the infographic “Why do gases have pressure?”." },
+        sanPham: { vi: "Bảng tính của nhóm; một câu nhận xét về độ tin cậy dữ liệu; nhận xét đúng/sai về hình AI; dàn ý infographic trên giấy.", en: "Each group's spreadsheet; one sentence on data reliability; comments on the AI picture; an infographic plan on paper." },
+        toChuc: {
+          chuyenGiao: "GV giao nhóm nhập 5 tốc độ vào bảng tính và tính các đại lượng (slide 19, 10 phút); chiếu bảng hệ thống mô phỏng và 1–2 hình AI chuẩn bị sẵn (slide 20); giao phác thảo infographic 5 phút (slide 21).",
+          thucHien: "Nhóm nhập công thức =AVERAGE, tính Ēđ, T, p; thử nhân tốc độ với √2; chỉ ra đầu vào/đầu ra; tìm chỗ sai trong hình AI (ví dụ phân tử khí xếp sát nhau); phác thảo infographic.",
+          baoCao: "Nhóm giơ màn hình bảng tính, đọc T và p; nêu câu nhận xét về độ tin cậy; 1–2 nhóm trình bày nhận xét hình AI.",
+          ketLuan: "GV chốt: 5 phân tử là quá ít, khí thật có khoảng 10²⁵ phân tử/m³ nên cần thống kê; ⟨v²⟩ tăng 2 lần thì T, p tăng 2 lần; luôn kiểm tra kết quả của máy tính/AI bằng định luật vật lí. Infographic hoàn thành ở nhà. Lớp không có máy thì làm bằng máy tính cầm tay."
+        } },
+      { ten: { vi: "Luyện tập 2: trò chơi Hộp quà bí mật", en: "Practice 2: the mystery-box game" }, slide: [22, 22], tiet: 3,
+        mucTieu: { vi: "Ôn tập các công thức và khái niệm của bài; luyện nói tiếng Anh.", en: "Review the formulas and ideas of the lesson; practise speaking English." },
+        noiDung: { vi: "7 hộp: mật độ μ, Ēđ ở 0 °C, hộp may mắn, đun nóng đẳng tích, hằng số Boltzmann, phân tử nhanh nhất, đọc công thức bằng tiếng Anh.", en: "Seven boxes: μ, Ēk at 0 °C, a lucky box, heating at constant volume, the Boltzmann constant, the fastest molecule, reading a formula aloud." },
+        sanPham: { vi: "Câu trả lời của các đội; bảng điểm.", en: "Team answers; the score board." },
+        toChuc: {
+          chuyenGiao: "GV chia 4 đội, phổ biến luật: mỗi đội chọn một hộp, bàn 10 giây; trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+          thucHien: "Các đội chọn hộp, thảo luận, trả lời và giải thích bằng công thức.",
+          baoCao: "Đại diện đội trả lời; đội khác bổ sung nếu sai.",
+          ketLuan: "GV chốt đáp án từng hộp (ví dụ Ēđ ở 273 K ≈ 5,65·10⁻²¹ J), công bố đội thắng."
+        } },
+      { ten: { vi: "Vận dụng: giải thích hiện tượng thực tế", en: "Real life" }, slide: [23, 23], tiet: 3,
+        mucTieu: { vi: "Vận dụng mô hình động học phân tử giải thích các hiện tượng thực tế liên quan đến áp suất và nhiệt độ chất khí.", en: "Use the kinetic model to explain everyday facts about gas pressure and temperature." },
+        noiDung: { vi: "Săm xe để ngoài nắng dễ nổ; bơm xe đạp (định luật Boyle và phương trình Clapeyron); nhiệt độ là gì; bình xịt trong ô tô nóng.", en: "A tyre in the sun; pumping a bicycle tyre; what temperature is; a spray can in a hot car." },
+        sanPham: { vi: "Lời giải thích của các nhóm (dùng chuỗi T tăng ⇒ Ēđ tăng ⇒ va chạm mạnh hơn ⇒ p tăng).", en: "Group explanations (T rises ⇒ Ēk rises ⇒ harder hits ⇒ p rises)." },
+        toChuc: {
+          chuyenGiao: "GV chia mỗi nhóm một hiện tượng, yêu cầu giải thích bằng một chuỗi suy luận ngắn, có một câu tiếng Anh.",
+          thucHien: "Nhóm thảo luận 2 phút, viết chuỗi suy luận lên bảng phụ.",
+          baoCao: "Đại diện nhóm trình bày; lớp nhận xét.",
+          ketLuan: "GV chốt: nhiệt độ tuyệt đối là số đo động năng trung bình của chuyển động nhiệt phân tử; nhắc an toàn với bình khí nén, bình xịt."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [24, 27], tiet: 3,
+        mucTieu: { vi: "Hệ thống kiến thức và từ vựng; giao sản phẩm số (infographic) và chuẩn bị Bài 13.", en: "Sum up knowledge and vocabulary; give the digital product (infographic) and the preparation for Lesson 13." },
+        noiDung: { vi: "Trò chơi ghép thẻ Anh – Việt; ba công thức chính; nhiệm vụ về nhà (Sách bài tập, infographic, bảng tính 10 tốc độ, ôn Bài 8–11).", en: "Matching cards; the three main formulas; homework (workbook, infographic, a 10-speed spreadsheet, review Lessons 8–11)." },
+        sanPham: { vi: "Kết quả ghép thẻ; học sinh viết lại ba công thức; ghi nhiệm vụ về nhà.", en: "Matching results; the three formulas written from memory; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 24), yêu cầu viết lại ba công thức không nhìn sách (slide 25), giao nhiệm vụ về nhà (slide 26) kèm tiêu chí chấm infographic.",
+          thucHien: "Mỗi đội cử một bạn lên ghép thẻ; cả lớp đọc to thuật ngữ tiếng Anh; viết công thức vào vở.",
+          baoCao: "Đội nhanh và đúng nhất được khen; 1–2 học sinh đọc ba công thức bằng tiếng Anh.",
+          ketLuan: "GV tổng kết bài, nhắc hạn nộp infographic và chuẩn bị Bài 13; chào lớp (slide 27)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -51,7 +158,7 @@ window.BAI_GIANG = {
         ["Work in groups of four today.", "Hôm nay các em làm việc theo nhóm bốn bạn."]
       ],
       tu: [["kinetic molecular model", "/kɪˈnetɪk məˈlekjələ ˈmɒdl/", "mô hình động học phân tử"], ["gas pressure", "/ɡæs ˈpreʃə(r)/", "áp suất chất khí"], ["molecule", "/ˈmɒlɪkjuːl/", "phân tử"]],
-      meo: "Bài 3 tiết (Phụ lục III: tuần 15–16, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Áp suất khí theo mô hình động học phân tử (slide 2–9). Tiết 2: II. Quan hệ giữa động năng phân tử và nhiệt độ, ví dụ, luyện tập (slide 10–17). Tiết 3: hoạt động năng lực số/AI, trò chơi, vận dụng, củng cố, tổng kết (slide 18–26). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập 1, 2; câu hỏi; trắc nghiệm) và PPTVL 12 (.ppt cũ – đã tự trích chữ: hoạt động 1–3, bình lập phương ABCD, bài tập vận dụng). Trang SGK ghi theo ước lượng – thầy chỉnh lại nếu lệch."
+      meo: "Bài 3 tiết (Phụ lục III: tuần 15–16, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Áp suất khí theo mô hình động học phân tử (slide 2–9). Tiết 2: II. Quan hệ giữa động năng phân tử và nhiệt độ, thí nghiệm (slide 13, phần thêm), ví dụ, luyện tập (slide 10–18). Tiết 3: hoạt động năng lực số/AI, trò chơi, vận dụng, củng cố, tổng kết (slide 19–27). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập 1, 2; câu hỏi; trắc nghiệm) và PPTVL 12 (.ppt cũ – đã tự trích chữ: hoạt động 1–3, bình lập phương ABCD, bài tập vận dụng). Trang SGK đã đối chiếu: Bài 12 SGK KNTT tr.48–50 (câu hỏi mục I tr.49, mục II tr.50)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -105,7 +212,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Can we measure the speed of one gas molecule in class?", "Trên lớp ta có đo được tốc độ của một phân tử khí không?", "No, we use models and averages (không, ta dùng mô hình và giá trị trung bình)."]],
       tu: [["statistical", "/stəˈtɪstɪkl/", "thống kê"], ["infographic", "/ˌɪnfəʊˈɡræfɪk/", "đồ hoạ thông tin"], ["visualise", "/ˈvɪʒuəlaɪz/", "trực quan hoá"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở tiết 3 (slide 18–20) và nhiệm vụ về nhà."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: thí nghiệm mô phỏng (slide 13), tiết 3 (slide 19–21) và nhiệm vụ về nhà."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -188,7 +295,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Look at the figure and name the wall the molecule hits.", "Nhìn hình và gọi tên thành bình mà phân tử va vào."]],
       tu: [["cube", "/kjuːb/", "hình lập phương"], ["elastic collision", "/ɪˈlæstɪk kəˈlɪʒn/", "va chạm đàn hồi"], ["bounce back", "/baʊns bæk/", "bật ngược lại"]],
-      meo: "Theo PowerPoint PPTVL 12 (mô hình bình lập phương, các mặt ABCD và EFOH, Hoạt động 1) và KGV (đề Phiếu học tập số 1). Hình vẽ lại theo mô tả. Lưu ý trả lời Hoạt động 1 của PPTVL 12 (“mỗi phân tử là hệ cô lập”) được viết lại cho rõ: giữa hai va chạm phân tử không chịu lực."
+      meo: "SGK tr.48, Hoạt động 1. Theo PowerPoint PPTVL 12 (mô hình bình lập phương, các mặt ABCD và EFOH, Hoạt động 1) và KGV (đề Phiếu học tập số 1). Hình vẽ lại theo mô tả. Lưu ý trả lời Hoạt động 1 của PPTVL 12 (“mỗi phân tử là hệ cô lập”) được viết lại cho rõ: giữa hai va chạm phân tử không chịu lực."
     },
 
     /* ===== 7. Phiếu học tập 1 ===== */
@@ -197,7 +304,8 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 1 · I. Áp suất khí", en: "Period 1 · I. Gas pressure" },
       tieu: { vi: "Phiếu học tập số 1: áp suất do một phân tử gây ra", en: "Worksheet 1: the pressure from one molecule" },
       khoi: [
-        { bang: {
+        { cot: [
+        [{ bang: {
           dau: [{ vi: "Bước", en: "Step" }, { vi: "Đại lượng", en: "Quantity" }, { vi: "Kết quả", en: "Result" }],
           hang: [
             [{ vi: "1", en: "1" }, { vi: "Động lượng trước / sau va chạm", en: "Momentum before / after" }, { vi: "mv và −mv", en: "mv and −mv" }],
@@ -208,7 +316,10 @@ window.BAI_GIANG = {
             [{ vi: "6", en: "6" }, { vi: "Diện tích thành ABCD", en: "Area of wall ABCD" }, { vi: "S = ℓ²", en: "S = ℓ²" }],
             [{ vi: "7", en: "7" }, { vi: "Áp suất do một phân tử (p = F/S)", en: "Pressure from one molecule (p = F/S)" }, { vi: "**p₁ = mv²/ℓ³ = mv²/V**", en: "**p₁ = mv²/ℓ³ = mv²/V**" }]
           ]
-        } }
+        } }],
+        [{ hinh: "vl12-bai12/va-cham-dong-luong.svg", alt: "Phân tử động lượng +mv tới thành ABCD, bật lại với −mv; độ biến thiên động lượng của phân tử −2mv, thành bình nhận +2mv", w: 800, h: 360,
+          chu: { vi: "Chọn chiều dương Ox: p₁ = mv, p₂ = −mv ⇒ Δp = −2mv; theo định luật III Newton, thành bình nhận động lượng 2mv.", en: "Take Ox as positive: p₁ = mv, p₂ = −mv ⇒ Δp = −2mv; by Newton's third law, the wall receives a momentum of 2mv." } }]
+        ] }
       ],
       giang: [
         ["Before the collision the momentum is m v. After it, minus m v.", "Trước va chạm động lượng là mv. Sau va chạm là âm mv."],
@@ -231,11 +342,15 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 1 · I. Áp suất khí", en: "Period 1 · I. Gas pressure" },
       tieu: { vi: "I.2. Tác dụng của N phân tử khí lên thành bình", en: "I.2. The push of N molecules on the wall" },
       khoi: [
-        { ds: [
+        { cot: [
+        [{ ds: [
           { vi: "N rất lớn, phân tử chuyển động hỗn loạn ⇒ ba hướng Ox, Oy, Oz bình đẳng: coi như **N/3** phân tử chuyển động theo phương Ox (qua lại giữa EFOH và ABCD).", en: "N is huge and the motion is random ⇒ the three directions Ox, Oy, Oz are equal: about **N/3** molecules move along Ox (between EFOH and ABCD)." },
           { vi: "Tốc độ các phân tử khác nhau ⇒ thay v² bằng **trung bình của bình phương tốc độ**: ⟨v²⟩ = (v₁² + v₂² + … + v_N²)/N.", en: "The molecules have different speeds ⇒ replace v² by the **mean square speed**: ⟨v²⟩ = (v₁² + v₂² + … + v_N²)/N." },
           { vi: "p = (N/3) · m⟨v²⟩/V", en: "p = (N/3) × m⟨v²⟩/V" }
-        ], so: true },
+        ], so: true }],
+        [{ hinh: "vl12-bai12/ba-phuong-n3.svg", alt: "N phân tử chuyển động hỗn loạn; tính trung bình coi như N/3 phân tử chuyển động theo mỗi phương Ox, Oy, Oz", w: 800, h: 360,
+          chu: { vi: "Chuyển động hỗn loạn ⇒ trung bình N/3 phân tử theo mỗi phương.", en: "Random motion ⇒ on average N/3 molecules along each axis." } }]
+        ] },
         { ghiNho: [
           { vi: "**p = (1/3)μm⟨v²⟩** (12.1), với **μ = N/V** là mật độ phân tử (số phân tử trong một đơn vị thể tích).", en: "**p = (1/3)μm⟨v²⟩** (12.1), where **μ = N/V** is the number of molecules per unit volume." },
           { vi: "Với Ēđ = (1/2)m⟨v²⟩ là động năng tịnh tiến trung bình của phân tử: **p = (2/3)μĒđ** (12.2).", en: "With Ēk = (1/2)m⟨v²⟩, the average translational kinetic energy of a molecule: **p = (2/3)μĒk** (12.2)." }
@@ -266,7 +381,7 @@ window.BAI_GIANG = {
         { p: { vi: "**Câu 2.** Vì sao p phụ thuộc μ và Ēđ? – μ càng lớn thì số phân tử va vào thành bình càng nhiều; Ēđ càng lớn thì mỗi phân tử va chạm càng mạnh ⇒ áp suất càng lớn.", en: "**Question 2.** Why does p depend on μ and Ēk? – A bigger μ means more molecules hit the wall; a bigger Ēk means each hit is harder ⇒ higher pressure." } },
         { hoi: {
           cau: { vi: "Giữ nguyên Ēđ, nếu mật độ phân tử tăng gấp đôi thì áp suất khí", en: "If Ēk stays the same and the number of molecules per unit volume doubles, the gas pressure" },
-          chon: [{ vi: "tăng gấp đôi.", en: "doubles." }, { vi: "tăng gấp bốn.", en: "becomes four times bigger." }, { vi: "không đổi.", en: "does not change." }, { vi: "giảm một nửa.", en: "halves." }],
+          chon: [{ vi: "tăng gấp đôi.", en: "doubles." }, { vi: "tăng gấp bốn.", en: "is multiplied by four." }, { vi: "không đổi.", en: "does not change." }, { vi: "giảm một nửa.", en: "halves." }],
           dung: 0,
           giai: { vi: "p = (2/3)μĒđ: p tỉ lệ thuận với μ.", en: "p = (2/3)μĒk: p is proportional to μ." }
         } }
@@ -276,8 +391,9 @@ window.BAI_GIANG = {
         ["More molecules, more hits. Faster molecules, harder hits.", "Nhiều phân tử hơn, nhiều va chạm hơn. Phân tử nhanh hơn, va chạm mạnh hơn."]
       ],
       hoiGV: [["Look back at your warm-up guess. Was it right?", "Xem lại dự đoán lúc khởi động. Có đúng không?", "Pressure depends on μ, m and ⟨v²⟩ (áp suất phụ thuộc μ, m và ⟨v²⟩)."]],
+      lenh: [["Answer the two questions in pairs. Then show your answer card.", "Trả lời hai câu hỏi theo cặp. Sau đó giơ thẻ đáp án."]],
       tu: [["agree with", "/əˈɡriː wɪð/", "phù hợp với"], ["experiment", "/ɪkˈsperɪmənt/", "thực nghiệm, thí nghiệm"]],
-      meo: "Theo PowerPoint KGV, câu hỏi “Hãy chứng tỏ hệ thức (12.1) phù hợp với định luật Boyle” và câu 2 (giải thích phụ thuộc μ, Ēđ); PPTVL 12, Câu hỏi 1, 2. Ở câu 1 cần biết Ēđ chỉ phụ thuộc T – sẽ chứng minh ở mục II; tiết 1 có thể chỉ nêu “giả thiết” rồi quay lại ở tiết 2."
+      meo: "SGK tr.49, Câu hỏi 1, 2. Theo PowerPoint KGV, câu hỏi “Hãy chứng tỏ hệ thức (12.1) phù hợp với định luật Boyle” và câu 2 (giải thích phụ thuộc μ, Ēđ); PPTVL 12, Câu hỏi 1, 2. Ở câu 1 cần biết Ēđ chỉ phụ thuộc T – sẽ chứng minh ở mục II; tiết 1 có thể chỉ nêu “giả thiết” rồi quay lại ở tiết 2."
     },
 
     /* ===== 10. II. Phiếu học tập 2 ===== */
@@ -286,11 +402,15 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 2 · II. Động năng và nhiệt độ", en: "Period 2 · II. Kinetic energy and temperature" },
       tieu: { vi: "II. Quan hệ giữa động năng phân tử và nhiệt độ (Phiếu học tập số 2)", en: "II. Molecular kinetic energy and temperature (Worksheet 2)" },
       khoi: [
-        { ds: [
+        { cot: [
+        [{ ds: [
           { vi: "Từ (12.2): pV = (2/3)μV·Ēđ = (2/3)NĒđ.", en: "From (12.2): pV = (2/3)μV × Ēk = (2/3)NĒk." },
           { vi: "Phương trình Clapeyron: pV = nRT, với N = n·N_A (N_A = 6,02·10²³ mol⁻¹ là số Avogadro).", en: "The Clapeyron equation: pV = nRT, with N = n·N_A (N_A = 6.02 × 10²³ mol⁻¹ is the Avogadro constant)." },
           { vi: "So sánh: (2/3)n·N_A·Ēđ = nRT ⇒ Ēđ = (3/2)(R/N_A)T.", en: "Compare: (2/3)n·N_A·Ēk = nRT ⇒ Ēk = (3/2)(R/N_A)T." }
-        ], so: true },
+        ], so: true }],
+        [{ hinh: "vl12-bai12/do-thi-Ek-T.svg", alt: "Đồ thị Ēđ theo T là đường thẳng qua gốc toạ độ: 300 K ứng với 6,21·10⁻²¹ J, 600 K ứng với 12,42·10⁻²¹ J", w: 760, h: 400,
+          chu: { vi: "Đồ thị Ēđ – T là đường thẳng qua gốc O, hệ số góc (3/2)k: T tăng 2 lần thì Ēđ tăng 2 lần.", en: "The Ēk–T graph is a straight line through O with slope (3/2)k: double T and Ēk doubles." } }]
+        ] },
         { ghiNho: [
           { vi: "**Ēđ = (3/2)kT** (12.3), với **k = R/N_A = 8,31/(6,02·10²³) ≈ 1,38·10⁻²³ J/K** là hằng số Boltzmann.", en: "**Ēk = (3/2)kT** (12.3), where **k = R/N_A = 8.31/(6.02 × 10²³) ≈ 1.38 × 10⁻²³ J/K** is the Boltzmann constant." },
           { vi: "Động năng tịnh tiến trung bình của phân tử tỉ lệ thuận với nhiệt độ tuyệt đối T.", en: "The average translational kinetic energy of a molecule is proportional to the absolute temperature T." }
@@ -316,11 +436,15 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 2 · II. Động năng và nhiệt độ", en: "Period 2 · II. Kinetic energy and temperature" },
       tieu: { vi: "Hệ quả: nhiệt độ là gì?", en: "Consequences: what is temperature?" },
       khoi: [
-        { ds: [
+        { cot: [
+        [{ ds: [
           { vi: "Các khí khác nhau (khối lượng phân tử khác nhau) nhưng **cùng nhiệt độ** thì động năng trung bình của phân tử **bằng nhau**.", en: "Different gases (different molecular masses) at the **same temperature** have the **same** average molecular kinetic energy." },
           { vi: "Động năng trung bình của phân tử càng lớn thì nhiệt độ của khí càng cao.", en: "The bigger the average kinetic energy of the molecules, the higher the temperature of the gas." },
           { vi: "Vì Ēđ tỉ lệ thuận với T nên có thể coi **nhiệt độ tuyệt đối là số đo động năng trung bình của phân tử** theo một đơn vị khác.", en: "Since Ēk is proportional to T, **absolute temperature is a measure of the average kinetic energy of the molecules** in another unit." }
-        ], so: true },
+        ], so: true }],
+        [{ hinh: "vl12-bai12/toc-do-khi.svg", alt: "Ở 300 K: Ēđ của N₂, O₂, CO₂ đều bằng 6,21·10⁻²¹ J; √⟨v²⟩ lần lượt 517, 483, 412 m/s", w: 800, h: 380,
+          chu: { vi: "Cùng 300 K: Ēđ bằng nhau; phân tử nặng hơn có √⟨v²⟩ nhỏ hơn.", en: "At 300 K: equal Ēk; heavier molecules have a smaller √⟨v²⟩." } }]
+        ] },
         { hoi: {
           cau: { vi: "Ở cùng nhiệt độ, phân tử helium (nhẹ) và phân tử oxygen (nặng) có", en: "At the same temperature, a helium molecule (light) and an oxygen molecule (heavy) have" },
           chon: [
@@ -338,6 +462,7 @@ window.BAI_GIANG = {
         ["So temperature tells us how fast, on average, the molecules move.", "Vậy nhiệt độ cho ta biết trung bình các phân tử chuyển động nhanh thế nào."]
       ],
       hoiGV: [["Which moves faster at the same temperature: a light or a heavy molecule?", "Ở cùng nhiệt độ, phân tử nhẹ hay nặng chuyển động nhanh hơn?", "The light one (phân tử nhẹ)."]],
+      lenh: [["Look at the bar charts and compare the three gases.", "Nhìn biểu đồ cột và so sánh ba khí."]],
       tu: [["consequence", "/ˈkɒnsɪkwəns/", "hệ quả"], ["measure", "/ˈmeʒə(r)/", "số đo, thước đo"]],
       meo: "Theo PowerPoint KGV, slide sau phiếu học tập số 2 (ba hệ quả) và PPTVL 12 (hệ quả, kết luận). Đây cũng là câu trả lời phần Vận dụng của KGV “Theo quan điểm thuyết động học phân tử thì nhiệt độ là gì?”."
     },
@@ -371,10 +496,64 @@ window.BAI_GIANG = {
       ],
       lenh: [["Group work: each group does one gas, then share your result.", "Mỗi nhóm tính một khí rồi chia sẻ kết quả."]],
       tu: [["isochoric", "/ˌaɪsəˈkɒrɪk/", "đẳng tích"], ["carbon dioxide", "/ˌkɑːbən daɪˈɒksaɪd/", "khí carbon dioxide"], ["square root", "/skweə ruːt/", "căn bậc hai"]],
-      meo: "Theo PowerPoint KGV, “Câu hỏi (SGK – tr50)” và PPTVL 12, Câu hỏi 3, 4. Đã sửa câu trả lời của PPTVL 12 (“tốc độ TB tỉ lệ nghịch với khối lượng phân tử” → tỉ lệ nghịch với √m). Số liệu cột cuối tính lại với k = 1,38·10⁻²³ J/K, T = 300 K. Câu hỏi về mùi lan chậm lấy ý câu đúng/sai 1d của Bài 13 (bộ KGV)."
+      meo: "SGK tr.50, Câu hỏi 1, 2. Theo PowerPoint KGV, “Câu hỏi (SGK – tr50)” và PPTVL 12, Câu hỏi 3, 4. Đã sửa câu trả lời của PPTVL 12 (“tốc độ TB tỉ lệ nghịch với khối lượng phân tử” → tỉ lệ nghịch với √m). Số liệu cột cuối tính lại với k = 1,38·10⁻²³ J/K, T = 300 K. Câu hỏi về mùi lan chậm lấy ý câu đúng/sai 1d của Bài 13 (bộ KGV)."
     },
 
-    /* ===== 13. Ví dụ tính Ēđ, tốc độ ===== */
+    /* ===== 13. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng mô hình: áp suất, nhiệt độ và tốc độ phân tử", en: "Check the model: pressure, temperature and molecular speed" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Tính chất chất khí (PhET)", en: "Gas Properties (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – Đại học Colorado Boulder, miễn phí", kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Gas Properties”",
+              ds: [
+                { vi: "Màn hình Ideal: bơm 100 hạt nặng (heavy), giữ thể tích không đổi (Hold Constant: Volume). Đọc áp suất và nhiệt độ.", en: "Ideal screen: pump in 100 heavy particles and hold the volume constant. Read the pressure and the temperature." },
+                { vi: "Dự đoán: đun nóng (Heat) thì hạt chạy nhanh hơn hay chậm hơn? Áp suất thay đổi thế nào? Đun và kiểm tra (p ~ T).", en: "Predict: when we heat the gas, do the particles move faster or slower? What happens to the pressure? Heat it and check (p ~ T)." },
+                { vi: "Bơm thêm 100 hạt nữa ở cùng nhiệt độ: áp suất tăng khoảng 2 lần (p = μkT).", en: "Add 100 more particles at the same temperature: the pressure roughly doubles (p = μkT)." },
+                { vi: "Màn hình Energy: trộn hạt nặng và hạt nhẹ, mở biểu đồ động năng và tốc độ: cùng T thì động năng trung bình như nhau, hạt nhẹ nhanh hơn.", en: "Energy screen: mix heavy and light particles and open the kinetic energy and speed graphs: at the same T the average kinetic energy is the same, and light particles are faster." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Mô hình động học chất khí trên Trạm Vũ trụ Quốc tế (Astro Academy: Principia)", en: "A kinetic model of a gas on the International Space Station (Astro Academy: Principia)" },
+              yt: "OgVyABju3Vg",
+              nguon: "YouTube – kênh National Space Academy, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Astro Academy: Principia - Kinetic Theory of Gases”, kênh National Space Academy",
+              ds: [
+                { vi: "Hỏi trước khi xem: các viên bi trong hộp đóng vai trò gì? Lắc mạnh hơn tương ứng với đại lượng nào của chất khí?", en: "Ask before watching: what do the balls in the box stand for? Shaking harder matches which quantity of the gas?" },
+                { vi: "Quan sát: bi đi thẳng giữa hai lần va chạm, va vào thành rồi bật lại; lắc mạnh hơn thì bi nhanh hơn, va chạm mạnh và nhiều hơn.", en: "Watch: the balls move in straight lines between collisions and bounce off the walls; shaking harder makes them faster, so they hit harder and more often." },
+                { vi: "Kết luận: tốc độ phân tử tăng (T tăng) thì áp suất lên thành bình tăng.", en: "Conclusion: faster molecules (higher T) give a higher pressure on the walls." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["We cannot see real molecules, so we test the model with a simulation and a real model.", "Ta không nhìn thấy phân tử thật, nên ta kiểm tra mô hình bằng một mô phỏng và một mô hình thật."],
+        ["Keep the volume constant and heat the gas. Watch the thermometer and the pressure gauge.", "Giữ thể tích không đổi và đun nóng khí. Quan sát nhiệt kế và áp kế."],
+        ["Now double the number of particles at the same temperature. The pressure doubles.", "Bây giờ tăng gấp đôi số hạt ở cùng nhiệt độ. Áp suất tăng gấp đôi."],
+        ["In the video, the balls play the role of gas molecules in microgravity.", "Trong video, các viên bi đóng vai các phân tử khí trong môi trường vi trọng lực."]
+      ],
+      hoiGV: [
+        ["What happens to the pressure when we heat the gas at constant volume?", "Áp suất thay đổi thế nào khi đun nóng khí ở thể tích không đổi?", "It rises: the molecules move faster and hit the walls harder (tăng: phân tử nhanh hơn, va chạm mạnh hơn)."],
+        ["At the same temperature, which particles move faster, heavy or light ones?", "Ở cùng nhiệt độ, hạt nặng hay hạt nhẹ chuyển động nhanh hơn?", "The light ones; the average kinetic energy is the same (hạt nhẹ; động năng trung bình như nhau)."],
+        ["Why does the video use the space station?", "Vì sao video dùng trạm vũ trụ?", "There is almost no gravity, so the balls move freely in all directions, like gas molecules (gần như không trọng lực, bi chuyển động tự do mọi hướng như phân tử khí)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Read the pressure gauge aloud, please.", "Em đọc to số chỉ áp kế."]
+      ],
+      tu: [["pressure gauge", "/ˈpreʃə ɡeɪdʒ/", "áp kế"], ["thermometer", "/θəˈmɒmɪtə(r)/", "nhiệt kế"], ["microgravity", "/ˈmaɪkrəʊˌɡrævəti/", "vi trọng lực"], ["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"]],
+      meo: "Slide thêm để kiểm chứng mô hình động học (Phụ lục I/III: năng lực số 1.2.NC1b – đánh giá dữ liệu từ mô phỏng va chạm phân tử). Cần mạng: mô phỏng PhET bấm “↗ Mở tab mới” hoặc mở ngay trên slide; video bấm “▶ Mở ngay trên slide”. Số chỉ áp suất trong mô phỏng dao động – cho học sinh đọc giá trị trung bình; p tăng gấp đôi chỉ gần đúng. Video quay trên Trạm Vũ trụ Quốc tế (bi trong hộp mô phỏng phân tử khí); nếu thiếu giờ chỉ chiếu đoạn bi chuyển động khi lắc mạnh/nhẹ. Không có mạng: dùng hình slide 11 và bảng slide 12.",
+      them: true
+    },
+
+    /* ===== 14. Ví dụ tính Ēđ, tốc độ ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · Ví dụ", en: "Period 2 · Worked examples" },
@@ -386,7 +565,7 @@ window.BAI_GIANG = {
         { p: { vi: "m = M/N_A = 0,032/(6,02·10²³) ≈ 5,32·10⁻²⁶ kg. Từ (1/2)m⟨v²⟩ = (3/2)kT ⇒ √⟨v²⟩ = √(3kT/m) = √(3 · 1,38·10⁻²³ · 300/5,32·10⁻²⁶) ≈ **483 m/s**.", en: "m = M/N_A = 0.032/(6.02 × 10²³) ≈ 5.32 × 10⁻²⁶ kg. From (1/2)m⟨v²⟩ = (3/2)kT ⇒ √⟨v²⟩ = √(3kT/m) = √(3 × 1.38 × 10⁻²³ × 300/5.32 × 10⁻²⁶) ≈ **483 m/s**." } },
         { hoi: {
           cau: { vi: "Nhiệt độ tuyệt đối của khí tăng gấp 4 lần thì √⟨v²⟩ của phân tử", en: "If the absolute temperature of a gas becomes 4 times bigger, √⟨v²⟩ of its molecules" },
-          chon: [{ vi: "tăng 4 lần.", en: "becomes 4 times bigger." }, { vi: "tăng 2 lần.", en: "becomes 2 times bigger." }, { vi: "tăng 16 lần.", en: "becomes 16 times bigger." }, { vi: "không đổi.", en: "does not change." }],
+          chon: [{ vi: "tăng 4 lần.", en: "is multiplied by 4." }, { vi: "tăng 2 lần.", en: "doubles." }, { vi: "tăng 16 lần.", en: "is multiplied by 16." }, { vi: "không đổi.", en: "does not change." }],
           dung: 1,
           giai: { vi: "√⟨v²⟩ = √(3kT/m) ~ √T: √4 = 2.", en: "√⟨v²⟩ = √(3kT/m) ~ √T: √4 = 2." }
         } }
@@ -402,7 +581,7 @@ window.BAI_GIANG = {
       meo: "Ví dụ theo trang bài học bai/vl12-b12-ap-suat-dong-nang.json (đã tính lại: 6,21·10⁻²¹ J; 483 m/s). Không có trong hai bộ PowerPoint."
     },
 
-    /* ===== 14. Ví dụ p = μkT ===== */
+    /* ===== 15. Ví dụ p = μkT ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · Ví dụ", en: "Period 2 · Worked examples" },
@@ -418,11 +597,12 @@ window.BAI_GIANG = {
         ["At standard conditions, one cubic metre of any gas has about two point seven times ten to the twenty-five molecules.", "Ở điều kiện tiêu chuẩn, một mét khối khí bất kì có khoảng 2,7·10²⁵ phân tử."]
       ],
       hoiGV: [["Does μ at standard conditions depend on the kind of gas?", "μ ở điều kiện tiêu chuẩn có phụ thuộc loại khí không?", "No: μ = p/(kT) is the same for all gases (không)."]],
+      lenh: [["Use your calculator and give the answer to three significant figures.", "Dùng máy tính cầm tay và cho kết quả với ba chữ số có nghĩa."]],
       tu: [["standard conditions", "/ˈstændəd kənˈdɪʃnz/", "điều kiện tiêu chuẩn"]],
       meo: "Bài 1 theo PowerPoint PPTVL 12, “Bài tập vận dụng – Bài 2” (p = μkT). Bài 2 là ví dụ bổ sung, đã tính lại μ = 2,688·10²⁵ m⁻³."
     },
 
-    /* ===== 15. Bài tập: bóng thám không H₂ ===== */
+    /* ===== 16. Bài tập: bóng thám không H₂ ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · Luyện tập", en: "Period 2 · Exercises" },
@@ -442,7 +622,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint PPTVL 12, “Bài tập vận dụng – Bài 1” (kết luận 16 g; câu hỏi khi thể tích tăng lên 400 lít). Đã tính lại 16,04 g. Ôn lại phương trình Clapeyron (Bài 11) trước Bài 13."
     },
 
-    /* ===== 16. Luyện tập: trắc nghiệm ===== */
+    /* ===== 17. Luyện tập: trắc nghiệm ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · Luyện tập", en: "Period 2 · Exercises" },
@@ -458,7 +638,7 @@ window.BAI_GIANG = {
           cau: { vi: "Phát biểu nào **không đúng** với mô hình tính áp suất khí theo động học phân tử?", en: "Which statement is **not correct** for the kinetic model of gas pressure?" },
           chon: [
             { vi: "Phân tử chuyển động thẳng đều trước và sau va chạm với thành bình.", en: "A molecule moves uniformly in a straight line before and after hitting the wall." },
-            { vi: "Độ biến thiên động lượng của phân tử do va chạm với thành bình có độ lớn 2mv.", en: "The change in momentum of a molecule hitting the wall has size 2mv." },
+            { vi: "Độ biến thiên động lượng của phân tử do va chạm với thành bình có độ lớn 2mv.", en: "The change in momentum of a molecule hitting the wall has magnitude 2mv." },
             { vi: "Áp suất khí là p = (2/3)μm⟨v²⟩.", en: "The gas pressure is p = (2/3)μm⟨v²⟩." },
             { vi: "Các phân tử chuyển động hỗn loạn nên tốc độ của chúng không bằng nhau.", en: "Molecules move randomly, so their speeds are not equal." }
           ],
@@ -479,7 +659,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, câu 1, 4, 5. Câu 4 mất công thức → dựng lại phương án sai p = (2/3)μm⟨v²⟩. Câu 5: PowerPoint chọn “bằng áp suất khí ở bình 2” – SAI, đáp án đúng là “bằng một nửa” (p = μkT). Câu 2 (khinh khí cầu) và câu 3 (xe tải Sahara) mất/không khớp số liệu → không dùng."
     },
 
-    /* ===== 17. Luyện tập: đúng/sai ===== */
+    /* ===== 18. Luyện tập: đúng/sai ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Luyện tập", en: "Period 2 · Exercises" },
@@ -515,7 +695,7 @@ window.BAI_GIANG = {
       meo: "Tổng hợp các ý chính của hai bộ PowerPoint (KGV: hệ quả, câu 4; PPTVL 12: Δp = 2mv, p = μkT). Kết thúc tiết 2."
     },
 
-    /* ===== 18. Năng lực số: dữ liệu mô phỏng ===== */
+    /* ===== 19. Năng lực số: dữ liệu mô phỏng ===== */
     {
       phut: 10,
       hd: { vi: "Tiết 3 · Năng lực số", en: "Period 3 · Digital skills" },
@@ -529,7 +709,7 @@ window.BAI_GIANG = {
             [{ vi: "⟨v²⟩", en: "⟨v²⟩" }, { vi: "`=AVERAGE(B2:B6)`", en: "`=AVERAGE(B2:B6)`" }, { vi: "2,7·10⁵ m²/s² (√⟨v²⟩ ≈ 520 m/s)", en: "2.7 × 10⁵ m²/s² (√⟨v²⟩ ≈ 520 m/s)" }],
             [{ vi: "Ēđ = (1/2)m⟨v²⟩, m = 4,65·10⁻²⁶ kg", en: "Ēk = (1/2)m⟨v²⟩, m = 4.65 × 10⁻²⁶ kg" }, { vi: "`=0.5*4.65E-26*C3`", en: "`=0.5*4.65E-26*C3`" }, { vi: "≈ 6,28·10⁻²¹ J", en: "≈ 6.28 × 10⁻²¹ J" }],
             [{ vi: "T = 2Ēđ/(3k)", en: "T = 2Ēk/(3k)" }, { vi: "`=2*C4/(3*1.38E-23)`", en: "`=2*C4/(3*1.38E-23)`" }, { vi: "≈ 303 K", en: "≈ 303 K" }],
-            [{ vi: "p = (2/3)μĒđ, μ = 2,5·10²⁵ m⁻³", en: "p = (2/3)μEk, μ = 2.5 × 10²⁵ m⁻³" }, { vi: "`=2/3*2.5E25*C4`", en: "`=2/3*2.5E25*C4`" }, { vi: "≈ 1,05·10⁵ Pa", en: "≈ 1.05 × 10⁵ Pa" }]
+            [{ vi: "p = (2/3)μĒđ, μ = 2,5·10²⁵ m⁻³", en: "p = (2/3)μĒk, μ = 2.5 × 10²⁵ m⁻³" }, { vi: "`=2/3*2.5E25*C4`", en: "`=2/3*2.5E25*C4`" }, { vi: "≈ 1,05·10⁵ Pa", en: "≈ 1.05 × 10⁵ Pa" }]
           ]
         } },
         { ds: [
@@ -548,10 +728,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open the spreadsheet and type the five speeds.", "Mở bảng tính và nhập năm tốc độ."], ["Each group writes one sentence about the reliability of the data.", "Mỗi nhóm viết một câu nhận xét về độ tin cậy của dữ liệu."]],
       tu: [["data", "/ˈdeɪtə/", "dữ liệu"], ["reliable", "/rɪˈlaɪəbl/", "đáng tin cậy"], ["average", "/ˈævərɪdʒ/", "trung bình"]],
-      meo: "Hoạt động đáp ứng năng lực số 1.2.NC1b và 5.3.NC1a (Phụ lục I/III). Số liệu minh hoạ, đã tính lại: ⟨v²⟩ = 2,7·10⁵; Ēđ = 6,28·10⁻²¹ J; T = 303 K; p = 1,05·10⁵ Pa (với μ = 2,5·10²⁵ m⁻³ chọn gần thực tế). Nếu phòng có mạng, có thể cho học sinh dùng mô phỏng chất khí (ví dụ mô phỏng “Gas Properties” của PhET) để đọc nhiệt độ, áp suất khi thay đổi số hạt; không có mạng thì làm trên giấy với máy tính cầm tay."
+      meo: "Hoạt động đáp ứng năng lực số 1.2.NC1b và 5.3.NC1a (Phụ lục I/III). Số liệu minh hoạ, đã tính lại: ⟨v²⟩ = 2,7·10⁵; Ēđ = 6,28·10⁻²¹ J; T = 303 K; p = 1,05·10⁵ Pa (với μ = 2,5·10²⁵ m⁻³ chọn gần thực tế). Nếu phòng có mạng, mở lại mô phỏng PhET “Gas Properties” ở slide 13 (màn hình Energy có biểu đồ tốc độ, động năng của từng loại hạt) để so sánh với bảng tính; không có mạng thì làm trên giấy với máy tính cầm tay."
     },
 
-    /* ===== 19. AI: hệ thống mô phỏng ===== */
+    /* ===== 20. AI: hệ thống mô phỏng ===== */
     {
       phut: 7,
       hd: { vi: "Tiết 3 · AI trong bài", en: "Period 3 · AI in this lesson" },
@@ -561,7 +741,7 @@ window.BAI_GIANG = {
           dau: [{ vi: "Đầu vào (input)", en: "Input" }, { vi: "Mô hình (model)", en: "Model" }, { vi: "Đầu ra (output)", en: "Output" }],
           hang: [[
             { vi: "vị trí, vận tốc của rất nhiều hạt; khối lượng m; thể tích V", en: "positions and velocities of huge numbers of particles; mass m; volume V" },
-            { vi: "va chạm đàn hồi; Ēđ = (1/2)m⟨v²⟩; p = (2/3)μĒđ; Ēđ = (3/2)kT", en: "elastic collisions; Ek = (1/2)m⟨v²⟩; p = (2/3)μEk; Ek = (3/2)kT" },
+            { vi: "va chạm đàn hồi; Ēđ = (1/2)m⟨v²⟩; p = (2/3)μĒđ; Ēđ = (3/2)kT", en: "elastic collisions; Ēk = (1/2)m⟨v²⟩; p = (2/3)μĒk; Ēk = (3/2)kT" },
             { vi: "áp suất lên thành bình p; nhiệt độ T; hình ảnh 3D", en: "pressure on the wall p; temperature T; 3D pictures" }
           ]]
         } },
@@ -580,11 +760,12 @@ window.BAI_GIANG = {
         ["What is the input of this simulation? What is the output?", "Đầu vào của mô phỏng là gì? Đầu ra là gì?", "Input: particle velocities; output: pressure (đầu vào: vận tốc hạt; đầu ra: áp suất)."],
         ["Is an AI picture of molecules always correct?", "Hình phân tử do AI vẽ có luôn đúng không?", "No – compare it with the kinetic model (không – phải so với mô hình động học)."]
       ],
+      lenh: [["Name the input, the model and the output of this simulation.", "Gọi tên đầu vào, mô hình và đầu ra của hệ mô phỏng này."]],
       tu: [["input", "/ˈɪnpʊt/", "đầu vào"], ["output", "/ˈaʊtpʊt/", "đầu ra"], ["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"]],
       meo: "Đáp ứng mục tiêu AI và khung 3439 NLc (AI xử lí dữ liệu khổng lồ về vị trí, vận tốc phân tử; mô phỏng 3D) và NLd (Input: vận tốc hạt; Model: động năng tịnh tiến; Output: áp suất thành bình) đúng như Phụ lục I/III. Không bắt buộc có mạng: giáo viên chuẩn bị sẵn 1–2 hình do AI tạo (có một hình sai, ví dụ phân tử khí xếp sát nhau như chất rắn) để học sinh nhận xét."
     },
 
-    /* ===== 20. Sản phẩm số: infographic ===== */
+    /* ===== 21. Sản phẩm số: infographic ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 3 · Năng lực số", en: "Period 3 · Digital skills" },
@@ -609,7 +790,7 @@ window.BAI_GIANG = {
       meo: "Đáp ứng năng lực số 3.1.NC1a (Phụ lục I/III). Trên lớp chỉ lập dàn ý; sản phẩm nộp ở buổi sau (xem slide nhiệm vụ về nhà)."
     },
 
-    /* ===== 21. Luyện tập: hộp quà ===== */
+    /* ===== 22. Luyện tập: hộp quà ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 3 · Luyện tập", en: "Period 3 · Exercises" },
@@ -623,18 +804,18 @@ window.BAI_GIANG = {
               dap: { vi: "μ = N/V: số phân tử trong một đơn vị thể tích.", en: "μ = N/V: the number of molecules per unit volume." } },
             { cau: { vi: "Động năng tịnh tiến trung bình của phân tử khí ở 0 °C (273 K) gần bằng", en: "The average translational kinetic energy of a gas molecule at 0 °C (273 K) is about" },
               chon: ["5,65·10⁻²¹ J / 5.65 × 10⁻²¹ J", "3,77·10⁻²¹ J / 3.77 × 10⁻²¹ J", "0 J / 0 J", "5,65·10⁻²³ J / 5.65 × 10⁻²³ J"], dung: 0,
-              dap: { vi: "Ēđ = 1,5 · 1,38·10⁻²³ · 273 ≈ 5,65·10⁻²¹ J.", en: "Ek = 1.5 × 1.38 × 10⁻²³ × 273 ≈ 5.65 × 10⁻²¹ J." } },
+              dap: { vi: "Ēđ = 1,5 · 1,38·10⁻²³ · 273 ≈ 5,65·10⁻²¹ J.", en: "Ēk = 1.5 × 1.38 × 10⁻²³ × 273 ≈ 5.65 × 10⁻²¹ J." } },
             { qua: { vi: "Hộp may mắn! Đội em được +2 điểm mà không cần trả lời.", en: "Lucky box! Your team gets two points without answering." } },
             { cau: { vi: "Đun nóng đẳng tích một lượng khí, áp suất tăng vì", en: "When a gas is heated at constant volume, its pressure rises because" },
               chon: ["số phân tử tăng / the number of molecules rises", "động năng trung bình của phân tử tăng / the average kinetic energy of the molecules rises", "phân tử to ra / the molecules get bigger", "lực hút giữa các phân tử tăng / the attraction between molecules rises"], dung: 1,
-              dap: { vi: "μ không đổi, Ēđ tăng theo T nên p = (2/3)μĒđ tăng.", en: "μ is constant, Ek rises with T, so p = (2/3)μEk rises." } },
+              dap: { vi: "μ không đổi, Ēđ tăng theo T nên p = (2/3)μĒđ tăng.", en: "μ is constant, Ēk rises with T, so p = (2/3)μĒk rises." } },
             { cau: { vi: "Hằng số Boltzmann bằng", en: "The Boltzmann constant equals" },
               chon: ["R·N_A / R × N_A", "R/N_A / R ÷ N_A", "N_A/R / N_A ÷ R", "3R/2 / 3R/2"], dung: 1,
               dap: { vi: "k = R/N_A.", en: "k = R/N_A." } },
             { cau: { vi: "Ở cùng nhiệt độ, phân tử nào chuyển động nhanh nhất (trung bình)?", en: "At the same temperature, which molecule moves fastest on average?" },
               chon: ["H₂ (2 g/mol) / H₂", "N₂ (28 g/mol) / N₂", "O₂ (32 g/mol) / O₂", "CO₂ (44 g/mol) / CO₂"], dung: 0,
               dap: { vi: "H₂ nhẹ nhất nên nhanh nhất (√⟨v²⟩ ~ 1/√m).", en: "H₂ is the lightest, so it is the fastest (√⟨v²⟩ ~ 1/√m)." } },
-            { cau: { vi: "Đọc to bằng tiếng Anh: “Ēđ = (3/2)kT”.", en: "Read aloud in English: “Ek = (3/2)kT”." },
+            { cau: { vi: "Đọc to bằng tiếng Anh: “Ēđ = (3/2)kT”.", en: "Read aloud in English: “Ēk = (3/2)kT”." },
               dap: { vi: "“The average kinetic energy equals three halves k T.”", en: "“The average kinetic energy equals three halves k T.”" } }
           ]
         } }
@@ -643,22 +824,22 @@ window.BAI_GIANG = {
         ["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."],
         ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
       ],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""], ["Can you explain your answer with a formula?", "Em giải thích bằng công thức được không?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "We choose box number three (đội em chọn hộp số ba)."], ["Can you explain your answer with a formula?", "Em giải thích bằng công thức được không?", "For example: Ēk = (3/2)kT, so a lighter molecule is faster (ví dụ: Ēđ = (3/2)kT nên phân tử nhẹ nhanh hơn)."]],
       lenh: [["You have ten seconds to discuss with your team.", "Các em có mười giây để bàn với đội."]],
       tu: [["three halves", "/θriː hɑːvz/", "ba phần hai"]],
       meo: "Câu hỏi tổng hợp từ hai bộ PowerPoint (KGV: Boltzmann, câu hỏi tr.50; PPTVL 12: đẳng tích, μ). Đã tính lại câu 2: 1,5·1,38·10⁻²³·273 = 5,65·10⁻²¹ J."
     },
 
-    /* ===== 22. Vận dụng ===== */
+    /* ===== 23. Vận dụng ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 3 · Vận dụng", en: "Period 3 · Application" },
       tieu: { vi: "Vận dụng: giải thích hiện tượng", en: "Application: explain these facts" },
       khoi: [
         { ds: [
-          { vi: "**Săm xe đạp để ngoài nắng dễ bị nổ.** – Thể tích săm gần như không đổi; nhiệt độ tăng ⇒ Ēđ tăng ⇒ phân tử va chạm mạnh hơn ⇒ p tăng.", en: "**A bicycle tyre left in the sun can burst.** – The volume is almost constant; temperature rises ⇒ Ek rises ⇒ harder hits ⇒ p rises." },
+          { vi: "**Săm xe đạp để ngoài nắng dễ bị nổ.** – Thể tích săm gần như không đổi; nhiệt độ tăng ⇒ Ēđ tăng ⇒ phân tử va chạm mạnh hơn ⇒ p tăng.", en: "**A bicycle tyre left in the sun can burst.** – The volume is almost constant; temperature rises ⇒ Ēk rises ⇒ harder hits ⇒ p rises." },
           { vi: "**Bơm xe đạp:** khí trong bơm (lượng khí xác định) tuân theo định luật Boyle khi nén chậm; khi khí đã vào săm, lượng khí trong săm tăng dần nên dùng phương trình Clapeyron pV = nRT.", en: "**Pumping a bicycle tyre:** the air in the pump (fixed mass) follows Boyle's law if compressed slowly; once in the tyre, the amount of air keeps growing, so we use the Clapeyron equation pV = nRT." },
-          { vi: "**Nhiệt độ là gì?** – Theo thuyết động học phân tử, nhiệt độ tuyệt đối là số đo động năng trung bình của chuyển động nhiệt phân tử: T = 2Ēđ/(3k).", en: "**What is temperature?** – In the kinetic theory, absolute temperature is a measure of the average kinetic energy of the molecules' random motion: T = 2Ek/(3k)." }
+          { vi: "**Nhiệt độ là gì?** – Theo thuyết động học phân tử, nhiệt độ tuyệt đối là số đo động năng trung bình của chuyển động nhiệt phân tử: T = 2Ēđ/(3k).", en: "**What is temperature?** – In the kinetic theory, absolute temperature is a measure of the average kinetic energy of the molecules' random motion: T = 2Ēk/(3k)." }
         ] }
       ],
       giang: [
@@ -673,7 +854,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, “VẬN DỤNG” (nhiệt độ là gì) và PPTVL 12, “Bài tập củng cố” (bơm xăm xe đạp: lúc chưa vào xăm tuân theo định luật Boyle, khi vào xăm dùng phương trình Clapeyron; so sánh phương trình trạng thái và phương trình Clapeyron)."
     },
 
-    /* ===== 23. Củng cố: ghép thẻ ===== */
+    /* ===== 24. Củng cố: ghép thẻ ===== */
     {
       phut: 4,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -703,7 +884,7 @@ window.BAI_GIANG = {
       meo: "Mỗi đội cử 1 bạn lên ghép, đội nhanh nhất được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 24. Tổng kết ===== */
+    /* ===== 25. Tổng kết ===== */
     {
       phut: 3,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -713,7 +894,7 @@ window.BAI_GIANG = {
           { vi: "Áp suất khí do các phân tử va chạm vào thành bình. Một phân tử va chạm đàn hồi truyền cho thành động lượng 2mv.", en: "Gas pressure comes from molecules hitting the walls. One elastic hit gives the wall a momentum of 2mv." },
           { vi: "**p = (1/3)μm⟨v²⟩ = (2/3)μĒđ**, μ = N/V; ⟨v²⟩ là trung bình của bình phương tốc độ.", en: "**p = (1/3)μm⟨v²⟩ = (2/3)μĒk**, μ = N/V; ⟨v²⟩ is the mean square speed." },
           { vi: "**Ēđ = (3/2)kT**, k = R/N_A ≈ 1,38·10⁻²³ J/K; hệ quả p = μkT.", en: "**Ēk = (3/2)kT**, k = R/N_A ≈ 1.38 × 10⁻²³ J/K; so p = μkT." },
-          { vi: "Nhiệt độ tuyệt đối là số đo động năng trung bình của phân tử. Cùng nhiệt độ: Ēđ như nhau, phân tử nhẹ chuyển động nhanh hơn.", en: "Absolute temperature measures the average kinetic energy of molecules. At the same temperature: same Ek, lighter molecules move faster." }
+          { vi: "Nhiệt độ tuyệt đối là số đo động năng trung bình của phân tử. Cùng nhiệt độ: Ēđ như nhau, phân tử nhẹ chuyển động nhanh hơn.", en: "Absolute temperature measures the average kinetic energy of molecules. At the same temperature: same Ēk, lighter molecules move faster." }
         ] }
       ],
       giang: [
@@ -723,11 +904,12 @@ window.BAI_GIANG = {
       hoiGV: [
         ["Write the three formulas of this lesson from memory.", "Viết lại ba công thức của bài mà không nhìn sách.", "p = (1/3)μm⟨v²⟩; p = (2/3)μĒk; Ēk = (3/2)kT."]
       ],
+      lenh: [["Close your books and write the three formulas from memory.", "Gấp sách lại và viết ba công thức theo trí nhớ."]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"]],
       meo: "Theo PowerPoint KGV, slide “TỔNG KẾT”; PPTVL 12, các kết luận mục I, II."
     },
 
-    /* ===== 25. Nhiệm vụ về nhà ===== */
+    /* ===== 26. Nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Về nhà · Homework", en: "Homework" },
@@ -735,8 +917,8 @@ window.BAI_GIANG = {
       khoi: [
         { ds: [
           { vi: "Xem lại kiến thức Bài 12; làm bài tập trong Sách bài tập và đề luyện tập trên trang.", en: "Review Lesson 12; do the workbook exercises and the practice test on the website." },
-          { vi: "**Sản phẩm số (3.1.NC1a):** hoàn thành infographic “Vì sao chất khí có áp suất?” theo nhóm (đủ 4 nội dung ở slide 20), nộp bản số trước buổi sau.", en: "**Digital product (3.1.NC1a):** finish your group infographic “Why do gases have pressure?” (all 4 parts on slide 20) and hand in the digital copy before the next lesson." },
-          { vi: "Hoàn thiện bảng tính dữ liệu 5 phân tử (slide 18); thử thêm 10 tốc độ do em tự chọn và nhận xét kết quả.", en: "Finish the 5-molecule spreadsheet (slide 18); try 10 speeds of your own and comment on the result." },
+          { vi: "**Sản phẩm số (3.1.NC1a):** hoàn thành infographic “Vì sao chất khí có áp suất?” theo nhóm (đủ 4 nội dung ở slide 21), nộp bản số trước buổi sau.", en: "**Digital product (3.1.NC1a):** finish your group infographic “Why do gases have pressure?” (all 4 parts on slide 21) and hand in the digital copy before the next lesson." },
+          { vi: "Hoàn thiện bảng tính dữ liệu 5 phân tử (slide 19); thử thêm 10 tốc độ do em tự chọn và nhận xét kết quả.", en: "Finish the 5-molecule spreadsheet (slide 19); try 10 speeds of your own and comment on the result." },
           { vi: "Chuẩn bị Bài 13. Bài tập về khí lí tưởng: ôn lại các định luật Boyle, Charles, phương trình trạng thái, phương trình Clapeyron.", en: "Prepare Lesson 13. Problems on ideal gases: review Boyle's law, Charles's law, the equation of state and the Clapeyron equation." }
         ], so: true }
       ],
@@ -749,7 +931,7 @@ window.BAI_GIANG = {
       tu: [["homework", "/ˈhəʊmwɜːk/", "bài về nhà"]],
       meo: "Theo PowerPoint KGV, “HƯỚNG DẪN VỀ NHÀ”. Tiêu chí infographic gợi ý: đúng kiến thức (5 điểm), trình bày trực quan (3 điểm), ghi nguồn và ghi rõ phần dùng AI (2 điểm)."
     },
-    /* ===== Kết thúc ===== */
+    /* ===== 27. Kết thúc ===== */
     {
       tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
       khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 13. Bài tập về khí lí tưởng.", en: "See you in Lesson 13. Problems on ideal gases." } }],

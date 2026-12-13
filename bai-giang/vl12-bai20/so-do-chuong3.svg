@@ -14,5 +14,5 @@
 <text x="400" y="416" font-size="20" fill="#14263a" text-anchor="middle" font-weight="normal">U₁/U₂ = N₁/N₂ = I₂/I₁</text>
 <line x1="400" y1="340" x2="400" y2="265" stroke="#94a3b8" stroke-width="3"/><rect x="560" y="340" width="220" height="100" rx="12" fill="#f8fafc" stroke="#b45309" stroke-width="3"/><text x="670" y="380" font-size="19" fill="#b45309" text-anchor="middle" font-weight="bold">EM waves</text>
 <text x="670" y="416" font-size="20" fill="#14263a" text-anchor="middle" font-weight="normal">λ = c/f = cT</text>
-<line x1="670" y1="340" x2="400" y2="265" stroke="#94a3b8" stroke-width="3"/><text x="400" y="180" font-size="15" fill="#475569" text-anchor="middle" font-weight="normal">θ: B⃗ và dòng điện · α: B⃗ và n⃗</text>
+<line x1="670" y1="340" x2="400" y2="265" stroke="#94a3b8" stroke-width="3"/><text x="400" y="180" font-size="15" fill="#475569" text-anchor="middle" font-weight="normal">θ: B và dòng điện · α: B và n</text>
 </svg>

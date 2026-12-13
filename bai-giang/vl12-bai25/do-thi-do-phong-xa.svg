@@ -28,7 +28,7 @@
 <line x1="80" y1="330" x2="80" y2="35" stroke="#14263a" stroke-width="2"/>
 <text x="805" y="312" font-size="16" fill="#14263a" text-anchor="end" font-style="italic">t (s)</text>
 <text x="88" y="32" font-size="16" fill="#14263a" font-style="italic">H (Bq)</text>
-<polyline points="80.0,65.8 136.7,181.2 193.3,233.8 306.7,275.8 420.0,291.5 533.3,303.8 646.7,310.8 760.0,314.2" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+<path d="M80.0,65.8 C98.9,118.7 117.8,157.2 136.7,181.2 C155.6,205.3 174.4,223.2 193.3,233.8 C231.1,254.8 268.9,268.1 306.7,275.8 C344.4,283.4 382.2,286.9 420.0,291.5 C457.8,296.1 495.6,300.8 533.3,303.8 C571.1,306.7 608.9,309.2 646.7,310.8 C684.4,312.3 722.2,313.5 760.0,314.2" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
 <circle cx="80.0" cy="65.8" r="5" fill="#b45309"/>
 <circle cx="136.7" cy="181.2" r="5" fill="#b45309"/>
 <circle cx="193.3" cy="233.8" r="5" fill="#b45309"/>
@@ -37,10 +37,10 @@
 <circle cx="533.3" cy="303.8" r="5" fill="#b45309"/>
 <circle cx="646.7" cy="310.8" r="5" fill="#b45309"/>
 <circle cx="760.0" cy="314.2" r="5" fill="#b45309"/>
-<line x1="80" y1="197.9" x2="151.8" y2="197.9" stroke="#0b7a75" stroke-width="2" stroke-dasharray="6 4"/>
-<line x1="151.8" y1="197.9" x2="151.8" y2="330" stroke="#0b7a75" stroke-width="2" stroke-dasharray="6 4"/>
-<text x="163.8" y="189.9" font-size="16" fill="#0b7a75">H₀/2 ≈ 75 Bq</text>
-<text x="159.8" y="318" font-size="16" fill="#0b7a75">t ≈ 35–40 s</text>
+<line x1="80" y1="197.9" x2="150.6" y2="197.9" stroke="#0b7a75" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="150.6" y1="197.9" x2="150.6" y2="330" stroke="#0b7a75" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="162.6" y="189.9" font-size="16" fill="#0b7a75">H₀/2 ≈ 75 Bq</text>
+<text x="158.6" y="318" font-size="16" fill="#0b7a75">T ≈ 35–40 s</text>
 <text x="520" y="90" font-size="15" fill="#14263a">Bảng 25.1 (số liệu đo)</text>
 <text x="520" y="112" font-size="15" fill="#14263a">Table 25.1 (measured data)</text>
 </svg>

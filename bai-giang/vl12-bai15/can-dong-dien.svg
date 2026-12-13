@@ -14,13 +14,13 @@
 <rect x="290" y="290" width="80" height="50" rx="0" fill="#1d4ed8" stroke="#14263a" stroke-width="2" />
 <text x="330.0" y="322.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">S</text>
 <line x1="152.0" y1="350.0" x2="288.0" y2="350.0" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#a1d4ed8)"/>
-<text x="180.0" y="343.0" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="700">B⃗</text>
+<text x="180.0" y="343.0" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="700">B</text>
 <circle cx="220.0" cy="315.0" r="10" fill="white" stroke="#b45309" stroke-width="2.5"/>
 <line x1="213.8" y1="308.8" x2="226.2" y2="321.2" stroke="#b45309" stroke-width="2.5"/>
 <line x1="213.8" y1="321.2" x2="226.2" y2="308.8" stroke="#b45309" stroke-width="2.5"/>
 <text x="238.0" y="307.0" font-size="18" fill="#b45309" text-anchor="start" font-weight="700">I</text>
 <line x1="220.0" y1="327.0" x2="220.0" y2="385.0" stroke="#0b7a75" stroke-width="4" marker-end="url(#a0b7a75)"/>
-<text x="232.0" y="385.0" font-size="20" fill="#0b7a75" text-anchor="start" font-weight="700">F⃗</text>
+<text x="232.0" y="385.0" font-size="20" fill="#0b7a75" text-anchor="start" font-weight="700">F</text>
 <text x="220.0" y="412.0" font-size="16" fill="#14263a" text-anchor="middle">electromagnet · nam châm điện</text>
 <line x1="600.0" y1="128.0" x2="600.0" y2="190.0" stroke="#14263a" stroke-width="2"/>
 <rect x="578" y="190" width="44" height="40" rx="0" fill="#94a3b8" stroke="#14263a" stroke-width="2" />

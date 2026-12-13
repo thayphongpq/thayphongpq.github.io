@@ -9,14 +9,12 @@
 <line x1="195.0" y1="165.0" x2="563.0" y2="165.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
 <line x1="195.0" y1="200.0" x2="563.0" y2="200.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
 <line x1="195.0" y1="235.0" x2="563.0" y2="235.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#a1d4ed8)"/>
-<text x="540.0" y="118.0" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="700">B⃗</text>
+<text x="540.0" y="118.0" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="700">B</text>
 <circle cx="380.0" cy="182.0" r="16" fill="white" stroke="#b45309" stroke-width="2.5"/>
 <circle cx="380.0" cy="182.0" r="3.5" fill="#b45309" stroke="#b45309" stroke-width="1"/>
-<rect x="398" y="197" width="150" height="46" rx="0" fill="#ffffff" stroke="none" stroke-width="2" />
-<text x="404.0" y="215.0" font-size="16" fill="#b45309" text-anchor="start">I out of page</text>
-<text x="404.0" y="236.0" font-size="16" fill="#b45309" text-anchor="start">I hướng ra ngoài</text>
+<text x="380.0" y="272.0" font-size="16" fill="#b45309" text-anchor="middle">I out of the page · I hướng ra ngoài trang</text>
 <line x1="380.0" y1="164.0" x2="380.0" y2="40.0" stroke="#0b7a75" stroke-width="5" marker-end="url(#a0b7a75)"/>
-<text x="396.0" y="55.0" font-size="18" fill="#0b7a75" text-anchor="start" font-weight="700">F⃗ (up · hướng lên)</text>
-<text x="380.0" y="300.0" font-size="16" fill="#14263a" text-anchor="middle">Rod M₁M₂ seen end-on · thanh M₁M₂ nhìn dọc theo thanh</text>
-<text x="380.0" y="330.0" font-size="16" fill="#14263a" text-anchor="middle">red pole = N, blue pole = S · cực đỏ: Bắc, cực xanh: Nam</text>
+<text x="396.0" y="55.0" font-size="18" fill="#0b7a75" text-anchor="start" font-weight="700">F (up · hướng lên)</text>
+<text x="380.0" y="312.0" font-size="16" fill="#14263a" text-anchor="middle">Rod M₁M₂ seen end-on · thanh M₁M₂ nhìn dọc theo thanh</text>
+<text x="380.0" y="340.0" font-size="16" fill="#14263a" text-anchor="middle">red pole = N, blue pole = S · cực đỏ: Bắc, cực xanh: Nam</text>
 </svg>

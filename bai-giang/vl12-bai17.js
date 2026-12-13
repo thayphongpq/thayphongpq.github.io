@@ -25,11 +25,139 @@
    - Bỏ tên/số điện thoại tác giả trong tệp PPTVL; KGV dùng hình/video minh hoạ → thay bằng sơ đồ, không dùng video.
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân (0,02), tiếng Anh dùng dấu chấm (0.02). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (0,02), tiếng Anh dùng dấu chấm (0.02). Liên kết ngoài chỉ có ở khối thiNghiem (slide 9).
+   Rà soát 13/12/2026: đối chiếu số trang/câu hỏi với SGK KNTT (lời giải SGK trên loigiaihay.com, vietjack.com): Câu hỏi mở đầu và
+   Câu hỏi 1–2 tr72 (Hình 17.2: e cực đại ở vị trí 1, 5), Hoạt động tr73, Hoạt động tr74 (Hình 17.3: T = 0,02 s, I₀ = 4 A, φ = −π/2 – khớp),
+   Hoạt động tr75, Hoạt động 1 tr76, Hoạt động 2 tr77 → sửa ghi nguồn ở slide 7 (“Hoạt động” → Câu hỏi 1–2), 8, 15, 16, 17 (an toàn điện
+   là Hoạt động 2 tr77, không phải tr76). Slide 13: bỏ ý “đồ thị điện áp” của mô phỏng PhET (mô phỏng máy phát PhET chỉ có đèn, vôn kế),
+   đồ thị hình sin xem bằng video dao động kí. Hình: bỏ kí tự vectơ U+20D7 không hiển thị (khung-day-quay.svg); dời nhãn trục t khỏi chỗ
+   đường cong cắt trục (do-thi-i.svg); thêm hai-cach-cau-tao.svg (slide 15). Thêm slide 9 Góc thí nghiệm (PhET Faraday's Electromagnetic Lab
+   – Generator; video x7fsqiwa78o), đánh số lại slide 9–25 → 10–26; thêm khbd. Đã tính lại mọi đáp số (50 Hz; 5 A; 311 V; 2√2 A; 4 A;
+   314 V/222 V; 220√2 V; 0; 141 V; e = 2cos(100πt − π/4); 54 Hz; bảng 5 A/7,07 A, 0,2 A/0,283 A): đều đúng.
+   Thầy xem lại: màn hình Generator của PhET (tên nút) – chạy thử trước; độ dài video. */
 window.BAI_GIANG = {
   ma: "vl12-bai17",
   tomTat: "../#/bai/bai-17-may-phat-dien-xoay-chieu",
   tieuDe: { vi: "Bài 17. Máy phát điện xoay chiều", en: "Lesson 17. Alternating current generators" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai17.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "3 tiết (135 phút) · tuần 22–23 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video (slide 9).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 9)." },
+        { vi: "Mô hình máy phát điện xoay chiều quay tay (nếu có) kèm đèn LED hoặc vôn kế xoay chiều; một cục sạc điện thoại để đọc nhãn.", en: "A hand-cranked AC generator model (if available) with an LED or an AC voltmeter; a phone charger for reading the label." },
+        { vi: "Phiếu học tập số 2–4 (đồ thị Hình 17.3, nguyên tắc hoạt động, an toàn điện); giấy A0, bút dạ cho thảo luận nhóm (kĩ thuật khăn trải bàn).", en: "Worksheets 2–4 (Figure 17.3 graph, how it works, electrical safety); A0 paper and markers for group work (placemat technique)." },
+        { vi: "Tệp bảng tính mẫu U, U₀, I, I₀.", en: "A sample spreadsheet of U, U₀, I, I₀." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay (chế độ radian); ôn Bài 16 (từ thông, định luật Lenz, Faraday).", en: "Physics 12 textbook, notebook, calculator (radian mode); review Lesson 16 (flux, Lenz's and Faraday's laws)." },
+        { vi: "Mỗi nhóm một điện thoại hoặc máy tính có trình duyệt và ứng dụng bảng tính; bảng con.", en: "One phone or computer per group with a browser and a spreadsheet app; mini whiteboards." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu; ôn Bài 16 và câu hỏi “dòng điện xoay chiều được tạo ra bằng cách nào?”; ô chữ MAGNET", en: "Warm-up: objectives, Lesson 16 review, the starting question, the MAGNET crossword" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Ôn từ thông, định luật Lenz, Faraday; nêu vấn đề tạo dòng điện đổi chiều liên tục; tạo hứng thú.", en: "Review flux, Lenz's and Faraday's laws; raise the problem of making a current that keeps changing direction." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; bảng nối khái niệm Bài 16; câu hỏi mở đầu SGK tr72; ô chữ 6 hàng, từ khoá MAGNET.", en: "Objectives, digital skills and AI; the Lesson 16 matching table; the starting question (p. 72); a 6-row crossword, keyword MAGNET." },
+        sanPham: { vi: "Bảng nối đúng; ý kiến của nhóm trên bảng con (cho nam châm hoặc cuộn dây chuyển động luân phiên, quay); từ khoá MAGNET.", en: "The matched table; group ideas on mini boards (move or turn the magnet or the coil again and again); the keyword MAGNET." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu bài, mục tiêu (slide 1–3); chiếu bảng nối và câu hỏi “The current in your home changes direction 100 times a second. How can we produce it?” (slide 4); tổ chức ô chữ 4 đội (slide 5).",
+          thucHien: "Nhóm thảo luận 1 phút, ghi ý kiến lên bảng con; các đội chọn hàng ô chữ, đánh vần đáp án tiếng Anh.",
+          baoCao: "Các nhóm giơ bảng con; đội trả lời đúng được điểm (tiếng Anh 2 điểm, tiếng Việt 1 điểm).",
+          ketLuan: "GV ghi nhận các ý kiến, chưa kết luận; dẫn vào mục I: làm cho từ thông qua khung dây biến thiên điều hoà."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Nguyên tắc tạo ra dòng điện xoay chiều; thiết kế phương án; góc thí nghiệm", en: "How to produce AC; designing a generator; experiment corner" }, slide: [6, 9], tiet: 1,
+        mucTieu: { vi: "Mô tả được phương pháp tạo ra dòng điện xoay chiều dựa trên hiện tượng cảm ứng điện từ; thảo luận thiết kế được phương án; viết được e = E₀cos(ωt + φ₀), E₀ = NBSω.", en: "Describe how to produce AC by electromagnetic induction; design a method in groups; write e = E₀ cos(ωt + φ₀), E₀ = NBSω." },
+        noiDung: { vi: "Khung dây quay đều trong từ trường đều (Hình 17.2); Câu hỏi 1–2 tr72 (vị trí e cực đại, chứng minh e = BSωcos(ωt − π/2)); Hoạt động tr73 (vành khuyên, chổi quét, phương án); mô phỏng PhET và video dao động kí (phần thêm).", en: "A coil rotating in a uniform field (Figure 17.2); Questions 1–2, p. 72; Activity, p. 73 (slip rings, brushes, design); PhET and the oscilloscope video (optional)." },
+        sanPham: { vi: "Công thức e, E₀, T, f trong vở; lời giải Câu hỏi 1–2; bản vẽ phương án trên giấy A0; dự đoán và kết quả quan sát mô phỏng, video.", en: "The formulas in notebooks; answers to Questions 1–2; each group's design on A0 paper; predictions and observations." },
+        toChuc: {
+          chuyenGiao: "GV chiếu Hình 17.2 (slide 6), giảng nguyên tắc; giao cặp làm Câu hỏi 1–2 trong 4 phút (slide 7); giao nhóm 4 thiết kế phương án trên giấy A0 (slide 8): “Now you are engineers. Design a machine that makes AC.”; nếu còn giờ, mở góc thí nghiệm (slide 9).",
+          thucHien: "Học sinh lấy đạo hàm của Φ, đổi sin thành cos; nhóm vẽ sơ đồ (nam châm, khung dây, bộ phận quay, vành khuyên – chổi quét); ghi dự đoán rồi quan sát mô phỏng và video.",
+          baoCao: "Một cặp trình bày lời giải trên bảng; đại diện nhóm trình bày phương án bằng câu tiếng Anh ngắn; lớp so sánh dự đoán với mô phỏng.",
+          ketLuan: "GV chốt: nguyên tắc là làm từ thông qua khung dây biến thiên điều hoà; e cực đại khi mặt khung song song với đường sức (Φ = 0); muốn đổi f thì đổi tốc độ quay, muốn đổi E₀ thì đổi ω, B, S, N. Hết tiết 1."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Dòng điện xoay chiều – biểu thức, giá trị hiệu dụng, đọc đồ thị", en: "Alternating current: equations, r.m.s. values, reading a graph" }, slide: [10, 12], tiet: 2,
+        mucTieu: { vi: "Nêu và phân biệt được chu kì T, tần số f, giá trị cực đại (I₀, U₀) và giá trị hiệu dụng (I, U); đọc được đồ thị i – t.", en: "State and tell apart T, f, peak values (I₀, U₀) and r.m.s. values (I, U); read an i–t graph." },
+        noiDung: { vi: "u = U₀cos(ωt + φᵤ), i = I₀cos(ωt + φᵢ); định nghĩa giá trị hiệu dụng theo tác dụng nhiệt, I = I₀/√2, U = U₀/√2; Hoạt động tr74 (Hình 17.3).", en: "u = U₀ cos(ωt + φᵤ), i = I₀ cos(ωt + φᵢ); the r.m.s. value by the heating effect; Activity, p. 74 (Figure 17.3)." },
+        sanPham: { vi: "Đáp án câu hỏi nhanh (50 Hz; 5 A; 4 A); phiếu học tập số 2: T = 0,02 s, f = 50 Hz, I₀ = 4 A, I ≈ 2,83 A, i = 4cos(100πt − π/2) (A).", en: "Quick-question answers (50 Hz; 5 A; 4 A); Worksheet 2: T = 0.02 s, f = 50 Hz, I₀ = 4 A, I ≈ 2.83 A, i = 4 cos(100πt − π/2) A." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu biểu thức u, i (slide 10), yêu cầu đọc to công thức bằng tiếng Anh; nêu định nghĩa giá trị hiệu dụng và cho xem nhãn cục sạc (slide 11); giao cặp làm phiếu học tập số 2 với đồ thị Hình 17.3 (slide 12).",
+          thucHien: "Học sinh trả lời câu hỏi nhanh trên slide; cặp đọc đồ thị, tìm T, f, I₀, I, φᵢ và viết biểu thức i.",
+          baoCao: "Lớp chọn đáp án câu hỏi nhanh; một cặp trình bày phiếu học tập; cặp khác nhận xét.",
+          ketLuan: "GV chốt: ω không phải tần số (f = ω/2π); số ghi trên thiết bị và số chỉ của đồng hồ đo xoay chiều là giá trị hiệu dụng; cách tìm pha ban đầu từ đồ thị."
+        } },
+      { ten: { vi: "Năng lực số: mô phỏng máy phát và bảng dữ liệu I₀, I, U₀, U", en: "Digital task: a generator simulation and a data table" }, slide: [13, 13], tiet: 2,
+        mucTieu: { vi: "Dùng phần mềm mô phỏng làm giải pháp công nghệ để hình dung sự biến thiên của dòng điện (5.2.NC1b, NLc); tổ chức dữ liệu I₀, I, U₀, U trong bảng tính có cấu trúc (1.3.NC1b).", en: "Use a simulation to picture how the current changes (5.2.NC1b, NLc); organise I₀, I, U₀, U in a structured spreadsheet (1.3.NC1b)." },
+        noiDung: { vi: "Tìm và chạy mô phỏng máy phát; lập bảng Thiết bị – U – U₀ – I – I₀ bằng công thức =B2*SQRT(2).", en: "Find and run a generator simulation; build a Device – U – U₀ – I – I₀ table with =B2*SQRT(2)." },
+        sanPham: { vi: "Nhận xét về kim vôn kế và độ sáng đèn khi quay nhanh; tệp bảng tính của nhóm (ấm điện 5 A, 7,07 A; bóng đèn 0,2 A, 0,283 A).", en: "Comments on the needle and the bulb; each group's spreadsheet (kettle 5 A, 7.07 A; lamp 0.2 A, 0.283 A)." },
+        toChuc: {
+          chuyenGiao: "GV giao bước 1 (mô phỏng) và bước 2 (bảng tính) trên slide 13: “Save your file with your group name.” Lớp không có máy: dùng bảng giấy và máy tính cầm tay.",
+          thucHien: "Nhóm tìm mô phỏng theo từ khoá, cho nam châm quay nhanh dần, quan sát; nhập số liệu thiết bị, dùng công thức tính U₀, I₀.",
+          baoCao: "Một nhóm chiếu màn hình bảng tính; nhóm khác đọc kết quả và giải thích vì sao kim lắc nhanh hơn khi quay nhanh.",
+          ketLuan: "GV chốt: cột U, I là số chỉ đồng hồ (hiệu dụng); mô phỏng PhET tính theo định luật vật lí, không phải AI. Thiếu giờ thì bước 2 làm ở nhà."
+        } },
+      { ten: { vi: "Hình thành kiến thức III.1: Cấu tạo máy phát điện xoay chiều", en: "The structure of an AC generator" }, slide: [14, 14], tiet: 2,
+        mucTieu: { vi: "Nêu được cấu tạo máy phát điện xoay chiều: phần cảm, phần ứng, stato, rôto; phân biệt hai cách cấu tạo.", en: "Describe the parts of an AC generator: field system, armature, stator, rotor; tell the two types apart." },
+        noiDung: { vi: "Phần cảm, phần ứng; stato, rôto; bảng so sánh cách thứ nhất và cách thứ hai.", en: "Field system and armature; stator and rotor; the table comparing the two types." },
+        sanPham: { vi: "Bảng so sánh trong vở; câu trả lời “trong cách thứ nhất rôto là khung dây”.", en: "The comparison table in notebooks; the answer “in the first type the rotor is the coil”." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu hai bộ phận chính và hai cách cấu tạo (slide 14): “Label the stator and the rotor on the diagram.”",
+          thucHien: "Học sinh ghi tên stato, rôto lên sơ đồ phương án đã vẽ ở tiết 1; trả lời câu hỏi.",
+          baoCao: "Học sinh trả lời; lớp nhận xét.",
+          ketLuan: "GV chốt: máy phát biến cơ năng thành điện năng; nhà máy điện lớn dùng cách thứ hai. Hết tiết 2."
+        } },
+      { ten: { vi: "Hình thành kiến thức III.2 và IV: Nguyên tắc hoạt động; ứng dụng và quy tắc an toàn khi sử dụng dòng điện xoay chiều", en: "How a generator works; uses of AC and safety rules" }, slide: [15, 17], tiet: 3,
+        mucTieu: { vi: "Giải thích nguyên lí hoạt động của máy phát; nêu ứng dụng của dòng điện xoay chiều; nêu và tuân thủ quy tắc an toàn điện.", en: "Explain how a generator works; give uses of AC; state and follow electrical safety rules." },
+        noiDung: { vi: "Hoạt động tr75 (e = NBSωcos(ωt − π/2); vành khuyên, chổi quét; vì sao máy lớn dùng cách thứ hai); bài tính E₀ ≈ 314 V; Hoạt động 1 tr76 (ứng dụng, giảm hao phí truyền tải); Hoạt động 2 tr77 (5 câu về an toàn điện).", en: "Activity, p. 75; the E₀ ≈ 314 V question; Activity 1, p. 76 (uses, reducing transmission loss); Activity 2, p. 77 (safety)." },
+        sanPham: { vi: "Phiếu học tập số 3; đáp án E₀ ≈ 314 V; giấy A0 khăn trải bàn: nhóm chẵn – ứng dụng, nhóm lẻ – quy tắc an toàn; đáp án câu hỏi “dùng tay ướt rút phích cắm” là sai.", en: "Worksheet 3; the answer E₀ ≈ 314 V; placemat posters: even groups – uses, odd groups – safety rules; the wet-hands answer." },
+        toChuc: {
+          chuyenGiao: "GV giao phiếu học tập số 3 (slide 15, 7 phút); chia nhóm chẵn/lẻ theo kĩ thuật khăn trải bàn (slide 16–17): “Even groups: uses of AC. Odd groups: safety rules.”",
+          thucHien: "Cá nhân làm phiếu, đổi cm² ra m²; mỗi thành viên ghi ý kiến riêng ở góc giấy rồi thống nhất vào ô giữa (5 phút).",
+          baoCao: "Đại diện nhóm chẵn trình bày ứng dụng, nhóm lẻ trình bày quy tắc an toàn; lớp chọn đáp án câu hỏi trắc nghiệm.",
+          ketLuan: "GV chốt: tăng điện áp là cách chủ yếu giảm hao phí (học kĩ ở Bài 18); nhấn mạnh các quy tắc an toàn và cách xử lí khi có người bị điện giật (ngắt nguồn trước)."
+        } },
+      { ten: { vi: "Tích hợp AI: AI giúp máy phát giữ tần số 50 Hz", en: "AI: helping a generator keep 50 Hz" }, slide: [18, 18], tiet: 3,
+        mucTieu: { vi: "Hiểu sơ lược cách AI dùng dữ liệu cảm biến tốc độ quay, từ thông để dự báo sản lượng (NLc); mô tả cấu trúc hệ thống AI tự điều chỉnh tốc độ rôto (NLd).", en: "Briefly understand how AI uses rotor-speed and flux data to predict output (NLc); describe an AI system that adjusts rotor speed (NLd)." },
+        noiDung: { vi: "Sơ đồ 4 khối: đầu vào – mô hình AI – đầu ra – máy phát, vòng phản hồi; kiểm chứng câu trả lời chatbot “dùng nam châm mạnh hơn để tăng tần số”.", en: "A 4-box diagram with feedback; checking the chatbot claim about a stronger magnet." },
+        sanPham: { vi: "Sơ đồ 4 khối trong vở; nhận xét: câu chatbot sai vì B chỉ làm tăng E₀, f phụ thuộc tốc độ quay.", en: "The 4-box diagram in notebooks; the comment that the chatbot is wrong." },
+        toChuc: {
+          chuyenGiao: "GV chiếu sơ đồ (slide 18), giải thích ngắn; nêu câu trả lời của chatbot để học sinh kiểm chứng.",
+          thucHien: "Học sinh vẽ sơ đồ 4 khối; thảo luận cặp 1 phút về câu của chatbot.",
+          baoCao: "Học sinh nêu đầu vào, đầu ra của hệ thống; giải thích đúng/sai bằng công thức f = ω/2π, E₀ = NBSω.",
+          ketLuan: "GV chốt: AI hỗ trợ dự báo phụ tải và điều khiển, nhưng luôn kiểm chứng câu trả lời của AI bằng kiến thức vật lí."
+        } },
+      { ten: { vi: "Luyện tập: trắc nghiệm, bài tập tính toán, trò chơi hộp quà", en: "Practice: multiple choice, calculations, mystery boxes" }, slide: [19, 21], tiet: 3,
+        mucTieu: { vi: "Vận dụng công thức e, E₀, T, f, giá trị hiệu dụng để giải bài tập.", en: "Use the formulas for e, E₀, T, f and r.m.s. values in problems." },
+        noiDung: { vi: "3 câu trắc nghiệm; 4 bài tính (311 V; 0; 141 V; e = 2cos(100πt − π/4)); 6 hộp quà (có hộp mở rộng f = pn).", en: "3 multiple-choice questions; 4 calculations; 6 mystery boxes (one extension box with f = pn)." },
+        sanPham: { vi: "Đáp án trắc nghiệm (D, A, D); lời giải 4 bài tính; điểm của các đội.", en: "Answers (D, A, D); solutions to the 4 problems; team scores." },
+        toChuc: {
+          chuyenGiao: "GV chiếu câu trắc nghiệm (slide 19): “Show your answer with your fingers.”; gọi 2 học sinh lên bảng làm bài tính (slide 20); tổ chức hộp quà (slide 21).",
+          thucHien: "Học sinh làm cá nhân, chuyển máy tính sang chế độ radian; các đội chọn hộp, bàn 10 giây.",
+          baoCao: "Học sinh giơ tay chọn đáp án; trình bày lời giải trên bảng; đội trả lời hộp quà.",
+          ketLuan: "GV sửa lỗi thường gặp: nhầm ω với f, quên chia √2, máy tính để chế độ độ. Hộp mở rộng f = pn có thể bỏ qua."
+        } },
+      { ten: { vi: "Vận dụng: thiết kế mô hình máy phát điện sóng biển", en: "Application: a model wave-power generator" }, slide: [22, 22], tiet: 3,
+        mucTieu: { vi: "Vận dụng nguyên tắc tạo dòng điện xoay chiều để thiết kế mô hình thực tế, liên hệ địa phương ven biển.", en: "Use the principle of producing AC to design a real model linked to our coastal area." },
+        noiDung: { vi: "Nhiệm vụ nhóm làm ở nhà: mô hình sóng làm nam châm chuyển động trong cuộn dây, đèn LED nhấp nháy.", en: "A group task at home: waves move a magnet in a coil and an LED blinks." },
+        sanPham: { vi: "Kế hoạch làm mô hình của nhóm (vật liệu, bản vẽ); mô hình nộp tuần sau.", en: "Each group's plan (materials, diagram); the model next week." },
+        toChuc: {
+          chuyenGiao: "GV nêu nhiệm vụ (slide 22): “Design a small model at home. The waves move a magnet inside a coil.”",
+          thucHien: "Nhóm phân công, liệt kê vật liệu.",
+          baoCao: "Nhóm trưởng nêu kế hoạch ngắn gọn.",
+          ketLuan: "GV thống nhất tiêu chí đánh giá mô hình và hạn nộp."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [23, 26], tiet: 3,
+        mucTieu: { vi: "Hệ thống kiến thức, từ vựng; giao sản phẩm số (3.1.NC1a, 1.3.NC1b).", en: "Sum up knowledge and vocabulary; give the digital products (3.1.NC1a, 1.3.NC1b)." },
+        noiDung: { vi: "Ghép thẻ Anh – Việt; tổng kết 4 ý; nhiệm vụ về nhà: slide/sơ đồ động về máy phát, bảng tính 5 thiết bị, chuẩn bị Bài 18.", en: "Card matching; the 4-point summary; homework: slides or an animated diagram, the 5-device spreadsheet, prepare Lesson 18." },
+        sanPham: { vi: "Kết quả ghép thẻ; học sinh ghi nhiệm vụ về nhà.", en: "Card-matching results; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 23), chiếu tổng kết (slide 24) và nhiệm vụ về nhà (slide 25).",
+          thucHien: "Học sinh lên bảng ghép thẻ, đọc to thuật ngữ; trả lời câu hỏi “220 V trên quạt điện có ý nghĩa gì?”.",
+          baoCao: "Một vài học sinh nói lại các ý tổng kết bằng tiếng Anh.",
+          ketLuan: "GV tổng kết, giao nhiệm vụ, chào lớp (slide 26)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -51,7 +179,7 @@ window.BAI_GIANG = {
         ["Work in your groups of four today.", "Hôm nay các em làm việc theo nhóm 4 bạn."]
       ],
       tu: [["alternating current (AC)", "/ˈɔːltəneɪtɪŋ ˈkʌrənt/", "dòng điện xoay chiều"], ["generator", "/ˈdʒenəreɪtə(r)/", "máy phát điện"], ["electromagnetic induction", "/ɪˌlektrəʊmæɡˈnetɪk ɪnˈdʌkʃn/", "cảm ứng điện từ"]],
-      meo: "Bài 3 tiết (Phụ lục III: tuần 22–23, lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Nguyên tắc tạo ra dòng điện xoay chiều (slide 4–8). Tiết 2: II. Dòng điện xoay chiều, hoạt động năng lực số, III.1 Cấu tạo máy phát (slide 9–13). Tiết 3: III.2, IV. Ứng dụng và quy tắc an toàn, AI, luyện tập, vận dụng, củng cố (slide 14–24). Bài gộp hai bộ PowerPoint: KGV (hoạt động SGK, câu luyện tập, vận dụng) và PPTVL 12 (khởi động nối ô, định nghĩa giá trị hiệu dụng, PHT, câu hỏi tính toán)."
+      meo: "Bài 3 tiết (Phụ lục III: tuần 22–23, lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Nguyên tắc tạo ra dòng điện xoay chiều, góc thí nghiệm (mô phỏng PhET + video thật, slide 9, phần thêm) (slide 2–9). Tiết 2: II. Dòng điện xoay chiều, hoạt động năng lực số, III.1 Cấu tạo máy phát (slide 10–14). Tiết 3: III.2, IV. Ứng dụng và quy tắc an toàn, AI, luyện tập, vận dụng, củng cố (slide 15–26). Bài gộp hai bộ PowerPoint: KGV (hoạt động SGK, câu luyện tập, vận dụng) và PPTVL 12 (khởi động nối ô, định nghĩa giá trị hiệu dụng, PHT, câu hỏi tính toán)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -104,7 +232,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What is the frequency of the electricity grid in Viet Nam?", "Tần số của lưới điện Việt Nam là bao nhiêu?", "50 Hz."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["sensor", "/ˈsensə(r)/", "cảm biến"], ["national grid", "/ˈnæʃnəl ɡrɪd/", "lưới điện quốc gia"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 12 (mô phỏng, bảng tính), slide 17 (AI) và nhiệm vụ về nhà (slide 24 – slide trình bày 3.1.NC1a)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 9 (mô phỏng PhET, video dao động kí – 5.2.NC1b), slide 13 (mô phỏng, bảng tính), slide 18 (AI) và nhiệm vụ về nhà (slide 25 – slide trình bày 3.1.NC1a)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -202,11 +330,11 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint PPTVL 12, mục I (khung MNPQ quay quanh OO′, công thức e = E₀cos(ωt + φ₀), E₀ = NBSω, T, f, kết luận) và phần “Ghi nhớ” của KGV. Nếu có, mang mô hình máy phát điện quay tay của phòng thí nghiệm để học sinh quan sát đèn LED nhấp nháy."
     },
 
-    /* ===== 7. Hoạt động SGK tr.72 ===== */
+    /* ===== 7. Câu hỏi 1–2 SGK tr.72 ===== */
     {
       phut: 8,
       hd: { vi: "Tiết 1 · I. Nguyên tắc tạo ra dòng điện xoay chiều", en: "Period 1 · I. Producing alternating current" },
-      tieu: { vi: "Hoạt động (SGK tr.72): khi nào e cực đại? Chứng minh biểu thức của e", en: "Activity (textbook p.72): when is e largest? Prove the formula for e" },
+      tieu: { vi: "Câu hỏi 1–2 (SGK tr.72): khi nào e cực đại? Chứng minh biểu thức của e", en: "Questions 1–2 (textbook p.72): when is e largest? Prove the formula for e" },
       khoi: [
         { cot: [
           [ { hinh: "../bai/hinh/vl12-b17-suat-dien-dong.svg", w: 560, h: 320,
@@ -241,7 +369,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs. You have four minutes.", "Làm theo cặp, các em có bốn phút."], ["Present your answer on the board.", "Trình bày đáp án lên bảng."]],
       tu: [["derivative", "/dɪˈrɪvətɪv/", "đạo hàm"], ["parallel", "/ˈpærəlel/", "song song"], ["perpendicular", "/ˌpɜːpənˈdɪkjələ(r)/", "vuông góc"], ["lag", "/læɡ/", "trễ (pha)"]],
-      meo: "Theo PowerPoint KGV và PPTVL 12, “Hoạt động nhóm đôi trả lời câu hỏi SGK tr.72” và lời giải (vị trí 1, 5; e trễ pha π/2 so với từ thông). Học sinh đã học đạo hàm ở Toán 11; có thể viết e = −dΦ/dt. Lưu ý dấu “−” trong định luật Faraday là theo định luật Lenz."
+      meo: "Theo Câu hỏi 1–2 SGK tr.72 (rà soát 13/12/2026 theo lời giải SGK trên vietjack.com, loigiaihay.com), PowerPoint KGV và PPTVL 12 (“Hoạt động nhóm đôi trả lời câu hỏi SGK tr.72”) và lời giải (vị trí 1, 5; e trễ pha π/2 so với từ thông). Ở vị trí 3 mặt khung cũng song song với đường sức nên |e| cũng lớn nhất nhưng e = −E₀ (dòng đổi chiều). Một số trang lời giải viết e = BSωcos(ωt + π/2) là sai dấu: sinx = cos(x − π/2). Học sinh đã học đạo hàm ở Toán 11; có thể viết e = −dΦ/dt. Lưu ý dấu “−” trong định luật Faraday là theo định luật Lenz."
     },
 
     /* ===== 8. Thiết kế phương án ===== */
@@ -275,10 +403,66 @@ window.BAI_GIANG = {
       ],
       lenh: [["Draw your design on the A0 paper.", "Vẽ phương án của nhóm lên giấy A0."], ["One member presents for your group.", "Một bạn đại diện nhóm trình bày."]],
       tu: [["slip ring", "/ˈslɪp rɪŋ/", "vành khuyên"], ["brush", "/brʌʃ/", "chổi quét"], ["external circuit", "/ɪkˈstɜːnl ˈsɜːkɪt/", "mạch ngoài"], ["design", "/dɪˈzaɪn/", "thiết kế"]],
-      meo: "Đáp ứng yêu cầu cần đạt “thảo luận để thiết kế phương án tạo ra dòng điện xoay chiều” (Phụ lục I). Theo PowerPoint KGV, nhiệm vụ “Dựa trên nguyên tắc tạo ra dòng điện xoay chiều…” (dẫn dòng ra mạch ngoài; nguyên tắc; các yếu tố; thiết kế phương án) và bảng “Cách tạo – cách thay đổi tần số – cách thay đổi suất điện động cực đại”. Hết tiết 1."
+      meo: "Đáp ứng yêu cầu cần đạt “thảo luận để thiết kế phương án tạo ra dòng điện xoay chiều” (Phụ lục I). Theo Hoạt động SGK tr.73 (2 câu: cách đưa dòng điện ra mạch ngoài; thảo luận nguyên tắc, các yếu tố, phương án) và PowerPoint KGV, nhiệm vụ “Dựa trên nguyên tắc tạo ra dòng điện xoay chiều…” (dẫn dòng ra mạch ngoài; nguyên tắc; các yếu tố; thiết kế phương án) và bảng “Cách tạo – cách thay đổi tần số – cách thay đổi suất điện động cực đại”. Slide 9 (góc thí nghiệm, phần thêm) dùng nốt thời gian còn lại của tiết 1."
     },
 
-    /* ===== 9. II.1 Biểu thức ===== */
+    /* ===== 9. Góc thí nghiệm: mô phỏng PhET và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Quan sát máy phát điện xoay chiều: mô phỏng và video thật", en: "Watch an AC generator at work: a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Máy phát điện – màn hình Generator (PhET Faraday's Electromagnetic Lab)", en: "The Generator screen (PhET Faraday's Electromagnetic Lab)" },
+              url: "https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Faraday's Electromagnetic Lab”",
+              ds: [
+                { vi: "Chọn màn hình Generator: dòng nước làm bánh xe và nam châm quay cạnh cuộn dây; chọn chỉ thị là đèn hoặc vôn kế.", en: "Choose the Generator screen: water turns a wheel and a magnet next to a coil. Choose a bulb or a voltmeter as the indicator." },
+                { vi: "Dự đoán: tăng lưu lượng nước (nam châm quay nhanh hơn) thì đèn và kim vôn kế thay đổi thế nào?", en: "Predict: what happens to the bulb and the voltmeter needle when more water makes the magnet spin faster?" },
+                { vi: "Quan sát: kim vôn kế lắc qua lại hai phía → dòng điện đổi chiều liên tục; tăng số vòng dây → kim lệch nhiều hơn.", en: "Observe: the needle swings to both sides, so the current keeps changing direction. More turns give a bigger swing." },
+                { vi: "Kết luận: đây là máy phát cách thứ hai (rôto là nam châm, stato là cuộn dây); quay nhanh hơn → E₀ = NBSω và f đều tăng.", en: "Conclude: this is a second-type generator (the rotor is the magnet, the stator is the coil). Faster rotation → bigger E₀ = NBSω and higher f." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Máy phát điện xoay chiều nối với dao động kí (video thật)", en: "An AC generator connected to an oscilloscope (real video)" },
+              yt: "x7fsqiwa78o",
+              nguon: "YouTube – kênh Physics with Simon Poliakoff (giáo viên vật lí), miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Demonstration of AC generator connected to an oscilloscope”, kênh Physics with Simon Poliakoff",
+              ds: [
+                { vi: "Đối chiếu mô hình với Hình 17.2 (slide 6): khung dây, nam châm, vành khuyên, chổi quét.", en: "Compare the model with Figure 17.2 (slide 6): the coil, the magnet, the slip rings and the brushes." },
+                { vi: "Dừng video khi dao động kí hiện đường cong: nhận dạng đường hình sin, chỉ ra một chu kì T và giá trị cực đại.", en: "Pause when the oscilloscope shows the curve. Identify the sine wave and point to one period T and the peak value." },
+                { vi: "Nếu khung quay nhanh hơn: đỉnh cao hơn và sát nhau hơn (E₀ tăng, T giảm).", en: "If the coil turns faster, the peaks get higher and closer together (E₀ increases, T decreases)." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Now let's watch a generator at work: first a simulation, then a real one.", "Bây giờ ta xem máy phát hoạt động: trước là mô phỏng, sau là máy thật."],
+        ["Predict first: what happens if the magnet spins faster?", "Dự đoán trước: nam châm quay nhanh hơn thì sao?"],
+        ["The needle swings left and right. The current changes direction again and again.", "Kim lắc sang trái rồi sang phải. Dòng điện đổi chiều liên tục."],
+        ["On the oscilloscope we see a sine wave. One full wave is one period.", "Trên dao động kí ta thấy một đường hình sin. Một sóng trọn vẹn là một chu kì."]
+      ],
+      hoiGV: [
+        ["Why does the needle swing to both sides?", "Vì sao kim lắc về cả hai phía?", "The current changes direction twice in each turn (dòng điện đổi chiều hai lần trong mỗi vòng quay)."],
+        ["What happens to the frequency when the magnet spins faster?", "Tần số thay đổi thế nào khi nam châm quay nhanh hơn?", "It increases: f = ω/2π (tần số tăng)."],
+        ["Which type of generator is the PhET model, first or second?", "Mô hình PhET là máy phát cách thứ nhất hay thứ hai?", "The second type: the magnet turns and the coil stays still (cách thứ hai)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch the screen carefully. I will pause the video.", "Quan sát kĩ màn hình. Thầy/cô sẽ dừng video."]
+      ],
+      tu: [["oscilloscope", "/əˈsɪləskəʊp/", "dao động kí"], ["sine wave", "/saɪn weɪv/", "đường hình sin"], ["faucet", "/ˈfɔːsɪt/", "vòi nước"], ["indicator", "/ˈɪndɪkeɪtə(r)/", "bộ chỉ thị"]],
+      meo: "Slide thêm (góc thí nghiệm) sau phần I – minh hoạ yêu cầu “mô tả phương pháp tạo ra dòng điện xoay chiều” và năng lực số 5.2.NC1b (thấy suất điện động biến thiên hình sin). Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Mô phỏng PhET có đèn và vôn kế, không vẽ đồ thị; đồ thị hình sin xem trên dao động kí trong video. Thầy chạy thử trước màn hình Generator và xem trước video để chọn đoạn chiếu. Có mô hình máy phát quay tay ở phòng thí nghiệm thì cho học sinh quay thử trước. Không có mạng: bỏ qua slide này.",
+      them: true
+    },
+
+    /* ===== 10. II.1 Biểu thức ===== */
     {
       phut: 8,
       hd: { vi: "Tiết 2 · II. Dòng điện xoay chiều", en: "Period 2 · II. Alternating current" },
@@ -319,7 +503,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV và PPTVL 12, mục II.1 (biểu thức u, i và giải thích các kí hiệu). Cách đọc tiếng Anh: “u equals U nought cos of omega t plus phi u”."
     },
 
-    /* ===== 10. II.2 Giá trị hiệu dụng ===== */
+    /* ===== 11. II.2 Giá trị hiệu dụng ===== */
     {
       phut: 8,
       hd: { vi: "Tiết 2 · II. Dòng điện xoay chiều", en: "Period 2 · II. Alternating current" },
@@ -352,7 +536,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint PPTVL 12, mục II.2 (định nghĩa giá trị hiệu dụng theo tác dụng nhiệt, I = I₀/√2, U = U₀/√2); KGV có cùng công thức. Cho học sinh xem nhãn cục sạc (thường ghi “Input: 100–240 V~ 50/60 Hz”): dấu ~ là xoay chiều, 220 V là hiệu dụng."
     },
 
-    /* ===== 11. Hoạt động tr.74 ===== */
+    /* ===== 12. Hoạt động tr.74 ===== */
     {
       phut: 10,
       hd: { vi: "Tiết 2 · II. Dòng điện xoay chiều", en: "Period 2 · II. Alternating current" },
@@ -390,14 +574,14 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV (Hoạt động nhóm đôi SGK tr.74 và đáp án T = 0,02 s, f = 50 Hz, ω = 100π rad/s, I₀ = 4 A, φᵢ = −π/2) và PPTVL 12 (PHT số 2). Hình 17.3 vẽ lại theo đúng số liệu đáp án; thầy đối chiếu hình trong SGK."
     },
 
-    /* ===== 12. Năng lực số: mô phỏng + bảng tính ===== */
+    /* ===== 13. Năng lực số: mô phỏng + bảng tính ===== */
     {
       phut: 10,
       hd: { vi: "Tiết 2 · Năng lực số", en: "Period 2 · Digital skills" },
       tieu: { vi: "Hoạt động số: mô phỏng máy phát và bảng dữ liệu I₀, I, U₀, U", en: "Digital task: a generator simulation and a data table of I₀, I, U₀, U" },
       khoi: [
         { ds: [
-          { vi: "**Bước 1 – Mô phỏng (5.2.NC1b, NLc):** tìm “PhET generator simulation” (Đại học Colorado) hoặc phần mềm mô phỏng máy phát; cho tua-bin quay nhanh dần; quan sát đèn sáng mạnh dần, đồ thị điện áp có dạng hình sin; tăng tốc độ quay → đỉnh cao hơn **và** sát nhau hơn.", en: "**Step 1 – Simulation (5.2.NC1b, NLc):** search “PhET generator simulation” (University of Colorado) or another generator simulation; make the turbine spin faster; see the bulb get brighter and the voltage graph look like a sine wave; faster rotation → higher **and** closer peaks." },
+          { vi: "**Bước 1 – Mô phỏng (5.2.NC1b, NLc):** tìm “PhET generator simulation” (Đại học Colorado) hoặc phần mềm mô phỏng máy phát; cho nam châm quay nhanh dần; quan sát đèn sáng mạnh dần, kim vôn kế lắc qua lại hai phía (dòng đổi chiều) mạnh hơn **và** nhanh hơn. Đối chiếu với đồ thị hình sin trên dao động kí (video slide 9).", en: "**Step 1 – Simulation (5.2.NC1b, NLc):** search “PhET generator simulation” (University of Colorado) or another generator simulation; make the magnet spin faster; see the bulb get brighter and the voltmeter needle swing from side to side (the current reverses) further **and** faster. Compare with the sine wave on the oscilloscope (video, slide 9)." },
           { vi: "**Bước 2 – Bảng tính (1.3.NC1b):** lập bảng có cấu trúc: Thiết bị | U ghi trên nhãn | U₀ = U·√2 | I | I₀ = I·√2. Dùng công thức trong bảng tính (ví dụ ô C2: =B2*SQRT(2)) để tính tự động.", en: "**Step 2 – Spreadsheet (1.3.NC1b):** make a structured table: Device | U on the label | U₀ = U·√2 | I | I₀ = I·√2. Use spreadsheet formulas (e.g. cell C2: =B2*SQRT(2)) to calculate automatically." }
         ], so: true },
         { bang: {
@@ -410,20 +594,20 @@ window.BAI_GIANG = {
         { p: { vi: "Số liệu minh hoạ, I = P/U (coi thiết bị như điện trở). Không có máy tính: làm bảng trên giấy, dùng máy tính cầm tay.", en: "Illustrative data, I = P/U (treating the device as a resistor). No computers? Make the table on paper and use a calculator." } }
       ],
       giang: [
-        ["First, open the simulation and make the turbine turn faster.", "Trước hết, mở mô phỏng và cho tua-bin quay nhanh hơn."],
-        ["Watch the graph. The peaks get higher and closer together. Why?", "Quan sát đồ thị. Các đỉnh cao hơn và sát nhau hơn. Vì sao?"],
+        ["First, open the simulation and make the magnet turn faster.", "Trước hết, mở mô phỏng và cho nam châm quay nhanh hơn."],
+        ["Watch the needle. It swings further and faster. Why?", "Quan sát kim. Kim lắc mạnh hơn và nhanh hơn. Vì sao?"],
         ["Then put your data in a spreadsheet. Let the computer multiply by root two.", "Sau đó đưa số liệu vào bảng tính. Để máy tính nhân với căn hai."]
       ],
       hoiGV: [
-        ["Why do the peaks get closer when the turbine turns faster?", "Vì sao các đỉnh sát nhau hơn khi tua-bin quay nhanh hơn?", "ω increases, so T = 2π/ω is shorter (chu kì giảm, tần số tăng)."],
+        ["Why does the needle swing faster and further when the magnet turns faster?", "Vì sao kim lắc nhanh hơn và mạnh hơn khi nam châm quay nhanh hơn?", "ω increases, so T = 2π/ω is shorter (f larger) and E₀ = NBSω is bigger (chu kì giảm, tần số tăng, E₀ tăng)."],
         ["Which column shows the meter readings?", "Cột nào là số chỉ của đồng hồ đo?", "The U and I columns – r.m.s. values (cột U và I – giá trị hiệu dụng)."]
       ],
       lenh: [["Save your file with your group name.", "Lưu tệp với tên nhóm."], ["Share your screen with the class.", "Chiếu màn hình cho cả lớp xem."]],
       tu: [["turbine", "/ˈtɜːbaɪn/", "tua-bin"], ["formula", "/ˈfɔːmjələ/", "công thức"], ["column", "/ˈkɒləm/", "cột"], ["label", "/ˈleɪbl/", "nhãn"]],
-      meo: "Hoạt động cho năng lực số 5.2.NC1b, 1.3.NC1b và NLc (Phụ lục I/III). Trang không nhúng liên kết ngoài – học sinh tự tìm theo từ khoá. Mô phỏng PhET tính theo định luật vật lí, không phải AI – nói rõ để học sinh phân biệt. Kiểm tra số: 1 100/220 = 5 A, 5√2 ≈ 7,07 A; 44/220 = 0,2 A, 0,2√2 ≈ 0,283 A; 220√2 ≈ 311 V. Nếu thiếu thời gian: làm bước 2 ở nhà."
+      meo: "Hoạt động cho năng lực số 5.2.NC1b, 1.3.NC1b và NLc (Phụ lục I/III). Học sinh tự tìm theo từ khoá (đường dẫn đã kiểm tra có ở slide 9: PhET “Faraday's Electromagnetic Lab”, màn hình Generator – mô phỏng này có đèn và vôn kế, không vẽ đồ thị; đồ thị hình sin xem ở video dao động kí). Mô phỏng PhET tính theo định luật vật lí, không phải AI – nói rõ để học sinh phân biệt. Kiểm tra số: 1 100/220 = 5 A, 5√2 ≈ 7,07 A; 44/220 = 0,2 A, 0,2√2 ≈ 0,283 A; 220√2 ≈ 311 V. Nếu thiếu thời gian: làm bước 2 ở nhà."
     },
 
-    /* ===== 13. III.1 Cấu tạo ===== */
+    /* ===== 14. III.1 Cấu tạo ===== */
     {
       phut: 8,
       hd: { vi: "Tiết 2 · III. Máy phát điện xoay chiều", en: "Period 2 · III. AC generators" },
@@ -458,17 +642,24 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV và PPTVL 12, mục III.1 (phần cảm, phần ứng, stato, rôto) và III.2 (cách thứ nhất, cách thứ hai). Thuật ngữ tiếng Anh: “field system/inductor” = phần cảm, “armature” = phần ứng. Hết tiết 2."
     },
 
-    /* ===== 14. III.2 Nguyên tắc hoạt động – PHT ===== */
+    /* ===== 15. III.2 Nguyên tắc hoạt động – PHT ===== */
     {
       phut: 7,
       hd: { vi: "Tiết 3 · III. Máy phát điện xoay chiều", en: "Period 3 · III. AC generators" },
       tieu: { vi: "III.2. Nguyên tắc hoạt động (phiếu học tập)", en: "III.2. How it works (worksheet)" },
       khoi: [
-        { ds: [
-          { vi: "**Câu 1.** Khung N vòng quay với tốc độ góc ω trong từ trường đều B⃗ ⊥ trục quay: Φ = NBScosωt → **e = NBSωsinωt = NBSωcos(ωt − π/2)**, E₀ = NBSω.", en: "**Q1.** A coil of N turns rotates with angular velocity ω in a uniform field B⃗ ⊥ the axis: Φ = NBS cos ωt → **e = NBSω sin ωt = NBSω cos(ωt − π/2)**, E₀ = NBSω." },
-          { vi: "**Câu 2.** Cách thứ nhất: điện sinh ra trên **rôto đang quay** nên phải dùng vành khuyên (quay cùng khung) và chổi quét (đứng yên, luôn tì vào vành khuyên) để đưa dòng điện ra mạch ngoài.", en: "**Q2.** First type: the current is produced in the **rotating rotor**, so we need slip rings (turning with the coil) and brushes (fixed, always pressing on the rings) to lead the current out." },
-          { vi: "Khi quay nhanh, vành khuyên và chổi quét **nhanh mòn** → máy công suất lớn dùng cách thứ hai: stato là phần ứng gồm nhiều cuộn dây, rôto là nam châm.", en: "At high speed, slip rings and brushes **wear out quickly** → large generators use the second type: the stator is the armature with many coils, the rotor is the magnet." }
-        ], so: false },
+        { cot: [
+          [ { hinh: "vl12-bai17/hai-cach-cau-tao.svg", w: 900, h: 430,
+              alt: "Hai cách cấu tạo máy phát: a) rôto là khung dây quay quanh trục giữa hai cực nam châm đứng yên, cần vành khuyên và chổi quét; b) rôto là nam châm quay ở giữa, stato là các cuộn dây đặt cố định quanh vòng",
+              chu: { vi: "Hai cách cấu tạo máy phát điện xoay chiều (sơ đồ minh hoạ).", en: "Two types of AC generator (simple diagram)." } } ],
+          [
+          { ds: [
+            { vi: "**Câu 1.** Khung N vòng quay với tốc độ góc ω trong từ trường đều B⃗ ⊥ trục quay: Φ = NBScosωt → **e = NBSωsinωt = NBSωcos(ωt − π/2)**, E₀ = NBSω.", en: "**Q1.** A coil of N turns rotates with angular velocity ω in a uniform field B⃗ ⊥ the axis: Φ = NBS cos ωt → **e = NBSω sin ωt = NBSω cos(ωt − π/2)**, E₀ = NBSω." },
+            { vi: "**Câu 2.** Cách thứ nhất: điện sinh ra trên **rôto đang quay** nên phải dùng vành khuyên (quay cùng khung) và chổi quét (đứng yên, luôn tì vào vành khuyên) để đưa dòng điện ra mạch ngoài.", en: "**Q2.** First type: the current is produced in the **rotating rotor**, so we need slip rings (turning with the coil) and brushes (fixed, always pressing on the rings) to lead the current out." },
+            { vi: "Khi quay nhanh, vành khuyên và chổi quét **nhanh mòn** → máy công suất lớn dùng cách thứ hai: stato là phần ứng gồm nhiều cuộn dây, rôto là nam châm.", en: "At high speed, slip rings and brushes **wear out quickly** → large generators use the second type: the stator is the armature with many coils, the rotor is the magnet." }
+          ], so: false }
+          ]
+        ] },
         { hoi: {
           cau: { vi: "Một khung dây 100 vòng, mỗi vòng 500 cm², quay đều 100π rad/s trong từ trường đều B = 0,2 T (trục ⊥ B⃗). Suất điện động cực đại là", en: "A coil of 100 turns, 500 cm² each, rotates at 100π rad/s in a uniform field B = 0.2 T (axis ⊥ B⃗). The peak emf is" },
           chon: [{ vi: "≈ 314 V.", en: "≈ 314 V." }, { vi: "≈ 222 V.", en: "≈ 222 V." }, { vi: "≈ 3,14 V.", en: "≈ 3.14 V." }, { vi: "10 V.", en: "10 V." }],
@@ -487,10 +678,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Finish worksheet number three.", "Hoàn thành phiếu học tập số 3."]],
       tu: [["wear out", "/weər aʊt/", "mòn"], ["turn (of a coil)", "/tɜːn/", "vòng dây"], ["square metre", "/skweə ˈmiːtə(r)/", "mét vuông"]],
-      meo: "Theo PowerPoint PPTVL 12, PHT số 3 (lời giải e = NBSωsinωt = NBSωcos(ωt − π/2); vành khuyên, chổi quét nhanh mòn → Hình 17.6) và câu hỏi tương ứng của KGV (KGV ghi nhầm “cuộn dây là stato quay” – đã sửa). Ví dụ tính E₀ lấy từ trang bài học vl12-b17 (đã tính lại: 100π ≈ 314,2 V; 314,2/√2 ≈ 222,1 V)."
+      meo: "Theo Hoạt động SGK tr.75 (câu 1: biểu thức e của khung N vòng; câu 2: vì sao cần vành khuyên, chổi quét), PowerPoint PPTVL 12, PHT số 3 (lời giải e = NBSωsinωt = NBSωcos(ωt − π/2); vành khuyên, chổi quét nhanh mòn → Hình 17.6) và câu hỏi tương ứng của KGV (KGV ghi nhầm “cuộn dây là stato quay” – đã sửa). Ví dụ tính E₀ lấy từ trang bài học vl12-b17 (đã tính lại: 100π ≈ 314,2 V; 314,2/√2 ≈ 222,1 V)."
     },
 
-    /* ===== 15. IV.1 Ứng dụng ===== */
+    /* ===== 16. IV.1 Ứng dụng ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 3 · IV. Ứng dụng và an toàn", en: "Period 3 · IV. Uses and safety" },
@@ -506,7 +697,7 @@ window.BAI_GIANG = {
             [{ vi: "Tác dụng sinh lí; y học", en: "Physiological effect; medicine" }, { vi: "Điện châm; vận hành máy chẩn đoán hình ảnh, máy hỗ trợ điều trị. (Điện giật là tác hại!)", en: "Electro-acupuncture; running imaging machines and treatment machines. (Electric shock is the danger!)" }]
           ]
         } },
-        { p: { vi: "**Hoạt động (SGK tr.76):** Giảm hao phí khi truyền tải điện đi xa: **tăng điện áp nơi truyền đi** (chủ yếu), dùng dây dẫn có điện trở suất nhỏ (đồng, nhôm), rút ngắn đường dây.", en: "**Activity (textbook p.76):** Reducing energy loss in long-distance transmission: **raise the voltage at the power station** (the main way), use wires with low resistivity (copper, aluminium), make the line shorter." } }
+        { p: { vi: "**Hoạt động 1 (SGK tr.76):** Giảm hao phí khi truyền tải điện đi xa: **tăng điện áp nơi truyền đi** (chủ yếu), dùng dây dẫn có điện trở suất nhỏ (đồng, nhôm), rút ngắn đường dây.", en: "**Activity 1 (textbook p.76):** Reducing energy loss in long-distance transmission: **raise the voltage at the power station** (the main way), use wires with low resistivity (copper, aluminium), make the line shorter." } }
       ],
       giang: [
         ["AC is used everywhere because its voltage is easy to change.", "Dòng xoay chiều được dùng khắp nơi vì dễ thay đổi điện áp."],
@@ -519,10 +710,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Even groups: uses of AC. Odd groups: safety rules.", "Nhóm chẵn: ứng dụng; nhóm lẻ: quy tắc an toàn."], ["Write your own idea first, then agree in the middle box.", "Mỗi bạn ghi ý kiến riêng trước, rồi thống nhất vào ô giữa."]],
       tu: [["transmission", "/trænzˈmɪʃn/", "truyền tải"], ["energy loss", "/ˈenədʒi lɒs/", "hao phí năng lượng"], ["electric shock", "/ɪˈlektrɪk ʃɒk/", "điện giật"], ["resistivity", "/ˌriːzɪˈstɪvəti/", "điện trở suất"]],
-      meo: "Theo PowerPoint KGV, mục IV.1 và Hoạt động SGK tr.76 (câu 1–2); PPTVL 12: nhóm chẵn tìm hiểu ứng dụng, nhóm lẻ tìm hiểu quy tắc an toàn (kĩ thuật khăn trải bàn) và các tác dụng từ, nhiệt, sinh học. Việc giảm hao phí bằng máy biến áp sẽ học kĩ ở Bài 18."
+      meo: "Theo PowerPoint KGV, mục IV.1 và Hoạt động 1 SGK tr.76 (câu 1–2); PPTVL 12: nhóm chẵn tìm hiểu ứng dụng, nhóm lẻ tìm hiểu quy tắc an toàn (kĩ thuật khăn trải bàn) và các tác dụng từ, nhiệt, sinh học. Việc giảm hao phí bằng máy biến áp sẽ học kĩ ở Bài 18."
     },
 
-    /* ===== 16. IV.2 An toàn ===== */
+    /* ===== 17. IV.2 An toàn ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 3 · IV. Ứng dụng và an toàn", en: "Period 3 · IV. Uses and safety" },
@@ -565,10 +756,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Odd groups, present your safety rules.", "Các nhóm lẻ trình bày quy tắc an toàn."]],
       tu: [["safety sign", "/ˈseɪfti saɪn/", "biển báo an toàn"], ["circuit breaker", "/ˈsɜːkɪt ˈbreɪkə(r)/", "aptomat, cầu dao tự động"], ["short circuit", "/ʃɔːt ˈsɜːkɪt/", "chập điện"], ["leakage", "/ˈliːkɪdʒ/", "rò điện"]],
-      meo: "Theo PowerPoint KGV, mục IV.2 và Hoạt động SGK tr.76 (biển báo; sạc pin; vị trí thiết bị đóng ngắt; thiết bị chất lượng; tầm quan trọng); PPTVL 12, PHT số 4. Câu trắc nghiệm dựa theo câu 3 của KGV (đổi phương án sai thành tình huống rõ ràng hơn). Không dùng hình biển báo ngoài trang – giáo viên vẽ nhanh lên bảng hoặc chỉ biển báo thật ở trường."
+      meo: "Theo PowerPoint KGV, mục IV.2 và Hoạt động 2 SGK tr.77 (5 câu: biển báo; sạc pin; vị trí thiết bị đóng ngắt; thiết bị chất lượng; tầm quan trọng); PPTVL 12, PHT số 4. Câu trắc nghiệm dựa theo câu 3 của KGV (đổi phương án sai thành tình huống rõ ràng hơn). Không dùng hình biển báo ngoài trang – giáo viên vẽ nhanh lên bảng hoặc chỉ biển báo thật ở trường."
     },
 
-    /* ===== 17. AI: giữ tần số ổn định ===== */
+    /* ===== 18. AI: giữ tần số ổn định ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 3 · AI – NLc, NLd", en: "Period 3 · AI – NLc, NLd" },
@@ -596,7 +787,7 @@ window.BAI_GIANG = {
       meo: "Đáp ứng mục tiêu tích hợp AI và khung 3439 NLc, NLd (Phụ lục I/III). Nói đúng mức: điều chỉnh tần số là bài toán điều khiển tự động có từ lâu; AI (học máy) được dùng thêm để dự báo phụ tải, sản lượng và hỗ trợ điều độ. Câu hỏi chatbot giúp học sinh tập kiểm chứng câu trả lời AI bằng công thức E₀ = NBSω và f = ω/2π."
     },
 
-    /* ===== 18. Luyện tập: trắc nghiệm ===== */
+    /* ===== 19. Luyện tập: trắc nghiệm ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 3 · Luyện tập · Exercises", en: "Period 3 · Exercises" },
@@ -628,7 +819,7 @@ window.BAI_GIANG = {
       meo: "Câu 1, 2 theo PowerPoint KGV (câu 1 đổi phương án C “hiện tượng suất điện động cảm ứng” cho rõ nghĩa; câu 2 bỏ phương án bị mất chữ). Câu 3 theo PowerPoint PPTVL 12 (câu 2; hệ số 2√2 dựng lại – xem chú thích đầu tệp)."
     },
 
-    /* ===== 19. Luyện tập: bài tập tính toán ===== */
+    /* ===== 20. Luyện tập: bài tập tính toán ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 3 · Luyện tập · Exercises", en: "Period 3 · Exercises" },
@@ -655,7 +846,7 @@ window.BAI_GIANG = {
       meo: "Bốn bài theo PowerPoint PPTVL 12 (câu hỏi 1, 3, 4, 5). Đã tính lại từng số: 500·√2/(5π)·0,022·100π = 220√2 ≈ 311,1 V; 200·cos(π/4) = 141,4 V. Câu 1 bị mất giá trị B, câu 4 có phương án không khớp – xem chú thích đầu tệp. Nhắc học sinh để máy tính ở chế độ R (radian)."
     },
 
-    /* ===== 20. Luyện tập: hộp quà ===== */
+    /* ===== 21. Luyện tập: hộp quà ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 3 · Luyện tập · Exercises", en: "Period 3 · Exercises" },
@@ -697,7 +888,7 @@ window.BAI_GIANG = {
       meo: "Hộp 6 theo PowerPoint KGV (câu 4, đã tính lại f = 54 Hz); công thức f = pn là phần mở rộng (không thuộc yêu cầu cần đạt), có thể bỏ qua hộp này. Các hộp khác ôn trọng tâm của bài."
     },
 
-    /* ===== 21. Vận dụng ===== */
+    /* ===== 22. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 3 · Vận dụng · Application", en: "Period 3 · Application" },
@@ -720,7 +911,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, phần Vận dụng (mô hình máy phát điện sóng biển) và PPTVL 12, phần Mở rộng (thông số thiết bị, thuỷ điện, an toàn điện gia đình). Liên hệ địa phương: An Thới (Phú Quốc) gần biển."
     },
 
-    /* ===== 22. Củng cố: ghép thẻ ===== */
+    /* ===== 23. Củng cố: ghép thẻ ===== */
     {
       phut: 2,
       hd: { vi: "Tiết 3 · Củng cố · Review", en: "Period 3 · Review" },
@@ -749,7 +940,7 @@ window.BAI_GIANG = {
       meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 23. Tổng kết ===== */
+    /* ===== 24. Tổng kết ===== */
     {
       phut: 1,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -769,7 +960,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint PPTVL 12, slide “Tổng kết” (4 ý)."
     },
 
-    /* ===== 24. Nhiệm vụ về nhà ===== */
+    /* ===== 25. Nhiệm vụ về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

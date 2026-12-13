@@ -20,12 +20,12 @@
 <circle cx="345.0" cy="235.0" r="10" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>
 <line x1="338.8" y1="228.8" x2="351.2" y2="241.2" stroke="#1d4ed8" stroke-width="2.5"/>
 <line x1="338.8" y1="241.2" x2="351.2" y2="228.8" stroke="#1d4ed8" stroke-width="2.5"/>
-<text x="315.0" y="300.0" font-size="17" fill="#1d4ed8" text-anchor="middle">B⃗ goes into the palm (⊗)</text>
-<text x="315.0" y="322.0" font-size="16" fill="#1d4ed8" text-anchor="middle">B⃗ đi vào lòng bàn tay</text>
+<text x="315.0" y="300.0" font-size="17" fill="#1d4ed8" text-anchor="middle">B goes into the palm (⊗)</text>
+<text x="315.0" y="322.0" font-size="16" fill="#1d4ed8" text-anchor="middle">B đi vào lòng bàn tay</text>
 <line x1="120.0" y1="345.0" x2="620.0" y2="345.0" stroke="#b45309" stroke-width="5" marker-end="url(#ab45309)"/>
 <text x="370.0" y="375.0" font-size="16" fill="#b45309" text-anchor="middle">I: from wrist to fingertips · từ cổ tay đến các ngón tay</text>
 <line x1="305.0" y1="55.0" x2="305.0" y2="8.0" stroke="#0b7a75" stroke-width="5" marker-end="url(#a0b7a75)"/>
-<text x="330.0" y="30.0" font-size="17" fill="#0b7a75" text-anchor="start" font-weight="700">F⃗: thumb (90°) · ngón cái choãi ra 90°</text>
+<text x="330.0" y="30.0" font-size="17" fill="#0b7a75" text-anchor="start" font-weight="700">F: thumb (90°) · ngón cái choãi ra 90°</text>
 <text x="640.0" y="200.0" font-size="20" fill="#14263a" text-anchor="start" font-weight="700">LEFT</text>
 <text x="640.0" y="224.0" font-size="18" fill="#14263a" text-anchor="start">hand</text>
 <text x="640.0" y="248.0" font-size="18" fill="#0b7a75" text-anchor="start">tay trái</text>

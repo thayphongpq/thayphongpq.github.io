@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="430" fill="#ffffff"/>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker></defs>
+<text x="220" y="34" font-size="20" font-weight="700" text-anchor="middle" fill="#0b7a75">a) First type · Cách thứ nhất</text>
+<rect x="50" y="135" width="70" height="140" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/><text x="85" y="217" font-size="32" font-weight="700" text-anchor="middle" fill="#b91c1c">N</text>
+<rect x="320" y="135" width="70" height="140" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/><text x="355" y="217" font-size="32" font-weight="700" text-anchor="middle" fill="#1d4ed8">S</text>
+<rect x="175" y="150" width="90" height="110" fill="#ccfbf1" fill-opacity="0.7" stroke="#0b7a75" stroke-width="5"/>
+<line x1="220" y1="130" x2="220" y2="275" stroke="#14263a" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="182.4,140.3 184.4,139.4 186.8,138.5 189.8,137.8 193.2,137.1 197.1,136.4 201.2,135.9 205.7,135.5 210.3,135.2 215.1,135.1 220.0,135.0 224.9,135.1 229.7,135.2 234.3,135.5 238.8,135.9 242.9,136.4 246.8,137.1 250.2,137.8 253.2,138.5 255.6,139.4 257.6,140.3" fill="none" stroke="#14263a" stroke-width="3" marker-end="url(#k)"/>
+<text x="220" y="113" font-size="18" text-anchor="middle" fill="#14263a">rotor: coil turns about the axis</text>
+<text x="220" y="297" font-size="17" text-anchor="middle" fill="#b91c1c">stator: magnet</text>
+<text x="220" y="323" font-size="16" text-anchor="middle" fill="#475569">rôto: khung dây · stato: nam châm</text>
+<text x="220" y="351" font-size="16" text-anchor="middle" fill="#b45309">needs slip rings + brushes</text>
+<text x="220" y="373" font-size="16" text-anchor="middle" fill="#b45309">cần vành khuyên, chổi quét</text>
+<line x1="450" y1="20" x2="450" y2="410" stroke="#cbd5e1" stroke-width="2"/>
+<text x="675" y="34" font-size="20" font-weight="700" text-anchor="middle" fill="#0b7a75">b) Second type · Cách thứ hai</text>
+<circle cx="675" cy="200" r="125" fill="#f1f5f9" stroke="#475569" stroke-width="4"/>
+<circle cx="675" cy="200" r="88" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<g transform="translate(675.0,92.0) rotate(0)"><rect x="-26" y="-14" width="52" height="28" fill="#fde68a" stroke="#b45309" stroke-width="3"/><line x1="-20" y1="-14" x2="-20" y2="14" stroke="#b45309" stroke-width="2"/><line x1="-12" y1="-14" x2="-12" y2="14" stroke="#b45309" stroke-width="2"/><line x1="-4" y1="-14" x2="-4" y2="14" stroke="#b45309" stroke-width="2"/><line x1="4" y1="-14" x2="4" y2="14" stroke="#b45309" stroke-width="2"/><line x1="12" y1="-14" x2="12" y2="14" stroke="#b45309" stroke-width="2"/><line x1="20" y1="-14" x2="20" y2="14" stroke="#b45309" stroke-width="2"/></g>
+<g transform="translate(581.5,254.0) rotate(-120)"><rect x="-26" y="-14" width="52" height="28" fill="#fde68a" stroke="#b45309" stroke-width="3"/><line x1="-20" y1="-14" x2="-20" y2="14" stroke="#b45309" stroke-width="2"/><line x1="-12" y1="-14" x2="-12" y2="14" stroke="#b45309" stroke-width="2"/><line x1="-4" y1="-14" x2="-4" y2="14" stroke="#b45309" stroke-width="2"/><line x1="4" y1="-14" x2="4" y2="14" stroke="#b45309" stroke-width="2"/><line x1="12" y1="-14" x2="12" y2="14" stroke="#b45309" stroke-width="2"/><line x1="20" y1="-14" x2="20" y2="14" stroke="#b45309" stroke-width="2"/></g>
+<g transform="translate(768.5,254.0) rotate(-240)"><rect x="-26" y="-14" width="52" height="28" fill="#fde68a" stroke="#b45309" stroke-width="3"/><line x1="-20" y1="-14" x2="-20" y2="14" stroke="#b45309" stroke-width="2"/><line x1="-12" y1="-14" x2="-12" y2="14" stroke="#b45309" stroke-width="2"/><line x1="-4" y1="-14" x2="-4" y2="14" stroke="#b45309" stroke-width="2"/><line x1="4" y1="-14" x2="4" y2="14" stroke="#b45309" stroke-width="2"/><line x1="12" y1="-14" x2="12" y2="14" stroke="#b45309" stroke-width="2"/><line x1="20" y1="-14" x2="20" y2="14" stroke="#b45309" stroke-width="2"/></g>
+<g transform="translate(675,200) rotate(-30)"><rect x="-16" y="-62" width="32" height="62" fill="#b91c1c"/><rect x="-16" y="0" width="32" height="62" fill="#1d4ed8"/><text x="0" y="-26" font-size="20" font-weight="700" text-anchor="middle" fill="#fff">N</text><text x="0" y="40" font-size="20" font-weight="700" text-anchor="middle" fill="#fff">S</text></g>
+<circle cx="675" cy="200" r="5" fill="#14263a"/>
+<polyline points="609.2,223.9 608.2,221.0 607.4,218.1 606.7,215.2 606.1,212.2 605.6,209.1 605.3,206.1 605.1,203.1 605.0,200.0 605.1,196.9 605.3,193.9 605.6,190.9 606.1,187.8 606.7,184.8 607.4,181.9 608.2,179.0 609.2,176.1 610.3,173.2 611.6,170.4 612.9,167.7 614.4,165.0" fill="none" stroke="#14263a" stroke-width="3" marker-end="url(#k)"/>
+<text x="675" y="352" font-size="17" text-anchor="middle" fill="#b91c1c">rotor: magnet turns</text>
+<text x="675" y="374" font-size="17" text-anchor="middle" fill="#b45309">stator: fixed coils</text>
+<text x="675" y="398" font-size="16" text-anchor="middle" fill="#475569">rôto: nam châm · stato: các cuộn dây</text>
+<text x="675" y="420" font-size="16" text-anchor="middle" fill="#475569">(current taken straight from the coils)</text>
+</svg>

@@ -25,7 +25,7 @@
 <text x="170.0" y="158.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">S</text>
 <text x="270.0" y="158.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">N</text>
 <line x1="160.0" y1="105.0" x2="280.0" y2="105.0" stroke="#0b7a75" stroke-width="4" marker-end="url(#a0b7a75)"/>
-<text x="220.0" y="92.0" font-size="18" fill="#0b7a75" text-anchor="middle" font-weight="700">v⃗  move in / out</text>
+<text x="220.0" y="92.0" font-size="18" fill="#0b7a75" text-anchor="middle" font-weight="700">v  move in / out</text>
 <text x="220.0" y="210.0" font-size="16" fill="#0b7a75" text-anchor="middle">nam châm lại gần / ra xa</text>
 <polyline points="416.0,212.0 416.0,315.0 478.0,315.0" fill="none" stroke="#14263a" stroke-width="2.5"/>
 <polyline points="650.0,212.0 650.0,315.0 562.0,315.0" fill="none" stroke="#14263a" stroke-width="2.5"/>

@@ -25,11 +25,118 @@
      về kế hoạch điện hạt nhân của Việt Nam (thầy có thể cập nhật tin mới nếu muốn).
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân (8,2), tiếng Anh dùng dấu chấm (8.2). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (8,2), tiếng Anh dùng dấu chấm (8.2).
+   Rà soát 13/12/2026: đối chiếu SGK KNTT Bài 24 tr.114–118 (qua lời giải loigiaihay.com, vietjack.com): bộ KGV khớp SGK (3 trạm = mục I, II, III);
+   ghi số trang/câu hỏi SGK vào meo; đổi tên mục III theo SGK (“Ứng dụng của phóng xạ hạt nhân trong công nghệ sinh học và trong bảo quản thực phẩm”),
+   slide thách thức đổi tiêu đề thành “Thách thức” (SGK đặt ý chất thải ở mục I); thêm ví dụ thuốc ²²³Ra, ¹⁷⁷Lu (SGK), quả trái mùa/không hạt;
+   sửa phương án nhiễu “chở nhiên liệu bằng tàu” (lời giải SGK coi vận chuyển là lí do phụ) → “dòng sông làm quay tua bin”; thêm đáp án hoiGV hộp quà,
+   câu hỏi “mục đích hoà bình” (mục Em có thể tr.118), lenh cho 10 slide. Hình: vẽ lại nha-may.svg (đầu mũi tên quá to che chữ, thêm thanh nhiên liệu,
+   nước làm chậm); thêm chup-anh-gamma.svg (slide 11), cs137-con-lai.svg (slide 14). Thêm slide 8 thí nghiệm (them): video Harvard “Mousetrap Fission”
+   (vjqIJW_Qr3c) và lò TRIGA thật (hDN9n9S7_OU) – không có mô phỏng phân hạch HTML5 trên PhET/oPhysics/GeoGebra/Walter Fendt. Thêm khbd 8 hoạt động.
+   Đã tính lại mọi phép tính (8,21·10¹³ J; ≈ 2 830 t than; 3,19 kg ²³⁵U/ngày; 9 000 t than/ngày; 2⁻¹⁰). Thầy xem lại: video TRIGA có chiếu được ở lớp;
+   tiết 1 khá dày (trạm + thí nghiệm), slide 12 có thể sang đầu tiết 2. */
 window.BAI_GIANG = {
   ma: "vl12-bai24",
   tomTat: "../#/bai/bai-24-cong-nghiep-hat-nhan",
   tieuDe: { vi: "Bài 24. Công nghiệp hạt nhân", en: "Lesson 24. The nuclear industry" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai24.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 32, 33 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet để chiếu 2 video ở slide 8.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the two videos on slide 8." },
+        { vi: "3 bộ phiếu học tập “Trạm dừng thú vị” (Trạm 1: nhà máy điện hạt nhân; Trạm 2: y học hạt nhân; Trạm 3: công nghệ sinh học và bảo quản thực phẩm) theo SGK tr.114–118.", en: "Three “learning station” worksheets (Station 1: nuclear power plants; Station 2: nuclear medicine; Station 3: biotechnology and food preservation), textbook pp. 114–118." },
+        { vi: "Giấy nhớ, bảng phụ chia hai cột Ưu điểm/Nhược điểm; thẻ A, B, C, D; 2–3 đoạn trích in sẵn (bài báo, tài liệu khoa học, bài mạng xã hội) cho lớp không có mạng.", en: "Sticky notes, a board with Advantages/Disadvantages columns; A–B–C–D cards; 2–3 printed extracts (news, science text, social media post) for classes without Internet." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn Bài 22 (phân hạch, phản ứng dây chuyền) và Bài 23 (phóng xạ, an toàn phóng xạ).", en: "Physics 12 textbook, notebook, calculator; review Lesson 22 (fission, chain reactions) and Lesson 23 (radioactivity, radiation safety)." },
+        { vi: "Mỗi nhóm một điện thoại hoặc máy tính có Google Docs/Padlet (nếu nhà trường cho phép) để cùng viết báo cáo, làm infographic.", en: "One phone or computer with Google Docs/Padlet per group (if the school allows) to write the report and make the infographic." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, năng lực số – AI và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Ôn kiến thức Bài 22, 23 (phóng xạ, phân hạch, che chắn); nêu được vấn đề “xây hay đóng cửa nhà máy điện hạt nhân?”; làm quen từ reactor, nuclear power plant.", en: "Review Lessons 22–23; raise the question “build or close nuclear power plants?”; meet the words reactor and nuclear power plant." },
+        noiDung: { vi: "Mục tiêu theo Phụ lục I; bảng năng lực số và AI; ô chữ 7 hàng, từ khoá REACTOR; tình huống Mở đầu SGK tr.114.", en: "Objectives; digital skills and AI table; a 7-row crossword with the keyword REACTOR; the opening question on textbook p. 114." },
+        sanPham: { vi: "Từ khoá REACTOR; mỗi học sinh một giấy nhớ ghi 1 ưu điểm, 1 nhược điểm dán lên bảng phụ.", en: "The keyword REACTOR; each student's sticky note with one advantage and one disadvantage." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số – AI (slide 1–3, 4 phút); chia lớp 4 đội chơi ô chữ (slide 4): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm. Chiếu tình huống (slide 5), yêu cầu: “Write one advantage and one disadvantage.”",
+          thucHien: "Các đội chọn hàng, nghe gợi ý tiếng Anh, thảo luận 15 giây rồi trả lời; sau đó mỗi học sinh viết giấy nhớ trong 1 phút.",
+          baoCao: "Đội đúng đánh vần từ bằng tiếng Anh; học sinh dán giấy nhớ vào hai cột Ưu/Nhược trên bảng phụ.",
+          ketLuan: "GV chốt từ khoá REACTOR (lò phản ứng); giữ bảng giấy nhớ để dùng lại ở phần Vận dụng (slide 19); dẫn vào bài: “Công nghiệp hạt nhân có vai trò gì, thách thức gì?”."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Nhà máy điện hạt nhân (Trạm 1) và thí nghiệm phản ứng dây chuyền", en: "Nuclear power plants (Station 1) and the chain reaction demonstration" }, slide: [6, 10], tiet: 1,
+        mucTieu: { vi: "Mô tả được cấu tạo, nguyên tắc hoạt động của nhà máy điện hạt nhân (lò phản ứng, thanh điều khiển, chất làm chậm, chuyển hoá năng lượng); giải thích vì sao xây cạnh sông, biển; nêu nguy cơ khi có sự cố; đánh giá ưu, nhược điểm và vai trò với khí hậu.", en: "Describe how a nuclear power plant works; explain why it is built near water; list accident risks; judge its pros and cons and its role for the climate." },
+        noiDung: { vi: "Tổ chức 3 trạm (3 × 7 phút); sơ đồ lò nước áp lực; video mô hình bẫy chuột và lò TRIGA; Câu hỏi 1, 2 và Hoạt động SGK tr.116; ước tính 1 kg ²³⁵U ≈ 2 800 tấn than.", en: "Three stations; the PWR diagram; the mousetrap and TRIGA videos; questions and activity on p. 116; 1 kg of ²³⁵U ≈ 2,800 t of coal." },
+        sanPham: { vi: "Phiếu Trạm 1 hoàn chỉnh; dự đoán và kết luận về thanh điều khiển; câu trả lời trắc nghiệm “cần nước làm mát”; phép tính 2,56·10²⁴ hạt nhân.", en: "The Station 1 worksheet; predictions and conclusions about control rods; the quiz answer “cooling water”; the 2.56 × 10²⁴ nuclei calculation." },
+        toChuc: {
+          chuyenGiao: "GV phổ biến luật “Trạm dừng thú vị” (slide 6): 3 nhóm luân phiên 3 trạm, mỗi trạm 7 phút, điền phiếu học tập; sau đó nhóm Trạm 1 trình bày. GV chiếu sơ đồ (slide 7) và yêu cầu “Follow the arrows”; slide 8: yêu cầu dự đoán trước khi xem video.",
+          thucHien: "Học sinh đọc SGK tr.114–116, thảo luận, điền phiếu tại trạm; ghi dự đoán; xem video (chiếu video TRIGA 2 lần); làm trắc nghiệm slide 9 bằng thẻ A–D; tính số hạt nhân trong 1 kg ²³⁵U (slide 10).",
+          baoCao: "Đại diện nhóm Trạm 1 chỉ trên sơ đồ các bộ phận và chuỗi chuyển hoá năng lượng; lớp so sánh dự đoán với video; học sinh đọc kết quả phép tính.",
+          ketLuan: "GV chốt: lò phản ứng là bộ phận chính, phân hạch dây chuyền có điều khiển; thanh điều khiển hấp thụ neutron, chất làm chậm làm chậm neutron; năng lượng hạt nhân → nhiệt → cơ → điện; cần nhiều nước làm mát; không thải CO₂ khi vận hành nhưng có rủi ro sự cố và chất thải."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Y học hạt nhân – chẩn đoán và điều trị (Trạm 2)", en: "Nuclear medicine: diagnosis and treatment (Station 2)" }, slide: [11, 11], tiet: 1,
+        mucTieu: { vi: "Nêu được nguyên tắc chụp ảnh phóng xạ (dược chất phóng xạ phát γ, đầu dò, máy tính) và điều trị bằng dược chất phóng xạ, máy xạ trị, dao mổ gamma; nêu tác dụng phụ của xạ trị.", en: "Explain how radioactive drugs, detectors and computers make scans; describe treatment with radioactive drugs, radiotherapy and the gamma knife; list side effects." },
+        noiDung: { vi: "Sơ đồ chụp ảnh phóng xạ; ví dụ ⁹⁹ᵐTc, ¹³¹I, ²²³Ra, ¹⁷⁷Lu, ⁶⁰Co; Hoạt động và Câu hỏi SGK tr.117.", en: "The scan diagram; examples ⁹⁹ᵐTc, ¹³¹I, ²²³Ra, ¹⁷⁷Lu, ⁶⁰Co; activity and question on p. 117." },
+        sanPham: { vi: "Phiếu Trạm 2; câu trả lời “vì sao dùng tia γ” (ra được khỏi cơ thể) và “xạ trị có hại tế bào lành không” (có).", en: "The Station 2 worksheet; answers to “why γ rays?” and “does radiotherapy harm healthy cells?”." },
+        toChuc: {
+          chuyenGiao: "GV mời nhóm Trạm 2 trình bày (slide 11), hỏi: “Why do doctors use γ emitters, not α emitters, for pictures?”.",
+          thucHien: "Nhóm trình bày 3 phút theo sơ đồ; các nhóm khác bổ sung vào phiếu của mình.",
+          baoCao: "Học sinh trả lời câu hỏi bằng câu tiếng Anh ngắn; lớp nhận xét.",
+          ketLuan: "GV chốt hai vai trò chẩn đoán – điều trị; nhấn mạnh tia X (chụp X-quang) không phải tia phóng xạ từ hạt nhân. Hết tiết 1; giao đọc trước SGK tr.118."
+        } },
+      { ten: { vi: "Hình thành kiến thức II (tiếp), III: Đánh giá y học hạt nhân; ứng dụng phóng xạ trong công nghệ sinh học, bảo quản thực phẩm; thách thức", en: "Judging nuclear medicine; radiation in biotechnology and food; challenges" }, slide: [12, 14], tiet: 2,
+        mucTieu: { vi: "Đánh giá ưu, nhược điểm của y học hạt nhân; nêu vai trò của phóng xạ trong tạo giống, đánh dấu đồng vị, bảo quản thực phẩm (và công nghiệp, nghiên cứu); phân tích thách thức về chất thải hạt nhân và an toàn vận hành.", en: "Judge nuclear medicine; explain uses of radiation in crop breeding, tracers and food preservation; analyse the challenges of waste and safe operation." },
+        noiDung: { vi: "Bảng ưu – nhược điểm; Hoạt động 1, 2 SGK tr.118 (Trạm 3); lưu ý thực phẩm chiếu xạ không trở thành chất phóng xạ; ¹³⁷Cs (T ≈ 30 năm) sau 300 năm còn ≈ 0,1%.", en: "Pros and cons table; activities 1–2 on p. 118 (Station 3); irradiated food does not become radioactive; ¹³⁷Cs: about 0.1% left after 300 years." },
+        sanPham: { vi: "Phiếu Trạm 3; đáp án 2 câu trắc nghiệm (T ngắn; chu kì bán rã lớn); đọc được biểu đồ ¹³⁷Cs (sau 60 năm còn 25%).", en: "The Station 3 worksheet; answers to two quiz questions; reading the ¹³⁷Cs chart (25% left after 60 years)." },
+        toChuc: {
+          chuyenGiao: "GV cho lớp chọn đáp án câu hỏi chu kì bán rã (slide 12); mời nhóm Trạm 3 trình bày (slide 13); chiếu biểu đồ và hỏi: “How much is left after 60 years?” (slide 14).",
+          thucHien: "Học sinh giơ thẻ A–D; nhóm Trạm 3 trình bày 3 phút; học sinh đọc biểu đồ, tính 2⁻¹⁰.",
+          baoCao: "Học sinh giải thích lựa chọn; nhóm khác đặt câu hỏi “Does irradiated food give out radiation?”.",
+          ketLuan: "GV chốt: phóng xạ có nhiều ứng dụng trong y tế, công nghệ sinh học, thực phẩm, công nghiệp, nghiên cứu; thách thức lớn là chất thải sống lâu và an toàn vận hành → cần che chắn, quản lí chặt chẽ, nhiều lớp bảo vệ."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: tìm kiếm – đánh giá – cộng tác; AI trong nhà máy điện hạt nhân", en: "Digital skills and AI" }, slide: [15, 16], tiet: 2,
+        mucTieu: { vi: "Áp dụng kĩ thuật tìm kiếm, đánh giá nguồn tin, đề xuất công cụ cộng tác trực tuyến, tạo infographic (1.1.NC1b, 1.2.NC1b, 2.4.NC1a, 3.1.NC1b); đánh giá ảnh hưởng của AI đối với vận hành an toàn và phát triển bền vững (NLa, NLc).", en: "Search, judge sources, suggest online collaboration tools and make an infographic; judge how AI affects safe operation and sustainable development." },
+        noiDung: { vi: "Từ khoá, toán tử site:, filetype:; tiêu chí đánh giá nguồn; Google Docs/Padlet chung; bảng 3 ứng dụng AI (bảo trì dự đoán, rô-bốt, quản lí lưới điện) và câu hỏi “ai quyết định?”.", en: "Keywords and operators; criteria for judging sources; a shared Google Doc/Padlet; three AI uses and the question “who decides?”." },
+        sanPham: { vi: "Kết quả đánh giá 2–3 đoạn trích; tệp nhóm đã tạo (đường dẫn gửi GV); mỗi nhóm 2 câu đánh giá một ứng dụng AI.", en: "Each group's judgement of 2–3 extracts; the shared document link; two sentences judging one AI use." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn quy trình 4 bước (slide 15) và giao: “Each group chooses one AI use and judges it in two sentences.” (slide 16). Lớp không có mạng: phát đoạn trích in sẵn.",
+          thucHien: "Nhóm đánh giá đoạn trích theo tiêu chí (ai viết, số liệu, nguồn, ngày, một chiều hay nhiều chiều); tạo tệp chung; thảo luận ứng dụng AI 3 phút.",
+          baoCao: "Đại diện nhóm đọc hai câu đánh giá; lớp trả lời câu hỏi “Should AI be allowed to restart a reactor by itself?”.",
+          ketLuan: "GV chốt: luôn so sánh ít nhất 2 nguồn đáng tin cậy; AI chỉ hỗ trợ, con người quyết định về an toàn và chiến lược khí hậu. Phần tìm kiếm và infographic hoàn thành ở nhà."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [17, 18], tiet: 2,
+        mucTieu: { vi: "Củng cố cấu tạo, hoạt động nhà máy điện hạt nhân và các ứng dụng; luyện từ vựng tiếng Anh.", en: "Practise the structure of a nuclear plant and the uses of radiation; practise the English words." },
+        noiDung: { vi: "3 câu trắc nghiệm; trò chơi Hộp quà Domino (7 hộp).", en: "Three multiple-choice questions; the Domino mystery-box game." },
+        sanPham: { vi: "Đáp án B – C – A; điểm của các đội.", en: "Answers B – C – A; team scores." },
+        toChuc: {
+          chuyenGiao: "GV chiếu từng câu trắc nghiệm (slide 17), yêu cầu “Show your answer with your fingers.”; tổ chức trò chơi hộp quà (slide 18) theo 4 đội.",
+          thucHien: "Học sinh chọn đáp án cá nhân; các đội chọn hộp, có 10 giây để thảo luận và nói vế còn lại.",
+          baoCao: "Học sinh giải thích đáp án; đội trả lời tiếng Anh được 2 điểm.",
+          ketLuan: "GV sửa lỗi hay gặp: nhầm thanh điều khiển (hấp thụ neutron) với chất làm chậm (làm chậm neutron); nhầm thứ tự chuyển hoá năng lượng."
+        } },
+      { ten: { vi: "Vận dụng: tranh biện nhanh về năng lượng hạt nhân và biến đổi khí hậu", en: "Application: a quick debate" }, slide: [19, 19], tiet: 2,
+        mucTieu: { vi: "Vận dụng kiến thức vật lí để đưa ra nhận định khách quan về vai trò của năng lượng hạt nhân trong phát triển bền vững và ứng phó biến đổi khí hậu.", en: "Use physics to give fair views on nuclear energy, sustainable development and climate change." },
+        noiDung: { vi: "Chủ đề tranh biện; mỗi ý kèm một dữ kiện vật lí; quay lại bảng giấy nhớ ở slide 5.", en: "The debate motion; one physics fact per point; back to the warm-up sticky notes." },
+        sanPham: { vi: "Lập luận của hai đội; bảng ưu – nhược điểm đã được sửa, bổ sung.", en: "Both teams' arguments; the corrected pros and cons board." },
+        toChuc: {
+          chuyenGiao: "GV nêu chủ đề, chia đội Ủng hộ – Phản biện; nhắc: “Give your opinion, but support it with a fact.”",
+          thucHien: "Mỗi đội chuẩn bị 1 phút, nói 1 phút; lớp nghe và ghi dữ kiện.",
+          baoCao: "Hai đội trình bày; cả lớp sửa, bổ sung giấy nhớ trên bảng phụ.",
+          ketLuan: "GV nhận xét tính khách quan của lập luận (dựa trên dữ kiện, nhìn cả lợi ích và thách thức), không kết luận thay học sinh."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [20, 23], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức, thuật ngữ; giải thích vì sao cần khai thác năng lượng hạt nhân vào mục đích hoà bình (mục “Em có thể” SGK tr.118); giao nhiệm vụ về nhà.", en: "Sum up knowledge and vocabulary; explain why nuclear energy must be used peacefully; give homework." },
+        noiDung: { vi: "Trò chơi ghép thẻ 10 thuật ngữ; phần Ghi nhớ; nhiệm vụ về nhà (sự cố thực tế, báo cáo nhóm, infographic, ôn Bài 21–24).", en: "A 10-card matching game; the Remember box; homework." },
+        sanPham: { vi: "Kết quả ghép thẻ; phần tổng kết trong vở; học sinh ghi nhiệm vụ về nhà.", en: "Matching results; the summary in notebooks; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 20), chiếu tổng kết (slide 21) và hỏi “Why must nuclear energy be used only for peaceful purposes?”; giao nhiệm vụ (slide 22).",
+          thucHien: "Học sinh lên bảng ghép thẻ, đọc to thuật ngữ tiếng Anh; chép tổng kết.",
+          baoCao: "Học sinh trả lời câu hỏi mục đích hoà bình bằng 1–2 câu.",
+          ketLuan: "GV tổng kết bài, nhắc hạn nộp báo cáo nhóm và infographic, chuẩn bị Bài 25; chào lớp (slide 23)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -48,7 +155,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 24, please.", "Các em mở sách đến Bài 24."], ["Sit in your three station groups.", "Các em ngồi theo ba nhóm trạm."]],
       tu: [["nuclear industry", "/ˈnjuːkliə ˈɪndəstri/", "công nghiệp hạt nhân"], ["nuclear power plant", "/ˈnjuːkliə ˈpaʊə plɑːnt/", "nhà máy điện hạt nhân"], ["nuclear medicine", "/ˈnjuːkliə ˈmedsn/", "y học hạt nhân"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 32–33, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, tổ chức “Trạm dừng thú vị”, I. Nhà máy điện hạt nhân, II. Y học hạt nhân (slide 1–11). Tiết 2: III. Ứng dụng khác, thách thức, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố (slide 12–22). Hai bộ PowerPoint của thầy (KGV và PPTVL 12) là cùng một bản."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 32–33, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, tổ chức “Trạm dừng thú vị”, I. Nhà máy điện hạt nhân (có slide thí nghiệm 8), II. Y học hạt nhân (slide 1–11). Tiết 2: đánh giá y học hạt nhân, III. Ứng dụng phóng xạ trong công nghệ sinh học và bảo quản thực phẩm, thách thức, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố (slide 12–23). SGK Vật lí 12 KNTT Bài 24 tr.114–118. Hai bộ PowerPoint của thầy (KGV và PPTVL 12) là cùng một bản."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -70,6 +177,7 @@ window.BAI_GIANG = {
         ["Your opinion must be based on physics and facts.", "Nhận định của các em phải dựa trên vật lí và dữ kiện."]
       ],
       hoiGV: [["What does “objective” mean?", "“Khách quan” nghĩa là gì?", "Based on facts, not feelings (dựa trên dữ kiện, không theo cảm tính)."]],
+      lenh: [["Read the objectives aloud, please.", "Các em đọc to mục tiêu."]],
       tu: [["benefit", "/ˈbenɪfɪt/", "lợi ích"], ["challenge", "/ˈtʃælɪndʒ/", "thách thức"], ["sustainable development", "/səˈsteɪnəbl dɪˈveləpmənt/", "phát triển bền vững"], ["climate change", "/ˈklaɪmət tʃeɪndʒ/", "biến đổi khí hậu"]],
       meo: "Mục tiêu rút gọn đúng ý từ “Yêu cầu cần đạt” của Phụ lục I. Lưu ý: SGK và trang bài học có thêm cấu tạo nhà máy điện hạt nhân và y học hạt nhân – đó là nội dung để đạt yêu cầu “đánh giá vai trò”."
     },
@@ -98,8 +206,9 @@ window.BAI_GIANG = {
         ["You will also judge how AI can help a nuclear power plant, and where people must decide.", "Các em cũng đánh giá AI giúp nhà máy điện hạt nhân thế nào và chỗ nào con người phải quyết định."]
       ],
       hoiGV: [["Which online tool can your group use to write one report together?", "Nhóm em có thể dùng công cụ trực tuyến nào để cùng viết một báo cáo?", "Google Docs or Padlet (Google Docs hoặc Padlet)."]],
+      lenh: [["Look at the table. Which code is about working together?", "Nhìn bảng. Mã nào nói về hợp tác?"]],
       tu: [["collaborate", "/kəˈlæbəreɪt/", "cộng tác"], ["maintenance", "/ˈmeɪntənəns/", "bảo trì"], ["community", "/kəˈmjuːnəti/", "cộng đồng"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 14 (tìm kiếm – đánh giá – cộng tác), 15 (AI) và nhiệm vụ về nhà."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 15 (tìm kiếm – đánh giá – cộng tác), 16 (AI) và nhiệm vụ về nhà."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -149,7 +258,7 @@ window.BAI_GIANG = {
       hoiGV: [["Give one reason to close a nuclear plant.", "Nêu một lí do để đóng cửa nhà máy hạt nhân.", "Fear of accidents, nuclear waste, high cost (sợ sự cố, chất thải, chi phí cao)."]],
       lenh: [["Stick your note on the board.", "Dán giấy nhớ lên bảng."]],
       tu: [["advantage", "/ədˈvɑːntɪdʒ/", "ưu điểm"], ["disadvantage", "/ˌdɪsədˈvɑːntɪdʒ/", "nhược điểm"]],
-      meo: "Theo PowerPoint của thầy, slide tình huống mở đầu. Chia bảng hai cột Ưu/Nhược để dán giấy nhớ; dùng lại ở slide vận dụng (tranh biện)."
+      meo: "Theo PowerPoint của thầy, slide tình huống mở đầu (trùng câu hỏi Mở đầu SGK tr.114: “Nhà máy điện hạt nhân có những ưu điểm và nhược điểm gì?”). Chia bảng hai cột Ưu/Nhược để dán giấy nhớ; dùng lại ở slide vận dụng (tranh biện)."
     },
 
     /* ===== 6. Tổ chức trạm ===== */
@@ -174,7 +283,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Group one starts at station one, group two at station two…", "Nhóm một bắt đầu ở trạm một, nhóm hai ở trạm hai…"], ["Time's up! Move to the next station.", "Hết giờ! Chuyển sang trạm tiếp theo."]],
       tu: [["station", "/ˈsteɪʃn/", "trạm"], ["worksheet", "/ˈwɜːkʃiːt/", "phiếu học tập"]],
-      meo: "Theo PowerPoint của thầy, “Trạm dừng thú vị” (3 trạm × 7 phút = 21 phút). Nếu lớp đông, mỗi trạm có 2 nhóm; nhóm trình bày xong, thầy chiếu các slide 7–13 để chốt kiến thức. Phần III có thể chốt đầu tiết 2."
+      meo: "Theo PowerPoint của thầy, “Trạm dừng thú vị” (3 trạm × 7 phút = 21 phút). Nếu lớp đông, mỗi trạm có 2 nhóm; nhóm trình bày xong, thầy chiếu các slide 7–14 để chốt kiến thức (slide 8 là thí nghiệm mô phỏng, có thể chiếu khi chốt Trạm 1). Phần III có thể chốt đầu tiết 2."
     },
 
     /* ===== 7. I. Cấu tạo nhà máy ===== */
@@ -183,7 +292,7 @@ window.BAI_GIANG = {
       hd: { vi: "I. Nhà máy điện hạt nhân", en: "I. Nuclear power plants" },
       tieu: { vi: "Cấu tạo và hoạt động của nhà máy điện hạt nhân", en: "How a nuclear power plant works" },
       khoi: [
-        { hinh: "vl12-bai24/nha-may.svg", alt: "Sơ đồ nhà máy điện hạt nhân: lò phản ứng, mạch sơ cấp, lò sinh hơi, tua bin, máy phát điện, bình ngưng, nước làm mát", w: 940, h: 440, chu: { vi: "Năng lượng hạt nhân → nhiệt → hơi nước → cơ năng của tua bin → điện năng.", en: "Nuclear energy → heat → steam → turbine (mechanical energy) → electricity." } },
+        { hinh: "vl12-bai24/nha-may.svg", alt: "Sơ đồ nhà máy điện hạt nhân: lò phản ứng, mạch sơ cấp, lò sinh hơi, tua bin, máy phát điện, bình ngưng, nước làm mát", w: 960, h: 460, chu: { vi: "Năng lượng hạt nhân → nhiệt → hơi nước → cơ năng của tua bin → điện năng.", en: "Nuclear energy → heat → steam → turbine (mechanical energy) → electricity." } },
         { ds: [
           { vi: "**Lò phản ứng** (bộ phận chính): phản ứng phân hạch dây chuyền **có điều khiển** của ²³⁵U trong các thanh nhiên liệu.", en: "**Reactor** (the main part): a **controlled** chain reaction of ²³⁵U fission in the fuel rods." },
           { vi: "**Thanh điều khiển** chứa chất hấp thụ neutron (boron, cadmium) giữ phản ứng không vượt tầm kiểm soát; **chất làm chậm** (thường là nước) làm neutron chậm lại để dễ gây phân hạch.", en: "**Control rods** contain neutron absorbers (boron, cadmium) to keep the reaction under control; a **moderator** (usually water) slows the neutrons so they cause fission more easily." },
@@ -199,11 +308,65 @@ window.BAI_GIANG = {
         ["What happens if we push the control rods deeper into the core?", "Nếu đẩy thanh điều khiển sâu hơn vào tâm lò thì sao?", "More neutrons are absorbed, so the reaction slows down (hấp thụ nhiều neutron hơn, phản ứng chậm lại)."],
         ["Name the energy changes in the plant.", "Kể các quá trình chuyển hoá năng lượng trong nhà máy.", "Nuclear → thermal → mechanical → electrical (hạt nhân → nhiệt → cơ → điện)."]
       ],
+      lenh: [["Look at the diagram and follow the arrows.", "Nhìn sơ đồ và đi theo các mũi tên."], ["Point to the reactor, the turbine and the generator.", "Chỉ vào lò phản ứng, tua bin và máy phát điện."]],
       tu: [["control rod", "/kənˈtrəʊl rɒd/", "thanh điều khiển"], ["moderator", "/ˈmɒdəreɪtə(r)/", "chất làm chậm"], ["chain reaction", "/tʃeɪn riˈækʃn/", "phản ứng dây chuyền"], ["coolant", "/ˈkuːlənt/", "chất tải nhiệt"]],
-      meo: "Theo PowerPoint của thầy, Trạm 1 câu 1 (lò phản ứng, chất tải nhiệt sơ cấp, bộ trao đổi nhiệt, lò sinh hơi, tua bin; tàu ngầm, tàu phá băng) và trang bài học (thanh điều khiển, chất làm chậm). Hình SGK bị mất → vẽ lại sơ đồ lò nước áp lực."
+      meo: "Theo PowerPoint của thầy, Trạm 1 câu 1 (lò phản ứng, chất tải nhiệt sơ cấp, bộ trao đổi nhiệt, lò sinh hơi, tua bin; tàu ngầm, tàu phá băng) và trang bài học (thanh điều khiển, chất làm chậm). SGK tr.114–115 (mục I). Hình SGK bị mất → vẽ lại sơ đồ lò nước áp lực (đã vẽ lại 13/12/2026: thêm thanh nhiên liệu, nước làm chậm, sửa đầu mũi tên quá to che chữ)."
     },
 
-    /* ===== 8. I. Vị trí, nguy cơ sự cố ===== */
+    /* ===== 8. Thí nghiệm: phản ứng dây chuyền và thanh điều khiển ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Phản ứng dây chuyền và thanh điều khiển: mô hình và lò phản ứng thật", en: "Chain reactions and control rods: a model and a real reactor" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Lò phản ứng nghiên cứu TRIGA (Slovenia): rút nhanh thanh điều khiển", en: "A research reactor (JSI TRIGA): a control rod pulled out quickly" },
+              yt: "hDN9n9S7_OU",
+              nguon: "YouTube – kênh JSI TRIGA Research Reactor (Viện Jožef Stefan), miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “2.5 $ pulse at JSI TRIGA (HD)”, tác giả “JSI TRIGA Research Reactor”",
+              ds: [
+                { vi: "Lõi lò nằm sâu dưới bể nước (nước vừa làm mát vừa che chắn tia phóng xạ).", en: "The core sits deep in a pool of water (the water cools it and shields the radiation)." },
+                { vi: "Dự đoán: rút rất nhanh một thanh điều khiển ra khỏi lõi thì số phân hạch và công suất thay đổi thế nào?", en: "Predict: if one control rod is pulled out very quickly, what happens to the number of fissions and the power?" },
+                { vi: "Quan sát chớp sáng xanh (bức xạ Cherenkov) rất ngắn: công suất tăng vọt rồi tự giảm. Kết luận: thanh điều khiển hấp thụ neutron, giữ tốc độ phản ứng.", en: "Watch the very short blue flash (Cherenkov light): the power jumps and then falls by itself. Conclusion: control rods absorb neutrons and keep the reaction rate under control." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Mô hình phản ứng dây chuyền bằng bẫy chuột và bóng bàn (Harvard)", en: "Mousetrap fission: a model of a chain reaction (Harvard)" },
+              yt: "vjqIJW_Qr3c",
+              nguon: "YouTube – kênh Harvard Natural Sciences Lecture Demonstrations, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Mousetrap Fission”, tác giả “Harvard Natural Sciences Lecture Demonstrations”",
+              ds: [
+                { vi: "Mỗi bẫy chuột mang bóng bàn là một “hạt nhân”; mỗi quả bóng bay ra là một “neutron”.", en: "Each mousetrap with ping-pong balls is a “nucleus”; each flying ball is a “neutron”." },
+                { vi: "Hỏi trước khi xem: thả một quả bóng vào thì chuyện gì xảy ra? Vì sao số bẫy bật tăng rất nhanh?", en: "Ask before watching: what happens when one ball is dropped in? Why does the number of traps going off grow so fast?" },
+                { vi: "Kết luận: mỗi phân hạch sinh ra 2–3 neutron → phản ứng dây chuyền; trong lò phải giữ trung bình đúng 1 neutron gây phân hạch tiếp.", en: "Conclusion: each fission gives 2–3 neutrons → a chain reaction; in a reactor, on average exactly one neutron must cause the next fission." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's see how a chain reaction grows and how we control it.", "Cùng xem phản ứng dây chuyền phát triển thế nào và ta điều khiển nó ra sao."],
+        ["In the reactor video, a control rod is pulled out very quickly. Watch the blue flash.", "Trong video lò phản ứng, một thanh điều khiển bị rút ra rất nhanh. Quan sát chớp sáng xanh."],
+        ["In the video, one ball sets off one trap, and that trap throws out more balls.", "Trong video, một quả bóng làm bật một bẫy, và bẫy đó bắn ra thêm nhiều bóng."],
+        ["A reactor keeps the chain reaction steady. A bomb lets it run out of control.", "Lò phản ứng giữ phản ứng dây chuyền ổn định. Bom để nó vượt khỏi tầm kiểm soát."]
+      ],
+      hoiGV: [
+        ["What happens when the control rod is pulled out?", "Khi rút thanh điều khiển ra thì sao?", "Fewer neutrons are absorbed, so there are more fissions and more power (ít neutron bị hấp thụ hơn, phân hạch và công suất tăng)."],
+        ["What does each flying ball stand for in the video?", "Mỗi quả bóng bay ra trong video tượng trưng cho gì?", "A neutron from a fission (một neutron sinh ra từ phân hạch)."],
+        ["What is the difference between a reactor and an atomic bomb?", "Lò phản ứng và bom nguyên tử khác nhau thế nào?", "A reactor keeps the chain reaction controlled (k = 1); a bomb does not (k > 1) (lò có điều khiển, bom thì không)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch carefully. I will play it again in slow motion.", "Quan sát kĩ. Thầy sẽ chiếu lại chậm."]
+      ],
+      tu: [["pulse", "/pʌls/", "xung (công suất tăng vọt rất ngắn)"], ["neutron", "/ˈnjuːtrɒn/", "neutron"], ["absorb", "/əbˈzɔːb/", "hấp thụ"], ["out of control", "/aʊt əv kənˈtrəʊl/", "vượt tầm kiểm soát"]],
+      meo: "Slide thêm (13/12/2026) minh hoạ bộ phận chính của nhà máy điện hạt nhân (Phụ lục I: vai trò, an toàn vận hành; SGK tr.114–115). Không có mô phỏng phân hạch miễn phí trên các nền tảng được phép (PhET “Nuclear Fission” chỉ còn bản Java cũ) → dùng 2 video thật: mô hình bẫy chuột (Harvard) và lò nghiên cứu TRIGA thật. Bấm “▶ Mở ngay trên slide”. Video TRIGA chỉ vài giây chớp sáng: chiếu 2 lần. Ánh sáng xanh là bức xạ Cherenkov (electron rất nhanh trong nước) – chỉ giới thiệu, không phải nội dung SGK. Lò TRIGA là lò nghiên cứu, an toàn nhờ thiết kế tự giảm công suất khi nóng lên. Hệ số nhân neutron k chỉ nêu miệng (Bài 22). Không có mạng: dùng sơ đồ slide 7 và hỏi miệng.",
+      them: true
+    },
+
+    /* ===== 9. I. Vị trí, nguy cơ sự cố ===== */
     {
       phut: 5,
       hd: { vi: "I. Nhà máy điện hạt nhân", en: "I. Nuclear power plants" },
@@ -225,9 +388,9 @@ window.BAI_GIANG = {
         { p: { vi: "Hai sự cố nghiêm trọng: **Chernobyl (1986)** và **Fukushima (2011, sau động đất và sóng thần)**.", en: "Two serious accidents: **Chernobyl (1986)** and **Fukushima (2011, after an earthquake and a tsunami)**." } },
         { hoi: {
           cau: { vi: "Lí do chính khiến nhà máy điện hạt nhân thường được xây cạnh sông, biển là", en: "The main reason nuclear power plants are built near rivers or the sea is" },
-          chon: [{ vi: "để chở nhiên liệu bằng tàu.", en: "to bring fuel by ship." }, { vi: "cần lượng nước rất lớn để làm mát.", en: "they need a very large amount of cooling water." }, { vi: "để đổ chất thải phóng xạ ra biển.", en: "to dump radioactive waste into the sea." }, { vi: "nước biển làm tăng tốc phản ứng.", en: "sea water speeds up the reaction." }],
+          chon: [{ vi: "dòng nước sông làm quay tua bin.", en: "the river current turns the turbine." }, { vi: "cần lượng nước rất lớn để làm mát.", en: "they need a very large amount of cooling water." }, { vi: "để đổ chất thải phóng xạ ra biển.", en: "to dump radioactive waste into the sea." }, { vi: "nước biển làm tăng tốc phản ứng.", en: "sea water speeds up the reaction." }],
           dung: 1,
-          giai: { vi: "Cần rất nhiều nước làm mát (bình ngưng, hệ thống an toàn). Chất thải phóng xạ không được đổ ra môi trường.", en: "They need a lot of cooling water (condenser, safety systems). Radioactive waste must never be dumped into the environment." }
+          giai: { vi: "Cần rất nhiều nước làm mát (bình ngưng, làm mát khẩn cấp khi có sự cố). Tua bin quay nhờ hơi nước, không nhờ dòng sông; chất thải phóng xạ không được đổ ra môi trường.", en: "They need a lot of cooling water (the condenser, emergency cooling). Steam, not the river, turns the turbine; radioactive waste must never be dumped into the environment." }
         } }
       ],
       giang: [
@@ -236,13 +399,14 @@ window.BAI_GIANG = {
         ["That is why safety is the first rule.", "Vì vậy an toàn là nguyên tắc số một."]
       ],
       hoiGV: [["Why is iodine-131 from an accident dangerous for the thyroid?", "Vì sao iodine-131 thoát ra từ sự cố nguy hiểm cho tuyến giáp?", "The thyroid collects iodine (tuyến giáp hấp thụ iodine)."]],
+      lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh một phút."]],
       tu: [["cooling water", "/ˈkuːlɪŋ ˈwɔːtə(r)/", "nước làm mát"], ["leak", "/liːk/", "rò rỉ"], ["accident", "/ˈæksɪdənt/", "sự cố, tai nạn"], ["ecosystem", "/ˈiːkəʊsɪstəm/", "hệ sinh thái"]],
-      meo: "Theo PowerPoint của thầy, Trạm 1 câu 2, 3 (4 nhóm nguy cơ: phóng xạ, ô nhiễm không khí, sức khoẻ, môi trường lâu dài) – rút gọn. Hai sự cố lấy từ trang bài học. Không dùng video, không đưa số liệu thương vong."
+      meo: "Theo PowerPoint của thầy, Trạm 1 câu 2, 3 (4 nhóm nguy cơ: phóng xạ, ô nhiễm không khí, sức khoẻ, môi trường lâu dài) – rút gọn. Ứng với Câu hỏi 1, 2 SGK tr.116 (lời giải SGK còn nêu: nước để làm mát khẩn cấp, thuận tiện vận chuyển thiết bị – là lí do phụ). Hai sự cố lấy từ trang bài học. Không đưa số liệu thương vong."
     },
 
-    /* ===== 9. I. Ưu, nhược điểm ===== */
+    /* ===== 10. I. Ưu, nhược điểm ===== */
     {
-      phut: 6,
+      phut: 5,
       hd: { vi: "I. Nhà máy điện hạt nhân", en: "I. Nuclear power plants" },
       tieu: { vi: "Ưu điểm, nhược điểm và vai trò với khí hậu", en: "Pros, cons and the climate" },
       khoi: [
@@ -265,11 +429,12 @@ window.BAI_GIANG = {
         ["How can nuclear power help fight climate change?", "Điện hạt nhân giúp ứng phó biến đổi khí hậu thế nào?", "It can replace coal power, so less CO₂ (thay điện than, giảm CO₂)."],
         ["Check: 1 kg of ²³⁵U has how many nuclei?", "Kiểm tra: 1 kg ²³⁵U có bao nhiêu hạt nhân?", "1000/235 × 6.02 × 10²³ ≈ 2.56 × 10²⁴."]
       ],
+      lenh: [["Use your calculator and check the number of nuclei.", "Dùng máy tính cầm tay kiểm tra số hạt nhân."]],
       tu: [["greenhouse gas", "/ˈɡriːnhaʊs ɡæs/", "khí nhà kính"], ["fuel", "/ˈfjuːəl/", "nhiên liệu"], ["emission", "/iˈmɪʃn/", "sự phát thải"]],
-      meo: "Theo PowerPoint của thầy, Trạm 1 câu 4 và sơ đồ tổng kết. Phần ước tính do người soạn tính (N = 2,56·10²⁴; E = N · 200 MeV · 1,6·10⁻¹³ J/MeV ≈ 8,2·10¹³ J; than lấy 2,9·10⁷ J/kg) – liên hệ Bài 22. Hết khoảng 30 phút tiết 1."
+      meo: "Theo PowerPoint của thầy, Trạm 1 câu 4 và sơ đồ tổng kết. Phần ước tính do người soạn tính (N = 2,56·10²⁴; E = N · 200 MeV · 1,6·10⁻¹³ J/MeV ≈ 8,2·10¹³ J; than lấy 2,9·10⁷ J/kg) – liên hệ Bài 22. Ứng với Hoạt động SGK tr.116 (vai trò, ưu – nhược điểm, cơ hội phát triển). Đã kiểm tra lại 13/12/2026: 1000/235·6,022·10²³ = 2,563·10²⁴; ·200·1,602·10⁻¹³ = 8,21·10¹³ J; /2,9·10⁷ ≈ 2 830 t; 3 030 MW nhiệt·86 400 s = 2,62·10¹⁴ J/ngày → 3,19 kg ²³⁵U."
     },
 
-    /* ===== 10. II. Y học hạt nhân ===== */
+    /* ===== 11. II. Y học hạt nhân ===== */
     {
       phut: 7,
       hd: { vi: "II. Y học hạt nhân", en: "II. Nuclear medicine" },
@@ -278,10 +443,11 @@ window.BAI_GIANG = {
         { cot: [
           [
             { p: { vi: "**1. Chẩn đoán:** đưa đồng vị phóng xạ vào cơ thể qua **dược chất phóng xạ**; thiết bị ghi tia phóng xạ kết hợp máy vi tính theo dõi đường đi, nơi tập trung của dược chất → chụp ảnh cắt lớp cơ quan bên trong.", en: "**1. Diagnosis:** radioactive isotopes enter the body in a **radioactive drug**; detectors and a computer follow where the drug goes and collects → cross-section pictures of organs." } },
-            { p: { vi: "Dùng đồng vị phát tia γ (đâm xuyên mạnh, ra được ngoài cơ thể tới đầu dò), chu kì bán rã ngắn: ví dụ ⁹⁹ᵐTc (T ≈ 6 giờ).", en: "Isotopes that give out γ rays (they get out of the body to the detector) and have a short half-life: e.g. ⁹⁹ᵐTc (T ≈ 6 h)." } }
+            { p: { vi: "Dùng đồng vị phát tia γ (đâm xuyên mạnh, ra được ngoài cơ thể tới đầu dò), chu kì bán rã ngắn: ví dụ ⁹⁹ᵐTc (T ≈ 6 giờ).", en: "Isotopes that give out γ rays (they get out of the body to the detector) and have a short half-life: e.g. ⁹⁹ᵐTc (T ≈ 6 h)." } },
+            { hinh: "vl12-bai24/chup-anh-gamma.svg", alt: "Sơ đồ chụp ảnh phóng xạ: dược chất phóng xạ tập trung ở cơ quan, tia gamma ra khỏi cơ thể tới đầu dò, máy tính dựng ảnh", w: 900, h: 420, chu: { vi: "Dược chất phóng xạ → cơ quan → tia γ → đầu dò → máy tính dựng ảnh.", en: "Radioactive drug → organ → γ rays → detector → computer image." } }
           ],
           [
-            { p: { vi: "**2. Điều trị:** bệnh nhân uống hoặc tiêm dược chất phóng xạ (ví dụ ¹³¹I điều trị bệnh tuyến giáp); tế bào ung thư chết khi hấp thụ tia phóng xạ.", en: "**2. Treatment:** patients swallow or are injected with a radioactive drug (e.g. ¹³¹I for thyroid disease); cancer cells die when they absorb the radiation." } },
+            { p: { vi: "**2. Điều trị:** bệnh nhân uống hoặc tiêm dược chất phóng xạ (ví dụ ¹³¹I điều trị bệnh tuyến giáp; thuốc chứa ²²³Ra, ¹⁷⁷Lu điều trị ung thư); tế bào ung thư chết khi hấp thụ tia phóng xạ.", en: "**2. Treatment:** patients swallow or are injected with a radioactive drug (e.g. ¹³¹I for thyroid disease; drugs with ²²³Ra or ¹⁷⁷Lu for cancer); cancer cells die when they absorb the radiation." } },
             { p: { vi: "**Máy xạ trị** chiếu chùm tia từ ngoài vào khối u; **dao mổ gamma** hội tụ nhiều chùm tia γ (nguồn ⁶⁰Co) vào khối u trong não.", en: "**Radiotherapy machines** aim beams at a tumour from outside; the **gamma knife** focuses many γ beams (from ⁶⁰Co) on a brain tumour." } }
           ]
         ] },
@@ -296,11 +462,12 @@ window.BAI_GIANG = {
         ["Why do doctors use γ emitters, not α emitters, for pictures?", "Vì sao chụp ảnh dùng chất phát γ mà không dùng chất phát α?", "α cannot get out of the body; γ can (α không ra khỏi cơ thể, γ thì ra được)."],
         ["Does radiotherapy harm healthy cells?", "Xạ trị có làm hại tế bào lành không?", "Yes, a little; doctors focus the beam (có, nên phải tập trung chùm tia)."]
       ],
+      lenh: [["Group two, present your station, please.", "Mời nhóm hai trình bày trạm của mình."]],
       tu: [["diagnosis", "/ˌdaɪəɡˈnəʊsɪs/", "chẩn đoán"], ["tumour", "/ˈtjuːmə(r)/", "khối u"], ["gamma knife", "/ˈɡæmə naɪf/", "dao mổ gamma"], ["side effect", "/ˈsaɪd ɪfekt/", "tác dụng phụ"]],
-      meo: "Theo PowerPoint của thầy, Trạm 2 (câu 1, 2, 4, 5) và slide tổng kết “Y học hạt nhân”. Đã sửa: đáp án gốc câu 1 mô tả tia đi xuyên qua xương theo mật độ (đó là chụp X-quang/CT) → viết lại đúng nguyên lí y học hạt nhân; bỏ “chụp X-quang” khỏi vai trò y học hạt nhân."
+      meo: "Theo PowerPoint của thầy, Trạm 2 (câu 1, 2, 4, 5) và slide tổng kết “Y học hạt nhân”. Đã sửa: đáp án gốc câu 1 mô tả tia đi xuyên qua xương theo mật độ (đó là chụp X-quang/CT) → viết lại đúng nguyên lí y học hạt nhân; bỏ “chụp X-quang” khỏi vai trò y học hạt nhân. Ứng với Hoạt động và Câu hỏi SGK tr.117 (“Tại sao dùng tia gamma trong chụp ảnh phóng xạ cắt lớp?”; “Tia phóng xạ có tác động lên tế bào khoẻ mạnh không?”). Ví dụ ²²³Ra, ¹⁷⁷Lu theo phần lí thuyết SGK (loigiaihay.com). Hình chup-anh-gamma.svg tự vẽ (sơ đồ nguyên lí, không phải hình SGK)."
     },
 
-    /* ===== 11. II. Ưu nhược y học hạt nhân ===== */
+    /* ===== 12. II. Ưu nhược y học hạt nhân ===== */
     {
       phut: 4,
       hd: { vi: "II. Y học hạt nhân", en: "II. Nuclear medicine" },
@@ -326,20 +493,21 @@ window.BAI_GIANG = {
         ["A short half-life keeps the patient's dose small.", "Chu kì bán rã ngắn giúp liều chiếu cho bệnh nhân nhỏ."]
       ],
       hoiGV: [["Who should check the dose before treatment?", "Ai phải kiểm tra liều trước khi điều trị?", "Doctors and medical physicists (bác sĩ, kĩ sư vật lí y khoa)."]],
+      lenh: [["Choose A, B, C or D. Hold up your card.", "Chọn A, B, C hoặc D. Giơ thẻ lên."]],
       tu: [["accurate", "/ˈækjərət/", "chính xác"], ["technician", "/tekˈnɪʃn/", "kĩ thuật viên"]],
-      meo: "Theo PowerPoint của thầy, Trạm 2 câu 3 (ưu, nhược điểm và cơ hội phát triển). Hết tiết 1."
+      meo: "Theo PowerPoint của thầy, Trạm 2 câu 3 (ưu, nhược điểm và cơ hội phát triển) – Hoạt động SGK tr.117. Đầu tiết 2 (nếu tiết 1 còn giờ thì dạy luôn)."
     },
 
-    /* ===== 12. III. Ứng dụng khác ===== */
+    /* ===== 13. III. Ứng dụng khác ===== */
     {
       phut: 7,
-      hd: { vi: "III. Một số ứng dụng khác", en: "III. Other uses" },
-      tieu: { vi: "Nông nghiệp, công nghệ sinh học, thực phẩm, công nghiệp, nghiên cứu", en: "Farming, biotechnology, food, industry, research" },
+      hd: { vi: "III. Ứng dụng phóng xạ trong công nghệ sinh học, bảo quản thực phẩm", en: "III. Radiation in biotechnology and food" },
+      tieu: { vi: "Công nghệ sinh học, nông nghiệp, bảo quản thực phẩm (và công nghiệp, nghiên cứu)", en: "Biotechnology, farming, food preservation (and industry, research)" },
       khoi: [
         { bang: {
           dau: [{ vi: "Lĩnh vực", en: "Field" }, { vi: "Ứng dụng", en: "Use" }],
           hang: [
-            [{ vi: "Nông nghiệp, công nghệ sinh học", en: "Farming, biotechnology" }, { vi: "Chiếu xạ gây đột biến để chọn tạo giống cây trồng năng suất cao, kháng bệnh, chịu hạn mặn; đánh dấu đồng vị theo dõi sự hấp thụ phân bón, chất dinh dưỡng; nghiên cứu chu trình vật chất, ô nhiễm trong hệ sinh thái.", en: "Radiation causes mutations to breed high-yield, disease-resistant, drought- and salt-tolerant crops; isotope tracers follow how plants take in fertiliser and nutrients; studying cycles and pollution in ecosystems." }],
+            [{ vi: "Nông nghiệp, công nghệ sinh học", en: "Farming, biotechnology" }, { vi: "Chiếu xạ gây đột biến để chọn tạo giống cây trồng năng suất cao, kháng sâu bệnh, chịu hạn mặn, quả trái mùa, quả không hạt; đánh dấu đồng vị theo dõi sự hấp thụ phân bón, chất dinh dưỡng; nghiên cứu chu trình vật chất, ô nhiễm trong hệ sinh thái.", en: "Radiation causes mutations to breed high-yield, pest-resistant, drought- and salt-tolerant crops, out-of-season or seedless fruit; isotope tracers follow how plants take in fertiliser and nutrients; studying cycles and pollution in ecosystems." }],
             [{ vi: "Bảo quản thực phẩm", en: "Food preservation" }, { vi: "Chiếu xạ (tia γ, chùm electron) diệt vi khuẩn, nấm mốc, côn trùng; chống nảy mầm (khoai tây, hành…); kéo dài thời hạn sử dụng.", en: "Irradiation (γ rays, electron beams) kills bacteria, moulds and insects; stops sprouting (potatoes, onions…); food lasts longer." }],
             [{ vi: "Công nghiệp", en: "Industry" }, { vi: "Chụp ảnh bằng tia γ để kiểm tra khuyết tật kim loại, mối hàn, đường ống; tiệt trùng dụng cụ y tế.", en: "γ-ray pictures to check metal, welds and pipes for faults; sterilising medical tools." }],
             [{ vi: "Nghiên cứu khoa học", en: "Scientific research" }, { vi: "Nghiên cứu cấu trúc hạt nhân; xác định tuổi cổ vật, đá bằng định luật phóng xạ.", en: "Studying nuclei; dating old objects and rocks with the decay law." }]
@@ -356,22 +524,30 @@ window.BAI_GIANG = {
         ["Does irradiated food give out radiation?", "Thực phẩm chiếu xạ có phát ra tia phóng xạ không?", "No, not at the allowed dose (không, nếu đúng liều cho phép)."],
         ["What should you look for on the label?", "Em nên xem gì trên nhãn?", "The irradiation mark and the licence (dấu hiệu đã chiếu xạ, giấy phép)."]
       ],
+      lenh: [["Group three, tell us about your station.", "Mời nhóm ba trình bày trạm của mình."]],
       tu: [["irradiation", "/ɪˌreɪdiˈeɪʃn/", "sự chiếu xạ"], ["tracer", "/ˈtreɪsə(r)/", "chất đánh dấu"], ["sprout", "/spraʊt/", "nảy mầm"], ["sterilise", "/ˈsterəlaɪz/", "tiệt trùng"]],
-      meo: "Theo PowerPoint của thầy, Trạm 3 câu 1–3 và sơ đồ tổng kết; bổ sung công nghiệp, nghiên cứu theo Phụ lục I và trang bài học. Đã sửa ý gốc “thực phẩm có thể bị nhiễm phóng xạ” và “tạo thực phẩm đột biến gene” (xem chú thích đầu tệp). Tiết 2 bắt đầu."
+      meo: "Theo PowerPoint của thầy, Trạm 3 câu 1–3 và sơ đồ tổng kết; bổ sung công nghiệp, nghiên cứu theo Phụ lục I và trang bài học. Đã sửa ý gốc “thực phẩm có thể bị nhiễm phóng xạ” và “tạo thực phẩm đột biến gene” (xem chú thích đầu tệp). Tên mục III theo SGK tr.118 (“Ứng dụng của phóng xạ hạt nhân trong công nghệ sinh học và trong bảo quản thực phẩm”), Hoạt động 1, 2 tr.118; công nghiệp, nghiên cứu là phần mở rộng theo Phụ lục I."
     },
 
-    /* ===== 13. Thách thức: chất thải, an toàn ===== */
+    /* ===== 14. Thách thức: chất thải, an toàn ===== */
     {
       phut: 6,
-      hd: { vi: "III. Một số ứng dụng khác", en: "III. Other uses" },
+      hd: { vi: "Thách thức · Challenges", en: "Challenges" },
       tieu: { vi: "Thách thức: chất thải hạt nhân và an toàn vận hành", en: "Challenges: nuclear waste and safe operation" },
       khoi: [
+        { cot: [
+          [
         { ds: [
-          { vi: "Nhiên liệu đã qua sử dụng có tính phóng xạ rất mạnh, chứa đồng vị có chu kì bán rã dài (⁹⁰Sr, ¹³⁷Cs khoảng 30 năm; một số đồng vị hàng nghìn năm).", en: "Used fuel is very radioactive and contains isotopes with long half-lives (⁹⁰Sr and ¹³⁷Cs about 30 years; some isotopes thousands of years)." },
+          { vi: "Nhiên liệu đã qua sử dụng có tính phóng xạ rất mạnh, chứa đồng vị có chu kì bán rã dài (⁹⁰Sr, ¹³⁷Cs khoảng 30 năm; một số đồng vị hàng nghìn năm trở lên).", en: "Used fuel is very radioactive and contains isotopes with long half-lives (⁹⁰Sr and ¹³⁷Cs about 30 years; some isotopes thousands of years or more)." },
           { vi: "Vì vậy vật liệu, kho chứa chất thải phải **rất bền**, che chắn tốt và cách li với nguồn nước trong thời gian rất dài.", en: "So waste containers and stores must be **very durable**, well shielded and kept away from water for a very long time." },
           { vi: "An toàn vận hành: nhiều lớp bảo vệ, hệ thống làm mát dự phòng, đào tạo người vận hành, giám sát phóng xạ liên tục.", en: "Safe operation: many layers of protection, backup cooling, trained operators and constant radiation monitoring." }
         ] },
-        { p: { vi: "**Tính nhanh:** ¹³⁷Cs có T ≈ 30 năm. Sau 300 năm (10T) còn 2⁻¹⁰ = 1/1024 ≈ 0,1% lượng ban đầu – vẫn phải quản lí cẩn thận.", en: "**Quick check:** ¹³⁷Cs has T ≈ 30 years. After 300 years (10T), 2⁻¹⁰ = 1/1024 ≈ 0.1% is left – it still needs careful management." } },
+        { p: { vi: "**Tính nhanh:** ¹³⁷Cs có T ≈ 30 năm. Sau 300 năm (10T) còn 2⁻¹⁰ = 1/1024 ≈ 0,1% lượng ban đầu – vẫn phải quản lí cẩn thận.", en: "**Quick check:** ¹³⁷Cs has T ≈ 30 years. After 300 years (10T), 2⁻¹⁰ = 1/1024 ≈ 0.1% is left – it still needs careful management." } }
+          ],
+          [
+            { hinh: "vl12-bai24/cs137-con-lai.svg", alt: "Biểu đồ cột lượng caesium-137 còn lại: 100%, 50%, 25%, 12,5%, 6,25%, 3,1% sau 0, 30, 60, 90, 120, 150 năm; còn 0,1% sau 300 năm", w: 760, h: 420, chu: { vi: "Sau mỗi chu kì bán rã (30 năm), lượng ¹³⁷Cs còn một nửa.", en: "After each half-life (30 years), half of the ¹³⁷Cs is left." } }
+          ]
+        ] },
         { hoi: {
           cau: { vi: "Vật liệu chứa chất thải hạt nhân cần có độ bền rất cao vì", en: "Containers for nuclear waste must be very durable because" },
           chon: [{ vi: "chất thải rất nặng.", en: "the waste is very heavy." }, { vi: "chu kì bán rã của một số đồng vị trong nhiên liệu đã sử dụng rất lớn.", en: "some isotopes in used fuel have very long half-lives." }, { vi: "chất thải có thể phát nổ như bom.", en: "the waste can explode like a bomb." }, { vi: "chất thải sẽ hết phóng xạ sau vài ngày.", en: "the waste stops being radioactive after a few days." }],
@@ -385,13 +561,14 @@ window.BAI_GIANG = {
         ["So we need strong containers and safe stores far from water.", "Vì vậy cần thùng chứa bền và kho an toàn, cách xa nguồn nước."]
       ],
       hoiGV: [["Which safety rule from Lesson 23 do waste stores use?", "Kho chất thải áp dụng nguyên tắc an toàn nào của Bài 23?", "Shielding (che chắn)."]],
+      lenh: [["Read the graph: how much is left after 60 years?", "Đọc đồ thị: sau 60 năm còn lại bao nhiêu?"]],
       tu: [["nuclear waste", "/ˈnjuːkliə weɪst/", "chất thải hạt nhân"], ["used fuel", "/juːzd ˈfjuːəl/", "nhiên liệu đã qua sử dụng"], ["durable", "/ˈdjʊərəbl/", "bền"], ["monitoring", "/ˈmɒnɪtərɪŋ/", "giám sát"]],
-      meo: "Theo PowerPoint của thầy, Trạm 1 câu 4 (nhược điểm), các cặp Domino “vật liệu chứa chất thải… độ bền rất cao vì chu kì bán rã… rất lớn” và trang bài học (⁹⁰Sr, ¹³⁷Cs khoảng 30 năm). Phép tính 2⁻¹⁰ do người soạn thêm để nối với Bài 23."
+      meo: "Theo PowerPoint của thầy, Trạm 1 câu 4 (nhược điểm), các cặp Domino “vật liệu chứa chất thải… độ bền rất cao vì chu kì bán rã… rất lớn” và trang bài học (⁹⁰Sr, ¹³⁷Cs khoảng 30 năm). Phép tính 2⁻¹⁰ do người soạn thêm để nối với Bài 23. SGK đặt ý chất thải trong mục I (tr.115–116); tách thành slide riêng theo yêu cầu “thách thức” của Phụ lục I. Hình cs137-con-lai.svg tự vẽ (100% → 3,1% sau 5T; 0,1% sau 10T)."
     },
 
-    /* ===== 14. Năng lực số ===== */
+    /* ===== 15. Năng lực số ===== */
     {
-      phut: 7,
+      phut: 5,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
       tieu: { vi: "Tìm kiếm, đánh giá và cùng viết báo cáo (1.1, 1.2.NC1b; 2.4.NC1a; 3.1.NC1b)", en: "Search, judge and write a report together (1.1, 1.2.NC1b; 2.4.NC1a; 3.1.NC1b)" },
       khoi: [
@@ -414,9 +591,9 @@ window.BAI_GIANG = {
       meo: "Hoạt động năng lực số 1.1.NC1b, 1.2.NC1b, 2.4.NC1a, 3.1.NC1b (Phụ lục I/III), không có trong PowerPoint. Toán tử site:, filetype: dùng được trên Google. Học sinh không cần mở liên kết trong lớp."
     },
 
-    /* ===== 15. AI ===== */
+    /* ===== 16. AI ===== */
     {
-      phut: 7,
+      phut: 6,
       hd: { vi: "AI trong bài học", en: "AI in this lesson" },
       tieu: { vi: "AI trong nhà máy điện hạt nhân: giúp gì, ai quyết định?", en: "AI in nuclear power plants: how it helps, who decides?" },
       khoi: [
@@ -445,7 +622,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động AI theo Phụ lục I/III: mục tiêu (ảnh hưởng của AI đến vận hành an toàn và phát triển bền vững), khung 3439 NLa, NLc. Không có trong PowerPoint. Các ứng dụng nêu ở mức nguyên tắc, không gắn với nhà máy cụ thể."
     },
 
-    /* ===== 16. Luyện tập: trắc nghiệm ===== */
+    /* ===== 17. Luyện tập: trắc nghiệm ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -477,9 +654,9 @@ window.BAI_GIANG = {
       meo: "Câu 1, 3 dựa trên các cặp Domino trong PowerPoint của thầy (“bộ phận chính… lò phản ứng”, “năng lượng toả ra… chuyển hoá thành điện năng”); câu 2 theo trang bài học."
     },
 
-    /* ===== 17. Luyện tập: hộp quà ===== */
+    /* ===== 18. Luyện tập: hộp quà ===== */
     {
-      phut: 6,
+      phut: 5,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
       tieu: { vi: "Trò chơi: Hộp quà Domino", en: "Game: Domino mystery boxes" },
       khoi: [
@@ -507,13 +684,16 @@ window.BAI_GIANG = {
         } }
       ],
       giang: [["Choose a box and finish the sentence.", "Chọn một hộp và hoàn thành câu."], ["English answers get two points.", "Trả lời tiếng Anh được hai điểm."]],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      hoiGV: [
+        ["Which box do you choose?", "Đội em chọn hộp số mấy?", "Any box; the answers are behind each box (đáp án nằm sau mỗi hộp)."],
+        ["Why does a nuclear plant give out no CO₂ while it runs?", "Vì sao nhà máy hạt nhân không thải CO₂ khi vận hành?", "It burns no fuel: the heat comes from fission, not burning (không đốt cháy nhiên liệu, nhiệt đến từ phân hạch)."]
+      ],
       lenh: [["You have ten seconds to discuss with your team.", "Các em có mười giây để bàn với đội."]],
       tu: [["refuel", "/ˌriːˈfjuːəl/", "nạp thêm nhiên liệu"], ["absorb", "/əbˈzɔːb/", "hấp thụ"]],
       meo: "Theo PowerPoint của thầy, trò chơi Domino (8 cặp vế câu) → chuyển thành hộp quà vì bộ dựng slide không có trò Domino. Luật gốc ghi nhầm “kiến thức Hoá học”."
     },
 
-    /* ===== 18. Vận dụng ===== */
+    /* ===== 19. Vận dụng ===== */
     {
       phut: 4,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -535,7 +715,7 @@ window.BAI_GIANG = {
       meo: "Vận dụng theo yêu cầu năng lực của Phụ lục I (nhận định khách quan về vai trò của năng lượng hạt nhân trong phát triển bền vững và biến đổi khí hậu). Quay lại tình huống khởi động của PowerPoint."
     },
 
-    /* ===== 19. Củng cố: ghép thẻ ===== */
+    /* ===== 20. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -564,7 +744,7 @@ window.BAI_GIANG = {
       meo: "Củng cố thuật ngữ của cả bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 20. Tổng kết ===== */
+    /* ===== 21. Tổng kết ===== */
     {
       phut: 1,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -578,12 +758,16 @@ window.BAI_GIANG = {
         ] }
       ],
       giang: [["Let's sum up: power, medicine, other uses and challenges.", "Cùng tổng kết: điện năng, y học, ứng dụng khác và thách thức."]],
-      hoiGV: [["Name one benefit and one challenge.", "Nêu một lợi ích và một thách thức.", "No CO₂ / long-lived waste (không CO₂ / chất thải lâu dài)."]],
+      hoiGV: [
+        ["Name one benefit and one challenge.", "Nêu một lợi ích và một thách thức.", "No CO₂ / long-lived waste (không CO₂ / chất thải lâu dài)."],
+        ["Why must nuclear energy be used only for peaceful purposes?", "Vì sao cần khai thác năng lượng hạt nhân vào mục đích hoà bình?", "It is huge: it can make clean power and save lives, but as weapons it destroys cities and pollutes for a long time (năng lượng rất lớn: dùng hoà bình thì có ích, dùng làm vũ khí thì huỷ diệt, ô nhiễm lâu dài)."]
+      ],
+      lenh: [["Copy the summary into your notebook.", "Chép phần tổng kết vào vở."]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"]],
-      meo: "Theo PowerPoint của thầy, sơ đồ tổng kết “Công nghiệp hạt nhân” (đã tách đúng mục bảo quản thực phẩm và công nghệ sinh học)."
+      meo: "Theo PowerPoint của thầy, sơ đồ tổng kết “Công nghiệp hạt nhân” (đã tách đúng mục bảo quản thực phẩm và công nghệ sinh học). Câu hỏi 2 ứng với mục “Em có thể” SGK tr.118 (giải thích vì sao cần khai thác năng lượng hạt nhân vào mục đích hoà bình)."
     },
 
-    /* ===== 21. Nhiệm vụ về nhà ===== */
+    /* ===== 22. Nhiệm vụ về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

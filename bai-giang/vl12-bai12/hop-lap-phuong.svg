@@ -4,39 +4,40 @@
     <marker id="v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b45309"/></marker>
     <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#14263a"/></marker>
   </defs>
-  <!-- face ABCD (x = l) shaded -->
-  <polygon points="520,320 610,250 610,60 520,130" fill="#ccfbf1" stroke="#0b7a75" stroke-width="3"/>
-  <!-- back edges dashed -->
-  <line x1="200" y1="320" x2="290" y2="250" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7,6"/>
-  <line x1="290" y1="250" x2="610" y2="250" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7,6"/>
-  <line x1="290" y1="250" x2="290" y2="60" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7,6"/>
+  <!-- cube: front face O(220,340) D(440,340) A(440,120) H(220,120); depth offset (+110,-80) -->
+  <polygon points="440,340 550,260 550,40 440,120" fill="#ccfbf1" stroke="#0b7a75" stroke-width="3"/>
+  <!-- hidden edges -->
+  <line x1="220" y1="340" x2="330" y2="260" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7,6"/>
+  <line x1="330" y1="260" x2="550" y2="260" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7,6"/>
+  <line x1="330" y1="260" x2="330" y2="40" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7,6"/>
   <!-- visible edges -->
-  <polygon points="200,320 520,320 520,130 200,130" fill="none" stroke="#14263a" stroke-width="3"/>
-  <line x1="200" y1="130" x2="290" y2="60" stroke="#14263a" stroke-width="3"/>
-  <line x1="290" y1="60" x2="610" y2="60" stroke="#14263a" stroke-width="3"/>
+  <polygon points="220,340 440,340 440,120 220,120" fill="none" stroke="#14263a" stroke-width="3"/>
+  <line x1="220" y1="120" x2="330" y2="40" stroke="#14263a" stroke-width="3"/>
+  <line x1="330" y1="40" x2="550" y2="40" stroke="#14263a" stroke-width="3"/>
   <!-- axes from O -->
-  <line x1="200" y1="320" x2="700" y2="320" stroke="#14263a" stroke-width="2" marker-end="url(#k)"/>
-  <line x1="200" y1="320" x2="200" y2="30" stroke="#14263a" stroke-width="2" marker-end="url(#k)"/>
-  <line x1="290" y1="250" x2="330" y2="219" stroke="#14263a" stroke-width="2" marker-end="url(#k)"/>
-  <text x="708" y="326" font-size="20" fill="#14263a">x</text>
-  <text x="208" y="30" font-size="20" fill="#14263a">z</text>
-  <text x="336" y="232" font-size="20" fill="#14263a">y</text>
+  <line x1="440" y1="340" x2="660" y2="340" stroke="#14263a" stroke-width="2" marker-end="url(#k)"/>
+  <line x1="220" y1="120" x2="220" y2="22" stroke="#14263a" stroke-width="2" marker-end="url(#k)"/>
+  <line x1="250" y1="318" x2="290" y2="289" stroke="#14263a" stroke-width="2" marker-end="url(#k)"/>
+  <text x="666" y="346" font-size="20" fill="#14263a">x</text>
+  <text x="228" y="26" font-size="20" fill="#14263a">z</text>
+  <text x="252" y="296" font-size="20" fill="#14263a">y</text>
   <!-- vertex labels -->
   <g font-size="20" font-weight="700" fill="#14263a">
-    <text x="180" y="345">O</text><text x="178" y="128">H</text><text x="272" y="50">E</text><text x="296" y="280">F</text>
-    <text x="522" y="345">D</text><text x="530" y="150">A</text><text x="615" y="52">B</text><text x="618" y="262">C</text>
+    <text x="200" y="364">O</text><text x="198" y="126">H</text><text x="318" y="32">E</text><text x="306" y="282">F</text>
+    <text x="434" y="366">D</text><text x="420" y="112">A</text><text x="556" y="34">B</text><text x="558" y="272">C</text>
   </g>
-  <!-- molecule path -->
-  <line x1="310" y1="160" x2="500" y2="160" stroke="#b45309" stroke-width="3" marker-end="url(#v)"/>
-  <line x1="500" y1="185" x2="320" y2="185" stroke="#b45309" stroke-width="2.5" stroke-dasharray="8,6" marker-end="url(#v)"/>
-  <circle cx="300" cy="160" r="11" fill="#1d4ed8"/>
-  <text x="282" y="152" text-anchor="end" font-size="20" font-weight="700" fill="#1d4ed8">m</text>
-  <text x="410" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#b45309">v</text>
-  <text x="420" y="210" text-anchor="middle" font-size="18" fill="#b45309">−v (after collision)</text>
+  <!-- molecule path (mid-depth, parallel to Ox) -->
+  <line x1="300" y1="185" x2="486" y2="185" stroke="#b45309" stroke-width="3" marker-end="url(#v)"/>
+  <line x1="486" y1="212" x2="300" y2="212" stroke="#b45309" stroke-width="2.5" stroke-dasharray="8,6" marker-end="url(#v)"/>
+  <circle cx="288" cy="185" r="11" fill="#1d4ed8"/>
+  <text x="270" y="180" text-anchor="end" font-size="20" font-weight="700" fill="#1d4ed8">m</text>
+  <text x="392" y="176" text-anchor="middle" font-size="20" font-weight="700" fill="#b45309">v</text>
+  <text x="392" y="238" text-anchor="middle" font-size="17" fill="#b45309">−v (after collision)</text>
   <!-- edge length -->
-  <text x="360" y="312" text-anchor="middle" font-size="20" fill="#0b7a75">ℓ</text>
+  <text x="330" y="362" text-anchor="middle" font-size="20" font-style="italic" fill="#0b7a75">ℓ</text>
+  <text x="200" y="238" font-size="20" font-style="italic" fill="#0b7a75">ℓ</text>
   <!-- notes -->
-  <text x="640" y="130" font-size="17" fill="#0b7a75">wall ABCD</text>
-  <text x="640" y="152" font-size="16" fill="#475569">(thành bình, S = ℓ²)</text>
-  <text x="400" y="385" text-anchor="middle" font-size="16" fill="#475569">V = ℓ³ · elastic collision (va chạm đàn hồi)</text>
+  <text x="580" y="140" font-size="17" fill="#0b7a75">wall ABCD</text>
+  <text x="580" y="162" font-size="16" fill="#475569">(thành bình, S = ℓ²)</text>
+  <text x="400" y="392" text-anchor="middle" font-size="16" fill="#475569">Cube of side ℓ: V = ℓ³ · elastic collision (va chạm đàn hồi)</text>
 </svg>

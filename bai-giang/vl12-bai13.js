@@ -15,7 +15,7 @@
    - Ví dụ 1 (nắp bình): tính lại F = mg + (p₁ − p₂)S = 19,6 + 21 448 · 0,0314 ≈ 693 N; PowerPoint ghi 692 N (do làm tròn p₂ = 0,786·10⁵ Pa).
    - Vận dụng 3 (bình 40 dm³ chứa 3,96 kg oxygen, ρ₀ = 1,43 kg/m³, 60 atm): tính lại T ≈ 236,6 K ≈ −36,4 °C. Lời giải PPTVL 12 ghi
      "273 − 236,53 = 36,47 °C" là SAI dấu. Kết quả này nghĩa là bình đã vượt 60 atm ở mọi nhiệt độ trên −36 °C (số liệu đề không thực tế).
-     Bài toán cùng số liệu quen thuộc với khí carbonic (ρ₀ = 1,98 kg/m³) cho T ≈ 327,6 K ≈ 54,6 °C. Thầy đối chiếu SGK tr.55.
+     Bài toán cùng số liệu quen thuộc với khí carbonic (ρ₀ = 1,98 kg/m³) cho T ≈ 327,6 K ≈ 54,6 °C. Đề SGK tr.54 (đã đối chiếu 13/12/2026).
    - Đúng/sai khí cầu thám không (KGV): tính lại m(H₂) ≈ 3 273 g (a đúng, xấp xỉ 3 300 g); b) cần ≈ 27 g/s (sai); c) 2 800 Pa (đúng);
      d) theo giả thiết 12 m/1 mmHg, từ 760 mmHg xuống 21 mmHg ≈ 8,9 km (sai). Để ở slide phần thêm.
    - Hình 13.4 (đồ thị p–T) không đọc được: vẽ lại theo lời giải trong PowerPoint (1→2 đẳng tích, 2→3 và 4→1 đẳng áp, 3→4 cả ba thông số
@@ -23,11 +23,107 @@
    - Trò chơi "Triệu phú" câu 3 (lốp xe): tính lại m = 0,0693 kg (PowerPoint ghi 0,06941 kg) → ghi ≈ 0,069 kg.
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân (8,31), tiếng Anh dùng dấu chấm (8.31). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (8,31), tiếng Anh dùng dấu chấm (8.31).
+   Rà soát 13/12/2026: đối chiếu SGK KNTT qua trang lời giải (vietjack.com, loigiaihay.com): Bài 13 ở tr.52–54 (sửa "trang 53" → 52
+   ở slide 1); đề Vận dụng 3 đúng là oxygen 3,96 kg, ρ₀ = 1,43 kg/m³ ⇒ T ≈ 236,6 K ≈ −36,4 °C (vietjack: 236,5 K) – giữ nguyên; các trang
+   lời giải ghi sai đáp số Vận dụng 4 (20 atm, 30 atm) – bài giảng giữ 19 atm (đã tính lại). Tính lại mọi phép tính: đều đúng.
+   Hình: sửa nap-binh.svg (mg vẽ lệch ra ngoài nắp, có nét nối thừa → đặt mg tại tâm nắp, màu riêng); vẽ mới nua-khi-thoat.svg
+   (slide 15, chọn phần khí ở lại). Thêm slide 17 thí nghiệm (phần thêm): PhET Gas Properties kiểm chứng Vận dụng 4 và video
+   YouTube B1UmK90s1fA "Balloon inside a bell jar being evacuated" (Physics with Simon Poliakoff) liên hệ bóng thám không;
+   slide 17–22 cũ → 18–23. Thêm đáp án mẫu hoiGV hộp quà; thêm khbd (7 hoạt động, 2 tiết). Thầy xem lại: Ví dụ 1 (nắp bình) lấy từ
+   PowerPoint PPTVL 12 – chưa chắc trùng Ví dụ 1 SGK; Hình 13.4 vẽ lại theo lời giải; slide 17 cần mạng, thầy thử trước giao diện PhET. */
 window.BAI_GIANG = {
   ma: "vl12-bai13",
   tomTat: "../#/bai/bai-13-bai-tap-ve-khi-li-tuong",
   tieuDe: { vi: "Bài 13. Bài tập về khí lí tưởng", en: "Lesson 13. Problems on ideal gases" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai13.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 16–17 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video (slide 17).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 17)." },
+        { vi: "Phiếu học tập số 1 (bảng ba đẳng quá trình để trống); bộ thẻ ✔/✘ cho trò chơi đúng – sai; bảng phụ ghi ba bước giải bài tập.", en: "Worksheet 1 (a blank table of the three processes); ✔/✘ cards for the true–false game; a board with the three solving steps." },
+        { vi: "Tệp bảng tính mẫu (Excel/Google Trang tính) có các cột p, V, T, lượng khí, pV/T; một lời giải AI có lỗi chuẩn bị sẵn (quên nửa lượng khí thoát ra, ra 38 atm).", en: "A sample spreadsheet with columns p, V, T, amount of gas, pV/T; a prepared AI solution with a mistake (it forgets the half that escapes and gets 38 atm)." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức) tr.52–54, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook (pages 52–54), notebook, calculator." },
+        { vi: "Ôn Bài 8–12 (mô hình động học phân tử, định luật Boyle, Charles, phương trình trạng thái); mỗi nhóm một điện thoại hoặc máy tính có bảng tính.", en: "Review Lessons 8–12; one phone or laptop with a spreadsheet app per group." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động (Phiếu học tập 1, trò chơi đúng – sai)", en: "Warm-up: Worksheet 1 and the true–false game" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Nhắc lại các hệ thức đẳng nhiệt, đẳng tích, đẳng áp, phương trình trạng thái và phương trình Clapeyron; tạo hứng thú vào bài tập.", en: "Recall the isothermal, isochoric and isobaric relations, the equation of state and the Clapeyron equation; get ready for problem solving." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; Phiếu học tập số 1 (bảng ba quá trình); trò chơi “Câu cá đúng – sai” 7 câu.", en: "Objectives, digital skills and AI; Worksheet 1 (three processes); the 7-statement true–false game." },
+        sanPham: { vi: "Phiếu học tập 1 hoàn chỉnh: T – pV = hằng số; V – p/T = hằng số; p – V/T = hằng số; điểm các nhóm trong trò chơi.", en: "Completed Worksheet 1: T – pV = constant; V – p/T = constant; p – V/T = constant; team scores." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số/AI (slide 1–3, 4 phút); phát Phiếu học tập 1, giao cặp đôi hoàn thành trong 2 phút (slide 4); phổ biến luật trò chơi đúng – sai: đúng +20, sai −10, 15 giây mỗi câu (slide 5).",
+          thucHien: "HS làm phiếu theo cặp; ba HS lên bảng điền ba cột. Các nhóm nghe câu tiếng Anh, thảo luận 15 giây, giơ thẻ ✔/✘.",
+          baoCao: "Đại diện nhóm giơ thẻ, nhóm trả lời sai phải sửa lại câu sai bằng tiếng Anh hoặc tiếng Việt (ví dụ R = 8,31 J/(mol·K), V tỉ lệ thuận với T).",
+          ketLuan: "GV chốt: mọi hệ thức suy ra từ p₁V₁/T₁ = p₂V₂/T₂ khi khối lượng khí không đổi; pV = nRT khi cần số mol hoặc lượng khí thay đổi. Chuyển sang mục I."
+        } },
+      { ten: { vi: "Hình thành kiến thức (hệ thống hoá): I. Một số lưu ý khi giải bài tập về khí lí tưởng", en: "Tips for solving ideal gas problems" }, slide: [6, 7], tiet: 1,
+        mucTieu: { vi: "Phân biệt bài tập định tính, định lượng, thí nghiệm; nắm ba bước giải bài tập định lượng; chọn đúng hệ thức và đơn vị.", en: "Tell qualitative, quantitative and experimental problems apart; learn the three steps; choose the right relation and units." },
+        noiDung: { vi: "Ba loại bài tập; ba bước: (1) lượng khí có đổi không, (2) trạng thái đầu – cuối, quá trình, (3) thông số từng trạng thái; bảng chọn hệ thức; lưu ý T (K) và đơn vị trong pV = nRT.", en: "Three kinds of problems; three steps; the table for choosing a relation; T in kelvin and SI units in pV = nRT." },
+        sanPham: { vi: "Ba bước giải chép trong vở; câu trả lời: dùng được lít trong p₁V₁ = p₂V₂, không dùng được lít trong pV = nRT với R = 8,31 J/(mol·K).", en: "The three steps in notebooks; answers: litres are fine in p₁V₁ = p₂V₂ but not in pV = nRT with R = 8.31 J/(mol·K)." },
+        toChuc: {
+          chuyenGiao: "GV nêu câu hỏi “Giải bài tập chất khí bắt đầu từ đâu?”, chiếu slide 6, yêu cầu HS chép ba bước; chiếu bảng chọn hệ thức (slide 7) và hỏi hai câu về đơn vị.",
+          thucHien: "HS đọc theo GV các từ qualitative, quantitative; thảo luận cặp 1 phút về câu hỏi đơn vị.",
+          baoCao: "Hai HS trả lời câu hỏi đơn vị; lớp nhận xét.",
+          ketLuan: "GV chốt ba bước và lưu ý đơn vị (11 phút cho hai slide); treo bảng phụ ba bước để dùng suốt bài."
+        } },
+      { ten: { vi: "Luyện tập 1: Bài tập ví dụ 1–3 và Hoạt động SGK tr.54", en: "Practice 1: worked examples 1–3 and the Activity" }, slide: [8, 10], tiet: 1,
+        mucTieu: { vi: "Vận dụng ba bước giải bài toán đẳng tích có lực (nắp bình), so sánh nhiệt độ hai đường đẳng nhiệt, bài toán lượng khí thay đổi.", en: "Use the three steps for an isochoric problem with forces, comparing two isotherms, and a problem where the amount of gas changes." },
+        noiDung: { vi: "Ví dụ 1: nắp bình (p₂ ≈ 7,86·10⁴ Pa; F ≈ 693 N); Ví dụ 2 và Hoạt động câu 1: đường đẳng áp, đường đẳng tích ⇒ T₁ < T₂; Ví dụ 3 và Hoạt động câu 2: lấy ra 0,75 kg khí.", en: "Example 1: the lid (p₂ ≈ 7.86 × 10⁴ Pa; F ≈ 693 N); Example 2 and Activity 1: T₁ < T₂; Example 3 and Activity 2: 0.75 kg let out." },
+        sanPham: { vi: "Hình vẽ 4 lực tác dụng lên nắp; lời giải ba ví dụ trong vở; câu trả lời trắc nghiệm ở slide 10 (A).", en: "A force diagram of the lid; solutions of the three examples; the quick-quiz answer on slide 10 (A)." },
+        toChuc: {
+          chuyenGiao: "GV chiếu Ví dụ 1 (slide 8, 8 phút), yêu cầu HS vẽ lực lên nắp rồi tính; Ví dụ 2 (slide 9, 6 phút) yêu cầu HS kẻ thêm đường đẳng tích; Ví dụ 3 (slide 10, 7 phút): nửa lớp làm cách 1, nửa lớp làm cách 2.",
+          thucHien: "HS làm cá nhân rồi so với bạn cùng bàn; GV đi quanh lớp, nhắc đổi °C sang K và tính diện tích S = π(d/2)².",
+          baoCao: "Mỗi ví dụ một HS lên bảng trình bày; hai nhóm báo cáo hai cách giải Ví dụ 3; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: khí lạnh đi ở thể tích không đổi thì áp suất giảm (liên hệ lọ thức ăn khó mở); đường đẳng nhiệt xa gốc toạ độ có nhiệt độ cao hơn; khi lượng khí thay đổi dùng pV = (m/M)RT hoặc theo dõi một lượng khí xác định. Hết tiết 1."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: bảng hệ thống số liệu p, V, T; AI – trợ lí cá nhân có trách nhiệm", en: "Digital skills and AI" }, slide: [11, 12], tiet: 2,
+        mucTieu: { vi: "Tổ chức số liệu p, V, T vào bảng tính và dùng công thức bảng tính (1.3.NC1b, 5.2.NC1b); cải tiến prompt, kiểm chứng lời giải AI, đề xuất quy tắc dùng AI liêm chính, đánh giá giải pháp kĩ thuật theo lợi ích cộng đồng (NLc, NLb, NLa).", en: "Organise p, V, T data in a spreadsheet; improve prompts, check AI solutions, write rules for honest AI use, judge technical ideas by community benefit." },
+        noiDung: { vi: "Bảng tính mẫu cho bài bình khí 40 atm (cột pV/T kiểm tra lời giải); so sánh hai câu lệnh cho AI; tìm lỗi trong lời giải AI (38 atm); thảo luận vỏ bình gas mỏng hơn, điều hoà chạy lạnh sâu hơn.", en: "A sample spreadsheet for the 40 atm tank (pV/T column checks the answer); two prompts compared; find the mistake in an AI solution (38 atm); discuss thinner gas cylinders and colder air conditioning." },
+        sanPham: { vi: "Bảng tính của nhóm cho một bài vận dụng; câu lệnh đã cải tiến; ba quy tắc dùng AI có trách nhiệm của nhóm.", en: "Each group's spreadsheet for one practice problem; an improved prompt; three group rules for using AI responsibly." },
+        toChuc: {
+          chuyenGiao: "GV chiếu bảng mẫu (slide 11, 6 phút), giao mỗi nhóm lập bảng tính cho một bài ở slide 13–16; chiếu hai câu lệnh và lời giải AI có lỗi (slide 12, 6 phút), giao nhóm tìm lỗi và viết ba quy tắc.",
+          thucHien: "Nhóm nhập số liệu, dùng công thức bảng tính tính pV/T; đọc lời giải AI, đối chiếu ba bước giải; thảo luận câu hỏi nhân văn (NLa). Lớp không có mạng: kẻ bảng trên giấy, dùng lời giải AI GV in sẵn.",
+          baoCao: "Một nhóm chiếu bảng tính; một nhóm chỉ ra lỗi “quên một nửa khí thoát ra”; các nhóm đọc quy tắc dùng AI.",
+          ketLuan: "GV chốt: AI là trợ lí, người học phải tự giải trước, kiểm chứng bằng vật lí và lẽ thường, ghi rõ phần AI hỗ trợ; giải pháp kĩ thuật phải an toàn và vì lợi ích cộng đồng."
+        } },
+      { ten: { vi: "Luyện tập 2: Bài tập vận dụng 1–5 (SGK tr.54)", en: "Practice 2: practice problems 1–5" }, slide: [13, 16], tiet: 2,
+        mucTieu: { vi: "Giải bài tập tính toán và giải thích thực tiễn: nén đẳng nhiệt, bóng thám không, bình khí bị vỡ, lượng khí thoát ra, nhận biết quá trình trên đồ thị p–T.", en: "Solve calculation problems and explain real-life facts: isothermal compression, the weather balloon, a tank that may burst, gas escaping, processes on a p–T graph." },
+        noiDung: { vi: "Câu 1 (≈ 0,4 m³, đáp án C); Câu 2 (bóng thám không); Câu 3 (≈ 236,6 K ≈ −36,4 °C, ý nghĩa an toàn); Câu 4 (19 atm, chọn phần khí ở lại); Câu 5 (chỉ 1 → 2 đẳng tích).", en: "Question 1 (≈ 0.4 m³, C); Question 2 (weather balloon); Question 3 (≈ 236.6 K ≈ −36.4 °C, safety); Question 4 (19 atm, follow the gas that stays); Question 5 (only 1 → 2 is isochoric)." },
+        sanPham: { vi: "Lời giải năm câu trong vở; câu giải thích bóng thám không; nhận xét an toàn về bình khí.", en: "Solutions of the five questions; the weather balloon explanation; a safety comment on the gas tank." },
+        toChuc: {
+          chuyenGiao: "GV giao câu 1–2 cả lớp (slide 13, 5 phút), câu 3 và câu 4 theo nhóm (slide 14–15, 9 phút), câu 5 cá nhân (slide 16, 4 phút); nhóm nào đã lập bảng tính ở slide 11 thì dùng cột pV/T để kiểm tra.",
+          thucHien: "HS giơ ngón tay chọn đáp án câu 1; thảo luận cặp câu 2; nhóm giải câu 3, 4 trên bảng phụ; cá nhân phân tích đồ thị câu 5.",
+          baoCao: "Đại diện nhóm trình bày câu 3, 4; HS khác chất vấn bằng câu hỏi gợi ý (Để bình ở 30 °C có an toàn không? Vì sao chọn phần khí ở lại?).",
+          ketLuan: "GV chốt cách chọn lượng khí xác định khi khí thoát ra; đường đẳng tích trên đồ thị p–T đi qua gốc O; nhấn mạnh an toàn khi nạp, cất giữ bình khí."
+        } },
+      { ten: { vi: "Vận dụng (phần thêm): kiểm chứng bằng mô phỏng, video thật và bài đúng/sai khí cầu thám không", en: "Real life (extra): simulation, real video, weather balloon" }, slide: [17, 18], tiet: 2,
+        mucTieu: { vi: "Kiểm chứng lời giải Vận dụng 4 bằng mô phỏng; giải thích hiện tượng quả bóng giãn nở khi áp suất ngoài giảm; vận dụng phương trình Clapeyron cho khí cầu thám không.", en: "Check Practice 4 with a simulation; explain why a balloon expands when the outside pressure falls; use the Clapeyron equation for a weather balloon." },
+        noiDung: { vi: "PhET Gas Properties: giữ V, bớt nửa số hạt, làm lạnh 5% ⇒ p₂ ≈ 0,48·p₁; video quả bóng trong chuông hút chân không; bảng đúng/sai khí cầu 34 m³ (Đ, S, Đ, S).", en: "PhET Gas Properties: constant V, half the particles, 5% cooler ⇒ p₂ ≈ 0.48 p₁; the bell-jar balloon video; the 34 m³ balloon true–false table (T, F, T, F)." },
+        sanPham: { vi: "Dự đoán và kết quả đọc trên áp kế mô phỏng; câu giải thích quả bóng to ra; bảng đúng/sai có lời giải.", en: "Predictions and gauge readings; an explanation of the growing balloon; the solved true–false table." },
+        toChuc: {
+          chuyenGiao: "Nếu còn thời gian (hoặc tiết tăng cường): GV yêu cầu HS ghi dự đoán trước khi chạy mô phỏng và chiếu video (slide 17, 6 phút); giao bài đúng/sai (slide 18, 6 phút) theo nhóm.",
+          thucHien: "HS dự đoán, quan sát GV thao tác PhET (hoặc một HS lên thao tác), xem video; nhóm tính từng ý đúng/sai.",
+          baoCao: "HS so sánh số đọc được với dự đoán; đại diện nhóm báo cáo từng ý a–d kèm phép tính.",
+          ketLuan: "GV chốt: mô phỏng và thí nghiệm thật xác nhận lời giải; quy tắc “12 m giảm 1 mmHg” chỉ đúng gần mặt đất. Không đủ giờ thì giao slide 18 về nhà."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà (trò chơi hộp quà, ghép thẻ)", en: "Review, summary and homework" }, slide: [19, 23], tiet: 2,
+        mucTieu: { vi: "Củng cố kĩ năng giải nhanh các dạng bài tập, từ vựng Anh – Việt; giao sản phẩm số (3.1.NC1b) và quy tắc dùng AI (NLb).", en: "Practise quick problem solving and vocabulary; set the digital product and the AI rules for homework." },
+        noiDung: { vi: "Trò chơi “Triệu phú kiến thức – Hộp quà bí mật” 7 hộp; ghép thẻ 10 thuật ngữ; phần Ghi nhớ; nhiệm vụ về nhà; chào lớp.", en: "The 7-box mystery game; matching 10 terms; Remember box; homework; goodbye." },
+        sanPham: { vi: "Đáp số các hộp quà (2,78 atm; 192 kPa; 0,069 kg; 372,5 K; 2 atm); kết quả ghép thẻ; HS ghi nhiệm vụ về nhà.", en: "Box answers (2.78 atm; 192 kPa; 0.069 kg; 372.5 K; 2 atm); matching results; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi hộp quà theo 4 đội, 30 giây mỗi hộp (slide 19, 7 phút); trò chơi ghép thẻ (slide 20, 3 phút); chiếu tổng kết (slide 21, 3 phút) và nhiệm vụ về nhà (slide 22, 2 phút).",
+          thucHien: "Các đội chọn hộp, dùng máy tính cầm tay, nêu hệ thức đã dùng; mỗi đội cử một bạn lên ghép thẻ; cả lớp đọc to phần Ghi nhớ.",
+          baoCao: "Đội trả lời đúng và nêu đúng hệ thức được điểm; đội ghép nhanh nhất được thưởng.",
+          ketLuan: "GV tổng kết ba bước giải, nhắc luôn dùng kelvin; giao sản phẩm số (sơ đồ tư duy hoặc 3–5 slide chương Khí lí tưởng) và 3 quy tắc dùng AI, nộp vào nhóm lớp; chuẩn bị Bài 14. Từ trường; chào lớp (slide 23)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -45,11 +141,11 @@ window.BAI_GIANG = {
         ["We will also learn to use AI honestly and check its answers.", "Ta cũng học cách dùng AI trung thực và kiểm tra câu trả lời của nó."]
       ],
       lenh: [
-        ["Open your textbooks to page 53, please.", "Các em mở sách trang 53."],
+        ["Open your textbooks to page 52, please.", "Các em mở sách trang 52."],
         ["Get your calculators ready.", "Chuẩn bị máy tính cầm tay."]
       ],
       tu: [["problem", "/ˈprɒbləm/", "bài tập, bài toán"], ["method", "/ˈmeθəd/", "phương pháp"], ["ideal gas", "/aɪˈdiːəl ɡæs/", "khí lí tưởng"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 16–17, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Lưu ý khi giải bài tập, II. Bài tập ví dụ 1–3 và Hoạt động tr.54 (slide 2–10). Tiết 2: hoạt động năng lực số/AI, bài tập vận dụng 1–5, trò chơi, củng cố, tổng kết (slide 11–21). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập, trắc nghiệm, đúng/sai, vận dụng) và PPTVL 12 (trò chơi khởi động, bảng công thức, lời giải, trò chơi “Triệu phú kiến thức”). Trang SGK ghi theo ước lượng – thầy chỉnh lại nếu lệch."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 16–17, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Lưu ý khi giải bài tập, II. Bài tập ví dụ 1–3 và Hoạt động tr.54 (slide 2–10). Tiết 2: hoạt động năng lực số/AI, bài tập vận dụng 1–5, trò chơi, củng cố, thí nghiệm kiểm chứng (slide 17, phần thêm), tổng kết (slide 11–22). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập, trắc nghiệm, đúng/sai, vận dụng) và PPTVL 12 (trò chơi khởi động, bảng công thức, lời giải, trò chơi “Triệu phú kiến thức”). Trang SGK: Bài 13 ở tr.52–54 (Hoạt động và bài tập Vận dụng 1–5 ở tr.54) – đã đối chiếu với trang lời giải SGK KNTT (vietjack.com, loigiaihay.com)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -430,7 +526,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Check your answer with the Clapeyron equation.", "Kiểm tra đáp số bằng phương trình Clapeyron."]],
       tu: [["burst", "/bɜːst/", "vỡ, nổ"], ["density", "/ˈdensəti/", "khối lượng riêng"], ["overload", "/ˌəʊvəˈləʊd/", "quá tải"]],
-      meo: "Theo PowerPoint KGV và PPTVL 12, Vận dụng câu 3. Đã tính lại T = 236,6 K = −36,4 °C; lời giải PPTVL 12 ghi “273 − 236,53 = 36,47 °C” là SAI (nhầm dấu). Bài toán quen thuộc cùng số liệu với khí carbonic (ρ₀ = 1,98 kg/m³ ⇒ V₀ = 2 m³ ⇒ T = 327,6 K ≈ 54,6 °C) cho kết quả thực tế hơn – thầy đối chiếu đề SGK và chọn cách trình bày."
+      meo: "Theo PowerPoint KGV và PPTVL 12, Vận dụng câu 3. Đã tính lại T = 236,6 K = −36,4 °C; lời giải PPTVL 12 ghi “273 − 236,53 = 36,47 °C” là SAI (nhầm dấu). Bài toán quen thuộc cùng số liệu với khí carbonic (ρ₀ = 1,98 kg/m³ ⇒ V₀ = 2 m³ ⇒ T = 327,6 K ≈ 54,6 °C) cho kết quả thực tế hơn. Đối chiếu 13/12/2026: đề SGK KNTT tr.54 đúng là oxygen 3,96 kg, ρ₀ = 1,43 kg/m³ (vietjack.com ghi đáp số ≈ 236,5 K ≈ −36,5 °C, khớp bài giảng; loigiaihay.com ghi 116,67 °C là sai). Nên nhấn mạnh ý nghĩa an toàn: lượng khí này quá nhiều cho bình."
     },
 
     /* ===== 15. Vận dụng 4 ===== */
@@ -440,12 +536,20 @@ window.BAI_GIANG = {
       tieu: { vi: "Vận dụng 4: Một nửa lượng khí thoát ra", en: "Practice 4: Half of the gas escapes" },
       khoi: [
         { p: { vi: "Bình chứa khí nén ở 27 °C, áp suất 40 atm. Nếu nhiệt độ giảm còn 12 °C và một nửa lượng khí thoát ra ngoài thì áp suất khí còn lại là bao nhiêu?", en: "A tank holds compressed gas at 27 °C and 40 atm. If the temperature falls to 12 °C and half of the gas escapes, what is the pressure of the gas left?" } },
-        { ds: [
-          { vi: "Xét nửa lượng khí còn lại. Lúc đầu nó chiếm V/2: p₁ = 40 atm, V₁ = V/2, T₁ = 300 K.", en: "Follow the half that stays. At first it fills V/2: p₁ = 40 atm, V₁ = V/2, T₁ = 300 K." },
-          { vi: "Lúc sau nó chiếm cả bình: V₂ = V, T₂ = 285 K.", en: "Later it fills the whole tank: V₂ = V, T₂ = 285 K." },
-          { vi: "p₂ = p₁·(V₁/V₂)·(T₂/T₁) = 40 · (1/2) · (285/300) = **19 atm**.", en: "p₂ = p₁·(V₁/V₂)·(T₂/T₁) = 40 × (1/2) × (285/300) = **19 atm**." }
-        ], so: true },
-        { p: { vi: "Cách khác: pV = nRT, V không đổi ⇒ p ~ nT ⇒ p₂ = 40 · (1/2) · (285/300) = 19 atm.", en: "Another way: pV = nRT, V constant ⇒ p ~ nT ⇒ p₂ = 40 × (1/2) × (285/300) = 19 atm." } }
+        { cot: [
+          [
+            { ds: [
+              { vi: "Xét nửa lượng khí còn lại. Lúc đầu nó chiếm V/2: p₁ = 40 atm, V₁ = V/2, T₁ = 300 K.", en: "Follow the half that stays. At first it fills V/2: p₁ = 40 atm, V₁ = V/2, T₁ = 300 K." },
+              { vi: "Lúc sau nó chiếm cả bình: V₂ = V, T₂ = 285 K.", en: "Later it fills the whole tank: V₂ = V, T₂ = 285 K." },
+              { vi: "p₂ = p₁·(V₁/V₂)·(T₂/T₁) = 40 · (1/2) · (285/300) = **19 atm**.", en: "p₂ = p₁·(V₁/V₂)·(T₂/T₁) = 40 × (1/2) × (285/300) = **19 atm**." }
+            ], so: true },
+            { p: { vi: "Cách khác: pV = nRT, V không đổi ⇒ p ~ nT ⇒ p₂ = 40 · (1/2) · (285/300) = 19 atm.", en: "Another way: pV = nRT, V constant ⇒ p ~ nT ⇒ p₂ = 40 × (1/2) × (285/300) = 19 atm." } }
+          ],
+          [
+            { hinh: "vl12-bai13/nua-khi-thoat.svg", alt: "Trạng thái 1: nửa lượng khí ở lại chiếm V/2, nửa kia thoát ra; trạng thái 2: phần khí ở lại chiếm cả bình V, p2 = 19 atm", w: 800, h: 300,
+              chu: { vi: "Chọn phần khí ở lại làm lượng khí xác định.", en: "Choose the gas that stays as the fixed amount of gas." } }
+          ]
+        ] }
       ],
       giang: [
         ["Trick: follow only the gas that stays in the tank. It is a fixed mass.", "Mẹo: chỉ theo dõi phần khí ở lại trong bình. Đó là một lượng khí xác định."],
@@ -453,7 +557,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why do we choose the gas that stays, not all the gas?", "Vì sao chọn phần khí ở lại mà không chọn toàn bộ khí?", "So that the mass is fixed and we can use the equation of state (để khối lượng khí xác định)."]],
       tu: [["escape", "/ɪˈskeɪp/", "thoát ra"], ["compressed gas", "/kəmˈprest ɡæs/", "khí nén"]],
-      meo: "Theo PowerPoint KGV và PPTVL 12, Vận dụng câu 4 (lời giải: trạng thái 1 V₁ = V/2, T₁ = 300 K; trạng thái 2 V₂ = V, T₂ = 285 K). Đã tính lại: 19 atm. Đây cũng là bài mẫu cho hoạt động bảng số liệu (slide 11) và AI (slide 12)."
+      meo: "Theo PowerPoint KGV và PPTVL 12, Vận dụng câu 4 (lời giải: trạng thái 1 V₁ = V/2, T₁ = 300 K; trạng thái 2 V₂ = V, T₂ = 285 K). Đã tính lại: 19 atm. Đây cũng là bài mẫu cho hoạt động bảng số liệu (slide 11) và AI (slide 12). Hình nua-khi-thoat.svg (vẽ mới 13/12/2026) giúp học sinh thấy “phần khí ở lại” là lượng khí xác định. Lưu ý: vietjack.com và loigiaihay.com ghi đáp số 30 atm, 20 atm là sai (quên một nửa lượng khí thoát ra); đáp số đúng 19 atm."
     },
 
     /* ===== 16. Vận dụng 5: đồ thị p–T ===== */
@@ -479,7 +583,60 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV và PPTVL 12, Vận dụng câu 5 (lời giải: 1→2 đẳng tích, 2→3 và 4→1 đẳng áp, 3→4 cả ba thông số thay đổi, thể tích tăng). Hình 13.4 SGK không đọc được – vẽ lại theo lời giải, toạ độ chỉ minh hoạ."
     },
 
-    /* ---- Thêm: đúng/sai khí cầu thám không ---- */
+    /* ===== 17. Thí nghiệm kiểm chứng (thêm) ===== */
+    {
+      them: true, phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng lời giải bằng mô phỏng và video thật", en: "Check our solutions with a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Tính chất chất khí – kiểm chứng Vận dụng 4 (PhET)", en: "Gas Properties – checking Practice 4 (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Gas Properties”",
+              ds: [
+                { vi: "Chọn màn hình Ideal, bơm khoảng 200 hạt, chọn Hold Constant: Volume (thể tích không đổi). Ghi p₁ và T₁ (K).", en: "Open the Ideal screen, pump in about 200 particles and choose Hold Constant: Volume. Write down p₁ and T₁ (K)." },
+                { vi: "Dự đoán: bớt một nửa số hạt rồi làm lạnh tới T₂ ≈ 0,95·T₁ thì p₂ = p₁ · ½ · 0,95 ≈ 0,48·p₁ (như bài 40 atm → 19 atm).", en: "Predict: remove half of the particles, then cool the gas to T₂ ≈ 0.95 T₁; then p₂ = p₁ × ½ × 0.95 ≈ 0.48 p₁ (like 40 atm → 19 atm)." },
+                { vi: "Giảm số hạt còn 100, dùng nút làm lạnh (Cool) tới T₂; đọc áp kế và so sánh với dự đoán.", en: "Set the number of particles to 100, use Cool to reach T₂, read the pressure gauge and compare it with your prediction." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Quả bóng trong chuông hút chân không", en: "A balloon inside a bell jar being evacuated" },
+              yt: "B1UmK90s1fA",
+              nguon: "YouTube – kênh Physics with Simon Poliakoff, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Balloon inside a bell jar being evacuated”, tác giả Physics with Simon Poliakoff",
+              ds: [
+                { vi: "Hỏi trước khi xem: hút bớt không khí trong chuông thì quả bóng thay đổi thế nào?", en: "Ask before watching: what happens to the balloon when the air in the jar is pumped out?" },
+                { vi: "Quan sát: áp suất bên ngoài giảm, khí trong bóng giãn nở (p giảm, V tăng – định luật Boyle).", en: "Observe: the outside pressure falls, the gas in the balloon expands (p falls, V rises – Boyle's law)." },
+                { vi: "Liên hệ Vận dụng 2: bóng thám không càng lên cao càng to ra và vỡ ở độ cao khoảng 30–40 km.", en: "Link to Practice 2: a weather balloon gets bigger as it rises and bursts at about 30–40 km." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Now let's check our answers with a simulation and a real video.", "Bây giờ ta kiểm chứng đáp số bằng một mô phỏng và một video thật."],
+        ["In the simulation, the volume is constant. We remove half of the particles and cool the gas a little.", "Trong mô phỏng, thể tích không đổi. Ta bớt một nửa số hạt và làm lạnh khí một chút."],
+        ["The pressure should fall to a bit less than half. Let's see.", "Áp suất phải giảm còn ít hơn một nửa một chút. Cùng xem nhé."],
+        ["In the video, the air outside the balloon is pumped away. Watch the balloon grow.", "Trong video, không khí bên ngoài quả bóng bị hút đi. Hãy xem quả bóng to dần."]
+      ],
+      hoiGV: [
+        ["Half of the particles are removed and T falls by 5%. What fraction of p₁ is p₂?", "Bớt một nửa số hạt và T giảm 5%. p₂ bằng bao nhiêu phần p₁?", "About 0.48: ½ × 0.95 ≈ 0.48 (khoảng 0,48 lần)."],
+        ["Why does the balloon get bigger in the bell jar?", "Vì sao quả bóng to ra trong chuông?", "The outside pressure falls, so the gas inside expands until the pressures balance (áp suất ngoài giảm nên khí trong bóng giãn nở)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it in your notebook.", "Dự đoán trước. Ghi vào vở."],
+        ["Watch carefully and compare with your prediction.", "Quan sát kĩ và so sánh với dự đoán."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["bell jar", "/ˈbel dʒɑː(r)/", "chuông thuỷ tinh"], ["pressure gauge", "/ˈpreʃə ɡeɪdʒ/", "áp kế"]],
+      meo: "Slide thêm (13/12/2026) để kiểm chứng Vận dụng 4 (slide 15) và Vận dụng 2 (slide 13). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Trong PhET, nhiệt độ thay đổi theo nút Heat/Cool nên chỉ cần T₂ gần 0,95·T₁ (ví dụ 300 K → 285 K); số hạt đặt ở bảng Particles; áp suất dao động – đọc giá trị trung bình. Thầy thử trước giao diện. Không có mạng: bỏ qua, dùng hình nua-khi-thoat.svg ở slide 15."
+    },
+
+    /* ---- 18. Thêm: đúng/sai khí cầu thám không ---- */
     {
       them: true, phut: 6,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -502,7 +659,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm. Theo PowerPoint KGV, câu đúng/sai 2 (không có đáp án trong tệp) – đã tự tính lại cả bốn ý (giả thiết áp suất mặt đất 760 mmHg ở câu d). Có thể giao về nhà."
     },
 
-    /* ===== 18. Luyện tập: hộp quà ===== */
+    /* ===== 19. Luyện tập: hộp quà ===== */
     {
       phut: 7,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -537,13 +694,13 @@ window.BAI_GIANG = {
         ["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."],
         ["You may use your calculator. Explain your answer with a formula.", "Các em được dùng máy tính. Giải thích đáp án bằng công thức."]
       ],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""], ["Which relation did you use?", "Em đã dùng hệ thức nào?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "Box 1–7; box 3 is the lucky box (hộp 3 là hộp may mắn)."], ["Which relation did you use?", "Em đã dùng hệ thức nào?", "Box 1: p₁V₁/T₁ = p₂V₂/T₂; box 2: Boyle; box 4: pV = (m/M)RT; box 5: Charles; box 6: Boyle for all the air pumped in (hộp 1: PT trạng thái; 2: Boyle; 4: Clapeyron; 5: Charles; 6: Boyle cho toàn bộ khí bơm vào)."]],
       lenh: [["You have thirty seconds for each box.", "Mỗi hộp có ba mươi giây."]],
       tu: [["stroke", "/strəʊk/", "lần bơm, hành trình pit-tông"], ["tyre", "/ˈtaɪə(r)/", "lốp xe"]],
       meo: "Theo PowerPoint PPTVL 12, trò chơi “Triệu phú kiến thức” (5 câu, có quyền trợ giúp 50/50 và hỏi tổ tư vấn – có thể giữ luật này) và KGV, trắc nghiệm câu 2 (đẳng quá trình). Đã tính lại: 2,775 atm; 192 kPa; 0,0693 kg (PowerPoint ghi phương án 0,06941 kg, đã đổi thành 0,069 kg); 372,5 K; 2,01 atm."
     },
 
-    /* ===== 19. Củng cố: ghép thẻ ===== */
+    /* ===== 20. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -573,7 +730,7 @@ window.BAI_GIANG = {
       meo: "Mỗi đội cử 1 bạn lên ghép, đội nhanh nhất được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 20. Tổng kết ===== */
+    /* ===== 21. Tổng kết ===== */
     {
       phut: 3,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -596,7 +753,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint PPTVL 12, slide tổng hợp công thức (phương trình trạng thái, Boyle, Charles) và KGV, phần lưu ý."
     },
 
-    /* ===== 21. Nhiệm vụ về nhà ===== */
+    /* ===== 22. Nhiệm vụ về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

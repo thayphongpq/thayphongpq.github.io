@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="560" height="320" fill="#ffffff"/>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+  </defs>
+  <!-- x = 380 + t (°C); y = 260 − 110·V/V₀ -->
+  <line x1="60" y1="260" x2="535" y2="260" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="380" y1="290" x2="380" y2="25" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <text x="392" y="34" font-size="20" font-style="italic" fill="#0f172a">V</text>
+  <text x="505" y="290" font-size="18" font-style="italic" fill="#0f172a">t (°C)</text>
+  <!-- vạch -->
+  <line x1="107" y1="255" x2="107" y2="265" stroke="#0f172a" stroke-width="2"/>
+  <text x="107" y="284" text-anchor="middle" font-size="16" fill="#0f172a">−273</text>
+  <text x="370" y="280" text-anchor="end" font-size="16" fill="#0f172a">0</text>
+  <line x1="480" y1="255" x2="480" y2="265" stroke="#0f172a" stroke-width="2"/>
+  <text x="480" y="284" text-anchor="middle" font-size="16" fill="#0f172a">100</text>
+  <!-- đường V = V₀(1 + t/273) -->
+  <line x1="107" y1="260" x2="380" y2="150" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <line x1="380" y1="150" x2="490" y2="105.7" stroke="#2563eb" stroke-width="3.5"/>
+  <circle cx="380" cy="150" r="5" fill="#2563eb"/>
+  <circle cx="107" cy="260" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="390" y="176" font-size="18" font-style="italic" fill="#2563eb">V₀</text>
+  <text x="440" y="96" text-anchor="middle" font-size="16" font-style="italic" font-weight="700" fill="#2563eb">V = V₀(1 + αt)</text>
+  <!-- chú thích -->
+  <text x="70" y="118" font-size="14" fill="#0f172a">dashed: extrapolated, not measured</text>
+  <text x="70" y="136" font-size="14" fill="#475569">nét đứt: kéo dài (ngoại suy), không đo được</text>
+  <text x="70" y="50" font-size="15" fill="#0f172a">α = 1/273 K⁻¹ for every gas</text>
+  <text x="70" y="70" font-size="14" fill="#475569">như nhau với mọi chất khí</text>
+  <text x="107" y="306" text-anchor="middle" font-size="14" fill="#0f172a">V = 0 (0 K)</text>
+</svg>

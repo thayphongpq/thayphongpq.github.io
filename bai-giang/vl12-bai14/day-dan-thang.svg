@@ -12,7 +12,7 @@
 <polygon points="126.2,183.2 137.7,174.6 140.2,186.4" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
 <line x1="210.0" y1="370.0" x2="210.0" y2="45.0" stroke="#b45309" stroke-width="5" marker-end="url(#ab45309)"/>
 <text x="228.0" y="60.0" font-size="24" fill="#b45309" text-anchor="start" font-weight="700">I</text>
-<text x="350.0" y="267.0" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="700">B⃗</text>
+<text x="350.0" y="267.0" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="700">B</text><line x1="350" y1="244" x2="364" y2="244" stroke="#1d4ed8" stroke-width="2"/><polygon points="368,244 361,240 361,248" fill="#1d4ed8"/>
 <text x="210.0" y="392.0" font-size="16" fill="#14263a" text-anchor="middle">Side view · nhìn nghiêng</text>
 <circle cx="610.0" cy="200.0" r="45" fill="none" stroke="#1d4ed8" stroke-width="2"/>
 <polygon points="603.5,155.0 616.5,149.0 616.5,161.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="600" height="340" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+  </defs>
+  <!-- mặt đất -->
+  <rect x="0" y="318" width="600" height="22" fill="#d6d3d1"/>
+  <!-- bóng 1: r₁ = 7,6 m → 57 px (tỉ lệ 7,5 px/m) -->
+  <circle cx="130" cy="230" r="57" fill="#e0f2fe" stroke="#2563eb" stroke-width="3"/>
+  <line x1="130" y1="230" x2="187" y2="230" stroke="#2563eb" stroke-width="2"/>
+  <text x="158" y="222" text-anchor="middle" font-size="15" font-style="italic" fill="#2563eb">r₁</text>
+  <line x1="130" y1="287" x2="130" y2="304" stroke="#0f172a" stroke-width="2"/>
+  <rect x="122" y="304" width="16" height="12" fill="#475569"/>
+  <text x="130" y="134" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">(1) on the ground · mặt đất</text>
+  <text x="130" y="154" text-anchor="middle" font-size="14" fill="#0f172a">p₁ = 1.02 × 10⁵ Pa, T₁ = 300 K</text>
+  <!-- bóng 2: r₂ = 10 m → 75 px -->
+  <circle cx="440" cy="125" r="75" fill="#e0f2fe" stroke="#2563eb" stroke-width="3"/>
+  <line x1="440" y1="125" x2="515" y2="125" stroke="#2563eb" stroke-width="2"/>
+  <text x="478" y="117" text-anchor="middle" font-size="15" font-style="italic" fill="#2563eb">r₂ = 10 m</text>
+  <line x1="440" y1="200" x2="440" y2="218" stroke="#0f172a" stroke-width="2"/>
+  <rect x="432" y="218" width="16" height="12" fill="#475569"/>
+  <text x="440" y="252" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">(2) high up · trên cao</text>
+  <text x="440" y="272" text-anchor="middle" font-size="14" fill="#0f172a">p₂ = 0.3 × 10⁵ Pa, T₂ = 200 K</text>
+  <!-- mũi tên bay lên -->
+  <line x1="215" y1="230" x2="345" y2="150" stroke="#0f172a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#a)"/>
+  <text x="238" y="200" font-size="14" fill="#0f172a" transform="rotate(-31 238 200)">rises · bay lên</text>
+  <text x="300" y="28" text-anchor="middle" font-size="14" fill="#475569">r₁³/r₂³ = V₁/V₂ ≈ 0.441 → r₁ ≈ 0.76 r₂ ≈ 7.6 m (drawn to scale · đúng tỉ lệ)</text>
+</svg>

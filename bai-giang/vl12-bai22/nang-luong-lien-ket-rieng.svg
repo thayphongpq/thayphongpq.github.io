@@ -18,9 +18,9 @@
 <text x="248" y="54" font-size="16" fill="#b45309" text-anchor="middle" font-weight="normal">⁵⁶Fe ≈ 8.8 (most stable)</text>
 <text x="710" y="140" font-size="16" fill="#b45309" text-anchor="end" font-weight="normal">²³⁵U ≈ 7.6</text>
 <text x="144" y="121" font-size="15" fill="#b45309" text-anchor="start" font-weight="normal">¹⁶O</text>
-<line x1="195.6" y1="243.3" x2="137.7" y2="243.3" stroke="#0b7a75" stroke-width="3"/><polygon points="121.7,243.3 137.7,235.3 137.7,251.3" fill="#0b7a75"/>
-<text x="201" y="249" font-size="16" fill="#0b7a75" text-anchor="start" font-weight="normal">fusion of light nuclei</text>
-<line x1="486.0" y1="188.3" x2="681.2" y2="188.3" stroke="#dc2626" stroke-width="3"/><polygon points="697.2,188.3 681.2,196.3 681.2,180.3" fill="#dc2626"/>
-<text x="481" y="194" font-size="16" fill="#dc2626" text-anchor="end" font-weight="normal">fission of heavy nuclei</text>
+<line x1="150" y1="243.3" x2="330" y2="243.3" stroke="#0b7a75" stroke-width="3"/><polygon points="346,243.3 330,235.3 330,251.3" fill="#0b7a75"/>
+<text x="150" y="232" font-size="16" fill="#0b7a75" text-anchor="start" font-weight="normal">fusion: light nuclei join → E_lkr increases</text>
+<line x1="720" y1="188.3" x2="500" y2="188.3" stroke="#dc2626" stroke-width="3"/><polygon points="484,188.3 500,180.3 500,196.3" fill="#dc2626"/>
+<text x="720" y="176" font-size="16" fill="#dc2626" text-anchor="end" font-weight="normal">fission: a heavy nucleus splits → E_lkr increases</text>
 <text x="760" y="40" font-size="14" fill="#475569" text-anchor="end" font-weight="normal">approximate values · số liệu gần đúng</text>
 </svg>

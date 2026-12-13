@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="420" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+<marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+</defs>
+<text x="450" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#14263a">Nuclear medicine scan · Chụp ảnh phóng xạ trong y học hạt nhân</text>
+<!-- đầu dò -->
+<rect x="90" y="62" width="380" height="58" rx="8" fill="#e2e8f0" stroke="#14263a" stroke-width="3"/>
+<text x="280" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#14263a">γ camera (detector)</text>
+<text x="280" y="108" text-anchor="middle" font-size="13" fill="#475569">đầu dò tia γ</text>
+<!-- bàn và bệnh nhân -->
+<rect x="60" y="300" width="440" height="16" fill="#94a3b8"/>
+<ellipse cx="280" cy="262" rx="200" ry="38" fill="#fde7d4" stroke="#b45309" stroke-width="3"/>
+<circle cx="110" cy="252" r="30" fill="#fde7d4" stroke="#b45309" stroke-width="3"/>
+<text x="400" y="268" text-anchor="middle" font-size="13" fill="#475569">patient · bệnh nhân</text>
+<!-- cơ quan hấp thụ dược chất -->
+<ellipse cx="270" cy="258" rx="42" ry="20" fill="#fecaca" stroke="#dc2626" stroke-width="3"/>
+<circle cx="258" cy="255" r="4" fill="#dc2626"/><circle cx="276" cy="262" r="4" fill="#dc2626"/><circle cx="286" cy="252" r="4" fill="#dc2626"/>
+<!-- tia gamma -->
+<line x1="258" y1="245" x2="236" y2="126" stroke="#b45309" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#y)"/>
+<line x1="276" y1="245" x2="276" y2="126" stroke="#b45309" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#y)"/>
+<line x1="286" y1="244" x2="322" y2="126" stroke="#b45309" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#y)"/>
+<text x="345" y="190" font-size="15" font-weight="700" fill="#b45309">γ rays</text>
+<text x="345" y="208" font-size="13" fill="#475569">tia γ ra khỏi cơ thể</text>
+<!-- tiêm thuốc -->
+<line x1="40" y1="370" x2="190" y2="290" stroke="#dc2626" stroke-width="3" marker-end="url(#r)"/>
+<text x="30" y="392" font-size="13" fill="#dc2626">radioactive drug (e.g. ⁹⁹ᵐTc), injected · dược chất phóng xạ</text>
+<text x="330" y="345" font-size="13" fill="#dc2626">the organ collects the drug</text>
+<text x="330" y="362" font-size="13" fill="#475569">cơ quan tập trung dược chất</text>
+<line x1="328" y1="340" x2="300" y2="272" stroke="#dc2626" stroke-width="2"/>
+<!-- máy tính -->
+<line x1="470" y1="91" x2="610" y2="91" stroke="#14263a" stroke-width="3" marker-end="url(#a)"/>
+<text x="540" y="80" text-anchor="middle" font-size="13" fill="#475569">signals · tín hiệu</text>
+<rect x="615" y="55" width="240" height="160" rx="10" fill="#0f172a" stroke="#14263a" stroke-width="3"/>
+<rect x="630" y="70" width="210" height="130" rx="4" fill="#1e293b"/>
+<ellipse cx="735" cy="135" rx="55" ry="34" fill="#334155"/>
+<ellipse cx="728" cy="135" rx="26" ry="15" fill="#f59e0b"/>
+<ellipse cx="728" cy="135" rx="11" ry="7" fill="#fde047"/>
+<rect x="715" y="215" width="40" height="22" fill="#475569"/>
+<rect x="680" y="237" width="110" height="10" rx="3" fill="#475569"/>
+<text x="735" y="272" text-anchor="middle" font-size="15" font-weight="700" fill="#14263a">computer image</text>
+<text x="735" y="290" text-anchor="middle" font-size="13" fill="#475569">máy tính dựng ảnh</text>
+<text x="735" y="312" text-anchor="middle" font-size="13" fill="#475569">(bright = more drug · sáng = nhiều dược chất)</text>
+</svg>

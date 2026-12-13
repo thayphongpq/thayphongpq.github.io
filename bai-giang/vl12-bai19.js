@@ -21,11 +21,116 @@
    - Bỏ tên/số điện thoại tác giả trong tệp PPTVL; không dùng video.
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm. Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm. Liên kết ngoài chỉ ở slide thí nghiệm (phần thêm).
+   Rà soát 13/12/2026: thêm slide 12 (thí nghiệm, phần thêm): mô phỏng HTML5 “Electromagnetic Wave” (Walter Fendt) và video
+   YouTube fseY0rgSpWM “(402-14S) Hertz's Spark Gap Apparatus” (kênh Bruce Dickie); slide 12–20 cũ thành 13–21, đã sửa các chỗ
+   nhắc “slide N”. Vẽ lại song-dien-tu.svg (đường B⃗ cũ có đoạn gãy thẳng đứng; kí tự mũi tên vectơ và ⊥ không hiển thị trong hình);
+   bỏ kí tự mũi tên vectơ trong 2 hình còn lại. Slide 9: bỏ gợi ý PhET “Radio Waves” (bản Java, trình duyệt không chạy). Đối chiếu
+   SGK (loigiaihay, vietjack): Khởi động, Hoạt động tr.82; Câu hỏi tr.83 (trước ghi “Hoạt động”); Hoạt động tr.84 (thêm 2 câu hỏi
+   vào hoiGV slide 10, 11). Gợi ý ô chữ MICROWAVE không còn chứa chính đáp án; bỏ từ “eddy” (không chuẩn). Thêm khbd 8 hoạt động.
+   Thầy xem lại: số hình 19.5/19.6 theo PowerPoint KGV (chưa đối chiếu được SGK in); xem trước video để chọn đoạn chiếu. */
 window.BAI_GIANG = {
   ma: "vl12-bai19",
   tomTat: "../#/bai/bai-19-dien-tu-truong-mo-hinh-song-dien-tu",
   tieuDe: { vi: "Bài 19. Điện từ trường. Mô hình sóng điện từ", en: "Lesson 19. The electromagnetic field. The electromagnetic wave model" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai19.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 24–25 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet để mở mô phỏng sóng điện từ và video thí nghiệm Hertz.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the electromagnetic wave simulation and the Hertz video." },
+        { vi: "Bộ thí nghiệm cảm ứng điện từ (nam châm, ống dây, điện kế) để làm lại thí nghiệm Hình 19.1; một chiếc đài AM/FM và công tắc điện (minh hoạ tiếng rè do tia lửa điện) nếu có.", en: "Electromagnetic induction kit (magnet, coil, galvanometer) to repeat Figure 19.1; an AM/FM radio and a light switch (crackle from a spark) if available." },
+        { vi: "Phiếu học tập số 1 (bảng so sánh điện trường tĩnh – điện trường xoáy), số 2 (điện từ trường); phiếu đánh giá mô phỏng 3D (bước 3, slide 9).", en: "Worksheet 1 (electrostatic vs induced electric field), Worksheet 2 (the electromagnetic field); a checklist for judging the 3D simulation (step 3, slide 9)." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay; hai cây thước (minh hoạ E⃗ ⊥ B⃗).", en: "Physics 12 textbook, notebook, calculator; two rulers (to show E⃗ ⊥ B⃗)." },
+        { vi: "Ôn Bài 16 (hiện tượng cảm ứng điện từ) và thang sóng điện từ (Vật lí 11); mỗi cặp một điện thoại hoặc máy tính có mạng (nếu được phép).", en: "Review Lesson 16 (electromagnetic induction) and the electromagnetic spectrum (Physics 11); one phone or computer with Internet per pair (if allowed)." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu, câu hỏi khởi động và ô chữ MAXWELL", en: "Warm-up: objectives, the opening question and the MAXWELL crossword" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Tạo tình huống “sóng điện từ được tạo thành và lan truyền như thế nào?” (SGK tr.82); ôn thang sóng điện từ (Vật lí 11) và từ vựng tiếng Anh.", en: "Raise the question “How are electromagnetic waves produced and how do they travel?” (p.82); review the spectrum and the English words." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; câu hỏi sóng âm – ánh sáng qua chân không; ô chữ 7 hàng, từ khoá MAXWELL.", en: "Objectives, digital skills and AI; sound vs light in a vacuum; a 7-row crossword with the keyword MAXWELL." },
+        sanPham: { vi: "Dự đoán của các nhóm (ghi lại để đối chiếu ở slide Tổng kết); các từ của ô chữ, từ khoá MAXWELL.", en: "Each group's guess (kept for the Summary slide); the crossword answers and the keyword MAXWELL." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu bài, mục tiêu, năng lực số – AI (slide 1–3, 4 phút); nêu hai câu hỏi khởi động (slide 4): “Sóng âm có truyền qua chân không không? Vậy cái gì dao động trong sóng điện từ?”; chia lớp 4 đội chơi ô chữ (slide 5).",
+          thucHien: "Nhóm thảo luận 1 phút, ghi dự đoán vào giấy; các đội chọn hàng ô chữ, nghe gợi ý tiếng Anh, trả lời trong 15 giây, đánh vần bằng tiếng Anh.",
+          baoCao: "Đại diện nhóm đọc dự đoán; đội trả lời đúng mở hàng, đội đoán được từ khoá MAXWELL được thưởng điểm.",
+          ketLuan: "GV chốt: ánh sáng truyền qua chân không với tốc độ c ≈ 3·10⁸ m/s, không cần môi trường; giữ dự đoán của các nhóm và dẫn vào mục I: thuyết điện từ của Maxwell."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Liên hệ giữa điện trường biến thiên và từ trường biến thiên; điện từ trường", en: "I. Changing electric and magnetic fields; the electromagnetic field" }, slide: [6, 8], tiet: 1,
+        mucTieu: { vi: "Hiểu mối quan hệ khăng khít giữa điện trường biến thiên và từ trường biến thiên (thuyết điện từ Maxwell); so sánh điện trường tĩnh và điện trường xoáy; nêu được khái niệm điện từ trường.", en: "Understand the close link between changing electric and magnetic fields (Maxwell); compare electrostatic and induced electric fields; state what an electromagnetic field is." },
+        noiDung: { vi: "Thí nghiệm Hình 19.1 và điện trường xoáy; Hoạt động SGK tr.82 (bảng so sánh); tụ điện, dòng điện dịch (Hình 19.3); điện từ trường, Câu hỏi SGK tr.83; ví dụ tia lửa điện.", en: "Figure 19.1 and the induced electric field; Activity p.82 (comparison table); the capacitor and displacement current (Figure 19.3); the electromagnetic field, Question p.83; the spark example." },
+        sanPham: { vi: "Phiếu học tập 1 (bảng so sánh: nguồn gốc, đường sức), Phiếu học tập 2; đáp án câu hỏi nhanh slide 7 (điện tích đứng yên) và slide 8 (tia lửa điện).", en: "Worksheet 1 (source, field lines), Worksheet 2; answers to the quick questions on slide 7 (a charge at rest) and slide 8 (a spark)." },
+        toChuc: {
+          chuyenGiao: "GV làm lại (hoặc nhắc) thí nghiệm nam châm rơi qua ống dây (slide 6), hỏi “cái gì đẩy các electron chuyển động?”; giao cặp hoàn thành bảng so sánh (Hoạt động tr.82, 4 phút); chiếu hình tụ điện (slide 7) và giao nhóm làm Phiếu học tập 2 (slide 8).",
+          thucHien: "Học sinh quan sát kim điện kế, thảo luận cặp điền bảng; quan sát hình b mô tả đường sức từ quanh vùng điện trường biến thiên; nhóm 4 trả lời câu hỏi tr.83.",
+          baoCao: "Đại diện cặp đọc từng dòng bảng so sánh; lớp chọn đáp án câu hỏi nhanh slide 7, 8 bằng ngón tay; một nhóm trình bày Phiếu 2.",
+          ketLuan: "GV chốt hai kết luận của Maxwell: từ trường biến thiên sinh ra điện trường xoáy (đường sức khép kín); điện trường biến thiên sinh ra từ trường; hai trường cùng tồn tại, chuyển hoá lẫn nhau thành điện từ trường. Học sinh ghi phần Ghi nhớ."
+        } },
+      { ten: { vi: "Năng lực số và AI: đánh giá dữ liệu từ mô phỏng 3D", en: "Digital skills: judge data from a 3D simulation" }, slide: [9, 9], tiet: 1,
+        mucTieu: { vi: "Tìm và đánh giá một mô phỏng sóng điện từ, phân tích quan hệ E⃗ – B⃗ (1.2.NC1b); dùng mô phỏng để trực quan hoá E⃗, B⃗ lan truyền (NLc).", en: "Find and judge an electromagnetic wave simulation and analyse how E⃗ and B⃗ are linked (1.2.NC1b); use it to see E⃗ and B⃗ travel (NLc)." },
+        noiDung: { vi: "Ba bước: tìm nguồn tin cậy – quan sát E⃗, B⃗ – điền bảng đánh giá (vuông góc? đồng pha? điểm nào khác thực tế?).", en: "Three steps: find a reliable source – watch E⃗ and B⃗ – fill in the checklist (perpendicular? in phase? how is it unlike reality?)." },
+        sanPham: { vi: "Bảng đánh giá của từng cặp, ghi rõ nguồn mô phỏng và ít nhất một điểm mô phỏng khác thực tế.", en: "Each pair's checklist with the source and at least one way the simulation differs from reality." },
+        toChuc: {
+          chuyenGiao: "GV nêu nhiệm vụ 3 bước (slide 9, 8 phút), phát phiếu đánh giá; lớp không có mạng thì dùng hình slide 11 và hai cây thước.",
+          thucHien: "Cặp học sinh: một bạn tìm, điều khiển mô phỏng; một bạn ghi phiếu. GV đi quanh lớp, nhắc ghi nguồn và kiểm chứng bằng kiến thức đã học.",
+          baoCao: "Hai cặp báo cáo nhanh phiếu đánh giá; lớp bổ sung các điểm “khác thực tế” (tốc độ bị làm chậm, mũi tên chỉ là kí hiệu).",
+          ketLuan: "GV nhận xét: mô phỏng là mô hình, phải đối chiếu với định luật vật lí; mô phỏng tính theo phương trình Maxwell, không phải AI. Hết tiết 1; phần còn dở làm ở nhà."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Mô hình sóng điện từ (sự tạo thành, sự lan truyền) và thí nghiệm kiểm chứng", en: "II. The electromagnetic wave model; experiment" }, slide: [10, 12], tiet: 2,
+        mucTieu: { vi: "Mô tả được mô hình sóng điện từ: sóng điện từ là điện từ trường lan truyền; E⃗ ⊥ B⃗ ⊥ phương truyền (sóng ngang), E và B đồng pha, truyền được trong chân không với tốc độ c; λ = cT = c/f.", en: "Describe the electromagnetic wave model: a travelling electromagnetic field; E⃗ ⊥ B⃗ ⊥ direction of travel (transverse); E and B in phase; travels in a vacuum at c; λ = cT = c/f." },
+        noiDung: { vi: "Chuỗi E₁ → B₁ → E₂ → … (Hình 19.5); Hoạt động SGK tr.84; mô hình Hình 19.6; câu hỏi FM 100 MHz; mô phỏng Walter Fendt và video thí nghiệm Hertz (phần thêm).", en: "The chain E₁ → B₁ → E₂ → … (Figure 19.5); Activity p.84; the model (Figure 19.6); the 100 MHz FM question; the Walter Fendt simulation and the Hertz video (extra)." },
+        sanPham: { vi: "Học sinh kể lại chuỗi tạo thành sóng bằng tiếng Anh; trả lời Hoạt động tr.84; đáp án λ = 3 m; dự đoán “E, B đồng pha” được mô phỏng xác nhận.", en: "Students retell the chain in English; answers to Activity p.84; λ = 3 m; the prediction “E and B in phase” checked in the simulation." },
+        toChuc: {
+          chuyenGiao: "GV chiếu hình chuỗi E – B (slide 10), yêu cầu kể lại cho bạn bằng tiếng Anh; chiếu mô hình (slide 11), giao Hoạt động tr.84 theo cặp; slide 12: yêu cầu dự đoán trước khi mở mô phỏng và video.",
+          thucHien: "Học sinh chơi “dây chuyền” (giơ tay đứng – dang tay ngang); dùng quy tắc bàn tay phải; tính λ = c/f; ghi dự đoán, quan sát mô phỏng (chế độ chậm) và vòng thu trong video.",
+          baoCao: "Học sinh trả lời: sóng truyền theo phương ngang; E, B ⊥ phương truyền nên là sóng ngang; lớp chọn đáp án 3 m; so sánh dự đoán với mô phỏng.",
+          ketLuan: "GV chốt các đặc điểm của sóng điện từ (Ghi nhớ slide 10, 11): sóng ngang, đồng pha, truyền trong chân không với c ≈ 3·10⁸ m/s, λ = cT = c/f, mang năng lượng, tuân theo phản xạ, khúc xạ, giao thoa, nhiễu xạ. Thiếu giờ thì bỏ slide 12 (phần thêm)."
+        } },
+      { ten: { vi: "Vận dụng mô hình: thang sóng điện từ; thông tin liên lạc vô tuyến và vai trò của AI", en: "Using the model: the spectrum; radio communication and AI" }, slide: [13, 14], tiet: 2,
+        mucTieu: { vi: "Dùng mô hình giải thích các vùng của thang sóng điện từ chỉ khác tần số (5.2.NC1b); giải thích sơ lược sự phát – thu sóng vô tuyến; nhận biết AI lọc nhiễu, tối ưu anten, điều hướng chùm sóng (mục tiêu AI, NLc, NLd).", en: "Use the model to explain that the spectrum differs only in frequency; explain sending and receiving radio waves; recognise how AI removes noise, designs antennas and steers beams." },
+        noiDung: { vi: "Thang 7 vùng sóng điện từ; anten phát – anten thu; AI trong mạng 5G; câu hỏi phản biện câu trả lời sai của chatbot về sóng 5G.", en: "The 7 parts of the spectrum; transmitting and receiving antennas; AI in 5G; judging a chatbot's wrong answer about 5G waves." },
+        sanPham: { vi: "Thứ tự 7 vùng theo tần số tăng; sơ đồ khối máy phát → sóng → máy thu; nhận xét “chatbot sai: sóng 5G là sóng điện từ”.", en: "The 7 parts in order of frequency; a block diagram transmitter → wave → receiver; the comment “the chatbot is wrong: 5G waves are electromagnetic”." },
+        toChuc: {
+          chuyenGiao: "GV giao cá nhân xếp 7 vùng theo tần số tăng (slide 13, 5 phút); giao cặp vẽ sơ đồ khối và trả lời câu hỏi về chatbot (slide 14, 6 phút).",
+          thucHien: "Học sinh xếp thứ tự, vẽ sơ đồ khối vào vở; thảo luận câu trả lời của chatbot, đối chiếu với kiến thức vừa học.",
+          baoCao: "Một học sinh đọc thứ tự bằng tiếng Anh; một cặp trình bày sơ đồ khối; lớp chọn đáp án câu hỏi chatbot.",
+          ketLuan: "GV chốt: mọi vùng là sóng điện từ, cùng tốc độ c trong chân không, chỉ khác tần số; AI hỗ trợ xử lí tín hiệu nhưng câu trả lời của AI phải được kiểm chứng."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [15, 16], tiet: 2,
+        mucTieu: { vi: "Vận dụng kiến thức làm bài tập trắc nghiệm, tính λ, f; xác định hướng E⃗, B⃗, phương truyền.", en: "Solve multiple-choice problems, find λ and f, and find the directions of E⃗, B⃗ and travel." },
+        noiDung: { vi: "4 câu trắc nghiệm (pha E – B, so sánh sóng cơ, điện từ trường, f = c/λ); trò chơi hộp quà 6 hộp.", en: "4 multiple-choice questions; the 6-box mystery game." },
+        sanPham: { vi: "Đáp án: B, B, B, C (75 MHz); lời giải các hộp quà (Tây → Đông; B⃗ hướng xuống; 0,33 m).", en: "Answers: B, B, B, C (75 MHz); box answers (west to east; B⃗ downwards; 0.33 m)." },
+        toChuc: {
+          chuyenGiao: "GV chiếu 4 câu trắc nghiệm (slide 15, 5 phút), sau đó tổ chức trò hộp quà theo 4 đội (slide 16, 5 phút).",
+          thucHien: "Học sinh làm cá nhân, giơ ngón tay chọn đáp án; các đội chọn hộp, thảo luận 15 giây, dùng quy tắc bàn tay phải.",
+          baoCao: "Học sinh giải thích đáp án bằng tiếng Anh ngắn; đội trả lời tiếng Anh được 2 điểm.",
+          ketLuan: "GV sửa lỗi thường gặp: nhầm “vuông pha” với “đồng pha”, quên đổi MHz → Hz, dùng sai thứ tự E⃗ → B⃗ trong quy tắc bàn tay phải."
+        } },
+      { ten: { vi: "Vận dụng: vì sao ở khu nhà cao tầng sóng di động yếu?", en: "Application: weak mobile signal among tall buildings" }, slide: [17, 17], tiet: 2,
+        mucTieu: { vi: "Giải thích một vấn đề thực tế của thông tin liên lạc vô tuyến bằng tính chất của sóng điện từ (hấp thụ, phản xạ, giao thoa).", en: "Explain a real radio-communication problem with wave properties (absorption, reflection, interference)." },
+        noiDung: { vi: "Bốn nguyên nhân và các giải pháp (trạm phát nhỏ, bộ khuếch đại, Wi-Fi, anten thông minh có AI).", en: "Four reasons and solutions (small base stations, boosters, Wi-Fi, smart antennas with AI)." },
+        sanPham: { vi: "Câu trả lời của học sinh; ghi chú số vạch sóng ở các vị trí trong trường (làm ở nhà).", en: "Students' answers; notes on signal bars around the school (homework)." },
+        toChuc: {
+          chuyenGiao: "GV hỏi “Trong thang máy, toà nhà cao tầng điện thoại còn mấy vạch sóng? Vì sao?” (slide 17, 3 phút).",
+          thucHien: "Học sinh thảo luận cặp 1 phút, nêu nguyên nhân bằng thuật ngữ đã học.",
+          baoCao: "Hai học sinh trả lời; lớp bổ sung.",
+          ketLuan: "GV chốt các nguyên nhân và giải pháp; giao kiểm tra số vạch sóng ở các vị trí trong trường."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [18, 21], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức; trả lời câu hỏi khởi động; giao sản phẩm số (3.1.NC1a).", en: "Sum up; answer the warm-up question; give the digital task (3.1.NC1a)." },
+        noiDung: { vi: "Trò chơi đúng/sai 6 câu; phần Ghi nhớ; quay lại dự đoán khởi động; nhiệm vụ về nhà (sơ đồ số, mở rộng mã hoá tín hiệu, ôn chương III).", en: "A 6-statement true/false game; the Remember box; back to the warm-up guess; homework (digital diagram, signal coding, review Chapter III)." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà; sơ đồ số nộp buổi sau.", en: "Game results; homework written down; digital diagrams handed in next lesson." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò đúng/sai (slide 18, 3 phút), chiếu tổng kết (slide 19), giao nhiệm vụ về nhà (slide 20).",
+          thucHien: "Học sinh giơ thẻ Đúng/Sai, sửa câu sai bằng tiếng Anh; đối chiếu dự đoán khởi động.",
+          baoCao: "Học sinh nói lại câu đúng; nhóm cho biết dự đoán ban đầu đúng/sai.",
+          ketLuan: "GV tổng kết: cái “dao động” trong sóng điện từ là điện trường và từ trường; giao bài tập SGK, SBT, sơ đồ số; dặn ôn chương III cho Bài 20; chào lớp (slide 21)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -43,7 +148,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 82, please.", "Các em mở sách trang 82."]],
       tu: [["electromagnetic field", "/ɪˌlektrəʊmæɡˈnetɪk fiːld/", "điện từ trường"], ["electromagnetic wave", "/ɪˌlektrəʊmæɡˈnetɪk weɪv/", "sóng điện từ"], ["model", "/ˈmɒdl/", "mô hình"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 24–25, lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Liên hệ giữa điện trường biến thiên và từ trường biến thiên, hoạt động năng lực số (slide 4–9). Tiết 2: II. Mô hình sóng điện từ, thang sóng, thông tin vô tuyến – AI, luyện tập, vận dụng, củng cố (slide 10–19). Bài gộp hai bộ PowerPoint: KGV (hoạt động SGK, luyện tập, vận dụng) và PPTVL 12 (ô chữ thang sóng, thí nghiệm Hình 19.1, 19.3, PHT 2, câu hỏi điện từ trường)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 24–25, lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Liên hệ giữa điện trường biến thiên và từ trường biến thiên, hoạt động năng lực số (slide 4–9). Tiết 2: II. Mô hình sóng điện từ, thang sóng, thông tin vô tuyến – AI, thí nghiệm (slide 12, phần thêm), luyện tập, vận dụng, củng cố (slide 10–21). Bài gộp hai bộ PowerPoint: KGV (hoạt động SGK, luyện tập, vận dụng) và PPTVL 12 (ô chữ thang sóng, thí nghiệm Hình 19.1, 19.3, PHT 2, câu hỏi điện từ trường)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -93,7 +198,7 @@ window.BAI_GIANG = {
         ["We will also learn how AI helps mobile networks send signals with less noise.", "Ta cũng tìm hiểu AI giúp mạng di động truyền tín hiệu ít nhiễu hơn thế nào."]
       ],
       tu: [["antenna", "/ænˈtenə/", "anten, ăng-ten"], ["noise", "/nɔɪz/", "nhiễu"], ["signal", "/ˈsɪɡnəl/", "tín hiệu"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 9 (mô phỏng 3D, 1.2.NC1b), slide 12–13 (thang sóng, thông tin vô tuyến, AI) và nhiệm vụ về nhà (slide 19, 3.1.NC1a)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 9 (mô phỏng 3D, 1.2.NC1b), slide 12 (mô phỏng sóng điện từ), slide 13–14 (thang sóng, thông tin vô tuyến, AI) và nhiệm vụ về nhà (slide 20, 3.1.NC1a)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -132,7 +237,7 @@ window.BAI_GIANG = {
           loai: "oChu",
           tuKhoa: "MAXWELL",
           hang: [
-            { dap: "MICROWAVE", vt: 0, goiY: { vi: "Sóng dùng trong lò vi sóng và Wi-Fi (9 chữ cái).", en: "The waves used in microwave ovens and Wi-Fi (9 letters)." } },
+            { dap: "MICROWAVE", vt: 0, goiY: { vi: "Sóng vô tuyến rất ngắn dùng để hâm nóng thức ăn trong lò và trong Wi-Fi (9 chữ cái).", en: "Very short radio waves that heat food in an oven and carry Wi-Fi (9 letters)." } },
             { dap: "RADIO", vt: 1, goiY: { vi: "Sóng có bước sóng từ vài mét đến hàng kilômét, dùng cho phát thanh: … waves.", en: "Waves with wavelengths from metres to kilometres, used for broadcasting: … waves." } },
             { dap: "XRAY", vt: 0, goiY: { vi: "Tia dùng chụp ảnh xương trong bệnh viện (viết liền, 4 chữ cái).", en: "The rays used to take pictures of bones in hospitals (4 letters, no hyphen)." } },
             { dap: "WAVELENGTH", vt: 0, goiY: { vi: "Bước sóng λ (tiếng Anh).", en: "λ is called the …" } },
@@ -156,7 +261,7 @@ window.BAI_GIANG = {
       hd: { vi: "Tiết 1 · I. Điện trường và từ trường biến thiên", en: "Period 1 · I. Changing electric and magnetic fields" },
       tieu: { vi: "I.1. Từ trường biến thiên và điện trường xoáy", en: "I.1. A changing magnetic field and the induced electric field" },
       khoi: [
-        { p: { vi: "Thí nghiệm (Hình 19.1): thả nam châm rơi qua ống dây kín → từ thông qua ống dây biến thiên → có **dòng điện cảm ứng**. Dòng điện chứng tỏ trong dây có một **điện trường**, đường sức là **đường cong kín** → gọi là **điện trường xoáy**.", en: "Experiment (Figure 19.1): drop a magnet through a closed coil → the flux changes → an **induced current** flows. The current shows there is an **electric field** in the wire, with **closed** field lines → an **induced (eddy) electric field**." } },
+        { p: { vi: "Thí nghiệm (Hình 19.1): thả nam châm rơi qua ống dây kín → từ thông qua ống dây biến thiên → có **dòng điện cảm ứng**. Dòng điện chứng tỏ trong dây có một **điện trường**, đường sức là **đường cong kín** → gọi là **điện trường xoáy**.", en: "Experiment (Figure 19.1): drop a magnet through a closed coil → the flux changes → an **induced current** flows. The current shows there is an **electric field** in the wire, with **closed** field lines → an **induced electric field**." } },
         { ghiNho: [{ vi: "Maxwell: Nơi nào có **từ trường biến thiên** theo thời gian thì nơi đó xuất hiện một **điện trường xoáy** (dù có dây dẫn hay không).", en: "Maxwell: Wherever there is a **changing magnetic field**, an **induced electric field** with closed lines appears (with or without a wire)." }] },
         { bang: {
           dau: [{ vi: "Hoạt động (SGK tr.82)", en: "Activity (p.82)" }, { vi: "Điện trường tĩnh", en: "Electrostatic field" }, { vi: "Điện trường xoáy", en: "Induced electric field" }],
@@ -169,7 +274,7 @@ window.BAI_GIANG = {
       ],
       giang: [
         ["When the magnet falls through the coil, a current flows. Something must push the charges: an electric field.", "Khi nam châm rơi qua ống dây, có dòng điện. Phải có thứ đẩy các điện tích: một điện trường."],
-        ["This electric field has closed field lines. We call it an induced, or eddy, electric field.", "Điện trường này có đường sức khép kín. Ta gọi là điện trường xoáy."],
+        ["This electric field has closed field lines. We call it an induced electric field.", "Điện trường này có đường sức khép kín. Ta gọi là điện trường xoáy (induced electric field)."],
         ["Maxwell said: it appears even without a wire.", "Maxwell nói: nó xuất hiện kể cả khi không có dây dẫn."]
       ],
       hoiGV: [
@@ -230,7 +335,7 @@ window.BAI_GIANG = {
           { vi: "**Maxwell:** từ trường biến thiên sinh ra điện trường biến thiên trong không gian xung quanh; ngược lại, điện trường biến thiên sinh ra từ trường biến thiên.", en: "**Maxwell:** a changing magnetic field produces a changing electric field in the space around it; a changing electric field produces a changing magnetic field." },
           { vi: "Hai trường biến thiên này cùng tồn tại, chuyển hoá lẫn nhau trong một trường thống nhất gọi là **điện từ trường**.", en: "These two changing fields exist together and turn into each other in one single field: the **electromagnetic field**." }
         ] },
-        { p: { vi: "**Hoạt động (SGK tr.83) – khác nhau cơ bản:** điện trường tĩnh, từ trường của nam châm hay dòng điện không đổi là các trường **riêng rẽ, không đổi**; điện từ trường gồm **cả hai thành phần biến thiên**, gắn bó mật thiết và **lan truyền** trong không gian theo thời gian.", en: "**Activity (p.83) – the main difference:** an electrostatic field, or the magnetic field of a magnet or a steady current, is **separate and constant**; an electromagnetic field has **both parts changing**, closely linked, and it **spreads** through space with time." } },
+        { p: { vi: "**Câu hỏi (SGK tr.83) – khác nhau cơ bản:** điện trường tĩnh, từ trường của nam châm hay dòng điện không đổi là các trường **riêng rẽ, không đổi**; điện từ trường gồm **cả hai thành phần biến thiên**, gắn bó mật thiết và **lan truyền** trong không gian theo thời gian.", en: "**Question (p.83) – the main difference:** an electrostatic field, or the magnetic field of a magnet or a steady current, is **separate and constant**; an electromagnetic field has **both parts changing**, closely linked, and it **spreads** through space with time." } },
         { hoi: {
           cau: { vi: "Ở đâu xuất hiện điện từ trường?", en: "Where is there an electromagnetic field?" },
           chon: [{ vi: "Xung quanh một điện tích đứng yên.", en: "Around a charge at rest." }, { vi: "Xung quanh một dòng điện không đổi.", en: "Around a steady current." }, { vi: "Xung quanh một nam châm đứng yên.", en: "Around a magnet at rest." }, { vi: "Xung quanh chỗ có tia lửa điện.", en: "Around an electric spark." }],
@@ -246,7 +351,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why does a radio crackle when someone switches on a light nearby?", "Vì sao đài kêu rè khi có người bật công tắc đèn gần đó?", "The small spark in the switch makes an electromagnetic field (tia lửa điện nhỏ ở công tắc sinh ra điện từ trường)."]],
       lenh: [["Complete worksheet two with your group.", "Hoàn thành phiếu học tập số 2 theo nhóm."]],
       tu: [["spark", "/spɑːk/", "tia lửa điện"], ["crackle", "/ˈkrækl/", "tiếng rè, lách tách"]],
-      meo: "Theo PowerPoint PPTVL 12 (PHT số 2, mục I.3, Hình 19.4; câu luyện tập 4 – tia lửa điện) và KGV (Hoạt động SGK tr.83 và Kết luận 3)."
+      meo: "Theo PowerPoint PPTVL 12 (PHT số 2, mục I.3, Hình 19.4; câu luyện tập 4 – tia lửa điện) và KGV (Câu hỏi SGK tr.83 và Kết luận 3)."
     },
 
     /* ===== 9. Năng lực số 1.2 ===== */
@@ -256,7 +361,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Hoạt động số: đánh giá dữ liệu từ mô phỏng 3D", en: "Digital task: judge data from a 3D simulation" },
       khoi: [
         { ds: [
-          { vi: "**Bước 1 (1.2.NC1b, NLc):** tìm mô phỏng “PhET Radio Waves & Electromagnetic Fields” hoặc “electromagnetic wave 3D simulation”. Ghi rõ nguồn; ưu tiên trang của trường đại học, tổ chức giáo dục.", en: "**Step 1 (1.2.NC1b, NLc):** find the simulation “PhET Radio Waves & Electromagnetic Fields” or an “electromagnetic wave 3D simulation”. Note the source; choose sites of universities or education groups." },
+          { vi: "**Bước 1 (1.2.NC1b, NLc):** tìm mô phỏng “electromagnetic wave simulation” (ví dụ “Electromagnetic Wave” của Walter Fendt ở slide 12). Ghi rõ nguồn; ưu tiên trang của trường đại học, tổ chức giáo dục.", en: "**Step 1 (1.2.NC1b, NLc):** search for an “electromagnetic wave simulation” (for example Walter Fendt’s “Electromagnetic Wave”, slide 12). Note the source; choose sites of universities or education groups." },
           { vi: "**Bước 2:** cho điện tích ở anten phát dao động; quan sát E⃗ lan ra xa; bật hiển thị B⃗ (nếu có).", en: "**Step 2:** make the charge in the transmitting antenna oscillate; watch E⃗ spread out; turn on B⃗ (if the simulation has it)." },
           { vi: "**Bước 3 – đánh giá:** điền bảng: E⃗ và B⃗ có vuông góc nhau không? Có vuông góc với phương truyền không? Có cùng đạt cực đại (đồng pha) không? Hình 3D có điểm nào **khác thực tế** (màu, mũi tên, tốc độ bị làm chậm…)?", en: "**Step 3 – judge:** fill in a table: Are E⃗ and B⃗ perpendicular? Are they perpendicular to the direction of travel? Do they reach their maximum together (in phase)? How is the 3D picture **not like reality** (colours, arrows, slowed-down speed…)?" }
         ], so: true },
@@ -273,7 +378,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs: one controls the simulation, one fills in the table.", "Làm theo cặp: một bạn điều khiển mô phỏng, một bạn điền bảng."]],
       tu: [["oscillate", "/ˈɒsɪleɪt/", "dao động"], ["transmitting antenna", "/trænzˈmɪtɪŋ ænˈtenə/", "anten phát"], ["reliable", "/rɪˈlaɪəbl/", "đáng tin cậy"]],
-      meo: "Hoạt động cho năng lực số 1.2.NC1b và NLc (Phụ lục I/III). Trang không nhúng liên kết ngoài – học sinh tự tìm theo từ khoá. Mô phỏng PhET tính theo định luật vật lí, không phải AI. Hết tiết 1; nếu thiếu thời gian, làm bước 2–3 ở nhà."
+      meo: "Hoạt động cho năng lực số 1.2.NC1b và NLc (Phụ lục I/III). Học sinh tự tìm theo từ khoá (rèn kĩ năng tìm, lọc nguồn); GV có sẵn liên kết mô phỏng ở slide 12. Mô phỏng PhET “Radio Waves & Electromagnetic Fields” là bản Java cũ, trình duyệt không chạy được → dùng mô phỏng HTML5 của Walter Fendt. Mô phỏng tính theo định luật vật lí, không phải AI. Hết tiết 1; nếu thiếu thời gian, làm bước 2–3 ở nhà."
     },
 
     /* ===== 10. II.1 Sự tạo thành ===== */
@@ -293,7 +398,10 @@ window.BAI_GIANG = {
         ["It makes a changing magnetic field next to it. That magnetic field makes a new electric field a bit further away.", "Nó sinh ra từ trường biến thiên bên cạnh. Từ trường đó lại sinh ra điện trường mới ở xa hơn một chút."],
         ["The fields keep making each other, so the wave travels. It does not need any medium.", "Các trường cứ sinh ra nhau nên sóng lan truyền. Nó không cần môi trường."]
       ],
-      hoiGV: [["Why can an electromagnetic wave travel through a vacuum?", "Vì sao sóng điện từ truyền được trong chân không?", "The fields produce each other; no particles of a medium are needed (các trường tự sinh ra nhau, không cần phần tử môi trường)."]],
+      hoiGV: [
+        ["Why can an electromagnetic wave travel through a vacuum?", "Vì sao sóng điện từ truyền được trong chân không?", "The fields produce each other; no particles of a medium are needed (các trường tự sinh ra nhau, không cần phần tử môi trường)."],
+        ["Activity p.84: in which direction does the wave travel in the picture?", "Hoạt động SGK tr.84: trong hình, sóng điện từ truyền theo phương nào?", "Horizontally, along the chain E₁ → B₁ → E₂ → … (theo phương ngang, dọc theo chuỗi)."]
+      ],
       lenh: [["Retell the chain E₁ → B₁ → E₂ → B₂ to your partner in English.", "Kể lại chuỗi E₁ → B₁ → E₂ → B₂ cho bạn bên cạnh bằng tiếng Anh."]],
       tu: [["chain", "/tʃeɪn/", "chuỗi"], ["spread", "/spred/", "lan ra"], ["travel", "/ˈtrævl/", "truyền đi"]],
       meo: "Theo PowerPoint PPTVL 12, mục II.1 (Hình 19.5, kết luận) và KGV (câu hỏi “Nêu mô hình sóng điện từ”, Kết luận 1). Trò chơi “dây chuyền”: học sinh đứng thành hàng, lần lượt giơ tay đứng (E) rồi dang tay ngang (B) để minh hoạ sự lan truyền."
@@ -330,6 +438,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["What is the main difference between an electromagnetic wave and a mechanical wave?", "Sóng điện từ khác sóng cơ ở điểm cơ bản nào?", "It can travel through a vacuum; a mechanical wave cannot (truyền được trong chân không)."],
+        ["Activity p.84: use the model to show that the wave is transverse and can travel in a vacuum.", "Hoạt động SGK tr.84: dựa vào mô hình, chứng tỏ sóng điện từ là sóng ngang và truyền được trong chân không.", "E and B are both perpendicular to the direction of travel → transverse; the fields produce each other, so no medium is needed (E, B ⊥ phương truyền → sóng ngang; các trường tự sinh ra nhau nên không cần môi trường)."],
         ["If the frequency doubles, what happens to the wavelength in a vacuum?", "Nếu tần số tăng gấp đôi, bước sóng trong chân không thay đổi thế nào?", "It halves, because c stays the same (giảm một nửa)."]
       ],
       lenh: [["Use your right hand: fingers along E, bend them to B, your thumb shows the direction of travel.", "Dùng bàn tay phải: các ngón theo E, khum về phía B, ngón cái chỉ phương truyền."]],
@@ -337,7 +446,63 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV (Hình 19.6, câu hỏi 2–3, sóng điện từ khác sóng cơ, Kết luận 2) và PPTVL 12 (đặc điểm, λ = cT). Quy tắc bàn tay phải (E → B, ngón cái chỉ v) là cách nhớ hướng của tích E⃗ × B⃗ – dùng cho câu hướng truyền sóng ở phần luyện tập. Ví dụ FM 100 MHz lấy từ trang bài học vl12-b19."
     },
 
-    /* ===== 12. Thang sóng ===== */
+    /* ===== 12. Thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment" },
+      tieu: { vi: "Quan sát mô hình sóng điện từ: mô phỏng và thí nghiệm Hertz", en: "See the electromagnetic wave model: a simulation and Hertz's experiment" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Sóng điện từ (mô phỏng HTML5 của Walter Fendt)", en: "Electromagnetic Wave (Walter Fendt HTML5 simulation)" },
+              url: "https://www.walter-fendt.de/html5/phen/electromagneticwave_en.htm",
+              nguon: "walter-fendt.de – Walter Fendt, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề “Electromagnetic Wave”, tác giả Walter Fendt; trang mô tả vectơ điện trường màu đỏ song song trục y, vectơ từ trường màu xanh song song trục z",
+              ds: [
+                { vi: "Mở mô phỏng (tab mới), bấm Start; bật chế độ chậm (Slow motion) nếu có.", en: "Open the simulation (new tab) and press Start; turn on slow motion if it is offered." },
+                { vi: "Dự đoán trước: E⃗ (đỏ) và B⃗ (xanh) có cùng đạt cực đại không? Chúng hợp với phương truyền (trục x) góc bao nhiêu?", en: "Predict first: do E⃗ (red) and B⃗ (blue) reach their maximum together? What angle do they make with the direction of travel (the x-axis)?" },
+                { vi: "Quan sát: E⃗ theo trục y, B⃗ theo trục z, cùng cực đại, cùng bằng 0 → đồng pha, sóng ngang.", en: "Observe: E⃗ along y, B⃗ along z; they are maximum together and zero together → in phase, transverse." },
+                { vi: "Kết luận: kiểm tra lại quy tắc bàn tay phải (E⃗ → B⃗, ngón cái chỉ phương truyền).", en: "Conclude: check the right-hand rule again (E⃗ → B⃗, thumb = direction of travel)." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Thí nghiệm Hertz: máy phát tia lửa điện và vòng thu", en: "Hertz's spark-gap apparatus (real demonstration)" },
+              yt: "fseY0rgSpWM",
+              nguon: "YouTube – kênh Bruce Dickie (thí nghiệm biểu diễn vật lí), miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “(402-14S) Hertz's Spark Gap Apparatus”, tác giả Bruce Dickie",
+              ghi: { vi: "Thầy/cô xem trước video để chọn đoạn chiếu.", en: "Watch the video before class to choose the part to show." },
+              ds: [
+                { vi: "Hỏi trước khi xem: tia lửa điện ở máy phát tạo ra gì quanh nó? (điện từ trường biến thiên rất nhanh).", en: "Ask before watching: what does the spark at the transmitter produce around it? (a quickly changing electromagnetic field)." },
+                { vi: "Quan sát khe hở nhỏ ở vòng thu đặt cách xa: có tia lửa nhỏ dù không có dây nối.", en: "Watch the small gap in the receiver loop far away: a tiny spark appears with no wire between them." },
+                { vi: "Kết luận: sóng điện từ truyền năng lượng qua không gian (Hertz, cuối thập niên 1880, kiểm chứng thuyết Maxwell).", en: "Conclude: electromagnetic waves carry energy through space (Hertz, late 1880s, confirming Maxwell's theory)." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's see the electromagnetic wave model in a simulation.", "Cùng xem mô hình sóng điện từ trong một mô phỏng."],
+        ["The red arrows show the electric field and the blue arrows show the magnetic field.", "Mũi tên đỏ biểu diễn điện trường, mũi tên xanh biểu diễn từ trường."],
+        ["Look: they are at right angles and they reach their maximum at the same time.", "Quan sát: chúng vuông góc với nhau và cùng đạt cực đại một lúc."],
+        ["In the real experiment, a spark at the transmitter makes a tiny spark in the receiver, with no wire between them.", "Trong thí nghiệm thật, tia lửa điện ở máy phát làm xuất hiện tia lửa nhỏ ở vòng thu, dù không có dây nối."]
+      ],
+      hoiGV: [
+        ["Are E and B in phase in the simulation?", "Trong mô phỏng, E và B có đồng pha không?", "Yes – they are maximum together and zero together (có, cùng cực đại, cùng bằng 0)."],
+        ["How does the energy get from the transmitter to the receiver loop?", "Năng lượng đi từ máy phát đến vòng thu bằng cách nào?", "By an electromagnetic wave travelling through space (nhờ sóng điện từ lan truyền trong không gian)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch the receiver loop carefully.", "Quan sát kĩ vòng thu."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["spark gap", "/spɑːk ɡæp/", "khe phóng tia lửa điện"], ["receiver loop", "/rɪˈsiːvə luːp/", "vòng dây thu"], ["slow motion", "/sləʊ ˈməʊʃn/", "chuyển động chậm"]],
+      meo: "Slide thêm (phụ lục: mô tả mô hình sóng điện từ; năng lực số 1.2.NC1b – đánh giá dữ liệu từ mô phỏng). Cần mạng: mô phỏng Walter Fendt mở ở tab mới (không nhúng được), video mở ngay trên slide. Không có mạng: dùng hình slide 11 và trò chơi “dây chuyền” ở slide 10. Mô phỏng chỉ là mô hình: tốc độ bị làm chậm, mũi tên chỉ biểu diễn độ lớn và hướng của trường (nối với bước 3 ở slide 9). Video là thí nghiệm biểu diễn của trường đại học; chưa xem được nội dung chi tiết, thầy/cô xem trước để chọn đoạn.",
+      them: true
+    },
+
+    /* ===== 13. Thang sóng ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · II. Mô hình sóng điện từ", en: "Period 2 · II. The electromagnetic wave model" },
@@ -364,7 +529,7 @@ window.BAI_GIANG = {
       meo: "Theo phụ lục: “vận dụng mô hình để giải thích sự tạo thành và lan truyền của các sóng điện từ trong thang sóng điện từ” (năng lực số 5.2.NC1b); ôn thang sóng ở Vật lí 11. Chỉ ghi số liệu chắc chắn (ánh sáng nhìn thấy khoảng 380–760 nm); thầy có thể bổ sung bảng bước sóng theo SGK Vật lí 11."
     },
 
-    /* ===== 13. Thông tin vô tuyến & AI ===== */
+    /* ===== 14. Thông tin vô tuyến & AI ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · Thông tin vô tuyến · AI", en: "Period 2 · Radio communication · AI" },
@@ -402,7 +567,7 @@ window.BAI_GIANG = {
       meo: "Theo phụ lục: năng lực “giải thích một số vấn đề thực tế về truyền thông tin liên lạc vô tuyến”, mục tiêu AI và khung 3439 NLc, NLd. Nội dung ở mức sơ lược (biến điệu, mạch chọn sóng không thuộc chương trình 12 KNTT – không đi sâu). PowerPoint PPTVL 12 giao về nhà “tìm hiểu cách mã hoá tín hiệu để truyền dữ liệu trong truyền thông không dây” – đưa vào slide về nhà."
     },
 
-    /* ===== 14. Luyện tập: trắc nghiệm ===== */
+    /* ===== 15. Luyện tập: trắc nghiệm ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · Luyện tập · Exercises", en: "Period 2 · Exercises" },
@@ -440,7 +605,7 @@ window.BAI_GIANG = {
       meo: "Câu 1, 2, 4 theo PowerPoint KGV (câu 2, 3, 4) – câu 1 đã SỬA đáp án (KGV ghi “vuông pha” là sai, đúng là đồng pha). Câu 3 theo PowerPoint PPTVL 12 (câu 2). Đã tính lại f = 75 MHz."
     },
 
-    /* ===== 15. Luyện tập: hộp quà ===== */
+    /* ===== 16. Luyện tập: hộp quà ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · Luyện tập · Exercises", en: "Period 2 · Exercises" },
@@ -476,7 +641,7 @@ window.BAI_GIANG = {
       meo: "Hộp 1 theo PowerPoint KGV câu 1 (đáp án D – Tây sang Đông, đã kiểm tra bằng E⃗ × B⃗: Bắc × Lên = Đông). Hộp 2 theo PPTVL 12 câu 1. Hộp 4 theo KGV câu 5, viết lại theo B₀ vì số liệu gốc (E₀ = 10 V/m, B₀ = 0,15 T) không thực tế; kết quả gốc 0,06 T = 0,4·0,15 T, hướng xuống – khớp. Hộp 6: tính lại 3·10⁸/9·10⁸ = 0,333 m."
     },
 
-    /* ===== 16. Vận dụng ===== */
+    /* ===== 17. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 2 · Vận dụng · Application", en: "Period 2 · Application" },
@@ -500,7 +665,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, phần Vận dụng (khoảng cách, vật liệu cản sóng, sự triệt tiêu tín hiệu, cạnh tranh tài nguyên sóng, hạ tầng hạn chế) – diễn đạt lại cho đúng thuật ngữ (giao thoa)."
     },
 
-    /* ===== 17. Củng cố: đúng/sai ===== */
+    /* ===== 18. Củng cố: đúng/sai ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 2 · Củng cố · Review", en: "Period 2 · Review" },
@@ -525,7 +690,7 @@ window.BAI_GIANG = {
       meo: "Trò chơi củng cố theo kết cấu bài; nội dung tổng hợp từ các câu luyện tập của hai bộ PowerPoint (PPTVL câu 3: “điện trường và từ trường không đổi có đường sức khép kín” là phát biểu sai)."
     },
 
-    /* ===== 18. Tổng kết ===== */
+    /* ===== 19. Tổng kết ===== */
     {
       phut: 1,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -545,7 +710,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint PPTVL 12, slide “Củng cố” (sơ đồ các mục I.1–I.3, II.1–II.2) và các phần Kết luận của KGV. Quay lại dự đoán ở slide khởi động."
     },
 
-    /* ===== 19. Về nhà ===== */
+    /* ===== 20. Về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="330" fill="#ffffff"/>
+<text x="400" y="30" font-size="18" fill="#14263a" text-anchor="middle" font-weight="bold">What happens inside the nucleus? · Bên trong hạt nhân</text>
+<rect x="20" y="50" width="370" height="200" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="205" y="78" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">β⁻ decay</text>
+<circle cx="70" cy="150" r="22" fill="#64748b"/><text x="70" y="156" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">n</text>
+<line x1="98" y1="150" x2="150" y2="150" stroke="#14263a" stroke-width="3"/><polygon points="164,150 148,142 148,158" fill="#14263a"/>
+<circle cx="195" cy="150" r="22" fill="#dc2626"/><text x="195" y="156" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">p</text>
+<text x="232" y="157" font-size="20" fill="#14263a" text-anchor="middle">+</text>
+<circle cx="268" cy="150" r="12" fill="#1d4ed8"/><text x="268" y="185" font-size="15" fill="#1d4ed8" text-anchor="middle">e⁻</text>
+<text x="300" y="157" font-size="20" fill="#14263a" text-anchor="middle">+</text>
+<text x="340" y="157" font-size="20" fill="#14263a" text-anchor="middle">ν</text><line x1="334" y1="138" x2="347" y2="138" stroke="#14263a" stroke-width="2"/>
+<text x="205" y="225" font-size="16" fill="#14263a" text-anchor="middle">Z + 1, A unchanged · Z tăng 1</text>
+<rect x="410" y="50" width="370" height="200" rx="12" fill="#fff7ed" stroke="#b45309" stroke-width="2"/>
+<text x="595" y="78" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">β⁺ decay</text>
+<circle cx="460" cy="150" r="22" fill="#dc2626"/><text x="460" y="156" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">p</text>
+<line x1="488" y1="150" x2="540" y2="150" stroke="#14263a" stroke-width="3"/><polygon points="554,150 538,142 538,158" fill="#14263a"/>
+<circle cx="585" cy="150" r="22" fill="#64748b"/><text x="585" y="156" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">n</text>
+<text x="622" y="157" font-size="20" fill="#14263a" text-anchor="middle">+</text>
+<circle cx="658" cy="150" r="12" fill="#b45309"/><text x="658" y="185" font-size="15" fill="#b45309" text-anchor="middle">e⁺</text>
+<text x="690" y="157" font-size="20" fill="#14263a" text-anchor="middle">+</text>
+<text x="730" y="157" font-size="20" fill="#14263a" text-anchor="middle">ν</text>
+<text x="595" y="225" font-size="16" fill="#14263a" text-anchor="middle">Z − 1, A unchanged · Z giảm 1</text>
+<text x="400" y="290" font-size="16" fill="#14263a" text-anchor="middle">e⁻: electron · e⁺: positron · ν: neutrino · ν with a bar: antineutrino</text>
+<text x="400" y="315" font-size="15" fill="#0b7a75" text-anchor="middle">The electron or positron is created in the decay; it was not inside the nucleus before.</text>
+</svg>

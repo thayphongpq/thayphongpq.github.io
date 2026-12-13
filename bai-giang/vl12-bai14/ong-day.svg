@@ -68,5 +68,5 @@
 <text x="560.0" y="188.0" font-size="28" fill="#b91c1c" text-anchor="start" font-weight="700">N</text>
 <text x="240.0" y="188.0" font-size="28" fill="#1d4ed8" text-anchor="end" font-weight="700">S</text>
 <rect x="185" y="368" width="430" height="32" rx="0" fill="#ffffff" stroke="none" stroke-width="2" />
-<text x="400.0" y="390.0" font-size="16" fill="#14263a" text-anchor="middle">⊙ current out of page · ⊗ current into page</text>
+<circle cx="232" cy="385" r="8" fill="#ffffff" stroke="#b45309" stroke-width="2"/><circle cx="232" cy="385" r="2.5" fill="#b45309"/><text x="246" y="390" font-size="16" fill="#14263a">current out of page</text><circle cx="432" cy="385" r="8" fill="#ffffff" stroke="#b45309" stroke-width="2"/><line x1="426.5" y1="379.5" x2="437.5" y2="390.5" stroke="#b45309" stroke-width="2"/><line x1="437.5" y1="379.5" x2="426.5" y2="390.5" stroke="#b45309" stroke-width="2"/><text x="446" y="390" font-size="16" fill="#14263a">current into page</text>
 </svg>

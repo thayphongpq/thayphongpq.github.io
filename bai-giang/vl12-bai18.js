@@ -20,11 +20,113 @@
    - Bỏ tên/số điện thoại tác giả, quảng cáo bản quyền trong các tệp PowerPoint; không dùng video (KGV, PPTVL dùng video ghi ta điện).
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm. Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm. Liên kết ngoài chỉ có ở khối thiNghiem (slide 11).
+   Rà soát 13/12/2026: đối chiếu SGK KNTT Bài 18 tr78–80 (CHMĐ tr78; HĐ1, HĐ2 tr78; Câu hỏi tr79, Hình 18.4; HĐ tr80; Câu hỏi tr80), ghi
+     nguồn vào meo slide 4, 6–9, 15; tính lại các ví dụ (11 V; 1 000 vòng; N₁ = 1 170 vòng – đúng); sửa hình bep-tu-phanh (kí hiệu vectơ lỗi,
+     nhãn chồng mũi tên), ghi-ta-dien (chữ tràn lề); thêm hình la-thep-ghep.svg (slide 6); sửa lệnh “chạm thử mặt kính” thành lời nhắc an toàn;
+     thêm slide 11 thí nghiệm (PhET màn hình Transformer + video 0b0V0impJ_E “Faraday's Law Demo: Eddy Pendulum” – kênh Physics Demos, them);
+     thêm khbd 8 hoạt động (slide 1–19, 45 phút + 6 phút phần thêm); đánh lại số slide. Thầy xem lại: tên nút màn hình Transformer của PhET; đoạn video cần chiếu. */
 window.BAI_GIANG = {
   ma: "vl12-bai18",
   tomTat: "../#/bai/bai-18-ung-dung-hien-tuong-cam-ung-dien-tu",
   tieuDe: { vi: "Bài 18. Ứng dụng hiện tượng cảm ứng điện từ", en: "Lesson 18. Applications of electromagnetic induction" },
+
+  khbd: {
+    thoiLuong: "1 tiết (45 phút) · tuần 24 theo kế hoạch giáo dục (slide 11 góc thí nghiệm là phần thêm, 6 phút)",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng PhET và video ở slide 11.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video on slide 11." },
+        { vi: "Phiếu học tập số 1 (sạc không dây: đã biết – muốn biết), số 2 (máy biến áp, câu 1–5), số 3 (đàn ghi ta điện, câu 1–6).", en: "Worksheet 1 (wireless charging: know – want to know), Worksheet 2 (transformers, questions 1–5), Worksheet 3 (the electric guitar, questions 1–6)." },
+        { vi: "Vật thật nếu có: một bộ sạc không dây và điện thoại, một máy biến áp học tập (hoặc biến áp nguồn tháo vỏ), một nồi đáy nhiễm từ và một nồi nhôm/thuỷ tinh để so sánh; bộ thẻ “dùng / không dùng cảm ứng điện từ”.", en: "Real objects if available: a wireless charger and a phone, a school transformer (or an opened power adapter), a magnetic-base pot and an aluminium or glass pot; a set of “uses / does not use induction” cards." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức) Bài 18 tr78–80, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, Lesson 18, pages 78–80; notebook; calculator." },
+        { vi: "Ôn Bài 16, 17 (từ thông, định luật Faraday, định luật Lenz, dòng điện xoay chiều, an toàn điện); mỗi nhóm một điện thoại có mạng cho hoạt động tìm kiếm.", en: "Review Lessons 16 and 17 (flux, Faraday's law, Lenz's law, AC, electrical safety); one phone with Internet per group for the search task." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI, câu hỏi sạc không dây, ô chữ FARADAY", en: "Warm-up: objectives, digital skills and AI, the wireless-charger question, the FARADAY crossword" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Nêu được mục tiêu bài; gợi nhớ từ thông, cảm ứng điện từ (Bài 16); đặt vấn đề: sạc không dây truyền điện dựa trên hiện tượng nào (câu hỏi mở đầu SGK tr78).", en: "Know the objectives; recall flux and electromagnetic induction; ask what phenomenon a wireless charger uses (textbook opening question, page 78)." },
+        noiDung: { vi: "Mục tiêu theo Phụ lục I; bảng năng lực số và AI; Phiếu học tập số 1 (đã biết – muốn biết); ô chữ 7 hàng, từ khoá FARADAY.", en: "Objectives; the digital skills and AI table; Worksheet 1; a 7-row crossword with the keyword FARADAY." },
+        sanPham: { vi: "Phiếu học tập số 1 của nhóm; các từ FLUX, TRANSFORMER, COPPER, TESLA, INDUCTION, MAGNET, EDDY và từ khoá FARADAY; dự đoán ban đầu về sạc không dây.", en: "Each group's Worksheet 1; the crossword answers and the keyword FARADAY; a first guess about wireless chargers." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, đọc mục tiêu và bảng năng lực số – AI (slide 1–3, 3 phút). Slide 4: cho học sinh xem một sạc không dây (vật thật hoặc hình), hỏi “How does the energy get into the phone?”, giao Phiếu học tập số 1 theo nhóm 4 trong 2 phút. Slide 5: chia lớp 4 đội, phổ biến luật ô chữ: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+          thucHien: "Nhóm ghi điều đã biết, điều muốn biết về sạc không dây; trả lời câu “Does it work with a direct current?” bằng dự đoán. Các đội chọn hàng ô chữ, thảo luận 15 giây, trả lời và đánh vần từ bằng tiếng Anh.",
+          baoCao: "Đại diện 1–2 nhóm đọc phiếu; GV ghi các câu hỏi “muốn biết” lên góc bảng. Đội trả lời đúng được mở hàng, cộng điểm; đội đoán đúng FARADAY được thưởng.",
+          ketLuan: "GV chốt: từ khoá FARADAY – người phát hiện hiện tượng cảm ứng điện từ; sạc không dây, máy biến áp, đàn ghi ta điện, bếp từ đều dựa trên hiện tượng này. Giữ phiếu số 1 để quay lại ở slide 17."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Máy biến áp (cấu tạo, nguyên tắc, công thức) và sạc điện thoại không dây", en: "Transformers: structure, how they work, the equation; wireless phone chargers" }, slide: [6, 8], tiet: 1,
+        mucTieu: { vi: "Mô tả được cấu tạo máy biến áp; giải thích được vì sao có điện áp u₂ ở cuộn thứ cấp (HĐ2 tr78); chứng minh được U₁/U₂ = N₁/N₂ từ định luật Faraday (HĐ1 tr78); phân biệt máy tăng áp, hạ áp; giải thích sạc không dây.", en: "Describe a transformer; explain why there is a voltage u₂ across the secondary coil; derive U₁/U₂ = N₁/N₂ from Faraday's law; tell step-up from step-down; explain a wireless charger." },
+        noiDung: { vi: "Lõi kín ghép lá thép mỏng cách điện, cuộn sơ cấp, thứ cấp; sơ đồ nguyên tắc; e₁/e₂ = N₁/N₂, U₁/U₂ = N₁/N₂; ví dụ 220 V → 11 V; câu hỏi nhanh 1 000 vòng; truyền tải điện; sạc không dây như máy biến áp không có lõi chung (Hình 18.2, 18.3).", en: "A closed laminated core, primary and secondary coils; how it works; e₁/e₂ = N₁/N₂ and U₁/U₂ = N₁/N₂; example 220 V → 11 V; quick question 1 000 turns; power transmission; a wireless charger as a transformer without a shared core." },
+        sanPham: { vi: "Phiếu học tập số 2 (câu 1–5) hoàn chỉnh; chứng minh công thức trong vở; đáp số U₂ = 11 V, N₁ = 1 000 vòng; câu trả lời cho câu hỏi khởi động (sạc không dây dựa trên cảm ứng điện từ, cần dòng xoay chiều).", en: "Completed Worksheet 2 (questions 1–5); the derivation in notebooks; answers U₂ = 11 V and N₁ = 1 000 turns; the answer to the warm-up question." },
+        toChuc: {
+          chuyenGiao: "GV đặt vấn đề truyền tải điện đi xa cần thay đổi điện áp; chiếu Hình máy biến áp và hình lõi lá thép (slide 6), giao nhóm làm Phiếu học tập số 2 câu 1–4 trong 3 phút: “Work in groups and complete worksheet two, questions one to four.” Slide 7: giao câu 5 – chứng minh công thức từ e = −NΔΦ/Δt, rồi câu hỏi nhanh. Slide 8: “Check your answer in worksheet one.”",
+          thucHien: "Nhóm đọc SGK tr78, quan sát hình, điền phiếu; cá nhân chứng minh công thức (gợi ý: từ thông qua mỗi vòng của hai cuộn như nhau), tính ví dụ và chọn đáp án câu hỏi nhanh; quan sát sơ đồ sạc không dây, đối chiếu với phiếu số 1. GV đi quanh lớp, hỏi “Why is the core made of thin sheets?”.",
+          baoCao: "Đại diện một nhóm trình bày cấu tạo và nguyên tắc; một học sinh lên bảng chứng minh U₁/U₂ = N₁/N₂; lớp giơ tay chọn đáp án; học sinh trả lời bằng tiếng Anh ngắn “A step-down transformer”, “Electromagnetic induction”.",
+          ketLuan: "GV chốt: máy biến áp hoạt động dựa trên cảm ứng điện từ, chỉ hoạt động với dòng xoay chiều; U₁/U₂ = N₁/N₂ (điện áp hiệu dụng, máy lí tưởng); N₂ > N₁ tăng áp, N₂ < N₁ hạ áp; sạc không dây: cuộn trong đế (sơ cấp) – cuộn trong điện thoại (thứ cấp), phải đặt sát, thẳng nhau. Học sinh ghi phần Ghi nhớ."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Đàn ghi ta điện", en: "The electric guitar" }, slide: [9, 9], tiet: 1,
+        mucTieu: { vi: "Giải thích được nguyên tắc hoạt động của đàn ghi ta điện; trả lời được câu hỏi tr79 (Hình 18.4) và ba câu hoạt động tr80.", en: "Explain how an electric guitar works; answer the textbook questions on pages 79 and 80." },
+        noiDung: { vi: "Dây thép bị từ hoá, cuộn cảm ứng quanh nam châm vĩnh cửu; dây dao động → từ thông biến thiên → dòng cảm ứng cùng tần số → máy tăng âm → loa; vì sao dây bằng thép, không cần hộp cộng hưởng, gảy mạnh thì to hơn (|e| = |ΔΦ/Δt|).", en: "The magnetised steel string and the pickup coil around a permanent magnet; vibration → changing flux → an induced current at the same frequency → amplifier → loudspeaker; why steel strings, why no sound box, why plucking harder is louder." },
+        sanPham: { vi: "Phiếu học tập số 3 (câu 4–6) có câu trả lời đúng; sơ đồ chuỗi hoạt động của đàn trong vở.", en: "Worksheet 3 (questions 4–6) answered correctly; the chain of how the guitar works in notebooks." },
+        toChuc: {
+          chuyenGiao: "GV hỏi “An electric guitar has no sound box. So how do we hear it?”; chiếu hình cuộn cảm ứng dưới dây đàn; giao cặp đôi trả lời Phiếu học tập số 3 câu 4–6 trong 2 phút.",
+          thucHien: "Học sinh đọc SGK tr79–80, quan sát hình, thảo luận cặp; dùng công thức e = −NΔΦ/Δt để giải thích độ to.",
+          baoCao: "Ba cặp lần lượt trả lời ba câu (dây thép – từ hoá được; âm phát ra từ loa; gảy mạnh – biên độ lớn – |e| lớn); lớp bổ sung.",
+          ketLuan: "GV chốt chuỗi: dây thép bị từ hoá dao động → từ thông qua cuộn cảm ứng biến thiên tuần hoàn → dòng điện cảm ứng cùng tần số → máy tăng âm → loa. Nếu có đàn ghi ta điện thật, gảy thử cho lớp nghe."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Dòng điện Foucault – bếp từ, phanh điện từ (có thí nghiệm mô phỏng và video)", en: "Eddy currents: induction cookers and eddy-current brakes (with a simulation and a video)" }, slide: [10, 11], tiet: 1,
+        mucTieu: { vi: "Giải thích được bếp từ, phanh từ tính và vì sao lõi máy biến áp ghép lá thép mỏng (yêu cầu cần đạt Phụ lục I); kiểm chứng máy biến áp chỉ hoạt động với dòng xoay chiều.", en: "Explain induction cookers, eddy-current brakes and laminated cores; check that a transformer works only with AC." },
+        noiDung: { vi: "Định nghĩa dòng điện Foucault; bếp từ (dòng xoay chiều tần số cao, đáy nồi nhiễm từ nóng lên); phanh điện từ (định luật Lenz); bảng có lợi – có hại; mô phỏng PhET màn hình Transformer; video con lắc tấm nhôm qua nam châm.", en: "Eddy currents; the induction cooker; the eddy-current brake (Lenz's law); useful and harmful effects; the PhET Transformer screen; a video of an aluminium pendulum through a magnet." },
+        sanPham: { vi: "Bảng có lợi – có hại trong vở; câu trả lời “nồi thuỷ tinh không dùng được vì không dẫn điện”; dự đoán và kết luận ghi lại khi xem mô phỏng, video.", en: "The useful/harmful table in notebooks; the answer about glass pots; predictions and conclusions from the simulation and the video." },
+        toChuc: {
+          chuyenGiao: "GV nêu định nghĩa dòng điện Foucault, chiếu hình bếp từ và phanh điện từ (slide 10), hỏi “Why can't we use a glass pot on an induction cooker?”. Slide 11 (phần thêm, 6 phút, cần mạng): yêu cầu học sinh ghi dự đoán trước – “Make a prediction first. Write it down.” – rồi GV chạy mô phỏng (pin → nguồn xoay chiều, đổi số vòng, kéo xa hai cuộn) và chiếu video.",
+          thucHien: "Học sinh quan sát hình, đọc bảng, thảo luận cặp các câu hỏi; ghi dự đoán (đèn có sáng với pin để yên không? tấm nhôm dừng nhanh hay chậm?), quan sát mô phỏng và video, so sánh với dự đoán.",
+          baoCao: "Học sinh trả lời: thuỷ tinh không dẫn điện nên không có dòng Foucault; lõi lá mỏng cản đường đi của dòng Foucault; đèn chỉ sáng khi từ thông biến thiên; tấm nhôm dừng nhanh do lực cản theo định luật Lenz.",
+          ketLuan: "GV chốt: dòng điện Foucault có lợi (bếp từ, lò cảm ứng, phanh điện từ) và có hại (nóng lõi máy, hao phí) – hạn chế bằng lõi ghép lá thép mỏng cách điện. Nhắc an toàn: không chạm mặt kính ngay sau khi nấu. Thiếu giờ hoặc không có mạng: bỏ slide 11."
+        } },
+      { ten: { vi: "Hình thành kiến thức IV và Năng lực số – AI: an toàn điện, tìm nguồn tin cậy, lưới điện thông minh", en: "Electrical safety; digital skills and AI: reliable sources and smart grids" }, slide: [12, 13], tiet: 1,
+        mucTieu: { vi: "Nhận thức được tầm quan trọng của quy tắc an toàn khi dùng dòng điện xoay chiều; tìm kiếm, lọc thông tin tin cậy (1.1.NC1b); phân tích vai trò của hệ thống quản lí năng lượng có AI (NLa) và đạo đức dữ liệu điện (NLb).", en: "Understand AC safety rules; search for and filter reliable information; analyse AI energy-management systems and data ethics in smart grids." },
+        noiDung: { vi: "Bốn quy tắc an toàn gắn với bếp từ, sạc, trạm biến áp; tìm kiếm bằng từ khoá tiếng Anh, đối chiếu 2 nguồn; bếp từ, trạm biến áp thông minh; dữ liệu công tơ điện tử và quyền riêng tư.", en: "Four safety rules for cookers, chargers and substations; English keyword search and two sources; smart cookers and substations; smart-meter data and privacy." },
+        sanPham: { vi: "Hai nguồn tin cậy mỗi nhóm ghi lại kèm lí do; câu trả lời về dữ liệu điện từng giờ và lợi ích của lưới điện thông minh.", en: "Two trusted sources per group with reasons; answers about hourly electricity data and smart-grid benefits." },
+        toChuc: {
+          chuyenGiao: "GV chiếu slide 12, hỏi “Why is a metal spoon on a working induction hob dangerous?”; slide 13: giao nhóm tìm kiếm 2 phút với từ khoá gợi ý, rồi thảo luận câu hỏi “Who should see this data?” – “Write two sources you trust and say why.”",
+          thucHien: "Học sinh đọc các quy tắc, liên hệ thực tế ở nhà; nhóm dùng điện thoại tìm kiếm, chọn trang của trường đại học, nhà sản xuất, tổ chức khoa học; thảo luận tình huống dữ liệu công tơ điện tử. Lớp không có mạng: GV đọc tình huống, học sinh thảo luận.",
+          baoCao: "Một nhóm đọc hai nguồn và lí do tin cậy; một nhóm nêu điều người lạ có thể biết từ dữ liệu điện (giờ ngủ, lúc vắng nhà) và điều kiện cần có (được biết, đồng ý, bảo mật, đúng mục đích).",
+          ketLuan: "GV chốt: an toàn điện là trên hết; AI và lưới điện thông minh giúp giảm hao phí, nhưng phải tôn trọng quyền riêng tư; không phải bếp từ nào có cảm biến tự động cũng là AI. Giao làm áp phích an toàn (2.2.NC1a) ở nhà."
+        } },
+      { ten: { vi: "Luyện tập: trắc nghiệm máy biến áp, đàn ghi ta điện", en: "Practice: multiple choice on transformers and the electric guitar" }, slide: [14, 14], tiet: 1,
+        mucTieu: { vi: "Vận dụng kiến thức về cấu tạo máy biến áp, công thức U₁/U₂ = N₁/N₂ và đàn ghi ta điện.", en: "Use what we know about transformers, U₁/U₂ = N₁/N₂ and the electric guitar." },
+        noiDung: { vi: "Bốn câu trắc nghiệm (lõi máy biến áp; phát biểu không đúng; máy tăng âm; bài toán thay đổi số vòng N₁ = 1 170 vòng).", en: "Four multiple-choice questions (the core; the incorrect statement; the amplifier; the turns problem, N₁ = 1 170)." },
+        sanPham: { vi: "Đáp án: 1 – lá sắt hoặc thép pha silicon; 2 – hai cuộn cùng số vòng (sai); 3 – máy tăng âm; 4 – 1 170 vòng.", en: "Answers: 1 – iron or silicon steel sheets; 2 – same number of turns (wrong); 3 – an amplifier; 4 – 1 170 turns." },
+        toChuc: {
+          chuyenGiao: "GV chiếu từng câu, cho 30 giây mỗi câu 1–3, 1,5 phút câu 4: “Read each question and choose the best answer.”",
+          thucHien: "Học sinh làm cá nhân; câu 4 viết hai phương trình N₂/N₁ = 100/120 và (N₂ − 150)/(N₁ + 150) = 100/160.",
+          baoCao: "Học sinh giơ ngón tay chọn đáp án (“Show your answer with your fingers.”); một học sinh lên bảng giải câu 4.",
+          ketLuan: "GV mở lời giải từng câu, sửa lỗi thường gặp (nhầm cuộn sơ cấp/thứ cấp). Thiếu giờ: giao câu 4 về nhà."
+        } },
+      { ten: { vi: "Vận dụng: phân loại thiết bị dùng cảm ứng điện từ; dự án mô hình phanh điện từ", en: "Application: sorting devices; the eddy-current brake project" }, slide: [15, 15], tiet: 1,
+        mucTieu: { vi: "Nêu được một số ứng dụng khác của cảm ứng điện từ (câu hỏi SGK tr80) và phân biệt với thiết bị dựa trên hiện tượng khác; thảo luận ứng dụng của dòng điện xoay chiều trong đời sống, sản xuất.", en: "Name other applications of induction and tell them from devices that use other effects; discuss uses of AC in daily life and industry." },
+        noiDung: { vi: "Bảng hai cột: máy phát điện, máy biến áp, sạc không dây, bếp từ, phanh điện từ, micro điện động, đàn ghi ta điện, cảm biến tốc độ bánh xe – lò vi sóng, chuông điện, máy in laser, bàn là; dự án nhóm làm mô hình phanh điện từ.", en: "A two-column table of devices; a group project to build a model eddy-current brake." },
+        sanPham: { vi: "Các thẻ được xếp đúng hai nhóm; kế hoạch dự án mô hình phanh điện từ của nhóm.", en: "Cards sorted into the right groups; each group's plan for the brake model." },
+        toChuc: {
+          chuyenGiao: "GV phát (hoặc chiếu) các thẻ thiết bị: “Sort the cards into two groups.” Giao dự án mô hình phanh điện từ làm ở nhà.",
+          thucHien: "Nhóm xếp thẻ trong 1,5 phút, thảo luận các thiết bị gây tranh cãi (lò vi sóng, chuông điện).",
+          baoCao: "Nhóm nhanh nhất trình bày; nhóm khác nhận xét; GV mở bảng đáp án.",
+          ketLuan: "GV chốt: thiết bị dựa trên cảm ứng điện từ đều có từ thông biến thiên sinh ra dòng điện cảm ứng; lò vi sóng làm nóng bằng sóng điện từ, chuông điện dựa trên tác dụng từ. Đĩa phanh chỉ cần dẫn điện (nhôm), động năng chuyển thành nhiệt."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [16, 19], tiet: 1,
+        mucTieu: { vi: "Hệ thống kiến thức, từ vựng tiếng Anh; quay lại câu hỏi “muốn biết” ở Phiếu số 1; giao sản phẩm số (1.1.NC1b, 2.2.NC1a, 3.1.NC1b).", en: "Sum up knowledge and vocabulary; return to Worksheet 1; give the digital homework." },
+        noiDung: { vi: "Trò chơi ghép thẻ 10 cặp thuật ngữ; phần Ghi nhớ; nhiệm vụ về nhà (bài trình chiếu 3–5 slide về dòng Foucault, áp phích số an toàn điện, mô hình phanh, xem trước Bài 19).", en: "A 10-pair matching game; the summary; homework (a 3–5 slide presentation on eddy currents, a digital safety poster, the brake model, read Lesson 19)." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh ghi nhiệm vụ về nhà; các câu “muốn biết” được trả lời.", en: "Game results; homework written down; “want to know” questions answered." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi ghép thẻ (slide 16): “Who wants to come to the board?”; chiếu tổng kết (slide 17), hỏi lại câu khởi động; giao nhiệm vụ về nhà (slide 18).",
+          thucHien: "Học sinh lên bảng ghép thẻ, đọc to thuật ngữ tiếng Anh; cả lớp đối chiếu Phiếu số 1.",
+          baoCao: "Học sinh trả lời “Electromagnetic induction”; đội ghép nhanh, đúng được khen.",
+          ketLuan: "GV tổng kết: mọi thiết bị trong bài hoạt động vì từ thông biến thiên sinh ra dòng điện cảm ứng; nhắc nộp sản phẩm trước buổi sau, chia sẻ áp phích khi được giáo viên đồng ý; chào lớp (slide 19)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -42,7 +144,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 18, please.", "Các em mở sách Bài 18."]],
       tu: [["application", "/ˌæplɪˈkeɪʃn/", "ứng dụng"], ["transformer", "/trænsˈfɔːmə(r)/", "máy biến áp"], ["induction cooker", "/ɪnˈdʌkʃn ˈkʊkə(r)/", "bếp từ"]],
-      meo: "Bài 1 tiết (Phụ lục III: tuần 24, lớp học; thiết bị: ti vi, máy tính). Phân bố 45 phút: mục tiêu, khởi động (8 phút) · I. Máy biến áp, sạc không dây (13 phút) · II. Đàn ghi ta điện (4 phút) · III. Dòng điện Foucault, an toàn (6 phút) · năng lực số/AI (3 phút) · luyện tập, vận dụng, củng cố, tổng kết (11 phút). Bài gộp hai bộ PowerPoint: KGV (PHT 1–3, luyện tập, vận dụng phanh điện từ) và PPTVL 12 (sạc không dây, một số ứng dụng, ô chữ FARADAY)."
+      meo: "Bài 1 tiết (Phụ lục III: tuần 24, lớp học; thiết bị: ti vi, máy tính). Phân bố 45 phút: mục tiêu, khởi động (8 phút) · I. Máy biến áp, sạc không dây (13 phút) · II. Đàn ghi ta điện (4 phút) · III. Dòng điện Foucault, an toàn (6 phút) · năng lực số/AI (3 phút) · luyện tập, vận dụng, củng cố, tổng kết (11 phút); slide 11 (góc thí nghiệm, 6 phút) là phần thêm. Bài gộp hai bộ PowerPoint: KGV (PHT 1–3, luyện tập, vận dụng phanh điện từ) và PPTVL 12 (sạc không dây, một số ứng dụng, ô chữ FARADAY)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -92,7 +194,7 @@ window.BAI_GIANG = {
         ["We will also talk about AI in smart cookers and smart grids, and about privacy.", "Ta cũng bàn về AI trong bếp từ thông minh, lưới điện thông minh và quyền riêng tư."]
       ],
       tu: [["smart grid", "/smɑːt ɡrɪd/", "lưới điện thông minh"], ["privacy", "/ˈprɪvəsi/", "quyền riêng tư"], ["efficiency", "/ɪˈfɪʃnsi/", "hiệu suất"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 12 và nhiệm vụ về nhà (slide 17)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 13 và nhiệm vụ về nhà (slide 18)."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -117,7 +219,7 @@ window.BAI_GIANG = {
       hoiGV: [["Does a wireless charger work with a direct current in the pad?", "Sạc không dây có hoạt động nếu đế sạc dùng dòng điện không đổi không?", "Let students guess; answer later: no, the field must change (để học sinh dự đoán)."]],
       lenh: [["Fill in worksheet one in two minutes.", "Điền phiếu học tập số 1 trong hai phút."]],
       tu: [["wireless charger", "/ˈwaɪələs ˈtʃɑːdʒə(r)/", "sạc không dây"], ["charging pad", "/ˈtʃɑːdʒɪŋ pæd/", "đế sạc"]],
-      meo: "Theo PowerPoint KGV (slide khởi động và Phiếu học tập số 1) và PPTVL 12 (tình huống mở đầu). Giữ lại PHT 1 để quay lại ở slide Tổng kết."
+      meo: "SGK KNTT tr78, câu hỏi mở đầu (“Sạc điện hoạt động dựa trên hiện tượng nào…”). Theo PowerPoint KGV (slide khởi động và Phiếu học tập số 1) và PPTVL 12 (tình huống mở đầu). Giữ lại PHT 1 để quay lại ở slide Tổng kết."
     },
 
     /* ===== 5. Ô chữ khởi động ===== */
@@ -162,7 +264,10 @@ window.BAI_GIANG = {
               { vi: "Hai cuộn dây có số vòng khác nhau (thường bằng đồng, phủ cách điện) quấn trên **một lõi kín**.", en: "Two coils with different numbers of turns (usually insulated copper wire) wound on **one closed core**." },
               { vi: "Lõi: các **lá sắt hoặc thép pha silicon ghép cách điện** với nhau (giảm hao phí do dòng Foucault).", en: "Core: **thin sheets of iron or silicon steel, insulated from each other** (to reduce loss from eddy currents)." },
               { vi: "**Cuộn sơ cấp** (N₁) nối với nguồn xoay chiều; **cuộn thứ cấp** (N₂) nối với tải tiêu thụ.", en: "The **primary coil** (N₁) is connected to the AC supply; the **secondary coil** (N₂) is connected to the load." }
-            ] } ]
+            ] },
+            { hinh: "vl12-bai18/la-thep-ghep.svg", w: 860, h: 380,
+              alt: "So sánh lõi khối liền (một dòng Foucault lớn, nóng nhiều) với lõi ghép từ các lá thép mỏng cách điện (mỗi lá chỉ có dòng Foucault nhỏ, hao phí nhỏ); từ trường biến thiên hướng vào trong mặt hình",
+              chu: { vi: "Vì sao lõi máy biến áp ghép từ các lá thép mỏng cách điện.", en: "Why a transformer core is made of thin insulated steel sheets." } } ]
         ] },
         { p: { vi: "**Nguyên tắc:** dòng xoay chiều trong cuộn sơ cấp → từ trường biến thiên → **từ thông biến thiên trong lõi** → qua cuộn thứ cấp → **suất điện động cảm ứng** trong cuộn thứ cấp. Máy biến áp hoạt động dựa trên hiện tượng cảm ứng điện từ.", en: "**How it works:** AC in the primary coil → a changing magnetic field → **a changing flux in the core** → through the secondary coil → **an induced emf** in the secondary coil. A transformer works by electromagnetic induction." } }
       ],
@@ -177,7 +282,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in groups and complete worksheet two, questions one to four.", "Làm nhóm, hoàn thành phiếu học tập số 2, câu 1 đến 4."]],
       tu: [["primary coil", "/ˈpraɪməri kɔɪl/", "cuộn sơ cấp"], ["secondary coil", "/ˈsekəndri kɔɪl/", "cuộn thứ cấp"], ["core", "/kɔː(r)/", "lõi"], ["insulated", "/ˈɪnsjuleɪtɪd/", "được cách điện"]],
-      meo: "Theo PowerPoint KGV, đặt vấn đề truyền tải điện và PHT số 2 câu 1–4 (cấu tạo, đặc điểm lõi, sơ đồ nguyên tắc: dòng xoay chiều → cuộn sơ cấp → từ trường biến thiên → từ thông biến thiên → lõi → suất điện động cảm ứng → cuộn thứ cấp) và phần Kết luận; PPTVL 12 mục I.1, I.2."
+      meo: "Theo PowerPoint KGV, đặt vấn đề truyền tải điện và PHT số 2 câu 1–4 (cấu tạo, đặc điểm lõi, sơ đồ nguyên tắc: dòng xoay chiều → cuộn sơ cấp → từ trường biến thiên → từ thông biến thiên → lõi → suất điện động cảm ứng → cuộn thứ cấp) và phần Kết luận; PPTVL 12 mục I.1, I.2. SGK KNTT HĐ2 tr78: “Giải thích nguyên nhân xuất hiện điện áp u₂ ở hai đầu cuộn thứ cấp” – dùng đoạn Nguyên tắc để trả lời. Hình lá thép ghép là sơ đồ minh hoạ (không theo tỉ lệ), dùng cho câu hỏi về lõi."
     },
 
     /* ===== 7. I. Công thức máy biến áp ===== */
@@ -212,7 +317,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Prove the formula in worksheet two, question five.", "Chứng minh công thức ở câu 5 phiếu học tập số 2."]],
       tu: [["step-up transformer", "/ˈstep ʌp trænsˈfɔːmə(r)/", "máy tăng áp"], ["step-down transformer", "/ˈstep daʊn trænsˈfɔːmə(r)/", "máy hạ áp"], ["substation", "/ˈsʌbsteɪʃn/", "trạm biến áp"], ["ideal", "/aɪˈdiːəl/", "lí tưởng"]],
-      meo: "Theo PowerPoint KGV, PHT số 2 câu 5 (chứng minh với máy biến áp lí tưởng) và PPTVL 12 (chứng minh từ e = −NΔΦ/Δt). Hai ví dụ lấy từ trang bài học vl12-b18 (đã tính lại: 11 V; 1 000 vòng)."
+      meo: "SGK KNTT HĐ1 tr78: từ định luật Faraday chứng tỏ U₁/U₂ = N₁/N₂ (U₁, U₂ là điện áp hiệu dụng). Theo PowerPoint KGV, PHT số 2 câu 5 (chứng minh với máy biến áp lí tưởng) và PPTVL 12 (chứng minh từ e = −NΔΦ/Δt). Hai ví dụ lấy từ trang bài học vl12-b18 (đã tính lại: 11 V; 1 000 vòng)."
     },
 
     /* ===== 8. Sạc không dây ===== */
@@ -234,7 +339,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why must you put the phone in the centre of the pad?", "Vì sao phải đặt điện thoại vào giữa đế sạc?", "So that most of the changing flux goes through the phone's coil (để từ thông biến thiên qua cuộn điện thoại lớn nhất)."]],
       lenh: [["Check your answer in worksheet one.", "Đối chiếu với câu trả lời ở phiếu học tập số 1."]],
       tu: [["flat coil", "/flæt kɔɪl/", "cuộn dây phẳng"], ["battery", "/ˈbætri/", "pin"]],
-      meo: "Theo PowerPoint PPTVL 12, mục “Sạc điện thoại không dây” (Hình 18.2, 18.3) – trả lời câu hỏi khởi động của KGV. Sơ đồ là hình minh hoạ, không theo tỉ lệ."
+      meo: "Theo SGK KNTT mục I (Hình 18.2, 18.3) và PowerPoint PPTVL 12, mục “Sạc điện thoại không dây” – trả lời câu hỏi khởi động của KGV. Sơ đồ là hình minh hoạ, không theo tỉ lệ."
     },
 
     /* ===== 9. II. Đàn ghi ta điện ===== */
@@ -261,11 +366,12 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["Why must the strings be made of steel, not nylon?", "Vì sao dây đàn phải bằng thép mà không bằng nylon?", "Steel can be magnetised; nylon cannot (thép bị từ hoá được, nylon thì không)."],
-        ["Why does the guitar not need a sound box?", "Vì sao đàn không cần hộp cộng hưởng?", "The sound comes from the loudspeaker, driven by the induced current (âm phát ra từ loa)."]
+        ["Why does the guitar not need a sound box?", "Vì sao đàn không cần hộp cộng hưởng?", "The sound comes from the loudspeaker, driven by the induced current (âm phát ra từ loa)."],
+        ["When the string vibrates, how does the flux through the pickup coil change?", "Khi dây đàn dao động, từ thông qua cuộn cảm ứng biến thiên thế nào?", "It changes periodically with the same frequency as the string (biến thiên tuần hoàn, cùng tần số dao động của dây)."]
       ],
       lenh: [["Answer worksheet three, questions four to six.", "Trả lời phiếu học tập số 3, câu 4 đến 6."]],
       tu: [["pickup", "/ˈpɪkʌp/", "cuộn cảm ứng (của đàn điện)"], ["amplifier", "/ˈæmplɪfaɪə(r)/", "máy tăng âm"], ["pluck", "/plʌk/", "gảy (đàn)"], ["magnetise", "/ˈmæɡnətaɪz/", "từ hoá"]],
-      meo: "Theo PowerPoint KGV, PHT số 3 (6 câu: cấu tạo, cuộn cảm ứng, nguyên tắc, dây thép, không có hộp cộng hưởng, gảy mạnh/nhẹ) và phần Ghi nhớ; PPTVL 12 (độ to phụ thuộc biên độ, N, S, B). Đã bỏ các lí do âm nhạc không thuộc vật lí trong PPTVL. Không dùng video – nếu có, gảy thử một đàn ghi ta điện thật trong lớp."
+      meo: "SGK KNTT: Câu hỏi tr79 (Hình 18.4 – gảy dây đàn (3), từ thông qua cuộn cảm ứng (2) biến thiên thế nào: câu hỏi thứ ba) và Hoạt động tr80 (3 câu: vì sao dây bằng thép, vì sao không cần hộp cộng hưởng, vì sao gảy mạnh/nhẹ thì độ to khác – khớp ba ý trong cột phải). Theo PowerPoint KGV, PHT số 3 (6 câu: cấu tạo, cuộn cảm ứng, nguyên tắc, dây thép, không có hộp cộng hưởng, gảy mạnh/nhẹ) và phần Ghi nhớ; PPTVL 12 (độ to phụ thuộc biên độ, N, S, B). Đã bỏ các lí do âm nhạc không thuộc vật lí trong PPTVL. Không dùng video – nếu có, gảy thử một đàn ghi ta điện thật trong lớp."
     },
 
     /* ===== 10. III. Dòng điện Foucault ===== */
@@ -295,12 +401,65 @@ window.BAI_GIANG = {
         ["Why can't we use a glass pot on an induction cooker?", "Vì sao không dùng nồi thuỷ tinh trên bếp từ?", "Glass does not conduct, so no eddy currents flow (thuỷ tinh không dẫn điện)."],
         ["Why do transformer cores use thin insulated sheets?", "Vì sao lõi máy biến áp dùng các lá mỏng cách điện?", "To cut the paths of eddy currents and reduce heat loss (cản đường đi của dòng Foucault)."]
       ],
-      lenh: [["Touch the glass top next to the pot after cooking – carefully!", "Sau khi nấu, chạm thử mặt kính cạnh nồi – cẩn thận!"]],
+      lenh: [["Never touch the glass top right after cooking – it can still be hot.", "Không chạm vào mặt kính ngay sau khi nấu – mặt kính có thể còn nóng."]],
       tu: [["induction furnace", "/ɪnˈdʌkʃn ˈfɜːnɪs/", "lò cảm ứng"], ["eddy-current brake", "/ˈedi ˈkʌrənt breɪk/", "phanh điện từ"], ["pot", "/pɒt/", "nồi"]],
-      meo: "Theo phụ lục (bếp từ, phanh từ tính) và PowerPoint PPTVL 12 (mục “Một số ứng dụng”: bếp từ, dòng điện Foucault); KGV đặt phanh điện từ ở phần Vận dụng. Mặt kính bếp có thể nóng do nhận nhiệt từ đáy nồi – nhắc an toàn. Bếp từ cần nồi có đáy nhiễm từ (thép, gang, inox nhiễm từ)."
+      meo: "Theo phụ lục (bếp từ, phanh từ tính) và PowerPoint PPTVL 12 (mục “Một số ứng dụng”: bếp từ, dòng điện Foucault); KGV đặt phanh điện từ ở phần Vận dụng. Mặt kính bếp có thể nóng do nhận nhiệt từ đáy nồi – nhắc an toàn. Bếp từ cần nồi có đáy nhiễm từ (thép, gang, inox nhiễm từ). SGK KNTT Bài 18 chỉ có hai mục (I. Máy biến áp, II. Đàn ghi ta điện) và nhắc dòng Foucault khi nói về lõi máy biến áp; bếp từ, phanh từ tính lấy theo yêu cầu cần đạt của phụ lục. Lệnh cũ “chạm thử mặt kính” đã đổi thành lời nhắc an toàn."
     },
 
-    /* ===== 11. An toàn ===== */
+    /* ===== 11. Góc thí nghiệm: mô phỏng máy biến áp và video dòng Foucault ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Quan sát máy biến áp và dòng Foucault: mô phỏng và video thật", en: "Watch a transformer and eddy currents: a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Máy biến áp – màn hình Transformer (PhET Faraday's Electromagnetic Lab)", en: "The Transformer screen (PhET Faraday's Electromagnetic Lab)" },
+              url: "https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Faraday's Electromagnetic Lab”",
+              ds: [
+                { vi: "Chọn màn hình Transformer: nam châm điện (cuộn sơ cấp) đặt cạnh cuộn dây có đèn (cuộn thứ cấp).", en: "Choose the Transformer screen: an electromagnet (the primary) next to a coil with a bulb (the secondary)." },
+                { vi: "Dự đoán rồi thử: nguồn pin (một chiều) để yên – đèn có sáng không? Đổi sang nguồn xoay chiều thì sao?", en: "Predict, then try: with a battery (DC) and nothing moving, does the bulb light? What about an AC supply?" },
+                { vi: "Tăng số vòng của cuộn có đèn → đèn sáng hơn (U₂ tăng theo N₂); kéo hai cuộn ra xa → đèn mờ đi, giống sạc không dây đặt lệch.", en: "More turns on the bulb's coil → a brighter bulb (U₂ grows with N₂). Move the coils apart → the bulb gets dimmer, like a phone placed badly on a wireless charger." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Con lắc dòng Foucault: tấm nhôm đi qua nam châm (video thật)", en: "An eddy-current pendulum: an aluminium sheet swings through a magnet (real video)" },
+              yt: "0b0V0impJ_E",
+              nguon: "YouTube – kênh Physics Demos, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Faraday's Law Demo: Eddy Pendulum”, kênh Physics Demos",
+              ds: [
+                { vi: "Quan sát tấm nhôm (không nhiễm từ) dừng lại rất nhanh khi đi qua khe nam châm chữ U.", en: "Watch the aluminium sheet (not magnetic) stop very quickly when it swings through the gap of a horseshoe magnet." },
+                { vi: "Giải thích: từ thông qua tấm biến thiên → dòng Foucault → lực cản chuyển động (định luật Lenz) – đó là nguyên tắc của phanh điện từ.", en: "Explain: the flux through the sheet changes → eddy currents → a force against the motion (Lenz's law). This is how an eddy-current brake works." },
+                { vi: "Dự đoán: nếu xẻ nhiều rãnh trên tấm nhôm thì tấm dừng nhanh hơn hay chậm hơn? Liên hệ lõi máy biến áp.", en: "Predict: if we cut many slots in the sheet, does it stop faster or more slowly? Link this to a transformer core." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's test our ideas: first a transformer in a simulation, then eddy currents in a real experiment.", "Cùng kiểm tra: trước là máy biến áp trong mô phỏng, sau là dòng Foucault trong thí nghiệm thật."],
+        ["With a battery and nothing moving, the bulb stays off. With AC, the bulb lights.", "Với pin và không có gì chuyển động, đèn không sáng. Với dòng xoay chiều, đèn sáng."],
+        ["The aluminium sheet is not magnetic, but it still stops quickly between the magnet poles.", "Tấm nhôm không nhiễm từ nhưng vẫn dừng lại nhanh giữa hai cực nam châm."]
+      ],
+      hoiGV: [
+        ["Why does the bulb light with AC but not with a steady DC?", "Vì sao đèn sáng với dòng xoay chiều mà không sáng với dòng một chiều không đổi?", "Only AC gives a changing flux in the secondary coil (chỉ dòng xoay chiều mới tạo từ thông biến thiên)."],
+        ["What happens to the sheet with many slots?", "Tấm nhôm có nhiều rãnh thì sao?", "It swings for longer: the slots cut the eddy currents (dao động lâu hơn vì rãnh cản dòng Foucault)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Watch the screen carefully. I will pause the video.", "Quan sát kĩ màn hình. Thầy/cô sẽ dừng video."]
+      ],
+      tu: [["bulb", "/bʌlb/", "bóng đèn"], ["horseshoe magnet", "/ˈhɔːsʃuː ˈmæɡnət/", "nam châm chữ U"], ["pendulum", "/ˈpendjələm/", "con lắc"], ["slot", "/slɒt/", "rãnh, khe"]],
+      meo: "Slide thêm (góc thí nghiệm, bài chỉ có 1 tiết) – minh hoạ HĐ2 tr78 (vì sao có u₂), máy biến áp chỉ hoạt động với dòng xoay chiều, sạc không dây và phanh điện từ của phụ lục. Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Thầy chạy thử trước màn hình Transformer (tên nút, thanh số vòng có thể khác chút) và xem trước video để chọn đoạn chiếu. Video chỉ có tấm nhôm liền; câu tấm có rãnh là câu dự đoán, đáp án theo lí thuyết (rãnh cản dòng Foucault). Có thể dùng thay khi thiếu giờ ở slide 10. Không có mạng: bỏ qua slide này.",
+      them: true
+    },
+
+    /* ===== 12. An toàn ===== */
     {
       phut: 2,
       hd: { vi: "An toàn điện", en: "Electrical safety" },
@@ -349,7 +508,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động cho năng lực số 1.1.NC1b, mục tiêu AI và khung 3439 NLa, NLb (Phụ lục I/III). Ví dụ AI nêu ở mức chức năng (không nêu tên hãng); nhiều bếp từ dùng cảm biến nhiệt và mạch tự động, không phải lúc nào cũng là AI – nhắc học sinh phân biệt. Không có mạng: giáo viên đọc tình huống, học sinh thảo luận."
     },
 
-    /* ===== 13. Luyện tập ===== */
+    /* ===== 14. Luyện tập ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -387,7 +546,7 @@ window.BAI_GIANG = {
       meo: "Bốn câu theo PowerPoint KGV (câu 1, 2, 3, 5); câu 4 (chốt m, n, p, q) bỏ vì mất hình. Câu 4 ở đây đã giải lại: N₁ = 1 170, N₂ = 975 (kiểm tra: 975/1 170 = 100/120; 825/1 320 = 100/160 ✓). Nếu thiếu thời gian, giao câu 4 về nhà."
     },
 
-    /* ===== 14. Vận dụng ===== */
+    /* ===== 15. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -412,10 +571,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Sort the cards into two groups.", "Xếp các thẻ thành hai nhóm."]],
       tu: [["microwave oven", "/ˈmaɪkrəweɪv ˈʌvn/", "lò vi sóng"], ["dynamic microphone", "/daɪˈnæmɪk ˈmaɪkrəfəʊn/", "micro điện động"], ["electric bell", "/ɪˈlektrɪk bel/", "chuông điện"]],
-      meo: "Bảng phân loại xây dựng từ PowerPoint PPTVL 12 (mục “Một số ứng dụng”) sau khi sửa lỗi: lò vi sóng, chuông điện, máy in laser KHÔNG dựa trên cảm ứng điện từ (loa điện động cũng chủ yếu dựa trên lực từ – không xếp vào bảng để tránh tranh cãi). Dự án phanh điện từ theo PowerPoint KGV, phần Vận dụng (cấu tạo và gợi ý vật liệu)."
+      meo: "SGK KNTT Câu hỏi tr80: “Nêu một số ứng dụng đơn giản khác của hiện tượng cảm ứng điện từ” – một số trang lời giải liệt kê cả lò vi sóng, loa, chuông, máy in laser (không chính xác). Bảng phân loại xây dựng từ PowerPoint PPTVL 12 (mục “Một số ứng dụng”) sau khi sửa lỗi: lò vi sóng, chuông điện, máy in laser KHÔNG dựa trên cảm ứng điện từ (loa điện động cũng chủ yếu dựa trên lực từ – không xếp vào bảng để tránh tranh cãi). Dự án phanh điện từ theo PowerPoint KGV, phần Vận dụng (cấu tạo và gợi ý vật liệu)."
     },
 
-    /* ===== 15. Củng cố ===== */
+    /* ===== 16. Củng cố ===== */
     {
       phut: 2,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -444,7 +603,7 @@ window.BAI_GIANG = {
       meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 16. Tổng kết ===== */
+    /* ===== 17. Tổng kết ===== */
     {
       phut: 1,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -465,7 +624,7 @@ window.BAI_GIANG = {
       meo: "Theo phần Kết luận, Ghi nhớ của PowerPoint KGV và nội dung PPTVL 12. Quay lại PHT 1 (cột “muốn biết”)."
     },
 
-    /* ===== 17. Về nhà ===== */
+    /* ===== 18. Về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

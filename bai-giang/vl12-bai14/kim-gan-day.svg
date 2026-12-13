@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="340" fill="#ffffff"/>
+<circle cx="230" cy="170" r="120" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="8 6"/>
+<circle cx="230" cy="170" r="22" fill="#ffffff" stroke="#b45309" stroke-width="3"/>
+<text x="230" y="179" text-anchor="middle" font-size="24" font-weight="700" fill="#b45309">?</text>
+<text x="200" y="146" text-anchor="end" font-size="22" font-weight="700" fill="#b45309">I</text>
+<polygon points="350,120 340,170 360,170" fill="#b91c1c"/>
+<polygon points="350,220 340,170 360,170" fill="#1d4ed8"/>
+<circle cx="350" cy="170" r="4" fill="#14263a"/>
+<text x="368" y="130" font-size="20" font-weight="700" fill="#b91c1c">N</text>
+<text x="368" y="222" font-size="20" font-weight="700" fill="#1d4ed8">S</text>
+<text x="480" y="60" font-size="18" font-weight="700" fill="#14263a">Top view (nhìn từ trên xuống)</text>
+<text x="480" y="90" font-size="16" fill="#14263a">The wire is perpendicular to the page.</text>
+<text x="480" y="112" font-size="16" fill="#14263a">(Dây dẫn vuông góc với trang giấy.)</text>
+<text x="480" y="150" font-size="16" fill="#14263a">A small compass needle is in</text>
+<text x="480" y="172" font-size="16" fill="#14263a">equilibrium on the right of the wire.</text>
+<text x="480" y="210" font-size="16" fill="#1d4ed8">Dashed circle: a field line</text>
+<text x="480" y="232" font-size="16" fill="#1d4ed8">(nét đứt: một đường sức từ)</text>
+<text x="480" y="275" font-size="17" font-weight="700" fill="#b45309">Current out of or into the page?</text>
+<text x="480" y="299" font-size="17" fill="#b45309">(Dòng điện hướng ra hay vào trang?)</text>
+</svg>

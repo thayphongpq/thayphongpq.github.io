@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1d4ed8"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#14263a"/></marker>
+  </defs>
+  <!-- left: random motion -->
+  <rect x="30" y="40" width="260" height="260" fill="#f8fafc" stroke="#14263a" stroke-width="3"/>
+  <g fill="#1d4ed8">
+    <circle cx="80" cy="90" r="8"/><circle cx="200" cy="80" r="8"/><circle cx="250" cy="150" r="8"/><circle cx="120" cy="170" r="8"/>
+    <circle cx="70" cy="250" r="8"/><circle cx="180" cy="230" r="8"/><circle cx="240" cy="270" r="8"/><circle cx="150" cy="110" r="8"/>
+  </g>
+  <g stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#b)">
+    <line x1="80" y1="90" x2="115" y2="70"/><line x1="200" y1="80" x2="175" y2="115"/><line x1="250" y1="150" x2="270" y2="120"/>
+    <line x1="120" y1="170" x2="85" y2="190"/><line x1="70" y1="250" x2="105" y2="275"/><line x1="180" y1="230" x2="200" y2="195"/>
+    <line x1="240" y1="270" x2="205" y2="280"/><line x1="150" y1="110" x2="150" y2="145"/>
+  </g>
+  <text x="160" y="330" text-anchor="middle" font-size="17" fill="#14263a">N molecules, random motion</text>
+  <text x="160" y="352" text-anchor="middle" font-size="15" fill="#475569">(chuyển động hỗn loạn)</text>
+  <!-- arrow -->
+  <line x1="315" y1="170" x2="395" y2="170" stroke="#14263a" stroke-width="3" marker-end="url(#k)"/>
+  <text x="355" y="155" text-anchor="middle" font-size="16" fill="#475569">on average</text>
+  <!-- right: three axes -->
+  <g stroke="#14263a" stroke-width="2">
+    <line x1="500" y1="250" x2="740" y2="250" marker-end="url(#k)"/>
+    <line x1="500" y1="250" x2="500" y2="40" marker-end="url(#k)"/>
+    <line x1="500" y1="250" x2="610" y2="170" marker-end="url(#k)"/>
+  </g>
+  <text x="746" y="256" font-size="20" fill="#14263a">x</text>
+  <text x="508" y="42" font-size="20" fill="#14263a">z</text>
+  <text x="616" y="168" font-size="20" fill="#14263a">y</text>
+  <g font-size="20" font-weight="700" fill="#b45309">
+    <text x="660" y="282" text-anchor="middle">N/3</text>
+    <text x="470" y="140" text-anchor="end">N/3</text>
+    <text x="580" y="225" text-anchor="middle">N/3</text>
+  </g>
+  <text x="620" y="330" text-anchor="middle" font-size="17" fill="#14263a">N/3 molecules along each axis</text>
+  <text x="620" y="352" text-anchor="middle" font-size="15" fill="#475569">(mỗi phương Ox, Oy, Oz: N/3 phân tử)</text>
+</svg>

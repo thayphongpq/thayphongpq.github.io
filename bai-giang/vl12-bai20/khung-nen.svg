@@ -5,6 +5,6 @@
 <line x1="400.0" y1="282.0" x2="400.0" y2="246.0" stroke="#0b7a75" stroke-width="4"/><polygon points="400.0,230.0 408.0,246.0 392.0,246.0" fill="#0b7a75"/>
 <line x1="228.0" y1="195.0" x2="274.0" y2="195.0" stroke="#0b7a75" stroke-width="4"/><polygon points="290.0,195.0 274.0,203.0 274.0,187.0" fill="#0b7a75"/>
 <line x1="572.0" y1="195.0" x2="526.0" y2="195.0" stroke="#0b7a75" stroke-width="4"/><polygon points="510.0,195.0 526.0,187.0 526.0,203.0" fill="#0b7a75"/>
-<text x="400" y="200" font-size="18" fill="#0b7a75" text-anchor="middle" font-weight="bold">F⃗ (inward)</text>
-<text x="690" y="370" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">B⃗ into the page</text>
+<text x="400" y="200" font-size="18" fill="#0b7a75" text-anchor="middle" font-weight="bold">F (inward)</text>
+<text x="690" y="370" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">B into the page</text>
 </svg>

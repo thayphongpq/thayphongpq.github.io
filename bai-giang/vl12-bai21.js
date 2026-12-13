@@ -6,11 +6,11 @@
      và "Bài 21 Cấu trúc hạt nhân Vật lý 12 KNTT (1).pptx" (bộ PPTVL 12, fileId 1eqLq42GIJExbSQB4ZhH1zqj_hbztZvUO) nặng khoảng 85 MB:
      công cụ đọc trả về rỗng, tải về bị từ chối (quá 10 MB). Không tìm thấy tệp Bài 21 khác trong hai thư mục.
      → Bài giảng soạn theo SGK Vật lí 12 Kết nối tri thức, Phụ lục I/III và trang bài học bai/vl12-b21-cau-truc-hat-nhan.json.
-     Năm câu “kiểm tra bài cũ” ở đầu PowerPoint Bài 22 (cả hai bộ) chính là nội dung Bài 21 → dùng cho trắc nghiệm và trò chơi hộp quà (slide 7–14).
+     Năm câu “kiểm tra bài cũ” ở đầu PowerPoint Bài 22 (cả hai bộ) chính là nội dung Bài 21 → dùng cho trắc nghiệm và trò chơi hộp quà (slide 8–15).
    - Hình mới vẽ trong vl12-bai21/ (thí nghiệm tán xạ α, hạt nhân rất nhỏ, mô hình nguyên tử helium, sơ đồ hệ thống AI nhận diện đồng vị).
    CẦN XEM LẠI (thầy xem lại):
-   - Tỉ lệ “khoảng 1 trong 10⁴ hạt α bị lệch hơn 90°” và công thức R ≈ 1,2·10⁻¹⁵·A^(1/3) m lấy theo trang bài học (đã soạn từ SGK);
-     thầy đối chiếu với SGK/PowerPoint của thầy khi mở được tệp.
+   - Đã đối chiếu SGK (13/12/2026, qua lời giải SGK trên loigiaihay.com): số đếm ở vị trí bật ngược cỡ 10⁻⁴ số đếm ở vị trí đi thẳng
+     (Hoạt động tr.92); công thức (21.1) R = 1,2·10⁻¹⁵·A^(1/3) m (tr.94). Thầy vẫn đối chiếu PowerPoint của thầy khi mở được tệp.
    - Tỉ lệ đồng vị chlorine (75,8% ³⁵Cl, 24,2% ³⁷Cl), carbon (≈ 98,9% ¹²C), uranium tự nhiên (≈ 99,3% ²³⁸U, ≈ 0,7% ²³⁵U) là số liệu
      quen thuộc (làm tròn), dùng ở phần vận dụng.
    - Phụ lục (năng lực số 1.1.NC1b) nói “khai thác video mô phỏng 3D”: trang không dùng video → hoạt động dùng mô phỏng PhET
@@ -18,11 +18,112 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Kí hiệu hạt nhân ᴬ_Z X viết bằng chữ số mũ/chỉ số Unicode, ví dụ ²³⁵₉₂U (số khối A ở trên, số hiệu nguyên tử Z ở dưới).
-   Tiếng Việt dùng dấu phẩy thập phân (1,00728), tiếng Anh dùng dấu chấm (1.00728). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (1,00728), tiếng Anh dùng dấu chấm (1.00728).
+   Rà soát 13/12/2026: đối chiếu SGK KNTT tr.91–95 (vẫn CHƯA mở được PowerPoint); sửa cách nêu kết quả tán xạ theo Hoạt động tr.92,
+   thêm câu hỏi SGK tr.92, 93, 94, 95 vào hoiGV/lệnh; mục II đổi tên “Nucleon và kí hiệu hạt nhân”, “III. Đồng vị” → “II.3. Đồng vị” cho khớp SGK; thêm slide 7 thí nghiệm
+   (PhET Rutherford Scattering + video thật BackstageScience), đánh số lại slide 8–19; vẽ lại hat-nhan-nho.svg (quỹ đạo cũ bị lệch
+   về phía hạt nhân – sai, nay là quỹ đạo đẩy Coulomb); thêm khbd. */
 window.BAI_GIANG = {
   ma: "vl12-bai21",
   tomTat: "../#/bai/bai-21-cau-truc-hat-nhan",
   tieuDe: { vi: "Bài 21. Cấu trúc hạt nhân", en: "Lesson 21. The structure of the nucleus" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai21.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 28 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET, video thí nghiệm lá vàng và hoạt động năng lực số.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation, the gold-foil video and the digital task." },
+        { vi: "Ba hình mô hình nguyên tử in sẵn và bảng tiêu chí đánh giá (cho lớp không có mạng); thẻ A–D; bộ thẻ thuật ngữ.", en: "Three printed atom pictures and a checklist (for classes without Internet); A–D cards; word cards." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn cấu tạo nguyên tử (Hoá học 10).", en: "Physics 12 textbook, notebook, calculator; review the structure of the atom (Chemistry 10)." },
+        { vi: "Mỗi nhóm một điện thoại hoặc máy tính có Internet (nếu được phép) để chạy mô phỏng và tìm hình.", en: "One phone or computer with Internet per group (if allowed) for the simulation and the picture search." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và ô chữ NUCLEUS", en: "Warm-up: objectives and the NUCLEUS crossword" }, slide: [1, 4], tiet: 1,
+        mucTieu: { vi: "Tạo tình huống “nguyên tử đặc hay rỗng?”; ôn thuật ngữ nguyên tử bằng tiếng Anh; nắm mục tiêu, năng lực số và AI của bài.", en: "Raise the question “is an atom full or empty?”; review atom words in English; know the objectives, digital skills and AI goals." },
+        noiDung: { vi: "Mục tiêu theo Phụ lục I; bảng năng lực số – AI; câu hỏi dự đoán về hạt bắn vào lá vàng; ô chữ 7 hàng, từ khoá NUCLEUS.", en: "Objectives; digital skills and AI; a prediction about bullets and gold foil; a 7-row crossword with the keyword NUCLEUS." },
+        sanPham: { vi: "Dự đoán của học sinh ghi trên bảng; các từ của ô chữ và từ khoá NUCLEUS.", en: "Students' predictions on the board; the crossword answers and the keyword NUCLEUS." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu chương, bài và mục tiêu (slide 1–3, 4 phút); nêu câu hỏi dự đoán, chia lớp 4 đội, phổ biến luật ô chữ: trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm (slide 4, 5 phút).",
+          thucHien: "Học sinh ghi dự đoán; các đội chọn hàng, nghe gợi ý, thảo luận 15 giây và đánh vần đáp án.",
+          baoCao: "Đội trả lời đúng được mở hàng; đội tìm ra từ khoá NUCLEUS được thưởng điểm; GV ghi các dự đoán lên góc bảng.",
+          ketLuan: "GV chốt từ khoá NUCLEUS (hạt nhân) và dẫn vào thí nghiệm của Rutherford để kiểm tra dự đoán."
+        } },
+      { ten: { vi: "Hình thành kiến thức 1: thí nghiệm tán xạ hạt α, sự tồn tại và kích thước hạt nhân", en: "Key ideas 1: alpha scattering, the existence and size of the nucleus" }, slide: [5, 7], tiet: 1,
+        mucTieu: { vi: "Mô tả thí nghiệm tán xạ hạt α; rút ra sự tồn tại của hạt nhân và đánh giá kích thước hạt nhân; mô tả mô hình hành tinh nguyên tử; dùng mô phỏng kiểm chứng (1.1.NC1b, NLc).", en: "Describe alpha scattering; deduce that the nucleus exists and estimate its size; describe the planetary model; check with a simulation." },
+        noiDung: { vi: "Sơ đồ thí nghiệm và Hoạt động SGK tr.92 (ý 1a–1c, 2); kích thước nguyên tử 10⁻¹⁰ m, hạt nhân 10⁻¹⁵ – 10⁻¹⁴ m; công thức (21.1) R = 1,2·10⁻¹⁵·A^(1/3) m, Câu hỏi tr.94; mô phỏng PhET và video lá vàng (phần thêm).", en: "The experiment and Activity p.92; sizes; formula (21.1) and Question p.94; the PhET simulation and the gold-foil video (extra)." },
+        sanPham: { vi: "Câu trả lời Hoạt động tr.92; bán kính Al-27 ≈ 3,6·10⁻¹⁵ m, Au-197 ≈ 7,0·10⁻¹⁵ m; phiếu ghi kết quả mô phỏng của các cặp.", en: "Answers to Activity p.92; R(Al-27) ≈ 3.6 × 10⁻¹⁵ m, R(Au-197) ≈ 7.0 × 10⁻¹⁵ m; each pair's simulation notes." },
+        toChuc: {
+          chuyenGiao: "GV chiếu sơ đồ, giao nhóm trả lời Hoạt động tr.92 (slide 5, 8 phút); giao tính bán kính bằng công thức (21.1) (slide 6, 7 phút); slide 7: yêu cầu dự đoán trước, rồi chạy mô phỏng PhET hai mô hình và xem đoạn video (6 phút).",
+          thucHien: "Nhóm quan sát sơ đồ, thảo luận vì sao hầu hết hạt đi thẳng, vì sao có hạt bật ngược; tính R bằng máy tính cầm tay; cặp đôi điều khiển mô phỏng và ghi kết quả.",
+          baoCao: "Đại diện nhóm trả lời; lớp chọn đáp án câu hỏi nhanh; một cặp trình bày kết quả mô phỏng: chỉ mô hình Rutherford có hạt bật ngược.",
+          ketLuan: "GV chốt: nguyên tử chủ yếu là khoảng trống; hạt nhân rất nhỏ, mang điện dương, chứa gần như toàn bộ khối lượng; R = 1,2·10⁻¹⁵·A^(1/3) m. Thiếu giờ thì bỏ slide 7 (phần thêm)."
+        } },
+      { ten: { vi: "Hình thành kiến thức 2: nucleon và kí hiệu hạt nhân", en: "Key ideas 2: nucleons and nuclear symbols" }, slide: [8, 9], tiet: 1,
+        mucTieu: { vi: "Mô tả mô hình nguyên tử gồm proton, neutron, electron; biểu diễn kí hiệu hạt nhân ᴬ_Z X; tính số neutron N = A − Z.", en: "Describe the atom with protons, neutrons and electrons; write ᴬ_Z X; find N = A − Z." },
+        noiDung: { vi: "Bảng điện tích, khối lượng của p, n, e; 1 amu = 1,66054·10⁻²⁷ kg, Câu hỏi tr.93; kí hiệu ᴬ_Z X, bảng ⁴₂He, ¹²₆C, ⁵⁶₂₆Fe, ²³⁵₉₂U; Câu hỏi 1 tr.95.", en: "A table of p, n, e; 1 amu, Question p.93; the symbol ᴬ_Z X and examples; Question 1 p.95." },
+        sanPham: { vi: "Bảng p, n, e trong vở; m_p ≈ 1,007276 amu, m_n ≈ 1,008665 amu; kí hiệu ¹⁹⁷₇₉Au, ⁴₂He, ¹⁴₇N.", en: "The p, n, e table in notebooks; m_p and m_n in amu; the symbols for gold, helium and nitrogen." },
+        toChuc: {
+          chuyenGiao: "GV chiếu mô hình helium, giao học sinh chép bảng và làm Câu hỏi tr.93 (slide 8, 7 phút); giải thích kí hiệu, giao lệnh viết ba kí hiệu theo Câu hỏi 1 tr.95 (slide 9, 9 phút).",
+          thucHien: "Học sinh đổi khối lượng ra amu bằng máy tính cầm tay; làm cá nhân rồi đổi vở kiểm tra chéo kí hiệu hạt nhân.",
+          baoCao: "Học sinh lên bảng viết kí hiệu, đọc bằng tiếng Anh (“uranium-two-three-five”); lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: hạt nhân gồm Z proton và N = A − Z neutron; điện tích +Ze; nguyên tử trung hoà có Z electron. Hết tiết 1."
+        } },
+      { ten: { vi: "Hình thành kiến thức 3: tính số hạt và đồng vị", en: "Key ideas 3: counting particles and isotopes" }, slide: [10, 11], tiet: 2,
+        mucTieu: { vi: "Tính số proton, neutron, điện tích hạt nhân và số hạt trong một lượng chất; nêu khái niệm đồng vị, đồng vị bền và phóng xạ.", en: "Count protons, neutrons, the nuclear charge and the particles in a sample; define isotopes, stable and radioactive isotopes." },
+        noiDung: { vi: "Ví dụ 1: ²⁷₁₃Al, q = 2,08·10⁻¹⁸ C; 0,27 g nhôm có 7,83·10²² proton, 8,43·10²² neutron; II.3 đồng vị hydrogen, carbon, uranium; Câu hỏi 2 tr.95 (khối lượng riêng).", en: "Example 1 with aluminium; II.3 isotopes of hydrogen, carbon and uranium; Question 2 p.95 (density)." },
+        sanPham: { vi: "Lời giải Ví dụ 1 trong vở; số neutron của các đồng vị trong bảng; câu trả lời Câu hỏi 2 tr.95.", en: "The solution to Example 1; the numbers of neutrons in the table; the answer to Question 2 p.95." },
+        toChuc: {
+          chuyenGiao: "GV giao Ví dụ 1, câu a làm chung, câu b làm cá nhân (slide 10, 7 phút); giao nhóm tìm số neutron trong bảng đồng vị và trả lời Câu hỏi 2 tr.95 (slide 11, 8 phút).",
+          thucHien: "Học sinh tính số mol, số hạt bằng máy tính cầm tay; nhóm thảo luận đồng vị và vì sao nước nặng có khối lượng riêng lớn hơn nước thường.",
+          baoCao: "Một học sinh trình bày câu b; đại diện nhóm trả lời; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: đồng vị cùng Z, khác N (khác A), cùng tính chất hoá học; có đồng vị bền và đồng vị phóng xạ (Bài 23)."
+        } },
+      { ten: { vi: "Năng lực số và AI: đánh giá hình ảnh nguyên tử, hệ thống nhận diện đồng vị", en: "Digital skills and AI: judging atom pictures; an isotope-identification system" }, slide: [12, 13], tiet: 2,
+        mucTieu: { vi: "Tìm và dùng mô phỏng (1.1.NC1b); đánh giá thông tin đa phương tiện (1.2.NC1b); mô tả cấu trúc đơn giản của một hệ thống AI: đầu vào – mô hình – đầu ra (NLd).", en: "Find and use simulations; judge multimedia sources; describe a simple AI system: input – model – output." },
+        noiDung: { vi: "Tìm 3 hình mô hình nguyên tử, nhận xét tỉ lệ, nguồn; sơ đồ Input (Z, A) → Model (N = A − Z, so sánh Z) → Output; kiểm thử với (7, 14) và (6, 14).", en: "Find and judge 3 atom pictures; the Input → Model → Output diagram; test with (7, 14) and (6, 14)." },
+        sanPham: { vi: "Bảng tiêu chí đánh giá 3 hình của mỗi nhóm; sơ đồ hệ thống và kết quả kiểm thử (có thể làm trên bảng tính).", en: "Each group's checklist for 3 pictures; the system diagram and test results (a spreadsheet is fine)." },
+        toChuc: {
+          chuyenGiao: "GV giao nhóm tìm và đánh giá hình theo bảng tiêu chí (slide 12, 7 phút); giao thiết kế quy tắc và kiểm thử hệ thống nhận diện đồng vị (slide 13, 6 phút). Lớp không có mạng: dùng hình in sẵn.",
+          thucHien: "Nhóm dùng điện thoại hoặc máy tính tìm hình, ghi nguồn; viết quy tắc, thử với các cặp (Z, A), sửa quy tắc khi sai.",
+          baoCao: "Hai nhóm trình bày hình “sai tỉ lệ” và sơ đồ hệ thống; lớp nhận xét độ tin cậy của nguồn.",
+          ketLuan: "GV chốt: hình nguyên tử, kể cả hình 3D do máy tính và AI dựng, chỉ là mô hình; hệ thống AI cần dữ liệu vào đúng và phải được kiểm thử."
+        } },
+      { ten: { vi: "Luyện tập: trắc nghiệm và trò chơi hộp quà", en: "Practice: multiple choice and the mystery-box game" }, slide: [14, 15], tiet: 2,
+        mucTieu: { vi: "Củng cố kí hiệu hạt nhân, số neutron, công thức bán kính, khái niệm đồng vị và thí nghiệm Rutherford.", en: "Practise nuclear symbols, numbers of neutrons, the radius formula, isotopes and Rutherford's experiment." },
+        noiDung: { vi: "3 câu trắc nghiệm (R tỉ lệ A^(1/3); N của ²³⁸₉₂U = 146); 8 hộp quà về neutron, số khối, đồng vị, lá vàng, kích thước hạt nhân, điện tích ²⁷₁₃Al.", en: "3 multiple-choice questions; 8 mystery boxes." },
+        sanPham: { vi: "Đáp án trắc nghiệm; điểm của các đội trong trò chơi.", en: "Answers to the questions; team scores in the game." },
+        toChuc: {
+          chuyenGiao: "GV chiếu từng câu trắc nghiệm, cho 30 giây mỗi câu (slide 14, 4 phút); tổ chức trò chơi hộp quà theo 4 đội (slide 15, 5 phút).",
+          thucHien: "Học sinh chọn đáp án bằng thẻ A–D; các đội lần lượt chọn hộp và trả lời, có câu yêu cầu nói bằng tiếng Anh.",
+          baoCao: "Học sinh giải thích đáp án; GV ghi điểm các đội.",
+          ketLuan: "GV sửa lỗi thường gặp: nhầm A với Z, quên lấy căn bậc ba khi so sánh bán kính."
+        } },
+      { ten: { vi: "Vận dụng: đồng vị trong đời sống", en: "Application: isotopes in everyday life" }, slide: [16, 16], tiet: 2,
+        mucTieu: { vi: "Giải thích các đặc điểm của đồng vị trong thực tế (Phụ lục I).", en: "Explain features of isotopes in real life." },
+        noiDung: { vi: "Bảng ứng dụng ¹⁴C (định tuổi), ²³⁵U (nhiên liệu, làm giàu), ²H (nước nặng), ³⁵Cl – ³⁷Cl (nguyên tử khối trung bình ≈ 35,5).", en: "Uses of ¹⁴C, ²³⁵U, ²H, and the average atomic mass of chlorine." },
+        sanPham: { vi: "Mỗi nhóm nêu số p, n và một ứng dụng của một đồng vị; phép tính 35·0,758 + 37·0,242 ≈ 35,5.", en: "Each group gives p, n and one use of an isotope; the chlorine calculation." },
+        toChuc: {
+          chuyenGiao: "GV giao mỗi nhóm chọn một đồng vị trong bảng (slide 16, 4 phút).",
+          thucHien: "Nhóm thảo luận 1 phút, tính số p, n và chuẩn bị một câu tiếng Anh về ứng dụng.",
+          baoCao: "Đại diện nhóm trình bày 20 giây; lớp bổ sung.",
+          ketLuan: "GV chốt: tính chất hoá học giống nhau nhưng khối lượng và tính bền khác nhau làm các đồng vị có ứng dụng khác nhau."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [17, 19], tiet: 2,
+        mucTieu: { vi: "Ghi nhớ thuật ngữ tiếng Anh của bài; hệ thống hoá kiến thức; giao sản phẩm số 3.1.NC1a.", en: "Remember the English words; sum up the lesson; set the digital product." },
+        noiDung: { vi: "Trò chơi ghép thẻ thuật ngữ; ba ý ghi nhớ; làm 3–5 slide về 3 hạt nhân; bài tập sách bài tập; chuẩn bị Bài 22.", en: "A matching game; three key points; 3–5 slides about 3 nuclei; workbook exercises; prepare Lesson 22." },
+        sanPham: { vi: "Kết quả ghép thẻ; nội dung ghi nhớ trong vở; sản phẩm slide nộp trước buổi sau.", en: "The matching results; key points in notebooks; slides handed in before the next lesson." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ theo đội (slide 17, 3 phút); chiếu tổng kết, nêu tiêu chí chấm sản phẩm slide (slide 18, 2 phút).",
+          thucHien: "Mỗi đội cử một bạn lên ghép thẻ; học sinh trả lời lại câu dự đoán đầu giờ.",
+          baoCao: "Đội ghép nhanh nhất được cộng điểm; học sinh nhắc lại ba ý ghi nhớ.",
+          ketLuan: "GV chốt bài, nhận xét tiết học và chào lớp (slide 19)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -41,7 +142,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 21, please.", "Các em mở sách đến Bài 21."], ["Work in groups of four.", "Làm việc theo nhóm 4 bạn."]],
       tu: [["nuclear physics", "/ˈnjuːkliə ˈfɪzɪks/", "vật lí hạt nhân"], ["nucleus", "/ˈnjuːkliəs/", "hạt nhân (số nhiều: nuclei)"], ["structure", "/ˈstrʌktʃə(r)/", "cấu trúc"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 28; dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Thí nghiệm tán xạ hạt α, II. Cấu trúc hạt nhân – thành phần, kí hiệu (slide 4–8). Tiết 2: ví dụ tính số hạt, III. Đồng vị, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố, tổng kết (slide 9–17). CHƯA ĐỐI CHIẾU ĐƯỢC POWERPOINT của thầy (tệp quá lớn, công cụ không đọc được) – bài soạn theo SGK KNTT và phụ lục; thầy bổ sung hoạt động riêng nếu cần."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 28; dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Thí nghiệm tán xạ hạt α, thí nghiệm mô phỏng/video, II. Nucleon và kí hiệu hạt nhân (slide 4–9). Tiết 2: ví dụ tính số hạt, II.3. Đồng vị, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố, tổng kết (slide 10–19). CHƯA ĐỐI CHIẾU ĐƯỢC POWERPOINT của thầy (tệp quá lớn, công cụ không đọc được) – bài soạn theo SGK KNTT và phụ lục; thầy bổ sung hoạt động riêng nếu cần."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -57,7 +158,7 @@ window.BAI_GIANG = {
           { vi: "**Năng lực:** Tính số hạt trong hạt nhân; giải thích đặc điểm của đồng vị trong thực tế.", en: "**Skills:** Calculate the numbers of particles in a nucleus; explain the features of isotopes in real life." },
           { vi: "**Phẩm chất:** Chăm học; có trách nhiệm khi thảo luận nhóm; trung thực khi ghi chép, xử lí dữ liệu.", en: "**Attitudes:** Study hard; be responsible in group discussion; record and process data honestly." }
         ], so: true },
-        { p: { vi: "Nội dung: I. Thí nghiệm tán xạ hạt α · II. Cấu trúc hạt nhân · III. Đồng vị", en: "Outline: I. Alpha-particle scattering · II. The structure of the nucleus · III. Isotopes" } }
+        { p: { vi: "Nội dung: I. Thí nghiệm tán xạ hạt α · II. Nucleon và kí hiệu hạt nhân (II.1 Nucleon · II.2 Kí hiệu · II.3 Đồng vị)", en: "Outline: I. Alpha-particle scattering · II. Nucleons and nuclear symbols (II.1 Nucleons · II.2 Symbols · II.3 Isotopes)" } }
       ],
       giang: [
         ["Let's read our objectives together.", "Cùng đọc mục tiêu của bài."],
@@ -95,7 +196,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Is a picture of an atom on the internet always correct?", "Hình nguyên tử trên mạng có luôn đúng không?", "No. Most pictures are not to scale (không, hầu hết không theo tỉ lệ)."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["to scale", "/tə skeɪl/", "theo tỉ lệ"], ["input / output", "/ˈɪnpʊt ˈaʊtpʊt/", "đầu vào / đầu ra"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 11 (mô phỏng, đánh giá hình ảnh), slide 12 (hệ thống AI nhận diện đồng vị) và nhiệm vụ về nhà (slide 17)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 7 (mô phỏng PhET tán xạ α), slide 12 (đánh giá hình ảnh), slide 13 (hệ thống AI nhận diện đồng vị) và nhiệm vụ về nhà (slide 18)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -147,7 +248,7 @@ window.BAI_GIANG = {
             { ds: [
               { vi: "Hạt α (hạt nhân helium, mang điện dương) bắn vào lá vàng rất mỏng trong hộp chân không.", en: "Alpha particles (helium nuclei, positive) hit a very thin gold foil in a vacuum box." },
               { vi: "Đếm các đốm sáng trên màn huỳnh quang ở các góc khác nhau.", en: "Count the flashes on a fluorescent screen at different angles." },
-              { vi: "**Kết quả:** hầu hết hạt α đi thẳng; một số ít bị lệch; khoảng 1 trong 10⁴ hạt lệch hơn 90°, có hạt bật ngược lại.", en: "**Results:** most alpha particles go straight through; a few are deflected; about 1 in 10⁴ is deflected by more than 90°, and some bounce back." }
+              { vi: "**Kết quả:** hầu hết hạt α đi thẳng; một số ít bị lệch; rất ít hạt bật ngược lại – số đếm ở vị trí bật ngược chỉ cỡ 10⁻⁴ số đếm ở vị trí đi thẳng.", en: "**Results:** most alpha particles go straight through; a few are deflected; very few bounce back – the count at the bounce-back position is only about 10⁻⁴ of the count straight ahead." }
             ] }
           ]
         ] },
@@ -170,11 +271,13 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["Why did they use a very thin foil?", "Vì sao dùng lá vàng rất mỏng?", "So that each alpha particle meets only a few atoms (để hạt α chỉ đi qua ít lớp nguyên tử)."],
-        ["Why was the experiment done in a vacuum?", "Vì sao làm thí nghiệm trong chân không?", "Air molecules would stop or scatter the alpha particles (không khí cản và làm lệch hạt α)."]
+        ["Why was the experiment done in a vacuum?", "Vì sao làm thí nghiệm trong chân không?", "Air molecules would stop or scatter the alpha particles (không khí cản và làm lệch hạt α)."],
+        ["Activity p.92: why are there the most flashes straight ahead?", "Hoạt động tr.92: vì sao đốm sáng ở vị trí đi thẳng nhiều nhất?", "Most of the atom is empty space, so most particles pass through without hitting anything (nguyên tử chủ yếu là khoảng trống)."],
+        ["Why do some particles change direction? What does the count of 10⁻⁴ tell us?", "Vì sao một số hạt đổi hướng? Số đếm cỡ 10⁻⁴ cho biết gì?", "They pass close to a small, heavy, positive part and are repelled; so few do this that this part must be very small (lực đẩy của phần mang điện dương rất nhỏ, nặng)."]
       ],
       lenh: [["Look at the diagram and describe what happens to the alpha particles.", "Nhìn sơ đồ và mô tả điều xảy ra với các hạt alpha."]],
       tu: [["alpha particle", "/ˈælfə ˈpɑːtɪkl/", "hạt alpha"], ["scattering", "/ˈskætərɪŋ/", "sự tán xạ"], ["deflect", "/dɪˈflekt/", "làm lệch hướng"], ["fluorescent screen", "/flɔːˈresnt skriːn/", "màn huỳnh quang"]],
-      meo: "Theo SGK KNTT mục I (trang bài học Bài 21). Không dùng video: dùng sơ đồ; nếu có mạng, mở mô phỏng PhET “Rutherford Scattering” (slide 11). Câu nói của Rutherford (“bắn đạn pháo vào tờ giấy”) là giai thoại quen thuộc, kể để gây hứng thú."
+      meo: "Theo SGK KNTT mục I, tr.91–92 (Hoạt động tr.92, ý 1a–1c đưa vào hoiGV). Kiểm chứng bằng mô phỏng PhET “Rutherford Scattering” và video thí nghiệm thật ở slide 7. Câu nói của Rutherford (“bắn đạn pháo vào tờ giấy”) là giai thoại quen thuộc, kể để gây hứng thú."
     },
 
     /* ===== 6. I.2 Kết luận, kích thước ===== */
@@ -210,17 +313,71 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["Why do so few alpha particles bounce back?", "Vì sao rất ít hạt α bật ngược lại?", "The nucleus is so small that few particles come close to it (hạt nhân quá nhỏ nên ít hạt đến gần)."],
-        ["What force pushes the alpha particle back?", "Lực nào đẩy hạt α lại?", "Electric (Coulomb) repulsion between two positive charges (lực đẩy Coulomb)."]
+        ["What force pushes the alpha particle back?", "Lực nào đẩy hạt α lại?", "Electric (Coulomb) repulsion between two positive charges (lực đẩy Coulomb)."],
+        ["Question p.94: use formula (21.1) to find the radius of a gold-197 nucleus.", "Câu hỏi tr.94: dùng công thức (21.1) tính bán kính hạt nhân vàng-197.", "R = 1.2 × 10⁻¹⁵ × 197^(1/3) ≈ 1.2 × 10⁻¹⁵ × 5.82 ≈ 7.0 × 10⁻¹⁵ m; compare with Table 21.1 (so sánh với Bảng 21.1)."]
       ],
       lenh: [["Compare the size of the atom and the nucleus with your partner.", "So sánh kích thước nguyên tử và hạt nhân với bạn bên cạnh."]],
       tu: [["planetary model", "/ˈplænətri ˈmɒdl/", "mô hình hành tinh"], ["repulsion", "/rɪˈpʌlʃn/", "lực đẩy"], ["radius", "/ˈreɪdiəs/", "bán kính"]],
-      meo: "Theo SGK KNTT mục I và trang bài học Bài 21 (mô hình hành tinh nguyên tử; công thức R ≈ 1,2·10⁻¹⁵·A^(1/3) m và ví dụ nhôm). Phép so sánh viên bi – sân bóng chỉ để hình dung bậc độ lớn (10⁴ – 10⁵ lần)."
+      meo: "Theo SGK KNTT mục I và tr.94 (mô hình hành tinh nguyên tử – Hoạt động tr.92 ý 2; công thức (21.1) R = 1,2·10⁻¹⁵·A^(1/3) m, SGK lưu ý dùng tốt hơn với A > 12; Câu hỏi tr.94 cho học sinh kiểm tra công thức với Bảng 21.1). Tính lại: Al-27 → 3,6·10⁻¹⁵ m; Au-197 → 7,0·10⁻¹⁵ m. Phép so sánh viên bi – sân bóng chỉ để hình dung bậc độ lớn (10⁴ – 10⁵ lần)."
     },
 
-    /* ===== 7. II.1 Thành phần ===== */
+    /* ===== 7. Thí nghiệm: mô phỏng và video thật ===== */
+    {
+      them: true,
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment" },
+      tieu: { vi: "Kiểm chứng: bắn hạt α vào hai mô hình nguyên tử", en: "Check it: fire alpha particles at two atom models" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Tán xạ Rutherford (PhET)", en: "Rutherford Scattering (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/rutherford-scattering/latest/rutherford-scattering_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Rutherford Scattering”",
+              ds: [
+                { vi: "Màn hình Plum Pudding Atom (mô hình Thomson): bật súng α, quan sát – các hạt có bật ngược không?", en: "Plum Pudding Atom screen (Thomson's model): turn on the alpha gun and watch – do any particles bounce back?" },
+                { vi: "Màn hình Rutherford Atom: bật vết quỹ đạo (traces); hạt nào đi gần hạt nhân thì lệch mạnh, có hạt bật ngược.", en: "Rutherford Atom screen: turn on the traces; particles that pass close to the nucleus are deflected strongly, and some bounce back." },
+                { vi: "Tăng số proton của hạt nhân hoặc năng lượng hạt α: góc lệch thay đổi thế nào?", en: "Increase the number of protons or the alpha energy: how does the deflection change?" },
+                { vi: "Kết luận: chỉ mô hình có hạt nhân nhỏ, mang điện dương mới giải thích được hạt bật ngược.", en: "Conclude: only a model with a small, positive nucleus explains the particles that bounce back." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Thí nghiệm lá vàng thật (bản dựng lại)", en: "The real gold-foil experiment (a re-creation)" },
+              yt: "XBqHkraf8iE",
+              nguon: "YouTube – kênh BackstageScience, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Rutherford Gold Foil Experiment - Backstage Science”, tác giả BackstageScience",
+              ghi: { vi: "Video tiếng Anh; thầy/cô xem trước để chọn đoạn chiếu.", en: "The video is in English; preview it to choose the part to show." },
+              ds: [
+                { vi: "Hỏi trước khi xem: đặt máy đếm ở góc lớn thì số đếm nhiều hay ít?", en: "Ask before watching: with the detector at a large angle, will the count be high or low?" },
+                { vi: "Quan sát nguồn α, lá vàng, buồng chân không và máy đếm; ghi lại số đếm ở các góc.", en: "Watch the alpha source, the gold foil, the vacuum chamber and the detector; note the counts at different angles." },
+                { vi: "Kết luận: góc càng lớn, số đếm càng ít – đúng như kết quả của Rutherford.", en: "Conclude: the larger the angle, the lower the count – just like Rutherford's results." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's test the two models of the atom in a simulation.", "Cùng kiểm tra hai mô hình nguyên tử bằng mô phỏng."],
+        ["In the plum pudding model, the alpha particles hardly change direction.", "Với mô hình bánh pudding, các hạt alpha hầu như không đổi hướng."],
+        ["In Rutherford's model, a particle that comes very close to the nucleus bounces back.", "Với mô hình Rutherford, hạt đến rất gần hạt nhân thì bật ngược lại."],
+        ["In the video, scientists repeat the real experiment with a detector.", "Trong video, các nhà khoa học làm lại thí nghiệm thật với máy đếm."]
+      ],
+      hoiGV: [
+        ["Which model explains the particles that bounce back?", "Mô hình nào giải thích được hạt bật ngược?", "Rutherford's model: a tiny, positive nucleus (mô hình Rutherford – hạt nhân nhỏ, dương)."],
+        ["Why does the count fall when the detector angle gets bigger?", "Vì sao góc đặt máy đếm càng lớn thì số đếm càng ít?", "Only particles that pass very close to a nucleus are deflected a lot, and there are very few of them (chỉ rất ít hạt đi đủ gần hạt nhân)."]
+      ],
+      lenh: [["Work in pairs. One student controls the simulation, the other records what happens.", "Làm theo cặp. Một bạn điều khiển mô phỏng, một bạn ghi lại kết quả."]],
+      tu: [["trace", "/treɪs/", "vết (quỹ đạo)"], ["detector", "/dɪˈtektə(r)/", "máy dò, máy đếm"], ["vacuum chamber", "/ˈvækjuːm ˈtʃeɪmbə(r)/", "buồng chân không"]],
+      meo: "Slide thêm (5–8 phút) để kiểm chứng kết luận của mục I và đáp ứng năng lực số 1.1.NC1b, NLc (dùng phần mềm mô phỏng). PhET mở nhúng trong trang trình chiếu; video thật mở qua YouTube (bản nhúng không cookie). Không có mạng: dùng lại Hình ở slide 5–6 và mô tả kết quả bằng lời."
+    },
+
+    /* ===== 8. II.1 Thành phần ===== */
     {
       phut: 7,
-      hd: { vi: "Tiết 1 · II. Cấu trúc hạt nhân", en: "Period 1 · II. The structure of the nucleus" },
+      hd: { vi: "Tiết 1 · II. Nucleon và kí hiệu hạt nhân", en: "Period 1 · II. Nucleons and nuclear symbols" },
       tieu: { vi: "II.1. Nguyên tử gồm proton, neutron và electron", en: "II.1. An atom has protons, neutrons and electrons" },
       khoi: [
         { cot: [
@@ -260,17 +417,18 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["Why is almost all the mass of an atom in the nucleus?", "Vì sao gần như toàn bộ khối lượng nguyên tử nằm ở hạt nhân?", "Nucleons are about 1 800 times heavier than electrons (nucleon nặng gấp ~1 800 lần electron)."],
-        ["Is a whole atom charged?", "Nguyên tử có mang điện không?", "No. It has Z protons and Z electrons, so it is neutral (trung hoà về điện)."]
+        ["Is a whole atom charged?", "Nguyên tử có mang điện không?", "No. It has Z protons and Z electrons, so it is neutral (trung hoà về điện)."],
+        ["Question p.93: give the masses of the proton and the neutron in amu.", "Câu hỏi tr.93: tính khối lượng proton và neutron theo đơn vị amu.", "m_p ≈ 1.007276 amu, m_n ≈ 1.008665 amu (chia cho 1,66054·10⁻²⁷ kg)."]
       ],
       lenh: [["Copy the table into your notebook.", "Chép bảng vào vở."]],
       tu: [["proton", "/ˈprəʊtɒn/", "proton"], ["neutron", "/ˈnjuːtrɒn/", "neutron"], ["electron", "/ɪˈlektrɒn/", "electron"], ["atomic mass unit", "/əˈtɒmɪk mæs ˈjuːnɪt/", "đơn vị khối lượng nguyên tử (amu)"]],
-      meo: "Theo SGK KNTT mục II; số liệu khối lượng theo trang bài học Bài 21 (m_p, m_n, 1 amu). Khối lượng electron đổi ra amu: 9,109·10⁻³¹/1,66054·10⁻²⁷ ≈ 0,000549 amu. Câu hỏi nhanh lấy từ phần “kiểm tra bài cũ” của PowerPoint Bài 22 (câu 1)."
+      meo: "Theo SGK KNTT mục II.1 và Câu hỏi tr.93 (m_p ≈ 1,007276 amu; m_n ≈ 1,008665 amu; 1 amu = 1,66054·10⁻²⁷ kg). Khối lượng electron đổi ra amu: 9,109·10⁻³¹/1,66054·10⁻²⁷ ≈ 0,000549 amu. Câu hỏi nhanh lấy từ phần “kiểm tra bài cũ” của PowerPoint Bài 22 (câu 1)."
     },
 
-    /* ===== 8. II.2 Kí hiệu ===== */
+    /* ===== 9. II.2 Kí hiệu ===== */
     {
       phut: 9,
-      hd: { vi: "Tiết 1 · II. Cấu trúc hạt nhân", en: "Period 1 · II. The structure of the nucleus" },
+      hd: { vi: "Tiết 1 · II. Nucleon và kí hiệu hạt nhân", en: "Period 1 · II. Nucleons and nuclear symbols" },
       tieu: { vi: "II.2. Kí hiệu hạt nhân ᴬ_Z X", en: "II.2. The nuclear symbol ᴬ_Z X" },
       khoi: [
         { cot: [
@@ -311,15 +469,15 @@ window.BAI_GIANG = {
         ["How do we read ²³⁵₉₂U in English?", "Đọc ²³⁵₉₂U bằng tiếng Anh thế nào?", "“Uranium two three five” (uranium-235)."],
         ["Which number tells us the name of the element?", "Số nào cho biết tên nguyên tố?", "Z – the atomic number (Z, số thứ tự trong bảng tuần hoàn)."]
       ],
-      lenh: [["Write the symbols for gold (Z = 79, A = 197) and nitrogen (Z = 7, A = 14).", "Viết kí hiệu hạt nhân vàng (Z = 79, A = 197) và nitrogen (Z = 7, A = 14)."]],
+      lenh: [["Question p.95: write the symbols for gold (Z = 79, A = 197), helium (Z = 2, A = 4) and nitrogen (Z = 7, A = 14).", "Câu hỏi tr.95: viết kí hiệu hạt nhân vàng (Z = 79, A = 197), helium (Z = 2, A = 4) và nitrogen (Z = 7, A = 14)."]],
       tu: [["symbol", "/ˈsɪmbl/", "kí hiệu"], ["subtract", "/səbˈtrækt/", "trừ"], ["element", "/ˈelɪmənt/", "nguyên tố"]],
-      meo: "Theo SGK KNTT mục II và trang bài học (Ví dụ 1: ²³⁵₉₂U, ⁵⁶₂₆Fe). Đáp án lệnh: ¹⁹⁷₇₉Au, ¹⁴₇N. Câu hỏi nhanh lấy từ PowerPoint Bài 22, phần kiểm tra bài cũ (câu 5). Cách đọc tiếng Anh: “carbon-twelve”, “uranium-two-three-five”."
+      meo: "Theo SGK KNTT mục II.2 và Câu hỏi 1 tr.95 (ý nghĩa N = A − Z; cách đọc Z, N từ kí hiệu). Ví dụ ²³⁵₉₂U, ⁵⁶₂₆Fe theo trang bài học. Đáp án lệnh: ¹⁹⁷₇₉Au, ⁴₂He, ¹⁴₇N. Câu hỏi nhanh lấy từ PowerPoint Bài 22, phần kiểm tra bài cũ (câu 5). Cách đọc tiếng Anh: “carbon-twelve”, “uranium-two-three-five”."
     },
 
-    /* ===== 9. II.3 Ví dụ tính số hạt ===== */
+    /* ===== 10. II.3 Ví dụ tính số hạt ===== */
     {
       phut: 7,
-      hd: { vi: "Tiết 2 · II. Cấu trúc hạt nhân", en: "Period 2 · II. The structure of the nucleus" },
+      hd: { vi: "Tiết 2 · II. Nucleon và kí hiệu hạt nhân", en: "Period 2 · II. Nucleons and nuclear symbols" },
       tieu: { vi: "Ví dụ: tính số hạt và điện tích", en: "Example: counting particles and charge" },
       khoi: [
         { p: { vi: "**Ví dụ 1.** Cho hạt nhân ²⁷₁₃Al. a) Tính số proton, neutron, nucleon; điện tích hạt nhân. b) Tính số proton và số neutron trong 0,27 g nhôm (N_A = 6,02·10²³ mol⁻¹, khối lượng mol ≈ 27 g/mol).", en: "**Example 1.** Nucleus ²⁷₁₃Al. a) Find the numbers of protons, neutrons and nucleons, and the charge of the nucleus. b) Find the numbers of protons and neutrons in 0.27 g of aluminium (N_A = 6.02 × 10²³ mol⁻¹, molar mass ≈ 27 g/mol)." } },
@@ -354,11 +512,11 @@ window.BAI_GIANG = {
       meo: "Ví dụ vận dụng theo yêu cầu “tính toán số lượng hạt trong hạt nhân” (Phụ lục I). Đã tính lại: 13·6,02·10²¹ = 7,826·10²²; 14·6,02·10²¹ = 8,428·10²². Câu hỏi nhanh lấy từ PowerPoint Bài 22, phần kiểm tra bài cũ (câu 4)."
     },
 
-    /* ===== 10. III. Đồng vị ===== */
+    /* ===== 11. II.3. Đồng vị ===== */
     {
       phut: 8,
-      hd: { vi: "Tiết 2 · III. Đồng vị", en: "Period 2 · III. Isotopes" },
-      tieu: { vi: "III. Đồng vị", en: "III. Isotopes" },
+      hd: { vi: "Tiết 2 · II.3. Đồng vị", en: "Period 2 · II.3. Isotopes" },
+      tieu: { vi: "II.3. Đồng vị", en: "II.3. Isotopes" },
       khoi: [
         { p: { vi: "**Đồng vị** là những hạt nhân có **cùng số proton Z** nhưng **khác số neutron N** (do đó khác số khối A). Các đồng vị là cùng một nguyên tố, có tính chất hoá học gần như giống nhau.", en: "**Isotopes** are nuclei with the **same number of protons Z** but a **different number of neutrons N** (so a different mass number A). They are the same element and have almost the same chemical properties." } },
         { bang: {
@@ -389,14 +547,15 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["How many neutrons does tritium have?", "Tritium có bao nhiêu neutron?", "3 − 1 = 2."],
-        ["Are ¹⁴₆C and ¹⁴₇N isotopes? Why?", "¹⁴₆C và ¹⁴₇N có phải đồng vị không? Vì sao?", "No. They have different Z, so they are different elements (khác Z, là hai nguyên tố khác nhau)."]
+        ["Are ¹⁴₆C and ¹⁴₇N isotopes? Why?", "¹⁴₆C và ¹⁴₇N có phải đồng vị không? Vì sao?", "No. They have different Z, so they are different elements (khác Z, là hai nguyên tố khác nhau)."],
+        ["Question 2 p.95: why can substances of the same element have different densities?", "Câu hỏi 2 tr.95: vì sao các chất của cùng một nguyên tố có thể có khối lượng riêng khác nhau?", "They can be made of different isotopes with different masses, e.g. heavy water D₂O is about 1.1 g/cm³ (đồng vị khác khối lượng; nước nặng ≈ 1,1 g/cm³)."]
       ],
       lenh: [["Find the number of neutrons in each isotope in the table.", "Tìm số neutron của mỗi đồng vị trong bảng."]],
       tu: [["isotope", "/ˈaɪsətəʊp/", "đồng vị"], ["stable", "/ˈsteɪbl/", "bền"], ["radioactive", "/ˌreɪdiəʊˈæktɪv/", "phóng xạ"], ["deuterium", "/djuːˈtɪəriəm/", "đơteri"]],
-      meo: "Theo SGK KNTT và trang bài học Bài 21 (đồng vị hydrogen; ¹²C – ¹⁴C). Câu hỏi nhanh và câu hoiGV thứ hai lấy ý từ PowerPoint Bài 22, phần kiểm tra bài cũ (câu 3: đồng vị cùng Z khác N)."
+      meo: "Theo SGK KNTT mục II.3 (SGK xếp đồng vị là ý 3 của mục II) và Câu hỏi 2 tr.95; trang bài học Bài 21 (đồng vị hydrogen; ¹²C – ¹⁴C). Nước nặng D₂O ≈ 1,11 g/cm³ so với nước thường 1,00 g/cm³. Câu hỏi nhanh và câu hoiGV thứ hai lấy ý từ PowerPoint Bài 22, phần kiểm tra bài cũ (câu 3: đồng vị cùng Z khác N)."
     },
 
-    /* ===== 11. Năng lực số: mô phỏng, đánh giá hình ảnh ===== */
+    /* ===== 12. Năng lực số: mô phỏng, đánh giá hình ảnh ===== */
     {
       phut: 7,
       hd: { vi: "Tiết 2 · Năng lực số & AI", en: "Period 2 · Digital skills & AI" },
@@ -433,10 +592,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in groups. Each group checks three pictures.", "Làm việc nhóm. Mỗi nhóm kiểm tra ba hình."]],
       tu: [["plum pudding model", "/plʌm ˈpʊdɪŋ ˈmɒdl/", "mô hình “bánh pudding nho” (Thomson)"], ["reliable source", "/rɪˈlaɪəbl sɔːs/", "nguồn đáng tin cậy"], ["checklist", "/ˈtʃeklɪst/", "bảng tiêu chí"]],
-      meo: "Hoạt động cho năng lực số 1.1.NC1b, 1.2.NC1b và khung 3439 NLc (Phụ lục I/III). Phụ lục nói “video mô phỏng 3D”: trang không dùng video → dùng mô phỏng tương tác PhET (học sinh tự tìm; trang không gắn liên kết ngoài). Mô hình Thomson chỉ giới thiệu để so sánh."
+      meo: "Hoạt động cho năng lực số 1.1.NC1b, 1.2.NC1b và khung 3439 NLc (Phụ lục I/III). Phụ lục nói “video mô phỏng 3D”: trang không dùng video → dùng mô phỏng tương tác PhET (học sinh tự tìm để rèn kĩ năng tìm kiếm; liên kết chính thức đã gắn ở slide 7 để đối chiếu). Mô hình Thomson chỉ giới thiệu để so sánh."
     },
 
-    /* ===== 12. AI NLd: hệ thống nhận diện đồng vị ===== */
+    /* ===== 13. AI NLd: hệ thống nhận diện đồng vị ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · AI – NLd", en: "Period 2 · AI – NLd" },
@@ -466,7 +625,7 @@ window.BAI_GIANG = {
       meo: "Đáp ứng khung 3439 NLd (Phụ lục I/III: Input số A, Z – Model cấu tạo nucleon – Output tính chất đồng vị). Có thể làm trong bảng tính: cột Z, A; cột N = A − Z; cột so sánh =IF(AND(Z1=Z2;A1<>A2);\"đồng vị\";\"không\")."
     },
 
-    /* ===== 13. Luyện tập: trắc nghiệm ===== */
+    /* ===== 14. Luyện tập: trắc nghiệm ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -508,7 +667,7 @@ window.BAI_GIANG = {
       meo: "Câu 1 theo PowerPoint Bài 22, phần kiểm tra bài cũ (câu 2); câu 2 theo câu hỏi tự kiểm tra của trang bài học Bài 21 (câu 5); câu 3 bổ sung. Còn thời gian: đề luyện tập Bài 21 trên trang."
     },
 
-    /* ===== 14. Luyện tập: hộp quà ===== */
+    /* ===== 15. Luyện tập: hộp quà ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -551,7 +710,7 @@ window.BAI_GIANG = {
       meo: "Hộp 2 và hộp 4 theo PowerPoint Bài 22 (cả hai bộ), phần kiểm tra bài cũ về Bài 21 (câu 5, câu 3); các hộp khác soạn theo SGK."
     },
 
-    /* ===== 15. Vận dụng ===== */
+    /* ===== 16. Vận dụng ===== */
     {
       phut: 4,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -582,7 +741,7 @@ window.BAI_GIANG = {
       meo: "Phần vận dụng theo yêu cầu “giải thích các đặc điểm của đồng vị trong thực tế” (Phụ lục I). Tỉ lệ đồng vị là số liệu quen thuộc đã làm tròn; phép tính Cl dùng số khối nên chỉ gần đúng (35,48 ≈ 35,5)."
     },
 
-    /* ===== 16. Củng cố: ghép thẻ ===== */
+    /* ===== 17. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -612,7 +771,7 @@ window.BAI_GIANG = {
       meo: "Mỗi đội cử 1 bạn lên ghép, đội ghép nhanh nhất được cộng điểm. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 17. Tổng kết + về nhà ===== */
+    /* ===== 18. Tổng kết + về nhà ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },

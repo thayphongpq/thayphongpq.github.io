@@ -22,14 +22,140 @@
    - KGV, đúng/sai câu d nói về phương trình trạng thái (Bài 11) → thay bằng câu về độ không tuyệt đối. Đáp án bài giảng: a Đ, b Đ, c S.
    - PPTVL 12: trắc nghiệm Câu 1, 2, 5, 6 và 3 câu trả lời ngắn mất công thức/hình/số liệu → bỏ. Phần Định luật Dalton (mở rộng) không thuộc
      yêu cầu cần đạt → không đưa vào.
-   - Không dùng video; thí nghiệm mô tả bằng sơ đồ và bảng số liệu.
+   - Không dùng video; thí nghiệm mô tả bằng sơ đồ và bảng số liệu. (Rà soát 13/12/2026: đã thêm mô phỏng và video thật ở slide 14 – phần thêm.)
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân (6,1), tiếng Anh dùng dấu chấm (6.1). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (6,1), tiếng Anh dùng dấu chấm (6.1).
+   Rà soát 13/12/2026: đối chiếu trang SGK KNTT (vietjack.com, loigiaihay.com): bài bắt đầu tr.41 (sửa “trang 40” → 41 ở slide 1), Hoạt động 1, 2
+   tr.41, Câu hỏi tr.42, Bài tập ví dụ tr.43, Bài tập 1, 2 tr.44. Bảng kết quả thí nghiệm khớp số liệu lời giải SGK (30/27/33/35 mL; 297,5/273,5/
+   314,5/332,3 K). Tính lại mọi phép tính (V/T; 283 cm³; 6,1 L – 7,8 L; 5,7 L; 5,1 L; 8 L; 100 cm; 291 K; 700 K; khớp hàm −192,9 °C, R² 0,994) – đúng.
+   Sửa slide 7: lí do nét đứt (cũ “thể tích không thể âm” – sai; nay: đường ngoại suy, khí hoá lỏng trước −273 °C). Thêm hình xi-lanh-dang-ap.svg
+   (slide 6), do-thi-v-t.svg (slide 7); sửa thi-nghiem-charles.svg (nâng mực nước để cột khí ngập trong nước). Thêm slide 14 góc thí nghiệm
+   (PhET Gases Intro – màn hình Laws, giữ Pressure ↕V; video “Verifying Charles’ Law | Syringe in Hot and Cold Water Experiment” – Smart Culture
+   Education), đánh số lại 14–25 → 15–26; slide 12: 8 → 7 phút, slide 13: 12 → 10 phút để tiết 2 = 44 phút; thêm đáp án mẫu hộp quà; thêm khbd
+   (10 hoạt động). Thầy xem lại: nhãn p₁, p₂ trong Hình 10.2 SGK (bài giảng dùng hình riêng, p₁ ở trên → p₁ < p₂; vietjack cũng ra p₂ > p₁). */
 window.BAI_GIANG = {
   ma: "vl12-bai10",
   tomTat: "../#/bai/bai-10-dinh-luat-charles",
   tieuDe: { vi: "Bài 10. Định luật Charles", en: "Lesson 10. Charles's law" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai10.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "3 tiết (135 phút) · tuần 12–13 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET và video (slide 14).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 14)." },
+        { vi: "Bộ thí nghiệm định luật Charles cho mỗi nhóm (theo SGK): xi lanh thuỷ tinh 50 mL ĐCNN 1 mL, nhiệt kế điện tử, 3 cốc thuỷ tinh, nút cao su, giá đỡ, nước đá, nước ấm, nước nóng, dầu bôi trơn.", en: "A Charles's law kit for each group (as in the textbook): a 50 mL glass syringe (1 mL divisions), a digital thermometer, 3 beakers, a rubber stopper, a stand, ice water, warm water, hot water, lubricating oil." },
+        { vi: "Phiếu học tập (bảng số liệu nhóm, slide 13); bảng tính chung (Google Trang tính hoặc Excel) có sẵn các cột Nhóm, t, T, V, V/T; thẻ đáp án A, B, C, D.", en: "Worksheets (group data table, slide 13); a shared spreadsheet with columns Group, t, T, V, V/T; answer cards A, B, C, D." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay, giấy kẻ ô li.", en: "Physics 12 textbook, notebook, calculator, graph paper." },
+        { vi: "Ôn Bài 9 (định luật Boyle, các thông số trạng thái, đổi °C sang K); mỗi nhóm một điện thoại hoặc máy tính có bảng tính để nhập số liệu, vẽ đồ thị và làm báo cáo số.", en: "Review Lesson 9 (Boyle's law, state variables, °C to K); one phone or computer with a spreadsheet per group for the data, the graph and the digital report." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu; khởi động so sánh sự nở vì nhiệt, ô chữ CHARLES", en: "Warm-up: thermal expansion, the CHARLES crossword" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Nắm mục tiêu, năng lực số và AI của bài; nhận ra chất khí nở vì nhiệt nhiều hơn chất rắn, chất lỏng và mọi chất khí nở như nhau; nêu câu hỏi mở đầu.", en: "Know the objectives, digital skills and AI goals; see that gases expand much more than solids and liquids and that all gases expand by the same amount; raise the big question." },
+        noiDung: { vi: "Mục tiêu theo Phụ lục I; bảng năng lực số, AI; bảng độ tăng thể tích của 1 000 cm³ các chất khi tăng 50 °C; câu hỏi mở đầu SGK tr.41; ô chữ 7 hàng, từ khoá CHARLES.", en: "Objectives; digital skills and AI table; the volume increase of 1 000 cm³ of substances heated by 50 °C; the big question (p.41); a 7-row crossword with the keyword CHARLES." },
+        sanPham: { vi: "Nhận xét: chất khí nở nhiều nhất và các chất khí nở như nhau (≈ 183 cm³); câu trả lời các hàng ô chữ, từ khoá CHARLES; dự đoán ban đầu cho câu hỏi mở đầu.", en: "Gases expand most and all gases by the same amount (≈ 183 cm³); the crossword answers and the keyword CHARLES; a first guess at the big question." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, đọc mục tiêu và năng lực số, AI (slide 1–3, 5 phút); chiếu bảng độ nở vì nhiệt (slide 4), giao câu hỏi trắc nghiệm và câu hỏi “Why do we not fill a drink bottle to the very top?”; chia lớp 4 đội chơi ô chữ (slide 5): trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm.",
+          thucHien: "Học sinh thảo luận cặp 1 phút so sánh ba cột của bảng, chọn đáp án; các đội chọn hàng ô chữ, nghe gợi ý tiếng Anh, thảo luận 10–15 giây rồi trả lời.",
+          baoCao: "Đại diện cặp nêu nhận xét; lớp giơ thẻ đáp án; đội trả lời đúng đánh vần từ bằng tiếng Anh, đội đoán được từ khoá CHARLES được thưởng điểm.",
+          ketLuan: "GV chốt: chất khí nở vì nhiệt nhiều và như nhau với mọi chất khí; nêu câu hỏi mở đầu “giữ p không đổi, V phụ thuộc T thế nào?” để vào mục I."
+        } },
+      { ten: { vi: "Hình thành kiến thức I.1–3: Quá trình đẳng áp, nghiên cứu của Charles, định luật Charles", en: "The isobaric process, Charles's research, Charles's law" }, slide: [6, 9], tiet: 1,
+        mucTieu: { vi: "Định nghĩa quá trình đẳng áp; giải thích cách vẽ đồ thị V = V₀(1 + αt) (Hoạt động 1 tr.41); chứng tỏ V tỉ lệ thuận với T (Hoạt động 2 tr.41); phát biểu và viết biểu thức định luật Charles.", en: "Define an isobaric process; explain how to draw V = V₀(1 + αt) (Activity 1, p.41); show that V is proportional to T (Activity 2, p.41); state and write Charles's law." },
+        noiDung: { vi: "Định nghĩa đẳng áp và ví dụ xi lanh có pit-tông tự do (hình mới); nhận xét của Charles α = 1/273 K⁻¹; đồ thị V – t cắt trục t tại −273 °C; đổi T = t + 273 → V/T = hằng số; định luật Charles V₁/T₁ = V₂/T₂; giải thích bằng mô hình động học phân tử.", en: "The definition and the free-piston example (new figure); Charles's result α = 1/273 K⁻¹; the V – t graph meets the t axis at −273 °C; T = t + 273 gives V/T = constant; Charles's law V₁/T₁ = V₂/T₂; a kinetic-model explanation." },
+        sanPham: { vi: "Định nghĩa trong vở; đồ thị V – t vẽ qua hai điểm (0; V₀) và (−273 °C; 0); các bước biến đổi ra V = (V₀/273)·T; phát biểu định luật; đáp án các câu hỏi nhanh (pressure; 283 cm³; tỉ lệ với thể tích; V/T = hằng số).", en: "The definition in notebooks; the V – t line through (0; V₀) and (−273 °C; 0); the steps to V = (V₀/273)·T; the law; answers to the quick questions (pressure; 283 cm³; proportional to the volume; V/T = constant)." },
+        toChuc: {
+          chuyenGiao: "GV yêu cầu học sinh tự định nghĩa quá trình đẳng áp từ định nghĩa đẳng nhiệt (slide 6, 5 phút); giao thảo luận cặp Hoạt động 1 tr.41 – vẽ đồ thị V = V₀(1 + αt) (slide 7, 9 phút) và Hoạt động 2 – đổi sang kelvin (slide 8, 8 phút); câu lệnh “Find the two points and draw the line in your notebook.”",
+          thucHien: "Học sinh làm việc cặp: tìm hai điểm của đồ thị, vẽ vào vở; biến đổi V = V₀(1 + t/273) thành V = (V₀/273)·T; tính câu hỏi nhanh 273 cm³ → 283 cm³. GV đi quanh lớp gợi ý bằng câu tiếng Anh ngắn.",
+          baoCao: "Một học sinh lên bảng trình bày các bước (“Show the steps on the board.”); lớp chọn đáp án các câu hỏi nhanh; học sinh khác nhận xét.",
+          ketLuan: "GV chốt định luật Charles (slide 9): V/T = hằng số, V₁/T₁ = V₂/T₂, T phải tính bằng K; đường V – t không qua gốc, đường V – T kéo dài qua gốc. Cả lớp đọc to định luật bằng tiếng Anh. Hết tiết 1."
+        } },
+      { ten: { vi: "Hình thành kiến thức I (tiếp): Đường đẳng áp, độ không tuyệt đối", en: "Isobars and absolute zero" }, slide: [10, 10], tiet: 2,
+        mucTieu: { vi: "Nêu được dạng đường đẳng áp trong hệ (V, T); so sánh áp suất của hai đường đẳng áp (Câu hỏi 1 tr.42); nêu ý nghĩa độ không tuyệt đối.", en: "Describe an isobar on (V, T) axes; compare the pressures of two isobars (Question 1, p.42); explain absolute zero." },
+        noiDung: { vi: "Hình hai đường đẳng áp p₁, p₂; kẻ đường đẳng nhiệt cắt hai đường, áp dụng định luật Boyle; 0 K ≈ −273 °C.", en: "The figure of two isobars p₁, p₂; draw an isotherm across them and use Boyle's law; 0 K ≈ −273 °C." },
+        sanPham: { vi: "Lập luận V₁ > V₂ → p₁ < p₂ (đường ở trên có áp suất nhỏ hơn); đáp án câu hỏi nhanh: đường thoải nhất có áp suất lớn nhất.", en: "The reasoning V₁ > V₂ → p₁ < p₂ (the higher line has the lower pressure); the quick question: the least steep line has the highest pressure." },
+        toChuc: {
+          chuyenGiao: "GV chiếu hình hai đường đẳng áp (slide 10, 8 phút), giao câu lệnh “Draw a vertical line on the graph and compare V₁ and V₂.”",
+          thucHien: "Học sinh làm cá nhân 2 phút rồi thảo luận cặp, dùng định luật Boyle để so sánh p₁, p₂.",
+          baoCao: "Học sinh trả lời bằng tiếng Anh ngắn (“p one is lower”); lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt: đường đẳng áp là đường thẳng kéo dài qua gốc; ở cùng T, đường càng thấp áp suất càng lớn; độ không tuyệt đối 0 K ≈ −273 °C, khí thực hoá lỏng trước khi tới đó."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: Thí nghiệm minh hoạ định luật Charles (thực hành nhóm, mô phỏng, video)", en: "The demonstration experiment: group practical, simulation, video" }, slide: [11, 14], tiet: 2,
+        mucTieu: { vi: "Thiết kế phương án, lựa chọn dụng cụ, thực hiện thí nghiệm khảo sát V theo T khi p không đổi; xử lí số liệu, rút ra V/T gần không đổi; trung thực khi ghi số liệu.", en: "Plan, choose apparatus and do the experiment on V and T at constant p; process the data and find V/T nearly constant; record data honestly." },
+        noiDung: { vi: "Dụng cụ và 5 bước tiến hành (hình bố trí thí nghiệm); Bảng kết quả mẫu (V/T ≈ 0,10 mL/K), 2 câu thảo luận, sai số; phiếu học tập nhóm; mô phỏng PhET Gases Intro (giữ áp suất) và video xi lanh trong nước nóng/lạnh.", en: "Apparatus and the 5 steps (set-up figure); the sample results (V/T ≈ 0.10 mL/K), 2 discussion questions, errors; the group worksheet; the PhET Gases Intro simulation (constant pressure) and the syringe video." },
+        sanPham: { vi: "Phiếu học tập có số liệu của nhóm, cột T và V/T; đồ thị V – T trên giấy hoặc bảng tính; trả lời 2 câu thảo luận; dự đoán 300 K → 450 K thì V tăng 1,5 lần được mô phỏng xác nhận.", en: "Each group's worksheet with T and V/T; a V – T graph on paper or in the spreadsheet; answers to the 2 discussion questions; the 1.5-times prediction checked by the simulation." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu dụng cụ và các bước (slide 11, 8 phút), hỏi “Why do we oil the piston?”; phân tích Bảng kết quả mẫu (slide 12, 7 phút); giao các nhóm làm thí nghiệm và điền phiếu (slide 13, 10 phút), phân vai: bấm giờ, đọc xi lanh, ghi số liệu; slide 14 (5 phút): yêu cầu dự đoán trước khi chạy mô phỏng và xem video.",
+          thucHien: "Các nhóm tra dầu, đặt pit-tông 30 mL, nhúng lần lượt vào cốc nước đá, nước ấm, nước nóng, đợi 3 phút mỗi lần, ghi t và V; tính T, V/T bằng máy tính cầm tay hoặc công thức bảng tính; quan sát mô phỏng (giữ Pressure ↕V, đun nóng) và video. Nhóm thiếu dụng cụ dùng mô phỏng.",
+          baoCao: "Đại diện 2 nhóm đọc tỉ số V/T và nhận xét; cả lớp so sánh với Bảng kết quả mẫu và với kết quả mô phỏng; trả lời 2 câu thảo luận.",
+          ketLuan: "GV chốt: V/T gần như không đổi → kết quả phù hợp định luật Charles; coi là đẳng áp vì pit-tông chuyển động tự do; nêu nguyên nhân sai số (ĐCNN 1 mL, ma sát, chưa cân bằng nhiệt); nhắc an toàn với nước nóng và dọn dụng cụ."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Bài tập ví dụ (SGK tr.43)", en: "Worked example (p.43)" }, slide: [15, 15], tiet: 2,
+        mucTieu: { vi: "Vận dụng định luật Charles giải bài tập cơ bản theo các bước: xác định quá trình – trạng thái 1, 2 – áp dụng định luật.", en: "Use Charles's law in a basic problem: identify the process, list states 1 and 2, apply the law." },
+        noiDung: { vi: "Bài tập ví dụ 32 °C → 117 °C, thể tích tăng 1,7 lít; câu hỏi nhanh 20 °C → 98 °C, tăng 1,2 lít.", en: "The worked example 32 °C → 117 °C, volume up by 1.7 L; the quick question 20 °C → 98 °C, up by 1.2 L." },
+        sanPham: { vi: "Lời giải V₁ = 6,1 L, V₂ = 7,8 L; đáp án câu hỏi nhanh 5,7 lít.", en: "Answers V₁ = 6.1 L, V₂ = 7.8 L; the quick question 5.7 L." },
+        toChuc: {
+          chuyenGiao: "GV chiếu đề (slide 15, 6 phút), hướng dẫn các bước: “First change both temperatures to kelvin.”; giao câu hỏi nhanh tự giải.",
+          thucHien: "Học sinh giải cá nhân vào vở, kiểm tra lại bằng tỉ số V/T (0,02 L/K).",
+          baoCao: "Một học sinh lên bảng trình bày; lớp chọn đáp án câu hỏi nhanh.",
+          ketLuan: "GV chốt các bước giải và lỗi thường gặp: quên đổi sang K. Hết tiết 2; giao ôn định luật và hoàn thiện số liệu nhóm."
+        } },
+      { ten: { vi: "Hình thành kiến thức IV: Các định luật Boyle và Charles là các định luật gần đúng", en: "Boyle's and Charles's laws are approximate" }, slide: [16, 16], tiet: 3,
+        mucTieu: { vi: "Nêu được giới hạn áp dụng của hai định luật và khái niệm khí lí tưởng.", en: "State the limits of the two laws and define an ideal gas." },
+        noiDung: { vi: "Điều kiện thí nghiệm (p không quá 10⁶ Pa, T không dưới 200 K); khí thực và khí lí tưởng.", en: "The experimental conditions (p up to 10⁶ Pa, T not below 200 K); real gases and the ideal gas." },
+        sanPham: { vi: "Câu trả lời: không dùng định luật Charles dự đoán thể tích không khí ở −250 °C.", en: "The answer: Charles's law cannot predict the volume of air at −250 °C." },
+        toChuc: {
+          chuyenGiao: "GV giao học sinh đọc mục IV SGK (slide 16, 3 phút) và trả lời câu hỏi về −250 °C.",
+          thucHien: "Học sinh đọc cá nhân, gạch chân các điều kiện.",
+          baoCao: "Một học sinh trả lời bằng tiếng Anh ngắn.",
+          ketLuan: "GV chốt khái niệm khí lí tưởng và giới hạn của định luật; dẫn sang hoạt động AI dự báo ở nhiệt độ cực hạn."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: dữ liệu có cấu trúc, cảm biến, báo cáo số; mô hình dự báo ở nhiệt độ cực hạn", en: "Digital skills and AI: data, sensors, report; predicting at extreme temperatures" }, slide: [17, 18], tiet: 3,
+        mucTieu: { vi: "Tổ chức số liệu vào bảng tính có cấu trúc, nêu lợi ích của cảm biến, lập báo cáo số có đồ thị đẳng áp (1.3.NC1b, 5.2.NC1b, 3.1.NC1a); dùng mô hình dự báo, đánh giá dự báo so với kết quả quan sát; phân tích lợi ích, rủi ro của AI điều khiển nhiệt độ (NLc, NLa).", en: "Organise data in a structured spreadsheet, explain the benefits of sensors, make a digital report with an isobar graph; use a predictive model and judge it against observations; analyse the benefits and risks of AI temperature control (NLc, NLa)." },
+        noiDung: { vi: "Bảng tính chung có công thức T = t + 273, V/T; bộ ghi dữ liệu có cảm biến; cấu trúc báo cáo số; hai mô hình dự báo từ cùng 4 điểm: chỉ khớp số liệu (V = 0 ở ≈ −193 °C) và theo định luật (V = 0 ở −273 °C); AI điều khiển nhiệt độ trong nhà máy, kho khí.", en: "A shared spreadsheet with formulas T = t + 273 and V/T; a data logger with sensors; the report outline; two predictive models from the same 4 points: a data-only fit (V = 0 at ≈ −193 °C) and the law (V = 0 at −273 °C); AI temperature control in factories and gas stores." },
+        sanPham: { vi: "Bảng tính của lớp và đồ thị V – T; nhận xét: R² cao chưa chắc dự báo đúng ngoài vùng đo; ý kiến về sự cần thiết của con người giám sát hệ thống AI.", en: "The class spreadsheet and V – T graph; the idea that a high R² does not guarantee good predictions outside the data; opinions on why people must supervise AI systems." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn nhập số liệu các nhóm vào bảng tính chung, dùng công thức =B2+273 (slide 17, 6 phút); chiếu đồ thị hai mô hình (slide 18, 8 phút), giao câu hỏi “Why does the data-only model give −193 °C?”. Lớp không có máy tính: dùng giấy kẻ ô li và số liệu mẫu.",
+          thucHien: "Nhóm nhập số liệu, vẽ biểu đồ, thêm đường xu hướng tuyến tính và đọc giao điểm với V = 0; thảo luận lợi ích, rủi ro của AI điều khiển nhiệt độ tự động.",
+          baoCao: "Nhóm báo cáo nhiệt độ ứng với V = 0 tìm được và so sánh với −273 °C; một nhóm nêu rủi ro khi cảm biến hỏng.",
+          ketLuan: "GV chốt: mô hình dự báo cần kết hợp số liệu với định luật vật lí và giới hạn áp dụng; hệ thống AI cần con người giám sát, có báo động và dừng khẩn cấp."
+        } },
+      { ten: { vi: "Luyện tập: trắc nghiệm, trò chơi hộp quà bí mật, đúng/sai", en: "Practice: multiple choice, mystery boxes, true or false" }, slide: [19, 21], tiet: 3,
+        mucTieu: { vi: "Củng cố định luật Charles, đồ thị đẳng áp và kĩ năng giải bài tập; luyện từ vựng tiếng Anh.", en: "Practise Charles's law, isobars and problem solving; practise the English words." },
+        noiDung: { vi: "3 câu trắc nghiệm; 6 hộp quà (đổi K, 6 L → 8 L, bình cầu – giọt thuỷ ngân 100 cm…); 6 câu đúng/sai.", en: "3 multiple-choice questions; 6 mystery boxes (to kelvin, 6 L → 8 L, the flask and mercury drop 100 cm…); 6 true/false statements." },
+        sanPham: { vi: "Đáp án trắc nghiệm B, B, A (5,1 lít); câu trả lời các hộp quà; đáp án đúng/sai Đ, Đ, S, S, Đ, S; điểm các đội.", en: "Multiple-choice answers B, B, A (5.1 L); the mystery-box answers; true/false T, T, F, F, T, F; team scores." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trắc nghiệm giơ thẻ (slide 19, 4 phút), trò chơi hộp quà theo 4 đội (slide 20, 5 phút), trò chơi đúng/sai (slide 21, 4 phút, mỗi câu 20 giây).",
+          thucHien: "Học sinh giải nhanh vào nháp; các đội chọn hộp, bàn 10 giây rồi trả lời; nghe câu đúng/sai tiếng Anh và quyết định.",
+          baoCao: "Lớp giơ thẻ; đại diện đội trả lời, đội nói tiếng Anh được thưởng điểm; học sinh giải thích câu sai.",
+          ketLuan: "GV sửa lỗi thường gặp: dùng °C trong V₁/T₁ = V₂/T₂, nhầm tỉ lệ thuận với tỉ lệ nghịch; tổng kết điểm."
+        } },
+      { ten: { vi: "Vận dụng: bài tập SGK tr.44 và hiện tượng thực tế", en: "Application: problems (p.44) and real phenomena" }, slide: [22, 22], tiet: 3,
+        mucTieu: { vi: "Vận dụng định luật Charles giải bài tập và giải thích hiện tượng thực tế liên quan đến quá trình đẳng áp (Câu hỏi 2 tr.42).", en: "Use Charles's law to solve problems and explain real isobaric phenomena (Question 2, p.42)." },
+        noiDung: { vi: "Bài 1: thể tích tăng 10% khi tăng tới 47 °C; Bài 2: 12 g khí, 4 lít, 7 °C, sau đun nóng ρ = 1,2 g/lít; khinh khí cầu, bóng bàn móp, bóng bay ngoài nắng.", en: "Problem 1: volume up 10% when heated to 47 °C; Problem 2: 12 g of gas, 4 L, 7 °C, density 1.2 g/L after heating; hot-air balloons, dented table-tennis balls, balloons in the sun." },
+        sanPham: { vi: "Lời giải T₁ ≈ 291 K ≈ 18 °C; T₂ = 700 K (427 °C); giải thích khinh khí cầu bay lên, bóng bàn phồng lại.", en: "Answers T₁ ≈ 291 K ≈ 18 °C; T₂ = 700 K (427 °C); explanations of the hot-air balloon and the table-tennis ball." },
+        toChuc: {
+          chuyenGiao: "GV giao bài 1 cá nhân, bài 2 theo cặp (slide 22, 6 phút): “Solve problem one on your own, then problem two in pairs.”; nêu câu hỏi về khinh khí cầu.",
+          thucHien: "Học sinh giải vào vở; thảo luận cặp giải thích hiện tượng.",
+          baoCao: "Hai học sinh lên bảng trình bày; một số học sinh giải thích hiện tượng bằng câu tiếng Anh ngắn.",
+          ketLuan: "GV chốt: bài 2 phải tìm V₂ = m/ρ trước; luôn đổi sang K. Bài nào chưa xong giao về nhà."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [23, 26], tiet: 3,
+        mucTieu: { vi: "Hệ thống kiến thức, từ vựng; trả lời câu hỏi mở đầu; giao nhiệm vụ báo cáo số và nhiệm vụ AI.", en: "Sum up knowledge and vocabulary; answer the big question; give the digital report and AI homework." },
+        noiDung: { vi: "Trò chơi ghép thẻ Anh – Việt 10 cặp; phần Em đã học; nhiệm vụ về nhà; chuẩn bị Bài 11.", en: "Match 10 English–Vietnamese cards; What we have learnt; homework; prepare Lesson 11." },
+        sanPham: { vi: "Kết quả ghép thẻ; học sinh ghi nhiệm vụ về nhà (báo cáo thực hành số, nhiệm vụ AI).", en: "Matching results; homework written down (digital practical report, AI task)." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức ghép thẻ (slide 23, 3 phút), chiếu phần tổng kết (slide 24, 2 phút) và nhiệm vụ về nhà (slide 25, 1 phút).",
+          thucHien: "Học sinh xung phong lên bảng ghép thẻ, đọc to thuật ngữ tiếng Anh; ghi nhiệm vụ.",
+          baoCao: "Học sinh trả lời câu hỏi “Gas heated from 300 K to 600 K at constant pressure: what happens to V?” (tăng gấp đôi).",
+          ketLuan: "GV tổng kết bài, nhắc nộp báo cáo thực hành số trước buổi sau; chào lớp (slide 26)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -46,9 +172,9 @@ window.BAI_GIANG = {
         ["Last lesson we kept the temperature constant. Today we keep the pressure constant.", "Bài trước ta giữ nhiệt độ không đổi. Hôm nay ta giữ áp suất không đổi."],
         ["How does the volume of a gas change when it gets hotter?", "Thể tích chất khí thay đổi thế nào khi nóng lên?"]
       ],
-      lenh: [["Open your textbooks to page 40, please.", "Các em mở sách trang 40."], ["Sit in your practical groups.", "Các em ngồi theo nhóm thực hành."]],
+      lenh: [["Open your textbooks to page 41, please.", "Các em mở sách trang 41."], ["Sit in your practical groups.", "Các em ngồi theo nhóm thực hành."]],
       tu: [["Charles's law", "/ˈtʃɑːlzɪz lɔː/", "định luật Charles"], ["isobaric", "/ˌaɪsəʊˈbærɪk/", "đẳng áp"], ["absolute temperature", "/ˈæbsəluːt ˈtemprətʃə(r)/", "nhiệt độ tuyệt đối"]],
-      meo: "Bài 3 tiết (Phụ lục III: tuần 12–13, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I.1 Quá trình đẳng áp, I.2 Nghiên cứu của Charles, I.3 Định luật Charles (slide 4–9). Tiết 2: đường đẳng áp và độ không tuyệt đối, II. Thí nghiệm minh hoạ, III. Bài tập ví dụ (slide 10–14). Tiết 3: IV. Định luật gần đúng, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 15–24). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK có trả lời, trò chơi “Về đích”, bài vận dụng) và PPTVL 12 (lời giải cách vẽ đồ thị, bảng kết quả thí nghiệm, trắc nghiệm)."
+      meo: "Bài 3 tiết (Phụ lục III: tuần 12–13, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I.1 Quá trình đẳng áp, I.2 Nghiên cứu của Charles, I.3 Định luật Charles (slide 4–9). Tiết 2: đường đẳng áp và độ không tuyệt đối, II. Thí nghiệm minh hoạ, góc thí nghiệm mô phỏng – video, III. Bài tập ví dụ (slide 10–15). Tiết 3: IV. Định luật gần đúng, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 16–25). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK có trả lời, trò chơi “Về đích”, bài vận dụng) và PPTVL 12 (lời giải cách vẽ đồ thị, bảng kết quả thí nghiệm, trắc nghiệm)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -100,7 +226,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why are very low temperatures hard to reach in class?", "Vì sao trên lớp khó tạo nhiệt độ rất thấp?", "We need special cooling equipment, e.g. liquid nitrogen (cần thiết bị làm lạnh đặc biệt)."]],
       tu: [["predict", "/prɪˈdɪkt/", "dự báo"], ["extreme", "/ɪkˈstriːm/", "cực hạn"], ["sensor", "/ˈsensə(r)/", "cảm biến"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 (NLc, NLa) trong Phụ lục I/III. Hoạt động cụ thể: slide 16 (3.1, 5.2, 1.3) và slide 17 (NLc, NLa)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 (NLc, NLa) trong Phụ lục I/III. Hoạt động cụ thể: slide 17 (3.1, 5.2, 1.3) và slide 18 (NLc, NLa); mô phỏng PhET ở slide 14 cũng phục vụ NLc."
     },
 
     /* ===== 4. Khởi động ===== */
@@ -181,6 +307,9 @@ window.BAI_GIANG = {
           { vi: "Quá trình biến đổi trạng thái của một khối lượng khí xác định khi **áp suất được giữ không đổi** gọi là **quá trình đẳng áp** (chỉ V và T thay đổi).", en: "A change of state of a fixed mass of gas at **constant pressure** is an **isobaric process** (only V and T change)." }
         ] },
         { p: { vi: "**Ví dụ:** khí trong xi lanh có pit-tông nhẹ, chuyển động tự do; khi đun nóng, khí nở ra đẩy pit-tông lên, áp suất khí luôn bằng áp suất bên ngoài.", en: "**Example:** gas in a cylinder with a light piston that moves freely; when heated, the gas expands and pushes the piston up, while its pressure always equals the outside pressure." } },
+        { hinh: "vl12-bai10/xi-lanh-dang-ap.svg", w: 560, h: 320,
+          alt: "Hai xi lanh có pit-tông tự do, áp suất ngoài p₀ ép lên pit-tông; trạng thái 2 được đun nóng nên pit-tông cao hơn: V₂ > V₁, T₂ > T₁, áp suất khí luôn bằng p₀",
+          chu: { vi: "Đun nóng khí dưới pit-tông tự do: p = p₀ không đổi, V và T cùng tăng.", en: "Heating a gas under a free piston: p = p₀ stays constant; V and T both increase." } },
         { hoi: {
           cau: { vi: "Quá trình đẳng áp là quá trình biến đổi trạng thái của một khối lượng khí xác định khi giữ", en: "An isobaric process is a change of state of a fixed mass of gas at constant" },
           chon: [{ vi: "khối lượng không đổi.", en: "mass." }, { vi: "nhiệt độ không đổi.", en: "temperature." }, { vi: "thể tích không đổi.", en: "volume." }, { vi: "áp suất không đổi.", en: "pressure." }],
@@ -210,9 +339,12 @@ window.BAI_GIANG = {
           { vi: "V₀: thể tích khí ở 0 °C; V: thể tích khí ở t °C; t: độ tăng nhiệt độ (tính từ 0 °C).", en: "V₀: gas volume at 0 °C; V: gas volume at t °C; t: the temperature rise (from 0 °C)." }
         ] },
         { ds: [
-          { vi: "**Hoạt động 1 (SGK tr.41):** Giải thích cách vẽ đồ thị V = V₀(1 + αt). Hàm có dạng y = ax + b: khi t = 0 thì V = V₀; khi V = 0 thì t = −1/α = **−273 °C**. Vẽ đường thẳng qua hai điểm; đoạn từ −273 °C đến 0 °C vẽ nét đứt (thể tích không thể âm).", en: "**Activity 1 (p.41):** Explain how to draw V = V₀(1 + αt). It has the form y = ax + b: at t = 0, V = V₀; when V = 0, t = −1/α = **−273 °C**. Draw a line through the two points; from −273 °C to 0 °C use a dashed line (the volume cannot be negative)." },
+          { vi: "**Hoạt động 1 (SGK tr.41):** Giải thích cách vẽ đồ thị V = V₀(1 + αt). Hàm có dạng y = ax + b: khi t = 0 thì V = V₀; khi V = 0 thì t = −1/α = **−273 °C**. Vẽ đường thẳng qua hai điểm; phần ở vùng nhiệt độ thấp vẽ nét đứt vì đó là đường kéo dài (ngoại suy), không đo được: khí thực hoá lỏng trước khi tới −273 °C.", en: "**Activity 1 (p.41):** Explain how to draw V = V₀(1 + αt). It has the form y = ax + b: at t = 0, V = V₀; when V = 0, t = −1/α = **−273 °C**. Draw a line through the two points. The low-temperature part is dashed: it is extrapolated, not measured, because real gases liquefy before −273 °C." },
           { vi: "Đường V – t **không đi qua gốc toạ độ** → V **không** tỉ lệ thuận với nhiệt độ Celsius.", en: "The V – t line **does not pass through the origin** → V is **not** proportional to the Celsius temperature." }
         ] },
+        { hinh: "vl12-bai10/do-thi-v-t.svg", w: 560, h: 320,
+          alt: "Đồ thị V theo t (°C): đường thẳng cắt trục V tại V₀ (t = 0) và kéo dài nét đứt cắt trục t tại −273 °C",
+          chu: { vi: "Đồ thị V = V₀(1 + αt) (theo Hình 10.1a SGK).", en: "The graph of V = V₀(1 + αt) (after textbook Figure 10.1a)." } },
         { hoi: {
           cau: { vi: "Một khối khí có thể tích 273 cm³ ở 0 °C. Đun nóng đẳng áp tới 10 °C, thể tích khí là", en: "A gas has a volume of 273 cm³ at 0 °C. It is heated at constant pressure to 10 °C. Its volume is" },
           chon: [{ vi: "283 cm³.", en: "283 cm³." }, { vi: "2 730 cm³.", en: "2 730 cm³." }, { vi: "276 cm³.", en: "276 cm³." }, { vi: "263 cm³.", en: "263 cm³." }],
@@ -372,12 +504,12 @@ window.BAI_GIANG = {
       ],
       lenh: [["One student holds the timer, one reads the syringe, one records.", "Một bạn bấm giờ, một bạn đọc xi lanh, một bạn ghi."]],
       tu: [["rubber stopper", "/ˈrʌbə ˈstɒpə(r)/", "nút cao su"], ["digital thermometer", "/ˈdɪdʒɪtl θəˈmɒmɪtə(r)/", "nhiệt kế điện tử"], ["beaker", "/ˈbiːkə(r)/", "cốc thí nghiệm"], ["lubricating oil", "/ˈluːbrɪkeɪtɪŋ ɔɪl/", "dầu bôi trơn"]],
-      meo: "Theo PowerPoint KGV (5 bước tiến hành) và PPTVL 12 (danh mục dụng cụ có ĐCNN). Hình vẽ lại theo Hình 10.3. Không có bộ thí nghiệm: dùng số liệu ở slide sau hoặc mô phỏng “Gas Properties” (PhET) chế độ giữ áp suất không đổi."
+      meo: "Theo PowerPoint KGV (5 bước tiến hành) và PPTVL 12 (danh mục dụng cụ có ĐCNN). Hình vẽ lại theo Hình 10.3. Không có bộ thí nghiệm: dùng số liệu ở slide sau, mô phỏng PhET “Gases Intro” và video thật ở slide 14."
     },
 
     /* ===== 12. Kết quả thí nghiệm ===== */
     {
-      phut: 8,
+      phut: 7,
       hd: { vi: "Tiết 2 · II. Thí nghiệm minh hoạ định luật Charles", en: "Period 2 · II. Demonstration experiment" },
       tieu: { vi: "Kết quả thí nghiệm và thảo luận", en: "Results and discussion" },
       khoi: [
@@ -418,7 +550,7 @@ window.BAI_GIANG = {
 
     /* ===== 13. Phiếu học tập nhóm ===== */
     {
-      phut: 12,
+      phut: 10,
       hd: { vi: "Tiết 2 · Thực hành theo nhóm", en: "Period 2 · Group practical" },
       tieu: { vi: "Phiếu học tập: số liệu của nhóm em", en: "Worksheet: your group's data" },
       khoi: [
@@ -441,10 +573,67 @@ window.BAI_GIANG = {
       hoiGV: [["In which beaker is the volume smallest? Why?", "Ở cốc nào thể tích nhỏ nhất? Vì sao?", "Ice water: lowest T, so smallest V (nước đá: T thấp nhất nên V nhỏ nhất)."]],
       lenh: [["Type your data into the shared spreadsheet.", "Nhập số liệu vào bảng tính chung."], ["Clean up the water and glassware after the experiment.", "Dọn nước và dụng cụ thuỷ tinh sau thí nghiệm."]],
       tu: [["worksheet", "/ˈwɜːkʃiːt/", "phiếu học tập"], ["ice water", "/aɪs ˈwɔːtə(r)/", "nước đá"]],
-      meo: "Theo PowerPoint KGV, bước 2 “ghi vào vở tương tự như Bảng 10.1”. Nhóm không có dụng cụ: dùng mô phỏng. Bảng này dùng tiếp cho hoạt động năng lực số (slide 16) – trung thực khi ghi số liệu (phẩm chất theo Phụ lục I)."
+      meo: "Theo PowerPoint KGV, bước 2 “ghi vào vở tương tự như Bảng 10.1”. Nhóm không có dụng cụ: dùng mô phỏng. Bảng này dùng tiếp cho hoạt động năng lực số (slide 17); nếu thiếu giờ, các nhóm chỉ đo 3 lần và so sánh với mô phỏng ở slide 14 – trung thực khi ghi số liệu (phẩm chất theo Phụ lục I)."
     },
 
-    /* ===== 14. III. Bài tập ví dụ ===== */
+    /* ===== 14. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 5,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng định luật Charles: mô phỏng và video thật", en: "Check Charles's law: a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Chất khí – màn hình Laws (PhET Gases Intro)", en: "Gases Intro – Laws screen (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/gases-intro/latest/gases-intro_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Gases Intro”",
+              ds: [
+                { vi: "Chọn màn hình Laws; bơm khoảng 100 phân tử khí nặng; mục Hold Constant chọn Pressure ↕V (giữ áp suất, thể tích thay đổi); bật công cụ đo bề rộng (Width).", en: "Choose the Laws screen. Pump in about 100 heavy particles. Under Hold Constant, choose Pressure ↕V. Turn on the Width tool." },
+                { vi: "Ghi T (K) và bề rộng hộp (tỉ lệ với V). Dự đoán: tăng T từ 300 K lên 450 K thì V tăng 1,5 lần.", en: "Record T (K) and the box width (proportional to V). Predict: if T goes from 300 K to 450 K, V becomes 1.5 times larger." },
+                { vi: "Dùng nút Heat để đun nóng tới khoảng 450 K; đọc bề rộng mới, tính tỉ số V/T trước và sau.", en: "Use Heat to warm the gas to about 450 K. Read the new width and compare V/T before and after." },
+                { vi: "Kết luận: V/T gần như không đổi → V tỉ lệ thuận với T khi p không đổi.", en: "Conclusion: V/T stays almost the same, so V is proportional to T at constant p." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Xi lanh trong nước nóng và nước lạnh (video thật)", en: "A syringe in hot and cold water (real video)" },
+              yt: "7f9c7BQgNR8",
+              nguon: "YouTube – kênh Smart Culture Education, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Verifying Charles’ Law | Syringe in Hot and Cold Water Experiment”, kênh Smart Culture Education",
+              ds: [
+                { vi: "Hỏi trước khi xem: nhúng xi lanh bịt kín vào nước nóng, pit-tông dịch chuyển thế nào? Vào nước lạnh thì sao?", en: "Ask before watching: a sealed syringe goes into hot water. Which way does the piston move? And in cold water?" },
+                { vi: "Quan sát: nước nóng → pit-tông bị đẩy ra (V tăng); nước lạnh → pit-tông lùi vào (V giảm).", en: "Watch: in hot water the piston moves out (V increases); in cold water it moves in (V decreases)." },
+                { vi: "So sánh với các bước ở slide 11 và Bảng kết quả ở slide 12.", en: "Compare with the steps on slide 11 and the results on slide 12." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Now let's check Charles's law with a simulation and a real video.", "Bây giờ ta kiểm chứng định luật Charles bằng một mô phỏng và một video thật."],
+        ["In the simulation, we hold the pressure constant and let the volume change.", "Trong mô phỏng, ta giữ áp suất không đổi và để thể tích thay đổi."],
+        ["Predict first: if the absolute temperature goes up by half, what happens to the volume?", "Dự đoán trước: nếu nhiệt độ tuyệt đối tăng thêm một nửa thì thể tích thế nào?"],
+        ["In the video, watch the piston when the syringe goes into hot water and then cold water.", "Trong video, quan sát pit-tông khi xi lanh được nhúng vào nước nóng rồi nước lạnh."]
+      ],
+      hoiGV: [
+        ["The temperature changes from 300 K to 450 K at constant pressure. How does the volume change?", "Nhiệt độ tăng từ 300 K lên 450 K, áp suất không đổi. Thể tích thay đổi thế nào?", "It becomes 1.5 times larger: V₂ = V₁ × 450/300 (tăng 1,5 lần)."],
+        ["Why does the piston move out in hot water?", "Vì sao pit-tông bị đẩy ra trong nước nóng?", "The air gets hotter; at constant pressure its volume increases (khí nóng lên, áp suất không đổi nên thể tích tăng)."],
+        ["Why must we use kelvin, not degrees Celsius, in the simulation?", "Vì sao phải dùng kelvin chứ không dùng °C?", "V is proportional to the absolute temperature T, not to t in °C (V tỉ lệ với T, không tỉ lệ với t)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Write it down.", "Dự đoán trước. Ghi lại dự đoán."],
+        ["Read the width before and after heating.", "Đọc bề rộng hộp trước và sau khi đun nóng."],
+        ["Watch carefully. I will play it again.", "Quan sát kĩ. Thầy/cô sẽ chiếu lại."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["hold constant", "/həʊld ˈkɒnstənt/", "giữ không đổi"], ["width", "/wɪdθ/", "bề rộng"]],
+      meo: "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Trong PhET bề rộng hộp tỉ lệ với thể tích (chiều cao, chiều sâu không đổi), nên đọc bề rộng là đủ so sánh V; T đọc trên nhiệt kế của mô phỏng (K). Thầy nên thử trước thao tác Hold Constant → Pressure ↕V. Thầy xem trước video để chọn đoạn chiếu (mới kiểm tra tiêu đề và kênh qua oEmbed); nếu thiếu giờ chỉ chiếu đoạn nhúng nước nóng. Không có mạng: dùng Bảng kết quả slide 12.",
+      them: true
+    },
+
+    /* ===== 15. III. Bài tập ví dụ ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · III. Bài tập", en: "Period 2 · III. Problems" },
@@ -473,7 +662,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV và PPTVL 12, “Bài tập ví dụ (SGK tr.43)” và lời giải (6,1 L; 7,8 L). Câu hỏi nhanh theo KGV trò chơi “Về đích” Câu 3 (đáp án C). Đã tính lại: 518,5/85 = 6,1; 351,6/78 = 4,508; 5,708 ≈ 5,7 L. Hết tiết 2."
     },
 
-    /* ===== 15. IV. Các định luật gần đúng ===== */
+    /* ===== 16. IV. Các định luật gần đúng ===== */
     {
       phut: 3,
       hd: { vi: "Tiết 3 · IV. Các định luật Boyle và Charles là gần đúng", en: "Period 3 · IV. Approximate laws" },
@@ -494,7 +683,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV và PPTVL 12, mục IV (áp suất không quá 10⁶ Pa, nhiệt độ không dưới 200 K; định nghĩa khí lí tưởng). Dẫn trực tiếp sang hoạt động AI dự báo ở nhiệt độ cực hạn."
     },
 
-    /* ===== 16. Năng lực số ===== */
+    /* ===== 17. Năng lực số ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 3 · Năng lực số", en: "Period 3 · Digital skills" },
@@ -517,7 +706,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động cho năng lực số 1.3.NC1b, 5.2.NC1b, 3.1.NC1a (Phụ lục I/III)."
     },
 
-    /* ===== 17. AI: dự báo ở nhiệt độ cực hạn ===== */
+    /* ===== 18. AI: dự báo ở nhiệt độ cực hạn ===== */
     {
       phut: 8,
       hd: { vi: "Tiết 3 · AI – NLc, NLa", en: "Period 3 · AI – NLc, NLa" },
@@ -546,7 +735,7 @@ window.BAI_GIANG = {
       meo: "Đáp ứng NLc, NLa (khung 3439) và mục tiêu AI (dự báo ở nhiệt độ cực hạn). Đã tính bằng python với số liệu PPTVL 12: V = 0,13929·t + 26,869, R² = 0,994, giao trục −192,9 °C; mô hình qua gốc V = k·T, k = 0,10283 mL/K; dự báo ở 300 °C: 68,7 mL (khớp số liệu) và 58,9 mL (định luật); ở −100 °C: 12,9 mL và 17,8 mL. Có thể hỏi một chatbot AI “thể tích khí ở −300 °C” để học sinh phát hiện câu trả lời vô lí (dưới 0 K không tồn tại)."
     },
 
-    /* ===== 18. Luyện tập: trắc nghiệm ===== */
+    /* ===== 19. Luyện tập: trắc nghiệm ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -588,7 +777,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint PPTVL 12, trắc nghiệm Câu 10 (B), Câu 4 (B) và KGV trò chơi “Về đích” Câu 5 (A). Đã tính lại: 366/72 = 5,08 ≈ 5,1 L."
     },
 
-    /* ===== 19. Luyện tập: hộp quà ===== */
+    /* ===== 20. Luyện tập: hộp quà ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -619,13 +808,13 @@ window.BAI_GIANG = {
         } }
       ],
       giang: [["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."]],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "Any box. Sample answers: 300 K; 8 L; 100 cm; molecules hit the walls; constant pressure (đáp án mẫu: 300 K; 8 lít; 100 cm; phân tử va chạm thành bình; áp suất không đổi)."], ["Box two: why is V₂ larger than V₁?", "Hộp 2: vì sao V₂ lớn hơn V₁?", "T rises from 300 K to 400 K at constant p, so V rises by 4/3 (T tăng 4/3 lần nên V tăng 4/3 lần)."]],
       lenh: [["You have ten seconds to discuss.", "Các em có mười giây để bàn."]],
       tu: [["cross-section", "/ˈkrɒs sekʃn/", "tiết diện"], ["flask", "/flɑːsk/", "bình cầu"]],
       meo: "Theo PowerPoint KGV trò chơi “Về đích” Câu 2 (bình cầu – đáp án 100 cm; tệp gốc viết nhầm “giọt thuỷ tinh”), PPTVL 12 trắc nghiệm Câu 7 (B), Câu 9 (D) và ví dụ của trang bài học (6 L, 27 °C → 127 °C). Đã tính lại: 8 L; ΔV = 10 cm³, Δx = 100 cm."
     },
 
-    /* ===== 20. Luyện tập: đúng/sai ===== */
+    /* ===== 21. Luyện tập: đúng/sai ===== */
     {
       phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -656,7 +845,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV, câu đúng/sai a–c (tệp gốc không có đáp án; bài giảng chọn Đ, Đ, S); câu d của KGV nói về phương trình trạng thái (Bài 11) nên thay bằng câu về nhiệt độ Celsius, độ không tuyệt đối và mục IV."
     },
 
-    /* ===== 21. Vận dụng ===== */
+    /* ===== 22. Vận dụng ===== */
     {
       phut: 6,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -678,10 +867,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Solve problem one on your own, then problem two in pairs.", "Tự giải bài 1, rồi làm bài 2 theo cặp."]],
       tu: [["hot-air balloon", "/ˌhɒt ˈeə bəˈluːn/", "khinh khí cầu"], ["dented", "/ˈdentɪd/", "bị móp"], ["table-tennis ball", "/ˈteɪbl tenɪs bɔːl/", "quả bóng bàn"]],
-      meo: "Theo PowerPoint KGV và PPTVL 12, “Bài tập vận dụng” 1, 2 (tệp gốc mất công thức). Đã tính lại: 320/1,1 = 290,9 K ≈ 17,9 °C; 12/1,2 = 10 L, 280 · 10/4 = 700 K. Ví dụ ứng dụng trong hai bộ (bơm xe đạp, nồi áp suất, nhiệt kế chất lỏng, hơi nước) không phải quá trình đẳng áp của chất khí nên thay bằng khinh khí cầu, bóng bàn, bóng bay (câu hỏi SGK tr.42 câu 2)."
+      meo: "Theo PowerPoint KGV và PPTVL 12, “Bài tập vận dụng” 1, 2 (= Bài tập 1, 2 SGK tr.44; tệp gốc mất công thức; lời giải loigiaihay.com dùng °C nên sai, bài giảng tính bằng K). Đã tính lại: 320/1,1 = 290,9 K ≈ 17,9 °C; 12/1,2 = 10 L, 280 · 10/4 = 700 K. Ví dụ ứng dụng trong hai bộ (bơm xe đạp, nồi áp suất, nhiệt kế chất lỏng, hơi nước) không phải quá trình đẳng áp của chất khí nên thay bằng khinh khí cầu, bóng bàn, bóng bay (câu hỏi SGK tr.42 câu 2)."
     },
 
-    /* ===== 22. Củng cố: ghép thẻ ===== */
+    /* ===== 23. Củng cố: ghép thẻ ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -710,7 +899,7 @@ window.BAI_GIANG = {
       meo: "Trò chơi củng cố theo kết cấu bài. Bấm “↺ Xáo lại” để đổi vị trí thẻ."
     },
 
-    /* ===== 23. Tổng kết ===== */
+    /* ===== 24. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -731,7 +920,7 @@ window.BAI_GIANG = {
       meo: "Tổng hợp từ các ghi nhớ, định luật và mục IV của hai bộ PowerPoint; trả lời câu hỏi mở đầu của PPTVL 12."
     },
 
-    /* ===== 24. Nhiệm vụ về nhà ===== */
+    /* ===== 25. Nhiệm vụ về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

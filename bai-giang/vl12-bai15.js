@@ -26,11 +26,128 @@
      mất hình → bỏ. Các nhãn trò chơi (“chọn vòng cổ”…) không đưa vào. Video thí nghiệm → bỏ (không dùng video).
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Tiếng Việt dùng dấu phẩy thập phân (0,13), tiếng Anh dùng dấu chấm (0.13). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (0,13), tiếng Anh dùng dấu chấm (0.13).
+   Rà soát 13/12/2026: đối chiếu SGK KNTT Bài 15 tr.61–64 qua lời giải SGK (loigiaihay.com, vietjack.com): Hoạt động Hình 15.2 và Câu hỏi
+   Hình 15.4 ở tr.62, Câu hỏi 1–2 tr.63 (0,13 N; 0,16 A; 4·10⁻⁴ N – khớp), thực hành tr.63–64; tính lại mọi đáp số (đều đúng). Đổi kí hiệu góc θ → α
+   ở slide 2, 3, 18 cho thống nhất với SGK (Phụ lục viết θ). Bảng số liệu PPTVL cho đúng kết quả lời giải SGK (B̄ = 0,0115 T, ΔB = 0,001 T khi làm tròn
+   cột B) → ghi thêm trên slide 16. Hình: các hình người trước đã sửa đã xem lại (chiều lực đúng quy tắc bàn tay trái ở cả 4 hình); sửa thêm
+   thanh-trong-nam-cham-u.svg (nhãn dòng điện đè đứt 2 đường sức → chuyển xuống dưới); gắn vào bài 2 hình người trước đã vẽ nhưng chưa dùng: goc-alpha.svg (slide 13),
+   thanh-dong-treo.svg (slide 19). Thêm slide 12 thí nghiệm (mô phỏng Walter Fendt “Lorentz Force” + video “Motor Effect F=BIL - Physics A-level
+   Practical”, kênh Malmesbury Education) → các slide sau lùi 1 số. Bổ sung đáp án hoiGV slide 11, 20; thêm lenh slide 24; thêm khbd.
+   Thầy xem lại: tiết 1 dài 49 phút nếu dạy cả slide 12 (thêm); video dùng cân điện tử (khác cân đòn SGK) – nên xem trước. */
 window.BAI_GIANG = {
   ma: "vl12-bai15",
   tomTat: "../#/bai/bai-15-luc-tu-tac-dung-len-day-dan-mang-dong-dien-cam-ung-tu",
   tieuDe: { vi: "Bài 15. Lực từ tác dụng lên đoạn dây dẫn mang dòng điện. Cảm ứng từ", en: "Lesson 15. Magnetic force on a current-carrying wire. Magnetic flux density" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai15.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 20 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet nếu dùng mô phỏng và video.", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the simulation and the video." },
+        { vi: "Bộ thí nghiệm “cân dòng điện” (nếu trường có): nam châm điện, đòn cân, gia trọng, khung dây, lực kế, đèn chỉ hướng từ trường, 2 ampe kế, 2 biến trở, 2 công tắc, nguồn điện một chiều.", en: "A “current balance” kit (if available): electromagnet, balance arm, counterweight, coil frame, force meter, field-direction light, 2 ammeters, 2 rheostats, 2 switches, a DC supply." },
+        { vi: "Nam châm chữ U, một đoạn dây đồng, pin để biểu diễn nhanh lực từ; phiếu học tập (4 câu hỏi nhóm, bảng số liệu); thẻ màu A–D và thẻ Đúng/Sai.", en: "A U-shaped magnet, a copper wire and a battery for a quick demo; worksheets (4 group questions, the data table); A–D colour cards and True/False cards." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay, giấy kẻ ô.", en: "Physics 12 textbook, notebook, calculator, squared paper." },
+        { vi: "Ôn Bài 14 (từ trường, đường sức từ, quy tắc nắm tay phải); ôn điều kiện cân bằng lực (Vật lí 10).", en: "Review Lesson 14 (magnetic fields, field lines, the right-hand grip rule) and force equilibrium (Physics 10)." },
+        { vi: "Mỗi nhóm một điện thoại/máy tính có bảng tính (Excel/Google Trang tính).", en: "One phone or computer with a spreadsheet app per group." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu và khởi động", en: "Warm-up" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Ôn lại từ trường, đường sức từ (Bài 14); nêu mục tiêu, năng lực số và AI; đặt vấn đề: xác định lực từ và cảm ứng từ thế nào?", en: "Review magnetic fields and field lines; share the objectives, digital skills and AI goals; raise the question: how do we find the magnetic force and B?" },
+        noiDung: { vi: "Trò chơi hộp quà 4 câu ôn Bài 14; câu hỏi mở đầu SGK tr.61 (phương, chiều, độ lớn lực từ; cách xác định cảm ứng từ).", en: "A 4-question box game on Lesson 14; the opening question (line of action, direction and size of the force; how to find B)." },
+        sanPham: { vi: "Đáp án trò chơi; dự đoán của học sinh về các yếu tố ảnh hưởng đến lực từ ghi trên bảng.", en: "Game answers; students' guesses about what the force depends on, written on the board." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu bài, mục tiêu và năng lực số/AI (slide 1–3, 4 phút); tổ chức trò chơi hộp quà (slide 4): mỗi câu 10 giây, giơ thẻ màu; nêu câu hỏi mở đầu (slide 5).",
+          thucHien: "Các đội chọn hộp, giơ thẻ màu A–D; học sinh suy nghĩ cá nhân 1 phút về câu hỏi mở đầu.",
+          baoCao: "Đội trả lời đúng được điểm; 2–3 học sinh nêu dự đoán, GV ghi lên góc bảng.",
+          ketLuan: "GV chốt: từ trường tác dụng lực từ lên dòng điện; giữ dự đoán để đối chiếu ở slide 11; dẫn vào mục I."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Thí nghiệm về lực từ; quy tắc bàn tay trái", en: "The magnetic force experiment; the left-hand rule" }, slide: [6, 10], tiet: 1,
+        mucTieu: { vi: "Thực hiện (hoặc quan sát) thí nghiệm để mô tả hướng của lực từ tác dụng lên đoạn dây dẫn mang dòng điện; xác định hướng lực từ bằng quy tắc bàn tay trái.", en: "Do (or watch) an experiment to describe the direction of the force on a current-carrying wire; find the direction with the left-hand rule." },
+        noiDung: { vi: "Dụng cụ, các bước thí nghiệm cân dòng điện; 4 câu hỏi nhóm; quy tắc bàn tay trái; Hoạt động SGK tr.62 (Hình 15.2, thanh M₁M₂); Câu hỏi SGK tr.62 (Hình 15.4a, b, c).", en: "The current-balance equipment and steps; 4 group questions; the left-hand rule; the rod M₁M₂ activity and the three-wire question on page 62." },
+        sanPham: { vi: "Câu trả lời 4 câu hỏi nhóm; chiều lực từ ở Hình 15.2 (hướng lên) và Hình 15.4 (a: vào trong; b: xuống dưới; c: không có lực).", en: "Answers to the 4 group questions; force directions in Figure 15.2 (up) and Figure 15.4 (a: into the page; b: down; c: no force)." },
+        toChuc: {
+          chuyenGiao: "GV giới thiệu dụng cụ (slide 6), làm thí nghiệm biểu diễn nếu có bộ cân dòng điện; giao nhóm trả lời 4 câu hỏi trong 3 phút (slide 7); hướng dẫn quy tắc bàn tay trái (slide 8); giao Hoạt động tr.62 (slide 9) và Câu hỏi tr.62 theo cặp (slide 10).",
+          thucHien: "Học sinh quan sát khung dây khi đóng/mở công tắc, đổi chiều dòng điện; thảo luận nhóm; cả lớp giơ bàn tay trái làm theo hình; cặp kiểm tra tay của nhau cho từng trường hợp.",
+          baoCao: "Mỗi nhóm trả lời một câu hỏi; học sinh dùng bàn tay trái chỉ chiều lực từ trước lớp; lớp chọn đáp án câu hỏi nhanh slide 9.",
+          ketLuan: "GV chốt quy tắc bàn tay trái; lực từ vuông góc với dây và với đường sức; đổi chiều một trong hai dòng điện thì lực đổi chiều; dây song song với đường sức thì không có lực. Phân biệt với quy tắc nắm tay phải (Bài 14)."
+        } },
+      { ten: { vi: "Hình thành kiến thức II.1: Lực từ phụ thuộc những gì; thí nghiệm kiểm chứng", en: "What the force depends on; experiment corner" }, slide: [11, 12], tiet: 1,
+        mucTieu: { vi: "Rút ra F tỉ lệ với I, L, sinα; định nghĩa cảm ứng từ B = F/(IL sinα); kiểm chứng chiều và độ lớn lực từ bằng mô phỏng và video (5.2.NC1b).", en: "Find that F is proportional to I, L and sin α; define B = F/(IL sin α); check the direction and size of the force with a simulation and a video." },
+        noiDung: { vi: "Bảng 3 thí nghiệm (giữ nguyên – thay đổi – kết quả); định nghĩa B; mô phỏng “Lorentz Force” (Walter Fendt) và video đo F = BIL bằng cân.", en: "The three-experiment table; the definition of B; the Walter Fendt “Lorentz Force” simulation and a video measuring F = BIL with a balance." },
+        sanPham: { vi: "Định nghĩa B trong vở; dự đoán và kết quả quan sát mô phỏng (đổi chiều I hoặc B thì F đổi chiều), video (F tỉ lệ với I).", en: "The definition of B in notebooks; predictions and observations from the simulation and the video." },
+        toChuc: {
+          chuyenGiao: "GV chiếu bảng 3 thí nghiệm (slide 11), hỏi “vì sao giữ nguyên các đại lượng khác?”; slide 12 (nếu có mạng): yêu cầu dự đoán bằng bàn tay trái trước khi bấm On, dự đoán số chỉ cân khi I tăng gấp đôi.",
+          thucHien: "Học sinh đọc bảng, rút ra quy luật; quan sát mô phỏng (Reverse current, Turn magnet) và video, ghi số chỉ cân.",
+          baoCao: "Học sinh nêu kết luận F ~ I, F ~ L, F ~ sinα; so sánh với dự đoán ở slide 5 và kết quả mô phỏng.",
+          ketLuan: "GV chốt: tỉ số F/(IL sinα) không đổi với một từ trường, gọi là cảm ứng từ B. Không có mạng thì bỏ slide 12. Kết thúc tiết 1."
+        } },
+      { ten: { vi: "Hình thành kiến thức II.2: Biểu thức lực từ, đơn vị tesla, ví dụ", en: "The force formula, the tesla, worked examples" }, slide: [13, 14], tiet: 2,
+        mucTieu: { vi: "Xác định được độ lớn lực từ F = BIL sinα; định nghĩa đơn vị tesla; nêu được đơn vị cơ bản và dẫn xuất của các đại lượng từ; vận dụng giải ví dụ.", en: "Find the size of the force F = BIL sin α; define the tesla; state base and derived units of magnetic quantities; solve examples." },
+        noiDung: { vi: "F = BIL sinα; hình góc α; 1 T = 1 N/(A·m) = 1 kg·s⁻²·A⁻¹; bảng đơn vị (A, N, T, Wb); Câu hỏi 1, 2 SGK tr.63.", en: "F = BIL sin α; the angle α figure; 1 T = 1 N/(A·m) = 1 kg·s⁻²·A⁻¹; the unit table (A, N, T, Wb); questions 1 and 2 on page 63." },
+        sanPham: { vi: "Phân tích đơn vị tesla trên bảng; lời giải: 0,13 N; 0,16 A; 4·10⁻⁴ N.", en: "The tesla worked out in base units; answers: 0.13 N; 0.16 A; 4 × 10⁻⁴ N." },
+        toChuc: {
+          chuyenGiao: "GV nêu biểu thức và định nghĩa 1 T (slide 13), yêu cầu một học sinh phân tích đơn vị tesla theo đơn vị cơ bản; giao hai ví dụ (slide 14) cho hai học sinh lên bảng, cả lớp làm vào vở.",
+          thucHien: "Học sinh đổi đơn vị SI (50 cm = 0,5 m; 5 mT = 5·10⁻³ T), tính bằng máy tính cầm tay.",
+          baoCao: "Hai học sinh trình bày trên bảng; lớp nhận xét.",
+          ketLuan: "GV chốt: lực lớn nhất khi α = 90°, bằng 0 khi α = 0° hoặc 180°; tesla là đơn vị dẫn xuất, ampe là đơn vị cơ bản."
+        } },
+      { ten: { vi: "Hình thành kiến thức III: Thực hành đo cảm ứng từ bằng cân dòng điện", en: "Practical: measuring B with a current balance" }, slide: [15, 16], tiet: 2,
+        mucTieu: { vi: "Thảo luận thiết kế phương án, lựa chọn và thực hiện (hoặc mô tả) phương án đo cảm ứng từ bằng cân dòng điện; xử lí số liệu, đánh giá sai số và cách khắc phục (5.1.NC1a).", en: "Design and carry out (or describe) a way to measure B with a current balance; process the data; evaluate errors and fixes." },
+        noiDung: { vi: "Hoạt động SGK tr.63 (a, b, c): đại lượng cần đo, chọn α = 90°, 6 bước; bảng số liệu 4 lần đo (L = 20 m); B̄ ≈ 0,0114 T, ΔB ≈ 0,0007 T; đồ thị F – I; nguyên nhân sai số.", en: "The page 63 activity: quantities to measure, α = 90°, 6 steps; a 4-trial data table (L = 20 m); mean B ≈ 0.0114 T, ΔB ≈ 0.0007 T; the F–I graph; error sources." },
+        sanPham: { vi: "Các bước thí nghiệm sắp xếp đúng; bảng tính B từng lần; kết quả B = (0,0114 ± 0,0007) T; danh sách nguyên nhân sai số và giải pháp.", en: "The steps in order; B for each trial; the result B = (0.0114 ± 0.0007) T; a list of error sources and fixes." },
+        toChuc: {
+          chuyenGiao: "GV giao nhóm thảo luận câu a, b và sắp xếp các bước (slide 15, 6 phút); phát bảng số liệu, yêu cầu tính B từng lần, giá trị trung bình, sai số (slide 16).",
+          thucHien: "Nhóm thảo luận, sắp xếp thẻ các bước; tính B = F/(IL) bằng máy tính cầm tay; vẽ nhanh đồ thị F – I trên giấy kẻ ô. Nếu có bộ thí nghiệm, nhóm đo thật.",
+          baoCao: "Đại diện nhóm nêu phương án và kết quả B; lớp so sánh kết quả các nhóm, nêu nguyên nhân sai số.",
+          ketLuan: "GV chốt phương pháp: đặt α = 90°, đo F theo I, B = hệ số góc/L; viết kết quả dạng B̄ ± ΔB; nhấn mạnh trung thực khi báo cáo số liệu."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: xử lí số liệu bằng bảng tính; AI học từ dữ liệu", en: "Digital skills and AI" }, slide: [17, 18], tiet: 2,
+        mucTieu: { vi: "Tổ chức, lưu trữ dữ liệu F, I, L để xác định B (1.3.NC1a); đánh giá vấn đề kĩ thuật khi sai số lớn (5.1.NC1a); dùng công cụ số xác định lực từ (5.2.NC1b); trình bày quy trình dữ liệu – mô hình – đánh giá – điều chỉnh (NLc), kiểm thử tham số (NLd).", en: "Organise and store F, I, L data to find B; judge technical problems; use digital tools; explain data – model – evaluate – adjust; test parameters." },
+        noiDung: { vi: "Bảng tính có cột Lần, I, F, L, B; công thức =C2/(B2*D2), =AVERAGE; biểu đồ phân tán, đường xu hướng; ô “B thử” và F dự đoán; kiểm thử với α = 30°.", en: "A spreadsheet with Trial, I, F, L, B; formulas =C2/(B2*D2) and =AVERAGE; a scatter chart and trend line; a “trial B” cell and predicted F; testing with α = 30°." },
+        sanPham: { vi: "Tệp bảng tính đặt tên rõ ràng, lưu thư mục chung; giá trị B “học” được ≈ 0,0115 T; câu trả lời về kiểm thử mô hình.", en: "A clearly named spreadsheet in the shared folder; the “learnt” B ≈ 0.0115 T; answers about testing the model." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn 3 bước xử lí số liệu (slide 17, 4 phút); chiếu sơ đồ “huấn luyện mô hình” (slide 18), giao nhóm thay đổi B thử để F dự đoán khớp số liệu.",
+          thucHien: "Nhóm nhập số liệu, công thức, vẽ biểu đồ; đổi B thử, quan sát sai lệch; dự đoán F khi α = 30°.",
+          baoCao: "Nhóm báo cáo giá trị B tìm được và cách kiểm thử.",
+          ketLuan: "GV chốt: máy tính/AI “học” tham số bằng vòng lặp thử – so sánh – điều chỉnh; mô hình phải được kiểm thử bằng dữ liệu mới. Thiếu giờ thì giao phần bảng tính về nhà; không có máy thì làm trên giấy."
+        } },
+      { ten: { vi: "Luyện tập", en: "Practice" }, slide: [19, 20], tiet: 2,
+        mucTieu: { vi: "Vận dụng F = BIL sinα giải bài tập; củng cố bằng trò chơi.", en: "Use F = BIL sin α in problems; review with a game." },
+        noiDung: { vi: "Bài nâng cao thanh đồng treo (phần thêm); trò chơi hộp quà 6 câu (phát biểu sai, tính I, F, B, α).", en: "The hanging copper rod (extra); a 6-question box game (false statement; find I, F, B, α)." },
+        sanPham: { vi: "Lời giải: I ≈ 17,3 A, T = 2 N; đáp án trò chơi (60 A; 4 lần; 0,08 T; 2·10⁻⁴ N; 30°).", en: "Answers: I ≈ 17.3 A, T = 2 N; game answers (60 A; 4 times; 0.08 T; 2 × 10⁻⁴ N; 30°)." },
+        toChuc: {
+          chuyenGiao: "GV giao bài thanh đồng treo cho học sinh khá giỏi (slide 19, có thể giao về nhà); tổ chức trò chơi hộp quà theo 4 đội (slide 20).",
+          thucHien: "Học sinh vẽ hình biểu diễn lực, giải; các đội chọn hộp, tính trong 1 phút.",
+          baoCao: "Đội trả lời và giải thích bằng công thức; đội khác bổ sung.",
+          ketLuan: "GV sửa lỗi thường gặp: quên đổi cm ra m, nhầm góc α (góc giữa dây và B⃗), quên sinα."
+        } },
+      { ten: { vi: "Vận dụng", en: "Real life" }, slide: [21, 21], tiet: 2,
+        mucTieu: { vi: "Vận dụng biểu thức lực từ; liên hệ ứng dụng thực tế (động cơ điện, loa, tàu đệm từ).", en: "Use the force formula; link it to motors, loudspeakers and maglev trains." },
+        noiDung: { vi: "Bài toán tìm I (≈ 0,57 A); ứng dụng lực từ trong động cơ điện, loa điện động, đồng hồ khung quay.", en: "Find I (≈ 0.57 A); uses of the magnetic force in motors, loudspeakers and moving-coil meters." },
+        sanPham: { vi: "Lời giải I ≈ 0,57 A; câu trả lời về loa điện động.", en: "The answer I ≈ 0.57 A; an answer about the loudspeaker." },
+        toChuc: {
+          chuyenGiao: "GV giao bài toán, hỏi “trong loa, cái gì làm màng loa chuyển động?”.",
+          thucHien: "Học sinh giải vào vở, kiểm tra chéo với bạn.",
+          baoCao: "Một học sinh đọc kết quả; lớp trả lời câu hỏi liên hệ.",
+          ketLuan: "GV chốt ứng dụng; giao tìm hiểu tàu đệm từ."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review and homework" }, slide: [22, 26], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức, từ vựng; giao sản phẩm số và chuẩn bị Bài 16.", en: "Sum up knowledge and vocabulary; give the digital product and the preparation for Lesson 16." },
+        noiDung: { vi: "Trò chơi đúng/sai 6 câu; ghép thẻ Anh – Việt (phần thêm); 3 ý tổng kết; nhiệm vụ về nhà.", en: "6 true/false statements; matching cards (extra); 3 summary points; homework." },
+        sanPham: { vi: "Kết quả trò chơi; học sinh nói lại các ý tổng kết bằng tiếng Anh; ghi nhiệm vụ về nhà.", en: "Game results; students say the summary points in English; homework written down." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức đúng/sai (slide 22), ghép thẻ nếu còn giờ (slide 23), chiếu tổng kết (slide 24), giao nhiệm vụ về nhà (slide 25).",
+          thucHien: "Học sinh giơ thẻ Đúng/Sai trong 15 giây; sửa câu sai; đọc to thuật ngữ.",
+          baoCao: "Học sinh giải thích câu sai; 1–2 học sinh nói lại tổng kết.",
+          ketLuan: "GV tổng kết: tay trái cho lực từ, tay phải cho đường sức; nhắc nộp bảng tính, chuẩn bị Bài 16; chào lớp (slide 26)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -49,7 +166,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Please sit in your groups.", "Các em ngồi theo nhóm."], ["Prepare your colour cards for the warm-up game.", "Chuẩn bị thẻ màu cho trò chơi khởi động."]],
       tu: [["magnetic flux density", "/mæɡˈnetɪk flʌks ˈdensəti/", "cảm ứng từ"], ["current-carrying wire", "/ˈkʌrənt ˌkæriɪŋ ˈwaɪə(r)/", "dây dẫn mang dòng điện"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 20, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Thí nghiệm về lực từ, quy tắc bàn tay trái, II. Độ lớn cảm ứng từ – thí nghiệm (slide 4–11). Tiết 2: F = BILsinα, đơn vị, ví dụ, III. Thực hành đo cảm ứng từ, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 12–24). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, bài tập) và PPTVL 12 (trò chơi khởi động, phiếu học tập, bảng số liệu, 7 câu luyện tập)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 20, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Thí nghiệm về lực từ, quy tắc bàn tay trái, II. Độ lớn cảm ứng từ – thí nghiệm (slide 4–11; slide 12 thí nghiệm – phần thêm). Tiết 2: F = BILsinα, đơn vị, ví dụ, III. Thực hành đo cảm ứng từ, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 13–25). SGK KNTT Bài 15 tr.61–64 (đã đối chiếu qua lời giải SGK). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, bài tập) và PPTVL 12 (trò chơi khởi động, phiếu học tập, bảng số liệu, 7 câu luyện tập)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -62,7 +179,7 @@ window.BAI_GIANG = {
           { vi: "**Kiến thức:** Thực hiện thí nghiệm để mô tả hướng của lực từ tác dụng lên đoạn dây dẫn mang dòng điện đặt trong từ trường; xác định được độ lớn và hướng của lực từ.", en: "**Knowledge:** Do an experiment to describe the direction of the magnetic force on a current-carrying wire in a magnetic field; find its size and direction." },
           { vi: "**Kiến thức:** Định nghĩa được cảm ứng từ B và đơn vị tesla (T); nêu được các đơn vị cơ bản và dẫn xuất để đo các đại lượng từ.", en: "**Knowledge:** Define magnetic flux density B and its unit, the tesla (T); state the base and derived units of magnetic quantities." },
           { vi: "**Kiến thức:** Thảo luận, thiết kế và thực hiện phương án đo cảm ứng từ bằng “cân dòng điện” (hoặc mô tả được phương pháp đo này).", en: "**Knowledge:** Discuss, design and carry out a way to measure B with a “current balance” (or describe this method)." },
-          { vi: "**Năng lực:** Vận dụng biểu thức F = BILsinθ để giải bài tập.", en: "**Skills:** Use F = BIL sinθ to solve problems." },
+          { vi: "**Năng lực:** Vận dụng biểu thức F = BILsinα để giải bài tập.", en: "**Skills:** Use F = BIL sinα to solve problems." },
           { vi: "**Phẩm chất:** Chăm học, tự giác tìm tài liệu; có trách nhiệm trong hoạt động nhóm; trung thực khi báo cáo số liệu thực nghiệm.", en: "**Attitudes:** Study hard and look for information; be responsible in group work; report experimental data honestly." }
         ], so: true },
         { p: { vi: "Nội dung: I. Thí nghiệm về lực từ tác dụng lên đoạn dây dẫn mang dòng điện · II. Độ lớn cảm ứng từ · III. Thực hành đo độ lớn cảm ứng từ", en: "Outline: I. Experiment on the magnetic force on a current-carrying wire · II. Magnetic flux density · III. Practical: measuring B" } }
@@ -70,12 +187,12 @@ window.BAI_GIANG = {
       giang: [
         ["Let's read our objectives together.", "Cùng đọc mục tiêu của bài."],
         ["We find the direction of the magnetic force with the left-hand rule.", "Ta xác định chiều lực từ bằng quy tắc bàn tay trái."],
-        ["We calculate its size with F equals B I L sine theta, and we measure B with a current balance.", "Ta tính độ lớn bằng F = BILsinθ và đo B bằng cân dòng điện."]
+        ["We calculate its size with F equals B I L sine alpha, and we measure B with a current balance.", "Ta tính độ lớn bằng F = BILsinα và đo B bằng cân dòng điện."]
       ],
       hoiGV: [["What is the unit of magnetic flux density?", "Đơn vị của cảm ứng từ là gì?", "The tesla, T (tesla)."]],
       lenh: [["Read after me, please.", "Các em đọc theo thầy/cô."]],
       tu: [["tesla", "/ˈteslə/", "tesla (đơn vị cảm ứng từ)"], ["current balance", "/ˈkʌrənt ˈbæləns/", "cân dòng điện"], ["derived unit", "/dɪˈraɪvd ˈjuːnɪt/", "đơn vị dẫn xuất"]],
-      meo: "Mục tiêu lấy đúng ý “Yêu cầu cần đạt” của Phụ lục I, chỉ rút gọn câu chữ. Phụ lục viết θ, hai bộ PowerPoint viết α – cùng là góc giữa dây dẫn và vectơ cảm ứng từ."
+      meo: "Mục tiêu lấy đúng ý “Yêu cầu cần đạt” của Phụ lục I, chỉ rút gọn câu chữ. Phụ lục viết F = BILsinθ; SGK KNTT (theo lời giải SGK tr.62–64) và hai bộ PowerPoint viết α – bài giảng thống nhất dùng α (góc giữa đoạn dây dẫn và vectơ cảm ứng từ)."
     },
 
     /* ===== 3. Năng lực số & AI ===== */
@@ -89,9 +206,9 @@ window.BAI_GIANG = {
           hang: [
             [{ vi: "1.3.NC1a", en: "1.3.NC1a" }, { vi: "Tổ chức, lưu trữ dữ liệu thực nghiệm F, I, L trong bảng tính để xác định cảm ứng từ B.", en: "Organise and store experimental data F, I, L in a spreadsheet to find B." }],
             [{ vi: "5.1.NC1a", en: "5.1.NC1a" }, { vi: "Đánh giá vấn đề kĩ thuật khi vận hành cân dòng điện hoặc cảm biến từ trường hiện số; tìm cách khắc phục khi sai số lớn.", en: "Judge technical problems with the current balance or a digital magnetic sensor; find fixes when the error is large." }],
-            [{ vi: "5.2.NC1b", en: "5.2.NC1b" }, { vi: "Dùng phần mềm mô phỏng hoặc thiết bị đo chuyên dụng để xác định hướng và độ lớn lực từ theo F = BILsinθ.", en: "Use simulation software or special measuring devices to find the direction and size of the force by F = BIL sinθ." }],
-            [{ vi: "AI – NLc", en: "AI – NLc" }, { vi: "Trình bày quy trình phát triển AI đơn giản: thu thập dữ liệu (B, I, L, θ) → xử lí bằng thuật toán (biểu thức lực từ) → đánh giá kết quả F.", en: "Explain a simple AI development process: collect data (B, I, L, θ) → process with an algorithm (the force formula) → evaluate the result F." }],
-            [{ vi: "AI – NLd", en: "AI – NLd" }, { vi: "Kiểm thử và điều chỉnh tham số (θ, I…) trong một hệ thống giả lập để kết quả F khớp mô hình lí thuyết.", en: "Test and adjust parameters (θ, I…) in a simulated system until F matches the theoretical model." }]
+            [{ vi: "5.2.NC1b", en: "5.2.NC1b" }, { vi: "Dùng phần mềm mô phỏng hoặc thiết bị đo chuyên dụng để xác định hướng và độ lớn lực từ theo F = BILsinα.", en: "Use simulation software or special measuring devices to find the direction and size of the force by F = BIL sinα." }],
+            [{ vi: "AI – NLc", en: "AI – NLc" }, { vi: "Trình bày quy trình phát triển AI đơn giản: thu thập dữ liệu (B, I, L, α) → xử lí bằng thuật toán (biểu thức lực từ) → đánh giá kết quả F.", en: "Explain a simple AI development process: collect data (B, I, L, α) → process with an algorithm (the force formula) → evaluate the result F." }],
+            [{ vi: "AI – NLd", en: "AI – NLd" }, { vi: "Kiểm thử và điều chỉnh tham số (α, I…) trong một hệ thống giả lập để kết quả F khớp mô hình lí thuyết.", en: "Test and adjust parameters (α, I…) in a simulated system until F matches the theoretical model." }]
           ]
         } },
         { p: { vi: "Mục tiêu AI: hiểu cách hệ thống AI dùng dữ liệu đầu vào (cảm ứng từ, dòng điện) để dự đoán đầu ra (lực từ), giống quy trình huấn luyện mô hình dự báo.", en: "AI goal: understand how an AI system uses input data (B, current) to predict an output (force), like training a prediction model." } }
@@ -101,9 +218,9 @@ window.BAI_GIANG = {
         ["You will put your data in a spreadsheet and find B.", "Các em sẽ nhập số liệu vào bảng tính và tìm B."],
         ["We will see how a computer learns a rule from data, step by step.", "Ta sẽ thấy máy tính “học” một quy luật từ dữ liệu, từng bước một."]
       ],
-      hoiGV: [["What are the inputs and the output in F = BIL sinθ?", "Trong F = BILsinθ, đâu là đầu vào, đâu là đầu ra?", "Inputs: B, I, L, θ; output: F (đầu vào B, I, L, θ; đầu ra F)."]],
+      hoiGV: [["What are the inputs and the output in F = BIL sinα?", "Trong F = BILsinα, đâu là đầu vào, đâu là đầu ra?", "Inputs: B, I, L, α; output: F (đầu vào B, I, L, α; đầu ra F)."]],
       tu: [["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["parameter", "/pəˈræmɪtə(r)/", "tham số"], ["predict", "/prɪˈdɪkt/", "dự đoán"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Phụ lục gọi biểu thức lực từ là “định luật Ampere” (lực Ampère tác dụng lên dây dẫn). Hoạt động cụ thể ở slide 15–17 và nhiệm vụ về nhà."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Phụ lục gọi biểu thức lực từ là “định luật Ampere” (lực Ampère tác dụng lên dây dẫn). Hoạt động cụ thể: thí nghiệm mô phỏng (slide 12), slide 16–18 và nhiệm vụ về nhà."
     },
 
     /* ===== 4. Khởi động: hộp quà ôn Bài 14 ===== */
@@ -325,22 +442,78 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["Why must we keep the other quantities constant?", "Vì sao phải giữ nguyên các đại lượng khác?", "To see the effect of one quantity only (để thấy ảnh hưởng của từng đại lượng)."],
-        ["Compare with your guesses on the board. Were they right?", "So với dự đoán trên bảng. Có đúng không?", ""]
+        ["Compare with your guesses on the board. Were they right?", "So với dự đoán trên bảng. Có đúng không?", "Mostly yes: F depends on I, L, the field and the angle α (đúng phần lớn: F phụ thuộc I, L, từ trường và góc α)."]
       ],
       lenh: [["Copy the definition of B into your notebook.", "Chép định nghĩa B vào vở."]],
       tu: [["proportional to", "/prəˈpɔːʃənl tə/", "tỉ lệ với"], ["ratio", "/ˈreɪʃiəʊ/", "tỉ số"], ["constant", "/ˈkɒnstənt/", "không đổi"]],
       meo: "Theo PowerPoint KGV (Thí nghiệm 1–3, tính tỉ số) và PPTVL 12 (cảm ứng từ là đại lượng vectơ đặc trưng cho từ trường về phương diện tác dụng lực). Kết thúc tiết 1. Kí hiệu “∝” đọc là “tỉ lệ với”."
     },
 
-    /* ===== 12. II. F = BILsinα, đơn vị ===== */
+    /* ===== 12. Góc thí nghiệm: mô phỏng và video thật ===== */
+    {
+      phut: 6,
+      hd: { vi: "Tiết 1 · Thí nghiệm · Experiment", en: "Period 1 · Experiment corner" },
+      tieu: { vi: "Kiểm chứng chiều và độ lớn lực từ: mô phỏng và thí nghiệm thật", en: "Check the direction and size of the magnetic force: a simulation and a real experiment" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Lực từ lên dây dẫn mang dòng điện (Walter Fendt)", en: "Lorentz force on a current-carrying wire (Walter Fendt)" },
+              url: "https://www.walter-fendt.de/html5/phen/lorentzforce_en.htm",
+              nguon: "walter-fendt.de – Walter Fendt, miễn phí", kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Lorentz Force”; có nút On/Off, Reverse current, Turn magnet",
+              ds: [
+                { vi: "Bật hiện chiều dòng điện, đường sức từ và lực. Trước khi bấm On: dùng quy tắc bàn tay trái dự đoán dây bị đẩy về phía nào.", en: "Show the current, the field lines and the force. Before pressing On, use the left-hand rule to predict which way the wire will move." },
+                { vi: "Bấm On, quan sát; bấm Reverse current (đổi chiều dòng điện) rồi Turn magnet (đổi chiều từ trường): lực từ đổi chiều mỗi lần.", en: "Press On and watch; press Reverse current, then Turn magnet: the force reverses each time." },
+                { vi: "Đổi chiều cả hai: lực từ giữ nguyên chiều (khớp câu hỏi ở slide 7).", en: "Reverse both: the force keeps its direction (as in the question on slide 7)." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Đo lực từ F = BIL bằng cân điện tử (thực hành A-level)", en: "Measuring the motor-effect force F = BIL with a balance (A-level practical)" },
+              yt: "X31bjQpjb9s",
+              nguon: "YouTube – kênh Malmesbury Education, miễn phí", kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Motor Effect F=BIL - Physics A-level Practical”, kênh Malmesbury Education",
+              ds: [
+                { vi: "Quan sát cách bố trí: nam châm đặt trên cân, đoạn dây cố định nằm ngang giữa hai cực, vuông góc với từ trường (α = 90°).", en: "Look at the set-up: the magnet sits on a balance; a fixed horizontal wire passes between the poles, perpendicular to the field (α = 90°)." },
+                { vi: "Dự đoán: tăng I gấp đôi thì số chỉ cân thay đổi thế nào? (F tỉ lệ với I).", en: "Predict: if I doubles, how does the balance reading change? (F is proportional to I)." },
+                { vi: "Kết luận: đồ thị F theo I là đường thẳng qua gốc, hệ số góc = BL → B = hệ số góc/L, giống cân dòng điện ở mục III.", en: "Conclusion: the F–I graph is a straight line through the origin with slope BL, so B = slope/L, as with the current balance in part III." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's check the left-hand rule with a simulation before we measure the force.", "Hãy kiểm chứng quy tắc bàn tay trái bằng mô phỏng trước khi đo lực từ."],
+        ["Reverse the current: the force reverses. Turn the magnet: the force reverses again.", "Đổi chiều dòng điện: lực từ đổi chiều. Quay nam châm: lực từ lại đổi chiều."],
+        ["In the video, the wire pushes on the magnet, so the balance reading changes.", "Trong video, dây dẫn tác dụng lực lên nam châm nên số chỉ của cân thay đổi."],
+        ["The reading grows in proportion to the current, so F is proportional to I.", "Số chỉ tăng tỉ lệ với dòng điện, nên F tỉ lệ với I."]
+      ],
+      hoiGV: [
+        ["What happens if we reverse both the current and the field?", "Nếu đổi chiều cả dòng điện và từ trường thì sao?", "The force keeps the same direction (lực từ giữ nguyên chiều)."],
+        ["Why does the balance reading change when the current flows?", "Vì sao số chỉ cân thay đổi khi có dòng điện?", "By Newton's third law, the wire pushes the magnet with an equal and opposite force (theo định luật III Newton, dây tác dụng lại lên nam châm một lực bằng và ngược chiều)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Show me with your left hand.", "Dự đoán trước. Dùng bàn tay trái chỉ cho thầy/cô xem."],
+        ["Write down the balance readings for each current.", "Ghi lại số chỉ của cân ứng với mỗi giá trị dòng điện."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["horseshoe magnet", "/ˈhɔːsʃuː ˈmæɡnət/", "nam châm chữ U"], ["motor effect", "/ˈməʊtər ɪˌfekt/", "hiệu ứng động cơ (lực từ lên dòng điện)"], ["balance reading", "/ˈbæləns ˈriːdɪŋ/", "số chỉ của cân"]],
+      meo: "Slide thêm, đáp ứng yêu cầu “thực hiện thí nghiệm mô tả hướng lực từ” và năng lực số 5.2.NC1b (dùng phần mềm mô phỏng xác định hướng lực từ) của Phụ lục I/III. Cần mạng: mô phỏng Walter Fendt bấm “↗ Mở tab mới”; video bấm “▶ Mở ngay trên slide”. Video dùng cân điện tử thay cho cân đòn của SGK nhưng cùng nguyên tắc F = BIL; nếu trường có bộ “cân dòng điện” thì ưu tiên làm thật. Không có mạng: dùng hình slide 6 và slide 9.",
+      them: true
+    },
+
+    /* ===== 13. II. F = BILsinα, đơn vị ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · II. Độ lớn cảm ứng từ", en: "Period 2 · II. Magnetic flux density" },
       tieu: { vi: "2. Biểu thức lực từ. Đơn vị tesla", en: "2. The force formula. The tesla" },
       khoi: [
-        { ghiNho: [
+        { cot: [
+        [{ ghiNho: [
           { vi: "**F = BIL sinα** – B: cảm ứng từ (T); I: cường độ dòng điện (A); L: chiều dài đoạn dây trong từ trường (m); α: góc giữa đoạn dây mang dòng điện và vectơ cảm ứng từ.", en: "**F = BIL sin α** – B: magnetic flux density (T); I: current (A); L: length of wire in the field (m); α: angle between the wire and the field vector." },
           { vi: "**1 T** là cảm ứng từ của từ trường đều mà dây dẫn dài 1 m, mang dòng điện 1 A, đặt vuông góc với vectơ cảm ứng từ chịu lực từ 1 N.", en: "**1 T** is the flux density of a uniform field in which a 1 m wire carrying 1 A, perpendicular to the field, feels a force of 1 N." }
+        ] }],
+        [{ hinh: "vl12-bai15/goc-alpha.svg", alt: "Đoạn dây có dòng điện I hợp với các đường sức từ hướng sang phải một góc α; lực từ vuông góc với mặt phẳng hình, hướng vào trong; F = BILsinα lớn nhất khi α = 90°, bằng 0 khi α = 0° hoặc 180°", w: 960, h: 360,
+          chu: { vi: "α là góc giữa đoạn dây mang dòng điện và vectơ cảm ứng từ.", en: "α is the angle between the current-carrying wire and the field vector." } }]
         ] },
         { bang: {
           dau: [{ vi: "Đại lượng", en: "Quantity" }, { vi: "Đơn vị", en: "Unit" }, { vi: "Theo đơn vị cơ bản SI", en: "In SI base units" }],
@@ -355,7 +528,7 @@ window.BAI_GIANG = {
       ],
       giang: [
         ["The magnetic force is F equals B I L sine alpha.", "Lực từ có độ lớn F = BIL sin α."],
-        ["The unit of B is the tesla. One tesla is one newton per ampere per metre.", "Đơn vị của B là tesla. Một tesla bằng một newton trên ampe mét."],
+        ["The unit of B is the tesla. One tesla is one newton per ampere-metre.", "Đơn vị của B là tesla. Một tesla bằng một newton trên ampe mét."],
         ["The ampere is a base unit. The tesla is a derived unit.", "Ampe là đơn vị cơ bản. Tesla là đơn vị dẫn xuất."]
       ],
       hoiGV: [
@@ -367,7 +540,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV (kết luận F = BILsinα, đơn vị tesla) và PPTVL 12 (định nghĩa 1 T, phân tích đơn vị tesla theo đơn vị cơ bản). Bảng đơn vị đáp ứng yêu cầu “nêu được các đơn vị cơ bản và dẫn xuất để đo các đại lượng từ” (Phụ lục I); dòng weber chỉ giới thiệu trước cho Bài 16. Đơn vị cơ bản SI: m, kg, s, A, K, mol, cd."
     },
 
-    /* ===== 13. II. Ví dụ ===== */
+    /* ===== 14. II. Ví dụ ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · II. Độ lớn cảm ứng từ", en: "Period 2 · II. Magnetic flux density" },
@@ -392,10 +565,10 @@ window.BAI_GIANG = {
       hoiGV: [["In Example 1, what is the force if the wire is perpendicular to the field?", "Ở ví dụ 1, nếu dây vuông góc với từ trường thì lực bằng bao nhiêu?", "F = 5 × 10⁻² × 3 × 1 = 0.15 N."]],
       lenh: [["Two students, come to the board and solve the examples.", "Hai em lên bảng giải hai ví dụ."]],
       tu: [["millitesla", "/ˈmɪliˌteslə/", "militesla (mT)"], ["electron", "/ɪˈlektrɒn/", "electron"], ["SI unit", "/ˌes ˈaɪ ˈjuːnɪt/", "đơn vị SI"]],
-      meo: "Theo PowerPoint KGV (bài 1, 2) và PPTVL 12 (phiếu học tập 3, có lời giải). Đã tính lại: sin60° ≈ 0,866 → F ≈ 0,1299 N ≈ 0,13 N; phần a bài 2 bị mất trong KGV, tính lại I = 0,16 A."
+      meo: "SGK tr.63, Câu hỏi 1, 2 (đáp số khớp lời giải SGK: 0,13 N; 0,16 A; 4·10⁻⁴ N). Theo PowerPoint KGV (bài 1, 2) và PPTVL 12 (phiếu học tập 3, có lời giải). Đã tính lại: sin60° ≈ 0,866 → F ≈ 0,1299 N ≈ 0,13 N; phần a bài 2 bị mất trong KGV, tính lại I = 0,16 A."
     },
 
-    /* ===== 14. III. Thực hành: phương án, các bước ===== */
+    /* ===== 15. III. Thực hành: phương án, các bước ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · III. Thực hành đo cảm ứng từ", en: "Period 2 · III. Measuring B" },
@@ -433,7 +606,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV (Hoạt động SGK tr63: a, b, c và 6 bước) và PPTVL 12 (phiếu học tập 4). Bước 4: KGV ghi “dòng điện qua nam châm điện ở mức ban đầu 0,1 A” – đã sửa thành dòng qua khung dây cho khớp bước 5 và bảng số liệu; thầy kiểm tra lại với SGK."
     },
 
-    /* ===== 15. III. Kết quả, sai số ===== */
+    /* ===== 16. III. Kết quả, sai số ===== */
     {
       phut: 6,
       hd: { vi: "Tiết 2 · III. Thực hành đo cảm ứng từ", en: "Period 2 · III. Measuring B" },
@@ -450,7 +623,7 @@ window.BAI_GIANG = {
                 [{ vi: "4", en: "4" }, { vi: "0,4", en: "0.4" }, { vi: "0,09", en: "0.09" }, { vi: "0,0113", en: "0.0113" }]
               ]
             } },
-            { p: { vi: "Khung 200 vòng, cạnh dưới 0,1 m → L = 200 · 0,1 = 20 m. B̄ ≈ 0,0114 T; ΔB ≈ 0,0007 T → **B = (0,0114 ± 0,0007) T**.", en: "200 turns, bottom edge 0.1 m → L = 200 × 0.1 = 20 m. Mean B ≈ 0.0114 T; ΔB ≈ 0.0007 T → **B = (0.0114 ± 0.0007) T**." } }
+            { p: { vi: "Khung 200 vòng, cạnh dưới 0,1 m → L = 200 · 0,1 = 20 m. B̄ ≈ 0,0114 T; ΔB ≈ 0,0007 T → **B = (0,0114 ± 0,0007) T**. (Nếu làm tròn cột B còn 2 chữ số có nghĩa như lời giải SGK: B = (0,0115 ± 0,001) T.)", en: "200 turns, bottom edge 0.1 m → L = 200 × 0.1 = 20 m. Mean B ≈ 0.0114 T; ΔB ≈ 0.0007 T → **B = (0.0114 ± 0.0007) T**. (With the B column rounded to 2 significant figures, as in the textbook answer: B = (0.0115 ± 0.001) T.)" } }
           ],
           [
             { hinh: "vl12-bai15/do-thi-F-I.svg", w: 760, h: 420,
@@ -471,10 +644,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Calculate B for each trial with your calculator.", "Dùng máy tính tính B cho từng lần đo."]],
       tu: [["mean value", "/miːn ˈvæljuː/", "giá trị trung bình"], ["error", "/ˈerə(r)/", "sai số"], ["slope", "/sləʊp/", "hệ số góc"], ["trial", "/ˈtraɪəl/", "lần đo"]],
-      meo: "Số liệu theo bảng của PowerPoint PPTVL 12 (cột B ghi 0,010; 0,013; 0,012; 0,011 – đã tính lại 4 chữ số). L = 20 m lấy theo KGV (“Ln = 0,1.200 = 20 m”); thầy kiểm tra lại số vòng khung của bộ thí nghiệm trường. Tính lại: B̄ = 0,01135 T ≈ 0,0114 T; ΔB = trung bình |Bᵢ − B̄| ≈ 0,00073 T; đường thẳng qua gốc khớp nhất: hệ số góc 0,23 N/A → B ≈ 0,0115 T. KGV dùng bộ số liệu khác (B = 0,10 ± 0,02 T, hai lần đo cuối không tuyến tính) – không dùng. Nguyên nhân sai số, giải pháp: theo PPTVL 12."
+      meo: "Số liệu theo bảng của PowerPoint PPTVL 12 (cột B ghi 0,010; 0,013; 0,012; 0,011 – đã tính lại 4 chữ số). L = 20 m lấy theo KGV (“Ln = 0,1.200 = 20 m”); thầy kiểm tra lại số vòng khung của bộ thí nghiệm trường. Tính lại: B̄ = 0,01135 T ≈ 0,0114 T; ΔB = trung bình |Bᵢ − B̄| ≈ 0,00073 T; đường thẳng qua gốc khớp nhất: hệ số góc 0,23 N/A → B ≈ 0,0115 T. KGV dùng bộ số liệu khác (B = 0,10 ± 0,02 T, hai lần đo cuối không tuyến tính) – không dùng. Nguyên nhân sai số, giải pháp: theo PPTVL 12. Rà soát 13/12/2026: lời giải Hoạt động SGK tr.64 (loigiaihay.com) cho B̄ = 0,0115 T, ΔB = 0,001 T – đúng bằng kết quả khi làm tròn cột B của bảng này (0,010; 0,013; 0,012; 0,011) → bảng PPTVL nhiều khả năng là Bảng 15.1 SGK; thầy đối chiếu SGK in."
     },
 
-    /* ===== 16. Hoạt động năng lực số ===== */
+    /* ===== 17. Hoạt động năng lực số ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Năng lực số & AI", en: "Period 2 · Digital skills & AI" },
@@ -498,18 +671,18 @@ window.BAI_GIANG = {
       meo: "Hoạt động cho năng lực số 1.3.NC1a, 5.1.NC1a, 5.2.NC1b (Phụ lục I/III). Cột A: Lần, B: I, C: F, D: L, E: B. Ứng dụng cảm biến từ của điện thoại đo từ trường tổng (gồm cả từ trường Trái Đất, khoảng vài chục microtesla) – chỉ dùng so sánh định tính với nam châm mạnh. Nếu thiếu thời gian, giao làm ở nhà."
     },
 
-    /* ===== 17. AI: mô hình hoá ===== */
+    /* ===== 18. AI: mô hình hoá ===== */
     {
       phut: 4,
       hd: { vi: "Tiết 2 · Năng lực số & AI", en: "Period 2 · Digital skills & AI" },
       tieu: { vi: "AI học từ dữ liệu thế nào? Mô hình hoá lực từ", en: "How does AI learn from data? Modelling the magnetic force" },
       khoi: [
         { hinh: "vl12-bai15/mo-hinh-ai.svg", w: 940, h: 360,
-          alt: "Sơ đồ: 1. dữ liệu (đầu vào I, L, θ; đầu ra F đo được) → 2. mô hình F = B·I·L·sinθ với tham số B chưa biết → 3. đánh giá: so sánh F dự đoán với F đo → 4. điều chỉnh tham số rồi lặp lại",
+          alt: "Sơ đồ: 1. dữ liệu (đầu vào I, L, α; đầu ra F đo được) → 2. mô hình F = B·I·L·sinα với tham số B chưa biết → 3. đánh giá: so sánh F dự đoán với F đo → 4. điều chỉnh tham số rồi lặp lại",
           chu: { vi: "Quy trình kiểu “huấn luyện mô hình”: dữ liệu → mô hình → đánh giá → điều chỉnh (NLc, NLd).", en: "A “model training” process: data → model → evaluate → adjust (NLc, NLd)." } },
         { ds: [
           { vi: "Thử B = 0,010 T: F dự đoán ở lần 4 = 0,010 · 0,4 · 20 = 0,080 N (đo 0,09 N) → thấp. Thử B = 0,0115 T: F = 0,092 N → gần nhất. Máy tính “học” B bằng cách thử – sai – chỉnh như vậy rất nhanh.", en: "Try B = 0.010 T: predicted F in trial 4 = 0.010 × 0.4 × 20 = 0.080 N (measured 0.09 N) → too low. Try B = 0.0115 T: F = 0.092 N → closest. A computer “learns” B by this try–check–adjust loop, very fast." },
-          { vi: "Kiểm thử (NLd): đổi θ = 30° → mô hình dự đoán F giảm một nửa (sin30° = 0,5). Nếu đo thật không giảm một nửa → kiểm tra lại thí nghiệm hoặc mô hình.", en: "Testing (NLd): change θ to 30° → the model predicts F halves (sin 30° = 0.5). If the real measurement does not halve → check the experiment or the model." }
+          { vi: "Kiểm thử (NLd): đổi α = 30° → mô hình dự đoán F giảm một nửa (sin30° = 0,5). Nếu đo thật không giảm một nửa → kiểm tra lại thí nghiệm hoặc mô hình.", en: "Testing (NLd): change α to 30° → the model predicts F halves (sin 30° = 0.5). If the real measurement does not halve → check the experiment or the model." }
         ] }
       ],
       giang: [
@@ -526,18 +699,22 @@ window.BAI_GIANG = {
       meo: "Đáp ứng NLc, NLd (khung 3439) và mục tiêu tích hợp AI (Phụ lục I/III). Có thể làm ngay trong bảng tính: thêm ô “B thử”, cột “F dự đoán = B_thử·I·L”, cột “sai lệch”; học sinh đổi B thử để tổng sai lệch nhỏ nhất – đó là ý tưởng huấn luyện mô hình. Nói rõ: đây là mô phỏng ý tưởng, mô hình AI thật có nhiều tham số hơn."
     },
 
-    /* ---- Thêm: thanh đồng treo ---- */
+    /* ===== 19. Thêm: thanh đồng treo ===== */
     {
       them: true, phut: 5,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
       tieu: { vi: "Bài tập nâng cao: thanh đồng treo trong từ trường", en: "Challenge: a copper rod hanging in a field" },
       khoi: [
         { p: { vi: "Thanh đồng dài 1 m, khối lượng 200 g, treo bằng hai dây thẳng đứng trong từ trường đều B = 0,2 T có chiều thẳng đứng từ dưới lên. Cho dòng điện qua thanh, dây treo lệch khỏi phương thẳng đứng góc 60°. Lấy g = 10 m/s². Tính I và lực căng mỗi dây.", en: "A copper rod, 1 m long and 200 g, hangs from two vertical threads in a uniform vertical field B = 0.2 T pointing up. With a current, the threads swing 60° from the vertical. Take g = 10 m/s². Find I and the tension in each thread." } },
-        { ds: [
+        { cot: [
+        [{ ds: [
           { vi: "B⃗ thẳng đứng, thanh nằm ngang → lực từ F = BIL nằm ngang. Trọng lực P = mg = 0,2 · 10 = 2 N.", en: "B⃗ is vertical, the rod is horizontal → the force F = BIL is horizontal. Weight P = mg = 0.2 × 10 = 2 N." },
           { vi: "Cân bằng: tan60° = F/P → F = 2√3 ≈ 3,46 N → I = F/(BL) = 3,46/(0,2 · 1) = **10√3 ≈ 17,3 A**.", en: "Equilibrium: tan 60° = F/P → F = 2√3 ≈ 3.46 N → I = F/(BL) = 3.46/(0.2 × 1) = **10√3 ≈ 17.3 A**." },
           { vi: "Tổng lực căng: 2T = P / cos60° = 4 N → **T = 2 N** mỗi dây.", en: "Total tension: 2T = P / cos 60° = 4 N → **T = 2 N** in each thread." }
-        ], so: true }
+        ], so: true }],
+        [{ hinh: "vl12-bai15/thanh-dong-treo.svg", alt: "Thanh đồng nhìn dọc, dòng điện hướng vào trang, từ trường hướng lên; các lực: trọng lực 2 N hướng xuống, lực từ nằm ngang hướng sang phải, lực căng 2T dọc dây treo lệch 60° so với phương thẳng đứng", w: 960, h: 400,
+          chu: { vi: "Ba lực cân bằng: P⃗ + F⃗ + 2T⃗ = 0⃗.", en: "Three forces in equilibrium: P⃗ + F⃗ + 2T⃗ = 0⃗." } }]
+        ] }
       ],
       giang: [
         ["Draw all the forces on the rod: weight, magnetic force and tension.", "Vẽ các lực tác dụng lên thanh: trọng lực, lực từ và lực căng."],
@@ -549,7 +726,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm – theo PowerPoint KGV, câu 5 luyện tập (đáp án C, số bị mất khi đọc; đã tính lại: I = 10√3 A ≈ 17,3 A; T = 2 N). Dành cho học sinh khá giỏi hoặc giao về nhà. Ôn Vật lí 10: tổng hợp lực, điều kiện cân bằng."
     },
 
-    /* ===== 19. Luyện tập: hộp quà ===== */
+    /* ===== 20. Luyện tập: hộp quà ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -584,13 +761,13 @@ window.BAI_GIANG = {
         ["Mystery boxes again! Use F equals B I L sine alpha.", "Lại là hộp quà bí mật! Dùng F = BIL sin α."],
         ["Change centimetres to metres before you calculate.", "Đổi xentimét ra mét trước khi tính."]
       ],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "We choose box number two (đội em chọn hộp số hai)."], ["Which formula do you use, and did you change the units to SI?", "Em dùng công thức nào, đã đổi đơn vị ra SI chưa?", "F = BIL sin α, with L in metres and B in tesla (F = BIL sinα, L đổi ra mét, B ra tesla)."]],
       lenh: [["You have one minute for each calculation.", "Mỗi bài tính có một phút."]],
       tu: [["inversely proportional", "/ɪnˈvɜːsli prəˈpɔːʃənl/", "tỉ lệ nghịch"], ["midpoint", "/ˈmɪdpɔɪnt/", "trung điểm"]],
       meo: "Theo PowerPoint KGV (câu 3, 4) và PPTVL 12 (câu 4–7). Đã tính lại từng đáp án; KGV câu 4 ghi nhầm đơn vị “3.10⁻² F” → sửa thành N."
     },
 
-    /* ===== 20. Vận dụng ===== */
+    /* ===== 21. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -610,7 +787,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV (vận dụng; tính lại: I = 0,04/(0,1 · 0,7071) ≈ 0,566 A) và PPTVL 12 (nhiệm vụ về nhà: nguyên tắc hoạt động của tàu đệm từ)."
     },
 
-    /* ===== 21. Củng cố: đúng/sai ===== */
+    /* ===== 22. Củng cố: đúng/sai ===== */
     {
       phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -638,7 +815,7 @@ window.BAI_GIANG = {
       meo: "Tự soạn theo nội dung bài (PPTVL 12 có câu 1–3 dạng hình bị mất khi đọc)."
     },
 
-    /* ---- Thêm: ghép thẻ ---- */
+    /* ===== 23. Thêm: ghép thẻ ===== */
     {
       them: true, phut: 3,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -667,7 +844,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm. Thiếu thời gian thì giao về nhà."
     },
 
-    /* ===== 23. Tổng kết ===== */
+    /* ===== 24. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -681,18 +858,19 @@ window.BAI_GIANG = {
       ],
       giang: [["Let's sum up the lesson together.", "Cùng tổng kết bài học."], ["Left hand for the force, right hand for the field lines.", "Tay trái cho lực từ, tay phải cho đường sức từ."]],
       hoiGV: [["Write the formula for the magnetic force.", "Viết biểu thức lực từ.", "F = BIL sin α."]],
+      lenh: [["Close your books. Say each point in English, then I will show it.", "Gấp sách lại. Nói từng ý bằng tiếng Anh, rồi thầy/cô mới hiện đáp án."]],
       tu: [["sum up", "/sʌm ʌp/", "tổng kết"]],
       meo: "Có thể cho học sinh tự nói lại từng ý bằng tiếng Anh trước khi bấm hiện."
     },
 
-    /* ===== 24. Nhiệm vụ về nhà ===== */
+    /* ===== 25. Nhiệm vụ về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },
       tieu: { vi: "Nhiệm vụ về nhà", en: "Homework" },
       khoi: [
         { ds: [
-          { vi: "Ôn bài; làm bài tập trong sách bài tập và đề luyện tập Bài 15 trên trang; bài tập thanh đồng treo (slide 18).", en: "Review the lesson; do the workbook exercises, the Lesson 15 practice test on the website, and the copper-rod problem (slide 18)." },
+          { vi: "Ôn bài; làm bài tập trong sách bài tập và đề luyện tập Bài 15 trên trang; bài tập thanh đồng treo (slide 19).", en: "Review the lesson; do the workbook exercises, the Lesson 15 practice test on the website, and the copper-rod problem (slide 19)." },
           { vi: "**Sản phẩm số (1.3.NC1a):** hoàn thành bảng tính đo B (công thức, trung bình, đồ thị, ô “B thử” và F dự đoán); lưu vào thư mục chung với tên rõ ràng. Viết 3–4 câu: nguyên nhân sai số và cách khắc phục.", en: "**Digital product (1.3.NC1a):** finish the spreadsheet (formulas, mean, graph, a “trial B” cell and predicted F); save it in the shared folder with a clear name. Write 3–4 sentences about error sources and fixes." },
           { vi: "Tìm hiểu: nguyên tắc hoạt động của tàu đệm từ. Chuẩn bị Bài 16. Từ thông. Hiện tượng cảm ứng điện từ.", en: "Find out how a maglev train works. Prepare Lesson 16. Magnetic flux. Electromagnetic induction." }
         ], so: true }
@@ -704,7 +882,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint KGV (hướng dẫn về nhà) và PPTVL 12 (làm bài tập SGK, tàu đệm từ, ôn cảm ứng điện từ). Sản phẩm bảng tính đáp ứng năng lực số 1.3.NC1a và NLd."
     },
 
-    /* ===== Kết thúc ===== */
+    /* ===== 26. Kết thúc ===== */
     {
       tieu: { vi: "Cảm ơn các em!", en: "Thank you!" },
       khoi: [{ p: { vi: "Hẹn gặp lại ở Bài 16. Từ thông. Hiện tượng cảm ứng điện từ.", en: "See you in Lesson 16. Magnetic flux. Electromagnetic induction." } }],

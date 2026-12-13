@@ -11,10 +11,10 @@
 <rect x="325" y="20" width="250" height="190" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="3" />
 <text x="450.0" y="50.0" font-size="20" fill="#b45309" text-anchor="middle" font-weight="700">2. ALGORITHM</text>
 <text x="450.0" y="72.0" font-size="16" fill="#b45309" text-anchor="middle">(thuật toán)</text>
-<text x="450.0" y="102.0" font-size="16" fill="#14263a" text-anchor="middle">compute B⃗ at each point</text>
-<text x="450.0" y="126.0" font-size="16" fill="#14263a" text-anchor="middle">take small steps along B⃗</text>
-<text x="450.0" y="150.0" font-size="16" fill="#14263a" text-anchor="middle">tính B⃗ tại từng điểm</text>
-<text x="450.0" y="174.0" font-size="16" fill="#14263a" text-anchor="middle">đi từng bước theo B⃗</text>
+<text x="450.0" y="102.0" font-size="16" fill="#14263a" text-anchor="middle">compute B at each point</text>
+<text x="450.0" y="126.0" font-size="16" fill="#14263a" text-anchor="middle">take small steps along B</text>
+<text x="450.0" y="150.0" font-size="16" fill="#14263a" text-anchor="middle">tính B tại từng điểm</text>
+<text x="450.0" y="174.0" font-size="16" fill="#14263a" text-anchor="middle">đi từng bước theo B</text>
 <rect x="630" y="20" width="250" height="190" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="3" />
 <text x="755.0" y="50.0" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="700">3. OUTPUT</text>
 <text x="755.0" y="72.0" font-size="16" fill="#1d4ed8" text-anchor="middle">(hiển thị)</text>

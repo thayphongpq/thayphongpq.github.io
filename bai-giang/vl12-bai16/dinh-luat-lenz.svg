@@ -7,19 +7,19 @@
 <text x="155.0" y="162.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">N</text>
 <ellipse cx="330.0" cy="154.0" rx="26" ry="80" fill="none" stroke="#b45309" stroke-width="4"/>
 <line x1="215.0" y1="154.0" x2="300.0" y2="154.0" stroke="#1d4ed8" stroke-width="3" marker-end="url(#a1d4ed8)"/>
-<text x="252.0" y="145.0" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="700">B⃗</text>
+<text x="252.0" y="145.0" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="700">B</text>
 <line x1="120.0" y1="100.0" x2="190.0" y2="100.0" stroke="#0b7a75" stroke-width="4" marker-end="url(#a0b7a75)"/>
-<text x="120.0" y="88.0" font-size="16" fill="#0b7a75" text-anchor="start">v⃗ toward · lại gần</text>
+<text x="120.0" y="88.0" font-size="16" fill="#0b7a75" text-anchor="start">v toward · lại gần</text>
 <line x1="400.0" y1="154.0" x2="350.0" y2="154.0" stroke="#b91c1c" stroke-width="3" marker-end="url(#ab91c1c)"/>
-<text x="410.0" y="160.0" font-size="20" fill="#b91c1c" text-anchor="start" font-weight="700">B⃗c</text>
+<text x="410.0" y="160.0" font-size="20" fill="#b91c1c" text-anchor="start" font-weight="700">B<tspan font-size="15" dy="5">c</tspan><tspan dy="-5"></tspan></text>
 <circle cx="60.0" cy="262.0" r="20" fill="none" stroke="#b45309" stroke-width="3"/>
 <polyline points="78.8,255.2 77.3,252.0 75.3,249.1 72.9,246.7 70.0,244.7 66.8,243.2 63.5,242.3 60.0,242.0 56.5,242.3 53.2,243.2 50.0,244.7 47.1,246.7 44.7,249.1 42.7,252.0 41.2,255.2 40.3,258.5 40.0,262.0 40.3,265.5 41.2,268.8 42.7,272.0 44.7,274.9 47.1,277.3 50.0,279.3 53.2,280.8 56.5,281.7 60.0,282.0 63.5,281.7 66.8,280.8" fill="none" stroke="#b91c1c" stroke-width="3"/>
 <polygon points="73.6,279.0 61.9,289.4 58.3,275.8" fill="#b91c1c" stroke="#b91c1c" stroke-width="1"/>
 <text x="60.0" y="268.0" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="700">I</text>
 <text x="92.0" y="256.0" font-size="16" fill="#b91c1c" text-anchor="start">anticlockwise (seen from magnet)</text>
 <text x="92.0" y="280.0" font-size="16" fill="#0b7a75" text-anchor="start">ngược chiều kim đồng hồ</text>
-<text x="235.0" y="324.0" font-size="16" fill="#14263a" text-anchor="middle">Φ increases → B⃗c opposite B⃗</text>
-<text x="235.0" y="350.0" font-size="16" fill="#0b7a75" text-anchor="middle">Φ tăng → B⃗c ngược chiều B⃗</text>
+<text x="120.5" y="324.0" font-size="16" fill="#14263a" text-anchor="start">Φ increases → B<tspan font-size="12" dy="4">c</tspan><tspan dy="-4"> opposite B</tspan></text>
+<text x="129.0" y="350.0" font-size="16" fill="#0b7a75" text-anchor="start">Φ tăng → B<tspan font-size="12" dy="4">c</tspan><tspan dy="-4"> ngược chiều B</tspan></text>
 <text x="235.0" y="376.0" font-size="16" fill="#14263a" text-anchor="middle">near face = N → repels</text>
 <text x="235.0" y="402.0" font-size="16" fill="#0b7a75" text-anchor="middle">mặt đối diện là cực Bắc → đẩy</text>
 <text x="235.0" y="444.0" font-size="18" fill="#14263a" text-anchor="middle" font-weight="700">(a) N pole approaching</text>
@@ -30,19 +30,19 @@
 <text x="635.0" y="162.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">N</text>
 <ellipse cx="810.0" cy="154.0" rx="26" ry="80" fill="none" stroke="#b45309" stroke-width="4"/>
 <line x1="695.0" y1="154.0" x2="780.0" y2="154.0" stroke="#1d4ed8" stroke-width="3" marker-end="url(#a1d4ed8)"/>
-<text x="732.0" y="145.0" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="700">B⃗</text>
+<text x="732.0" y="145.0" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="700">B</text>
 <line x1="670.0" y1="100.0" x2="600.0" y2="100.0" stroke="#0b7a75" stroke-width="4" marker-end="url(#a0b7a75)"/>
-<text x="600.0" y="88.0" font-size="16" fill="#0b7a75" text-anchor="start">v⃗ away · ra xa</text>
+<text x="600.0" y="88.0" font-size="16" fill="#0b7a75" text-anchor="start">v away · ra xa</text>
 <line x1="830.0" y1="154.0" x2="880.0" y2="154.0" stroke="#b91c1c" stroke-width="3" marker-end="url(#ab91c1c)"/>
-<text x="890.0" y="160.0" font-size="20" fill="#b91c1c" text-anchor="start" font-weight="700">B⃗c</text>
+<text x="890.0" y="160.0" font-size="20" fill="#b91c1c" text-anchor="start" font-weight="700">B<tspan font-size="15" dy="5">c</tspan><tspan dy="-5"></tspan></text>
 <circle cx="540.0" cy="262.0" r="20" fill="none" stroke="#b45309" stroke-width="3"/>
 <polyline points="558.8,268.8 557.3,272.0 555.3,274.9 552.9,277.3 550.0,279.3 546.8,280.8 543.5,281.7 540.0,282.0 536.5,281.7 533.2,280.8 530.0,279.3 527.1,277.3 524.7,274.9 522.7,272.0 521.2,268.8 520.3,265.5 520.0,262.0 520.3,258.5 521.2,255.2 522.7,252.0 524.7,249.1 527.1,246.7 530.0,244.7 533.2,243.2 536.5,242.3 540.0,242.0 543.5,242.3 546.8,243.2" fill="none" stroke="#b91c1c" stroke-width="3"/>
 <polygon points="553.6,245.0 538.3,248.2 541.9,234.6" fill="#b91c1c" stroke="#b91c1c" stroke-width="1"/>
 <text x="540.0" y="268.0" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="700">I</text>
 <text x="572.0" y="256.0" font-size="16" fill="#b91c1c" text-anchor="start">clockwise (seen from magnet)</text>
 <text x="572.0" y="280.0" font-size="16" fill="#0b7a75" text-anchor="start">cùng chiều kim đồng hồ</text>
-<text x="715.0" y="324.0" font-size="16" fill="#14263a" text-anchor="middle">Φ decreases → B⃗c same as B⃗</text>
-<text x="715.0" y="350.0" font-size="16" fill="#0b7a75" text-anchor="middle">Φ giảm → B⃗c cùng chiều B⃗</text>
+<text x="604.8" y="324.0" font-size="16" fill="#14263a" text-anchor="start">Φ decreases → B<tspan font-size="12" dy="4">c</tspan><tspan dy="-4"> same as B</tspan></text>
+<text x="613.2" y="350.0" font-size="16" fill="#0b7a75" text-anchor="start">Φ giảm → B<tspan font-size="12" dy="4">c</tspan><tspan dy="-4"> cùng chiều B</tspan></text>
 <text x="715.0" y="376.0" font-size="16" fill="#14263a" text-anchor="middle">near face = S → attracts</text>
 <text x="715.0" y="402.0" font-size="16" fill="#0b7a75" text-anchor="middle">mặt đối diện là cực Nam → hút</text>
 <text x="715.0" y="444.0" font-size="18" fill="#14263a" text-anchor="middle" font-weight="700">(b) N pole moving away</text>

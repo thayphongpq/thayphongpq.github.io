@@ -48,5 +48,5 @@
 <circle cx="400.0" cy="62.0" r="3" fill="#14263a" stroke="#14263a" stroke-width="1"/>
 <rect x="150" y="352" width="500" height="44" rx="0" fill="#ffffff" stroke="none" stroke-width="2" />
 <text x="400.0" y="371.0" font-size="16" fill="#14263a" text-anchor="middle">Outside the magnet, field lines go from N to S</text>
-<text x="400.0" y="392.0" font-size="16" fill="#0b7a75" text-anchor="middle">Kim nam châm thử: đầu đỏ (N) chỉ theo hướng B⃗</text>
+<text x="400.0" y="392.0" font-size="16" fill="#0b7a75" text-anchor="middle">Kim nam châm thử: đầu đỏ (N) chỉ theo hướng của từ trường</text>
 </svg>

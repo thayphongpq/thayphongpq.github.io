@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b45309"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b91c1c"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b7a75"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#14263a"/></marker>
+    <pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0,12 L12,0" stroke="#0b7a75" stroke-width="2"/></pattern>
+  </defs>
+  <!-- wall ABCD -->
+  <rect x="560" y="30" width="26" height="250" fill="url(#h)" stroke="#0b7a75" stroke-width="3"/>
+  <text x="573" y="304" text-anchor="middle" font-size="17" fill="#0b7a75">wall ABCD</text>
+  <!-- x axis -->
+  <line x1="60" y1="330" x2="740" y2="330" stroke="#14263a" stroke-width="2" marker-end="url(#k)"/>
+  <text x="746" y="336" font-size="20" fill="#14263a">x</text>
+  <!-- before -->
+  <text x="60" y="70" font-size="18" font-weight="700" fill="#14263a">Before · trước va chạm</text>
+  <circle cx="330" cy="100" r="13" fill="#1d4ed8"/>
+  <line x1="346" y1="100" x2="530" y2="100" stroke="#b45309" stroke-width="4" marker-end="url(#o)"/>
+  <text x="440" y="88" text-anchor="middle" font-size="20" font-weight="700" fill="#b45309">p₁ = +mv</text>
+  <!-- after -->
+  <text x="60" y="165" font-size="18" font-weight="700" fill="#14263a">After · sau va chạm</text>
+  <circle cx="530" cy="195" r="13" fill="#1d4ed8"/>
+  <line x1="514" y1="195" x2="330" y2="195" stroke="#b45309" stroke-width="4" marker-end="url(#o)"/>
+  <text x="420" y="183" text-anchor="middle" font-size="20" font-weight="700" fill="#b45309">p₂ = −mv</text>
+  <!-- change -->
+  <line x1="300" y1="250" x2="100" y2="250" stroke="#b91c1c" stroke-width="4" marker-end="url(#r)"/>
+  <text x="60" y="280" font-size="18" fill="#b91c1c">molecule: Δp = p₂ − p₁ = −2mv</text>
+  <line x1="600" y1="150" x2="720" y2="150" stroke="#0b7a75" stroke-width="4" marker-end="url(#g)"/>
+  <text x="660" y="135" text-anchor="middle" font-size="18" font-weight="700" fill="#0b7a75">+2mv</text>
+  <text x="660" y="180" text-anchor="middle" font-size="15" fill="#0b7a75">to the wall</text>
+  <text x="660" y="198" text-anchor="middle" font-size="15" fill="#0b7a75">(truyền cho thành)</text>
+</svg>

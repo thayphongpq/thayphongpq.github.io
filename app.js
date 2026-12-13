@@ -622,13 +622,14 @@
     const so = Object.keys(bai).map(Number).sort(function (x, y) { return x - y; });
     if (!so.some(function (k) { return bai[k].day; })) return "";
     return '<p class="bg-gt">Bấm <b>▶ Vào dạy</b> để mở ngay bài giảng trình chiếu song ngữ (có câu hỏi nhanh, trò chơi chia đội trong bài). ' +
-      'Bên cạnh mỗi bài: <b>Tóm tắt</b>, <b>Trò chơi</b> Leo tháp kiến thức và các <b>Đề</b> trắc nghiệm cho học sinh.</p>' +
+      'Bên cạnh mỗi bài: ' + (mon === "Vật lý" ? '<b>📘 KHBD</b> (kế hoạch bài dạy song ngữ cho giáo viên), ' : "") + '<b>Tóm tắt</b>, <b>Trò chơi</b> Leo tháp kiến thức và các <b>Đề</b> trắc nghiệm cho học sinh.</p>' +
       '<ul class="ds ds--bg">' + so.map(function (k) {
         const b = bai[k];
         b.de.sort(function (x, y) { return x.soDe - y.soDe; });
         return '<li class="' + mauMon(mon, lop) + '"><span class="ds__loai">Bài ' + k + '</span><span class="ds__ten"><b>' + esc(b.ten) + "</b></span>" +
           '<span class="ds__de">' +
           (b.day ? '<a class="nut-de nut-day" href="' + esc(b.day) + '">▶ Vào dạy</a>' : '<span class="nut-de nut-de--tat">Chưa có bài giảng</span>') +
+          (mon === "Vật lý" && /^bai-giang\/vl1[0-2]-bai\d\d\.html$/.test(b.day) ? '<a class="nut-de" href="' + esc(b.day.replace(/^bai-giang\/(vl1[0-2]-bai\d\d)\.html$/, "bai-giang/ke-hoach.html?b=$1")) + '" title="Kế hoạch bài dạy song ngữ (in được, tải Word)">📘 KHBD</a>' : "") +
           (b.tomTat ? '<a class="nut-de" href="' + esc(b.tomTat) + '">Tóm tắt</a>' : "") +
           (b.de.length ? '<a class="nut-de" href="#/tro-choi/' + esc(b.de[0].d.slug) + '">Trò chơi</a>' : "") +
           b.de.map(function (x, i) { return '<a class="nut-de" href="#/lam-bai/' + esc(x.d.slug) + '">Đề ' + (x.soDe || i + 1) + "</a>"; }).join("") +

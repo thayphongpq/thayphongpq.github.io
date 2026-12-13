@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="320" fill="#ffffff"/>
+<text x="400" y="30" font-size="18" fill="#14263a" text-anchor="middle" font-weight="bold">Alpha decay · Phóng xạ α</text>
+<circle cx="140" cy="150" r="70" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<text x="140" y="146" font-size="22" fill="#14263a" text-anchor="middle" font-weight="bold">²²⁶₈₈Ra</text>
+<text x="140" y="172" font-size="14" fill="#14263a" text-anchor="middle">88 p · 138 n</text>
+<text x="140" y="250" font-size="15" fill="#b45309" text-anchor="middle">parent · hạt nhân mẹ</text>
+<line x1="220" y1="150" x2="330" y2="150" stroke="#14263a" stroke-width="3"/><polygon points="346,150 330,142 330,158" fill="#14263a"/>
+<circle cx="440" cy="150" r="66" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="440" y="146" font-size="22" fill="#14263a" text-anchor="middle" font-weight="bold">²²²₈₆Rn</text>
+<text x="440" y="172" font-size="14" fill="#14263a" text-anchor="middle">86 p · 136 n</text>
+<text x="440" y="250" font-size="15" fill="#1d4ed8" text-anchor="middle">daughter · hạt nhân con</text>
+<line x1="510" y1="130" x2="620" y2="95" stroke="#b45309" stroke-width="3"/><polygon points="635,90 622,103 617,87" fill="#b45309"/>
+<circle cx="665" cy="80" r="14" fill="#dc2626"/><circle cx="689" cy="80" r="14" fill="#64748b"/><circle cx="665" cy="104" r="14" fill="#64748b"/><circle cx="689" cy="104" r="14" fill="#dc2626"/>
+<text x="730" y="98" font-size="20" fill="#b45309" text-anchor="start" font-weight="bold">α</text>
+<text x="677" y="146" font-size="16" fill="#14263a" text-anchor="middle">⁴₂He (2 p · 2 n)</text>
+<rect x="160" y="272" width="480" height="38" rx="8" fill="#14263a"/>
+<text x="400" y="297" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">Z: 88 → 86 (−2) · A: 226 → 222 (−4)</text>
+</svg>

@@ -10,18 +10,124 @@
    - Hình: vẽ mới trong thư mục vl12-bai14/ (từ phổ nam châm thẳng – đường sức tính theo mô hình hai cực từ; dòng điện thẳng;
      ống dây – đường sức tính theo mô hình hai hàng dòng điện; ba loại tương tác từ; hệ thống mô phỏng từ trường).
    CẦN XEM LẠI (thầy xem lại)
-   - Không ghi số trang SGK cho bài này (chưa đối chiếu được PowerPoint/SGK bản giấy).
-   - Bài 14 SGK chỉ nêu "hướng của từ trường" (theo kim nam châm thử); độ lớn cảm ứng từ B và đơn vị tesla để sang Bài 15.
-   - Mục quy tắc nắm tay phải cho dòng điện thẳng và ống dây: theo trang bài học và kiến thức lớp 9/11; thầy kiểm tra
-     SGK KNTT có yêu cầu phần ống dây ở Bài 14 không (nếu không, slide 12 dùng như phần mở rộng).
+   - Bài 14 SGK KNTT ở tr.56–60 (đã đối chiếu 13/12/2026 qua trang lời giải SGK vietjack.com, loigiaihay.com).
+   - Bài 14 chỉ nêu "hướng của từ trường" (theo kim nam châm thử); độ lớn cảm ứng từ B và đơn vị tesla để sang Bài 15 (theo Phụ lục I).
+     Một số trang lí thuyết (loigiaihay) đưa vectơ cảm ứng từ vào Bài 14 – thầy đối chiếu SGK in nếu muốn giới thiệu sớm.
+   - Dòng điện thẳng và ống dây có trong Thí nghiệm 2 SGK Bài 14 (quy tắc nắm tay phải) – đã xác nhận.
    - Câu hỏi luyện tập, ô chữ, hộp quà: tự soạn theo yêu cầu cần đạt (không lấy từ PowerPoint).
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Không có video, không liên kết ngoài trang. */
+   Rà soát 13/12/2026 (PowerPoint vẫn chưa đọc được → rà theo SGK KNTT qua trang lời giải): thêm trang SGK (slide 1, tr.56);
+   bám Hoạt động tr.56 (Hình 14.1–14.3, thêm câu hỏi kim có tác dụng lực lên dòng điện không), Thí nghiệm 1 (Hình 14.4–14.5,
+   thêm 2 câu hỏi SGK về từ phổ, hộp nhựa chứa dầu và mạt sắt), Thí nghiệm 2 (dòng điện thẳng, ống dây), Câu hỏi tr.60 (thêm câu 3
+   ở slide 16 với hình mới kim-gan-day.svg), Em có thể (thêm tàu đệm từ ở slide 18). Bỏ "(hoặc vô hạn ở hai đầu)" ở tính chất
+   đường sức (SGK: đường cong khép kín). Sửa hình: kí tự B⃗ và ⊙ không hiển thị (ô vuông) trong day-dan-thang, tu-pho-nam-cham,
+   he-thong-mo-phong, ong-day → thay bằng chữ B có mũi tên vẽ, kí hiệu ⊙ vẽ bằng hình tròn. Thêm slide 13 thí nghiệm (phần thêm):
+   PhET Faraday's Electromagnetic Lab và video YouTube eUdDIdnqTtE (Physics with Simon Poliakoff, mạt sắt quanh dây thẳng);
+   slide 13–22 cũ → 14–23. Thêm đáp án mẫu hoiGV hộp quà; slide 16: 3 → 4 phút; thêm khbd (8 hoạt động). Thầy xem lại: phần khởi
+   động và bài tập vẫn tự soạn (chưa đối chiếu PowerPoint); tiết 1 tổng 42 phút (dư 3 phút cho thí nghiệm nhóm). */
 window.BAI_GIANG = {
   ma: "vl12-bai14",
   tomTat: "../#/bai/bai-14-tu-truong",
   tieuDe: { vi: "Bài 14. Từ trường", en: "Lesson 14. Magnetic fields" },
+
+  /* Kế hoạch bài dạy (ke-hoach.html, khbd/vl12-bai14.docx): hoạt động ứng với dải slide; lời giảng từng slide lấy từ giang/hoiGV/lenh/tu/meo. */
+  khbd: {
+    thoiLuong: "2 tiết (90 phút) · tuần 19 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET và video (slide 13).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 13)." },
+        { vi: "Mỗi nhóm: 1 nam châm thẳng, 1 nam châm chữ U, lọ mạt sắt (lọ có nắp rắc), tấm nhựa trong hoặc hộp nhựa nắp trong chứa dầu và mạt sắt (bộ thí nghiệm SGK nếu có), 3–4 la bàn nhỏ.", en: "Per group: a bar magnet, a U-shaped magnet, a shaker of iron filings, a clear plastic sheet or the textbook's oil-and-filings box, 3–4 small compasses." },
+        { vi: "Cho GV: 1 la bàn, 1 pin 1,5 V và đoạn dây dẫn (thí nghiệm Oersted nhanh); thẻ ✔/✘ cho trò chơi đúng – sai; thẻ từ vựng ghép Anh – Việt.", en: "For the teacher: a compass, a 1.5 V cell and a wire (quick Oersted demo); ✔/✘ cards; English–Vietnamese word cards." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức) tr.56–60, vở ghi; ôn kiến thức về nam châm, la bàn (KHTN 7, 9).", en: "Physics 12 textbook (pages 56–60), notebook; review magnets and compasses from lower secondary science." },
+        { vi: "Mỗi nhóm một điện thoại để chụp ảnh từ phổ và tìm mô phỏng; tài khoản dùng chung tài liệu trực tuyến (nếu có) cho báo cáo nhóm.", en: "One phone per group to photograph the field pattern and search for simulations; a shared online document (if possible) for the group report." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: giới thiệu bài, mục tiêu; ô chữ MAGNET và tình huống kim la bàn", en: "Warm-up: the MAGNET crossword and the compass puzzle" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Ôn kiến thức về nam châm, la bàn; tạo nhu cầu tìm hiểu “cái gì tác dụng lực lên kim la bàn”.", en: "Review magnets and compasses; raise the question “what pushes the compass needle?”." },
+        noiDung: { vi: "Mục tiêu, năng lực số và AI; ô chữ 6 hàng, từ khoá MAGNET; tình huống: nam châm và dòng điện đều làm kim la bàn quay.", en: "Objectives, digital skills and AI; a 6-row crossword with the keyword MAGNET; a magnet and a current both turn a compass needle." },
+        sanPham: { vi: "Các từ hàng ngang và từ khoá MAGNET; dự đoán của nhóm ghi trên bảng (xung quanh nam châm, dòng điện có “cái gì đó” tác dụng lực).", en: "The crossword answers and MAGNET; each group's prediction on the board." },
+        toChuc: {
+          chuyenGiao: "GV chào lớp, giới thiệu chương III và bài 14, mục tiêu, năng lực số/AI (slide 1–3, 4 phút); chia 4 đội chơi ô chữ, trả lời tiếng Anh 2 điểm, tiếng Việt 1 điểm (slide 4, 4 phút); làm nhanh thí nghiệm la bàn với nam châm và với dây dẫn nối pin (slide 5, 2 phút).",
+          thucHien: "Các đội chọn hàng, đánh vần từ bằng tiếng Anh; quan sát kim la bàn, thảo luận nhóm 1 phút: cái gì làm kim quay?",
+          baoCao: "Đội đoán đúng từ khoá MAGNET được thưởng; mỗi nhóm ghi một câu dự đoán lên bảng.",
+          ketLuan: "GV giữ các dự đoán trên bảng, nêu vấn đề: không có gì chạm vào kim mà kim vẫn quay – vào mục I."
+        } },
+      { ten: { vi: "Hình thành kiến thức I: Tương tác từ; khái niệm từ trường", en: "Magnetic interactions; what a magnetic field is" }, slide: [6, 7], tiet: 1,
+        mucTieu: { vi: "Nêu được ba loại tương tác từ; nêu được khái niệm từ trường (trường lực gây ra bởi dòng điện hoặc nam châm, là một dạng vật chất) và biểu hiện của từ trường (lực từ); quy ước hướng của từ trường.", en: "Name the three magnetic interactions; state what a magnetic field is and how it shows itself; define the field direction." },
+        noiDung: { vi: "Hoạt động SGK tr.56 (Hình 14.1–14.3): nam châm – nam châm, dòng điện – nam châm (Oersted), dòng điện – dòng điện; khái niệm, biểu hiện; nam châm thử; hướng Nam → Bắc của kim.", en: "Textbook Activity p. 56: magnet–magnet, current–magnet (Oersted), current–current; definition; how it shows itself; the test magnet; S → N direction." },
+        sanPham: { vi: "Câu trả lời: đổi chiều dòng điện thì kim lệch ngược lại; dòng điện cùng chiều hút, ngược chiều đẩy; khái niệm từ trường chép trong vở; đáp án câu hỏi nhanh (đẩy nhau; điện tích đứng yên).", en: "Answers: reversing the current turns the needle the other way; same-direction currents attract; the definition in notebooks; quick-quiz answers." },
+        toChuc: {
+          chuyenGiao: "GV chiếu Hình tương tác từ (slide 6, 7 phút), cho 2 HS cầm hai nam châm cảm nhận lực hút/đẩy, hỏi dự đoán khi đổi chiều dòng điện và khi hai dòng điện cùng chiều; chiếu khái niệm từ trường (slide 7, 6 phút).",
+          thucHien: "HS dự đoán, quan sát, trả lời câu hỏi nhanh trên slide; đọc theo GV câu định nghĩa bằng tiếng Anh.",
+          baoCao: "HS trả lời bằng câu tiếng Anh ngắn (“They repel.”, “A magnetic field.”); quay lại dự đoán ở slide 5.",
+          ketLuan: "GV chốt khái niệm và biểu hiện của từ trường đúng như yêu cầu cần đạt; hướng của từ trường là hướng Nam → Bắc của kim nam châm thử; HS chép hai ý chính."
+        } },
+      { ten: { vi: "Hình thành kiến thức II.1–3: Thí nghiệm tạo từ phổ bằng mạt sắt; đường sức từ và tính chất", en: "Field patterns with iron filings; field lines and their properties" }, slide: [8, 10], tiet: 1,
+        mucTieu: { vi: "Thực hiện thí nghiệm tạo ra các đường sức từ bằng mạt sắt và nam châm; nêu định nghĩa và tính chất của đường sức từ; nhận biết từ trường đều.", en: "Make field lines with iron filings and magnets; define field lines and give their properties; recognise a uniform field." },
+        noiDung: { vi: "Thí nghiệm 1 SGK (Hình 14.4–14.5): nam châm thẳng, hai cực khác tên, cùng tên, nam châm chữ U; định nghĩa đường sức; bốn tính chất; từ trường đều.", en: "Textbook Experiment 1: a bar magnet, unlike and like poles, a U-shaped magnet; definition of field lines; four properties; uniform field." },
+        sanPham: { vi: "Ảnh từ phổ của mỗi nhóm; câu trả lời so sánh hai cực khác tên – cùng tên; hình vẽ 3 đường sức của nam châm thẳng trong vở; đáp án câu hỏi nhanh (hai đường sức cắt nhau là sai).", en: "Each group's photo; comparison of unlike and like poles; three field lines drawn in notebooks; the quick-quiz answer." },
+        toChuc: {
+          chuyenGiao: "GV giao nhóm làm thí nghiệm theo 5 bước trong 6 phút, nhắc an toàn (slide 8, 10 phút); chiếu sơ đồ đường sức (slide 9, 4 phút) và tính chất (slide 10, 5 phút).",
+          thucHien: "Nhóm rắc mạt sắt, gõ nhẹ, đặt la bàn, chụp ảnh; lặp lại với hai nam châm và nam châm chữ U; so sánh ảnh với sơ đồ; tìm các tính chất trên ảnh của nhóm.",
+          baoCao: "Đại diện nhóm giơ ảnh, mô tả bằng câu tiếng Anh (“The filings are dense near the poles.”); trả lời hai câu hỏi SGK về từ phổ.",
+          ketLuan: "GV chốt định nghĩa, bốn tính chất của đường sức từ; từ phổ là hình ảnh thật, đường sức là hình vẽ biểu diễn. Thu dọn mạt sắt. Hết tiết 1."
+        } },
+      { ten: { vi: "Hình thành kiến thức II.4–5: Từ trường của dòng điện thẳng và ống dây; thí nghiệm mô phỏng và video thật", en: "Fields of a straight current and a solenoid; simulation and real video" }, slide: [11, 13], tiet: 2,
+        mucTieu: { vi: "Mô tả đường sức từ của dòng điện thẳng dài và ống dây; vận dụng quy tắc nắm tay phải xác định chiều đường sức, cực của ống dây.", en: "Describe the field lines of a long straight current and a solenoid; use the right-hand grip rule." },
+        noiDung: { vi: "Thí nghiệm 2 SGK: dòng điện thẳng – đường tròn đồng tâm; ống dây – trong lòng gần đều, ngoài giống nam châm thẳng; quy tắc nắm tay phải; mô phỏng PhET Faraday's Electromagnetic Lab và video mạt sắt quanh dây.", en: "Textbook Experiment 2: straight current – concentric circles; solenoid – nearly uniform inside, like a bar magnet outside; the grip rule; PhET simulation and filings video." },
+        sanPham: { vi: "Động tác quy tắc nắm tay phải đúng; đáp án câu hỏi nhanh (ngược chiều kim đồng hồ; đầu phải thành cực Nam); dự đoán cực của ống dây được mô phỏng xác nhận.", en: "Correct grip-rule gestures; quick-quiz answers; predictions checked by the simulation." },
+        toChuc: {
+          chuyenGiao: "GV chiếu hình dòng điện thẳng (slide 11, 7 phút) và ống dây (slide 12, 6 phút), cả lớp làm động tác quy tắc nắm tay phải; nếu có mạng, chiếu mô phỏng và video (slide 13, 6 phút, phần thêm) – yêu cầu dự đoán trước.",
+          thucHien: "HS làm động tác, trả lời câu hỏi nhanh; dự đoán đầu cực Bắc của ống dây, quan sát la bàn trong mô phỏng; xem video mạt sắt quanh dây.",
+          baoCao: "HS giơ tay chỉ chiều đường sức; nêu kết quả so với dự đoán bằng tiếng Anh.",
+          ketLuan: "GV chốt: dòng điện thẳng – đường sức tròn đồng tâm; ống dây – trong lòng gần đều, bên ngoài như nam châm thẳng; chiều theo quy tắc nắm tay phải; đổi chiều dòng điện thì từ trường đổi chiều."
+        } },
+      { ten: { vi: "Năng lực số và tích hợp AI: tìm, vẽ và cùng báo cáo; máy tính và AI “vẽ” từ trường", en: "Digital skills and AI" }, slide: [14, 15], tiet: 2,
+        mucTieu: { vi: "Tìm kiếm, lọc mô phỏng và hình ảnh từ phổ (1.1.NC1b); vẽ sơ đồ đường sức bằng phần mềm (3.1.NC1a); đề xuất công cụ cộng tác (2.4.NC1a); mô tả hệ thống mô phỏng từ trường, đánh giá hình ảnh do AI tạo ra (NLc, NLd).", en: "Search and filter simulations and pictures; draw field lines with software; choose an online tool for teamwork; describe a field-simulation system and judge AI-made pictures." },
+        noiDung: { vi: "Ba bước: tìm bằng từ khoá tiếng Anh, vẽ sơ đồ có kim thử tại A, B, C, báo cáo chung; sơ đồ đầu vào → thuật toán → đầu ra → kiểm chứng; câu hỏi ảnh AI vẽ đường sức cắt nhau.", en: "Search with English keywords, draw a diagram with test needles at A, B, C, report together; input → algorithm → output → check; the AI picture with crossing lines." },
+        sanPham: { vi: "Danh sách nguồn đáng tin cậy của nhóm; phân công báo cáo trên tài liệu dùng chung; câu trả lời “ảnh AI sai vì đường sức không cắt nhau”.", en: "Each group's list of reliable sources; the task split for the shared report; the answer that the AI picture is wrong." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn ba bước (slide 14, 7 phút), giao làm bước 1 ở lớp, phân công bước 3; giới thiệu sơ đồ hệ thống mô phỏng và câu hỏi về ảnh AI (slide 15, 5 phút).",
+          thucHien: "Cặp đôi tìm kiếm trên điện thoại, một bạn ghi nguồn; nhóm chọn công cụ cộng tác; cá nhân trả lời câu hỏi nhanh về ảnh AI. Lớp không có mạng: GV chiếu sẵn kết quả tìm kiếm mẫu, HS vẽ trên giấy kẻ ô.",
+          baoCao: "Nhóm nêu một nguồn đáng tin cậy và lí do; HS kể ba phần của hệ thống mô phỏng.",
+          ketLuan: "GV chốt: vẽ đường sức là thuật toán tính toán, AI dùng để nhận diện hoặc tạo hình; mọi hình ảnh (của AI hay mô phỏng) phải kiểm chứng bằng tính chất đường sức và thí nghiệm. Bước 2, 3 làm ở nhà."
+        } },
+      { ten: { vi: "Luyện tập: xác định hướng của từ trường, chiều dòng điện; trò chơi hộp quà", en: "Practice and the mystery-box game" }, slide: [16, 17], tiet: 2,
+        mucTieu: { vi: "Vận dụng quy ước hướng của từ trường, tính chất đường sức, quy tắc nắm tay phải để giải bài tập.", en: "Use the field direction rule, field-line properties and the grip rule in exercises." },
+        noiDung: { vi: "Ba câu trắc nghiệm (kim chỉ Đông ⇒ từ trường hướng Đông; kim trên chính giữa nam châm chỉ sang trái; kim cạnh dây ⇒ dòng điện hướng ra – dạng Câu hỏi SGK tr.60); trò chơi hộp quà 7 hộp.", en: "Three quiz questions (east; to the left; current out of the page – like the textbook question on page 60); the 7-box game." },
+        sanPham: { vi: "Đáp án B, A, A kèm giải thích; điểm của các đội.", en: "Answers B, A, A with reasons; team scores." },
+        toChuc: {
+          chuyenGiao: "GV chiếu ba câu hỏi (slide 16, 4 phút), HS giơ ngón tay chọn đáp án; tổ chức trò chơi hộp quà theo 4 đội, 20 giây mỗi hộp (slide 17, 6 phút).",
+          thucHien: "HS làm cá nhân, dùng bàn tay phải để xác định chiều; các đội chọn hộp, trả lời bằng câu tiếng Anh.",
+          baoCao: "HS giải thích đáp án bằng quy tắc; đội trả lời tiếng Anh được 2 điểm.",
+          ketLuan: "GV sửa lỗi thường gặp: nhầm chiều đường sức bên ngoài nam châm (N → S), dùng nhầm tay trái khi xác định chiều."
+        } },
+      { ten: { vi: "Vận dụng: từ trường quanh ta (la bàn, nam châm điện, tàu đệm từ)", en: "Real life: magnetic fields around us" }, slide: [18, 18], tiet: 2,
+        mucTieu: { vi: "Giải thích một số vấn đề thực tế liên quan đến từ tính (Em có thể, SGK tr.60).", en: "Explain some real-life facts about magnetism (textbook page 60)." },
+        noiDung: { vi: "La bàn và từ trường Trái Đất; cần cẩu điện từ; tàu đệm từ; giữ gìn thẻ từ, ổ cứng; vì sao không dùng la bàn gần loa, xe máy.", en: "The compass and the Earth's field; crane magnets; maglev trains; protecting cards and disks; why not use a compass near a speaker." },
+        sanPham: { vi: "Câu trả lời của cặp đôi với hai ví dụ thực tế.", en: "Each pair's answer with two real examples." },
+        toChuc: {
+          chuyenGiao: "GV nêu câu hỏi “Vì sao không nên dùng la bàn gần loa, cột điện?” (slide 18, 3 phút).",
+          thucHien: "HS thảo luận cặp 1 phút, nêu hai ví dụ.",
+          baoCao: "Hai cặp trả lời bằng tiếng Anh ngắn.",
+          ketLuan: "GV chốt: từ trường của nam châm, dòng điện khác cộng thêm vào từ trường Trái Đất làm la bàn chỉ sai; nhắc giữ đồ dùng có từ tính xa nam châm."
+        } },
+      { ten: { vi: "Củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Review, summary and homework" }, slide: [19, 23], tiet: 2,
+        mucTieu: { vi: "Hệ thống kiến thức và từ vựng; giao báo cáo nhóm (2.4.NC1a, 3.1.NC1a).", en: "Sum up knowledge and vocabulary; set the group report." },
+        noiDung: { vi: "Trò chơi đúng/sai 6 câu; ghép thẻ 10 thuật ngữ (phần thêm); phần Ghi nhớ; nhiệm vụ về nhà; chào lớp.", en: "A 6-statement true–false game; matching 10 terms (extra); Remember box; homework; goodbye." },
+        sanPham: { vi: "Kết quả trò chơi; HS ghi nhiệm vụ: báo cáo nhóm gồm ảnh từ phổ, sơ đồ vẽ bằng phần mềm, so sánh với mô phỏng.", en: "Game results; homework written down: photo, software diagram, comparison with a simulation." },
+        toChuc: {
+          chuyenGiao: "GV tổ chức trò chơi đúng/sai (slide 19, 4 phút), ghép thẻ nếu còn giờ (slide 20, 3 phút); chiếu tổng kết (slide 21, 2 phút) và nhiệm vụ về nhà (slide 22, 1 phút).",
+          thucHien: "Các nhóm giơ thẻ ✔/✘, sửa câu sai bằng tiếng Anh; cả lớp đọc to các ý Ghi nhớ.",
+          baoCao: "Nhóm đúng nhiều nhất được khen.",
+          ketLuan: "GV tổng kết bài, giao báo cáo nhóm trên tài liệu dùng chung và chuẩn bị Bài 15 (ôn quy tắc nắm tay phải); chào lớp (slide 23)."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -38,9 +144,9 @@ window.BAI_GIANG = {
         ["Lesson 14 is about magnetic fields and magnetic field lines.", "Bài 14 tìm hiểu về từ trường và đường sức từ."],
         ["We will make field patterns with iron filings and magnets.", "Chúng ta sẽ tạo từ phổ bằng mạt sắt và nam châm."]
       ],
-      lenh: [["Please sit in your groups of four or five.", "Các em ngồi theo nhóm 4–5 bạn."], ["Put your phones and bank cards away from the magnets.", "Để điện thoại và thẻ ngân hàng xa nam châm."]],
+      lenh: [["Open your textbooks to page 56, please.", "Các em mở sách trang 56."], ["Please sit in your groups of four or five.", "Các em ngồi theo nhóm 4–5 bạn."], ["Put your phones and bank cards away from the magnets.", "Để điện thoại và thẻ ngân hàng xa nam châm."]],
       tu: [["magnetic field", "/mæɡˈnetɪk fiːld/", "từ trường"], ["magnet", "/ˈmæɡnət/", "nam châm"], ["chapter", "/ˈtʃæptə(r)/", "chương"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 19, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Từ trường (tương tác từ, khái niệm), II. Đường sức từ – thí nghiệm từ phổ, định nghĩa, tính chất (slide 4–10). Tiết 2: từ trường của dòng điện thẳng và ống dây, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 11–21). Chuẩn bị cho mỗi nhóm: 1 nam châm thẳng, 1 nam châm chữ U, lọ mạt sắt, tấm nhựa trong (hoặc bìa cứng), vài la bàn nhỏ. Lưu ý: hai tệp PowerPoint của bài không đọc được bằng công cụ → bài soạn theo SGK và phụ lục."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 19, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Từ trường (tương tác từ, khái niệm), II. Đường sức từ – thí nghiệm từ phổ, định nghĩa, tính chất (slide 4–10). Tiết 2: từ trường của dòng điện thẳng và ống dây, thí nghiệm mô phỏng + video (slide 13, phần thêm), hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 11–22). SGK KNTT: Bài 14 ở tr.56–60 (Hoạt động tr.56 – Hình 14.1–14.3; Thí nghiệm 1 – mạt sắt và nam châm, Hình 14.4–14.5; Thí nghiệm 2 – dòng điện thẳng và ống dây; Câu hỏi tr.60 – Hình 14.11; Em có thể – la bàn, tàu đệm từ). Chuẩn bị cho mỗi nhóm: 1 nam châm thẳng, 1 nam châm chữ U, lọ mạt sắt, tấm nhựa trong (hoặc bìa cứng), vài la bàn nhỏ. Lưu ý: hai tệp PowerPoint của bài không đọc được bằng công cụ → bài soạn theo SGK và phụ lục."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -94,7 +200,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Can we see a magnetic field with our eyes?", "Mắt ta có nhìn thấy từ trường không?", "No. We see its effects: forces on compasses and iron filings (không, ta chỉ thấy tác dụng của nó)."]],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["visualise", "/ˈvɪʒuəlaɪz/", "trực quan hoá"], ["invisible", "/ɪnˈvɪzəbl/", "vô hình"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 13–14 và nhiệm vụ về nhà (slide 21)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 14–15 và nhiệm vụ về nhà (slide 22)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -184,11 +290,12 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["What happens to the needle if we reverse the current?", "Nếu đổi chiều dòng điện, kim nam châm thế nào?", "It turns the other way (kim lệch theo chiều ngược lại)."],
-        ["What does Oersted's experiment show?", "Thí nghiệm Oersted chứng tỏ điều gì?", "An electric current produces a magnetic field (dòng điện sinh ra từ trường)."]
+        ["What does Oersted's experiment show?", "Thí nghiệm Oersted chứng tỏ điều gì?", "An electric current produces a magnetic field (dòng điện sinh ra từ trường)."],
+        ["Does the needle also exert a force on the current?", "Kim nam châm có tác dụng lực lên dòng điện không?", "Yes. Forces come in pairs (Newton's third law): the needle pushes back on the wire (có, theo định luật III Newton)."]
       ],
       lenh: [["Look at picture (b). Which way does the needle turn?", "Nhìn hình (b). Kim quay về phía nào?"]],
       tu: [["magnetic interaction", "/mæɡˈnetɪk ˌɪntərˈækʃn/", "tương tác từ"], ["magnetic force", "/mæɡˈnetɪk fɔːs/", "lực từ"], ["repel", "/rɪˈpel/", "đẩy"], ["pole", "/pəʊl/", "cực"]],
-      meo: "Theo SGK và trang bài học (mục I). Thí nghiệm Oersted năm 1820 là mốc lịch sử chắc chắn. Có thể cho 2 học sinh cầm 2 nam châm thẳng để cả lớp cảm nhận lực hút/đẩy. Hình (b): kim ban đầu dọc theo dây (hướng Bắc – Nam); khi có dòng điện, kim lệch."
+      meo: "Theo SGK và trang bài học (mục I). Thí nghiệm Oersted năm 1820 là mốc lịch sử chắc chắn. Có thể cho 2 học sinh cầm 2 nam châm thẳng để cả lớp cảm nhận lực hút/đẩy. Hình (b): kim ban đầu dọc theo dây (hướng Bắc – Nam); khi có dòng điện, kim lệch. Đối chiếu SGK tr.56 (13/12/2026, qua vietjack.com, loigiaihay.com): Hoạt động với Hình 14.1 (nam châm – kim nam châm), Hình 14.2 (dự đoán khi đổi chiều dòng điện; kim có tác dụng lực lên dòng điện không), Hình 14.3 (hai lá kim loại mỏng: dòng điện ngược chiều thì đẩy nhau – dự đoán khi cùng chiều: hút nhau). Lưu ý: loigiaihay ghi “kim không tác dụng lực lên dòng điện” là sai."
     },
 
     /* ===== 7. I. Khái niệm từ trường ===== */
@@ -263,11 +370,13 @@ window.BAI_GIANG = {
       ],
       hoiGV: [
         ["Where are the filings most dense?", "Mạt sắt dày nhất ở đâu?", "Near the poles, where the field is strongest (gần các cực)."],
-        ["Why do we tap the sheet?", "Vì sao phải gõ nhẹ tấm nhựa?", "To help the filings move and line up along the field (giúp mạt sắt dễ xoay theo từ trường)."]
+        ["Why do we tap the sheet?", "Vì sao phải gõ nhẹ tấm nhựa?", "To help the filings move and line up along the field (giúp mạt sắt dễ xoay theo từ trường)."],
+        ["Compare the patterns between two unlike poles and two like poles.", "So sánh từ phổ giữa hai cực khác tên và giữa hai cực cùng tên.", "Unlike poles: lines join one magnet to the other; like poles: lines push away from each other and leave a gap in the middle (khác tên: đường nối hai nam châm; cùng tên: các đường tách xa nhau)."],
+        ["What is the pattern between the poles of a U-shaped magnet?", "Từ phổ giữa hai cực nam châm chữ U có dạng gì?", "Almost parallel, equally spaced lines: a nearly uniform field (gần song song, cách đều – từ trường gần đều)."]
       ],
       lenh: [["Group leaders, collect the equipment.", "Nhóm trưởng lên nhận dụng cụ."], ["You have six minutes. Then clean the table.", "Các em có sáu phút. Sau đó dọn bàn sạch sẽ."]],
       tu: [["magnetic field pattern", "/mæɡˈnetɪk fiːld ˈpætn/", "từ phổ"], ["sprinkle", "/ˈsprɪŋkl/", "rắc"], ["tap", "/tæp/", "gõ nhẹ"], ["magnetised", "/ˈmæɡnətaɪzd/", "bị nhiễm từ"]],
-      meo: "Thí nghiệm theo yêu cầu cần đạt của Phụ lục I. Không có video (thay bằng thí nghiệm thật và hình ở slide 9). Mẹo: cho mạt sắt vào lọ có nắp rắc (lọ tiêu), hoặc để mạt sắt trong túi nhựa phẳng để không phải thu gom. Mỗi nhóm chụp ảnh từ phổ để dùng cho báo cáo (năng lực số 2.4.NC1a) và hoạt động AI (slide 14). Ghi kết quả trung thực, không lấy ảnh trên mạng thay ảnh của nhóm."
+      meo: "Thí nghiệm theo yêu cầu cần đạt của Phụ lục I và Thí nghiệm 1 SGK (Hình 14.4a–c: một nam châm thẳng, hai cực khác tên, hai cực cùng tên; Hình 14.5: nam châm chữ U). SGK dùng hộp nhựa nắp trong chứa dầu và mạt sắt – nếu trường có bộ này thì dùng thay tấm nhựa (không phải thu gom mạt sắt). Hai câu hỏi cuối trong hoiGV là câu hỏi của SGK. Thí nghiệm với dòng điện xem video ở slide 13. Mẹo: cho mạt sắt vào lọ có nắp rắc (lọ tiêu), hoặc để mạt sắt trong túi nhựa phẳng để không phải thu gom. Mỗi nhóm chụp ảnh từ phổ để dùng cho báo cáo (năng lực số 2.4.NC1a) và hoạt động AI (slide 15). Ghi kết quả trung thực, không lấy ảnh trên mạng thay ảnh của nhóm."
     },
 
     /* ===== 9. II. Đường sức từ ===== */
@@ -300,7 +409,7 @@ window.BAI_GIANG = {
       khoi: [
         { ds: [
           { vi: "Qua mỗi điểm trong từ trường chỉ vẽ được **một** đường sức từ (các đường sức **không cắt nhau**).", en: "Only **one** field line passes through each point (field lines **never cross**)." },
-          { vi: "Các đường sức từ là những **đường cong khép kín** (hoặc vô hạn ở hai đầu). Bên ngoài nam châm: đi ra từ cực **Bắc**, đi vào cực **Nam**.", en: "Field lines are **closed curves** (or endless at both ends). Outside a magnet they leave the **north** pole and enter the **south** pole." },
+          { vi: "Các đường sức từ là những **đường cong khép kín**. Bên ngoài nam châm: đi ra từ cực **Bắc**, đi vào cực **Nam**.", en: "Field lines are **closed curves**. Outside a magnet they leave the **north** pole and enter the **south** pole." },
           { vi: "Nơi từ trường mạnh, đường sức **mau**; nơi từ trường yếu, đường sức **thưa**.", en: "Where the field is strong, the lines are **close together**; where it is weak, they are **far apart**." },
           { vi: "**Từ trường đều**: các đường sức là những đường thẳng **song song, cách đều** (ví dụ: giữa hai cực nam châm chữ U, trong lòng ống dây dài).", en: "**Uniform magnetic field**: the lines are **parallel, equally spaced** straight lines (e.g. between the poles of a U-shaped magnet, inside a long solenoid)." }
         ], so: true },
@@ -365,7 +474,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Everyone, show me the right-hand grip rule.", "Cả lớp làm động tác quy tắc nắm tay phải."], ["Thumb up! Which way do your fingers curl?", "Ngón cái hướng lên! Các ngón tay khum theo chiều nào?"]],
       tu: [["right-hand grip rule", "/ˌraɪt hænd ˈɡrɪp ruːl/", "quy tắc nắm tay phải"], ["concentric circles", "/kənˈsentrɪk ˈsɜːklz/", "đường tròn đồng tâm"], ["perpendicular", "/ˌpɜːpənˈdɪkjələ(r)/", "vuông góc"], ["anticlockwise", "/ˌæntiˈklɒkwaɪz/", "ngược chiều kim đồng hồ"]],
-      meo: "Theo trang bài học và kiến thức Vật lí 11 cũ/KHTN 9. Làm thí nghiệm nếu có: cắm dây thẳng đứng xuyên qua tấm bìa, rắc mạt sắt, cho dòng điện lớn (khoảng vài ampe, thời gian ngắn) – từ phổ là những vòng tròn đồng tâm. Hình phải: kim nam châm nằm tiếp tuyến với đường sức."
+      meo: "Theo SGK KNTT, Thí nghiệm 2 (từ phổ của dòng điện thẳng: những vòng tròn đồng tâm, mau ở gần dây) và quy tắc nắm tay phải; video thật ở slide 13. Làm thí nghiệm nếu có: cắm dây thẳng đứng xuyên qua tấm bìa, rắc mạt sắt, cho dòng điện lớn (khoảng vài ampe, thời gian ngắn) – từ phổ là những vòng tròn đồng tâm. Hình phải: kim nam châm nằm tiếp tuyến với đường sức."
     },
 
     /* ===== 12. Ống dây ===== */
@@ -398,10 +507,63 @@ window.BAI_GIANG = {
       hoiGV: [["How can we make an electromagnet stronger?", "Làm thế nào để nam châm điện mạnh hơn?", "More current, more turns, an iron core (tăng dòng điện, tăng số vòng, thêm lõi sắt)."]],
       lenh: [["Look at the dots and crosses. Which way does the current flow?", "Nhìn các dấu chấm và dấu nhân. Dòng điện chạy theo chiều nào?"]],
       tu: [["solenoid", "/ˈsəʊlənɔɪd/", "ống dây"], ["coil", "/kɔɪl/", "cuộn dây"], ["turn", "/tɜːn/", "vòng dây"], ["electromagnet", "/ɪˌlektrəʊˈmæɡnət/", "nam châm điện"]],
-      meo: "Quy ước: ⊙ dòng điện hướng ra khỏi mặt phẳng hình, ⊗ hướng vào. Hình tính từ mô hình hai hàng dòng điện. Thầy kiểm tra SGK KNTT Bài 14 có phần ống dây không; nếu không, dạy như phần mở rộng (chuẩn bị cho máy biến áp, cảm ứng điện từ ở Bài 16–18). Có thể cho học sinh nối ống dây với pin, rắc mạt sắt quanh ống."
+      meo: "Quy ước: ⊙ dòng điện hướng ra khỏi mặt phẳng hình, ⊗ hướng vào. Hình tính từ mô hình hai hàng dòng điện. Ống dây có trong Thí nghiệm 2 của SGK KNTT Bài 14 (trong lòng ống: mạt sắt xếp thành các đường song song; bên ngoài: giống nam châm thẳng) – đã đối chiếu qua loigiaihay.com 13/12/2026. Kiểm chứng bằng mô phỏng ở slide 13. Có thể cho học sinh nối ống dây với pin, rắc mạt sắt quanh ống."
     },
 
-    /* ===== 13. Hoạt động năng lực số ===== */
+    /* ===== 13. Thí nghiệm: mô phỏng và video thật (thêm) ===== */
+    {
+      them: true, phut: 6,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Từ trường của nam châm và dòng điện: mô phỏng và video thật", en: "Fields of magnets and currents: a simulation and a real video" },
+      khoi: [
+        { cot: [
+          [
+            { thiNghiem: {
+              ten: { vi: "Phòng thí nghiệm điện từ Faraday (PhET)", en: "Faraday's Electromagnetic Lab (PhET)" },
+              url: "https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_all.html?locale=en",
+              nguon: "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
+              kiem: "13/12/2026: WebFetch mở được, tiêu đề trang “Faraday's Electromagnetic Lab”",
+              ds: [
+                { vi: "Màn hình Bar Magnet: kéo la bàn đi quanh nam châm; quan sát cực Bắc của kim luôn chỉ theo đường sức (bên ngoài: từ N sang S).", en: "Bar Magnet screen: drag the compass around the magnet; its north pole always points along the field lines (outside: from N to S)." },
+                { vi: "Màn hình Electromagnet: dùng quy tắc nắm tay phải dự đoán đầu nào của ống dây là cực Bắc, rồi đặt la bàn để kiểm tra.", en: "Electromagnet screen: use the right-hand grip rule to predict which end of the coil is north, then check with the compass." },
+                { vi: "Đổi chiều dòng điện (kéo thanh điện áp của pin sang phía ngược lại): dự đoán và quan sát từ trường đổi chiều; tăng số vòng dây: từ trường mạnh hơn.", en: "Reverse the current (move the battery voltage slider to the other side): predict, then see the field reverse; add more loops: the field gets stronger." }
+              ]
+            } }
+          ],
+          [
+            { thiNghiem: {
+              ten: { vi: "Từ phổ của dòng điện thẳng bằng mạt sắt", en: "Iron filings around a current-carrying wire" },
+              yt: "eUdDIdnqTtE",
+              nguon: "YouTube – kênh Physics with Simon Poliakoff, miễn phí",
+              kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Clear demonstration of magnetic field around a current carrying wire”, tác giả Physics with Simon Poliakoff",
+              ds: [
+                { vi: "Hỏi trước khi xem: khi có dòng điện, mạt sắt quanh dây thẳng sẽ xếp thành hình gì?", en: "Ask before watching: when the current is on, what shape will the iron filings around the straight wire make?" },
+                { vi: "Quan sát: các vòng tròn đồng tâm quanh dây, mau ở gần dây (giống Thí nghiệm 2 SGK).", en: "Observe: concentric circles around the wire, closer together near the wire (like Experiment 2 in the textbook)." },
+                { vi: "Kết luận: dòng điện sinh ra từ trường; chiều đường sức theo quy tắc nắm tay phải.", en: "Conclude: a current produces a magnetic field; the direction of the lines follows the right-hand grip rule." }
+              ]
+            } }
+          ]
+        ] }
+      ],
+      giang: [
+        ["Let's see magnetic fields in a simulation and in a real experiment.", "Cùng xem từ trường trong một mô phỏng và trong một thí nghiệm thật."],
+        ["Move the compass around the magnet. The needle follows the field lines.", "Di chuyển la bàn quanh nam châm. Kim đi theo các đường sức."],
+        ["Before we switch on the coil, predict its north end with your right hand.", "Trước khi cho dòng điện vào ống dây, hãy dùng bàn tay phải dự đoán đầu cực Bắc."],
+        ["In the video, the filings make circles around the wire. That is the field of a straight current.", "Trong video, mạt sắt tạo thành các vòng tròn quanh dây. Đó là từ trường của dòng điện thẳng."]
+      ],
+      hoiGV: [
+        ["What happens to the compass when we reverse the current in the coil?", "Khi đổi chiều dòng điện trong ống dây, la bàn thế nào?", "It turns round: the field reverses and the N and S ends swap (kim quay ngược lại, hai cực của ống dây đổi chỗ)."],
+        ["Where are the circles of filings closest together?", "Các vòng mạt sắt mau nhất ở đâu?", "Near the wire, where the field is strongest (gần dây, nơi từ trường mạnh nhất)."]
+      ],
+      lenh: [
+        ["Make a prediction first. Show me with your right hand.", "Dự đoán trước. Dùng bàn tay phải chỉ cho thầy/cô xem."],
+        ["Watch carefully. I will play it again.", "Quan sát kĩ. Thầy/cô sẽ chiếu lại."]
+      ],
+      tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["reverse", "/rɪˈvɜːs/", "đổi chiều"], ["loop", "/luːp/", "vòng dây"]],
+      meo: "Slide thêm (13/12/2026) kiểm chứng mục II.4–5 (dòng điện thẳng, ống dây) và Thí nghiệm 2 SGK – thí nghiệm này cần dòng điện lớn, khó làm ở lớp nên dùng video thật. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Thầy thử trước giao diện PhET: màn hình Bar Magnet và Electromagnet, nút hiện đường sức/la bàn, thanh điện áp pin. Không có mạng: dùng hình ở slide 11–12 và cho học sinh làm động tác quy tắc nắm tay phải. Mô phỏng cũng là ví dụ cho hoạt động tìm nguồn đáng tin cậy (slide 14) và hệ thống mô phỏng (slide 15)."
+    },
+
+    /* ===== 14. Hoạt động năng lực số ===== */
     {
       phut: 7,
       hd: { vi: "Tiết 2 · Năng lực số & AI", en: "Period 2 · Digital skills & AI" },
@@ -425,10 +587,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs: one searches, one writes down the sources.", "Làm theo cặp: một bạn tìm, một bạn ghi nguồn."], ["Use your own photo, not a photo from the internet.", "Dùng ảnh của nhóm, không lấy ảnh trên mạng."]],
       tu: [["keyword", "/ˈkiːwɜːd/", "từ khoá"], ["reliable", "/rɪˈlaɪəbl/", "đáng tin cậy"], ["graphics software", "/ˈɡræfɪks ˈsɒftweə(r)/", "phần mềm đồ hoạ"], ["collaborate", "/kəˈlæbəreɪt/", "cộng tác"]],
-      meo: "Hoạt động cho năng lực số 1.1.NC1b, 3.1.NC1a, 2.4.NC1a (Phụ lục I/III). Trang trình chiếu không nhúng liên kết ngoài – học sinh tự tìm theo từ khoá (đây chính là kĩ năng 1.1). Ở lớp làm bước 1 và phân công bước 3 (khoảng 7 phút); bước 2 và báo cáo hoàn thành ở nhà (slide 21). Nhắc trung thực: ảnh từ phổ phải là ảnh nhóm tự chụp."
+      meo: "Hoạt động cho năng lực số 1.1.NC1b, 3.1.NC1a, 2.4.NC1a (Phụ lục I/III). Học sinh tự tìm theo từ khoá (đây chính là kĩ năng 1.1). Ở lớp làm bước 1 và phân công bước 3 (khoảng 7 phút); bước 2 và báo cáo hoàn thành ở nhà (slide 22). Mô phỏng PhET ở slide 13 là một ví dụ nguồn đáng tin cậy để học sinh so sánh. Nhắc trung thực: ảnh từ phổ phải là ảnh nhóm tự chụp."
     },
 
-    /* ===== 14. AI: hệ thống mô phỏng từ trường ===== */
+    /* ===== 15. AI: hệ thống mô phỏng từ trường ===== */
     {
       phut: 5,
       hd: { vi: "Tiết 2 · Năng lực số & AI", en: "Period 2 · Digital skills & AI" },
@@ -467,9 +629,9 @@ window.BAI_GIANG = {
       meo: "Đáp ứng NLc, NLd (khung 3439) và mục tiêu tích hợp AI của Phụ lục I/III. Nói đúng mức: vẽ đường sức là thuật toán tính toán (không phải AI); AI (học máy) dùng để nhận diện ảnh hoặc tạo hình. Nếu có thời gian, cho học sinh dùng một công cụ AI tạo ảnh “magnetic field lines of a bar magnet” rồi soi lỗi theo các tính chất ở slide 10 (có thể giao về nhà)."
     },
 
-    /* ===== 15. Luyện tập: câu hỏi nhanh ===== */
+    /* ===== 16. Luyện tập: câu hỏi nhanh ===== */
     {
-      phut: 3,
+      phut: 4,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
       tieu: { vi: "Luyện tập: xác định hướng của từ trường", en: "Practice: find the field direction" },
       khoi: [
@@ -484,16 +646,27 @@ window.BAI_GIANG = {
           chon: [{ vi: "bên trái (về phía cực S).", en: "to the left (towards S)." }, { vi: "bên phải (về phía cực N).", en: "to the right (towards N)." }, { vi: "thẳng lên.", en: "straight up." }, { vi: "thẳng xuống.", en: "straight down." }],
           dung: 0,
           giai: { vi: "Bên ngoài nam châm, đường sức đi từ N sang S; phía trên chính giữa, đường sức hướng từ phải sang trái nên cực Bắc của kim chỉ sang trái (xem hình slide 9).", en: "Outside the magnet, lines go from N to S; above the middle they point from right to left, so the needle's N pole points left (see the diagram on slide 9)." }
+        } },
+        { hinh: "vl12-bai14/kim-gan-day.svg", alt: "Nhìn từ trên xuống: dây dẫn vuông góc trang giấy ở giữa một đường sức tròn nét đứt; bên phải dây có kim nam châm cân bằng, cực Bắc (đỏ) chỉ lên trên", w: 800, h: 340,
+          chu: { vi: "Bài tập kiểu Câu hỏi SGK tr.60 (Hình 14.11): xác định chiều dòng điện từ kim nam châm.", en: "A problem like the textbook question on page 60: find the current from the compass needle." } },
+        { hoi: {
+          cau: { vi: "Trong hình, kim nam châm nằm cân bằng bên phải dây dẫn, cực Bắc chỉ lên trên. Dòng điện trong dây", en: "In the picture, the needle is in equilibrium on the right of the wire, with its north pole pointing up. The current in the wire" },
+          chon: [{ vi: "hướng ra khỏi trang giấy.", en: "flows out of the page." }, { vi: "hướng vào trong trang giấy.", en: "flows into the page." }, { vi: "bằng không.", en: "is zero." }, { vi: "không xác định được.", en: "cannot be found." }],
+          dung: 0,
+          giai: { vi: "Tại kim, từ trường hướng lên (theo cực Bắc của kim) ⇒ đường sức quay ngược chiều kim đồng hồ ⇒ theo quy tắc nắm tay phải, ngón cái hướng ra khỏi trang: dòng điện hướng ra.", en: "At the needle the field points up (along its N pole) ⇒ the field lines go anticlockwise ⇒ by the right-hand grip rule the thumb points out of the page: the current flows out." }
         } }
       ],
       giang: [["Read the question and choose the answer. Explain with the rule.", "Đọc câu hỏi và chọn đáp án. Giải thích bằng quy tắc."]],
-      hoiGV: [["Why is the answer not to the right?", "Vì sao đáp án không phải bên phải?", "Outside the magnet the field goes from N to S (bên ngoài, từ trường đi từ N sang S)."]],
+      hoiGV: [
+        ["Why is the answer not to the right?", "Vì sao đáp án không phải bên phải?", "Outside the magnet the field goes from N to S (bên ngoài, từ trường đi từ N sang S)."],
+        ["In question 3, which way do the field lines go around the wire?", "Ở câu 3, đường sức quay quanh dây theo chiều nào?", "Anticlockwise, so the current flows out of the page (ngược chiều kim đồng hồ ⇒ dòng điện hướng ra)."]
+      ],
       lenh: [["Show me A, B, C or D with your fingers.", "Giơ ngón tay chọn A, B, C hoặc D."]],
       tu: [["east", "/iːst/", "hướng Đông"], ["west", "/west/", "hướng Tây"]],
-      meo: "Tự soạn theo yêu cầu cần đạt (hướng của từ trường). Có thể đặt la bàn thật lên nam châm để học sinh kiểm chứng câu 2."
+      meo: "Câu 1, 2 tự soạn theo yêu cầu cần đạt (hướng của từ trường); câu 3 cùng dạng Câu hỏi SGK tr.60 (Hình 14.11 – kim nam châm cân bằng gần dây dẫn thẳng, xác định chiều dòng điện; đáp án SGK theo vietjack: dòng điện từ trên xuống) nhưng hình vẽ mới (nhìn từ trên xuống) – thầy có thể chiếu thêm Hình 14.11 SGK. Hình kim-gan-day.svg vẽ mới 13/12/2026. Có thể đặt la bàn thật lên nam châm để học sinh kiểm chứng câu 2."
     },
 
-    /* ===== 16. Luyện tập: hộp quà ===== */
+    /* ===== 17. Luyện tập: hộp quà ===== */
     {
       phut: 6,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -526,13 +699,13 @@ window.BAI_GIANG = {
         ["Now it's time for the mystery boxes! Each team chooses a box.", "Đến trò hộp quà bí mật! Mỗi đội chọn một hộp."],
         ["Answer in English to get two points, in Vietnamese to get one point.", "Trả lời bằng tiếng Anh được hai điểm, bằng tiếng Việt được một điểm."]
       ],
-      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", ""]],
+      hoiGV: [["Which box do you choose?", "Đội em chọn hộp số mấy?", "Box 1–7; box 3 is the lucky box (hộp 3 là hộp may mắn)."], ["Can you say the answer in a full English sentence?", "Em nói đáp án bằng một câu tiếng Anh đầy đủ được không?", "e.g. “Outside a magnet, field lines leave the north pole and enter the south pole.”"]],
       lenh: [["Team two, it's your turn.", "Đến lượt đội hai."], ["You have twenty seconds.", "Các em có hai mươi giây."]],
       tu: [["mystery box", "/ˈmɪstri bɒks/", "hộp quà bí mật"], ["lucky", "/ˈlʌki/", "may mắn"]],
       meo: "Tự soạn theo nội dung bài (chưa đối chiếu được bài tập trong PowerPoint). Câu “đọc to” giúp luyện câu định nghĩa bằng tiếng Anh."
     },
 
-    /* ===== 17. Vận dụng ===== */
+    /* ===== 18. Vận dụng ===== */
     {
       phut: 3,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -541,6 +714,7 @@ window.BAI_GIANG = {
         { ds: [
           { vi: "**La bàn:** Trái Đất có từ trường, giống một nam châm thẳng khổng lồ. Kim la bàn nằm theo đường sức từ của Trái Đất nên chỉ hướng Bắc – Nam địa lí (gần đúng).", en: "**Compass:** the Earth has a magnetic field, like a huge bar magnet. A compass needle lies along the Earth's field lines, so it points (roughly) geographic north–south." },
           { vi: "**Nam châm điện:** cần cẩu điện từ nâng sắt thép; bật dòng điện thì hút, tắt thì thả.", en: "**Electromagnets:** a crane magnet lifts iron and steel; switch the current on to hold, off to drop." },
+          { vi: "**Tàu đệm từ (maglev):** lực từ giữa nam châm trên tàu và nam châm điện trên đường ray nâng tàu lên, đẩy tàu đi và giữ tàu ở giữa đường ray – tàu chạy êm, ít ma sát.", en: "**Maglev trains:** magnetic forces between magnets on the train and electromagnets on the track lift the train, push it forward and keep it in the middle of the track – a quiet ride with little friction." },
           { vi: "**Giữ gìn đồ dùng:** không để nam châm gần thẻ từ, la bàn, ổ cứng…, vì từ trường có thể làm hỏng dữ liệu hoặc làm la bàn chỉ sai.", en: "**Take care:** keep magnets away from magnetic cards, compasses, hard disks…, because the field can damage data or make a compass point wrongly." }
         ] },
         { p: { vi: "**Câu hỏi:** Vì sao khi dùng la bàn, không nên đứng gần cột điện, xe máy hay loa lớn?", en: "**Question:** Why shouldn't you stand near power lines, motorbikes or big speakers when you use a compass?" } }
@@ -551,11 +725,11 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Why shouldn't you use a compass near a speaker?", "Vì sao không nên dùng la bàn gần loa?", "The speaker has a magnet; its field adds to the Earth's field and turns the needle (loa có nam châm, làm kim lệch)."]],
       lenh: [["Discuss with your partner and give two examples.", "Thảo luận với bạn bên cạnh và nêu hai ví dụ."]],
-      tu: [["Earth's magnetic field", "/ɜːθs mæɡˈnetɪk fiːld/", "từ trường Trái Đất"], ["crane", "/kreɪn/", "cần cẩu"], ["speaker", "/ˈspiːkə(r)/", "loa"]],
-      meo: "Vận dụng theo yêu cầu “giải thích một số vấn đề thực tế liên quan đến từ tính” (Phụ lục I). Nói “gần đúng” vì cực từ của Trái Đất không trùng cực địa lí – không cần đi sâu."
+      tu: [["Earth's magnetic field", "/ɜːθs mæɡˈnetɪk fiːld/", "từ trường Trái Đất"], ["crane", "/kreɪn/", "cần cẩu"], ["speaker", "/ˈspiːkə(r)/", "loa"], ["maglev train", "/ˈmæɡlev treɪn/", "tàu đệm từ"]],
+      meo: "Vận dụng theo yêu cầu “giải thích một số vấn đề thực tế liên quan đến từ tính” (Phụ lục I) và mục Em có thể tr.60 SGK (giải thích hoạt động của la bàn; ứng dụng nam châm: tàu đệm từ, nam châm điện). Nói “gần đúng” vì cực từ của Trái Đất không trùng cực địa lí – không cần đi sâu."
     },
 
-    /* ===== 18. Củng cố: đúng/sai ===== */
+    /* ===== 19. Củng cố: đúng/sai ===== */
     {
       phut: 4,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -612,7 +786,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm. Mỗi đội cử 1 bạn lên ghép, đội ghép nhanh nhất được cộng điểm. Thiếu thời gian thì giao về nhà."
     },
 
-    /* ===== 20. Tổng kết ===== */
+    /* ===== 21. Tổng kết ===== */
     {
       phut: 2,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -631,7 +805,7 @@ window.BAI_GIANG = {
       meo: "Có thể cho học sinh tự nói lại từng ý bằng tiếng Anh trước khi bấm hiện."
     },
 
-    /* ===== 21. Nhiệm vụ về nhà ===== */
+    /* ===== 22. Nhiệm vụ về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

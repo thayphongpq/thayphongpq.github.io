@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="300" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#14263a"/></marker></defs>
+<text x="180" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">State 1 (trạng thái 1)</text>
+<rect x="70" y="50" width="220" height="170" rx="14" fill="#ffffff" stroke="#14263a" stroke-width="3"/>
+<rect x="72" y="52" width="108" height="166" rx="12" fill="#99d5d1"/>
+<rect x="180" y="52" width="108" height="166" rx="12" fill="#fde7c7"/>
+<line x1="180" y1="52" x2="180" y2="218" stroke="#14263a" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="126" y="120" text-anchor="middle" font-size="18" font-weight="700" fill="#0b7a75">stays</text>
+<text x="126" y="146" text-anchor="middle" font-size="17" fill="#0b7a75">V₁ = V/2</text>
+<text x="234" y="120" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">escapes</text>
+<text x="234" y="146" text-anchor="middle" font-size="17" fill="#b45309">(thoát ra)</text>
+<text x="180" y="252" text-anchor="middle" font-size="18" fill="#14263a">p₁ = 40 atm, T₁ = 300 K</text>
+<line x1="325" y1="135" x2="480" y2="135" stroke="#14263a" stroke-width="4" marker-end="url(#a)"/>
+<text x="400" y="110" text-anchor="middle" font-size="16" fill="#14263a">half escapes,</text>
+<text x="400" y="166" text-anchor="middle" font-size="16" fill="#14263a">cools to 12 °C</text>
+<text x="620" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#14263a">State 2 (trạng thái 2)</text>
+<rect x="510" y="50" width="220" height="170" rx="14" fill="#99d5d1" stroke="#14263a" stroke-width="3"/>
+<text x="620" y="120" text-anchor="middle" font-size="18" font-weight="700" fill="#0b7a75">same gas</text>
+<text x="620" y="146" text-anchor="middle" font-size="17" fill="#0b7a75">V₂ = V</text>
+<text x="620" y="252" text-anchor="middle" font-size="18" fill="#14263a">p₂ = ?, T₂ = 285 K</text>
+<text x="400" y="288" text-anchor="middle" font-size="18" font-weight="700" fill="#1d4ed8">p₁V₁/T₁ = p₂V₂/T₂ ⇒ p₂ = 40 · ½ · 285/300 = 19 atm</text>
+</svg>

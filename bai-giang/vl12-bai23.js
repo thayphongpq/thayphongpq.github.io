@@ -29,11 +29,144 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Kí hiệu hạt nhân viết ²²⁶₈₈Ra (số khối trên, số hiệu nguyên tử dưới); dạng tổng quát viết X (Z, A).
-   Tiếng Việt dùng dấu phẩy thập phân (0,693), tiếng Anh dùng dấu chấm (0.693). Không có video, không liên kết ngoài trang. */
+   Tiếng Việt dùng dấu phẩy thập phân (0,693), tiếng Anh dùng dấu chấm (0.693). Liên kết ngoài chỉ có ở khối thiNghiem (slide 14 video, slide 17 mô phỏng).
+   Rà soát 13/12/2026: đối chiếu SGK KNTT Bài 23 tr104–112 (qua lời giải loigiaihay.com, vietjack.com): bổ sung ví dụ SGK ²³⁵U → ²³¹Th + α (tr106),
+     β⁻ ⁹⁰Sr, β⁺ ¹⁸F (tr106), ¹⁵O T = 122 s (tr108), số trang SGK trong meo; nhôm khoảng 1 mm chặn β; tính lại mọi phép tính (365/731 phút; 9,52·10¹²;
+     1,09·10⁹; 1,0·10⁻⁶ s⁻¹; 4,75·10¹²; 2,49·10¹⁰ Bq; 3 820 năm; 4,6·10⁹ Bq) – đúng; sửa câu Đúng/Sai về nguồn α (câu tiếng Việt cũ hiểu được theo hai nghĩa),
+     câu định nghĩa T tiếng Anh; hình mới phan-ra-alpha.svg, phan-ra-beta.svg, an-toan-phong-xa.svg; he-thong-ai.svg đổi “H > safe limit” thành “dose rate > limit”;
+     thêm slide 14 (video PQRl2dZ_vWk, Kit Betts-Masters) và slide 17 (mô phỏng Walter Fendt lawdecay_en), cả hai them; thêm khbd 11 hoạt động; trò chơi slide 28 còn 7 phút
+     để tiết 4 đủ 45 phút. Thầy xem lại: Bảng 23.1 vẫn là số liệu minh hoạ (không tìm được số SGK); nội dung video chưa xem được. */
 window.BAI_GIANG = {
   ma: "vl12-bai23",
   tomTat: "../#/bai/bai-23-hien-tuong-phong-xa",
   tieuDe: { vi: "Bài 23. Hiện tượng phóng xạ", en: "Lesson 23. Radioactivity" },
+
+  khbd: {
+    thoiLuong: "4 tiết (180 phút) · tuần 30, 31, 32 theo kế hoạch giáo dục",
+    thietBi: {
+      gv: [
+        { vi: "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho video thí nghiệm (slide 14) và mô phỏng định luật phóng xạ (slide 17, mở ở thẻ mới).", en: "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the video demo (slide 14) and the decay simulation (slide 17, opens in a new tab)." },
+        { vi: "Phiếu học tập số 1–4, phiếu Trạm 1–2 (theo PowerPoint của thầy); Hình 23.3, 23.9 SGK; thẻ Đúng/Sai cho các đội.", en: "Worksheets 1–4 and station sheets 1–2; Figures 23.3 and 23.9 in the textbook; true/false cards." },
+        { vi: "Tệp bảng tính mẫu (N theo t, đường xu hướng hàm mũ) để dự phòng khi học sinh không có máy.", en: "A sample spreadsheet (N against t, an exponential trendline) as a backup." }
+      ],
+      hs: [
+        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay, bảng con; ôn Bài 22 (phản ứng hạt nhân, bảo toàn số nucleon và điện tích).", en: "Physics 12 textbook, notebook, calculator, mini-whiteboard; review Lesson 22 (nuclear reactions, conservation of nucleon number and charge)." },
+        { vi: "Mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) và công cụ thiết kế (Canva, PowerPoint…) cho infographic.", en: "One phone or computer per group with a spreadsheet app and a design tool (Canva, PowerPoint…) for the infographic." }
+      ]
+    },
+    hoatDong: [
+      { ten: { vi: "Mở đầu: mục tiêu, năng lực số – AI, ô chữ ôn Bài 22, câu hỏi Becquerel", en: "Warm-up: objectives, digital skills and AI, the Lesson 22 crossword, Becquerel's question" }, slide: [1, 5], tiet: 1,
+        mucTieu: { vi: "Nắm mục tiêu bài; ôn Bài 22; tạo nhu cầu tìm hiểu “phóng xạ là gì?” (SGK tr.104).", en: "Know the objectives; review Lesson 22; raise the question “What is radioactivity?” (textbook p.104)." },
+        noiDung: { vi: "Mục tiêu theo Phụ lục I; bảng năng lực số – AI; ô chữ 5 hàng, từ khoá DECAY; tình huống Becquerel và tấm phim ảnh bị đen.", en: "Objectives; the digital skills and AI table; a 5-row crossword with the keyword DECAY; Becquerel's darkened photographic film." },
+        sanPham: { vi: "Đáp án ô chữ, từ khoá DECAY; các dự đoán ban đầu của học sinh ghi ở góc bảng.", en: "Crossword answers, the keyword DECAY; students' first predictions on the board." },
+        toChuc: {
+          chuyenGiao: "GV chiếu slide 1–3, nêu mục tiêu và các hoạt động số (4 phút); chia lớp 4 đội chơi ô chữ (slide 4); chiếu tình huống Becquerel (slide 5), hỏi “What acted on the film in the dark?”.",
+          thucHien: "Các đội chọn hàng, nghe gợi ý tiếng Anh, đánh vần đáp án; học sinh suy nghĩ 30 giây rồi trao đổi với bạn bên cạnh về tình huống Becquerel.",
+          baoCao: "Đội trả lời đúng được cộng điểm; vài học sinh nêu dự đoán, GV ghi lên góc bảng.",
+          ketLuan: "GV chốt từ khoá DECAY, dẫn vào mục I: có những hạt nhân tự biến đổi và phát ra tia không nhìn thấy."
+        } },
+      { ten: { vi: "Hình thành kiến thức I.1–I.2: định nghĩa, tính tự phát và ngẫu nhiên của phóng xạ", en: "Radioactivity: definition, spontaneous and random decay" }, slide: [6, 8], tiet: 1,
+        mucTieu: { vi: "Nêu định nghĩa hiện tượng phóng xạ, hạt nhân mẹ – con; nêu được phóng xạ tự phát, không điều khiển được và có tính ngẫu nhiên.", en: "Define radioactivity, parent and daughter nuclei; state that decay is spontaneous, cannot be controlled and is random." },
+        noiDung: { vi: "Định nghĩa; Hoạt động SGK tr.104 (Phiếu học tập 1: nhiệt độ, áp suất không ảnh hưởng); ống đếm Geiger–Müller và Bảng 23.1, Hoạt động SGK tr.105.", en: "The definition; Activity on p.104 (Worksheet 1); the Geiger–Müller tube and Table 23.1, Activity on p.105." },
+        sanPham: { vi: "Định nghĩa trong vở; Phiếu học tập 1; nhận xét: số đếm mỗi khoảng 5 s khác nhau, không đoán trước được.", en: "The definition in notebooks; Worksheet 1; the comment that counts in each 5 s differ and cannot be predicted." },
+        toChuc: {
+          chuyenGiao: "GV chiếu định nghĩa (slide 6), giao nhóm làm Phiếu học tập 1 trong 5 phút (slide 7); chiếu ống đếm G–M và bảng số đếm (slide 8), hỏi “Can we predict the next count?”.",
+          thucHien: "Nhóm đọc SGK tr.104–105, thảo luận; cá nhân so sánh các số trong bảng.",
+          baoCao: "Nhóm 2 trình bày Phiếu 1, nhóm khác bổ sung; vài học sinh trả lời câu hỏi về tính ngẫu nhiên.",
+          ketLuan: "GV chốt: phóng xạ là quá trình tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài vì xảy ra ở cấp độ hạt nhân. Lưu ý số liệu Bảng 23.1 trên slide là minh hoạ."
+        } },
+      { ten: { vi: "Hình thành kiến thức I.3: các dạng phóng xạ, phóng xạ alpha", en: "Types of radiation; alpha decay" }, slide: [9, 10], tiet: 1,
+        mucTieu: { vi: "Kể tên các dạng phóng xạ α, β, γ; nêu bản chất, tính chất tia α; viết được phương trình phân rã α.", en: "Name α, β and γ radiation; state the nature and properties of α rays; write α decay equations." },
+        noiDung: { vi: "Sơ đồ tia lệch trong điện trường; tia α là hạt nhân ⁴₂He, ion hoá mạnh, đâm xuyên yếu; ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He; Câu hỏi 1 SGK tr.106: ²³⁵₉₂U → ²³¹₉₀Th + ⁴₂He.", en: "The deflection diagram; α particles are ⁴₂He nuclei, strongly ionising, weakly penetrating; the Ra-226 equation; Question 1 on p.106." },
+        sanPham: { vi: "Phương trình phân rã α của ²³⁸U trên bảng con: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He.", en: "The α decay equation of ²³⁸U on mini-whiteboards." },
+        toChuc: {
+          chuyenGiao: "GV chiếu slide 9, hỏi vì sao tia α và β lệch ngược chiều; chiếu slide 10 và hình phân rã α, yêu cầu viết phương trình phân rã α của ²³⁸U.",
+          thucHien: "Học sinh áp dụng bảo toàn số khối và điện tích, viết trên bảng con.",
+          baoCao: "Học sinh giơ bảng con; GV chọn 2 bài để cả lớp nhận xét.",
+          ketLuan: "GV chốt quy tắc: hạt nhân con có Z giảm 2, A giảm 4. Hết tiết 1."
+        } },
+      { ten: { vi: "Hình thành kiến thức I.3: phóng xạ beta, gamma; so sánh các tia (có video thí nghiệm)", en: "Beta and gamma radiation; comparing the rays (with a video demo)" }, slide: [11, 14], tiet: 2,
+        mucTieu: { vi: "Nêu bản chất, tính chất tia β⁻, β⁺, γ; viết phương trình phân rã β; so sánh khả năng ion hoá, đâm xuyên, độ lệch của ba loại tia.", en: "State the nature and properties of β⁻, β⁺ and γ rays; write β decay equations; compare ionising power, penetration and deflection." },
+        noiDung: { vi: "Câu hỏi 2 SGK tr.106 (⁹⁰Sr β⁻, ¹⁸F β⁺); tia γ và ⁹⁹ᵐTc (Câu hỏi SGK tr.107); Phiếu học tập 2 và bảng so sánh (Hoạt động SGK tr.107, Hình 23.3); video thí nghiệm chắn tia bằng giấy, nhôm, chì.", en: "Question 2 on p.106; γ rays and ⁹⁹ᵐTc (p.107); Worksheet 2 and the comparison table (Activity on p.107, Fig. 23.3); a video of paper, aluminium and lead absorbers." },
+        sanPham: { vi: "Phương trình β⁻ của ⁹⁰Sr, β⁺ của ¹⁸F; Phiếu học tập 2 hoàn thành; dự đoán và kết quả quan sát video.", en: "Equations for ⁹⁰Sr and ¹⁸F; completed Worksheet 2; predictions and observations from the video." },
+        toChuc: {
+          chuyenGiao: "GV chiếu slide 11–12 và hình phân rã β, giao viết phương trình; giao nhóm làm Phiếu học tập 2 (slide 13, 3 phút); slide 14: yêu cầu ghi dự đoán tấm chắn cho từng nguồn rồi chiếu video.",
+          thucHien: "Học sinh viết phương trình, thảo luận nhóm điền bảng so sánh; xem video, theo dõi số đếm.",
+          baoCao: "Đại diện nhóm trình bày bảng; học sinh đối chiếu dự đoán với video.",
+          ketLuan: "GV chốt: đâm xuyên α < β < γ, ion hoá ngược lại; trong β⁻ một neutron biến thành proton, trong β⁺ một proton biến thành neutron; γ không làm thay đổi A, Z."
+        } },
+      { ten: { vi: "Hình thành kiến thức II: định luật phóng xạ, chu kì bán rã, độ phóng xạ", en: "The decay law, half-life and activity" }, slide: [15, 16], tiet: 2,
+        mucTieu: { vi: "Định nghĩa chu kì bán rã, hằng số phóng xạ, độ phóng xạ; vận dụng N = N₀e^(−λt), H = λN, λ = ln2/T.", en: "Define half-life, the decay constant and activity; use N = N₀e^(−λt), H = λN and λ = ln2/T." },
+        noiDung: { vi: "Bảng N theo t = T, 2T, 3T, 4T; đồ thị hàm mũ; ví dụ ¹⁵₈O (SGK tr.108): 75% phân rã sau 244 s ⇒ T = 122 s; đơn vị Bq, Ci (1 Ci = 3,7·10¹⁰ Bq).", en: "A table of N at T, 2T, 3T, 4T; the exponential graph; the ¹⁵₈O example (p.108); the units Bq and Ci." },
+        sanPham: { vi: "Bảng N/N₀ = 1/2, 1/4, 1/8, 1/16; ba công thức trong vở; lời giải ví dụ T = 122 s.", en: "The table of N/N₀; the three formulas in notebooks; the worked example T = 122 s." },
+        toChuc: {
+          chuyenGiao: "GV chiếu slide 15, giao hoàn thành bảng t = T, 2T, 3T, 4T; giải ví dụ ¹⁵₈O; chiếu slide 16, hướng dẫn suy ra H = λN.",
+          thucHien: "Học sinh điền bảng, giải ví dụ theo cặp, ghi công thức vào vở.",
+          baoCao: "Một học sinh lên bảng trình bày ví dụ; lớp trả lời câu hỏi nhanh về đơn vị của λ.",
+          ketLuan: "GV chốt các công thức; nhắc đổi T ra giây khi tính H theo Bq. Hết tiết 2."
+        } },
+      { ten: { vi: "Luyện tập II: mô phỏng định luật phóng xạ, Phiếu học tập 3 (Flortaucipir), carbon-14", en: "Practice: a decay simulation, Worksheet 3 (Flortaucipir), carbon-14" }, slide: [17, 19], tiet: 3,
+        mucTieu: { vi: "Kiểm chứng định luật phóng xạ bằng mô phỏng; vận dụng định luật để tính thời gian, số hạt nhân, độ phóng xạ; nêu ý tưởng định tuổi bằng ¹⁴C.", en: "Test the decay law with a simulation; use it to find times, numbers of nuclei and activity; describe carbon-14 dating." },
+        noiDung: { vi: "Mô phỏng Walter Fendt (1 000 hạt nhân, T = 20 s); Phiếu học tập 3 = Câu hỏi SGK tr.109 (¹⁸F, T ≈ 110 phút); “Em có biết” Libby và ¹⁴C.", en: "The Walter Fendt simulation; Worksheet 3 = the question on p.109; carbon-14 dating (Libby)." },
+        sanPham: { vi: "Số đọc N/N₀ ≈ 1/2, 1/4, 1/8; lời giải Phiếu 3: 365 phút, 731 phút; N₀ ≈ 9,52·10¹², sau 1 ngày ≈ 1,09·10⁹ hạt nhân.", en: "Readings close to 1/2, 1/4, 1/8; Worksheet 3 answers: 365 min, 731 min; N₀ ≈ 9.52 × 10¹², about 1.09 × 10⁹ after one day." },
+        toChuc: {
+          chuyenGiao: "GV mở mô phỏng (slide 17), yêu cầu ghi dự đoán trước khi bấm Start; giao nhóm làm Phiếu học tập 3 trong 4 phút (slide 18); giới thiệu “Em có biết” (slide 19).",
+          thucHien: "Học sinh đọc đồ thị tại 20, 40, 60 s; nhóm giải Phiếu 3 bằng máy tính cầm tay.",
+          baoCao: "Đại diện nhóm trình bày lời giải; lớp so sánh kết quả mô phỏng giữa hai lần chạy.",
+          ketLuan: "GV chốt: từng hạt nhân phân rã ngẫu nhiên nhưng số lớn hạt nhân tuân theo định luật hàm mũ. Nếu thiếu giờ, rút gọn slide 19."
+        } },
+      { ten: { vi: "Năng lực số 5.2.NC1b: vẽ đồ thị phân rã bằng bảng tính, tìm chu kì bán rã", en: "Digital skills 5.2.NC1b: a decay graph in a spreadsheet and the half-life" }, slide: [20, 20], tiet: 3,
+        mucTieu: { vi: "Dùng bảng tính mô tả định luật phóng xạ dạng hàm mũ và xác định chu kì bán rã (5.2.NC1b).", en: "Use a spreadsheet to model the exponential decay law and find the half-life (5.2.NC1b)." },
+        noiDung: { vi: "Cột t, công thức =1000*2^(-A2/110) và =1000*EXP(-LN(2)/110*A2); biểu đồ tán xạ, đường xu hướng hàm mũ y = 1000e^(−0,0063x).", en: "Columns of t, the two formulas; a scatter chart and an exponential trendline y = 1000e^(−0.0063x)." },
+        sanPham: { vi: "Tệp bảng tính của nhóm; T đọc trên đồ thị và T = 0,693/λ ≈ 110 phút.", en: "Each group's spreadsheet; T read from the graph and T = 0.693/λ ≈ 110 min." },
+        toChuc: {
+          chuyenGiao: "GV hướng dẫn nhập cột và công thức (slide 20), giao nhóm vẽ đồ thị trong 8 phút; lớp không có máy vẽ trên giấy kẻ ô.",
+          thucHien: "Nhóm nhập số liệu, kéo công thức, vẽ biểu đồ, thêm đường xu hướng, lưu tệp với tên nhóm.",
+          baoCao: "Hai nhóm trình chiếu đồ thị và giá trị T tìm được.",
+          ketLuan: "GV chốt: hai cách tìm T cho cùng kết quả; đường xu hướng giúp tìm λ từ số liệu đo có dao động ngẫu nhiên."
+        } },
+      { ten: { vi: "Hình thành kiến thức III–IV: tác hại của tia phóng xạ, biển cảnh báo, nguyên tắc an toàn", en: "Effects of radiation, the warning sign and safety rules" }, slide: [21, 23], tiet: 3,
+        mucTieu: { vi: "Nêu tác hại của tia phóng xạ, các yếu tố ảnh hưởng; nhận biết biển cảnh báo phóng xạ; nêu và giải thích ba nguyên tắc an toàn.", en: "State the harmful effects of radiation and what they depend on; recognise the warning sign; state and explain the three safety rules." },
+        noiDung: { vi: "Trạm 1 (tác hại, chiếu xạ – nhiễm bẩn phóng xạ) và Trạm 2 (biển cảnh báo, Hình 23.9) – Hoạt động SGK tr.111; nguyên tắc khoảng cách – che chắn – thời gian, Phiếu học tập 4 – Hoạt động SGK tr.112.", en: "Station 1 (effects, irradiation and contamination) and Station 2 (the sign, Fig. 23.9) – Activity on p.111; distance, shielding and time, Worksheet 4 – Activity on p.112." },
+        sanPham: { vi: "Phiếu Trạm 1, Trạm 2; Phiếu học tập 4 (gấp đôi khoảng cách thì liều giảm 4 lần với nguồn nhỏ).", en: "Station sheets 1 and 2; Worksheet 4 (doubling the distance cuts the dose to a quarter for a small source)." },
+        toChuc: {
+          chuyenGiao: "GV chia lớp hai trạm song song, mỗi trạm 3 phút (slide 21–22); chiếu slide 23 và hình an toàn phóng xạ, giao Nhiệm vụ 4 thảo luận 4 phút.",
+          thucHien: "Nhóm đọc SGK tr.111–112, ghi phiếu tại mỗi trạm rồi đổi trạm; thảo luận Phiếu 4.",
+          baoCao: "Đại diện nhóm trình bày; nhóm khác nhận xét, bổ sung.",
+          ketLuan: "GV chốt ba nguyên tắc an toàn; nhấn mạnh α rất nguy hiểm khi vào trong cơ thể. Hết tiết 3."
+        } },
+      { ten: { vi: "Năng lực số 1.2.NC1b, 3.1.NC1a và AI (NLd, NLb): kiểm chứng thông tin, infographic, hệ thống AI cảnh báo phóng xạ", en: "Digital skills and AI: checking online claims, an infographic, an AI radiation-warning system" }, slide: [24, 25], tiet: 4,
+        mucTieu: { vi: "Đánh giá nội dung số về tia phóng xạ (1.2.NC1b); thiết kế infographic an toàn phóng xạ (3.1.NC1a); đề xuất hệ thống AI cảnh báo và đánh giá rủi ro, trách nhiệm của con người (NLd, NLb).", en: "Judge online claims about radiation (1.2.NC1b); design a safety infographic (3.1.NC1a); propose an AI warning system and judge its risks and human responsibility (NLd, NLb)." },
+        noiDung: { vi: "Bốn câu “tìm thấy trên mạng” cần nhận định; yêu cầu infographic; sơ đồ cảm biến → mô hình AI → đầu ra; ví dụ Therac-25.", en: "Four online claims to judge; the infographic brief; the sensor → AI model → output diagram; the Therac-25 example." },
+        sanPham: { vi: "Bảng nhận định đúng/sai/gây hiểu lầm kèm kiến thức làm căn cứ; sơ đồ hệ thống AI 3 ô của nhóm; infographic (hoàn thành ở nhà).", en: "A table of judgements with reasons; each group's 3-box AI system diagram; an infographic (finished at home)." },
+        toChuc: {
+          chuyenGiao: "GV chiếu slide 24, giao phần 1 (3–4 phút) và phần 2 về nhà; chiếu slide 25, giao nhóm vẽ hệ thống AI bằng ba ô và trả lời câu hỏi ai chịu trách nhiệm.",
+          thucHien: "Học sinh dựa vào kiến thức đã học để nhận định từng câu; nhóm vẽ sơ đồ, thảo luận rủi ro.",
+          baoCao: "Vài học sinh nêu nhận định; đại diện 2 nhóm trình bày sơ đồ AI.",
+          ketLuan: "GV chốt: kiểm chứng thông tin bằng kiến thức khoa học; AI chỉ hỗ trợ, con người kiểm soát và chịu trách nhiệm."
+        } },
+      { ten: { vi: "Luyện tập: phương trình phân rã, bài toán định luật phóng xạ, trò chơi hộp quà", en: "Exercises: decay equations, decay-law problems, the mystery-box game" }, slide: [26, 28], tiet: 4,
+        mucTieu: { vi: "Vận dụng bảo toàn số khối, điện tích và định luật phóng xạ để giải bài tập.", en: "Use the conservation laws and the decay law to solve problems." },
+        noiDung: { vi: "Luyện tập 1: xác định hạt nhân X trong 4 phân rã; Luyện tập 2: 3 bài toán (λ = 0,1 s⁻¹; gỗ hoá thạch; ¹³¹I); trò chơi 6 câu.", en: "Exercise 1: find X in four decays; Exercise 2: three problems; a 6-question game." },
+        sanPham: { vi: "Đáp số: 4,75·10¹² hạt đã phân rã, H ≈ 2,49·10¹⁰ Bq; tuổi gỗ ≈ 3 820 năm; H ≈ 4,6·10⁹ Bq; đáp án trò chơi.", en: "Answers: 4.75 × 10¹² decayed, H ≈ 2.49 × 10¹⁰ Bq; about 3 820 years; H ≈ 4.6 × 10⁹ Bq; the game answers." },
+        toChuc: {
+          chuyenGiao: "GV chiếu slide 26, giao làm câu c, d trên bảng con; giao tự giải bài 1 rồi đối chiếu với bạn (slide 27); tổ chức trò chơi hộp quà theo đội (slide 28).",
+          thucHien: "Học sinh làm cá nhân, đối chiếu theo cặp; các đội bàn 10 giây cho mỗi câu.",
+          baoCao: "Học sinh giơ bảng con, lên bảng trình bày; đội trả lời đúng được cộng điểm.",
+          ketLuan: "GV chữa lỗi thường gặp: dùng nhầm đơn vị thời gian, nhầm số hạt còn lại với số hạt đã phân rã."
+        } },
+      { ten: { vi: "Vận dụng, củng cố, tổng kết và giao nhiệm vụ về nhà", en: "Application, review, summary and homework" }, slide: [29, 34], tiet: 4,
+        mucTieu: { vi: "Liên hệ ứng dụng của phóng xạ trong y tế, công nghiệp, khảo cổ; củng cố kiến thức trọng tâm; giao sản phẩm số về nhà.", en: "Link radioactivity to medicine, industry and archaeology; review the key ideas; set the digital homework." },
+        noiDung: { vi: "Bảng ứng dụng và câu hỏi vì sao đồng vị chụp ảnh phát γ, chu kì bán rã ngắn; câu hỏi đúng/sai; ghép thuật ngữ (phần thêm); tóm tắt; nhiệm vụ về nhà.", en: "The applications table and the question about imaging isotopes; true/false questions; term matching (optional); summary; homework." },
+        sanPham: { vi: "Câu trả lời phần vận dụng; thẻ Đúng/Sai; sơ đồ tư duy, infographic, tệp bảng tính, sơ đồ AI nộp buổi sau.", en: "Answers to the application question; true/false cards; a mind map, infographic, spreadsheet and AI diagram for next lesson." },
+        toChuc: {
+          chuyenGiao: "GV chiếu slide 29, nêu câu hỏi vận dụng; chiếu các câu đúng/sai (slide 30), ghép thẻ nếu còn giờ (slide 31); tóm tắt (slide 32) và giao nhiệm vụ (slide 33).",
+          thucHien: "Học sinh trả lời cá nhân, giơ thẻ Đúng/Sai trong 15 giây; xung phong lên ghép thẻ.",
+          baoCao: "GV công bố đáp án, tổng kết điểm các đội.",
+          ketLuan: "GV chốt kiến thức trọng tâm, nhắc hạn nộp sản phẩm và chuẩn bị Bài 24. Công nghiệp hạt nhân."
+        } }
+    ]
+  },
 
   slides: [
     /* ===== 1. Bìa ===== */
@@ -52,7 +185,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 23, please.", "Các em mở sách đến Bài 23."], ["Work in your groups of four or five.", "Các em làm việc theo nhóm 4–5 bạn."]],
       tu: [["radioactivity", "/ˌreɪdiəʊækˈtɪvəti/", "hiện tượng phóng xạ, tính phóng xạ"], ["nucleus (pl. nuclei)", "/ˈnjuːkliəs/ (/ˈnjuːkliaɪ/)", "hạt nhân"], ["ray", "/reɪ/", "tia"]],
-      meo: "Bài 4 tiết (Phụ lục III: tuần 30–32, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I.1 định nghĩa, I.2 tính ngẫu nhiên, I.3 tổng quan và phóng xạ α (slide 1–10). Tiết 2: phóng xạ β, γ, phiếu 2, II.1 định luật phóng xạ, II.2 độ phóng xạ (slide 11–15). Tiết 3: phiếu 3, Em có biết, hoạt động bảng tính (5.2.NC1b), III. Ảnh hưởng của tia phóng xạ, biển cảnh báo, IV. Nguyên tắc an toàn (slide 16–21). Tiết 4: năng lực số 1.2/3.1, AI, luyện tập, vận dụng, củng cố, tổng kết (slide 22–32). Hai bộ PowerPoint của thầy (KGV và PPTVL 12) là cùng một bản nên bài soạn theo một bộ, bổ sung theo SGK."
+      meo: "Bài 4 tiết (Phụ lục III: tuần 30–32, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I.1 định nghĩa, I.2 tính ngẫu nhiên, I.3 tổng quan và phóng xạ α (slide 1–10). Tiết 2: phóng xạ β, γ, phiếu 2, II.1 định luật phóng xạ, II.2 độ phóng xạ (slide 11–16, có slide thí nghiệm 14). Tiết 3: phiếu 3, Em có biết, hoạt động bảng tính (5.2.NC1b), III. Ảnh hưởng của tia phóng xạ, biển cảnh báo, IV. Nguyên tắc an toàn (slide 17–23, có slide thí nghiệm 17). Tiết 4: năng lực số 1.2/3.1, AI, luyện tập, vận dụng, củng cố, tổng kết (slide 24–34). Hai bộ PowerPoint của thầy (KGV và PPTVL 12) là cùng một bản nên bài soạn theo một bộ, bổ sung theo SGK."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -104,7 +237,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Should a machine alone decide the radiation dose for a patient?", "Có nên để máy tự quyết định liều chiếu cho bệnh nhân không?", "No. A doctor must check (không, bác sĩ phải kiểm tra)."]],
       tu: [["infographic", "/ˌɪnfəʊˈɡræfɪk/", "đồ hoạ thông tin"], ["spreadsheet", "/ˈspredʃiːt/", "bảng tính"], ["sensor", "/ˈsensə(r)/", "cảm biến"]],
-      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 18 (bảng tính), 22 (đánh giá nội dung số, infographic), 23 (AI)."
+      meo: "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 20 (bảng tính), 24 (đánh giá nội dung số, infographic), 25 (AI)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -153,7 +286,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why do we see the shape of the cross?", "Vì sao ta thấy hình chữ thập?", "Invisible rays from the uranium were blocked by the metal (tia không nhìn thấy từ uranium bị kim loại chặn)."]],
       lenh: [["Think for thirty seconds, then tell your partner.", "Suy nghĩ ba mươi giây rồi nói với bạn bên cạnh."]],
       tu: [["photographic film", "/ˌfəʊtəˈɡræfɪk fɪlm/", "phim ảnh"], ["uranium", "/juˈreɪniəm/", "uranium"]],
-      meo: "Theo PowerPoint của thầy, slide “Phóng xạ là gì?”. Chưa cần trả lời đúng ngay; ghi các dự đoán lên góc bảng, quay lại sau mục I.1. Không có hình gốc: thầy có thể vẽ nhanh hình chữ thập trên bảng."
+      meo: "Theo PowerPoint của thầy, slide “Phóng xạ là gì?”. Chưa cần trả lời đúng ngay; ghi các dự đoán lên góc bảng, quay lại sau mục I.1. Không có hình gốc: thầy có thể vẽ nhanh hình chữ thập trên bảng. Đối chiếu SGK KNTT: Câu hỏi mở đầu tr.104."
     },
 
     /* ===== 6. I.1 Định nghĩa ===== */
@@ -210,7 +343,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why can't we control it?", "Vì sao không điều khiển được?", "It happens inside the nucleus; outside conditions do not reach it (xảy ra trong hạt nhân, yếu tố bên ngoài không tác động được)."]],
       lenh: [["You have five minutes.", "Các em có năm phút."], ["Group two, please present your answers.", "Mời nhóm hai trình bày."]],
       tu: [["temperature", "/ˈtemprətʃə(r)/", "nhiệt độ"], ["control", "/kənˈtrəʊl/", "điều khiển"]],
-      meo: "Theo PowerPoint của thầy, Nhiệm vụ 1 – Phiếu học tập số 1 và kết quả: tự phát, không phụ thuộc nhiệt độ, áp suất; không điều khiển được vì là biến đổi ở cấp độ hạt nhân."
+      meo: "Theo PowerPoint của thầy, Nhiệm vụ 1 – Phiếu học tập số 1 và kết quả: tự phát, không phụ thuộc nhiệt độ, áp suất; không điều khiển được vì là biến đổi ở cấp độ hạt nhân. Đối chiếu SGK KNTT: Hoạt động tr.104."
     },
 
     /* ===== 8. I.2 Tính ngẫu nhiên ===== */
@@ -241,7 +374,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Look at the table and compare the numbers.", "Nhìn bảng và so sánh các số."]],
       tu: [["Geiger–Müller counter", "/ˌɡaɪɡə ˈmʊlə ˈkaʊntə(r)/", "ống đếm Geiger–Müller"], ["count", "/kaʊnt/", "số đếm"], ["predict", "/prɪˈdɪkt/", "dự đoán"]],
-      meo: "Theo PowerPoint của thầy, mục I.2 (sơ đồ thí nghiệm (1)–(5), Bảng 23.1, hai câu hỏi và kết luận tự phát, ngẫu nhiên). Số liệu Bảng 23.1 bị mất khi đọc PowerPoint → dùng số liệu minh hoạ; thầy có thể thay bằng số liệu SGK."
+      meo: "Theo PowerPoint của thầy, mục I.2 (sơ đồ thí nghiệm (1)–(5), Bảng 23.1, hai câu hỏi và kết luận tự phát, ngẫu nhiên). Số liệu Bảng 23.1 bị mất khi đọc PowerPoint → dùng số liệu minh hoạ; thầy có thể thay bằng số liệu SGK. Đối chiếu SGK KNTT: Hoạt động với Bảng 23.1 tr.105 (rà soát 13/12/2026 chưa tìm được số liệu gốc trên mạng nên giữ số liệu minh hoạ)."
     },
 
     /* ===== 9. I.3 Các dạng phóng xạ ===== */
@@ -269,13 +402,20 @@ window.BAI_GIANG = {
       hd: { vi: "I. Hiện tượng phóng xạ", en: "I. Radioactivity" },
       tieu: { vi: "a) Phóng xạ alpha (α)", en: "a) Alpha (α) decay" },
       khoi: [
+        { cot: [
+        [
         { ds: [
           { vi: "Tia α là dòng hạt nhân heli ⁴₂He, tốc độ khoảng 2·10⁷ m/s, mang điện +2e.", en: "Alpha rays are helium nuclei ⁴₂He, moving at about 2 × 10⁷ m/s, with charge +2e." },
           { vi: "Ion hoá môi trường rất mạnh nên mất năng lượng nhanh: chỉ đi được vài cm trong không khí (tối đa khoảng 8 cm), bị chặn bởi tờ giấy dày khoảng 1 mm.", en: "They ionise matter very strongly, so they lose energy fast: they travel only a few cm in air (at most about 8 cm) and are stopped by a sheet of paper about 1 mm thick." },
           { vi: "Hạt nhân mẹ thường là hạt nhân nặng (A > 190).", en: "The parent is usually a heavy nucleus (A > 190)." }
         ] },
         { ghiNho: [{ vi: "Phương trình phóng xạ α: X (Z, A) → Y (Z − 2, A − 4) + ⁴₂He", en: "Alpha decay equation: X (Z, A) → Y (Z − 2, A − 4) + ⁴₂He" }] },
-        { p: { vi: "**Ví dụ:** ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He (radium phân rã α thành radon).", en: "**Example:** ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He (radium decays into radon by alpha decay)." } },
+        { p: { vi: "**Ví dụ:** ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He (radium phân rã α thành radon). SGK tr.106: ²³⁵₉₂U → ²³¹₉₀Th + ⁴₂He.", en: "**Examples:** ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He (radium decays into radon). Textbook p.106: ²³⁵₉₂U → ²³¹₉₀Th + ⁴₂He." } }
+        ],
+        [
+        { hinh: "vl12-bai23/phan-ra-alpha.svg", alt: "Phóng xạ α: hạt nhân mẹ Ra-226 (88 proton, 138 neutron) phát ra hạt α (2 proton, 2 neutron) và biến thành hạt nhân con Rn-222 (86 proton, 136 neutron).", w: 800, h: 320, chu: { vi: "Hạt nhân con: Z giảm 2, A giảm 4.", en: "The daughter nucleus: Z is 2 less, A is 4 less." } }
+        ]
+        ] },
         { hoi: {
           cau: { vi: "Hạt nhân ²³⁸₉₂U phóng xạ α. Hạt nhân con có", en: "²³⁸₉₂U undergoes alpha decay. The daughter nucleus has" },
           chon: [{ vi: "Z = 90, A = 234.", en: "Z = 90, A = 234." }, { vi: "Z = 92, A = 234.", en: "Z = 92, A = 234." }, { vi: "Z = 94, A = 242.", en: "Z = 94, A = 242." }, { vi: "Z = 91, A = 238.", en: "Z = 91, A = 238." }],
@@ -291,7 +431,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which laws do we use to find the daughter nucleus?", "Dùng định luật nào để tìm hạt nhân con?", "Conservation of charge (Z) and of mass number (A) (bảo toàn điện tích và số khối)."]],
       lenh: [["Write the equation on your mini-board.", "Viết phương trình lên bảng con."]],
       tu: [["alpha particle", "/ˈælfə ˈpɑːtɪkl/", "hạt alpha"], ["helium nucleus", "/ˈhiːliəm ˈnjuːkliəs/", "hạt nhân heli"], ["mass number", "/mæs ˈnʌmbə(r)/", "số khối"], ["atomic number", "/əˈtɒmɪk ˈnʌmbə(r)/", "số hiệu nguyên tử"]],
-      meo: "Theo PowerPoint của thầy, mục a) Phóng xạ alpha và câu hỏi “nêu tính chất, viết phương trình phân rã α”. Hạt nhân trong câu 2 bị mất khi đọc → dùng ²²⁶Ra (ví dụ) và ²³⁸U (câu hỏi). Hết tiết 1."
+      meo: "Theo PowerPoint của thầy, mục a) Phóng xạ alpha và câu hỏi “nêu tính chất, viết phương trình phân rã α”. Hạt nhân trong câu 2 bị mất khi đọc → dùng ²²⁶Ra (ví dụ) và ²³⁸U (câu hỏi); rà soát 13/12/2026 bổ sung đúng ví dụ của Câu hỏi 1 SGK tr.106 (²³⁵U → ²³¹Th + α) và hình phan-ra-alpha.svg. Hết tiết 1."
     },
 
     /* ===== 11. b) Phóng xạ beta ===== */
@@ -300,16 +440,23 @@ window.BAI_GIANG = {
       hd: { vi: "I. Hiện tượng phóng xạ", en: "I. Radioactivity" },
       tieu: { vi: "b) Phóng xạ beta (β⁻, β⁺)", en: "b) Beta decay (β⁻, β⁺)" },
       khoi: [
+        { cot: [
+        [
         { ds: [
           { vi: "β⁻ là electron ⁰₋₁e; β⁺ là positron ⁰₊₁e, phóng ra từ hạt nhân với tốc độ xấp xỉ tốc độ ánh sáng.", en: "β⁻ is an electron ⁰₋₁e; β⁺ is a positron ⁰₊₁e. They leave the nucleus at nearly the speed of light." },
-          { vi: "Ion hoá trung bình (yếu hơn α); đi được vài mét trong không khí, xuyên qua tờ giấy nhưng bị chặn bởi tấm nhôm dày cỡ milimét.", en: "They ionise less than α; they travel a few metres in air, pass through paper but are stopped by aluminium a few millimetres thick." },
+          { vi: "Ion hoá trung bình (yếu hơn α); đi được vài mét trong không khí, xuyên qua tờ giấy dày khoảng 1 mm nhưng bị chặn bởi tấm nhôm dày khoảng 1 mm.", en: "They ionise less than α; they travel a few metres in air and pass through paper about 1 mm thick, but aluminium about 1 mm thick stops them." },
           { vi: "Kèm theo là phản neutrino ν̄ (trong β⁻) hoặc neutrino ν (trong β⁺): không mang điện, khối lượng nghỉ vô cùng nhỏ.", en: "An antineutrino ν̄ (in β⁻) or a neutrino ν (in β⁺) is also given out: no charge and an extremely small rest mass." }
+        ] }
+        ],
+        [
+        { hinh: "vl12-bai23/phan-ra-beta.svg", alt: "Trong phóng xạ β⁻, một neutron trong hạt nhân biến thành proton, phát ra electron và phản neutrino; trong phóng xạ β⁺, một proton biến thành neutron, phát ra positron và neutrino.", w: 800, h: 330, chu: { vi: "β⁻: n → p + e⁻ + ν̄; β⁺: p → n + e⁺ + ν.", en: "β⁻: n → p + e⁻ + ν̄; β⁺: p → n + e⁺ + ν." } }
+        ]
         ] },
         { bang: {
           dau: [{ vi: "Dạng", en: "Type" }, { vi: "Phương trình", en: "Equation" }, { vi: "Ví dụ", en: "Example" }],
           hang: [
-            [{ vi: "β⁻", en: "β⁻" }, { vi: "X (Z, A) → Y (Z + 1, A) + ⁰₋₁e + ν̄", en: "X (Z, A) → Y (Z + 1, A) + ⁰₋₁e + ν̄" }, { vi: "¹⁴₆C → ¹⁴₇N + ⁰₋₁e + ν̄", en: "¹⁴₆C → ¹⁴₇N + ⁰₋₁e + ν̄" }],
-            [{ vi: "β⁺", en: "β⁺" }, { vi: "X (Z, A) → Y (Z − 1, A) + ⁰₊₁e + ν", en: "X (Z, A) → Y (Z − 1, A) + ⁰₊₁e + ν" }, { vi: "¹⁸₉F → ¹⁸₈O + ⁰₊₁e + ν", en: "¹⁸₉F → ¹⁸₈O + ⁰₊₁e + ν" }]
+            [{ vi: "β⁻", en: "β⁻" }, { vi: "X (Z, A) → Y (Z + 1, A) + ⁰₋₁e + ν̄", en: "X (Z, A) → Y (Z + 1, A) + ⁰₋₁e + ν̄" }, { vi: "⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁰₋₁e + ν̄ (SGK tr.106)", en: "⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁰₋₁e + ν̄ (textbook p.106)" }],
+            [{ vi: "β⁺", en: "β⁺" }, { vi: "X (Z, A) → Y (Z − 1, A) + ⁰₊₁e + ν", en: "X (Z, A) → Y (Z − 1, A) + ⁰₊₁e + ν" }, { vi: "¹⁸₉F → ¹⁸₈O + ⁰₊₁e + ν (SGK tr.106)", en: "¹⁸₉F → ¹⁸₈O + ⁰₊₁e + ν (textbook p.106)" }]
           ]
         } },
         { hoi: {
@@ -325,11 +472,11 @@ window.BAI_GIANG = {
         ["The mass number does not change. Z goes up or down by one.", "Số khối không đổi. Z tăng hoặc giảm một."]
       ],
       hoiGV: [
-        ["What stops beta rays?", "Vật gì chặn được tia beta?", "A few millimetres of aluminium (tấm nhôm dày vài milimét)."],
+        ["What stops beta rays?", "Vật gì chặn được tia beta?", "Aluminium about 1 mm thick (tấm nhôm dày khoảng 1 mm)."],
         ["Why does A not change in beta decay?", "Vì sao A không đổi trong phóng xạ beta?", "An electron or a positron has mass number 0 (electron, positron có số khối 0)."]
       ],
       tu: [["electron", "/ɪˈlektrɒn/", "electron"], ["positron", "/ˈpɒzɪtrɒn/", "positron (phản hạt của electron)"], ["neutrino", "/njuːˈtriːnəʊ/", "neutrino"], ["antineutrino", "/ˌæntinjuːˈtriːnəʊ/", "phản neutrino"]],
-      meo: "Theo PowerPoint của thầy, mục b) Phóng xạ beta (tính chất, phương trình β⁺ và β⁻, câu hỏi viết phương trình). Đồng vị trong câu hỏi bị mất → dùng ¹⁴C (β⁻) và ¹⁸F (β⁺, chính là đồng vị trong Phiếu học tập 3). Tiết 2 bắt đầu."
+      meo: "Theo PowerPoint của thầy, mục b) Phóng xạ beta (tính chất, phương trình β⁺ và β⁻, câu hỏi viết phương trình). Rà soát 13/12/2026: dựng lại đúng Câu hỏi 2 SGK tr.106 (β⁻ của ⁹⁰Sr, β⁺ của ¹⁸F – ¹⁸F cũng là đồng vị của Phiếu học tập 3); ¹⁴C (β⁻) vẫn có ở Luyện tập 1. Số liệu “giấy 1 mm, nhôm khoảng 1 mm” theo SGK (trước ghi “nhôm vài mm”). Hình phan-ra-beta.svg vẽ mới: electron/positron được tạo ra khi phân rã, không có sẵn trong hạt nhân. Tiết 2 bắt đầu."
     },
 
     /* ===== 12. c) Phóng xạ gamma ===== */
@@ -353,7 +500,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Which ray is the most penetrating?", "Tia nào đâm xuyên mạnh nhất?", "Gamma (tia γ)."]],
       tu: [["electromagnetic wave", "/ɪˌlektrəʊmæɡˈnetɪk weɪv/", "sóng điện từ"], ["wavelength", "/ˈweɪvleŋθ/", "bước sóng"], ["penetrating power", "/ˈpenɪtreɪtɪŋ ˈpaʊə(r)/", "khả năng đâm xuyên"], ["lead", "/led/", "chì"]],
-      meo: "Theo PowerPoint của thầy, mục c) Phóng xạ gamma và câu hỏi về technetium. Lưu ý đọc “lead” (chì) là /led/, khác động từ “lead” /liːd/."
+      meo: "Theo PowerPoint của thầy, mục c) Phóng xạ gamma và câu hỏi về technetium. Lưu ý đọc “lead” (chì) là /led/, khác động từ “lead” /liːd/. Đối chiếu SGK KNTT: Câu hỏi tr.107 (⁹⁹ᵐTc)."
     },
 
     /* ===== 13. Phiếu 2 + bảng so sánh ===== */
@@ -373,7 +520,7 @@ window.BAI_GIANG = {
             [{ vi: "Điện tích", en: "Charge" }, { vi: "+2e", en: "+2e" }, { vi: "−e hoặc +e", en: "−e or +e" }, { vi: "0", en: "0" }],
             [{ vi: "Tốc độ", en: "Speed" }, { vi: "khoảng 2·10⁷ m/s", en: "about 2 × 10⁷ m/s" }, { vi: "gần bằng tốc độ ánh sáng", en: "close to the speed of light" }, { vi: "tốc độ ánh sáng", en: "the speed of light" }],
             [{ vi: "Ion hoá", en: "Ionising" }, { vi: "Mạnh", en: "Strong" }, { vi: "Trung bình", en: "Medium" }, { vi: "Yếu", en: "Weak" }],
-            [{ vi: "Đâm xuyên", en: "Penetrating" }, { vi: "Yếu (giấy chặn)", en: "Weak (stopped by paper)" }, { vi: "Trung bình (nhôm vài mm)", en: "Medium (a few mm of aluminium)" }, { vi: "Mạnh (chì, bê tông dày)", en: "Strong (thick lead, concrete)" }],
+            [{ vi: "Đâm xuyên", en: "Penetrating" }, { vi: "Yếu (giấy chặn)", en: "Weak (stopped by paper)" }, { vi: "Trung bình (nhôm khoảng 1 mm)", en: "Medium (about 1 mm of aluminium)" }, { vi: "Mạnh (chì, bê tông dày)", en: "Strong (thick lead, concrete)" }],
             [{ vi: "Trong điện trường", en: "In an electric field" }, { vi: "Lệch về bản âm", en: "Bent to − plate" }, { vi: "β⁻ lệch về bản dương, β⁺ về bản âm", en: "β⁻ to + plate, β⁺ to − plate" }, { vi: "Không lệch", en: "Not bent" }]
           ]
         } }
@@ -389,10 +536,45 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss for three minutes, then fill in the table.", "Thảo luận ba phút rồi điền bảng."]],
       tu: [["ionising", "/ˈaɪənaɪzɪŋ/", "ion hoá"], ["charge", "/tʃɑːdʒ/", "điện tích"], ["compare", "/kəmˈpeə(r)/", "so sánh"]],
-      meo: "Theo PowerPoint của thầy, Nhiệm vụ 2 – Phiếu học tập số 2 và bảng “Các loại phóng xạ”. Dòng “tác dụng sinh học: α nguy hiểm nhất, γ ít nguy hiểm” của bảng gốc dễ gây hiểu lầm (α chỉ rất nguy hiểm khi vào trong cơ thể; γ nguy hiểm cả ở ngoài) → không đưa vào bảng, nói rõ ở mục III. Có thể chiếu lại hình slide 9 và 12."
+      meo: "Theo PowerPoint của thầy, Nhiệm vụ 2 – Phiếu học tập số 2 và bảng “Các loại phóng xạ”. Dòng “tác dụng sinh học: α nguy hiểm nhất, γ ít nguy hiểm” của bảng gốc dễ gây hiểu lầm (α chỉ rất nguy hiểm khi vào trong cơ thể; γ nguy hiểm cả ở ngoài) → không đưa vào bảng, nói rõ ở mục III. Có thể chiếu lại hình slide 9 và 12. Đối chiếu SGK KNTT: Hoạt động tr.107, Hình 23.3 (độ lệch và khả năng đâm xuyên). Video thí nghiệm thật ở slide 14."
     },
 
-    /* ===== 14. II.1 Định luật phóng xạ ===== */
+    /* ===== 14. Thí nghiệm: khả năng đâm xuyên (video) ===== */
+    {
+      them: true,
+      phut: 5,
+      hd: { vi: "Tiết 2 · Thí nghiệm · Experiment", en: "Period 2 · Experiment corner" },
+      tieu: { vi: "Video thí nghiệm: tia α, β, γ bị chặn bởi giấy, nhôm, chì", en: "Real demo: paper, aluminium and lead in front of α, β and γ sources" },
+      khoi: [
+        { thiNghiem: {
+          ten: { vi: "Khả năng đâm xuyên của tia α, β, γ (video thí nghiệm có ống đếm)", en: "Alpha, beta and gamma radiation demo (with a counter)" },
+          yt: "PQRl2dZ_vWk",
+          ds: [
+            { vi: "Dự đoán trước khi xem: với mỗi nguồn α, β, γ, tấm nào chặn được tia: giấy, nhôm hay chì?", en: "Predict before watching: for each source (α, β, γ), which sheet stops it: paper, aluminium or lead?" },
+            { vi: "Quan sát số đếm khi đặt tờ giấy trước nguồn α → số đếm giảm gần về mức phông (tia α bị chặn).", en: "Watch the count when a sheet of paper is put in front of the α source → it drops to about the background level (α is stopped)." },
+            { vi: "Nguồn β: giấy chưa chặn được; tấm nhôm khoảng 1 mm làm số đếm giảm mạnh. Nguồn γ: chì chỉ làm số đếm giảm dần, không chặn hết.", en: "β source: paper does not stop it; aluminium about 1 mm thick cuts the count a lot. γ source: lead only reduces the count, it never stops it completely." },
+            { vi: "Kết luận, đối chiếu bảng slide 13 và SGK tr.107: khả năng đâm xuyên α < β < γ; khả năng ion hoá theo thứ tự ngược lại.", en: "Conclusion, compare with the table on slide 13 and textbook p.107: penetrating power α < β < γ; ionising power is in the opposite order." }
+          ],
+          nguon: "YouTube – Kit Betts-Masters, “Alpha, Beta and Gamma Radiation demo - GCSE Physics”, miễn phí",
+          ghi: { vi: "Video do giáo viên thực hiện với nguồn kín trong phòng thí nghiệm; học sinh không tự làm. Tiếng Anh có phụ đề tự động – thầy xem trước và chọn đoạn chiếu.", en: "A teacher does this with sealed sources in a school lab; students must not try it. Watch it first and choose the part to show." },
+          kiem: "13/12/2026: oEmbed YouTube – title “Alpha, Beta and Gamma Radiation demo - GCSE Physics”, author_name “Kit Betts-Masters” (chỉ kiểm được tiêu đề, chưa xem nội dung)."
+        } }
+      ],
+      giang: [
+        ["Now let's see a real experiment with a radiation counter.", "Bây giờ cùng xem một thí nghiệm thật với máy đếm phóng xạ."],
+        ["Before each step, predict: will the count go down?", "Trước mỗi bước, hãy dự đoán: số đếm có giảm không?"],
+        ["Paper stops alpha. Aluminium stops beta. Lead only weakens gamma.", "Giấy chặn tia alpha. Nhôm chặn tia beta. Chì chỉ làm yếu tia gamma."]
+      ],
+      hoiGV: [
+        ["Why does the count never fall to zero?", "Vì sao số đếm không bao giờ về 0?", "Because of background radiation around us (do phóng xạ phông của môi trường)."],
+        ["Which ray is the most penetrating?", "Tia nào đâm xuyên mạnh nhất?", "Gamma (tia γ)."]
+      ],
+      lenh: [["Write your prediction for each source first.", "Viết dự đoán cho từng nguồn trước."], ["Watch the counter carefully.", "Quan sát kĩ số đếm."]],
+      tu: [["penetrate", "/ˈpenətreɪt/", "đâm xuyên"], ["background radiation", "/ˈbækɡraʊnd ˌreɪdiˈeɪʃn/", "phóng xạ phông"], ["sealed source", "/siːld sɔːs/", "nguồn kín"], ["absorber", "/əbˈzɔːbə(r)/", "vật hấp thụ"]],
+      meo: "Slide thêm (rà soát 13/12/2026): thay thí nghiệm không thể làm ở trường bằng video thí nghiệm thật, củng cố bảng so sánh slide 13 và Hình 23.3 SGK tr.107. Chỉ xác minh được tên video và tác giả qua oEmbed, chưa xem được nội dung → thầy xem trước. Dự phòng: video “Radiation: Range and Penetration” của QuantumBoffin (mã ZY-1RUQLsnE, oEmbed 13/12/2026). Không có mạng: dùng Hình 23.3 SGK."
+    },
+
+    /* ===== 15. II.1 Định luật phóng xạ ===== */
     {
       phut: 9,
       hd: { vi: "II. Định luật phóng xạ. Độ phóng xạ", en: "II. The decay law. Activity" },
@@ -400,7 +582,7 @@ window.BAI_GIANG = {
       khoi: [
         { cot: [
           [
-            { p: { vi: "Tại t = 0, mẫu có N₀ hạt nhân chưa phân rã. Cứ sau một khoảng thời gian **T** thì một nửa số hạt nhân hiện có bị phân rã. **T là chu kì bán rã.**", en: "At t = 0 there are N₀ undecayed nuclei. After every time **T**, half of the nuclei present have decayed. **T is the half-life.**" } },
+            { p: { vi: "Tại t = 0, mẫu có N₀ hạt nhân chưa phân rã. Cứ sau một khoảng thời gian **T** thì một nửa số hạt nhân hiện có bị phân rã. **T là chu kì bán rã.**", en: "At t = 0 there are N₀ undecayed nuclei. After each time interval **T**, half of the remaining nuclei decay. **T is the half-life.**" } },
             { p: { vi: "Sau T, 2T, 3T… kT: còn N₀/2, N₀/4, N₀/8… N₀/2ᵏ.", en: "After T, 2T, 3T… kT: N₀/2, N₀/4, N₀/8… N₀/2ᵏ remain." } },
             { ghiNho: [{ vi: "**N = N₀·2^(−t/T)**: số hạt nhân còn lại giảm theo thời gian theo quy luật hàm số mũ.", en: "**N = N₀·2^(−t/T)**: the number of nuclei left falls exponentially with time." }] }
           ],
@@ -412,7 +594,7 @@ window.BAI_GIANG = {
           dau: [{ vi: "Đồng vị", en: "Isotope" }, { vi: "¹⁸F", en: "¹⁸F" }, { vi: "⁹⁹ᵐTc", en: "⁹⁹ᵐTc" }, { vi: "¹³¹I", en: "¹³¹I" }, { vi: "¹⁴C", en: "¹⁴C" }, { vi: "²³⁸U", en: "²³⁸U" }],
           hang: [[{ vi: "Chu kì bán rã T", en: "Half-life T" }, { vi: "≈ 110 phút", en: "≈ 110 min" }, { vi: "≈ 6 giờ", en: "≈ 6 h" }, { vi: "≈ 8,0 ngày", en: "≈ 8.0 days" }, { vi: "≈ 5 730 năm", en: "≈ 5 730 years" }, { vi: "≈ 4,5·10⁹ năm", en: "≈ 4.5 × 10⁹ years" }]]
         } },
-        { p: { vi: "**Ví dụ:** Sau 244 s, 75% số hạt nhân của một đồng vị đã phân rã. Còn lại 25% = 1/4 = 2⁻² ⇒ 244/T = 2 ⇒ **T = 122 s**.", en: "**Example:** After 244 s, 75% of the nuclei of an isotope have decayed. 25% = 1/4 = 2⁻² remain ⇒ 244/T = 2 ⇒ **T = 122 s**." } }
+        { p: { vi: "**Ví dụ:** (SGK tr.108) Sau 244 s, 75% số hạt nhân đồng vị ¹⁵₈O đã phân rã. Còn lại 25% = 1/4 = 2⁻² ⇒ 244/T = 2 ⇒ **T = 122 s**.", en: "**Example:** (Textbook p.108) After 244 s, 75% of the ¹⁵₈O nuclei have decayed. 25% = 1/4 = 2⁻² remain ⇒ 244/T = 2 ⇒ **T = 122 s**." } }
       ],
       giang: [
         ["After one half-life, half of the nuclei are left. After two half-lives, a quarter is left.", "Sau một chu kì bán rã còn một nửa. Sau hai chu kì còn một phần tư."],
@@ -425,10 +607,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Complete the table: t = T, 2T, 3T, 4T.", "Hoàn thành bảng: t = T, 2T, 3T, 4T."]],
       tu: [["exponential", "/ˌekspəˈnenʃl/", "(theo hàm) mũ"], ["isotope", "/ˈaɪsətəʊp/", "đồng vị"], ["undecayed", "/ˌʌndɪˈkeɪd/", "chưa phân rã"]],
-      meo: "Theo PowerPoint của thầy, mục II.1 (công thức (23.1), Hình 23.5, “các đồng vị khác nhau có T khác nhau”, ví dụ 244 s → T = 122 s; tên đồng vị bị mất). Chu kì bán rã trong bảng là giá trị có thật (làm tròn); ¹⁴C dùng 5 730 năm như PowerPoint."
+      meo: "Theo PowerPoint của thầy, mục II.1 (công thức (23.1), Hình 23.5, “các đồng vị khác nhau có T khác nhau”, ví dụ 244 s → T = 122 s = Câu hỏi SGK tr.108, đồng vị ¹⁵₈O – rà soát 13/12/2026 bổ sung tên đồng vị theo SGK). Chu kì bán rã trong bảng là giá trị có thật (làm tròn); ¹⁴C dùng 5 730 năm như PowerPoint."
     },
 
-    /* ===== 15. II.2 Độ phóng xạ ===== */
+    /* ===== 16. II.2 Độ phóng xạ ===== */
     {
       phut: 10,
       hd: { vi: "II. Định luật phóng xạ. Độ phóng xạ", en: "II. The decay law. Activity" },
@@ -462,7 +644,42 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, mục II.2 (định nghĩa H, Bq, Ci, cách suy ra H = λN, λ = ln2/T, H = H₀e^(−λt)). Công thức bị mất khi đọc → viết lại theo SGK. Dạng x = x₀e^(−λt) lấy từ Phụ lục I. Hết tiết 2."
     },
 
-    /* ===== 16. Phiếu học tập 3 ===== */
+    /* ===== 17. Thí nghiệm: mô phỏng định luật phóng xạ ===== */
+    {
+      them: true,
+      phut: 5,
+      hd: { vi: "Tiết 3 · Thí nghiệm · Experiment", en: "Period 3 · Experiment corner" },
+      tieu: { vi: "Mô phỏng: 1 000 hạt nhân phân rã ngẫu nhiên nhưng tuân theo định luật phóng xạ", en: "Simulation: 1 000 nuclei decay at random but follow the decay law" },
+      khoi: [
+        { thiNghiem: {
+          ten: { vi: "Định luật phóng xạ (Walter Fendt, HTML5)", en: "Law of radioactive decay (Walter Fendt, HTML5)" },
+          url: "https://www.walter-fendt.de/html5/phen/lawdecay_en.htm",
+          ds: [
+            { vi: "Mô phỏng có 1 000 hạt nhân, chu kì bán rã T = 20 s. Dự đoán: sau 20 s, 40 s, 60 s còn bao nhiêu hạt nhân chưa phân rã?", en: "There are 1 000 nuclei with half-life T = 20 s. Predict: how many are left after 20 s, 40 s and 60 s?" },
+            { vi: "Bấm Start: hạt nhân nào phân rã trước là hoàn toàn ngẫu nhiên, không đoán được.", en: "Press Start: which nucleus decays next is completely random and cannot be predicted." },
+            { vi: "Bấm Pause ở khoảng 20 s, 40 s, 60 s và đọc N/N₀ trên đồ thị → gần 1/2, 1/4, 1/8 (≈ 500, 250, 125 hạt).", en: "Press Pause at about 20 s, 40 s and 60 s and read N/N₀ on the graph → close to 1/2, 1/4, 1/8 (≈ 500, 250, 125 nuclei)." },
+            { vi: "Bấm Reset rồi chạy lại: số liệu hơi khác lần trước nhưng đồ thị vẫn bám đường N = N₀·2^(−t/T). Kết luận: phóng xạ tự phát, ngẫu nhiên, nhưng số lớn hạt nhân tuân theo định luật hàm mũ.", en: "Press Reset and run it again: the numbers differ a little, but the graph still follows N = N₀·2^(−t/T). Conclusion: decay is spontaneous and random, yet a large number of nuclei follows the exponential law." }
+          ],
+          nguon: "Walter Fendt – HTML5 Physics Apps (walter-fendt.de), miễn phí",
+          ghi: { vi: "Trang này mở ở thẻ mới, không nhúng được vào slide. Tên nút có thể hơi khác – thầy thử trước.", en: "This page opens in a new tab; it cannot be embedded in the slide. Button names may differ slightly – try it before class." },
+          kiem: "13/12/2026: WebFetch url – tiêu đề “Law of radioactive decay”, Walter Fendt; 1 000 hạt nhân, T = 20 s, có nút Start/Pause/Reset và đồ thị N/N₀."
+        } }
+      ],
+      giang: [
+        ["Last lesson we learnt the decay law. Let's test it with a simulation.", "Tiết trước ta đã học định luật phóng xạ. Cùng kiểm tra bằng mô phỏng."],
+        ["We cannot say which nucleus will decay next.", "Ta không thể biết hạt nhân nào sẽ phân rã tiếp theo."],
+        ["But after each half-life, about half of the nuclei are left.", "Nhưng sau mỗi chu kì bán rã, còn lại khoảng một nửa số hạt nhân."]
+      ],
+      hoiGV: [
+        ["After 60 s, about how many nuclei are left?", "Sau 60 s còn khoảng bao nhiêu hạt nhân?", "About 125, because 1 000 × (1/2)³ = 125 (khoảng 125 hạt)."],
+        ["Why are the results a little different each time?", "Vì sao mỗi lần chạy kết quả hơi khác nhau?", "Because decay is random (vì phân rã là ngẫu nhiên)."]
+      ],
+      lenh: [["Write down your prediction before I press Start.", "Ghi dự đoán trước khi thầy/cô bấm Start."], ["Read the graph at twenty, forty and sixty seconds.", "Đọc đồ thị tại 20, 40 và 60 giây."]],
+      tu: [["random", "/ˈrændəm/", "ngẫu nhiên"], ["half-life", "/ˈhɑːf laɪf/", "chu kì bán rã"], ["exponential", "/ˌekspəˈnenʃl/", "hàm mũ"], ["graph", "/ɡrɑːf/", "đồ thị"]],
+      meo: "Slide thêm (rà soát 13/12/2026), mở đầu tiết 3: ôn định luật phóng xạ (slide 15–16) bằng mô phỏng, nối với tính ngẫu nhiên ở slide 8. Đã tính: 1 000·(1/2)¹ = 500, (1/2)² = 250, (1/2)³ = 125. Cần mạng; trang mở ở thẻ mới. Tiết 3 vốn đủ 45 phút: nếu thiếu giờ, rút gọn slide 19 (Em có biết) hoặc giao HS tự chạy mô phỏng ở nhà."
+    },
+
+    /* ===== 18. Phiếu học tập 3 ===== */
     {
       phut: 10,
       hd: { vi: "II. Định luật phóng xạ. Độ phóng xạ", en: "II. The decay law. Activity" },
@@ -487,10 +704,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in groups for four minutes.", "Làm việc nhóm bốn phút."], ["Use your calculator.", "Dùng máy tính cầm tay."]],
       tu: [["inject", "/ɪnˈdʒekt/", "tiêm"], ["radioactive drug", "/ˌreɪdiəʊˈæktɪv drʌɡ/", "dược chất phóng xạ"], ["patient", "/ˈpeɪʃnt/", "bệnh nhân"]],
-      meo: "Theo PowerPoint của thầy, Nhiệm vụ 3 – Phiếu học tập số 3 (đề giữ nguyên; lời giải bị mất khi đọc → tính lại bằng python). Học sinh có thể giải câu a bằng logarit cơ số 2 hoặc ln: t = T·ln(N₀/N)/ln2. Tiết 3 bắt đầu."
+      meo: "Theo PowerPoint của thầy, Nhiệm vụ 3 – Phiếu học tập số 3 (đề giữ nguyên; lời giải bị mất khi đọc → tính lại bằng python). Học sinh có thể giải câu a bằng logarit cơ số 2 hoặc ln: t = T·ln(N₀/N)/ln2. Tiết 3 bắt đầu bằng slide thí nghiệm 17 (mô phỏng định luật phóng xạ), sau đó là phiếu này. Đối chiếu SGK KNTT: Câu hỏi tr.109 (Flortaucipir ¹⁸F)."
     },
 
-    /* ===== 17. Em có biết: carbon-14 ===== */
+    /* ===== 19. Em có biết: carbon-14 ===== */
     {
       phut: 4,
       hd: { vi: "II. Định luật phóng xạ. Độ phóng xạ", en: "II. The decay law. Activity" },
@@ -512,7 +729,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, mục “Em có biết” (Libby 1947, ¹⁴C, T = 5 730 năm, tỉ lệ 10¹²). PowerPoint ghi “Willand” → sửa thành Willard. Công thức t dùng lại ở Luyện tập (gỗ hoá thạch) và Bài 25."
     },
 
-    /* ===== 18. Năng lực số: bảng tính ===== */
+    /* ===== 20. Năng lực số: bảng tính ===== */
     {
       phut: 10,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -544,7 +761,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động năng lực số 5.2.NC1b (Phụ lục I/III): dùng bảng tính làm giải pháp công nghệ mô tả định luật phóng xạ, xác định chu kì bán rã. Không có trong PowerPoint. Đã kiểm tra: ln2/110 = 0,00630 phút⁻¹; bảng N làm tròn đến đơn vị. Excel tiếng Việt có thể dùng dấu “;” thay “,” trong hàm (ở đây không có dấu phẩy). Có thể làm trên Google Trang tính."
     },
 
-    /* ===== 19. III. Ảnh hưởng của tia phóng xạ ===== */
+    /* ===== 21. III. Ảnh hưởng của tia phóng xạ ===== */
     {
       phut: 7,
       hd: { vi: "III. Ảnh hưởng của tia phóng xạ", en: "III. Effects of radiation" },
@@ -565,10 +782,10 @@ window.BAI_GIANG = {
       hoiGV: [["Why is an α source inside the body so dangerous?", "Vì sao nguồn α trong cơ thể rất nguy hiểm?", "All its energy ionises nearby cells (toàn bộ năng lượng ion hoá các tế bào xung quanh)."]],
       lenh: [["Groups, move to the next station after three minutes.", "Sau ba phút các nhóm chuyển sang trạm tiếp theo."]],
       tu: [["exposure", "/ɪkˈspəʊʒə(r)/", "sự phơi nhiễm"], ["dose", "/dəʊs/", "liều (chiếu xạ)"], ["contamination", "/kənˌtæmɪˈneɪʃn/", "sự nhiễm bẩn"], ["mutation", "/mjuːˈteɪʃn/", "đột biến"]],
-      meo: "Theo PowerPoint của thầy, “Trạm dừng thú vị” – phiếu Trạm 1 và kết quả (tác hại, các yếu tố, tác hại từng tia, loại hình phơi nhiễm, biểu hiện, cách phòng tránh). Tổ chức hai trạm song song, mỗi trạm 3 phút. Đây cũng là nội dung đánh giá 1.2.NC1b (tác hại của tia đối với vật chất)."
+      meo: "Theo PowerPoint của thầy, “Trạm dừng thú vị” – phiếu Trạm 1 và kết quả (tác hại, các yếu tố, tác hại từng tia, loại hình phơi nhiễm, biểu hiện, cách phòng tránh). Tổ chức hai trạm song song, mỗi trạm 3 phút. Đây cũng là nội dung đánh giá 1.2.NC1b (tác hại của tia đối với vật chất). Đối chiếu SGK KNTT: Hoạt động tr.111."
     },
 
-    /* ===== 20. Biển cảnh báo ===== */
+    /* ===== 22. Biển cảnh báo ===== */
     {
       phut: 7,
       hd: { vi: "III. Ảnh hưởng của tia phóng xạ", en: "III. Effects of radiation" },
@@ -589,16 +806,18 @@ window.BAI_GIANG = {
       hoiGV: [["Where have you seen this sign?", "Em đã thấy biển này ở đâu?", "On the door of an X-ray room at a hospital (cửa phòng chụp X-quang)."]],
       lenh: [["Find the sign in your textbook pictures.", "Tìm biển báo trong hình SGK."]],
       tu: [["warning sign", "/ˈwɔːnɪŋ saɪn/", "biển cảnh báo"], ["trefoil", "/ˈtrefɔɪl/", "hình ba cánh"], ["accelerator", "/əkˈseləreɪtə(r)/", "máy gia tốc"]],
-      meo: "Theo PowerPoint của thầy, phiếu Trạm 2 và kết quả (ý nghĩa biển cảnh báo, các địa điểm trong Hình 23.9). Hình biển báo vẽ lại theo mẫu quốc tế. Đã sửa “thùng đựng hoá chất độc hại” thành “thùng chứa chất thải phóng xạ”."
+      meo: "Theo PowerPoint của thầy, phiếu Trạm 2 và kết quả (ý nghĩa biển cảnh báo, các địa điểm trong Hình 23.9). Hình biển báo vẽ lại theo mẫu quốc tế. Đã sửa “thùng đựng hoá chất độc hại” thành “thùng chứa chất thải phóng xạ”. Đối chiếu SGK KNTT: Hoạt động tr.111, Hình 23.9."
     },
 
-    /* ===== 21. IV. Nguyên tắc an toàn ===== */
+    /* ===== 23. IV. Nguyên tắc an toàn ===== */
     {
       phut: 7,
       hd: { vi: "IV. Nguyên tắc an toàn phóng xạ", en: "IV. Radiation safety rules" },
       tieu: { vi: "Ba nguyên tắc: khoảng cách – che chắn – thời gian", en: "Three rules: distance – shielding – time" },
       khoi: [
         { p: { vi: "Ngoài các nguồn được kiểm soát, con người còn bị chiếu xạ thụ động: phóng xạ trong không khí, tia vũ trụ, đá và vật liệu xây dựng chứa đồng vị phóng xạ.", en: "Besides controlled sources, we also receive natural radiation: from the air, cosmic rays, rocks and building materials with radioactive isotopes." } },
+        { cot: [
+        [
         { bang: {
           dau: [{ vi: "Nguyên tắc", en: "Rule" }, { vi: "Nội dung", en: "What to do" }],
           hang: [
@@ -606,7 +825,12 @@ window.BAI_GIANG = {
             [{ vi: "Che chắn", en: "Shielding" }, { vi: "Dùng tấm chắn đủ tốt: càng dày, khối lượng riêng càng lớn thì cản tia càng mạnh (bê tông, cửa chì, kính pha chì, áo chì).", en: "Use good shields: the thicker and denser, the better (concrete, lead doors, lead glass, lead aprons)." }],
             [{ vi: "Thời gian", en: "Time" }, { vi: "Giảm thiểu thời gian phơi nhiễm.", en: "Spend as little time near the source as possible." }]
           ]
-        } },
+        } }
+        ],
+        [
+        { hinh: "vl12-bai23/an-toan-phong-xa.svg", alt: "Ba nguyên tắc an toàn phóng xạ: khoảng cách (tăng gấp đôi khoảng cách thì liều giảm 4 lần), che chắn (tấm chì, bê tông), thời gian (càng ngắn càng tốt).", w: 800, h: 330, chu: { vi: "Khoảng cách – che chắn – thời gian.", en: "Distance – shielding – time." } }
+        ]
+        ] },
         { p: { vi: "**Nhiệm vụ 4:** Nêu thêm biện pháp an toàn (nội quy, biển cảnh báo, vùng kiểm soát và vùng giám sát). Kho lưu giữ nguồn và chất thải phóng xạ áp dụng nguyên tắc nào? → **Che chắn** (tường bê tông, cửa chì, hầm cách li nguồn nước).", en: "**Task 4:** Name more safety measures (safety rules, warning signs, controlled and supervised areas). Which rule do stores of sources and radioactive waste use? → **Shielding** (concrete walls, lead doors, vaults kept away from water)." } }
       ],
       giang: [
@@ -620,10 +844,10 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss Task 4 in your group for four minutes.", "Thảo luận Nhiệm vụ 4 trong nhóm bốn phút."]],
       tu: [["shielding", "/ˈʃiːldɪŋ/", "che chắn"], ["distance", "/ˈdɪstəns/", "khoảng cách"], ["lead apron", "/led ˈeɪprən/", "áo chì"], ["radioactive waste", "/ˌreɪdiəʊˈæktɪv weɪst/", "chất thải phóng xạ"]],
-      meo: "Theo PowerPoint của thầy, mục IV (phóng xạ thụ động, ba nguyên tắc a–c, Nhiệm vụ 4 – Phiếu học tập số 4 và kết quả). Ý “gấp đôi khoảng cách, liều giảm 4 lần” đúng với nguồn nhỏ (coi như nguồn điểm) – đã ghi rõ. Hết tiết 3."
+      meo: "Theo PowerPoint của thầy, mục IV (phóng xạ thụ động, ba nguyên tắc a–c, Nhiệm vụ 4 – Phiếu học tập số 4 và kết quả). Ý “gấp đôi khoảng cách, liều giảm 4 lần” đúng với nguồn nhỏ (coi như nguồn điểm) – đã ghi rõ. Hết tiết 3. Đối chiếu SGK KNTT: Hoạt động tr.112. Hình an-toan-phong-xa.svg vẽ mới (rà soát 13/12/2026)."
     },
 
-    /* ===== 22. Năng lực số 1.2 + 3.1 ===== */
+    /* ===== 24. Năng lực số 1.2 + 3.1 ===== */
     {
       phut: 6,
       hd: { vi: "Năng lực số · Digital skills", en: "Digital skills" },
@@ -652,7 +876,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động năng lực số 1.2.NC1b và 3.1.NC1a (Phụ lục I/III), không có trong PowerPoint. Tiết 4 bắt đầu. Trên lớp chỉ làm phần 1 (3–4 phút) và giao phần 2 về nhà. Ý về chuối và ⁴⁰K là kiến thức phổ biến (kali tự nhiên có chứa ⁴⁰K)."
     },
 
-    /* ===== 23. AI ===== */
+    /* ===== 25. AI ===== */
     {
       phut: 7,
       hd: { vi: "AI trong bài học", en: "AI in this lesson" },
@@ -679,7 +903,7 @@ window.BAI_GIANG = {
       meo: "Hoạt động AI theo Phụ lục I/III: mục tiêu (AI giám sát an toàn phóng xạ, dự báo tuổi vật thể) và khung 3439 NLd, NLb. Không có trong PowerPoint. Ví dụ Therac-25 là bổ sung của người soạn (sự cố có thật, nhưng là phần mềm điều khiển, chưa phải AI) – thầy có thể lược bỏ."
     },
 
-    /* ===== 24. Luyện tập: phương trình phân rã ===== */
+    /* ===== 26. Luyện tập: phương trình phân rã ===== */
     {
       phut: 5,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -717,7 +941,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, Luyện tập 1 câu 1 (xác định hạt nhân trong 4 phương trình). Các phương trình gốc bị mất khi đọc → thay bằng 4 phân rã có thật (²³⁸U, ¹⁴C, ¹⁸F, ²¹⁰Po)."
     },
 
-    /* ===== 25. Luyện tập: bài toán ===== */
+    /* ===== 27. Luyện tập: bài toán ===== */
     {
       phut: 10,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
@@ -743,9 +967,9 @@ window.BAI_GIANG = {
       meo: "Bài 1, 2 theo PowerPoint của thầy (Luyện tập 1 câu 2, 3; lời giải bị mất → tính lại). Bài 3 thay cho Luyện tập 2 (mẫu 10 g, T = 7,64 phút) vì tên đồng vị bị mất khi đọc PowerPoint; thầy có thể thay lại đề gốc. Đã tính: e⁻³ = 0,0498; ln(1/0,63) = 0,462."
     },
 
-    /* ===== 26. Luyện tập: hộp quà ===== */
+    /* ===== 28. Luyện tập: hộp quà ===== */
     {
-      phut: 8,
+      phut: 7,
       hd: { vi: "Luyện tập · Exercises", en: "Exercises" },
       tieu: { vi: "Trò chơi: Vòng quay may mắn – Hộp quà bí mật", en: "Game: Lucky wheel – Mystery boxes" },
       khoi: [
@@ -786,7 +1010,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, trò “Vòng quay may mắn” 6 câu, chuyển thành hộp quà. Câu 3: kí hiệu tia bị mất khi đọc, hiểu là A: α, B: β⁻, C: β⁻, D: β⁺ → đáp án C (thầy đối chiếu bản gốc). Câu 5 đáp án D (2 ngày đêm); câu 6 đáp án A (2 giờ)."
     },
 
-    /* ===== 27. Vận dụng ===== */
+    /* ===== 29. Vận dụng ===== */
     {
       phut: 4,
       hd: { vi: "Vận dụng · Application", en: "Application" },
@@ -812,7 +1036,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, 3 slide “Ứng dụng của tia gamma trong đời sống”. Đã viết lại ý “tia gamma dùng để xác định tuổi”: tuổi được xác định nhờ định luật phóng xạ (đo lượng đồng vị còn lại), không phải nhờ bản thân tia γ. Bài 24 sẽ học kĩ ứng dụng công nghiệp hạt nhân."
     },
 
-    /* ===== 28. Củng cố: đúng/sai ===== */
+    /* ===== 30. Củng cố: đúng/sai ===== */
     {
       phut: 4,
       hd: { vi: "Củng cố · Review", en: "Review" },
@@ -831,7 +1055,7 @@ window.BAI_GIANG = {
               giai: { vi: "Sai. Còn lại 1/4 số hạt nhân ban đầu.", en: "False. 1/4 of the nuclei are still left." } },
             { vi: "Độ phóng xạ H = λN, đơn vị becquerel (Bq).", en: "Activity H = λN, unit becquerel (Bq).", dung: true,
               giai: { vi: "Đúng.", en: "True." } },
-            { vi: "Nguồn α ở bên ngoài cơ thể nguy hiểm hơn khi nó lọt vào trong cơ thể.", en: "An α source outside the body is more dangerous than one inside the body.", dung: false,
+            { vi: "Nguồn α ở bên ngoài cơ thể nguy hiểm hơn so với khi nó lọt vào trong cơ thể.", en: "An α source outside the body is more dangerous than one inside the body.", dung: false,
               giai: { vi: "Sai. α rất nguy hiểm khi vào trong cơ thể; ở ngoài, da đã chặn được.", en: "False. α is very dangerous inside the body; outside, the skin stops it." } },
             { vi: "Tăng gấp đôi khoảng cách tới một nguồn phóng xạ nhỏ thì liều hấp thụ giảm 4 lần.", en: "Doubling the distance from a small source makes the dose 4 times smaller.", dung: true,
               giai: { vi: "Đúng (liều tỉ lệ nghịch với bình phương khoảng cách).", en: "True (the dose varies as 1/distance²)." } }
@@ -875,7 +1099,7 @@ window.BAI_GIANG = {
       meo: "Phần thêm. Mỗi đội cử 1 bạn lên ghép, đội ghép nhanh nhất được cộng điểm. Nếu thiếu thời gian, giao về nhà."
     },
 
-    /* ===== 29. Tổng kết ===== */
+    /* ===== 32. Tổng kết ===== */
     {
       phut: 1,
       hd: { vi: "Tổng kết · Summary", en: "Summary" },
@@ -895,7 +1119,7 @@ window.BAI_GIANG = {
       meo: "Theo PowerPoint của thầy, slide tóm tắt “Hiện tượng phóng xạ” (định nghĩa, phương trình α, β⁻, β⁺, chu kì bán rã, H = λN, ba nguyên tắc an toàn)."
     },
 
-    /* ===== 30. Nhiệm vụ về nhà ===== */
+    /* ===== 33. Nhiệm vụ về nhà ===== */
     {
       phut: 1,
       hd: { vi: "Về nhà · Homework", en: "Homework" },

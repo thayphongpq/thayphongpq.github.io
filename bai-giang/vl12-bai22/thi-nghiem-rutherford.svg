@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="400" y="30" font-size="18" fill="#14263a" text-anchor="middle" font-weight="bold">Rutherford's experiment (1919) · Thí nghiệm của Rutherford</text>
+<rect x="150" y="110" width="430" height="140" rx="10" fill="#e8f3f2" stroke="#0b7a75" stroke-width="3"/>
+<text x="365" y="275" font-size="16" fill="#0b7a75" text-anchor="middle">chamber filled with nitrogen gas · bình chứa khí nitrogen</text>
+<rect x="60" y="160" width="80" height="40" rx="6" fill="#b45309"/>
+<text x="100" y="186" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">α source</text>
+<text x="20" y="225" font-size="14" fill="#b45309" text-anchor="start">nguồn phóng xạ α</text>
+<line x1="145" y1="180" x2="300" y2="180" stroke="#b45309" stroke-width="3"/>
+<polygon points="314,180 298,172 298,188" fill="#b45309"/>
+<text x="225" y="168" font-size="16" fill="#b45309" text-anchor="middle">α (⁴₂He)</text>
+<circle cx="340" cy="180" r="16" fill="#1d4ed8"/>
+<text x="340" y="186" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">N</text>
+<text x="340" y="140" font-size="16" fill="#1d4ed8" text-anchor="middle">¹⁴₇N</text>
+<line x1="358" y1="180" x2="530" y2="180" stroke="#14263a" stroke-width="3"/>
+<polygon points="544,180 528,172 528,188" fill="#14263a"/>
+<text x="450" y="168" font-size="16" fill="#14263a" text-anchor="middle">proton ¹₁H</text>
+<line x1="350" y1="194" x2="390" y2="230" stroke="#1d4ed8" stroke-width="3"/>
+<polygon points="400,239 384,233 395,221" fill="#1d4ed8"/>
+<text x="430" y="226" font-size="16" fill="#1d4ed8" text-anchor="start">¹⁷₈O</text>
+<rect x="584" y="120" width="14" height="120" fill="#16a34a"/>
+<text x="591" y="80" font-size="15" fill="#16a34a" text-anchor="middle">fluorescent screen</text>
+<text x="591" y="100" font-size="14" fill="#16a34a" text-anchor="middle">màn huỳnh quang</text>
+<polygon points="572,180 560,172 560,188" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+<rect x="610" y="166" width="110" height="28" rx="6" fill="#14263a"/>
+<rect x="720" y="160" width="30" height="40" rx="4" fill="#14263a"/>
+<text x="680" y="230" font-size="16" fill="#14263a" text-anchor="middle">microscope</text>
+<text x="680" y="250" font-size="14" fill="#14263a" text-anchor="middle">kính hiển vi</text>
+<text x="400" y="345" font-size="17" fill="#14263a" text-anchor="middle" font-weight="bold">⁴₂He + ¹⁴₇N → ¹⁷₈O + ¹₁H</text>
+</svg>
