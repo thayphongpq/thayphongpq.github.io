@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 446" width="520" height="446" font-family="Segoe UI, Arial, sans-serif">
+  <title>Quản lí thư mục và tệp bằng tiện ích File Explorer của Windows: vùng lệnh, các thư mục thường dùng, các tệp và thư mục con trong thư mục đang làm việc</title>
+  <rect width="520" height="446" fill="#fbf8f1"/>
+  <rect x="300" y="4" width="96" height="26" fill="#ffffff" stroke="#0b6aa2"/>
+  <text x="348" y="22" font-size="13" fill="#17283b" text-anchor="middle">Vùng lệnh</text>
+  <line x1="348" y1="30" x2="348" y2="88" stroke="#0b6aa2" stroke-width="1.5"/>
+  <g transform="translate(0,34)">
+  <rect x="10" y="10" width="500" height="330" fill="#ffffff" stroke="#9aa5b1"/>
+  <rect x="10" y="10" width="500" height="22" fill="#e9edf1"/>
+  <text x="20" y="26" font-size="13" fill="#17283b">SACH LOP 11</text>
+  <text x="458" y="26" font-size="13" fill="#17283b">–  □  ×</text>
+  <rect x="12" y="34" width="36" height="18" fill="#1a73b8"/>
+  <text x="30" y="47" font-size="13" fill="#ffffff" text-anchor="middle">File</text>
+  <text x="60" y="47" font-size="13" fill="#17283b">Home</text>
+  <text x="108" y="47" font-size="13" fill="#17283b">Share</text>
+  <text x="156" y="47" font-size="13" fill="#17283b">View</text>
+  <rect x="12" y="54" width="496" height="80" fill="#f7f9fb" stroke="#d5dde5"/>
+  <g font-size="13" fill="#17283b">
+    <text x="20" y="72">Copy</text><text x="20" y="90">Paste</text><text x="20" y="108">Cut</text>
+    <text x="114" y="72">Move to</text><text x="114" y="90">Copy to</text><text x="180" y="72">Delete</text><text x="180" y="90">Rename</text>
+    <text x="250" y="72">New folder</text><text x="250" y="90">New item</text>
+    <text x="334" y="72">Properties</text><text x="334" y="90">Open</text><text x="334" y="108">Edit</text>
+    <text x="414" y="72">Select all</text><text x="414" y="90">Select none</text>
+  </g>
+  <g font-size="13" fill="#6b7785" text-anchor="middle">
+    <text x="56" y="128">Clipboard</text><text x="177" y="128">Organize</text><text x="283" y="128">New</text><text x="363" y="128">Open</text><text x="455" y="128">Select</text>
+  </g>
+  <g stroke="#d5dde5"><line x1="104" y1="58" x2="104" y2="130"/><line x1="242" y1="58" x2="242" y2="130"/><line x1="326" y1="58" x2="326" y2="130"/><line x1="404" y1="58" x2="404" y2="130"/></g>
+  <rect x="12" y="54" width="496" height="80" fill="none" stroke="#29b6f6" stroke-width="2"/>
+  <text x="20" y="155" font-size="13" fill="#5b6877">←  →  ↑</text>
+  <rect x="74" y="140" width="250" height="20" fill="#ffffff" stroke="#c4ccd4"/>
+  <text x="80" y="155" font-size="13" fill="#17283b">« SA... › SACH LOP 11</text>
+  <rect x="332" y="140" width="172" height="20" fill="#ffffff" stroke="#c4ccd4"/>
+  <text x="338" y="155" font-size="13" fill="#6b7785">Search SACH LOP 11</text>
+  <g font-size="13" fill="#17283b">
+    <text x="22" y="182">PHẦN CHUNG</text>
+    <text x="22" y="200">SACH LOP 11</text>
+    <text x="18" y="222">OneDrive - Personal</text>
+    <text x="18" y="244">This PC</text>
+    <text x="30" y="262">Desktop</text>
+    <text x="30" y="280">Documents</text>
+    <text x="30" y="298">Downloads</text>
+    <text x="30" y="316">Local Disk (C:)</text>
+    <text x="30" y="334">DATA (D:)</text>
+  </g>
+  <rect x="14" y="166" width="150" height="172" fill="none" stroke="#29b6f6" stroke-width="2"/>
+  <g font-size="13" fill="#17283b" text-anchor="middle">
+    <path d="M184 176 h18 l5 5 h21 v26 h-44 z" fill="#f2c94c"/><text x="206" y="224">CSDL</text>
+    <path d="M254 176 h18 l5 5 h21 v26 h-44 z" fill="#f2c94c"/><text x="276" y="224">PHẦN CHUNG</text>
+    <rect x="332" y="174" width="34" height="34" fill="#eeeeee" stroke="#b42318"/><text x="349" y="196" fill="#b42318">PDF</text><text x="349" y="224">Tệp PDF</text>
+    <rect x="410" y="174" width="34" height="34" fill="#eeeeee" stroke="#1a5fb4"/><text x="427" y="196" fill="#1a5fb4">W</text><text x="427" y="224">Tệp Word</text>
+    <rect x="189" y="240" width="34" height="34" fill="#eeeeee" stroke="#1a7f37"/><text x="206" y="262" fill="#1a7f37">X</text><text x="206" y="290">Tệp Excel</text>
+    <circle cx="276" cy="257" r="17" fill="#f2994a"/><text x="276" y="290">Tệp ảnh</text>
+  </g>
+  <rect x="170" y="166" width="334" height="140" fill="none" stroke="#29b6f6" stroke-width="2"/>
+  <text x="180" y="328" font-size="13" fill="#5b6877">21 items</text>
+  <g stroke="#0b6aa2" stroke-width="1.5"><line x1="89" y1="338" x2="89" y2="364"/><line x1="408" y1="306" x2="408" y2="364"/></g>
+  <rect x="10" y="364" width="160" height="44" fill="#ffffff" stroke="#0b6aa2"/>
+  <text x="90" y="382" font-size="13" fill="#17283b" text-anchor="middle">Các thư mục</text>
+  <text x="90" y="400" font-size="13" fill="#17283b" text-anchor="middle">thường dùng</text>
+  <rect x="300" y="364" width="210" height="44" fill="#ffffff" stroke="#0b6aa2"/>
+  <text x="405" y="382" font-size="13" fill="#17283b" text-anchor="middle">Các tệp và thư mục con trong</text>
+  <text x="405" y="400" font-size="13" fill="#17283b" text-anchor="middle">thư mục đang làm việc</text>
+  </g>
+</svg>
