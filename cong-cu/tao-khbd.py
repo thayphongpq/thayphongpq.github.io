@@ -189,7 +189,7 @@ def ban_hoc_sinh(B, C, thu):
 
 def tao(f):
     B = json.loads(subprocess.check_output(['node', os.path.join(GOC, 'cong-cu', 'xuat-bai-giang.js'), f]))
-    K = B.get('khbd') or {}; S = B['slides']; ma = B['ma']; lop = ma[2:4]; C = K.get('clil') or {}
+    K = B.get('khbd') or {}; S = B['slides']; ma = B['ma']; TIN = ma.startswith('tin'); lop = ma[3:5] if TIN else ma[2:4]; MON = 'Tin học' if TIN else 'Vật lí'; MT = 'tin học' if TIN else 'vật lí'; C = K.get('clil') or {}
     if not K.get('hoatDong'):
         print('bỏ qua (chưa có khbd):', ma); return
     doc = Document(); trang(doc)
@@ -197,7 +197,7 @@ def tao(f):
     for i, x in enumerate(['Trường: ........................................', 'Họ và tên giáo viên: ........................................', 'Tổ: ........................................', 'Ngày soạn: ..... /..... /..........']):
         t.cell(i // 2, i % 2).text = x
     p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, 'KẾ HOẠCH BÀI DẠY SONG NGỮ · BILINGUAL LESSON PLAN (CLIL)', dam=True, co=15)
-    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, 'Vật lí %s (Kết nối tri thức với cuộc sống) · theo mẫu kế hoạch bài dạy minh hoạ trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT' % lop, nghieng=True, co=11)
+    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, (MON + ' %s (Kết nối tri thức với cuộc sống) · theo mẫu kế hoạch bài dạy minh hoạ trong tài liệu dạy học ' + ('các môn khoa học' if TIN else 'Vật lí') + ' bằng tiếng Anh của Bộ GD&ĐT') % lop, nghieng=True, co=11)
     p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, B['tieuDe']['en'].upper(), XANH, dam=True); p.add_run('\n'); chu(p, B['tieuDe']['vi'].upper(), dam=True)
     if K.get('thoiLuong'):
         p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, 'Duration – Thời lượng: ' + K['thoiLuong'])
@@ -264,14 +264,14 @@ def tao(f):
     DG = C.get('danhGia')
     if DG:
         tieu_de(doc, 'IV. ASSESSMENT', 'ĐÁNH GIÁ', 2)
-        chu(doc.add_paragraph(), 'Hai tiêu chí tách riêng: đúng về vật lí và rõ ràng về tiếng Anh – học sinh không bị trừ điểm vật lí vì lỗi ngữ pháp (Physics and English are assessed separately).', co=12)
+        chu(doc.add_paragraph(), 'Hai tiêu chí tách riêng: đúng về %s và rõ ràng về tiếng Anh – học sinh không bị trừ điểm %s vì lỗi ngữ pháp (%s and English are assessed separately).' % (MT, MT, 'Informatics' if TIN else 'Physics'), co=12)
         n = max(len(DG.get('vatLi', [])), len(DG.get('ngonNgu', [])))
         rows = []
         for i in range(n):
             a = DG['vatLi'][i] if i < len(DG.get('vatLi', [])) else {'en': '', 'vi': ''}
             b = DG['ngonNgu'][i] if i < len(DG.get('ngonNgu', [])) else {'en': '', 'vi': ''}
             rows.append([(a['en'] + '\n' + a['vi']).strip(), (b['en'] + '\n' + b['vi']).strip()])
-        bang(doc, ['Physics content – Nội dung vật lí', 'Use of English – Ngôn ngữ (không trừ điểm vật lí)'], rows, mau_cot0=False)
+        bang(doc, [('Informatics content' if TIN else 'Physics content') + ' – Nội dung ' + MT, 'Use of English – Ngôn ngữ (không trừ điểm ' + MT + ')'], rows, mau_cot0=False)
         if DG.get('exit'):
             chu(doc.add_paragraph(), 'Exit ticket (3 min) – Phiếu ra lớp', dam=True); ds(doc, DG['exit'], True)
 

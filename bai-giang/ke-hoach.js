@@ -4,9 +4,10 @@
   "use strict";
   var qs = new URLSearchParams(location.search), ma = (qs.get("b") || "").trim(), hs = qs.get("hs") === "1";
   var main = document.getElementById("kh");
-  if (!/^vl1[0-2]-bai\d\d$/.test(ma)) { main.textContent = "Thiếu hoặc sai mã bài (ví dụ: ke-hoach.html?b=vl10-bai05)."; return; }
-  var lop = ma.slice(2, 4);
-  document.querySelector(".ve").href = "../#/vat-ly/" + lop;
+  if (!/^(vl|tin)1[0-2]-bai\d\d$/.test(ma)) { main.textContent = "Thiếu hoặc sai mã bài (ví dụ: ke-hoach.html?b=vl10-bai05)."; return; }
+  var tin = ma.slice(0, 3) === "tin", lop = tin ? ma.slice(3, 5) : ma.slice(2, 4);
+  var MON = tin ? "Tin học" : "Vật lí", MONTHUONG = tin ? "tin học" : "vật lí";
+  document.querySelector(".ve").href = "../#/" + (tin ? "tin-hoc/" : "vat-ly/") + lop;
   document.getElementById("day").href = ma + ".html";
   document.getElementById("word").href = "khbd/" + ma + ".docx";
   document.getElementById("word").setAttribute("download", "KHBD-song-ngu-" + ma + ".docx");
@@ -183,13 +184,13 @@
     var K = B.khbd || {}, S = B.slides || [], C = K.clil || {};
     if (!B.khbd) { main.textContent = "Bài này đang được soạn kế hoạch bài dạy, thầy/cô vui lòng quay lại sau."; return; }
     if (hs) { if (C.phieu) return banHocSinh(B); main.textContent = "Bài này chưa có phiếu học tập."; return; }
-    document.title = "KHBD song ngữ – " + B.tieuDe.vi + " – Vật lí " + lop;
+    document.title = "KHBD song ngữ – " + B.tieuDe.vi + " – " + MON + " " + lop;
     main.textContent = "";
     var dt = tao("div", "dau-trang");
     ["Trường: ..............................................", "Họ và tên giáo viên: ...........................................", "Tổ: ..............................................", "Ngày soạn: ..... /..... /.........."].forEach(function (x) { dt.appendChild(tao("div", "", x)); });
     main.appendChild(dt);
     main.appendChild(tao("h1", "", "Kế hoạch bài dạy song ngữ · Bilingual lesson plan (CLIL)"));
-    main.appendChild(tao("p", "phu", "Vật lí " + lop + " (Kết nối tri thức với cuộc sống) · theo mẫu kế hoạch bài dạy minh hoạ trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT"));
+    main.appendChild(tao("p", "phu", MON + " " + lop + " (Kết nối tri thức với cuộc sống) · theo mẫu kế hoạch bài dạy minh hoạ trong tài liệu dạy học " + (tin ? "các môn khoa học" : "Vật lí") + " bằng tiếng Anh của Bộ GD&ĐT"));
     var tb = tao("div", "giua"); tb.appendChild(khoi2({ en: B.tieuDe.en.toUpperCase(), vi: B.tieuDe.vi.toUpperCase() }, "ten-bai"));
     if (K.thoiLuong) tb.appendChild(tao("p", "", "Duration – Thời lượng: " + K.thoiLuong));
     main.appendChild(tb);
@@ -255,8 +256,8 @@
     var DG = C.danhGia;
     if (DG) {
       main.appendChild(h("h2", "IV. Assessment", "Đánh giá"));
-      main.appendChild(tao("p", "", "Hai tiêu chí tách riêng: đúng về vật lí và rõ ràng về tiếng Anh – học sinh không bị trừ điểm vật lí vì lỗi ngữ pháp (Physics and English are assessed separately)."));
-      var td2 = tao("table"), rr = tao("tr"); ["Physics content – Nội dung vật lí", "Use of English – Ngôn ngữ (động viên, không trừ điểm vật lí)"].forEach(function (d) { rr.appendChild(tao("th", "", d)); }); td2.appendChild(rr);
+      main.appendChild(tao("p", "", "Hai tiêu chí tách riêng: đúng về " + MONTHUONG + " và rõ ràng về tiếng Anh – học sinh không bị trừ điểm " + MONTHUONG + " vì lỗi ngữ pháp (" + (tin ? "Informatics" : "Physics") + " and English are assessed separately)."));
+      var td2 = tao("table"), rr = tao("tr"); [(tin ? "Informatics content" : "Physics content") + " – Nội dung " + MONTHUONG, "Use of English – Ngôn ngữ (động viên, không trừ điểm " + MONTHUONG + ")"].forEach(function (d) { rr.appendChild(tao("th", "", d)); }); td2.appendChild(rr);
       var rb = tao("tr"), x1 = tao("td"), x2 = tao("td"); var u1 = tao("ul"), u2 = tao("ul");
       (DG.vatLi || []).forEach(function (t) { var li = tao("li"); li.appendChild(khoi2(t)); u1.appendChild(li); }); (DG.ngonNgu || []).forEach(function (t) { var li = tao("li"); li.appendChild(khoi2(t)); u2.appendChild(li); });
       x1.appendChild(u1); x2.appendChild(u2); rb.appendChild(x1); rb.appendChild(x2); td2.appendChild(rb); main.appendChild(td2);

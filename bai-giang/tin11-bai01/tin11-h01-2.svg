@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 340" width="520" height="340" font-family="Segoe UI, Arial, sans-serif">
+  <title>Giao diện đồ hoạ của Windows (vẽ giản lược): biểu tượng trên màn hình nền, cửa sổ ứng dụng, con trỏ chuột, thanh công việc có nút Start</title>
+  <rect width="520" height="340" fill="#fbf8f1"/>
+  <!-- màn hình -->
+  <rect x="10" y="10" width="360" height="300" fill="#1f3550" stroke="#5b6670"/>
+  <!-- biểu tượng -->
+  <g fill="#8fc1e8">
+    <rect x="22" y="24" width="26" height="22" rx="3"/>
+    <rect x="22" y="64" width="26" height="22" rx="3"/>
+    <rect x="22" y="104" width="26" height="22" rx="3"/>
+    <rect x="22" y="144" width="26" height="22" rx="3"/>
+  </g>
+  <!-- cửa sổ -->
+  <rect x="80" y="28" width="270" height="214" fill="#ffffff" stroke="#9aa5b1"/>
+  <rect x="80" y="28" width="270" height="26" fill="#2b579a"/>
+  <text x="90" y="46" font-size="13" fill="#ffffff">Bai1.docx - Word</text>
+  <g font-size="14" fill="#ffffff" text-anchor="middle">
+    <text x="292" y="46">–</text>
+    <text x="314" y="46">□</text>
+    <text x="336" y="46">×</text>
+  </g>
+  <text x="215" y="80" font-size="13" font-weight="700" fill="#17283b" text-anchor="middle">BÀI 1. HỆ ĐIỀU HÀNH</text>
+  <g stroke="#c5ccd3" stroke-width="5" stroke-linecap="round">
+    <line x1="100" y1="100" x2="330" y2="100"/>
+    <line x1="100" y1="116" x2="320" y2="116"/>
+    <line x1="100" y1="132" x2="330" y2="132"/>
+    <line x1="100" y1="148" x2="260" y2="148"/>
+    <line x1="100" y1="172" x2="330" y2="172"/>
+    <line x1="100" y1="188" x2="300" y2="188"/>
+    <line x1="100" y1="204" x2="320" y2="204"/>
+  </g>
+  <!-- con trỏ chuột -->
+  <path d="M232 150 l0 24 l6 -6 l5 11 l4 -2 l-5 -11 l8 0 z" fill="#ffffff" stroke="#17283b" stroke-width="1.2"/>
+  <!-- thanh công việc -->
+  <rect x="10" y="282" width="360" height="28" fill="#0f1c2b"/>
+  <rect x="16" y="287" width="18" height="18" fill="#3aa0ff"/>
+  <g fill="#8fc1e8">
+    <rect x="48" y="289" width="16" height="14" rx="2"/>
+    <rect x="72" y="289" width="16" height="14" rx="2"/>
+    <rect x="96" y="289" width="16" height="14" rx="2"/>
+  </g>
+  <text x="362" y="301" font-size="13" fill="#ffffff" text-anchor="end">8:21</text>
+  <!-- chú thích -->
+  <g stroke="#d63031" stroke-width="1.6" fill="none">
+    <line x1="350" y1="41" x2="384" y2="41"/>
+    <line x1="350" y1="100" x2="384" y2="100"/>
+    <line x1="248" y1="168" x2="384" y2="168"/>
+    <line x1="50" y1="76" x2="66" y2="76"/>
+    <line x1="66" y1="76" x2="66" y2="258"/>
+    <line x1="66" y1="258" x2="384" y2="258"/>
+    <line x1="25" y1="310" x2="25" y2="326"/>
+    <line x1="25" y1="326" x2="384" y2="326"/>
+    <line x1="370" y1="296" x2="384" y2="296"/>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <text x="390" y="38">Nút thu nhỏ,</text>
+    <text x="390" y="54">phóng to, đóng</text>
+    <text x="390" y="98" font-weight="700">Cửa sổ</text>
+    <text x="390" y="114">(một ứng dụng)</text>
+    <text x="390" y="172" font-weight="700">Con trỏ chuột</text>
+    <text x="390" y="262" font-weight="700">Biểu tượng</text>
+    <text x="390" y="292" font-weight="700">Thanh công việc</text>
+    <text x="390" y="308">(Taskbar)</text>
+    <text x="390" y="330" font-weight="700">Nút Start</text>
+  </g>
+</svg>

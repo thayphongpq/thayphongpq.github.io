@@ -353,7 +353,9 @@
   }
   if (mLop && !mayChieu) {
     [["📄 Tóm tắt", "../tin-hoc/" + BG.ma + ".html", "Tóm tắt bài học và chạy thử Python (tab mới)"],
-     ["📝 Trắc nghiệm", "../#/tin-hoc/" + mLop[1], "Đề trắc nghiệm, trò chơi Leo tháp của các bài (tab mới)"]].forEach(function (x) {
+     ["📝 Trắc nghiệm", "../#/tin-hoc/" + mLop[1], "Đề trắc nghiệm, trò chơi Leo tháp của các bài (tab mới)"],
+     BG.khbd ? ["📘 Kế hoạch bài dạy", "ke-hoach.html?b=" + BG.ma, "Kế hoạch bài dạy song ngữ chi tiết cho giáo viên: in được, tải Word (tab mới)"] : null].forEach(function (x) {
+      if (!x) return;
       var a = tao("a", "lien-ket", x[0]);
       a.href = x[1]; a.target = "_blank"; a.rel = "noopener"; a.title = x[2];
       thanh.appendChild(a);
