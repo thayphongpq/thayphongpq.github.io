@@ -1,0 +1,158 @@
+VẬT LÍ 11 - CHƯƠNG II. SÓNG - BÀI 8. MÔ TẢ SÓNG - ĐỀ 3
+Đề kiểm tra theo cấu trúc thi tốt nghiệp THPT (biên soạn: thầy Lâm Thế Phong, THPT An Thới)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong thí nghiệm tạo sóng mặt nước, O là nguồn sóng, C là miếng xốp nhỏ nằm trên mặt nước. Đường thẳng OC được gọi là
+*A. phương truyền sóng.
+B. phương dao động của phần tử nước.
+C. bước sóng.
+D. biên độ sóng.
+
+Câu 2. Trong thí nghiệm dùng kênh tạo sóng, nguồn sóng là
+*A. vật tạo sóng dao động lên xuống trên mặt nước.
+B. miếng xốp nhỏ nổi trên mặt nước.
+C. tấm chống phản xạ.
+D. thành kênh chứa nước.
+
+Câu 3. Đơn vị của chu kì sóng là
+*A. giây (s).
+B. héc (Hz).
+C. mét (m).
+D. mét trên giây (m/s).
+
+Câu 4. Đồ thị li độ u theo vị trí x của một sóng hình sin cho biết
+*A. li độ của các phần tử ở các vị trí khác nhau tại cùng một thời điểm.
+B. li độ của một phần tử tại các thời điểm khác nhau.
+C. tốc độ truyền sóng tại các thời điểm khác nhau.
+D. năng lượng của sóng tại các vị trí khác nhau.
+
+Câu 5. Trên đồ thị u – x của một sóng hình sin, khoảng cách giữa hai đỉnh sóng liên tiếp bằng
+*A. một bước sóng.
+B. hai lần biên độ.
+C. một nửa bước sóng.
+D. tốc độ truyền sóng.
+
+Câu 6. Gọi λ là bước sóng, f là tần số sóng. Tốc độ truyền sóng là
+*A. v = λf.
+B. $v = \dfrac{\lambda}{f}$.
+C. $v = \dfrac{f}{\lambda}$.
+D. $v = \dfrac{1}{\lambda f}$.
+
+Câu 7. Đơn vị của cường độ sóng trong hệ SI là
+*A. W/m².
+B. W.
+C. J.
+D. W.m².
+
+Câu 8. Phát biểu nào sau đây về tốc độ truyền sóng cơ là đúng?
+*A. Tốc độ truyền sóng chỉ phụ thuộc vào tính chất của môi trường truyền sóng.
+B. Tốc độ truyền sóng tăng khi tần số của nguồn tăng.
+C. Tốc độ truyền sóng tăng khi biên độ của nguồn tăng.
+D. Tốc độ truyền sóng bằng tốc độ dao động của phần tử môi trường.
+
+Câu 9. Một sóng có tần số 30 Hz truyền với tốc độ 1,5 m/s. Bước sóng là
+*A. 5 cm.
+B. 45 cm.
+C. 20 cm.
+D. 2 cm.
+
+Câu 10. Một sóng có bước sóng 40 cm và tần số 12 Hz. Tốc độ truyền sóng là
+*A. 4,8 m/s.
+B. 0,3 m/s.
+C. 30 m/s.
+D. 3,33 m/s.
+
+Câu 11. Một người quan sát thấy một chiếc phao trên mặt hồ nhô lên cao nhất 6 lần trong 10 s. Chu kì của sóng là
+*A. 2 s.
+B. 1,67 s.
+C. 0,5 s.
+D. 60 s.
+
+Câu 12. Trên đồ thị u – x của một sóng hình sin, khoảng cách giữa 3 đỉnh sóng liên tiếp là 1,2 m. Chu kì sóng là 0,3 s. Tốc độ truyền sóng là
+*A. 2 m/s.
+B. 4 m/s.
+C. 0,18 m/s.
+D. 0,5 m/s.
+
+Câu 13. Hai điểm trên cùng một phương truyền sóng cách nhau $\dfrac{\lambda}{8}$ dao động lệch pha nhau
+*A. $\dfrac{\pi}{4}$.
+B. $\dfrac{\pi}{8}$.
+C. $\dfrac{\pi}{2}$.
+D. $\dfrac{\pi}{16}$.
+
+Câu 14. Trên một phương truyền sóng, hai điểm gần nhau nhất dao động cùng pha cách nhau 0,35 m. Tốc độ truyền sóng là 7 m/s. Tần số sóng là
+*A. 20 Hz.
+B. 10 Hz.
+C. 40 Hz.
+D. 2,45 Hz.
+
+Câu 15. Một tấm thu có diện tích 4 m² đặt vuông góc với phương truyền sóng, tại nơi có cường độ sóng 0,5 W/m². Năng lượng tấm nhận được trong 10 s là
+*A. 20 J.
+B. 0,8 J.
+C. 80 J.
+D. 1,25 J.
+
+Câu 16. Trong cùng một môi trường, nếu tăng tần số của nguồn sóng lên 3 lần thì bước sóng
+*A. giảm 3 lần.
+B. tăng 3 lần.
+C. không đổi.
+D. giảm 9 lần.
+
+Câu 17. Trên màn hình dao động kí, đồ thị li độ theo thời gian của một sóng âm có một chu kì ứng với 4 ô theo phương ngang; mỗi ô ứng với 2 ms. Tần số của sóng âm là
+*A. 125 Hz.
+B. 250 Hz.
+C. 8 Hz.
+D. 500 Hz.
+
+Câu 18. Sóng truyền trên mặt nước với tốc độ v từ nguồn O. Một điểm C cách O một đoạn d bắt đầu dao động sau khi nguồn bắt đầu dao động một khoảng thời gian
+*A. $\dfrac{d}{v}$.
+B. $\dfrac{v}{d}$.
+C. dv.
+D. $\dfrac{d}{2v}$.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một sóng hình sin truyền trên sợi dây với tần số 10 Hz và tốc độ 4 m/s.
+a) Bước sóng là 40 cm. (Đ)
+b) Hai điểm trên dây cách nhau 20 cm dao động ngược pha. (Đ)
+c) Hai điểm trên dây cách nhau 10 cm dao động cùng pha. (S)
+d) Sau 0,5 s, sóng truyền được quãng đường 2 m. (Đ)
+
+Câu 2. Trên mặt hồ, một nguồn tạo sóng thực hiện 20 dao động trong 16 s, tạo ra sóng có đỉnh cao 5 cm so với mặt nước yên lặng; sóng truyền được 9 m trong 6 s.
+a) Chu kì sóng là 0,8 s. (Đ)
+b) Tốc độ truyền sóng là 1,5 m/s. (Đ)
+c) Bước sóng là 1,2 m. (Đ)
+d) Biên độ sóng là 10 cm. (S)
+
+Câu 3. Xét sự tạo thành sóng trên mặt nước.
+a) Dao động truyền được từ phần tử này sang phần tử khác là nhờ lực liên kết giữa các phần tử nước. (Đ)
+b) Miếng xốp nổi trên mặt nước bị sóng đẩy ra xa nguồn. (S)
+c) Sóng truyền tới đâu thì các phần tử nước ở đó bắt đầu dao động. (Đ)
+d) Hai điểm trên cùng phương truyền cách nhau một bước sóng dao động ngược pha. (S)
+
+Câu 4. Một tấm thu có diện tích 0,5 m² đặt vuông góc với phương truyền sóng, tại nơi có cường độ sóng 0,8 W/m².
+a) Năng lượng tấm nhận được trong 1 s là 0,4 J. (Đ)
+b) Năng lượng tấm nhận được trong 5 s là 2 J. (Đ)
+c) Nếu cường độ sóng tăng gấp 3 thì năng lượng tấm nhận được trong 1 s cũng tăng gấp 3. (Đ)
+d) Nếu diện tích tấm giảm một nửa (vẫn vuông góc với phương truyền sóng) thì năng lượng tấm nhận được trong 1 s tăng gấp đôi. (S)
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một sóng có tần số 20 Hz truyền với tốc độ 0,8 m/s. Bước sóng bằng bao nhiêu cm?
+Đáp án: 4
+
+Câu 2. Một người quan sát thấy chiếc phao trên mặt biển nhô lên cao nhất 9 lần trong 20 s. Chu kì sóng bằng bao nhiêu giây?
+Đáp án: 2,5|2.5
+Lời giải: 9 lần nhô lên cao nhất ứng với 8 chu kì: T = 20 : 8 = 2,5 s.
+
+Câu 3. Trên một phương truyền sóng, hai điểm gần nhau nhất dao động lệch pha $\dfrac{2\pi}{3}$ cách nhau 8 cm. Sóng có tần số 25 Hz. Tốc độ truyền sóng bằng bao nhiêu m/s?
+Đáp án: 6
+Lời giải: d = λ/3 ⇒ λ = 24 cm; v = λf = 6 m/s.
+
+Câu 4. Trong 6 s, sóng truyền năng lượng 36 J qua một diện tích 1,2 m² vuông góc với phương truyền sóng. Cường độ sóng bằng bao nhiêu W/m²?
+Đáp án: 5
+
+Câu 5. Một sóng truyền được 7,2 m trong 2 s. Chu kì sóng là 0,25 s. Bước sóng bằng bao nhiêu mét?
+Đáp án: 0,9|0.9
+
+Câu 6. Trên màn hình dao động kí, đồ thị li độ theo thời gian của một sóng âm có một chu kì ứng với 5 ô theo phương ngang; mỗi ô ứng với 0,5 ms. Tần số của sóng âm bằng bao nhiêu héc?
+Đáp án: 400
