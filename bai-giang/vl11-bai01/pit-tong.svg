@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+  </defs>
+  <!-- xi lanh -->
+  <line x1="296" y1="25" x2="296" y2="270" stroke="#475569" stroke-width="6"/>
+  <line x1="424" y1="25" x2="424" y2="270" stroke="#475569" stroke-width="6"/>
+  <!-- pit-tông ở vị trí cao nhất (đặc) và thấp nhất (nét đứt) -->
+  <rect x="300" y="40" width="120" height="40" rx="4" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+  <rect x="300" y="200" width="120" height="40" rx="4" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 5"/>
+  <!-- tay biên và trục khuỷu -->
+  <line x1="360" y1="70" x2="392" y2="318" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="360" cy="340" r="45" fill="none" stroke="#334155" stroke-width="3"/>
+  <circle cx="360" cy="340" r="6" fill="#334155"/>
+  <circle cx="392" cy="318" r="6" fill="#334155"/>
+  <!-- vị trí giữa O -->
+  <line x1="250" y1="140" x2="470" y2="140" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="482" y="146" font-size="18" font-weight="700" fill="#16a34a">O</text>
+  <!-- L = 16 cm -->
+  <line x1="530" y1="44" x2="530" y2="196" stroke="#dc2626" stroke-width="2.5" marker-start="url(#d)" marker-end="url(#d)"/>
+  <line x1="424" y1="40" x2="545" y2="40" stroke="#dc2626" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="424" y1="200" x2="545" y2="200" stroke="#dc2626" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="545" y="125" font-size="20" font-weight="700" fill="#dc2626">L = 16 cm</text>
+  <!-- A = 8 cm -->
+  <line x1="250" y1="44" x2="250" y2="136" stroke="#7c3aed" stroke-width="2.5" marker-start="url(#v)" marker-end="url(#v)"/>
+  <text x="238" y="96" text-anchor="end" font-size="20" font-weight="700" fill="#7c3aed">A = L/2 = 8 cm</text>
+  <!-- tên các bộ phận -->
+  <text x="545" y="270" font-size="17" fill="#0f172a">pit-tông (piston)</text>
+  <text x="545" y="300" font-size="17" fill="#0f172a">xi lanh (cylinder)</text>
+  <text x="545" y="330" font-size="17" fill="#0f172a">trục khuỷu (crankshaft)</text>
+  <text x="240" y="300" text-anchor="end" font-size="17" fill="#475569">mặt pit-tông chạy</text>
+  <text x="240" y="324" text-anchor="end" font-size="17" fill="#475569">giữa hai vị trí biên</text>
+</svg>

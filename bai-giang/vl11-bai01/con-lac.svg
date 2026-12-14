@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+  </defs>
+  <!-- a) Con lắc lò xo -->
+  <rect x="120" y="30" width="200" height="14" fill="#94a3b8"/>
+  <polyline points="220,44 220,60 196,70 244,84 196,98 244,112 196,126 244,140 196,154 244,168 220,178 220,190" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <rect x="195" y="190" width="50" height="50" rx="6" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+  <text x="220" y="222" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">m</text>
+  <line x1="110" y1="215" x2="190" y2="215" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="105" y="210" text-anchor="end" font-size="17" fill="#16a34a">O</text>
+  <line x1="275" y1="160" x2="275" y2="270" stroke="#dc2626" stroke-width="3" marker-start="url(#mt)" marker-end="url(#mt)"/>
+  <text x="220" y="320" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">a) Con lắc lò xo</text>
+  <text x="220" y="348" text-anchor="middle" font-size="17" fill="#475569">(spring pendulum)</text>
+  <!-- b) Con lắc đơn -->
+  <rect x="480" y="30" width="200" height="14" fill="#94a3b8"/>
+  <line x1="580" y1="44" x2="580" y2="250" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="580" y1="44" x2="650" y2="230" stroke="#0f172a" stroke-width="2.5"/>
+  <circle cx="650" cy="230" r="18" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+  <path d="M507.4,267.5 A235,235 0 0 0 652.6,267.5" fill="none" stroke="#dc2626" stroke-width="3" marker-start="url(#mt)" marker-end="url(#mt)"/>
+  <text x="572" y="262" text-anchor="end" font-size="17" fill="#16a34a">O</text>
+  <text x="580" y="320" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">b) Con lắc đơn</text>
+  <text x="580" y="348" text-anchor="middle" font-size="17" fill="#475569">(simple pendulum)</text>
+  <text x="400" y="388" text-anchor="middle" font-size="17" fill="#16a34a">O: vị trí cân bằng (equilibrium position)</text>
+</svg>

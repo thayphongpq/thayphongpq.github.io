@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="380" fill="#ffffff"/>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+    <marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+  </defs>
+  <!-- trục -->
+  <line x1="80" y1="190" x2="700" y2="190" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="80" y1="350" x2="80" y2="30" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <text x="708" y="196" font-size="20" font-style="italic" fill="#0f172a">t</text>
+  <text x="92" y="38" font-size="20" font-style="italic" fill="#0f172a">x</text>
+  <text x="70" y="210" text-anchor="end" font-size="18" fill="#0f172a">O</text>
+  <!-- +A, -A -->
+  <line x1="80" y1="70" x2="640" y2="70" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <line x1="80" y1="310" x2="640" y2="310" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="70" y="76" text-anchor="end" font-size="18" fill="#dc2626">+A</text>
+  <text x="70" y="316" text-anchor="end" font-size="18" fill="#dc2626">−A</text>
+  <!-- đường hình sin (hai dao động toàn phần) -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="3.5" points="80,310 97.5,300.9 115,274.9 132.5,235.9 150,190 167.5,144.1 185,105.1 202.5,79.1 220,70 237.5,79.1 255,105.1 272.5,144.1 290,190 307.5,235.9 325,274.9 342.5,300.9 360,310 377.5,300.9 395,274.9 412.5,235.9 430,190 447.5,144.1 465,105.1 482.5,79.1 500,70 517.5,79.1 535,105.1 552.5,144.1 570,190 587.5,235.9 605,274.9 622.5,300.9 640,310"/>
+  <!-- biên độ A -->
+  <line x1="220" y1="186" x2="220" y2="74" stroke="#dc2626" stroke-width="2.5" marker-end="url(#d)"/>
+  <text x="230" y="140" font-size="19" font-weight="700" fill="#dc2626">A</text>
+  <!-- chu kì T -->
+  <line x1="84" y1="340" x2="356" y2="340" stroke="#7c3aed" stroke-width="2" marker-start="url(#d)" marker-end="url(#d)"/>
+  <text x="220" y="368" text-anchor="middle" font-size="18" fill="#7c3aed">T (một dao động toàn phần)</text>
+  <line x1="364" y1="340" x2="636" y2="340" stroke="#7c3aed" stroke-width="2" marker-start="url(#d)" marker-end="url(#d)"/>
+  <text x="500" y="368" text-anchor="middle" font-size="18" fill="#7c3aed">T (one complete oscillation)</text>
+  <text x="660" y="120" font-size="17" fill="#2563eb">hình sin</text>
+  <text x="660" y="144" font-size="17" fill="#2563eb">(sinusoidal)</text>
+</svg>
