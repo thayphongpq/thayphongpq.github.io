@@ -1,0 +1,161 @@
+VẬT LÍ 11 - CHƯƠNG I. DAO ĐỘNG - BÀI 7. BÀI TẬP VỀ SỰ CHUYỂN HOÁ NĂNG LƯỢNG TRONG DAO ĐỘNG ĐIỀU HOÀ - ĐỀ 1
+Đề kiểm tra theo cấu trúc thi tốt nghiệp THPT (biên soạn: thầy Lâm Thế Phong, THPT An Thới)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Một con lắc đơn gồm vật khối lượng m treo vào sợi dây dài l tại nơi có gia tốc trọng trường g. Chọn mốc thế năng ở vị trí cân bằng. Khi dây treo lệch góc α so với phương thẳng đứng, thế năng của con lắc là
+*A. $mgl(1 - \cos\alpha)$.
+B. $mgl\cos\alpha$.
+C. $mgl\alpha$.
+D. $mgl(1 + \cos\alpha)$.
+
+Câu 2. Một con lắc đơn gồm vật khối lượng m, dây dài l, dao động điều hoà tại nơi có gia tốc trọng trường g với biên độ góc nhỏ. Chọn mốc thế năng ở vị trí cân bằng. Khi li độ góc là α (tính theo rad) thì thế năng của con lắc xấp xỉ bằng
+A. $mgl\alpha$.
+*B. $\dfrac{1}{2}mgl\alpha^2$.
+C. $mgl\alpha^2$.
+D. $\dfrac{1}{2}mg\alpha$.
+
+Câu 3. Một con lắc đơn dao động điều hoà với biên độ góc nhỏ. Chọn mốc thế năng ở vị trí cân bằng. Tại vị trí biên,
+*A. động năng bằng 0, thế năng cực đại.
+B. động năng cực đại, thế năng bằng 0.
+C. động năng và thế năng đều cực đại.
+D. động năng bằng thế năng.
+
+Câu 4. Một vật dao động điều hoà với biên độ A. Chọn mốc thế năng ở vị trí cân bằng. Ở li độ x, tỉ số giữa thế năng và cơ năng của vật là
+*A. $\dfrac{x^2}{A^2}$.
+B. $\dfrac{x}{A}$.
+C. $\dfrac{A - x}{A}$.
+D. $\dfrac{A^2}{x^2}$.
+
+Câu 5. Một con lắc lò xo có độ cứng k dao động điều hoà với biên độ A. Chọn mốc thế năng ở vị trí cân bằng. Động năng của vật ở li độ x là
+*A. $\dfrac{1}{2}k(A^2 - x^2)$.
+B. $\dfrac{1}{2}k(A - x)^2$.
+C. $\dfrac{1}{2}kx^2$.
+D. $\dfrac{1}{2}kA^2$.
+
+Câu 6. Một vật khối lượng m dao động điều hoà với tần số góc ω và biên độ A. Chọn mốc thế năng ở vị trí cân bằng. Khi vật có tốc độ v thì thế năng của vật là
+*A. $\dfrac{1}{2}m(\omega^2A^2 - v^2)$.
+B. $\dfrac{1}{2}mv^2$.
+C. $\dfrac{1}{2}m\omega^2A^2$.
+D. $\dfrac{1}{2}m(v^2 - \omega^2A^2)$.
+
+Câu 7. Một vật dao động điều hoà với biên độ A. Chọn mốc thế năng ở vị trí cân bằng. Khi vật có li độ $x = \dfrac{A}{3}$ thì tỉ số giữa động năng và thế năng của vật là
+*A. 8.
+B. 3.
+C. 9.
+D. $\dfrac{1}{8}$.
+
+Câu 8. Một con lắc lò xo có độ cứng 50 N/m dao động điều hoà với biên độ 6 cm. Cơ năng của con lắc là
+*A. 0,09 J.
+B. 0,9 J.
+C. 900 J.
+D. 0,18 J.
+
+Câu 9. Một con lắc lò xo có độ cứng 80 N/m dao động điều hoà với biên độ 5 cm. Chọn mốc thế năng ở vị trí cân bằng. Khi vật có li độ 3 cm thì động năng của vật là
+*A. 0,064 J.
+B. 0,036 J.
+C. 0,1 J.
+D. 0,028 J.
+
+Câu 10. Một con lắc đơn gồm vật khối lượng 0,1 kg, dây dài 1 m, dao động điều hoà tại nơi có g = 10 m/s² với biên độ góc 0,1 rad. Chọn mốc thế năng ở vị trí cân bằng. Cơ năng của con lắc xấp xỉ bằng
+*A. 5 mJ.
+B. 10 mJ.
+C. 0,5 mJ.
+D. 50 mJ.
+
+Câu 11. Một con lắc đơn dao động điều hoà với biên độ góc α₀ nhỏ. Chọn mốc thế năng ở vị trí cân bằng. Khi li độ góc bằng $\dfrac{\alpha_0}{3}$ thì tỉ số giữa thế năng và cơ năng của con lắc là
+*A. $\dfrac{1}{9}$.
+B. $\dfrac{1}{3}$.
+C. $\dfrac{8}{9}$.
+D. $\dfrac{1}{\sqrt{3}}$.
+
+Câu 12. Một vật khối lượng 0,5 kg dao động điều hoà với tần số góc 4 rad/s và biên độ 10 cm. Chọn mốc thế năng ở vị trí cân bằng. Khi vật có tốc độ 0,2 m/s thì thế năng của vật là
+*A. 0,03 J.
+B. 0,04 J.
+C. 0,01 J.
+D. 0,07 J.
+
+Câu 13. Đồ thị thế năng và động năng theo li độ x của một con lắc lò xo có độ cứng 40 N/m là hai parabol cắt nhau tại x = ±5 cm. Cơ năng của con lắc là
+*A. 0,1 J.
+B. 0,05 J.
+C. 0,2 J.
+D. 1 J.
+
+Câu 14. Một vật dao động điều hoà với biên độ A. Chọn mốc thế năng ở vị trí cân bằng. Động năng của vật bằng 24 lần thế năng khi vật có li độ
+*A. $x = \pm\dfrac{A}{5}$.
+B. $x = \pm\dfrac{A}{24}$.
+C. $x = \pm\dfrac{A}{\sqrt{24}}$.
+D. $x = \pm\dfrac{A}{25}$.
+
+Câu 15. Trong máy đo địa chấn đơn giản, hệ gồm lò xo và vật nặng có gắn bút ghi. Tần số dao động riêng của hệ được chọn nhỏ hơn rất nhiều tần số của sóng địa chấn để
+*A. tránh xảy ra cộng hưởng làm bản ghi bị sai lệch.
+B. hệ dao động với biên độ lớn nhất.
+C. hệ dao động tắt dần thật nhanh.
+D. bút ghi đứng yên khi có động đất.
+
+Câu 16. Đồ thị gia tốc theo li độ của một vật dao động điều hoà là một đoạn thẳng đi qua gốc toạ độ; khi li độ bằng 5 cm thì gia tốc bằng −2 m/s². Lấy π² = 10. Tần số dao động của vật là
+*A. 1 Hz.
+B. 2 Hz.
+C. 0,5 Hz.
+D. 40 Hz.
+
+Câu 17. Trong một chu kì dao động điều hoà, số lần động năng bằng thế năng là
+*A. 4.
+B. 2.
+C. 1.
+D. 8.
+
+Câu 18. Khi vật của con lắc lò xo đi từ vị trí biên về vị trí cân bằng thì
+*A. thế năng chuyển hoá thành động năng.
+B. động năng chuyển hoá thành thế năng.
+C. cơ năng tăng dần.
+D. động năng và thế năng cùng giảm.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một con lắc lò xo gồm vật khối lượng 0,15 kg và lò xo độ cứng 60 N/m dao động điều hoà với biên độ 4 cm. Chọn mốc thế năng ở vị trí cân bằng.
+a) Cơ năng của con lắc là 0,048 J. (Đ)
+b) Khi vật có li độ 1 cm, thế năng của con lắc là 0,003 J. (Đ)
+c) Khi vật có li độ 1 cm, động năng của vật là 0,045 J. (Đ)
+d) Tốc độ cực đại của vật là 0,4 m/s. (S)
+Lời giải: ω = √(60/0,15) = 20 rad/s; vmax = ωA = 0,8 m/s.
+
+Câu 2. Một con lắc đơn gồm vật khối lượng 0,2 kg, dây dài 0,8 m, dao động điều hoà tại nơi có g = 10 m/s² với biên độ góc 0,15 rad. Chọn mốc thế năng ở vị trí cân bằng.
+a) Cơ năng của con lắc xấp xỉ bằng 0,018 J. (Đ)
+b) Tại vị trí cân bằng, thế năng của con lắc cực đại. (S)
+c) Khi li độ góc bằng 0,05 rad, thế năng của con lắc xấp xỉ bằng 0,002 J. (Đ)
+d) Khi li độ góc bằng 0,05 rad, động năng của vật xấp xỉ bằng 0,016 J. (Đ)
+
+Câu 3. Một vật khối lượng 0,25 kg dao động điều hoà với tần số góc 10 rad/s và biên độ 8 cm. Chọn mốc thế năng ở vị trí cân bằng.
+a) Cơ năng của vật là 0,08 J. (Đ)
+b) Khi vật có tốc độ 0,6 m/s, động năng của vật là 0,045 J. (Đ)
+c) Khi vật có tốc độ 0,6 m/s, thế năng của vật là 0,035 J. (Đ)
+d) Khi vật có tốc độ 0,6 m/s, độ lớn li độ của vật là 6 cm. (S)
+Lời giải: v² = ω²(A² − x²) ⇒ x² = 0,0064 − 0,0036 = 0,0028 ⇒ |x| ≈ 5,3 cm.
+
+Câu 4. Xét một con lắc lò xo dao động điều hoà, mốc thế năng ở vị trí cân bằng.
+a) Đồ thị thế năng theo li độ là một parabol. (Đ)
+b) Cơ năng của con lắc biến đổi tuần hoàn theo thời gian. (S)
+c) Động năng và thế năng biến đổi tuần hoàn với chu kì bằng một nửa chu kì dao động. (Đ)
+d) Khi độ lớn li độ tăng gấp đôi thì thế năng tăng gấp 4 lần. (Đ)
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một con lắc lò xo có độ cứng 25 N/m dao động điều hoà với biên độ 8 cm. Cơ năng của con lắc bằng bao nhiêu mJ?
+Đáp án: 80
+
+Câu 2. Một vật dao động điều hoà với biên độ 10 cm. Chọn mốc thế năng ở vị trí cân bằng. Khi động năng của vật bằng 64% cơ năng thì độ lớn li độ của vật bằng bao nhiêu cm?
+Đáp án: 6
+Lời giải: Wt = 36% W ⇒ |x| = 0,6A = 6 cm.
+
+Câu 3. Một con lắc đơn gồm vật khối lượng 0,1 kg, dây dài 1,2 m, dao động điều hoà tại nơi có g = 10 m/s² với biên độ góc 0,2 rad. Chọn mốc thế năng ở vị trí cân bằng. Cơ năng của con lắc xấp xỉ bằng bao nhiêu mJ?
+Đáp án: 24
+
+Câu 4. Một vật khối lượng 0,1 kg dao động điều hoà với tần số góc 5 rad/s và biên độ 12 cm. Chọn mốc thế năng ở vị trí cân bằng. Khi vật có tốc độ 0,3 m/s thì thế năng của vật bằng bao nhiêu mJ?
+Đáp án: 13,5|13.5
+Lời giải: Wt = ½.0,1.(25.0,0144 − 0,09) = 0,0135 J.
+
+Câu 5. Đồ thị thế năng và động năng theo li độ của một con lắc lò xo cắt nhau tại x = ±3 cm. Cơ năng của con lắc là 0,063 J. Độ cứng của lò xo bằng bao nhiêu N/m?
+Đáp án: 70
+Lời giải: Tại giao điểm Wđ = Wt nên W = 2.½kx² = kx² ⇒ k = 0,063 : 0,0009 = 70 N/m.
+
+Câu 6. Đồ thị gia tốc theo li độ của một vật dao động điều hoà là một đoạn thẳng đi qua gốc toạ độ; khi li độ bằng 2 cm thì gia tốc bằng −8 m/s². Tần số góc của vật bằng bao nhiêu rad/s?
+Đáp án: 20
