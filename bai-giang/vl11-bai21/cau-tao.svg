@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <line x1="300" y1="20" x2="300" y2="380" stroke="#bbbbbb" stroke-dasharray="6 6"/>
+  <line x1="450" y1="20" x2="450" y2="380" stroke="#bbbbbb" stroke-dasharray="6 6"/>
+  <!-- a) tụ phẳng -->
+  <text x="20" y="40" font-weight="bold">a) Tụ phẳng</text>
+  <rect x="122" y="110" width="56" height="180" fill="#fdebd0" stroke="#d4ac0d" stroke-dasharray="4 3"/>
+  <rect x="106" y="100" width="16" height="200" fill="#aab7b8" stroke="#555"/>
+  <rect x="178" y="100" width="16" height="200" fill="#aab7b8" stroke="#555"/>
+  <line x1="106" y1="200" x2="60" y2="200" stroke="#333" stroke-width="3"/>
+  <line x1="194" y1="200" x2="240" y2="200" stroke="#333" stroke-width="3"/>
+  <circle cx="60" cy="200" r="5" fill="#333"/><circle cx="240" cy="200" r="5" fill="#333"/>
+  <line x1="114" y1="320" x2="114" y2="304" stroke="#555"/>
+  <line x1="186" y1="320" x2="186" y2="304" stroke="#555"/>
+  <line x1="114" y1="320" x2="186" y2="320" stroke="#555"/>
+  <text x="150" y="342" text-anchor="middle">bản tụ</text>
+  <text x="150" y="364" text-anchor="middle">plate</text>
+  <line x1="150" y1="90" x2="150" y2="112" stroke="#b7950b"/>
+  <text x="150" y="68" text-anchor="middle" fill="#9a7d0a">điện môi</text>
+  <text x="150" y="86" text-anchor="middle" fill="#9a7d0a" font-size="16">dielectric</text>
+  <!-- b) kí hiệu -->
+  <text x="320" y="40" font-weight="bold">b) Kí hiệu</text>
+  <line x1="320" y1="190" x2="367" y2="190" stroke="#333" stroke-width="3"/>
+  <line x1="367" y1="160" x2="367" y2="220" stroke="#333" stroke-width="5"/>
+  <line x1="383" y1="160" x2="383" y2="220" stroke="#333" stroke-width="5"/>
+  <line x1="383" y1="190" x2="430" y2="190" stroke="#333" stroke-width="3"/>
+  <text x="375" y="148" text-anchor="middle" font-weight="bold">C</text>
+  <text x="375" y="260" text-anchor="middle" font-size="16">symbol</text>
+  <!-- c) tích điện -->
+  <text x="470" y="40" font-weight="bold">c) Tích điện · Charging</text>
+  <!-- tụ: điện tích nằm ở mặt trong hai bản -->
+  <line x1="600" y1="80" x2="600" y2="170" stroke="#333" stroke-width="5"/>
+  <line x1="660" y1="80" x2="660" y2="170" stroke="#333" stroke-width="5"/>
+  <text x="606" y="102" fill="#c0392b" font-weight="bold">+</text>
+  <text x="606" y="132" fill="#c0392b" font-weight="bold">+</text>
+  <text x="606" y="162" fill="#c0392b" font-weight="bold">+</text>
+  <text x="642" y="102" fill="#1f4e9a" font-weight="bold">−</text>
+  <text x="642" y="132" fill="#1f4e9a" font-weight="bold">−</text>
+  <text x="642" y="162" fill="#1f4e9a" font-weight="bold">−</text>
+  <text x="590" y="70" text-anchor="end" fill="#c0392b" font-weight="bold">+Q</text>
+  <text x="670" y="70" fill="#1f4e9a" font-weight="bold">−Q</text>
+  <!-- dây -->
+  <polyline points="600,125 510,125 510,290 607,290" fill="none" stroke="#333" stroke-width="3"/>
+  <polyline points="660,125 750,125 750,290 637,290" fill="none" stroke="#333" stroke-width="3"/>
+  <!-- nguồn: vạch dài = cực dương -->
+  <line x1="607" y1="260" x2="607" y2="320" stroke="#333" stroke-width="3"/>
+  <line x1="637" y1="275" x2="637" y2="305" stroke="#333" stroke-width="8"/>
+  <text x="586" y="252" fill="#c0392b" font-weight="bold">+</text>
+  <text x="648" y="268" fill="#1f4e9a" font-weight="bold">−</text>
+  <text x="622" y="350" text-anchor="middle">nguồn · source</text>
+  <!-- chiều electron dịch chuyển -->
+  <line x1="530" y1="190" x2="530" y2="250" stroke="#c0392b" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="730" y1="250" x2="730" y2="190" stroke="#c0392b" stroke-width="3" marker-end="url(#m)"/>
+  <text x="545" y="225" font-size="16" fill="#c0392b">e<tspan dy="-7" font-size="14">−</tspan></text>
+  <text x="698" y="225" font-size="16" fill="#c0392b">e<tspan dy="-7" font-size="14">−</tspan></text>
+  <text x="20" y="392" font-size="16" fill="#444">Bản nối cực dương tích điện +Q, bản nối cực âm tích điện −Q (cùng độ lớn).</text>
+</svg>

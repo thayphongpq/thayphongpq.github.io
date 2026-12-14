@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+  <text x="20.0" y="40.0" font-weight="bold">a)</text>
+  <line x1="200.0" y1="180.0" x2="250.0" y2="180.0" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="200.0" cy="180.0" r="3.5" fill="#222"/>
+  <line x1="182.4" y1="222.4" x2="217.8" y2="257.8" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="182.4" cy="222.4" r="3.5" fill="#222"/>
+  <line x1="140.0" y1="240.0" x2="140.0" y2="290.0" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="140.0" cy="240.0" r="3.5" fill="#222"/>
+  <line x1="97.6" y1="222.4" x2="62.2" y2="257.8" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="97.6" cy="222.4" r="3.5" fill="#222"/>
+  <line x1="80.0" y1="180.0" x2="30.0" y2="180.0" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="80.0" cy="180.0" r="3.5" fill="#222"/>
+  <line x1="97.6" y1="137.6" x2="62.2" y2="102.2" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="97.6" cy="137.6" r="3.5" fill="#222"/>
+  <line x1="140.0" y1="120.0" x2="140.0" y2="70.0" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="140.0" cy="120.0" r="3.5" fill="#222"/>
+  <line x1="182.4" y1="137.6" x2="217.8" y2="102.2" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="182.4" cy="137.6" r="3.5" fill="#222"/>
+  <circle cx="140.0" cy="180.0" r="18" fill="#f1948a" stroke="#922b21"/><text x="140.0" y="187.0" text-anchor="middle" font-weight="bold">+</text>
+  <text x="140.0" y="330.0" font-size="16" text-anchor="middle">Q &gt; 0: E⃗ hướng ra</text>
+  <text x="140.0" y="352.0" fill="#444" font-size="16" text-anchor="middle">E⃗ points away</text>
+  <text x="290.0" y="40.0" font-weight="bold">b)</text>
+  <line x1="480.0" y1="180.0" x2="442.0" y2="180.0" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="480.0" cy="180.0" r="3.5" fill="#222"/>
+  <line x1="456.6" y1="236.6" x2="429.7" y2="209.7" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="456.6" cy="236.6" r="3.5" fill="#222"/>
+  <line x1="400.0" y1="260.0" x2="400.0" y2="222.0" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="400.0" cy="260.0" r="3.5" fill="#222"/>
+  <line x1="343.4" y1="236.6" x2="370.3" y2="209.7" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="343.4" cy="236.6" r="3.5" fill="#222"/>
+  <line x1="320.0" y1="180.0" x2="358.0" y2="180.0" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="320.0" cy="180.0" r="3.5" fill="#222"/>
+  <line x1="343.4" y1="123.4" x2="370.3" y2="150.3" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="343.4" cy="123.4" r="3.5" fill="#222"/>
+  <line x1="400.0" y1="100.0" x2="400.0" y2="138.0" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="400.0" cy="100.0" r="3.5" fill="#222"/>
+  <line x1="456.6" y1="123.4" x2="429.7" y2="150.3" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <circle cx="456.6" cy="123.4" r="3.5" fill="#222"/>
+  <circle cx="400.0" cy="180.0" r="18" fill="#85c1e9" stroke="#1b4f72"/><text x="400.0" y="187.0" text-anchor="middle" font-weight="bold">−</text>
+  <text x="400.0" y="330.0" font-size="16" text-anchor="middle">Q &lt; 0: E⃗ hướng vào</text>
+  <text x="400.0" y="352.0" fill="#444" font-size="16" text-anchor="middle">E⃗ points inwards</text>
+  <line x1="530" y1="20" x2="530" y2="360" stroke="#dddddd"/>
+  <text x="550.0" y="40.0" font-weight="bold">c)</text>
+  <line x1="560.0" y1="80.0" x2="760.0" y2="80.0" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <text x="740.0" y="66.0" fill="#c0392b" text-anchor="middle">E⃗</text>
+  <circle cx="600.0" cy="170.0" r="14" fill="#f1948a" stroke="#922b21"/><text x="600.0" y="177.0" text-anchor="middle" font-weight="bold">+</text>
+  <line x1="616.0" y1="170.0" x2="726.0" y2="170.0" stroke="#2e86c1" stroke-width="4" marker-end="url(#b)"/>
+  <text x="672.0" y="154.0" fill="#2e86c1" text-anchor="middle">F⃗</text>
+  <text x="600.0" y="206.0" font-size="16" text-anchor="middle">q &gt; 0</text>
+  <circle cx="720.0" cy="270.0" r="14" fill="#85c1e9" stroke="#1b4f72"/><text x="720.0" y="277.0" text-anchor="middle" font-weight="bold">−</text>
+  <line x1="704.0" y1="270.0" x2="594.0" y2="270.0" stroke="#2e86c1" stroke-width="4" marker-end="url(#b)"/>
+  <text x="648.0" y="254.0" fill="#2e86c1" text-anchor="middle">F⃗</text>
+  <text x="720.0" y="306.0" font-size="16" text-anchor="middle">q &lt; 0</text>
+  <text x="660.0" y="345.0" font-weight="bold" text-anchor="middle">F⃗ = qE⃗</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e9a"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  </defs>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e74c3c"/><stop offset="1" stop-color="#3498db"/></linearGradient></defs>
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <!-- field lines: + (top) to − (bottom) -->
+  <g stroke="#5d8fd0" stroke-width="1.6" fill="none" marker-mid="url(#b)">
+    <path d="M90,62 L90,200 L90,340"/><path d="M170,62 L170,200 L170,340"/><path d="M250,62 L250,200 L250,340"/>
+    <path d="M330,62 L330,200 L330,340"/><path d="M410,62 L410,200 L410,340"/><path d="M490,62 L490,200 L490,340"/>
+  </g>
+  <rect x="60" y="50" width="460" height="12" fill="#f5b7b1" stroke="#922b21" stroke-width="2"/>
+  <rect x="60" y="340" width="460" height="12" fill="#aed6f1" stroke="#1b4f72" stroke-width="2"/>
+  <g fill="#c0392b" font-weight="bold" font-size="22" text-anchor="middle"><text x="90" y="44">+</text><text x="130" y="44">+</text><text x="170" y="44">+</text><text x="210" y="44">+</text><text x="250" y="44">+</text><text x="290" y="44">+</text><text x="330" y="44">+</text><text x="370" y="44">+</text><text x="410" y="44">+</text><text x="450" y="44">+</text><text x="490" y="44">+</text></g>
+  <g fill="#1f4e9a" font-weight="bold" font-size="22" text-anchor="middle"><text x="90" y="376">−</text><text x="130" y="376">−</text><text x="170" y="376">−</text><text x="210" y="376">−</text><text x="250" y="376">−</text><text x="290" y="376">−</text><text x="330" y="376">−</text><text x="370" y="376">−</text><text x="410" y="376">−</text><text x="450" y="376">−</text><text x="490" y="376">−</text></g>
+  <!-- projections on the field line x = 330 -->
+  <line x1="130" y1="130" x2="450" y2="270" stroke="#aaaaaa" stroke-width="1.5" stroke-dasharray="3 5"/>
+  <line x1="130" y1="130" x2="330" y2="130" stroke="#777777" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <line x1="450" y1="270" x2="330" y2="270" stroke="#777777" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <circle cx="130" cy="130" r="6" fill="#333"/><text x="106" y="124" font-weight="bold">M</text>
+  <circle cx="450" cy="270" r="6" fill="#333"/><text x="460" y="266" font-weight="bold">N</text>
+  <circle cx="330" cy="130" r="6" fill="#c0392b"/><text x="338" y="122" font-weight="bold" fill="#c0392b">M’</text>
+  <circle cx="330" cy="270" r="6" fill="#c0392b"/><text x="338" y="294" font-weight="bold" fill="#c0392b">N’</text>
+  <line x1="372" y1="133" x2="372" y2="267" stroke="#333" stroke-width="2" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="380" y="207" font-weight="bold">d</text>
+  <!-- E -->
+  <line x1="575" y1="90" x2="575" y2="300" stroke="#1f4e9a" stroke-width="4" marker-end="url(#b)"/>
+  <text x="586" y="200" fill="#1f4e9a" font-weight="bold">E⃗</text>
+  <!-- potential scale -->
+  <rect x="640" y="56" width="20" height="290" fill="url(#g)" stroke="#555"/>
+  <text x="670" y="70" font-size="16">V lớn · high</text>
+  <text x="670" y="196" font-size="16">V giảm</text>
+  <text x="670" y="216" font-size="16">decreases</text>
+  <text x="670" y="350" font-size="16">V nhỏ · low</text>
+  <text x="20" y="408" font-size="16" fill="#444">d = M’N’: đo dọc theo đường sức · measured along a field line</text>
+</svg>

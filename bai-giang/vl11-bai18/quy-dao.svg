@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e9a"/></marker>
+    <marker id="bm" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e9a"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+    <marker id="vr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="vb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e9a"/></marker>
+    <marker id="vk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+
+<line x1="400" y1="20" x2="400" y2="360" stroke="#bbbbbb" stroke-dasharray="6 6"/>
+<text x="20" y="34" font-weight="bold">a) Electron</text>
+<rect x="80" y="62" width="260" height="10" fill="#f5b7b1" stroke="#922b21" stroke-width="2"/>
+<rect x="80" y="298" width="260" height="10" fill="#aed6f1" stroke="#1b4f72" stroke-width="2"/>
+<text x="100" y="56" text-anchor="middle" fill="#c0392b" font-weight="bold" font-size="20">+</text>
+<text x="100" y="332" text-anchor="middle" fill="#1f4e9a" font-weight="bold" font-size="20">−</text>
+<text x="144" y="56" text-anchor="middle" fill="#c0392b" font-weight="bold" font-size="20">+</text>
+<text x="144" y="332" text-anchor="middle" fill="#1f4e9a" font-weight="bold" font-size="20">−</text>
+<text x="188" y="56" text-anchor="middle" fill="#c0392b" font-weight="bold" font-size="20">+</text>
+<text x="188" y="332" text-anchor="middle" fill="#1f4e9a" font-weight="bold" font-size="20">−</text>
+<text x="232" y="56" text-anchor="middle" fill="#c0392b" font-weight="bold" font-size="20">+</text>
+<text x="232" y="332" text-anchor="middle" fill="#1f4e9a" font-weight="bold" font-size="20">−</text>
+<text x="276" y="56" text-anchor="middle" fill="#c0392b" font-weight="bold" font-size="20">+</text>
+<text x="276" y="332" text-anchor="middle" fill="#1f4e9a" font-weight="bold" font-size="20">−</text>
+<text x="320" y="56" text-anchor="middle" fill="#c0392b" font-weight="bold" font-size="20">+</text>
+<text x="320" y="332" text-anchor="middle" fill="#1f4e9a" font-weight="bold" font-size="20">−</text>
+<path d="M110,74 L110,250 L110,296" stroke="#5d8fd0" stroke-width="1.6" fill="none" marker-mid="url(#bm)"/>
+<path d="M160,74 L160,250 L160,296" stroke="#5d8fd0" stroke-width="1.6" fill="none" marker-mid="url(#bm)"/>
+<path d="M260,74 L260,250 L260,296" stroke="#5d8fd0" stroke-width="1.6" fill="none" marker-mid="url(#bm)"/>
+<path d="M310,74 L310,250 L310,296" stroke="#5d8fd0" stroke-width="1.6" fill="none" marker-mid="url(#bm)"/>
+<path d="M210,74 L210,250 L210,296" stroke="#5d8fd0" stroke-width="1.6" fill="none" marker-mid="url(#bm)"/>
+<text x="324" y="270" fill="#1f4e9a" font-size="18" font-weight="bold">E</text><line x1="324" y1="252.9" x2="336" y2="252.9" stroke="#1f4e9a" stroke-width="1.6" marker-end="url(#vb)"/>
+<line x1="80" y1="185" x2="372" y2="185" stroke="#333" stroke-width="1.5" marker-end="url(#k)"/>
+<text x="374" y="206">x</text>
+<line x1="80" y1="185" x2="80" y2="92" stroke="#333" stroke-width="1.5" marker-end="url(#k)"/>
+<text x="62" y="104">y</text>
+<text x="62" y="206">O</text>
+<path d="M80,185 Q210,185 340,115 L377,95" fill="none" stroke="#1e8449" stroke-width="3"/>
+<circle cx="30" cy="185" r="9" fill="#85c1e9" stroke="#1b4f72"/><text x="30" y="191" text-anchor="middle" font-weight="bold" font-size="16">−</text>
+<line x1="40" y1="185" x2="76" y2="185" stroke="#c0392b" stroke-width="3" marker-end="url(#m)"/>
+<text x="36" y="170" fill="#c0392b" font-size="18">v<tspan font-size="14" dy="5">0</tspan></text><line x1="36" y1="152.9" x2="53.1" y2="152.9" stroke="#c0392b" stroke-width="1.6" marker-end="url(#vr)"/>
+<circle cx="236" cy="160" r="9" fill="#85c1e9" stroke="#1b4f72"/><text x="236" y="166" text-anchor="middle" font-weight="bold" font-size="16">−</text>
+<line x1="236" y1="150" x2="236" y2="112" stroke="#c0392b" stroke-width="3.5" marker-end="url(#m)"/>
+<text x="252" y="130" fill="#c0392b" font-size="18">F</text><line x1="252" y1="112.9" x2="264" y2="112.9" stroke="#c0392b" stroke-width="1.6" marker-end="url(#vr)"/>
+<text x="420" y="34" font-weight="bold">b) Ném ngang · horizontal throw</text>
+<rect x="420" y="90" width="30" height="232" fill="#d5dbdb" stroke="#7f8c8d"/>
+<line x1="420" y1="322" x2="785" y2="322" stroke="#555" stroke-width="3"/>
+<line x1="450" y1="90" x2="772" y2="90" stroke="#333" stroke-width="1.5" marker-end="url(#k)"/>
+<text x="768" y="80">x</text>
+<line x1="450" y1="90" x2="450" y2="300" stroke="#333" stroke-width="1.5" stroke-dasharray="0" marker-end="url(#k)"/>
+<text x="458" y="300">y</text>
+<text x="430" y="80">O</text>
+<path d="M450,90 Q580,90 710,300" fill="none" stroke="#1e8449" stroke-width="3"/>
+<line x1="456" y1="90" x2="510" y2="90" stroke="#c0392b" stroke-width="3" marker-end="url(#m)"/>
+<text x="478" y="78" fill="#c0392b" font-size="18">v<tspan font-size="14" dy="5">0</tspan></text><line x1="478" y1="60.9" x2="495.1" y2="60.9" stroke="#c0392b" stroke-width="1.6" marker-end="url(#vr)"/>
+<circle cx="450" cy="90" r="8" fill="#f5b041" stroke="#7e5109"/>
+<circle cx="606" cy="166" r="9" fill="#f5b041" stroke="#7e5109"/>
+<line x1="606" y1="176" x2="606" y2="222" stroke="#c0392b" stroke-width="3.5" marker-end="url(#m)"/>
+<text x="616" y="214" fill="#c0392b" font-size="18">P</text><line x1="616" y1="196.9" x2="628" y2="196.9" stroke="#c0392b" stroke-width="1.6" marker-end="url(#vr)"/>
+<text x="634" y="214" fill="#c0392b">= m</text>
+<text x="666" y="214" fill="#c0392b" font-size="18">g</text><line x1="666" y1="196.9" x2="678" y2="196.9" stroke="#c0392b" stroke-width="1.6" marker-end="url(#vr)"/>
+<text x="400" y="385" text-anchor="middle" font-size="16" fill="#444">Cùng dạng quỹ đạo parabol · the same parabolic path</text>
+</svg>

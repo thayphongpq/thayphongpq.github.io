@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <polygon points="450,270 300,270 450,70" fill="none" stroke="#999" stroke-width="2"/>
+  <path d="M434,270 L434,254 L450,254" fill="none" stroke="#777"/>
+  <line x1="610" y1="270" x2="610" y2="310" stroke="#999" stroke-dasharray="4 4"/><line x1="450" y1="310" x2="610" y2="310" stroke="#999" stroke-dasharray="4 4"/>
+  <line x1="450.0" y1="270.0" x2="610.0" y2="270.0" stroke="#2e86c1" stroke-width="3" marker-end="url(#b)"/>
+  <line x1="450.0" y1="270.0" x2="450.0" y2="310.0" stroke="#2e86c1" stroke-width="3" marker-end="url(#b)"/>
+  <line x1="450.0" y1="270.0" x2="610.0" y2="310.0" stroke="#c0392b" stroke-width="5" marker-end="url(#r)"/>
+  <circle cx="450.0" cy="270.0" r="5" fill="#222"/>
+  <circle cx="300.0" cy="270.0" r="17" fill="#f1948a" stroke="#922b21"/><text x="300.0" y="277.0" text-anchor="middle" font-weight="bold">+</text>
+  <circle cx="450.0" cy="70.0" r="17" fill="#f1948a" stroke="#922b21"/><text x="450.0" y="77.0" text-anchor="middle" font-weight="bold">+</text>
+  <text x="458.0" y="260.0" font-weight="bold">A</text>
+  <text x="274.0" y="277.0" font-weight="bold" text-anchor="end">B</text>
+  <text x="476.0" y="77.0" font-weight="bold">C</text>
+  <text x="300.0" y="312.0" text-anchor="middle">Q₁</text>
+  <text x="424.0" y="77.0" text-anchor="end">Q₂</text>
+  <text x="375.0" y="294.0" fill="#555" font-size="16" text-anchor="middle">3 cm</text>
+  <text x="460.0" y="170.0" fill="#555" font-size="16">4 cm</text>
+  <text x="620.0" y="276.0" fill="#2e86c1">E⃗₁</text>
+  <text x="440.0" y="328.0" fill="#2e86c1" text-anchor="end">E⃗₂</text>
+  <text x="620.0" y="322.0" fill="#c0392b">E⃗</text>
+  <text x="20.0" y="40.0">Q₁ = 4,5·10⁻⁸ C · Q₂ = 2·10⁻⁸ C</text>
+  <text x="20.0" y="388.0" fill="#2e86c1" font-size="16">E₁ = 4,5·10⁵ V/m · E₂ = 1,125·10⁵ V/m (E₁ : E₂ = 4 : 1)</text>
+  <text x="20.0" y="416.0" fill="#c0392b" font-size="16">E = √(E₁² + E₂²) ≈ 4,64·10⁵ V/m</text>
+</svg>

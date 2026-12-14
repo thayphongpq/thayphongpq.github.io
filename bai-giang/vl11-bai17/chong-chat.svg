@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <polygon points="400,250 230,450 570,450" fill="none" stroke="#999" stroke-dasharray="6 5" stroke-width="2"/>
+  <line x1="471.2" y1="166.2" x2="400.0" y2="82.4" stroke="#999" stroke-dasharray="4 4"/><line x1="328.8" y1="166.2" x2="400.0" y2="82.4" stroke="#999" stroke-dasharray="4 4"/>
+  <line x1="400.0" y1="250.0" x2="471.2" y2="166.2" stroke="#2e86c1" stroke-width="3" marker-end="url(#b)"/>
+  <line x1="400.0" y1="250.0" x2="328.8" y2="166.2" stroke="#2e86c1" stroke-width="3" marker-end="url(#b)"/>
+  <line x1="400.0" y1="250.0" x2="400.0" y2="82.4" stroke="#c0392b" stroke-width="5" marker-end="url(#r)"/>
+  <circle cx="400.0" cy="250.0" r="14" fill="#f1948a" stroke="#922b21"/><text x="400.0" y="257.0" text-anchor="middle" font-weight="bold">+</text>
+  <circle cx="230.0" cy="450.0" r="18" fill="#f1948a" stroke="#922b21"/><text x="230.0" y="457.0" text-anchor="middle" font-weight="bold">+</text>
+  <circle cx="570.0" cy="450.0" r="18" fill="#f1948a" stroke="#922b21"/><text x="570.0" y="457.0" text-anchor="middle" font-weight="bold">+</text>
+  <text x="426.0" y="280.0" font-weight="bold">A (q)</text>
+  <text x="200.0" y="458.0" font-weight="bold" text-anchor="end">B</text>
+  <text x="600.0" y="458.0" font-weight="bold">C</text>
+  <text x="230.0" y="496.0" text-anchor="middle">Q₁</text>
+  <text x="570.0" y="496.0" text-anchor="middle">Q₂</text>
+  <text x="483.2" y="170.2" fill="#2e86c1">F⃗₁</text>
+  <text x="316.8" y="170.2" fill="#2e86c1" text-anchor="end">F⃗₂</text>
+  <text x="412.0" y="88.4" fill="#c0392b">F⃗ = F⃗₁ + F⃗₂</text>
+  <text x="20.0" y="40.0">Q₁ = Q₂ &gt; 0, q &gt; 0</text>
+  <text x="20.0" y="70.0" fill="#2e86c1" font-size="16">xanh: lực do từng điện tích</text>
+  <text x="20.0" y="94.0" fill="#c0392b" font-size="16">đỏ: lực tổng hợp</text>
+</svg>

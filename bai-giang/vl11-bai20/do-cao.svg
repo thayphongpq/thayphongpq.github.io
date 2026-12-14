@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e9a"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <line x1="400" y1="20" x2="400" y2="370" stroke="#bbbbbb" stroke-dasharray="6 6"/>
+  <!-- a) gravity -->
+  <text x="20" y="36" font-weight="bold">a) Trọng trường · Gravity</text>
+  <path d="M110,330 L110,150 Q110,140 120,140 L220,140 Q285,150 365,330 Z" fill="#d5c4a1" stroke="#7e5109" stroke-width="2"/>
+  <line x1="30" y1="330" x2="385" y2="330" stroke="#555555" stroke-width="3"/>
+  <circle cx="165" cy="122" r="18" fill="#f5b041" stroke="#7e5109" stroke-width="2"/>
+  <text x="159" y="128" font-weight="bold">m</text>
+  <line x1="70" y1="122" x2="145" y2="122" stroke="#999999" stroke-dasharray="5 5"/>
+  <line x1="80" y1="315" x2="80" y2="137" stroke="#333333" stroke-width="2" marker-end="url(#k)"/>
+  <line x1="80" y1="137" x2="80" y2="315" stroke="#333333" stroke-width="2" marker-end="url(#k)"/>
+  <text x="58" y="235" font-weight="bold">h</text>
+  <line x1="320" y1="60" x2="320" y2="130" stroke="#c0392b" stroke-width="4" marker-end="url(#m)"/>
+  <text x="332" y="100" fill="#c0392b">g⃗</text>
+  <text x="210" y="96" font-weight="bold">W = mgh</text>
+  <text x="30" y="358" font-size="16" fill="#444">Mặt đất · ground: h = 0</text>
+  <!-- b) electric field -->
+  <text x="420" y="36" font-weight="bold">b) Điện trường · Electric field</text>
+  <rect x="470" y="80" width="290" height="12" fill="#f5b7b1" stroke="#922b21" stroke-width="2"/>
+  <rect x="470" y="300" width="290" height="12" fill="#aed6f1" stroke="#1b4f72" stroke-width="2"/>
+  <g fill="#c0392b" font-weight="bold" font-size="22" text-anchor="middle"><text x="500" y="74">+</text><text x="540" y="74">+</text><text x="580" y="74">+</text><text x="620" y="74">+</text><text x="660" y="74">+</text><text x="700" y="74">+</text><text x="740" y="74">+</text></g>
+  <g fill="#1f4e9a" font-weight="bold" font-size="22" text-anchor="middle"><text x="500" y="336">−</text><text x="540" y="336">−</text><text x="580" y="336">−</text><text x="620" y="336">−</text><text x="660" y="336">−</text><text x="700" y="336">−</text><text x="740" y="336">−</text></g>
+  <g stroke="#5d8fd0" stroke-width="1.6" fill="none" marker-mid="url(#b)">
+    <path d="M495,92 L495,196 L495,300"/><path d="M545,92 L545,196 L545,300"/>
+    <path d="M695,92 L695,196 L695,300"/><path d="M745,92 L745,196 L745,300"/>
+  </g>
+  <text x="706" y="262" fill="#1f4e9a" font-weight="bold">E⃗</text>
+  <circle cx="620" cy="200" r="16" fill="#f1948a" stroke="#922b21"/><text x="613" y="206" font-weight="bold">+</text>
+  <text x="590" y="240" font-weight="bold">q</text>
+  <text x="585" y="164" font-weight="bold">W = qV</text>
+  <text x="430" y="358" font-size="16" fill="#444">Bản âm · negative plate: V = 0</text>
+  <text x="20" y="390" font-size="16" fill="#444">Độ cao h ↔ điện thế V   ·   m ↔ q   ·   mgh ↔ qV</text>
+</svg>

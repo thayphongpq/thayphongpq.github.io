@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+  <!-- đường sức: song song AC, chiều A → C -->
+  <line x1="60" y1="120" x2="740" y2="120" stroke="#aaaaaa" stroke-width="1.5"/>
+  <line x1="660" y1="120" x2="690" y2="120" stroke="#aaaaaa" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="60" y1="235" x2="740" y2="235" stroke="#aaaaaa" stroke-width="1.5"/>
+  <line x1="660" y1="235" x2="690" y2="235" stroke="#aaaaaa" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="60" y1="350" x2="740" y2="350" stroke="#aaaaaa" stroke-width="1.5"/>
+  <line x1="660" y1="350" x2="690" y2="350" stroke="#aaaaaa" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="580" y1="50" x2="720" y2="50" stroke="#555" stroke-width="4" marker-end="url(#k)"/>
+  <text x="635" y="38" font-size="22" font-weight="bold">E⃗</text>
+  <!-- tam giác -->
+  <polygon points="200,350 360,73 520,350" fill="#fdf2e9" fill-opacity="0.55" stroke="#333" stroke-width="2"/>
+  <line x1="360" y1="73" x2="360" y2="350" stroke="#777" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <polyline points="360,336 374,336 374,350" fill="none" stroke="#777" stroke-width="1.5"/>
+  <!-- đường đi A → B → C -->
+  <line x1="200" y1="350" x2="360" y2="73" stroke="#c0392b" stroke-width="3.5"/>
+  <line x1="360" y1="73" x2="520" y2="350" stroke="#c0392b" stroke-width="3.5"/>
+  <line x1="262" y1="242.6" x2="288" y2="197.6" stroke="#c0392b" stroke-width="3.5" marker-end="url(#m)"/>
+  <line x1="432" y1="197.6" x2="458" y2="242.6" stroke="#c0392b" stroke-width="3.5" marker-end="url(#m)"/>
+  <!-- điểm -->
+  <circle cx="200" cy="350" r="11" fill="#f1948a" stroke="#922b21"/><text x="194" y="356" font-size="15" font-weight="bold">+</text>
+  <text x="172" y="378" font-weight="bold">A</text>
+  <text x="168" y="334" font-size="16">q</text>
+  <circle cx="360" cy="73" r="5" fill="#333"/>
+  <text x="353" y="62" font-weight="bold">B</text>
+  <circle cx="520" cy="350" r="5" fill="#333"/>
+  <text x="530" y="378" font-weight="bold">C</text>
+  <circle cx="360" cy="350" r="4" fill="#333"/>
+  <text x="353" y="374" font-weight="bold">H</text>
+  <text x="222" y="200" text-anchor="end" font-style="italic">a = 10 cm</text>
+  <!-- kích thước AH, HC -->
+  <line x1="200" y1="400" x2="520" y2="400" stroke="#333" stroke-width="1.5"/>
+  <line x1="200" y1="392" x2="200" y2="408" stroke="#333" stroke-width="1.5"/>
+  <line x1="360" y1="392" x2="360" y2="408" stroke="#333" stroke-width="1.5"/>
+  <line x1="520" y1="392" x2="520" y2="408" stroke="#333" stroke-width="1.5"/>
+  <text x="280" y="428" text-anchor="middle" font-size="16">AH = a/2 = 5 cm</text>
+  <text x="440" y="428" text-anchor="middle" font-size="16">HC = a/2 = 5 cm</text>
+  <text x="20" y="455" font-size="16" fill="#444">q = 200 nC · E = 5 000 V/m · A(ABC) = A(AC) = qE·a = 1,0·10<tspan dy="-7" font-size="14">−4</tspan><tspan dy="7"> J</tspan></text>
+</svg>

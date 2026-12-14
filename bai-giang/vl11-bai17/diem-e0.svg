@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="330" fill="#ffffff"/>
+  <line x1="30" y1="150" x2="780" y2="150" stroke="#bbb" stroke-dasharray="5 5"/>
+  <line x1="195.0" y1="140.0" x2="270.0" y2="140.0" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <line x1="195.0" y1="160.0" x2="220.0" y2="160.0" stroke="#2e86c1" stroke-width="3" marker-end="url(#b)"/>
+  <circle cx="195.0" cy="150.0" r="4" fill="#222"/>
+  <text x="235.0" y="130.0" fill="#c0392b" font-size="16" text-anchor="middle">E⃗₁</text>
+  <text x="235.0" y="184.0" fill="#2e86c1" font-size="16" text-anchor="middle">E⃗₂</text>
+  <line x1="586.9" y1="150.0" x2="666.9" y2="150.0" stroke="#c0392b" stroke-width="4" marker-end="url(#r)"/>
+  <line x1="586.9" y1="150.0" x2="506.9" y2="150.0" stroke="#2e86c1" stroke-width="4" marker-end="url(#b)"/>
+  <circle cx="586.9" cy="150.0" r="5" fill="#222"/>
+  <text x="626.9" y="136.0" fill="#c0392b" text-anchor="middle">E⃗₁</text>
+  <text x="546.9" y="136.0" fill="#2e86c1" text-anchor="middle">E⃗₂</text>
+  <circle cx="90.0" cy="150.0" r="18" fill="#f1948a" stroke="#922b21"/><text x="90.0" y="157.0" text-anchor="middle" font-weight="bold">+</text>
+  <circle cx="300.0" cy="150.0" r="14" fill="#85c1e9" stroke="#1b4f72"/><text x="300.0" y="157.0" text-anchor="middle" font-weight="bold">−</text>
+  <text x="90.0" y="120.0" font-weight="bold" text-anchor="middle">A</text>
+  <text x="300.0" y="120.0" font-weight="bold" text-anchor="middle">B</text>
+  <text x="586.9" y="184.0" font-weight="bold" text-anchor="middle">M</text>
+  <text x="90.0" y="194.0" text-anchor="middle">Q₁</text>
+  <text x="300.0" y="194.0" text-anchor="middle">Q₂</text>
+  <line x1="90.0" y1="232" x2="300.0" y2="232" stroke="#777" stroke-width="1.5"/><line x1="90.0" y1="224" x2="90.0" y2="240" stroke="#777" stroke-width="1.5"/><line x1="300.0" y1="224" x2="300.0" y2="240" stroke="#777" stroke-width="1.5"/>
+  <text x="195.0" y="224.0" fill="#555" font-size="16" text-anchor="middle">3 cm</text>
+  <line x1="300.0" y1="232" x2="586.9" y2="232" stroke="#777" stroke-width="1.5"/><line x1="300.0" y1="224" x2="300.0" y2="240" stroke="#777" stroke-width="1.5"/><line x1="586.9" y1="224" x2="586.9" y2="240" stroke="#777" stroke-width="1.5"/>
+  <text x="443.4" y="224.0" fill="#555" font-size="16" text-anchor="middle">x ≈ 4,1 cm</text>
+  <text x="20.0" y="40.0">Q₁ = 6·10⁻⁸ C · Q₂ = −2·10⁻⁸ C</text>
+  <text x="586.9" y="70.0" fill="#c0392b" text-anchor="middle">E₁ = E₂ → E⃗ = 0⃗</text>
+  <text x="215.0" y="70.0" fill="#444" font-size="16" text-anchor="middle">cùng chiều → E ≠ 0</text>
+  <text x="20.0" y="310.0" fill="#444" font-size="15">Mũi tên không vẽ theo tỉ lệ · arrows not to scale</text>
+</svg>

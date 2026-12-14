@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e9a"/></marker>
+    <marker id="vr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="vb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e9a"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <!-- field lines: parallel, equally spaced, from + to − -->
+  <g stroke="#5d8fd0" stroke-width="1.6" fill="none" marker-mid="url(#b)">
+    <path d="M216,80 L400,80 L584,80"/>
+    <path d="M216,120 L400,120 L584,120"/>
+    <path d="M216,160 L400,160 L584,160"/>
+    <path d="M216,200 L400,200 L584,200"/>
+    <path d="M216,240 L400,240 L584,240"/>
+    <path d="M216,280 L400,280 L584,280"/>
+    <path d="M216,320 L400,320 L584,320"/>
+    <path d="M216,360 L400,360 L584,360"/>
+  </g>
+  <!-- plates -->
+  <rect x="198" y="60" width="16" height="320" fill="#f5b7b1" stroke="#922b21" stroke-width="2"/>
+  <rect x="586" y="60" width="16" height="320" fill="#aed6f1" stroke="#1b4f72" stroke-width="2"/>
+  <g fill="#c0392b" font-weight="bold" font-size="22" text-anchor="middle">
+    <text x="182" y="108">+</text><text x="182" y="188">+</text><text x="182" y="268">+</text><text x="182" y="348">+</text>
+  </g>
+  <g fill="#1f4e9a" font-weight="bold" font-size="22" text-anchor="middle">
+    <text x="619" y="106">−</text><text x="619" y="186">−</text><text x="619" y="266">−</text><text x="619" y="346">−</text>
+  </g>
+  <!-- support bar -->
+  <rect x="250" y="22" width="300" height="10" fill="#7f8c8d"/>
+  <!-- ball 1: pivot (340,32), L=190, alpha=15 deg -->
+  <line x1="340" y1="32" x2="340" y2="232" stroke="#999" stroke-dasharray="5 5"/>
+  <line x1="340" y1="32" x2="290.8" y2="215.5" stroke="#555" stroke-width="2"/>
+  <path d="M340,92 A60,60 0 0 1 324.5,90" fill="none" stroke="#333" stroke-width="1.5"/>
+  <text x="318" y="122" font-size="16">α</text>
+  <circle cx="290.8" cy="215.5" r="13" fill="#85c1e9" stroke="#1b4f72" stroke-width="1.5"/>
+  <text x="290.8" y="221.5" text-anchor="middle" font-weight="bold">−</text>
+  <line x1="276" y1="215.5" x2="236" y2="215.5" stroke="#c0392b" stroke-width="3.5" marker-end="url(#m)"/>
+  <text x="240" y="204" fill="#c0392b">F</text><line x1="240" y1="187" x2="253" y2="187" stroke="#c0392b" stroke-width="1.6" marker-end="url(#vr)"/>
+  <!-- ball 2: pivot (470,32), L=280, alpha=15 deg -->
+  <line x1="470" y1="32" x2="470" y2="330" stroke="#999" stroke-dasharray="5 5"/>
+  <line x1="470" y1="32" x2="397.5" y2="302.5" stroke="#555" stroke-width="2"/>
+  <path d="M470,92 A60,60 0 0 1 454.5,90" fill="none" stroke="#333" stroke-width="1.5"/>
+  <text x="448" y="122" font-size="16">α</text>
+  <circle cx="397.5" cy="302.5" r="13" fill="#85c1e9" stroke="#1b4f72" stroke-width="1.5"/>
+  <text x="397.5" y="308.5" text-anchor="middle" font-weight="bold">−</text>
+  <line x1="382" y1="302.5" x2="342" y2="302.5" stroke="#c0392b" stroke-width="3.5" marker-end="url(#m)"/>
+  <text x="346" y="291" fill="#c0392b">F</text><line x1="346" y1="274" x2="359" y2="274" stroke="#c0392b" stroke-width="1.6" marker-end="url(#vr)"/>
+  <!-- E label -->
+  <text x="520" y="152" fill="#1f4e9a" font-weight="bold">E</text><line x1="520" y1="135" x2="533" y2="135" stroke="#1f4e9a" stroke-width="1.6" marker-end="url(#vb)"/>
+  <!-- labels -->
+  <text x="40" y="200" fill="#922b21">Bản (+)</text>
+  <text x="40" y="224" fill="#922b21" font-size="16">plate (+)</text>
+  <text x="648" y="200" fill="#1b4f72">Bản (−)</text>
+  <text x="648" y="224" fill="#1b4f72" font-size="16">plate (−)</text>
+  <text x="600" y="30" font-size="16" fill="#444">q &lt; 0</text>
+  <!-- d dimension -->
+  <line x1="214" y1="400" x2="586" y2="400" stroke="#333" stroke-width="1.5" marker-start="url(#k)" marker-end="url(#k)"/>
+  <rect x="380" y="388" width="40" height="24" fill="#ffffff"/>
+  <text x="400" y="406" text-anchor="middle" font-style="italic">d</text>
+  <text x="400" y="432" text-anchor="middle" font-size="16" fill="#444">Góc lệch α như nhau ở mọi vị trí · same angle everywhere</text>
+</svg>
