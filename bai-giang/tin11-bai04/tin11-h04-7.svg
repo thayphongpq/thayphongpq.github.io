@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 140" width="520" height="140" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hình 4.7. Kí hiệu một số cổng lôgic cơ bản: AND, OR, NOT, XOR</title>
+  <rect width="520" height="140" fill="#fbf8f1"/>
+  <g fill="none" stroke="#17283b" stroke-width="2">
+    <!-- AND -->
+    <path d="M14,40 H40 M14,64 H40 M82,52 H106"/>
+    <path d="M40,30 H60 A22,22 0 0 1 60,74 H40 Z" fill="#ffffff"/>
+    <!-- OR -->
+    <g transform="translate(130,0)">
+      <path d="M14,40 H46 M14,64 H46 M84,52 H106"/>
+      <path d="M38,30 Q54,52 38,74 Q70,74 84,52 Q70,30 38,30 Z" fill="#ffffff"/>
+    </g>
+    <!-- NOT -->
+    <g transform="translate(260,0)">
+      <path d="M14,52 H40 M84,52 H106"/>
+      <path d="M40,32 L74,52 L40,72 Z" fill="#ffffff"/>
+      <circle cx="79" cy="52" r="5" fill="#ffffff"/>
+    </g>
+    <!-- XOR -->
+    <g transform="translate(390,0)">
+      <path d="M10,40 H42 M10,64 H42 M88,52 H106"/>
+      <path d="M34,30 Q50,52 34,74"/>
+      <path d="M42,30 Q58,52 42,74 Q74,74 88,52 Q74,30 42,30 Z" fill="#ffffff"/>
+    </g>
+  </g>
+  <g font-size="14" fill="#17283b">
+    <text x="2" y="44">p</text><text x="2" y="68">q</text><text x="110" y="57">R</text>
+    <text x="132" y="44">p</text><text x="132" y="68">q</text><text x="240" y="57">R</text>
+    <text x="262" y="57">p</text><text x="370" y="57">R</text>
+    <text x="390" y="44">p</text><text x="390" y="68">q</text><text x="500" y="57">R</text>
+  </g>
+  <g font-size="14" fill="#17283b" text-anchor="middle">
+    <text x="60" y="104">Cổng AND</text><text x="60" y="126">R = p∧q</text>
+    <text x="190" y="104">Cổng OR</text><text x="190" y="126">R = p∨q</text>
+    <text x="320" y="104">Cổng NOT</text><text x="320" y="126">R = p̅</text>
+    <text x="450" y="104">Cổng XOR</text><text x="450" y="126">R = p⊕q</text>
+  </g>
+</svg>
