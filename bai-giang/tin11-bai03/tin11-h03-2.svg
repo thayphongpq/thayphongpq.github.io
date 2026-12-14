@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 392" width="520" height="392" font-family="Segoe UI, Arial, sans-serif">
+  <title>Truy cập Google Docs: phía trên là các mẫu văn bản, phía dưới là các văn bản đã soạn</title>
+  <rect width="520" height="392" fill="#fbf8f1"/>
+  <rect x="10" y="10" width="500" height="334" rx="6" fill="#ffffff" stroke="#9aa5b1"/>
+  <!-- Thanh trên -->
+  <rect x="22" y="20" width="18" height="24" rx="2" fill="#2f6fd6"/>
+  <g stroke="#ffffff" stroke-width="2"><path d="M26 29 h10 M26 34 h10 M26 39 h7"/></g>
+  <text x="48" y="38" font-size="16" fill="#3d4b5a">Docs</text>
+  <rect x="96" y="18" width="320" height="28" rx="14" fill="#eef1f4"/>
+  <circle cx="114" cy="30" r="6" fill="none" stroke="#3d4b5a" stroke-width="2"/>
+  <path d="M118 35 l5 5" stroke="#3d4b5a" stroke-width="2"/>
+  <text x="130" y="37" font-size="13" fill="#6b7785">Search</text>
+  <g fill="#3d4b5a">
+    <rect x="440" y="24" width="4" height="4"/><rect x="447" y="24" width="4" height="4"/><rect x="454" y="24" width="4" height="4"/>
+    <rect x="440" y="31" width="4" height="4"/><rect x="447" y="31" width="4" height="4"/><rect x="454" y="31" width="4" height="4"/>
+    <rect x="440" y="38" width="4" height="4"/><rect x="447" y="38" width="4" height="4"/><rect x="454" y="38" width="4" height="4"/>
+  </g>
+  <circle cx="484" cy="32" r="11" fill="#7b3fa0"/>
+  <!-- Dải mẫu văn bản -->
+  <rect x="11" y="54" width="498" height="190" fill="#e4e7eb"/>
+  <text x="22" y="74" font-size="13" fill="#17283b">Start a new document</text>
+  <text x="440" y="74" font-size="13" fill="#17283b" text-anchor="end">Template gallery ⇕</text>
+  <text x="490" y="74" font-size="15" font-weight="700" fill="#3d4b5a" text-anchor="middle">⋮</text>
+  <!-- 5 mẫu -->
+  <rect x="22" y="84" width="84" height="100" fill="#ffffff" stroke="#c3c9d0"/>
+  <path d="M64 120 v28" stroke="#4285f4" stroke-width="5"/>
+  <path d="M64 134 v14" stroke="#34a853" stroke-width="5"/>
+  <path d="M50 134 h14" stroke="#ea4335" stroke-width="5"/>
+  <path d="M64 134 h14" stroke="#fbbc05" stroke-width="5"/>
+  <g fill="#ffffff" stroke="#c3c9d0">
+    <rect x="120" y="84" width="84" height="100"/>
+    <rect x="218" y="84" width="84" height="100"/>
+    <rect x="316" y="84" width="84" height="100"/>
+    <rect x="414" y="84" width="84" height="100"/>
+  </g>
+  <g stroke="#9aa5b1" stroke-width="2">
+    <path d="M130 98 h40 M130 108 h60 M130 116 h55 M130 128 h30 M130 138 h60 M130 146 h50 M130 158 h30 M130 168 h55"/>
+    <path d="M228 98 h40 M228 108 h60 M228 116 h55 M228 128 h30 M228 138 h60 M228 146 h50 M228 158 h30 M228 168 h55"/>
+    <path d="M326 100 h30 M326 114 h60 M326 122 h60 M326 130 h55 M326 138 h60 M326 146 h40"/>
+    <path d="M424 150 h40 M424 158 h60 M424 166 h50"/>
+  </g>
+  <path d="M228 96 h10" stroke="#e86b4a" stroke-width="3"/>
+  <path d="M414 85 h84 v52 h-84 z" fill="#2f8f7a"/>
+  <path d="M414 137 l40 -52 h22 l-40 52 z" fill="#f08a5d"/>
+  <g font-size="13" fill="#17283b" font-weight="600">
+    <text x="22" y="202">Blank</text>
+    <text x="120" y="202">Resume</text>
+    <text x="218" y="202">Resume</text>
+    <text x="316" y="202">Letter</text>
+    <text x="414" y="202">Project</text>
+    <text x="414" y="218">proposal</text>
+  </g>
+  <g font-size="13" fill="#6b7785">
+    <text x="120" y="218">Serif</text>
+    <text x="218" y="218">Coral</text>
+    <text x="316" y="218">Spearmint</text>
+    <text x="414" y="234">Tropic</text>
+  </g>
+  <!-- Văn bản gần đây -->
+  <text x="22" y="268" font-size="13" fill="#17283b">Recent documents</text>
+  <text x="196" y="268" font-size="13" fill="#3d4b5a">Owned by anyone ▾</text>
+  <g fill="none" stroke="#3d4b5a" stroke-width="1.6">
+    <rect x="422" y="258" width="14" height="12"/><path d="M422 262 h14 M422 266 h14"/>
+    <path d="M478 259 h7 l2 3 h8 v9 h-17 z"/>
+  </g>
+  <text x="457" y="269" font-size="13" fill="#3d4b5a" text-anchor="middle">AZ</text>
+  <g fill="#ffffff" stroke="#c3c9d0">
+    <rect x="22" y="280" width="150" height="56"/>
+    <rect x="186" y="280" width="150" height="56"/>
+    <rect x="350" y="280" width="150" height="56"/>
+  </g>
+  <g stroke="#9aa5b1" stroke-width="2">
+    <path d="M32 292 h80 M32 302 h130 M32 312 h120 M32 322 h100"/>
+    <path d="M196 292 h60 M196 302 h130 M196 312 h130 M196 322 h90"/>
+    <path d="M360 292 h90 M360 302 h120 M360 312 h130 M360 322 h70"/>
+  </g>
+  <rect x="80" y="306" width="40" height="22" fill="#cfe8c8"/>
+  <!-- Chú thích -->
+  <text x="14" y="364" font-size="13" fill="#c45a00">Phía trên: các mẫu văn bản; nháy Blank (dấu + nhiều màu) để tạo mới.</text>
+  <text x="14" y="382" font-size="13" fill="#c45a00">Phía dưới: các văn bản em đã soạn (nháy chọn để sửa).</text>
+</svg>
