@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="mx" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f6fb2"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="338" fill="#ffffff" stroke="#cccccc"/>
+  <line x1="40" y1="160" x2="760" y2="160" stroke="#999999" stroke-dasharray="6 6"/>
+  <text x="44" y="150" font-size="16" fill="#666666">VTCB</text>
+  <polyline fill="none" stroke="#2c3e50" stroke-width="4" points="40,160 60,130 80,108 100,100 120,108 140,130 160,160 180,190 200,212 220,220 240,212 260,190 280,160 300,130 320,108 340,100 360,108 380,130 400,160 420,190 440,212 460,220 480,212 500,190 520,160 540,130 560,108 580,100 600,108 620,130 640,160 660,190 680,212 700,220 720,212 740,190 760,160"/>
+  <g fill="#e67e22" stroke="#7f3d00" stroke-width="1.5">
+    <circle cx="100" cy="100" r="7"/><circle cx="160" cy="160" r="7"/><circle cx="220" cy="220" r="7"/>
+    <circle cx="400" cy="160" r="7"/><circle cx="580" cy="100" r="7"/><circle cx="640" cy="160" r="7"/>
+  </g>
+  <g stroke="#c0392b" stroke-width="3" fill="none">
+    <line x1="160" y1="118" x2="160" y2="78" marker-end="url(#mt)"/>
+    <line x1="160" y1="202" x2="160" y2="242" marker-end="url(#mt)"/>
+    <line x1="400" y1="118" x2="400" y2="78" marker-end="url(#mt)"/>
+    <line x1="400" y1="202" x2="400" y2="242" marker-end="url(#mt)"/>
+    <line x1="640" y1="118" x2="640" y2="78" marker-end="url(#mt)"/>
+    <line x1="640" y1="202" x2="640" y2="242" marker-end="url(#mt)"/>
+  </g>
+  <text x="172" y="56" font-size="17" fill="#c0392b">Phương dao động (lên – xuống)</text>
+  <text x="412" y="262" font-size="16" fill="#c0392b">oscillation: up and down</text>
+  <line x1="220" y1="295" x2="600" y2="295" stroke="#1f6fb2" stroke-width="4" marker-end="url(#mx)"/>
+  <text x="400" y="325" font-size="17" fill="#1f6fb2" text-anchor="middle">Phương truyền sóng · direction of travel</text>
+  <text x="760" y="40" font-size="20" font-weight="bold" fill="#2c3e50" text-anchor="end">Sóng ngang · transverse wave</text>
+</svg>

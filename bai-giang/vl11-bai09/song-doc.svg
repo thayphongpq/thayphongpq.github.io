@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f6fb2"/>
+    </marker>
+    <marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2e7d32"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="358" fill="#ffffff" stroke="#cccccc"/>
+  <text x="760" y="34" font-size="20" font-weight="bold" fill="#2c3e50" text-anchor="end">Sóng dọc trên lò xo · longitudinal wave</text>
+  <rect x="22" y="140" width="34" height="100" rx="12" fill="#f5cba7" stroke="#a04000" stroke-width="2"/>
+  <line x1="8" y1="262" x2="70" y2="262" stroke="#c0392b" stroke-width="3" marker-start="url(#mr)" marker-end="url(#mr)"/>
+  <text x="14" y="290" font-size="16" fill="#c0392b">Bàn tay dao động</text>
+  <text x="14" y="310" font-size="16" fill="#c0392b">hand moves back and forth</text>
+  <line x1="56" y1="190" x2="740" y2="190" stroke="#bbbbbb" stroke-width="2"/>
+  <g stroke="#2c3e50" stroke-width="3">
+    <line x1="60" y1="150" x2="60" y2="230"/><line x1="76" y1="150" x2="76" y2="230"/><line x1="89.5" y1="150" x2="89.5" y2="230"/>
+    <line x1="101" y1="150" x2="101" y2="230"/><line x1="111" y1="150" x2="111" y2="230"/><line x1="120" y1="150" x2="120" y2="230"/>
+    <line x1="129" y1="150" x2="129" y2="230"/><line x1="137" y1="150" x2="137" y2="230"/><line x1="145" y1="150" x2="145" y2="230"/>
+    <line x1="153" y1="150" x2="153" y2="230"/><line x1="161" y1="150" x2="161" y2="230"/><line x1="170" y1="150" x2="170" y2="230"/>
+    <line x1="179" y1="150" x2="179" y2="230"/><line x1="189" y1="150" x2="189" y2="230"/><line x1="200" y1="150" x2="200" y2="230"/>
+    <line x1="213" y1="150" x2="213" y2="230"/><line x1="228" y1="150" x2="228" y2="230"/><line x1="245" y1="150" x2="245" y2="230"/>
+    <line x1="265" y1="150" x2="265" y2="230"/><line x1="287" y1="150" x2="287" y2="230"/><line x1="311" y1="150" x2="311" y2="230"/>
+    <line x1="335" y1="150" x2="335" y2="230"/><line x1="357" y1="150" x2="357" y2="230"/><line x1="376" y1="150" x2="376" y2="230"/>
+    <line x1="393" y1="150" x2="393" y2="230"/><line x1="407" y1="150" x2="407" y2="230"/><line x1="419" y1="150" x2="419" y2="230"/>
+    <line x1="429" y1="150" x2="429" y2="230"/><line x1="438" y1="150" x2="438" y2="230"/><line x1="447" y1="150" x2="447" y2="230"/>
+    <line x1="455" y1="150" x2="455" y2="230"/><line x1="463" y1="150" x2="463" y2="230"/><line x1="471" y1="150" x2="471" y2="230"/>
+    <line x1="479" y1="150" x2="479" y2="230"/><line x1="488" y1="150" x2="488" y2="230"/><line x1="497" y1="150" x2="497" y2="230"/>
+    <line x1="507" y1="150" x2="507" y2="230"/><line x1="518" y1="150" x2="518" y2="230"/><line x1="531" y1="150" x2="531" y2="230"/>
+    <line x1="546" y1="150" x2="546" y2="230"/><line x1="562" y1="150" x2="562" y2="230"/><line x1="578" y1="150" x2="578" y2="230"/>
+    <line x1="594" y1="150" x2="594" y2="230"/><line x1="610" y1="150" x2="610" y2="230"/><line x1="626" y1="150" x2="626" y2="230"/>
+    <line x1="642" y1="150" x2="642" y2="230"/><line x1="658" y1="150" x2="658" y2="230"/><line x1="674" y1="150" x2="674" y2="230"/>
+    <line x1="690" y1="150" x2="690" y2="230"/><line x1="706" y1="150" x2="706" y2="230"/><line x1="722" y1="150" x2="722" y2="230"/>
+    <line x1="738" y1="150" x2="738" y2="230"/>
+  </g>
+  <g font-size="17" text-anchor="middle">
+    <text x="141" y="140" fill="#8e44ad">Nén</text>
+    <text x="299" y="140" fill="#8e44ad">Dãn</text>
+    <text x="459" y="140" fill="#8e44ad">Nén</text>
+  </g>
+  <g font-size="18" font-weight="bold" fill="#c0392b" text-anchor="middle">
+    <circle cx="299" cy="190" r="6" fill="#c0392b"/><text x="299" y="252">X</text>
+    <circle cx="459" cy="190" r="6" fill="#c0392b"/><text x="459" y="252">Y</text>
+    <circle cx="650" cy="190" r="6" fill="#c0392b"/><text x="650" y="252">Z</text>
+  </g>
+  <line x1="141" y1="105" x2="459" y2="105" stroke="#2e7d32" stroke-width="2.5" marker-start="url(#mg)" marker-end="url(#mg)"/>
+  <rect x="285" y="80" width="28" height="22" fill="#ffffff"/>
+  <text x="299" y="98" font-size="20" fill="#2e7d32" text-anchor="middle">λ</text>
+  <line x1="540" y1="70" x2="540" y2="240" stroke="#7f8c8d" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="645" y="128" font-size="16" fill="#7f8c8d" text-anchor="middle">Sóng chưa truyền đến</text>
+  <text x="645" y="282" font-size="16" fill="#7f8c8d" text-anchor="middle">wave has not arrived</text>
+  <line x1="250" y1="320" x2="560" y2="320" stroke="#1f6fb2" stroke-width="4" marker-end="url(#mb)"/>
+  <text x="405" y="348" font-size="17" fill="#1f6fb2" text-anchor="middle">Phương truyền sóng · direction of travel</text>
+</svg>
