@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 312" width="520" height="312" font-family="Segoe UI, Arial, sans-serif">
+  <title>Ba nguyên tắc phòng tránh lừa đảo và ba lời dụ dỗ minh hoạ của kẻ lừa đảo</title>
+  <rect width="520" height="312" fill="#fbf8f1"/>
+  <!-- hang 1 -->
+  <rect x="10" y="12" width="176" height="88" rx="10" fill="#dcefff" stroke="#3a86c8"/>
+  <text x="22" y="32" font-size="13" fill="#3a5a78">Nguyên tắc thứ nhất</text>
+  <text x="22" y="53" font-size="16" font-weight="700" fill="#17283b">Hãy chậm lại!</text>
+  <text x="22" y="72" font-size="13" fill="#3a5a78">Kẻ gian tạo cảm giác</text>
+  <text x="22" y="88" font-size="13" fill="#3a5a78">cấp bách</text>
+  <path d="M196 56 L206 48 V20 Q206 12 214 12 H504 Q512 12 512 20 V92 Q512 100 504 100 H214 Q206 100 206 92 V64 Z" fill="#ffffff" stroke="#9aa5b1"/>
+  <g font-size="13" font-style="italic" fill="#17283b">
+    <text x="216" y="32">... Phải thực hiện chuyển tiền ngay, nếu không</text>
+    <text x="216" y="49">chúng tôi buộc phải tiến hành các thủ tục</text>
+    <text x="216" y="66">truy tố bạn hoặc người thân...</text>
+  </g>
+  <!-- hang 2 -->
+  <rect x="10" y="112" width="176" height="88" rx="10" fill="#fff3c4" stroke="#d6a419"/>
+  <text x="22" y="132" font-size="13" fill="#6b5a1e">Nguyên tắc thứ hai</text>
+  <text x="22" y="153" font-size="16" font-weight="700" fill="#17283b">Kiểm tra ngay!</text>
+  <text x="22" y="172" font-size="13" fill="#6b5a1e">Tự tra cứu, liên hệ</text>
+  <text x="22" y="188" font-size="13" fill="#6b5a1e">xác minh trực tiếp</text>
+  <path d="M196 156 L206 148 V120 Q206 112 214 112 H504 Q512 112 512 120 V192 Q512 200 504 200 H214 Q206 200 206 192 V164 Z" fill="#ffffff" stroke="#9aa5b1"/>
+  <g font-size="13" font-style="italic" fill="#17283b">
+    <text x="216" y="132">... Đây là thông tin từ Cục Cảnh sát giao</text>
+    <text x="216" y="149">thông. Bạn chưa thanh toán tiền phạt vi phạm</text>
+    <text x="216" y="166">an toàn giao thông. Bạn đang vi phạm pháp</text>
+    <text x="216" y="183">luật nghiêm trọng...</text>
+  </g>
+  <!-- hang 3 -->
+  <rect x="10" y="212" width="176" height="88" rx="10" fill="#ffdede" stroke="#d05a5a"/>
+  <text x="22" y="232" font-size="13" fill="#7a3434">Nguyên tắc thứ ba</text>
+  <text x="22" y="253" font-size="15" font-weight="700" fill="#17283b">Dừng lại, không gửi!</text>
+  <text x="22" y="272" font-size="13" fill="#7a3434">Mọi yêu cầu gửi tiền</text>
+  <text x="22" y="288" font-size="13" fill="#7a3434">ngay đều cần đặt dấu hỏi</text>
+  <path d="M196 256 L206 248 V220 Q206 212 214 212 H504 Q512 212 512 220 V292 Q512 300 504 300 H214 Q206 300 206 292 V264 Z" fill="#ffffff" stroke="#9aa5b1"/>
+  <g font-size="13" font-style="italic" fill="#17283b">
+    <text x="216" y="232">... Mình là X đây. Đang cần rất gấp. Hãy gửi</text>
+    <text x="216" y="249">vào tài khoản 123... hoặc gửi cho mình mã thẻ</text>
+    <text x="216" y="266">cào điện thoại mệnh giá 200 nghìn hoặc</text>
+    <text x="216" y="283">500 nghìn mỗi loại 20 thẻ....</text>
+  </g>
+</svg>
