@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <g stroke="#e3e8ef" stroke-width="1">
+    <line x1="90" y1="116" x2="740" y2="116"/><line x1="90" y1="284" x2="740" y2="284"/>
+    <line x1="252.5" y1="90" x2="252.5" y2="310"/><line x1="415" y1="90" x2="415" y2="310"/>
+    <line x1="577.5" y1="90" x2="577.5" y2="310"/><line x1="740" y1="90" x2="740" y2="310"/>
+  </g>
+  <g stroke="#333" stroke-width="2" fill="none">
+    <line x1="90" y1="200" x2="765" y2="200"/>
+    <polyline points="757,194 767,200 757,206"/>
+    <line x1="90" y1="330" x2="90" y2="60"/>
+    <polyline points="84,70 90,58 96,70"/>
+  </g>
+  <g fill="#333" text-anchor="end">
+    <text x="82" y="122">6</text><text x="82" y="206">0</text><text x="82" y="290">−6</text>
+  </g>
+  <text x="100" y="56" fill="#333">u (cm)</text>
+  <g fill="#333" text-anchor="middle">
+    <text x="252.5" y="330">25</text><text x="415" y="330">50</text>
+    <text x="577.5" y="330">75</text><text x="740" y="330">100</text>
+  </g>
+  <text x="690" y="232" fill="#333">x (cm)</text>
+  <polyline fill="none" stroke="#1565c0" stroke-width="3.5" stroke-linejoin="round" points="90,200 110.31,167.9 130.63,140.6 150.94,122.4 171.25,116 191.56,122.4 211.88,140.6 232.19,167.9 252.5,200 272.81,232.1 293.13,259.4 313.44,277.6 333.75,284 354.06,277.6 374.38,259.4 394.69,232.1 415,200 435.31,167.9 455.63,140.6 475.94,122.4 496.25,116 516.56,122.4 536.88,140.6 557.19,167.9 577.5,200 597.81,232.1 618.13,259.4 638.44,277.6 658.75,284 679.06,277.6 699.38,259.4 719.69,232.1 740,200"/>
+  <g stroke="#2e7d32" stroke-width="3" fill="none">
+    <line x1="330" y1="30" x2="520" y2="30"/>
+    <polyline points="508,22 522,30 508,38"/>
+  </g>
+  <text x="540" y="36" fill="#2e7d32" font-weight="bold">v</text>
+</svg>
