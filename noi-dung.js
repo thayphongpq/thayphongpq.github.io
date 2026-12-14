@@ -331,7 +331,10 @@ const DE_THI = [
   // (đề cũ 13 câu, đã thay bằng 3 đề 28 câu) { ten: "Bài 33. Biến dạng của vật rắn", mon: "Vật lý", lop: "10", loai: "Luyện tập", tep: "de/vl10-bai33-bien-dang-vat-ran.txt", thoiGian: 20, ngay: "2026-11-19" },
   // (đề cũ 13 câu, đã thay bằng 3 đề 28 câu) { ten: "Bài 34. Khối lượng riêng. Áp suất chất lỏng", mon: "Vật lý", lop: "10", loai: "Luyện tập", tep: "de/vl10-bai34-ap-suat-chat-long.txt", thoiGian: 20, ngay: "2026-11-19" },
   // ----- Vật lý 11 (sách thống nhất) -----
-  { ten: "Bài 1. Dao động điều hoà", mon: "Vật lý", lop: "11", loai: "Luyện tập", tep: "de/vl11-bai01-dao-dong-dieu-hoa.txt", thoiGian: 20, ngay: "2026-11-19" },
+  { ten: "Bài 1 – Đề 1. Dao động điều hoà", mon: "Vật lý", lop: "11", loai: "Luyện tập", tep: "de/vl11-bai01-de1.txt", thoiGian: 50, ngay: "2026-12-14" },
+  { ten: "Bài 1 – Đề 2. Dao động điều hoà", mon: "Vật lý", lop: "11", loai: "Luyện tập", tep: "de/vl11-bai01-de2.txt", thoiGian: 50, ngay: "2026-12-14" },
+  { ten: "Bài 1 – Đề 3. Dao động điều hoà", mon: "Vật lý", lop: "11", loai: "Luyện tập", tep: "de/vl11-bai01-de3.txt", thoiGian: 50, ngay: "2026-12-14" },
+  // (đề cũ, đã thay bằng 3 đề 28 câu) { ten: "Bài 1. Dao động điều hoà", mon: "Vật lý", lop: "11", loai: "Luyện tập", tep: "de/vl11-bai01-dao-dong-dieu-hoa.txt", thoiGian: 20, ngay: "2026-11-19" },
   { ten: "Bài 2. Mô tả dao động điều hoà", mon: "Vật lý", lop: "11", loai: "Luyện tập", tep: "de/vl11-bai02-mo-ta-dao-dong.txt", thoiGian: 20, ngay: "2026-11-19" },
   { ten: "Bài 3. Vận tốc, gia tốc trong dao động điều hoà", mon: "Vật lý", lop: "11", loai: "Luyện tập", tep: "de/vl11-bai03-van-toc-gia-toc.txt", thoiGian: 20, ngay: "2026-11-19" },
   { ten: "Bài 4. Bài tập về dao động điều hoà", mon: "Vật lý", lop: "11", loai: "Luyện tập", tep: "de/vl11-bai04-bai-tap-dao-dong.txt", thoiGian: 25, ngay: "2026-11-19" },
