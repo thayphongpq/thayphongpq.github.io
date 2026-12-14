@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Arial, Helvetica, sans-serif">
+  <rect width="800" height="380" fill="#ffffff"/>
+  <!-- CON LẮC LÒ XO -->
+  <text x="30" y="36" font-size="18" font-weight="bold" fill="#333">a) Con lắc lò xo · spring–mass system</text>
+  <rect x="40" y="110" width="16" height="130" fill="#9e9e9e"/>
+  <line x1="40" y1="240" x2="380" y2="240" stroke="#555" stroke-width="3"/>
+  <polyline fill="none" stroke="#1565c0" stroke-width="3" points="56,200 76,200 86,180 106,220 126,180 146,220 166,180 186,220 206,180 216,200 236,200"/>
+  <rect x="236" y="165" width="70" height="70" rx="6" fill="#ef6c00"/>
+  <text x="262" y="208" font-size="20" fill="#fff" font-weight="bold">m</text>
+  <text x="130" y="166" font-size="20" fill="#1565c0">k</text>
+  <line x1="271" y1="250" x2="271" y2="290" stroke="#777" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="252" y="310" font-size="17" fill="#333">O (VTCB)</text>
+  <line x1="276" y1="140" x2="350" y2="140" stroke="#c62828" stroke-width="2.5"/>
+  <polygon points="350,134 362,140 350,146" fill="#c62828"/>
+  <text x="318" y="128" font-size="18" fill="#c62828">x</text>
+  <text x="40" y="346" font-size="18" fill="#333">Wt = ½kx² ;  ω = √(k/m) ;  T = 2π√(m/k)</text>
+  <!-- CON LẮC ĐƠN -->
+  <text x="450" y="36" font-size="18" font-weight="bold" fill="#333">b) Con lắc đơn · simple pendulum</text>
+  <line x1="520" y1="60" x2="720" y2="60" stroke="#555" stroke-width="4"/>
+  <line x1="620" y1="60" x2="620" y2="270" stroke="#777" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <line x1="620" y1="60" x2="690" y2="257" stroke="#333" stroke-width="2.5"/>
+  <circle cx="690" cy="257" r="16" fill="#ef6c00"/>
+  <path d="M620,120 A60,60 0 0 0 640,117" fill="none" stroke="#6a1b9a" stroke-width="2.5"/>
+  <text x="632" y="150" font-size="20" fill="#6a1b9a">α</text>
+  <text x="580" y="170" font-size="20" fill="#333">l</text>
+  <path d="M620,270 Q655,268 676,262" fill="none" stroke="#c62828" stroke-width="2.5"/>
+  <text x="630" y="296" font-size="18" fill="#c62828">s = lα</text>
+  <text x="560" y="276" font-size="16" fill="#555">Wt = 0</text>
+  <text x="440" y="346" font-size="18" fill="#333">Wt = mgl(1 − cos α) ≈ ½(mg/l)s²</text>
+  <text x="440" y="372" font-size="18" fill="#333">ω = √(g/l) ;  T = 2π√(l/g)</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, Helvetica, sans-serif">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <!-- trục -->
+  <line x1="90" y1="340" x2="740" y2="340" stroke="#333" stroke-width="2"/>
+  <polygon points="740,334 752,340 740,346" fill="#333"/>
+  <line x1="400" y1="360" x2="400" y2="40" stroke="#333" stroke-width="2"/>
+  <polygon points="394,40 400,28 406,40" fill="#333"/>
+  <text x="758" y="346" font-size="20" fill="#333">x</text>
+  <text x="410" y="38" font-size="20" fill="#333">W</text>
+  <!-- cơ năng -->
+  <line x1="140" y1="80" x2="660" y2="80" stroke="#2e7d32" stroke-width="3"/>
+  <text x="668" y="86" font-size="18" fill="#2e7d32">W = ½mω²A²</text>
+  <!-- thế năng: parabol bề lõm hướng lên -->
+  <path d="M140,80 Q400,600 660,80" fill="none" stroke="#1565c0" stroke-width="4"/>
+  <!-- động năng: parabol bề lõm hướng xuống -->
+  <path d="M140,340 Q400,-180 660,340" fill="none" stroke="#c62828" stroke-width="4"/>
+  <!-- điểm Wđ = Wt -->
+  <line x1="216" y1="210" x2="216" y2="340" stroke="#777" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <line x1="584" y1="210" x2="584" y2="340" stroke="#777" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <circle cx="216" cy="210" r="6" fill="#6a1b9a"/>
+  <circle cx="584" cy="210" r="6" fill="#6a1b9a"/>
+  <line x1="140" y1="80" x2="140" y2="340" stroke="#777" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <line x1="660" y1="80" x2="660" y2="340" stroke="#777" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <!-- nhãn -->
+  <text x="128" y="366" font-size="18" fill="#333">−A</text>
+  <text x="652" y="366" font-size="18" fill="#333">A</text>
+  <text x="392" y="366" font-size="18" fill="#333">O</text>
+  <text x="170" y="388" font-size="16" fill="#6a1b9a">−A/√2</text>
+  <text x="560" y="388" font-size="16" fill="#6a1b9a">A/√2</text>
+  <text x="430" y="130" font-size="20" fill="#c62828" font-weight="bold">Wđ</text>
+  <text x="250" y="300" font-size="20" fill="#1565c0" font-weight="bold">Wt</text>
+  <text x="520" y="300" font-size="20" fill="#1565c0" font-weight="bold">Wt</text>
+  <text x="604" y="206" font-size="16" fill="#6a1b9a">Wđ = Wt = W/2</text>
+</svg>
