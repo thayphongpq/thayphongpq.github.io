@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+  <!-- lưới -->
+  <g stroke="#e3e3e3" stroke-width="1">
+    <line x1="145" y1="50" x2="145" y2="310"/><line x1="220" y1="50" x2="220" y2="310"/><line x1="295" y1="50" x2="295" y2="310"/>
+    <line x1="370" y1="50" x2="370" y2="310"/><line x1="445" y1="50" x2="445" y2="310"/><line x1="520" y1="50" x2="520" y2="310"/>
+    <line x1="595" y1="50" x2="595" y2="310"/><line x1="670" y1="50" x2="670" y2="310"/>
+    <line x1="70" y1="70" x2="700" y2="70"/><line x1="70" y1="125" x2="700" y2="125"/>
+    <line x1="70" y1="235" x2="700" y2="235"/><line x1="70" y1="290" x2="700" y2="290"/>
+  </g>
+  <!-- trục -->
+  <g stroke="#222" stroke-width="2" fill="none">
+    <line x1="70" y1="330" x2="70" y2="30"/>
+    <polyline points="62,42 70,28 78,42"/>
+    <line x1="70" y1="180" x2="740" y2="180"/>
+    <polyline points="728,172 742,180 728,188"/>
+  </g>
+  <text x="80" y="34" font-size="18" fill="#222">x, v, a</text>
+  <text x="748" y="186" font-size="20" fill="#222" font-style="italic">t</text>
+  <text x="52" y="186" font-size="18" fill="#222">O</text>
+  <!-- vạch chia -->
+  <g font-size="18" fill="#222" text-anchor="middle">
+    <text x="220" y="208">T/4</text><text x="370" y="208">T/2</text><text x="520" y="208">3T/4</text><text x="670" y="208">T</text>
+  </g>
+  <!-- đường 1: v (cos) -->
+  <path d="M70,70 C179,70 261,290 370,290 S561,70 670,70" fill="none" stroke="#2f7fd1" stroke-width="4"/>
+  <!-- đường 2: x (sin) -->
+  <path d="M70,180 C191,33.3 249,33.3 370,180 S549,326.7 670,180" fill="none" stroke="#e8962e" stroke-width="4"/>
+  <!-- đường 3: a (-sin) -->
+  <path d="M70,180 C191,326.7 249,326.7 370,180 S549,33.3 670,180" fill="none" stroke="#333333" stroke-width="4"/>
+  <!-- nhãn -->
+  <g font-size="22" font-weight="bold">
+    <circle cx="112" cy="50" r="15" fill="#2f7fd1"/><text x="112" y="58" fill="#fff" text-anchor="middle">1</text>
+    <circle cx="220" cy="48" r="15" fill="#e8962e"/><text x="220" y="56" fill="#fff" text-anchor="middle">2</text>
+    <circle cx="220" cy="330" r="15" fill="#333333"/><text x="220" y="338" fill="#fff" text-anchor="middle">3</text>
+  </g>
+  <text x="400" y="368" font-size="17" fill="#444" text-anchor="middle">Hình 4.1 (vẽ lại) · ω = 1 rad/s · Figure 4.1 (redrawn)</text>
+</svg>

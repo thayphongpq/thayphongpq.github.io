@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <!-- màn -->
+  <rect x="60" y="40" width="500" height="12" fill="#9aa5b1"/>
+  <text x="66" y="30" font-size="18" fill="#222">Màn · Screen</text>
+  <!-- trục x trên màn -->
+  <line x1="300" y1="36" x2="300" y2="58" stroke="#222" stroke-width="2"/>
+  <text x="293" y="76" font-size="17" fill="#222">O</text>
+  <!-- bàn xoay -->
+  <circle cx="300" cy="250" r="120" fill="#fbf3e6" stroke="#b0641a" stroke-width="3"/>
+  <circle cx="300" cy="250" r="5" fill="#222"/>
+  <!-- vị trí ban đầu -->
+  <line x1="300" y1="250" x2="420" y2="250" stroke="#b0641a" stroke-width="2"/>
+  <circle cx="420" cy="250" r="9" fill="#d9534f"/>
+  <text x="330" y="276" font-size="17" fill="#b0641a">A = 15 cm</text>
+  <!-- vị trí sau khi quay 60° -->
+  <line x1="300" y1="250" x2="360" y2="146.1" stroke="#2a8a3e" stroke-width="2"/>
+  <circle cx="360" cy="146.1" r="9" fill="#2a8a3e"/>
+  <path d="M340,250 A40,40 0 0,0 320,215.4" fill="none" stroke="#2a8a3e" stroke-width="2"/>
+  <text x="344" y="234" font-size="17" fill="#2a8a3e">60°</text>
+  <!-- tia chiếu lên màn -->
+  <line x1="420" y1="241" x2="420" y2="52" stroke="#d9534f" stroke-width="2" stroke-dasharray="7,5"/>
+  <line x1="360" y1="137" x2="360" y2="52" stroke="#2a8a3e" stroke-width="2" stroke-dasharray="7,5"/>
+  <!-- quả nặng con lắc (phía sau bàn xoay) -->
+  <circle cx="420" cy="100" r="13" fill="#555"/>
+  <text x="440" y="98" font-size="17" fill="#333">Quả nặng</text>
+  <text x="440" y="120" font-size="17" fill="#555">Bob</text>
+  <!-- bóng trên màn -->
+  <rect x="414" y="40" width="12" height="12" fill="#d9534f"/>
+  <rect x="354" y="40" width="12" height="12" fill="#2a8a3e"/>
+  <text x="352" y="100" font-size="16" fill="#2a8a3e" text-anchor="end">x = 7,5 cm</text>
+  <!-- ánh sáng song song -->
+  <g stroke="#e8962e" stroke-width="2.5" fill="none">
+    <line x1="110" y1="410" x2="110" y2="70"/><polyline points="102,84 110,70 118,84"/>
+    <line x1="160" y1="410" x2="160" y2="70"/><polyline points="152,84 160,70 168,84"/>
+    <line x1="540" y1="410" x2="540" y2="70"/><polyline points="532,84 540,70 548,84"/>
+  </g>
+  <text x="60" y="424" font-size="16" fill="#b0641a">Ánh sáng song song từ phía trước · Parallel light from the front</text>
+  <!-- chú thích bên phải -->
+  <g font-size="18" fill="#222">
+    <text x="580" y="140" font-weight="bold">Nhìn từ trên xuống</text>
+    <text x="580" y="164" fill="#555">Top view</text>
+    <text x="580" y="208">ω = 2π rad/s</text>
+    <text x="580" y="236">A = 15 cm</text>
+    <text x="580" y="280">t = 0: x = A</text>
+    <text x="580" y="308">Quay 60°:</text>
+    <text x="580" y="336">x = A cos 60°</text>
+    <text x="580" y="364" fill="#555">Turn 60°: x = A cos 60°</text>
+  </g>
+</svg>

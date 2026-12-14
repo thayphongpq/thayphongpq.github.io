@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <!-- đường tròn bán kính A -->
+  <circle cx="230" cy="215" r="140" fill="#f4f8fd" stroke="#2f7fd1" stroke-width="3"/>
+  <!-- trục Ox -->
+  <g stroke="#222" stroke-width="2" fill="none">
+    <line x1="50" y1="215" x2="420" y2="215"/>
+    <polyline points="408,207 422,215 408,223"/>
+  </g>
+  <text x="408" y="200" font-size="20" fill="#222" font-style="italic">x</text>
+  <circle cx="230" cy="215" r="4" fill="#222"/>
+  <text x="214" y="240" font-size="18" fill="#222">O</text>
+  <text x="62" y="240" font-size="18" fill="#222">−A</text>
+  <text x="374" y="240" font-size="18" fill="#222">A</text>
+  <!-- bán kính OM0 -->
+  <line x1="230" y1="215" x2="300" y2="336.2" stroke="#d9534f" stroke-width="3"/>
+  <circle cx="300" cy="336.2" r="8" fill="#d9534f"/>
+  <text x="312" y="356" font-size="20" fill="#d9534f" font-weight="bold">M₀</text>
+  <!-- hình chiếu -->
+  <line x1="300" y1="336.2" x2="300" y2="215" stroke="#d9534f" stroke-width="2" stroke-dasharray="7,5"/>
+  <circle cx="300" cy="215" r="6" fill="#e8962e"/>
+  <text x="282" y="200" font-size="18" fill="#b0641a">x₀</text>
+  <!-- góc phi -->
+  <path d="M290,215 A60,60 0 0,1 260,267" fill="none" stroke="#2a8a3e" stroke-width="3"/>
+  <text x="290" y="262" font-size="20" fill="#2a8a3e" font-style="italic">φ</text>
+  <!-- chiều quay -->
+  <path d="M385,271.4 A165,165 0 0,0 385,158.6" fill="none" stroke="#555" stroke-width="2.5"/>
+  <polyline points="374,168 385,156 389,172" fill="none" stroke="#555" stroke-width="2.5"/>
+  <text x="394" y="150" font-size="20" fill="#555" font-style="italic">ω</text>
+  <!-- chữ bên phải -->
+  <g font-size="18" fill="#222">
+    <text x="455" y="60" font-weight="bold">Tròn đều ↔ dao động điều hoà</text>
+    <text x="455" y="86" fill="#555">Circular motion ↔ SHM</text>
+    <text x="455" y="130">• cos φ = x₀/A</text>
+    <text x="455" y="172">• M₀ ở nửa dưới: v₀ &gt; 0, φ &lt; 0</text>
+    <text x="471" y="196" fill="#555">Lower half: v₀ &gt; 0, φ &lt; 0</text>
+    <text x="455" y="238">• M₀ ở nửa trên: v₀ &lt; 0, φ &gt; 0</text>
+    <text x="471" y="262" fill="#555">Upper half: v₀ &lt; 0, φ &gt; 0</text>
+    <text x="455" y="304">• Ví dụ: x₀ = A/2, v₀ &gt; 0</text>
+    <text x="471" y="328">→ φ = −π/3</text>
+    <text x="455" y="370" fill="#555">Example: x₀ = A/2, v₀ &gt; 0</text>
+    <text x="471" y="394" fill="#555">→ φ = −π/3</text>
+  </g>
+</svg>
