@@ -1,0 +1,162 @@
+VẬT LÍ 11 - CHƯƠNG I. DAO ĐỘNG - BÀI 1. DAO ĐỘNG ĐIỀU HOÀ - ĐỀ 1
+Đề kiểm tra theo cấu trúc thi tốt nghiệp THPT (biên soạn: thầy Lâm Thế Phong, THPT An Thới)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Dao động cơ là
+*A. chuyển động qua lại của vật quanh vị trí cân bằng.
+B. chuyển động thẳng đều của vật.
+C. chuyển động tròn đều của vật.
+D. chuyển động rơi tự do của vật.
+
+Câu 2. Dao động của một vật là tuần hoàn nếu
+A. vật luôn chuyển động theo một chiều.
+*B. sau những khoảng thời gian bằng nhau, vật trở lại vị trí cũ theo hướng cũ.
+C. vật chuyển động với tốc độ không đổi.
+D. vật chỉ đi qua vị trí cân bằng một lần.
+
+Câu 3. Dao động nào sau đây là dao động không tuần hoàn?
+A. Dao động của quả lắc đồng hồ đang chạy.
+B. Dao động của pit-tông trong xilanh của động cơ đang chạy ổn định.
+*C. Dao động của cành cây đu đưa khi gió thổi.
+D. Dao động của con lắc lò xo khi bỏ qua mọi lực cản.
+
+Câu 4. Dao động tuần hoàn đơn giản nhất là
+A. dao động của cành cây trong gió.
+*B. dao động điều hoà.
+C. chuyển động tròn đều.
+D. chuyển động thẳng biến đổi đều.
+
+Câu 5. Đồ thị li độ – thời gian của một vật dao động điều hoà là
+A. một đường thẳng.
+B. một đường parabol.
+*C. một đường hình sin.
+D. một đường tròn.
+
+Câu 6. Trong phương trình dao động điều hoà $x = A\cos(\omega t + \varphi)$, đại lượng $A$ được gọi là
+A. li độ.
+*B. biên độ dao động.
+C. pha ban đầu.
+D. pha của dao động.
+
+Câu 7. Đơn vị của pha dao động là
+A. giây (s).
+B. mét (m).
+*C. radian (rad).
+D. héc (Hz).
+
+Câu 8. Trong phương trình dao động điều hoà $x = A\cos(\omega t + \varphi)$, đại lượng $(\omega t + \varphi)$ được gọi là
+A. biên độ dao động.
+B. li độ của vật.
+*C. pha của dao động ở thời điểm t.
+D. pha ban đầu.
+
+Câu 9. Biên độ A của một dao động điều hoà
+A. thay đổi theo thời gian.
+*B. là một hằng số dương.
+C. có thể âm hoặc dương.
+D. luôn bằng 0.
+
+Câu 10. Li độ của một vật dao động điều hoà với biên độ A có giá trị
+A. luôn bằng A.
+B. luôn dương.
+*C. nằm trong khoảng từ −A đến A.
+D. nằm trong khoảng từ 0 đến 2A.
+
+Câu 11. Một vật dao động điều hoà với phương trình $x = 6\cos\left(5\pi t + \dfrac{\pi}{4}\right)$ (cm). Biên độ dao động của vật là
+*A. 6 cm.
+B. 12 cm.
+C. 5π cm.
+D. 3 cm.
+
+Câu 12. Một vật dao động điều hoà với phương trình $x = 4\cos\left(2\pi t - \dfrac{\pi}{3}\right)$ (cm). Pha ban đầu của dao động là
+A. $\dfrac{\pi}{3}$ rad.
+*B. $-\dfrac{\pi}{3}$ rad.
+C. $2\pi$ rad.
+D. $\dfrac{2\pi}{3}$ rad.
+
+Câu 13. Một vật dao động điều hoà với phương trình $x = 5\cos\left(\pi t + \dfrac{\pi}{6}\right)$ (cm). Pha của dao động ở thời điểm t = 1 s là
+A. $\dfrac{\pi}{6}$ rad.
+B. $\dfrac{5\pi}{6}$ rad.
+*C. $\dfrac{7\pi}{6}$ rad.
+D. $\pi$ rad.
+
+Câu 14. Một vật dao động điều hoà với phương trình $x = 8\cos(2\pi t)$ (cm). Li độ của vật ở thời điểm $t = \dfrac{1}{6}$ s là
+A. 8 cm.
+*B. 4 cm.
+C. −4 cm.
+D. 0 cm.
+
+Câu 15. Một vật dao động điều hoà với phương trình $x = -5\cos(2\pi t)$ (cm). Biên độ và pha ban đầu của dao động lần lượt là
+A. −5 cm và 0 rad.
+*B. 5 cm và π rad.
+C. 5 cm và 0 rad.
+D. −5 cm và π rad.
+
+Câu 16. Trong phương trình dao động điều hoà $x = A\cos(\omega t + \varphi)$, đại lượng thay đổi theo thời gian là
+A. A.
+B. ω.
+C. φ.
+*D. x.
+
+Câu 17. Một vật dao động điều hoà với phương trình $x = 3\cos(\pi t + \pi)$ (cm). Ở thời điểm t = 0, vật ở
+A. vị trí cân bằng.
+B. vị trí biên dương (x = 3 cm).
+*C. vị trí biên âm (x = −3 cm).
+D. vị trí có li độ 1,5 cm.
+
+Câu 18. Dao động của con lắc đơn được coi là dao động điều hoà khi
+A. biên độ góc lớn hơn 30°.
+*B. biên độ góc nhỏ (khoảng 10° trở xuống) và bỏ qua lực cản.
+C. dây treo bị dãn.
+D. vật nặng có khối lượng rất nhỏ so với dây.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một vật dao động điều hoà với phương trình $x = 10\cos\left(4\pi t + \dfrac{\pi}{3}\right)$ (cm).
+a) Biên độ dao động của vật là 10 cm. (Đ)
+b) Pha ban đầu của dao động là $\dfrac{\pi}{3}$ rad. (Đ)
+c) Ở thời điểm t = 0, li độ của vật là 5 cm. (Đ)
+d) Ở thời điểm t = 0,5 s, li độ của vật là −5 cm. (S)
+Lời giải: Ở t = 0,5 s pha là $2\pi + \dfrac{\pi}{3}$ nên $x = 10\cos\dfrac{\pi}{3} = 5$ cm.
+
+Câu 2. Xét các phát biểu về dao động cơ.
+a) Chuyển động của chiếc đu đung đưa là một dao động cơ. (Đ)
+b) Mọi dao động tuần hoàn đều là dao động điều hoà. (S)
+c) Vị trí cân bằng của con lắc là vị trí mà vật đứng yên khi con lắc chưa dao động. (Đ)
+d) Khi vật dao động điều hoà đi qua vị trí cân bằng thì li độ của vật bằng biên độ. (S)
+
+Câu 3. Pit-tông của một động cơ dao động điều hoà trên một đoạn thẳng dài 12 cm. Chọn gốc toạ độ ở trung điểm của đoạn thẳng; li độ của một điểm trên mặt pit-tông có dạng $x = A\cos(20\pi t)$ (cm).
+a) Biên độ dao động của điểm đó là 6 cm. (Đ)
+b) Ở thời điểm t = 0, điểm đó ở một vị trí biên. (Đ)
+c) Ở thời điểm $t = \dfrac{1}{60}$ s, li độ của điểm đó là 3 cm. (Đ)
+d) Trong quá trình dao động, li độ lớn nhất của điểm đó là 12 cm. (S)
+Lời giải: A = 12 : 2 = 6 cm; ở $t = \dfrac{1}{60}$ s pha là $\dfrac{\pi}{3}$ nên x = 3 cm; li độ lớn nhất bằng A = 6 cm.
+
+Câu 4. Điểm M chuyển động tròn đều trên đường tròn tâm O, bán kính 4 cm, ngược chiều kim đồng hồ với tốc độ góc π rad/s. Gọi Q là hình chiếu của M trên trục Ox đi qua O. Ở thời điểm t = 0, bán kính OM hợp với chiều dương trục Ox góc $\dfrac{\pi}{3}$.
+a) Điểm Q dao động điều hoà với biên độ 4 cm. (Đ)
+b) Phương trình li độ của Q là $x = 4\cos\left(\pi t + \dfrac{\pi}{3}\right)$ (cm). (Đ)
+c) Ở thời điểm t = 0, li độ của Q là 2 cm. (Đ)
+d) Ở thời điểm t = 1 s, điểm Q ở vị trí cân bằng. (S)
+Lời giải: Ở t = 1 s: $x = 4\cos\dfrac{4\pi}{3} = -2$ cm.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một vật dao động điều hoà với phương trình $x = 12\cos\left(2\pi t + \dfrac{\pi}{3}\right)$ (cm). Li độ của vật ở thời điểm t = 0 là bao nhiêu xentimét?
+Đáp án: 6
+
+Câu 2. Một vật dao động điều hoà với phương trình $x = 10\cos\left(\pi t + \dfrac{\pi}{4}\right)$ (cm). Li độ của vật ở thời điểm t = 0,75 s là bao nhiêu xentimét?
+Đáp án: -10|−10
+Lời giải: Pha ở t = 0,75 s là π nên x = −10 cm.
+
+Câu 3. Một vật dao động điều hoà trên một đoạn thẳng dài 18 cm. Biên độ dao động của vật là bao nhiêu xentimét?
+Đáp án: 9
+
+Câu 4. Một vật dao động điều hoà với phương trình $x = 4\cos\left(5\pi t + \dfrac{\pi}{6}\right)$ (cm). Pha của dao động ở thời điểm t = 0,2 s là bao nhiêu radian? (Lấy π = 3,14; làm tròn đến hàng phần trăm.)
+Đáp án: 3,66|3.66|3,67|3.67
+Lời giải: Pha = π + π/6 = 7π/6 ≈ 3,66 rad.
+
+Câu 5. Điểm M chuyển động tròn đều trên đường tròn bán kính 15 cm. Hình chiếu của M trên một đường kính dao động điều hoà. Khoảng cách giữa hai vị trí biên của hình chiếu là bao nhiêu xentimét?
+Đáp án: 30
+
+Câu 6. Một vật dao động điều hoà với phương trình $x = 5\cos(2\pi t + \pi)$ (cm). Li độ của vật ở thời điểm t = 1,25 s là bao nhiêu xentimét?
+Đáp án: 0
+Lời giải: Pha = 2,5π + π = 3,5π; cos 3,5π = 0.
