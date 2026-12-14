@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Arial, Helvetica, sans-serif" font-size="18">
+<rect width="800" height="380" fill="#ffffff"/>
+<g stroke="#bdbdbd" stroke-width="1">
+<line x1="90" y1="70" x2="750" y2="70"/>
+<line x1="90" y1="130" x2="750" y2="130"/>
+<line x1="90" y1="250" x2="750" y2="250"/>
+<line x1="90" y1="310" x2="750" y2="310"/>
+<line x1="200" y1="60" x2="200" y2="320"/>
+<line x1="310" y1="60" x2="310" y2="320"/>
+<line x1="420" y1="60" x2="420" y2="320"/>
+<line x1="530" y1="60" x2="530" y2="320"/>
+<line x1="640" y1="60" x2="640" y2="320"/>
+<line x1="750" y1="60" x2="750" y2="320"/>
+</g>
+<g stroke="#212121" stroke-width="2" fill="#212121">
+<line x1="90" y1="190" x2="770" y2="190"/>
+<polygon points="780,190 768,184 768,196" stroke="none"/>
+<line x1="90" y1="340" x2="90" y2="30"/>
+<polygon points="90,20 84,32 96,32" stroke="none"/>
+</g>
+<path d="M90,190 C125.9,128.5 160.2,70 200,70 C239.8,70 274.1,128.5 310,190 C345.9,251.5 380.2,310 420,310 C459.8,310 494.1,251.5 530,190 C565.9,128.5 600.2,70 640,70 C679.8,70 714.1,128.5 750,190" fill="none" stroke="#1565c0" stroke-width="4"/>
+<g fill="#212121">
+<text x="100" y="26">x (mm)</text>
+<text x="52" y="76">40</text>
+<text x="52" y="136">20</text>
+<text x="66" y="196">0</text>
+<text x="42" y="256">−20</text>
+<text x="42" y="316">−40</text>
+<text x="186" y="214">0,5</text>
+<text x="296" y="214">1,0</text>
+<text x="406" y="214">1,5</text>
+<text x="516" y="214">2,0</text>
+<text x="626" y="214">2,5</text>
+<text x="736" y="214">3,0</text>
+<text x="700" y="360">t (s)</text>
+</g>
+</svg>

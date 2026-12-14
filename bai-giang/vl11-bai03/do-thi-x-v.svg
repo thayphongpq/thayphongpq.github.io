@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" font-family="Arial, Helvetica, sans-serif" font-size="18">
+<rect width="800" height="460" fill="#ffffff"/>
+<g stroke="#9e9e9e" stroke-width="1" stroke-dasharray="5 5">
+<line x1="226" y1="25" x2="226" y2="420"/>
+<line x1="362" y1="25" x2="362" y2="420"/>
+<line x1="498" y1="25" x2="498" y2="420"/>
+<line x1="634" y1="25" x2="634" y2="420"/>
+<line x1="90" y1="35" x2="770" y2="35"/>
+<line x1="90" y1="185" x2="770" y2="185"/>
+<line x1="90" y1="255" x2="770" y2="255"/>
+<line x1="90" y1="405" x2="770" y2="405"/>
+</g>
+<g stroke="#212121" stroke-width="2" fill="#212121">
+<line x1="90" y1="110" x2="780" y2="110"/>
+<polygon points="790,110 778,104 778,116" stroke="none"/>
+<line x1="90" y1="200" x2="90" y2="22"/>
+<polygon points="90,12 84,24 96,24" stroke="none"/>
+<line x1="90" y1="330" x2="780" y2="330"/>
+<polygon points="790,330 778,324 778,336" stroke="none"/>
+<line x1="90" y1="420" x2="90" y2="242"/>
+<polygon points="90,232 84,244 96,244" stroke="none"/>
+</g>
+<path d="M90,35 C139.2,35 181.7,71.6 226,110 C270.3,148.4 312.8,185 362,185 C411.2,185 453.7,148.4 498,110 C542.3,71.6 584.8,35 634,35 C683.2,35 725.7,71.6 770,110" fill="none" stroke="#1565c0" stroke-width="4"/>
+<path d="M90,330 C134.3,368.4 176.8,405 226,405 C275.2,405 317.7,368.4 362,330 C406.3,291.6 448.8,255 498,255 C547.2,255 589.7,291.6 634,330 C678.3,368.4 720.8,405 770,405" fill="none" stroke="#2e7d32" stroke-width="4"/>
+<g fill="#212121">
+<text x="100" y="20" fill="#1565c0" font-weight="bold">x</text>
+<text x="62" y="41">A</text>
+<text x="50" y="191">−A</text>
+<text x="66" y="116">O</text>
+<text x="100" y="240" fill="#2e7d32" font-weight="bold">v</text>
+<text x="44" y="261">ωA</text>
+<text x="34" y="411">−ωA</text>
+<text x="66" y="336">O</text>
+<text x="735" y="140">t</text>
+<text x="735" y="360">t</text>
+<text x="206" y="448">T/4</text>
+<text x="342" y="448">T/2</text>
+<text x="468" y="448">3T/4</text>
+<text x="626" y="448">T</text>
+</g>
+</svg>

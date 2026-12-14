@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Arial, Helvetica, sans-serif" font-size="18">
+<rect width="800" height="360" fill="#ffffff"/>
+<g stroke="#212121" stroke-width="2" fill="#212121">
+<line x1="60" y1="130" x2="755" y2="130"/>
+<polygon points="765,130 753,124 753,136" stroke="none"/>
+<line x1="60" y1="290" x2="755" y2="290"/>
+<polygon points="765,290 753,284 753,296" stroke="none"/>
+</g>
+<g stroke="#757575" stroke-width="1" stroke-dasharray="4 4">
+<line x1="120" y1="40" x2="120" y2="330"/>
+<line x1="270" y1="40" x2="270" y2="330"/>
+<line x1="420" y1="40" x2="420" y2="330"/>
+<line x1="570" y1="40" x2="570" y2="330"/>
+<line x1="720" y1="40" x2="720" y2="330"/>
+</g>
+<g fill="#1565c0">
+<circle cx="120" cy="130" r="12"/><circle cx="270" cy="130" r="12"/><circle cx="420" cy="130" r="12"/><circle cx="570" cy="130" r="12"/><circle cx="720" cy="130" r="12"/>
+<circle cx="120" cy="290" r="12"/><circle cx="270" cy="290" r="12"/><circle cx="420" cy="290" r="12"/><circle cx="570" cy="290" r="12"/><circle cx="720" cy="290" r="12"/>
+</g>
+<g stroke="#c62828" stroke-width="5" fill="#c62828">
+<line x1="120" y1="95" x2="188" y2="95"/><polygon points="200,95 186,88 186,102" stroke="none"/>
+<line x1="270" y1="95" x2="298" y2="95"/><polygon points="310,95 296,88 296,102" stroke="none"/>
+<line x1="570" y1="95" x2="542" y2="95"/><polygon points="530,95 544,88 544,102" stroke="none"/>
+<line x1="720" y1="95" x2="652" y2="95"/><polygon points="640,95 654,88 654,102" stroke="none"/>
+</g>
+<g stroke="#2e7d32" stroke-width="5" fill="#2e7d32">
+<line x1="270" y1="255" x2="213" y2="255"/><polygon points="201,255 215,248 215,262" stroke="none"/>
+<line x1="420" y1="255" x2="352" y2="255"/><polygon points="340,255 354,248 354,262" stroke="none"/>
+<line x1="570" y1="255" x2="513" y2="255"/><polygon points="501,255 515,248 515,262" stroke="none"/>
+</g>
+<g fill="#212121">
+<text x="20" y="102" fill="#c62828" font-weight="bold">a⃗</text>
+<text x="20" y="262" fill="#2e7d32" font-weight="bold">v⃗</text>
+<text x="404" y="88" fill="#c62828">a = 0</text>
+<text x="100" y="244" fill="#2e7d32">v = 0</text>
+<text x="700" y="244" fill="#2e7d32">v = 0</text>
+<text x="104" y="160">−A</text>
+<text x="246" y="160">−A/2</text>
+<text x="413" y="160">O</text>
+<text x="550" y="160">A/2</text>
+<text x="712" y="160">A</text>
+<text x="104" y="322">−A</text>
+<text x="246" y="322">−A/2</text>
+<text x="413" y="322">O</text>
+<text x="550" y="322">A/2</text>
+<text x="712" y="322">A</text>
+<text x="750" y="118">x</text>
+<text x="750" y="278">x</text>
+</g>
+</svg>

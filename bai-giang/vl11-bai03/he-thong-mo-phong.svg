@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" font-family="Arial, Helvetica, sans-serif" font-size="20">
+<rect width="800" height="260" fill="#ffffff"/>
+<g stroke-width="3">
+<rect x="20" y="60" width="200" height="140" rx="14" fill="#e3f2fd" stroke="#1565c0"/>
+<rect x="300" y="60" width="200" height="140" rx="14" fill="#fff3e0" stroke="#ef6c00"/>
+<rect x="580" y="60" width="200" height="140" rx="14" fill="#e8f5e9" stroke="#2e7d32"/>
+</g>
+<g stroke="#424242" stroke-width="4" fill="#424242">
+<line x1="222" y1="130" x2="284" y2="130"/><polygon points="296,130 282,122 282,138" stroke="none"/>
+<line x1="502" y1="130" x2="564" y2="130"/><polygon points="576,130 562,122 562,138" stroke="none"/>
+</g>
+<g fill="#212121" text-anchor="middle">
+<text x="120" y="40" font-weight="bold" fill="#1565c0">INPUT</text>
+<text x="400" y="40" font-weight="bold" fill="#ef6c00">MODEL</text>
+<text x="680" y="40" font-weight="bold" fill="#2e7d32">OUTPUT</text>
+<text x="120" y="110">x(t)</text>
+<text x="120" y="145">t, x, t, x, …</text>
+<text x="120" y="180" font-size="18">(sensor / data)</text>
+<text x="400" y="110">v ≈ Δx/Δt</text>
+<text x="400" y="145">a ≈ Δv/Δt</text>
+<text x="400" y="180">a = −ω²x</text>
+<text x="680" y="110">v – t</text>
+<text x="680" y="145">a – t</text>
+<text x="680" y="180" font-size="18">(graphs)</text>
+</g>
+</svg>
