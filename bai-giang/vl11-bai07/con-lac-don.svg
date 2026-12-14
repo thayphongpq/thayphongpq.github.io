@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <!-- giá treo -->
+  <rect x="330" y="22" width="140" height="10" fill="#888"/>
+  <g stroke="#888" stroke-width="2">
+    <line x1="340" y1="22" x2="352" y2="10"/><line x1="365" y1="22" x2="377" y2="10"/><line x1="390" y1="22" x2="402" y2="10"/>
+    <line x1="415" y1="22" x2="427" y2="10"/><line x1="440" y1="22" x2="452" y2="10"/>
+  </g>
+  <!-- đường thẳng đứng qua Q -->
+  <line x1="400" y1="32" x2="400" y2="352" stroke="#999" stroke-width="2" stroke-dasharray="8 6"/>
+  <!-- cung AOB -->
+  <path d="M297.4,321.9 A300,300 0 0 0 502.6,321.9" fill="none" stroke="#2f7fd1" stroke-width="3" stroke-dasharray="10 6"/>
+  <!-- dây treo tại A, B, C -->
+  <line x1="400" y1="32" x2="297.4" y2="321.9" stroke="#222" stroke-width="2.5"/>
+  <line x1="400" y1="32" x2="502.6" y2="321.9" stroke="#bbb" stroke-width="2"/>
+  <line x1="400" y1="32" x2="452.1" y2="327.4" stroke="#e07020" stroke-width="2.5"/>
+  <!-- góc α0 và α -->
+  <path d="M400,112 A80,80 0 0 1 373,107.4" fill="none" stroke="#222" stroke-width="2"/>
+  <text x="368" y="152" font-size="20" fill="#222">α₀</text>
+  <path d="M400,152 A120,120 0 0 0 420.8,150.2" fill="none" stroke="#e07020" stroke-width="2"/>
+  <text x="406" y="206" font-size="20" fill="#e07020">α</text>
+  <!-- mức độ cao -->
+  <line x1="297.4" y1="321.9" x2="400" y2="321.9" stroke="#2a9d5c" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="502.6" y1="321.9" x2="560" y2="321.9" stroke="#2a9d5c" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="400" y1="332" x2="560" y2="332" stroke="#2a9d5c" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- các vật nặng -->
+  <circle cx="297.4" cy="321.9" r="13" fill="#2f7fd1"/>
+  <circle cx="502.6" cy="321.9" r="13" fill="#cfe0f5" stroke="#2f7fd1" stroke-width="2"/>
+  <circle cx="400" cy="332" r="13" fill="#cfe0f5" stroke="#2f7fd1" stroke-width="2"/>
+  <circle cx="452.1" cy="327.4" r="11" fill="#e07020"/>
+  <!-- nhãn -->
+  <text x="410" y="56" font-size="20" fill="#222">Q</text>
+  <text x="262" y="318" font-size="22" font-weight="bold" fill="#222">A</text>
+  <text x="520" y="310" font-size="22" font-weight="bold" fill="#222">B</text>
+  <text x="392" y="378" font-size="22" font-weight="bold" fill="#222">O</text>
+  <text x="458" y="366" font-size="20" font-weight="bold" fill="#e07020">C</text>
+  <text x="568" y="318" font-size="18" fill="#2a9d5c">h_A = h_B</text>
+  <text x="568" y="345" font-size="18" fill="#2a9d5c">mốc thế năng (O)</text>
+  <text x="40" y="200" font-size="18" fill="#222">l: chiều dài dây</text>
+  <text x="40" y="226" font-size="18" fill="#222">α₀ ≤ 10°: li độ góc cực đại</text>
+  <text x="40" y="252" font-size="18" fill="#e07020">α: li độ góc tại C</text>
+  <text x="400" y="408" font-size="17" fill="#444" text-anchor="middle">Hình 7.1 (vẽ lại, phóng to góc cho dễ nhìn) · Figure 7.1 (redrawn)</text>
+</svg>

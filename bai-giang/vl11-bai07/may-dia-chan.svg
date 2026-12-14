@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <!-- mặt đất rung -->
+  <rect x="60" y="330" width="560" height="22" fill="#b08850"/>
+  <g stroke="#d63b3b" stroke-width="3" fill="none">
+    <line x1="40" y1="318" x2="40" y2="364"/><polyline points="32,330 40,316 48,330"/><polyline points="32,352 40,366 48,352"/>
+  </g>
+  <text x="60" y="380" font-size="18" fill="#d63b3b">mặt đất rung (30–40 Hz)</text>
+  <!-- khung máy -->
+  <g fill="#7a7a7a">
+    <rect x="470" y="70" width="20" height="260"/>
+    <rect x="300" y="60" width="190" height="16"/>
+  </g>
+  <!-- lò xo -->
+  <polyline fill="none" stroke="#222" stroke-width="2.5" points="380,76 380,90 366,98 394,110 366,122 394,134 366,146 394,158 366,170 380,178 380,190"/>
+  <!-- vật nặng + bút -->
+  <rect x="352" y="190" width="56" height="44" rx="6" fill="#2f7fd1"/>
+  <text x="380" y="219" font-size="18" fill="#ffffff" text-anchor="middle">m</text>
+  <line x1="352" y1="212" x2="250" y2="212" stroke="#222" stroke-width="3"/>
+  <polygon points="250,206 236,212 250,218" fill="#222"/>
+  <!-- trống giấy -->
+  <rect x="160" y="110" width="76" height="200" rx="8" fill="#f4f4f4" stroke="#555" stroke-width="2"/>
+  <polyline fill="none" stroke="#d63b3b" stroke-width="2" points="198,120 198,150 194,156 202,164 192,172 204,180 194,188 202,196 198,204 198,212"/>
+  <line x1="198" y1="212" x2="198" y2="300" stroke="#bbb" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M150,120 A40,16 0 0 0 150,150" fill="none" stroke="#555" stroke-width="2"/>
+  <polygon points="146,150 156,152 150,142" fill="#555"/>
+  <rect x="188" y="310" width="20" height="20" fill="#7a7a7a"/>
+  <!-- chú thích -->
+  <g font-size="18" fill="#222">
+    <text x="520" y="110">lò xo (độ cứng k)</text>
+    <text x="520" y="140">vật nặng m gắn bút dạ</text>
+    <text x="520" y="170">khung gắn chặt với đất</text>
+    <text x="520" y="220" fill="#2a9d5c">f riêng ≪ 30 Hz</text>
+    <text x="520" y="248" fill="#2a9d5c">→ vật gần như đứng yên,</text>
+    <text x="520" y="276" fill="#2a9d5c">bút ghi đúng dao động</text>
+    <text x="520" y="304" fill="#2a9d5c">của mặt đất</text>
+  </g>
+  <text x="60" y="70" font-size="18" fill="#222">cuộn giấy quay đều</text>
+  <text x="400" y="410" font-size="17" fill="#444" text-anchor="middle">Sơ đồ máy đo địa chấn đơn giản (ý Hình 7.3) · Simple seismometer (idea of Figure 7.3)</text>
+</svg>
