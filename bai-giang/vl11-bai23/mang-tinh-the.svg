@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e9a"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <text x="20" y="32" text-anchor="start" font-weight="bold">Kim loại · Metal</text>
+  <rect x="20" y="50" width="520" height="290" rx="10" fill="#f6f8fb" stroke="#999" stroke-width="2"/>
+  <circle cx="60" cy="90" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="60" y="96" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M36,84 q-6,6 0,12 M84,84 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="135" cy="90" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="135" y="96" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M111,84 q-6,6 0,12 M159,84 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="210" cy="90" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="210" y="96" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M186,84 q-6,6 0,12 M234,84 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="285" cy="90" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="285" y="96" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M261,84 q-6,6 0,12 M309,84 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="360" cy="90" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="360" y="96" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M336,84 q-6,6 0,12 M384,84 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="435" cy="90" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="435" y="96" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M411,84 q-6,6 0,12 M459,84 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="510" cy="90" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="510" y="96" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M486,84 q-6,6 0,12 M534,84 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="60" cy="160" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="60" y="166" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M36,154 q-6,6 0,12 M84,154 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="135" cy="160" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="135" y="166" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M111,154 q-6,6 0,12 M159,154 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="210" cy="160" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="210" y="166" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M186,154 q-6,6 0,12 M234,154 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="285" cy="160" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="285" y="166" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M261,154 q-6,6 0,12 M309,154 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="360" cy="160" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="360" y="166" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M336,154 q-6,6 0,12 M384,154 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="435" cy="160" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="435" y="166" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M411,154 q-6,6 0,12 M459,154 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="510" cy="160" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="510" y="166" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M486,154 q-6,6 0,12 M534,154 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="60" cy="230" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="60" y="236" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M36,224 q-6,6 0,12 M84,224 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="135" cy="230" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="135" y="236" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M111,224 q-6,6 0,12 M159,224 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="210" cy="230" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="210" y="236" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M186,224 q-6,6 0,12 M234,224 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="285" cy="230" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="285" y="236" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M261,224 q-6,6 0,12 M309,224 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="360" cy="230" r="20" fill="#f5d76e" stroke="#9a7d0a" stroke-width="2"/>
+  <circle cx="435" cy="230" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="435" y="236" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M411,224 q-6,6 0,12 M459,224 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="510" cy="230" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="510" y="236" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M486,224 q-6,6 0,12 M534,224 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="60" cy="300" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="60" y="306" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M36,294 q-6,6 0,12 M84,294 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="135" cy="300" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="135" y="306" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M111,294 q-6,6 0,12 M159,294 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="210" cy="300" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="210" y="306" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M186,294 q-6,6 0,12 M234,294 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="285" cy="300" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="285" y="306" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M261,294 q-6,6 0,12 M309,294 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="360" cy="300" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="360" y="306" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M336,294 q-6,6 0,12 M384,294 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="435" cy="300" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="435" y="306" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M411,294 q-6,6 0,12 M459,294 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="510" cy="300" r="15" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="510" y="306" text-anchor="middle" font-size="18" fill="#c0392b" font-weight="bold">+</text>
+  <path d="M486,294 q-6,6 0,12 M534,294 q6,6 0,12" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <polyline points="520,128 455,150 398,120 330,158 262,130 205,165 140,128 80,160 35,140" fill="none" stroke="#1f4e9a" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#b)"/>
+  <circle cx="455" cy="150" r="7" fill="#1f4e9a"/>
+  <text x="455" y="155" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">−</text>
+  <circle cx="330" cy="158" r="7" fill="#1f4e9a"/>
+  <text x="330" y="163" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">−</text>
+  <circle cx="205" cy="165" r="7" fill="#1f4e9a"/>
+  <text x="205" y="170" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">−</text>
+  <circle cx="80" cy="160" r="7" fill="#1f4e9a"/>
+  <text x="80" y="165" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">−</text>
+  <line x1="150" y1="372" x2="400" y2="372" stroke="#c0392b" stroke-width="3" marker-end="url(#m)"/>
+  <text x="416" y="378" text-anchor="start" fill="#c0392b" font-weight="bold" font-style="italic">E</text>
+  <line x1="414" y1="358" x2="432" y2="358" stroke="#c0392b" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="446" y="378" text-anchor="start" fill="#c0392b" font-size="15">điện trường · electric field</text>
+  <circle cx="575" cy="80" r="13" fill="#f4c2bd" stroke="#c0392b" stroke-width="2"/>
+  <text x="575" y="86" text-anchor="middle" fill="#c0392b" font-weight="bold">+</text>
+  <text x="596" y="76" text-anchor="start" font-size="15">ion dương dao động</text>
+  <text x="596" y="96" text-anchor="start" font-size="15" fill="#555">vibrating positive ion</text>
+  <circle cx="575" cy="140" r="7" fill="#1f4e9a"/>
+  <text x="596" y="136" text-anchor="start" font-size="15">electron tự do</text>
+  <text x="596" y="156" text-anchor="start" font-size="15" fill="#555">free electron</text>
+  <circle cx="575" cy="200" r="13" fill="#f5d76e" stroke="#9a7d0a" stroke-width="2"/>
+  <text x="596" y="196" text-anchor="start" font-size="15">nguyên tử tạp chất</text>
+  <text x="596" y="216" text-anchor="start" font-size="15" fill="#555">impurity atom</text>
+  <text x="560" y="262" text-anchor="start" font-size="15">Electron va chạm với</text>
+  <text x="560" y="282" text-anchor="start" font-size="15">ion và tạp chất → điện trở</text>
+  <text x="560" y="306" text-anchor="start" font-size="15" fill="#555">Collisions with ions and</text>
+  <text x="560" y="326" text-anchor="start" font-size="15" fill="#555">impurities → resistance</text>
+</svg>

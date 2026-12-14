@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e8449"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e9a"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <!-- mạch ngoài -->
+  <polyline points="175,62 175,30 640,30 640,150" fill="none" stroke="#333" stroke-width="3"/>
+  <polyline points="640,250 640,370 175,370 175,338" fill="none" stroke="#333" stroke-width="3"/>
+  <rect x="615" y="150" width="50" height="100" fill="#ffffff" stroke="#333" stroke-width="3"/>
+  <text x="680" y="196" font-weight="bold">R</text>
+  <text x="680" y="220" font-size="15" fill="#555">external</text>
+  <text x="680" y="238" font-size="15" fill="#555">circuit</text>
+  <!-- nguồn điện -->
+  <rect x="60" y="80" width="230" height="240" rx="14" fill="#f4f6f7" stroke="#333" stroke-width="3"/>
+  <rect x="150" y="62" width="50" height="20" fill="#c0392b"/>
+  <text x="135" y="70" text-anchor="end" font-weight="bold" font-size="24" fill="#c0392b">+</text>
+  <rect x="150" y="318" width="50" height="20" fill="#1f4e9a"/>
+  <text x="135" y="338" text-anchor="end" font-weight="bold" font-size="24" fill="#1f4e9a">−</text>
+  <text x="175" y="405" text-anchor="middle" font-weight="bold">Source · Nguồn điện</text>
+  <!-- điện trường trong nguồn: từ + xuống - -->
+  <line x1="95" y1="105" x2="95" y2="295" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#r)"/>
+  <text x="104" y="205" fill="#c0392b" font-size="16">E</text>
+  <!-- điện tích dương và hai lực -->
+  <circle cx="175" cy="200" r="16" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+  <text x="175" y="207" text-anchor="middle" font-weight="bold" fill="#c0392b">+</text>
+  <line x1="175" y1="182" x2="175" y2="110" stroke="#1e8449" stroke-width="4" marker-end="url(#g)"/>
+  <text x="186" y="125" fill="#1e8449" font-size="15">non-electric</text>
+  <text x="186" y="143" fill="#1e8449" font-size="15">force (lực lạ)</text>
+  <line x1="175" y1="218" x2="175" y2="262" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <text x="186" y="262" fill="#c0392b" font-size="15">electric force</text>
+  <text x="186" y="280" fill="#c0392b" font-size="15">(lực điện)</text>
+  <!-- chiều dòng điện -->
+  <line x1="380" y1="30" x2="470" y2="30" stroke="#333" stroke-width="3" marker-end="url(#k)"/>
+  <text x="425" y="56" text-anchor="middle" font-weight="bold">I</text>
+  <line x1="480" y1="370" x2="400" y2="370" stroke="#333" stroke-width="3" marker-end="url(#k)"/>
+  <text x="440" y="396" text-anchor="middle" font-weight="bold">I</text>
+  <!-- electron mạch ngoài -->
+  <line x1="470" y1="340" x2="570" y2="340" stroke="#1f4e9a" stroke-width="2" marker-end="url(#b)"/>
+  <text x="520" y="328" text-anchor="middle" fill="#1f4e9a" font-size="15">electrons</text>
+  <text x="320" y="110" font-size="16">Outside: I flows from + to −</text>
+  <text x="320" y="132" font-size="16">through R.</text>
+  <text x="320" y="246" font-size="16">Inside: the non-electric force</text>
+  <text x="320" y="268" font-size="16">moves + charges from − to +,</text>
+  <text x="320" y="290" font-size="16">against the electric force.</text>
+</svg>

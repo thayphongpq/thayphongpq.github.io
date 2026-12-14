@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <line x1="400" y1="20" x2="400" y2="375" stroke="#bbbbbb" stroke-dasharray="6 6"/>
+  <!-- ========== a) Bóng đèn ========== -->
+  <text x="20" y="34" font-weight="bold">a) Bóng đèn Đ · Bulb</text>
+  <!-- top wire with battery and switch -->
+  <line x1="50" y1="90" x2="186" y2="90" stroke="#333" stroke-width="3"/>
+  <line x1="186" y1="66" x2="186" y2="114" stroke="#333" stroke-width="3"/>
+  <line x1="200" y1="78" x2="200" y2="102" stroke="#333" stroke-width="7"/>
+  <line x1="200" y1="90" x2="262" y2="90" stroke="#333" stroke-width="3"/>
+  <text x="178" y="64" text-anchor="end" fill="#c0392b" font-weight="bold">+</text>
+  <text x="208" y="70" fill="#1f4e9a" font-weight="bold">−</text>
+  <circle cx="266" cy="90" r="4" fill="#333"/><circle cx="314" cy="90" r="4" fill="#333"/>
+  <line x1="266" y1="90" x2="308" y2="70" stroke="#333" stroke-width="3"/>
+  <text x="290" y="60" text-anchor="middle" font-weight="bold">K</text>
+  <line x1="318" y1="90" x2="350" y2="90" stroke="#333" stroke-width="3"/>
+  <!-- right side -->
+  <line x1="350" y1="90" x2="350" y2="300" stroke="#333" stroke-width="3"/>
+  <!-- left side with ammeter -->
+  <line x1="50" y1="90" x2="50" y2="175" stroke="#333" stroke-width="3"/>
+  <circle cx="50" cy="197" r="22" fill="#ffffff" stroke="#333" stroke-width="3"/>
+  <text x="50" y="204" text-anchor="middle" font-weight="bold">A</text>
+  <text x="28" y="172" text-anchor="end" fill="#c0392b" font-size="16">+</text>
+  <line x1="50" y1="219" x2="50" y2="300" stroke="#333" stroke-width="3"/>
+  <!-- bottom: bulb, rheostat, R0 -->
+  <line x1="50" y1="300" x2="96" y2="300" stroke="#333" stroke-width="3"/>
+  <circle cx="114" cy="300" r="18" fill="#fef9e7" stroke="#333" stroke-width="3"/>
+  <line x1="101" y1="287" x2="127" y2="313" stroke="#333" stroke-width="2"/><line x1="127" y1="287" x2="101" y2="313" stroke="#333" stroke-width="2"/>
+  <text x="114" y="346" text-anchor="middle" font-weight="bold">Đ</text>
+  <line x1="132" y1="300" x2="170" y2="300" stroke="#333" stroke-width="3"/>
+  <rect x="170" y="290" width="60" height="20" fill="#ffffff" stroke="#333" stroke-width="3"/>
+  <line x1="168" y1="326" x2="228" y2="276" stroke="#333" stroke-width="2" marker-end="url(#k)"/>
+  <text x="200" y="346" text-anchor="middle" font-weight="bold">R<tspan font-size="14" dy="4">bt</tspan></text>
+  <line x1="230" y1="300" x2="262" y2="300" stroke="#333" stroke-width="3"/>
+  <rect x="262" y="290" width="50" height="20" fill="#ffffff" stroke="#333" stroke-width="3"/>
+  <text x="287" y="346" text-anchor="middle" font-weight="bold">R₀</text>
+  <line x1="312" y1="300" x2="350" y2="300" stroke="#333" stroke-width="3"/>
+  <!-- current arrows -->
+  <line x1="150" y1="110" x2="110" y2="110" stroke="#c0392b" stroke-width="2.5" marker-end="url(#m)"/>
+  <text x="130" y="134" text-anchor="middle" fill="#c0392b" font-weight="bold">I</text>
+  <line x1="24" y1="110" x2="24" y2="150" stroke="#c0392b" stroke-width="2.5" marker-end="url(#m)"/>
+  <line x1="316" y1="278" x2="344" y2="278" stroke="#c0392b" stroke-width="2.5" marker-end="url(#m)"/>
+  <line x1="372" y1="250" x2="372" y2="210" stroke="#c0392b" stroke-width="2.5" marker-end="url(#m)"/>
+  <!-- ========== b) Nam châm điện ========== -->
+  <text x="420" y="34" font-weight="bold">b) Nam châm điện N · Electromagnet</text>
+  <line x1="450" y1="90" x2="586" y2="90" stroke="#333" stroke-width="3"/>
+  <line x1="586" y1="66" x2="586" y2="114" stroke="#333" stroke-width="3"/>
+  <line x1="600" y1="78" x2="600" y2="102" stroke="#333" stroke-width="7"/>
+  <line x1="600" y1="90" x2="662" y2="90" stroke="#333" stroke-width="3"/>
+  <text x="578" y="64" text-anchor="end" fill="#c0392b" font-weight="bold">+</text>
+  <text x="608" y="70" fill="#1f4e9a" font-weight="bold">−</text>
+  <circle cx="666" cy="90" r="4" fill="#333"/><circle cx="714" cy="90" r="4" fill="#333"/>
+  <line x1="666" y1="90" x2="708" y2="70" stroke="#333" stroke-width="3"/>
+  <text x="690" y="60" text-anchor="middle" font-weight="bold">K</text>
+  <line x1="718" y1="90" x2="750" y2="90" stroke="#333" stroke-width="3"/>
+  <line x1="750" y1="90" x2="750" y2="300" stroke="#333" stroke-width="3"/>
+  <line x1="450" y1="90" x2="450" y2="175" stroke="#333" stroke-width="3"/>
+  <circle cx="450" cy="197" r="22" fill="#ffffff" stroke="#333" stroke-width="3"/>
+  <text x="450" y="204" text-anchor="middle" font-weight="bold">A</text>
+  <text x="428" y="172" text-anchor="end" fill="#c0392b" font-size="16">+</text>
+  <line x1="450" y1="219" x2="450" y2="300" stroke="#333" stroke-width="3"/>
+  <!-- electromagnet: iron core + coil -->
+  <line x1="450" y1="300" x2="478" y2="300" stroke="#333" stroke-width="3"/>
+  <rect x="476" y="306" width="84" height="16" fill="#aab7b8" stroke="#555"/>
+  <path d="M478,300 q7,-20 14,0 q7,-20 14,0 q7,-20 14,0 q7,-20 14,0 q7,-20 14,0 q7,-20 14,0" fill="none" stroke="#b9770e" stroke-width="3"/>
+  <text x="518" y="276" text-anchor="middle" font-weight="bold">N</text>
+  <line x1="562" y1="300" x2="570" y2="300" stroke="#333" stroke-width="3"/>
+  <!-- paper clips -->
+  <rect x="490" y="326" width="10" height="22" rx="5" fill="none" stroke="#555" stroke-width="2"/>
+  <rect x="510" y="326" width="10" height="22" rx="5" fill="none" stroke="#555" stroke-width="2"/>
+  <rect x="530" y="326" width="10" height="22" rx="5" fill="none" stroke="#555" stroke-width="2"/>
+  <rect x="510" y="350" width="10" height="22" rx="5" fill="none" stroke="#555" stroke-width="2"/>
+  <text x="460" y="392" font-size="15" fill="#555">ghim sắt · iron clips</text>
+  <rect x="570" y="290" width="60" height="20" fill="#ffffff" stroke="#333" stroke-width="3"/>
+  <line x1="574" y1="322" x2="628" y2="276" stroke="#333" stroke-width="2" marker-end="url(#k)"/>
+  <text x="600" y="270" text-anchor="middle" font-weight="bold">R<tspan font-size="14" dy="4">bt</tspan></text>
+  <line x1="630" y1="300" x2="662" y2="300" stroke="#333" stroke-width="3"/>
+  <rect x="662" y="290" width="50" height="20" fill="#ffffff" stroke="#333" stroke-width="3"/>
+  <text x="687" y="346" text-anchor="middle" font-weight="bold">R₀</text>
+  <line x1="712" y1="300" x2="750" y2="300" stroke="#333" stroke-width="3"/>
+  <line x1="550" y1="110" x2="510" y2="110" stroke="#c0392b" stroke-width="2.5" marker-end="url(#m)"/>
+  <text x="530" y="134" text-anchor="middle" fill="#c0392b" font-weight="bold">I</text>
+  <line x1="424" y1="110" x2="424" y2="150" stroke="#c0392b" stroke-width="2.5" marker-end="url(#m)"/>
+  <line x1="772" y1="250" x2="772" y2="210" stroke="#c0392b" stroke-width="2.5" marker-end="url(#m)"/>
+  <!-- legend -->
+  <text x="20" y="392" font-size="15" fill="#333">K: khoá · switch</text>
+  <text x="400" y="414" text-anchor="middle" font-size="15" fill="#333">Rbt: biến trở · variable resistor    R₀: điện trở bảo vệ · protective resistor</text>
+</svg>

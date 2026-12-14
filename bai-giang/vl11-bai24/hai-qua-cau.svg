@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e9a"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="340" fill="#ffffff"/>
+  <!-- quả cầu A -->
+  <circle cx="150" cy="130" r="70" fill="#fdecea" stroke="#c0392b" stroke-width="3"/>
+  <text x="150" y="112" text-anchor="middle" font-size="22" fill="#c0392b">+ + +</text>
+  <text x="150" y="140" text-anchor="middle" font-size="22" fill="#c0392b">+ + + +</text>
+  <text x="150" y="168" text-anchor="middle" font-size="22" fill="#c0392b">+ + +</text>
+  <text x="150" y="40" text-anchor="middle" font-weight="bold">A (+)</text>
+  <!-- quả cầu B -->
+  <circle cx="650" cy="130" r="70" fill="#e8eefa" stroke="#1f4e9a" stroke-width="3"/>
+  <text x="650" y="114" text-anchor="middle" font-size="24" fill="#1f4e9a">− − −</text>
+  <text x="650" y="142" text-anchor="middle" font-size="24" fill="#1f4e9a">− − − −</text>
+  <text x="650" y="170" text-anchor="middle" font-size="24" fill="#1f4e9a">− − −</text>
+  <text x="650" y="40" text-anchor="middle" font-weight="bold">B (−)</text>
+  <!-- dây dẫn -->
+  <line x1="220" y1="130" x2="580" y2="130" stroke="#333" stroke-width="5"/>
+  <text x="400" y="118" text-anchor="middle" font-size="16" fill="#555">metal wire · dây kim loại</text>
+  <!-- electron B -> A -->
+  <line x1="520" y1="170" x2="280" y2="170" stroke="#1f4e9a" stroke-width="3" marker-end="url(#b)"/>
+  <text x="400" y="195" text-anchor="middle" fill="#1f4e9a">electron flow: B → A</text>
+  <!-- dòng điện A -> B -->
+  <line x1="280" y1="85" x2="520" y2="85" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <text x="400" y="72" text-anchor="middle" fill="#c0392b">current I: A → B</text>
+  <!-- chú thích -->
+  <text x="400" y="248" text-anchor="middle" font-size="18">At first V_A &gt; V_B, so charges move along the wire.</text>
+  <text x="400" y="276" text-anchor="middle" font-size="18">After a very short time V_A = V_B → the current stops (I = 0).</text>
+  <text x="400" y="310" text-anchor="middle" font-size="16" fill="#555">Lúc đầu V_A &gt; V_B; rất nhanh sau đó V_A = V_B nên dòng điện tắt.</text>
+</svg>
