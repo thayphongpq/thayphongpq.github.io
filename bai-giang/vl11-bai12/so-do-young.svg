@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="420" fill="#fbfbf7"/>
+  <!-- nguồn laze và chùm sáng -->
+  <rect x="30" y="192" width="90" height="36" rx="6" fill="#444"/>
+  <text x="75" y="216" text-anchor="middle" fill="#fff" font-size="17">Laze</text>
+  <line x1="120" y1="210" x2="250" y2="210" stroke="#e53935" stroke-width="4"/>
+  <!-- màn chắn có hai khe -->
+  <g stroke="#333" stroke-width="6">
+    <line x1="250" y1="50" x2="250" y2="172"/>
+    <line x1="250" y1="188" x2="250" y2="232"/>
+    <line x1="250" y1="248" x2="250" y2="370"/>
+  </g>
+  <text x="200" y="168" font-weight="bold">F₁</text>
+  <text x="200" y="266" font-weight="bold">F₂</text>
+  <!-- trục giữa -->
+  <line x1="250" y1="210" x2="700" y2="210" stroke="#999" stroke-width="1.5" stroke-dasharray="7 6"/>
+  <!-- đường đi d1, d2 tới A -->
+  <line x1="250" y1="180" x2="700" y2="130" stroke="#1565c0" stroke-width="2.5"/>
+  <line x1="250" y1="240" x2="700" y2="130" stroke="#2e7d32" stroke-width="2.5"/>
+  <text x="470" y="146" fill="#1565c0" font-weight="bold">d₁</text>
+  <text x="470" y="200" fill="#2e7d32" font-weight="bold">d₂</text>
+  <!-- khoảng cách a -->
+  <line x1="275" y1="182" x2="275" y2="238" stroke="#333" stroke-width="1.5" marker-start="url(#mt)" marker-end="url(#mt)"/>
+  <text x="283" y="232" font-style="italic" font-weight="bold">a</text>
+  <!-- màn quan sát và hệ vân -->
+  <rect x="712" y="40" width="58" height="340" fill="#1d1d1d"/>
+  <g fill="#ff9800">
+    <rect x="712" y="41" width="58" height="18"/>
+    <rect x="712" y="81" width="58" height="18"/>
+    <rect x="712" y="121" width="58" height="18"/>
+    <rect x="712" y="161" width="58" height="18"/>
+    <rect x="712" y="199" width="58" height="22" fill="#ffc107"/>
+    <rect x="712" y="241" width="58" height="18"/>
+    <rect x="712" y="281" width="58" height="18"/>
+    <rect x="712" y="321" width="58" height="18"/>
+    <rect x="712" y="361" width="58" height="18"/>
+  </g>
+  <line x1="700" y1="40" x2="700" y2="380" stroke="#333" stroke-width="5"/>
+  <text x="740" y="30" text-anchor="middle" font-size="17">Màn E</text>
+  <!-- O, A, x -->
+  <circle cx="700" cy="210" r="5" fill="#c62828"/>
+  <text x="672" y="232" font-weight="bold">O</text>
+  <circle cx="700" cy="130" r="5" fill="#c62828"/>
+  <text x="672" y="122" font-weight="bold">A</text>
+  <line x1="688" y1="204" x2="688" y2="136" stroke="#c62828" stroke-width="1.5" marker-start="url(#mt)" marker-end="url(#mt)"/>
+  <text x="664" y="178" font-style="italic" font-weight="bold" fill="#c62828">x</text>
+  <!-- khoảng vân i -->
+  <line x1="780" y1="210" x2="780" y2="250" stroke="#333" stroke-width="1.5" marker-start="url(#mt)" marker-end="url(#mt)"/>
+  <text x="784" y="276" font-style="italic" font-weight="bold">i</text>
+  <!-- khoảng cách D -->
+  <line x1="252" y1="392" x2="698" y2="392" stroke="#333" stroke-width="1.5" marker-start="url(#mt)" marker-end="url(#mt)"/>
+  <text x="475" y="384" text-anchor="middle" font-style="italic" font-weight="bold">D</text>
+  <text x="30" y="70" font-size="16" fill="#555">Vân sáng: d₂ − d₁ = kλ</text>
+  <text x="30" y="95" font-size="16" fill="#555">Vân tối: d₂ − d₁ = (k + ½)λ</text>
+  <text x="30" y="330" font-size="16" fill="#555">i = λD/a</text>
+</svg>
