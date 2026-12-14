@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <rect x="0" y="0" width="800" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="mt" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <g stroke="#1f2937" stroke-width="2">
+    <rect x="10" y="50" width="130" height="80" rx="10" fill="#fef3c7"/>
+    <rect x="172" y="50" width="130" height="80" rx="10" fill="#dbeafe"/>
+    <rect x="334" y="50" width="130" height="80" rx="10" fill="#e0e7ff"/>
+    <rect x="496" y="50" width="134" height="80" rx="10" fill="#dcfce7"/>
+    <rect x="662" y="50" width="128" height="80" rx="10" fill="#f3f4f6"/>
+  </g>
+  <g stroke="#1f2937" stroke-width="2.5" marker-end="url(#mt)">
+    <line x1="140" y1="90" x2="168" y2="90"/>
+    <line x1="302" y1="90" x2="330" y2="90"/>
+    <line x1="464" y1="90" x2="492" y2="90"/>
+    <line x1="630" y1="90" x2="658" y2="90"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="75" y="86" font-weight="bold">Âm thoa</text>
+    <text x="75" y="112" font-size="16" fill="#374151">tuning fork</text>
+    <text x="237" y="86" font-weight="bold">Sóng âm</text>
+    <text x="237" y="112" font-size="16" fill="#374151">sound wave</text>
+    <text x="399" y="86" font-weight="bold">Micro</text>
+    <text x="399" y="112" font-size="16" fill="#374151">microphone</text>
+    <text x="563" y="86" font-weight="bold">Khuếch đại</text>
+    <text x="563" y="112" font-size="16" fill="#374151">amplifier</text>
+    <text x="726" y="86" font-weight="bold">Dao động kí</text>
+    <text x="726" y="112" font-size="16" fill="#374151">oscilloscope</text>
+    <text x="400" y="30" font-size="17" fill="#b45309">dao động cơ → tín hiệu điện · vibration → electrical signal</text>
+    <text x="400" y="176" font-weight="bold" fill="#1d4ed8">cùng tần số f · the same frequency f</text>
+    <text x="400" y="204" font-size="16" fill="#374151">T đọc trên màn hình · read T on the screen → f = 1/T</text>
+  </g>
+</svg>

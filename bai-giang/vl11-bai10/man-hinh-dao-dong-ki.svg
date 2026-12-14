@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Arial, Helvetica, sans-serif" font-size="20">
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="400" rx="14" fill="#d1d5db" stroke="#374151" stroke-width="2"/>
+  <!-- màn hình 10 x 8 ô, mỗi ô 44 px -->
+  <rect x="40" y="40" width="440" height="352" fill="#0f172a"/>
+  <g stroke="#334155" stroke-width="1">
+    <line x1="84" y1="40" x2="84" y2="392"/><line x1="128" y1="40" x2="128" y2="392"/><line x1="172" y1="40" x2="172" y2="392"/><line x1="216" y1="40" x2="216" y2="392"/>
+    <line x1="304" y1="40" x2="304" y2="392"/><line x1="348" y1="40" x2="348" y2="392"/><line x1="392" y1="40" x2="392" y2="392"/><line x1="436" y1="40" x2="436" y2="392"/>
+    <line x1="40" y1="84" x2="480" y2="84"/><line x1="40" y1="128" x2="480" y2="128"/><line x1="40" y1="172" x2="480" y2="172"/>
+    <line x1="40" y1="260" x2="480" y2="260"/><line x1="40" y1="304" x2="480" y2="304"/><line x1="40" y1="348" x2="480" y2="348"/>
+  </g>
+  <g stroke="#64748b" stroke-width="1.5">
+    <line x1="260" y1="40" x2="260" y2="392"/><line x1="40" y1="216" x2="480" y2="216"/>
+  </g>
+  <!-- tín hiệu: chu kì 5 ô (220 px), biên độ 2,5 ô -->
+  <path d="M40 216 c 17.93,-56.34 35.11,-110 55,-110 c 19.89,0 37.07,53.66 55,110 c 17.93,56.34 35.11,110 55,110 c 19.89,0 37.07,-53.66 55,-110 c 17.93,-56.34 35.11,-110 55,-110 c 19.89,0 37.07,53.66 55,110 c 17.93,56.34 35.11,110 55,110 c 19.89,0 37.07,-53.66 55,-110" fill="none" stroke="#facc15" stroke-width="3.5"/>
+  <!-- đánh dấu một chu kì giữa hai đỉnh -->
+  <g stroke="#22d3ee" stroke-width="2" stroke-dasharray="6 5">
+    <line x1="95" y1="62" x2="95" y2="106"/><line x1="315" y1="62" x2="315" y2="106"/>
+  </g>
+  <line x1="97" y1="70" x2="313" y2="70" stroke="#22d3ee" stroke-width="2.5"/>
+  <path d="M97 70 l11 -6 v12 z M313 70 l-11 -6 v12 z" fill="#22d3ee"/>
+  <text x="205" y="62" text-anchor="middle" fill="#22d3ee" font-weight="bold" font-style="italic">T</text>
+  <!-- bảng thông số -->
+  <rect x="504" y="40" width="256" height="150" rx="8" fill="#111827"/>
+  <text x="520" y="78" fill="#a7f3d0">CH1  AC</text>
+  <text x="520" y="118" fill="#fde68a">VOLTS/DIV: 20 mV</text>
+  <text x="520" y="158" fill="#fde68a">SEC/DIV: 0.5 ms</text>
+  <circle cx="560" cy="250" r="30" fill="#374151"/>
+  <circle cx="680" cy="250" r="30" fill="#374151"/>
+  <text x="560" y="310" text-anchor="middle" font-size="17">VOLTS/DIV</text>
+  <text x="680" y="310" text-anchor="middle" font-size="17">SEC/DIV</text>
+  <rect x="520" y="340" width="96" height="34" rx="5" fill="#6b7280"/>
+  <text x="568" y="364" text-anchor="middle" fill="#ffffff" font-size="17">TRIGGER</text>
+  <rect x="636" y="340" width="110" height="34" rx="5" fill="#6b7280"/>
+  <text x="691" y="364" text-anchor="middle" fill="#ffffff" font-size="17">AUTO</text>
+</svg>
