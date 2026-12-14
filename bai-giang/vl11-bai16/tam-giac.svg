@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+  <polygon points="400,120 250,380 550,380" fill="none" stroke="#999" stroke-dasharray="6 5" stroke-width="2"/>
+  <!-- components (blue) -->
+  <line x1="400" y1="120" x2="430" y2="68" stroke="#2e86c1" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="400" y1="120" x2="370" y2="68" stroke="#2e86c1" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="250" y1="380" x2="220" y2="432" stroke="#2e86c1" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="250" y1="380" x2="190" y2="380" stroke="#2e86c1" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="550" y1="380" x2="580" y2="432" stroke="#2e86c1" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="550" y1="380" x2="610" y2="380" stroke="#2e86c1" stroke-width="3" marker-end="url(#m)"/>
+  <!-- resultants (red) -->
+  <line x1="400" y1="120" x2="400" y2="20" stroke="#c0392b" stroke-width="5" marker-end="url(#r)"/>
+  <line x1="250" y1="380" x2="165" y2="429" stroke="#c0392b" stroke-width="5" marker-end="url(#r)"/>
+  <line x1="550" y1="380" x2="635" y2="429" stroke="#c0392b" stroke-width="5" marker-end="url(#r)"/>
+  <circle cx="400" cy="120" r="17" fill="#f1948a" stroke="#922b21"/><text x="393" y="127" font-weight="bold">+</text>
+  <circle cx="250" cy="380" r="17" fill="#f1948a" stroke="#922b21"/><text x="243" y="387" font-weight="bold">+</text>
+  <circle cx="550" cy="380" r="17" fill="#f1948a" stroke="#922b21"/><text x="543" y="387" font-weight="bold">+</text>
+  <text x="430" y="130">q₁</text><text x="262" y="360">q₂</text><text x="512" y="360">q₃</text>
+  <text x="412" y="40" fill="#c0392b">F⃗₁</text>
+  <text x="130" y="410" fill="#c0392b">F⃗₂</text>
+  <text x="640" y="410" fill="#c0392b">F⃗₃</text>
+  <text x="20" y="40">q₁ = q₂ = q₃ &gt; 0</text>
+  <text x="20" y="70" fill="#2e86c1">xanh: lực do từng điện tích</text>
+  <text x="20" y="96" fill="#c0392b">đỏ: lực tổng hợp</text>
+  <text x="560" y="40">F₁ = 2F·cos30° = F√3</text>
+  <text x="560" y="70" font-size="16" fill="#444">(F: lực giữa hai điện tích)</text>
+</svg>

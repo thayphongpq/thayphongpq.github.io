@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="300" fill="#ffffff"/>
+  <line x1="40" y1="140" x2="780" y2="140" stroke="#999" stroke-dasharray="6 5"/>
+  <circle cx="120" cy="140" r="22" fill="#f1948a" stroke="#922b21"/><text x="112" y="147" font-weight="bold">+</text>
+  <circle cx="320" cy="140" r="18" fill="#85c1e9" stroke="#1b4f72"/><text x="314" y="147" font-weight="bold">−</text>
+  <circle cx="664" cy="140" r="14" fill="#f9e79f" stroke="#7d6608"/>
+  <text x="80" y="100">q₁ = 15 μC</text>
+  <text x="280" y="100">q₂ = −6 μC</text>
+  <text x="640" y="100">q₃</text>
+  <line x1="680" y1="140" x2="760" y2="140" stroke="#c0392b" stroke-width="4" marker-end="url(#m)"/>
+  <line x1="648" y1="140" x2="568" y2="140" stroke="#c0392b" stroke-width="4" marker-end="url(#m)"/>
+  <text x="725" y="125" fill="#c0392b">F⃗₁₃</text>
+  <text x="572" y="125" fill="#c0392b">F⃗₂₃</text>
+  <line x1="120" y1="200" x2="320" y2="200" stroke="#555" marker-start="url(#d)" marker-end="url(#d)"/>
+  <text x="175" y="225">0,2 m</text>
+  <line x1="320" y1="200" x2="664" y2="200" stroke="#555" marker-start="url(#d)" marker-end="url(#d)"/>
+  <text x="450" y="225">x ≈ 0,344 m</text>
+  <text x="20" y="275" font-size="16" fill="#444">q₃ nằm ngoài đoạn q₁q₂, gần q₂ (điện tích có độ lớn nhỏ hơn): 15/(0,2 + x)² = 6/x²</text>
+</svg>

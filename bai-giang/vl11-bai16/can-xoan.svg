@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <!-- glass case -->
+  <rect x="120" y="170" width="300" height="200" rx="10" fill="#eaf2f8" stroke="#5d6d7e" stroke-width="2"/>
+  <rect x="245" y="40" width="50" height="130" fill="#eaf2f8" stroke="#5d6d7e" stroke-width="2"/>
+  <rect x="250" y="22" width="40" height="20" rx="4" fill="#aab7b8" stroke="#5d6d7e"/>
+  <!-- torsion wire -->
+  <line x1="270" y1="42" x2="270" y2="260" stroke="#7d3c98" stroke-width="2"/>
+  <!-- horizontal rod -->
+  <line x1="160" y1="260" x2="380" y2="260" stroke="#7e5109" stroke-width="5"/>
+  <circle cx="380" cy="260" r="14" fill="#d5d8dc" stroke="#424949" stroke-width="2"/>
+  <circle cx="160" cy="260" r="14" fill="#566573" stroke="#212f3d" stroke-width="2"/>
+  <!-- fixed ball A -->
+  <line x1="350" y1="120" x2="350" y2="282" stroke="#7e5109" stroke-width="4"/>
+  <circle cx="350" cy="296" r="14" fill="#d5d8dc" stroke="#424949" stroke-width="2"/>
+  <!-- scale -->
+  <path d="M140,350 L400,350" stroke="#424949" stroke-width="2"/>
+  <path d="M160,342 L160,358 M200,342 L200,358 M240,342 L240,358 M280,342 L280,358 M320,342 L320,358 M360,342 L360,358 M400,342 L400,358" stroke="#424949" stroke-width="2"/>
+  <!-- labels -->
+  <line x1="300" y1="32" x2="450" y2="40" stroke="#888"/><text x="455" y="46">E: núm xoay, đọc góc xoắn</text>
+  <line x1="275" y1="120" x2="450" y2="100" stroke="#888"/><text x="455" y="106">D: dây treo đàn hồi (dây xoắn)</text>
+  <line x1="394" y1="258" x2="450" y2="170" stroke="#888"/><text x="455" y="176">B: quả cầu gắn ở đầu thanh</text>
+  <text x="455" y="200">cách điện</text>
+  <line x1="364" y1="300" x2="450" y2="240" stroke="#888"/><text x="455" y="246">A: quả cầu cố định</text>
+  <line x1="146" y1="262" x2="80" y2="210" stroke="#888"/><text x="20" y="200">C</text>
+  <text x="455" y="286">C: quả cầu đối trọng</text>
+  <line x1="400" y1="352" x2="450" y2="326" stroke="#888"/><text x="455" y="332">G: thước chia độ</text>
+  <text x="20" y="405" font-size="16" fill="#444">Lực điện giữa A và B làm thanh quay, dây bị xoắn; góc xoắn cho biết độ lớn lực.</text>
+</svg>
