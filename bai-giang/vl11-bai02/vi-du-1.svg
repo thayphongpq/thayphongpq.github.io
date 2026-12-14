@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+  </defs>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="90" y1="60" x2="700" y2="60"/><line x1="90" y1="300" x2="700" y2="300"/>
+    <line x1="170" y1="50" x2="170" y2="310"/><line x1="250" y1="50" x2="250" y2="310"/><line x1="330" y1="50" x2="330" y2="310"/><line x1="410" y1="50" x2="410" y2="310"/>
+    <line x1="490" y1="50" x2="490" y2="310"/><line x1="570" y1="50" x2="570" y2="310"/><line x1="650" y1="50" x2="650" y2="310"/>
+  </g>
+  <line x1="90" y1="180" x2="740" y2="180" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="90" y1="330" x2="90" y2="20" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <text x="100" y="30" font-size="18" fill="#0f172a">x (cm)</text>
+  <text x="712" y="205" font-size="18" fill="#0f172a">t (s)</text>
+  <g font-size="16" fill="#0f172a" text-anchor="end">
+    <text x="82" y="66">20</text><text x="82" y="198">0</text><text x="82" y="306">−20</text>
+  </g>
+  <g font-size="16" fill="#475569" text-anchor="middle">
+    <text x="170" y="350">0,5</text><text x="250" y="350">1,0</text><text x="330" y="350">1,5</text><text x="410" y="350">2,0</text>
+    <text x="490" y="350">2,5</text><text x="570" y="350">3,0</text><text x="650" y="350">3,5</text>
+  </g>
+  <!-- x = 20 cos(πt) (cm), T = 2 s = 320 px -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linejoin="round" points="90,60 103.3,64.1 116.7,76.1 130,95.1 143.3,120 156.7,148.9 170,180 183.3,211.1 196.7,240 210,264.9 223.3,283.9 236.7,295.9 250,300 263.3,295.9 276.7,283.9 290,264.9 303.3,240 316.7,211.1 330,180 343.3,148.9 356.7,120 370,95.1 383.3,76.1 396.7,64.1 410,60 423.3,64.1 436.7,76.1 450,95.1 463.3,120 476.7,148.9 490,180 503.3,211.1 516.7,240 530,264.9 543.3,283.9 556.7,295.9 570,300 583.3,295.9 596.7,283.9 610,264.9 623.3,240 636.7,211.1 650,180"/>
+</svg>

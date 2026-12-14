@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+  </defs>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="90" y1="60" x2="740" y2="60"/><line x1="90" y1="120" x2="740" y2="120"/>
+    <line x1="90" y1="240" x2="740" y2="240"/><line x1="90" y1="300" x2="740" y2="300"/>
+    <line x1="170" y1="50" x2="170" y2="310"/><line x1="250" y1="50" x2="250" y2="310"/><line x1="330" y1="50" x2="330" y2="310"/><line x1="410" y1="50" x2="410" y2="310"/>
+    <line x1="490" y1="50" x2="490" y2="310"/><line x1="570" y1="50" x2="570" y2="310"/><line x1="650" y1="50" x2="650" y2="310"/><line x1="730" y1="50" x2="730" y2="310"/>
+  </g>
+  <line x1="90" y1="180" x2="770" y2="180" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="90" y1="330" x2="90" y2="20" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <text x="100" y="30" font-size="18" fill="#0f172a">x (cm)</text>
+  <text x="740" y="205" font-size="18" fill="#0f172a">t (s)</text>
+  <g font-size="16" fill="#0f172a" text-anchor="end">
+    <text x="82" y="66">4</text><text x="82" y="126">2</text><text x="82" y="198">0</text>
+    <text x="82" y="246">−2</text><text x="82" y="306">−4</text>
+  </g>
+  <g font-size="16" fill="#475569" text-anchor="middle">
+    <text x="170" y="350">0,5</text><text x="250" y="350">1,0</text><text x="330" y="350">1,5</text><text x="410" y="350">2,0</text>
+    <text x="490" y="350">2,5</text><text x="570" y="350">3,0</text><text x="650" y="350">3,5</text><text x="730" y="350">4,0</text>
+  </g>
+  <!-- x = 4 cos(πt + π/2) (cm): t = 0 ở VTCB, đi theo chiều âm -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linejoin="round" points="90,180 103.3,211.1 116.7,240 130,264.9 143.3,283.9 156.7,295.9 170,300 183.3,295.9 196.7,283.9 210,264.9 223.3,240 236.7,211.1 250,180 263.3,148.9 276.7,120 290,95.1 303.3,76.1 316.7,64.1 330,60 343.3,64.1 356.7,76.1 370,95.1 383.3,120 396.7,148.9 410,180 423.3,211.1 436.7,240 450,264.9 463.3,283.9 476.7,295.9 490,300 503.3,295.9 516.7,283.9 530,264.9 543.3,240 556.7,211.1 570,180 583.3,148.9 596.7,120 610,95.1 623.3,76.1 636.7,64.1 650,60 663.3,64.1 676.7,76.1 690,95.1 703.3,120 716.7,148.9 730,180"/>
+  <circle cx="90" cy="180" r="8" fill="#dc2626"/>
+  <line x1="116" y1="192" x2="136" y2="244" stroke="#dc2626" stroke-width="3" marker-end="url(#r)"/>
+  <text x="100" y="168" font-size="16" font-weight="700" fill="#dc2626">t = 0</text>
+</svg>

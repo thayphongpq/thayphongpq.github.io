@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="340" fill="#ffffff"/>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+    <pattern id="o" width="40" height="40" patternUnits="userSpaceOnUse" x="20" y="40"><path d="M40,0 L0,0 L0,40" fill="none" stroke="#fca5a5" stroke-width="1.2"/></pattern>
+  </defs>
+  <rect x="20" y="40" width="760" height="240" fill="#fff1f2"/>
+  <rect x="20" y="40" width="760" height="240" fill="url(#o)" stroke="#fca5a5" stroke-width="1.2"/>
+  <!-- đường điện tâm đồ: đỉnh R cách nhau 7 ô -->
+  <path d="M20,180 L60,180 Q70,165 80,180 L108,180 L114,192 L120,60 L127,210 L134,180 L170,180 Q190,155 210,180 L340,180 Q350,165 360,180 L388,180 L394,192 L400,60 L407,210 L414,180 L450,180 Q470,155 490,180 L620,180 Q630,165 640,180 L668,180 L674,192 L680,60 L687,210 L694,180 L730,180 Q750,155 770,180 L780,180" fill="none" stroke="#0f172a" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="120" y1="28" x2="400" y2="28" stroke="#16a34a" stroke-width="2.5" marker-start="url(#g)" marker-end="url(#g)"/>
+  <text x="260" y="22" text-anchor="middle" font-size="17" font-weight="700" fill="#16a34a">T = ?</text>
+  <line x1="120" y1="28" x2="120" y2="60" stroke="#16a34a" stroke-dasharray="3 3"/>
+  <line x1="400" y1="28" x2="400" y2="60" stroke="#16a34a" stroke-dasharray="3 3"/>
+  <text x="400" y="310" text-anchor="middle" font-size="17" fill="#0f172a">Mỗi ô vuông theo chiều ngang ứng với 0,12 s</text>
+  <text x="400" y="332" text-anchor="middle" font-size="16" fill="#475569">each horizontal square = 0.12 s</text>
+</svg>

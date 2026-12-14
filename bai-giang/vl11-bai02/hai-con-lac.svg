@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="380" fill="#ffffff"/>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+  </defs>
+  <!-- giá treo -->
+  <line x1="110" y1="40" x2="290" y2="40" stroke="#475569" stroke-width="5"/>
+  <line x1="510" y1="40" x2="690" y2="40" stroke="#475569" stroke-width="5"/>
+  <!-- a) con lắc 1 ở vị trí biên phải -->
+  <line x1="200" y1="40" x2="200" y2="290" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M 99,257 A 240 240 0 0 0 301,257" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 5"/>
+  <line x1="200" y1="40" x2="301" y2="257" stroke="#0f172a" stroke-width="2.5"/>
+  <circle cx="301" cy="257" r="18" fill="#2563eb"/>
+  <text x="301" y="263" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">1</text>
+  <text x="300" y="302" text-anchor="middle" font-size="16" fill="#0f172a">Vị trí biên</text>
+  <text x="300" y="322" text-anchor="middle" font-size="16" fill="#475569">extreme position</text>
+  <text x="200" y="365" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">a) Con lắc 1 · pendulum 1</text>
+  <!-- b) con lắc 2 ở vị trí cân bằng, đi về phía biên phải -->
+  <line x1="600" y1="40" x2="600" y2="280" stroke="#0f172a" stroke-width="2.5"/>
+  <path d="M 499,257 A 240 240 0 0 0 701,257" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 5"/>
+  <circle cx="600" cy="280" r="18" fill="#16a34a"/>
+  <text x="600" y="286" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">2</text>
+  <line x1="624" y1="280" x2="690" y2="270" stroke="#dc2626" stroke-width="3" marker-end="url(#r)"/>
+  <text x="600" y="322" text-anchor="middle" font-size="16" fill="#0f172a">Vị trí cân bằng · equilibrium</text>
+  <text x="690" y="250" text-anchor="middle" font-size="16" fill="#dc2626">Hướng chuyển động</text>
+  <text x="690" y="230" text-anchor="middle" font-size="16" fill="#dc2626">direction of motion</text>
+  <text x="600" y="365" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">b) Con lắc 2 · pendulum 2</text>
+</svg>

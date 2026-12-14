@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+    <polyline id="c" fill="none" stroke-linejoin="round" vector-effect="non-scaling-stroke" points="90,60 103.3,64.1 116.7,76.1 130,95.1 143.3,120 156.7,148.9 170,180 183.3,211.1 196.7,240 210,264.9 223.3,283.9 236.7,295.9 250,300 263.3,295.9 276.7,283.9 290,264.9 303.3,240 316.7,211.1 330,180 343.3,148.9 356.7,120 370,95.1 383.3,76.1 396.7,64.1 410,60 423.3,64.1 436.7,76.1 450,95.1 463.3,120 476.7,148.9 490,180 503.3,211.1 516.7,240 530,264.9 543.3,283.9 556.7,295.9 570,300 583.3,295.9 596.7,283.9 610,264.9 623.3,240 636.7,211.1 650,180 663.3,148.9 676.7,120 690,95.1 703.3,76.1 716.7,64.1 730,60"/>
+  </defs>
+  <!-- a) cùng pha -->
+  <text x="110" y="24" font-size="17" font-weight="700" fill="#0f172a">a) Hai dao động cùng pha · in phase (Δφ = 0)</text>
+  <line x1="90" y1="115" x2="770" y2="115" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="90" y1="195" x2="90" y2="34" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <text x="772" y="140" font-size="17" fill="#0f172a">t</text>
+  <text x="66" y="48" font-size="17" fill="#0f172a">x</text>
+  <use href="#c" stroke="#2563eb" stroke-width="3.5" transform="matrix(1 0 0 0.6 0 7)"/>
+  <use href="#c" stroke="#dc2626" stroke-width="3.5" stroke-dasharray="9 6" transform="matrix(1 0 0 0.35 0 52)"/>
+  <text x="742" y="50" font-size="17" font-weight="700" fill="#2563eb">x₁</text>
+  <text x="742" y="82" font-size="17" font-weight="700" fill="#dc2626">x₂</text>
+  <!-- b) ngược pha -->
+  <text x="110" y="232" font-size="17" font-weight="700" fill="#0f172a">b) Hai dao động ngược pha · in antiphase (Δφ = π)</text>
+  <line x1="90" y1="325" x2="770" y2="325" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="90" y1="410" x2="90" y2="244" stroke="#0f172a" stroke-width="2" marker-end="url(#m)"/>
+  <text x="772" y="350" font-size="17" fill="#0f172a">t</text>
+  <text x="66" y="258" font-size="17" fill="#0f172a">x</text>
+  <use href="#c" stroke="#2563eb" stroke-width="3.5" transform="matrix(1 0 0 0.6 0 217)"/>
+  <use href="#c" stroke="#dc2626" stroke-width="3.5" stroke-dasharray="9 6" transform="matrix(1 0 0 -0.4 0 397)"/>
+  <text x="742" y="262" font-size="17" font-weight="700" fill="#2563eb">x₁</text>
+  <text x="742" y="384" font-size="17" font-weight="700" fill="#dc2626">x₂</text>
+</svg>
