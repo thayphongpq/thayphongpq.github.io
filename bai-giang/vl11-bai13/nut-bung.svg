@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f6fb2"/>
+    </marker>
+    <marker id="mo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#d35400"/>
+    </marker>
+    <marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2e7d32"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="378" fill="#ffffff" stroke="#cccccc"/>
+  <line x1="110" y1="38" x2="370" y2="38" stroke="#1f6fb2" stroke-width="3" marker-end="url(#mb)"/>
+  <text x="240" y="66" font-size="17" fill="#1f6fb2" text-anchor="middle">Sóng tới · incident wave</text>
+  <line x1="690" y1="38" x2="430" y2="38" stroke="#d35400" stroke-width="3" marker-end="url(#mo)"/>
+  <text x="560" y="66" font-size="17" fill="#d35400" text-anchor="middle">Sóng phản xạ · reflected wave</text>
+  <rect x="740" y="110" width="14" height="180" fill="#95a5a6"/>
+  <text x="747" y="310" font-size="16" fill="#2c3e50" text-anchor="middle">Q</text>
+  <line x1="40" y1="200" x2="740" y2="200" stroke="#bbbbbb" stroke-width="1.5"/>
+  <path d="M60 200 Q145 80 230 200 Q315 320 400 200 Q485 80 570 200 Q655 320 740 200" fill="none" stroke="#c0392b" stroke-width="3"/>
+  <path d="M60 200 Q145 320 230 200 Q315 80 400 200 Q485 320 570 200 Q655 80 740 200" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 5"/>
+  <g fill="#2e7d32">
+    <circle cx="60" cy="200" r="6"/><circle cx="230" cy="200" r="6"/><circle cx="400" cy="200" r="6"/><circle cx="570" cy="200" r="6"/><circle cx="740" cy="200" r="6"/>
+  </g>
+  <g font-size="18" font-weight="bold" fill="#2e7d32">
+    <text x="48" y="232">N</text><text x="238" y="232">N</text><text x="408" y="232">N</text><text x="578" y="232">N</text><text x="712" y="232">N</text>
+  </g>
+  <g font-size="18" font-weight="bold" fill="#8e44ad" text-anchor="middle">
+    <text x="145" y="128">B</text><text x="315" y="128">B</text><text x="485" y="128">B</text><text x="655" y="128">B</text>
+  </g>
+  <line x1="230" y1="290" x2="400" y2="290" stroke="#2e7d32" stroke-width="2.5" marker-start="url(#mg)" marker-end="url(#mg)"/>
+  <rect x="295" y="270" width="40" height="18" fill="#ffffff"/>
+  <text x="315" y="285" font-size="18" fill="#2e7d32" text-anchor="middle">λ/2</text>
+  <line x1="400" y1="325" x2="485" y2="325" stroke="#8e44ad" stroke-width="2.5" marker-start="url(#mg)" marker-end="url(#mg)"/>
+  <text x="500" y="331" font-size="18" fill="#8e44ad">λ/4 (nút – bụng · node to antinode)</text>
+  <text x="60" y="300" font-size="16" fill="#2c3e50">P</text>
+  <text x="40" y="362" font-size="16" fill="#2c3e50">N: nút (luôn đứng yên) · node</text>
+  <text x="420" y="362" font-size="16" fill="#2c3e50">B: bụng (biên độ cực đại) · antinode</text>
+</svg>

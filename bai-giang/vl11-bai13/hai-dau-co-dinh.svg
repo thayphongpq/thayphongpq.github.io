@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif">
+  <rect x="1" y="1" width="798" height="418" fill="#ffffff" stroke="#cccccc"/>
+  <text x="400" y="30" font-size="19" font-weight="bold" fill="#2c3e50" text-anchor="middle">Dây hai đầu cố định · string fixed at both ends: L = nλ/2</text>
+  <g fill="#95a5a6">
+    <rect x="128" y="60" width="12" height="80"/><rect x="680" y="60" width="12" height="80"/>
+    <rect x="128" y="185" width="12" height="80"/><rect x="680" y="185" width="12" height="80"/>
+    <rect x="128" y="310" width="12" height="80"/><rect x="680" y="310" width="12" height="80"/>
+  </g>
+  <g stroke="#bbbbbb" stroke-width="1.5">
+    <line x1="140" y1="100" x2="680" y2="100"/><line x1="140" y1="225" x2="680" y2="225"/><line x1="140" y1="350" x2="680" y2="350"/>
+  </g>
+  <g fill="none" stroke="#c0392b" stroke-width="3">
+    <path d="M140 100 Q410 20 680 100"/>
+    <path d="M140 225 Q275 145 410 225 Q545 305 680 225"/>
+    <path d="M140 350 Q230 270 320 350 Q410 430 500 350 Q590 270 680 350"/>
+  </g>
+  <g fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 5">
+    <path d="M140 100 Q410 180 680 100"/>
+    <path d="M140 225 Q275 305 410 225 Q545 145 680 225"/>
+    <path d="M140 350 Q230 430 320 350 Q410 270 500 350 Q590 430 680 350"/>
+  </g>
+  <g font-size="20" font-weight="bold" fill="#2c3e50">
+    <text x="20" y="96">n = 1</text><text x="20" y="221">n = 2</text><text x="20" y="346">n = 3</text>
+  </g>
+  <g font-size="16" fill="#2c3e50">
+    <text x="10" y="122">1 bó · 1 loop</text><text x="10" y="247">2 bó · 2 loops</text><text x="10" y="372">3 bó · 3 loops</text>
+  </g>
+  <g font-size="20" fill="#2e7d32">
+    <text x="702" y="106">L = λ/2</text><text x="702" y="231">L = λ</text><text x="702" y="356">L = 3λ/2</text>
+  </g>
+</svg>
