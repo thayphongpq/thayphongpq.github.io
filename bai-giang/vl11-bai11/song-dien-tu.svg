@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker>
+    <marker id="md" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c62828"/></marker>
+    <marker id="mx" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1565c0"/></marker>
+  </defs>
+  <rect width="800" height="400" fill="#fff"/>
+  <!-- truc y (E) va truc z (B, phoi canh) -->
+  <line x1="80" y1="330" x2="80" y2="70" stroke="#999" stroke-dasharray="5 4"/>
+  <line x1="125" y1="133" x2="40" y2="260" stroke="#999" stroke-dasharray="5 4"/>
+  <!-- truc truyen song -->
+  <line x1="60" y1="200" x2="770" y2="200" stroke="#333" stroke-width="2" marker-end="url(#mt)"/>
+  <!-- dien truong E (do) -->
+  <path d="M80 200 Q160 0 240 200 Q320 400 400 200 Q480 0 560 200 Q640 400 720 200" fill="none" stroke="#c62828" stroke-width="3"/>
+  <line x1="160" y1="200" x2="160" y2="104" stroke="#c62828" stroke-width="2" marker-end="url(#md)"/>
+  <line x1="320" y1="200" x2="320" y2="296" stroke="#c62828" stroke-width="2" marker-end="url(#md)"/>
+  <line x1="480" y1="200" x2="480" y2="104" stroke="#c62828" stroke-width="2" marker-end="url(#md)"/>
+  <line x1="640" y1="200" x2="640" y2="296" stroke="#c62828" stroke-width="2" marker-end="url(#md)"/>
+  <!-- tu truong B (xanh, phoi canh) -->
+  <path d="M80 200 Q100 290 240 200 Q380 110 400 200 Q420 290 560 200 Q700 110 720 200" fill="none" stroke="#1565c0" stroke-width="3"/>
+  <line x1="160" y1="200" x2="132" y2="241" stroke="#1565c0" stroke-width="2" marker-end="url(#mx)"/>
+  <line x1="320" y1="200" x2="348" y2="159" stroke="#1565c0" stroke-width="2" marker-end="url(#mx)"/>
+  <line x1="480" y1="200" x2="452" y2="241" stroke="#1565c0" stroke-width="2" marker-end="url(#mx)"/>
+  <line x1="640" y1="200" x2="668" y2="159" stroke="#1565c0" stroke-width="2" marker-end="url(#mx)"/>
+  <!-- nhan -->
+  <text x="172" y="96" font-size="24" font-weight="bold" fill="#c62828">E</text>
+  <text x="96" y="262" font-size="24" font-weight="bold" fill="#1565c0">B</text>
+  <text x="744" y="188" font-size="24" font-weight="bold" fill="#333">v</text>
+  <text x="702" y="232" font-size="17" fill="#333">x</text>
+  <!-- buoc song -->
+  <line x1="80" y1="350" x2="400" y2="350" stroke="#2e7d32" stroke-width="2"/>
+  <line x1="80" y1="340" x2="80" y2="360" stroke="#2e7d32" stroke-width="2"/>
+  <line x1="400" y1="340" x2="400" y2="360" stroke="#2e7d32" stroke-width="2"/>
+  <text x="240" y="380" font-size="22" text-anchor="middle" fill="#2e7d32" font-weight="bold">λ</text>
+  <text x="560" y="372" font-size="18" text-anchor="middle" fill="#333">E ⊥ B ⊥ v</text>
+</svg>

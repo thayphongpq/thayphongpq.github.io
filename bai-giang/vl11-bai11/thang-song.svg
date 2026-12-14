@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="310" viewBox="0 0 800 310" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="cv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e53935"/><stop offset="0.2" stop-color="#fb8c00"/><stop offset="0.4" stop-color="#fdd835"/>
+      <stop offset="0.6" stop-color="#43a047"/><stop offset="0.8" stop-color="#1e88e5"/><stop offset="1" stop-color="#7b1fa2"/>
+    </linearGradient>
+    <marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker>
+  </defs>
+  <rect width="800" height="310" fill="#fff"/>
+  <!-- thanh thang song: trai = buoc song dai, phai = buoc song ngan -->
+  <rect x="20" y="90" width="170" height="50" fill="#90caf9"/>
+  <rect x="190" y="90" width="100" height="50" fill="#a5d6a7"/>
+  <rect x="290" y="90" width="110" height="50" fill="#ef9a9a"/>
+  <rect x="400" y="90" width="60" height="50" fill="url(#cv)"/>
+  <rect x="460" y="90" width="100" height="50" fill="#ce93d8"/>
+  <rect x="560" y="90" width="100" height="50" fill="#b0bec5"/>
+  <rect x="660" y="90" width="120" height="50" fill="#ffcc80"/>
+  <rect x="20" y="90" width="760" height="50" fill="none" stroke="#333" stroke-width="1.5"/>
+  <!-- ten tieng Viet (tren) -->
+  <g font-size="17" text-anchor="middle" fill="#222">
+    <text x="105" y="80">Sóng vô tuyến</text>
+    <text x="240" y="80">Vi ba</text>
+    <text x="345" y="80">Hồng ngoại</text>
+    <text x="510" y="80">Tử ngoại</text>
+    <text x="610" y="80">Tia X</text>
+    <text x="720" y="80">Tia gamma</text>
+    <text x="430" y="34">Ánh sáng nhìn thấy</text>
+  </g>
+  <line x1="430" y1="40" x2="430" y2="88" stroke="#555"/>
+  <!-- moc buoc song -->
+  <g font-size="16" fill="#444">
+    <text x="290" y="162" text-anchor="middle">1 mm</text>
+    <text x="398" y="162" text-anchor="end">760 nm</text>
+    <text x="462" y="162" text-anchor="start">380 nm</text>
+  </g>
+  <!-- ten tieng Anh (duoi) -->
+  <g font-size="16" text-anchor="middle" fill="#1a237e" font-style="italic">
+    <text x="105" y="190">Radio waves</text>
+    <text x="240" y="190">Microwaves</text>
+    <text x="345" y="190">Infrared</text>
+    <text x="510" y="190">Ultraviolet</text>
+    <text x="610" y="190">X-rays</text>
+    <text x="720" y="190">Gamma rays</text>
+    <text x="430" y="222">Visible light</text>
+  </g>
+  <line x1="430" y1="168" x2="430" y2="206" stroke="#555"/>
+  <!-- chieu tang tan so -->
+  <line x1="40" y1="250" x2="760" y2="250" stroke="#333" stroke-width="2" marker-start="url(#m1)" marker-end="url(#m1)"/>
+  <text x="30" y="285" font-size="16" fill="#333">λ dài, f thấp · long λ, low f</text>
+  <text x="770" y="285" font-size="16" fill="#333" text-anchor="end">λ ngắn, f cao · short λ, high f</text>
+</svg>

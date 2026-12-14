@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ef6c00"/></marker>
+    <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1565c0"/></marker>
+    <marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2e7d32"/></marker>
+  </defs>
+  <rect width="800" height="380" fill="#f3f8ff"/>
+  <!-- tang dien li -->
+  <path d="M0 130 Q400 80 800 130 L800 160 Q400 110 0 160 Z" fill="#d1c4e9"/>
+  <text x="400" y="127" font-size="16" text-anchor="middle" fill="#4527a0">Tầng điện li · Ionosphere</text>
+  <!-- mat dat -->
+  <path d="M0 340 Q400 290 800 340 L800 380 L0 380 Z" fill="#33691e"/>
+  <text x="80" y="368" font-size="16" text-anchor="middle" fill="#fff">Máy phát · Transmitter</text>
+  <text x="580" y="368" font-size="16" text-anchor="middle" fill="#fff">Máy thu · Receiver</text>
+  <!-- cot anten -->
+  <path d="M68 322 L80 262 L92 322 Z" fill="none" stroke="#333" stroke-width="2"/>
+  <circle cx="80" cy="262" r="4" fill="#d32f2f"/>
+  <!-- may thu xa va gan -->
+  <rect x="568" y="304" width="24" height="16" fill="#795548"/>
+  <path d="M564 304 L580 292 L596 304 Z" fill="#a1887f"/>
+  <rect x="250" y="302" width="22" height="16" fill="#795548"/>
+  <path d="M246 302 L261 291 L276 302 Z" fill="#a1887f"/>
+  <!-- song phan xa tren tang dien li -->
+  <polyline points="85,262 330,136 576,290" fill="none" stroke="#ef6c00" stroke-width="3" marker-end="url(#a1)"/>
+  <!-- VHF, UHF truyen thang -->
+  <line x1="85" y1="266" x2="246" y2="300" stroke="#1565c0" stroke-width="3" marker-end="url(#a2)"/>
+  <!-- vi ba toi ve tinh -->
+  <line x1="85" y1="258" x2="680" y2="50" stroke="#2e7d32" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#a3)"/>
+  <!-- ve tinh -->
+  <rect x="684" y="34" width="22" height="22" fill="#607d8b"/>
+  <rect x="656" y="40" width="26" height="10" fill="#1e88e5"/>
+  <rect x="708" y="40" width="26" height="10" fill="#1e88e5"/>
+  <text x="700" y="82" font-size="16" text-anchor="middle" fill="#333">Vệ tinh · Satellite</text>
+  <!-- chu giai -->
+  <g font-size="16" fill="#222">
+    <line x1="20" y1="22" x2="50" y2="22" stroke="#ef6c00" stroke-width="3"/>
+    <text x="58" y="28">Phản xạ ở tầng điện li · reflected by the ionosphere</text>
+    <line x1="20" y1="46" x2="50" y2="46" stroke="#1565c0" stroke-width="3"/>
+    <text x="58" y="52">VHF, UHF truyền thẳng · travel in straight lines</text>
+    <line x1="20" y1="70" x2="50" y2="70" stroke="#2e7d32" stroke-width="3" stroke-dasharray="8 5"/>
+    <text x="58" y="76">Vi ba xuyên qua, tới vệ tinh · microwaves to a satellite</text>
+  </g>
+</svg>

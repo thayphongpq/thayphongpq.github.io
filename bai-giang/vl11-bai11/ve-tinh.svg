@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif">
+  <rect width="800" height="420" fill="#fff"/>
+  <!-- Trai Dat -->
+  <circle cx="150" cy="210" r="100" fill="#bbdefb" stroke="#1565c0" stroke-width="2"/>
+  <circle cx="150" cy="210" r="4" fill="#333"/>
+  <text x="128" y="236" font-size="20" font-weight="bold" fill="#333">O</text>
+  <!-- O -> S (net dut) -->
+  <line x1="150" y1="210" x2="690" y2="210" stroke="#777" stroke-dasharray="6 5"/>
+  <!-- A -> S : h -->
+  <line x1="250" y1="210" x2="690" y2="210" stroke="#2e7d32" stroke-width="3"/>
+  <!-- ban kinh OM -->
+  <line x1="150" y1="210" x2="168.5" y2="111.7" stroke="#1565c0" stroke-width="2.5"/>
+  <!-- tiep tuyen SM -->
+  <line x1="690" y1="210" x2="168.5" y2="111.7" stroke="#c62828" stroke-width="3"/>
+  <polyline points="165.9,125.5 179.7,128.1 182.3,114.3" fill="none" stroke="#333" stroke-width="1.5"/>
+  <!-- diem -->
+  <circle cx="250" cy="210" r="5" fill="#2e7d32"/>
+  <circle cx="168.5" cy="111.7" r="5" fill="#c62828"/>
+  <rect x="680" y="200" width="20" height="20" fill="#607d8b"/>
+  <rect x="660" y="205" width="18" height="10" fill="#1e88e5"/>
+  <rect x="702" y="205" width="18" height="10" fill="#1e88e5"/>
+  <!-- nhan -->
+  <text x="258" y="200" font-size="20" font-weight="bold" fill="#2e7d32">A</text>
+  <text x="150" y="98" font-size="20" font-weight="bold" fill="#c62828">M</text>
+  <text x="690" y="250" font-size="20" font-weight="bold" fill="#333" text-anchor="middle">S</text>
+  <text x="470" y="240" font-size="18" text-anchor="middle" fill="#2e7d32">h = 36 600 km</text>
+  <text x="170" y="178" font-size="18" fill="#1565c0">R = 6 400 km</text>
+  <text x="440" y="148" font-size="18" fill="#c62828" text-anchor="middle">d = SM</text>
+  <text x="780" y="400" font-size="16" fill="#777" text-anchor="end">không theo tỉ lệ · not to scale</text>
+</svg>
