@@ -1,4 +1,4 @@
-# Bài giảng song ngữ Vật lí 10, 12 – bài nào ở tệp nào, sửa ở đâu
+# Bài giảng song ngữ Vật lí 10, 11, 12 – bài nào ở tệp nào, sửa ở đâu
 
 Khi thầy muốn chỉnh, chỉ cần nói "Lí 10 Bài 14, slide về ..., sửa ..." là tìm đúng tệp.
 
@@ -6,7 +6,7 @@ Khi thầy muốn chỉnh, chỉ cần nói "Lí 10 Bài 14, slide về ..., s�
 
 | Phần | Tệp | Sửa gì ở đây |
 |---|---|---|
-| Nội dung slide | `bai-giang/vl10-baiNN.js`, `bai-giang/vl12-baiNN.js` (NN luôn 2 chữ số) | Chữ, công thức, câu hỏi, trò chơi, lời giảng, mẹo dạy |
+| Nội dung slide | `bai-giang/vl10-baiNN.js`, `bai-giang/vl11-baiNN.js`, `bai-giang/vl12-baiNN.js` (NN luôn 2 chữ số) | Chữ, công thức, câu hỏi, trò chơi, lời giảng, mẹo dạy |
 | Trang mở bài giảng | `bai-giang/vl10-baiNN.html` | Gần như không cần sửa (chỉ có tiêu đề và đường dẫn) |
 | Hình mới của bài giảng | `bai-giang/vl10-baiNN/*.svg` | Sơ đồ, đồ thị, hình thí nghiệm |
 | Hình dùng lại của trang bài học | `bai/hinh/vl10-bNN-*.svg` | Sửa ở đây thì cả trang bài học và bài giảng đều đổi |
@@ -58,7 +58,7 @@ Cả 59 bài đã được rà theo tài liệu của Bộ GD&ĐT (Tập 1 – L
 - **Tệp Word**: `khbd/<mã bài>.docx` (kế hoạch bài dạy) và `khbd/<mã bài>-phieu-hoc-sinh.docx` (phiếu học sinh). Tạo lại sau khi sửa: `python3 cong-cu/tao-khbd.py bai-giang/<mã bài>.js`.
 - Kiểm tra: `node cong-cu/kiem-bai-giang.js bai-giang/<mã bài>.js` (đã kiểm cả các trường mới).
 
-## Danh sách bài (cập nhật 13/12/2026 sau đợt rà soát, đủ Lí 10 và Lí 12)
+## Danh sách bài (cập nhật 14/12/2026: đủ Lí 10, Lí 11, Lí 12)
 
 | Lớp | Bài | Tệp | Số slide |
 |---|---|---|---|
@@ -96,6 +96,32 @@ Cả 59 bài đã được rà theo tài liệu của Bộ GD&ĐT (Tập 1 – L
 | 10 | Bài 32. Lực hướng tâm và gia tốc hướng tâm | `bai-giang/vl10-bai32.js` | 25 |
 | 10 | Bài 33. Biến dạng của vật rắn | `bai-giang/vl10-bai33.js` | 26 |
 | 10 | Bài 34. Khối lượng riêng. Áp suất chất lỏng | `bai-giang/vl10-bai34.js` | 26 |
+| 11 | Bài 1. Dao động điều hoà | `bai-giang/vl11-bai01.js` | 25 |
+| 11 | Bài 2. Mô tả dao động điều hoà | `bai-giang/vl11-bai02.js` | 29 |
+| 11 | Bài 3. Vận tốc, gia tốc trong dao động điều hoà | `bai-giang/vl11-bai03.js` | 25 |
+| 11 | Bài 4. Bài tập về dao động điều hoà | `bai-giang/vl11-bai04.js` | 27 |
+| 11 | Bài 5. Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà | `bai-giang/vl11-bai05.js` | 23 |
+| 11 | Bài 6. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng | `bai-giang/vl11-bai06.js` | 26 |
+| 11 | Bài 7. Bài tập về sự chuyển hoá năng lượng trong dao động điều hoà | `bai-giang/vl11-bai07.js` | 25 |
+| 11 | Bài 8. Mô tả sóng | `bai-giang/vl11-bai08.js` | 24 |
+| 11 | Bài 9. Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ | `bai-giang/vl11-bai09.js` | 25 |
+| 11 | Bài 10. Thực hành: Đo tần số của sóng âm | `bai-giang/vl11-bai10.js` | 26 |
+| 11 | Bài 11. Sóng điện từ | `bai-giang/vl11-bai11.js` | 26 |
+| 11 | Bài 12. Giao thoa sóng | `bai-giang/vl11-bai12.js` | 24 |
+| 11 | Bài 13. Sóng dừng | `bai-giang/vl11-bai13.js` | 26 |
+| 11 | Bài 14. Bài tập về sóng | `bai-giang/vl11-bai14.js` | 24 |
+| 11 | Bài 15. Thực hành: Đo tốc độ truyền âm | `bai-giang/vl11-bai15.js` | 26 |
+| 11 | Bài 16. Lực tương tác giữa các điện tích | `bai-giang/vl11-bai16.js` | 27 |
+| 11 | Bài 17. Khái niệm điện trường | `bai-giang/vl11-bai17.js` | 28 |
+| 11 | Bài 18. Điện trường đều | `bai-giang/vl11-bai18.js` | 24 |
+| 11 | Bài 19. Thế năng điện | `bai-giang/vl11-bai19.js` | 26 |
+| 11 | Bài 20. Điện thế | `bai-giang/vl11-bai20.js` | 24 |
+| 11 | Bài 21. Tụ điện | `bai-giang/vl11-bai21.js` | 28 |
+| 11 | Bài 22. Cường độ dòng điện | `bai-giang/vl11-bai22.js` | 23 |
+| 11 | Bài 23. Điện trở. Định luật Ohm | `bai-giang/vl11-bai23.js` | 24 |
+| 11 | Bài 24. Nguồn điện | `bai-giang/vl11-bai24.js` | 25 |
+| 11 | Bài 25. Năng lượng và công suất điện | `bai-giang/vl11-bai25.js` | 24 |
+| 11 | Bài 26. Thực hành: Đo suất điện động và điện trở trong của pin điện hoá | `bai-giang/vl11-bai26.js` | 25 |
 | 12 | Bài 1. Cấu trúc của chất. Sự chuyển thể | `bai-giang/vl12-bai01.js` | 29 |
 | 12 | Bài 2. Nội năng. Định luật I của nhiệt động lực học | `bai-giang/vl12-bai02.js` | 27 |
 | 12 | Bài 3. Nhiệt độ. Thang nhiệt độ – nhiệt kế | `bai-giang/vl12-bai03.js` | 26 |
@@ -122,7 +148,7 @@ Cả 59 bài đã được rà theo tài liệu của Bộ GD&ĐT (Tập 1 – L
 | 12 | Bài 24. Công nghiệp hạt nhân | `bai-giang/vl12-bai24.js` | 23 |
 | 12 | Bài 25. Bài tập về vật lí hạt nhân | `bai-giang/vl12-bai25.js` | 25 |
 
-Mọi bài có slide cuối “Cảm ơn các em!” và dòng `tomTat` trỏ tới trang tóm tắt (bai/*.json), như bài Tin học. Vật lí 11 chờ thầy gửi bài giảng PowerPoint.
+Mọi bài có slide cuối “Cảm ơn các em!” và dòng `tomTat` trỏ tới trang tóm tắt (bai/*.json), như bài Tin học. Vật lí 11 (26 bài) soạn từ giáo án tích hợp AI + năng lực số của thầy, phân phối chương trình của trường và tài liệu tập huấn dạy học bằng tiếng Anh (Tập 2 Lớp 11), vì không có bản PowerPoint đọc được; nguồn của từng phần ghi ở đầu mỗi tệp. Word KHBD và phiếu học sinh ở `bai-giang/khbd/vl11-baiNN*.docx`.
 
 ## Bài chưa đối chiếu được đúng tệp PowerPoint trong thư mục LÝ 10
 
