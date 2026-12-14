@@ -1,0 +1,163 @@
+VẬT LÍ 11 - CHƯƠNG I. DAO ĐỘNG - BÀI 4. BÀI TẬP VỀ DAO ĐỘNG ĐIỀU HOÀ - ĐỀ 1
+Đề kiểm tra theo cấu trúc thi tốt nghiệp THPT (biên soạn: thầy Lâm Thế Phong, THPT An Thới)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Một vật dao động điều hoà với phương trình $x = 4\cos\left(6\pi t + \dfrac{\pi}{3}\right)$ (cm). Tần số dao động của vật là
+*A. 3 Hz.
+B. 6 Hz.
+C. 6π Hz.
+D. $\dfrac{1}{3}$ Hz.
+
+Câu 2. Một vật dao động điều hoà với phương trình $x = 8\cos\left(\pi t - \dfrac{\pi}{4}\right)$ (cm). Pha ban đầu của dao động là
+*A. $-\dfrac{\pi}{4}$ rad.
+B. $\dfrac{\pi}{4}$ rad.
+C. π rad.
+D. 8 rad.
+
+Câu 3. Một vật dao động điều hoà với phương trình $x = -3\cos(5t)$ (cm). Viết lại phương trình theo dạng $x = A\cos(\omega t + \varphi)$ với A > 0 thì pha ban đầu là
+*A. π rad.
+B. 0 rad.
+C. −3 rad.
+D. 5 rad.
+
+Câu 4. Phương trình $x = 6\sin(2\pi t)$ (cm) viết theo dạng hàm côsin là
+*A. $x = 6\cos\left(2\pi t - \dfrac{\pi}{2}\right)$ (cm).
+B. $x = 6\cos\left(2\pi t + \dfrac{\pi}{2}\right)$ (cm).
+C. $x = 6\cos(2\pi t + \pi)$ (cm).
+D. $x = 6\cos(2\pi t)$ (cm).
+
+Câu 5. Một vật dao động điều hoà với biên độ A, tần số góc ω. Khi vật có li độ x = A thì
+*A. vận tốc bằng 0 và gia tốc bằng $-\omega^2 A$.
+B. vận tốc bằng ωA và gia tốc bằng 0.
+C. vận tốc bằng 0 và gia tốc bằng 0.
+D. vận tốc bằng −ωA và gia tốc bằng $\omega^2 A$.
+
+Câu 6. Một vật dao động điều hoà với tần số góc 2 rad/s, biên độ 5 cm. Khi vật có li độ 3 cm thì tốc độ của vật là
+*A. 8 cm/s.
+B. 10 cm/s.
+C. 6 cm/s.
+D. 16 cm/s.
+
+Câu 7. Một vật dao động điều hoà với biên độ 8 cm, chu kì 1 s. Chọn gốc thời gian lúc vật ở vị trí biên dương. Phương trình dao động là
+*A. $x = 8\cos(2\pi t)$ (cm).
+B. $x = 8\cos(\pi t)$ (cm).
+C. $x = 8\cos(2\pi t + \pi)$ (cm).
+D. $x = 8\cos\left(2\pi t + \dfrac{\pi}{2}\right)$ (cm).
+
+Câu 8. Một vật dao động điều hoà với phương trình $x = A\cos(\omega t + \varphi)$. Ở thời điểm t = 0, vật có li độ $\dfrac{A}{2}$ và đang chuyển động theo chiều dương. Pha ban đầu φ là
+*A. $-\dfrac{\pi}{3}$.
+B. $\dfrac{\pi}{3}$.
+C. $-\dfrac{\pi}{6}$.
+D. $\dfrac{\pi}{6}$.
+
+Câu 9. Một vật dao động điều hoà với biên độ 3 cm, tần số 2 Hz. Chọn gốc thời gian lúc vật ở vị trí biên âm. Phương trình dao động là
+*A. $x = 3\cos(4\pi t + \pi)$ (cm).
+B. $x = 3\cos(4\pi t)$ (cm).
+C. $x = 3\cos(2\pi t + \pi)$ (cm).
+D. $x = 3\cos\left(4\pi t - \dfrac{\pi}{2}\right)$ (cm).
+
+Câu 10. Một vật dao động điều hoà với chu kì T. Khoảng thời gian giữa hai lần liên tiếp vật ở vị trí biên dương là
+*A. T.
+B. $\dfrac{T}{2}$.
+C. $\dfrac{T}{4}$.
+D. 2T.
+
+Câu 11. Một vật dao động điều hoà với tần số góc 10 rad/s. Ở thời điểm t = 0, vật có li độ 5 cm và vận tốc 120 cm/s. Biên độ dao động của vật là
+*A. 13 cm.
+B. 17 cm.
+C. 12 cm.
+D. 5 cm.
+
+Câu 12. Một vật dao động điều hoà với biên độ 6 cm, chu kì 1,2 s. Thời gian ngắn nhất để vật đi từ vị trí có li độ −6 cm đến vị trí có li độ 6 cm là
+*A. 0,6 s.
+B. 0,3 s.
+C. 1,2 s.
+D. 0,15 s.
+
+Câu 13. Một vật dao động điều hoà với phương trình $x = 10\cos\left(4\pi t + \dfrac{\pi}{3}\right)$ (cm). Li độ của vật ở thời điểm t = 0,25 s là
+*A. −5 cm.
+B. 5 cm.
+C. 10 cm.
+D. −10 cm.
+
+Câu 14. Một vật dao động điều hoà với phương trình $x = 4\cos(\pi t)$ (cm). Vận tốc của vật ở thời điểm t = 0,5 s là
+*A. −4π cm/s.
+B. 4π cm/s.
+C. 0.
+D. 4 cm/s.
+
+Câu 15. Một vật dao động điều hoà với phương trình $x = 5\cos(2t)$ (cm). Gia tốc của vật ở thời điểm t = 0 là
+*A. −20 cm/s².
+B. 20 cm/s².
+C. −10 cm/s².
+D. 0.
+
+Câu 16. Một vật dao động điều hoà với tần số 5 Hz và biên độ 2 cm. Tốc độ cực đại của vật là
+*A. 20π cm/s.
+B. 10π cm/s.
+C. 2π cm/s.
+D. 10 cm/s.
+
+Câu 17. Một vật dao động điều hoà với tần số góc 5 rad/s. Ở thời điểm t = 0, vật đi qua vị trí cân bằng với vận tốc −20 cm/s. Phương trình dao động là
+*A. $x = 4\cos\left(5t + \dfrac{\pi}{2}\right)$ (cm).
+B. $x = 4\cos\left(5t - \dfrac{\pi}{2}\right)$ (cm).
+C. $x = 20\cos\left(5t + \dfrac{\pi}{2}\right)$ (cm).
+D. $x = 4\cos(5t)$ (cm).
+
+Câu 18. Một vật dao động điều hoà có độ lớn gia tốc cực đại 2 m/s² và tốc độ cực đại 20 cm/s. Chu kì dao động của vật là
+*A. 0,2π s.
+B. 10 s.
+C. 0,1 s.
+D. 20π s.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một vật dao động điều hoà với phương trình $x = 6\cos\left(5\pi t + \dfrac{\pi}{6}\right)$ (cm).
+a) Biên độ dao động là 6 cm, tần số là 2,5 Hz. (Đ)
+b) Ở thời điểm t = 0, vật có li độ $3\sqrt{3}$ cm và đang chuyển động theo chiều âm. (Đ)
+c) Ở thời điểm t = 0,2 s, li độ của vật là $-3\sqrt{3}$ cm. (Đ)
+d) Tốc độ cực đại của vật là 30 cm/s. (S)
+Lời giải: vmax = ωA = 5π . 6 = 30π cm/s.
+
+Câu 2. Một vật dao động điều hoà với biên độ 4 cm, chu kì 0,5 s. Ở thời điểm t = 0, vật có li độ −2 cm và đang chuyển động theo chiều dương.
+a) Tần số góc của dao động là 4π rad/s. (Đ)
+b) Pha ban đầu của dao động là $-\dfrac{2\pi}{3}$ rad. (Đ)
+c) Phương trình dao động là $x = 4\cos\left(4\pi t + \dfrac{2\pi}{3}\right)$ (cm). (S)
+d) Kể từ t = 0, thời gian ngắn nhất để vật đi qua vị trí cân bằng là $\dfrac{1}{24}$ s. (Đ)
+Lời giải: Pha đi từ −2π/3 đến −π/2, tức π/6, ứng với T/12 = 1/24 s.
+
+Câu 3. Li độ, vận tốc, gia tốc của một vật dao động điều hoà được biểu diễn trên cùng một hệ trục, đã chia tỉ lệ để ba đường có cùng độ cao: ba đường hình sin (1), (2), (3) cùng chu kì; ở t = 0, đường (1) có giá trị cực đại; đường (2) có giá trị 0 và đang giảm; đường (3) có giá trị cực tiểu. Biết đường (1) là đồ thị li độ.
+a) Đường (3) là đồ thị gia tốc. (Đ)
+b) Đường (2) sớm pha $\dfrac{\pi}{2}$ so với đường (1). (Đ)
+c) Đường (3) ngược pha với đường (1). (Đ)
+d) Đường (2) sớm pha $\dfrac{\pi}{2}$ so với đường (3). (S)
+Lời giải: (2) là vận tốc, (3) là gia tốc; vận tốc trễ pha π/2 so với gia tốc.
+
+Câu 4. Một bàn xoay tròn có gắn một thanh nhỏ cách tâm 12 cm, quay đều với tốc độ góc π rad/s. Phía sau bàn có một con lắc đơn dao động điều hoà với biên độ 12 cm. Chiếu chùm sáng song song lên màn thì bóng của thanh nhỏ và bóng quả nặng luôn trùng nhau.
+a) Con lắc dao động với chu kì 2 s. (Đ)
+b) Tốc độ cực đại của quả nặng là 12π cm/s. (Đ)
+c) Kể từ lúc bóng thanh ở vị trí biên, bàn quay thêm 90° thì quả nặng ở vị trí cân bằng. (Đ)
+d) Kể từ lúc bóng thanh ở vị trí biên dương, bàn quay thêm 120° thì li độ của quả nặng là 6 cm. (S)
+Lời giải: x = 12cos 120° = −6 cm.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một vật dao động điều hoà với phương trình $x = 5\cos\left(8\pi t + \dfrac{\pi}{4}\right)$ (cm). Tần số dao động của vật là bao nhiêu héc?
+Đáp án: 4
+
+Câu 2. Một vật dao động điều hoà với phương trình $x = 12\cos\left(2\pi t + \dfrac{\pi}{3}\right)$ (cm). Li độ của vật ở thời điểm t = 0,5 s là bao nhiêu xentimét?
+Đáp án: -6|−6
+
+Câu 3. Một vật dao động điều hoà với tần số góc 4 rad/s. Ở thời điểm t = 0, vật có li độ 6 cm và vận tốc 32 cm/s. Biên độ dao động của vật là bao nhiêu xentimét?
+Đáp án: 10
+Lời giải: A = √(6² + 32²/4²) = √(36 + 64) = 10 cm.
+
+Câu 4. Một vật dao động điều hoà với biên độ 8 cm, chu kì 1,2 s. Thời gian ngắn nhất để vật đi từ vị trí có li độ 8 cm đến vị trí có li độ 4 cm là bao nhiêu giây?
+Đáp án: 0,2|0.2
+Lời giải: Pha thay đổi π/3, ứng với T/6 = 0,2 s.
+
+Câu 5. Một vật dao động điều hoà có tốc độ cực đại 60 cm/s và độ lớn gia tốc cực đại 3,6 m/s². Tần số góc của dao động là bao nhiêu rad/s?
+Đáp án: 6
+
+Câu 6. Một vật dao động điều hoà với phương trình $x = 3\cos(4\pi t)$ (cm). Tốc độ của vật ở thời điểm $t = \dfrac{1}{24}$ s là bao nhiêu cm/s? (Lấy π = 3,14; làm tròn đến hàng phần mười.)
+Đáp án: 18,8|18.8
+Lời giải: v = −12π sin(π/6) = −6π ≈ −18,8 cm/s.
