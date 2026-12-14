@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="430" fill="#ffffff"/>
+  <!-- màn hình dao động kí: 10 x 6 ô, mỗi ô 60 px -->
+  <rect x="100" y="20" width="600" height="360" fill="#0f2f1f" stroke="#0f172a" stroke-width="3"/>
+  <g stroke="#2f6b4a" stroke-width="1.2">
+    <line x1="160" y1="20" x2="160" y2="380"/><line x1="220" y1="20" x2="220" y2="380"/><line x1="280" y1="20" x2="280" y2="380"/>
+    <line x1="340" y1="20" x2="340" y2="380"/><line x1="400" y1="20" x2="400" y2="380"/><line x1="460" y1="20" x2="460" y2="380"/>
+    <line x1="520" y1="20" x2="520" y2="380"/><line x1="580" y1="20" x2="580" y2="380"/><line x1="640" y1="20" x2="640" y2="380"/>
+    <line x1="100" y1="80" x2="700" y2="80"/><line x1="100" y1="140" x2="700" y2="140"/><line x1="100" y1="200" x2="700" y2="200"/>
+    <line x1="100" y1="260" x2="700" y2="260"/><line x1="100" y1="320" x2="700" y2="320"/>
+  </g>
+  <!-- tín hiệu: chu kì 5 ô = 300 px, biên độ 2 ô = 120 px -->
+  <polyline fill="none" stroke="#86efac" stroke-width="3.5" stroke-linejoin="round" points="100,200 125,140 150,96.1 175,80 200,96.1 225,140 250,200 275,260 300,303.9 325,320 350,303.9 375,260 400,200 425,140 450,96.1 475,80 500,96.1 525,140 550,200 575,260 600,303.9 625,320 650,303.9 675,260 700,200"/>
+  <text x="400" y="408" text-anchor="middle" font-size="18" fill="#0f172a">Mỗi ô theo phương ngang ứng với 1 ms (1 horizontal square = 1 ms)</text>
+  <text x="60" y="206" font-size="18" font-style="italic" fill="#0f172a">u</text>
+  <text x="712" y="206" font-size="18" font-style="italic" fill="#0f172a">t</text>
+</svg>

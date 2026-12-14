@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="260" fill="#ffffff"/>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+  </defs>
+  <g stroke="#0f172a" stroke-width="2.5">
+    <rect x="15" y="40" width="170" height="150" rx="12" fill="#dbeafe"/>
+    <rect x="215" y="40" width="170" height="150" rx="12" fill="#fef3c7"/>
+    <rect x="415" y="40" width="170" height="150" rx="12" fill="#dcfce7"/>
+    <rect x="615" y="40" width="170" height="150" rx="12" fill="#f3e8ff"/>
+  </g>
+  <g stroke="#0f172a" stroke-width="2.5" marker-end="url(#m)">
+    <line x1="187" y1="115" x2="211" y2="115"/>
+    <line x1="387" y1="115" x2="411" y2="115"/>
+    <line x1="587" y1="115" x2="611" y2="115"/>
+  </g>
+  <g font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="100" y="72">1. Đầu vào</text>
+    <text x="300" y="72">2. Xử lí</text>
+    <text x="500" y="72">3. Kết quả</text>
+    <text x="700" y="72">4. Hiển thị</text>
+  </g>
+  <g font-size="16" fill="#0f172a" text-anchor="middle">
+    <text x="100" y="104">Bảng số liệu</text>
+    <text x="100" y="126">(x, u) từ cảm</text>
+    <text x="100" y="148">biến, mô phỏng</text>
+    <text x="300" y="104">Tìm đỉnh, hõm</text>
+    <text x="300" y="126">(nhận diện mẫu</text>
+    <text x="300" y="148">hình sin)</text>
+    <text x="500" y="104">λ = khoảng cách</text>
+    <text x="500" y="126">hai đỉnh liền kề</text>
+    <text x="500" y="148">A = (uₘₐₓ − uₘᵢₙ)/2</text>
+    <text x="700" y="104">Đồ thị u – x</text>
+    <text x="700" y="126">và v = λf</text>
+    <text x="700" y="148">trên màn hình</text>
+  </g>
+  <g font-size="16" fill="#475569" text-anchor="middle" font-style="italic">
+    <text x="100" y="180">input data</text>
+    <text x="300" y="180">find peaks</text>
+    <text x="500" y="180">output</text>
+    <text x="700" y="180">display</text>
+  </g>
+  <text x="400" y="232" text-anchor="middle" font-size="17" fill="#0f172a">Hệ thống AI nhận diện đồ thị sóng (pattern recognition) – mô hình đơn giản</text>
+</svg>

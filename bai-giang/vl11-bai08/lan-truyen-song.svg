@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="500" fill="#ffffff"/>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+  </defs>
+  <!-- đường gióng O, M, N, P, Q (λ = 560 px, O tại x = 120) -->
+  <g stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 5">
+    <line x1="120" y1="25" x2="120" y2="440"/>
+    <line x1="260" y1="25" x2="260" y2="440"/>
+    <line x1="400" y1="25" x2="400" y2="440"/>
+    <line x1="540" y1="25" x2="540" y2="440"/>
+    <line x1="680" y1="25" x2="680" y2="440"/>
+  </g>
+  <!-- trục mỗi hàng -->
+  <g stroke="#0f172a" stroke-width="1.5">
+    <line x1="110" y1="70" x2="760" y2="70" marker-end="url(#m)"/>
+    <line x1="110" y1="180" x2="760" y2="180" marker-end="url(#m)"/>
+    <line x1="110" y1="290" x2="760" y2="290" marker-end="url(#m)"/>
+    <line x1="110" y1="400" x2="760" y2="400" marker-end="url(#m)"/>
+  </g>
+  <g font-size="18" fill="#0f172a" font-style="italic">
+    <text x="766" y="76">x</text><text x="766" y="186">x</text><text x="766" y="296">x</text><text x="766" y="406">x</text>
+  </g>
+  <!-- nhãn thời điểm -->
+  <g font-size="18" font-weight="700" fill="#7c3aed">
+    <text x="12" y="76">t = T/4</text>
+    <text x="12" y="186">t = T/2</text>
+    <text x="12" y="296">t = 3T/4</text>
+    <text x="12" y="406">t = T</text>
+  </g>
+  <!-- hình dạng sóng (A = 30 px) -->
+  <g fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linejoin="round">
+    <polyline points="120,40 155,42.3 190,48.8 225,58.5 260,70"/>
+    <polyline points="120,180 155,168.5 190,158.8 225,152.3 260,150 295,152.3 330,158.8 365,168.5 400,180"/>
+    <polyline points="120,320 155,317.7 190,311.2 225,301.5 260,290 295,278.5 330,268.8 365,262.3 400,260 435,262.3 470,268.8 505,278.5 540,290"/>
+    <polyline points="120,400 155,411.5 190,421.2 225,427.7 260,430 295,427.7 330,421.2 365,411.5 400,400 435,388.5 470,378.8 505,372.3 540,370 575,372.3 610,378.8 645,388.5 680,400"/>
+  </g>
+  <!-- mặt sóng (đầu sóng) -->
+  <g fill="#dc2626">
+    <circle cx="260" cy="70" r="5"/><circle cx="400" cy="180" r="5"/><circle cx="540" cy="290" r="5"/><circle cx="680" cy="400" r="5"/>
+  </g>
+  <!-- nhãn điểm -->
+  <g font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="120" y="462">O</text><text x="260" y="462">M</text><text x="400" y="462">N</text><text x="540" y="462">P</text><text x="680" y="462">Q</text>
+  </g>
+  <g font-size="16" fill="#475569" text-anchor="middle">
+    <text x="190" y="462">λ/4</text><text x="330" y="462">λ/4</text><text x="470" y="462">λ/4</text><text x="610" y="462">λ/4</text>
+  </g>
+  <line x1="124" y1="484" x2="676" y2="484" stroke="#16a34a" stroke-width="2.5" marker-start="url(#g)" marker-end="url(#g)"/>
+  <text x="688" y="490" font-size="18" font-weight="700" fill="#16a34a">λ = vT</text>
+</svg>
