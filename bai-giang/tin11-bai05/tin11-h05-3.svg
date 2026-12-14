@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 360" width="520" height="360" font-family="Segoe UI, Arial, sans-serif">
+  <title>Bốn loại máy in: máy in kim, máy in laser, máy in phun, máy in nhiệt, kèm cách tạo bản in và công dụng</title>
+  <rect width="520" height="360" fill="#fbf8f1"/>
+  <g stroke="#9aa5b1" fill="#ffffff">
+    <rect x="10" y="10" width="245" height="165" rx="8"/>
+    <rect x="265" y="10" width="245" height="165" rx="8"/>
+    <rect x="10" y="185" width="245" height="165" rx="8"/>
+    <rect x="265" y="185" width="245" height="165" rx="8"/>
+  </g>
+  <!-- a) kim -->
+  <rect x="25" y="50" width="90" height="36" rx="4" fill="#c3c9cf" stroke="#6b7785"/>
+  <rect x="40" y="30" width="60" height="22" fill="#ffffff" stroke="#6b7785"/>
+  <g fill="#17283b"><circle cx="50" cy="68" r="2"/><circle cx="58" cy="68" r="2"/><circle cx="66" cy="68" r="2"/><circle cx="74" cy="68" r="2"/><circle cx="82" cy="68" r="2"/><circle cx="90" cy="68" r="2"/></g>
+  <text x="125" y="40" font-size="15" font-weight="700" fill="#17283b">a) Máy in kim</text>
+  <g font-size="13" fill="#17283b">
+    <text x="125" y="60">Hàng kim gõ vào</text>
+    <text x="125" y="77">băng mực</text>
+    <text x="22" y="110">Chữ, hình tạo từ lưới điểm → còn gọi</text>
+    <text x="22" y="127">máy in ma trận, máy in điểm.</text>
+    <text x="22" y="148">Chất lượng thấp; dùng in hoá đơn</text>
+    <text x="22" y="165">có nhiều liên.</text>
+  </g>
+  <!-- b) laser -->
+  <rect x="280" y="40" width="90" height="46" rx="6" fill="#eef1f4" stroke="#6b7785"/>
+  <circle cx="325" cy="63" r="13" fill="#9aa5b1" stroke="#6b7785"/>
+  <text x="380" y="40" font-size="15" font-weight="700" fill="#17283b">b) Máy in laser</text>
+  <g font-size="13" fill="#17283b">
+    <text x="380" y="60">Tia laser → trống</text>
+    <text x="380" y="77">tĩnh điện hút mực</text>
+    <text x="277" y="110">Mực siêu nhỏ áp vào giấy, đốt nóng</text>
+    <text x="277" y="127">tạo bản in.</text>
+    <text x="277" y="148">Dùng phổ biến để in tài liệu;</text>
+    <text x="277" y="165">vài chục trang một phút.</text>
+  </g>
+  <!-- c) phun -->
+  <rect x="25" y="215" width="90" height="40" rx="5" fill="#d9dde2" stroke="#6b7785"/>
+  <g><rect x="30" y="203" width="10" height="14" fill="#00a8e8"/><rect x="43" y="203" width="10" height="14" fill="#e84393"/><rect x="56" y="203" width="10" height="14" fill="#fdcb6e"/><rect x="69" y="203" width="10" height="14" fill="#2d3436"/></g>
+  <text x="125" y="215" font-size="15" font-weight="700" fill="#17283b">c) Máy in phun</text>
+  <g font-size="13" fill="#17283b">
+    <text x="125" y="235">Phun hạt mực màu</text>
+    <text x="125" y="252">nước siêu nhỏ</text>
+    <text x="22" y="285">Thích hợp in ảnh màu, phông bạt</text>
+    <text x="22" y="302">quảng cáo; kích thước đa dạng,</text>
+    <text x="22" y="319">chi phí thấp.</text>
+  </g>
+  <!-- d) nhiet -->
+  <rect x="285" y="222" width="60" height="40" rx="8" fill="#3d4b5a"/>
+  <rect x="297" y="200" width="36" height="26" fill="#ffffff" stroke="#6b7785"/>
+  <text x="365" y="215" font-size="15" font-weight="700" fill="#17283b">d) Máy in nhiệt</text>
+  <g font-size="13" fill="#17283b">
+    <text x="365" y="235">In trên giấy cảm</text>
+    <text x="365" y="252">ứng nhiệt</text>
+    <text x="277" y="285">Vùng giấy bị làm nóng đổi sang</text>
+    <text x="277" y="302">màu đen.</text>
+    <text x="277" y="319">Thường dùng in hoá đơn bán hàng.</text>
+  </g>
+</svg>
