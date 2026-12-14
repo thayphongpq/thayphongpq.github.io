@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+<title>Minh hoạ: Lưu một dữ liệu ở hai nơi gây dư thừa và có thể dẫn đến không nhất quán</title>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<g fill="#fbe3a0"><rect x="10" y="10" width="200" height="24"/><rect x="250" y="10" width="260" height="24"/></g>
+<g font-size="13" font-weight="700" fill="#5a3a00" text-anchor="middle">
+  <text x="110" y="27">BẢNG ĐIỂM MÔN TOÁN</text>
+  <text x="380" y="27">BẢNG ĐIỂM LỚP HỌC</text>
+</g>
+<g fill="#f6c453" stroke="#fff" stroke-width="1.5">
+  <rect x="10" y="34" width="34" height="24"/><rect x="44" y="34" width="120" height="24"/><rect x="164" y="34" width="46" height="24"/>
+  <rect x="250" y="34" width="34" height="24"/><rect x="284" y="34" width="120" height="24"/><rect x="404" y="34" width="46" height="24"/><rect x="450" y="34" width="60" height="24"/>
+</g>
+<g font-size="12.5" font-weight="700" fill="#3b2a00" text-anchor="middle">
+  <text x="27" y="51">STT</text><text x="104" y="51">Họ tên</text><text x="187" y="51">Toán</text>
+  <text x="267" y="51">STT</text><text x="344" y="51">Họ tên</text><text x="427" y="51">Toán</text><text x="480" y="51">Văn ...</text>
+</g>
+<g fill="#fff" stroke="#e3dccd">
+  <rect x="10" y="58" width="34" height="24"/><rect x="44" y="58" width="120" height="24"/><rect x="164" y="58" width="46" height="24"/>
+  <rect x="10" y="82" width="34" height="24"/><rect x="44" y="82" width="120" height="24"/><rect x="164" y="82" width="46" height="24"/>
+  <rect x="10" y="106" width="34" height="24"/><rect x="44" y="106" width="120" height="24"/>
+  <rect x="250" y="58" width="34" height="24"/><rect x="284" y="58" width="120" height="24"/><rect x="404" y="58" width="46" height="24"/><rect x="450" y="58" width="60" height="24"/>
+  <rect x="250" y="82" width="34" height="24"/><rect x="284" y="82" width="120" height="24"/><rect x="404" y="82" width="46" height="24"/><rect x="450" y="82" width="60" height="24"/>
+  <rect x="250" y="106" width="34" height="24"/><rect x="284" y="106" width="120" height="24"/><rect x="450" y="106" width="60" height="24"/>
+</g>
+<rect x="164" y="106" width="46" height="24" fill="#dcf1ef" stroke="#0b7a75" stroke-width="2"/>
+<rect x="404" y="106" width="46" height="24" fill="#fde2e0" stroke="#b42318" stroke-width="2"/>
+<g font-size="12.5" fill="#17283b" text-anchor="middle">
+  <text x="27" y="75">1</text><text x="104" y="75">Lê Thái Anh</text><text x="187" y="75">9</text>
+  <text x="27" y="99">2</text><text x="104" y="99">Đinh Hoàn An</text><text x="187" y="99">7</text>
+  <text x="27" y="123">3</text><text x="104" y="123">Phan Thanh Bình</text>
+  <text x="267" y="75">1</text><text x="344" y="75">Lê Thái Anh</text><text x="427" y="75">9</text><text x="480" y="75">7</text>
+  <text x="267" y="99">2</text><text x="344" y="99">Đinh Hoàn An</text><text x="427" y="99">7</text><text x="480" y="99">8</text>
+  <text x="267" y="123">3</text><text x="344" y="123">Phan Thanh Bình</text><text x="480" y="123">6</text>
+</g>
+<g font-size="13" font-weight="700" text-anchor="middle">
+  <text x="187" y="123" fill="#0b7a75">8</text>
+  <text x="427" y="123" fill="#b42318">9</text>
+</g>
+<g font-size="12" fill="#0b7a75" text-anchor="middle"><text x="110" y="150">đã sửa điểm 9 thành 8</text></g>
+<g font-size="12" fill="#b42318" text-anchor="middle"><text x="380" y="150">quên sửa, vẫn là 9</text></g>
+<path d="M210 118 C 290 175, 360 175, 422 134" fill="none" stroke="#b42318" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M422 134 l-10 3 l7 7 z" fill="#b42318"/>
+<rect x="10" y="186" width="500" height="104" rx="10" fill="#fff" stroke="#e3dccd"/>
+<g font-size="13" fill="#17283b">
+  <text x="24" y="210"><tspan font-weight="700">Dư thừa:</tspan> điểm Toán của mỗi bạn được lưu ở cả hai bảng.</text>
+  <text x="24" y="236"><tspan font-weight="700" fill="#b42318">Không nhất quán:</tspan> sửa ở bảng môn học mà quên sửa ở bảng lớp</text>
+  <text x="24" y="256">thì cùng một điểm của Phan Thanh Bình có hai giá trị khác nhau (8 và 9).</text>
+  <text x="24" y="280"><tspan font-weight="700" fill="#0b7a75">Cách khắc phục:</tspan> chỉ lưu bảng điểm môn học, bảng lớp tạo ra khi cần.</text>
+</g>
+</svg>
