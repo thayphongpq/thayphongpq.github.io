@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 380" width="520" height="380" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp thoại Open: chọn tệp Kế hoạch Nhóm trong thư mục Nhóm 1. Lớp 11A1 rồi nháy Open để tải tệp lên</title>
+  <rect width="520" height="380" fill="#fbf8f1"/>
+  <rect x="10" y="10" width="500" height="290" fill="#ffffff" stroke="#6b7785"/>
+  <text x="20" y="30" font-size="14" font-weight="700" fill="#17283b">Open</text>
+  <text x="492" y="30" font-size="14" fill="#17283b">✕</text>
+  <rect x="20" y="40" width="300" height="24" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="28" y="57" font-size="13" fill="#17283b">← → ↑   « Local... › Nhóm 1. Lớp 11A1</text>
+  <rect x="330" y="40" width="170" height="24" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="338" y="57" font-size="13" fill="#4a5866">Search Nhóm 1. Lớp 11A1</text>
+  <text x="20" y="84" font-size="13" fill="#17283b">Organize ▾     New folder</text>
+  <line x1="10" y1="92" x2="510" y2="92" stroke="#dde3e9"/>
+  <!-- cây thư mục -->
+  <line x1="170" y1="92" x2="170" y2="236" stroke="#dde3e9"/>
+  <g font-size="13" fill="#17283b">
+    <text x="20" y="112">Pictures</text>
+    <text x="20" y="130">Videos</text>
+    <text x="20" y="148">Local Disk (C:)</text>
+    <text x="20" y="166">Local Disk (D:)</text>
+    <text x="20" y="184">Ảnh</text>
+    <rect x="16" y="190" width="150" height="20" fill="#e3effb"/>
+    <text x="20" y="205">Nhóm 1. Lớp 11A1</text>
+    <text x="20" y="226">Network</text>
+  </g>
+  <!-- tệp -->
+  <path d="M190,112 h24 l6,6 h30 v44 h-60 z" fill="#f4b942" stroke="#b7791f"/>
+  <text x="220" y="184" font-size="13" fill="#17283b" text-anchor="middle">Tài liệu</text>
+  <text x="220" y="200" font-size="13" fill="#17283b" text-anchor="middle">tham khảo</text>
+  <rect x="270" y="102" width="80" height="106" fill="#cfe3f7" stroke="#0b6aa2" stroke-width="2"/>
+  <rect x="290" y="110" width="40" height="50" fill="#ffffff" stroke="#2b579a"/>
+  <rect x="284" y="122" width="24" height="24" fill="#2b579a"/>
+  <text x="296" y="140" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">W</text>
+  <text x="310" y="184" font-size="13" fill="#17283b" text-anchor="middle">Kế hoạch</text>
+  <text x="310" y="200" font-size="13" fill="#17283b" text-anchor="middle">Nhóm</text>
+  <rect x="380" y="110" width="40" height="50" fill="#ffffff" stroke="#217346"/>
+  <rect x="374" y="122" width="24" height="24" fill="#217346"/>
+  <text x="386" y="140" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">X</text>
+  <text x="400" y="184" font-size="13" fill="#17283b" text-anchor="middle">Phân công</text>
+  <text x="400" y="200" font-size="13" fill="#17283b" text-anchor="middle">nhiệm vụ</text>
+  <line x1="10" y1="236" x2="510" y2="236" stroke="#dde3e9"/>
+  <!-- dưới -->
+  <text x="40" y="260" font-size="13" fill="#17283b">File name:</text>
+  <rect x="110" y="246" width="200" height="22" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="116" y="262" font-size="13" fill="#17283b">Kế hoạch Nhóm</text>
+  <rect x="320" y="246" width="110" height="22" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="326" y="262" font-size="13" fill="#17283b">Tất cả tệp ▾</text>
+  <rect x="350" y="274" width="70" height="22" fill="#e3effb" stroke="#0b6aa2" stroke-width="2"/>
+  <text x="385" y="290" font-size="13" fill="#17283b" text-anchor="middle">Open</text>
+  <rect x="430" y="274" width="70" height="22" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="465" y="290" font-size="13" fill="#17283b" text-anchor="middle">Cancel</text>
+  <!-- số -->
+  <g font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <circle cx="352" cy="102" r="9" fill="#d63031"/><text x="352" y="107">1</text>
+    <circle cx="340" cy="285" r="9" fill="#d63031"/><text x="340" y="290">2</text>
+  </g>
+  <g font-size="13" fill="#17283b">
+    <circle cx="20" cy="326" r="9" fill="#d63031"/><text x="20" y="331" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="36" y="331">Chọn tệp để tải lên</text>
+    <circle cx="20" cy="354" r="9" fill="#d63031"/><text x="20" y="359" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="36" y="359">Nháy chọn <tspan font-weight="700">Open</tspan> để tải tệp lên</text>
+  </g>
+</svg>
