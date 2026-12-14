@@ -1,0 +1,160 @@
+VẬT LÍ 11 - CHƯƠNG I. DAO ĐỘNG - BÀI 6. DAO ĐỘNG TẮT DẦN. DAO ĐỘNG CƯỠNG BỨC. HIỆN TƯỢNG CỘNG HƯỞNG - ĐỀ 2
+Đề kiểm tra theo cấu trúc thi tốt nghiệp THPT (biên soạn: thầy Lâm Thế Phong, THPT An Thới)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Dao động của con lắc đơn trong không khí bị tắt dần là do
+*A. lực cản của không khí và ma sát ở chỗ treo.
+B. trọng lực tác dụng lên vật nặng.
+C. lực căng của dây treo.
+D. khối lượng của vật nặng.
+
+Câu 2. Trong thí nghiệm dùng con lắc có gắn bút dạ vẽ lên tấm nhựa chuyển động đều, đường do bút ghi lại có
+*A. biên độ giảm dần.
+B. biên độ tăng dần.
+C. biên độ không đổi.
+D. dạng đường thẳng.
+
+Câu 3. Tần số riêng của một hệ dao động
+*A. chỉ phụ thuộc vào đặc tính của hệ.
+B. phụ thuộc vào tần số của ngoại lực.
+C. phụ thuộc vào biên độ dao động.
+D. phụ thuộc vào thời điểm bắt đầu quan sát.
+
+Câu 4. Dao động cưỡng bức là dao động
+*A. xảy ra dưới tác dụng của ngoại lực tuần hoàn.
+B. có biên độ giảm dần theo thời gian.
+C. có biên độ tăng mãi theo thời gian.
+D. không chịu tác dụng của lực nào.
+
+Câu 5. Khi đã ổn định, tần số của dao động cưỡng bức
+*A. bằng tần số của ngoại lực.
+B. bằng tần số riêng của hệ.
+C. bằng tổng tần số riêng và tần số ngoại lực.
+D. luôn bằng 0.
+
+Câu 6. Hiện tượng cộng hưởng xảy ra khi
+*A. tần số của lực cưỡng bức bằng tần số riêng của hệ.
+B. tần số của lực cưỡng bức rất lớn so với tần số riêng.
+C. biên độ của lực cưỡng bức bằng 0.
+D. lực cản của môi trường rất lớn.
+
+Câu 7. Đồ thị cộng hưởng (biên độ dao động cưỡng bức theo tần số ngoại lực) càng nhọn khi
+*A. lực cản của môi trường càng nhỏ.
+B. lực cản của môi trường càng lớn.
+C. biên độ ngoại lực càng nhỏ.
+D. tần số riêng của hệ càng nhỏ.
+
+Câu 8. Bộ phận giảm xóc của xe máy có tác dụng
+*A. làm cho dao động của khung xe tắt nhanh.
+B. làm cho khung xe dao động mạnh hơn.
+C. làm tăng tần số riêng của khung xe lên rất lớn.
+D. tạo ra cộng hưởng cho khung xe.
+
+Câu 9. Trường hợp nào sau đây dao động tắt dần là có hại?
+*A. Quả lắc của đồng hồ cơ dừng lại khi không được lên dây cót.
+B. Kim của đồng hồ đo điện nhanh chóng đứng yên ở vạch chỉ thị.
+C. Cánh cửa đóng êm nhờ bộ phận giảm chấn.
+D. Máy bớt rung nhờ lớp đệm cao su dưới chân.
+
+Câu 10. Hộp đàn của đàn violon đóng vai trò
+*A. hộp cộng hưởng làm âm phát ra to hơn.
+B. bộ phận làm tắt nhanh dao động của dây đàn.
+C. nguồn cung cấp năng lượng cho dây đàn.
+D. bộ phận làm thay đổi tần số của dây đàn.
+
+Câu 11. Cầu Tacoma ở Mỹ bị đổ sập là do
+*A. cầu dao động cộng hưởng dưới tác dụng của gió.
+B. cầu chịu tải trọng của quá nhiều ô tô.
+C. dao động của cầu bị tắt dần quá nhanh.
+D. cầu không có tần số riêng.
+
+Câu 12. Một con lắc lò xo gồm vật khối lượng 0,2 kg và lò xo độ cứng 20 N/m chịu tác dụng của ngoại lực tuần hoàn có tần số thay đổi được. Biên độ dao động cưỡng bức lớn nhất khi tần số ngoại lực xấp xỉ bằng
+*A. 1,59 Hz.
+B. 10 Hz.
+C. 0,63 Hz.
+D. 15,9 Hz.
+
+Câu 13. Một con lắc đơn dài 0,81 m treo trong toa tàu, bị kích động mỗi khi bánh xe qua chỗ nối hai thanh ray dài 18 m. Lấy g = π² m/s². Con lắc dao động mạnh nhất khi tàu chạy với tốc độ
+*A. 10 m/s.
+B. 18 m/s.
+C. 1,8 m/s.
+D. 32,4 m/s.
+
+Câu 14. Một con lắc dao động tắt dần chậm. Chu kì dao động của nó
+*A. gần như không đổi.
+B. tăng dần rõ rệt.
+C. giảm dần rõ rệt.
+D. bằng 0.
+
+Câu 15. Một xe chạy trên đường có những rãnh nhỏ cách đều nhau 1,5 m. Khung xe có chu kì dao động riêng 0,6 s. Xe bị rung mạnh nhất khi chạy với tốc độ
+*A. 2,5 m/s.
+B. 0,9 m/s.
+C. 0,4 m/s.
+D. 9 m/s.
+
+Câu 16. Biên độ của dao động cưỡng bức phụ thuộc vào
+*A. biên độ ngoại lực, lực cản của môi trường và độ chênh lệch giữa tần số ngoại lực với tần số riêng.
+B. chỉ biên độ ngoại lực.
+C. chỉ tần số riêng của hệ.
+D. thời điểm bắt đầu tác dụng ngoại lực.
+
+Câu 17. Một hệ dao động có tần số riêng 6 Hz. Lần lượt tác dụng lên hệ các ngoại lực tuần hoàn cùng biên độ, có tần số 2 Hz, 5 Hz, 9 Hz và 14 Hz. Biên độ dao động cưỡng bức lớn nhất ứng với ngoại lực có tần số
+*A. 5 Hz.
+B. 2 Hz.
+C. 9 Hz.
+D. 14 Hz.
+
+Câu 18. Khi dao động cưỡng bức đã ổn định, năng lượng ngoại lực cung cấp cho hệ trong mỗi chu kì
+*A. bằng năng lượng hệ mất đi do ma sát và lực cản trong chu kì đó.
+B. lớn hơn nhiều năng lượng mất đi.
+C. bằng 0.
+D. luôn bằng cơ năng của hệ.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Thí nghiệm gồm một thanh ngang có treo con lắc điều khiển Đ và ba con lắc thử 1, 2, 3; con lắc 2 có chiều dài bằng chiều dài con lắc Đ, con lắc 1 dài hơn nhiều, con lắc 3 ngắn hơn nhiều. Kéo con lắc Đ lệch theo phương vuông góc với thanh rồi thả ra.
+a) Các con lắc 1, 2, 3 dao động cưỡng bức. (Đ)
+b) Con lắc 2 dao động mạnh nhất. (Đ)
+c) Con lắc 1 dao động với biên độ lớn nhất. (S)
+d) Năng lượng làm các con lắc thử dao động được truyền từ con lắc Đ qua thanh ngang. (Đ)
+
+Câu 2. Một con lắc lò xo dao động tắt dần, cứ sau mỗi chu kì biên độ giảm 2% so với biên độ trước đó.
+a) Dao động của con lắc là dao động tắt dần. (Đ)
+b) Sau một chu kì, biên độ còn 98% biên độ trước đó. (Đ)
+c) Cơ năng của con lắc chuyển hoá dần thành nhiệt năng. (Đ)
+d) Sau một chu kì, biên độ còn 92% biên độ trước đó. (S)
+
+Câu 3. Một người xách xô nước đi đều, mỗi bước dài 50 cm. Chu kì dao động riêng của nước trong xô là 1 s.
+a) Dao động của nước trong xô khi người đó đi là dao động cưỡng bức. (Đ)
+b) Nước sóng sánh mạnh nhất khi người đó đi với tốc độ 0,5 m/s. (Đ)
+c) Đi với tốc độ 1 m/s thì nước sóng sánh mạnh hơn khi đi với tốc độ 0,5 m/s. (S)
+d) Khi đi rất chậm, khoảng thời gian giữa hai bước lớn hơn nhiều chu kì riêng của nước. (Đ)
+
+Câu 4. Xét các phát biểu về hiện tượng cộng hưởng.
+a) Lò vi sóng làm nóng thức ăn nhờ các phân tử nước dao động cộng hưởng với vi sóng. (Đ)
+b) Hiện tượng cộng hưởng luôn có hại. (S)
+c) Khi thiết kế cầu, cần tránh để cầu chịu lực cưỡng bức mạnh có tần số bằng tần số riêng của cầu. (Đ)
+d) Một đoàn người đi đều bước qua cầu có thể làm cầu dao động mạnh. (Đ)
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một con lắc dao động tắt dần, cứ sau mỗi chu kì biên độ giảm 6%. Phần năng lượng của con lắc bị mất đi trong một chu kì bằng bao nhiêu phần trăm? (Làm tròn đến hàng phần mười.)
+Đáp án: 11,6|11.6
+Lời giải: 1 − 0,94² = 0,1164 ≈ 11,6%.
+
+Câu 2. Một con lắc lò xo gồm vật khối lượng 0,125 kg và lò xo độ cứng 50 N/m. Tần số ngoại lực gây ra cộng hưởng là bao nhiêu héc? (Lấy π = 3,14; làm tròn đến hàng phần trăm.)
+Đáp án: 3,18|3.18
+Lời giải: ω₀ = √(50/0,125) = 20 rad/s; f₀ = 20/(2π) ≈ 3,18 Hz.
+
+Câu 3. Một con lắc đơn dài 0,49 m treo trong toa tàu, bị kích động mỗi khi bánh xe qua chỗ nối hai thanh ray dài 7 m. Lấy g = π² m/s². Con lắc dao động mạnh nhất khi tàu chạy với tốc độ bao nhiêu m/s?
+Đáp án: 5
+Lời giải: T₀ = 1,4 s; v = 7 : 1,4 = 5 m/s.
+
+Câu 4. Một xe chạy trên đường có những rãnh nhỏ cách đều nhau 3 m. Khung xe có chu kì dao động riêng 1,5 s. Xe bị rung mạnh nhất khi chạy với tốc độ bao nhiêu m/s?
+Đáp án: 2
+
+Câu 5. Một con lắc đơn dài 1 m đặt tại nơi có g = π² m/s² chịu tác dụng của ngoại lực $F = F_0\cos(\omega t)$. Biên độ dao động cưỡng bức lớn nhất khi ω bằng bao nhiêu rad/s? (Lấy π = 3,14.)
+Đáp án: 3,14|3.14
+Lời giải: ω₀ = √(g/l) = π ≈ 3,14 rad/s.
+
+Câu 6. Một hệ dao động có tần số riêng 2,5 Hz. Ngoại lực tuần hoàn có chu kì bằng bao nhiêu giây thì gây ra cộng hưởng?
+Đáp án: 0,4|0.4
