@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <!-- (5) giá đỡ -->
+  <rect x="110" y="412" width="380" height="14" rx="3" fill="#8d6e63"/>
+  <rect x="150" y="40" width="12" height="372" fill="#a1887f"/>
+  <rect x="162" y="106" width="168" height="8" fill="#a1887f"/>
+  <rect x="162" y="326" width="168" height="8" fill="#a1887f"/>
+  <!-- (1) ống trụ -->
+  <rect x="330" y="70" width="50" height="300" fill="#e3f2fd" stroke="#1565c0" stroke-width="3"/>
+  <g stroke="#1565c0" stroke-width="2">
+    <line x1="330" y1="90" x2="340" y2="90"/><line x1="330" y1="110" x2="338" y2="110"/><line x1="330" y1="130" x2="340" y2="130"/>
+    <line x1="330" y1="150" x2="338" y2="150"/><line x1="330" y1="170" x2="340" y2="170"/><line x1="330" y1="190" x2="338" y2="190"/>
+    <line x1="330" y1="210" x2="340" y2="210"/><line x1="330" y1="230" x2="338" y2="230"/><line x1="330" y1="250" x2="340" y2="250"/>
+    <line x1="330" y1="270" x2="338" y2="270"/><line x1="330" y1="290" x2="340" y2="290"/><line x1="330" y1="310" x2="338" y2="310"/>
+    <line x1="330" y1="330" x2="340" y2="330"/><line x1="330" y1="350" x2="338" y2="350"/>
+  </g>
+  <!-- (2) pit-tông, dây kéo, ròng rọc -->
+  <rect x="333" y="195" width="44" height="14" fill="#616161"/>
+  <line x1="333" y1="202" x2="377" y2="202" stroke="#e53935" stroke-width="2"/>
+  <polyline points="355,195 355,28 410,28 410,124" fill="none" stroke="#424242" stroke-width="2"/>
+  <circle cx="355" cy="40" r="12" fill="none" stroke="#424242" stroke-width="3"/>
+  <circle cx="410" cy="131" r="7" fill="none" stroke="#424242" stroke-width="3"/>
+  <text x="424" y="156" fill="#424242">dây kéo · string</text>
+  <!-- (4) loa -->
+  <rect x="337" y="384" width="36" height="20" fill="#455a64"/>
+  <polygon points="333,372 377,372 368,384 342,384" fill="#78909c"/>
+  <!-- (3) máy phát tần số -->
+  <rect x="560" y="265" width="200" height="100" rx="8" fill="#eceff1" stroke="#37474f" stroke-width="3"/>
+  <rect x="575" y="280" width="110" height="40" fill="#263238"/>
+  <text x="630" y="309" fill="#76ff03" font-size="24" text-anchor="middle">500 Hz</text>
+  <circle cx="722" cy="300" r="14" fill="#90a4ae" stroke="#37474f" stroke-width="2"/>
+  <circle cx="600" cy="345" r="9" fill="#90a4ae" stroke="#37474f" stroke-width="2"/>
+  <circle cx="640" cy="345" r="9" fill="#90a4ae" stroke="#37474f" stroke-width="2"/>
+  <polyline points="373,394 660,394 660,365" fill="none" stroke="#c62828" stroke-width="3"/>
+  <!-- chiều dài cột khí l -->
+  <line x1="395" y1="366" x2="395" y2="214" stroke="#2e7d32" stroke-width="2"/>
+  <polygon points="395,209 389,221 401,221" fill="#2e7d32"/>
+  <polygon points="395,370 389,358 401,358" fill="#2e7d32"/>
+  <text x="404" y="296" fill="#2e7d32" font-size="22" font-style="italic">l</text>
+  <!-- nhãn -->
+  <g fill="#212121">
+    <line x1="382" y1="100" x2="464" y2="100" stroke="#757575" stroke-width="1.5"/>
+    <text x="470" y="96">(1) ống trụ có thước chia</text>
+    <text x="470" y="118">tube with a scale</text>
+    <line x1="379" y1="205" x2="464" y2="205" stroke="#757575" stroke-width="1.5"/>
+    <text x="470" y="210">(2) pit-tông · piston</text>
+    <text x="560" y="232">(3) máy phát tần số</text>
+    <text x="560" y="254">signal generator</text>
+    <text x="320" y="352" text-anchor="end">(4) loa</text>
+    <text x="320" y="374" text-anchor="end">loudspeaker</text>
+    <line x1="322" y1="365" x2="338" y2="380" stroke="#757575" stroke-width="1.5"/>
+    <text x="140" y="222" text-anchor="end">(5) giá đỡ</text>
+    <text x="140" y="244" text-anchor="end">stand</text>
+  </g>
+</svg>
