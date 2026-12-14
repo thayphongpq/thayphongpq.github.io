@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, Helvetica, sans-serif" font-size="17">
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <rect x="20" y="12" width="760" height="376" rx="10" fill="#fbfcfd" stroke="#14263a" stroke-width="2"/>
+  <rect x="20" y="12" width="760" height="52" rx="10" fill="#0b7a75"/>
+  <rect x="20" y="44" width="760" height="20" fill="#0b7a75"/>
+  <text x="400" y="38" text-anchor="middle" fill="#ffffff" font-weight="bold" font-size="20">ELECTRICITY BILL · HOÁ ĐƠN TIỀN ĐIỆN</text>
+  <text x="400" y="58" text-anchor="middle" fill="#e8f6f5" font-size="14">ILLUSTRATIVE – NOT A REAL BILL · MINH HOẠ, KHÔNG PHẢI HOÁ ĐƠN THẬT</text>
+  <!-- chỉ số công tơ -->
+  <text x="45" y="98" font-weight="bold" fill="#14263a">Meter readings (chỉ số công tơ)</text>
+  <text x="45" y="128">Previous reading (chỉ số cũ):</text>
+  <text x="330" y="128" font-weight="bold" fill="#1d4ed8">2 345</text>
+  <text x="45" y="156">Current reading (chỉ số mới):</text>
+  <text x="330" y="156" font-weight="bold" fill="#1d4ed8">2 525</text>
+  <line x1="45" y1="170" x2="395" y2="170" stroke="#999" stroke-width="1.5"/>
+  <text x="45" y="196">Energy used (điện năng tiêu thụ):</text>
+  <text x="335" y="196" font-weight="bold" fill="#b45309">180 kWh</text>
+  <!-- công tơ -->
+  <rect x="60" y="226" width="300" height="130" rx="10" fill="#eef2f6" stroke="#14263a" stroke-width="2"/>
+  <text x="210" y="252" text-anchor="middle" font-size="15" fill="#14263a">electricity meter · công tơ điện</text>
+  <rect x="90" y="266" width="240" height="46" rx="4" fill="#14263a"/>
+  <text x="210" y="298" text-anchor="middle" fill="#7ef0c6" font-size="28" font-family="Courier New, monospace" font-weight="bold">0 2 5 2 5</text>
+  <text x="210" y="340" text-anchor="middle" font-weight="bold" fill="#14263a">kWh</text>
+  <!-- bảng giá -->
+  <text x="430" y="98" font-weight="bold" fill="#14263a">Tiered tariff (giá bậc thang)</text>
+  <rect x="430" y="110" width="330" height="34" fill="#e8f6f5" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="470" y="133" text-anchor="middle" font-size="15" font-weight="bold">Tier</text>
+  <text x="545" y="133" text-anchor="middle" font-size="15" font-weight="bold">kWh</text>
+  <text x="625" y="133" text-anchor="middle" font-size="15" font-weight="bold">đ/kWh</text>
+  <text x="710" y="133" text-anchor="middle" font-size="15" font-weight="bold">Amount (đ)</text>
+  <rect x="430" y="144" width="330" height="138" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="470" y="170" text-anchor="middle">1</text><text x="545" y="170" text-anchor="middle">50</text><text x="625" y="170" text-anchor="middle">1 800</text><text x="710" y="170" text-anchor="middle">90 000</text>
+  <text x="470" y="200" text-anchor="middle">2</text><text x="545" y="200" text-anchor="middle">50</text><text x="625" y="200" text-anchor="middle">1 900</text><text x="710" y="200" text-anchor="middle">95 000</text>
+  <text x="470" y="230" text-anchor="middle">3</text><text x="545" y="230" text-anchor="middle">80</text><text x="625" y="230" text-anchor="middle">2 200</text><text x="710" y="230" text-anchor="middle">176 000</text>
+  <line x1="430" y1="244" x2="760" y2="244" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="470" y="270" text-anchor="middle" font-weight="bold">Total</text><text x="545" y="270" text-anchor="middle" font-weight="bold">180</text><text x="710" y="270" text-anchor="middle" font-weight="bold" fill="#b45309">361 000</text>
+  <text x="430" y="310" font-size="14" fill="#555">Tier 1: 0–50 · Tier 2: 51–100 · Tier 3: 101–200 kWh</text>
+  <text x="430" y="334" font-size="14" fill="#555">The more you use, the higher the price per kWh.</text>
+  <text x="430" y="358" font-size="14" fill="#555">Prices are illustrative, VAT not included</text>
+  <text x="430" y="378" font-size="14" fill="#555">(giá minh hoạ, chưa gồm thuế GTGT).</text>
+</svg>

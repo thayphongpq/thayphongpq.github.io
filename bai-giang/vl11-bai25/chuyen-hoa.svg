@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Arial, Helvetica, sans-serif" font-size="17">
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14263a"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+  <!-- năng lượng điện -->
+  <rect x="20" y="130" width="200" height="100" rx="10" fill="#e8f6f5" stroke="#0b7a75" stroke-width="3"/>
+  <text x="120" y="166" text-anchor="middle" font-weight="bold" fill="#0b7a75">Electrical energy</text>
+  <text x="120" y="190" text-anchor="middle" font-size="15" fill="#0b7a75">(năng lượng điện)</text>
+  <text x="120" y="216" text-anchor="middle" font-weight="bold">W = UIt</text>
+  <!-- mũi tên -->
+  <line x1="220" y1="160" x2="300" y2="58" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+  <line x1="220" y1="172" x2="300" y2="140" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+  <line x1="220" y1="190" x2="300" y2="222" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+  <line x1="220" y1="202" x2="300" y2="304" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+  <!-- thiết bị -->
+  <rect x="305" y="28" width="200" height="60" rx="8" fill="#ffffff" stroke="#14263a" stroke-width="2"/>
+  <text x="405" y="54" text-anchor="middle" font-weight="bold">electric bicycle</text>
+  <text x="405" y="76" text-anchor="middle" font-size="14" fill="#555">(xe đạp điện)</text>
+  <rect x="305" y="110" width="200" height="60" rx="8" fill="#ffffff" stroke="#14263a" stroke-width="2"/>
+  <text x="405" y="136" text-anchor="middle" font-weight="bold">electric kettle</text>
+  <text x="405" y="158" text-anchor="middle" font-size="14" fill="#555">(ấm đun nước siêu tốc)</text>
+  <rect x="305" y="192" width="200" height="60" rx="8" fill="#ffffff" stroke="#14263a" stroke-width="2"/>
+  <text x="405" y="218" text-anchor="middle" font-weight="bold">filament lamp</text>
+  <text x="405" y="240" text-anchor="middle" font-size="14" fill="#555">(bóng đèn sợi đốt)</text>
+  <rect x="305" y="274" width="200" height="60" rx="8" fill="#ffffff" stroke="#14263a" stroke-width="2"/>
+  <text x="405" y="300" text-anchor="middle" font-weight="bold">LED lamp</text>
+  <text x="405" y="322" text-anchor="middle" font-size="14" fill="#555">(bóng đèn LED)</text>
+  <!-- dạng năng lượng -->
+  <line x1="505" y1="58" x2="545" y2="58" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+  <line x1="505" y1="140" x2="545" y2="140" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+  <line x1="505" y1="222" x2="545" y2="222" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+  <line x1="505" y1="304" x2="545" y2="304" stroke="#14263a" stroke-width="2.5" marker-end="url(#m)"/>
+  <text x="552" y="54" font-weight="bold" fill="#1d4ed8">mainly kinetic energy</text>
+  <text x="552" y="76" font-size="14" fill="#555">(chủ yếu động năng)</text>
+  <text x="552" y="136" font-weight="bold" fill="#c0392b">thermal energy</text>
+  <text x="552" y="158" font-size="14" fill="#555">(nhiệt năng)</text>
+  <text x="552" y="218" font-weight="bold" fill="#b45309">light + much heat</text>
+  <text x="552" y="240" font-size="14" fill="#555">(quang năng và nhiệt năng)</text>
+  <text x="552" y="300" font-weight="bold" fill="#0b7a75">mainly light</text>
+  <text x="552" y="322" font-size="14" fill="#555">(chủ yếu quang năng)</text>
+</svg>

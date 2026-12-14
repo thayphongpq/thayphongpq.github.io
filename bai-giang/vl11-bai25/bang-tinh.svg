@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" font-family="Arial, Helvetica, sans-serif" font-size="15">
+  <rect x="0" y="0" width="800" height="300" fill="#ffffff"/>
+  <!-- thanh công thức -->
+  <rect x="10" y="10" width="780" height="34" fill="#f1f3f4" stroke="#bbb"/>
+  <text x="22" y="33" font-weight="bold" fill="#555">fx</text>
+  <text x="60" y="33" font-family="Courier New, monospace" font-size="16" fill="#14263a">F2:  =C2/1000*$B$5*$B$6        G2:  =E2*B2+F2</text>
+  <!-- lưới -->
+  <rect x="10" y="54" width="780" height="34" fill="#e8f0fe" stroke="#bbb"/>
+  <g font-weight="bold" fill="#14263a" text-anchor="middle">
+    <text x="70" y="77">A: Bulb</text><text x="175" y="77">B: Price (đ)</text><text x="275" y="77">C: P (W)</text>
+    <text x="370" y="77">D: Life (h)</text><text x="475" y="77">E: Bulbs</text><text x="590" y="77">F: Energy (đ)</text><text x="720" y="77">G: Total (đ)</text>
+  </g>
+  <g stroke="#bbb">
+    <line x1="130" y1="54" x2="130" y2="166"/><line x1="225" y1="54" x2="225" y2="166"/><line x1="320" y1="54" x2="320" y2="166"/>
+    <line x1="420" y1="54" x2="420" y2="166"/><line x1="530" y1="54" x2="530" y2="166"/><line x1="650" y1="54" x2="650" y2="166"/>
+  </g>
+  <rect x="10" y="88" width="780" height="39" fill="#ffffff" stroke="#bbb"/>
+  <rect x="10" y="127" width="780" height="39" fill="#ffffff" stroke="#bbb"/>
+  <g text-anchor="middle" font-size="16">
+    <text x="70" y="113">filament</text><text x="175" y="113">8 000</text><text x="275" y="113">100</text><text x="370" y="113">1 000</text><text x="475" y="113">30</text><text x="590" y="113">6 000 000</text><text x="720" y="113" font-weight="bold" fill="#b45309">6 240 000</text>
+    <text x="70" y="152">LED</text><text x="175" y="152">48 000</text><text x="275" y="152">20</text><text x="370" y="152">30 000</text><text x="475" y="152">1</text><text x="590" y="152">1 200 000</text><text x="720" y="152" font-weight="bold" fill="#0b7a75">1 248 000</text>
+  </g>
+  <!-- tham số -->
+  <rect x="10" y="182" width="420" height="80" fill="#fff4e5" stroke="#b45309"/>
+  <text x="22" y="208" font-size="16">B5: hours of use (số giờ dùng) = 30 000 h</text>
+  <text x="22" y="234" font-size="16">B6: price (giá điện) = 2 000 đ/kWh</text>
+  <text x="22" y="256" font-size="14" fill="#555">E2: =ROUNDUP($B$5/D2, 0)</text>
+  <text x="450" y="208" font-size="16" fill="#14263a">6 240 000 / 1 248 000 = 5.0</text>
+  <text x="450" y="234" font-size="16" fill="#14263a">→ the filament lamp costs 5 times more</text>
+  <text x="450" y="256" font-size="14" fill="#555">(đèn sợi đốt tốn gấp 5 lần đèn LED)</text>
+  <text x="400" y="288" text-anchor="middle" font-size="14" fill="#555">Data from the activity on p.108 (số liệu theo Hoạt động SGK tr.108; giá điện 2 000 đ/kWh)</text>
+</svg>

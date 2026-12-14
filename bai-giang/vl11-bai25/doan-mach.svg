@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" font-family="Arial, Helvetica, sans-serif" font-size="18">
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="x" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="320" fill="#ffffff"/>
+  <!-- đoạn mạch AB -->
+  <line x1="40" y1="130" x2="150" y2="130" stroke="#333" stroke-width="3"/>
+  <rect x="150" y="100" width="170" height="60" rx="8" fill="#fff4e5" stroke="#b45309" stroke-width="3"/>
+  <text x="235" y="128" text-anchor="middle" font-weight="bold" fill="#b45309">device</text>
+  <text x="235" y="150" text-anchor="middle" font-size="15" fill="#b45309">(dụng cụ điện)</text>
+  <line x1="320" y1="130" x2="430" y2="130" stroke="#333" stroke-width="3"/>
+  <circle cx="40" cy="130" r="6" fill="#333"/><circle cx="430" cy="130" r="6" fill="#333"/>
+  <text x="40" y="112" text-anchor="middle" font-weight="bold">A</text>
+  <text x="430" y="112" text-anchor="middle" font-weight="bold">B</text>
+  <!-- dòng điện -->
+  <line x1="60" y1="78" x2="130" y2="78" stroke="#c0392b" stroke-width="3" marker-end="url(#k)"/>
+  <text x="95" y="66" text-anchor="middle" fill="#c0392b" font-weight="bold">I</text>
+  <line x1="340" y1="78" x2="410" y2="78" stroke="#c0392b" stroke-width="3" marker-end="url(#k)"/>
+  <text x="375" y="66" text-anchor="middle" fill="#c0392b" font-weight="bold">I</text>
+  <!-- điện tích dương -->
+  <circle cx="85" cy="130" r="11" fill="#ffffff" stroke="#c0392b" stroke-width="2"/><text x="85" y="136" text-anchor="middle" fill="#c0392b" font-weight="bold">+</text>
+  <circle cx="375" cy="130" r="11" fill="#ffffff" stroke="#c0392b" stroke-width="2"/><text x="375" y="136" text-anchor="middle" fill="#c0392b" font-weight="bold">+</text>
+  <!-- hiệu điện thế -->
+  <line x1="40" y1="205" x2="430" y2="205" stroke="#1d4ed8" stroke-width="2" marker-start="url(#x)" marker-end="url(#x)"/>
+  <text x="235" y="232" text-anchor="middle" fill="#1d4ed8" font-weight="bold">U = U_AB</text>
+  <text x="235" y="270" text-anchor="middle" font-size="16" fill="#555">In time t, a charge q = It moves from A to B.</text>
+  <text x="235" y="294" text-anchor="middle" font-size="15" fill="#555">(điện lượng q = It dịch chuyển từ A đến B)</text>
+  <!-- công thức -->
+  <text x="490" y="60" font-weight="bold" fill="#14263a">Work of the electric force:</text>
+  <text x="490" y="84" font-size="15" fill="#555">(công của lực điện)</text>
+  <text x="490" y="120">A = qU</text>
+  <text x="490" y="152">q = It  →  A = UIt</text>
+  <rect x="480" y="172" width="290" height="50" rx="6" fill="#e8f6f5" stroke="#0b7a75" stroke-width="2"/>
+  <text x="625" y="204" text-anchor="middle" font-weight="bold">W = A = UIt  (J)</text>
+  <text x="490" y="252" font-size="16">W: electrical energy used</text>
+  <text x="490" y="274" font-size="15" fill="#555">(năng lượng điện tiêu thụ)</text>
+</svg>
