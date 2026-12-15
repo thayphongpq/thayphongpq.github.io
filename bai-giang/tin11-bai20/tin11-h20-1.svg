@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+<title>Sơ đồ CSDL mymusic gồm bốn bảng nhacsi, casi, bannhac, banthuam; mũi tên chỉ từ khoá ngoài tới khoá chính được tham chiếu</title>
+<defs><marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f6f8b"/></marker></defs>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<text x="260" y="24" font-size="15" font-weight="700" fill="#17283b" text-anchor="middle">CSDL mymusic</text>
+<!-- khung bảng -->
+<g stroke="#1f6f8b" stroke-width="1.5" fill="#fff">
+  <rect x="16" y="40" width="140" height="74" rx="4"/>
+  <rect x="190" y="40" width="150" height="98" rx="4"/>
+  <rect x="16" y="190" width="140" height="74" rx="4"/>
+  <rect x="364" y="150" width="146" height="98" rx="4"/>
+</g>
+<g fill="#1f6f8b">
+  <rect x="16" y="40" width="140" height="26" rx="4"/>
+  <rect x="190" y="40" width="150" height="26" rx="4"/>
+  <rect x="16" y="190" width="140" height="26" rx="4"/>
+  <rect x="364" y="150" width="146" height="26" rx="4"/>
+</g>
+<g font-size="14" font-weight="700" fill="#fff" text-anchor="middle">
+  <text x="86" y="58">nhacsi</text><text x="265" y="58">bannhac</text>
+  <text x="86" y="208">casi</text><text x="437" y="168">banthuam</text>
+</g>
+<!-- đường kẻ hàng -->
+<g stroke="#c9d6dd">
+  <line x1="16" y1="90" x2="156" y2="90"/>
+  <line x1="190" y1="90" x2="340" y2="90"/><line x1="190" y1="114" x2="340" y2="114"/>
+  <line x1="16" y1="240" x2="156" y2="240"/>
+  <line x1="364" y1="200" x2="510" y2="200"/><line x1="364" y1="224" x2="510" y2="224"/>
+</g>
+<g font-size="13" fill="#17283b">
+  <text x="24" y="83" font-weight="700" text-decoration="underline">idNhacsi</text><text x="24" y="107">tenNhacsi</text>
+  <text x="198" y="83" font-weight="700" text-decoration="underline">idBannhac</text><text x="198" y="107">tenBannhac</text><text x="198" y="131">idNhacsi</text>
+  <text x="24" y="233" font-weight="700" text-decoration="underline">idCasi</text><text x="24" y="257">tenCasi</text>
+  <text x="372" y="193" font-weight="700" text-decoration="underline">idBanthuam</text><text x="372" y="217">idBannhac</text><text x="372" y="241">idCasi</text>
+</g>
+<!-- nhãn PK, FK -->
+<g font-size="11" font-weight="700">
+  <g fill="#b7791f"><text x="128" y="83">PK</text><text x="312" y="83">PK</text><text x="128" y="233">PK</text><text x="482" y="193">PK</text></g>
+  <g fill="#c0392b"><text x="312" y="131">FK</text><text x="482" y="217">FK</text><text x="482" y="241">FK</text></g>
+</g>
+<!-- mũi tên tham chiếu -->
+<g fill="none" stroke="#1f6f8b" stroke-width="1.6" marker-end="url(#mt)">
+  <path d="M190 126 H173 V78 H159"/>
+  <path d="M364 212 H352 V78 H343"/>
+  <path d="M364 236 H200 V228 H159"/>
+</g>
+<g font-size="11" fill="#1f6f8b">
+  <text x="200" y="160">banthuam.idBannhac → bannhac.idBannhac</text>
+  <text x="168" y="222">banthuam.idCasi → casi.idCasi</text>
+  <text x="200" y="176">bannhac.idNhacsi → nhacsi.idNhacsi</text>
+</g>
+<g font-size="12" fill="#17283b">
+  <text x="16" y="286"><tspan font-weight="700" fill="#b7791f">PK</tspan> khoá chính (gạch chân)   <tspan font-weight="700" fill="#c0392b">FK</tspan> khoá ngoài   → tham chiếu tới khoá chính</text>
+</g>
+</svg>
