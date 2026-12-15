@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 352" width="520" height="352" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 15.2. Một số sự cố gây mất an toàn dữ liệu và cách hạn chế, khắc phục</title>
+<rect width="520" height="352" fill="#fbf8f1"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f78"/></marker></defs>
+<text x="130" y="24" font-size="14" fill="#a33a2a" text-anchor="middle" font-weight="700">Sự cố có thể xảy ra</text>
+<text x="390" y="24" font-size="14" fill="#1f6f78" text-anchor="middle" font-weight="700">Cách hạn chế, khắc phục</text>
+<rect x="10" y="38" width="240" height="40" rx="6" fill="#f9e0dc" stroke="#a33a2a" stroke-width="1.5"/>
+<text x="130" y="63" font-size="11.5" fill="#333" text-anchor="middle" font-weight="400">Mất điện, điện không ổn định</text>
+<rect x="270" y="38" width="240" height="40" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="390" y="63" font-size="11.5" fill="#333" text-anchor="middle" font-weight="400">Dùng UPS, nguồn điện đủ công suất</text>
+<path d="M 252 58 L 268 58" fill="none" stroke="#1f6f78" stroke-width="2" marker-end="url(#m)"/>
+<rect x="10" y="88" width="240" height="40" rx="6" fill="#f9e0dc" stroke="#a33a2a" stroke-width="1.5"/>
+<text x="130" y="113" font-size="11.5" fill="#333" text-anchor="middle" font-weight="400">Thiết bị lưu trữ hỏng, hết tuổi thọ</text>
+<rect x="270" y="88" width="240" height="40" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="390" y="113" font-size="11.5" fill="#333" text-anchor="middle" font-weight="400">Theo dõi tuổi thọ, thay kịp thời</text>
+<path d="M 252 108 L 268 108" fill="none" stroke="#1f6f78" stroke-width="2" marker-end="url(#m)"/>
+<rect x="10" y="138" width="240" height="40" rx="6" fill="#f9e0dc" stroke="#a33a2a" stroke-width="1.5"/>
+<text x="130" y="163" font-size="11.5" fill="#333" text-anchor="middle" font-weight="400">Lỗi phần mềm, thao tác nhầm</text>
+<rect x="270" y="138" width="240" height="40" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="390" y="163" font-size="11.5" fill="#333" text-anchor="middle" font-weight="400">Phân quyền chặt, sao lưu định kì</text>
+<path d="M 252 158 L 268 158" fill="none" stroke="#1f6f78" stroke-width="2" marker-end="url(#m)"/>
+<rect x="10" y="188" width="240" height="40" rx="6" fill="#f9e0dc" stroke="#a33a2a" stroke-width="1.5"/>
+<text x="130" y="213" font-size="11.5" fill="#333" text-anchor="middle" font-weight="400">Virus, tấn công qua mạng</text>
+<rect x="270" y="188" width="240" height="40" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="390" y="213" font-size="11.5" fill="#333" text-anchor="middle" font-weight="400">Tường lửa, diệt virus, cập nhật</text>
+<path d="M 252 208 L 268 208" fill="none" stroke="#1f6f78" stroke-width="2" marker-end="url(#m)"/>
+<rect x="10" y="238" width="240" height="40" rx="6" fill="#f9e0dc" stroke="#a33a2a" stroke-width="1.5"/>
+<text x="130" y="263" font-size="11.5" fill="#333" text-anchor="middle" font-weight="400">Cháy nổ, thiên tai</text>
+<rect x="270" y="238" width="240" height="40" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="390" y="263" font-size="11.5" fill="#333" text-anchor="middle" font-weight="400">Cất bản sao lưu ở nơi khác</text>
+<path d="M 252 258 L 268 258" fill="none" stroke="#1f6f78" stroke-width="2" marker-end="url(#m)"/>
+<rect x="10" y="296" width="500" height="46" rx="6" fill="#fbe3a0" stroke="#b26a00" stroke-width="1.5"/>
+<text x="260" y="315" font-size="12.5" fill="#3b2a00" text-anchor="middle" font-weight="700">Sao lưu (backup) định kì: tạo bản sao dữ liệu, cất ở nơi an toàn.</text>
+<text x="260" y="333" font-size="12.5" fill="#3b2a00" text-anchor="middle" font-weight="400">Khi có sự cố: khôi phục (restore) dữ liệu từ bản sao lưu gần nhất.</text>
+</svg>

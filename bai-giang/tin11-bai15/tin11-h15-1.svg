@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 308" width="520" height="308" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 15.1. Bốn nhóm người dùng của CSDL âm nhạc và quyền của mỗi nhóm</title>
+<rect width="520" height="308" fill="#fbf8f1"/>
+<text x="260" y="22" font-size="14" fill="#1f3b4d" text-anchor="middle" font-weight="700">Phân quyền truy cập CSDL âm nhạc theo nhóm người dùng</text>
+<rect x="10" y="36" width="500" height="54" rx="8" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="22" y="57" font-size="13" fill="#1f6f78" text-anchor="start" font-weight="700">Nhóm 1 – Khách, không cần đăng nhập</text>
+<text x="22" y="77" font-size="12" fill="#333" text-anchor="start" font-weight="400">Tìm kiếm, xem danh sách bản nhạc</text>
+<rect x="382" y="45" width="118" height="20" rx="4" fill="#10263a"/>
+<text x="441" y="59" font-size="11.5" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">SELECT</text>
+<rect x="32" y="98" width="478" height="54" rx="8" fill="#e8f3dc" stroke="#4d7a1f" stroke-width="1.5"/>
+<text x="44" y="119" font-size="13" fill="#4d7a1f" text-anchor="start" font-weight="700">Nhóm 2 – Được thêm dữ liệu mới</text>
+<text x="44" y="139" font-size="12" fill="#333" text-anchor="start" font-weight="400">Nhóm 1 + thêm bản nhạc, nhạc sĩ, ca sĩ mới</text>
+<rect x="382" y="107" width="118" height="20" rx="4" fill="#10263a"/>
+<text x="441" y="121" font-size="11.5" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">SELECT, INSERT</text>
+<rect x="54" y="160" width="456" height="54" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="66" y="181" font-size="13" fill="#b26a00" text-anchor="start" font-weight="700">Nhóm 3 – Được sửa, xoá dữ liệu</text>
+<text x="66" y="201" font-size="12" fill="#333" text-anchor="start" font-weight="400">Nhóm 2 + sửa, xoá dữ liệu (không đổi cấu trúc bảng)</text>
+<rect x="382" y="169" width="118" height="20" rx="4" fill="#10263a"/>
+<text x="441" y="183" font-size="11.5" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">+ UPDATE, DELETE</text>
+<rect x="76" y="222" width="434" height="54" rx="8" fill="#f9e0dc" stroke="#a33a2a" stroke-width="1.5"/>
+<text x="88" y="243" font-size="13" fill="#a33a2a" text-anchor="start" font-weight="700">Nhóm 4 – Toàn quyền</text>
+<text x="88" y="263" font-size="12" fill="#333" text-anchor="start" font-weight="400">Toàn quyền: tạo, sửa cấu trúc, xoá bảng, cấp quyền</text>
+<rect x="382" y="231" width="118" height="20" rx="4" fill="#10263a"/>
+<text x="441" y="245" font-size="11.5" fill="#e8f1f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">Mọi quyền</text>
+<text x="260" y="296" font-size="12" fill="#555" text-anchor="middle" font-weight="400" font-style="italic">Càng xuống dưới, nhóm càng ít người và càng nhiều quyền.</text>
+</svg>
