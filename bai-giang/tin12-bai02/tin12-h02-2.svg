@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình: Lợi ích và nguy cơ của sự phát triển AI</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6877"/></marker></defs>
+<rect width="520" height="330" fill="#fbf8f1"/>
+<text x="260" y="24" font-size="14" text-anchor="middle" fill="#17283b" font-weight="700">AI mang lại nhiều lợi ích nhưng cũng có nguy cơ cần cảnh giác</text>
+<rect x="14" y="40" width="238" height="210" rx="8" fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.2"/>
+<text x="133.0" y="72.0" font-size="15" text-anchor="middle" fill="#0b5f5b" font-weight="700">Lợi ích</text>
+<text x="133.0" y="98.0" font-size="13" text-anchor="middle" fill="#17283b">Làm nhanh, chính xác việc lặp lại</text>
+<text x="133.0" y="124.0" font-size="13" text-anchor="middle" fill="#17283b">Xử lí lượng dữ liệu rất lớn</text>
+<text x="133.0" y="150.0" font-size="13" text-anchor="middle" fill="#17283b">Hỗ trợ con người ra quyết định</text>
+<text x="133.0" y="176.0" font-size="13" text-anchor="middle" fill="#17283b">Làm việc ở nơi nguy hiểm</text>
+<text x="133.0" y="202.0" font-size="13" text-anchor="middle" fill="#17283b">Tạo ra sản phẩm, dịch vụ mới</text>
+<text x="133.0" y="228.0" font-size="13" text-anchor="middle" fill="#17283b">Nâng cao chất lượng cuộc sống</text>
+<rect x="268" y="40" width="238" height="210" rx="8" fill="#fff1f0" stroke="#e59a92" stroke-width="1.2"/>
+<text x="387.0" y="72.0" font-size="15" text-anchor="middle" fill="#0b5f5b" font-weight="700">Nguy cơ</text>
+<text x="387.0" y="98.0" font-size="13" text-anchor="middle" fill="#17283b">Mất việc làm, đổi nghề nghiệp</text>
+<text x="387.0" y="124.0" font-size="13" text-anchor="middle" fill="#17283b">Lộ thông tin, xâm phạm riêng tư</text>
+<text x="387.0" y="150.0" font-size="13" text-anchor="middle" fill="#17283b">Lừa đảo, tin giả, giả mạo</text>
+<text x="387.0" y="176.0" font-size="13" text-anchor="middle" fill="#17283b">Bất bình đẳng xã hội, kinh tế</text>
+<text x="387.0" y="202.0" font-size="13" text-anchor="middle" fill="#17283b">Vấn đề đạo đức, trách nhiệm</text>
+<text x="387.0" y="228.0" font-size="13" text-anchor="middle" fill="#17283b">Vũ khí tự động, mất kiểm soát</text>
+<rect x="14" y="264" width="492" height="54" rx="8" fill="#fff4e5" stroke="#f0a35b" stroke-width="1.2"/>
+<text x="260" y="286" font-size="13" text-anchor="middle" fill="#17283b">Cần phát triển và dùng AI có trách nhiệm: minh bạch, có giám sát,</text>
+<text x="260" y="306" font-size="13" text-anchor="middle" fill="#17283b">tuân thủ pháp luật; con người giữ quyền quyết định cuối cùng.</text>
+</svg>
