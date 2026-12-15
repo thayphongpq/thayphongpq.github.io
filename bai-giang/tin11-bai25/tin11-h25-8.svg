@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 270" width="520" height="270" font-family="Segoe UI, Arial, sans-serif">
+  <title>Ảnh sau khi xoay: dãy nhà và cây thông đã thẳng đứng, nhưng khung ảnh bị nghiêng (viền đứt nét) nên ở các góc lộ ra phần trống không có ảnh</title>
+  <defs>
+    <clipPath id="xoay"><polygon points="166,34 366,13 388,223 188,244"/></clipPath>
+    <pattern id="o" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#ffffff"/><rect width="8" height="8" fill="#d9dde2"/><rect x="8" y="8" width="8" height="8" fill="#d9dde2"/>
+    </pattern>
+  </defs>
+  <rect width="520" height="270" fill="#fbf8f1"/>
+  <rect x="160" y="8" width="234" height="242" fill="url(#o)" stroke="#9aa5b1"/>
+  <g clip-path="url(#xoay)">
+    <rect x="140" y="0" width="280" height="260" fill="#7fb3e6"/>
+    <rect x="150" y="150" width="56" height="90" fill="#e9d9c2" stroke="#9c8a73"/>
+    <rect x="206" y="134" width="48" height="106" fill="#f3e6d4" stroke="#9c8a73"/>
+    <rect x="254" y="156" width="54" height="84" fill="#d9c3a5" stroke="#9c8a73"/>
+    <rect x="308" y="146" width="44" height="94" fill="#efe0cc" stroke="#9c8a73"/>
+    <g fill="#6b7f95">
+      <rect x="164" y="164" width="10" height="10"/><rect x="184" y="164" width="10" height="10"/><rect x="164" y="190" width="10" height="10"/><rect x="184" y="190" width="10" height="10"/>
+      <rect x="216" y="148" width="10" height="10"/><rect x="234" y="148" width="10" height="10"/><rect x="216" y="174" width="10" height="10"/><rect x="234" y="174" width="10" height="10"/>
+      <rect x="264" y="168" width="10" height="10"/><rect x="286" y="168" width="10" height="10"/><rect x="264" y="194" width="10" height="10"/><rect x="286" y="194" width="10" height="10"/>
+      <rect x="316" y="160" width="10" height="10"/><rect x="334" y="160" width="10" height="10"/>
+    </g>
+    <rect x="358" y="70" width="4" height="170" fill="#5a4630"/>
+    <polygon points="360,52 344,104 376,104" fill="#2f6b3a"/>
+    <polygon points="360,84 340,146 380,146" fill="#2f6b3a"/>
+    <polygon points="360,124 336,192 384,192" fill="#2f6b3a"/>
+    <rect x="140" y="232" width="280" height="30" fill="#8d8f93"/>
+    <path d="M140,0 L230,0 C215,30 205,40 185,52 C178,76 170,90 150,104 L140,104 Z" fill="#1f2a1f"/>
+  </g>
+  <polygon points="166,34 366,13 388,223 188,244" fill="none" stroke="#17283b" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <g font-size="13" fill="#17283b">
+    <text x="20" y="40">Nhà, cây đã</text>
+    <text x="20" y="58">thẳng đứng</text>
+    <text x="404" y="26">Khung ảnh</text>
+    <text x="404" y="44">bị nghiêng,</text>
+    <text x="404" y="62">góc lộ phần</text>
+    <text x="404" y="80">trống</text>
+  </g>
+</svg>

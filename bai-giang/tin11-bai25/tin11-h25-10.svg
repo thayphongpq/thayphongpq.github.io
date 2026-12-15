@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 350" width="520" height="350" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp thoại Export Image: ô Name ghi anh1.jpg (tên tệp tin); Save in folder ghi GIMP (đường dẫn); nút Create Folder; cột Places gồm Search, Recently Used, Desktop, Local Disk (D:), Local Disk (C:), Pictures, Documents; danh sách Name, Size, Modified; khung Preview; ô Show All Files; mục Select File Type (By Extension) để chọn định dạng tệp tin xuất; các nút Help, Export, Cancel</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f7fb8"/></marker>
+  </defs>
+  <rect width="520" height="350" fill="#fbf8f1"/>
+  <rect x="10" y="40" width="500" height="280" fill="#fff" stroke="#5c6b7a" stroke-width="1.5"/>
+  <rect x="10" y="40" width="500" height="24" fill="#e8edf2"/>
+  <text x="18" y="57" font-size="13" fill="#17283b">Export Image</text>
+  <text x="498" y="57" font-size="13" fill="#17283b" text-anchor="end">✕</text>
+  <g font-size="13" fill="#17283b">
+    <text x="18" y="86">Name:</text>
+    <rect x="110" y="72" width="392" height="20" fill="#fff" stroke="#9aa5b1"/>
+    <text x="116" y="87">anh1.jpg</text>
+    <text x="18" y="112">Save in folder:</text>
+    <rect x="110" y="98" width="56" height="20" fill="#dbe8f5" stroke="#9aa5b1"/>
+    <text x="116" y="113" font-weight="700">GIMP</text>
+    <rect x="404" y="98" width="98" height="20" fill="#eef1f4" stroke="#9aa5b1"/>
+    <text x="453" y="113" text-anchor="middle">Create Folder</text>
+    <!-- Places -->
+    <rect x="18" y="126" width="110" height="130" fill="#f7f9fb" stroke="#c8d0d8"/>
+    <text x="24" y="142" font-weight="700">Places</text>
+    <text x="24" y="159">Search</text>
+    <text x="24" y="175">Recently Used</text>
+    <text x="24" y="191">Desktop</text>
+    <text x="24" y="207">Local Disk (D:)</text>
+    <text x="24" y="223">Local Disk (C:)</text>
+    <text x="24" y="239">Pictures</text>
+    <text x="24" y="255">Documents</text>
+    <!-- danh sách -->
+    <rect x="134" y="126" width="260" height="130" fill="#fff" stroke="#c8d0d8"/>
+    <text x="140" y="142" font-weight="700">Name</text>
+    <text x="300" y="142" font-weight="700">Size</text>
+    <text x="336" y="142" font-weight="700">Modified</text>
+    <!-- preview -->
+    <rect x="400" y="126" width="102" height="130" fill="#fff" stroke="#c8d0d8"/>
+    <text x="406" y="142" font-weight="700">Preview</text>
+    <text x="451" y="200" text-anchor="middle" fill="#5c6b7a">No selection</text>
+    <text x="18" y="276">☐ Show All Files</text>
+    <rect x="16" y="282" width="232" height="20" fill="none" stroke="#1f7fb8" stroke-width="2"/>
+    <text x="22" y="297">▸ Select File Type (By Extension)</text>
+    <rect x="370" y="284" width="60" height="26" fill="#dbe8f5" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="400" y="302" text-anchor="middle" font-weight="700">Export</text>
+    <rect x="436" y="284" width="66" height="26" fill="#eef1f4" stroke="#9aa5b1"/>
+    <text x="469" y="302" text-anchor="middle">Cancel</text>
+    <rect x="300" y="284" width="56" height="26" fill="#eef1f4" stroke="#9aa5b1"/>
+    <text x="328" y="302" text-anchor="middle">Help</text>
+  </g>
+  <!-- nhãn -->
+  <g font-size="13" fill="#17283b">
+    <rect x="186" y="6" width="96" height="22" fill="#fff" stroke="#1f7fb8"/>
+    <text x="234" y="22" text-anchor="middle">Tên tệp tin</text>
+    <line x1="234" y1="28" x2="176" y2="78" stroke="#1f7fb8" stroke-width="1.5" marker-end="url(#mt)"/>
+    <rect x="300" y="6" width="90" height="22" fill="#fff" stroke="#1f7fb8"/>
+    <text x="345" y="22" text-anchor="middle">Đường dẫn</text>
+    <line x1="345" y1="28" x2="172" y2="106" stroke="#1f7fb8" stroke-width="1.5" marker-end="url(#mt)"/>
+    <text x="22" y="340" fill="#1f7fb8">↑ Định dạng tệp tin xuất (nháy để chọn jpg, png...)</text>
+  </g>
+</svg>
