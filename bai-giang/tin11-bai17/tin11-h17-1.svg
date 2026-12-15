@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif">
+<title>Minh hoạ: máy chủ MySQL và các phần mềm khách</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0b7a75"/></marker>
+<marker id="n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b45309"/></marker></defs>
+<rect width="520" height="330" fill="#fbf8f1"/>
+<!-- máy chủ -->
+<rect x="300" y="40" width="200" height="250" rx="12" fill="#dcf1ef" stroke="#0b7a75" stroke-width="2"/>
+<text x="400" y="66" font-size="15" font-weight="700" fill="#0b7a75" text-anchor="middle">MÁY CHỦ MySQL</text>
+<text x="400" y="86" font-size="12" fill="#17283b" text-anchor="middle">(phần mềm chủ, chạy như</text>
+<text x="400" y="101" font-size="12" fill="#17283b" text-anchor="middle">một dịch vụ – Service)</text>
+<g fill="#fff" stroke="#0b7a75">
+<ellipse cx="400" cy="138" rx="62" ry="10"/><path d="M338,138v40a62,10 0 0 0 124,0v-40" />
+<ellipse cx="400" cy="208" rx="62" ry="10"/><path d="M338,208v40a62,10 0 0 0 124,0v-40"/>
+</g>
+<text x="400" y="168" font-size="13" font-weight="700" fill="#17283b" text-anchor="middle">CSDL mymusic</text>
+<text x="400" y="238" font-size="13" font-weight="700" fill="#17283b" text-anchor="middle">CSDL mylist</text>
+<text x="400" y="280" font-size="12" fill="#5b6877" text-anchor="middle">lưu trữ và xử lí dữ liệu</text>
+<!-- khách -->
+<g font-size="13">
+<rect x="14" y="40" width="190" height="62" rx="10" fill="#fff" stroke="#5b6877"/>
+<text x="109" y="64" font-weight="700" fill="#17283b" text-anchor="middle">mysql.exe</text>
+<text x="109" y="84" fill="#5b6877" text-anchor="middle" font-size="12">phần mềm khách, gõ lệnh</text>
+<rect x="14" y="134" width="190" height="62" rx="10" fill="#fff" stroke="#5b6877"/>
+<text x="109" y="158" font-weight="700" fill="#17283b" text-anchor="middle">HeidiSQL</text>
+<text x="109" y="178" fill="#5b6877" text-anchor="middle" font-size="12">phần mềm khách, đồ hoạ</text>
+<rect x="14" y="228" width="190" height="62" rx="10" fill="#fff" stroke="#5b6877"/>
+<text x="109" y="252" font-weight="700" fill="#17283b" text-anchor="middle">Ứng dụng, trang web</text>
+<text x="109" y="272" fill="#5b6877" text-anchor="middle" font-size="12">(ví dụ website âm nhạc)</text>
+</g>
+<g stroke-width="2" fill="none">
+<path d="M206,64H296" stroke="#0b7a75" marker-end="url(#m)"/><path d="M296,82H208" stroke="#b45309" marker-end="url(#n)"/>
+<path d="M206,158H296" stroke="#0b7a75" marker-end="url(#m)"/><path d="M296,176H208" stroke="#b45309" marker-end="url(#n)"/>
+<path d="M206,252H296" stroke="#0b7a75" marker-end="url(#m)"/><path d="M296,270H208" stroke="#b45309" marker-end="url(#n)"/>
+</g>
+<text x="252" y="20" font-size="12" fill="#0b7a75" text-anchor="middle">→ gửi câu truy vấn SQL</text>
+<text x="252" y="318" font-size="12" fill="#b45309" text-anchor="middle">← nhận kết quả</text>
+</svg>
