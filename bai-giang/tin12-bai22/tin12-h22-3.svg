@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" width="520" height="290" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+<title>Điều khiển thiết bị nhà thông minh bằng điện thoại</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#0b7a75"/></marker></defs>
+<rect width="520" height="290" fill="#fbf8f1"/>
+<!-- điện thoại -->
+<rect x="14" y="40" width="128" height="200" rx="16" fill="#17283b"/>
+<rect x="22" y="56" width="112" height="168" rx="4" fill="#fff"/>
+<text x="78" y="76" text-anchor="middle" font-weight="700" fill="#0b7a75">Ứng dụng</text>
+<text x="78" y="91" text-anchor="middle" font-weight="700" fill="#0b7a75">điều khiển</text>
+<g fill="#17283b"><text x="30" y="118">Đèn phòng khách</text><text x="30" y="156">Van tưới cây</text><text x="30" y="194">Ổ cắm quạt</text></g>
+<g font-size="10" fill="#5b6877"><text x="30" y="134">Bật</text><text x="30" y="172">Hẹn giờ 6:00</text><text x="30" y="210">Tắt</text></g>
+<g><rect x="98" y="124" width="28" height="14" rx="7" fill="#0b7a75"/><circle cx="119" cy="131" r="5" fill="#fff"/><rect x="98" y="162" width="28" height="14" rx="7" fill="#0b7a75"/><circle cx="119" cy="169" r="5" fill="#fff"/><rect x="98" y="200" width="28" height="14" rx="7" fill="#b9c7cf"/><circle cx="105" cy="207" r="5" fill="#fff"/></g>
+<!-- đám mây -->
+<path d="M222,74C214,74 208,66 212,58C214,48 226,44 234,50C238,36 262,32 272,46C284,40 300,48 298,60C308,62 310,76 298,78Z" fill="#eef0fb" stroke="#8a97a3"/>
+<text x="258" y="68" text-anchor="middle" fill="#17283b" font-weight="700">Đám mây</text>
+<text x="258" y="98" text-anchor="middle" fill="#5b6877">máy chủ của nhà sản xuất</text>
+<!-- bộ định tuyến -->
+<rect x="208" y="176" width="100" height="36" rx="6" fill="#e7eef0" stroke="#8a97a3"/>
+<path d="M228,176V158M288,176V158" stroke="#8a97a3" stroke-width="3"/>
+<text x="258" y="198" text-anchor="middle" fill="#17283b" font-weight="700">Bộ định tuyến</text>
+<text x="258" y="230" text-anchor="middle" fill="#5b6877">Wi-Fi trong nhà</text>
+<!-- thiết bị -->
+<g fill="#fff" stroke="#0b7a75"><rect x="366" y="40" width="146" height="44" rx="6"/><rect x="366" y="122" width="146" height="44" rx="6"/><rect x="366" y="204" width="146" height="44" rx="6"/></g>
+<g fill="#17283b" font-weight="700"><text x="384" y="58">Công tắc thông minh</text><text x="384" y="140">Van nước thông minh</text><text x="384" y="222">Ổ cắm thông minh</text></g>
+<g fill="#5b6877" font-size="10"><text x="384" y="74">nối với đèn</text><text x="384" y="156">tưới cây theo giờ</text><text x="384" y="238">nối với quạt</text></g>
+<!-- đường nối -->
+<g fill="none" stroke="#0b7a75" stroke-width="2" marker-start="url(#m)" marker-end="url(#m)"><path d="M146,90L208,66"/><path d="M258,106V150"/><path d="M312,186L362,70"/><path d="M312,192L362,144"/><path d="M312,198L362,224"/></g>
+<text x="150" y="56" fill="#0b7a75">Internet</text>
+<text x="268" y="132" fill="#0b7a75">Internet</text>
+<text x="330" y="120" fill="#0b7a75">Wi-Fi</text>
+<path d="M142,236C220,276 320,276 364,240" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="258" y="282" text-anchor="middle" fill="#b45309">Bluetooth/Wi-Fi trực tiếp khi ghép nối lần đầu</text>
+</svg>
