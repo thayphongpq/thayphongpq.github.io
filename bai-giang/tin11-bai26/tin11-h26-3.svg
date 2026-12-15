@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 230" width="520" height="230" font-family="Segoe UI, Arial, sans-serif">
+  <title>Trái táo. a) Quả táo màu đỏ có sọc vàng, cuống và một chiếc lá xanh. b) Cùng quả táo đó nhưng nửa bên phải bị chỉnh tối sẫm, nửa bên trái giữ nguyên màu đỏ; ranh giới hai nửa là một đường thẳng đứng ở giữa</title>
+  <defs>
+    <path id="tao" d="M0 -48 C 30 -78, 82 -56, 78 6 C 74 56, 40 84, 0 70 C -40 84, -74 56, -78 6 C -82 -56, -30 -78, 0 -48 Z"/>
+    <clipPath id="nuaPhai"><rect x="0" y="-90" width="100" height="180"/></clipPath>
+  </defs>
+  <rect width="520" height="230" fill="#fbf8f1"/>
+  <!-- a) -->
+  <g transform="translate(140 110)">
+    <use href="#tao" fill="#d4302f"/>
+    <path d="M-40 -30 C -46 10, -40 40, -24 60 M-14 -40 C -18 0, -12 40, -4 66 M20 -42 C 26 0, 24 40, 14 64 M48 -30 C 54 8, 48 36, 34 56" stroke="#f0b13c" stroke-width="3" fill="none" opacity="0.7"/>
+    <ellipse cx="-36" cy="-20" rx="10" ry="18" fill="#ffffff" opacity="0.35"/>
+    <path d="M0 -48 C 2 -62, 6 -72, 10 -80" stroke="#5a3a1e" stroke-width="4" fill="none"/>
+    <path d="M10 -76 C 26 -96, 52 -92, 58 -82 C 40 -70, 22 -68, 10 -76 Z" fill="#4caf50"/>
+  </g>
+  <!-- b) -->
+  <g transform="translate(380 110)">
+    <use href="#tao" fill="#d4302f"/>
+    <path d="M-40 -30 C -46 10, -40 40, -24 60 M-14 -40 C -18 0, -12 40, -4 66 M20 -42 C 26 0, 24 40, 14 64 M48 -30 C 54 8, 48 36, 34 56" stroke="#f0b13c" stroke-width="3" fill="none" opacity="0.7"/>
+    <ellipse cx="-36" cy="-20" rx="10" ry="18" fill="#ffffff" opacity="0.35"/>
+    <use href="#tao" fill="#3a0d10" opacity="0.82" clip-path="url(#nuaPhai)"/>
+    <path d="M0 -48 C 2 -62, 6 -72, 10 -80" stroke="#5a3a1e" stroke-width="4" fill="none"/>
+    <path d="M10 -76 C 26 -96, 52 -92, 58 -82 C 40 -70, 22 -68, 10 -76 Z" fill="#4caf50"/>
+  </g>
+  <text x="140" y="214" font-size="14" fill="#17283b" text-anchor="middle">a) Ảnh gốc</text>
+  <text x="380" y="214" font-size="14" fill="#17283b" text-anchor="middle">b) Hai nửa có màu khác nhau</text>
+</svg>

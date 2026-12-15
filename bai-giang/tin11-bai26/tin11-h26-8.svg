@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 400" width="520" height="400" font-family="Segoe UI, Arial, sans-serif">
+  <title>Bốn bước chỉnh ảnh vườn hoa. a) Sau khi tăng độ sáng, độ tương phản cho cả ảnh. b) Tạo vùng chọn hình chữ nhật chứa hoa thược dược rồi chỉnh Hue-Saturation: hoa đỏ tươi, lá xanh hơn. c) Dùng công cụ chọn tự do tạo đường bao nét đứt quanh dải hoa vi-ô-lét. d) Chỉnh Color Balance tăng màu xanh lam ở dải Midtones: dải hoa vi-ô-lét tím đậm hơn</title>
+  <defs>
+    <pattern id="do1" width="20" height="14" patternUnits="userSpaceOnUse"><rect width="20" height="14" fill="#56703e"/><circle cx="5" cy="5" r="4" fill="#c0506a"/><circle cx="15" cy="11" r="4" fill="#a8435f"/></pattern>
+    <pattern id="do2" width="20" height="14" patternUnits="userSpaceOnUse"><rect width="20" height="14" fill="#2f8a32"/><circle cx="5" cy="5" r="4" fill="#e3203f"/><circle cx="15" cy="11" r="4" fill="#cc1446"/></pattern>
+    <pattern id="tim1" width="8" height="10" patternUnits="userSpaceOnUse"><rect width="8" height="10" fill="#6b7a55"/><rect x="2" y="1" width="3" height="8" rx="1.5" fill="#8577ad"/></pattern>
+    <pattern id="tim2" width="8" height="10" patternUnits="userSpaceOnUse"><rect width="8" height="10" fill="#4f6a48"/><rect x="2" y="1" width="3" height="8" rx="1.5" fill="#4a2fc0"/></pattern>
+    <g id="nen">
+      <rect width="240" height="130" fill="#e8e8e3"/>
+      <g fill="#7f8a78"><ellipse cx="30" cy="38" rx="16" ry="8"/><ellipse cx="78" cy="36" rx="12" ry="9"/><ellipse cx="128" cy="38" rx="18" ry="7"/><ellipse cx="190" cy="37" rx="14" ry="8"/><ellipse cx="222" cy="39" rx="10" ry="6"/></g>
+      <rect y="65" width="240" height="7" fill="#6f7d4e"/>
+    </g>
+    <path id="vienTuDo" d="M4 44 L40 40 L70 43 L110 39 L150 42 L190 38 L236 41 L236 66 L200 64 L160 67 L120 63 L80 66 L40 63 L4 66 Z"/>
+  </defs>
+  <rect width="520" height="400" fill="#fbf8f1"/>
+  <!-- a -->
+  <g transform="translate(10 10)">
+    <use href="#nen"/>
+    <rect y="40" width="240" height="25" fill="url(#tim1)"/>
+    <rect y="72" width="240" height="58" fill="url(#do1)"/>
+    <rect width="240" height="130" fill="none" stroke="#7b8794"/>
+  </g>
+  <!-- b -->
+  <g transform="translate(270 10)">
+    <use href="#nen"/>
+    <rect y="40" width="240" height="25" fill="url(#tim1)"/>
+    <rect y="72" width="240" height="58" fill="url(#do2)"/>
+    <rect x="3" y="70" width="234" height="57" fill="none" stroke="#fff" stroke-width="2"/>
+    <rect x="3" y="70" width="234" height="57" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect width="240" height="130" fill="none" stroke="#7b8794"/>
+  </g>
+  <!-- c -->
+  <g transform="translate(10 200)">
+    <use href="#nen"/>
+    <rect y="40" width="240" height="25" fill="url(#tim1)"/>
+    <rect y="72" width="240" height="58" fill="url(#do2)"/>
+    <use href="#vienTuDo" fill="none" stroke="#fff" stroke-width="2"/>
+    <use href="#vienTuDo" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect width="240" height="130" fill="none" stroke="#7b8794"/>
+  </g>
+  <!-- d -->
+  <g transform="translate(270 200)">
+    <use href="#nen"/>
+    <rect y="40" width="240" height="25" fill="url(#tim2)"/>
+    <rect y="72" width="240" height="58" fill="url(#do2)"/>
+    <rect width="240" height="130" fill="none" stroke="#7b8794"/>
+  </g>
+  <g font-size="13" fill="#17283b" text-anchor="middle">
+    <text x="130" y="160">a) Sau khi tăng độ sáng,</text>
+    <text x="130" y="177">độ tương phản (Hình 26.8)</text>
+    <text x="390" y="160">b) Chọn vùng hoa thược dược,</text>
+    <text x="390" y="177">chỉnh Hue-Saturation (Hình 26.9)</text>
+    <text x="130" y="350">c) Chọn vùng hoa vi-ô-lét bằng</text>
+    <text x="130" y="367">Free Select Tool (Hình 26.10)</text>
+    <text x="390" y="350">d) Chỉnh Color Balance, kênh Blue,</text>
+    <text x="390" y="367">dải Midtones (Hình 26.11)</text>
+  </g>
+  <text x="260" y="392" font-size="13" fill="#5c6b7a" text-anchor="middle">Đường nét đứt: vùng chọn – chỉ phần bên trong được chỉnh màu</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 250" width="520" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <title>Vườn hoa Tết chụp lúc muộn: phía xa là hàng cây mờ trong sương, giữa là dải hoa vi-ô-lét màu tím, phía trước là nhiều bông hoa thược dược đỏ giữa lá xanh; cả ảnh tối, mờ, màu xỉn</title>
+  <defs>
+    <pattern id="do1" width="20" height="14" patternUnits="userSpaceOnUse"><rect width="20" height="14" fill="#4c5a3a"/><circle cx="5" cy="5" r="4" fill="#a24a62"/><circle cx="15" cy="11" r="4" fill="#8e3d57"/></pattern>
+    <pattern id="tim1" width="8" height="10" patternUnits="userSpaceOnUse"><rect width="8" height="10" fill="#5f6652"/><rect x="2" y="1" width="3" height="8" rx="1.5" fill="#6e648f"/></pattern>
+  </defs>
+  <rect width="520" height="250" fill="#fbf8f1"/>
+  <g transform="translate(110 14) scale(1.25)">
+    <rect width="240" height="130" fill="#cfcfca"/>
+    <g fill="#8d918a">
+      <ellipse cx="30" cy="38" rx="16" ry="8"/><ellipse cx="78" cy="36" rx="12" ry="9"/><ellipse cx="128" cy="38" rx="18" ry="7"/><ellipse cx="190" cy="37" rx="14" ry="8"/><ellipse cx="222" cy="39" rx="10" ry="6"/>
+    </g>
+    <rect y="40" width="240" height="25" fill="url(#tim1)"/>
+    <rect y="65" width="240" height="7" fill="#66704e"/>
+    <rect y="72" width="240" height="58" fill="url(#do1)"/>
+    <rect width="240" height="130" fill="#ffffff" opacity="0.35"/>
+    <rect width="240" height="130" fill="none" stroke="#7b8794"/>
+  </g>
+  <text x="260" y="200" font-size="14" fill="#17283b" text-anchor="middle">Ảnh chụp lúc trời đã muộn:</text>
+  <text x="260" y="220" font-size="14" fill="#17283b" text-anchor="middle">tối, mờ, độ tương phản thấp, màu sắc xỉn</text>
+</svg>
