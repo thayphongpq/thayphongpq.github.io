@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 250" width="520" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <title>Kết quả khi xoá bằng Eraser trên lớp có và không có kênh alpha. Bên trái là ô màu: màu vẽ (màu nổi) hồng, màu nền xanh nhạt. Ở lớp có kênh alpha, chỗ bị xoá hiện lưới ô vuông xám – đen (trong suốt). Ở lớp không có kênh alpha, chỗ bị xoá có màu nền xanh nhạt</title>
+  <defs>
+    <pattern id="caro" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#9a9a9a"/><rect width="8" height="8" fill="#5a5a5a"/><rect x="8" y="8" width="8" height="8" fill="#5a5a5a"/>
+    </pattern>
+  </defs>
+  <rect width="520" height="250" fill="#fbf8f1"/>
+  <!-- ô màu -->
+  <text x="14" y="58" font-size="13" fill="#d63a2f">Màu vẽ</text>
+  <text x="14" y="74" font-size="13" fill="#d63a2f">(màu nổi)</text>
+  <rect x="30" y="84" width="34" height="34" fill="#e2589a" stroke="#333"/>
+  <rect x="50" y="104" width="34" height="34" fill="#a8d8f0" stroke="#333"/>
+  <rect x="50" y="104" width="34" height="34" fill="none" stroke="#333"/>
+  <rect x="30" y="84" width="34" height="34" fill="#e2589a" stroke="#333"/>
+  <text x="70" y="160" font-size="13" fill="#1f86c8">Màu nền</text>
+  <!-- lớp có alpha -->
+  <rect x="140" y="30" width="170" height="170" fill="#e2589a"/>
+  <path d="M175 110 C170 70 215 60 235 78 C255 62 290 80 280 112 C300 140 270 172 235 160 C205 178 165 160 175 110 Z" fill="url(#caro)"/>
+  <text x="225" y="222" font-size="14" text-anchor="middle" fill="#17283b">Lớp có kênh alpha</text>
+  <text x="225" y="240" font-size="13" text-anchor="middle" fill="#5c6b7a">chỗ xoá trong suốt</text>
+  <!-- lớp không alpha -->
+  <rect x="336" y="30" width="170" height="170" fill="#e2589a"/>
+  <path d="M371 110 C366 70 411 60 431 78 C451 62 486 80 476 112 C496 140 466 172 431 160 C401 178 361 160 371 110 Z" fill="#a8d8f0"/>
+  <text x="421" y="222" font-size="14" text-anchor="middle" fill="#17283b">Lớp không có kênh alpha</text>
+  <text x="421" y="240" font-size="13" text-anchor="middle" fill="#5c6b7a">chỗ xoá có màu nền</text>
+</svg>
