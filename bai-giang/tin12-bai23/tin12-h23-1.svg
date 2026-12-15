@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+<title>Ba phần chính của một trang web</title>
+<rect width="520" height="340" fill="#fbf8f1"/>
+<!-- khung trình duyệt -->
+<rect x="12" y="10" width="350" height="320" rx="6" fill="#fff" stroke="#8a97a3"/>
+<rect x="12" y="10" width="350" height="26" rx="6" fill="#e7eef0"/>
+<rect x="20" y="15" width="12" height="12" rx="2" fill="#b45309"/>
+<text x="38" y="26" fill="#17283b" font-size="10">Việt Nam – Vẻ đẹp tiềm ẩn</text>
+<rect x="190" y="15" width="164" height="16" rx="8" fill="#fff" stroke="#b9c7cf"/>
+<text x="198" y="27" fill="#5b6877" font-size="10">sites.google.com/view/…</text>
+<!-- đầu trang -->
+<rect x="20" y="42" width="334" height="92" fill="#0b7a75"/>
+<path d="M20,134L80,96L130,118L200,80L270,114L354,88V134Z" fill="#0f5f5b"/>
+<circle cx="44" cy="62" r="13" fill="#fff4e5"/><text x="44" y="66" text-anchor="middle" font-size="10" font-weight="700" fill="#b45309">VN</text>
+<text x="64" y="66" fill="#fff" font-weight="700">Tiềm ẩn – Việt Nam</text>
+<rect x="250" y="52" width="96" height="18" rx="9" fill="#fff"/><text x="260" y="65" fill="#8a97a3" font-size="10">Tìm kiếm…</text>
+<text x="187" y="100" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">Việt Nam – Vẻ đẹp tiềm ẩn</text>
+<rect x="20" y="114" width="334" height="20" fill="#17283b"/>
+<g fill="#fff" font-size="10"><text x="30" y="128">Trang chủ</text><text x="92" y="128">Tây Bắc</text><text x="144" y="128">Trung Bộ</text><text x="200" y="128">Tây Nguyên</text><text x="268" y="128">Nam Bộ</text></g>
+<!-- thân trang -->
+<g fill="#eef3f2" stroke="#b9c7cf"><rect x="20" y="142" width="160" height="104"/><rect x="194" y="142" width="160" height="48"/><rect x="194" y="198" width="160" height="48"/></g>
+<rect x="28" y="150" width="144" height="54" fill="#dcf1ef"/>
+<text x="100" y="182" text-anchor="middle" fill="#0b7a75">hình ảnh</text>
+<text x="28" y="222" fill="#17283b" font-weight="700">Mù Cang Chải</text>
+<text x="28" y="238" fill="#5b6877" font-size="10">Ruộng bậc thang…</text>
+<g fill="#17283b" font-weight="700"><text x="202" y="162">Hội An</text><text x="202" y="218">Bản đồ</text></g>
+<g fill="#5b6877" font-size="10"><text x="202" y="180">văn bản, âm thanh</text><text x="202" y="236">biểu mẫu, video…</text></g>
+<!-- chân trang -->
+<rect x="20" y="254" width="334" height="68" fill="#17283b"/>
+<g fill="#fff" font-size="10"><text x="30" y="274">© Bản quyền thuộc nhóm 12A</text><text x="30" y="292">Liên hệ: Trường THPT …</text><text x="30" y="310">Chính sách bảo mật</text></g>
+<g fill="#fff"><circle cx="300" cy="288" r="8"/><circle cx="322" cy="288" r="8"/><circle cx="344" cy="288" r="8"/></g>
+<text x="322" y="310" text-anchor="middle" fill="#fff" font-size="10">mạng xã hội</text>
+<!-- nhãn -->
+<g stroke="#b45309" stroke-width="2" fill="none"><path d="M368,42H374V134H368"/><path d="M368,142H374V246H368"/><path d="M368,254H374V322H368"/></g>
+<g fill="#b45309" font-weight="700" font-size="12"><text x="380" y="62">Phần đầu trang</text><text x="380" y="168">Phần thân trang</text><text x="380" y="272">Phần chân trang</text></g>
+<g fill="#17283b" font-size="10"><text x="380" y="78">(header): logo, favicon,</text><text x="380" y="92">tên trang, tiêu đề, hình</text><text x="380" y="106">nền, thanh điều hướng,</text><text x="380" y="120">ô tìm kiếm,…</text>
+<text x="380" y="184">(body): gồm các khối</text><text x="380" y="198">nội dung, mỗi khối có</text><text x="380" y="212">tiêu đề riêng: văn bản,</text><text x="380" y="226">hình ảnh, bản đồ,…</text>
+<text x="380" y="288">(footer): bản quyền,</text><text x="380" y="302">liên hệ, bảo mật, liên</text><text x="380" y="316">kết mạng xã hội,…</text></g>
+</svg>
