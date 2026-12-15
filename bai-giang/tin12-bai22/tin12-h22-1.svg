@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+<title>Kết nối máy tính với máy chiếu và các chế độ hiển thị</title>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<!-- máy tính xách tay -->
+<rect x="40" y="34" width="140" height="92" rx="6" fill="#17283b"/>
+<rect x="48" y="42" width="124" height="76" fill="#dcf1ef"/>
+<text x="110" y="84" text-anchor="middle" fill="#0b7a75" font-weight="700">Máy tính</text>
+<path d="M28,126H192L204,140H16Z" fill="#8a97a3"/>
+<rect x="186" y="96" width="10" height="12" fill="#b45309"/>
+<text x="110" y="160" text-anchor="middle" fill="#17283b">Cổng HDMI ở cạnh máy</text>
+<!-- cáp -->
+<path d="M196,102C250,102 260,70 330,70" fill="none" stroke="#b45309" stroke-width="4"/>
+<text x="262" y="112" text-anchor="middle" fill="#b45309" font-weight="700">Cáp HDMI</text>
+<text x="262" y="128" text-anchor="middle" fill="#5b6877">(hoặc VGA + cáp âm thanh)</text>
+<!-- máy chiếu -->
+<rect x="330" y="46" width="150" height="54" rx="10" fill="#e7eef0" stroke="#8a97a3"/>
+<circle cx="452" cy="73" r="17" fill="#17283b"/><circle cx="452" cy="73" r="9" fill="#9ec9f0"/>
+<text x="340" y="70" fill="#17283b" font-weight="700">Máy chiếu / TV</text>
+<text x="340" y="88" fill="#5b6877">Nguồn vào: HDMI</text>
+<text x="405" y="122" text-anchor="middle" fill="#5b6877">Chọn đúng nguồn vào bằng</text>
+<text x="405" y="138" text-anchor="middle" fill="#5b6877">nút Source / Input</text>
+<!-- bảng Windows + P -->
+<rect x="14" y="176" width="492" height="116" rx="8" fill="#fff" stroke="#0b7a75"/>
+<text x="260" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="#0b7a75">Nhấn Windows + P để chọn chế độ hiển thị</text>
+<g fill="#eef0fb" stroke="#8a97a3"><rect x="22" y="206" width="114" height="62" rx="6"/><rect x="144" y="206" width="114" height="62" rx="6"/><rect x="266" y="206" width="114" height="62" rx="6"/><rect x="388" y="206" width="114" height="62" rx="6"/></g>
+<rect x="144" y="206" width="114" height="62" rx="6" fill="none" stroke="#b42318" stroke-width="2"/>
+<g text-anchor="middle" fill="#17283b" font-weight="700"><text x="79" y="225">Chỉ màn hình PC</text><text x="201" y="225">Nhân bản</text><text x="323" y="225">Mở rộng</text><text x="445" y="225">Chỉ màn hình</text></g>
+<g text-anchor="middle" fill="#17283b" font-size="10"><text x="79" y="242">Màn ngoài không hiện</text><text x="201" y="242">Hai màn giống nhau</text><text x="323" y="242">Ghép thành màn lớn</text><text x="445" y="242" font-weight="700" font-size="11">thứ hai</text></g>
+<g text-anchor="middle" fill="#5b6877" font-size="10"><text x="79" y="259">(PC screen only)</text><text x="201" y="259">(Duplicate)</text><text x="323" y="259">(Extend)</text><text x="445" y="259">(Second screen only)</text></g>
+<text x="260" y="284" text-anchor="middle" fill="#b42318">Trình chiếu cho cả lớp cùng xem: chọn Nhân bản</text>
+</svg>
