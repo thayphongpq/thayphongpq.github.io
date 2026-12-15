@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 280" width="520" height="280" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 10.3. Liên kết tới vị trí trong trang bằng id</title>
+<rect width="520" height="280" fill="#fbf8f1"/>
+<defs><marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b42318"/></marker></defs>
+<rect x="8" y="8" width="360" height="264" rx="8" fill="#fff" stroke="#9aa5ad" stroke-width="1.2"/>
+<path d="M8 16 a8 8 0 0 1 8 -8 h344 a8 8 0 0 1 8 8 v22 h-360 z" fill="#e7ecef"/>
+<circle cx="22" cy="23" r="4.5" fill="#e06c5f" stroke="none" stroke-width="1"/>
+<circle cx="36" cy="23" r="4.5" fill="#e6b84c" stroke="none" stroke-width="1"/>
+<circle cx="50" cy="23" r="4.5" fill="#69b96b" stroke="none" stroke-width="1"/>
+<rect x="68" y="14" width="290" height="18" rx="9" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="78" y="27" font-size="11" fill="#556">thong_tin.html</text>
+<line x1="8" y1="38" x2="368" y2="38" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="62" font-size="15" fill="#17283b" font-weight="700">Thông tin các câu lạc bộ</text>
+<circle cx="30" cy="82" r="2.5" fill="#222" stroke="none" stroke-width="1"/>
+<text x="40" y="86" font-size="12" fill="#1a5fb4">Câu lạc bộ thể thao</text>
+<line x1="40" y1="88" x2="152" y2="88" stroke="#1a5fb4" stroke-width="1"/>
+<circle cx="30" cy="102" r="2.5" fill="#222" stroke="none" stroke-width="1"/>
+<text x="40" y="106" font-size="12" fill="#1a5fb4">Câu lạc bộ nghệ thuật</text>
+<line x1="40" y1="108" x2="164" y2="108" stroke="#1a5fb4" stroke-width="1"/>
+<text x="22" y="140" font-size="13.5" fill="#17283b" font-weight="700">Câu lạc bộ thể thao</text>
+<text x="22" y="158" font-size="11.5" fill="#444">Gồm bóng đá, bóng chuyền, bóng rổ...</text>
+<text x="22" y="192" font-size="13.5" fill="#17283b" font-weight="700">Câu lạc bộ nghệ thuật</text>
+<text x="22" y="210" font-size="11.5" fill="#444">Gồm mĩ thuật, nhiếp ảnh, âm nhạc...</text>
+<text x="22" y="250" font-size="12" fill="#1a5fb4">Lên đầu trang</text>
+<line x1="22" y1="252" x2="100" y2="252" stroke="#1a5fb4" stroke-width="1"/>
+<rect x="380" y="48" width="132" height="20" rx="4" fill="#10263a" stroke="#10263a" stroke-width="1"/>
+<text x="386" y="62" font-size="10.5" fill="#e8f1f8" font-family="Consolas, Courier New, monospace">id="dau_trang"</text>
+<rect x="380" y="72" width="132" height="20" rx="4" fill="#10263a" stroke="#10263a" stroke-width="1"/>
+<text x="386" y="86" font-size="10.5" fill="#e8f1f8" font-family="Consolas, Courier New, monospace">href="#the_thao"</text>
+<rect x="380" y="98" width="132" height="20" rx="4" fill="#10263a" stroke="#10263a" stroke-width="1"/>
+<text x="386" y="112" font-size="10.5" fill="#e8f1f8" font-family="Consolas, Courier New, monospace">href="#nghe_thuat"</text>
+<rect x="380" y="126" width="132" height="20" rx="4" fill="#10263a" stroke="#10263a" stroke-width="1"/>
+<text x="386" y="140" font-size="10.5" fill="#e8f1f8" font-family="Consolas, Courier New, monospace">id="the_thao"</text>
+<rect x="380" y="178" width="132" height="20" rx="4" fill="#10263a" stroke="#10263a" stroke-width="1"/>
+<text x="386" y="192" font-size="10.5" fill="#e8f1f8" font-family="Consolas, Courier New, monospace">id="nghe_thuat"</text>
+<rect x="380" y="236" width="132" height="20" rx="4" fill="#10263a" stroke="#10263a" stroke-width="1"/>
+<text x="386" y="250" font-size="10.5" fill="#e8f1f8" font-family="Consolas, Courier New, monospace">href="#dau_trang"</text>
+<path d="M168 84 C 200 90, 200 128, 150 134" fill="none" stroke="#b42318" stroke-width="1.6" marker-end="url(#mt)"/>
+<path d="M178 104 C 240 120, 240 176, 172 186" fill="none" stroke="#b42318" stroke-width="1.6" marker-end="url(#mt)"/>
+<path d="M108 248 C 330 240, 330 60, 214 58" fill="none" stroke="#b42318" stroke-width="1.4" stroke-dasharray="5 3" marker-end="url(#mt)"/>
+</svg>
