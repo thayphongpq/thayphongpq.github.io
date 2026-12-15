@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+<title>Quy trình tổ chức hội thảo hướng nghiệp</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b45309"/></marker></defs>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<text x="260" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#17283b">Quy trình tổ chức hội thảo hướng nghiệp</text>
+<g stroke="#0b7a75" fill="#fff"><rect x="14" y="40" width="230" height="112" rx="8"/><rect x="276" y="40" width="230" height="112" rx="8"/><rect x="276" y="174" width="230" height="112" rx="8"/><rect x="14" y="174" width="230" height="112" rx="8"/></g>
+<g fill="#0b7a75"><rect x="14" y="40" width="230" height="24" rx="8"/><rect x="276" y="40" width="230" height="24" rx="8"/><rect x="276" y="174" width="230" height="24" rx="8"/><rect x="14" y="174" width="230" height="24" rx="8"/></g>
+<g fill="#fff" font-size="12" font-weight="700"><text x="24" y="57">1. Chuẩn bị hội thảo</text><text x="286" y="57">2. Xây dựng bài trình bày</text><text x="286" y="191">3. Tổ chức hội thảo</text><text x="24" y="191">4. Đánh giá kết quả</text></g>
+<g fill="#17283b">
+<text x="24" y="82">• Chọn chủ đề, chia nhóm theo ngành</text><text x="24" y="100">• Phân công nhiệm vụ trong nhóm</text><text x="24" y="118">• Tìm kiếm, chọn lọc thông tin</text><text x="24" y="136">• Lập kế hoạch: thời gian, địa điểm</text>
+<text x="286" y="82">• Lập dàn ý theo các ý chính</text><text x="286" y="100">• Làm trang chiếu: ít chữ, có hình</text><text x="286" y="118">• Ghi nguồn thông tin, hình ảnh</text><text x="286" y="136">• Tập trình bày trong 5–7 phút</text>
+<text x="286" y="216">• Khai mạc, giới thiệu chủ đề</text><text x="286" y="234">• Các nhóm lần lượt trình bày</text><text x="286" y="252">• Thảo luận, hỏi – đáp</text><text x="286" y="270">• Tổng kết các thông tin chính</text>
+<text x="24" y="216">• Nội dung: đúng, đủ, có nguồn</text><text x="24" y="234">• Hình thức trang chiếu</text><text x="24" y="252">• Cách trình bày, trả lời câu hỏi</text><text x="24" y="270">• Rút kinh nghiệm cho lần sau</text>
+</g>
+<g stroke="#b45309" stroke-width="2.5" fill="none" marker-end="url(#m)"><path d="M246,96H273"/><path d="M391,154V171"/><path d="M274,230H247"/></g>
+<text x="260" y="296" text-anchor="middle" fill="#5b6877">Chủ đề gợi ý: Nhân lực CNTT trong các ngành nghề – vai trò và công việc</text>
+</svg>
