@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 18.2. Bố cục trang chủ website CLB (mô phỏng)</title>
+<rect width="520" height="340" fill="#fbf8f1"/>
+<rect x="10" y="10" width="400" height="320" rx="6" fill="#ffffff" stroke="#8a97a3"/>
+<rect x="10" y="10" width="400" height="26" rx="6" fill="#e6ebef"/>
+<circle cx="24" cy="23" r="4.5" fill="#e5484d"/><circle cx="38" cy="23" r="4.5" fill="#f5a524"/><circle cx="52" cy="23" r="4.5" fill="#30a46c"/>
+<rect x="66" y="15" width="220" height="16" rx="4" fill="#ffffff" stroke="#c3ccd4"/><text x="72" y="27" font-size="10.5" fill="#5b6877">clb/index.html</text>
+<rect x="10" y="36" width="400" height="76" fill="#1d6fa5"/>
+<text x="210" y="70" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">Các câu lạc bộ ngoại khoá</text>
+<text x="210" y="94" font-size="12" fill="#ffffff" text-anchor="middle">Học tập – Rèn luyện – Sẻ chia</text>
+<rect x="10" y="112" width="400" height="170" fill="#f8f9fa"/>
+<text x="210" y="138" font-size="14" fill="#333333" text-anchor="middle" font-weight="700">Chọn câu lạc bộ em yêu thích</text>
+<rect x="18.66666666666667" y="150" width="116" height="122" rx="4" fill="none" stroke="#b45309" stroke-dasharray="3 3"/>
+<text x="76.66666666666667" y="172" font-size="13" fill="#1d6fa5" text-anchor="middle" font-weight="700">Thể thao</text>
+<text x="76.66666666666667" y="208" font-size="11" fill="#333333" text-anchor="middle">Bóng đá, bóng</text>
+<text x="76.66666666666667" y="224" font-size="11" fill="#333333" text-anchor="middle">chuyền, cầu lông.</text>
+<text x="76.66666666666667" y="258" font-size="11" fill="#0000ee" text-anchor="middle" text-decoration="underline">Xem chi tiết</text>
+<rect x="152.0" y="150" width="116" height="122" rx="4" fill="none" stroke="#b45309" stroke-dasharray="3 3"/>
+<text x="210.0" y="172" font-size="13" fill="#1d6fa5" text-anchor="middle" font-weight="700">Nghệ thuật</text>
+<text x="210.0" y="208" font-size="11" fill="#333333" text-anchor="middle">Hát, múa, vẽ</text>
+<text x="210.0" y="224" font-size="11" fill="#333333" text-anchor="middle">tranh.</text>
+<text x="210.0" y="258" font-size="11" fill="#0000ee" text-anchor="middle" text-decoration="underline">Xem chi tiết</text>
+<rect x="285.33333333333337" y="150" width="116" height="122" rx="4" fill="none" stroke="#b45309" stroke-dasharray="3 3"/>
+<text x="343.33333333333337" y="172" font-size="13" fill="#1d6fa5" text-anchor="middle" font-weight="700">Vì sao nên</text>
+<text x="343.33333333333337" y="188" font-size="13" fill="#1d6fa5" text-anchor="middle" font-weight="700">tham gia?</text>
+<text x="343.33333333333337" y="208" font-size="11" fill="#333333" text-anchor="middle">Rèn sức khoẻ,</text>
+<text x="343.33333333333337" y="224" font-size="11" fill="#333333" text-anchor="middle">làm việc nhóm.</text>
+<rect x="10" y="282" width="400" height="48" fill="#10263a"/>
+<text x="210" y="311" font-size="12" fill="#f5a524" text-anchor="middle" text-decoration="underline">Trang chủ   CLB Thể thao   CLB Nghệ thuật</text>
+<line x1="412" y1="74" x2="426" y2="74" stroke="#b45309"/><text x="430" y="78" font-size="11" fill="#b45309" font-weight="700" font-family="Consolas, Courier New, monospace">.banner</text>
+<line x1="412" y1="130" x2="426" y2="130" stroke="#b45309"/><text x="430" y="134" font-size="11" fill="#b45309" font-weight="700" font-family="Consolas, Courier New, monospace">.slogan</text>
+<line x1="412" y1="206" x2="426" y2="206" stroke="#b45309"/><text x="430" y="210" font-size="11" fill="#b45309" font-weight="700" font-family="Consolas, Courier New, monospace">.row</text>
+<line x1="412" y1="222" x2="426" y2="222" stroke="#b45309"/><text x="430" y="226" font-size="11" fill="#b45309" font-weight="700" font-family="Consolas, Courier New, monospace">3 .block_3</text>
+<line x1="412" y1="306" x2="426" y2="306" stroke="#b45309"/><text x="430" y="310" font-size="11" fill="#b45309" font-weight="700" font-family="Consolas, Courier New, monospace">footer</text>
+</svg>
