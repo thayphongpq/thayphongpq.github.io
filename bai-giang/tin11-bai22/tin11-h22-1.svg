@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+<title>Mô phỏng thẻ Dữ liệu của bảng bannhac khi thêm dòng mới Mùa xuân đầu tiên: nháy đúp ô idNhacsi thì hiện danh sách thả xuống lấy từ bảng nhacsi gồm 1 Đỗ Nhuận, 2 Văn Cao (đang chọn), 3 Hoàng Việt, 4 Nguyễn Tài Tuệ</title>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<rect x="6" y="6" width="508" height="288" fill="#fff" stroke="#7b8794"/>
+<g font-size="12" fill="#17283b">
+  <rect x="12" y="12" width="70" height="22" fill="#eef1f4" stroke="#b9c7cf"/><text x="47" y="27" text-anchor="middle">Truy vấn</text>
+  <rect x="82" y="12" width="70" height="22" fill="#fff" stroke="#1f6f8b" stroke-width="1.5"/><text x="117" y="27" text-anchor="middle" font-weight="700">Dữ liệu</text>
+  <text x="164" y="27" fill="#5b6b78">mymusic.bannhac</text>
+</g>
+<rect x="12" y="40" width="420" height="22" fill="#dfe9ef" stroke="#b9c7cf"/>
+<g stroke="#b9c7cf"><line x1="90" y1="40" x2="90" y2="194"/><line x1="320" y1="40" x2="320" y2="194"/></g>
+<g font-size="12" font-weight="700" fill="#17283b"><text x="18" y="56">idBannhac</text><text x="96" y="56">tenBannhac</text><text x="326" y="56">idNhacsi</text></g>
+<g stroke="#e1e7eb"><line x1="12" y1="84" x2="432" y2="84"/><line x1="12" y1="106" x2="432" y2="106"/><line x1="12" y1="128" x2="432" y2="128"/><line x1="12" y1="150" x2="432" y2="150"/><line x1="12" y1="172" x2="432" y2="172"/></g>
+<g font-size="12" fill="#17283b">
+  <text x="18" y="78">1</text><text x="96" y="78">Du kích sông Thao</text><text x="326" y="78">1</text>
+  <text x="18" y="100">2</text><text x="96" y="100">Trường ca sông Lô</text><text x="326" y="100">2</text>
+  <text x="18" y="122">...</text><text x="96" y="122">...</text><text x="326" y="122">...</text>
+  <text x="18" y="144">7</text><text x="96" y="144">Nhạc rừng</text><text x="326" y="144">3</text>
+  <text x="18" y="166">8</text><text x="96" y="166">Tiếng hát giữa rừng Pắc Bó</text><text x="326" y="166">4</text>
+</g>
+<rect x="12" y="172" width="420" height="22" fill="#fff7d6" stroke="#e0b84a"/>
+<g font-size="12" fill="#17283b"><text x="18" y="188" fill="#8a6d1a">(tự tăng)</text><text x="96" y="188">Mùa xuân đầu tiên</text></g>
+<!-- ô thả xuống -->
+<rect x="320" y="172" width="112" height="22" fill="#fff" stroke="#1f6f8b" stroke-width="2"/>
+<text x="326" y="188" font-size="12" fill="#17283b">2: Văn Cao</text>
+<rect x="414" y="174" width="16" height="18" fill="#eef1f4"/><path d="M417 180 L422 186 L427 180 Z" fill="#17283b"/>
+<rect x="320" y="194" width="170" height="88" fill="#fff" stroke="#55606b"/>
+<g font-size="12" fill="#17283b">
+  <text x="328" y="212">1: Đỗ Nhuận</text>
+  <rect x="321" y="217" width="168" height="21" fill="#cfe3f3"/><text x="328" y="232" font-weight="700">2: Văn Cao</text>
+  <text x="328" y="254">3: Hoàng Việt</text>
+  <text x="328" y="275">4: Nguyễn Tài Tuệ</text>
+</g>
+<g font-size="12" fill="#17283b">
+  <text x="12" y="222">Nháy đúp ô idNhacsi (khoá ngoài):</text>
+  <text x="12" y="240">HeidiSQL hiện danh sách các</text>
+  <text x="12" y="258">nhạc sĩ lấy từ bảng nhacsi,</text>
+  <text x="12" y="276">chỉ cần chọn, không phải gõ mã.</text>
+</g>
+<path d="M232 236 H312" fill="none" stroke="#d63a2f" stroke-width="2"/><path d="M312 231 L320 236 L312 241 Z" fill="#d63a2f"/>
+</svg>
