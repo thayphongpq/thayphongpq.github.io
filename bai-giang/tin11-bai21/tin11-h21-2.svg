@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+<title>Mô phỏng thẻ Truy vấn trong HeidiSQL: nút Thực hiện truy vấn, khung soạn câu lệnh SELECT idNhacsi, tenNhacsi FROM nhacsi WHERE tenNhacsi LIKE 'P%' ORDER BY tenNhacsi; bên dưới là kết quả hai dòng 7 Phan Huỳnh Điểu và 6 Phan Nhân</title>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<rect x="6" y="6" width="508" height="288" fill="#fff" stroke="#7b8794"/>
+<g font-size="12" fill="#17283b">
+  <rect x="12" y="12" width="70" height="22" fill="#fff" stroke="#1f6f8b" stroke-width="1.5"/><text x="47" y="27" text-anchor="middle" font-weight="700">Truy vấn</text>
+  <rect x="82" y="12" width="70" height="22" fill="#eef1f4" stroke="#b9c7cf"/><text x="117" y="27" text-anchor="middle">Dữ liệu</text>
+  <rect x="300" y="11" width="206" height="24" fill="#e8f5ec" stroke="#2e8b57"/>
+  <path d="M310 16 L310 30 L322 23 Z" fill="#2e8b57"/>
+  <text x="328" y="27">Thực hiện truy vấn (F9)</text>
+</g>
+<!-- khung soạn -->
+<rect x="12" y="40" width="494" height="104" fill="#fbfcfd" stroke="#b9c7cf"/>
+<rect x="12" y="40" width="26" height="104" fill="#eef1f4"/>
+<g font-size="12" fill="#8795a1" text-anchor="end"><text x="32" y="60">1</text><text x="32" y="82">2</text><text x="32" y="104">3</text><text x="32" y="126">4</text></g>
+<g font-size="13" font-family="Consolas, 'Courier New', monospace" fill="#17283b">
+  <text x="46" y="60"><tspan fill="#1f5fa8" font-weight="700">SELECT</tspan> idNhacsi, tenNhacsi</text>
+  <text x="46" y="82"><tspan fill="#1f5fa8" font-weight="700">FROM</tspan> nhacsi</text>
+  <text x="46" y="104"><tspan fill="#1f5fa8" font-weight="700">WHERE</tspan> tenNhacsi <tspan fill="#1f5fa8" font-weight="700">LIKE</tspan> <tspan fill="#b3412e">'P%'</tspan></text>
+  <text x="46" y="126"><tspan fill="#1f5fa8" font-weight="700">ORDER BY</tspan> tenNhacsi;</text>
+</g>
+<!-- kết quả -->
+<text x="12" y="166" font-size="12" font-weight="700" fill="#17283b">Kết quả #1 (2 × 2)</text>
+<rect x="12" y="172" width="300" height="22" fill="#dfe9ef" stroke="#b9c7cf"/>
+<line x1="92" y1="172" x2="92" y2="238" stroke="#b9c7cf"/>
+<g font-size="12" font-weight="700" fill="#17283b"><text x="18" y="188">idNhacsi</text><text x="98" y="188">tenNhacsi</text></g>
+<g stroke="#e1e7eb"><line x1="12" y1="216" x2="312" y2="216"/><line x1="12" y1="238" x2="312" y2="238"/></g>
+<g font-size="12" fill="#17283b"><text x="18" y="210">7</text><text x="98" y="210">Phan Huỳnh Điểu</text><text x="18" y="232">6</text><text x="98" y="232">Phan Nhân</text></g>
+<g font-size="12" fill="#17283b">
+  <text x="326" y="190">• WHERE: điều kiện lọc</text>
+  <text x="326" y="210">• LIKE 'P%': bắt đầu bằng P</text>
+  <text x="326" y="230">• ORDER BY: sắp xếp</text>
+  <text x="326" y="250">  (mặc định tăng dần)</text>
+</g>
+<text x="12" y="276" font-size="12" fill="#5b6b78">Bảng nhacsi lúc này có 7 dòng (đã thêm 3 nhạc sĩ, mã 5, 6, 7).</text>
+</svg>
