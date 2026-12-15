@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 446" width="520" height="446" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 14.1. CSDL music gồm bốn bảng nhacsi, bannhac, casi, banthuam và các liên kết khoá ngoài</title>
+<rect width="520" height="446" fill="#fbf8f1"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f78"/></marker></defs>
+<text x="260" y="22" font-size="14" fill="#1f3b4d" text-anchor="middle" font-weight="700">CSDL music (dùng trong các ví dụ của Bài 14)</text>
+<rect x="10" y="36" width="170" height="22" fill="#fbe3a0"/>
+<text x="95.0" y="52" font-size="13" font-weight="700" fill="#5a3a00" text-anchor="middle">nhacsi</text>
+<rect x="10" y="58" width="40" height="21" fill="#f6c453" stroke="#fff" stroke-width="1.5"/>
+<text x="30.0" y="73" font-size="12.5" font-weight="700" fill="#3b2a00" text-anchor="middle" text-decoration="underline">Aid</text>
+<rect x="50" y="58" width="130" height="21" fill="#f6c453" stroke="#fff" stroke-width="1.5"/>
+<text x="115.0" y="73" font-size="12.5" font-weight="700" fill="#3b2a00" text-anchor="middle">TenNS</text>
+<rect x="10" y="79" width="40" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="30.0" y="94" font-size="12.5" fill="#222" text-anchor="middle">1</text>
+<rect x="50" y="79" width="130" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="56" y="94" font-size="12.5" fill="#222" text-anchor="start">Đỗ Nhuận</text>
+<rect x="10" y="100" width="40" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="30.0" y="115" font-size="12.5" fill="#222" text-anchor="middle">2</text>
+<rect x="50" y="100" width="130" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="56" y="115" font-size="12.5" fill="#222" text-anchor="start">Văn Cao</text>
+<rect x="10" y="121" width="40" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="30.0" y="136" font-size="12.5" fill="#222" text-anchor="middle">3</text>
+<rect x="50" y="121" width="130" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="56" y="136" font-size="12.5" fill="#222" text-anchor="start">Hoàng Việt</text>
+<rect x="10" y="142" width="40" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="30.0" y="157" font-size="12.5" fill="#222" text-anchor="middle">4</text>
+<rect x="50" y="142" width="130" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="56" y="157" font-size="12.5" fill="#222" text-anchor="start">Nguyễn Tài Tuệ</text>
+<rect x="250" y="36" width="260" height="22" fill="#fbe3a0"/>
+<text x="380.0" y="52" font-size="13" font-weight="700" fill="#5a3a00" text-anchor="middle">bannhac</text>
+<rect x="250" y="58" width="50" height="21" fill="#f6c453" stroke="#fff" stroke-width="1.5"/>
+<text x="275.0" y="73" font-size="12.5" font-weight="700" fill="#3b2a00" text-anchor="middle" text-decoration="underline">Mid</text>
+<rect x="300" y="58" width="40" height="21" fill="#f6c453" stroke="#fff" stroke-width="1.5"/>
+<text x="320.0" y="73" font-size="12.5" font-weight="700" fill="#3b2a00" text-anchor="middle">Aid</text>
+<rect x="340" y="58" width="170" height="21" fill="#f6c453" stroke="#fff" stroke-width="1.5"/>
+<text x="425.0" y="73" font-size="12.5" font-weight="700" fill="#3b2a00" text-anchor="middle">TenBN</text>
+<rect x="250" y="79" width="50" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="275.0" y="94" font-size="12.5" fill="#222" text-anchor="middle">0001</text>
+<rect x="300" y="79" width="40" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="320.0" y="94" font-size="12.5" fill="#222" text-anchor="middle">1</text>
+<rect x="340" y="79" width="170" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="346" y="94" font-size="12.5" fill="#222" text-anchor="start">Du kích sông Thao</text>
+<rect x="250" y="100" width="50" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="275.0" y="115" font-size="12.5" fill="#222" text-anchor="middle">0002</text>
+<rect x="300" y="100" width="40" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="320.0" y="115" font-size="12.5" fill="#222" text-anchor="middle">2</text>
+<rect x="340" y="100" width="170" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="346" y="115" font-size="12.5" fill="#222" text-anchor="start">Trường ca sông Lô</text>
+<rect x="250" y="121" width="50" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="275.0" y="136" font-size="12.5" fill="#222" text-anchor="middle">0003</text>
+<rect x="300" y="121" width="40" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="320.0" y="136" font-size="12.5" fill="#222" text-anchor="middle">3</text>
+<rect x="340" y="121" width="170" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="346" y="136" font-size="12.5" fill="#222" text-anchor="start">Tình ca</text>
+<rect x="250" y="142" width="50" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="275.0" y="157" font-size="12.5" fill="#222" text-anchor="middle">0004</text>
+<rect x="300" y="142" width="40" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="320.0" y="157" font-size="12.5" fill="#222" text-anchor="middle">4</text>
+<rect x="340" y="142" width="170" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="346" y="157" font-size="12.5" fill="#222" text-anchor="start">Xa khơi</text>
+<rect x="250" y="163" width="50" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="275.0" y="178" font-size="12.5" fill="#222" text-anchor="middle">0005</text>
+<rect x="300" y="163" width="40" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="320.0" y="178" font-size="12.5" fill="#222" text-anchor="middle">1</text>
+<rect x="340" y="163" width="170" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="346" y="178" font-size="12.5" fill="#222" text-anchor="start">Việt Nam quê hương tôi</text>
+<rect x="250" y="184" width="50" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="275.0" y="199" font-size="12.5" fill="#222" text-anchor="middle">0006</text>
+<rect x="300" y="184" width="40" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="320.0" y="199" font-size="12.5" fill="#222" text-anchor="middle">2</text>
+<rect x="340" y="184" width="170" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="346" y="199" font-size="12.5" fill="#222" text-anchor="start">Tiến về Hà Nội</text>
+<rect x="10" y="230" width="170" height="22" fill="#fbe3a0"/>
+<text x="95.0" y="246" font-size="13" font-weight="700" fill="#5a3a00" text-anchor="middle">casi</text>
+<rect x="10" y="252" width="40" height="21" fill="#f6c453" stroke="#fff" stroke-width="1.5"/>
+<text x="30.0" y="267" font-size="12.5" font-weight="700" fill="#3b2a00" text-anchor="middle" text-decoration="underline">Sid</text>
+<rect x="50" y="252" width="130" height="21" fill="#f6c453" stroke="#fff" stroke-width="1.5"/>
+<text x="115.0" y="267" font-size="12.5" font-weight="700" fill="#3b2a00" text-anchor="middle">TenCS</text>
+<rect x="10" y="273" width="40" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="30.0" y="288" font-size="12.5" fill="#222" text-anchor="middle">TK</text>
+<rect x="50" y="273" width="130" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="56" y="288" font-size="12.5" fill="#222" text-anchor="start">Trần Khánh</text>
+<rect x="10" y="294" width="40" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="30.0" y="309" font-size="12.5" fill="#222" text-anchor="middle">LD</text>
+<rect x="50" y="294" width="130" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="56" y="309" font-size="12.5" fill="#222" text-anchor="start">Lê Dung</text>
+<rect x="10" y="315" width="40" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="30.0" y="330" font-size="12.5" fill="#222" text-anchor="middle">TN</text>
+<rect x="50" y="315" width="130" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="56" y="330" font-size="12.5" fill="#222" text-anchor="start">Tân Nhàn</text>
+<rect x="10" y="336" width="40" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="30.0" y="351" font-size="12.5" fill="#222" text-anchor="middle">QH</text>
+<rect x="50" y="336" width="130" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="56" y="351" font-size="12.5" fill="#222" text-anchor="start">Quốc Hương</text>
+<rect x="330" y="230" width="140" height="22" fill="#fbe3a0"/>
+<text x="400.0" y="246" font-size="13" font-weight="700" fill="#5a3a00" text-anchor="middle">banthuam</text>
+<rect x="330" y="252" width="70" height="21" fill="#f6c453" stroke="#fff" stroke-width="1.5"/>
+<text x="365.0" y="267" font-size="12.5" font-weight="700" fill="#3b2a00" text-anchor="middle">Mid</text>
+<rect x="400" y="252" width="70" height="21" fill="#f6c453" stroke="#fff" stroke-width="1.5"/>
+<text x="435.0" y="267" font-size="12.5" font-weight="700" fill="#3b2a00" text-anchor="middle">Sid</text>
+<rect x="330" y="273" width="70" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="365.0" y="288" font-size="12.5" fill="#222" text-anchor="middle">0001</text>
+<rect x="400" y="273" width="70" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="435.0" y="288" font-size="12.5" fill="#222" text-anchor="middle">TK</text>
+<rect x="330" y="294" width="70" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="365.0" y="309" font-size="12.5" fill="#222" text-anchor="middle">0001</text>
+<rect x="400" y="294" width="70" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="435.0" y="309" font-size="12.5" fill="#222" text-anchor="middle">LD</text>
+<rect x="330" y="315" width="70" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="365.0" y="330" font-size="12.5" fill="#222" text-anchor="middle">0005</text>
+<rect x="400" y="315" width="70" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="435.0" y="330" font-size="12.5" fill="#222" text-anchor="middle">TK</text>
+<rect x="330" y="336" width="70" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="365.0" y="351" font-size="12.5" fill="#222" text-anchor="middle">0005</text>
+<rect x="400" y="336" width="70" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="435.0" y="351" font-size="12.5" fill="#222" text-anchor="middle">TN</text>
+<rect x="330" y="357" width="70" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="365.0" y="372" font-size="12.5" fill="#222" text-anchor="middle">0002</text>
+<rect x="400" y="357" width="70" height="21" fill="#ffffff" stroke="#d9cfb8"/>
+<text x="435.0" y="372" font-size="12.5" fill="#222" text-anchor="middle">LD</text>
+<rect x="330" y="378" width="70" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="365.0" y="393" font-size="12.5" fill="#222" text-anchor="middle">0002</text>
+<rect x="400" y="378" width="70" height="21" fill="#fdf6e3" stroke="#d9cfb8"/>
+<text x="435.0" y="393" font-size="12.5" fill="#222" text-anchor="middle">QH</text>
+<path d="M 248 76 L 184 76" fill="none" stroke="#1f6f78" stroke-width="2" marker-end="url(#m)"/>
+<text x="216" y="71" font-size="12" fill="#1f6f78" text-anchor="middle" font-weight="700">Aid</text>
+<path d="M 365 230 L 280 208" fill="none" stroke="#1f6f78" stroke-width="2" marker-end="url(#m)"/>
+<text x="298" y="234" font-size="12" fill="#1f6f78" text-anchor="start" font-weight="700">Mid</text>
+<path d="M 328 296 L 184 296" fill="none" stroke="#1f6f78" stroke-width="2" marker-end="url(#m)"/>
+<text x="256" y="290" font-size="12" fill="#1f6f78" text-anchor="middle" font-weight="700">Sid</text>
+<text x="10" y="418" font-size="11.5" fill="#555" text-anchor="start" font-weight="400">Tên cột gạch chân: khoá chính.</text>
+<text x="10" y="434" font-size="11.5" fill="#555" text-anchor="start" font-weight="400">Mũi tên: khoá ngoài trỏ tới khoá chính của bảng được tham chiếu.</text>
+</svg>

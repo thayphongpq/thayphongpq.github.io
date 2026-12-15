@@ -88,7 +88,9 @@
           return dong[i++];
         } });
         function dayHet() { try { py.runPython("import sys\nsys.stdout.flush()\nsys.stderr.flush()"); } catch (e) { /* bỏ qua */ } }
-        return py.runPythonAsync(ma.value, { globals: py.toPy({}) }).then(function () {
+        // Bài SQL (Tin 11 Bài 14 trở đi): nạp mô-đun sqlite3 của Pyodide khi chương trình có import sqlite3.
+        var napGoi = /^\s*(import|from)\s+sqlite3\b/m.test(ma.value) ? py.loadPackage("sqlite3") : Promise.resolve();
+        return napGoi.then(function () { return py.runPythonAsync(ma.value, { globals: py.toPy({}) }); }).then(function () {
           dayHet();
           kq.textContent = ra || "(Chương trình chạy xong, không in ra gì.)";
         }, function (e) {
