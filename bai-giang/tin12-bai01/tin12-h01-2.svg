@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình: Tự động hoá và AI; AI hẹp và AI tổng quát</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6877"/></marker></defs>
+<rect width="520" height="400" fill="#fbf8f1"/>
+<text x="260" y="24" font-size="15" text-anchor="middle" fill="#17283b" font-weight="700">Tự động hoá hay trí tuệ nhân tạo?</text>
+<rect x="14" y="38" width="238" height="150" rx="8" fill="#fff" stroke="#c9c2b4" stroke-width="1.2"/>
+<text x="133.0" y="70.5" font-size="14" text-anchor="middle" fill="#0b5f5b" font-weight="700">Tự động hoá</text>
+<text x="133.0" y="89.5" font-size="13" text-anchor="middle" fill="#17283b">Làm đúng theo quy tắc cố định</text>
+<text x="133.0" y="108.5" font-size="13" text-anchor="middle" fill="#17283b">đã định sẵn, không tự học.</text>
+<text x="133.0" y="127.5" font-size="13" text-anchor="middle" fill="#17283b">VD: ấm đun nước tự ngắt khi sôi,</text>
+<text x="133.0" y="146.5" font-size="13" text-anchor="middle" fill="#17283b">cửa tự mở khi có người đến,</text>
+<text x="133.0" y="165.5" font-size="13" text-anchor="middle" fill="#17283b">guồng nước quay theo dòng nước.</text>
+<rect x="268" y="38" width="238" height="150" rx="8" fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.2"/>
+<text x="387.0" y="70.5" font-size="14" text-anchor="middle" fill="#0b5f5b" font-weight="700">Ứng dụng AI</text>
+<text x="387.0" y="89.5" font-size="13" text-anchor="middle" fill="#17283b">Thể hiện năng lực trí tuệ:</text>
+<text x="387.0" y="108.5" font-size="13" text-anchor="middle" fill="#17283b">học, suy luận, hiểu ngôn ngữ...</text>
+<text x="387.0" y="127.5" font-size="13" text-anchor="middle" fill="#17283b">VD: máy tìm kiếm trên Internet,</text>
+<text x="387.0" y="146.5" font-size="13" text-anchor="middle" fill="#17283b">dịch máy, kiểm tra chính tả,</text>
+<text x="387.0" y="165.5" font-size="13" text-anchor="middle" fill="#17283b">trợ lí ảo, nhận dạng khuôn mặt.</text>
+<text x="260" y="222" font-size="15" text-anchor="middle" fill="#17283b" font-weight="700">Hai loại AI</text>
+<rect x="14" y="236" width="238" height="140" rx="8" fill="#fff4e5" stroke="#f0a35b" stroke-width="1.2"/>
+<text x="133.0" y="271.0" font-size="14" text-anchor="middle" fill="#0b5f5b" font-weight="700">AI hẹp (AI yếu)</text>
+<text x="133.0" y="291.0" font-size="13" text-anchor="middle" fill="#17283b">Làm tốt một nhiệm vụ cụ thể.</text>
+<text x="133.0" y="311.0" font-size="13" text-anchor="middle" fill="#17283b">VD: chơi cờ, nhận dạng khuôn mặt,</text>
+<text x="133.0" y="331.0" font-size="13" text-anchor="middle" fill="#17283b">dịch máy, trợ lí ảo.</text>
+<text x="133.0" y="351.0" font-size="13" text-anchor="middle" fill="#17283b">Hầu hết AI hiện nay là AI hẹp.</text>
+<rect x="268" y="236" width="238" height="140" rx="8" fill="#eef0fb" stroke="#8a94d6" stroke-width="1.2"/>
+<text x="387.0" y="271.0" font-size="14" text-anchor="middle" fill="#0b5f5b" font-weight="700">AI tổng quát (AI mạnh)</text>
+<text x="387.0" y="291.0" font-size="13" text-anchor="middle" fill="#17283b">Có thể tự học, tự thích nghi,</text>
+<text x="387.0" y="311.0" font-size="13" text-anchor="middle" fill="#17283b">làm nhiều loại việc như người.</text>
+<text x="387.0" y="331.0" font-size="13" text-anchor="middle" fill="#17283b">Là mục tiêu lâu dài,</text>
+<text x="387.0" y="351.0" font-size="13" text-anchor="middle" fill="#17283b">hiện nay chưa đạt được.</text>
+<text x="260" y="394" font-size="12" text-anchor="middle" fill="#5b6877">Sơ đồ do trang web tổng hợp từ nội dung SGK.</text>
+</svg>
