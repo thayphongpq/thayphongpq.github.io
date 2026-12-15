@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 16.2. Các thông số của khung: nội dung (width, height), vùng đệm padding, khung viền border, lề khung margin</title>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6877"/></marker></defs>
+<rect x="20" y="34" width="480" height="256" fill="#fff4e5" stroke="#b45309" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="30" y="52" font-size="12" fill="#b45309" font-weight="700">margin – lề khung (ngoài viền)</text>
+<rect x="64" y="66" width="392" height="196" fill="#dcf1ef" stroke="#0b7a75" stroke-width="8"/>
+<text x="470" y="58" font-size="12" fill="#0b7a75" text-anchor="end" font-weight="700">border – khung viền</text>
+<text x="80" y="92" font-size="12" fill="#17283b" font-weight="700">padding – vùng đệm (trong viền)</text>
+<rect x="124" y="108" width="272" height="96" fill="#ffffff" stroke="#5b6877" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="260" y="150" font-size="14" fill="#17283b" text-anchor="middle" font-weight="700">Nội dung (content)</text>
+<text x="260" y="172" font-size="12" fill="#5b6877" text-anchor="middle">văn bản, bảng, biểu mẫu,...</text>
+<line x1="124" y1="222" x2="396" y2="222" stroke="#b42318" stroke-width="1.3" marker-start="url(#m)" marker-end="url(#m)"/>
+<text x="260" y="240" font-size="12" fill="#b42318" text-anchor="middle" font-weight="700">width – chiều rộng</text>
+<line x1="112" y1="108" x2="112" y2="204" stroke="#b42318" stroke-width="1.3" marker-start="url(#m)" marker-end="url(#m)"/>
+<text x="106" y="152" font-size="11.5" fill="#b42318" text-anchor="end">height</text>
+<text x="106" y="166" font-size="11" fill="#b42318" text-anchor="end">chiều</text>
+<text x="106" y="179" font-size="11" fill="#b42318" text-anchor="end">cao</text>
+<text x="260" y="282" font-size="11" fill="#5b6877" text-anchor="middle">Khoảng cách từ nội dung đến viền là padding; từ viền đến phần tử bên ngoài là margin</text>
+</svg>
