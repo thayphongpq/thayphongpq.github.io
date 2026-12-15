@@ -1162,6 +1162,7 @@ const TAI_LIEU = [
   { ten: "Bài 18. Thực hành tổng hợp thiết kế trang web – Bài giảng song ngữ (trình chiếu)", mon: "Tin học", lop: "12", loai: "Bài giảng song ngữ", link: "https://thayphongpq.github.io/bai-giang/tin12-bai18.html", ngay: "2026-12-15" },
   { ten: "Bài 19. Dịch vụ sửa chữa và bảo trì máy tính – Bài giảng song ngữ (trình chiếu)", mon: "Tin học", lop: "12", loai: "Bài giảng song ngữ", link: "https://thayphongpq.github.io/bai-giang/tin12-bai19.html", ngay: "2026-12-15" },
   { ten: "Bài 20. Nhóm nghề quản trị thuộc ngành Công nghệ thông tin – Bài giảng song ngữ (trình chiếu)", mon: "Tin học", lop: "12", loai: "Bài giảng song ngữ", link: "https://thayphongpq.github.io/bai-giang/tin12-bai20.html", ngay: "2026-12-15" },
+  { ten: "Bài 21. Hội thảo hướng nghiệp – Bài giảng song ngữ (trình chiếu)", mon: "Tin học", lop: "12", loai: "Bài giảng song ngữ", link: "https://thayphongpq.github.io/bai-giang/tin12-bai21.html", ngay: "2026-12-15" },
   { ten: "Bài 21. Câu lệnh lặp while – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai21.html", ngay: "2026-11-30" },
   { ten: "Bài 22. Kiểu dữ liệu danh sách – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai22.html", ngay: "2026-11-30" },
   { ten: "Bài 23. Một số lệnh làm việc với dữ liệu danh sách – Tóm tắt và thực hành", mon: "Tin học", lop: "10", loai: "Lý thuyết", link: "https://thayphongpq.github.io/tin-hoc/tin10-bai23.html", ngay: "2026-11-30" },

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 296" width="520" height="296" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+<title>Dàn ý bài trình bày về một ngành nghề có dùng nhân lực CNTT</title>
+<rect width="520" height="296" fill="#fbf8f1"/>
+<text x="260" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#17283b">Dàn ý gợi ý: 6 trang chiếu cho một ngành nghề</text>
+<g stroke="#8a97a3" fill="#fff"><rect x="14" y="42" width="156" height="110" rx="6"/><rect x="182" y="42" width="156" height="110" rx="6"/><rect x="350" y="42" width="156" height="110" rx="6"/><rect x="14" y="170" width="156" height="110" rx="6"/><rect x="182" y="170" width="156" height="110" rx="6"/><rect x="350" y="170" width="156" height="110" rx="6"/></g>
+<g fill="#dcf1ef"><rect x="15" y="43" width="154" height="22" rx="5"/><rect x="183" y="43" width="154" height="22" rx="5"/><rect x="351" y="43" width="154" height="22" rx="5"/><rect x="15" y="171" width="154" height="22" rx="5"/><rect x="183" y="171" width="154" height="22" rx="5"/><rect x="351" y="171" width="154" height="22" rx="5"/></g>
+<g text-anchor="middle" fill="#0b7a75" font-weight="700"><text x="92" y="58">Trang chiếu 1</text><text x="260" y="58">Trang chiếu 2</text><text x="428" y="58">Trang chiếu 3</text><text x="92" y="186">Trang chiếu 4</text><text x="260" y="186">Trang chiếu 5</text><text x="428" y="186">Trang chiếu 6</text></g>
+<g text-anchor="middle" fill="#17283b" font-size="12" font-weight="700"><text x="92" y="92">Giới thiệu</text><text x="260" y="92">Vai trò của CNTT</text><text x="428" y="92">Công việc cụ thể</text><text x="92" y="220">Yêu cầu</text><text x="260" y="220">Học ở đâu?</text><text x="428" y="220">Cơ hội việc làm</text></g>
+<g text-anchor="middle" fill="#5b6877">
+<text x="92" y="114">Tên ngành, lĩnh vực;</text><text x="92" y="132">vì sao em quan tâm</text>
+<text x="260" y="114">CNTT giúp gì</text><text x="260" y="132">cho ngành này?</text>
+<text x="428" y="114">Nhân lực CNTT làm gì,</text><text x="428" y="132">ở vị trí nào?</text>
+<text x="92" y="242">Kiến thức, kĩ năng,</text><text x="92" y="260">phẩm chất cần có</text>
+<text x="260" y="242">Ngành học, trường</text><text x="260" y="260">đào tạo, cách xét tuyển</text>
+<text x="428" y="242">Nhu cầu, nơi làm việc;</text><text x="428" y="260">nguồn tham khảo</text>
+</g>
+<text x="260" y="292" text-anchor="middle" fill="#b45309">Mỗi trang chiếu: một ý chính, ít chữ, có hình minh hoạ và ghi nguồn</text>
+</svg>
