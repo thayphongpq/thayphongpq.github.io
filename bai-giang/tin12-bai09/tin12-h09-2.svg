@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 290" width="520" height="290" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 9.2. Gộp ô bằng rowspan và colspan trong bảng điểm</title>
+<rect width="520" height="290" fill="#fbf8f1"/>
+<text x="260" y="22" font-size="14" fill="#17283b" text-anchor="middle" font-weight="700">Bảng điểm: gộp ô bằng rowspan và colspan</text>
+<rect x="16" y="50" width="76" height="80" rx="0" fill="#dcf1ef" stroke="#0b7a75" stroke-width="1.5"/>
+<text x="54.0" y="86" font-size="12" fill="#17283b" text-anchor="middle" font-weight="700">Họ và tên</text>
+<text x="54.0" y="104" font-size="10.5" fill="#0b7a75" text-anchor="middle" font-family="Consolas, Courier New, monospace">rowspan="2"</text>
+<rect x="92" y="50" width="228" height="40" rx="0" fill="#fff4e5" stroke="#b45309" stroke-width="1.5"/>
+<text x="206.0" y="68" font-size="12" fill="#17283b" text-anchor="middle" font-weight="700">Điểm thi</text>
+<text x="206.0" y="83" font-size="10.5" fill="#b45309" text-anchor="middle" font-family="Consolas, Courier New, monospace">colspan="3"</text>
+<rect x="92" y="90" width="76" height="40" rx="0" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="130.0" y="115" font-size="12" fill="#17283b" text-anchor="middle">Toán</text>
+<rect x="168" y="90" width="76" height="40" rx="0" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="206.0" y="115" font-size="12" fill="#17283b" text-anchor="middle">Vật lí</text>
+<rect x="244" y="90" width="76" height="40" rx="0" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="282.0" y="115" font-size="12" fill="#17283b" text-anchor="middle">Hoá học</text>
+<rect x="16" y="130" width="76" height="40" rx="0" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="54.0" y="155" font-size="11" fill="#333" text-anchor="middle">Nguyễn Văn An</text>
+<rect x="92" y="130" width="76" height="40" rx="0" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="130.0" y="155" font-size="12" fill="#333" text-anchor="middle">8.5</text>
+<rect x="168" y="130" width="76" height="40" rx="0" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="206.0" y="155" font-size="12" fill="#333" text-anchor="middle">7.0</text>
+<rect x="244" y="130" width="76" height="40" rx="0" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="282.0" y="155" font-size="12" fill="#333" text-anchor="middle">9.0</text>
+<text x="16" y="192" font-size="11" fill="#5b6877">Lưới 3 hàng × 4 cột</text>
+<rect x="336" y="50" width="172" height="120" rx="8" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="346" y="70" font-size="12" fill="#17283b" font-weight="700">Số ô phải viết:</text>
+<text x="346" y="92" font-size="12" fill="#222">Hàng 1: 2 ô</text>
+<text x="426" y="92" font-size="11" fill="#5b6877" font-family="Consolas, Courier New, monospace">(th, th)</text>
+<text x="346" y="114" font-size="12" fill="#222">Hàng 2: 3 ô</text>
+<text x="426" y="114" font-size="11" fill="#5b6877" font-family="Consolas, Courier New, monospace">(td × 3)</text>
+<text x="346" y="136" font-size="12" fill="#222">Hàng 3: 4 ô</text>
+<text x="426" y="136" font-size="11" fill="#5b6877" font-family="Consolas, Courier New, monospace">(td × 4)</text>
+<text x="346" y="158" font-size="10.5" fill="#b42318">cột 1 hàng 2 đã bị chiếm</text>
+<rect x="16" y="222" width="492" height="54" rx="8" fill="#eef3f2" stroke="#c9d1d6" stroke-width="1"/>
+<text x="30" y="244" font-size="12" fill="#222">rowspan: ô kéo dài xuống nhiều HÀNG (chiều dọc).  colspan: ô kéo dài</text>
+<text x="30" y="264" font-size="12" fill="#222">sang nhiều CỘT (chiều ngang). Ô đã bị ô gộp chiếm chỗ thì không viết lại.</text>
+</svg>
