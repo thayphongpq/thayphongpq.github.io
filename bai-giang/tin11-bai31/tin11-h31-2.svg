@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 250" width="520" height="250" font-family="Segoe UI, Arial, sans-serif">
+  <title>Lệnh Record trên dải lệnh Home của VideoPad: nút Record (chấm tròn đỏ) có bảng chọn thả xuống gồm Record Video…, Capture Screenshot, Record Screen…, Record Audio…, Record Narration (đang chọn). Bên cạnh là nút Narrate và Video Effects.</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f8fc9"/></marker>
+  </defs>
+  <rect width="520" height="250" fill="#fbf8f1"/>
+  <!-- dải thẻ -->
+  <rect x="20" y="12" width="290" height="24" fill="#2a2d31"/>
+  <rect x="24" y="15" width="56" height="18" fill="#2e8b57"/>
+  <text x="31" y="29" font-size="13" fill="#fff">Menu ▾</text>
+  <rect x="86" y="15" width="52" height="21" fill="#3d4147"/>
+  <text x="95" y="30" font-size="13" fill="#fff" font-weight="700">Home</text>
+  <text x="150" y="30" font-size="13" fill="#c9cfd6">Clips</text>
+  <text x="194" y="30" font-size="13" fill="#c9cfd6">Sequence</text>
+  <!-- thanh nút -->
+  <rect x="20" y="36" width="290" height="52" fill="#3d4147"/>
+  <rect x="26" y="40" width="58" height="44" fill="#4d535a" stroke="#1f8fc9" stroke-width="2"/>
+  <circle cx="50" cy="55" r="9" fill="#d63a2f"/><text x="62" y="60" font-size="13" fill="#fff">▾</text>
+  <text x="31" y="79" font-size="13" fill="#fff">Record</text>
+  <rect x="104" y="47" width="8" height="12" rx="4" fill="#c9cfd6"/><line x1="108" y1="59" x2="108" y2="64" stroke="#c9cfd6" stroke-width="2"/>
+  <circle cx="116" cy="47" r="3" fill="#d63a2f"/><text x="120" y="60" font-size="13" fill="#fff">▾</text>
+  <text x="92" y="79" font-size="13" fill="#fff">Narrate</text>
+  <rect x="176" y="46" width="16" height="14" fill="#6d737a"/>
+  <text x="152" y="79" font-size="13" fill="#868d95">Video Effects</text>
+  <!-- bảng chọn -->
+  <rect x="32" y="88" width="262" height="150" fill="#ffffff" stroke="#7a8591"/>
+  <text x="44" y="110" font-size="13" fill="#17283b">Record Video…</text><text x="282" y="110" font-size="13" fill="#17283b" text-anchor="end">Ctrl+I</text>
+  <line x1="40" y1="120" x2="286" y2="120" stroke="#d5dbe1"/>
+  <text x="44" y="138" font-size="13" fill="#17283b">Capture Screenshot</text><text x="282" y="138" font-size="13" fill="#17283b" text-anchor="end">›</text>
+  <text x="44" y="160" font-size="13" fill="#17283b">Record Screen…</text>
+  <line x1="40" y1="170" x2="286" y2="170" stroke="#d5dbe1"/>
+  <text x="44" y="188" font-size="13" fill="#17283b">Record Audio…</text><text x="282" y="188" font-size="13" fill="#17283b" text-anchor="end">Ctrl+Shift+I</text>
+  <rect x="36" y="200" width="254" height="26" fill="#bfe0f5"/>
+  <text x="44" y="218" font-size="13" fill="#17283b" font-weight="700">Record Narration</text>
+  <!-- chú thích -->
+  <line x1="330" y1="62" x2="88" y2="62" stroke="#1f8fc9" stroke-width="1.6" marker-end="url(#mt)"/>
+  <rect x="330" y="40" width="182" height="42" fill="#fff" stroke="#1f8fc9"/>
+  <text x="338" y="58" font-size="13" fill="#17283b">1. Dải lệnh Home →</text>
+  <text x="338" y="75" font-size="13" fill="#17283b">nháy nút Record</text>
+  <line x1="330" y1="213" x2="294" y2="213" stroke="#1f8fc9" stroke-width="1.6" marker-end="url(#mt)"/>
+  <rect x="330" y="188" width="182" height="50" fill="#fff" stroke="#1f8fc9"/>
+  <text x="338" y="207" font-size="13" fill="#17283b">2. Chọn Record Narration</text>
+  <text x="338" y="226" font-size="13" fill="#17283b">để ghi âm lời thoại</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 370" width="520" height="370" font-family="Segoe UI, Arial, sans-serif">
+  <title>Hộp thoại Record Narration (sơ đồ giản lược). Bên trái: khung xem đoạn phim, thanh thời gian, ba nút: nút tròn đỏ bắt đầu ghi âm lời thoại, nút hai vạch tạm dừng ghi âm, nút vuông kết thúc ghi âm. Bên phải: Devices (Default Sound In); Recording options – Stop recording: At the end of sequence (đang chọn), After duration, Manually (các lựa chọn ghi âm); File – Audio filename: Lời thoại (đặt tên cho tệp âm thanh thoại), Save to; nút Close (đóng hộp thoại) và Help.</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f8fc9"/></marker>
+  </defs>
+  <rect width="520" height="370" fill="#fbf8f1"/>
+  <!-- hộp thoại -->
+  <rect x="110" y="20" width="300" height="340" fill="#2f3237" stroke="#17191c"/>
+  <rect x="110" y="20" width="300" height="22" fill="#1f2226"/>
+  <text x="118" y="36" font-size="13" fill="#e8ecf0">Record Narration</text>
+  <text x="398" y="36" font-size="13" fill="#e8ecf0" text-anchor="end">✕</text>
+  <!-- khung xem -->
+  <rect x="118" y="52" width="140" height="94" fill="#f3e6cf" stroke="#1f8fc9" stroke-width="2"/>
+  <polygon points="120,124 256,124 256,144 120,144" fill="#dcbf93"/>
+  <circle cx="148" cy="96" r="6" fill="#f2c9a0"/><rect x="143" y="102" width="10" height="18" fill="#fff" stroke="#7a8591"/>
+  <circle cx="168" cy="96" r="6" fill="#f2c9a0"/><rect x="163" y="102" width="10" height="18" fill="#c8323a"/>
+  <ellipse cx="220" cy="74" rx="30" ry="14" fill="#3b6fb6"/>
+  <!-- thanh thời gian -->
+  <rect x="118" y="152" width="140" height="10" fill="#1b1d20"/>
+  <rect x="118" y="152" width="40" height="10" fill="#4f6f8f"/>
+  <!-- nút -->
+  <rect x="120" y="170" width="24" height="24" fill="#45494f"/><circle cx="132" cy="182" r="7" fill="#d63a2f"/>
+  <rect x="148" y="170" width="24" height="24" fill="#45494f"/><rect x="155" y="176" width="3.5" height="12" fill="#e8ecf0"/><rect x="162" y="176" width="3.5" height="12" fill="#e8ecf0"/>
+  <rect x="176" y="170" width="24" height="24" fill="#45494f"/><rect x="183" y="177" width="10" height="10" fill="#e8ecf0"/>
+  <rect x="206" y="178" width="50" height="8" fill="#1b1d20"/><rect x="206" y="178" width="22" height="8" fill="#3fbf6f"/>
+  <!-- cột phải -->
+  <text x="268" y="64" font-size="13" fill="#e8ecf0" font-weight="700">Devices</text>
+  <rect x="268" y="70" width="134" height="20" fill="#1b1d20"/>
+  <text x="274" y="85" font-size="13" fill="#e8ecf0">Default Sound In</text>
+  <rect x="266" y="100" width="138" height="110" fill="none" stroke="#1f8fc9" stroke-width="2"/>
+  <text x="272" y="118" font-size="13" fill="#e8ecf0" font-weight="700">Recording options</text>
+  <text x="272" y="136" font-size="13" fill="#c9cfd6">Stop recording:</text>
+  <text x="272" y="154" font-size="13" fill="#e8ecf0">◉ At the end of</text>
+  <text x="290" y="170" font-size="13" fill="#e8ecf0">sequence</text>
+  <text x="272" y="188" font-size="13" fill="#c9cfd6">○ After duration</text>
+  <text x="272" y="205" font-size="13" fill="#c9cfd6">○ Manually</text>
+  <text x="268" y="232" font-size="13" fill="#e8ecf0" font-weight="700">File</text>
+  <text x="268" y="250" font-size="13" fill="#c9cfd6">Audio filename:</text>
+  <rect x="268" y="256" width="134" height="20" fill="#1b1d20" stroke="#1f8fc9" stroke-width="2"/>
+  <text x="274" y="271" font-size="13" fill="#e8ecf0">Lời thoại</text>
+  <text x="268" y="294" font-size="13" fill="#c9cfd6">Save to:</text>
+  <rect x="268" y="300" width="134" height="18" fill="#1b1d20"/>
+  <text x="274" y="314" font-size="13" fill="#c9cfd6">C:\…\Music\</text>
+  <rect x="300" y="328" width="48" height="22" fill="#45494f" stroke="#1f8fc9" stroke-width="2"/><text x="324" y="344" font-size="13" fill="#e8ecf0" text-anchor="middle">Close</text>
+  <rect x="354" y="328" width="48" height="22" fill="#45494f"/><text x="378" y="344" font-size="13" fill="#e8ecf0" text-anchor="middle">Help</text>
+  <!-- chú thích trái -->
+  <rect x="4" y="66" width="98" height="40" fill="#fff" stroke="#1f8fc9"/>
+  <text x="10" y="83" font-size="13" fill="#17283b">Khung xem</text><text x="10" y="99" font-size="13" fill="#17283b">đoạn phim</text>
+  <line x1="102" y1="86" x2="116" y2="86" stroke="#1f8fc9" stroke-width="1.6" marker-end="url(#mt)"/>
+  <rect x="4" y="160" width="98" height="40" fill="#fff" stroke="#1f8fc9"/>
+  <text x="10" y="177" font-size="13" fill="#17283b">Bắt đầu ghi</text><text x="10" y="193" font-size="13" fill="#17283b">âm lời thoại</text>
+  <line x1="102" y1="182" x2="122" y2="182" stroke="#1f8fc9" stroke-width="1.6" marker-end="url(#mt)"/>
+  <rect x="4" y="226" width="98" height="24" fill="#fff" stroke="#1f8fc9"/>
+  <text x="10" y="243" font-size="13" fill="#17283b">Tạm dừng</text>
+  <polyline points="102,238 160,238 160,198" fill="none" stroke="#1f8fc9" stroke-width="1.6" marker-end="url(#mt)"/>
+  <rect x="4" y="270" width="98" height="24" fill="#fff" stroke="#1f8fc9"/>
+  <text x="10" y="287" font-size="13" fill="#17283b">Kết thúc</text>
+  <polyline points="102,282 188,282 188,198" fill="none" stroke="#1f8fc9" stroke-width="1.6" marker-end="url(#mt)"/>
+  <!-- chú thích phải -->
+  <rect x="418" y="134" width="98" height="40" fill="#fff" stroke="#1f8fc9"/>
+  <text x="424" y="151" font-size="13" fill="#17283b">Các lựa chọn</text><text x="424" y="167" font-size="13" fill="#17283b">ghi âm</text>
+  <line x1="418" y1="154" x2="406" y2="154" stroke="#1f8fc9" stroke-width="1.6" marker-end="url(#mt)"/>
+  <rect x="418" y="246" width="98" height="40" fill="#fff" stroke="#1f8fc9"/>
+  <text x="424" y="263" font-size="13" fill="#17283b">Đặt tên tệp</text><text x="424" y="279" font-size="13" fill="#17283b">âm thanh thoại</text>
+  <line x1="418" y1="266" x2="404" y2="266" stroke="#1f8fc9" stroke-width="1.6" marker-end="url(#mt)"/>
+  <rect x="418" y="318" width="98" height="40" fill="#fff" stroke="#1f8fc9"/>
+  <text x="424" y="335" font-size="13" fill="#17283b">Đóng hộp</text><text x="424" y="351" font-size="13" fill="#17283b">thoại</text>
+  <polyline points="418,338 412,338 412,362 324,362 324,352" fill="none" stroke="#1f8fc9" stroke-width="1.6" marker-end="url(#mt)"/>
+</svg>
