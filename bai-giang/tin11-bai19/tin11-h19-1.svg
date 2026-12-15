@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 300" width="520" height="300" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+<title>Minh hoạ: tạo CSDL mymusic trong HeidiSQL</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b42318"/></marker></defs>
+<rect width="520" height="300" fill="#fbf8f1"/>
+<!-- cây CSDL -->
+<rect x="10" y="10" width="140" height="150" fill="#f7fafb" stroke="#8a97a3"/>
+<rect x="12" y="16" width="136" height="20" fill="#cfe8f3"/>
+<g fill="#17283b"><text x="18" y="30">▾ Unnamed</text><text x="30" y="52">▸ information_schema</text><text x="30" y="72">▸ mysql</text><text x="30" y="92">▸ sys</text></g>
+<text x="18" y="150" font-size="11" fill="#5b6877">a) Chuột phải vào phiên</text>
+<!-- menu -->
+<rect x="96" y="30" width="118" height="110" fill="#fff" stroke="#8a97a3"/>
+<g fill="#17283b"><text x="106" y="48">Làm mới</text><text x="106" y="70" font-weight="700">Tạo mới   ▸</text><text x="106" y="92">Xuất SQL…</text><text x="106" y="114">Ngắt kết nối</text></g>
+<rect x="98" y="56" width="114" height="20" fill="none" stroke="#b42318" stroke-width="2"/>
+<rect x="214" y="56" width="110" height="68" fill="#fff" stroke="#8a97a3"/>
+<g fill="#17283b"><text x="224" y="74" font-weight="700">Cơ sở dữ liệu</text><text x="224" y="96">Người dùng</text><text x="224" y="116" fill="#8a97a3">…</text></g>
+<rect x="216" y="60" width="106" height="20" fill="none" stroke="#b42318" stroke-width="2"/>
+<path d="M300,124C320,160 300,170 262,176" fill="none" stroke="#b42318" stroke-width="2" marker-end="url(#m)"/>
+<!-- hộp thoại -->
+<rect x="120" y="170" width="390" height="120" rx="6" fill="#fff" stroke="#8a97a3"/>
+<rect x="120" y="170" width="390" height="22" rx="6" fill="#e7eef0"/>
+<text x="130" y="186" font-weight="700" fill="#17283b">Tạo cơ sở dữ liệu</text>
+<g fill="#17283b"><text x="132" y="214">Tên:</text><text x="132" y="242">Đối chiếu (Collation):</text></g>
+<g fill="#fff" stroke="#9aa8b2"><rect x="270" y="200" width="228" height="20"/><rect x="270" y="228" width="228" height="20"/></g>
+<g fill="#17283b"><text x="276" y="214" font-weight="700">mymusic</text><text x="276" y="242">utf8mb4_general_ci  ▾</text></g>
+<g stroke="#9aa8b2" fill="#eef3f2"><rect x="362" y="258" width="64" height="24" rx="4"/><rect x="434" y="258" width="64" height="24" rx="4"/></g>
+<rect x="362" y="258" width="64" height="24" rx="4" fill="none" stroke="#b42318" stroke-width="2"/>
+<g text-anchor="middle" fill="#17283b"><text x="394" y="274" font-weight="700">OK</text><text x="466" y="274">Huỷ</text></g>
+<text x="132" y="274" font-size="11" fill="#5b6877">b) Nhập tên, chọn bộ mã rồi OK</text>
+</svg>
