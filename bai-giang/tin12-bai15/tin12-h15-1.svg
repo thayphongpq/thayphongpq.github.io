@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" width="520" height="280" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 15.1. Hệ màu HSL: vòng tròn vùng màu Hue từ 0 đến 360 độ, thanh độ bão hoà Saturation và thanh độ sáng Lightness</title>
+<rect width="520" height="280" fill="#fbf8f1"/>
+<text x="260" y="22" font-size="14" fill="#0b7a75" text-anchor="middle" font-weight="700">Hệ màu HSL</text>
+<path d="M140.0 72.0A78 78 0 0 1 160.2 74.7" fill="none" stroke="#ff2000" stroke-width="26"/>
+<path d="M160.2 74.7A78 78 0 0 1 179.0 82.5" fill="none" stroke="#ff6000" stroke-width="26"/>
+<path d="M179.0 82.5A78 78 0 0 1 195.2 94.8" fill="none" stroke="#ff9f00" stroke-width="26"/>
+<path d="M195.2 94.8A78 78 0 0 1 207.5 111.0" fill="none" stroke="#ffdf00" stroke-width="26"/>
+<path d="M207.5 111.0A78 78 0 0 1 215.3 129.8" fill="none" stroke="#dfff00" stroke-width="26"/>
+<path d="M215.3 129.8A78 78 0 0 1 218.0 150.0" fill="none" stroke="#9fff00" stroke-width="26"/>
+<path d="M218.0 150.0A78 78 0 0 1 215.3 170.2" fill="none" stroke="#60ff00" stroke-width="26"/>
+<path d="M215.3 170.2A78 78 0 0 1 207.5 189.0" fill="none" stroke="#20ff00" stroke-width="26"/>
+<path d="M207.5 189.0A78 78 0 0 1 195.2 205.2" fill="none" stroke="#00ff20" stroke-width="26"/>
+<path d="M195.2 205.2A78 78 0 0 1 179.0 217.5" fill="none" stroke="#00ff60" stroke-width="26"/>
+<path d="M179.0 217.5A78 78 0 0 1 160.2 225.3" fill="none" stroke="#00ff9f" stroke-width="26"/>
+<path d="M160.2 225.3A78 78 0 0 1 140.0 228.0" fill="none" stroke="#00ffdf" stroke-width="26"/>
+<path d="M140.0 228.0A78 78 0 0 1 119.8 225.3" fill="none" stroke="#00dfff" stroke-width="26"/>
+<path d="M119.8 225.3A78 78 0 0 1 101.0 217.5" fill="none" stroke="#009fff" stroke-width="26"/>
+<path d="M101.0 217.5A78 78 0 0 1 84.8 205.2" fill="none" stroke="#0060ff" stroke-width="26"/>
+<path d="M84.8 205.2A78 78 0 0 1 72.5 189.0" fill="none" stroke="#0020ff" stroke-width="26"/>
+<path d="M72.5 189.0A78 78 0 0 1 64.7 170.2" fill="none" stroke="#2000ff" stroke-width="26"/>
+<path d="M64.7 170.2A78 78 0 0 1 62.0 150.0" fill="none" stroke="#6000ff" stroke-width="26"/>
+<path d="M62.0 150.0A78 78 0 0 1 64.7 129.8" fill="none" stroke="#9f00ff" stroke-width="26"/>
+<path d="M64.7 129.8A78 78 0 0 1 72.5 111.0" fill="none" stroke="#df00ff" stroke-width="26"/>
+<path d="M72.5 111.0A78 78 0 0 1 84.8 94.8" fill="none" stroke="#ff00df" stroke-width="26"/>
+<path d="M84.8 94.8A78 78 0 0 1 101.0 82.5" fill="none" stroke="#ff009f" stroke-width="26"/>
+<path d="M101.0 82.5A78 78 0 0 1 119.8 74.7" fill="none" stroke="#ff0060" stroke-width="26"/>
+<path d="M119.8 74.7A78 78 0 0 1 140.0 72.0" fill="none" stroke="#ff0020" stroke-width="26"/>
+<text x="140" y="146" font-size="14" fill="#17283b" text-anchor="middle" font-weight="700">Hue</text>
+<text x="140" y="164" font-size="12" fill="#5b6877" text-anchor="middle">0 – 360</text>
+<text x="140.0" y="38.0" font-size="11.5" fill="#17283b" text-anchor="middle" font-weight="700">0</text>
+<text x="140.0" y="52.0" font-size="11" fill="#5b6877" text-anchor="middle">red</text>
+<text x="230.1" y="96.0" font-size="11.5" fill="#17283b" font-weight="700">60</text>
+<text x="230.1" y="110.0" font-size="11" fill="#5b6877">yellow</text>
+<text x="230.1" y="200.0" font-size="11.5" fill="#17283b" font-weight="700">120</text>
+<text x="230.1" y="214.0" font-size="11" fill="#5b6877">lime</text>
+<text x="140.0" y="260.0" font-size="11.5" fill="#17283b" text-anchor="middle" font-weight="700">180</text>
+<text x="140.0" y="274.0" font-size="11" fill="#5b6877" text-anchor="middle">cyan</text>
+<text x="49.9" y="200.0" font-size="11.5" fill="#17283b" text-anchor="end" font-weight="700">240</text>
+<text x="49.9" y="214.0" font-size="11" fill="#5b6877" text-anchor="end">blue</text>
+<text x="49.9" y="96.0" font-size="11.5" fill="#17283b" text-anchor="end" font-weight="700">300</text>
+<text x="49.9" y="110.0" font-size="11" fill="#5b6877" text-anchor="end">magenta</text>
+<text x="296" y="70" font-size="12" fill="#17283b" font-weight="700">Saturation – độ bão hoà</text>
+<rect x="296.0" y="78" width="19.6" height="26" fill="#808080"/>
+<rect x="315.09090909090907" y="78" width="19.6" height="26" fill="#8c7373"/>
+<rect x="334.1818181818182" y="78" width="19.6" height="26" fill="#996666"/>
+<rect x="353.27272727272725" y="78" width="19.6" height="26" fill="#a65959"/>
+<rect x="372.3636363636364" y="78" width="19.6" height="26" fill="#b24d4d"/>
+<rect x="391.45454545454544" y="78" width="19.6" height="26" fill="#bf4040"/>
+<rect x="410.54545454545456" y="78" width="19.6" height="26" fill="#cc3333"/>
+<rect x="429.6363636363636" y="78" width="19.6" height="26" fill="#d92626"/>
+<rect x="448.72727272727275" y="78" width="19.6" height="26" fill="#e61919"/>
+<rect x="467.8181818181818" y="78" width="19.6" height="26" fill="#f20d0d"/>
+<rect x="486.9090909090909" y="78" width="19.6" height="26" fill="#ff0000"/>
+<text x="296" y="120" font-size="11" fill="#5b6877">0%: xám</text>
+<text x="506" y="120" font-size="11" fill="#5b6877" text-anchor="end">100%: màu đậm nhất</text>
+<text x="296" y="160" font-size="12" fill="#17283b" font-weight="700">Lightness – độ sáng</text>
+<rect x="296.0" y="168" width="19.6" height="26" fill="#000000"/>
+<rect x="315.09090909090907" y="168" width="19.6" height="26" fill="#330000"/>
+<rect x="334.1818181818182" y="168" width="19.6" height="26" fill="#660000"/>
+<rect x="353.27272727272725" y="168" width="19.6" height="26" fill="#990000"/>
+<rect x="372.3636363636364" y="168" width="19.6" height="26" fill="#cc0000"/>
+<rect x="391.45454545454544" y="168" width="19.6" height="26" fill="#ff0000"/>
+<rect x="410.54545454545456" y="168" width="19.6" height="26" fill="#ff3333"/>
+<rect x="429.6363636363636" y="168" width="19.6" height="26" fill="#ff6666"/>
+<rect x="448.72727272727275" y="168" width="19.6" height="26" fill="#ff9999"/>
+<rect x="467.8181818181818" y="168" width="19.6" height="26" fill="#ffcccc"/>
+<rect x="486.9090909090909" y="168" width="19.6" height="26" fill="#ffffff" stroke="#d0d0d0" stroke-width="0.5"/>
+<text x="296" y="210" font-size="11" fill="#5b6877">0%: đen</text>
+<text x="401.0" y="210" font-size="11" fill="#5b6877" text-anchor="middle">50%: màu chuẩn</text>
+<text x="506" y="210" font-size="11" fill="#5b6877" text-anchor="end">100%: trắng</text>
+<text x="296" y="246" font-size="12" fill="#b42318" font-family="Consolas, Courier New, monospace">hsl(0, 100%, 50%) = red</text>
+<text x="296" y="266" font-size="12" fill="#0000cc" font-family="Consolas, Courier New, monospace">hsl(240, 100%, 50%) = blue</text>
+</svg>
