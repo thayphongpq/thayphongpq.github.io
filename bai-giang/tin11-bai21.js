@@ -436,7 +436,7 @@ window.BAI_GIANG = {
           { dap: "UPDATE", vt: 0, goiY: { vi: "Câu lệnh sửa dữ liệu đã có.", en: "The statement that changes existing data." } },
           { dap: "SELECT", vt: 1, goiY: { vi: "Từ đầu tiên của câu truy vấn.", en: "The first word of a query." } },
           { dap: "ORDER", vt: 1, goiY: { vi: "… BY: sắp xếp kết quả.", en: "… BY: sorts the result." } },
-          { dap: "LIKE", vt: 2, goiY: { vi: "Phép so khớp theo mẫu.", en: "Pattern matching." } }
+          { dap: "KEY", vt: 2, goiY: { vi: "PRIMARY …: khoá chính, như idNhacsi.", en: "PRIMARY …: like idNhacsi." } }
         ], loiKet: { vi: "QUERY – câu truy vấn: hỏi CSDL bằng SQL.", en: "QUERY – asking the database in SQL." } } }
       ],
       giang: [["Solve the rows to find the keyword.", "Giải các hàng ngang để tìm từ khoá."]]
