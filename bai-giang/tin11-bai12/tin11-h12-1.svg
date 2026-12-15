@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 250" width="520" height="250" font-family="Segoe UI, Arial, sans-serif">
+<title>Minh hoạ: Các thành phần của một hệ cơ sở dữ liệu</title>
+<rect width="520" height="250" fill="#fbf8f1"/>
+<rect x="118" y="16" width="394" height="160" rx="12" fill="#dcf1ef" stroke="#0b7a75" stroke-dasharray="6 4"/>
+<text x="315" y="36" font-size="14" font-weight="700" fill="#0b7a75" text-anchor="middle">HỆ CƠ SỞ DỮ LIỆU</text>
+<!-- người dùng -->
+<circle cx="50" cy="78" r="14" fill="#5b6877"/>
+<path d="M24 124 q26 -40 52 0 z" fill="#5b6877"/>
+<text x="50" y="146" font-size="12.5" fill="#17283b" text-anchor="middle">Người dùng</text>
+<!-- 3 hộp -->
+<g fill="#fff" stroke="#0b7a75" stroke-width="1.5">
+  <rect x="130" y="58" width="112" height="76" rx="8"/>
+  <rect x="262" y="58" width="112" height="76" rx="8"/>
+</g>
+<g font-size="12.5" font-weight="700" fill="#17283b" text-anchor="middle">
+  <text x="186" y="88">Phần mềm</text><text x="186" y="105">ứng dụng</text><text x="186" y="122">CSDL</text>
+  <text x="318" y="96">Hệ QTCSDL</text>
+</g>
+<!-- trụ CSDL -->
+<g fill="#fbe3a0" stroke="#b45309" stroke-width="1.5">
+  <path d="M402 66 v58 a46 12 0 0 0 92 0 v-58"/>
+  <ellipse cx="448" cy="66" rx="46" ry="12"/>
+</g>
+<text x="448" y="104" font-size="13" font-weight="700" fill="#5a3a00" text-anchor="middle">CSDL</text>
+<!-- mũi tên hai chiều -->
+<g stroke="#17283b" stroke-width="2" fill="none">
+  <path d="M82 96 H124"/><path d="M246 96 H256"/><path d="M378 96 H396"/>
+</g>
+<g fill="#17283b">
+  <path d="M126 96 l-8 -5 v10 z"/><path d="M80 96 l8 -5 v10 z"/>
+  <path d="M258 96 l-6 -5 v10 z"/><path d="M244 96 l6 -5 v10 z"/>
+  <path d="M398 96 l-6 -5 v10 z"/><path d="M376 96 l6 -5 v10 z"/>
+</g>
+<g font-size="11.5" fill="#5b6877" text-anchor="middle">
+  <text x="186" y="152">giao diện để người dùng</text><text x="186" y="166">khai thác thông tin</text>
+  <text x="318" y="152">lưu trữ, cập nhật,</text><text x="318" y="166">truy xuất dữ liệu</text>
+  <text x="448" y="152">dữ liệu có liên quan,</text><text x="448" y="166">lưu có tổ chức</text>
+</g>
+<rect x="8" y="190" width="504" height="50" rx="10" fill="#fff" stroke="#e3dccd"/>
+<g font-size="12.5" fill="#17283b">
+  <text x="20" y="211">Người dùng làm việc với phần mềm ứng dụng, phần mềm gửi yêu cầu</text>
+  <text x="20" y="229">cho hệ QTCSDL; hệ QTCSDL đọc, ghi dữ liệu trong CSDL rồi trả kết quả.</text>
+</g>
+</svg>
