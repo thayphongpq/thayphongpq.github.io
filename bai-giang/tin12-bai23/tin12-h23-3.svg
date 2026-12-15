@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210" width="520" height="210" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+<title>Các bước chuẩn bị xây dựng trang web</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b45309"/></marker></defs>
+<rect width="520" height="210" fill="#fbf8f1"/>
+<g fill="#fff" stroke="#0b7a75"><rect x="6" y="14" width="160" height="160" rx="8"/><rect x="180" y="14" width="160" height="160" rx="8"/><rect x="354" y="14" width="160" height="160" rx="8"/></g>
+<g fill="#0b7a75"><rect x="6" y="14" width="160" height="28" rx="8"/><rect x="180" y="14" width="160" height="28" rx="8"/><rect x="354" y="14" width="160" height="28" rx="8"/></g>
+<g fill="#fff" font-weight="700" font-size="12"><text x="14" y="33">1. Định hình ý tưởng</text><text x="188" y="33">2. Xây dựng thiết kế</text><text x="362" y="33">3. Tư liệu, phần mềm</text></g>
+<g fill="#17283b">
+<text x="14" y="62">• Mục đích trang web</text><text x="14" y="80">• Đối tượng sử dụng</text><text x="14" y="98">• Yêu cầu về nội dung</text><text x="14" y="116">• Yêu cầu về hình thức</text>
+<text x="188" y="62">• Dàn ý: các trang</text><text x="188" y="80">  và quan hệ giữa chúng</text><text x="188" y="98">• Bố cục: đầu, thân,</text><text x="188" y="116">  chân trang</text><text x="188" y="134">• Mĩ thuật: phông chữ,</text><text x="188" y="152">  cỡ, kiểu chữ, màu sắc</text>
+<text x="362" y="62">• Chọn phần mềm</text><text x="362" y="80">  (ví dụ Google Sites)</text><text x="362" y="98">• Logo, favicon</text><text x="362" y="116">• Hình nền, hình ảnh</text><text x="362" y="134">• Bài viết, âm thanh</text><text x="362" y="152">• Biểu mẫu tương tác</text>
+</g>
+<g stroke="#b45309" stroke-width="2.5" marker-end="url(#m)"><path d="M167,94H178"/><path d="M341,94H352"/></g>
+<text x="260" y="198" text-anchor="middle" fill="#5b6877">Ví dụ dự án: trang web “Việt Nam – Vẻ đẹp tiềm ẩn”</text>
+</svg>
