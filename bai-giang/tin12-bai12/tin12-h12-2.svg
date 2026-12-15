@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 330" width="520" height="330" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 12.2. Hình dạng các phần tử của biểu mẫu</title>
+<rect width="520" height="330" fill="#fbf8f1"/>
+<text x="260" y="20" font-size="14" fill="#17283b" text-anchor="middle" font-weight="700">Các phần tử của biểu mẫu trên trình duyệt</text>
+<rect x="14" y="36" width="108" height="26" rx="0" fill="#eef3f2" stroke="#c9d1d6" stroke-width="1"/>
+<rect x="128" y="36" width="378" height="26" rx="0" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="53.0" font-size="11" fill="#0b7a75" font-family="Consolas, Courier New, monospace">text</text>
+<rect x="138" y="38.0" width="180" height="22" rx="3" fill="#fff" stroke="#8a959c" stroke-width="1"/>
+<text x="144" y="53.0" font-size="11.5" fill="#222">Nguyễn An</text>
+<rect x="14" y="62" width="108" height="26" rx="0" fill="#eef3f2" stroke="#c9d1d6" stroke-width="1"/>
+<rect x="128" y="62" width="378" height="26" rx="0" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="79.0" font-size="11" fill="#0b7a75" font-family="Consolas, Courier New, monospace">password</text>
+<rect x="138" y="64.0" width="180" height="22" rx="3" fill="#fff" stroke="#8a959c" stroke-width="1"/>
+<circle cx="148" cy="75.0" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="158" cy="75.0" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="168" cy="75.0" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="178" cy="75.0" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="188" cy="75.0" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<circle cx="198" cy="75.0" r="3" fill="#222" stroke="none" stroke-width="1"/>
+<rect x="14" y="88" width="108" height="26" rx="0" fill="#eef3f2" stroke="#c9d1d6" stroke-width="1"/>
+<rect x="128" y="88" width="378" height="26" rx="0" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="105.0" font-size="11" fill="#0b7a75" font-family="Consolas, Courier New, monospace">date</text>
+<rect x="138" y="90.0" width="180" height="22" rx="3" fill="#fff" stroke="#8a959c" stroke-width="1"/>
+<text x="144" y="105.0" font-size="11.5" fill="#222">18/05/2008</text>
+<rect x="296" y="95.0" width="12" height="12" rx="1" fill="#fff" stroke="#555" stroke-width="1"/>
+<line x1="296" y1="99.0" x2="308" y2="99.0" stroke="#555" stroke-width="1"/>
+<rect x="14" y="114" width="108" height="26" rx="0" fill="#eef3f2" stroke="#c9d1d6" stroke-width="1"/>
+<rect x="128" y="114" width="378" height="26" rx="0" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="131.0" font-size="11" fill="#0b7a75" font-family="Consolas, Courier New, monospace">radio</text>
+<circle cx="146" cy="127.0" r="6" fill="#fff" stroke="#555" stroke-width="1"/>
+<circle cx="146" cy="127.0" r="3.2" fill="#1a5fb4" stroke="none" stroke-width="1"/>
+<text x="158" y="131.0" font-size="11.5" fill="#222">Nam</text>
+<circle cx="206" cy="127.0" r="6" fill="#fff" stroke="#555" stroke-width="1"/>
+<text x="218" y="131.0" font-size="11.5" fill="#222">Nữ</text>
+<rect x="14" y="140" width="108" height="26" rx="0" fill="#eef3f2" stroke="#c9d1d6" stroke-width="1"/>
+<rect x="128" y="140" width="378" height="26" rx="0" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="157.0" font-size="11" fill="#0b7a75" font-family="Consolas, Courier New, monospace">checkbox</text>
+<rect x="140" y="147.0" width="12" height="12" rx="2" fill="#1a5fb4" stroke="#555" stroke-width="1"/>
+<path d="M142.5 153.0 l2.5 3 l5 -6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text x="158" y="157.0" font-size="11.5" fill="#222">Cờ vua</text>
+<rect x="226" y="147.0" width="12" height="12" rx="2" fill="#fff" stroke="#555" stroke-width="1"/>
+<text x="244" y="157.0" font-size="11.5" fill="#222">Du lịch</text>
+<rect x="312" y="147.0" width="12" height="12" rx="2" fill="#1a5fb4" stroke="#555" stroke-width="1"/>
+<path d="M314.5 153.0 l2.5 3 l5 -6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text x="330" y="157.0" font-size="11.5" fill="#222">Nấu ăn</text>
+<rect x="14" y="166" width="108" height="26" rx="0" fill="#eef3f2" stroke="#c9d1d6" stroke-width="1"/>
+<rect x="128" y="166" width="378" height="26" rx="0" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="183.0" font-size="11" fill="#0b7a75" font-family="Consolas, Courier New, monospace">file</text>
+<rect x="138" y="168.0" width="76" height="22" rx="4" fill="#e9edf0" stroke="#8a959c" stroke-width="1"/>
+<text x="176.0" y="183.0" font-size="11.5" fill="#17283b" text-anchor="middle">Chọn tệp</text>
+<text x="222" y="183.0" font-size="11.5" fill="#444">Không có tệp nào được chọn</text>
+<rect x="14" y="192" width="108" height="26" rx="0" fill="#eef3f2" stroke="#c9d1d6" stroke-width="1"/>
+<rect x="128" y="192" width="378" height="26" rx="0" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="209.0" font-size="11" fill="#0b7a75" font-family="Consolas, Courier New, monospace">button / submit</text>
+<rect x="138" y="194.0" width="80" height="22" rx="4" fill="#e9edf0" stroke="#8a959c" stroke-width="1"/>
+<text x="178.0" y="209.0" font-size="11.5" fill="#17283b" text-anchor="middle">Lời chào</text>
+<rect x="228" y="194.0" width="70" height="22" rx="4" fill="#e9edf0" stroke="#8a959c" stroke-width="1"/>
+<text x="263.0" y="209.0" font-size="11.5" fill="#17283b" text-anchor="middle">Đăng kí</text>
+<rect x="14" y="218" width="108" height="26" rx="0" fill="#eef3f2" stroke="#c9d1d6" stroke-width="1"/>
+<rect x="128" y="218" width="378" height="26" rx="0" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="235.0" font-size="11" fill="#0b7a75" font-family="Consolas, Courier New, monospace">select</text>
+<rect x="138" y="220.0" width="140" height="22" rx="3" fill="#fff" stroke="#8a959c" stroke-width="1"/>
+<text x="144" y="235.0" font-size="11.5" fill="#222">Bóng đá</text>
+<path d="M260 228.0 l5 6 l5 -6 z" fill="#333"/>
+<rect x="14" y="244" width="108" height="38" rx="0" fill="#eef3f2" stroke="#c9d1d6" stroke-width="1"/>
+<rect x="128" y="244" width="378" height="38" rx="0" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="267.0" font-size="11" fill="#0b7a75" font-family="Consolas, Courier New, monospace">textarea</text>
+<rect x="138" y="248" width="200" height="30" rx="3" fill="#fff" stroke="#8a959c" stroke-width="1"/>
+<text x="144" y="262" font-size="11" fill="#222">123 đường Nguyễn Trãi,</text>
+<text x="144" y="274" font-size="11" fill="#222">phường 1...</text>
+<path d="M332 276 l-6 0 l6 -6 z" fill="#9aa5ad"/>
+<rect x="14" y="282" width="108" height="46" rx="0" fill="#eef3f2" stroke="#c9d1d6" stroke-width="1"/>
+<rect x="128" y="282" width="378" height="46" rx="0" fill="#fff" stroke="#c9d1d6" stroke-width="1"/>
+<text x="22" y="309.0" font-size="11" fill="#0b7a75" font-family="Consolas, Courier New, monospace">fieldset</text>
+<rect x="138" y="294" width="250" height="28" rx="3" fill="#fff" stroke="#8a959c" stroke-width="1"/>
+<rect x="146" y="287" width="112" height="14" rx="0" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="150" y="298" font-size="11.5" fill="#17283b">Thông tin cá nhân</text>
+<text x="150" y="318" font-size="10.5" fill="#5b6877" font-style="italic">(các phần tử của nhóm)</text>
+</svg>
