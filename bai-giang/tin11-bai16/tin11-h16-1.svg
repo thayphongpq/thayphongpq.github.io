@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 322" width="520" height="322" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 16.1. Các công việc chính của nhà quản trị CSDL</title>
+<rect width="520" height="322" fill="#fbf8f1"/>
+<ellipse cx="260" cy="150" rx="88" ry="38" fill="#1f6f78"/>
+<text x="260" y="146" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Nhà quản trị CSDL</text>
+<text x="260" y="166" font-size="12.5" fill="#e3f1f2" text-anchor="middle" font-weight="400">(DBA)</text>
+<rect x="10" y="10" width="160" height="50" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="90" y="31" font-size="12.5" fill="#3b2a00" text-anchor="middle" font-weight="700">Cài đặt, cập nhật</text>
+<text x="90" y="49" font-size="12" fill="#3b2a00" text-anchor="middle" font-weight="400">hệ QTCSDL</text>
+<rect x="350" y="10" width="160" height="50" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="430" y="31" font-size="12.5" fill="#3b2a00" text-anchor="middle" font-weight="700">Tạo lập và điều chỉnh</text>
+<text x="430" y="49" font-size="12" fill="#3b2a00" text-anchor="middle" font-weight="400">CSDL</text>
+<rect x="10" y="236" width="160" height="50" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="90" y="257" font-size="12.5" fill="#3b2a00" text-anchor="middle" font-weight="700">Bảo đảm tài nguyên</text>
+<text x="90" y="275" font-size="12" fill="#3b2a00" text-anchor="middle" font-weight="400">cho khai thác CSDL</text>
+<rect x="350" y="236" width="160" height="50" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="430" y="257" font-size="12.5" fill="#3b2a00" text-anchor="middle" font-weight="700">Bảo đảm an toàn,</text>
+<text x="430" y="275" font-size="12" fill="#3b2a00" text-anchor="middle" font-weight="400">bảo mật</text>
+<rect x="180" y="262" width="160" height="50" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="260" y="283" font-size="12.5" fill="#3b2a00" text-anchor="middle" font-weight="700">Nghiên cứu, tư vấn</text>
+<text x="260" y="301" font-size="12" fill="#3b2a00" text-anchor="middle" font-weight="400">các vấn đề về CSDL</text>
+<line x1="120" y1="60" x2="200" y2="122" stroke="#b26a00" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="400" y1="60" x2="320" y2="122" stroke="#b26a00" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="120" y1="236" x2="200" y2="178" stroke="#b26a00" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="400" y1="236" x2="320" y2="178" stroke="#b26a00" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="260" y1="262" x2="260" y2="188" stroke="#b26a00" stroke-width="2" stroke-dasharray="5 3"/>
+</svg>
