@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 230" width="520" height="230" font-family="Segoe UI, Arial, sans-serif">
+  <title>Thay đổi thời lượng phân cảnh ở chế độ Dòng thời gian: đưa chuột vào cuối phân cảnh (ảnh bãi biển có ô tô và người cầm ván lướt), con trỏ thành mũi tên hai chiều, kéo sang phải; phần kéo dài hiện nền caro; ô nổi bên phải con trỏ ghi Duration: 0:00:02.632</title>
+  <defs>
+    <pattern id="caro" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#fff"/><rect width="8" height="8" fill="#d0d0d0"/><rect x="8" y="8" width="8" height="8" fill="#d0d0d0"/></pattern>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17283b"/></marker>
+    <marker id="mt2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#fff"/></marker>
+  </defs>
+  <rect width="520" height="230" fill="#fbf8f1"/>
+  <rect x="20" y="20" width="480" height="120" fill="#2f343b"/>
+  <!-- phân cảnh ảnh -->
+  <rect x="30" y="30" width="200" height="100" fill="#cfe9f7"/>
+  <rect x="30" y="92" width="200" height="38" fill="#f0d9a0"/>
+  <path d="M30 92 q40 -30 90 -8 q40 -20 110 4 v4 h-200 z" fill="#8fb8a0"/>
+  <rect x="64" y="84" width="74" height="24" rx="6" fill="#a0694b"/><circle cx="80" cy="110" r="7" fill="#333"/><circle cx="124" cy="110" r="7" fill="#333"/>
+  <circle cx="170" cy="70" r="7" fill="#7a4a2a"/><rect x="164" y="77" width="12" height="28" fill="#e0603a"/><rect x="178" y="70" width="8" height="40" rx="4" fill="#f2c14e"/>
+  <!-- phần kéo dài -->
+  <rect x="230" y="30" width="150" height="100" fill="url(#caro)"/>
+  <rect x="30" y="30" width="350" height="100" fill="none" stroke="#ffd34d" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- con trỏ hai chiều -->
+  <line x1="362" y1="74" x2="398" y2="74" stroke="#fff" stroke-width="2.5" marker-start="url(#mt2)" marker-end="url(#mt2)"/>
+  <!-- ô Duration -->
+  <rect x="398" y="92" width="98" height="40" fill="#fff" stroke="#6b7785"/>
+  <text x="406" y="108" font-size="13" fill="#17283b">Duration:</text>
+  <text x="406" y="126" font-size="13" fill="#17283b">0:00:02.632</text>
+  <!-- chú thích -->
+  <line x1="300" y1="164" x2="236" y2="164" stroke="#17283b" stroke-width="1.6" marker-end="url(#mt)"/>
+  <line x1="310" y1="164" x2="374" y2="164" stroke="#17283b" stroke-width="1.6" marker-end="url(#mt)"/>
+  <text x="96" y="168" font-size="13" fill="#17283b">kéo sang trái: giảm</text>
+  <text x="384" y="168" font-size="13" fill="#17283b">sang phải: tăng</text>
+  <text x="20" y="196" font-size="13" fill="#17283b">Đưa chuột vào cuối phân cảnh đến khi con trỏ có hình mũi tên hai chiều,</text>
+  <text x="20" y="216" font-size="13" fill="#17283b">kéo thả đến thời lượng mong muốn; ô <tspan font-weight="700">Duration</tspan> cho biết thời lượng đang đặt.</text>
+</svg>

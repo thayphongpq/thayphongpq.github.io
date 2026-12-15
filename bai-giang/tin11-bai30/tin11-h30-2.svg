@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 380" width="520" height="380" font-family="Segoe UI, Arial, sans-serif">
+  <title>Bảng lệnh chỉnh sửa âm thanh. Phía trên: hộp chọn Storyboard của ngăn tiến trình, chọn Timeline. Phía dưới: ngăn tiến trình ở chế độ Timeline có Video Track 2, Video Track 1, Audio Track 1; nháy nút phải chuột vào đoạn âm thanh trên Audio Track 1, bảng lệnh hiện ra, chọn Fade Out</title>
+  <defs>
+    <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d63a2f"/></marker>
+  </defs>
+  <rect width="520" height="380" fill="#fbf8f1"/>
+  <!-- Bước 1: hộp chọn Storyboard / Timeline -->
+  <text x="14" y="26" font-size="14" font-weight="700" fill="#17283b">Bước 1.</text>
+  <rect x="74" y="10" width="300" height="24" fill="#2b2f36"/>
+  <text x="82" y="27" font-size="13" fill="#e6e6e6">Sequence 1 ✕   Intro ✕   Outro ✕   +</text>
+  <rect x="74" y="34" width="130" height="24" fill="#3a3f47" stroke="#9aa5b1"/>
+  <text x="84" y="51" font-size="13" fill="#e6e6e6">Storyboard  ▾</text>
+  <rect x="210" y="34" width="120" height="44" fill="#fff" stroke="#6b7785"/>
+  <rect x="211" y="35" width="118" height="21" fill="#cfe3f7" stroke="#d63a2f" stroke-width="1.5"/>
+  <text x="222" y="51" font-size="13" font-weight="700" fill="#17283b">Timeline</text>
+  <text x="222" y="72" font-size="13" fill="#17283b">Storyboard</text>
+  <text x="340" y="51" font-size="13" fill="#5c6b7a">← chọn Timeline</text>
+  <!-- Bước 2: ngăn tiến trình chế độ Timeline -->
+  <text x="14" y="108" font-size="14" font-weight="700" fill="#17283b">Bước 2.</text>
+  <rect x="10" y="116" width="250" height="160" fill="#2f343b" stroke="#9aa5b1"/>
+  <rect x="10" y="116" width="250" height="22" fill="#2b2f36"/>
+  <text x="16" y="132" font-size="13" fill="#e6e6e6">Sequence 1 ✕  Intro ✕  Outro ✕</text>
+  <text x="16" y="154" font-size="13" fill="#e6e6e6">Timeline ▾</text>
+  <line x1="10" y1="162" x2="260" y2="162" stroke="#555c66"/>
+  <text x="16" y="180" font-size="13" fill="#8a929c">Video Track 2</text>
+  <line x1="10" y1="188" x2="260" y2="188" stroke="#555c66"/>
+  <text x="16" y="210" font-size="13" fill="#e6e6e6">Video Track 1</text>
+  <rect x="112" y="194" width="40" height="26" fill="#4fc3e8"/><rect x="156" y="194" width="40" height="26" fill="#7fd0b0"/><rect x="200" y="194" width="40" height="26" fill="#f0c36d"/>
+  <line x1="10" y1="226" x2="260" y2="226" stroke="#555c66"/>
+  <text x="16" y="252" font-size="13" fill="#e6e6e6">Audio Track 1</text>
+  <path d="M112 248 l4 -8 l4 14 l4 -18 l4 20 l4 -12 l4 10 l4 -16 l4 18 l4 -10 l4 8 l4 -14 l4 16 l4 -12 l4 10 l4 -8 l4 12 l4 -16 l4 14 l4 -10 l4 8 l4 -12 l4 10 l4 -14 l4 12 l4 -8 l4 6 l4 -10 l4 8 l4 -6 l4 4" fill="none" stroke="#38d1c5" stroke-width="1.5"/>
+  <circle cx="190" cy="248" r="5" fill="#ffd34d" stroke="#d63a2f" stroke-width="1.5"/>
+  <!-- bảng lệnh âm thanh -->
+  <rect x="262" y="96" width="248" height="200" fill="#fff" stroke="#6b7785"/>
+  <rect x="264" y="99" width="244" height="19" fill="#cfe3f7" stroke="#d63a2f" stroke-width="2"/>
+  <g font-size="13" fill="#17283b">
+    <text x="272" y="113" font-weight="700">Fade Out</text>
+    <text x="272" y="132">Cross Fade</text>
+    <text x="272" y="150">Fade Entire Clip</text>
+    <text x="272" y="168">Remove All Fades</text>
+    <text x="272" y="192">Speech to Text</text>
+    <text x="272" y="216">Effects...</text><text x="502" y="216" text-anchor="end">Alt+A</text>
+    <text x="272" y="234" fill="#9aa5b1">Apply Last Used Audio Effect</text><text x="502" y="234" text-anchor="end" fill="#9aa5b1">Alt+E</text>
+    <text x="272" y="252">Reverse Clip</text>
+    <text x="272" y="270">Change Clip Speed...</text>
+    <text x="272" y="290">Properties...</text><text x="502" y="290" text-anchor="end">Alt+Enter</text>
+  </g>
+  <g stroke="#c8ced6"><line x1="268" y1="176" x2="504" y2="176"/><line x1="268" y1="200" x2="504" y2="200"/><line x1="268" y1="276" x2="504" y2="276"/></g>
+  <line x1="196" y1="252" x2="258" y2="112" stroke="#d63a2f" stroke-width="1.6" marker-end="url(#mt)"/>
+  <!-- chú thích -->
+  <rect x="10" y="306" width="500" height="64" rx="6" fill="#fff8d6" stroke="#d6b85a"/>
+  <text x="20" y="326" font-size="13" fill="#17283b"><tspan font-weight="700">1.</tspan> Nháy nút phải chuột vào vị trí bất kì của đoạn âm thanh</text>
+  <text x="34" y="343" font-size="13" fill="#17283b">trong lớp Âm thanh (<tspan font-weight="700">Audio track</tspan>).</text>
+  <text x="20" y="362" font-size="13" fill="#17283b"><tspan font-weight="700">2.</tspan> Chọn <tspan font-weight="700">Fade Out</tspan> trong bảng lệnh hiện ra.</text>
+</svg>
