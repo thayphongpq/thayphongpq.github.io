@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 520 444" width="520" height="444" font-family="Segoe UI, Arial, sans-serif">
+<title>Hình 23.2. Soạn và chạy truy vấn liên kết hai bảng trong thẻ Truy vấn của HeidiSQL (giao diện giản lược)</title>
+<rect width="520" height="444" fill="#fbf8f1"/>
+<!-- cửa sổ -->
+<rect x="6" y="6" width="508" height="432" fill="#fff" stroke="#8a9aa6"/>
+<rect x="6" y="6" width="508" height="24" fill="#2f6f8f"/>
+<text x="16" y="23" font-size="13" font-weight="700" fill="#fff">HeidiSQL – mymusic (giản lược)</text>
+<!-- thanh bảng chọn -->
+<rect x="7" y="30" width="506" height="22" fill="#eef3f6"/>
+<g font-size="12" fill="#1d2b36">
+  <text x="14" y="46">Tập tin</text><text x="66" y="46">Chỉnh sửa</text><text x="134" y="46">Tìm kiếm</text>
+  <text x="198" y="46">Truy vấn</text><text x="258" y="46">Các công cụ</text><text x="336" y="46">Đi đến</text><text x="386" y="46">Trợ giúp</text>
+</g>
+<!-- thanh công cụ: nút chạy -->
+<rect x="7" y="52" width="506" height="28" fill="#f7f9fa"/>
+<rect x="14" y="56" width="22" height="20" rx="3" fill="#fff" stroke="#8a9aa6"/>
+<rect x="42" y="56" width="22" height="20" rx="3" fill="#fff" stroke="#8a9aa6"/>
+<rect x="74" y="55" width="24" height="22" rx="3" fill="#e8f6ec" stroke="#c0392b" stroke-width="2"/>
+<path d="M81,60 L93,66 L81,72 z" fill="#2e9b4f"/>
+<text x="104" y="71" font-size="12" fill="#c0392b" font-weight="700">Thực hiện truy vấn (F9)</text>
+<!-- cây CSDL -->
+<rect x="7" y="80" width="128" height="357" fill="#f7f9fa" stroke="#d5dde3"/>
+<g font-size="12" fill="#1d2b36">
+  <text x="14" y="98">▾ localhost</text>
+  <text x="24" y="118" font-weight="700">▾ mymusic</text>
+  <text x="44" y="138">bannhac</text>
+  <text x="44" y="157">banthuam</text>
+  <text x="44" y="176">casi</text>
+  <text x="44" y="195">nhacsi</text>
+  <text x="44" y="214">theloai</text>
+</g>
+<g><rect x="32" y="129" width="9" height="9" fill="#fff" stroke="#2f6f8f"/><rect x="32" y="148" width="9" height="9" fill="#fff" stroke="#2f6f8f"/><rect x="32" y="167" width="9" height="9" fill="#fff" stroke="#2f6f8f"/><rect x="32" y="186" width="9" height="9" fill="#fff" stroke="#2f6f8f"/><rect x="32" y="205" width="9" height="9" fill="#fff" stroke="#2f6f8f"/></g>
+<!-- các thẻ -->
+<g font-size="12" fill="#1d2b36">
+  <rect x="140" y="84" width="58" height="22" fill="#eef3f6" stroke="#d5dde3"/><text x="148" y="99">Máy chủ</text>
+  <rect x="198" y="84" width="56" height="22" fill="#eef3f6" stroke="#d5dde3"/><text x="206" y="99">CSDL</text>
+  <rect x="254" y="84" width="48" height="22" fill="#eef3f6" stroke="#d5dde3"/><text x="262" y="99">Bảng</text>
+  <rect x="302" y="84" width="60" height="22" fill="#eef3f6" stroke="#d5dde3"/><text x="310" y="99">Dữ liệu</text>
+  <rect x="362" y="82" width="70" height="24" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="370" y="99" font-weight="700" fill="#c0392b">Truy vấn</text>
+</g>
+<!-- ô soạn truy vấn -->
+<rect x="140" y="106" width="368" height="100" fill="#10263a"/>
+<g font-family="Consolas, Courier New, monospace" font-size="12" fill="#e8f1f8">
+  <text x="148" y="126"><tspan fill="#7fc8ff">SELECT</tspan> bannhac.idBannhac, bannhac.tenBannhac,</text>
+  <text x="148" y="144">       nhacsi.tenNhacsi</text>
+  <text x="148" y="162"><tspan fill="#7fc8ff">FROM</tspan> bannhac <tspan fill="#ffd479">INNER JOIN</tspan> nhacsi</text>
+  <text x="148" y="180"><tspan fill="#ffd479">ON</tspan> bannhac.idNhacsi = nhacsi.idNhacsi;</text>
+</g>
+<!-- kết quả -->
+<text x="140" y="226" font-size="12" font-weight="700" fill="#1d2b36">Kết quả #1 (8 dòng)</text>
+<g fill="#eef3f6" stroke="#d5dde3">
+  <rect x="140" y="232" width="80" height="22"/><rect x="220" y="232" width="190" height="22"/><rect x="410" y="232" width="98" height="22"/>
+</g>
+<g font-size="12" font-weight="700" fill="#1d2b36">
+  <text x="146" y="247">idBannhac</text><text x="226" y="247">tenBannhac</text><text x="416" y="247">tenNhacsi</text>
+</g>
+<g fill="none" stroke="#e3e9ed">
+  <path d="M140,276 H508 M140,298 H508 M140,320 H508 M140,342 H508 M140,364 H508 M140,386 H508 M140,408 H508 M140,430 H508"/>
+  <path d="M220,254 V430 M410,254 V430"/>
+</g>
+<g font-size="12" fill="#1d2b36">
+  <text x="180" y="270" text-anchor="end">1</text><text x="226" y="270">Du kích sông Thao</text><text x="416" y="270">Đỗ Nhuận</text>
+  <text x="180" y="292" text-anchor="end">2</text><text x="226" y="292">Trường ca sông Lô</text><text x="416" y="292">Văn Cao</text>
+  <text x="180" y="314" text-anchor="end">3</text><text x="226" y="314">Tình ca</text><text x="416" y="314">Hoàng Việt</text>
+  <text x="180" y="336" text-anchor="end">4</text><text x="226" y="336">Xa khơi</text><text x="416" y="336">Nguyễn Tài Tuệ</text>
+  <text x="180" y="358" text-anchor="end">5</text><text x="226" y="358">Việt Nam quê hương tôi</text><text x="416" y="358">Đỗ Nhuận</text>
+  <text x="180" y="380" text-anchor="end">6</text><text x="226" y="380">Tiến về Hà Nội</text><text x="416" y="380">Văn Cao</text>
+  <text x="180" y="402" text-anchor="end">7</text><text x="226" y="402">Nhạc rừng</text><text x="416" y="402">Hoàng Việt</text>
+  <text x="180" y="424" text-anchor="end">8</text><text x="226" y="424">Tiếng hát giữa rừng Pắc Bó</text><text x="416" y="424">Nguyễn Tài Tuệ</text>
+</g>
+</svg>
