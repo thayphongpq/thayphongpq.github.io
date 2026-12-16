@@ -884,3 +884,794 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, "  ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "path",
+              "/pɑːθ/",
+              "đường (đối tượng đường)"
+            ],
+            [
+              "node",
+              "/nəʊd/",
+              "nút (điểm neo)"
+            ],
+            [
+              "segment",
+              "/ˈseɡmənt/",
+              "đoạn (giữa hai nút)"
+            ],
+            [
+              "control point",
+              "/kənˈtrəʊl pɔɪnt/",
+              "điểm điều khiển"
+            ],
+            [
+              "handle",
+              "/ˈhændl/",
+              "tay nắm"
+            ],
+            [
+              "corner node",
+              "/ˈkɔːnə nəʊd/",
+              "nút góc"
+            ],
+            [
+              "smooth node",
+              "/smuːð nəʊd/",
+              "nút trơn"
+            ],
+            [
+              "font",
+              "/fɒnt/",
+              "phông chữ"
+            ],
+            [
+              "put on path",
+              "/pʊt ɒn pɑːθ/",
+              "đặt chữ theo đường"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "path",
+        "/pɑːθ/",
+        "đường (đối tượng đường)"
+      ],
+      [
+        "node",
+        "/nəʊd/",
+        "nút (điểm neo)"
+      ],
+      [
+        "segment",
+        "/ˈseɡmənt/",
+        "đoạn (giữa hai nút)"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: path.",
+        "Các em nghe và nhắc lại: path."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "3 tiết (135 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Inkscape, ti vi (hoặc máy chiếu); bài giảng song ngữ này.",
+          "en": "A computer with Inkscape installed, TV (or projector); this bilingual slideshow."
+        },
+        {
+          "vi": "Phòng máy cài Inkscape.",
+          "en": "A computer room with Inkscape."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 14 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 14 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), tên nút công cụ Node bằng tiếng Anh, các slide “Follow the steps” và Worksheet 14. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên công cụ.",
+        "en": "Level 2: the word list (slide 3), English Node-tool button names, the “Follow the steps” slides and Worksheet 14. Beginner classes: Level 1 – only the word list and the tool names."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "path",
+          "am": "/pɑːθ/",
+          "nghia": "đường (đối tượng đường)",
+          "cau": "A path is made of nodes and segments."
+        },
+        {
+          "tu": "node",
+          "am": "/nəʊd/",
+          "nghia": "nút (điểm neo)",
+          "cau": "Drag a node to change the shape of the path."
+        },
+        {
+          "tu": "segment",
+          "am": "/ˈseɡmənt/",
+          "nghia": "đoạn (giữa hai nút)",
+          "cau": "A segment can be straight or curved."
+        },
+        {
+          "tu": "control point",
+          "am": "/kənˈtrəʊl pɔɪnt/",
+          "nghia": "điểm điều khiển",
+          "cau": "Drag the control point to bend the curve."
+        },
+        {
+          "tu": "handle",
+          "am": "/ˈhændl/",
+          "nghia": "tay nắm",
+          "cau": "A smooth node has two handles in a straight line."
+        },
+        {
+          "tu": "corner node",
+          "am": "/ˈkɔːnə nəʊd/",
+          "nghia": "nút góc",
+          "cau": "A corner node makes a sharp point."
+        },
+        {
+          "tu": "smooth node",
+          "am": "/smuːð nəʊd/",
+          "nghia": "nút trơn",
+          "cau": "A smooth node makes a soft curve."
+        },
+        {
+          "tu": "font",
+          "am": "/fɒnt/",
+          "nghia": "phông chữ",
+          "cau": "Choose a clear font for the title."
+        },
+        {
+          "tu": "put on path",
+          "am": "/pʊt ɒn pɑːθ/",
+          "nghia": "đặt chữ theo đường",
+          "cau": "Use Text > Put on Path to write around a circle."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Hướng dẫn thao tác",
+              "en": "Giving instructions"
+            },
+            "mau": [
+              "Choose the Pen tool and click to add nodes.",
+              "Double-click to finish the path."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả nút",
+              "en": "Describing nodes"
+            },
+            "mau": [
+              "This is a corner node, so the point is sharp.",
+              "Drag the handle to make the curve smoother."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "So sánh",
+              "en": "Comparing"
+            },
+            "mau": [
+              "A shape object is accurate, but a path is easier to bend.",
+              "The Pencil tool is quicker but less accurate than the Pen tool."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả sản phẩm",
+              "en": "Describing your work"
+            },
+            "mau": [
+              "I drew the leaf with the Pen tool.",
+              "I put the text on a curved path."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi đọc tên nút công cụ Node, làm theo các bước vẽ sóng, đặt chữ quanh hình tròn và mô tả sản phẩm (lá, chuột, cỏ bốn lá, logo).",
+          "en": "Students use English when they read the Node-tool button names, follow the steps to draw a wave and put text around a circle, and describe their work (leaf, mouse, clover, logo)."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Đối tượng hình và đối tượng đường; nút, đoạn, điểm điều khiển; công cụ Pen, Pencil, Calligraphy, Node; chuyển hình thành đường; công cụ Text, định dạng chữ, đặt chữ theo đường.",
+          "en": "Shape and path objects; nodes, segments, control points; Pen, Pencil, Calligraphy and Node tools; Object to Path; the Text tool, text formatting, Put on Path."
+        },
+        "communication": {
+          "vi": "Hướng dẫn thao tác, mô tả nút, so sánh, mô tả sản phẩm.",
+          "en": "Give instructions, describe nodes, compare, describe work."
+        },
+        "cognition": {
+          "vi": "Phân tích đường cong thành nút và đoạn; chọn loại nút phù hợp.",
+          "en": "Break curves into nodes and segments; choose suitable node types."
+        },
+        "culture": {
+          "vi": "Vẽ lại logo để luyện tập, không dùng logo thương hiệu cho mục đích khác; dùng AI có trách nhiệm.",
+          "en": "Redraw logos only for practice, not for other uses; use AI responsibly."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Shape objects are defined by properties; path objects are free-form lines made of nodes and segments.",
+          "A curved segment has end points (nodes) and control points (handles). Corner nodes make sharp points; smooth nodes make soft curves.",
+          "Path tools: the Pen (Bezier) tool for accurate paths, the Pencil tool for freehand lines, the Calligraphy tool for brush strokes. The Node tool edits nodes: insert, delete, join, break, change type; Object to Path turns a shape into a path.",
+          "The Text tool adds text; set font, size, style, alignment, line and letter spacing.",
+          "Text > Put on Path makes text follow a path; Remove from Path puts it back."
+        ],
+        "viDu": {
+          "de": "Write “HAPPY NEW YEAR” around a circle.",
+          "buoc": [
+            "Step 1 – Draw a circle and type the text with the Text tool.",
+            "Step 2 – Select both the text and the circle with the Selector tool (Shift-click).",
+            "Step 3 – Choose Text > Put on Path; then hide or remove the circle's stroke."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which tool do you use to change nodes on a path?",
+            "chon": [
+              "Text tool",
+              "Node tool",
+              "Pencil tool",
+              "Rectangle tool"
+            ],
+            "dung": 1,
+            "dap": "B. Node tool."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "node",
+                "nút"
+              ],
+              [
+                "segment",
+                "đoạn"
+              ],
+              [
+                "handle",
+                "tay nắm"
+              ],
+              [
+                "font",
+                "phông chữ"
+              ]
+            ],
+            "dap": "1 – nút; 2 – đoạn; 3 – tay nắm; 4 – phông chữ."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "A corner node makes a sharp point.",
+                "dung": true
+              },
+              {
+                "en": "You cannot change the nodes of a rectangle, even after Object to Path.",
+                "dung": false
+              },
+              {
+                "en": "Double-click to finish a path with the Pen tool.",
+                "dung": true
+              },
+              {
+                "en": "Text on a path cannot be removed from the path.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: Use Path > Object to ______ to edit a shape's nodes. Use Text > Put on ______ to make text follow a curve.",
+            "dap": "Path; Path."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "How would you draw a leaf with the Pen tool? Write two English sentences.",
+            "dap": "Example: I would click three nodes to make a triangle and double-click to finish. Then I would use the Node tool to make two nodes smooth and drag the handles to bend the edges."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 14 (Làm việc với đối tượng đường và văn bản)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Phân biệt đối tượng hình và đối tượng đường.",
+            "en": "Tells shape objects and path objects apart."
+          },
+          {
+            "vi": "Vẽ và chỉnh sửa đường bằng Pen và Node (thêm, xoá, nối, tách, đổi loại nút).",
+            "en": "Draws and edits paths with the Pen and Node tools (insert, delete, join, break, change node type)."
+          },
+          {
+            "vi": "Thêm, định dạng chữ và đặt chữ theo đường.",
+            "en": "Adds and formats text and puts text on a path."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: path, node, segment, handle, corner / smooth node, font.",
+            "en": "Uses the key words correctly: path, node, segment, handle, corner / smooth node, font."
+          },
+          {
+            "vi": "Mô tả cách vẽ bằng hai câu tiếng Anh.",
+            "en": "Describes how they drew in two English sentences."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết một điểm khác nhau giữa nút góc và nút trơn.",
+            "en": "Write one difference between a corner node and a smooth node."
+          },
+          {
+            "vi": "Kể tên lệnh dùng để viết chữ quanh hình tròn.",
+            "en": "Name the command for writing text around a circle."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, “I love you” và hình tròn",
+          "en": "Warm-up: objectives, key words, crossword, “I love you” and a circle"
+        },
+        "slide": [
+          1,
+          6
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; thấy chữ đi theo đường cong.",
+          "en": "Know the objectives; meet the key words; see text that follows a curve."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; hình khởi động; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; the warm-up picture; the outline."
+        },
+        "sanPham": {
+          "vi": "HS dự đoán cách vẽ hình khởi động.",
+          "en": "Ss guess how the warm-up picture was made."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), hình khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and shows the warm-up picture (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; quan sát, dự đoán.",
+            "en": "Ss solve the crossword, observe and guess.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nêu dự đoán.",
+            "en": "Ss share their guesses.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 6).",
+            "en": "T shows the outline (slide 6).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: đối tượng hình và đối tượng đường",
+          "en": "New knowledge 1: shape objects and path objects"
+        },
+        "slide": [
+          7,
+          16
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Phân biệt đối tượng hình, đường; biết nút, đoạn, điểm điều khiển; dùng Pen, Pencil, Calligraphy.",
+          "en": "Tell shapes and paths apart; know nodes, segments and control points; use the Pen, Pencil and Calligraphy tools."
+        },
+        "noiDung": {
+          "vi": "Đối tượng hình; đối tượng đường; đoạn cong; làm mẫu kéo điểm; ba công cụ vẽ đường; Hoạt động 1; câu hỏi; câu hỏi nhanh 1.",
+          "en": "Shape objects; path objects; curved segments; dragging demo; three path tools; Activity 1; question; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Đường vẽ thử bằng ba công cụ.",
+          "en": "Test paths drawn with the three tools."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 7–13), giao Hoạt động 1 (slide 14).",
+            "en": "T presents and demonstrates (slides 7–13) and sets Activity 1 (slide 14).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thử ba công cụ; so sánh hai hình chữ nhật.",
+            "en": "Ss try the three tools and compare two rectangles.",
+            "noi": [
+              [
+                "Click to add a node; double-click to finish.",
+                "Nhấp để thêm nút; nhấp đúp để kết thúc."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời câu hỏi (slide 15), câu hỏi nhanh 1 (slide 16).",
+            "en": "Ss answer the question (slide 15) and Quick check 1 (slide 16).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: hình chính xác, đường dễ uốn.",
+            "en": "T concludes: shapes are accurate, paths are easy to bend.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: chỉnh sửa nút",
+          "en": "New knowledge 2: editing nodes"
+        },
+        "slide": [
+          17,
+          26
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Vẽ bằng Pen; chỉnh nút góc, nút trơn, tay nắm; thêm, xoá, nối, tách nút; Object to Path.",
+          "en": "Draw with the Pen tool; edit corner and smooth nodes and handles; insert, delete, join and break nodes; Object to Path."
+        },
+        "noiDung": {
+          "vi": "Vẽ bằng Pen; nút và tay nắm; thanh điều khiển Node; làm mẫu; từ vựng nút; câu hỏi; làm theo các bước vẽ sóng.",
+          "en": "Drawing with the Pen; nodes and handles; Node tool controls; demos; Node-button vocabulary; question; follow the steps to draw a wave."
+        },
+        "sanPham": {
+          "vi": "Hình trái tim, đường sóng.",
+          "en": "A heart and a wave."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 18–23).",
+            "en": "T demonstrates (slides 18–23).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS đọc tên nút (slide 24), vẽ sóng theo các bước (slide 26).",
+            "en": "Ss read the button names (slide 24) and draw a wave (slide 26).",
+            "noi": [
+              [
+                "Hover over a button to see its name.",
+                "Rê chuột lên nút để xem tên."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời câu hỏi (slide 25).",
+            "en": "Ss answer the question (slide 25).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt các thao tác nút.",
+            "en": "T sums up the node actions.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: văn bản",
+          "en": "New knowledge 3: text"
+        },
+        "slide": [
+          27,
+          34
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Thêm, định dạng chữ; đặt chữ theo đường.",
+          "en": "Add and format text; put text on a path."
+        },
+        "noiDung": {
+          "vi": "Công cụ Text; thuộc tính chữ; chỉnh kí tự; Put on Path; câu hỏi; câu hỏi nhanh 2; làm theo các bước chữ quanh hình tròn.",
+          "en": "The Text tool; text properties; adjusting characters; Put on Path; question; Quick check 2; follow the steps for text around a circle."
+        },
+        "sanPham": {
+          "vi": "Chữ quanh hình tròn.",
+          "en": "Text around a circle."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 28–31).",
+            "en": "T demonstrates (slides 28–31).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm theo các bước (slide 34).",
+            "en": "Ss follow the steps (slide 34).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời câu hỏi (slide 32), câu hỏi nhanh 2 (slide 33).",
+            "en": "Ss answer the question (slide 32) and Quick check 2 (slide 33).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: Text > Put on Path.",
+            "en": "T concludes: Text > Put on Path.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành và vận dụng: lá, chữ trên đường cong, chuột, cỏ bốn lá, logo",
+          "en": "Practice and application: leaf, text on a curve, mouse, clover, logos"
+        },
+        "slide": [
+          35,
+          45
+        ],
+        "tiet": 3,
+        "mucTieu": {
+          "vi": "Vận dụng đường và chữ để vẽ sản phẩm.",
+          "en": "Apply paths and text to draw."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–2 và làm mẫu; bài tập chuột, cỏ, dưa hấu; vẽ lại logo; AI cho logo và chữ.",
+          "en": "Tasks 1–2 with demos; exercises: mouse, clover, watermelon; redrawing logos; AI for logos and lettering."
+        },
+        "sanPham": {
+          "vi": "Lá, chữ trên đường cong, chuột, cỏ bốn lá, một logo vẽ lại.",
+          "en": "A leaf, text on a curve, a mouse, a clover, a redrawn logo."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 35, 37), bài tập (slide 39), vận dụng (slide 43).",
+            "en": "T sets the tasks (slides 35, 37), exercises (slide 39) and application (slide 43).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS vẽ; xem làm mẫu sau khi thử.",
+            "en": "Ss draw and watch the demos after trying.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS mô tả sản phẩm.",
+            "en": "Ss describe their work.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc logo thương hiệu chỉ để luyện tập, dùng AI có trách nhiệm (slide 45).",
+            "en": "T concludes; brand logos are for practice only; use AI responsibly (slide 45).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          46,
+          50
+        ],
+        "tiet": 3,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 14; chuẩn bị Bài 15.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 14; preparing Lesson 15."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 46–48), chiếu tổng kết (slide 49).",
+            "en": "T runs the games (slides 46–48) and shows the summary (slide 49).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 14, dặn chuẩn bị Bài 15 (slide 50).",
+            "en": "T comments, sets Worksheet 14 and asks Ss to prepare Lesson 15 (slide 50).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

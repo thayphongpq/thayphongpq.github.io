@@ -807,3 +807,794 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "graphic design",
+              "/ˈɡræfɪk dɪˈzaɪn/",
+              "thiết kế đồ hoạ"
+            ],
+            [
+              "bitmap",
+              "/ˈbɪtmæp/",
+              "ảnh điểm ảnh (bitmap)"
+            ],
+            [
+              "pixel",
+              "/ˈpɪksl/",
+              "điểm ảnh"
+            ],
+            [
+              "vector",
+              "/ˈvektə(r)/",
+              "đồ hoạ vectơ"
+            ],
+            [
+              "canvas",
+              "/ˈkænvəs/",
+              "vùng vẽ"
+            ],
+            [
+              "toolbox",
+              "/ˈtuːlbɒks/",
+              "hộp công cụ"
+            ],
+            [
+              "object",
+              "/ˈɒbdʒɪkt/",
+              "đối tượng"
+            ],
+            [
+              "fill",
+              "/fɪl/",
+              "màu tô"
+            ],
+            [
+              "stroke",
+              "/strəʊk/",
+              "đường viền"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "graphic design",
+        "/ˈɡræfɪk dɪˈzaɪn/",
+        "thiết kế đồ hoạ"
+      ],
+      [
+        "bitmap",
+        "/ˈbɪtmæp/",
+        "ảnh điểm ảnh (bitmap)"
+      ],
+      [
+        "pixel",
+        "/ˈpɪksl/",
+        "điểm ảnh"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: graphic design.",
+        "Các em nghe và nhắc lại: graphic design."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Inkscape, ti vi (hoặc máy chiếu); bài giảng song ngữ này.",
+          "en": "A computer with Inkscape installed, TV (or projector); this bilingual slideshow."
+        },
+        {
+          "vi": "Phòng máy cài Inkscape (miễn phí, inkscape.org).",
+          "en": "A computer room with Inkscape (free, inkscape.org)."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 12 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 12 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), tên công cụ và lệnh Inkscape bằng tiếng Anh, thí nghiệm phóng to ảnh và Worksheet 12. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên nút trên màn hình.",
+        "en": "Level 2: the word list (slide 3), English Inkscape tool and command names, the zoom experiment and Worksheet 12. Beginner classes: Level 1 – only the word list and the on-screen button names."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "graphic design",
+          "am": "/ˈɡræfɪk dɪˈzaɪn/",
+          "nghia": "thiết kế đồ hoạ",
+          "cau": "A logo is a product of graphic design."
+        },
+        {
+          "tu": "bitmap",
+          "am": "/ˈbɪtmæp/",
+          "nghia": "ảnh điểm ảnh (bitmap)",
+          "cau": "A photo is a bitmap image made of pixels."
+        },
+        {
+          "tu": "pixel",
+          "am": "/ˈpɪksl/",
+          "nghia": "điểm ảnh",
+          "cau": "When you zoom in a lot, you can see the pixels."
+        },
+        {
+          "tu": "vector",
+          "am": "/ˈvektə(r)/",
+          "nghia": "đồ hoạ vectơ",
+          "cau": "Vector graphics stay sharp when you resize them."
+        },
+        {
+          "tu": "canvas",
+          "am": "/ˈkænvəs/",
+          "nghia": "vùng vẽ",
+          "cau": "Draw your shapes on the canvas."
+        },
+        {
+          "tu": "toolbox",
+          "am": "/ˈtuːlbɒks/",
+          "nghia": "hộp công cụ",
+          "cau": "Choose the Ellipse tool in the toolbox."
+        },
+        {
+          "tu": "object",
+          "am": "/ˈɒbdʒɪkt/",
+          "nghia": "đối tượng",
+          "cau": "Each shape in Inkscape is an object."
+        },
+        {
+          "tu": "fill",
+          "am": "/fɪl/",
+          "nghia": "màu tô",
+          "cau": "Click a colour in the palette to change the fill."
+        },
+        {
+          "tu": "stroke",
+          "am": "/strəʊk/",
+          "nghia": "đường viền",
+          "cau": "Shift-click a colour to change the stroke."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "So sánh",
+              "en": "Comparing"
+            },
+            "mau": [
+              "Vector graphics stay sharp, but bitmap images become blurry.",
+              "A vector file is usually smaller than a bitmap file."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Hướng dẫn thao tác",
+              "en": "Giving instructions"
+            },
+            "mau": [
+              "Choose the Rectangle tool and drag on the canvas.",
+              "Click a colour to fill the shape."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả vị trí lớp",
+              "en": "Describing layers"
+            },
+            "mau": [
+              "The star is in front of the rectangle.",
+              "Lower the rectangle to the bottom."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả sản phẩm",
+              "en": "Describing your work"
+            },
+            "mau": [
+              "I drew a flower with five ellipses.",
+              "The flag has a red background and a yellow star."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi đặt tên công cụ, khi đọc lệnh làm bài thực hành và khi mô tả sản phẩm vẽ (hoa, cờ, con vật) trước lớp.",
+          "en": "Students use English when they name tools, read the practice instructions and describe their drawings (flower, flags, animals) to the class."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Thiết kế đồ hoạ; ảnh bitmap và đồ hoạ vectơ; phần mềm Inkscape: cài đặt, giao diện, tạo, chọn, tô màu, lưu đối tượng; lớp trên/dưới.",
+          "en": "Graphic design; bitmap and vector graphics; Inkscape: installing, the window, creating, selecting, colouring and saving objects; layers."
+        },
+        "communication": {
+          "vi": "So sánh, hướng dẫn thao tác, mô tả vị trí lớp, mô tả sản phẩm.",
+          "en": "Compare, give instructions, describe layers, describe work."
+        },
+        "cognition": {
+          "vi": "Phân biệt hai loại đồ hoạ qua thí nghiệm phóng to; lập kế hoạch vẽ bằng hình cơ bản.",
+          "en": "Tell the two kinds of graphics apart by zooming; plan drawings from basic shapes."
+        },
+        "culture": {
+          "vi": "Vẽ cờ đúng tỉ lệ, đúng màu; dùng phần mềm miễn phí có giấy phép.",
+          "en": "Draw flags with the right ratio and colours; use free, licensed software."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Graphic design creates visual messages such as logos, posters and banners.",
+          "Bitmap images are made of pixels and become blurry when enlarged; vector graphics are made of mathematical shapes and stay sharp at any size.",
+          "Inkscape is free vector graphics software. Its window has a menu bar, toolbox, tool controls bar, canvas, colour palette and status bar.",
+          "Each shape is an object with a fill and a stroke. Objects drawn later are on top; use Raise / Lower to change the order.",
+          "Save drawings as .svg files; complex pictures are built from simple shapes."
+        ],
+        "viDu": {
+          "de": "Draw the national flag of Viet Nam in Inkscape.",
+          "buoc": [
+            "Step 1 – Draw a rectangle with ratio 3 : 2 and fill it red.",
+            "Step 2 – Choose the Star tool, set 5 corners and spoke ratio about 0.38, draw a star and fill it yellow with no stroke.",
+            "Step 3 – Move the star to the centre; save the file as co-viet-nam.svg."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which kind of image stays sharp when you enlarge it?",
+            "chon": [
+              "a photo",
+              "a bitmap image",
+              "a vector graphic",
+              "a screenshot"
+            ],
+            "dung": 2,
+            "dap": "C. a vector graphic."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "canvas",
+                "vùng vẽ"
+              ],
+              [
+                "toolbox",
+                "hộp công cụ"
+              ],
+              [
+                "fill",
+                "màu tô"
+              ],
+              [
+                "stroke",
+                "đường viền"
+              ]
+            ],
+            "dap": "1 – vùng vẽ; 2 – hộp công cụ; 3 – màu tô; 4 – đường viền."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "A bitmap image is made of pixels.",
+                "dung": true
+              },
+              {
+                "en": "Inkscape is expensive software.",
+                "dung": false
+              },
+              {
+                "en": "An object drawn later is on top of earlier objects.",
+                "dung": true
+              },
+              {
+                "en": "Inkscape saves drawings as .docx files.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: Click a colour to change the ______; Shift-click a colour to change the ______.",
+            "dap": "fill; stroke."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "A school wants a logo that can be printed on a pen and on a big banner. Which kind of graphics should it use? Why? Write two English sentences.",
+            "dap": "Example: It should use vector graphics. Vector graphics stay sharp at any size, so the logo looks good on a pen and on a banner."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 12 (Phần mềm thiết kế đồ hoạ)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Phân biệt được ảnh bitmap và đồ hoạ vectơ.",
+            "en": "Tells bitmap images and vector graphics apart."
+          },
+          {
+            "vi": "Nêu được các thành phần giao diện Inkscape.",
+            "en": "Names the parts of the Inkscape window."
+          },
+          {
+            "vi": "Tạo, chọn, tô màu, sắp lớp, lưu được đối tượng; vẽ được hoa và cờ.",
+            "en": "Creates, selects, colours, orders and saves objects; draws a flower and a flag."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: bitmap, vector, pixel, canvas, fill, stroke.",
+            "en": "Uses the key words correctly: bitmap, vector, pixel, canvas, fill, stroke."
+          },
+          {
+            "vi": "Mô tả được sản phẩm vẽ bằng hai câu tiếng Anh.",
+            "en": "Describes a drawing in two English sentences."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết một điểm khác nhau giữa ảnh bitmap và đồ hoạ vectơ.",
+            "en": "Write one difference between bitmap and vector graphics."
+          },
+          {
+            "vi": "Kể tên hai thành phần của cửa sổ Inkscape bằng tiếng Anh.",
+            "en": "Name two parts of the Inkscape window in English."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, ảnh chụp và hình vẽ",
+          "en": "Warm-up: objectives, key words, crossword, a photo and a drawing"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; nhận ra khác biệt khi phóng to ảnh.",
+          "en": "Know the objectives; meet the key words; notice what happens when images are enlarged."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; so sánh ảnh chụp và hình vẽ máy tính.",
+          "en": "Objectives; the 9-word list; the crossword; comparing a photo and a computer drawing."
+        },
+        "sanPham": {
+          "vi": "HS nói được ảnh nào bị mờ khi phóng to.",
+          "en": "Ss say which image becomes blurry when zoomed in."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), chiếu hai ảnh (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and shows two images (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; quan sát và dự đoán.",
+            "en": "Ss solve the crossword, observe and predict.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời: “The photo becomes blurry.”",
+            "en": "Ss answer: “The photo becomes blurry.”",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV dẫn vào bài: có hai loại đồ hoạ.",
+            "en": "T leads in: there are two kinds of graphics.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: thiết kế đồ hoạ, bitmap và vectơ",
+          "en": "New knowledge 1: graphic design, bitmap and vector"
+        },
+        "slide": [
+          6,
+          10
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nêu khái niệm thiết kế đồ hoạ; phân biệt bitmap và vectơ.",
+          "en": "Explain graphic design; tell bitmap and vector apart."
+        },
+        "noiDung": {
+          "vi": "Thiết kế đồ hoạ; hai loại đồ hoạ; bảng so sánh; thí nghiệm logo AI; câu hỏi nhanh.",
+          "en": "Graphic design; two kinds of graphics; the comparison table; the AI-logo experiment; quick check."
+        },
+        "sanPham": {
+          "vi": "Bảng so sánh; kết luận thí nghiệm.",
+          "en": "The comparison table; the experiment's conclusion."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 6–8, giao thí nghiệm (slide 9).",
+            "en": "T presents slides 6–8 and sets the experiment (slide 9).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS phóng to ảnh logo AI, quan sát mép hình.",
+            "en": "Ss zoom in on the AI logo and look at the edges.",
+            "noi": [
+              [
+                "Zoom in and look at the edges.",
+                "Phóng to và quan sát mép hình."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS kết luận loại ảnh; làm câu hỏi nhanh (slide 10).",
+            "en": "Ss decide the image type and do the quick check (slide 10).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: logo nên vẽ bằng đồ hoạ vectơ.",
+            "en": "T concludes: logos should be vector graphics.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: phần mềm Inkscape",
+          "en": "New knowledge 2: Inkscape"
+        },
+        "slide": [
+          11,
+          14
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Biết tải, cài Inkscape; nêu thành phần giao diện.",
+          "en": "Know how to download and install Inkscape; name the parts of the window."
+        },
+        "noiDung": {
+          "vi": "Phần mềm đồ hoạ; tải và cài Inkscape; cửa sổ Inkscape; câu hỏi nhanh.",
+          "en": "Graphics software; downloading and installing Inkscape; the Inkscape window; quick check."
+        },
+        "sanPham": {
+          "vi": "HS chỉ đúng thành phần giao diện.",
+          "en": "Ss point to the parts of the window."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 11–13, mở Inkscape trên máy GV.",
+            "en": "T presents slides 11–13 and opens Inkscape.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS mở Inkscape, tìm từng thành phần.",
+            "en": "Ss open Inkscape and find each part.",
+            "noi": [
+              [
+                "Where is the toolbox?",
+                "Hộp công cụ ở đâu?"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS chỉ và gọi tên; làm câu hỏi nhanh (slide 14).",
+            "en": "Ss point and name the parts and do the quick check (slide 14).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: chỉ tải Inkscape từ trang chính thức inkscape.org.",
+            "en": "T concludes: download Inkscape only from inkscape.org.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: đối tượng đồ hoạ",
+          "en": "New knowledge 3: graphic objects"
+        },
+        "slide": [
+          15,
+          18
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Tạo, chọn, tô màu, sắp lớp và lưu đối tượng.",
+          "en": "Create, select, colour, order and save objects."
+        },
+        "noiDung": {
+          "vi": "Lớp trên/dưới; tạo tệp và thêm đối tượng; chọn, tô màu, lưu; câu hỏi nhanh.",
+          "en": "On top and below; new files and adding objects; selecting, colouring and saving; quick check."
+        },
+        "sanPham": {
+          "vi": "Tệp .svg có vài hình đã tô màu.",
+          "en": "An .svg file with some coloured shapes."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 15–17).",
+            "en": "T demonstrates (slides 15–17).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm theo trên máy.",
+            "en": "Ss follow on their computers.",
+            "noi": [
+              [
+                "Click to fill, Shift-click to stroke.",
+                "Nhấp để tô màu, Shift-nhấp để tô viền."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh (slide 18).",
+            "en": "Ss do the quick check (slide 18).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt thao tác cơ bản.",
+            "en": "T sums up the basic actions.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành và vận dụng: vẽ hoa, cờ, con vật",
+          "en": "Practice and application: flowers, flags, animals"
+        },
+        "slide": [
+          19,
+          24
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Vẽ hình bằng hình cơ bản; vẽ cờ đúng tỉ lệ, màu.",
+          "en": "Draw with basic shapes; draw flags with the right ratio and colours."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1: vẽ hoa; nhiệm vụ 2: vẽ cờ Việt Nam; bài tập; vẽ cờ các nước; cờ Thái Lan; vẽ con vật.",
+          "en": "Task 1: a flower; Task 2: the Vietnamese flag; exercises; national flags; the Thai flag; animals."
+        },
+        "sanPham": {
+          "vi": "Hình hoa, cờ Việt Nam; cờ một nước khác.",
+          "en": "A flower, the Vietnamese flag; another country's flag."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 19–20), bài tập và vận dụng (slide 21–24).",
+            "en": "T sets the tasks (slides 19–20), the exercises and the application (slides 21–24).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS vẽ trên máy; GV đi hỗ trợ.",
+            "en": "Ss draw on their computers; T helps around the room.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS mô tả sản phẩm: “I drew …”.",
+            "en": "Ss describe their work: “I drew …”.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét sản phẩm, nhắc tôn trọng tỉ lệ và màu cờ.",
+            "en": "T comments on the drawings and stresses correct flag ratios and colours.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          25,
+          27
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Đúng/Sai; ý chính và bài về nhà; Worksheet 12.",
+          "en": "Matching, true/false; key points and homework; Worksheet 12."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 25–26), chiếu ý chính (slide 27).",
+            "en": "T runs the games (slides 25–26) and shows the key points (slide 27).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 12, dặn chuẩn bị Bài 13.",
+            "en": "T comments, sets Worksheet 12 and asks Ss to prepare Lesson 13.",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

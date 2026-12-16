@@ -708,3 +708,794 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, "  ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "resource",
+              "/rɪˈsɔːs/",
+              "tài nguyên"
+            ],
+            [
+              "translate",
+              "/trænzˈleɪt/",
+              "dịch"
+            ],
+            [
+              "source language",
+              "/sɔːs ˈlæŋɡwɪdʒ/",
+              "ngôn ngữ nguồn"
+            ],
+            [
+              "target language",
+              "/ˈtɑːɡɪt ˈlæŋɡwɪdʒ/",
+              "ngôn ngữ đích"
+            ],
+            [
+              "voice input",
+              "/vɔɪs ˈɪnpʊt/",
+              "nhập bằng giọng nói"
+            ],
+            [
+              "open learning resource",
+              "/ˈəʊpən ˈlɜːnɪŋ rɪˈsɔːs/",
+              "học liệu mở"
+            ],
+            [
+              "download",
+              "/ˌdaʊnˈləʊd/",
+              "tải về"
+            ],
+            [
+              "search engine",
+              "/sɜːtʃ ˈendʒɪn/",
+              "máy tìm kiếm"
+            ],
+            [
+              "check",
+              "/tʃek/",
+              "kiểm tra (đối chiếu)"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "resource",
+        "/rɪˈsɔːs/",
+        "tài nguyên"
+      ],
+      [
+        "translate",
+        "/trænzˈleɪt/",
+        "dịch"
+      ],
+      [
+        "source language",
+        "/sɔːs ˈlæŋɡwɪdʒ/",
+        "ngôn ngữ nguồn"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: resource.",
+        "Các em nghe và nhắc lại: resource."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết thực hành (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính nối Internet, ti vi (hoặc máy chiếu); bài giảng song ngữ này.",
+          "en": "A computer with Internet, TV (or projector); this bilingual slideshow."
+        },
+        {
+          "vi": "Phòng máy nối Internet, có loa hoặc tai nghe.",
+          "en": "A computer room with Internet and speakers or headphones."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 10 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 10 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lệnh thao tác tiếng Anh, luyện nói câu lớp học bằng Google Translate và Worksheet 10. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và các nút trên màn hình.",
+        "en": "Level 2: the word list (slide 3), English instructions, classroom-English speaking practice with Google Translate and Worksheet 10. Beginner classes: Level 1 – only the word list and the on-screen buttons."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "resource",
+          "am": "/rɪˈsɔːs/",
+          "nghia": "tài nguyên",
+          "cau": "The Internet is a huge learning resource."
+        },
+        {
+          "tu": "translate",
+          "am": "/trænzˈleɪt/",
+          "nghia": "dịch",
+          "cau": "Google Translate can translate a whole document."
+        },
+        {
+          "tu": "source language",
+          "am": "/sɔːs ˈlæŋɡwɪdʒ/",
+          "nghia": "ngôn ngữ nguồn",
+          "cau": "Choose Vietnamese as the source language."
+        },
+        {
+          "tu": "target language",
+          "am": "/ˈtɑːɡɪt ˈlæŋɡwɪdʒ/",
+          "nghia": "ngôn ngữ đích",
+          "cau": "English is the target language."
+        },
+        {
+          "tu": "voice input",
+          "am": "/vɔɪs ˈɪnpʊt/",
+          "nghia": "nhập bằng giọng nói",
+          "cau": "Click the microphone to use voice input."
+        },
+        {
+          "tu": "open learning resource",
+          "am": "/ˈəʊpən ˈlɜːnɪŋ rɪˈsɔːs/",
+          "nghia": "học liệu mở",
+          "cau": "An open learning resource is free for everyone."
+        },
+        {
+          "tu": "download",
+          "am": "/ˌdaʊnˈləʊd/",
+          "nghia": "tải về",
+          "cau": "Only download files from trusted websites."
+        },
+        {
+          "tu": "search engine",
+          "am": "/sɜːtʃ ˈendʒɪn/",
+          "nghia": "máy tìm kiếm",
+          "cau": "A search engine helps us find information quickly."
+        },
+        {
+          "tu": "check",
+          "am": "/tʃek/",
+          "nghia": "kiểm tra (đối chiếu)",
+          "cau": "Always check AI answers with the textbook."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Hướng dẫn thao tác",
+              "en": "Giving instructions"
+            },
+            "mau": [
+              "Open translate.google.com and choose the languages.",
+              "Click the speaker icon to hear the translation."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Hỏi cách nói",
+              "en": "Asking how to say something"
+            },
+            "mau": [
+              "How do you say “nộp bài” in English?",
+              "Can you repeat that, please?"
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nhận xét bản dịch",
+              "en": "Commenting on a translation"
+            },
+            "mau": [
+              "The translation is correct / not quite right.",
+              "This word has another meaning here."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Khuyên dùng an toàn",
+              "en": "Giving safety advice"
+            },
+            "mau": [
+              "You should download only from trusted websites.",
+              "You should check the source of the information."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng Google Translate để luyện phát âm câu tiếng Anh trong lớp học, đọc lệnh tiếng Anh khi thao tác và nói kết quả tìm học liệu bằng tiếng Anh.",
+          "en": "Students use Google Translate to practise classroom English, read English instructions while working and report what learning materials they found in English."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Dịch văn bản, giọng nói, tệp bằng Google Translate; tìm và xem học liệu mở; tìm kiếm thông minh, tải về an toàn; dùng AI có kiểm chứng.",
+          "en": "Translating text, voice and files with Google Translate; finding and viewing open learning resources; smart searching, safe downloading; using AI with checking."
+        },
+        "communication": {
+          "vi": "Hướng dẫn thao tác, hỏi cách nói, nhận xét bản dịch, khuyên dùng an toàn.",
+          "en": "Give instructions, ask how to say things, comment on translations, give safety advice."
+        },
+        "cognition": {
+          "vi": "Đánh giá độ chính xác của bản dịch; chọn từ khoá tìm kiếm; đối chiếu nguồn.",
+          "en": "Judge translation quality; choose search keywords; compare sources."
+        },
+        "culture": {
+          "vi": "Dùng Internet để tự học suốt đời; tôn trọng bản quyền học liệu.",
+          "en": "Use the Internet for lifelong self-study; respect the copyright of materials."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Google Translate (translate.google.com) translates text, voice and documents between many languages: choose the source and target languages, type or speak, then copy the result.",
+          "The speaker icon reads the translation aloud – useful for pronunciation practice.",
+          "Open learning resources are free materials on the Internet (e.g. igiaoduc.vn, hanhtrangso.nxbgd.vn) organised by grade and subject.",
+          "Search smartly: use clear keywords and quotation marks; download only from trusted websites.",
+          "AI tools can translate and explain, but always check the answer with reliable sources."
+        ],
+        "viDu": {
+          "de": "Translate the sentence “Hôm nay chúng ta học về Internet” into English and listen to it.",
+          "buoc": [
+            "Step 1 – Open translate.google.com; choose Vietnamese → English.",
+            "Step 2 – Type the sentence in the left box; the translation appears on the right.",
+            "Step 3 – Click the speaker icon and repeat: “Today we learn about the Internet.”"
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "In Google Translate, the language you translate INTO is the …",
+            "chon": [
+              "source language",
+              "target language",
+              "default language",
+              "keyboard language"
+            ],
+            "dung": 1,
+            "dap": "B. target language."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each icon or word with its meaning.",
+            "cap": [
+              [
+                "microphone",
+                "nhập bằng giọng nói"
+              ],
+              [
+                "speaker icon",
+                "nghe đọc bản dịch"
+              ],
+              [
+                "swap",
+                "đổi chiều ngôn ngữ"
+              ],
+              [
+                "download",
+                "tải về"
+              ]
+            ],
+            "dap": "1 – nhập bằng giọng nói; 2 – nghe đọc bản dịch; 3 – đổi chiều ngôn ngữ; 4 – tải về."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "Google Translate can translate a Word file.",
+                "dung": true
+              },
+              {
+                "en": "Machine translation is always 100% correct.",
+                "dung": false
+              },
+              {
+                "en": "Open learning resources are usually free.",
+                "dung": true
+              },
+              {
+                "en": "It is safe to download files from any website.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: Choose the ______ language and the ______ language, then type your text.",
+            "dap": "source; target."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Why should you check an AI answer before using it? Write two English sentences.",
+            "dap": "Example: AI can make mistakes or invent facts. I should check the answer with the textbook or a trusted website."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 10 (Thực hành khai thác tài nguyên trên Internet)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Dịch được văn bản, giọng nói, tệp bằng Google Translate.",
+            "en": "Translates text, voice and files with Google Translate."
+          },
+          {
+            "vi": "Tìm và xem được một học liệu mở theo khối lớp, môn học.",
+            "en": "Finds and views an open learning resource by grade and subject."
+          },
+          {
+            "vi": "Biết tìm kiếm thông minh, tải về an toàn, kiểm chứng thông tin.",
+            "en": "Searches smartly, downloads safely and checks information."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: translate, source / target language, resource, download.",
+            "en": "Uses the key words correctly: translate, source / target language, resource, download."
+          },
+          {
+            "vi": "Đọc to được ít nhất ba câu tiếng Anh trong lớp học sau khi nghe Google Translate.",
+            "en": "Reads aloud at least three classroom-English sentences after listening to Google Translate."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết một câu tiếng Anh em đã dịch và nghe hôm nay.",
+            "en": "Write one English sentence you translated and listened to today."
+          },
+          {
+            "vi": "Nêu một lời khuyên khi tải tệp từ Internet.",
+            "en": "Give one piece of advice for downloading files from the Internet."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ bí mật",
+          "en": "Warm-up: objectives, key words, secret crossword"
+        },
+        "slide": [
+          1,
+          4
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ bí mật.",
+          "en": "Objectives; the 9-word list; the secret crossword."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được từ khoá.",
+          "en": "Ss read the words and find the keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), tổ chức ô chữ (slide 4).",
+            "en": "T introduces the objectives, models the words (slides 1–3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; các đội giải ô chữ.",
+            "en": "Ss repeat the words; teams solve the crossword.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt và giới thiệu nhiệm vụ 1.",
+            "en": "T sums up and introduces Task 1.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Nhiệm vụ 1: dịch bằng Google Translate",
+          "en": "Task 1: translating with Google Translate"
+        },
+        "slide": [
+          5,
+          14
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Dịch văn bản, giọng nói, tệp; nghe phát âm; sao chép kết quả.",
+          "en": "Translate text, voice and files; listen to pronunciation; copy results."
+        },
+        "noiDung": {
+          "vi": "Các bước mở, chọn ngôn ngữ, gõ, nói, dịch tệp, sao chép; câu hỏi nhanh 1; luyện nói câu lớp học.",
+          "en": "Steps to open, choose languages, type, speak, translate files and copy; Quick check 1; classroom-English speaking practice."
+        },
+        "sanPham": {
+          "vi": "Câu dịch và phần đọc to của HS.",
+          "en": "Ss' translations and read-aloud sentences."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu từng bước (slide 5–11).",
+            "en": "T demonstrates step by step (slides 5–11).",
+            "noi": [
+              [
+                "First, open translate.google.com.",
+                "Trước hết, mở translate.google.com."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm theo trên máy; luyện nói theo cặp (slide 14).",
+            "en": "Ss follow on their computers and practise speaking in pairs (slide 14).",
+            "noi": [
+              [
+                "Take turns: one types, one reads aloud.",
+                "Thay phiên: một bạn gõ, một bạn đọc to."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 12–13); vài cặp đọc câu trước lớp.",
+            "en": "Ss do Quick check 1 (slides 12–13); some pairs read sentences to the class.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: bản dịch máy cần kiểm tra lại.",
+            "en": "T concludes: machine translations need checking.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Nhiệm vụ 2: khai thác học liệu mở",
+          "en": "Task 2: using open learning resources"
+        },
+        "slide": [
+          15,
+          20
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Tìm và xem học liệu mở theo lớp, môn.",
+          "en": "Find and view open learning resources by grade and subject."
+        },
+        "noiDung": {
+          "vi": "Trang chủ, cây thư mục, chọn khối lớp và môn, xem bài; câu hỏi nhanh 2.",
+          "en": "Home page, folder tree, choosing grade and subject, viewing a lesson; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Tên một học liệu HS tìm được.",
+          "en": "The title of a material each student found."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 15–19).",
+            "en": "T demonstrates (slides 15–19).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS tìm học liệu Tin học 10 trên máy.",
+            "en": "Ss find an Informatics 10 material on their computers.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nói: “I found … for Grade 10.”; làm câu hỏi nhanh 2 (slide 20).",
+            "en": "Ss say “I found … for Grade 10.” and do Quick check 2 (slide 20).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt cách tự học bằng học liệu mở.",
+            "en": "T sums up how to self-study with open resources.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập: bài tập 1–3, tìm kiếm thông minh",
+          "en": "Practice: exercises 1–3, smart searching"
+        },
+        "slide": [
+          21,
+          27
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Vận dụng thao tác dịch; tìm kiếm thông minh và tải về an toàn.",
+          "en": "Apply translation skills; search smartly and download safely."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–3 và phần làm mẫu; tìm kiếm thông minh, tải về an toàn.",
+          "en": "Exercises 1–3 with demos; smart searching and safe downloading."
+        },
+        "sanPham": {
+          "vi": "Kết quả bài tập trên máy.",
+          "en": "Exercise results on the computers."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao từng bài tập (slide 21, 23, 25), làm mẫu sau khi HS thử (slide 22, 24, 26).",
+            "en": "T sets each exercise (slides 21, 23, 25) and demonstrates after Ss try (slides 22, 24, 26).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm bài; đọc mẹo tìm kiếm (slide 27).",
+            "en": "Ss do the exercises and read the search tips (slide 27).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS báo kết quả, so với phần làm mẫu.",
+            "en": "Ss report and compare with the demo.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: dùng dấu ngoặc kép, chỉ tải từ trang tin cậy.",
+            "en": "T concludes: use quotation marks; download only from trusted sites.",
+            "noi": [
+              [
+                "Only download from trusted websites.",
+                "Chỉ tải từ các trang tin cậy."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Vận dụng: trang học liệu khác, dùng AI có kiểm chứng",
+          "en": "Application: other resource sites, using AI with checking"
+        },
+        "slide": [
+          28,
+          31
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Vận dụng tìm học liệu; dùng AI để dịch, giải thích và kiểm chứng.",
+          "en": "Find more resources; use AI to translate and explain, then check."
+        },
+        "noiDung": {
+          "vi": "Vận dụng 1 và làm mẫu; các trang học liệu khác; dùng AI.",
+          "en": "Application 1 with demo; other learning resource sites; using AI."
+        },
+        "sanPham": {
+          "vi": "Danh sách trang học liệu; câu hỏi gửi AI và nguồn đối chiếu.",
+          "en": "A list of resource sites; a prompt to AI and a checking source."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao vận dụng (slide 28–30), giới thiệu dùng AI (slide 31).",
+            "en": "T sets the applications (slides 28–30) and presents AI use (slide 31).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm theo nhóm.",
+            "en": "Ss work in groups.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm chia sẻ trang học liệu và cách kiểm chứng.",
+            "en": "Groups share resource sites and how they checked.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: AI là trợ lí, em vẫn phải kiểm tra.",
+            "en": "T concludes: AI is an assistant; you still have to check.",
+            "noi": [
+              [
+                "Always check AI answers.",
+                "Luôn kiểm tra câu trả lời của AI."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          32,
+          36
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 10; chuẩn bị Bài 11.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 10; preparing Lesson 11."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 32–34), chiếu tổng kết (slide 35).",
+            "en": "T runs the games (slides 32–34) and shows the summary (slide 35).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 10, dặn chuẩn bị Bài 11 (slide 36).",
+            "en": "T comments, sets Worksheet 10 and asks Ss to prepare Lesson 11 (slide 36).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

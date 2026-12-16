@@ -1091,3 +1091,794 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, "  ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "shape",
+              "/ʃeɪp/",
+              "hình"
+            ],
+            [
+              "radius",
+              "/ˈreɪdiəs/",
+              "bán kính (bo góc)"
+            ],
+            [
+              "polygon",
+              "/ˈpɒlɪɡən/",
+              "đa giác"
+            ],
+            [
+              "gradient",
+              "/ˈɡreɪdiənt/",
+              "màu chuyển sắc"
+            ],
+            [
+              "opacity",
+              "/əʊˈpæsəti/",
+              "độ đục (không trong suốt)"
+            ],
+            [
+              "union",
+              "/ˈjuːniən/",
+              "hợp (gộp hình)"
+            ],
+            [
+              "difference",
+              "/ˈdɪfrəns/",
+              "hiệu (trừ hình)"
+            ],
+            [
+              "intersection",
+              "/ˌɪntəˈsekʃn/",
+              "giao"
+            ],
+            [
+              "path",
+              "/pɑːθ/",
+              "đường (path)"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "shape",
+        "/ʃeɪp/",
+        "hình"
+      ],
+      [
+        "radius",
+        "/ˈreɪdiəs/",
+        "bán kính (bo góc)"
+      ],
+      [
+        "polygon",
+        "/ˈpɒlɪɡən/",
+        "đa giác"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: shape.",
+        "Các em nghe và nhắc lại: shape."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "3 tiết (135 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Inkscape, ti vi (hoặc máy chiếu); bài giảng song ngữ này.",
+          "en": "A computer with Inkscape installed, TV (or projector); this bilingual slideshow."
+        },
+        {
+          "vi": "Phòng máy cài Inkscape.",
+          "en": "A computer room with Inkscape."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 13 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 13 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), tên thuộc tính và lệnh Inkscape bằng tiếng Anh, các slide “Follow the steps” và Worksheet 13. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh trong menu Path.",
+        "en": "Level 2: the word list (slide 3), English names of Inkscape properties and commands, the “Follow the steps” slides and Worksheet 13. Beginner classes: Level 1 – only the word list and the Path menu command names."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "shape",
+          "am": "/ʃeɪp/",
+          "nghia": "hình",
+          "cau": "Complex pictures are made of simple shapes."
+        },
+        {
+          "tu": "radius",
+          "am": "/ˈreɪdiəs/",
+          "nghia": "bán kính (bo góc)",
+          "cau": "Increase Rx and Ry to round the corners."
+        },
+        {
+          "tu": "polygon",
+          "am": "/ˈpɒlɪɡən/",
+          "nghia": "đa giác",
+          "cau": "A pentagon is a polygon with five corners."
+        },
+        {
+          "tu": "gradient",
+          "am": "/ˈɡreɪdiənt/",
+          "nghia": "màu chuyển sắc",
+          "cau": "A linear gradient goes from one colour to another."
+        },
+        {
+          "tu": "opacity",
+          "am": "/əʊˈpæsəti/",
+          "nghia": "độ đục (không trong suốt)",
+          "cau": "Lower the opacity to make the shape transparent."
+        },
+        {
+          "tu": "union",
+          "am": "/ˈjuːniən/",
+          "nghia": "hợp (gộp hình)",
+          "cau": "Union joins two shapes into one."
+        },
+        {
+          "tu": "difference",
+          "am": "/ˈdɪfrəns/",
+          "nghia": "hiệu (trừ hình)",
+          "cau": "Difference removes the top shape from the bottom one."
+        },
+        {
+          "tu": "intersection",
+          "am": "/ˌɪntəˈsekʃn/",
+          "nghia": "giao",
+          "cau": "Intersection keeps only the overlapping part."
+        },
+        {
+          "tu": "path",
+          "am": "/pɑːθ/",
+          "nghia": "đường (path)",
+          "cau": "Path operations combine shapes in Inkscape."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Hướng dẫn thao tác",
+              "en": "Giving instructions"
+            },
+            "mau": [
+              "Select both shapes, then choose Path > Union.",
+              "Set Rx and Ry to 20 to round the corners."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích kết quả",
+              "en": "Explaining results"
+            },
+            "mau": [
+              "Difference removes the top shape from the bottom shape.",
+              "Intersection keeps only the part where the shapes overlap."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "So sánh",
+              "en": "Comparing"
+            },
+            "mau": [
+              "This square has a gradient, but that one has a flat colour.",
+              "The left square is more transparent than the right one."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả cách vẽ",
+              "en": "Describing how you drew"
+            },
+            "mau": [
+              "I made the cloud from four circles and used Union.",
+              "I used Difference to cut a hole in the shape."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi đọc lệnh “Follow the steps”, khi giải thích kết quả phép toán đường và khi mô tả cách vẽ logo, cây, quả bóng.",
+          "en": "Students use English when they read the “Follow the steps” instructions, explain path-operation results and describe how they drew the logo, tree and ball."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Hình cơ bản và thuộc tính (chữ nhật, elip, đa giác, sao, xoắn, hộp 3D); tô màu, viền, chuyển sắc, độ trong suốt; phép toán đường: hợp, hiệu, giao, loại trừ, chia, cắt.",
+          "en": "Basic shapes and properties (rectangle, ellipse, polygon, star, spiral, 3D box); fill, stroke, gradients, opacity; path operations: union, difference, intersection, exclusion, division, cut path."
+        },
+        "communication": {
+          "vi": "Hướng dẫn thao tác, giải thích kết quả, so sánh, mô tả cách vẽ.",
+          "en": "Give instructions, explain results, compare, describe how you drew."
+        },
+        "cognition": {
+          "vi": "Phân tích hình phức tạp thành hình đơn giản; chọn phép toán phù hợp.",
+          "en": "Break complex pictures into simple shapes; choose the right operation."
+        },
+        "culture": {
+          "vi": "Sáng tạo logo, hình minh hoạ; dùng công cụ AI tạo ảnh có trách nhiệm, tôn trọng bản quyền.",
+          "en": "Create logos and illustrations; use AI image tools responsibly and respect copyright."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Each shape tool has properties on the tool controls bar: W, H, Rx, Ry for rectangles; Rx, Ry, Start, End for ellipses; corners and spoke ratio for polygons and stars.",
+          "Fill is the colour inside a shape; stroke is its outline. The Fill and Stroke dialog (Ctrl+Shift+F) sets flat colours, gradients, patterns, stroke width and dashes.",
+          "Opacity and blur make shapes transparent or soft; the Dropper copies a colour.",
+          "Path operations combine shapes: Union, Difference, Intersection, Exclusion, Division, Cut Path.",
+          "Complex pictures (clouds, logos, trees) are built from simple shapes and path operations."
+        ],
+        "viDu": {
+          "de": "Draw a cloud in Inkscape.",
+          "buoc": [
+            "Step 1 – Draw four circles of different sizes that overlap.",
+            "Step 2 – Select all four circles (Ctrl+A).",
+            "Step 3 – Choose Path > Union; fill the cloud light blue and remove the stroke."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which path operation keeps only the part where two shapes overlap?",
+            "chon": [
+              "Union",
+              "Difference",
+              "Intersection",
+              "Division"
+            ],
+            "dung": 2,
+            "dap": "C. Intersection."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "gradient",
+                "màu chuyển sắc"
+              ],
+              [
+                "opacity",
+                "độ đục"
+              ],
+              [
+                "polygon",
+                "đa giác"
+              ],
+              [
+                "union",
+                "hợp (gộp hình)"
+              ]
+            ],
+            "dap": "1 – màu chuyển sắc; 2 – độ đục; 3 – đa giác; 4 – hợp."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "Rx and Ry round the corners of a rectangle.",
+                "dung": true
+              },
+              {
+                "en": "Difference removes the bottom shape from the top shape.",
+                "dung": false
+              },
+              {
+                "en": "A radial gradient spreads out from a centre point.",
+                "dung": true
+              },
+              {
+                "en": "Path operations work with only one object selected.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: Open the Fill and ______ dialog with Ctrl+Shift+F. Use Path > ______ to join shapes into one.",
+            "dap": "Stroke; Union."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "How can you draw a crescent moon with two circles? Write two English sentences.",
+            "dap": "Example: Draw two circles that overlap and put the smaller one on top. Select both and choose Path > Difference."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 13 (Bổ sung các đối tượng đồ hoạ)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Điều chỉnh được thuộc tính hình cơ bản.",
+            "en": "Adjusts the properties of basic shapes."
+          },
+          {
+            "vi": "Tô màu, chuyển sắc, viền, độ trong suốt bằng hộp thoại Fill and Stroke.",
+            "en": "Uses the Fill and Stroke dialog for colours, gradients, strokes and opacity."
+          },
+          {
+            "vi": "Dùng được phép toán đường để tạo hình phức tạp.",
+            "en": "Uses path operations to make complex shapes."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: gradient, opacity, union, difference, intersection.",
+            "en": "Uses the key words correctly: gradient, opacity, union, difference, intersection."
+          },
+          {
+            "vi": "Mô tả cách vẽ một hình bằng hai, ba câu tiếng Anh.",
+            "en": "Describes how they drew a picture in two or three English sentences."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết tên phép toán đường dùng để vẽ đám mây.",
+            "en": "Write the path operation used to draw a cloud."
+          },
+          {
+            "vi": "Nêu sự khác nhau giữa fill và stroke.",
+            "en": "Give the difference between fill and stroke."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, cây vẽ từ hình tròn",
+          "en": "Warm-up: objectives, key words, crossword, a tree made of circles"
+        },
+        "slide": [
+          1,
+          6
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; thấy hình phức tạp ghép từ hình đơn giản.",
+          "en": "Know the objectives; meet the key words; see complex pictures made of simple shapes."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; cây vẽ từ hình tròn; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; the tree of circles; the outline."
+        },
+        "sanPham": {
+          "vi": "HS kể được các hình tạo nên cái cây.",
+          "en": "Ss name the shapes that make the tree."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), chiếu hình cây (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and shows the tree (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; quan sát hình cây.",
+            "en": "Ss solve the crossword and look at the tree.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời: “The tree is made of circles and a rectangle.”",
+            "en": "Ss answer: “The tree is made of circles and a rectangle.”",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 6).",
+            "en": "T shows the outline (slide 6).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: hình cơ bản và thuộc tính",
+          "en": "New knowledge 1: basic shapes and properties"
+        },
+        "slide": [
+          7,
+          14
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Điều chỉnh thuộc tính chữ nhật, elip, đa giác, sao, xoắn, hộp 3D.",
+          "en": "Adjust the properties of rectangles, ellipses, polygons, stars, spirals and 3D boxes."
+        },
+        "noiDung": {
+          "vi": "Chữ nhật; elip; đa giác và sao; xoắn, hộp 3D (mở rộng); Hoạt động 1; câu hỏi nhanh 1; câu hỏi bo tròn đỉnh sao.",
+          "en": "Rectangles; ellipses; polygons and stars; spirals and 3D boxes (extension); Activity 1; Quick check 1; rounding a star's points."
+        },
+        "sanPham": {
+          "vi": "Các hình HS vẽ từ công cụ Star.",
+          "en": "Shapes Ss draw with the Star tool."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 7–11), giao Hoạt động 1 (slide 12).",
+            "en": "T demonstrates (slides 7–11) and sets Activity 1 (slide 12).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thử đổi thuộc tính trên máy.",
+            "en": "Ss change the properties on their computers.",
+            "noi": [
+              [
+                "Change the number of corners.",
+                "Đổi số đỉnh."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 13), trả lời câu hỏi (slide 14).",
+            "en": "Ss do Quick check 1 (slide 13) and answer the question (slide 14).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt thuộc tính chính của từng hình.",
+            "en": "T sums up the main properties of each shape.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: màu tô và đường viền",
+          "en": "New knowledge 2: fill and stroke"
+        },
+        "slide": [
+          15,
+          26
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Dùng hộp thoại Fill and Stroke; chuyển sắc; kiểu viền; Dropper, Blur, Opacity.",
+          "en": "Use the Fill and Stroke dialog, gradients, stroke styles, the Dropper, Blur and Opacity."
+        },
+        "noiDung": {
+          "vi": "Fill và stroke; hộp thoại; kiểu tô; mô hình màu; chỉnh chuyển sắc; kiểu viền; công cụ khác; Hoạt động 2; câu hỏi; câu hỏi nhanh 2; làm theo các bước.",
+          "en": "Fill and stroke; the dialog; paint types; colour models; editing gradients; stroke styles; other tools; Activity 2; questions; Quick check 2; follow the steps."
+        },
+        "sanPham": {
+          "vi": "Năm hình vuông được tô khác nhau.",
+          "en": "Five squares with different paint."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 16–22), giao Hoạt động 2 (slide 23).",
+            "en": "T demonstrates (slides 16–22) and sets Activity 2 (slide 23).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS so sánh năm hình vuông; làm theo các bước (slide 26).",
+            "en": "Ss compare five squares and follow the steps (slide 26).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời câu hỏi (slide 24), câu hỏi nhanh 2 (slide 25).",
+            "en": "Ss answer the questions (slide 24) and Quick check 2 (slide 25).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: Ctrl+Shift+F mở hộp thoại Fill and Stroke.",
+            "en": "T concludes: Ctrl+Shift+F opens the Fill and Stroke dialog.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: phép toán đường",
+          "en": "New knowledge 3: path operations"
+        },
+        "slide": [
+          27,
+          39
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Dùng hợp, hiệu, giao, loại trừ, chia, cắt để tạo hình phức tạp.",
+          "en": "Use union, difference, intersection, exclusion, division and cut path."
+        },
+        "noiDung": {
+          "vi": "Hình phức tạp từ hình đơn giản; sáu phép toán; câu hỏi vẽ đám mây; làm mẫu; câu hỏi nhanh 3; làm theo các bước; từ vựng lệnh Inkscape.",
+          "en": "Complex shapes from simple ones; six operations; drawing a cloud; demo; Quick check 3; follow the steps; vocabulary of Inkscape commands."
+        },
+        "sanPham": {
+          "vi": "Đám mây và các hình thử phép toán.",
+          "en": "A cloud and test shapes for each operation."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 28–36).",
+            "en": "T presents and demonstrates (slides 28–36).",
+            "noi": [
+              [
+                "Select both shapes, then choose Path.",
+                "Chọn cả hai hình rồi vào menu Path."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thử từng phép toán; vẽ đám mây (slide 38).",
+            "en": "Ss try each operation and draw a cloud (slide 38).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 3 (slide 37); đọc bảng lệnh (slide 39).",
+            "en": "Ss do Quick check 3 (slide 37) and read the command list (slide 39).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: thứ tự trên/dưới ảnh hưởng kết quả hiệu.",
+            "en": "T concludes: the top/bottom order matters for Difference.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành và vận dụng: logo, cây, quả bóng, quả dưa hấu",
+          "en": "Practice and application: logo, tree, ball, watermelon"
+        },
+        "slide": [
+          40,
+          50
+        ],
+        "tiet": 3,
+        "mucTieu": {
+          "vi": "Vận dụng hình cơ bản, màu và phép toán đường để vẽ.",
+          "en": "Apply shapes, colours and path operations to draw."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–3 và làm mẫu; bài tập; vận dụng dưa hấu; dùng công cụ AI tạo ảnh có trách nhiệm.",
+          "en": "Tasks 1–3 with demos; exercises; the watermelon application; using AI image tools wisely."
+        },
+        "sanPham": {
+          "vi": "Logo, cây, quả bóng, dưa hấu.",
+          "en": "A logo, a tree, a ball, a watermelon."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 40, 42, 44), bài tập (slide 46), vận dụng (slide 48).",
+            "en": "T sets the tasks (slides 40, 42, 44), exercises (slide 46) and application (slide 48).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS vẽ; xem làm mẫu sau khi thử (slide 41, 43, 45, 47, 49).",
+            "en": "Ss draw and watch the demos after trying (slides 41, 43, 45, 47, 49).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS mô tả cách vẽ: “I made … with …”.",
+            "en": "Ss describe how they drew: “I made … with …”.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc dùng AI tạo ảnh phải ghi rõ và tôn trọng bản quyền (slide 50).",
+            "en": "T concludes and reminds Ss to label AI images and respect copyright (slide 50).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          51,
+          55
+        ],
+        "tiet": 3,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 13; chuẩn bị Bài 14.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 13; preparing Lesson 14."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 51–53), chiếu tổng kết (slide 54).",
+            "en": "T runs the games (slides 51–53) and shows the summary (slide 54).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 13, dặn chuẩn bị Bài 14 (slide 55).",
+            "en": "T comments, sets Worksheet 13 and asks Ss to prepare Lesson 14 (slide 55).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

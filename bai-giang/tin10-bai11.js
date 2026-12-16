@@ -802,3 +802,794 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, "  ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "digital environment",
+              "/ˈdɪdʒɪtl ɪnˈvaɪrənmənt/",
+              "môi trường số"
+            ],
+            [
+              "behaviour",
+              "/bɪˈheɪvjə(r)/",
+              "cách ứng xử"
+            ],
+            [
+              "illegal",
+              "/ɪˈliːɡl/",
+              "vi phạm pháp luật"
+            ],
+            [
+              "unethical",
+              "/ʌnˈeθɪkl/",
+              "trái đạo đức"
+            ],
+            [
+              "fake news",
+              "/feɪk njuːz/",
+              "tin giả"
+            ],
+            [
+              "netiquette",
+              "/ˈnetɪket/",
+              "phép lịch sự trên mạng"
+            ],
+            [
+              "copyright",
+              "/ˈkɒpiraɪt/",
+              "quyền tác giả, bản quyền"
+            ],
+            [
+              "infringement",
+              "/ɪnˈfrɪndʒmənt/",
+              "sự vi phạm"
+            ],
+            [
+              "licence",
+              "/ˈlaɪsns/",
+              "giấy phép"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "digital environment",
+        "/ˈdɪdʒɪtl ɪnˈvaɪrənmənt/",
+        "môi trường số"
+      ],
+      [
+        "behaviour",
+        "/bɪˈheɪvjə(r)/",
+        "cách ứng xử"
+      ],
+      [
+        "illegal",
+        "/ɪˈliːɡl/",
+        "vi phạm pháp luật"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: digital environment.",
+        "Các em nghe và nhắc lại: digital environment."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính, ti vi (hoặc máy chiếu); bài giảng song ngữ này.",
+          "en": "A computer, TV (or projector); this bilingual slideshow."
+        },
+        {
+          "vi": "Trích Luật Công nghệ thông tin, Luật An ninh mạng, Nghị định 15/2020, Bộ quy tắc ứng xử trên mạng xã hội.",
+          "en": "Extracts from the IT Law, the Cybersecurity Law, Decree 15/2020 and the Code of Conduct on social networks."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 11 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 11 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, thảo luận “legal or not?” bằng tiếng Anh và Worksheet 11. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “It is (not) allowed …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, English “legal or not?” discussions and Worksheet 11. Beginner classes: Level 1 – only the word list and the frame “It is (not) allowed …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "digital environment",
+          "am": "/ˈdɪdʒɪtl ɪnˈvaɪrənmənt/",
+          "nghia": "môi trường số",
+          "cau": "We should behave politely in the digital environment."
+        },
+        {
+          "tu": "behaviour",
+          "am": "/bɪˈheɪvjə(r)/",
+          "nghia": "cách ứng xử",
+          "cau": "Bad behaviour online can hurt other people."
+        },
+        {
+          "tu": "illegal",
+          "am": "/ɪˈliːɡl/",
+          "nghia": "vi phạm pháp luật",
+          "cau": "Spreading false information is illegal."
+        },
+        {
+          "tu": "unethical",
+          "am": "/ʌnˈeθɪkl/",
+          "nghia": "trái đạo đức",
+          "cau": "Laughing at someone online is unethical."
+        },
+        {
+          "tu": "fake news",
+          "am": "/feɪk njuːz/",
+          "nghia": "tin giả",
+          "cau": "Check the source before you share – it may be fake news."
+        },
+        {
+          "tu": "netiquette",
+          "am": "/ˈnetɪket/",
+          "nghia": "phép lịch sự trên mạng",
+          "cau": "Good netiquette means being kind and polite online."
+        },
+        {
+          "tu": "copyright",
+          "am": "/ˈkɒpiraɪt/",
+          "nghia": "quyền tác giả, bản quyền",
+          "cau": "This song is protected by copyright."
+        },
+        {
+          "tu": "infringement",
+          "am": "/ɪnˈfrɪndʒmənt/",
+          "nghia": "sự vi phạm",
+          "cau": "Using cracked software is copyright infringement."
+        },
+        {
+          "tu": "licence",
+          "am": "/ˈlaɪsns/",
+          "nghia": "giấy phép",
+          "cau": "Read the licence before you use a picture."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Nêu điều được/không được làm",
+              "en": "Saying what is allowed"
+            },
+            "mau": [
+              "It is illegal to post false information.",
+              "You are not allowed to share other people's secrets."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Bày tỏ ý kiến",
+              "en": "Giving opinions"
+            },
+            "mau": [
+              "I agree / disagree because …",
+              "In my opinion, this is unethical."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Khuyên bảo",
+              "en": "Giving advice"
+            },
+            "mau": [
+              "You should check the source before sharing.",
+              "You should give credit to the author."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Trích dẫn luật",
+              "en": "Quoting a law"
+            },
+            "mau": [
+              "According to Article 8 of the Cybersecurity Law, …",
+              "Decree 15 says the fine is …"
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi xếp hành vi vào nhóm “illegal / unethical”, khi tranh luận ba ý kiến về đăng bài và khi luyện nói về phép lịch sự trên mạng.",
+          "en": "Students use English when they sort behaviours into “illegal / unethical”, debate three opinions about posting and practise talking about netiquette."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Hành vi xấu trên mạng; văn bản pháp luật về môi trường số; chia sẻ thông tin an toàn; quyền tác giả, bản quyền và vi phạm bản quyền; AI và bản quyền.",
+          "en": "Bad behaviour online; laws on the digital environment; sharing information safely; authors' rights, copyright and infringement; AI and copyright."
+        },
+        "communication": {
+          "vi": "Nêu điều được/không được làm, bày tỏ ý kiến, khuyên bảo, trích dẫn luật.",
+          "en": "Say what is allowed, give opinions, give advice, quote laws."
+        },
+        "cognition": {
+          "vi": "Phân loại hành vi phạm luật/trái đạo đức; đánh giá hậu quả của chia sẻ thông tin.",
+          "en": "Classify illegal and unethical acts; judge the consequences of sharing."
+        },
+        "culture": {
+          "vi": "Ứng xử văn minh, tôn trọng bản quyền; ghi nguồn; dùng phần mềm có giấy phép hoặc mã nguồn mở.",
+          "en": "Behave politely, respect copyright, cite sources, use licensed or open-source software."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Bad behaviour online includes spam, cyberbullying, scams, insulting others and posting other people's information without permission. Some acts are illegal, others are unethical.",
+          "Vietnam has laws for the digital environment: the IT Law, the Cybersecurity Law, Decree 15/2020/ND-CP (fines) and the Code of Conduct on social networks (2021).",
+          "Before sharing: check the source, think about the consequences, do not spread fake news.",
+          "Authors have moral rights and economic rights. Using cracked software or re-uploading others' work without permission is copyright infringement.",
+          "Cite your sources, follow licences (e.g. Creative Commons) and use AI honestly and responsibly."
+        ],
+        "viDu": {
+          "de": "A friend shares a shocking post: “A new disease is spreading in our town!” with no source. What should you do?",
+          "buoc": [
+            "Step 1 – Check: Who posted it? Is there an official source (Ministry of Health, government websites)?",
+            "Step 2 – If there is no official source, do not share it – it may be fake news and sharing it can be illegal.",
+            "Step 3 – Tell your friend politely: “Let's wait for official news before sharing.”"
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which act is copyright infringement?",
+            "chon": [
+              "Using open-source software",
+              "Citing the author of a picture",
+              "Selling copies of a pirated game",
+              "Reading a free e-book"
+            ],
+            "dung": 2,
+            "dap": "C. Selling copies of a pirated game."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "illegal",
+                "vi phạm pháp luật"
+              ],
+              [
+                "unethical",
+                "trái đạo đức"
+              ],
+              [
+                "fake news",
+                "tin giả"
+              ],
+              [
+                "licence",
+                "giấy phép"
+              ]
+            ],
+            "dap": "1 – vi phạm pháp luật; 2 – trái đạo đức; 3 – tin giả; 4 – giấy phép."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "Posting false information can be fined under Decree 15/2020.",
+                "dung": true
+              },
+              {
+                "en": "Sharing a post is never your fault – only the writer is responsible.",
+                "dung": false
+              },
+              {
+                "en": "Moral rights include the right to have your name on your work.",
+                "dung": true
+              },
+              {
+                "en": "Any picture on the Internet is free to use.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: You should ______ the source before sharing, and give ______ to the author.",
+            "dap": "check; credit."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Your classmate uses cracked Office software. What would you tell him or her? Write two English sentences.",
+            "dap": "Example: Using cracked software is copyright infringement and it may contain malware. You should use licensed software or free open-source software like LibreOffice."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 11 (Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Nhận biết được hành vi vi phạm pháp luật, trái đạo đức trên mạng.",
+            "en": "Recognises illegal and unethical behaviour online."
+          },
+          {
+            "vi": "Nêu được một số quy định pháp luật về môi trường số và chia sẻ thông tin.",
+            "en": "Names some legal rules about the digital environment and sharing information."
+          },
+          {
+            "vi": "Phân biệt quyền nhân thân, quyền tài sản; nhận biết vi phạm bản quyền.",
+            "en": "Tells moral and economic rights apart; recognises copyright infringement."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: illegal, unethical, fake news, copyright, infringement.",
+            "en": "Uses the key words correctly: illegal, unethical, fake news, copyright, infringement."
+          },
+          {
+            "vi": "Nói được ý kiến với “I agree / disagree because …” và lời khuyên với should.",
+            "en": "Gives opinions with “I agree / disagree because …” and advice with should."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết một quy tắc ứng xử trên mạng bằng tiếng Anh.",
+            "en": "Write one rule for online behaviour in English."
+          },
+          {
+            "vi": "Nêu một ví dụ vi phạm bản quyền.",
+            "en": "Give one example of copyright infringement."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ bí mật",
+          "en": "Warm-up: objectives, key words, secret crossword"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; the outline."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được từ khoá.",
+          "en": "Ss read the words and find the keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4).",
+            "en": "T introduces the objectives, models the words (slides 1–3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; các đội giải ô chữ.",
+            "en": "Ss repeat the words; teams solve the crossword.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt, giới thiệu nội dung (slide 5).",
+            "en": "T sums up and shows the outline (slide 5).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: hành vi xấu trên mạng",
+          "en": "New knowledge 1: bad behaviour online"
+        },
+        "slide": [
+          6,
+          9
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nhận biết và phân loại hành vi xấu trên mạng.",
+          "en": "Recognise and classify bad behaviour online."
+        },
+        "noiDung": {
+          "vi": "Các hành vi xấu; Hoạt động 1: phạm luật hay trái đạo đức; câu hỏi tranh cãi trên Facebook, gửi email; câu hỏi nhanh 1.",
+          "en": "Bad behaviours; Activity 1: illegal or unethical; questions on arguing on Facebook and sending emails; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Bảng phân loại hành vi.",
+          "en": "A table classifying behaviours."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 6, giao Hoạt động 1 (slide 7).",
+            "en": "T presents slide 6 and sets Activity 1 (slide 7).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm phân loại; trả lời câu hỏi (slide 8).",
+            "en": "Groups classify and answer the questions (slide 8).",
+            "noi": [
+              [
+                "Is it illegal or unethical?",
+                "Hành vi này phạm luật hay trái đạo đức?"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm trình bày; làm câu hỏi nhanh 1 (slide 9).",
+            "en": "Groups present; the class does Quick check 1 (slide 9).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: ứng xử lịch sự, không xúc phạm người khác.",
+            "en": "T concludes: be polite and never insult others.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: pháp luật và chia sẻ thông tin",
+          "en": "New knowledge 2: laws and sharing information"
+        },
+        "slide": [
+          10,
+          20
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nêu quy định pháp luật; biết quy tắc chia sẻ thông tin an toàn.",
+          "en": "Name legal rules; know the rules for sharing information safely."
+        },
+        "noiDung": {
+          "vi": "Văn bản pháp luật; Luật CNTT Điều 12; Luật An ninh mạng Điều 8; Nghị định 15 Điều 101; Bộ quy tắc ứng xử; quy tắc chia sẻ; luyện nói netiquette; Hoạt động 2; câu hỏi tin giả Covid-19, quảng cáo thuốc; câu hỏi nhanh 2.",
+          "en": "Legal documents; IT Law Article 12; Cybersecurity Law Article 8; Decree 15 Article 101; the Code of Conduct; sharing rules; netiquette speaking practice; Activity 2; questions on false Covid-19 news and medicine ads; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Câu trả lời cho tình huống chia sẻ thông tin.",
+          "en": "Answers to the sharing situations."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 11–16, tổ chức luyện nói (slide 17).",
+            "en": "T presents slides 11–16 and runs the speaking practice (slide 17).",
+            "noi": [
+              [
+                "According to the law, it is illegal to …",
+                "Theo luật, … là vi phạm pháp luật."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm Hoạt động 2 và câu hỏi (slide 18–19) theo nhóm.",
+            "en": "Ss do Activity 2 and the questions (slides 18–19) in groups.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm trình bày; làm câu hỏi nhanh 2 (slide 20).",
+            "en": "Groups present; the class does Quick check 2 (slide 20).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: kiểm tra nguồn trước khi chia sẻ.",
+            "en": "T concludes: check the source before sharing.",
+            "noi": [
+              [
+                "Check before you share.",
+                "Kiểm tra trước khi chia sẻ."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: quyền tác giả và bản quyền",
+          "en": "New knowledge 3: authors' rights and copyright"
+        },
+        "slide": [
+          21,
+          28
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Phân biệt quyền nhân thân, quyền tài sản; nhận biết vi phạm bản quyền; biết ghi nguồn.",
+          "en": "Tell moral and economic rights apart; recognise infringement; cite sources."
+        },
+        "noiDung": {
+          "vi": "Quyền tác giả; quyền tác giả và quyền sở hữu; vi phạm bản quyền sản phẩm số; tôn trọng bản quyền; Hoạt động 4; câu hỏi; ghi nguồn và Creative Commons.",
+          "en": "Authors' rights; author's right vs. copyright; infringement of digital products; respecting copyright; Activity 4; questions; citing sources and Creative Commons."
+        },
+        "sanPham": {
+          "vi": "Danh sách hành vi vi phạm bản quyền.",
+          "en": "A list of infringing acts."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 22–25, giao Hoạt động 4 (slide 26).",
+            "en": "T presents slides 22–25 and sets Activity 4 (slide 26).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS trả lời câu hỏi (slide 27); đọc phần ghi nguồn (slide 28).",
+            "en": "Ss answer the questions (slide 27) and read about citing sources (slide 28).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nêu ai vi phạm và vì sao.",
+            "en": "Ss say who infringes copyright and why.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: ghi nguồn, dùng phần mềm có giấy phép.",
+            "en": "T concludes: cite sources and use licensed software.",
+            "noi": [
+              [
+                "Give credit to the author.",
+                "Ghi tên tác giả."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          29,
+          32
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Bày tỏ ý kiến; vận dụng vào tình huống; dùng AI có trách nhiệm.",
+          "en": "Give opinions; apply to situations; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1: ba ý kiến về đăng bài; bài tập 2: “tôi chỉ chia sẻ”; vận dụng; AI và bản quyền.",
+          "en": "Exercise 1: three opinions about posting; Exercise 2: “I only shared it”; application; AI and copyright."
+        },
+        "sanPham": {
+          "vi": "Ý kiến của HS; lời giải vận dụng.",
+          "en": "Ss' opinions; application answers."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 29–31), giới thiệu AI và bản quyền (slide 32).",
+            "en": "T sets the exercises (slides 29–31) and presents AI and copyright (slide 32).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thảo luận cặp, dùng “I agree / disagree because …”.",
+            "en": "Ss discuss in pairs using “I agree / disagree because …”.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Một số cặp trình bày.",
+            "en": "Some pairs present.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: “chỉ chia sẻ” vẫn có trách nhiệm.",
+            "en": "T concludes: “only sharing” still makes you responsible.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          33,
+          37
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 11; chuẩn bị Bài 12.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 11; preparing Lesson 12."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 33–35), chiếu tổng kết (slide 36).",
+            "en": "T runs the games (slides 33–35) and shows the summary (slide 36).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 11, dặn chuẩn bị Bài 12 (slide 37).",
+            "en": "T comments, sets Worksheet 11 and asks Ss to prepare Lesson 12 (slide 37).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

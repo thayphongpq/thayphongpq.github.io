@@ -899,3 +899,794 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "flyer",
+              "/ˈflaɪə(r)/",
+              "tờ rơi"
+            ],
+            [
+              "background",
+              "/ˈbækɡraʊnd/",
+              "nền"
+            ],
+            [
+              "group",
+              "/ɡruːp/",
+              "nhóm (đối tượng)"
+            ],
+            [
+              "speech bubble",
+              "/spiːtʃ ˈbʌbl/",
+              "bong bóng lời thoại"
+            ],
+            [
+              "layout",
+              "/ˈleɪaʊt/",
+              "bố cục"
+            ],
+            [
+              "export",
+              "/ˈekspɔːt/",
+              "xuất (tệp)"
+            ],
+            [
+              "resolution",
+              "/ˌrezəˈluːʃn/",
+              "độ phân giải"
+            ],
+            [
+              "criteria",
+              "/kraɪˈtɪəriə/",
+              "tiêu chí"
+            ],
+            [
+              "slogan",
+              "/ˈsləʊɡən/",
+              "khẩu hiệu"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "flyer",
+        "/ˈflaɪə(r)/",
+        "tờ rơi"
+      ],
+      [
+        "background",
+        "/ˈbækɡraʊnd/",
+        "nền"
+      ],
+      [
+        "group",
+        "/ɡruːp/",
+        "nhóm (đối tượng)"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: flyer.",
+        "Các em nghe và nhắc lại: flyer."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết thực hành (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Inkscape, ti vi (hoặc máy chiếu); bài giảng song ngữ này.",
+          "en": "A computer with Inkscape installed, TV (or projector); this bilingual slideshow."
+        },
+        {
+          "vi": "Phòng máy cài Inkscape; mẫu tờ rơi hội sách (SGK).",
+          "en": "A computer room with Inkscape; the book-fair flyer sample (textbook)."
+        },
+        {
+          "vi": "Phiếu từ vựng, tiêu chí đánh giá sản phẩm và Worksheet 15 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout, product criteria and Worksheet 15 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi, các tệp đã vẽ ở Bài 12–14.",
+          "en": "Informatics 10 textbook, notebook, drawings from Lessons 12–14."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), câu lệnh tiếng Anh cho bảy nhiệm vụ, phần hỏi AI và thuyết trình sản phẩm bằng tiếng Anh, Worksheet 15. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu giới thiệu sản phẩm.",
+        "en": "Level 2: the word list (slide 3), English instructions for the seven tasks, the AI prompt activity and presenting products in English, Worksheet 15. Beginner classes: Level 1 – only the word list and the presentation frames."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "flyer",
+          "am": "/ˈflaɪə(r)/",
+          "nghia": "tờ rơi",
+          "cau": "We will design a flyer for a book fair."
+        },
+        {
+          "tu": "background",
+          "am": "/ˈbækɡraʊnd/",
+          "nghia": "nền",
+          "cau": "Draw the background first, then add the objects."
+        },
+        {
+          "tu": "group",
+          "am": "/ɡruːp/",
+          "nghia": "nhóm (đối tượng)",
+          "cau": "Group the flags so you can move them together."
+        },
+        {
+          "tu": "speech bubble",
+          "am": "/spiːtʃ ˈbʌbl/",
+          "nghia": "bong bóng lời thoại",
+          "cau": "Put the slogan in a speech bubble."
+        },
+        {
+          "tu": "layout",
+          "am": "/ˈleɪaʊt/",
+          "nghia": "bố cục",
+          "cau": "A clear layout helps readers find information."
+        },
+        {
+          "tu": "export",
+          "am": "/ˈekspɔːt/",
+          "nghia": "xuất (tệp)",
+          "cau": "Export the flyer as a PNG image."
+        },
+        {
+          "tu": "resolution",
+          "am": "/ˌrezəˈluːʃn/",
+          "nghia": "độ phân giải",
+          "cau": "Choose a high resolution for printing."
+        },
+        {
+          "tu": "criteria",
+          "am": "/kraɪˈtɪəriə/",
+          "nghia": "tiêu chí",
+          "cau": "Assess your flyer with the criteria."
+        },
+        {
+          "tu": "slogan",
+          "am": "/ˈsləʊɡən/",
+          "nghia": "khẩu hiệu",
+          "cau": "Write a short slogan: “Read more, know more!”"
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Lập kế hoạch",
+              "en": "Planning"
+            },
+            "mau": [
+              "First, we draw the background. Then we add the books.",
+              "We divide the picture into seven groups of objects."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Hỏi AI",
+              "en": "Prompting an AI"
+            },
+            "mau": [
+              "Act as a media expert. Suggest a slogan for a school book fair.",
+              "Give me three ideas for a flyer layout."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giới thiệu sản phẩm",
+              "en": "Presenting your work"
+            },
+            "mau": [
+              "This is our flyer for the book fair.",
+              "We used a gradient for the books and a speech bubble for the slogan."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nhận xét, góp ý",
+              "en": "Giving feedback"
+            },
+            "mau": [
+              "The layout is clear, but the text is too small.",
+              "You could make the title bigger."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi viết câu lệnh hỏi chatbot, đọc bảy nhiệm vụ, thuyết trình tờ rơi và góp ý sản phẩm của nhóm bạn theo tiêu chí.",
+          "en": "Students use English when they write chatbot prompts, read the seven tasks, present their flyers and give feedback on other groups' work with the criteria."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Quy trình hoàn thiện sản phẩm đồ hoạ: phân tích, chia nhóm đối tượng, vẽ nền, cờ, sách, chữ, bong bóng lời thoại, đường nét đứt; xuất ảnh PNG; thiết kế thiệp, vẽ lại logo, tranh bãi biển.",
+          "en": "Completing a graphic product: analysing, grouping objects, drawing the background, flags, books, text, speech bubbles and a dashed line; exporting to PNG; designing a card, redrawing a logo, a beach picture."
+        },
+        "communication": {
+          "vi": "Lập kế hoạch, hỏi AI, giới thiệu sản phẩm, nhận xét góp ý.",
+          "en": "Plan, prompt an AI, present work, give feedback."
+        },
+        "cognition": {
+          "vi": "Phân tích hình thành nhóm đối tượng; đánh giá sản phẩm theo tiêu chí.",
+          "en": "Break a picture into groups of objects; assess products with criteria."
+        },
+        "culture": {
+          "vi": "Thiết kế sản phẩm phục vụ hoạt động của trường; dùng AI lấy ý tưởng rồi tự vẽ; không đưa thông tin cá nhân lên chatbot.",
+          "en": "Design products for school events; get ideas from AI, then draw yourself; never give personal information to a chatbot."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "To complete a graphic product, first analyse it: list the information, decide what is most important and divide the picture into groups of objects.",
+          "Draw step by step: background, decorations (flags), main objects (books and bookshelf), text, speech bubbles and lines. Group objects and use Raise / Lower to set the stacking order.",
+          "Reuse commands: Union, Difference, Duplicate (Ctrl+D), the Node tool, Fill and Stroke (Ctrl+Shift+F), Put on Path.",
+          "Export the product with File > Export (Shift+Ctrl+E) as a PNG image; choose the export area and resolution.",
+          "Assess products with criteria: content, layout, colours, accuracy and creativity."
+        ],
+        "viDu": {
+          "de": "Draw the triangle flags at the top of the flyer.",
+          "buoc": [
+            "Step 1 – Draw one triangle with the Star / Polygon tool (3 corners) and fill it.",
+            "Step 2 – Duplicate it (Ctrl+D), move it and change the colour; repeat to make a row.",
+            "Step 3 – Draw a line for the string, select all the flags and Group them (Ctrl+G)."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which command saves the flyer as a PNG image?",
+            "chon": [
+              "File > Save",
+              "File > Export",
+              "Path > Union",
+              "Object > Group"
+            ],
+            "dung": 1,
+            "dap": "B. File > Export."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "flyer",
+                "tờ rơi"
+              ],
+              [
+                "background",
+                "nền"
+              ],
+              [
+                "export",
+                "xuất tệp"
+              ],
+              [
+                "layout",
+                "bố cục"
+              ]
+            ],
+            "dap": "1 – tờ rơi; 2 – nền; 3 – xuất tệp; 4 – bố cục."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "We should draw the background before the other objects.",
+                "dung": true
+              },
+              {
+                "en": "A PNG export is a vector image.",
+                "dung": false
+              },
+              {
+                "en": "Grouping objects lets you move them together.",
+                "dung": true
+              },
+              {
+                "en": "It is fine to give your phone number to an AI chatbot.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: Press Ctrl+______ to duplicate an object and Ctrl+______ to group objects.",
+            "dap": "D; G."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Give your classmate's flyer one compliment and one suggestion. Write two English sentences.",
+            "dap": "Example: The colours are bright and the layout is clear. You could make the date and place bigger."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 15 (Hoàn thiện hình ảnh đồ hoạ)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Phân tích được sản phẩm thành các nhóm đối tượng và lập trình tự vẽ.",
+            "en": "Breaks a product into groups of objects and plans the drawing order."
+          },
+          {
+            "vi": "Vận dụng được các lệnh đã học để hoàn thiện tờ rơi.",
+            "en": "Uses the learnt commands to complete the flyer."
+          },
+          {
+            "vi": "Xuất được sản phẩm ra ảnh PNG.",
+            "en": "Exports the product as a PNG image."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: flyer, background, group, layout, export.",
+            "en": "Uses the key words correctly: flyer, background, group, layout, export."
+          },
+          {
+            "vi": "Thuyết trình sản phẩm bằng ba câu tiếng Anh; góp ý được bằng “You could …”.",
+            "en": "Presents the product in three English sentences and gives feedback with “You could …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết ba bước đầu tiên để vẽ tờ rơi bằng tiếng Anh.",
+            "en": "Write the first three steps for drawing the flyer in English."
+          },
+          {
+            "vi": "Nêu lệnh xuất ảnh PNG.",
+            "en": "Name the command for exporting a PNG image."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, nhiệm vụ tờ rơi",
+          "en": "Warm-up: objectives, key words, crossword, the flyer task"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; hiểu yêu cầu sản phẩm.",
+          "en": "Know the objectives; meet the key words; understand the product."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; nhiệm vụ thiết kế tờ rơi hội sách.",
+          "en": "Objectives; the 9-word list; the crossword; the book-fair flyer task."
+        },
+        "sanPham": {
+          "vi": "HS nêu thông tin cần có trên tờ rơi.",
+          "en": "Ss list the information the flyer needs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), giao nhiệm vụ (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and sets the task (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; đọc yêu cầu tờ rơi.",
+            "en": "Ss solve the crossword and read the flyer task.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nêu thông tin quan trọng nhất.",
+            "en": "Ss say which information is most important.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt yêu cầu sản phẩm.",
+            "en": "T sums up what the product needs.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Phân tích sản phẩm và lập kế hoạch",
+          "en": "Analysing the product and planning"
+        },
+        "slide": [
+          6,
+          11
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Dùng chatbot lấy ý tưởng; chia hình thành nhóm đối tượng; ôn lại các lệnh cần dùng.",
+          "en": "Use a chatbot for ideas; divide the picture into groups of objects; review the needed commands."
+        },
+        "noiDung": {
+          "vi": "Hỏi chatbot như chuyên gia truyền thông; đáp án gợi ý; chia nhóm đối tượng; bảy nhiệm vụ và lệnh; phép toán đường; lệnh dùng lại.",
+          "en": "Prompting a chatbot like a media expert; suggested answers; groups of objects; seven tasks and commands; path operations; commands to reuse."
+        },
+        "sanPham": {
+          "vi": "Câu lệnh hỏi AI; kế hoạch vẽ bảy nhiệm vụ.",
+          "en": "An AI prompt; a plan for the seven tasks."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV hướng dẫn viết câu lệnh (slide 6), chiếu đáp án (slide 7), phân tích hình (slide 8–9).",
+            "en": "T guides prompt writing (slide 6), shows suggested answers (slide 7) and analyses the picture (slides 8–9).",
+            "noi": [
+              [
+                "Never give your personal information to a chatbot.",
+                "Không đưa thông tin cá nhân lên chatbot."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm viết câu lệnh, lập kế hoạch; ôn lệnh (slide 10–11).",
+            "en": "Groups write prompts and plan; review commands (slides 10–11).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm đọc câu lệnh và kế hoạch.",
+            "en": "Groups read their prompts and plans.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt trình tự vẽ.",
+            "en": "T sums up the drawing order.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: bảy nhiệm vụ và xuất ảnh",
+          "en": "Practice: the seven tasks and exporting"
+        },
+        "slide": [
+          12,
+          20
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Hoàn thiện tờ rơi theo bảy nhiệm vụ; xuất ảnh PNG.",
+          "en": "Complete the flyer through the seven tasks; export it as PNG."
+        },
+        "noiDung": {
+          "vi": "Vẽ nền; lí do thứ tự; cờ tam giác; sách và giá sách; chữ; bong bóng lời thoại; đường nét đứt; xuất PNG; câu hỏi nhanh.",
+          "en": "Background; why this order; triangle flags; books and bookshelf; text; speech bubbles; the dashed line; PNG export; quick check."
+        },
+        "sanPham": {
+          "vi": "Tờ rơi hoàn chỉnh dạng .svg và .png.",
+          "en": "A finished flyer as .svg and .png."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu từng nhiệm vụ (slide 12–19).",
+            "en": "T demonstrates each task (slides 12–19).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm từng nhiệm vụ trên máy; GV hỗ trợ.",
+            "en": "Ss do each task on their computers; T helps.",
+            "noi": [
+              [
+                "Group the flags so you can move them together.",
+                "Nhóm các lá cờ để di chuyển cùng lúc."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh (slide 20).",
+            "en": "Ss do the quick check (slide 20).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt các lệnh then chốt.",
+            "en": "T sums up the key commands.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Sửa lỗi, thuyết trình và đánh giá sản phẩm",
+          "en": "Fixing mistakes, presenting and assessing"
+        },
+        "slide": [
+          21,
+          22
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Sửa lỗi thường gặp; thuyết trình và đánh giá sản phẩm theo tiêu chí.",
+          "en": "Fix common mistakes; present and assess products with criteria."
+        },
+        "noiDung": {
+          "vi": "Lỗi thường gặp và cách sửa; thuyết trình, đánh giá.",
+          "en": "Common mistakes and fixes; presenting and assessing."
+        },
+        "sanPham": {
+          "vi": "Phiếu đánh giá chéo.",
+          "en": "Peer-assessment sheets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu lỗi thường gặp (slide 21), tiêu chí (slide 22).",
+            "en": "T shows common mistakes (slide 21) and the criteria (slide 22).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm sửa lỗi, chuẩn bị thuyết trình.",
+            "en": "Groups fix mistakes and prepare to present.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm thuyết trình bằng tiếng Anh; nhóm khác góp ý “You could …”.",
+            "en": "Groups present in English; other groups give feedback with “You could …”.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, khen sản phẩm tốt.",
+            "en": "T comments and praises good work.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Vận dụng: thiệp, logo, tranh bãi biển",
+          "en": "Application: a card, a logo, a beach picture"
+        },
+        "slide": [
+          23,
+          26
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Vận dụng quy trình để thiết kế sản phẩm mới.",
+          "en": "Apply the process to design new products."
+        },
+        "noiDung": {
+          "vi": "Thiệp sinh nhật/tiệc; lấy ý tưởng từ AI rồi tự vẽ; vẽ lại logo tiết kiệm năng lượng và nước; tranh bãi biển.",
+          "en": "A birthday or party card; ideas from AI, then draw yourself; redrawing the save-energy-and-water logo; a beach picture."
+        },
+        "sanPham": {
+          "vi": "Một sản phẩm tự chọn (làm tiếp ở nhà).",
+          "en": "One product of their choice (finished at home)."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu các lựa chọn (slide 23–26).",
+            "en": "T presents the options (slides 23–26).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chọn sản phẩm, lập kế hoạch và bắt đầu vẽ.",
+            "en": "Ss choose a product, plan and start drawing.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nói kế hoạch: “I will draw … First, …”.",
+            "en": "Ss say their plan: “I will draw … First, …”.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: AI chỉ để lấy ý tưởng, em tự vẽ bằng vectơ.",
+            "en": "T concludes: use AI only for ideas, then draw it yourself in vector.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          27,
+          30
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Đúng/Sai; tổng kết; Worksheet 15; chuẩn bị Bài 16.",
+          "en": "Matching, true/false; summary; Worksheet 15; preparing Lesson 16."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 27–28), chiếu tổng kết (slide 29).",
+            "en": "T runs the games (slides 27–28) and shows the summary (slide 29).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 15, dặn chuẩn bị Bài 16 (slide 30).",
+            "en": "T comments, sets Worksheet 15 and asks Ss to prepare Lesson 16 (slide 30).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);
