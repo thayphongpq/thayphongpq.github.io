@@ -446,3 +446,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Why are headlines bigger and bolder than the text?", "Vì sao tiêu đề to, đậm hơn nội dung?", "So readers see the main points first (để người đọc thấy ý chính trước)."]]}, "7": {"g": [["List several fonts; the browser uses the first one it has.", "Liệt kê nhiều phông; trình duyệt dùng phông đầu tiên có sẵn."]], "t": [["serif", "/ˈserɪf/", "phông có chân"], ["sans-serif", "/ˌsæn ˈserɪf/", "phông không chân"]]}, "8": {"t": [["font weight", "/fɒnt weɪt/", "độ đậm"], ["em", "/em/", "đơn vị em (theo cỡ phông cha)"]], "q": [["If the parent is 16px, how big is 2em?", "Nếu phần tử cha 16px thì 2em bằng bao nhiêu?", "32px"]]}, "9": {"g": [["Colours can be names, hex codes or rgb values.", "Màu có thể viết bằng tên, mã hex hoặc giá trị rgb."]], "t": [["hex code", "/heks kəʊd/", "mã màu hệ 16"], ["line height", "/laɪn haɪt/", "chiều cao dòng"]]}, "10": {"m": "Cho HS nhập 1.5em, 150%, 24px để so sánh kết quả."}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["Child elements inherit many styles from their parent.", "Phần tử con thừa kế nhiều kiểu từ phần tử cha."], ["If two rules conflict, the later one wins.", "Nếu hai quy tắc mâu thuẫn, quy tắc sau thắng."]], "t": [["inheritance", "/ɪnˈherɪtəns/", "thừa kế"], ["priority", "/praɪˈɒrəti/", "độ ưu tiên"]]}, "13": {"q": [["Two rules give h1 red then blue. Which colour wins?", "Hai quy tắc cho h1 đỏ rồi xanh. Màu nào thắng?", "Blue, the later rule (quy tắc sau)."]]}, "14": {"g": [["Inline style has the highest priority; the star selector has the lowest.", "Kiểu nội tuyến ưu tiên cao nhất; bộ chọn * thấp nhất."]]}, "15": {"l": [["Do Task 1, then show your partner before Task 2.", "Làm Nhiệm vụ 1, cho bạn xem rồi làm Nhiệm vụ 2."]]}, "16": {"q": [["Why does font-size: 16; not work?", "Vì sao font-size: 16; không có tác dụng?", "It needs a unit, 16px (thiếu đơn vị)."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["Which property makes text bold?", "Thuộc tính nào làm chữ đậm?", "font-weight"]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

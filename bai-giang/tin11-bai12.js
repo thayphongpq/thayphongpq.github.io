@@ -449,3 +449,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Can a normal user open a database file and read it directly?", "Người dùng thường có mở trực tiếp tệp CSDL đọc được không?", "No, they need special software (cần phần mềm chuyên dụng)."]]}, "7": {"g": [["A database management system, or DBMS, is software for creating and using databases.", "Hệ quản trị CSDL là phần mềm để tạo và sử dụng CSDL."]], "t": [["DBMS", "/ˌdiː biː em ˈes/", "hệ quản trị cơ sở dữ liệu"]]}, "8": {"g": [["Data definition means creating tables and choosing data types.", "Định nghĩa dữ liệu là tạo bảng và chọn kiểu dữ liệu."]], "t": [["data definition", "/ˈdeɪtə ˌdefɪˈnɪʃn/", "định nghĩa dữ liệu"], ["borrow", "/ˈbɒrəʊ/", "mượn"]], "q": [["Which tables does a library database need?", "CSDL thư viện cần những bảng nào?", "Books, Readers and Loans (Sách, Bạn đọc, Mượn trả)."]]}, "9": {"t": [["constraint", "/kənˈstreɪnt/", "ràng buộc"], ["unique", "/juˈniːk/", "duy nhất"]], "m": "Cho HS thử thêm sách trùng mã để thấy hệ quản trị từ chối."}, "10": {"g": [["The DBMS controls who can add, edit or only view data.", "Hệ quản trị kiểm soát ai được thêm, sửa hay chỉ xem dữ liệu."]], "t": [["backup", "/ˈbækʌp/", "sao lưu"]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["A transaction must finish completely or not at all.", "Giao tác phải hoàn tất trọn vẹn hoặc không thực hiện gì."]], "t": [["transaction", "/trænˈzækʃn/", "giao tác"]], "q": [["Why can't both readers borrow the last copy?", "Vì sao hai bạn đọc không thể cùng mượn bản sách cuối?", "The DBMS handles one transaction at a time (xử lí từng giao tác)."]]}, "13": {"l": [["Describe the steps to look up exam results.", "Mô tả các bước tra cứu điểm thi."]], "m": "Nhắc HS chỉ tra cứu bằng số báo danh của chính mình hoặc dữ liệu mẫu."}, "14": {"q": [["Is Excel a DBMS?", "Excel có phải hệ quản trị CSDL không?", "No, it is a spreadsheet, though it can store simple tables (không, là bảng tính)."]]}, "15": {"g": [["In a distributed database, data is stored on many computers in different places.", "Trong CSDL phân tán, dữ liệu lưu trên nhiều máy ở nhiều nơi."]], "t": [["centralised", "/ˈsentrəlaɪzd/", "tập trung"], ["distributed", "/dɪˈstrɪbjuːtɪd/", "phân tán"]]}, "16": {"m": "Nhắc HS kiểm tra lại câu truy vấn do AI tạo trước khi chạy trên dữ liệu thật."}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What does DBMS stand for?", "DBMS là viết tắt của gì?", "Database management system."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

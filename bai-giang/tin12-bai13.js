@@ -437,3 +437,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Do you want to write the same style ten times?", "Em có muốn viết cùng một kiểu mười lần không?", "No – we need a faster way (cần cách nhanh hơn)."]]}, "7": {"q": [["Which way is faster when you want to change the colour later?", "Cách nào nhanh hơn khi muốn đổi màu sau này?", "Way 2, CSS: change it in one place (sửa một chỗ)."]]}, "8": {"g": [["CSS stands for Cascading Style Sheets.", "CSS là viết tắt của Cascading Style Sheets."], ["HTML gives the content; CSS gives the look.", "HTML tạo nội dung; CSS tạo hình thức."]], "t": [["style sheet", "/staɪl ʃiːt/", "bảng định kiểu"], ["cascading", "/kæˈskeɪdɪŋ/", "xếp chồng, phân tầng"]]}, "9": {"g": [["A rule has a selector and a declaration block in curly brackets.", "Một quy tắc gồm bộ chọn và khối khai báo trong ngoặc nhọn."]], "t": [["selector", "/sɪˈlektə/", "bộ chọn"], ["declaration", "/ˌdekləˈreɪʃn/", "khai báo"], ["property", "/ˈprɒpəti/", "thuộc tính"]]}, "10": {"m": "Cho HS cố ý quên dấu ; để chương trình chỉ ra khai báo bị lỗi."}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["External CSS is in a separate .css file that many pages can share.", "CSS ngoài nằm trong tệp .css riêng, nhiều trang dùng chung."]], "t": [["internal", "/ɪnˈtɜːnl/", "bên trong"], ["external", "/ɪkˈstɜːnl/", "bên ngoài"], ["inline", "/ˈɪnlaɪn/", "nội tuyến"]], "q": [["Which kind is best for a website with 50 pages?", "Loại nào tốt nhất cho website 50 trang?", "External CSS."]]}, "13": {"m": "Cho HS dự đoán số chỗ phải sửa với mỗi cách trước khi chạy chương trình."}, "14": {"t": [["consistent", "/kənˈsɪstənt/", "thống nhất"]]}, "15": {"l": [["Link your CSS file with the link tag in the head.", "Liên kết tệp CSS bằng thẻ link trong phần head."]], "m": "Kiểm tra tên tệp CSS và đường dẫn href nếu kiểu không áp dụng."}, "16": {"q": [["What is wrong with color = red;?", "color = red; sai ở đâu?", "Use a colon, not an equals sign: color: red;"]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What are the three ways to add CSS?", "Ba cách đưa CSS vào trang là gì?", "Inline, internal and external."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

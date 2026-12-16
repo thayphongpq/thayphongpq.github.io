@@ -439,3 +439,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"g": [["A data model is a way of organising data.", "Mô hình dữ liệu là cách tổ chức dữ liệu."]], "t": [["data model", "/ˈdeɪtə ˈmɒdl/", "mô hình dữ liệu"]]}, "7": {"q": [["Why do we store composers in a separate table?", "Vì sao lưu nhạc sĩ trong bảng riêng?", "To avoid repeating their names for every song (tránh lặp dữ liệu)."]], "t": [["composer", "/kəmˈpəʊzə/", "nhạc sĩ"]]}, "8": {"m": "Cho HS tra cứu một bài hát tên quen thuộc và đọc to tên nhạc sĩ bằng câu tiếng Anh."}, "9": {"g": [["In a relational database, each row is a record and each column is a field.", "Trong CSDL quan hệ, mỗi hàng là bản ghi, mỗi cột là trường."]], "t": [["relational", "/rɪˈleɪʃənl/", "quan hệ"], ["field", "/fiːld/", "trường"]]}, "10": {"g": [["A primary key identifies each record; no two records have the same value.", "Khoá chính xác định mỗi bản ghi; không có hai bản ghi trùng giá trị."]], "t": [["primary key", "/ˈpraɪməri kiː/", "khoá chính"]], "q": [["Is the student's name a good primary key? Why?", "Họ tên HS có phải khoá chính tốt không? Vì sao?", "No, two students can have the same name (có thể trùng tên)."]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["A foreign key is a field that links to the primary key of another table.", "Khoá ngoài là trường liên kết đến khoá chính của bảng khác."]], "t": [["foreign key", "/ˈfɒrən kiː/", "khoá ngoài"]]}, "13": {"t": [["join", "/dʒɔɪn/", "kết nối (bảng)"]], "m": "Cho HS thêm bài hát có mã nhạc sĩ không tồn tại để thấy chương trình báo lỗi khoá ngoài."}, "14": {"t": [["data type", "/ˈdeɪtə taɪp/", "kiểu dữ liệu"], ["text", "/tekst/", "văn bản"], ["date", "/deɪt/", "ngày"]]}, "15": {"l": [["Choose a primary key for each table and explain why.", "Chọn khoá chính cho mỗi bảng và giải thích."]], "m": "Chia nhóm, mỗi nhóm một bảng; trình bày bằng câu khung: The primary key is… because…"}, "16": {"m": "Nhắc HS AI chỉ gợi ý thiết kế; người thiết kế phải kiểm tra khoá và kiểu dữ liệu."}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What is the difference between a primary key and a foreign key?", "Khoá chính và khoá ngoài khác nhau thế nào?", "A primary key identifies a record; a foreign key links to another table's primary key."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();
