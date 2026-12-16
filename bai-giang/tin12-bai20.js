@@ -436,3 +436,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"g": [["WannaCry locked files on thousands of computers and asked for money.", "WannaCry khoá tệp trên hàng nghìn máy và đòi tiền chuộc."]], "t": [["ransomware", "/ˈrænsəmweə/", "mã độc tống tiền"]], "q": [["How could updating Windows have stopped WannaCry?", "Cập nhật Windows có thể ngăn WannaCry thế nào?", "The update fixed the security hole it used (vá lỗ hổng)."]]}, "7": {"t": [["network administrator", "/ˈnetwɜːk ədˈmɪnɪstreɪtə/", "quản trị mạng"], ["system administrator", "/ˈsɪstəm ədˈmɪnɪstreɪtə/", "quản trị hệ thống"]]}, "8": {"t": [["firewall", "/ˈfaɪəwɔːl/", "tường lửa"], ["patch", "/pætʃ/", "bản vá"]]}, "9": {"g": [["Before an attack, prevent it; during it, limit the damage; after it, recover and learn.", "Trước tấn công thì phòng ngừa; trong lúc thì hạn chế thiệt hại; sau đó khôi phục và rút kinh nghiệm."]], "t": [["prevent", "/prɪˈvent/", "phòng ngừa"], ["recover", "/rɪˈkʌvə/", "khôi phục"]]}, "10": {"m": "Cho HS mô tả một sự cố bằng tiếng Anh và đoán ai xử lí trước khi chạy chương trình."}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"l": [["Discuss in pairs and give one reason for the demand.", "Thảo luận theo cặp, nêu một lí do của nhu cầu."]]}, "13": {"q": [["Why are unpatched machines dangerous for the whole network?", "Vì sao máy chưa vá nguy hiểm cho cả mạng?", "Malware can enter through them and spread (mã độc vào qua đó và lây lan)."]]}, "14": {"t": [["certificate", "/səˈtɪfɪkət/", "chứng chỉ"]]}, "15": {"g": [["Administrators have high rights, so they must be honest and keep secrets.", "Người quản trị có quyền cao nên phải trung thực, giữ bí mật."]], "t": [["ethics", "/ˈeθɪks/", "đạo đức nghề nghiệp"]]}, "16": {"l": [["Explain each job with an example from the company.", "Giải thích từng công việc bằng ví dụ ở công ty."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What should an administrator do after a cyber incident?", "Sau sự cố an ninh mạng, người quản trị nên làm gì?", "Recover the systems and learn from it."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

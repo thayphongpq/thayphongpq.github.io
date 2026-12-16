@@ -450,3 +450,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Why pay for maintenance when nothing is broken?", "Vì sao trả tiền bảo trì khi chưa có gì hỏng?", "To prevent faults and save money later (phòng lỗi, tiết kiệm về sau)."]], "t": [["maintenance", "/ˈmeɪntənəns/", "bảo trì"]]}, "7": {"g": [["Repair fixes faults; maintenance keeps devices working well.", "Sửa chữa khắc phục lỗi; bảo trì giữ thiết bị hoạt động tốt."]], "t": [["repair", "/rɪˈpeə/", "sửa chữa"], ["fault", "/fɔːlt/", "lỗi, hỏng hóc"]]}, "8": {"l": [["Choose one job and give your own example.", "Chọn một công việc và nêu ví dụ của em."]]}, "9": {"t": [["technician", "/tekˈnɪʃn/", "kĩ thuật viên"], ["troubleshoot", "/ˈtrʌblʃuːt/", "khắc phục sự cố"]], "q": [["Why does a technician need English?", "Vì sao kĩ thuật viên cần tiếng Anh?", "Manuals and software are often in English (tài liệu, phần mềm thường bằng tiếng Anh)."]]}, "10": {"m": "Cho HS mô tả lỗi máy tính ở nhà bằng một câu tiếng Anh và nhập vào chương trình."}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"t": [["demand", "/dɪˈmɑːnd/", "nhu cầu"]]}, "13": {"m": "Dùng tin tuyển dụng mẫu; khuyến khích HS ghi ra kĩ năng còn thiếu để học thêm."}, "14": {"q": [["Where can you study to become an IT technician?", "Em có thể học ở đâu để làm kĩ thuật viên CNTT?", "Vocational colleges or universities (cao đẳng, đại học)."]]}, "15": {"g": [["Always unplug the computer before you open it.", "Luôn rút điện trước khi mở máy."], ["Never look at customers' private files.", "Không bao giờ xem tệp riêng của khách hàng."]], "t": [["honest", "/ˈɒnɪst/", "trung thực"], ["unplug", "/ˌʌnˈplʌɡ/", "rút điện"]]}, "16": {"l": [["Find two job ads and write the skills they ask for.", "Tìm hai tin tuyển dụng và ghi các kĩ năng yêu cầu."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What is the difference between repair and maintenance?", "Sửa chữa và bảo trì khác nhau thế nào?", "Repair fixes faults; maintenance prevents them."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

@@ -454,3 +454,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Which software will we use to create the database?", "Ta dùng phần mềm nào để tạo CSDL?", "HeidiSQL connected to MySQL."]]}, "7": {"l": [["Create a database called mymusic.", "Tạo CSDL tên mymusic."]]}, "8": {"g": [["Right-click the session, choose Create new, then Database.", "Nháy phải phiên làm việc, chọn Create new, rồi Database."]], "t": [["session", "/ˈseʃn/", "phiên làm việc"]]}, "9": {"g": [["utf8mb4 stores Vietnamese letters and emoji correctly.", "utf8mb4 lưu đúng chữ tiếng Việt và biểu tượng cảm xúc."]], "t": [["collation", "/kəˈleɪʃn/", "bảng mã sắp xếp"]]}, "10": {"l": [["Add the fields and choose a data type for each.", "Thêm các trường và chọn kiểu dữ liệu cho từng trường."]], "t": [["INT", "/ɪnt/", "số nguyên"], ["VARCHAR", "/ˈvɑːkɑː/", "chuỗi độ dài thay đổi"]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"q": [["Why must tenNhacsi be a unique key?", "Vì sao tenNhacsi cần là khoá duy nhất?", "So the same composer is not entered twice (tránh nhập trùng)."]], "t": [["index", "/ˈɪndeks/", "chỉ mục"]]}, "13": {"m": "Cho HS cố tình bỏ khoá chính để chương trình báo lỗi, giống khi bấm Save trong HeidiSQL."}, "14": {"q": [["You forgot to tick AUTO_INCREMENT. What happens?", "Quên đánh dấu AUTO_INCREMENT thì sao?", "You must type the id yourself each time (phải tự gõ mã)."]]}, "15": {"l": [["Create the table casi on your own.", "Tự tạo bảng casi."]]}, "16": {"m": "Cho HS so câu lệnh AI viết với bảng đã tạo trong HeidiSQL, tìm chỗ khác nhau."}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["Which character set should we use for Vietnamese names?", "Nên dùng bảng mã nào cho tên tiếng Việt?", "utf8mb4"]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

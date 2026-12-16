@@ -469,3 +469,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["What is the problem with keeping all music data in one big list?", "Lưu mọi dữ liệu nhạc trong một danh sách lớn có vấn đề gì?", "Data is repeated and may become inconsistent (lặp, dễ không nhất quán)."]]}, "7": {"g": [["Designing a database starts by studying what data the website needs.", "Thiết kế CSDL bắt đầu bằng tìm hiểu website cần dữ liệu gì."]], "t": [["design", "/dɪˈzaɪn/", "thiết kế"], ["recording", "/rɪˈkɔːdɪŋ/", "bản thu âm"]]}, "8": {"l": [["Find the data that repeats in the table.", "Tìm dữ liệu bị lặp trong bảng."]]}, "9": {"q": [["If a composer's name is misspelled in one row, what happens?", "Nếu tên nhạc sĩ gõ sai ở một hàng, điều gì xảy ra?", "Searches miss that row; data is inconsistent (tìm sót, không nhất quán)."]]}, "10": {"g": [["We split the data into four tables: composers, songs, singers and recordings.", "Ta tách dữ liệu thành bốn bảng: nhạc sĩ, bản nhạc, ca sĩ, bản thu âm."]], "t": [["split", "/splɪt/", "tách"]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"t": [["unique key", "/juˈniːk kiː/", "khoá duy nhất"]], "q": [["Which field links songs to composers?", "Trường nào liên kết bản nhạc với nhạc sĩ?", "idNhacsi, a foreign key in bannhac."]]}, "13": {"m": "Cho HS thử chèn bản nhạc với mã nhạc sĩ không có để thấy khoá ngoài chặn lại."}, "14": {"q": [["Why is the id field an integer, not text?", "Vì sao trường id là số nguyên, không phải văn bản?", "It is shorter and faster to compare and join (ngắn, so sánh nhanh)."]]}, "15": {"l": [["Design the tables for your own topic in groups.", "Thiết kế bảng cho đề tài của nhóm em."]], "m": "Gợi ý đề tài gần gũi: thư viện lớp, câu lạc bộ, giải bóng đá trường."}, "16": {"m": "Nhắc HS so thiết kế của AI với năm bước đã học, tìm chỗ thiếu khoá hoặc lặp dữ liệu."}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["Why do we split data into several tables?", "Vì sao tách dữ liệu thành nhiều bảng?", "To reduce redundancy and avoid inconsistency."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();
