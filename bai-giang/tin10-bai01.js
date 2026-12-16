@@ -861,3 +861,798 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "data",
+              "/ˈdeɪtə/",
+              "dữ liệu"
+            ],
+            [
+              "information",
+              "/ˌɪnfəˈmeɪʃn/",
+              "thông tin"
+            ],
+            [
+              "process",
+              "/ˈprəʊses/",
+              "xử lí"
+            ],
+            [
+              "bit",
+              "/bɪt/",
+              "bit (đơn vị nhỏ nhất)"
+            ],
+            [
+              "byte",
+              "/baɪt/",
+              "byte (8 bit)"
+            ],
+            [
+              "kilobyte (KB)",
+              "/ˈkɪləbaɪt/",
+              "kilobyte"
+            ],
+            [
+              "storage",
+              "/ˈstɔːrɪdʒ/",
+              "lưu trữ"
+            ],
+            [
+              "digital device",
+              "/ˈdɪdʒɪtl dɪˈvaɪs/",
+              "thiết bị số"
+            ],
+            [
+              "transmit",
+              "/trænzˈmɪt/",
+              "truyền"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "data",
+        "/ˈdeɪtə/",
+        "dữ liệu"
+      ],
+      [
+        "information",
+        "/ˌɪnfəˈmeɪʃn/",
+        "thông tin"
+      ],
+      [
+        "process",
+        "/ˈprəʊses/",
+        "xử lí"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: data.",
+        "Các em nghe và nhắc lại: data."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính, ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô Python chạy ngay trên trang).",
+          "en": "Computer, TV (or projector); this bilingual slideshow (Python runs on the page)."
+        },
+        {
+          "vi": "Một thẻ nhớ hoặc USB, một đồng hồ cơ và một điện thoại để học sinh so sánh thiết bị số.",
+          "en": "A memory card or USB stick, a mechanical watch and a phone so students can compare digital devices."
+        },
+        {
+          "vi": "Phiếu từ vựng và phiếu bài tập Worksheet 1 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 1 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook (Connecting knowledge with life), notebook."
+        },
+        {
+          "vi": "Máy tính bỏ túi để đổi đơn vị.",
+          "en": "A calculator for unit conversion."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ và một phần Worksheet 1 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “Data is …, information is …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk and part of Worksheet 1 in English. Beginner classes: Level 1 – only the word list and the frame “Data is …, information is …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "data",
+          "am": "/ˈdeɪtə/",
+          "nghia": "dữ liệu",
+          "cau": "Data can be text, images or sound."
+        },
+        {
+          "tu": "information",
+          "am": "/ˌɪnfəˈmeɪʃn/",
+          "nghia": "thông tin",
+          "cau": "Information is the meaning that people get from data."
+        },
+        {
+          "tu": "process",
+          "am": "/ˈprəʊses/",
+          "nghia": "xử lí",
+          "cau": "A computer processes data very quickly."
+        },
+        {
+          "tu": "bit",
+          "am": "/bɪt/",
+          "nghia": "bit (đơn vị nhỏ nhất)",
+          "cau": "A bit is 0 or 1."
+        },
+        {
+          "tu": "byte",
+          "am": "/baɪt/",
+          "nghia": "byte (8 bit)",
+          "cau": "One byte is eight bits."
+        },
+        {
+          "tu": "kilobyte (KB)",
+          "am": "/ˈkɪləbaɪt/",
+          "nghia": "kilobyte",
+          "cau": "One kilobyte is 1,024 bytes."
+        },
+        {
+          "tu": "storage",
+          "am": "/ˈstɔːrɪdʒ/",
+          "nghia": "lưu trữ",
+          "cau": "A memory card is a storage device."
+        },
+        {
+          "tu": "digital device",
+          "am": "/ˈdɪdʒɪtl dɪˈvaɪs/",
+          "nghia": "thiết bị số",
+          "cau": "A smartphone is a digital device."
+        },
+        {
+          "tu": "transmit",
+          "am": "/trænzˈmɪt/",
+          "nghia": "truyền",
+          "cau": "Email transmits information in a few seconds."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Định nghĩa",
+              "en": "Defining"
+            },
+            "mau": [
+              "Data is what a computer stores and processes.",
+              "Information is the meaning of data for people."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "So sánh",
+              "en": "Comparing"
+            },
+            "mau": [
+              "Email is faster and cheaper than post.",
+              "A gigabyte is bigger than a megabyte."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Đổi đơn vị",
+              "en": "Converting units"
+            },
+            "mau": [
+              "One megabyte is 1,024 kilobytes.",
+              "To change MB into KB, we multiply by 1,024."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nêu ưu điểm",
+              "en": "Giving advantages"
+            },
+            "mau": [
+              "Digital devices process information quickly and accurately.",
+              "They can store a lot of data in a small space."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh nói và viết tiếng Anh khi giải ô chữ, khi trả lời câu hỏi “one information – many kinds of data”, khi đọc kết quả đổi đơn vị trong ô Python và khi chơi Ghép thẻ, Đúng/Sai.",
+          "en": "Students speak and write English when they solve the crossword, answer “one piece of information – many kinds of data”, read the unit-conversion output in Python and play the matching and true/false games."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Phân biệt thông tin và dữ liệu; quá trình xử lí thông tin; bit, byte và các đơn vị lưu trữ; ưu điểm của thiết bị số.",
+          "en": "Data and information; the information processing cycle; bits, bytes and storage units; advantages of digital devices."
+        },
+        "communication": {
+          "vi": "Dùng từ khoá và mẫu câu để định nghĩa, so sánh, đổi đơn vị và nêu ưu điểm; trả lời ngắn trong nhóm.",
+          "en": "Use the key words and frames to define, compare, convert units and give advantages; answer briefly in groups."
+        },
+        "cognition": {
+          "vi": "Phân loại ví dụ thành dữ liệu hay thông tin; tính toán đổi đơn vị; suy luận khi dữ liệu thiếu thì thông tin sai.",
+          "en": "Classify examples as data or information; calculate unit conversions; reason why missing data gives wrong information."
+        },
+        "culture": {
+          "vi": "Dùng thiết bị số có trách nhiệm; bảo vệ thông tin cá nhân khi dùng AI và mạng.",
+          "en": "Use digital devices responsibly; protect personal information when using AI and the Internet."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Data is what a computer receives, stores and processes (text, numbers, images, sound). Information is the meaning that people get from data.",
+          "The information processing cycle: receive data → process data → give the result (output).",
+          "One piece of information can come from many kinds of data, and one piece of data can give different information.",
+          "A bit is the smallest unit (0 or 1). 1 byte = 8 bits; 1 KB = 1,024 bytes; 1 MB = 1,024 KB; 1 GB = 1,024 MB; 1 TB = 1,024 GB.",
+          "Digital devices store, process and transmit information quickly, accurately and automatically, with a large capacity."
+        ],
+        "viDu": {
+          "de": "A song file is 3 MB. How many kilobytes is it?",
+          "buoc": [
+            "Step 1 – Remember: 1 MB = 1,024 KB.",
+            "Step 2 – Change MB into KB, so multiply: 3 × 1,024.",
+            "Step 3 – Answer: the file is 3,072 KB."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which unit is the smallest?",
+            "chon": [
+              "byte",
+              "bit",
+              "kilobyte",
+              "megabyte"
+            ],
+            "dung": 1,
+            "dap": "B. bit."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "data",
+                "dữ liệu"
+              ],
+              [
+                "information",
+                "thông tin"
+              ],
+              [
+                "storage",
+                "lưu trữ"
+              ],
+              [
+                "transmit",
+                "truyền"
+              ]
+            ],
+            "dap": "1 – dữ liệu; 2 – thông tin; 3 – lưu trữ; 4 – truyền."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "Data and information are always the same.",
+                "dung": false
+              },
+              {
+                "en": "1 byte = 8 bits.",
+                "dung": true
+              },
+              {
+                "en": "A mechanical watch is a digital device.",
+                "dung": false
+              },
+              {
+                "en": "Email transmits information faster than post.",
+                "dung": true
+              }
+            ],
+            "dap": "F – T – F – T."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: 2 GB = ______ MB; 4,096 KB = ______ MB.",
+            "dap": "2,048; 4."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Give one example where the same data gives different information. Write one or two English sentences.",
+            "dap": "Example: The sound of a school drum means “break time” to students, but “the end of the lesson” to teachers."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 1 (Thông tin và xử lí thông tin)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Phân biệt được thông tin và dữ liệu, nêu được ví dụ.",
+            "en": "Tells data from information and gives examples."
+          },
+          {
+            "vi": "Đổi đúng giữa bit, byte, KB, MB, GB, TB.",
+            "en": "Converts correctly between bit, byte, KB, MB, GB and TB."
+          },
+          {
+            "vi": "Nêu được ít nhất ba ưu điểm của việc lưu trữ, xử lí và truyền thông tin bằng thiết bị số.",
+            "en": "Gives at least three advantages of storing, processing and transmitting information with digital devices."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: data, information, process, bit, byte, storage, digital device.",
+            "en": "Uses the key words correctly: data, information, process, bit, byte, storage, digital device."
+          },
+          {
+            "vi": "Nói hoặc viết được câu định nghĩa và câu đổi đơn vị theo mẫu.",
+            "en": "Says or writes definition and unit-conversion sentences with the frames."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết một câu tiếng Anh phân biệt dữ liệu và thông tin.",
+            "en": "Write one English sentence that shows the difference between data and information."
+          },
+          {
+            "vi": "Đổi 5 MB ra KB.",
+            "en": "Change 5 MB into KB."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ bí mật",
+          "en": "Warm-up: objectives, key words, secret crossword"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu bài; làm quen từ vựng; khơi gợi hiểu biết về thông tin.",
+          "en": "Know the objectives; meet the key words; recall what students know about information."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; trò ô chữ; ba nội dung của bài.",
+          "en": "Objectives; the 9-word list; the crossword game; the three parts of the lesson."
+        },
+        "sanPham": {
+          "vi": "Học sinh đọc đúng các từ; giải được từ khoá ô chữ.",
+          "en": "Students read the words correctly and find the crossword keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu bài và mục tiêu (slide 1–2), đọc mẫu bảng từ (slide 3), nêu luật ô chữ (slide 4).",
+            "en": "T introduces the lesson and objectives (slides 1–2), models the word list (slide 3) and explains the crossword (slide 4).",
+            "noi": [
+              [
+                "Today we start Informatics 10 with Lesson 1.",
+                "Hôm nay chúng ta bắt đầu Tin học 10 với Bài 1."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ, các đội chọn hàng ngang và trả lời.",
+            "en": "Ss repeat the words; teams choose rows and answer.",
+            "noi": [
+              [
+                "Choose a row, please.",
+                "Mời đội chọn hàng ngang."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword gives the answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt và giới thiệu ba nội dung (slide 5).",
+            "en": "T sums up and shows the three parts of the lesson (slide 5).",
+            "noi": [
+              [
+                "There are three parts in today's lesson.",
+                "Bài hôm nay có ba nội dung."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: thông tin và dữ liệu",
+          "en": "New knowledge 1: information and data"
+        },
+        "slide": [
+          6,
+          16
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Phân biệt thông tin và dữ liệu; nêu quá trình xử lí thông tin; hiểu tính toàn vẹn của thông tin.",
+          "en": "Tell information from data; describe the processing cycle; understand the integrity of information."
+        },
+        "noiDung": {
+          "vi": "Dữ liệu – thông tin; chu trình tiếp nhận – xử lí – đưa ra kết quả; nhiều dữ liệu một thông tin và ngược lại; ô Python dữ liệu thiếu; Hoạt động 1 và hai câu hỏi SGK.",
+          "en": "Data and information; the receive – process – output cycle; many kinds of data for one piece of information and the reverse; the missing-data Python cell; Activity 1 and two textbook questions."
+        },
+        "sanPham": {
+          "vi": "Ví dụ dữ liệu – thông tin trong vở; câu trả lời Hoạt động 1; kết quả Quick check 1.",
+          "en": "Data and information examples in notebooks; answers to Activity 1; Quick check 1 results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 6–10, cho chạy ô Python (slide 12), giao Hoạt động 1 và câu hỏi (slide 13–15).",
+            "en": "T presents slides 6–10, runs the Python cell (slide 12) and sets Activity 1 and the questions (slides 13–15).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thảo luận cặp, tìm ví dụ biển báo, tiếng trống; chạy thử ô Python.",
+            "en": "Ss discuss in pairs, find examples (road signs, the school drum) and run the Python cell.",
+            "noi": [
+              [
+                "Talk with your partner for two minutes.",
+                "Trao đổi với bạn bên cạnh hai phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đại diện cặp trả lời; cả lớp làm Quick check 1 (slide 16).",
+            "en": "Pairs answer; the class does Quick check 1 (slide 16).",
+            "noi": [
+              [
+                "Is it data or information?",
+                "Đó là dữ liệu hay thông tin?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: dữ liệu là cái máy tính lưu và xử lí, thông tin là ý nghĩa với con người.",
+            "en": "T concludes: data is what the computer stores and processes; information is its meaning for people.",
+            "noi": [
+              [
+                "Data is for the computer, information is for people.",
+                "Dữ liệu cho máy tính, thông tin cho con người."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: đơn vị lưu trữ dữ liệu",
+          "en": "New knowledge 2: units of data storage"
+        },
+        "slide": [
+          17,
+          25
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Biết dữ liệu lưu dạng dãy bit; đổi giữa các đơn vị lưu trữ.",
+          "en": "Know that data is stored as bit sequences; convert between storage units."
+        },
+        "noiDung": {
+          "vi": "Bit, mã 8 bit của kí tự, byte; KB, MB, GB, TB; câu hỏi đổi ra KB; hai ô Python đổi chữ thành bit và đổi đơn vị.",
+          "en": "Bits, 8-bit character codes, bytes; KB, MB, GB, TB; the KB question; two Python cells (letters into bits, unit conversion)."
+        },
+        "sanPham": {
+          "vi": "Bảng đơn vị trong vở; kết quả đổi đơn vị; Quick check 2.",
+          "en": "A unit table in notebooks; conversion answers; Quick check 2."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 18–20 và 22, giao câu hỏi đổi đơn vị (slide 23), cho chạy ô Python (slide 21, 24).",
+            "en": "T presents slides 18–20 and 22, sets the conversion question (slide 23) and runs the Python cells (slides 21, 24).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS tính bằng máy tính bỏ túi rồi kiểm tra bằng Python.",
+            "en": "Ss calculate with a calculator and check with Python.",
+            "noi": [
+              [
+                "Use your calculator, then check on the computer.",
+                "Dùng máy tính bỏ túi, rồi kiểm tra trên máy."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đọc kết quả bằng tiếng Anh; làm Quick check 2 (slide 25).",
+            "en": "Ss read their results in English and do Quick check 2 (slide 25).",
+            "noi": [
+              [
+                "Read your answer: three megabytes is …",
+                "Đọc đáp án: ba megabyte bằng …"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: mỗi đơn vị gấp 1 024 lần đơn vị trước; đổi lớn ra nhỏ thì nhân.",
+            "en": "T concludes: each unit is 1,024 times the one before; from a big unit to a small one, we multiply.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: lưu trữ, xử lí và truyền thông tin bằng thiết bị số",
+          "en": "New knowledge 3: storing, processing and transmitting information with digital devices"
+        },
+        "slide": [
+          26,
+          32
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Nhận biết thiết bị số; nêu ưu điểm của thiết bị số.",
+          "en": "Recognise digital devices; give their advantages."
+        },
+        "noiDung": {
+          "vi": "Hoạt động 2 SGK: thiết bị nào là thiết bị số; ưu điểm; Quick check 3; câu hỏi thư bưu điện – email, số hoá sách; ô Python thẻ nhớ.",
+          "en": "Textbook Activity 2: which devices are digital; advantages; Quick check 3; questions on post vs email and digitising books; the memory-card Python cell."
+        },
+        "sanPham": {
+          "vi": "Danh sách thiết bị số; bảng ưu điểm; câu trả lời so sánh.",
+          "en": "A list of digital devices; a table of advantages; comparison answers."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV cho HS quan sát đồ vật thật, giao Hoạt động 2 (slide 27), giảng ưu điểm (slide 28–29).",
+            "en": "T shows real objects, sets Activity 2 (slide 27) and presents the advantages (slides 28–29).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm phân loại thiết bị, so sánh thư bưu điện và email (slide 31), chạy ô Python (slide 32).",
+            "en": "Groups classify the devices, compare post and email (slide 31) and run the Python cell (slide 32).",
+            "noi": [
+              [
+                "Work in groups of four.",
+                "Làm việc nhóm bốn bạn."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm trình bày bằng mẫu câu “Email is faster and cheaper than post”; làm Quick check 3 (slide 30).",
+            "en": "Groups present with the frame “Email is faster and cheaper than post” and do Quick check 3 (slide 30).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt các ưu điểm: nhanh, chính xác, tự động, dung lượng lớn, truyền đi xa.",
+            "en": "T concludes the advantages: fast, accurate, automatic, large capacity, long-distance transmission.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          33,
+          39
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Vận dụng kiến thức vào điểm số, thẻ nhớ, CCCD gắn chip, AI; củng cố bằng trò chơi.",
+          "en": "Apply the lesson to marks, memory cards, chip-based ID cards and AI; consolidate with games."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1, 2 SGK; vận dụng thẻ căn cước gắn chip, chụp ảnh số; AI xử lí thông tin; Ghép thẻ, Hộp quà, Đúng/Sai.",
+          "en": "Textbook exercises 1 and 2; chip-based ID cards and digital photos; AI processes information; matching, mystery boxes and true/false games."
+        },
+        "sanPham": {
+          "vi": "Lời giải bài tập; đáp án trò chơi.",
+          "en": "Exercise solutions; game answers."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 33–34), giới thiệu vận dụng (slide 35–36), tổ chức trò chơi (slide 37–39).",
+            "en": "T sets the exercises (slides 33–34), presents the applications (slides 35–36) and runs the games (slides 37–39).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm bài cá nhân, rồi chơi theo đội.",
+            "en": "Ss work alone, then play in teams.",
+            "noi": [
+              [
+                "Do it on your own first.",
+                "Các em tự làm trước."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS lên bảng trình bày lời giải; đội trả lời trò chơi.",
+            "en": "Ss show their solutions on the board; teams answer the games.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chữa bài, tổng điểm các đội, nhắc không đưa thông tin cá nhân cho chatbot.",
+            "en": "T corrects the work, totals the team points and reminds Ss not to give personal information to chatbots.",
+            "noi": [
+              [
+                "Never share your personal information with a chatbot.",
+                "Không bao giờ đưa thông tin cá nhân cho chatbot."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Tổng kết và giao nhiệm vụ về nhà",
+          "en": "Summary and homework"
+        },
+        "slide": [
+          40,
+          41
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Hệ thống ý chính; kiểm tra nhanh bằng phiếu ra lớp.",
+          "en": "Review the key points; check learning with an exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghi nhớ; phiếu ra lớp 2 câu; Worksheet 1 về nhà; chuẩn bị Bài 2.",
+          "en": "Key points; a two-question exit ticket; Worksheet 1 for homework; preparing Lesson 2."
+        },
+        "sanPham": {
+          "vi": "Phiếu ra lớp; nhiệm vụ về nhà ghi trong vở.",
+          "en": "Exit tickets; homework in notebooks."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu tóm tắt và phiếu ra lớp (slide 40).",
+            "en": "T shows the summary and the exit ticket (slide 40).",
+            "noi": [
+              [
+                "Let's sum up today's lesson.",
+                "Cùng tổng kết bài hôm nay."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm phiếu ra lớp.",
+            "en": "Ss do the exit ticket.",
+            "noi": [
+              [
+                "Write your answers on a piece of paper.",
+                "Ghi đáp án ra giấy."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Hai HS đọc câu trả lời.",
+            "en": "Two Ss read their answers.",
+            "noi": [
+              [
+                "Read your sentence, please.",
+                "Đọc câu của em."
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét tiết học, giao Worksheet 1, dặn chuẩn bị Bài 2 (slide 41).",
+            "en": "T comments on the lesson, sets Worksheet 1 and asks Ss to prepare Lesson 2 (slide 41).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

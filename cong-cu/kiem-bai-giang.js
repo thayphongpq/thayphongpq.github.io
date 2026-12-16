@@ -83,7 +83,7 @@ for (const f of process.argv.slice(2)) {
     (s.lenh || []).forEach((c, j) => { if (!Array.isArray(c) || c.length !== 2) loi.push(n + ".lenh[" + j + "] cần [en, vi]"); });
     (s.tu || []).forEach((c, j) => { if (!Array.isArray(c) || c.length !== 3) loi.push(n + ".tu[" + j + "] cần [từ, IPA, nghĩa]"); });
     if (!s.bia && !(s.giang && s.giang.length)) canh.push(n + ": không có lời giảng");
-    if (s.ppt) loi.push(n + ": không dùng ppt (không có tệp PowerPoint giải nén)");
+    if (s.ppt && !BG.pptx) loi.push(n + ": không dùng ppt (không có tệp PowerPoint giải nén)");
   });
   // Kế hoạch bài dạy (BG.khbd) – dùng cho ke-hoach.html và tệp Word
   if (BG.khbd) {
