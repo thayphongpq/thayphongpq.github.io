@@ -449,12 +449,12 @@ window.BAI_GIANG = {
       ppt: 14, tieu: { vi: "Luyện tập 2: chụp, tìm, xem, xoá ảnh", en: "Exercise 2: take, find, view and delete a photo" },
       giang: [
         ["Exercise 2: take a photo with your smartphone. Find it in the file manager, open it, then delete it.", "Luyện tập 2: chụp một ảnh bằng điện thoại. Tìm ảnh trong trình quản lí tệp, mở xem rồi xoá."],
-        ["Watch the video first, then do it yourself.", "Xem video trước rồi tự làm."]
+        ["Watch me first, then do it yourself.", "Xem thầy/cô làm mẫu rồi tự làm."]
       ],
       hoiGV: [["Which folder did you open?", "Em đã mở thư mục nào?", "Internal storage → DCIM → Camera."]],
-      lenh: [["Watch the video carefully.", "Xem kĩ video."], ["Now it's your turn.", "Bây giờ đến lượt các em."]],
+      lenh: [["Watch my demo carefully.", "Xem kĩ thầy/cô làm mẫu."], ["Now it's your turn.", "Bây giờ đến lượt các em."]],
       tu: [["take a photo", "/teɪk ə ˈfəʊtəʊ/", "chụp ảnh"], ["find", "/faɪnd/", "tìm"]],
-      meo: "Slide có video (media1.mp4) quay màn hình điện thoại hướng dẫn thao tác."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 15. Vận dụng ===== */
@@ -478,7 +478,7 @@ window.BAI_GIANG = {
       hoiGV: [["What do you need to connect a phone to a computer?", "Cần gì để nối điện thoại với máy tính?", "A USB cable (cáp USB) – or Bluetooth / Wi-Fi."]],
       lenh: [["Plug in the USB cable.", "Cắm cáp USB."], ["Copy and paste the photos.", "Sao chép và dán các ảnh."]],
       tu: [["USB cable", "/ˌjuː es ˈbiː ˈkeɪbl/", "cáp USB"], ["file transfer", "/faɪl ˈtrænsfɜː(r)/", "truyền tệp"], ["paste", "/peɪst/", "dán"]],
-      meo: "Slide có video (media2.mp4). iPhone: mở bằng ứng dụng Ảnh (Photos) trên Windows hoặc iTunes; chọn “Tin cậy máy tính này”."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. iPhone: mở bằng ứng dụng Ảnh (Photos) trên Windows hoặc iTunes; chọn “Tin cậy máy tính này”."
     },
 
     /* ===== 17. Vận dụng 2 (video) ===== */
@@ -494,7 +494,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Tap Upload.", "Chạm Tải lên."], ["Never share your password.", "Không bao giờ chia sẻ mật khẩu."]],
       tu: [["upload", "/ˌʌpˈləʊd/", "tải lên"], ["account", "/əˈkaʊnt/", "tài khoản"], ["sign in", "/saɪn ɪn/", "đăng nhập"]],
-      meo: "Slide có video (media3.mp4). Dung lượng miễn phí hiện nay: Google Drive 15 GB (dùng chung với Gmail, Google Photos), OneDrive 5 GB – có thể thay đổi theo chính sách của hãng."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Dung lượng miễn phí hiện nay: Google Drive 15 GB (dùng chung với Gmail, Google Photos), OneDrive 5 GB – có thể thay đổi theo chính sách của hãng."
     },
 
     /* ===== 18. Vận dụng 3 (video) ===== */
@@ -507,7 +507,7 @@ window.BAI_GIANG = {
       hoiGV: [["Can you name another app for sending photos in a class?", "Kể thêm một ứng dụng để gửi ảnh trong lớp học?", "Microsoft Teams, Google Meet, Zalo, Google Classroom."]],
       lenh: [["Open the Chat.", "Mở khung Chat."], ["Send the photo to me, please.", "Gửi ảnh cho thầy/cô nhé."]],
       tu: [["meeting", "/ˈmiːtɪŋ/", "buổi họp, buổi học trực tuyến"], ["chat", "/tʃæt/", "trò chuyện"], ["everyone", "/ˈevriwʌn/", "mọi người"]],
-      meo: "Slide có video (media4.mp4). Nhắc học sinh chỉ gửi ảnh phù hợp, không gửi ảnh có người khác khi chưa được đồng ý."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Nhắc học sinh chỉ gửi ảnh phù hợp, không gửi ảnh có người khác khi chưa được đồng ý."
     },
 
     /* ---- Thêm: AI trên điện thoại ---- */

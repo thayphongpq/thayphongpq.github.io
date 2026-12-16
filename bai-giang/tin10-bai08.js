@@ -338,7 +338,7 @@ window.BAI_GIANG = {
         ["Look at the messages. Can you say “What a happy family!” in Vietnamese?", "Nhìn các tin nhắn. “What a happy family!” tiếng Việt là gì?", "Gia đình hạnh phúc quá!"]
       ],
       tu: [["communicate", "/kəˈmjuːnɪkeɪt/", "giao tiếp"], ["interact", "/ˌɪntərˈækt/", "tương tác"], ["feedback", "/ˈfiːdbæk/", "phản hồi"], ["face to face", "/feɪs tə feɪs/", "trực tiếp, mặt đối mặt"]],
-      meo: "Slide có video (media1.m4v) – bấm vào khung video để phát. Đã sửa trên trang web: “chia sẽ kiến thức” → “chia sẻ kiến thức”."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Đã sửa trên trang web: “chia sẽ kiến thức” → “chia sẻ kiến thức”."
     },
 
     /* ===== 14. Giáo dục – nguồn thông tin ===== */
@@ -364,7 +364,7 @@ window.BAI_GIANG = {
         ["What is good about online learning?", "Học trực tuyến có lợi gì?", "We can study at any time, anywhere (học mọi lúc, mọi nơi)."]
       ],
       tu: [["online learning", "/ˌɒnˈlaɪn ˈlɜːnɪŋ/", "học trực tuyến"], ["platform", "/ˈplætfɔːm/", "nền tảng"], ["remotely", "/rɪˈməʊtli/", "từ xa"], ["lifelong learning", "/ˈlaɪflɒŋ ˈlɜːnɪŋ/", "học tập suốt đời"]],
-      meo: "Slide có video (media2.m4v) – bấm vào khung video để phát. Khung ghi nhớ SGK (tr. 40): Internet là kho tri thức khổng lồ, giúp kết nối – giao tiếp dễ dàng, ảnh hưởng sâu sắc tới mọi lĩnh vực."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Khung ghi nhớ SGK (tr. 40): Internet là kho tri thức khổng lồ, giúp kết nối – giao tiếp dễ dàng, ảnh hưởng sâu sắc tới mọi lĩnh vực."
     },
 
     /* ===== 16. Câu hỏi phần 2 ===== */

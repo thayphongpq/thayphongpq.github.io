@@ -53,7 +53,7 @@ window.BAI_GIANG = {
         ["Turn on your computer and open a web browser.", "Các em bật máy tính và mở trình duyệt web."]
       ],
       tu: [["resource", "/rɪˈsɔːs/", "tài nguyên"], ["Internet", "/ˈɪntənet/", "Internet, mạng toàn cầu"], ["practice", "/ˈpræktɪs/", "thực hành"]],
-      meo: "Phần Khởi động SGK (tr. 50) dùng ngay hai câu hỏi ở slide này. Đây là bài thực hành: nên dạy ở phòng máy có Internet; nếu không có mạng, chiếu các video trên slide của thầy."
+      meo: "Phần Khởi động SGK (tr. 50) dùng ngay hai câu hỏi ở slide này. Đây là bài thực hành: nên dạy ở phòng máy có Internet; nếu không có mạng, chiếu các hình trên slide của thầy."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -128,7 +128,7 @@ window.BAI_GIANG = {
       ppt: 4, tieu: { vi: "Bước 1: Mở trang Google Dịch", en: "Step 1: Open Google Translate" },
       giang: [
         ["Step one: open your browser and type translate.google.com in the address bar.", "Bước 1: mở trình duyệt và gõ translate.google.com vào thanh địa chỉ."],
-        ["Let's watch the video.", "Chúng ta cùng xem video."]
+        ["Let me show you on the computer.", "Thầy/cô làm mẫu trên máy, các em quan sát."]
       ],
       hoiGV: [
         ["Where do we type the web address?", "Ta gõ địa chỉ trang web ở đâu?", "In the address bar of the browser (thanh địa chỉ của trình duyệt)."]
@@ -138,7 +138,7 @@ window.BAI_GIANG = {
         ["Raise your hand when you see the page.", "Mở được trang thì giơ tay."]
       ],
       tu: [["address bar", "/əˈdres bɑː(r)/", "thanh địa chỉ"], ["type", "/taɪp/", "gõ"], ["web address", "/web əˈdres/", "địa chỉ trang web"]],
-      meo: "Slide có video minh họa (media1.mp4) – bấm vào video để phát. Có thể cho học sinh làm theo trên máy ngay khi xem."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Có thể cho học sinh làm theo trên máy ngay khi xem."
     },
 
     /* ===== 5. Bước 1 – giao diện (video) ===== */
@@ -154,7 +154,7 @@ window.BAI_GIANG = {
         ["How many characters can you type at most?", "Gõ được tối đa bao nhiêu kí tự?", "5,000 – look at “0 / 5000” (5000 kí tự)."]
       ],
       tu: [["source language", "/sɔːs ˈlæŋɡwɪdʒ/", "ngôn ngữ nguồn"], ["target language", "/ˈtɑːɡɪt ˈlæŋɡwɪdʒ/", "ngôn ngữ đích"], ["box", "/bɒks/", "khung"], ["character", "/ˈkærəktə(r)/", "kí tự"]],
-      meo: "Hình 10.1 SGK (tr. 50). Video media2.mp4. Giao diện Google Dịch hiện nay có thêm nút “Hình ảnh”, “Trang web” – khác SGK một chút, không sao."
+      meo: "Hình 10.1 SGK (tr. 50). Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Giao diện Google Dịch hiện nay có thêm nút “Hình ảnh”, “Trang web” – khác SGK một chút, không sao."
     },
 
     /* ===== 6. Bước 2 (video) ===== */
@@ -171,7 +171,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Choose Vietnamese on the left and English on the right.", "Chọn tiếng Việt bên trái và tiếng Anh bên phải."]],
       tu: [["choose", "/tʃuːz/", "chọn"], ["list", "/lɪst/", "danh sách"], ["swap", "/swɒp/", "đổi chỗ, đảo"], ["detect language", "/dɪˈtekt ˈlæŋɡwɪdʒ/", "phát hiện ngôn ngữ"]],
-      meo: "Hình 10.2 SGK (tr. 50). Video media3.mp4. Nút “PHÁT HIỆN NGÔN NGỮ” cho máy tự nhận ra ngôn ngữ nguồn."
+      meo: "Hình 10.2 SGK (tr. 50). Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Nút “PHÁT HIỆN NGÔN NGỮ” cho máy tự nhận ra ngôn ngữ nguồn."
     },
 
     /* ===== 7. Bước 3 – nhập trực tiếp (video) ===== */
@@ -188,7 +188,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Type one sentence from your textbook and look at the translation.", "Gõ một câu trong sách và xem bản dịch."]],
       tu: [["type directly", "/taɪp dəˈrektli/", "gõ trực tiếp"], ["default", "/dɪˈfɔːlt/", "mặc định"], ["keyboard", "/ˈkiːbɔːd/", "bàn phím"]],
-      meo: "Hình 10.3 SGK (tr. 51). Video media4.mp4."
+      meo: "Hình 10.3 SGK (tr. 51). Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 8. Bước 3 – giọng nói (video) ===== */
@@ -208,7 +208,7 @@ window.BAI_GIANG = {
         ["Speak clearly into the microphone.", "Nói rõ ràng vào micro."]
       ],
       tu: [["microphone", "/ˈmaɪkrəfəʊn/", "micro"], ["speaker icon", "/ˈspiːkə(r) ˈaɪkɒn/", "biểu tượng loa"], ["voice", "/vɔɪs/", "giọng nói"], ["read aloud", "/riːd əˈlaʊd/", "đọc to"]],
-      meo: "Hình 10.4 SGK (tr. 52): câu “Cái quý giá nhất của con người là cuộc sống” (Ostrovski, “Thép đã tôi thế đấy”) dịch sang tiếng Nga. Video media5.mp4. Đây là cách luyện phát âm rất tốt: học sinh nói tiếng Anh vào micro (chọn nguồn là ANH) – máy ghi đúng chữ tức là phát âm rõ."
+      meo: "Hình 10.4 SGK (tr. 52): câu “Cái quý giá nhất của con người là cuộc sống” (Ostrovski, “Thép đã tôi thế đấy”) dịch sang tiếng Nga. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Đây là cách luyện phát âm rất tốt: học sinh nói tiếng Anh vào micro (chọn nguồn là ANH) – máy ghi đúng chữ tức là phát âm rõ."
     },
 
     /* ===== 9. Bước 3 – từ tệp (video) ===== */
@@ -224,7 +224,7 @@ window.BAI_GIANG = {
         ["Which button do we click first: Text or Documents?", "Nháy nút nào trước: Văn bản hay Tài liệu?", "Documents (Tài liệu)."]
       ],
       tu: [["document", "/ˈdɒkjumənt/", "tài liệu"], ["file", "/faɪl/", "tệp"], ["browse", "/braʊz/", "duyệt, tìm"], ["spreadsheet", "/ˈspredʃiːt/", "bảng tính"]],
-      meo: "Hình 10.5 SGK (tr. 52). Video media6.mp4. Lưu ý an toàn: không tải tệp có thông tin cá nhân, bí mật lên dịch vụ dịch trực tuyến."
+      meo: "Hình 10.5 SGK (tr. 52). Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Lưu ý an toàn: không tải tệp có thông tin cá nhân, bí mật lên dịch vụ dịch trực tuyến."
     },
 
     /* ===== 10. Bước 4 (video) ===== */
@@ -241,7 +241,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy your translation and paste it into Word.", "Sao chép bản dịch và dán vào Word."]],
       tu: [["copy", "/ˈkɒpi/", "sao chép"], ["paste", "/peɪst/", "dán"], ["select", "/sɪˈlekt/", "chọn (bôi đen)"], ["mistake", "/mɪˈsteɪk/", "lỗi, chỗ nhầm"]],
-      meo: "Hình 10.6 SGK (tr. 52): “No” bị dịch thành “Không” – ví dụ rất hay để nói “máy dịch vẫn có thể nhầm, phải tự kiểm tra”. Video media7.mp4."
+      meo: "Hình 10.6 SGK (tr. 52): “No” bị dịch thành “Không” – ví dụ rất hay để nói “máy dịch vẫn có thể nhầm, phải tự kiểm tra”. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: kiểm tra nhanh 1 ---- */
@@ -328,7 +328,7 @@ window.BAI_GIANG = {
         ["What else can you see in the middle of the page?", "Giữa trang còn có gì?", "A search box with Search, Clear and Advanced buttons, and a list of materials (ô từ khóa, nút Tìm kiếm…)."]
       ],
       tu: [["home page", "/həʊm peɪdʒ/", "trang chủ"], ["folder tree", "/ˈfəʊldə(r) triː/", "cây thư mục"], ["multi-level", "/ˌmʌltiˈlevl/", "đa cấp"], ["topic", "/ˈtɒpɪk/", "chủ đề"]],
-      meo: "Hình 10.7 SGK (tr. 53). Video media8.mp4."
+      meo: "Hình 10.7 SGK (tr. 53). Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 13. Bước 2 (video) ===== */
@@ -344,7 +344,7 @@ window.BAI_GIANG = {
         ["You can also type a keyword in the search box. Which keyword would you type to find Informatics 10 lessons?", "Em cũng có thể gõ từ khóa vào ô tìm kiếm. Em gõ gì để tìm bài Tin học 10?", "“Tin học 10” (free answer)."]
       ],
       tu: [["folder", "/ˈfəʊldə(r)/", "thư mục"], ["level", "/ˈlevl/", "cấp"], ["textbook", "/ˈtekstbʊk/", "sách giáo khoa"], ["search box", "/sɜːtʃ bɒks/", "ô tìm kiếm"]],
-      meo: "SGK tr. 53 có chỗ chưa chặt: viết “Nháy chuột vào một mục của thư mục cấp hai, ví dụ Học liệu số…” nhưng Học liệu số là thư mục cấp MỘT. Theo Hình 10.7–10.8: cấp một = Học liệu số / Sách giáo khoa / Dư địa chí; cấp hai = Nhà trẻ, …, Lớp 1–12; cấp ba = các môn. Nên giảng theo hình. Video media9.mp4."
+      meo: "SGK tr. 53 có chỗ chưa chặt: viết “Nháy chuột vào một mục của thư mục cấp hai, ví dụ Học liệu số…” nhưng Học liệu số là thư mục cấp MỘT. Theo Hình 10.7–10.8: cấp một = Học liệu số / Sách giáo khoa / Dư địa chí; cấp hai = Nhà trẻ, …, Lớp 1–12; cấp ba = các môn. Nên giảng theo hình. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 14. Bước 2 – theo môn (video) ===== */
@@ -359,7 +359,7 @@ window.BAI_GIANG = {
         ["How many Algebra materials are there in the picture?", "Trong hình có bao nhiêu học liệu Đại số?", "15 – the number in brackets (con số trong ngoặc)."]
       ],
       tu: [["grade", "/ɡreɪd/", "lớp, khối lớp"], ["subject", "/ˈsʌbdʒɪkt/", "môn học"], ["algebra", "/ˈældʒɪbrə/", "đại số"]],
-      meo: "Hình 10.8 SGK (tr. 53). Video media10.mp4."
+      meo: "Hình 10.8 SGK (tr. 53). Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 15. Bước 3 – xem bài giảng (video) ===== */
@@ -376,7 +376,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Choose one lesson and watch it for one minute.", "Chọn một bài giảng và xem trong một phút."]],
       tu: [["description", "/dɪˈskrɪpʃn/", "mô tả"], ["author", "/ˈɔːθə(r)/", "tác giả"], ["online", "/ˌɒnˈlaɪn/", "trực tuyến"], ["title", "/ˈtaɪtl/", "tên, tiêu đề"]],
-      meo: "Hình 10.9 SGK (tr. 54). Video media11.mp4."
+      meo: "Hình 10.9 SGK (tr. 54). Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: kiểm tra nhanh 2 ---- */
@@ -423,14 +423,14 @@ window.BAI_GIANG = {
 
     /* ===== 17. Video luyện tập 1 ===== */
     {
-      ppt: 17, tieu: { vi: "Video: làm Luyện tập 1", en: "Video: Exercise 1" },
+      ppt: 17, tieu: { vi: "Làm mẫu: làm Luyện tập 1", en: "Demo: Exercise 1" },
       giang: [
         ["Let's watch how to do Exercise 1.", "Cùng xem cách làm Bài 1."],
         ["Now do the same on your computer.", "Bây giờ các em làm tương tự trên máy."]
       ],
       hoiGV: [["Did the computer read your sentence correctly?", "Máy có đọc đúng câu của em không?", "Free answer (tự do)."]],
       lenh: [["Watch carefully, then do it yourself.", "Xem kĩ rồi tự làm."]],
-      meo: "Video media12.mp4."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 18. Luyện tập 2 ===== */
@@ -450,10 +450,10 @@ window.BAI_GIANG = {
 
     /* ===== 19. Video luyện tập 2 ===== */
     {
-      ppt: 19, tieu: { vi: "Video: làm Luyện tập 2", en: "Video: Exercise 2" },
-      giang: [["Watch the video, then translate three English sentences from your English textbook.", "Xem video rồi dịch ba câu tiếng Anh trong sách Tiếng Anh của em."]],
+      ppt: 19, tieu: { vi: "Làm mẫu: làm Luyện tập 2", en: "Demo: Exercise 2" },
+      giang: [["Watch me first, then translate three English sentences from your English textbook.", "Xem thầy/cô làm mẫu trên máy rồi dịch ba câu tiếng Anh trong sách Tiếng Anh của em."]],
       hoiGV: [["Is the machine translation good? Would you change any words?", "Bản dịch của máy có tốt không? Em có sửa từ nào không?", "Free answer – machine translation can be unnatural (máy dịch có thể chưa tự nhiên)."]],
-      meo: "Video media13.mp4."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 20. Luyện tập 3 ===== */
@@ -467,10 +467,10 @@ window.BAI_GIANG = {
 
     /* ===== 21. Video luyện tập 3 ===== */
     {
-      ppt: 21, tieu: { vi: "Video: làm Luyện tập 3", en: "Video: Exercise 3" },
+      ppt: 21, tieu: { vi: "Làm mẫu: làm Luyện tập 3", en: "Demo: Exercise 3" },
       giang: [["Let's watch how to find and open an online lesson.", "Cùng xem cách tìm và mở một bài học trực tuyến."]],
       lenh: [["Now try it on your computer.", "Bây giờ các em thử trên máy."]],
-      meo: "Video media14.mp4."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: tìm kiếm thông minh, tải tệp an toàn ---- */
@@ -511,10 +511,10 @@ window.BAI_GIANG = {
 
     /* ===== 23. Video vận dụng 1 ===== */
     {
-      ppt: 23, tieu: { vi: "Video: làm Vận dụng 1", en: "Video: Application 1" },
+      ppt: 23, tieu: { vi: "Làm mẫu: làm Vận dụng 1", en: "Demo: Application 1" },
       giang: [["Let's watch how to translate a whole file.", "Cùng xem cách dịch cả một tệp."]],
       hoiGV: [["After translating, do you need to check the result? Why?", "Dịch xong có cần kiểm tra lại không? Vì sao?", "Yes – the translation may have mistakes (có, bản dịch có thể nhầm)."]],
-      meo: "Video media15.mp4."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 24. Vận dụng 2 – các kho học liệu ===== */

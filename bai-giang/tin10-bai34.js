@@ -203,9 +203,9 @@ window.BAI_GIANG = {
 
     /* ===== 3. Phần mềm quản lí cửa hàng ===== */
     {
-      ppt: 3, tieu: { vi: "Video: phần mềm quản lí cửa hàng", en: "Video: shop management software" },
+      ppt: 3, tieu: { vi: "Làm mẫu: phần mềm quản lí cửa hàng", en: "Demo: shop management software" },
       giang: [
-        ["Watch the video about shop management software.", "Các em xem video về phần mềm quản lí cửa hàng."],
+        ["Watch me on the computer about shop management software.", "Các em xem thầy/cô làm mẫu trên máy về phần mềm quản lí cửa hàng."],
         ["The software keeps a list of goods, sells goods, prints bills and makes reports.", "Phần mềm lưu danh sách hàng, bán hàng, in hoá đơn và làm báo cáo."],
         ["In this lesson, we follow the steps to make software like this.", "Trong bài, ta đi theo các bước để làm ra một phần mềm như vậy."]
       ],
@@ -213,9 +213,9 @@ window.BAI_GIANG = {
         ["What can this software do?", "Phần mềm này làm được những gì?", "Manage goods, sales, staff and reports (quản lí hàng hoá, bán hàng, nhân viên, báo cáo)."],
         ["Who will use this software?", "Ai sẽ dùng phần mềm này?", "The shop owner and the staff (chủ cửa hàng, nhân viên)."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["shop management", "/ʃɒp ˈmænɪdʒmənt/", "quản lí cửa hàng"], ["goods", "/ɡʊdz/", "hàng hoá"], ["bill", "/bɪl/", "hoá đơn"], ["report", "/rɪˈpɔːt/", "báo cáo"]],
-      meo: "Slide có video media1.mp4. Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo. Ví dụ phần mềm quản lí cửa hàng được dùng xuyên suốt các slide 5–12."
+      meo: "Slide có video media1.mp4. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Ví dụ phần mềm quản lí cửa hàng được dùng xuyên suốt các slide 5–12."
     },
 
     /* ---- Thêm: khởi động SGK ---- */
@@ -325,15 +325,15 @@ window.BAI_GIANG = {
       giang: [
         ["Step five: testing. Testers run the program to find and remove errors, and check that every function works as designed.", "Bước 5: kiểm thử. Người kiểm thử chạy chương trình để phát hiện và loại bỏ lỗi, kiểm tra từng chức năng có đúng thiết kế không."],
         ["Look: the program tries to delete “Coffee Mix”, but the basket only has “Coffee”. What should the software do?", "Nhìn xem: chương trình xoá “Coffee Mix” nhưng giỏ chỉ có “Coffee”. Phần mềm nên làm gì?"],
-        ["Watch the video of the test run.", "Các em xem video chạy thử."]
+        ["Watch me on the computer of the test run.", "Các em xem thầy/cô làm mẫu trên máy chạy thử."]
       ],
       hoiGV: [
         ["Why do we test with an item that is not in the basket?", "Vì sao lại kiểm thử với mặt hàng không có trong giỏ?", "To see that the program does not crash with unusual input (để chắc chương trình không lỗi với dữ liệu bất thường)."],
         ["Which lessons this year were about errors and testing?", "Bài nào trong năm học về lỗi và kiểm thử?", "Lessons 29 and 30."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["testing", "/ˈtestɪŋ/", "kiểm thử"], ["tester", "/ˈtestə(r)/", "người kiểm thử"], ["bug", "/bʌɡ/", "lỗi phần mềm"], ["crash", "/kræʃ/", "bị lỗi, dừng đột ngột"]],
-      meo: "Slide có video media2.mp4. Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo. Dòng def __init__ đã sửa như slide 9; lỗi thiếu vòng for trong printitems – xem ghi chú slide 9 (có thể dùng chính lỗi này làm ví dụ “kiểm thử phát hiện lỗi”)."
+      meo: "Slide có video media2.mp4. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Dòng def __init__ đã sửa như slide 9; lỗi thiếu vòng for trong printitems – xem ghi chú slide 9 (có thể dùng chính lỗi này làm ví dụ “kiểm thử phát hiện lỗi”)."
     },
 
     /* ---- Thêm: thử ngay – giỏ hàng ---- */

@@ -180,7 +180,7 @@ window.BAI_GIANG = {
         ["Is the graph of an analog signal continuous?", "Đồ thị tín hiệu tương tự có liên tục không?", "Yes, it is continuous (có, liên tục)."]
       ],
       tu: [["sound wave", "/saʊnd weɪv/", "sóng âm"], ["amplitude", "/ˈæmplɪtjuːd/", "biên độ"], ["signal", "/ˈsɪɡnəl/", "tín hiệu"], ["continuous", "/kənˈtɪnjuəs/", "liên tục"]],
-      meo: "Slide có video (media1.mp4) minh hoạ sóng âm. Hoạt động 1 SGK (tr. 28, Hình 6.1). Liên hệ Vật lí 11: sóng âm là sóng cơ."
+      meo: "Video sóng âm gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV có thể mở video trong tệp PowerPoint gốc. Hoạt động 1 SGK (tr. 28, Hình 6.1). Liên hệ Vật lí 11: sóng âm là sóng cơ."
     },
 
     /* ===== 5. PCM ===== */

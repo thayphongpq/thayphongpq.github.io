@@ -218,7 +218,7 @@ window.BAI_GIANG = {
     {
       ppt: 3, tieu: { vi: "Khởi động: Nghề nào đây?", en: "Warm-up: What job is this?" },
       giang: [
-        ["Watch the videos. What job is this?", "Các em xem video. Đây là nghề gì?"],
+        ["Look at the pictures. What job is this?", "Các em quan sát hình. Đây là nghề gì?"],
         ["The first one is fashion: people design and make clothes. The second one is an architect: he designs houses and buildings.", "Video đầu là nghề may mặc thời trang: thiết kế và may quần áo. Video sau là kiến trúc sư: thiết kế nhà cửa, công trình."],
         ["Both jobs use graphic design on the computer: to draw clothes, to draw houses in 3D.", "Cả hai nghề đều dùng thiết kế đồ hoạ trên máy tính: vẽ mẫu quần áo, vẽ nhà 3D."]
       ],
@@ -227,9 +227,9 @@ window.BAI_GIANG = {
         ["Which job is the most directly related to graphic design: tailor, TV presenter, architect or secretary?", "Trong các nghề thợ may, phát thanh viên, kiến trúc sư, thư kí, nghề nào liên quan trực tiếp nhất đến thiết kế đồ hoạ?", "Architect – he makes drawings and 3D models on the computer (kiến trúc sư)."],
         ["Do architects draw by hand or on the computer today?", "Ngày nay kiến trúc sư vẽ tay hay vẽ bằng máy tính?", "Mostly on the computer (chủ yếu bằng máy tính)."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."], ["Guess the job.", "Các em đoán nghề."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."], ["Guess the job.", "Các em đoán nghề."]],
       tu: [["fashion", "/ˈfæʃn/", "thời trang"], ["tailor", "/ˈteɪlə(r)/", "thợ may"], ["architect", "/ˈɑːkɪtekt/", "kiến trúc sư"], ["TV presenter", "/ˌtiː ˈviː prɪˈzentə(r)/", "phát thanh viên, người dẫn chương trình"]],
-      meo: "Slide có 2 video (Thoi-trang = media1.mp4, Ngoi-nha = media2.mp4) và nhạc nền media3.mp3. Video media2.mp4 nặng khoảng 31 MB, KHÔNG đưa lên được trang web → video này chỉ xem được khi thầy mở PowerPoint gốc trên máy. Khởi động SGK (tr. 156, Hình 33.1) có 4 nghề: thợ may, phát thanh viên, kiến trúc sư, thư kí – có thể hỏi thêm câu thứ hai ở trên."
+      meo: "Slide có nhạc nền media3.mp3; 2 video gốc (thời trang, ngôi nhà) đã bỏ cho trang nhẹ, ảnh trên slide là khung hình của video, xem video khi mở PowerPoint gốc trên máy. Khởi động SGK (tr. 156, Hình 33.1) có 4 nghề: thợ may, phát thanh viên, kiến trúc sư, thư kí – có thể hỏi thêm câu thứ hai ở trên."
     },
 
     /* ===== 4. Ba nội dung ===== */
@@ -344,16 +344,16 @@ window.BAI_GIANG = {
     {
       ppt: 10, tieu: { vi: "Sản phẩm của thiết kế đồ hoạ", en: "Products of graphic design" },
       giang: [
-        ["Watch the video. These are products of graphic design.", "Các em xem video. Đây là các sản phẩm của thiết kế đồ hoạ."],
+        ["Look at the pictures. These are products of graphic design.", "Các em quan sát hình. Đây là các sản phẩm của thiết kế đồ hoạ."],
         ["Logos, posters, flyers, business cards, book covers, signs, websites… are all made by graphic designers.", "Logo, áp phích, tờ rơi, danh thiếp, bìa sách, biển hiệu, trang web… đều do người thiết kế đồ hoạ làm ra."]
       ],
       hoiGV: [
         ["Name three products of graphic design you see every day.", "Kể ba sản phẩm thiết kế đồ hoạ em thấy hằng ngày.", "Logos, posters, book covers… (logo, áp phích, bìa sách…)."],
         ["Is our school logo a product of graphic design?", "Logo của trường mình có phải sản phẩm thiết kế đồ hoạ không?", "Yes, it is."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["product", "/ˈprɒdʌkt/", "sản phẩm"], ["flyer", "/ˈflaɪə(r)/", "tờ rơi"], ["business card", "/ˈbɪznəs kɑːd/", "danh thiếp"], ["book cover", "/bʊk ˈkʌvə(r)/", "bìa sách"]],
-      meo: "Slide có video media4.mp4 (kèm bản media5.webm). Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Slide có video media4.mp4 (kèm bản media5.webm). Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: từ vựng sản phẩm đồ hoạ ---- */
@@ -574,13 +574,13 @@ window.BAI_GIANG = {
     {
       ppt: 19, tieu: { vi: "Công việc: thiết kế đồ hoạ 2D, 3D", en: "Jobs: 2D and 3D design" },
       giang: [
-        ["Watch the video. The first kind of job: 2D and 3D graphic design.", "Các em xem video. Loại công việc thứ nhất: thiết kế đồ hoạ 2D, 3D."],
+        ["Look at the picture. The first kind of job: 2D and 3D graphic design.", "Các em quan sát hình. Loại công việc thứ nhất: thiết kế đồ hoạ 2D, 3D."],
         ["2D means flat pictures, like logos and posters. 3D means models with depth, like houses, characters and games.", "2D là hình phẳng như logo, áp phích. 3D là mô hình có chiều sâu như nhà cửa, nhân vật, trò chơi."]
       ],
       hoiGV: [["Is a cartoon character in a game 2D or 3D?", "Nhân vật trong trò chơi là 2D hay 3D?", "It can be both (có thể cả hai)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["2D (two-dimensional)", "/ˌtuː ˈdiː/", "hai chiều"], ["3D (three-dimensional)", "/ˌθriː ˈdiː/", "ba chiều"], ["character", "/ˈkærəktə(r)/", "nhân vật"]],
-      meo: "Slide có video media6.mp4. Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Slide có video media6.mp4. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 20. Công việc: dàn trang ===== */
@@ -591,9 +591,9 @@ window.BAI_GIANG = {
         ["Designers arrange the text and pictures of books, newspapers and magazines.", "Người thiết kế sắp xếp chữ và hình của sách, báo, tạp chí."]
       ],
       hoiGV: [["Who designed the pages of your textbook?", "Ai đã dàn trang cuốn sách giáo khoa của em?", "A graphic designer at the publisher (người thiết kế ở nhà xuất bản)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["page layout", "/peɪdʒ ˈleɪaʊt/", "dàn trang"], ["desktop publishing", "/ˈdesktɒp ˈpʌblɪʃɪŋ/", "chế bản điện tử"], ["print", "/prɪnt/", "in ấn"], ["digital imaging", "/ˈdɪdʒɪtl ˈɪmɪdʒɪŋ/", "công nghệ ảnh số"]],
-      meo: "Slide có video media7.mp4. Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Slide có video media7.mp4. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 21. Công việc: quảng cáo ===== */
@@ -604,9 +604,9 @@ window.BAI_GIANG = {
         ["Think about the ads you see on TV and on social media. Designers make them.", "Hãy nghĩ tới quảng cáo trên ti vi và mạng xã hội. Người thiết kế làm ra chúng."]
       ],
       hoiGV: [["What does PR stand for?", "PR là viết tắt của gì?", "Public relations (quan hệ công chúng)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["advertising", "/ˈædvətaɪzɪŋ/", "quảng cáo"], ["PR (public relations)", "/ˌpiː ˈɑː(r)/", "quan hệ công chúng"], ["social media", "/ˌsəʊʃl ˈmiːdiə/", "mạng xã hội"]],
-      meo: "Slide có video media8.mp4. Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Slide có video media8.mp4. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 22. Công việc: studio ===== */
@@ -616,9 +616,9 @@ window.BAI_GIANG = {
         ["The fourth kind of job: image editing in professional studios, for example wedding photos.", "Loại thứ tư: xử lí hình ảnh tại các studio chuyên nghiệp, ví dụ ảnh cưới."]
       ],
       hoiGV: [["Which software do studios use to edit photos?", "Studio dùng phần mềm nào để chỉnh ảnh?", "Photoshop or GIMP."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["studio", "/ˈstjuːdiəʊ/", "xưởng, phòng chụp ảnh"], ["wedding photo", "/ˈwedɪŋ ˈfəʊtəʊ/", "ảnh cưới"]],
-      meo: "Slide có video media9.mp4. Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Slide có video media9.mp4. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 23. Công việc: bộ phận mĩ thuật ===== */

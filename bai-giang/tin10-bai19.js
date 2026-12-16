@@ -195,27 +195,27 @@ window.BAI_GIANG = {
 
     /* ===== 4. Biểu thức lôgic là gì (video) ===== */
     {
-      ppt: 4, tieu: { vi: "Biểu thức lôgic là gì? (video)", en: "What is a logical expression? (video)" },
+      ppt: 4, tieu: { vi: "Biểu thức lôgic là gì? (làm mẫu)", en: "What is a logical expression? (demo)" },
       giang: [
         ["A logical expression is an expression whose value is only True or False.", "Biểu thức lôgic là biểu thức chỉ nhận giá trị True (đúng) hoặc False (sai)."],
         ["Its value belongs to the type bool.", "Giá trị của nó thuộc kiểu bool."],
-        ["Watch the video. We type some comparisons in Python IDLE and look at the answers: True or False.", "Các em xem video: gõ vài phép so sánh trong Python IDLE và xem kết quả True hay False."]
+        ["Watch me on the computer. We type some comparisons in Python IDLE and look at the answers: True or False.", "Các em xem thầy/cô làm mẫu trên máy: gõ vài phép so sánh trong Python IDLE và xem kết quả True hay False."]
       ],
       hoiGV: [
         ["What two values can a logical expression have?", "Biểu thức lôgic nhận những giá trị nào?", "True or False (đúng hoặc sai)."],
         ["What is the data type of True?", "True thuộc kiểu dữ liệu gì?", "bool."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["Boolean", "/ˈbuːliən/", "lôgic (kiểu bool)"], ["value", "/ˈvæljuː/", "giá trị"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo. Nhắc học sinh: True, False viết hoa chữ cái đầu."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Nhắc học sinh: True, False viết hoa chữ cái đầu."
     },
 
     /* ===== 5. Biểu thức lôgic đơn giản (video) ===== */
     {
-      ppt: 5, tieu: { vi: "Biểu thức lôgic đơn giản (video)", en: "Simple logical expressions (video)" },
+      ppt: 5, tieu: { vi: "Biểu thức lôgic đơn giản (làm mẫu)", en: "Simple logical expressions (demo)" },
       giang: [
         ["The simplest logical expressions are comparisons of numbers or strings.", "Biểu thức lôgic đơn giản nhất là so sánh số hoặc so sánh xâu kí tự."],
-        ["Watch the video: a is 10, b is 2, s is “Number”. a greater than 10 is False, b less than 3 is True.", "Xem video: a = 10, b = 2, s = “Number”. a > 10 là False, b < 3 là True."],
+        ["Watch me on the computer: a is 10, b is 2, s is “Number”. a greater than 10 is False, b less than 3 is True.", "Xem thầy/cô làm mẫu trên máy: a = 10, b = 2, s = “Number”. a > 10 là False, b < 3 là True."],
         ["s equals “number” with a small n is False, because Python sees capital and small letters as different.", "s == “number” (n thường) là False vì Python phân biệt chữ hoa, chữ thường."]
       ],
       hoiGV: [
@@ -250,12 +250,12 @@ window.BAI_GIANG = {
 
     /* ===== 7. Phép toán and, or, not (video) ===== */
     {
-      ppt: 7, tieu: { vi: "Phép toán and, or, not (video)", en: "The operators and, or, not (video)" },
+      ppt: 7, tieu: { vi: "Phép toán and, or, not (làm mẫu)", en: "The operators and, or, not (demo)" },
       giang: [
         ["There are three logical operators: and, or, not.", "Có ba phép toán lôgic: and (và), or (hoặc), not (phủ định)."],
         ["X and Y is True only when both X and Y are True.", "X and Y chỉ đúng khi cả X và Y đều đúng."],
         ["X or Y is False only when both X and Y are False. not changes True to False and False to True.", "X or Y chỉ sai khi cả X và Y đều sai. not đổi True thành False và ngược lại."],
-        ["Watch the video: x is 10, y is 5, z is 9. We work out b, c and a.", "Xem video: x = 10, y = 5, z = 9, ta tìm giá trị b, c, a."]
+        ["Watch me on the computer: x is 10, y is 5, z is 9. We work out b, c and a.", "Xem thầy/cô làm mẫu trên máy: x = 10, y = 5, z = 9, ta tìm giá trị b, c, a."]
       ],
       hoiGV: [
         ["When is X and Y True?", "Khi nào X and Y đúng?", "Only when both X and Y are True (cả hai cùng đúng)."],
@@ -284,12 +284,12 @@ window.BAI_GIANG = {
 
     /* ===== 9. Câu hỏi True/False (video) ===== */
     {
-      ppt: 9, tieu: { vi: "Câu hỏi: True hay False? (video)", en: "Question: True or False? (video)" },
+      ppt: 9, tieu: { vi: "Câu hỏi: True hay False? (làm mẫu)", en: "Question: True or False? (demo)" },
       giang: [
         ["Is each expression True or False? a) 100 % 4 == 0. b) 111 // 5 != 20 or 20 % 3 != 0.", "Mỗi biểu thức sau True hay False? a) 100%4 == 0; b) 111//5 != 20 or 20%3 != 0."],
         ["a) 100 divided by 4 leaves remainder 0, so it is True.", "a) 100 chia 4 dư 0 nên True."],
         ["b) 111 // 5 is 22, and 22 is not 20, so the first part is True. Then the whole or expression is True.", "b) 111//5 = 22, khác 20 nên vế đầu True, vậy cả biểu thức or là True."],
-        ["Watch the video to check the answers in Python.", "Xem video để kiểm tra đáp án bằng Python."]
+        ["Let's check the answers in Python.", "Cùng kiểm tra đáp án bằng Python."]
       ],
       hoiGV: [
         ["What is 111 // 5?", "111 // 5 bằng bao nhiêu?", "22"],
@@ -402,16 +402,16 @@ window.BAI_GIANG = {
 
     /* ===== 14. Cú pháp if (video) ===== */
     {
-      ppt: 14, tieu: { vi: "Câu lệnh if trong Python (video)", en: "The if statement in Python (video)" },
+      ppt: 14, tieu: { vi: "Câu lệnh if trong Python (làm mẫu)", en: "The if statement in Python (demo)" },
       giang: [
-        ["Watch the video. We write an if statement in Python and run it.", "Các em xem video: viết câu lệnh if trong Python và chạy thử."],
+        ["Watch me on the computer. We write an if statement in Python and run it.", "Các em xem thầy/cô làm mẫu trên máy: viết câu lệnh if trong Python và chạy thử."],
         ["Pay attention to the colon and the indentation.", "Chú ý dấu hai chấm và cách viết lùi vào."],
         ["Python checks the condition. If it is true, it runs block 1; otherwise, it runs block 2.", "Python kiểm tra điều kiện: đúng thì làm khối lệnh 1, ngược lại làm khối lệnh 2."]
       ],
       hoiGV: [["What happens if we forget the colon?", "Nếu quên dấu hai chấm thì sao?", "Python shows a syntax error (báo lỗi cú pháp)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["indentation", "/ˌɪndenˈteɪʃn/", "sự thụt lề (viết lùi vào)"], ["syntax error", "/ˈsɪntæks ˈerə(r)/", "lỗi cú pháp"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 15. Hoạt động 2 – nhận xét ===== */
@@ -502,11 +502,11 @@ window.BAI_GIANG = {
 
     /* ===== 18. Nhiệm vụ 1 (video) ===== */
     {
-      ppt: 18, tieu: { vi: "Nhiệm vụ 1: số chẵn hay số lẻ (video)", en: "Task 1: even or odd? (video)" },
+      ppt: 18, tieu: { vi: "Nhiệm vụ 1: số chẵn hay số lẻ (làm mẫu)", en: "Task 1: even or odd? (demo)" },
       giang: [
         ["Task one: input a natural number n, then tell the user whether n is even or odd.", "Nhiệm vụ 1: nhập số tự nhiên n, thông báo n là số chẵn hay số lẻ."],
         ["Hint: we use n % 2. If the remainder is 0, n is even; otherwise, n is odd.", "Gợi ý: dùng n%2. Nếu số dư bằng 0 thì n chẵn, ngược lại n lẻ."],
-        ["Watch the video: the program is typed, saved and run with an even number and an odd number.", "Xem video: gõ chương trình, lưu và chạy thử với một số chẵn, một số lẻ."]
+        ["Watch me on the computer: the program is typed, saved and run with an even number and an odd number.", "Xem thầy/cô làm mẫu trên máy: gõ chương trình, lưu và chạy thử với một số chẵn, một số lẻ."]
       ],
       hoiGV: [
         ["What is the condition for an even number?", "Điều kiện để n là số chẵn là gì?", "n % 2 == 0"],
@@ -514,7 +514,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Type the program and save it as Bai19_1.py.", "Gõ chương trình và lưu thành Bai19_1.py."], ["Run it twice: once with an even number, once with an odd number.", "Chạy hai lần: một lần số chẵn, một lần số lẻ."]],
       tu: [["natural number", "/ˈnætʃrəl ˈnʌmbə(r)/", "số tự nhiên"], ["input", "/ˈɪnpʊt/", "nhập (dữ liệu vào)"]],
-      meo: "Bấm vào video để phát. Tên tệp Bai19_1.py chỉ là gợi ý, thầy/cô đổi theo cách đặt tên của lớp."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Tên tệp Bai19_1.py chỉ là gợi ý, thầy/cô đổi theo cách đặt tên của lớp."
     },
 
     /* ---- Thêm: chẵn – lẻ chạy ngay ---- */
@@ -550,9 +550,9 @@ window.BAI_GIANG = {
 
     /* ===== 20. Nhiệm vụ 2 (video) ===== */
     {
-      ppt: 20, tieu: { vi: "Nhiệm vụ 2: tính tiền điện (video)", en: "Task 2: the electricity bill (video)" },
+      ppt: 20, tieu: { vi: "Nhiệm vụ 2: tính tiền điện (làm mẫu)", en: "Task 2: the electricity bill (demo)" },
       giang: [
-        ["Watch the video: the electricity program is typed and run with different numbers of kWh.", "Xem video: gõ chương trình tính tiền điện và chạy thử với các số kWh khác nhau."],
+        ["Watch me on the computer: the electricity program is typed and run with different numbers of kWh.", "Xem thầy/cô làm mẫu trên máy: gõ chương trình tính tiền điện và chạy thử với các số kWh khác nhau."],
         ["Look at the nested if: the second if is inside else, so it is indented one more level.", "Chú ý lệnh if lồng: if thứ hai nằm trong else nên lùi vào thêm một mức."],
         ["Then type the program yourself and test it with 40, 80 and 150 kWh.", "Sau đó các em tự gõ và thử với 40, 80 và 150 kWh."]
       ],
@@ -651,14 +651,14 @@ window.BAI_GIANG = {
 
     /* ===== 24. Vận dụng 1 (video) ===== */
     {
-      ppt: 24, tieu: { vi: "Vận dụng 1 (video)", en: "Application 1 (video)" },
+      ppt: 24, tieu: { vi: "Vận dụng 1 (làm mẫu)", en: "Application 1 (demo)" },
       giang: [
-        ["Watch the video: the orange program is typed and run with different weights.", "Xem video: gõ chương trình tính tiền mua cam và chạy thử với các khối lượng khác nhau."],
+        ["Watch me on the computer: the orange program is typed and run with different weights.", "Xem thầy/cô làm mẫu trên máy: gõ chương trình tính tiền mua cam và chạy thử với các khối lượng khác nhau."],
         ["Check: is the price 12,000 or 10,000 dong per kilo each time?", "Kiểm tra: mỗi lần giá là 12.000 hay 10.000 đ/kg?"]
       ],
       hoiGV: [["Which branch runs when x = 5?", "Khi x = 5, nhánh nào được thực hiện?", "The else branch – 5 < 5 is False, so the price is 10,000 dong per kilo."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 25. Vận dụng 2 – năm nhuận ===== */
@@ -679,14 +679,14 @@ window.BAI_GIANG = {
 
     /* ===== 26. Vận dụng 2 (video) ===== */
     {
-      ppt: 26, tieu: { vi: "Vận dụng 2 (video)", en: "Application 2 (video)" },
+      ppt: 26, tieu: { vi: "Vận dụng 2 (làm mẫu)", en: "Application 2 (demo)" },
       giang: [
-        ["Watch the video: the leap-year program is run with several years.", "Xem video: chạy chương trình năm nhuận với nhiều năm khác nhau."],
+        ["Watch me on the computer: the leap-year program is run with several years.", "Xem thầy/cô làm mẫu trên máy: chạy chương trình năm nhuận với nhiều năm khác nhau."],
         ["Write down each year and the answer, then check with the rule.", "Ghi lại từng năm và kết quả, rồi đối chiếu với quy tắc."]
       ],
       hoiGV: [["Is 2026 a leap year?", "Năm 2026 có phải năm nhuận không?", "No – 2026 is not divisible by 4."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: vận dụng chạy ngay ---- */

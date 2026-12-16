@@ -454,20 +454,20 @@ window.BAI_GIANG = {
 
     /* ===== 15. Video 1 ===== */
     {
-      ppt: 15, tieu: { vi: "Video: Mở Windows Security", en: "Video: Opening Windows Security" },
+      ppt: 15, tieu: { vi: "Làm mẫu: Mở Windows Security", en: "Demo: Opening Windows Security" },
       giang: [
-        ["Watch the video. Step 1: click Start, then Settings, or type “Defender” in the search box and press Enter.", "Xem video. Bước 1: bấm Start, chọn Settings, hoặc gõ “Defender” vào ô tìm kiếm rồi nhấn Enter."],
+        ["Watch me on the computer. Step 1: click Start, then Settings, or type “Defender” in the search box and press Enter.", "Xem thầy/cô làm mẫu trên máy. Bước 1: bấm Start, chọn Settings, hoặc gõ “Defender” vào ô tìm kiếm rồi nhấn Enter."],
         ["Choose Windows Security, then Virus & threat protection.", "Chọn Windows Security, rồi Virus & threat protection."]
       ],
       hoiGV: [["What is the quick way to open Defender?", "Cách nhanh để mở Defender là gì?", "Type “Defender” in the search box and press Enter (gõ Defender vào ô tìm kiếm)."]],
       lenh: [["Watch carefully, then do it on your computer.", "Xem kĩ rồi làm trên máy của em."]],
       tu: [["search box", "/sɜːtʃ bɒks/", "ô tìm kiếm"], ["threat", "/θret/", "mối đe dọa, nguy cơ"], ["settings", "/ˈsetɪŋz/", "cài đặt"]],
-      meo: "Slide có video (media1.mp4, khoảng 9 MB, quay màn hình Windows 10) – bấm vào khung video để phát. Tương ứng Hình 9.1 SGK."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Tương ứng Hình 9.1 SGK."
     },
 
     /* ===== 16. Video 2 ===== */
     {
-      ppt: 16, tieu: { vi: "Video: Virus & threat protection", en: "Video: Virus & threat protection" },
+      ppt: 16, tieu: { vi: "Làm mẫu: Virus & threat protection", en: "Demo: Virus & threat protection" },
       giang: [
         ["Current threats shows the threats found in the latest scan.", "Current threats thống kê các nguy cơ tìm thấy trong lần quét gần nhất."],
         ["When Defender finds a threat, we can choose Quarantine, Remove or Allow on device, then click Start actions.", "Khi tìm thấy nguy cơ, có thể chọn Quarantine (cách li), Remove (xóa) hoặc Allow on device (cho phép), rồi bấm Start actions."],
@@ -475,12 +475,12 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What does Quick scan do?", "Quick scan làm gì?", "It checks the folders where threats are commonly found (quét các thư mục có nguy cơ cao)."]],
       tu: [["quarantine", "/ˈkwɒrəntiːn/", "cách li"], ["remove", "/rɪˈmuːv/", "gỡ bỏ, xóa"], ["scan", "/skæn/", "quét"]],
-      meo: "Slide có video (media2.mp4) – bấm vào khung video để phát. Tương ứng Hình 9.2 SGK. Video cho thấy Defender tìm thấy “PUABundler” (phần mềm có thể không mong muốn) – nên chọn Quarantine hoặc Remove, không chọn Allow."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Tương ứng Hình 9.2 SGK. Video cho thấy Defender tìm thấy “PUABundler” (phần mềm có thể không mong muốn) – nên chọn Quarantine hoặc Remove, không chọn Allow."
     },
 
     /* ===== 17. Video 3 ===== */
     {
-      ppt: 17, tieu: { vi: "Video: Các kiểu quét", en: "Video: Scan options" },
+      ppt: 17, tieu: { vi: "Làm mẫu: Các kiểu quét", en: "Demo: Scan options" },
       giang: [
         ["In Scan options there are four kinds of scan.", "Trong Scan options có bốn kiểu quét."],
         ["Quick scan checks high-risk folders. Full scan checks all drives; it can take more than one hour. Custom scan checks only the folder you choose.", "Quick scan: thư mục nguy cơ cao. Full scan: tất cả ổ đĩa, có thể hơn 1 giờ. Custom scan: chỉ thư mục em chọn."],
@@ -493,7 +493,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Now scan your Documents folder with Custom scan.", "Bây giờ các em quét thư mục Documents bằng Custom scan."]],
       tu: [["full scan", "/fʊl skæn/", "quét toàn bộ"], ["custom scan", "/ˈkʌstəm skæn/", "quét theo yêu cầu"], ["right-click", "/ˌraɪt ˈklɪk/", "nháy nút phải chuột"], ["folder", "/ˈfəʊldə(r)/", "thư mục"]],
-      meo: "Slide có video (media3.mp4) – bấm vào khung video để phát. Tương ứng Hình 9.3, 9.4 SGK (tr. 49)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Tương ứng Hình 9.3, 9.4 SGK (tr. 49)."
     },
 
     /* ===== 18. Slide trống ===== */

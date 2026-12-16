@@ -236,9 +236,9 @@ window.BAI_GIANG = {
 
     /* ===== 6. Video: mô phỏng vòng lặp ===== */
     {
-      ppt: 6, tieu: { vi: "Mô phỏng vòng lặp (video)", en: "How the loop works (video)" },
+      ppt: 6, tieu: { vi: "Mô phỏng vòng lặp (làm mẫu)", en: "How the loop works (demo)" },
       giang: [
-        ["Watch the video. Look at the box called Tong. Its value changes after each step: 0, 1, 3, 6, 10… and finally 45.", "Các em xem video. Nhìn chiếc hộp tên Tong: giá trị thay đổi sau mỗi bước: 0, 1, 3, 6, 10… cuối cùng là 45."],
+        ["Watch me on the computer. Look at the box called Tong. Its value changes after each step: 0, 1, 3, 6, 10… and finally 45.", "Các em xem thầy/cô làm mẫu trên máy. Nhìn chiếc hộp tên Tong: giá trị thay đổi sau mỗi bước: 0, 1, 3, 6, 10… cuối cùng là 45."],
         ["The ten lines become only two lines: for i in range(10), then Tong = Tong + i.", "Mười dòng lệnh chỉ còn hai dòng: for i in range(10), rồi Tong = Tong + i."],
         ["The loop runs ten times, with i = 0, 1, 2, … 9. We know the number of repetitions before the loop starts.", "Vòng lặp chạy mười lần với i = 0, 1, 2, … 9. Số lần lặp được biết trước khi lặp."]
       ],
@@ -246,9 +246,9 @@ window.BAI_GIANG = {
         ["What is the value of Tong after the third step?", "Sau bước thứ ba, Tong bằng bao nhiêu?", "3 (0 + 1 + 2)."],
         ["How many times does the loop run?", "Vòng lặp chạy bao nhiêu lần?", "Ten times (mười lần)."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."], ["Click the play button.", "Bấm nút phát."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."], ["Click the play button.", "Bấm nút phát."]],
       tu: [["value", "/ˈvæljuː/", "giá trị"], ["number of repetitions", "/ˈnʌmbə(r) əv ˌrepəˈtɪʃnz/", "số lần lặp"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 7. Sơ đồ khối ===== */
@@ -384,15 +384,15 @@ window.BAI_GIANG = {
 
     /* ===== 12. Video Ví dụ 1 ===== */
     {
-      ppt: 12, tieu: { vi: "Chạy Ví dụ 1 (video)", en: "Running Example 1 (video)" },
+      ppt: 12, tieu: { vi: "Chạy Ví dụ 1 (làm mẫu)", en: "Running Example 1 (demo)" },
       giang: [
-        ["Watch the video. The program of Example 1 is typed and run in Python IDLE.", "Các em xem video: chương trình Ví dụ 1 được gõ và chạy trong Python IDLE."],
+        ["Watch me on the computer. The program of Example 1 is typed and run in Python IDLE.", "Các em xem thầy/cô làm mẫu trên máy: chương trình Ví dụ 1 được gõ và chạy trong Python IDLE."],
         ["Look at the indentation and check the result: 20.", "Chú ý cách thụt lề và kiểm tra kết quả: 20."]
       ],
       hoiGV: [["Is the result the same as our trace?", "Kết quả có giống khi ta lần theo không?", "Yes, 20."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["indentation", "/ˌɪndenˈteɪʃn/", "sự thụt lề"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 13. Ví dụ 2 ===== */
@@ -428,14 +428,14 @@ window.BAI_GIANG = {
 
     /* ===== 15. Video Ví dụ 2 ===== */
     {
-      ppt: 15, tieu: { vi: "Chạy Ví dụ 2 (video)", en: "Running Example 2 (video)" },
+      ppt: 15, tieu: { vi: "Chạy Ví dụ 2 (làm mẫu)", en: "Running Example 2 (demo)" },
       giang: [
-        ["Watch the video. The program of Example 2 is run in Python IDLE.", "Các em xem video: chạy chương trình Ví dụ 2 trong Python IDLE."],
+        ["Watch me on the computer. The program of Example 2 is run in Python IDLE.", "Các em xem thầy/cô làm mẫu trên máy: chạy chương trình Ví dụ 2 trong Python IDLE."],
         ["Check the result: 7.", "Kiểm tra kết quả: 7."]
       ],
       hoiGV: [["Why is the answer 7, not 6?", "Vì sao đáp án là 7 chứ không phải 6?", "Because 0 is also counted: 0 % 3 == 0 (số 0 cũng được đếm)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thử ngay 2 ---- */
@@ -562,20 +562,20 @@ window.BAI_GIANG = {
 
     /* ===== 20. Câu hỏi range (video) ===== */
     {
-      ppt: 20, tieu: { vi: "Câu hỏi: biểu diễn dãy bằng range() (video)", en: "Question: write sequences with range() (video)" },
+      ppt: 20, tieu: { vi: "Câu hỏi: biểu diễn dãy bằng range() (làm mẫu)", en: "Question: write sequences with range() (demo)" },
       giang: [
         ["Write these sequences with the range command.", "Hãy biểu diễn các dãy sau bằng lệnh range."],
         ["a) 1 to 50 is range(1, 51). b) 5 to 10 is range(5, 11).", "a) 1 đến 50 là range(1, 51). b) 5 đến 10 là range(5, 11)."],
         ["c) 0, 1 is range(2). d) only 10 is range(10, 11).", "c) 0, 1 là range(2). d) chỉ có số 10 là range(10, 11)."],
-        ["Then watch the video. We check each answer in Python IDLE.", "Sau đó xem video: kiểm tra từng đáp án trong Python IDLE."]
+        ["Then watch me check it. We check each answer in Python IDLE.", "Sau đó xem thầy/cô làm mẫu: kiểm tra từng đáp án trong Python IDLE."]
       ],
       hoiGV: [
         ["Why is it range(1, 51), not range(1, 50)?", "Vì sao là range(1, 51) chứ không phải range(1, 50)?", "Because stop is not included; range(1, 50) stops at 49 (không lấy stop)."],
         ["Can we write c) in another way?", "Câu c) còn cách viết nào khác?", "range(0, 2)"]
       ],
-      lenh: [["Work in pairs. Write your answers on the board.", "Làm theo cặp. Viết đáp án lên bảng con."], ["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Work in pairs. Write your answers on the board.", "Làm theo cặp. Viết đáp án lên bảng con."], ["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["sequence", "/ˈsiːkwəns/", "dãy số"], ["include", "/ɪnˈkluːd/", "bao gồm, lấy cả"]],
-      meo: "Cho học sinh làm trước rồi mới phát video. Đáp án SGK: a) range(1,51); b) range(5,11); c) range(2) hoặc range(0,2); d) range(10,11)."
+      meo: "Cho học sinh làm trước rồi mới chạy kiểm tra trong Python. Đáp án SGK: a) range(1,51); b) range(5,11); c) range(2) hoặc range(0,2); d) range(10,11)."
     },
 
     /* ---- Thêm: kiểm tra nhanh 3 ---- */
@@ -630,14 +630,14 @@ window.BAI_GIANG = {
 
     /* ===== 23. Video Nhiệm vụ 1 ===== */
     {
-      ppt: 23, tieu: { vi: "Nhiệm vụ 1 (video)", en: "Task 1 (video)" },
+      ppt: 23, tieu: { vi: "Nhiệm vụ 1 (làm mẫu)", en: "Task 1 (demo)" },
       giang: [
-        ["Watch the video. The program of Task 1 is typed, saved and run.", "Các em xem video: chương trình Nhiệm vụ 1 được gõ, lưu và chạy."],
+        ["Watch me on the computer. The program of Task 1 is typed, saved and run.", "Các em xem thầy/cô làm mẫu trên máy: chương trình Nhiệm vụ 1 được gõ, lưu và chạy."],
         ["Enter n = 10. The program prints 1 2 5 10.", "Nhập n = 10, chương trình in ra 1 2 5 10."]
       ],
       hoiGV: [["What do we see after we enter 10?", "Nhập 10 thì màn hình hiện gì?", "1 2 5 10"]],
-      lenh: [["Watch the video, then do the same on your computer.", "Xem video rồi làm tương tự trên máy của em."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch me first, then do the same on your computer.", "Xem thầy/cô làm mẫu trên máy rồi làm tương tự trên máy của em."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 24. Nhiệm vụ 2 ===== */
@@ -658,14 +658,14 @@ window.BAI_GIANG = {
 
     /* ===== 25. Video Nhiệm vụ 2 ===== */
     {
-      ppt: 25, tieu: { vi: "Nhiệm vụ 2 (video)", en: "Task 2 (video)" },
+      ppt: 25, tieu: { vi: "Nhiệm vụ 2 (làm mẫu)", en: "Task 2 (demo)" },
       giang: [
-        ["Watch the video. The program of Task 2 is run in Python IDLE.", "Các em xem video: chạy chương trình Nhiệm vụ 2 trong Python IDLE."],
-        ["Compare your result with the video. For n = 10 we get 3; for n = 12 we get 5.", "So kết quả của em với video. n = 10 được 3; n = 12 được 5."]
+        ["Watch me on the computer. The program of Task 2 is run in Python IDLE.", "Các em xem thầy/cô làm mẫu trên máy: chạy chương trình Nhiệm vụ 2 trong Python IDLE."],
+        ["Compare your result with my demo. For n = 10 we get 3; for n = 12 we get 5.", "So kết quả của em với bài thầy/cô làm mẫu. n = 10 được 3; n = 12 được 5."]
       ],
       hoiGV: [["How many proper divisors does 12 have?", "12 có bao nhiêu ước thực sự?", "5 (1, 2, 3, 4, 6)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thực hành chạy ngay ---- */

@@ -564,7 +564,7 @@ window.BAI_GIANG = {
 
     /* ===== 23. Video NV2 ===== */
     {
-      ppt: 23, tieu: { vi: "Nhiệm vụ 2 (video/minh họa)", en: "Task 2 (demo)" },
+      ppt: 23, tieu: { vi: "Nhiệm vụ 2 (làm mẫu)", en: "Task 2 (demo)" },
       giang: [["Watch the demo. Try different planets.", "Các em xem minh họa. Thử với các hành tinh khác nhau."]],
       lenh: [["Watch carefully, then do the same on your computer.", "Xem kĩ rồi làm tương tự trên máy."]]
     },
@@ -645,10 +645,10 @@ window.BAI_GIANG = {
 
     /* ===== 29. Video NV3 ===== */
     {
-      ppt: 29, tieu: { vi: "Nhiệm vụ 3 (video)", en: "Task 3 (video)" },
-      giang: [["Watch the video. Several dates are tested.", "Các em xem video: thử nhiều ngày khác nhau."]],
-      lenh: [["Watch the video, then do the same on your computer.", "Xem video rồi làm tương tự trên máy."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 29, tieu: { vi: "Nhiệm vụ 3 (làm mẫu)", en: "Task 3 (demo)" },
+      giang: [["Watch me on the computer. Several dates are tested.", "Các em xem thầy/cô làm mẫu trên máy: thử nhiều ngày khác nhau."]],
+      lenh: [["Watch me first, then do the same on your computer.", "Xem thầy/cô làm mẫu trên máy rồi làm tương tự trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thử ngay NV3 ---- */
@@ -720,10 +720,10 @@ window.BAI_GIANG = {
 
     /* ===== 32. Video LT ===== */
     {
-      ppt: 32, tieu: { vi: "Luyện tập (video)", en: "Exercise (video)" },
-      giang: [["Watch the video. Three names are entered and sorted.", "Các em xem video: nhập ba họ tên và sắp xếp."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 32, tieu: { vi: "Luyện tập (làm mẫu)", en: "Exercise (demo)" },
+      giang: [["Watch me on the computer. Three names are entered and sorted.", "Các em xem thầy/cô làm mẫu trên máy: nhập ba họ tên và sắp xếp."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: chạy thử luyện tập ---- */
@@ -823,10 +823,10 @@ window.BAI_GIANG = {
 
     /* ===== 41. Video VD1 ===== */
     {
-      ppt: 41, tieu: { vi: "Vận dụng 1 (video)", en: "Application 1 (video)" },
-      giang: [["Watch the video. Both programs are tested with 450 and 26-3-1901.", "Các em xem video: thử hai chương trình với 450 và 26-3-1901."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 41, tieu: { vi: "Vận dụng 1 (làm mẫu)", en: "Application 1 (demo)" },
+      giang: [["Watch me on the computer. Both programs are tested with 450 and 26-3-1901.", "Các em xem thầy/cô làm mẫu trên máy: thử hai chương trình với 450 và 26-3-1901."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: chạy thử Vận dụng 1 ---- */
@@ -910,10 +910,10 @@ window.BAI_GIANG = {
 
     /* ===== 47. Video VD2 ===== */
     {
-      ppt: 47, tieu: { vi: "Vận dụng 2 (video)", en: "Application 2 (video)" },
-      giang: [["Watch the video. The list is sorted by given name.", "Các em xem video: danh sách được sắp theo tên."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 47, tieu: { vi: "Vận dụng 2 (làm mẫu)", en: "Application 2 (demo)" },
+      giang: [["Watch me on the computer. The list is sorted by given name.", "Các em xem thầy/cô làm mẫu trên máy: danh sách được sắp theo tên."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: chạy thử Vận dụng 2 ---- */

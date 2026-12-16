@@ -273,9 +273,9 @@ window.BAI_GIANG = {
 
     /* ===== 8. Thao tác với danh sách (video) ===== */
     {
-      ppt: 8, tieu: { vi: "Một số thao tác với danh sách (video)", en: "Some list operations (video)" },
+      ppt: 8, tieu: { vi: "Một số thao tác với danh sách (làm mẫu)", en: "Some list operations (demo)" },
       giang: [
-        ["Watch the video. We create a list, access its elements and find its length with len.", "Các em xem video: khởi tạo danh sách, truy cập phần tử và tính độ dài bằng len."],
+        ["Watch me on the computer. We create a list, access its elements and find its length with len.", "Các em xem thầy/cô làm mẫu trên máy: khởi tạo danh sách, truy cập phần tử và tính độ dài bằng len."],
         ["We can assign a new value to an element, like A[1] = 10, and delete an element with del.", "Ta có thể gán giá trị mới cho phần tử, như A[1] = 10, và xóa phần tử bằng del."],
         ["B = [ ] is an empty list, with length 0. The plus sign joins two lists.", "B = [ ] là danh sách rỗng, độ dài 0. Dấu cộng dùng để ghép hai danh sách."]
       ],
@@ -285,9 +285,9 @@ window.BAI_GIANG = {
         ["Then, after del A[2], what is A?", "Sau đó del A[2] thì A là gì?", "[1, 10, 4, 5]"],
         ["What is [1, 2] + [3, 4, 5, 6]?", "[1, 2] + [3, 4, 5, 6] bằng gì?", "[1, 2, 3, 4, 5, 6]"]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["length", "/leŋθ/", "độ dài"], ["assign", "/əˈsaɪn/", "gán"], ["delete", "/dɪˈliːt/", "xóa"], ["empty list", "/ˈempti lɪst/", "danh sách rỗng"], ["join", "/dʒɔɪn/", "ghép, nối"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thử ngay 2 ---- */
@@ -542,12 +542,12 @@ window.BAI_GIANG = {
 
     /* ===== 18. Nhiệm vụ 1 (video) ===== */
     {
-      ppt: 18, tieu: { vi: "Thực hành – Nhiệm vụ 1 (video)", en: "Practice – Task 1 (video)" },
+      ppt: 18, tieu: { vi: "Thực hành – Nhiệm vụ 1 (làm mẫu)", en: "Practice – Task 1 (demo)" },
       giang: [
         ["Hands-on practice. Task 1: enter n, then enter the names of n classmates and print them, one name on each line.", "Thực hành. Nhiệm vụ 1: nhập n, rồi nhập tên n bạn trong lớp và in ra, mỗi tên một dòng."],
         ["We start with an empty list dsLop. Each name is added with append.", "Bắt đầu với danh sách rỗng dsLop. Mỗi tên được thêm vào bằng append."],
         ["range(n) starts at 0, so we write str(i+1) in the message to count from 1.", "range(n) bắt đầu từ 0 nên trong thông báo nhập ta viết str(i+1) để đếm từ 1."],
-        ["Watch the video, then do the same on your computer.", "Xem video rồi làm tương tự trên máy của em."]
+        ["Watch me first, then do the same on your computer.", "Xem thầy/cô làm mẫu trên máy rồi làm tương tự trên máy của em."]
       ],
       hoiGV: [
         ["Why do we start with dsLop = []?", "Vì sao bắt đầu bằng dsLop = []?", "We need an empty list before we can append (cần danh sách rỗng trước khi append)."],
@@ -555,12 +555,12 @@ window.BAI_GIANG = {
       ],
       lenh: [["Turn on your computers and open Python IDLE.", "Các em bật máy và mở Python IDLE."], ["Save it as Bai22_1.py.", "Lưu thành Bai22_1.py."]],
       tu: [["classmate", "/ˈklɑːsmeɪt/", "bạn cùng lớp"], ["message", "/ˈmesɪdʒ/", "thông báo"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo. Slide chỉ có đề bài + video; chương trình SGK (tr. 114) có ở ô chạy thử phía sau."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Slide chỉ có đề bài + ảnh từ video; chương trình SGK (tr. 114) có ở ô chạy thử phía sau."
     },
 
     /* ===== 19. Nhiệm vụ 2 (video) ===== */
     {
-      ppt: 19, tieu: { vi: "Thực hành – Nhiệm vụ 2 (video)", en: "Practice – Task 2 (video)" },
+      ppt: 19, tieu: { vi: "Thực hành – Nhiệm vụ 2 (làm mẫu)", en: "Practice – Task 2 (demo)" },
       giang: [
         ["Task 2: enter a sequence of numbers. Find the sum and the average, and print the numbers on one line.", "Nhiệm vụ 2: nhập một dãy số. Tính tổng, trung bình và in dãy số trên một hàng ngang."],
         ["It is like Task 1, but we use int() to change the input into a number. We add each number to T.", "Giống Nhiệm vụ 1, nhưng dùng int() để đổi dữ liệu nhập thành số, và cộng từng số vào T."],
@@ -572,7 +572,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Save it as Bai22_2.py and run it.", "Lưu thành Bai22_2.py rồi chạy."]],
       tu: [["average", "/ˈævərɪdʒ/", "trung bình"], ["divide", "/dɪˈvaɪd/", "chia"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo. Chương trình SGK dùng int() nên chỉ nhập được số nguyên; muốn nhập số thực thì đổi thành float()."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Chương trình SGK dùng int() nên chỉ nhập được số nguyên; muốn nhập số thực thì đổi thành float()."
     },
 
     /* ---- Thêm: thực hành chạy ngay ---- */
@@ -659,11 +659,11 @@ window.BAI_GIANG = {
 
     /* ===== 23. Video Vận dụng ===== */
     {
-      ppt: 23, tieu: { vi: "Vận dụng (video)", en: "Application (video)" },
-      giang: [["Watch the video. Check the value and the index that are printed.", "Các em xem video. Kiểm tra giá trị và chỉ số được in ra."]],
+      ppt: 23, tieu: { vi: "Vận dụng (làm mẫu)", en: "Application (demo)" },
+      giang: [["Watch me on the computer. Check the value and the index that are printed.", "Các em xem thầy/cô làm mẫu trên máy. Kiểm tra giá trị và chỉ số được in ra."]],
       hoiGV: [["Is the index counted from 0 or from 1?", "Chỉ số được đếm từ 0 hay từ 1?", "From 0."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: vận dụng chạy ngay ---- */

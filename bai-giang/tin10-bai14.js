@@ -1,5 +1,5 @@
 /* Bài giảng song ngữ – Tin học 10 – Bài 14. Làm việc với đối tượng đường và văn bản (Inkscape)
-   Slide có `ppt: N` = slide N trong PowerPoint gốc của thầy Lâm Thế Phong (giữ nguyên hình, hiệu ứng, video, thứ tự).
+   Slide có `ppt: N` = slide N trong PowerPoint gốc của thầy Lâm Thế Phong (giữ nguyên hình, hiệu ứng, thứ tự; video đã bỏ ngày 16/12/2026 để trang nhẹ, ảnh trên slide là khung hình của video).
    Slide có `them: true` = phần thêm cho tiết dạy (có nhãn "➕ Phần thêm", thầy/cô có thể bỏ qua).
    dich: chữ tiếng Việt trên slide PowerPoint -> bản tiếng Anh hiện bên dưới (chế độ VI+EN) hoặc thay thế (EN).
    giang: [câu tiếng Anh, nghĩa tiếng Việt]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời];
@@ -204,7 +204,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Can you make one side of a rectangle curved with the Rectangle tool?", "Dùng công cụ hình chữ nhật có làm cong một cạnh được không?", "No (không)."]],
       tu: [["predefined", "/ˌpriːdɪˈfaɪnd/", "định nghĩa sẵn"], ["mathematical", "/ˌmæθəˈmætɪkl/", "toán học"]],
-      meo: "SGK tr. 75, Hình 14.2a, b. Slide có video (media1.mp4) – bấm vào khung video để phát."
+      meo: "SGK tr. 75, Hình 14.2a, b. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 6. Đối tượng tự do dạng đường ===== */
@@ -216,7 +216,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["What is the difference between a shape object and a path object?", "Hình khối và đối tượng đường khác nhau thế nào?", "A shape keeps its kind; a path can be changed freely, segment by segment (hình khối giữ đặc trưng, đường chỉnh tự do từng đoạn)."]],
       tu: [["free-form", "/ˈfriː fɔːm/", "tự do"], ["segment", "/ˈseɡmənt/", "đoạn"], ["separately", "/ˈseprətli/", "riêng lẻ, độc lập"]],
-      meo: "SGK tr. 75, Hình 14.2c, d. Slide có video (media2.mp4)."
+      meo: "SGK tr. 75, Hình 14.2c, d. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 7. Điểm mút, điểm điều khiển ===== */
@@ -237,12 +237,12 @@ window.BAI_GIANG = {
 
     /* ===== 8. Video điểm mút ===== */
     {
-      ppt: 8, tieu: { vi: "Video: kéo điểm mút và điểm điều khiển", en: "Video: dragging end points and control points" },
+      ppt: 8, tieu: { vi: "Làm mẫu: kéo điểm mút và điểm điều khiển", en: "Demo: dragging end points and control points" },
       giang: [
-        ["Watch the video. See how the curve changes when we drag a control point.", "Xem video. Chú ý đường cong thay đổi thế nào khi kéo điểm điều khiển."]
+        ["Watch me on the computer. See how the curve changes when we drag a control point.", "Xem thầy/cô làm mẫu trên máy. Chú ý đường cong thay đổi thế nào khi kéo điểm điều khiển."]
       ],
       hoiGV: [["What happens when you drag an end point?", "Kéo điểm mút thì sao?", "The size or direction of the segment changes (kích thước, hướng của đoạn thay đổi)."]],
-      meo: "Slide có video (media3.mp4). Đã sửa trên trang web: “đoạn con” → “đoạn cong” (giống slide trước)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Đã sửa trên trang web: “đoạn con” → “đoạn cong” (giống slide trước)."
     },
 
     /* ===== 9. Pen tool ===== */
@@ -255,7 +255,7 @@ window.BAI_GIANG = {
       hoiGV: [["How do you finish a path with the Pen tool?", "Kết thúc đường vẽ bằng Pen thế nào?", "Press Enter or double-click at the last node (nhấn Enter hoặc nháy đúp)."]],
       lenh: [["Select the Pen tool. The shortcut is B.", "Chọn công cụ Pen. Phím tắt là B."]],
       tu: [["Pen (Bezier) tool", "/pen ˈbeziə tuːl/", "công cụ bút vẽ đường"], ["click", "/klɪk/", "nháy chuột"], ["double-click", "/ˌdʌbl ˈklɪk/", "nháy đúp"]],
-      meo: "Các bước vẽ đối tượng đường SGK tr. 76: chọn Pen → chọn kiểu đường trên thanh điều khiển thuộc tính → nháy đặt điểm neo → Enter hoặc nháy đúp để kết thúc. Slide có video (media4.mp4)."
+      meo: "Các bước vẽ đối tượng đường SGK tr. 76: chọn Pen → chọn kiểu đường trên thanh điều khiển thuộc tính → nháy đặt điểm neo → Enter hoặc nháy đúp để kết thúc. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 10. Pencil tool ===== */
@@ -264,7 +264,7 @@ window.BAI_GIANG = {
       giang: [["The Pencil tool draws freehand lines, like a real pencil. Inkscape adds the nodes for you.", "Công cụ Pencil vẽ tự do như bút chì thật; Inkscape tự thêm điểm neo."]],
       hoiGV: [["Which tool is better for a neat curve: Pen or Pencil?", "Muốn đường cong gọn gàng nên dùng Pen hay Pencil?", "Pen – we choose every node (Pen, vì ta tự đặt từng điểm neo)."]],
       tu: [["Pencil tool", "/ˈpensl tuːl/", "công cụ vẽ tự do (P)"], ["freehand", "/ˈfriːhænd/", "vẽ tay, tự do"]],
-      meo: "Mở rộng (SGK chỉ dùng Pen). Phím tắt Pencil: P. Slide có video (media5.mp4)."
+      meo: "Mở rộng (SGK chỉ dùng Pen). Phím tắt Pencil: P. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 11. Calligraphy tool ===== */
@@ -273,7 +273,7 @@ window.BAI_GIANG = {
       giang: [["The Calligraphy tool draws artistic strokes, like a brush pen.", "Công cụ Calligraphy vẽ nét nghệ thuật, như bút lông."]],
       hoiGV: [["Which tool would you use to write your name like a calligrapher?", "Muốn viết tên mình như thư pháp thì dùng công cụ nào?", "The Calligraphy tool."]],
       tu: [["calligraphy", "/kəˈlɪɡrəfi/", "thư pháp"], ["brush", "/brʌʃ/", "bút lông, cọ"], ["artistic", "/ɑːˈtɪstɪk/", "nghệ thuật"]],
-      meo: "Mở rộng. Phím tắt Calligraphy: C. Slide có video (media6.mp4)."
+      meo: "Mở rộng. Phím tắt Calligraphy: C. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 12. Hoạt động 1 ===== */
@@ -346,7 +346,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Activity 2: look at the heart. What is special about the marked points?", "Hoạt động 2: nhìn trái tim. Các điểm được đánh dấu có đặc điểm gì?", "At the top dip and the bottom tip the line turns sharply; at the sides it is smooth (chỗ lõm và mũi nhọn: gấp góc; hai bên: trơn)."]],
       tu: [["heart", "/hɑːt/", "trái tim"], ["perfect", "/ˈpɜːfɪkt/", "hoàn hảo"], ["fix", "/fɪks/", "sửa"]],
-      meo: "Hoạt động 2 SGK tr. 76 (Hình 14.4). Slide có video (media7.mp4)."
+      meo: "Hoạt động 2 SGK tr. 76 (Hình 14.4). Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 16. Điểm neo ===== */
@@ -368,10 +368,10 @@ window.BAI_GIANG = {
 
     /* ===== 17. Video điểm neo ===== */
     {
-      ppt: 17, tieu: { vi: "Video: chỉnh điểm neo và điểm chỉ hướng", en: "Video: editing nodes and handles" },
-      giang: [["Watch the video. Look at the handles when the node is smooth.", "Xem video. Chú ý các điểm chỉ hướng khi điểm neo là neo trơn."]],
+      ppt: 17, tieu: { vi: "Làm mẫu: chỉnh điểm neo và điểm chỉ hướng", en: "Demo: editing nodes and handles" },
+      giang: [["Watch me on the computer. Look at the handles when the node is smooth.", "Xem thầy/cô làm mẫu trên máy. Chú ý các điểm chỉ hướng khi điểm neo là neo trơn."]],
       lenh: [["Watch, then try it on your computer.", "Xem rồi thử trên máy."]],
-      meo: "Slide có video (media8.mp4)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 18. Công cụ điều chỉnh điểm neo ===== */
@@ -392,17 +392,17 @@ window.BAI_GIANG = {
 
     /* ===== 19. Video ===== */
     {
-      ppt: 19, tieu: { vi: "Video: thêm, bớt, gộp, tách điểm neo", en: "Video: insert, delete, join and break nodes" },
-      giang: [["Watch the video. Say the name of each button in English.", "Xem video. Nói tên từng nút bằng tiếng Anh."]],
+      ppt: 19, tieu: { vi: "Làm mẫu: thêm, bớt, gộp, tách điểm neo", en: "Demo: insert, delete, join and break nodes" },
+      giang: [["Watch me on the computer. Say the name of each button in English.", "Xem thầy/cô làm mẫu trên máy. Nói tên từng nút bằng tiếng Anh."]],
       hoiGV: [["Which button did you see?", "Em thấy nút nào được dùng?", "Insert, Delete, Join, Break…"]],
-      meo: "Slide có video (media9.mp4)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 20. Video ===== */
     {
-      ppt: 20, tieu: { vi: "Video: đổi loại điểm neo, chuyển hình khối thành đường", en: "Video: node types and Object to Path" },
+      ppt: 20, tieu: { vi: "Làm mẫu: đổi loại điểm neo, chuyển hình khối thành đường", en: "Demo: node types and Object to Path" },
       giang: [["Watch how a corner node becomes a smooth node, and how a rectangle becomes a path.", "Xem neo góc thành neo trơn thế nào, và hình chữ nhật thành đối tượng đường thế nào."]],
-      meo: "Slide có video (media10.mp4)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: từ vựng công cụ Node ---- */
@@ -492,7 +492,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which icon is the Text tool?", "Biểu tượng nào là công cụ văn bản?", "The letter A (chữ A)."]],
       lenh: [["Select the Text tool and type your name.", "Chọn công cụ văn bản và gõ tên em."]],
       tu: [["Text tool", "/tekst tuːl/", "công cụ văn bản (T)"], ["title", "/ˈtaɪtl/", "tiêu đề"], ["caption", "/ˈkæpʃn/", "chú thích"], ["type", "/taɪp/", "gõ"]],
-      meo: "SGK tr. 78. Slide có video (media11.mp4)."
+      meo: "SGK tr. 78. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 24. Thuộc tính văn bản ===== */
@@ -624,9 +624,9 @@ window.BAI_GIANG = {
 
     /* ===== 29. Video nhiệm vụ 1 ===== */
     {
-      ppt: 29, tieu: { vi: "Video: vẽ chiếc lá", en: "Video: drawing the leaf" },
-      giang: [["Watch the video, then do it yourself.", "Xem video rồi tự làm."]],
-      meo: "Slide có video (media12.mp4)."
+      ppt: 29, tieu: { vi: "Làm mẫu: vẽ chiếc lá", en: "Demo: drawing the leaf" },
+      giang: [["Watch me first, then do it yourself.", "Xem thầy/cô làm mẫu trên máy rồi tự làm."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 30. Nhiệm vụ 2 ===== */
@@ -648,9 +648,9 @@ window.BAI_GIANG = {
 
     /* ===== 31. Video nhiệm vụ 2 ===== */
     {
-      ppt: 31, tieu: { vi: "Video: chữ theo đường cong", en: "Video: text on a curve" },
+      ppt: 31, tieu: { vi: "Làm mẫu: chữ theo đường cong", en: "Demo: text on a curve" },
       giang: [["Watch how the text is put on the path.", "Xem chữ được đặt theo đường thế nào."]],
-      meo: "Slide có video (media13.mp4)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 32. Luyện tập ===== */
@@ -671,19 +671,19 @@ window.BAI_GIANG = {
 
     /* ===== 33–35. Video luyện tập ===== */
     {
-      ppt: 33, tieu: { vi: "Video: vẽ con chuột", en: "Video: drawing the mouse" },
+      ppt: 33, tieu: { vi: "Làm mẫu: vẽ con chuột", en: "Demo: drawing the mouse" },
       giang: [["Watch how the mouse is drawn: the body is a leaf shape, the tail is a curve.", "Xem cách vẽ con chuột: thân giống chiếc lá, đuôi là đường cong."]],
-      meo: "Slide có video (media14.mp4)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
     {
-      ppt: 34, tieu: { vi: "Video: vẽ chiếc lá bốn thuỳ", en: "Video: drawing the four-leaf clover" },
+      ppt: 34, tieu: { vi: "Làm mẫu: vẽ chiếc lá bốn thuỳ", en: "Demo: drawing the four-leaf clover" },
       giang: [["Draw one heart-shaped part, then duplicate and rotate it.", "Vẽ một thuỳ hình tim, rồi nhân bản và xoay."]],
-      meo: "Slide có video (media15.mp4)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
     {
-      ppt: 35, tieu: { vi: "Video: thêm chi tiết cho miếng dưa hấu", en: "Video: adding details to the watermelon" },
+      ppt: 35, tieu: { vi: "Làm mẫu: thêm chi tiết cho miếng dưa hấu", en: "Demo: adding details to the watermelon" },
       giang: [["Watch how the bite and the colourful text are added.", "Xem cách thêm vết cắn và dòng chữ nhiều màu."]],
-      meo: "Slide có video (media16.mp4)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 36. Vận dụng ===== */
@@ -701,14 +701,14 @@ window.BAI_GIANG = {
 
     /* ===== 37. Video logo ===== */
     {
-      ppt: 37, tieu: { vi: "Video: vẽ lại logo xe hơi", en: "Video: redrawing a car logo" },
+      ppt: 37, tieu: { vi: "Làm mẫu: vẽ lại logo xe hơi", en: "Demo: redrawing a car logo" },
       giang: [
         ["Watch how a car logo is redrawn with circles, Path operations and text on a path.", "Xem cách vẽ lại logo hãng xe bằng hình tròn, phép ghép và chữ theo đường."],
         ["Remember: a brand logo is protected. We redraw it only to practise.", "Lưu ý: logo thương hiệu được bảo hộ. Ta vẽ lại chỉ để luyện tập."]
       ],
       hoiGV: [["Can you use this logo on your own product?", "Em có được dùng logo này cho sản phẩm của mình không?", "No – it belongs to the company (không, logo thuộc về công ty)."]],
       tu: [["brand", "/brænd/", "thương hiệu"], ["trademark", "/ˈtreɪdmɑːk/", "nhãn hiệu"], ["practise", "/ˈpræktɪs/", "luyện tập"]],
-      meo: "Slide có video (media17.mp4). Nên nhắc học sinh: logo thương hiệu (BMW…) là nhãn hiệu được bảo hộ, chỉ vẽ lại để luyện tập, không dùng cho sản phẩm riêng (liên hệ Bài 11 – bản quyền)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Nên nhắc học sinh: logo thương hiệu (BMW…) là nhãn hiệu được bảo hộ, chỉ vẽ lại để luyện tập, không dùng cho sản phẩm riêng (liên hệ Bài 11 – bản quyền)."
     },
 
     /* ---- Thêm: dùng AI đúng cách ---- */

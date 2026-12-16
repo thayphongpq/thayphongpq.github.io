@@ -251,9 +251,9 @@ window.BAI_GIANG = {
 
     /* ===== 7. Ví dụ tạo biến (video) ===== */
     {
-      ppt: 7, tieu: { vi: "Ví dụ tạo biến (video)", en: "Creating variables (video)" },
+      ppt: 7, tieu: { vi: "Ví dụ tạo biến (làm mẫu)", en: "Creating variables (demo)" },
       giang: [
-        ["Watch the video. We type x = 5 in Python IDLE.", "Các em xem video: ta gõ x = 5 trong Python IDLE."],
+        ["Watch me on the computer. We type x = 5 in Python IDLE.", "Các em xem thầy/cô làm mẫu trên máy: ta gõ x = 5 trong Python IDLE."],
         ["This command creates the variable x, assigns 5 to it, and x gets the type int.", "Lệnh này tạo biến x, gán giá trị 5 cho x, và x có kiểu int."],
         ["Then y = \"Tin học 10\" creates y, and y gets the type str. We type x or y and press Enter to see their values.", "Sau đó y = \"Tin học 10\" tạo biến y, y có kiểu str. Gõ x hoặc y rồi Enter để xem giá trị."]
       ],
@@ -261,16 +261,16 @@ window.BAI_GIANG = {
         ["Do we need to declare the type of x before we assign it?", "Có cần khai báo kiểu của x trước khi gán không?", "No. Python sets the type when we assign the value (không, kiểu được xác định khi gán)."],
         ["What happens if we type z = x + y?", "Nếu gõ z = x + y thì sao?", "Python shows an error: we cannot add a number and a string (báo lỗi, không cộng số với xâu)."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."], ["Click the play button.", "Bấm nút phát."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."], ["Click the play button.", "Bấm nút phát."]],
       tu: [["create", "/kriˈeɪt/", "tạo"], ["declare", "/dɪˈkleə(r)/", "khai báo"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo. SGK tr. 92: tránh phép toán giữa các biến khác kiểu (z = x + y báo lỗi). Đã sửa trên trang web: y=“Tin Học 10” (nháy cong) → y=\"Tin Học 10\" (nháy thẳng). Slide ghi “Tin Học 10” (SGK: “Tin học 10”) – không ảnh hưởng."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. SGK tr. 92: tránh phép toán giữa các biến khác kiểu (z = x + y báo lỗi). Đã sửa trên trang web: y=“Tin Học 10” (nháy cong) → y=\"Tin Học 10\" (nháy thẳng). Slide ghi “Tin Học 10” (SGK: “Tin học 10”) – không ảnh hưởng."
     },
 
     /* ===== 8. Các kiểu gán (video) ===== */
     {
-      ppt: 8, tieu: { vi: "Các kiểu gán giá trị cho biến (video)", en: "Ways to assign values (video)" },
+      ppt: 8, tieu: { vi: "Các kiểu gán giá trị cho biến (làm mẫu)", en: "Ways to assign values (demo)" },
       giang: [
-        ["There are several ways to assign values. Watch the video.", "Có nhiều cách gán giá trị. Các em xem video."],
+        ["There are several ways to assign values. Watch me on the computer.", "Có nhiều cách gán giá trị. Các em xem thầy/cô làm mẫu trên máy."],
         ["x = y = 1 gives the same value to two variables.", "x = y = 1 gán cùng một giá trị cho hai biến."],
         ["z = x/y assigns the value of an expression. Python calculates the right side first.", "z = x/y gán giá trị của một biểu thức. Python tính vế phải trước."],
         ["x, y, z = 10, 5, 1 assigns three values at once. And x = x + 1 increases x by one.", "x, y, z = 10, 5, 1 gán đồng thời ba giá trị. Còn x = x + 1 tăng x thêm 1."]
@@ -374,42 +374,42 @@ window.BAI_GIANG = {
 
     /* ===== 12. Phép toán trên số (video) ===== */
     {
-      ppt: 12, tieu: { vi: "Phép toán trên dữ liệu kiểu số (video)", en: "Operations on numbers (video)" },
+      ppt: 12, tieu: { vi: "Phép toán trên dữ liệu kiểu số (làm mẫu)", en: "Operations on numbers (demo)" },
       giang: [
         ["The operations on numbers are: plus, minus, times, divide, power, integer division and remainder.", "Các phép toán trên số: cộng, trừ, nhân, chia, lũy thừa, chia lấy phần nguyên và chia lấy dư."],
-        ["Watch the video. With a, b = 10, 3, we calculate (a + b) ** 2 + (a − b) * 10 and get 239.", "Các em xem video. Với a, b = 10, 3, ta tính (a + b) ** 2 + (a − b) * 10 được 239."],
+        ["Watch me on the computer. With a, b = 10, 3, we calculate (a + b) ** 2 + (a − b) * 10 and get 239.", "Các em xem thầy/cô làm mẫu trên máy. Với a, b = 10, 3, ta tính (a + b) ** 2 + (a − b) * 10 được 239."],
         ["Operations are done from left to right, but powers are done from right to left: 4 ** 2 ** 3 = 4 ** 8 = 65536.", "Các phép toán thực hiện từ trái sang phải, riêng lũy thừa từ phải sang trái: 4 ** 2 ** 3 = 4 ** 8 = 65536."]
       ],
       hoiGV: [
         ["What is (4 ** 2) ** 3?", "(4 ** 2) ** 3 bằng bao nhiêu?", "16 ** 3 = 4096."],
         ["With a = 10 and b = 3, what is a // b? And a % b?", "Với a = 10, b = 3 thì a // b bằng mấy? a % b bằng mấy?", "a // b = 3; a % b = 1."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["integer division", "/ˈɪntɪdʒə(r) dɪˈvɪʒn/", "phép chia lấy phần nguyên"], ["power", "/ˈpaʊə(r)/", "lũy thừa"], ["from right to left", "/frəm raɪt tə left/", "từ phải sang trái"]]
     },
 
     /* ===== 13. Thứ tự ưu tiên (video) ===== */
     {
-      ppt: 13, tieu: { vi: "Thứ tự ưu tiên các phép toán (video)", en: "Order of precedence (video)" },
+      ppt: 13, tieu: { vi: "Thứ tự ưu tiên các phép toán (làm mẫu)", en: "Order of precedence (demo)" },
       giang: [
         ["Which operation does Python do first? This is the order of precedence.", "Python làm phép toán nào trước? Đó là thứ tự ưu tiên."],
         ["First, brackets. Second, power. Third, times, divide, integer division and remainder. Last, plus and minus.", "Thứ nhất, trong ngoặc. Thứ hai, lũy thừa. Thứ ba, nhân, chia, chia nguyên, chia dư. Cuối cùng, cộng, trừ."],
-        ["If an expression has both real numbers and integers, the result is a real number. Watch the video.", "Biểu thức có cả số thực và số nguyên thì kết quả là số thực. Các em xem video."]
+        ["If an expression has both real numbers and integers, the result is a real number. Watch me on the computer.", "Biểu thức có cả số thực và số nguyên thì kết quả là số thực. Các em xem thầy/cô làm mẫu trên máy."]
       ],
       hoiGV: [
         ["What is 3/2 + 4*2**4 − 5//2**2?", "3/2 + 4*2**4 − 5//2**2 bằng bao nhiêu?", "1.5 + 64 − 1 = 64.5"],
         ["What is the type of 2 + 1.5?", "2 + 1.5 có kiểu gì?", "float – 3.5 (số thực)."]
       ],
       tu: [["order of precedence", "/ˈɔːdə(r) əv ˈpresɪdəns/", "thứ tự ưu tiên"], ["bracket", "/ˈbrækɪt/", "dấu ngoặc"]],
-      meo: "Slide 13 có chữ giống slide 12, chỉ khác video. Ví dụ SGK tr. 94: 3/2+4*2**4-5//2**2 tương đương 3/2+4*(2**4)-5//(2**2) = 64.5."
+      meo: "Slide 13 có chữ giống slide 12, chỉ khác khung hình minh hoạ (video gốc đã bỏ cho trang nhẹ). Ví dụ SGK tr. 94: 3/2+4*2**4-5//2**2 tương đương 3/2+4*(2**4)-5//(2**2) = 64.5."
     },
 
     /* ===== 14. Phép toán với xâu (video) ===== */
     {
-      ppt: 14, tieu: { vi: "Phép toán với xâu kí tự (video)", en: "Operations on strings (video)" },
+      ppt: 14, tieu: { vi: "Phép toán với xâu kí tự (làm mẫu)", en: "Operations on strings (demo)" },
       giang: [
         ["Strings have two operations: plus joins two strings, and star repeats a string.", "Xâu kí tự có hai phép toán: dấu + nối hai xâu, dấu * lặp lại xâu."],
-        ["Watch the video. “Hà Nội” plus “Việt Nam” gives “Hà NộiViệt Nam”, with no space.", "Xem video. “Hà Nội” + “Việt Nam” cho “Hà NộiViệt Nam”, không có dấu cách."],
+        ["Watch me on the computer. “Hà Nội” plus “Việt Nam” gives “Hà NộiViệt Nam”, with no space.", "Xem thầy/cô làm mẫu trên máy. “Hà Nội” + “Việt Nam” cho “Hà NộiViệt Nam”, không có dấu cách."],
         ["“123” times 5 gives “123” five times. A string times 0 gives an empty string.", "“123” * 5 cho “123” lặp 5 lần. Xâu nhân với 0 cho xâu rỗng."]
       ],
       hoiGV: [
@@ -460,15 +460,15 @@ window.BAI_GIANG = {
 
     /* ===== 16. Kiểm tra bằng Python (video) ===== */
     {
-      ppt: 16, tieu: { vi: "Kiểm tra đáp án bằng Python (video)", en: "Checking the answers in Python (video)" },
+      ppt: 16, tieu: { vi: "Kiểm tra đáp án bằng Python (làm mẫu)", en: "Checking the answers in Python (demo)" },
       giang: [
-        ["Let's watch the video and check the answers in Python.", "Cùng xem video kiểm tra đáp án bằng Python."],
+        ["Let's check the answers in Python together.", "Cùng kiểm tra đáp án bằng Python."],
         ["Look at the error message for the second command. Python cannot understand two brackets next to each other.", "Chú ý thông báo lỗi của lệnh thứ hai: Python không hiểu hai cặp ngoặc đứng liền nhau."]
       ],
       hoiGV: [["Does Python's answer match ours?", "Kết quả của Python có khớp với đáp án của chúng ta không?", "Yes: 48, an error, '010' and '1000000'."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["error message", "/ˈerə(r) ˈmesɪdʒ/", "thông báo lỗi"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: kiểm tra nhanh 2 ---- */
@@ -534,14 +534,14 @@ window.BAI_GIANG = {
 
     /* ===== 20. Kiểm tra tên biến (video) ===== */
     {
-      ppt: 20, tieu: { vi: "Kiểm tra tên biến trong Python (video)", en: "Testing the names in Python (video)" },
+      ppt: 20, tieu: { vi: "Kiểm tra tên biến trong Python (làm mẫu)", en: "Testing the names in Python (demo)" },
       giang: [
-        ["Watch the video. We try to assign a value to each name in Python IDLE.", "Các em xem video: thử gán giá trị cho từng tên trong Python IDLE."],
+        ["Watch me on the computer. We try to assign a value to each name in Python IDLE.", "Các em xem thầy/cô làm mẫu trên máy: thử gán giá trị cho từng tên trong Python IDLE."],
         ["global and return give SyntaxError. The other names work.", "global và return báo SyntaxError. Các tên còn lại chạy được."]
       ],
-      hoiGV: [["Which names give an error in the video?", "Trong video, tên nào bị báo lỗi?", "global and return."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      hoiGV: [["Which names give an error in Python?", "Trong Python, tên nào bị báo lỗi?", "global and return."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: kiểm tra nhanh 3 ---- */
@@ -566,11 +566,11 @@ window.BAI_GIANG = {
 
     /* ===== 21. Thực hành – Nhiệm vụ 1 (video) ===== */
     {
-      ppt: 21, tieu: { vi: "Thực hành – Nhiệm vụ 1 (video)", en: "Practice – Task 1 (video)" },
+      ppt: 21, tieu: { vi: "Thực hành – Nhiệm vụ 1 (làm mẫu)", en: "Practice – Task 1 (demo)" },
       giang: [
         ["Hands-on practice. Task one: calculate these expressions in Python and compare with Maths.", "Thực hành. Nhiệm vụ 1: tính các biểu thức sau trong Python, so sánh với cách tính trong Toán."],
         ["Remember: in Python we must write the star for multiplication, and two stars for a power.", "Nhớ: trong Python phải viết dấu * cho phép nhân, và ** cho lũy thừa."],
-        ["Watch the video, then do it on your computer.", "Xem video rồi các em làm trên máy."]
+        ["Watch me first, then do it on your computer.", "Xem thầy/cô làm mẫu trên máy rồi các em làm trên máy."]
       ],
       hoiGV: [
         ["How do we write (x + y)(x² + y² − 1) in Python?", "Viết (x + y)(x² + y² − 1) trong Python thế nào?", "(x+y)*(x**2+y**2-1)"],
@@ -583,10 +583,10 @@ window.BAI_GIANG = {
 
     /* ===== 22. Thực hành – Nhiệm vụ 2 (video) ===== */
     {
-      ppt: 22, tieu: { vi: "Thực hành – Nhiệm vụ 2 (video)", en: "Practice – Task 2 (video)" },
+      ppt: 22, tieu: { vi: "Thực hành – Nhiệm vụ 2 (làm mẫu)", en: "Practice – Task 2 (demo)" },
       giang: [
         ["Task two: assign the radius R of a circle, then calculate and print the perimeter and the area.", "Nhiệm vụ 2: gán bán kính R của hình tròn, rồi tính và in chu vi, diện tích."],
-        ["We use script mode: type the program, save it, and run it with F5. Watch the video.", "Ta dùng chế độ soạn thảo: gõ chương trình, lưu, rồi chạy bằng F5. Các em xem video."]
+        ["We use script mode: type the program, save it, and run it with F5. Watch me on the computer.", "Ta dùng chế độ soạn thảo: gõ chương trình, lưu, rồi chạy bằng F5. Các em xem thầy/cô làm mẫu trên máy."]
       ],
       hoiGV: [
         ["What is the formula for the perimeter of a circle?", "Công thức tính chu vi hình tròn là gì?", "2 * R * pi"],
@@ -615,11 +615,11 @@ window.BAI_GIANG = {
 
     /* ===== 23. Luyện tập (video) ===== */
     {
-      ppt: 23, tieu: { vi: "Luyện tập (video)", en: "Exercises (video)" },
+      ppt: 23, tieu: { vi: "Luyện tập (làm mẫu)", en: "Exercises (demo)" },
       giang: [
         ["Let's do the exercises on page 96.", "Chúng ta làm bài luyện tập trang 96."],
         ["Exercise one: the error is at 123a. A variable name cannot start with a digit.", "Bài 1: lỗi ở 123a. Tên biến không được bắt đầu bằng chữ số."],
-        ["Exercise two: “đồ rê mi ” is repeated three times, then “pha son la si đô ” two times. Watch the video to check.", "Bài 2: “đồ rê mi ” lặp ba lần, rồi “pha son la si đô ” hai lần. Xem video để kiểm tra."]
+        ["Exercise two: “đồ rê mi ” is repeated three times, then “pha son la si đô ” two times. Let's check.", "Bài 2: “đồ rê mi ” lặp ba lần, rồi “pha son la si đô ” hai lần. Cùng kiểm tra."]
       ],
       hoiGV: [
         ["How can we fix 123a = x + 1?", "Sửa lệnh 123a = x + 1 thế nào?", "Use a valid name, for example a123 = x + 1."],
@@ -661,13 +661,13 @@ window.BAI_GIANG = {
 
     /* ===== 25. Vận dụng 1 (video) ===== */
     {
-      ppt: 25, tieu: { vi: "Vận dụng 1 (video)", en: "Application 1 (video)" },
+      ppt: 25, tieu: { vi: "Vận dụng 1 (làm mẫu)", en: "Application 1 (demo)" },
       giang: [
-        ["Watch the video. We run the program and get 7 days, 22 hours, 8 minutes and 20 seconds.", "Các em xem video: chạy chương trình được 7 ngày 22 giờ 8 phút 20 giây."],
+        ["Watch me on the computer. We run the program and get 7 days, 22 hours, 8 minutes and 20 seconds.", "Các em xem thầy/cô làm mẫu trên máy: chạy chương trình được 7 ngày 22 giờ 8 phút 20 giây."],
         ["Try another number of seconds, for example your age in seconds!", "Thử một số giây khác, ví dụ tuổi của em tính bằng giây!"]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 26. Vận dụng 2 ===== */
@@ -687,10 +687,10 @@ window.BAI_GIANG = {
 
     /* ===== 27. Vận dụng 2 (video) ===== */
     {
-      ppt: 27, tieu: { vi: "Vận dụng 2 (video)", en: "Application 2 (video)" },
-      giang: [["Watch the video. We check the values of x and y before and after the swap.", "Các em xem video: kiểm tra giá trị x, y trước và sau khi hoán đổi."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 27, tieu: { vi: "Vận dụng 2 (làm mẫu)", en: "Application 2 (demo)" },
+      giang: [["Watch me on the computer. We check the values of x and y before and after the swap.", "Các em xem thầy/cô làm mẫu trên máy: kiểm tra giá trị x, y trước và sau khi hoán đổi."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: vận dụng chạy ngay ---- */

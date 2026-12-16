@@ -260,14 +260,14 @@ window.BAI_GIANG = {
 
     /* ===== 7. Video tạo hàm và gọi hàm ===== */
     {
-      ppt: 7, tieu: { vi: "Tạo hàm và gọi hàm (video)", en: "Defining and calling (video)" },
+      ppt: 7, tieu: { vi: "Tạo hàm và gọi hàm (làm mẫu)", en: "Defining and calling (demo)" },
       giang: [
-        ["Watch the videos. The function is typed in Python and then called.", "Các em xem video: hàm được gõ trong Python rồi được gọi."],
+        ["Watch me on the computer. The function is typed in Python and then called.", "Các em xem thầy/cô làm mẫu trên máy: hàm được gõ trong Python rồi được gọi."],
         ["Notice: nothing happens when we define the function. It runs only when we call it.", "Chú ý: khi tạo hàm thì chưa có gì xảy ra. Hàm chỉ chạy khi được gọi."]
       ],
       hoiGV: [["When does the block of a function run?", "Khối lệnh của hàm chạy khi nào?", "Only when the function is called (chỉ khi gọi hàm)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Slide có 2 video. Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thử ngay 1 ---- */
@@ -310,11 +310,11 @@ window.BAI_GIANG = {
 
     /* ===== 9. Video tham số ===== */
     {
-      ppt: 9, tieu: { vi: "Tham số của hàm (video)", en: "Function parameters (video)" },
-      giang: [["Watch the video. The function with a parameter is called with different values.", "Các em xem video: hàm có tham số được gọi với các giá trị khác nhau."]],
+      ppt: 9, tieu: { vi: "Tham số của hàm (làm mẫu)", en: "Function parameters (demo)" },
+      giang: [["Watch me on the computer. The function with a parameter is called with different values.", "Các em xem thầy/cô làm mẫu trên máy: hàm có tham số được gọi với các giá trị khác nhau."]],
       hoiGV: [["What is the difference between calling it with 3 and with 5?", "Gọi với 3 và với 5 khác nhau thế nào?", "With 3 it asks for three names, with 5 it asks for five (3 thì nhập ba họ tên, 5 thì năm)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: kiểm tra nhanh 1 ---- */
@@ -359,11 +359,11 @@ window.BAI_GIANG = {
 
     /* ===== 11. Video trả lại giá trị ===== */
     {
-      ppt: 11, tieu: { vi: "Trả lại giá trị (video)", en: "Returning a value (video)" },
-      giang: [["Watch the video. Compare a function with return and a function without return.", "Các em xem video: so sánh hàm có return và hàm không có return."]],
+      ppt: 11, tieu: { vi: "Trả lại giá trị (làm mẫu)", en: "Returning a value (demo)" },
+      giang: [["Watch me on the computer. Compare a function with return and a function without return.", "Các em xem thầy/cô làm mẫu trên máy: so sánh hàm có return và hàm không có return."]],
       hoiGV: [["Which function can we use in an expression like x = f(3) + 1?", "Hàm nào dùng được trong biểu thức như x = f(3) + 1?", "Only a function that returns a value (chỉ hàm trả lại giá trị)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thử ngay 2 ---- */
@@ -464,27 +464,27 @@ window.BAI_GIANG = {
 
     /* ===== 16. Hàm inc ===== */
     {
-      ppt: 16, tieu: { vi: "Hoạt động 2: hàm inc(n) (video)", en: "Activity 2: the function inc(n) (video)" },
+      ppt: 16, tieu: { vi: "Hoạt động 2: hàm inc(n) (làm mẫu)", en: "Activity 2: the function inc(n) (demo)" },
       giang: [
         ["Activity 2. Here is a function called inc. Its parameter is n, and it returns n plus 1.", "Hoạt động 2. Đây là hàm tên inc, tham số n, trả lại n + 1."],
-        ["Watch the video: inc(3) gives 4.", "Xem video: inc(3) cho 4."]
+        ["Watch me on the computer: inc(3) gives 4.", "Xem thầy/cô làm mẫu trên máy: inc(3) cho 4."]
       ],
       hoiGV: [
         ["What is the function name, the parameter and the return value?", "Tên hàm, tham số và giá trị trả lại là gì?", "Name: inc; parameter: n; return value: n + 1."],
         ["What is inc(99)?", "inc(99) bằng bao nhiêu?", "100"]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["increase (inc)", "/ɪnˈkriːs/", "tăng"]],
-      meo: "Slide viết hàm 3 dòng (n=n+1; return n) – khác SGK (return n+1) nhưng kết quả như nhau. Bấm vào video để phát."
+      meo: "Slide viết hàm 3 dòng (n=n+1; return n) – khác SGK (return n+1) nhưng kết quả như nhau. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 17. Video hàm không trả lại giá trị ===== */
     {
-      ppt: 17, tieu: { vi: "Hoạt động 2: ví dụ hàm (video)", en: "Activity 2: function examples (video)" },
-      giang: [["Watch the video. Look at how the function is defined, called and what it gives back.", "Các em xem video: chú ý cách tạo hàm, gọi hàm và kết quả hàm đưa ra."]],
-      hoiGV: [["Does this function return a value or only print something?", "Hàm này trả lại giá trị hay chỉ in ra?", "Answer based on the video (trả lời theo video)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 17, tieu: { vi: "Hoạt động 2: ví dụ hàm (làm mẫu)", en: "Activity 2: function examples (demo)" },
+      giang: [["Watch me on the computer. Look at how the function is defined, called and what it gives back.", "Các em xem thầy/cô làm mẫu trên máy: chú ý cách tạo hàm, gọi hàm và kết quả hàm đưa ra."]],
+      hoiGV: [["Does this function return a value or only print something?", "Hàm này trả lại giá trị hay chỉ in ra?", "Answer based on my demo (trả lời theo phần thầy/cô làm mẫu)."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 18. Ghi nhớ ===== */
@@ -548,11 +548,11 @@ window.BAI_GIANG = {
 
     /* ===== 21. Nhiệm vụ 1 ===== */
     {
-      ppt: 21, tieu: { vi: "Nhiệm vụ 1: hàm chào hỏi (video)", en: "Task 1: a greeting function (video)" },
+      ppt: 21, tieu: { vi: "Nhiệm vụ 1: hàm chào hỏi (làm mẫu)", en: "Task 1: a greeting function (demo)" },
       giang: [
         ["Task 1: write a function that asks the user for a full name and then prints a greeting.", "Nhiệm vụ 1: viết hàm yêu cầu nhập họ tên rồi in lời chào."],
         ["The function meeting has no parameters. Inside it we use input and print. Then we call meeting().", "Hàm meeting không có tham số; bên trong dùng input và print. Sau đó gọi meeting()."],
-        ["Watch the video and do the same.", "Xem video rồi làm theo."]
+        ["Watch me on the computer and do the same.", "Xem thầy/cô làm mẫu trên máy rồi làm theo."]
       ],
       hoiGV: [
         ["Does meeting() have a parameter?", "meeting() có tham số không?", "No (không)."],
@@ -560,7 +560,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Type the program and save it as Bai26_1.py.", "Gõ chương trình và lưu với tên Bai26_1.py."], ["Raise your hand if you need help.", "Cần giúp thì giơ tay."]],
       tu: [["greeting", "/ˈɡriːtɪŋ/", "lời chào"], ["user", "/ˈjuːzə(r)/", "người dùng"]],
-      meo: "Mã SGK print(\"Xin chào \",ten) in ra HAI dấu cách giữa “chào” và tên (một trong xâu, một do print chèn). Bấm vào video để phát."
+      meo: "Mã SGK print(\"Xin chào \",ten) in ra HAI dấu cách giữa “chào” và tên (một trong xâu, một do print chèn). Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 22. Nhiệm vụ 2 ===== */
@@ -583,11 +583,11 @@ window.BAI_GIANG = {
 
     /* ===== 23. Video Nhiệm vụ 2 ===== */
     {
-      ppt: 23, tieu: { vi: "Nhiệm vụ 2 (video)", en: "Task 2 (video)" },
-      giang: [["Watch the video. The function prime is tested with several numbers.", "Các em xem video: hàm prime được thử với nhiều số."]],
+      ppt: 23, tieu: { vi: "Nhiệm vụ 2 (làm mẫu)", en: "Task 2 (demo)" },
+      giang: [["Watch me on the computer. The function prime is tested with several numbers.", "Các em xem thầy/cô làm mẫu trên máy: hàm prime được thử với nhiều số."]],
       hoiGV: [["Which numbers from 1 to 10 are prime?", "Từ 1 đến 10 có những số nguyên tố nào?", "2, 3, 5, 7"]],
-      lenh: [["Watch the video, then do the same on your computer.", "Xem video rồi làm tương tự trên máy của em."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch me first, then do the same on your computer.", "Xem thầy/cô làm mẫu trên máy rồi làm tương tự trên máy của em."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thực hành chạy ngay ---- */
@@ -631,10 +631,10 @@ window.BAI_GIANG = {
 
     /* ===== 25. Video Luyện tập 1 ===== */
     {
-      ppt: 25, tieu: { vi: "Luyện tập 1 (video)", en: "Exercise 1 (video)" },
-      giang: [["Watch the video and check the prime divisors.", "Các em xem video và kiểm tra các ước nguyên tố."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 25, tieu: { vi: "Luyện tập 1 (làm mẫu)", en: "Exercise 1 (demo)" },
+      giang: [["Watch me on the computer and check the prime divisors.", "Các em xem thầy/cô làm mẫu trên máy và kiểm tra các ước nguyên tố."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 26. Luyện tập 2 ===== */
@@ -655,10 +655,10 @@ window.BAI_GIANG = {
 
     /* ===== 27. Video Luyện tập 2 ===== */
     {
-      ppt: 27, tieu: { vi: "Luyện tập 2 (video)", en: "Exercise 2 (video)" },
-      giang: [["Watch the video. Check the result of numbers(\"a1b2c3\").", "Các em xem video. Kiểm tra kết quả numbers(\"a1b2c3\")."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 27, tieu: { vi: "Luyện tập 2 (làm mẫu)", en: "Exercise 2 (demo)" },
+      giang: [["Watch me on the computer. Check the result of numbers(\"a1b2c3\").", "Các em xem thầy/cô làm mẫu trên máy. Kiểm tra kết quả numbers(\"a1b2c3\")."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: chạy thử luyện tập ---- */
@@ -713,10 +713,10 @@ window.BAI_GIANG = {
 
     /* ===== 30. Video Vận dụng 2 ===== */
     {
-      ppt: 30, tieu: { vi: "Vận dụng 2 (video)", en: "Application 2 (video)" },
-      giang: [["Watch the video. A string is entered, and the program counts the digits and the letters.", "Các em xem video: nhập một xâu, chương trình đếm chữ số và chữ cái."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 30, tieu: { vi: "Vận dụng 2 (làm mẫu)", en: "Application 2 (demo)" },
+      giang: [["Watch me on the computer. A string is entered, and the program counts the digits and the letters.", "Các em xem thầy/cô làm mẫu trên máy: nhập một xâu, chương trình đếm chữ số và chữ cái."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: vận dụng chạy ngay ---- */

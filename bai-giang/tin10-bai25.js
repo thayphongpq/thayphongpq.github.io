@@ -249,14 +249,14 @@ window.BAI_GIANG = {
 
     /* ===== 7. Video ví dụ ===== */
     {
-      ppt: 7, tieu: { vi: "Ví dụ: in và find() (video)", en: "Example: in and find() (video)" },
+      ppt: 7, tieu: { vi: "Ví dụ: in và find() (làm mẫu)", en: "Example: in and find() (demo)" },
       giang: [
-        ["Watch the video. The commands in and find are typed in Python.", "Các em xem video: các lệnh in và find được gõ trong Python."],
+        ["Watch me on the computer. The commands in and find are typed in Python.", "Các em xem thầy/cô làm mẫu trên máy: các lệnh in và find được gõ trong Python."],
         ["Look at the result of each command. Which ones give True or False? Which ones give a number?", "Quan sát kết quả từng lệnh. Lệnh nào cho True/False? Lệnh nào cho một số?"]
       ],
       hoiGV: [["What kind of value does find() give?", "find() cho giá trị kiểu gì?", "An integer – an index, or -1 (số nguyên: chỉ số hoặc −1)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thử ngay 1 ---- */
@@ -350,9 +350,9 @@ window.BAI_GIANG = {
         ["What is \"0,1,2,10\".split(\",\")?", "\"0,1,2,10\".split(\",\") cho kết quả gì?", "['0', '1', '2', '10'] – a list of strings (danh sách các xâu)."],
         ["Are the elements numbers or strings?", "Các phần tử là số hay xâu?", "Strings – we need int() to change them to numbers (là xâu, phải dùng int() để đổi sang số)."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."], ["Copy the syntax into your notebook.", "Các em chép cú pháp vào vở."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."], ["Copy the syntax into your notebook.", "Các em chép cú pháp vào vở."]],
       tu: [["split", "/splɪt/", "tách"], ["separator", "/ˈsepəreɪtə(r)/", "kí tự tách, dấu phân cách"], ["list", "/lɪst/", "danh sách"], ["element", "/ˈelɪmənt/", "phần tử"], ["comma", "/ˈkɒmə/", "dấu phẩy"]],
-      meo: "Đã sửa trên trang web: split(“<kí tự tách>”) và các xâu ví dụ dùng nháy cong → nháy thẳng (cả ở slide 11). Điểm SGK không nói: split() KHÔNG có đối số bỏ qua mọi dấu cách liên tiếp (cơ sở của Nhiệm vụ 2), còn split(\" \") thì tạo ra các xâu rỗng ''. Bấm vào video để phát."
+      meo: "Đã sửa trên trang web: split(“<kí tự tách>”) và các xâu ví dụ dùng nháy cong → nháy thẳng (cả ở slide 11). Điểm SGK không nói: split() KHÔNG có đối số bỏ qua mọi dấu cách liên tiếp (cơ sở của Nhiệm vụ 2), còn split(\" \") thì tạo ra các xâu rỗng ''. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 11. join() ===== */
@@ -368,9 +368,9 @@ window.BAI_GIANG = {
         ["What is the opposite of split?", "Lệnh nào ngược với split?", "join"],
         ["What happens with \",\".join([1, 2, 3])?", "\",\".join([1, 2, 3]) thì sao?", "An error (TypeError) – the elements are numbers, not strings (lỗi vì phần tử là số)."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["join", "/dʒɔɪn/", "nối"], ["opposite", "/ˈɒpəzɪt/", "ngược lại"], ["joining character", "/ˈdʒɔɪnɪŋ ˈkærəktə(r)/", "kí tự nối"]],
-      meo: "SGK: join() có tác dụng ngược với split(). Nhấn mạnh thứ tự viết: \"kí tự nối\".join(danh sách) – học sinh hay viết nhầm A.join(\" \"). Bấm vào video để phát."
+      meo: "SGK: join() có tác dụng ngược với split(). Nhấn mạnh thứ tự viết: \"kí tự nối\".join(danh sách) – học sinh hay viết nhầm A.join(\" \"). Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thử ngay 2 ---- */
@@ -464,14 +464,14 @@ window.BAI_GIANG = {
 
     /* ===== 15. Video Nhiệm vụ 1 ===== */
     {
-      ppt: 15, tieu: { vi: "Nhiệm vụ 1 (video)", en: "Task 1 (video)" },
+      ppt: 15, tieu: { vi: "Nhiệm vụ 1 (làm mẫu)", en: "Task 1 (demo)" },
       giang: [
-        ["Watch the video. The program of Task 1 is typed, saved and run.", "Các em xem video: chương trình Nhiệm vụ 1 được gõ, lưu và chạy."],
+        ["Watch me on the computer. The program of Task 1 is typed, saved and run.", "Các em xem thầy/cô làm mẫu trên máy: chương trình Nhiệm vụ 1 được gõ, lưu và chạy."],
         ["Enter the numbers 10 54 -27 9 32 -11. The program says you entered 6 numbers.", "Nhập 10 54 -27 9 32 -11. Chương trình báo đã nhập 6 số."]
       ],
       hoiGV: [["What do we see after we press Enter?", "Nhấn Enter thì màn hình hiện gì?", "Bạn đã nhập 6 số. 10 54 -27 9 32 -11"]],
-      lenh: [["Watch the video, then do the same on your computer.", "Xem video rồi làm tương tự trên máy của em."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch me first, then do the same on your computer.", "Xem thầy/cô làm mẫu trên máy rồi làm tương tự trên máy của em."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 16. Nhiệm vụ 2 ===== */
@@ -493,13 +493,13 @@ window.BAI_GIANG = {
 
     /* ===== 17. Video Nhiệm vụ 2 ===== */
     {
-      ppt: 17, tieu: { vi: "Nhiệm vụ 2 (video)", en: "Task 2 (video)" },
+      ppt: 17, tieu: { vi: "Nhiệm vụ 2 (làm mẫu)", en: "Task 2 (demo)" },
       giang: [
-        ["Watch the video. A sentence with many spaces is entered, and the program prints it with single spaces.", "Các em xem video: nhập câu có nhiều dấu cách, chương trình in lại với một dấu cách giữa các từ."]
+        ["Watch me on the computer. A sentence with many spaces is entered, and the program prints it with single spaces.", "Các em xem thầy/cô làm mẫu trên máy: nhập câu có nhiều dấu cách, chương trình in lại với một dấu cách giữa các từ."]
       ],
       hoiGV: [["What does the program print for \"Chúc    mừng  năm   mới\"?", "Với \"Chúc    mừng  năm   mới\" chương trình in gì?", "Chúc mừng năm mới"]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 18. Nhiệm vụ 3: bảng tên ===== */
@@ -537,11 +537,11 @@ window.BAI_GIANG = {
 
     /* ===== 20. Video Nhiệm vụ 3 ===== */
     {
-      ppt: 20, tieu: { vi: "Nhiệm vụ 3 (video)", en: "Task 3 (video)" },
-      giang: [["Watch the video. Four names are entered, and the program prints the given names first.", "Các em xem video: nhập bốn họ tên, chương trình in tên trước rồi đến họ đệm."]],
+      ppt: 20, tieu: { vi: "Nhiệm vụ 3 (làm mẫu)", en: "Task 3 (demo)" },
+      giang: [["Watch me on the computer. Four names are entered, and the program prints the given names first.", "Các em xem thầy/cô làm mẫu trên máy: nhập bốn họ tên, chương trình in tên trước rồi đến họ đệm."]],
       hoiGV: [["Is the output exactly in two straight columns?", "Kết quả có thẳng hai cột không?", "Not exactly – there is only one space between them (chỉ cách một dấu cách)."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thực hành chạy ngay ---- */
@@ -609,10 +609,10 @@ window.BAI_GIANG = {
 
     /* ===== 22. Video Luyện tập 1 ===== */
     {
-      ppt: 22, tieu: { vi: "Luyện tập 1 (video)", en: "Exercise 1 (video)" },
-      giang: [["Watch the video and check the result: 15.5.", "Các em xem video và kiểm tra kết quả: 15.5."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 22, tieu: { vi: "Luyện tập 1 (làm mẫu)", en: "Exercise 1 (demo)" },
+      giang: [["Watch me on the computer and check the result: 15.5.", "Các em xem thầy/cô làm mẫu trên máy và kiểm tra kết quả: 15.5."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 23. Luyện tập 2 ===== */
@@ -633,10 +633,10 @@ window.BAI_GIANG = {
 
     /* ===== 24. Video Luyện tập 2 ===== */
     {
-      ppt: 24, tieu: { vi: "Luyện tập 2 (video)", en: "Exercise 2 (video)" },
-      giang: [["Watch the video. Enter “Lê Văn Nhật Minh” and check the output.", "Các em xem video. Nhập “Lê Văn Nhật Minh” và kiểm tra kết quả."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 24, tieu: { vi: "Luyện tập 2 (làm mẫu)", en: "Exercise 2 (demo)" },
+      giang: [["Watch me on the computer. Enter “Lê Văn Nhật Minh” and check the output.", "Các em xem thầy/cô làm mẫu trên máy. Nhập “Lê Văn Nhật Minh” và kiểm tra kết quả."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: chạy thử luyện tập ---- */
@@ -676,10 +676,10 @@ window.BAI_GIANG = {
 
     /* ===== 26. Video Vận dụng 1 ===== */
     {
-      ppt: 26, tieu: { vi: "Vận dụng 1 (video)", en: "Application 1 (video)" },
-      giang: [["Watch the video. Two numbers are entered on one line, and the program prints their GCD.", "Các em xem video: nhập hai số trên một dòng, chương trình in ƯCLN."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 26, tieu: { vi: "Vận dụng 1 (làm mẫu)", en: "Application 1 (demo)" },
+      giang: [["Watch me on the computer. Two numbers are entered on one line, and the program prints their GCD.", "Các em xem thầy/cô làm mẫu trên máy: nhập hai số trên một dòng, chương trình in ƯCLN."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 27. Vận dụng 2 ===== */
@@ -700,10 +700,10 @@ window.BAI_GIANG = {
 
     /* ===== 28. Video Vận dụng 2 ===== */
     {
-      ppt: 28, tieu: { vi: "Vận dụng 2 (video)", en: "Application 2 (video)" },
-      giang: [["Watch the video and check how the program counts the students.", "Các em xem video, kiểm tra chương trình đếm số bạn như thế nào."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 28, tieu: { vi: "Vận dụng 2 (làm mẫu)", en: "Application 2 (demo)" },
+      giang: [["Watch me on the computer and check how the program counts the students.", "Các em xem thầy/cô làm mẫu trên máy, kiểm tra chương trình đếm số bạn như thế nào."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: vận dụng chạy ngay ---- */

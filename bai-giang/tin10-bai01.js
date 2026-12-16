@@ -237,9 +237,9 @@ window.BAI_GIANG = {
       hoiGV: [
         ["Name three kinds of data for the same lesson.", "Kể ba loại dữ liệu của cùng một bài giảng.", "Notes, a Word file, a video (bài ghi, tệp Word, video)."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["lesson", "/ˈlesn/", "bài học, tiết học"], ["notebook", "/ˈnəʊtbʊk/", "vở"], ["video", "/ˈvɪdiəʊ/", "video"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 7. Một dữ liệu – nhiều thông tin ===== */

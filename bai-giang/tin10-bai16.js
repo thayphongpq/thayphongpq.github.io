@@ -329,14 +329,14 @@ window.BAI_GIANG = {
 
     /* ===== 12. Khởi động Python (video) ===== */
     {
-      ppt: 12, tieu: { vi: "Khởi động Python (video)", en: "Starting Python (video)" },
+      ppt: 12, tieu: { vi: "Khởi động Python (làm mẫu)", en: "Starting Python (demo)" },
       giang: [
-        ["Watch the video. This is how we start Python IDLE.", "Các em xem video: cách khởi động Python IDLE."],
+        ["Watch me on the computer. This is how we start Python IDLE.", "Các em xem thầy/cô làm mẫu trên máy: cách khởi động Python IDLE."],
         ["Click the Start button, find Python, then click IDLE.", "Bấm Start, tìm Python, rồi bấm IDLE."]
       ],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."], ["Click the play button.", "Bấm nút phát."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."], ["Click the play button.", "Bấm nút phát."]],
       tu: [["start", "/stɑːt/", "khởi động"]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 13. Hai chế độ ===== */
@@ -432,7 +432,7 @@ window.BAI_GIANG = {
 
     /* ===== 18. Lệnh với phép toán (video) ===== */
     {
-      ppt: 18, tieu: { vi: "Các lệnh với phép toán (video)", en: "Commands with operators (video)" },
+      ppt: 18, tieu: { vi: "Các lệnh với phép toán (làm mẫu)", en: "Commands with operators (demo)" },
       giang: [
         ["In interactive mode, Python can work like a calculator.", "Ở chế độ gõ lệnh trực tiếp, Python dùng như một máy tính bỏ túi."],
         ["We use plus, minus, star for multiplication and slash for division.", "Ta dùng + , − , * (nhân) và / (chia)."],
@@ -452,7 +452,7 @@ window.BAI_GIANG = {
 
     /* ===== 19. Lệnh print (video) ===== */
     {
-      ppt: 19, tieu: { vi: "Lệnh print (video)", en: "The print command (video)" },
+      ppt: 19, tieu: { vi: "Lệnh print (làm mẫu)", en: "The print command (demo)" },
       giang: [
         ["The print command shows information on the screen.", "Lệnh print đưa thông tin ra màn hình."],
         ["We can print a string, a number, or several values separated by commas.", "Ta in được xâu, số, hoặc nhiều giá trị cách nhau bởi dấu phẩy."]

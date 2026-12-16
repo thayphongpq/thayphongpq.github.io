@@ -423,15 +423,15 @@ window.BAI_GIANG = {
         ["With x = 0, what is B?", "Với x = 0, B là gì?", "[5, 10, 15, 2]"]
       ],
       tu: [["element", "/ˈelɪmənt/", "phần tử"], ["greater than or equal to", "/ˈɡreɪtə(r) ðæn ɔː(r) ˈiːkwəl tuː/", "lớn hơn hoặc bằng"]],
-      meo: "Mã SGK: def Select(A,x): B = []; for k in range(len(A)): if A[k] >= x: B.append(A[k]); return B (xem video ở slide sau và ô chạy thử phía sau)."
+      meo: "Mã SGK: def Select(A,x): B = []; for k in range(len(A)): if A[k] >= x: B.append(A[k]); return B (xem thầy/cô làm mẫu ở slide sau và ô chạy thử phía sau)."
     },
 
     /* ===== 16. Video NV1 ===== */
     {
-      ppt: 16, tieu: { vi: "Nhiệm vụ 1 (video)", en: "Task 1 (video)" },
-      giang: [["Watch the video. The function is written and tested in Python IDLE.", "Các em xem video: viết và thử hàm trong Python IDLE."]],
-      lenh: [["Watch the video, then do the same on your computer.", "Xem video rồi làm tương tự trên máy của em."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 16, tieu: { vi: "Nhiệm vụ 1 (làm mẫu)", en: "Task 1 (demo)" },
+      giang: [["Watch me on the computer. The function is written and tested in Python IDLE.", "Các em xem thầy/cô làm mẫu trên máy: viết và thử hàm trong Python IDLE."]],
+      lenh: [["Watch me first, then do the same on your computer.", "Xem thầy/cô làm mẫu trên máy rồi làm tương tự trên máy của em."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 17. Nhiệm vụ 2 ===== */
@@ -452,10 +452,10 @@ window.BAI_GIANG = {
 
     /* ===== 18. Video NV2 ===== */
     {
-      ppt: 18, tieu: { vi: "Nhiệm vụ 2 (video)", en: "Task 2 (video)" },
-      giang: [["Watch the video. Look at the result for c = 0, 1 and 2.", "Các em xem video. Chú ý kết quả với c = 0, 1 và 2."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 18, tieu: { vi: "Nhiệm vụ 2 (làm mẫu)", en: "Task 2 (demo)" },
+      giang: [["Watch me on the computer. Look at the result for c = 0, 1 and 2.", "Các em xem thầy/cô làm mẫu trên máy. Chú ý kết quả với c = 0, 1 và 2."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 19. Nhiệm vụ 3 – Nhap_Dulieu ===== */
@@ -512,10 +512,10 @@ window.BAI_GIANG = {
 
     /* ===== 23. Video NV3 ===== */
     {
-      ppt: 23, tieu: { vi: "Nhiệm vụ 3 (video)", en: "Task 3 (video)" },
-      giang: [["Watch the video. Enter 5 4 -3 8 -7 11 -20 and check the three lists.", "Các em xem video. Nhập 5 4 -3 8 -7 11 -20 và kiểm tra ba danh sách."]],
-      lenh: [["Watch the video, then do the same on your computer.", "Xem video rồi làm tương tự trên máy của em."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 23, tieu: { vi: "Nhiệm vụ 3 (làm mẫu)", en: "Task 3 (demo)" },
+      giang: [["Watch me on the computer. Enter 5 4 -3 8 -7 11 -20 and check the three lists.", "Các em xem thầy/cô làm mẫu trên máy. Nhập 5 4 -3 8 -7 11 -20 và kiểm tra ba danh sách."]],
+      lenh: [["Watch me first, then do the same on your computer.", "Xem thầy/cô làm mẫu trên máy rồi làm tương tự trên máy của em."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: thực hành chạy ngay ---- */
@@ -559,10 +559,10 @@ window.BAI_GIANG = {
 
     /* ===== 25. Video LT1 ===== */
     {
-      ppt: 25, tieu: { vi: "Luyện tập 1 (video)", en: "Exercise 1 (video)" },
-      giang: [["Watch the video. The function Tach_kitudau is run with the four seasons.", "Các em xem video: chạy hàm Tach_kitudau với bốn mùa."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 25, tieu: { vi: "Luyện tập 1 (làm mẫu)", en: "Exercise 1 (demo)" },
+      giang: [["Watch me on the computer. The function Tach_kitudau is run with the four seasons.", "Các em xem thầy/cô làm mẫu trên máy: chạy hàm Tach_kitudau với bốn mùa."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 26. Luyện tập 2 ===== */
@@ -582,10 +582,10 @@ window.BAI_GIANG = {
 
     /* ===== 27. Video LT2 ===== */
     {
-      ppt: 27, tieu: { vi: "Luyện tập 2 (video)", en: "Exercise 2 (video)" },
-      giang: [["Watch the video. Check the two lists B and C.", "Các em xem video. Kiểm tra hai danh sách B và C."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 27, tieu: { vi: "Luyện tập 2 (làm mẫu)", en: "Exercise 2 (demo)" },
+      giang: [["Watch me on the computer. Check the two lists B and C.", "Các em xem thầy/cô làm mẫu trên máy. Kiểm tra hai danh sách B và C."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: chạy thử luyện tập ---- */
@@ -624,10 +624,10 @@ window.BAI_GIANG = {
 
     /* ===== 29. Video VD1 ===== */
     {
-      ppt: 29, tieu: { vi: "Vận dụng 1 (video)", en: "Application 1 (video)" },
-      giang: [["Watch the video. The function returns the GCD and the LCM at the same time.", "Các em xem video: hàm trả lại cùng lúc ƯCLN và BCNN."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 29, tieu: { vi: "Vận dụng 1 (làm mẫu)", en: "Application 1 (demo)" },
+      giang: [["Watch me on the computer. The function returns the GCD and the LCM at the same time.", "Các em xem thầy/cô làm mẫu trên máy: hàm trả lại cùng lúc ƯCLN và BCNN."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 30. Năm nhuận ===== */
@@ -662,10 +662,10 @@ window.BAI_GIANG = {
 
     /* ===== 32. Video VD2 ===== */
     {
-      ppt: 32, tieu: { vi: "Vận dụng 2 (video)", en: "Application 2 (video)" },
-      giang: [["Watch the video. Several dates are checked, including 29 February.", "Các em xem video: kiểm tra một số ngày, có cả ngày 29 tháng 2."]],
-      lenh: [["Watch the video carefully.", "Các em xem kĩ video."]],
-      meo: "Bấm vào video để phát; bấm ra ngoài video để sang bước tiếp theo."
+      ppt: 32, tieu: { vi: "Vận dụng 2 (làm mẫu)", en: "Application 2 (demo)" },
+      giang: [["Watch me on the computer. Several dates are checked, including 29 February.", "Các em xem thầy/cô làm mẫu trên máy: kiểm tra một số ngày, có cả ngày 29 tháng 2."]],
+      lenh: [["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: vận dụng chạy ngay ---- */

@@ -1,5 +1,5 @@
 /* Bài giảng song ngữ – Tin học 10 – Bài 13. Bổ sung các đối tượng đồ hoạ (Inkscape)
-   Slide có `ppt: N` = slide N trong PowerPoint gốc của thầy Lâm Thế Phong (giữ nguyên hình, hiệu ứng, video, thứ tự).
+   Slide có `ppt: N` = slide N trong PowerPoint gốc của thầy Lâm Thế Phong (giữ nguyên hình, hiệu ứng, thứ tự; video đã bỏ ngày 16/12/2026 để trang nhẹ, ảnh trên slide là khung hình của video).
    Slide có `them: true` = phần thêm cho tiết dạy (có nhãn "➕ Phần thêm", thầy/cô có thể bỏ qua).
    dich: chữ tiếng Việt trên slide PowerPoint -> bản tiếng Anh hiện bên dưới (chế độ VI+EN) hoặc thay thế (EN).
    giang: [câu tiếng Anh, nghĩa tiếng Việt]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời];
@@ -310,15 +310,15 @@ window.BAI_GIANG = {
       giang: [
         ["Look at the four shapes. They are all drawn with one tool.", "Nhìn bốn hình. Chúng đều được vẽ bằng một công cụ."],
         ["They are drawn with the Star and Polygon tool. We change Rounded and Spoke ratio.", "Chúng được vẽ bằng công cụ hình sao và đa giác, thay đổi Rounded và Spoke ratio."],
-        ["Let's watch the video to see how.", "Chúng ta xem video để biết cách làm."]
+        ["Let me show you how on the computer.", "Thầy/cô làm mẫu trên máy để các em biết cách làm."]
       ],
       hoiGV: [
         ["Which tool draws these shapes?", "Công cụ nào vẽ các hình này?", "The Star and Polygon tool (công cụ hình sao và đa giác)."],
         ["Which shape is a polygon and which is a star?", "Hình nào là đa giác, hình nào là hình sao?", "The pentagon is a polygon; the others are stars (ngũ giác là đa giác, còn lại là hình sao)."]
       ],
-      lenh: [["Discuss in pairs for one minute.", "Thảo luận theo cặp trong một phút."], ["Watch the video carefully.", "Các em xem kĩ video."]],
+      lenh: [["Discuss in pairs for one minute.", "Thảo luận theo cặp trong một phút."], ["Watch carefully. I will show you on my computer.", "Các em quan sát kĩ, thầy/cô làm mẫu trên máy."]],
       tu: [["built-in", "/ˌbɪlt ˈɪn/", "có sẵn"], ["discuss", "/dɪˈskʌs/", "thảo luận"], ["pentagon", "/ˈpentəɡən/", "ngũ giác"]],
-      meo: "Hoạt động 1 SGK (tr. 69), Hình 13.2. Slide có video (media1.mp4) minh hoạ cách vẽ – bấm vào khung video để phát."
+      meo: "Hoạt động 1 SGK (tr. 69), Hình 13.2. Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: kiểm tra nhanh 1 ---- */
@@ -687,14 +687,14 @@ window.BAI_GIANG = {
 
     /* ===== 31. Video phép ghép ===== */
     {
-      ppt: 31, tieu: { vi: "Video: thực hiện các phép ghép", en: "Video: path operations" },
+      ppt: 31, tieu: { vi: "Làm mẫu: thực hiện các phép ghép", en: "Demo: path operations" },
       giang: [
-        ["Let's watch the video. Look at the Path menu.", "Chúng ta xem video. Chú ý bảng chọn Path."],
+        ["Watch me on the computer. Look at the Path menu.", "Xem thầy/cô làm mẫu trên máy. Chú ý bảng chọn Path."],
         ["Which operation is used each time?", "Mỗi lần dùng phép ghép nào?"]
       ],
-      hoiGV: [["Which operation did you see in the video?", "Em thấy phép ghép nào trong video?", "Union, Difference… (tuỳ video)."]],
+      hoiGV: [["Which operation did you see in my demo?", "Em thấy phép ghép nào khi thầy/cô làm mẫu?", "Union, Difference… (tuỳ bài làm mẫu)."]],
       lenh: [["Watch carefully, then try it yourself.", "Xem kĩ rồi tự làm thử."]],
-      meo: "Slide có video (media2.mp4). Bấm vào khung video để phát, có thể dừng để học sinh nói tên phép ghép bằng tiếng Anh."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc. Bấm vào khung video để phát, có thể dừng để học sinh nói tên phép ghép bằng tiếng Anh."
     },
 
     /* ---- Thêm: kiểm tra nhanh 3 ---- */
@@ -804,10 +804,10 @@ window.BAI_GIANG = {
 
     /* ===== 33. Video nhiệm vụ 1 ===== */
     {
-      ppt: 33, tieu: { vi: "Video: vẽ logo", en: "Video: drawing the logo" },
-      giang: [["Watch the video, then do it yourself.", "Xem video rồi tự làm."]],
-      lenh: [["Pause the video if you need to.", "Dừng video nếu cần."]],
-      meo: "Slide có video (media3.mp4)."
+      ppt: 33, tieu: { vi: "Làm mẫu: vẽ logo", en: "Demo: drawing the logo" },
+      giang: [["Watch me first, then do it yourself.", "Xem thầy/cô làm mẫu trên máy rồi tự làm."]],
+      lenh: [["Raise your hand if you need help.", "Cần giúp thì giơ tay."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 34. Nhiệm vụ 2 ===== */
@@ -829,9 +829,9 @@ window.BAI_GIANG = {
 
     /* ===== 35. Video nhiệm vụ 2 ===== */
     {
-      ppt: 35, tieu: { vi: "Video: vẽ hình cây", en: "Video: drawing the tree" },
+      ppt: 35, tieu: { vi: "Làm mẫu: vẽ hình cây", en: "Demo: drawing the tree" },
       giang: [["Watch how the tree is made with Difference and Union.", "Xem cái cây được làm bằng Difference và Union thế nào."]],
-      meo: "Slide có video (media4.mp4)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 36. Nhiệm vụ 3 ===== */
@@ -853,9 +853,9 @@ window.BAI_GIANG = {
 
     /* ===== 37. Video nhiệm vụ 3 ===== */
     {
-      ppt: 37, tieu: { vi: "Video: vẽ hình cầu", en: "Video: drawing the ball" },
+      ppt: 37, tieu: { vi: "Làm mẫu: vẽ hình cầu", en: "Demo: drawing the ball" },
       giang: [["Watch how the gradients are moved with the mouse.", "Xem cách kéo các điểm điều khiển màu chuyển bằng chuột."]],
-      meo: "Slide có video (media5.mp4)."
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 38. Luyện tập ===== */
@@ -877,9 +877,9 @@ window.BAI_GIANG = {
 
     /* ===== 39. Video luyện tập ===== */
     {
-      ppt: 39, tieu: { vi: "Video: luyện tập", en: "Video: exercises" },
-      giang: [["Watch the video and compare it with your drawing.", "Xem video và so sánh với hình của em."]],
-      meo: "Slide có video (media6.mp4)."
+      ppt: 39, tieu: { vi: "Làm mẫu: luyện tập", en: "Demo: exercises" },
+      giang: [["Watch me on the computer and compare it with your drawing.", "Xem thầy/cô làm mẫu và so sánh với hình của em."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ===== 40. Vận dụng ===== */
@@ -901,9 +901,9 @@ window.BAI_GIANG = {
 
     /* ===== 41. Video vận dụng ===== */
     {
-      ppt: 41, tieu: { vi: "Video: vận dụng", en: "Video: application" },
-      giang: [["Watch the video for ideas.", "Xem video để lấy ý tưởng."]],
-      meo: "Slide có video (media7.mp4)."
+      ppt: 41, tieu: { vi: "Làm mẫu: vận dụng", en: "Demo: application" },
+      giang: [["Look at the picture for ideas.", "Quan sát hình để lấy ý tưởng."]],
+      meo: "Video gốc đã bỏ cho trang nhẹ (ảnh trên slide là khung hình của video); GV làm mẫu trực tiếp trên máy hoặc mở video trong tệp PowerPoint gốc."
     },
 
     /* ---- Thêm: dùng AI đúng cách ---- */
