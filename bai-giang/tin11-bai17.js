@@ -465,3 +465,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Which is faster for finding one student's marks, paper or computer?", "Tìm điểm một HS, giấy hay máy tính nhanh hơn?", "Computer (máy tính)."]]}, "7": {"t": [["paper record", "/ˈpeɪpə ˈrekɔːd/", "hồ sơ giấy"]]}, "8": {"m": "Cho HS đoán thời gian lật sổ tìm một trong 50 000 HS rồi so với thời gian truy vấn."}, "9": {"g": [["In the client–server model, the server stores the database and clients send requests.", "Trong mô hình khách – chủ, máy chủ lưu CSDL, máy khách gửi yêu cầu."]], "t": [["client", "/ˈklaɪənt/", "máy khách"], ["server", "/ˈsɜːvə/", "máy chủ"]]}, "10": {"g": [["MySQL Community is free; mysql.exe is its command-line client.", "MySQL Community miễn phí; mysql.exe là trình khách dòng lệnh."]], "t": [["install", "/ɪnˈstɔːl/", "cài đặt"]], "m": "Nếu phòng máy không cho cài, GV cài sẵn trên một máy và trình chiếu."}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"l": [["Type SHOW DATABASES; and press Enter.", "Gõ SHOW DATABASES; và nhấn Enter."]]}, "13": {"g": [["HeidiSQL is a free graphical client for MySQL.", "HeidiSQL là trình khách đồ hoạ miễn phí cho MySQL."]], "t": [["graphical", "/ˈɡræfɪkl/", "đồ hoạ"], ["connect", "/kəˈnekt/", "kết nối"]]}, "14": {"l": [["Point to the three areas of the window and name them.", "Chỉ vào ba vùng của cửa sổ và gọi tên."]]}, "15": {"m": "Nhắc HS ghi lại mật khẩu root ở nơi an toàn; không dùng mật khẩu thật của mình."}, "16": {"g": [["Copy the exact error message when you ask AI for help.", "Chép đúng thông báo lỗi khi hỏi AI giúp đỡ."]], "t": [["error message", "/ˈerə ˈmesɪdʒ/", "thông báo lỗi"]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What does the server do in the client–server model?", "Máy chủ làm gì trong mô hình khách – chủ?", "It stores the database and answers clients' requests."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

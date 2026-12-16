@@ -438,3 +438,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Can one CSS file style many pages?", "Một tệp CSS có định kiểu cho nhiều trang được không?", "Yes, link it in every page (được, liên kết ở mọi trang)."]]}, "7": {"l": [["Plan the pages of your club website on paper.", "Lên kế hoạch các trang website câu lạc bộ trên giấy."]], "t": [["project", "/ˈprɒdʒekt/", "dự án"], ["home page", "/həʊm peɪdʒ/", "trang chủ"]]}, "8": {"g": [["Put style.css in the same folder and link it in the head of each page.", "Đặt style.css cùng thư mục và liên kết trong phần head mỗi trang."]]}, "9": {"g": [["display: flex puts blocks side by side in a row.", "display: flex đặt các khối cạnh nhau trên một hàng."]], "t": [["flex", "/fleks/", "bố cục linh hoạt"], ["column", "/ˈkɒləm/", "cột"]]}, "10": {"q": [["If flex-basis is 30%, how many blocks fit in one row?", "Nếu flex-basis 30% thì một hàng chứa mấy khối?", "Three (ba khối)."]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"l": [["Type the home page and open it in your browser.", "Gõ trang chủ và mở bằng trình duyệt."]]}, "13": {"m": "Cho HS cố tình gõ sai tên tệp trong liên kết để chương trình chỉ ra liên kết hỏng."}, "14": {"l": [["Test every link on every page.", "Kiểm tra mọi liên kết trên mọi trang."]]}, "15": {"t": [["sign-up", "/ˈsaɪn ʌp/", "đăng kí"]], "m": "Biểu mẫu chỉ để luyện; không thu thông tin thật của HS."}, "16": {"q": [["Why should file names have no accents or spaces?", "Vì sao tên tệp không nên có dấu, dấu cách?", "Links may break on the web server (liên kết dễ lỗi)."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["How do many pages share one style?", "Nhiều trang dùng chung một kiểu bằng cách nào?", "Link the same style.css in each page."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

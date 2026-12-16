@@ -444,3 +444,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Does a big company need someone just for its database? Why?", "Công ty lớn có cần người chỉ lo CSDL không? Vì sao?", "Yes, the data is large and important (có, dữ liệu lớn và quan trọng)."]], "t": [["database administrator (DBA)", "/ˈdeɪtəbeɪs ədˈmɪnɪstreɪtə/", "quản trị cơ sở dữ liệu"]]}, "7": {"t": [["administration", "/ədˌmɪnɪˈstreɪʃn/", "quản trị"]]}, "8": {"g": [["A DBA installs the DBMS, controls access, backs up data and fixes problems.", "Người quản trị CSDL cài đặt hệ quản trị, kiểm soát truy cập, sao lưu và khắc phục sự cố."]], "t": [["monitor", "/ˈmɒnɪtə/", "giám sát"], ["performance", "/pəˈfɔːməns/", "hiệu năng"]]}, "9": {"q": [["The disk is 95% full. What should the DBA do?", "Ổ đĩa đầy 95%. Người quản trị nên làm gì?", "Free space or add storage before it is full (giải phóng hoặc thêm dung lượng)."]]}, "10": {"q": [["Who updates the marks: the DBA, the programmer or the teacher?", "Ai cập nhật điểm: quản trị, lập trình viên hay giáo viên?", "The teacher, the end user (giáo viên)."]], "t": [["end user", "/end ˈjuːzə/", "người dùng cuối"]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"l": [["List three skills a DBA needs.", "Liệt kê ba kĩ năng người quản trị CSDL cần."]]}, "13": {"m": "Đây là cơ hội hướng nghiệp: cho HS đọc mục yêu cầu tiếng Anh trong tin tuyển dụng mẫu."}, "14": {"t": [["careful", "/ˈkeəfl/", "cẩn thận"], ["responsible", "/rɪˈspɒnsəbl/", "có trách nhiệm"]]}, "15": {"t": [["digital transformation", "/ˈdɪdʒɪtl ˌtrænsfəˈmeɪʃn/", "chuyển đổi số"]]}, "16": {"q": [["Will AI replace DBAs? What do you think?", "AI có thay thế người quản trị CSDL không? Em nghĩ sao?", "AI does routine work, but people still decide and take responsibility."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["Name two jobs of a database administrator.", "Kể hai công việc của người quản trị CSDL.", "Back up data; control access rights."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

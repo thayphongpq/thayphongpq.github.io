@@ -469,3 +469,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["If two rules give different colours, how does the browser choose?", "Nếu hai quy tắc cho màu khác nhau, trình duyệt chọn thế nào?", "By specificity, then the later rule (theo độ đặc hiệu, rồi quy tắc sau)."]]}, "7": {"g": [["A pseudo-class styles an element in a state, such as a link when the mouse is over it.", "Lớp giả định kiểu phần tử ở một trạng thái, như liên kết khi rê chuột lên."]], "t": [["pseudo-class", "/ˈsjuːdəʊ klɑːs/", "lớp giả"], ["hover", "/ˈhɒvə/", "rê chuột lên"], ["visited", "/ˈvɪzɪtɪd/", "đã truy cập"]]}, "8": {"g": [["A pseudo-element styles part of an element, such as the first letter.", "Phần tử giả định kiểu một phần của phần tử, như chữ cái đầu."]], "t": [["pseudo-element", "/ˈsjuːdəʊ ˈelɪmənt/", "phần tử giả"]]}, "9": {"q": [["Which is stronger, an id selector or a class selector?", "Bộ chọn id hay class mạnh hơn?", "The id selector (id)."]]}, "10": {"t": [["specificity", "/ˌspesɪˈfɪsəti/", "độ đặc hiệu"]], "m": "Cho HS tự tính điểm trước rồi so với chương trình."}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"q": [["What is the specificity of #menu .item a?", "Độ đặc hiệu của #menu .item a là bao nhiêu?", "100 + 10 + 1 = 111"]]}, "13": {"m": "Cho từng cặp thi tìm quy tắc thắng nhanh nhất."}, "14": {"g": [["!important wins over normal rules, so use it rarely.", "!important thắng các quy tắc thường, nên hạn chế dùng."]]}, "15": {"l": [["Copy the images into the bai17 folder before you start.", "Chép ảnh vào thư mục bai17 trước khi bắt đầu."]]}, "16": {"q": [["Why doesn't a :hover work?", "Vì sao a :hover không chạy?", "There must be no space: a:hover (không có dấu cách)."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What is the difference between a pseudo-class and a pseudo-element?", "Lớp giả và phần tử giả khác nhau thế nào?", "A pseudo-class is a state; a pseudo-element is a part of an element."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();
