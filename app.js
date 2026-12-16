@@ -142,6 +142,29 @@
     docLichSu().forEach(function (x) { if (x.slug === slug && (m === null || x.diem > m)) m = x.diem; });
     return m;
   }
+  // Gợi ý ôn tập: lấy lần làm gần nhất của mỗi đề, đề dưới 7 điểm thì nên làm lại; thêm điểm trung bình theo môn – lớp.
+  function goiYOnTap(ds) {
+    const ganNhat = {}, dauTien = {};
+    ds.forEach(function (x) { if (!ganNhat[x.slug]) ganNhat[x.slug] = x; dauTien[x.slug] = x; });
+    const can = Object.keys(ganNhat).map(function (k) { return ganNhat[k]; })
+      .filter(function (x) { return (Number(x.diem) || 0) < 7 && dsDe.some(function (y) { return y.slug === x.slug; }); })
+      .sort(function (a, b) { return (Number(a.diem) || 0) - (Number(b.diem) || 0); }).slice(0, 8);
+    const nhom = {};
+    Object.keys(ganNhat).forEach(function (k) {
+      const x = ganNhat[k], t = (x.mon || "") + " " + (x.lop || "");
+      (nhom[t] = nhom[t] || { ten: t, so: 0, tong: 0, tien: 0 });
+      nhom[t].so++; nhom[t].tong += Number(x.diem) || 0; nhom[t].tien += (Number(x.diem) || 0) - (Number(dauTien[k].diem) || 0);
+    });
+    const dsNhom = Object.keys(nhom).map(function (k) { return nhom[k]; });
+    return khoi("Gợi ý ôn tập · What to review",
+      (can.length ? "<p>Lần gần nhất em làm các đề này chưa được 7 điểm. Em xem lại bài học rồi làm lại nhé:</p><ul class=\"ds-on\">" +
+        can.map(function (x) { return '<li><a href="#/lam-bai/' + esc(x.slug) + '">' + esc(x.ten) + "</a><span class=\"phu\"> · " + esc(x.mon + " · " + x.lop) + " · lần gần nhất " + soDiem(Number(x.diem) || 0) + " điểm</span></li>"; }).join("") + "</ul>"
+        : "<p>Tốt lắm! Lần gần nhất em làm đề nào cũng đạt từ 7 điểm. Em thử thêm đề mới hoặc đề từ vựng tiếng Anh nhé.</p>") +
+      (dsNhom.length ? '<div class="bang-cuon"><table class="bang-kq"><thead><tr><th>Môn · Lớp</th><th>Số đề đã làm</th><th>Điểm TB (lần gần nhất)</th><th>Tiến bộ so với lần đầu</th></tr></thead><tbody>' +
+        dsNhom.map(function (n) { const tb = n.tong / n.so, tien = n.tien / n.so;
+          return "<tr><td>" + esc(n.ten) + "</td><td>" + n.so + '</td><td class="bang-kq__diem">' + soDiem(tb) + "</td><td>" + (tien > 0.05 ? "▲ +" + soDiem(tien) : tien < -0.05 ? "▼ " + soDiem(tien) : "–") + "</td></tr>"; }).join("") +
+        "</tbody></table></div>" : ""));
+  }
   function trangKetQua() {
     document.title = "Kết quả của em - " + THONG_TIN.tenTrang;
     const ds = docLichSu();
@@ -154,7 +177,7 @@
     return dau +
       '<div class="so-lieu">' + [[ds.length, "lần làm bài"], [deDaLam.length, "đề đã làm"], [soDiem(tb), "điểm trung bình"], [soDiem(cao), "điểm cao nhất"]].map(function (x) {
         return "<div><b>" + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></div>";
-      }).join("") + "</div>" +
+      }).join("") + "</div>" + goiYOnTap(ds) +
       khoi("Lịch sử làm bài", '<div class="bang-cuon"><table class="bang-kq"><thead><tr><th>Ngày</th><th>Đề</th><th>Điểm</th><th>Thời gian làm</th></tr></thead><tbody>' +
         ds.map(function (x) {
           const d = dsDe.find(function (y) { return y.slug === x.slug; });
