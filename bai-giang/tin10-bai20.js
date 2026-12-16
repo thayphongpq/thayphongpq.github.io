@@ -980,3 +980,859 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, "  ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "loop",
+              "/luːp/",
+              "vòng lặp"
+            ],
+            [
+              "repeat",
+              "/rɪˈpiːt/",
+              "lặp lại"
+            ],
+            [
+              "loop body",
+              "/luːp ˈbɒdi/",
+              "thân vòng lặp"
+            ],
+            [
+              "range",
+              "/reɪndʒ/",
+              "dãy giá trị (range)"
+            ],
+            [
+              "counter",
+              "/ˈkaʊntə(r)/",
+              "biến đếm"
+            ],
+            [
+              "trace",
+              "/treɪs/",
+              "theo dõi (từng bước)"
+            ],
+            [
+              "divisor",
+              "/dɪˈvaɪzə(r)/",
+              "ước số"
+            ],
+            [
+              "product",
+              "/ˈprɒdʌkt/",
+              "tích"
+            ],
+            [
+              "sum",
+              "/sʌm/",
+              "tổng"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "loop",
+        "/luːp/",
+        "vòng lặp"
+      ],
+      [
+        "repeat",
+        "/rɪˈpiːt/",
+        "lặp lại"
+      ],
+      [
+        "loop body",
+        "/luːp ˈbɒdi/",
+        "thân vòng lặp"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: loop.",
+        "Các em nghe và nhắc lại: loop."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 20 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 20 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, bảng theo dõi từng vòng lặp bằng tiếng Anh, ô “Try it” và Worksheet 20. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “For each i from … to …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, English tracing tables for each repetition, the “Try it” cells and Worksheet 20. Beginner classes: Level 1 – only the word list and the frame “For each i from … to …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "loop",
+          "am": "/luːp/",
+          "nghia": "vòng lặp",
+          "cau": "A loop repeats a block of statements."
+        },
+        {
+          "tu": "repeat",
+          "am": "/rɪˈpiːt/",
+          "nghia": "lặp lại",
+          "cau": "The for loop repeats the block 10 times."
+        },
+        {
+          "tu": "loop body",
+          "am": "/luːp ˈbɒdi/",
+          "nghia": "thân vòng lặp",
+          "cau": "Indent the loop body under for."
+        },
+        {
+          "tu": "range",
+          "am": "/reɪndʒ/",
+          "nghia": "dãy giá trị (range)",
+          "cau": "range(1, 11) gives 1, 2, …, 10."
+        },
+        {
+          "tu": "counter",
+          "am": "/ˈkaʊntə(r)/",
+          "nghia": "biến đếm",
+          "cau": "Increase the counter by 1 each time."
+        },
+        {
+          "tu": "trace",
+          "am": "/treɪs/",
+          "nghia": "theo dõi (từng bước)",
+          "cau": "Trace the values of i and S in a table."
+        },
+        {
+          "tu": "divisor",
+          "am": "/dɪˈvaɪzə(r)/",
+          "nghia": "ước số",
+          "cau": "The divisors of 6 are 1, 2, 3 and 6."
+        },
+        {
+          "tu": "product",
+          "am": "/ˈprɒdʌkt/",
+          "nghia": "tích",
+          "cau": "The product 1 × 2 × 3 × 4 is 24."
+        },
+        {
+          "tu": "sum",
+          "am": "/sʌm/",
+          "nghia": "tổng",
+          "cau": "The sum 1 + 2 + … + 10 is 55."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Đọc vòng lặp",
+              "en": "Reading a loop"
+            },
+            "mau": [
+              "For each i from 1 to 10, add i to S.",
+              "The loop body runs 10 times."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Theo dõi từng bước",
+              "en": "Tracing"
+            },
+            "mau": [
+              "When i is 3, S becomes 6.",
+              "After the loop, S is 55."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả range",
+              "en": "Describing range"
+            },
+            "mau": [
+              "range(5) gives 0, 1, 2, 3, 4.",
+              "range(2, 11, 2) gives the even numbers from 2 to 10."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lỗi",
+              "en": "Explaining errors"
+            },
+            "mau": [
+              "The loop stops at n − 1 because range does not include the stop value.",
+              "The print is inside the loop, so it runs many times."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi đọc vòng lặp thành câu “For each i …”, khi theo dõi giá trị biến qua từng vòng và khi mô tả dãy giá trị của range().",
+          "en": "Students use English when they read loops as “For each i …” sentences, trace variables through each repetition and describe range() values."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Lặp với số lần biết trước; cú pháp for … in range(); sơ đồ khối; các dạng range(); tính tổng, tích, đếm bội, in ước, đếm ước thực sự, tổng phân số, tổng lập phương.",
+          "en": "Loops with a known number of repetitions; for … in range(); flowcharts; forms of range(); sums, products, counting multiples, printing divisors, counting proper divisors, sums of fractions and cubes."
+        },
+        "communication": {
+          "vi": "Đọc vòng lặp, theo dõi từng bước, mô tả range, giải thích lỗi.",
+          "en": "Read loops, trace, describe range, explain errors."
+        },
+        "cognition": {
+          "vi": "Theo dõi giá trị biến; nhận ra quy luật lặp; chọn range phù hợp.",
+          "en": "Trace variables; spot repetition patterns; choose the right range."
+        },
+        "culture": {
+          "vi": "Tự động hoá công việc lặp lại; dùng AI để xin gợi ý, không chép lời giải.",
+          "en": "Automate repeated work; ask AI for hints, not for full solutions."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A loop repeats a block of statements. When the number of repetitions is known, use for.",
+          "Syntax: for i in range(…): then the indented loop body.",
+          "range(n) gives 0, 1, …, n − 1; range(a, b) gives a, a + 1, …, b − 1; range(a, b, k) uses step k. The stop value is never included.",
+          "Common patterns: sum S = S + i; product P = P * i; counter c = c + 1 inside an if.",
+          "Trace the loop with a table of variable values to check your program."
+        ],
+        "viDu": {
+          "de": "Calculate S = 1 + 2 + … + n.",
+          "buoc": [
+            "Step 1 – n = int(input(\"n = \")); S = 0",
+            "Step 2 – for i in range(1, n + 1): S = S + i",
+            "Step 3 – print(\"S =\", S). Test n = 10 → S = 55."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which values does range(2, 8, 2) give?",
+            "chon": [
+              "2, 4, 6, 8",
+              "2, 4, 6",
+              "2, 3, 4, 5, 6, 7",
+              "4, 6, 8"
+            ],
+            "dung": 1,
+            "dap": "B. 2, 4, 6."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "loop",
+                "vòng lặp"
+              ],
+              [
+                "counter",
+                "biến đếm"
+              ],
+              [
+                "divisor",
+                "ước số"
+              ],
+              [
+                "product",
+                "tích"
+              ]
+            ],
+            "dap": "1 – vòng lặp; 2 – biến đếm; 3 – ước số; 4 – tích."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "range(5) includes 5.",
+                "dung": false
+              },
+              {
+                "en": "The loop body must be indented.",
+                "dung": true
+              },
+              {
+                "en": "for i in range(3): print(\"Hi\") prints Hi three times.",
+                "dung": true
+              },
+              {
+                "en": "To calculate a product, start with P = 0.",
+                "dung": false
+              }
+            ],
+            "dap": "F – T – T – F (start with P = 1)."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks to print the divisors of n: for i in range(1, ______): if n % i ______ 0: print(i)",
+            "dap": "n + 1; ==."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Why does range(1, n) not give the number n? Explain in English.",
+            "dap": "Example: range never includes the stop value. To include n, use range(1, n + 1)."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 20 (Câu lệnh lặp for)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Viết đúng vòng lặp for với range().",
+            "en": "Writes correct for loops with range()."
+          },
+          {
+            "vi": "Theo dõi được giá trị biến qua từng vòng lặp.",
+            "en": "Traces variable values through each repetition."
+          },
+          {
+            "vi": "Giải được bài toán tổng, tích, đếm, in ước bằng for.",
+            "en": "Solves sum, product, counting and divisor problems with for."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: loop, repeat, loop body, range, counter, trace.",
+            "en": "Uses the key words correctly: loop, repeat, loop body, range, counter, trace."
+          },
+          {
+            "vi": "Đọc vòng lặp thành câu “For each i from … to …, …”.",
+            "en": "Reads a loop as a “For each i from … to …, …” sentence."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết các giá trị của range(1, 10, 3).",
+            "en": "Write the values of range(1, 10, 3)."
+          },
+          {
+            "vi": "Viết vòng lặp in “Hello” 5 lần.",
+            "en": "Write a loop that prints “Hello” 5 times."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, làm một việc nhiều lần",
+          "en": "Warm-up: objectives, key words, crossword, doing the same job again and again"
+        },
+        "slide": [
+          1,
+          6
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; thấy nhu cầu lặp.",
+          "en": "Know the objectives; meet the key words; see the need for repetition."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; khởi động; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; warm-up; outline."
+        },
+        "sanPham": {
+          "vi": "HS nêu ví dụ công việc lặp lại.",
+          "en": "Ss give examples of repeated jobs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the warm-up (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; trả lời khởi động.",
+            "en": "Ss solve the crossword and answer the warm-up.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 6).",
+            "en": "T shows the outline (slide 6).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: vòng lặp for",
+          "en": "New knowledge 1: the for loop"
+        },
+        "slide": [
+          7,
+          14
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Hiểu cách vòng lặp hoạt động; viết đúng cú pháp for.",
+          "en": "Understand how a loop works; write correct for syntax."
+        },
+        "noiDung": {
+          "vi": "Bài toán tổng 10 số; viết thành chương trình; cách vòng lặp chạy; sơ đồ khối; cú pháp; Hoạt động 1; thử trên web; câu hỏi nhanh 1.",
+          "en": "The sum of 10 numbers; writing it as a program; how the loop runs; flowchart; syntax; Activity 1; try it; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Chương trình tính tổng chạy đúng.",
+          "en": "A sum program that runs correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 7–11), giao Hoạt động 1 (slide 12).",
+            "en": "T presents and demonstrates (slides 7–11) and sets Activity 1 (slide 12).",
+            "noi": [
+              [
+                "For each i from 1 to 10, add i to S.",
+                "Với mỗi i từ 1 đến 10, cộng i vào S."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô Try it (slide 13).",
+            "en": "Ss run the Try it cell (slide 13).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 14).",
+            "en": "Ss do Quick check 1 (slide 14).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt cú pháp: dấu hai chấm và thụt lề.",
+            "en": "T sums up the syntax: colon and indentation.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: ví dụ và theo dõi vòng lặp",
+          "en": "New knowledge 2: examples and tracing"
+        },
+        "slide": [
+          15,
+          23
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Theo dõi từng vòng lặp; dùng biến tổng, biến đếm.",
+          "en": "Trace each repetition; use sum and counter variables."
+        },
+        "noiDung": {
+          "vi": "Ví dụ 1: tổng số chẵn nhỏ hơn n; ví dụ 2: đếm bội của 3; theo dõi; chạy; thử trên web; câu hỏi; câu hỏi nhanh 2.",
+          "en": "Example 1: sum of even numbers below n; Example 2: counting multiples of 3; tracing; running; try it; question; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Bảng theo dõi giá trị biến.",
+          "en": "Tracing tables."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 15–20).",
+            "en": "T demonstrates (slides 15–20).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS lập bảng theo dõi; chạy ô web (slide 21).",
+            "en": "Ss build tracing tables and run the cell (slide 21).",
+            "noi": [
+              [
+                "When i is 4, S becomes …",
+                "Khi i bằng 4, S trở thành …"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời câu hỏi (slide 22), câu hỏi nhanh 2 (slide 23).",
+            "en": "Ss answer the question (slide 22) and Quick check 2 (slide 23).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt mẫu tính tổng và đếm.",
+            "en": "T sums up the sum and counter patterns.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: lệnh range()",
+          "en": "New knowledge 3: range()"
+        },
+        "slide": [
+          24,
+          29
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Dùng đúng các dạng range().",
+          "en": "Use the forms of range() correctly."
+        },
+        "noiDung": {
+          "vi": "Hoạt động 2; các dạng range(); thử trên web; câu hỏi viết dãy; câu hỏi nhanh 3.",
+          "en": "Activity 2; forms of range(); try it; writing sequences; Quick check 3."
+        },
+        "sanPham": {
+          "vi": "Các dãy giá trị viết bằng range().",
+          "en": "Sequences written with range()."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao Hoạt động 2 (slide 25), giảng slide 26.",
+            "en": "T sets Activity 2 (slide 25) and presents slide 26.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thử range() (slide 27), làm câu hỏi (slide 28).",
+            "en": "Ss try range() (slide 27) and answer the question (slide 28).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 3 (slide 29).",
+            "en": "Ss do Quick check 3 (slide 29).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: giá trị dừng không bao giờ có trong dãy.",
+            "en": "T concludes: the stop value is never included.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: in ước và đếm ước thực sự",
+          "en": "Hands-on practice: divisors and proper divisors"
+        },
+        "slide": [
+          30,
+          35
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết chương trình in ước, đếm ước thực sự.",
+          "en": "Write programs to print divisors and count proper divisors."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–2 và làm mẫu; chạy trên web (có mở rộng số nguyên tố).",
+          "en": "Tasks 1–2 with demos; run on the web (with a prime-number extension)."
+        },
+        "sanPham": {
+          "vi": "Hai chương trình chạy đúng.",
+          "en": "Two programs that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 31, 33).",
+            "en": "T sets the tasks (slides 31, 33).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy (slide 35); xem làm mẫu sau khi thử (slide 32, 34).",
+            "en": "Ss write and run (slide 35) and watch the demos after trying (slides 32, 34).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS báo kết quả với n = 12, 13.",
+            "en": "Ss report results for n = 12 and 13.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: số có đúng hai ước là số nguyên tố.",
+            "en": "T concludes: a number with exactly two divisors is prime.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          36,
+          42
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Đọc chương trình; tính tích, tổng phân số, tổng lập phương; dùng AI có trách nhiệm.",
+          "en": "Read programs; calculate products, sums of fractions and cubes; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–2; chạy đáp án; vận dụng 1–2; thử ngay; dùng AI khi học lập trình.",
+          "en": "Exercises 1–2; running answers; Applications 1–2; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Lời giải và chương trình vận dụng.",
+          "en": "Solutions and application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 36–37), vận dụng (slide 39–40).",
+            "en": "T sets the exercises (slides 36–37) and applications (slides 39–40).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, chạy kiểm tra (slide 38, 41).",
+            "en": "Ss solve and run checks (slides 38, 41).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày lời giải.",
+            "en": "Ss present their solutions.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc hỏi AI gợi ý, không chép lời giải (slide 42).",
+            "en": "T concludes; ask AI for hints, not full solutions (slide 42).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          43,
+          47
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 20; chuẩn bị Bài 21.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 20; preparing Lesson 21."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 43–45), chiếu tổng kết (slide 46).",
+            "en": "T runs the games (slides 43–45) and shows the summary (slide 46).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 20, dặn chuẩn bị Bài 21 (slide 47).",
+            "en": "T comments, sets Worksheet 20 and asks Ss to prepare Lesson 21 (slide 47).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

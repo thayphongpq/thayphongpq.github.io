@@ -874,3 +874,859 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "list",
+              "/lɪst/",
+              "danh sách"
+            ],
+            [
+              "element",
+              "/ˈelɪmənt/",
+              "phần tử"
+            ],
+            [
+              "index",
+              "/ˈɪndeks/",
+              "chỉ số"
+            ],
+            [
+              "square brackets",
+              "/skweə ˈbrækɪts/",
+              "dấu ngoặc vuông"
+            ],
+            [
+              "length",
+              "/leŋθ/",
+              "độ dài"
+            ],
+            [
+              "traverse",
+              "/trəˈvɜːs/",
+              "duyệt (lần lượt từng phần tử)"
+            ],
+            [
+              "append",
+              "/əˈpend/",
+              "thêm vào cuối"
+            ],
+            [
+              "delete",
+              "/dɪˈliːt/",
+              "xoá"
+            ],
+            [
+              "out of range",
+              "/aʊt əv reɪndʒ/",
+              "vượt quá phạm vi"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "list",
+        "/lɪst/",
+        "danh sách"
+      ],
+      [
+        "element",
+        "/ˈelɪmənt/",
+        "phần tử"
+      ],
+      [
+        "index",
+        "/ˈɪndeks/",
+        "chỉ số"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: list.",
+        "Các em nghe và nhắc lại: list."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 22 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 22 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, đọc chỉ số phần tử bằng tiếng Anh, ô “Try it” và Worksheet 22. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “A[0] is the first element”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, reading indexes in English, the “Try it” cells and Worksheet 22. Beginner classes: Level 1 – only the word list and the frame “A[0] is the first element”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "list",
+          "am": "/lɪst/",
+          "nghia": "danh sách",
+          "cau": "A list stores many values in one variable."
+        },
+        {
+          "tu": "element",
+          "am": "/ˈelɪmənt/",
+          "nghia": "phần tử",
+          "cau": "Each value in a list is an element."
+        },
+        {
+          "tu": "index",
+          "am": "/ˈɪndeks/",
+          "nghia": "chỉ số",
+          "cau": "The first element has index 0."
+        },
+        {
+          "tu": "square brackets",
+          "am": "/skweə ˈbrækɪts/",
+          "nghia": "dấu ngoặc vuông",
+          "cau": "Write a list in square brackets: [1, 2, 3]."
+        },
+        {
+          "tu": "length",
+          "am": "/leŋθ/",
+          "nghia": "độ dài",
+          "cau": "len(A) gives the length of the list."
+        },
+        {
+          "tu": "traverse",
+          "am": "/trəˈvɜːs/",
+          "nghia": "duyệt (lần lượt từng phần tử)",
+          "cau": "Traverse the list to print each element."
+        },
+        {
+          "tu": "append",
+          "am": "/əˈpend/",
+          "nghia": "thêm vào cuối",
+          "cau": "A.append(5) adds 5 to the end of A."
+        },
+        {
+          "tu": "delete",
+          "am": "/dɪˈliːt/",
+          "nghia": "xoá",
+          "cau": "del A[0] deletes the first element."
+        },
+        {
+          "tu": "out of range",
+          "am": "/aʊt əv reɪndʒ/",
+          "nghia": "vượt quá phạm vi",
+          "cau": "A[10] gives an IndexError: list index out of range."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả danh sách",
+              "en": "Describing a list"
+            },
+            "mau": [
+              "A has five elements.",
+              "A[0] is the first element and A[-1] is the last one."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Hướng dẫn thao tác",
+              "en": "Giving instructions"
+            },
+            "mau": [
+              "Use A.append(x) to add x to the end.",
+              "Use del A[i] to delete the element at index i."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Đọc vòng duyệt",
+              "en": "Reading a traversal"
+            },
+            "mau": [
+              "For each index i from 0 to len(A) − 1, print A[i].",
+              "The program prints only the positive elements."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lỗi",
+              "en": "Explaining errors"
+            },
+            "mau": [
+              "Python shows an IndexError because the index is out of range.",
+              "The list has 5 elements, so the last index is 4."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi đọc chỉ số và giá trị phần tử, đọc vòng duyệt thành câu và giải thích lỗi IndexError.",
+          "en": "Students use English when they read indexes and element values, read traversals as sentences and explain IndexError messages."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Kiểu danh sách; tạo danh sách, chỉ số; danh sách và mảng; len(), gán, xoá, nối; duyệt danh sách; append(); tính trung bình, tìm lớn nhất, nhỏ nhất.",
+          "en": "The list type; creating lists and indexes; lists and arrays; len(), assigning, deleting, joining; traversing; append(); averages, largest and smallest elements."
+        },
+        "communication": {
+          "vi": "Mô tả danh sách, hướng dẫn thao tác, đọc vòng duyệt, giải thích lỗi.",
+          "en": "Describe lists, give instructions, read traversals, explain errors."
+        },
+        "cognition": {
+          "vi": "Theo dõi chỉ số; thiết kế thuật toán tìm lớn nhất, nhỏ nhất.",
+          "en": "Trace indexes; design algorithms for the largest and smallest elements."
+        },
+        "culture": {
+          "vi": "Quản lí danh sách lớp, điểm số bằng chương trình; dùng AI để hiểu thông báo lỗi.",
+          "en": "Manage class lists and scores with programs; use AI to understand error messages."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A list stores many values (of any type) in one variable: A = [3, 5, 7]. Elements are separated by commas inside square brackets.",
+          "Indexes start at 0: A[0] is the first element; A[-1] is the last. len(A) gives the number of elements.",
+          "Change an element with A[i] = x; delete with del A[i]; join lists with +; [] is an empty list.",
+          "Traverse a list with for i in range(len(A)): and work with A[i].",
+          "A.append(x) adds x to the end of the list."
+        ],
+        "viDu": {
+          "de": "Find the largest element of a list A.",
+          "buoc": [
+            "Step 1 – Suppose the first element is the largest: m = A[0].",
+            "Step 2 – for i in range(1, len(A)): if A[i] > m: m = A[i]",
+            "Step 3 – print(m). Test A = [3, 9, 2, 7] → 9."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "A = [4, 8, 15, 16]. What is A[2]?",
+            "chon": [
+              "8",
+              "15",
+              "16",
+              "4"
+            ],
+            "dung": 1,
+            "dap": "B. 15 (indexes start at 0)."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "element",
+                "phần tử"
+              ],
+              [
+                "index",
+                "chỉ số"
+              ],
+              [
+                "append",
+                "thêm vào cuối"
+              ],
+              [
+                "traverse",
+                "duyệt"
+              ]
+            ],
+            "dap": "1 – phần tử; 2 – chỉ số; 3 – thêm vào cuối; 4 – duyệt."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "The first element of a list has index 1.",
+                "dung": false
+              },
+              {
+                "en": "A list can contain numbers and strings at the same time.",
+                "dung": true
+              },
+              {
+                "en": "len([1, 2, 3]) gives 3.",
+                "dung": true
+              },
+              {
+                "en": "A.append(5) adds 5 to the front of A.",
+                "dung": false
+              }
+            ],
+            "dap": "F – T – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "A = [1, 2]. After A.append(3) and del A[0], A = ______.",
+            "dap": "[2, 3]."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "A has 5 elements. Why does print(A[5]) give an error? Explain in English.",
+            "dap": "Example: The indexes of A go from 0 to 4, so index 5 is out of range. Python shows an IndexError."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 22 (Kiểu dữ liệu danh sách)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Tạo được danh sách, truy cập phần tử theo chỉ số.",
+            "en": "Creates lists and accesses elements by index."
+          },
+          {
+            "vi": "Duyệt danh sách; dùng len(), del, append().",
+            "en": "Traverses lists; uses len(), del, append()."
+          },
+          {
+            "vi": "Viết được chương trình tính trung bình, tìm lớn nhất, nhỏ nhất.",
+            "en": "Writes programs for the average, largest and smallest elements."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: list, element, index, length, traverse, append.",
+            "en": "Uses the key words correctly: list, element, index, length, traverse, append."
+          },
+          {
+            "vi": "Đọc A[i] thành câu “The element at index i is …”.",
+            "en": "Reads A[i] as “The element at index i is …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "A = [10, 20, 30]. Viết A[0] và A[-1].",
+            "en": "A = [10, 20, 30]. Write A[0] and A[-1]."
+          },
+          {
+            "vi": "Viết lệnh thêm 40 vào cuối A.",
+            "en": "Write a command to add 40 to the end of A."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ",
+          "en": "Warm-up: objectives, key words, crossword"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; outline."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được từ khoá.",
+          "en": "Ss read the words and find the keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4).",
+            "en": "T introduces the objectives, models the words (slides 1–3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; giải ô chữ.",
+            "en": "Ss repeat the words and solve the crossword.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 5).",
+            "en": "T shows the outline (slide 5).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: kiểu danh sách",
+          "en": "New knowledge 1: the list type"
+        },
+        "slide": [
+          6,
+          14
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Tạo danh sách; truy cập phần tử theo chỉ số; dùng len, gán, xoá, nối.",
+          "en": "Create lists; access elements by index; use len, assign, delete, join."
+        },
+        "noiDung": {
+          "vi": "Kiểu danh sách; ví dụ; tạo danh sách và chỉ số; danh sách và mảng; thử trên web; các thao tác; câu hỏi; câu hỏi nhanh 1.",
+          "en": "The list type; examples; creating lists and indexes; lists and arrays; try it; operations; questions; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Danh sách và kết quả các thao tác.",
+          "en": "Lists and operation results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 6–9, 11).",
+            "en": "T presents and demonstrates (slides 6–9, 11).",
+            "noi": [
+              [
+                "Indexes start at zero.",
+                "Chỉ số bắt đầu từ 0."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 10, 12); trả lời câu hỏi (slide 13).",
+            "en": "Ss run the cells (slides 10, 12) and answer the questions (slide 13).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 14).",
+            "en": "Ss do Quick check 1 (slide 14).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: chỉ số từ 0 đến len(A) − 1.",
+            "en": "T concludes: indexes go from 0 to len(A) − 1.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: duyệt danh sách",
+          "en": "New knowledge 2: traversing a list"
+        },
+        "slide": [
+          15,
+          22
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Duyệt toàn bộ hoặc một phần danh sách.",
+          "en": "Traverse a whole list or part of it."
+        },
+        "noiDung": {
+          "vi": "Duyệt và in từng phần tử; duyệt một phần; thử trên web; câu hỏi 1–2; thử tính tổng, đếm, in số chẵn; câu hỏi nhanh 2.",
+          "en": "Traversing and printing; traversing part of a list; try it; Questions 1–2; sums, counts and even numbers; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Chương trình in, tính tổng, đếm phần tử.",
+          "en": "Programs that print, sum and count elements."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 16–17).",
+            "en": "T demonstrates (slides 16–17).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 18, 21); trả lời câu hỏi (slide 19–20).",
+            "en": "Ss run the cells (slides 18, 21) and answer the questions (slides 19–20).",
+            "noi": [
+              [
+                "For each index i, print A[i].",
+                "Với mỗi chỉ số i, in A[i]."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 2 (slide 22).",
+            "en": "Ss do Quick check 2 (slide 22).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt mẫu duyệt với range(len(A)).",
+            "en": "T sums up the range(len(A)) pattern.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: thêm phần tử với append()",
+          "en": "New knowledge 3: adding elements with append()"
+        },
+        "slide": [
+          23,
+          26
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Dùng append() để thêm phần tử vào cuối danh sách.",
+          "en": "Use append() to add elements to the end."
+        },
+        "noiDung": {
+          "vi": "Phương thức append(); câu hỏi append và del; thử và câu hỏi nhanh 3.",
+          "en": "The append() method; questions on append and del; try it and Quick check 3."
+        },
+        "sanPham": {
+          "vi": "Danh sách tạo bằng append().",
+          "en": "A list built with append()."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 24.",
+            "en": "T presents slide 24.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS trả lời câu hỏi (slide 25), thử trên web (slide 26).",
+            "en": "Ss answer the questions (slide 25) and try on the web (slide 26).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 3 (slide 26).",
+            "en": "Ss do Quick check 3 (slide 26).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: append thêm vào cuối, độ dài tăng 1.",
+            "en": "T concludes: append adds to the end and the length grows by one.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: danh sách lớp và điểm trung bình",
+          "en": "Practice: a class list and an average"
+        },
+        "slide": [
+          27,
+          29
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết chương trình nhập danh sách, tính trung bình.",
+          "en": "Write programs to enter lists and calculate averages."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–2 và làm mẫu; chạy trên web.",
+          "en": "Tasks 1–2 with demos; run on the web."
+        },
+        "sanPham": {
+          "vi": "Hai chương trình chạy đúng.",
+          "en": "Two programs that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 27–28).",
+            "en": "T sets the tasks (slides 27–28).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy trên web (slide 29).",
+            "en": "Ss write and run on the web (slide 29).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS chiếu kết quả.",
+            "en": "Ss show their output.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt mẫu nhập danh sách bằng append().",
+            "en": "T sums up entering a list with append().",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          30,
+          36
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Làm bài tập; tìm phần tử lớn nhất, nhỏ nhất; dùng AI có trách nhiệm.",
+          "en": "Do the exercises; find the largest and smallest elements; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập; chạy đáp án; vận dụng lớn nhất, nhỏ nhất và làm mẫu; thử ngay; dùng AI khi học lập trình.",
+          "en": "Exercises; running answers; largest and smallest with demo; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Lời giải và chương trình vận dụng.",
+          "en": "Solutions and application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 30), vận dụng (slide 32–33).",
+            "en": "T sets the exercises (slide 30) and applications (slides 32–33).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, chạy kiểm tra (slide 31, 35); xem làm mẫu (slide 34).",
+            "en": "Ss solve and run checks (slides 31, 35) and watch the demo (slide 34).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS giải thích thuật toán: “Suppose the first element is the largest …”.",
+            "en": "Ss explain the algorithm: “Suppose the first element is the largest …”.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc dùng AI để hiểu lỗi (slide 36).",
+            "en": "T concludes; use AI to understand error messages (slide 36).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          37,
+          41
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 22; chuẩn bị Bài 23.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 22; preparing Lesson 23."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 37–39), chiếu tổng kết (slide 40).",
+            "en": "T runs the games (slides 37–39) and shows the summary (slide 40).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 22, dặn chuẩn bị Bài 23 (slide 41).",
+            "en": "T comments, sets Worksheet 22 and asks Ss to prepare Lesson 23 (slide 41).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

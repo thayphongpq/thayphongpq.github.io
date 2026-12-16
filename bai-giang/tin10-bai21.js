@@ -919,3 +919,859 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "while loop",
+              "/waɪl luːp/",
+              "vòng lặp while"
+            ],
+            [
+              "condition",
+              "/kənˈdɪʃn/",
+              "điều kiện"
+            ],
+            [
+              "unknown",
+              "/ˌʌnˈnəʊn/",
+              "chưa biết trước"
+            ],
+            [
+              "infinite loop",
+              "/ˈɪnfɪnət luːp/",
+              "vòng lặp vô hạn"
+            ],
+            [
+              "break",
+              "/breɪk/",
+              "thoát vòng lặp"
+            ],
+            [
+              "sequence",
+              "/ˈsiːkwəns/",
+              "cấu trúc tuần tự"
+            ],
+            [
+              "branching",
+              "/ˈbrɑːntʃɪŋ/",
+              "cấu trúc rẽ nhánh"
+            ],
+            [
+              "character",
+              "/ˈkærəktə(r)/",
+              "kí tự"
+            ],
+            [
+              "element",
+              "/ˈelɪmənt/",
+              "phần tử"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "while loop",
+        "/waɪl luːp/",
+        "vòng lặp while"
+      ],
+      [
+        "condition",
+        "/kənˈdɪʃn/",
+        "điều kiện"
+      ],
+      [
+        "unknown",
+        "/ˌʌnˈnəʊn/",
+        "chưa biết trước"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: while loop.",
+        "Các em nghe và nhắc lại: while loop."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 21 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 21 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, đọc vòng lặp while thành câu tiếng Anh, ô “Try it” và Worksheet 21. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “While …, keep …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, reading while loops as English sentences, the “Try it” cells and Worksheet 21. Beginner classes: Level 1 – only the word list and the frame “While …, keep …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "while loop",
+          "am": "/waɪl luːp/",
+          "nghia": "vòng lặp while",
+          "cau": "A while loop repeats while the condition is True."
+        },
+        {
+          "tu": "condition",
+          "am": "/kənˈdɪʃn/",
+          "nghia": "điều kiện",
+          "cau": "The loop stops when the condition becomes False."
+        },
+        {
+          "tu": "unknown",
+          "am": "/ˌʌnˈnəʊn/",
+          "nghia": "chưa biết trước",
+          "cau": "Use while when the number of repetitions is unknown."
+        },
+        {
+          "tu": "infinite loop",
+          "am": "/ˈɪnfɪnət luːp/",
+          "nghia": "vòng lặp vô hạn",
+          "cau": "If the condition never becomes False, it is an infinite loop."
+        },
+        {
+          "tu": "break",
+          "am": "/breɪk/",
+          "nghia": "thoát vòng lặp",
+          "cau": "break exits the loop at once."
+        },
+        {
+          "tu": "sequence",
+          "am": "/ˈsiːkwəns/",
+          "nghia": "cấu trúc tuần tự",
+          "cau": "In a sequence, statements run one after another."
+        },
+        {
+          "tu": "branching",
+          "am": "/ˈbrɑːntʃɪŋ/",
+          "nghia": "cấu trúc rẽ nhánh",
+          "cau": "if is a branching structure."
+        },
+        {
+          "tu": "character",
+          "am": "/ˈkærəktə(r)/",
+          "nghia": "kí tự",
+          "cau": "chr(65) gives the character A."
+        },
+        {
+          "tu": "element",
+          "am": "/ˈelɪmənt/",
+          "nghia": "phần tử",
+          "cau": "Find the largest element less than 100."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Đọc vòng lặp while",
+              "en": "Reading a while loop"
+            },
+            "mau": [
+              "While S is less than or equal to 100, keep adding k to S.",
+              "The loop stops when S is greater than 100."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "So sánh for và while",
+              "en": "Comparing for and while"
+            },
+            "mau": [
+              "Use for when you know how many times to repeat.",
+              "Use while when you only know the stopping condition."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Cảnh báo lỗi",
+              "en": "Warning about errors"
+            },
+            "mau": [
+              "This is an infinite loop because k never changes.",
+              "Remember to update the variable inside the loop."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Gọi tên cấu trúc",
+              "en": "Naming structures"
+            },
+            "mau": [
+              "This program uses sequence, branching and repetition.",
+              "The diamond in the flowchart shows a condition."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi đọc vòng lặp while thành câu, khi giải thích vì sao vòng lặp vô hạn và khi gọi tên ba cấu trúc lập trình cơ bản.",
+          "en": "Students use English when they read while loops as sentences, explain why a loop is infinite and name the three basic programming structures."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Lặp với số lần chưa biết trước; cú pháp while; sơ đồ khối; vòng lặp vô hạn và break; ba cấu trúc lập trình cơ bản; in dãy số, chữ cái, tìm phần tử lớn nhất, đếm số thoả điều kiện.",
+          "en": "Loops with an unknown number of repetitions; while syntax; flowcharts; infinite loops and break; the three basic structures; printing numbers and letters, finding the largest element, counting numbers that meet a condition."
+        },
+        "communication": {
+          "vi": "Đọc vòng lặp while, so sánh for và while, cảnh báo lỗi, gọi tên cấu trúc.",
+          "en": "Read while loops, compare for and while, warn about errors, name structures."
+        },
+        "cognition": {
+          "vi": "Xác định điều kiện dừng; phát hiện vòng lặp vô hạn; chọn cấu trúc phù hợp.",
+          "en": "Find stopping conditions; spot infinite loops; choose suitable structures."
+        },
+        "culture": {
+          "vi": "Dùng AI để xin gợi ý; kiên nhẫn gỡ lỗi.",
+          "en": "Ask AI for hints; debug patiently."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Use while when the number of repetitions is not known in advance: while condition: then the indented loop body.",
+          "The loop runs while the condition is True and stops when it becomes False. The condition is checked before each repetition.",
+          "Update a variable in the loop body, or the loop may never stop (an infinite loop). break exits a loop immediately.",
+          "Every program can be built from three basic structures: sequence, branching (if) and repetition (for, while).",
+          "for is for a known number of repetitions; while is for a stopping condition."
+        ],
+        "viDu": {
+          "de": "Find the smallest n so that 1 + 2 + … + n > 100.",
+          "buoc": [
+            "Step 1 – S = 0; n = 0",
+            "Step 2 – while S <= 100: n = n + 1; S = S + n",
+            "Step 3 – print(n, S). Output: 14 105."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "When does a while loop stop?",
+            "chon": [
+              "after 10 repetitions",
+              "when the condition becomes False",
+              "when the condition becomes True",
+              "never"
+            ],
+            "dung": 1,
+            "dap": "B. when the condition becomes False."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "infinite loop",
+                "vòng lặp vô hạn"
+              ],
+              [
+                "break",
+                "thoát vòng lặp"
+              ],
+              [
+                "branching",
+                "cấu trúc rẽ nhánh"
+              ],
+              [
+                "character",
+                "kí tự"
+              ]
+            ],
+            "dap": "1 – vòng lặp vô hạn; 2 – thoát vòng lặp; 3 – cấu trúc rẽ nhánh; 4 – kí tự."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "The condition of while is checked before each repetition.",
+                "dung": true
+              },
+              {
+                "en": "k = 1; while k < 5: print(k) stops after 4 repetitions.",
+                "dung": false
+              },
+              {
+                "en": "Any for loop can be rewritten as a while loop.",
+                "dung": true
+              },
+              {
+                "en": "Sequence, branching and repetition are the three basic structures.",
+                "dung": true
+              }
+            ],
+            "dap": "T – F (k never changes, so it is an infinite loop) – T – T."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blank to avoid an infinite loop: k = 1; while k <= 10: print(k); k = ______",
+            "dap": "k + 1."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "When should you use while instead of for? Write two English sentences.",
+            "dap": "Example: I use while when I do not know how many times to repeat. For example, I keep adding numbers while the sum is not greater than 100."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 21 (Câu lệnh lặp while)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Viết đúng vòng lặp while với điều kiện dừng.",
+            "en": "Writes correct while loops with stopping conditions."
+          },
+          {
+            "vi": "Phát hiện vòng lặp vô hạn; dùng break đúng.",
+            "en": "Spots infinite loops; uses break correctly."
+          },
+          {
+            "vi": "Nêu được ba cấu trúc lập trình cơ bản; chọn for hoặc while phù hợp.",
+            "en": "Names the three basic structures; chooses for or while appropriately."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: while loop, condition, infinite loop, break, sequence, branching.",
+            "en": "Uses the key words correctly: while loop, condition, infinite loop, break, sequence, branching."
+          },
+          {
+            "vi": "Đọc vòng lặp while thành câu “While …, keep …”.",
+            "en": "Reads a while loop as a “While …, keep …” sentence."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết vòng lặp while in các số 1, 3, 5, 7, 9.",
+            "en": "Write a while loop that prints 1, 3, 5, 7, 9."
+          },
+          {
+            "vi": "Nêu một nguyên nhân gây vòng lặp vô hạn.",
+            "en": "Give one cause of an infinite loop."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ",
+          "en": "Warm-up: objectives, key words, crossword"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; outline."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được từ khoá.",
+          "en": "Ss read the words and find the keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4).",
+            "en": "T introduces the objectives, models the words (slides 1–3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; giải ô chữ.",
+            "en": "Ss repeat the words and solve the crossword.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 5).",
+            "en": "T shows the outline (slide 5).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: vòng lặp while",
+          "en": "New knowledge 1: the while loop"
+        },
+        "slide": [
+          6,
+          12
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Phân biệt lặp biết trước và chưa biết trước số lần; viết đúng cú pháp while.",
+          "en": "Tell known and unknown repetitions apart; write correct while syntax."
+        },
+        "noiDung": {
+          "vi": "Số lần lặp biết trước và chưa biết; cú pháp; theo dõi; sơ đồ khối; thử trên web và Hoạt động 1; câu hỏi nhanh 1.",
+          "en": "Known and unknown repetitions; syntax; tracing; flowcharts; try it and Activity 1; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Chương trình tổng lớn hơn 100.",
+          "en": "The sum-greater-than-100 program."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 6–10).",
+            "en": "T presents and demonstrates (slides 6–10).",
+            "noi": [
+              [
+                "While S is less than or equal to 100, keep adding.",
+                "Khi S còn nhỏ hơn hoặc bằng 100, tiếp tục cộng."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web, làm Hoạt động 1 (slide 11).",
+            "en": "Ss run the cell and do Activity 1 (slide 11).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 12).",
+            "en": "Ss do Quick check 1 (slide 12).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: điều kiện kiểm tra trước mỗi vòng.",
+            "en": "T concludes: the condition is checked before each repetition.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: ví dụ, vòng lặp vô hạn và break",
+          "en": "New knowledge 2: examples, infinite loops and break"
+        },
+        "slide": [
+          13,
+          20
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Đọc chương trình while; tránh vòng lặp vô hạn; dùng break.",
+          "en": "Read while programs; avoid infinite loops; use break."
+        },
+        "noiDung": {
+          "vi": "Ví dụ 1–2; chạy; thử trên web; vòng lặp vô hạn và break; thử break; câu hỏi; câu hỏi nhanh 2.",
+          "en": "Examples 1–2; running; try it; infinite loops and break; trying break; questions; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Kết quả dự đoán và chạy.",
+          "en": "Predicted and real outputs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao ví dụ (slide 13–15), giảng vòng lặp vô hạn (slide 17).",
+            "en": "T sets the examples (slides 13–15) and presents infinite loops (slide 17).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 16, 18); làm câu hỏi (slide 19).",
+            "en": "Ss run the cells (slides 16, 18) and answer the questions (slide 19).",
+            "noi": [
+              [
+                "If the program never stops, press Ctrl+C.",
+                "Nếu chương trình không dừng, nhấn Ctrl+C."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 2 (slide 20).",
+            "en": "Ss do Quick check 2 (slide 20).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: luôn cập nhật biến trong thân vòng lặp.",
+            "en": "T concludes: always update the variable in the loop body.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: ba cấu trúc lập trình cơ bản",
+          "en": "New knowledge 3: the three basic structures"
+        },
+        "slide": [
+          21,
+          24
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Nêu và nhận ra ba cấu trúc tuần tự, rẽ nhánh, lặp.",
+          "en": "Name and recognise sequence, branching and repetition."
+        },
+        "noiDung": {
+          "vi": "Ba cấu trúc; sơ đồ khối; câu hỏi nhanh 3.",
+          "en": "The three structures; flowcharts; Quick check 3."
+        },
+        "sanPham": {
+          "vi": "HS gọi đúng tên cấu trúc trong sơ đồ.",
+          "en": "Ss name the structures in flowcharts."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 22–23.",
+            "en": "T presents slides 22–23.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhận diện cấu trúc trong các chương trình đã học.",
+            "en": "Ss find the structures in programs they know.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 3 (slide 24).",
+            "en": "Ss do Quick check 3 (slide 24).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: mọi chương trình đều ghép từ ba cấu trúc.",
+            "en": "T concludes: every program combines the three structures.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: in dãy số và chữ cái",
+          "en": "Hands-on practice: printing numbers and letters"
+        },
+        "slide": [
+          25,
+          30
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "In 1 đến 100 trên một dòng; in A đến Z trên ba dòng.",
+          "en": "Print 1 to 100 on one line; print A to Z on three lines."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–2 và làm mẫu; chạy trên web.",
+          "en": "Tasks 1–2 with demos; run on the web."
+        },
+        "sanPham": {
+          "vi": "Hai chương trình chạy đúng.",
+          "en": "Two programs that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 26, 28).",
+            "en": "T sets the tasks (slides 26, 28).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy (slide 30); xem làm mẫu sau khi thử (slide 27, 29).",
+            "en": "Ss write and run (slide 30) and watch the demos after trying (slides 27, 29).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS chiếu kết quả.",
+            "en": "Ss show their output.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: chr() và ord() đổi giữa kí tự và mã.",
+            "en": "T concludes: chr() and ord() convert between characters and codes.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          31,
+          39
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Tìm phần tử lớn nhất nhỏ hơn 100; đếm số thoả điều kiện; in 1 đến 100 thành 10 dòng; dùng AI có trách nhiệm.",
+          "en": "Find the largest element below 100; count numbers that meet a condition; print 1 to 100 in 10 lines; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–2 và làm mẫu; chạy đáp án; vận dụng và làm mẫu; thử ngay; dùng AI khi học lập trình.",
+          "en": "Exercises 1–2 with demos; running answers; application with demo; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Lời giải và chương trình vận dụng.",
+          "en": "Solutions and application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 31, 33), vận dụng (slide 36).",
+            "en": "T sets the exercises (slides 31, 33) and the application (slide 36).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, chạy kiểm tra (slide 35, 38).",
+            "en": "Ss solve and run checks (slides 35, 38).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày, so với làm mẫu (slide 32, 34, 37).",
+            "en": "Ss present and compare with the demos (slides 32, 34, 37).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc hỏi AI gợi ý, không chép lời giải (slide 39).",
+            "en": "T concludes; ask AI for hints, not full solutions (slide 39).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          40,
+          44
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 21; chuẩn bị Bài 22.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 21; preparing Lesson 22."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 40–42), chiếu tổng kết (slide 43).",
+            "en": "T runs the games (slides 40–42) and shows the summary (slide 43).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 21, dặn chuẩn bị Bài 22 (slide 44).",
+            "en": "T comments, sets Worksheet 21 and asks Ss to prepare Lesson 22 (slide 44).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

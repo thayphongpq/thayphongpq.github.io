@@ -881,3 +881,794 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "in operator",
+              "/ɪn ˈɒpəreɪtə(r)/",
+              "toán tử in"
+            ],
+            [
+              "insert",
+              "/ɪnˈsɜːt/",
+              "chèn"
+            ],
+            [
+              "remove",
+              "/rɪˈmuːv/",
+              "xoá (theo giá trị)"
+            ],
+            [
+              "clear",
+              "/klɪə(r)/",
+              "xoá hết"
+            ],
+            [
+              "position",
+              "/pəˈzɪʃn/",
+              "vị trí"
+            ],
+            [
+              "reverse order",
+              "/rɪˈvɜːs ˈɔːdə(r)/",
+              "thứ tự ngược"
+            ],
+            [
+              "pattern",
+              "/ˈpætn/",
+              "mẫu (dãy cần tìm)"
+            ],
+            [
+              "consecutive",
+              "/kənˈsekjətɪv/",
+              "liên tiếp"
+            ],
+            [
+              "sequence",
+              "/ˈsiːkwəns/",
+              "dãy số"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "in operator",
+        "/ɪn ˈɒpəreɪtə(r)/",
+        "toán tử in"
+      ],
+      [
+        "insert",
+        "/ɪnˈsɜːt/",
+        "chèn"
+      ],
+      [
+        "remove",
+        "/rɪˈmuːv/",
+        "xoá (theo giá trị)"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: in operator.",
+        "Các em nghe và nhắc lại: in operator."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 23 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 23 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, bảng tóm tắt lệnh danh sách bằng tiếng Anh, ô “Try it” và Worksheet 23. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, the English summary table of list commands, the “Try it” cells and Worksheet 23. Beginner classes: Level 1 – only the word list and the command names."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "in operator",
+          "am": "/ɪn ˈɒpəreɪtə(r)/",
+          "nghia": "toán tử in",
+          "cau": "5 in A is True if 5 is an element of A."
+        },
+        {
+          "tu": "insert",
+          "am": "/ɪnˈsɜːt/",
+          "nghia": "chèn",
+          "cau": "A.insert(0, x) inserts x at the front."
+        },
+        {
+          "tu": "remove",
+          "am": "/rɪˈmuːv/",
+          "nghia": "xoá (theo giá trị)",
+          "cau": "A.remove(3) removes the first 3 in A."
+        },
+        {
+          "tu": "clear",
+          "am": "/klɪə(r)/",
+          "nghia": "xoá hết",
+          "cau": "A.clear() makes A an empty list."
+        },
+        {
+          "tu": "position",
+          "am": "/pəˈzɪʃn/",
+          "nghia": "vị trí",
+          "cau": "Insert the new name at position 2."
+        },
+        {
+          "tu": "reverse order",
+          "am": "/rɪˈvɜːs ˈɔːdə(r)/",
+          "nghia": "thứ tự ngược",
+          "cau": "Print the class list in reverse order."
+        },
+        {
+          "tu": "pattern",
+          "am": "/ˈpætn/",
+          "nghia": "mẫu (dãy cần tìm)",
+          "cau": "Find the pattern 1, 2, 3 in the list."
+        },
+        {
+          "tu": "consecutive",
+          "am": "/kənˈsekjətɪv/",
+          "nghia": "liên tiếp",
+          "cau": "The three numbers must be consecutive."
+        },
+        {
+          "tu": "sequence",
+          "am": "/ˈsiːkwəns/",
+          "nghia": "dãy số",
+          "cau": "1, 1, 2, 3, 5, 8 is the Fibonacci sequence."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả lệnh",
+              "en": "Describing commands"
+            },
+            "mau": [
+              "insert() adds an element at a given position.",
+              "remove() deletes the first element with that value."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Kiểm tra phần tử",
+              "en": "Checking elements"
+            },
+            "mau": [
+              "Is 7 in the list? 7 in A gives True.",
+              "The name is not in the list, so the program prints Not found."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "So sánh hai cách duyệt",
+              "en": "Comparing traversals"
+            },
+            "mau": [
+              "for x in A gives each value; for i in range(len(A)) gives each index.",
+              "Use indexes when you need the position."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lỗi",
+              "en": "Explaining errors"
+            },
+            "mau": [
+              "remove() shows a ValueError because the value is not in the list.",
+              "Deleting while traversing can skip elements."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi đọc bảng tóm tắt lệnh, khi giải thích sự khác nhau giữa hai cách duyệt và khi mô tả thuật toán tìm mẫu, xoá phần tử âm.",
+          "en": "Students use English when they read the command summary table, explain the two ways to traverse and describe algorithms for finding a pattern and deleting negative elements."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Toán tử in; duyệt for … in; lệnh append, insert, remove, clear, del; in ngược danh sách lớp; xoá phần tử âm; tìm mẫu 1, 2, 3; chèn, xoá phần tử giữa; số chẵn, dãy Fibonacci.",
+          "en": "The in operator; for … in traversal; append, insert, remove, clear, del; printing a class list in reverse; deleting negative elements; finding the pattern 1, 2, 3; inserting and deleting middle elements; even numbers and the Fibonacci sequence."
+        },
+        "communication": {
+          "vi": "Mô tả lệnh, kiểm tra phần tử, so sánh cách duyệt, giải thích lỗi.",
+          "en": "Describe commands, check elements, compare traversals, explain errors."
+        },
+        "cognition": {
+          "vi": "Chọn lệnh phù hợp; phát hiện lỗi khi xoá trong lúc duyệt; tìm quy luật dãy.",
+          "en": "Choose suitable commands; spot bugs when deleting while traversing; find sequence rules."
+        },
+        "culture": {
+          "vi": "Quản lí danh sách lớp; không đưa thông tin cá nhân lên AI.",
+          "en": "Manage class lists; never give personal information to AI."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "x in A checks whether x is an element of A (True or False).",
+          "for x in A: visits each value of A; for i in range(len(A)): visits each index.",
+          "List commands: A.append(x) adds to the end; A.insert(k, x) inserts at index k; A.remove(x) removes the first x; A.clear() deletes all; del A[k] deletes by index.",
+          "Be careful when deleting while traversing: build a new list or traverse from the end.",
+          "Lists help solve problems such as reversing a list, finding a pattern and making sequences (even numbers, Fibonacci)."
+        ],
+        "viDu": {
+          "de": "Make a list of the first n Fibonacci numbers.",
+          "buoc": [
+            "Step 1 – n = int(input(\"n = \")); F = [1, 1]",
+            "Step 2 – while len(F) < n: F.append(F[-1] + F[-2])",
+            "Step 3 – print(F). Test n = 8 → [1, 1, 2, 3, 5, 8, 13, 21]."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "A = [5, 7, 9]. After A.insert(1, 6), A is …",
+            "chon": [
+              "[6, 5, 7, 9]",
+              "[5, 6, 7, 9]",
+              "[5, 7, 6, 9]",
+              "[5, 7, 9, 6]"
+            ],
+            "dung": 1,
+            "dap": "B. [5, 6, 7, 9]."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each command with what it does.",
+            "cap": [
+              [
+                "append(x)",
+                "thêm x vào cuối"
+              ],
+              [
+                "insert(k, x)",
+                "chèn x vào vị trí k"
+              ],
+              [
+                "remove(x)",
+                "xoá phần tử x đầu tiên"
+              ],
+              [
+                "clear()",
+                "xoá hết danh sách"
+              ]
+            ],
+            "dap": "1 – thêm vào cuối; 2 – chèn vào vị trí k; 3 – xoá x đầu tiên; 4 – xoá hết."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "3 in [1, 2, 3] gives True.",
+                "dung": true
+              },
+              {
+                "en": "remove(x) deletes every x in the list.",
+                "dung": false
+              },
+              {
+                "en": "for x in A gives the values of A, not the indexes.",
+                "dung": true
+              },
+              {
+                "en": "A.clear() deletes the variable A.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blank to print the list A in reverse order: for i in range(len(A) − 1, ______, −1): print(A[i])",
+            "dap": "−1."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Why is it risky to delete elements from a list while traversing it with indexes? Explain in English.",
+            "dap": "Example: When we delete an element, the next elements move one place to the left. So the loop can skip an element or go out of range."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 23 (Một số lệnh làm việc với dữ liệu danh sách)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Dùng được toán tử in và hai cách duyệt danh sách.",
+            "en": "Uses the in operator and both ways of traversing."
+          },
+          {
+            "vi": "Dùng đúng append, insert, remove, clear, del.",
+            "en": "Uses append, insert, remove, clear and del correctly."
+          },
+          {
+            "vi": "Giải được bài in ngược, xoá phần tử âm, tìm mẫu, dãy Fibonacci.",
+            "en": "Solves reversing, deleting negatives, finding patterns and Fibonacci problems."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: insert, remove, clear, position, reverse order, pattern.",
+            "en": "Uses the key words correctly: insert, remove, clear, position, reverse order, pattern."
+          },
+          {
+            "vi": "Mô tả được tác dụng của một lệnh bằng câu tiếng Anh.",
+            "en": "Describes what a command does in an English sentence."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "A = [1, 2, 3]. Viết A sau A.remove(2) và A.append(4).",
+            "en": "A = [1, 2, 3]. Write A after A.remove(2) and A.append(4)."
+          },
+          {
+            "vi": "Nêu sự khác nhau giữa remove(x) và del A[k].",
+            "en": "Give the difference between remove(x) and del A[k]."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, lệnh Python nào?",
+          "en": "Warm-up: objectives, key words, crossword, which Python command?"
+        },
+        "slide": [
+          1,
+          6
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; ôn lệnh đã biết.",
+          "en": "Know the objectives; meet the key words; review known commands."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; khởi động; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; warm-up; outline."
+        },
+        "sanPham": {
+          "vi": "HS nêu lệnh thêm, xoá đã biết.",
+          "en": "Ss name the add and delete commands they know."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the warm-up (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; trả lời khởi động.",
+            "en": "Ss solve the crossword and answer the warm-up.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 6).",
+            "en": "T shows the outline (slide 6).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: toán tử in và duyệt for … in",
+          "en": "New knowledge 1: the in operator and for … in"
+        },
+        "slide": [
+          7,
+          12
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Kiểm tra phần tử bằng in; duyệt bằng for … in.",
+          "en": "Check elements with in; traverse with for … in."
+        },
+        "noiDung": {
+          "vi": "Toán tử in; duyệt for … in; chạy hai vòng lặp; thử trên web; câu hỏi nhanh 1; đáp án câu hỏi phần 1.",
+          "en": "The in operator; for … in; running both loops; try it; Quick check 1; answers to part 1."
+        },
+        "sanPham": {
+          "vi": "Kết quả kiểm tra phần tử; hai cách duyệt.",
+          "en": "Element checks; two traversals."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 7–9).",
+            "en": "T demonstrates (slides 7–9).",
+            "noi": [
+              [
+                "Is 7 in the list?",
+                "7 có trong danh sách không?"
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 10).",
+            "en": "Ss run the cell (slide 10).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 11), đối chiếu đáp án (slide 12).",
+            "en": "Ss do Quick check 1 (slide 11) and check the answers (slide 12).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: duyệt theo giá trị và theo chỉ số.",
+            "en": "T sums up traversing by value and by index.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: lệnh làm việc với danh sách",
+          "en": "New knowledge 2: list commands"
+        },
+        "slide": [
+          13,
+          19
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Dùng append, clear, remove, insert.",
+          "en": "Use append, clear, remove and insert."
+        },
+        "noiDung": {
+          "vi": "Các lệnh; làm mẫu; thử trên web; bảng tóm tắt; đáp án câu hỏi phần 2; câu hỏi nhanh 2.",
+          "en": "The commands; demo; try it; summary table; answers to part 2; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Bảng tóm tắt lệnh của HS.",
+          "en": "Ss' command summary tables."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 14–15).",
+            "en": "T presents and demonstrates (slides 14–15).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 16), đọc bảng tóm tắt (slide 17).",
+            "en": "Ss run the cell (slide 16) and read the summary table (slide 17).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đối chiếu đáp án (slide 18), câu hỏi nhanh 2 (slide 19).",
+            "en": "Ss check the answers (slide 18) and do Quick check 2 (slide 19).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: remove theo giá trị, del theo chỉ số.",
+            "en": "T concludes: remove works by value, del by index.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: in ngược, xoá số âm, tìm mẫu",
+          "en": "Hands-on practice: reversing, deleting negatives, finding a pattern"
+        },
+        "slide": [
+          20,
+          30
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết chương trình in ngược danh sách lớp, xoá phần tử âm, tìm mẫu 1, 2, 3.",
+          "en": "Write programs to reverse a class list, delete negative elements and find the pattern 1, 2, 3."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–3, chương trình SGK, làm mẫu; chạy trên web.",
+          "en": "Tasks 1–3, textbook programs and demos; run on the web."
+        },
+        "sanPham": {
+          "vi": "Ba chương trình chạy đúng.",
+          "en": "Three programs that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 21, 25, 27).",
+            "en": "T sets the tasks (slides 21, 25, 27).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy (slide 24, 30); xem làm mẫu sau khi thử.",
+            "en": "Ss write and run (slides 24, 30) and watch the demos after trying.",
+            "noi": [
+              [
+                "Test with a made-up class list.",
+                "Thử với danh sách lớp tự đặt."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS chỉ lỗi trong chương trình SGK nhiệm vụ 3 (slide 28).",
+            "en": "Ss find the bug in the Task 3 textbook program (slide 28).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: cẩn thận khi xoá trong lúc duyệt.",
+            "en": "T concludes: be careful when deleting while traversing.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          31,
+          40
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Chèn, xoá phần tử giữa; tạo dãy số chẵn, Fibonacci; dùng AI có trách nhiệm.",
+          "en": "Insert and delete middle elements; make even-number and Fibonacci sequences; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–2 và làm mẫu; chạy đáp án; vận dụng 1–2 và làm mẫu; thử ngay; dùng AI khi học lập trình.",
+          "en": "Exercises 1–2 with demo; running answers; Applications 1–2 with demos; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Lời giải và chương trình vận dụng.",
+          "en": "Solutions and application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 31–32), vận dụng (slide 35, 37).",
+            "en": "T sets the exercises (slides 31–32) and applications (slides 35, 37).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, chạy kiểm tra (slide 34, 39).",
+            "en": "Ss solve and run checks (slides 34, 39).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày, so với làm mẫu (slide 33, 36, 38).",
+            "en": "Ss present and compare with the demos (slides 33, 36, 38).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc không đưa thông tin cá nhân lên AI (slide 40).",
+            "en": "T concludes; never give personal information to AI (slide 40).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          41,
+          45
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 23; chuẩn bị Bài 24.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 23; preparing Lesson 24."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 41–43), chiếu tổng kết (slide 44).",
+            "en": "T runs the games (slides 41–43) and shows the summary (slide 44).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 23, dặn chuẩn bị Bài 24 (slide 45).",
+            "en": "T comments, sets Worksheet 23 and asks Ss to prepare Lesson 24 (slide 45).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);
