@@ -800,3 +800,794 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "programming language",
+              "/ˈprəʊɡræmɪŋ ˈlæŋɡwɪdʒ/",
+              "ngôn ngữ lập trình"
+            ],
+            [
+              "high-level",
+              "/ˌhaɪ ˈlevl/",
+              "bậc cao"
+            ],
+            [
+              "machine language",
+              "/məˈʃiːn ˈlæŋɡwɪdʒ/",
+              "ngôn ngữ máy"
+            ],
+            [
+              "compiler",
+              "/kəmˈpaɪlə(r)/",
+              "chương trình dịch"
+            ],
+            [
+              "interactive mode",
+              "/ˌɪntərˈæktɪv məʊd/",
+              "chế độ gõ lệnh trực tiếp"
+            ],
+            [
+              "script mode",
+              "/skrɪpt məʊd/",
+              "chế độ soạn chương trình"
+            ],
+            [
+              "data type",
+              "/ˈdeɪtə taɪp/",
+              "kiểu dữ liệu"
+            ],
+            [
+              "string",
+              "/strɪŋ/",
+              "xâu kí tự"
+            ],
+            [
+              "operator",
+              "/ˈɒpəreɪtə(r)/",
+              "phép toán"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "programming language",
+        "/ˈprəʊɡræmɪŋ ˈlæŋɡwɪdʒ/",
+        "ngôn ngữ lập trình"
+      ],
+      [
+        "high-level",
+        "/ˌhaɪ ˈlevl/",
+        "bậc cao"
+      ],
+      [
+        "machine language",
+        "/məˈʃiːn ˈlæŋɡwɪdʒ/",
+        "ngôn ngữ máy"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: programming language.",
+        "Các em nghe và nhắc lại: programming language."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 16 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 16 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, ô “Try it” chạy Python trên web và Worksheet 16. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên kiểu dữ liệu.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, the “Try it” in-browser Python cells and Worksheet 16. Beginner classes: Level 1 – only the word list and the data-type names."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "programming language",
+          "am": "/ˈprəʊɡræmɪŋ ˈlæŋɡwɪdʒ/",
+          "nghia": "ngôn ngữ lập trình",
+          "cau": "Python is a popular programming language."
+        },
+        {
+          "tu": "high-level",
+          "am": "/ˌhaɪ ˈlevl/",
+          "nghia": "bậc cao",
+          "cau": "High-level languages are close to human language."
+        },
+        {
+          "tu": "machine language",
+          "am": "/məˈʃiːn ˈlæŋɡwɪdʒ/",
+          "nghia": "ngôn ngữ máy",
+          "cau": "Machine language uses only 0s and 1s."
+        },
+        {
+          "tu": "compiler",
+          "am": "/kəmˈpaɪlə(r)/",
+          "nghia": "chương trình dịch",
+          "cau": "A compiler translates a program into machine language."
+        },
+        {
+          "tu": "interactive mode",
+          "am": "/ˌɪntərˈæktɪv məʊd/",
+          "nghia": "chế độ gõ lệnh trực tiếp",
+          "cau": "In interactive mode, Python runs each command at once."
+        },
+        {
+          "tu": "script mode",
+          "am": "/skrɪpt məʊd/",
+          "nghia": "chế độ soạn chương trình",
+          "cau": "In script mode, we save the program in a .py file."
+        },
+        {
+          "tu": "data type",
+          "am": "/ˈdeɪtə taɪp/",
+          "nghia": "kiểu dữ liệu",
+          "cau": "Integer, float, string and Boolean are data types."
+        },
+        {
+          "tu": "string",
+          "am": "/strɪŋ/",
+          "nghia": "xâu kí tự",
+          "cau": "A string is written in quotation marks."
+        },
+        {
+          "tu": "operator",
+          "am": "/ˈɒpəreɪtə(r)/",
+          "nghia": "phép toán",
+          "cau": "// is the integer division operator."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Định nghĩa",
+              "en": "Defining"
+            },
+            "mau": [
+              "A programming language is a language for writing programs.",
+              "A string is a sequence of characters in quotation marks."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "So sánh",
+              "en": "Comparing"
+            },
+            "mau": [
+              "Interactive mode runs one command at a time, but script mode runs a whole file.",
+              "High-level languages are easier to read than machine language."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Dự đoán kết quả",
+              "en": "Predicting results"
+            },
+            "mau": [
+              "I think 17 // 5 gives 3.",
+              "The result is a string because it has quotation marks."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Hướng dẫn thao tác",
+              "en": "Giving instructions"
+            },
+            "mau": [
+              "Open IDLE, choose File > New File and type the program.",
+              "Press F5 to run the program."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi dự đoán kết quả lệnh Python, đọc thông báo lỗi tiếng Anh (SyntaxError) và giải thích vì sao lệnh sai.",
+          "en": "Students use English when they predict Python results, read English error messages (SyntaxError) and explain why a command is wrong."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Ngôn ngữ lập trình: máy, hợp ngữ, bậc cao; Python; môi trường lập trình IDLE; hai chế độ; kiểu dữ liệu cơ bản; phép toán; lệnh print().",
+          "en": "Programming languages: machine, assembly, high-level; Python; the IDLE environment; two modes; basic data types; operators; print()."
+        },
+        "communication": {
+          "vi": "Định nghĩa, so sánh, dự đoán kết quả, hướng dẫn thao tác.",
+          "en": "Define, compare, predict results, give instructions."
+        },
+        "cognition": {
+          "vi": "Dự đoán và kiểm tra kết quả biểu thức; tìm lỗi cú pháp.",
+          "en": "Predict and test expressions; find syntax errors."
+        },
+        "culture": {
+          "vi": "Python miễn phí, mã nguồn mở, dùng rộng rãi; dùng AI để học lập trình có trách nhiệm.",
+          "en": "Python is free, open source and widely used; use AI responsibly when learning to code."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A programming language is used to write programs. Machine language uses 0s and 1s; assembly language uses short abbreviations; high-level languages are close to human language and need a compiler or interpreter.",
+          "Python is a free, open-source high-level language with simple syntax and many libraries.",
+          "IDLE is a Python programming environment with two modes: interactive mode (>>> prompt, one command at a time) and script mode (a .py file, run with F5).",
+          "Basic data types: int (integer), float (real number), str (string, in quotation marks), bool (True / False).",
+          "Operators: + − * / // (integer division) % (remainder) ** (power). print() shows results on the screen."
+        ],
+        "viDu": {
+          "de": "Predict and check: print(17 // 5, 17 % 5, 2 ** 3)",
+          "buoc": [
+            "Step 1 – 17 // 5 is integer division: 3.",
+            "Step 2 – 17 % 5 is the remainder: 2; 2 ** 3 is 2 to the power 3: 8.",
+            "Step 3 – Run it: the screen shows 3 2 8."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "What is the data type of \"10\" (with quotation marks)?",
+            "chon": [
+              "int",
+              "float",
+              "str",
+              "bool"
+            ],
+            "dung": 2,
+            "dap": "C. str (string)."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "compiler",
+                "chương trình dịch"
+              ],
+              [
+                "script mode",
+                "chế độ soạn chương trình"
+              ],
+              [
+                "string",
+                "xâu kí tự"
+              ],
+              [
+                "operator",
+                "phép toán"
+              ]
+            ],
+            "dap": "1 – chương trình dịch; 2 – chế độ soạn chương trình; 3 – xâu kí tự; 4 – phép toán."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "Python is a high-level programming language.",
+                "dung": true
+              },
+              {
+                "en": "In interactive mode, you must save the program first.",
+                "dung": false
+              },
+              {
+                "en": "10 % 3 gives 1.",
+                "dung": true
+              },
+              {
+                "en": "print(\"5\" + 3) gives 8.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: 7 / 2 = ______ ; 7 // 2 = ______ ; 7 % 2 = ______.",
+            "dap": "3.5; 3; 1."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Why is Python a good first programming language? Write two English sentences.",
+            "dap": "Example: Python has simple syntax that is close to English. It is free and has many libraries."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 16 (Ngôn ngữ lập trình bậc cao và Python)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Nêu được khái niệm và phân loại ngôn ngữ lập trình; đặc điểm Python.",
+            "en": "Explains and classifies programming languages; describes Python."
+          },
+          {
+            "vi": "Sử dụng được IDLE ở hai chế độ.",
+            "en": "Uses IDLE in both modes."
+          },
+          {
+            "vi": "Nhận biết kiểu dữ liệu, tính đúng biểu thức với các phép toán, dùng print().",
+            "en": "Recognises data types, evaluates expressions and uses print()."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: high-level, compiler, interactive / script mode, data type, string.",
+            "en": "Uses the key words correctly: high-level, compiler, interactive / script mode, data type, string."
+          },
+          {
+            "vi": "Đọc được thông báo lỗi và dự đoán kết quả bằng câu “I think … gives …”.",
+            "en": "Reads error messages and predicts results with “I think … gives …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết kết quả của print(2 ** 4, 9 // 2).",
+            "en": "Write the output of print(2 ** 4, 9 // 2)."
+          },
+          {
+            "vi": "Nêu một điểm khác nhau giữa chế độ gõ lệnh và chế độ soạn chương trình.",
+            "en": "Give one difference between interactive mode and script mode."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, ra lệnh cho máy tính",
+          "en": "Warm-up: objectives, key words, crossword, giving orders to a computer"
+        },
+        "slide": [
+          1,
+          6
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; thấy cần ngôn ngữ để ra lệnh cho máy.",
+          "en": "Know the objectives; meet the key words; see why we need a language to give orders to computers."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; khởi động; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; warm-up; outline."
+        },
+        "sanPham": {
+          "vi": "HS nêu được máy tính chỉ hiểu 0 và 1.",
+          "en": "Ss say computers only understand 0s and 1s."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the warm-up (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; trả lời câu khởi động.",
+            "en": "Ss solve the crossword and answer the warm-up.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 6).",
+            "en": "T shows the outline (slide 6).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: ngôn ngữ lập trình và Python",
+          "en": "New knowledge 1: programming languages and Python"
+        },
+        "slide": [
+          7,
+          13
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nêu khái niệm, phân loại ngôn ngữ lập trình; đặc điểm Python.",
+          "en": "Explain and classify programming languages; describe Python."
+        },
+        "noiDung": {
+          "vi": "Ngôn ngữ lập trình; ba loại; ngôn ngữ bậc cao; các ngôn ngữ phổ biến; Python; câu hỏi; câu hỏi nhanh 1.",
+          "en": "Programming languages; three types; high-level languages; popular languages; Python; question; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Bảng so sánh ba loại ngôn ngữ.",
+          "en": "A table comparing the three types."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 7–11.",
+            "en": "T presents slides 7–11.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS so sánh ba loại theo cặp; trả lời câu hỏi (slide 12).",
+            "en": "Ss compare the three types in pairs and answer the question (slide 12).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 13).",
+            "en": "Ss do Quick check 1 (slide 13).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: ngôn ngữ bậc cao dễ đọc, cần chương trình dịch.",
+            "en": "T concludes: high-level languages are easy to read and need a translator program.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: môi trường lập trình Python",
+          "en": "New knowledge 2: the Python programming environment"
+        },
+        "slide": [
+          14,
+          20
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Khởi động IDLE; dùng hai chế độ làm việc.",
+          "en": "Start IDLE; use both working modes."
+        },
+        "noiDung": {
+          "vi": "Môi trường lập trình; khởi động Python; chế độ gõ lệnh; chế độ soạn chương trình; đáp án; câu hỏi nhanh 2.",
+          "en": "Programming environment; starting Python; interactive mode; script mode; answers; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Lệnh chạy ở chế độ gõ lệnh; tệp .py đầu tiên.",
+          "en": "Commands in interactive mode; a first .py file."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 15–18).",
+            "en": "T demonstrates (slides 15–18).",
+            "noi": [
+              [
+                "Type a command after >>> and press Enter.",
+                "Gõ lệnh sau dấu >>> rồi nhấn Enter."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS mở IDLE, thử hai chế độ.",
+            "en": "Ss open IDLE and try both modes.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS so sánh hai chế độ (slide 19); câu hỏi nhanh 2 (slide 20).",
+            "en": "Ss compare the two modes (slide 19) and do Quick check 2 (slide 20).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: F5 để chạy chương trình.",
+            "en": "T concludes: press F5 to run a program.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: kiểu dữ liệu, phép toán, lệnh print",
+          "en": "New knowledge 3: data types, operators, print"
+        },
+        "slide": [
+          21,
+          28
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Nhận biết kiểu dữ liệu; dùng phép toán và print(); chạy chương trình Bai1.py.",
+          "en": "Recognise data types; use operators and print(); run Bai1.py."
+        },
+        "noiDung": {
+          "vi": "Kiểu dữ liệu cơ bản; phép toán; print(); kết quả và kiểu; thử trên web; chương trình Bai1.py.",
+          "en": "Basic data types; operators; print(); results and types; try it on the web; the program Bai1.py."
+        },
+        "sanPham": {
+          "vi": "Kết quả các lệnh; Bai1.py chạy đúng.",
+          "en": "Command results; Bai1.py runs correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 22–25).",
+            "en": "T presents and demonstrates (slides 22–25).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS dự đoán rồi chạy ở ô Try it (slide 26); làm Bai1.py (slide 27–28).",
+            "en": "Ss predict, then run in the Try it cell (slide 26) and do Bai1.py (slides 27–28).",
+            "noi": [
+              [
+                "Predict first, then run.",
+                "Dự đoán trước rồi mới chạy."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nói: “I think … gives …”, so với kết quả máy.",
+            "en": "Ss say “I think … gives …” and compare with the output.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: / chia thường, // chia nguyên, % lấy dư.",
+            "en": "T concludes: / divides, // is integer division, % is the remainder.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          29,
+          37
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Tìm lỗi, tính biểu thức; in xâu nhiều dòng, bảng cửu chương; dùng AI có trách nhiệm.",
+          "en": "Find errors and evaluate expressions; print multi-line strings and a multiplication table; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–3; chạy đáp án; vận dụng xâu nhiều dòng, bảng cửu chương; thử ngay; dùng AI khi học lập trình.",
+          "en": "Exercises 1–3; running the answers; multi-line strings and the multiplication table; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Lời giải bài tập; chương trình bảng cửu chương.",
+          "en": "Exercise solutions; the multiplication-table program."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 29–32), vận dụng (slide 34–36).",
+            "en": "T sets the exercises (slides 29–32) and applications (slides 34–36).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm và chạy kiểm tra (slide 33, 36).",
+            "en": "Ss solve and run to check (slides 33, 36).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS giải thích lỗi: “It is a syntax error because …”.",
+            "en": "Ss explain errors: “It is a syntax error because …”.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc dùng AI để hỏi giải thích, không chép đáp án (slide 37).",
+            "en": "T concludes; use AI to ask for explanations, not to copy answers (slide 37).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          38,
+          42
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 16; chuẩn bị Bài 17.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 16; preparing Lesson 17."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 38–40), chiếu tổng kết (slide 41).",
+            "en": "T runs the games (slides 38–40) and shows the summary (slide 41).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 16, dặn chuẩn bị Bài 17 (slide 42).",
+            "en": "T comments, sets Worksheet 16 and asks Ss to prepare Lesson 17 (slide 42).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

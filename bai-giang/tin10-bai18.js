@@ -839,3 +839,794 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "input",
+              "/ˈɪnpʊt/",
+              "nhập (dữ liệu vào)"
+            ],
+            [
+              "output",
+              "/ˈaʊtpʊt/",
+              "xuất (dữ liệu ra)"
+            ],
+            [
+              "prompt",
+              "/prɒmpt/",
+              "lời nhắc"
+            ],
+            [
+              "data type",
+              "/ˈdeɪtə taɪp/",
+              "kiểu dữ liệu"
+            ],
+            [
+              "convert",
+              "/kənˈvɜːt/",
+              "chuyển đổi"
+            ],
+            [
+              "integer",
+              "/ˈɪntɪdʒə(r)/",
+              "số nguyên"
+            ],
+            [
+              "real number",
+              "/rɪəl ˈnʌmbə(r)/",
+              "số thực"
+            ],
+            [
+              "error message",
+              "/ˈerə ˈmesɪdʒ/",
+              "thông báo lỗi"
+            ],
+            [
+              "personal data",
+              "/ˈpɜːsənl ˈdeɪtə/",
+              "dữ liệu cá nhân"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "input",
+        "/ˈɪnpʊt/",
+        "nhập (dữ liệu vào)"
+      ],
+      [
+        "output",
+        "/ˈaʊtpʊt/",
+        "xuất (dữ liệu ra)"
+      ],
+      [
+        "prompt",
+        "/prɒmpt/",
+        "lời nhắc"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: input.",
+        "Các em nghe và nhắc lại: input."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 18 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 18 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, đọc thông báo lỗi tiếng Anh, ô “Try it” và Worksheet 18. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, reading English error messages, the “Try it” cells and Worksheet 18. Beginner classes: Level 1 – only the word list and the command names."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "input",
+          "am": "/ˈɪnpʊt/",
+          "nghia": "nhập (dữ liệu vào)",
+          "cau": "input() gets data from the keyboard."
+        },
+        {
+          "tu": "output",
+          "am": "/ˈaʊtpʊt/",
+          "nghia": "xuất (dữ liệu ra)",
+          "cau": "print() shows the output on the screen."
+        },
+        {
+          "tu": "prompt",
+          "am": "/prɒmpt/",
+          "nghia": "lời nhắc",
+          "cau": "The prompt tells the user what to type."
+        },
+        {
+          "tu": "data type",
+          "am": "/ˈdeɪtə taɪp/",
+          "nghia": "kiểu dữ liệu",
+          "cau": "type(3.5) shows the data type float."
+        },
+        {
+          "tu": "convert",
+          "am": "/kənˈvɜːt/",
+          "nghia": "chuyển đổi",
+          "cau": "int() converts a string to an integer."
+        },
+        {
+          "tu": "integer",
+          "am": "/ˈɪntɪdʒə(r)/",
+          "nghia": "số nguyên",
+          "cau": "int(\"25\") gives the integer 25."
+        },
+        {
+          "tu": "real number",
+          "am": "/rɪəl ˈnʌmbə(r)/",
+          "nghia": "số thực",
+          "cau": "float(\"2.5\") gives the real number 2.5."
+        },
+        {
+          "tu": "error message",
+          "am": "/ˈerə ˈmesɪdʒ/",
+          "nghia": "thông báo lỗi",
+          "cau": "Read the error message to find the mistake."
+        },
+        {
+          "tu": "personal data",
+          "am": "/ˈpɜːsənl ˈdeɪtə/",
+          "nghia": "dữ liệu cá nhân",
+          "cau": "Do not paste personal data into an AI chatbot."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Hướng dẫn",
+              "en": "Giving instructions"
+            },
+            "mau": [
+              "Type your name and press Enter.",
+              "Convert the input to an integer with int()."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả lệnh",
+              "en": "Describing commands"
+            },
+            "mau": [
+              "input() always returns a string.",
+              "type() tells us the data type of a value."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lỗi",
+              "en": "Explaining errors"
+            },
+            "mau": [
+              "Python shows a ValueError because \"2.5\" is not an integer.",
+              "The result is \"57\" because we joined two strings."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Khuyên dùng AI an toàn",
+              "en": "Using AI safely"
+            },
+            "mau": [
+              "Remove personal data before you ask AI to check your code.",
+              "Check the AI's code with your own test data."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi viết lời nhắc cho lệnh input(), đọc và giải thích thông báo lỗi (ValueError), và khi hỏi AI giải thích lỗi rồi tự kiểm tra.",
+          "en": "Students use English when they write input() prompts, read and explain error messages (ValueError), and ask AI to explain errors, then check for themselves."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Lệnh input(), print(); lệnh type(); chuyển đổi kiểu int(), float(), str(); nhập số nguyên, số thực; chương trình tính tổng, đổi giây, chu vi diện tích tam giác.",
+          "en": "input() and print(); type(); converting with int(), float(), str(); entering integers and real numbers; programs for sums, converting seconds, triangle perimeter and area."
+        },
+        "communication": {
+          "vi": "Hướng dẫn, mô tả lệnh, giải thích lỗi, khuyên dùng AI an toàn.",
+          "en": "Give instructions, describe commands, explain errors, use AI safely."
+        },
+        "cognition": {
+          "vi": "Dự đoán kiểu và giá trị; tìm nguyên nhân lỗi; đánh giá phê phán mã do AI viết.",
+          "en": "Predict types and values; find causes of errors; think critically about AI code."
+        },
+        "culture": {
+          "vi": "Giữ an toàn dữ liệu cá nhân khi dùng AI; tự kiểm chứng kết quả.",
+          "en": "Keep personal data private when using AI; check results yourself."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "input(prompt) shows the prompt and gets data from the keyboard; it always returns a string.",
+          "print(a, b, …) shows values on the screen, separated by spaces.",
+          "type(x) gives the data type: int, float, str or bool.",
+          "int(), float() and str() convert data. int(\"2.5\") gives a ValueError; int(2.7) gives 2.",
+          "To enter a number, convert right after input: n = int(input(\"n = \")) or x = float(input(\"x = \"))."
+        ],
+        "viDu": {
+          "de": "Write a program that enters three natural numbers and prints their sum.",
+          "buoc": [
+            "Step 1 – a = int(input(\"a = \")); b = int(input(\"b = \")); c = int(input(\"c = \"))",
+            "Step 2 – s = a + b + c",
+            "Step 3 – print(\"Sum:\", s). Test with 2, 5, 8 → Sum: 15."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "What does input() always return?",
+            "chon": [
+              "an integer",
+              "a real number",
+              "a string",
+              "a Boolean"
+            ],
+            "dung": 2,
+            "dap": "C. a string."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each command with what it does.",
+            "cap": [
+              [
+                "int(\"7\")",
+                "chuyển thành số nguyên 7"
+              ],
+              [
+                "float(\"7\")",
+                "chuyển thành số thực 7.0"
+              ],
+              [
+                "str(7)",
+                "chuyển thành xâu \"7\""
+              ],
+              [
+                "type(7)",
+                "cho biết kiểu int"
+              ]
+            ],
+            "dap": "1 – số nguyên 7; 2 – số thực 7.0; 3 – xâu \"7\"; 4 – kiểu int."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "input(\"5\") + input(\"7\") always gives 12.",
+                "dung": false
+              },
+              {
+                "en": "int(9.8) gives 9.",
+                "dung": true
+              },
+              {
+                "en": "int(\"3.5\") causes a ValueError.",
+                "dung": true
+              },
+              {
+                "en": "It is safe to paste your phone number into an AI chatbot.",
+                "dung": false
+              }
+            ],
+            "dap": "F – T – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blank to enter a real number: x = ______(input(\"x = \"))",
+            "dap": "float."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "A friend writes a = input(\"a = \") and b = input(\"b = \"), then print(a + b) shows 57 for 5 and 7. Explain the mistake and fix it in English.",
+            "dap": "Example: input() returns strings, so a + b joins \"5\" and \"7\". Use a = int(input(\"a = \")) and b = int(input(\"b = \"))."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 18 (Các lệnh vào ra đơn giản)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Dùng được input(), print() có lời nhắc.",
+            "en": "Uses input() and print() with prompts."
+          },
+          {
+            "vi": "Xác định kiểu dữ liệu bằng type(); chuyển đổi kiểu bằng int(), float(), str().",
+            "en": "Finds data types with type() and converts with int(), float(), str()."
+          },
+          {
+            "vi": "Viết được chương trình nhập số, tính toán và in kết quả.",
+            "en": "Writes programs that enter numbers, calculate and print results."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: input, output, prompt, convert, data type, error message.",
+            "en": "Uses the key words correctly: input, output, prompt, convert, data type, error message."
+          },
+          {
+            "vi": "Viết được lời nhắc tiếng Anh; giải thích một lỗi bằng câu “… because …”.",
+            "en": "Writes English prompts and explains an error with “… because …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết lệnh nhập một số nguyên n có lời nhắc tiếng Anh.",
+            "en": "Write a command to enter an integer n with an English prompt."
+          },
+          {
+            "vi": "Vì sao không nên dán dữ liệu cá nhân vào chatbot?",
+            "en": "Why should you not paste personal data into a chatbot?"
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, chương trình biết hỏi",
+          "en": "Warm-up: objectives, key words, crossword, a program that asks"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; thấy chương trình cần nhận dữ liệu từ người dùng.",
+          "en": "Know the objectives; meet the key words; see that programs need data from users."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; chương trình “hỏi” người dùng.",
+          "en": "Objectives; the 9-word list; the crossword; a program that “asks” the user."
+        },
+        "sanPham": {
+          "vi": "HS đoán cách chương trình nhận dữ liệu.",
+          "en": "Ss guess how the program gets data."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the warm-up (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; dự đoán.",
+            "en": "Ss solve the crossword and guess.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV dẫn vào lệnh input().",
+            "en": "T leads in to input().",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: lệnh input() và print()",
+          "en": "New knowledge 1: input() and print()"
+        },
+        "slide": [
+          6,
+          10
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Dùng input() có lời nhắc và print() nhiều giá trị.",
+          "en": "Use input() with a prompt and print() with several values."
+        },
+        "noiDung": {
+          "vi": "Lệnh input(); thử nhập dữ liệu; lệnh print(); ghi nhớ và câu hỏi nhanh; hỏi AI thêm ví dụ rồi tự kiểm tra.",
+          "en": "input(); trying input; print(); remember and quick check; asking AI for more examples and checking them."
+        },
+        "sanPham": {
+          "vi": "Chương trình hỏi tên và chào.",
+          "en": "A program that asks for a name and says hello."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 6, 8).",
+            "en": "T presents and demonstrates (slides 6, 8).",
+            "noi": [
+              [
+                "input() always gives you a string.",
+                "input() luôn trả về một xâu."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô Try it (slide 7); hỏi AI ví dụ (slide 10).",
+            "en": "Ss run the Try it cell (slide 7) and ask AI for examples (slide 10).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh (slide 9).",
+            "en": "Ss do the quick check (slide 9).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt cú pháp hai lệnh.",
+            "en": "T sums up the syntax of both commands.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: kiểu dữ liệu và chuyển đổi kiểu",
+          "en": "New knowledge 2: data types and conversion"
+        },
+        "slide": [
+          11,
+          17
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Dùng type(); chuyển đổi bằng int(), float(), str(); hiểu thông báo lỗi.",
+          "en": "Use type(); convert with int(), float(), str(); understand error messages."
+        },
+        "noiDung": {
+          "vi": "Lệnh type(); bài tập 1; int(); float(), str(); lưu ý xâu có công thức; dùng AI hiểu thông báo lỗi; bài tập 2.",
+          "en": "type(); Exercise 1; int(); float() and str(); strings with a formula; using AI to understand errors; Exercise 2."
+        },
+        "sanPham": {
+          "vi": "Bảng kiểu và giá trị; giải thích lỗi ValueError.",
+          "en": "A table of types and values; an explanation of ValueError."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 11, 13–15).",
+            "en": "T presents and demonstrates (slides 11, 13–15).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm bài tập 1, 2 (slide 12, 17); cố ý gây lỗi rồi hỏi AI (slide 16).",
+            "en": "Ss do Exercises 1 and 2 (slides 12, 17) and cause an error on purpose, then ask AI (slide 16).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đọc thông báo lỗi và giải thích.",
+            "en": "Ss read the error message and explain it.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: chuyển kiểu ngay sau khi nhập.",
+            "en": "T concludes: convert right after input.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: nhập số và viết chương trình",
+          "en": "Practice: entering numbers and writing programs"
+        },
+        "slide": [
+          18,
+          22
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Nhập số nguyên, số thực; viết chương trình tính tổng, nhập tên tuổi.",
+          "en": "Enter integers and real numbers; write programs for a sum and for name and age."
+        },
+        "noiDung": {
+          "vi": "Nhập số; câu hỏi; nhiệm vụ 1: tổng ba số; nhiệm vụ 2: tên và tuổi; nhờ AI xem mã, giữ kín dữ liệu cá nhân.",
+          "en": "Entering numbers; question; Task 1: sum of three numbers; Task 2: name and age; asking AI to review code while keeping personal data private."
+        },
+        "sanPham": {
+          "vi": "Hai chương trình chạy đúng.",
+          "en": "Two programs that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng (slide 18), giao câu hỏi và nhiệm vụ (slide 19–21).",
+            "en": "T presents (slide 18) and sets the question and tasks (slides 19–21).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy, thử dữ liệu.",
+            "en": "Ss write, run and test their programs.",
+            "noi": [
+              [
+                "Use a made-up name, not your real data.",
+                "Dùng tên tự đặt, không dùng dữ liệu thật."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS chia sẻ kết quả thử.",
+            "en": "Ss share their test results.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc giữ kín dữ liệu cá nhân khi dùng AI (slide 22).",
+            "en": "T concludes; keep personal data private when using AI (slide 22).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          23,
+          26
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Vận dụng: đổi giây, chu vi diện tích tam giác; đánh giá phê phán mã AI.",
+          "en": "Apply: converting seconds, triangle perimeter and area; think critically about AI code."
+        },
+        "noiDung": {
+          "vi": "Bài tập; vận dụng 1 đổi giây; vận dụng 2 tam giác (công thức Heron); suy nghĩ phê phán về mã AI.",
+          "en": "Exercises; Application 1: converting seconds; Application 2: the triangle (Heron's formula); thinking critically about AI code."
+        },
+        "sanPham": {
+          "vi": "Chương trình vận dụng chạy đúng.",
+          "en": "Application programs that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập và vận dụng (slide 23–25).",
+            "en": "T sets the exercises and applications (slides 23–25).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, so với lời giải AI (slide 26).",
+            "en": "Ss solve and compare with an AI solution (slide 26).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS chỉ ra chỗ mã AI chưa đúng hoặc chưa hợp trình độ.",
+            "en": "Ss point out where the AI code is wrong or above their level.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: luôn tự thử mã với dữ liệu kiểm tra.",
+            "en": "T concludes: always test code with your own data.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          27,
+          30
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Đúng/Sai; tổng kết; Worksheet 18; chuẩn bị Bài 19.",
+          "en": "Matching, true/false; summary; Worksheet 18; preparing Lesson 19."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 27–28), chiếu tổng kết (slide 29).",
+            "en": "T runs the games (slides 27–28) and shows the summary (slide 29).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 18, dặn chuẩn bị Bài 19 (slide 30).",
+            "en": "T comments, sets Worksheet 18 and asks Ss to prepare Lesson 19 (slide 30).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

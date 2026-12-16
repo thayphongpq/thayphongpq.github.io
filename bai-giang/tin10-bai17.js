@@ -893,3 +893,794 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "variable",
+              "/ˈveəriəbl/",
+              "biến"
+            ],
+            [
+              "value",
+              "/ˈvæljuː/",
+              "giá trị"
+            ],
+            [
+              "assign",
+              "/əˈsaɪn/",
+              "gán"
+            ],
+            [
+              "assignment statement",
+              "/əˈsaɪnmənt ˈsteɪtmənt/",
+              "lệnh gán"
+            ],
+            [
+              "valid",
+              "/ˈvælɪd/",
+              "hợp lệ"
+            ],
+            [
+              "case-sensitive",
+              "/ˌkeɪs ˈsensətɪv/",
+              "phân biệt chữ hoa, chữ thường"
+            ],
+            [
+              "keyword",
+              "/ˈkiːwɜːd/",
+              "từ khoá"
+            ],
+            [
+              "concatenation",
+              "/kənˌkætəˈneɪʃn/",
+              "phép nối xâu"
+            ],
+            [
+              "swap",
+              "/swɒp/",
+              "hoán đổi"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "variable",
+        "/ˈveəriəbl/",
+        "biến"
+      ],
+      [
+        "value",
+        "/ˈvæljuː/",
+        "giá trị"
+      ],
+      [
+        "assign",
+        "/əˈsaɪn/",
+        "gán"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: variable.",
+        "Các em nghe và nhắc lại: variable."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 17 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 17 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, ô “Try it” chạy Python trên web và Worksheet 17. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “x is assigned the value …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, the “Try it” in-browser Python cells and Worksheet 17. Beginner classes: Level 1 – only the word list and the frame “x is assigned the value …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "variable",
+          "am": "/ˈveəriəbl/",
+          "nghia": "biến",
+          "cau": "A variable stores a value in memory."
+        },
+        {
+          "tu": "value",
+          "am": "/ˈvæljuː/",
+          "nghia": "giá trị",
+          "cau": "The value of x is now 10."
+        },
+        {
+          "tu": "assign",
+          "am": "/əˈsaɪn/",
+          "nghia": "gán",
+          "cau": "We assign 5 to the variable a with a = 5."
+        },
+        {
+          "tu": "assignment statement",
+          "am": "/əˈsaɪnmənt ˈsteɪtmənt/",
+          "nghia": "lệnh gán",
+          "cau": "x = x + 1 is an assignment statement."
+        },
+        {
+          "tu": "valid",
+          "am": "/ˈvælɪd/",
+          "nghia": "hợp lệ",
+          "cau": "my_score is a valid variable name."
+        },
+        {
+          "tu": "case-sensitive",
+          "am": "/ˌkeɪs ˈsensətɪv/",
+          "nghia": "phân biệt chữ hoa, chữ thường",
+          "cau": "Python is case-sensitive: A and a are different."
+        },
+        {
+          "tu": "keyword",
+          "am": "/ˈkiːwɜːd/",
+          "nghia": "từ khoá",
+          "cau": "You cannot use a keyword like for as a variable name."
+        },
+        {
+          "tu": "concatenation",
+          "am": "/kənˌkætəˈneɪʃn/",
+          "nghia": "phép nối xâu",
+          "cau": "\"ab\" + \"cd\" is string concatenation."
+        },
+        {
+          "tu": "swap",
+          "am": "/swɒp/",
+          "nghia": "hoán đổi",
+          "cau": "a, b = b, a swaps the two values."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả lệnh gán",
+              "en": "Describing assignment"
+            },
+            "mau": [
+              "The variable x is assigned the value 5.",
+              "x = x + 1 increases x by 1."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Đánh giá tên biến",
+              "en": "Judging names"
+            },
+            "mau": [
+              "2abc is not valid because it starts with a digit.",
+              "my name is not valid because it has a space."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Dự đoán kết quả",
+              "en": "Predicting results"
+            },
+            "mau": [
+              "I think \"ha\" * 3 gives \"hahaha\".",
+              "After the swap, a is 7 and b is 3."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lỗi",
+              "en": "Explaining errors"
+            },
+            "mau": [
+              "Python shows a NameError because the variable is not defined.",
+              "It is a SyntaxError because for is a keyword."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi đọc lệnh gán thành câu, khi đánh giá tên biến hợp lệ và khi giải thích thông báo lỗi Python.",
+          "en": "Students use English when they read assignments aloud as sentences, judge variable names and explain Python error messages."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Biến và giá trị; lệnh gán; quy tắc đặt tên biến; phép toán số và xâu, thứ tự ưu tiên; từ khoá; chuyển đổi giây, hoán đổi giá trị.",
+          "en": "Variables and values; assignment; naming rules; number and string operations, precedence; keywords; converting seconds; swapping values."
+        },
+        "communication": {
+          "vi": "Mô tả lệnh gán, đánh giá tên biến, dự đoán kết quả, giải thích lỗi.",
+          "en": "Describe assignment, judge names, predict results, explain errors."
+        },
+        "cognition": {
+          "vi": "Theo dõi giá trị biến qua từng lệnh; chọn phép toán phù hợp.",
+          "en": "Trace variable values step by step; choose suitable operations."
+        },
+        "culture": {
+          "vi": "Đặt tên biến có nghĩa, dễ đọc; dùng AI để hỏi giải thích.",
+          "en": "Choose meaningful, readable names; use AI for explanations."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A variable is a name for a memory location that stores a value; the value can change.",
+          "An assignment statement has the form variable = expression; Python first calculates the expression, then stores the result. a, b = b, a swaps two values.",
+          "Variable names use letters, digits and underscores, do not start with a digit, contain no spaces, are case-sensitive and cannot be keywords.",
+          "Number operators: + − * / // % **; brackets first, then ** (right to left), then * / // %, then + −. Strings: + joins, * repeats.",
+          "Keywords (if, for, while, True…) have special meanings in Python."
+        ],
+        "viDu": {
+          "de": "Convert 100000 seconds into days, hours, minutes and seconds.",
+          "buoc": [
+            "Step 1 – n = 100000; d = n // 86400 → 1 day; n = n % 86400 → 13600.",
+            "Step 2 – h = n // 3600 → 3 hours; n = n % 3600 → 2800.",
+            "Step 3 – m = n // 60 → 46 minutes; s = n % 60 → 40 seconds. print(d, h, m, s) shows 1 3 46 40."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which is a valid variable name in Python?",
+            "chon": [
+              "2nd_score",
+              "my score",
+              "my_score",
+              "for"
+            ],
+            "dung": 2,
+            "dap": "C. my_score."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "variable",
+                "biến"
+              ],
+              [
+                "assign",
+                "gán"
+              ],
+              [
+                "keyword",
+                "từ khoá"
+              ],
+              [
+                "swap",
+                "hoán đổi"
+              ]
+            ],
+            "dap": "1 – biến; 2 – gán; 3 – từ khoá; 4 – hoán đổi."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "Python is case-sensitive, so Name and name are different variables.",
+                "dung": true
+              },
+              {
+                "en": "x = x + 1 is wrong in Python.",
+                "dung": false
+              },
+              {
+                "en": "\"ab\" * 2 gives \"abab\".",
+                "dung": true
+              },
+              {
+                "en": "2 ** 3 ** 2 gives 64.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F (2 ** 3 ** 2 = 2 ** 9 = 512)."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: a = 3; b = 7; a, b = b, a. Now a = ______ and b = ______.",
+            "dap": "7; 3."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Why is “class” not a valid variable name? Write one or two English sentences.",
+            "dap": "Example: class is a keyword in Python. Keywords have special meanings, so we cannot use them as variable names."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 17 (Biến và lệnh gán)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Hiểu biến, lệnh gán; theo dõi được giá trị biến.",
+            "en": "Understands variables and assignment; traces variable values."
+          },
+          {
+            "vi": "Đặt được tên biến hợp lệ; nhận biết từ khoá.",
+            "en": "Chooses valid variable names; recognises keywords."
+          },
+          {
+            "vi": "Tính đúng biểu thức số, xâu theo thứ tự ưu tiên; viết chương trình chuyển đổi giây, hoán đổi giá trị.",
+            "en": "Evaluates number and string expressions with precedence; writes programs to convert seconds and swap values."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: variable, value, assign, valid, keyword, swap.",
+            "en": "Uses the key words correctly: variable, value, assign, valid, keyword, swap."
+          },
+          {
+            "vi": "Đọc lệnh gán thành câu tiếng Anh; giải thích tên biến sai bằng “… is not valid because …”.",
+            "en": "Reads assignments as English sentences and explains invalid names with “… is not valid because …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết một tên biến hợp lệ và một tên không hợp lệ, giải thích.",
+            "en": "Write one valid and one invalid variable name and explain."
+          },
+          {
+            "vi": "Cho a = 5; a = a * 2 + 1. Viết giá trị cuối của a.",
+            "en": "Given a = 5; a = a * 2 + 1. Write the final value of a."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, chữ thay cho số",
+          "en": "Warm-up: objectives, key words, crossword, letters instead of numbers"
+        },
+        "slide": [
+          1,
+          6
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; thấy lợi ích của việc dùng tên thay giá trị.",
+          "en": "Know the objectives; meet the key words; see why we use names instead of values."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; khởi động; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; warm-up; outline."
+        },
+        "sanPham": {
+          "vi": "HS nêu lợi ích dùng chữ thay số.",
+          "en": "Ss name the benefits of letters instead of numbers."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the warm-up (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; trả lời câu khởi động.",
+            "en": "Ss solve the crossword and answer the warm-up.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 6).",
+            "en": "T shows the outline (slide 6).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: biến và lệnh gán",
+          "en": "New knowledge 1: variables and assignment"
+        },
+        "slide": [
+          7,
+          15
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Hiểu biến, lệnh gán; đặt tên biến đúng quy tắc.",
+          "en": "Understand variables and assignment; follow naming rules."
+        },
+        "noiDung": {
+          "vi": "Vì sao cần biến; biến và giá trị; lệnh gán; tạo biến; các cách gán; thử trên web; quy tắc đặt tên; đáp án; câu hỏi nhanh 1.",
+          "en": "Why variables; variables and values; assignment; creating variables; ways to assign; try it; naming rules; answers; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Kết quả các lệnh gán; danh sách tên biến đúng, sai.",
+          "en": "Assignment results; a list of valid and invalid names."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 7–11).",
+            "en": "T presents and demonstrates (slides 7–11).",
+            "noi": [
+              [
+                "Python calculates the right side first, then stores the result.",
+                "Python tính vế phải trước rồi mới lưu kết quả."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thử ở ô Try it (slide 12); xét tên biến (slide 13–14).",
+            "en": "Ss try the cell (slide 12) and judge names (slides 13–14).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 15).",
+            "en": "Ss do Quick check 1 (slide 15).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt quy tắc đặt tên.",
+            "en": "T sums up the naming rules.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: phép toán trên số và xâu",
+          "en": "New knowledge 2: operations on numbers and strings"
+        },
+        "slide": [
+          16,
+          23
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Tính biểu thức theo thứ tự ưu tiên; nối, lặp xâu.",
+          "en": "Evaluate expressions with precedence; join and repeat strings."
+        },
+        "noiDung": {
+          "vi": "Phép toán số; thứ tự ưu tiên; phép toán xâu; thử trên web; đáp án; kiểm tra bằng Python; câu hỏi nhanh 2.",
+          "en": "Number operations; precedence; string operations; try it; answers; checking in Python; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Kết quả dự đoán và kết quả máy.",
+          "en": "Predicted and real results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 17–19).",
+            "en": "T demonstrates (slides 17–19).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS dự đoán rồi chạy (slide 20); đối chiếu đáp án (slide 21–22).",
+            "en": "Ss predict, then run (slide 20) and check the answers (slides 21–22).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 2 (slide 23).",
+            "en": "Ss do Quick check 2 (slide 23).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: ngoặc trước, ** tính từ phải sang trái.",
+            "en": "T concludes: brackets first; ** works from right to left.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: từ khoá",
+          "en": "New knowledge 3: keywords"
+        },
+        "slide": [
+          24,
+          28
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Nhận biết từ khoá; kiểm tra tên biến trong Python.",
+          "en": "Recognise keywords; test variable names in Python."
+        },
+        "noiDung": {
+          "vi": "Từ khoá là gì; câu hỏi tên hợp lệ; thử tên trong Python; câu hỏi nhanh 3.",
+          "en": "What a keyword is; valid-name question; testing names in Python; Quick check 3."
+        },
+        "sanPham": {
+          "vi": "Danh sách tên hợp lệ có giải thích.",
+          "en": "A list of valid names with reasons."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 25, giao câu hỏi (slide 26).",
+            "en": "T presents slide 25 and sets the question (slide 26).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS xét tên; xem làm mẫu (slide 27).",
+            "en": "Ss judge the names and watch the demo (slide 27).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 3 (slide 28).",
+            "en": "Ss do Quick check 3 (slide 28).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: không dùng từ khoá làm tên biến.",
+            "en": "T concludes: never use a keyword as a variable name.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          29,
+          39
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết chương trình dùng biến: so sánh, chu vi diện tích hình tròn, đổi giây, hoán đổi.",
+          "en": "Write programs with variables: comparison, circle perimeter and area, converting seconds, swapping."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–2; chạy trên web; bài tập; chạy đáp án; vận dụng đổi giây, hoán đổi; thử ngay; dùng AI khi học lập trình.",
+          "en": "Tasks 1–2; run on the web; exercises; running answers; converting seconds and swapping; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Các chương trình chạy đúng.",
+          "en": "Programs that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 29–30), bài tập (slide 32), vận dụng (slide 34, 36).",
+            "en": "T sets the tasks (slides 29–30), exercises (slide 32) and applications (slides 34, 36).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy chương trình (slide 31, 33, 38).",
+            "en": "Ss write and run programs (slides 31, 33, 38).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đọc kết quả, giải thích từng bước.",
+            "en": "Ss read the output and explain each step.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc dùng AI để hỏi giải thích (slide 39).",
+            "en": "T concludes; use AI to ask for explanations (slide 39).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          40,
+          44
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 17; chuẩn bị Bài 18.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 17; preparing Lesson 18."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 40–42), chiếu tổng kết (slide 43).",
+            "en": "T runs the games (slides 40–42) and shows the summary (slide 43).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 17, dặn chuẩn bị Bài 18 (slide 44).",
+            "en": "T comments, sets Worksheet 17 and asks Ss to prepare Lesson 18 (slide 44).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

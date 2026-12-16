@@ -894,3 +894,794 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "condition",
+              "/kənˈdɪʃn/",
+              "điều kiện"
+            ],
+            [
+              "logical expression",
+              "/ˈlɒdʒɪkl ɪkˈspreʃn/",
+              "biểu thức lôgic"
+            ],
+            [
+              "Boolean",
+              "/ˈbuːliən/",
+              "kiểu lôgic (True/False)"
+            ],
+            [
+              "comparison operator",
+              "/kəmˈpærɪsn ˈɒpəreɪtə(r)/",
+              "phép so sánh"
+            ],
+            [
+              "conditional statement",
+              "/kənˈdɪʃənl ˈsteɪtmənt/",
+              "câu lệnh rẽ nhánh"
+            ],
+            [
+              "flowchart",
+              "/ˈfləʊtʃɑːt/",
+              "sơ đồ khối"
+            ],
+            [
+              "indent",
+              "/ɪnˈdent/",
+              "thụt lề"
+            ],
+            [
+              "otherwise",
+              "/ˈʌðəwaɪz/",
+              "nếu không thì"
+            ],
+            [
+              "leap year",
+              "/liːp jɪə(r)/",
+              "năm nhuận"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "condition",
+        "/kənˈdɪʃn/",
+        "điều kiện"
+      ],
+      [
+        "logical expression",
+        "/ˈlɒdʒɪkl ɪkˈspreʃn/",
+        "biểu thức lôgic"
+      ],
+      [
+        "Boolean",
+        "/ˈbuːliən/",
+        "kiểu lôgic (True/False)"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: condition.",
+        "Các em nghe và nhắc lại: condition."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 19 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 19 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, đọc lệnh if thành câu tiếng Anh, ô “Try it” và Worksheet 19. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “If …, … Otherwise, …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, reading if statements as English sentences, the “Try it” cells and Worksheet 19. Beginner classes: Level 1 – only the word list and the frame “If …, … Otherwise, …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "condition",
+          "am": "/kənˈdɪʃn/",
+          "nghia": "điều kiện",
+          "cau": "The condition n % 2 == 0 checks for even numbers."
+        },
+        {
+          "tu": "logical expression",
+          "am": "/ˈlɒdʒɪkl ɪkˈspreʃn/",
+          "nghia": "biểu thức lôgic",
+          "cau": "A logical expression is either True or False."
+        },
+        {
+          "tu": "Boolean",
+          "am": "/ˈbuːliən/",
+          "nghia": "kiểu lôgic (True/False)",
+          "cau": "True and False are Boolean values."
+        },
+        {
+          "tu": "comparison operator",
+          "am": "/kəmˈpærɪsn ˈɒpəreɪtə(r)/",
+          "nghia": "phép so sánh",
+          "cau": "== and != are comparison operators."
+        },
+        {
+          "tu": "conditional statement",
+          "am": "/kənˈdɪʃənl ˈsteɪtmənt/",
+          "nghia": "câu lệnh rẽ nhánh",
+          "cau": "if is a conditional statement."
+        },
+        {
+          "tu": "flowchart",
+          "am": "/ˈfləʊtʃɑːt/",
+          "nghia": "sơ đồ khối",
+          "cau": "A diamond in a flowchart shows a condition."
+        },
+        {
+          "tu": "indent",
+          "am": "/ɪnˈdent/",
+          "nghia": "thụt lề",
+          "cau": "Indent the block of code under if."
+        },
+        {
+          "tu": "otherwise",
+          "am": "/ˈʌðəwaɪz/",
+          "nghia": "nếu không thì",
+          "cau": "If n is even, print Even; otherwise, print Odd."
+        },
+        {
+          "tu": "leap year",
+          "am": "/liːp jɪə(r)/",
+          "nghia": "năm nhuận",
+          "cau": "A leap year has 29 days in February."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Đọc lệnh if",
+              "en": "Reading an if statement"
+            },
+            "mau": [
+              "If n is divisible by 2, the program prints Even.",
+              "Otherwise, it prints Odd."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Dự đoán giá trị lôgic",
+              "en": "Predicting truth values"
+            },
+            "mau": [
+              "I think 5 > 3 and 2 > 4 is False.",
+              "x != 0 is True because x is 7."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả sơ đồ khối",
+              "en": "Describing a flowchart"
+            },
+            "mau": [
+              "The diamond shows the condition.",
+              "If the condition is True, the program follows the Yes arrow."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lỗi",
+              "en": "Explaining errors"
+            },
+            "mau": [
+              "There is a syntax error because the colon is missing.",
+              "The indentation is wrong, so Python shows an IndentationError."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi đọc lệnh if thành câu “If …, … Otherwise, …”, khi dự đoán giá trị biểu thức lôgic và khi giải thích lỗi thiếu dấu hai chấm, sai thụt lề.",
+          "en": "Students use English when they read if statements as “If …, … Otherwise, …” sentences, predict truth values and explain missing colons and wrong indentation."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Biểu thức lôgic; phép so sánh; and, or, not; câu lệnh if dạng thiếu và đủ; sơ đồ khối; thụt lề; bài toán chẵn lẻ, tiền điện bậc thang, mua cam, năm nhuận.",
+          "en": "Logical expressions; comparison operators; and, or, not; short and full if; flowcharts; indentation; even/odd, tiered electricity bills, buying oranges, leap years."
+        },
+        "communication": {
+          "vi": "Đọc lệnh if, dự đoán giá trị lôgic, mô tả sơ đồ khối, giải thích lỗi.",
+          "en": "Read if statements, predict truth values, describe flowcharts, explain errors."
+        },
+        "cognition": {
+          "vi": "Lập điều kiện cho bài toán thực tế; chọn dữ liệu kiểm thử đủ các nhánh.",
+          "en": "Write conditions for real problems; choose test data for every branch."
+        },
+        "culture": {
+          "vi": "Tính tiền điện bậc thang, tiết kiệm điện; dùng AI có trách nhiệm.",
+          "en": "Calculate tiered electricity bills, save electricity; use AI responsibly."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A logical expression has a Boolean value: True or False. Comparison operators: == != > < >= <=.",
+          "Logical operators: and (True only if both are True), or (True if at least one is True), not (reverses the value).",
+          "A conditional statement chooses what to do based on a condition. Short form: if condition: block. Full form: if condition: block1 else: block2.",
+          "In Python, put a colon after the condition and indent the block under if and else.",
+          "Test your program with data for every branch."
+        ],
+        "viDu": {
+          "de": "Check whether a year is a leap year.",
+          "buoc": [
+            "Step 1 – y = int(input(\"Year: \"))",
+            "Step 2 – Condition: (y % 4 == 0 and y % 100 != 0) or y % 400 == 0",
+            "Step 3 – if the condition is True: print(\"Leap year\") else: print(\"Not a leap year\"). Test: 2024 → Leap year; 1900 → Not a leap year; 2000 → Leap year."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "What is the value of (5 > 3) and (2 > 4)?",
+            "chon": [
+              "True",
+              "False",
+              "5",
+              "Error"
+            ],
+            "dung": 1,
+            "dap": "B. False."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "condition",
+                "điều kiện"
+              ],
+              [
+                "indent",
+                "thụt lề"
+              ],
+              [
+                "flowchart",
+                "sơ đồ khối"
+              ],
+              [
+                "otherwise",
+                "nếu không thì"
+              ]
+            ],
+            "dap": "1 – điều kiện; 2 – thụt lề; 3 – sơ đồ khối; 4 – nếu không thì."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "In Python, = is used to compare two values.",
+                "dung": false
+              },
+              {
+                "en": "not (3 > 5) is True.",
+                "dung": true
+              },
+              {
+                "en": "A colon is needed after the condition of if.",
+                "dung": true
+              },
+              {
+                "en": "2100 is a leap year.",
+                "dung": false
+              }
+            ],
+            "dap": "F – T – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: if n % 2 ______ 0: print(\"Even\") ______: print(\"Odd\")",
+            "dap": "==; else."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "What test data would you use for the even/odd program? Explain in English.",
+            "dap": "Example: I would test an even number like 8 and an odd number like 7, so both branches run. I would also test 0."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 19 (Câu lệnh rẽ nhánh if)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Viết và tính đúng biểu thức lôgic với phép so sánh, and, or, not.",
+            "en": "Writes and evaluates logical expressions with comparisons, and, or, not."
+          },
+          {
+            "vi": "Viết đúng câu lệnh if dạng thiếu, dạng đủ (dấu hai chấm, thụt lề).",
+            "en": "Writes short and full if statements correctly (colon, indentation)."
+          },
+          {
+            "vi": "Giải được bài toán chẵn lẻ, tiền điện, năm nhuận bằng Python.",
+            "en": "Solves even/odd, electricity-bill and leap-year problems in Python."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: condition, logical expression, Boolean, indent, otherwise.",
+            "en": "Uses the key words correctly: condition, logical expression, Boolean, indent, otherwise."
+          },
+          {
+            "vi": "Đọc lệnh if thành câu “If …, … Otherwise, …”.",
+            "en": "Reads an if statement as an “If …, … Otherwise, …” sentence."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết biểu thức lôgic kiểm tra x nằm trong đoạn [1; 10].",
+            "en": "Write a logical expression that checks x is in the interval [1; 10]."
+          },
+          {
+            "vi": "Đọc lệnh if của bài chẵn lẻ thành một câu tiếng Anh.",
+            "en": "Read the even/odd if statement as one English sentence."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, “nếu ngày mai trời mưa”",
+          "en": "Warm-up: objectives, key words, crossword, “if it rains tomorrow”"
+        },
+        "slide": [
+          1,
+          6
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; thấy quyết định phụ thuộc điều kiện.",
+          "en": "Know the objectives; meet the key words; see decisions that depend on conditions."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; khởi động; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; warm-up; outline."
+        },
+        "sanPham": {
+          "vi": "Câu “If …, … Otherwise, …” của HS.",
+          "en": "Ss' “If …, … Otherwise, …” sentences."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the warm-up (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; nói câu điều kiện về ngày mai.",
+            "en": "Ss solve the crossword and say conditional sentences about tomorrow.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nói: “If it rains tomorrow, I will …”.",
+            "en": "Ss say: “If it rains tomorrow, I will …”.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 6).",
+            "en": "T shows the outline (slide 6).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: biểu thức lôgic",
+          "en": "New knowledge 1: logical expressions"
+        },
+        "slide": [
+          7,
+          14
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Viết và tính giá trị biểu thức lôgic.",
+          "en": "Write and evaluate logical expressions."
+        },
+        "noiDung": {
+          "vi": "Biểu thức lôgic; biểu thức đơn; phép so sánh; and, or, not; Hoạt động 1; câu hỏi; thử trên web; câu hỏi nhanh 1.",
+          "en": "Logical expressions; simple expressions; comparison operators; and, or, not; Activity 1; question; try it; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Bảng giá trị các biểu thức.",
+          "en": "A table of expression values."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 7–10), giao Hoạt động 1 (slide 11).",
+            "en": "T presents and demonstrates (slides 7–10) and sets Activity 1 (slide 11).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS dự đoán rồi chạy (slide 12–13).",
+            "en": "Ss predict, then run (slides 12–13).",
+            "noi": [
+              [
+                "Predict True or False, then run.",
+                "Dự đoán True hay False rồi chạy."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 14).",
+            "en": "Ss do Quick check 1 (slide 14).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: == để so sánh, = để gán.",
+            "en": "T concludes: == compares, = assigns.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: câu lệnh if",
+          "en": "New knowledge 2: the if statement"
+        },
+        "slide": [
+          15,
+          23
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Vẽ, đọc sơ đồ khối; viết if dạng thiếu, dạng đủ đúng cú pháp.",
+          "en": "Draw and read flowcharts; write short and full if statements correctly."
+        },
+        "noiDung": {
+          "vi": "Sơ đồ khối; hai dạng lệnh rẽ nhánh; if trong Python; làm mẫu; Hoạt động 2; câu hỏi; thử trên web; câu hỏi nhanh 2.",
+          "en": "Flowcharts; two forms; if in Python; demo; Activity 2; question; try it; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Chương trình giá trị tuyệt đối.",
+          "en": "An absolute-value program."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 16–19).",
+            "en": "T presents and demonstrates (slides 16–19).",
+            "noi": [
+              [
+                "Don't forget the colon and the indentation.",
+                "Đừng quên dấu hai chấm và thụt lề."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm Hoạt động 2, câu hỏi (slide 20–21); thử ô web (slide 22).",
+            "en": "Ss do Activity 2 and the question (slides 20–21) and try the cell (slide 22).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 2 (slide 23).",
+            "en": "Ss do Quick check 2 (slide 23).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt hai dạng if.",
+            "en": "T sums up the two forms of if.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: chẵn lẻ và tiền điện",
+          "en": "Hands-on practice: even/odd and the electricity bill"
+        },
+        "slide": [
+          24,
+          29
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết chương trình chẵn lẻ, tính tiền điện bậc thang.",
+          "en": "Write programs for even/odd and a tiered electricity bill."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1: chẵn hay lẻ; nhiệm vụ 2: tiền điện; chạy trên web.",
+          "en": "Task 1: even or odd; Task 2: the electricity bill; run on the web."
+        },
+        "sanPham": {
+          "vi": "Hai chương trình chạy đúng.",
+          "en": "Two programs that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao và làm mẫu (slide 25, 27–28).",
+            "en": "T sets and demonstrates the tasks (slides 25, 27–28).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy, thử đủ các nhánh (slide 26, 29).",
+            "en": "Ss write, run and test every branch (slides 26, 29).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS báo dữ liệu thử và kết quả.",
+            "en": "Ss report their test data and results.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: thử dữ liệu cho mọi nhánh.",
+            "en": "T concludes: test data for every branch.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          30,
+          38
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết biểu thức lôgic; giải bài mua cam, năm nhuận; dùng AI có trách nhiệm.",
+          "en": "Write logical expressions; solve buying oranges and leap years; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–2; chạy đáp án; vận dụng 1–2 và làm mẫu; thử ngay; dùng AI khi học lập trình.",
+          "en": "Exercises 1–2; running answers; Applications 1–2 with demos; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Lời giải bài tập; chương trình vận dụng.",
+          "en": "Exercise solutions; application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 30–31), vận dụng (slide 33, 35).",
+            "en": "T sets the exercises (slides 30–31) and applications (slides 33, 35).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, chạy kiểm tra (slide 32, 37); xem làm mẫu (slide 34, 36).",
+            "en": "Ss solve and run checks (slides 32, 37) and watch the demos (slides 34, 36).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đọc lệnh if thành câu tiếng Anh.",
+            "en": "Ss read their if statements as English sentences.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc dùng AI tạo dữ liệu kiểm thử, không chép lời giải (slide 38).",
+            "en": "T concludes; use AI to suggest test data, not to copy solutions (slide 38).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          39,
+          43
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 19; chuẩn bị Bài 20.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 19; preparing Lesson 20."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 39–41), chiếu tổng kết (slide 42).",
+            "en": "T runs the games (slides 39–41) and shows the summary (slide 42).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 19, dặn chuẩn bị Bài 20 (slide 43).",
+            "en": "T comments, sets Worksheet 19 and asks Ss to prepare Lesson 20 (slide 43).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);
