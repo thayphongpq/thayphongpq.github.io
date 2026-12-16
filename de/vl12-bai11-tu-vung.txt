@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “substance” /ˈsʌbstəns/ mean? · Từ tiếng Anh “substance” nghĩa là gì?
+*A. chất
+B. bảng tính
+C. bình cầu
+D. cái bơm
+Lời giải: substance /ˈsʌbstəns/ = chất.
+
+Câu 2. Which English word means “cảm biến”? · “cảm biến” trong tiếng Anh là từ nào?
+A. constant
+*B. sensor
+C. pressure
+D. flask
+Lời giải: sensor /ˈsensə(r)/ = cảm biến.
+
+Câu 3. What does “container” /kənˈteɪnə(r)/ mean? · Từ tiếng Anh “container” nghĩa là gì?
+*A. bình chứa
+B. trạng thái cuối
+C. khí helium
+D. bề rộng
+Lời giải: container /kənˈteɪnə(r)/ = bình chứa.
+
+Câu 4. Which English word means “đường đẳng nhiệt”? · “đường đẳng nhiệt” trong tiếng Anh là từ nào?
+A. mercury
+*B. isotherm
+C. homework
+D. piston
+Lời giải: isotherm /ˈaɪsəθɜːm/ = đường đẳng nhiệt.
+
+Câu 5. What does “model” /ˈmɒdl/ mean? · Từ tiếng Anh “model” nghĩa là gì?
+*A. mô hình
+B. cứng, không biến dạng
+C. điều kiện tiêu chuẩn
+D. trung gian
+Lời giải: model /ˈmɒdl/ = mô hình.
+
+Câu 6. Which English word means “(thuộc) mol”? · “(thuộc) mol” trong tiếng Anh là từ nào?
+A. atmosphere
+*B. molar
+C. isothermal
+D. rigid
+Lời giải: molar /ˈməʊlə/ = (thuộc) mol.
+
+Câu 7. What does “spreadsheet” /ˈspredʃiːt/ mean? · Từ tiếng Anh “spreadsheet” nghĩa là gì?
+*A. bảng tính
+B. bán kính
+C. trạng thái trung gian
+D. phương trình trạng thái
+Lời giải: spreadsheet /ˈspredʃiːt/ = bảng tính.
+
+Câu 8. Which English word means “phương trình trạng thái”? · “phương trình trạng thái” trong tiếng Anh là từ nào?
+A. sensor
+B. let out
+*C. equation of state
+D. final state
+Lời giải: equation of state /ɪˈkweɪʒn əv steɪt/ = phương trình trạng thái.
+
+Câu 9. What does “kinetic energy” /kɪˈnetɪk ˈenədʒi/ mean? · Từ tiếng Anh “kinetic energy” nghĩa là gì?
+A. tham số
+B. chia sẻ
+*C. động năng
+D. đẳng áp
+Lời giải: kinetic energy /kɪˈnetɪk ˈenədʒi/ = động năng.
+
+Câu 10. Which English word means “trường hợp kiểm thử”? · “trường hợp kiểm thử” trong tiếng Anh là từ nào?
+A. simulation
+B. dented
+*C. test case
+D. equation of state
+Lời giải: test case /test keɪs/ = trường hợp kiểm thử.
+
+Câu 11. What does “nitrogen” /ˈnaɪtrədʒən/ mean? · Từ tiếng Anh “nitrogen” nghĩa là gì?
+*A. khí nitrogen
+B. đẳng tích
+C. mol
+D. thông số trạng thái
+Lời giải: nitrogen /ˈnaɪtrədʒən/ = khí nitrogen.
+
+Câu 12. Which English word means “khí thực”? · “khí thực” trong tiếng Anh là từ nào?
+A. spreadsheet
+*B. real gas
+C. container
+D. sum up
+Lời giải: real gas /rɪəl ɡæs/ = khí thực.

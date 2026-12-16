@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “web” /web/ mean? · Từ tiếng Anh “web” nghĩa là gì?
+A. phát biểu
+*B. trang web, công nghệ web
+C. định dạng
+D. hệ màu
+Lời giải: web /web/ = trang web, công nghệ web.
+
+Câu 2. Which English word means “trung thực”? · “trung thực” trong tiếng Anh là từ nào?
+*A. faithful
+B. RGB
+C. bits per second (bps)
+D. sampling
+Lời giải: faithful /ˈfeɪθfl/ = trung thực.
+
+Câu 3. What does “megabyte (MB)” /ˈmeɡəbaɪt/ mean? · Từ tiếng Anh “megabyte (MB)” nghĩa là gì?
+A. hình ảnh
+*B. mêgabai
+C. Lưu thành (tên/định dạng khác)
+D. lấy mẫu
+Lời giải: megabyte (MB) /ˈmeɡəbaɪt/ = mêgabai.
+
+Câu 4. Which English word means “ảnh xám (thang xám)”? · “ảnh xám (thang xám)” trong tiếng Anh là từ nào?
+A. estimate
+*B. grayscale
+C. sampling period
+D. point
+Lời giải: grayscale /ˈɡreɪskeɪl/ = ảnh xám (thang xám).
+
+Câu 5. What does “prompt” /prɒmpt/ mean? · Từ tiếng Anh “prompt” nghĩa là gì?
+*A. câu lệnh/câu hỏi gửi AI
+B. ảnh bitmap (ảnh điểm)
+C. lựa chọn
+D. tải về
+Lời giải: prompt /prɒmpt/ = câu lệnh/câu hỏi gửi AI.
+
+Câu 6. Which English word means “ghi (âm)”? · “ghi (âm)” trong tiếng Anh là từ nào?
+A. format
+B. scale
+C. lossless
+*D. record
+Lời giải: record /rɪˈkɔːd/ = ghi (âm).
+
+Câu 7. What does “bitmap” /ˈbɪtmæp/ mean? · Từ tiếng Anh “bitmap” nghĩa là gì?
+*A. ảnh bitmap (ảnh điểm)
+B. sóng âm
+C. ghi (âm)
+D. mã hoá
+Lời giải: bitmap /ˈbɪtmæp/ = ảnh bitmap (ảnh điểm).
+
+Câu 8. Which English word means “bước”? · “bước” trong tiếng Anh là từ nào?
+A. equally spaced
+B. LED (light-emitting diode)
+C. Save As
+*D. step
+Lời giải: step /step/ = bước.
+
+Câu 9. What does “yellow” /ˈjeləʊ/ mean? · Từ tiếng Anh “yellow” nghĩa là gì?
+A. phát biểu
+B. so sánh
+*C. màu vàng
+D. bộ nhớ
+Lời giải: yellow /ˈjeləʊ/ = màu vàng.
+
+Câu 10. Which English word means “phần”? · “phần” trong tiếng Anh là từ nào?
+A. Save As
+B. sample
+*C. part
+D. transparent
+Lời giải: part /pɑːt/ = phần.
+
+Câu 11. What does “background” /ˈbækɡraʊnd/ mean? · Từ tiếng Anh “background” nghĩa là gì?
+A. trung thực
+*B. nền
+C. hộp
+D. độ sâu màu
+Lời giải: background /ˈbækɡraʊnd/ = nền.
+
+Câu 12. Which English word means “tín hiệu”? · “tín hiệu” trong tiếng Anh là từ nào?
+*A. signal
+B. option
+C. keyword
+D. digitise
+Lời giải: signal /ˈsɪɡnəl/ = tín hiệu.

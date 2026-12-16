@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “copyright” /ˈkɒpiraɪt/ mean? · Từ tiếng Anh “copyright” nghĩa là gì?
+*A. bản quyền
+B. thay đổi kích thước
+C. ô giữ chỗ
+D. nhúng
+Lời giải: copyright /ˈkɒpiraɪt/ = bản quyền.
+
+Câu 2. Which English word means “bố cục”? · “bố cục” trong tiếng Anh là từ nào?
+*A. layout
+B. copyright
+C. insert
+D. resize
+Lời giải: layout /ˈleɪaʊt/ = bố cục.
+
+Câu 3. What does “placeholder” /ˈpleɪshəʊldə/ mean? · Từ tiếng Anh “placeholder” nghĩa là gì?
+*A. ô giữ chỗ
+B. bố cục
+C. nhúng
+D. chèn
+Lời giải: placeholder /ˈpleɪshəʊldə/ = ô giữ chỗ.
+
+Câu 4. Which English word means “chèn”? · “chèn” trong tiếng Anh là từ nào?
+A. copyright
+*B. insert
+C. resize
+D. layout
+Lời giải: insert /ɪnˈsɜːt/ = chèn.
+
+Câu 5. What does “section” /ˈsekʃn/ mean? · Từ tiếng Anh “section” nghĩa là gì?
+*A. phần, khối
+B. nhúng
+C. bố cục
+D. ô giữ chỗ
+Lời giải: section /ˈsekʃn/ = phần, khối.
+
+Câu 6. Which English word means “nhúng”? · “nhúng” trong tiếng Anh là từ nào?
+*A. embed
+B. duplicate
+C. copyright
+D. layout
+Lời giải: embed /ɪmˈbed/ = nhúng.
+
+Câu 7. What does “resize” /ˌriːˈsaɪz/ mean? · Từ tiếng Anh “resize” nghĩa là gì?
+A. ô giữ chỗ
+B. chèn
+C. phần, khối
+*D. thay đổi kích thước
+Lời giải: resize /ˌriːˈsaɪz/ = thay đổi kích thước.
+
+Câu 8. Which English word means “nhân bản”? · “nhân bản” trong tiếng Anh là từ nào?
+A. insert
+*B. duplicate
+C. placeholder
+D. section
+Lời giải: duplicate /ˈdjuːplɪkeɪt/ = nhân bản.

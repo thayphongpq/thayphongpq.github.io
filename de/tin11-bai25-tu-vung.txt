@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “rotate” /rəʊˈteɪt/ mean? · Từ tiếng Anh “rotate” nghĩa là gì?
+A. cắt (ảnh)
+B. xuất ra (tệp)
+*C. xoay
+D. đổi kích thước theo tỉ lệ
+Lời giải: rotate /rəʊˈteɪt/ = xoay.
+
+Câu 2. Which English word means “phóng to”? · “phóng to” trong tiếng Anh là từ nào?
+A. layer
+*B. zoom in
+C. rotate
+D. scale
+Lời giải: zoom in /zuːm ɪn/ = phóng to.
+
+Câu 3. What does “crop” /krɒp/ mean? · Từ tiếng Anh “crop” nghĩa là gì?
+A. điểm ảnh
+B. xoay
+*C. cắt (ảnh)
+D. độ phân giải
+Lời giải: crop /krɒp/ = cắt (ảnh).
+
+Câu 4. Which English word means “độ phân giải”? · “độ phân giải” trong tiếng Anh là từ nào?
+*A. resolution
+B. zoom in
+C. scale
+D. crop
+Lời giải: resolution /ˌrezəˈluːʃn/ = độ phân giải.
+
+Câu 5. What does “layer” /ˈleɪə(r)/ mean? · Từ tiếng Anh “layer” nghĩa là gì?
+A. điểm ảnh
+B. phóng to
+C. cắt (ảnh)
+*D. lớp (ảnh)
+Lời giải: layer /ˈleɪə(r)/ = lớp (ảnh).
+
+Câu 6. Which English word means “điểm ảnh”? · “điểm ảnh” trong tiếng Anh là từ nào?
+A. resolution
+*B. pixel
+C. rotate
+D. layer
+Lời giải: pixel /ˈpɪksl/ = điểm ảnh.
+
+Câu 7. What does “scale” /skeɪl/ mean? · Từ tiếng Anh “scale” nghĩa là gì?
+A. lớp (ảnh)
+B. xoay
+*C. đổi kích thước theo tỉ lệ
+D. cắt (ảnh)
+Lời giải: scale /skeɪl/ = đổi kích thước theo tỉ lệ.
+
+Câu 8. Which English word means “xuất ra (tệp)”? · “xuất ra (tệp)” trong tiếng Anh là từ nào?
+*A. export
+B. rotate
+C. pixel
+D. layer
+Lời giải: export /ɪkˈspɔːt/ = xuất ra (tệp).

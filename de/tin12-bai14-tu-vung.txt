@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “indent” /ɪnˈdent/ mean? · Từ tiếng Anh “indent” nghĩa là gì?
+A. kế thừa
+B. mức ưu tiên
+*C. thụt lề
+D. chữ nghiêng
+Lời giải: indent /ɪnˈdent/ = thụt lề.
+
+Câu 2. Which English word means “mức ưu tiên”? · “mức ưu tiên” trong tiếng Anh là từ nào?
+A. serif
+B. italic
+C. weight
+*D. priority
+Lời giải: priority /praɪˈɒrəti/ = mức ưu tiên.
+
+Câu 3. What does “italic” /ɪˈtælɪk/ mean? · Từ tiếng Anh “italic” nghĩa là gì?
+*A. chữ nghiêng
+B. họ phông chữ
+C. căn lề
+D. mức ưu tiên
+Lời giải: italic /ɪˈtælɪk/ = chữ nghiêng.
+
+Câu 4. Which English word means “độ đậm”? · “độ đậm” trong tiếng Anh là từ nào?
+*A. weight
+B. font family
+C. align
+D. italic
+Lời giải: weight /weɪt/ = độ đậm.
+
+Câu 5. What does “inherit” /ɪnˈherɪt/ mean? · Từ tiếng Anh “inherit” nghĩa là gì?
+A. mức ưu tiên
+B. chân chữ (phông có chân)
+C. thụt lề
+*D. kế thừa
+Lời giải: inherit /ɪnˈherɪt/ = kế thừa.
+
+Câu 6. Which English word means “căn lề”? · “căn lề” trong tiếng Anh là từ nào?
+A. italic
+*B. align
+C. font family
+D. indent
+Lời giải: align /əˈlaɪn/ = căn lề.
+
+Câu 7. What does “serif” /ˈserɪf/ mean? · Từ tiếng Anh “serif” nghĩa là gì?
+*A. chân chữ (phông có chân)
+B. căn lề
+C. họ phông chữ
+D. chữ nghiêng
+Lời giải: serif /ˈserɪf/ = chân chữ (phông có chân).
+
+Câu 8. Which English word means “họ phông chữ”? · “họ phông chữ” trong tiếng Anh là từ nào?
+A. priority
+B. serif
+C. inherit
+*D. font family
+Lời giải: font family /fɒnt ˈfæməli/ = họ phông chữ.

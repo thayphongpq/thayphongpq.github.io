@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “data” /ˈdeɪtə/ (UK) · /ˈdætə/ (US) mean? · Từ tiếng Anh “data” nghĩa là gì?
+*A. dữ liệu
+B. công tơ điện tử
+C. khoa học dữ liệu
+D. truy xuất
+Lời giải: data /ˈdeɪtə/ (UK) · /ˈdætə/ (US) = dữ liệu.
+
+Câu 2. Which English word means “cập nhật”? · “cập nhật” trong tiếng Anh là từ nào?
+A. sort
+B. data
+C. retrieve
+*D. update
+Lời giải: update /ˌʌpˈdeɪt/ = cập nhật.
+
+Câu 3. What does “sort” /sɔːt/ mean? · Từ tiếng Anh “sort” nghĩa là gì?
+A. cập nhật
+*B. sắp xếp
+C. mã vạch
+D. khoa học dữ liệu
+Lời giải: sort /sɔːt/ = sắp xếp.
+
+Câu 4. Which English word means “khoa học dữ liệu”? · “khoa học dữ liệu” trong tiếng Anh là từ nào?
+A. smart meter
+B. sort
+*C. data science
+D. retrieve
+Lời giải: data science /ˈdeɪtə ˈsaɪəns/ = khoa học dữ liệu.
+
+Câu 5. What does “smart meter” /smɑːt ˈmiːtə(r)/ mean? · Từ tiếng Anh “smart meter” nghĩa là gì?
+*A. công tơ điện tử
+B. dữ liệu
+C. mã vạch
+D. lưu trữ
+Lời giải: smart meter /smɑːt ˈmiːtə(r)/ = công tơ điện tử.
+
+Câu 6. Which English word means “truy xuất”? · “truy xuất” trong tiếng Anh là từ nào?
+A. data science
+B. data
+C. store
+*D. retrieve
+Lời giải: retrieve /rɪˈtriːv/ = truy xuất.
+
+Câu 7. What does “barcode” /ˈbɑːkəʊd/ mean? · Từ tiếng Anh “barcode” nghĩa là gì?
+A. lưu trữ
+B. sắp xếp
+*C. mã vạch
+D. cập nhật
+Lời giải: barcode /ˈbɑːkəʊd/ = mã vạch.
+
+Câu 8. Which English word means “lưu trữ”? · “lưu trữ” trong tiếng Anh là từ nào?
+A. retrieve
+B. data science
+*C. store
+D. smart meter
+Lời giải: store /stɔː(r)/ = lưu trữ.

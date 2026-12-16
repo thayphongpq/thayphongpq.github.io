@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “MAC address” /ˈmæk əˌdres/ mean? · Từ tiếng Anh “MAC address” nghĩa là gì?
+A. điểm truy cập không dây
+B. cổng
+*C. địa chỉ MAC
+D. bộ chuyển mạch
+Lời giải: MAC address /ˈmæk əˌdres/ = địa chỉ MAC.
+
+Câu 2. Which English word means “bộ chia”? · “bộ chia” trong tiếng Anh là từ nào?
+A. access point
+B. port
+*C. hub
+D. wireless
+Lời giải: hub /hʌb/ = bộ chia.
+
+Câu 3. What does “access point” /ˈækses ˌpɔɪnt/ mean? · Từ tiếng Anh “access point” nghĩa là gì?
+A. bộ điều chế – giải điều chế
+B. bộ định tuyến
+C. bộ chia
+*D. điểm truy cập không dây
+Lời giải: access point /ˈækses ˌpɔɪnt/ = điểm truy cập không dây.
+
+Câu 4. Which English word means “cổng”? · “cổng” trong tiếng Anh là từ nào?
+A. wireless
+*B. port
+C. access point
+D. switch
+Lời giải: port /pɔːt/ = cổng.
+
+Câu 5. What does “modem” /ˈməʊdem/ mean? · Từ tiếng Anh “modem” nghĩa là gì?
+*A. bộ điều chế – giải điều chế
+B. điểm truy cập không dây
+C. không dây
+D. bộ định tuyến
+Lời giải: modem /ˈməʊdem/ = bộ điều chế – giải điều chế.
+
+Câu 6. Which English word means “bộ định tuyến”? · “bộ định tuyến” trong tiếng Anh là từ nào?
+A. MAC address
+B. port
+*C. router
+D. switch
+Lời giải: router /ˈruːtə/ = bộ định tuyến.
+
+Câu 7. What does “switch” /swɪtʃ/ mean? · Từ tiếng Anh “switch” nghĩa là gì?
+A. bộ chia
+B. cổng
+*C. bộ chuyển mạch
+D. địa chỉ MAC
+Lời giải: switch /swɪtʃ/ = bộ chuyển mạch.
+
+Câu 8. Which English word means “không dây”? · “không dây” trong tiếng Anh là từ nào?
+A. switch
+B. MAC address
+C. access point
+*D. wireless
+Lời giải: wireless /ˈwaɪələs/ = không dây.

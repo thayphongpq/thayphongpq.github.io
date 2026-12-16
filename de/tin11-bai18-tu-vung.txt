@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “redundancy” /rɪˈdʌndənsi/ mean? · Từ tiếng Anh “redundancy” nghĩa là gì?
+*A. sự dư thừa
+B. kiểu dữ liệu
+C. tự động tăng
+D. tham chiếu
+Lời giải: redundancy /rɪˈdʌndənsi/ = sự dư thừa.
+
+Câu 2. Which English word means “khoá chính”? · “khoá chính” trong tiếng Anh là từ nào?
+A. foreign key
+B. redundancy
+C. reference
+*D. primary key
+Lời giải: primary key /ˈpraɪməri kiː/ = khoá chính.
+
+Câu 3. What does “foreign key” /ˈfɒrən kiː/ mean? · Từ tiếng Anh “foreign key” nghĩa là gì?
+A. khoá chính
+*B. khoá ngoài
+C. duy nhất, cấm trùng lặp
+D. tự động tăng
+Lời giải: foreign key /ˈfɒrən kiː/ = khoá ngoài.
+
+Câu 4. Which English word means “tự động tăng”? · “tự động tăng” trong tiếng Anh là từ nào?
+A. data type
+B. foreign key
+*C. auto-increment
+D. reference
+Lời giải: auto-increment /ˌɔːtəʊ ˈɪŋkrəmənt/ = tự động tăng.
+
+Câu 5. What does “data type” /ˈdeɪtə taɪp/ mean? · Từ tiếng Anh “data type” nghĩa là gì?
+*A. kiểu dữ liệu
+B. sự dư thừa
+C. duy nhất, cấm trùng lặp
+D. nhất quán
+Lời giải: data type /ˈdeɪtə taɪp/ = kiểu dữ liệu.
+
+Câu 6. Which English word means “tham chiếu”? · “tham chiếu” trong tiếng Anh là từ nào?
+A. auto-increment
+B. redundancy
+C. consistent
+*D. reference
+Lời giải: reference /ˈrefrəns/ = tham chiếu.
+
+Câu 7. What does “unique” /juˈniːk/ mean? · Từ tiếng Anh “unique” nghĩa là gì?
+A. nhất quán
+B. khoá ngoài
+*C. duy nhất, cấm trùng lặp
+D. khoá chính
+Lời giải: unique /juˈniːk/ = duy nhất, cấm trùng lặp.
+
+Câu 8. Which English word means “nhất quán”? · “nhất quán” trong tiếng Anh là từ nào?
+A. reference
+B. auto-increment
+*C. consistent
+D. data type
+Lời giải: consistent /kənˈsɪstənt/ = nhất quán.

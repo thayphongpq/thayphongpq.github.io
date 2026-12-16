@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “number of repetitions” /ˈnʌmbə(r) əv ˌrepəˈtɪʃnz/ mean? · Từ tiếng Anh “number of repetitions” nghĩa là gì?
+*A. số lần lặp
+B. từ khóa
+C. nhàm chán
+D. tổng
+Lời giải: number of repetitions /ˈnʌmbə(r) əv ˌrepəˈtɪʃnz/ = số lần lặp.
+
+Câu 2. Which English word means “số tự nhiên”? · “số tự nhiên” trong tiếng Anh là từ nào?
+A. repetition
+B. start
+*C. natural number
+D. block of statements
+Lời giải: natural number /ˈnætʃrəl ˈnʌmbə(r)/ = số tự nhiên.
+
+Câu 3. What does “check” /tʃek/ mean? · Từ tiếng Anh “check” nghĩa là gì?
+*A. kiểm tra
+B. bàn phím
+C. vùng giá trị
+D. thực hiện
+Lời giải: check /tʃek/ = kiểm tra.
+
+Câu 4. Which English word means “thụt lề”? · “thụt lề” trong tiếng Anh là từ nào?
+A. given
+B. count
+C. natural number
+*D. indent
+Lời giải: indent /ɪnˈdent/ = thụt lề.
+
+Câu 5. What does “boring” /ˈbɔːrɪŋ/ mean? · Từ tiếng Anh “boring” nghĩa là gì?
+*A. nhàm chán
+B. kiểm tra
+C. biết trước
+D. thực hiện
+Lời giải: boring /ˈbɔːrɪŋ/ = nhàm chán.
+
+Câu 6. Which English word means “nhân”? · “nhân” trong tiếng Anh là từ nào?
+A. power
+B. block of statements
+C. remainder
+*D. multiply
+Lời giải: multiply /ˈmʌltɪplaɪ/ = nhân.
+
+Câu 7. What does “keyboard” /ˈkiːbɔːd/ mean? · Từ tiếng Anh “keyboard” nghĩa là gì?
+*A. bàn phím
+B. số dư
+C. dạng
+D. kiểm tra
+Lời giải: keyboard /ˈkiːbɔːd/ = bàn phím.
+
+Câu 8. Which English word means “đếm”? · “đếm” trong tiếng Anh là từ nào?
+A. counter
+B. proper divisor
+C. condition
+*D. count
+Lời giải: count /kaʊnt/ = đếm.
+
+Câu 9. What does “proper divisor” /ˈprɒpə(r) dɪˈvaɪzə(r)/ mean? · Từ tiếng Anh “proper divisor” nghĩa là gì?
+A. may mắn
+B. thụt lề
+C. nhập
+*D. ước số thực sự
+Lời giải: proper divisor /ˈprɒpə(r) dɪˈvaɪzə(r)/ = ước số thực sự.
+
+Câu 10. Which English word means “thân vòng lặp”? · “thân vòng lặp” trong tiếng Anh là từ nào?
+*A. loop body
+B. row
+C. product
+D. check
+Lời giải: loop body /luːp ˈbɒdi/ = thân vòng lặp.
+
+Câu 11. What does “box” /bɒks/ mean? · Từ tiếng Anh “box” nghĩa là gì?
+A. dừng (giá trị cuối, không lấy)
+B. dấu hai chấm
+C. điểm
+*D. hộp
+Lời giải: box /bɒks/ = hộp.
+
+Câu 12. Which English word means “thực hành”? · “thực hành” trong tiếng Anh là từ nào?
+A. double
+B. hint
+*C. practice
+D. multiple
+Lời giải: practice /ˈpræktɪs/ = thực hành.

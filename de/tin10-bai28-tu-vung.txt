@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “global variable” /ˈɡləʊbl ˈveəriəbl/ mean? · Từ tiếng Anh “global variable” nghĩa là gì?
+A. biến
+*B. biến toàn cục
+C. từ khóa
+D. trích ra
+Lời giải: global variable /ˈɡləʊbl ˈveəriəbl/ = biến toàn cục.
+
+Câu 2. Which English word means “dương”? · “dương” trong tiếng Anh là từ nào?
+*A. positive
+B. outside
+C. negative
+D. element
+Lời giải: positive /ˈpɒzətɪv/ = dương.
+
+Câu 3. What does “prime number” /praɪm ˈnʌmbə(r)/ mean? · Từ tiếng Anh “prime number” nghĩa là gì?
+A. đánh vần
+B. gợi ý
+*C. số nguyên tố
+D. thuộc về
+Lời giải: prime number /praɪm ˈnʌmbə(r)/ = số nguyên tố.
+
+Câu 4. Which English word means “sai”? · “sai” trong tiếng Anh là từ nào?
+A. affect
+*B. false
+C. input data
+D. variable
+Lời giải: false /fɔːls/ = sai.
+
+Câu 5. What does “task” /tɑːsk/ mean? · Từ tiếng Anh “task” nghĩa là gì?
+*A. nhiệm vụ
+B. phần tử
+C. chỉ số chẵn
+D. từ khoá global
+Lời giải: task /tɑːsk/ = nhiệm vụ.
+
+Câu 6. Which English word means “phạm vi”? · “phạm vi” trong tiếng Anh là từ nào?
+A. positive
+B. greater than or equal to
+*C. scope
+D. global
+Lời giải: scope /skəʊp/ = phạm vi.
+
+Câu 7. What does “integer” /ˈɪntɪdʒə(r)/ mean? · Từ tiếng Anh “integer” nghĩa là gì?
+A. điểm
+B. bội chung nhỏ nhất
+*C. số nguyên
+D. sai
+Lời giải: integer /ˈɪntɪdʒə(r)/ = số nguyên.
+
+Câu 8. Which English word means “bội chung nhỏ nhất”? · “bội chung nhỏ nhất” trong tiếng Anh là từ nào?
+*A. least common multiple (LCM)
+B. capital letter
+C. greater than or equal to
+D. team
+Lời giải: least common multiple (LCM) /liːst ˈkɒmən ˈmʌltɪpl/ = bội chung nhỏ nhất.
+
+Câu 9. What does “odd index” /ɒd ˈɪndeks/ mean? · Từ tiếng Anh “odd index” nghĩa là gì?
+*A. chỉ số lẻ
+B. phạm vi
+C. âm
+D. số nguyên
+Lời giải: odd index /ɒd ˈɪndeks/ = chỉ số lẻ.
+
+Câu 10. Which English word means “gán”? · “gán” trong tiếng Anh là từ nào?
+A. scope
+*B. assign
+C. first character
+D. belong to
+Lời giải: assign /əˈsaɪn/ = gán.
+
+Câu 11. What does “in order” /ɪn ˈɔːdə(r)/ mean? · Từ tiếng Anh “in order” nghĩa là gì?
+A. số nguyên tố
+*B. lần lượt
+C. chương trình chính
+D. bên ngoài
+Lời giải: in order /ɪn ˈɔːdə(r)/ = lần lượt.
+
+Câu 12. Which English word means “điểm”? · “điểm” trong tiếng Anh là từ nào?
+A. assign
+*B. point
+C. false
+D. first character
+Lời giải: point /pɔɪnt/ = điểm.

@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “area” /ˈeəriə/ mean? · Từ tiếng Anh “area” nghĩa là gì?
+A. màn hình
+B. người dùng
+C. làm tròn
+*D. diện tích
+Lời giải: area /ˈeəriə/ = diện tích.
+
+Câu 2. Which English word means “tư duy phản biện”? · “tư duy phản biện” trong tiếng Anh là từ nào?
+A. user
+B. age
+C. remainder
+*D. critical thinking
+Lời giải: critical thinking /ˈkrɪtɪkl ˈθɪŋkɪŋ/ = tư duy phản biện.
+
+Câu 3. What does “equal to” /ˈiːkwəl tuː/ mean? · Từ tiếng Anh “equal to” nghĩa là gì?
+A. tổng
+*B. bằng (==)
+C. thông báo lỗi
+D. hệ cơ số 10
+Lời giải: equal to /ˈiːkwəl tuː/ = bằng (==).
+
+Câu 4. Which English word means “kiểu; gõ phím”? · “kiểu; gõ phím” trong tiếng Anh là từ nào?
+A. spell
+B. return
+*C. type
+D. row
+Lời giải: type /taɪp/ = kiểu; gõ phím.
+
+Câu 5. What does “separate” /ˈsepəreɪt/ mean? · Từ tiếng Anh “separate” nghĩa là gì?
+A. hàng ngang
+B. đổi kiểu ngay sau khi nhập
+*C. ngăn cách
+D. dấu nháy
+Lời giải: separate /ˈsepəreɪt/ = ngăn cách.
+
+Câu 6. Which English word means “chia lấy phần nguyên (//)”? · “chia lấy phần nguyên (//)” trong tiếng Anh là từ nào?
+A. ValueError
+B. statement
+C. data type
+*D. integer division
+Lời giải: integer division /ˈɪntɪdʒə(r) dɪˈvɪʒn/ = chia lấy phần nguyên (//).
+
+Câu 7. What does “homework” /ˈhəʊmwɜːk/ mean? · Từ tiếng Anh “homework” nghĩa là gì?
+A. xâu kí tự
+B. phiếu ra về
+*C. bài tập về nhà
+D. họ tên
+Lời giải: homework /ˈhəʊmwɜːk/ = bài tập về nhà.
+
+Câu 8. Which English word means “phép so sánh”? · “phép so sánh” trong tiếng Anh là từ nào?
+*A. comparison
+B. calculate
+C. spell
+D. comma
+Lời giải: comparison /kəmˈpærɪsn/ = phép so sánh.
+
+Câu 9. What does “true” /truː/ mean? · Từ tiếng Anh “true” nghĩa là gì?
+*A. đúng
+B. trình độ, cấp độ
+C. thiết bị vào chuẩn
+D. bài tập về nhà
+Lời giải: true /truː/ = đúng.
+
+Câu 10. Which English word means “số dư (%)”? · “số dư (%)” trong tiếng Anh là từ nào?
+A. keyword
+*B. remainder
+C. dot
+D. false
+Lời giải: remainder /rɪˈmeɪndə(r)/ = số dư (%).
+
+Câu 11. What does “full name” /fʊl neɪm/ mean? · Từ tiếng Anh “full name” nghĩa là gì?
+A. dán
+B. chuyển đổi
+C. công thức
+*D. họ tên
+Lời giải: full name /fʊl neɪm/ = họ tên.
+
+Câu 12. Which English word means “giá trị viết không hợp lệ”? · “giá trị viết không hợp lệ” trong tiếng Anh là từ nào?
+A. keyboard
+*B. invalid literal
+C. one by one
+D. personal data
+Lời giải: invalid literal /ɪnˈvælɪd ˈlɪtərəl/ = giá trị viết không hợp lệ.

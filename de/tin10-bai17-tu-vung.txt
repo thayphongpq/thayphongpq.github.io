@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “candidate number” /ˈkændɪdət ˈnʌmbə(r)/ mean? · Từ tiếng Anh “candidate number” nghĩa là gì?
+A. số dư
+B. hằng đẳng thức
+*C. số báo danh
+D. dấu ngoặc
+Lời giải: candidate number /ˈkændɪdət ˈnʌmbə(r)/ = số báo danh.
+
+Câu 2. Which English word means “gán đồng thời”? · “gán đồng thời” trong tiếng Anh là từ nào?
+A. swap
+*B. simultaneous assignment
+C. empty string
+D. operator
+Lời giải: simultaneous assignment /ˌsɪmlˈteɪniəs əˈsaɪnmənt/ = gán đồng thời.
+
+Câu 3. What does “wrong” /rɒŋ/ mean? · Từ tiếng Anh “wrong” nghĩa là gì?
+A. từ phải sang trái
+B. câu lệnh/câu hỏi gửi AI
+C. hoán đổi
+*D. sai
+Lời giải: wrong /rɒŋ/ = sai.
+
+Câu 4. Which English word means “bán kính”? · “bán kính” trong tiếng Anh là từ nào?
+*A. radius
+B. wrong
+C. valid
+D. row
+Lời giải: radius /ˈreɪdiəs/ = bán kính.
+
+Câu 5. What does “team” /tiːm/ mean? · Từ tiếng Anh “team” nghĩa là gì?
+A. so sánh
+B. thông báo lỗi
+C. dấu bằng
+*D. đội
+Lời giải: team /tiːm/ = đội.
+
+Câu 6. Which English word means “dấu gạch dưới”? · “dấu gạch dưới” trong tiếng Anh là từ nào?
+A. statement
+*B. underscore
+C. from right to left
+D. hour
+Lời giải: underscore /ˌʌndəˈskɔː(r)/ = dấu gạch dưới.
+
+Câu 7. What does “memory location” /ˈmeməri ləʊˈkeɪʃn/ mean? · Từ tiếng Anh “memory location” nghĩa là gì?
+*A. vùng nhớ
+B. khai báo
+C. dấu bằng
+D. gợi ý
+Lời giải: memory location /ˈmeməri ləʊˈkeɪʃn/ = vùng nhớ.
+
+Câu 8. Which English word means “câu lệnh/câu hỏi gửi AI”? · “câu lệnh/câu hỏi gửi AI” trong tiếng Anh là từ nào?
+A. identity
+*B. prompt
+C. score
+D. spell
+Lời giải: prompt /prɒmpt/ = câu lệnh/câu hỏi gửi AI.
+
+Câu 9. What does “day” /deɪ/ mean? · Từ tiếng Anh “day” nghĩa là gì?
+A. lệnh gán
+B. bán kính
+*C. ngày
+D. đồng thời, cùng lúc
+Lời giải: day /deɪ/ = ngày.
+
+Câu 10. Which English word means “hoán đổi”? · “hoán đổi” trong tiếng Anh là từ nào?
+*A. swap
+B. hour
+C. identity
+D. identifier
+Lời giải: swap /swɒp/ = hoán đổi.
+
+Câu 11. What does “convert” /kənˈvɜːt/ mean? · Từ tiếng Anh “convert” nghĩa là gì?
+A. khai báo
+B. số dư
+C. gán đồng thời
+*D. đổi, chuyển đổi
+Lời giải: convert /kənˈvɜːt/ = đổi, chuyển đổi.
+
+Câu 12. Which English word means “phép toán”? · “phép toán” trong tiếng Anh là từ nào?
+A. value
+*B. operation
+C. candidate number
+D. suggest
+Lời giải: operation /ˌɒpəˈreɪʃn/ = phép toán.

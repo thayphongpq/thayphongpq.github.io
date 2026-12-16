@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “browser” /ˈbraʊzə/ mean? · Từ tiếng Anh “browser” nghĩa là gì?
+A. thẻ
+B. gốc
+*C. trình duyệt
+D. ngôn ngữ đánh dấu
+Lời giải: browser /ˈbraʊzə/ = trình duyệt.
+
+Câu 2. Which English word means “phần tử”? · “phần tử” trong tiếng Anh là từ nào?
+A. tag
+B. root
+*C. element
+D. source code
+Lời giải: element /ˈelɪmənt/ = phần tử.
+
+Câu 3. What does “tag” /tæɡ/ mean? · Từ tiếng Anh “tag” nghĩa là gì?
+A. lồng nhau
+B. thuộc tính
+C. phần tử
+*D. thẻ
+Lời giải: tag /tæɡ/ = thẻ.
+
+Câu 4. Which English word means “gốc”? · “gốc” trong tiếng Anh là từ nào?
+A. source code
+*B. root
+C. tag
+D. markup language
+Lời giải: root /ruːt/ = gốc.
+
+Câu 5. What does “nested” /ˈnestɪd/ mean? · Từ tiếng Anh “nested” nghĩa là gì?
+*A. lồng nhau
+B. thẻ
+C. mã nguồn
+D. thuộc tính
+Lời giải: nested /ˈnestɪd/ = lồng nhau.
+
+Câu 6. Which English word means “thuộc tính”? · “thuộc tính” trong tiếng Anh là từ nào?
+A. browser
+B. root
+*C. attribute
+D. markup language
+Lời giải: attribute /ˈætrɪbjuːt/ = thuộc tính.
+
+Câu 7. What does “markup language” /ˈmɑːkʌp ˌlæŋɡwɪdʒ/ mean? · Từ tiếng Anh “markup language” nghĩa là gì?
+A. phần tử
+B. gốc
+*C. ngôn ngữ đánh dấu
+D. trình duyệt
+Lời giải: markup language /ˈmɑːkʌp ˌlæŋɡwɪdʒ/ = ngôn ngữ đánh dấu.
+
+Câu 8. Which English word means “mã nguồn”? · “mã nguồn” trong tiếng Anh là từ nào?
+A. markup language
+B. browser
+C. tag
+*D. source code
+Lời giải: source code /ˈsɔːs ˌkəʊd/ = mã nguồn.

@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “redundancy” /rɪˈdʌndənsi/ mean? · Từ tiếng Anh “redundancy” nghĩa là gì?
+*A. sự dư thừa
+B. tính bảo mật, an toàn
+C. bản sao lưu
+D. tính toàn vẹn
+Lời giải: redundancy /rɪˈdʌndənsi/ = sự dư thừa.
+
+Câu 2. Which English word means “sự không nhất quán”? · “sự không nhất quán” trong tiếng Anh là từ nào?
+A. consistency
+B. redundancy
+C. integrity
+*D. inconsistency
+Lời giải: inconsistency /ˌɪnkənˈsɪstənsi/ = sự không nhất quán.
+
+Câu 3. What does “consistency” /kənˈsɪstənsi/ mean? · Từ tiếng Anh “consistency” nghĩa là gì?
+A. sự không nhất quán
+*B. tính nhất quán
+C. tính độc lập
+D. bản sao lưu
+Lời giải: consistency /kənˈsɪstənsi/ = tính nhất quán.
+
+Câu 4. Which English word means “bản sao lưu”? · “bản sao lưu” trong tiếng Anh là từ nào?
+A. security
+B. consistency
+*C. backup
+D. integrity
+Lời giải: backup /ˈbækʌp/ = bản sao lưu.
+
+Câu 5. What does “security” /sɪˈkjʊərəti/ mean? · Từ tiếng Anh “security” nghĩa là gì?
+*A. tính bảo mật, an toàn
+B. sự dư thừa
+C. tính độc lập
+D. cơ sở dữ liệu (CSDL)
+Lời giải: security /sɪˈkjʊərəti/ = tính bảo mật, an toàn.
+
+Câu 6. Which English word means “tính toàn vẹn”? · “tính toàn vẹn” trong tiếng Anh là từ nào?
+A. backup
+B. redundancy
+C. database
+*D. integrity
+Lời giải: integrity /ɪnˈteɡrəti/ = tính toàn vẹn.
+
+Câu 7. What does “independence” /ˌɪndɪˈpendəns/ mean? · Từ tiếng Anh “independence” nghĩa là gì?
+A. cơ sở dữ liệu (CSDL)
+B. tính nhất quán
+*C. tính độc lập
+D. sự không nhất quán
+Lời giải: independence /ˌɪndɪˈpendəns/ = tính độc lập.
+
+Câu 8. Which English word means “cơ sở dữ liệu (CSDL)”? · “cơ sở dữ liệu (CSDL)” trong tiếng Anh là từ nào?
+A. integrity
+B. backup
+*C. database
+D. security
+Lời giải: database /ˈdeɪtəbeɪs/ = cơ sở dữ liệu (CSDL).

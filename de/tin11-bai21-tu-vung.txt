@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “update” /ʌpˈdeɪt/ mean? · Từ tiếng Anh “update” nghĩa là gì?
+A. chèn, thêm
+B. giảm dần
+*C. cập nhật, sửa
+D. tăng dần
+Lời giải: update /ʌpˈdeɪt/ = cập nhật, sửa.
+
+Câu 2. Which English word means “lọc”? · “lọc” trong tiếng Anh là từ nào?
+A. pattern
+*B. filter
+C. update
+D. ascending
+Lời giải: filter /ˈfɪltə/ = lọc.
+
+Câu 3. What does “insert” /ɪnˈsɜːt/ mean? · Từ tiếng Anh “insert” nghĩa là gì?
+A. câu truy vấn
+B. cập nhật, sửa
+*C. chèn, thêm
+D. truy xuất
+Lời giải: insert /ɪnˈsɜːt/ = chèn, thêm.
+
+Câu 4. Which English word means “truy xuất”? · “truy xuất” trong tiếng Anh là từ nào?
+*A. retrieve
+B. filter
+C. ascending
+D. insert
+Lời giải: retrieve /rɪˈtriːv/ = truy xuất.
+
+Câu 5. What does “pattern” /ˈpætn/ mean? · Từ tiếng Anh “pattern” nghĩa là gì?
+A. câu truy vấn
+B. lọc
+C. chèn, thêm
+*D. mẫu
+Lời giải: pattern /ˈpætn/ = mẫu.
+
+Câu 6. Which English word means “câu truy vấn”? · “câu truy vấn” trong tiếng Anh là từ nào?
+A. retrieve
+*B. query
+C. update
+D. pattern
+Lời giải: query /ˈkwɪəri/ = câu truy vấn.
+
+Câu 7. What does “ascending” /əˈsendɪŋ/ mean? · Từ tiếng Anh “ascending” nghĩa là gì?
+A. mẫu
+B. cập nhật, sửa
+*C. tăng dần
+D. chèn, thêm
+Lời giải: ascending /əˈsendɪŋ/ = tăng dần.
+
+Câu 8. Which English word means “giảm dần”? · “giảm dần” trong tiếng Anh là từ nào?
+*A. descending
+B. update
+C. query
+D. pattern
+Lời giải: descending /dɪˈsendɪŋ/ = giảm dần.

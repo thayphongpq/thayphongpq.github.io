@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “practice” /ˈpræktɪs/ mean? · Từ tiếng Anh “practice” nghĩa là gì?
+A. kiểu dữ liệu
+B. lời chào
+C. có thể có hoặc không
+*D. thực hành
+Lời giải: practice /ˈpræktɪs/ = thực hành.
+
+Câu 2. Which English word means “kiểu dữ liệu”? · “kiểu dữ liệu” trong tiếng Anh là từ nào?
+A. increase (inc)
+B. built-in
+C. true
+*D. data type
+Lời giải: data type /ˈdeɪtə taɪp/ = kiểu dữ liệu.
+
+Câu 3. What does “prime number” /praɪm ˈnʌmbə(r)/ mean? · Từ tiếng Anh “prime number” nghĩa là gì?
+*A. số nguyên tố
+B. mục tiêu
+C. khối lệnh
+D. đúng
+Lời giải: prime number /praɪm ˈnʌmbə(r)/ = số nguyên tố.
+
+Câu 4. Which English word means “số thực”? · “số thực” trong tiếng Anh là từ nào?
+A. absolute value
+B. between
+*C. real number
+D. subprogram
+Lời giải: real number /ˈriːəl ˈnʌmbə(r)/ = số thực.
+
+Câu 5. What does “lined up” /laɪnd ʌp/ mean? · Từ tiếng Anh “lined up” nghĩa là gì?
+A. dừng, kết thúc
+B. đội
+C. lỗi cú pháp
+*D. thẳng hàng
+Lời giải: lined up /laɪnd ʌp/ = thẳng hàng.
+
+Câu 6. Which English word means “chữ cái”? · “chữ cái” trong tiếng Anh là từ nào?
+*A. letter
+B. lowercase
+C. value
+D. team
+Lời giải: letter /ˈletə(r)/ = chữ cái.
+
+Câu 7. What does “return” /rɪˈtɜːn/ mean? · Từ tiếng Anh “return” nghĩa là gì?
+A. tạo
+*B. trả lại
+C. hàm
+D. gán
+Lời giải: return /rɪˈtɜːn/ = trả lại.
+
+Câu 8. Which English word means “giải thích”? · “giải thích” trong tiếng Anh là từ nào?
+A. greeting
+*B. explain
+C. increase (inc)
+D. lucky
+Lời giải: explain /ɪkˈspleɪn/ = giải thích.
+
+Câu 9. What does “test data” /test ˈdeɪtə/ mean? · Từ tiếng Anh “test data” nghĩa là gì?
+A. linh hoạt
+*B. dữ liệu thử
+C. độ dài
+D. trả lại
+Lời giải: test data /test ˈdeɪtə/ = dữ liệu thử.
+
+Câu 10. Which English word means “biểu thức”? · “biểu thức” trong tiếng Anh là từ nào?
+A. built-in function
+B. real number
+C. false
+*D. expression
+Lời giải: expression /ɪkˈspreʃn/ = biểu thức.
+
+Câu 11. What does “may or may not” /meɪ ɔː(r) meɪ nɒt/ mean? · Từ tiếng Anh “may or may not” nghĩa là gì?
+A. câu lệnh/câu hỏi gửi AI
+B. hoặc
+C. thẳng hàng
+*D. có thể có hoặc không
+Lời giải: may or may not /meɪ ɔː(r) meɪ nɒt/ = có thể có hoặc không.
+
+Câu 12. Which English word means “chữ số”? · “chữ số” trong tiếng Anh là từ nào?
+A. between
+*B. digit
+C. may or may not
+D. replace
+Lời giải: digit /ˈdɪdʒɪt/ = chữ số.

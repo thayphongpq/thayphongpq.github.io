@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “value” /ˈvæljuː/ mean? · Từ tiếng Anh “value” nghĩa là gì?
+*A. giá trị
+B. chữ in hoa
+C. độ dài
+D. đội
+Lời giải: value /ˈvæljuː/ = giá trị.
+
+Câu 2. Which English word means “trừ”? · “trừ” trong tiếng Anh là từ nào?
+A. declare
+B. brackets
+C. return
+*D. subtract
+Lời giải: subtract /səbˈtrækt/ = trừ.
+
+Câu 3. What does “given name” /ˈɡɪvn neɪm/ mean? · Từ tiếng Anh “given name” nghĩa là gì?
+A. chưa được định nghĩa
+B. đúng
+C. sự khác nhau
+*D. tên (gọi)
+Lời giải: given name /ˈɡɪvn neɪm/ = tên (gọi).
+
+Câu 4. Which English word means “ước chung lớn nhất”? · “ước chung lớn nhất” trong tiếng Anh là từ nào?
+A. parameter
+B. positive number
+C. term
+*D. greatest common divisor (GCD)
+Lời giải: greatest common divisor (GCD) /ˈɡreɪtɪst ˈkɒmən dɪˈvaɪzə(r)/ = ước chung lớn nhất.
+
+Câu 5. What does “separator” /ˈsepəreɪtə(r)/ mean? · Từ tiếng Anh “separator” nghĩa là gì?
+A. phụ thuộc vào
+*B. kí tự phân tách
+C. định nghĩa
+D. chương trình con
+Lời giải: separator /ˈsepəreɪtə(r)/ = kí tự phân tách.
+
+Câu 6. Which English word means “từ … đến …”? · “từ … đến …” trong tiếng Anh là từ nào?
+A. statement
+*B. from … to …
+C. positive
+D. divisor
+Lời giải: from … to … /frɒm tuː/ = từ … đến ….
+
+Câu 7. What does “call” /kɔːl/ mean? · Từ tiếng Anh “call” nghĩa là gì?
+A. số nguyên tố
+*B. gọi (hàm)
+C. đúng
+D. biểu thức
+Lời giải: call /kɔːl/ = gọi (hàm).
+
+Câu 8. Which English word means “sai”? · “sai” trong tiếng Anh là từ nào?
+*A. false
+B. spell
+C. from … to …
+D. error
+Lời giải: false /fɔːls/ = sai.
+
+Câu 9. What does “box” /bɒks/ mean? · Từ tiếng Anh “box” nghĩa là gì?
+*A. hộp
+B. chia hết cho
+C. bội số
+D. dãy số
+Lời giải: box /bɒks/ = hộp.
+
+Câu 10. Which English word means “may mắn”? · “may mắn” trong tiếng Anh là từ nào?
+*A. lucky
+B. from … to …
+C. call
+D. artificial intelligence (AI)
+Lời giải: lucky /ˈlʌki/ = may mắn.
+
+Câu 11. What does “space” /speɪs/ mean? · Từ tiếng Anh “space” nghĩa là gì?
+A. bội số
+*B. dấu cách
+C. lỗi
+D. ước số
+Lời giải: space /speɪs/ = dấu cách.
+
+Câu 12. Which English word means “số nguyên tố”? · “số nguyên tố” trong tiếng Anh là từ nào?
+A. declare
+*B. prime number
+C. teamwork
+D. parameter
+Lời giải: prime number /praɪm ˈnʌmbə(r)/ = số nguyên tố.

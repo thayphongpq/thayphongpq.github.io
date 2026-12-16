@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “collation” /kəˈleɪʃn/ mean? · Từ tiếng Anh “collation” nghĩa là gì?
+*A. kiểu đối chiếu
+B. giá trị rỗng
+C. lưu
+D. cột
+Lời giải: collation /kəˈleɪʃn/ = kiểu đối chiếu.
+
+Câu 2. Which English word means “trường”? · “trường” trong tiếng Anh là từ nào?
+A. length
+B. collation
+C. column
+*D. field
+Lời giải: field /fiːld/ = trường.
+
+Câu 3. What does “length” /leŋθ/ mean? · Từ tiếng Anh “length” nghĩa là gì?
+A. trường
+*B. độ dài
+C. chỉ mục
+D. lưu
+Lời giải: length /leŋθ/ = độ dài.
+
+Câu 4. Which English word means “lưu”? · “lưu” trong tiếng Anh là từ nào?
+A. NULL
+B. length
+*C. save
+D. column
+Lời giải: save /seɪv/ = lưu.
+
+Câu 5. What does “NULL” /nʌl/ mean? · Từ tiếng Anh “NULL” nghĩa là gì?
+*A. giá trị rỗng
+B. kiểu đối chiếu
+C. chỉ mục
+D. bộ mã kí tự
+Lời giải: NULL /nʌl/ = giá trị rỗng.
+
+Câu 6. Which English word means “cột”? · “cột” trong tiếng Anh là từ nào?
+A. save
+B. collation
+C. character set
+*D. column
+Lời giải: column /ˈkɒləm/ = cột.
+
+Câu 7. What does “index” /ˈɪndeks/ mean? · Từ tiếng Anh “index” nghĩa là gì?
+A. bộ mã kí tự
+B. độ dài
+*C. chỉ mục
+D. trường
+Lời giải: index /ˈɪndeks/ = chỉ mục.
+
+Câu 8. Which English word means “bộ mã kí tự”? · “bộ mã kí tự” trong tiếng Anh là từ nào?
+A. column
+B. save
+*C. character set
+D. NULL
+Lời giải: character set /ˈkærəktə set/ = bộ mã kí tự.

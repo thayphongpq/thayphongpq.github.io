@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “narrow AI” /ˌnærəʊ eɪ ˈaɪ/ mean? · Từ tiếng Anh “narrow AI” nghĩa là gì?
+A. học
+B. ngôn ngữ tự nhiên
+*C. AI hẹp
+D. tự động hoá
+Lời giải: narrow AI /ˌnærəʊ eɪ ˈaɪ/ = AI hẹp.
+
+Câu 2. Which English word means “nhận thức”? · “nhận thức” trong tiếng Anh là từ nào?
+A. learn
+B. natural language
+*C. perception
+D. expert system
+Lời giải: perception /pəˈsepʃn/ = nhận thức.
+
+Câu 3. What does “learn” /lɜːn/ mean? · Từ tiếng Anh “learn” nghĩa là gì?
+A. suy luận
+B. trí tuệ nhân tạo
+C. nhận thức
+*D. học
+Lời giải: learn /lɜːn/ = học.
+
+Câu 4. Which English word means “ngôn ngữ tự nhiên”? · “ngôn ngữ tự nhiên” trong tiếng Anh là từ nào?
+A. expert system
+*B. natural language
+C. learn
+D. automation
+Lời giải: natural language /ˌnætʃrəl ˈlæŋɡwɪdʒ/ = ngôn ngữ tự nhiên.
+
+Câu 5. What does “reasoning” /ˈriːzənɪŋ/ mean? · Từ tiếng Anh “reasoning” nghĩa là gì?
+*A. suy luận
+B. học
+C. hệ chuyên gia
+D. trí tuệ nhân tạo
+Lời giải: reasoning /ˈriːzənɪŋ/ = suy luận.
+
+Câu 6. Which English word means “trí tuệ nhân tạo”? · “trí tuệ nhân tạo” trong tiếng Anh là từ nào?
+A. narrow AI
+B. natural language
+*C. artificial intelligence
+D. automation
+Lời giải: artificial intelligence /ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/ = trí tuệ nhân tạo.
+
+Câu 7. What does “automation” /ˌɔːtəˈmeɪʃn/ mean? · Từ tiếng Anh “automation” nghĩa là gì?
+A. nhận thức
+B. ngôn ngữ tự nhiên
+*C. tự động hoá
+D. AI hẹp
+Lời giải: automation /ˌɔːtəˈmeɪʃn/ = tự động hoá.
+
+Câu 8. Which English word means “hệ chuyên gia”? · “hệ chuyên gia” trong tiếng Anh là từ nào?
+A. automation
+B. narrow AI
+C. learn
+*D. expert system
+Lời giải: expert system /ˈekspɜːt ˌsɪstəm/ = hệ chuyên gia.

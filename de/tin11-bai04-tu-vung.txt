@@ -1,0 +1,66 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “clock speed” /ˈklɒk spiːd/ mean? · Từ tiếng Anh “clock speed” nghĩa là gì?
+A. cổng lôgic
+B. bộ nhớ truy cập ngẫu nhiên
+C. gigahec
+*D. tần số đồng hồ xung
+Lời giải: clock speed /ˈklɒk spiːd/ = tần số đồng hồ xung.
+
+Câu 2. Which English word means “gigahec”? · “gigahec” trong tiếng Anh là từ nào?
+A. carry
+B. random access memory (RAM)
+C. mainboard (motherboard)
+*D. gigahertz
+Lời giải: gigahertz /ˈɡɪɡəhɜːts/ = gigahec.
+
+Câu 3. What does “core” /kɔː(r)/ mean? · Từ tiếng Anh “core” nghĩa là gì?
+A. số nhớ
+*B. lõi (nhân) xử lí
+C. tần số đồng hồ xung
+D. bộ xử lí trung tâm
+Lời giải: core /kɔː(r)/ = lõi (nhân) xử lí.
+
+Câu 4. Which English word means “bộ xử lí trung tâm”? · “bộ xử lí trung tâm” trong tiếng Anh là từ nào?
+*A. central processing unit (CPU)
+B. core
+C. random access memory (RAM)
+D. logic gate
+Lời giải: central processing unit (CPU) /ˈsentrəl ˈprəʊsesɪŋ ˈjuːnɪt/ = bộ xử lí trung tâm.
+
+Câu 5. What does “logic gate” /ˈlɒdʒɪk ɡeɪt/ mean? · Từ tiếng Anh “logic gate” nghĩa là gì?
+*A. cổng lôgic
+B. bộ xử lí trung tâm
+C. lõi (nhân) xử lí
+D. bảng mạch chính
+Lời giải: logic gate /ˈlɒdʒɪk ɡeɪt/ = cổng lôgic.
+
+Câu 6. Which English word means “bảng mạch chính”? · “bảng mạch chính” trong tiếng Anh là từ nào?
+A. clock speed
+B. cache
+*C. mainboard (motherboard)
+D. carry
+Lời giải: mainboard (motherboard) /ˈmeɪnbɔːd/ = bảng mạch chính.
+
+Câu 7. What does “cache” /kæʃ/ mean? · Từ tiếng Anh “cache” nghĩa là gì?
+A. tần số đồng hồ xung
+*B. bộ nhớ đệm
+C. số nhớ
+D. bảng mạch chính
+Lời giải: cache /kæʃ/ = bộ nhớ đệm.
+
+Câu 8. Which English word means “bộ nhớ truy cập ngẫu nhiên”? · “bộ nhớ truy cập ngẫu nhiên” trong tiếng Anh là từ nào?
+A. central processing unit (CPU)
+B. cache
+*C. random access memory (RAM)
+D. gigahertz
+Lời giải: random access memory (RAM) /ˈrændəm ˈækses ˈmeməri/ = bộ nhớ truy cập ngẫu nhiên.
+
+Câu 9. What does “carry” /ˈkæri/ mean? · Từ tiếng Anh “carry” nghĩa là gì?
+A. tần số đồng hồ xung
+B. bộ nhớ đệm
+*C. số nhớ
+D. lõi (nhân) xử lí
+Lời giải: carry /ˈkæri/ = số nhớ.

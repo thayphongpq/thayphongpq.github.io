@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “authenticate” /ɔːˈθentɪkeɪt/ mean? · Từ tiếng Anh “authenticate” nghĩa là gì?
+*A. xác thực
+B. bản sao lưu; sao lưu
+C. khôi phục
+D. sự cố
+Lời giải: authenticate /ɔːˈθentɪkeɪt/ = xác thực.
+
+Câu 2. Which English word means “quyền”? · “quyền” trong tiếng Anh là từ nào?
+A. policy
+B. authenticate
+C. incident
+*D. permission
+Lời giải: permission /pəˈmɪʃn/ = quyền.
+
+Câu 3. What does “policy” /ˈpɒləsi/ mean? · Từ tiếng Anh “policy” nghĩa là gì?
+A. quyền
+*B. chính sách
+C. nhật kí hoạt động
+D. khôi phục
+Lời giải: policy /ˈpɒləsi/ = chính sách.
+
+Câu 4. Which English word means “khôi phục”? · “khôi phục” trong tiếng Anh là từ nào?
+A. backup
+B. policy
+*C. restore
+D. incident
+Lời giải: restore /rɪˈstɔː(r)/ = khôi phục.
+
+Câu 5. What does “backup” /ˈbækʌp/ mean? · Từ tiếng Anh “backup” nghĩa là gì?
+*A. bản sao lưu; sao lưu
+B. xác thực
+C. nhật kí hoạt động
+D. tài khoản
+Lời giải: backup /ˈbækʌp/ = bản sao lưu; sao lưu.
+
+Câu 6. Which English word means “sự cố”? · “sự cố” trong tiếng Anh là từ nào?
+A. restore
+B. authenticate
+C. account
+*D. incident
+Lời giải: incident /ˈɪnsɪdənt/ = sự cố.
+
+Câu 7. What does “log” /lɒɡ/ mean? · Từ tiếng Anh “log” nghĩa là gì?
+A. tài khoản
+B. chính sách
+*C. nhật kí hoạt động
+D. quyền
+Lời giải: log /lɒɡ/ = nhật kí hoạt động.
+
+Câu 8. Which English word means “tài khoản”? · “tài khoản” trong tiếng Anh là từ nào?
+A. incident
+B. restore
+*C. account
+D. backup
+Lời giải: account /əˈkaʊnt/ = tài khoản.

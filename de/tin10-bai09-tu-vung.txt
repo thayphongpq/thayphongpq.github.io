@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “statement” /ˈsteɪtmənt/ mean? · Từ tiếng Anh “statement” nghĩa là gì?
+*A. câu phát biểu
+B. có hại, độc hại
+C. lỗ hổng bảo mật
+D. tự sao chép
+Lời giải: statement /ˈsteɪtmənt/ = câu phát biểu.
+
+Câu 2. Which English word means “yếu”? · “yếu” trong tiếng Anh là từ nào?
+*A. weak
+B. ransom
+C. practice
+D. hang up
+Lời giải: weak /wiːk/ = yếu.
+
+Câu 3. What does “destroy” /dɪˈstrɔɪ/ mean? · Từ tiếng Anh “destroy” nghĩa là gì?
+A. hoàn thành
+B. thư mục
+*C. phá hủy
+D. may mắn
+Lời giải: destroy /dɪˈstrɔɪ/ = phá hủy.
+
+Câu 4. Which English word means “quét toàn bộ”? · “quét toàn bộ” trong tiếng Anh là từ nào?
+A. infect
+B. intention
+*C. full scan
+D. search box
+Lời giải: full scan /fʊl skæn/ = quét toàn bộ.
+
+Câu 5. What does “hang up” /hæŋ ʌp/ mean? · Từ tiếng Anh “hang up” nghĩa là gì?
+*A. cúp máy
+B. bảo vệ
+C. sự an toàn
+D. ý đồ
+Lời giải: hang up /hæŋ ʌp/ = cúp máy.
+
+Câu 6. Which English word means “chặn”? · “chặn” trong tiếng Anh là từ nào?
+A. row
+B. copy itself
+C. fake news
+*D. block
+Lời giải: block /blɒk/ = chặn.
+
+Câu 7. What does “infect” /ɪnˈfekt/ mean? · Từ tiếng Anh “infect” nghĩa là gì?
+*A. lây nhiễm
+B. đe dọa
+C. nguy cơ tìm thấy
+D. tải về
+Lời giải: infect /ɪnˈfekt/ = lây nhiễm.
+
+Câu 8. Which English word means “cập nhật”? · “cập nhật” trong tiếng Anh là từ nào?
+*A. update
+B. rootkit
+C. cracked software
+D. steal
+Lời giải: update /ˌʌpˈdeɪt/ = cập nhật.
+
+Câu 9. What does “spam filter” /spæm ˈfɪltə(r)/ mean? · Từ tiếng Anh “spam filter” nghĩa là gì?
+A. bằng chứng
+*B. bộ lọc thư rác
+C. video/giọng giả do AI tạo
+D. cập nhật
+Lời giải: spam filter /spæm ˈfɪltə(r)/ = bộ lọc thư rác.
+
+Câu 10. Which English word means “đe dọa”? · “đe dọa” trong tiếng Anh là từ nào?
+*A. threaten
+B. destroy
+C. personal information
+D. backdoor
+Lời giải: threaten /ˈθretn/ = đe dọa.
+
+Câu 11. What does “trap” /træp/ mean? · Từ tiếng Anh “trap” nghĩa là gì?
+A. bảo vệ
+*B. cạm bẫy
+C. gây hại, tác hại
+D. hàng ngang
+Lời giải: trap /træp/ = cạm bẫy.
+
+Câu 12. Which English word means “phần mềm chiếm quyền cao nhất”? · “phần mềm chiếm quyền cao nhất” trong tiếng Anh là từ nào?
+*A. rootkit
+B. false
+C. harm
+D. lucky
+Lời giải: rootkit /ˈruːtkɪt/ = phần mềm chiếm quyền cao nhất.

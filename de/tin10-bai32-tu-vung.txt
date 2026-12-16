@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “parameter” /pəˈræmɪtə(r)/ mean? · Từ tiếng Anh “parameter” nghĩa là gì?
+A. điều kiện
+*B. tham số
+C. liên môn
+D. từ
+Lời giải: parameter /pəˈræmɪtə(r)/ = tham số.
+
+Câu 2. Which English word means “lặp lại”? · “lặp lại” trong tiếng Anh là từ nào?
+A. slice
+B. Boolean
+C. interdisciplinary
+*D. repeat
+Lời giải: repeat /rɪˈpiːt/ = lặp lại.
+
+Câu 3. What does “leap year” /liːp jɪə(r)/ mean? · Từ tiếng Anh “leap year” nghĩa là gì?
+A. hộp
+*B. năm nhuận
+C. tên đệm
+D. sắp xếp
+Lời giải: leap year /liːp jɪə(r)/ = năm nhuận.
+
+Câu 4. Which English word means “họ tên đầy đủ”? · “họ tên đầy đủ” trong tiếng Anh là từ nào?
+A. word
+B. newton
+*C. full name
+D. split
+Lời giải: full name /fʊl neɪm/ = họ tên đầy đủ.
+
+Câu 5. What does “interdisciplinary” /ˌɪntəˈdɪsəplɪnəri/ mean? · Từ tiếng Anh “interdisciplinary” nghĩa là gì?
+A. tham số
+B. chỉ số
+*C. liên môn
+D. bảng tính điện tử
+Lời giải: interdisciplinary /ˌɪntəˈdɪsəplɪnəri/ = liên môn.
+
+Câu 6. Which English word means “công thức”? · “công thức” trong tiếng Anh là từ nào?
+*A. formula
+B. insertion sort
+C. repeat
+D. spell
+Lời giải: formula /ˈfɔːmjələ/ = công thức.
+
+Câu 7. What does “value” /ˈvæljuː/ mean? · Từ tiếng Anh “value” nghĩa là gì?
+A. danh sách
+B. đánh vần
+C. sắp xếp
+*D. giá trị
+Lời giải: value /ˈvæljuː/ = giá trị.
+
+Câu 8. Which English word means “lập trình”? · “lập trình” trong tiếng Anh là từ nào?
+*A. programming
+B. transform
+C. February
+D. family name
+Lời giải: programming /ˈprəʊɡræmɪŋ/ = lập trình.
+
+Câu 9. What does “insertion sort” /ɪnˈsɜːʃn sɔːt/ mean? · Từ tiếng Anh “insertion sort” nghĩa là gì?
+A. tháng Hai
+B. hàng ngang
+*C. sắp xếp chèn
+D. bàn phím
+Lời giải: insertion sort /ɪnˈsɜːʃn sɔːt/ = sắp xếp chèn.
+
+Câu 10. Which English word means “từ khóa”? · “từ khóa” trong tiếng Anh là từ nào?
+*A. keyword
+B. condition
+C. slice
+D. remove
+Lời giải: keyword /ˈkiːwɜːd/ = từ khóa.
+
+Câu 11. What does “February” /ˈfebruəri/ mean? · Từ tiếng Anh “February” nghĩa là gì?
+A. bảng tính điện tử
+B. từ khóa
+C. từ
+*D. tháng Hai
+Lời giải: February /ˈfebruəri/ = tháng Hai.
+
+Câu 12. Which English word means “ngày tháng”? · “ngày tháng” trong tiếng Anh là từ nào?
+A. row
+B. order
+*C. date
+D. formula
+Lời giải: date /deɪt/ = ngày tháng.

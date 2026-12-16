@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “conclusion” /kənˈkluːʒn/ mean? · Từ tiếng Anh “conclusion” nghĩa là gì?
+*A. kết luận
+B. lặp lại
+C. nguyên nhân
+D. biểu đồ cột
+Lời giải: conclusion /kənˈkluːʒn/ = kết luận.
+
+Câu 2. Which English word means “đầu vào”? · “đầu vào” trong tiếng Anh là từ nào?
+*A. input
+B. true
+C. plan
+D. cell
+Lời giải: input /ˈɪnpʊt/ = đầu vào.
+
+Câu 3. What does “reset” /ˌriːˈset/ mean? · Từ tiếng Anh “reset” nghĩa là gì?
+A. tấm chắn sáng
+B. bơm nén khí
+C. phương án
+*D. đặt lại về 0
+Lời giải: reset /ˌriːˈset/ = đặt lại về 0.
+
+Câu 4. Which English word means “dữ liệu huấn luyện”? · “dữ liệu huấn luyện” trong tiếng Anh là từ nào?
+A. difference
+*B. training data
+C. data
+D. squeeze
+Lời giải: training data /ˈtreɪnɪŋ ˈdeɪtə/ = dữ liệu huấn luyện.
+
+Câu 5. What does “ideal” /aɪˈdiːəl/ mean? · Từ tiếng Anh “ideal” nghĩa là gì?
+A. nguyên nhân
+B. nằm ngang, cân bằng
+C. đầu vào
+*D. lí tưởng
+Lời giải: ideal /aɪˈdiːəl/ = lí tưởng.
+
+Câu 6. Which English word means “thuật toán”? · “thuật toán” trong tiếng Anh là từ nào?
+A. match
+B. column chart
+*C. algorithm
+D. collision
+Lời giải: algorithm /ˈælɡərɪðəm/ = thuật toán.
+
+Câu 7. What does “opposite directions” /ˈɒpəzɪt dəˈrekʃnz/ mean? · Từ tiếng Anh “opposite directions” nghĩa là gì?
+A. các bước tiến hành
+*B. hai chiều ngược nhau
+C. số liệu mẫu
+D. sai
+Lời giải: opposite directions /ˈɒpəzɪt dəˈrekʃnz/ = hai chiều ngược nhau.
+
+Câu 8. Which English word means “sợi dây”? · “sợi dây” trong tiếng Anh là từ nào?
+A. weigh
+B. relative error
+*C. string
+D. horizontal
+Lời giải: string /strɪŋ/ = sợi dây.
+
+Câu 9. What does “glider” /ˈɡlaɪdə(r)/ mean? · Từ tiếng Anh “glider” nghĩa là gì?
+A. lí tưởng
+B. phòng thí nghiệm ảo
+*C. xe trượt (trên đệm khí)
+D. cảm biến
+Lời giải: glider /ˈɡlaɪdə(r)/ = xe trượt (trên đệm khí).
+
+Câu 10. Which English word means “số liệu”? · “số liệu” trong tiếng Anh là từ nào?
+A. cell
+*B. data
+C. glider
+D. training data
+Lời giải: data /ˈdeɪtə/ = số liệu.
+
+Câu 11. What does “uniform motion” /ˈjuːnɪfɔːm ˈməʊʃn/ mean? · Từ tiếng Anh “uniform motion” nghĩa là gì?
+A. sai số tương đối
+B. cân
+C. bơm nén khí
+*D. chuyển động thẳng đều
+Lời giải: uniform motion /ˈjuːnɪfɔːm ˈməʊʃn/ = chuyển động thẳng đều.
+
+Câu 12. Which English word means “thí nghiệm”? · “thí nghiệm” trong tiếng Anh là từ nào?
+A. training data
+B. scissors
+C. match
+*D. experiment
+Lời giải: experiment /ɪkˈsperɪmənt/ = thí nghiệm.

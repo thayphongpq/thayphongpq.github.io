@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “ransomware” /ˈrænsəmweə/ mean? · Từ tiếng Anh “ransomware” nghĩa là gì?
+A. người quản trị
+B. chuyển đổi số
+*C. mã độc tống tiền
+D. bản sao lưu
+Lời giải: ransomware /ˈrænsəmweə/ = mã độc tống tiền.
+
+Câu 2. Which English word means “chuyển đổi số”? · “chuyển đổi số” trong tiếng Anh là từ nào?
+A. firewall
+B. backup
+C. patch
+*D. digital transformation
+Lời giải: digital transformation /ˈdɪdʒɪtl ˌtrænsfəˈmeɪʃn/ = chuyển đổi số.
+
+Câu 3. What does “backup” /ˈbækʌp/ mean? · Từ tiếng Anh “backup” nghĩa là gì?
+*A. bản sao lưu
+B. an ninh, bảo mật
+C. giám sát
+D. chuyển đổi số
+Lời giải: backup /ˈbækʌp/ = bản sao lưu.
+
+Câu 4. Which English word means “bản vá”? · “bản vá” trong tiếng Anh là từ nào?
+*A. patch
+B. security
+C. monitor
+D. backup
+Lời giải: patch /pætʃ/ = bản vá.
+
+Câu 5. What does “administrator” /ədˈmɪnɪstreɪtə/ mean? · Từ tiếng Anh “administrator” nghĩa là gì?
+A. chuyển đổi số
+B. tường lửa
+C. mã độc tống tiền
+*D. người quản trị
+Lời giải: administrator /ədˈmɪnɪstreɪtə/ = người quản trị.
+
+Câu 6. Which English word means “giám sát”? · “giám sát” trong tiếng Anh là từ nào?
+A. backup
+*B. monitor
+C. security
+D. ransomware
+Lời giải: monitor /ˈmɒnɪtə/ = giám sát.
+
+Câu 7. What does “firewall” /ˈfaɪəwɔːl/ mean? · Từ tiếng Anh “firewall” nghĩa là gì?
+*A. tường lửa
+B. giám sát
+C. an ninh, bảo mật
+D. bản sao lưu
+Lời giải: firewall /ˈfaɪəwɔːl/ = tường lửa.
+
+Câu 8. Which English word means “an ninh, bảo mật”? · “an ninh, bảo mật” trong tiếng Anh là từ nào?
+A. digital transformation
+B. firewall
+C. administrator
+*D. security
+Lời giải: security /sɪˈkjʊərəti/ = an ninh, bảo mật.

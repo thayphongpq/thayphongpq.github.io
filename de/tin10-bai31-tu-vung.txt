@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “define” /dɪˈfaɪn/ mean? · Từ tiếng Anh “define” nghĩa là gì?
+A. thuật toán Euclid
+B. số dư
+*C. xác định
+D. thêm vào cuối
+Lời giải: define /dɪˈfaɪn/ = xác định.
+
+Câu 2. Which English word means “đầu ra”? · “đầu ra” trong tiếng Anh là từ nào?
+A. test case
+B. false
+*C. output
+D. model
+Lời giải: output /ˈaʊtpʊt/ = đầu ra.
+
+Câu 3. What does “outer loop” /ˈaʊtə(r) luːp/ mean? · Từ tiếng Anh “outer loop” nghĩa là gì?
+A. từng bước
+B. xác định bài toán
+*C. vòng lặp ngoài
+D. nhánh
+Lời giải: outer loop /ˈaʊtə(r) luːp/ = vòng lặp ngoài.
+
+Câu 4. Which English word means “gợi ý”? · “gợi ý” trong tiếng Anh là từ nào?
+A. branch
+*B. hint
+C. output
+D. team
+Lời giải: hint /hɪnt/ = gợi ý.
+
+Câu 5. What does “return” /rɪˈtɜːn/ mean? · Từ tiếng Anh “return” nghĩa là gì?
+*A. trả lại
+B. chia hết
+C. xác định
+D. bộ dữ liệu kiểm thử
+Lời giải: return /rɪˈtɜːn/ = trả lại.
+
+Câu 6. Which English word means “xuống dòng”? · “xuống dòng” trong tiếng Anh là từ nào?
+A. check input data
+B. condition
+C. flowchart
+*D. new line
+Lời giải: new line /njuː laɪn/ = xuống dòng.
+
+Câu 7. What does “simple program” /ˈsɪmpl ˈprəʊɡræm/ mean? · Từ tiếng Anh “simple program” nghĩa là gì?
+A. câu phát biểu
+*B. chương trình đơn giản
+C. gọi hàm
+D. hộp
+Lời giải: simple program /ˈsɪmpl ˈprəʊɡræm/ = chương trình đơn giản.
+
+Câu 8. Which English word means “làm tròn”? · “làm tròn” trong tiếng Anh là từ nào?
+A. define
+B. structure
+C. append
+*D. round
+Lời giải: round /raʊnd/ = làm tròn.
+
+Câu 9. What does “case” /keɪs/ mean? · Từ tiếng Anh “case” nghĩa là gì?
+A. đầu vào
+B. kiểm tra dữ liệu nhập
+*C. trường hợp
+D. vô số
+Lời giải: case /keɪs/ = trường hợp.
+
+Câu 10. Which English word means “phương trình bậc hai”? · “phương trình bậc hai” trong tiếng Anh là từ nào?
+A. flowchart
+B. include
+C. natural number
+*D. quadratic equation
+Lời giải: quadratic equation /kwɒˈdrætɪk ɪˈkweɪʒn/ = phương trình bậc hai.
+
+Câu 11. What does “spell” /spel/ mean? · Từ tiếng Anh “spell” nghĩa là gì?
+A. đúng
+B. chia hết cho
+*C. đánh vần
+D. số dư
+Lời giải: spell /spel/ = đánh vần.
+
+Câu 12. Which English word means “kết quả”? · “kết quả” trong tiếng Anh là từ nào?
+A. true
+B. prompt
+C. divisible by
+*D. result
+Lời giải: result /rɪˈzʌlt/ = kết quả.

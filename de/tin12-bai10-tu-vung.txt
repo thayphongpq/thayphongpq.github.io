@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “domain” /dəˈmeɪn/ mean? · Từ tiếng Anh “domain” nghĩa là gì?
+A. mỏ neo
+B. đích, nơi mở
+*C. tên miền
+D. đường dẫn tuyệt đối
+Lời giải: domain /dəˈmeɪn/ = tên miền.
+
+Câu 2. Which English word means “đích, nơi mở”? · “đích, nơi mở” trong tiếng Anh là từ nào?
+A. hyperlink
+B. absolute path
+C. URL
+*D. target
+Lời giải: target /ˈtɑːɡɪt/ = đích, nơi mở.
+
+Câu 3. What does “absolute path” /ˈæbsəluːt pɑːθ/ mean? · Từ tiếng Anh “absolute path” nghĩa là gì?
+*A. đường dẫn tuyệt đối
+B. siêu văn bản
+C. đường dẫn tương đối
+D. đích, nơi mở
+Lời giải: absolute path /ˈæbsəluːt pɑːθ/ = đường dẫn tuyệt đối.
+
+Câu 4. Which English word means “đường dẫn, địa chỉ tài nguyên”? · “đường dẫn, địa chỉ tài nguyên” trong tiếng Anh là từ nào?
+*A. URL
+B. hypertext
+C. relative path
+D. absolute path
+Lời giải: URL /ˌjuː ɑːr ˈel/ = đường dẫn, địa chỉ tài nguyên.
+
+Câu 5. What does “anchor” /ˈæŋkə/ mean? · Từ tiếng Anh “anchor” nghĩa là gì?
+A. đích, nơi mở
+B. siêu liên kết
+C. tên miền
+*D. mỏ neo
+Lời giải: anchor /ˈæŋkə/ = mỏ neo.
+
+Câu 6. Which English word means “đường dẫn tương đối”? · “đường dẫn tương đối” trong tiếng Anh là từ nào?
+A. absolute path
+*B. relative path
+C. hypertext
+D. domain
+Lời giải: relative path /ˈrelətɪv pɑːθ/ = đường dẫn tương đối.
+
+Câu 7. What does “hyperlink” /ˈhaɪpəlɪŋk/ mean? · Từ tiếng Anh “hyperlink” nghĩa là gì?
+*A. siêu liên kết
+B. đường dẫn tương đối
+C. siêu văn bản
+D. đường dẫn tuyệt đối
+Lời giải: hyperlink /ˈhaɪpəlɪŋk/ = siêu liên kết.
+
+Câu 8. Which English word means “siêu văn bản”? · “siêu văn bản” trong tiếng Anh là từ nào?
+A. target
+B. hyperlink
+C. anchor
+*D. hypertext
+Lời giải: hypertext /ˈhaɪpətekst/ = siêu văn bản.

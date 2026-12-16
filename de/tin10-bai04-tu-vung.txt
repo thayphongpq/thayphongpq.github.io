@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “exercise” /ˈeksəsaɪz/ mean? · Từ tiếng Anh “exercise” nghĩa là gì?
+A. đánh vần
+B. mục tiêu
+C. kiểm tra
+*D. bài tập
+Lời giải: exercise /ˈeksəsaɪz/ = bài tập.
+
+Câu 2. Which English word means “cơ số”? · “cơ số” trong tiếng Anh là từ nào?
+A. carry 1
+*B. base
+C. sum
+D. from the top down
+Lời giải: base /beɪs/ = cơ số.
+
+Câu 3. What does “check” /tʃek/ mean? · Từ tiếng Anh “check” nghĩa là gì?
+A. số âm
+B. bảng
+*C. kiểm tra
+D. tích
+Lời giải: check /tʃek/ = kiểm tra.
+
+Câu 4. Which English word means “đánh vần”? · “đánh vần” trong tiếng Anh là từ nào?
+A. lucky
+B. carry 1
+*C. spell
+D. invert
+Lời giải: spell /spel/ = đánh vần.
+
+Câu 5. What does “operation” /ˌɒpəˈreɪʃn/ mean? · Từ tiếng Anh “operation” nghĩa là gì?
+A. mã hóa
+*B. phép toán, phép tính
+C. nhị phân
+D. trí tuệ nhân tạo
+Lời giải: operation /ˌɒpəˈreɪʃn/ = phép toán, phép tính.
+
+Câu 6. Which English word means “giải thích”? · “giải thích” trong tiếng Anh là từ nào?
+A. negative number
+B. multiply
+*C. explain
+D. false
+Lời giải: explain /ɪkˈspleɪn/ = giải thích.
+
+Câu 7. What does “notice” /ˈnəʊtɪs/ mean? · Từ tiếng Anh “notice” nghĩa là gì?
+*A. nhận thấy
+B. thừa số
+C. hệ đếm
+D. mã bù hai
+Lời giải: notice /ˈnəʊtɪs/ = nhận thấy.
+
+Câu 8. Which English word means “từ phải sang trái”? · “từ phải sang trái” trong tiếng Anh là từ nào?
+*A. right to left
+B. sum
+C. binary
+D. shift left
+Lời giải: right to left /raɪt tə left/ = từ phải sang trái.
+
+Câu 9. What does “divide” /dɪˈvaɪd/ mean? · Từ tiếng Anh “divide” nghĩa là gì?
+A. mã bù hai
+B. đảo
+C. tính toán
+*D. chia
+Lời giải: divide /dɪˈvaɪd/ = chia.
+
+Câu 10. Which English word means “nhớ (khi cộng)”? · “nhớ (khi cộng)” trong tiếng Anh là từ nào?
+A. column
+B. show your steps
+*C. carry
+D. spell
+Lời giải: carry /ˈkæri/ = nhớ (khi cộng).
+
+Câu 11. What does “arithmetic” /əˈrɪθmətɪk/ mean? · Từ tiếng Anh “arithmetic” nghĩa là gì?
+*A. số học
+B. phép toán, phép tính
+C. trình bày các bước
+D. từ phải sang trái
+Lời giải: arithmetic /əˈrɪθmətɪk/ = số học.
+
+Câu 12. Which English word means “mã hóa”? · “mã hóa” trong tiếng Anh là từ nào?
+A. sum
+B. divide
+C. quotient
+*D. encode
+Lời giải: encode /ɪnˈkəʊd/ = mã hóa.

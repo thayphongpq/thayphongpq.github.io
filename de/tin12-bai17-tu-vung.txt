@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “hover” /ˈhɒvə/ mean? · Từ tiếng Anh “hover” nghĩa là gì?
+A. trọng số
+B. thiết bị hiển thị
+*C. di chuột lên
+D. xếp tầng (thứ tự cuối cùng)
+Lời giải: hover /ˈhɒvə/ = di chuột lên.
+
+Câu 2. Which English word means “thiết bị hiển thị”? · “thiết bị hiển thị” trong tiếng Anh là từ nào?
+A. pseudo-element
+B. cascade
+C. state
+*D. media
+Lời giải: media /ˈmiːdiə/ = thiết bị hiển thị.
+
+Câu 3. What does “cascade” /kæˈskeɪd/ mean? · Từ tiếng Anh “cascade” nghĩa là gì?
+*A. xếp tầng (thứ tự cuối cùng)
+B. lớp giả
+C. ghi đè, thắng
+D. thiết bị hiển thị
+Lời giải: cascade /kæˈskeɪd/ = xếp tầng (thứ tự cuối cùng).
+
+Câu 4. Which English word means “trạng thái”? · “trạng thái” trong tiếng Anh là từ nào?
+*A. state
+B. pseudo-class
+C. override
+D. cascade
+Lời giải: state /steɪt/ = trạng thái.
+
+Câu 5. What does “specificity” /ˌspesɪˈfɪsəti/ mean? · Từ tiếng Anh “specificity” nghĩa là gì?
+A. thiết bị hiển thị
+B. phần tử giả
+C. di chuột lên
+*D. trọng số
+Lời giải: specificity /ˌspesɪˈfɪsəti/ = trọng số.
+
+Câu 6. Which English word means “ghi đè, thắng”? · “ghi đè, thắng” trong tiếng Anh là từ nào?
+A. cascade
+*B. override
+C. pseudo-class
+D. hover
+Lời giải: override /ˌəʊvəˈraɪd/ = ghi đè, thắng.
+
+Câu 7. What does “pseudo-element” /ˈsjuːdəʊ ˈelɪmənt/ mean? · Từ tiếng Anh “pseudo-element” nghĩa là gì?
+*A. phần tử giả
+B. ghi đè, thắng
+C. lớp giả
+D. xếp tầng (thứ tự cuối cùng)
+Lời giải: pseudo-element /ˈsjuːdəʊ ˈelɪmənt/ = phần tử giả.
+
+Câu 8. Which English word means “lớp giả”? · “lớp giả” trong tiếng Anh là từ nào?
+A. media
+B. pseudo-element
+C. specificity
+*D. pseudo-class
+Lời giải: pseudo-class /ˈsjuːdəʊ klɑːs/ = lớp giả.

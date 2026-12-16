@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “constraint” /kənˈstreɪnt/ mean? · Từ tiếng Anh “constraint” nghĩa là gì?
+*A. ràng buộc
+B. phần mềm ứng dụng
+C. tập trung
+D. phân tán
+Lời giải: constraint /kənˈstreɪnt/ = ràng buộc.
+
+Câu 2. Which English word means “định nghĩa, khai báo”? · “định nghĩa, khai báo” trong tiếng Anh là từ nào?
+A. retrieve
+B. constraint
+C. distributed
+*D. define
+Lời giải: define /dɪˈfaɪn/ = định nghĩa, khai báo.
+
+Câu 3. What does “retrieve” /rɪˈtriːv/ mean? · Từ tiếng Anh “retrieve” nghĩa là gì?
+A. định nghĩa, khai báo
+*B. truy xuất
+C. giao dịch
+D. tập trung
+Lời giải: retrieve /rɪˈtriːv/ = truy xuất.
+
+Câu 4. Which English word means “tập trung”? · “tập trung” trong tiếng Anh là từ nào?
+A. application
+B. retrieve
+*C. centralised
+D. distributed
+Lời giải: centralised /ˈsentrəlaɪzd/ = tập trung.
+
+Câu 5. What does “application” /ˌæplɪˈkeɪʃn/ mean? · Từ tiếng Anh “application” nghĩa là gì?
+*A. phần mềm ứng dụng
+B. ràng buộc
+C. giao dịch
+D. hệ quản trị CSDL
+Lời giải: application /ˌæplɪˈkeɪʃn/ = phần mềm ứng dụng.
+
+Câu 6. Which English word means “phân tán”? · “phân tán” trong tiếng Anh là từ nào?
+A. centralised
+B. constraint
+C. DBMS
+*D. distributed
+Lời giải: distributed /dɪˈstrɪbjuːtɪd/ = phân tán.
+
+Câu 7. What does “transaction” /trænˈzækʃn/ mean? · Từ tiếng Anh “transaction” nghĩa là gì?
+A. hệ quản trị CSDL
+B. truy xuất
+*C. giao dịch
+D. định nghĩa, khai báo
+Lời giải: transaction /trænˈzækʃn/ = giao dịch.
+
+Câu 8. Which English word means “hệ quản trị CSDL”? · “hệ quản trị CSDL” trong tiếng Anh là từ nào?
+A. distributed
+B. centralised
+*C. DBMS
+D. application
+Lời giải: DBMS /ˌdiː biː em ˈes/ = hệ quản trị CSDL.

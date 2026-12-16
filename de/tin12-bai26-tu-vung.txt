@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “broken link” /ˈbrəʊkən lɪŋk/ mean? · Từ tiếng Anh “broken link” nghĩa là gì?
+*A. liên kết hỏng
+B. ẩn
+C. phân cấp
+D. thanh điều hướng
+Lời giải: broken link /ˈbrəʊkən lɪŋk/ = liên kết hỏng.
+
+Câu 2. Which English word means “bảng chọn thả xuống”? · “bảng chọn thả xuống” trong tiếng Anh là từ nào?
+*A. drop-down menu
+B. broken link
+C. link
+D. hide
+Lời giải: drop-down menu /ˈdrɒp daʊn ˈmenjuː/ = bảng chọn thả xuống.
+
+Câu 3. What does “hierarchy” /ˈhaɪərɑːki/ mean? · Từ tiếng Anh “hierarchy” nghĩa là gì?
+*A. phân cấp
+B. bảng chọn thả xuống
+C. thanh điều hướng
+D. liên kết
+Lời giải: hierarchy /ˈhaɪərɑːki/ = phân cấp.
+
+Câu 4. Which English word means “liên kết”? · “liên kết” trong tiếng Anh là từ nào?
+A. broken link
+*B. link
+C. hide
+D. drop-down menu
+Lời giải: link /lɪŋk/ = liên kết.
+
+Câu 5. What does “subpage” /ˈsʌbpeɪdʒ/ mean? · Từ tiếng Anh “subpage” nghĩa là gì?
+*A. trang con
+B. thanh điều hướng
+C. bảng chọn thả xuống
+D. phân cấp
+Lời giải: subpage /ˈsʌbpeɪdʒ/ = trang con.
+
+Câu 6. Which English word means “thanh điều hướng”? · “thanh điều hướng” trong tiếng Anh là từ nào?
+*A. navigation bar
+B. rename
+C. broken link
+D. drop-down menu
+Lời giải: navigation bar /ˌnævɪˈɡeɪʃn bɑː/ = thanh điều hướng.
+
+Câu 7. What does “hide” /haɪd/ mean? · Từ tiếng Anh “hide” nghĩa là gì?
+A. phân cấp
+B. liên kết
+C. trang con
+*D. ẩn
+Lời giải: hide /haɪd/ = ẩn.
+
+Câu 8. Which English word means “đổi tên”? · “đổi tên” trong tiếng Anh là từ nào?
+A. link
+*B. rename
+C. hierarchy
+D. subpage
+Lời giải: rename /ˌriːˈneɪm/ = đổi tên.

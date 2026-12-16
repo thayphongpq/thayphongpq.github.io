@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “Pen (Bezier) tool” /pen ˈbeziə tuːl/ mean? · Từ tiếng Anh “Pen (Bezier) tool” nghĩa là gì?
+*A. công cụ bút vẽ đường
+B. sai
+C. bóng bay
+D. màu chuyển một hướng
+Lời giải: Pen (Bezier) tool /pen ˈbeziə tuːl/ = công cụ bút vẽ đường.
+
+Câu 2. Which English word means “thân cây”? · “thân cây” trong tiếng Anh là từ nào?
+A. lucky
+B. point
+C. lightness
+*D. trunk
+Lời giải: trunk /trʌŋk/ = thân cây.
+
+Câu 3. What does “step” /step/ mean? · Từ tiếng Anh “step” nghĩa là gì?
+A. tách ra
+*B. bước
+C. câu phát biểu
+D. hình quạt
+Lời giải: step /step/ = bước.
+
+Câu 4. Which English word means “chồng lên nhau, giao nhau”? · “chồng lên nhau, giao nhau” trong tiếng Anh là từ nào?
+A. stroke paint
+*B. overlap
+C. piece
+D. mix
+Lời giải: overlap /ˌəʊvəˈlæp/ = chồng lên nhau, giao nhau.
+
+Câu 5. What does “radial gradient” /ˈreɪdiəl ˈɡreɪdiənt/ mean? · Từ tiếng Anh “radial gradient” nghĩa là gì?
+A. công cụ bút vẽ đường
+B. màu vẽ, nét viền
+C. hợp (gộp hình)
+*D. màu chuyển từ tâm
+Lời giải: radial gradient /ˈreɪdiəl ˈɡreɪdiənt/ = màu chuyển từ tâm.
+
+Câu 6. Which English word means “điểm dừng màu”? · “điểm dừng màu” trong tiếng Anh là từ nào?
+*A. stop
+B. operation
+C. take apart
+D. shortcut
+Lời giải: stop /stɒp/ = điểm dừng màu.
+
+Câu 7. What does “opacity” /əʊˈpæsəti/ mean? · Từ tiếng Anh “opacity” nghĩa là gì?
+A. độ sáng
+*B. độ đục (không trong suốt)
+C. phím tắt
+D. phép hiệu đối xứng
+Lời giải: opacity /əʊˈpæsəti/ = độ đục (không trong suốt).
+
+Câu 8. Which English word means “độ sáng”? · “độ sáng” trong tiếng Anh là từ nào?
+A. balloon
+B. stop
+*C. lightness
+D. difference
+Lời giải: lightness /ˈlaɪtnəs/ = độ sáng.
+
+Câu 9. What does “pencil” /ˈpensl/ mean? · Từ tiếng Anh “pencil” nghĩa là gì?
+A. màu vẽ, nét viền
+B. trái tim
+C. phím tắt
+*D. bút chì
+Lời giải: pencil /ˈpensl/ = bút chì.
+
+Câu 10. Which English word means “điểm”? · “điểm” trong tiếng Anh là từ nào?
+A. intersection
+B. drag
+C. difference
+*D. point
+Lời giải: point /pɔɪnt/ = điểm.
+
+Câu 11. What does “axis (axes)” /ˈæksɪs/ (/ˈæksiːz/) mean? · Từ tiếng Anh “axis (axes)” nghĩa là gì?
+A. lớp
+B. giao
+C. hướng
+*D. trục
+Lời giải: axis (axes) /ˈæksɪs/ (/ˈæksiːz/) = trục.
+
+Câu 12. Which English word means “tách ra”? · “tách ra” trong tiếng Anh là từ nào?
+A. arc
+B. width
+C. thick
+*D. take apart
+Lời giải: take apart /teɪk əˈpɑːt/ = tách ra.

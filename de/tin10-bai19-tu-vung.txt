@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “syntax error” /ˈsɪntæks ˈerə(r)/ mean? · Từ tiếng Anh “syntax error” nghĩa là gì?
+A. chia
+*B. lỗi cú pháp
+C. khác (không bằng)
+D. nằm ngoài
+Lời giải: syntax error /ˈsɪntæks ˈerə(r)/ = lỗi cú pháp.
+
+Câu 2. Which English word means “sai”? · “sai” trong tiếng Anh là từ nào?
+A. flowchart
+B. skip
+C. logical operator
+*D. false
+Lời giải: false /fɔːls/ = sai.
+
+Câu 3. What does “else” /els/ mean? · Từ tiếng Anh “else” nghĩa là gì?
+A. phép chia lấy dư (%)
+*B. ngược lại
+C. ki-lô-oát giờ (số điện)
+D. hóa đơn tiền điện
+Lời giải: else /els/ = ngược lại.
+
+Câu 4. Which English word means “nằm ngoài”? · “nằm ngoài” trong tiếng Anh là từ nào?
+*A. outside
+B. colon
+C. branching
+D. February
+Lời giải: outside /ˌaʊtˈsaɪd/ = nằm ngoài.
+
+Câu 5. What does “divisible” /dɪˈvɪzəbl/ mean? · Từ tiếng Anh “divisible” nghĩa là gì?
+A. bỏ qua
+*B. chia hết
+C. ki-lô-oát giờ (số điện)
+D. nhập
+Lời giải: divisible /dɪˈvɪzəbl/ = chia hết.
+
+Câu 6. Which English word means “giá trị”? · “giá trị” trong tiếng Anh là từ nào?
+A. input
+B. truth table
+C. short form
+*D. value
+Lời giải: value /ˈvæljuː/ = giá trị.
+
+Câu 7. What does “weight” /weɪt/ mean? · Từ tiếng Anh “weight” nghĩa là gì?
+A. dữ liệu thử
+B. bỏ qua
+*C. khối lượng
+D. cấu trúc
+Lời giải: weight /weɪt/ = khối lượng.
+
+Câu 8. Which English word means “nhập”? · “nhập” trong tiếng Anh là từ nào?
+*A. enter
+B. branching
+C. integer
+D. truth table
+Lời giải: enter /ˈentə(r)/ = nhập.
+
+Câu 9. What does “nested” /ˈnestɪd/ mean? · Từ tiếng Anh “nested” nghĩa là gì?
+A. cấu trúc
+*B. lồng nhau
+C. chia
+D. hoạt động
+Lời giải: nested /ˈnestɪd/ = lồng nhau.
+
+Câu 10. Which English word means “lệnh gán”? · “lệnh gán” trong tiếng Anh là từ nào?
+A. otherwise
+B. case-sensitive
+*C. assignment
+D. spell
+Lời giải: assignment /əˈsaɪnmənt/ = lệnh gán.
+
+Câu 11. What does “keyword” /ˈkiːwɜːd/ mean? · Từ tiếng Anh “keyword” nghĩa là gì?
+A. khối lượng
+B. số nguyên
+C. số dư
+*D. từ khóa
+Lời giải: keyword /ˈkiːwɜːd/ = từ khóa.
+
+Câu 12. Which English word means “lớn hơn”? · “lớn hơn” trong tiếng Anh là từ nào?
+*A. greater than
+B. skip
+C. Boolean
+D. round
+Lời giải: greater than /ˈɡreɪtə(r) ðən/ = lớn hơn.

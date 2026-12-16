@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “export” /ɪkˈspɔːt/ mean? · Từ tiếng Anh “export” nghĩa là gì?
+A. sao lưu
+B. bản sao
+*C. xuất ra
+D. xoá bỏ (bảng, CSDL)
+Lời giải: export /ɪkˈspɔːt/ = xuất ra.
+
+Câu 2. Which English word means “nạp”? · “nạp” trong tiếng Anh là từ nào?
+A. regularly
+*B. load
+C. export
+D. drop
+Lời giải: load /ləʊd/ = nạp.
+
+Câu 3. What does “back up” /bæk ʌp/ mean? · Từ tiếng Anh “back up” nghĩa là gì?
+A. sự cố
+B. xuất ra
+*C. sao lưu
+D. phục hồi
+Lời giải: back up /bæk ʌp/ = sao lưu.
+
+Câu 4. Which English word means “phục hồi”? · “phục hồi” trong tiếng Anh là từ nào?
+*A. restore
+B. load
+C. drop
+D. back up
+Lời giải: restore /rɪˈstɔː(r)/ = phục hồi.
+
+Câu 5. What does “regularly” /ˈreɡjələli/ mean? · Từ tiếng Anh “regularly” nghĩa là gì?
+A. sự cố
+B. nạp
+C. sao lưu
+*D. thường xuyên
+Lời giải: regularly /ˈreɡjələli/ = thường xuyên.
+
+Câu 6. Which English word means “sự cố”? · “sự cố” trong tiếng Anh là từ nào?
+A. restore
+*B. incident
+C. export
+D. regularly
+Lời giải: incident /ˈɪnsɪdənt/ = sự cố.
+
+Câu 7. What does “drop” /drɒp/ mean? · Từ tiếng Anh “drop” nghĩa là gì?
+A. thường xuyên
+B. xuất ra
+*C. xoá bỏ (bảng, CSDL)
+D. sao lưu
+Lời giải: drop /drɒp/ = xoá bỏ (bảng, CSDL).
+
+Câu 8. Which English word means “bản sao”? · “bản sao” trong tiếng Anh là từ nào?
+*A. copy
+B. export
+C. incident
+D. regularly
+Lời giải: copy /ˈkɒpi/ = bản sao.

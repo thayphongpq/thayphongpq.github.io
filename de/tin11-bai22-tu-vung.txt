@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “child row” /tʃaɪld rəʊ/ mean? · Từ tiếng Anh “child row” nghĩa là gì?
+A. dòng ở bảng cha
+B. mục nhập
+*C. dòng ở bảng con
+D. danh sách thả xuống
+Lời giải: child row /tʃaɪld rəʊ/ = dòng ở bảng con.
+
+Câu 2. Which English word means “thất bại, không đạt”? · “thất bại, không đạt” trong tiếng Anh là từ nào?
+A. protect
+*B. fail
+C. child row
+D. drop-down list
+Lời giải: fail /feɪl/ = thất bại, không đạt.
+
+Câu 3. What does “parent row” /ˈpeərənt rəʊ/ mean? · Từ tiếng Anh “parent row” nghĩa là gì?
+A. trùng lặp
+B. dòng ở bảng con
+*C. dòng ở bảng cha
+D. tính toàn vẹn
+Lời giải: parent row /ˈpeərənt rəʊ/ = dòng ở bảng cha.
+
+Câu 4. Which English word means “tính toàn vẹn”? · “tính toàn vẹn” trong tiếng Anh là từ nào?
+*A. integrity
+B. fail
+C. drop-down list
+D. parent row
+Lời giải: integrity /ɪnˈteɡrəti/ = tính toàn vẹn.
+
+Câu 5. What does “protect” /prəˈtekt/ mean? · Từ tiếng Anh “protect” nghĩa là gì?
+A. trùng lặp
+B. thất bại, không đạt
+C. dòng ở bảng cha
+*D. bảo vệ
+Lời giải: protect /prəˈtekt/ = bảo vệ.
+
+Câu 6. Which English word means “trùng lặp”? · “trùng lặp” trong tiếng Anh là từ nào?
+A. integrity
+*B. duplicate
+C. child row
+D. protect
+Lời giải: duplicate /ˈdjuːplɪkət/ = trùng lặp.
+
+Câu 7. What does “drop-down list” /ˈdrɒp daʊn lɪst/ mean? · Từ tiếng Anh “drop-down list” nghĩa là gì?
+A. bảo vệ
+B. dòng ở bảng con
+*C. danh sách thả xuống
+D. dòng ở bảng cha
+Lời giải: drop-down list /ˈdrɒp daʊn lɪst/ = danh sách thả xuống.
+
+Câu 8. Which English word means “mục nhập”? · “mục nhập” trong tiếng Anh là từ nào?
+*A. entry
+B. child row
+C. duplicate
+D. protect
+Lời giải: entry /ˈentri/ = mục nhập.

@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “margin” /ˈmɑːdʒɪn/ mean? · Từ tiếng Anh “margin” nghĩa là gì?
+A. vùng đệm
+B. mã định danh
+*C. lề khung
+D. nội dung
+Lời giải: margin /ˈmɑːdʒɪn/ = lề khung.
+
+Câu 2. Which English word means “mã định danh”? · “mã định danh” trong tiếng Anh là từ nào?
+A. inline
+B. content
+C. display
+*D. identifier
+Lời giải: identifier /aɪˈdentɪfaɪə/ = mã định danh.
+
+Câu 3. What does “content” /ˈkɒntent/ mean? · Từ tiếng Anh “content” nghĩa là gì?
+*A. nội dung
+B. khối (phần tử khối)
+C. lớp
+D. mã định danh
+Lời giải: content /ˈkɒntent/ = nội dung.
+
+Câu 4. Which English word means “hiển thị”? · “hiển thị” trong tiếng Anh là từ nào?
+*A. display
+B. block
+C. class
+D. content
+Lời giải: display /dɪˈspleɪ/ = hiển thị.
+
+Câu 5. What does “padding” /ˈpædɪŋ/ mean? · Từ tiếng Anh “padding” nghĩa là gì?
+A. mã định danh
+B. nội tuyến
+C. lề khung
+*D. vùng đệm
+Lời giải: padding /ˈpædɪŋ/ = vùng đệm.
+
+Câu 6. Which English word means “lớp”? · “lớp” trong tiếng Anh là từ nào?
+A. content
+*B. class
+C. block
+D. margin
+Lời giải: class /klɑːs/ = lớp.
+
+Câu 7. What does “inline” /ˈɪnlaɪn/ mean? · Từ tiếng Anh “inline” nghĩa là gì?
+*A. nội tuyến
+B. lớp
+C. khối (phần tử khối)
+D. nội dung
+Lời giải: inline /ˈɪnlaɪn/ = nội tuyến.
+
+Câu 8. Which English word means “khối (phần tử khối)”? · “khối (phần tử khối)” trong tiếng Anh là từ nào?
+A. identifier
+B. inline
+C. padding
+*D. block
+Lời giải: block /blɒk/ = khối (phần tử khối).

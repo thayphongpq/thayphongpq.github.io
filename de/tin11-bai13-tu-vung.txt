@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “record” /ˈrekɔːd/ mean? · Từ tiếng Anh “record” nghĩa là gì?
+*A. bản ghi
+B. liên kết dữ liệu
+C. kiểu dữ liệu
+D. khoá ngoài
+Lời giải: record /ˈrekɔːd/ = bản ghi.
+
+Câu 2. Which English word means “(thuộc) quan hệ”? · “(thuộc) quan hệ” trong tiếng Anh là từ nào?
+A. field
+B. record
+C. foreign key
+*D. relational
+Lời giải: relational /rɪˈleɪʃənl/ = (thuộc) quan hệ.
+
+Câu 3. What does “field” /fiːld/ mean? · Từ tiếng Anh “field” nghĩa là gì?
+A. (thuộc) quan hệ
+*B. trường
+C. khoá chính
+D. kiểu dữ liệu
+Lời giải: field /fiːld/ = trường.
+
+Câu 4. Which English word means “kiểu dữ liệu”? · “kiểu dữ liệu” trong tiếng Anh là từ nào?
+A. join
+B. field
+*C. data type
+D. foreign key
+Lời giải: data type /ˈdeɪtə taɪp/ = kiểu dữ liệu.
+
+Câu 5. What does “join” /dʒɔɪn/ mean? · Từ tiếng Anh “join” nghĩa là gì?
+*A. liên kết dữ liệu
+B. bản ghi
+C. khoá chính
+D. mô hình
+Lời giải: join /dʒɔɪn/ = liên kết dữ liệu.
+
+Câu 6. Which English word means “khoá ngoài”? · “khoá ngoài” trong tiếng Anh là từ nào?
+A. data type
+B. record
+C. model
+*D. foreign key
+Lời giải: foreign key /ˈfɒrən kiː/ = khoá ngoài.
+
+Câu 7. What does “primary key” /ˈpraɪməri kiː/ mean? · Từ tiếng Anh “primary key” nghĩa là gì?
+A. mô hình
+B. trường
+*C. khoá chính
+D. (thuộc) quan hệ
+Lời giải: primary key /ˈpraɪməri kiː/ = khoá chính.
+
+Câu 8. Which English word means “mô hình”? · “mô hình” trong tiếng Anh là từ nào?
+A. foreign key
+B. data type
+*C. model
+D. join
+Lời giải: model /ˈmɒdl/ = mô hình.

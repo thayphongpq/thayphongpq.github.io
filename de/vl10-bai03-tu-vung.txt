@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “output” /ˈaʊtpʊt/ mean? · Từ tiếng Anh “output” nghĩa là gì?
+*A. đầu ra
+B. sai số
+C. tốc độ trung bình
+D. cổng quang điện
+Lời giải: output /ˈaʊtpʊt/ = đầu ra.
+
+Câu 2. Which English word means “sai số dụng cụ”? · “sai số dụng cụ” trong tiếng Anh là từ nào?
+A. set to zero
+B. measurement
+C. swing
+*D. instrument error
+Lời giải: instrument error /ˈɪnstrəmənt ˈerə(r)/ = sai số dụng cụ.
+
+Câu 3. What does “product” /ˈprɒdʌkt/ mean? · Từ tiếng Anh “product” nghĩa là gì?
+A. ô (bảng tính)
+B. cài đặt
+C. phép đo gián tiếp
+*D. tích
+Lời giải: product /ˈprɒdʌkt/ = tích.
+
+Câu 4. Which English word means “phép đo trực tiếp”? · “phép đo trực tiếp” trong tiếng Anh là từ nào?
+A. trial
+*B. direct measurement
+C. product
+D. set to zero
+Lời giải: direct measurement /dəˈrekt ˈmeʒəmənt/ = phép đo trực tiếp.
+
+Câu 5. What does “record” /rɪˈkɔːd/ mean? · Từ tiếng Anh “record” nghĩa là gì?
+*A. ghi lại
+B. bài tập về nhà
+C. đồng hồ bấm giây
+D. tốc độ trung bình
+Lời giải: record /rɪˈkɔːd/ = ghi lại.
+
+Câu 6. Which English word means “phép đo”? · “phép đo” trong tiếng Anh là từ nào?
+A. smallest division
+B. output
+*C. measurement
+D. stopwatch
+Lời giải: measurement /ˈmeʒəmənt/ = phép đo.
+
+Câu 7. What does “round” /raʊnd/ mean? · Từ tiếng Anh “round” nghĩa là gì?
+A. làm sạch dữ liệu
+B. hiệu
+C. chu kì
+*D. làm tròn
+Lời giải: round /raʊnd/ = làm tròn.
+
+Câu 8. Which English word means “sai số hệ thống”? · “sai số hệ thống” trong tiếng Anh là từ nào?
+A. absolute error
+B. result
+*C. systematic error
+D. direct measurement
+Lời giải: systematic error /ˌsɪstəˈmætɪk ˈerə(r)/ = sai số hệ thống.
+
+Câu 9. What does “balance” /ˈbæləns/ mean? · Từ tiếng Anh “balance” nghĩa là gì?
+A. khối lượng riêng
+B. cài đặt
+*C. cân
+D. sai số thị sai
+Lời giải: balance /ˈbæləns/ = cân.
+
+Câu 10. Which English word means “đoán”? · “đoán” trong tiếng Anh là từ nào?
+A. stopwatch
+B. light gate
+C. swing
+*D. guess
+Lời giải: guess /ɡes/ = đoán.
+
+Câu 11. What does “prediction” /prɪˈdɪkʃn/ mean? · Từ tiếng Anh “prediction” nghĩa là gì?
+A. tổng
+B. sai số tỉ đối
+C. cân
+*D. dự đoán
+Lời giải: prediction /prɪˈdɪkʃn/ = dự đoán.
+
+Câu 12. Which English word means “ô (bảng tính)”? · “ô (bảng tính)” trong tiếng Anh là từ nào?
+A. absolute error
+*B. cell
+C. accurate
+D. instrument
+Lời giải: cell /sel/ = ô (bảng tính).

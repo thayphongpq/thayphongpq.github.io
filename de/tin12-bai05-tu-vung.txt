@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “driver” /ˈdraɪvə/ mean? · Từ tiếng Anh “driver” nghĩa là gì?
+A. chỉ đọc
+B. tường lửa
+*C. trình điều khiển
+D. chia sẻ
+Lời giải: driver /ˈdraɪvə/ = trình điều khiển.
+
+Câu 2. Which English word means “quyền truy cập”? · “quyền truy cập” trong tiếng Anh là từ nào?
+A. read-only
+B. firewall
+*C. permission
+D. network path
+Lời giải: permission /pəˈmɪʃn/ = quyền truy cập.
+
+Câu 3. What does “read-only” /ˌriːd ˈəʊnli/ mean? · Từ tiếng Anh “read-only” nghĩa là gì?
+A. phát hiện mạng
+B. tài nguyên
+C. quyền truy cập
+*D. chỉ đọc
+Lời giải: read-only /ˌriːd ˈəʊnli/ = chỉ đọc.
+
+Câu 4. Which English word means “tường lửa”? · “tường lửa” trong tiếng Anh là từ nào?
+A. network path
+*B. firewall
+C. read-only
+D. share
+Lời giải: firewall /ˈfaɪəwɔːl/ = tường lửa.
+
+Câu 5. What does “network discovery” /ˈnetwɜːk dɪˈskʌvəri/ mean? · Từ tiếng Anh “network discovery” nghĩa là gì?
+*A. phát hiện mạng
+B. chỉ đọc
+C. đường dẫn mạng
+D. tài nguyên
+Lời giải: network discovery /ˈnetwɜːk dɪˈskʌvəri/ = phát hiện mạng.
+
+Câu 6. Which English word means “tài nguyên”? · “tài nguyên” trong tiếng Anh là từ nào?
+A. driver
+B. firewall
+*C. resource
+D. share
+Lời giải: resource /rɪˈzɔːs/ = tài nguyên.
+
+Câu 7. What does “share” /ʃeə/ mean? · Từ tiếng Anh “share” nghĩa là gì?
+A. quyền truy cập
+B. tường lửa
+*C. chia sẻ
+D. trình điều khiển
+Lời giải: share /ʃeə/ = chia sẻ.
+
+Câu 8. Which English word means “đường dẫn mạng”? · “đường dẫn mạng” trong tiếng Anh là từ nào?
+A. share
+B. driver
+C. read-only
+*D. network path
+Lời giải: network path /ˈnetwɜːk ˌpɑːθ/ = đường dẫn mạng.

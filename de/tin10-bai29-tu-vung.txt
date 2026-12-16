@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “logic error” /ˈlɒdʒɪk ˈerə(r)/ mean? · Từ tiếng Anh “logic error” nghĩa là gì?
+A. đối số
+B. danh sách rỗng
+*C. lỗi logic
+D. sai
+Lời giải: logic error /ˈlɒdʒɪk ˈerə(r)/ = lỗi logic.
+
+Câu 2. Which English word means “đánh vần”? · “đánh vần” trong tiếng Anh là từ nào?
+A. divisor
+B. false
+C. row
+*D. spell
+Lời giải: spell /spel/ = đánh vần.
+
+Câu 3. What does “callable” /ˈkɔːləbl/ mean? · Từ tiếng Anh “callable” nghĩa là gì?
+A. gỡ lỗi
+B. sai
+*C. gọi được (như hàm)
+D. tổng kết
+Lời giải: callable /ˈkɔːləbl/ = gọi được (như hàm).
+
+Câu 4. Which English word means “dấu hai chấm”? · “dấu hai chấm” trong tiếng Anh là từ nào?
+A. index
+*B. colon
+C. team
+D. anonymous
+Lời giải: colon /ˈkəʊlən/ = dấu hai chấm.
+
+Câu 5. What does “comment” /ˈkɒment/ mean? · Từ tiếng Anh “comment” nghĩa là gì?
+A. độ dài
+*B. chú thích
+C. không hợp lệ
+D. ngoại trừ (khối bắt lỗi)
+Lời giải: comment /ˈkɒment/ = chú thích.
+
+Câu 6. Which English word means “lỗi khi đang chạy (lỗi Runtime)”? · “lỗi khi đang chạy (lỗi Runtime)” trong tiếng Anh là từ nào?
+A. element
+B. debug
+*C. runtime error
+D. fix
+Lời giải: runtime error /ˈrʌntaɪm ˈerə(r)/ = lỗi khi đang chạy (lỗi Runtime).
+
+Câu 7. What does “increasing order” /ɪnˈkriːsɪŋ ˈɔːdə(r)/ mean? · Từ tiếng Anh “increasing order” nghĩa là gì?
+A. bài tập về nhà
+*B. thứ tự tăng dần
+C. lời giải thích
+D. chỉ số
+Lời giải: increasing order /ɪnˈkriːsɪŋ ˈɔːdə(r)/ = thứ tự tăng dần.
+
+Câu 8. Which English word means “lỗi giá trị”? · “lỗi giá trị” trong tiếng Anh là từ nào?
+*A. ValueError
+B. colon
+C. error message
+D. anonymous
+Lời giải: ValueError /ˈvæljuː ˈerə(r)/ = lỗi giá trị.
+
+Câu 9. What does “sum” /sʌm/ mean? · Từ tiếng Anh “sum” nghĩa là gì?
+A. lỗi thụt lề
+*B. tổng
+C. số nguyên
+D. mã lỗi
+Lời giải: sum /sʌm/ = tổng.
+
+Câu 10. Which English word means “số nguyên”? · “số nguyên” trong tiếng Anh là từ nào?
+A. colon
+*B. integer
+C. callable
+D. type
+Lời giải: integer /ˈɪntɪdʒə(r)/ = số nguyên.
+
+Câu 11. What does “catch an error” /kætʃ ən ˈerə(r)/ mean? · Từ tiếng Anh “catch an error” nghĩa là gì?
+A. sửa
+*B. bẫy lỗi, bắt lỗi
+C. gỡ lỗi
+D. sắp xếp
+Lời giải: catch an error /kætʃ ən ˈerə(r)/ = bẫy lỗi, bắt lỗi.
+
+Câu 12. Which English word means “định nghĩa”? · “định nghĩa” trong tiếng Anh là từ nào?
+A. except
+B. keyword
+*C. define
+D. IndexError
+Lời giải: define /dɪˈfaɪn/ = định nghĩa.

@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “peak” /piːk/ mean? · Từ tiếng Anh “peak” nghĩa là gì?
+A. căn bậc hai
+B. mô phỏng
+C. cách làm, bài làm
+*D. đỉnh
+Lời giải: peak /piːk/ = đỉnh.
+
+Câu 2. Which English word means “(một cách) điều hoà”? · “(một cách) điều hoà” trong tiếng Anh là từ nào?
+*A. harmonically
+B. time step
+C. square root
+D. angular frequency
+Lời giải: harmonically /hɑːˈmɒnɪkli/ = (một cách) điều hoà.
+
+Câu 3. What does “vector” /ˈvektə(r)/ mean? · Từ tiếng Anh “vector” nghĩa là gì?
+*A. vectơ
+B. thay (số)
+C. chu kì
+D. đổi chiều
+Lời giải: vector /ˈvektə(r)/ = vectơ.
+
+Câu 4. Which English word means “cùng pha”? · “cùng pha” trong tiếng Anh là từ nào?
+A. data
+*B. in phase
+C. speed up
+D. simulation
+Lời giải: in phase /ɪn feɪz/ = cùng pha.
+
+Câu 5. What does “data” /ˈdeɪtə/ mean? · Từ tiếng Anh “data” nghĩa là gì?
+A. hướng về
+*B. dữ liệu
+C. phòng thí nghiệm ảo
+D. cách làm, bài làm
+Lời giải: data /ˈdeɪtə/ = dữ liệu.
+
+Câu 6. Which English word means “độc lập với thời gian”? · “độc lập với thời gian” trong tiếng Anh là từ nào?
+A. horizontal
+B. period
+C. time step
+*D. time-independent
+Lời giải: time-independent /taɪm ˌɪndɪˈpendənt/ = độc lập với thời gian.
+
+Câu 7. What does “half a period” /hɑːf ə ˈpɪəriəd/ mean? · Từ tiếng Anh “half a period” nghĩa là gì?
+A. phòng thí nghiệm ảo
+*B. nửa chu kì
+C. may mắn
+D. pha
+Lời giải: half a period /hɑːf ə ˈpɪəriəd/ = nửa chu kì.
+
+Câu 8. Which English word means “pha”? · “pha” trong tiếng Anh là từ nào?
+A. box
+B. period
+C. input
+*D. phase
+Lời giải: phase /feɪz/ = pha.
+
+Câu 9. What does “card” /kɑːd/ mean? · Từ tiếng Anh “card” nghĩa là gì?
+A. biên độ
+B. nằm ngang
+C. nằm ngang, phẳng
+*D. thẻ
+Lời giải: card /kɑːd/ = thẻ.
+
+Câu 10. Which English word means “thay (số)”? · “thay (số)” trong tiếng Anh là từ nào?
+A. simple harmonic motion
+*B. substitute
+C. screenshot
+D. velocity
+Lời giải: substitute /ˈsʌbstɪtjuːt/ = thay (số).
+
+Câu 11. What does “false” /fɔːls/ mean? · Từ tiếng Anh “false” nghĩa là gì?
+*A. sai
+B. đổi chiều
+C. milimét
+D. chu kì
+Lời giải: false /fɔːls/ = sai.
+
+Câu 12. Which English word means “phương trình”? · “phương trình” trong tiếng Anh là từ nào?
+A. harmonically
+B. magnitude
+C. point towards
+*D. equation
+Lời giải: equation /ɪˈkweɪʒn/ = phương trình.

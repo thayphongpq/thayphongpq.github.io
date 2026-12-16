@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “false” /fɔːls/ mean? · Từ tiếng Anh “false” nghĩa là gì?
+*A. sai
+B. dấu gạch ngang
+C. đội
+D. lần theo
+Lời giải: false /fɔːls/ = sai.
+
+Câu 2. Which English word means “họ tên đầy đủ”? · “họ tên đầy đủ” trong tiếng Anh là từ nào?
+*A. full name
+B. subtract
+C. separated by
+D. parent string
+Lời giải: full name /fʊl neɪm/ = họ tên đầy đủ.
+
+Câu 3. What does “not equal to” /nɒt ˈiːkwəl tuː/ mean? · Từ tiếng Anh “not equal to” nghĩa là gì?
+*A. khác
+B. thứ tự
+C. câu lệnh/câu hỏi gửi AI
+D. giá trị lôgic
+Lời giải: not equal to /nɒt ˈiːkwəl tuː/ = khác.
+
+Câu 4. Which English word means “chỉ số”? · “chỉ số” trong tiếng Anh là từ nào?
+A. result
+B. part
+*C. index
+D. separated by
+Lời giải: index /ˈɪndeks/ = chỉ số.
+
+Câu 5. What does “practice” /ˈpræktɪs/ mean? · Từ tiếng Anh “practice” nghĩa là gì?
+A. ước chung lớn nhất
+B. câu phát biểu
+C. nối
+*D. thực hành
+Lời giải: practice /ˈpræktɪs/ = thực hành.
+
+Câu 6. Which English word means “hộp”? · “hộp” trong tiếng Anh là từ nào?
+A. point
+*B. box
+C. output
+D. split
+Lời giải: box /bɒks/ = hộp.
+
+Câu 7. What does “task” /tɑːsk/ mean? · Từ tiếng Anh “task” nghĩa là gì?
+A. từ đơn
+*B. nhiệm vụ
+C. khác
+D. biểu thức
+Lời giải: task /tɑːsk/ = nhiệm vụ.
+
+Câu 8. Which English word means “câu lệnh/câu hỏi gửi AI”? · “câu lệnh/câu hỏi gửi AI” trong tiếng Anh là từ nào?
+A. row
+B. box
+*C. prompt
+D. column
+Lời giải: prompt /prɒmpt/ = câu lệnh/câu hỏi gửi AI.
+
+Câu 9. What does “trace” /treɪs/ mean? · Từ tiếng Anh “trace” nghĩa là gì?
+A. phần tử
+B. may mắn
+*C. lần theo
+D. phương thức
+Lời giải: trace /treɪs/ = lần theo.
+
+Câu 10. Which English word means “ước chung lớn nhất”? · “ước chung lớn nhất” trong tiếng Anh là từ nào?
+A. spell
+*B. greatest common divisor (GCD)
+C. convert
+D. substring
+Lời giải: greatest common divisor (GCD) /ˈɡreɪtɪst ˈkɒmən dɪˈvaɪzə(r)/ = ước chung lớn nhất.
+
+Câu 11. What does “part” /pɑːt/ mean? · Từ tiếng Anh “part” nghĩa là gì?
+A. bước
+B. danh sách
+*C. một phần
+D. dấu phẩy
+Lời giải: part /pɑːt/ = một phần.
+
+Câu 12. Which English word means “trừ”? · “trừ” trong tiếng Anh là từ nào?
+A. sum
+B. trace
+*C. subtract
+D. return
+Lời giải: subtract /səbˈtrækt/ = trừ.

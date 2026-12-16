@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “submit” /səbˈmɪt/ mean? · Từ tiếng Anh “submit” nghĩa là gì?
+A. nhãn
+B. danh sách thả xuống
+*C. gửi
+D. nút chọn một
+Lời giải: submit /səbˈmɪt/ = gửi.
+
+Câu 2. Which English word means “danh sách thả xuống”? · “danh sách thả xuống” trong tiếng Anh là từ nào?
+A. input field
+B. radio button
+C. password
+*D. drop-down list
+Lời giải: drop-down list /ˈdrɒp daʊn lɪst/ = danh sách thả xuống.
+
+Câu 3. What does “radio button” /ˈreɪdiəʊ ˈbʌtn/ mean? · Từ tiếng Anh “radio button” nghĩa là gì?
+*A. nút chọn một
+B. biểu mẫu
+C. ô đánh dấu
+D. danh sách thả xuống
+Lời giải: radio button /ˈreɪdiəʊ ˈbʌtn/ = nút chọn một.
+
+Câu 4. Which English word means “mật khẩu”? · “mật khẩu” trong tiếng Anh là từ nào?
+*A. password
+B. form
+C. checkbox
+D. radio button
+Lời giải: password /ˈpɑːswɜːd/ = mật khẩu.
+
+Câu 5. What does “label” /ˈleɪbl/ mean? · Từ tiếng Anh “label” nghĩa là gì?
+A. danh sách thả xuống
+B. ô nhập
+C. gửi
+*D. nhãn
+Lời giải: label /ˈleɪbl/ = nhãn.
+
+Câu 6. Which English word means “ô đánh dấu”? · “ô đánh dấu” trong tiếng Anh là từ nào?
+A. radio button
+*B. checkbox
+C. form
+D. submit
+Lời giải: checkbox /ˈtʃekbɒks/ = ô đánh dấu.
+
+Câu 7. What does “input field” /ˈɪnpʊt fiːld/ mean? · Từ tiếng Anh “input field” nghĩa là gì?
+*A. ô nhập
+B. ô đánh dấu
+C. biểu mẫu
+D. nút chọn một
+Lời giải: input field /ˈɪnpʊt fiːld/ = ô nhập.
+
+Câu 8. Which English word means “biểu mẫu”? · “biểu mẫu” trong tiếng Anh là từ nào?
+A. drop-down list
+B. input field
+C. label
+*D. form
+Lời giải: form /fɔːm/ = biểu mẫu.

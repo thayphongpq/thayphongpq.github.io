@@ -1,0 +1,73 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “peripheral device” /pəˈrɪfərəl dɪˈvaɪs/ mean? · Từ tiếng Anh “peripheral device” nghĩa là gì?
+A. cắm là chạy
+B. cổng kết nối
+C. tần số quét
+*D. thiết bị ngoại vi
+Lời giải: peripheral device /pəˈrɪfərəl dɪˈvaɪs/ = thiết bị ngoại vi.
+
+Câu 2. Which English word means “thời gian phản hồi”? · “thời gian phản hồi” trong tiếng Anh là từ nào?
+A. driver
+*B. response time
+C. resolution
+D. plug and play
+Lời giải: response time /rɪˈspɒns taɪm/ = thời gian phản hồi.
+
+Câu 3. What does “dpi (dots per inch)” /ˌdiː piː ˈaɪ/ mean? · Từ tiếng Anh “dpi (dots per inch)” nghĩa là gì?
+A. độ phân giải
+B. tần số quét
+C. cắm là chạy
+*D. số điểm trên một inch
+Lời giải: dpi (dots per inch) /ˌdiː piː ˈaɪ/ = số điểm trên một inch.
+
+Câu 4. Which English word means “cắm là chạy”? · “cắm là chạy” trong tiếng Anh là từ nào?
+A. peripheral
+B. dpi (dots per inch)
+C. port
+*D. plug and play
+Lời giải: plug and play /ˌplʌɡ ən ˈpleɪ/ = cắm là chạy.
+
+Câu 5. What does “refresh rate” /rɪˈfreʃ reɪt/ mean? · Từ tiếng Anh “refresh rate” nghĩa là gì?
+*A. tần số quét
+B. thiết bị ngoại vi
+C. cổng kết nối
+D. số điểm trên một inch
+Lời giải: refresh rate /rɪˈfreʃ reɪt/ = tần số quét.
+
+Câu 6. Which English word means “trình điều khiển”? · “trình điều khiển” trong tiếng Anh là từ nào?
+A. peripheral device
+B. dpi (dots per inch)
+C. plug and play
+*D. driver
+Lời giải: driver /ˈdraɪvə(r)/ = trình điều khiển.
+
+Câu 7. What does “resolution” /ˌrezəˈluːʃn/ mean? · Từ tiếng Anh “resolution” nghĩa là gì?
+A. trình điều khiển
+B. ngoại vi
+C. thời gian phản hồi
+*D. độ phân giải
+Lời giải: resolution /ˌrezəˈluːʃn/ = độ phân giải.
+
+Câu 8. Which English word means “ngoại vi”? · “ngoại vi” trong tiếng Anh là từ nào?
+A. plug and play
+B. response time
+*C. peripheral
+D. dpi (dots per inch)
+Lời giải: peripheral /pəˈrɪfərəl/ = ngoại vi.
+
+Câu 9. What does “port” /pɔːt/ mean? · Từ tiếng Anh “port” nghĩa là gì?
+*A. cổng kết nối
+B. ngoại vi
+C. ghép đôi
+D. cắm là chạy
+Lời giải: port /pɔːt/ = cổng kết nối.
+
+Câu 10. Which English word means “ghép đôi”? · “ghép đôi” trong tiếng Anh là từ nào?
+A. response time
+B. resolution
+C. dpi (dots per inch)
+*D. pair
+Lời giải: pair /peə(r)/ = ghép đôi.

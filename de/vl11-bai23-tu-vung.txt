@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “temperature coefficient” /ˈtemprətʃə ˌkəʊɪˈfɪʃnt/ mean? · Từ tiếng Anh “temperature coefficient” nghĩa là gì?
+A. đọc (giá trị trên đồ thị)
+*B. hệ số nhiệt điện trở
+C. tỉ lệ nghịch
+D. va chạm
+Lời giải: temperature coefficient /ˈtemprətʃə ˌkəʊɪˈfɪʃnt/ = hệ số nhiệt điện trở.
+
+Câu 2. Which English word means “đèn LED”? · “đèn LED” trong tiếng Anh là từ nào?
+A. origin
+*B. LED
+C. straight line
+D. circuit
+Lời giải: LED /ˌel iː ˈdiː/ = đèn LED.
+
+Câu 3. What does “straight line” /streɪt laɪn/ mean? · Từ tiếng Anh “straight line” nghĩa là gì?
+A. tiết diện
+B. kilôôm
+C. nhiệt độ
+*D. đường thẳng
+Lời giải: straight line /streɪt laɪn/ = đường thẳng.
+
+Câu 4. Which English word means “dây đốt nóng”? · “dây đốt nóng” trong tiếng Anh là từ nào?
+A. characteristic
+B. conductor
+*C. heating element
+D. series
+Lời giải: heating element /ˈhiːtɪŋ ˈelɪmənt/ = dây đốt nóng.
+
+Câu 5. What does “ohmic” /ˈəʊmɪk/ mean? · Từ tiếng Anh “ohmic” nghĩa là gì?
+A. dây tóc
+*B. tuân theo định luật Ohm
+C. ôm
+D. đặc trưng
+Lời giải: ohmic /ˈəʊmɪk/ = tuân theo định luật Ohm.
+
+Câu 6. Which English word means “cản trở”? · “cản trở” trong tiếng Anh là từ nào?
+A. vibrate
+B. insulated flask
+C. gradient
+*D. oppose
+Lời giải: oppose /əˈpəʊz/ = cản trở.
+
+Câu 7. What does “conductor” /kənˈdʌktə(r)/ mean? · Từ tiếng Anh “conductor” nghĩa là gì?
+A. đặc trưng
+*B. vật dẫn
+C. bình cách nhiệt
+D. nhánh
+Lời giải: conductor /kənˈdʌktə(r)/ = vật dẫn.
+
+Câu 8. Which English word means “bóng đèn”? · “bóng đèn” trong tiếng Anh là từ nào?
+*A. bulb
+B. characteristic
+C. screenshot
+D. heating element
+Lời giải: bulb /bʌlb/ = bóng đèn.
+
+Câu 9. What does “resistivity” /ˌriːzɪˈstɪvəti/ mean? · Từ tiếng Anh “resistivity” nghĩa là gì?
+*A. điện trở suất
+B. biểu đồ phân tán
+C. tiết diện
+D. đọc (giá trị trên đồ thị)
+Lời giải: resistivity /ˌriːzɪˈstɪvəti/ = điện trở suất.
+
+Câu 10. Which English word means “biến trở”? · “biến trở” trong tiếng Anh là từ nào?
+A. oppose
+B. branch
+*C. rheostat
+D. conductance
+Lời giải: rheostat /ˈriːəstæt/ = biến trở.
+
+Câu 11. What does “inversely proportional” /ˌɪnvɜːsli prəˈpɔːʃənl/ mean? · Từ tiếng Anh “inversely proportional” nghĩa là gì?
+A. cản trở
+*B. tỉ lệ nghịch
+C. đọc (giá trị trên đồ thị)
+D. điện trở suất
+Lời giải: inversely proportional /ˌɪnvɜːsli prəˈpɔːʃənl/ = tỉ lệ nghịch.
+
+Câu 12. Which English word means “gạch chân”? · “gạch chân” trong tiếng Anh là từ nào?
+A. LED
+B. trend line
+*C. underline
+D. ammeter
+Lời giải: underline /ˌʌndəˈlaɪn/ = gạch chân.

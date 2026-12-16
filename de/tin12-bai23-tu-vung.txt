@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “purpose” /ˈpɜːpəs/ mean? · Từ tiếng Anh “purpose” nghĩa là gì?
+*A. mục đích
+B. bố cục
+C. đối tượng người xem
+D. biểu tượng trên thẻ
+Lời giải: purpose /ˈpɜːpəs/ = mục đích.
+
+Câu 2. Which English word means “phần chân trang”? · “phần chân trang” trong tiếng Anh là từ nào?
+*A. footer
+B. purpose
+C. header
+D. layout
+Lời giải: footer /ˈfʊtə/ = phần chân trang.
+
+Câu 3. What does “audience” /ˈɔːdiəns/ mean? · Từ tiếng Anh “audience” nghĩa là gì?
+*A. đối tượng người xem
+B. phần chân trang
+C. biểu tượng trên thẻ
+D. phần đầu trang
+Lời giải: audience /ˈɔːdiəns/ = đối tượng người xem.
+
+Câu 4. Which English word means “phần đầu trang”? · “phần đầu trang” trong tiếng Anh là từ nào?
+A. purpose
+*B. header
+C. layout
+D. footer
+Lời giải: header /ˈhedə/ = phần đầu trang.
+
+Câu 5. What does “body” /ˈbɒdi/ mean? · Từ tiếng Anh “body” nghĩa là gì?
+*A. phần thân trang
+B. biểu tượng trên thẻ
+C. phần chân trang
+D. đối tượng người xem
+Lời giải: body /ˈbɒdi/ = phần thân trang.
+
+Câu 6. Which English word means “biểu tượng trên thẻ”? · “biểu tượng trên thẻ” trong tiếng Anh là từ nào?
+*A. favicon
+B. navigation bar
+C. purpose
+D. footer
+Lời giải: favicon /ˈfævɪkɒn/ = biểu tượng trên thẻ.
+
+Câu 7. What does “layout” /ˈleɪaʊt/ mean? · Từ tiếng Anh “layout” nghĩa là gì?
+A. đối tượng người xem
+B. phần đầu trang
+C. phần thân trang
+*D. bố cục
+Lời giải: layout /ˈleɪaʊt/ = bố cục.
+
+Câu 8. Which English word means “thanh điều hướng”? · “thanh điều hướng” trong tiếng Anh là từ nào?
+A. header
+*B. navigation bar
+C. audience
+D. body
+Lời giải: navigation bar /ˌnævɪˈɡeɪʃn bɑː/ = thanh điều hướng.

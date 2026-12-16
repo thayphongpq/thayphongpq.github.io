@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “hue” /hjuː/ mean? · Từ tiếng Anh “hue” nghĩa là gì?
+A. anh em
+B. con cháu
+*C. vùng màu
+D. nền
+Lời giải: hue /hjuː/ = vùng màu.
+
+Câu 2. Which English word means “con cháu”? · “con cháu” trong tiếng Anh là từ nào?
+A. lightness
+B. background
+C. hexadecimal
+*D. descendant
+Lời giải: descendant /dɪˈsendənt/ = con cháu.
+
+Câu 3. What does “background” /ˈbækɡraʊnd/ mean? · Từ tiếng Anh “background” nghĩa là gì?
+*A. nền
+B. độ bão hoà
+C. khung viền
+D. con cháu
+Lời giải: background /ˈbækɡraʊnd/ = nền.
+
+Câu 4. Which English word means “hệ thập lục phân (hệ 16)”? · “hệ thập lục phân (hệ 16)” trong tiếng Anh là từ nào?
+*A. hexadecimal
+B. saturation
+C. border
+D. background
+Lời giải: hexadecimal /ˌheksəˈdesɪml/ = hệ thập lục phân (hệ 16).
+
+Câu 5. What does “sibling” /ˈsɪblɪŋ/ mean? · Từ tiếng Anh “sibling” nghĩa là gì?
+A. con cháu
+B. độ sáng
+C. vùng màu
+*D. anh em
+Lời giải: sibling /ˈsɪblɪŋ/ = anh em.
+
+Câu 6. Which English word means “khung viền”? · “khung viền” trong tiếng Anh là từ nào?
+A. background
+*B. border
+C. saturation
+D. hue
+Lời giải: border /ˈbɔːdə/ = khung viền.
+
+Câu 7. What does “lightness” /ˈlaɪtnəs/ mean? · Từ tiếng Anh “lightness” nghĩa là gì?
+*A. độ sáng
+B. khung viền
+C. độ bão hoà
+D. nền
+Lời giải: lightness /ˈlaɪtnəs/ = độ sáng.
+
+Câu 8. Which English word means “độ bão hoà”? · “độ bão hoà” trong tiếng Anh là từ nào?
+A. descendant
+B. lightness
+C. sibling
+*D. saturation
+Lời giải: saturation /ˌsætʃəˈreɪʃn/ = độ bão hoà.

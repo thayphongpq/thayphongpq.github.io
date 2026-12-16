@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “row” /rəʊ/ mean? · Từ tiếng Anh “row” nghĩa là gì?
+A. danh sách không có thứ tự
+B. danh sách lồng nhau
+*C. hàng
+D. danh sách có thứ tự
+Lời giải: row /rəʊ/ = hàng.
+
+Câu 2. Which English word means “gộp”? · “gộp” trong tiếng Anh là từ nào?
+A. unordered list
+B. nested list
+*C. merge
+D. cell
+Lời giải: merge /mɜːdʒ/ = gộp.
+
+Câu 3. What does “unordered list” /ʌnˈɔːdəd lɪst/ mean? · Từ tiếng Anh “unordered list” nghĩa là gì?
+A. dấu đầu dòng
+B. cột
+C. gộp
+*D. danh sách không có thứ tự
+Lời giải: unordered list /ʌnˈɔːdəd lɪst/ = danh sách không có thứ tự.
+
+Câu 4. Which English word means “danh sách lồng nhau”? · “danh sách lồng nhau” trong tiếng Anh là từ nào?
+A. cell
+*B. nested list
+C. unordered list
+D. ordered list
+Lời giải: nested list /ˈnestɪd lɪst/ = danh sách lồng nhau.
+
+Câu 5. What does “bullet” /ˈbʊlɪt/ mean? · Từ tiếng Anh “bullet” nghĩa là gì?
+*A. dấu đầu dòng
+B. danh sách không có thứ tự
+C. ô
+D. cột
+Lời giải: bullet /ˈbʊlɪt/ = dấu đầu dòng.
+
+Câu 6. Which English word means “cột”? · “cột” trong tiếng Anh là từ nào?
+A. row
+B. nested list
+*C. column
+D. ordered list
+Lời giải: column /ˈkɒləm/ = cột.
+
+Câu 7. What does “ordered list” /ˈɔːdəd lɪst/ mean? · Từ tiếng Anh “ordered list” nghĩa là gì?
+A. gộp
+B. danh sách lồng nhau
+*C. danh sách có thứ tự
+D. hàng
+Lời giải: ordered list /ˈɔːdəd lɪst/ = danh sách có thứ tự.
+
+Câu 8. Which English word means “ô”? · “ô” trong tiếng Anh là từ nào?
+A. ordered list
+B. row
+C. unordered list
+*D. cell
+Lời giải: cell /sel/ = ô.

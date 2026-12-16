@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “motion tracking” /ˈməʊʃn ˈtrækɪŋ/ mean? · Từ tiếng Anh “motion tracking” nghĩa là gì?
+A. lực căng
+*B. theo dõi chuyển động
+C. chu kì
+D. điều kiện
+Lời giải: motion tracking /ˈməʊʃn ˈtrækɪŋ/ = theo dõi chuyển động.
+
+Câu 2. Which English word means “tần số âm cơ bản”? · “tần số âm cơ bản” trong tiếng Anh là từ nào?
+A. reflection
+*B. fundamental frequency
+C. fret
+D. wind instrument
+Lời giải: fundamental frequency /ˌfʌndəˈmentl ˈfriːkwənsi/ = tần số âm cơ bản.
+
+Câu 3. What does “report” /rɪˈpɔːt/ mean? · Từ tiếng Anh “report” nghĩa là gì?
+A. đầu hở
+*B. báo cáo
+C. âm bổng
+D. dao động
+Lời giải: report /rɪˈpɔːt/ = báo cáo.
+
+Câu 4. Which English word means “sóng dừng”? · “sóng dừng” trong tiếng Anh là từ nào?
+A. second harmonic
+*B. standing wave
+C. open end
+D. including
+Lời giải: standing wave /ˈstændɪŋ weɪv/ = sóng dừng.
+
+Câu 5. What does “node” /nəʊd/ mean? · Từ tiếng Anh “node” nghĩa là gì?
+*A. nút
+B. gảy (đàn)
+C. hệ thống cảnh báo
+D. hoạ âm bậc hai (n = 2)
+Lời giải: node /nəʊd/ = nút.
+
+Câu 6. Which English word means “dao động”? · “dao động” trong tiếng Anh là từ nào?
+*A. oscillation
+B. report
+C. true
+D. signal generator
+Lời giải: oscillation /ˌɒsɪˈleɪʃn/ = dao động.
+
+Câu 7. What does “antinode” /ˈæntinəʊd/ mean? · Từ tiếng Anh “antinode” nghĩa là gì?
+*A. bụng
+B. cột không khí
+C. khoảng cách ngắn nhất
+D. máy phát tần số
+Lời giải: antinode /ˈæntinəʊd/ = bụng.
+
+Câu 8. Which English word means “một phần tư”? · “một phần tư” trong tiếng Anh là từ nào?
+*A. quarter
+B. odd number
+C. travelling wave
+D. including
+Lời giải: quarter /ˈkwɔːtə(r)/ = một phần tư.
+
+Câu 9. What does “neighbouring” /ˈneɪbərɪŋ/ mean? · Từ tiếng Anh “neighbouring” nghĩa là gì?
+A. tần số âm cơ bản
+*B. liền kề, liên tiếp
+C. đàn hồi
+D. cùng pha, đồng pha
+Lời giải: neighbouring /ˈneɪbərɪŋ/ = liền kề, liên tiếp.
+
+Câu 10. Which English word means “(sóng) tới”? · “(sóng) tới” trong tiếng Anh là từ nào?
+A. signal generator
+B. half a wavelength
+C. loose end
+*D. incident
+Lời giải: incident /ˈɪnsɪdənt/ = (sóng) tới.
+
+Câu 11. What does “steady” /ˈstedi/ mean? · Từ tiếng Anh “steady” nghĩa là gì?
+A. đầu hở
+B. gảy (đàn)
+*C. ổn định
+D. (bị) phản xạ
+Lời giải: steady /ˈstedi/ = ổn định.
+
+Câu 12. Which English word means “độ chính xác”? · “độ chính xác” trong tiếng Anh là từ nào?
+*A. accuracy
+B. motion tracking
+C. air column
+D. damping
+Lời giải: accuracy /ˈækjərəsi/ = độ chính xác.

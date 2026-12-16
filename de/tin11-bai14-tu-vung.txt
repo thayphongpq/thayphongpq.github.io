@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “query” /ˈkwɪəri/ mean? · Từ tiếng Anh “query” nghĩa là gì?
+*A. truy vấn
+B. xoá
+C. cấp (quyền)
+D. thu hồi
+Lời giải: query /ˈkwɪəri/ = truy vấn.
+
+Câu 2. Which English word means “chọn, lấy ra”? · “chọn, lấy ra” trong tiếng Anh là từ nào?
+A. insert
+B. query
+C. revoke
+*D. select
+Lời giải: select /sɪˈlekt/ = chọn, lấy ra.
+
+Câu 3. What does “insert” /ɪnˈsɜːt/ mean? · Từ tiếng Anh “insert” nghĩa là gì?
+A. chọn, lấy ra
+*B. chèn, thêm vào
+C. cập nhật, sửa
+D. cấp (quyền)
+Lời giải: insert /ɪnˈsɜːt/ = chèn, thêm vào.
+
+Câu 4. Which English word means “cấp (quyền)”? · “cấp (quyền)” trong tiếng Anh là từ nào?
+A. delete
+B. insert
+*C. grant
+D. revoke
+Lời giải: grant /ɡrɑːnt/ = cấp (quyền).
+
+Câu 5. What does “delete” /dɪˈliːt/ mean? · Từ tiếng Anh “delete” nghĩa là gì?
+*A. xoá
+B. truy vấn
+C. cập nhật, sửa
+D. mệnh đề
+Lời giải: delete /dɪˈliːt/ = xoá.
+
+Câu 6. Which English word means “thu hồi”? · “thu hồi” trong tiếng Anh là từ nào?
+A. grant
+B. query
+C. clause
+*D. revoke
+Lời giải: revoke /rɪˈvəʊk/ = thu hồi.
+
+Câu 7. What does “update” /ʌpˈdeɪt/ mean? · Từ tiếng Anh “update” nghĩa là gì?
+A. mệnh đề
+B. chèn, thêm vào
+*C. cập nhật, sửa
+D. chọn, lấy ra
+Lời giải: update /ʌpˈdeɪt/ = cập nhật, sửa.
+
+Câu 8. Which English word means “mệnh đề”? · “mệnh đề” trong tiếng Anh là từ nào?
+A. revoke
+B. grant
+*C. clause
+D. delete
+Lời giải: clause /klɔːz/ = mệnh đề.

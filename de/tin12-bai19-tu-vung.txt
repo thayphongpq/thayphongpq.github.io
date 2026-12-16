@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “technician” /tekˈnɪʃn/ mean? · Từ tiếng Anh “technician” nghĩa là gì?
+A. bảo trì
+B. hỗ trợ kĩ thuật
+*C. kĩ thuật viên
+D. phần mềm độc hại
+Lời giải: technician /tekˈnɪʃn/ = kĩ thuật viên.
+
+Câu 2. Which English word means “hỗ trợ kĩ thuật”? · “hỗ trợ kĩ thuật” trong tiếng Anh là từ nào?
+A. upgrade
+B. malware
+C. recover
+*D. technical support
+Lời giải: technical support /ˈteknɪkl səˈpɔːt/ = hỗ trợ kĩ thuật.
+
+Câu 3. What does “malware” /ˈmælweə/ mean? · Từ tiếng Anh “malware” nghĩa là gì?
+*A. phần mềm độc hại
+B. sửa chữa
+C. khắc phục sự cố
+D. hỗ trợ kĩ thuật
+Lời giải: malware /ˈmælweə/ = phần mềm độc hại.
+
+Câu 4. Which English word means “khôi phục”? · “khôi phục” trong tiếng Anh là từ nào?
+*A. recover
+B. repair
+C. troubleshoot
+D. malware
+Lời giải: recover /rɪˈkʌvə/ = khôi phục.
+
+Câu 5. What does “maintenance” /ˈmeɪntənəns/ mean? · Từ tiếng Anh “maintenance” nghĩa là gì?
+A. hỗ trợ kĩ thuật
+B. nâng cấp
+C. kĩ thuật viên
+*D. bảo trì
+Lời giải: maintenance /ˈmeɪntənəns/ = bảo trì.
+
+Câu 6. Which English word means “khắc phục sự cố”? · “khắc phục sự cố” trong tiếng Anh là từ nào?
+A. malware
+*B. troubleshoot
+C. repair
+D. technician
+Lời giải: troubleshoot /ˈtrʌblʃuːt/ = khắc phục sự cố.
+
+Câu 7. What does “upgrade” /ˌʌpˈɡreɪd/ mean? · Từ tiếng Anh “upgrade” nghĩa là gì?
+*A. nâng cấp
+B. khắc phục sự cố
+C. sửa chữa
+D. phần mềm độc hại
+Lời giải: upgrade /ˌʌpˈɡreɪd/ = nâng cấp.
+
+Câu 8. Which English word means “sửa chữa”? · “sửa chữa” trong tiếng Anh là từ nào?
+A. technical support
+B. upgrade
+C. maintenance
+*D. repair
+Lời giải: repair /rɪˈpeə/ = sửa chữa.

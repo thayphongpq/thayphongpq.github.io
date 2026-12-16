@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “deepfake” /ˈdiːpfeɪk/ mean? · Từ tiếng Anh “deepfake” nghĩa là gì?
+A. thị giác máy tính
+B. gian lận, lừa đảo
+*C. video, giọng nói giả mạo
+D. học máy
+Lời giải: deepfake /ˈdiːpfeɪk/ = video, giọng nói giả mạo.
+
+Câu 2. Which English word means “quyền riêng tư”? · “quyền riêng tư” trong tiếng Anh là từ nào?
+A. computer vision
+B. fraud
+*C. privacy
+D. bias
+Lời giải: privacy /ˈprɪvəsi/ = quyền riêng tư.
+
+Câu 3. What does “computer vision” /kəmˈpjuːtə ˌvɪʒn/ mean? · Từ tiếng Anh “computer vision” nghĩa là gì?
+A. cá nhân hoá
+B. tự hành
+C. quyền riêng tư
+*D. thị giác máy tính
+Lời giải: computer vision /kəmˈpjuːtə ˌvɪʒn/ = thị giác máy tính.
+
+Câu 4. Which English word means “gian lận, lừa đảo”? · “gian lận, lừa đảo” trong tiếng Anh là từ nào?
+A. bias
+*B. fraud
+C. computer vision
+D. machine learning
+Lời giải: fraud /frɔːd/ = gian lận, lừa đảo.
+
+Câu 5. What does “personalise” /ˈpɜːsənəlaɪz/ mean? · Từ tiếng Anh “personalise” nghĩa là gì?
+*A. cá nhân hoá
+B. thị giác máy tính
+C. thiên vị, thiên lệch
+D. tự hành
+Lời giải: personalise /ˈpɜːsənəlaɪz/ = cá nhân hoá.
+
+Câu 6. Which English word means “tự hành”? · “tự hành” trong tiếng Anh là từ nào?
+A. deepfake
+B. fraud
+*C. autonomous
+D. machine learning
+Lời giải: autonomous /ɔːˈtɒnəməs/ = tự hành.
+
+Câu 7. What does “machine learning” /məˈʃiːn ˌlɜːnɪŋ/ mean? · Từ tiếng Anh “machine learning” nghĩa là gì?
+A. quyền riêng tư
+B. gian lận, lừa đảo
+*C. học máy
+D. video, giọng nói giả mạo
+Lời giải: machine learning /məˈʃiːn ˌlɜːnɪŋ/ = học máy.
+
+Câu 8. Which English word means “thiên vị, thiên lệch”? · “thiên vị, thiên lệch” trong tiếng Anh là từ nào?
+A. machine learning
+B. deepfake
+C. computer vision
+*D. bias
+Lời giải: bias /ˈbaɪəs/ = thiên vị, thiên lệch.

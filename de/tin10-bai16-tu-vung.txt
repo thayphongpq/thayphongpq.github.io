@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “task” /tɑːsk/ mean? · Từ tiếng Anh “task” nghĩa là gì?
+A. màn hình
+B. xâu kí tự
+C. số nguyên
+*D. công việc, nhiệm vụ
+Lời giải: task /tɑːsk/ = công việc, nhiệm vụ.
+
+Câu 2. Which English word means “con trỏ”? · “con trỏ” trong tiếng Anh là từ nào?
+*A. cursor
+B. comma
+C. multiplication table
+D. data type
+Lời giải: cursor /ˈkɜːsə(r)/ = con trỏ.
+
+Câu 3. What does “operating system” /ˈɒpəreɪtɪŋ ˈsɪstəm/ mean? · Từ tiếng Anh “operating system” nghĩa là gì?
+*A. hệ điều hành
+B. tệp
+C. dấu nhắc
+D. mã nguồn mở
+Lời giải: operating system /ˈɒpəreɪtɪŋ ˈsɪstəm/ = hệ điều hành.
+
+Câu 4. Which English word means “dòng”? · “dòng” trong tiếng Anh là từ nào?
+A. task
+*B. line
+C. data type
+D. integer division
+Lời giải: line /laɪn/ = dòng.
+
+Câu 5. What does “point” /pɔɪnt/ mean? · Từ tiếng Anh “point” nghĩa là gì?
+A. màn hình
+B. bảng cửu chương (bảng nhân)
+*C. điểm
+D. tệp
+Lời giải: point /pɔɪnt/ = điểm.
+
+Câu 6. Which English word means “phổ biến”? · “phổ biến” trong tiếng Anh là từ nào?
+A. start
+B. integer division
+C. module
+*D. popular
+Lời giải: popular /ˈpɒpjələ(r)/ = phổ biến.
+
+Câu 7. What does “operator” /ˈɒpəreɪtə(r)/ mean? · Từ tiếng Anh “operator” nghĩa là gì?
+A. mã nguồn mở
+B. phím tắt
+*C. phép toán
+D. phổ biến
+Lời giải: operator /ˈɒpəreɪtə(r)/ = phép toán.
+
+Câu 8. Which English word means “thư viện”? · “thư viện” trong tiếng Anh là từ nào?
+A. run
+*B. library
+C. prompt
+D. statement
+Lời giải: library /ˈlaɪbrəri/ = thư viện.
+
+Câu 9. What does “similarity” /ˌsɪməˈlærəti/ mean? · Từ tiếng Anh “similarity” nghĩa là gì?
+A. ngôn ngữ máy
+B. chế độ soạn chương trình
+*C. điểm giống
+D. lôgic (đúng/sai)
+Lời giải: similarity /ˌsɪməˈlærəti/ = điểm giống.
+
+Câu 10. Which English word means “toán hạng”? · “toán hạng” trong tiếng Anh là từ nào?
+*A. operand
+B. artificial intelligence (AI)
+C. popular
+D. environment
+Lời giải: operand /ˈɒpərænd/ = toán hạng.
+
+Câu 11. What does “multiplication table” /ˌmʌltɪplɪˈkeɪʃn ˈteɪbl/ mean? · Từ tiếng Anh “multiplication table” nghĩa là gì?
+*A. bảng cửu chương (bảng nhân)
+B. lỗi cú pháp
+C. dòng
+D. tệp
+Lời giải: multiplication table /ˌmʌltɪplɪˈkeɪʃn ˈteɪbl/ = bảng cửu chương (bảng nhân).
+
+Câu 12. Which English word means “câu lệnh”? · “câu lệnh” trong tiếng Anh là từ nào?
+A. abbreviation
+B. script mode
+*C. statement
+D. row
+Lời giải: statement /ˈsteɪtmənt/ = câu lệnh.

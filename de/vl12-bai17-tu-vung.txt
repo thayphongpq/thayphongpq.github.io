@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “r.m.s. value” /ˌɑːr em ˈes ˈvæljuː/ mean? · Từ tiếng Anh “r.m.s. value” nghĩa là gì?
+A. vòng dây
+B. mạch ngoài
+*C. giá trị hiệu dụng
+D. phần ứng
+Lời giải: r.m.s. value /ˌɑːr em ˈes ˈvæljuː/ = giá trị hiệu dụng.
+
+Câu 2. Which English word means “dòng điện xoay chiều”? · “dòng điện xoay chiều” trong tiếng Anh là từ nào?
+A. energy loss
+*B. alternating current (AC)
+C. heating effect
+D. normal (vector)
+Lời giải: alternating current (AC) /ˈɔːltəneɪtɪŋ ˈkʌrənt/ = dòng điện xoay chiều.
+
+Câu 3. What does “slip ring” /ˈslɪp rɪŋ/ mean? · Từ tiếng Anh “slip ring” nghĩa là gì?
+A. aptomat, cầu dao tự động
+B. giá trị cực đại
+C. bộ chỉ thị
+*D. vành khuyên
+Lời giải: slip ring /ˈslɪp rɪŋ/ = vành khuyên.
+
+Câu 4. Which English word means “nộp”? · “nộp” trong tiếng Anh là từ nào?
+A. feedback
+B. generator
+C. source
+*D. submit
+Lời giải: submit /səbˈmɪt/ = nộp.
+
+Câu 5. What does “graph” /ɡrɑːf/ mean? · Từ tiếng Anh “graph” nghĩa là gì?
+A. điện kế
+*B. đồ thị
+C. máy phát điện
+D. giá trị hiệu dụng
+Lời giải: graph /ɡrɑːf/ = đồ thị.
+
+Câu 6. Which English word means “chu kì”? · “chu kì” trong tiếng Anh là từ nào?
+*A. period
+B. submit
+C. electromagnetic induction
+D. galvanometer
+Lời giải: period /ˈpɪəriəd/ = chu kì.
+
+Câu 7. What does “float” /fləʊt/ mean? · Từ tiếng Anh “float” nghĩa là gì?
+*A. phao
+B. đường hình sin
+C. thuỷ điện
+D. bộ chỉ thị
+Lời giải: float /fləʊt/ = phao.
+
+Câu 8. Which English word means “suất điện động”? · “suất điện động” trong tiếng Anh là từ nào?
+A. angular frequency
+B. steady current
+C. safety sign
+*D. electromotive force
+Lời giải: electromotive force /ɪˌlektrəʊˈməʊtɪv fɔːs/ = suất điện động.
+
+Câu 9. What does “safety sign” /ˈseɪfti saɪn/ mean? · Từ tiếng Anh “safety sign” nghĩa là gì?
+A. song song
+*B. biển báo an toàn
+C. (vectơ) pháp tuyến
+D. công thức
+Lời giải: safety sign /ˈseɪfti saɪn/ = biển báo an toàn.
+
+Câu 10. Which English word means “độ lệch pha”? · “độ lệch pha” trong tiếng Anh là từ nào?
+A. peak value
+B. brush
+*C. phase difference
+D. transmission
+Lời giải: phase difference /feɪz ˈdɪfrəns/ = độ lệch pha.
+
+Câu 11. What does “average” /ˈævərɪdʒ/ mean? · Từ tiếng Anh “average” nghĩa là gì?
+A. thiết kế
+B. cảm biến
+*C. trung bình
+D. chu kì (một vòng dao động)
+Lời giải: average /ˈævərɪdʒ/ = trung bình.
+
+Câu 12. Which English word means “giông sét”? · “giông sét” trong tiếng Anh là từ nào?
+*A. thunderstorm
+B. angular velocity
+C. hydroelectric
+D. angular frequency
+Lời giải: thunderstorm /ˈθʌndəstɔːm/ = giông sét.

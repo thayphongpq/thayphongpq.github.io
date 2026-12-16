@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “vector sum” /ˈvektə sʌm/ mean? · Từ tiếng Anh “vector sum” nghĩa là gì?
+A. vị trí
+B. mô phỏng
+C. đế nam châm
+*D. tổng vectơ
+Lời giải: vector sum /ˈvektə sʌm/ = tổng vectơ.
+
+Câu 2. Which English word means “ghép”? · “ghép” trong tiếng Anh là từ nào?
+A. hand in
+B. force sensor
+C. accurate
+*D. match
+Lời giải: match /mætʃ/ = ghép.
+
+Câu 3. What does “conclusion” /kənˈkluːʒn/ mean? · Từ tiếng Anh “conclusion” nghĩa là gì?
+A. lực kế
+B. con trượt có móc treo
+*C. kết luận
+D. chính xác
+Lời giải: conclusion /kənˈkluːʒn/ = kết luận.
+
+Câu 4. Which English word means “đường chéo”? · “đường chéo” trong tiếng Anh là từ nào?
+*A. diagonal
+B. experimental value
+C. vector sum
+D. conclusion
+Lời giải: diagonal /daɪˈæɡənl/ = đường chéo.
+
+Câu 5. What does “practical” /ˈpræktɪkl/ mean? · Từ tiếng Anh “practical” nghĩa là gì?
+*A. thực hành
+B. hợp lực
+C. kéo dãn quá mức
+D. đánh dấu
+Lời giải: practical /ˈpræktɪkl/ = thực hành.
+
+Câu 6. Which English word means “đồng quy”? · “đồng quy” trong tiếng Anh là từ nào?
+A. shared sheet
+B. overstretch
+C. error
+*D. concurrent
+Lời giải: concurrent /kənˈkʌrənt/ = đồng quy.
+
+Câu 7. What does “thread” /θred/ mean? · Từ tiếng Anh “thread” nghĩa là gì?
+A. đường chéo
+*B. dây chỉ
+C. đầu ra
+D. công thức
+Lời giải: thread /θred/ = dây chỉ.
+
+Câu 8. Which English word means “dự đoán”? · “dự đoán” trong tiếng Anh là từ nào?
+*A. prediction
+B. theoretical value
+C. resolve
+D. relative error
+Lời giải: prediction /prɪˈdɪkʃn/ = dự đoán.
+
+Câu 9. What does “magnetic base” /mæɡˈnetɪk beɪs/ mean? · Từ tiếng Anh “magnetic base” nghĩa là gì?
+A. theo tỉ lệ
+*B. đế nam châm
+C. mô phỏng
+D. số liệu, dữ liệu
+Lời giải: magnetic base /mæɡˈnetɪk beɪs/ = đế nam châm.
+
+Câu 10. Which English word means “quả nặng”? · “quả nặng” trong tiếng Anh là từ nào?
+A. force meter
+*B. slotted mass
+C. diagonal
+D. cause
+Lời giải: slotted mass /ˈslɒtɪd mæs/ = quả nặng.
+
+Câu 11. What does “sum up” /sʌm ʌp/ mean? · Từ tiếng Anh “sum up” nghĩa là gì?
+A. tổng vectơ
+*B. tổng kết
+C. công thức
+D. đế nam châm
+Lời giải: sum up /sʌm ʌp/ = tổng kết.
+
+Câu 12. Which English word means “lực kế”? · “lực kế” trong tiếng Anh là từ nào?
+A. error
+B. theoretical value
+*C. force meter
+D. concurrent
+Lời giải: force meter /fɔːs ˈmiːtə(r)/ = lực kế.

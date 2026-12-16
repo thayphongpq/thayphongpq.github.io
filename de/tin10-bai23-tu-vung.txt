@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “true” /truː/ mean? · Từ tiếng Anh “true” nghĩa là gì?
+A. vị trí
+B. chèn
+C. bỏ qua
+*D. đúng
+Lời giải: true /truː/ = đúng.
+
+Câu 2. Which English word means “xâu kí tự”? · “xâu kí tự” trong tiếng Anh là từ nào?
+A. append
+B. consecutive
+C. reverse order
+*D. string
+Lời giải: string /strɪŋ/ = xâu kí tự.
+
+Câu 3. What does “correctness” /kəˈrektnəs/ mean? · Từ tiếng Anh “correctness” nghĩa là gì?
+*A. tính đúng đắn
+B. ngoài phạm vi
+C. thứ tự ngược
+D. danh sách rỗng
+Lời giải: correctness /kəˈrektnəs/ = tính đúng đắn.
+
+Câu 4. Which English word means “tìm thấy”? · “tìm thấy” trong tiếng Anh là từ nào?
+A. task
+B. less than
+*C. found
+D. string
+Lời giải: found /faʊnd/ = tìm thấy.
+
+Câu 5. What does “take a value” /teɪk ə ˈvæljuː/ mean? · Từ tiếng Anh “take a value” nghĩa là gì?
+A. đúng
+B. gợi ý
+C. xâu kí tự
+*D. nhận giá trị
+Lời giải: take a value /teɪk ə ˈvæljuː/ = nhận giá trị.
+
+Câu 6. Which English word means “dữ liệu vào”? · “dữ liệu vào” trong tiếng Anh là từ nào?
+A. even natural number
+B. correctness
+*C. input
+D. term
+Lời giải: input /ˈɪnpʊt/ = dữ liệu vào.
+
+Câu 7. What does “test” /test/ mean? · Từ tiếng Anh “test” nghĩa là gì?
+A. sửa lỗi
+B. số hạng
+*C. kiểm thử
+D. thực hành
+Lời giải: test /test/ = kiểm thử.
+
+Câu 8. Which English word means “xoá hết”? · “xoá hết” trong tiếng Anh là từ nào?
+A. traverse
+*B. clear
+C. list
+D. fix
+Lời giải: clear /klɪə(r)/ = xoá hết.
+
+Câu 9. What does “summary” /ˈsʌməri/ mean? · Từ tiếng Anh “summary” nghĩa là gì?
+A. chẵn
+*B. tổng hợp, tóm tắt
+C. xâu kí tự
+D. đội
+Lời giải: summary /ˈsʌməri/ = tổng hợp, tóm tắt.
+
+Câu 10. Which English word means “giá trị”? · “giá trị” trong tiếng Anh là từ nào?
+A. element
+B. row
+*C. value
+D. middle
+Lời giải: value /ˈvæljuː/ = giá trị.
+
+Câu 11. What does “task” /tɑːsk/ mean? · Từ tiếng Anh “task” nghĩa là gì?
+A. câu phát biểu
+B. danh sách rỗng
+*C. nhiệm vụ
+D. hộp
+Lời giải: task /tɑːsk/ = nhiệm vụ.
+
+Câu 12. Which English word means “sửa lỗi”? · “sửa lỗi” trong tiếng Anh là từ nào?
+A. integer
+B. even natural number
+*C. fix
+D. less than
+Lời giải: fix /fɪks/ = sửa lỗi.

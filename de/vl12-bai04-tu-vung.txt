@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “efficiency” /ɪˈfɪʃnsi/ mean? · Từ tiếng Anh “efficiency” nghĩa là gì?
+A. huấn luyện mô hình
+B. mô phỏng
+*C. hiệu suất
+D. oát (W)
+Lời giải: efficiency /ɪˈfɪʃnsi/ = hiệu suất.
+
+Câu 2. Which English word means “báo cáo”? · “báo cáo” trong tiếng Anh là từ nào?
+A. parameter
+B. slope
+*C. report
+D. heat
+Lời giải: report /rɪˈpɔːt/ = báo cáo.
+
+Câu 3. What does “plot” /plɒt/ mean? · Từ tiếng Anh “plot” nghĩa là gì?
+A. huấn luyện mô hình
+*B. vẽ (đồ thị)
+C. gió đất
+D. nộp
+Lời giải: plot /plɒt/ = vẽ (đồ thị).
+
+Câu 4. Which English word means “nhôm”? · “nhôm” trong tiếng Anh là từ nào?
+A. current
+*B. aluminium
+C. copper
+D. hot-water bottle
+Lời giải: aluminium /ˌæljəˈmɪniəm/ = nhôm.
+
+Câu 5. What does “proportional” /prəˈpɔːʃənl/ mean? · Từ tiếng Anh “proportional” nghĩa là gì?
+A. gió biển
+B. khuấy
+*C. tỉ lệ thuận
+D. chì
+Lời giải: proportional /prəˈpɔːʃənl/ = tỉ lệ thuận.
+
+Câu 6. Which English word means “huấn luyện mô hình”? · “huấn luyện mô hình” trong tiếng Anh là từ nào?
+A. worksheet
+*B. train a model
+C. lead
+D. heat loss
+Lời giải: train a model /treɪn ə ˈmɒdl/ = huấn luyện mô hình.
+
+Câu 7. What does “specific heat capacity” /spəˈsɪfɪk hiːt kəˈpæsəti/ mean? · Từ tiếng Anh “specific heat capacity” nghĩa là gì?
+*A. nhiệt dung riêng
+B. biểu đồ điểm
+C. ấm đun nước
+D. gió đất
+Lời giải: specific heat capacity /spəˈsɪfɪk hiːt kəˈpæsəti/ = nhiệt dung riêng.
+
+Câu 8. Which English word means “trên kilôgam trên kelvin”? · “trên kilôgam trên kelvin” trong tiếng Anh là từ nào?
+A. wattmeter
+B. measure
+C. worksheet
+*D. per kilogram per kelvin
+Lời giải: per kilogram per kelvin /pə ˈkɪləɡræm pə ˈkelvɪn/ = trên kilôgam trên kelvin.
+
+Câu 9. What does “worksheet” /ˈwɜːkʃiːt/ mean? · Từ tiếng Anh “worksheet” nghĩa là gì?
+A. công suất
+B. chất cách điện
+*C. phiếu học tập
+D. tắt
+Lời giải: worksheet /ˈwɜːkʃiːt/ = phiếu học tập.
+
+Câu 10. Which English word means “dầu ô liu”? · “dầu ô liu” trong tiếng Anh là từ nào?
+*A. olive oil
+B. parameter
+C. kettle
+D. trendline
+Lời giải: olive oil /ˈɒlɪv ɔɪl/ = dầu ô liu.
+
+Câu 11. What does “curve fitting” /kɜːv ˈfɪtɪŋ/ mean? · Từ tiếng Anh “curve fitting” nghĩa là gì?
+A. cân
+B. mô phỏng
+*C. khớp hàm, khớp đường cong
+D. giống hệt nhau
+Lời giải: curve fitting /kɜːv ˈfɪtɪŋ/ = khớp hàm, khớp đường cong.
+
+Câu 12. Which English word means “khuấy”? · “khuấy” trong tiếng Anh là từ nào?
+A. sand
+*B. stir
+C. measure
+D. copper
+Lời giải: stir /stɜː(r)/ = khuấy.

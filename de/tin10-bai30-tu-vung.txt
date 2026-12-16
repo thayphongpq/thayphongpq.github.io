@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “set a breakpoint” /set ə ˈbreɪkpɔɪnt/ mean? · Từ tiếng Anh “set a breakpoint” nghĩa là gì?
+*A. đặt điểm dừng
+B. lỗi khi chạy chương trình
+C. chương trình
+D. chạy tiếp
+Lời giải: set a breakpoint /set ə ˈbreɪkpɔɪnt/ = đặt điểm dừng.
+
+Câu 2. Which English word means “phần tử”? · “phần tử” trong tiếng Anh là từ nào?
+A. assistant
+B. subtract
+*C. element
+D. range
+Lời giải: element /ˈelɪmənt/ = phần tử.
+
+Câu 3. What does “objective” /əbˈdʒektɪv/ mean? · Từ tiếng Anh “objective” nghĩa là gì?
+*A. mục tiêu
+B. phần mềm soạn thảo mã lệnh
+C. bài tập về nhà
+D. bảng theo dõi giá trị
+Lời giải: objective /əbˈdʒektɪv/ = mục tiêu.
+
+Câu 4. Which English word means “đổi chỗ”? · “đổi chỗ” trong tiếng Anh là từ nào?
+*A. swap
+B. infinite loop
+C. verify
+D. greatest common divisor (GCD)
+Lời giải: swap /swɒp/ = đổi chỗ.
+
+Câu 5. What does “traceback” /ˈtreɪsbæk/ mean? · Từ tiếng Anh “traceback” nghĩa là gì?
+A. mục tiêu
+B. ước chung lớn nhất (ƯCLN)
+*C. vết lỗi (thông báo lỗi chi tiết)
+D. chương trình
+Lời giải: traceback /ˈtreɪsbæk/ = vết lỗi (thông báo lỗi chi tiết).
+
+Câu 6. Which English word means “tóm tắt”? · “tóm tắt” trong tiếng Anh là từ nào?
+*A. summary
+B. logic error
+C. element
+D. list
+Lời giải: summary /ˈsʌməri/ = tóm tắt.
+
+Câu 7. What does “random” /ˈrændəm/ mean? · Từ tiếng Anh “random” nghĩa là gì?
+*A. ngẫu nhiên
+B. chạy tiếp
+C. bộ test vùng biên
+D. phần tử
+Lời giải: random /ˈrændəm/ = ngẫu nhiên.
+
+Câu 8. Which English word means “từ khóa”? · “từ khóa” trong tiếng Anh là từ nào?
+A. true / false
+B. prompt
+C. loop
+*D. keyword
+Lời giải: keyword /ˈkiːwɜːd/ = từ khóa.
+
+Câu 9. What does “known answer” /nəʊn ˈɑːnsə(r)/ mean? · Từ tiếng Anh “known answer” nghĩa là gì?
+A. kiểm chứng
+B. xâu kí tự
+C. biến
+*D. kết quả đã biết
+Lời giải: known answer /nəʊn ˈɑːnsə(r)/ = kết quả đã biết.
+
+Câu 10. Which English word means “từng bước”? · “từng bước” trong tiếng Anh là từ nào?
+A. invalid input
+B. index
+C. code editor
+*D. step by step
+Lời giải: step by step /step baɪ step/ = từng bước.
+
+Câu 11. What does “debugging” /ˌdiːˈbʌɡɪŋ/ mean? · Từ tiếng Anh “debugging” nghĩa là gì?
+*A. gỡ lỗi
+B. trợ lí
+C. lỗi
+D. kiểm tra, kiểm thử
+Lời giải: debugging /ˌdiːˈbʌɡɪŋ/ = gỡ lỗi.
+
+Câu 12. Which English word means “xử lí”? · “xử lí” trong tiếng Anh là từ nào?
+A. pause
+B. list
+C. cover
+*D. deal with
+Lời giải: deal with /diːl wɪð/ = xử lí.

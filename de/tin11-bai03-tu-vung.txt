@@ -1,0 +1,66 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “commercial software” /kəˈmɜːʃl ˈsɒftweə(r)/ mean? · Từ tiếng Anh “commercial software” nghĩa là gì?
+A. phần mềm đặt hàng
+B. phần mềm nguồn mở
+C. bảo hành
+*D. phần mềm thương mại
+Lời giải: commercial software /kəˈmɜːʃl ˈsɒftweə(r)/ = phần mềm thương mại.
+
+Câu 2. Which English word means “bảo hành”? · “bảo hành” trong tiếng Anh là từ nào?
+A. online software
+B. open-source software
+C. source code
+*D. warranty
+Lời giải: warranty /ˈwɒrənti/ = bảo hành.
+
+Câu 3. What does “free software” /ˌfriː ˈsɒftweə(r)/ mean? · Từ tiếng Anh “free software” nghĩa là gì?
+A. phần mềm trực tuyến
+*B. phần mềm tự do
+C. phần mềm thương mại
+D. mã máy
+Lời giải: free software /ˌfriː ˈsɒftweə(r)/ = phần mềm tự do.
+
+Câu 4. Which English word means “mã máy”? · “mã máy” trong tiếng Anh là từ nào?
+*A. machine code
+B. free software
+C. open-source software
+D. custom software
+Lời giải: machine code /məˈʃiːn kəʊd/ = mã máy.
+
+Câu 5. What does “custom software” /ˈkʌstəm ˈsɒftweə(r)/ mean? · Từ tiếng Anh “custom software” nghĩa là gì?
+*A. phần mềm đặt hàng
+B. mã máy
+C. phần mềm tự do
+D. mã nguồn
+Lời giải: custom software /ˈkʌstəm ˈsɒftweə(r)/ = phần mềm đặt hàng.
+
+Câu 6. Which English word means “mã nguồn”? · “mã nguồn” trong tiếng Anh là từ nào?
+A. commercial software
+B. licence
+*C. source code
+D. online software
+Lời giải: source code /ˈsɔːs kəʊd/ = mã nguồn.
+
+Câu 7. What does “licence” /ˈlaɪsns/ mean? · Từ tiếng Anh “licence” nghĩa là gì?
+A. phần mềm thương mại
+*B. giấy phép
+C. phần mềm trực tuyến
+D. mã nguồn
+Lời giải: licence /ˈlaɪsns/ = giấy phép.
+
+Câu 8. Which English word means “phần mềm nguồn mở”? · “phần mềm nguồn mở” trong tiếng Anh là từ nào?
+A. machine code
+B. licence
+*C. open-source software
+D. warranty
+Lời giải: open-source software /ˌəʊpən ˈsɔːs ˈsɒftweə(r)/ = phần mềm nguồn mở.
+
+Câu 9. What does “online software” /ˌɒnˈlaɪn ˈsɒftweə(r)/ mean? · Từ tiếng Anh “online software” nghĩa là gì?
+A. phần mềm thương mại
+B. giấy phép
+*C. phần mềm trực tuyến
+D. phần mềm tự do
+Lời giải: online software /ˌɒnˈlaɪn ˈsɒftweə(r)/ = phần mềm trực tuyến.

@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “client” /ˈklaɪənt/ mean? · Từ tiếng Anh “client” nghĩa là gì?
+*A. phần mềm khách
+B. cổng (mạng)
+C. dòng lệnh
+D. phiên
+Lời giải: client /ˈklaɪənt/ = phần mềm khách.
+
+Câu 2. Which English word means “máy chủ, phần mềm chủ”? · “máy chủ, phần mềm chủ” trong tiếng Anh là từ nào?
+A. open-source
+B. client
+C. session
+*D. server
+Lời giải: server /ˈsɜːvə(r)/ = máy chủ, phần mềm chủ.
+
+Câu 3. What does “open-source” /ˌəʊpən ˈsɔːs/ mean? · Từ tiếng Anh “open-source” nghĩa là gì?
+A. máy chủ, phần mềm chủ
+*B. nguồn mở
+C. kết nối
+D. dòng lệnh
+Lời giải: open-source /ˌəʊpən ˈsɔːs/ = nguồn mở.
+
+Câu 4. Which English word means “dòng lệnh”? · “dòng lệnh” trong tiếng Anh là từ nào?
+A. port
+B. open-source
+*C. command line
+D. session
+Lời giải: command line /kəˈmɑːnd laɪn/ = dòng lệnh.
+
+Câu 5. What does “port” /pɔːt/ mean? · Từ tiếng Anh “port” nghĩa là gì?
+*A. cổng (mạng)
+B. phần mềm khách
+C. kết nối
+D. thủ công
+Lời giải: port /pɔːt/ = cổng (mạng).
+
+Câu 6. Which English word means “phiên”? · “phiên” trong tiếng Anh là từ nào?
+A. command line
+B. client
+C. manual
+*D. session
+Lời giải: session /ˈseʃn/ = phiên.
+
+Câu 7. What does “connect” /kəˈnekt/ mean? · Từ tiếng Anh “connect” nghĩa là gì?
+A. thủ công
+B. nguồn mở
+*C. kết nối
+D. máy chủ, phần mềm chủ
+Lời giải: connect /kəˈnekt/ = kết nối.
+
+Câu 8. Which English word means “thủ công”? · “thủ công” trong tiếng Anh là từ nào?
+A. session
+B. command line
+*C. manual
+D. port
+Lời giải: manual /ˈmænjuəl/ = thủ công.

@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “declaration” /ˌdekləˈreɪʃn/ mean? · Từ tiếng Anh “declaration” nghĩa là gì?
+A. bộ chọn
+B. bảo trì
+*C. khai báo
+D. bên trong (CSS trong)
+Lời giải: declaration /ˌdekləˈreɪʃn/ = khai báo.
+
+Câu 2. Which English word means “bảo trì”? · “bảo trì” trong tiếng Anh là từ nào?
+A. property
+B. internal
+C. value
+*D. maintain
+Lời giải: maintain /meɪnˈteɪn/ = bảo trì.
+
+Câu 3. What does “internal” /ɪnˈtɜːnl/ mean? · Từ tiếng Anh “internal” nghĩa là gì?
+*A. bên trong (CSS trong)
+B. bảng mẫu định dạng
+C. bên ngoài (CSS ngoài)
+D. bảo trì
+Lời giải: internal /ɪnˈtɜːnl/ = bên trong (CSS trong).
+
+Câu 4. Which English word means “giá trị”? · “giá trị” trong tiếng Anh là từ nào?
+*A. value
+B. style sheet
+C. external
+D. internal
+Lời giải: value /ˈvæljuː/ = giá trị.
+
+Câu 5. What does “selector” /sɪˈlektə/ mean? · Từ tiếng Anh “selector” nghĩa là gì?
+A. bảo trì
+B. thuộc tính
+C. khai báo
+*D. bộ chọn
+Lời giải: selector /sɪˈlektə/ = bộ chọn.
+
+Câu 6. Which English word means “bên ngoài (CSS ngoài)”? · “bên ngoài (CSS ngoài)” trong tiếng Anh là từ nào?
+A. internal
+*B. external
+C. style sheet
+D. declaration
+Lời giải: external /ɪkˈstɜːnl/ = bên ngoài (CSS ngoài).
+
+Câu 7. What does “property” /ˈprɒpəti/ mean? · Từ tiếng Anh “property” nghĩa là gì?
+*A. thuộc tính
+B. bên ngoài (CSS ngoài)
+C. bảng mẫu định dạng
+D. bên trong (CSS trong)
+Lời giải: property /ˈprɒpəti/ = thuộc tính.
+
+Câu 8. Which English word means “bảng mẫu định dạng”? · “bảng mẫu định dạng” trong tiếng Anh là từ nào?
+A. maintain
+B. property
+C. selector
+*D. style sheet
+Lời giải: style sheet /ˈstaɪl ʃiːt/ = bảng mẫu định dạng.

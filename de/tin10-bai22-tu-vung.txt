@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “data type” /ˈdeɪtə taɪp/ mean? · Từ tiếng Anh “data type” nghĩa là gì?
+A. lớn nhất
+B. thêm
+C. dữ liệu vào
+*D. kiểu dữ liệu
+Lời giải: data type /ˈdeɪtə taɪp/ = kiểu dữ liệu.
+
+Câu 2. Which English word means “đầu tiên”? · “đầu tiên” trong tiếng Anh là từ nào?
+*A. the first
+B. different
+C. artificial intelligence (AI)
+D. point
+Lời giải: the first /ðə fɜːst/ = đầu tiên.
+
+Câu 3. What does “error” /ˈerə(r)/ mean? · Từ tiếng Anh “error” nghĩa là gì?
+A. thông báo lỗi
+B. vượt quá phạm vi
+C. may mắn
+*D. lỗi
+Lời giải: error /ˈerə(r)/ = lỗi.
+
+Câu 4. Which English word means “mỗi, từng”? · “mỗi, từng” trong tiếng Anh là từ nào?
+A. traverse
+B. list
+C. Boolean
+*D. each
+Lời giải: each /iːtʃ/ = mỗi, từng.
+
+Câu 5. What does “suppose” /səˈpəʊz/ mean? · Từ tiếng Anh “suppose” nghĩa là gì?
+A. đạt
+B. không đạt
+C. chia
+*D. giả sử
+Lời giải: suppose /səˈpəʊz/ = giả sử.
+
+Câu 6. Which English word means “khởi tạo, tạo”? · “khởi tạo, tạo” trong tiếng Anh là từ nào?
+A. positive
+*B. create
+C. pass
+D. append
+Lời giải: create /kriˈeɪt/ = khởi tạo, tạo.
+
+Câu 7. What does “row” /rəʊ/ mean? · Từ tiếng Anh “row” nghĩa là gì?
+A. điểm
+B. hộp
+C. tập hợp
+*D. hàng ngang
+Lời giải: row /rəʊ/ = hàng ngang.
+
+Câu 8. Which English word means “một phần”? · “một phần” trong tiếng Anh là từ nào?
+A. team
+B. true
+C. second
+*D. part
+Lời giải: part /pɑːt/ = một phần.
+
+Câu 9. What does “greater than” /ˈɡreɪtə(r) ðæn/ mean? · Từ tiếng Anh “greater than” nghĩa là gì?
+A. khác nhau
+B. cuối
+C. bạn cùng lớp
+*D. lớn hơn
+Lời giải: greater than /ˈɡreɪtə(r) ðæn/ = lớn hơn.
+
+Câu 10. Which English word means “danh sách rỗng”? · “danh sách rỗng” trong tiếng Anh là từ nào?
+A. string
+B. end
+*C. empty list
+D. true
+Lời giải: empty list /ˈempti lɪst/ = danh sách rỗng.
+
+Câu 11. What does “artificial intelligence (AI)” /ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/ mean? · Từ tiếng Anh “artificial intelligence (AI)” nghĩa là gì?
+A. số chẵn
+B. đội
+C. câu phát biểu
+*D. trí tuệ nhân tạo
+Lời giải: artificial intelligence (AI) /ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/ = trí tuệ nhân tạo.
+
+Câu 12. Which English word means “độ dài”? · “độ dài” trong tiếng Anh là từ nào?
+A. greater than
+B. element
+*C. length
+D. append
+Lời giải: length /leŋθ/ = độ dài.

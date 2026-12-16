@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “bucket” /ˈbʌkɪt/ mean? · Từ tiếng Anh “bucket” nghĩa là gì?
+A. từ trên xuống dưới
+B. nhiệm vụ
+*C. cái xô
+D. thoát vòng lặp
+Lời giải: bucket /ˈbʌkɪt/ = cái xô.
+
+Câu 2. Which English word means “trên một hàng ngang”? · “trên một hàng ngang” trong tiếng Anh là từ nào?
+A. depend on
+B. point
+*C. on one line
+D. remainder
+Lời giải: on one line /ɒn wʌn laɪn/ = trên một hàng ngang.
+
+Câu 3. What does “while loop” /waɪl luːp/ mean? · Từ tiếng Anh “while loop” nghĩa là gì?
+A. may mắn
+*B. lệnh lặp while
+C. bình phương
+D. đúng
+Lời giải: while loop /waɪl luːp/ = lệnh lặp while.
+
+Câu 4. Which English word means “phụ thuộc vào”? · “phụ thuộc vào” trong tiếng Anh là từ nào?
+A. point
+*B. depend on
+C. statement
+D. divisible by
+Lời giải: depend on /dɪˈpend ɒn/ = phụ thuộc vào.
+
+Câu 5. What does “divisible by” /dɪˈvɪzəbl baɪ/ mean? · Từ tiếng Anh “divisible by” nghĩa là gì?
+*A. chia hết cho
+B. cấu trúc rẽ nhánh
+C. chữ cái
+D. cái xô
+Lời giải: divisible by /dɪˈvɪzəbl baɪ/ = chia hết cho.
+
+Câu 6. Which English word means “khối lệnh”? · “khối lệnh” trong tiếng Anh là từ nào?
+A. less than or equal to
+*B. block of statements
+C. trace
+D. flowchart
+Lời giải: block of statements /blɒk əv ˈsteɪtmənts/ = khối lệnh.
+
+Câu 7. What does “diamond” /ˈdaɪəmənd/ mean? · Từ tiếng Anh “diamond” nghĩa là gì?
+*A. hình thoi
+B. trong khi, khi còn
+C. tăng
+D. phụ thuộc vào
+Lời giải: diamond /ˈdaɪəmənd/ = hình thoi.
+
+Câu 8. Which English word means “gợi ý”? · “gợi ý” trong tiếng Anh là từ nào?
+A. diamond
+B. output
+*C. hint
+D. line
+Lời giải: hint /hɪnt/ = gợi ý.
+
+Câu 9. What does “save” /seɪv/ mean? · Từ tiếng Anh “save” nghĩa là gì?
+A. khối lệnh
+B. hộp
+C. lớn nhất
+*D. lưu
+Lời giải: save /seɪv/ = lưu.
+
+Câu 10. Which English word means “tăng lên”? · “tăng lên” trong tiếng Anh là từ nào?
+A. remainder
+*B. grow
+C. objective
+D. stopping condition
+Lời giải: grow /ɡrəʊ/ = tăng lên.
+
+Câu 11. What does “point” /pɔɪnt/ mean? · Từ tiếng Anh “point” nghĩa là gì?
+A. bình phương
+*B. điểm
+C. sai
+D. trí tuệ nhân tạo
+Lời giải: point /pɔɪnt/ = điểm.
+
+Câu 12. Which English word means “câu lệnh/câu hỏi gửi AI”? · “câu lệnh/câu hỏi gửi AI” trong tiếng Anh là từ nào?
+A. false
+*B. prompt
+C. block of statements
+D. otherwise
+Lời giải: prompt /prɒmpt/ = câu lệnh/câu hỏi gửi AI.

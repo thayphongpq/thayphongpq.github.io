@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “constraint” /kənˈstreɪnt/ mean? · Từ tiếng Anh “constraint” nghĩa là gì?
+*A. ràng buộc
+B. liên kết
+C. xoá
+D. ngăn chặn
+Lời giải: constraint /kənˈstreɪnt/ = ràng buộc.
+
+Câu 2. Which English word means “bảng tham chiếu”? · “bảng tham chiếu” trong tiếng Anh là từ nào?
+A. match
+B. constraint
+C. restrict
+*D. reference table
+Lời giải: reference table /ˈrefrəns ˈteɪbl/ = bảng tham chiếu.
+
+Câu 3. What does “match” /mætʃ/ mean? · Từ tiếng Anh “match” nghĩa là gì?
+A. bảng tham chiếu
+*B. khớp
+C. thứ tự
+D. xoá
+Lời giải: match /mætʃ/ = khớp.
+
+Câu 4. Which English word means “xoá”? · “xoá” trong tiếng Anh là từ nào?
+A. link
+B. match
+*C. delete
+D. restrict
+Lời giải: delete /dɪˈliːt/ = xoá.
+
+Câu 5. What does “link” /lɪŋk/ mean? · Từ tiếng Anh “link” nghĩa là gì?
+*A. liên kết
+B. ràng buộc
+C. thứ tự
+D. khoá ngoài
+Lời giải: link /lɪŋk/ = liên kết.
+
+Câu 6. Which English word means “ngăn chặn”? · “ngăn chặn” trong tiếng Anh là từ nào?
+A. delete
+B. constraint
+C. foreign key
+*D. restrict
+Lời giải: restrict /rɪˈstrɪkt/ = ngăn chặn.
+
+Câu 7. What does “order” /ˈɔːdə/ mean? · Từ tiếng Anh “order” nghĩa là gì?
+A. khoá ngoài
+B. khớp
+*C. thứ tự
+D. bảng tham chiếu
+Lời giải: order /ˈɔːdə/ = thứ tự.
+
+Câu 8. Which English word means “khoá ngoài”? · “khoá ngoài” trong tiếng Anh là từ nào?
+A. restrict
+B. delete
+*C. foreign key
+D. link
+Lời giải: foreign key /ˈfɒrən kiː/ = khoá ngoài.

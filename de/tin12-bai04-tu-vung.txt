@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “packet” /ˈpækɪt/ mean? · Từ tiếng Anh “packet” nghĩa là gì?
+A. mã kiểm tra
+B. định tuyến
+*C. gói dữ liệu
+D. khung dữ liệu
+Lời giải: packet /ˈpækɪt/ = gói dữ liệu.
+
+Câu 2. Which English word means “sự xác nhận”? · “sự xác nhận” trong tiếng Anh là từ nào?
+A. checksum
+B. routing
+*C. acknowledgement
+D. domain name
+Lời giải: acknowledgement /əkˈnɒlɪdʒmənt/ = sự xác nhận.
+
+Câu 3. What does “checksum” /ˈtʃeksʌm/ mean? · Từ tiếng Anh “checksum” nghĩa là gì?
+A. địa chỉ IP
+B. giao thức
+C. sự xác nhận
+*D. mã kiểm tra
+Lời giải: checksum /ˈtʃeksʌm/ = mã kiểm tra.
+
+Câu 4. Which English word means “định tuyến”? · “định tuyến” trong tiếng Anh là từ nào?
+A. domain name
+*B. routing
+C. checksum
+D. frame
+Lời giải: routing /ˈruːtɪŋ/ = định tuyến.
+
+Câu 5. What does “IP address” /ˌaɪ ˈpiː əˌdres/ mean? · Từ tiếng Anh “IP address” nghĩa là gì?
+*A. địa chỉ IP
+B. mã kiểm tra
+C. tên miền
+D. giao thức
+Lời giải: IP address /ˌaɪ ˈpiː əˌdres/ = địa chỉ IP.
+
+Câu 6. Which English word means “giao thức”? · “giao thức” trong tiếng Anh là từ nào?
+A. packet
+B. routing
+*C. protocol
+D. frame
+Lời giải: protocol /ˈprəʊtəkɒl/ = giao thức.
+
+Câu 7. What does “frame” /freɪm/ mean? · Từ tiếng Anh “frame” nghĩa là gì?
+A. sự xác nhận
+B. định tuyến
+*C. khung dữ liệu
+D. gói dữ liệu
+Lời giải: frame /freɪm/ = khung dữ liệu.
+
+Câu 8. Which English word means “tên miền”? · “tên miền” trong tiếng Anh là từ nào?
+A. frame
+B. packet
+C. checksum
+*D. domain name
+Lời giải: domain name /dəˈmeɪn ˌneɪm/ = tên miền.

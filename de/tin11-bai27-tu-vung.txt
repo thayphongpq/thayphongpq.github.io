@@ -1,0 +1,59 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “alpha channel” /ˈælfə ˈtʃænl/ mean? · Từ tiếng Anh “alpha channel” nghĩa là gì?
+A. lớp (ảnh)
+B. sao chép (con dấu)
+*C. kênh alpha
+D. màu nền
+Lời giải: alpha channel /ˈælfə ˈtʃænl/ = kênh alpha.
+
+Câu 2. Which English word means “màu nổi”? · “màu nổi” trong tiếng Anh là từ nào?
+A. heal
+*B. foreground
+C. alpha channel
+D. background
+Lời giải: foreground /ˈfɔːɡraʊnd/ = màu nổi.
+
+Câu 3. What does “layer” /ˈleɪə(r)/ mean? · Từ tiếng Anh “layer” nghĩa là gì?
+A. cục tẩy
+B. kênh alpha
+*C. lớp (ảnh)
+D. trong suốt
+Lời giải: layer /ˈleɪə(r)/ = lớp (ảnh).
+
+Câu 4. Which English word means “trong suốt”? · “trong suốt” trong tiếng Anh là từ nào?
+*A. transparent
+B. foreground
+C. background
+D. layer
+Lời giải: transparent /trænsˈpærənt/ = trong suốt.
+
+Câu 5. What does “heal” /hiːl/ mean? · Từ tiếng Anh “heal” nghĩa là gì?
+A. cục tẩy
+B. màu nổi
+C. lớp (ảnh)
+*D. chữa (hoà điểm ảnh)
+Lời giải: heal /hiːl/ = chữa (hoà điểm ảnh).
+
+Câu 6. Which English word means “cục tẩy”? · “cục tẩy” trong tiếng Anh là từ nào?
+A. transparent
+*B. eraser
+C. alpha channel
+D. heal
+Lời giải: eraser /ɪˈreɪzə(r)/ = cục tẩy.
+
+Câu 7. What does “background” /ˈbækɡraʊnd/ mean? · Từ tiếng Anh “background” nghĩa là gì?
+A. chữa (hoà điểm ảnh)
+B. kênh alpha
+*C. màu nền
+D. lớp (ảnh)
+Lời giải: background /ˈbækɡraʊnd/ = màu nền.
+
+Câu 8. Which English word means “sao chép (con dấu)”? · “sao chép (con dấu)” trong tiếng Anh là từ nào?
+*A. clone
+B. alpha channel
+C. eraser
+D. heal
+Lời giải: clone /kləʊn/ = sao chép (con dấu).

@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “index” /ˈɪndeks/ mean? · Từ tiếng Anh “index” nghĩa là gì?
+A. đánh vần
+*B. chỉ số
+C. đúng thứ tự
+D. trích ra
+Lời giải: index /ˈɪndeks/ = chỉ số.
+
+Câu 2. Which English word means “đầu tiên”? · “đầu tiên” trong tiếng Anh là từ nào?
+A. count
+B. Unicode
+*C. first
+D. the rest
+Lời giải: first /fɜːst/ = đầu tiên.
+
+Câu 3. What does “sequence” /ˈsiːkwəns/ mean? · Từ tiếng Anh “sequence” nghĩa là gì?
+A. điểm
+B. thông báo lỗi
+*C. dãy
+D. văn bản
+Lời giải: sequence /ˈsiːkwəns/ = dãy.
+
+Câu 4. Which English word means “dấu nháy đơn”? · “dấu nháy đơn” trong tiếng Anh là từ nào?
+A. valid
+B. first
+C. objective
+*D. single quote
+Lời giải: single quote /ˈsɪŋɡl kwəʊt/ = dấu nháy đơn.
+
+Câu 5. What does “true” /truː/ mean? · Từ tiếng Anh “true” nghĩa là gì?
+A. lưu trữ
+B. hộp
+*C. đúng
+D. kí tự
+Lời giải: true /truː/ = đúng.
+
+Câu 6. Which English word means “gán”? · “gán” trong tiếng Anh là từ nào?
+*A. assign
+B. digit
+C. hint
+D. space
+Lời giải: assign /əˈsaɪn/ = gán.
+
+Câu 7. What does “double quote” /ˈdʌbl kwəʊt/ mean? · Từ tiếng Anh “double quote” nghĩa là gì?
+A. đúng thứ tự
+B. nhiệm vụ
+C. sai
+*D. dấu nháy kép
+Lời giải: double quote /ˈdʌbl kwəʊt/ = dấu nháy kép.
+
+Câu 8. Which English word means “biến cờ (như kq)”? · “biến cờ (như kq)” trong tiếng Anh là từ nào?
+A. assign
+*B. flag
+C. change
+D. full name
+Lời giải: flag /flæɡ/ = biến cờ (như kq).
+
+Câu 9. What does “string” /strɪŋ/ mean? · Từ tiếng Anh “string” nghĩa là gì?
+A. chứa
+*B. xâu kí tự
+C. câu lệnh/câu hỏi gửi AI
+D. đúng
+Lời giải: string /strɪŋ/ = xâu kí tự.
+
+Câu 10. Which English word means “thoát khỏi vòng lặp”? · “thoát khỏi vòng lặp” trong tiếng Anh là từ nào?
+*A. break
+B. Unicode
+C. box
+D. even
+Lời giải: break /breɪk/ = thoát khỏi vòng lặp.
+
+Câu 11. What does “change” /tʃeɪndʒ/ mean? · Từ tiếng Anh “change” nghĩa là gì?
+A. hợp lệ
+*B. thay đổi
+C. lưu trữ
+D. duyệt theo chỉ số
+Lời giải: change /tʃeɪndʒ/ = thay đổi.
+
+Câu 12. Which English word means “một nửa”? · “một nửa” trong tiếng Anh là từ nào?
+A. compare
+B. objective
+*C. half
+D. contain
+Lời giải: half /hɑːf/ = một nửa.

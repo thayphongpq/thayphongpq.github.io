@@ -1,0 +1,66 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “ratio” /ˈreɪʃiəʊ/ mean? · Từ tiếng Anh “ratio” nghĩa là gì?
+A. nhúng
+B. thanh điều khiển
+C. khung nội tuyến
+*D. tỉ lệ
+Lời giải: ratio /ˈreɪʃiəʊ/ = tỉ lệ.
+
+Câu 2. Which English word means “ảnh điểm ảnh”? · “ảnh điểm ảnh” trong tiếng Anh là từ nào?
+A. ratio
+B. source
+*C. bitmap
+D. inline frame
+Lời giải: bitmap /ˈbɪtmæp/ = ảnh điểm ảnh.
+
+Câu 3. What does “controls” /kənˈtrəʊlz/ mean? · Từ tiếng Anh “controls” nghĩa là gì?
+A. nhúng
+B. nguồn (tệp nguồn)
+*C. thanh điều khiển
+D. khung nội tuyến
+Lời giải: controls /kənˈtrəʊlz/ = thanh điều khiển.
+
+Câu 4. Which English word means “khung nội tuyến”? · “khung nội tuyến” trong tiếng Anh là từ nào?
+A. alternative text
+*B. inline frame
+C. controls
+D. vector
+Lời giải: inline frame /ˈɪnlaɪn freɪm/ = khung nội tuyến.
+
+Câu 5. What does “aspect ratio” /ˈæspekt ˈreɪʃiəʊ/ mean? · Từ tiếng Anh “aspect ratio” nghĩa là gì?
+A. văn bản thay thế
+B. thanh điều khiển
+C. ảnh vectơ
+*D. tỉ lệ khung hình
+Lời giải: aspect ratio /ˈæspekt ˈreɪʃiəʊ/ = tỉ lệ khung hình.
+
+Câu 6. Which English word means “nhúng”? · “nhúng” trong tiếng Anh là từ nào?
+A. controls
+B. inline frame
+C. aspect ratio
+*D. embed
+Lời giải: embed /ɪmˈbed/ = nhúng.
+
+Câu 7. What does “source” /sɔːs/ mean? · Từ tiếng Anh “source” nghĩa là gì?
+A. văn bản thay thế
+B. nhúng
+*C. nguồn (tệp nguồn)
+D. ảnh điểm ảnh
+Lời giải: source /sɔːs/ = nguồn (tệp nguồn).
+
+Câu 8. Which English word means “văn bản thay thế”? · “văn bản thay thế” trong tiếng Anh là từ nào?
+A. bitmap
+B. source
+C. inline frame
+*D. alternative text
+Lời giải: alternative text /ɔːlˈtɜːnətɪv tekst/ = văn bản thay thế.
+
+Câu 9. What does “vector” /ˈvektə/ mean? · Từ tiếng Anh “vector” nghĩa là gì?
+*A. ảnh vectơ
+B. thanh điều khiển
+C. văn bản thay thế
+D. nguồn (tệp nguồn)
+Lời giải: vector /ˈvektə/ = ảnh vectơ.

@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “ASCII” /ˈæski/ mean? · Từ tiếng Anh “ASCII” nghĩa là gì?
+*A. bảng mã ASCII
+B. họ và tên
+C. dấu thanh
+D. mã
+Lời giải: ASCII /ˈæski/ = bảng mã ASCII.
+
+Câu 2. Which English word means “giữ nguyên, bảo toàn”? · “giữ nguyên, bảo toàn” trong tiếng Anh là từ nào?
+A. at the same time
+B. number
+*C. keep
+D. compare
+Lời giải: keep /kiːp/ = giữ nguyên, bảo toàn.
+
+Câu 3. What does “split” /splɪt/ mean? · Từ tiếng Anh “split” nghĩa là gì?
+*A. tách
+B. văn bản
+C. mã
+D. may mắn
+Lời giải: split /splɪt/ = tách.
+
+Câu 4. Which English word means “đồng thời”? · “đồng thời” trong tiếng Anh là từ nào?
+A. typing tool
+B. box
+C. binary code
+*D. at the same time
+Lời giải: at the same time /ət ðə seɪm taɪm/ = đồng thời.
+
+Câu 5. What does “pictographic” /ˌpɪktəˈɡræfɪk/ mean? · Từ tiếng Anh “pictographic” nghĩa là gì?
+A. dấu cách
+*B. tượng hình
+C. mục tiêu
+D. dung tích xy-lanh
+Lời giải: pictographic /ˌpɪktəˈɡræfɪk/ = tượng hình.
+
+Câu 6. Which English word means “biển số xe”? · “biển số xe” trong tiếng Anh là từ nào?
+*A. number plate
+B. unified
+C. code
+D. objective
+Lời giải: number plate /ˈnʌmbə pleɪt/ = biển số xe.
+
+Câu 7. What does “classify” /ˈklæsɪfaɪ/ mean? · Từ tiếng Anh “classify” nghĩa là gì?
+*A. phân loại
+B. hợp nhất
+C. tách
+D. bổ sung
+Lời giải: classify /ˈklæsɪfaɪ/ = phân loại.
+
+Câu 8. Which English word means “phần mềm soạn thảo văn bản”? · “phần mềm soạn thảo văn bản” trong tiếng Anh là từ nào?
+*A. word processor
+B. convert
+C. multilingual
+D. row
+Lời giải: word processor /ˈwɜːd ˌprəʊsesə(r)/ = phần mềm soạn thảo văn bản.
+
+Câu 9. What does “speech-to-text” /spiːtʃ tə tekst/ mean? · Từ tiếng Anh “speech-to-text” nghĩa là gì?
+A. hồ sơ
+B. câu phát biểu
+C. tượng hình
+*D. chuyển giọng nói thành văn bản
+Lời giải: speech-to-text /spiːtʃ tə tekst/ = chuyển giọng nói thành văn bản.
+
+Câu 10. Which English word means “dãy bit”? · “dãy bit” trong tiếng Anh là từ nào?
+*A. bit sequence
+B. keyword
+C. lucky
+D. compare
+Lời giải: bit sequence /bɪt ˈsiːkwəns/ = dãy bit.
+
+Câu 11. What does “unified” /ˈjuːnɪfaɪd/ mean? · Từ tiếng Anh “unified” nghĩa là gì?
+*A. hợp nhất
+B. dữ liệu nhị phân
+C. đội
+D. họ và tên
+Lời giải: unified /ˈjuːnɪfaɪd/ = hợp nhất.
+
+Câu 12. Which English word means “số”? · “số” trong tiếng Anh là từ nào?
+A. representation
+*B. number
+C. multimedia
+D. prompt
+Lời giải: number /ˈnʌmbə(r)/ = số.

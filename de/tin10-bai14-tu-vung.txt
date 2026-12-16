@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “true” /truː/ mean? · Từ tiếng Anh “true” nghĩa là gì?
+A. chỉnh sửa
+B. sai
+C. bỏ đặt theo đường
+*D. đúng
+Lời giải: true /truː/ = đúng.
+
+Câu 2. Which English word means “vẽ tay, tự do”? · “vẽ tay, tự do” trong tiếng Anh là từ nào?
+A. clean up
+B. fix
+*C. freehand
+D. handle line
+Lời giải: freehand /ˈfriːhænd/ = vẽ tay, tự do.
+
+Câu 3. What does “prompt” /prɒmpt/ mean? · Từ tiếng Anh “prompt” nghĩa là gì?
+A. chuyển đổi
+B. đường thẳng
+*C. câu lệnh gửi AI
+D. sửa
+Lời giải: prompt /prɒmpt/ = câu lệnh gửi AI.
+
+Câu 4. Which English word means “luyện tập”? · “luyện tập” trong tiếng Anh là từ nào?
+A. line spacing
+*B. practise
+C. freehand
+D. alignment
+Lời giải: practise /ˈpræktɪs/ = luyện tập.
+
+Câu 5. What does “polygon” /ˈpɒlɪɡən/ mean? · Từ tiếng Anh “polygon” nghĩa là gì?
+A. làm gọn
+B. cỏ ba (bốn) lá
+*C. đa giác
+D. thêm vào
+Lời giải: polygon /ˈpɒlɪɡən/ = đa giác.
+
+Câu 6. Which English word means “sửa”? · “sửa” trong tiếng Anh là từ nào?
+*A. fix
+B. curve
+C. stem
+D. free-form
+Lời giải: fix /fɪks/ = sửa.
+
+Câu 7. What does “wave” /weɪv/ mean? · Từ tiếng Anh “wave” nghĩa là gì?
+*A. sóng, đường lượn sóng
+B. công cụ vẽ tự do (P)
+C. tay nắm
+D. nghiêng
+Lời giải: wave /weɪv/ = sóng, đường lượn sóng.
+
+Câu 8. Which English word means “chuyển đối tượng thành đường”? · “chuyển đối tượng thành đường” trong tiếng Anh là từ nào?
+A. put back
+B. false
+C. calligraphy
+*D. Object to Path
+Lời giải: Object to Path /ˈɒbdʒɪkt tə pɑːθ/ = chuyển đối tượng thành đường.
+
+Câu 9. What does “segment” /ˈseɡmənt/ mean? · Từ tiếng Anh “segment” nghĩa là gì?
+A. hình thoi
+*B. đoạn (giữa hai nút)
+C. khoảng cách từ
+D. sóng, đường lượn sóng
+Lời giải: segment /ˈseɡmənt/ = đoạn (giữa hai nút).
+
+Câu 10. Which English word means “làm biến dạng”? · “làm biến dạng” trong tiếng Anh là từ nào?
+A. letter spacing
+B. corner
+*C. distort
+D. end point
+Lời giải: distort /dɪˈstɔːt/ = làm biến dạng.
+
+Câu 11. What does “Text tool” /tekst tuːl/ mean? · Từ tiếng Anh “Text tool” nghĩa là gì?
+A. mục tiêu
+B. luyện tập
+C. đa giác
+*D. công cụ văn bản (T)
+Lời giải: Text tool /tekst tuːl/ = công cụ văn bản (T).
+
+Câu 12. Which English word means “tam giác”? · “tam giác” trong tiếng Anh là từ nào?
+A. corner
+*B. triangle
+C. mathematical
+D. diamond
+Lời giải: triangle /ˈtraɪæŋɡl/ = tam giác.

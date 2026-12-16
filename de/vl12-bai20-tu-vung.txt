@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “load” /ləʊd/ mean? · Từ tiếng Anh “load” nghĩa là gì?
+*A. tải tiêu thụ
+B. dòng điện cảm ứng
+C. suất điện động cảm ứng
+D. mật độ từ thông (cảm ứng từ)
+Lời giải: load /ləʊd/ = tải tiêu thụ.
+
+Câu 2. Which English word means “ghép, nối”? · “ghép, nối” trong tiếng Anh là từ nào?
+A. magnetic force
+*B. match
+C. pickup coil
+D. flux density
+Lời giải: match /mætʃ/ = ghép, nối.
+
+Câu 3. What does “calculator” /ˈkælkjuleɪtə(r)/ mean? · Từ tiếng Anh “calculator” nghĩa là gì?
+A. cân điện tử
+B. cuộn dây thu
+*C. máy tính cầm tay
+D. cân bằng
+Lời giải: calculator /ˈkælkjuleɪtə(r)/ = máy tính cầm tay.
+
+Câu 4. Which English word means “phanh điện từ”? · “phanh điện từ” trong tiếng Anh là từ nào?
+*A. electromagnetic brake
+B. pickup coil
+C. frequency
+D. weber
+Lời giải: electromagnetic brake /ɪˌlektrəʊmæɡˈnetɪk breɪk/ = phanh điện từ.
+
+Câu 5. What does “fill down” /fɪl daʊn/ mean? · Từ tiếng Anh “fill down” nghĩa là gì?
+A. vòng (quay)
+B. phanh điện từ
+C. định luật Lenz
+*D. kéo (sao chép) xuống
+Lời giải: fill down /fɪl daʊn/ = kéo (sao chép) xuống.
+
+Câu 6. Which English word means “mật độ từ thông (cảm ứng từ)”? · “mật độ từ thông (cảm ứng từ)” trong tiếng Anh là từ nào?
+A. sum up
+B. induced e.m.f.
+*C. flux density
+D. frequency
+Lời giải: flux density /flʌks ˈdensəti/ = mật độ từ thông (cảm ứng từ).
+
+Câu 7. What does “spreadsheet” /ˈspredʃiːt/ mean? · Từ tiếng Anh “spreadsheet” nghĩa là gì?
+A. phần ứng
+*B. bảng tính
+C. trọng lượng
+D. máy tính cầm tay
+Lời giải: spreadsheet /ˈspredʃiːt/ = bảng tính.
+
+Câu 8. Which English word means “dòng điện cảm ứng”? · “dòng điện cảm ứng” trong tiếng Anh là từ nào?
+A. spreadsheet
+*B. induced current
+C. rod
+D. quantitative
+Lời giải: induced current /ɪnˈdjuːst ˈkʌrənt/ = dòng điện cảm ứng.
+
+Câu 9. What does “step-down” /ˈstep daʊn/ mean? · Từ tiếng Anh “step-down” nghĩa là gì?
+A. cuộn sơ cấp
+B. định luật Lenz
+*C. hạ áp
+D. suất điện động
+Lời giải: step-down /ˈstep daʊn/ = hạ áp.
+
+Câu 10. Which English word means “giá trị trung bình”? · “giá trị trung bình” trong tiếng Anh là từ nào?
+A. electronic balance
+*B. mean value
+C. armature
+D. frequency
+Lời giải: mean value /miːn ˈvæljuː/ = giá trị trung bình.
+
+Câu 11. What does “weight” /weɪt/ mean? · Từ tiếng Anh “weight” nghĩa là gì?
+*A. trọng lượng
+B. đẩy
+C. suất điện động
+D. sạc không dây
+Lời giải: weight /weɪt/ = trọng lượng.
+
+Câu 12. Which English word means “vật lí hạt nhân”? · “vật lí hạt nhân” trong tiếng Anh là từ nào?
+A. weber
+B. spark
+*C. nuclear physics
+D. resistor
+Lời giải: nuclear physics /ˈnjuːkliə ˈfɪzɪks/ = vật lí hạt nhân.

@@ -1,0 +1,87 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “closed loop” /kləʊzd luːp/ mean? · Từ tiếng Anh “closed loop” nghĩa là gì?
+A. tín hiệu
+B. biên độ
+*C. đường khép kín
+D. sóng cơ
+Lời giải: closed loop /kləʊzd luːp/ = đường khép kín.
+
+Câu 2. Which English word means “bước sóng”? · “bước sóng” trong tiếng Anh là từ nào?
+A. induced electric field
+*B. wavelength
+C. crackle
+D. infrared
+Lời giải: wavelength /ˈweɪvleŋθ/ = bước sóng.
+
+Câu 3. What does “interfere” /ˌɪntəˈfɪə(r)/ mean? · Từ tiếng Anh “interfere” nghĩa là gì?
+A. lan truyền
+B. thông tin liên lạc vô tuyến
+*C. giao thoa
+D. máy thu
+Lời giải: interfere /ˌɪntəˈfɪə(r)/ = giao thoa.
+
+Câu 4. Which English word means “tia gamma”? · “tia gamma” trong tiếng Anh là từ nào?
+A. signal
+*B. gamma ray
+C. oscillate
+D. slow motion
+Lời giải: gamma ray /ˈɡæmə reɪ/ = tia gamma.
+
+Câu 5. What does “electromagnetic field” /ɪˌlektrəʊmæɡˈnetɪk fiːld/ mean? · Từ tiếng Anh “electromagnetic field” nghĩa là gì?
+A. sóng điện từ
+B. truyền đi
+C. điện trường tĩnh
+*D. điện từ trường
+Lời giải: electromagnetic field /ɪˌlektrəʊmæɡˈnetɪk fiːld/ = điện từ trường.
+
+Câu 6. Which English word means “tín hiệu”? · “tín hiệu” trong tiếng Anh là từ nào?
+*A. signal
+B. infrared
+C. chain
+D. true / false
+Lời giải: signal /ˈsɪɡnəl/ = tín hiệu.
+
+Câu 7. What does “block diagram” /blɒk ˈdaɪəɡræm/ mean? · Từ tiếng Anh “block diagram” nghĩa là gì?
+*A. sơ đồ khối
+B. thang sóng điện từ
+C. đường khép kín
+D. sóng dọc
+Lời giải: block diagram /blɒk ˈdaɪəɡræm/ = sơ đồ khối.
+
+Câu 8. Which English word means “chuỗi”? · “chuỗi” trong tiếng Anh là từ nào?
+*A. chain
+B. medium
+C. true / false
+D. feedback
+Lời giải: chain /tʃeɪn/ = chuỗi.
+
+Câu 9. What does “upwards / downwards” /ˈʌpwədz, ˈdaʊnwədz/ mean? · Từ tiếng Anh “upwards / downwards” nghĩa là gì?
+*A. hướng lên / hướng xuống
+B. anten phát
+C. giải mã
+D. hấp thụ
+Lời giải: upwards / downwards /ˈʌpwədz, ˈdaʊnwədz/ = hướng lên / hướng xuống.
+
+Câu 10. Which English word means “tổng kết”? · “tổng kết” trong tiếng Anh là từ nào?
+A. megahertz
+*B. sum up
+C. wavelength
+D. electromagnetic wave
+Lời giải: sum up /sʌm ʌp/ = tổng kết.
+
+Câu 11. What does “feedback” /ˈfiːdbæk/ mean? · Từ tiếng Anh “feedback” nghĩa là gì?
+A. sự phản xạ
+B. ngược (pha)
+C. thang sóng điện từ
+*D. góp ý, phản hồi
+Lời giải: feedback /ˈfiːdbæk/ = góp ý, phản hồi.
+
+Câu 12. Which English word means “ngược (pha)”? · “ngược (pha)” trong tiếng Anh là từ nào?
+A. microwave
+B. field line
+C. longitudinal wave
+*D. opposite
+Lời giải: opposite /ˈɒpəzɪt/ = ngược (pha).

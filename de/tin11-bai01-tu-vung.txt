@@ -1,0 +1,80 @@
+Thời gian: 10
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. What does “command line” /kəˈmɑːnd laɪn/ mean? · Từ tiếng Anh “command line” nghĩa là gì?
+A. bản phân phối
+B. nguồn mở
+C. nhân
+*D. dòng lệnh
+Lời giải: command line /kəˈmɑːnd laɪn/ = dòng lệnh.
+
+Câu 2. Which English word means “cắm là chạy”? · “cắm là chạy” trong tiếng Anh là từ nào?
+A. operating system
+B. kernel
+*C. plug and play
+D. command line
+Lời giải: plug and play /ˌplʌɡ ən ˈpleɪ/ = cắm là chạy.
+
+Câu 3. What does “interface” /ˈɪntəfeɪs/ mean? · Từ tiếng Anh “interface” nghĩa là gì?
+A. máy chủ
+*B. giao diện
+C. nhân
+D. cắm là chạy
+Lời giải: interface /ˈɪntəfeɪs/ = giao diện.
+
+Câu 4. Which English word means “nhân”? · “nhân” trong tiếng Anh là từ nào?
+*A. kernel
+B. command line
+C. plug and play
+D. graphical user interface (GUI)
+Lời giải: kernel /ˈkɜːnl/ = nhân.
+
+Câu 5. What does “distribution” /ˌdɪstrɪˈbjuːʃn/ mean? · Từ tiếng Anh “distribution” nghĩa là gì?
+*A. bản phân phối
+B. máy chủ
+C. hệ điều hành
+D. nhân
+Lời giải: distribution /ˌdɪstrɪˈbjuːʃn/ = bản phân phối.
+
+Câu 6. Which English word means “đa nhiệm”? · “đa nhiệm” trong tiếng Anh là từ nào?
+*A. multitasking
+B. server
+C. distribution
+D. operating system
+Lời giải: multitasking /ˌmʌltiˈtɑːskɪŋ/ = đa nhiệm.
+
+Câu 7. What does “application software” /ˌæplɪˈkeɪʃn ˈsɒftweə(r)/ mean? · Từ tiếng Anh “application software” nghĩa là gì?
+A. giao diện đồ hoạ
+*B. phần mềm ứng dụng
+C. nguồn mở
+D. hệ điều hành
+Lời giải: application software /ˌæplɪˈkeɪʃn ˈsɒftweə(r)/ = phần mềm ứng dụng.
+
+Câu 8. Which English word means “giao diện đồ hoạ”? · “giao diện đồ hoạ” trong tiếng Anh là từ nào?
+A. server
+B. command line
+C. plug and play
+*D. graphical user interface (GUI)
+Lời giải: graphical user interface (GUI) /ˈɡræfɪkl ˈjuːzə(r) ˈɪntəfeɪs/ = giao diện đồ hoạ.
+
+Câu 9. What does “operating system” /ˈɒpəreɪtɪŋ ˈsɪstəm/ mean? · Từ tiếng Anh “operating system” nghĩa là gì?
+A. nhân
+B. bản phân phối
+*C. hệ điều hành
+D. giao diện đồ hoạ
+Lời giải: operating system /ˈɒpəreɪtɪŋ ˈsɪstəm/ = hệ điều hành.
+
+Câu 10. Which English word means “nguồn mở”? · “nguồn mở” trong tiếng Anh là từ nào?
+A. application software
+B. kernel
+C. distribution
+*D. open source
+Lời giải: open source /ˌəʊpən ˈsɔːs/ = nguồn mở.
+
+Câu 11. What does “server” /ˈsɜːvə(r)/ mean? · Từ tiếng Anh “server” nghĩa là gì?
+A. bản phân phối
+B. nhân
+*C. máy chủ
+D. giao diện
+Lời giải: server /ˈsɜːvə(r)/ = máy chủ.
