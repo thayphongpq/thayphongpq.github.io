@@ -742,3 +742,729 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "proposition",
+              "/ˌprɒpəˈzɪʃn/",
+              "mệnh đề"
+            ],
+            [
+              "truth value",
+              "/truːθ ˈvæljuː/",
+              "giá trị chân lí"
+            ],
+            [
+              "logical operation",
+              "/ˈlɒdʒɪkl ˌɒpəˈreɪʃn/",
+              "phép toán lôgic"
+            ],
+            [
+              "truth table",
+              "/truːθ ˈteɪbl/",
+              "bảng chân trị"
+            ],
+            [
+              "expression",
+              "/ɪkˈspreʃn/",
+              "biểu thức"
+            ],
+            [
+              "condition",
+              "/kənˈdɪʃn/",
+              "điều kiện"
+            ],
+            [
+              "bit string",
+              "/bɪt strɪŋ/",
+              "xâu bit"
+            ],
+            [
+              "series circuit",
+              "/ˈsɪəriːz ˈsɜːkɪt/",
+              "mạch nối tiếp"
+            ],
+            [
+              "parallel circuit",
+              "/ˈpærəlel ˈsɜːkɪt/",
+              "mạch song song"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "proposition",
+        "/ˌprɒpəˈzɪʃn/",
+        "mệnh đề"
+      ],
+      [
+        "truth value",
+        "/truːθ ˈvæljuː/",
+        "giá trị chân lí"
+      ],
+      [
+        "logical operation",
+        "/ˈlɒdʒɪkl ˌɒpəˈreɪʃn/",
+        "phép toán lôgic"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: proposition.",
+        "Các em nghe và nhắc lại: proposition."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính, ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô Python chạy ngay trên trang).",
+          "en": "Computer, TV (or projector); this bilingual slideshow (Python runs on the page)."
+        },
+        {
+          "vi": "Hình vẽ mạch điện nối tiếp, song song (hoặc bộ pin, công tắc, bóng đèn nếu có).",
+          "en": "Drawings of series and parallel circuits (or a battery, switches and a lamp if possible)."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 5 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 5 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, ô Python và Worksheet 5 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “p AND q is true when …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, the Python cells and Worksheet 5 in English. Beginner classes: Level 1 – only the word list and the frame “p AND q is true when …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "proposition",
+          "am": "/ˌprɒpəˈzɪʃn/",
+          "nghia": "mệnh đề",
+          "cau": "“Hà Nội is the capital of Việt Nam” is a true proposition."
+        },
+        {
+          "tu": "truth value",
+          "am": "/truːθ ˈvæljuː/",
+          "nghia": "giá trị chân lí",
+          "cau": "The truth value of a proposition is true or false."
+        },
+        {
+          "tu": "logical operation",
+          "am": "/ˈlɒdʒɪkl ˌɒpəˈreɪʃn/",
+          "nghia": "phép toán lôgic",
+          "cau": "AND, OR, XOR and NOT are logical operations."
+        },
+        {
+          "tu": "truth table",
+          "am": "/truːθ ˈteɪbl/",
+          "nghia": "bảng chân trị",
+          "cau": "A truth table shows all the results of an operation."
+        },
+        {
+          "tu": "expression",
+          "am": "/ɪkˈspreʃn/",
+          "nghia": "biểu thức",
+          "cau": "(p AND q) OR r is a logical expression."
+        },
+        {
+          "tu": "condition",
+          "am": "/kənˈdɪʃn/",
+          "nghia": "điều kiện",
+          "cau": "The if statement checks a condition."
+        },
+        {
+          "tu": "bit string",
+          "am": "/bɪt strɪŋ/",
+          "nghia": "xâu bit",
+          "cau": "We can apply AND to two bit strings."
+        },
+        {
+          "tu": "series circuit",
+          "am": "/ˈsɪəriːz ˈsɜːkɪt/",
+          "nghia": "mạch nối tiếp",
+          "cau": "In a series circuit, the lamp is on only when both switches are closed."
+        },
+        {
+          "tu": "parallel circuit",
+          "am": "/ˈpærəlel ˈsɜːkɪt/",
+          "nghia": "mạch song song",
+          "cau": "In a parallel circuit, one closed switch is enough."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Nêu điều kiện đúng sai",
+              "en": "Stating when something is true"
+            },
+            "mau": [
+              "p AND q is true only when both p and q are true.",
+              "p OR q is false only when both are false."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Đọc biểu thức",
+              "en": "Reading expressions"
+            },
+            "mau": [
+              "NOT p is the opposite of p.",
+              "We do NOT first, then AND, then OR."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích bằng ví dụ",
+              "en": "Explaining with examples"
+            },
+            "mau": [
+              "A student passes when the mark is at least 5 AND the attendance is good.",
+              "The lamp is on when switch A is closed OR switch B is closed."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Kết luận",
+              "en": "Concluding"
+            },
+            "mau": [
+              "p AND NOT p is always false.",
+              "p OR NOT p is always true."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi giải ô chữ, khi đọc bảng chân trị, khi giải thích mệnh đề và mạch điện, khi đọc kết quả ô Python và khi chơi trò chơi ôn tập.",
+          "en": "Students use English when they solve the crossword, read truth tables, explain propositions and circuits, read the Python output and play the review games."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Mệnh đề, giá trị chân lí; phép AND, OR, XOR, NOT; biểu thức lôgic; dữ liệu lôgic biểu diễn bằng 1 bit; mạch nối tiếp, song song.",
+          "en": "Propositions and truth values; AND, OR, XOR, NOT; logical expressions; logical data stored in 1 bit; series and parallel circuits."
+        },
+        "communication": {
+          "vi": "Dùng mẫu câu nêu điều kiện, đọc biểu thức, giải thích và kết luận.",
+          "en": "Use frames to state conditions, read expressions, explain and conclude."
+        },
+        "cognition": {
+          "vi": "Lập bảng chân trị; tính biểu thức theo thứ tự ưu tiên; mô hình hoá mạch điện bằng phép lôgic.",
+          "en": "Build truth tables; evaluate expressions in order; model circuits with logical operations."
+        },
+        "culture": {
+          "vi": "Liên hệ lôgic với đời sống và môn Vật lí; kiểm tra lời giải thích của AI.",
+          "en": "Connect logic with daily life and physics; check AI explanations."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A proposition is a statement that is either true or false.",
+          "Basic logical operations: AND (true when both are true), OR (false when both are false), XOR (true when exactly one is true), NOT (the opposite).",
+          "Order of operations: brackets, then NOT, then AND, then OR/XOR, from left to right.",
+          "Logical data has two values (true/false) and needs only 1 bit: 1 = true, 0 = false.",
+          "Logical operations work bit by bit on bit strings; a series circuit works like AND, a parallel circuit like OR."
+        ],
+        "viDu": {
+          "de": "p = True, q = False, r = True. Find (p AND q) OR NOT r.",
+          "buoc": [
+            "Step 1 – Brackets first: p AND q = True AND False = False.",
+            "Step 2 – NOT r = NOT True = False.",
+            "Step 3 – False OR False = False. The expression is false."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "When is p OR q false?",
+            "chon": [
+              "when p is true",
+              "when q is true",
+              "when both are false",
+              "when both are true"
+            ],
+            "dung": 2,
+            "dap": "C. when both are false."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "proposition",
+                "mệnh đề"
+              ],
+              [
+                "truth table",
+                "bảng chân trị"
+              ],
+              [
+                "condition",
+                "điều kiện"
+              ],
+              [
+                "series circuit",
+                "mạch nối tiếp"
+              ]
+            ],
+            "dap": "1 – mệnh đề; 2 – bảng chân trị; 3 – điều kiện; 4 – mạch nối tiếp."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "1 XOR 1 = 1.",
+                "dung": false
+              },
+              {
+                "en": "p AND NOT p is always false.",
+                "dung": true
+              },
+              {
+                "en": "Logical data needs one byte.",
+                "dung": false
+              },
+              {
+                "en": "A parallel circuit works like OR.",
+                "dung": true
+              }
+            ],
+            "dap": "F – T – F – T."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: 1100 AND 1010 = ______; 1100 OR 1010 = ______.",
+            "dap": "1000; 1110."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Explain in one or two English sentences why a series circuit works like AND.",
+            "dap": "Example: The lamp is on only when switch A is closed and switch B is closed, so it works like AND."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 5 (Dữ liệu lôgic)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Nêu được giá trị của các phép AND, OR, XOR, NOT.",
+            "en": "Gives the results of AND, OR, XOR and NOT."
+          },
+          {
+            "vi": "Tính được giá trị biểu thức lôgic và phép toán trên xâu bit.",
+            "en": "Evaluates logical expressions and operations on bit strings."
+          },
+          {
+            "vi": "Giải thích được mạch nối tiếp, song song bằng phép lôgic.",
+            "en": "Explains series and parallel circuits with logical operations."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: proposition, truth value, truth table, condition.",
+            "en": "Uses the key words correctly: proposition, truth value, truth table, condition."
+          },
+          {
+            "vi": "Nói được câu “… is true when …”.",
+            "en": "Says “… is true when …” sentences."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Tính 1011 XOR 0110.",
+            "en": "Calculate 1011 XOR 0110."
+          },
+          {
+            "vi": "Viết một câu tiếng Anh nói khi nào p AND q đúng.",
+            "en": "Write one English sentence about when p AND q is true."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ bí mật",
+          "en": "Warm-up: objectives, key words, secret crossword"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; khởi động với dự báo thời tiết.",
+          "en": "Know the objectives; meet the key words; warm up with a weather forecast."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ Boolean; câu hỏi “trời lạnh và mưa”.",
+          "en": "Objectives; the 9-word list; the Boolean crossword; the “cold and rainy” question."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được ô chữ; trả lời câu hỏi khởi động.",
+          "en": "Ss read the words, solve the crossword and answer the warm-up question."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu (slide 1–2), đọc mẫu từ (slide 3), ô chữ (slide 4), câu hỏi khởi động (slide 5).",
+            "en": "T introduces the objectives (slides 1–2), models the words (slide 3), runs the crossword (slide 4) and asks the warm-up question (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; các đội giải ô chữ.",
+            "en": "Ss repeat the words; teams solve the crossword.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá; HS trả lời câu hỏi thời tiết.",
+            "en": "Teams guess the keyword; Ss answer the weather question.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV dẫn vào mệnh đề lôgic.",
+            "en": "T leads into propositions.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: mệnh đề và các phép toán lôgic",
+          "en": "New knowledge 1: propositions and logical operations"
+        },
+        "slide": [
+          6,
+          17
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Biết mệnh đề, các phép toán lôgic, bảng chân trị, thứ tự ưu tiên, phép toán trên xâu bit.",
+          "en": "Know propositions, logical operations, truth tables, the order of operations and operations on bit strings."
+        },
+        "noiDung": {
+          "vi": "Mệnh đề; AND, OR, XOR, NOT; bảng chân trị; câu lệnh if; biểu thức; xâu bit; ô Python; câu hỏi 1, 2; câu hỏi nhanh 1, 2.",
+          "en": "Propositions; AND, OR, XOR, NOT; truth tables; the if statement; expressions; bit strings; Python cells; Questions 1 and 2; Quick checks 1 and 2."
+        },
+        "sanPham": {
+          "vi": "Bảng chân trị trong vở; đáp án câu hỏi.",
+          "en": "Truth tables in notebooks; answers to the questions."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 6–8, 11–13; giao câu hỏi (slide 15–16).",
+            "en": "T presents slides 6–8 and 11–13 and sets the questions (slides 15–16).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS lập bảng chân trị, kiểm tra bằng ô Python (slide 9, 14).",
+            "en": "Ss build truth tables and check with the Python cells (slides 9, 14).",
+            "noi": [
+              [
+                "Fill in the truth table with your partner.",
+                "Điền bảng chân trị cùng bạn."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đọc kết quả theo mẫu “… is true when …”; làm câu hỏi nhanh (slide 10, 17).",
+            "en": "Ss read results with “… is true when …” and do the quick checks (slides 10, 17).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt bảng chân trị bốn phép và thứ tự ưu tiên.",
+            "en": "T sums up the four truth tables and the order of operations.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: dữ liệu lôgic",
+          "en": "New knowledge 2: logical data"
+        },
+        "slide": [
+          18,
+          22
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Biết dữ liệu lôgic chỉ có hai giá trị và biểu diễn bằng 1 bit.",
+          "en": "Know that logical data has two values and uses 1 bit."
+        },
+        "noiDung": {
+          "vi": "Kiểu dữ liệu lôgic; biểu diễn bằng 1 bit; thông tin có hai giá trị đối lập; True, False trong Python.",
+          "en": "The logical data type; 1-bit representation; information with two opposite values; True and False in Python."
+        },
+        "sanPham": {
+          "vi": "Ví dụ thông tin hai trạng thái do HS tìm.",
+          "en": "Students' examples of two-state information."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 19–21.",
+            "en": "T presents slides 19–21.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS tìm ví dụ hai trạng thái; chạy ô Python (slide 22).",
+            "en": "Ss find two-state examples and run the Python cell (slide 22).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nêu ví dụ bằng tiếng Anh: pass / fail, on / off.",
+            "en": "Ss give examples in English: pass / fail, on / off.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: 1 bit đủ biểu diễn dữ liệu lôgic.",
+            "en": "T concludes: 1 bit is enough for logical data.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          23,
+          32
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Vận dụng lôgic vào hình học, mạch điện; củng cố bằng trò chơi.",
+          "en": "Apply logic to shapes and circuits; consolidate with games."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1 (điểm trong hình), bài tập 2; mạch nối tiếp, song song; ô Python; dùng AI; Ghép thẻ, Hộp quà, Đúng/Sai.",
+          "en": "Exercise 1 (a point in a shape), Exercise 2; series and parallel circuits; Python cells; using AI; matching, mystery boxes, true/false."
+        },
+        "sanPham": {
+          "vi": "Biểu thức lôgic cho hình; bảng bật/tắt của hai mạch; kết quả trò chơi.",
+          "en": "A logical expression for the shape; on/off tables of the two circuits; game results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 23, 25), vận dụng mạch điện (slide 26–27), trò chơi (slide 30–32).",
+            "en": "T sets the exercises (slides 23, 25), the circuit applications (slides 26–27) and the games (slides 30–32).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm bài, kiểm tra bằng ô Python (slide 24, 28); đọc slide AI (slide 29).",
+            "en": "Ss solve and check with the Python cells (slides 24, 28) and read the AI slide (slide 29).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS giải thích mạch điện bằng mẫu “The lamp is on when …”.",
+            "en": "Ss explain the circuits with “The lamp is on when …”.",
+            "noi": [
+              [
+                "When is the lamp on?",
+                "Khi nào đèn sáng?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: nối tiếp như AND, song song như OR; tổng điểm trò chơi.",
+            "en": "T concludes: series works like AND, parallel like OR; totals the game points.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Tổng kết và giao nhiệm vụ về nhà",
+          "en": "Summary and homework"
+        },
+        "slide": [
+          33,
+          34
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Hệ thống ý chính; phiếu ra lớp.",
+          "en": "Review the key points; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghi nhớ; phiếu ra lớp; Worksheet 5; chuẩn bị Bài 6.",
+          "en": "Key points; exit ticket; Worksheet 5; preparing Lesson 6."
+        },
+        "sanPham": {
+          "vi": "Phiếu ra lớp; nhiệm vụ về nhà.",
+          "en": "Exit tickets; homework."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu tóm tắt và phiếu ra lớp (slide 33).",
+            "en": "T shows the summary and exit ticket (slide 33).",
+            "noi": [
+              [
+                "Let's sum up today's lesson.",
+                "Cùng tổng kết bài hôm nay."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm phiếu ra lớp.",
+            "en": "Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Hai HS đọc câu trả lời.",
+            "en": "Two Ss read their answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 5, dặn chuẩn bị Bài 6 (slide 34).",
+            "en": "T comments, sets Worksheet 5 and asks Ss to prepare Lesson 6 (slide 34).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

@@ -715,3 +715,729 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, "  ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "analog",
+              "/ˈænəlɒɡ/",
+              "tương tự (liên tục)"
+            ],
+            [
+              "sampling",
+              "/ˈsɑːmplɪŋ/",
+              "lấy mẫu"
+            ],
+            [
+              "bit rate",
+              "/bɪt reɪt/",
+              "tốc độ bit"
+            ],
+            [
+              "compress",
+              "/kəmˈpres/",
+              "nén"
+            ],
+            [
+              "lossy",
+              "/ˈlɒsi/",
+              "mất dữ liệu (nén)"
+            ],
+            [
+              "pixel",
+              "/ˈpɪksl/",
+              "điểm ảnh"
+            ],
+            [
+              "colour depth",
+              "/ˈkʌlə depθ/",
+              "độ sâu màu"
+            ],
+            [
+              "RGB",
+              "/ˌɑː dʒiː ˈbiː/",
+              "hệ màu đỏ – lục – lam"
+            ],
+            [
+              "format",
+              "/ˈfɔːmæt/",
+              "định dạng"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "analog",
+        "/ˈænəlɒɡ/",
+        "tương tự (liên tục)"
+      ],
+      [
+        "sampling",
+        "/ˈsɑːmplɪŋ/",
+        "lấy mẫu"
+      ],
+      [
+        "bit rate",
+        "/bɪt reɪt/",
+        "tốc độ bit"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: analog.",
+        "Các em nghe và nhắc lại: analog."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này (có ô Python chạy ngay trên trang).",
+          "en": "Computer, TV (or projector), speakers; this bilingual slideshow (Python runs on the page)."
+        },
+        {
+          "vi": "Một tệp nhạc và một ảnh lưu ở vài định dạng khác nhau (WAV, MP3; BMP, PNG, JPEG) để so sánh dung lượng.",
+          "en": "A song and a picture saved in several formats (WAV, MP3; BMP, PNG, JPEG) to compare file sizes."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 6 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 6 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi, máy tính bỏ túi.",
+          "en": "Informatics 10 textbook, notebook, calculator."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, ô Python và Worksheet 6 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “The file size is …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, the Python cells and Worksheet 6 in English. Beginner classes: Level 1 – only the word list and the frame “The file size is …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "analog",
+          "am": "/ˈænəlɒɡ/",
+          "nghia": "tương tự (liên tục)",
+          "cau": "A sound wave is an analog signal."
+        },
+        {
+          "tu": "sampling",
+          "am": "/ˈsɑːmplɪŋ/",
+          "nghia": "lấy mẫu",
+          "cau": "Sampling measures the sound wave at equal time steps."
+        },
+        {
+          "tu": "bit rate",
+          "am": "/bɪt reɪt/",
+          "nghia": "tốc độ bit",
+          "cau": "A higher bit rate gives better sound."
+        },
+        {
+          "tu": "compress",
+          "am": "/kəmˈpres/",
+          "nghia": "nén",
+          "cau": "MP3 compresses sound and makes the file smaller."
+        },
+        {
+          "tu": "lossy",
+          "am": "/ˈlɒsi/",
+          "nghia": "mất dữ liệu (nén)",
+          "cau": "JPEG is a lossy format."
+        },
+        {
+          "tu": "pixel",
+          "am": "/ˈpɪksl/",
+          "nghia": "điểm ảnh",
+          "cau": "A bitmap image is a grid of pixels."
+        },
+        {
+          "tu": "colour depth",
+          "am": "/ˈkʌlə depθ/",
+          "nghia": "độ sâu màu",
+          "cau": "With 24-bit colour depth, each pixel has 3 bytes."
+        },
+        {
+          "tu": "RGB",
+          "am": "/ˌɑː dʒiː ˈbiː/",
+          "nghia": "hệ màu đỏ – lục – lam",
+          "cau": "RGB mixes red, green and blue light."
+        },
+        {
+          "tu": "format",
+          "am": "/ˈfɔːmæt/",
+          "nghia": "định dạng",
+          "cau": "PNG is an image format that supports transparency."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả quy trình",
+              "en": "Describing a process"
+            },
+            "mau": [
+              "First, we sample the sound wave. Then, we round each value. Finally, we store the values in binary.",
+              "The converter changes the analog signal into digital data."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Tính toán",
+              "en": "Calculating"
+            },
+            "mau": [
+              "The image has 800 times 600 pixels.",
+              "The file size is about 1.4 megabytes."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "So sánh",
+              "en": "Comparing"
+            },
+            "mau": [
+              "An MP3 file is smaller than a WAV file.",
+              "A higher colour depth gives more shades but a bigger file."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Lựa chọn và giải thích",
+              "en": "Choosing and explaining"
+            },
+            "mau": [
+              "I choose PNG because it keeps a transparent background.",
+              "I download the 128 kbps version because it saves data."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi mô tả ba bước số hoá âm thanh, khi đọc kết quả tính dung lượng trong ô Python, khi chọn định dạng tệp và khi chơi trò chơi ôn tập.",
+          "en": "Students use English when they describe the three steps of digitising sound, read the file sizes calculated in Python, choose file formats and play the review games."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Số hoá âm thanh bằng PCM: lấy mẫu, lượng tử hoá, lưu nhị phân; tốc độ bit; ảnh bitmap, điểm ảnh, độ sâu màu, RGB; định dạng tệp và nén.",
+          "en": "Digitising sound with PCM: sampling, rounding, storing in binary; bit rate; bitmap images, pixels, colour depth, RGB; file formats and compression."
+        },
+        "communication": {
+          "vi": "Dùng mẫu câu mô tả quy trình, tính toán, so sánh, lựa chọn.",
+          "en": "Use frames to describe a process, calculate, compare and choose."
+        },
+        "cognition": {
+          "vi": "Tính dung lượng tệp âm thanh, ảnh; so sánh chất lượng với dung lượng.",
+          "en": "Calculate sound and image file sizes; weigh quality against size."
+        },
+        "culture": {
+          "vi": "Tôn trọng bản quyền âm nhạc, hình ảnh; dùng dữ liệu 4G tiết kiệm.",
+          "en": "Respect copyright for music and images; use mobile data wisely."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Sound is an analog wave. Pulse code modulation (PCM) digitises it in three steps: sampling, representing the sample values with a fixed number of bits, and storing them in binary.",
+          "Bit rate (bps) = number of samples per second × bits per sample. A higher bit rate is more faithful but makes a bigger file.",
+          "Sound formats: WAV (not compressed), FLAC (lossless), MP3 (lossy, small).",
+          "A bitmap image is a grid of pixels. Colour depth is the number of bits for each pixel; RGB with 24 bits gives about 16.7 million colours.",
+          "Image size in bits = width × height × colour depth. Formats: BMP (not compressed), PNG (lossless, transparent background), JPEG (lossy)."
+        ],
+        "viDu": {
+          "de": "An image is 800 × 600 pixels with 24-bit colour depth. How big is it without compression?",
+          "buoc": [
+            "Step 1 – Number of pixels: 800 × 600 = 480,000.",
+            "Step 2 – Each pixel uses 24 bits = 3 bytes, so 480,000 × 3 = 1,440,000 bytes.",
+            "Step 3 – 1,440,000 ÷ 1,024 ÷ 1,024 ≈ 1.37 MB."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which image format can keep a transparent background?",
+            "chon": [
+              "BMP",
+              "JPEG",
+              "PNG",
+              "MP3"
+            ],
+            "dung": 2,
+            "dap": "C. PNG."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "pixel",
+                "điểm ảnh"
+              ],
+              [
+                "sampling",
+                "lấy mẫu"
+              ],
+              [
+                "compress",
+                "nén"
+              ],
+              [
+                "colour depth",
+                "độ sâu màu"
+              ]
+            ],
+            "dap": "1 – điểm ảnh; 2 – lấy mẫu; 3 – nén; 4 – độ sâu màu."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "A sound wave is an analog signal.",
+                "dung": true
+              },
+              {
+                "en": "A higher bit rate gives a smaller file.",
+                "dung": false
+              },
+              {
+                "en": "MP3 is a lossy format.",
+                "dung": true
+              },
+              {
+                "en": "An 8-bit grayscale image has 8 shades of grey.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F (8 bits give 256 shades)."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: With 8 bits per pixel we can show ______ colours; with 24 bits, each pixel takes ______ bytes.",
+            "dap": "256; 3."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "You will post a photo of your class on the school website. Which format do you choose, JPEG or BMP? Explain in one or two English sentences.",
+            "dap": "Example: I choose JPEG because the file is much smaller and loads faster, and the quality is still good for a photo."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 6 (Dữ liệu âm thanh và hình ảnh)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Mô tả được ba bước số hoá âm thanh (PCM).",
+            "en": "Describes the three steps of digitising sound (PCM)."
+          },
+          {
+            "vi": "Giải thích được điểm ảnh, độ sâu màu; tính được dung lượng ảnh bitmap.",
+            "en": "Explains pixels and colour depth; calculates the size of a bitmap image."
+          },
+          {
+            "vi": "So sánh được một số định dạng tệp âm thanh, hình ảnh.",
+            "en": "Compares some sound and image file formats."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: sampling, bit rate, pixel, colour depth, compress.",
+            "en": "Uses the key words correctly: sampling, bit rate, pixel, colour depth, compress."
+          },
+          {
+            "vi": "Mô tả quy trình bằng First, Then, Finally.",
+            "en": "Describes the process with First, Then, Finally."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Một ảnh 100 × 100 điểm, độ sâu màu 8 bit nặng bao nhiêu byte?",
+            "en": "How many bytes is a 100 × 100 image with 8-bit colour depth?"
+          },
+          {
+            "vi": "Viết một câu tiếng Anh so sánh MP3 và WAV.",
+            "en": "Write one English sentence comparing MP3 and WAV."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ bí mật",
+          "en": "Warm-up: objectives, key words, secret crossword"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; the lesson outline."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được từ khoá.",
+          "en": "Ss read the words and find the keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu (slide 1–2), đọc mẫu từ (slide 3), tổ chức ô chữ (slide 4).",
+            "en": "T introduces the objectives (slides 1–2), models the words (slide 3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; các đội giải ô chữ.",
+            "en": "Ss repeat the words; teams solve the crossword.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt, giới thiệu nội dung bài (slide 5).",
+            "en": "T sums up and shows the outline (slide 5).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: dữ liệu âm thanh",
+          "en": "New knowledge 1: sound data"
+        },
+        "slide": [
+          6,
+          15
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Mô tả ba bước số hoá âm thanh; hiểu tốc độ bit; biết định dạng tệp âm thanh.",
+          "en": "Describe the three steps of digitising sound; understand bit rate; know sound file formats."
+        },
+        "noiDung": {
+          "vi": "Sóng âm; PCM: lấy mẫu, biểu diễn giá trị mẫu, lưu nhị phân; tốc độ bit; ô Python lấy mẫu; định dạng WAV, MP3; câu hỏi; câu hỏi nhanh 1; ô Python dung lượng tệp.",
+          "en": "Sound waves; PCM: sampling, sample values, binary storage; bit rate; the sampling Python cell; WAV and MP3; questions; Quick check 1; the file-size Python cell."
+        },
+        "sanPham": {
+          "vi": "Sơ đồ ba bước trong vở; đáp án câu hỏi; dung lượng tệp tính được.",
+          "en": "A three-step diagram in notebooks; answers; calculated file sizes."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 6–10 và 12, giao câu hỏi (slide 13).",
+            "en": "T presents slides 6–10 and 12 and sets the questions (slide 13).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô Python (slide 11, 15), nghe so sánh hai tệp nhạc, làm câu hỏi theo cặp.",
+            "en": "Ss run the Python cells (slides 11, 15), listen to two versions of a song and answer in pairs.",
+            "noi": [
+              [
+                "Which one sounds better? Which file is bigger?",
+                "Bản nào nghe hay hơn? Tệp nào nặng hơn?"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Cặp trả lời; cả lớp làm câu hỏi nhanh 1 (slide 14).",
+            "en": "Pairs answer; the class does Quick check 1 (slide 14).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt ba bước PCM và quan hệ tốc độ bit – chất lượng – dung lượng.",
+            "en": "T sums up the PCM steps and how bit rate affects quality and size.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: dữ liệu hình ảnh",
+          "en": "New knowledge 2: image data"
+        },
+        "slide": [
+          16,
+          23
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Biết điểm ảnh, độ sâu màu, RGB; tính dung lượng ảnh; biết định dạng ảnh.",
+          "en": "Know pixels, colour depth and RGB; calculate image size; know image formats."
+        },
+        "noiDung": {
+          "vi": "Ảnh bitmap; RGB; độ sâu màu; ô Python dung lượng ảnh; BMP, PNG, JPEG, GIF; câu hỏi; câu hỏi nhanh 2.",
+          "en": "Bitmap images; RGB; colour depth; the image-size Python cell; BMP, PNG, JPEG, GIF; questions; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Phép tính dung lượng ảnh; bảng so sánh định dạng.",
+          "en": "An image-size calculation; a table comparing formats."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 17–19 và 21, giao câu hỏi (slide 22).",
+            "en": "T presents slides 17–19 and 21 and sets the questions (slide 22).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS tính dung lượng ảnh, kiểm tra bằng ô Python (slide 20).",
+            "en": "Ss calculate image sizes and check with the Python cell (slide 20).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đọc “The file size is …”; làm câu hỏi nhanh 2 (slide 23).",
+            "en": "Ss say “The file size is …” and do Quick check 2 (slide 23).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt công thức dung lượng và đặc điểm từng định dạng.",
+            "en": "T sums up the size formula and each format.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          24,
+          31
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Vận dụng tính dung lượng, chọn chất lượng nhạc, so sánh định dạng ảnh; củng cố.",
+          "en": "Apply size calculations, choose music quality, compare image formats; consolidate."
+        },
+        "noiDung": {
+          "vi": "Bài tập SGK; ô Python đĩa CD 650 MB; chọn chất lượng tải nhạc; so sánh định dạng ảnh; dùng AI và bản quyền; Ghép thẻ, Hộp quà, Đúng/Sai.",
+          "en": "Textbook exercises; the 650 MB CD Python cell; choosing music quality; comparing image formats; AI and copyright; matching, mystery boxes, true/false."
+        },
+        "sanPham": {
+          "vi": "Lời giải bài tập; lựa chọn có giải thích; kết quả trò chơi.",
+          "en": "Exercise solutions; explained choices; game results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 24), vận dụng (slide 26–28), trò chơi (slide 29–31).",
+            "en": "T sets the exercises (slide 24), the applications (slides 26–28) and the games (slides 29–31).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm bài, chạy ô Python (slide 25), lưu ảnh bằng Save As ở ba định dạng nếu có máy.",
+            "en": "Ss solve, run the Python cell (slide 25) and save a picture in three formats if computers are available.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nêu lựa chọn theo mẫu “I choose … because …”.",
+            "en": "Ss give their choices with “I choose … because …”.",
+            "noi": [
+              [
+                "Which format do you choose, and why?",
+                "Em chọn định dạng nào, vì sao?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chữa bài, tổng điểm, nhắc tôn trọng bản quyền.",
+            "en": "T corrects, totals the points and reminds Ss to respect copyright.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Tổng kết và giao nhiệm vụ về nhà",
+          "en": "Summary and homework"
+        },
+        "slide": [
+          32,
+          33
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Hệ thống ý chính; phiếu ra lớp.",
+          "en": "Review the key points; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghi nhớ; phiếu ra lớp; Worksheet 6; chuẩn bị Bài 7.",
+          "en": "Key points; exit ticket; Worksheet 6; preparing Lesson 7."
+        },
+        "sanPham": {
+          "vi": "Phiếu ra lớp; nhiệm vụ về nhà.",
+          "en": "Exit tickets; homework."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu tóm tắt và phiếu ra lớp (slide 32).",
+            "en": "T shows the summary and exit ticket (slide 32).",
+            "noi": [
+              [
+                "Let's sum up today's lesson.",
+                "Cùng tổng kết bài hôm nay."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm phiếu ra lớp.",
+            "en": "Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Hai HS đọc câu trả lời.",
+            "en": "Two Ss read their answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 6, dặn chuẩn bị Bài 7 (slide 33).",
+            "en": "T comments, sets Worksheet 6 and asks Ss to prepare Lesson 7 (slide 33).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

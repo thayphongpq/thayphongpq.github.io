@@ -699,3 +699,798 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, "  ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "Personal Digital Assistant (PDA)",
+              "/ˈpɜːsənl ˈdɪdʒɪtl əˈsɪstənt/",
+              "thiết bị số hỗ trợ cá nhân"
+            ],
+            [
+              "home screen",
+              "/həʊm skriːn/",
+              "màn hình chính"
+            ],
+            [
+              "icon",
+              "/ˈaɪkɒn/",
+              "biểu tượng"
+            ],
+            [
+              "tap",
+              "/tæp/",
+              "chạm nhẹ"
+            ],
+            [
+              "swipe",
+              "/swaɪp/",
+              "vuốt"
+            ],
+            [
+              "install",
+              "/ɪnˈstɔːl/",
+              "cài đặt"
+            ],
+            [
+              "file manager",
+              "/faɪl ˈmænɪdʒə(r)/",
+              "trình quản lí tệp"
+            ],
+            [
+              "folder",
+              "/ˈfəʊldə(r)/",
+              "thư mục"
+            ],
+            [
+              "upload",
+              "/ˌʌpˈləʊd/",
+              "tải lên"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "Personal Digital Assistant (PDA)",
+        "/ˈpɜːsənl ˈdɪdʒɪtl əˈsɪstənt/",
+        "thiết bị số hỗ trợ cá nhân"
+      ],
+      [
+        "home screen",
+        "/həʊm skriːn/",
+        "màn hình chính"
+      ],
+      [
+        "icon",
+        "/ˈaɪkɒn/",
+        "biểu tượng"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: Personal Digital Assistant (PDA).",
+        "Các em nghe và nhắc lại: Personal Digital Assistant (PDA)."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết thực hành (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính, ti vi (hoặc máy chiếu); bài giảng song ngữ này; một điện thoại Android để làm mẫu (chiếu màn hình nếu được).",
+          "en": "Computer, TV (or projector); this bilingual slideshow; an Android phone for demonstrations (mirror the screen if possible)."
+        },
+        {
+          "vi": "Cáp USB để chép ảnh sang máy tính.",
+          "en": "A USB cable to copy photos to the computer."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 7 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 7 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        },
+        {
+          "vi": "Điện thoại hoặc máy tính bảng của nhóm (nếu nhà trường cho phép).",
+          "en": "A group phone or tablet (if the school allows it)."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: học sinh làm theo các lệnh tiếng Anh của GV trên điện thoại (Teacher says), dùng bảng từ (slide 3) và Worksheet 7. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và các lệnh tap, swipe, open.",
+        "en": "Level 2: students follow the teacher's English instructions on the phone (Teacher says), use the word list (slide 3) and Worksheet 7. Beginner classes: Level 1 – only the word list and the commands tap, swipe, open."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "Personal Digital Assistant (PDA)",
+          "am": "/ˈpɜːsənl ˈdɪdʒɪtl əˈsɪstənt/",
+          "nghia": "thiết bị số hỗ trợ cá nhân",
+          "cau": "A smartphone is a modern PDA."
+        },
+        {
+          "tu": "home screen",
+          "am": "/həʊm skriːn/",
+          "nghia": "màn hình chính",
+          "cau": "The home screen shows the app icons."
+        },
+        {
+          "tu": "icon",
+          "am": "/ˈaɪkɒn/",
+          "nghia": "biểu tượng",
+          "cau": "Tap the camera icon to open the camera."
+        },
+        {
+          "tu": "tap",
+          "am": "/tæp/",
+          "nghia": "chạm nhẹ",
+          "cau": "Tap the icon once to open the app."
+        },
+        {
+          "tu": "swipe",
+          "am": "/swaɪp/",
+          "nghia": "vuốt",
+          "cau": "Swipe up to see all the apps."
+        },
+        {
+          "tu": "install",
+          "am": "/ɪnˈstɔːl/",
+          "nghia": "cài đặt",
+          "cau": "You can install apps from the app store."
+        },
+        {
+          "tu": "file manager",
+          "am": "/faɪl ˈmænɪdʒə(r)/",
+          "nghia": "trình quản lí tệp",
+          "cau": "Open the file manager to find your photos."
+        },
+        {
+          "tu": "folder",
+          "am": "/ˈfəʊldə(r)/",
+          "nghia": "thư mục",
+          "cau": "Photos are saved in the DCIM folder."
+        },
+        {
+          "tu": "upload",
+          "am": "/ˌʌpˈləʊd/",
+          "nghia": "tải lên",
+          "cau": "Upload your photos to the cloud."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Ra lệnh thao tác",
+              "en": "Giving instructions"
+            },
+            "mau": [
+              "Press the side button to unlock the phone.",
+              "Swipe up and tap the Settings icon."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả chức năng",
+              "en": "Describing functions"
+            },
+            "mau": [
+              "The file manager lets you copy, move and delete files.",
+              "A PDA helps us manage our calendar and contacts."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Kể các bước",
+              "en": "Sequencing steps"
+            },
+            "mau": [
+              "First, open the camera. Then, take a photo. Finally, find it in the gallery.",
+              "After that, touch and hold the photo to delete it."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giới thiệu thiết bị",
+              "en": "Introducing a device"
+            },
+            "mau": [
+              "My phone runs Android. I use it to study online.",
+              "My favourite app is the dictionary."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh nói tiếng Anh khi giới thiệu thiết bị của mình, khi làm theo và ra lệnh “Teacher says”, khi kể các bước tìm ảnh vừa chụp và khi chơi trò chơi ôn tập.",
+          "en": "Students speak English when they introduce their devices, follow and give “Teacher says” instructions, describe the steps to find a new photo and play the review games."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Thiết bị số hỗ trợ cá nhân (PDA); nút bấm, màn hình chính, ứng dụng, trình quản lí tệp; chép ảnh sang máy tính, lên đám mây, gửi qua Zoom.",
+          "en": "Personal Digital Assistants; buttons, the home screen, apps and the file manager; copying photos to a computer, to the cloud and through Zoom."
+        },
+        "communication": {
+          "vi": "Dùng câu mệnh lệnh, mô tả chức năng, kể các bước, giới thiệu thiết bị.",
+          "en": "Use instructions, describe functions, sequence steps and introduce devices."
+        },
+        "cognition": {
+          "vi": "Phân loại ứng dụng có sẵn và cài thêm; lựa chọn cách lưu, chia sẻ ảnh phù hợp.",
+          "en": "Sort built-in and installed apps; choose a suitable way to store and share photos."
+        },
+        "culture": {
+          "vi": "Dùng điện thoại có trách nhiệm; bảo vệ dữ liệu cá nhân, xin phép trước khi chụp hay chia sẻ ảnh người khác.",
+          "en": "Use phones responsibly; protect personal data and ask before taking or sharing photos of others."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A Personal Digital Assistant (PDA), such as a smartphone or tablet, helps us manage calendars, contacts, notes and connects to networks.",
+          "Buttons: the side (lock) button turns the screen on or off; the volume buttons change the sound.",
+          "The home screen has the status bar, app icons and the navigation bar. We tap, swipe, and touch and hold.",
+          "Apps can be built-in (camera, gallery, alarm) or installed from the app store.",
+          "The file manager shows folders in internal storage and on the memory card; we can open, copy, move, share and delete files."
+        ],
+        "viDu": {
+          "de": "Find the photo you have just taken and delete it.",
+          "buoc": [
+            "Step 1 – Open the file manager (or the gallery) and go to the DCIM/Camera folder.",
+            "Step 2 – Sort by date: the newest photo is at the top. Tap it to view it.",
+            "Step 3 – Touch and hold the photo, then tap Delete and confirm."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which action means “touch the screen and move your finger quickly”?",
+            "chon": [
+              "tap",
+              "swipe",
+              "install",
+              "upload"
+            ],
+            "dung": 1,
+            "dap": "B. swipe."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "home screen",
+                "màn hình chính"
+              ],
+              [
+                "icon",
+                "biểu tượng"
+              ],
+              [
+                "folder",
+                "thư mục"
+              ],
+              [
+                "install",
+                "cài đặt"
+              ]
+            ],
+            "dap": "1 – màn hình chính; 2 – biểu tượng; 3 – thư mục; 4 – cài đặt."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "The camera is a built-in app.",
+                "dung": true
+              },
+              {
+                "en": "A file manager cannot delete files.",
+                "dung": false
+              },
+              {
+                "en": "We can copy photos to a computer with a USB cable.",
+                "dung": true
+              },
+              {
+                "en": "It is fine to share a friend's photo without asking.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: First, ______ the camera. Then, take a photo. Finally, find it in the ______.",
+            "dap": "open; gallery (or the DCIM folder)."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Introduce your phone or tablet in two English sentences: its operating system and one app you use to study.",
+            "dap": "Example: My phone runs Android. I use the dictionary app to look up new English words."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 7 (Thực hành sử dụng thiết bị số thông dụng)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Thao tác được nút bấm, màn hình chính, mở và cài ứng dụng.",
+            "en": "Uses the buttons and home screen, opens and installs apps."
+          },
+          {
+            "vi": "Dùng được trình quản lí tệp để tìm, xem, xoá ảnh.",
+            "en": "Uses the file manager to find, view and delete photos."
+          },
+          {
+            "vi": "Chép hoặc chia sẻ được ảnh sang máy tính, đám mây.",
+            "en": "Copies or shares photos to a computer or the cloud."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Làm đúng theo lệnh tiếng Anh: tap, swipe, open, touch and hold.",
+            "en": "Follows English instructions correctly: tap, swipe, open, touch and hold."
+          },
+          {
+            "vi": "Kể được các bước bằng First, Then, Finally.",
+            "en": "Describes steps with First, Then, Finally."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết ba bước để chụp và tìm lại một ảnh, bằng tiếng Anh.",
+            "en": "Write three English steps to take a photo and find it again."
+          },
+          {
+            "vi": "Nêu một cách bảo vệ dữ liệu cá nhân trên điện thoại.",
+            "en": "Give one way to protect personal data on your phone."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ bí mật",
+          "en": "Warm-up: objectives, key words, secret crossword"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; the outline."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được từ khoá.",
+          "en": "Ss read the words and find the keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu (slide 1–2), đọc mẫu từ (slide 3), ô chữ (slide 4).",
+            "en": "T introduces the objectives (slides 1–2), models the words (slide 3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; các đội giải ô chữ.",
+            "en": "Ss repeat the words; teams solve the crossword.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt, giới thiệu nội dung (slide 5).",
+            "en": "T sums up and shows the outline (slide 5).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức: thiết bị số hỗ trợ cá nhân (PDA)",
+          "en": "New knowledge: Personal Digital Assistants"
+        },
+        "slide": [
+          6,
+          10
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Biết chức năng, kết nối của PDA; giới thiệu được thiết bị của mình.",
+          "en": "Know the functions and connections of PDAs; introduce your own device."
+        },
+        "noiDung": {
+          "vi": "PDA; chức năng; nói: giới thiệu thiết bị; câu hỏi kết nối; câu hỏi nhanh 1.",
+          "en": "PDAs; functions; speaking: introduce your device; the connection question; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Hai câu tiếng Anh giới thiệu thiết bị; đáp án câu hỏi.",
+          "en": "Two English sentences introducing a device; answers."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 6–7, giao nhiệm vụ nói (slide 8), câu hỏi (slide 9).",
+            "en": "T presents slides 6–7 and sets the speaking task (slide 8) and question (slide 9).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nói theo cặp về thiết bị của mình.",
+            "en": "Ss talk in pairs about their devices.",
+            "noi": [
+              [
+                "Tell your partner about your phone.",
+                "Kể với bạn về điện thoại của em."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Ba HS giới thiệu trước lớp; cả lớp làm câu hỏi nhanh 1 (slide 10).",
+            "en": "Three Ss speak to the class; the class does Quick check 1 (slide 10).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt chức năng chính của PDA.",
+            "en": "T sums up the main functions of PDAs.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: nút bấm, màn hình chính, ứng dụng, trình quản lí tệp",
+          "en": "Practice: buttons, home screen, apps, file manager"
+        },
+        "slide": [
+          11,
+          20
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Thao tác thành thạo các nhiệm vụ 1–4 trên điện thoại.",
+          "en": "Carry out Tasks 1–4 on the phone."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1: nút bấm; 2: màn hình chính; trò Teacher says; 3: chức năng, ứng dụng; sắp xếp ứng dụng; 4: trình quản lí tệp, xem, xoá ảnh; các bước tìm ảnh; câu hỏi nhanh 2.",
+          "en": "Task 1: buttons; Task 2: the home screen; Teacher says; Task 3: functions and apps; sorting apps; Task 4: the file manager, view and delete a photo; steps to find a photo; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Nhóm làm đúng các thao tác; danh sách ứng dụng có sẵn – cài thêm; các bước tìm ảnh.",
+          "en": "Groups do each action correctly; a list of built-in and installed apps; steps to find a photo."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu từng nhiệm vụ (slide 12–13, 15, 17–18), chơi Teacher says (slide 14).",
+            "en": "T demonstrates each task (slides 12–13, 15, 17–18) and plays Teacher says (slide 14).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm thực hành trên điện thoại; sắp xếp ứng dụng (slide 16); viết các bước (slide 19).",
+            "en": "Groups practise on the phone, sort the apps (slide 16) and write the steps (slide 19).",
+            "noi": [
+              [
+                "Teacher says: swipe up!",
+                "Thầy nói: vuốt lên!"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm báo các bước bằng First, Then, Finally; làm câu hỏi nhanh 2 (slide 20).",
+            "en": "Groups report the steps with First, Then, Finally and do Quick check 2 (slide 20).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét thao tác, nhắc an toàn khi xoá tệp.",
+            "en": "T comments on the actions and reminds Ss to be careful when deleting files.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng: chép, lưu, gửi ảnh",
+          "en": "Practice and application: copy, store and send photos"
+        },
+        "slide": [
+          21,
+          27
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Luyện chụp, tìm, xoá ảnh; vận dụng chép ảnh sang máy tính, đám mây, gửi qua Zoom; dùng AI trên điện thoại an toàn.",
+          "en": "Practise taking, finding and deleting photos; copy photos to a computer and the cloud and send them through Zoom; use phone AI safely."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1, 2; ba vận dụng; AI trên điện thoại: quyền truy cập, dữ liệu cá nhân.",
+          "en": "Exercises 1 and 2; three applications; phone AI: permissions and personal data."
+        },
+        "sanPham": {
+          "vi": "Ảnh đã chép sang máy tính hoặc đám mây; câu trả lời về quyền truy cập.",
+          "en": "A photo copied to the computer or the cloud; answers about permissions."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 21–22), giới thiệu vận dụng (slide 23–26), slide AI (slide 27).",
+            "en": "T sets the exercises (slides 21–22), presents the applications (slides 23–26) and the AI slide (slide 27).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm chọn một cách chép hoặc gửi ảnh và làm.",
+            "en": "Groups choose one way to copy or send a photo and do it.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm trình bày cách đã làm.",
+            "en": "Groups show how they did it.",
+            "noi": [
+              [
+                "Show us how you copied the photo.",
+                "Cho cả lớp xem em đã chép ảnh thế nào."
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt, nhắc xin phép khi chụp, chia sẻ ảnh người khác và tắt quyền không cần thiết.",
+            "en": "T sums up and reminds Ss to ask before taking or sharing photos of others and to turn off unnecessary permissions.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố: trò chơi ôn tập",
+          "en": "Review games"
+        },
+        "slide": [
+          28,
+          30
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố từ vựng và thao tác.",
+          "en": "Consolidate the words and actions."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai.",
+          "en": "Matching, mystery boxes, true/false."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi.",
+          "en": "Game results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV nêu luật (slide 28–30).",
+            "en": "T explains the rules (slides 28–30).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi.",
+            "en": "Teams play.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời.",
+            "en": "Teams answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV tổng điểm.",
+            "en": "T totals the points.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Tổng kết và giao nhiệm vụ về nhà",
+          "en": "Summary and homework"
+        },
+        "slide": [
+          31,
+          32
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Hệ thống ý chính; phiếu ra lớp.",
+          "en": "Review the key points; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghi nhớ; phiếu ra lớp; Worksheet 7; chuẩn bị Bài 8.",
+          "en": "Key points; exit ticket; Worksheet 7; preparing Lesson 8."
+        },
+        "sanPham": {
+          "vi": "Phiếu ra lớp; nhiệm vụ về nhà.",
+          "en": "Exit tickets; homework."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu tóm tắt và phiếu ra lớp (slide 31).",
+            "en": "T shows the summary and exit ticket (slide 31).",
+            "noi": [
+              [
+                "Let's sum up today's lesson.",
+                "Cùng tổng kết bài hôm nay."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm phiếu ra lớp.",
+            "en": "Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Hai HS đọc câu trả lời.",
+            "en": "Two Ss read their answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 7, dặn chuẩn bị Bài 8 (slide 32).",
+            "en": "T comments, sets Worksheet 7 and asks Ss to prepare Lesson 8 (slide 32).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

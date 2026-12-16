@@ -706,3 +706,783 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "binary system",
+              "/ˈbaɪnəri ˈsɪstəm/",
+              "hệ nhị phân"
+            ],
+            [
+              "decimal system",
+              "/ˈdesɪml ˈsɪstəm/",
+              "hệ thập phân"
+            ],
+            [
+              "digit",
+              "/ˈdɪdʒɪt/",
+              "chữ số"
+            ],
+            [
+              "remainder",
+              "/rɪˈmeɪndə(r)/",
+              "số dư"
+            ],
+            [
+              "integer",
+              "/ˈɪntɪdʒə(r)/",
+              "số nguyên"
+            ],
+            [
+              "sign bit",
+              "/saɪn bɪt/",
+              "bit dấu"
+            ],
+            [
+              "carry",
+              "/ˈkæri/",
+              "nhớ (khi cộng)"
+            ],
+            [
+              "two's complement",
+              "/tuːz ˈkɒmplɪmənt/",
+              "mã bù hai"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "binary system",
+        "/ˈbaɪnəri ˈsɪstəm/",
+        "hệ nhị phân"
+      ],
+      [
+        "decimal system",
+        "/ˈdesɪml ˈsɪstəm/",
+        "hệ thập phân"
+      ],
+      [
+        "digit",
+        "/ˈdɪdʒɪt/",
+        "chữ số"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: binary system.",
+        "Các em nghe và nhắc lại: binary system."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính, ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô Python chạy ngay trên trang).",
+          "en": "Computer, TV (or projector); this bilingual slideshow (Python runs on the page)."
+        },
+        {
+          "vi": "Bảng phụ để học sinh làm phép chia liên tiếp cho 2 và phép cộng nhị phân.",
+          "en": "A board for students to show repeated division by 2 and binary addition."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 4 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 4 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi, máy tính bỏ túi.",
+          "en": "Informatics 10 textbook, notebook, calculator."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, ô Python và Worksheet 4 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “… in binary is …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, the Python cells and Worksheet 4 in English. Beginner classes: Level 1 – only the word list and the frame “… in binary is …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "binary system",
+          "am": "/ˈbaɪnəri ˈsɪstəm/",
+          "nghia": "hệ nhị phân",
+          "cau": "The binary system uses only 0 and 1."
+        },
+        {
+          "tu": "decimal system",
+          "am": "/ˈdesɪml ˈsɪstəm/",
+          "nghia": "hệ thập phân",
+          "cau": "We count in the decimal system every day."
+        },
+        {
+          "tu": "digit",
+          "am": "/ˈdɪdʒɪt/",
+          "nghia": "chữ số",
+          "cau": "The number 101 has three digits."
+        },
+        {
+          "tu": "remainder",
+          "am": "/rɪˈmeɪndə(r)/",
+          "nghia": "số dư",
+          "cau": "13 divided by 2 is 6, remainder 1."
+        },
+        {
+          "tu": "integer",
+          "am": "/ˈɪntɪdʒə(r)/",
+          "nghia": "số nguyên",
+          "cau": "−5 and 12 are integers."
+        },
+        {
+          "tu": "sign bit",
+          "am": "/saɪn bɪt/",
+          "nghia": "bit dấu",
+          "cau": "The leftmost bit is the sign bit."
+        },
+        {
+          "tu": "carry",
+          "am": "/ˈkæri/",
+          "nghia": "nhớ (khi cộng)",
+          "cau": "1 + 1 = 0, carry 1."
+        },
+        {
+          "tu": "two's complement",
+          "am": "/tuːz ˈkɒmplɪmənt/",
+          "nghia": "mã bù hai",
+          "cau": "Computers store negative numbers in two's complement."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Đổi cơ số",
+              "en": "Converting"
+            },
+            "mau": [
+              "Thirteen in binary is one one zero one.",
+              "Divide by 2 and read the remainders from the bottom up."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả các bước",
+              "en": "Describing steps"
+            },
+            "mau": [
+              "First, encode the numbers in binary. Then, calculate. Finally, decode the result.",
+              "Add from right to left."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nêu quy tắc",
+              "en": "Stating rules"
+            },
+            "mau": [
+              "One plus one is zero, carry one.",
+              "Multiplying by 2 shifts the bits to the left."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Kiểm tra",
+              "en": "Checking"
+            },
+            "mau": [
+              "Let's check the answer with Python.",
+              "Convert the result back to decimal to check it."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi đọc số nhị phân, khi mô tả các bước chia cho 2 và cộng nhị phân, khi đọc kết quả ô Python và khi chơi trò chơi ôn tập.",
+          "en": "Students use English when they read binary numbers, describe division by 2 and binary addition, read the Python output and play the review games."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Hệ thập phân, hệ nhị phân; chuyển đổi; biểu diễn số nguyên có dấu, không dấu; cộng, nhân nhị phân; mã bù hai.",
+          "en": "Decimal and binary; converting; signed and unsigned integers; binary addition and multiplication; two's complement."
+        },
+        "communication": {
+          "vi": "Dùng mẫu câu đổi cơ số, mô tả bước, nêu quy tắc, kiểm tra.",
+          "en": "Use frames to convert, describe steps, state rules and check."
+        },
+        "cognition": {
+          "vi": "Thực hiện thuật toán chia liên tiếp; tính toán nhị phân; kiểm tra kết quả bằng hai cách.",
+          "en": "Carry out repeated division; calculate in binary; check results in two ways."
+        },
+        "culture": {
+          "vi": "Hiểu cách máy tính tính toán; dùng AI để hỏi giải thích nhưng tự kiểm tra lại.",
+          "en": "Understand how computers calculate; ask AI for explanations but check yourself."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "The decimal system has ten digits (0–9); the binary system has two digits (0 and 1).",
+          "Decimal to binary: divide by 2 again and again, then read the remainders from the bottom up. Example: 13 = 1101₂.",
+          "An unsigned integer in 1 byte is from 0 to 255. A signed integer uses the leftmost bit as the sign bit.",
+          "Binary rules: 0+0=0, 0+1=1, 1+1=10 (0, carry 1); 0×0=0, 0×1=0, 1×1=1.",
+          "A computer encodes numbers in binary, calculates, then decodes the result. Negative numbers use two's complement."
+        ],
+        "viDu": {
+          "de": "Add 1011₂ and 0110₂.",
+          "buoc": [
+            "Step 1 – Add from right to left: 1 + 0 = 1.",
+            "Step 2 – 1 + 1 = 0, carry 1; then 0 + 1 + 1 = 0, carry 1; then 1 + 0 + 1 = 0, carry 1.",
+            "Step 3 – Write the last carry: the sum is 10001₂ (11 + 6 = 17)."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "What is 10 in binary?",
+            "chon": [
+              "1010",
+              "1100",
+              "1001",
+              "0110"
+            ],
+            "dung": 0,
+            "dap": "A. 1010."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "digit",
+                "chữ số"
+              ],
+              [
+                "remainder",
+                "số dư"
+              ],
+              [
+                "carry",
+                "nhớ"
+              ],
+              [
+                "integer",
+                "số nguyên"
+              ]
+            ],
+            "dap": "1 – chữ số; 2 – số dư; 3 – nhớ; 4 – số nguyên."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "1 + 1 = 10 in binary.",
+                "dung": true
+              },
+              {
+                "en": "An unsigned integer in one byte can be 300.",
+                "dung": false
+              },
+              {
+                "en": "We read the remainders from the bottom up.",
+                "dung": true
+              },
+              {
+                "en": "Binary multiplication needs a carry table.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: 25 in binary is ______; 110₂ × 11₂ = ______₂.",
+            "dap": "11001; 10010."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Explain in two English sentences how a computer calculates 5 + 3.",
+            "dap": "Example: First, it encodes 5 and 3 in binary as 101 and 011. Then it adds them to get 1000 and decodes the result as 8."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 4 (Hệ nhị phân và dữ liệu số nguyên)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Chuyển đổi được giữa hệ thập phân và hệ nhị phân.",
+            "en": "Converts between decimal and binary."
+          },
+          {
+            "vi": "Thực hiện được phép cộng, nhân hai số nhị phân.",
+            "en": "Adds and multiplies binary numbers."
+          },
+          {
+            "vi": "Biết cách biểu diễn số nguyên trong máy tính.",
+            "en": "Knows how integers are represented in a computer."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Đọc đúng số nhị phân và từ khoá: binary, decimal, remainder, carry.",
+            "en": "Reads binary numbers and the key words correctly: binary, decimal, remainder, carry."
+          },
+          {
+            "vi": "Mô tả được các bước bằng First, Then, Finally.",
+            "en": "Describes steps with First, Then, Finally."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Đổi 19 sang hệ nhị phân.",
+            "en": "Convert 19 to binary."
+          },
+          {
+            "vi": "Tính 101₂ + 11₂ và viết kết quả bằng một câu tiếng Anh.",
+            "en": "Calculate 101₂ + 11₂ and write the result in one English sentence."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ bí mật",
+          "en": "Warm-up: objectives, key words, secret crossword"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 8 từ; ô chữ; ba nội dung của bài.",
+          "en": "Objectives; the 8-word list; the crossword; the three parts of the lesson."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được từ khoá.",
+          "en": "Ss read the words and find the keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu (slide 1–2), đọc mẫu từ (slide 3), tổ chức ô chữ (slide 4).",
+            "en": "T introduces the objectives (slides 1–2), models the words (slide 3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; các đội giải ô chữ.",
+            "en": "Ss repeat the words; teams solve the crossword.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt, giới thiệu nội dung bài (slide 5).",
+            "en": "T sums up and shows the lesson outline (slide 5).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: hệ nhị phân và biểu diễn số nguyên",
+          "en": "New knowledge 1: the binary system and representing integers"
+        },
+        "slide": [
+          6,
+          12
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Chuyển đổi thập phân – nhị phân; biết số nguyên có dấu, không dấu.",
+          "en": "Convert between decimal and binary; know signed and unsigned integers."
+        },
+        "noiDung": {
+          "vi": "Hệ thập phân, nhị phân; chia liên tiếp cho 2; ô Python; câu hỏi nhanh 1; số nguyên trong 1 byte, 2 byte; câu hỏi đổi số.",
+          "en": "Decimal and binary; repeated division by 2; the Python cell; Quick check 1; integers in one and two bytes; conversion questions."
+        },
+        "sanPham": {
+          "vi": "Bài đổi số trong vở, kiểm tra bằng Python.",
+          "en": "Conversions in notebooks, checked with Python."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 6–7, 10; giao câu hỏi (slide 11).",
+            "en": "T presents slides 6–7 and 10 and sets the questions (slide 11).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS đổi số trên bảng phụ rồi kiểm tra bằng ô Python (slide 8, 12).",
+            "en": "Ss convert on the board and check with the Python cells (slides 8, 12).",
+            "noi": [
+              [
+                "Show your steps, please.",
+                "Các em trình bày các bước."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đọc kết quả “… in binary is …”; làm câu hỏi nhanh 1 (slide 9).",
+            "en": "Ss say “… in binary is …” and do Quick check 1 (slide 9).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt cách chia liên tiếp và phạm vi số nguyên 1 byte.",
+            "en": "T sums up repeated division and the range of one-byte integers.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: phép cộng, phép nhân nhị phân",
+          "en": "New knowledge 2: binary addition and multiplication"
+        },
+        "slide": [
+          13,
+          19
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Thực hiện phép cộng, nhân hai số nhị phân.",
+          "en": "Add and multiply binary numbers."
+        },
+        "noiDung": {
+          "vi": "Bảng cộng, nhân nhị phân; cộng có nhớ; nhân và dịch trái; câu hỏi; ô Python kiểm tra; câu hỏi nhanh 2.",
+          "en": "Binary addition and multiplication tables; carrying; multiplying and shifting left; questions; the Python check; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Hai phép tính nhị phân đúng, kiểm tra chéo với bạn.",
+          "en": "Two correct binary calculations, checked by a partner."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 14–16, giao câu hỏi (slide 17).",
+            "en": "T presents slides 14–16 and sets the questions (slide 17).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS tính theo cặp, kiểm tra bằng ô Python (slide 18).",
+            "en": "Ss calculate in pairs and check with the Python cell (slide 18).",
+            "noi": [
+              [
+                "Check your partner's answer.",
+                "Kiểm tra bài của bạn."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đọc “One plus one is zero, carry one”; làm câu hỏi nhanh 2 (slide 19).",
+            "en": "Ss say “One plus one is zero, carry one” and do Quick check 2 (slide 19).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt quy tắc cộng, nhân nhị phân.",
+            "en": "T sums up the binary addition and multiplication rules.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: máy tính thực hiện phép tính; vận dụng",
+          "en": "New knowledge 3: how a computer calculates; applications"
+        },
+        "slide": [
+          20,
+          26
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Nêu ba bước máy tính tính toán; đổi phần phân số; tìm hiểu mã bù hai.",
+          "en": "Describe the computer's three steps; convert the fractional part; learn two's complement."
+        },
+        "noiDung": {
+          "vi": "Mã hoá – tính – giải mã; bài tập nhóm; ô Python ba bước; phần phân số; mã bù hai; dùng AI để hỏi giải thích.",
+          "en": "Encode – calculate – decode; group exercises; the three-step Python cell; the fractional part; two's complement; using AI for explanations."
+        },
+        "sanPham": {
+          "vi": "Lời giải bài tập nhóm; kết quả đổi phân số, mã bù hai.",
+          "en": "Group exercise solutions; fraction and two's complement results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 20, giao bài tập (slide 21), giới thiệu vận dụng (slide 23–24, 26).",
+            "en": "T presents slide 20, sets the exercises (slide 21) and introduces the applications (slides 23–24, 26).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm làm bài, kiểm tra bằng ô Python (slide 22, 25).",
+            "en": "Groups solve and check with the Python cells (slides 22, 25).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm trình bày bằng First, Then, Finally.",
+            "en": "Groups present with First, Then, Finally.",
+            "noi": [
+              [
+                "Use First, Then and Finally.",
+                "Dùng First, Then và Finally."
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt ba bước và lưu ý tự kiểm tra khi dùng AI.",
+            "en": "T sums up the three steps and reminds Ss to check AI explanations.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập: trò chơi ôn tập",
+          "en": "Practice: review games"
+        },
+        "slide": [
+          27,
+          29
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố từ vựng và kiến thức.",
+          "en": "Consolidate the words and knowledge."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai.",
+          "en": "Matching, mystery boxes, true/false."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi.",
+          "en": "Game results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV nêu luật từng trò (slide 27–29).",
+            "en": "T explains each game (slides 27–29).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi.",
+            "en": "Teams play.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời, cả lớp nhận xét.",
+            "en": "Teams answer; the class comments.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV tổng điểm, chữa câu sai.",
+            "en": "T totals the points and corrects wrong answers.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Tổng kết và giao nhiệm vụ về nhà",
+          "en": "Summary and homework"
+        },
+        "slide": [
+          30,
+          31
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Hệ thống ý chính; phiếu ra lớp.",
+          "en": "Review the key points; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghi nhớ; phiếu ra lớp; Worksheet 4; chuẩn bị Bài 5.",
+          "en": "Key points; exit ticket; Worksheet 4; preparing Lesson 5."
+        },
+        "sanPham": {
+          "vi": "Phiếu ra lớp; nhiệm vụ về nhà.",
+          "en": "Exit tickets; homework."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu tóm tắt và phiếu ra lớp (slide 30).",
+            "en": "T shows the summary and exit ticket (slide 30).",
+            "noi": [
+              [
+                "Let's sum up today's lesson.",
+                "Cùng tổng kết bài hôm nay."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm phiếu ra lớp.",
+            "en": "Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Hai HS đọc câu trả lời.",
+            "en": "Two Ss read their answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 4, dặn chuẩn bị Bài 5 (slide 31).",
+            "en": "T comments, sets Worksheet 4 and asks Ss to prepare Lesson 5 (slide 31).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);
