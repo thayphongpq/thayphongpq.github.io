@@ -851,3 +851,794 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "smart device",
+              "/smɑːt dɪˈvaɪs/",
+              "thiết bị thông minh"
+            ],
+            [
+              "artificial intelligence (AI)",
+              "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+              "trí tuệ nhân tạo"
+            ],
+            [
+              "sensor",
+              "/ˈsensə(r)/",
+              "cảm biến"
+            ],
+            [
+              "Internet of Things (IoT)",
+              "/ˌɪntənet əv ˈθɪŋz/",
+              "Internet vạn vật"
+            ],
+            [
+              "Industry 4.0",
+              "/ˈɪndəstri fɔː pɔɪnt ˈəʊ/",
+              "cách mạng công nghiệp lần thứ tư"
+            ],
+            [
+              "automation",
+              "/ˌɔːtəˈmeɪʃn/",
+              "tự động hoá"
+            ],
+            [
+              "operating system",
+              "/ˈɒpəreɪtɪŋ ˈsɪstəm/",
+              "hệ điều hành"
+            ],
+            [
+              "programming language",
+              "/ˈprəʊɡræmɪŋ ˈlæŋɡwɪdʒ/",
+              "ngôn ngữ lập trình"
+            ],
+            [
+              "database",
+              "/ˈdeɪtəbeɪs/",
+              "cơ sở dữ liệu"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "smart device",
+        "/smɑːt dɪˈvaɪs/",
+        "thiết bị thông minh"
+      ],
+      [
+        "artificial intelligence (AI)",
+        "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+        "trí tuệ nhân tạo"
+      ],
+      [
+        "sensor",
+        "/ˈsensə(r)/",
+        "cảm biến"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: smart device.",
+        "Các em nghe và nhắc lại: smart device."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính, ti vi (hoặc máy chiếu); bài giảng song ngữ này.",
+          "en": "Computer, TV (or projector); this bilingual slideshow."
+        },
+        {
+          "vi": "Một điện thoại thông minh, một đồng hồ thông minh (nếu có) và một máy tính bỏ túi để so sánh.",
+          "en": "A smartphone, a smartwatch (if possible) and a calculator for comparison."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 2 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 2 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook (Connecting knowledge with life), notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ và Worksheet 2 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “A smart device can …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk and Worksheet 2 in English. Beginner classes: Level 1 – only the word list and the frame “A smart device can …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "smart device",
+          "am": "/smɑːt dɪˈvaɪs/",
+          "nghia": "thiết bị thông minh",
+          "cau": "A smart device can connect to other devices and work on its own."
+        },
+        {
+          "tu": "artificial intelligence (AI)",
+          "am": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+          "nghia": "trí tuệ nhân tạo",
+          "cau": "Artificial intelligence lets machines imitate some human abilities."
+        },
+        {
+          "tu": "sensor",
+          "am": "/ˈsensə(r)/",
+          "nghia": "cảm biến",
+          "cau": "A sensor detects movement, light or heat."
+        },
+        {
+          "tu": "Internet of Things (IoT)",
+          "am": "/ˌɪntənet əv ˈθɪŋz/",
+          "nghia": "Internet vạn vật",
+          "cau": "In the Internet of Things, devices send data to each other."
+        },
+        {
+          "tu": "Industry 4.0",
+          "am": "/ˈɪndəstri fɔː pɔɪnt ˈəʊ/",
+          "nghia": "cách mạng công nghiệp lần thứ tư",
+          "cau": "Industry 4.0 joins the real world and the digital world."
+        },
+        {
+          "tu": "automation",
+          "am": "/ˌɔːtəˈmeɪʃn/",
+          "nghia": "tự động hoá",
+          "cau": "Automation makes factories work faster."
+        },
+        {
+          "tu": "operating system",
+          "am": "/ˈɒpəreɪtɪŋ ˈsɪstəm/",
+          "nghia": "hệ điều hành",
+          "cau": "An operating system manages the hardware."
+        },
+        {
+          "tu": "programming language",
+          "am": "/ˈprəʊɡræmɪŋ ˈlæŋɡwɪdʒ/",
+          "nghia": "ngôn ngữ lập trình",
+          "cau": "Python is a high-level programming language."
+        },
+        {
+          "tu": "database",
+          "am": "/ˈdeɪtəbeɪs/",
+          "nghia": "cơ sở dữ liệu",
+          "cau": "A school keeps students' marks in a database."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả khả năng",
+              "en": "Describing abilities"
+            },
+            "mau": [
+              "A smart device can work on its own.",
+              "A robot vacuum cleaner can detect obstacles."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Phân loại",
+              "en": "Classifying"
+            },
+            "mau": [
+              "A calculator is not a smart device because it cannot connect or learn.",
+              "A smartwatch is a smart device."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nêu vai trò",
+              "en": "Talking about roles"
+            },
+            "mau": [
+              "Informatics helps doctors find diseases earlier.",
+              "Computers make weather forecasts more accurate."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giả định",
+              "en": "Imagining"
+            },
+            "mau": [
+              "If there were no computers, banks would work much more slowly.",
+              "Without the Internet, we could not study online."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi giải ô chữ, khi làm “giám khảo” đánh giá câu trả lời của AI, khi tưởng tượng thế giới không có máy tính và khi chơi Ghép thẻ, Đúng/Sai.",
+          "en": "Students use English when they solve the crossword, act as the AI's examiner, imagine a world without computers and play the matching and true/false games."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Thiết bị thông minh; trí tuệ nhân tạo; Cách mạng công nghiệp 4.0, IoT; thành tựu của tin học: hệ điều hành, mạng, ngôn ngữ lập trình, cơ sở dữ liệu.",
+          "en": "Smart devices; artificial intelligence; Industry 4.0 and IoT; achievements of informatics: operating systems, networks, programming languages, databases."
+        },
+        "communication": {
+          "vi": "Dùng mẫu câu mô tả khả năng, phân loại, nêu vai trò, giả định; trình bày ngắn trong nhóm.",
+          "en": "Use frames to describe abilities, classify, give roles and imagine; give short group talks."
+        },
+        "cognition": {
+          "vi": "Phân loại thiết bị; đánh giá câu trả lời của AI theo tiêu chí; suy luận về lợi ích và rủi ro của xe tự lái.",
+          "en": "Classify devices; judge AI answers against criteria; reason about the benefits and risks of self-driving cars."
+        },
+        "culture": {
+          "vi": "Là công dân số có trách nhiệm; kiểm tra thông tin do AI tạo ra; tôn trọng luật giao thông và bản quyền.",
+          "en": "Be a responsible digital citizen; check AI-generated information; respect traffic law and licences."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A smart device is an electronic device that can work on its own, connect to other devices and exchange data; some can imitate human abilities with AI.",
+          "Industry 4.0 joins the real world and the digital world. Key achievements: IoT, cloud computing, big data and smart manufacturing.",
+          "In the knowledge economy, knowledge gives products most of their value.",
+          "Informatics helps in management, automation, science, engineering, communication and daily life.",
+          "Main achievements of informatics: operating systems, computer networks and the Internet, high-level programming languages and database management systems."
+        ],
+        "viDu": {
+          "de": "Is a robot vacuum cleaner a smart device? Explain.",
+          "buoc": [
+            "Step 1 – Check: can it work on its own? Yes, it cleans without a person.",
+            "Step 2 – Check: can it detect and connect? Yes, it detects obstacles and connects to a phone app.",
+            "Step 3 – Conclusion: it is a smart device."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which device is a smart device?",
+            "chon": [
+              "a calculator",
+              "a mechanical watch",
+              "a smartwatch",
+              "an electronic scale"
+            ],
+            "dung": 2,
+            "dap": "C. a smartwatch."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "sensor",
+                "cảm biến"
+              ],
+              [
+                "automation",
+                "tự động hoá"
+              ],
+              [
+                "database",
+                "cơ sở dữ liệu"
+              ],
+              [
+                "artificial intelligence",
+                "trí tuệ nhân tạo"
+              ]
+            ],
+            "dap": "1 – cảm biến; 2 – tự động hoá; 3 – cơ sở dữ liệu; 4 – trí tuệ nhân tạo."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "Every electronic device is a smart device.",
+                "dung": false
+              },
+              {
+                "en": "IoT is one of the achievements of Industry 4.0.",
+                "dung": true
+              },
+              {
+                "en": "An answer from AI is always correct.",
+                "dung": false
+              },
+              {
+                "en": "Python is a high-level programming language.",
+                "dung": true
+              }
+            ],
+            "dap": "F – T – F – T."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: A self-driving car uses ______ to detect obstacles and ______ to make decisions.",
+            "dap": "sensors; artificial intelligence (AI)."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Write two English sentences: what would happen if there were no computers in hospitals?",
+            "dap": "Example: Doctors would find diseases more slowly. Patients' records would be lost more easily."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 2 (Vai trò của thiết bị thông minh và tin học đối với xã hội)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Nhận biết được thiết bị thông minh và giải thích vì sao.",
+            "en": "Recognises smart devices and explains why."
+          },
+          {
+            "vi": "Nêu được vai trò của thiết bị thông minh trong Cách mạng công nghiệp 4.0.",
+            "en": "Describes the role of smart devices in Industry 4.0."
+          },
+          {
+            "vi": "Kể được một số thành tựu và ứng dụng của tin học.",
+            "en": "Names some achievements and applications of informatics."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: smart device, AI, sensor, IoT, automation.",
+            "en": "Uses the key words correctly: smart device, AI, sensor, IoT, automation."
+          },
+          {
+            "vi": "Nói được câu mô tả khả năng và câu giả định theo mẫu.",
+            "en": "Says ability and imagining sentences with the frames."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết một câu tiếng Anh giải thích vì sao điện thoại thông minh là thiết bị thông minh.",
+            "en": "Write one English sentence that explains why a smartphone is a smart device."
+          },
+          {
+            "vi": "Kể một thành tựu của tin học mà em dùng hằng ngày.",
+            "en": "Name one achievement of informatics that you use every day."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ bí mật",
+          "en": "Warm-up: objectives, key words, secret crossword"
+        },
+        "slide": [
+          1,
+          4
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; khơi gợi hiểu biết về thiết bị thông minh.",
+          "en": "Know the objectives; meet the key words; recall what students know about smart devices."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; trò ô chữ.",
+          "en": "Objectives; the 9-word list; the crossword game."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được từ khoá.",
+          "en": "Ss read the words correctly and find the keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu bài, mục tiêu (slide 1–2), đọc mẫu bảng từ (slide 3), nêu luật ô chữ (slide 4).",
+            "en": "T introduces the lesson and objectives (slides 1–2), models the words (slide 3) and explains the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; các đội giải ô chữ.",
+            "en": "Ss repeat the words; teams solve the crossword.",
+            "noi": [
+              [
+                "Choose a row, please.",
+                "Mời đội chọn hàng ngang."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword gives the answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt và dẫn vào thiết bị thông minh.",
+            "en": "T sums up and leads into smart devices.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: thiết bị thông minh và trí tuệ nhân tạo",
+          "en": "New knowledge 1: smart devices and artificial intelligence"
+        },
+        "slide": [
+          5,
+          10
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nhận biết thiết bị thông minh; hiểu sơ lược AI; biết đánh giá câu trả lời của AI.",
+          "en": "Recognise smart devices; understand AI briefly; judge AI answers."
+        },
+        "noiDung": {
+          "vi": "Hoạt động 1 SGK; khái niệm thiết bị thông minh; AI bắt chước con người; trò “giám khảo AI”; câu hỏi cân, đồng hồ, máy tính bỏ túi.",
+          "en": "Textbook Activity 1; what a smart device is; AI imitating people; the “AI examiner” task; the scale, watch and calculator question."
+        },
+        "sanPham": {
+          "vi": "Danh sách thiết bị thông minh; phiếu chấm câu trả lời của AI.",
+          "en": "A list of smart devices; a marking sheet for the AI answer."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu slide 5–7, giao Hoạt động 1 (slide 6) và nhiệm vụ giám khảo AI (slide 9).",
+            "en": "T shows slides 5–7, sets Activity 1 (slide 6) and the AI examiner task (slide 9).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thảo luận nhóm, phân loại thiết bị, chấm câu trả lời AI theo tiêu chí.",
+            "en": "Ss discuss in groups, classify devices and mark an AI answer against criteria.",
+            "noi": [
+              [
+                "Use the criteria to mark the answer.",
+                "Dùng các tiêu chí để chấm câu trả lời."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm trình bày bằng mẫu “A … is a smart device because …”; làm câu hỏi slide 10.",
+            "en": "Groups present with “A … is a smart device because …” and answer the question on slide 10.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: thiết bị thông minh hoạt động tự chủ, kết nối, trao đổi dữ liệu; AI có thể sai nên cần kiểm tra.",
+            "en": "T concludes: smart devices work on their own, connect and exchange data; AI can be wrong, so we check it.",
+            "noi": [
+              [
+                "Always check what AI tells you.",
+                "Luôn kiểm tra điều AI nói với em."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: thiết bị thông minh trong Cách mạng công nghiệp 4.0",
+          "en": "New knowledge 2: smart devices in Industry 4.0"
+        },
+        "slide": [
+          11,
+          16
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nêu đặc điểm Cách mạng công nghiệp 4.0 và vai trò then chốt của thiết bị thông minh.",
+          "en": "Describe Industry 4.0 and the key role of smart devices."
+        },
+        "noiDung": {
+          "vi": "Bốn cuộc cách mạng; IoT, điện toán đám mây, dữ liệu lớn, sản xuất thông minh; xe tự lái; kinh tế tri thức; câu hỏi nhanh.",
+          "en": "Four revolutions; IoT, cloud computing, big data, smart manufacturing; self-driving cars; the knowledge economy; a quick check."
+        },
+        "sanPham": {
+          "vi": "Sơ đồ bốn cuộc cách mạng trong vở; đáp án câu hỏi nhanh.",
+          "en": "A diagram of the four revolutions in notebooks; quick check answers."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 11–15.",
+            "en": "T presents slides 11–15.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS ghi sơ đồ, nêu ví dụ IoT ở gia đình.",
+            "en": "Ss draw the diagram and give IoT examples at home.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời câu hỏi nhanh (slide 16).",
+            "en": "Ss answer the quick check (slide 16).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: thiết bị thông minh là then chốt của IoT, nối thế giới thực với thế giới số.",
+            "en": "T concludes: smart devices are key to IoT; they join the real and digital worlds.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: tin học trong đời sống và các thành tựu của tin học",
+          "en": "New knowledge 3: informatics in life and its achievements"
+        },
+        "slide": [
+          17,
+          24
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Nêu ứng dụng của tin học; kể các thành tựu chính.",
+          "en": "Describe applications of informatics; name its main achievements."
+        },
+        "noiDung": {
+          "vi": "Hoạt động 2 SGK: nếu không có máy tính; quản lí, tự động hoá, khoa học, kĩ thuật; cách làm việc mới; hệ điều hành, mạng, ngôn ngữ lập trình, cơ sở dữ liệu; mốc thời gian.",
+          "en": "Textbook Activity 2: a world without computers; management, automation, science, engineering; new ways of working; operating systems, networks, programming languages, databases; a timeline."
+        },
+        "sanPham": {
+          "vi": "Câu giả định của nhóm; bảng thành tựu trong vở.",
+          "en": "Group “if” sentences; a table of achievements in notebooks."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao Hoạt động 2 (slide 17), giảng slide 18–24.",
+            "en": "T sets Activity 2 (slide 17) and presents slides 18–24.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm viết hai câu giả định; HS ghi bảng thành tựu.",
+            "en": "Groups write two “if” sentences; Ss note the achievements.",
+            "noi": [
+              [
+                "Start with: If there were no computers, …",
+                "Bắt đầu bằng: If there were no computers, …"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm đọc câu giả định; HS nêu thành tựu em dùng hằng ngày.",
+            "en": "Groups read their sentences; Ss name an achievement they use every day.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt bốn thành tựu chính và vai trò của tin học.",
+            "en": "T sums up the four main achievements and the role of informatics.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          25,
+          29
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố; vận dụng vào camera giao thông, xe tự lái.",
+          "en": "Consolidate; apply to traffic cameras and self-driving cars."
+        },
+        "noiDung": {
+          "vi": "Luyện tập SGK; vận dụng camera giao thông thông minh, xe tự lái và trách nhiệm; Ghép thẻ, Đúng/Sai.",
+          "en": "Textbook practice; smart traffic cameras, self-driving cars and responsibility; matching and true/false games."
+        },
+        "sanPham": {
+          "vi": "Đáp án luyện tập; ý kiến về lợi ích, rủi ro; kết quả trò chơi.",
+          "en": "Practice answers; opinions on benefits and risks; game results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao luyện tập (slide 25), vận dụng (slide 26–27), tổ chức trò chơi (slide 28–29).",
+            "en": "T sets the practice (slide 25) and applications (slides 26–27) and runs the games (slides 28–29).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm cá nhân rồi thảo luận lợi ích, rủi ro.",
+            "en": "Ss work alone, then discuss benefits and risks.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nêu một lợi ích và một rủi ro của xe tự lái bằng tiếng Anh.",
+            "en": "Ss give one benefit and one risk of self-driving cars in English.",
+            "noi": [
+              [
+                "Give me one benefit and one risk.",
+                "Nêu một lợi ích và một rủi ro."
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV tổng điểm trò chơi, nhấn mạnh trách nhiệm của công dân số.",
+            "en": "T totals the game points and stresses digital citizens' responsibility.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Tổng kết và giao nhiệm vụ về nhà",
+          "en": "Summary and homework"
+        },
+        "slide": [
+          30,
+          30
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Hệ thống ý chính; phiếu ra lớp.",
+          "en": "Review the key points; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghi nhớ; phiếu ra lớp; Worksheet 2; chuẩn bị Bài 3.",
+          "en": "Key points; exit ticket; Worksheet 2; preparing Lesson 3."
+        },
+        "sanPham": {
+          "vi": "Phiếu ra lớp; nhiệm vụ về nhà.",
+          "en": "Exit tickets; homework."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu tóm tắt và phiếu ra lớp (slide 30).",
+            "en": "T shows the summary and exit ticket (slide 30).",
+            "noi": [
+              [
+                "Let's sum up today's lesson.",
+                "Cùng tổng kết bài hôm nay."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm phiếu ra lớp.",
+            "en": "Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Hai HS đọc câu trả lời.",
+            "en": "Two Ss read their answers.",
+            "noi": [
+              [
+                "Read your sentence, please.",
+                "Đọc câu của em."
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 2, dặn chuẩn bị Bài 3.",
+            "en": "T comments, sets Worksheet 2 and asks Ss to prepare Lesson 3.",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

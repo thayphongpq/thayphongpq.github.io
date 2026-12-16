@@ -797,3 +797,794 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "data type",
+              "/ˈdeɪtə taɪp/",
+              "kiểu dữ liệu"
+            ],
+            [
+              "text",
+              "/tekst/",
+              "văn bản"
+            ],
+            [
+              "character",
+              "/ˈkærəktə(r)/",
+              "kí tự"
+            ],
+            [
+              "binary",
+              "/ˈbaɪnəri/",
+              "nhị phân"
+            ],
+            [
+              "code table",
+              "/kəʊd ˈteɪbl/",
+              "bảng mã"
+            ],
+            [
+              "ASCII",
+              "/ˈæski/",
+              "bảng mã ASCII"
+            ],
+            [
+              "Unicode",
+              "/ˈjuːnikəʊd/",
+              "bảng mã Unicode"
+            ],
+            [
+              "encode",
+              "/ɪnˈkəʊd/",
+              "mã hoá"
+            ],
+            [
+              "digitise",
+              "/ˈdɪdʒɪtaɪz/",
+              "số hoá"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "data type",
+        "/ˈdeɪtə taɪp/",
+        "kiểu dữ liệu"
+      ],
+      [
+        "text",
+        "/tekst/",
+        "văn bản"
+      ],
+      [
+        "character",
+        "/ˈkærəktə(r)/",
+        "kí tự"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: data type.",
+        "Các em nghe và nhắc lại: data type."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính, ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô Python chạy ngay trên trang).",
+          "en": "Computer, TV (or projector); this bilingual slideshow (Python runs on the page)."
+        },
+        {
+          "vi": "Bảng mã ASCII mở rộng (Phụ lục SGK) in cho các nhóm.",
+          "en": "The extended ASCII table (textbook appendix) printed for groups."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 3 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 3 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook (Connecting knowledge with life), notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, các ô Python và Worksheet 3 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “The code of … is …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, the Python cells and Worksheet 3 in English. Beginner classes: Level 1 – only the word list and the frame “The code of … is …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "data type",
+          "am": "/ˈdeɪtə taɪp/",
+          "nghia": "kiểu dữ liệu",
+          "cau": "Number, text and logic are data types."
+        },
+        {
+          "tu": "text",
+          "am": "/tekst/",
+          "nghia": "văn bản",
+          "cau": "Text is a sequence of characters."
+        },
+        {
+          "tu": "character",
+          "am": "/ˈkærəktə(r)/",
+          "nghia": "kí tự",
+          "cau": "The letter A is a character."
+        },
+        {
+          "tu": "binary",
+          "am": "/ˈbaɪnəri/",
+          "nghia": "nhị phân",
+          "cau": "Computers store data as binary numbers."
+        },
+        {
+          "tu": "code table",
+          "am": "/kəʊd ˈteɪbl/",
+          "nghia": "bảng mã",
+          "cau": "A code table gives each character a number."
+        },
+        {
+          "tu": "ASCII",
+          "am": "/ˈæski/",
+          "nghia": "bảng mã ASCII",
+          "cau": "ASCII uses 7 bits to encode 128 characters."
+        },
+        {
+          "tu": "Unicode",
+          "am": "/ˈjuːnikəʊd/",
+          "nghia": "bảng mã Unicode",
+          "cau": "Unicode can encode the letters of almost every language."
+        },
+        {
+          "tu": "encode",
+          "am": "/ɪnˈkəʊd/",
+          "nghia": "mã hoá",
+          "cau": "We encode a character as a bit sequence."
+        },
+        {
+          "tu": "digitise",
+          "am": "/ˈdɪdʒɪtaɪz/",
+          "nghia": "số hoá",
+          "cau": "We can digitise a book with a scanner."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Phân loại",
+              "en": "Classifying"
+            },
+            "mau": [
+              "A citizen ID number is text, not a number.",
+              "True and false are logic data."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nêu quy tắc",
+              "en": "Stating a rule"
+            },
+            "mau": [
+              "With n bits, we can encode 2 to the power of n characters.",
+              "One ASCII character takes one byte."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Tra cứu và đọc mã",
+              "en": "Looking up and reading codes"
+            },
+            "mau": [
+              "The code of S is 83, or 01010011 in binary.",
+              "Find the row and the column of the letter."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lí do",
+              "en": "Giving reasons"
+            },
+            "mau": [
+              "We need Unicode because ASCII cannot encode Vietnamese letters with tone marks.",
+              "UTF-8 is used on the web because it saves space."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi giải ô chữ, khi đọc mã kí tự tra được, khi đọc kết quả ô Python và khi chơi Ghép thẻ, Hộp quà, Đúng/Sai.",
+          "en": "Students use English when they solve the crossword, read the character codes they find, read the Python output and play the matching, mystery box and true/false games."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Các kiểu dữ liệu; biểu diễn văn bản bằng dãy bit; bảng mã ASCII, Unicode, UTF-8; số hoá văn bản.",
+          "en": "Data types; representing text as bit sequences; ASCII, Unicode and UTF-8; digitising text."
+        },
+        "communication": {
+          "vi": "Dùng mẫu câu phân loại, nêu quy tắc, đọc mã, giải thích lí do.",
+          "en": "Use frames to classify, state rules, read codes and give reasons."
+        },
+        "cognition": {
+          "vi": "Phân loại dữ liệu; tính số kí tự mã hoá được với n bit; so sánh các bảng mã.",
+          "en": "Classify data; calculate how many characters n bits can encode; compare code tables."
+        },
+        "culture": {
+          "vi": "Chuẩn chung giúp mọi ngôn ngữ, trong đó có tiếng Việt, được hiển thị đúng trên máy tính toàn cầu.",
+          "en": "Shared standards let every language, Vietnamese included, show correctly on computers everywhere."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Main data types: numbers (integers, real numbers), text, logic and multimedia (images, sound). Each type has its own operations.",
+          "Text is a sequence of characters; each character is encoded as a bit sequence. With n bits we can encode 2ⁿ characters.",
+          "ASCII uses 7 bits (128 characters); extended ASCII uses 8 bits (256 characters). Example: S = 83 = 01010011.",
+          "Unicode can encode the characters of almost all languages. UTF-8 uses 1 to 4 bytes per character; Vietnamese letters with marks take 2 or 3 bytes.",
+          "Text can be digitised by typing, by scanning with text recognition or by speech recognition."
+        ],
+        "viDu": {
+          "de": "How many bits do we need to encode 200 different characters?",
+          "buoc": [
+            "Step 1 – Try 7 bits: 2⁷ = 128, which is less than 200.",
+            "Step 2 – Try 8 bits: 2⁸ = 256, which is at least 200.",
+            "Step 3 – Answer: we need 8 bits (one byte)."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "How many characters can ASCII (7 bits) encode?",
+            "chon": [
+              "64",
+              "128",
+              "256",
+              "65,536"
+            ],
+            "dung": 1,
+            "dap": "B. 128."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "character",
+                "kí tự"
+              ],
+              [
+                "encode",
+                "mã hoá"
+              ],
+              [
+                "code table",
+                "bảng mã"
+              ],
+              [
+                "digitise",
+                "số hoá"
+              ]
+            ],
+            "dap": "1 – kí tự; 2 – mã hoá; 3 – bảng mã; 4 – số hoá."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "A citizen ID number is usually stored as text.",
+                "dung": true
+              },
+              {
+                "en": "ASCII can encode all Vietnamese letters with tone marks.",
+                "dung": false
+              },
+              {
+                "en": "In UTF-8, one character always takes one byte.",
+                "dung": false
+              },
+              {
+                "en": "With 8 bits we can encode 256 characters.",
+                "dung": true
+              }
+            ],
+            "dap": "T – F – F – T."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: The ASCII code of A is 65, so the code of C is ______; in binary it is ______.",
+            "dap": "67; 01000011."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Why do we need Unicode? Answer in one or two English sentences.",
+            "dap": "Example: ASCII has too few codes for languages like Vietnamese or Chinese, so we need Unicode to show all languages at the same time."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 3 (Một số kiểu dữ liệu và dữ liệu văn bản)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Nêu và phân loại được một số kiểu dữ liệu.",
+            "en": "Names and classifies some data types."
+          },
+          {
+            "vi": "Tra được mã ASCII của kí tự và đổi sang nhị phân.",
+            "en": "Looks up ASCII codes and converts them to binary."
+          },
+          {
+            "vi": "Giải thích được vì sao cần Unicode.",
+            "en": "Explains why we need Unicode."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: data type, character, encode, ASCII, Unicode.",
+            "en": "Uses the key words correctly: data type, character, encode, ASCII, Unicode."
+          },
+          {
+            "vi": "Đọc được câu “The code of … is …” và câu giải thích lí do.",
+            "en": "Reads “The code of … is …” and reason sentences correctly."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết mã nhị phân của chữ B (mã ASCII 66).",
+            "en": "Write the binary code of B (ASCII code 66)."
+          },
+          {
+            "vi": "Viết một câu tiếng Anh nói vì sao cần Unicode.",
+            "en": "Write one English sentence about why we need Unicode."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ bí mật",
+          "en": "Warm-up: objectives, key words, secret crossword"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; ba nội dung của bài.",
+          "en": "Objectives; the 9-word list; the crossword; the three parts of the lesson."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được từ khoá.",
+          "en": "Ss read the words and find the keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu (slide 1–2), đọc mẫu từ (slide 3), tổ chức ô chữ (slide 4).",
+            "en": "T introduces the objectives (slides 1–2), models the words (slide 3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; các đội giải ô chữ.",
+            "en": "Ss repeat the words; teams solve the crossword.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt, giới thiệu ba nội dung (slide 5).",
+            "en": "T sums up and shows the three parts (slide 5).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: biểu diễn thông tin và các kiểu dữ liệu",
+          "en": "New knowledge 1: representing information and data types"
+        },
+        "slide": [
+          6,
+          11
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Biết thông tin được biểu diễn thành dữ liệu nhị phân; phân loại kiểu dữ liệu.",
+          "en": "Know that information is represented as binary data; classify data types."
+        },
+        "noiDung": {
+          "vi": "Biểu diễn thông tin; phân loại dữ liệu; phép toán theo kiểu; ô Python; câu hỏi số CCCD, số thực; câu hỏi nhanh 1.",
+          "en": "Representing information; classifying data; operations by type; the Python cell; questions on ID numbers and real numbers; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Bảng kiểu dữ liệu và ví dụ trong vở; đáp án câu hỏi.",
+          "en": "A table of data types with examples; answers to the questions."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 6–8, cho chạy ô Python (slide 9), nêu câu hỏi (slide 10).",
+            "en": "T presents slides 6–8, runs the Python cell (slide 9) and asks the questions (slide 10).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy thử, thảo luận cặp vì sao số CCCD là văn bản.",
+            "en": "Ss run the cell and discuss in pairs why an ID number is text.",
+            "noi": [
+              [
+                "Work in pairs and click Run.",
+                "Làm theo cặp và bấm Chạy."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Cặp trả lời; cả lớp làm câu hỏi nhanh 1 (slide 11).",
+            "en": "Pairs answer; the class does Quick check 1 (slide 11).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt các kiểu dữ liệu chính và phép toán tương ứng.",
+            "en": "T sums up the main data types and their operations.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: dữ liệu văn bản và bảng mã ASCII",
+          "en": "New knowledge 2: text data and the ASCII table"
+        },
+        "slide": [
+          12,
+          19
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Biết kí tự được mã hoá bằng dãy bit; tra bảng ASCII.",
+          "en": "Know that characters are encoded as bit sequences; use the ASCII table."
+        },
+        "noiDung": {
+          "vi": "Dãy bit, quan hệ số bit – số kí tự; bảng ASCII và ASCII mở rộng; hai ô Python; câu hỏi nhanh 2.",
+          "en": "Bit sequences; bits and number of characters; ASCII and extended ASCII; two Python cells; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Mã của tên mình (vài chữ cái) tra từ bảng; kết quả Python.",
+          "en": "Codes of some letters of their names; Python output."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 13–14 và 16–17, giao tra mã tên mình.",
+            "en": "T presents slides 13–14 and 16–17 and asks Ss to look up the letters of their names.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS tra bảng in và kiểm tra bằng ô Python (slide 15, 18).",
+            "en": "Ss look up the printed table and check with the Python cells (slides 15, 18).",
+            "noi": [
+              [
+                "Find the row and the column of your letter.",
+                "Tìm hàng và cột của chữ cái."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đọc “The code of … is …”; làm câu hỏi nhanh 2 (slide 19).",
+            "en": "Ss say “The code of … is …” and do Quick check 2 (slide 19).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: n bit mã hoá 2ⁿ kí tự; ASCII 7 bit, ASCII mở rộng 8 bit.",
+            "en": "T concludes: n bits encode 2ⁿ characters; ASCII uses 7 bits, extended ASCII 8 bits.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: bảng mã Unicode và số hoá văn bản",
+          "en": "New knowledge 3: Unicode and digitising text"
+        },
+        "slide": [
+          20,
+          26
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Hiểu vì sao cần Unicode; biết UTF-8; biết cách số hoá văn bản.",
+          "en": "Understand why we need Unicode; know UTF-8; know how to digitise text."
+        },
+        "noiDung": {
+          "vi": "Unicode; UTF-8, UTF-16, UTF-32; tiếng Việt trong UTF-8; số hoá văn bản; ô Python đếm byte; câu hỏi nhanh 3.",
+          "en": "Unicode; UTF-8, UTF-16, UTF-32; Vietnamese in UTF-8; digitising text; the byte-counting Python cell; Quick check 3."
+        },
+        "sanPham": {
+          "vi": "Kết quả đếm byte của chữ có dấu; ghi nhớ ASCII – Unicode.",
+          "en": "Byte counts of Vietnamese letters; notes on ASCII vs Unicode."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 20–23, cho chạy ô Python (slide 24).",
+            "en": "T presents slides 20–23 and runs the Python cell (slide 24).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS gõ chữ có dấu vào ô Python và đếm byte.",
+            "en": "Ss type Vietnamese letters into the Python cell and count bytes.",
+            "noi": [
+              [
+                "Type a Vietnamese word and click Run.",
+                "Gõ một từ tiếng Việt và bấm Chạy."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS báo số byte; làm câu hỏi nhanh 3 (slide 26).",
+            "en": "Ss report the byte counts and do Quick check 3 (slide 26).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt ghi nhớ (slide 25): Unicode thống nhất, dùng toàn cầu.",
+            "en": "T concludes with the key points (slide 25): Unicode is unified and international.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          27,
+          35
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố; vận dụng bảng mã TCVN; dùng AI với văn bản Unicode.",
+          "en": "Consolidate; apply to the TCVN code tables; use AI with Unicode text."
+        },
+        "noiDung": {
+          "vi": "Câu hỏi mã S, G, K; bài tập 1, 2; vận dụng VSCII, TCVN3; AI và văn bản; Ghép thẻ, Hộp quà, Đúng/Sai.",
+          "en": "The codes of S, G, K; exercises 1 and 2; VSCII and TCVN3; AI and text; matching, mystery box and true/false games."
+        },
+        "sanPham": {
+          "vi": "Lời giải bài tập; đáp án trò chơi.",
+          "en": "Exercise solutions; game answers."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao câu hỏi, bài tập (slide 27–29), vận dụng (slide 30–32), trò chơi (slide 33–35).",
+            "en": "T sets the questions and exercises (slides 27–29), the applications (slides 30–32) and the games (slides 33–35).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm cá nhân rồi chơi theo đội.",
+            "en": "Ss work alone, then play in teams.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày lời giải; đội trả lời trò chơi.",
+            "en": "Ss present solutions; teams answer the games.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chữa bài, tổng điểm, nhắc dùng phông Unicode để tránh lỗi font.",
+            "en": "T corrects, totals the points and reminds Ss to use Unicode fonts to avoid font errors.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Tổng kết và giao nhiệm vụ về nhà",
+          "en": "Summary and homework"
+        },
+        "slide": [
+          36,
+          37
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Hệ thống ý chính; phiếu ra lớp.",
+          "en": "Review the key points; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghi nhớ; phiếu ra lớp; Worksheet 3; chuẩn bị Bài 4.",
+          "en": "Key points; exit ticket; Worksheet 3; preparing Lesson 4."
+        },
+        "sanPham": {
+          "vi": "Phiếu ra lớp; nhiệm vụ về nhà.",
+          "en": "Exit tickets; homework."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu tóm tắt và phiếu ra lớp (slide 36).",
+            "en": "T shows the summary and exit ticket (slide 36).",
+            "noi": [
+              [
+                "Let's sum up today's lesson.",
+                "Cùng tổng kết bài hôm nay."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm phiếu ra lớp.",
+            "en": "Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Hai HS đọc câu trả lời.",
+            "en": "Two Ss read their answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 3, dặn chuẩn bị Bài 4 (slide 37).",
+            "en": "T comments, sets Worksheet 3 and asks Ss to prepare Lesson 4 (slide 37).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);
