@@ -859,3 +859,794 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "string",
+              "/strɪŋ/",
+              "xâu kí tự"
+            ],
+            [
+              "character",
+              "/ˈkærəktə(r)/",
+              "kí tự"
+            ],
+            [
+              "empty string",
+              "/ˈempti strɪŋ/",
+              "xâu rỗng"
+            ],
+            [
+              "Unicode",
+              "/ˈjuːnɪkəʊd/",
+              "bảng mã Unicode"
+            ],
+            [
+              "substring",
+              "/ˈsʌbstrɪŋ/",
+              "xâu con"
+            ],
+            [
+              "traverse",
+              "/trəˈvɜːs/",
+              "duyệt"
+            ],
+            [
+              "digit",
+              "/ˈdɪdʒɪt/",
+              "chữ số"
+            ],
+            [
+              "immutable",
+              "/ɪˈmjuːtəbl/",
+              "không thay đổi được"
+            ],
+            [
+              "full name",
+              "/fʊl neɪm/",
+              "họ và tên"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "string",
+        "/strɪŋ/",
+        "xâu kí tự"
+      ],
+      [
+        "character",
+        "/ˈkærəktə(r)/",
+        "kí tự"
+      ],
+      [
+        "empty string",
+        "/ˈempti strɪŋ/",
+        "xâu rỗng"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: string.",
+        "Các em nghe và nhắc lại: string."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 24 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 24 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, so sánh xâu và danh sách bằng tiếng Anh, ô “Try it” và Worksheet 24. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “s[0] is the first character”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, comparing strings and lists in English, the “Try it” cells and Worksheet 24. Beginner classes: Level 1 – only the word list and the frame “s[0] is the first character”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "string",
+          "am": "/strɪŋ/",
+          "nghia": "xâu kí tự",
+          "cau": "A string is a sequence of characters."
+        },
+        {
+          "tu": "character",
+          "am": "/ˈkærəktə(r)/",
+          "nghia": "kí tự",
+          "cau": "s[0] is the first character of s."
+        },
+        {
+          "tu": "empty string",
+          "am": "/ˈempti strɪŋ/",
+          "nghia": "xâu rỗng",
+          "cau": "\"\" is an empty string."
+        },
+        {
+          "tu": "Unicode",
+          "am": "/ˈjuːnɪkəʊd/",
+          "nghia": "bảng mã Unicode",
+          "cau": "Python strings use Unicode, so they can store Vietnamese."
+        },
+        {
+          "tu": "substring",
+          "am": "/ˈsʌbstrɪŋ/",
+          "nghia": "xâu con",
+          "cau": "\"Nam\" is a substring of \"Việt Nam\"."
+        },
+        {
+          "tu": "traverse",
+          "am": "/trəˈvɜːs/",
+          "nghia": "duyệt",
+          "cau": "Traverse the string to count the letters."
+        },
+        {
+          "tu": "digit",
+          "am": "/ˈdɪdʒɪt/",
+          "nghia": "chữ số",
+          "cau": "Check whether the string has a digit."
+        },
+        {
+          "tu": "immutable",
+          "am": "/ɪˈmjuːtəbl/",
+          "nghia": "không thay đổi được",
+          "cau": "Strings are immutable: s[0] = \"A\" gives an error."
+        },
+        {
+          "tu": "full name",
+          "am": "/fʊl neɪm/",
+          "nghia": "họ và tên",
+          "cau": "Store each full name as a string."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả xâu",
+              "en": "Describing a string"
+            },
+            "mau": [
+              "The string s has 8 characters.",
+              "s[0] is the first character and s[-1] is the last."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "So sánh xâu và danh sách",
+              "en": "Comparing strings and lists"
+            },
+            "mau": [
+              "Like a list, a string has indexes.",
+              "Unlike a list, we cannot change a character of a string."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Kiểm tra xâu con",
+              "en": "Checking substrings"
+            },
+            "mau": [
+              "\"an\" in \"Lan\" is True.",
+              "The name contains \"Hương\", so we count it."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lỗi",
+              "en": "Explaining errors"
+            },
+            "mau": [
+              "Python shows a TypeError because strings cannot be changed.",
+              "The index is out of range because the string is too short."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi so sánh xâu với danh sách, giải thích lỗi TypeError khi gán kí tự và mô tả cách tìm tên trong danh sách học sinh.",
+          "en": "Students use English when they compare strings with lists, explain the TypeError when assigning a character and describe how to find names in a student list."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Kiểu xâu, độ dài, chỉ số; xâu và danh sách; hai cách duyệt xâu; toán tử in kiểm tra xâu con; danh sách họ tên; tìm chữ số; chèn xâu; đếm học sinh tên Hương.",
+          "en": "The string type, length, indexes; strings vs lists; two ways to traverse; in for substrings; a list of full names; finding digits; inserting strings; counting students named Hương."
+        },
+        "communication": {
+          "vi": "Mô tả xâu, so sánh, kiểm tra xâu con, giải thích lỗi.",
+          "en": "Describe strings, compare, check substrings, explain errors."
+        },
+        "cognition": {
+          "vi": "Chọn cách duyệt phù hợp; dùng cờ hiệu (flag) và break.",
+          "en": "Choose suitable traversals; use flags and break."
+        },
+        "culture": {
+          "vi": "Xử lí tên tiếng Việt có dấu; giữ kín dữ liệu học sinh thật.",
+          "en": "Work with Vietnamese names with accents; keep real student data private."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A string is a sequence of characters in quotation marks; Python uses Unicode, so Vietnamese works. \"\" is an empty string.",
+          "len(s) gives the number of characters; s[i] is the character at index i (from 0).",
+          "Strings are like lists (indexes, len, traversal) but immutable: you cannot change s[i].",
+          "Traverse a string by index (for i in range(len(s))) or by character (for ch in s).",
+          "s1 in s2 is True if s1 is a substring of s2 (same characters in the same order)."
+        ],
+        "viDu": {
+          "de": "Check whether a string s contains a digit.",
+          "buoc": [
+            "Step 1 – s = input(\"s = \"); found = False",
+            "Step 2 – for ch in s: if ch in \"0123456789\": found = True; break",
+            "Step 3 – print(\"Yes\" if found else \"No\"). Test \"abc5\" → Yes; \"hello\" → No."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "s = \"Python\". What is s[2]?",
+            "chon": [
+              "y",
+              "t",
+              "P",
+              "h"
+            ],
+            "dung": 1,
+            "dap": "B. t."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "character",
+                "kí tự"
+              ],
+              [
+                "substring",
+                "xâu con"
+              ],
+              [
+                "empty string",
+                "xâu rỗng"
+              ],
+              [
+                "digit",
+                "chữ số"
+              ]
+            ],
+            "dap": "1 – kí tự; 2 – xâu con; 3 – xâu rỗng; 4 – chữ số."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "len(\"Hà Nội\") is 6.",
+                "dung": true
+              },
+              {
+                "en": "s[0] = \"A\" changes the first character of s.",
+                "dung": false
+              },
+              {
+                "en": "\"on\" in \"Python\" is True.",
+                "dung": true
+              },
+              {
+                "en": "\"PY\" in \"Python\" is True.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F (Python is case-sensitive)."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blank to count the letters a in s: c = 0; for ch in s: if ch ______ \"a\": c = c + 1",
+            "dap": "==."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Give one similarity and one difference between strings and lists. Write in English.",
+            "dap": "Example: Both have indexes and can be traversed. But a list can be changed, while a string cannot."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 24 (Xâu kí tự)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Truy cập kí tự theo chỉ số; dùng len().",
+            "en": "Accesses characters by index; uses len()."
+          },
+          {
+            "vi": "Duyệt xâu theo hai cách; kiểm tra xâu con bằng in.",
+            "en": "Traverses strings in two ways; checks substrings with in."
+          },
+          {
+            "vi": "Giải được bài tìm chữ số, chèn xâu, đếm tên.",
+            "en": "Solves finding digits, inserting strings and counting names."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: string, character, substring, empty string, digit.",
+            "en": "Uses the key words correctly: string, character, substring, empty string, digit."
+          },
+          {
+            "vi": "So sánh xâu với danh sách bằng “Like … / Unlike …”.",
+            "en": "Compares strings and lists with “Like … / Unlike …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "s = \"Tin học\". Viết len(s) và s[-1].",
+            "en": "s = \"Tin học\". Write len(s) and s[-1]."
+          },
+          {
+            "vi": "Viết biểu thức kiểm tra \"học\" có trong s.",
+            "en": "Write an expression that checks \"học\" is in s."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, xâu đã gặp ở Bài 16",
+          "en": "Warm-up: objectives, key words, crossword, strings from Lesson 16"
+        },
+        "slide": [
+          1,
+          6
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; ôn xâu đã biết.",
+          "en": "Know the objectives; meet the key words; review strings."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; khởi động; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; warm-up; outline."
+        },
+        "sanPham": {
+          "vi": "HS nêu ví dụ xâu.",
+          "en": "Ss give string examples."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the warm-up (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; trả lời khởi động.",
+            "en": "Ss solve the crossword and answer the warm-up.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 6).",
+            "en": "T shows the outline (slide 6).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: kiểu xâu kí tự",
+          "en": "New knowledge 1: the string type"
+        },
+        "slide": [
+          7,
+          12
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Hiểu xâu, độ dài, chỉ số; so sánh với danh sách.",
+          "en": "Understand strings, length and indexes; compare with lists."
+        },
+        "noiDung": {
+          "vi": "Kiểu xâu; truy cập kí tự; xâu và danh sách; thử trên web; câu hỏi nhanh 1; đáp án phần 1.",
+          "en": "The string type; accessing characters; strings vs lists; try it; Quick check 1; answers to part 1."
+        },
+        "sanPham": {
+          "vi": "Kết quả thử độ dài, chỉ số, lỗi gán.",
+          "en": "Results for length, indexes and the assignment error."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 7–9.",
+            "en": "T presents slides 7–9.",
+            "noi": [
+              [
+                "Strings cannot be changed.",
+                "Không thể thay đổi kí tự của xâu."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 10).",
+            "en": "Ss run the cell (slide 10).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 11), đối chiếu đáp án (slide 12).",
+            "en": "Ss do Quick check 1 (slide 11) and check the answers (slide 12).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt điểm giống và khác danh sách.",
+            "en": "T sums up the similarities and differences with lists.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: duyệt xâu và xâu con",
+          "en": "New knowledge 2: traversing strings and substrings"
+        },
+        "slide": [
+          13,
+          19
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Duyệt xâu theo hai cách; kiểm tra xâu con bằng in.",
+          "en": "Traverse strings in two ways; check substrings with in."
+        },
+        "noiDung": {
+          "vi": "Hai cách duyệt; kiểm tra xâu con; thử trên web; câu hỏi 1–2; câu hỏi nhanh 2.",
+          "en": "Two traversals; checking substrings; try it; Questions 1–2; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Kết quả duyệt và kiểm tra xâu con.",
+          "en": "Traversal and substring results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 14–15).",
+            "en": "T demonstrates (slides 14–15).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 16), trả lời câu hỏi (slide 17–18).",
+            "en": "Ss run the cell (slide 16) and answer the questions (slides 17–18).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 2 (slide 19).",
+            "en": "Ss do Quick check 2 (slide 19).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: in phân biệt chữ hoa, chữ thường.",
+            "en": "T concludes: in is case-sensitive.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: danh sách họ tên, tìm xâu con",
+          "en": "Hands-on practice: full names, finding substrings"
+        },
+        "slide": [
+          20,
+          29
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Lưu họ tên trong danh sách; kiểm tra xâu con theo hai cách.",
+          "en": "Store full names in a list; check substrings in two ways."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1 và làm mẫu; nhiệm vụ 2 cách 1, 2 và làm mẫu; chạy trên web.",
+          "en": "Task 1 with demo; Task 2, ways 1 and 2, with demos; run on the web."
+        },
+        "sanPham": {
+          "vi": "Các chương trình chạy đúng.",
+          "en": "Programs that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 21, 25, 27).",
+            "en": "T sets the tasks (slides 21, 25, 27).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy (slide 24, 29); xem làm mẫu sau khi thử.",
+            "en": "Ss write and run (slides 24, 29) and watch the demos after trying.",
+            "noi": [
+              [
+                "Use made-up names, not real students' data.",
+                "Dùng tên tự đặt, không dùng dữ liệu học sinh thật."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS so sánh hai cách: “Way 2 is shorter because …”.",
+            "en": "Ss compare the two ways: “Way 2 is shorter because …”.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: dùng cờ hiệu và break khi duyệt.",
+            "en": "T concludes: use a flag and break when traversing.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          30,
+          39
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Lấy ba kí tự đầu, tìm chữ số; chèn xâu, đếm tên Hương; dùng AI có trách nhiệm.",
+          "en": "Take the first three characters, find digits; insert strings, count students named Hương; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–2 và làm mẫu; chạy đáp án; vận dụng 1–2 và làm mẫu; thử ngay; dùng AI khi học lập trình.",
+          "en": "Exercises 1–2 with demo; running answers; Applications 1–2 with demos; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Lời giải và chương trình vận dụng.",
+          "en": "Solutions and application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 30–31), vận dụng (slide 34, 36).",
+            "en": "T sets the exercises (slides 30–31) and applications (slides 34, 36).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, chạy kiểm tra (slide 33, 38).",
+            "en": "Ss solve and run checks (slides 33, 38).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày, so với làm mẫu (slide 32, 35, 37).",
+            "en": "Ss present and compare with the demos (slides 32, 35, 37).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc hỏi AI gợi ý, không chép lời giải (slide 39).",
+            "en": "T concludes; ask AI for hints, not full solutions (slide 39).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          40,
+          44
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 24; chuẩn bị Bài 25.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 24; preparing Lesson 25."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 40–42), chiếu tổng kết (slide 43).",
+            "en": "T runs the games (slides 40–42) and shows the summary (slide 43).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 24, dặn chuẩn bị Bài 25 (slide 44).",
+            "en": "T comments, sets Worksheet 24 and asks Ss to prepare Lesson 25 (slide 44).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

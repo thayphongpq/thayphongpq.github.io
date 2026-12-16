@@ -917,3 +917,794 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "substring",
+              "/ˈsʌbstrɪŋ/",
+              "xâu con"
+            ],
+            [
+              "parent string",
+              "/ˈpeərənt strɪŋ/",
+              "xâu mẹ"
+            ],
+            [
+              "find",
+              "/faɪnd/",
+              "tìm (vị trí)"
+            ],
+            [
+              "split",
+              "/splɪt/",
+              "tách"
+            ],
+            [
+              "join",
+              "/dʒɔɪn/",
+              "nối"
+            ],
+            [
+              "separator",
+              "/ˈsepəreɪtə(r)/",
+              "kí tự phân tách"
+            ],
+            [
+              "given name",
+              "/ˈɡɪvn neɪm/",
+              "tên"
+            ],
+            [
+              "family name",
+              "/ˈfæməli neɪm/",
+              "họ"
+            ],
+            [
+              "greatest common divisor (GCD)",
+              "/ˈɡreɪtɪst ˈkɒmən dɪˈvaɪzə(r)/",
+              "ước chung lớn nhất"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "substring",
+        "/ˈsʌbstrɪŋ/",
+        "xâu con"
+      ],
+      [
+        "parent string",
+        "/ˈpeərənt strɪŋ/",
+        "xâu mẹ"
+      ],
+      [
+        "find",
+        "/faɪnd/",
+        "tìm (vị trí)"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: substring.",
+        "Các em nghe và nhắc lại: substring."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 25 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 25 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, mô tả kết quả find(), split(), join() bằng tiếng Anh, ô “Try it” và Worksheet 25. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, describing find(), split() and join() results in English, the “Try it” cells and Worksheet 25. Beginner classes: Level 1 – only the word list and the command names."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "substring",
+          "am": "/ˈsʌbstrɪŋ/",
+          "nghia": "xâu con",
+          "cau": "\"Sơn\" is a substring of \"Trường Sơn\"."
+        },
+        {
+          "tu": "parent string",
+          "am": "/ˈpeərənt strɪŋ/",
+          "nghia": "xâu mẹ",
+          "cau": "We search for a substring in the parent string."
+        },
+        {
+          "tu": "find",
+          "am": "/faɪnd/",
+          "nghia": "tìm (vị trí)",
+          "cau": "s.find(\"a\") returns the index of the first a."
+        },
+        {
+          "tu": "split",
+          "am": "/splɪt/",
+          "nghia": "tách",
+          "cau": "s.split() splits a string into a list of words."
+        },
+        {
+          "tu": "join",
+          "am": "/dʒɔɪn/",
+          "nghia": "nối",
+          "cau": "\" \".join(L) joins the words with spaces."
+        },
+        {
+          "tu": "separator",
+          "am": "/ˈsepəreɪtə(r)/",
+          "nghia": "kí tự phân tách",
+          "cau": "A comma is the separator in \"1,2,3\"."
+        },
+        {
+          "tu": "given name",
+          "am": "/ˈɡɪvn neɪm/",
+          "nghia": "tên",
+          "cau": "In “Nguyễn Văn An”, An is the given name."
+        },
+        {
+          "tu": "family name",
+          "am": "/ˈfæməli neɪm/",
+          "nghia": "họ",
+          "cau": "Nguyễn is a common family name in Viet Nam."
+        },
+        {
+          "tu": "greatest common divisor (GCD)",
+          "am": "/ˈɡreɪtɪst ˈkɒmən dɪˈvaɪzə(r)/",
+          "nghia": "ước chung lớn nhất",
+          "cau": "The GCD of 12 and 18 is 6."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả kết quả",
+              "en": "Describing results"
+            },
+            "mau": [
+              "s.find(\"Sơn\") returns 7, the index where it starts.",
+              "find() returns −1 when the substring is not found."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Hướng dẫn thao tác",
+              "en": "Giving instructions"
+            },
+            "mau": [
+              "Split the input with split() and convert each part with int().",
+              "Join the words with a single space."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả thuật toán",
+              "en": "Describing an algorithm"
+            },
+            "mau": [
+              "First, split the full name into words. Then take the last word.",
+              "The given name is the last element of the list."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lỗi",
+              "en": "Explaining errors"
+            },
+            "mau": [
+              "The result is −1 because Python is case-sensitive.",
+              "int() fails because the part still has a comma."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi mô tả kết quả find(), split(), join(), khi giải thích thuật toán tách họ và tên và khi chạy chương trình với dữ liệu tự đặt.",
+          "en": "Students use English when they describe find(), split() and join() results, explain the algorithm for family and given names and test programs with made-up data."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Xâu con, xâu mẹ; toán tử in; lệnh find(); split() và join(); nhập nhiều số trên một dòng; xoá dấu cách thừa; tách họ và tên; tổng các số; ước chung lớn nhất; đếm học sinh trùng tên.",
+          "en": "Substrings and parent strings; in; find(); split() and join(); entering many numbers on one line; removing extra spaces; family and given names; sums; GCD; counting students with the same name."
+        },
+        "communication": {
+          "vi": "Mô tả kết quả, hướng dẫn thao tác, mô tả thuật toán, giải thích lỗi.",
+          "en": "Describe results, give instructions, describe algorithms, explain errors."
+        },
+        "cognition": {
+          "vi": "Theo dõi chương trình; chọn lệnh xâu phù hợp.",
+          "en": "Trace programs; choose suitable string commands."
+        },
+        "culture": {
+          "vi": "Xử lí họ tên người Việt; giữ kín dữ liệu cá nhân khi dùng AI.",
+          "en": "Work with Vietnamese names; keep personal data private when using AI."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "s1 in s2 checks whether s1 is a substring of s2.",
+          "s.find(sub) returns the first index where sub starts, or −1 if not found; s.find(sub, k) starts searching from index k.",
+          "s.split() splits a string into a list of words (by spaces); s.split(\",\") uses a comma as the separator.",
+          "\"c\".join(L) joins the strings of list L with c between them; it is the opposite of split().",
+          "Useful patterns: enter numbers on one line with [int(x) for x in input().split()] or a loop with append; remove extra spaces with \" \".join(s.split())."
+        ],
+        "viDu": {
+          "de": "Remove extra spaces from a string.",
+          "buoc": [
+            "Step 1 – s = \"  Tin   học   10  \"",
+            "Step 2 – words = s.split() → [\"Tin\", \"học\", \"10\"]",
+            "Step 3 – s = \" \".join(words) → \"Tin học 10\"."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "What does \"Trường Sơn\".find(\"Sơn\") return?",
+            "chon": [
+              "6",
+              "7",
+              "−1",
+              "True"
+            ],
+            "dung": 1,
+            "dap": "B. 7."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each command with what it does.",
+            "cap": [
+              [
+                "find()",
+                "tìm vị trí xâu con"
+              ],
+              [
+                "split()",
+                "tách xâu thành danh sách"
+              ],
+              [
+                "join()",
+                "nối danh sách thành xâu"
+              ],
+              [
+                "in",
+                "kiểm tra xâu con"
+              ]
+            ],
+            "dap": "1 – tìm vị trí; 2 – tách xâu; 3 – nối danh sách; 4 – kiểm tra xâu con."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "find() returns −1 when the substring is not found.",
+                "dung": true
+              },
+              {
+                "en": "\"1,2,3\".split(\",\") gives [1, 2, 3] as integers.",
+                "dung": false
+              },
+              {
+                "en": "\"-\".join([\"a\", \"b\"]) gives \"a-b\".",
+                "dung": true
+              },
+              {
+                "en": "split() and join() do the same thing.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F (they are strings) – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blank to get the given name: name = \"Nguyễn Văn An\"; given = name.split()[______]",
+            "dap": "−1."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Explain in English how to enter many numbers on one line and calculate their sum.",
+            "dap": "Example: First, read one line and split it into a list of strings. Then convert each part to a number with int() or float() and add them up."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 25 (Một số lệnh làm việc với xâu kí tự)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Dùng được in, find() để kiểm tra, tìm xâu con.",
+            "en": "Uses in and find() to check and find substrings."
+          },
+          {
+            "vi": "Dùng được split(), join() để tách, nối xâu.",
+            "en": "Uses split() and join() to split and join strings."
+          },
+          {
+            "vi": "Giải được bài nhập nhiều số, xoá dấu cách thừa, tách họ và tên.",
+            "en": "Solves entering many numbers, removing extra spaces and splitting names."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: substring, find, split, join, separator, given / family name.",
+            "en": "Uses the key words correctly: substring, find, split, join, separator, given / family name."
+          },
+          {
+            "vi": "Mô tả thuật toán bằng “First, … Then, …”.",
+            "en": "Describes an algorithm with “First, … Then, …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết kết quả của \"a b c\".split().",
+            "en": "Write the result of \"a b c\".split()."
+          },
+          {
+            "vi": "Viết lệnh nối [\"Tin\", \"học\"] thành \"Tin học\".",
+            "en": "Write a command to join [\"Tin\", \"học\"] into \"Tin học\"."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, tìm “Trường Sơn”",
+          "en": "Warm-up: objectives, key words, crossword, find “Trường Sơn”"
+        },
+        "slide": [
+          1,
+          6
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; thấy nhu cầu tìm xâu con.",
+          "en": "Know the objectives; meet the key words; see the need to find substrings."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; khởi động; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; warm-up; outline."
+        },
+        "sanPham": {
+          "vi": "HS chỉ vị trí xâu con.",
+          "en": "Ss point out where the substring is."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the warm-up (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; tìm xâu con.",
+            "en": "Ss solve the crossword and find the substring.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 6).",
+            "en": "T shows the outline (slide 6).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: xâu con, in và find()",
+          "en": "New knowledge 1: substrings, in and find()"
+        },
+        "slide": [
+          7,
+          13
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Kiểm tra và tìm vị trí xâu con.",
+          "en": "Check and find substrings."
+        },
+        "noiDung": {
+          "vi": "Xâu con và xâu mẹ; in; find(); ví dụ; thử trên web; câu hỏi; câu hỏi nhanh 1.",
+          "en": "Substrings and parent strings; in; find(); example; try it; questions; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Kết quả find() với nhiều xâu.",
+          "en": "find() results for several strings."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 7–10).",
+            "en": "T presents and demonstrates (slides 7–10).",
+            "noi": [
+              [
+                "find() returns minus one if it is not found.",
+                "find() trả về −1 nếu không tìm thấy."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 11), trả lời câu hỏi (slide 12).",
+            "en": "Ss run the cell (slide 11) and answer the questions (slide 12).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 13).",
+            "en": "Ss do Quick check 1 (slide 13).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: in cho True/False, find() cho vị trí.",
+            "en": "T concludes: in gives True/False; find() gives the position.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: split() và join()",
+          "en": "New knowledge 2: split() and join()"
+        },
+        "slide": [
+          14,
+          19
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Tách xâu thành danh sách, nối danh sách thành xâu.",
+          "en": "Split strings into lists and join lists into strings."
+        },
+        "noiDung": {
+          "vi": "split(); join(); thử trên web; câu hỏi thay dấu phẩy bằng dấu cách; câu hỏi nhanh 2.",
+          "en": "split(); join(); try it; replacing commas with spaces; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Xâu đã thay dấu phẩy bằng dấu cách.",
+          "en": "A string with commas replaced by spaces."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 15–16.",
+            "en": "T presents slides 15–16.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 17), làm câu hỏi (slide 18).",
+            "en": "Ss run the cell (slide 17) and do the question (slide 18).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 2 (slide 19).",
+            "en": "Ss do Quick check 2 (slide 19).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: join là phép ngược của split.",
+            "en": "T concludes: join is the opposite of split.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: nhập nhiều số, xoá dấu cách thừa, tách họ tên",
+          "en": "Hands-on practice: many numbers, extra spaces, names"
+        },
+        "slide": [
+          20,
+          29
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết ba chương trình dùng split(), join().",
+          "en": "Write three programs with split() and join()."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–3 và làm mẫu; theo dõi chương trình; chạy trên web; câu hỏi nhanh 3.",
+          "en": "Tasks 1–3 with demos; tracing; run on the web; Quick check 3."
+        },
+        "sanPham": {
+          "vi": "Ba chương trình chạy đúng.",
+          "en": "Three programs that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 21, 23, 25), theo dõi chương trình (slide 26).",
+            "en": "T sets the tasks (slides 21, 23, 25) and traces the program (slide 26).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy (slide 28); xem làm mẫu sau khi thử.",
+            "en": "Ss write and run (slide 28) and watch the demos after trying.",
+            "noi": [
+              [
+                "First, split the full name. Then take the last word.",
+                "Trước hết tách họ tên, rồi lấy từ cuối."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 3 (slide 29).",
+            "en": "Ss do Quick check 3 (slide 29).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt các mẫu dùng split, join.",
+            "en": "T sums up the split and join patterns.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          30,
+          40
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Tính tổng số nhập; tách họ tên; tìm ƯCLN; đếm học sinh trùng tên; dùng AI có trách nhiệm.",
+          "en": "Sum entered numbers; split names; find the GCD; count students with the same name; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–2 và làm mẫu; chạy đáp án; vận dụng 1–2 và làm mẫu; thử ngay; dùng AI khi học lập trình.",
+          "en": "Exercises 1–2 with demos; running answers; Applications 1–2 with demos; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Lời giải và chương trình vận dụng.",
+          "en": "Solutions and application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 30, 32), vận dụng (slide 35, 37).",
+            "en": "T sets the exercises (slides 30, 32) and applications (slides 35, 37).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, chạy kiểm tra (slide 34, 39).",
+            "en": "Ss solve and run checks (slides 34, 39).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày, so với làm mẫu (slide 31, 33, 36, 38).",
+            "en": "Ss present and compare with the demos (slides 31, 33, 36, 38).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc giữ kín dữ liệu cá nhân khi hỏi AI (slide 40).",
+            "en": "T concludes; keep personal data private when asking AI (slide 40).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          41,
+          45
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 25; chuẩn bị Bài 26.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 25; preparing Lesson 26."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 41–43), chiếu tổng kết (slide 44).",
+            "en": "T runs the games (slides 41–43) and shows the summary (slide 44).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 25, dặn chuẩn bị Bài 26 (slide 45).",
+            "en": "T comments, sets Worksheet 25 and asks Ss to prepare Lesson 26 (slide 45).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

@@ -918,3 +918,794 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "parameter",
+              "/pəˈræmɪtə(r)/",
+              "tham số"
+            ],
+            [
+              "argument",
+              "/ˈɑːɡjumənt/",
+              "đối số"
+            ],
+            [
+              "pass",
+              "/pɑːs/",
+              "truyền (giá trị)"
+            ],
+            [
+              "declare",
+              "/dɪˈkleə(r)/",
+              "khai báo"
+            ],
+            [
+              "main program",
+              "/meɪn ˈprəʊɡræm/",
+              "chương trình chính"
+            ],
+            [
+              "benefit",
+              "/ˈbenɪfɪt/",
+              "lợi ích"
+            ],
+            [
+              "reuse",
+              "/ˌriːˈjuːz/",
+              "dùng lại"
+            ],
+            [
+              "separator",
+              "/ˈsepəreɪtə(r)/",
+              "kí tự phân tách"
+            ],
+            [
+              "merge",
+              "/mɜːdʒ/",
+              "trộn, ghép"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "parameter",
+        "/pəˈræmɪtə(r)/",
+        "tham số"
+      ],
+      [
+        "argument",
+        "/ˈɑːɡjumənt/",
+        "đối số"
+      ],
+      [
+        "pass",
+        "/pɑːs/",
+        "truyền (giá trị)"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: parameter.",
+        "Các em nghe và nhắc lại: parameter."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 27 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 27 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, phân biệt tham số và đối số bằng tiếng Anh, ô “Try it” và Worksheet 27. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “a is a parameter; 5 is an argument”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, telling parameters and arguments apart in English, the “Try it” cells and Worksheet 27. Beginner classes: Level 1 – only the word list and the frame “a is a parameter; 5 is an argument”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "parameter",
+          "am": "/pəˈræmɪtə(r)/",
+          "nghia": "tham số",
+          "cau": "a and b are the parameters of f(a, b)."
+        },
+        {
+          "tu": "argument",
+          "am": "/ˈɑːɡjumənt/",
+          "nghia": "đối số",
+          "cau": "In f(3, 5), 3 and 5 are the arguments."
+        },
+        {
+          "tu": "pass",
+          "am": "/pɑːs/",
+          "nghia": "truyền (giá trị)",
+          "cau": "We pass the value 10 to the function."
+        },
+        {
+          "tu": "declare",
+          "am": "/dɪˈkleə(r)/",
+          "nghia": "khai báo",
+          "cau": "Parameters are declared in the def line."
+        },
+        {
+          "tu": "main program",
+          "am": "/meɪn ˈprəʊɡræm/",
+          "nghia": "chương trình chính",
+          "cau": "The main program calls the functions."
+        },
+        {
+          "tu": "benefit",
+          "am": "/ˈbenɪfɪt/",
+          "nghia": "lợi ích",
+          "cau": "One benefit of subprograms is reuse."
+        },
+        {
+          "tu": "reuse",
+          "am": "/ˌriːˈjuːz/",
+          "nghia": "dùng lại",
+          "cau": "We can reuse the function in other programs."
+        },
+        {
+          "tu": "separator",
+          "am": "/ˈsepəreɪtə(r)/",
+          "nghia": "kí tự phân tách",
+          "cau": "The function f_dem(msg, sep) uses sep as the separator."
+        },
+        {
+          "tu": "merge",
+          "am": "/mɜːdʒ/",
+          "nghia": "trộn, ghép",
+          "cau": "merge_str(s1, s2) merges two strings."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Phân biệt",
+              "en": "Telling apart"
+            },
+            "mau": [
+              "a is a parameter because it is in the definition.",
+              "5 is an argument because it is in the function call."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả hàm",
+              "en": "Describing a function"
+            },
+            "mau": [
+              "The function f_sum(A, b) takes a list and a number.",
+              "It returns the sum of the elements greater than b."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nêu lợi ích",
+              "en": "Giving benefits"
+            },
+            "mau": [
+              "Subprograms make programs easier to read and fix.",
+              "A team can write different functions at the same time."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lỗi",
+              "en": "Explaining errors"
+            },
+            "mau": [
+              "Python shows a TypeError because the call has too few arguments.",
+              "The variable x is not defined, so the argument causes an error."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi phân biệt tham số với đối số, mô tả hàm nhận gì và trả về gì, và nêu lợi ích của chương trình con.",
+          "en": "Students use English when they tell parameters from arguments, describe what functions take and return, and give the benefits of subprograms."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Tham số và đối số; truyền giá trị; đối số có thể là giá trị, biến, biểu thức; lợi ích của chương trình con; hàm in số nguyên tố, tổng số dương, đếm chia hết cho 5, f_sum, f_dem, merge_str, power, ƯCLN, change.",
+          "en": "Parameters and arguments; passing values; arguments as values, variables, expressions; benefits of subprograms; functions for primes, positive sums, multiples of 5, f_sum, f_dem, merge_str, power, GCD, change."
+        },
+        "communication": {
+          "vi": "Phân biệt, mô tả hàm, nêu lợi ích, giải thích lỗi.",
+          "en": "Tell apart, describe functions, give benefits, explain errors."
+        },
+        "cognition": {
+          "vi": "Chia chương trình thành hàm; thiết kế danh sách tham số.",
+          "en": "Break programs into functions; design parameter lists."
+        },
+        "culture": {
+          "vi": "Làm việc nhóm: mỗi bạn viết một hàm; dùng AI để xin gợi ý.",
+          "en": "Teamwork: each student writes one function; ask AI for hints."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Parameters are the names in the function definition: def f(a, b). Arguments are the values passed in the call: f(3, 5).",
+          "When a function is called, each argument's value is passed to the matching parameter.",
+          "An argument can be a value, a variable or an expression, but it must have a value when the function is called.",
+          "Subprograms help reuse code, make programs clearer, easier to fix and upgrade, and allow teamwork.",
+          "A main program can call many functions, each solving one part of the problem."
+        ],
+        "viDu": {
+          "de": "Write a function that counts the numbers from m to n that are divisible by 5.",
+          "buoc": [
+            "Step 1 – def dem5(m, n): c = 0",
+            "Step 2 – for i in range(m, n + 1): if i % 5 == 0: c = c + 1",
+            "Step 3 – return c. Call: print(dem5(1, 20)) → 4."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "In def area(w, h): … and the call area(3, 4), which are the arguments?",
+            "chon": [
+              "w and h",
+              "3 and 4",
+              "area",
+              "w, h, 3 and 4"
+            ],
+            "dung": 1,
+            "dap": "B. 3 and 4."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "parameter",
+                "tham số"
+              ],
+              [
+                "argument",
+                "đối số"
+              ],
+              [
+                "main program",
+                "chương trình chính"
+              ],
+              [
+                "reuse",
+                "dùng lại"
+              ]
+            ],
+            "dap": "1 – tham số; 2 – đối số; 3 – chương trình chính; 4 – dùng lại."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "An argument can be an expression like x + 1.",
+                "dung": true
+              },
+              {
+                "en": "The number of arguments can be different from the number of parameters (with no default values).",
+                "dung": false
+              },
+              {
+                "en": "Subprograms make teamwork easier.",
+                "dung": true
+              },
+              {
+                "en": "Parameters are written in the function call.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "def power(a, b, c): return (a + b) ** c. power(1, 2, 2) returns ______.",
+            "dap": "9."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Give two benefits of using subprograms. Write in English.",
+            "dap": "Example: We can reuse a subprogram many times, so the program is shorter. Different people can write different subprograms at the same time."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 27 (Tham số của hàm)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Phân biệt được tham số và đối số; hiểu cách truyền giá trị.",
+            "en": "Tells parameters and arguments apart; understands passing values."
+          },
+          {
+            "vi": "Nêu được lợi ích của chương trình con.",
+            "en": "Names the benefits of subprograms."
+          },
+          {
+            "vi": "Viết được hàm nhiều tham số làm việc với số, danh sách, xâu.",
+            "en": "Writes functions with several parameters for numbers, lists and strings."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: parameter, argument, pass, main program, reuse, benefit.",
+            "en": "Uses the key words correctly: parameter, argument, pass, main program, reuse, benefit."
+          },
+          {
+            "vi": "Mô tả hàm bằng “The function … takes … and returns …”.",
+            "en": "Describes a function with “The function … takes … and returns …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Trong def f(x): … và f(7), chỉ ra tham số và đối số.",
+            "en": "In def f(x): … and f(7), name the parameter and the argument."
+          },
+          {
+            "vi": "Nêu một lợi ích của chương trình con bằng tiếng Anh.",
+            "en": "Give one benefit of subprograms in English."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, tham số hay đối số?",
+          "en": "Warm-up: objectives, key words, crossword, parameter or argument?"
+        },
+        "slide": [
+          1,
+          6
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; khởi động; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; warm-up; outline."
+        },
+        "sanPham": {
+          "vi": "HS đoán tham số, đối số trong ví dụ.",
+          "en": "Ss guess the parameters and arguments in an example."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the warm-up (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; trả lời khởi động.",
+            "en": "Ss solve the crossword and answer the warm-up.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 6).",
+            "en": "T shows the outline (slide 6).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: tham số và đối số",
+          "en": "New knowledge 1: parameters and arguments"
+        },
+        "slide": [
+          7,
+          12
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Phân biệt tham số và đối số; hiểu đối số có thể là gì.",
+          "en": "Tell parameters and arguments apart; know what an argument can be."
+        },
+        "noiDung": {
+          "vi": "Tham số và đối số; khái niệm; đối số có thể là gì; thử trên web; đáp án câu hỏi SGK; câu hỏi nhanh 1.",
+          "en": "Parameters and arguments; definitions; what an argument can be; try it; textbook answers; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Bảng phân biệt tham số, đối số.",
+          "en": "A table telling parameters and arguments apart."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 7–9.",
+            "en": "T presents slides 7–9.",
+            "noi": [
+              [
+                "Parameters are in the definition; arguments are in the call.",
+                "Tham số ở dòng định nghĩa; đối số ở lời gọi hàm."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 10), đối chiếu đáp án (slide 11).",
+            "en": "Ss run the cell (slide 10) and check the answers (slide 11).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 12).",
+            "en": "Ss do Quick check 1 (slide 12).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: số đối số phải khớp số tham số.",
+            "en": "T concludes: the number of arguments must match the parameters.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: lợi ích và ví dụ chương trình con",
+          "en": "New knowledge 2: benefits and examples of subprograms"
+        },
+        "slide": [
+          13,
+          25
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nêu lợi ích của chương trình con; viết hàm có tham số giải bài toán.",
+          "en": "Name the benefits of subprograms; write functions with parameters to solve problems."
+        },
+        "noiDung": {
+          "vi": "Bài toán danh sách lớp; mở rộng đếm tên Hương; thử trên web; lợi ích; ví dụ 1–2; thử; câu hỏi 1–2 và làm mẫu; câu hỏi nhanh 2.",
+          "en": "The class-list problem; counting students named Hương; try it; benefits; Examples 1–2; try it; Questions 1–2 with demos; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Hàm in số nguyên tố từ m đến n; hàm đếm số chia hết cho 5.",
+          "en": "Functions for primes from m to n and multiples of 5."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 14–19).",
+            "en": "T presents and demonstrates (slides 14–19).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 16, 20); làm câu hỏi 1–2 (slide 21, 23).",
+            "en": "Ss run the cells (slides 16, 20) and do Questions 1–2 (slides 21, 23).",
+            "noi": [
+              [
+                "Write one function for each part of the problem.",
+                "Viết mỗi phần của bài toán thành một hàm."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS so với làm mẫu (slide 22, 24); câu hỏi nhanh 2 (slide 25).",
+            "en": "Ss compare with the demos (slides 22, 24) and do Quick check 2 (slide 25).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt bốn lợi ích của chương trình con.",
+            "en": "T sums up four benefits of subprograms.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: f_sum, f_dem, merge_str",
+          "en": "Hands-on practice: f_sum, f_dem, merge_str"
+        },
+        "slide": [
+          26,
+          30
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết hàm nhiều tham số với danh sách, xâu.",
+          "en": "Write functions with several parameters for lists and strings."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–3 và làm mẫu; chạy trên web.",
+          "en": "Tasks 1–3 with demos; run on the web."
+        },
+        "sanPham": {
+          "vi": "Ba hàm chạy đúng.",
+          "en": "Three functions that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 27–29).",
+            "en": "T sets the tasks (slides 27–29).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy trên web (slide 30).",
+            "en": "Ss write and run on the web (slide 30).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS mô tả hàm: “f_sum takes a list and a number and returns …”.",
+            "en": "Ss describe: “f_sum takes a list and a number and returns …”.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt cách đặt tên tham số có nghĩa.",
+            "en": "T concludes: give parameters meaningful names.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          31,
+          41
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết hàm power, tổng hai số trên một dòng, ƯCLN, change; dùng AI có trách nhiệm.",
+          "en": "Write power, the sum of two numbers on one line, GCD and change; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–2 và làm mẫu; chạy đáp án; vận dụng 1–2 và làm mẫu; thử ngay; dùng AI khi học lập trình.",
+          "en": "Exercises 1–2 with demos; running answers; Applications 1–2 with demos; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Lời giải và chương trình vận dụng.",
+          "en": "Solutions and application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 31, 33), vận dụng (slide 36, 38).",
+            "en": "T sets the exercises (slides 31, 33) and applications (slides 36, 38).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, chạy kiểm tra (slide 35, 40).",
+            "en": "Ss solve and run checks (slides 35, 40).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày, so với làm mẫu (slide 32, 34, 37, 39).",
+            "en": "Ss present and compare with the demos (slides 32, 34, 37, 39).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc hỏi AI gợi ý, không chép lời giải (slide 41).",
+            "en": "T concludes; ask AI for hints, not full solutions (slide 41).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          42,
+          46
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 27; chuẩn bị Bài 28.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 27; preparing Lesson 28."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 42–44), chiếu tổng kết (slide 45).",
+            "en": "T runs the games (slides 42–44) and shows the summary (slide 45).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 27, dặn chuẩn bị Bài 28 (slide 46).",
+            "en": "T comments, sets Worksheet 27 and asks Ss to prepare Lesson 28 (slide 46).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

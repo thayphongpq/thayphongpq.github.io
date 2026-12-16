@@ -926,3 +926,859 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "function",
+              "/ˈfʌŋkʃn/",
+              "hàm"
+            ],
+            [
+              "subprogram",
+              "/ˈsʌbprəʊɡræm/",
+              "chương trình con"
+            ],
+            [
+              "define",
+              "/dɪˈfaɪn/",
+              "định nghĩa"
+            ],
+            [
+              "call",
+              "/kɔːl/",
+              "gọi (hàm)"
+            ],
+            [
+              "parameter",
+              "/pəˈræmɪtə(r)/",
+              "tham số"
+            ],
+            [
+              "return value",
+              "/rɪˈtɜːn ˈvæljuː/",
+              "giá trị trả về"
+            ],
+            [
+              "built-in function",
+              "/ˌbɪlt ˈɪn ˈfʌŋkʃn/",
+              "hàm có sẵn"
+            ],
+            [
+              "user-defined function",
+              "/ˈjuːzə dɪˈfaɪnd ˈfʌŋkʃn/",
+              "hàm tự định nghĩa"
+            ],
+            [
+              "prime number",
+              "/praɪm ˈnʌmbə(r)/",
+              "số nguyên tố"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "function",
+        "/ˈfʌŋkʃn/",
+        "hàm"
+      ],
+      [
+        "subprogram",
+        "/ˈsʌbprəʊɡræm/",
+        "chương trình con"
+      ],
+      [
+        "define",
+        "/dɪˈfaɪn/",
+        "định nghĩa"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: function.",
+        "Các em nghe và nhắc lại: function."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 26 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 26 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, mô tả hàm (tham số, giá trị trả về) bằng tiếng Anh, ô “Try it” và Worksheet 26. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “The function … returns …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, describing functions (parameters, return values) in English, the “Try it” cells and Worksheet 26. Beginner classes: Level 1 – only the word list and the frame “The function … returns …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "function",
+          "am": "/ˈfʌŋkʃn/",
+          "nghia": "hàm",
+          "cau": "A function is a named block of statements."
+        },
+        {
+          "tu": "subprogram",
+          "am": "/ˈsʌbprəʊɡræm/",
+          "nghia": "chương trình con",
+          "cau": "A function is a subprogram of the main program."
+        },
+        {
+          "tu": "define",
+          "am": "/dɪˈfaɪn/",
+          "nghia": "định nghĩa",
+          "cau": "We define a function with the keyword def."
+        },
+        {
+          "tu": "call",
+          "am": "/kɔːl/",
+          "nghia": "gọi (hàm)",
+          "cau": "Call the function by writing its name and brackets."
+        },
+        {
+          "tu": "parameter",
+          "am": "/pəˈræmɪtə(r)/",
+          "nghia": "tham số",
+          "cau": "n is the parameter of the function prime(n)."
+        },
+        {
+          "tu": "return value",
+          "am": "/rɪˈtɜːn ˈvæljuː/",
+          "nghia": "giá trị trả về",
+          "cau": "len(s) has a return value: the length of s."
+        },
+        {
+          "tu": "built-in function",
+          "am": "/ˌbɪlt ˈɪn ˈfʌŋkʃn/",
+          "nghia": "hàm có sẵn",
+          "cau": "print() and len() are built-in functions."
+        },
+        {
+          "tu": "user-defined function",
+          "am": "/ˈjuːzə dɪˈfaɪnd ˈfʌŋkʃn/",
+          "nghia": "hàm tự định nghĩa",
+          "cau": "prime(n) is a user-defined function."
+        },
+        {
+          "tu": "prime number",
+          "am": "/praɪm ˈnʌmbə(r)/",
+          "nghia": "số nguyên tố",
+          "cau": "7 is a prime number because it has two divisors."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả hàm",
+              "en": "Describing a function"
+            },
+            "mau": [
+              "The function prime(n) has one parameter, n.",
+              "It returns True if n is a prime number."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Hướng dẫn định nghĩa",
+              "en": "Giving instructions"
+            },
+            "mau": [
+              "Start with def, write the name, the parameters and a colon.",
+              "Indent the body and use return to send back a value."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "So sánh",
+              "en": "Comparing"
+            },
+            "mau": [
+              "print() shows a value, but return sends it back to the caller.",
+              "A built-in function is ready to use; a user-defined function is written by us."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lỗi",
+              "en": "Explaining errors"
+            },
+            "mau": [
+              "The function returns None because there is no return statement.",
+              "Python shows a NameError because the function is called before it is defined."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi mô tả hàm (tên, tham số, giá trị trả về), khi phân biệt print và return và khi đọc lệnh def thành câu.",
+          "en": "Students use English when they describe functions (name, parameters, return value), tell print and return apart and read def statements as sentences."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Hàm là chương trình con; định nghĩa và gọi hàm; tham số; hàm có và không có giá trị trả về; hàm có sẵn và hàm tự định nghĩa; hàm chào, kiểm tra số nguyên tố, ước nguyên tố, đếm chữ số và chữ cái.",
+          "en": "Functions as subprograms; defining and calling; parameters; functions with and without return values; built-in and user-defined functions; greeting, prime test, prime divisors, counting digits and letters."
+        },
+        "communication": {
+          "vi": "Mô tả hàm, hướng dẫn định nghĩa, so sánh, giải thích lỗi.",
+          "en": "Describe functions, give instructions, compare, explain errors."
+        },
+        "cognition": {
+          "vi": "Chia bài toán thành hàm; thiết kế hàm có tham số, giá trị trả về.",
+          "en": "Break problems into functions; design functions with parameters and return values."
+        },
+        "culture": {
+          "vi": "Viết mã gọn, dùng lại được; dùng AI để kiểm tra lỗi cú pháp, tự thử với dữ liệu.",
+          "en": "Write short, reusable code; use AI to check syntax and test with your own data."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A function is a named block of statements (a subprogram) that can be called many times.",
+          "Define: def name(parameters): then the indented body. Call: name(arguments).",
+          "Parameters make a function flexible. return sends a value back; without return, the function returns None.",
+          "Built-in functions (print, len, int, abs, round…) are ready to use; user-defined functions are written with def.",
+          "Define a function before you call it."
+        ],
+        "viDu": {
+          "de": "Write a function prime(n) that returns True if n is a prime number.",
+          "buoc": [
+            "Step 1 – def prime(n): if n < 2: return False",
+            "Step 2 – for i in range(2, n): if n % i == 0: return False",
+            "Step 3 – return True. Test: prime(7) → True; prime(9) → False."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which keyword starts a function definition in Python?",
+            "chon": [
+              "function",
+              "def",
+              "return",
+              "call"
+            ],
+            "dung": 1,
+            "dap": "B. def."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "parameter",
+                "tham số"
+              ],
+              [
+                "return value",
+                "giá trị trả về"
+              ],
+              [
+                "built-in function",
+                "hàm có sẵn"
+              ],
+              [
+                "call",
+                "gọi hàm"
+              ]
+            ],
+            "dap": "1 – tham số; 2 – giá trị trả về; 3 – hàm có sẵn; 4 – gọi hàm."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "A function without return gives None.",
+                "dung": true
+              },
+              {
+                "en": "print() and return do the same thing.",
+                "dung": false
+              },
+              {
+                "en": "len() is a built-in function.",
+                "dung": true
+              },
+              {
+                "en": "You can call a function before defining it.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: ______ inc(n): ______ n + 1",
+            "dap": "def; return."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Why do programmers use functions? Write two English sentences.",
+            "dap": "Example: Functions let us reuse a block of code many times. They also make programs shorter and easier to read and fix."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 26 (Hàm trong Python)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Định nghĩa và gọi được hàm có tham số.",
+            "en": "Defines and calls functions with parameters."
+          },
+          {
+            "vi": "Phân biệt hàm có và không có giá trị trả về; hàm có sẵn và hàm tự định nghĩa.",
+            "en": "Tells functions with and without return values, and built-in and user-defined functions, apart."
+          },
+          {
+            "vi": "Viết được hàm kiểm tra số nguyên tố, đếm chữ số.",
+            "en": "Writes functions to test primes and count digits."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: function, define, call, parameter, return value, built-in.",
+            "en": "Uses the key words correctly: function, define, call, parameter, return value, built-in."
+          },
+          {
+            "vi": "Mô tả hàm bằng câu “The function … takes … and returns …”.",
+            "en": "Describes a function with “The function … takes … and returns …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết hàm square(x) trả về x bình phương.",
+            "en": "Write a function square(x) that returns x squared."
+          },
+          {
+            "vi": "Nêu một điểm khác nhau giữa print và return.",
+            "en": "Give one difference between print and return."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, lệnh nào là hàm?",
+          "en": "Warm-up: objectives, key words, crossword, which commands are functions?"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; nhận ra hàm đã dùng.",
+          "en": "Know the objectives; meet the key words; spot functions already used."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; khởi động.",
+          "en": "Objectives; the 9-word list; the crossword; warm-up."
+        },
+        "sanPham": {
+          "vi": "HS kể các hàm đã dùng.",
+          "en": "Ss list functions they have used."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the warm-up (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải ô chữ; trả lời khởi động.",
+            "en": "Ss solve the crossword and answer the warm-up.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời: “They all have brackets.”",
+            "en": "Ss answer: “They all have brackets.”",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV dẫn vào khái niệm hàm.",
+            "en": "T leads in to functions.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: định nghĩa, gọi hàm, tham số, giá trị trả về",
+          "en": "New knowledge 1: defining, calling, parameters, return values"
+        },
+        "slide": [
+          6,
+          17
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Hiểu hàm là chương trình con; định nghĩa, gọi hàm; dùng tham số và return.",
+          "en": "Understand functions as subprograms; define and call them; use parameters and return."
+        },
+        "noiDung": {
+          "vi": "Hàm là khối lệnh dùng nhiều lần; chương trình con; cú pháp; làm mẫu; thử trên web; tham số; câu hỏi nhanh 1; có và không có return.",
+          "en": "A block used many times; subprograms; syntax; demos; try it; parameters; Quick check 1; with and without return."
+        },
+        "sanPham": {
+          "vi": "Hàm tự viết chạy đúng.",
+          "en": "Ss' own functions running correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng và làm mẫu (slide 6–10, 12–13, 15–16).",
+            "en": "T presents and demonstrates (slides 6–10, 12–13, 15–16).",
+            "noi": [
+              [
+                "Define it once, call it many times.",
+                "Định nghĩa một lần, gọi nhiều lần."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 11, 17).",
+            "en": "Ss run the cells (slides 11, 17).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 14).",
+            "en": "Ss do Quick check 1 (slide 14).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: thiếu return thì hàm trả về None.",
+            "en": "T concludes: without return, a function gives None.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: hàm có sẵn",
+          "en": "New knowledge 2: built-in functions"
+        },
+        "slide": [
+          18,
+          21
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nhận biết hàm có sẵn, tham số và giá trị trả về của chúng.",
+          "en": "Recognise built-in functions with their parameters and return values."
+        },
+        "noiDung": {
+          "vi": "Nội dung bài; Hoạt động 1; câu hỏi; thử hàm có sẵn.",
+          "en": "Outline; Activity 1; question; trying built-in functions."
+        },
+        "sanPham": {
+          "vi": "Bảng mô tả hàm có sẵn.",
+          "en": "A table describing built-in functions."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu nội dung (slide 18), giao Hoạt động 1 (slide 19).",
+            "en": "T shows the outline (slide 18) and sets Activity 1 (slide 19).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS trả lời câu hỏi (slide 20), thử trên web (slide 21).",
+            "en": "Ss answer the question (slide 20) and try on the web (slide 21).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS mô tả: “abs() takes a number and returns its absolute value.”",
+            "en": "Ss describe: “abs() takes a number and returns its absolute value.”",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt nhóm hàm có sẵn thường dùng.",
+            "en": "T sums up common built-in functions.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: hàm tự định nghĩa",
+          "en": "New knowledge 3: user-defined functions"
+        },
+        "slide": [
+          22,
+          27
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết và giải thích hàm tự định nghĩa.",
+          "en": "Write and explain user-defined functions."
+        },
+        "noiDung": {
+          "vi": "Hoạt động 2: hàm inc(n), ví dụ; ghi nhớ; câu hỏi giải thích hai hàm; thử Nhap_xau(), Inday(n).",
+          "en": "Activity 2: inc(n) and examples; remember; explaining two functions; trying Nhap_xau() and Inday(n)."
+        },
+        "sanPham": {
+          "vi": "Giải thích hai hàm.",
+          "en": "Explanations of two functions."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 23–24), chiếu ghi nhớ (slide 25).",
+            "en": "T demonstrates (slides 23–24) and shows the summary (slide 25).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS giải thích hai hàm (slide 26), thử trên web (slide 27).",
+            "en": "Ss explain two functions (slide 26) and try on the web (slide 27).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đọc lời giải thích.",
+            "en": "Ss read their explanations.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt các bước tạo hàm.",
+            "en": "T sums up the steps to create a function.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: hàm chào, hàm prime(n)",
+          "en": "Hands-on practice: a greeting function, prime(n)"
+        },
+        "slide": [
+          28,
+          32
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết hàm chào người dùng, hàm kiểm tra số nguyên tố.",
+          "en": "Write a greeting function and a prime-test function."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–2 và làm mẫu; chạy trên web.",
+          "en": "Tasks 1–2 with demos; run on the web."
+        },
+        "sanPham": {
+          "vi": "Hai hàm chạy đúng.",
+          "en": "Two functions that run correctly."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 29–30).",
+            "en": "T sets the tasks (slides 29–30).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy (slide 32); xem làm mẫu (slide 31).",
+            "en": "Ss write and run (slide 32) and watch the demo (slide 31).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS thử prime với 1, 2, 9, 13.",
+            "en": "Ss test prime with 1, 2, 9 and 13.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: thử cả trường hợp đặc biệt (0, 1, 2).",
+            "en": "T concludes: test special cases (0, 1, 2) too.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          33,
+          42
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết hàm tìm ước nguyên tố, đếm chữ số, chữ cái; dùng nhiều lệnh return; dùng AI có trách nhiệm.",
+          "en": "Write functions for prime divisors and counting digits and letters; use several returns; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–2 và làm mẫu; chạy đáp án; vận dụng 1–2 và làm mẫu; thử ngay; dùng AI khi học lập trình.",
+          "en": "Exercises 1–2 with demos; running answers; Applications 1–2 with demo; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Lời giải và chương trình vận dụng.",
+          "en": "Solutions and application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 33, 35), vận dụng (slide 38–39).",
+            "en": "T sets the exercises (slides 33, 35) and applications (slides 38–39).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, chạy kiểm tra (slide 37, 41).",
+            "en": "Ss solve and run checks (slides 37, 41).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày, so với làm mẫu (slide 34, 36, 40).",
+            "en": "Ss present and compare with the demos (slides 34, 36, 40).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc dùng AI kiểm tra lỗi cú pháp rồi tự thử (slide 42).",
+            "en": "T concludes; use AI to check syntax, then test yourself (slide 42).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          43,
+          47
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 26; chuẩn bị Bài 27.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 26; preparing Lesson 27."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 43–45), chiếu tổng kết (slide 46).",
+            "en": "T runs the games (slides 43–45) and shows the summary (slide 46).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 26, dặn chuẩn bị Bài 27 (slide 47).",
+            "en": "T comments, sets Worksheet 26 and asks Ss to prepare Lesson 27 (slide 47).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);
