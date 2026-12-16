@@ -923,3 +923,859 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, "  ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "computer network",
+              "/kəmˈpjuːtə ˈnetwɜːk/",
+              "mạng máy tính"
+            ],
+            [
+              "local area network (LAN)",
+              "/ˈləʊkl ˈeəriə ˈnetwɜːk/",
+              "mạng cục bộ"
+            ],
+            [
+              "wide area network (WAN)",
+              "/waɪd ˈeəriə ˈnetwɜːk/",
+              "mạng diện rộng"
+            ],
+            [
+              "Internet service provider (ISP)",
+              "/ˈɪntənet ˈsɜːvɪs prəˈvaɪdə(r)/",
+              "nhà cung cấp dịch vụ Internet"
+            ],
+            [
+              "router",
+              "/ˈruːtə(r)/",
+              "bộ định tuyến"
+            ],
+            [
+              "cloud computing",
+              "/klaʊd kəmˈpjuːtɪŋ/",
+              "điện toán đám mây"
+            ],
+            [
+              "Software as a Service (SaaS)",
+              "/ˈsɒftweər əz ə ˈsɜːvɪs/",
+              "phần mềm như một dịch vụ"
+            ],
+            [
+              "Internet of Things (IoT)",
+              "/ˌɪntənet əv ˈθɪŋz/",
+              "Internet vạn vật"
+            ],
+            [
+              "sensor",
+              "/ˈsensə(r)/",
+              "cảm biến"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "computer network",
+        "/kəmˈpjuːtə ˈnetwɜːk/",
+        "mạng máy tính"
+      ],
+      [
+        "local area network (LAN)",
+        "/ˈləʊkl ˈeəriə ˈnetwɜːk/",
+        "mạng cục bộ"
+      ],
+      [
+        "wide area network (WAN)",
+        "/waɪd ˈeəriə ˈnetwɜːk/",
+        "mạng diện rộng"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: computer network.",
+        "Các em nghe và nhắc lại: computer network."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính, ti vi (hoặc máy chiếu); bài giảng song ngữ này.",
+          "en": "Computer, TV (or projector); this bilingual slideshow."
+        },
+        {
+          "vi": "Một bộ định tuyến (router) hoặc ảnh thiết bị mạng; một hoá đơn điện có công tơ điện tử (ảnh).",
+          "en": "A router (or pictures of network devices); a photo of an electricity bill from an electronic meter."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 8 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 8 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, hai thảo luận bằng tiếng Anh và Worksheet 8. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “A LAN is … , but the Internet is …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, two English discussions and Worksheet 8. Beginner classes: Level 1 – only the word list and the frame “A LAN is …, but the Internet is …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "computer network",
+          "am": "/kəmˈpjuːtə ˈnetwɜːk/",
+          "nghia": "mạng máy tính",
+          "cau": "A computer network lets devices share data and printers."
+        },
+        {
+          "tu": "local area network (LAN)",
+          "am": "/ˈləʊkl ˈeəriə ˈnetwɜːk/",
+          "nghia": "mạng cục bộ",
+          "cau": "Our school computer room has a LAN."
+        },
+        {
+          "tu": "wide area network (WAN)",
+          "am": "/waɪd ˈeəriə ˈnetwɜːk/",
+          "nghia": "mạng diện rộng",
+          "cau": "A bank uses a WAN to link its branches."
+        },
+        {
+          "tu": "Internet service provider (ISP)",
+          "am": "/ˈɪntənet ˈsɜːvɪs prəˈvaɪdə(r)/",
+          "nghia": "nhà cung cấp dịch vụ Internet",
+          "cau": "We pay an ISP to access the Internet."
+        },
+        {
+          "tu": "router",
+          "am": "/ˈruːtə(r)/",
+          "nghia": "bộ định tuyến",
+          "cau": "The router connects our home network to the Internet."
+        },
+        {
+          "tu": "cloud computing",
+          "am": "/klaʊd kəmˈpjuːtɪŋ/",
+          "nghia": "điện toán đám mây",
+          "cau": "With cloud computing, we rent resources on demand."
+        },
+        {
+          "tu": "Software as a Service (SaaS)",
+          "am": "/ˈsɒftweər əz ə ˈsɜːvɪs/",
+          "nghia": "phần mềm như một dịch vụ",
+          "cau": "Gmail is an example of SaaS."
+        },
+        {
+          "tu": "Internet of Things (IoT)",
+          "am": "/ˌɪntənet əv ˈθɪŋz/",
+          "nghia": "Internet vạn vật",
+          "cau": "In the Internet of Things, smart devices collect and exchange data."
+        },
+        {
+          "tu": "sensor",
+          "am": "/ˈsensə(r)/",
+          "nghia": "cảm biến",
+          "cau": "A sensor in a smart home detects people in the room."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "So sánh",
+              "en": "Comparing"
+            },
+            "mau": [
+              "A LAN covers a small area, but the Internet is global.",
+              "Nobody owns the whole Internet, whereas a school owns its LAN."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nêu vai trò",
+              "en": "Describing roles"
+            },
+            "mau": [
+              "The Internet helps us study online.",
+              "A router forwards data between networks."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Phân loại",
+              "en": "Classifying"
+            },
+            "mau": [
+              "Google Docs is SaaS because we use the software online.",
+              "A digital map for delivery apps is PaaS."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giả định, đề xuất",
+              "en": "Imagining and suggesting"
+            },
+            "mau": [
+              "Without the Internet, we could not send email.",
+              "In a smart classroom, sensors could take attendance."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi so sánh LAN và Internet, khi thảo luận “một ngày không có Internet”, khi thiết kế lớp học thông minh và khi chơi trò chơi ôn tập.",
+          "en": "Students use English when they compare a LAN with the Internet, discuss “a day without the Internet”, design a smart classroom and play the review games."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Mạng máy tính, LAN, WAN, Internet; thiết bị đầu cuối, thiết bị kết nối; vai trò của Internet; điện toán đám mây (SaaS, PaaS, IaaS); Internet vạn vật.",
+          "en": "Computer networks, LAN, WAN, the Internet; end and connecting devices; the role of the Internet; cloud computing (SaaS, PaaS, IaaS); the Internet of Things."
+        },
+        "communication": {
+          "vi": "Dùng mẫu câu so sánh, nêu vai trò, phân loại, giả định, đề xuất.",
+          "en": "Use frames to compare, describe roles, classify, imagine and suggest."
+        },
+        "cognition": {
+          "vi": "So sánh mạng; phân loại dịch vụ đám mây; suy luận lợi ích của công tơ điện tử; thiết kế giải pháp IoT.",
+          "en": "Compare networks; classify cloud services; reason about electronic meters; design an IoT solution."
+        },
+        "culture": {
+          "vi": "Dùng Internet an toàn, cân bằng; tôn trọng quyền riêng tư khi dùng camera, cảm biến.",
+          "en": "Use the Internet safely and in balance; respect privacy with cameras and sensors."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A computer network connects devices so they can share data and resources. A LAN covers a small area; a WAN links LANs over a large area. The Internet is a global network of networks that nobody owns.",
+          "End devices (computers, phones) send and receive data; connecting devices (switches, routers) forward it. We access the Internet through an ISP.",
+          "The Internet supports communication, education, entertainment and health care.",
+          "Cloud computing provides resources on demand for a fee: SaaS (software), PaaS (platforms), IaaS (infrastructure). Benefits: flexibility, availability, quality, lower cost.",
+          "The Internet of Things connects smart devices that collect and exchange data in real time, e.g. electronic toll collection and smart homes."
+        ],
+        "viDu": {
+          "de": "Classify three cloud services: Google Docs, a digital map for a delivery app, and renting a virtual server.",
+          "buoc": [
+            "Step 1 – Google Docs: we use ready-made software online → SaaS.",
+            "Step 2 – A digital map that developers build their app on → PaaS.",
+            "Step 3 – Renting a virtual server (hardware, storage) → IaaS."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which device forwards data between networks?",
+            "chon": [
+              "a printer",
+              "a router",
+              "a smartphone",
+              "a monitor"
+            ],
+            "dung": 1,
+            "dap": "B. a router."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "LAN",
+                "mạng cục bộ"
+              ],
+              [
+                "ISP",
+                "nhà cung cấp dịch vụ Internet"
+              ],
+              [
+                "cloud computing",
+                "điện toán đám mây"
+              ],
+              [
+                "sensor",
+                "cảm biến"
+              ]
+            ],
+            "dap": "1 – mạng cục bộ; 2 – nhà cung cấp dịch vụ Internet; 3 – điện toán đám mây; 4 – cảm biến."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "One company owns the whole Internet.",
+                "dung": false
+              },
+              {
+                "en": "Gmail is an example of SaaS.",
+                "dung": true
+              },
+              {
+                "en": "IoT devices can only connect through the Internet.",
+                "dung": false
+              },
+              {
+                "en": "A WAN can link LANs in different provinces.",
+                "dung": true
+              }
+            ],
+            "dap": "F – T – F – T."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: Electronic toll collection uses an ______ tag on the car, so the car does not need to ______ at the toll gate.",
+            "dap": "RFID; stop."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Suggest one IoT idea for your classroom in one or two English sentences.",
+            "dap": "Example: A sensor could turn off the lights and fans when the classroom is empty, so the school saves energy."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 8 (Mạng máy tính trong cuộc sống hiện đại)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Phân biệt được LAN, WAN và Internet; nêu vai trò thiết bị đầu cuối, thiết bị kết nối.",
+            "en": "Tells LAN, WAN and the Internet apart; describes end and connecting devices."
+          },
+          {
+            "vi": "Nêu được vai trò của Internet và một số dịch vụ điện toán đám mây.",
+            "en": "Describes the role of the Internet and some cloud services."
+          },
+          {
+            "vi": "Giải thích được IoT qua ví dụ.",
+            "en": "Explains IoT with examples."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: LAN, WAN, ISP, router, cloud computing, IoT.",
+            "en": "Uses the key words correctly: LAN, WAN, ISP, router, cloud computing, IoT."
+          },
+          {
+            "vi": "Nói được câu so sánh và câu đề xuất theo mẫu.",
+            "en": "Says comparison and suggestion sentences with the frames."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết một câu tiếng Anh so sánh LAN và Internet.",
+            "en": "Write one English sentence comparing a LAN and the Internet."
+          },
+          {
+            "vi": "Kể một dịch vụ đám mây em dùng và cho biết nó thuộc loại nào.",
+            "en": "Name one cloud service you use and say which type it is."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ bí mật",
+          "en": "Warm-up: objectives, key words, secret crossword"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; the outline."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được từ khoá.",
+          "en": "Ss read the words and find the keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu (slide 1–2), đọc mẫu từ (slide 3), ô chữ (slide 4).",
+            "en": "T introduces the objectives (slides 1–2), models the words (slide 3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; các đội giải ô chữ.",
+            "en": "Ss repeat the words; teams solve the crossword.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt, giới thiệu nội dung (slide 5).",
+            "en": "T sums up and shows the outline (slide 5).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: mạng máy tính và Internet",
+          "en": "New knowledge 1: computer networks and the Internet"
+        },
+        "slide": [
+          6,
+          14
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Phân biệt LAN, WAN, Internet; biết thiết bị đầu cuối, thiết bị kết nối, nhà cung cấp dịch vụ.",
+          "en": "Tell LAN, WAN and the Internet apart; know end devices, connecting devices and ISPs."
+        },
+        "noiDung": {
+          "vi": "Mạng máy tính; LAN, WAN; Internet; thiết bị; so sánh LAN – Internet; Hoạt động 1; ISP; câu hỏi nhanh 1.",
+          "en": "Computer networks; LAN and WAN; the Internet; devices; LAN vs the Internet; Activity 1; ISPs; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Bảng so sánh LAN – Internet; đáp án Hoạt động 1.",
+          "en": "A LAN vs Internet table; Activity 1 answers."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 6–11, giao Hoạt động 1 (slide 12), giảng ISP (slide 13).",
+            "en": "T presents slides 6–11, sets Activity 1 (slide 12) and presents ISPs (slide 13).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS lập bảng so sánh theo cặp.",
+            "en": "Ss build a comparison table in pairs.",
+            "noi": [
+              [
+                "Compare a LAN and the Internet with your partner.",
+                "So sánh LAN và Internet cùng bạn."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Cặp đọc câu so sánh; cả lớp làm câu hỏi nhanh 1 (slide 14).",
+            "en": "Pairs read comparison sentences; the class does Quick check 1 (slide 14).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: Internet là mạng toàn cầu, không ai sở hữu; ta truy cập qua ISP.",
+            "en": "T concludes: the Internet is global, nobody owns it, and we access it through an ISP.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: vai trò của Internet",
+          "en": "New knowledge 2: the role of the Internet"
+        },
+        "slide": [
+          15,
+          20
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nêu vai trò của Internet trong giao tiếp, giáo dục, giải trí, y tế.",
+          "en": "Describe the role of the Internet in communication, education, entertainment and health care."
+        },
+        "noiDung": {
+          "vi": "Giao tiếp cộng đồng; giáo dục, học trực tuyến; câu hỏi giải trí, y tế; thảo luận “một ngày không có Internet”.",
+          "en": "Community communication; education and online learning; questions on entertainment and health; the “day without the Internet” discussion."
+        },
+        "sanPham": {
+          "vi": "Câu giả định của nhóm.",
+          "en": "Groups' “without the Internet” sentences."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 16–18, nêu câu hỏi (slide 19), giao thảo luận (slide 20).",
+            "en": "T presents slides 16–18, asks the questions (slide 19) and sets the discussion (slide 20).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm thảo luận, viết hai câu giả định.",
+            "en": "Groups discuss and write two “without” sentences.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm đọc câu.",
+            "en": "Groups read their sentences.",
+            "noi": [
+              [
+                "What would change without the Internet?",
+                "Không có Internet thì điều gì thay đổi?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt vai trò và nhắc dùng Internet cân bằng.",
+            "en": "T sums up the roles and reminds Ss to use the Internet in balance.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: điện toán đám mây",
+          "en": "New knowledge 3: cloud computing"
+        },
+        "slide": [
+          21,
+          29
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Hiểu điện toán đám mây; phân loại SaaS, PaaS, IaaS; nêu lợi ích.",
+          "en": "Understand cloud computing; classify SaaS, PaaS and IaaS; give the benefits."
+        },
+        "noiDung": {
+          "vi": "Khái niệm; ba loại dịch vụ; lợi ích; Hoạt động 2 mua hay thuê; câu hỏi báo điện tử, Gmail; câu hỏi nhanh 2.",
+          "en": "The idea; three service types; benefits; Activity 2: buy or subscribe; questions on online newspapers and Gmail; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Bảng phân loại dịch vụ; ý kiến mua hay thuê.",
+          "en": "A table classifying services; opinions on buying or subscribing."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 22–26, giao Hoạt động 2 (slide 27) và câu hỏi (slide 28).",
+            "en": "T presents slides 22–26 and sets Activity 2 (slide 27) and the questions (slide 28).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS phân loại dịch vụ theo cặp.",
+            "en": "Ss classify services in pairs.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Cặp trả lời bằng mẫu “… is SaaS because …”; làm câu hỏi nhanh 2 (slide 29).",
+            "en": "Pairs answer with “… is SaaS because …” and do Quick check 2 (slide 29).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt ba loại dịch vụ và lợi ích.",
+            "en": "T sums up the three types and the benefits.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 4: Internet vạn vật (IoT)",
+          "en": "New knowledge 4: the Internet of Things"
+        },
+        "slide": [
+          30,
+          37
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Giải thích IoT qua ví dụ; đề xuất ứng dụng IoT.",
+          "en": "Explain IoT with examples; suggest IoT uses."
+        },
+        "noiDung": {
+          "vi": "Khái niệm IoT; thu phí tự động; nhà thông minh; Hoạt động 3 công tơ điện tử; câu hỏi kết nối; thảo luận lớp học thông minh; câu hỏi nhanh 3.",
+          "en": "What IoT is; electronic toll collection; smart homes; Activity 3: electronic meters; the connection question; designing a smart classroom; Quick check 3."
+        },
+        "sanPham": {
+          "vi": "Lợi ích của công tơ điện tử; ý tưởng lớp học thông minh.",
+          "en": "Benefits of electronic meters; smart classroom ideas."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 31–33, giao Hoạt động 3 (slide 34), câu hỏi (slide 35), thảo luận (slide 36).",
+            "en": "T presents slides 31–33 and sets Activity 3 (slide 34), the question (slide 35) and the discussion (slide 36).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm thiết kế lớp học thông minh.",
+            "en": "Groups design a smart classroom.",
+            "noi": [
+              [
+                "What sensors would you use?",
+                "Em sẽ dùng cảm biến nào?"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm trình bày bằng mẫu “A sensor could …”; làm câu hỏi nhanh 3 (slide 37).",
+            "en": "Groups present with “A sensor could …” and do Quick check 3 (slide 37).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt IoT và nhắc quyền riêng tư.",
+            "en": "T sums up IoT and reminds Ss about privacy.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          38,
+          44
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố; vận dụng thiết bị định vị phát hiện quá tốc độ; AI với đám mây, IoT.",
+          "en": "Consolidate; apply tracking devices to find speeding; AI with the cloud and IoT."
+        },
+        "noiDung": {
+          "vi": "Bài tập SGK; vận dụng; ô Python máy chủ phát hiện quá tốc độ; AI; Ghép thẻ, Hộp quà, Đúng/Sai.",
+          "en": "Textbook exercises; the application; the speeding Python cell; AI; matching, mystery boxes, true/false."
+        },
+        "sanPham": {
+          "vi": "Lời giải bài tập; kết quả Python; kết quả trò chơi.",
+          "en": "Exercise solutions; Python output; game results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập, vận dụng (slide 38–41), trò chơi (slide 42–44).",
+            "en": "T sets the exercises and application (slides 38–41) and the games (slides 42–44).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm bài, chạy ô Python (slide 40), chơi theo đội.",
+            "en": "Ss solve, run the Python cell (slide 40) and play in teams.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày; đội trả lời trò chơi.",
+            "en": "Ss present; teams answer the games.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chữa bài, tổng điểm.",
+            "en": "T corrects and totals the points.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Tổng kết và giao nhiệm vụ về nhà",
+          "en": "Summary and homework"
+        },
+        "slide": [
+          45,
+          46
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Hệ thống ý chính; phiếu ra lớp.",
+          "en": "Review the key points; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghi nhớ; phiếu ra lớp; Worksheet 8; chuẩn bị Bài 9.",
+          "en": "Key points; exit ticket; Worksheet 8; preparing Lesson 9."
+        },
+        "sanPham": {
+          "vi": "Phiếu ra lớp; nhiệm vụ về nhà.",
+          "en": "Exit tickets; homework."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu tóm tắt và phiếu ra lớp (slide 45).",
+            "en": "T shows the summary and exit ticket (slide 45).",
+            "noi": [
+              [
+                "Let's sum up today's lesson.",
+                "Cùng tổng kết bài hôm nay."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm phiếu ra lớp.",
+            "en": "Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Hai HS đọc câu trả lời.",
+            "en": "Two Ss read their answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 8, dặn chuẩn bị Bài 9 (slide 46).",
+            "en": "T comments, sets Worksheet 8 and asks Ss to prepare Lesson 9 (slide 46).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

@@ -765,3 +765,794 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "cyberspace",
+              "/ˈsaɪbəspeɪs/",
+              "không gian mạng"
+            ],
+            [
+              "scam",
+              "/skæm/",
+              "lừa đảo"
+            ],
+            [
+              "personal information",
+              "/ˈpɜːsənl ˌɪnfəˈmeɪʃn/",
+              "thông tin cá nhân"
+            ],
+            [
+              "cyberbullying",
+              "/ˈsaɪbəbʊliɪŋ/",
+              "bắt nạt trên mạng"
+            ],
+            [
+              "password",
+              "/ˈpɑːswɜːd/",
+              "mật khẩu"
+            ],
+            [
+              "malware",
+              "/ˈmælweə(r)/",
+              "phần mềm độc hại"
+            ],
+            [
+              "virus",
+              "/ˈvaɪrəs/",
+              "virus máy tính"
+            ],
+            [
+              "trojan",
+              "/ˈtrəʊdʒən/",
+              "phần mềm trojan"
+            ],
+            [
+              "antivirus",
+              "/ˈæntivaɪrəs/",
+              "phần mềm diệt virus"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "cyberspace",
+        "/ˈsaɪbəspeɪs/",
+        "không gian mạng"
+      ],
+      [
+        "scam",
+        "/skæm/",
+        "lừa đảo"
+      ],
+      [
+        "personal information",
+        "/ˈpɜːsənl ˌɪnfəˈmeɪʃn/",
+        "thông tin cá nhân"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: cyberspace.",
+        "Các em nghe và nhắc lại: cyberspace."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính Windows có Windows Security (Windows Defender), ti vi (hoặc máy chiếu); bài giảng song ngữ này.",
+          "en": "A Windows computer with Windows Security (Windows Defender), TV (or projector); this bilingual slideshow."
+        },
+        {
+          "vi": "Phòng máy để học sinh thực hành quét virus.",
+          "en": "A computer room for students to practise scanning."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 9 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 9 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, tình huống “What would you do?” bằng tiếng Anh và Worksheet 9. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “I would …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, the English “What would you do?” situations and Worksheet 9. Beginner classes: Level 1 – only the word list and the frame “I would …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "cyberspace",
+          "am": "/ˈsaɪbəspeɪs/",
+          "nghia": "không gian mạng",
+          "cau": "We must behave well in cyberspace too."
+        },
+        {
+          "tu": "scam",
+          "am": "/skæm/",
+          "nghia": "lừa đảo",
+          "cau": "Never send money to a stranger online – it may be a scam."
+        },
+        {
+          "tu": "personal information",
+          "am": "/ˈpɜːsənl ˌɪnfəˈmeɪʃn/",
+          "nghia": "thông tin cá nhân",
+          "cau": "Do not post your personal information on social networks."
+        },
+        {
+          "tu": "cyberbullying",
+          "am": "/ˈsaɪbəbʊliɪŋ/",
+          "nghia": "bắt nạt trên mạng",
+          "cau": "Tell a trusted adult if you see cyberbullying."
+        },
+        {
+          "tu": "password",
+          "am": "/ˈpɑːswɜːd/",
+          "nghia": "mật khẩu",
+          "cau": "A strong password has letters, numbers and symbols."
+        },
+        {
+          "tu": "malware",
+          "am": "/ˈmælweə(r)/",
+          "nghia": "phần mềm độc hại",
+          "cau": "Malware can steal or delete your data."
+        },
+        {
+          "tu": "virus",
+          "am": "/ˈvaɪrəs/",
+          "nghia": "virus máy tính",
+          "cau": "A virus attaches itself to other files."
+        },
+        {
+          "tu": "trojan",
+          "am": "/ˈtrəʊdʒən/",
+          "nghia": "phần mềm trojan",
+          "cau": "A trojan looks useful but does harm secretly."
+        },
+        {
+          "tu": "antivirus",
+          "am": "/ˈæntivaɪrəs/",
+          "nghia": "phần mềm diệt virus",
+          "cau": "Keep your antivirus software up to date."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Khuyên bảo",
+              "en": "Giving advice"
+            },
+            "mau": [
+              "You should use a strong password.",
+              "You shouldn't open links from strangers."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nêu cách xử lí tình huống",
+              "en": "Saying what you would do"
+            },
+            "mau": [
+              "I would block the person and take a screenshot.",
+              "I would tell my parents or my teacher."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả tác hại",
+              "en": "Describing harm"
+            },
+            "mau": [
+              "A trojan can steal your passwords.",
+              "Ransomware encrypts your files and asks for money."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Hướng dẫn thao tác",
+              "en": "Giving instructions"
+            },
+            "mau": [
+              "Open Windows Security and choose Virus & threat protection.",
+              "Right-click the folder and choose Scan."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi xử lí tình huống “What would you do?”, khi kiểm tra độ mạnh mật khẩu, khi đọc các bước quét virus và khi chơi trò chơi ôn tập.",
+          "en": "Students use English when they handle “What would you do?” situations, test password strength, read the scanning steps and play the review games."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Nguy cơ trên mạng: tin giả, lừa đảo, lộ thông tin, bắt nạt, nghiện; phần mềm độc hại: virus, sâu, trojan; phòng chống bằng Windows Defender.",
+          "en": "Online risks: fake news, scams, leaked information, cyberbullying, addiction; malware: viruses, worms, trojans; protection with Windows Defender."
+        },
+        "communication": {
+          "vi": "Dùng mẫu câu khuyên bảo, xử lí tình huống, mô tả tác hại, hướng dẫn.",
+          "en": "Use frames to give advice, say what you would do, describe harm and give instructions."
+        },
+        "cognition": {
+          "vi": "Nhận diện rủi ro; so sánh ba loại phần mềm độc hại; đánh giá mật khẩu.",
+          "en": "Recognise risks; compare three kinds of malware; judge passwords."
+        },
+        "culture": {
+          "vi": "Ứng xử văn minh, an toàn trên mạng; nhận biết video giả mạo (deepfake); báo người lớn tin cậy.",
+          "en": "Behave safely and politely online; recognise deepfakes; tell a trusted adult."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Online risks: fake news, scams, leaked personal information, cyberbullying and Internet addiction. Stay safe: protect personal information, do not trust strangers, keep evidence and report to trusted adults.",
+          "Use strong passwords (letters, numbers, symbols) and two-step verification; never share an OTP.",
+          "Malware is software made to do harm. A virus attaches to other files; a worm spreads by itself through networks; a trojan looks useful but does harm secretly.",
+          "Malware can delete data, steal information, encrypt files for ransom or slow down networks.",
+          "Protect yourself: no cracked software, scan USB drives, don't click strange links, keep antivirus (e.g. Windows Defender) up to date."
+        ],
+        "viDu": {
+          "de": "A stranger sends you a message: “You won a phone! Click this link and enter your OTP.” What should you do?",
+          "buoc": [
+            "Step 1 – Notice the warning signs: a prize from a stranger, a link, a request for an OTP.",
+            "Step 2 – Do not click the link and never share the OTP.",
+            "Step 3 – Block the sender, take a screenshot and tell a trusted adult."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which kind of malware spreads by itself through networks?",
+            "chon": [
+              "virus",
+              "worm",
+              "trojan",
+              "antivirus"
+            ],
+            "dung": 1,
+            "dap": "B. worm."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "scam",
+                "lừa đảo"
+              ],
+              [
+                "malware",
+                "phần mềm độc hại"
+              ],
+              [
+                "password",
+                "mật khẩu"
+              ],
+              [
+                "cyberbullying",
+                "bắt nạt trên mạng"
+              ]
+            ],
+            "dap": "1 – lừa đảo; 2 – phần mềm độc hại; 3 – mật khẩu; 4 – bắt nạt trên mạng."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "It is safe to share your OTP with a friend.",
+                "dung": false
+              },
+              {
+                "en": "A trojan looks like useful software.",
+                "dung": true
+              },
+              {
+                "en": "Cracked software is a common way to get malware.",
+                "dung": true
+              },
+              {
+                "en": "A deepfake video is always easy to recognise.",
+                "dung": false
+              }
+            ],
+            "dap": "F – T – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "Fill in the blanks: You ______ use the same password for every account. You ______ turn on two-step verification.",
+            "dap": "shouldn't; should."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Someone posts mean comments about your friend online. What would you do? Write two English sentences.",
+            "dap": "Example: I would take screenshots as evidence and block the person. Then I would tell my teacher or my parents."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 9 (An toàn trên không gian mạng)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Nêu được một số nguy cơ trên mạng và cách phòng tránh.",
+            "en": "Names some online risks and how to avoid them."
+          },
+          {
+            "vi": "Phân biệt được virus, sâu, trojan và tác hại.",
+            "en": "Tells viruses, worms and trojans apart and describes their harm."
+          },
+          {
+            "vi": "Dùng được Windows Defender để quét máy, quét thư mục.",
+            "en": "Uses Windows Defender to scan the computer and a folder."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: scam, malware, virus, worm, trojan, password.",
+            "en": "Uses the key words correctly: scam, malware, virus, worm, trojan, password."
+          },
+          {
+            "vi": "Nói được câu khuyên bảo với should / shouldn't và câu “I would …”.",
+            "en": "Gives advice with should / shouldn't and says “I would …” sentences."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết một lời khuyên bằng tiếng Anh để giữ an toàn tài khoản.",
+            "en": "Write one English piece of advice to keep an account safe."
+          },
+          {
+            "vi": "Nêu một điểm khác nhau giữa virus và sâu máy tính.",
+            "en": "Give one difference between a virus and a worm."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ bí mật",
+          "en": "Warm-up: objectives, key words, secret crossword"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; the outline."
+        },
+        "sanPham": {
+          "vi": "HS đọc đúng từ; giải được từ khoá.",
+          "en": "Ss read the words and find the keyword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu (slide 1–2), đọc mẫu từ (slide 3), ô chữ (slide 4).",
+            "en": "T introduces the objectives (slides 1–2), models the words (slide 3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nhắc lại từ; các đội giải ô chữ.",
+            "en": "Ss repeat the words; teams solve the crossword.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đoán từ khoá báo đáp án.",
+            "en": "The team that guesses the keyword answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt, giới thiệu nội dung (slide 5).",
+            "en": "T sums up and shows the outline (slide 5).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: nguy cơ trên mạng và cách phòng tránh",
+          "en": "New knowledge 1: online risks and staying safe"
+        },
+        "slide": [
+          6,
+          12
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nhận biết nguy cơ; biết cách phòng tránh; tạo mật khẩu mạnh.",
+          "en": "Recognise risks; know how to stay safe; make strong passwords."
+        },
+        "noiDung": {
+          "vi": "Năm nguy cơ; cách phòng tránh; Hoạt động 1; câu hỏi lộ mật khẩu, lừa đảo; tình huống; ô Python kiểm tra mật khẩu; câu hỏi nhanh 1.",
+          "en": "Five risks; staying safe; Activity 1; questions on leaked passwords and scams; situations; the password-check Python cell; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Cách xử lí các tình huống; mật khẩu mạnh (không dùng mật khẩu thật).",
+          "en": "Ways to handle the situations; a strong sample password (not a real one)."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 6–7, giao Hoạt động 1 (slide 8), câu hỏi (slide 9), tình huống (slide 10).",
+            "en": "T presents slides 6–7 and sets Activity 1 (slide 8), the questions (slide 9) and the situations (slide 10).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm xử lí tình huống; HS thử mật khẩu mẫu ở ô Python (slide 11).",
+            "en": "Groups handle the situations; Ss test sample passwords in the Python cell (slide 11).",
+            "noi": [
+              [
+                "Never type your real password here.",
+                "Không bao giờ gõ mật khẩu thật vào đây."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm trả lời “I would …”; làm câu hỏi nhanh 1 (slide 12).",
+            "en": "Groups answer “I would …” and do Quick check 1 (slide 12).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt nguyên tắc an toàn và báo người lớn tin cậy.",
+            "en": "T sums up the safety rules and stresses telling a trusted adult.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: phần mềm độc hại",
+          "en": "New knowledge 2: malware"
+        },
+        "slide": [
+          13,
+          19
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Phân biệt virus, sâu, trojan; nêu tác hại và cách phòng chống.",
+          "en": "Tell viruses, worms and trojans apart; describe harm and protection."
+        },
+        "noiDung": {
+          "vi": "Cách hoạt động của virus, sâu, trojan; tác hại; phòng chống; bảng tổng hợp; Hoạt động 2; câu hỏi nhanh 2.",
+          "en": "How viruses, worms and trojans work; harm; protection; the summary table; Activity 2; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Bảng so sánh ba loại phần mềm độc hại.",
+          "en": "A table comparing three kinds of malware."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 14–17, giao Hoạt động 2 (slide 18).",
+            "en": "T presents slides 14–17 and sets Activity 2 (slide 18).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS lập bảng so sánh theo cặp.",
+            "en": "Ss build the comparison table in pairs.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Cặp trình bày; cả lớp làm câu hỏi nhanh 2 (slide 19).",
+            "en": "Pairs present; the class does Quick check 2 (slide 19).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt đặc điểm và cách phòng chống.",
+            "en": "T sums up the features and protection.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: quét virus bằng Windows Defender",
+          "en": "Practice: scanning with Windows Defender"
+        },
+        "slide": [
+          20,
+          25
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Mở Windows Security, quét nhanh, quét tuỳ chọn, quét thư mục.",
+          "en": "Open Windows Security and run quick, custom and folder scans."
+        },
+        "noiDung": {
+          "vi": "Windows Defender; mở Windows Security; Virus & threat protection; tuỳ chọn quét; thực hành; câu hỏi nhanh 3.",
+          "en": "Windows Defender; opening Windows Security; Virus & threat protection; scan options; hands-on practice; Quick check 3."
+        },
+        "sanPham": {
+          "vi": "Máy được quét; HS ghi kết quả quét.",
+          "en": "Computers scanned; Ss note the scan results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu (slide 20–23), giao thực hành (slide 24).",
+            "en": "T demonstrates (slides 20–23) and sets the practice (slide 24).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thực hành trên máy theo lệnh tiếng Anh.",
+            "en": "Ss practise on the computers following English instructions.",
+            "noi": [
+              [
+                "Right-click the folder and choose Scan.",
+                "Nhấp phải thư mục và chọn Scan."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS báo kết quả “No threats found” hoặc số mối đe doạ; làm câu hỏi nhanh 3 (slide 25).",
+            "en": "Ss report “No threats found” or the number of threats and do Quick check 3 (slide 25).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhắc cập nhật phần mềm diệt virus thường xuyên.",
+            "en": "T reminds Ss to keep antivirus software updated.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          26,
+          32
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Nhận biết deepfake; vận dụng hiểu tấn công từ chối dịch vụ, sâu máy tính; củng cố.",
+          "en": "Recognise deepfakes; understand DoS attacks and worms; consolidate."
+        },
+        "noiDung": {
+          "vi": "AI và lừa đảo deepfake; bài tập SGK; vận dụng DoS, sâu; Ghép thẻ, Hộp quà, Đúng/Sai.",
+          "en": "AI and deepfake scams; textbook exercises; DoS and worms; matching, mystery boxes, true/false."
+        },
+        "sanPham": {
+          "vi": "Lời giải bài tập; kết quả trò chơi.",
+          "en": "Exercise solutions; game results."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu deepfake (slide 26), giao bài tập, vận dụng (slide 27–29), trò chơi (slide 30–32).",
+            "en": "T presents deepfakes (slide 26), sets the exercises and applications (slides 27–29) and the games (slides 30–32).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm bài rồi chơi theo đội.",
+            "en": "Ss solve, then play in teams.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày; đội trả lời.",
+            "en": "Ss present; teams answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: khi có cuộc gọi lạ đòi tiền gấp, cúp máy và gọi lại người thân bằng số quen.",
+            "en": "T concludes: if a strange call asks for money urgently, hang up and call the family member back on a known number.",
+            "noi": [
+              [
+                "Hang up and call back on a number you know.",
+                "Cúp máy và gọi lại bằng số em biết."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Tổng kết và giao nhiệm vụ về nhà",
+          "en": "Summary and homework"
+        },
+        "slide": [
+          33,
+          34
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Hệ thống ý chính; phiếu ra lớp.",
+          "en": "Review the key points; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghi nhớ; phiếu ra lớp; Worksheet 9; chuẩn bị Bài 10.",
+          "en": "Key points; exit ticket; Worksheet 9; preparing Lesson 10."
+        },
+        "sanPham": {
+          "vi": "Phiếu ra lớp; nhiệm vụ về nhà.",
+          "en": "Exit tickets; homework."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu tóm tắt và phiếu ra lớp (slide 33).",
+            "en": "T shows the summary and exit ticket (slide 33).",
+            "noi": [
+              [
+                "Let's sum up today's lesson.",
+                "Cùng tổng kết bài hôm nay."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm phiếu ra lớp.",
+            "en": "Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Hai HS đọc câu trả lời.",
+            "en": "Two Ss read their answers.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 9, dặn chuẩn bị Bài 10 (slide 34).",
+            "en": "T comments, sets Worksheet 9 and asks Ss to prepare Lesson 10 (slide 34).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);
