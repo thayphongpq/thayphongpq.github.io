@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cong-cu/
+
+Sitemap: https://thayphongpq.github.io/sitemap.xml

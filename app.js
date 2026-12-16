@@ -1640,3 +1640,6 @@
   hienThi();
   demLuotTruyCap();
 })();
+
+// Cho trang dùng được khi mạng yếu/mất mạng (xem sw.js)
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js", { scope: "./" }).catch(function () {});

@@ -309,7 +309,7 @@
   });
   thanh.appendChild(oDs);
   var nhomNg = tao("span", "nhom-nut");
-  var nutNg = { vi: nut("VI", "Tiếng Việt (phím V)"), en: nut("EN", "English (phím E)"), song: nut("EN+VI", "Song ngữ: tiếng Anh ở trên, tiếng Việt giải nghĩa ở dưới (phím B)") };
+  var nutNg = { vi: nut("VI", "Tiếng Việt (phím V)"), en: nut("EN", "English (phím E)"), song: nut("EN+VI", "Song ngữ: tiếng Anh ở trên, tiếng Việt giải nghĩa ở dưới (phím B)"), che: nut("EN 🙈", "Che tiếng Việt: học sinh đọc tiếng Anh trước, bấm vào dòng mờ để hiện nghĩa (phím H) · Hide Vietnamese until clicked") };
   Object.keys(nutNg).forEach(function (k) { nhomNg.appendChild(nutNg[k]); nutNg[k].addEventListener("click", function () { datNgu(k); }); });
   thanh.appendChild(nhomNg);
   var nutDoc = nut("🔊 Đọc slide", "Máy đọc slide bằng tiếng Anh (phím S)");
@@ -585,14 +585,22 @@
   }
   function datNgu(k, khongGui) {
     ngu = k;
-    body.classList.remove("ng-vi", "ng-en", "ng-song");
-    body.classList.add("ng-" + k);
+    body.classList.remove("ng-vi", "ng-en", "ng-song", "ng-che");
+    if (k === "che") body.classList.add("ng-song", "ng-che"); else body.classList.add("ng-" + k);
     Object.keys(nutNg).forEach(function (x) { nutNg[x].classList.toggle("bat", x === k); });
     document.documentElement.lang = k === "vi" ? "vi" : "en";
     luu("ngu", k);
     if (dk) requestAnimationFrame(function () { if (dk) dk.vuaChu(); });
     if (!khongGui) gui();
   }
+  // Chế độ che tiếng Việt: bấm vào dòng tiếng Việt bị làm mờ thì hiện nghĩa (không chuyển slide).
+  document.addEventListener("click", function (e) {
+    if (!body.classList.contains("ng-che")) return;
+    var v = e.target.closest && e.target.closest(".slide .cap > .vi, .ppt-dv.co-dich > .goc, .cau-chieu .vi");
+    if (!v) return;
+    e.stopPropagation(); e.preventDefault();
+    v.classList.toggle("lo-vi");
+  }, true);
   window.addEventListener("resize", function () { if (dk) dk.coGian(); });
   function docSlide() {
     var s = BG.slides[hienTai], ds = [];
@@ -682,6 +690,7 @@
     else if (/^[vV]$/.test(k)) datNgu("vi");
     else if (/^[eE]$/.test(k)) datNgu("en");
     else if (/^[bB]$/.test(k)) datNgu("song");
+    else if (/^[hH]$/.test(k)) datNgu("che");
     else if (/^[nN]$/.test(k)) batGiang(!body.classList.contains("mo-giang"));
     else if (/^[sS]$/.test(k)) docSlide();
     else if (/^[tT]$/.test(k)) nutGio.click();
@@ -702,3 +711,6 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (dk) dk.vuaChu(); });
   }
 })();
+
+// Cho trang dùng được khi mạng yếu/mất mạng (xem sw.js)
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(function () {});

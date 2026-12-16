@@ -338,3 +338,8 @@ body.may-chieu .slide { max-width: none; min-height: 100vh; border-radius: 0; bo
 .tn-ghi { font-size: .66em; color: var(--mo); margin-top: .2em; }
 .thi-nghiem iframe { display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 60vh; border: 0; border-radius: 8px; margin-top: .5em; background: #000; }
 .tn-mo-phong iframe { background: #fff; aspect-ratio: 4 / 3; }
+
+/* Che tiếng Việt (phím H): tiếng Việt bị làm mờ, bấm vào để hiện */
+body.ng-che .slide .cap > .vi, body.ng-che .ppt-dv.co-dich > .goc, body.ng-che .cau-chieu .vi { filter: blur(.32em); cursor: pointer; user-select: none; transition: filter .2s; }
+body.ng-che .slide .cap > .vi.lo-vi, body.ng-che .ppt-dv.co-dich > .goc.lo-vi, body.ng-che .cau-chieu .vi.lo-vi { filter: none; user-select: auto; }
+@media print { body.ng-che .vi, body.ng-che .goc { filter: none !important; } }
