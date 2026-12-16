@@ -441,3 +441,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["How can we style only one paragraph and not the others?", "Làm sao định kiểu chỉ một đoạn mà không ảnh hưởng đoạn khác?", "Use a class or an id (dùng class hoặc id)."]]}, "7": {"g": [["A block element starts on a new line and takes the full width; an inline element stays in the line.", "Phần tử khối bắt đầu dòng mới và chiếm hết chiều rộng; phần tử nội tuyến nằm trong dòng."]], "t": [["block", "/blɒk/", "khối"], ["inline", "/ˈɪnlaɪn/", "nội tuyến"]]}, "8": {"t": [["display", "/dɪˈspleɪ/", "hiển thị"], ["hide", "/haɪd/", "ẩn"]], "q": [["What does display: none do?", "display: none làm gì?", "It hides the element (ẩn phần tử)."]]}, "9": {"g": [["Padding is inside the border; margin is outside the border.", "Padding ở trong viền; margin ở ngoài viền."]], "t": [["padding", "/ˈpædɪŋ/", "vùng đệm"], ["margin", "/ˈmɑːdʒɪn/", "lề"]], "m": "Ví dụ: bức tranh (nội dung), khoảng trắng quanh tranh (padding), khung (border), khoảng cách đến tranh khác (margin)."}, "10": {"q": [["What does padding: 10px 20px mean?", "padding: 10px 20px nghĩa là gì?", "10px top and bottom, 20px left and right (trên dưới 10, trái phải 20)."]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"m": "Cho HS đổi từng giá trị padding, margin và quan sát thay đổi trên trình duyệt."}, "13": {"q": [["A box is 200px wide with 10px padding and 2px border. How wide is it in total?", "Hộp rộng 200px, padding 10px, viền 2px. Tổng chiều rộng?", "200 + 2×10 + 2×2 = 224px"]]}, "14": {"g": [["A class starts with a dot and can be used many times; an id starts with a hash and is used once.", "class bắt đầu bằng dấu chấm, dùng nhiều lần; id bắt đầu bằng #, dùng một lần."]], "t": [["class", "/klɑːs/", "lớp"], ["attribute selector", "/ˈætrɪbjuːt sɪˈlektə/", "bộ chọn thuộc tính"]]}, "15": {"l": [["Fill in all 16 colours and check them in the browser.", "Điền đủ 16 màu và kiểm tra trên trình duyệt."]]}, "16": {"q": [["Why doesn't class=\".test\" work?", "Vì sao class=\".test\" không có tác dụng?", "Do not write the dot in HTML: class=\"test\"."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What is the difference between padding and margin?", "Padding và margin khác nhau thế nào?", "Padding is inside the border; margin is outside."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

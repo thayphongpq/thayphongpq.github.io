@@ -467,3 +467,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["With SQL, do you tell the computer how to find data or what data you want?", "Với SQL, em bảo máy cách tìm hay dữ liệu cần lấy?", "What data you want (dữ liệu cần lấy)."]], "t": [["query", "/ˈkwɪəri/", "truy vấn"]]}, "7": {"g": [["SQL has three parts: defining, updating and retrieving data.", "SQL có ba phần: định nghĩa, cập nhật và truy xuất dữ liệu."]], "t": [["SQL", "/ˌes kjuː ˈel/", "ngôn ngữ truy vấn có cấu trúc"]]}, "8": {"t": [["CREATE", "/kriˈeɪt/", "tạo"], ["ALTER", "/ˈɔːltə/", "sửa cấu trúc"]], "q": [["Which statement adds a new column to a table?", "Câu lệnh nào thêm cột mới vào bảng?", "ALTER TABLE … ADD …"]]}, "9": {"l": [["Run the program and read the result aloud.", "Chạy chương trình và đọc to kết quả."]], "m": "SQLite có sẵn trong Python, không cần cài; HS có thể sửa câu truy vấn và chạy lại."}, "10": {"g": [["SELECT chooses fields, FROM chooses tables, WHERE gives the condition.", "SELECT chọn trường, FROM chọn bảng, WHERE nêu điều kiện."]], "t": [["clause", "/klɔːz/", "mệnh đề"], ["condition", "/kənˈdɪʃn/", "điều kiện"]], "q": [["How do you sort the result by title?", "Sắp xếp kết quả theo tên bài hát thế nào?", "ORDER BY title"]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["INNER JOIN combines rows from two tables where the keys match.", "INNER JOIN ghép các hàng của hai bảng có khoá khớp nhau."]], "t": [["join", "/dʒɔɪn/", "kết nối"]]}, "13": {"q": [["Why is the repeated INSERT refused?", "Vì sao lệnh INSERT lặp bị từ chối?", "The primary key value already exists (trùng khoá chính)."]]}, "14": {"t": [["grant", "/ɡrɑːnt/", "cấp quyền"], ["revoke", "/rɪˈvəʊk/", "thu hồi quyền"]]}, "15": {"l": [["Write the CREATE TABLE statement in your notebook first.", "Viết câu CREATE TABLE vào vở trước."]]}, "16": {"g": [["AI can write SQL, but you must read it before running it.", "AI viết được SQL, nhưng em phải đọc kĩ trước khi chạy."]], "q": [["Why is a DELETE written by AI dangerous?", "Vì sao lệnh DELETE do AI viết có thể nguy hiểm?", "A wrong WHERE can delete too much data (WHERE sai có thể xoá nhầm nhiều)."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["Which clause gives the condition in a query?", "Mệnh đề nào nêu điều kiện trong truy vấn?", "WHERE"]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

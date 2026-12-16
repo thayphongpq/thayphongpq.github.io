@@ -456,3 +456,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Do the three rules give the same colour?", "Ba quy tắc có cho cùng một màu không?", "Yes, all are purple (có, đều màu tím)."]]}, "7": {"g": [["Each colour mixes red, green and blue, each from 0 to 255.", "Mỗi màu pha đỏ, lục, lam, mỗi phần từ 0 đến 255."]], "q": [["What colour is rgb(255, 255, 0)?", "rgb(255, 255, 0) là màu gì?", "Yellow (vàng)."]], "t": [["mix", "/mɪks/", "pha trộn"]], "m": "Liên hệ bài ánh sáng Vật lí: trộn ánh sáng đỏ và lục cho vàng."}, "8": {"t": [["hue", "/hjuː/", "sắc độ"], ["saturation", "/ˌsætʃəˈreɪʃn/", "độ bão hoà"], ["lightness", "/ˈlaɪtnəs/", "độ sáng"]], "q": [["Which hue angle is blue?", "Góc sắc độ nào là màu lam?", "240"]]}, "9": {"g": [["The border property sets width, style and colour together.", "Thuộc tính border đặt độ dày, kiểu và màu cùng lúc."]], "t": [["background", "/ˈbækɡraʊnd/", "nền"], ["border", "/ˈbɔːdə/", "đường viền"]]}, "10": {"m": "Cho HS nhập màu áo đồng phục trường dưới dạng rgb để đổi sang hex."}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["E space F picks every F inside E; E greater than F picks only direct children.", "E F chọn mọi F nằm trong E; E > F chỉ chọn con trực tiếp."]], "t": [["descendant", "/dɪˈsendənt/", "phần tử hậu duệ"], ["sibling", "/ˈsɪblɪŋ/", "phần tử anh em"]]}, "13": {"m": "Cho HS dự đoán phần tử được chọn trên cây trước khi chạy chương trình."}, "14": {"q": [["Which strong elements are now selected?", "Những phần tử strong nào được chọn?", "Only those that come after an em with the same parent (sau em, cùng cha)."]]}, "15": {"l": [["Style the page step by step and check after each rule.", "Định kiểu trang từng bước, kiểm tra sau mỗi quy tắc."]]}, "16": {"q": [["What is wrong with color: ff0000;?", "color: ff0000; sai ở đâu?", "Missing # before the hex code (thiếu dấu #)."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["How do you write pure red in hex?", "Màu đỏ thuần viết dạng hex thế nào?", "#ff0000"]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

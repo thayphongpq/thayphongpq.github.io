@@ -480,3 +480,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["What could happen if anyone could change a bank's database?", "Điều gì xảy ra nếu ai cũng sửa được CSDL ngân hàng?", "Money and data could be stolen or changed (mất tiền, sai dữ liệu)."]]}, "7": {"q": [["Which users can add songs, and which can only listen?", "Người dùng nào được thêm bài hát, ai chỉ được nghe?", "Admins add songs; listeners only read (quản trị thêm, người nghe chỉ đọc)."]], "t": [["access right", "/ˈækses raɪt/", "quyền truy cập"]]}, "8": {"g": [["Authentication checks who you are, usually with a user name and password.", "Xác thực kiểm tra em là ai, thường bằng tên người dùng và mật khẩu."]], "t": [["authentication", "/ɔːˌθentɪˈkeɪʃn/", "xác thực"], ["account", "/əˈkaʊnt/", "tài khoản"]]}, "9": {"m": "Chỉ dùng tài khoản và mật khẩu giả trong chương trình; nhắc HS không gõ mật khẩu thật."}, "10": {"g": [["Users must keep their passwords secret and log out on shared computers.", "Người dùng phải giữ bí mật mật khẩu và đăng xuất trên máy dùng chung."]], "t": [["log out", "/lɒɡ aʊt/", "đăng xuất"]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["Data safety means data is not lost or wrong when there are problems like fire or power cuts.", "An toàn dữ liệu là dữ liệu không mất, không sai khi có sự cố như cháy, mất điện."]], "t": [["incident", "/ˈɪnsɪdənt/", "sự cố"]]}, "13": {"t": [["backup", "/ˈbækʌp/", "bản sao lưu"], ["restore", "/rɪˈstɔː/", "khôi phục"]], "q": [["After the data is deleted, how do we get it back?", "Sau khi dữ liệu bị xoá, làm sao lấy lại?", "Restore it from the backup (khôi phục từ bản sao lưu)."]]}, "14": {"q": [["Why keep a backup in a different place?", "Vì sao giữ bản sao lưu ở nơi khác?", "So one fire or theft does not destroy both copies (tránh mất cả hai)."]]}, "15": {"l": [["Work in groups and fill in the table of rights.", "Làm nhóm và điền bảng phân quyền."]]}, "16": {"g": [["AI can spot unusual logins, but attackers can also use AI.", "AI phát hiện đăng nhập bất thường, nhưng kẻ tấn công cũng dùng AI."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What is the difference between security and safety of data?", "Bảo mật và an toàn dữ liệu khác nhau thế nào?", "Security stops access that is not allowed; safety stops data being lost or wrong."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();
