@@ -1,0 +1,152 @@
+{
+  "ten": {
+    "vi": "Tiêu đề bài",
+    "en": "Title"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Từ vựng của bài\n\n- data; Phát âm: /ˈdeɪtə/; Nghĩa: dữ liệu\n- information; Phát âm: /ˌɪnfəˈmeɪʃn/; Nghĩa: thông tin\n- process; Phát âm: /ˈprəʊses/; Nghĩa: xử lí\n- bit; Phát âm: /bɪt/; Nghĩa: bit (đơn vị nhỏ nhất)\n- byte; Phát âm: /baɪt/; Nghĩa: byte (8 bit)\n- kilobyte (KB); Phát âm: /ˈkɪləbaɪt/; Nghĩa: kilobyte\n- storage; Phát âm: /ˈstɔːrɪdʒ/; Nghĩa: lưu trữ\n- digital device; Phát âm: /ˈdɪdʒɪtl dɪˈvaɪs/; Nghĩa: thiết bị số\n- transmit; Phát âm: /trænzˈmɪt/; Nghĩa: truyền\n\n## Thử ngay: thiếu dữ liệu thì thông tin sai\n\nMáy tính xử lí dữ liệu (các con số) để cho ta thông tin (trời mát hay nóng). Chạy ô trái (đủ 4 số liệu) và ô phải (thiếu số liệu sáng và tối).\n\n```python\nnhiet_do = [24, 32, 28, 22]   # sáng, trưa, chiều, tối\ntb = sum(nhiet_do) / len(nhiet_do)\nprint(\"Trung bình:\", tb, \"độ C\")\nif tb >= 30:\n    print(\"Nóng\")\nelse:\n    print(\"Mát mẻ\")\n```\n\n```python\nnhiet_do = [32, 28]   # chỉ có trưa, chiều\ntb = sum(nhiet_do) / len(nhiet_do)\nprint(\"Trung bình:\", tb, \"độ C\")\nif tb >= 30:\n    print(\"Nóng\")\nelse:\n    print(\"Mát mẻ\")\n```\n\n> Thông tin có tính toàn vẹn: dữ liệu không đầy đủ có thể làm thông tin sai lệch.\n\n## Kiểm tra nhanh 1: thông tin và dữ liệu\n\n**Câu hỏi:** Trong tin học, dữ liệu là gì?\nA. Hiểu biết của con người về sự vật\nB. Thông tin đã được đưa vào máy tính để máy tính nhận biết và xử lí được\nC. Chỉ là các con số\nD. Chỉ là các tệp văn bản\n\n**Gợi ý đáp án:** B. Thông tin đã được đưa vào máy tính để máy tính nhận biết và xử lí được Đúng như khung ghi nhớ SGK tr. 7. Dữ liệu có thể là văn bản, số, hình ảnh, âm thanh…\n\n**Câu hỏi:** Dữ liệu “39°C” trong bệnh án mang thông tin gì?\nA. Trời rất nóng\nB. Sốt cao\nC. Nhiệt độ phòng\nD. Không mang thông tin gì\n\n**Gợi ý đáp án:** B. Sốt cao Cùng dữ liệu 39°C: trong bản tin thời tiết là “trời rất nóng”, trong bệnh án là “sốt cao”.\n\n## Thử ngay: đổi chữ thành dãy bit\n\nGõ một từ (không dấu, ví dụ tên em) vào ô “Dữ liệu vào” rồi bấm Chạy: máy in mã và dãy 8 bit của từng chữ.\n\n```python\ntu = input(\"Nhập một từ: \")\nfor c in tu:\n    print(c, ord(c), format(ord(c), \"08b\"))\nprint(\"Số byte:\", len(tu), \"=\", len(tu) * 8, \"bit\")\n```\n\n> Trong máy tính, mọi dữ liệu (chữ, số, hình, âm thanh) đều được lưu bằng dãy bit 0 và 1. 1 byte = 8 bit.\n\n## Thử ngay: máy tính đổi đơn vị giúp em\n\nÔ trái: kiểm tra lại đáp án Câu hỏi 2. Ô phải: nhập số MB, máy đổi ra KB, B và bit.\n\n```python\nprint(\"3 MB =\", 3 * 1024, \"KB\")\nprint(\"2 GB =\", 2 * 1024 * 1024, \"KB\")\nprint(\"2048 B =\", 2048 / 1024, \"KB\")\n```\n\n```python\nmb = float(input(\"Nhập số MB: \"))\nkb = mb * 1024\nb = kb * 1024\nprint(mb, \"MB =\", kb, \"KB\")\nprint(mb, \"MB =\", b, \"B\")\nprint(mb, \"MB =\", b * 8, \"bit\")\n```\n\n## Kiểm tra nhanh 2: đơn vị lưu trữ\n\n**Câu hỏi:** 1 GB bằng bao nhiêu MB?\nA. 1000\nB. 1024\nC. 8\nD. 1024 × 1024\n\n**Gợi ý đáp án:** B. 1024 Các đơn vị hơn kém nhau 2^10 = 1024 lần: 1 GB = 1024 MB.\n\n**Câu hỏi:** 4096 KB bằng bao nhiêu MB?\nA. 2\nB. 4\nC. 40\nD. 4 194 304\n\n**Gợi ý đáp án:** B. 4 Đổi từ đơn vị nhỏ sang lớn thì chia: 4096 : 1024 = 4 MB.\n\n## Kiểm tra nhanh 3: thiết bị số\n\n**Câu hỏi:** Thiết bị nào KHÔNG phải thiết bị số?\nA. Thẻ nhớ\nB. Đồng hồ cơ\nC. Bộ thu phát wifi\nD. Máy tính xách tay\n\n**Gợi ý đáp án:** B. Đồng hồ cơ Đồng hồ cơ chạy bằng bánh răng, không dùng dữ liệu số.\n\n**Câu hỏi:** Ưu điểm nào KHÔNG phải của thiết bị số?\nA. Xử lí thông tin nhanh, chính xác\nB. Lưu trữ dung lượng lớn, giá rẻ\nC. Tự nhận thức và hiểu thông tin thay con người\nD. Truyền tin với tốc độ rất lớn\n\n**Gợi ý đáp án:** C. Tự nhận thức và hiểu thông tin thay con người Máy tính không tự nhận thức được, chỉ là công cụ hỗ trợ con người (SGK tr. 6).\n\n## Thử ngay: thẻ nhớ chứa được bao nhiêu?\n\nÔ trái: Câu hỏi 2 (số hóa 2000 cuốn sách). Ô phải: Luyện tập 2 – thẻ 16 GB chứa được bao nhiêu ảnh? Sửa danh sách cỡ ảnh (KB) rồi chạy lại.\n\n```python\nmb = 2000 * 50\ngb = mb / 1024\nprint(\"Cần\", mb, \"MB =\", round(gb, 2), \"GB\")\nprint(\"Thẻ 256 GB đủ chứa:\", gb <= 256)\n```\n\n```python\nanh = [438, 585, 418, 741]   # cỡ ảnh (KB)\ntb = sum(anh) / len(anh)\nthe_nho = 16 * 1024 * 1024   # 16 GB đổi ra KB\nprint(\"Cỡ trung bình:\", tb, \"KB\")\nprint(\"Chứa được:\", int(the_nho // tb), \"ảnh\")\n```\n\n## AI cũng là xử lí thông tin – dùng AI đúng cách\n\nTrợ lí AI (chatbot) cũng làm theo 3 bước: tiếp nhận dữ liệu (câu hỏi), xử lí, đưa ra kết quả. Ví dụ câu hỏi (prompt):\n\n```\nI am a Grade 10 student.\nHow many KB are there in 2 GB?\nShow each step of the conversion.\n```\n\n- Câu hỏi càng đủ dữ liệu (lớp mấy, đổi từ đâu sang đâu, cần giải thích từng bước) thì câu trả lời càng đúng ý – giống tính toàn vẹn của thông tin.\n- Luôn tự kiểm tra lại kết quả (ví dụ bằng ô Python ở trên): AI có thể sai, ví dụ dùng 1000 thay cho 1024.\n- Không đưa thông tin cá nhân (số căn cước, mật khẩu, địa chỉ) vào câu hỏi gửi AI.\n\n## Ôn tập: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Ôn tập: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Trong tin học, dữ liệu là thông tin đã được đưa vào máy tính để máy tính nhận biết và xử lí được. Thông tin là ý nghĩa của dữ liệu.\n> Thông tin và dữ liệu độc lập tương đối; thông tin có tính toàn vẹn – thiếu dữ liệu có thể làm thông tin sai lệch.\n> 1 byte = 8 bit; các đơn vị KB, MB, GB, TB… hơn kém nhau 2^10 = 1024 lần.\n> Thiết bị số: xử lí nhanh, chính xác, làm việc liên tục; lưu trữ lớn, giá rẻ, tìm kiếm nhanh; truyền tin rất nhanh; tự động hóa nhiều việc.\n\n**Câu hỏi:** Phiếu ra về: 5 MB bằng bao nhiêu KB?\nA. 5000\nB. 5120\nC. 40\nD. 5 242 880\n\n**Gợi ý đáp án:** B. 5120 5 × 1024 = 5120 KB.\n\nVề nhà: làm Vận dụng 2 (tìm hiểu máy ảnh số) và đọc trước Bài 2: Vai trò của thiết bị thông minh và tin học đối với xã hội.",
+    "en": "## Key words of the lesson\n\n- data; Pronunciation: /ˈdeɪtə/; Meaning: dữ liệu\n- information; Pronunciation: /ˌɪnfəˈmeɪʃn/; Meaning: thông tin\n- process; Pronunciation: /ˈprəʊses/; Meaning: xử lí\n- bit; Pronunciation: /bɪt/; Meaning: bit (đơn vị nhỏ nhất)\n- byte; Pronunciation: /baɪt/; Meaning: byte (8 bit)\n- kilobyte (KB); Pronunciation: /ˈkɪləbaɪt/; Meaning: kilobyte\n- storage; Pronunciation: /ˈstɔːrɪdʒ/; Meaning: lưu trữ\n- digital device; Pronunciation: /ˈdɪdʒɪtl dɪˈvaɪs/; Meaning: thiết bị số\n- transmit; Pronunciation: /trænzˈmɪt/; Meaning: truyền\n\n## Try it: missing data gives wrong information\n\nThe computer processes data (numbers) to give us information (cool or hot). Run the left cell (all 4 values) and the right cell (morning and evening are missing).\n\n```python\nnhiet_do = [24, 32, 28, 22]   # sáng, trưa, chiều, tối\ntb = sum(nhiet_do) / len(nhiet_do)\nprint(\"Trung bình:\", tb, \"độ C\")\nif tb >= 30:\n    print(\"Nóng\")\nelse:\n    print(\"Mát mẻ\")\n```\n\n```python\nnhiet_do = [32, 28]   # chỉ có trưa, chiều\ntb = sum(nhiet_do) / len(nhiet_do)\nprint(\"Trung bình:\", tb, \"độ C\")\nif tb >= 30:\n    print(\"Nóng\")\nelse:\n    print(\"Mát mẻ\")\n```\n\n> Information has integrity: incomplete data can make information wrong.\n\n## Quick check 1: information and data\n\n**Question:** In computing, what is data?\nA. Human understanding of things\nB. Information put into a computer so that the computer can recognise and process it\nC. Only numbers\nD. Only text files\n\n**Gợi ý đáp án:** B. Information put into a computer so that the computer can recognise and process it As in the textbook (page 7). Data can be text, numbers, images, sound…\n\n**Question:** What information does “39°C” carry in a medical record?\nA. It is very hot\nB. A high fever\nC. Room temperature\nD. No information\n\n**Gợi ý đáp án:** B. A high fever The same data 39°C: “very hot” in a weather report, “a high fever” in a medical record.\n\n## Try it: turn letters into bits\n\nType a word (without Vietnamese marks, e.g. your name) in the input box and click Run: the computer prints the code and the 8 bits of each letter.\n\n```python\ntu = input(\"Nhập một từ: \")\nfor c in tu:\n    print(c, ord(c), format(ord(c), \"08b\"))\nprint(\"Số byte:\", len(tu), \"=\", len(tu) * 8, \"bit\")\n```\n\n> In a computer, all data (text, numbers, images, sound) is stored as sequences of bits 0 and 1. 1 byte = 8 bits.\n\n## Try it: let the computer convert units\n\nLeft cell: check the answers to Question 2. Right cell: enter a number of MB; the computer converts it to KB, B and bits.\n\n```python\nprint(\"3 MB =\", 3 * 1024, \"KB\")\nprint(\"2 GB =\", 2 * 1024 * 1024, \"KB\")\nprint(\"2048 B =\", 2048 / 1024, \"KB\")\n```\n\n```python\nmb = float(input(\"Nhập số MB: \"))\nkb = mb * 1024\nb = kb * 1024\nprint(mb, \"MB =\", kb, \"KB\")\nprint(mb, \"MB =\", b, \"B\")\nprint(mb, \"MB =\", b * 8, \"bit\")\n```\n\n## Quick check 2: storage units\n\n**Question:** How many MB are there in 1 GB?\nA. 1000\nB. 1024\nC. 8\nD. 1024 × 1024\n\n**Gợi ý đáp án:** B. 1024 The units differ by 2^10 = 1024: 1 GB = 1024 MB.\n\n**Question:** How many MB is 4096 KB?\nA. 2\nB. 4\nC. 40\nD. 4 194 304\n\n**Gợi ý đáp án:** B. 4 From a small unit to a big unit, divide: 4096 ÷ 1024 = 4 MB.\n\n## Quick check 3: digital devices\n\n**Question:** Which one is NOT a digital device?\nA. A memory card\nB. A mechanical watch\nC. A Wi-Fi router\nD. A laptop\n\n**Gợi ý đáp án:** B. A mechanical watch A mechanical watch uses gears; it does not use digital data.\n\n**Question:** Which is NOT an advantage of digital devices?\nA. Fast and accurate processing\nB. Large storage at a low price\nC. It understands information by itself instead of people\nD. Very fast data transmission\n\n**Gợi ý đáp án:** C. It understands information by itself instead of people A computer cannot understand by itself; it is only a tool that helps people (textbook, page 6).\n\n## Try it: how much can a memory card hold?\n\nLeft cell: Question 2 (digitising 2000 books). Right cell: Exercise 2 – how many photos can a 16 GB card hold? Change the list of photo sizes (KB) and run again.\n\n```python\nmb = 2000 * 50\ngb = mb / 1024\nprint(\"Cần\", mb, \"MB =\", round(gb, 2), \"GB\")\nprint(\"Thẻ 256 GB đủ chứa:\", gb <= 256)\n```\n\n```python\nanh = [438, 585, 418, 741]   # cỡ ảnh (KB)\ntb = sum(anh) / len(anh)\nthe_nho = 16 * 1024 * 1024   # 16 GB đổi ra KB\nprint(\"Cỡ trung bình:\", tb, \"KB\")\nprint(\"Chứa được:\", int(the_nho // tb), \"ảnh\")\n```\n\n## AI processes information too – use it wisely\n\nAn AI assistant (chatbot) also works in 3 steps: it receives data (your question), processes it and gives a result. Example prompt:\n\n```\nI am a Grade 10 student.\nHow many KB are there in 2 GB?\nShow each step of the conversion.\n```\n\n- The more complete your prompt is (your grade, which units, step-by-step), the better the answer – just like the integrity of information.\n- Always check the result yourself (e.g. with the Python cell above): AI can be wrong, e.g. it may use 1000 instead of 1024.\n- Never put personal information (ID number, passwords, address) in a prompt.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> In computing, data is information put into a computer so that it can be recognised and processed. Information is the meaning of data.\n> Information and data are relatively independent; information has integrity – missing data can make it wrong.\n> 1 byte = 8 bits; the units KB, MB, GB, TB… differ by 2^10 = 1024.\n> Digital devices: fast, accurate, non-stop processing; large, cheap storage and quick search; very fast transmission; many jobs done automatically.\n\n**Question:** Exit ticket: how many KB is 5 MB?\nA. 5000\nB. 5120\nC. 40\nD. 5 242 880\n\n**Gợi ý đáp án:** B. 5120 5 × 1024 = 5120 KB.\n\nHomework: do Application 2 (find out about digital cameras) and read Lesson 2: The role of smart devices and informatics in society."
+  },
+  "thuatNgu": [
+    {
+      "en": "data",
+      "ipa": "/ˈdeɪtə/",
+      "vi": "dữ liệu",
+      "ghiChu": ""
+    },
+    {
+      "en": "information",
+      "ipa": "/ˌɪnfəˈmeɪʃn/",
+      "vi": "thông tin",
+      "ghiChu": ""
+    },
+    {
+      "en": "process",
+      "ipa": "/ˈprəʊses/",
+      "vi": "xử lí",
+      "ghiChu": ""
+    },
+    {
+      "en": "bit",
+      "ipa": "/bɪt/",
+      "vi": "bit (đơn vị nhỏ nhất)",
+      "ghiChu": ""
+    },
+    {
+      "en": "byte",
+      "ipa": "/baɪt/",
+      "vi": "byte (8 bit)",
+      "ghiChu": ""
+    },
+    {
+      "en": "kilobyte (KB)",
+      "ipa": "/ˈkɪləbaɪt/",
+      "vi": "kilobyte",
+      "ghiChu": ""
+    },
+    {
+      "en": "storage",
+      "ipa": "/ˈstɔːrɪdʒ/",
+      "vi": "lưu trữ",
+      "ghiChu": ""
+    },
+    {
+      "en": "digital device",
+      "ipa": "/ˈdɪdʒɪtl dɪˈvaɪs/",
+      "vi": "thiết bị số",
+      "ghiChu": ""
+    },
+    {
+      "en": "transmit",
+      "ipa": "/trænzˈmɪt/",
+      "vi": "truyền",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "row",
+      "ipa": "/rəʊ/",
+      "vi": "hàng ngang",
+      "ghiChu": ""
+    },
+    {
+      "en": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội",
+      "ghiChu": ""
+    },
+    {
+      "en": "spell",
+      "ipa": "/spel/",
+      "vi": "đánh vần",
+      "ghiChu": ""
+    },
+    {
+      "en": "artificial intelligence (AI)",
+      "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "vi": "trí tuệ nhân tạo",
+      "ghiChu": ""
+    },
+    {
+      "en": "prompt",
+      "ipa": "/prɒmpt/",
+      "vi": "câu lệnh/câu hỏi gửi AI",
+      "ghiChu": ""
+    },
+    {
+      "en": "chatbot",
+      "ipa": "/ˈtʃætbɒt/",
+      "vi": "trợ lí trò chuyện",
+      "ghiChu": ""
+    },
+    {
+      "en": "personal information",
+      "ipa": "/ˈpɜːsənl ˌɪnfəˈmeɪʃn/",
+      "vi": "thông tin cá nhân",
+      "ghiChu": ""
+    },
+    {
+      "en": "box",
+      "ipa": "/bɒks/",
+      "vi": "hộp",
+      "ghiChu": ""
+    },
+    {
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "vi": "may mắn",
+      "ghiChu": ""
+    },
+    {
+      "en": "point",
+      "ipa": "/pɔɪnt/",
+      "vi": "điểm",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    },
+    {
+      "en": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "vi": "câu phát biểu",
+      "ghiChu": ""
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "ten": {
+    "vi": "Bài 29. Nhận biết lỗi chương trình",
+    "en": "Lesson 29. Recognising program errors"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Sau bài này em sẽ…\n\n1. Biết và phân biệt được một số loại lỗi chương trình.\n2. Biết được một vài lỗi ngoại lệ thường gặp trong Python.\n\nNăng lực: tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo. Phẩm chất: nghiêm túc, tập trung, tích cực, chủ động.\n\n## Từ vựng của bài\n\n- syntax error; Phát âm: /ˈsɪntæks ˈerə(r)/; Nghĩa: lỗi cú pháp\n- exception; Phát âm: /ɪkˈsepʃn/; Nghĩa: ngoại lệ (lỗi khi chạy)\n- logic error; Phát âm: /ˈlɒdʒɪk ˈerə(r)/; Nghĩa: lỗi logic\n- error message; Phát âm: /ˈerə(r) ˈmesɪdʒ/; Nghĩa: thông báo lỗi\n- ZeroDivisionError; Phát âm: /ˈzɪərəʊ dɪˈvɪʒn ˈerə(r)/; Nghĩa: lỗi chia cho 0\n- ValueError; Phát âm: /ˈvæljuː ˈerə(r)/; Nghĩa: lỗi giá trị\n- IndexError; Phát âm: /ˈɪndeks ˈerə(r)/; Nghĩa: lỗi chỉ số\n- TypeError; Phát âm: /taɪp ˈerə(r)/; Nghĩa: lỗi kiểu dữ liệu\n- test case; Phát âm: /test keɪs/; Nghĩa: bộ dữ liệu kiểm thử\n\n## Nếu chương trình có lỗi thì lỗi ở đâu?\n\nHình: bai-giang/tin10-bai29/dau-vao-xu-li-dau-ra.svg | Một chương trình hoàn chỉnh: nhận dữ liệu vào, xử lí, đưa ra kết quả đúng (như Hình 29.1 SGK).\n\nTheo em, nếu chương trình bị lỗi thì các lỗi này sẽ như thế nào và có thể ở đâu?\n\n## Trường hợp 1: viết sai cú pháp lệnh\n\nNgười lập trình viết sai cú pháp lệnh, chương trình lập tức dừng lại và thông báo lỗi cú pháp.\n\n```\n>>> while True print(\"Hello\")\n```\n\n```python\nprint(\"Bắt đầu\")\nwhile True print(\"Hello\")\n```\n\n## Trường hợp 2: người dùng nhập dữ liệu sai\n\nNgười dùng nhập dữ liệu sai, chương trình thông báo lỗi nhập dữ liệu không đúng khuôn dạng.\n\n```\n>>> n = int(input(\"Nhập số nguyên n: \"))\nNhập số nguyên n: 1.5\n```\n\n```python\nn = int(input(\"Nhập số nguyên n: \"))\nprint(\"Em đã nhập\", n)\n```\n\n## Trường hợp 3: chỉ số vượt quá giới hạn\n\nChương trình Array_b1.py thông báo lỗi chỉ số vượt quá giới hạn cho phép.\n\n```python\nA = [1, 3, 10, 0]\nfor i in range(5):\n    print(A[i], end=\" \")\n```\n\nA có 4 phần tử, chỉ số từ 0 đến 3; range(5) cho i từ 0 đến 4. Đến i = 4 thì A[4] không có.\n\n## Trường hợp 4: chạy bình thường nhưng kết quả sai\n\nChương trình thực hiện bình thường nhưng kết quả không đúng với yêu cầu của bài toán. Đây là lỗi lôgic bên trong chương trình.\n\n```python\n# Tính tổng của ba số nguyên dương đầu tiên\ns = 0\nfor i in range(3):\n    s = s + i\nprint(s)\n```\n\nMáy in 3, không báo lỗi gì. Lí do: range(3) cho 0, 1, 2 chứ không phải 1, 2, 3.\n\n## Nhờ AI giải thích lỗi lôgic – rồi tự kiểm chứng\n\n1. Gõ đoạn mã Trường hợp 4 vào IDE, chạy để thấy kết quả sai (3).\n2. Dán đoạn mã vào chatbot AI và hỏi: “Tại sao đoạn code này tính tổng 3 số nguyên dương đầu tiên lại ra 3 mà không phải 6?”\n3. So sánh lời giải thích của AI với SGK: có cùng nói về tính chất của hàm range() không?\n4. Tự sửa thành range(1, 4) hoặc range(4) rồi chạy lại: kết quả có bằng 6 không?\n\n```python\ns = 0\nfor i in range(1, 4):\n    s = s + i\nprint(s)\n```\n\n> Không nhập thông tin cá nhân (họ tên, lớp, trường) vào AI. Con người làm chủ việc gỡ lỗi: hiểu vì sao sai, không chỉ chép mã cho chạy được.\n\n## Giải thích bốn trường hợp\n\n- 1; Chuyện gì xảy ra?: Dừng ngay, chưa lệnh nào chạy; Mã lỗi: `SyntaxError`; Loại lỗi: Lỗi cú pháp\n- 2; Chuyện gì xảy ra?: int() không đổi được '1.5', chương trình dừng; Mã lỗi: `ValueError`; Loại lỗi: Lỗi Runtime (lỗi ngoại lệ)\n- 3; Chuyện gì xảy ra?: Chỉ số vượt giới hạn ở dòng 3, chương trình dừng; Mã lỗi: `IndexError`; Loại lỗi: Lỗi Runtime (lỗi ngoại lệ)\n- 4; Chuyện gì xảy ra?: Chạy hết, kết quả sai; Mã lỗi: Không có; Loại lỗi: Lỗi ngữ nghĩa / lỗi lôgic\n\nLỗi Runtime là lỗi xảy ra trong khi chương trình đang thực hiện, còn gọi là lỗi ngoại lệ (Exception).\n\n## Ba loại lỗi chương trình Python\n\nHình: bai-giang/tin10-bai29/ba-loai-loi.svg\n\n> 1. Lệnh viết sai cú pháp hoặc sai cấu trúc ngôn ngữ: chương trình lập tức dừng, thông báo SyntaxError.\n> 2. Một lệnh không thực hiện được: chương trình dừng và thông báo mã lỗi ngoại lệ (Exception).\n> 3. Chạy không lỗi ngoại lệ nhưng kết quả sai: lỗi lôgic.\n> Mỗi loại lỗi có cách xử lí và kiểm soát khác nhau.\n\n## Câu hỏi Hoạt động 1\n\n**Câu hỏi:** 1. Khi gõ sai cú pháp một lệnh, chương trình sẽ dừng lại và báo lỗi. Đó là lỗi loại gì?\nA. Lỗi cú pháp\nB. Lỗi ngoại lệ\nC. Lỗi lôgic\nD. Không phải lỗi\n\n**Gợi ý đáp án:** A. Lỗi cú pháp Lỗi cú pháp (loại 1), Python thông báo SyntaxError.\n\n**Câu hỏi:** 2. Bài toán yêu cầu sắp xếp dãy [3, 1, 8, 10, 0] thành dãy tăng dần. Chương trình cho kết quả [1, 3, 8, 10, 0] và không báo lỗi. Chương trình có lỗi không?\nA. Không có lỗi\nB. Có, lỗi cú pháp\nC. Có, lỗi ngoại lệ\nD. Có, lỗi lôgic\n\n**Gợi ý đáp án:** D. Có, lỗi lôgic Có lỗi lôgic: chạy xong, không mã lỗi, nhưng số 0 vẫn đứng cuối. Đúng phải là [0, 1, 3, 8, 10].\n\n## Mã lỗi ngoại lệ thường gặp trong Python\n\nGặp lỗi ngoại lệ, chương trình Python dừng lại và báo lỗi. Vấn đề đặt ra: làm sao vẫn phát hiện, xử lí lỗi mà chương trình không bị dừng?\n\n- `ZeroDivisionError`; Mô tả lỗi: Lệnh thực hiện phép chia cho giá trị 0.; Ví dụ: `10 / 0`\n- `IndexError`; Mô tả lỗi: Truy cập phần tử của danh sách nhưng chỉ số vượt quá giới hạn.; Ví dụ: `A = [1, 3, 5]` → `A[3]`\n- `NameError`; Mô tả lỗi: Chương trình tìm một tên nhưng không thấy, ví dụ gọi một hàm không có.; Ví dụ: `prin(\"Hello\")`\n- `TypeError`; Mô tả lỗi: Lỗi kiểu dữ liệu: chỉ số danh sách không là số nguyên; toán hạng không phải là số.; Ví dụ: `A[1.5]`, `5 + \"2\"`\n- `ValueError`; Mô tả lỗi: Lỗi giá trị: đối số có giá trị mà hàm không hỗ trợ, ví dụ khi chuyển đổi kiểu.; Ví dụ: `int(\"1.55\")`\n- `IndentationError`; Mô tả lỗi: Các dòng lệnh thụt vào không thẳng hàng hoặc không đúng vị trí.; Ví dụ: `print(i)` sát lề sau `for`\n- `SyntaxError`; Mô tả lỗi: Lỗi cú pháp.; Ví dụ: `for i in range(3)`\n\n## Thử ngay: sinh từng mã lỗi\n\n```python\nA = [1, 3, 5]\nprint(10 / 0)         # ZeroDivisionError\n# print(A[3])         # IndexError\n# prin(\"Hello\")       # NameError\n# print(A[1.5])       # TypeError\n# print(5 + \"2\")      # TypeError\n# print(int(\"1.55\"))  # ValueError\n```\n\n```python\nfor i in range(3):\nprint(i)\n```\n\nBỏ # ở nhiều dòng cùng lúc: chương trình dừng ở lỗi đầu tiên, các dòng sau không chạy.\n\n## Đọc thông báo lỗi thế nào?\n\nHình: bai-giang/tin10-bai29/doc-thong-bao-loi.svg\n\n- Đọc dòng cuối trước: phần trước dấu hai chấm là mã lỗi, phần sau là mô tả lỗi.\n- Dòng có chữ line cho biết lỗi ở dòng thứ mấy của chương trình.\n\n## Nêu mã lỗi ngoại lệ của mỗi lệnh\n\nGiả sử A là danh sách đã có, chương trình chưa có hàm hay biến nào tên là x.\n\n- a) `A[1.5]`\n- b) `int(\"abc\")`\n- c) `\"10\"*3.5`\n- d) `12 + x(10)`\n\n```python\nA = [1, 3, 5]\nprint(A[1.5])         # câu a\n# print(int(\"abc\"))   # câu b\n# print(\"10\"*3.5)     # câu c\n# print(12 + x(10))   # câu d\n```\n\n**Câu hỏi:** Lệnh \"10\"*3.5 sinh mã lỗi nào?\nA. `ValueError`\nB. `TypeError`\nC. `NameError`\nD. `ZeroDivisionError`\n\n**Gợi ý đáp án:** B. `TypeError` TypeError: xâu chỉ nhân được với số nguyên (\"10\"*3 cho '101010'), không nhân được với số thực 3.5.\n\n## Nhiệm vụ 1: tổng, hiệu, thương hai số nguyên\n\nNhập các số nguyên m, n từ bàn phím, cách nhau bởi dấu cách. Đưa ra tổng, hiệu, thương của hai số. Kiểm tra khả năng sinh lỗi khi chạy.\n\n```python\ns = input(\"Nhập hai số m, n cách nhau bởi dấu cách: \")\nsline = s.split()\nm, n = int(sline[0]), int(sline[1])\nprint(\"Tổng, hiệu, thương 2 số đã nhập là:\", m+n, m-n, m/n)\n```\n\n- `3 4`; Kết quả: `7 -1 0.75`; Vì sao: Chạy đúng.\n- `3 4.5`, `a b`; Kết quả: `ValueError` ở dòng 3; Vì sao: Số nhập vào không là số nguyên.\n- `34`; Kết quả: `IndexError` ở dòng 3; Vì sao: Không có dấu cách: sline = ['34'], không có sline[1].\n- `5 0`; Kết quả: `ZeroDivisionError` ở dòng 4; Vì sao: Tính m/n với n = 0.\n\n## Nhờ AI đóng vai người dùng thử: sinh dữ liệu gây lỗi\n\nPrompt gợi ý: “Hãy cho tôi 3 ví dụ dữ liệu đầu vào để cố tình làm đoạn code Python chia hai số bị lỗi ValueError hoặc ZeroDivisionError.” (kèm mã Nhiệm vụ 1)\n\n1. Ghi lại bộ dữ liệu kiểm thử (test cases) AI đưa ra, ví dụ: 5 a, 10 0, để trống.\n2. Nhập từng bộ vào chương trình: lỗi hiện ra có đúng như AI dự báo không?\n3. Ghi bảng: dữ liệu vào – mã lỗi thật – AI dự báo đúng/sai.\n\n> AI hỗ trợ đắc lực khi kiểm thử phần mềm, nhưng phải chạy thật để xác nhận. Không nhập thông tin cá nhân vào AI.\n\n## Nhiệm vụ 2: nhập n số nguyên vào danh sách A\n\nNhập số tự nhiên n, rồi nhập lần lượt n số nguyên đưa vào danh sách A. Nhập xong in A ra màn hình. Kiểm tra khả năng sinh lỗi.\n\n```python\nn = int(input(\"Nhập số tự nhiên n: \"))\nA = []\nfor k in range(n):\n    num = int(input(\"Nhập số thứ \" + str(k+1) + \" : \"))\n    A.append(num)\nprint(\"Dãy đã nhập:\", A)\n```\n\n- Dữ liệu 3, 5, -2, 7: in Dãy đã nhập: [5, -2, 7].\n- Dữ liệu 2.5: ValueError ở dòng 1 (n không là số nguyên).\n- Dữ liệu 2, 4, bảy: số thứ nhất nhập được, số thứ hai báo ValueError ở dòng 4.\n\n## Các lệnh sau có sinh lỗi không? Mã lỗi là gì?\n\n```python\nA = [1, 3, 5, 10, 0]\nfor k in range(1, len(A) + 1):\n    print(A[k])\n```\n\n```python\ns1, s2 = \"101010\", 101010\ns = s1 + s2\n```\n\n- a) Có lỗi, IndexError: A có chỉ số 0–4 nhưng k chạy 1–5; đến A[5] thì báo lỗi. Còn bỏ sót A[0] (lỗi lôgic). Sửa: range(len(A)).\n- b) Có lỗi, TypeError: s1 là xâu, s2 là số nguyên, không nối xâu với số được. Sửa: s = s1 + str(s2).\n\n## Lệnh gttb = sum(A)/len(A) có thể sinh lỗi gì?\n\nĐể tính giá trị trung bình của danh sách số A, người lập trình dùng lệnh gttb = sum(A)/len(A). Lệnh này có thể sinh lỗi ngoại lệ không?\n\n```python\nA = []\ngttb = sum(A)/len(A)\nprint(gttb)\n```\n\n**Câu hỏi:** Với A = [] (danh sách rỗng), lệnh trên báo mã lỗi nào?\nA. `IndexError`\nB. `ValueError`\nC. `ZeroDivisionError`\nD. Không lỗi, in 0\n\n**Gợi ý đáp án:** C. `ZeroDivisionError` len(A) = 0 nên phép chia cho 0 báo ZeroDivisionError. Ngoài ra: A có phần tử không phải số → TypeError; chưa có A → NameError. Với [4, 5, 9] in 6.0.\n\n## Danh sách các ước số thực sự của n\n\nNhập số tự nhiên n, đưa ra danh sách các ước số thực sự của n (tính cả 1, không tính n). Viết chương trình và kiểm tra các khả năng sinh lỗi.\n\n```python\nn = int(input(\"Nhập số tự nhiên n: \"))\nA = []\nfor k in range(1, n):\n    if n % k == 0:\n        A.append(k)\nprint(\"Các ước số thực sự của\", n, \"là:\", A)\n```\n\n- Nhập abc hoặc 2.5: ValueError ở dòng 1.\n- Viết nhầm range(n): k bắt đầu từ 0, n % 0 báo ZeroDivisionError.\n- Nhập 1, 0 hoặc số âm: không báo lỗi, danh sách rỗng – cần xem lại yêu cầu bài toán.\n\n## Bẫy lỗi bằng try…except – hỏi AI an toàn\n\nHình: bai-giang/tin10-bai29/thu-bat-loi.svg\n\n```python\ntry:\n    n = int(input(\"Nhập số tự nhiên n: \"))\n    A = []\n    for k in range(1, n):\n        if n % k == 0:\n            A.append(k)\n    print(\"Các ước số thực sự của\", n, \"là:\", A)\nexcept ValueError:\n    print(\"Lỗi: em cần nhập một số tự nhiên!\")\n```\n\n> Hỏi AI cách bẫy lỗi: chỉ gõ nội dung cốt lõi, ví dụ “Viết chương trình Python in ra ước số thực sự của n và có bẫy lỗi nhập liệu”. Không chụp đề có tên trường, lớp, họ tên.\n> Kiểm chứng: nhập chữ thay vì số xem try…except có chặn được ValueError không.\n\n## Viết chương trình nhỏ sinh mã lỗi NameError\n\n```python\n# Em viết chương trình của em ở đây\n\n```\n\nGợi ý: dùng một biến chưa được gán giá trị, hoặc gọi một hàm chưa có, hoặc gõ sai tên hàm.\n\n## Củng cố: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Củng cố: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Lỗi cú pháp (SyntaxError, IndentationError): chương trình không chạy lệnh nào.\n> Lỗi ngoại lệ (ZeroDivisionError, IndexError, NameError, TypeError, ValueError): dừng tại lệnh lỗi khi đang chạy.\n> Lỗi lôgic: chạy hết, không mã lỗi, kết quả sai – phải tự so với kết quả đúng.\n> Đọc thông báo lỗi: dòng cuối cho mã lỗi và mô tả; dòng có line cho biết vị trí.\n\n**Câu hỏi:** Phiếu ra về: Bạn An viết tb = a + b / 2 với a = 4, b = 6 và nhận được 7.0. Chương trình có lỗi gì?\nA. Không có lỗi\nB. Lỗi cú pháp\nC. Lỗi ngoại lệ ZeroDivisionError\nD. Lỗi lôgic\n\n**Gợi ý đáp án:** D. Lỗi lôgic Lỗi lôgic: phép chia làm trước nên 4 + 6 / 2 = 7.0. Sửa: tb = (a + b) / 2, được 5.0.\n\nVề nhà: làm Vận dụng 1, 2; đọc trước Bài 30. Kiểm thử và gỡ lỗi chương trình.",
+    "en": "## After this lesson, you will…\n\n1. Know and tell apart some types of program errors.\n2. Know some common exceptions in Python.\n\nSkills: self-study; communication and teamwork; problem solving and creativity. Attitudes: serious, focused, active.\n\n## Key words of the lesson\n\n- syntax error; Pronunciation: /ˈsɪntæks ˈerə(r)/; Meaning: lỗi cú pháp\n- exception; Pronunciation: /ɪkˈsepʃn/; Meaning: ngoại lệ (lỗi khi chạy)\n- logic error; Pronunciation: /ˈlɒdʒɪk ˈerə(r)/; Meaning: lỗi logic\n- error message; Pronunciation: /ˈerə(r) ˈmesɪdʒ/; Meaning: thông báo lỗi\n- ZeroDivisionError; Pronunciation: /ˈzɪərəʊ dɪˈvɪʒn ˈerə(r)/; Meaning: lỗi chia cho 0\n- ValueError; Pronunciation: /ˈvæljuː ˈerə(r)/; Meaning: lỗi giá trị\n- IndexError; Pronunciation: /ˈɪndeks ˈerə(r)/; Meaning: lỗi chỉ số\n- TypeError; Pronunciation: /taɪp ˈerə(r)/; Meaning: lỗi kiểu dữ liệu\n- test case; Pronunciation: /test keɪs/; Meaning: bộ dữ liệu kiểm thử\n\n## If a program has an error, where is it?\n\nHình: bai-giang/tin10-bai29/dau-vao-xu-li-dau-ra.svg | A complete program: it takes input, processes it and gives the correct output (like Figure 29.1 in the textbook).\n\nIn your opinion, if a program has errors, what are they like and where can they be?\n\n## Case 1: a command with wrong syntax\n\nThe programmer writes a command with wrong syntax. The program stops at once and shows a syntax error.\n\n```\n>>> while True print(\"Hello\")\n```\n\n```python\nprint(\"Bắt đầu\")\nwhile True print(\"Hello\")\n```\n\n## Case 2: the user enters wrong data\n\nThe user enters wrong data. The program shows an error: the data is not in the right format.\n\n```\n>>> n = int(input(\"Nhập số nguyên n: \"))\nNhập số nguyên n: 1.5\n```\n\n```python\nn = int(input(\"Nhập số nguyên n: \"))\nprint(\"Em đã nhập\", n)\n```\n\n## Case 3: the index is out of range\n\nThe program Array_b1.py shows an error: an index is out of the allowed range.\n\n```python\nA = [1, 3, 10, 0]\nfor i in range(5):\n    print(A[i], end=\" \")\n```\n\nA has 4 elements with indexes 0 to 3; range(5) gives i from 0 to 4. When i = 4, A[4] does not exist.\n\n## Case 4: the program runs, but the result is wrong\n\nThe program runs normally, but the result does not match what the problem asks. This is a logic error inside the program.\n\n```python\n# Tính tổng của ba số nguyên dương đầu tiên\ns = 0\nfor i in range(3):\n    s = s + i\nprint(s)\n```\n\nIt prints 3 and shows no error. The reason: range(3) gives 0, 1, 2, not 1, 2, 3.\n\n## Ask AI to explain the logic error – then check it yourself\n\n1. Type the code of Case 4 into the IDE and run it to see the wrong result (3).\n2. Paste the code into an AI chatbot and ask: “Why does this code give 3, not 6, for the sum of the first three positive integers?”\n3. Compare the AI's explanation with the textbook: do both talk about how range() works?\n4. Fix it yourself with range(1, 4) or range(4) and run it again: is the result 6?\n\n```python\ns = 0\nfor i in range(1, 4):\n    s = s + i\nprint(s)\n```\n\n> Never put personal information (name, class, school) into AI. You are in charge of debugging: understand why it is wrong, do not just copy code that runs.\n\n## Explaining the four cases\n\n- 1; What happens?: Stops at once, no command runs; Error code: `SyntaxError`; Type of error: Syntax error\n- 2; What happens?: int() cannot change '1.5', the program stops; Error code: `ValueError`; Type of error: Runtime error (exception)\n- 3; What happens?: Index out of range at line 3, the program stops; Error code: `IndexError`; Type of error: Runtime error (exception)\n- 4; What happens?: Runs to the end, wrong result; Error code: None; Type of error: Semantic error / logic error\n\nA runtime error happens while the program is running. It is also called an exception.\n\n## Three types of Python program errors\n\nHình: bai-giang/tin10-bai29/ba-loai-loi.svg\n\n> 1. A command breaks the syntax or structure of Python: the program stops at once with a SyntaxError.\n> 2. A command cannot be done: the program stops and shows an exception code.\n> 3. No exception, but the result is wrong: a logic error.\n> Each type of error is handled and controlled in a different way.\n\n## Activity 1 questions\n\n**Question:** 1. When you type a command with wrong syntax, the program stops and shows an error. What type of error is it?\nA. A syntax error\nB. An exception\nC. A logic error\nD. It is not an error\n\n**Gợi ý đáp án:** A. A syntax error A syntax error (type 1). Python shows SyntaxError.\n\n**Question:** 2. A program must sort [3, 1, 8, 10, 0] in increasing order. It gives [1, 3, 8, 10, 0] and shows no error. Does it have an error?\nA. No error\nB. Yes, a syntax error\nC. Yes, an exception\nD. Yes, a logic error\n\n**Gợi ý đáp án:** D. Yes, a logic error A logic error: it runs with no error code, but 0 is still at the end. The correct result is [0, 1, 3, 8, 10].\n\n## Common exception codes in Python\n\nWhen an exception happens, a Python program stops and shows an error. The question is: how can we find and handle the error without stopping the program?\n\n- `ZeroDivisionError`; Description: A command divides by 0.; Example: `10 / 0`\n- `IndexError`; Description: A command uses a list index that is out of range.; Example: `A = [1, 3, 5]` → `A[3]`\n- `NameError`; Description: The program looks for a name but cannot find it, e.g. it calls a function that does not exist.; Example: `prin(\"Hello\")`\n- `TypeError`; Description: Wrong data type: a list index is not an integer; an operand is not a number.; Example: `A[1.5]`, `5 + \"2\"`\n- `ValueError`; Description: Wrong value: an argument has a value the function does not accept, e.g. in a type conversion.; Example: `int(\"1.55\")`\n- `IndentationError`; Description: Lines are not indented in line or in the right place.; Example: `print(i)` not indented after `for`\n- `SyntaxError`; Description: A syntax error.; Example: `for i in range(3)`\n\n## Try it: make each error code\n\n```python\nA = [1, 3, 5]\nprint(10 / 0)         # ZeroDivisionError\n# print(A[3])         # IndexError\n# prin(\"Hello\")       # NameError\n# print(A[1.5])       # TypeError\n# print(5 + \"2\")      # TypeError\n# print(int(\"1.55\"))  # ValueError\n```\n\n```python\nfor i in range(3):\nprint(i)\n```\n\nIf you uncomment many lines, the program stops at the first error; the next lines do not run.\n\n## How do we read an error message?\n\nHình: bai-giang/tin10-bai29/doc-thong-bao-loi.svg\n\n- Read the last line first: before the colon is the error code, after it is the description.\n- The line with the word “line” tells you which line has the error.\n\n## Name the exception code of each command\n\nSuppose A is an existing list, and there is no function or variable called x.\n\n- a) `A[1.5]`\n- b) `int(\"abc\")`\n- c) `\"10\"*3.5`\n- d) `12 + x(10)`\n\n```python\nA = [1, 3, 5]\nprint(A[1.5])         # câu a\n# print(int(\"abc\"))   # câu b\n# print(\"10\"*3.5)     # câu c\n# print(12 + x(10))   # câu d\n```\n\n**Question:** Which error code does \"10\"*3.5 give?\nA. `ValueError`\nB. `TypeError`\nC. `NameError`\nD. `ZeroDivisionError`\n\n**Gợi ý đáp án:** B. `TypeError` TypeError: a string can only be multiplied by an integer (\"10\"*3 gives '101010'), not by the real number 3.5.\n\n## Task 1: the sum, difference and quotient of two integers\n\nEnter two integers m, n from the keyboard, separated by a space. Print their sum, difference and quotient. Test how the program can give errors.\n\n```python\ns = input(\"Nhập hai số m, n cách nhau bởi dấu cách: \")\nsline = s.split()\nm, n = int(sline[0]), int(sline[1])\nprint(\"Tổng, hiệu, thương 2 số đã nhập là:\", m+n, m-n, m/n)\n```\n\n- `3 4`; Result: `7 -1 0.75`; Why: It works.\n- `3 4.5`, `a b`; Result: `ValueError` at line 3; Why: A number is not an integer.\n- `34`; Result: `IndexError` at line 3; Why: No space: sline = ['34'], there is no sline[1].\n- `5 0`; Result: `ZeroDivisionError` at line 4; Why: It calculates m/n with n = 0.\n\n## AI as a test user: make data that causes errors\n\nExample prompt: “Give me 3 example inputs that make this Python code for dividing two numbers fail with a ValueError or a ZeroDivisionError.” (with the code of Task 1)\n\n1. Write down the test cases the AI gives, for example: 5 a, 10 0, an empty line.\n2. Enter each test case into the program: is the error the same as the AI said?\n3. Make a table: input – real error code – was the AI right or wrong?\n\n> AI is very helpful for testing software, but you must run the program to confirm. Never put personal information into AI.\n\n## Task 2: enter n integers into a list A\n\nEnter a natural number n, then enter n integers one by one into a list A. Then print A. Test how the program can give errors.\n\n```python\nn = int(input(\"Nhập số tự nhiên n: \"))\nA = []\nfor k in range(n):\n    num = int(input(\"Nhập số thứ \" + str(k+1) + \" : \"))\n    A.append(num)\nprint(\"Dãy đã nhập:\", A)\n```\n\n- Input 3, 5, -2, 7: it prints Dãy đã nhập: [5, -2, 7].\n- Input 2.5: ValueError at line 1 (n is not an integer).\n- Input 2, 4, bảy: the first number is fine; the second gives a ValueError at line 4.\n\n## Do these commands give an error? What is the error code?\n\n```python\nA = [1, 3, 5, 10, 0]\nfor k in range(1, len(A) + 1):\n    print(A[k])\n```\n\n```python\ns1, s2 = \"101010\", 101010\ns = s1 + s2\n```\n\n- a) Yes, IndexError: A has indexes 0–4, but k goes from 1 to 5; A[5] gives the error. It also misses A[0] (a logic error). Fix: range(len(A)).\n- b) Yes, TypeError: s1 is a string and s2 is an integer; we cannot join a string and a number. Fix: s = s1 + str(s2).\n\n## What errors can gttb = sum(A)/len(A) give?\n\nTo find the average of a list of numbers A, a programmer writes gttb = sum(A)/len(A). Can this command give an exception?\n\n```python\nA = []\ngttb = sum(A)/len(A)\nprint(gttb)\n```\n\n**Question:** With A = [] (an empty list), which error code does the command give?\nA. `IndexError`\nB. `ValueError`\nC. `ZeroDivisionError`\nD. No error, it prints 0\n\n**Gợi ý đáp án:** C. `ZeroDivisionError` len(A) = 0, so dividing by 0 gives a ZeroDivisionError. Also: an element that is not a number → TypeError; no list A → NameError. With [4, 5, 9] it prints 6.0.\n\n## The list of proper divisors of n\n\nEnter a natural number n and print the list of proper divisors of n (including 1, not including n). Write the program and test how it can give errors.\n\n```python\nn = int(input(\"Nhập số tự nhiên n: \"))\nA = []\nfor k in range(1, n):\n    if n % k == 0:\n        A.append(k)\nprint(\"Các ước số thực sự của\", n, \"là:\", A)\n```\n\n- Input abc or 2.5: ValueError at line 1.\n- If you write range(n) by mistake, k starts at 0 and n % 0 gives a ZeroDivisionError.\n- Input 1, 0 or a negative number: no error, an empty list – check what the problem asks.\n\n## Catching errors with try…except – asking AI safely\n\nHình: bai-giang/tin10-bai29/thu-bat-loi.svg\n\n```python\ntry:\n    n = int(input(\"Nhập số tự nhiên n: \"))\n    A = []\n    for k in range(1, n):\n        if n % k == 0:\n            A.append(k)\n    print(\"Các ước số thực sự của\", n, \"là:\", A)\nexcept ValueError:\n    print(\"Lỗi: em cần nhập một số tự nhiên!\")\n```\n\n> When you ask AI how to catch errors, type only the key content, e.g. “Write a Python program that prints the proper divisors of n and catches input errors”. Never upload a photo with your school, class or name.\n> Check it: type letters instead of a number and see if try…except stops the ValueError.\n\n## Write a small program that gives a NameError\n\n```python\n# Em viết chương trình của em ở đây\n\n```\n\nHint: use a variable that has no value yet, call a function that does not exist, or misspell a function name.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> Syntax errors (SyntaxError, IndentationError): no command runs.\n> Exceptions (ZeroDivisionError, IndexError, NameError, TypeError, ValueError): the program stops at the wrong command while running.\n> Logic errors: the program runs, no error code, wrong result – compare with the correct result.\n> Reading an error message: the last line gives the code and description; the line with “line” tells you where.\n\n**Question:** Exit ticket: An writes tb = a + b / 2 with a = 4, b = 6 and gets 7.0. What error is it?\nA. No error\nB. A syntax error\nC. A ZeroDivisionError exception\nD. A logic error\n\n**Gợi ý đáp án:** D. A logic error A logic error: division is done first, so 4 + 6 / 2 = 7.0. Fix: tb = (a + b) / 2, which gives 5.0.\n\nHomework: do Applications 1 and 2; read Lesson 30: Testing and debugging programs."
+  },
+  "thuatNgu": [
+    {
+      "en": "objective",
+      "ipa": "/əbˈdʒektɪv/",
+      "vi": "mục tiêu",
+      "ghiChu": ""
+    },
+    {
+      "en": "type",
+      "ipa": "/taɪp/",
+      "vi": "loại",
+      "ghiChu": ""
+    },
+    {
+      "en": "exception",
+      "ipa": "/ɪkˈsepʃn/",
+      "vi": "lỗi ngoại lệ",
+      "ghiChu": ""
+    },
+    {
+      "en": "syntax error",
+      "ipa": "/ˈsɪntæks ˈerə(r)/",
+      "vi": "lỗi cú pháp",
+      "ghiChu": ""
+    },
+    {
+      "en": "logic error",
+      "ipa": "/ˈlɒdʒɪk ˈerə(r)/",
+      "vi": "lỗi lôgic",
+      "ghiChu": ""
+    },
+    {
+      "en": "error message",
+      "ipa": "/ˈerə(r) ˈmesɪdʒ/",
+      "vi": "thông báo lỗi",
+      "ghiChu": ""
+    },
+    {
+      "en": "ZeroDivisionError",
+      "ipa": "/ˈzɪərəʊ dɪˈvɪʒn ˈerə(r)/",
+      "vi": "lỗi chia cho 0",
+      "ghiChu": ""
+    },
+    {
+      "en": "ValueError",
+      "ipa": "/ˈvæljuː ˈerə(r)/",
+      "vi": "lỗi giá trị",
+      "ghiChu": ""
+    },
+    {
+      "en": "IndexError",
+      "ipa": "/ˈɪndeks ˈerə(r)/",
+      "vi": "lỗi chỉ số",
+      "ghiChu": ""
+    },
+    {
+      "en": "TypeError",
+      "ipa": "/taɪp ˈerə(r)/",
+      "vi": "lỗi kiểu dữ liệu",
+      "ghiChu": ""
+    },
+    {
+      "en": "test case",
+      "ipa": "/test keɪs/",
+      "vi": "bộ dữ liệu kiểm thử",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "row",
+      "ipa": "/rəʊ/",
+      "vi": "hàng ngang",
+      "ghiChu": ""
+    },
+    {
+      "en": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội",
+      "ghiChu": ""
+    },
+    {
+      "en": "spell",
+      "ipa": "/spel/",
+      "vi": "đánh vần",
+      "ghiChu": ""
+    },
+    {
+      "en": "input",
+      "ipa": "/ˈɪnpʊt/",
+      "vi": "dữ liệu vào",
+      "ghiChu": ""
+    },
+    {
+      "en": "output",
+      "ipa": "/ˈaʊtpʊt/",
+      "vi": "kết quả, dữ liệu ra",
+      "ghiChu": ""
+    },
+    {
+      "en": "process",
+      "ipa": "/ˈprəʊses/",
+      "vi": "xử lí",
+      "ghiChu": ""
+    },
+    {
+      "en": "question mark",
+      "ipa": "/ˈkwestʃən mɑːk/",
+      "vi": "dấu hỏi",
+      "ghiChu": ""
+    },
+    {
+      "en": "syntax",
+      "ipa": "/ˈsɪntæks/",
+      "vi": "cú pháp",
+      "ghiChu": ""
+    },
+    {
+      "en": "invalid",
+      "ipa": "/ɪnˈvælɪd/",
+      "vi": "không hợp lệ",
+      "ghiChu": ""
+    },
+    {
+      "en": "colon",
+      "ipa": "/ˈkəʊlən/",
+      "vi": "dấu hai chấm",
+      "ghiChu": ""
+    },
+    {
+      "en": "integer",
+      "ipa": "/ˈɪntɪdʒə(r)/",
+      "vi": "số nguyên",
+      "ghiChu": ""
+    },
+    {
+      "en": "format",
+      "ipa": "/ˈfɔːmæt/",
+      "vi": "khuôn dạng",
+      "ghiChu": ""
+    },
+    {
+      "en": "enter",
+      "ipa": "/ˈentə(r)/",
+      "vi": "nhập (dữ liệu)",
+      "ghiChu": ""
+    },
+    {
+      "en": "index",
+      "ipa": "/ˈɪndeks/",
+      "vi": "chỉ số",
+      "ghiChu": ""
+    },
+    {
+      "en": "element",
+      "ipa": "/ˈelɪmənt/",
+      "vi": "phần tử",
+      "ghiChu": ""
+    },
+    {
+      "en": "out of range",
+      "ipa": "/aʊt əv reɪndʒ/",
+      "vi": "vượt quá giới hạn",
+      "ghiChu": ""
+    },
+    {
+      "en": "sum",
+      "ipa": "/sʌm/",
+      "vi": "tổng",
+      "ghiChu": ""
+    },
+    {
+      "en": "positive integer",
+      "ipa": "/ˈpɒzətɪv ˈɪntɪdʒə(r)/",
+      "vi": "số nguyên dương",
+      "ghiChu": ""
+    },
+    {
+      "en": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "vi": "kết quả",
+      "ghiChu": ""
+    },
+    {
+      "en": "chatbot",
+      "ipa": "/ˈtʃætbɒt/",
+      "vi": "chatbot, trợ lí trò chuyện",
+      "ghiChu": ""
+    },
+    {
+      "en": "explanation",
+      "ipa": "/ˌekspləˈneɪʃn/",
+      "vi": "lời giải thích",
+      "ghiChu": ""
+    },
+    {
+      "en": "debug",
+      "ipa": "/ˌdiːˈbʌɡ/",
+      "vi": "gỡ lỗi",
+      "ghiChu": ""
+    },
+    {
+      "en": "personal information",
+      "ipa": "/ˈpɜːsənl ˌɪnfəˈmeɪʃn/",
+      "vi": "thông tin cá nhân",
+      "ghiChu": ""
+    },
+    {
+      "en": "runtime error",
+      "ipa": "/ˈrʌntaɪm ˈerə(r)/",
+      "vi": "lỗi khi đang chạy (lỗi Runtime)",
+      "ghiChu": ""
+    },
+    {
+      "en": "semantic error",
+      "ipa": "/sɪˈmæntɪk ˈerə(r)/",
+      "vi": "lỗi ngữ nghĩa",
+      "ghiChu": ""
+    },
+    {
+      "en": "error code",
+      "ipa": "/ˈerə(r) kəʊd/",
+      "vi": "mã lỗi",
+      "ghiChu": ""
+    },
+    {
+      "en": "structure",
+      "ipa": "/ˈstrʌktʃə(r)/",
+      "vi": "cấu trúc",
+      "ghiChu": ""
+    },
+    {
+      "en": "sort",
+      "ipa": "/sɔːt/",
+      "vi": "sắp xếp",
+      "ghiChu": ""
+    },
+    {
+      "en": "increasing order",
+      "ipa": "/ɪnˈkriːsɪŋ ˈɔːdə(r)/",
+      "vi": "thứ tự tăng dần",
+      "ghiChu": ""
+    },
+    {
+      "en": "list",
+      "ipa": "/lɪst/",
+      "vi": "danh sách, dãy",
+      "ghiChu": ""
+    },
+    {
+      "en": "NameError",
+      "ipa": "/neɪm ˈerə(r)/",
+      "vi": "lỗi không tìm thấy tên",
+      "ghiChu": ""
+    },
+    {
+      "en": "IndentationError",
+      "ipa": "/ˌɪndenˈteɪʃn ˈerə(r)/",
+      "vi": "lỗi thụt lề",
+      "ghiChu": ""
+    },
+    {
+      "en": "operand",
+      "ipa": "/ˈɒpərænd/",
+      "vi": "toán hạng",
+      "ghiChu": ""
+    },
+    {
+      "en": "argument",
+      "ipa": "/ˈɑːɡjumənt/",
+      "vi": "đối số",
+      "ghiChu": ""
+    },
+    {
+      "en": "comment",
+      "ipa": "/ˈkɒment/",
+      "vi": "chú thích",
+      "ghiChu": ""
+    },
+    {
+      "en": "hash",
+      "ipa": "/hæʃ/",
+      "vi": "dấu thăng #",
+      "ghiChu": ""
+    },
+    {
+      "en": "indent",
+      "ipa": "/ɪnˈdent/",
+      "vi": "thụt lề",
+      "ghiChu": ""
+    },
+    {
+      "en": "uncomment",
+      "ipa": "/ʌnˈkɒment/",
+      "vi": "bỏ chú thích",
+      "ghiChu": ""
+    },
+    {
+      "en": "description",
+      "ipa": "/dɪˈskrɪpʃn/",
+      "vi": "mô tả",
+      "ghiChu": ""
+    },
+    {
+      "en": "traceback",
+      "ipa": "/ˈtreɪsbæk/",
+      "vi": "vết lỗi (dấu vết các lệnh dẫn đến lỗi)",
+      "ghiChu": ""
+    },
+    {
+      "en": "callable",
+      "ipa": "/ˈkɔːləbl/",
+      "vi": "gọi được (như hàm)",
+      "ghiChu": ""
+    },
+    {
+      "en": "multiply",
+      "ipa": "/ˈmʌltɪplaɪ/",
+      "vi": "nhân",
+      "ghiChu": ""
+    },
+    {
+      "en": "real number",
+      "ipa": "/rɪəl ˈnʌmbə(r)/",
+      "vi": "số thực",
+      "ghiChu": ""
+    },
+    {
+      "en": "difference",
+      "ipa": "/ˈdɪfrəns/",
+      "vi": "hiệu",
+      "ghiChu": ""
+    },
+    {
+      "en": "quotient",
+      "ipa": "/ˈkwəʊʃnt/",
+      "vi": "thương",
+      "ghiChu": ""
+    },
+    {
+      "en": "split",
+      "ipa": "/splɪt/",
+      "vi": "tách",
+      "ghiChu": ""
+    },
+    {
+      "en": "space",
+      "ipa": "/speɪs/",
+      "vi": "dấu cách",
+      "ghiChu": ""
+    },
+    {
+      "en": "tester",
+      "ipa": "/ˈtestə(r)/",
+      "vi": "người kiểm thử",
+      "ghiChu": ""
+    },
+    {
+      "en": "predict",
+      "ipa": "/prɪˈdɪkt/",
+      "vi": "dự báo",
+      "ghiChu": ""
+    },
+    {
+      "en": "confirm",
+      "ipa": "/kənˈfɜːm/",
+      "vi": "xác nhận",
+      "ghiChu": ""
+    },
+    {
+      "en": "natural number",
+      "ipa": "/ˈnætʃrəl ˈnʌmbə(r)/",
+      "vi": "số tự nhiên",
+      "ghiChu": ""
+    },
+    {
+      "en": "append",
+      "ipa": "/əˈpend/",
+      "vi": "thêm vào cuối",
+      "ghiChu": ""
+    },
+    {
+      "en": "one by one",
+      "ipa": "/wʌn baɪ wʌn/",
+      "vi": "lần lượt từng cái",
+      "ghiChu": ""
+    },
+    {
+      "en": "join",
+      "ipa": "/dʒɔɪn/",
+      "vi": "nối",
+      "ghiChu": ""
+    },
+    {
+      "en": "quote",
+      "ipa": "/kwəʊt/",
+      "vi": "dấu nháy",
+      "ghiChu": ""
+    },
+    {
+      "en": "fix",
+      "ipa": "/fɪks/",
+      "vi": "sửa",
+      "ghiChu": ""
+    },
+    {
+      "en": "average",
+      "ipa": "/ˈævərɪdʒ/",
+      "vi": "giá trị trung bình",
+      "ghiChu": ""
+    },
+    {
+      "en": "empty list",
+      "ipa": "/ˈempti lɪst/",
+      "vi": "danh sách rỗng",
+      "ghiChu": ""
+    },
+    {
+      "en": "length",
+      "ipa": "/leŋθ/",
+      "vi": "độ dài",
+      "ghiChu": ""
+    },
+    {
+      "en": "proper divisor",
+      "ipa": "/ˈprɒpə(r) dɪˈvaɪzə(r)/",
+      "vi": "ước số thực sự",
+      "ghiChu": ""
+    },
+    {
+      "en": "divisor",
+      "ipa": "/dɪˈvaɪzə(r)/",
+      "vi": "ước số",
+      "ghiChu": ""
+    },
+    {
+      "en": "homework",
+      "ipa": "/ˈhəʊmwɜːk/",
+      "vi": "bài tập về nhà",
+      "ghiChu": ""
+    },
+    {
+      "en": "try",
+      "ipa": "/traɪ/",
+      "vi": "thử (khối lệnh try)",
+      "ghiChu": ""
+    },
+    {
+      "en": "except",
+      "ipa": "/ɪkˈsept/",
+      "vi": "ngoại trừ (khối bắt lỗi)",
+      "ghiChu": ""
+    },
+    {
+      "en": "catch an error",
+      "ipa": "/kætʃ ən ˈerə(r)/",
+      "vi": "bẫy lỗi, bắt lỗi",
+      "ghiChu": ""
+    },
+    {
+      "en": "anonymous",
+      "ipa": "/əˈnɒnɪməs/",
+      "vi": "ẩn danh",
+      "ghiChu": ""
+    },
+    {
+      "en": "crash",
+      "ipa": "/kræʃ/",
+      "vi": "(chương trình) dừng đột ngột, sập",
+      "ghiChu": ""
+    },
+    {
+      "en": "misspell",
+      "ipa": "/ˌmɪsˈspel/",
+      "vi": "viết sai chính tả",
+      "ghiChu": ""
+    },
+    {
+      "en": "define",
+      "ipa": "/dɪˈfaɪn/",
+      "vi": "định nghĩa",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    },
+    {
+      "en": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "vi": "câu phát biểu",
+      "ghiChu": ""
+    },
+    {
+      "en": "exit ticket",
+      "ipa": "/ˈeksɪt ˈtɪkɪt/",
+      "vi": "phiếu ra về",
+      "ghiChu": ""
+    },
+    {
+      "en": "sum up",
+      "ipa": "/sʌm ʌp/",
+      "vi": "tổng kết",
+      "ghiChu": ""
+    }
+  ]
+}

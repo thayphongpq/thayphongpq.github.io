@@ -1,0 +1,182 @@
+{
+  "ten": {
+    "vi": "Tiêu đề bài",
+    "en": "Title"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Từ vựng của bài\n\n- define the problem; Phát âm: /dɪˈfaɪn ðə ˈprɒbləm/; Nghĩa: xác định bài toán\n- algorithm; Phát âm: /ˈælɡərɪðəm/; Nghĩa: thuật toán\n- flowchart; Phát âm: /ˈfləʊtʃɑːt/; Nghĩa: sơ đồ khối\n- prime number; Phát âm: /praɪm ˈnʌmbə(r)/; Nghĩa: số nguyên tố\n- prime factor; Phát âm: /praɪm ˈfæktə(r)/; Nghĩa: thừa số nguyên tố\n- quadratic equation; Phát âm: /kwɒˈdrætɪk ɪˈkweɪʒn/; Nghĩa: phương trình bậc hai\n- root; Phát âm: /ruːt/; Nghĩa: nghiệm\n- test case; Phát âm: /test keɪs/; Nghĩa: bộ dữ liệu kiểm thử\n- leap year; Phát âm: /liːp jɪə(r)/; Nghĩa: năm nhuận\n\n## Nhắc lại: số nguyên tố, hợp số, phương trình bậc hai\n\n- Số nguyên tố: số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó. Ví dụ: 2, 3, 5, 7, 11.\n- Hợp số: số tự nhiên lớn hơn 1 có nhiều hơn hai ước. Ví dụ: 4, 6, 8, 100 = 2 × 2 × 5 × 5.\n- Số 1 không là số nguyên tố, cũng không là hợp số.\n- Phương trình ax² + bx + c = 0 (a ≠ 0): Δ = b² – 4ac; Δ > 0: hai nghiệm, Δ = 0: nghiệm kép, Δ < 0: vô nghiệm.\n\n## Thử ngay: chương trình Nhiệm vụ 1\n\nÔ trên: chương trình trên slide (có hàm). Ô dưới: chương trình phantichnt.py của SGK. Đổi số trong ô “Dữ liệu vào” rồi bấm ▶ Chạy.\n\n```python\ndef prime(n):\n    C = 0\n    k = 1\n    while k < n:\n        if n % k == 0:\n            C = C + 1\n        k = k + 1\n    if C == 1:\n        return True\n    else:\n        return False\n\ndef TSNT(n):\n    k = 2\n    NT = []\n    while n > 1:\n        while n % k != 0:\n            k = k + 1\n        NT.append(k)\n        n = n // k\n    for i in range(len(NT)):\n        if i < len(NT) - 1:\n            print(NT[i], \"x\", end=\" \")\n        else:\n            print(NT[i])\n\n# Chương trình chính\nn = int(input(\"Nhập số tự nhiên n: \"))\nif n == 1:\n    print(n, \"không là số nguyên tố\")\nelif prime(n):\n    print(n, \"là số nguyên tố\")\nelse:\n    print(n, \"là hợp số\")\n    TSNT(n)\n```\n\n```python\n# phantichnt.py (SGK tr. 149)\nn = int(input(\"Nhập số tự nhiên n: \"))\nm = n\nk = 2\nNT = []\nwhile m > 1:\n    while m%k != 0:\n        k = k + 1\n    NT.append(k)\n    m = m//k\ncount = len(NT)\nif count == 0:\n    print(n,\"không là số nguyên tố\")\nelif count == 1:\n    print(n,\"là số nguyên tố\")\nelse:\n    print(n,\"là hợp số\")\n    print(n,\"=\",end = \" \")\n    for i in range(count):\n        if i < count - 1:\n            print(NT[i],\"x\",end = \" \")\n        else:\n            print(NT[i])\n```\n\n## Gỡ lỗi: đặt điểm dừng, chạy từng bước (SGK tr. 150)\n\n1. Đặt điểm dừng (breakpoint) ở dòng lệnh m = m//k (trong ảnh SGK là dòng 20).\n2. Chạy ở chế độ gỡ lỗi (Debug): chương trình dừng trước điểm dừng, dòng đó được tô màu.\n3. Quan sát các biến n, m, k, NT; nháy nút ▶ để chạy tiếp.\n\n- 2; m: 100; n: 100; NT: [2]; Kết thúc: –\n- 2; m: 50; n: 100; NT: [2, 2]; Kết thúc: –\n- 5; m: 25; n: 100; NT: [2, 2, 5]; Kết thúc: –\n- 5; m: 5; n: 100; NT: [2, 2, 5, 5]; Kết thúc: –\n- –; m: –; n: –; NT: –; Kết thúc: Thông báo: 100 = 2 × 2 × 5 × 5\n\n## Kiểm tra nhanh 1\n\n**Câu hỏi:** Với hàm TSNT trên slide, TSNT(12) in ra gì?\nA. 2 x 6\nB. 2 x 2 x 3\nC. 3 x 4\nD. 12\n\n**Gợi ý đáp án:** B. 2 x 2 x 3 12 → 6 → 3 → 1, các thừa số 2, 2, 3.\n\n**Câu hỏi:** Trong chương trình SGK, nhập n = 1 thì len(NT) bằng bao nhiêu?\nA. 0\nB. 1\nC. 2\nD. Báo lỗi\n\n**Gợi ý đáp án:** A. 0 m = 1 nên vòng while m > 1 không chạy, NT rỗng → in “1 không là số nguyên tố”.\n\n**Câu hỏi:** Điểm dừng (breakpoint) dùng để làm gì?\nA. Kết thúc chương trình\nB. Dừng tạm để xem giá trị các biến\nC. Xóa một dòng lệnh\nD. Lưu chương trình\n\n**Gợi ý đáp án:** B. Dừng tạm để xem giá trị các biến Chương trình dừng tạm ở điểm dừng để ta quan sát biến, rồi chạy tiếp.\n\n## Cấu trúc if … elif … else (SGK tr. 151)\n\nif lồng nhau:\n\n```\nif <điều kiện 1>:\n    <nhóm lệnh 1>\nelse:\n    if <điều kiện 2>:\n        <nhóm lệnh 2>\n    else:\n        <nhóm lệnh 3>\n```\n\nViết gọn với elif:\n\n```\nif <điều kiện 1>:\n    <nhóm lệnh 1>\nelif <điều kiện 2>:\n    <nhóm lệnh 2>\nelse:\n    <nhóm lệnh 3>\n```\n\n> Cấu trúc if … elif … else có thể lồng nhau nhiều lần.\n\n## Thử ngay: giaipt.py\n\nNhập a, b, c trên một dòng, cách nhau bởi dấu cách. Hãy thử đủ 6 trường hợp: 1 -3 2 · 1 2 1 · 1 0 1 · 0 2 -4 · 0 0 0 · 0 0 5.\n\n```python\ndef sqrt(x):\n    return x**0.5\n\ndef NhapDL():\n    s = input(\"Nhập ba số a, b, c cách nhau bởi dấu cách: \")\n    snum = s.split()\n    return float(snum[0]), float(snum[1]), float(snum[2])\n\ndef GiaiPT1(b,c):\n    if b != 0:\n        print(\"Phương trình có một nghiệm duy nhất:\",round(-c/b,1))\n    elif c == 0:\n        print(\"Phương trình có vô số nghiệm\")\n    else:\n        print(\"Phương trình vô nghiệm\")\n\ndef GiaiPT2(a,b,c):\n    if a == 0:\n        GiaiPT1(b,c)\n    else:\n        delta = b*b - 4*a*c\n        if delta > 0:\n            x1 = (-b + sqrt(delta))/(2*a)\n            x2 = (-b - sqrt(delta))/(2*a)\n            print(\"Phương trình có hai nghiệm khác biệt\")\n            print(\"x1 =\",round(x1,1),\"x2 =\",round(x2,1))\n        elif delta == 0:\n            x = (-b / (2*a))\n            print(\"Phương trình có nghiệm kép\")\n            print(\"x1,2 = \",round(x,1))\n        else:\n            print(\"Phương trình vô nghiệm\")\n\n# Chương trình chính\na,b,c = NhapDL()\nGiaiPT2(a,b,c)\n```\n\n## Kiểm tra nhanh 2\n\n**Câu hỏi:** Nhập 0 0 5 vào giaipt.py, chương trình in gì?\nA. Phương trình có vô số nghiệm\nB. Phương trình vô nghiệm\nC. Phương trình có nghiệm kép\nD. Báo lỗi chia cho 0\n\n**Gợi ý đáp án:** B. Phương trình vô nghiệm a = 0 → GiaiPT1(0, 5): b = 0, c ≠ 0 → vô nghiệm.\n\n**Câu hỏi:** Với a = 1, b = 4, c = 4 thì delta bằng bao nhiêu?\nA. 0\nB. 32\nC. -16\nD. 16\n\n**Gợi ý đáp án:** A. 0 16 – 16 = 0 → nghiệm kép x = -2.0.\n\n## Chạy thử đáp án luyện tập\n\n```python\na = float(input(\"Nhập số thực dương: \"))\nwhile a <= 0:\n    print(\"Nhập sai, số a phải lớn hơn 0. Hãy nhập lại\")\n    a = float(input(\"Nhập số thực dương: \"))\nprint(\"Số đã nhập:\", a)\n```\n\n```python\ndef BCC(m,n):\n    for i in range(1,11):\n        for j in range(m,n+1):\n            print(j,\"x\",i,\"=\",i*j, end='\\t')\n        print()      # xuống dòng\n    print()          # cách một dòng\n\nBCC(1,5)\nBCC(6,10)\n```\n\n## Vận dụng: chạy ngay\n\n```python\ndef nam_nhuan(n):\n    if (n%400==0) or (n%4==0 and n%100!=0):\n        return True\n    else:\n        return False\n\ny1 = int(input(\"Nhập năm thứ nhất:\"))\ny2 = int(input(\"Nhập năm thứ hai:\"))\nwhile y2 <= y1:\n    print(\"Năm thứ hai phải lớn hơn năm thứ nhất. Nhập lại!\")\n    y1 = int(input(\"Nhập năm thứ nhất:\"))\n    y2 = int(input(\"Nhập năm thứ hai:\"))\nt = 0\nfor i in range(y1, y2+1):\n    if nam_nhuan(i):\n        t = t + 1\nprint(\"Từ năm \", y1, \" đến năm \", y2, \" có \", t, \" năm nhuận\")\n```\n\n```python\ndef UCLN(a,b):\n    r = a % b\n    while r != 0:\n        a = b\n        b = r\n        r = a % b\n    return b\n\na = int(input(\"Nhập số tự nhiên thứ nhất: \"))\nb = int(input(\"Nhập số tự nhiên thứ hai: \"))\nprint(\"ƯCLN của a và b là: \", UCLN(a,b))\n```\n\n```python\n# Cách viết theo công thức SGK:\n# UCLN(a, b) = UCLN(b, a % b), UCLN(a, 0) = a\ndef UCLN(a,b):\n    while b > 0:\n        a, b = b, a % b\n    return a\n\nprint(UCLN(32, 20))\nprint(UCLN(24, 36))\nprint(UCLN(7, 0))\n```\n\n## Dùng AI hỗ trợ kiểm thử và gỡ lỗi\n\nVí dụ câu hỏi (prompt) gửi trợ lí AI:\n\n```\nI am a Grade 10 student. My Python program solves\nax^2 + bx + c = 0. Suggest test cases (a, b, c)\nfor every case: two roots, a double root, no roots,\na = 0. Do not write the code for me.\n```\n\n- Nhờ AI gợi ý bộ dữ liệu kiểm thử cho đủ các trường hợp.\n- Tự chạy chương trình với từng bộ dữ liệu và so với kết quả tính tay: AI có thể sai.\n- Gặp lỗi: tự đặt điểm dừng xem biến trước, rồi mới hỏi AI vì sao.\n\n## Ôn tập: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Ôn tập: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Bốn bước viết chương trình: xác định bài toán → mô tả thuật toán → viết chương trình → kiểm thử và gỡ lỗi.\n> Kiểm thử: chạy với đủ các trường hợp (ví dụ 6 trường hợp của phương trình bậc hai).\n> Gỡ lỗi: đặt điểm dừng, chạy từng bước và quan sát giá trị các biến.\n> if … elif … else giúp viết gọn các lệnh rẽ nhánh lồng nhau.\n\n**Câu hỏi:** Phiếu ra về: với n = 18, chương trình Nhiệm vụ 1 in dãy thừa số nào?\nA. 2 x 9\nB. 2 x 3 x 3\nC. 3 x 6\nD. 18 là số nguyên tố\n\n**Gợi ý đáp án:** B. 2 x 3 x 3 18 → 9 → 3 → 1: các thừa số 2, 3, 3.\n\nVề nhà: hoàn thành Luyện tập, Vận dụng trên máy và đọc trước Bài 32: Ôn tập lập trình Python.",
+    "en": "## Key words of the lesson\n\n- define the problem; Pronunciation: /dɪˈfaɪn ðə ˈprɒbləm/; Meaning: xác định bài toán\n- algorithm; Pronunciation: /ˈælɡərɪðəm/; Meaning: thuật toán\n- flowchart; Pronunciation: /ˈfləʊtʃɑːt/; Meaning: sơ đồ khối\n- prime number; Pronunciation: /praɪm ˈnʌmbə(r)/; Meaning: số nguyên tố\n- prime factor; Pronunciation: /praɪm ˈfæktə(r)/; Meaning: thừa số nguyên tố\n- quadratic equation; Pronunciation: /kwɒˈdrætɪk ɪˈkweɪʒn/; Meaning: phương trình bậc hai\n- root; Pronunciation: /ruːt/; Meaning: nghiệm\n- test case; Pronunciation: /test keɪs/; Meaning: bộ dữ liệu kiểm thử\n- leap year; Pronunciation: /liːp jɪə(r)/; Meaning: năm nhuận\n\n## Review: prime numbers, composite numbers, quadratic equations\n\n- A prime number is a natural number greater than 1 with exactly two divisors: 1 and itself. For example: 2, 3, 5, 7, 11.\n- A composite number is a natural number greater than 1 with more than two divisors. For example: 4, 6, 8, 100 = 2 × 2 × 5 × 5.\n- 1 is neither prime nor composite.\n- For ax² + bx + c = 0 (a ≠ 0): Δ = b² – 4ac; Δ > 0: two roots, Δ = 0: a double root, Δ < 0: no real roots.\n\n## Try it: the Task 1 program\n\nTop cell: the program on the slides (with functions). Bottom cell: phantichnt.py from the textbook. Change the number in the input box and click ▶ Chạy (Run).\n\n```python\ndef prime(n):\n    C = 0\n    k = 1\n    while k < n:\n        if n % k == 0:\n            C = C + 1\n        k = k + 1\n    if C == 1:\n        return True\n    else:\n        return False\n\ndef TSNT(n):\n    k = 2\n    NT = []\n    while n > 1:\n        while n % k != 0:\n            k = k + 1\n        NT.append(k)\n        n = n // k\n    for i in range(len(NT)):\n        if i < len(NT) - 1:\n            print(NT[i], \"x\", end=\" \")\n        else:\n            print(NT[i])\n\n# Chương trình chính\nn = int(input(\"Nhập số tự nhiên n: \"))\nif n == 1:\n    print(n, \"không là số nguyên tố\")\nelif prime(n):\n    print(n, \"là số nguyên tố\")\nelse:\n    print(n, \"là hợp số\")\n    TSNT(n)\n```\n\n```python\n# phantichnt.py (SGK tr. 149)\nn = int(input(\"Nhập số tự nhiên n: \"))\nm = n\nk = 2\nNT = []\nwhile m > 1:\n    while m%k != 0:\n        k = k + 1\n    NT.append(k)\n    m = m//k\ncount = len(NT)\nif count == 0:\n    print(n,\"không là số nguyên tố\")\nelif count == 1:\n    print(n,\"là số nguyên tố\")\nelse:\n    print(n,\"là hợp số\")\n    print(n,\"=\",end = \" \")\n    for i in range(count):\n        if i < count - 1:\n            print(NT[i],\"x\",end = \" \")\n        else:\n            print(NT[i])\n```\n\n## Debugging: set a breakpoint, run step by step (textbook p. 150)\n\n1. Set a breakpoint at the line m = m//k (line 20 in the textbook picture).\n2. Run in Debug mode: the program stops before the breakpoint, and that line is highlighted.\n3. Watch the variables n, m, k, NT; click ▶ to continue.\n\n- 2; m: 100; n: 100; NT: [2]; End: –\n- 2; m: 50; n: 100; NT: [2, 2]; End: –\n- 5; m: 25; n: 100; NT: [2, 2, 5]; End: –\n- 5; m: 5; n: 100; NT: [2, 2, 5, 5]; End: –\n- –; m: –; n: –; NT: –; End: Message: 100 = 2 × 2 × 5 × 5\n\n## Quick check 1\n\n**Question:** With the function TSNT on the slides, what does TSNT(12) print?\nA. 2 x 6\nB. 2 x 2 x 3\nC. 3 x 4\nD. 12\n\n**Gợi ý đáp án:** B. 2 x 2 x 3 12 → 6 → 3 → 1, the factors are 2, 2, 3.\n\n**Question:** In the textbook program, if n = 1, what is len(NT)?\nA. 0\nB. 1\nC. 2\nD. An error\n\n**Gợi ý đáp án:** A. 0 m = 1, so the loop while m > 1 does not run; NT is empty → “1 is not a prime number”.\n\n**Question:** What is a breakpoint for?\nA. To end the program\nB. To pause and look at the variables\nC. To delete a line\nD. To save the program\n\n**Gợi ý đáp án:** B. To pause and look at the variables The program pauses at the breakpoint so we can watch the variables, then continues.\n\n## The if … elif … else structure (textbook p. 151)\n\nNested if:\n\n```\nif <điều kiện 1>:\n    <nhóm lệnh 1>\nelse:\n    if <điều kiện 2>:\n        <nhóm lệnh 2>\n    else:\n        <nhóm lệnh 3>\n```\n\nShorter with elif:\n\n```\nif <điều kiện 1>:\n    <nhóm lệnh 1>\nelif <điều kiện 2>:\n    <nhóm lệnh 2>\nelse:\n    <nhóm lệnh 3>\n```\n\n> The if … elif … else structure can be nested many times.\n\n## Try it: giaipt.py\n\nEnter a, b, c on one line, separated by spaces. Try all 6 cases: 1 -3 2 · 1 2 1 · 1 0 1 · 0 2 -4 · 0 0 0 · 0 0 5.\n\n```python\ndef sqrt(x):\n    return x**0.5\n\ndef NhapDL():\n    s = input(\"Nhập ba số a, b, c cách nhau bởi dấu cách: \")\n    snum = s.split()\n    return float(snum[0]), float(snum[1]), float(snum[2])\n\ndef GiaiPT1(b,c):\n    if b != 0:\n        print(\"Phương trình có một nghiệm duy nhất:\",round(-c/b,1))\n    elif c == 0:\n        print(\"Phương trình có vô số nghiệm\")\n    else:\n        print(\"Phương trình vô nghiệm\")\n\ndef GiaiPT2(a,b,c):\n    if a == 0:\n        GiaiPT1(b,c)\n    else:\n        delta = b*b - 4*a*c\n        if delta > 0:\n            x1 = (-b + sqrt(delta))/(2*a)\n            x2 = (-b - sqrt(delta))/(2*a)\n            print(\"Phương trình có hai nghiệm khác biệt\")\n            print(\"x1 =\",round(x1,1),\"x2 =\",round(x2,1))\n        elif delta == 0:\n            x = (-b / (2*a))\n            print(\"Phương trình có nghiệm kép\")\n            print(\"x1,2 = \",round(x,1))\n        else:\n            print(\"Phương trình vô nghiệm\")\n\n# Chương trình chính\na,b,c = NhapDL()\nGiaiPT2(a,b,c)\n```\n\n## Quick check 2\n\n**Question:** We enter 0 0 5 into giaipt.py. What is printed?\nA. Infinitely many roots\nB. No roots\nC. A double root\nD. A division-by-zero error\n\n**Gợi ý đáp án:** B. No roots a = 0 → GiaiPT1(0, 5): b = 0 and c ≠ 0 → no roots.\n\n**Question:** With a = 1, b = 4, c = 4, what is delta?\nA. 0\nB. 32\nC. -16\nD. 16\n\n**Gợi ý đáp án:** A. 0 16 – 16 = 0 → a double root x = -2.0.\n\n## Run the exercise answers\n\n```python\na = float(input(\"Nhập số thực dương: \"))\nwhile a <= 0:\n    print(\"Nhập sai, số a phải lớn hơn 0. Hãy nhập lại\")\n    a = float(input(\"Nhập số thực dương: \"))\nprint(\"Số đã nhập:\", a)\n```\n\n```python\ndef BCC(m,n):\n    for i in range(1,11):\n        for j in range(m,n+1):\n            print(j,\"x\",i,\"=\",i*j, end='\\t')\n        print()      # xuống dòng\n    print()          # cách một dòng\n\nBCC(1,5)\nBCC(6,10)\n```\n\n## Application: try it now\n\n```python\ndef nam_nhuan(n):\n    if (n%400==0) or (n%4==0 and n%100!=0):\n        return True\n    else:\n        return False\n\ny1 = int(input(\"Nhập năm thứ nhất:\"))\ny2 = int(input(\"Nhập năm thứ hai:\"))\nwhile y2 <= y1:\n    print(\"Năm thứ hai phải lớn hơn năm thứ nhất. Nhập lại!\")\n    y1 = int(input(\"Nhập năm thứ nhất:\"))\n    y2 = int(input(\"Nhập năm thứ hai:\"))\nt = 0\nfor i in range(y1, y2+1):\n    if nam_nhuan(i):\n        t = t + 1\nprint(\"Từ năm \", y1, \" đến năm \", y2, \" có \", t, \" năm nhuận\")\n```\n\n```python\ndef UCLN(a,b):\n    r = a % b\n    while r != 0:\n        a = b\n        b = r\n        r = a % b\n    return b\n\na = int(input(\"Nhập số tự nhiên thứ nhất: \"))\nb = int(input(\"Nhập số tự nhiên thứ hai: \"))\nprint(\"ƯCLN của a và b là: \", UCLN(a,b))\n```\n\n```python\n# Cách viết theo công thức SGK:\n# UCLN(a, b) = UCLN(b, a % b), UCLN(a, 0) = a\ndef UCLN(a,b):\n    while b > 0:\n        a, b = b, a % b\n    return a\n\nprint(UCLN(32, 20))\nprint(UCLN(24, 36))\nprint(UCLN(7, 0))\n```\n\n## Using AI to help with testing and debugging\n\nExample prompt for an AI assistant:\n\n```\nI am a Grade 10 student. My Python program solves\nax^2 + bx + c = 0. Suggest test cases (a, b, c)\nfor every case: two roots, a double root, no roots,\na = 0. Do not write the code for me.\n```\n\n- Ask AI to suggest test cases that cover every case.\n- Run your program with each test case and compare with your own calculation: AI can be wrong.\n- If there is a bug, set a breakpoint and watch the variables first, then ask AI why.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> Four steps: define the problem → describe the algorithm → write the program → test and debug.\n> Testing: run the program with every case (for example the 6 cases of the quadratic equation).\n> Debugging: set a breakpoint, run step by step and watch the variables.\n> if … elif … else makes nested branches shorter.\n\n**Question:** Exit ticket: for n = 18, which factors does the Task 1 program print?\nA. 2 x 9\nB. 2 x 3 x 3\nC. 3 x 6\nD. 18 is prime\n\n**Gợi ý đáp án:** B. 2 x 3 x 3 18 → 9 → 3 → 1: the factors are 2, 3, 3.\n\nHomework: finish the Exercises and Applications on the computer and read Lesson 32: Python programming review."
+  },
+  "thuatNgu": [
+    {
+      "en": "define the problem",
+      "ipa": "/dɪˈfaɪn ðə ˈprɒbləm/",
+      "vi": "xác định bài toán",
+      "ghiChu": ""
+    },
+    {
+      "en": "algorithm",
+      "ipa": "/ˈælɡərɪðəm/",
+      "vi": "thuật toán",
+      "ghiChu": ""
+    },
+    {
+      "en": "flowchart",
+      "ipa": "/ˈfləʊtʃɑːt/",
+      "vi": "sơ đồ khối",
+      "ghiChu": ""
+    },
+    {
+      "en": "prime number",
+      "ipa": "/praɪm ˈnʌmbə(r)/",
+      "vi": "số nguyên tố",
+      "ghiChu": ""
+    },
+    {
+      "en": "prime factor",
+      "ipa": "/praɪm ˈfæktə(r)/",
+      "vi": "thừa số nguyên tố",
+      "ghiChu": ""
+    },
+    {
+      "en": "quadratic equation",
+      "ipa": "/kwɒˈdrætɪk ɪˈkweɪʒn/",
+      "vi": "phương trình bậc hai",
+      "ghiChu": ""
+    },
+    {
+      "en": "root",
+      "ipa": "/ruːt/",
+      "vi": "nghiệm",
+      "ghiChu": ""
+    },
+    {
+      "en": "test case",
+      "ipa": "/test keɪs/",
+      "vi": "bộ dữ liệu kiểm thử",
+      "ghiChu": ""
+    },
+    {
+      "en": "leap year",
+      "ipa": "/liːp jɪə(r)/",
+      "vi": "năm nhuận",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội",
+      "ghiChu": ""
+    },
+    {
+      "en": "spell",
+      "ipa": "/spel/",
+      "vi": "đánh vần",
+      "ghiChu": ""
+    },
+    {
+      "en": "composite number",
+      "ipa": "/ˈkɒmpəzɪt ˈnʌmbə(r)/",
+      "vi": "hợp số",
+      "ghiChu": ""
+    },
+    {
+      "en": "divisor",
+      "ipa": "/dɪˈvaɪzə(r)/",
+      "vi": "ước",
+      "ghiChu": ""
+    },
+    {
+      "en": "breakpoint",
+      "ipa": "/ˈbreɪkpɔɪnt/",
+      "vi": "điểm dừng",
+      "ghiChu": ""
+    },
+    {
+      "en": "step by step",
+      "ipa": "/step baɪ step/",
+      "vi": "từng bước",
+      "ghiChu": ""
+    },
+    {
+      "en": "variable",
+      "ipa": "/ˈveəriəbl/",
+      "vi": "biến",
+      "ghiChu": ""
+    },
+    {
+      "en": "model",
+      "ipa": "/ˈmɒdl/",
+      "vi": "mô hình",
+      "ghiChu": ""
+    },
+    {
+      "en": "structure",
+      "ipa": "/ˈstrʌktʃə(r)/",
+      "vi": "cấu trúc",
+      "ghiChu": ""
+    },
+    {
+      "en": "prompt",
+      "ipa": "/prɒmpt/",
+      "vi": "câu lệnh/câu hỏi gửi AI",
+      "ghiChu": ""
+    },
+    {
+      "en": "hint",
+      "ipa": "/hɪnt/",
+      "vi": "gợi ý",
+      "ghiChu": ""
+    },
+    {
+      "en": "artificial intelligence (AI)",
+      "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "vi": "trí tuệ nhân tạo",
+      "ghiChu": ""
+    },
+    {
+      "en": "box",
+      "ipa": "/bɒks/",
+      "vi": "hộp",
+      "ghiChu": ""
+    },
+    {
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "vi": "may mắn",
+      "ghiChu": ""
+    },
+    {
+      "en": "point",
+      "ipa": "/pɔɪnt/",
+      "vi": "điểm",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    },
+    {
+      "en": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "vi": "câu phát biểu",
+      "ghiChu": ""
+    }
+  ]
+}

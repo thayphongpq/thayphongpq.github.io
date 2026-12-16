@@ -1,0 +1,146 @@
+{
+  "ten": {
+    "vi": "Tiêu đề bài",
+    "en": "Title"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Từ vựng của bài\n\n- data type; Phát âm: /ˈdeɪtə taɪp/; Nghĩa: kiểu dữ liệu\n- assignment; Phát âm: /əˈsaɪnmənt/; Nghĩa: phép gán\n- loop; Phát âm: /luːp/; Nghĩa: vòng lặp\n- list; Phát âm: /lɪst/; Nghĩa: danh sách\n- string; Phát âm: /strɪŋ/; Nghĩa: xâu kí tự\n- function; Phát âm: /ˈfʌŋkʃn/; Nghĩa: hàm\n- weight; Phát âm: /weɪt/; Nghĩa: trọng lượng\n- valid; Phát âm: /ˈvælɪd/; Nghĩa: hợp lệ\n- sort; Phát âm: /sɔːt/; Nghĩa: sắp xếp\n\n## Kiểm tra nhanh: ôn tập kiến thức\n\n**Câu hỏi:** s = \"Xin chào\". len(s) bằng bao nhiêu?\nA. 7\nB. 8\nC. 2\nD. 9\n\n**Gợi ý đáp án:** B. 8 8 kí tự: X, i, n, dấu cách, c, h, à, o.\n\n**Câu hỏi:** \"Nguyễn Thị Mai Hương\".split() cho bao nhiêu phần tử?\nA. 1\nB. 3\nC. 4\nD. 20\n\n**Gợi ý đáp án:** C. 4 Tách theo dấu cách: ['Nguyễn', 'Thị', 'Mai', 'Hương'].\n\n**Câu hỏi:** Kết quả của int(\"7\") + 3?\nA. \"73\"\nB. 10\nC. Báo lỗi\nD. 73\n\n**Gợi ý đáp án:** B. 10 int(\"7\") = 7, 7 + 3 = 10.\n\n## Thử ngay: tách họ, đệm, tên\n\nĐổi họ tên trong ô “Dữ liệu vào” (thử tên của em, tên 2 từ, tên 5 từ) rồi bấm ▶ Chạy.\n\n```python\nhoten = input(\"Nhập họ tên đầy đủ của em: \")\nslist = hoten.split()\nn = len(slist)\nho = slist[0]\nten = slist[n-1]\ndem = \" \".join(slist[1:n-1])\nprint(\"Tên của em là\", ten)\nprint(\"Họ của em là\", ho)\nif n > 2:\n    print(\"Đệm của em là\", dem)\n```\n\n## Thử ngay: weight.py\n\nDòng 1 của “Dữ liệu vào”: trọng lượng (N); dòng 2: số thứ tự hành tinh (1–6).\n\n```python\ndef string(w):\n    s = \"\"\n    for i in range(len(w)):\n        s = s+str(i+1)+\". \"+w[i] + \" \"\n    return s\nplanet = [\"Mặt Trăng\",\"Hỏa Tinh\",\"Kim Tinh\",\"Mộc Tinh\",\"Thổ Tinh\",\"Mặt Trời\"]\ngravities = [1.62, 3.711, 8.83, 24.79, 10.44, 274.0]\nP_earth = float(input(\"Nhập trọng lượng của em, tính theo N: \"))\nk = int(input(\"Nhập số thứ tự hành tinh\\n\"+string(planet)+\": \"))\nGrp = gravities[k-1]\nP = round(P_earth*Grp/9.8,3)\nprint(\"Trọng lượng của em trên\",planet[k-1],\"là:\",P,\"N\")\n```\n\n```python\n# Thêm: in trọng lượng trên TẤT CẢ các hành tinh\nplanet = [\"Mặt Trăng\",\"Hỏa Tinh\",\"Kim Tinh\",\"Mộc Tinh\",\"Thổ Tinh\",\"Mặt Trời\"]\ngravities = [1.62, 3.711, 8.83, 24.79, 10.44, 274.0]\nP_earth = 588\nfor i in range(len(planet)):\n    print(planet[i], \":\", round(P_earth*gravities[i]/9.8, 3), \"N\")\n```\n\n## Thử ngay: date.py\n\nThử: 08-02-2021 · 29-02-2020 · 29-02-2021 · 29-02-1900 · 29-02-2000 · 31-04-2022 · 15-13-2022.\n\n```python\nthang = [31,28,31,30,31,30,31,31,30,31,30,31]\ndef nhuan(year):\n    return year%400 == 0 or (year%4 == 0 and year%100 != 0)\ndate = input(\"Nhập thời gian theo dạng ngày - tháng - năm: \")\ntg = date.split(\"-\")\nday,month,year = int(tg[0]),int(tg[1]),int(tg[2])\nif nhuan(year):\n    thang[1] = 29\nelse:\n    thang[1] = 28\nif year > 0 and 1 <= month <= 12 and 1<= day <= thang[month-1]:\n    print(day,\"-\",month,\"-\",year, \"là hợp lệ\")\nelse:\n    print(\"Bộ dữ liệu đã nhập không hợp lệ\")\n```\n\n## Kiểm tra nhanh: ba nhiệm vụ\n\n**Câu hỏi:** slist = [\"Lê\", \"Văn\", \"Tám\"], n = 3. \" \".join(slist[1:n-1]) là gì?\nA. \"Văn\"\nB. \"Văn Tám\"\nC. \"Lê Văn\"\nD. \"\"\n\n**Gợi ý đáp án:** A. \"Văn\" slist[1:2] = [\"Văn\"].\n\n**Câu hỏi:** Trọng lượng trên Trái Đất 490 N. Trên Mặt Trăng (g = 1.62) là bao nhiêu?\nA. 81.0 N\nB. 793.8 N\nC. 302.5 N\nD. 50 N\n\n**Gợi ý đáp án:** A. 81.0 N 490 × 1.62 / 9.8 = 81.0.\n\n**Câu hỏi:** Ngày 29-02-1900 có hợp lệ không?\nA. Hợp lệ\nB. Không hợp lệ\n\n**Gợi ý đáp án:** B. Không hợp lệ 1900 chia hết cho 100 nhưng không chia hết cho 400 → không nhuận.\n\n## Chạy thử: sắp xếp danh sách lớp\n\nDòng 1 của “Dữ liệu vào”: số học sinh n; các dòng sau: mỗi dòng một họ tên.\n\n```python\ndef Sapxep(A):\n    B = A.copy()\n    for i in range(1,len(B)):\n        j = i\n        while j > 0 and B[j] < B[j-1]:\n            B[j],B[j-1] = B[j-1],B[j]\n            j = j - 1\n    return B\n#Chương trình chính:\nA = []\nn = int(input(\"Nhập số học sinh của lớp: \"))\nfor k in range(n):\n    hoten = input(\"Nhập họ tên học sinh thứ \"+str(k+1)+\": \")\n    A.append(hoten)\nB = Sapxep(A)\nprint(\"Danh sách lớp theo tên đã sắp xếp là:\")\nfor hs in B:\n    print(hs)\n```\n\n## Chạy thử Vận dụng 1\n\n```python\ndef nhuan(year):\n    return year%400==0 or (year%4==0 and year%100!=0)\ndef day_of_year(year):\n    if nhuan(year):\n        return 366\n    return 365\ndef tinh_nam(d):\n    year = 1900\n    n_day = day_of_year(year)\n    day = d\n    while n_day <= d:\n        day = d - n_day\n        year = year + 1\n        n_day = n_day + day_of_year(year)\n    if day == 0:\n        year = year - 1\n        day = day_of_year(year)\n    return year, day\ndef tinh_thang(year, day):\n    month = [31,28,31,30,31,30,31,31,30,31,30,31]\n    if nhuan(year):\n        month[1] = 29\n    mm = 0\n    n_day = month[mm]\n    dd = day\n    while n_day <= day and mm < 11:\n        dd = day - n_day\n        mm = mm + 1\n        n_day = n_day + month[mm]\n    if dd == 0:\n        mm = mm - 1\n        dd = month[mm]\n    return mm+1, dd\n# Chương trình chính:\nd = int(input(\"Nhập số ngày tính từ 1/1/1900: \"))\nyear, day = tinh_nam(d)\nmm, dd = tinh_thang(year, day)\nprint(\"Đó là ngày\", dd, \"tháng\", mm, \"năm\", year)\n```\n\n```python\ndef nhuan(year):\n    return year%400==0 or (year%4==0 and year%100!=0)\ndef day_of_year(year):\n    if nhuan(year):\n        return 366\n    return 365\ndef hople(year, mm, day):\n    month = [31,28,31,30,31,30,31,31,30,31,30,31]\n    if nhuan(year):\n        month[1] = 29\n    if mm < 1 or mm > 12:\n        return False\n    if day < 1 or day > month[mm-1]:\n        return False\n    return True\ndef day_thang(year, mm, dd):\n    month = [31,28,31,30,31,30,31,31,30,31,30,31]\n    if nhuan(year):\n        month[1] = 29\n    D = 0\n    for i in range(mm-1):\n        D = D + month[i]\n    D = D + dd\n    return D\ndef day_nam(year, day):\n    D = 0\n    for k in range(1900, year):\n        D = D + day_of_year(k)\n    D = D + day\n    return D\n# Chương trình chính:\nmsg = input(\"Nhập ngày - tháng - năm: \")\nA = msg.split(\"-\")\ndd, mm, year = int(A[0]), int(A[1]), int(A[2])\nif hople(year, mm, dd):\n    D = day_thang(year, mm, dd)\n    print(day_nam(year, D))\nelse:\n    print(\"Nhập sai\")\n```\n\n## Chạy thử Vận dụng 2\n\nDòng 1: số học sinh; các dòng sau: họ tên. Thử thêm Đỗ Văn An, Bùi Thị An.\n\n```python\nAlphabet = \" AÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬBCDĐEÈÉẺẼẸÊỀẾỂỄỆGHIÌÍỈĨỊKLMNOÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢPQRSTUÙÚỦŨỤƯỪỨỬỮỰVXYỲÝỶỸỴaàáảãạăằắẳẵặâầấẩẫậbcdđeèéẻẽẹêềếểễệghiìíỉĩịklmnoòóỏõọôồốổỗộơờớởỡợpqrstuùúủũụưừứửữựvxyỳýỷỹỵ\"\nMAX = 30\ndef so_sanh(s1,s2):\n    m = min(len(s1),len(s2))\n    k = 0\n    while k < m:\n        ch1,ch2 = s1[k],s2[k]\n        if Alphabet.index(ch1) < Alphabet.index(ch2):\n            return -1\n        if Alphabet.index(ch1) > Alphabet.index(ch2):\n            return 1\n        k = k + 1\n    if len(s1) < len(s2):\n        return -1\n    elif len(s1) > len(s2):\n        return 1\n    else:\n        return 0\ndef tach_ten(hoten):\n    sline = hoten.split()\n    return sline[len(sline)-1]\ndef space(k):\n    return \" \"*k\ndef transform(A):\n    B = []\n    for s in A:\n        ten = tach_ten(s)\n        tenmoi = ten+space(MAX-len(ten))+s\n        B.append(tenmoi)\n    return B\ndef sap_xep(A):\n    hs = A.copy()\n    B = transform(A)\n    for i in range(1,len(B)):\n        j = i\n        while j > 0 and so_sanh(B[j],B[j-1]) == -1:\n            B[j],B[j-1] = B[j-1],B[j]\n            hs[j],hs[j-1] = hs[j-1],hs[j]\n            j = j - 1\n    return hs\n#Chương trình chính:\nA = []\nn = int(input(\"Nhập số học sinh của lớp: \"))\nfor k in range(n):\n    hoten = input(\"Nhập học sinh thứ \"+str(k+1)+\": \")\n    A.append(hoten)\nhs = sap_xep(A)\nprint(\"Danh sách học sinh trong lớp: \")\nfor s in hs:\n    print(s)\n```\n\n## Chạy thử Vận dụng 3\n\n```python\nfrom math import sqrt\nn = int(input(\"Nhập số tự nhiên n: \"))\nm = n\nk = 2\nNT = []\nwhile m > 1:\n    while m%k != 0:\n        if k < sqrt(m):\n            k = k + 1\n        else:\n            k = m\n    NT.append(k)\n    m = m//k\ncount = len(NT)\nif count == 0:\n    print(n, \"không là số nguyên tố\")\nelif count == 1:\n    print(n, \"là số nguyên tố\")\nelse:\n    print(n, \"là hợp số\")\n    print(n, \"=\", end=\" \")\n    for i in range(count):\n        if i < count-1:\n            print(NT[i], \"x\", end=\" \")\n        else:\n            print(NT[i])\n```\n\n## Dùng AI để hiểu thông báo lỗi\n\nVí dụ câu hỏi (prompt) gửi trợ lí AI:\n\n```\nI am a Grade 10 student. My Python program sorts names.\nIt stops with: TypeError: object of type 'NoneType'\nhas no len(). Here is my function transform(A) …\nExplain the error in simple English. Do not rewrite\nmy whole program.\n```\n\n- Gửi đúng thông báo lỗi và đoạn mã liên quan, hỏi AI giải thích nguyên nhân.\n- Tự sửa và chạy lại để kiểm chứng – AI có thể sai.\n- Không đưa danh sách lớp thật, họ tên, ngày sinh thật của bạn bè lên AI.\n\n## Ôn tập: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Ôn tập: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Ôn lại: kiểu dữ liệu, biến, vào ra, if, for, while, danh sách, xâu, hàm.\n> split() tách xâu thành danh sách; \" \".join() nối danh sách thành xâu.\n> Bài toán liên môn: dùng công thức vật lí P = P0 × g / 9.8, quy tắc năm nhuận, thứ tự bảng chữ cái.\n> Luôn kiểm thử với nhiều bộ dữ liệu, kể cả trường hợp đặc biệt.\n\n```\nhoten = \"Phạm Minh Đức\"\nslist = hoten.split()\nprint(slist[-1], len(slist))\n```\n\n**Câu hỏi:** Phiếu ra về: đoạn lệnh trên in ra gì?\nA. Phạm 3\nB. Đức 3\nC. Đức 13\nD. Minh 3\n\n**Gợi ý đáp án:** B. Đức 3 slist[-1] là từ cuối \"Đức\"; danh sách có 3 từ.\n\nVề nhà: hoàn thành Vận dụng trên máy và ôn tập Chủ đề 5 để kiểm tra.",
+    "en": "## Key words of the lesson\n\n- data type; Pronunciation: /ˈdeɪtə taɪp/; Meaning: kiểu dữ liệu\n- assignment; Pronunciation: /əˈsaɪnmənt/; Meaning: phép gán\n- loop; Pronunciation: /luːp/; Meaning: vòng lặp\n- list; Pronunciation: /lɪst/; Meaning: danh sách\n- string; Pronunciation: /strɪŋ/; Meaning: xâu kí tự\n- function; Pronunciation: /ˈfʌŋkʃn/; Meaning: hàm\n- weight; Pronunciation: /weɪt/; Meaning: trọng lượng\n- valid; Pronunciation: /ˈvælɪd/; Meaning: hợp lệ\n- sort; Pronunciation: /sɔːt/; Meaning: sắp xếp\n\n## Quick check: review\n\n**Question:** s = \"Xin chào\". What is len(s)?\nA. 7\nB. 8\nC. 2\nD. 9\n\n**Gợi ý đáp án:** B. 8 8 characters: X, i, n, space, c, h, à, o.\n\n**Question:** How many elements does \"Nguyễn Thị Mai Hương\".split() give?\nA. 1\nB. 3\nC. 4\nD. 20\n\n**Gợi ý đáp án:** C. 4 Split at the spaces: ['Nguyễn', 'Thị', 'Mai', 'Hương'].\n\n**Question:** What is int(\"7\") + 3?\nA. \"73\"\nB. 10\nC. An error\nD. 73\n\n**Gợi ý đáp án:** B. 10 int(\"7\") = 7, 7 + 3 = 10.\n\n## Try it: family, middle and given names\n\nChange the name in the input box (try your own name, a 2-word name, a 5-word name) and click ▶ Chạy (Run).\n\n```python\nhoten = input(\"Nhập họ tên đầy đủ của em: \")\nslist = hoten.split()\nn = len(slist)\nho = slist[0]\nten = slist[n-1]\ndem = \" \".join(slist[1:n-1])\nprint(\"Tên của em là\", ten)\nprint(\"Họ của em là\", ho)\nif n > 2:\n    print(\"Đệm của em là\", dem)\n```\n\n## Try it: weight.py\n\nInput line 1: your weight (N); line 2: the planet number (1–6).\n\n```python\ndef string(w):\n    s = \"\"\n    for i in range(len(w)):\n        s = s+str(i+1)+\". \"+w[i] + \" \"\n    return s\nplanet = [\"Mặt Trăng\",\"Hỏa Tinh\",\"Kim Tinh\",\"Mộc Tinh\",\"Thổ Tinh\",\"Mặt Trời\"]\ngravities = [1.62, 3.711, 8.83, 24.79, 10.44, 274.0]\nP_earth = float(input(\"Nhập trọng lượng của em, tính theo N: \"))\nk = int(input(\"Nhập số thứ tự hành tinh\\n\"+string(planet)+\": \"))\nGrp = gravities[k-1]\nP = round(P_earth*Grp/9.8,3)\nprint(\"Trọng lượng của em trên\",planet[k-1],\"là:\",P,\"N\")\n```\n\n```python\n# Thêm: in trọng lượng trên TẤT CẢ các hành tinh\nplanet = [\"Mặt Trăng\",\"Hỏa Tinh\",\"Kim Tinh\",\"Mộc Tinh\",\"Thổ Tinh\",\"Mặt Trời\"]\ngravities = [1.62, 3.711, 8.83, 24.79, 10.44, 274.0]\nP_earth = 588\nfor i in range(len(planet)):\n    print(planet[i], \":\", round(P_earth*gravities[i]/9.8, 3), \"N\")\n```\n\n## Try it: date.py\n\nTry: 08-02-2021 · 29-02-2020 · 29-02-2021 · 29-02-1900 · 29-02-2000 · 31-04-2022 · 15-13-2022.\n\n```python\nthang = [31,28,31,30,31,30,31,31,30,31,30,31]\ndef nhuan(year):\n    return year%400 == 0 or (year%4 == 0 and year%100 != 0)\ndate = input(\"Nhập thời gian theo dạng ngày - tháng - năm: \")\ntg = date.split(\"-\")\nday,month,year = int(tg[0]),int(tg[1]),int(tg[2])\nif nhuan(year):\n    thang[1] = 29\nelse:\n    thang[1] = 28\nif year > 0 and 1 <= month <= 12 and 1<= day <= thang[month-1]:\n    print(day,\"-\",month,\"-\",year, \"là hợp lệ\")\nelse:\n    print(\"Bộ dữ liệu đã nhập không hợp lệ\")\n```\n\n## Quick check: the three tasks\n\n**Question:** slist = [\"Lê\", \"Văn\", \"Tám\"], n = 3. What is \" \".join(slist[1:n-1])?\nA. \"Văn\"\nB. \"Văn Tám\"\nC. \"Lê Văn\"\nD. \"\"\n\n**Gợi ý đáp án:** A. \"Văn\" slist[1:2] = [\"Văn\"].\n\n**Question:** Your weight on the Earth is 490 N. What is it on the Moon (g = 1.62)?\nA. 81.0 N\nB. 793.8 N\nC. 302.5 N\nD. 50 N\n\n**Gợi ý đáp án:** A. 81.0 N 490 × 1.62 / 9.8 = 81.0.\n\n**Question:** Is 29-02-1900 a valid date?\nA. Valid\nB. Not valid\n\n**Gợi ý đáp án:** B. Not valid 1900 is divisible by 100 but not by 400 → not a leap year.\n\n## Run it: sort the class list\n\nInput line 1: the number of students n; the next lines: one full name per line.\n\n```python\ndef Sapxep(A):\n    B = A.copy()\n    for i in range(1,len(B)):\n        j = i\n        while j > 0 and B[j] < B[j-1]:\n            B[j],B[j-1] = B[j-1],B[j]\n            j = j - 1\n    return B\n#Chương trình chính:\nA = []\nn = int(input(\"Nhập số học sinh của lớp: \"))\nfor k in range(n):\n    hoten = input(\"Nhập họ tên học sinh thứ \"+str(k+1)+\": \")\n    A.append(hoten)\nB = Sapxep(A)\nprint(\"Danh sách lớp theo tên đã sắp xếp là:\")\nfor hs in B:\n    print(hs)\n```\n\n## Run Application 1\n\n```python\ndef nhuan(year):\n    return year%400==0 or (year%4==0 and year%100!=0)\ndef day_of_year(year):\n    if nhuan(year):\n        return 366\n    return 365\ndef tinh_nam(d):\n    year = 1900\n    n_day = day_of_year(year)\n    day = d\n    while n_day <= d:\n        day = d - n_day\n        year = year + 1\n        n_day = n_day + day_of_year(year)\n    if day == 0:\n        year = year - 1\n        day = day_of_year(year)\n    return year, day\ndef tinh_thang(year, day):\n    month = [31,28,31,30,31,30,31,31,30,31,30,31]\n    if nhuan(year):\n        month[1] = 29\n    mm = 0\n    n_day = month[mm]\n    dd = day\n    while n_day <= day and mm < 11:\n        dd = day - n_day\n        mm = mm + 1\n        n_day = n_day + month[mm]\n    if dd == 0:\n        mm = mm - 1\n        dd = month[mm]\n    return mm+1, dd\n# Chương trình chính:\nd = int(input(\"Nhập số ngày tính từ 1/1/1900: \"))\nyear, day = tinh_nam(d)\nmm, dd = tinh_thang(year, day)\nprint(\"Đó là ngày\", dd, \"tháng\", mm, \"năm\", year)\n```\n\n```python\ndef nhuan(year):\n    return year%400==0 or (year%4==0 and year%100!=0)\ndef day_of_year(year):\n    if nhuan(year):\n        return 366\n    return 365\ndef hople(year, mm, day):\n    month = [31,28,31,30,31,30,31,31,30,31,30,31]\n    if nhuan(year):\n        month[1] = 29\n    if mm < 1 or mm > 12:\n        return False\n    if day < 1 or day > month[mm-1]:\n        return False\n    return True\ndef day_thang(year, mm, dd):\n    month = [31,28,31,30,31,30,31,31,30,31,30,31]\n    if nhuan(year):\n        month[1] = 29\n    D = 0\n    for i in range(mm-1):\n        D = D + month[i]\n    D = D + dd\n    return D\ndef day_nam(year, day):\n    D = 0\n    for k in range(1900, year):\n        D = D + day_of_year(k)\n    D = D + day\n    return D\n# Chương trình chính:\nmsg = input(\"Nhập ngày - tháng - năm: \")\nA = msg.split(\"-\")\ndd, mm, year = int(A[0]), int(A[1]), int(A[2])\nif hople(year, mm, dd):\n    D = day_thang(year, mm, dd)\n    print(day_nam(year, D))\nelse:\n    print(\"Nhập sai\")\n```\n\n## Run Application 2\n\nLine 1: the number of students; next lines: full names. Try adding Đỗ Văn An, Bùi Thị An.\n\n```python\nAlphabet = \" AÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬBCDĐEÈÉẺẼẸÊỀẾỂỄỆGHIÌÍỈĨỊKLMNOÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢPQRSTUÙÚỦŨỤƯỪỨỬỮỰVXYỲÝỶỸỴaàáảãạăằắẳẵặâầấẩẫậbcdđeèéẻẽẹêềếểễệghiìíỉĩịklmnoòóỏõọôồốổỗộơờớởỡợpqrstuùúủũụưừứửữựvxyỳýỷỹỵ\"\nMAX = 30\ndef so_sanh(s1,s2):\n    m = min(len(s1),len(s2))\n    k = 0\n    while k < m:\n        ch1,ch2 = s1[k],s2[k]\n        if Alphabet.index(ch1) < Alphabet.index(ch2):\n            return -1\n        if Alphabet.index(ch1) > Alphabet.index(ch2):\n            return 1\n        k = k + 1\n    if len(s1) < len(s2):\n        return -1\n    elif len(s1) > len(s2):\n        return 1\n    else:\n        return 0\ndef tach_ten(hoten):\n    sline = hoten.split()\n    return sline[len(sline)-1]\ndef space(k):\n    return \" \"*k\ndef transform(A):\n    B = []\n    for s in A:\n        ten = tach_ten(s)\n        tenmoi = ten+space(MAX-len(ten))+s\n        B.append(tenmoi)\n    return B\ndef sap_xep(A):\n    hs = A.copy()\n    B = transform(A)\n    for i in range(1,len(B)):\n        j = i\n        while j > 0 and so_sanh(B[j],B[j-1]) == -1:\n            B[j],B[j-1] = B[j-1],B[j]\n            hs[j],hs[j-1] = hs[j-1],hs[j]\n            j = j - 1\n    return hs\n#Chương trình chính:\nA = []\nn = int(input(\"Nhập số học sinh của lớp: \"))\nfor k in range(n):\n    hoten = input(\"Nhập học sinh thứ \"+str(k+1)+\": \")\n    A.append(hoten)\nhs = sap_xep(A)\nprint(\"Danh sách học sinh trong lớp: \")\nfor s in hs:\n    print(s)\n```\n\n## Run Application 3\n\n```python\nfrom math import sqrt\nn = int(input(\"Nhập số tự nhiên n: \"))\nm = n\nk = 2\nNT = []\nwhile m > 1:\n    while m%k != 0:\n        if k < sqrt(m):\n            k = k + 1\n        else:\n            k = m\n    NT.append(k)\n    m = m//k\ncount = len(NT)\nif count == 0:\n    print(n, \"không là số nguyên tố\")\nelif count == 1:\n    print(n, \"là số nguyên tố\")\nelse:\n    print(n, \"là hợp số\")\n    print(n, \"=\", end=\" \")\n    for i in range(count):\n        if i < count-1:\n            print(NT[i], \"x\", end=\" \")\n        else:\n            print(NT[i])\n```\n\n## Using AI to understand error messages\n\nExample prompt for an AI assistant:\n\n```\nI am a Grade 10 student. My Python program sorts names.\nIt stops with: TypeError: object of type 'NoneType'\nhas no len(). Here is my function transform(A) …\nExplain the error in simple English. Do not rewrite\nmy whole program.\n```\n\n- Send the exact error message and the related code; ask AI to explain the cause.\n- Fix it yourself and run it again to check – AI can be wrong.\n- Never put a real class list, real names or birthdays of your friends into AI.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> Review: data types, variables, input/output, if, for, while, lists, strings, functions.\n> split() turns a string into a list; \" \".join() turns a list into a string.\n> Interdisciplinary problems: the physics formula P = P0 × g / 9.8, the leap-year rule, the alphabet order.\n> Always test with many inputs, including special cases.\n\n```\nhoten = \"Phạm Minh Đức\"\nslist = hoten.split()\nprint(slist[-1], len(slist))\n```\n\n**Question:** Exit ticket: what does the code above print?\nA. Phạm 3\nB. Đức 3\nC. Đức 13\nD. Minh 3\n\n**Gợi ý đáp án:** B. Đức 3 slist[-1] is the last word \"Đức\"; the list has 3 words.\n\nHomework: finish the Applications on the computer and review Topic 5 for the test."
+  },
+  "thuatNgu": [
+    {
+      "en": "data type",
+      "ipa": "/ˈdeɪtə taɪp/",
+      "vi": "kiểu dữ liệu",
+      "ghiChu": ""
+    },
+    {
+      "en": "assignment",
+      "ipa": "/əˈsaɪnmənt/",
+      "vi": "phép gán",
+      "ghiChu": ""
+    },
+    {
+      "en": "loop",
+      "ipa": "/luːp/",
+      "vi": "vòng lặp",
+      "ghiChu": ""
+    },
+    {
+      "en": "list",
+      "ipa": "/lɪst/",
+      "vi": "danh sách",
+      "ghiChu": ""
+    },
+    {
+      "en": "string",
+      "ipa": "/strɪŋ/",
+      "vi": "xâu kí tự",
+      "ghiChu": ""
+    },
+    {
+      "en": "function",
+      "ipa": "/ˈfʌŋkʃn/",
+      "vi": "hàm",
+      "ghiChu": ""
+    },
+    {
+      "en": "weight",
+      "ipa": "/weɪt/",
+      "vi": "trọng lượng",
+      "ghiChu": ""
+    },
+    {
+      "en": "valid",
+      "ipa": "/ˈvælɪd/",
+      "vi": "hợp lệ",
+      "ghiChu": ""
+    },
+    {
+      "en": "sort",
+      "ipa": "/sɔːt/",
+      "vi": "sắp xếp",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "row",
+      "ipa": "/rəʊ/",
+      "vi": "hàng ngang",
+      "ghiChu": ""
+    },
+    {
+      "en": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội",
+      "ghiChu": ""
+    },
+    {
+      "en": "spell",
+      "ipa": "/spel/",
+      "vi": "đánh vần",
+      "ghiChu": ""
+    },
+    {
+      "en": "error message",
+      "ipa": "/ˈerə(r) ˈmesɪdʒ/",
+      "vi": "thông báo lỗi",
+      "ghiChu": ""
+    },
+    {
+      "en": "personal data",
+      "ipa": "/ˈpɜːsənl ˈdeɪtə/",
+      "vi": "dữ liệu cá nhân",
+      "ghiChu": ""
+    },
+    {
+      "en": "prompt",
+      "ipa": "/prɒmpt/",
+      "vi": "câu lệnh/câu hỏi gửi AI",
+      "ghiChu": ""
+    },
+    {
+      "en": "box",
+      "ipa": "/bɒks/",
+      "vi": "hộp",
+      "ghiChu": ""
+    },
+    {
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "vi": "may mắn",
+      "ghiChu": ""
+    },
+    {
+      "en": "point",
+      "ipa": "/pɔɪnt/",
+      "vi": "điểm",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    },
+    {
+      "en": "case-sensitive",
+      "ipa": "/keɪs ˈsensətɪv/",
+      "vi": "phân biệt chữ hoa, thường",
+      "ghiChu": ""
+    }
+  ]
+}

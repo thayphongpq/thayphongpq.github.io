@@ -1,0 +1,176 @@
+{
+  "ten": {
+    "vi": "Tiêu đề bài",
+    "en": "Title"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Từ vựng của bài\n\n- data type; Phát âm: /ˈdeɪtə taɪp/; Nghĩa: kiểu dữ liệu\n- text; Phát âm: /tekst/; Nghĩa: văn bản\n- character; Phát âm: /ˈkærəktə(r)/; Nghĩa: kí tự\n- binary; Phát âm: /ˈbaɪnəri/; Nghĩa: nhị phân\n- code table; Phát âm: /kəʊd ˈteɪbl/; Nghĩa: bảng mã\n- ASCII; Phát âm: /ˈæski/; Nghĩa: bảng mã ASCII\n- Unicode; Phát âm: /ˈjuːnikəʊd/; Nghĩa: bảng mã Unicode\n- encode; Phát âm: /ɪnˈkəʊd/; Nghĩa: mã hoá\n- digitise; Phát âm: /ˈdɪdʒɪtaɪz/; Nghĩa: số hoá\n\n## Thử ngay: máy tính xử lí theo kiểu dữ liệu\n\nÔ trái: các phép xử lí trên slide. Ô phải: type() cho biết kiểu dữ liệu (int: số nguyên, float: số thực, str: văn bản/xâu, bool: lôgic).\n\n```python\nprint(2 + 3)\nprint(\"Lop \" + \"10A\")\nprint(\"Lop\" + \"10A\")\nprint(2 > 3)\nprint(2 < 3)\n```\n\n```python\nprint(type(5))\nprint(type(8.5))\nprint(type(\"Lop 10A\"))\nprint(type(2 < 3))\nprint(\"2\" + \"3\", 2 + 3)\n```\n\n> Phân loại dữ liệu để có cách biểu diễn và xử lí phù hợp: số thì tính toán, văn bản thì tách ghép, so sánh; kết quả so sánh là dữ liệu lôgic (đúng/sai).\n\n## Kiểm tra nhanh 1: kiểu dữ liệu\n\n```python\nso_cccd = \"001000456789\"\nprint(so_cccd)          # kiểu văn bản: giữ nguyên số 0 ở đầu\nprint(int(so_cccd))     # đổi sang kiểu số: mất các số 0 ở đầu\n```\n\n**Câu hỏi:** Điểm trung bình môn 8,5 nên lưu bằng kiểu dữ liệu nào?\nA. Số thực\nB. Lôgic\nC. Âm thanh\nD. Hình ảnh\n\n**Gợi ý đáp án:** A. Số thực 8,5 có phần thập phân nên là số thực.\n\n**Câu hỏi:** Kết quả của phép so sánh 7 < 4 thuộc kiểu dữ liệu nào?\nA. Số\nB. Văn bản\nC. Lôgic\nD. Đa phương tiện\n\n**Gợi ý đáp án:** C. Lôgic Kết quả là sai (False) – dữ liệu lôgic.\n\n## Thử ngay: n bit mã hóa được bao nhiêu kí tự?\n\n```python\nfor n in [2, 3, 4, 7, 8, 16, 24, 32]:\n    print(n, \"bit ->\", 2**n, \"kí tự\")\n```\n\n> Với n bit mã hóa được 2ⁿ kí tự khác nhau.\n\n## Thử ngay: tra mã ASCII bằng Python\n\nord(kí tự) cho số thứ tự (mã thập phân); chr(số) cho kí tự. Gõ vài chữ vào ô “Dữ liệu vào” rồi bấm Chạy.\n\n```python\ntu = input(\"Nhập các kí tự: \")\nfor c in tu:\n    print(c, ord(c), format(ord(c), \"08b\"))\n```\n\n```python\nprint(chr(65), chr(66), chr(97))\nprint(ord(\" \"), ord(\"0\"))\nfor so in range(65, 91):\n    print(chr(so), end=\" \")\n```\n\n## Kiểm tra nhanh 2: bảng mã ASCII\n\n**Câu hỏi:** Bảng mã ASCII mở rộng dùng bao nhiêu bit để biểu diễn một kí tự?\nA. 7 bit\nB. 8 bit\nC. 16 bit\nD. 32 bit\n\n**Gợi ý đáp án:** B. 8 bit ASCII mở rộng dùng 8 bit, mã hóa 256 kí tự.\n\n**Câu hỏi:** Kí tự “C” có số thứ tự 67. Mã nhị phân của nó là gì?\nA. 01000001\nB. 01000011\nC. 01100011\nD. 00100011\n\n**Gợi ý đáp án:** B. 01000011 67 = 64 + 2 + 1 → 0100 0011.\n\n## Thử ngay: một chữ tiếng Việt chiếm mấy byte?\n\nGõ một từ hoặc một câu tiếng Việt vào ô “Dữ liệu vào” rồi bấm Chạy: máy in số byte UTF-8 và dãy bit của từng kí tự.\n\n```python\ntu = input(\"Nhập văn bản: \")\nfor c in tu:\n    b = c.encode(\"utf-8\")\n    print(c, len(b), \"byte:\", \" \".join(format(x, \"08b\") for x in b))\nprint(\"Số kí tự:\", len(tu))\nprint(\"Số byte UTF-8:\", len(tu.encode(\"utf-8\")))\n```\n\n> Bảng mã ASCII mở rộng dùng 8 bit cho một kí tự. Unicode là bảng mã hợp nhất quốc tế; mỗi kí tự Unicode có thể được mã hóa bởi nhiều byte (UTF-8: tiếng Việt dùng 1 đến 3 byte).\n\n## Kiểm tra nhanh 3: Unicode\n\n**Câu hỏi:** Trong bảng mã Unicode, mỗi kí tự tiếng Việt theo UTF-8 được biểu diễn bởi bao nhiêu byte?\nA. 1 byte\nB. 2 byte\nC. 4 byte\nD. Từ 1 đến 3 byte\n\n**Gợi ý đáp án:** D. Từ 1 đến 3 byte Câu hỏi 2 SGK tr. 18: đáp án D. Chữ không dấu 1 byte; chữ có dấu, đ, Đ 2 hoặc 3 byte.\n\n**Câu hỏi:** Vì sao cần xây dựng bảng mã Unicode?\nA. Vì thiết bị lưu trữ ngày càng rẻ\nB. Dùng một bảng mã chung cho mọi quốc gia, giải quyết thiếu vị trí, dùng nhiều ngôn ngữ cùng lúc\nC. Chỉ dùng cho chữ tượng hình\nD. Để thay thế số nhị phân\n\n**Gợi ý đáp án:** B. Dùng một bảng mã chung cho mọi quốc gia, giải quyết thiếu vị trí, dùng nhiều ngôn ngữ cùng lúc Luyện tập 2 SGK tr. 19: đáp án C.\n\n## AI xử lí văn bản Unicode – dùng AI đúng cách\n\nTrợ lí AI đọc và viết văn bản dưới dạng mã Unicode, nên trả lời được bằng nhiều ngôn ngữ. Ví dụ câu hỏi (prompt):\n\n```\nI am a Grade 10 student.\nMy Word file shows Vietnamese letters as strange symbols,\nfor example \"Vi?t Nam\" or boxes.\nGive me 3 possible reasons and how to check each one.\n```\n\n- AI có thể gợi ý: phông không hỗ trợ tiếng Việt, sai bảng mã (TCVN3 và Unicode), tệp lưu sai mã hóa. Em tự thử từng cách để kiểm chứng.\n- Kiểm tra lại số liệu AI đưa ra (ví dụ số byte UTF-8) bằng ô Python ở trên: AI có thể sai.\n- Nhập văn bản bằng giọng nói (nhận dạng tiếng nói) cũng là một ứng dụng AI để số hóa văn bản – nhớ đọc lại để sửa lỗi.\n\n## Ôn tập: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Ôn tập: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Biểu diễn thông tin trong máy tính là mã hóa thông tin thành dữ liệu nhị phân.\n> Các kiểu dữ liệu thường gặp: văn bản, số, hình ảnh, âm thanh và lôgic. Phân loại dữ liệu giúp xử lí thông tin thuận lợi.\n> Bảng mã ASCII mở rộng dùng 8 bit cho một kí tự (256 kí tự).\n> Unicode là bảng mã hợp nhất quốc tế, cho phép tạo ứng dụng đa ngôn ngữ; theo UTF-8, chữ tiếng Việt dùng từ 1 đến 3 byte.\n\n**Câu hỏi:** Phiếu ra về: chữ “Tin” trong bảng mã ASCII chiếm bao nhiêu bit?\nA. 3\nB. 8\nC. 24\nD. 48\n\n**Gợi ý đáp án:** C. 24 3 kí tự × 8 bit = 24 bit (3 byte).\n\nVề nhà: làm Vận dụng 2 (thử gõ một câu tiếng Việt với nhiều phông chữ khác nhau) và đọc trước Bài 4: Hệ nhị phân và dữ liệu số nguyên.",
+    "en": "## Key words of the lesson\n\n- data type; Pronunciation: /ˈdeɪtə taɪp/; Meaning: kiểu dữ liệu\n- text; Pronunciation: /tekst/; Meaning: văn bản\n- character; Pronunciation: /ˈkærəktə(r)/; Meaning: kí tự\n- binary; Pronunciation: /ˈbaɪnəri/; Meaning: nhị phân\n- code table; Pronunciation: /kəʊd ˈteɪbl/; Meaning: bảng mã\n- ASCII; Pronunciation: /ˈæski/; Meaning: bảng mã ASCII\n- Unicode; Pronunciation: /ˈjuːnikəʊd/; Meaning: bảng mã Unicode\n- encode; Pronunciation: /ɪnˈkəʊd/; Meaning: mã hoá\n- digitise; Pronunciation: /ˈdɪdʒɪtaɪz/; Meaning: số hoá\n\n## Try it: the computer works by data type\n\nLeft cell: the operations on the slide. Right cell: type() shows the data type (int: integer, float: real number, str: text/string, bool: logic).\n\n```python\nprint(2 + 3)\nprint(\"Lop \" + \"10A\")\nprint(\"Lop\" + \"10A\")\nprint(2 > 3)\nprint(2 < 3)\n```\n\n```python\nprint(type(5))\nprint(type(8.5))\nprint(type(\"Lop 10A\"))\nprint(type(2 < 3))\nprint(\"2\" + \"3\", 2 + 3)\n```\n\n> We classify data to represent and process it properly: numbers are calculated, text is split, joined and compared; comparisons give logic data (True/False).\n\n## Quick check 1: data types\n\n```python\nso_cccd = \"001000456789\"\nprint(so_cccd)          # kiểu văn bản: giữ nguyên số 0 ở đầu\nprint(int(so_cccd))     # đổi sang kiểu số: mất các số 0 ở đầu\n```\n\n**Question:** Which data type should we use for an average mark of 8.5?\nA. Real number\nB. Logic\nC. Sound\nD. Image\n\n**Gợi ý đáp án:** A. Real number 8.5 has a decimal part, so it is a real number.\n\n**Question:** What data type is the result of 7 < 4?\nA. Number\nB. Text\nC. Logic\nD. Multimedia\n\n**Gợi ý đáp án:** C. Logic The result is False – logic data.\n\n## Try it: how many characters can n bits encode?\n\n```python\nfor n in [2, 3, 4, 7, 8, 16, 24, 32]:\n    print(n, \"bit ->\", 2**n, \"kí tự\")\n```\n\n> With n bits we can encode 2ⁿ different characters.\n\n## Try it: look up ASCII codes with Python\n\nord(character) gives the decimal code; chr(number) gives the character. Type some letters in the input box and click Run.\n\n```python\ntu = input(\"Nhập các kí tự: \")\nfor c in tu:\n    print(c, ord(c), format(ord(c), \"08b\"))\n```\n\n```python\nprint(chr(65), chr(66), chr(97))\nprint(ord(\" \"), ord(\"0\"))\nfor so in range(65, 91):\n    print(chr(so), end=\" \")\n```\n\n## Quick check 2: the ASCII table\n\n**Question:** How many bits does extended ASCII use for one character?\nA. 7 bits\nB. 8 bits\nC. 16 bits\nD. 32 bits\n\n**Gợi ý đáp án:** B. 8 bits Extended ASCII uses 8 bits and encodes 256 characters.\n\n**Question:** The character “C” has the number 67. What is its binary code?\nA. 01000001\nB. 01000011\nC. 01100011\nD. 00100011\n\n**Gợi ý đáp án:** B. 01000011 67 = 64 + 2 + 1 → 0100 0011.\n\n## Try it: how many bytes is a Vietnamese letter?\n\nType a Vietnamese word or sentence in the input box and click Run: the computer prints the UTF-8 bytes and bits of each character.\n\n```python\ntu = input(\"Nhập văn bản: \")\nfor c in tu:\n    b = c.encode(\"utf-8\")\n    print(c, len(b), \"byte:\", \" \".join(format(x, \"08b\") for x in b))\nprint(\"Số kí tự:\", len(tu))\nprint(\"Số byte UTF-8:\", len(tu.encode(\"utf-8\")))\n```\n\n> Extended ASCII uses 8 bits per character. Unicode is the international unified code table; one Unicode character can take several bytes (UTF-8: Vietnamese letters use 1 to 3 bytes).\n\n## Quick check 3: Unicode\n\n**Question:** In Unicode (UTF-8), how many bytes represent one Vietnamese character?\nA. 1 byte\nB. 2 bytes\nC. 4 bytes\nD. From 1 to 3 bytes\n\n**Gợi ý đáp án:** D. From 1 to 3 bytes Textbook Question 2, page 18: answer D. Letters without marks: 1 byte; letters with marks and đ, Đ: 2 or 3 bytes.\n\n**Question:** Why did people build Unicode?\nA. Because storage is getting cheaper\nB. One code table for all countries: it solves the lack of positions and lets us use many languages at once\nC. Only for pictographic characters\nD. To replace binary numbers\n\n**Gợi ý đáp án:** B. One code table for all countries: it solves the lack of positions and lets us use many languages at once Textbook Exercise 2, page 19: answer C.\n\n## AI works with Unicode text – use it wisely\n\nAn AI assistant reads and writes text as Unicode codes, so it can answer in many languages. Example prompt:\n\n```\nI am a Grade 10 student.\nMy Word file shows Vietnamese letters as strange symbols,\nfor example \"Vi?t Nam\" or boxes.\nGive me 3 possible reasons and how to check each one.\n```\n\n- AI may suggest: the font does not support Vietnamese, the wrong code table (TCVN3 vs Unicode), or the file was saved in the wrong encoding. Test each idea yourself.\n- Check AI's numbers (e.g. UTF-8 byte counts) with the Python cell above: AI can be wrong.\n- Speech-to-text is also an AI application for digitising text – always read the result again and fix mistakes.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> Representing information in a computer means encoding it into binary data.\n> Common data types: text, numbers, images, sound and logic. Classifying data makes processing easier.\n> Extended ASCII uses 8 bits per character (256 characters).\n> Unicode is the international unified code table for multilingual applications; in UTF-8, Vietnamese letters use 1 to 3 bytes.\n\n**Question:** Exit ticket: how many bits does the word “Tin” take in ASCII?\nA. 3\nB. 8\nC. 24\nD. 48\n\n**Gợi ý đáp án:** C. 24 3 characters × 8 bits = 24 bits (3 bytes).\n\nHomework: do Application 2 (type a Vietnamese sentence in different fonts) and read Lesson 4: The binary system and integer data."
+  },
+  "thuatNgu": [
+    {
+      "en": "data type",
+      "ipa": "/ˈdeɪtə taɪp/",
+      "vi": "kiểu dữ liệu",
+      "ghiChu": ""
+    },
+    {
+      "en": "text",
+      "ipa": "/tekst/",
+      "vi": "văn bản",
+      "ghiChu": ""
+    },
+    {
+      "en": "character",
+      "ipa": "/ˈkærəktə(r)/",
+      "vi": "kí tự",
+      "ghiChu": ""
+    },
+    {
+      "en": "binary",
+      "ipa": "/ˈbaɪnəri/",
+      "vi": "nhị phân",
+      "ghiChu": ""
+    },
+    {
+      "en": "code table",
+      "ipa": "/kəʊd ˈteɪbl/",
+      "vi": "bảng mã",
+      "ghiChu": ""
+    },
+    {
+      "en": "ASCII",
+      "ipa": "/ˈæski/",
+      "vi": "bảng mã ASCII",
+      "ghiChu": ""
+    },
+    {
+      "en": "Unicode",
+      "ipa": "/ˈjuːnikəʊd/",
+      "vi": "bảng mã Unicode",
+      "ghiChu": ""
+    },
+    {
+      "en": "encode",
+      "ipa": "/ɪnˈkəʊd/",
+      "vi": "mã hoá",
+      "ghiChu": ""
+    },
+    {
+      "en": "digitise",
+      "ipa": "/ˈdɪdʒɪtaɪz/",
+      "vi": "số hoá",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "row",
+      "ipa": "/rəʊ/",
+      "vi": "hàng ngang",
+      "ghiChu": ""
+    },
+    {
+      "en": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội",
+      "ghiChu": ""
+    },
+    {
+      "en": "spell",
+      "ipa": "/spel/",
+      "vi": "đánh vần",
+      "ghiChu": ""
+    },
+    {
+      "en": "integer",
+      "ipa": "/ˈɪntɪdʒə(r)/",
+      "vi": "số nguyên",
+      "ghiChu": ""
+    },
+    {
+      "en": "real number",
+      "ipa": "/ˈriːəl ˈnʌmbə(r)/",
+      "vi": "số thực",
+      "ghiChu": ""
+    },
+    {
+      "en": "string",
+      "ipa": "/strɪŋ/",
+      "vi": "xâu kí tự",
+      "ghiChu": ""
+    },
+    {
+      "en": "decimal",
+      "ipa": "/ˈdesɪml/",
+      "vi": "thập phân",
+      "ghiChu": ""
+    },
+    {
+      "en": "space",
+      "ipa": "/speɪs/",
+      "vi": "dấu cách",
+      "ghiChu": ""
+    },
+    {
+      "en": "artificial intelligence (AI)",
+      "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "vi": "trí tuệ nhân tạo",
+      "ghiChu": ""
+    },
+    {
+      "en": "prompt",
+      "ipa": "/prɒmpt/",
+      "vi": "câu lệnh/câu hỏi gửi AI",
+      "ghiChu": ""
+    },
+    {
+      "en": "speech-to-text",
+      "ipa": "/spiːtʃ tə tekst/",
+      "vi": "chuyển giọng nói thành văn bản",
+      "ghiChu": ""
+    },
+    {
+      "en": "box",
+      "ipa": "/bɒks/",
+      "vi": "hộp",
+      "ghiChu": ""
+    },
+    {
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "vi": "may mắn",
+      "ghiChu": ""
+    },
+    {
+      "en": "point",
+      "ipa": "/pɔɪnt/",
+      "vi": "điểm",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    },
+    {
+      "en": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "vi": "câu phát biểu",
+      "ghiChu": ""
+    }
+  ]
+}

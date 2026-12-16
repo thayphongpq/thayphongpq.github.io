@@ -1,0 +1,212 @@
+{
+  "ten": {
+    "vi": "Tiêu đề bài",
+    "en": "Title"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Từ vựng của bài\n\n- cyberspace; Phát âm: /ˈsaɪbəspeɪs/; Nghĩa: không gian mạng\n- scam; Phát âm: /skæm/; Nghĩa: lừa đảo\n- personal information; Phát âm: /ˈpɜːsənl ˌɪnfəˈmeɪʃn/; Nghĩa: thông tin cá nhân\n- cyberbullying; Phát âm: /ˈsaɪbəbʊliɪŋ/; Nghĩa: bắt nạt trên mạng\n- password; Phát âm: /ˈpɑːswɜːd/; Nghĩa: mật khẩu\n- malware; Phát âm: /ˈmælweə(r)/; Nghĩa: phần mềm độc hại\n- virus; Phát âm: /ˈvaɪrəs/; Nghĩa: virus máy tính\n- trojan; Phát âm: /ˈtrəʊdʒən/; Nghĩa: phần mềm trojan\n- antivirus; Phát âm: /ˈæntivaɪrəs/; Nghĩa: phần mềm diệt virus\n\n## Tình huống: Em sẽ làm gì?\n\nLàm nhóm đôi. Đọc từng tình huống và trả lời bằng tiếng Anh: “I would …” (Em sẽ …), “I wouldn't …” (Em sẽ không …).\n\n- 1. Tài khoản Facebook của bạn thân nhắn: “Cho mình mượn 2 triệu, chuyển gấp vào số tài khoản này nhé!”\n- 2. Tin nhắn: “Chúc mừng! Bạn trúng thưởng iPhone. Bấm vào link và nhập mã OTP để nhận quà.”\n- 3. Một người lạ trên mạng liên tục nhắn tin chê bai, đe dọa tung ảnh của em.\n\n> 1. Không chuyển tiền; gọi điện trực tiếp cho bạn để xác minh.\n> 2. Không bấm link, không bao giờ đưa mã OTP cho ai.\n> 3. Không trả lời, lưu bằng chứng (chụp màn hình), chặn, báo bố mẹ/thầy cô; nghiêm trọng thì báo công an.\n\n## Thử ngay: Mật khẩu của em mạnh hay yếu?\n\nNhập một mật khẩu THỬ ở ô “Dữ liệu vào” (KHÔNG nhập mật khẩu thật). Chương trình kiểm tra 5 tiêu chí: độ dài, chữ hoa, chữ thường, chữ số, kí hiệu.\n\n```python\nmk = input(\"Mật khẩu thử: \")\ndieu_kien = [\n    (len(mk) >= 8, \"Dài ít nhất 8 kí tự\"),\n    (any(c.isupper() for c in mk), \"Có chữ hoa (A-Z)\"),\n    (any(c.islower() for c in mk), \"Có chữ thường (a-z)\"),\n    (any(c.isdigit() for c in mk), \"Có chữ số (0-9)\"),\n    (any(not c.isalnum() for c in mk), \"Có kí hiệu (! @ # $ ...)\"),\n]\ndiem = 0\nfor dat, ten in dieu_kien:\n    if dat:\n        diem = diem + 1\n        print(\"✔\", ten)\n    else:\n        print(\"✘\", ten)\nif diem == 5:\n    print(\"Mật khẩu MẠNH:\", diem, \"/ 5\")\nelif diem >= 3:\n    print(\"Mật khẩu TRUNG BÌNH:\", diem, \"/ 5\")\nelse:\n    print(\"Mật khẩu YẾU:\", diem, \"/ 5\")\n```\n\n> Mật khẩu mạnh: dài (từ 8 kí tự trở lên), có cả chữ hoa, chữ thường, chữ số và kí hiệu; không dùng tên, ngày sinh.\n> Mỗi tài khoản một mật khẩu khác nhau; không nói mật khẩu cho ai; bật xác minh 2 bước nếu có.\n\n## Kiểm tra nhanh 1\n\n**Câu hỏi:** Việc nào giúp bảo vệ thông tin cá nhân?\nA. Dán mật khẩu cạnh màn hình máy tính\nB. Cẩn trọng khi dùng wifi công cộng\nC. Đăng số điện thoại lên trang cá nhân công khai\nD. Cài phần mềm bẻ khóa tải trên mạng\n\n**Gợi ý đáp án:** B. Cẩn trọng khi dùng wifi công cộng Hầu hết trạm wifi công cộng không mã hóa thông tin khi truyền, nên phải cẩn trọng.\n\n**Câu hỏi:** Khi bị bắt nạt trên mạng, em KHÔNG nên:\nA. Lưu giữ bằng chứng\nB. Chia sẻ với bố mẹ, thầy cô\nC. Nhắn tin tranh cãi lại với kẻ bắt nạt\nD. Báo công an nếu nghiêm trọng\n\n**Gợi ý đáp án:** C. Nhắn tin tranh cãi lại với kẻ bắt nạt SGK: không trả lời thư, tin nhắn, không tranh luận với kẻ bắt nạt.\n\n**Câu hỏi:** Mật khẩu nào an toàn nhất?\nA. 12345678\nB. nguyenvanan\nC. 20102009\nD. Hoc#Tin10!\n\n**Gợi ý đáp án:** D. Hoc#Tin10! Có đủ chữ hoa, chữ thường, chữ số, kí hiệu, dài 10 kí tự; không phải tên hay ngày sinh.\n\n## Kiểm tra nhanh 2: Phần mềm độc hại\n\n**Câu hỏi:** Loại phần mềm độc hại nào KHÔNG phải là phần mềm hoàn chỉnh, phải gắn vào phần mềm khác mới lây lan được?\nA. Virus\nB. Worm\nC. Trojan\nD. Rootkit\n\n**Gợi ý đáp án:** A. Virus Virus chỉ là đoạn mã độc, phải gắn với một phần mềm mới phát tác và lây lan.\n\n**Câu hỏi:** Phần mềm ngầm ghi lại hoạt động của bàn phím và chuột là:\nA. Backdoor\nB. Keylogger\nC. Worm\nD. Phần mềm diệt virus\n\n**Gợi ý đáp án:** B. Keylogger Keylogger là một loại spyware ngầm ghi hoạt động của bàn phím và chuột.\n\n**Câu hỏi:** Sâu WannaCry (2017) gây hại bằng cách:\nA. Làm nổ màn hình\nB. Mã hóa dữ liệu trên ổ cứng và đòi tiền chuộc\nC. Gửi tin giả lên mạng xã hội\nD. Làm chậm bàn phím\n\n**Gợi ý đáp án:** B. Mã hóa dữ liệu trên ổ cứng và đòi tiền chuộc WannaCry mã hóa toàn bộ thông tin trên đĩa cứng và đòi tiền chuộc mới cho phần mềm giải mã.\n\n## Kiểm tra nhanh 3: Phòng chống phần mềm độc hại\n\n**Câu hỏi:** Muốn chỉ quét một thư mục (ví dụ ổ USB), em chọn kiểu quét nào?\nA. Quick scan\nB. Full scan\nC. Custom scan\nD. Windows Defender Offline scan\n\n**Gợi ý đáp án:** C. Custom scan Custom scan (quét theo yêu cầu) chỉ quét thư mục được chỉ ra.\n\n**Câu hỏi:** Việc nào dễ làm máy tính nhiễm phần mềm độc hại nhất?\nA. Cập nhật Windows thường xuyên\nB. Tải phần mềm bẻ khóa trên mạng\nC. Bật Windows Defender\nD. Quét USB trước khi mở tệp\n\n**Gợi ý đáp án:** B. Tải phần mềm bẻ khóa trên mạng Rất nhiều phần mềm bẻ khóa cho tải tự do bị gắn mã độc một cách cố ý.\n\n**Câu hỏi:** Windows Defender cập nhật các mẫu virus mới bằng cách nào?\nA. Học sinh tự gõ vào\nB. Tự động qua Windows Update\nC. Không bao giờ cập nhật\nD. Chép từ USB của bạn\n\n**Gợi ý đáp án:** B. Tự động qua Windows Update Defender tự động cập nhật mẫu virus mới mỗi khi hệ điều hành được cập nhật (Windows Update).\n\n## AI và lừa đảo: deepfake\n\nKẻ lừa đảo dùng AI để giả giọng nói, giả khuôn mặt trong video (deepfake) hoặc viết tin nhắn giống thật. Ví dụ: cuộc gọi video “con đang cấp cứu, mẹ chuyển tiền gấp”.\n\n- Dấu hiệu: cuộc gọi ngắn, hình mờ hoặc giật, khẩu hình không khớp tiếng, luôn giục chuyển tiền gấp.\n- Cách xử lí: cúp máy, gọi lại bằng số điện thoại quen thuộc; hỏi một câu chỉ người thật mới biết.\n- Hạn chế đăng nhiều ảnh, video, giọng nói của mình công khai – kẻ xấu dùng chúng để tạo deepfake.\n- AI cũng giúp phòng vệ: bộ lọc thư rác, Defender dùng AI để phát hiện mã độc mới.\n\n## Ôn tập: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Ôn tập: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Mạng là môi trường giao tiếp nhanh chóng, thuận tiện nhưng ẩn chứa nhiều nguy cơ: tin giả, lừa đảo, lộ thông tin cá nhân, bắt nạt, nghiện mạng.\n> Chỉ truy cập trang web tin cậy, giữ bí mật thông tin cá nhân, chỉ kết bạn với người quen; bị bắt nạt thì chia sẻ với người thân, thầy cô; không dùng Internet quá nhiều.\n> Virus và worm có khả năng lây nhiễm; trojan là phần mềm nội gián để ăn cắp thông tin, chiếm quyền trên máy.\n> Không lấy phần mềm không rõ nguồn gốc, không mở link lạ; dùng phần mềm chống phần mềm độc hại (Windows Defender…).\n\n**Câu hỏi:** Phiếu ra về: Phần mềm nào là phần mềm nội gián, ẩn dưới vỏ bọc chương trình có ích?\nA. Virus\nB. Worm\nC. Trojan\nD. Windows Defender\n\n**Gợi ý đáp án:** C. Trojan Trojan – như con ngựa thành Troa.\n\nVề nhà: hoàn thành Luyện tập, Vận dụng; quét virus máy tính ở nhà bằng Windows Defender; đọc trước Bài 10.",
+    "en": "## Key words of the lesson\n\n- cyberspace; Pronunciation: /ˈsaɪbəspeɪs/; Meaning: không gian mạng\n- scam; Pronunciation: /skæm/; Meaning: lừa đảo\n- personal information; Pronunciation: /ˈpɜːsənl ˌɪnfəˈmeɪʃn/; Meaning: thông tin cá nhân\n- cyberbullying; Pronunciation: /ˈsaɪbəbʊliɪŋ/; Meaning: bắt nạt trên mạng\n- password; Pronunciation: /ˈpɑːswɜːd/; Meaning: mật khẩu\n- malware; Pronunciation: /ˈmælweə(r)/; Meaning: phần mềm độc hại\n- virus; Pronunciation: /ˈvaɪrəs/; Meaning: virus máy tính\n- trojan; Pronunciation: /ˈtrəʊdʒən/; Meaning: phần mềm trojan\n- antivirus; Pronunciation: /ˈæntivaɪrəs/; Meaning: phần mềm diệt virus\n\n## Situations: What would you do?\n\nWork in pairs. Read each situation and answer in English: “I would …” or “I wouldn't …”.\n\n- 1. Your best friend's Facebook account sends: “Please lend me 2 million dong. Send it to this bank account now!”\n- 2. A message says: “Congratulations! You won an iPhone. Click the link and enter your OTP code to get it.”\n- 3. A stranger online keeps sending you rude messages and threatens to share your photos.\n\n> 1. Don't send money; call your friend directly to check.\n> 2. Don't click the link; never give your OTP code to anyone.\n> 3. Don't reply, keep the evidence (screenshots), block the person, tell your parents or teachers; if it is serious, report to the police.\n\n## Try it: Is your password strong or weak?\n\nType a TEST password in the input box (NOT your real password). The program checks five rules: length, capital letters, small letters, digits and symbols.\n\n```python\nmk = input(\"Mật khẩu thử: \")\ndieu_kien = [\n    (len(mk) >= 8, \"Dài ít nhất 8 kí tự\"),\n    (any(c.isupper() for c in mk), \"Có chữ hoa (A-Z)\"),\n    (any(c.islower() for c in mk), \"Có chữ thường (a-z)\"),\n    (any(c.isdigit() for c in mk), \"Có chữ số (0-9)\"),\n    (any(not c.isalnum() for c in mk), \"Có kí hiệu (! @ # $ ...)\"),\n]\ndiem = 0\nfor dat, ten in dieu_kien:\n    if dat:\n        diem = diem + 1\n        print(\"✔\", ten)\n    else:\n        print(\"✘\", ten)\nif diem == 5:\n    print(\"Mật khẩu MẠNH:\", diem, \"/ 5\")\nelif diem >= 3:\n    print(\"Mật khẩu TRUNG BÌNH:\", diem, \"/ 5\")\nelse:\n    print(\"Mật khẩu YẾU:\", diem, \"/ 5\")\n```\n\n> A strong password is long (8 characters or more) and has capital letters, small letters, digits and symbols; don't use your name or birthday.\n> Use a different password for each account; never tell anyone; turn on two-step verification if you can.\n\n## Quick check 1\n\n**Question:** Which action helps protect personal information?\nA. Sticking your password next to the screen\nB. Being careful on public Wi-Fi\nC. Posting your phone number on a public profile\nD. Installing cracked software from the Internet\n\n**Gợi ý đáp án:** B. Being careful on public Wi-Fi Most public Wi-Fi hotspots don't encrypt data, so we must be careful.\n\n**Question:** When you are bullied online, you should NOT:\nA. Keep the evidence\nB. Tell your parents or teachers\nC. Argue back with the bully\nD. Report to the police if it is serious\n\n**Gợi ý đáp án:** C. Argue back with the bully The textbook says: don't reply or argue with the bully.\n\n**Question:** Which password is the safest?\nA. 12345678\nB. nguyenvanan\nC. 20102009\nD. Hoc#Tin10!\n\n**Gợi ý đáp án:** D. Hoc#Tin10! It has capital and small letters, digits and symbols, and 10 characters; it is not a name or a birthday.\n\n## Quick check 2: Malware\n\n**Question:** Which malware is NOT a complete program and must attach to another program to spread?\nA. Virus\nB. Worm\nC. Trojan\nD. Rootkit\n\n**Gợi ý đáp án:** A. Virus A virus is only a piece of malicious code; it must attach to a program to work and spread.\n\n**Question:** Software that secretly records keyboard and mouse activity is a:\nA. Backdoor\nB. Keylogger\nC. Worm\nD. Antivirus program\n\n**Gợi ý đáp án:** B. Keylogger A keylogger is a kind of spyware that secretly records the keyboard and mouse.\n\n**Question:** The WannaCry worm (2017) caused harm by:\nA. Making the screen explode\nB. Encrypting data on the hard disk and demanding a ransom\nC. Posting fake news on social networks\nD. Slowing down the keyboard\n\n**Gợi ý đáp án:** B. Encrypting data on the hard disk and demanding a ransom WannaCry encrypted all the data on the hard disk and asked for a ransom to unlock it.\n\n## Quick check 3: Protecting against malware\n\n**Question:** To scan only one folder (for example a USB drive), which scan do you choose?\nA. Quick scan\nB. Full scan\nC. Custom scan\nD. Windows Defender Offline scan\n\n**Gợi ý đáp án:** C. Custom scan Custom scan checks only the folder you choose.\n\n**Question:** Which action is most likely to infect a computer with malware?\nA. Updating Windows regularly\nB. Downloading cracked software from the Internet\nC. Turning on Windows Defender\nD. Scanning a USB drive before opening files\n\n**Gợi ý đáp án:** B. Downloading cracked software from the Internet Many free cracked programs carry malware on purpose.\n\n**Question:** How does Windows Defender get new virus patterns?\nA. Students type them in\nB. Automatically through Windows Update\nC. It never updates\nD. Copying from a friend's USB\n\n**Gợi ý đáp án:** B. Automatically through Windows Update Defender updates new virus patterns automatically whenever Windows is updated (Windows Update).\n\n## AI and scams: deepfakes\n\nScammers use AI to copy voices, fake faces in videos (deepfakes) or write messages that look real. Example: a video call: “Mum, I'm in hospital, send money now!”\n\n- Warning signs: a short call, a blurry or jerky picture, lips that don't match the voice, and pressure to send money quickly.\n- What to do: hang up and call back on a number you know; ask a question only the real person knows.\n- Don't post too many public photos, videos or voice recordings – bad people use them to make deepfakes.\n- AI also protects us: spam filters and Defender use AI to find new malware.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> The Internet is fast and convenient for communication, but it has many risks: fake news, scams, leaked personal information, bullying, addiction.\n> Only visit trusted websites, keep personal information secret, only make friends with people you know; if you are bullied, tell your family or teachers; don't use the Internet too much.\n> Viruses and worms can spread; trojans are spy software that steal information and take control of the computer.\n> Don't get software from unknown sources or open strange links; use anti-malware software (Windows Defender…).\n\n**Question:** Exit ticket: which malware is spy software hidden inside a useful-looking program?\nA. Virus\nB. Worm\nC. Trojan\nD. Windows Defender\n\n**Gợi ý đáp án:** C. Trojan A trojan – like the Trojan Horse.\n\nHomework: finish the exercises and applications; scan your home computer with Windows Defender; read Lesson 10."
+  },
+  "thuatNgu": [
+    {
+      "en": "cyberspace",
+      "ipa": "/ˈsaɪbəspeɪs/",
+      "vi": "không gian mạng",
+      "ghiChu": ""
+    },
+    {
+      "en": "scam",
+      "ipa": "/skæm/",
+      "vi": "lừa đảo",
+      "ghiChu": ""
+    },
+    {
+      "en": "personal information",
+      "ipa": "/ˈpɜːsənl ˌɪnfəˈmeɪʃn/",
+      "vi": "thông tin cá nhân",
+      "ghiChu": ""
+    },
+    {
+      "en": "cyberbullying",
+      "ipa": "/ˈsaɪbəbʊliɪŋ/",
+      "vi": "bắt nạt trên mạng",
+      "ghiChu": ""
+    },
+    {
+      "en": "password",
+      "ipa": "/ˈpɑːswɜːd/",
+      "vi": "mật khẩu",
+      "ghiChu": ""
+    },
+    {
+      "en": "malware",
+      "ipa": "/ˈmælweə(r)/",
+      "vi": "phần mềm độc hại",
+      "ghiChu": ""
+    },
+    {
+      "en": "virus",
+      "ipa": "/ˈvaɪrəs/",
+      "vi": "virus máy tính",
+      "ghiChu": ""
+    },
+    {
+      "en": "trojan",
+      "ipa": "/ˈtrəʊdʒən/",
+      "vi": "phần mềm trojan",
+      "ghiChu": ""
+    },
+    {
+      "en": "antivirus",
+      "ipa": "/ˈæntivaɪrəs/",
+      "vi": "phần mềm diệt virus",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "row",
+      "ipa": "/rəʊ/",
+      "vi": "hàng ngang",
+      "ghiChu": ""
+    },
+    {
+      "en": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội",
+      "ghiChu": ""
+    },
+    {
+      "en": "spell",
+      "ipa": "/spel/",
+      "vi": "đánh vần",
+      "ghiChu": ""
+    },
+    {
+      "en": "borrow",
+      "ipa": "/ˈbɒrəʊ/",
+      "vi": "vay, mượn",
+      "ghiChu": ""
+    },
+    {
+      "en": "OTP (one-time password)",
+      "ipa": "/wʌn taɪm ˈpɑːswɜːd/",
+      "vi": "mật khẩu dùng một lần",
+      "ghiChu": ""
+    },
+    {
+      "en": "threaten",
+      "ipa": "/ˈθretn/",
+      "vi": "đe dọa",
+      "ghiChu": ""
+    },
+    {
+      "en": "block",
+      "ipa": "/blɒk/",
+      "vi": "chặn",
+      "ghiChu": ""
+    },
+    {
+      "en": "screenshot",
+      "ipa": "/ˈskriːnʃɒt/",
+      "vi": "ảnh chụp màn hình",
+      "ghiChu": ""
+    },
+    {
+      "en": "strong",
+      "ipa": "/strɒŋ/",
+      "vi": "mạnh",
+      "ghiChu": ""
+    },
+    {
+      "en": "weak",
+      "ipa": "/wiːk/",
+      "vi": "yếu",
+      "ghiChu": ""
+    },
+    {
+      "en": "character",
+      "ipa": "/ˈkærəktə(r)/",
+      "vi": "kí tự",
+      "ghiChu": ""
+    },
+    {
+      "en": "symbol",
+      "ipa": "/ˈsɪmbl/",
+      "vi": "kí hiệu",
+      "ghiChu": ""
+    },
+    {
+      "en": "two-step verification",
+      "ipa": "/tuː step ˌverɪfɪˈkeɪʃn/",
+      "vi": "xác minh 2 bước",
+      "ghiChu": ""
+    },
+    {
+      "en": "deepfake",
+      "ipa": "/ˈdiːpfeɪk/",
+      "vi": "video/giọng giả do AI tạo",
+      "ghiChu": ""
+    },
+    {
+      "en": "hang up",
+      "ipa": "/hæŋ ʌp/",
+      "vi": "cúp máy",
+      "ghiChu": ""
+    },
+    {
+      "en": "in a hurry",
+      "ipa": "/ɪn ə ˈhʌri/",
+      "vi": "vội vàng, gấp",
+      "ghiChu": ""
+    },
+    {
+      "en": "spam filter",
+      "ipa": "/spæm ˈfɪltə(r)/",
+      "vi": "bộ lọc thư rác",
+      "ghiChu": ""
+    },
+    {
+      "en": "box",
+      "ipa": "/bɒks/",
+      "vi": "hộp",
+      "ghiChu": ""
+    },
+    {
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "vi": "may mắn",
+      "ghiChu": ""
+    },
+    {
+      "en": "point",
+      "ipa": "/pɔɪnt/",
+      "vi": "điểm",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    },
+    {
+      "en": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "vi": "câu phát biểu",
+      "ghiChu": ""
+    }
+  ]
+}

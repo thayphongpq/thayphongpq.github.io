@@ -1,0 +1,62 @@
+{
+  "ten": {
+    "vi": "Bài 8. Thực hành nâng cao sử dụng thư điện tử và mạng xã hội",
+    "en": "Lesson 8. Advanced practice with email and social networks"
+  },
+  "mon": "Tin học",
+  "lop": "11",
+  "noiDung": {
+    "vi": "## Sau bài học, em sẽ…\n\n- Biết đánh dấu và phân loại thư điện tử.\n- Khai thác được một số chức năng nâng cao của mạng xã hội: tạo Fanpage, cài đặt quyền riêng tư.\n- Mô tả cách sắp xếp thư và các cài đặt quyền riêng tư bằng tiếng Anh.\n\n## Năng lực số và trí tuệ nhân tạo (AI)\n\n- Năng lực số; Em sẽ làm gì?: Quản lí hộp thư; tạo và quản lí trang trên mạng xã hội; cài đặt quyền riêng tư; ứng xử văn minh trên mạng.\n- AI; Em sẽ làm gì?: Biết AI giúp lọc thư rác, gợi ý trả lời, xếp bảng tin; luôn đọc lại trước khi gửi câu trả lời AI gợi ý.\n\n## Từ vựng của bài\n\n- inbox; Phát âm: /ˈɪnbɒks/; Nghĩa: hộp thư đến\n- importance marker; Phát âm: /ɪmˈpɔːtns ˈmɑːkə(r)/; Nghĩa: dấu quan trọng\n- label; Phát âm: /ˈleɪbl/; Nghĩa: nhãn\n- folder; Phát âm: /ˈfəʊldə(r)/; Nghĩa: thư mục\n- Page (fanpage); Phát âm: /peɪdʒ/; Nghĩa: trang (Fanpage)\n- privacy; Phát âm: /ˈprɪvəsi/; Nghĩa: quyền riêng tư\n- audience; Phát âm: /ˈɔːdiəns/; Nghĩa: đối tượng (người xem)\n- tag; Phát âm: /tæɡ/; Nghĩa: gắn thẻ\n\n## Tìm lại thư đã nhận bằng cách nào?\n\nThư trong hộp thư đến thường xếp theo thời gian gửi tới. Trao đổi với nhóm: có những cách nào giúp em tìm đọc lại thư đã nhận trước đây?\n\n- Gõ từ khoá (người gửi, tiêu đề, một từ trong nội dung) vào ô tìm kiếm.\n- Đánh dấu thư **quan trọng** hoặc gắn **dấu sao**.\n- Dùng **nhãn** phân loại thư theo chủ đề.\n\n## Nhiệm vụ 1: dấu hiệu thư quan trọng trong Gmail\n\nHình: bai-giang/tin11-bai08/tin11-h08-1.svg | Hình 8.1. Thư được đánh dấu quan trọng\n\nGmail tự đánh dấu quan trọng (màu vàng) dựa vào: người gửi, tần suất gửi; thư được mở, trả lời; từ khoá hay đọc; thư gắn sao, lưu trữ, xoá…\n\nKhông thấy dấu? **Cài đặt → Xem tất cả cài đặt → Hộp thư đến → Dấu quan trọng** → chọn hiển thị → **Lưu thay đổi**.\n\n## Nhãn (Label) khác thư mục\n\n- Nhãn giúp: **tiết kiệm thời gian** tìm lại thư, **tránh thất lạc** thư cũ, **quản lí** thư từ nhiều địa chỉ dễ hơn.\n- Một thư có thể gắn **nhiều nhãn** cùng lúc, ví dụ vừa “Học tập” vừa “Lớp 11A”.\n- Thư hiện ở nhiều nhãn nhưng thực chất chỉ là **một thư** → **xoá thư là xoá khỏi mọi nhãn** và hộp thư đến.\n\n- Dấu quan trọng; Ai làm: Gmail tự động; em đổi được; Tìm lại: is:important\n- Nhãn; Ai làm: Em tự tạo và gán; Tìm lại: Nháy nhãn ở cột trái hoặc label:tên-nhãn\n\n## Nhiệm vụ 2: tạo và gán nhãn\n\nHình: bai-giang/tin11-bai08/tin11-h08-2.svg | Hình 8.2. Gán hoặc thay đổi nhãn cho thư\n\n## Thực hành: mô phỏng nhãn bằng Python\n\n```python\nthu = {\n    1: (\"Math homework\", {\"School\"}),\n    2: (\"English club meeting\", {\"Club\", \"School\"}),\n    3: (\"Birthday party\", {\"Family\"}),\n    4: (\"Club T-shirt order\", {\"Club\"})\n}\nnhan = input(\"Show label: \")\nprint(\"Before:\", [t for t, n in thu.values() if nhan in n])\nxoa = int(input(\"Delete email number: \"))\ndel thu[xoa]\nprint(\"After: \", [t for t, n in thu.values() if nhan in n])\nprint(\"Label School now has:\", [t for t, n in thu.values() if \"School\" in n])\n```\n\n## Fanpage (Trang) trên Facebook\n\nHình: bai-giang/tin11-bai08/tin11-h08-3.svg | Hình 8.3. Giao diện tạo mới một Fanpage\n\n- **Fanpage** là trang trên Facebook giúp tổ chức, doanh nghiệp **quảng bá** hình ảnh, thương hiệu, sản phẩm.\n- Nhiệm vụ: tạo Fanpage của lớp để đăng bài viết, ảnh, video, sự kiện của trường, lớp.\n- Facebook yêu cầu người dùng **từ 13 tuổi** trở lên; em chưa có tài khoản thì quan sát thầy làm mẫu.\n\n## Các bước tạo Fanpage của lớp\n\n> Trước khi đăng: kiểm tra tin, **xin phép** trước khi đăng ảnh hoặc thông tin của bạn.\n\n## Ai được xem bài viết của em?\n\nHình: bai-giang/tin11-bai08/tin11-h08-4.svg | Hình 8.4. Các lựa chọn người được xem bài viết\n\n- Công khai; Ai xem được: Mọi người, trên hoặc ngoài Facebook\n- Bạn bè; Ai xem được: Bạn bè của em\n- Bạn bè ngoại trừ…; Ai xem được: Bạn bè, trừ một số người\n- Bạn bè cụ thể; Ai xem được: Chỉ một số bạn em chọn\n- Chỉ mình tôi; Ai xem được: Chỉ mình em\n\nĐường dẫn: ảnh đại diện → **Cài đặt và quyền riêng tư → Kiểm tra quyền riêng tư** (Privacy Checkup). Khi đăng từng bài, có thể chọn người xem ngay dưới tên mình.\n\n## Trang cá nhân và gắn thẻ\n\nHình: bai-giang/tin11-bai08/tin11-h08-5.svg | Hình 8.5. Trang cá nhân và gắn thẻ\n\nẢnh đại diện → **Cài đặt và quyền riêng tư → Cài đặt** → **Đối tượng và chế độ hiển thị → Trang cá nhân và gắn thẻ** (Profile and tagging).\n\n- **Ai có thể đăng lên trang cá nhân** của em; ai xem được bài người khác đăng.\n- **Ẩn bình luận** chứa từ thô tục, xúc phạm.\n- **Xét duyệt bài viết có gắn thẻ em** trước khi hiện trên trang (bật).\n- **Chế độ xem** (View as): kiểm thử trang của em hiện ra thế nào với người khác.\n\n## AI trong thư điện tử và mạng xã hội\n\n- **Lọc thư rác**: AI nhận ra thư rác, thư lừa đảo và đưa vào mục Thư rác.\n- **Gợi ý trả lời, viết hộ thư**: tiện nhưng có thể sai giọng, sai ý → **đọc lại trước khi gửi**.\n- **Bảng tin** mạng xã hội do AI sắp xếp theo thói quen của em → dễ chỉ thấy một chiều; chủ động tìm nguồn khác.\n\n**Câu hỏi:** AI gợi ý câu trả lời thư của thầy: “Ok.” Em nên làm gì?\nA. Gửi luôn cho nhanh\nB. Sửa thành câu lịch sự, đầy đủ rồi mới gửi\nC. Không trả lời\n\n**Gợi ý đáp án:** B. Sửa thành câu lịch sự, đầy đủ rồi mới gửi Thư gửi thầy cô cần lịch sự, rõ ràng.\n\n## Ghi nhớ và nhiệm vụ về nhà\n\n> Gmail đánh dấu thư quan trọng màu vàng; nháy để đổi; tìm is:important.\n> Nhãn phân loại thư; một thư nhiều nhãn; xoá thư là xoá khỏi mọi nhãn.\n> Fanpage quảng bá tổ chức; quyền riêng tư: chọn người xem, trang cá nhân và gắn thẻ, luôn kiểm thử.",
+    "en": "## By the end of this lesson, you will be able to…\n\n- Mark and sort emails.\n- Use some advanced social network features: create a Page, set privacy.\n- Describe how to organise email and privacy settings in English.\n\n## Digital competence and artificial intelligence (AI)\n\n- Digital skills; What will you do?: Manage an inbox; create and manage a social media Page; set privacy; behave politely online.\n- AI; What will you do?: Know that AI filters spam, suggests replies and ranks news feeds; always reread AI-suggested replies before sending.\n\n## Key words of the lesson\n\n- inbox; Pronunciation: /ˈɪnbɒks/; Meaning: hộp thư đến\n- importance marker; Pronunciation: /ɪmˈpɔːtns ˈmɑːkə(r)/; Meaning: dấu quan trọng\n- label; Pronunciation: /ˈleɪbl/; Meaning: nhãn\n- folder; Pronunciation: /ˈfəʊldə(r)/; Meaning: thư mục\n- Page (fanpage); Pronunciation: /peɪdʒ/; Meaning: trang (Fanpage)\n- privacy; Pronunciation: /ˈprɪvəsi/; Meaning: quyền riêng tư\n- audience; Pronunciation: /ˈɔːdiəns/; Meaning: đối tượng (người xem)\n- tag; Pronunciation: /tæɡ/; Meaning: gắn thẻ\n\n## How can you find emails you received before?\n\nEmails in the inbox are usually listed by the time they arrived. Discuss in groups: how can you find and reread emails you got before?\n\n- Type keywords (sender, subject, a word in the message) into the search box.\n- Mark emails as **important** or **star** them.\n- Use **labels** to sort emails by topic.\n\n## Task 1: importance markers in Gmail\n\nHình: bai-giang/tin11-bai08/tin11-h08-1.svg | Figure 8.1. Emails marked as important\n\nGmail marks emails as important (yellow) based on: the sender and how often you email them; emails you open and reply to; keywords you often read; starred, archived or deleted emails…\n\nNo markers? **Settings → See all settings → Inbox → Importance markers** → show markers → **Save changes**.\n\n## Labels are not folders\n\n- Labels help you **save time** finding emails, **avoid losing** old emails and **manage** emails from many senders.\n- One email can have **several labels**, for example both “School” and “Class 11A”.\n- It shows under many labels but is really **one email** → **deleting it removes it from every label** and the inbox.\n\n- Importance marker; Who does it: Gmail, automatically; you can change it; Find again: is:important\n- Label; Who does it: You create and apply it; Find again: Click it in the left column or label:name\n\n## Task 2: creating and applying labels\n\nHình: bai-giang/tin11-bai08/tin11-h08-2.svg | Figure 8.2. Applying or changing a label\n\n## Hands-on: simulating labels with Python\n\n```python\nthu = {\n    1: (\"Math homework\", {\"School\"}),\n    2: (\"English club meeting\", {\"Club\", \"School\"}),\n    3: (\"Birthday party\", {\"Family\"}),\n    4: (\"Club T-shirt order\", {\"Club\"})\n}\nnhan = input(\"Show label: \")\nprint(\"Before:\", [t for t, n in thu.values() if nhan in n])\nxoa = int(input(\"Delete email number: \"))\ndel thu[xoa]\nprint(\"After: \", [t for t, n in thu.values() if nhan in n])\nprint(\"Label School now has:\", [t for t, n in thu.values() if \"School\" in n])\n```\n\n## Pages on Facebook\n\nHình: bai-giang/tin11-bai08/tin11-h08-3.svg | Figure 8.3. Creating a new Page\n\n- A **Page** on Facebook helps organisations and businesses **promote** their image, brand and products.\n- Task: create a class Page to post articles, photos, videos and school events.\n- Facebook requires users to be **13 or older**; if you have no account, watch the teacher's demo.\n\n## Steps to create a class Page\n\n> Before posting: check the information and **ask permission** before posting friends' photos or details.\n\n## Who can see your posts?\n\nHình: bai-giang/tin11-bai08/tin11-h08-4.svg | Figure 8.4. Audience options for posts\n\n- Public; Who can see: Anyone, on or off Facebook\n- Friends; Who can see: Your friends\n- Friends except…; Who can see: Friends, except some people\n- Specific friends; Who can see: Only friends you choose\n- Only me; Who can see: Only you\n\nPath: profile picture → **Settings & privacy → Privacy Checkup**. For each post, you can choose the audience under your name.\n\n## Profile and tagging\n\nHình: bai-giang/tin11-bai08/tin11-h08-5.svg | Figure 8.5. Profile and tagging settings\n\nProfile picture → **Settings & privacy → Settings** → **Audience and visibility → Profile and tagging**.\n\n- **Who can post on your profile**; who can see what others post there.\n- **Hide comments** with rude or offensive words.\n- **Review posts you are tagged in** before they appear on your profile (turn on).\n- **View as**: test how your profile looks to others.\n\n## AI in email and social networks\n\n- **Spam filters**: AI spots spam and phishing emails and moves them to Spam.\n- **Suggested replies and AI writing**: handy but may get the tone or meaning wrong → **reread before sending**.\n- Social **news feeds** are ranked by AI from your habits → you may see only one side; look for other sources.\n\n**Question:** AI suggests replying “Ok.” to your teacher's email. What should you do?\nA. Send it at once\nB. Edit it into a polite, complete reply before sending\nC. Do not reply\n\n**Gợi ý đáp án:** B. Edit it into a polite, complete reply before sending Emails to teachers should be polite and clear.\n\n## Key points and homework\n\n> Gmail marks important emails in yellow; click to change; search is:important.\n> Labels sort emails; one email, many labels; deleting removes it from all labels.\n> Pages promote organisations; privacy: choose the audience, set profile and tagging, always test."
+  },
+  "thuatNgu": [
+    {
+      "en": "label",
+      "ipa": "/ˈleɪbl/",
+      "vi": "nhãn",
+      "ghiChu": ""
+    },
+    {
+      "en": "privacy",
+      "ipa": "/ˈprɪvəsi/",
+      "vi": "quyền riêng tư",
+      "ghiChu": ""
+    },
+    {
+      "en": "inbox",
+      "ipa": "/ˈɪnbɒks/",
+      "vi": "hộp thư đến",
+      "ghiChu": ""
+    },
+    {
+      "en": "importance marker",
+      "ipa": "/ɪmˈpɔːtns ˈmɑːkə(r)/",
+      "vi": "dấu quan trọng",
+      "ghiChu": ""
+    },
+    {
+      "en": "folder",
+      "ipa": "/ˈfəʊldə(r)/",
+      "vi": "thư mục",
+      "ghiChu": ""
+    },
+    {
+      "en": "Page (fanpage)",
+      "ipa": "/peɪdʒ/",
+      "vi": "trang (Fanpage)",
+      "ghiChu": ""
+    },
+    {
+      "en": "audience",
+      "ipa": "/ˈɔːdiəns/",
+      "vi": "đối tượng (người xem)",
+      "ghiChu": ""
+    },
+    {
+      "en": "tag",
+      "ipa": "/tæɡ/",
+      "vi": "gắn thẻ",
+      "ghiChu": ""
+    }
+  ]
+}

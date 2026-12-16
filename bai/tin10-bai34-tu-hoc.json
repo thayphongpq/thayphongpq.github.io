@@ -1,0 +1,212 @@
+{
+  "ten": {
+    "vi": "Tiêu đề bài",
+    "en": "Title"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Từ vựng của bài\n\n- software development; Phát âm: /ˈsɒftweə(r) dɪˈveləpmənt/; Nghĩa: phát triển phần mềm\n- developer; Phát âm: /dɪˈveləpə(r)/; Nghĩa: người phát triển, lập trình viên\n- survey; Phát âm: /ˈsɜːveɪ/; Nghĩa: khảo sát\n- system analysis; Phát âm: /ˈsɪstəm əˈnæləsɪs/; Nghĩa: phân tích hệ thống\n- design; Phát âm: /dɪˈzaɪn/; Nghĩa: thiết kế\n- testing; Phát âm: /ˈtestɪŋ/; Nghĩa: kiểm thử\n- maintenance; Phát âm: /ˈmeɪntənəns/; Nghĩa: bảo trì\n- project manager; Phát âm: /ˈprɒdʒekt ˈmænɪdʒə(r)/; Nghĩa: người quản lí dự án\n- requirement; Phát âm: /rɪˈkwaɪəmənt/; Nghĩa: yêu cầu\n\n## Khởi động SGK: phát triển phần mềm chỉ là viết code?\n\nTheo em, phát triển phần mềm có phải chỉ là việc viết các đoạn mã lệnh bằng một ngôn ngữ lập trình để máy tính hiểu và giải quyết một bài toán thực tế?\n\n**Câu hỏi:** Em chọn ý nào?\nA. Đúng, chỉ cần viết code\nB. Không, lập trình chỉ là một phần của phát triển phần mềm\n\n**Gợi ý đáp án:** B. Không, lập trình chỉ là một phần của phát triển phần mềm Phát triển phần mềm gồm nhiều công việc: điều tra khảo sát, phân tích, thiết kế, lập trình, kiểm thử, chuyển giao, bảo trì và quản trị dự án.\n\n## Thử làm lập trình viên và người kiểm thử\n\nÔ trái: giỏ hàng đơn giản viết bằng danh sách và hàm (Bài 22, 25–27). Ô phải: kiểm thử hàm tính thành tiền có khuyến mãi – so sánh kết quả với giá trị mong đợi.\n\n```python\nten_hang = []\ngia = []\nso_luong = []\n\ndef them(ten, g, sl):\n    ten_hang.append(ten)\n    gia.append(g)\n    so_luong.append(sl)\n\ndef tong_tien():\n    tong = 0\n    for i in range(len(ten_hang)):\n        tong = tong + gia[i] * so_luong[i]\n    return tong\n\nthem(\"Chuối\", 5000, 2)\nthem(\"Sữa\", 3000, 1)\nthem(\"Cà phê\", 10000, 2)\nfor i in range(len(ten_hang)):\n    print(ten_hang[i], gia[i], so_luong[i])\nprint(\"Tổng tiền:\", tong_tien())\n```\n\n```python\ndef thanh_tien(gia, sl, giam):\n    # giam: phần trăm khuyến mãi (0 đến 100)\n    return gia * sl * (100 - giam) // 100\n\n# Kiểm thử: kết quả chạy phải bằng giá trị mong đợi\nprint(thanh_tien(10000, 2, 0), \"- mong đợi 20000\")\nprint(thanh_tien(10000, 2, 10), \"- mong đợi 18000\")\nprint(thanh_tien(5000, 3, 50), \"- mong đợi 7500\")\nprint(thanh_tien(5000, 3, 100), \"- mong đợi 0\")\n```\n\n## Từ vựng: các công đoạn phát triển phần mềm\n\n- 1. Điều tra khảo sát – survey; Việc chính: Gặp khách hàng, tìm hiểu yêu cầu, lập hồ sơ yêu cầu.\n- 2. Phân tích hệ thống – system analysis; Việc chính: Mô tả đầy đủ yêu cầu của phần mềm.\n- 3. Thiết kế hệ thống – system design; Việc chính: Thiết kế tổng thể, dữ liệu, chức năng, giao diện.\n- 4. Lập trình – programming; Việc chính: Tạo cơ sở dữ liệu, viết mã lệnh.\n- 5. Kiểm thử – testing; Việc chính: Phát hiện và loại bỏ lỗi, kiểm tra chức năng.\n- 6. Chuyển giao – delivery; Việc chính: Cài đặt, khởi tạo dữ liệu, hướng dẫn sử dụng.\n- 7. Bảo trì – maintenance; Việc chính: Khắc phục lỗi, nâng cấp tính năng, giao diện.\n\n## Kiểm tra nhanh 1\n\n**Câu hỏi:** Công đoạn nào dựa vào tài liệu thiết kế để tạo cơ sở dữ liệu và viết mã lệnh?\nA. Phân tích hệ thống\nB. Lập trình\nC. Chuyển giao\nD. Bảo trì\n\n**Gợi ý đáp án:** B. Lập trình Lập trình: dựa vào tài liệu thiết kế, lập trình viên tạo cơ sở dữ liệu nếu cần và viết mã.\n\n**Câu hỏi:** Cài đặt, khởi tạo dữ liệu và hướng dẫn sử dụng thuộc công đoạn nào?\nA. Kiểm thử\nB. Thiết kế hệ thống\nC. Chuyển giao\nD. Điều tra khảo sát\n\n**Gợi ý đáp án:** C. Chuyển giao Chuyển giao: cài đặt, khởi tạo dữ liệu, hướng dẫn sử dụng và chuyển giao.\n\n## Từ vựng nghề nghiệp: What job do you want?\n\n- programmer – lập trình viên; Làm gì?: Viết mã lệnh theo thiết kế.\n- software engineer – kĩ sư phần mềm; Làm gì?: Phân tích, thiết kế, tổ chức làm phần mềm.\n- tester – người kiểm thử; Làm gì?: Tìm lỗi trong phần mềm.\n- project manager – người quản trị dự án; Làm gì?: Lập kế hoạch, điều phối người và tiền.\n- web developer – lập trình viên web; Làm gì?: Làm trang web, ứng dụng web.\n- game developer – lập trình viên trò chơi; Làm gì?: Làm trò chơi trên máy tính, điện thoại.\n\nThảo luận theo cặp:\n\n- A: What job do you want to do in the future? – B: I want to be a/an … .\n- A: Why? – B: Because I like … / I am good at … .\n- A: What do you need to learn? – B: I need to learn … (maths, English, Python…).\n\n## Kiểm tra nhanh 2: các vị trí\n\n**Câu hỏi:** Sự khác biệt giữa kĩ sư phần mềm và lập trình viên giống như giữa …\nA. bác sĩ và y tá\nB. kiến trúc sư và thợ xây\nC. giáo viên và học sinh\nD. người bán và người mua\n\n**Gợi ý đáp án:** B. kiến trúc sư và thợ xây SGK tr. 162: tương tự như giữa kiến trúc sư và thợ xây trong xây dựng công trình.\n\n**Câu hỏi:** Hoạt động nào xuyên suốt quá trình sản xuất phần mềm, có vai trò cốt yếu với dự án lớn?\nA. Kiểm thử\nB. Lập trình\nC. Quản trị dự án\nD. Chuyển giao\n\n**Gợi ý đáp án:** C. Quản trị dự án Quản trị dự án xuyên suốt quá trình hình thành, triển khai và kết thúc dự án.\n\n## Kiểm tra nhanh 3: học tập và việc làm\n\n**Câu hỏi:** Muốn làm kĩ sư phần mềm, em cần theo học …\nA. đại học về tin học hay công nghệ thông tin\nB. chỉ một khoá học 1 tuần\nC. trường mĩ thuật\nD. không cần học gì\n\n**Gợi ý đáp án:** A. đại học về tin học hay công nghệ thông tin SGK tr. 163: muốn ở vị trí kĩ sư phần mềm, cần theo học bậc đại học về tin học hay công nghệ thông tin.\n\n**Câu hỏi:** Trang nào chuyên về tuyển dụng (theo SGK)?\nA. TopDev\nB. Python IDLE\nC. Inkscape\nD. Excel\n\n**Gợi ý đáp án:** A. TopDev TopDev, Vietnamworks, LinkedIn là trang tuyển dụng.\n\n## AI hỗ trợ lập trình – dùng có trách nhiệm\n\nNhiều lập trình viên dùng trợ lí AI để giải thích mã, gợi ý cách sửa lỗi, viết phép thử. Ví dụ câu hỏi (prompt) tốt:\n\n```\nI am a Grade 10 student. This Python function should give\n18000 for thanh_tien(10000, 2, 10), but it gives 2000:\n\ndef thanh_tien(gia, sl, giam):\n    return gia * sl * giam // 100\n\nGive me a hint about the bug. Do not write the code for me.\n```\n\n- Nhờ AI gợi ý, giải thích; tự mình sửa và hiểu mã (ở đây: phải dùng (100 - giam) chứ không phải giam).\n- Luôn chạy lại và kiểm thử: AI có thể viết mã sai.\n- Không đưa mật khẩu, dữ liệu khách hàng, thông tin cá nhân vào prompt.\n- Trung thực: bài tập phải là của em; ghi rõ khi có dùng AI.\n\n## Ôn tập: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Ôn tập: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Phát triển phần mềm gồm: điều tra, khảo sát, phân tích và thiết kế hệ thống; lập trình, kiểm thử, chuyển giao; bảo trì và quản trị dự án. Lập trình chỉ là một hoạt động trong đó.\n> Lập trình viên, kĩ sư phần mềm, người quản trị dự án đảm nhận các công việc quan trọng nhất; cần kiến thức toán, cấu trúc dữ liệu và giải thuật, khoa học máy tính; người quản trị dự án cần tầm nhìn, khả năng tổ chức, lập kế hoạch, điều phối nguồn lực.\n> Có thể học ở trung tâm, trường nghề, công ty, nhà trường…; cơ hội nghề nghiệp rất đa dạng, nhu cầu nhân lực không ngừng tăng.\n\n**Câu hỏi:** Phiếu ra về: Sắp xếp đúng thứ tự: Kiểm thử – Lập trình – Thiết kế – Chuyển giao\nA. Lập trình → Thiết kế → Kiểm thử → Chuyển giao\nB. Thiết kế → Lập trình → Kiểm thử → Chuyển giao\nC. Thiết kế → Kiểm thử → Lập trình → Chuyển giao\nD. Chuyển giao → Thiết kế → Lập trình → Kiểm thử\n\n**Gợi ý đáp án:** B. Thiết kế → Lập trình → Kiểm thử → Chuyển giao Thiết kế → Lập trình → Kiểm thử → Chuyển giao.\n\nVề nhà: làm Vận dụng 1–3 (tìm trường, trung tâm, doanh nghiệp phần mềm gần nơi em ở) và chia sẻ với các bạn. Chúc mừng các em đã học xong Tin học 10!",
+    "en": "## Key words of the lesson\n\n- software development; Pronunciation: /ˈsɒftweə(r) dɪˈveləpmənt/; Meaning: phát triển phần mềm\n- developer; Pronunciation: /dɪˈveləpə(r)/; Meaning: người phát triển, lập trình viên\n- survey; Pronunciation: /ˈsɜːveɪ/; Meaning: khảo sát\n- system analysis; Pronunciation: /ˈsɪstəm əˈnæləsɪs/; Meaning: phân tích hệ thống\n- design; Pronunciation: /dɪˈzaɪn/; Meaning: thiết kế\n- testing; Pronunciation: /ˈtestɪŋ/; Meaning: kiểm thử\n- maintenance; Pronunciation: /ˈmeɪntənəns/; Meaning: bảo trì\n- project manager; Pronunciation: /ˈprɒdʒekt ˈmænɪdʒə(r)/; Meaning: người quản lí dự án\n- requirement; Pronunciation: /rɪˈkwaɪəmənt/; Meaning: yêu cầu\n\n## Textbook warm-up: is software development only writing code?\n\nIs software development only writing code in a programming language so that a computer can solve a real problem?\n\n**Question:** What do you think?\nA. Yes, it is only writing code\nB. No, programming is only one part of software development\n\n**Gợi ý đáp án:** B. No, programming is only one part of software development Software development has many tasks: survey, analysis, design, programming, testing, delivery, maintenance and project management.\n\n## Try it: be a programmer and a tester\n\nLeft cell: a simple shopping basket with lists and functions. Right cell: test a function that calculates the amount with a discount – compare the results with the expected values.\n\n```python\nten_hang = []\ngia = []\nso_luong = []\n\ndef them(ten, g, sl):\n    ten_hang.append(ten)\n    gia.append(g)\n    so_luong.append(sl)\n\ndef tong_tien():\n    tong = 0\n    for i in range(len(ten_hang)):\n        tong = tong + gia[i] * so_luong[i]\n    return tong\n\nthem(\"Chuối\", 5000, 2)\nthem(\"Sữa\", 3000, 1)\nthem(\"Cà phê\", 10000, 2)\nfor i in range(len(ten_hang)):\n    print(ten_hang[i], gia[i], so_luong[i])\nprint(\"Tổng tiền:\", tong_tien())\n```\n\n```python\ndef thanh_tien(gia, sl, giam):\n    # giam: phần trăm khuyến mãi (0 đến 100)\n    return gia * sl * (100 - giam) // 100\n\n# Kiểm thử: kết quả chạy phải bằng giá trị mong đợi\nprint(thanh_tien(10000, 2, 0), \"- mong đợi 20000\")\nprint(thanh_tien(10000, 2, 10), \"- mong đợi 18000\")\nprint(thanh_tien(5000, 3, 50), \"- mong đợi 7500\")\nprint(thanh_tien(5000, 3, 100), \"- mong đợi 0\")\n```\n\n## Vocabulary: the stages of software development\n\n- 1. Survey; Main work: Meet the customer, find out the requirements, write them down.\n- 2. System analysis; Main work: Describe all the requirements of the software.\n- 3. System design; Main work: Design the whole system, the data, the functions and the interface.\n- 4. Programming; Main work: Create the database and write the code.\n- 5. Testing; Main work: Find and remove errors, check the functions.\n- 6. Delivery; Main work: Install, set up the data, train the users.\n- 7. Maintenance; Main work: Fix errors, upgrade features and the interface.\n\n## Quick check 1\n\n**Question:** Which stage uses the design documents to create the database and write the code?\nA. System analysis\nB. Programming\nC. Delivery\nD. Maintenance\n\n**Gợi ý đáp án:** B. Programming Programming: programmers use the design documents to create the database and write the code.\n\n**Question:** Installing, setting up the data and training the users belong to which stage?\nA. Testing\nB. System design\nC. Delivery\nD. Survey\n\n**Gợi ý đáp án:** C. Delivery Delivery: installing, setting up data, training and handing over.\n\n## Job words: What job do you want?\n\n- programmer; What does he/she do?: writes code from the design.\n- software engineer; What does he/she do?: analyses, designs and organises software projects.\n- tester; What does he/she do?: finds bugs in software.\n- project manager; What does he/she do?: plans and coordinates people and money.\n- web developer; What does he/she do?: makes websites and web apps.\n- game developer; What does he/she do?: makes computer and mobile games.\n\nPair work:\n\n- A: What job do you want to do in the future? – B: I want to be a/an … .\n- A: Why? – B: Because I like … / I am good at … .\n- A: What do you need to learn? – B: I need to learn … (maths, English, Python…).\n\n## Quick check 2: the roles\n\n**Question:** The difference between a software engineer and a programmer is like the difference between …\nA. a doctor and a nurse\nB. an architect and a builder\nC. a teacher and a student\nD. a seller and a buyer\n\n**Gợi ý đáp án:** B. an architect and a builder Textbook, page 162: like an architect and a builder in construction.\n\n**Question:** Which activity runs through the whole process and is key for big projects?\nA. Testing\nB. Programming\nC. Project management\nD. Delivery\n\n**Gợi ý đáp án:** C. Project management Project management runs from the start to the end of the project.\n\n## Quick check 3: study and jobs\n\n**Question:** To become a software engineer, you need to study …\nA. informatics or IT at university\nB. only a one-week course\nC. an art school\nD. nothing\n\n**Gợi ý đáp án:** A. informatics or IT at university Textbook, page 163: a software engineer needs a university degree in informatics or IT.\n\n**Question:** Which one is a recruitment website (textbook)?\nA. TopDev\nB. Python IDLE\nC. Inkscape\nD. Excel\n\n**Gợi ý đáp án:** A. TopDev TopDev, Vietnamworks and LinkedIn are recruitment websites.\n\n## AI coding assistants – use them responsibly\n\nMany programmers use AI assistants to explain code, suggest fixes and write tests. Example of a good prompt:\n\n```\nI am a Grade 10 student. This Python function should give\n18000 for thanh_tien(10000, 2, 10), but it gives 2000:\n\ndef thanh_tien(gia, sl, giam):\n    return gia * sl * giam // 100\n\nGive me a hint about the bug. Do not write the code for me.\n```\n\n- Ask AI for hints and explanations; fix and understand the code yourself (here: use (100 - giam), not giam).\n- Always run and test the code again: AI can write wrong code.\n- Never put passwords, customer data or personal information in a prompt.\n- Be honest: your homework must be your own work; say when you used AI.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> Software development includes survey, system analysis and design; programming, testing, delivery; maintenance and project management. Programming is only one of these activities.\n> Programmers, software engineers and project managers do the most important work; they need maths, data structures and algorithms, and computer science; project managers need vision and must organise, plan and coordinate resources.\n> You can study at training centres, vocational schools, companies and universities; there are many career opportunities and the demand keeps growing.\n\n**Question:** Exit ticket: put in the right order: Testing – Programming – Design – Delivery\nA. Programming → Design → Testing → Delivery\nB. Design → Programming → Testing → Delivery\nC. Design → Testing → Programming → Delivery\nD. Delivery → Design → Programming → Testing\n\n**Gợi ý đáp án:** B. Design → Programming → Testing → Delivery Design → Programming → Testing → Delivery.\n\nHomework: do Applications 1–3 (find universities, training centres and software companies near you) and share them with your friends. Congratulations on finishing Computer Science 10!"
+  },
+  "thuatNgu": [
+    {
+      "en": "software development",
+      "ipa": "/ˈsɒftweə(r) dɪˈveləpmənt/",
+      "vi": "phát triển phần mềm",
+      "ghiChu": ""
+    },
+    {
+      "en": "developer",
+      "ipa": "/dɪˈveləpə(r)/",
+      "vi": "người phát triển, lập trình viên",
+      "ghiChu": ""
+    },
+    {
+      "en": "survey",
+      "ipa": "/ˈsɜːveɪ/",
+      "vi": "khảo sát",
+      "ghiChu": ""
+    },
+    {
+      "en": "system analysis",
+      "ipa": "/ˈsɪstəm əˈnæləsɪs/",
+      "vi": "phân tích hệ thống",
+      "ghiChu": ""
+    },
+    {
+      "en": "design",
+      "ipa": "/dɪˈzaɪn/",
+      "vi": "thiết kế",
+      "ghiChu": ""
+    },
+    {
+      "en": "testing",
+      "ipa": "/ˈtestɪŋ/",
+      "vi": "kiểm thử",
+      "ghiChu": ""
+    },
+    {
+      "en": "maintenance",
+      "ipa": "/ˈmeɪntənəns/",
+      "vi": "bảo trì",
+      "ghiChu": ""
+    },
+    {
+      "en": "project manager",
+      "ipa": "/ˈprɒdʒekt ˈmænɪdʒə(r)/",
+      "vi": "người quản lí dự án",
+      "ghiChu": ""
+    },
+    {
+      "en": "requirement",
+      "ipa": "/rɪˈkwaɪəmənt/",
+      "vi": "yêu cầu",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "row",
+      "ipa": "/rəʊ/",
+      "vi": "hàng ngang",
+      "ghiChu": ""
+    },
+    {
+      "en": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội",
+      "ghiChu": ""
+    },
+    {
+      "en": "spell",
+      "ipa": "/spel/",
+      "vi": "đánh vần",
+      "ghiChu": ""
+    },
+    {
+      "en": "code",
+      "ipa": "/kəʊd/",
+      "vi": "mã lệnh",
+      "ghiChu": ""
+    },
+    {
+      "en": "million",
+      "ipa": "/ˈmɪljən/",
+      "vi": "triệu",
+      "ghiChu": ""
+    },
+    {
+      "en": "customer",
+      "ipa": "/ˈkʌstəmə(r)/",
+      "vi": "khách hàng",
+      "ghiChu": ""
+    },
+    {
+      "en": "test case",
+      "ipa": "/test keɪs/",
+      "vi": "phép thử, bộ dữ liệu thử",
+      "ghiChu": ""
+    },
+    {
+      "en": "expected",
+      "ipa": "/ɪkˈspektɪd/",
+      "vi": "mong đợi",
+      "ghiChu": ""
+    },
+    {
+      "en": "discount",
+      "ipa": "/ˈdɪskaʊnt/",
+      "vi": "khuyến mãi, giảm giá",
+      "ghiChu": ""
+    },
+    {
+      "en": "in order",
+      "ipa": "/ɪn ˈɔːdə(r)/",
+      "vi": "theo thứ tự",
+      "ghiChu": ""
+    },
+    {
+      "en": "web developer",
+      "ipa": "/web dɪˈveləpə(r)/",
+      "vi": "lập trình viên web",
+      "ghiChu": ""
+    },
+    {
+      "en": "game developer",
+      "ipa": "/ɡeɪm dɪˈveləpə(r)/",
+      "vi": "lập trình viên trò chơi",
+      "ghiChu": ""
+    },
+    {
+      "en": "future",
+      "ipa": "/ˈfjuːtʃə(r)/",
+      "vi": "tương lai",
+      "ghiChu": ""
+    },
+    {
+      "en": "artificial intelligence (AI)",
+      "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "vi": "trí tuệ nhân tạo",
+      "ghiChu": ""
+    },
+    {
+      "en": "prompt",
+      "ipa": "/prɒmpt/",
+      "vi": "câu lệnh/câu hỏi gửi AI",
+      "ghiChu": ""
+    },
+    {
+      "en": "assistant",
+      "ipa": "/əˈsɪstənt/",
+      "vi": "trợ lí",
+      "ghiChu": ""
+    },
+    {
+      "en": "responsibility",
+      "ipa": "/rɪˌspɒnsəˈbɪləti/",
+      "vi": "trách nhiệm",
+      "ghiChu": ""
+    },
+    {
+      "en": "box",
+      "ipa": "/bɒks/",
+      "vi": "hộp",
+      "ghiChu": ""
+    },
+    {
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "vi": "may mắn",
+      "ghiChu": ""
+    },
+    {
+      "en": "point",
+      "ipa": "/pɔɪnt/",
+      "vi": "điểm",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    },
+    {
+      "en": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "vi": "câu phát biểu",
+      "ghiChu": ""
+    }
+  ]
+}

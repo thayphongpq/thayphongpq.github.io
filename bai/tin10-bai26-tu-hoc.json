@@ -1,0 +1,176 @@
+{
+  "ten": {
+    "vi": "Tiêu đề bài",
+    "en": "Title"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Từ vựng của bài\n\n- function; Phát âm: /ˈfʌŋkʃn/; Nghĩa: hàm\n- subprogram; Phát âm: /ˈsʌbprəʊɡræm/; Nghĩa: chương trình con\n- define; Phát âm: /dɪˈfaɪn/; Nghĩa: định nghĩa\n- call; Phát âm: /kɔːl/; Nghĩa: gọi (hàm)\n- parameter; Phát âm: /pəˈræmɪtə(r)/; Nghĩa: tham số\n- return value; Phát âm: /rɪˈtɜːn ˈvæljuː/; Nghĩa: giá trị trả về\n- built-in function; Phát âm: /ˌbɪlt ˈɪn ˈfʌŋkʃn/; Nghĩa: hàm có sẵn\n- user-defined function; Phát âm: /ˈjuːzə dɪˈfaɪnd ˈfʌŋkʃn/; Nghĩa: hàm tự định nghĩa\n- prime number; Phát âm: /praɪm ˈnʌmbə(r)/; Nghĩa: số nguyên tố\n\n## Khởi động: Những lệnh nào là hàm?\n\nChương trình lớn thường có những khối lệnh lặp đi lặp lại ở nhiều chỗ. Người ta gom mỗi khối lệnh thành một chương trình con, rồi chỉ cần một lệnh gọi. Trong Python, chương trình con chính là hàm.\n\n- Em hãy kể tên một số hàm trong các lệnh đã học.\n- Các hàm đó có những đặc điểm chung gì?\n\n## Thử ngay: tạo hàm và gọi hàm\n\n```python\ndef chao():\n    print(\"Xin chào các em!\")\n    print(\"Hôm nay ta học hàm trong Python.\")\n\nchao()\nchao()\n```\n\n```python\ndef nhap_ds(n):\n    dslop = []\n    for i in range(n):\n        hoten = input(\"Nhập họ tên học sinh thứ \" + str(i+1) + \": \")\n        dslop.append(hoten)\n    return dslop\n\nds = nhap_ds(3)\nprint(ds)\n```\n\n## Kiểm tra nhanh 1\n\n**Câu hỏi:** Dòng nào định nghĩa hàm đúng cú pháp?\nA. def chao()\nB. Def chao():\nC. def chao():\nD. function chao():\n\n**Gợi ý đáp án:** C. def chao(): Từ khóa def viết thường, sau tên hàm có cặp ngoặc và dấu hai chấm.\n\n```\ndef in_sao(n):\n    print(\"*\" * n)\n\nin_sao(3)\nin_sao(5)\n```\n\n**Câu hỏi:** Đoạn lệnh trên in ra mấy dòng?\nA. 1 dòng\nB. 2 dòng: *** và *****\nC. 8 dòng\nD. Không in gì\n\n**Gợi ý đáp án:** B. 2 dòng: *** và ***** Hàm được gọi 2 lần với n = 3 và n = 5.\n\n## Thử ngay: có return và không có return\n\n```python\ndef inc(n):\n    return n+1\n\nprint(inc(3))\nx = inc(10) * 2\nprint(x)\n```\n\n```python\ndef thong_bao(msg):\n    print(\"Xin chào bạn\", msg)\n    return\n\nthong_bao(\"Trần Quang Minh\")\nkq = thong_bao(\"Lan\")\nprint(kq)\n```\n\n> Để thiết lập hàm trả lại giá trị, lệnh return cần có <giá trị> đi kèm. Hàm không trả lại giá trị có thể dùng return không có <giá trị> hoặc không cần return.\n\n## Thử ngay: các hàm thiết kế sẵn\n\nĐoán kết quả từng dòng, rồi bấm ▶ Chạy.\n\n```python\nprint(abs(-7))\nprint(round(3.14159, 2))\nprint(float(\"3.5\"), float(2))\nprint(str(12) + \"3\")\nprint(len(\"Tin học\"), len([1, 2, 3]))\nprint(list(\"abc\"), list(range(3)))\ny = 5.2\nprint(type(y))\nprint(int(\"52\") + 1)\n```\n\n## Thử ngay: Nhap_xau() và Inday(n)\n\n```python\ndef Nhap_xau():\n    msg = input(\"Nhập một xâu: \")\n    return msg\n\ndef Inday(n):\n    for k in range(n):\n        print(k, end = \" \")\n\ns = Nhap_xau()\nprint(\"Em vừa nhập:\", s)\nInday(5)\n```\n\n**Câu hỏi:** Hàm nào trả lại giá trị?\nA. Nhap_xau()\nB. Inday(n)\nC. Cả hai\nD. Không hàm nào\n\n**Gợi ý đáp án:** A. Nhap_xau() Nhap_xau() có return msg; Inday(n) chỉ in ra, không có return.\n\n## Thực hành chạy ngay trên web\n\nMáy chưa có Python? Chạy tại đây. Sửa “Dữ liệu vào” rồi bấm ▶ Chạy lại.\n\n```python\ndef meeting():\n    ten = input(\"Nhập họ tên của em: \")\n    print(\"Xin chào \",ten)\n\nmeeting()\n```\n\n```python\ndef prime(n):\n    C = 0\n    k = 1\n    while k < n:\n        if n%k == 0:\n            C = C + 1\n        k = k + 1\n    if C == 1:\n        return True\n    else:\n        return False\n\nn = int(input(\"Nhập số tự nhiên n: \"))\nprint(prime(n))\nfor k in range(1, 31):\n    if prime(k):\n        print(k, end = \" \")\n```\n\n## Chạy thử đáp án luyện tập\n\n```python\ndef prime(m):\n    c = 0\n    k = 1\n    while k < m:\n        if m%k == 0:\n            c = c + 1\n        k = k + 1\n    if c == 1:\n        return True\n    else:\n        return False\n\ndef Uoc_nguyen_to(n):\n    for i in range(1, n+1):\n        if n%i == 0 and prime(i) == True:\n            print(i, end=\" \")\n\nn = int(input(\"Nhập số tự nhiên n: \"))\nUoc_nguyen_to(n)\n```\n\n```python\ndef numbers(s):\n    c = 0\n    for ch in s:\n        if '0' <= ch <= '9':\n            c = c + 1\n    return c\n\nprint(numbers(\"a1b2c3\"))\nprint(numbers(\"0101abc\"))\nprint(numbers(\"Lớp 10A3\"))\n```\n\n## Vận dụng: chạy ngay\n\n```python\ndef prime(n):\n    if n < 2:\n        return False\n    C = 0\n    k = 2\n    while k < n:\n        if n%k == 0:\n            return False\n        k = k + 1\n    return True\n\nfor n in range(1, 31):\n    if prime(n):\n        print(n, end=\" \")\n```\n\n```python\ndef numbers(s):\n    C = 0\n    for ch in s:\n        if '0' <= ch <= '9':\n            C = C + 1\n    return C\n\ndef characters(s):\n    C = 0\n    for ch in s:\n        if 'a' <= ch <= 'z' or 'A' <= ch <= 'Z':\n            C = C + 1\n    return C\n\ns = input(\"Nhập xâu kí tự: \")\nprint(\"Số kí tự chữ số trong xâu s là: \", numbers(s))\nprint(\"Số kí tự chữ cái trong xâu s là: \", characters(s))\n```\n\n## Dùng AI đúng cách khi học lập trình\n\nVí dụ câu hỏi (prompt) gửi trợ lí AI:\n\n```\nI am a Grade 10 student learning Python functions.\nHere is my function:\ndef numbers(s)\n    c = 0\n    for ch in s:\n        if '0' <= ch <= '9':\n        c = c + 1\n    return c\nPython shows an error. Tell me which lines are wrong and why,\nbut do not rewrite the whole function for me.\n```\n\n- Nhờ AI chỉ ra dòng sai và giải thích, rồi tự sửa (ở đây: thiếu “:” sau def numbers(s), và c = c + 1 phải thụt vào trong if).\n- Có thể nhờ AI gợi ý thêm các bộ dữ liệu thử (ví dụ xâu rỗng, xâu toàn chữ số) để kiểm tra hàm.\n- Luôn tự chạy lại để kiểm tra: AI có thể sai.\n\n## Ôn tập: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Ôn tập: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Hàm là chương trình con. Python có nhiều hàm thiết kế sẵn: print(), input(), len(), int()…\n> Tạo hàm: def <tên hàm>(<tham số>): rồi khối lệnh thụt lề. Gọi hàm: <tên hàm>(<tham số>).\n> Hàm trả lại giá trị: return <giá trị>. Hàm không trả lại giá trị: return không có giá trị hoặc không có return.\n> Hàm kết thúc ngay khi gặp return; một hàm có thể có nhiều lệnh return.\n\n```\ndef tong(a, b):\n    return a + b\n\nprint(tong(3, 4) * 2)\n```\n\n**Câu hỏi:** Phiếu ra về: đoạn lệnh trên in ra gì?\nA. 7\nB. 14\nC. 11\nD. None\n\n**Gợi ý đáp án:** B. 14 tong(3, 4) trả lại 7, nhân 2 được 14.\n\nVề nhà: hoàn thành Vận dụng 2 trên máy và đọc trước Bài 27: Tham số của hàm.",
+    "en": "## Key words of the lesson\n\n- function; Pronunciation: /ˈfʌŋkʃn/; Meaning: hàm\n- subprogram; Pronunciation: /ˈsʌbprəʊɡræm/; Meaning: chương trình con\n- define; Pronunciation: /dɪˈfaɪn/; Meaning: định nghĩa\n- call; Pronunciation: /kɔːl/; Meaning: gọi (hàm)\n- parameter; Pronunciation: /pəˈræmɪtə(r)/; Meaning: tham số\n- return value; Pronunciation: /rɪˈtɜːn ˈvæljuː/; Meaning: giá trị trả về\n- built-in function; Pronunciation: /ˌbɪlt ˈɪn ˈfʌŋkʃn/; Meaning: hàm có sẵn\n- user-defined function; Pronunciation: /ˈjuːzə dɪˈfaɪnd ˈfʌŋkʃn/; Meaning: hàm tự định nghĩa\n- prime number; Pronunciation: /praɪm ˈnʌmbə(r)/; Meaning: số nguyên tố\n\n## Warm-up: Which commands are functions?\n\nBig programs often repeat the same block of statements in many places. We put each block into a subprogram, and then we only need one call. In Python, subprograms are functions.\n\n- Name some functions among the commands you have learned.\n- What do these functions have in common?\n\n## Try it: define and call a function\n\n```python\ndef chao():\n    print(\"Xin chào các em!\")\n    print(\"Hôm nay ta học hàm trong Python.\")\n\nchao()\nchao()\n```\n\n```python\ndef nhap_ds(n):\n    dslop = []\n    for i in range(n):\n        hoten = input(\"Nhập họ tên học sinh thứ \" + str(i+1) + \": \")\n        dslop.append(hoten)\n    return dslop\n\nds = nhap_ds(3)\nprint(ds)\n```\n\n## Quick check 1\n\n**Question:** Which line defines a function correctly?\nA. def chao()\nB. Def chao():\nC. def chao():\nD. function chao():\n\n**Gợi ý đáp án:** C. def chao(): The keyword def is in lowercase; the name is followed by brackets and a colon.\n\n```\ndef in_sao(n):\n    print(\"*\" * n)\n\nin_sao(3)\nin_sao(5)\n```\n\n**Question:** How many lines does the code above print?\nA. 1 line\nB. 2 lines: *** and *****\nC. 8 lines\nD. Nothing\n\n**Gợi ý đáp án:** B. 2 lines: *** and ***** The function is called twice, with n = 3 and n = 5.\n\n## Try it: with and without return\n\n```python\ndef inc(n):\n    return n+1\n\nprint(inc(3))\nx = inc(10) * 2\nprint(x)\n```\n\n```python\ndef thong_bao(msg):\n    print(\"Xin chào bạn\", msg)\n    return\n\nthong_bao(\"Trần Quang Minh\")\nkq = thong_bao(\"Lan\")\nprint(kq)\n```\n\n> To make a function that returns a value, return must have a <value>. A function with no return value can use return alone, or no return at all.\n\n## Try it: built-in functions\n\nGuess the result of each line, then click ▶ Chạy (Run).\n\n```python\nprint(abs(-7))\nprint(round(3.14159, 2))\nprint(float(\"3.5\"), float(2))\nprint(str(12) + \"3\")\nprint(len(\"Tin học\"), len([1, 2, 3]))\nprint(list(\"abc\"), list(range(3)))\ny = 5.2\nprint(type(y))\nprint(int(\"52\") + 1)\n```\n\n## Try it: Nhap_xau() and Inday(n)\n\n```python\ndef Nhap_xau():\n    msg = input(\"Nhập một xâu: \")\n    return msg\n\ndef Inday(n):\n    for k in range(n):\n        print(k, end = \" \")\n\ns = Nhap_xau()\nprint(\"Em vừa nhập:\", s)\nInday(5)\n```\n\n**Question:** Which function returns a value?\nA. Nhap_xau()\nB. Inday(n)\nC. Both\nD. Neither\n\n**Gợi ý đáp án:** A. Nhap_xau() Nhap_xau() has return msg; Inday(n) only prints and has no return.\n\n## Practice: run it on the web\n\nNo Python on the computer? Run it here. Change the input and click ▶ Chạy (Run) again.\n\n```python\ndef meeting():\n    ten = input(\"Nhập họ tên của em: \")\n    print(\"Xin chào \",ten)\n\nmeeting()\n```\n\n```python\ndef prime(n):\n    C = 0\n    k = 1\n    while k < n:\n        if n%k == 0:\n            C = C + 1\n        k = k + 1\n    if C == 1:\n        return True\n    else:\n        return False\n\nn = int(input(\"Nhập số tự nhiên n: \"))\nprint(prime(n))\nfor k in range(1, 31):\n    if prime(k):\n        print(k, end = \" \")\n```\n\n## Run the exercise answers\n\n```python\ndef prime(m):\n    c = 0\n    k = 1\n    while k < m:\n        if m%k == 0:\n            c = c + 1\n        k = k + 1\n    if c == 1:\n        return True\n    else:\n        return False\n\ndef Uoc_nguyen_to(n):\n    for i in range(1, n+1):\n        if n%i == 0 and prime(i) == True:\n            print(i, end=\" \")\n\nn = int(input(\"Nhập số tự nhiên n: \"))\nUoc_nguyen_to(n)\n```\n\n```python\ndef numbers(s):\n    c = 0\n    for ch in s:\n        if '0' <= ch <= '9':\n            c = c + 1\n    return c\n\nprint(numbers(\"a1b2c3\"))\nprint(numbers(\"0101abc\"))\nprint(numbers(\"Lớp 10A3\"))\n```\n\n## Application: try it now\n\n```python\ndef prime(n):\n    if n < 2:\n        return False\n    C = 0\n    k = 2\n    while k < n:\n        if n%k == 0:\n            return False\n        k = k + 1\n    return True\n\nfor n in range(1, 31):\n    if prime(n):\n        print(n, end=\" \")\n```\n\n```python\ndef numbers(s):\n    C = 0\n    for ch in s:\n        if '0' <= ch <= '9':\n            C = C + 1\n    return C\n\ndef characters(s):\n    C = 0\n    for ch in s:\n        if 'a' <= ch <= 'z' or 'A' <= ch <= 'Z':\n            C = C + 1\n    return C\n\ns = input(\"Nhập xâu kí tự: \")\nprint(\"Số kí tự chữ số trong xâu s là: \", numbers(s))\nprint(\"Số kí tự chữ cái trong xâu s là: \", characters(s))\n```\n\n## Using AI wisely when learning to code\n\nExample prompt for an AI assistant:\n\n```\nI am a Grade 10 student learning Python functions.\nHere is my function:\ndef numbers(s)\n    c = 0\n    for ch in s:\n        if '0' <= ch <= '9':\n        c = c + 1\n    return c\nPython shows an error. Tell me which lines are wrong and why,\nbut do not rewrite the whole function for me.\n```\n\n- Ask AI to point out the wrong lines and explain, then fix them yourself (here: “:” is missing after def numbers(s), and c = c + 1 must be indented inside the if).\n- You can ask AI for more test data (for example an empty string, or a string of only digits) to test your function.\n- Always run the code yourself to check: AI can be wrong.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> A function is a subprogram. Python has many built-in functions: print(), input(), len(), int()…\n> Define: def <name>(<parameters>): followed by the indented block. Call: <name>(<parameters>).\n> A function that returns a value: return <value>. A function with no return value: return alone, or no return.\n> A function ends as soon as it reaches return; a function can have several returns.\n\n```\ndef tong(a, b):\n    return a + b\n\nprint(tong(3, 4) * 2)\n```\n\n**Question:** Exit ticket: what does the code above print?\nA. 7\nB. 14\nC. 11\nD. None\n\n**Gợi ý đáp án:** B. 14 tong(3, 4) returns 7; times 2 is 14.\n\nHomework: finish Application 2 on the computer and read Lesson 27: Function parameters."
+  },
+  "thuatNgu": [
+    {
+      "en": "function",
+      "ipa": "/ˈfʌŋkʃn/",
+      "vi": "hàm",
+      "ghiChu": ""
+    },
+    {
+      "en": "subprogram",
+      "ipa": "/ˈsʌbprəʊɡræm/",
+      "vi": "chương trình con",
+      "ghiChu": ""
+    },
+    {
+      "en": "define",
+      "ipa": "/dɪˈfaɪn/",
+      "vi": "định nghĩa",
+      "ghiChu": ""
+    },
+    {
+      "en": "call",
+      "ipa": "/kɔːl/",
+      "vi": "gọi (hàm)",
+      "ghiChu": ""
+    },
+    {
+      "en": "parameter",
+      "ipa": "/pəˈræmɪtə(r)/",
+      "vi": "tham số",
+      "ghiChu": ""
+    },
+    {
+      "en": "return value",
+      "ipa": "/rɪˈtɜːn ˈvæljuː/",
+      "vi": "giá trị trả về",
+      "ghiChu": ""
+    },
+    {
+      "en": "built-in function",
+      "ipa": "/ˌbɪlt ˈɪn ˈfʌŋkʃn/",
+      "vi": "hàm có sẵn",
+      "ghiChu": ""
+    },
+    {
+      "en": "user-defined function",
+      "ipa": "/ˈjuːzə dɪˈfaɪnd ˈfʌŋkʃn/",
+      "vi": "hàm tự định nghĩa",
+      "ghiChu": ""
+    },
+    {
+      "en": "prime number",
+      "ipa": "/praɪm ˈnʌmbə(r)/",
+      "vi": "số nguyên tố",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "row",
+      "ipa": "/rəʊ/",
+      "vi": "hàng ngang",
+      "ghiChu": ""
+    },
+    {
+      "en": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội",
+      "ghiChu": ""
+    },
+    {
+      "en": "spell",
+      "ipa": "/spel/",
+      "vi": "đánh vần",
+      "ghiChu": ""
+    },
+    {
+      "en": "in common",
+      "ipa": "/ɪn ˈkɒmən/",
+      "vi": "chung, giống nhau",
+      "ghiChu": ""
+    },
+    {
+      "en": "bracket",
+      "ipa": "/ˈbrækɪt/",
+      "vi": "dấu ngoặc",
+      "ghiChu": ""
+    },
+    {
+      "en": "None",
+      "ipa": "/nʌn/",
+      "vi": "giá trị rỗng “không có gì” của Python",
+      "ghiChu": ""
+    },
+    {
+      "en": "absolute value",
+      "ipa": "/ˈæbsəluːt ˈvæljuː/",
+      "vi": "giá trị tuyệt đối",
+      "ghiChu": ""
+    },
+    {
+      "en": "round",
+      "ipa": "/raʊnd/",
+      "vi": "làm tròn",
+      "ghiChu": ""
+    },
+    {
+      "en": "prompt",
+      "ipa": "/prɒmpt/",
+      "vi": "câu lệnh/câu hỏi gửi AI",
+      "ghiChu": ""
+    },
+    {
+      "en": "syntax error",
+      "ipa": "/ˈsɪntæks ˈerə(r)/",
+      "vi": "lỗi cú pháp",
+      "ghiChu": ""
+    },
+    {
+      "en": "test data",
+      "ipa": "/test ˈdeɪtə/",
+      "vi": "dữ liệu thử",
+      "ghiChu": ""
+    },
+    {
+      "en": "box",
+      "ipa": "/bɒks/",
+      "vi": "hộp",
+      "ghiChu": ""
+    },
+    {
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "vi": "may mắn",
+      "ghiChu": ""
+    },
+    {
+      "en": "point",
+      "ipa": "/pɔɪnt/",
+      "vi": "điểm",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    },
+    {
+      "en": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "vi": "câu phát biểu",
+      "ghiChu": ""
+    }
+  ]
+}

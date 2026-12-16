@@ -1,0 +1,176 @@
+{
+  "ten": {
+    "vi": "Tiêu đề bài",
+    "en": "Title"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Từ vựng của bài\n\n- string; Phát âm: /strɪŋ/; Nghĩa: xâu kí tự\n- character; Phát âm: /ˈkærəktə(r)/; Nghĩa: kí tự\n- empty string; Phát âm: /ˈempti strɪŋ/; Nghĩa: xâu rỗng\n- Unicode; Phát âm: /ˈjuːnɪkəʊd/; Nghĩa: bảng mã Unicode\n- substring; Phát âm: /ˈsʌbstrɪŋ/; Nghĩa: xâu con\n- traverse; Phát âm: /trəˈvɜːs/; Nghĩa: duyệt\n- digit; Phát âm: /ˈdɪdʒɪt/; Nghĩa: chữ số\n- immutable; Phát âm: /ɪˈmjuːtəbl/; Nghĩa: không thay đổi được\n- full name; Phát âm: /fʊl neɪm/; Nghĩa: họ và tên\n\n## Khởi động: Xâu kí tự đã gặp ở Bài 16\n\nTừ Bài 16 em đã biết tạo biến kiểu xâu theo nhiều cách:\n\n```\ns = \"Thời khoá biểu\"\nxau = 'Hoa học trò'\nCau_tho = \"\"\" Mình về mình có nhớ ta\nMười lăm năm ấy thiết tha mặn nồng\"\"\"\n```\n\n- Có lệnh nào trích ra từng kí tự của một xâu không?\n- Làm sao đếm số kí tự của một xâu?\n\n## Thử ngay: độ dài, chỉ số và lỗi khi sửa xâu\n\nĐoán kết quả trước, rồi bấm ▶ Chạy. Ô bên phải cố ý có lệnh gây lỗi ở cuối.\n\n```python\ns = \"Thời khoá biểu\"\nprint(len(s))\nprint(s[0], s[10])\nS = \"XIN CHÀO\"\nprint(len(S), S[0], S[7])\n```\n\n```python\nd = [\"a\", \"b\", \"c\"]\nd[0] = \"A\"\nprint(d)\nprint(len(\"\"), len(\" \"))\ns = \"abc\"\ns[0] = \"A\"\n```\n\n## Kiểm tra nhanh 1\n\n**Câu hỏi:** Cho s = \"Tin học\". len(s) bằng bao nhiêu?\nA. 6\nB. 7\nC. 8\nD. 5\n\n**Gợi ý đáp án:** B. 7 T, i, n, dấu cách, h, ọ, c: 7 kí tự (dấu cách cũng được tính).\n\n**Câu hỏi:** Cho s = \"Python\". s[0] và s[5] là?\nA. \"P\" và \"n\"\nB. \"y\" và \"n\"\nC. \"P\" và \"o\"\nD. Lỗi\n\n**Gợi ý đáp án:** A. \"P\" và \"n\" Chỉ số bắt đầu từ 0: s[0] = \"P\", s[5] = \"n\" (kí tự cuối, len − 1 = 5).\n\n## Thử ngay: duyệt xâu và xâu con\n\n```python\ns = \"Thời khoá biểu\"\nfor i in range(len(s)):\n    print(s[i], end=\" \")\nprint()\nfor ch in s:\n    print(ch, end=\" \")\n```\n\n```python\nprint(\"a\" in \"abcd\")\nprint(\"abc\" in \"abcd\")\nprint(\"adb\" in \"abcd\")\ns1 = \"abc\"\ns2 = \"ababcabca\"\nprint(s1 + s1 in s2)\n```\n\n## Kiểm tra nhanh 2\n\n```\ns = \"a1b2c3\"\nkq = \"\"\nfor ch in s:\n    if ch in \"0123456789\":\n        kq = kq + ch\nprint(kq)\n```\n\n**Câu hỏi:** Đoạn lệnh trên in ra gì?\nA. abc\nB. 123\nC. 6\nD. a1b2c3\n\n**Gợi ý đáp án:** B. 123 Chỉ giữ các kí tự là chữ số và nối lại: \"123\".\n\n**Câu hỏi:** Biểu thức nào cho False?\nA. \"in\" in \"Tin học\"\nB. \"T\" in \"Tin\"\nC. \"nT\" in \"Tin\"\nD. \"\" in \"Tin\"\n\n**Gợi ý đáp án:** C. \"nT\" in \"Tin\" \"nT\" không xuất hiện liền nhau đúng thứ tự trong \"Tin\".\n\n## Thực hành chạy ngay: Nhiệm vụ 1\n\nMáy chưa có Python? Chạy tại đây. Ô “Dữ liệu vào”: dòng đầu là n, các dòng sau là họ tên.\n\n```python\nn = int(input(\"Nhập số học sinh trong lớp: \"))\nds_lop = []\nfor i in range(n):\n    hoten = input(\"Nhập họ tên học sinh thứ \" + str(i+1) + \": \")\n    ds_lop.append(hoten)\nprint(\"Danh sách lớp học:\")\nfor i in range(n):\n    print(ds_lop[i])\n```\n\n## Thực hành chạy ngay: Nhiệm vụ 2\n\nĐổi xâu trong ô “Dữ liệu vào” (ví dụ 0011, 1100, 2026) rồi chạy lại hai cách.\n\n```python\nS = input(\"Nhập xâu kí tự bất kì: \")\nkq = False\nfor i in range(len(S)-1):\n    if S[i] == \"1\" and S[i+1] == \"0\":\n        kq = True\n        break\nif kq:\n    print(\"Xâu gốc có chứa xâu '10'\")\nelse:\n    print(\"Xâu gốc không chứa xâu '10'\")\n```\n\n```python\nS = input(\"Nhập xâu kí tự bất kì: \")\ns10 = \"10\"\nif s10 in S:\n    print(\"Xâu gốc có chứa xâu '10'\")\nelse:\n    print(\"Xâu gốc không chứa xâu '10'\")\n```\n\n## Chạy thử đáp án luyện tập\n\n```python\nS = input(\"Nhập xâu kí tự bất kì: \")\nA = \"\"\nfor i in range(3):\n    A = A + S[i]\nprint(A)\n```\n\n```python\nS = input(\"Nhập xâu kí tự bất kì: \")\nC = 0\nfor ch in S:\n    if '0' <= ch and ch <= '9':\n        C = C + 1\nif C > 0:\n    print(\"Xâu S có chữ số\")\nelse:\n    print(\"Xâu S không có chữ số nào\")\n```\n\n## Vận dụng: chạy ngay\n\n```python\ns1 = input(\"Nhập xâu s1 bất kì: \")\ns2 = input(\"Nhập xâu s2 bất kì: \")\nn = len(s2)//2\ns3 = \"\"\nfor i in range(0, n):\n    s3 = s3 + s2[i]\nfor i in range(0, len(s1)):\n    s3 = s3 + s1[i]\nfor i in range(n, len(s2)):\n    s3 = s3 + s2[i]\nprint(s3)\n```\n\n```python\nC = 0\ndslop = []\nn = int(input(\"Nhập số học sinh trong lớp: \"))\nfor i in range(n):\n    hoten = input(\"Nhập họ tên học sinh thứ \" + str(i + 1) + \": \")\n    dslop.append(hoten)\n    if \"Hương\" in dslop[i]:\n        C = C + 1\nprint(\"Lớp có\", C, \"bạn tên Hương\")\n```\n\n## Dùng AI đúng cách khi học lập trình\n\nVí dụ câu hỏi (prompt) gửi trợ lí AI:\n\n```\nI am a Grade 10 student learning Python strings.\nI wrote s = \"abc\" and s[0] = \"A\", but I get\nTypeError: 'str' object does not support item assignment.\nExplain the error simply and give me a hint. Do not write the code for me.\n```\n\n- Nhờ AI giải thích thông báo lỗi bằng lời đơn giản, rồi tự sửa (ở đây: xâu không đổi được từng kí tự, phải tạo xâu mới).\n- Luôn tự chạy lại với vài xâu khác để kiểm tra: AI có thể trả lời sai.\n- Không đưa thông tin cá nhân (họ tên thật, số điện thoại) vào câu hỏi.\n\n## Ôn tập: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Ôn tập: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Xâu kí tự là dãy các kí tự Unicode; len(s) cho số kí tự; xâu rỗng là \"\".\n> Truy cập kí tự qua chỉ số s[i], i từ 0 đến len(s) − 1; không thay đổi được từng kí tự của xâu.\n> Duyệt xâu: for i in range(len(s)) (theo chỉ số) hoặc for ch in s (theo kí tự).\n> s1 in s2 cho True nếu s1 là xâu con của s2.\n\n```\ns = \"a2b4\"\nkq = \"\"\nfor ch in s:\n    if ch in \"0123456789\":\n        kq = ch + kq\nprint(kq, len(s))\n```\n\n**Câu hỏi:** Phiếu ra về: đoạn lệnh trên in ra gì?\nA. 24 4\nB. 42 4\nC. 6 4\nD. 42 2\n\n**Gợi ý đáp án:** B. 42 4 kq = ch + kq nối chữ số mới vào ĐẦU: \"2\" rồi \"42\"; len(\"a2b4\") = 4.\n\nVề nhà: làm Vận dụng 1, 2 trên máy và đọc trước Bài 25: Một số lệnh làm việc với xâu kí tự.",
+    "en": "## Key words of the lesson\n\n- string; Pronunciation: /strɪŋ/; Meaning: xâu kí tự\n- character; Pronunciation: /ˈkærəktə(r)/; Meaning: kí tự\n- empty string; Pronunciation: /ˈempti strɪŋ/; Meaning: xâu rỗng\n- Unicode; Pronunciation: /ˈjuːnɪkəʊd/; Meaning: bảng mã Unicode\n- substring; Pronunciation: /ˈsʌbstrɪŋ/; Meaning: xâu con\n- traverse; Pronunciation: /trəˈvɜːs/; Meaning: duyệt\n- digit; Pronunciation: /ˈdɪdʒɪt/; Meaning: chữ số\n- immutable; Pronunciation: /ɪˈmjuːtəbl/; Meaning: không thay đổi được\n- full name; Pronunciation: /fʊl neɪm/; Meaning: họ và tên\n\n## Warm-up: Strings we met in Lesson 16\n\nSince Lesson 16 you have known several ways to create a string variable:\n\n```\ns = \"Thời khoá biểu\"\nxau = 'Hoa học trò'\nCau_tho = \"\"\" Mình về mình có nhớ ta\nMười lăm năm ấy thiết tha mặn nồng\"\"\"\n```\n\n- Is there a command to take out each character of a string?\n- How can we count the characters of a string?\n\n## Try it: length, index, and the error when changing a string\n\nGuess the result first, then click ▶ Chạy (Run). The right cell has an error on purpose at the end.\n\n```python\ns = \"Thời khoá biểu\"\nprint(len(s))\nprint(s[0], s[10])\nS = \"XIN CHÀO\"\nprint(len(S), S[0], S[7])\n```\n\n```python\nd = [\"a\", \"b\", \"c\"]\nd[0] = \"A\"\nprint(d)\nprint(len(\"\"), len(\" \"))\ns = \"abc\"\ns[0] = \"A\"\n```\n\n## Quick check 1\n\n**Question:** s = \"Tin học\". What is len(s)?\nA. 6\nB. 7\nC. 8\nD. 5\n\n**Gợi ý đáp án:** B. 7 T, i, n, space, h, ọ, c: 7 characters (the space counts).\n\n**Question:** s = \"Python\". What are s[0] and s[5]?\nA. \"P\" and \"n\"\nB. \"y\" and \"n\"\nC. \"P\" and \"o\"\nD. An error\n\n**Gợi ý đáp án:** A. \"P\" and \"n\" Indexes start at 0: s[0] = \"P\", s[5] = \"n\" (the last one, len − 1 = 5).\n\n## Try it: traversing strings and substrings\n\n```python\ns = \"Thời khoá biểu\"\nfor i in range(len(s)):\n    print(s[i], end=\" \")\nprint()\nfor ch in s:\n    print(ch, end=\" \")\n```\n\n```python\nprint(\"a\" in \"abcd\")\nprint(\"abc\" in \"abcd\")\nprint(\"adb\" in \"abcd\")\ns1 = \"abc\"\ns2 = \"ababcabca\"\nprint(s1 + s1 in s2)\n```\n\n## Quick check 2\n\n```\ns = \"a1b2c3\"\nkq = \"\"\nfor ch in s:\n    if ch in \"0123456789\":\n        kq = kq + ch\nprint(kq)\n```\n\n**Question:** What does the code above print?\nA. abc\nB. 123\nC. 6\nD. a1b2c3\n\n**Gợi ý đáp án:** B. 123 Only the digit characters are kept and joined: \"123\".\n\n**Question:** Which expression gives False?\nA. \"in\" in \"Tin học\"\nB. \"T\" in \"Tin\"\nC. \"nT\" in \"Tin\"\nD. \"\" in \"Tin\"\n\n**Gợi ý đáp án:** C. \"nT\" in \"Tin\" \"nT\" does not appear in \"Tin\" in that order.\n\n## Practice: run Task 1 on the web\n\nNo Python on the computer? Run it here. In the input box, the first line is n and the next lines are the full names.\n\n```python\nn = int(input(\"Nhập số học sinh trong lớp: \"))\nds_lop = []\nfor i in range(n):\n    hoten = input(\"Nhập họ tên học sinh thứ \" + str(i+1) + \": \")\n    ds_lop.append(hoten)\nprint(\"Danh sách lớp học:\")\nfor i in range(n):\n    print(ds_lop[i])\n```\n\n## Practice: run Task 2 on the web\n\nChange the string in the input box (for example 0011, 1100, 2026) and run both ways again.\n\n```python\nS = input(\"Nhập xâu kí tự bất kì: \")\nkq = False\nfor i in range(len(S)-1):\n    if S[i] == \"1\" and S[i+1] == \"0\":\n        kq = True\n        break\nif kq:\n    print(\"Xâu gốc có chứa xâu '10'\")\nelse:\n    print(\"Xâu gốc không chứa xâu '10'\")\n```\n\n```python\nS = input(\"Nhập xâu kí tự bất kì: \")\ns10 = \"10\"\nif s10 in S:\n    print(\"Xâu gốc có chứa xâu '10'\")\nelse:\n    print(\"Xâu gốc không chứa xâu '10'\")\n```\n\n## Run the exercise answers\n\n```python\nS = input(\"Nhập xâu kí tự bất kì: \")\nA = \"\"\nfor i in range(3):\n    A = A + S[i]\nprint(A)\n```\n\n```python\nS = input(\"Nhập xâu kí tự bất kì: \")\nC = 0\nfor ch in S:\n    if '0' <= ch and ch <= '9':\n        C = C + 1\nif C > 0:\n    print(\"Xâu S có chữ số\")\nelse:\n    print(\"Xâu S không có chữ số nào\")\n```\n\n## Application: try it now\n\n```python\ns1 = input(\"Nhập xâu s1 bất kì: \")\ns2 = input(\"Nhập xâu s2 bất kì: \")\nn = len(s2)//2\ns3 = \"\"\nfor i in range(0, n):\n    s3 = s3 + s2[i]\nfor i in range(0, len(s1)):\n    s3 = s3 + s1[i]\nfor i in range(n, len(s2)):\n    s3 = s3 + s2[i]\nprint(s3)\n```\n\n```python\nC = 0\ndslop = []\nn = int(input(\"Nhập số học sinh trong lớp: \"))\nfor i in range(n):\n    hoten = input(\"Nhập họ tên học sinh thứ \" + str(i + 1) + \": \")\n    dslop.append(hoten)\n    if \"Hương\" in dslop[i]:\n        C = C + 1\nprint(\"Lớp có\", C, \"bạn tên Hương\")\n```\n\n## Using AI wisely when learning to code\n\nExample prompt for an AI assistant:\n\n```\nI am a Grade 10 student learning Python strings.\nI wrote s = \"abc\" and s[0] = \"A\", but I get\nTypeError: 'str' object does not support item assignment.\nExplain the error simply and give me a hint. Do not write the code for me.\n```\n\n- Ask AI to explain the error message simply, then fix it yourself (here: a string cannot be changed, so make a new string).\n- Always run the code again with a few other strings: AI can be wrong.\n- Never put personal information (real names, phone numbers) in a prompt.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> A string is a sequence of Unicode characters; len(s) gives the number of characters; the empty string is \"\".\n> Access a character with s[i], i from 0 to len(s) − 1; we cannot change one character of a string.\n> Traverse a string: for i in range(len(s)) (by index) or for ch in s (by character).\n> s1 in s2 gives True if s1 is a substring of s2.\n\n```\ns = \"a2b4\"\nkq = \"\"\nfor ch in s:\n    if ch in \"0123456789\":\n        kq = ch + kq\nprint(kq, len(s))\n```\n\n**Question:** Exit ticket: what does the code above print?\nA. 24 4\nB. 42 4\nC. 6 4\nD. 42 2\n\n**Gợi ý đáp án:** B. 42 4 kq = ch + kq puts each new digit at the START: \"2\", then \"42\"; len(\"a2b4\") = 4.\n\nHomework: do Applications 1 and 2 on the computer and read Lesson 25: Some commands for working with strings."
+  },
+  "thuatNgu": [
+    {
+      "en": "string",
+      "ipa": "/strɪŋ/",
+      "vi": "xâu kí tự",
+      "ghiChu": ""
+    },
+    {
+      "en": "character",
+      "ipa": "/ˈkærəktə(r)/",
+      "vi": "kí tự",
+      "ghiChu": ""
+    },
+    {
+      "en": "empty string",
+      "ipa": "/ˈempti strɪŋ/",
+      "vi": "xâu rỗng",
+      "ghiChu": ""
+    },
+    {
+      "en": "Unicode",
+      "ipa": "/ˈjuːnɪkəʊd/",
+      "vi": "bảng mã Unicode",
+      "ghiChu": ""
+    },
+    {
+      "en": "substring",
+      "ipa": "/ˈsʌbstrɪŋ/",
+      "vi": "xâu con",
+      "ghiChu": ""
+    },
+    {
+      "en": "traverse",
+      "ipa": "/trəˈvɜːs/",
+      "vi": "duyệt",
+      "ghiChu": ""
+    },
+    {
+      "en": "digit",
+      "ipa": "/ˈdɪdʒɪt/",
+      "vi": "chữ số",
+      "ghiChu": ""
+    },
+    {
+      "en": "immutable",
+      "ipa": "/ɪˈmjuːtəbl/",
+      "vi": "không thay đổi được",
+      "ghiChu": ""
+    },
+    {
+      "en": "full name",
+      "ipa": "/fʊl neɪm/",
+      "vi": "họ và tên",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "row",
+      "ipa": "/rəʊ/",
+      "vi": "hàng ngang",
+      "ghiChu": ""
+    },
+    {
+      "en": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội",
+      "ghiChu": ""
+    },
+    {
+      "en": "spell",
+      "ipa": "/spel/",
+      "vi": "đánh vần",
+      "ghiChu": ""
+    },
+    {
+      "en": "double quote",
+      "ipa": "/ˈdʌbl kwəʊt/",
+      "vi": "dấu nháy kép",
+      "ghiChu": ""
+    },
+    {
+      "en": "single quote",
+      "ipa": "/ˈsɪŋɡl kwəʊt/",
+      "vi": "dấu nháy đơn",
+      "ghiChu": ""
+    },
+    {
+      "en": "length",
+      "ipa": "/leŋθ/",
+      "vi": "độ dài",
+      "ghiChu": ""
+    },
+    {
+      "en": "error message",
+      "ipa": "/ˈerə(r) ˈmesɪdʒ/",
+      "vi": "thông báo lỗi",
+      "ghiChu": ""
+    },
+    {
+      "en": "input",
+      "ipa": "/ˈɪnpʊt/",
+      "vi": "dữ liệu vào",
+      "ghiChu": ""
+    },
+    {
+      "en": "prompt",
+      "ipa": "/prɒmpt/",
+      "vi": "câu lệnh/câu hỏi gửi AI",
+      "ghiChu": ""
+    },
+    {
+      "en": "hint",
+      "ipa": "/hɪnt/",
+      "vi": "gợi ý",
+      "ghiChu": ""
+    },
+    {
+      "en": "artificial intelligence (AI)",
+      "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "vi": "trí tuệ nhân tạo",
+      "ghiChu": ""
+    },
+    {
+      "en": "box",
+      "ipa": "/bɒks/",
+      "vi": "hộp",
+      "ghiChu": ""
+    },
+    {
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "vi": "may mắn",
+      "ghiChu": ""
+    },
+    {
+      "en": "point",
+      "ipa": "/pɔɪnt/",
+      "vi": "điểm",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    },
+    {
+      "en": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "vi": "câu phát biểu",
+      "ghiChu": ""
+    }
+  ]
+}

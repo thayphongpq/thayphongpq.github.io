@@ -1,0 +1,158 @@
+{
+  "ten": {
+    "vi": "Tiêu đề bài",
+    "en": "Title"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Từ vựng của bài\n\n- scope; Phát âm: /skəʊp/; Nghĩa: phạm vi\n- local variable; Phát âm: /ˈləʊkl ˈveəriəbl/; Nghĩa: biến cục bộ\n- global variable; Phát âm: /ˈɡləʊbl ˈveəriəbl/; Nghĩa: biến toàn cục\n- global; Phát âm: /ˈɡləʊbl/; Nghĩa: từ khoá global\n- inside; Phát âm: /ɪnˈsaɪd/; Nghĩa: bên trong\n- outside; Phát âm: /ˌaʊtˈsaɪd/; Nghĩa: bên ngoài\n- NameError; Phát âm: /neɪm ˈerə(r)/; Nghĩa: lỗi tên chưa định nghĩa\n- affect; Phát âm: /əˈfekt/; Nghĩa: ảnh hưởng\n- leap year; Phát âm: /liːp jɪə(r)/; Nghĩa: năm nhuận\n\n## Khởi động: biến dùng được ở đâu?\n\n- 1. Một biến được định nghĩa trong chương trình chính (bên ngoài các hàm) thì sẽ được sử dụng như thế nào bên trong các hàm?\n- 2. Một biến được khai báo bên trong một hàm thì có sử dụng được ở bên ngoài hàm đó hay không?\n\nHãy đoán trước. Cuối bài ta kiểm tra lại câu trả lời.\n\n## Thử ngay: biến trong hàm\n\nChạy ô bên trái, rồi chạy ô bên phải để thấy lỗi NameError.\n\n```python\ndef func(a,b):\n    n = 10\n    a = a*2\n    b = a+b\n    return a+b+n\n\na = 1\nb = 2\nprint(func(a,b))\nprint(a, b)\n```\n\n```python\ndef func(a,b):\n    n = 10\n    a = a*2\n    b = a+b\n    return a+b+n\n\nprint(func(1,2))\nprint(n)\n```\n\n> Biến khai báo bên trong hàm là biến cục bộ: không dùng được bên ngoài hàm.\n\n## Kiểm tra nhanh 1\n\n```\ndef g(x):\n    y = x + 1\n    x = 100\n    return y\n\nx = 5\nprint(g(x), x)\n```\n\n**Câu hỏi:** Đoạn lệnh trên in ra gì?\nA. 6 100\nB. 6 5\nC. 101 5\nD. Báo lỗi\n\n**Gợi ý đáp án:** B. 6 5 y = 5 + 1 = 6; x = 100 chỉ đổi x trong hàm, x bên ngoài vẫn là 5.\n\n**Câu hỏi:** Sau đoạn lệnh trên, gọi print(y) thì sao?\nA. In 6\nB. In 0\nC. Báo lỗi NameError\nD. In None\n\n**Gợi ý đáp án:** C. Báo lỗi NameError y là biến cục bộ của g, bên ngoài không dùng được.\n\n## Thử ngay: Ví dụ 1, Ví dụ 2 và global\n\n```python\ndef f(n):\n    t = n + 1\n    return t\n\nt = 10\nprint(f(5))\nprint(t)\n```\n\n```python\ndef f(n):\n    global t\n    t = 2*n + 1\n    return t\n\nt = 10\nprint(f(1))\nprint(t)\n```\n\n```python\ndef f(a,b):\n    return a + b + N\n\nN = 10\nprint(f(1,2))\n```\n\n## Kiểm tra nhanh 2\n\n```\ndef tang():\n    global d\n    d = d + 1\n\nd = 0\ntang()\ntang()\nprint(d)\n```\n\n**Câu hỏi:** Đoạn lệnh trên in ra gì?\nA. 0\nB. 1\nC. 2\nD. Báo lỗi\n\n**Gợi ý đáp án:** C. 2 Nhờ global d, mỗi lần gọi tang() làm d tăng 1: 0 → 1 → 2.\n\n**Câu hỏi:** Muốn thay đổi biến ngoài hàm ngay trong hàm, ta dùng từ khóa nào?\nA. def\nB. return\nC. global\nD. local\n\n**Gợi ý đáp án:** C. global Từ khóa global.\n\n## Thực hành chạy ngay trên web\n\nMáy chưa có Python? Chạy tại đây. Đổi dữ liệu rồi bấm ▶ Chạy lại.\n\n```python\ndef Select(A,x):\n    B = []\n    for k in range(len(A)):\n        if A[k] >= x:\n            B.append(A[k])\n    return B\n\nprint(Select([5,-5,10,15,-1,2,-6], 5))\n```\n\n```python\ndef Tach_tu(Str, c):\n    A = Str.split()\n    for k in range(len(A)):\n        if c == 0:\n            A[k] = A[k].upper()\n        if c == 1:\n            A[k] = A[k].lower()\n        if c == 2:\n            A[k] = A[k].title()\n    return A\n\nfor c in range(3):\n    print(Tach_tu(\"Chúc mừng năm mới\", c))\n```\n\n```python\ndef Nhap_Dulieu():\n    s = input(\"Nhập các số nguyên cách nhau bởi dấu cách: \")\n    A = s.split()\n    for k in range(len(A)):\n        A[k] = int(A[k])\n    return A\ndef getB(A):\n    B = []\n    for x in A:\n        if x > 0:\n            B.append(x)\n    return B\ndef getC(A):\n    C = []\n    for x in A:\n        if x < 0:\n            C.append(x)\n    return C\n# Chương trình chính\nA = Nhap_Dulieu()\nprint(\"Danh sách A:\", A)\nB = getB(A)\nC = getC(A)\nprint(\"Danh sách B:\", B)\nprint(\"Danh sách C:\", C)\n```\n\n## Chạy thử đáp án luyện tập\n\n```python\ndef Tach_kitudau(sList):\n    cList = []\n    for x in sList:\n        cList.append(x[0])\n    return cList\n\nprint(Tach_kitudau([\"Xuân\", \"Hạ\", \"Thu\", \"Đông\"]))\n```\n\n```python\ndef Tach_day(A):\n    B = []\n    C = []\n    for i in range(len(A)):\n        if i%2 == 0:\n            B.append(A[i])\n        else:\n            C.append(A[i])\n    return B, C\n\nB, C = Tach_day([5, 10, 15, 20, 25])\nprint(B)\nprint(C)\n```\n\n## Vận dụng: chạy ngay\n\n```python\ndef UC_BC(m,n):\n    p = m*n\n    while m != n:\n        if m < n:\n            n = n - m\n        else:\n            m = m - n\n    return m, p//m\n\nucln, bcnn = UC_BC(6, 4)\nprint(\"UCLN:\", ucln, \" BCNN:\", bcnn)\nprint(UC_BC(12, 18))\n```\n\n```python\ndef nam_nhuan(year):\n    if year%400 == 0 or (year%4 == 0 and year%100 != 0):\n        return True\n    else:\n        return False\n\ndef kiemtra(year, month, day):\n    thang = [31,28,31,30,31,30,31,31,30,31,30,31]\n    if nam_nhuan(year):\n        thang[1] = 29\n    if month < 1 or month > 12:\n        return False\n    if day < 1 or day > thang[month-1]:\n        return False\n    return True\n\nmsg = input(\"Nhập ngày, tháng, năm cách nhau bởi dấu cách: \")\nA = msg.split()\nday, month, year = int(A[0]), int(A[1]), int(A[2])\nif kiemtra(year, month, day):\n    print(\"Ngày tháng năm trên là hợp lệ.\")\nelse:\n    print(\"Ngày tháng năm trên không hợp lệ.\")\n```\n\n## Dùng AI đúng cách khi học lập trình\n\nVí dụ câu hỏi (prompt) gửi trợ lí AI:\n\n```\nI am a Grade 10 student learning Python.\nMy function sets t = n + 1, but after I call f(5),\nprint(t) still shows 10. Explain local and global\nvariables with my example. Give me a hint, not the code.\n```\n\n- Nhờ AI giải thích khái niệm (biến cục bộ, biến tổng thể) bằng chính ví dụ của em.\n- Tự chạy lại mã để kiểm chứng lời giải thích của AI: AI có thể sai.\n- Không đưa thông tin cá nhân vào câu hỏi.\n\n## Ôn tập: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Ôn tập: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Biến khai báo trong hàm (kể cả tham số) là biến cục bộ: chỉ dùng trong hàm, bên ngoài gọi sẽ báo NameError.\n> Hàm đọc được giá trị biến khai báo ở ngoài hàm, nhưng lệnh gán trong hàm tạo biến cục bộ mới, không làm đổi biến bên ngoài.\n> Muốn thay đổi biến bên ngoài trong hàm: khai báo global; tốt hơn là trả lại giá trị bằng return.\n\n```\nx = 1\ndef f():\n    x = 2\n    return x\n\nprint(f() + x)\n```\n\n**Câu hỏi:** Phiếu ra về: đoạn lệnh trên in ra gì?\nA. 4\nB. 3\nC. 2\nD. Báo lỗi\n\n**Gợi ý đáp án:** B. 3 f() trả lại 2 (x cục bộ); x bên ngoài vẫn là 1; 2 + 1 = 3.\n\nVề nhà: làm Vận dụng 1, 2 trên máy và đọc trước Bài 29: Nhận biết lỗi chương trình.",
+    "en": "## Key words of the lesson\n\n- scope; Pronunciation: /skəʊp/; Meaning: phạm vi\n- local variable; Pronunciation: /ˈləʊkl ˈveəriəbl/; Meaning: biến cục bộ\n- global variable; Pronunciation: /ˈɡləʊbl ˈveəriəbl/; Meaning: biến toàn cục\n- global; Pronunciation: /ˈɡləʊbl/; Meaning: từ khoá global\n- inside; Pronunciation: /ɪnˈsaɪd/; Meaning: bên trong\n- outside; Pronunciation: /ˌaʊtˈsaɪd/; Meaning: bên ngoài\n- NameError; Pronunciation: /neɪm ˈerə(r)/; Meaning: lỗi tên chưa định nghĩa\n- affect; Pronunciation: /əˈfekt/; Meaning: ảnh hưởng\n- leap year; Pronunciation: /liːp jɪə(r)/; Meaning: năm nhuận\n\n## Warm-up: where can we use a variable?\n\n- 1. A variable is defined in the main program (outside all functions). How can it be used inside the functions?\n- 2. A variable is declared inside a function. Can we use it outside that function?\n\nMake a guess now. We will check your answers at the end of the lesson.\n\n## Try it: variables inside a function\n\nRun the left cell, then the right cell to see the NameError.\n\n```python\ndef func(a,b):\n    n = 10\n    a = a*2\n    b = a+b\n    return a+b+n\n\na = 1\nb = 2\nprint(func(a,b))\nprint(a, b)\n```\n\n```python\ndef func(a,b):\n    n = 10\n    a = a*2\n    b = a+b\n    return a+b+n\n\nprint(func(1,2))\nprint(n)\n```\n\n> A variable declared inside a function is local: it cannot be used outside the function.\n\n## Quick check 1\n\n```\ndef g(x):\n    y = x + 1\n    x = 100\n    return y\n\nx = 5\nprint(g(x), x)\n```\n\n**Question:** What does the code above print?\nA. 6 100\nB. 6 5\nC. 101 5\nD. An error\n\n**Gợi ý đáp án:** B. 6 5 y = 5 + 1 = 6; x = 100 changes only the x inside the function, so the x outside is still 5.\n\n**Question:** After the code above, what happens with print(y)?\nA. It prints 6\nB. It prints 0\nC. NameError\nD. It prints None\n\n**Gợi ý đáp án:** C. NameError y is a local variable of g, so it cannot be used outside.\n\n## Try it: Example 1, Example 2 and global\n\n```python\ndef f(n):\n    t = n + 1\n    return t\n\nt = 10\nprint(f(5))\nprint(t)\n```\n\n```python\ndef f(n):\n    global t\n    t = 2*n + 1\n    return t\n\nt = 10\nprint(f(1))\nprint(t)\n```\n\n```python\ndef f(a,b):\n    return a + b + N\n\nN = 10\nprint(f(1,2))\n```\n\n## Quick check 2\n\n```\ndef tang():\n    global d\n    d = d + 1\n\nd = 0\ntang()\ntang()\nprint(d)\n```\n\n**Question:** What does the code above print?\nA. 0\nB. 1\nC. 2\nD. An error\n\n**Gợi ý đáp án:** C. 2 Because of global d, each call of tang() adds 1 to d: 0 → 1 → 2.\n\n**Question:** Which keyword lets a function change an outside variable?\nA. def\nB. return\nC. global\nD. local\n\n**Gợi ý đáp án:** C. global The keyword global.\n\n## Practice: run it on the web\n\nNo Python on the computer? Run it here. Change the data and click ▶ Chạy (Run) again.\n\n```python\ndef Select(A,x):\n    B = []\n    for k in range(len(A)):\n        if A[k] >= x:\n            B.append(A[k])\n    return B\n\nprint(Select([5,-5,10,15,-1,2,-6], 5))\n```\n\n```python\ndef Tach_tu(Str, c):\n    A = Str.split()\n    for k in range(len(A)):\n        if c == 0:\n            A[k] = A[k].upper()\n        if c == 1:\n            A[k] = A[k].lower()\n        if c == 2:\n            A[k] = A[k].title()\n    return A\n\nfor c in range(3):\n    print(Tach_tu(\"Chúc mừng năm mới\", c))\n```\n\n```python\ndef Nhap_Dulieu():\n    s = input(\"Nhập các số nguyên cách nhau bởi dấu cách: \")\n    A = s.split()\n    for k in range(len(A)):\n        A[k] = int(A[k])\n    return A\ndef getB(A):\n    B = []\n    for x in A:\n        if x > 0:\n            B.append(x)\n    return B\ndef getC(A):\n    C = []\n    for x in A:\n        if x < 0:\n            C.append(x)\n    return C\n# Chương trình chính\nA = Nhap_Dulieu()\nprint(\"Danh sách A:\", A)\nB = getB(A)\nC = getC(A)\nprint(\"Danh sách B:\", B)\nprint(\"Danh sách C:\", C)\n```\n\n## Run the exercise answers\n\n```python\ndef Tach_kitudau(sList):\n    cList = []\n    for x in sList:\n        cList.append(x[0])\n    return cList\n\nprint(Tach_kitudau([\"Xuân\", \"Hạ\", \"Thu\", \"Đông\"]))\n```\n\n```python\ndef Tach_day(A):\n    B = []\n    C = []\n    for i in range(len(A)):\n        if i%2 == 0:\n            B.append(A[i])\n        else:\n            C.append(A[i])\n    return B, C\n\nB, C = Tach_day([5, 10, 15, 20, 25])\nprint(B)\nprint(C)\n```\n\n## Application: try it now\n\n```python\ndef UC_BC(m,n):\n    p = m*n\n    while m != n:\n        if m < n:\n            n = n - m\n        else:\n            m = m - n\n    return m, p//m\n\nucln, bcnn = UC_BC(6, 4)\nprint(\"UCLN:\", ucln, \" BCNN:\", bcnn)\nprint(UC_BC(12, 18))\n```\n\n```python\ndef nam_nhuan(year):\n    if year%400 == 0 or (year%4 == 0 and year%100 != 0):\n        return True\n    else:\n        return False\n\ndef kiemtra(year, month, day):\n    thang = [31,28,31,30,31,30,31,31,30,31,30,31]\n    if nam_nhuan(year):\n        thang[1] = 29\n    if month < 1 or month > 12:\n        return False\n    if day < 1 or day > thang[month-1]:\n        return False\n    return True\n\nmsg = input(\"Nhập ngày, tháng, năm cách nhau bởi dấu cách: \")\nA = msg.split()\nday, month, year = int(A[0]), int(A[1]), int(A[2])\nif kiemtra(year, month, day):\n    print(\"Ngày tháng năm trên là hợp lệ.\")\nelse:\n    print(\"Ngày tháng năm trên không hợp lệ.\")\n```\n\n## Using AI wisely when learning to code\n\nExample prompt for an AI assistant:\n\n```\nI am a Grade 10 student learning Python.\nMy function sets t = n + 1, but after I call f(5),\nprint(t) still shows 10. Explain local and global\nvariables with my example. Give me a hint, not the code.\n```\n\n- Ask AI to explain ideas (local and global variables) with your own example.\n- Run the code yourself to check AI's explanation: AI can be wrong.\n- Never put personal information in a prompt.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> Variables declared inside a function (parameters too) are local: they work only inside it; using them outside gives a NameError.\n> A function can read an outside variable, but an assignment inside the function creates a new local variable and does not change the outside one.\n> To change an outside variable in a function, declare it global; it is better to return the value.\n\n```\nx = 1\ndef f():\n    x = 2\n    return x\n\nprint(f() + x)\n```\n\n**Question:** Exit ticket: what does the code above print?\nA. 4\nB. 3\nC. 2\nD. An error\n\n**Gợi ý đáp án:** B. 3 f() returns 2 (the local x); the outside x is still 1; 2 + 1 = 3.\n\nHomework: do Applications 1 and 2 on the computer and read Lesson 29: Recognising program errors."
+  },
+  "thuatNgu": [
+    {
+      "en": "scope",
+      "ipa": "/skəʊp/",
+      "vi": "phạm vi",
+      "ghiChu": ""
+    },
+    {
+      "en": "local variable",
+      "ipa": "/ˈləʊkl ˈveəriəbl/",
+      "vi": "biến cục bộ",
+      "ghiChu": ""
+    },
+    {
+      "en": "global variable",
+      "ipa": "/ˈɡləʊbl ˈveəriəbl/",
+      "vi": "biến toàn cục",
+      "ghiChu": ""
+    },
+    {
+      "en": "global",
+      "ipa": "/ˈɡləʊbl/",
+      "vi": "từ khoá global",
+      "ghiChu": ""
+    },
+    {
+      "en": "inside",
+      "ipa": "/ɪnˈsaɪd/",
+      "vi": "bên trong",
+      "ghiChu": ""
+    },
+    {
+      "en": "outside",
+      "ipa": "/ˌaʊtˈsaɪd/",
+      "vi": "bên ngoài",
+      "ghiChu": ""
+    },
+    {
+      "en": "NameError",
+      "ipa": "/neɪm ˈerə(r)/",
+      "vi": "lỗi tên chưa định nghĩa",
+      "ghiChu": ""
+    },
+    {
+      "en": "affect",
+      "ipa": "/əˈfekt/",
+      "vi": "ảnh hưởng",
+      "ghiChu": ""
+    },
+    {
+      "en": "leap year",
+      "ipa": "/liːp jɪə(r)/",
+      "vi": "năm nhuận",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "row",
+      "ipa": "/rəʊ/",
+      "vi": "hàng ngang",
+      "ghiChu": ""
+    },
+    {
+      "en": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội",
+      "ghiChu": ""
+    },
+    {
+      "en": "spell",
+      "ipa": "/spel/",
+      "vi": "đánh vần",
+      "ghiChu": ""
+    },
+    {
+      "en": "main program",
+      "ipa": "/meɪn ˈprəʊɡræm/",
+      "vi": "chương trình chính",
+      "ghiChu": ""
+    },
+    {
+      "en": "declare",
+      "ipa": "/dɪˈkleə(r)/",
+      "vi": "khai báo",
+      "ghiChu": ""
+    },
+    {
+      "en": "prompt",
+      "ipa": "/prɒmpt/",
+      "vi": "câu lệnh/câu hỏi gửi AI",
+      "ghiChu": ""
+    },
+    {
+      "en": "hint",
+      "ipa": "/hɪnt/",
+      "vi": "gợi ý",
+      "ghiChu": ""
+    },
+    {
+      "en": "artificial intelligence (AI)",
+      "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "vi": "trí tuệ nhân tạo",
+      "ghiChu": ""
+    },
+    {
+      "en": "box",
+      "ipa": "/bɒks/",
+      "vi": "hộp",
+      "ghiChu": ""
+    },
+    {
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "vi": "may mắn",
+      "ghiChu": ""
+    },
+    {
+      "en": "point",
+      "ipa": "/pɔɪnt/",
+      "vi": "điểm",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    },
+    {
+      "en": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "vi": "câu phát biểu",
+      "ghiChu": ""
+    }
+  ]
+}

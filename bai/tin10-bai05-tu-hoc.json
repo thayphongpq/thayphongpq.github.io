@@ -1,0 +1,140 @@
+{
+  "ten": {
+    "vi": "Tiêu đề bài",
+    "en": "Title"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Từ vựng của bài\n\n- proposition; Phát âm: /ˌprɒpəˈzɪʃn/; Nghĩa: mệnh đề\n- truth value; Phát âm: /truːθ ˈvæljuː/; Nghĩa: giá trị chân lí\n- logical operation; Phát âm: /ˈlɒdʒɪkl ˌɒpəˈreɪʃn/; Nghĩa: phép toán lôgic\n- truth table; Phát âm: /truːθ ˈteɪbl/; Nghĩa: bảng chân trị\n- expression; Phát âm: /ɪkˈspreʃn/; Nghĩa: biểu thức\n- condition; Phát âm: /kənˈdɪʃn/; Nghĩa: điều kiện\n- bit string; Phát âm: /bɪt strɪŋ/; Nghĩa: xâu bit\n- series circuit; Phát âm: /ˈsɪəriːz ˈsɜːkɪt/; Nghĩa: mạch nối tiếp\n- parallel circuit; Phát âm: /ˈpærəlel ˈsɜːkɪt/; Nghĩa: mạch song song\n\n## Thử ngay: Python lập bảng chân trị\n\nTrong Python: and, or, not; XOR của hai bit viết là p ^ q (hoặc p != q với True/False).\n\n```python\nprint(\"p q | AND OR XOR | NOT p\")\nfor p in [1, 0]:\n    for q in [1, 0]:\n        print(p, q, \"|\", p and q, \" \", p or q, \" \", p ^ q, \"  |\", int(not p))\n```\n\n```python\nfor p in [True, False]:\n    for q in [True, False]:\n        print(p, q, \"->\", p and q, p or q, p != q)\nprint(\"not True =\", not True)\nprint(3 > 5, 2 * 3 == 6)\n```\n\n> p AND q chỉ đúng khi cả p và q đều đúng; p OR q đúng khi ít nhất một trong p, q đúng.\n> p XOR q chỉ đúng khi p và q khác nhau; NOT p đúng khi p sai và sai khi p đúng.\n\n## Kiểm tra nhanh 1\n\n**Câu hỏi:** Câu nào là mệnh đề?\nA. Hãy mở cửa ra!\nB. Bạn tên là gì?\nC. 7 là số chẵn.\nD. Ôi, đẹp quá!\n\n**Gợi ý đáp án:** C. 7 là số chẵn. “7 là số chẵn” là khẳng định có tính sai – một mệnh đề (sai).\n\n**Câu hỏi:** p = 1, q = 0. Giá trị của p XOR q là:\nA. 0\nB. 1\nC. 10\nD. Không xác định\n\n**Gợi ý đáp án:** B. 1 p và q khác nhau nên p XOR q = 1.\n\n**Câu hỏi:** p OR q sai khi nào?\nA. Khi p sai\nB. Khi cả p và q đều sai\nC. Khi cả p và q đều đúng\nD. Không bao giờ\n\n**Gợi ý đáp án:** B. Khi cả p và q đều sai p OR q chỉ sai khi cả p và q đều sai.\n\n## Thử ngay: phép toán lôgic trên dãy bit\n\nTrong Python, phép toán trên bit: | (OR), & (AND), ^ (XOR).\n\n```python\na = 0b10010011\nb = 0b00100010\nprint(\"a     =\", format(a, '08b'))\nprint(\"b     =\", format(b, '08b'))\nprint(\"a OR  b =\", format(a | b, '08b'))\nprint(\"a AND b =\", format(a & b, '08b'))\nprint(\"a XOR b =\", format(a ^ b, '08b'))\nprint(\"NOT a   =\", format(~a & 0xFF, '08b'))\n```\n\n## Kiểm tra nhanh 2 và thử điều kiện ghép\n\n```python\nx = int(input(\"Nhập x: \"))\nprint(\"x > 0 and x < 5:\", x > 0 and x < 5)\nprint(\"x > 0 or x < 5:\", x > 0 or x < 5)\nprint(\"not (x > 0):\", not (x > 0))\n```\n\n**Câu hỏi:** p = 1, q = 1. Giá trị của p AND NOT q là:\nA. 0\nB. 1\n\n**Gợi ý đáp án:** A. 0 NOT q = 0, nên 1 AND 0 = 0.\n\n**Câu hỏi:** p = 0, q = 1, r = 0. Giá trị của p OR (q AND r) là:\nA. 0\nB. 1\n\n**Gợi ý đáp án:** A. 0 q AND r = 0; 0 OR 0 = 0.\n\n## Thử ngay: Python hiểu Đúng/Sai thế nào?\n\n```python\nprint(bool(0))     # số 0 -> False\nprint(bool(5))     # khác 0 -> True\nprint(bool(-3))\nprint(True + True) # True được tính như 1\nprint(int(False))  # False được tính như 0\n```\n\n> Chỉ cần 1 bit để biểu diễn dữ liệu lôgic: bit 1 cho giá trị đúng, bit 0 cho giá trị sai.\n> Có thể biểu diễn dữ liệu lôgic theo cách khác, miễn là tạo ra hai trạng thái đối lập.\n\n## Thử ngay: điểm có thuộc Hình 5.4 không?\n\nNhập x và y (mỗi số một dòng, dùng dấu chấm thập phân). Chương trình tính biểu thức lôgic của Luyện tập 1.\n\n```python\nx = float(input(\"x = \"))\ny = float(input(\"y = \"))\ntren = (x*x + y*y <= 1) and (y >= 0)\nduoi = (abs(x) <= 1) and (abs(y) <= 1) and (y < 0)\nprint(\"Phần trên:\", tren)\nprint(\"Phần dưới:\", duoi)\nprint(\"Thuộc hình:\", tren or duoi)\n```\n\n## Thử ngay: bảng sáng/tắt của hai mạch\n\n```python\nprint(\"K1 K2 | nối tiếp (AND) | song song (OR)\")\nfor K1 in [0, 1]:\n    for K2 in [0, 1]:\n        print(K1, \"\", K2, \" |\", K1 and K2, \"             |\", K1 or K2)\n```\n\n## Dùng AI đúng cách: nhờ giải thích, tự kiểm tra\n\nVí dụ câu hỏi (prompt) gửi trợ lí AI:\n\n```\nI am a Grade 10 student.\nExplain the truth table of p XOR q with an example\nfrom daily life. Then give me three short\nquestions to check myself, without the answers.\n```\n\n- Nhờ AI giải thích bằng ví dụ đời sống và ra câu hỏi tự kiểm tra.\n- Tự đối chiếu với bảng chân trị trong SGK: AI có thể trả lời sai.\n- Không đưa thông tin cá nhân vào câu hỏi.\n\n## Ôn tập: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Ôn tập: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Các giá trị lôgic gồm “Đúng” và “Sai”, được thể hiện tương ứng bởi 1 và 0.\n> p AND q chỉ đúng khi cả p và q đều đúng; p OR q đúng khi ít nhất một trong p hoặc q đúng.\n> p XOR q chỉ đúng khi p và q khác nhau; NOT p đúng khi p sai, sai khi p đúng.\n> Chỉ cần 1 bit để biểu diễn dữ liệu lôgic (1 – đúng, 0 – sai); có thể dùng bất kì hai trạng thái đối lập nào.\n\n**Câu hỏi:** Phiếu ra về: p = 1, q = 0. Giá trị của (p OR q) AND NOT (p AND q) là:\nA. 0\nB. 1\n\n**Gợi ý đáp án:** B. 1 p OR q = 1; p AND q = 0 nên NOT (p AND q) = 1; 1 AND 1 = 1. (Biểu thức này chính là p XOR q.)\n\nVề nhà: hoàn thành Luyện tập, Vận dụng và đọc trước Bài 6: Dữ liệu âm thanh và hình ảnh.",
+    "en": "## Key words of the lesson\n\n- proposition; Pronunciation: /ˌprɒpəˈzɪʃn/; Meaning: mệnh đề\n- truth value; Pronunciation: /truːθ ˈvæljuː/; Meaning: giá trị chân lí\n- logical operation; Pronunciation: /ˈlɒdʒɪkl ˌɒpəˈreɪʃn/; Meaning: phép toán lôgic\n- truth table; Pronunciation: /truːθ ˈteɪbl/; Meaning: bảng chân trị\n- expression; Pronunciation: /ɪkˈspreʃn/; Meaning: biểu thức\n- condition; Pronunciation: /kənˈdɪʃn/; Meaning: điều kiện\n- bit string; Pronunciation: /bɪt strɪŋ/; Meaning: xâu bit\n- series circuit; Pronunciation: /ˈsɪəriːz ˈsɜːkɪt/; Meaning: mạch nối tiếp\n- parallel circuit; Pronunciation: /ˈpærəlel ˈsɜːkɪt/; Meaning: mạch song song\n\n## Try it: Python makes the truth tables\n\nIn Python: and, or, not; XOR of two bits is p ^ q (or p != q with True/False).\n\n```python\nprint(\"p q | AND OR XOR | NOT p\")\nfor p in [1, 0]:\n    for q in [1, 0]:\n        print(p, q, \"|\", p and q, \" \", p or q, \" \", p ^ q, \"  |\", int(not p))\n```\n\n```python\nfor p in [True, False]:\n    for q in [True, False]:\n        print(p, q, \"->\", p and q, p or q, p != q)\nprint(\"not True =\", not True)\nprint(3 > 5, 2 * 3 == 6)\n```\n\n> p AND q is true only when both p and q are true; p OR q is true when at least one of them is true.\n> p XOR q is true only when p and q are different; NOT p is true when p is false, and false when p is true.\n\n## Quick check 1\n\n**Question:** Which one is a proposition?\nA. Open the door!\nB. What is your name?\nC. 7 is an even number.\nD. Oh, how beautiful!\n\n**Gợi ý đáp án:** C. 7 is an even number. “7 is an even number” is a statement that is false – a (false) proposition.\n\n**Question:** p = 1, q = 0. What is p XOR q?\nA. 0\nB. 1\nC. 10\nD. Not known\n\n**Gợi ý đáp án:** B. 1 p and q are different, so p XOR q = 1.\n\n**Question:** When is p OR q false?\nA. When p is false\nB. When both p and q are false\nC. When both p and q are true\nD. Never\n\n**Gợi ý đáp án:** B. When both p and q are false p OR q is false only when both p and q are false.\n\n## Try it: logical operations on bit strings\n\nIn Python, bitwise operations are | (OR), & (AND) and ^ (XOR).\n\n```python\na = 0b10010011\nb = 0b00100010\nprint(\"a     =\", format(a, '08b'))\nprint(\"b     =\", format(b, '08b'))\nprint(\"a OR  b =\", format(a | b, '08b'))\nprint(\"a AND b =\", format(a & b, '08b'))\nprint(\"a XOR b =\", format(a ^ b, '08b'))\nprint(\"NOT a   =\", format(~a & 0xFF, '08b'))\n```\n\n## Quick check 2 and compound conditions\n\n```python\nx = int(input(\"Nhập x: \"))\nprint(\"x > 0 and x < 5:\", x > 0 and x < 5)\nprint(\"x > 0 or x < 5:\", x > 0 or x < 5)\nprint(\"not (x > 0):\", not (x > 0))\n```\n\n**Question:** p = 1, q = 1. What is p AND NOT q?\nA. 0\nB. 1\n\n**Gợi ý đáp án:** A. 0 NOT q = 0, so 1 AND 0 = 0.\n\n**Question:** p = 0, q = 1, r = 0. What is p OR (q AND r)?\nA. 0\nB. 1\n\n**Gợi ý đáp án:** A. 0 q AND r = 0; 0 OR 0 = 0.\n\n## Try it: how Python sees True and False\n\n```python\nprint(bool(0))     # số 0 -> False\nprint(bool(5))     # khác 0 -> True\nprint(bool(-3))\nprint(True + True) # True được tính như 1\nprint(int(False))  # False được tính như 0\n```\n\n> Only 1 bit is needed for logical data: bit 1 for true and bit 0 for false.\n> Logical data can be represented in other ways, as long as there are two opposite states.\n\n## Try it: is the point inside Figure 5.4?\n\nEnter x and y (one on each line, with a decimal point). The program calculates the logical expression of Exercise 1.\n\n```python\nx = float(input(\"x = \"))\ny = float(input(\"y = \"))\ntren = (x*x + y*y <= 1) and (y >= 0)\nduoi = (abs(x) <= 1) and (abs(y) <= 1) and (y < 0)\nprint(\"Phần trên:\", tren)\nprint(\"Phần dưới:\", duoi)\nprint(\"Thuộc hình:\", tren or duoi)\n```\n\n## Try it: on/off tables of the two circuits\n\n```python\nprint(\"K1 K2 | nối tiếp (AND) | song song (OR)\")\nfor K1 in [0, 1]:\n    for K2 in [0, 1]:\n        print(K1, \"\", K2, \" |\", K1 and K2, \"             |\", K1 or K2)\n```\n\n## Using AI wisely: ask for explanations, check yourself\n\nExample prompt for an AI assistant:\n\n```\nI am a Grade 10 student.\nExplain the truth table of p XOR q with an example\nfrom daily life. Then give me three short\nquestions to check myself, without the answers.\n```\n\n- Ask AI to explain with daily-life examples and to give you questions to check yourself.\n- Compare with the truth table in the textbook: AI can be wrong.\n- Never put personal information in a prompt.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> The logical values are “True” and “False”, shown as 1 and 0.\n> p AND q is true only when both p and q are true; p OR q is true when at least one of them is true.\n> p XOR q is true only when p and q are different; NOT p is true when p is false, false when p is true.\n> Only 1 bit is needed for logical data (1 – true, 0 – false); any two opposite states can be used.\n\n**Question:** Exit ticket: p = 1, q = 0. What is (p OR q) AND NOT (p AND q)?\nA. 0\nB. 1\n\n**Gợi ý đáp án:** B. 1 p OR q = 1; p AND q = 0, so NOT (p AND q) = 1; 1 AND 1 = 1. (This expression is p XOR q.)\n\nHomework: finish the exercises and applications, and read Lesson 6: Sound and image data."
+  },
+  "thuatNgu": [
+    {
+      "en": "proposition",
+      "ipa": "/ˌprɒpəˈzɪʃn/",
+      "vi": "mệnh đề",
+      "ghiChu": ""
+    },
+    {
+      "en": "truth value",
+      "ipa": "/truːθ ˈvæljuː/",
+      "vi": "giá trị chân lí",
+      "ghiChu": ""
+    },
+    {
+      "en": "logical operation",
+      "ipa": "/ˈlɒdʒɪkl ˌɒpəˈreɪʃn/",
+      "vi": "phép toán lôgic",
+      "ghiChu": ""
+    },
+    {
+      "en": "truth table",
+      "ipa": "/truːθ ˈteɪbl/",
+      "vi": "bảng chân trị",
+      "ghiChu": ""
+    },
+    {
+      "en": "expression",
+      "ipa": "/ɪkˈspreʃn/",
+      "vi": "biểu thức",
+      "ghiChu": ""
+    },
+    {
+      "en": "condition",
+      "ipa": "/kənˈdɪʃn/",
+      "vi": "điều kiện",
+      "ghiChu": ""
+    },
+    {
+      "en": "bit string",
+      "ipa": "/bɪt strɪŋ/",
+      "vi": "xâu bit",
+      "ghiChu": ""
+    },
+    {
+      "en": "series circuit",
+      "ipa": "/ˈsɪəriːz ˈsɜːkɪt/",
+      "vi": "mạch nối tiếp",
+      "ghiChu": ""
+    },
+    {
+      "en": "parallel circuit",
+      "ipa": "/ˈpærəlel ˈsɜːkɪt/",
+      "vi": "mạch song song",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "Boolean",
+      "ipa": "/ˈbuːliən/",
+      "vi": "(thuộc) lôgic Boole",
+      "ghiChu": ""
+    },
+    {
+      "en": "mathematician",
+      "ipa": "/ˌmæθəməˈtɪʃn/",
+      "vi": "nhà toán học",
+      "ghiChu": ""
+    },
+    {
+      "en": "prompt",
+      "ipa": "/prɒmpt/",
+      "vi": "câu lệnh/câu hỏi gửi AI",
+      "ghiChu": ""
+    },
+    {
+      "en": "daily life",
+      "ipa": "/ˈdeɪli laɪf/",
+      "vi": "đời sống hằng ngày",
+      "ghiChu": ""
+    },
+    {
+      "en": "artificial intelligence (AI)",
+      "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "vi": "trí tuệ nhân tạo",
+      "ghiChu": ""
+    },
+    {
+      "en": "box",
+      "ipa": "/bɒks/",
+      "vi": "hộp",
+      "ghiChu": ""
+    },
+    {
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "vi": "may mắn",
+      "ghiChu": ""
+    },
+    {
+      "en": "point",
+      "ipa": "/pɔɪnt/",
+      "vi": "điểm",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    },
+    {
+      "en": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "vi": "câu phát biểu",
+      "ghiChu": ""
+    }
+  ]
+}

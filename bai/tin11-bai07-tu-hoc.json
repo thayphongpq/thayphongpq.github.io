@@ -1,0 +1,74 @@
+{
+  "ten": {
+    "vi": "Bài 7. Thực hành tìm kiếm thông tin trên Internet",
+    "en": "Lesson 7. Practice: searching for information on the Internet"
+  },
+  "mon": "Tin học",
+  "lop": "11",
+  "noiDung": {
+    "vi": "## Sau bài học, em sẽ…\n\n- Sử dụng được máy tìm kiếm trên PC và thiết bị số thông minh bằng cách gõ từ khoá hoặc bằng tiếng nói.\n- Xác lập được các lựa chọn theo tiêu chí tìm kiếm để nâng cao hiệu quả tìm kiếm thông tin.\n- Mô tả cách tìm và so sánh máy tìm kiếm bằng tiếng Anh.\n\n## Năng lực số và trí tuệ nhân tạo (AI)\n\n- Năng lực số; Em sẽ làm gì?: Tìm kiếm hiệu quả bằng từ khoá, tiếng nói, tiêu chí; đánh giá độ tin cậy và ghi nguồn.\n- AI; Em sẽ làm gì?: Nhận biết phần tóm tắt do AI tạo trên trang kết quả và kiểm tra lại bằng nguồn gốc.\n\n## Từ vựng của bài\n\n- search engine; Phát âm: /ˈsɜːtʃ endʒɪn/; Nghĩa: máy tìm kiếm\n- keyword; Phát âm: /ˈkiːwɜːd/; Nghĩa: từ khoá\n- voice search; Phát âm: /ˈvɔɪs sɜːtʃ/; Nghĩa: tìm kiếm bằng tiếng nói\n- search result; Phát âm: /ˈsɜːtʃ rɪˌzʌlt/; Nghĩa: kết quả tìm kiếm\n- file type; Phát âm: /ˈfaɪl taɪp/; Nghĩa: dạng tệp\n- quotation marks; Phát âm: /kwəʊˈteɪʃn mɑːks/; Nghĩa: dấu nháy kép\n- narrow down; Phát âm: /ˈnærəʊ daʊn/; Nghĩa: thu hẹp\n- reliable; Phát âm: /rɪˈlaɪəbl/; Nghĩa: đáng tin cậy\n\n## Mọi thông tin đều tìm được trên Internet?\n\n“Ngày nay, tất cả mọi thông tin đều có thể tìm thấy trên Internet.” Em có đồng ý không? Vì sao cùng tìm một vấn đề, có người tìm nhanh và chính xác, có người thì không?\n\n- Không phải mọi thông tin đều có trên mạng: thông tin cá nhân, bí mật, tài liệu chưa số hoá, tài liệu thu phí…\n- Người tìm giỏi biết **chọn từ khoá** và dùng **tiêu chí tìm kiếm**.\n\n## Nhiệm vụ 1: tìm kiếm bằng từ khoá gõ từ bàn phím\n\n> SGK dùng năm 2022; khi thực hành hãy thay bằng năm hiện tại hoặc năm em sẽ thi.\n\n## Chọn từ khoá tốt\n\n- cho em hỏi trường nào dạy dược ở Hà Nội tốt; Tốt hơn: trường đại học dược Hà Nội; Vì sao: Ngắn gọn, bỏ từ thừa\n- thời tiết; Tốt hơn: thời tiết Phú Quốc ngày mai; Vì sao: Thêm nơi, thời gian\n- bài tập; Tốt hơn: bài tập Python vòng lặp for lớp 10; Vì sao: Đúng trọng tâm\n\n- Dùng từ quan trọng nhất; thêm nơi chốn, thời gian, lớp, môn khi cần.\n- Thử tìm bằng **tiếng Anh** để có thêm nguồn tài liệu.\n\n## Nhiệm vụ 2: tìm kiếm bằng tiếng nói\n\nHình: bai-giang/tin11-bai07/tin11-h07-1.svg | Hình 7.1. Giao diện và kết quả tìm kiếm\n\nCần **micro**. Lần đầu trình duyệt hỏi quyền dùng micro: chọn **Cho phép** (Allow).\n\n## Thực hành: chương trình tạo câu truy vấn\n\n```python\nfrom urllib.parse import quote_plus\n\ntu_khoa = input(\"Keywords: \").strip()\ncum_tu = input(\"Exact phrase: \").strip()\ndang_tep = input(\"File type: \").strip()\n\ntruy_van = tu_khoa\nif cum_tu:\n    truy_van += ' \"' + cum_tu + '\"'\nif dang_tep:\n    truy_van += \" filetype:\" + dang_tep\nprint(\"Query:\", truy_van)\nprint(\"Link: https://www.google.com/search?q=\" + quote_plus(truy_van))\n```\n\n## Nhiệm vụ 3: tiêu chí tìm kiếm – dạng kết quả và dạng tệp\n\n- **Dạng kết quả**: chọn **Tin tức, Hình ảnh, Video**… dưới ô tìm kiếm.\n- **Dạng tệp**: gõ từ khoá, một dấu cách, rồi **filetype:pdf** (viết liền, không cần dấu “+”).\n- Tìm thông báo, văn bản chính thức → dạng **.pdf** cho nội dung đầy đủ.\n\nHình: bai-giang/tin11-bai07/tin11-h07-2.svg | Hình 7.2. Tìm kiếm thông tin dưới dạng tệp .pdf\n\n```\ntuyển sinh 2027 Đại học Dược Hà Nội filetype:pdf\n```\n\n## Thu hẹp phạm vi tìm kiếm\n\nKết quả ở Hình 7.2 có thể lẫn thông báo của trường khác. Đặt tên trường trong **dấu nháy kép**:\n\n```\ntuyển sinh 2027 \"đại học Dược Hà Nội\" filetype:pdf\n```\n\n- filetype: pdf; Cách đúng: filetype:pdf\n- Quên đóng dấu nháy kép; Cách đúng: Mở và đóng đủ: \"…\"\n- Cho cả câu dài vào nháy kép → không có kết quả; Cách đúng: Chỉ đặt cụm bắt buộc, như tên riêng\n\nMở rộng: **site:moet.gov.vn** chỉ tìm trong một trang web; dấu **-** trước một từ để loại từ đó.\n\n## Nhiệm vụ 4: trải nghiệm và so sánh các máy tìm kiếm\n\n- Địa chỉ URL; Máy 1: …; Máy 2: …; Máy 3: …\n- Tìm bằng giọng nói?; Máy 1: …; Máy 2: …; Máy 3: …\n- Phân loại kết quả?; Máy 1: …; Máy 2: …; Máy 3: …\n- Tìm tệp .pdf?; Máy 1: …; Máy 2: …; Máy 3: …\n- Ghi chú: đúng, đủ, nhanh?; Máy 1: …; Máy 2: …; Máy 3: …\n\nGợi ý: Google, Bing, Cốc Cốc (máy tìm kiếm của Việt Nam), DuckDuckGo. Điền theo đúng những gì em quan sát được.\n\n## Trên điện thoại và cho nghề mơ ước\n\n**Luyện tập** – làm lại bốn nhiệm vụ trên điện thoại hoặc máy tính bảng:\n\n- Gõ từ khoá, chạm nút tìm.\n- Chạm micro, đọc từ khoá, kiểm tra chữ được điền.\n- Chọn Hình ảnh, Tin tức, Video; thêm filetype:pdf, dấu nháy kép.\n\n**Vận dụng** – tìm hiểu nghề em mơ ước dưới dạng **văn bản, hình ảnh, video**:\n\n```\nnghề kĩ sư phần mềm cần học gì\n\"kĩ thuật phần mềm\" tuyển sinh filetype:pdf\n```\n\n> Ghi lại nguồn (địa chỉ trang) và kiểm tra độ tin cậy.\n\n## Phần tóm tắt do AI tạo trên trang kết quả\n\n- Nhiều máy tìm kiếm hiện **phần tóm tắt do AI tạo** ở đầu trang kết quả, trả lời ngay câu hỏi.\n- Tóm tắt AI tiện nhưng có thể **sai, thiếu hoặc cũ**.\n- Mở các **liên kết nguồn** được trích dẫn, ưu tiên trang chính thức (.gov.vn, .edu.vn, trang của trường, tổ chức).\n\n**Câu hỏi:** Phần tóm tắt AI ghi điểm chuẩn năm ngoái của một trường. Em nên làm gì trước khi tin?\nA. Tin ngay vì AI đã tìm giúp\nB. Mở trang chính thức của trường để kiểm tra\nC. Chia sẻ lên mạng xã hội\n\n**Gợi ý đáp án:** B. Mở trang chính thức của trường để kiểm tra Thông tin tuyển sinh phải lấy từ nguồn chính thức.\n\n## Ghi nhớ và nhiệm vụ về nhà\n\n> Tìm kiếm: mở máy tìm kiếm → nhập từ khoá (gõ hoặc đọc) → đọc kết quả → đổi từ khoá nếu cần.\n> Tiêu chí: dạng kết quả; filetype:pdf; dấu nháy kép; từ khoá ngắn gọn, đúng trọng tâm.\n> Mỗi máy tìm kiếm có tính năng riêng; luôn kiểm tra độ tin cậy và ghi nguồn.",
+    "en": "## By the end of this lesson, you will be able to…\n\n- Use search engines on a PC and smart devices by typing keywords or by voice.\n- Set search criteria to search more effectively.\n- Describe searches and compare search engines in English.\n\n## Digital competence and artificial intelligence (AI)\n\n- Digital skills; What will you do?: Search effectively with keywords, voice and criteria; judge reliability and cite sources.\n- AI; What will you do?: Recognise AI-generated overviews on result pages and check them against original sources.\n\n## Key words of the lesson\n\n- search engine; Pronunciation: /ˈsɜːtʃ endʒɪn/; Meaning: máy tìm kiếm\n- keyword; Pronunciation: /ˈkiːwɜːd/; Meaning: từ khoá\n- voice search; Pronunciation: /ˈvɔɪs sɜːtʃ/; Meaning: tìm kiếm bằng tiếng nói\n- search result; Pronunciation: /ˈsɜːtʃ rɪˌzʌlt/; Meaning: kết quả tìm kiếm\n- file type; Pronunciation: /ˈfaɪl taɪp/; Meaning: dạng tệp\n- quotation marks; Pronunciation: /kwəʊˈteɪʃn mɑːks/; Meaning: dấu nháy kép\n- narrow down; Pronunciation: /ˈnærəʊ daʊn/; Meaning: thu hẹp\n- reliable; Pronunciation: /rɪˈlaɪəbl/; Meaning: đáng tin cậy\n\n## Can everything be found on the Internet?\n\n“Today, all information can be found on the Internet.” Do you agree? Why do some people find the same thing quickly and accurately while others do not?\n\n- Not everything is online: personal or secret information, undigitised or paid documents…\n- Good searchers know how to **choose keywords** and use **search criteria**.\n\n## Task 1: searching with typed keywords\n\n> The textbook uses 2022; when you practise, use the current year or your exam year.\n\n## Choosing good keywords\n\n- please tell me which school teaches pharmacy in Hanoi well; Better: pharmacy university Hanoi; Why: Short, no extra words\n- weather; Better: Phu Quoc weather tomorrow; Why: Adds place and time\n- exercises; Better: Python for loop exercises grade 10; Why: Focused\n\n- Use the most important words; add place, time, grade or subject when needed.\n- Try searching in **English** to get more sources.\n\n## Task 2: voice search\n\nHình: bai-giang/tin11-bai07/tin11-h07-1.svg | Figure 7.1. The search screen and results\n\nYou need a **microphone**. The first time, the browser asks to use it: choose **Allow**.\n\n## Hands-on: a program that builds a search query\n\n```python\nfrom urllib.parse import quote_plus\n\ntu_khoa = input(\"Keywords: \").strip()\ncum_tu = input(\"Exact phrase: \").strip()\ndang_tep = input(\"File type: \").strip()\n\ntruy_van = tu_khoa\nif cum_tu:\n    truy_van += ' \"' + cum_tu + '\"'\nif dang_tep:\n    truy_van += \" filetype:\" + dang_tep\nprint(\"Query:\", truy_van)\nprint(\"Link: https://www.google.com/search?q=\" + quote_plus(truy_van))\n```\n\n## Task 3: search criteria – result types and file types\n\n- **Result type**: choose **News, Images, Videos**… under the search box.\n- **File type**: type the keywords, a space, then **filetype:pdf** (no spaces, no “+” needed).\n- For notices and official documents → **.pdf** gives the full text.\n\nHình: bai-giang/tin11-bai07/tin11-h07-2.svg | Figure 7.2. Searching for .pdf files\n\n```\ntuyển sinh 2027 Đại học Dược Hà Nội filetype:pdf\n```\n\n## Narrowing down the search\n\nThe results in Figure 7.2 may include other schools. Put the school's name in **quotation marks**:\n\n```\ntuyển sinh 2027 \"đại học Dược Hà Nội\" filetype:pdf\n```\n\n- filetype: pdf; Correct way: filetype:pdf\n- Forgetting to close the quotation marks; Correct way: Open and close: \"…\"\n- A whole long sentence in quotes → no results; Correct way: Quote only the required phrase, such as a name\n\nExtension: **site:moet.gov.vn** searches one website only; a **-** before a word removes results with that word.\n\n## Task 4: trying and comparing search engines\n\n- URL; Engine 1: …; Engine 2: …; Engine 3: …\n- Voice search?; Engine 1: …; Engine 2: …; Engine 3: …\n- Result types?; Engine 1: …; Engine 2: …; Engine 3: …\n- PDF files?; Engine 1: …; Engine 2: …; Engine 3: …\n- Notes: accurate, complete, fast?; Engine 1: …; Engine 2: …; Engine 3: …\n\nIdeas: Google, Bing, Coc Coc (a Vietnamese search engine), DuckDuckGo. Fill in only what you observe.\n\n## On a phone and for your dream job\n\n**Practice** – repeat the four tasks on a phone or tablet:\n\n- Type keywords and tap search.\n- Tap the microphone, say the keywords, check the words.\n- Choose Images, News, Videos; add filetype:pdf and quotation marks.\n\n**Application** – find out about your dream job as **text, images and videos**:\n\n```\nnghề kĩ sư phần mềm cần học gì\n\"kĩ thuật phần mềm\" tuyển sinh filetype:pdf\n```\n\n> Note the source (web address) and check its reliability.\n\n## AI overviews on result pages\n\n- Many search engines show an **AI-generated overview** at the top of the results that answers the question at once.\n- AI overviews are handy but can be **wrong, incomplete or out of date**.\n- Open the **cited source links** and prefer official sites (.gov.vn, .edu.vn, school or organisation websites).\n\n**Question:** An AI overview gives a school's cut-off score from last year. What should you do before believing it?\nA. Believe it because AI found it\nB. Open the school's official website to check\nC. Share it on social media\n\n**Gợi ý đáp án:** B. Open the school's official website to check Admission information must come from the official source.\n\n## Key points and homework\n\n> Searching: open a search engine → enter keywords (typed or spoken) → read the results → change keywords if needed.\n> Criteria: result type; filetype:pdf; quotation marks; short, focused keywords.\n> Each search engine has its own features; always check reliability and cite sources."
+  },
+  "thuatNgu": [
+    {
+      "en": "engine",
+      "ipa": "/ˈendʒɪn/",
+      "vi": "động cơ, máy",
+      "ghiChu": ""
+    },
+    {
+      "en": "microphone",
+      "ipa": "/ˈmaɪkrəfəʊn/",
+      "vi": "micro",
+      "ghiChu": ""
+    },
+    {
+      "en": "search engine",
+      "ipa": "/ˈsɜːtʃ endʒɪn/",
+      "vi": "máy tìm kiếm",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khoá",
+      "ghiChu": ""
+    },
+    {
+      "en": "voice search",
+      "ipa": "/ˈvɔɪs sɜːtʃ/",
+      "vi": "tìm kiếm bằng tiếng nói",
+      "ghiChu": ""
+    },
+    {
+      "en": "search result",
+      "ipa": "/ˈsɜːtʃ rɪˌzʌlt/",
+      "vi": "kết quả tìm kiếm",
+      "ghiChu": ""
+    },
+    {
+      "en": "file type",
+      "ipa": "/ˈfaɪl taɪp/",
+      "vi": "dạng tệp",
+      "ghiChu": ""
+    },
+    {
+      "en": "quotation marks",
+      "ipa": "/kwəʊˈteɪʃn mɑːks/",
+      "vi": "dấu nháy kép",
+      "ghiChu": ""
+    },
+    {
+      "en": "narrow down",
+      "ipa": "/ˈnærəʊ daʊn/",
+      "vi": "thu hẹp",
+      "ghiChu": ""
+    },
+    {
+      "en": "reliable",
+      "ipa": "/rɪˈlaɪəbl/",
+      "vi": "đáng tin cậy",
+      "ghiChu": ""
+    }
+  ]
+}

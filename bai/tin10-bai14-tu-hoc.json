@@ -1,0 +1,176 @@
+{
+  "ten": {
+    "vi": "Tiêu đề bài",
+    "en": "Title"
+  },
+  "mon": "Tin học",
+  "lop": "10",
+  "noiDung": {
+    "vi": "## Từ vựng của bài\n\n- path; Phát âm: /pɑːθ/; Nghĩa: đường (đối tượng đường)\n- node; Phát âm: /nəʊd/; Nghĩa: nút (điểm neo)\n- segment; Phát âm: /ˈseɡmənt/; Nghĩa: đoạn (giữa hai nút)\n- control point; Phát âm: /kənˈtrəʊl pɔɪnt/; Nghĩa: điểm điều khiển\n- handle; Phát âm: /ˈhændl/; Nghĩa: tay nắm\n- corner node; Phát âm: /ˈkɔːnə nəʊd/; Nghĩa: nút góc\n- smooth node; Phát âm: /smuːð nəʊd/; Nghĩa: nút trơn\n- font; Phát âm: /fɒnt/; Nghĩa: phông chữ\n- put on path; Phát âm: /pʊt ɒn pɑːθ/; Nghĩa: đặt chữ theo đường\n\n## Kiểm tra nhanh 1: hình khối và đường\n\n**Câu hỏi:** Mỗi đoạn cong được biểu diễn bởi mấy điểm?\nA. 2\nB. 3\nC. 4\nD. 5\n\n**Gợi ý đáp án:** C. 4 Bốn điểm: hai điểm đầu mút và hai điểm điều khiển (SGK tr. 75).\n\n**Câu hỏi:** Kết thúc đường đang vẽ bằng công cụ Pen bằng cách:\nA. Nhấn Esc hai lần\nB. Nhấn Enter hoặc nháy đúp tại điểm neo cuối\nC. Nhấn Ctrl + D\nD. Nháy nút phải chuột\n\n**Gợi ý đáp án:** B. Nhấn Enter hoặc nháy đúp tại điểm neo cuối Nhấn Enter hoặc nháy đúp chuột tại vị trí neo cuối cùng (SGK tr. 76).\n\n**Câu hỏi:** Đối tượng nào có thể chỉnh từng đoạn độc lập để tạo hình dạng bất kì?\nA. Hình khối\nB. Đối tượng dạng đường\n\n**Gợi ý đáp án:** B. Đối tượng dạng đường Đối tượng tự do dạng đường.\n\n## Từ vựng: các nút của công cụ Node\n\n- Insert new nodes; Nghĩa (theo SGK): Thêm điểm neo\n- Delete selected nodes; Nghĩa (theo SGK): Bỏ điểm neo\n- Join selected nodes; Nghĩa (theo SGK): Gộp điểm neo\n- Break path at selected nodes; Nghĩa (theo SGK): Tách điểm neo\n- Join selected endnodes with a new segment; Nghĩa (theo SGK): Thêm liên kết\n- Delete segment between two non-endpoint nodes; Nghĩa (theo SGK): Bỏ liên kết\n- Make selected nodes corner; Nghĩa (theo SGK): Chuyển thành neo góc\n- Make selected nodes smooth; Nghĩa (theo SGK): Chuyển thành neo trơn\n- Path > Object to Path; Nghĩa (theo SGK): Chuyển hình khối thành đối tượng đường\n\n## Làm theo hướng dẫn tiếng Anh: vẽ đường lượn sóng\n\nNghe thầy/cô đọc từng bước bằng tiếng Anh và làm theo trên máy.\n\n1. Chọn công cụ Pen (phím B).\n2. Nháy chuột để đặt điểm neo thứ nhất, rồi điểm thứ hai, rồi điểm thứ ba.\n3. Nhấn Enter để kết thúc đường.\n4. Chọn công cụ Node (phím N) và nháy vào đường.\n5. Nháy vào điểm neo ở giữa.\n6. Nháy nút “Make selected nodes smooth” để chuyển thành neo trơn.\n7. Kéo điểm chỉ hướng để đường cong mượt hơn.\n8. Nháy vào giữa một đoạn, chọn “Insert new nodes” để thêm điểm neo.\n\n## Kiểm tra nhanh 2: điểm neo và văn bản\n\n**Câu hỏi:** Điểm neo góc được thể hiện bởi hình gì?\nA. Hình vuông\nB. Hình tròn\nC. Hình thoi\nD. Hình tam giác\n\n**Gợi ý đáp án:** C. Hình thoi Neo góc: hình thoi; neo trơn: hình vuông hoặc hình tròn.\n\n**Câu hỏi:** Lệnh nào chuyển hình chữ nhật thành đối tượng đường?\nA. Path > Union\nB. Path > Object to Path\nC. Text > Put on Path\nD. Object > Fill and Stroke\n\n**Gợi ý đáp án:** B. Path > Object to Path Path > Object to Path (SGK tr. 80).\n\n**Câu hỏi:** Muốn bỏ các tuỳ chỉnh khoảng cách, dịch, xoay kí tự đã đặt, em chọn:\nA. Text > Remove from Path\nB. Text > Remove Manual Kerns\nC. Edit > Delete\nD. Path > Break Apart\n\n**Gợi ý đáp án:** B. Text > Remove Manual Kerns Text > Remove Manual Kerns (SGK tr. 79).\n\n## Làm theo hướng dẫn tiếng Anh: chữ chạy quanh hình tròn\n\n1. Vẽ một hình tròn bằng công cụ Circle (giữ Ctrl).\n2. Chọn công cụ văn bản (T), nháy vào vùng làm việc và gõ “I love you”.\n3. Chọn công cụ chọn (S). Giữ Shift và nháy để chọn cả chữ và hình tròn.\n4. Chọn Text > Put on Path.\n5. Đổi cỡ chữ và màu chữ cho đẹp.\n6. Thử Text > Remove from Path, rồi đặt lại.\n\n## AI và thiết kế logo, chữ: dùng đúng cách\n\nVí dụ câu lệnh (prompt) gửi trợ lí AI:\n\n```\nSuggest 3 simple logo ideas for our class \"10A1 Coders\".\nEach idea: shapes to use, 2-3 colours, and where\nto put the text (for example, text around a circle).\n```\n\n- AI gợi ý ý tưởng (hình, màu, bố cục chữ) rất nhanh; em tự vẽ bằng Pen, Node tool, Put on Path để hiểu và làm chủ sản phẩm.\n- Có công cụ AI tạo ảnh vectơ (SVG); mở bằng Inkscape sẽ thấy rất nhiều điểm neo thừa – hãy dùng Node tool để sửa, bỏ điểm thừa.\n- Không dùng AI để sao chép logo của thương hiệu khác; ghi rõ khi có dùng AI.\n- Kiểm tra lại chữ tiếng Việt do AI tạo: AI hay viết sai dấu.\n\n## Ôn tập: Ghép thuật ngữ\n\nChọn một thẻ tiếng Anh, rồi chọn nghĩa tiếng Việt đúng của nó.\n\n## Ôn tập: Đúng hay sai?\n\nCả lớp giơ tay: ✔ Đúng hoặc ✘ Sai. Mỗi câu có 15 giây suy nghĩ.\n\n## Tổng kết và phiếu ra về\n\n> Đường cong thường được biểu diễn bởi một chuỗi các đoạn cong ghép với nhau (vẽ bằng công cụ Pen, kết thúc bằng Enter hoặc nháy đúp).\n> Ta có thể tinh chỉnh đối tượng đường dựa vào điểm neo (neo góc, neo trơn) và các điểm, đường chỉ hướng; hình khối chuyển thành đường bằng Path > Object to Path.\n> Văn bản được bổ sung có thể tuỳ chỉnh theo từng kí tự và có thể đặt theo đường (Text > Put on Path) hoặc vào một khuôn dạng.\n\n**Câu hỏi:** Phiếu ra về: em muốn làm cho đỉnh nhọn của một đường cong trở nên mượt. Em làm gì?\nA. Chọn điểm neo đó, bấm Make selected nodes smooth\nB. Chọn Path > Union\nC. Tăng Rounded\nD. Chọn Text > Put on Path\n\n**Gợi ý đáp án:** A. Chọn điểm neo đó, bấm Make selected nodes smooth Chuyển điểm neo góc thành điểm neo trơn bằng công cụ Node.\n\nVề nhà: hoàn thành Luyện tập, Vận dụng (vẽ lại một logo đơn giản) và đọc trước Bài 15.",
+    "en": "## Key words of the lesson\n\n- path; Pronunciation: /pɑːθ/; Meaning: đường (đối tượng đường)\n- node; Pronunciation: /nəʊd/; Meaning: nút (điểm neo)\n- segment; Pronunciation: /ˈseɡmənt/; Meaning: đoạn (giữa hai nút)\n- control point; Pronunciation: /kənˈtrəʊl pɔɪnt/; Meaning: điểm điều khiển\n- handle; Pronunciation: /ˈhændl/; Meaning: tay nắm\n- corner node; Pronunciation: /ˈkɔːnə nəʊd/; Meaning: nút góc\n- smooth node; Pronunciation: /smuːð nəʊd/; Meaning: nút trơn\n- font; Pronunciation: /fɒnt/; Meaning: phông chữ\n- put on path; Pronunciation: /pʊt ɒn pɑːθ/; Meaning: đặt chữ theo đường\n\n## Quick check 1: shapes and paths\n\n**Question:** How many points describe one curved segment?\nA. 2\nB. 3\nC. 4\nD. 5\n\n**Gợi ý đáp án:** C. 4 Four: two end points and two control points.\n\n**Question:** To finish a path with the Pen tool, you:\nA. Press Esc twice\nB. Press Enter or double-click at the last node\nC. Press Ctrl + D\nD. Right-click\n\n**Gợi ý đáp án:** B. Press Enter or double-click at the last node Press Enter or double-click at the last node.\n\n**Question:** Which object lets you adjust each segment separately to make any shape?\nA. A shape object\nB. A path object\n\n**Gợi ý đáp án:** B. A path object A free-form path object.\n\n## Vocabulary: Node tool buttons\n\n- Insert new nodes; What it does: adds nodes on a segment\n- Delete selected nodes; What it does: removes nodes\n- Join selected nodes; What it does: joins nodes into one\n- Break path at selected nodes; What it does: splits a node into two\n- Join selected endnodes with a new segment; What it does: adds a segment\n- Delete segment between two non-endpoint nodes; What it does: removes a segment\n- Make selected nodes corner; What it does: makes corner nodes\n- Make selected nodes smooth; What it does: makes smooth nodes\n- Path > Object to Path; What it does: converts a shape into a path\n\n## Follow the steps: draw a wave\n\nListen to each step in English and do it on your computer.\n\n1. Select the Pen tool (press B).\n2. Click to place the first node, then the second node, then the third node.\n3. Press Enter to finish the path.\n4. Select the Node tool (press N) and click the path.\n5. Click the middle node.\n6. Click “Make selected nodes smooth”.\n7. Drag a handle to make the curve smoother.\n8. Click in the middle of a segment and click “Insert new nodes”.\n\n## Quick check 2: nodes and text\n\n**Question:** How is a corner node shown?\nA. A square\nB. A circle\nC. A diamond\nD. A triangle\n\n**Gợi ý đáp án:** C. A diamond Corner node: a diamond; smooth node: a square or a circle.\n\n**Question:** Which command converts a rectangle into a path?\nA. Path > Union\nB. Path > Object to Path\nC. Text > Put on Path\nD. Object > Fill and Stroke\n\n**Gợi ý đáp án:** B. Path > Object to Path Path > Object to Path.\n\n**Question:** To remove the manual spacing, shifts and rotations of characters, you choose:\nA. Text > Remove from Path\nB. Text > Remove Manual Kerns\nC. Edit > Delete\nD. Path > Break Apart\n\n**Gợi ý đáp án:** B. Text > Remove Manual Kerns Text > Remove Manual Kerns.\n\n## Follow the steps: text around a circle\n\n1. Draw a circle with the Circle tool (hold Ctrl).\n2. Select the Text tool (T), click on the canvas and type “I love you”.\n3. Select the Selector tool (S). Hold Shift and click to select the text and the circle.\n4. Choose Text > Put on Path.\n5. Change the font size and the colour of the text.\n6. Try Text > Remove from Path, then put it back on the path.\n\n## AI for logos and lettering: use it wisely\n\nExample prompt for an AI assistant:\n\n```\nSuggest 3 simple logo ideas for our class \"10A1 Coders\".\nEach idea: shapes to use, 2-3 colours, and where\nto put the text (for example, text around a circle).\n```\n\n- AI gives ideas (shapes, colours, text layout) quickly; you draw them yourself with the Pen tool, the Node tool and Put on Path.\n- Some AI tools make vector (SVG) pictures; in Inkscape they often have too many nodes – use the Node tool to clean them up.\n- Do not use AI to copy other brands' logos; say when you used AI.\n- Check Vietnamese text made by AI: AI often gets the accents wrong.\n\n## Review: Match the words\n\nChoose an English word, then choose its Vietnamese meaning.\n\n## Review: True or false?\n\nEveryone shows your answer: ✔ TRUE or ✘ FALSE. You have 15 seconds for each statement.\n\n## Summary and exit ticket\n\n> A curve is usually a chain of curved segments (drawn with the Pen tool; press Enter or double-click to finish).\n> We edit a path with its nodes (corner, smooth) and handles; a shape becomes a path with Path > Object to Path.\n> Text can be changed character by character, and it can be put on a path (Text > Put on Path) or into a shape.\n\n**Question:** Exit ticket: you want a sharp point on a curve to become smooth. What do you do?\nA. Select the node and click Make selected nodes smooth\nB. Choose Path > Union\nC. Increase Rounded\nD. Choose Text > Put on Path\n\n**Gợi ý đáp án:** A. Select the node and click Make selected nodes smooth Change the corner node into a smooth node with the Node tool.\n\nHomework: finish the exercises, redraw a simple logo, and read Lesson 15."
+  },
+  "thuatNgu": [
+    {
+      "en": "path",
+      "ipa": "/pɑːθ/",
+      "vi": "đường (đối tượng đường)",
+      "ghiChu": ""
+    },
+    {
+      "en": "node",
+      "ipa": "/nəʊd/",
+      "vi": "nút (điểm neo)",
+      "ghiChu": ""
+    },
+    {
+      "en": "segment",
+      "ipa": "/ˈseɡmənt/",
+      "vi": "đoạn (giữa hai nút)",
+      "ghiChu": ""
+    },
+    {
+      "en": "control point",
+      "ipa": "/kənˈtrəʊl pɔɪnt/",
+      "vi": "điểm điều khiển",
+      "ghiChu": ""
+    },
+    {
+      "en": "handle",
+      "ipa": "/ˈhændl/",
+      "vi": "tay nắm",
+      "ghiChu": ""
+    },
+    {
+      "en": "corner node",
+      "ipa": "/ˈkɔːnə nəʊd/",
+      "vi": "nút góc",
+      "ghiChu": ""
+    },
+    {
+      "en": "smooth node",
+      "ipa": "/smuːð nəʊd/",
+      "vi": "nút trơn",
+      "ghiChu": ""
+    },
+    {
+      "en": "font",
+      "ipa": "/fɒnt/",
+      "vi": "phông chữ",
+      "ghiChu": ""
+    },
+    {
+      "en": "put on path",
+      "ipa": "/pʊt ɒn pɑːθ/",
+      "vi": "đặt chữ theo đường",
+      "ghiChu": ""
+    },
+    {
+      "en": "keyword",
+      "ipa": "/ˈkiːwɜːd/",
+      "vi": "từ khóa",
+      "ghiChu": ""
+    },
+    {
+      "en": "polygon",
+      "ipa": "/ˈpɒlɪɡən/",
+      "vi": "đa giác",
+      "ghiChu": ""
+    },
+    {
+      "en": "arc",
+      "ipa": "/ɑːk/",
+      "vi": "cung",
+      "ghiChu": ""
+    },
+    {
+      "en": "hover",
+      "ipa": "/ˈhɒvə(r)/",
+      "vi": "di chuột lên",
+      "ghiChu": ""
+    },
+    {
+      "en": "button",
+      "ipa": "/ˈbʌtn/",
+      "vi": "nút",
+      "ghiChu": ""
+    },
+    {
+      "en": "endnode",
+      "ipa": "/ˈendnəʊd/",
+      "vi": "điểm neo đầu mút",
+      "ghiChu": ""
+    },
+    {
+      "en": "wave",
+      "ipa": "/weɪv/",
+      "vi": "sóng, đường lượn sóng",
+      "ghiChu": ""
+    },
+    {
+      "en": "place",
+      "ipa": "/pleɪs/",
+      "vi": "đặt",
+      "ghiChu": ""
+    },
+    {
+      "en": "smoother",
+      "ipa": "/ˈsmuːðə(r)/",
+      "vi": "mượt hơn",
+      "ghiChu": ""
+    },
+    {
+      "en": "Selector tool",
+      "ipa": "/sɪˈlektə tuːl/",
+      "vi": "công cụ chọn (S)",
+      "ghiChu": ""
+    },
+    {
+      "en": "put back",
+      "ipa": "/pʊt bæk/",
+      "vi": "đặt lại",
+      "ghiChu": ""
+    },
+    {
+      "en": "prompt",
+      "ipa": "/prɒmpt/",
+      "vi": "câu lệnh gửi AI",
+      "ghiChu": ""
+    },
+    {
+      "en": "layout",
+      "ipa": "/ˈleɪaʊt/",
+      "vi": "bố cục",
+      "ghiChu": ""
+    },
+    {
+      "en": "clean up",
+      "ipa": "/kliːn ʌp/",
+      "vi": "làm gọn",
+      "ghiChu": ""
+    },
+    {
+      "en": "box",
+      "ipa": "/bɒks/",
+      "vi": "hộp",
+      "ghiChu": ""
+    },
+    {
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "vi": "may mắn",
+      "ghiChu": ""
+    },
+    {
+      "en": "true",
+      "ipa": "/truː/",
+      "vi": "đúng",
+      "ghiChu": ""
+    },
+    {
+      "en": "false",
+      "ipa": "/fɔːls/",
+      "vi": "sai",
+      "ghiChu": ""
+    }
+  ]
+}
