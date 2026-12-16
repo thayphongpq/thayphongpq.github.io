@@ -8,6 +8,7 @@
   var tin = ma.slice(0, 3) === "tin", lop = tin ? ma.slice(3, 5) : ma.slice(2, 4);
   var MON = tin ? "Tin học" : "Vật lí", MONTHUONG = tin ? "tin học" : "vật lí";
   document.querySelector(".ve").href = "../#/" + (tin ? "tin-hoc/" : "vat-ly/") + lop;
+  if (tin) document.querySelector(".ve").textContent = "← Trang Tin học";
   document.getElementById("day").href = ma + ".html";
   document.getElementById("word").href = "khbd/" + ma + ".docx";
   document.getElementById("word").setAttribute("download", "KHBD-song-ngu-" + ma + ".docx");
