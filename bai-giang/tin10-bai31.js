@@ -358,11 +358,11 @@ window.BAI_GIANG = {
         { bang: {
           dau: [{ vi: "k", en: "k" }, { vi: "m", en: "m" }, { vi: "n", en: "n" }, { vi: "NT", en: "NT" }, { vi: "Kết thúc", en: "End" }],
           hang: [
-            [{ vi: "2", en: "2" }, { vi: "100", en: "100" }, { vi: "100", en: "100" }, { vi: "[2]", en: "[2]" }, { vi: "", en: "" }],
-            [{ vi: "2", en: "2" }, { vi: "50", en: "50" }, { vi: "100", en: "100" }, { vi: "[2, 2]", en: "[2, 2]" }, { vi: "", en: "" }],
-            [{ vi: "5", en: "5" }, { vi: "25", en: "25" }, { vi: "100", en: "100" }, { vi: "[2, 2, 5]", en: "[2, 2, 5]" }, { vi: "", en: "" }],
-            [{ vi: "5", en: "5" }, { vi: "5", en: "5" }, { vi: "100", en: "100" }, { vi: "[2, 2, 5, 5]", en: "[2, 2, 5, 5]" }, { vi: "", en: "" }],
-            [{ vi: "", en: "" }, { vi: "", en: "" }, { vi: "", en: "" }, { vi: "", en: "" }, { vi: "Thông báo: 100 = 2 × 2 × 5 × 5", en: "Message: 100 = 2 × 2 × 5 × 5" }]
+            [{ vi: "2", en: "2" }, { vi: "100", en: "100" }, { vi: "100", en: "100" }, { vi: "[2]", en: "[2]" }, { vi: "–", en: "–" }],
+            [{ vi: "2", en: "2" }, { vi: "50", en: "50" }, { vi: "100", en: "100" }, { vi: "[2, 2]", en: "[2, 2]" }, { vi: "–", en: "–" }],
+            [{ vi: "5", en: "5" }, { vi: "25", en: "25" }, { vi: "100", en: "100" }, { vi: "[2, 2, 5]", en: "[2, 2, 5]" }, { vi: "–", en: "–" }],
+            [{ vi: "5", en: "5" }, { vi: "5", en: "5" }, { vi: "100", en: "100" }, { vi: "[2, 2, 5, 5]", en: "[2, 2, 5, 5]" }, { vi: "–", en: "–" }],
+            [{ vi: "–", en: "–" }, { vi: "–", en: "–" }, { vi: "–", en: "–" }, { vi: "–", en: "–" }, { vi: "Thông báo: 100 = 2 × 2 × 5 × 5", en: "Message: 100 = 2 × 2 × 5 × 5" }]
           ]
         } }
       ],
@@ -933,3 +933,729 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "define the problem",
+              "/dɪˈfaɪn ðə ˈprɒbləm/",
+              "xác định bài toán"
+            ],
+            [
+              "algorithm",
+              "/ˈælɡərɪðəm/",
+              "thuật toán"
+            ],
+            [
+              "flowchart",
+              "/ˈfləʊtʃɑːt/",
+              "sơ đồ khối"
+            ],
+            [
+              "prime number",
+              "/praɪm ˈnʌmbə(r)/",
+              "số nguyên tố"
+            ],
+            [
+              "prime factor",
+              "/praɪm ˈfæktə(r)/",
+              "thừa số nguyên tố"
+            ],
+            [
+              "quadratic equation",
+              "/kwɒˈdrætɪk ɪˈkweɪʒn/",
+              "phương trình bậc hai"
+            ],
+            [
+              "root",
+              "/ruːt/",
+              "nghiệm"
+            ],
+            [
+              "test case",
+              "/test keɪs/",
+              "bộ dữ liệu kiểm thử"
+            ],
+            [
+              "leap year",
+              "/liːp jɪə(r)/",
+              "năm nhuận"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "define the problem",
+        "/dɪˈfaɪn ðə ˈprɒbləm/",
+        "xác định bài toán"
+      ],
+      [
+        "algorithm",
+        "/ˈælɡərɪðəm/",
+        "thuật toán"
+      ],
+      [
+        "flowchart",
+        "/ˈfləʊtʃɑːt/",
+        "sơ đồ khối"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: define the problem.",
+        "Các em nghe và nhắc lại: define the problem."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết thực hành (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE hoặc Thonny), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE or Thonny), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 31 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 31 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, mô tả các bước viết chương trình bằng tiếng Anh, ô “Try it” và Worksheet 31. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “The input is …; the output is …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, describing the steps of writing a program in English, the “Try it” cells and Worksheet 31. Beginner classes: Level 1 – only the word list and the frame “The input is …; the output is …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "define the problem",
+          "am": "/dɪˈfaɪn ðə ˈprɒbləm/",
+          "nghia": "xác định bài toán",
+          "cau": "First, we define the problem: input and output."
+        },
+        {
+          "tu": "algorithm",
+          "am": "/ˈælɡərɪðəm/",
+          "nghia": "thuật toán",
+          "cau": "We describe the algorithm with a flowchart."
+        },
+        {
+          "tu": "flowchart",
+          "am": "/ˈfləʊtʃɑːt/",
+          "nghia": "sơ đồ khối",
+          "cau": "The flowchart shows each step of the algorithm."
+        },
+        {
+          "tu": "prime number",
+          "am": "/praɪm ˈnʌmbə(r)/",
+          "nghia": "số nguyên tố",
+          "cau": "7 is a prime number."
+        },
+        {
+          "tu": "prime factor",
+          "am": "/praɪm ˈfæktə(r)/",
+          "nghia": "thừa số nguyên tố",
+          "cau": "The prime factors of 12 are 2, 2 and 3."
+        },
+        {
+          "tu": "quadratic equation",
+          "am": "/kwɒˈdrætɪk ɪˈkweɪʒn/",
+          "nghia": "phương trình bậc hai",
+          "cau": "giaipt.py solves a quadratic equation."
+        },
+        {
+          "tu": "root",
+          "am": "/ruːt/",
+          "nghia": "nghiệm",
+          "cau": "The equation has two roots."
+        },
+        {
+          "tu": "test case",
+          "am": "/test keɪs/",
+          "nghia": "bộ dữ liệu kiểm thử",
+          "cau": "We test the program with n = 7 and n = 8."
+        },
+        {
+          "tu": "leap year",
+          "am": "/liːp jɪə(r)/",
+          "nghia": "năm nhuận",
+          "cau": "2000 is a leap year, but 1900 is not."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả bài toán",
+              "en": "Describing a problem"
+            },
+            "mau": [
+              "The input is a natural number n.",
+              "The output is the list of prime factors of n."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả các bước",
+              "en": "Describing steps"
+            },
+            "mau": [
+              "First, we define the problem. Then we describe the algorithm.",
+              "Next, we write the program and test it."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả hàm",
+              "en": "Describing a function"
+            },
+            "mau": [
+              "prime(n) returns True if n is a prime number.",
+              "TSNT(n) returns the prime factors of n."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Báo cáo kiểm thử",
+              "en": "Reporting tests"
+            },
+            "mau": [
+              "With n = 8, the program prints 2, 2, 2.",
+              "When a = 0, the program solves a linear equation."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi xác định đầu vào, đầu ra, mô tả các bước viết chương trình và báo cáo kết quả kiểm thử.",
+          "en": "Students use English when they define inputs and outputs, describe the steps of writing a program and report test results."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Các bước viết chương trình đơn giản; phân tích thừa số nguyên tố; giải phương trình bậc hai; kiểm thử và gỡ lỗi; số năm nhuận; ƯCLN theo Euclid.",
+          "en": "Steps to write a simple program; prime factors; solving quadratic equations; testing and debugging; leap years; GCD with Euclid's algorithm."
+        },
+        "communication": {
+          "vi": "Mô tả bài toán, mô tả các bước, mô tả hàm, báo cáo kiểm thử.",
+          "en": "Describe problems, describe steps, describe functions, report tests."
+        },
+        "cognition": {
+          "vi": "Chia bài toán thành hàm; thiết kế bộ kiểm thử.",
+          "en": "Break problems into functions; design test cases."
+        },
+        "culture": {
+          "vi": "Làm việc nhóm; dùng AI hỗ trợ kiểm thử rồi tự kiểm tra.",
+          "en": "Teamwork; use AI to help with testing and check by yourself."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "To write a simple program: define the problem, describe the algorithm, write the program, then test and debug it.",
+          "Define the problem by naming the input and the output.",
+          "Use functions for each part, e.g. prime(n) and TSNT(n), and a main program that calls them.",
+          "Test with different data (n = 7, n = 8; a = 0 or a ≠ 0) to check every branch.",
+          "Use breakpoints and trace tables to follow the program step by step."
+        ],
+        "viDu": {
+          "de": "Write a program that solves ax² + bx + c = 0.",
+          "buoc": [
+            "Step 1 – Define: input a, b, c; output the roots or a message.",
+            "Step 2 – If a = 0, solve bx + c = 0; else compute delta = b² − 4ac.",
+            "Step 3 – delta < 0: no root; delta = 0: one root; delta > 0: two roots. Test each case."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "What is the first step to write a program?",
+            "chon": [
+              "Write the code",
+              "Define the problem",
+              "Test the program",
+              "Draw a picture"
+            ],
+            "dung": 1,
+            "dap": "B. Define the problem."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "flowchart",
+                "sơ đồ khối"
+              ],
+              [
+                "prime factor",
+                "thừa số nguyên tố"
+              ],
+              [
+                "root",
+                "nghiệm"
+              ],
+              [
+                "leap year",
+                "năm nhuận"
+              ]
+            ],
+            "dap": "1 – sơ đồ khối; 2 – thừa số nguyên tố; 3 – nghiệm; 4 – năm nhuận."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "We should test every branch of a program.",
+                "dung": true
+              },
+              {
+                "en": "1900 is a leap year.",
+                "dung": false
+              },
+              {
+                "en": "The prime factors of 8 are 2, 2 and 2.",
+                "dung": true
+              },
+              {
+                "en": "If a = 0, ax² + bx + c = 0 is still a quadratic equation.",
+                "dung": false
+              }
+            ],
+            "dap": "T – F – T – F."
+          },
+          {
+            "loai": "dien",
+            "de": "For ax² + bx + c = 0, delta = b² − ______.",
+            "dap": "4ac."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "List the four steps to write a simple program. Write in English.",
+            "dap": "Example: First, define the problem. Second, describe the algorithm. Third, write the program. Finally, test and debug it."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 31 (Thực hành viết chương trình đơn giản)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Thực hiện đúng các bước viết chương trình.",
+            "en": "Follows the steps to write a program."
+          },
+          {
+            "vi": "Viết được chương trình có hàm cho hai nhiệm vụ.",
+            "en": "Writes programs with functions for the two tasks."
+          },
+          {
+            "vi": "Lập bộ kiểm thử phủ mọi nhánh; gỡ được lỗi.",
+            "en": "Makes test cases for every branch; debugs."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: define the problem, algorithm, flowchart, test case, root.",
+            "en": "Uses the key words correctly: define the problem, algorithm, flowchart, test case, root."
+          },
+          {
+            "vi": "Mô tả các bước bằng First … Then … Next … Finally …",
+            "en": "Describes steps with First … Then … Next … Finally …"
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Nêu đầu vào, đầu ra của bài toán giải phương trình bậc hai bằng tiếng Anh.",
+            "en": "Give the input and output of the quadratic-equation problem in English."
+          },
+          {
+            "vi": "Viết một bộ kiểm thử cho trường hợp a = 0.",
+            "en": "Write one test case for a = 0."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, ôn tập, các bước viết chương trình",
+          "en": "Warm-up: objectives, key words, crossword, review, steps to write a program"
+        },
+        "slide": [
+          1,
+          7
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; ôn số nguyên tố, phương trình bậc hai; biết các bước viết chương trình.",
+          "en": "Know the objectives; meet the key words; review primes and quadratic equations; know the steps to write a program."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; ôn tập; các bước; hai nhiệm vụ.",
+          "en": "Objectives; the 9-word list; the crossword; review; the steps; the two tasks."
+        },
+        "sanPham": {
+          "vi": "HS nêu được bốn bước.",
+          "en": "Ss name the four steps."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), ôn tập (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the review (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS theo dõi các bước (slide 6), hai nhiệm vụ (slide 7).",
+            "en": "Ss follow the steps (slide 6) and the two tasks (slide 7).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nhắc lại các bước.",
+            "en": "Ss repeat the steps.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt bốn bước.",
+            "en": "T sums up the four steps.",
+            "noi": [
+              [
+                "First, define the problem. Then describe the algorithm.",
+                "Trước hết, xác định bài toán. Sau đó mô tả thuật toán."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Nhiệm vụ 1: phân tích thừa số nguyên tố",
+          "en": "Task 1: prime factors"
+        },
+        "slide": [
+          8,
+          22
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Viết chương trình có hàm prime(n), TSNT(n); kiểm thử, gỡ lỗi.",
+          "en": "Write a program with prime(n) and TSNT(n); test and debug it."
+        },
+        "noiDung": {
+          "vi": "Xác định bài toán; sơ đồ khối; chương trình chính; hàm prime, TSNT; chương trình hoàn chỉnh; thử trên web; điểm dừng; kiểm thử n = 7, n = 8; câu hỏi nhanh 1.",
+          "en": "Define the problem; flowchart; main program; prime and TSNT; the complete program; try it; breakpoints; testing n = 7 and n = 8; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Chương trình nhiệm vụ 1 chạy đúng.",
+          "en": "A working Task 1 program."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV hướng dẫn từng bước (slide 8–14).",
+            "en": "T guides each step (slides 8–14).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 15), đặt điểm dừng (slide 17), kiểm thử (slide 18–21).",
+            "en": "Ss run the cell (slide 15), set breakpoints (slide 17) and test (slides 18–21).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS báo cáo: “With n = 8, the program prints …”; câu hỏi nhanh 1 (slide 22).",
+            "en": "Ss report: “With n = 8, the program prints …”; Quick check 1 (slide 22).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt cách chia chương trình thành hàm.",
+            "en": "T sums up how to split a program into functions.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Nhiệm vụ 2: giải phương trình bậc hai",
+          "en": "Task 2: solving a quadratic equation"
+        },
+        "slide": [
+          23,
+          31
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết giaipt.py; kiểm thử mọi nhánh.",
+          "en": "Write giaipt.py; test every branch."
+        },
+        "noiDung": {
+          "vi": "Xác định bài toán; thuật toán; thiết kế hàm; mã giaipt.py; cấu trúc if … elif … else; kiểm thử, gỡ lỗi; thử trên web; câu hỏi nhanh 2.",
+          "en": "Define the problem; the algorithm; designing functions; the code of giaipt.py; if … elif … else; testing and debugging; try it; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "giaipt.py chạy đúng với mọi bộ kiểm thử.",
+          "en": "giaipt.py passes all test cases."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV hướng dẫn (slide 23–28).",
+            "en": "T guides (slides 23–28).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy ô web với nhiều bộ dữ liệu (slide 30).",
+            "en": "Ss write and run the cell with many test cases (slide 30).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS báo cáo kết quả kiểm thử; câu hỏi nhanh 2 (slide 31).",
+            "en": "Ss report test results; Quick check 2 (slide 31).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: kiểm thử phải đi qua mọi nhánh.",
+            "en": "T concludes: test every branch.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          32,
+          43
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Kiểm tra dữ liệu vào; bảng cửu chương; năm nhuận; ƯCLN Euclid; dùng AI có trách nhiệm.",
+          "en": "Check input data; multiplication tables; leap years; Euclid's GCD; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–2 và làm mẫu; chạy đáp án; vận dụng 1–2; thử ngay; AI hỗ trợ kiểm thử, gỡ lỗi.",
+          "en": "Exercises 1–2 with demos; running answers; Applications 1–2; try it now; AI for testing and debugging."
+        },
+        "sanPham": {
+          "vi": "Lời giải và chương trình vận dụng.",
+          "en": "Solutions and application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 32, 34), vận dụng (slide 37–39, 41).",
+            "en": "T sets the exercises (slides 32, 34) and applications (slides 37–39, 41).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, chạy kiểm tra (slide 36, 42).",
+            "en": "Ss solve and run checks (slides 36, 42).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày, so với làm mẫu (slide 33, 35, 40).",
+            "en": "Ss present and compare with the demos (slides 33, 35, 40).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc hỏi AI gợi ý, tự kiểm tra lại (slide 43).",
+            "en": "T concludes; ask AI for hints and check by yourself (slide 43).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          44,
+          48
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 31; chuẩn bị Bài 32.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 31; preparing Lesson 32."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 44–46), chiếu tổng kết (slide 47).",
+            "en": "T runs the games (slides 44–46) and shows the summary (slide 47).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 31, dặn chuẩn bị Bài 32 (slide 48).",
+            "en": "T comments, sets Worksheet 31 and asks Ss to prepare Lesson 32 (slide 48).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

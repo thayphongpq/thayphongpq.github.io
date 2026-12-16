@@ -1163,3 +1163,794 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "data type",
+              "/ˈdeɪtə taɪp/",
+              "kiểu dữ liệu"
+            ],
+            [
+              "assignment",
+              "/əˈsaɪnmənt/",
+              "phép gán"
+            ],
+            [
+              "loop",
+              "/luːp/",
+              "vòng lặp"
+            ],
+            [
+              "list",
+              "/lɪst/",
+              "danh sách"
+            ],
+            [
+              "string",
+              "/strɪŋ/",
+              "xâu kí tự"
+            ],
+            [
+              "function",
+              "/ˈfʌŋkʃn/",
+              "hàm"
+            ],
+            [
+              "weight",
+              "/weɪt/",
+              "trọng lượng"
+            ],
+            [
+              "valid",
+              "/ˈvælɪd/",
+              "hợp lệ"
+            ],
+            [
+              "sort",
+              "/sɔːt/",
+              "sắp xếp"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "data type",
+        "/ˈdeɪtə taɪp/",
+        "kiểu dữ liệu"
+      ],
+      [
+        "assignment",
+        "/əˈsaɪnmənt/",
+        "phép gán"
+      ],
+      [
+        "loop",
+        "/luːp/",
+        "vòng lặp"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: data type.",
+        "Các em nghe và nhắc lại: data type."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "3 tiết (135 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE hoặc Thonny), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE or Thonny), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 32 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 32 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi; ôn lại Bài 16–31.",
+          "en": "Informatics 10 textbook, notebook; review Lessons 16–31."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, tóm tắt kiến thức Python bằng tiếng Anh, ô “Try it” và Worksheet 32. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “We use … to …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, summing up Python knowledge in English, the “Try it” cells and Worksheet 32. Beginner classes: Level 1 – only the word list and the frame “We use … to …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "data type",
+          "am": "/ˈdeɪtə taɪp/",
+          "nghia": "kiểu dữ liệu",
+          "cau": "int, float, str and bool are data types."
+        },
+        {
+          "tu": "assignment",
+          "am": "/əˈsaɪnmənt/",
+          "nghia": "phép gán",
+          "cau": "x = 5 is an assignment."
+        },
+        {
+          "tu": "loop",
+          "am": "/luːp/",
+          "nghia": "vòng lặp",
+          "cau": "We use a for loop to repeat commands."
+        },
+        {
+          "tu": "list",
+          "am": "/lɪst/",
+          "nghia": "danh sách",
+          "cau": "A list can store many values."
+        },
+        {
+          "tu": "string",
+          "am": "/strɪŋ/",
+          "nghia": "xâu kí tự",
+          "cau": "A full name is a string."
+        },
+        {
+          "tu": "function",
+          "am": "/ˈfʌŋkʃn/",
+          "nghia": "hàm",
+          "cau": "A function solves one part of the problem."
+        },
+        {
+          "tu": "weight",
+          "am": "/weɪt/",
+          "nghia": "trọng lượng",
+          "cau": "Your weight on the Moon is smaller than on Earth."
+        },
+        {
+          "tu": "valid",
+          "am": "/ˈvælɪd/",
+          "nghia": "hợp lệ",
+          "cau": "30/02/2024 is not a valid date."
+        },
+        {
+          "tu": "sort",
+          "am": "/sɔːt/",
+          "nghia": "sắp xếp",
+          "cau": "Sort the class list in alphabetical order."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Ôn tập kiến thức",
+              "en": "Reviewing knowledge"
+            },
+            "mau": [
+              "We use a for loop when we know the number of repeats.",
+              "We use split() to break a string into words."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả bài toán",
+              "en": "Describing a problem"
+            },
+            "mau": [
+              "The input is a full name; the output is the family, middle and given names.",
+              "The program checks whether a date is valid."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Liên môn",
+              "en": "Linking subjects"
+            },
+            "mau": [
+              "Weight equals mass times gravitational acceleration.",
+              "On the Moon, g is about 1.6 m/s²."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Báo cáo kiểm thử",
+              "en": "Reporting tests"
+            },
+            "mau": [
+              "With 29-02-2023, the program says the date is not valid.",
+              "The sorted list starts with An and ends with Yến."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi tóm tắt kiến thức Python, mô tả bài toán và báo cáo kết quả kiểm thử; bài 2 nối với Vật lí (trọng lượng, gia tốc trọng trường).",
+          "en": "Students use English when they sum up Python knowledge, describe problems and report test results; Task 2 links to Physics (weight and gravitational acceleration)."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Ôn kiểu dữ liệu, biến, vào ra, if, vòng lặp, danh sách, xâu, hàm; ba nhiệm vụ: tách họ tên, trọng lượng trên các hành tinh, kiểm tra ngày; sắp xếp chèn; vận dụng: số thứ tự ngày, sắp xếp theo tên tiếng Việt, phân tích thừa số nhanh hơn.",
+          "en": "Review of data types, variables, input/output, if, loops, lists, strings, functions; three tasks: splitting names, weight on other planets, checking dates; insertion sort; applications: day numbers, sorting Vietnamese names, faster factorisation."
+        },
+        "communication": {
+          "vi": "Ôn tập kiến thức, mô tả bài toán, liên môn, báo cáo kiểm thử.",
+          "en": "Review knowledge, describe problems, link subjects, report tests."
+        },
+        "cognition": {
+          "vi": "Tổng hợp kiến thức để giải bài toán lớn; chọn thuật toán nhanh hơn.",
+          "en": "Combine knowledge to solve bigger problems; choose faster algorithms."
+        },
+        "culture": {
+          "vi": "Liên môn Vật lí; tên tiếng Việt có dấu; dùng AI để hiểu thông báo lỗi.",
+          "en": "Physics link; Vietnamese names with tone marks; use AI to understand error messages."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Python basics: data types, variables, input and output, if, for and while loops, lists, strings and functions.",
+          "Task 1 splits a full name with split() and joins the middle names with join().",
+          "Task 2 computes weight with P = m × g for each planet (a Physics link).",
+          "Task 3 checks a date by testing the month, the day and leap years.",
+          "Combine functions and a main program; test every case before you finish."
+        ],
+        "viDu": {
+          "de": "Your mass is 50 kg. What is your weight on the Moon (g ≈ 1.6 m/s²)?",
+          "buoc": [
+            "Step 1 – Input: m = 50, g = 1.6.",
+            "Step 2 – Weight P = m × g = 50 × 1.6.",
+            "Step 3 – Output: P = 80 N (on Earth, about 490 N)."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which method breaks a string into a list of words?",
+            "chon": [
+              "join()",
+              "split()",
+              "append()",
+              "len()"
+            ],
+            "dung": 1,
+            "dap": "B. split()."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "data type",
+                "kiểu dữ liệu"
+              ],
+              [
+                "loop",
+                "vòng lặp"
+              ],
+              [
+                "valid",
+                "hợp lệ"
+              ],
+              [
+                "sort",
+                "sắp xếp"
+              ]
+            ],
+            "dap": "1 – kiểu dữ liệu; 2 – vòng lặp; 3 – hợp lệ; 4 – sắp xếp."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "'Nguyễn Văn An'.split()[-1] is 'An'.",
+                "dung": true
+              },
+              {
+                "en": "29-02-2023 is a valid date.",
+                "dung": false
+              },
+              {
+                "en": "Your mass changes when you go to the Moon.",
+                "dung": false
+              },
+              {
+                "en": "Checking divisors up to √n makes factorisation faster.",
+                "dung": true
+              }
+            ],
+            "dap": "T – F – F – T."
+          },
+          {
+            "loai": "dien",
+            "de": "Weight = mass × ______ acceleration.",
+            "dap": "gravitational."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Explain how the program checks that a date is valid. Write in English.",
+            "dap": "Example: It checks that the month is from 1 to 12, then checks that the day is not greater than the number of days in that month, using leap years for February."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 32 (Ôn tập lập trình Python)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Nhắc lại đúng kiến thức Python cơ bản.",
+            "en": "Recalls basic Python correctly."
+          },
+          {
+            "vi": "Hoàn thành ba nhiệm vụ và bài tập sắp xếp.",
+            "en": "Completes the three tasks and the sorting exercise."
+          },
+          {
+            "vi": "Kiểm thử đủ các trường hợp; chọn thuật toán hợp lí.",
+            "en": "Tests all cases; chooses suitable algorithms."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: data type, loop, list, string, function, valid, sort.",
+            "en": "Uses the key words correctly: data type, loop, list, string, function, valid, sort."
+          },
+          {
+            "vi": "Tóm tắt kiến thức bằng “We use … to …”.",
+            "en": "Sums up knowledge with “We use … to …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết hai câu “We use … to …” về hai lệnh Python.",
+            "en": "Write two “We use … to …” sentences about two Python commands."
+          },
+          {
+            "vi": "Đưa một ví dụ ngày không hợp lệ và giải thích bằng tiếng Anh.",
+            "en": "Give one invalid date and explain it in English."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ",
+          "en": "Warm-up: objectives, key words, crossword"
+        },
+        "slide": [
+          1,
+          4
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng.",
+          "en": "Know the objectives; meet the key words."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ.",
+          "en": "Objectives; the 9-word list; the crossword."
+        },
+        "sanPham": {
+          "vi": "HS giải ô chữ.",
+          "en": "Ss solve the crossword."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3).",
+            "en": "T introduces the objectives and models the words (slides 1–3).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội giải ô chữ (slide 4).",
+            "en": "Teams solve the crossword (slide 4).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội đọc từ khoá.",
+            "en": "Teams read the keyword.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV dẫn vào phần ôn tập.",
+            "en": "T leads into the review.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Ôn tập kiến thức Python",
+          "en": "Reviewing Python knowledge"
+        },
+        "slide": [
+          5,
+          13
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Hệ thống kiến thức Python lớp 10.",
+          "en": "Sum up Grade 10 Python."
+        },
+        "noiDung": {
+          "vi": "Kiểu dữ liệu; biến, phép gán; vào ra; if; vòng lặp; danh sách; xâu; hàm; câu hỏi nhanh.",
+          "en": "Data types; variables and assignment; input and output; if; loops; lists; strings; functions; quick check."
+        },
+        "sanPham": {
+          "vi": "Sơ đồ tư duy kiến thức Python.",
+          "en": "A mind map of Python knowledge."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu từng mục ôn tập (slide 5–12), hỏi nhanh.",
+            "en": "T shows each review item (slides 5–12) and asks quick questions.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS trả lời, vẽ sơ đồ tư duy.",
+            "en": "Ss answer and draw a mind map.",
+            "noi": [
+              [
+                "We use … to …",
+                "Ta dùng … để …"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh (slide 13).",
+            "en": "Ss do the quick check (slide 13).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt kiến thức trọng tâm.",
+            "en": "T sums up the key points.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành ba nhiệm vụ: họ tên, trọng lượng, ngày tháng",
+          "en": "Practice: three tasks – names, weight, dates"
+        },
+        "slide": [
+          14,
+          36
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Giải ba bài toán theo các bước; liên môn Vật lí.",
+          "en": "Solve three problems step by step; link to Physics."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1 tách họ, đệm, tên; nhiệm vụ 2 trọng lượng trên các hành tinh (P = m.g); nhiệm vụ 3 kiểm tra ngày hợp lệ; thử trên web; câu hỏi nhanh.",
+          "en": "Task 1 splitting names; Task 2 weight on other planets (P = m·g); Task 3 checking valid dates; try it; quick check."
+        },
+        "sanPham": {
+          "vi": "Ba chương trình chạy đúng.",
+          "en": "Three working programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV hướng dẫn từng nhiệm vụ (slide 14–17, 20–26, 29–33).",
+            "en": "T guides each task (slides 14–17, 20–26, 29–33).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 19, 28, 35).",
+            "en": "Ss run the cells (slides 19, 28, 35).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS báo cáo kiểm thử; câu hỏi nhanh (slide 36).",
+            "en": "Ss report their tests and do the quick check (slide 36).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc nối với Vật lí: khối lượng không đổi, trọng lượng thay đổi.",
+            "en": "T concludes; Physics link: mass stays the same, weight changes.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Bài tập: sắp xếp danh sách lớp",
+          "en": "Exercise: sorting the class list"
+        },
+        "slide": [
+          37,
+          40
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết hàm sắp xếp chèn.",
+          "en": "Write an insertion sort function."
+        },
+        "noiDung": {
+          "vi": "Đề bài; hàm Sapxep(A); làm mẫu; chạy trên web.",
+          "en": "The task; the function Sapxep(A); demo; run on the web."
+        },
+        "sanPham": {
+          "vi": "Danh sách lớp đã sắp xếp.",
+          "en": "A sorted class list."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài (slide 37–38).",
+            "en": "T sets the exercise (slides 37–38).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết, chạy (slide 40).",
+            "en": "Ss write and run (slide 40).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS so với làm mẫu (slide 39).",
+            "en": "Ss compare with the demo (slide 39).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt cách sắp xếp chèn.",
+            "en": "T sums up insertion sort.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Vận dụng: số thứ tự ngày, sắp xếp tên tiếng Việt, phân tích thừa số nhanh hơn",
+          "en": "Application: day numbers, sorting Vietnamese names, faster factorisation"
+        },
+        "slide": [
+          41,
+          62
+        ],
+        "tiet": 3,
+        "mucTieu": {
+          "vi": "Giải bài toán thực tế bằng nhiều hàm; dùng AI để hiểu thông báo lỗi.",
+          "en": "Solve real problems with many functions; use AI to understand error messages."
+        },
+        "noiDung": {
+          "vi": "Vận dụng 1: số thứ tự ngày như bảng tính; vận dụng 2: sắp xếp theo tên tiếng Việt; vận dụng 3: phân tích thừa số dùng căn bậc hai; dùng AI hiểu thông báo lỗi.",
+          "en": "Application 1: day numbers like spreadsheets; Application 2: sorting by Vietnamese given names; Application 3: factorisation with square roots; AI for error messages."
+        },
+        "sanPham": {
+          "vi": "Chương trình vận dụng chạy đúng.",
+          "en": "Working application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chia nhóm, mỗi nhóm một vận dụng (slide 41–60).",
+            "en": "T groups Ss; each group takes one application (slides 41–60).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm làm, chạy ô web (slide 50, 57, 61).",
+            "en": "Groups work and run the cells (slides 50, 57, 61).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm trình bày, so với làm mẫu (slide 49, 56).",
+            "en": "Groups present and compare with the demos (slides 49, 56).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc dùng AI để hiểu lỗi, không chép lời giải (slide 62).",
+            "en": "T concludes; use AI to understand errors, not to copy solutions (slide 62).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          63,
+          67
+        ],
+        "tiet": 3,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 32; chuẩn bị Bài 33.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 32; preparing Lesson 33."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 63–65), chiếu tổng kết (slide 66).",
+            "en": "T runs the games (slides 63–65) and shows the summary (slide 66).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 32, dặn chuẩn bị Bài 33 (slide 67).",
+            "en": "T comments, sets Worksheet 32 and asks Ss to prepare Lesson 33 (slide 67).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);
