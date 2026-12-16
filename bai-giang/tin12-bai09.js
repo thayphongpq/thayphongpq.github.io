@@ -450,3 +450,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["How can we show the six majors more clearly?", "Làm sao trình bày sáu ngành rõ hơn?", "Use a list, one major per line (dùng danh sách)."]]}, "7": {"g": [["ol makes a numbered list; ul makes a list with bullets.", "ol tạo danh sách đánh số; ul tạo danh sách gạch đầu dòng."]], "t": [["list item", "/lɪst ˈaɪtəm/", "mục danh sách"], ["bullet", "/ˈbʊlɪt/", "dấu đầu dòng"]], "q": [["Which list would you use for the steps of a recipe?", "Danh sách nào dùng cho các bước nấu ăn?", "An ordered list, ol (danh sách có thứ tự)."]]}, "8": {"g": [["A nested list is a list inside a list item.", "Danh sách lồng là danh sách nằm trong một mục."]], "t": [["description list", "/dɪˈskrɪpʃn lɪst/", "danh sách mô tả"], ["term", "/tɜːm/", "thuật ngữ"]]}, "9": {"m": "Cho HS thử đổi ol thành ul và xem kết quả thay đổi."}, "10": {"g": [["A table has rows, tr, and cells, td or th.", "Bảng gồm các hàng tr và ô td hoặc th."]], "t": [["row", "/rəʊ/", "hàng"], ["cell", "/sel/", "ô"], ["header cell", "/ˈhedə sel/", "ô tiêu đề"]], "q": [["What is the difference between th and td?", "th và td khác nhau thế nào?", "th is a header cell, bold and centred; td is a normal cell."]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["rowspan merges cells down; colspan merges cells across.", "rowspan gộp ô theo chiều dọc; colspan gộp theo chiều ngang."]], "t": [["merge", "/mɜːdʒ/", "gộp"], ["column", "/ˈkɒləm/", "cột"]], "m": "Vẽ lưới ô trên bảng, tô các ô cần gộp rồi đếm để HS thấy cách tính."}, "13": {"q": [["Why does a row look too long after you add colspan?", "Vì sao một hàng bị thừa ô sau khi thêm colspan?", "You did not remove the cells that were merged (chưa xoá các ô đã bị gộp)."]]}, "14": {"l": [["Write the club list page and check it in the browser.", "Viết trang danh sách câu lạc bộ và kiểm tra trên trình duyệt."]]}, "15": {"l": [["Count the rows and columns before you start typing.", "Đếm số hàng, số cột trước khi gõ."]], "m": "Cho HS vẽ phác bảng trên giấy trước, đánh dấu ô gộp, rồi mới gõ mã."}, "16": {"m": "Cho HS đổi máy với bạn để tìm lỗi giúp nhau, nói lỗi bằng tiếng Anh."}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["Which tags make a table row and a cell?", "Thẻ nào tạo hàng và ô của bảng?", "tr for a row; td or th for a cell."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

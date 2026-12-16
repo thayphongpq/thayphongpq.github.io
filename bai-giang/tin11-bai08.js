@@ -454,3 +454,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["How do you find an email from last month quickly?", "Làm sao tìm nhanh email tháng trước?", "Use the search box or labels (dùng ô tìm kiếm hoặc nhãn)."]]}, "7": {"g": [["Gmail marks important emails with a yellow marker.", "Gmail đánh dấu email quan trọng bằng dấu vàng."]], "t": [["inbox", "/ˈɪnbɒks/", "hộp thư đến"], ["importance marker", "/ɪmˈpɔːtns ˈmɑːkə/", "dấu quan trọng"]]}, "8": {"g": [["An email can have several labels, but a file can be in only one folder.", "Một email có thể có nhiều nhãn, còn một tệp chỉ nằm trong một thư mục."]], "t": [["label", "/ˈleɪbl/", "nhãn"], ["folder", "/ˈfəʊldə/", "thư mục"]]}, "9": {"l": [["Create a label called School and add it to two emails.", "Tạo nhãn School và gắn cho hai email."]], "m": "HS chưa có Gmail thì làm theo GV trên máy chiếu; nhắc đăng xuất khi dùng máy chung."}, "10": {"q": [["If you search the label School, which emails appear?", "Nếu tìm nhãn School, email nào hiện ra?", "All emails that have the School label."]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["A Facebook Page is for a group, a club or a business, not for one person.", "Trang Facebook dành cho nhóm, câu lạc bộ, doanh nghiệp, không phải cá nhân."]], "t": [["page", "/peɪdʒ/", "trang"], ["profile", "/ˈprəʊfaɪl/", "trang cá nhân"]], "m": "Nhắc quy định Facebook yêu cầu đủ 13 tuổi; chỉ trình chiếu nếu HS chưa có tài khoản."}, "13": {"m": "Không bắt buộc HS tạo trang thật; có thể làm theo nhóm với tài khoản của GV hoặc chỉ mô tả các bước."}, "14": {"g": [["Before you post, choose who can see it: Public, Friends or Only me.", "Trước khi đăng, chọn ai được xem: Công khai, Bạn bè hay Chỉ mình tôi."]], "t": [["audience", "/ˈɔːdiəns/", "người xem"], ["public", "/ˈpʌblɪk/", "công khai"]], "q": [["Who should see a photo of your home address?", "Ai nên xem ảnh có địa chỉ nhà em?", "Nobody in public; keep it private (không công khai)."]]}, "15": {"t": [["tag", "/tæɡ/", "gắn thẻ"]], "m": "Hướng dẫn HS bật duyệt thẻ trước khi hiện trên trang cá nhân."}, "16": {"g": [["AI filters spam and phishing emails, but some still get through.", "AI lọc thư rác và thư lừa đảo, nhưng vẫn có thư lọt qua."]], "t": [["phishing", "/ˈfɪʃɪŋ/", "lừa đảo giả mạo"]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What is the difference between a label and a folder?", "Nhãn và thư mục khác nhau thế nào?", "An email can have many labels but be in only one folder."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

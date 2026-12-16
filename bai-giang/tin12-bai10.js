@@ -456,3 +456,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["What can you do on a web page that you cannot do in a book?", "Trên trang web em làm được gì mà sách không làm được?", "Click links to jump to other pages, watch videos (bấm liên kết, xem video)."]]}, "7": {"g": [["Hypertext contains links to other pages, pictures and videos.", "Siêu văn bản chứa liên kết đến trang khác, hình ảnh, video."]], "t": [["hypertext", "/ˈhaɪpətekst/", "siêu văn bản"], ["URL", "/ˌjuː ɑːr ˈel/", "địa chỉ URL"]]}, "8": {"g": [["An absolute path is the full address; a relative path starts from the current page.", "Đường dẫn tuyệt đối là địa chỉ đầy đủ; tương đối tính từ trang hiện tại."]], "t": [["absolute path", "/ˈæbsəluːt pɑːθ/", "đường dẫn tuyệt đối"], ["relative path", "/ˈrelətɪv pɑːθ/", "đường dẫn tương đối"]], "q": [["What does ../ mean in a path?", "../ trong đường dẫn nghĩa là gì?", "Go up one folder (lên thư mục cha)."]], "m": "Vẽ cây thư mục website lên bảng để HS lần đường dẫn bằng tay."}, "9": {"m": "Cho HS dự đoán đường dẫn trước rồi chạy chương trình kiểm tra."}, "10": {"g": [["The a tag makes a link; href tells where to go.", "Thẻ a tạo liên kết; href cho biết đi đến đâu."], ["target equals _blank opens the link in a new tab.", "target=\"_blank\" mở liên kết ở thẻ mới."]], "t": [["hyperlink", "/ˈhaɪpəlɪŋk/", "siêu liên kết"], ["anchor", "/ˈæŋkə/", "neo (thẻ a)"]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"q": [["How do you link to a part of the same page?", "Làm sao liên kết đến một phần trong cùng trang?", "Give the target an id and use href=\"#id\"."]], "t": [["id", "/ˌaɪ ˈdiː/", "định danh"]]}, "13": {"m": "Cho HS gõ cả đường dẫn sai (thiếu https://) để thấy chương trình nhận ra lỗi."}, "14": {"l": [["Make the folder website_clb and save all files inside it.", "Tạo thư mục website_clb và lưu mọi tệp trong đó."]], "m": "Nhắc HS đặt tên tệp không dấu, không khoảng trắng để liên kết không lỗi."}, "15": {"l": [["Click each link in the table of contents to test it.", "Bấm từng liên kết trong mục lục để kiểm tra."]]}, "16": {"q": [["Why does href=\"www.google.com\" not open Google?", "Vì sao href=\"www.google.com\" không mở Google?", "Without https:// it is treated as a relative path (bị hiểu là đường dẫn tương đối)."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What is the difference between absolute and relative paths?", "Đường dẫn tuyệt đối và tương đối khác nhau thế nào?", "Absolute is the full address; relative starts from the current page."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();
