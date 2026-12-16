@@ -461,3 +461,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Which layout is easier to read? Why?", "Cách trình bày nào dễ đọc hơn? Vì sao?", "Layout 2, because it has headings and paragraphs (có tiêu đề, đoạn văn)."]]}, "7": {"g": [["Attributes are written inside the opening tag, as name equals value.", "Thuộc tính viết trong thẻ mở, dạng tên = giá trị."]], "t": [["attribute", "/ˈætrɪbjuːt/", "thuộc tính"], ["value", "/ˈvæljuː/", "giá trị"]]}, "8": {"g": [["h1 is the biggest heading and h6 is the smallest.", "h1 là tiêu đề lớn nhất, h6 nhỏ nhất."], ["The p tag makes a paragraph; br makes a new line.", "Thẻ p tạo đoạn văn; br xuống dòng."]], "t": [["heading", "/ˈhedɪŋ/", "tiêu đề"], ["paragraph", "/ˈpærəɡrɑːf/", "đoạn văn"]]}, "9": {"q": [["Which tag do you use to write H2O correctly?", "Dùng thẻ nào để viết đúng H₂O?", "sub (chỉ số dưới)."]], "t": [["bold", "/bəʊld/", "in đậm"], ["italic", "/ɪˈtælɪk/", "in nghiêng"], ["subscript", "/ˈsʌbskrɪpt/", "chỉ số dưới"], ["superscript", "/ˈsuːpəskrɪpt/", "chỉ số trên"]]}, "10": {"m": "Cho HS nhập công thức Vật lí, Hoá học đang học (v^2, H_2SO_4) để thấy liên môn."}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["The style attribute changes colour, size and font of text.", "Thuộc tính style đổi màu, cỡ và phông chữ."]], "t": [["font size", "/fɒnt saɪz/", "cỡ chữ"], ["font family", "/fɒnt ˈfæməli/", "phông chữ"]], "q": [["What is wrong with style=\"color red\"?", "style=\"color red\" sai ở đâu?", "Missing the colon: color: red (thiếu dấu hai chấm)."]]}, "13": {"m": "Cho HS cố ý quên dấu ; hoặc : để thấy chương trình chỉ lỗi."}, "14": {"l": [["Look at the figure and plan which tag you need for each line.", "Nhìn hình và lên kế hoạch thẻ cần dùng cho từng dòng."]]}, "15": {"l": [["Type the code, save it and open it in your browser.", "Gõ mã, lưu và mở bằng trình duyệt."]], "m": "HS xong sớm đổi màu, cỡ chữ theo ý thích và chụp màn hình nộp."}, "16": {"q": [["Why is the text still on one line although you pressed Enter in the code?", "Vì sao chữ vẫn một dòng dù đã Enter trong mã?", "The browser ignores new lines; use br or p (trình duyệt bỏ qua xuống dòng)."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["Where do you write attributes in HTML?", "Thuộc tính viết ở đâu trong HTML?", "Inside the opening tag."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

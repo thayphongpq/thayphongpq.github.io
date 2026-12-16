@@ -463,3 +463,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Do you agree that all information can be found on the Internet?", "Em có đồng ý mọi thông tin đều tìm được trên Internet?", "Not all: some is private, wrong or not online (không phải tất cả)."]], "m": "Để HS tranh luận nhanh, rồi nhắc phải kiểm tra độ tin cậy nguồn tin."}, "7": {"g": [["Type a few key words, not a long sentence.", "Gõ vài từ khoá, không gõ cả câu dài."]], "t": [["search engine", "/sɜːtʃ ˈendʒɪn/", "máy tìm kiếm"], ["keyword", "/ˈkiːwɜːd/", "từ khoá"]], "l": [["Search for your school's address.", "Tìm địa chỉ trường mình."]]}, "8": {"q": [["Which is a better keyword: 'please tell me the weather' or 'weather Phu Quoc today'?", "Từ khoá nào tốt hơn?", "weather Phu Quoc today"]], "m": "Cho HS thi tìm cùng một thông tin, ai dùng ít từ khoá mà ra đúng nhất."}, "9": {"l": [["Click the microphone and say your question in English.", "Bấm biểu tượng micro và nói câu hỏi bằng tiếng Anh."]], "t": [["voice search", "/vɔɪs sɜːtʃ/", "tìm kiếm bằng giọng nói"]], "m": "Đây là cơ hội luyện phát âm: nếu máy hiểu sai, HS nói lại rõ hơn."}, "10": {"t": [["quotation marks", "/kwəʊˈteɪʃn mɑːks/", "dấu ngoặc kép"]], "q": [["What do quotation marks do in a search?", "Dấu ngoặc kép có tác dụng gì khi tìm kiếm?", "Find the exact phrase (tìm đúng cụm từ)."]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["Add filetype:pdf to find only PDF files.", "Thêm filetype:pdf để chỉ tìm tệp PDF."]], "t": [["file type", "/faɪl taɪp/", "kiểu tệp"], ["criteria", "/kraɪˈtɪəriə/", "tiêu chí"]]}, "13": {"t": [["narrow down", "/ˈnærəʊ daʊn/", "thu hẹp"]], "m": "Làm mẫu: tìm tên trường không có ngoặc kép và có ngoặc kép, so sánh số kết quả."}, "14": {"l": [["Try the same keywords on two search engines and compare.", "Thử cùng từ khoá trên hai máy tìm kiếm và so sánh."]]}, "15": {"q": [["What job do you dream of? What keywords will you use?", "Em mơ làm nghề gì? Em sẽ dùng từ khoá nào?", "Bất kì; ví dụ: software engineer skills Vietnam."]], "m": "Liên hệ hướng nghiệp; mời 2 HS chia sẻ kết quả bằng tiếng Anh."}, "16": {"g": [["An AI overview is quick, but it can be wrong. Open the sources to check.", "Tổng quan AI nhanh nhưng có thể sai. Mở nguồn để kiểm tra."]], "t": [["overview", "/ˈəʊvəvjuː/", "tổng quan"], ["source", "/sɔːs/", "nguồn"]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["How do you find only PDF files?", "Làm sao chỉ tìm tệp PDF?", "Add filetype:pdf to the keywords."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();
