@@ -450,3 +450,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Which introduction is more interesting, text only or text with photos and video?", "Bài giới thiệu nào hấp dẫn hơn, chỉ chữ hay có ảnh và video?", "With photos and video (có ảnh, video)."]]}, "7": {"g": [["JPG is good for photos; PNG is good for pictures with sharp edges or transparency.", "JPG hợp với ảnh chụp; PNG hợp với hình có nét sắc hoặc nền trong suốt."]], "t": [["format", "/ˈfɔːmæt/", "định dạng"], ["transparent", "/trænsˈpærənt/", "trong suốt"]]}, "8": {"g": [["The img tag needs src for the path and alt for a short description.", "Thẻ img cần src để chỉ đường dẫn và alt để mô tả ngắn."]], "q": [["Why should we always write alt?", "Vì sao luôn nên viết alt?", "It shows if the image cannot load and helps blind users (hiện khi ảnh lỗi, giúp người khiếm thị)."]], "t": [["source (src)", "/sɔːs/", "nguồn"], ["alternative text", "/ɔːlˈtɜːnətɪv tekst/", "văn bản thay thế"]]}, "9": {"q": [["If you set only the width, what happens to the height?", "Nếu chỉ đặt chiều rộng thì chiều cao thế nào?", "It changes by the same ratio (tự đổi theo tỉ lệ)."]], "t": [["ratio", "/ˈreɪʃiəʊ/", "tỉ lệ"]]}, "10": {"g": [["The controls attribute shows play and pause buttons.", "Thuộc tính controls hiện nút phát và dừng."]], "t": [["audio", "/ˈɔːdiəʊ/", "âm thanh"], ["controls", "/kənˈtrəʊlz/", "nút điều khiển"]], "m": "Nhắc HS chỉ dùng video, nhạc được phép sử dụng để tránh vi phạm bản quyền."}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["An iframe shows another web page inside your page, such as a YouTube video or a map.", "iframe hiện một trang web khác trong trang của em, như video YouTube hay bản đồ."]], "t": [["inline frame", "/ˈɪnlaɪn freɪm/", "khung nội tuyến"], ["embed", "/ɪmˈbed/", "nhúng"]]}, "13": {"m": "Cho HS nhập tên tệp .mp3, .mp4, .png và một link YouTube để thấy chương trình chọn thẻ."}, "14": {"l": [["Put each file in the right folder before you write the code.", "Đặt từng tệp vào đúng thư mục trước khi viết mã."]], "m": "Kiểm tra đường dẫn tương đối nếu ảnh không hiện; đây là lỗi hay gặp nhất."}, "15": {"l": [["Click each link and check that the page opens in the frame.", "Bấm từng liên kết, kiểm tra trang mở trong khung."]]}, "16": {"q": [["The image does not appear. What do you check first?", "Ảnh không hiện. Em kiểm tra gì trước?", "The src spelling and the path (cách viết src và đường dẫn)."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["Which tag adds a video to a page?", "Thẻ nào thêm video vào trang?", "video, with src and controls."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

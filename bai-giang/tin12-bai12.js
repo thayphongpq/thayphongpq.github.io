@@ -452,3 +452,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["How can customers send their orders on the page?", "Khách gửi đơn đặt hàng trên trang bằng cách nào?", "With a form (dùng biểu mẫu)."]]}, "7": {"g": [["A form collects information from users, like a sign-up page.", "Biểu mẫu thu thập thông tin từ người dùng, như trang đăng kí."]], "t": [["form", "/fɔːm/", "biểu mẫu"], ["submit", "/səbˈmɪt/", "gửi"]]}, "8": {"g": [["GET puts the data in the URL; POST sends it hidden in the request.", "GET đưa dữ liệu vào URL; POST gửi ẩn trong yêu cầu."]], "q": [["Which method should a login form use? Why?", "Biểu mẫu đăng nhập nên dùng phương thức nào? Vì sao?", "POST, so the password is not shown in the URL."]], "t": [["method", "/ˈmeθəd/", "phương thức"], ["action", "/ˈækʃn/", "trang xử lí"]]}, "9": {"m": "Cho HS nhập cùng dữ liệu với GET để thấy dữ liệu nối vào URL sau dấu ?."}, "10": {"g": [["A label tells the user what to type in each box.", "Nhãn cho người dùng biết cần nhập gì ở mỗi ô."]], "t": [["input", "/ˈɪnpʊt/", "ô nhập"], ["placeholder", "/ˈpleɪshəʊldə/", "chữ gợi ý"]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"g": [["Radio buttons let you choose one; checkboxes let you choose many.", "Nút radio cho chọn một; hộp kiểm cho chọn nhiều."]], "t": [["radio button", "/ˈreɪdiəʊ ˈbʌtn/", "nút chọn một"], ["checkbox", "/ˈtʃekbɒks/", "hộp kiểm"], ["drop-down list", "/ˈdrɒp daʊn lɪst/", "danh sách thả xuống"]], "q": [["Which element would you use to choose a class from 12A1 to 12A10?", "Dùng phần tử nào để chọn lớp từ 12A1 đến 12A10?", "select (danh sách thả xuống)."]]}, "13": {"m": "Cho HS cố tình đặt hai nút radio khác name để chương trình chỉ ra lỗi."}, "14": {"l": [["Choose the right element for each field in the table.", "Chọn phần tử phù hợp cho từng trường trong bảng."]]}, "15": {"l": [["Build the form and fill it in to test it.", "Tạo biểu mẫu và tự điền thử."]], "m": "Biểu mẫu chỉ để luyện; nhắc HS không điền thông tin cá nhân thật."}, "16": {"q": [["Why can you choose two genders at once?", "Vì sao chọn được hai giới tính cùng lúc?", "The radio buttons have different names (khác thuộc tính name)."]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["What is the difference between GET and POST?", "GET và POST khác nhau thế nào?", "GET adds data to the URL; POST sends it hidden."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

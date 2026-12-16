@@ -424,3 +424,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 17/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Is storing data on a computer just copying paper records?", "Lưu dữ liệu trên máy tính có phải chỉ chép lại sổ sách giấy?", "No, it must be organised to avoid errors (không, phải tổ chức để tránh lỗi)."]]}, "7": {"q": [["If each teacher keeps their own mark table, what problem can happen?", "Nếu mỗi GV giữ bảng điểm riêng, có thể xảy ra vấn đề gì?", "The same data is stored many times and may not match (lặp, không khớp)."]]}, "8": {"g": [["Redundancy means the same data is stored in many places.", "Dư thừa là cùng một dữ liệu được lưu ở nhiều nơi."], ["Inconsistency means the copies do not match.", "Không nhất quán là các bản không khớp nhau."]], "t": [["redundancy", "/rɪˈdʌndənsi/", "dư thừa"], ["inconsistency", "/ˌɪnkənˈsɪstənsi/", "không nhất quán"]]}, "9": {"q": [["After you change the mark in one place, why are the two tables different?", "Sau khi sửa điểm ở một nơi, vì sao hai bảng khác nhau?", "The other copy was not updated (bản còn lại không được cập nhật)."]]}, "10": {"g": [["Data should not depend on one program, so other programs can use it too.", "Dữ liệu không nên phụ thuộc vào một phần mềm, để phần mềm khác cũng dùng được."]], "t": [["independent", "/ˌɪndɪˈpendənt/", "độc lập"]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]], "m": "Với câu sai, mời HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"m": "Cho HS chọn định dạng khác để thấy chương trình đọc sai, rồi thảo luận vì sao cần dữ liệu độc lập."}, "13": {"g": [["A database stores data in tables with a fixed structure.", "Cơ sở dữ liệu lưu dữ liệu trong bảng có cấu trúc cố định."]], "t": [["database", "/ˈdeɪtəbeɪs/", "cơ sở dữ liệu"], ["structure", "/ˈstrʌktʃə/", "cấu trúc"]]}, "14": {"t": [["integrity", "/ɪnˈteɡrəti/", "tính toàn vẹn"], ["security", "/sɪˈkjʊərəti/", "tính bảo mật"]], "q": [["Why can't a mark be 12 in the database?", "Vì sao điểm 12 không được nhập vào CSDL?", "Marks must be from 0 to 10 – an integrity rule (ràng buộc toàn vẹn)."]]}, "15": {"q": [["Can a student change their own maths mark?", "HS có tự sửa điểm Toán của mình được không?", "No, only the maths teacher has that right (chỉ GV Toán có quyền)."]], "t": [["access right", "/ˈækses raɪt/", "quyền truy cập"]]}, "16": {"g": [["AI can turn a spoken question into a database query.", "AI có thể đổi câu hỏi nói thành truy vấn cơ sở dữ liệu."]], "t": [["query", "/ˈkwɪəri/", "truy vấn"]]}, "17": {"m": "Cho nhóm trả lời bằng câu đầy đủ tiếng Anh để được thêm điểm."}, "19": {"q": [["Name two basic properties of a database.", "Kể hai tính chất cơ bản của CSDL.", "Integrity and security (also: independence, less redundancy)."]], "l": [["Write down your homework.", "Ghi bài tập về nhà."]], "m": "Gọi 2–3 HS tóm tắt bài bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();
