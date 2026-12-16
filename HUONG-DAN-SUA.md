@@ -29,6 +29,8 @@ Mọi bài hiện trên trang chủ là nhờ một dòng trong `noi-dung.js`. T
 
 `loai` là một trong: `Lý thuyết` (trang bài học), `Luyện tập` (đề), `Bài giảng song ngữ` (trình chiếu), `Chuyên đề`, `Thi thử TN THPT`.
 
+Đề thi thử trên Azota nằm ở mục `DE_AZOTA` trong `noi-dung.js` (mỗi đề một dòng: số đề, tên, mã Azota). Đề hiện ở Vật lý 12 và ở trang `#/vat-ly/thi-thu`.
+
 ## 3. Cách viết đề luyện tập (`de/*.txt`)
 
 - Dòng đầu: `Thời gian: 45`
