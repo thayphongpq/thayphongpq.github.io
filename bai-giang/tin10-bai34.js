@@ -905,3 +905,790 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "software development",
+              "/ˈsɒftweə(r) dɪˈveləpmənt/",
+              "phát triển phần mềm"
+            ],
+            [
+              "developer",
+              "/dɪˈveləpə(r)/",
+              "người phát triển, lập trình viên"
+            ],
+            [
+              "survey",
+              "/ˈsɜːveɪ/",
+              "khảo sát"
+            ],
+            [
+              "system analysis",
+              "/ˈsɪstəm əˈnæləsɪs/",
+              "phân tích hệ thống"
+            ],
+            [
+              "design",
+              "/dɪˈzaɪn/",
+              "thiết kế"
+            ],
+            [
+              "testing",
+              "/ˈtestɪŋ/",
+              "kiểm thử"
+            ],
+            [
+              "maintenance",
+              "/ˈmeɪntənəns/",
+              "bảo trì"
+            ],
+            [
+              "project manager",
+              "/ˈprɒdʒekt ˈmænɪdʒə(r)/",
+              "người quản lí dự án"
+            ],
+            [
+              "requirement",
+              "/rɪˈkwaɪəmənt/",
+              "yêu cầu"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "software development",
+        "/ˈsɒftweə(r) dɪˈveləpmənt/",
+        "phát triển phần mềm"
+      ],
+      [
+        "developer",
+        "/dɪˈveləpə(r)/",
+        "người phát triển, lập trình viên"
+      ],
+      [
+        "survey",
+        "/ˈsɜːveɪ/",
+        "khảo sát"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: software development.",
+        "Các em nghe và nhắc lại: software development."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính kết nối Internet, ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Internet, TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 34 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 34 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, mô tả các giai đoạn phát triển phần mềm và nói về nghề bằng tiếng Anh, Worksheet 34. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “First, … Then, …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, describing the stages of software development and talking about jobs in English, Worksheet 34. Beginner classes: Level 1 – only the word list and the frame “First, … Then, …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "software development",
+          "am": "/ˈsɒftweə(r) dɪˈveləpmənt/",
+          "nghia": "phát triển phần mềm",
+          "cau": "Software development has seven stages."
+        },
+        {
+          "tu": "developer",
+          "am": "/dɪˈveləpə(r)/",
+          "nghia": "người phát triển, lập trình viên",
+          "cau": "A software developer writes and tests programs."
+        },
+        {
+          "tu": "survey",
+          "am": "/ˈsɜːveɪ/",
+          "nghia": "khảo sát",
+          "cau": "First, we survey what the shop needs."
+        },
+        {
+          "tu": "system analysis",
+          "am": "/ˈsɪstəm əˈnæləsɪs/",
+          "nghia": "phân tích hệ thống",
+          "cau": "System analysis finds the main requirements."
+        },
+        {
+          "tu": "design",
+          "am": "/dɪˈzaɪn/",
+          "nghia": "thiết kế",
+          "cau": "We design the data, functions and interface."
+        },
+        {
+          "tu": "testing",
+          "am": "/ˈtestɪŋ/",
+          "nghia": "kiểm thử",
+          "cau": "Testers look for bugs during testing."
+        },
+        {
+          "tu": "maintenance",
+          "am": "/ˈmeɪntənəns/",
+          "nghia": "bảo trì",
+          "cau": "Maintenance fixes bugs and adds new features."
+        },
+        {
+          "tu": "project manager",
+          "am": "/ˈprɒdʒekt ˈmænɪdʒə(r)/",
+          "nghia": "người quản lí dự án",
+          "cau": "The project manager plans and coordinates the team."
+        },
+        {
+          "tu": "requirement",
+          "am": "/rɪˈkwaɪəmənt/",
+          "nghia": "yêu cầu",
+          "cau": "The shop owner's requirements come first."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả quy trình",
+              "en": "Describing a process"
+            },
+            "mau": [
+              "First, we survey the requirements. Then we analyse the system.",
+              "After testing, we deliver the software to the user."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả vai trò",
+              "en": "Describing roles"
+            },
+            "mau": [
+              "A tester finds bugs before the software is delivered.",
+              "A project manager plans the work and checks the quality."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nêu kĩ năng",
+              "en": "Naming skills"
+            },
+            "mau": [
+              "Developers need good knowledge of algorithms and data structures.",
+              "Teamwork and English are important for software jobs."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nói về nghề nghiệp",
+              "en": "Talking about careers"
+            },
+            "mau": [
+              "I want to be a game developer because I love games.",
+              "Software jobs are in high demand in Vietnam."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi mô tả các giai đoạn phát triển phần mềm, vai trò trong nhóm và nghề mình muốn làm.",
+          "en": "Students use English when they describe the stages of software development, team roles and the job they want."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Bảy giai đoạn phát triển phần mềm (khảo sát, phân tích, thiết kế, lập trình, kiểm thử, bàn giao, bảo trì); quản lí dự án; ba vai trò chính; kiến thức, kĩ năng; nơi học; các loại công việc; nhu cầu tuyển dụng.",
+          "en": "Seven stages of software development (survey, analysis, design, programming, testing, delivery, maintenance); project management; three main roles; knowledge and skills; where to study; kinds of jobs; job demand."
+        },
+        "communication": {
+          "vi": "Mô tả quy trình, mô tả vai trò, nêu kĩ năng, nói về nghề nghiệp.",
+          "en": "Describe processes, describe roles, name skills, talk about careers."
+        },
+        "cognition": {
+          "vi": "Sắp xếp các giai đoạn đúng thứ tự; ghép hoạt động với phẩm chất.",
+          "en": "Put the stages in order; match activities with qualities."
+        },
+        "culture": {
+          "vi": "Làm việc nhóm như một nhóm phần mềm; dùng trợ lí lập trình AI có trách nhiệm.",
+          "en": "Work like a software team; use AI coding assistants responsibly."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Software development has seven stages: survey, system analysis, design, programming, testing, delivery and maintenance.",
+          "Project management plans the work, coordinates the team and controls quality.",
+          "Three main roles: software engineers (developers), project managers and business analysts.",
+          "Software developers need algorithms, data structures, programming, teamwork and English.",
+          "Software jobs (web, mobile, games, AI) are in high demand; AI coding assistants help, but developers must check their code."
+        ],
+        "viDu": {
+          "de": "Put the stages in order for a shop management app: testing, survey, programming, design, delivery.",
+          "buoc": [
+            "Step 1 – Survey: ask the shop owner what they need.",
+            "Step 2 – Design, then programming.",
+            "Step 3 – Testing, then delivery (and later maintenance)."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which stage finds and fixes bugs before delivery?",
+            "chon": [
+              "Survey",
+              "Design",
+              "Testing",
+              "Maintenance"
+            ],
+            "dung": 2,
+            "dap": "C. Testing."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "survey",
+                "khảo sát"
+              ],
+              [
+                "requirement",
+                "yêu cầu"
+              ],
+              [
+                "maintenance",
+                "bảo trì"
+              ],
+              [
+                "project manager",
+                "người quản lí dự án"
+              ]
+            ],
+            "dap": "1 – khảo sát; 2 – yêu cầu; 3 – bảo trì; 4 – người quản lí dự án."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "Software development is only writing code.",
+                "dung": false
+              },
+              {
+                "en": "Maintenance happens after delivery.",
+                "dung": true
+              },
+              {
+                "en": "Developers do not need to work in teams.",
+                "dung": false
+              },
+              {
+                "en": "We should check the code that AI suggests.",
+                "dung": true
+              }
+            ],
+            "dap": "F – T – F – T."
+          },
+          {
+            "loai": "dien",
+            "de": "The person who plans the work and coordinates the team is the project ______.",
+            "dap": "manager."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Name three stages of software development in order. Write in English.",
+            "dap": "Example: First, survey. Then, design. Finally, testing."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 34 (Nghề phát triển phần mềm)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Nêu đúng thứ tự các giai đoạn phát triển phần mềm.",
+            "en": "Names the stages of software development in order."
+          },
+          {
+            "vi": "Nêu được vai trò, kiến thức, kĩ năng, nơi học, cơ hội việc làm.",
+            "en": "Names the roles, knowledge, skills, places to study and job opportunities."
+          },
+          {
+            "vi": "Đóng vai lập trình viên và người kiểm thử.",
+            "en": "Role-plays a programmer and a tester."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: survey, analysis, design, testing, maintenance, developer, project manager.",
+            "en": "Uses the key words correctly: survey, analysis, design, testing, maintenance, developer, project manager."
+          },
+          {
+            "vi": "Mô tả quy trình bằng First … Then … After that … Finally …",
+            "en": "Describes a process with First … Then … After that … Finally …"
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết bảy giai đoạn phát triển phần mềm bằng tiếng Anh theo thứ tự.",
+            "en": "Write the seven stages of software development in English in order."
+          },
+          {
+            "vi": "Viết “I want to be a … because …”.",
+            "en": "Write “I want to be a … because …”."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, phần mềm quản lí cửa hàng",
+          "en": "Warm-up: objectives, key words, crossword, shop management software"
+        },
+        "slide": [
+          1,
+          7
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; đặt vấn đề phát triển phần mềm không chỉ là viết mã.",
+          "en": "Know the objectives; meet the key words; see that software development is more than coding."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; xem phần mềm quản lí cửa hàng; khởi động SGK; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; a shop management app; textbook warm-up; outline."
+        },
+        "sanPham": {
+          "vi": "HS nêu ý kiến câu hỏi khởi động.",
+          "en": "Ss give their views on the warm-up question."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4).",
+            "en": "T introduces the objectives, models the words (slides 1–3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS xem phần mềm mẫu (slide 5), thảo luận (slide 6).",
+            "en": "Ss look at the sample app (slide 5) and discuss (slide 6).",
+            "noi": [
+              [
+                "Is software development only writing code?",
+                "Phát triển phần mềm có phải chỉ là viết mã?"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 7).",
+            "en": "T shows the outline (slide 7).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: các giai đoạn phát triển phần mềm",
+          "en": "New knowledge 1: the stages of software development"
+        },
+        "slide": [
+          8,
+          22
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nêu bảy giai đoạn và quản lí dự án.",
+          "en": "Name the seven stages and project management."
+        },
+        "noiDung": {
+          "vi": "Khảo sát; phân tích; thiết kế dữ liệu, chức năng, giao diện; lập trình; kiểm thử; đóng vai lập trình viên, người kiểm thử; bàn giao; bảo trì; quản lí dự án; ghi nhớ; từ vựng các giai đoạn; câu hỏi SGK; câu hỏi nhanh 1.",
+          "en": "Survey; analysis; design of data, functions and interface; programming; testing; role-play as programmer and tester; delivery; maintenance; project management; key points; stage vocabulary; textbook question; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Sơ đồ bảy giai đoạn; bộ kiểm thử khi đóng vai.",
+          "en": "A diagram of the seven stages; test cases from the role-play."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng theo ví dụ phần mềm cửa hàng (slide 8–13, 15–18).",
+            "en": "T presents with the shop app example (slides 8–13 and 15–18).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS đóng vai lập trình viên và người kiểm thử (slide 14); sắp xếp giai đoạn (slide 20).",
+            "en": "Ss role-play programmer and tester (slide 14) and order the stages (slide 20).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời câu hỏi (slide 21), câu hỏi nhanh 1 (slide 22).",
+            "en": "Ss answer the question (slide 21) and Quick check 1 (slide 22).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt bảy giai đoạn.",
+            "en": "T sums up the seven stages.",
+            "noi": [
+              [
+                "First, survey. Then, analysis and design …",
+                "Trước hết là khảo sát. Sau đó là phân tích và thiết kế …"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: vai trò, kiến thức, kĩ năng",
+          "en": "New knowledge 2: roles, knowledge and skills"
+        },
+        "slide": [
+          23,
+          28
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Nêu ba vai trò chính và kiến thức, kĩ năng cần có.",
+          "en": "Name the three main roles and the knowledge and skills needed."
+        },
+        "noiDung": {
+          "vi": "Ba vai trò; kiến thức, kĩ năng; ghép hoạt động với phẩm chất; từ chỉ nghề; câu hỏi nhanh 2.",
+          "en": "Three roles; knowledge and skills; matching activities with qualities; job words; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Bảng ghép hoạt động – phẩm chất.",
+          "en": "A table matching activities and qualities."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 24–25.",
+            "en": "T presents slides 24–25.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS ghép (slide 26), chơi từ chỉ nghề (slide 27).",
+            "en": "Ss match (slide 26) and play the job-word game (slide 27).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS câu hỏi nhanh 2 (slide 28).",
+            "en": "Ss do Quick check 2 (slide 28).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt vai trò và kĩ năng.",
+            "en": "T sums up the roles and skills.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: nơi học và cơ hội việc làm",
+          "en": "New knowledge 3: where to study and job opportunities"
+        },
+        "slide": [
+          29,
+          33
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Nêu nơi học, các loại công việc, nhu cầu tuyển dụng.",
+          "en": "Name places to study, kinds of jobs and job demand."
+        },
+        "noiDung": {
+          "vi": "Nơi học; các loại công việc phần mềm; nhu cầu và cơ hội; câu hỏi nhanh 3.",
+          "en": "Where to study; kinds of software jobs; demand and opportunities; Quick check 3."
+        },
+        "sanPham": {
+          "vi": "HS nói nghề mình quan tâm.",
+          "en": "Ss say which job interests them."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 30–32.",
+            "en": "T presents slides 30–32.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thảo luận cặp: “I want to be a … because …”.",
+            "en": "Ss discuss in pairs: “I want to be a … because …”.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS câu hỏi nhanh 3 (slide 33).",
+            "en": "Ss do Quick check 3 (slide 33).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt cơ hội việc làm.",
+            "en": "T sums up job opportunities.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          34,
+          38
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Trả lời bài tập; tìm trường, khối thi, trung tâm, công ty; dùng trợ lí AI có trách nhiệm.",
+          "en": "Answer the exercises; find universities, exam groups, training centres and companies; use AI assistants responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập; vận dụng 1–3; trợ lí lập trình AI.",
+          "en": "Exercises; Applications 1–3; AI coding assistants."
+        },
+        "sanPham": {
+          "vi": "Bảng thông tin trường, trung tâm, công ty.",
+          "en": "A table of universities, centres and companies."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài (slide 34–37).",
+            "en": "T sets the tasks (slides 34–37).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Nhóm tìm thông tin trên Internet; thảo luận dùng AI (slide 38).",
+            "en": "Groups search online and discuss AI use (slide 38).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm trình bày.",
+            "en": "Groups present.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: AI hỗ trợ, lập trình viên vẫn phải hiểu và kiểm tra mã.",
+            "en": "T concludes: AI helps, but developers must understand and check the code.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          39,
+          43
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 34.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 34."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 39–41), chiếu tổng kết (slide 42).",
+            "en": "T runs the games (slides 39–41) and shows the summary (slide 42).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 34, tổng kết chương trình Tin học 10 (slide 43).",
+            "en": "T comments, sets Worksheet 34 and closes the Grade 10 course (slide 43).",
+            "noi": [
+              [
+                "Thank you, everyone. Well done this year!",
+                "Cảm ơn các em. Các em đã làm rất tốt!"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

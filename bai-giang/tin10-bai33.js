@@ -959,3 +959,790 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "graphic design",
+              "/ˈɡræfɪk dɪˈzaɪn/",
+              "thiết kế đồ hoạ"
+            ],
+            [
+              "designer",
+              "/dɪˈzaɪnə(r)/",
+              "nhà thiết kế"
+            ],
+            [
+              "poster",
+              "/ˈpəʊstə(r)/",
+              "áp phích"
+            ],
+            [
+              "logo",
+              "/ˈləʊɡəʊ/",
+              "biểu trưng"
+            ],
+            [
+              "brand",
+              "/brænd/",
+              "thương hiệu"
+            ],
+            [
+              "creativity",
+              "/ˌkriːeɪˈtɪvəti/",
+              "sự sáng tạo"
+            ],
+            [
+              "layout",
+              "/ˈleɪaʊt/",
+              "bố cục, dàn trang"
+            ],
+            [
+              "software",
+              "/ˈsɒftweə(r)/",
+              "phần mềm"
+            ],
+            [
+              "career",
+              "/kəˈrɪə(r)/",
+              "nghề nghiệp"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "graphic design",
+        "/ˈɡræfɪk dɪˈzaɪn/",
+        "thiết kế đồ hoạ"
+      ],
+      [
+        "designer",
+        "/dɪˈzaɪnə(r)/",
+        "nhà thiết kế"
+      ],
+      [
+        "poster",
+        "/ˈpəʊstə(r)/",
+        "áp phích"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: graphic design.",
+        "Các em nghe và nhắc lại: graphic design."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính kết nối Internet, ti vi (hoặc máy chiếu); bài giảng song ngữ này; vài poster, tờ rơi thật.",
+          "en": "A computer with Internet, TV (or projector); this bilingual slideshow; some real posters and flyers."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 33 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 33 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi; tìm trước một poster em thích.",
+          "en": "Informatics 10 textbook, notebook; find a poster you like before class."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, mô tả một thiết kế và nói về nghề nghiệp bằng tiếng Anh, Worksheet 33. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “I want to be a … because …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, describing a design and talking about jobs in English, Worksheet 33. Beginner classes: Level 1 – only the word list and the frame “I want to be a … because …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "graphic design",
+          "am": "/ˈɡræfɪk dɪˈzaɪn/",
+          "nghia": "thiết kế đồ hoạ",
+          "cau": "Graphic design combines pictures, text and colour."
+        },
+        {
+          "tu": "designer",
+          "am": "/dɪˈzaɪnə(r)/",
+          "nghia": "nhà thiết kế",
+          "cau": "A graphic designer makes posters and logos."
+        },
+        {
+          "tu": "poster",
+          "am": "/ˈpəʊstə(r)/",
+          "nghia": "áp phích",
+          "cau": "This poster introduces Vietnamese tourism."
+        },
+        {
+          "tu": "logo",
+          "am": "/ˈləʊɡəʊ/",
+          "nghia": "biểu trưng",
+          "cau": "A logo helps people remember a brand."
+        },
+        {
+          "tu": "brand",
+          "am": "/brænd/",
+          "nghia": "thương hiệu",
+          "cau": "Good design builds a strong brand."
+        },
+        {
+          "tu": "creativity",
+          "am": "/ˌkriːeɪˈtɪvəti/",
+          "nghia": "sự sáng tạo",
+          "cau": "Designers need creativity and a sense of beauty."
+        },
+        {
+          "tu": "layout",
+          "am": "/ˈleɪaʊt/",
+          "nghia": "bố cục, dàn trang",
+          "cau": "The layout puts the title at the top."
+        },
+        {
+          "tu": "software",
+          "am": "/ˈsɒftweə(r)/",
+          "nghia": "phần mềm",
+          "cau": "Designers use software like Photoshop and Canva."
+        },
+        {
+          "tu": "career",
+          "am": "/kəˈrɪə(r)/",
+          "nghia": "nghề nghiệp",
+          "cau": "Graphic design is a creative career."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả thiết kế",
+              "en": "Describing a design"
+            },
+            "mau": [
+              "The poster uses bright colours and a big title.",
+              "The picture of a lotus shows Vietnamese culture."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nêu kĩ năng",
+              "en": "Naming skills"
+            },
+            "mau": [
+              "A designer needs creativity and computer skills.",
+              "It is important to understand colour and layout."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Nói về nghề nghiệp",
+              "en": "Talking about careers"
+            },
+            "mau": [
+              "Graphic designers can work in advertising or publishing.",
+              "I want to be an animator because I love drawing."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Đưa ý kiến",
+              "en": "Giving opinions"
+            },
+            "mau": [
+              "I think this design is attractive because it is simple.",
+              "I would change the font to make it easier to read."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi mô tả một poster, nêu kĩ năng cần có và nói về nghề mình muốn làm.",
+          "en": "Students use English when they describe a poster, name the skills needed and talk about the job they want."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Thiết kế đồ hoạ là gì; sản phẩm và lợi ích; kiến thức, kĩ năng, nguyên tắc thiết kế; phần mềm; các công việc, nơi làm việc, nơi học, khối thi.",
+          "en": "What graphic design is; products and benefits; knowledge, skills and design principles; software; jobs, workplaces, where to study, entrance exam groups."
+        },
+        "communication": {
+          "vi": "Mô tả thiết kế, nêu kĩ năng, nói về nghề nghiệp, đưa ý kiến.",
+          "en": "Describe designs, name skills, talk about careers, give opinions."
+        },
+        "cognition": {
+          "vi": "Phân tích thông điệp của sản phẩm; tự đánh giá mức phù hợp với nghề.",
+          "en": "Analyse the message of a product; judge whether the job suits you."
+        },
+        "culture": {
+          "vi": "Văn hoá Việt Nam trong thiết kế; dùng AI tạo ảnh có trách nhiệm, tôn trọng bản quyền.",
+          "en": "Vietnamese culture in design; using AI image tools responsibly and respecting copyright."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Graphic design combines pictures, text, colour and layout to send a message.",
+          "Products include posters, logos, flyers, business cards, book covers, websites and animations.",
+          "Designers need creativity, a sense of beauty, computer skills and knowledge of design principles.",
+          "Graphic designers work in advertising, publishing, printing, studios, media and animation.",
+          "You can study graphic design at universities, colleges and vocational schools; AI tools help, but we must use them responsibly."
+        ],
+        "viDu": {
+          "de": "Describe the tourism poster in three sentences.",
+          "buoc": [
+            "Step 1 – What is in it: “The poster has a lotus, a conical hat and a red flag.”",
+            "Step 2 – The message: “It introduces Vietnamese tourism.”",
+            "Step 3 – Your opinion: “I think it is attractive because the colours are bright.”"
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which is NOT a graphic design product?",
+            "chon": [
+              "A poster",
+              "A logo",
+              "A printer",
+              "A book cover"
+            ],
+            "dung": 2,
+            "dap": "C. A printer."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "designer",
+                "nhà thiết kế"
+              ],
+              [
+                "brand",
+                "thương hiệu"
+              ],
+              [
+                "layout",
+                "bố cục"
+              ],
+              [
+                "creativity",
+                "sự sáng tạo"
+              ]
+            ],
+            "dap": "1 – nhà thiết kế; 2 – thương hiệu; 3 – bố cục; 4 – sự sáng tạo."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "Graphic designers only work on paper.",
+                "dung": false
+              },
+              {
+                "en": "Colour and layout help send a message.",
+                "dung": true
+              },
+              {
+                "en": "We can use any picture from the Internet without permission.",
+                "dung": false
+              },
+              {
+                "en": "Graphic designers can work in animation studios.",
+                "dung": true
+              }
+            ],
+            "dap": "F – T – F – T."
+          },
+          {
+            "loai": "dien",
+            "de": "A small picture that helps people remember a company is a ______.",
+            "dap": "logo."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Would you like to be a graphic designer? Why or why not? Write two sentences in English.",
+            "dap": "Example: Yes, I would. I love drawing and I am good at using design software."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 33 (Nghề thiết kế đồ hoạ máy tính)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Nêu được thiết kế đồ hoạ là gì, sản phẩm và lợi ích.",
+            "en": "Explains what graphic design is, its products and benefits."
+          },
+          {
+            "vi": "Nêu được kiến thức, kĩ năng, công việc và nơi học.",
+            "en": "Names the knowledge, skills, jobs and places to study."
+          },
+          {
+            "vi": "Tìm được thông tin nghề nghiệp trên Internet.",
+            "en": "Finds career information on the Internet."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: graphic design, designer, poster, logo, brand, creativity, career.",
+            "en": "Uses the key words correctly: graphic design, designer, poster, logo, brand, creativity, career."
+          },
+          {
+            "vi": "Mô tả và nhận xét một thiết kế bằng 3 câu.",
+            "en": "Describes and comments on a design in three sentences."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Kể tên ba sản phẩm thiết kế đồ hoạ bằng tiếng Anh.",
+            "en": "Name three graphic design products in English."
+          },
+          {
+            "vi": "Viết “I want to be a … because …”.",
+            "en": "Write “I want to be a … because …”."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, đoán nghề",
+          "en": "Warm-up: objectives, key words, crossword, guess the job"
+        },
+        "slide": [
+          1,
+          6
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; khơi gợi hứng thú về nghề.",
+          "en": "Know the objectives; meet the key words; spark interest in careers."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; đoán nghề qua hình; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; guessing jobs from pictures; outline."
+        },
+        "sanPham": {
+          "vi": "HS gọi tên nghề bằng tiếng Anh.",
+          "en": "Ss name jobs in English."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4).",
+            "en": "T introduces the objectives, models the words (slides 1–3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS đoán nghề (slide 5).",
+            "en": "Ss guess the jobs (slide 5).",
+            "noi": [
+              [
+                "What job is this?",
+                "Đây là nghề gì?"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 6).",
+            "en": "T shows the outline (slide 6).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: thiết kế đồ hoạ là gì?",
+          "en": "New knowledge 1: what is graphic design?"
+        },
+        "slide": [
+          7,
+          17
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nêu khái niệm, sản phẩm, lợi ích của thiết kế đồ hoạ.",
+          "en": "Explain graphic design, its products and benefits."
+        },
+        "noiDung": {
+          "vi": "Phân tích poster (câu hỏi 1–4); khái niệm; xưa và nay; sản phẩm; từ vựng sản phẩm; lợi ích; câu hỏi SGK; câu hỏi nhanh 1.",
+          "en": "Analysing a poster (Questions 1–4); definition; then and now; products; product vocabulary; benefits; textbook question; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Bản mô tả poster 3 câu.",
+          "en": "A three-sentence poster description."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chiếu poster, hỏi lần lượt (slide 7–10).",
+            "en": "T shows the poster and asks the questions (slides 7–10).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thảo luận cặp; nghe giảng slide 11–16.",
+            "en": "Ss discuss in pairs; follow slides 11–16.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS mô tả poster; câu hỏi nhanh 1 (slide 17).",
+            "en": "Ss describe the poster; Quick check 1 (slide 17).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt khái niệm và lợi ích.",
+            "en": "T sums up the definition and benefits.",
+            "noi": [
+              [
+                "The poster uses … to show …",
+                "Poster dùng … để thể hiện …"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: kiến thức, kĩ năng, phần mềm",
+          "en": "New knowledge 2: knowledge, skills and software"
+        },
+        "slide": [
+          18,
+          24
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nêu kiến thức, kĩ năng, nguyên tắc thiết kế, phần mềm; tự đánh giá.",
+          "en": "Name knowledge, skills, design principles and software; self-assess."
+        },
+        "noiDung": {
+          "vi": "Kiến thức, kĩ năng; nguyên tắc thiết kế; nói: mô tả một thiết kế; phần mềm; kĩ năng cần nhất; nghề có hợp với em?",
+          "en": "Knowledge and skills; design principles; speaking: describing a design; software; the most needed skills; is the job right for you?"
+        },
+        "sanPham": {
+          "vi": "Phần nói theo cặp; bảng tự đánh giá.",
+          "en": "Pair speaking; a self-assessment."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 19–20, 22.",
+            "en": "T presents slides 19–20 and 22.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS nói theo cặp (slide 21), trả lời câu hỏi (slide 23), tự đánh giá (slide 24).",
+            "en": "Ss speak in pairs (slide 21), answer the question (slide 23) and self-assess (slide 24).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Vài cặp trình bày.",
+            "en": "Some pairs present.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt các kĩ năng cần có.",
+            "en": "T sums up the skills needed.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 3: công việc, nơi làm việc, nơi học",
+          "en": "New knowledge 3: jobs, workplaces and where to study"
+        },
+        "slide": [
+          25,
+          35
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Nêu các công việc, nơi làm việc, nơi học và khối thi.",
+          "en": "Name jobs, workplaces, places to study and exam groups."
+        },
+        "noiDung": {
+          "vi": "Thiết kế 2D, 3D; dàn trang, in ấn; quảng cáo; studio; phòng thiết kế; nơi làm việc; từ chỉ nghề; nơi học; khối thi; tìm thông tin, câu hỏi nhanh 2.",
+          "en": "2D and 3D design; layout and printing; advertising; studios; art departments; workplaces; job words; where to study; exam groups; searching information, Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Danh sách nghề và nơi học em quan tâm.",
+          "en": "A list of jobs and schools that interest Ss."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 26–31, 33–34.",
+            "en": "T presents slides 26–31 and 33–34.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chơi từ chỉ nghề (slide 32); tìm thông tin trên Internet (slide 35).",
+            "en": "Ss play the job-word game (slide 32) and search online (slide 35).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS nói “I want to be a … because …”; câu hỏi nhanh 2.",
+            "en": "Ss say “I want to be a … because …”; Quick check 2.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt cơ hội việc làm.",
+            "en": "T sums up job opportunities.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          36,
+          38
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Trả lời bài tập; chia sẻ thông tin nghề; dùng AI tạo ảnh có trách nhiệm.",
+          "en": "Answer the exercises; share career information; use AI image tools responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập; vận dụng: chia sẻ kênh học thiết kế; AI trong thiết kế đồ hoạ.",
+          "en": "Exercises; application: sharing design channels; AI in graphic design."
+        },
+        "sanPham": {
+          "vi": "Câu trả lời; danh sách kênh học.",
+          "en": "Answers; a list of learning channels."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài (slide 36–37).",
+            "en": "T sets the tasks (slides 36–37).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm theo nhóm; thảo luận dùng AI (slide 38).",
+            "en": "Ss work in groups and discuss AI use (slide 38).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Nhóm trình bày.",
+            "en": "Groups present.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: dùng AI nhưng tôn trọng bản quyền, ghi rõ nguồn.",
+            "en": "T concludes: use AI, respect copyright and give credit.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          39,
+          43
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 33; chuẩn bị Bài 34.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 33; preparing Lesson 34."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 39–41), chiếu tổng kết (slide 42).",
+            "en": "T runs the games (slides 39–41) and shows the summary (slide 42).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 33, dặn chuẩn bị Bài 34 (slide 43).",
+            "en": "T comments, sets Worksheet 33 and asks Ss to prepare Lesson 34 (slide 43).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);
