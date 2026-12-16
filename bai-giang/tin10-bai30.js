@@ -927,3 +927,729 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "testing",
+              "/ˈtestɪŋ/",
+              "kiểm thử"
+            ],
+            [
+              "debugging",
+              "/ˌdiːˈbʌɡɪŋ/",
+              "gỡ lỗi"
+            ],
+            [
+              "bug",
+              "/bʌɡ/",
+              "lỗi (trong chương trình)"
+            ],
+            [
+              "test case",
+              "/test keɪs/",
+              "bộ dữ liệu kiểm thử"
+            ],
+            [
+              "expected output",
+              "/ɪkˈspektɪd ˈaʊtpʊt/",
+              "kết quả mong đợi"
+            ],
+            [
+              "intermediate value",
+              "/ˌɪntəˈmiːdiət ˈvæljuː/",
+              "giá trị trung gian"
+            ],
+            [
+              "breakpoint",
+              "/ˈbreɪkpɔɪnt/",
+              "điểm dừng"
+            ],
+            [
+              "trace table",
+              "/treɪs ˈteɪbl/",
+              "bảng theo dõi giá trị"
+            ],
+            [
+              "boundary",
+              "/ˈbaʊndri/",
+              "giá trị biên"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "testing",
+        "/ˈtestɪŋ/",
+        "kiểm thử"
+      ],
+      [
+        "debugging",
+        "/ˌdiːˈbʌɡɪŋ/",
+        "gỡ lỗi"
+      ],
+      [
+        "bug",
+        "/bʌɡ/",
+        "lỗi (trong chương trình)"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: testing.",
+        "Các em nghe và nhắc lại: testing."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE hoặc Thonny), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE or Thonny), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 30 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 30 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, mô tả cách kiểm thử và gỡ lỗi bằng tiếng Anh, ô “Try it” và Worksheet 30. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “The expected output is …”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, describing testing and debugging in English, the “Try it” cells and Worksheet 30. Beginner classes: Level 1 – only the word list and the frame “The expected output is …”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "testing",
+          "am": "/ˈtestɪŋ/",
+          "nghia": "kiểm thử",
+          "cau": "Testing shows whether a program gives the right results."
+        },
+        {
+          "tu": "debugging",
+          "am": "/ˌdiːˈbʌɡɪŋ/",
+          "nghia": "gỡ lỗi",
+          "cau": "Debugging means finding and fixing bugs."
+        },
+        {
+          "tu": "bug",
+          "am": "/bʌɡ/",
+          "nghia": "lỗi (trong chương trình)",
+          "cau": "The program has a bug when m = 0."
+        },
+        {
+          "tu": "test case",
+          "am": "/test keɪs/",
+          "nghia": "bộ dữ liệu kiểm thử",
+          "cau": "Each test case has an input and an expected output."
+        },
+        {
+          "tu": "expected output",
+          "am": "/ɪkˈspektɪd ˈaʊtpʊt/",
+          "nghia": "kết quả mong đợi",
+          "cau": "The expected output for 12 and 18 is 6."
+        },
+        {
+          "tu": "intermediate value",
+          "am": "/ˌɪntəˈmiːdiət ˈvæljuː/",
+          "nghia": "giá trị trung gian",
+          "cau": "Print the intermediate values of m and n."
+        },
+        {
+          "tu": "breakpoint",
+          "am": "/ˈbreɪkpɔɪnt/",
+          "nghia": "điểm dừng",
+          "cau": "Set a breakpoint to pause the program."
+        },
+        {
+          "tu": "trace table",
+          "am": "/treɪs ˈteɪbl/",
+          "nghia": "bảng theo dõi giá trị",
+          "cau": "The trace table shows m and n after each loop."
+        },
+        {
+          "tu": "boundary",
+          "am": "/ˈbaʊndri/",
+          "nghia": "giá trị biên",
+          "cau": "Test the boundary values, like 0 and 1."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Mô tả bộ kiểm thử",
+              "en": "Describing test cases"
+            },
+            "mau": [
+              "For the input 12 and 18, the expected output is 6.",
+              "This test case checks the boundary value 0."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "So sánh kết quả",
+              "en": "Comparing results"
+            },
+            "mau": [
+              "The actual output is 0, but the expected output is 5.",
+              "The results match, so the test case passes."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả cách gỡ lỗi",
+              "en": "Describing debugging"
+            },
+            "mau": [
+              "I printed the intermediate values of m and n.",
+              "I set a breakpoint on line 4 and ran the program step by step."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Kết luận",
+              "en": "Drawing conclusions"
+            },
+            "mau": [
+              "Test cases can show bugs, but they cannot prove a program has no bugs.",
+              "The bug happens when m is 0, so the loop never stops."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi lập bộ kiểm thử, so sánh kết quả thực tế với kết quả mong đợi và mô tả cách gỡ lỗi.",
+          "en": "Students use English when they make test cases, compare actual and expected outputs and describe how they debug."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Các cách kiểm thử: đọc thông báo lỗi, bộ kiểm thử, in giá trị trung gian, điểm dừng; bảng theo dõi giá trị; giá trị biên; ví dụ ƯCLN; gỡ lỗi chương trình sắp xếp.",
+          "en": "Testing methods: reading error messages, test cases, printing intermediate values, breakpoints; trace tables; boundary values; the GCD example; debugging a sorting program."
+        },
+        "communication": {
+          "vi": "Mô tả bộ kiểm thử, so sánh kết quả, mô tả cách gỡ lỗi, kết luận.",
+          "en": "Describe test cases, compare results, describe debugging, draw conclusions."
+        },
+        "cognition": {
+          "vi": "Gỡ lỗi có hệ thống; chọn bộ kiểm thử gồm cả giá trị biên.",
+          "en": "Debug step by step; choose test cases including boundary values."
+        },
+        "culture": {
+          "vi": "Làm việc theo cặp: một bạn viết, một bạn thử; dùng AI gợi ý bộ kiểm thử rồi tự kiểm tra.",
+          "en": "Pair work: one writes, one tests; ask AI for test cases and check them."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A program with no error message can still have bugs, so we must test it.",
+          "A test case has an input and an expected output; include boundary values like 0, 1 and empty lists.",
+          "Printing intermediate values shows how variables change and where the result goes wrong.",
+          "A breakpoint pauses the program so we can run it step by step and watch the variables.",
+          "Test cases can show that a program has bugs, but they cannot prove it has none."
+        ],
+        "viDu": {
+          "de": "Debug the GCD loop: while m != n: if m > n: m = m - n else: n = n - m, with m = 0, n = 5.",
+          "buoc": [
+            "Step 1 – Print m and n inside the loop: 0 5, 0 5, 0 5 …",
+            "Step 2 – n - m is always 5, so the loop never stops (infinite loop).",
+            "Step 3 – Fix: check the case m == 0 or n == 0 before the loop."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Which method pauses the program so you can watch the variables?",
+            "chon": [
+              "Printing intermediate values",
+              "Using a breakpoint",
+              "Reading the error message",
+              "Writing a comment"
+            ],
+            "dung": 1,
+            "dap": "B. Using a breakpoint."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "test case",
+                "bộ dữ liệu kiểm thử"
+              ],
+              [
+                "expected output",
+                "kết quả mong đợi"
+              ],
+              [
+                "breakpoint",
+                "điểm dừng"
+              ],
+              [
+                "debugging",
+                "gỡ lỗi"
+              ]
+            ],
+            "dap": "1 – bộ dữ liệu kiểm thử; 2 – kết quả mong đợi; 3 – điểm dừng; 4 – gỡ lỗi."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "If there is no error message, the program is always correct.",
+                "dung": false
+              },
+              {
+                "en": "Good test cases include boundary values.",
+                "dung": true
+              },
+              {
+                "en": "Test cases can prove that a program has no bugs.",
+                "dung": false
+              },
+              {
+                "en": "We should check the test cases that AI suggests.",
+                "dung": true
+              }
+            ],
+            "dap": "F – T – F – T."
+          },
+          {
+            "loai": "dien",
+            "de": "A table that shows the values of variables after each step is a ______ table.",
+            "dap": "trace."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Describe one way to find a logic error. Write in English.",
+            "dap": "Example: I print the intermediate values of the variables inside the loop and compare them with what I expect."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 30 (Kiểm thử và gỡ lỗi chương trình). Bài này soạn mới, không có PowerPoint gốc."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Lập được bộ kiểm thử có giá trị biên.",
+            "en": "Makes test cases with boundary values."
+          },
+          {
+            "vi": "Dùng được cách in giá trị trung gian, điểm dừng, bảng theo dõi.",
+            "en": "Uses printing, breakpoints and trace tables."
+          },
+          {
+            "vi": "Tìm và sửa được lỗi logic đơn giản.",
+            "en": "Finds and fixes simple logic errors."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: testing, debugging, bug, test case, expected output, breakpoint.",
+            "en": "Uses the key words correctly: testing, debugging, bug, test case, expected output, breakpoint."
+          },
+          {
+            "vi": "So sánh kết quả bằng “The actual output is …, but the expected output is …”.",
+            "en": "Compares results with “The actual output is …, but the expected output is …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Viết một bộ kiểm thử (đầu vào, kết quả mong đợi) cho hàm ƯCLN.",
+            "en": "Write one test case (input, expected output) for the GCD function."
+          },
+          {
+            "vi": "Nêu bằng tiếng Anh một cách gỡ lỗi.",
+            "en": "Name one debugging method in English."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, không báo lỗi là đúng?",
+          "en": "Warm-up: objectives, key words, crossword, no error message means correct?"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; hiểu vì sao cần kiểm thử.",
+          "en": "Know the objectives; meet the key words; see why we need testing."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; chương trình không báo lỗi vẫn có thể sai.",
+          "en": "Objectives; the 9-word list; the crossword; a program with no error message can still be wrong."
+        },
+        "sanPham": {
+          "vi": "HS nêu ý kiến về câu hỏi slide 5.",
+          "en": "Ss give their views on the question on slide 5."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4).",
+            "en": "T introduces the objectives, models the words (slides 1–3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thảo luận slide 5.",
+            "en": "Ss discuss slide 5.",
+            "noi": [
+              [
+                "The program shows no error. Is it correct?",
+                "Chương trình không báo lỗi. Nó có đúng không?"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: cần kiểm thử và gỡ lỗi.",
+            "en": "T concludes: we need testing and debugging.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: các cách kiểm thử chương trình",
+          "en": "New knowledge 1: ways to test a program"
+        },
+        "slide": [
+          6,
+          13
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Biết bốn cách kiểm thử, gỡ lỗi.",
+          "en": "Know four ways to test and debug."
+        },
+        "noiDung": {
+          "vi": "Đọc thông báo lỗi; bộ kiểm thử; ví dụ hàm đếm số ngày trong tháng; AI gợi ý bộ kiểm thử; in giá trị trung gian; điểm dừng; câu hỏi nhanh.",
+          "en": "Reading error messages; test cases; the days-in-a-month example; AI suggesting test cases; printing intermediate values; breakpoints; quick check."
+        },
+        "sanPham": {
+          "vi": "Bộ kiểm thử cho hàm đếm số ngày trong tháng.",
+          "en": "Test cases for the days-in-a-month function."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 6–8, 11–12.",
+            "en": "T presents slides 6–8 and 11–12.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS lập bộ kiểm thử; nhờ AI gợi ý rồi tự kiểm tra (slide 10).",
+            "en": "Ss make test cases; ask AI for more and check them (slide 10).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS đọc bộ kiểm thử; làm câu hỏi nhanh (slide 13).",
+            "en": "Ss read their test cases and do the quick check (slide 13).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: chọn cả giá trị biên.",
+            "en": "T concludes: include boundary values.",
+            "noi": [
+              [
+                "For this input, the expected output is …",
+                "Với đầu vào này, kết quả mong đợi là …"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: gỡ lỗi chương trình ƯCLN",
+          "en": "New knowledge 2: debugging the GCD program"
+        },
+        "slide": [
+          14,
+          23
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Gỡ lỗi bằng in giá trị trung gian, điểm dừng, bảng theo dõi; tìm lỗi giá trị biên.",
+          "en": "Debug with printing, breakpoints and trace tables; find a boundary bug."
+        },
+        "noiDung": {
+          "vi": "Ví dụ ƯCLN; cách 1 in giá trị; cách 2 điểm dừng; IDLE, Thonny; bảng theo dõi; mô phỏng điểm dừng bằng print; nhiều bộ kiểm thử; lỗi m = 0; hỏi AI rồi kiểm tra; câu hỏi nhanh.",
+          "en": "The GCD example; method 1 printing; method 2 breakpoints; IDLE and Thonny; trace table; simulating breakpoints with print; many test cases; the m = 0 bug; asking AI, then checking; quick check."
+        },
+        "sanPham": {
+          "vi": "Bảng theo dõi m, n; chương trình đã sửa.",
+          "en": "A trace table of m and n; a fixed program."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV làm mẫu in giá trị, điểm dừng (slide 14–17).",
+            "en": "T demonstrates printing and breakpoints (slides 14–17).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web, lập bảng theo dõi, thử nhiều bộ dữ liệu (slide 18–21).",
+            "en": "Ss run the cells, make a trace table and try many test cases (slides 18–21).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS giải thích lỗi m = 0; đối chiếu lời AI (slide 22); câu hỏi nhanh (slide 23).",
+            "en": "Ss explain the m = 0 bug, check the AI answer (slide 22) and do the quick check (slide 23).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt quy trình gỡ lỗi.",
+            "en": "T sums up the debugging steps.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          24,
+          28
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Xử lí lỗi chia cho 0; tìm lỗi logic; gỡ lỗi chương trình sắp xếp.",
+          "en": "Handle division by zero; find logic errors; debug a sorting program."
+        },
+        "noiDung": {
+          "vi": "Luyện tập 1–2; vận dụng 1: gỡ lỗi sắp xếp bằng giá trị trung gian; vận dụng 2: bộ kiểm thử có tìm hết lỗi không.",
+          "en": "Practice 1–2; Application 1: debugging a sort with intermediate values; Application 2: can test cases find all bugs?"
+        },
+        "sanPham": {
+          "vi": "Chương trình đã sửa; câu trả lời vận dụng 2.",
+          "en": "Fixed programs; the answer to Application 2."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài (slide 24–26).",
+            "en": "T sets the tasks (slides 24–26).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm theo cặp: một bạn viết, một bạn thử.",
+            "en": "Ss work in pairs: one writes, one tests.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày lỗi tìm được (slide 27); thảo luận slide 28.",
+            "en": "Ss present the bugs they found (slide 27) and discuss slide 28.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: kiểm thử chỉ ra lỗi, không chứng minh hết lỗi.",
+            "en": "T concludes: testing shows bugs but cannot prove there are none.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          29,
+          31
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Đúng/Sai; tổng kết và bài về nhà; Worksheet 30.",
+          "en": "Matching, true/false; summary and homework; Worksheet 30."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 29–30).",
+            "en": "T runs the games (slides 29–30).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV tổng kết, giao Worksheet 30, dặn chuẩn bị Bài 31 (slide 31).",
+            "en": "T sums up, sets Worksheet 30 and asks Ss to prepare Lesson 31 (slide 31).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

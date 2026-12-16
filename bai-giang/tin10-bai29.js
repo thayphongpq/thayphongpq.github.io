@@ -819,3 +819,729 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "syntax error",
+              "/ˈsɪntæks ˈerə(r)/",
+              "lỗi cú pháp"
+            ],
+            [
+              "exception",
+              "/ɪkˈsepʃn/",
+              "ngoại lệ (lỗi khi chạy)"
+            ],
+            [
+              "logic error",
+              "/ˈlɒdʒɪk ˈerə(r)/",
+              "lỗi logic"
+            ],
+            [
+              "error message",
+              "/ˈerə(r) ˈmesɪdʒ/",
+              "thông báo lỗi"
+            ],
+            [
+              "ZeroDivisionError",
+              "/ˈzɪərəʊ dɪˈvɪʒn ˈerə(r)/",
+              "lỗi chia cho 0"
+            ],
+            [
+              "ValueError",
+              "/ˈvæljuː ˈerə(r)/",
+              "lỗi giá trị"
+            ],
+            [
+              "IndexError",
+              "/ˈɪndeks ˈerə(r)/",
+              "lỗi chỉ số"
+            ],
+            [
+              "TypeError",
+              "/taɪp ˈerə(r)/",
+              "lỗi kiểu dữ liệu"
+            ],
+            [
+              "test case",
+              "/test keɪs/",
+              "bộ dữ liệu kiểm thử"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "syntax error",
+        "/ˈsɪntæks ˈerə(r)/",
+        "lỗi cú pháp"
+      ],
+      [
+        "exception",
+        "/ɪkˈsepʃn/",
+        "ngoại lệ (lỗi khi chạy)"
+      ],
+      [
+        "logic error",
+        "/ˈlɒdʒɪk ˈerə(r)/",
+        "lỗi logic"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: syntax error.",
+        "Các em nghe và nhắc lại: syntax error."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 29 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 29 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, đọc thông báo lỗi Python bằng tiếng Anh, ô “Try it” và Worksheet 29. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “This is a … error”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, reading Python error messages in English, the “Try it” cells and Worksheet 29. Beginner classes: Level 1 – only the word list and the frame “This is a … error”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "syntax error",
+          "am": "/ˈsɪntæks ˈerə(r)/",
+          "nghia": "lỗi cú pháp",
+          "cau": "A missing colon is a syntax error."
+        },
+        {
+          "tu": "exception",
+          "am": "/ɪkˈsepʃn/",
+          "nghia": "ngoại lệ (lỗi khi chạy)",
+          "cau": "Dividing by zero raises an exception."
+        },
+        {
+          "tu": "logic error",
+          "am": "/ˈlɒdʒɪk ˈerə(r)/",
+          "nghia": "lỗi logic",
+          "cau": "The program runs, but a logic error gives a wrong result."
+        },
+        {
+          "tu": "error message",
+          "am": "/ˈerə(r) ˈmesɪdʒ/",
+          "nghia": "thông báo lỗi",
+          "cau": "Read the last line of the error message first."
+        },
+        {
+          "tu": "ZeroDivisionError",
+          "am": "/ˈzɪərəʊ dɪˈvɪʒn ˈerə(r)/",
+          "nghia": "lỗi chia cho 0",
+          "cau": "10 / 0 gives a ZeroDivisionError."
+        },
+        {
+          "tu": "ValueError",
+          "am": "/ˈvæljuː ˈerə(r)/",
+          "nghia": "lỗi giá trị",
+          "cau": "int('abc') gives a ValueError."
+        },
+        {
+          "tu": "IndexError",
+          "am": "/ˈɪndeks ˈerə(r)/",
+          "nghia": "lỗi chỉ số",
+          "cau": "A[10] gives an IndexError when A has 5 elements."
+        },
+        {
+          "tu": "TypeError",
+          "am": "/taɪp ˈerə(r)/",
+          "nghia": "lỗi kiểu dữ liệu",
+          "cau": "'3' + 5 gives a TypeError."
+        },
+        {
+          "tu": "test case",
+          "am": "/test keɪs/",
+          "nghia": "bộ dữ liệu kiểm thử",
+          "cau": "We make test cases to find errors."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Gọi tên lỗi",
+              "en": "Naming errors"
+            },
+            "mau": [
+              "This is a syntax error because the colon is missing.",
+              "This command gives a ZeroDivisionError."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Đọc thông báo lỗi",
+              "en": "Reading error messages"
+            },
+            "mau": [
+              "The last line says IndexError: list index out of range.",
+              "The error is on line 3."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích nguyên nhân",
+              "en": "Explaining causes"
+            },
+            "mau": [
+              "The program stops because the user entered letters, not a number.",
+              "The result is wrong because the loop starts at 1, not 0."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Đề xuất cách sửa",
+              "en": "Suggesting fixes"
+            },
+            "mau": [
+              "We should check that the list is not empty.",
+              "We can use try … except to catch the error."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi đọc thông báo lỗi của Python, gọi tên loại lỗi và nêu cách sửa.",
+          "en": "Students use English when they read Python error messages, name error types and suggest fixes."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Ba loại lỗi: cú pháp, ngoại lệ (lỗi khi chạy), logic; các mã lỗi thường gặp; cách đọc thông báo lỗi; kiểm thử; try … except.",
+          "en": "Three error types: syntax errors, exceptions (runtime errors), logic errors; common error codes; reading error messages; testing; try … except."
+        },
+        "communication": {
+          "vi": "Gọi tên lỗi, đọc thông báo lỗi, giải thích nguyên nhân, đề xuất cách sửa.",
+          "en": "Name errors, read error messages, explain causes, suggest fixes."
+        },
+        "cognition": {
+          "vi": "Tìm lỗi có hệ thống: đọc dòng cuối, tìm dòng lỗi, tạo bộ kiểm thử.",
+          "en": "Find errors step by step: read the last line, find the line, make test cases."
+        },
+        "culture": {
+          "vi": "Dùng AI làm “người thử”, tự kiểm tra lại giải thích của AI.",
+          "en": "Use AI as a tester and check its explanations yourself."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "Python programs have three types of errors: syntax errors, exceptions (runtime errors) and logic errors.",
+          "A syntax error stops the program before it runs; Python shows SyntaxError.",
+          "An exception happens while the program runs, e.g. ZeroDivisionError, ValueError, IndexError, TypeError, NameError.",
+          "A logic error gives no message: the program runs but the result is wrong, so we need test cases.",
+          "Read the last line of the error message first: it gives the error code and a short description."
+        ],
+        "viDu": {
+          "de": "Find the errors in: A = [3, 5]; print(A[2]); print(sum(A) / 0).",
+          "buoc": [
+            "Step 1 – A has indexes 0 and 1, so A[2] gives an IndexError.",
+            "Step 2 – Dividing by 0 gives a ZeroDivisionError.",
+            "Step 3 – Fix: use A[1] and divide by len(A)."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "int('abc') gives which error?",
+            "chon": [
+              "SyntaxError",
+              "ValueError",
+              "IndexError",
+              "NameError"
+            ],
+            "dung": 1,
+            "dap": "B. ValueError."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each error code with its cause.",
+            "cap": [
+              [
+                "ZeroDivisionError",
+                "chia cho 0"
+              ],
+              [
+                "IndexError",
+                "chỉ số vượt phạm vi"
+              ],
+              [
+                "NameError",
+                "tên chưa được định nghĩa"
+              ],
+              [
+                "TypeError",
+                "sai kiểu dữ liệu"
+              ]
+            ],
+            "dap": "1 – chia cho 0; 2 – chỉ số vượt phạm vi; 3 – tên chưa được định nghĩa; 4 – sai kiểu dữ liệu."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "A logic error always shows an error message.",
+                "dung": false
+              },
+              {
+                "en": "A missing colon after if is a syntax error.",
+                "dung": true
+              },
+              {
+                "en": "sum(A)/len(A) can give a ZeroDivisionError if A is empty.",
+                "dung": true
+              },
+              {
+                "en": "try … except can catch exceptions.",
+                "dung": true
+              }
+            ],
+            "dap": "F – T – T – T."
+          },
+          {
+            "loai": "dien",
+            "de": "When we read an error message, we read the ______ line first.",
+            "dap": "last."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Explain the difference between an exception and a logic error. Write in English.",
+            "dap": "Example: An exception stops the program and shows an error message. A logic error gives no message, but the result is wrong."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 29 (Nhận biết lỗi chương trình). Bài này soạn mới, không có PowerPoint gốc."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Phân biệt được ba loại lỗi.",
+            "en": "Tells the three error types apart."
+          },
+          {
+            "vi": "Đọc được thông báo lỗi; gọi đúng mã lỗi thường gặp.",
+            "en": "Reads error messages; names common error codes."
+          },
+          {
+            "vi": "Tạo được bộ kiểm thử; sửa được lỗi đơn giản.",
+            "en": "Makes test cases; fixes simple errors."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: syntax error, exception, logic error, error message, test case.",
+            "en": "Uses the key words correctly: syntax error, exception, logic error, error message, test case."
+          },
+          {
+            "vi": "Giải thích lỗi bằng “This is a … because …”.",
+            "en": "Explains errors with “This is a … because …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Gọi tên lỗi của lệnh print(10/0) bằng tiếng Anh.",
+            "en": "Name the error of print(10/0) in English."
+          },
+          {
+            "vi": "Viết một câu nói vì sao lỗi logic khó tìm.",
+            "en": "Write one sentence about why logic errors are hard to find."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, chương trình lỗi ở đâu?",
+          "en": "Warm-up: objectives, key words, crossword, where is the error?"
+        },
+        "slide": [
+          1,
+          5
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; đặt vấn đề tìm lỗi.",
+          "en": "Know the objectives; meet the key words; raise the question of finding errors."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; lỗi nằm ở đầu vào, xử lí hay đầu ra.",
+          "en": "Objectives; the 9-word list; the crossword; errors in input, process or output."
+        },
+        "sanPham": {
+          "vi": "HS nêu chỗ có thể sinh lỗi.",
+          "en": "Ss say where errors can happen."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4).",
+            "en": "T introduces the objectives, models the words (slides 1–3) and runs the crossword (slide 4).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS thảo luận câu hỏi slide 5.",
+            "en": "Ss discuss the question on slide 5.",
+            "noi": [
+              [
+                "If a program has an error, where can it be?",
+                "Nếu chương trình có lỗi thì lỗi có thể ở đâu?"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV dẫn vào bốn tình huống.",
+            "en": "T leads into four cases.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: bốn tình huống và ba loại lỗi",
+          "en": "New knowledge 1: four cases and three error types"
+        },
+        "slide": [
+          6,
+          13
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Phân biệt lỗi cú pháp, ngoại lệ, lỗi logic.",
+          "en": "Tell syntax errors, exceptions and logic errors apart."
+        },
+        "noiDung": {
+          "vi": "Tình huống 1–4; nhờ AI giải thích lỗi logic rồi tự kiểm tra; giải thích bốn tình huống; ba loại lỗi; câu hỏi hoạt động 1.",
+          "en": "Cases 1–4; asking AI to explain a logic error, then checking; explaining the four cases; three error types; Activity 1 questions."
+        },
+        "sanPham": {
+          "vi": "Bảng phân loại bốn tình huống.",
+          "en": "A table sorting the four cases."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV chạy lần lượt bốn tình huống (slide 6–9).",
+            "en": "T runs the four cases one by one (slides 6–9).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS dự đoán, ghi lỗi; hỏi AI và đối chiếu (slide 10).",
+            "en": "Ss predict and note the errors; ask AI and compare (slide 10).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS phân loại lỗi (slide 11–12), trả lời câu hỏi (slide 13).",
+            "en": "Ss sort the errors (slides 11–12) and answer the questions (slide 13).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt ba loại lỗi.",
+            "en": "T sums up the three error types.",
+            "noi": [
+              [
+                "A logic error gives no message, so we test with our own data.",
+                "Lỗi logic không có thông báo, nên ta tự thử bằng dữ liệu."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: mã lỗi và cách đọc thông báo lỗi",
+          "en": "New knowledge 2: error codes and reading error messages"
+        },
+        "slide": [
+          14,
+          17
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Biết các mã lỗi thường gặp; đọc được thông báo lỗi.",
+          "en": "Know common error codes; read error messages."
+        },
+        "noiDung": {
+          "vi": "Bảng mã lỗi; thử tạo từng mã lỗi; cách đọc thông báo lỗi; gọi tên mã lỗi từng lệnh.",
+          "en": "The table of error codes; making each error; reading an error message; naming the error of each command."
+        },
+        "sanPham": {
+          "vi": "HS gọi đúng mã lỗi các lệnh.",
+          "en": "Ss name the error codes of the commands."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 14, 16.",
+            "en": "T presents slides 14 and 16.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS bỏ dấu # từng dòng, chạy ô web (slide 15).",
+            "en": "Ss uncomment one line at a time and run the cell (slide 15).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS gọi tên mã lỗi (slide 17).",
+            "en": "Ss name the error codes (slide 17).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: đọc dòng cuối trước, rồi tìm số dòng.",
+            "en": "T concludes: read the last line first, then find the line number.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập: tìm và sửa lỗi",
+          "en": "Practice: finding and fixing errors"
+        },
+        "slide": [
+          18,
+          25
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Tạo bộ kiểm thử; dự đoán lỗi; bắt lỗi bằng try … except.",
+          "en": "Make test cases; predict errors; catch errors with try … except."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–2; AI làm người thử; câu lệnh nào lỗi; lỗi của gttb; ước thực sự; try … except; chương trình sinh NameError.",
+          "en": "Tasks 1–2; AI as a tester; which commands give errors; errors of gttb; proper divisors; try … except; a program with a NameError."
+        },
+        "sanPham": {
+          "vi": "Bộ kiểm thử và chương trình đã sửa.",
+          "en": "Test cases and fixed programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 18, 20).",
+            "en": "T sets the tasks (slides 18, 20).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm theo cặp; nhờ AI tạo dữ liệu gây lỗi và tự kiểm tra (slide 19).",
+            "en": "Ss work in pairs; ask AI for data that causes errors and check it (slide 19).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời slide 21–23; trình bày try … except (slide 24).",
+            "en": "Ss answer slides 21–23 and present try … except (slide 24).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; HS viết chương trình sinh NameError (slide 25).",
+            "en": "T concludes; Ss write a program with a NameError (slide 25).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          26,
+          29
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Đúng/Sai; tổng kết; Worksheet 29; chuẩn bị Bài 30.",
+          "en": "Matching, true/false; summary; Worksheet 29; preparing Lesson 30."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 26–27), chiếu tổng kết (slide 28).",
+            "en": "T runs the games (slides 26–27) and shows the summary (slide 28).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 29, dặn chuẩn bị Bài 30 (slide 29).",
+            "en": "T comments, sets Worksheet 29 and asks Ss to prepare Lesson 30 (slide 29).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);

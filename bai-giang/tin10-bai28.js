@@ -874,3 +874,794 @@ window.BAI_GIANG = {
 (function (d) {
   Object.keys(d).forEach(function (k) { if (k.indexOf("  ") >= 0) d[k.replace(/  /g, " \uF0E0 ")] = d[k]; });
 })(window.BAI_GIANG.dich);
+
+/* ===== Phần thêm (16/12/2026): slide Từ vựng và kế hoạch bài dạy (KHBD) =====
+   Slide Từ vựng chèn sau slide 2; số slide trong khbd.hoatDong là số SAU khi chèn. */
+(function (B) {
+  B.slides.splice(2, 0, {
+    "phut": 3,
+    "hd": {
+      "vi": "Từ vựng · Vocabulary",
+      "en": "Vocabulary"
+    },
+    "tieu": {
+      "vi": "Từ vựng của bài",
+      "en": "Key words of the lesson"
+    },
+    "khoi": [
+      {
+        "bang": {
+          "dau": [
+            {
+              "vi": "Từ",
+              "en": "Word"
+            },
+            {
+              "vi": "Phát âm",
+              "en": "Pronunciation"
+            },
+            {
+              "vi": "Nghĩa",
+              "en": "Meaning"
+            }
+          ],
+          "hang": [
+            [
+              "scope",
+              "/skəʊp/",
+              "phạm vi"
+            ],
+            [
+              "local variable",
+              "/ˈləʊkl ˈveəriəbl/",
+              "biến cục bộ"
+            ],
+            [
+              "global variable",
+              "/ˈɡləʊbl ˈveəriəbl/",
+              "biến toàn cục"
+            ],
+            [
+              "global",
+              "/ˈɡləʊbl/",
+              "từ khoá global"
+            ],
+            [
+              "inside",
+              "/ɪnˈsaɪd/",
+              "bên trong"
+            ],
+            [
+              "outside",
+              "/ˌaʊtˈsaɪd/",
+              "bên ngoài"
+            ],
+            [
+              "NameError",
+              "/neɪm ˈerə(r)/",
+              "lỗi tên chưa định nghĩa"
+            ],
+            [
+              "affect",
+              "/əˈfekt/",
+              "ảnh hưởng"
+            ],
+            [
+              "leap year",
+              "/liːp jɪə(r)/",
+              "năm nhuận"
+            ]
+          ]
+        }
+      }
+    ],
+    "tu": [
+      [
+        "scope",
+        "/skəʊp/",
+        "phạm vi"
+      ],
+      [
+        "local variable",
+        "/ˈləʊkl ˈveəriəbl/",
+        "biến cục bộ"
+      ],
+      [
+        "global variable",
+        "/ˈɡləʊbl ˈveəriəbl/",
+        "biến toàn cục"
+      ]
+    ],
+    "giang": [
+      [
+        "These are the key words of today's lesson.",
+        "Đây là các từ khoá của bài hôm nay."
+      ],
+      [
+        "Listen and repeat after me: scope.",
+        "Các em nghe và nhắc lại: scope."
+      ]
+    ],
+    "lenh": [
+      [
+        "Read the words silently for one minute.",
+        "Các em đọc thầm các từ trong một phút."
+      ],
+      [
+        "Repeat after me.",
+        "Nhắc lại theo thầy/cô."
+      ]
+    ],
+    "meo": "Slide thêm ngày 16/12/2026 (không có trong PowerPoint gốc): bảng từ vựng của bài, cùng nội dung với phiếu từ vựng trong KHBD."
+  });
+  B.khbd = {
+    "thoiLuong": "2 tiết (90 phút) · theo phân phối chương trình của trường",
+    "thietBi": {
+      "gv": [
+        {
+          "vi": "Máy tính đã cài Python (IDLE), ti vi (hoặc máy chiếu); bài giảng song ngữ này (có ô chạy Python trên web).",
+          "en": "A computer with Python (IDLE), TV (or projector); this bilingual slideshow (with in-browser Python cells)."
+        },
+        {
+          "vi": "Phòng máy cài Python.",
+          "en": "A computer room with Python."
+        },
+        {
+          "vi": "Phiếu từ vựng và Worksheet 28 (Phụ lục 2, 3).",
+          "en": "The vocabulary handout and Worksheet 28 (Appendices 2 and 3)."
+        }
+      ],
+      "hs": [
+        {
+          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "en": "Informatics 10 textbook, notebook."
+        }
+      ]
+    },
+    "clil": {
+      "mucDo": {
+        "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, giải thích biến cục bộ và biến toàn cục bằng tiếng Anh, ô “Try it” và Worksheet 28. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “x is a local variable of f”.",
+        "en": "Level 2: the word list (slide 3), bilingual teacher talk, explaining local and global variables in English, the “Try it” cells and Worksheet 28. Beginner classes: Level 1 – only the word list and the frame “x is a local variable of f”."
+      },
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "tuVung": [
+        {
+          "tu": "scope",
+          "am": "/skəʊp/",
+          "nghia": "phạm vi",
+          "cau": "The scope of a variable is where we can use it."
+        },
+        {
+          "tu": "local variable",
+          "am": "/ˈləʊkl ˈveəriəbl/",
+          "nghia": "biến cục bộ",
+          "cau": "A local variable is declared inside a function."
+        },
+        {
+          "tu": "global variable",
+          "am": "/ˈɡləʊbl ˈveəriəbl/",
+          "nghia": "biến toàn cục",
+          "cau": "A global variable is declared in the main program."
+        },
+        {
+          "tu": "global",
+          "am": "/ˈɡləʊbl/",
+          "nghia": "từ khoá global",
+          "cau": "The keyword global lets a function change an outside variable."
+        },
+        {
+          "tu": "inside",
+          "am": "/ɪnˈsaɪd/",
+          "nghia": "bên trong",
+          "cau": "t is declared inside the function."
+        },
+        {
+          "tu": "outside",
+          "am": "/ˌaʊtˈsaɪd/",
+          "nghia": "bên ngoài",
+          "cau": "We cannot use t outside the function."
+        },
+        {
+          "tu": "NameError",
+          "am": "/neɪm ˈerə(r)/",
+          "nghia": "lỗi tên chưa định nghĩa",
+          "cau": "Python shows a NameError because t is not defined."
+        },
+        {
+          "tu": "affect",
+          "am": "/əˈfekt/",
+          "nghia": "ảnh hưởng",
+          "cau": "Changing a local variable does not affect the outside variable."
+        },
+        {
+          "tu": "leap year",
+          "am": "/liːp jɪə(r)/",
+          "nghia": "năm nhuận",
+          "cau": "2024 is a leap year."
+        }
+      ],
+      "ngonNgu": {
+        "for": [
+          {
+            "chucNang": {
+              "vi": "Giải thích phạm vi",
+              "en": "Explaining scope"
+            },
+            "mau": [
+              "x is a local variable, so we can only use it inside f.",
+              "n is a global variable because it is declared in the main program."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Dự đoán kết quả",
+              "en": "Predicting output"
+            },
+            "mau": [
+              "The program prints 5 because the function does not change the outside t.",
+              "After global t, the function changes t to 10."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Giải thích lỗi",
+              "en": "Explaining errors"
+            },
+            "mau": [
+              "We get a NameError because s is only defined inside the function.",
+              "The function cannot change k without the keyword global."
+            ]
+          },
+          {
+            "chucNang": {
+              "vi": "Mô tả hàm",
+              "en": "Describing a function"
+            },
+            "mau": [
+              "getB(A) takes a list and returns the negative numbers.",
+              "kiemtra(d, m, y) checks whether a date is valid."
+            ]
+          }
+        ],
+        "through": {
+          "vi": "Học sinh dùng tiếng Anh khi giải thích một biến dùng được ở đâu, dự đoán kết quả chương trình và giải thích lỗi NameError.",
+          "en": "Students use English when they explain where a variable can be used, predict program output and explain a NameError."
+        }
+      },
+      "c4": {
+        "content": {
+          "vi": "Biến cục bộ và biến toàn cục; phạm vi của biến; từ khoá global; bài thực hành với danh sách, xâu; ƯCLN, BCNN; hàm kiểm tra năm nhuận, ngày hợp lệ.",
+          "en": "Local and global variables; variable scope; the keyword global; practice with lists and strings; GCD, LCM; functions for leap years and valid dates."
+        },
+        "communication": {
+          "vi": "Giải thích phạm vi, dự đoán kết quả, giải thích lỗi, mô tả hàm.",
+          "en": "Explain scope, predict output, explain errors, describe functions."
+        },
+        "cognition": {
+          "vi": "Theo dõi giá trị của biến bên trong và bên ngoài hàm.",
+          "en": "Trace variable values inside and outside functions."
+        },
+        "culture": {
+          "vi": "Làm việc theo cặp; dùng AI để xin gợi ý, tự kiểm tra lại.",
+          "en": "Pair work; ask AI for hints and check by yourself."
+        }
+      },
+      "phieu": {
+        "tomTat": [
+          "A local variable is declared inside a function; we can only use it inside that function.",
+          "A global variable is declared in the main program; a function can read its value.",
+          "Assigning a variable inside a function creates a new local variable; the outside variable is not changed.",
+          "To change a global variable inside a function, declare it with the keyword global.",
+          "Using a local variable outside its function gives a NameError."
+        ],
+        "viDu": {
+          "de": "Predict the output: t = 5; def f(): t = 10; f(); print(t).",
+          "buoc": [
+            "Step 1 – Inside f, t = 10 creates a new local variable t.",
+            "Step 2 – The global t is still 5.",
+            "Step 3 – print(t) prints 5. With global t inside f, it would print 10."
+          ]
+        },
+        "cau": [
+          {
+            "loai": "chon",
+            "de": "Where is a local variable declared?",
+            "chon": [
+              "In the main program",
+              "Inside a function",
+              "In the def line only",
+              "Anywhere in the program"
+            ],
+            "dung": 1,
+            "dap": "B. Inside a function."
+          },
+          {
+            "loai": "ghep",
+            "de": "Match each word with its meaning.",
+            "cap": [
+              [
+                "scope",
+                "phạm vi"
+              ],
+              [
+                "local variable",
+                "biến cục bộ"
+              ],
+              [
+                "global variable",
+                "biến toàn cục"
+              ],
+              [
+                "leap year",
+                "năm nhuận"
+              ]
+            ],
+            "dap": "1 – phạm vi; 2 – biến cục bộ; 3 – biến toàn cục; 4 – năm nhuận."
+          },
+          {
+            "loai": "dungSai",
+            "de": "Decide whether each statement is true or false.",
+            "y": [
+              {
+                "en": "A function can read the value of a global variable.",
+                "dung": true
+              },
+              {
+                "en": "Using a local variable outside its function gives a NameError.",
+                "dung": true
+              },
+              {
+                "en": "Without global, t = 10 inside a function changes the outside t.",
+                "dung": false
+              },
+              {
+                "en": "The keyword global is written in the main program.",
+                "dung": false
+              }
+            ],
+            "dap": "T – T – F – F."
+          },
+          {
+            "loai": "dien",
+            "de": "To change a global variable inside a function, we use the keyword ______.",
+            "dap": "global."
+          },
+          {
+            "loai": "giaiThich",
+            "de": "Explain the difference between a local variable and a global variable. Write in English.",
+            "dap": "Example: A local variable is declared inside a function and can only be used there. A global variable is declared in the main program."
+          }
+        ],
+        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 28 (Phạm vi của biến)."
+      },
+      "danhGia": {
+        "vatLi": [
+          {
+            "vi": "Phân biệt được biến cục bộ và biến toàn cục.",
+            "en": "Tells local and global variables apart."
+          },
+          {
+            "vi": "Dùng đúng từ khoá global; dự đoán được kết quả chương trình.",
+            "en": "Uses global correctly; predicts program output."
+          },
+          {
+            "vi": "Viết được chương trình gồm nhiều hàm và chương trình chính.",
+            "en": "Writes programs with several functions and a main program."
+          }
+        ],
+        "ngonNgu": [
+          {
+            "vi": "Dùng đúng từ khoá: scope, local variable, global variable, inside, outside, affect.",
+            "en": "Uses the key words correctly: scope, local variable, global variable, inside, outside, affect."
+          },
+          {
+            "vi": "Giải thích lỗi bằng “We get a … because …”.",
+            "en": "Explains errors with “We get a … because …”."
+          }
+        ],
+        "exit": [
+          {
+            "vi": "Biến khai báo trong hàm là biến gì? Trả lời bằng tiếng Anh.",
+            "en": "What do we call a variable declared inside a function? Answer in English."
+          },
+          {
+            "vi": "Viết một câu giải thích từ khoá global dùng để làm gì.",
+            "en": "Write one sentence about what the keyword global does."
+          }
+        ]
+      }
+    },
+    "hoatDong": [
+      {
+        "ten": {
+          "vi": "Mở đầu: mục tiêu, từ vựng, ô chữ, biến dùng ở đâu?",
+          "en": "Warm-up: objectives, key words, crossword, where can we use a variable?"
+        },
+        "slide": [
+          1,
+          8
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Nắm mục tiêu; làm quen từ vựng; đặt vấn đề phạm vi của biến.",
+          "en": "Know the objectives; meet the key words; raise the question of scope."
+        },
+        "noiDung": {
+          "vi": "Mục tiêu; bảng 9 từ; ô chữ; khởi động; biến của hàm prime và chương trình chính; biến cục bộ, toàn cục; nội dung bài.",
+          "en": "Objectives; the 9-word list; the crossword; warm-up; variables of prime and of the main program; local and global variables; outline."
+        },
+        "sanPham": {
+          "vi": "HS chỉ ra biến nào thuộc hàm, biến nào thuộc chương trình chính.",
+          "en": "Ss say which variables belong to the function and which to the main program."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giới thiệu mục tiêu, đọc mẫu từ (slide 1–3), ô chữ (slide 4), khởi động (slide 5).",
+            "en": "T introduces the objectives, models the words (slides 1–3), runs the crossword (slide 4) and the warm-up (slide 5).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS quan sát chương trình prime (slide 6–7).",
+            "en": "Ss look at the prime program (slides 6–7).",
+            "noi": [
+              [
+                "Where is this variable declared? Inside or outside the function?",
+                "Biến này khai báo ở đâu? Trong hay ngoài hàm?"
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời.",
+            "en": "Ss answer.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV giới thiệu nội dung (slide 8).",
+            "en": "T shows the outline (slide 8).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 1: biến khai báo trong hàm",
+          "en": "New knowledge 1: variables declared inside a function"
+        },
+        "slide": [
+          9,
+          13
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Biết biến cục bộ chỉ dùng trong hàm.",
+          "en": "Know that local variables work only inside the function."
+        },
+        "noiDung": {
+          "vi": "Hoạt động 1; thử trên web; câu hỏi 1–2 SGK; câu hỏi nhanh 1.",
+          "en": "Activity 1; try it; textbook Questions 1–2; Quick check 1."
+        },
+        "sanPham": {
+          "vi": "Giải thích lỗi NameError.",
+          "en": "An explanation of the NameError."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 9.",
+            "en": "T presents slide 9.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS chạy ô web (slide 10), trả lời câu hỏi (slide 11–12).",
+            "en": "Ss run the cell (slide 10) and answer the questions (slides 11–12).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS làm câu hỏi nhanh 1 (slide 13).",
+            "en": "Ss do Quick check 1 (slide 13).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: biến khai báo trong hàm là biến cục bộ.",
+            "en": "T concludes: variables declared inside a function are local.",
+            "noi": [
+              [
+                "A local variable lives only inside its function.",
+                "Biến cục bộ chỉ tồn tại trong hàm của nó."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Hình thành kiến thức 2: biến ngoài hàm và từ khoá global",
+          "en": "New knowledge 2: outside variables and the keyword global"
+        },
+        "slide": [
+          14,
+          20
+        ],
+        "tiet": 1,
+        "mucTieu": {
+          "vi": "Dự đoán kết quả khi hàm đọc hoặc gán biến ngoài; dùng global.",
+          "en": "Predict output when a function reads or assigns an outside variable; use global."
+        },
+        "noiDung": {
+          "vi": "Ví dụ 1–2; từ khoá global; thử trên web; câu hỏi SGK; câu hỏi nhanh 2.",
+          "en": "Examples 1–2; the keyword global; try it; textbook question; Quick check 2."
+        },
+        "sanPham": {
+          "vi": "Dự đoán đúng kết quả ba chương trình.",
+          "en": "Correct predictions for three programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giảng slide 15–17.",
+            "en": "T presents slides 15–17.",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS dự đoán rồi chạy ô web (slide 18).",
+            "en": "Ss predict, then run the cell (slide 18).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trả lời câu hỏi (slide 19), câu hỏi nhanh 2 (slide 20).",
+            "en": "Ss answer the question (slide 19) and Quick check 2 (slide 20).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: muốn đổi biến toàn cục trong hàm phải khai báo global.",
+            "en": "T concludes: declare global to change a global variable inside a function.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Thực hành: lọc danh sách, đổi chữ hoa, chương trình nhiều hàm",
+          "en": "Hands-on practice: filter a list, change letter case, a program with several functions"
+        },
+        "slide": [
+          21,
+          31
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết chương trình gồm nhiều hàm và chương trình chính.",
+          "en": "Write a program with several functions and a main program."
+        },
+        "noiDung": {
+          "vi": "Nhiệm vụ 1–3 và làm mẫu; Nhap_Dulieu, getB, getC, chương trình chính; chạy trên web.",
+          "en": "Tasks 1–3 with demos; Nhap_Dulieu, getB, getC, the main program; run on the web."
+        },
+        "sanPham": {
+          "vi": "Chương trình nhiệm vụ 3 chạy đúng.",
+          "en": "A working Task 3 program."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao nhiệm vụ (slide 22–29).",
+            "en": "T sets the tasks (slides 22–29).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS viết theo cặp, chạy trên web (slide 31).",
+            "en": "Ss write in pairs and run on the web (slide 31).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS so với làm mẫu (slide 23, 25, 30); mô tả hàm: “getB(A) takes a list and returns …”.",
+            "en": "Ss compare with the demos (slides 23, 25, 30) and describe: “getB(A) takes a list and returns …”.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt: mỗi hàm làm một việc, chương trình chính gọi theo thứ tự.",
+            "en": "T concludes: each function does one job; the main program calls them in order.",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Luyện tập và vận dụng",
+          "en": "Practice and application"
+        },
+        "slide": [
+          32,
+          43
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Viết hàm với xâu, danh sách; ƯCLN, BCNN; kiểm tra năm nhuận, ngày hợp lệ; dùng AI có trách nhiệm.",
+          "en": "Write functions for strings and lists; GCD and LCM; leap years and valid dates; use AI responsibly."
+        },
+        "noiDung": {
+          "vi": "Bài tập 1–2 và làm mẫu; chạy đáp án; vận dụng 1–2 và làm mẫu; thử ngay; dùng AI khi học lập trình.",
+          "en": "Exercises 1–2 with demos; running answers; Applications 1–2 with demos; try it now; using AI when learning to code."
+        },
+        "sanPham": {
+          "vi": "Lời giải và chương trình vận dụng.",
+          "en": "Solutions and application programs."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV giao bài tập (slide 32, 34), vận dụng (slide 37, 39–40).",
+            "en": "T sets the exercises (slides 32, 34) and applications (slides 37, 39–40).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "HS làm, chạy kiểm tra (slide 36, 42).",
+            "en": "Ss solve and run checks (slides 36, 42).",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "HS trình bày, so với làm mẫu (slide 33, 35, 38, 41).",
+            "en": "Ss present and compare with the demos (slides 33, 35, 38, 41).",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV chốt; nhắc hỏi AI gợi ý, không chép lời giải (slide 43).",
+            "en": "T concludes; ask AI for hints, not full solutions (slide 43).",
+            "noi": [
+              [
+                "Well done. Let's note the key point.",
+                "Tốt lắm. Cùng ghi ý chính nhé."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ten": {
+          "vi": "Củng cố, tổng kết và giao nhiệm vụ",
+          "en": "Review, summary and homework"
+        },
+        "slide": [
+          44,
+          48
+        ],
+        "tiet": 2,
+        "mucTieu": {
+          "vi": "Củng cố bằng trò chơi; phiếu ra lớp.",
+          "en": "Consolidate with games; exit ticket."
+        },
+        "noiDung": {
+          "vi": "Ghép thẻ, Hộp quà, Đúng/Sai; tổng kết; Worksheet 28; chuẩn bị Bài 29.",
+          "en": "Matching, mystery boxes, true/false; summary; Worksheet 28; preparing Lesson 29."
+        },
+        "sanPham": {
+          "vi": "Kết quả trò chơi; phiếu ra lớp.",
+          "en": "Game results; exit tickets."
+        },
+        "toChuc": {
+          "chuyenGiao": {
+            "vi": "GV tổ chức trò chơi (slide 44–46), chiếu tổng kết (slide 47).",
+            "en": "T runs the games (slides 44–46) and shows the summary (slide 47).",
+            "noi": [
+              [
+                "Look at the slide and listen carefully.",
+                "Các em nhìn slide và nghe kĩ."
+              ]
+            ]
+          },
+          "thucHien": {
+            "vi": "Các đội chơi; HS làm phiếu ra lớp.",
+            "en": "Teams play; Ss do the exit ticket.",
+            "noi": [
+              [
+                "Work in pairs. You have three minutes.",
+                "Làm theo cặp. Các em có ba phút."
+              ]
+            ]
+          },
+          "baoCao": {
+            "vi": "Đội trả lời; hai HS đọc phiếu.",
+            "en": "Teams answer; two Ss read their tickets.",
+            "noi": [
+              [
+                "Who can tell us the answer?",
+                "Ai có thể cho cả lớp biết đáp án?"
+              ]
+            ]
+          },
+          "ketLuan": {
+            "vi": "GV nhận xét, giao Worksheet 28, dặn chuẩn bị Bài 29 (slide 48).",
+            "en": "T comments, sets Worksheet 28 and asks Ss to prepare Lesson 29 (slide 48).",
+            "noi": [
+              [
+                "See you next lesson.",
+                "Hẹn gặp lại bài sau."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  };
+})(window.BAI_GIANG);
