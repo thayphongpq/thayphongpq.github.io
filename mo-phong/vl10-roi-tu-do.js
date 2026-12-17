@@ -13,12 +13,13 @@
   function rVat() { return $("vat").value === "bong" ? 10 : 7; }
 
   function veBo(yVat, tHien) {
-    ctx.clearRect(0, 0, W, H);
-    ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, W, H);
+    MP.nen(ctx, W, H, 446);
     const xG = 260;
-    // giá đỡ và thước
-    ctx.fillStyle = "#8a6a43"; ctx.fillRect(xG - 70, 20, 12, 420); ctx.fillRect(xG - 130, 436, 200, 10);
-    ctx.fillStyle = "#fff7e0"; ctx.fillRect(xG - 58, Y0, 22, 0.9 * TL); ctx.strokeStyle = "#b9a47a"; ctx.strokeRect(xG - 58, Y0, 22, 0.9 * TL);
+    // giá đỡ kim loại, chân đế và thước
+    MP.bong(ctx); MP.kimLoai(ctx, xG - 70, 20, 12, 420); MP.bong(ctx, 0);
+    MP.bong(ctx); ctx.fillStyle = "#26384c"; ctx.beginPath(); ctx.roundRect(xG - 140, 432, 220, 14, 4); ctx.fill(); MP.bong(ctx, 0);
+    MP.bong(ctx, .5); ctx.fillStyle = "#fff8e6"; ctx.fillRect(xG - 58, Y0, 22, 0.9 * TL); MP.bong(ctx, 0);
+    ctx.strokeStyle = "#c9b48a"; ctx.strokeRect(xG - 58, Y0, 22, 0.9 * TL);
     ctx.fillStyle = "#5b6877"; ctx.font = "11px 'Be Vietnam Pro', Arial"; ctx.textAlign = "right"; ctx.textBaseline = "middle";
     for (let i = 0; i <= 90; i++) {
       const y = Y0 + i / 100 * TL; ctx.strokeStyle = "#5b6877"; ctx.beginPath();
@@ -26,14 +27,20 @@
       if (i % 10 === 0) ctx.fillText(MP.so(i / 100, 1), xG - 74, y);
     }
     // nam châm điện
-    ctx.fillStyle = "#555"; ctx.fillRect(xG - 70, 30, 100, 10); ctx.fillStyle = "#b33"; ctx.fillRect(xG - 14, 36, 28, 22);
+    MP.bong(ctx); MP.kimLoai(ctx, xG - 70, 30, 100, 10, true);
+    const gNc = ctx.createLinearGradient(xG - 14, 0, xG + 14, 0); gNc.addColorStop(0, "#8e1f1f"); gNc.addColorStop(.5, "#e04848"); gNc.addColorStop(1, "#8e1f1f");
+    ctx.fillStyle = gNc; ctx.beginPath(); ctx.roundRect(xG - 14, 36, 28, 22, 3); ctx.fill(); MP.bong(ctx, 0);
+    ctx.strokeStyle = "rgba(255,210,120,.8)"; for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.moveTo(xG - 14, 41 + i * 4.5); ctx.lineTo(xG + 14, 41 + i * 4.5); ctx.stroke(); }
     ctx.fillStyle = "#17283b"; ctx.textAlign = "left"; ctx.font = "12px 'Be Vietnam Pro', Arial";
     ctx.fillText(MP.t("Nam châm điện", "Electromagnet"), xG + 22, 46);
     // cổng quang E và F
     function cong(y, ten, sang) {
-      ctx.fillStyle = sang ? "#f2b632" : "#2b4a6b"; ctx.fillRect(xG - 30, y - 6, 12, 12); ctx.fillRect(xG + 18, y - 6, 12, 12);
-      ctx.fillStyle = "#2b4a6b"; ctx.fillRect(xG + 30, y - 2, 60, 4);
-      ctx.strokeStyle = sang ? "#f2b632" : "#e05a3a"; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(xG - 18, y); ctx.lineTo(xG + 18, y); ctx.stroke(); ctx.setLineDash([]);
+      MP.bong(ctx, .6); MP.kimLoai(ctx, xG + 30, y - 2, 60, 4, true);
+      ctx.fillStyle = "#22364d"; ctx.beginPath(); ctx.roundRect(xG - 32, y - 8, 14, 16, 3); ctx.roundRect(xG + 18, y - 8, 14, 16, 3); ctx.fill(); MP.bong(ctx, 0);
+      // đèn báo trên cổng: sáng vàng khi vật chắn tia
+      ctx.fillStyle = sang ? "#ffd34d" : "#56e07a"; if (sang) { ctx.shadowColor = "#ffcc33"; ctx.shadowBlur = 14; }
+      ctx.beginPath(); ctx.arc(xG + 25, y - 3, 2.6, 0, 7); ctx.fill(); MP.bong(ctx, 0);
+      ctx.strokeStyle = sang ? "#ffbf2e" : "rgba(235,60,40,.85)"; ctx.lineWidth = sang ? 2.5 : 1.5; ctx.setLineDash([4, 3]); ctx.beginPath(); ctx.moveTo(xG - 18, y); ctx.lineTo(xG + 18, y); ctx.stroke(); ctx.setLineDash([]); ctx.lineWidth = 1;
       ctx.fillStyle = "#17283b"; ctx.font = "600 13px 'Be Vietnam Pro', Arial"; ctx.fillText(ten, xG + 96, y + 1);
     }
     const yF = Y0 + s() * TL;
@@ -48,8 +55,8 @@
     // vật rơi
     const r = rVat(), yv = Math.min(yVat, 432 - r); ctx.beginPath(); ctx.arc(xG, yv, r, 0, 2 * Math.PI);
     const gr = ctx.createRadialGradient(xG - r / 3, yv - r / 3, 1, xG, yv, r);
-    if ($("vat").value === "bong") { gr.addColorStop(0, "#fff"); gr.addColorStop(1, "#f0a04b"); } else { gr.addColorStop(0, "#fff"); gr.addColorStop(1, "#6d7a88"); }
-    ctx.fillStyle = gr; ctx.fill(); ctx.strokeStyle = "#333"; ctx.stroke();
+    if ($("vat").value === "bong") { gr.addColorStop(0, "#fff"); gr.addColorStop(.5, "#ffc27a"); gr.addColorStop(1, "#e2801f"); } else { gr.addColorStop(0, "#ffffff"); gr.addColorStop(.35, "#c9d2db"); gr.addColorStop(1, "#4d5865"); }
+    MP.bong(ctx, .8); ctx.fillStyle = gr; ctx.fill(); MP.bong(ctx, 0); ctx.strokeStyle = "rgba(30,40,55,.6)"; ctx.stroke();
   }
 
   function veLai() { if (!dangRoi) veBo(Y0, 0); }
@@ -98,7 +105,7 @@
   }
 
   function veDoThi() {
-    ctxDt.clearRect(0, 0, 640, 300); ctxDt.fillStyle = "#fff"; ctxDt.fillRect(0, 0, 640, 300);
+    MP.nenDoThi(ctxDt, 640, 300);
     const x = du.map(function (p) { return p.t * p.t; }), y = du.map(function (p) { return p.s; });
     const xMax = Math.max(0.2, Math.max.apply(null, x.concat([0])) * 1.1);
     const day = [{ kieu: "diem", diem: du.map(function (p) { return [p.t * p.t, p.s]; }), mau: "#c8441b" }];

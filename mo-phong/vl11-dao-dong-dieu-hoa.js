@@ -37,7 +37,7 @@
   }
 
   function veTren() {
-    const c = ctx; c.clearRect(0, 0, 640, 290); c.fillStyle = "#fff"; c.fillRect(0, 0, 640, 290);
+    const c = ctx; MP.nen(c, 640, 290);
     if (thuThach) {
       c.fillStyle = "#5b6877"; c.font = "16px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.textBaseline = "middle";
       const n = MP.ngu(), vi = "Thử thách: hình chuyển động được ẩn, chỉ đọc đồ thị x(t)", en = "Challenge: the motion is hidden – use only the x–t graph";
@@ -60,8 +60,10 @@
     // cung góc pha
     c.strokeStyle = "#0b7a75"; c.beginPath(); const goc = ((th % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI); c.arc(cx, cy, 18, 0, -goc, true); c.stroke();
     c.strokeStyle = "#c8441b"; c.setLineDash([3, 3]); c.beginPath(); c.moveTo(mx, my); c.lineTo(px, cy); c.stroke(); c.setLineDash([]);
-    c.fillStyle = "#0b7a75"; c.beginPath(); c.arc(mx, my, 6, 0, 2 * Math.PI); c.fill();
-    c.fillStyle = "#c8441b"; c.beginPath(); c.arc(px, cy, 6, 0, 2 * Math.PI); c.fill();
+    // điểm M và P phát sáng nhẹ
+    c.shadowBlur = 12; c.shadowColor = "rgba(11,122,117,.7)"; c.fillStyle = "#0b7a75"; c.beginPath(); c.arc(mx, my, 7, 0, 2 * Math.PI); c.fill();
+    c.shadowColor = "rgba(200,68,27,.7)"; c.fillStyle = "#c8441b"; c.beginPath(); c.arc(px, cy, 7, 0, 2 * Math.PI); c.fill(); MP.bong(c, 0);
+    c.fillStyle = "#fff"; c.beginPath(); c.arc(mx - 2, my - 2, 2, 0, 7); c.arc(px - 2, cy - 2, 2, 0, 7); c.fill();
     c.font = "600 14px 'Be Vietnam Pro', Arial"; c.fillStyle = "#0b7a75"; c.fillText("M", mx + 12 * Math.cos(th), my - 12 * Math.sin(th) + 4);
     c.fillStyle = "#c8441b"; c.fillText("P", px, cy - 12);
     if ($("vecto").checked) {
@@ -72,12 +74,18 @@
     }
     // con lắc lò xo nằm ngang
     const x0 = 490, xm = x0 + xv * PX, yb = 175;
-    c.fillStyle = "#8a6a43"; c.fillRect(320, 95, 10, 95); c.fillRect(320, 190, 310, 6);
-    c.strokeStyle = "#5b6877"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(330, yb - 15);
+    // tường gạch có gạch chéo và mặt sàn nhẵn
+    MP.bong(c); MP.kimLoai(c, 320, 190, 310, 7, true); c.fillStyle = "#3a4f66"; c.fillRect(318, 92, 12, 100); MP.bong(c, 0);
+    c.strokeStyle = "rgba(255,255,255,.35)"; c.beginPath(); for (let i = 0; i < 6; i++) { c.moveTo(318, 100 + i * 16); c.lineTo(330, 92 + i * 16); } c.stroke();
+    const gLx = c.createLinearGradient(0, yb - 26, 0, yb - 4); gLx.addColorStop(0, "#9aa7b4"); gLx.addColorStop(.5, "#3c4a59"); gLx.addColorStop(1, "#9aa7b4");
+    c.strokeStyle = gLx; c.lineWidth = 2.6; c.lineJoin = "round"; c.beginPath(); c.moveTo(330, yb - 15);
     const dauLx = 330, cuoiLx = xm - 18, vong = 12;
     for (let i = 1; i <= vong * 2; i++) c.lineTo(dauLx + (cuoiLx - dauLx) * i / (vong * 2 + 1), yb - 15 + (i % 2 ? -9 : 9));
     c.lineTo(cuoiLx, yb - 15); c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#c8441b"; c.fillRect(xm - 18, yb - 33, 36, 36);
+    const gV = c.createLinearGradient(xm - 18, yb - 33, xm + 18, yb + 3); gV.addColorStop(0, "#f07a4f"); gV.addColorStop(1, "#a3320f");
+    MP.bong(c); c.fillStyle = gV; c.beginPath(); c.roundRect(xm - 18, yb - 33, 36, 36, 5); c.fill(); MP.bong(c, 0);
+    c.fillStyle = "rgba(255,255,255,.3)"; c.beginPath(); c.roundRect(xm - 14, yb - 30, 28, 7, 3); c.fill();
+    c.fillStyle = "#fff"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText("m", xm, yb - 10);
     c.strokeStyle = "#17283b"; c.setLineDash([3, 3]); c.beginPath(); c.moveTo(x0, 80); c.lineTo(x0, 205); c.stroke(); c.setLineDash([]);
     c.fillStyle = "#17283b"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     c.fillText(MP.t("Vị trí cân bằng O", "Equilibrium position O"), x0, 222);
@@ -87,7 +95,7 @@
   function khoang(m) { const b = MP.buocDep(m * 1.15, 2); return Math.ceil(m * 1.15 / b) * b; }
 
   function veDuoi() {
-    const c = ctxDt; c.clearRect(0, 0, 640, 460); c.fillStyle = "#fff"; c.fillRect(0, 0, 640, 460);
+    const c = ctxDt; MP.nenDoThi(c, 640, 460);
     const a = A(), Tv = T(), p = phi();
     if (thuThach) {
       veLuoiMin(c, { x: 50, y: 20, w: 570, h: 400 }, 0, 6, -11, 11);

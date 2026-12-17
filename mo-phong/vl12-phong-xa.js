@@ -30,23 +30,39 @@
   }
   function soCon() { let n = 0; for (let i = 0; i < conLai.length; i++) if (conLai[i]) n++; return n; }
 
+  /* Hình một hạt chưa phân rã (vẽ sẵn một lần rồi dán, để 2500 hạt vẫn chạy mượt) */
+  const khoHat = {};
+  function hat(r) {
+    const k = Math.round(r * 4) / 4;
+    if (khoHat[k]) return khoHat[k];
+    const d = Math.ceil(4 * k * 2), h = document.createElement("canvas"); h.width = h.height = d;
+    const c = h.getContext("2d"), m = d / 2, g = c.createRadialGradient(m - k * .35 * 2, m - k * .35 * 2, 0, m, m, m);
+    g.addColorStop(0, "#fff6d0"); g.addColorStop(.22, "#ffb347"); g.addColorStop(.45, "#f0701e"); g.addColorStop(.5, "rgba(240,112,30,.35)"); g.addColorStop(1, "rgba(240,112,30,0)");
+    c.fillStyle = g; c.fillRect(0, 0, d, d);
+    return (khoHat[k] = h);
+  }
   function veMau() {
-    const c = ctx; c.clearRect(0, 0, 640, 330); c.fillStyle = "#fff"; c.fillRect(0, 0, 640, 330);
+    const c = ctx;
+    // mẫu chất phóng xạ trên nền tối để hạt chưa phân rã phát sáng rõ
+    c.clearRect(0, 0, 640, 330);
+    const gN = c.createRadialGradient(320, 150, 20, 320, 150, 380); gN.addColorStop(0, "#1d3a57"); gN.addColorStop(1, "#0b1826");
+    c.fillStyle = gN; c.fillRect(0, 0, 640, 330);
     const cot = Math.ceil(Math.sqrt(N0)), o = Math.min(560 / cot, 290 / cot), r = Math.max(1.6, o * 0.36);
     const x0 = (640 - o * cot) / 2 + o / 2, y0 = 8 + o / 2;
     for (let i = 0; i < N0; i++) {
-      c.fillStyle = conLai[i] ? "#e8742a" : "#b8c4d0";
-      c.beginPath(); c.arc(x0 + (i % cot) * o, y0 + Math.floor(i / cot) * o, r, 0, 2 * Math.PI); c.fill();
+      const xi = x0 + (i % cot) * o, yi = y0 + Math.floor(i / cot) * o;
+      if (conLai[i]) c.drawImage(hat(r), xi - 2 * r, yi - 2 * r, 4 * r, 4 * r);
+      else { c.fillStyle = "#4a5d72"; c.beginPath(); c.arc(xi, yi, r * .8, 0, 2 * Math.PI); c.fill(); }
     }
     c.font = "13px 'Be Vietnam Pro', Arial"; c.textBaseline = "middle"; c.textAlign = "left";
-    c.fillStyle = "#e8742a"; c.beginPath(); c.arc(130, 316, 6, 0, 7); c.fill(); c.fillStyle = "#17283b"; c.fillText(MP.t("chưa phân rã", "undecayed") + " (" + (chat.biMat ? "X" : chat.me) + ")", 142, 316);
-    c.fillStyle = "#b8c4d0"; c.beginPath(); c.arc(370, 316, 6, 0, 7); c.fill(); c.fillStyle = "#17283b"; c.fillText(MP.t("đã phân rã", "decayed") + " (" + (chat.biMat ? "Y" : chat.con) + ")", 382, 316);
+    c.drawImage(hat(6), 118, 304, 24, 24); c.fillStyle = "#e9f1f8"; c.fillText(MP.t("chưa phân rã", "undecayed") + " (" + (chat.biMat ? "X" : chat.me) + ")", 142, 316);
+    c.fillStyle = "#4a5d72"; c.beginPath(); c.arc(370, 316, 5, 0, 7); c.fill(); c.fillStyle = "#e9f1f8"; c.fillText(MP.t("đã phân rã", "decayed") + " (" + (chat.biMat ? "Y" : chat.con) + ")", 382, 316);
   }
   function veDoThi() {
     const tMax = tCuoi(), ly = [];
     for (let i = 0; i <= 200; i++) { const tt = tMax * i / 200; ly.push([tt, P.nConLai(N0, chat.T, tt)]); }
     const day = [{ kieu: "duong", diem: ly, mau: "#0b7a75", net: [6, 4] }, { kieu: "diem", diem: diem, mau: "#e8742a", r: 2 }];
-    ctxDt.clearRect(0, 0, 640, 300); ctxDt.fillStyle = "#fff"; ctxDt.fillRect(0, 0, 640, 300);
+    MP.nenDoThi(ctxDt, 640, 300);
     const dv1 = dv(), ham = MP.doThi(ctxDt, { x: 60, y: 16, w: 560, h: 245 }, { xMin: 0, xMax: tMax, yMin: 0, yMax: N0, tenX: "t (" + dv1 + ")", tenY: "N", soLeX: tMax < 10 ? 1 : 0 }, day);
     if (!chat.biMat) {
       ctxDt.strokeStyle = "#9fb3c8"; ctxDt.setLineDash([2, 3]);
