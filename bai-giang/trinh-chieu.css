@@ -398,3 +398,12 @@ body.chu-to .slide.gon2 .ghep-the .cot-the { display: grid; grid-template-column
 /* Đoạn mã dài không tách được: thu riêng mã lệnh theo --ma (đặt trong vuaSlide) */
 body.chu-to .slide pre { font-size: calc(.85em * var(--ma, 1)); }
 body.chu-to .slide .py textarea, body.chu-to .slide .py__kq { font-size: calc(1em * var(--ma, 1)); }
+body.chu-to .slide .py__vao { font-size: calc(.93em * var(--ma, 1)); }
+body.chu-to .slide .py__nut { font-size: calc(1em * var(--ma, 1)); }
+body.chu-to .slide.py-ngang .py { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: .6em; align-items: start; }
+body.chu-to .slide.py-ngang .py > * { grid-column: 2; }
+body.chu-to .slide.py-ngang .py > .py__de { grid-column: 1 / -1; grid-row: 1; }
+body.chu-to .slide.py-ngang .py > .py__ma { grid-column: 1; grid-row: 2 / span 3; }
+body.chu-to .slide.py-ngang .py > .py__vao { grid-row: 2; margin-top: 0; }
+body.chu-to .slide.py-ngang .py > .py__nut { grid-row: 3; flex-wrap: wrap; }
+body.chu-to .slide.py-ngang .py > .py__kq { grid-row: 4; }

@@ -524,7 +524,7 @@
   function vuaSlide(e) {
     if (!body.classList.contains("chu-to") || !e || e.classList.contains("bia")) return false;
     boTrang(e);
-    e.classList.remove("vi-nho", "tran", "gon", "gon2"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh"); e.style.removeProperty("--tc"); e.style.removeProperty("--ma");
+    e.classList.remove("vi-nho", "tran", "gon", "gon2", "py-ngang"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh"); e.style.removeProperty("--tc"); e.style.removeProperty("--ma");
     var gioi = e.clientWidth * 9 / 16 + 2, thu = 1;
     if (caoNoiDung(e) <= gioi) return false;
     e.classList.add("vi-nho");
@@ -554,6 +554,7 @@
       boTrang(e);
       e.style.setProperty("--ma", buoc[b][0]); e.style.setProperty("--anh", buoc[b][1] + "vh");
       if (buoc[b][2] < 1) e.style.setProperty("--thu", buoc[b][2]);
+      if (b > 0) e.classList.add("py-ngang"); // ô chạy Python: mã bên trái, dữ liệu vào + nút bên phải
       if (caoNoiDung(e) <= gioi || chiaTrang(e, gioi)) return false;
     }
     e.classList.add("tran"); return true;
