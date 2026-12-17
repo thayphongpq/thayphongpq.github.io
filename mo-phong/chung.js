@@ -27,7 +27,7 @@
   MP.so = function (x, n) {
     if (!isFinite(x)) return "–";
     const s = Number(x).toFixed(n);
-    return ngu === "en" ? s : s.replace(".", ",");
+    return (ngu === "en" ? s : s.replace(".", ",")).replace(/^-/, "−");
   };
   /* Số ngẫu nhiên phân bố chuẩn (Box–Muller), dùng tạo sai số ngẫu nhiên của phép đo */
   MP.gauss = function (tb, lc) {
@@ -71,6 +71,7 @@
     ctx.textAlign = "center"; ctx.textBaseline = "top";
     for (let v = Math.ceil(tc.xMin / bx) * bx; v <= tc.xMax + 1e-9; v += bx) {
       ctx.beginPath(); ctx.moveTo(X(v), k.y); ctx.lineTo(X(v), k.y + k.h); ctx.stroke();
+      ctx.textAlign = Math.abs(v - tc.xMin) < bx / 100 ? "left" : "center";
       ctx.fillText(MP.so(v, tc.soLeX || 0), X(v), k.y + k.h + 4);
     }
     ctx.textAlign = "right"; ctx.textBaseline = "middle";

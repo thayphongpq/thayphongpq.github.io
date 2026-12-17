@@ -63,8 +63,8 @@
     c.font = "600 14px 'Be Vietnam Pro', Arial"; c.fillStyle = "#0b7a75"; c.fillText("M", mx + 12 * Math.cos(th), my - 12 * Math.sin(th) + 4);
     c.fillStyle = "#c8441b"; c.fillText("P", px, cy - 12);
     if ($("vecto").checked) {
-      const vv = D.v(a, Tv, p, t) / D.vMax(10, 0.5) * 900, aa = D.a(a, Tv, p, t) / D.aMax(10, 0.5) * 2500;
-      const sv = Math.max(-110, Math.min(110, vv)), sa = Math.max(-110, Math.min(110, aa));
+      // độ dài vectơ tỉ lệ với giá trị so với giá trị cực đại của chính dao động này
+      const sv = D.v(a, Tv, p, t) / D.vMax(a, Tv) * Math.max(40, 0.9 * R), sa = D.a(a, Tv, p, t) / D.aMax(a, Tv) * Math.max(40, 0.9 * R);
       muiTen(c, px, cy - 28, px + sv, cy - 28, "#2a5d8f", "v");
       muiTen(c, px, cy + 30, px + sa, cy + 30, "#8a3fb0", "a");
     }

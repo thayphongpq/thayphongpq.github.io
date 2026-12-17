@@ -18,7 +18,7 @@
   function dv() { return MP.ngu() === "en" ? chat.dvEn : chat.dv; }
   function phuongTrinh() {
     if (chat.biMat) return "X → Y + …";
-    return chat.me + " → " + chat.con + " + " + (chat.loai === "α" ? "⁴₂He (α)" : "⁰₋₁e + ⁰₀ν̃ (β⁻)");
+    return chat.me + " → " + chat.con + " + " + (chat.loai === "α" ? "⁴₂He (α)" : "⁰₋₁e + ⁰₀ν̄ (β⁻)");
   }
   function lai() {
     chat = CAC.find(function (c) { return c.ma === $("chat").value; });
@@ -45,7 +45,7 @@
   function veDoThi() {
     const tMax = tCuoi(), ly = [];
     for (let i = 0; i <= 200; i++) { const tt = tMax * i / 200; ly.push([tt, P.nConLai(N0, chat.T, tt)]); }
-    const day = [{ kieu: "duong", diem: ly, mau: "#0b7a75", net: [6, 4] }, { kieu: "diem", diem: diem, mau: "#e8742a", r: 2.5 }];
+    const day = [{ kieu: "duong", diem: ly, mau: "#0b7a75", net: [6, 4] }, { kieu: "diem", diem: diem, mau: "#e8742a", r: 2 }];
     ctxDt.clearRect(0, 0, 640, 300); ctxDt.fillStyle = "#fff"; ctxDt.fillRect(0, 0, 640, 300);
     const dv1 = dv(), ham = MP.doThi(ctxDt, { x: 60, y: 16, w: 560, h: 245 }, { xMin: 0, xMax: tMax, yMin: 0, yMax: N0, tenX: "t (" + dv1 + ")", tenY: "N", soLeX: tMax < 10 ? 1 : 0 }, day);
     if (!chat.biMat) {
@@ -53,14 +53,15 @@
       [1, 2, 3].forEach(function (k) { const x = ham.X(k * chat.T); ctxDt.beginPath(); ctxDt.moveTo(x, 16); ctxDt.lineTo(x, 261); ctxDt.stroke(); ctxDt.fillStyle = "#5b6877"; ctxDt.textAlign = "center"; ctxDt.fillText(k + "T", x, 284); });
       ctxDt.setLineDash([]);
     }
-    ctxDt.fillStyle = "#0b7a75"; ctxDt.textAlign = "right"; ctxDt.font = "12px 'Be Vietnam Pro', Arial";
-    ctxDt.fillText(MP.t("– – lí thuyết N₀·2^(−t/T)   ● mô phỏng", "– – theory N₀·2^(−t/T)   ● simulation"), 616, 30);
+    ctxDt.textAlign = "right"; ctxDt.font = "12px 'Be Vietnam Pro', Arial";
+    ctxDt.fillStyle = "#0b7a75"; ctxDt.fillText("– –  " + MP.t("lí thuyết", "theory") + "  N₀·2^(−t/T)", 612, 30);
+    ctxDt.fillStyle = "#e8742a"; ctxDt.fillText("●  " + MP.t("mô phỏng", "simulation"), 612, 48);
   }
   function soLieu() {
     const n = soCon(), o = $("so-lieu"); o.textContent = "";
     const H = P.lambda(chat.T) * n, dv1 = dv();
     [["t", MP.so(t, chat.T < 10 ? 2 : 0) + " " + dv1], ["N", String(n)], [MP.t("Đã phân rã", "Decayed"), String(N0 - n)], ["N/N₀", MP.so(n / N0 * 100, 1) + " %"],
-      ["H = λN", chat.biMat ? "?" : MP.so(H, H < 1 ? 3 : 1) + " /" + (dv1 === "days" ? "day" : dv1 === "years" ? "year" : dv1)]].forEach(function (k) {
+      ["H = λN", chat.biMat ? "?" : MP.so(H, H < 1 ? 3 : 1) + " " + (dv1 === "days" ? "decays/day" : dv1 === "years" ? "decays/year" : "phân rã/" + dv1)]].forEach(function (k) {
       const d = document.createElement("div"), s = document.createElement("small"), b = document.createElement("b");
       s.textContent = k[0]; b.textContent = k[1]; d.appendChild(s); d.appendChild(b); o.appendChild(d);
     });
@@ -86,7 +87,9 @@
       const tDung = tCuoi(), b = Math.min(buoc, tDung - t);
       // ghi mốc đúng lúc t = kT: dừng bước tại mốc nếu bước vượt qua mốc
       const mocKe = moc <= 4 && !chat.biMat ? moc * chat.T : Infinity, b2 = Math.min(b, mocKe - t);
-      P.buoc(conLai, chat.T, b2); t += b2; diem.push([t, soCon()]); ghiMoc();
+      P.buoc(conLai, chat.T, b2); t += b2;
+      if (t - diem[diem.length - 1][0] >= tCuoi() / 250 || t >= tDung - 1e-12) diem.push([t, soCon()]);
+      ghiMoc();
       if (t >= tDung - 1e-12) { chay = false; datNut(); }
     }
     truoc = now;

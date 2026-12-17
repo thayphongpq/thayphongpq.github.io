@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Rơi tự do – Đo gia tốc rơi tự do | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
 <meta name="description" content="Mô phỏng thí nghiệm đo gia tốc rơi tự do bằng cổng quang điện và đồng hồ đo thời gian hiện số (Vật lí 10, Bài 10, 11 – Kết nối tri thức). Song ngữ Việt – Anh.">
-<link rel="stylesheet" href="chung.css?v=1">
+<link rel="stylesheet" href="chung.css?v=2">
 </head>
 <body class="ng-song">
 <header class="dau">
@@ -32,6 +32,7 @@
     <section>
       <div class="hop dieu-khien">
         <div class="dong-ho" id="dongho" aria-live="polite">0.000 s</div>
+        <p class="ghi-chu"><span class="vi">Đồng hồ đo từ lúc thả vật ở E đến lúc vật chắn tia sáng ở F.</span><span class="en dong">The timer runs from the release at E until the object blocks the beam at F.</span></p>
         <div class="dk-dong">
           <label for="s"><span><span class="vi">Khoảng cách EF</span><span class="en">Distance EF</span>, s</span><output id="s-ra">0,500 m</output></label>
           <input type="range" id="s" min="0.10" max="0.90" step="0.05" value="0.50">
@@ -78,8 +79,8 @@
   </div>
 </main>
 <footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Giá trị g đặt sẵn 9,78 m/s² (gần đúng ở Việt Nam); thời gian đo có sai số ngẫu nhiên khoảng 0,002 s như đồng hồ thật.</span><span class="en dong">Simulation written for Góc Lý - Tin. g is set to 9.78 m/s²; timer readings include a random error of about 0.002 s, as with a real timer.</span></footer>
-<script src="chung.js?v=1"></script>
+<script src="chung.js?v=2"></script>
 <script src="loi/roi-tu-do.js?v=1"></script>
-<script src="vl10-roi-tu-do.js?v=1"></script>
+<script src="vl10-roi-tu-do.js?v=2"></script>
 </body>
 </html>

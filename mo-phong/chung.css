@@ -48,6 +48,8 @@ select { width: 100%; padding: 6px 8px; border: 1px solid var(--vien); border-ra
 .nut:disabled { opacity: .45; cursor: not-allowed; }
 .nut--ly { background: var(--ly); }
 .nut--phu { background: #fff; color: var(--sau); border: 1px solid var(--sau); }
+.nut .en { color: inherit; opacity: .85; }
+.ghi-chu { margin: -4px 0 0; color: var(--mo); font-size: .85rem; }
 
 .dong-ho { font-family: Consolas, "Courier New", monospace; font-size: 2rem; background: #10202f; color: #6cf08a; padding: 6px 14px; border-radius: 8px; letter-spacing: 2px; text-align: right; }
 .so-lieu { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }

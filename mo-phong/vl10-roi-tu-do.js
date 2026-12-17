@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   const R = window.RoiTuDo, $ = function (id) { return document.getElementById(id); };
-  const G = 9.78, SAI_SO_T = 0.0015, W = 640, H = 460, Y0 = 70, TL = 400; // TL: số điểm ảnh cho 1 m
+  const G = 9.78, SAI_SO_T = 0.002, W = 640, H = 460, Y0 = 70, TL = 400; // TL: số điểm ảnh cho 1 m
   const cv = $("cv"), dt = $("dt");
   let ctx = MP.ve(cv, W, H), ctxDt = MP.ve(dt, 640, 300);
   const du = []; // các lần đo: {s, t}
@@ -50,10 +50,6 @@
     const gr = ctx.createRadialGradient(xG - r / 3, yv - r / 3, 1, xG, yv, r);
     if ($("vat").value === "bong") { gr.addColorStop(0, "#fff"); gr.addColorStop(1, "#f0a04b"); } else { gr.addColorStop(0, "#fff"); gr.addColorStop(1, "#6d7a88"); }
     ctx.fillStyle = gr; ctx.fill(); ctx.strokeStyle = "#333"; ctx.stroke();
-    if (tHien !== undefined) {
-      ctx.fillStyle = "#17283b"; ctx.font = "12px 'Be Vietnam Pro', Arial"; ctx.textAlign = "left";
-      ctx.fillText(MP.t("Đồng hồ đo thời gian hiện số: đo từ khi thả (E) đến khi vật chắn F", "Digital timer: from release at E until the object blocks F"), 12, 452);
-    }
   }
 
   function veLai() { if (!dangRoi) veBo(Y0, 0); }
