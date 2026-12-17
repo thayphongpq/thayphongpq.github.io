@@ -294,6 +294,7 @@
     if (s.phut) e.appendChild(tao("span", "phut", "⏱ " + s.phut + "'"));
     if (s.hd) e.appendChild(cap(s.hd, "div")).classList.add("hd");
     if (s.tieu) e.appendChild(cap(s.tieu, "h2"));
+    e._dau = e.children.length; /* phần đầu slide (nhãn, tiêu đề) lặp lại ở mọi trang con khi chia slide dài */
     (s.khoi || []).forEach(function (k) { dungKhoi(k, e); });
     san.appendChild(e);
     return e;
@@ -467,7 +468,7 @@
   /* ---------- Chuyển slide, ngôn ngữ, đồng bộ hai cửa sổ ---------- */
   var hienTai = 0, ngu = lay("ngu") || "song", dk = null, cauDangChieu = null;
   var kenh = "BroadcastChannel" in window ? new BroadcastChannel(KHOA) : null;
-  function gui() { if (kenh) kenh.postMessage({ s: hienTai, b: dk ? dk.buoc : 0, ngu: ngu, cau: cauDangChieu }); }
+  function gui() { if (kenh) kenh.postMessage({ s: hienTai, b: dk ? dk.buoc : 0, t: slides[hienTai]._trang || 0, ngu: ngu, cau: cauDangChieu }); }
   if (kenh) kenh.onmessage = function (e) {
     var d = e.data || {};
     if (d.hoi) {
@@ -477,6 +478,7 @@
     }
     if (typeof d.ngu === "string" && d.ngu !== ngu) datNgu(d.ngu, true);
     if (typeof d.s === "number" && d.s !== hienTai) den(d.s, true, d.b);
+    if (typeof d.t === "number" && slides[hienTai]._soTrang > 1 && d.t !== slides[hienTai]._trang) hienTrang(slides[hienTai], d.t);
     else if (dk && typeof d.b === "number" && d.b !== dk.buoc) {
       if (d.b === dk.buoc + 1) dk.tien(); else dk.denBuoc(d.b);
     }
@@ -489,7 +491,7 @@
     }
   };
   function capNhatSo() {
-    var phu = dk && dk.soBuoc ? " · bước " + dk.buoc + "/" + dk.soBuoc : "";
+    var e0 = slides[hienTai], phu = dk && dk.soBuoc ? " · bước " + dk.buoc + "/" + dk.soBuoc : e0._soTrang > 1 ? " · phần " + (e0._trang + 1) + "/" + e0._soTrang : "";
     document.querySelector(".duoi .so").textContent = (hienTai + 1) + " / " + slides.length + phu;
   }
   // buoc: số bước hiệu ứng cần hiện sẵn (true = hiện hết, dùng khi lùi về slide trước)
@@ -511,7 +513,7 @@
     document.querySelector(".duoi .tien-do i").style.width = (100 * (i + 1) / slides.length) + "%";
     dungDoc();
     dungGiang(s);
-    if (!s.ppt) vuaSlide(slides[i]);
+    if (!s.ppt) { vuaSlide(slides[i]); if (buoc === true && slides[i]._soTrang > 1) hienTrang(slides[i], slides[i]._soTrang - 1); capNhatSo(); }
     san.scrollTop = 0;
     if (!mayChieu) luu("slide", String(i));
     if (!khongGui) gui();
@@ -521,21 +523,108 @@
   function caoNoiDung(e) { var m = e.style.minHeight; e.style.minHeight = "0"; var h = e.scrollHeight; e.style.minHeight = m; return h; }
   function vuaSlide(e) {
     if (!body.classList.contains("chu-to") || !e || e.classList.contains("bia")) return false;
+    boTrang(e);
     e.classList.remove("vi-nho", "tran"); e.style.removeProperty("--thu");
     var gioi = e.clientWidth * 9 / 16 + 2, thu = 1;
     if (caoNoiDung(e) <= gioi) return false;
     e.classList.add("vi-nho");
     while (caoNoiDung(e) > gioi && thu > 0.93) { thu = Math.max(0.93, thu - 0.01); e.style.setProperty("--thu", thu); }
-    if (caoNoiDung(e) > gioi) { e.classList.add("tran"); return true; }
-    return false;
+    if (caoNoiDung(e) <= gioi) return false;
+    // Vẫn dài: giữ chữ 28 pt, chia nội dung thành các phần (trang con) vừa khung; phím → / ← lật từng phần.
+    e.style.removeProperty("--thu");
+    if (chiaTrang(e, gioi)) return false;
+    e.classList.add("tran"); return true;
+  }
+  // ---- Chia slide dài thành phần (trang con). Số slide không đổi nên KHBD giữ nguyên số slide. ----
+  function thanCon(e) { return Array.prototype.slice.call(e.children, e._dau || 0); }
+  function caoKhoi(c) {
+    var cs = getComputedStyle(c), r = c.getBoundingClientRect();
+    return r.height + (parseFloat(cs.marginTop) || 0) + (parseFloat(cs.marginBottom) || 0);
+  }
+  function boTrang(e) {
+    thanCon(e).forEach(function (c) { c.classList.remove("an-trang"); });
+    if (e._goc) { // ghép lại bảng/danh sách đã tách
+      e._goc.forEach(function (g) { g.manh[0].parentNode.insertBefore(g.goc, g.manh[0]); g.manh.forEach(function (m) { m.remove(); }); });
+      e._goc = null;
+    }
+    e._soTrang = 0; e._trang = 0;
+  }
+  // Tách bảng (theo hàng, lặp lại hàng tiêu đề) hoặc danh sách (theo mục) thành các mảnh cao không quá cho.
+  function tachKhoi(e, c, cho) {
+    var bang = c.tagName === "TABLE" ? c : (c.children.length === 1 && c.firstElementChild.tagName === "TABLE" ? c.firstElementChild : null);
+    var ds = /^(UL|OL)$/.test(c.tagName) ? c : null;
+    if (!bang && !ds) return [c];
+    var hang, dau = null;
+    if (bang) {
+      var tb = bang.tBodies[0]; if (!tb) return [c];
+      hang = Array.prototype.slice.call(tb.rows);
+      dau = bang.tHead;
+      if (!dau && hang.length > 1 && hang[0].querySelector("th")) { dau = hang[0]; hang = hang.slice(1); }
+    } else hang = Array.prototype.slice.call(ds.children);
+    if (hang.length < 2) return [c];
+    var coDinh = caoKhoi(c) - hang.reduce(function (t, h) { return t + h.getBoundingClientRect().height; }, 0);
+    var nhom = [[]], cao = coDinh;
+    hang.forEach(function (h) {
+      var hh = h.getBoundingClientRect().height + (ds ? (parseFloat(getComputedStyle(h).marginTop) || 0) + (parseFloat(getComputedStyle(h).marginBottom) || 0) : 0);
+      if (nhom[nhom.length - 1].length && cao + hh > cho) { nhom.push([]); cao = coDinh; }
+      nhom[nhom.length - 1].push(h); cao += hh;
+    });
+    if (nhom.length < 2) return [c];
+    var dem = 0, manh = nhom.map(function (n) {
+      var v = c.cloneNode(false), dich = v;
+      if (bang && bang !== c) { dich = bang.cloneNode(false); v.appendChild(dich); }
+      if (bang) {
+        if (bang.caption) dich.appendChild(bang.caption.cloneNode(true));
+        if (bang.tHead) dich.appendChild(bang.tHead.cloneNode(true));
+        var tb2 = document.createElement("tbody");
+        if (!bang.tHead && dau) tb2.appendChild(dau.cloneNode(true));
+        n.forEach(function (h) { tb2.appendChild(h.cloneNode(true)); });
+        dich.appendChild(tb2);
+      } else {
+        if (c.tagName === "OL") v.start = (c.start || 1) + dem;
+        n.forEach(function (h) { v.appendChild(h.cloneNode(true)); });
+      }
+      dem += n.length;
+      return v;
+    });
+    manh.forEach(function (m) { c.parentNode.insertBefore(m, c); });
+    c.remove();
+    (e._goc = e._goc || []).push({ goc: c, manh: manh });
+    return manh;
+  }
+  function chiaTrang(e, gioi) {
+    var con = thanCon(e); if (!con.length) return false;
+    var cs = getComputedStyle(e), duoi = parseFloat(cs.paddingBottom) || 0;
+    var dau = con[0].getBoundingClientRect().top - (parseFloat(getComputedStyle(con[0]).marginTop) || 0) - e.getBoundingClientRect().top;
+    var cho = (gioi - dau - duoi) * 0.97;
+    if (cho < 80) return false;
+    var khoi = [];
+    con.forEach(function (c) { khoi = khoi.concat(caoKhoi(c) > cho ? tachKhoi(e, c, cho) : [c]); });
+    var trang = 0, cao = 0;
+    khoi.forEach(function (c) {
+      var h = caoKhoi(c);
+      if (cao > 0 && cao + h > cho) { trang++; cao = 0; }
+      c._phan = trang; cao += h;
+    });
+    e._soTrang = trang + 1;
+    var vua = true;
+    for (var k = 0; k < e._soTrang; k++) { hienTrang(e, k); if (caoNoiDung(e) > gioi) vua = false; }
+    hienTrang(e, 0);
+    return vua;
+  }
+  function hienTrang(e, k) {
+    if (!e._soTrang) return;
+    e._trang = Math.max(0, Math.min(e._soTrang - 1, k));
+    thanCon(e).forEach(function (c) { c.classList.toggle("an-trang", c._phan !== e._trang); });
+    if (e === slides[hienTai]) { san.scrollTop = 0; capNhatSo(); }
   }
   window.addEventListener("resize", function () { if (slides[hienTai] && !BG.slides[hienTai].ppt) vuaSlide(slides[hienTai]); });
   // Kiểm tra tràn chữ cả bài: mở trang với ?kiem-chu (in danh sách slide tràn ở cuối trang).
   if (/[?&]kiem-chu/.test(location.search)) setTimeout(function kiem() {
-    var ds = [], nho = [], i = 0;
+    var ds = [], nho = [], chia = [], i = 0;
     (function buoc() {
       if (i >= slides.length) {
-        var o = tao("pre", "", "KIỂM TRA CHỮ " + BG.ma + ": " + (ds.length ? "tràn ở slide " + ds.join(", ") : "không slide nào tràn") +
+        var o = tao("pre", "", "KIỂM TRA CHỮ " + BG.ma + ": " + (ds.length ? "tràn ở slide " + ds.join(", ") : "không slide nào tràn") + (chia.length ? " | chia phần: " + chia.join(", ") : "") +
           (nho.length ? " | slide PowerPoint gốc có khung chật, tiếng Anh dưới 26 pt: " + nho.join(", ") : ""));
         o.id = "bao-cao-chu"; o.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#000;margin:0;padding:8px;font:14px monospace;white-space:pre-wrap";
         document.body.appendChild(o);
@@ -559,6 +648,7 @@
       setTimeout(function () {
         var e = slides[i], tran = BG.slides[i].ppt ? e.querySelectorAll(".ppt-chu.tran").length > 0 : e.classList.contains("tran");
         if (tran) ds.push(i + 1);
+        if (!BG.slides[i].ppt && e._soTrang > 1) chia.push((i + 1) + "(" + e._soTrang + ")");
         if (BG.slides[i].ppt && e.querySelectorAll(".ppt-chu.nho").length) nho.push(i + 1);
         i++; buoc();
       }, BG.slides[i].ppt ? 350 : 40);
@@ -566,10 +656,14 @@
   }, 800);
   function tien() {
     if (dk && dk.tien()) { capNhatSo(); gui(); return; }
+    var e = slides[hienTai];
+    if (e._soTrang > 1 && e._trang < e._soTrang - 1) { hienTrang(e, e._trang + 1); gui(); return; }
     if (hienTai < slides.length - 1) den(hienTai + 1);
   }
   function lui() {
     if (dk && dk.lui()) { capNhatSo(); gui(); return; }
+    var e = slides[hienTai];
+    if (e._soTrang > 1 && e._trang > 0) { hienTrang(e, e._trang - 1); gui(); return; }
     if (hienTai > 0) den(hienTai - 1, false, true);
   }
   function chuyenTuLienKet(d) {

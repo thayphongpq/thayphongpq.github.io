@@ -378,3 +378,5 @@ body.chu-to .hoi .chon { grid-template-columns: 1fr 1fr; gap: .25em .4em; }
 body.chu-to .hoi .chon button { padding: .2em .5em; }
 body.chu-to .hoi .phan-hoi { margin-top: .15em; min-height: 0; }
 body.chu-to .slide .nhan-them { top: .3em; right: 4.2em; font-size: .45em; }
+/* Slide dài được chia thành phần (trang con): chỉ hiện phần đang chiếu. */
+.slide > .an-trang { display: none !important; }
