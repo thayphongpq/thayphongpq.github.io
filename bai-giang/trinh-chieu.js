@@ -621,7 +621,7 @@
     var cs = getComputedStyle(e), duoi = parseFloat(cs.paddingBottom) || 0;
     var dau = con[0].getBoundingClientRect().top - (parseFloat(getComputedStyle(con[0]).marginTop) || 0) - e.getBoundingClientRect().top;
     var cho = (gioi - dau - duoi) * 0.97;
-    if (cho < 80) return false;
+    if (cho < 80) { e._dbg = "cho" + Math.round(cho); return false; }
     var khoi = [];
     function tach(c, sau) { // tách khối quá cao, rồi tách tiếp mảnh vẫn quá cao (tối đa 3 lớp)
       if (sau > 2 || caoKhoi(c) <= cho) return [c];
@@ -639,6 +639,7 @@
     var vua = true;
     for (var k = 0; k < e._soTrang; k++) { hienTrang(e, k); if (caoNoiDung(e) > gioi) vua = false; }
     hienTrang(e, 0);
+    e._dbg = "g" + Math.round(gioi) + " d" + Math.round(dau) + " c" + Math.round(cho) + " n" + khoi.length + " h" + khoi.map(function (c) { return Math.round(caoKhoi(c)); }).join("/") + " s" + caoNoiDung(e);
     return vua;
   }
   function hienTrang(e, k) {
@@ -691,7 +692,7 @@
       }, BG.slides[i].ppt ? 350 : 40);
       function buoc2() {
         var e = slides[i], tran = BG.slides[i].ppt ? e.querySelectorAll(".ppt-chu.tran").length > 0 : e.classList.contains("tran");
-        if (tran) ds.push(i + 1);
+        if (tran) ds.push((i + 1) + (e._dbg && /[?&]kiem-chu=dbg/.test(location.search) ? "[" + e._dbg + "]" : ""));
         if (!BG.slides[i].ppt && e._soTrang > 1) chia.push((i + 1) + "(" + e._soTrang + ")");
         if (BG.slides[i].ppt && e.querySelectorAll(".ppt-chu.nho").length) nho.push(i + 1);
         i++; buoc();
