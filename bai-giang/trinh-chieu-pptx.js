@@ -44,10 +44,17 @@
   var boNho = {};
   function taiXml(duongDan) {
     if (!boNho[duongDan]) {
-      boNho[duongDan] = fetch(G.goc + duongDan.split("/").map(encodeURIComponent).join("/")).then(function (r) {
-        if (!r.ok) throw new Error("Không tải được " + duongDan);
-        return r.text();
-      }).then(function (t) { return new DOMParser().parseFromString(t, "application/xml"); });
+      var url = G.goc + duongDan.split("/").map(encodeURIComponent).join("/");
+      var thu = function (lan) { // mạng chập chờn / máy chủ tạm từ chối: thử lại tối đa 3 lần
+        return fetch(url).then(function (r) {
+          if (!r.ok) throw new Error("Không tải được " + duongDan);
+          return r.text();
+        }).catch(function (loi) {
+          if (lan >= 3) throw loi;
+          return new Promise(function (ok) { setTimeout(ok, 800 * (lan + 1)); }).then(function () { return thu(lan + 1); });
+        });
+      };
+      boNho[duongDan] = thu(0).then(function (t) { return new DOMParser().parseFromString(t, "application/xml"); });
     }
     return boNho[duongDan];
   }
