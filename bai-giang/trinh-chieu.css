@@ -394,3 +394,7 @@ body.chu-to .slide.gon .ghep-the .cot-the { gap: calc(.35em * var(--tc, 1)); }
 body.chu-to .slide.gon .ghep-the .the { padding: calc(.45em * var(--tc, 1)) .6em; line-height: 1.15; }
 body.chu-to .slide.gon .ghep-the .trang-thai { margin-bottom: .25em; }
 body.chu-to .slide.gon2 .ghep-the .cot-the { display: grid; grid-template-columns: 1fr 1fr; }
+
+/* Đoạn mã dài không tách được: thu riêng mã lệnh theo --ma (đặt trong vuaSlide) */
+body.chu-to .slide pre { font-size: calc(.85em * var(--ma, 1)); }
+body.chu-to .slide .py textarea, body.chu-to .slide .py__kq { font-size: calc(1em * var(--ma, 1)); }

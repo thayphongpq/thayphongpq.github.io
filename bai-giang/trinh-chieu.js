@@ -524,7 +524,7 @@
   function vuaSlide(e) {
     if (!body.classList.contains("chu-to") || !e || e.classList.contains("bia")) return false;
     boTrang(e);
-    e.classList.remove("vi-nho", "tran", "gon", "gon2"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh"); e.style.removeProperty("--tc");
+    e.classList.remove("vi-nho", "tran", "gon", "gon2"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh"); e.style.removeProperty("--tc"); e.style.removeProperty("--ma");
     var gioi = e.clientWidth * 9 / 16 + 2, thu = 1;
     if (caoNoiDung(e) <= gioi) return false;
     e.classList.add("vi-nho");
@@ -548,6 +548,14 @@
       e.classList.add("tran"); return true;
     }
     if (chiaTrang(e, gioi)) return false;
+    // Còn khối không tách được mà quá cao (đoạn mã dài, hình to): thu mã lệnh và hình, chữ tiếng Anh không dưới 26 pt, rồi chia lại
+    var buoc = [[0.85, 34, 1], [0.75, 28, 0.93], [0.65, 22, 0.93]];
+    for (var b = 0; b < buoc.length; b++) {
+      boTrang(e);
+      e.style.setProperty("--ma", buoc[b][0]); e.style.setProperty("--anh", buoc[b][1] + "vh");
+      if (buoc[b][2] < 1) e.style.setProperty("--thu", buoc[b][2]);
+      if (caoNoiDung(e) <= gioi || chiaTrang(e, gioi)) return false;
+    }
     e.classList.add("tran"); return true;
   }
   // ---- Chia slide dài thành phần (trang con). Số slide không đổi nên KHBD giữ nguyên số slide. ----
@@ -650,9 +658,9 @@
       return m.reduce(function (t, x) { return t.concat(tach(x, sau + 1)); }, []);
     }
     con.forEach(function (c) { khoi = khoi.concat(tach(c, 0)); });
-    var trang = 0, cao = 0;
+    var trang = 0, cao = 0, ds = [];
     khoi.forEach(function (c) {
-      var h = caoKhoi(c);
+      var h = caoKhoi(c); ds.push(Math.round(h));
       if (cao > 0 && cao + h > cho) { trang++; cao = 0; }
       c._phan = trang; cao += h;
     });
@@ -660,7 +668,7 @@
     var vua = true;
     for (var k = 0; k < e._soTrang; k++) { hienTrang(e, k); if (caoNoiDung(e) > gioi) vua = false; }
     hienTrang(e, 0);
-    e._dbg = "g" + Math.round(gioi) + " d" + Math.round(dau) + " c" + Math.round(cho) + " n" + khoi.length + " h" + khoi.map(function (c) { return Math.round(caoKhoi(c)); }).join("/") + " s" + caoNoiDung(e);
+    e._dbg = "g" + Math.round(gioi) + " d" + Math.round(dau) + " c" + Math.round(cho) + " n" + khoi.length + " h" + ds.join("/") + " s" + caoNoiDung(e);
     return vua;
   }
   function hienTrang(e, k) {
