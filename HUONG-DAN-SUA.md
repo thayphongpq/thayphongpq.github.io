@@ -97,3 +97,5 @@ khung chữ có kích thước cố định nên trang lùi dần cỡ tiếng A
 **Kiểm tra.** Mở bài với `?kiem-chu`, ví dụ `bai-giang/tin10-bai05.html?kiem-chu`: trang tự lật hết các slide
 rồi ghi ở cuối trang slide nào còn tràn và slide PowerPoint nào tiếng Anh dưới 26 pt.
 `?kiem-chu=tat-ca` mở ở Bài 1 thì kiểm lần lượt cả khối, gom kết quả ở bài cuối.
+
+**Slide dài tự chia phần (17/12/2026).** Slide web nào vẫn dài hơn khung 16:9 sau khi thu tiếng Việt thì trang tự chia thành các *phần* vừa khung: bảng chia theo hàng (lặp lại hàng tiêu đề), danh sách chia theo mục, hộp “Ghi nhớ” lặp lại nhãn ở mỗi phần; có hình thì thu hình trước (tới 24vh), không thu chữ. Phím → / ← lật từng phần rồi mới sang slide khác; góc dưới hiện “phần k/n”. **Số slide không đổi**, nên KHBD và bản Word giữ nguyên số slide. Slide trò chơi không chia (giữ nguyên một trang). Mã nằm ở `vuaSlide`, `chiaTrang`, `tachKhoi` trong `bai-giang/trinh-chieu.js`. `?kiem-chu=dbg` in thêm số đo của slide còn tràn.
