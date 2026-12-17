@@ -524,7 +524,7 @@
   function vuaSlide(e) {
     if (!body.classList.contains("chu-to") || !e || e.classList.contains("bia")) return false;
     boTrang(e);
-    e.classList.remove("vi-nho", "tran", "gon"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh"); e.style.removeProperty("--tc");
+    e.classList.remove("vi-nho", "tran", "gon", "gon2"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh"); e.style.removeProperty("--tc");
     var gioi = e.clientWidth * 9 / 16 + 2, thu = 1;
     if (caoNoiDung(e) <= gioi) return false;
     e.classList.add("vi-nho");
@@ -541,6 +541,9 @@
     if (e.querySelector(".tro-choi")) { // trò chơi giữ nguyên một trang: gọn bảng điểm, thu ô chữ/thẻ (không thu lời dẫn)
       e.style.setProperty("--thu", 0.93); e.classList.add("gon");
       for (var tc = 0.95; tc >= 0.6 && caoNoiDung(e) > gioi; tc -= 0.05) e.style.setProperty("--tc", tc.toFixed(2));
+      if (caoNoiDung(e) <= gioi) return false;
+      e.classList.add("gon2"); // còn cao: thẻ ghép xếp 2 cột mỗi bên
+      for (tc = 1; tc >= 0.6 && caoNoiDung(e) > gioi; tc -= 0.05) e.style.setProperty("--tc", tc.toFixed(2));
       if (caoNoiDung(e) <= gioi) return false;
       e.classList.add("tran"); return true;
     }

@@ -390,3 +390,7 @@ body.chu-to .slide.gon .bang-diem .chinh-doi { flex-direction: row; }
 body.chu-to .slide.gon .luoi, body.chu-to .slide.gon .cac-hop { font-size: calc(1em * var(--tc, 1)); }
 body.chu-to .slide.gon .cot-the, body.chu-to .slide.gon .the-hop { font-size: calc(1em * max(var(--tc, 1), .86)); }
 body.chu-to .slide.gon .o-chu .goi-y-hang { min-height: 0; }
+body.chu-to .slide.gon .ghep-the .cot-the { gap: calc(.35em * var(--tc, 1)); }
+body.chu-to .slide.gon .ghep-the .the { padding: calc(.45em * var(--tc, 1)) .6em; line-height: 1.15; }
+body.chu-to .slide.gon .ghep-the .trang-thai { margin-bottom: .25em; }
+body.chu-to .slide.gon2 .ghep-the .cot-the { display: grid; grid-template-columns: 1fr 1fr; }
