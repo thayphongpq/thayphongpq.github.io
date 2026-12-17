@@ -1776,7 +1776,7 @@
         var goc = (parseFloat(t.style.fontSize) || 1.8 * 4 / 3) * 10 * heSo, pt = goc * 3 / 4;
         var muon = Math.max(pt, pt >= 28 ? 31 : 28);
         // Chỉ phóng chữ trong khung chữ (bảng của PowerPoint giữ cỡ gốc để không vỡ cột); vuaChu() lùi dần về cỡ gốc nếu khung chật.
-        if (muon > pt && p.closest(".ppt-chu")) { t._gocEm = goc / 10 / heSo; t._mucEm = muon * 4 / 3 / 10 / heSo; t.style.fontSize = t._mucEm + "em"; }
+        if (muon > pt && p.closest(".ppt-chu") && !p.closest(".trong-o")) { t._gocEm = goc / 10 / heSo; t._mucEm = muon * 4 / 3 / 10 / heSo; t.style.fontSize = t._mucEm + "em"; }
       }
       o.appendChild(t);
       // Tiếng Anh là chủ đạo: đặt bản tiếng Anh lên trước, tiếng Việt của slide xuống dưới để giải nghĩa.
